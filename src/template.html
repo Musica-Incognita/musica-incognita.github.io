@@ -40,7 +40,7 @@
   --header-h:72px;--side-w:260px;--content-w:1240px;--infobox-w:300px;--gutter:clamp(16px,3vw,40px);
   --dur:.2s}
 /* couleur de famille : --fc pour le texte et les filets (lisible sur bg et --tint), --fs pour les aplats sous texte blanc */
-:root,main,.portal{--fc:light-dark(oklch(.48 .15 var(--h)),oklch(.72 .13 var(--h)));--fs:light-dark(oklch(.48 .15 var(--h)),oklch(.42 .12 var(--h)));--tint:color-mix(in oklch,var(--fc) 11%,var(--bg))}
+:root,main,.portal{--fc:light-dark(var(--fcl),var(--fcd));--fs:light-dark(var(--fcl),var(--fsd));--tint:color-mix(in oklch,var(--fc) 11%,var(--bg))}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;background:var(--page);color:var(--fg);font:var(--t-body)/var(--lh-body) var(--txt);overflow-x:clip}
@@ -167,7 +167,7 @@ aside label.chk:has(#fCanon){margin-top:var(--s-3)}
 .filt{margin:var(--s-4) 0 0;padding:var(--s-2) var(--s-4);border-radius:var(--r-md);background:var(--goldbg);color:var(--fg);font-size:var(--t-sm)}
 .filt+.ph,.filt+.hero{margin-top:var(--s-4)}
 /* ---------- cartes de famille (accueil) ---------- */
-.portal{--h:var(--fh);overflow:hidden;border-radius:var(--r-md);background:var(--tint);break-inside:avoid}
+.portal{overflow:hidden;border-radius:var(--r-md);background:var(--tint);break-inside:avoid}
 .portal h4{margin:0;padding:var(--s-4);background:var(--fs);font:800 var(--t-lg)/1.1 var(--disp);letter-spacing:var(--tr-title)}
 .portal h4 a{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s-2);color:var(--on-fc)}
 .portal h4 span{font:500 var(--t-sm) var(--txt);white-space:nowrap}
@@ -322,8 +322,26 @@ function applyLang() {
 }
 applyLang();
 // une teinte par famille (intercalaires du bac à disques), reprise sur ses pages
-const HUE = Object.fromEntries(DB.families.map((f, i) => [f.id, Math.round(i * 360 / DB.families.length + 15) % 360]));
-document.documentElement.style.setProperty('--rainbow', 'linear-gradient(90deg,' + DB.families.map(f => `oklch(.62 .17 ${HUE[f.id]})`).join(',') + ')');
+// teintes : arc-en-ciel du rouge (première famille, 25°) au bleu (blues, 255°), puis du bleu au rouge pour les suivantes.
+// La zone jaune-vert (75-135°), terne aux clartés lisibles, est traversée plus vite (poids 0,4).
+const hueWalk = (h0, h1, k) => { const xs = [], cum = [0], w = h => (h % 360 >= 75 && h % 360 <= 135) ? .4 : 1;
+  for (let x = h0; x <= h1; x += .25) xs.push(x);
+  for (let j = 1; j < xs.length; j++) cum.push(cum[j - 1] + w((xs[j] + xs[j - 1]) / 2) * .25);
+  return Array.from({ length: k }, (_, i) => { const t = cum[cum.length - 1] * i / k; let j = 0; while (j < cum.length - 1 && cum[j] < t) j++; return Math.round(xs[j]) % 360; }); };
+const HUE = (() => { const n = DB.families.length, iB = DB.families.findIndex(f => f.id === 'blues');
+  const hs = iB > 0 ? hueWalk(25, 255, iB).concat(hueWalk(255, 385, n - iB)) : hueWalk(25, 385, n);
+  return Object.fromEntries(DB.families.map((f, i) => [f.id, hs[i]])); })();
+// chroma la plus forte que l'écran sRGB peut afficher pour cette clarté et cette teinte (couleurs vives sans écrêtage)
+const inGamut = (l, c, h) => { const a = c * Math.cos(h * Math.PI / 180), b = c * Math.sin(h * Math.PI / 180);
+  const L = (l + .3963377774 * a + .2158037573 * b) ** 3, M = (l - .1055613458 * a - .0638541728 * b) ** 3, S_ = (l - .0894841775 * a - 1.291485548 * b) ** 3;
+  return [4.0767416621 * L - 3.3077115913 * M + .2309699292 * S_, -1.2684380046 * L + 2.6097574011 * M - .3413193965 * S_, -.0041960863 * L - .7034186147 * M + 1.707614701 * S_].every(v => v >= 0 && v <= 1); };
+const vivid = (l, cap, h) => { let lo = 0, hi = .4; for (let k = 0; k < 24; k++) { const m = (lo + hi) / 2; inGamut(l, m, h) ? lo = m : hi = m; }
+  return `oklch(${l} ${Math.min(cap, lo * .97).toFixed(3)} ${h})`; };
+// --fcl / --fcd : couleur de famille (texte, filets) en clair / sombre ; --fsd : aplat sous texte blanc en sombre
+const famVars = h => `--fcl:${vivid(.49, .21, h)};--fcd:${vivid(.75, .18, h)};--fsd:${vivid(.43, .17, h)}`;
+const setFam = (el, h) => famVars(h).split(';').forEach(d => { const [k, v] = d.split(':'); el.style.setProperty(k, v); });
+setFam(document.documentElement, 45);
+document.documentElement.style.setProperty('--rainbow', 'linear-gradient(90deg,' + DB.families.map(f => vivid(.66, .22, HUE[f.id])).join(',') + ')');
 const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const flag = c => c && c.length === 2 && /^[A-Z]{2}$/.test(c) && c !== 'XW' ? String.fromCodePoint(...[...c].map(x => 127397 + x.charCodeAt(0))) : '';
 const country = c => (LANG === 'en' && DB.en && DB.en.countries[c]) || DB.countries[c] || c;
@@ -479,7 +497,7 @@ function home() {
   <p class="legend">${T('Les filtres (pays, composition, album classé, décennie) s’appliquent partout.', 'Filters (country, composition, ranked album, decade) apply everywhere.')} <span class="star">★</span> ${T('album présent dans un classement de la critique', 'album in a critics’ ranking')} (Rolling Stone, Pitchfork, NME, Paste, Apple Music, Metal Hammer) ·
   ${['f', 'x', 'm', 'n'].map(k => `<span class="sx s-${k}"></span> ${sexName(k)}`).join(' · ')}</p>
   <h3>${T('Les familles', 'Families')}</h3>
-  <div class="cols">${DB.families.map(f => `<div class="portal" style="--fh:${HUE[f.id]}"><h4><a href="#/f/${f.id}">${esc(f.name)}<span>${f.subs.length} styles</span></a></h4>
+  <div class="cols">${DB.families.map(f => `<div class="portal" style="${famVars(HUE[f.id])}"><h4><a href="#/f/${f.id}">${esc(f.name)}<span>${f.subs.length} styles</span></a></h4>
     <div class="clip">${inl(f.subs.map(id => `${sLink(id)} <small>${S[id].artists.length}</small>`))}</div></div>`).join('')}</div>`;
 }
 function results() {
@@ -603,7 +621,7 @@ function render() {
   const fam = (m = h.match(/^#\/a\/(.+)/)) && A[decodeURIComponent(m[1])] ? S[A[decodeURIComponent(m[1])].subs[0]].family
     : (m = h.match(/^#\/g\/(.+)/)) && S[decodeURIComponent(m[1])] ? S[decodeURIComponent(m[1])].family
     : (m = h.match(/^#\/f\/(.+)/)) && F[decodeURIComponent(m[1])] ? decodeURIComponent(m[1]) : null;
-  $('#main').style.setProperty('--h', fam ? HUE[fam] : 45);
+  setFam($('#main'), fam ? HUE[fam] : 45);
   $('#main').innerHTML = '<div class="w">' + banner + html + `<div class="foot">${T(`Données : sélection éditoriale, vérifiée et enrichie via MusicBrainz & ListenBrainz (voir README). ${DB.stats.mb} artistes identifiés sur MusicBrainz, ${DB.stats.verifiedAlbums} albums vérifiés.`, `Data: editorial selection, checked and enriched with MusicBrainz & ListenBrainz (see README). ${DB.stats.mb} artists identified on MusicBrainz, ${DB.stats.verifiedAlbums} albums verified.`)}</div></div>`;
   // en-tête de page (fil d'Ariane, titre, sous-titre) dans un bandeau teinté ; tableaux dans un cadre défilant
   const w = $('#main .w'), h2 = w.querySelector(':scope>h2');
