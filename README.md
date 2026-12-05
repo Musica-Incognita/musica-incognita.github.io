@@ -22,8 +22,8 @@ intégrées dans la page.
 - **Classement agrégé** (`#/classements`) : les albums cités dans au moins 2 des 12 classements (Rolling Stone, Pitchfork, NME, Paste, Apple Music), classés par
   moyenne de leurs positions (1er = 1 point) ; à moyenne égale, le plus de classements passe devant, puis les meilleures
   positions (comparées dans l'ordre) ; égalité parfaite = ex æquo. Les filtres s'y appliquent (albums de la base seulement).
-- **Fiche artiste** : 3 albums conseillés (« Par où commencer », ★ = présent dans un classement), puis
-  « Autres albums salués par la critique » : tout album cité par l'un des 12 classements figure sur la fiche de son artiste.
+- **Fiche artiste** : 3 albums conseillés (« Par où commencer », ★ = présent dans un classement), suivis
+  des autres albums classés de l'artiste : tout album cité par l'un des 12 classements figure sur la fiche de son artiste.
   Les artistes absents de la sélection éditoriale mais présents dans un classement sont ajoutés
   (`data/seeds/12_classements.txt`, albums `*` repris des classements) ; albums les plus écoutés selon ListenBrainz, artistes proches (lien éditorial ou auditeurs communs) et même scène.
 

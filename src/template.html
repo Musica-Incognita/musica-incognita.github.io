@@ -483,8 +483,7 @@ function artistPage(id) {
   </table>
   <p class="lead"><b>${esc(a.name)}</b> est ${kind(a)} (${esc(country(a.country))}), figure ${a.subs.length > 1 ? 'des scènes' : 'de la scène'} ${listFr(a.subs.map(sLink))}.</p>
   <h3>Par où commencer</h3>
-  <ol class="al">${start.map(albLi).join('')}</ol>
-  ${more.length ? `<h3>Autres albums salués par la critique</h3><ol class="al">${more.map(albLi).join('')}</ol>` : ''}
+  <ol class="al">${start.concat(more).map(albLi).join('')}</ol>
   ${(a.lbTop || []).length ? `<p class="hat">Aussi très écoutés (ListenBrainz) : ${a.lbTop.map(([t, y]) => `<i>${esc(t)}</i>${y ? ' (' + y + ')' : ''}`).join(', ')}.</p>` : ''}
   ${near.length ? `<h3>Artistes proches</h3>${inl(near.map(x => `${aLink(x.a)} <small title="${esc(x.why.split('').map(w => WHY[w]).join(' + '))}">(${esc(S[x.a.subs[0]].name)})</small>`))}` : ''}
   ${scene.length ? `<h3>Même scène</h3>${inl(scene.map(x => `${aLink(x.a)} <small>(${esc(country(x.a.country))})</small>`))}` : ''}`;
