@@ -249,7 +249,8 @@ def trim_albums(artists, subgenres, charts, limit):
     L'ordre d'affichage d'origine est conservé ; les albums « porte d'entrée » des sous-genres sont réindexés."""
     agg = {(g.get("a"), g["t"]): g["r"] for g in charts["albums"]}
     for a in artists.values():
-        if len(a["albums"]) <= limit:
+        if len(a["albums"]) <= limit and (sum(1 for x in a["albums"] if x.get("c")) < 3
+                                           or all(x.get("c") for x in a["albums"])):
             continue
 
         def score(ix):
@@ -263,7 +264,9 @@ def trim_albums(artists, subgenres, charts, limit):
             if x.get("c"):
                 return (2, min(int(c.rsplit("#", 1)[1]) for c in x["c"]), i)
             return (3, 0, i)
-        keep = sorted(i for i, _ in sorted(enumerate(a["albums"]), key=score)[:limit])
+        ranked = [i for i, x in enumerate(a["albums"]) if x.get("c")]
+        n = limit if len(ranked) < 3 else min(limit, len(ranked))  # 3 albums classés ou plus : les non classés sortent
+        keep = sorted(i for i, _ in sorted(enumerate(a["albums"]), key=score)[:n])
         old = a["albums"]
         a["albums"] = [old[i] for i in keep]
         for sub in subgenres:
@@ -289,13 +292,18 @@ def aggregate_charts(artists):
     TITLE_ALIASES = {"whitealbum": "thebeatles", "thewhitealbum": "thebeatles", "blond": "blonde",
                      "threefeethighandrising": "3feethighandrising"}
 
+    def uncensor(t):  # « F*****g », « F**k », « Sh*t » : mots censurés par certaines listes
+        t = re.sub(r"(?i)\bf[*•]+(?:in)?g\b|\bf[*•]+ing\b", "fucking", t)
+        return re.sub(r"(?i)\bf[*•]+k\b", "fuck", re.sub(r"(?i)\bsh?[*•]+t\b", "shit", t))
+
     def tn(t):
+        t = uncensor(t)
         n = norm(re.sub(r"\s*[\(\[].*?[\)\]]", "", t)) or norm(t)
         return TITLE_ALIASES.get(n, n)
     from difflib import SequenceMatcher
 
     def canon_t(t):  # forme comparable : variantes courantes neutralisées
-        t = norm(t)
+        t = norm(uncensor(t))
         for a, b in (("volume", "vol"), ("street", "st"), ("and", ""), ("three", "3"), ("fking", "fucking"), ("fcking", "fucking")):
             t = t.replace(a, b)
         return TITLE_ALIASES.get(t, t)

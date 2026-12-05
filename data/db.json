@@ -5274,6 +5274,36 @@
 "r": 211
 },
 {
+"t": "Norman Fucking Rockwell!",
+"ar": "Lana Del Rey",
+"ranks": [
+[
+"RS 21e",
+15
+],
+[
+"Pitchfork 10s",
+19
+],
+[
+"Apple 100",
+79
+],
+[
+"Paste 300",
+151
+],
+[
+"RS500",
+321
+]
+],
+"a": "lana-del-rey",
+"y": 2019,
+"m": 117.0,
+"r": 212
+},
+{
 "t": "Ladies and Gentlemen We Are Floating in Space",
 "ar": "Spiritualized",
 "ranks": [
@@ -5293,7 +5323,7 @@
 "a": "spiritualized",
 "y": 1997,
 "m": 117.0,
-"r": 212
+"r": 213
 },
 {
 "t": "Próxima estación: Esperanza",
@@ -5311,7 +5341,7 @@
 "a": "manu-chao",
 "y": 2001,
 "m": 117.0,
-"r": 213
+"r": 214
 },
 {
 "t": "Technique",
@@ -5329,7 +5359,7 @@
 "a": "new-order",
 "y": 1989,
 "m": 117.0,
-"r": 214
+"r": 215
 },
 {
 "t": "You Forgot It in People",
@@ -5347,7 +5377,7 @@
 "a": "broken-social-scene",
 "y": 2002,
 "m": 117.5,
-"r": 215
+"r": 216
 },
 {
 "t": "Sunbather",
@@ -5369,7 +5399,7 @@
 "a": "deafheaven",
 "y": 2013,
 "m": 117.67,
-"r": 216
+"r": 217
 },
 {
 "t": "Settle",
@@ -5387,7 +5417,7 @@
 "a": "disclosure",
 "y": 2013,
 "m": 118.0,
-"r": 217
+"r": 218
 },
 {
 "t": "Rage Against the Machine",
@@ -5413,7 +5443,7 @@
 "a": "rage-against-the-machine",
 "y": 1992,
 "m": 118.25,
-"r": 218
+"r": 219
 },
 {
 "t": "Fever to Tell",
@@ -5443,7 +5473,7 @@
 "a": "yeah-yeah-yeahs",
 "y": 2003,
 "m": 118.4,
-"r": 219
+"r": 220
 },
 {
 "t": "The Suburbs",
@@ -5461,7 +5491,7 @@
 "a": "arcade-fire",
 "y": 2010,
 "m": 118.5,
-"r": 220
+"r": 221
 },
 {
 "t": "Return to Cookie Mountain",
@@ -5483,7 +5513,7 @@
 "a": "tv-on-the-radio",
 "y": 2006,
 "m": 118.67,
-"r": 221
+"r": 222
 },
 {
 "t": "Golden Hour",
@@ -5513,7 +5543,7 @@
 "a": "kacey-musgraves",
 "y": 2018,
 "m": 119.0,
-"r": 222
+"r": 223
 },
 {
 "t": "The Bends",
@@ -5535,7 +5565,7 @@
 "y": 1995,
 "a": "radiohead",
 "m": 119.0,
-"r": 223
+"r": 224
 },
 {
 "t": "Give Up",
@@ -5557,7 +5587,7 @@
 "y": 2003,
 "a": "the-postal-service",
 "m": 119.0,
-"r": 224
+"r": 225
 },
 {
 "t": "You're Living All Over Me",
@@ -5575,7 +5605,7 @@
 "a": "dinosaur-jr",
 "y": 1987,
 "m": 119.0,
-"r": 225
+"r": 226
 },
 {
 "t": "After the Gold Rush",
@@ -5605,7 +5635,7 @@
 "a": "neil-young",
 "y": 1970,
 "m": 119.8,
-"r": 226
+"r": 227
 },
 {
 "t": "Untrue",
@@ -5631,7 +5661,7 @@
 "a": "burial",
 "y": 2007,
 "m": 121.25,
-"r": 227
+"r": 228
 },
 {
 "t": "Music Has the Right to Children",
@@ -5653,7 +5683,7 @@
 "a": "boards-of-canada",
 "y": 1998,
 "m": 121.33,
-"r": 228
+"r": 229
 },
 {
 "t": "Where Did Our Love Go",
@@ -5671,7 +5701,7 @@
 "a": "the-supremes",
 "y": 1964,
 "m": 121.5,
-"r": 229
+"r": 230
 },
 {
 "t": "Separation Sunday",
@@ -5689,7 +5719,7 @@
 "y": 2005,
 "a": "the-hold-steady",
 "m": 121.5,
-"r": 230
+"r": 231
 },
 {
 "t": "Funeral",
@@ -5719,7 +5749,7 @@
 "a": "arcade-fire",
 "y": 2004,
 "m": 122.2,
-"r": 231
+"r": 232
 },
 {
 "t": "Isn't Anything",
@@ -5737,7 +5767,7 @@
 "a": "my-bloody-valentine",
 "y": 1988,
 "m": 122.5,
-"r": 232
+"r": 233
 },
 {
 "t": "Supreme Clientele",
@@ -5763,7 +5793,7 @@
 "a": "ghostface-killah",
 "y": 2000,
 "m": 123.0,
-"r": 233
+"r": 234
 },
 {
 "t": "Yankee Hotel Foxtrot",
@@ -5797,7 +5827,7 @@
 "a": "wilco",
 "y": 2002,
 "m": 123.33,
-"r": 234
+"r": 235
 },
 {
 "t": "Anti",
@@ -5827,7 +5857,7 @@
 "a": "rihanna",
 "y": 2016,
 "m": 123.4,
-"r": 235
+"r": 236
 },
 {
 "t": "Fear of Music",
@@ -5849,7 +5879,7 @@
 "a": "talking-heads",
 "y": 1979,
 "m": 123.67,
-"r": 236
+"r": 237
 },
 {
 "t": "Unknown Pleasures",
@@ -5875,7 +5905,7 @@
 "a": "joy-division",
 "y": 1979,
 "m": 124.0,
-"r": 237
+"r": 238
 },
 {
 "t": "Physical Graffiti",
@@ -5897,7 +5927,7 @@
 "a": "led-zeppelin",
 "y": 1975,
 "m": 124.0,
-"r": 238
+"r": 239
 },
 {
 "t": "El mal querer",
@@ -5919,7 +5949,7 @@
 "a": "rosalia",
 "y": 2018,
 "m": 124.33,
-"r": 239
+"r": 240
 },
 {
 "t": "Faith",
@@ -5945,7 +5975,7 @@
 "a": "george-michael",
 "y": 1987,
 "m": 124.33,
-"r": 240
+"r": 241
 },
 {
 "t": "Back in Black",
@@ -5975,7 +6005,7 @@
 "a": "ac-dc",
 "y": 1980,
 "m": 124.75,
-"r": 241
+"r": 242
 },
 {
 "t": "The Fame Monster",
@@ -6001,7 +6031,7 @@
 "a": "lady-gaga",
 "y": 2009,
 "m": 125.0,
-"r": 242
+"r": 243
 },
 {
 "t": "I Love You, Honeybear",
@@ -6019,7 +6049,7 @@
 "a": "father-john-misty",
 "y": 2015,
 "m": 125.0,
-"r": 243
+"r": 244
 },
 {
 "t": "Franz Ferdinand",
@@ -6045,7 +6075,7 @@
 "a": "franz-ferdinand",
 "y": 2004,
 "m": 125.5,
-"r": 244
+"r": 245
 },
 {
 "t": "Heaven or Las Vegas",
@@ -6067,7 +6097,7 @@
 "a": "cocteau-twins",
 "y": 1990,
 "m": 126.0,
-"r": 245
+"r": 246
 },
 {
 "t": "Different Class",
@@ -6092,32 +6122,6 @@
 ],
 "a": "pulp",
 "y": 1995,
-"m": 126.5,
-"r": 246
-},
-{
-"t": "Norman Fucking Rockwell!",
-"ar": "Lana Del Rey",
-"ranks": [
-[
-"RS 21e",
-15
-],
-[
-"Pitchfork 10s",
-19
-],
-[
-"Paste 300",
-151
-],
-[
-"RS500",
-321
-]
-],
-"a": "lana-del-rey",
-"y": 2019,
 "m": 126.5,
 "r": 247
 },
@@ -19090,12 +19094,6 @@
 ]
 },
 {
-"t": "Elvis Is Back!",
-"y": 1960,
-"v": 1,
-"mb": "4524e346-681e-364d-b975-bad70d71f2d7"
-},
-{
 "t": "From Elvis in Memphis",
 "y": 1969,
 "v": 1,
@@ -22237,12 +22235,6 @@
 ]
 },
 {
-"t": "Parsley, Sage, Rosemary and Thyme",
-"y": 1966,
-"v": 1,
-"mb": "1e9428ef-9c74-3bb8-8b14-e53defab3b48"
-},
-{
 "t": "Sounds of Silence",
 "y": 1966,
 "c": [
@@ -22823,18 +22815,6 @@
 "Pitchfork 70s #41",
 "NME 500 #51"
 ]
-},
-{
-"t": "Fleetwood Mac",
-"y": 1975,
-"v": 1,
-"mb": "6b5d9bf1-f496-34b5-9488-7df2533d6208"
-},
-{
-"t": "Then Play On",
-"y": 1969,
-"v": 1,
-"mb": "f8d4b05b-e5dc-3c67-aed8-13cac163b06c"
 },
 {
 "t": "Tango in the Night",
@@ -23864,18 +23844,6 @@
 "c": [
 "RS500 #128"
 ]
-},
-{
-"t": "Sheer Heart Attack",
-"y": 1974,
-"v": 1,
-"mb": "002ed683-3327-3df0-88c8-318746089925"
-},
-{
-"t": "News of the World",
-"y": 1977,
-"v": 1,
-"mb": "c172ea98-3a82-3254-b8ad-25a4f465ba03"
 },
 {
 "t": "Greatest Hits",
@@ -25069,12 +25037,6 @@
 ]
 },
 {
-"t": "Desperado",
-"y": 1973,
-"v": 1,
-"mb": "9e7b49bb-b4bd-3583-87ba-f516f793eff2"
-},
-{
 "t": "Their Greatest Hits (1971–1975)",
 "y": 1976,
 "c": [
@@ -25453,12 +25415,6 @@
 "c": [
 "Pitchfork 70s #72"
 ]
-},
-{
-"t": "Larks' Tongues in Aspic",
-"y": 1973,
-"v": 1,
-"mb": "6d655093-4a0b-32ca-8d0e-b497d6ac781d"
 },
 {
 "t": "Starless and Bible Black",
@@ -27269,12 +27225,6 @@
 "Pitchfork 70s #92",
 "Paste 300 #275"
 ]
-},
-{
-"t": "Autobahn",
-"y": 1974,
-"v": 1,
-"mb": "5bb58171-9e68-4da2-bdae-f6e5e8ae7524"
 },
 {
 "t": "Computer World",
@@ -32603,12 +32553,6 @@
 ]
 },
 {
-"t": "Talking Heads: 77",
-"y": 1977,
-"v": 1,
-"mb": "d99084ee-de04-3ba1-8203-5f1a7e5355ee"
-},
-{
 "t": "More Songs About Buildings and Food",
 "y": 1978,
 "c": [
@@ -32700,12 +32644,6 @@
 "c": [
 "NME 500 #201"
 ]
-},
-{
-"t": "Live at the Witch Trials",
-"y": 1979,
-"v": 1,
-"mb": "26046710-088b-3188-996b-d9f654dfe0ef"
 },
 {
 "t": "The Wonderful and Frightening World Of…",
@@ -34732,10 +34670,6 @@
 "c": [
 "Paste 300 #222"
 ]
-},
-{
-"t": "Faith",
-"y": 1981
 },
 {
 "t": "The Head On The Door",
@@ -37448,10 +37382,6 @@
 ]
 },
 {
-"t": "Tidal",
-"y": 1996
-},
-{
 "t": "Fetch the Bolt Cutters",
 "y": 2020,
 "c": [
@@ -37941,10 +37871,6 @@
 ]
 },
 {
-"t": "Elliott Smith",
-"y": 1995
-},
-{
 "t": "Figure 8",
 "y": 2000,
 "c": [
@@ -38069,10 +37995,6 @@
 "Paste 300 #109",
 "RS500 #189"
 ]
-},
-{
-"t": "Call the Doctor",
-"y": 1996
 },
 {
 "t": "The Woods",
@@ -39201,10 +39123,6 @@
 "c": [
 "NME 500 #31"
 ]
-},
-{
-"t": "Coming Up",
-"y": 1996
 },
 {
 "t": "Sci-Fi Lullabies",
@@ -40440,10 +40358,6 @@
 ]
 },
 {
-"t": "Tigermilk",
-"y": 1996
-},
-{
 "t": "The Life Pursuit",
 "y": 2006,
 "c": [
@@ -41526,10 +41440,6 @@
 "Pitchfork 80s #27",
 "NME 500 #312"
 ]
-},
-{
-"t": "Victorialand",
-"y": 1986
 },
 {
 "t": "Blue Bell Knoll",
@@ -43958,10 +43868,6 @@
 ]
 },
 {
-"t": "A Ghost Is Born",
-"y": 2004
-},
-{
 "t": "Being There",
 "y": 1996,
 "c": [
@@ -44055,10 +43961,6 @@
 "c": [
 "Pitchfork 00s #35"
 ]
-},
-{
-"t": "Gimme Fiction",
-"y": 2005
 },
 {
 "t": "Girls Can Tell",
@@ -45844,10 +45746,6 @@
 "Paste 300 #140",
 "NME 500 #156"
 ]
-},
-{
-"t": "Pure Phase",
-"y": 1995
 },
 {
 "t": "Laser Guided Melodies",
@@ -48776,10 +48674,6 @@
 ]
 },
 {
-"t": "Painkiller",
-"y": 1990
-},
-{
 "t": "Firepower",
 "y": 2018,
 "c": [
@@ -48865,10 +48759,6 @@
 "c": [
 "RS Metal #38"
 ]
-},
-{
-"t": "Piece of Mind",
-"y": 1983
 },
 {
 "t": "The Book Of Souls",
@@ -51631,12 +51521,6 @@
 ]
 },
 {
-"t": "Into the Pandemonium",
-"y": 1987,
-"v": 1,
-"mb": "08a0dc39-651d-33c9-a614-fe078f5392e8"
-},
-{
 "t": "Monotheist",
 "y": 2006,
 "c": [
@@ -53286,12 +53170,6 @@
 ]
 },
 {
-"t": "Remission",
-"y": 2002,
-"v": 1,
-"mb": "a87adcfd-8c65-3455-869b-25066046ebec"
-},
-{
 "t": "Emperor Of Sand",
 "y": 2017,
 "c": [
@@ -54444,10 +54322,6 @@
 ]
 },
 {
-"t": "Ire Works",
-"y": 2007
-},
-{
 "t": "Dissociation",
 "y": 2016,
 "c": [
@@ -54985,14 +54859,6 @@
 "c": [
 "RS Metal #30"
 ]
-},
-{
-"t": "Follow the Leader",
-"y": 1998
-},
-{
-"t": "Issues",
-"y": 1999
 },
 {
 "t": "The Nothing",
@@ -55658,10 +55524,6 @@
 ]
 },
 {
-"t": "The Fragile",
-"y": 1999
-},
-{
 "t": "With Teeth",
 "y": 2005,
 "c": [
@@ -55943,14 +55805,6 @@
 "country": "US",
 "g": "",
 "albums": [
-{
-"t": "Antichrist Superstar",
-"y": 1996
-},
-{
-"t": "Mechanical Animals",
-"y": 1998
-},
 {
 "t": "Holy Wood (In The Shadow Of The Valley Of Death)",
 "y": 2000,
@@ -56624,14 +56478,6 @@
 "c": [
 "RS Metal #89"
 ]
-},
-{
-"t": "Oceanborn",
-"y": 1998
-},
-{
-"t": "Wishmaster",
-"y": 2000
 },
 {
 "t": "Endless Forms Most Beautiful",
@@ -57330,14 +57176,6 @@
 ]
 },
 {
-"t": "Metropolis Pt. 2: Scenes from a Memory",
-"y": 1999
-},
-{
-"t": "Awake",
-"y": 1994
-},
-{
 "t": "Distance Over Time",
 "y": 2019,
 "c": [
@@ -57422,10 +57260,6 @@
 "c": [
 "RS Metal #18"
 ]
-},
-{
-"t": "10,000 Days",
-"y": 2006
 },
 {
 "t": "Fear Inoculum",
@@ -57577,10 +57411,6 @@
 "c": [
 "RS Metal #77"
 ]
-},
-{
-"t": "Chaosphere",
-"y": 1998
 },
 {
 "t": "obZen",
@@ -84803,13 +84633,6 @@
 ]
 },
 {
-"t": "Antidawn",
-"y": 2022,
-"k": "EP",
-"v": 1,
-"mb": "f6e7835c-c3f6-4379-8988-517aa48329ee"
-},
-{
 "t": "Rival Dealer EP",
 "y": 2013,
 "c": [
@@ -89126,8 +88949,8 @@
 "c": [
 "RS Hip-hop #1",
 "RS500 #22",
-"Apple 100 #32",
 "Pitchfork 90s #32",
+"Apple 100 #32",
 "Paste 300 #59",
 "NME 500 #338"
 ]
@@ -90951,10 +90774,6 @@
 ]
 },
 {
-"t": "ATLiens",
-"y": 1996
-},
-{
 "t": "Stankonia",
 "y": 2000,
 "c": [
@@ -91267,10 +91086,6 @@
 "RS 2000s #70",
 "RS Hip-hop #117"
 ]
-},
-{
-"t": "Da Real World",
-"y": 1999
 },
 {
 "t": "Miss E … So Addictive",
@@ -94379,10 +94194,6 @@
 "country": "US",
 "g": "",
 "albums": [
-{
-"t": "Jeffery",
-"y": 2016
-},
 {
 "t": "Barter 6",
 "y": 2015,
@@ -97766,12 +97577,6 @@
 "g": "",
 "albums": [
 {
-"t": "Igor",
-"y": 2019,
-"v": 1,
-"mb": "0f1b9e07-b38b-4bba-9794-55e0924d7177"
-},
-{
 "t": "Flower Boy",
 "y": 2017,
 "v": 1,
@@ -101018,10 +100823,6 @@
 ]
 },
 {
-"t": "Night Beat",
-"y": 1963
-},
-{
 "t": "Ain't That Good News",
 "y": 1964,
 "c": [
@@ -101920,10 +101721,6 @@
 "country": "US",
 "g": "",
 "albums": [
-{
-"t": "Let's Stay Together",
-"y": 1972
-},
 {
 "t": "Call Me",
 "y": 1973,
@@ -104565,10 +104362,6 @@
 ]
 },
 {
-"t": "Fresh",
-"y": 1973
-},
-{
 "t": "Greatest Hits",
 "y": 1970,
 "c": [
@@ -106405,10 +106198,6 @@
 "RS500 #111",
 "Paste 300 #258"
 ]
-},
-{
-"t": "janet.",
-"y": 1993
 },
 {
 "t": "The Velvet Rope",
@@ -108470,10 +108259,6 @@
 "Paste 300 #94",
 "RS500 #247"
 ]
-},
-{
-"t": "Lovers Rock",
-"y": 2000
 },
 {
 "t": "Stronger Than Pride",
@@ -112830,10 +112615,6 @@
 ]
 },
 {
-"t": "Blue Train",
-"y": 1958
-},
-{
 "t": "Live at Birdland",
 "y": 1964,
 "c": [
@@ -113464,18 +113245,6 @@
 "Paste 300 #80",
 "RS500 #446"
 ]
-},
-{
-"t": "Ptah, the El Daoud",
-"y": 1970,
-"v": 1,
-"mb": "fff2cc9b-1747-321d-8dff-6addb7c3ce96"
-},
-{
-"t": "World Galaxy",
-"y": 1972,
-"v": 1,
-"mb": "47fb55c7-b8da-3527-8df3-01599a96daf1"
 },
 {
 "t": "Turiya Sings",
@@ -120331,15 +120100,6 @@
 ]
 },
 {
-"t": "At San Quentin",
-"y": 1969,
-"k": "live"
-},
-{
-"t": "American Recordings",
-"y": 1994
-},
-{
 "t": "American III: Solitary Man",
 "y": 2000,
 "c": [
@@ -122963,10 +122723,6 @@
 "g": "f",
 "albums": [
 {
-"t": "Fearless",
-"y": 2008
-},
-{
 "t": "1989",
 "y": 2014,
 "c": [
@@ -124271,8 +124027,8 @@
 "t": "Highway 61 Revisited",
 "y": 1965,
 "c": [
-"Pitchfork 60s #14",
 "Apple 100 #14",
+"Pitchfork 60s #14",
 "RS500 #18",
 "NME 500 #64",
 "Paste 300 #220"
@@ -127544,10 +127300,6 @@
 ]
 },
 {
-"t": "Bon Iver, Bon Iver",
-"y": 2011
-},
-{
 "t": "22, A Million",
 "y": 2016,
 "c": [
@@ -129104,8 +128856,8 @@
 "y": 1982,
 "c": [
 "Ventes #1",
-"Pitchfork 80s #2",
 "Apple 100 #2",
+"Pitchfork 80s #2",
 "RS500 #12",
 "Paste 300 #121",
 "NME 500 #131"
@@ -132224,10 +131976,6 @@
 "Ventes #38",
 "Paste 300 #289"
 ]
-},
-{
-"t": "In the Zone",
-"y": 2003
 },
 {
 "t": "Oops!... I Did It Again",
@@ -143041,12 +142789,6 @@
 "country": "CA",
 "g": "f",
 "albums": [
-{
-"t": "D'eux",
-"y": 1995,
-"v": 1,
-"mb": "9fe516f5-8e2c-3664-9903-c852c2fffd6b"
-},
 {
 "t": "Falling into You",
 "y": 1996,
@@ -158599,10 +158341,6 @@
 ]
 },
 {
-"t": "Gentleman",
-"y": 1973
-},
-{
 "t": "Coffin for Head of State",
 "y": 1981,
 "c": [
@@ -168742,10 +168480,6 @@
 ]
 },
 {
-"t": "Drumming",
-"y": 1974
-},
-{
 "t": "New Sounds in Electronic Music (Come Out / Night Music / I of IV)",
 "y": 1969,
 "c": [
@@ -175263,10 +174997,6 @@
 ]
 },
 {
-"t": "Pretzel Logic",
-"y": 1974
-},
-{
 "t": "Gaucho",
 "y": 1980,
 "c": [
@@ -175353,10 +175083,6 @@
 "c": [
 "RS500 #251"
 ]
-},
-{
-"t": "Elton John",
-"y": 1970
 },
 {
 "t": "Greatest Hits",
@@ -176052,10 +175778,6 @@
 ]
 },
 {
-"t": "Still Crazy After All These Years",
-"y": 1975
-},
-{
 "t": "So Beautiful or So What",
 "y": 2011,
 "c": [
@@ -176464,10 +176186,6 @@
 "c": [
 "RS500 #286"
 ]
-},
-{
-"t": "Mother's Milk",
-"y": 1989
 },
 {
 "t": "Stadium Arcadium",
@@ -179705,6 +179423,7 @@
 "c": [
 "RS 21e #15",
 "Pitchfork 10s #19",
+"Apple 100 #79",
 "Paste 300 #151",
 "RS500 #321"
 ]
@@ -179719,14 +179438,6 @@
 {
 "t": "Ultraviolence",
 "y": 2014
-},
-{
-"t": "Norman F*****g Rockwell!",
-"y": 2019,
-"c": [
-"Apple 100 #79"
-],
-"ch": 1
 }
 ],
 "subs": [
@@ -179803,10 +179514,6 @@
 "RS 21e #117",
 "NME 500 #325"
 ]
-},
-{
-"t": "Mellow Gold",
-"y": 1994
 },
 {
 "t": "Midnite Vultures",
@@ -182171,10 +181878,6 @@
 ]
 },
 {
-"t": "Butterfly",
-"y": 1997
-},
-{
 "t": "Daydream",
 "y": 1995,
 "c": [
@@ -184456,10 +184159,6 @@
 "RS Hip-hop #83",
 "NME 500 #184"
 ]
-},
-{
-"t": "Maya",
-"y": 2010
 },
 {
 "t": "Piracy Funds Terrorism, Vol. 1",
@@ -215036,10 +214735,10 @@
 "artists": 3038,
 "subgenres": 254,
 "families": 18,
-"albums": 5730,
+"albums": 5664,
 "women": 1001,
 "countries": 78,
 "mb": 2548,
-"verifiedAlbums": 1714
+"verifiedAlbums": 1696
 }
 }
