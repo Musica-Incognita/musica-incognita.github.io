@@ -339,14 +339,14 @@ const vivid = (l, cap, h) => { let lo = 0, hi = .4; for (let k = 0; k < 24; k++)
   return `oklch(${l} ${Math.min(cap, lo * .97).toFixed(3)} ${h})`; };
 // Aplat de famille (--fs) : la couleur la plus vive possible, soit foncée sous texte blanc (contraste 5:1), soit claire
 // sous texte encre (7:1). La claire l'emporte dès qu'elle atteint 80 % de la chroma de la foncée, sauf pour les bleus
-// et violets (240-300°), plus intenses foncés. --fcl / --fcd : couleur de texte et de filet (clair / sombre).
+// et violets (240-300°), plus intenses foncés. Verts et cyans (120-235°) : clarté ≤ .80 et chroma ≤ .15, sinon fluo. --fcl / --fcd : couleur de texte et de filet (clair / sombre).
 const lum = (l, c, h) => { const a = c * Math.cos(h * Math.PI / 180), b = c * Math.sin(h * Math.PI / 180);
   const L = (l + .3963377774 * a + .2158037573 * b) ** 3, M = (l - .1055613458 * a - .0638541728 * b) ** 3, S_ = (l - .0894841775 * a - 1.291485548 * b) ** 3;
   return .2126 * (4.0767416621 * L - 3.3077115913 * M + .2309699292 * S_) + .7152 * (-1.2684380046 * L + 2.6097574011 * M - .3413193965 * S_) + .0722 * (-.0041960863 * L - .7034186147 * M + 1.707614701 * S_); };
 const cMax = (l, h) => { let lo = 0, hi = .4; for (let k = 0; k < 24; k++) { const m = (lo + hi) / 2; inGamut(l, m, h) ? lo = m : hi = m; } return lo * .97; };
-const bestSolid = (h, l0, l1, ok) => { let best = null; for (let l = l0; l <= l1 + 1e-9; l += .01) { const c = cMax(l, h);
+const bestSolid = (h, l0, l1, ok, cap = 1) => { let best = null; for (let l = l0; l <= l1 + 1e-9; l += .01) { const c = Math.min(cap, cMax(l, h));
   if (ok(lum(l, c, h)) && (!best || c > best.c)) best = { l: +l.toFixed(2), c }; } return best; };
-const solid = h => { const dark = bestSolid(h, .40, .60, y => 1.05 / (y + .05) >= 5), light = bestSolid(h, .66, .90, y => (y + .05) / .0587 >= 7);
+const solid = h => { const green = h >= 120 && h <= 235, dark = bestSolid(h, .40, .60, y => 1.05 / (y + .05) >= 5), light = green ? bestSolid(h, .66, .80, y => (y + .05) / .0587 >= 7, .15) : bestSolid(h, .66, .90, y => (y + .05) / .0587 >= 7);
   const useLight = light && (!dark || light.c >= .8 * dark.c) && !(h >= 240 && h <= 300);
   const p = useLight ? light : dark; return { css: `oklch(${p.l} ${p.c.toFixed(3)} ${h})`, ink: useLight }; };
 const famVars = h => { const fcl = vivid(.49, .21, h), so = solid(h);
