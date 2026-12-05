@@ -19694,8 +19694,8 @@
 "mb": "9162580e-5df4-32de-80cc-f45a8d8a9b1d",
 "c": [
 "Apple 100 #3",
-"RS500 #5",
 "Paste 300 #5",
+"RS500 #5",
 "Pitchfork 60s #16",
 "Ventes #31",
 "NME 500 #34"
@@ -19739,23 +19739,6 @@
 "ch": 1
 },
 {
-"t": "1",
-"y": 2000,
-"c": [
-"Ventes #18"
-],
-"ch": 1
-},
-{
-"t": "Let It Be",
-"y": 1970,
-"c": [
-"Pitchfork 70s #28",
-"RS500 #342"
-],
-"ch": 1
-},
-{
 "t": "Rubber Soul",
 "y": 1965,
 "c": [
@@ -19763,40 +19746,6 @@
 "NME 500 #43",
 "Pitchfork 60s #46",
 "Paste 300 #128"
-],
-"ch": 1
-},
-{
-"t": "Hard Day’s Night",
-"y": 1964,
-"c": [
-"Pitchfork 60s #164",
-"NME 500 #195",
-"RS500 #263"
-],
-"ch": 1
-},
-{
-"t": "Meet the Beatles!",
-"y": 1964,
-"c": [
-"RS500 #197"
-],
-"ch": 1
-},
-{
-"t": "Please Please Me",
-"y": 1963,
-"c": [
-"NME 500 #264"
-],
-"ch": 1
-},
-{
-"t": "Help!",
-"y": 1965,
-"c": [
-"RS500 #266"
 ],
 "ch": 1
 }
@@ -19905,14 +19854,6 @@
 "y": 1966,
 "c": [
 "Pitchfork 60s #98"
-],
-"ch": 1
-},
-{
-"t": "Some Girls",
-"y": 1978,
-"c": [
-"RS500 #468"
 ],
 "ch": 1
 }
@@ -20090,14 +20031,6 @@
 "c": [
 "Pitchfork 60s #69",
 "RS500 #316"
-],
-"ch": 1
-},
-{
-"t": "The Who By Numbers",
-"y": 1975,
-"c": [
-"NME 500 #300"
 ],
 "ch": 1
 },
@@ -21755,12 +21688,6 @@
 ]
 },
 {
-"t": "Sunflower",
-"y": 1970,
-"v": 1,
-"mb": "464dba39-079e-3ea4-84e1-1829324de678"
-},
-{
 "t": "Surf’s Up",
 "y": 1971,
 "c": [
@@ -21782,14 +21709,6 @@
 "y": 1967,
 "c": [
 "RS500 #410"
-],
-"ch": 1
-},
-{
-"t": "Holland",
-"y": 1973,
-"c": [
-"NME 500 #469"
 ],
 "ch": 1
 }
@@ -23484,15 +23403,6 @@
 "RS500 #101"
 ],
 "ch": 1
-},
-{
-"t": "Houses of the Holy",
-"y": 1973,
-"c": [
-"Pitchfork 70s #75",
-"RS500 #278"
-],
-"ch": 1
 }
 ],
 "subs": [
@@ -24379,59 +24289,6 @@
 "NME 500 #53"
 ],
 "ch": 1
-},
-{
-"t": "Scary Monsters",
-"y": 1980,
-"c": [
-"Pitchfork 80s #53",
-"Paste 300 #292",
-"NME 500 #381",
-"RS500 #443"
-],
-"ch": 1
-},
-{
-"t": "Aladdin Sane",
-"y": 1973,
-"c": [
-"Pitchfork 70s #77",
-"NME 500 #230"
-],
-"ch": 1
-},
-{
-"t": "Let’s Dance",
-"y": 1983,
-"c": [
-"Pitchfork 80s #127",
-"NME 500 #296"
-],
-"ch": 1
-},
-{
-"t": "Young Americans",
-"y": 1975,
-"c": [
-"NME 500 #175"
-],
-"ch": 1
-},
-{
-"t": " ”Heroes” ",
-"y": 1977,
-"c": [
-"NME 500 #329"
-],
-"ch": 1
-},
-{
-"t": "Diamond Dogs",
-"y": 1974,
-"c": [
-"NME 500 #447"
-],
-"ch": 1
 }
 ],
 "subs": [
@@ -24980,44 +24837,11 @@
 "ch": 1
 },
 {
-"t": "Magic",
-"y": 2007,
-"c": [
-"RS 2000s #24"
-],
-"ch": 1
-},
-{
 "t": "Darkness on the Edge of Town",
 "y": 1978,
 "c": [
 "RS500 #91",
 "NME 500 #109"
-],
-"ch": 1
-},
-{
-"t": "The River",
-"y": 1980,
-"c": [
-"Paste 300 #104",
-"NME 500 #484"
-],
-"ch": 1
-},
-{
-"t": "Tunnel of Love",
-"y": 1987,
-"c": [
-"Pitchfork 80s #124"
-],
-"ch": 1
-},
-{
-"t": "The Wild, the Innocent & the E Street Shuffle",
-"y": 1973,
-"c": [
-"RS500 #345"
 ],
 "ch": 1
 }
@@ -25356,14 +25180,6 @@
 "Pitchfork 70s #65",
 "NME 500 #129",
 "RS500 #311"
-],
-"ch": 1
-},
-{
-"t": "Tonight’s the Night",
-"y": 1975,
-"c": [
-"RS500 #302"
 ],
 "ch": 1
 }
@@ -35927,10 +35743,6 @@
 ]
 },
 {
-"t": "Document",
-"y": 1987
-},
-{
 "t": "Reckoning",
 "y": 1984,
 "c": [
@@ -35951,14 +35763,6 @@
 "y": 1988,
 "c": [
 "NME 500 #274"
-],
-"ch": 1
-},
-{
-"t": "Lifes Rich Pageant",
-"y": 1986,
-"c": [
-"NME 500 #324"
 ],
 "ch": 1
 }
@@ -36196,10 +36000,6 @@
 ]
 },
 {
-"t": "Sister",
-"y": 1987
-},
-{
 "t": "EVOL",
 "y": 1986,
 "c": [
@@ -36220,14 +36020,6 @@
 "y": 2004,
 "c": [
 "RS 21e #184"
-],
-"ch": 1
-},
-{
-"t": "Dirty",
-"y": 1992,
-"c": [
-"NME 500 #347"
 ],
 "ch": 1
 }
@@ -37033,23 +36825,6 @@
 "c": [
 "RS 2000s #25",
 "Pitchfork 00s #34"
-],
-"ch": 1
-},
-{
-"t": "Hail to the Thief",
-"y": 2003,
-"c": [
-"RS 2000s #89",
-"NME 500 #368"
-],
-"ch": 1
-},
-{
-"t": "A Moon Shaped Pool",
-"y": 2016,
-"c": [
-"Pitchfork 10s #128"
 ],
 "ch": 1
 }
@@ -38693,8 +38468,8 @@
 "t": "Nevermind",
 "y": 1991,
 "c": [
-"Pitchfork 90s #6",
 "RS500 #6",
+"Pitchfork 90s #6",
 "Apple 100 #9",
 "NME 500 #11",
 "Ventes #22",
@@ -47511,10 +47286,6 @@
 ]
 },
 {
-"t": "In on the Kill Taker",
-"y": 1993
-},
-{
 "t": "Red Medicine",
 "y": 1995,
 "c": [
@@ -48932,22 +48703,6 @@
 "RS Metal #32"
 ],
 "ch": 1
-},
-{
-"t": "Heaven and Hell",
-"y": 1980,
-"c": [
-"RS Metal #37"
-],
-"ch": 1
-},
-{
-"t": "13",
-"y": 2013,
-"c": [
-"Hammer 10s #45"
-],
-"ch": 1
 }
 ],
 "subs": [
@@ -49768,14 +49523,6 @@
 "y": 1988,
 "c": [
 "RS Metal #21"
-],
-"ch": 1
-},
-{
-"t": "Kill ‘Em All",
-"y": 1983,
-"c": [
-"RS Metal #35"
 ],
 "ch": 1
 }
@@ -74432,10 +74179,6 @@
 "g": "",
 "albums": [
 {
-"t": "Ambient 1: Music for Airports",
-"y": 1978
-},
-{
 "t": "Apollo: Atmospheres and Soundtracks",
 "y": 1983,
 "c": [
@@ -90046,8 +89789,8 @@
 "y": 1998,
 "c": [
 "Apple 100 #1",
-"RS500 #10",
 "RS Hip-hop #10",
+"RS500 #10",
 "Paste 300 #28",
 "Ventes #72",
 "NME 500 #89"
@@ -90307,8 +90050,8 @@
 "c": [
 "Pitchfork 80s #3",
 "RS Hip-hop #49",
-"RS500 #70",
 "Apple 100 #70",
+"RS500 #70",
 "Paste 300 #106"
 ]
 },
@@ -96689,31 +96432,12 @@
 "ch": 1
 },
 {
-"t": "Graduation",
-"y": 2007,
-"c": [
-"RS 2000s #45",
-"Pitchfork 00s #87",
-"RS500 #204",
-"NME 500 #470"
-],
-"ch": 1
-},
-{
 "t": "808s & Heartbreak",
 "y": 2008,
 "c": [
 "RS 2000s #63",
 "RS 21e #83",
 "RS500 #244"
-],
-"ch": 1
-},
-{
-"t": "The Life of Pablo",
-"y": 2016,
-"c": [
-"Paste 300 #86"
 ],
 "ch": 1
 }
@@ -102752,10 +102476,6 @@
 ]
 },
 {
-"t": "I Want You",
-"y": 1976
-},
-{
 "t": "In the Groove",
 "y": 1968,
 "c": [
@@ -102864,14 +102584,6 @@
 "y": 1968,
 "c": [
 "Pitchfork 60s #139"
-],
-"ch": 1
-},
-{
-"t": "Hotter Than July",
-"y": 1980,
-"c": [
-"Pitchfork 80s #156"
 ],
 "ch": 1
 },
@@ -112706,30 +112418,6 @@
 "Pitchfork 70s #30"
 ],
 "ch": 1
-},
-{
-"t": "Live/Evil",
-"y": 1970,
-"c": [
-"Pitchfork 70s #48"
-],
-"ch": 1
-},
-{
-"t": "A Tribute to Jack Johnson",
-"y": 1971,
-"c": [
-"Pitchfork 70s #58"
-],
-"ch": 1
-},
-{
-"t": "Nefertiti",
-"y": 1968,
-"c": [
-"Pitchfork 60s #116"
-],
-"ch": 1
 }
 ],
 "subs": [
@@ -114499,11 +114187,6 @@
 "c": [
 "Pitchfork 60s #106"
 ]
-},
-{
-"t": "At the Golden Circle Stockholm",
-"y": 1965,
-"k": "live"
 },
 {
 "t": "This Is Our Music",
@@ -120643,8 +120326,8 @@
 "c": [
 "Paste 300 #50",
 "Pitchfork 60s #58",
-"NME 500 #164",
-"RS500 #164"
+"RS500 #164",
+"NME 500 #164"
 ]
 },
 {
@@ -124588,8 +124271,8 @@
 "t": "Highway 61 Revisited",
 "y": 1965,
 "c": [
-"Apple 100 #14",
 "Pitchfork 60s #14",
+"Apple 100 #14",
 "RS500 #18",
 "NME 500 #64",
 "Paste 300 #220"
@@ -124615,14 +124298,6 @@
 ]
 },
 {
-"t": "Modern Times",
-"y": 2006,
-"c": [
-"RS 2000s #8"
-],
-"ch": 1
-},
-{
 "t": "Love and Theft",
 "y": 2001,
 "c": [
@@ -124639,57 +124314,6 @@
 "Pitchfork 60s #38",
 "NME 500 #73",
 "RS500 #181"
-],
-"ch": 1
-},
-{
-"t": "The Freewheelin’ Bob Dylan",
-"y": 1963,
-"c": [
-"Pitchfork 60s #55",
-"RS500 #255",
-"NME 500 #306"
-],
-"ch": 1
-},
-{
-"t": "Time Out of Mind",
-"y": 1997,
-"c": [
-"Pitchfork 90s #93"
-],
-"ch": 1
-},
-{
-"t": "Desire",
-"y": 1976,
-"c": [
-"NME 500 #143"
-],
-"ch": 1
-},
-{
-"t": "Rough and Rowdy Ways",
-"y": 2020,
-"c": [
-"RS 21e #149"
-],
-"ch": 1
-},
-{
-"t": "The Basement Tapes",
-"y": 1975,
-"c": [
-"RS500 #335"
-],
-"ch": 1
-},
-{
-"t": "John Wesley Harding",
-"y": 1967,
-"c": [
-"RS500 #337",
-"NME 500 #343"
 ],
 "ch": 1
 }
@@ -126538,22 +126162,6 @@
 "y": 2001,
 "c": [
 "RS 2000s #100"
-],
-"ch": 1
-},
-{
-"t": "Old Ideas",
-"y": 2012,
-"c": [
-"RS 21e #116"
-],
-"ch": 1
-},
-{
-"t": "You Want It Darker",
-"y": 2016,
-"c": [
-"Pitchfork 10s #118"
 ],
 "ch": 1
 }
@@ -129607,13 +129215,6 @@
 ]
 },
 {
-"t": "True Blue",
-"y": 1986,
-"c": [
-"Ventes #48"
-]
-},
-{
 "t": "Ray of Light",
 "y": 1998,
 "c": [
@@ -129626,15 +129227,6 @@
 "y": 1983,
 "c": [
 "Pitchfork 80s #16"
-],
-"ch": 1
-},
-{
-"t": "The Immaculate Collection",
-"y": 1990,
-"c": [
-"Ventes #27",
-"RS500 #138"
 ],
 "ch": 1
 },
@@ -129652,14 +129244,6 @@
 "y": 2000,
 "c": [
 "RS 21e #88"
-],
-"ch": 1
-},
-{
-"t": "Erotica",
-"y": 1992,
-"c": [
-"Paste 300 #147"
 ],
 "ch": 1
 }
@@ -144502,14 +144086,6 @@
 ]
 },
 {
-"t": "Legend: The Best of Bob Marley & The Wailers",
-"y": 1984,
-"c": [
-"Ventes #21"
-],
-"ch": 1
-},
-{
 "t": "Uprising",
 "y": 1980,
 "c": [
@@ -144522,14 +144098,6 @@
 "y": 1975,
 "c": [
 "NME 500 #261"
-],
-"ch": 1
-},
-{
-"t": "Burnin’",
-"y": 1973,
-"c": [
-"Paste 300 #283"
 ],
 "ch": 1
 }
@@ -176651,10 +176219,6 @@
 ]
 },
 {
-"t": "War",
-"y": 1983
-},
-{
 "t": "All That You Can’t Leave Behind",
 "y": 2000,
 "c": [
@@ -179922,10 +179486,6 @@
 "c": [
 "NME 500 #320"
 ]
-},
-{
-"t": "Mule Variations",
-"y": 1999
 },
 {
 "t": "Bone Machine",
@@ -201395,14 +200955,6 @@
 "NME 500 #257"
 ],
 "ch": 1
-},
-{
-"t": "The Lyre Of Orpheus/Abattoir Blues",
-"y": 2004,
-"c": [
-"NME 500 #399"
-],
-"ch": 1
 }
 ],
 "subs": [
@@ -215484,10 +215036,10 @@
 "artists": 3038,
 "subgenres": 254,
 "families": 18,
-"albums": 5788,
+"albums": 5730,
 "women": 1001,
 "countries": 78,
 "mb": 2548,
-"verifiedAlbums": 1715
+"verifiedAlbums": 1714
 }
 }

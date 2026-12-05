@@ -240,6 +240,41 @@ def chart_artist_resolver(artists):
     return resolve
 
 
+MAX_ALBUMS = 5  # albums affichés par artiste au plus
+
+
+def trim_albums(artists, subgenres, charts, limit):
+    """Garde au plus `limit` albums par artiste : les mieux classés d'abord (rang du classement agrégé, puis meilleure
+    position pondérée dans un classement critique, puis classement des ventes), les albums non classés ensuite.
+    L'ordre d'affichage d'origine est conservé ; les albums « porte d'entrée » des sous-genres sont réindexés."""
+    agg = {(g.get("a"), g["t"]): g["r"] for g in charts["albums"]}
+    for a in artists.values():
+        if len(a["albums"]) <= limit:
+            continue
+
+        def score(ix):
+            i, x = ix
+            if (a["id"], x["t"]) in agg:
+                return (0, agg[(a["id"], x["t"])], i)
+            crit = [int(c.rsplit("#", 1)[1]) / CHART_WEIGHT.get(c.rsplit(" #", 1)[0], 1)
+                    for c in x.get("c", []) if CHART_WEIGHT.get(c.rsplit(" #", 1)[0], 1)]
+            if crit:
+                return (1, min(crit), i)
+            if x.get("c"):
+                return (2, min(int(c.rsplit("#", 1)[1]) for c in x["c"]), i)
+            return (3, 0, i)
+        keep = sorted(i for i, _ in sorted(enumerate(a["albums"]), key=score)[:limit])
+        old = a["albums"]
+        a["albums"] = [old[i] for i in keep]
+        for sub in subgenres:
+            p = sub.get("picks", {}).get(a["id"])
+            if p is not None:
+                if p in keep:
+                    sub["picks"][a["id"]] = keep.index(p)
+                else:
+                    del sub["picks"][a["id"]]
+
+
 def aggregate_charts(artists):
     """Classement agrégé : chaque position vaut autant de points que son rang (1er = 1 point) ; on classe par
     moyenne croissante, puis par nombre de classements décroissant, puis en comparant les positions triées
@@ -439,6 +474,7 @@ def main():
                 alb["c"] = canon[key]
 
     charts = aggregate_charts(artists)
+    trim_albums(artists, subgenres, charts, MAX_ALBUMS)
 
     # --- Similarités ----------------------------------------------------------------
     mbid2id = {a["mbid"]: a["id"] for a in artists.values() if a.get("mbid")}
