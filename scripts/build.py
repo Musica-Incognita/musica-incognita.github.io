@@ -16,7 +16,7 @@ COUNTRIES = {
  "MN":"Mongolie","MD":"Moldavie","US":"États-Unis","GB":"Royaume-Uni","FR":"France","DE":"Allemagne","JP":"Japon","CA":"Canada","BR":"Brésil",
  "JM":"Jamaïque","SE":"Suède","IT":"Italie","ZA":"Afrique du Sud","NL":"Pays-Bas","NG":"Nigeria","AR":"Argentine",
  "BE":"Belgique","NO":"Norvège","ML":"Mali","KR":"Corée du Sud","IN":"Inde","CU":"Cuba","CO":"Colombie","AU":"Australie",
- "PR":"Porto Rico","ES":"Espagne","CD":"RD Congo","TR":"Turquie","ET":"Éthiopie","DZ":"Algérie","SN":"Sénégal",
+ "PR":"Porto Rico","ES":"Espagne","CD":"RD Congo","TR":"Turquie","ET":"Éthiopie","DZ": "Algérie", "DO": "République dominicaine","SN":"Sénégal",
  "MX":"Mexique","GH":"Ghana","TT":"Trinité-et-Tobago","CL":"Chili","IE":"Irlande","IS":"Islande","HK":"Hong Kong",
  "FI":"Finlande","RU":"Russie","PK":"Pakistan","PE":"Pérou","NZ":"Nouvelle-Zélande","NE":"Niger","IL":"Israël",
  "DK":"Danemark","TW":"Taïwan","LB":"Liban","IR":"Iran","HT":"Haïti","EG":"Égypte","CH":"Suisse","AT":"Autriche",

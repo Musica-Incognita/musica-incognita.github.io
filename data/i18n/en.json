@@ -1036,6 +1036,14 @@
   "viking-folk-metal": [
    "Viking & folk metal",
    "Norse mythology, traditional instruments and epic choirs over a black or death metal base."
+  ],
+  "pop-traditionnelle-crooners": [
+   "Traditional pop & crooners",
+   "Great voices, orchestras and the Great American Songbook: from Judy Garland and Tony Bennett to Michael Bublé and Laufey."
+  ],
+  "ranchera-musique-regionale-mexicaine": [
+   "Ranchera & regional Mexican music",
+   "Mariachi, ranchera, norteño and corridos: Mexico's popular song, from the charros to corridos tumbados."
   ]
  },
  "countries": {
@@ -1063,6 +1071,7 @@
   "CZ": "Czech Republic",
   "DE": "Germany",
   "DK": "Denmark",
+  "DO": "Dominican Republic",
   "DZ": "Algeria",
   "EC": "Ecuador",
   "EE": "Estonia",

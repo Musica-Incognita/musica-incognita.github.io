@@ -36653,5 +36653,779 @@
 "begin": 1998,
 "albums": {},
 "top": []
+},
+"jamiroquai": {
+"mbid": "f4857fb9-e255-4dc6-bd01-e4ca7cc68544",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1992,
+"albums": {},
+"top": []
+},
+"tony-bennett": {
+"mbid": "8be0594f-8c13-46bb-ab06-f93ffba5c776",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1926,
+"albums": {},
+"top": []
+},
+"barbra-streisand": {
+"mbid": "56cd15a1-0d74-438b-8244-c96ffe1cae03",
+"country": "US",
+"gender": "female",
+"type": "Person",
+"begin": 1942,
+"albums": {},
+"top": []
+},
+"judy-garland": {
+"mbid": "b9348d59-b91b-423f-847b-8db155a0653b",
+"country": "US",
+"gender": "female",
+"type": "Person",
+"begin": 1922,
+"albums": {},
+"top": []
+},
+"natalie-cole": {
+"mbid": "eb45032c-80da-469c-be20-1d09f08ef37f",
+"country": "US",
+"gender": "female",
+"type": "Person",
+"begin": 1950,
+"albums": {},
+"top": []
+},
+"michael-buble": {
+"mbid": "611700cf-27f0-4dc9-ae80-c513a767853e",
+"country": "CA",
+"gender": "male",
+"type": "Person",
+"begin": 1975,
+"albums": {},
+"top": []
+},
+"laufey": {
+"mbid": "21a89505-10a9-4ac0-8388-833bc07b9f86",
+"country": "IS",
+"gender": "female",
+"type": "Person",
+"begin": 1999,
+"albums": {},
+"top": []
+},
+"juan-luis-guerra": {
+"mbid": "1659a41f-27d3-4823-8a15-bf7cd295cf59",
+"country": "DO",
+"gender": null,
+"type": "Group",
+"begin": 1984,
+"albums": {},
+"top": []
+},
+"paul-winter": {
+"mbid": "b5919160-3857-45a4-968c-d98859ed9411",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1939,
+"albums": {},
+"top": []
+},
+"peter-kater": {
+"mbid": "c290c018-02c4-445f-bfca-cac9186c79d0",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1958,
+"albums": {},
+"top": []
+},
+"white-sun": {
+"mbid": "5862ea18-65a5-4254-b2b2-4c8919cf32d9",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {},
+"top": []
+},
+"carla-patullo": {
+"mbid": "0dabf949-2a5d-4971-b308-23899f62c84f",
+"country": null,
+"gender": "female",
+"type": "Person",
+"begin": null,
+"albums": {},
+"top": []
+},
+"bruno-mars": {
+"mbid": "afb680f2-b6eb-4cd7-a70b-a63b25c763d5",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1985,
+"albums": {},
+"top": []
+},
+"justin-bieber": {
+"mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e",
+"country": "CA",
+"gender": "male",
+"type": "Person",
+"begin": 1994,
+"albums": {},
+"top": []
+},
+"lizzo": {
+"mbid": "8fb5370b-9568-4b61-9da5-2aa12c9928db",
+"country": "US",
+"gender": "female",
+"type": "Person",
+"begin": 1988,
+"albums": {},
+"top": []
+},
+"kelly-clarkson": {
+"mbid": "d339efbb-77b9-4147-ba9e-59f2f24550b2",
+"country": "US",
+"gender": "female",
+"type": "Person",
+"begin": 1982,
+"albums": {},
+"top": []
+},
+"sting": {
+"mbid": "88b65458-d329-4e44-b20c-ff119cd06feb",
+"country": null,
+"gender": null,
+"type": null,
+"begin": null,
+"albums": {},
+"top": []
+},
+"steve-winwood": {
+"mbid": "885f90ef-6bd9-409a-b2df-e165e553c68e",
+"country": "GB",
+"gender": "male",
+"type": "Person",
+"begin": 1948,
+"albums": {},
+"top": []
+},
+"ozomatli": {
+"mbid": "7e54639b-ee66-4452-a612-918d4c3c73c4",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1996,
+"albums": {},
+"top": []
+},
+"christopher-cross": {
+"mbid": "883e4ba4-8ccc-47ed-81df-df51e41792a9",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1951,
+"albums": {},
+"top": []
+},
+"chicago": {
+"mbid": "3f5be744-e867-42fb-8913-5fd69e4099b5",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1967,
+"albums": {},
+"top": []
+},
+"cage-the-elephant": {
+"mbid": "b41b38d4-ef3e-4f37-8c75-cfe9af999696",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2006,
+"albums": {},
+"top": []
+},
+"post-malone": {
+"mbid": "b1e26560-60e5-4236-bbdb-9aa5a8d5ee19",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1995,
+"albums": {},
+"top": []
+},
+"john-legend": {
+"mbid": "75a72702-a5ef-4513-bca5-c5b944903546",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1978,
+"albums": {},
+"top": []
+},
+"chris-brown": {
+"mbid": "c234fa42-e6a6-443e-937e-2f4b073538a3",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1989,
+"albums": {},
+"top": []
+},
+"dianne-reeves": {
+"mbid": "069c1f30-fd2a-4342-924a-cca7c605807f",
+"country": "US",
+"gender": "female",
+"type": "Person",
+"begin": 1956,
+"albums": {},
+"top": []
+},
+"al-jarreau": {
+"mbid": "3e54ba8b-f4cc-4192-9813-890d570e2b7a",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1940,
+"albums": {},
+"top": []
+},
+"diana-krall": {
+"mbid": "67d2cb7a-9ddb-4a7f-82bf-5a2d1a038e98",
+"country": "CA",
+"gender": "female",
+"type": "Person",
+"begin": 1964,
+"albums": {},
+"top": []
+},
+"cassandra-wilson": {
+"mbid": "eb6595d3-e559-4bcc-a516-843bfdba82e9",
+"country": "US",
+"gender": "female",
+"type": "Person",
+"begin": 1955,
+"albums": {},
+"top": []
+},
+"dee-dee-bridgewater": {
+"mbid": "43826bcf-2c17-4bf5-92cf-671c184e215f",
+"country": "US",
+"gender": "female",
+"type": "Person",
+"begin": 1950,
+"albums": {},
+"top": []
+},
+"kurt-elling": {
+"mbid": "4d39b9be-128d-49a4-a1d3-52727c496343",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1967,
+"albums": {},
+"top": []
+},
+"nancy-wilson": {
+"mbid": "f597eafc-4dc5-4bc4-a019-a5035a3c8502",
+"country": "US",
+"gender": "female",
+"type": "Person",
+"begin": 1937,
+"albums": {},
+"top": []
+},
+"gregory-porter": {
+"mbid": "7ac1e33f-0cdf-4e81-b914-41830700d746",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1971,
+"albums": {},
+"top": []
+},
+"al-hirt": {
+"mbid": "d14ab1ae-0400-4345-9f5b-6083110a5c7a",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1922,
+"albums": {},
+"top": []
+},
+"woody-herman": {
+"mbid": "73bb2ece-7ef7-4ee9-b3a0-bffe0b481bb0",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1913,
+"albums": {},
+"top": []
+},
+"phil-woods": {
+"mbid": "df555225-0856-4cd9-ae46-b4734ee1418d",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1931,
+"albums": {},
+"top": []
+},
+"quincy-jones": {
+"mbid": "5803c81e-739a-4057-9a5c-cf84e55db630",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1933,
+"albums": {},
+"top": []
+},
+"wes-montgomery": {
+"mbid": "663f8232-8c46-4851-803f-a91d31593b14",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1923,
+"albums": {},
+"top": []
+},
+"chick-corea": {
+"mbid": "8446fcca-109e-4c6d-a2ff-5a269b32b4c2",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1941,
+"albums": {},
+"top": []
+},
+"blood-sweat-tears": {
+"mbid": "f81d592c-993f-4693-b53a-57db5a6257b9",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1967,
+"albums": {},
+"top": []
+},
+"larry-carlton": {
+"mbid": "f1f81989-dfa9-4bd3-805e-dcf3900c43e3",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1948,
+"albums": {},
+"top": []
+},
+"john-scofield": {
+"mbid": "cbfd7f01-87c3-44bf-a3a2-fe4dbff20ad2",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1951,
+"albums": {},
+"top": []
+},
+"randy-brecker": {
+"mbid": "4244b5b1-9528-4f20-94cf-f2134e09b068",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1945,
+"albums": {},
+"top": []
+},
+"michael-brecker": {
+"mbid": "795058e7-927e-4fcd-a5a0-f57c2fe9d3d1",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1949,
+"albums": {},
+"top": []
+},
+"branford-marsalis": {
+"mbid": "fd9cdeb8-5436-46a7-8e17-4ee900219246",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1960,
+"albums": {},
+"top": []
+},
+"charlie-haden": {
+"mbid": "1f0cdc02-c8d5-4228-8227-37ec0c289b48",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1937,
+"albums": {},
+"top": []
+},
+"dave-holland": {
+"mbid": "7ea233ad-c340-4f62-8678-dbad528aa58e",
+"country": "GB",
+"gender": "male",
+"type": "Person",
+"begin": 1946,
+"albums": {},
+"top": []
+},
+"jon-batiste": {
+"mbid": "a2a72dba-3a08-43c4-859c-4c7f5fcc9599",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1986,
+"albums": {},
+"top": []
+},
+"snarky-puppy": {
+"mbid": "fe85367e-4036-43c1-874b-b91af81cb4f3",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2004,
+"albums": {},
+"top": []
+},
+"christian-mcbride": {
+"mbid": "6035000d-b53b-4b01-b5a0-a7572c34e806",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1972,
+"albums": {},
+"top": []
+},
+"maria-schneider": {
+"mbid": "a0eb374d-ce13-4900-b8aa-a25fde420355",
+"country": "US",
+"gender": "female",
+"type": "Person",
+"begin": 1960,
+"albums": {},
+"top": []
+},
+"terri-lyne-carrington": {
+"mbid": "7062af1b-b491-40a2-9d82-77dd63a33dcb",
+"country": "US",
+"gender": "female",
+"type": "Person",
+"begin": 1965,
+"albums": {},
+"top": []
+},
+"billy-childs": {
+"mbid": "aebcefdb-3faa-426d-9539-114ab4255ab1",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1957,
+"albums": {},
+"top": []
+},
+"taylor-eigsti": {
+"mbid": "8761d124-4a19-4db3-811c-b257d873981f",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1984,
+"albums": {},
+"top": []
+},
+"keb-mo": {
+"mbid": "280ddd36-ac7d-4446-8689-a548d6f3458e",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1951,
+"albums": {},
+"top": []
+},
+"taj-mahal": {
+"mbid": "4f48167c-29b8-4bde-a749-6803ce0a3922",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1942,
+"albums": {},
+"top": []
+},
+"robert-cray": {
+"mbid": "7112c4bc-5b15-4180-bfd5-2ca76745e87c",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1953,
+"albums": {},
+"top": []
+},
+"delbert-mcclinton": {
+"mbid": "d0a2f884-96a6-4f21-9f20-0893fd34a55a",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1940,
+"albums": {},
+"top": []
+},
+"bobby-rush": {
+"mbid": "bf5d0aa4-f3f9-4946-91f7-579008ffc0ab",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1933,
+"albums": {},
+"top": []
+},
+"fantastic-negrito": {
+"mbid": "b7be8029-5ebe-4e4b-bc0c-a4d4756463c7",
+"country": null,
+"gender": "male",
+"type": "Person",
+"begin": 1968,
+"albums": {},
+"top": []
+},
+"glen-campbell": {
+"mbid": "57976431-1a5c-4968-a422-b92c5e9b0d4f",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1936,
+"albums": {},
+"top": []
+},
+"lady-antebellum": {
+"mbid": "0eedfc95-e79a-4fd9-832a-cd816a0b3fda",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2006,
+"albums": {},
+"top": []
+},
+"roger-miller": {
+"mbid": "102045e3-577c-4b10-b01b-424b7e461094",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1936,
+"albums": {},
+"top": []
+},
+"steve-earle": {
+"mbid": "ec863030-7c13-45a3-a025-a69195d3a020",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1955,
+"albums": {},
+"top": []
+},
+"levon-helm": {
+"mbid": "392baa89-ea47-4de6-8dc0-fdac3ec85509",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1940,
+"albums": {},
+"top": []
+},
+"ry-cooder": {
+"mbid": "a4e2650b-938b-4b72-95bc-6e229cd34601",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1947,
+"albums": {},
+"top": []
+},
+"bela-fleck": {
+"mbid": "e1a889b7-5e45-447f-baa0-b9c6cbc0d39f",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1958,
+"albums": {},
+"top": []
+},
+"mumford-sons": {
+"mbid": "c44e9c22-ef82-4a77-9bcd-af6c958446d6",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 2007,
+"albums": {},
+"top": []
+},
+"sarah-jarosz": {
+"mbid": "6c44e99b-3450-45b7-b240-6e7026d0bcff",
+"country": "US",
+"gender": "female",
+"type": "Person",
+"begin": 1991,
+"albums": {},
+"top": []
+},
+"ziggy-marley": {
+"mbid": "7c09d8af-895a-4337-bb46-b4b6dcabff10",
+"country": "JM",
+"gender": "male",
+"type": "Person",
+"begin": 1968,
+"albums": {},
+"top": []
+},
+"stephen-marley": {
+"mbid": "99298e13-87d6-4f0c-9334-d327d73f83c0",
+"country": "JM",
+"gender": "male",
+"type": "Person",
+"begin": 1972,
+"albums": {},
+"top": []
+},
+"damian-marley": {
+"mbid": "cbfb9bcd-c5a0-4d7c-865f-2c641c171e1c",
+"country": "JM",
+"gender": "male",
+"type": "Person",
+"begin": 1978,
+"albums": {},
+"top": []
+},
+"marc-anthony": {
+"mbid": "25607613-aceb-445a-8519-83a2ee0f8402",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1968,
+"albums": {},
+"top": []
+},
+"spanish-harlem-orchestra": {
+"mbid": "5ddcd28d-e3b9-4e07-a853-d0a6316e64ea",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2000,
+"albums": {},
+"top": []
+},
+"cachao": {
+"mbid": "d6060786-dac7-4101-80f1-8a10c81d0a7a",
+"country": "CU",
+"gender": "male",
+"type": "Person",
+"begin": 1918,
+"albums": {},
+"top": []
+},
+"chucho-valdes": {
+"mbid": "6999d571-cc1b-4426-8071-b3b266a0a5d1",
+"country": "CU",
+"gender": "male",
+"type": "Person",
+"begin": 1941,
+"albums": {},
+"top": []
+},
+"bebo-valdes": {
+"mbid": "4034bdc9-e19d-4f70-8603-4c01aa2e89cb",
+"country": "CU",
+"gender": "male",
+"type": "Person",
+"begin": 1918,
+"albums": {},
+"top": []
+},
+"arturo-o-farrill": {
+"mbid": "8626ae9d-d6ca-4960-98e4-28bf68f2c180",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1960,
+"albums": {},
+"top": []
+},
+"eliane-elias": {
+"mbid": "9974cbc1-6a00-4a97-8a36-e4a25bfe0293",
+"country": "BR",
+"gender": "female",
+"type": "Person",
+"begin": 1960,
+"albums": {},
+"top": []
+},
+"carlos-vives": {
+"mbid": "ac367c2e-7783-41e5-a184-131da6b0c166",
+"country": "CO",
+"gender": "male",
+"type": "Person",
+"begin": 1961,
+"albums": {},
+"top": []
+},
+"mana": {
+"mbid": "55441123-89a2-49ab-ae3f-df7a3e86835a",
+"country": "MX",
+"gender": null,
+"type": "Group",
+"begin": 1986,
+"albums": {},
+"top": []
+},
+"residente": {
+"mbid": "b38a00f2-3746-4e9e-93de-8257ca5b1680",
+"country": "PR",
+"gender": "male",
+"type": "Person",
+"begin": 1978,
+"albums": {},
+"top": []
+},
+"vicente-fernandez": {
+"mbid": "3b829056-d975-4ae7-be3c-20661ce980e8",
+"country": "MX",
+"gender": "male",
+"type": "Person",
+"begin": 1940,
+"albums": {},
+"top": []
+},
+"carin-leon": {
+"mbid": "db8efd58-7cd0-4ca8-a538-14ad6b44640b",
+"country": null,
+"gender": "male",
+"type": "Person",
+"begin": 1989,
+"albums": {},
+"top": []
+},
+"angelique-kidjo": {
+"mbid": "80fe34d0-6b4f-4ccd-81c3-281ab37f0451",
+"country": null,
+"gender": "female",
+"type": "Person",
+"begin": 1960,
+"albums": {},
+"top": []
+},
+"henry-mancini": {
+"mbid": "83e71a21-caf7-4e48-8ff7-6512d51e88a3",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1924,
+"albums": {},
+"top": []
 }
 }

@@ -48,10 +48,18 @@ header h1 a::before{content:"";display:inline-block;width:20px;height:20px;borde
 .lsw button{border:0;background:none;color:var(--mut);padding:8px 11px;font:600 13px/1 var(--txt);letter-spacing:.04em;cursor:pointer}
 .lsw button:hover{color:var(--fg)}
 .lsw button.on{background:var(--fg);color:var(--bg)}
-#rnd{margin-left:auto;display:inline-flex;align-items:center;gap:8px}
+#rank{margin-left:auto;display:inline-flex;align-items:center;gap:7px;text-decoration:none}
+#rank.on{border-color:var(--fg);font-weight:600}
+#rnd{display:inline-flex;align-items:center;gap:8px}
+#reset{width:100%}
+.btn.ic{display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;padding:0;flex:none}
+.btn.ic svg{width:20px;height:20px}
+body.side-off .layout{grid-template-columns:minmax(0,1fr)}
+body.side-off aside{display:none}
+body.side-off main>div.w{margin:0 auto}
 #rnd svg{width:18px;height:18px}
 .layout{display:grid;grid-template-columns:260px minmax(0,1fr);min-height:calc(100vh - 75px)}
-aside{padding:18px 16px 24px 22px;overflow:auto;position:sticky;top:75px;height:calc(100vh - 75px);font-size:14px;scrollbar-width:thin}
+aside{padding:22px 24px 28px;overflow:auto;position:sticky;top:75px;height:calc(100vh - 75px);font-size:14px;scrollbar-width:thin}
 aside h4,aside>label{display:block;font:600 13px var(--txt);color:var(--fg);margin:16px 0 6px}
 aside>label:first-of-type{margin-top:0}
 aside h4{margin-top:26px;padding-top:16px;border-top:1px solid var(--line)}
@@ -175,7 +183,11 @@ ul.inl small{color:var(--mut)}
   header{flex-wrap:wrap;gap:8px;padding:10px 14px}
   header h1{flex:1;font-size:20px}
   #rnd{padding:8px 10px}
-  #rnd span,.searchwrap kbd{display:none}
+  #rnd span,#rank span:not(.star),.searchwrap kbd,#burger{display:none}
+  #rank{padding:8px 12px}
+  header h1{font-size:18px}
+  .lsw button{padding:8px 8px}
+  header h1 a::before{margin-right:7px}
   .searchwrap{order:3;flex:1 1 180px;max-width:none;margin:0}
   #menu{order:4}
   #q{height:46px;font-size:16px;padding:0 16px 0 44px}
@@ -225,8 +237,10 @@ ul.inl small{color:var(--mut)}
 </head>
 <body>
 <header>
+  <button class="btn ic" id="burger" aria-controls="side" aria-expanded="true" title="Masquer les filtres" data-en-title="Hide filters"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16"/></svg></button>
   <h1><a href="#/" id="brand">Musica Incognita</a></h1>
   <div class="searchwrap"><svg class="mag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input id="q" aria-label="Recherche / Search" placeholder="Chercher un artiste, un album, un sous-genre…" data-en-placeholder="Search for an artist, album or subgenre…" autocomplete="off"><kbd>/</kbd><div id="sugg"></div></div>
+  <a class="btn hlink" id="rank" href="#/classements" title="Classement agrégé des albums" data-en-title="Aggregate album ranking"><span class="star">★</span><span data-en="Album ranking">Classement des albums</span></a>
   <button class="btn" id="rnd" title="Un artiste au hasard dans toute la base" data-en-title="A random artist from the whole database"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><circle cx="8.5" cy="8.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.3" fill="currentColor" stroke="none"/></svg><span data-en="Random">Au hasard</span></button>
   <div class="lsw" role="group" aria-label="Language / Langue"><button data-l="en" lang="en" title="English">EN</button><button data-l="fr" lang="fr" title="Français">FR</button></div>
   <button class="btn mob" id="menu" aria-controls="side">Filtres</button>
@@ -234,7 +248,7 @@ ul.inl small{color:var(--mut)}
 <div id="ov"></div>
 <div class="layout">
 <aside id="side">
-  <div class="drawer-top"><b data-en="Filters and contents">Filtres et sommaire</b><button class="btn" id="close" data-en="Close">Fermer</button></div>
+  <div class="drawer-top"><b data-en="Filters">Filtres</b><button class="btn" id="close" data-en="Close">Fermer</button></div>
   <label data-en="Country">Pays</label><div class="ms" id="msCountry"><input placeholder="Rechercher un pays…" data-en-placeholder="Search for a country…" autocomplete="off"><div class="dd"></div><div class="sel"></div></div>
   <label>Composition</label>
   <div id="fSex">
@@ -245,10 +259,7 @@ ul.inl small{color:var(--mut)}
   </div>
   <label class="chk"><input type="checkbox" id="fCanon"> <span data-en="With a ranked album">Avec un album classé</span> <span class="star">★</span></label>
   <label data-en="Album decade">Décennie de l’album</label><div class="ms" id="msDec"><input placeholder="Choisir des décennies…" data-en-placeholder="Choose decades…" autocomplete="off"><div class="dd"></div><div class="sel"></div></div>
-  <div style="margin-top:12px"><button class="btn" id="reset" data-en="Reset">Réinitialiser</button></div>
-  <a class="navl" href="#/classements">★ <span data-en="Aggregate album ranking">Classement agrégé des albums</span></a>
-  <h4 data-en="Contents">Sommaire</h4>
-  <div class="tree" id="tree"></div>
+  <div style="margin-top:18px"><button class="btn" id="reset" data-en="Reset">Réinitialiser</button></div>
 </aside>
 <main id="main"></main>
 </div>
@@ -340,16 +351,6 @@ function multi(sel, key, values, counts, label) {
   dd.addEventListener('click', e => { const c = e.target.closest('label'); if (!c) return; e.preventDefault(); toggle(c.querySelector('input').dataset.v); });
   box.querySelector('.sel').addEventListener('click', e => { if (e.target.dataset.v) toggle(e.target.dataset.v); });
   document.addEventListener('click', e => { if (!box.contains(e.target)) { box.classList.remove('open'); if (inp.value) { inp.value = ''; fillSelects(); } } });
-}
-function tree() {
-  const cur = location.hash.match(/^#\/g\/(.+)/)?.[1];
-  const curFam = cur ? S[cur]?.family : (location.hash.match(/^#\/f\/(.+)/)?.[1]);
-  $('#tree').innerHTML = DB.families.map(f => {
-    const subs = f.subs.map(id => { const n = S[id].artists.filter(x => pass(A[x])).length; return { id, n }; });
-    const tot = DB.artists.filter(a => a.fam.includes(f.id) && pass(a)).length;
-    return `<details ${f.id === curFam ? 'open' : ''} style="${tot ? '' : 'opacity:.35'}"><summary><a href="#/f/${f.id}">${esc(f.name)}</a> <span>${tot}</span></summary>` +
-      subs.map(s => `<a href="#/g/${s.id}" class="s ${s.id === cur ? 'cur' : ''} ${s.n ? '' : 'zero'}">${esc(S[s.id].name)}<span>${s.n}</span></a>`).join('') + '</details>';
-  }).join('');
 }
 
 // ---------- rendus ----------
@@ -560,7 +561,8 @@ function render() {
     if (li.length ? new Set(li.map(l => l.offsetTop)).size <= 2 : c.scrollHeight <= c.clientHeight + 2) { c.classList.add('fits'); return; }
     const b = document.createElement('button'); b.className = 'all'; b.textContent = T('Afficher tout', 'Show all');
     b.onclick = () => { const o = c.classList.toggle('open'); b.textContent = o ? T('Réduire', 'Show less') : T('Afficher tout', 'Show all'); }; c.after(b); });
-  fillSelects(); tree(); saveUrl();
+  fillSelects(); saveUrl();
+  $('#rank').classList.toggle('on', h.startsWith('#/classements'));
   // libellés des colonnes, affichés devant chaque cellule quand les tableaux passent en fiches (mobile)
   document.querySelectorAll('#main table.wt').forEach(t => { const hd = [...t.rows[0].cells].map(c => c.textContent);
     [...t.rows].slice(1).forEach(r => [...r.cells].forEach((c, i) => c.dataset.l = hd[i] || '')); });
@@ -584,6 +586,11 @@ $('#rnd').onclick = () => { st.country = []; st.dec = []; st.sex = []; st.canon 
   if (location.hash === h) render(); else location.hash = h; };
 window.addEventListener('hashchange', () => { document.body.classList.remove('nav'); render(); window.scrollTo(0, 0); });
 $('#menu').onclick = () => document.body.classList.add('nav');
+// ordinateur : colonne des filtres repliable (menu burger), état mémorisé
+function sideState(off) { document.body.classList.toggle('side-off', off); const b = $('#burger'); b.setAttribute('aria-expanded', !off);
+  b.dataset.frTitle = off ? 'Afficher les filtres' : 'Masquer les filtres'; b.dataset.enTitle = off ? 'Show filters' : 'Hide filters'; b.title = T(b.dataset.frTitle, b.dataset.enTitle); }
+sideState(store.get('mi-side') === 'off');
+$('#burger').onclick = () => { const off = !document.body.classList.contains('side-off'); sideState(off); store.set('mi-side', off ? 'off' : 'on'); };
 $('#close').onclick = $('#ov').onclick = () => document.body.classList.remove('nav');
 
 // ---------- recherche ----------

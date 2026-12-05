@@ -14280,6 +14280,14 @@
 "viking-folk-metal": [
 "Viking & folk metal",
 "Norse mythology, traditional instruments and epic choirs over a black or death metal base."
+],
+"pop-traditionnelle-crooners": [
+"Traditional pop & crooners",
+"Great voices, orchestras and the Great American Songbook: from Judy Garland and Tony Bennett to Michael Bublé and Laufey."
+],
+"ranchera-musique-regionale-mexicaine": [
+"Ranchera & regional Mexican music",
+"Mariachi, ranchera, norteño and corridos: Mexico's popular song, from the charros to corridos tumbados."
 ]
 },
 "countries": {
@@ -14289,6 +14297,7 @@
 "AU": "Australia",
 "BB": "Barbados",
 "BE": "Belgium",
+"BJ": "Benin",
 "BR": "Brazil",
 "BY": "Belarus",
 "CA": "Canada",
@@ -14301,6 +14310,7 @@
 "CU": "Cuba",
 "DE": "Germany",
 "DK": "Denmark",
+"DO": "Dominican Republic",
 "DZ": "Algeria",
 "EC": "Ecuador",
 "EE": "Estonia",
@@ -14656,7 +14666,8 @@
 "eurodance",
 "pop-latine",
 "new-age-musiques-celtiques",
-"singer-songwriters-pop-rock-80s-2020s"
+"singer-songwriters-pop-rock-80s-2020s",
+"pop-traditionnelle-crooners"
 ]
 },
 {
@@ -14703,7 +14714,8 @@
 "nueva-cancion-folk-latino",
 "rock-latino-rock-en-espanol",
 "tango",
-"flamenco-nuevo-flamenco"
+"flamenco-nuevo-flamenco",
+"ranchera-musique-regionale-mexicaine"
 ]
 },
 {
@@ -14940,7 +14952,8 @@
 "the-band",
 "stevie-nicks",
 "pat-benatar",
-"boston"
+"boston",
+"chicago"
 ]
 },
 {
@@ -15625,7 +15638,8 @@
 "the-hold-steady",
 "the-thermals",
 "the-wrens",
-"wolf-parade"
+"wolf-parade",
+"cage-the-elephant"
 ]
 },
 {
@@ -17480,7 +17494,8 @@
 "cam-ron",
 "clipse",
 "bone-thugs-n-harmony",
-"eve"
+"eve",
+"post-malone"
 ]
 },
 {
@@ -17691,7 +17706,8 @@
 "tower-of-power",
 "the-j-b-s",
 "war",
-"bootsy-s-rubber-band"
+"bootsy-s-rubber-band",
+"jamiroquai"
 ]
 },
 {
@@ -17830,7 +17846,9 @@
 "jelly-roll-morton",
 "fats-waller",
 "mary-lou-williams",
-"the-boswell-sisters"
+"the-boswell-sisters",
+"al-hirt",
+"woody-herman"
 ]
 },
 {
@@ -17870,7 +17888,17 @@
 "peggy-lee",
 "julie-london",
 "anita-o-day",
-"norah-jones"
+"norah-jones",
+"tony-bennett",
+"laufey",
+"dianne-reeves",
+"al-jarreau",
+"diana-krall",
+"cassandra-wilson",
+"dee-dee-bridgewater",
+"kurt-elling",
+"nancy-wilson",
+"gregory-porter"
 ]
 },
 {
@@ -17886,7 +17914,8 @@
 "bud-powell",
 "max-roach",
 "fats-navarro",
-"dexter-gordon"
+"dexter-gordon",
+"phil-woods"
 ]
 },
 {
@@ -17940,7 +17969,9 @@
 "andrew-hill",
 "bobby-hutcherson",
 "joe-henderson",
-"freddie-hubbard"
+"freddie-hubbard",
+"michael-brecker",
+"branford-marsalis"
 ]
 },
 {
@@ -17981,7 +18012,8 @@
 "marilyn-crispell",
 "matana-roberts",
 "patty-waters",
-"sonny-sharrock"
+"sonny-sharrock",
+"charlie-haden"
 ]
 },
 {
@@ -18001,7 +18033,12 @@
 "flora-purim",
 "billy-cobham",
 "roy-ayers",
-"azymuth"
+"azymuth",
+"chick-corea",
+"blood-sweat-tears",
+"larry-carlton",
+"john-scofield",
+"randy-brecker"
 ],
 "picks": {
 "miles-davis": 1,
@@ -18025,7 +18062,8 @@
 "anouar-brahem",
 "michel-petrucciani",
 "avishai-cohen",
-"tigran-hamasyan"
+"tigran-hamasyan",
+"dave-holland"
 ]
 },
 {
@@ -18069,7 +18107,14 @@
 "domi-jd-beck",
 "immanuel-wilkins",
 "jazzmeia-horn",
-"samara-joy"
+"samara-joy",
+"jon-batiste",
+"snarky-puppy",
+"christian-mcbride",
+"maria-schneider",
+"terri-lyne-carrington",
+"billy-childs",
+"taylor-eigsti"
 ]
 },
 {
@@ -18143,7 +18188,13 @@
 "lightnin-hopkins",
 "albert-collins",
 "jimmy-reed",
-"big-joe-turner"
+"big-joe-turner",
+"keb-mo",
+"taj-mahal",
+"robert-cray",
+"delbert-mcclinton",
+"bobby-rush",
+"fantastic-negrito"
 ]
 },
 {
@@ -18182,7 +18233,8 @@
 "lefty-frizzell",
 "bobbie-gentry",
 "lynn-anderson",
-"marty-robbins"
+"marty-robbins",
+"roger-miller"
 ]
 },
 {
@@ -18222,7 +18274,8 @@
 "billy-strings",
 "molly-tuttle",
 "rhonda-vincent",
-"sierra-hull"
+"sierra-hull",
+"bela-fleck"
 ]
 },
 {
@@ -18245,7 +18298,9 @@
 "lainey-wilson",
 "eric-church",
 "maren-morris",
-"pistol-annies"
+"pistol-annies",
+"glen-campbell",
+"lady-antebellum"
 ]
 },
 {
@@ -18279,7 +18334,10 @@
 "mj-lenderman",
 "purple-mountains",
 "tyler-childers",
-"john-butler-trio"
+"john-butler-trio",
+"steve-earle",
+"levon-helm",
+"ry-cooder"
 ]
 },
 {
@@ -18404,7 +18462,9 @@
 "okkervil-river",
 "the-decemberists",
 "the-mountain-goats",
-"anjimile"
+"anjimile",
+"mumford-sons",
+"sarah-jarosz"
 ]
 },
 {
@@ -18574,7 +18634,11 @@
 "sam-smith",
 "kim-petras",
 "backstreet-boys",
-"king-princess"
+"king-princess",
+"bruno-mars",
+"justin-bieber",
+"lizzo",
+"kelly-clarkson"
 ]
 },
 {
@@ -19038,7 +19102,8 @@
 "elis-regina",
 "marcos-valle",
 "wanda-sa",
-"sylvia-telles"
+"sylvia-telles",
+"eliane-elias"
 ]
 },
 {
@@ -19139,7 +19204,9 @@
 "grupo-niche",
 "ismael-rivera",
 "la-india",
-"fruko-y-sus-tesos"
+"fruko-y-sus-tesos",
+"marc-anthony",
+"spanish-harlem-orchestra"
 ]
 },
 {
@@ -19160,7 +19227,13 @@
 "arsenio-rodriguez",
 "orquesta-aragon",
 "dayme-arocena",
-"cimafunk"
+"cimafunk",
+"cachao",
+"chucho-valdes",
+"bebo-valdes",
+"arturo-sandoval",
+"paquito-d-rivera",
+"arturo-o-farrill"
 ]
 },
 {
@@ -19182,7 +19255,8 @@
 "los-angeles-azules",
 "chancha-via-circuito",
 "lido-pimienta",
-"ana-tijoux"
+"ana-tijoux",
+"carlos-vives"
 ]
 },
 {
@@ -19206,7 +19280,8 @@
 "feid",
 "villano-antillano",
 "rosalia",
-"tainy"
+"tainy",
+"residente"
 ]
 },
 {
@@ -19254,7 +19329,8 @@
 "gustavo-cerati",
 "zoe",
 "fito-paez",
-"manu-chao"
+"manu-chao",
+"mana"
 ]
 },
 {
@@ -19311,7 +19387,8 @@
 "pat-thomas",
 "orlando-julius",
 "seun-kuti",
-"geraldo-pino"
+"geraldo-pino",
+"angelique-kidjo"
 ]
 },
 {
@@ -19726,7 +19803,8 @@
 "ludwig-goransson",
 "germaine-franco",
 "laura-karpman",
-"james-horner"
+"james-horner",
+"henry-mancini"
 ]
 },
 {
@@ -19804,7 +19882,8 @@
 "toto",
 "christine-mcvie",
 "paul-simon",
-"randy-newman"
+"randy-newman",
+"christopher-cross"
 ]
 },
 {
@@ -19842,7 +19921,8 @@
 "los-lobos",
 "malo",
 "el-chicano",
-"ritchie-valens"
+"ritchie-valens",
+"ozomatli"
 ]
 },
 {
@@ -19890,7 +19970,10 @@
 "alejandro-sanz",
 "rocio-jurado",
 "c-tangana",
-"jenni-rivera"
+"jenni-rivera",
+"jose-feliciano",
+"jon-secada",
+"juan-luis-guerra"
 ]
 },
 {
@@ -19910,7 +19993,11 @@
 "andreas-vollenweider",
 "deep-forest",
 "enigma",
-"constance-demby"
+"constance-demby",
+"paul-winter",
+"peter-kater",
+"white-sun",
+"carla-patullo"
 ]
 },
 {
@@ -19942,7 +20029,9 @@
 "lucy-dacus",
 "john-mayer",
 "marianne-faithfull",
-"jack-white"
+"jack-white",
+"sting",
+"steve-winwood"
 ]
 },
 {
@@ -20043,7 +20132,9 @@
 "miguel",
 "ashanti",
 "blood-orange",
-"jeremih"
+"jeremih",
+"john-legend",
+"chris-brown"
 ]
 },
 {
@@ -20104,7 +20195,10 @@
 "aswad",
 "ub40",
 "inner-circle",
-"tenor-saw"
+"tenor-saw",
+"ziggy-marley",
+"stephen-marley",
+"damian-marley"
 ]
 },
 {
@@ -20187,7 +20281,9 @@
 "shirley-scott",
 "brother-jack-mcduff",
 "bobbi-humphrey",
-"gene-harris"
+"gene-harris",
+"quincy-jones",
+"wes-montgomery"
 ]
 },
 {
@@ -20230,6 +20326,32 @@
 "the-hu",
 "turisas",
 "arkona"
+]
+},
+{
+"id": "pop-traditionnelle-crooners",
+"name": "Pop traditionnelle & crooners",
+"family": "pop",
+"era": "1945-2025",
+"desc": "Grandes voix, orchestres et Great American Songbook : de Judy Garland et Tony Bennett à Michael Bublé et Laufey.",
+"artists": [
+"tony-bennett",
+"barbra-streisand",
+"judy-garland",
+"natalie-cole",
+"michael-buble",
+"laufey"
+]
+},
+{
+"id": "ranchera-musique-regionale-mexicaine",
+"name": "Ranchera & musique régionale mexicaine",
+"family": "amerique-latine",
+"era": "1940-2025",
+"desc": "Mariachi, ranchera, norteño et corridos : la chanson populaire mexicaine, des charros aux corridos tumbados.",
+"artists": [
+"vicente-fernandez",
+"carin-leon"
 ]
 }
 ],
@@ -22826,8 +22948,8 @@
 "v": 1,
 "mb": "fdd96703-7b21-365e-bdea-38029fbeb84e",
 "c": [
-"RS500 #2",
 "Pitchfork 60s #2",
+"RS500 #2",
 "Paste 300 #10",
 "Apple 100 #20",
 "NME 500 #26"
@@ -26089,6 +26211,10 @@
 [
 "boston",
 "s"
+],
+[
+"chicago",
+"s"
 ]
 ],
 "begin": 1959,
@@ -26160,6 +26286,10 @@
 ],
 [
 "boston",
+"s"
+],
+[
+"chicago",
 "s"
 ]
 ],
@@ -26236,6 +26366,10 @@
 ],
 [
 "boston",
+"s"
+],
+[
+"chicago",
 "s"
 ]
 ],
@@ -26423,6 +26557,10 @@
 [
 "boston",
 "s"
+],
+[
+"chicago",
+"s"
 ]
 ],
 "begin": 1967,
@@ -26483,6 +26621,10 @@
 [
 "boston",
 "s"
+],
+[
+"chicago",
+"s"
 ]
 ],
 "begin": 1948,
@@ -26542,6 +26684,10 @@
 ],
 [
 "boston",
+"s"
+],
+[
+"chicago",
 "s"
 ]
 ],
@@ -90134,8 +90280,8 @@
 "c": [
 "RS Hip-hop #1",
 "RS500 #22",
-"Apple 100 #32",
 "Pitchfork 90s #32",
+"Apple 100 #32",
 "Paste 300 #59",
 "NME 500 #338"
 ]
@@ -90797,8 +90943,8 @@
 "y": 1998,
 "c": [
 "Apple 100 #1",
-"RS500 #10",
 "RS Hip-hop #10",
+"RS500 #10",
 "Paste 300 #28",
 "Ventes #72",
 "NME 500 #89"
@@ -110749,6 +110895,14 @@
 [
 "the-boswell-sisters",
 "s"
+],
+[
+"al-hirt",
+"s"
+],
+[
+"woody-herman",
+"s"
 ]
 ],
 "begin": 1901,
@@ -110821,6 +110975,14 @@
 [
 "the-boswell-sisters",
 "s"
+],
+[
+"al-hirt",
+"s"
+],
+[
+"woody-herman",
+"s"
 ]
 ],
 "begin": 1899,
@@ -110877,6 +111039,14 @@
 [
 "the-boswell-sisters",
 "s"
+],
+[
+"al-hirt",
+"s"
+],
+[
+"woody-herman",
+"s"
 ]
 ],
 "begin": 1904,
@@ -110929,6 +111099,14 @@
 ],
 [
 "the-boswell-sisters",
+"s"
+],
+[
+"al-hirt",
+"s"
+],
+[
+"woody-herman",
 "s"
 ]
 ],
@@ -110983,6 +111161,14 @@
 [
 "the-boswell-sisters",
 "s"
+],
+[
+"al-hirt",
+"s"
+],
+[
+"woody-herman",
+"s"
 ]
 ],
 "begin": 1897,
@@ -111036,6 +111222,14 @@
 [
 "the-boswell-sisters",
 "s"
+],
+[
+"al-hirt",
+"s"
+],
+[
+"woody-herman",
+"s"
 ]
 ],
 "begin": 1885,
@@ -111088,6 +111282,14 @@
 ],
 [
 "the-boswell-sisters",
+"s"
+],
+[
+"al-hirt",
+"s"
+],
+[
+"woody-herman",
 "s"
 ]
 ],
@@ -111148,6 +111350,14 @@
 [
 "the-boswell-sisters",
 "s"
+],
+[
+"al-hirt",
+"s"
+],
+[
+"woody-herman",
+"s"
 ]
 ],
 "begin": 1910,
@@ -111200,6 +111410,14 @@
 ],
 [
 "mary-lou-williams",
+"s"
+],
+[
+"al-hirt",
+"s"
+],
+[
+"woody-herman",
 "s"
 ]
 ],
@@ -112371,6 +112589,10 @@
 [
 "dexter-gordon",
 "s"
+],
+[
+"phil-woods",
+"s"
 ]
 ],
 "begin": 1920,
@@ -112419,6 +112641,10 @@
 ],
 [
 "dexter-gordon",
+"s"
+],
+[
+"phil-woods",
 "s"
 ]
 ],
@@ -112489,6 +112715,10 @@
 [
 "dexter-gordon",
 "s"
+],
+[
+"phil-woods",
+"s"
 ]
 ],
 "begin": 1917,
@@ -112536,6 +112766,10 @@
 ],
 [
 "dexter-gordon",
+"s"
+],
+[
+"phil-woods",
 "s"
 ]
 ],
@@ -112588,6 +112822,10 @@
 [
 "dexter-gordon",
 "s"
+],
+[
+"phil-woods",
+"s"
 ]
 ],
 "begin": 1924,
@@ -112632,6 +112870,10 @@
 ],
 [
 "dexter-gordon",
+"s"
+],
+[
+"phil-woods",
 "s"
 ]
 ],
@@ -112680,6 +112922,10 @@
 ],
 [
 "fats-navarro",
+"s"
+],
+[
+"phil-woods",
 "s"
 ]
 ],
@@ -113851,6 +114097,14 @@
 [
 "freddie-hubbard",
 "s"
+],
+[
+"michael-brecker",
+"s"
+],
+[
+"branford-marsalis",
+"s"
 ]
 ],
 "begin": 1926,
@@ -113910,6 +114164,14 @@
 ],
 [
 "freddie-hubbard",
+"s"
+],
+[
+"michael-brecker",
+"s"
+],
+[
+"branford-marsalis",
 "s"
 ]
 ],
@@ -114047,6 +114309,14 @@
 [
 "freddie-hubbard",
 "s"
+],
+[
+"michael-brecker",
+"s"
+],
+[
+"branford-marsalis",
+"s"
 ]
 ],
 "begin": 1938,
@@ -114107,6 +114377,14 @@
 [
 "freddie-hubbard",
 "s"
+],
+[
+"michael-brecker",
+"s"
+],
+[
+"branford-marsalis",
+"s"
 ]
 ],
 "begin": 1928,
@@ -114161,6 +114439,14 @@
 ],
 [
 "freddie-hubbard",
+"s"
+],
+[
+"michael-brecker",
+"s"
+],
+[
+"branford-marsalis",
 "s"
 ]
 ],
@@ -114218,6 +114504,14 @@
 [
 "freddie-hubbard",
 "s"
+],
+[
+"michael-brecker",
+"s"
+],
+[
+"branford-marsalis",
+"s"
 ]
 ],
 "begin": 1941,
@@ -114274,6 +114568,14 @@
 [
 "freddie-hubbard",
 "s"
+],
+[
+"michael-brecker",
+"s"
+],
+[
+"branford-marsalis",
+"s"
 ]
 ],
 "begin": 1937,
@@ -114329,6 +114631,14 @@
 ],
 [
 "joe-henderson",
+"s"
+],
+[
+"michael-brecker",
+"s"
+],
+[
+"branford-marsalis",
 "s"
 ]
 ],
@@ -115906,6 +116216,10 @@
 ],
 "sim": [
 [
+"chick-corea",
+"es"
+],
+[
 "miles-davis",
 "s"
 ],
@@ -115939,10 +116253,6 @@
 ],
 [
 "roy-ayers",
-"s"
-],
-[
-"azymuth",
 "s"
 ]
 ],
@@ -120386,6 +120696,14 @@
 [
 "big-joe-turner",
 "s"
+],
+[
+"keb-mo",
+"s"
+],
+[
+"taj-mahal",
+"s"
 ]
 ],
 "begin": 1925,
@@ -120443,6 +120761,14 @@
 [
 "big-joe-turner",
 "s"
+],
+[
+"keb-mo",
+"s"
+],
+[
+"taj-mahal",
+"s"
 ]
 ],
 "begin": 1923,
@@ -120495,6 +120821,14 @@
 [
 "big-joe-turner",
 "s"
+],
+[
+"keb-mo",
+"s"
+],
+[
+"taj-mahal",
+"s"
 ]
 ],
 "begin": 1934,
@@ -120546,6 +120880,14 @@
 ],
 [
 "big-joe-turner",
+"s"
+],
+[
+"keb-mo",
+"s"
+],
+[
+"taj-mahal",
 "s"
 ]
 ],
@@ -120607,6 +120949,14 @@
 [
 "big-joe-turner",
 "s"
+],
+[
+"keb-mo",
+"s"
+],
+[
+"taj-mahal",
+"s"
 ]
 ],
 "begin": 1917,
@@ -120663,6 +121013,14 @@
 [
 "big-joe-turner",
 "s"
+],
+[
+"keb-mo",
+"s"
+],
+[
+"taj-mahal",
+"s"
 ]
 ],
 "begin": 1912,
@@ -120714,6 +121072,14 @@
 ],
 [
 "big-joe-turner",
+"s"
+],
+[
+"keb-mo",
+"s"
+],
+[
+"taj-mahal",
 "s"
 ]
 ],
@@ -120767,6 +121133,14 @@
 [
 "big-joe-turner",
 "s"
+],
+[
+"keb-mo",
+"s"
+],
+[
+"taj-mahal",
+"s"
 ]
 ],
 "begin": 1925,
@@ -120818,6 +121192,14 @@
 ],
 [
 "jimmy-reed",
+"s"
+],
+[
+"keb-mo",
+"s"
+],
+[
+"taj-mahal",
 "s"
 ]
 ],
@@ -125212,8 +125594,8 @@
 "t": "Highway 61 Revisited",
 "y": 1965,
 "c": [
-"Pitchfork 60s #14",
 "Apple 100 #14",
+"Pitchfork 60s #14",
 "RS500 #18",
 "NME 500 #64",
 "Paste 300 #220"
@@ -145034,6 +145416,18 @@
 ],
 "sim": [
 [
+"ziggy-marley",
+"e"
+],
+[
+"stephen-marley",
+"e"
+],
+[
+"damian-marley",
+"e"
+],
+[
 "burning-spear",
 "s"
 ],
@@ -145059,18 +145453,6 @@
 ],
 [
 "israel-vibration",
-"s"
-],
-[
-"judy-mowatt",
-"s"
-],
-[
-"marcia-griffiths",
-"s"
-],
-[
-"rita-marley",
 "s"
 ]
 ],
@@ -154072,6 +154454,10 @@
 ],
 "sim": [
 [
+"ry-cooder",
+"e"
+],
+[
 "compay-segundo",
 "s"
 ],
@@ -154105,10 +154491,6 @@
 ],
 [
 "orquesta-aragon",
-"s"
-],
-[
-"dayme-arocena",
 "s"
 ]
 ],
@@ -154494,6 +154876,18 @@
 ],
 "sim": [
 [
+"chucho-valdes",
+"es"
+],
+[
+"arturo-sandoval",
+"es"
+],
+[
+"paquito-d-rivera",
+"es"
+],
+[
 "buena-vista-social-club",
 "s"
 ],
@@ -154519,18 +154913,6 @@
 ],
 [
 "los-van-van",
-"s"
-],
-[
-"arsenio-rodriguez",
-"s"
-],
-[
-"orquesta-aragon",
-"s"
-],
-[
-"dayme-arocena",
 "s"
 ]
 ],
@@ -156146,6 +156528,10 @@
 ],
 "sim": [
 [
+"residente",
+"es"
+],
+[
 "daddy-yankee",
 "s"
 ],
@@ -156179,10 +156565,6 @@
 ],
 [
 "young-miko",
-"s"
-],
-[
-"rauw-alejandro",
 "s"
 ]
 ],
@@ -159573,6 +159955,10 @@
 [
 "geraldo-pino",
 "s"
+],
+[
+"angelique-kidjo",
+"s"
 ]
 ],
 "begin": 1938,
@@ -159637,6 +160023,10 @@
 [
 "geraldo-pino",
 "s"
+],
+[
+"angelique-kidjo",
+"s"
 ]
 ],
 "begin": 1940,
@@ -159696,6 +160086,10 @@
 ],
 [
 "geraldo-pino",
+"s"
+],
+[
+"angelique-kidjo",
 "s"
 ]
 ],
@@ -159758,6 +160152,10 @@
 [
 "geraldo-pino",
 "s"
+],
+[
+"angelique-kidjo",
+"s"
 ]
 ],
 "begin": 1945,
@@ -159817,6 +160215,10 @@
 ],
 [
 "geraldo-pino",
+"s"
+],
+[
+"angelique-kidjo",
 "s"
 ]
 ],
@@ -159878,6 +160280,10 @@
 [
 "geraldo-pino",
 "s"
+],
+[
+"angelique-kidjo",
+"s"
 ]
 ],
 "begin": 1998,
@@ -159933,6 +160339,10 @@
 ],
 [
 "geraldo-pino",
+"s"
+],
+[
+"angelique-kidjo",
 "s"
 ]
 ],
@@ -159990,6 +160400,10 @@
 [
 "geraldo-pino",
 "s"
+],
+[
+"angelique-kidjo",
+"s"
 ]
 ],
 "begin": 1943,
@@ -160046,6 +160460,10 @@
 [
 "geraldo-pino",
 "s"
+],
+[
+"angelique-kidjo",
+"s"
 ]
 ],
 "begin": 1983,
@@ -160101,6 +160519,10 @@
 ],
 [
 "seun-kuti",
+"s"
+],
+[
+"angelique-kidjo",
 "s"
 ]
 ]
@@ -174921,6 +175343,10 @@
 ],
 "sim": [
 [
+"sting",
+"e"
+],
+[
 "talking-heads",
 "s"
 ],
@@ -174954,10 +175380,6 @@
 ],
 [
 "echo-the-bunnymen",
-"s"
-],
-[
-"simple-minds",
 "s"
 ]
 ],
@@ -177851,6 +178273,10 @@
 [
 "ritchie-valens",
 "s"
+],
+[
+"ozomatli",
+"s"
 ]
 ],
 "begin": 1966,
@@ -177898,6 +178324,10 @@
 [
 "ritchie-valens",
 "s"
+],
+[
+"ozomatli",
+"s"
 ]
 ],
 "begin": 1973,
@@ -177937,6 +178367,10 @@
 ],
 [
 "ritchie-valens",
+"s"
+],
+[
+"ozomatli",
 "s"
 ]
 ],
@@ -177978,6 +178412,10 @@
 [
 "ritchie-valens",
 "s"
+],
+[
+"ozomatli",
+"s"
 ]
 ],
 "type": "Group",
@@ -178016,6 +178454,10 @@
 ],
 [
 "el-chicano",
+"s"
+],
+[
+"ozomatli",
 "s"
 ]
 ],
@@ -185586,6 +186028,18 @@
 [
 "tenor-saw",
 "s"
+],
+[
+"ziggy-marley",
+"s"
+],
+[
+"stephen-marley",
+"s"
+],
+[
+"damian-marley",
+"s"
 ]
 ],
 "begin": 1944,
@@ -185641,6 +186095,18 @@
 [
 "tenor-saw",
 "s"
+],
+[
+"ziggy-marley",
+"s"
+],
+[
+"stephen-marley",
+"s"
+],
+[
+"damian-marley",
+"s"
 ]
 ],
 "begin": 1951,
@@ -185692,6 +186158,18 @@
 [
 "tenor-saw",
 "s"
+],
+[
+"ziggy-marley",
+"s"
+],
+[
+"stephen-marley",
+"s"
+],
+[
+"damian-marley",
+"s"
 ]
 ],
 "begin": 1957,
@@ -185739,6 +186217,18 @@
 ],
 [
 "tenor-saw",
+"s"
+],
+[
+"ziggy-marley",
+"s"
+],
+[
+"stephen-marley",
+"s"
+],
+[
+"damian-marley",
 "s"
 ]
 ],
@@ -185793,6 +186283,18 @@
 [
 "tenor-saw",
 "s"
+],
+[
+"ziggy-marley",
+"s"
+],
+[
+"stephen-marley",
+"s"
+],
+[
+"damian-marley",
+"s"
 ]
 ],
 "begin": 1975,
@@ -185845,6 +186347,18 @@
 [
 "tenor-saw",
 "s"
+],
+[
+"ziggy-marley",
+"s"
+],
+[
+"stephen-marley",
+"s"
+],
+[
+"damian-marley",
+"s"
 ]
 ],
 "begin": 1978,
@@ -185892,6 +186406,18 @@
 ],
 [
 "tenor-saw",
+"s"
+],
+[
+"ziggy-marley",
+"s"
+],
+[
+"stephen-marley",
+"s"
+],
+[
+"damian-marley",
 "s"
 ]
 ],
@@ -185943,6 +186469,18 @@
 ],
 [
 "inner-circle",
+"s"
+],
+[
+"ziggy-marley",
+"s"
+],
+[
+"stephen-marley",
+"s"
+],
+[
+"damian-marley",
 "s"
 ]
 ],
@@ -215522,6 +216060,10 @@
 [
 "pat-benatar",
 "s"
+],
+[
+"chicago",
+"s"
 ]
 ],
 "mbid": "4697dae2-ac9e-4b3e-93bc-3983c1df05d3"
@@ -217680,6 +218222,5799 @@
 "begin": 1998,
 "type": "Group",
 "mbid": "7952b266-9fd4-4a09-a324-7dc84f11b5fc"
+},
+{
+"id": "jamiroquai",
+"name": "Jamiroquai",
+"country": "GB",
+"g": "",
+"albums": [
+{
+"t": "Emergency on Planet Earth",
+"y": 1993
+},
+{
+"t": "The Return of the Space Cowboy",
+"y": 1994
+},
+{
+"t": "Travelling Without Moving",
+"y": 1996
+}
+],
+"subs": [
+"funk"
+],
+"sim": [
+[
+"james-brown",
+"s"
+],
+[
+"parliament",
+"s"
+],
+[
+"funkadelic",
+"s"
+],
+[
+"sly-the-family-stone",
+"s"
+],
+[
+"the-meters",
+"s"
+],
+[
+"kool-the-gang",
+"s"
+],
+[
+"earth-wind-fire",
+"s"
+],
+[
+"rufus",
+"s"
+],
+[
+"chaka-khan",
+"s"
+],
+[
+"ohio-players",
+"s"
+]
+],
+"begin": 1992,
+"type": "Group",
+"mbid": "f4857fb9-e255-4dc6-bd01-e4ca7cc68544"
+},
+{
+"id": "tony-bennett",
+"name": "Tony Bennett",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "I Left My Heart in San Francisco",
+"y": 1962
+},
+{
+"t": "Perfectly Frank",
+"y": 1992
+},
+{
+"t": "MTV Unplugged",
+"y": 1994,
+"k": "live"
+}
+],
+"subs": [
+"pop-traditionnelle-crooners",
+"jazz-vocal"
+],
+"sim": [
+[
+"laufey",
+"s"
+],
+[
+"nina-simone",
+"s"
+],
+[
+"dinah-washington",
+"s"
+],
+[
+"billie-holiday",
+"s"
+],
+[
+"ella-fitzgerald",
+"s"
+],
+[
+"sarah-vaughan",
+"s"
+],
+[
+"frank-sinatra",
+"s"
+],
+[
+"chet-baker",
+"s"
+],
+[
+"nat-king-cole",
+"s"
+],
+[
+"abbey-lincoln",
+"s"
+]
+],
+"begin": 1926,
+"type": "Person",
+"mbid": "8be0594f-8c13-46bb-ab06-f93ffba5c776"
+},
+{
+"id": "barbra-streisand",
+"name": "Barbra Streisand",
+"country": "US",
+"g": "f",
+"albums": [
+{
+"t": "The Barbra Streisand Album",
+"y": 1963
+},
+{
+"t": "People",
+"y": 1964
+},
+{
+"t": "Guilty",
+"y": 1980
+}
+],
+"subs": [
+"pop-traditionnelle-crooners"
+],
+"sim": [
+[
+"tony-bennett",
+"s"
+],
+[
+"judy-garland",
+"s"
+],
+[
+"natalie-cole",
+"s"
+],
+[
+"michael-buble",
+"s"
+],
+[
+"laufey",
+"s"
+]
+],
+"begin": 1942,
+"type": "Person",
+"mbid": "56cd15a1-0d74-438b-8244-c96ffe1cae03"
+},
+{
+"id": "judy-garland",
+"name": "Judy Garland",
+"country": "US",
+"g": "f",
+"albums": [
+{
+"t": "Judy at Carnegie Hall",
+"y": 1961,
+"k": "live"
+}
+],
+"subs": [
+"pop-traditionnelle-crooners"
+],
+"sim": [
+[
+"tony-bennett",
+"s"
+],
+[
+"barbra-streisand",
+"s"
+],
+[
+"natalie-cole",
+"s"
+],
+[
+"michael-buble",
+"s"
+],
+[
+"laufey",
+"s"
+]
+],
+"begin": 1922,
+"type": "Person",
+"mbid": "b9348d59-b91b-423f-847b-8db155a0653b"
+},
+{
+"id": "natalie-cole",
+"name": "Natalie Cole",
+"country": "US",
+"g": "f",
+"albums": [
+{
+"t": "Inseparable",
+"y": 1975
+},
+{
+"t": "Unforgettable... with Love",
+"y": 1991
+},
+{
+"t": "Take a Look",
+"y": 1993
+}
+],
+"subs": [
+"pop-traditionnelle-crooners"
+],
+"sim": [
+[
+"tony-bennett",
+"s"
+],
+[
+"barbra-streisand",
+"s"
+],
+[
+"judy-garland",
+"s"
+],
+[
+"michael-buble",
+"s"
+],
+[
+"laufey",
+"s"
+]
+],
+"begin": 1950,
+"type": "Person",
+"mbid": "eb45032c-80da-469c-be20-1d09f08ef37f"
+},
+{
+"id": "michael-buble",
+"name": "Michael Bublé",
+"country": "CA",
+"g": "",
+"albums": [
+{
+"t": "Michael Bublé",
+"y": 2003
+},
+{
+"t": "It's Time",
+"y": 2005
+},
+{
+"t": "Crazy Love",
+"y": 2009
+}
+],
+"subs": [
+"pop-traditionnelle-crooners"
+],
+"sim": [
+[
+"tony-bennett",
+"s"
+],
+[
+"barbra-streisand",
+"s"
+],
+[
+"judy-garland",
+"s"
+],
+[
+"natalie-cole",
+"s"
+],
+[
+"laufey",
+"s"
+]
+],
+"begin": 1975,
+"type": "Person",
+"mbid": "611700cf-27f0-4dc9-ae80-c513a767853e"
+},
+{
+"id": "laufey",
+"name": "Laufey",
+"country": "IS",
+"g": "f",
+"albums": [
+{
+"t": "Everything I Know About Love",
+"y": 2022
+},
+{
+"t": "Bewitched",
+"y": 2023
+},
+{
+"t": "A Matter of Time",
+"y": 2025
+}
+],
+"subs": [
+"pop-traditionnelle-crooners",
+"jazz-vocal"
+],
+"sim": [
+[
+"tony-bennett",
+"s"
+],
+[
+"nina-simone",
+"s"
+],
+[
+"dinah-washington",
+"s"
+],
+[
+"billie-holiday",
+"s"
+],
+[
+"ella-fitzgerald",
+"s"
+],
+[
+"sarah-vaughan",
+"s"
+],
+[
+"frank-sinatra",
+"s"
+],
+[
+"chet-baker",
+"s"
+],
+[
+"nat-king-cole",
+"s"
+],
+[
+"abbey-lincoln",
+"s"
+]
+],
+"begin": 1999,
+"type": "Person",
+"mbid": "21a89505-10a9-4ac0-8388-833bc07b9f86"
+},
+{
+"id": "jose-feliciano",
+"name": "José Feliciano",
+"country": "PR",
+"g": "",
+"albums": [
+{
+"t": "Feliciano!",
+"y": 1968
+},
+{
+"t": "Me Enamoré",
+"y": 1982
+}
+],
+"subs": [
+"pop-latine"
+],
+"sim": [
+[
+"natalia-lafourcade",
+"s"
+],
+[
+"julieta-venegas",
+"s"
+],
+[
+"shakira",
+"s"
+],
+[
+"selena",
+"s"
+],
+[
+"gloria-estefan",
+"s"
+],
+[
+"luis-miguel",
+"s"
+],
+[
+"juan-gabriel",
+"s"
+],
+[
+"julio-iglesias",
+"s"
+],
+[
+"rocio-durcal",
+"s"
+],
+[
+"ricky-martin",
+"s"
+]
+]
+},
+{
+"id": "jon-secada",
+"name": "Jon Secada",
+"country": "CU",
+"g": "",
+"albums": [
+{
+"t": "Jon Secada",
+"y": 1992
+},
+{
+"t": "Amor",
+"y": 1995
+}
+],
+"subs": [
+"pop-latine"
+],
+"sim": [
+[
+"natalia-lafourcade",
+"s"
+],
+[
+"julieta-venegas",
+"s"
+],
+[
+"shakira",
+"s"
+],
+[
+"selena",
+"s"
+],
+[
+"gloria-estefan",
+"s"
+],
+[
+"luis-miguel",
+"s"
+],
+[
+"juan-gabriel",
+"s"
+],
+[
+"julio-iglesias",
+"s"
+],
+[
+"rocio-durcal",
+"s"
+],
+[
+"ricky-martin",
+"s"
+]
+]
+},
+{
+"id": "juan-luis-guerra",
+"name": "Juan Luis Guerra",
+"country": "DO",
+"g": "",
+"albums": [
+{
+"t": "Ojalá Que Llueva Café",
+"y": 1989
+},
+{
+"t": "Bachata Rosa",
+"y": 1990
+},
+{
+"t": "La Llave de Mi Corazón",
+"y": 2007
+}
+],
+"subs": [
+"pop-latine"
+],
+"sim": [
+[
+"natalia-lafourcade",
+"s"
+],
+[
+"julieta-venegas",
+"s"
+],
+[
+"shakira",
+"s"
+],
+[
+"selena",
+"s"
+],
+[
+"gloria-estefan",
+"s"
+],
+[
+"luis-miguel",
+"s"
+],
+[
+"juan-gabriel",
+"s"
+],
+[
+"julio-iglesias",
+"s"
+],
+[
+"rocio-durcal",
+"s"
+],
+[
+"ricky-martin",
+"s"
+]
+],
+"begin": 1984,
+"type": "Group",
+"mbid": "1659a41f-27d3-4823-8a15-bf7cd295cf59"
+},
+{
+"id": "paul-winter",
+"name": "Paul Winter",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Icarus",
+"y": 1972
+},
+{
+"t": "Common Ground",
+"y": 1978
+},
+{
+"t": "Celtic Solstice",
+"y": 1999
+}
+],
+"subs": [
+"new-age-musiques-celtiques"
+],
+"sim": [
+[
+"dead-can-dance",
+"s"
+],
+[
+"vangelis",
+"s"
+],
+[
+"enya",
+"s"
+],
+[
+"mike-oldfield",
+"s"
+],
+[
+"clannad",
+"s"
+],
+[
+"loreena-mckennitt",
+"s"
+],
+[
+"kitaro",
+"s"
+],
+[
+"andreas-vollenweider",
+"s"
+],
+[
+"deep-forest",
+"s"
+],
+[
+"enigma",
+"s"
+]
+],
+"begin": 1939,
+"type": "Person",
+"mbid": "b5919160-3857-45a4-968c-d98859ed9411"
+},
+{
+"id": "peter-kater",
+"name": "Peter Kater",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Dancing on Water",
+"y": 2016
+},
+{
+"t": "Wings",
+"y": 2018
+}
+],
+"subs": [
+"new-age-musiques-celtiques"
+],
+"sim": [
+[
+"dead-can-dance",
+"s"
+],
+[
+"vangelis",
+"s"
+],
+[
+"enya",
+"s"
+],
+[
+"mike-oldfield",
+"s"
+],
+[
+"clannad",
+"s"
+],
+[
+"loreena-mckennitt",
+"s"
+],
+[
+"kitaro",
+"s"
+],
+[
+"andreas-vollenweider",
+"s"
+],
+[
+"deep-forest",
+"s"
+],
+[
+"enigma",
+"s"
+]
+],
+"begin": 1958,
+"type": "Person",
+"mbid": "c290c018-02c4-445f-bfca-cac9186c79d0"
+},
+{
+"id": "white-sun",
+"name": "White Sun",
+"country": "US",
+"g": "fx",
+"albums": [
+{
+"t": "White Sun II",
+"y": 2016
+},
+{
+"t": "Mystic Mirror",
+"y": 2022
+}
+],
+"subs": [
+"new-age-musiques-celtiques"
+],
+"sim": [
+[
+"dead-can-dance",
+"s"
+],
+[
+"vangelis",
+"s"
+],
+[
+"enya",
+"s"
+],
+[
+"mike-oldfield",
+"s"
+],
+[
+"clannad",
+"s"
+],
+[
+"loreena-mckennitt",
+"s"
+],
+[
+"kitaro",
+"s"
+],
+[
+"andreas-vollenweider",
+"s"
+],
+[
+"deep-forest",
+"s"
+],
+[
+"enigma",
+"s"
+]
+],
+"type": "Group",
+"mbid": "5862ea18-65a5-4254-b2b2-4c8919cf32d9"
+},
+{
+"id": "carla-patullo",
+"name": "Carla Patullo",
+"country": "US",
+"g": "f",
+"albums": [
+{
+"t": "So She Howls",
+"y": 2023
+}
+],
+"subs": [
+"new-age-musiques-celtiques"
+],
+"sim": [
+[
+"dead-can-dance",
+"s"
+],
+[
+"vangelis",
+"s"
+],
+[
+"enya",
+"s"
+],
+[
+"mike-oldfield",
+"s"
+],
+[
+"clannad",
+"s"
+],
+[
+"loreena-mckennitt",
+"s"
+],
+[
+"kitaro",
+"s"
+],
+[
+"andreas-vollenweider",
+"s"
+],
+[
+"deep-forest",
+"s"
+],
+[
+"enigma",
+"s"
+]
+],
+"type": "Person",
+"mbid": "0dabf949-2a5d-4971-b308-23899f62c84f"
+},
+{
+"id": "bruno-mars",
+"name": "Bruno Mars",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Doo-Wops & Hooligans",
+"y": 2010
+},
+{
+"t": "Unorthodox Jukebox",
+"y": 2012
+},
+{
+"t": "24K Magic",
+"y": 2016
+}
+],
+"subs": [
+"pop-2000-2025"
+],
+"sim": [
+[
+"charli-xcx",
+"s"
+],
+[
+"beyonce",
+"s"
+],
+[
+"taylor-swift",
+"s"
+],
+[
+"rihanna",
+"s"
+],
+[
+"lady-gaga",
+"s"
+],
+[
+"lorde",
+"s"
+],
+[
+"billie-eilish",
+"s"
+],
+[
+"carly-rae-jepsen",
+"s"
+],
+[
+"dua-lipa",
+"s"
+],
+[
+"ariana-grande",
+"s"
+]
+],
+"begin": 1985,
+"type": "Person",
+"mbid": "afb680f2-b6eb-4cd7-a70b-a63b25c763d5"
+},
+{
+"id": "justin-bieber",
+"name": "Justin Bieber",
+"country": "CA",
+"g": "",
+"albums": [
+{
+"t": "Purpose",
+"y": 2015
+},
+{
+"t": "Justice",
+"y": 2021
+},
+{
+"t": "Swag",
+"y": 2025
+}
+],
+"subs": [
+"pop-2000-2025"
+],
+"sim": [
+[
+"charli-xcx",
+"s"
+],
+[
+"beyonce",
+"s"
+],
+[
+"taylor-swift",
+"s"
+],
+[
+"rihanna",
+"s"
+],
+[
+"lady-gaga",
+"s"
+],
+[
+"lorde",
+"s"
+],
+[
+"billie-eilish",
+"s"
+],
+[
+"carly-rae-jepsen",
+"s"
+],
+[
+"dua-lipa",
+"s"
+],
+[
+"ariana-grande",
+"s"
+]
+],
+"begin": 1994,
+"type": "Person",
+"mbid": "e0140a67-e4d1-4f13-8a01-364355bee46e"
+},
+{
+"id": "lizzo",
+"name": "Lizzo",
+"country": "US",
+"g": "f",
+"albums": [
+{
+"t": "Cuz I Love You",
+"y": 2019
+},
+{
+"t": "Special",
+"y": 2022
+}
+],
+"subs": [
+"pop-2000-2025"
+],
+"sim": [
+[
+"charli-xcx",
+"s"
+],
+[
+"beyonce",
+"s"
+],
+[
+"taylor-swift",
+"s"
+],
+[
+"rihanna",
+"s"
+],
+[
+"lady-gaga",
+"s"
+],
+[
+"lorde",
+"s"
+],
+[
+"billie-eilish",
+"s"
+],
+[
+"carly-rae-jepsen",
+"s"
+],
+[
+"dua-lipa",
+"s"
+],
+[
+"ariana-grande",
+"s"
+]
+],
+"begin": 1988,
+"type": "Person",
+"mbid": "8fb5370b-9568-4b61-9da5-2aa12c9928db"
+},
+{
+"id": "kelly-clarkson",
+"name": "Kelly Clarkson",
+"country": "US",
+"g": "f",
+"albums": [
+{
+"t": "Breakaway",
+"y": 2004
+},
+{
+"t": "Stronger",
+"y": 2011
+}
+],
+"subs": [
+"pop-2000-2025"
+],
+"sim": [
+[
+"charli-xcx",
+"s"
+],
+[
+"beyonce",
+"s"
+],
+[
+"taylor-swift",
+"s"
+],
+[
+"rihanna",
+"s"
+],
+[
+"lady-gaga",
+"s"
+],
+[
+"lorde",
+"s"
+],
+[
+"billie-eilish",
+"s"
+],
+[
+"carly-rae-jepsen",
+"s"
+],
+[
+"dua-lipa",
+"s"
+],
+[
+"ariana-grande",
+"s"
+]
+],
+"begin": 1982,
+"type": "Person",
+"mbid": "d339efbb-77b9-4147-ba9e-59f2f24550b2"
+},
+{
+"id": "sting",
+"name": "Sting",
+"country": "GB",
+"g": "",
+"albums": [
+{
+"t": "The Dream of the Blue Turtles",
+"y": 1985
+},
+{
+"t": "...Nothing Like the Sun",
+"y": 1987
+},
+{
+"t": "Ten Summoner's Tales",
+"y": 1993
+}
+],
+"subs": [
+"singer-songwriters-pop-rock-80s-2020s"
+],
+"sim": [
+[
+"the-police",
+"e"
+],
+[
+"joni-mitchell",
+"s"
+],
+[
+"kate-bush",
+"s"
+],
+[
+"tracy-chapman",
+"s"
+],
+[
+"sheryl-crow",
+"s"
+],
+[
+"tom-waits",
+"s"
+],
+[
+"john-prine",
+"s"
+],
+[
+"suzanne-vega",
+"s"
+],
+[
+"lana-del-rey",
+"s"
+],
+[
+"beck",
+"s"
+]
+],
+"mbid": "88b65458-d329-4e44-b20c-ff119cd06feb"
+},
+{
+"id": "steve-winwood",
+"name": "Steve Winwood",
+"country": "GB",
+"g": "",
+"albums": [
+{
+"t": "Arc of a Diver",
+"y": 1980
+},
+{
+"t": "Back in the High Life",
+"y": 1986
+},
+{
+"t": "Roll with It",
+"y": 1988
+}
+],
+"subs": [
+"singer-songwriters-pop-rock-80s-2020s"
+],
+"sim": [
+[
+"joni-mitchell",
+"s"
+],
+[
+"kate-bush",
+"s"
+],
+[
+"tracy-chapman",
+"s"
+],
+[
+"sheryl-crow",
+"s"
+],
+[
+"tom-waits",
+"s"
+],
+[
+"john-prine",
+"s"
+],
+[
+"suzanne-vega",
+"s"
+],
+[
+"lana-del-rey",
+"s"
+],
+[
+"beck",
+"s"
+],
+[
+"neneh-cherry",
+"s"
+]
+],
+"begin": 1948,
+"type": "Person",
+"mbid": "885f90ef-6bd9-409a-b2df-e165e553c68e"
+},
+{
+"id": "ozomatli",
+"name": "Ozomatli",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Ozomatli",
+"y": 1998
+},
+{
+"t": "Embrace the Chaos",
+"y": 2001
+},
+{
+"t": "Street Signs",
+"y": 2004
+}
+],
+"subs": [
+"rock-latino-chicano"
+],
+"sim": [
+[
+"war",
+"s"
+],
+[
+"santana",
+"s"
+],
+[
+"los-lobos",
+"s"
+],
+[
+"malo",
+"s"
+],
+[
+"el-chicano",
+"s"
+],
+[
+"ritchie-valens",
+"s"
+]
+],
+"begin": 1996,
+"type": "Group",
+"mbid": "7e54639b-ee66-4452-a612-918d4c3c73c4"
+},
+{
+"id": "christopher-cross",
+"name": "Christopher Cross",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Christopher Cross",
+"y": 1979
+},
+{
+"t": "Another Page",
+"y": 1983
+}
+],
+"subs": [
+"soft-rock-yacht-rock"
+],
+"sim": [
+[
+"fleetwood-mac",
+"s"
+],
+[
+"steely-dan",
+"s"
+],
+[
+"elton-john",
+"s"
+],
+[
+"billy-joel",
+"s"
+],
+[
+"abba",
+"s"
+],
+[
+"the-carpenters",
+"s"
+],
+[
+"hall-oates",
+"s"
+],
+[
+"the-doobie-brothers",
+"s"
+],
+[
+"todd-rundgren",
+"s"
+],
+[
+"boz-scaggs",
+"s"
+]
+],
+"begin": 1951,
+"type": "Person",
+"mbid": "883e4ba4-8ccc-47ed-81df-df51e41792a9"
+},
+{
+"id": "chicago",
+"name": "Chicago",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Chicago Transit Authority",
+"y": 1969
+},
+{
+"t": "Chicago",
+"y": 1970
+},
+{
+"t": "Chicago X",
+"y": 1976
+}
+],
+"subs": [
+"classic-rock-americain"
+],
+"sim": [
+[
+"bruce-springsteen",
+"s"
+],
+[
+"creedence-clearwater-revival",
+"s"
+],
+[
+"tom-petty-and-the-heartbreakers",
+"s"
+],
+[
+"eagles",
+"s"
+],
+[
+"neil-young",
+"s"
+],
+[
+"the-band",
+"s"
+],
+[
+"stevie-nicks",
+"s"
+],
+[
+"pat-benatar",
+"s"
+],
+[
+"boston",
+"s"
+]
+],
+"begin": 1967,
+"type": "Group",
+"mbid": "3f5be744-e867-42fb-8913-5fd69e4099b5"
+},
+{
+"id": "cage-the-elephant",
+"name": "Cage the Elephant",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Melophobia",
+"y": 2013
+},
+{
+"t": "Tell Me I'm Pretty",
+"y": 2015
+},
+{
+"t": "Social Cues",
+"y": 2019
+}
+],
+"subs": [
+"indie-rock-2000s"
+],
+"sim": [
+[
+"arcade-fire",
+"s"
+],
+[
+"the-national",
+"s"
+],
+[
+"wilco",
+"s"
+],
+[
+"spoon",
+"s"
+],
+[
+"tv-on-the-radio",
+"s"
+],
+[
+"broken-social-scene",
+"s"
+],
+[
+"death-cab-for-cutie",
+"s"
+],
+[
+"the-shins",
+"s"
+],
+[
+"vampire-weekend",
+"s"
+],
+[
+"the-new-pornographers",
+"s"
+]
+],
+"begin": 2006,
+"type": "Group",
+"mbid": "b41b38d4-ef3e-4f37-8c75-cfe9af999696"
+},
+{
+"id": "post-malone",
+"name": "Post Malone",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Stoney",
+"y": 2016
+},
+{
+"t": "Beerbongs & Bentleys",
+"y": 2018
+},
+{
+"t": "Hollywood's Bleeding",
+"y": 2019
+}
+],
+"subs": [
+"hip-hop-mainstream-2000-2020"
+],
+"sim": [
+[
+"jay-z",
+"s"
+],
+[
+"missy-elliott",
+"s"
+],
+[
+"kanye-west",
+"s"
+],
+[
+"eminem",
+"s"
+],
+[
+"kendrick-lamar",
+"s"
+],
+[
+"drake",
+"s"
+],
+[
+"j-cole",
+"s"
+],
+[
+"50-cent",
+"s"
+],
+[
+"lupe-fiasco",
+"s"
+],
+[
+"childish-gambino",
+"s"
+]
+],
+"begin": 1995,
+"type": "Person",
+"mbid": "b1e26560-60e5-4236-bbdb-9aa5a8d5ee19"
+},
+{
+"id": "john-legend",
+"name": "John Legend",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Get Lifted",
+"y": 2004
+},
+{
+"t": "Once Again",
+"y": 2006
+},
+{
+"t": "Bigger Love",
+"y": 2020
+}
+],
+"subs": [
+"r-b-2000s"
+],
+"sim": [
+[
+"brandy",
+"s"
+],
+[
+"usher",
+"s"
+],
+[
+"alicia-keys",
+"s"
+],
+[
+"beyonce",
+"s"
+],
+[
+"kelis",
+"s"
+],
+[
+"janelle-monae",
+"s"
+],
+[
+"ciara",
+"s"
+],
+[
+"amerie",
+"s"
+],
+[
+"keyshia-cole",
+"s"
+],
+[
+"ne-yo",
+"s"
+]
+],
+"begin": 1978,
+"type": "Person",
+"mbid": "75a72702-a5ef-4513-bca5-c5b944903546"
+},
+{
+"id": "chris-brown",
+"name": "Chris Brown",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Chris Brown",
+"y": 2005
+},
+{
+"t": "F.A.M.E.",
+"y": 2011
+},
+{
+"t": "11:11",
+"y": 2023
+}
+],
+"subs": [
+"r-b-2000s"
+],
+"sim": [
+[
+"brandy",
+"s"
+],
+[
+"usher",
+"s"
+],
+[
+"alicia-keys",
+"s"
+],
+[
+"beyonce",
+"s"
+],
+[
+"kelis",
+"s"
+],
+[
+"janelle-monae",
+"s"
+],
+[
+"ciara",
+"s"
+],
+[
+"amerie",
+"s"
+],
+[
+"keyshia-cole",
+"s"
+],
+[
+"ne-yo",
+"s"
+]
+],
+"begin": 1989,
+"type": "Person",
+"mbid": "c234fa42-e6a6-443e-937e-2f4b073538a3"
+},
+{
+"id": "dianne-reeves",
+"name": "Dianne Reeves",
+"country": "US",
+"g": "f",
+"albums": [
+{
+"t": "The Calling",
+"y": 2001
+},
+{
+"t": "A Little Moonlight",
+"y": 2003
+},
+{
+"t": "Beautiful Life",
+"y": 2014
+}
+],
+"subs": [
+"jazz-vocal"
+],
+"sim": [
+[
+"nina-simone",
+"s"
+],
+[
+"dinah-washington",
+"s"
+],
+[
+"billie-holiday",
+"s"
+],
+[
+"ella-fitzgerald",
+"s"
+],
+[
+"sarah-vaughan",
+"s"
+],
+[
+"frank-sinatra",
+"s"
+],
+[
+"chet-baker",
+"s"
+],
+[
+"nat-king-cole",
+"s"
+],
+[
+"abbey-lincoln",
+"s"
+],
+[
+"betty-carter",
+"s"
+]
+],
+"begin": 1956,
+"type": "Person",
+"mbid": "069c1f30-fd2a-4342-924a-cca7c605807f"
+},
+{
+"id": "al-jarreau",
+"name": "Al Jarreau",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Look to the Rainbow",
+"y": 1977
+},
+{
+"t": "All Fly Home",
+"y": 1978
+},
+{
+"t": "Breakin' Away",
+"y": 1981
+}
+],
+"subs": [
+"jazz-vocal"
+],
+"sim": [
+[
+"nina-simone",
+"s"
+],
+[
+"dinah-washington",
+"s"
+],
+[
+"billie-holiday",
+"s"
+],
+[
+"ella-fitzgerald",
+"s"
+],
+[
+"sarah-vaughan",
+"s"
+],
+[
+"frank-sinatra",
+"s"
+],
+[
+"chet-baker",
+"s"
+],
+[
+"nat-king-cole",
+"s"
+],
+[
+"abbey-lincoln",
+"s"
+],
+[
+"betty-carter",
+"s"
+]
+],
+"begin": 1940,
+"type": "Person",
+"mbid": "3e54ba8b-f4cc-4192-9813-890d570e2b7a"
+},
+{
+"id": "diana-krall",
+"name": "Diana Krall",
+"country": "CA",
+"g": "f",
+"albums": [
+{
+"t": "When I Look in Your Eyes",
+"y": 1999
+},
+{
+"t": "The Look of Love",
+"y": 2001
+},
+{
+"t": "Live in Paris",
+"y": 2002,
+"k": "live"
+}
+],
+"subs": [
+"jazz-vocal"
+],
+"sim": [
+[
+"nina-simone",
+"s"
+],
+[
+"dinah-washington",
+"s"
+],
+[
+"billie-holiday",
+"s"
+],
+[
+"ella-fitzgerald",
+"s"
+],
+[
+"sarah-vaughan",
+"s"
+],
+[
+"frank-sinatra",
+"s"
+],
+[
+"chet-baker",
+"s"
+],
+[
+"nat-king-cole",
+"s"
+],
+[
+"abbey-lincoln",
+"s"
+],
+[
+"betty-carter",
+"s"
+]
+],
+"begin": 1964,
+"type": "Person",
+"mbid": "67d2cb7a-9ddb-4a7f-82bf-5a2d1a038e98"
+},
+{
+"id": "cassandra-wilson",
+"name": "Cassandra Wilson",
+"country": "US",
+"g": "f",
+"albums": [
+{
+"t": "Blue Light 'til Dawn",
+"y": 1993
+},
+{
+"t": "New Moon Daughter",
+"y": 1995
+},
+{
+"t": "Loverly",
+"y": 2008
+}
+],
+"subs": [
+"jazz-vocal"
+],
+"sim": [
+[
+"nina-simone",
+"s"
+],
+[
+"dinah-washington",
+"s"
+],
+[
+"billie-holiday",
+"s"
+],
+[
+"ella-fitzgerald",
+"s"
+],
+[
+"sarah-vaughan",
+"s"
+],
+[
+"frank-sinatra",
+"s"
+],
+[
+"chet-baker",
+"s"
+],
+[
+"nat-king-cole",
+"s"
+],
+[
+"abbey-lincoln",
+"s"
+],
+[
+"betty-carter",
+"s"
+]
+],
+"begin": 1955,
+"type": "Person",
+"mbid": "eb6595d3-e559-4bcc-a516-843bfdba82e9"
+},
+{
+"id": "dee-dee-bridgewater",
+"name": "Dee Dee Bridgewater",
+"country": "US",
+"g": "f",
+"albums": [
+{
+"t": "Dear Ella",
+"y": 1997
+},
+{
+"t": "Eleanora Fagan (1915–1959): To Billie with Love from Dee Dee",
+"y": 2010
+}
+],
+"subs": [
+"jazz-vocal"
+],
+"sim": [
+[
+"nina-simone",
+"s"
+],
+[
+"dinah-washington",
+"s"
+],
+[
+"billie-holiday",
+"s"
+],
+[
+"ella-fitzgerald",
+"s"
+],
+[
+"sarah-vaughan",
+"s"
+],
+[
+"frank-sinatra",
+"s"
+],
+[
+"chet-baker",
+"s"
+],
+[
+"nat-king-cole",
+"s"
+],
+[
+"abbey-lincoln",
+"s"
+],
+[
+"betty-carter",
+"s"
+]
+],
+"begin": 1950,
+"type": "Person",
+"mbid": "43826bcf-2c17-4bf5-92cf-671c184e215f"
+},
+{
+"id": "kurt-elling",
+"name": "Kurt Elling",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "The Messenger",
+"y": 1997
+},
+{
+"t": "Dedicated to You",
+"y": 2009
+},
+{
+"t": "Secrets Are the Best Stories",
+"y": 2020
+}
+],
+"subs": [
+"jazz-vocal"
+],
+"sim": [
+[
+"nina-simone",
+"s"
+],
+[
+"dinah-washington",
+"s"
+],
+[
+"billie-holiday",
+"s"
+],
+[
+"ella-fitzgerald",
+"s"
+],
+[
+"sarah-vaughan",
+"s"
+],
+[
+"frank-sinatra",
+"s"
+],
+[
+"chet-baker",
+"s"
+],
+[
+"nat-king-cole",
+"s"
+],
+[
+"abbey-lincoln",
+"s"
+],
+[
+"betty-carter",
+"s"
+]
+],
+"begin": 1967,
+"type": "Person",
+"mbid": "4d39b9be-128d-49a4-a1d3-52727c496343"
+},
+{
+"id": "nancy-wilson",
+"name": "Nancy Wilson",
+"country": "US",
+"g": "f",
+"albums": [
+{
+"t": "How Glad I Am",
+"y": 1964
+},
+{
+"t": "R.S.V.P. (Rare Songs, Very Personal)",
+"y": 2004
+},
+{
+"t": "Turned to Blue",
+"y": 2006
+}
+],
+"subs": [
+"jazz-vocal"
+],
+"sim": [
+[
+"nina-simone",
+"s"
+],
+[
+"dinah-washington",
+"s"
+],
+[
+"billie-holiday",
+"s"
+],
+[
+"ella-fitzgerald",
+"s"
+],
+[
+"sarah-vaughan",
+"s"
+],
+[
+"frank-sinatra",
+"s"
+],
+[
+"chet-baker",
+"s"
+],
+[
+"nat-king-cole",
+"s"
+],
+[
+"abbey-lincoln",
+"s"
+],
+[
+"betty-carter",
+"s"
+]
+],
+"begin": 1937,
+"type": "Person",
+"mbid": "f597eafc-4dc5-4bc4-a019-a5035a3c8502"
+},
+{
+"id": "gregory-porter",
+"name": "Gregory Porter",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Water",
+"y": 2010
+},
+{
+"t": "Liquid Spirit",
+"y": 2013
+},
+{
+"t": "Take Me to the Alley",
+"y": 2016
+}
+],
+"subs": [
+"jazz-vocal"
+],
+"sim": [
+[
+"nina-simone",
+"s"
+],
+[
+"dinah-washington",
+"s"
+],
+[
+"billie-holiday",
+"s"
+],
+[
+"ella-fitzgerald",
+"s"
+],
+[
+"sarah-vaughan",
+"s"
+],
+[
+"frank-sinatra",
+"s"
+],
+[
+"chet-baker",
+"s"
+],
+[
+"nat-king-cole",
+"s"
+],
+[
+"abbey-lincoln",
+"s"
+],
+[
+"betty-carter",
+"s"
+]
+],
+"begin": 1971,
+"type": "Person",
+"mbid": "7ac1e33f-0cdf-4e81-b914-41830700d746"
+},
+{
+"id": "al-hirt",
+"name": "Al Hirt",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Honey in the Horn",
+"y": 1963
+},
+{
+"t": "Cotton Candy",
+"y": 1964
+}
+],
+"subs": [
+"jazz-nouvelle-orleans-swing"
+],
+"sim": [
+[
+"louis-armstrong",
+"s"
+],
+[
+"duke-ellington",
+"s"
+],
+[
+"count-basie",
+"s"
+],
+[
+"benny-goodman",
+"s"
+],
+[
+"sidney-bechet",
+"s"
+],
+[
+"jelly-roll-morton",
+"s"
+],
+[
+"fats-waller",
+"s"
+],
+[
+"mary-lou-williams",
+"s"
+],
+[
+"the-boswell-sisters",
+"s"
+],
+[
+"woody-herman",
+"s"
+]
+],
+"begin": 1922,
+"type": "Person",
+"mbid": "d14ab1ae-0400-4345-9f5b-6083110a5c7a"
+},
+{
+"id": "woody-herman",
+"name": "Woody Herman",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Encore",
+"y": 1963
+},
+{
+"t": "Giant Steps",
+"y": 1973
+}
+],
+"subs": [
+"jazz-nouvelle-orleans-swing"
+],
+"sim": [
+[
+"louis-armstrong",
+"s"
+],
+[
+"duke-ellington",
+"s"
+],
+[
+"count-basie",
+"s"
+],
+[
+"benny-goodman",
+"s"
+],
+[
+"sidney-bechet",
+"s"
+],
+[
+"jelly-roll-morton",
+"s"
+],
+[
+"fats-waller",
+"s"
+],
+[
+"mary-lou-williams",
+"s"
+],
+[
+"the-boswell-sisters",
+"s"
+],
+[
+"al-hirt",
+"s"
+]
+],
+"begin": 1913,
+"type": "Person",
+"mbid": "73bb2ece-7ef7-4ee9-b3a0-bffe0b481bb0"
+},
+{
+"id": "phil-woods",
+"name": "Phil Woods",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Alive and Well in Paris",
+"y": 1968
+},
+{
+"t": "Live from the Showboat",
+"y": 1977,
+"k": "live"
+}
+],
+"subs": [
+"bebop"
+],
+"sim": [
+[
+"charlie-parker",
+"s"
+],
+[
+"dizzy-gillespie",
+"s"
+],
+[
+"thelonious-monk",
+"s"
+],
+[
+"bud-powell",
+"s"
+],
+[
+"max-roach",
+"s"
+],
+[
+"fats-navarro",
+"s"
+],
+[
+"dexter-gordon",
+"s"
+]
+],
+"begin": 1931,
+"type": "Person",
+"mbid": "df555225-0856-4cd9-ae46-b4734ee1418d"
+},
+{
+"id": "quincy-jones",
+"name": "Quincy Jones",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Walking in Space",
+"y": 1969
+},
+{
+"t": "Body Heat",
+"y": 1974
+},
+{
+"t": "The Dude",
+"y": 1981
+}
+],
+"subs": [
+"soul-jazz-jazz-funk"
+],
+"sim": [
+[
+"jimmy-smith",
+"s"
+],
+[
+"grant-green",
+"s"
+],
+[
+"roy-ayers",
+"s"
+],
+[
+"donald-byrd",
+"s"
+],
+[
+"rahsaan-roland-kirk",
+"s"
+],
+[
+"lou-donaldson",
+"s"
+],
+[
+"ramsey-lewis",
+"s"
+],
+[
+"les-mccann-eddie-harris",
+"s"
+],
+[
+"david-axelrod",
+"s"
+],
+[
+"shirley-scott",
+"s"
+]
+],
+"begin": 1933,
+"type": "Person",
+"mbid": "5803c81e-739a-4057-9a5c-cf84e55db630"
+},
+{
+"id": "wes-montgomery",
+"name": "Wes Montgomery",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "The Incredible Jazz Guitar of Wes Montgomery",
+"y": 1960
+},
+{
+"t": "Smokin' at the Half Note",
+"y": 1965
+},
+{
+"t": "Goin' Out of My Head",
+"y": 1965
+}
+],
+"subs": [
+"soul-jazz-jazz-funk"
+],
+"sim": [
+[
+"jimmy-smith",
+"s"
+],
+[
+"grant-green",
+"s"
+],
+[
+"roy-ayers",
+"s"
+],
+[
+"donald-byrd",
+"s"
+],
+[
+"rahsaan-roland-kirk",
+"s"
+],
+[
+"lou-donaldson",
+"s"
+],
+[
+"ramsey-lewis",
+"s"
+],
+[
+"les-mccann-eddie-harris",
+"s"
+],
+[
+"david-axelrod",
+"s"
+],
+[
+"shirley-scott",
+"s"
+]
+],
+"begin": 1923,
+"type": "Person",
+"mbid": "663f8232-8c46-4851-803f-a91d31593b14"
+},
+{
+"id": "chick-corea",
+"name": "Chick Corea",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Now He Sings, Now He Sobs",
+"y": 1968
+},
+{
+"t": "The Leprechaun",
+"y": 1976
+},
+{
+"t": "My Spanish Heart",
+"y": 1976
+}
+],
+"subs": [
+"jazz-fusion"
+],
+"sim": [
+[
+"return-to-forever",
+"es"
+],
+[
+"miles-davis",
+"s"
+],
+[
+"herbie-hancock",
+"s"
+],
+[
+"weather-report",
+"s"
+],
+[
+"mahavishnu-orchestra",
+"s"
+],
+[
+"jaco-pastorius",
+"s"
+],
+[
+"the-tony-williams-lifetime",
+"s"
+],
+[
+"flora-purim",
+"s"
+],
+[
+"billy-cobham",
+"s"
+],
+[
+"roy-ayers",
+"s"
+]
+],
+"begin": 1941,
+"type": "Person",
+"mbid": "8446fcca-109e-4c6d-a2ff-5a269b32b4c2"
+},
+{
+"id": "blood-sweat-tears",
+"name": "Blood, Sweat & Tears",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Child Is Father to the Man",
+"y": 1968
+},
+{
+"t": "Blood, Sweat & Tears",
+"y": 1968
+}
+],
+"subs": [
+"jazz-fusion"
+],
+"sim": [
+[
+"miles-davis",
+"s"
+],
+[
+"herbie-hancock",
+"s"
+],
+[
+"weather-report",
+"s"
+],
+[
+"mahavishnu-orchestra",
+"s"
+],
+[
+"return-to-forever",
+"s"
+],
+[
+"jaco-pastorius",
+"s"
+],
+[
+"the-tony-williams-lifetime",
+"s"
+],
+[
+"flora-purim",
+"s"
+],
+[
+"billy-cobham",
+"s"
+],
+[
+"roy-ayers",
+"s"
+]
+],
+"begin": 1967,
+"type": "Group",
+"mbid": "f81d592c-993f-4693-b53a-57db5a6257b9"
+},
+{
+"id": "larry-carlton",
+"name": "Larry Carlton",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Larry Carlton",
+"y": 1978
+},
+{
+"t": "Sleepwalk",
+"y": 1982
+}
+],
+"subs": [
+"jazz-fusion"
+],
+"sim": [
+[
+"miles-davis",
+"s"
+],
+[
+"herbie-hancock",
+"s"
+],
+[
+"weather-report",
+"s"
+],
+[
+"mahavishnu-orchestra",
+"s"
+],
+[
+"return-to-forever",
+"s"
+],
+[
+"jaco-pastorius",
+"s"
+],
+[
+"the-tony-williams-lifetime",
+"s"
+],
+[
+"flora-purim",
+"s"
+],
+[
+"billy-cobham",
+"s"
+],
+[
+"roy-ayers",
+"s"
+]
+],
+"begin": 1948,
+"type": "Person",
+"mbid": "f1f81989-dfa9-4bd3-805e-dcf3900c43e3"
+},
+{
+"id": "john-scofield",
+"name": "John Scofield",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "A Go Go",
+"y": 1998
+},
+{
+"t": "Country for Old Men",
+"y": 2016
+}
+],
+"subs": [
+"jazz-fusion"
+],
+"sim": [
+[
+"miles-davis",
+"s"
+],
+[
+"herbie-hancock",
+"s"
+],
+[
+"weather-report",
+"s"
+],
+[
+"mahavishnu-orchestra",
+"s"
+],
+[
+"return-to-forever",
+"s"
+],
+[
+"jaco-pastorius",
+"s"
+],
+[
+"the-tony-williams-lifetime",
+"s"
+],
+[
+"flora-purim",
+"s"
+],
+[
+"billy-cobham",
+"s"
+],
+[
+"roy-ayers",
+"s"
+]
+],
+"begin": 1951,
+"type": "Person",
+"mbid": "cbfd7f01-87c3-44bf-a3a2-fe4dbff20ad2"
+},
+{
+"id": "randy-brecker",
+"name": "Randy Brecker",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Score",
+"y": 1969
+},
+{
+"t": "Some Skunk Funk",
+"y": 2005,
+"k": "live"
+}
+],
+"subs": [
+"jazz-fusion"
+],
+"sim": [
+[
+"miles-davis",
+"s"
+],
+[
+"herbie-hancock",
+"s"
+],
+[
+"weather-report",
+"s"
+],
+[
+"mahavishnu-orchestra",
+"s"
+],
+[
+"return-to-forever",
+"s"
+],
+[
+"jaco-pastorius",
+"s"
+],
+[
+"the-tony-williams-lifetime",
+"s"
+],
+[
+"flora-purim",
+"s"
+],
+[
+"billy-cobham",
+"s"
+],
+[
+"roy-ayers",
+"s"
+]
+],
+"begin": 1945,
+"type": "Person",
+"mbid": "4244b5b1-9528-4f20-94cf-f2134e09b068"
+},
+{
+"id": "michael-brecker",
+"name": "Michael Brecker",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Michael Brecker",
+"y": 1987
+},
+{
+"t": "Tales from the Hudson",
+"y": 1996
+},
+{
+"t": "Pilgrimage",
+"y": 2007
+}
+],
+"subs": [
+"jazz-modal-post-bop"
+],
+"sim": [
+[
+"john-coltrane",
+"s"
+],
+[
+"wayne-shorter",
+"s"
+],
+[
+"herbie-hancock",
+"s"
+],
+[
+"mccoy-tyner",
+"s"
+],
+[
+"eric-dolphy",
+"s"
+],
+[
+"andrew-hill",
+"s"
+],
+[
+"bobby-hutcherson",
+"s"
+],
+[
+"joe-henderson",
+"s"
+],
+[
+"freddie-hubbard",
+"s"
+],
+[
+"branford-marsalis",
+"s"
+]
+],
+"begin": 1949,
+"type": "Person",
+"mbid": "795058e7-927e-4fcd-a5a0-f57c2fe9d3d1"
+},
+{
+"id": "branford-marsalis",
+"name": "Branford Marsalis",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Trio Jeepy",
+"y": 1989
+},
+{
+"t": "I Heard You Twice the First Time",
+"y": 1992
+},
+{
+"t": "Contemporary Jazz",
+"y": 2000
+}
+],
+"subs": [
+"jazz-modal-post-bop"
+],
+"sim": [
+[
+"john-coltrane",
+"s"
+],
+[
+"wayne-shorter",
+"s"
+],
+[
+"herbie-hancock",
+"s"
+],
+[
+"mccoy-tyner",
+"s"
+],
+[
+"eric-dolphy",
+"s"
+],
+[
+"andrew-hill",
+"s"
+],
+[
+"bobby-hutcherson",
+"s"
+],
+[
+"joe-henderson",
+"s"
+],
+[
+"freddie-hubbard",
+"s"
+],
+[
+"michael-brecker",
+"s"
+]
+],
+"begin": 1960,
+"type": "Person",
+"mbid": "fd9cdeb8-5436-46a7-8e17-4ee900219246"
+},
+{
+"id": "charlie-haden",
+"name": "Charlie Haden",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Liberation Music Orchestra",
+"y": 1970
+},
+{
+"t": "Nocturne",
+"y": 2001
+},
+{
+"t": "Land of the Sun",
+"y": 2004
+}
+],
+"subs": [
+"free-jazz"
+],
+"sim": [
+[
+"pharoah-sanders",
+"s"
+],
+[
+"ornette-coleman",
+"s"
+],
+[
+"albert-ayler",
+"s"
+],
+[
+"cecil-taylor",
+"s"
+],
+[
+"archie-shepp",
+"s"
+],
+[
+"art-ensemble-of-chicago",
+"s"
+],
+[
+"peter-brotzmann",
+"s"
+],
+[
+"irene-schweizer",
+"s"
+],
+[
+"marilyn-crispell",
+"s"
+],
+[
+"matana-roberts",
+"s"
+]
+],
+"begin": 1937,
+"type": "Person",
+"mbid": "1f0cdc02-c8d5-4228-8227-37ec0c289b48"
+},
+{
+"id": "dave-holland",
+"name": "Dave Holland",
+"country": "GB",
+"g": "",
+"albums": [
+{
+"t": "Conference of the Birds",
+"y": 1973
+},
+{
+"t": "What Goes Around",
+"y": 2002
+},
+{
+"t": "Overtime",
+"y": 2005
+}
+],
+"subs": [
+"jazz-europeen-ecm"
+],
+"sim": [
+[
+"keith-jarrett",
+"s"
+],
+[
+"jan-garbarek",
+"s"
+],
+[
+"pat-metheny",
+"s"
+],
+[
+"esbjorn-svensson-trio",
+"s"
+],
+[
+"tomasz-stanko",
+"s"
+],
+[
+"carla-bley",
+"s"
+],
+[
+"nils-petter-molvr",
+"s"
+],
+[
+"anouar-brahem",
+"s"
+],
+[
+"michel-petrucciani",
+"s"
+],
+[
+"avishai-cohen",
+"s"
+]
+],
+"begin": 1946,
+"type": "Person",
+"mbid": "7ea233ad-c340-4f62-8678-dbad528aa58e"
+},
+{
+"id": "jon-batiste",
+"name": "Jon Batiste",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Hollywood Africans",
+"y": 2018
+},
+{
+"t": "We Are",
+"y": 2021
+},
+{
+"t": "World Music Radio",
+"y": 2023
+}
+],
+"subs": [
+"jazz-contemporain-americain"
+],
+"sim": [
+[
+"esperanza-spalding",
+"s"
+],
+[
+"robert-glasper",
+"s"
+],
+[
+"cecile-mclorin-salvant",
+"s"
+],
+[
+"makaya-mccraven",
+"s"
+],
+[
+"mary-halvorson",
+"s"
+],
+[
+"brad-mehldau",
+"s"
+],
+[
+"ambrose-akinmusire",
+"s"
+],
+[
+"christian-scott-atunde-adjuah",
+"s"
+],
+[
+"thundercat",
+"s"
+],
+[
+"brittany-howard",
+"s"
+]
+],
+"begin": 1986,
+"type": "Person",
+"mbid": "a2a72dba-3a08-43c4-859c-4c7f5fcc9599"
+},
+{
+"id": "snarky-puppy",
+"name": "Snarky Puppy",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "We Like It Here",
+"y": 2014
+},
+{
+"t": "Sylva",
+"y": 2015
+},
+{
+"t": "Culcha Vulcha",
+"y": 2016
+}
+],
+"subs": [
+"jazz-contemporain-americain"
+],
+"sim": [
+[
+"esperanza-spalding",
+"s"
+],
+[
+"robert-glasper",
+"s"
+],
+[
+"cecile-mclorin-salvant",
+"s"
+],
+[
+"makaya-mccraven",
+"s"
+],
+[
+"mary-halvorson",
+"s"
+],
+[
+"brad-mehldau",
+"s"
+],
+[
+"ambrose-akinmusire",
+"s"
+],
+[
+"christian-scott-atunde-adjuah",
+"s"
+],
+[
+"thundercat",
+"s"
+],
+[
+"brittany-howard",
+"s"
+]
+],
+"begin": 2004,
+"type": "Group",
+"mbid": "fe85367e-4036-43c1-874b-b91af81cb4f3"
+},
+{
+"id": "christian-mcbride",
+"name": "Christian McBride",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Gettin' to It",
+"y": 1995
+},
+{
+"t": "The Good Feeling",
+"y": 2011
+},
+{
+"t": "Bringin' It",
+"y": 2017
+}
+],
+"subs": [
+"jazz-contemporain-americain"
+],
+"sim": [
+[
+"esperanza-spalding",
+"s"
+],
+[
+"robert-glasper",
+"s"
+],
+[
+"cecile-mclorin-salvant",
+"s"
+],
+[
+"makaya-mccraven",
+"s"
+],
+[
+"mary-halvorson",
+"s"
+],
+[
+"brad-mehldau",
+"s"
+],
+[
+"ambrose-akinmusire",
+"s"
+],
+[
+"christian-scott-atunde-adjuah",
+"s"
+],
+[
+"thundercat",
+"s"
+],
+[
+"brittany-howard",
+"s"
+]
+],
+"begin": 1972,
+"type": "Person",
+"mbid": "6035000d-b53b-4b01-b5a0-a7572c34e806"
+},
+{
+"id": "maria-schneider",
+"name": "Maria Schneider",
+"country": "US",
+"g": "f",
+"albums": [
+{
+"t": "Concert in the Garden",
+"y": 2004
+},
+{
+"t": "The Thompson Fields",
+"y": 2015
+},
+{
+"t": "Data Lords",
+"y": 2020
+}
+],
+"subs": [
+"jazz-contemporain-americain"
+],
+"sim": [
+[
+"esperanza-spalding",
+"s"
+],
+[
+"robert-glasper",
+"s"
+],
+[
+"cecile-mclorin-salvant",
+"s"
+],
+[
+"makaya-mccraven",
+"s"
+],
+[
+"mary-halvorson",
+"s"
+],
+[
+"brad-mehldau",
+"s"
+],
+[
+"ambrose-akinmusire",
+"s"
+],
+[
+"christian-scott-atunde-adjuah",
+"s"
+],
+[
+"thundercat",
+"s"
+],
+[
+"brittany-howard",
+"s"
+]
+],
+"begin": 1960,
+"type": "Person",
+"mbid": "a0eb374d-ce13-4900-b8aa-a25fde420355"
+},
+{
+"id": "terri-lyne-carrington",
+"name": "Terri Lyne Carrington",
+"country": "US",
+"g": "f",
+"albums": [
+{
+"t": "The Mosaic Project",
+"y": 2011
+},
+{
+"t": "Money Jungle: Provocative in Blue",
+"y": 2013
+},
+{
+"t": "New Standards Vol. 1",
+"y": 2022
+}
+],
+"subs": [
+"jazz-contemporain-americain"
+],
+"sim": [
+[
+"esperanza-spalding",
+"s"
+],
+[
+"robert-glasper",
+"s"
+],
+[
+"cecile-mclorin-salvant",
+"s"
+],
+[
+"makaya-mccraven",
+"s"
+],
+[
+"mary-halvorson",
+"s"
+],
+[
+"brad-mehldau",
+"s"
+],
+[
+"ambrose-akinmusire",
+"s"
+],
+[
+"christian-scott-atunde-adjuah",
+"s"
+],
+[
+"thundercat",
+"s"
+],
+[
+"brittany-howard",
+"s"
+]
+],
+"begin": 1965,
+"type": "Person",
+"mbid": "7062af1b-b491-40a2-9d82-77dd63a33dcb"
+},
+{
+"id": "billy-childs",
+"name": "Billy Childs",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Rebirth",
+"y": 2017
+},
+{
+"t": "The Winds of Change",
+"y": 2023
+}
+],
+"subs": [
+"jazz-contemporain-americain"
+],
+"sim": [
+[
+"esperanza-spalding",
+"s"
+],
+[
+"robert-glasper",
+"s"
+],
+[
+"cecile-mclorin-salvant",
+"s"
+],
+[
+"makaya-mccraven",
+"s"
+],
+[
+"mary-halvorson",
+"s"
+],
+[
+"brad-mehldau",
+"s"
+],
+[
+"ambrose-akinmusire",
+"s"
+],
+[
+"christian-scott-atunde-adjuah",
+"s"
+],
+[
+"thundercat",
+"s"
+],
+[
+"brittany-howard",
+"s"
+]
+],
+"begin": 1957,
+"type": "Person",
+"mbid": "aebcefdb-3faa-426d-9539-114ab4255ab1"
+},
+{
+"id": "taylor-eigsti",
+"name": "Taylor Eigsti",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Tree Falls",
+"y": 2021
+},
+{
+"t": "Plot Armor",
+"y": 2024
+}
+],
+"subs": [
+"jazz-contemporain-americain"
+],
+"sim": [
+[
+"esperanza-spalding",
+"s"
+],
+[
+"robert-glasper",
+"s"
+],
+[
+"cecile-mclorin-salvant",
+"s"
+],
+[
+"makaya-mccraven",
+"s"
+],
+[
+"mary-halvorson",
+"s"
+],
+[
+"brad-mehldau",
+"s"
+],
+[
+"ambrose-akinmusire",
+"s"
+],
+[
+"christian-scott-atunde-adjuah",
+"s"
+],
+[
+"thundercat",
+"s"
+],
+[
+"brittany-howard",
+"s"
+]
+],
+"begin": 1984,
+"type": "Person",
+"mbid": "8761d124-4a19-4db3-811c-b257d873981f"
+},
+{
+"id": "keb-mo",
+"name": "Keb' Mo'",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Keb' Mo'",
+"y": 1994
+},
+{
+"t": "Just Like You",
+"y": 1996
+},
+{
+"t": "Slow Down",
+"y": 1998
+}
+],
+"subs": [
+"blues-electrique-texas-memphis-west-coast"
+],
+"sim": [
+[
+"b-b-king",
+"s"
+],
+[
+"albert-king",
+"s"
+],
+[
+"freddie-king",
+"s"
+],
+[
+"t-bone-walker",
+"s"
+],
+[
+"john-lee-hooker",
+"s"
+],
+[
+"lightnin-hopkins",
+"s"
+],
+[
+"albert-collins",
+"s"
+],
+[
+"jimmy-reed",
+"s"
+],
+[
+"big-joe-turner",
+"s"
+],
+[
+"taj-mahal",
+"s"
+]
+],
+"begin": 1951,
+"type": "Person",
+"mbid": "280ddd36-ac7d-4446-8689-a548d6f3458e"
+},
+{
+"id": "taj-mahal",
+"name": "Taj Mahal",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Taj Mahal",
+"y": 1968
+},
+{
+"t": "The Natch'l Blues",
+"y": 1968
+},
+{
+"t": "Giant Step/De Ole Folks at Home",
+"y": 1969
+}
+],
+"subs": [
+"blues-electrique-texas-memphis-west-coast"
+],
+"sim": [
+[
+"b-b-king",
+"s"
+],
+[
+"albert-king",
+"s"
+],
+[
+"freddie-king",
+"s"
+],
+[
+"t-bone-walker",
+"s"
+],
+[
+"john-lee-hooker",
+"s"
+],
+[
+"lightnin-hopkins",
+"s"
+],
+[
+"albert-collins",
+"s"
+],
+[
+"jimmy-reed",
+"s"
+],
+[
+"big-joe-turner",
+"s"
+],
+[
+"keb-mo",
+"s"
+]
+],
+"begin": 1942,
+"type": "Person",
+"mbid": "4f48167c-29b8-4bde-a749-6803ce0a3922"
+},
+{
+"id": "robert-cray",
+"name": "Robert Cray",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Bad Influence",
+"y": 1983
+},
+{
+"t": "Strong Persuader",
+"y": 1986
+},
+{
+"t": "Don't Be Afraid of the Dark",
+"y": 1988
+}
+],
+"subs": [
+"blues-electrique-texas-memphis-west-coast"
+],
+"sim": [
+[
+"b-b-king",
+"s"
+],
+[
+"albert-king",
+"s"
+],
+[
+"freddie-king",
+"s"
+],
+[
+"t-bone-walker",
+"s"
+],
+[
+"john-lee-hooker",
+"s"
+],
+[
+"lightnin-hopkins",
+"s"
+],
+[
+"albert-collins",
+"s"
+],
+[
+"jimmy-reed",
+"s"
+],
+[
+"big-joe-turner",
+"s"
+],
+[
+"keb-mo",
+"s"
+]
+],
+"begin": 1953,
+"type": "Person",
+"mbid": "7112c4bc-5b15-4180-bfd5-2ca76745e87c"
+},
+{
+"id": "delbert-mcclinton",
+"name": "Delbert McClinton",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Nothing Personal",
+"y": 2001
+},
+{
+"t": "Cost of Living",
+"y": 2005
+}
+],
+"subs": [
+"blues-electrique-texas-memphis-west-coast"
+],
+"sim": [
+[
+"b-b-king",
+"s"
+],
+[
+"albert-king",
+"s"
+],
+[
+"freddie-king",
+"s"
+],
+[
+"t-bone-walker",
+"s"
+],
+[
+"john-lee-hooker",
+"s"
+],
+[
+"lightnin-hopkins",
+"s"
+],
+[
+"albert-collins",
+"s"
+],
+[
+"jimmy-reed",
+"s"
+],
+[
+"big-joe-turner",
+"s"
+],
+[
+"keb-mo",
+"s"
+]
+],
+"begin": 1940,
+"type": "Person",
+"mbid": "d0a2f884-96a6-4f21-9f20-0893fd34a55a"
+},
+{
+"id": "bobby-rush",
+"name": "Bobby Rush",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Porcupine Meat",
+"y": 2016
+},
+{
+"t": "Rawer than Raw",
+"y": 2020
+}
+],
+"subs": [
+"blues-electrique-texas-memphis-west-coast"
+],
+"sim": [
+[
+"b-b-king",
+"s"
+],
+[
+"albert-king",
+"s"
+],
+[
+"freddie-king",
+"s"
+],
+[
+"t-bone-walker",
+"s"
+],
+[
+"john-lee-hooker",
+"s"
+],
+[
+"lightnin-hopkins",
+"s"
+],
+[
+"albert-collins",
+"s"
+],
+[
+"jimmy-reed",
+"s"
+],
+[
+"big-joe-turner",
+"s"
+],
+[
+"keb-mo",
+"s"
+]
+],
+"begin": 1933,
+"type": "Person",
+"mbid": "bf5d0aa4-f3f9-4946-91f7-579008ffc0ab"
+},
+{
+"id": "fantastic-negrito",
+"name": "Fantastic Negrito",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "The Last Days of Oakland",
+"y": 2016
+},
+{
+"t": "Please Don't Be Dead",
+"y": 2018
+},
+{
+"t": "Have You Lost Your Mind Yet?",
+"y": 2020
+}
+],
+"subs": [
+"blues-electrique-texas-memphis-west-coast"
+],
+"sim": [
+[
+"b-b-king",
+"s"
+],
+[
+"albert-king",
+"s"
+],
+[
+"freddie-king",
+"s"
+],
+[
+"t-bone-walker",
+"s"
+],
+[
+"john-lee-hooker",
+"s"
+],
+[
+"lightnin-hopkins",
+"s"
+],
+[
+"albert-collins",
+"s"
+],
+[
+"jimmy-reed",
+"s"
+],
+[
+"big-joe-turner",
+"s"
+],
+[
+"keb-mo",
+"s"
+]
+],
+"begin": 1968,
+"type": "Person",
+"mbid": "b7be8029-5ebe-4e4b-bc0c-a4d4756463c7"
+},
+{
+"id": "glen-campbell",
+"name": "Glen Campbell",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Gentle on My Mind",
+"y": 1967
+},
+{
+"t": "By the Time I Get to Phoenix",
+"y": 1967
+},
+{
+"t": "Wichita Lineman",
+"y": 1968
+}
+],
+"subs": [
+"country-pop-country-moderne"
+],
+"sim": [
+[
+"shania-twain",
+"s"
+],
+[
+"garth-brooks",
+"s"
+],
+[
+"the-chicks",
+"s"
+],
+[
+"reba-mcentire",
+"s"
+],
+[
+"faith-hill",
+"s"
+],
+[
+"carrie-underwood",
+"s"
+],
+[
+"chris-stapleton",
+"s"
+],
+[
+"miranda-lambert",
+"s"
+],
+[
+"zach-bryan",
+"s"
+],
+[
+"taylor-swift",
+"s"
+]
+],
+"begin": 1936,
+"type": "Person",
+"mbid": "57976431-1a5c-4968-a422-b92c5e9b0d4f"
+},
+{
+"id": "lady-antebellum",
+"name": "Lady Antebellum",
+"country": "US",
+"g": "fx",
+"albums": [
+{
+"t": "Lady Antebellum",
+"y": 2008
+},
+{
+"t": "Need You Now",
+"y": 2010
+},
+{
+"t": "Own the Night",
+"y": 2011
+}
+],
+"subs": [
+"country-pop-country-moderne"
+],
+"sim": [
+[
+"shania-twain",
+"s"
+],
+[
+"garth-brooks",
+"s"
+],
+[
+"the-chicks",
+"s"
+],
+[
+"reba-mcentire",
+"s"
+],
+[
+"faith-hill",
+"s"
+],
+[
+"carrie-underwood",
+"s"
+],
+[
+"chris-stapleton",
+"s"
+],
+[
+"miranda-lambert",
+"s"
+],
+[
+"zach-bryan",
+"s"
+],
+[
+"taylor-swift",
+"s"
+]
+],
+"begin": 2006,
+"type": "Group",
+"mbid": "0eedfc95-e79a-4fd9-832a-cd816a0b3fda"
+},
+{
+"id": "roger-miller",
+"name": "Roger Miller",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Roger and Out",
+"y": 1964
+},
+{
+"t": "The Return of Roger Miller",
+"y": 1965
+}
+],
+"subs": [
+"country-classique-honky-tonk"
+],
+"sim": [
+[
+"hank-williams",
+"s"
+],
+[
+"patsy-cline",
+"s"
+],
+[
+"johnny-cash",
+"s"
+],
+[
+"loretta-lynn",
+"s"
+],
+[
+"george-jones",
+"s"
+],
+[
+"tammy-wynette",
+"s"
+],
+[
+"kitty-wells",
+"s"
+],
+[
+"dolly-parton",
+"s"
+],
+[
+"buck-owens",
+"s"
+],
+[
+"merle-haggard",
+"s"
+]
+],
+"begin": 1936,
+"type": "Person",
+"mbid": "102045e3-577c-4b10-b01b-424b7e461094"
+},
+{
+"id": "steve-earle",
+"name": "Steve Earle",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Guitar Town",
+"y": 1986
+},
+{
+"t": "Copperhead Road",
+"y": 1988
+},
+{
+"t": "Townes",
+"y": 2009
+}
+],
+"subs": [
+"alt-country-americana"
+],
+"sim": [
+[
+"gram-parsons",
+"s"
+],
+[
+"the-flying-burrito-brothers",
+"s"
+],
+[
+"emmylou-harris",
+"s"
+],
+[
+"uncle-tupelo",
+"s"
+],
+[
+"lucinda-williams",
+"s"
+],
+[
+"gillian-welch",
+"s"
+],
+[
+"neko-case",
+"s"
+],
+[
+"jason-isbell",
+"s"
+],
+[
+"sturgill-simpson",
+"s"
+],
+[
+"kacey-musgraves",
+"s"
+]
+],
+"begin": 1955,
+"type": "Person",
+"mbid": "ec863030-7c13-45a3-a025-a69195d3a020"
+},
+{
+"id": "levon-helm",
+"name": "Levon Helm",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Dirt Farmer",
+"y": 2007
+},
+{
+"t": "Electric Dirt",
+"y": 2009
+},
+{
+"t": "Ramble at the Ryman",
+"y": 2011,
+"k": "live"
+}
+],
+"subs": [
+"alt-country-americana"
+],
+"sim": [
+[
+"gram-parsons",
+"s"
+],
+[
+"the-flying-burrito-brothers",
+"s"
+],
+[
+"emmylou-harris",
+"s"
+],
+[
+"uncle-tupelo",
+"s"
+],
+[
+"lucinda-williams",
+"s"
+],
+[
+"gillian-welch",
+"s"
+],
+[
+"neko-case",
+"s"
+],
+[
+"jason-isbell",
+"s"
+],
+[
+"sturgill-simpson",
+"s"
+],
+[
+"kacey-musgraves",
+"s"
+]
+],
+"begin": 1940,
+"type": "Person",
+"mbid": "392baa89-ea47-4de6-8dc0-fdac3ec85509"
+},
+{
+"id": "ry-cooder",
+"name": "Ry Cooder",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Paradise and Lunch",
+"y": 1974
+},
+{
+"t": "Chicken Skin Music",
+"y": 1976
+},
+{
+"t": "Paris, Texas",
+"y": 1985,
+"k": "BO"
+}
+],
+"subs": [
+"alt-country-americana"
+],
+"sim": [
+[
+"buena-vista-social-club",
+"e"
+],
+[
+"gram-parsons",
+"s"
+],
+[
+"the-flying-burrito-brothers",
+"s"
+],
+[
+"emmylou-harris",
+"s"
+],
+[
+"uncle-tupelo",
+"s"
+],
+[
+"lucinda-williams",
+"s"
+],
+[
+"gillian-welch",
+"s"
+],
+[
+"neko-case",
+"s"
+],
+[
+"jason-isbell",
+"s"
+],
+[
+"sturgill-simpson",
+"s"
+]
+],
+"begin": 1947,
+"type": "Person",
+"mbid": "a4e2650b-938b-4b72-95bc-6e229cd34601"
+},
+{
+"id": "bela-fleck",
+"name": "Béla Fleck",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Drive",
+"y": 1988
+},
+{
+"t": "Throw Down Your Heart",
+"y": 2009
+},
+{
+"t": "My Bluegrass Heart",
+"y": 2021
+}
+],
+"subs": [
+"bluegrass"
+],
+"sim": [
+[
+"bill-monroe",
+"s"
+],
+[
+"flatt-scruggs",
+"s"
+],
+[
+"the-stanley-brothers",
+"s"
+],
+[
+"ralph-stanley",
+"s"
+],
+[
+"doc-watson",
+"s"
+],
+[
+"alison-krauss",
+"s"
+],
+[
+"hazel-dickens-alice-gerrard",
+"s"
+],
+[
+"nickel-creek",
+"s"
+],
+[
+"billy-strings",
+"s"
+],
+[
+"molly-tuttle",
+"s"
+]
+],
+"begin": 1958,
+"type": "Person",
+"mbid": "e1a889b7-5e45-447f-baa0-b9c6cbc0d39f"
+},
+{
+"id": "mumford-sons",
+"name": "Mumford & Sons",
+"country": "GB",
+"g": "",
+"albums": [
+{
+"t": "Sigh No More",
+"y": 2009
+},
+{
+"t": "Babel",
+"y": 2012
+},
+{
+"t": "Wilder Mind",
+"y": 2015
+}
+],
+"subs": [
+"indie-folk"
+],
+"sim": [
+[
+"phoebe-bridgers",
+"s"
+],
+[
+"fleet-foxes",
+"s"
+],
+[
+"bon-iver",
+"s"
+],
+[
+"sufjan-stevens",
+"s"
+],
+[
+"iron-wine",
+"s"
+],
+[
+"first-aid-kit",
+"s"
+],
+[
+"laura-marling",
+"s"
+],
+[
+"adrianne-lenker",
+"s"
+],
+[
+"julia-jacklin",
+"s"
+],
+[
+"weyes-blood",
+"s"
+]
+],
+"begin": 2007,
+"type": "Group",
+"mbid": "c44e9c22-ef82-4a77-9bcd-af6c958446d6"
+},
+{
+"id": "sarah-jarosz",
+"name": "Sarah Jarosz",
+"country": "US",
+"g": "f",
+"albums": [
+{
+"t": "Undercurrent",
+"y": 2016
+},
+{
+"t": "World on the Ground",
+"y": 2020
+}
+],
+"subs": [
+"indie-folk"
+],
+"sim": [
+[
+"phoebe-bridgers",
+"s"
+],
+[
+"fleet-foxes",
+"s"
+],
+[
+"bon-iver",
+"s"
+],
+[
+"sufjan-stevens",
+"s"
+],
+[
+"iron-wine",
+"s"
+],
+[
+"first-aid-kit",
+"s"
+],
+[
+"laura-marling",
+"s"
+],
+[
+"adrianne-lenker",
+"s"
+],
+[
+"julia-jacklin",
+"s"
+],
+[
+"weyes-blood",
+"s"
+]
+],
+"begin": 1991,
+"type": "Person",
+"mbid": "6c44e99b-3450-45b7-b240-6e7026d0bcff"
+},
+{
+"id": "ziggy-marley",
+"name": "Ziggy Marley",
+"country": "JM",
+"g": "",
+"albums": [
+{
+"t": "Conscious Party",
+"y": 1988
+},
+{
+"t": "Fallen Is Babylon",
+"y": 1997
+},
+{
+"t": "Love Is My Religion",
+"y": 2006
+}
+],
+"subs": [
+"reggae-international-rocksteady-tardif"
+],
+"sim": [
+[
+"bob-marley-the-wailers",
+"e"
+],
+[
+"jimmy-cliff",
+"s"
+],
+[
+"horace-andy",
+"s"
+],
+[
+"ini-kamoze",
+"s"
+],
+[
+"third-world",
+"s"
+],
+[
+"aswad",
+"s"
+],
+[
+"ub40",
+"s"
+],
+[
+"inner-circle",
+"s"
+],
+[
+"tenor-saw",
+"s"
+],
+[
+"stephen-marley",
+"s"
+]
+],
+"begin": 1968,
+"type": "Person",
+"mbid": "7c09d8af-895a-4337-bb46-b4b6dcabff10"
+},
+{
+"id": "stephen-marley",
+"name": "Stephen Marley",
+"country": "JM",
+"g": "",
+"albums": [
+{
+"t": "Mind Control",
+"y": 2007
+},
+{
+"t": "Revelation Pt. 1 – The Root of Life",
+"y": 2011
+}
+],
+"subs": [
+"reggae-international-rocksteady-tardif"
+],
+"sim": [
+[
+"bob-marley-the-wailers",
+"e"
+],
+[
+"jimmy-cliff",
+"s"
+],
+[
+"horace-andy",
+"s"
+],
+[
+"ini-kamoze",
+"s"
+],
+[
+"third-world",
+"s"
+],
+[
+"aswad",
+"s"
+],
+[
+"ub40",
+"s"
+],
+[
+"inner-circle",
+"s"
+],
+[
+"tenor-saw",
+"s"
+],
+[
+"ziggy-marley",
+"s"
+]
+],
+"begin": 1972,
+"type": "Person",
+"mbid": "99298e13-87d6-4f0c-9334-d327d73f83c0"
+},
+{
+"id": "damian-marley",
+"name": "Damian Marley",
+"country": "JM",
+"g": "",
+"albums": [
+{
+"t": "Halfway Tree",
+"y": 2001
+},
+{
+"t": "Welcome to Jamrock",
+"y": 2005
+},
+{
+"t": "Stony Hill",
+"y": 2017
+}
+],
+"subs": [
+"reggae-international-rocksteady-tardif"
+],
+"sim": [
+[
+"bob-marley-the-wailers",
+"e"
+],
+[
+"jimmy-cliff",
+"s"
+],
+[
+"horace-andy",
+"s"
+],
+[
+"ini-kamoze",
+"s"
+],
+[
+"third-world",
+"s"
+],
+[
+"aswad",
+"s"
+],
+[
+"ub40",
+"s"
+],
+[
+"inner-circle",
+"s"
+],
+[
+"tenor-saw",
+"s"
+],
+[
+"ziggy-marley",
+"s"
+]
+],
+"begin": 1978,
+"type": "Person",
+"mbid": "cbfb9bcd-c5a0-4d7c-865f-2c641c171e1c"
+},
+{
+"id": "marc-anthony",
+"name": "Marc Anthony",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Contra la Corriente",
+"y": 1997
+},
+{
+"t": "Amar Sin Mentiras",
+"y": 2004
+},
+{
+"t": "Pa'lla Voy",
+"y": 2022
+}
+],
+"subs": [
+"salsa"
+],
+"sim": [
+[
+"hector-lavoe",
+"s"
+],
+[
+"willie-colon",
+"s"
+],
+[
+"celia-cruz",
+"s"
+],
+[
+"fania-all-stars",
+"s"
+],
+[
+"eddie-palmieri",
+"s"
+],
+[
+"ray-barretto",
+"s"
+],
+[
+"ruben-blades",
+"s"
+],
+[
+"tito-puente",
+"s"
+],
+[
+"la-lupe",
+"s"
+],
+[
+"joe-arroyo",
+"s"
+]
+],
+"begin": 1968,
+"type": "Person",
+"mbid": "25607613-aceb-445a-8519-83a2ee0f8402"
+},
+{
+"id": "spanish-harlem-orchestra",
+"name": "Spanish Harlem Orchestra",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Viva La Tradición",
+"y": 2010
+},
+{
+"t": "Anniversary",
+"y": 2018
+}
+],
+"subs": [
+"salsa"
+],
+"sim": [
+[
+"hector-lavoe",
+"s"
+],
+[
+"willie-colon",
+"s"
+],
+[
+"celia-cruz",
+"s"
+],
+[
+"fania-all-stars",
+"s"
+],
+[
+"eddie-palmieri",
+"s"
+],
+[
+"ray-barretto",
+"s"
+],
+[
+"ruben-blades",
+"s"
+],
+[
+"tito-puente",
+"s"
+],
+[
+"la-lupe",
+"s"
+],
+[
+"joe-arroyo",
+"s"
+]
+],
+"begin": 2000,
+"type": "Group",
+"mbid": "5ddcd28d-e3b9-4e07-a853-d0a6316e64ea"
+},
+{
+"id": "cachao",
+"name": "Cachao",
+"country": "CU",
+"g": "",
+"albums": [
+{
+"t": "Master Sessions Vol. 1",
+"y": 1994
+},
+{
+"t": "Ahora Sí!",
+"y": 2004
+},
+{
+"t": "The Last Mambo",
+"y": 2011
+}
+],
+"subs": [
+"musique-cubaine-son-mambo-timba"
+],
+"sim": [
+[
+"buena-vista-social-club",
+"s"
+],
+[
+"compay-segundo",
+"s"
+],
+[
+"ibrahim-ferrer",
+"s"
+],
+[
+"omara-portuondo",
+"s"
+],
+[
+"benny-more",
+"s"
+],
+[
+"perez-prado",
+"s"
+],
+[
+"los-van-van",
+"s"
+],
+[
+"irakere",
+"s"
+],
+[
+"arsenio-rodriguez",
+"s"
+],
+[
+"orquesta-aragon",
+"s"
+]
+],
+"begin": 1918,
+"type": "Person",
+"mbid": "d6060786-dac7-4101-80f1-8a10c81d0a7a"
+},
+{
+"id": "chucho-valdes",
+"name": "Chucho Valdés",
+"country": "CU",
+"g": "",
+"albums": [
+{
+"t": "Live at the Village Vanguard",
+"y": 2000,
+"k": "live"
+},
+{
+"t": "Chucho's Steps",
+"y": 2010
+}
+],
+"subs": [
+"musique-cubaine-son-mambo-timba"
+],
+"sim": [
+[
+"irakere",
+"es"
+],
+[
+"buena-vista-social-club",
+"s"
+],
+[
+"compay-segundo",
+"s"
+],
+[
+"ibrahim-ferrer",
+"s"
+],
+[
+"omara-portuondo",
+"s"
+],
+[
+"benny-more",
+"s"
+],
+[
+"perez-prado",
+"s"
+],
+[
+"los-van-van",
+"s"
+],
+[
+"arsenio-rodriguez",
+"s"
+],
+[
+"orquesta-aragon",
+"s"
+]
+],
+"begin": 1941,
+"type": "Person",
+"mbid": "6999d571-cc1b-4426-8071-b3b266a0a5d1"
+},
+{
+"id": "bebo-valdes",
+"name": "Bebo Valdés",
+"country": "CU",
+"g": "",
+"albums": [
+{
+"t": "El Arte del Sabor",
+"y": 2001
+},
+{
+"t": "Bebo de Cuba",
+"y": 2005
+}
+],
+"subs": [
+"musique-cubaine-son-mambo-timba"
+],
+"sim": [
+[
+"buena-vista-social-club",
+"s"
+],
+[
+"compay-segundo",
+"s"
+],
+[
+"ibrahim-ferrer",
+"s"
+],
+[
+"omara-portuondo",
+"s"
+],
+[
+"benny-more",
+"s"
+],
+[
+"perez-prado",
+"s"
+],
+[
+"los-van-van",
+"s"
+],
+[
+"irakere",
+"s"
+],
+[
+"arsenio-rodriguez",
+"s"
+],
+[
+"orquesta-aragon",
+"s"
+]
+],
+"begin": 1918,
+"type": "Person",
+"mbid": "4034bdc9-e19d-4f70-8603-4c01aa2e89cb"
+},
+{
+"id": "arturo-sandoval",
+"name": "Arturo Sandoval",
+"country": "CU",
+"g": "",
+"albums": [
+{
+"t": "Danzón",
+"y": 1994
+},
+{
+"t": "Hot House",
+"y": 1998
+}
+],
+"subs": [
+"musique-cubaine-son-mambo-timba"
+],
+"sim": [
+[
+"irakere",
+"es"
+],
+[
+"buena-vista-social-club",
+"s"
+],
+[
+"compay-segundo",
+"s"
+],
+[
+"ibrahim-ferrer",
+"s"
+],
+[
+"omara-portuondo",
+"s"
+],
+[
+"benny-more",
+"s"
+],
+[
+"perez-prado",
+"s"
+],
+[
+"los-van-van",
+"s"
+],
+[
+"arsenio-rodriguez",
+"s"
+],
+[
+"orquesta-aragon",
+"s"
+]
+]
+},
+{
+"id": "paquito-d-rivera",
+"name": "Paquito D'Rivera",
+"country": "CU",
+"g": "",
+"albums": [
+{
+"t": "Portraits of Cuba",
+"y": 1996
+},
+{
+"t": "Song for Maura",
+"y": 2013
+}
+],
+"subs": [
+"musique-cubaine-son-mambo-timba"
+],
+"sim": [
+[
+"irakere",
+"es"
+],
+[
+"buena-vista-social-club",
+"s"
+],
+[
+"compay-segundo",
+"s"
+],
+[
+"ibrahim-ferrer",
+"s"
+],
+[
+"omara-portuondo",
+"s"
+],
+[
+"benny-more",
+"s"
+],
+[
+"perez-prado",
+"s"
+],
+[
+"los-van-van",
+"s"
+],
+[
+"arsenio-rodriguez",
+"s"
+],
+[
+"orquesta-aragon",
+"s"
+]
+]
+},
+{
+"id": "arturo-o-farrill",
+"name": "Arturo O'Farrill",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Song for Chico",
+"y": 2008
+},
+{
+"t": "The Offense of the Drum",
+"y": 2014
+},
+{
+"t": "Four Questions",
+"y": 2020
+}
+],
+"subs": [
+"musique-cubaine-son-mambo-timba"
+],
+"sim": [
+[
+"buena-vista-social-club",
+"s"
+],
+[
+"compay-segundo",
+"s"
+],
+[
+"ibrahim-ferrer",
+"s"
+],
+[
+"omara-portuondo",
+"s"
+],
+[
+"benny-more",
+"s"
+],
+[
+"perez-prado",
+"s"
+],
+[
+"los-van-van",
+"s"
+],
+[
+"irakere",
+"s"
+],
+[
+"arsenio-rodriguez",
+"s"
+],
+[
+"orquesta-aragon",
+"s"
+]
+],
+"begin": 1960,
+"type": "Person",
+"mbid": "8626ae9d-d6ca-4960-98e4-28bf68f2c180"
+},
+{
+"id": "eliane-elias",
+"name": "Eliane Elias",
+"country": "BR",
+"g": "f",
+"albums": [
+{
+"t": "Made in Brazil",
+"y": 2015
+},
+{
+"t": "Mirror Mirror",
+"y": 2021
+}
+],
+"subs": [
+"bossa-nova"
+],
+"sim": [
+[
+"stan-getz",
+"s"
+],
+[
+"joao-gilberto",
+"s"
+],
+[
+"antonio-carlos-jobim",
+"s"
+],
+[
+"astrud-gilberto",
+"s"
+],
+[
+"nara-leao",
+"s"
+],
+[
+"baden-powell-vinicius-de-moraes",
+"s"
+],
+[
+"sergio-mendes-brasil-66",
+"s"
+],
+[
+"elis-regina",
+"s"
+],
+[
+"marcos-valle",
+"s"
+],
+[
+"wanda-sa",
+"s"
+]
+],
+"begin": 1960,
+"type": "Person",
+"mbid": "9974cbc1-6a00-4a97-8a36-e4a25bfe0293"
+},
+{
+"id": "carlos-vives",
+"name": "Carlos Vives",
+"country": "CO",
+"g": "",
+"albums": [
+{
+"t": "Clásicos de la Provincia",
+"y": 1993
+},
+{
+"t": "La Tierra del Olvido",
+"y": 1995
+},
+{
+"t": "Déjame Entrar",
+"y": 2001
+}
+],
+"subs": [
+"cumbia-chicha"
+],
+"sim": [
+[
+"toto-la-momposina",
+"s"
+],
+[
+"lucho-bermudez",
+"s"
+],
+[
+"los-corraleros-de-majagual",
+"s"
+],
+[
+"los-wembler-s-de-iquitos",
+"s"
+],
+[
+"los-destellos",
+"s"
+],
+[
+"juaneco-y-su-combo",
+"s"
+],
+[
+"celso-pina",
+"s"
+],
+[
+"bomba-estereo",
+"s"
+],
+[
+"la-sonora-dinamita",
+"s"
+],
+[
+"los-angeles-azules",
+"s"
+]
+],
+"begin": 1961,
+"type": "Person",
+"mbid": "ac367c2e-7783-41e5-a184-131da6b0c166"
+},
+{
+"id": "mana",
+"name": "Maná",
+"country": "MX",
+"g": "",
+"albums": [
+{
+"t": "¿Dónde Jugarán los Niños?",
+"y": 1992
+},
+{
+"t": "Sueños Líquidos",
+"y": 1997
+},
+{
+"t": "Revolución de Amor",
+"y": 2002
+}
+],
+"subs": [
+"rock-latino-rock-en-espanol"
+],
+"sim": [
+[
+"mano-negra",
+"s"
+],
+[
+"soda-stereo",
+"s"
+],
+[
+"charly-garcia",
+"s"
+],
+[
+"luis-alberto-spinetta",
+"s"
+],
+[
+"cafe-tacvba",
+"s"
+],
+[
+"caifanes",
+"s"
+],
+[
+"los-fabulosos-cadillacs",
+"s"
+],
+[
+"aterciopelados",
+"s"
+],
+[
+"heroes-del-silencio",
+"s"
+],
+[
+"los-prisioneros",
+"s"
+]
+],
+"begin": 1986,
+"type": "Group",
+"mbid": "55441123-89a2-49ab-ae3f-df7a3e86835a"
+},
+{
+"id": "residente",
+"name": "Residente",
+"country": "PR",
+"g": "",
+"albums": [
+{
+"t": "Residente",
+"y": 2017
+},
+{
+"t": "Las Letras Ya No Importan",
+"y": 2024
+}
+],
+"subs": [
+"reggaeton-urbano-latino"
+],
+"sim": [
+[
+"calle-13",
+"es"
+],
+[
+"daddy-yankee",
+"s"
+],
+[
+"bad-bunny",
+"s"
+],
+[
+"j-balvin",
+"s"
+],
+[
+"don-omar",
+"s"
+],
+[
+"tego-calderon",
+"s"
+],
+[
+"wisin-yandel",
+"s"
+],
+[
+"ivy-queen",
+"s"
+],
+[
+"karol-g",
+"s"
+],
+[
+"young-miko",
+"s"
+]
+],
+"begin": 1978,
+"type": "Person",
+"mbid": "b38a00f2-3746-4e9e-93de-8257ca5b1680"
+},
+{
+"id": "vicente-fernandez",
+"name": "Vicente Fernández",
+"country": "MX",
+"g": "",
+"albums": [
+{
+"t": "Mano a Mano – Tangos a la Manera de Vicente Fernández",
+"y": 2014
+},
+{
+"t": "Un Azteca en el Azteca, Vol. 1",
+"y": 2016
+},
+{
+"t": "A Mis 80's",
+"y": 2020
+}
+],
+"subs": [
+"ranchera-musique-regionale-mexicaine"
+],
+"sim": [
+[
+"carin-leon",
+"s"
+]
+],
+"begin": 1940,
+"type": "Person",
+"mbid": "3b829056-d975-4ae7-be3c-20661ce980e8"
+},
+{
+"id": "carin-leon",
+"name": "Carín León",
+"country": "MX",
+"g": "",
+"albums": [
+{
+"t": "Boca Chueca, Vol. 1",
+"y": 2024
+}
+],
+"subs": [
+"ranchera-musique-regionale-mexicaine"
+],
+"sim": [
+[
+"vicente-fernandez",
+"s"
+]
+],
+"begin": 1989,
+"type": "Person",
+"mbid": "db8efd58-7cd0-4ca8-a538-14ad6b44640b"
+},
+{
+"id": "angelique-kidjo",
+"name": "Angélique Kidjo",
+"country": "BJ",
+"g": "f",
+"albums": [
+{
+"t": "Logozo",
+"y": 1991
+},
+{
+"t": "Oremi",
+"y": 1998
+},
+{
+"t": "Mother Nature",
+"y": 2021
+}
+],
+"subs": [
+"afrobeat"
+],
+"sim": [
+[
+"fela-kuti",
+"s"
+],
+[
+"tony-allen",
+"s"
+],
+[
+"ebo-taylor",
+"s"
+],
+[
+"william-onyeabor",
+"s"
+],
+[
+"femi-kuti",
+"s"
+],
+[
+"antibalas",
+"s"
+],
+[
+"pat-thomas",
+"s"
+],
+[
+"orlando-julius",
+"s"
+],
+[
+"seun-kuti",
+"s"
+],
+[
+"geraldo-pino",
+"s"
+]
+],
+"begin": 1960,
+"type": "Person",
+"mbid": "80fe34d0-6b4f-4ccd-81c3-281ab37f0451"
+},
+{
+"id": "henry-mancini",
+"name": "Henry Mancini",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "The Music from Peter Gunn",
+"y": 1958,
+"k": "BO"
+},
+{
+"t": "Breakfast at Tiffany's",
+"y": 1961,
+"k": "BO"
+},
+{
+"t": "The Pink Panther",
+"y": 1964,
+"k": "BO"
+}
+],
+"subs": [
+"musique-de-film"
+],
+"sim": [
+[
+"goblin",
+"s"
+],
+[
+"wendy-carlos",
+"s"
+],
+[
+"vangelis",
+"s"
+],
+[
+"ryuichi-sakamoto",
+"s"
+],
+[
+"joe-hisaishi",
+"s"
+],
+[
+"hildur-gunadottir",
+"s"
+],
+[
+"ennio-morricone",
+"s"
+],
+[
+"john-williams",
+"s"
+],
+[
+"bernard-herrmann",
+"s"
+],
+[
+"hans-zimmer",
+"s"
+]
+],
+"begin": 1924,
+"type": "Person",
+"mbid": "83e71a21-caf7-4e48-8ff7-6512d51e88a3"
 }
 ],
 "countries": {
@@ -217689,6 +224024,7 @@
 "AU": "Australie",
 "BB": "Barbade",
 "BE": "Belgique",
+"BJ": "Bénin",
 "BR": "Brésil",
 "BY": "Biélorussie",
 "CA": "Canada",
@@ -217701,6 +224037,7 @@
 "CU": "Cuba",
 "DE": "Allemagne",
 "DK": "Danemark",
+"DO": "République dominicaine",
 "DZ": "Algérie",
 "EC": "Équateur",
 "EE": "Estonie",
@@ -217763,13 +224100,13 @@
 "ZM": "Zambie"
 },
 "stats": {
-"artists": 3051,
-"subgenres": 254,
+"artists": 3141,
+"subgenres": 256,
 "families": 18,
-"albums": 5701,
-"women": 1005,
-"countries": 78,
-"mb": 2998,
+"albums": 5936,
+"women": 1024,
+"countries": 80,
+"mb": 3084,
 "verifiedAlbums": 1725
 }
 }
