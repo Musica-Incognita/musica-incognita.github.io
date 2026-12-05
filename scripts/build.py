@@ -79,6 +79,10 @@ def parse_seeds(warn):
             if line.startswith("## "):
                 parts = [p.strip() for p in line[3:].split("|")]
                 name = parts[0]
+                same = next((x for x in subgenres if x["name"] == name and x["family"] == fam["id"]), None)
+                if same:  # sous-genre déjà défini : on le complète
+                    sub = same
+                    continue
                 sid = slug(name)
                 if any(s["id"] == sid for s in subgenres):
                     sid = slug(fam["name"] + " " + name)
@@ -112,7 +116,8 @@ def parse_seeds(warn):
             order += 1
             artists[aid] = {
                 "id": aid, "name": name, "country": parts[1].upper(),
-                "g": parts[2].lower(), "albums": parse_albums(rest, warn, name),
+                "g": parts[2].lower(), "albums": [] if rest.strip().startswith("*") else parse_albums(rest, warn, name),
+                **({"type": {"solo": "Person", "groupe": "Group"}[rest.split()[1]]} if re.fullmatch(r"\*\s+(solo|groupe)", rest.strip()) else {}),
                 "subs": [sub["id"]], "seedSims": sims, "order": order,
             }
             sub["artists"].append(aid)
@@ -164,6 +169,70 @@ def title_contains(x, y):
     return not re.fullmatch(r"[ivx0-9]+", rest)
 
 
+# Crédits des classements -> nom d'artiste de la base (variantes, collaborations, fautes de frappe des sources)
+CHART_ARTIST_ALIASES = {
+    "Ghostface": "Ghostface Killah", "The Mothers of Invention": "Frank Zappa", "The Mothers Of Invention": "Frank Zappa",
+    "Captain Beefheart & The Magic Band": "Captain Beefheart & His Magic Band", "Madvillain": "MF DOOM", "Madvillan": "MF DOOM",
+    "Paul and Linda McCartney": "Paul McCartney", "Paul & Linda McCartney": "Paul McCartney", "Paul McCartney And Wings": "Paul McCartney",
+    "Paul McCartney and Wings": "Paul McCartney", "Wings": "Paul McCartney", "John Lennon/Plastic Ono Band": "John Lennon",
+    "Rufus, Chaka Khan": "Rufus", "Rufus & Chaka Khan": "Rufus", "Dixie Chicks": "The Chicks", "Palace Music": "Bonnie “Prince” Billy",
+    "Bonnie ‘Prince’ Billy": "Bonnie “Prince” Billy", "Antony & the Johnsons": "ANOHNI", "Antony and the Johnsons": "ANOHNI",
+    "Nick Cave And The Bad Seeds": "Nick Cave & the Bad Seeds", "Nick Cave & The Bad Seeds": "Nick Cave & the Bad Seeds",
+    "Cam’ron": "Cam'ron", "Dexy’s Midnight Runners": "Dexys Midnight Runners", "Ike and Tina Turner": "Ike & Tina Turner",
+    "Nancy Sinatra and Lee Hazlewood": "Nancy Sinatra", "Lee Hazlewood / Nancy Sinatra": "Nancy Sinatra",
+    "Ornette Coleman Trio": "Ornette Coleman", "The Ornette Coleman Quartet": "Ornette Coleman",
+    "The Cannonball Adderley Quintet": "Cannonball Adderley", "Sun Ra and His Arkestra": "Sun Ra",
+    "King Sunny Adé & His African Beats": "King Sunny Adé", "Link Wray & the Wraymen": "Link Wray", "Bob Dylan and the Band": "Bob Dylan",
+    "Brian Eno / David Byrne": "Brian Eno", "JAY-Z / Kanye West": "Jay-Z", "21 Savage / Metro Boomin": "21 Savage",
+    "21 Savage and Metro Boomin": "21 Savage", "M.I.A. / Diplo": "M.I.A.", "Ella Fitzgerald / Count Basie": "Ella Fitzgerald",
+    "Steve Reich / Richard Maxfield / Pauline Oliveros": "Steve Reich", "La Monte Young / Marian Zazeela": "La Monte Young",
+    "Jean Grae / Quelle Chris": "Jean Grae", "Kool G Rap / DJ Polo": "Kool G Rap", "Wu-Tang Clam": "Wu-Tang Clan",
+    "Neil Young With Crazy Horse": "Neil Young", "Neil Young & Crazy Horse": "Neil Young", "Neil Young and Crazy Horse": "Neil Young",
+    "Elvis Costello And The Attractions": "Elvis Costello", "Elvis Costello & the Attractions": "Elvis Costello",
+    "Elvis Costello and the Attractions": "Elvis Costello", "Derek and the Dominos": "Eric Clapton",
+    "Stephen Malkmus and the Jicks": "Stephen Malkmus", "Heartbreakers": "Johnny Thunders & the Heartbreakers",
+    "Jimmy Cliff and Various Artists": "Jimmy Cliff", "Phil Spector and Various Artists": "Phil Spector",
+    "Alexander “Skip” Spence": "Skip Spence", "Dismemberment Plan": "The Dismemberment Plan", "Angelo Badalementi": "Angelo Badalamenti",
+    "Missy “Misdemeanor” Elliott": "Missy Elliott", "Joy Divison": "Joy Division", "GZA / Genius": "GZA", "Nilsson": "Harry Nilsson",
+    "Jimi Hendrix": "The Jimi Hendrix Experience", "Too $hort": "Too Short", "Diana Ross and the Supremes": "The Supremes",
+    "Bruce Springsteen and the E Street Band": "Bruce Springsteen", "Tom Petty": "Tom Petty and the Heartbreakers",
+    "Bob Marley": "Bob Marley & the Wailers", "The Wailers": "Bob Marley & the Wailers", "Prince and the Revolution": "Prince",
+    "Sly and the Family Stone": "Sly & the Family Stone", "Simon and Garfunkel": "Simon & Garfunkel",
+    "Shirley and Dolly Collins": "Shirley Collins", "‘NSync": "*NSYNC", "Pink": "P!nk",
+}
+ALBUM_ARTIST = {"Various Artists": {"A Christmas Gift for You from Phil Spector": "Phil Spector"}}
+NOT_AN_ARTIST = {"variousartists", "various", "thefaithvoid"}
+
+
+def chart_artist_resolver(artists):
+    """Nom crédité dans un classement -> id d'artiste de la base (ou None)."""
+    from difflib import SequenceMatcher
+    names = {}
+    for a in artists.values():
+        n = norm(a["name"])
+        names.setdefault(n, a["id"]); names.setdefault(n.removeprefix("the"), a["id"])
+    keys = list(names)
+
+    def resolve(name):
+        cands = [CHART_ARTIST_ALIASES.get(name, name), name]
+        base = cands[0]
+        cands.append(re.sub(r"\s+(?:&|and|with)\s+(?:the\s+|his\s+|her\s+)?[\w’'. ]+$", "", base, flags=re.I))  # « X & the Y »
+        cands.append(re.sub(r"\s+(?:trio|quartet|quintet|sextet|band|orchestra)$", "", base, flags=re.I))
+        cands += [p.strip() for p in re.split(r"\s*/\s*|,\s+", base)[:1]]  # collaborations : premier crédité
+        for c in cands:
+            n = norm(c)
+            for k in (n, n.removeprefix("the")):
+                if k in names:
+                    return names[k]
+        n = norm(base).removeprefix("the")
+        if len(n) >= 5:
+            for k in keys:
+                if k[:3] == n[:3] and abs(len(k) - len(n)) <= 2 and SequenceMatcher(None, k, n).ratio() >= 0.9:  # Roy ≠ Joy Orbison
+                    return names[k]
+        return None
+    return resolve
+
+
 def aggregate_charts(artists):
     """Classement agrégé : chaque position vaut autant de points que son rang (1er = 1 point) ; on classe par
     moyenne croissante, puis par nombre de classements décroissant, puis en comparant les positions triées
@@ -205,12 +274,27 @@ def aggregate_charts(artists):
                     return True
         return False
 
+    resolve = chart_artist_resolver(artists)
+    rcache = {}
+
+    def aid_of(e):
+        if e["artist"] not in rcache:
+            rcache[e["artist"]] = resolve(e["artist"])
+        return rcache[e["artist"]]
+
     def an_of(e):
-        return (e["key"].split("|")[0].removeprefix("the") if e["key"] else None) or e.get("an") or norm(e["artist"])
+        if e["key"]:
+            return e["key"].split("|")[0].removeprefix("the")
+        aid = aid_of(e)
+        return norm(artists[aid]["name"]).removeprefix("the") if aid else (e.get("an") or norm(e["artist"]))
 
     groups, buckets = {}, defaultdict(list)
     for e in entries:
-        if re.fullmatch(r"[ivxIVX]+|\d+", e["album"].strip()):  # titre réduit à un numéro (« IV ») : préfixé par l'artiste
+        if e["artist"] in ALBUM_ARTIST:  # compilation attribuable à un artiste (producteur)
+            e = dict(e, artist=ALBUM_ARTIST[e["artist"]].get(e["album"], e["artist"]))
+        if not e["key"] and not aid_of(e) and resolve(e["album"]):  # artiste et album inversés par la source (NME)
+            e = dict(e, artist=e["album"], album=e["artist"])
+        if re.fullmatch(r"[IVX]+", e["album"].strip()):  # titre réduit à un numéro (« IV ») : préfixé par l'artiste
             e = dict(e, album=e["artist"] + " " + e["album"].strip())
         an = an_of(e)
         g = None
@@ -222,13 +306,60 @@ def aggregate_charts(artists):
                 if not any(r[0] == e["list"] for r in c["ranks"]):  # jamais deux entrées d'une même liste
                     g = c; break
         if g is None:
-            g = {"t": e["album"], "ar": e["artist"], "ranks": [], "tn": set(), "an": an, "num": nums(e["album"])}
+            g = {"t": e["album"], "ar": CHART_ARTIST_ALIASES.get(e["artist"], e["artist"]), "ranks": [], "tn": set(), "an": an,
+                 "num": nums(e["album"]), "aid": aid_of(e), "ys": []}
             buckets[an[:2]].append(g); groups[id(g)] = g
         g["tn"] |= {tn(e["album"]), canon_t(e["album"])}
         g["ranks"].append([e["list"], e["pos"]])
+        if e.get("y"):
+            g["ys"].append(e["y"])
         if e["key"] in bykey:
             a, i = bykey[e["key"]]
             g.update(key=e["key"], t=a["albums"][i]["t"], ar=a["name"], a=a["id"], y=a["albums"][i].get("y"))
+    # chaque album classé apparaît sur la fiche de son artiste (ajouté s'il n'y est pas encore) ;
+    # les badges viennent du regroupement (toutes listes, y compris les titres orthographiés autrement)
+    added, absent = defaultdict(list), defaultdict(list)
+    for a in artists.values():
+        for x in a["albums"]:
+            x.pop("c", None)
+
+    def tag(alb, tags):
+        alb["c"] = sorted(set(alb.get("c", [])) | set(tags), key=lambda t: int(t.rsplit("#", 1)[1]))
+    for g in groups.values():
+        g["ranks"].sort(key=lambda r: r[1])
+        tags = [f"{l} #{p}" for l, p in g["ranks"]]
+        y = min(g["ys"]) if g["ys"] else None
+        if g.get("a"):
+            alb = next(x for x in artists[g["a"]]["albums"] if x["t"] == g["t"])
+            tag(alb, tags)
+            continue
+        aid = g.get("aid")
+        if not aid:
+            if norm(g["ar"]) not in NOT_AN_ARTIST:
+                absent[g["ar"]].append((g["t"], y))
+            continue
+        a = artists[aid]
+        hit = next((x for x in a["albums"] if same_title({"album": x["t"], "key": None, "artist": a["name"]}, g)), None)
+        if hit:
+            tag(hit, tags)
+            g.update(t=hit["t"], y=hit.get("y"))
+        else:
+            added[aid].append((g["ranks"][0][1], {"t": g["t"], "y": y, "c": tags, "ch": 1}))
+            g["y"] = y
+        g.update(a=aid, ar=a["name"])
+    for aid, lst in added.items():
+        artists[aid]["albums"] += [x for _, x in sorted(lst, key=lambda t: t[0])]
+    years = load_json(ROOT / "data" / "chart-years.json", {})  # années absentes des sources
+    for a in artists.values():
+        for x in a["albums"]:
+            if not x.get("y") and years.get(a["name"] + "|" + x["t"]):
+                x["y"] = years[a["name"] + "|" + x["t"]]
+    for g in groups.values():
+        if g.get("a") and not g.get("y"):
+            g["y"] = next((x.get("y") for x in artists[g["a"]]["albums"] if x["t"] == g["t"]), None)
+    (ROOT / "data" / "charts-artistes-absents.tsv").write_text(
+        "".join(f"{n}\t" + " ; ".join(f"{t} ({y})" for t, y in v) + "\n" for n, v in sorted(absent.items())), encoding="utf-8")
+
     out = []
     for g in groups.values():
         pos = sorted(p for _, p in g["ranks"])
@@ -241,7 +372,7 @@ def aggregate_charts(artists):
     for i, g in enumerate(out):
         g["r"] = out[i - 1]["r"] if i and out[i - 1]["_k"] == g["_k"] else i + 1
     for g in out:
-        for k in ("_k", "tn", "key", "an", "num"):
+        for k in ("_k", "tn", "key", "an", "num", "aid", "ys"):
             g.pop(k, None)
     return {"lists": [{"id": k, "name": v[0], "short": v[1], "n": sum(1 for e in entries if e["list"] == k)} for k, v in CHART_LISTS.items()],
             "albums": out}

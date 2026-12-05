@@ -38,7 +38,7 @@ def fetch(url, name):
 
 
 def rs_gallery(path, tag, size):
-    """Liste Rolling Stone publiée en galerie (pmcGalleryExports), paginée."""
+    """Liste Rolling Stone publiée en galerie (pmcGalleryExports), paginée. -> {rang: (artiste, album, année)}"""
     base = "https://www.rollingstone.com/music/music-lists/" + path + "/"
     first = fetch(base, f"{tag}-0.html")
     pages = sorted(set(re.findall(re.escape(path) + r"/([a-z0-9%-]+-\d{5,10})", first)))
@@ -55,8 +55,9 @@ def rs_gallery(path, tag, size):
         for it in g.get("gallery", []):
             t = html.unescape(it.get("title", "")).replace("\ufeff", "")
             mm = re.match(r"^(.*?),\s*[‘']\s*(.*?)\s*[’']\s*$", t)
+            y = re.search(r"(19|20)\d\d", it.get("subtitle") or "")  # sous-titre « Label, 2004 »
             if mm and it.get("positionDisplay"):
-                entries[int(it["positionDisplay"])] = (mm.group(1), mm.group(2))
+                entries[int(it["positionDisplay"])] = (mm.group(1), mm.group(2), int(y.group(0)) if y else None)
 
     parse(first)
     for slug in pages:
@@ -71,10 +72,12 @@ def rs500():
     return rs_gallery("best-albums-of-all-time-1062063", "rs500", 500)
 
 
+P4K_RE = r"\\n(\d{1,3})\.\\n([^\\:]{1,80}?): ([^\\]{1,150}?) \((\d{4})\)\\n"
+
+
 def pitchfork2000s():
     s = fetch("https://pitchfork.com/features/lists-and-guides/7710-the-top-200-albums-of-the-2000s-20-1/", "p4k-00s.html")
-    found = re.findall(r"\\n(\d{1,3})\.\\n([^\\:]{1,80}?): ([^\\]{1,150}?) \(\d{4}\)\\n", s)
-    out = {int(p): (html.unescape(a).strip(), html.unescape(b).strip()) for p, a, b in found}
+    out = {int(p): (html.unescape(a).strip(), html.unescape(b).strip(), int(y)) for p, a, b, y in re.findall(P4K_RE, s)}
     print(f"  Pitchfork 2000s : {len(out)} albums récupérés")
     return out
 
@@ -82,8 +85,9 @@ def pitchfork2000s():
 def paste300():
     s = fetch("https://www.pastemagazine.com/music/greatest-albums/the-300-greatest-albums-of-all-time-2", "paste300.html")
     out = {}
-    for p, a, b in re.findall(r"<h2>\s*(\d{1,3})\.\s*(.*?):\s*<em>(.*?)</em>", s):
-        out[int(p)] = (html.unescape(re.sub(r"<[^>]+>", "", a)).strip(), html.unescape(re.sub(r"<[^>]+>", "", b)).strip())
+    for p, a, b, y in re.findall(r"<h2>\s*(\d{1,3})\.\s*(.*?):\s*<em>(.*?)</em>\s*(?:\((\d{4})\))?", s):
+        out[int(p)] = (html.unescape(re.sub(r"<[^>]+>", "", a)).strip(), html.unescape(re.sub(r"<[^>]+>", "", b)).strip(),
+                       int(y) if y else None)
     print(f"  Paste 300 : {len(out)} albums récupérés")
     return out
 
@@ -91,17 +95,18 @@ def paste300():
 def nme500():
     pages = ["500-401-1426363", "400-301-1426436", "300-201-1426482", "200-101-1426258", "100-1-1426116"]
     out = {}
+    yr = r"(?:\s*\n?\s*\((\d{4})\))?"
     for pg in pages:
         s = fetch(f"https://www.nme.com/photos/the-500-greatest-albums-of-all-time-{pg}", f"nme-{pg}.html")
-        t = re.sub(r"<[^>]+>", "\n", s)
-        for p, a, b in re.findall(r"\n\s*(\d{1,3})\.\s*([^\n]{1,80}?),\s*[‘']([^\n]{1,150}?)[’']\s*\n", html.unescape(t)):
-            out.setdefault(int(p), (a.strip(), b.strip()))
-        # « N. \n Artiste, ‘Album’ » ou « Artiste – ‘Album’ » (le point après le rang est exigé : les numéros sans point sont ceux des vignettes)
-        for p, a, b in re.findall(r"\n(\d{1,3})\.\s*\n\s*([^\n]{1,80}?)\s*(?:,|–)\s*[‘']([^\n]{1,150}?)[’']\s*\n", html.unescape(t)):
-            out.setdefault(int(p), (a.strip(), b.strip()))
-        # variante de mise en page : « N. \n Artiste, Album \n (année) »
-        for p, a, b in re.findall(r"\n\s*(\d{1,3})\.\s*\n\s*([^\n]{1,80}?),\s*([^\n]{1,150}?)\s*\n\s*\(\d{4}\)", html.unescape(t)):
-            out.setdefault(int(p), (a.strip(), b.strip().strip("‘’'")))
+        t = html.unescape(re.sub(r"<[^>]+>", "\n", s))
+        pats = [r"\n\s*(\d{1,3})\.\s*([^\n]{1,80}?),\s*[‘']([^\n]{1,150}?)[’']\s*\n" + yr,
+                # « N. \n Artiste, ‘Album’ » ou « Artiste – ‘Album’ » (point exigé : les numéros sans point sont ceux des vignettes)
+                r"\n(\d{1,3})\.\s*\n\s*([^\n]{1,80}?)\s*(?:,|–)\s*[‘']([^\n]{1,150}?)[’']\s*\n" + yr,
+                # « N. \n Artiste, Album \n (année) »
+                r"\n\s*(\d{1,3})\.\s*\n\s*([^\n]{1,80}?),\s*([^\n]{1,150}?)\s*\n\s*\((\d{4})\)"]
+        for pat in pats:
+            for p, a, b, y in re.findall(pat, t):
+                out.setdefault(int(p), (a.strip(), b.strip().strip("‘’'"), int(y) if y else None))
     print(f"  NME 500 : {len(out)} albums récupérés")
     return out
 
@@ -110,13 +115,14 @@ def apple100():
     s = fetch("https://100best.music.apple.com/", "apple100.html")
     out = {}
     for item in re.findall(r'data-testid="album-link-(\d+)".*?album-title">(.*?)</p>.*?album-artist">(.*?)</p>', s, re.S):
-        out[int(item[0])] = (html.unescape(item[2]).strip(), html.unescape(item[1]).strip())
+        out[int(item[0])] = (html.unescape(item[2]).strip(), html.unescape(item[1]).strip(), None)
     print(f"  Apple Music 100 : {len(out)} albums récupérés")
     return out
 
 
 def pitchfork():
-    out = []
+    """Listes Pitchfork par décennie -> {(décennie, rang): (artiste, album, année)}"""
+    out = {}
     urls = {
         "60s": "https://pitchfork.com/features/lists-and-guides/the-200-best-albums-of-the-1960s/",
         "70s": "https://pitchfork.com/features/lists-and-guides/5932-top-100-albums-of-the-1970s/",
@@ -131,17 +137,16 @@ def pitchfork():
             if not s or s in pagesrc:
                 break
             pagesrc += s
-            found = re.findall(r"\\n(\d{1,3})\.\\n([^\\:]{1,80}?): ([^\\]{1,150}?) \(\d{4}\)\\n", s)
+            found = re.findall(P4K_RE, s)
             if not found:  # ancien gabarit HTML
                 txt = re.sub(r"<[^>]+>", "\n", s)
-                found = re.findall(r"\n\s*(\d{1,3})\.\s*\n+\s*([^\n:]{1,80}?)\s*\n+\s*([^\n]{1,150}?)\s*\n+\s*\[?[^\n]*\d{4}", txt)
-            for pos, art, alb in found:
-                out.append((dec, int(pos), html.unescape(art).strip(), html.unescape(alb).strip()))
+                found = re.findall(r"\n\s*(\d{1,3})\.\s*\n+\s*([^\n:]{1,80}?)\s*\n+\s*([^\n]{1,150}?)\s*\n+\s*\[?[^\n]*?((?:19|20)\d\d)", txt)
+            for pos, art, alb, y in found:
+                out[(dec, int(pos))] = (html.unescape(art).strip(), html.unescape(alb).strip(), int(y))
             if not found:
                 break
-    uniq = {(d, p): (a, b) for d, p, a, b in out}
-    print(f"  Pitchfork 200/décennie : {len(uniq)} albums récupérés")
-    return uniq
+    print(f"  Pitchfork 200/décennie : {len(out)} albums récupérés")
+    return out
 
 
 def main():
@@ -184,32 +189,27 @@ def main():
         return None
 
     canon, unmatched, entries = {}, [], []
-    for pos, (art, alb) in sorted(rs500().items()):
-        key = find(art, alb)
-        entries.append({"list": "RS500", "pos": pos, "artist": art, "album": alb, "key": key, "an": norm(ALIASES.get(art, art)).removeprefix("the")})
-        if key:
-            canon.setdefault(key, []).append(f"RS500 #{pos}")
-        else:
-            unmatched.append(f"RS500 #{pos}\t{art}\t{alb}")
-    extra = [("RS 2000s", rs_gallery("100-best-albums-of-the-2000s-153375", "rs2000s", 100)),
+    lists = [("RS500", rs500()),
+             ("RS 2000s", rs_gallery("100-best-albums-of-the-2000s-153375", "rs2000s", 100)),
              ("RS 21e", rs_gallery("best-albums-21st-century-1235177256", "rs21", 250)),
              ("Pitchfork 00s", pitchfork2000s()), ("Paste 300", paste300()), ("NME 500", nme500()), ("Apple 100", apple100())]
-    for lid, lst in extra:
-        for pos, (art, alb) in sorted(lst.items()):
+    p4k = pitchfork()
+    for dec in ("60s", "70s", "80s", "90s", "10s"):
+        lists.append((f"Pitchfork {dec}", {p: v for (d, p), v in p4k.items() if d == dec}))
+    # erreurs manifestes des sources (vérifiées sur la page : image et texte se contredisent)
+    CORRECTIONS = {("NME 500", 77): ("The White Stripes", "White Blood Cells", 2001)}  # NME affiche « De Stijl », déjà classé 395e
+    for lid, lst in lists:
+        for (l2, p2), v in CORRECTIONS.items():
+            if l2 == lid and p2 in lst:
+                lst[p2] = v
+        for pos, (art, alb, y) in sorted(lst.items()):
             key = find(art, alb)
-            entries.append({"list": lid, "pos": pos, "artist": art, "album": alb, "key": key,
+            entries.append({"list": lid, "pos": pos, "artist": art, "album": alb, "y": y, "key": key,
                             "an": norm(ALIASES.get(art, art)).removeprefix("the")})
             if key:
                 canon.setdefault(key, []).append(f"{lid} #{pos}")
             else:
                 unmatched.append(f"{lid} #{pos}\t{art}\t{alb}")
-    for (dec, pos), (art, alb) in sorted(pitchfork().items()):
-        key = find(art, alb)
-        entries.append({"list": f"Pitchfork {dec}", "pos": pos, "artist": art, "album": alb, "key": key, "an": norm(ALIASES.get(art, art)).removeprefix("the")})
-        if key:
-            canon.setdefault(key, []).append(f"Pitchfork {dec} #{pos}")
-        else:
-            unmatched.append(f"P4K {dec} #{pos}\t{art}\t{alb}")
     (ROOT / "data" / "cache" / "canon.json").write_text(json.dumps(canon, ensure_ascii=False, indent=0))
     # toutes les entrées de classement, y compris les albums absents de la base (page d'agrégation)
     (ROOT / "data" / "cache" / "charts.json").write_text(json.dumps(entries, ensure_ascii=False, indent=0))

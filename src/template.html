@@ -387,6 +387,11 @@ function artistPage(id) {
   const s0 = S[a.subs[0]];
   const fams = [...new Set(a.subs.map(x => S[x].family))];
   const first = a.albums.filter(x => x.y).sort((p, q) => p.y - q.y)[0];
+  // albums : sélection éditoriale d'abord (« par où commencer ») ; les albums repris des classements ensuite.
+  // Pour un artiste venu des classements seulement, ses 3 albums les mieux classés servent de porte d'entrée.
+  const albLi = x => `<li style="${albumFilter() && !albumOk(x) ? 'opacity:.4' : ''}">${albumTxt(x)}${(x.c || []).map(ctag).join(' ')}${listen(a, x)}</li>`;
+  const ed = a.albums.filter(x => !x.ch), chA = a.albums.filter(x => x.ch);
+  const start = ed.length ? ed : chA.slice(0, 3), more = ed.length ? chA : chA.slice(3);
   return `<div class="crumb"><a href="#/">Accueil</a> › <a href="#/f/${s0.family}">${esc(F[s0.family].name)}</a> › ${sLink(s0.id)} › ${esc(a.name)}</div>
   <h2>${esc(a.name)}</h2><div class="sub-t">Fiche artiste</div>
   <table class="infobox"><caption>${esc(a.name)}</caption>
@@ -401,7 +406,8 @@ function artistPage(id) {
   </table>
   <p class="lead"><b>${esc(a.name)}</b> est ${kind(a)} (${esc(country(a.country))}), figure ${a.subs.length > 1 ? 'des scènes' : 'de la scène'} ${listFr(a.subs.map(sLink))}.</p>
   <h3>Par où commencer</h3>
-  <ol class="al">${a.albums.map(x => `<li style="${albumFilter() && !albumOk(x) ? 'opacity:.4' : ''}">${albumTxt(x)}${(x.c || []).slice().sort((p, q) => +p.split('#')[1] - +q.split('#')[1]).map(ctag).join(' ')}${listen(a, x)}</li>`).join('')}</ol>
+  <ol class="al">${start.map(albLi).join('')}</ol>
+  ${more.length ? `<h3>Autres albums salués par la critique</h3><ol class="al">${more.map(albLi).join('')}</ol>` : ''}
   ${(a.lbTop || []).length ? `<p class="hat">Aussi très écoutés (ListenBrainz) : ${a.lbTop.map(([t, y]) => `<i>${esc(t)}</i>${y ? ' (' + y + ')' : ''}`).join(', ')}.</p>` : ''}
   ${near.length ? `<h3>Artistes proches</h3>${inl(near.map(x => `${aLink(x.a)} <small title="${esc(x.why.split('').map(w => WHY[w]).join(' + '))}">(${esc(S[x.a.subs[0]].name)})</small>`))}` : ''}
   ${scene.length ? `<h3>Même scène</h3>${inl(scene.map(x => `${aLink(x.a)} <small>(${esc(country(x.a.country))})</small>`))}` : ''}`;
