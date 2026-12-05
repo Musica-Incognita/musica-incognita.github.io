@@ -276,10 +276,11 @@ function home() {
   if (anyFilter()) return results();
   const s = DB.stats;
   return `<h2>Bienvenue sur Musica Incognita</h2>
-  <p class="lead">Une encyclopédie de poche pour découvrir des scènes musicales : <b>${s.artists}</b> artistes, <b>${s.albums}</b> albums conseillés,
-  <b>${s.subgenres}</b> sous-genres répartis en ${s.families} familles, ${s.countries} pays — dont ${s.women} artistes femmes ou groupes avec au moins une femme. Symboles : <span class="sx s-f">♀</span> féminin, <span class="sx s-x">♀♂</span> mixte, <span class="sx s-m">♂</span> masculin, <span class="sx s-n">⚲</span> non binaire.</p>
-  <p class="lead">Ouvre une famille pour voir ses artistes les plus populaires, un sous-genre pour ses incontournables, puis suis les liens d’artiste en artiste.
-  Les filtres à gauche (pays, composition, album classé, décennie) s’appliquent partout. ★ = album présent dans un classement Rolling Stone 500 ou Pitchfork.</p>
+  <p class="lead">Envie d’écouter autre chose ? Choisis un style que tu ne connais pas — jungle, city pop, éthio-jazz, coldwave… —
+  et commence par l’album que l’on te conseille pour chaque artiste. Puis rebondis : chaque fiche mène à des artistes proches et à des scènes voisines.</p>
+  <p class="lead">Ce n’est pas un catalogue : juste les portes d’entrée de <b>${s.subgenres}</b> styles, à travers ${s.artists} artistes de ${s.countries} pays.
+  Les filtres à gauche (pays, composition, album classé, décennie) s’appliquent partout. ★ = album présent dans un classement Rolling Stone 500 ou Pitchfork ;
+  <span class="sx s-f">♀</span> féminin, <span class="sx s-x">♀♂</span> mixte, <span class="sx s-m">♂</span> masculin, <span class="sx s-n">⚲</span> non binaire.</p>
   <h3>Portails</h3>
   <div class="cols">${DB.families.map(f => `<div class="portal"><h4><a href="#/f/${f.id}">${esc(f.name)}</a></h4>
     ${inl(f.subs.map(id => `${sLink(id)} <small>(${S[id].artists.length})</small>`))}</div>`).join('')}</div>`;
