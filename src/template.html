@@ -209,14 +209,21 @@ ol.al i{font-size:var(--t-lead);font-weight:600;font-style:normal}
 /* ---------- mobile : en-tête sur deux lignes, filtres en tiroir, tableaux en fiches ---------- */
 @media (max-width:800px){
   :root{--control-h:44px;--check:20px}
-  header{flex-wrap:wrap;gap:var(--s-2);height:auto;padding:var(--s-3) var(--s-4)}
-  header h1{flex:1;font-size:var(--t-md)}
+  /* deux lignes : marque + actions, puis filtres + recherche pleine largeur */
+  header{display:grid;grid-template-columns:var(--control-h) minmax(0,1fr) auto auto auto;gap:var(--s-2) var(--s-1);height:auto;padding:var(--s-3)}
+  header h1{grid-area:1/1/2/3;overflow:hidden;font-size:clamp(14px,4.4vw,var(--t-md));text-overflow:ellipsis}
+  #rank{grid-area:1/3}
+  #rnd{grid-area:1/4}
+  .lsw{grid-area:1/5;margin-left:var(--s-1)}
   #rnd span,#rank span:not(.star),.searchwrap kbd,#burger{display:none}
   #rank,#rnd{padding:0 var(--s-3)}
   .lsw button{padding:0 var(--s-2)}
-  .searchwrap{order:3;flex:1 1 180px;max-width:none;margin:0}
-  #menu{order:4}
-  #q{padding-right:var(--s-4)}
+  .searchwrap{grid-area:2/2/3/6;max-width:none;margin:0 0 0 var(--s-1)}
+  #menu{grid-area:2/1;position:relative}
+  #menu .badge{position:absolute;top:calc(-1 * var(--s-1));right:calc(-1 * var(--s-1));min-width:var(--s-5);height:var(--s-5);padding:0 var(--s-1);border-radius:var(--r-pill);background:var(--link);color:var(--bg);font:600 var(--t-xs)/var(--s-5) var(--txt);text-align:center}
+  #menu .badge:empty{display:none}
+  #q{padding-right:var(--s-4);font-size:var(--t-lead)}
+  #q::placeholder{font-size:var(--t-ui)}
   .ms>input{font-size:var(--t-lead)}
   .mob{display:inline-flex}
   .layout{display:block}
@@ -262,7 +269,7 @@ ol.al i{font-size:var(--t-lead);font-weight:600;font-style:normal}
   <a class="btn hlink" id="rank" href="#/classements" title="Classement agrégé des albums" data-en-title="Aggregate album ranking"><span class="star">★</span><span data-en="Album ranking">Classement des albums</span></a>
   <button class="btn" id="rnd" title="Un artiste au hasard dans toute la base" data-en-title="A random artist from the whole database"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><circle cx="8.5" cy="8.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.3" fill="currentColor" stroke="none"/></svg><span data-en="Random">Au hasard</span></button>
   <div class="lsw" role="group" aria-label="Language / Langue"><button data-l="en" lang="en" title="English">EN</button><button data-l="fr" lang="fr" title="Français">FR</button></div>
-  <button class="btn mob" id="menu" aria-controls="side">Filtres</button>
+  <button class="btn ic mob" id="menu" aria-controls="side" aria-label="Filtres" title="Filtres" data-en-title="Filters"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h10M18 7h2M4 17h4M12 17h8"/><circle cx="16" cy="7" r="2"/><circle cx="10" cy="17" r="2"/></svg><span class="badge"></span></button>
 </header>
 <div id="ov"></div>
 <div class="layout">
@@ -613,7 +620,8 @@ function render() {
   document.querySelectorAll('#main table.wt').forEach(t => { const hd = [...t.rows[0].cells].map(c => c.textContent);
     [...t.rows].slice(1).forEach(r => [...r.cells].forEach((c, i) => c.dataset.l = hd[i] || '')); });
   const nf = st.country.length + st.dec.length + st.sex.length + st.sty.length + (st.canon ? 1 : 0);
-  $('#menu').textContent = T('Filtres', 'Filters') + (nf ? ` (${nf})` : '');
+  $('#menu .badge').textContent = nf || '';
+  $('#menu').setAttribute('aria-label', T('Filtres', 'Filters') + (nf ? ` (${nf})` : ''));
   const cm = $('#chartMore'); if (cm) cm.onclick = () => { const y = window.scrollY; chartLimit += 100; render(); window.scrollTo(0, y); };
   const c = $('#clearf'); if (c) c.onclick = e => { e.preventDefault(); $('#reset').click(); };
 }
