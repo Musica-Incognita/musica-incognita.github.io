@@ -12,10 +12,10 @@ Ouvrir `index.html` dans un navigateur (double-clic). Aucun serveur, aucune conn
 intégrées dans la page.
 
 - **Arborescence à gauche** : familles → sous-genres (avec le nombre d'artistes correspondant aux filtres).
-- **Filtres** : famille, pays, artistes féminines (femmes solo / groupes féminins, ou y compris groupes menés par
+- **Filtres** : famille, pays, case « artistes féminines uniquement » (femmes solo, groupes féminins ou menés par
   une femme), décennie des débuts. Avec un filtre actif, l'accueil liste tous les artistes correspondants par sous-genre.
 - **Recherche** (touche `/`) : artistes, albums, sous-genres.
-- **Au hasard** : un artiste tiré au sort parmi ceux qui passent les filtres.
+- **Au hasard** : un artiste tiré au sort dans toute la base (les filtres sont ignorés).
 - **Fiche artiste** : 3 albums conseillés (★ = présent dans un classement Rolling Stone 500 / Pitchfork),
   albums les plus écoutés selon ListenBrainz, artistes proches (lien éditorial ou auditeurs communs) et même scène.
 

@@ -25,6 +25,7 @@ header h1 a:hover{color:inherit}
 .layout{display:grid;grid-template-columns:280px 1fr;min-height:calc(100vh - 58px)}
 aside{border-right:1px solid var(--line);padding:16px;overflow:auto;position:sticky;top:58px;height:calc(100vh - 58px)}
 aside label{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:12px 0 4px}
+aside label.chk{display:flex;gap:8px;align-items:center;text-transform:none;letter-spacing:0;font-size:14px;color:var(--fg);margin-top:14px;cursor:pointer}
 aside select{width:100%;padding:6px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:inherit;font:inherit}
 .tree{margin-top:18px}
 .tree details{margin:2px 0}
@@ -71,18 +72,13 @@ ol.albums .t{font-size:17px;font-weight:600}
 <header>
   <h1><a href="#/">♪ New Music Finder</a></h1>
   <div class="searchwrap"><input id="q" placeholder="Chercher un artiste, un album, un sous-genre…" autocomplete="off"><div id="sugg"></div></div>
-  <button class="btn" id="rnd" title="Un artiste au hasard (selon les filtres)">Au hasard</button>
+  <button class="btn" id="rnd" title="Un artiste au hasard dans toute la base">Au hasard</button>
 </header>
 <div class="layout">
 <aside>
   <label for="fFam">Famille</label><select id="fFam"></select>
   <label for="fCountry">Pays</label><select id="fCountry"></select>
-  <label for="fFem">Artistes féminines</label>
-  <select id="fFem">
-    <option value="">Tout le monde</option>
-    <option value="fx">Femmes + groupes à chanteuse</option>
-    <option value="f">Femmes / groupes féminins</option>
-  </select>
+  <label class="chk"><input type="checkbox" id="fFem"> Artistes féminines uniquement</label>
   <label for="fDec">Décennie des débuts</label><select id="fDec"></select>
   <div style="margin-top:12px"><button class="btn" id="reset">Réinitialiser</button></div>
   <div class="tree" id="tree"></div>
@@ -112,8 +108,7 @@ function saveUrl() {
 function pass(a, ignore) {
   if (st.fam && ignore !== 'fam' && !a.fam.includes(st.fam)) return false;
   if (st.country && ignore !== 'country' && a.country !== st.country) return false;
-  if (st.fem === 'f' && a.g !== 'f') return false;
-  if (st.fem === 'fx' && !(a.g === 'f' || a.g === 'fx')) return false;
+  if (st.fem && !(a.g === 'f' || a.g === 'fx')) return false;
   if (st.dec && ignore !== 'dec' && String(a.dec) !== st.dec) return false;
   return true;
 }
@@ -135,7 +130,7 @@ function fillSelects() {
   $('#fDec').innerHTML = '<option value="">Toutes</option>' + Object.keys(dc).sort()
     .map(d => `<option value="${d}">${d}s (${dc[d]})</option>`).join('');
   $('#fDec').value = st.dec;
-  $('#fFem').value = st.fem;
+  $('#fFem').checked = !!st.fem;
 }
 function tree() {
   const cur = location.hash.match(/^#\/g\/(.+)/)?.[1];
@@ -176,7 +171,7 @@ function home() {
 function results() {
   const list = DB.artists.filter(a => pass(a));
   const parts = [];
-  if (st.fem) parts.push(st.fem === 'f' ? 'femmes / groupes féminins' : 'femmes et groupes menés par une femme');
+  if (st.fem) parts.push('artistes féminines');
   if (st.country) parts.push(country(st.country));
   if (st.dec) parts.push('débuts dans les ' + st.dec + 's');
   if (st.fam) parts.push(F[st.fam].name);
@@ -250,12 +245,12 @@ function render() {
   fillSelects(); tree(); saveUrl();
 }
 function onFilter() {
-  st.fam = $('#fFam').value; st.country = $('#fCountry').value; st.fem = $('#fFem').value; st.dec = $('#fDec').value;
+  st.fam = $('#fFam').value; st.country = $('#fCountry').value; st.fem = $('#fFem').checked ? '1' : ''; st.dec = $('#fDec').value;
   if (location.hash.startsWith('#/a/') && anyFilter()) location.hash = '#/'; else render();
 }
 ['#fFam', '#fCountry', '#fFem', '#fDec'].forEach(s => $(s).addEventListener('change', onFilter));
 $('#reset').onclick = () => { st.fam = st.country = st.fem = st.dec = ''; render(); };
-$('#rnd').onclick = () => { const l = DB.artists.filter(a => pass(a)); if (l.length) location.hash = '#/a/' + l[Math.floor(Math.random() * l.length)].id; };
+$('#rnd').onclick = () => { const l = DB.artists; location.hash = '#/a/' + l[Math.floor(Math.random() * l.length)].id; };
 window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
 
 // ---------- recherche ----------
