@@ -13262,7 +13262,8 @@
 "amerique-latine": "Latin America",
 "afrique": "Africa",
 "moyen-orient-maghreb-asie": "Middle East, Maghreb & Asia",
-"classique-moderne-experimental-bo": "Modern classical, experimental & soundtracks"
+"classique-moderne-experimental-bo": "Modern classical, experimental & soundtracks",
+"musiques-d-europe": "European music"
 },
 "subgenres": {
 "rock-n-roll": [
@@ -14288,27 +14289,64 @@
 "ranchera-musique-regionale-mexicaine": [
 "Ranchera & regional Mexican music",
 "Mariachi, ranchera, norteño and corridos: Mexico's popular song, from the charros to corridos tumbados."
+],
+"musiques-lusophones-d-afrique": [
+"Lusophone African music",
+"Angolan semba, Cape Verdean morna, Mozambican marrabenta, Bissau-Guinean gumbé: Africa singing in Portuguese and Creole."
+],
+"makossa-afrique-centrale": [
+"Makossa & Central Africa",
+"Cameroonian makossa and bikutsi, Gabonese song: the heart of the continent, from Douala to Libreville."
+],
+"afrique-de-l-est-australe-ocean-indien": [
+"East & Southern Africa, Indian Ocean",
+"Benga, taarab, chimurenga, valiha and Horn of Africa grooves: from Kenya to Zimbabwe, from Djibouti to Madagascar."
+],
+"asie-centrale-caucase-himalaya": [
+"Central Asia, Caucasus & Himalaya",
+"Uzbek song, mugham, Nepalese Buddhist chant: music of the Silk Road and the mountains."
+],
+"asie-du-sud-est-pacifique": [
+"Southeast Asia & Pacific",
+"Thai rock, Pinoy rock, V-pop and Papua New Guinean music: from Bangkok to Port Moresby."
+],
+"balkans-europe-de-l-est": [
+"Balkans & Eastern Europe",
+"Gypsy brass bands, Bulgarian polyphony, Romanian fiddles: the popular music of the Balkans and the Carpathians."
 ]
 },
 "countries": {
+"AL": "Albania",
 "AM": "Armenia",
+"AO": "Angola",
 "AR": "Argentina",
 "AT": "Austria",
 "AU": "Australia",
+"AZ": "Azerbaijan",
+"BA": "Bosnia and Herzegovina",
 "BB": "Barbados",
 "BE": "Belgium",
+"BF": "Burkina Faso",
+"BG": "Bulgaria",
 "BJ": "Benin",
+"BO": "Bolivia",
 "BR": "Brazil",
+"BS": "Bahamas",
 "BY": "Belarus",
+"BZ": "Belize",
 "CA": "Canada",
 "CD": "DR Congo",
 "CH": "Switzerland",
 "CI": "Côte d'Ivoire",
 "CL": "Chile",
+"CM": "Cameroon",
 "CN": "China",
 "CO": "Colombia",
 "CU": "Cuba",
+"CV": "Cape Verde",
+"CZ": "Czech Republic",
 "DE": "Germany",
+"DJ": "Djibouti",
 "DK": "Denmark",
 "DO": "Dominican Republic",
 "DZ": "Algeria",
@@ -14316,61 +14354,96 @@
 "EE": "Estonia",
 "EG": "Egypt",
 "EH": "Western Sahara",
+"ER": "Eritrea",
 "ES": "Spain",
 "ET": "Ethiopia",
 "FI": "Finland",
 "FR": "France",
+"GA": "Gabon",
 "GB": "United Kingdom",
+"GE": "Georgia",
 "GH": "Ghana",
+"GL": "Greenland",
 "GM": "Gambia",
 "GN": "Guinea",
 "GR": "Greece",
+"GT": "Guatemala",
+"GW": "Guinea-Bissau",
+"GY": "Guyana",
 "HK": "Hong Kong",
+"HN": "Honduras",
+"HR": "Croatia",
 "HT": "Haiti",
+"HU": "Hungary",
+"ID": "Indonesia",
 "IE": "Ireland",
 "IL": "Israel",
 "IN": "India",
+"IQ": "Iraq",
 "IR": "Iran",
 "IS": "Iceland",
 "IT": "Italy",
 "JM": "Jamaica",
 "JP": "Japan",
+"KE": "Kenya",
 "KR": "South Korea",
 "KW": "Kuwait",
 "LB": "Lebanon",
+"LT": "Lithuania",
+"LY": "Libya",
 "MA": "Morocco",
 "MD": "Moldova",
+"MG": "Madagascar",
 "ML": "Mali",
 "MN": "Mongolia",
+"MR": "Mauritania",
 "MX": "Mexico",
+"MY": "Malaysia",
+"MZ": "Mozambique",
 "NE": "Niger",
 "NG": "Nigeria",
+"NI": "Nicaragua",
 "NL": "Netherlands",
 "NO": "Norway",
+"NP": "Nepal",
 "NZ": "New Zealand",
 "PA": "Panama",
 "PE": "Peru",
+"PG": "Papua New Guinea",
+"PH": "Philippines",
 "PK": "Pakistan",
 "PL": "Poland",
 "PR": "Puerto Rico",
+"PS": "Palestine",
 "PT": "Portugal",
+"RO": "Romania",
+"RS": "Serbia",
 "RU": "Russia",
+"SD": "Sudan",
 "SE": "Sweden",
 "SI": "Slovenia",
 "SL": "Sierra Leone",
 "SN": "Senegal",
+"SS": "South Sudan",
 "SY": "Syria",
 "SZ": "Eswatini",
+"TH": "Thailand",
 "TN": "Tunisia",
 "TR": "Turkey",
 "TT": "Trinidad and Tobago",
 "TW": "Taiwan",
+"TZ": "Tanzania",
 "UA": "Ukraine",
+"UG": "Uganda",
 "US": "United States",
 "UY": "Uruguay",
+"UZ": "Uzbekistan",
+"VC": "Saint Vincent and the Grenadines",
 "VE": "Venezuela",
+"VN": "Vietnam",
 "ZA": "South Africa",
-"ZM": "Zambia"
+"ZM": "Zambia",
+"ZW": "Zimbabwe"
 },
 "charts": {
 "RS 21e": [
@@ -14731,7 +14804,10 @@
 "musique-senegalaise-mbalax-co",
 "rumba-congolaise-soukous",
 "blues-touareg-desert",
-"musiques-ethiopiennes-ethio-jazz"
+"musiques-ethiopiennes-ethio-jazz",
+"musiques-lusophones-d-afrique",
+"makossa-afrique-centrale",
+"afrique-de-l-est-australe-ocean-indien"
 ]
 },
 {
@@ -14742,7 +14818,9 @@
 "tarab-musique-arabe-classique",
 "pop-psyche-anatolienne-et-iranienne",
 "musique-filmi-indienne",
-"musique-classique-indienne-qawwali"
+"musique-classique-indienne-qawwali",
+"asie-centrale-caucase-himalaya",
+"asie-du-sud-est-pacifique"
 ]
 },
 {
@@ -14754,6 +14832,13 @@
 "drone-ambient-experimental",
 "musique-bruitiste-noise-power-electronics",
 "musique-de-film"
+]
+},
+{
+"id": "musiques-d-europe",
+"name": "Musiques d'Europe",
+"subs": [
+"balkans-europe-de-l-est"
 ]
 }
 ],
@@ -14971,7 +15056,8 @@
 "rush",
 "camel",
 "renaissance",
-"van-der-graaf-generator"
+"van-der-graaf-generator",
+"omega"
 ]
 },
 {
@@ -15077,7 +15163,8 @@
 "glenn-branca",
 "jim-orourke",
 "yoko-ono",
-"stolen-babies"
+"stolen-babies",
+"the-plastic-people-of-the-universe"
 ]
 },
 {
@@ -15683,7 +15770,8 @@
 "ezra-furman",
 "tash-sultana",
 "g-flip",
-"mk-gee"
+"mk-gee",
+"nanook"
 ]
 },
 {
@@ -17525,7 +17613,9 @@
 "ratking",
 "saba",
 "mykki-blanco",
-"die-antwoord"
+"die-antwoord",
+"dam",
+"rich-brian"
 ]
 },
 {
@@ -17828,7 +17918,8 @@
 "khalid",
 "tirzah",
 "dua-saleh",
-"mk-gee"
+"mk-gee",
+"yuna"
 ]
 },
 {
@@ -18013,7 +18104,8 @@
 "matana-roberts",
 "patty-waters",
 "sonny-sharrock",
-"charlie-haden"
+"charlie-haden",
+"ganelin-trio"
 ]
 },
 {
@@ -18063,7 +18155,9 @@
 "michel-petrucciani",
 "avishai-cohen",
 "tigran-hamasyan",
-"dave-holland"
+"dave-holland",
+"elina-duni",
+"aziza-mustafa-zadeh"
 ]
 },
 {
@@ -19065,7 +19159,9 @@
 "machel-montano",
 "bunji-garlin",
 "destra-garcia",
-"ras-shorty-i"
+"ras-shorty-i",
+"exuma",
+"kevin-lyttle"
 ]
 },
 {
@@ -19303,7 +19399,11 @@
 "natalia-lafourcade",
 "susana-baca",
 "facundo-cabral",
-"soledad-bravo"
+"soledad-bravo",
+"andy-palacio",
+"aurelio",
+"los-kjarkas",
+"carlos-mejia-godoy"
 ]
 },
 {
@@ -19494,7 +19594,8 @@
 "sona-jobarteh",
 "bembeya-jazz-national",
 "kandia-kouyate",
-"ballake-sissoko"
+"ballake-sissoko",
+"victor-deme"
 ]
 },
 {
@@ -19551,7 +19652,8 @@
 "songhoy-blues",
 "group-doueh",
 "etran-de-l-air",
-"mariem-hassan"
+"mariem-hassan",
+"noura-mint-seymali"
 ]
 },
 {
@@ -19590,7 +19692,8 @@
 "hamid-el-kasri",
 "cheba-zahouania",
 "carte-de-sejour",
-"acid-arab"
+"acid-arab",
+"ahmed-fakroun"
 ]
 },
 {
@@ -19608,7 +19711,8 @@
 "sabah",
 "asmahan",
 "sabah-fakhri",
-"ziad-rahbani"
+"ziad-rahbani",
+"kazem-el-saher"
 ]
 },
 {
@@ -19720,7 +19824,8 @@
 "caroline-shaw",
 "agnes-obel",
 "hauschka",
-"andrea-bocelli"
+"andrea-bocelli",
+"2cellos"
 ]
 },
 {
@@ -19973,7 +20078,8 @@
 "jenni-rivera",
 "jose-feliciano",
 "jon-secada",
-"juan-luis-guerra"
+"juan-luis-guerra",
+"ricardo-arjona"
 ]
 },
 {
@@ -20031,7 +20137,8 @@
 "marianne-faithfull",
 "jack-white",
 "sting",
-"steve-winwood"
+"steve-winwood",
+"katie-melua"
 ]
 },
 {
@@ -20198,7 +20305,8 @@
 "tenor-saw",
 "ziggy-marley",
 "stephen-marley",
-"damian-marley"
+"damian-marley",
+"eddy-grant"
 ]
 },
 {
@@ -20352,6 +20460,85 @@
 "artists": [
 "vicente-fernandez",
 "carin-leon"
+]
+},
+{
+"id": "musiques-lusophones-d-afrique",
+"name": "Musiques lusophones d'Afrique",
+"family": "afrique",
+"era": "1960-2025",
+"desc": "Semba angolais, morna du Cap-Vert, marrabenta mozambicaine, gumbé bissau-guinéen : l'Afrique qui chante en portugais et en créole.",
+"artists": [
+"cesaria-evora",
+"bonga",
+"ghorwane",
+"manecas-costa"
+]
+},
+{
+"id": "makossa-afrique-centrale",
+"name": "Makossa & Afrique centrale",
+"family": "afrique",
+"era": "1960-2025",
+"desc": "Makossa et bikutsi du Cameroun, chanson gabonaise : le cœur du continent, de Douala à Libreville.",
+"artists": [
+"manu-dibango",
+"pierre-akendengue"
+]
+},
+{
+"id": "afrique-de-l-est-australe-ocean-indien",
+"name": "Afrique de l'Est, australe & océan Indien",
+"family": "afrique",
+"era": "1960-2025",
+"desc": "Benga, taarab, chimurenga, valiha et groove de la Corne : du Kenya au Zimbabwe, de Djibouti à Madagascar.",
+"artists": [
+"ayub-ogada",
+"remmy-ongala",
+"geoffrey-oryema",
+"oliver-mtukudzi",
+"justin-vali",
+"groupe-rtd",
+"asmara-all-stars",
+"sharhabil-ahmed",
+"emmanuel-jal"
+]
+},
+{
+"id": "asie-centrale-caucase-himalaya",
+"name": "Asie centrale, Caucase & Himalaya",
+"family": "moyen-orient-maghreb-asie",
+"era": "1960-2025",
+"desc": "Chant ouzbek, mugham, chants bouddhistes népalais : les musiques de la route de la soie et des montagnes.",
+"artists": [
+"sevara-nazarkhan",
+"ani-choying-drolma"
+]
+},
+{
+"id": "asie-du-sud-est-pacifique",
+"name": "Asie du Sud-Est & Pacifique",
+"family": "moyen-orient-maghreb-asie",
+"era": "1970-2025",
+"desc": "Rock thaï, pinoy rock, V-pop et musiques de Papouasie : de Bangkok à Port Moresby.",
+"artists": [
+"carabao",
+"eraserheads",
+"son-tung-m-tp",
+"george-telek"
+]
+},
+{
+"id": "balkans-europe-de-l-est",
+"name": "Balkans & Europe de l'Est",
+"family": "musiques-d-europe",
+"era": "1950-2025",
+"desc": "Fanfares tziganes, polyphonies bulgares, violons roumains : les musiques populaires des Balkans et des Carpates.",
+"artists": [
+"goran-bregovic",
+"le-mystere-des-voix-bulgares",
+"taraf-de-haidouks",
+"boban-markovic-orkestar"
 ]
 }
 ],
@@ -22948,8 +23135,8 @@
 "v": 1,
 "mb": "fdd96703-7b21-365e-bdea-38029fbeb84e",
 "c": [
-"RS500 #2",
 "Pitchfork 60s #2",
+"RS500 #2",
 "Paste 300 #10",
 "Apple 100 #20",
 "NME 500 #26"
@@ -26763,6 +26950,10 @@
 [
 "van-der-graaf-generator",
 "s"
+],
+[
+"omega",
+"s"
 ]
 ],
 "begin": 1968,
@@ -26832,6 +27023,10 @@
 [
 "van-der-graaf-generator",
 "s"
+],
+[
+"omega",
+"s"
 ]
 ],
 "begin": 1968,
@@ -26898,6 +27093,10 @@
 [
 "van-der-graaf-generator",
 "s"
+],
+[
+"omega",
+"s"
 ]
 ],
 "begin": 1967,
@@ -26958,6 +27157,10 @@
 [
 "van-der-graaf-generator",
 "s"
+],
+[
+"omega",
+"s"
 ]
 ],
 "begin": 1967,
@@ -27017,6 +27220,10 @@
 ],
 [
 "van-der-graaf-generator",
+"s"
+],
+[
+"omega",
 "s"
 ]
 ],
@@ -27088,6 +27295,10 @@
 [
 "van-der-graaf-generator",
 "s"
+],
+[
+"omega",
+"s"
 ]
 ],
 "begin": 1968,
@@ -27147,6 +27358,10 @@
 ],
 [
 "van-der-graaf-generator",
+"s"
+],
+[
+"omega",
 "s"
 ]
 ],
@@ -27214,6 +27429,10 @@
 [
 "van-der-graaf-generator",
 "s"
+],
+[
+"omega",
+"s"
 ]
 ],
 "begin": 1969,
@@ -27273,6 +27492,10 @@
 ],
 [
 "renaissance",
+"s"
+],
+[
+"omega",
 "s"
 ]
 ],
@@ -90280,8 +90503,8 @@
 "c": [
 "RS Hip-hop #1",
 "RS500 #22",
-"Apple 100 #32",
 "Pitchfork 90s #32",
+"Apple 100 #32",
 "Paste 300 #59",
 "NME 500 #338"
 ]
@@ -91204,8 +91427,8 @@
 "c": [
 "Pitchfork 80s #3",
 "RS Hip-hop #49",
-"Apple 100 #70",
 "RS500 #70",
+"Apple 100 #70",
 "Paste 300 #106"
 ]
 },
@@ -105602,8 +105825,8 @@
 "t": "Maggot Brain",
 "y": 1971,
 "c": [
-"Pitchfork 70s #17",
 "Paste 300 #17",
+"Pitchfork 70s #17",
 "RS500 #136"
 ]
 },
@@ -149605,6 +149828,14 @@
 [
 "ras-shorty-i",
 "s"
+],
+[
+"exuma",
+"s"
+],
+[
+"kevin-lyttle",
+"s"
 ]
 ]
 },
@@ -149652,6 +149883,14 @@
 ],
 [
 "ras-shorty-i",
+"s"
+],
+[
+"exuma",
+"s"
+],
+[
+"kevin-lyttle",
 "s"
 ]
 ],
@@ -149709,6 +149948,14 @@
 [
 "ras-shorty-i",
 "s"
+],
+[
+"exuma",
+"s"
+],
+[
+"kevin-lyttle",
+"s"
 ]
 ],
 "begin": 1940,
@@ -149759,6 +150006,14 @@
 [
 "ras-shorty-i",
 "s"
+],
+[
+"exuma",
+"s"
+],
+[
+"kevin-lyttle",
+"s"
 ]
 ],
 "begin": 1927,
@@ -149806,6 +150061,14 @@
 ],
 [
 "ras-shorty-i",
+"s"
+],
+[
+"exuma",
+"s"
+],
+[
+"kevin-lyttle",
 "s"
 ]
 ],
@@ -149857,6 +150120,14 @@
 [
 "ras-shorty-i",
 "s"
+],
+[
+"exuma",
+"s"
+],
+[
+"kevin-lyttle",
+"s"
 ]
 ],
 "begin": 1978,
@@ -149905,6 +150176,14 @@
 [
 "ras-shorty-i",
 "s"
+],
+[
+"exuma",
+"s"
+],
+[
+"kevin-lyttle",
+"s"
 ]
 ],
 "begin": 1982,
@@ -149952,6 +150231,14 @@
 ],
 [
 "destra-garcia",
+"s"
+],
+[
+"exuma",
+"s"
+],
+[
+"kevin-lyttle",
 "s"
 ]
 ],
@@ -159921,6 +160208,10 @@
 ],
 "sim": [
 [
+"manu-dibango",
+"e"
+],
+[
 "tony-allen",
 "s"
 ],
@@ -159954,10 +160245,6 @@
 ],
 [
 "geraldo-pino",
-"s"
-],
-[
-"angelique-kidjo",
 "s"
 ]
 ],
@@ -165654,6 +165941,10 @@
 [
 "mariem-hassan",
 "s"
+],
+[
+"noura-mint-seymali",
+"s"
 ]
 ],
 "begin": 1982,
@@ -165723,6 +166014,10 @@
 ],
 [
 "mariem-hassan",
+"s"
+],
+[
+"noura-mint-seymali",
 "s"
 ]
 ],
@@ -165794,6 +166089,10 @@
 [
 "mariem-hassan",
 "s"
+],
+[
+"noura-mint-seymali",
+"s"
 ]
 ],
 "begin": 1986,
@@ -165857,6 +166156,10 @@
 ],
 [
 "mariem-hassan",
+"s"
+],
+[
+"noura-mint-seymali",
 "s"
 ]
 ],
@@ -165923,6 +166226,10 @@
 [
 "mariem-hassan",
 "s"
+],
+[
+"noura-mint-seymali",
+"s"
 ]
 ],
 "type": "Group",
@@ -165979,6 +166286,10 @@
 ],
 [
 "mariem-hassan",
+"s"
+],
+[
+"noura-mint-seymali",
 "s"
 ]
 ],
@@ -166038,6 +166349,10 @@
 [
 "mariem-hassan",
 "s"
+],
+[
+"noura-mint-seymali",
+"s"
 ]
 ],
 "type": "Group",
@@ -166094,6 +166409,10 @@
 ],
 [
 "mariem-hassan",
+"s"
+],
+[
+"noura-mint-seymali",
 "s"
 ]
 ],
@@ -166152,6 +166471,10 @@
 ],
 [
 "etran-de-l-air",
+"s"
+],
+[
+"noura-mint-seymali",
 "s"
 ]
 ],
@@ -167508,6 +167831,10 @@
 [
 "ziad-rahbani",
 "s"
+],
+[
+"kazem-el-saher",
+"s"
 ]
 ],
 "begin": 1898,
@@ -167570,6 +167897,10 @@
 [
 "ziad-rahbani",
 "s"
+],
+[
+"kazem-el-saher",
+"s"
 ]
 ],
 "begin": 1935,
@@ -167623,6 +167954,10 @@
 [
 "ziad-rahbani",
 "s"
+],
+[
+"kazem-el-saher",
+"s"
 ]
 ],
 "begin": 1929,
@@ -167674,6 +168009,10 @@
 ],
 [
 "ziad-rahbani",
+"s"
+],
+[
+"kazem-el-saher",
 "s"
 ]
 ],
@@ -167727,6 +168066,10 @@
 [
 "ziad-rahbani",
 "s"
+],
+[
+"kazem-el-saher",
+"s"
 ]
 ]
 },
@@ -167775,6 +168118,10 @@
 ],
 [
 "ziad-rahbani",
+"s"
+],
+[
+"kazem-el-saher",
 "s"
 ]
 ]
@@ -167828,6 +168175,10 @@
 [
 "ziad-rahbani",
 "s"
+],
+[
+"kazem-el-saher",
+"s"
 ]
 ],
 "begin": 1912,
@@ -167880,6 +168231,10 @@
 ],
 [
 "ziad-rahbani",
+"s"
+],
+[
+"kazem-el-saher",
 "s"
 ]
 ],
@@ -167936,6 +168291,10 @@
 ],
 [
 "sabah-fakhri",
+"s"
+],
+[
+"kazem-el-saher",
 "s"
 ]
 ],
@@ -224015,27 +224374,2271 @@
 "begin": 1924,
 "type": "Person",
 "mbid": "83e71a21-caf7-4e48-8ff7-6512d51e88a3"
+},
+{
+"id": "cesaria-evora",
+"name": "Cesária Évora",
+"country": "CV",
+"g": "f",
+"albums": [
+{
+"t": "Miss Perfumado",
+"y": 1992
+},
+{
+"t": "Café Atlantico",
+"y": 1999
+},
+{
+"t": "Voz d'Amor",
+"y": 2003
+}
+],
+"subs": [
+"musiques-lusophones-d-afrique"
+],
+"sim": [
+[
+"bonga",
+"s"
+],
+[
+"ghorwane",
+"s"
+],
+[
+"manecas-costa",
+"s"
+]
+]
+},
+{
+"id": "bonga",
+"name": "Bonga",
+"country": "AO",
+"g": "",
+"albums": [
+{
+"t": "Angola 72",
+"y": 1972
+},
+{
+"t": "Angola 74",
+"y": 1974
+}
+],
+"subs": [
+"musiques-lusophones-d-afrique"
+],
+"sim": [
+[
+"cesaria-evora",
+"s"
+],
+[
+"ghorwane",
+"s"
+],
+[
+"manecas-costa",
+"s"
+]
+]
+},
+{
+"id": "ghorwane",
+"name": "Ghorwane",
+"country": "MZ",
+"g": "",
+"albums": [
+{
+"t": "Majurugenta",
+"y": 1993
+}
+],
+"subs": [
+"musiques-lusophones-d-afrique"
+],
+"sim": [
+[
+"cesaria-evora",
+"s"
+],
+[
+"bonga",
+"s"
+],
+[
+"manecas-costa",
+"s"
+]
+]
+},
+{
+"id": "manecas-costa",
+"name": "Manecas Costa",
+"country": "GW",
+"g": "",
+"albums": [
+{
+"t": "Paraíso di Gumbe",
+"y": 2003
+}
+],
+"subs": [
+"musiques-lusophones-d-afrique"
+],
+"sim": [
+[
+"cesaria-evora",
+"s"
+],
+[
+"bonga",
+"s"
+],
+[
+"ghorwane",
+"s"
+]
+]
+},
+{
+"id": "manu-dibango",
+"name": "Manu Dibango",
+"country": "CM",
+"g": "",
+"albums": [
+{
+"t": "Soul Makossa",
+"y": 1972
+},
+{
+"t": "Wakafrika",
+"y": 1994
+}
+],
+"subs": [
+"makossa-afrique-centrale"
+],
+"sim": [
+[
+"fela-kuti",
+"e"
+],
+[
+"pierre-akendengue",
+"s"
+]
+]
+},
+{
+"id": "pierre-akendengue",
+"name": "Pierre Akendengué",
+"country": "GA",
+"g": "",
+"albums": [
+{
+"t": "Nandipo",
+"y": 1974
+}
+],
+"subs": [
+"makossa-afrique-centrale"
+],
+"sim": [
+[
+"manu-dibango",
+"s"
+]
+]
+},
+{
+"id": "ayub-ogada",
+"name": "Ayub Ogada",
+"country": "KE",
+"g": "",
+"albums": [
+{
+"t": "En Mana Kuoyo",
+"y": 1993
+}
+],
+"subs": [
+"afrique-de-l-est-australe-ocean-indien"
+],
+"sim": [
+[
+"remmy-ongala",
+"s"
+],
+[
+"geoffrey-oryema",
+"s"
+],
+[
+"oliver-mtukudzi",
+"s"
+],
+[
+"justin-vali",
+"s"
+],
+[
+"groupe-rtd",
+"s"
+],
+[
+"asmara-all-stars",
+"s"
+],
+[
+"sharhabil-ahmed",
+"s"
+],
+[
+"emmanuel-jal",
+"s"
+]
+]
+},
+{
+"id": "remmy-ongala",
+"name": "Remmy Ongala",
+"country": "TZ",
+"g": "",
+"albums": [
+{
+"t": "Songs for the Poor Man",
+"y": 1989
+}
+],
+"subs": [
+"afrique-de-l-est-australe-ocean-indien"
+],
+"sim": [
+[
+"ayub-ogada",
+"s"
+],
+[
+"geoffrey-oryema",
+"s"
+],
+[
+"oliver-mtukudzi",
+"s"
+],
+[
+"justin-vali",
+"s"
+],
+[
+"groupe-rtd",
+"s"
+],
+[
+"asmara-all-stars",
+"s"
+],
+[
+"sharhabil-ahmed",
+"s"
+],
+[
+"emmanuel-jal",
+"s"
+]
+]
+},
+{
+"id": "geoffrey-oryema",
+"name": "Geoffrey Oryema",
+"country": "UG",
+"g": "",
+"albums": [
+{
+"t": "Exile",
+"y": 1990
+}
+],
+"subs": [
+"afrique-de-l-est-australe-ocean-indien"
+],
+"sim": [
+[
+"ayub-ogada",
+"s"
+],
+[
+"remmy-ongala",
+"s"
+],
+[
+"oliver-mtukudzi",
+"s"
+],
+[
+"justin-vali",
+"s"
+],
+[
+"groupe-rtd",
+"s"
+],
+[
+"asmara-all-stars",
+"s"
+],
+[
+"sharhabil-ahmed",
+"s"
+],
+[
+"emmanuel-jal",
+"s"
+]
+]
+},
+{
+"id": "oliver-mtukudzi",
+"name": "Oliver Mtukudzi",
+"country": "ZW",
+"g": "",
+"albums": [
+{
+"t": "Tuku Music",
+"y": 1998
+}
+],
+"subs": [
+"afrique-de-l-est-australe-ocean-indien"
+],
+"sim": [
+[
+"ayub-ogada",
+"s"
+],
+[
+"remmy-ongala",
+"s"
+],
+[
+"geoffrey-oryema",
+"s"
+],
+[
+"justin-vali",
+"s"
+],
+[
+"groupe-rtd",
+"s"
+],
+[
+"asmara-all-stars",
+"s"
+],
+[
+"sharhabil-ahmed",
+"s"
+],
+[
+"emmanuel-jal",
+"s"
+]
+]
+},
+{
+"id": "justin-vali",
+"name": "Justin Vali",
+"country": "MG",
+"g": "",
+"albums": [
+{
+"t": "The Truth (Ny Marina)",
+"y": 1995
+}
+],
+"subs": [
+"afrique-de-l-est-australe-ocean-indien"
+],
+"sim": [
+[
+"ayub-ogada",
+"s"
+],
+[
+"remmy-ongala",
+"s"
+],
+[
+"geoffrey-oryema",
+"s"
+],
+[
+"oliver-mtukudzi",
+"s"
+],
+[
+"groupe-rtd",
+"s"
+],
+[
+"asmara-all-stars",
+"s"
+],
+[
+"sharhabil-ahmed",
+"s"
+],
+[
+"emmanuel-jal",
+"s"
+]
+]
+},
+{
+"id": "groupe-rtd",
+"name": "Groupe RTD",
+"country": "DJ",
+"g": "",
+"albums": [
+{
+"t": "The Dancing Devils of Djibouti",
+"y": 2019
+}
+],
+"subs": [
+"afrique-de-l-est-australe-ocean-indien"
+],
+"sim": [
+[
+"ayub-ogada",
+"s"
+],
+[
+"remmy-ongala",
+"s"
+],
+[
+"geoffrey-oryema",
+"s"
+],
+[
+"oliver-mtukudzi",
+"s"
+],
+[
+"justin-vali",
+"s"
+],
+[
+"asmara-all-stars",
+"s"
+],
+[
+"sharhabil-ahmed",
+"s"
+],
+[
+"emmanuel-jal",
+"s"
+]
+]
+},
+{
+"id": "asmara-all-stars",
+"name": "Asmara All Stars",
+"country": "ER",
+"g": "",
+"albums": [
+{
+"t": "Eritrea's Got Soul",
+"y": 2010
+}
+],
+"subs": [
+"afrique-de-l-est-australe-ocean-indien"
+],
+"sim": [
+[
+"ayub-ogada",
+"s"
+],
+[
+"remmy-ongala",
+"s"
+],
+[
+"geoffrey-oryema",
+"s"
+],
+[
+"oliver-mtukudzi",
+"s"
+],
+[
+"justin-vali",
+"s"
+],
+[
+"groupe-rtd",
+"s"
+],
+[
+"sharhabil-ahmed",
+"s"
+],
+[
+"emmanuel-jal",
+"s"
+]
+]
+},
+{
+"id": "sharhabil-ahmed",
+"name": "Sharhabil Ahmed",
+"country": "SD",
+"g": "",
+"albums": [
+{
+"t": "The King of Sudanese Jazz",
+"y": 2014,
+"k": "compil"
+}
+],
+"subs": [
+"afrique-de-l-est-australe-ocean-indien"
+],
+"sim": [
+[
+"ayub-ogada",
+"s"
+],
+[
+"remmy-ongala",
+"s"
+],
+[
+"geoffrey-oryema",
+"s"
+],
+[
+"oliver-mtukudzi",
+"s"
+],
+[
+"justin-vali",
+"s"
+],
+[
+"groupe-rtd",
+"s"
+],
+[
+"asmara-all-stars",
+"s"
+],
+[
+"emmanuel-jal",
+"s"
+]
+]
+},
+{
+"id": "emmanuel-jal",
+"name": "Emmanuel Jal",
+"country": "SS",
+"g": "",
+"albums": [
+{
+"t": "Warchild",
+"y": 2008
+}
+],
+"subs": [
+"afrique-de-l-est-australe-ocean-indien"
+],
+"sim": [
+[
+"ayub-ogada",
+"s"
+],
+[
+"remmy-ongala",
+"s"
+],
+[
+"geoffrey-oryema",
+"s"
+],
+[
+"oliver-mtukudzi",
+"s"
+],
+[
+"justin-vali",
+"s"
+],
+[
+"groupe-rtd",
+"s"
+],
+[
+"asmara-all-stars",
+"s"
+],
+[
+"sharhabil-ahmed",
+"s"
+]
+]
+},
+{
+"id": "victor-deme",
+"name": "Victor Démé",
+"country": "BF",
+"g": "",
+"albums": [
+{
+"t": "Victor Démé",
+"y": 2008
+}
+],
+"subs": [
+"musique-mandingue-malienne"
+],
+"sim": [
+[
+"salif-keita",
+"s"
+],
+[
+"oumou-sangare",
+"s"
+],
+[
+"toumani-diabate",
+"s"
+],
+[
+"amadou-mariam",
+"s"
+],
+[
+"rokia-traore",
+"s"
+],
+[
+"fatoumata-diawara",
+"s"
+],
+[
+"ali-farka-toure",
+"s"
+],
+[
+"boubacar-traore",
+"s"
+],
+[
+"bassekou-kouyate",
+"s"
+],
+[
+"mory-kante",
+"s"
+]
+]
+},
+{
+"id": "noura-mint-seymali",
+"name": "Noura Mint Seymali",
+"country": "MR",
+"g": "f",
+"albums": [
+{
+"t": "Tzenni",
+"y": 2014
+},
+{
+"t": "Arbina",
+"y": 2016
+}
+],
+"subs": [
+"blues-touareg-desert"
+],
+"sim": [
+[
+"ali-farka-toure",
+"s"
+],
+[
+"tinariwen",
+"s"
+],
+[
+"bombino",
+"s"
+],
+[
+"mdou-moctar",
+"s"
+],
+[
+"tamikrest",
+"s"
+],
+[
+"les-filles-de-illighadad",
+"s"
+],
+[
+"songhoy-blues",
+"s"
+],
+[
+"group-doueh",
+"s"
+],
+[
+"etran-de-l-air",
+"s"
+],
+[
+"mariem-hassan",
+"s"
+]
+]
+},
+{
+"id": "ahmed-fakroun",
+"name": "Ahmed Fakroun",
+"country": "LY",
+"g": "",
+"albums": [
+{
+"t": "Mots d'Amour",
+"y": 1983
+}
+],
+"subs": [
+"rai-musiques-maghrebines"
+],
+"sim": [
+[
+"khaled",
+"s"
+],
+[
+"cheb-hasni",
+"s"
+],
+[
+"cheikha-rimitti",
+"s"
+],
+[
+"rachid-taha",
+"s"
+],
+[
+"cheb-mami",
+"s"
+],
+[
+"souad-massi",
+"s"
+],
+[
+"dahmane-el-harrachi",
+"s"
+],
+[
+"nass-el-ghiwane",
+"s"
+],
+[
+"hamid-el-kasri",
+"s"
+],
+[
+"cheba-zahouania",
+"s"
+]
+]
+},
+{
+"id": "kazem-el-saher",
+"name": "Kazem El Saher",
+"country": "IQ",
+"g": "",
+"albums": [
+{
+"t": "Ana Wa Laila",
+"y": 1998
+}
+],
+"subs": [
+"tarab-musique-arabe-classique"
+],
+"sim": [
+[
+"oum-kalthoum",
+"s"
+],
+[
+"fairuz",
+"s"
+],
+[
+"abdel-halim-hafez",
+"s"
+],
+[
+"mohammed-abdel-wahab",
+"s"
+],
+[
+"warda",
+"s"
+],
+[
+"sabah",
+"s"
+],
+[
+"asmahan",
+"s"
+],
+[
+"sabah-fakhri",
+"s"
+],
+[
+"ziad-rahbani",
+"s"
+]
+]
+},
+{
+"id": "sevara-nazarkhan",
+"name": "Sevara Nazarkhan",
+"country": "UZ",
+"g": "f",
+"albums": [
+{
+"t": "Yol Bolsin",
+"y": 2003
+}
+],
+"subs": [
+"asie-centrale-caucase-himalaya"
+],
+"sim": [
+[
+"ani-choying-drolma",
+"s"
+]
+]
+},
+{
+"id": "ani-choying-drolma",
+"name": "Ani Choying Drolma",
+"country": "NP",
+"g": "f",
+"albums": [
+{
+"t": "Chö",
+"y": 1997
+}
+],
+"subs": [
+"asie-centrale-caucase-himalaya"
+],
+"sim": [
+[
+"sevara-nazarkhan",
+"s"
+]
+]
+},
+{
+"id": "carabao",
+"name": "Carabao",
+"country": "TH",
+"g": "",
+"albums": [
+{
+"t": "Made in Thailand",
+"y": 1984
+}
+],
+"subs": [
+"asie-du-sud-est-pacifique"
+],
+"sim": [
+[
+"eraserheads",
+"s"
+],
+[
+"son-tung-m-tp",
+"s"
+],
+[
+"george-telek",
+"s"
+]
+]
+},
+{
+"id": "eraserheads",
+"name": "Eraserheads",
+"country": "PH",
+"g": "",
+"albums": [
+{
+"t": "Ultraelectromagneticpop!",
+"y": 1993
+},
+{
+"t": "Cutterpillow",
+"y": 1995
+}
+],
+"subs": [
+"asie-du-sud-est-pacifique"
+],
+"sim": [
+[
+"carabao",
+"s"
+],
+[
+"son-tung-m-tp",
+"s"
+],
+[
+"george-telek",
+"s"
+]
+]
+},
+{
+"id": "son-tung-m-tp",
+"name": "Sơn Tùng M-TP",
+"country": "VN",
+"g": "",
+"albums": [
+{
+"t": "m-tp M-TP",
+"y": 2017
+}
+],
+"subs": [
+"asie-du-sud-est-pacifique"
+],
+"sim": [
+[
+"carabao",
+"s"
+],
+[
+"eraserheads",
+"s"
+],
+[
+"george-telek",
+"s"
+]
+]
+},
+{
+"id": "george-telek",
+"name": "George Telek",
+"country": "PG",
+"g": "",
+"albums": [
+{
+"t": "Telek",
+"y": 1997
+}
+],
+"subs": [
+"asie-du-sud-est-pacifique"
+],
+"sim": [
+[
+"carabao",
+"s"
+],
+[
+"eraserheads",
+"s"
+],
+[
+"son-tung-m-tp",
+"s"
+]
+]
+},
+{
+"id": "goran-bregovic",
+"name": "Goran Bregović",
+"country": "BA",
+"g": "",
+"albums": [
+{
+"t": "Time of the Gypsies",
+"y": 1989,
+"k": "BO"
+},
+{
+"t": "Underground",
+"y": 1995,
+"k": "BO"
+}
+],
+"subs": [
+"balkans-europe-de-l-est"
+],
+"sim": [
+[
+"le-mystere-des-voix-bulgares",
+"s"
+],
+[
+"taraf-de-haidouks",
+"s"
+],
+[
+"boban-markovic-orkestar",
+"s"
+]
+]
+},
+{
+"id": "le-mystere-des-voix-bulgares",
+"name": "Le Mystère des Voix Bulgares",
+"country": "BG",
+"g": "f",
+"albums": [
+{
+"t": "Le Mystère des Voix Bulgares",
+"y": 1975
+},
+{
+"t": "Le Mystère des Voix Bulgares, Volume 2",
+"y": 1988
+}
+],
+"subs": [
+"balkans-europe-de-l-est"
+],
+"sim": [
+[
+"goran-bregovic",
+"s"
+],
+[
+"taraf-de-haidouks",
+"s"
+],
+[
+"boban-markovic-orkestar",
+"s"
+]
+]
+},
+{
+"id": "taraf-de-haidouks",
+"name": "Taraf de Haïdouks",
+"country": "RO",
+"g": "",
+"albums": [
+{
+"t": "Taraf de Haïdouks",
+"y": 1991
+},
+{
+"t": "Honourable Brigands, Magic Horses and Evil Eye",
+"y": 1994
+}
+],
+"subs": [
+"balkans-europe-de-l-est"
+],
+"sim": [
+[
+"goran-bregovic",
+"s"
+],
+[
+"le-mystere-des-voix-bulgares",
+"s"
+],
+[
+"boban-markovic-orkestar",
+"s"
+]
+]
+},
+{
+"id": "boban-markovic-orkestar",
+"name": "Boban Marković Orkestar",
+"country": "RS",
+"g": "",
+"albums": [
+{
+"t": "Boban i Marko",
+"y": 2003
+}
+],
+"subs": [
+"balkans-europe-de-l-est"
+],
+"sim": [
+[
+"goran-bregovic",
+"s"
+],
+[
+"le-mystere-des-voix-bulgares",
+"s"
+],
+[
+"taraf-de-haidouks",
+"s"
+]
+]
+},
+{
+"id": "elina-duni",
+"name": "Elina Duni",
+"country": "AL",
+"g": "f",
+"albums": [
+{
+"t": "Dallëndyshe",
+"y": 2015
+},
+{
+"t": "Partir",
+"y": 2018
+}
+],
+"subs": [
+"jazz-europeen-ecm"
+],
+"sim": [
+[
+"keith-jarrett",
+"s"
+],
+[
+"jan-garbarek",
+"s"
+],
+[
+"pat-metheny",
+"s"
+],
+[
+"esbjorn-svensson-trio",
+"s"
+],
+[
+"tomasz-stanko",
+"s"
+],
+[
+"carla-bley",
+"s"
+],
+[
+"nils-petter-molvr",
+"s"
+],
+[
+"anouar-brahem",
+"s"
+],
+[
+"michel-petrucciani",
+"s"
+],
+[
+"avishai-cohen",
+"s"
+]
+]
+},
+{
+"id": "aziza-mustafa-zadeh",
+"name": "Aziza Mustafa Zadeh",
+"country": "AZ",
+"g": "f",
+"albums": [
+{
+"t": "Aziza Mustafa Zadeh",
+"y": 1991
+}
+],
+"subs": [
+"jazz-europeen-ecm"
+],
+"sim": [
+[
+"keith-jarrett",
+"s"
+],
+[
+"jan-garbarek",
+"s"
+],
+[
+"pat-metheny",
+"s"
+],
+[
+"esbjorn-svensson-trio",
+"s"
+],
+[
+"tomasz-stanko",
+"s"
+],
+[
+"carla-bley",
+"s"
+],
+[
+"nils-petter-molvr",
+"s"
+],
+[
+"anouar-brahem",
+"s"
+],
+[
+"michel-petrucciani",
+"s"
+],
+[
+"avishai-cohen",
+"s"
+]
+]
+},
+{
+"id": "ganelin-trio",
+"name": "Ganelin Trio",
+"country": "LT",
+"g": "",
+"albums": [
+{
+"t": "Ancora da Capo",
+"y": 1982
+}
+],
+"subs": [
+"free-jazz"
+],
+"sim": [
+[
+"pharoah-sanders",
+"s"
+],
+[
+"ornette-coleman",
+"s"
+],
+[
+"albert-ayler",
+"s"
+],
+[
+"cecil-taylor",
+"s"
+],
+[
+"archie-shepp",
+"s"
+],
+[
+"art-ensemble-of-chicago",
+"s"
+],
+[
+"peter-brotzmann",
+"s"
+],
+[
+"irene-schweizer",
+"s"
+],
+[
+"marilyn-crispell",
+"s"
+],
+[
+"matana-roberts",
+"s"
+]
+]
+},
+{
+"id": "2cellos",
+"name": "2Cellos",
+"country": "HR",
+"g": "",
+"albums": [
+{
+"t": "2Cellos",
+"y": 2011
+}
+],
+"subs": [
+"neo-classique-modern-classical"
+],
+"sim": [
+[
+"max-richter",
+"s"
+],
+[
+"johann-johannsson",
+"s"
+],
+[
+"nils-frahm",
+"s"
+],
+[
+"olafur-arnalds",
+"s"
+],
+[
+"hildur-gunadottir",
+"s"
+],
+[
+"ludovico-einaudi",
+"s"
+],
+[
+"anna-meredith",
+"s"
+],
+[
+"hania-rani",
+"s"
+],
+[
+"dustin-o-halloran",
+"s"
+],
+[
+"kelly-moran",
+"s"
+]
+]
+},
+{
+"id": "the-plastic-people-of-the-universe",
+"name": "The Plastic People of the Universe",
+"country": "CZ",
+"g": "",
+"albums": [
+{
+"t": "Egon Bondy's Happy Hearts Club Banned",
+"y": 1978
+}
+],
+"subs": [
+"rock-experimental-avant-rock"
+],
+"sim": [
+[
+"captain-beefheart-his-magic-band",
+"s"
+],
+[
+"frank-zappa",
+"s"
+],
+[
+"the-residents",
+"s"
+],
+[
+"henry-cow",
+"s"
+],
+[
+"pere-ubu",
+"s"
+],
+[
+"this-heat",
+"s"
+],
+[
+"swans",
+"s"
+],
+[
+"deerhoof",
+"s"
+],
+[
+"glenn-branca",
+"s"
+],
+[
+"jim-orourke",
+"s"
+]
+]
+},
+{
+"id": "omega",
+"name": "Omega",
+"country": "HU",
+"g": "",
+"albums": [
+{
+"t": "10000 lépés",
+"y": 1969
+}
+],
+"subs": [
+"rock-progressif"
+],
+"sim": [
+[
+"king-crimson",
+"s"
+],
+[
+"yes",
+"s"
+],
+[
+"genesis",
+"s"
+],
+[
+"jethro-tull",
+"s"
+],
+[
+"emerson-lake-palmer",
+"s"
+],
+[
+"rush",
+"s"
+],
+[
+"camel",
+"s"
+],
+[
+"renaissance",
+"s"
+],
+[
+"van-der-graaf-generator",
+"s"
+]
+]
+},
+{
+"id": "nanook",
+"name": "Nanook",
+"country": "GL",
+"g": "",
+"albums": [
+{
+"t": "Seqinitta Qinngorlugu",
+"y": 2009
+}
+],
+"subs": [
+"indie-rock-contemporain"
+],
+"sim": [
+[
+"big-thief",
+"s"
+],
+[
+"mitski",
+"s"
+],
+[
+"phoebe-bridgers",
+"s"
+],
+[
+"boygenius",
+"s"
+],
+[
+"japanese-breakfast",
+"s"
+],
+[
+"snail-mail",
+"s"
+],
+[
+"waxahatchee",
+"s"
+],
+[
+"courtney-barnett",
+"s"
+],
+[
+"soccer-mommy",
+"s"
+],
+[
+"angel-olsen",
+"s"
+]
+]
+},
+{
+"id": "katie-melua",
+"name": "Katie Melua",
+"country": "GE",
+"g": "f",
+"albums": [
+{
+"t": "Call Off the Search",
+"y": 2003
+},
+{
+"t": "Piece by Piece",
+"y": 2005
+}
+],
+"subs": [
+"singer-songwriters-pop-rock-80s-2020s"
+],
+"sim": [
+[
+"joni-mitchell",
+"s"
+],
+[
+"kate-bush",
+"s"
+],
+[
+"tracy-chapman",
+"s"
+],
+[
+"sheryl-crow",
+"s"
+],
+[
+"tom-waits",
+"s"
+],
+[
+"john-prine",
+"s"
+],
+[
+"suzanne-vega",
+"s"
+],
+[
+"lana-del-rey",
+"s"
+],
+[
+"beck",
+"s"
+],
+[
+"neneh-cherry",
+"s"
+]
+]
+},
+{
+"id": "ricardo-arjona",
+"name": "Ricardo Arjona",
+"country": "GT",
+"g": "",
+"albums": [
+{
+"t": "Si el Norte Fuera el Sur",
+"y": 1996
+},
+{
+"t": "Adentro",
+"y": 2005
+}
+],
+"subs": [
+"pop-latine"
+],
+"sim": [
+[
+"natalia-lafourcade",
+"s"
+],
+[
+"julieta-venegas",
+"s"
+],
+[
+"shakira",
+"s"
+],
+[
+"selena",
+"s"
+],
+[
+"gloria-estefan",
+"s"
+],
+[
+"luis-miguel",
+"s"
+],
+[
+"juan-gabriel",
+"s"
+],
+[
+"julio-iglesias",
+"s"
+],
+[
+"rocio-durcal",
+"s"
+],
+[
+"ricky-martin",
+"s"
+]
+]
+},
+{
+"id": "exuma",
+"name": "Exuma",
+"country": "BS",
+"g": "",
+"albums": [
+{
+"t": "Exuma",
+"y": 1970
+}
+],
+"subs": [
+"calypso-soca"
+],
+"sim": [
+[
+"mighty-sparrow",
+"s"
+],
+[
+"lord-kitchener",
+"s"
+],
+[
+"calypso-rose",
+"s"
+],
+[
+"harry-belafonte",
+"s"
+],
+[
+"machel-montano",
+"s"
+],
+[
+"bunji-garlin",
+"s"
+],
+[
+"destra-garcia",
+"s"
+],
+[
+"ras-shorty-i",
+"s"
+],
+[
+"kevin-lyttle",
+"s"
+]
+]
+},
+{
+"id": "kevin-lyttle",
+"name": "Kevin Lyttle",
+"country": "VC",
+"g": "",
+"albums": [
+{
+"t": "Kevin Lyttle",
+"y": 2004
+}
+],
+"subs": [
+"calypso-soca"
+],
+"sim": [
+[
+"mighty-sparrow",
+"s"
+],
+[
+"lord-kitchener",
+"s"
+],
+[
+"calypso-rose",
+"s"
+],
+[
+"harry-belafonte",
+"s"
+],
+[
+"machel-montano",
+"s"
+],
+[
+"bunji-garlin",
+"s"
+],
+[
+"destra-garcia",
+"s"
+],
+[
+"ras-shorty-i",
+"s"
+],
+[
+"exuma",
+"s"
+]
+]
+},
+{
+"id": "eddy-grant",
+"name": "Eddy Grant",
+"country": "GY",
+"g": "",
+"albums": [
+{
+"t": "Killer on the Rampage",
+"y": 1982
+}
+],
+"subs": [
+"reggae-international-rocksteady-tardif"
+],
+"sim": [
+[
+"jimmy-cliff",
+"s"
+],
+[
+"horace-andy",
+"s"
+],
+[
+"ini-kamoze",
+"s"
+],
+[
+"third-world",
+"s"
+],
+[
+"aswad",
+"s"
+],
+[
+"ub40",
+"s"
+],
+[
+"inner-circle",
+"s"
+],
+[
+"tenor-saw",
+"s"
+],
+[
+"ziggy-marley",
+"s"
+],
+[
+"stephen-marley",
+"s"
+]
+]
+},
+{
+"id": "andy-palacio",
+"name": "Andy Palacio",
+"country": "BZ",
+"g": "",
+"albums": [
+{
+"t": "Wátina",
+"y": 2007
+}
+],
+"subs": [
+"nueva-cancion-folk-latino"
+],
+"sim": [
+[
+"aurelio",
+"es"
+],
+[
+"mercedes-sosa",
+"s"
+],
+[
+"violeta-parra",
+"s"
+],
+[
+"victor-jara",
+"s"
+],
+[
+"atahualpa-yupanqui",
+"s"
+],
+[
+"silvio-rodriguez",
+"s"
+],
+[
+"pablo-milanes",
+"s"
+],
+[
+"inti-illimani",
+"s"
+],
+[
+"chavela-vargas",
+"s"
+],
+[
+"lhasa-de-sela",
+"s"
+]
+]
+},
+{
+"id": "aurelio",
+"name": "Aurelio",
+"country": "HN",
+"g": "",
+"albums": [
+{
+"t": "Laru Beya",
+"y": 2007
+}
+],
+"subs": [
+"nueva-cancion-folk-latino"
+],
+"sim": [
+[
+"andy-palacio",
+"es"
+],
+[
+"mercedes-sosa",
+"s"
+],
+[
+"violeta-parra",
+"s"
+],
+[
+"victor-jara",
+"s"
+],
+[
+"atahualpa-yupanqui",
+"s"
+],
+[
+"silvio-rodriguez",
+"s"
+],
+[
+"pablo-milanes",
+"s"
+],
+[
+"inti-illimani",
+"s"
+],
+[
+"chavela-vargas",
+"s"
+],
+[
+"lhasa-de-sela",
+"s"
+]
+]
+},
+{
+"id": "los-kjarkas",
+"name": "Los Kjarkas",
+"country": "BO",
+"g": "",
+"albums": [
+{
+"t": "Canto a la mujer de mi pueblo",
+"y": 1981
+}
+],
+"subs": [
+"nueva-cancion-folk-latino"
+],
+"sim": [
+[
+"mercedes-sosa",
+"s"
+],
+[
+"violeta-parra",
+"s"
+],
+[
+"victor-jara",
+"s"
+],
+[
+"atahualpa-yupanqui",
+"s"
+],
+[
+"silvio-rodriguez",
+"s"
+],
+[
+"pablo-milanes",
+"s"
+],
+[
+"inti-illimani",
+"s"
+],
+[
+"chavela-vargas",
+"s"
+],
+[
+"lhasa-de-sela",
+"s"
+],
+[
+"natalia-lafourcade",
+"s"
+]
+]
+},
+{
+"id": "carlos-mejia-godoy",
+"name": "Carlos Mejía Godoy",
+"country": "NI",
+"g": "",
+"albums": [
+{
+"t": "Misa Campesina Nicaragüense",
+"y": 1975
+}
+],
+"subs": [
+"nueva-cancion-folk-latino"
+],
+"sim": [
+[
+"mercedes-sosa",
+"s"
+],
+[
+"violeta-parra",
+"s"
+],
+[
+"victor-jara",
+"s"
+],
+[
+"atahualpa-yupanqui",
+"s"
+],
+[
+"silvio-rodriguez",
+"s"
+],
+[
+"pablo-milanes",
+"s"
+],
+[
+"inti-illimani",
+"s"
+],
+[
+"chavela-vargas",
+"s"
+],
+[
+"lhasa-de-sela",
+"s"
+],
+[
+"natalia-lafourcade",
+"s"
+]
+]
+},
+{
+"id": "dam",
+"name": "DAM",
+"country": "PS",
+"g": "",
+"albums": [
+{
+"t": "Dedication",
+"y": 2006
+}
+],
+"subs": [
+"rap-alternatif-contemporain"
+],
+"sim": [
+[
+"little-simz",
+"s"
+],
+[
+"noname",
+"s"
+],
+[
+"tierra-whack",
+"s"
+],
+[
+"rapsody",
+"s"
+],
+[
+"doechii",
+"s"
+],
+[
+"jpegmafia",
+"s"
+],
+[
+"earl-sweatshirt",
+"s"
+],
+[
+"danny-brown",
+"s"
+],
+[
+"tyler-the-creator",
+"s"
+],
+[
+"denzel-curry",
+"s"
+]
+]
+},
+{
+"id": "rich-brian",
+"name": "Rich Brian",
+"country": "ID",
+"g": "",
+"albums": [
+{
+"t": "Amen",
+"y": 2018
+},
+{
+"t": "The Sailor",
+"y": 2019
+}
+],
+"subs": [
+"rap-alternatif-contemporain"
+],
+"sim": [
+[
+"little-simz",
+"s"
+],
+[
+"noname",
+"s"
+],
+[
+"tierra-whack",
+"s"
+],
+[
+"rapsody",
+"s"
+],
+[
+"doechii",
+"s"
+],
+[
+"jpegmafia",
+"s"
+],
+[
+"earl-sweatshirt",
+"s"
+],
+[
+"danny-brown",
+"s"
+],
+[
+"tyler-the-creator",
+"s"
+],
+[
+"denzel-curry",
+"s"
+]
+]
+},
+{
+"id": "yuna",
+"name": "Yuna",
+"country": "MY",
+"g": "f",
+"albums": [
+{
+"t": "Nocturnal",
+"y": 2013
+},
+{
+"t": "Chapters",
+"y": 2016
+}
+],
+"subs": [
+"r-b-alternatif"
+],
+"sim": [
+[
+"sampha",
+"s"
+],
+[
+"fka-twigs",
+"s"
+],
+[
+"frank-ocean",
+"s"
+],
+[
+"sza",
+"s"
+],
+[
+"the-weeknd",
+"s"
+],
+[
+"solange",
+"s"
+],
+[
+"kelela",
+"s"
+],
+[
+"jhene-aiko",
+"s"
+],
+[
+"h-e-r",
+"s"
+],
+[
+"beyonce",
+"s"
+]
+]
 }
 ],
 "countries": {
+"AL": "Albanie",
 "AM": "Arménie",
+"AO": "Angola",
 "AR": "Argentine",
 "AT": "Autriche",
 "AU": "Australie",
+"AZ": "Azerbaïdjan",
+"BA": "Bosnie-Herzégovine",
 "BB": "Barbade",
 "BE": "Belgique",
+"BF": "Burkina Faso",
+"BG": "Bulgarie",
 "BJ": "Bénin",
+"BO": "Bolivie",
 "BR": "Brésil",
+"BS": "Bahamas",
 "BY": "Biélorussie",
+"BZ": "Belize",
 "CA": "Canada",
 "CD": "RD Congo",
 "CH": "Suisse",
 "CI": "Côte d'Ivoire",
 "CL": "Chili",
+"CM": "Cameroun",
 "CN": "Chine",
 "CO": "Colombie",
 "CU": "Cuba",
+"CV": "Cap-Vert",
+"CZ": "Tchéquie",
 "DE": "Allemagne",
+"DJ": "Djibouti",
 "DK": "Danemark",
 "DO": "République dominicaine",
 "DZ": "Algérie",
@@ -224043,69 +226646,104 @@
 "EE": "Estonie",
 "EG": "Égypte",
 "EH": "Sahara occidental",
+"ER": "Érythrée",
 "ES": "Espagne",
 "ET": "Éthiopie",
 "FI": "Finlande",
 "FR": "France",
+"GA": "Gabon",
 "GB": "Royaume-Uni",
+"GE": "Géorgie",
 "GH": "Ghana",
+"GL": "Groenland",
 "GM": "Gambie",
 "GN": "Guinée",
 "GR": "Grèce",
+"GT": "Guatemala",
+"GW": "Guinée-Bissau",
+"GY": "Guyana",
 "HK": "Hong Kong",
+"HN": "Honduras",
+"HR": "Croatie",
 "HT": "Haïti",
+"HU": "Hongrie",
+"ID": "Indonésie",
 "IE": "Irlande",
 "IL": "Israël",
 "IN": "Inde",
+"IQ": "Irak",
 "IR": "Iran",
 "IS": "Islande",
 "IT": "Italie",
 "JM": "Jamaïque",
 "JP": "Japon",
+"KE": "Kenya",
 "KR": "Corée du Sud",
 "KW": "Koweït",
 "LB": "Liban",
+"LT": "Lituanie",
+"LY": "Libye",
 "MA": "Maroc",
 "MD": "Moldavie",
+"MG": "Madagascar",
 "ML": "Mali",
 "MN": "Mongolie",
+"MR": "Mauritanie",
 "MX": "Mexique",
+"MY": "Malaisie",
+"MZ": "Mozambique",
 "NE": "Niger",
 "NG": "Nigeria",
+"NI": "Nicaragua",
 "NL": "Pays-Bas",
 "NO": "Norvège",
+"NP": "Népal",
 "NZ": "Nouvelle-Zélande",
 "PA": "Panama",
 "PE": "Pérou",
+"PG": "Papouasie-Nouvelle-Guinée",
+"PH": "Philippines",
 "PK": "Pakistan",
 "PL": "Pologne",
 "PR": "Porto Rico",
+"PS": "Palestine",
 "PT": "Portugal",
+"RO": "Roumanie",
+"RS": "Serbie",
 "RU": "Russie",
+"SD": "Soudan",
 "SE": "Suède",
 "SI": "Slovénie",
 "SL": "Sierra Leone",
 "SN": "Sénégal",
+"SS": "Soudan du Sud",
 "SY": "Syrie",
 "SZ": "Eswatini",
+"TH": "Thaïlande",
 "TN": "Tunisie",
 "TR": "Turquie",
 "TT": "Trinité-et-Tobago",
 "TW": "Taïwan",
+"TZ": "Tanzanie",
 "UA": "Ukraine",
+"UG": "Ouganda",
 "US": "États-Unis",
 "UY": "Uruguay",
+"UZ": "Ouzbékistan",
+"VC": "Saint-Vincent-et-les-Grenadines",
 "VE": "Venezuela",
+"VN": "Viêt Nam",
 "ZA": "Afrique du Sud",
-"ZM": "Zambie"
+"ZM": "Zambie",
+"ZW": "Zimbabwe"
 },
 "stats": {
-"artists": 3141,
-"subgenres": 256,
-"families": 18,
-"albums": 5936,
-"women": 1024,
-"countries": 80,
+"artists": 3189,
+"subgenres": 262,
+"families": 19,
+"albums": 5998,
+"women": 1033,
+"countries": 128,
 "mb": 3084,
 "verifiedAlbums": 1725
 }

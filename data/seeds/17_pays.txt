@@ -1,0 +1,94 @@
+# Ajouts : un artiste (le plus connu à l'international) pour les pays encore absents de la base.
+
+# FAMILY Afrique
+## Musiques lusophones d'Afrique | 1960-2025 | Semba angolais, morna du Cap-Vert, marrabenta mozambicaine, gumbé bissau-guinéen : l'Afrique qui chante en portugais et en créole.
+Cesária Évora | CV | f | Miss Perfumado (1992); Café Atlantico (1999); Voz d'Amor (2003)
+Bonga | AO | | Angola 72 (1972); Angola 74 (1974)
+Ghorwane | MZ | | Majurugenta (1993)
+Manecas Costa | GW | | Paraíso di Gumbe (2003)
+## Makossa & Afrique centrale | 1960-2025 | Makossa et bikutsi du Cameroun, chanson gabonaise : le cœur du continent, de Douala à Libreville.
+Manu Dibango | CM | | Soul Makossa (1972); Wakafrika (1994) > Fela Kuti
+Pierre Akendengué | GA | | Nandipo (1974)
+## Afrique de l'Est, australe & océan Indien | 1960-2025 | Benga, taarab, chimurenga, valiha et groove de la Corne : du Kenya au Zimbabwe, de Djibouti à Madagascar.
+Ayub Ogada | KE | | En Mana Kuoyo (1993)
+Remmy Ongala | TZ | | Songs for the Poor Man (1989)
+Geoffrey Oryema | UG | | Exile (1990)
+Oliver Mtukudzi | ZW | | Tuku Music (1998)
+Justin Vali | MG | | The Truth (Ny Marina) (1995)
+Groupe RTD | DJ | | The Dancing Devils of Djibouti (2019)
+Asmara All Stars | ER | | Eritrea's Got Soul (2010)
+Sharhabil Ahmed | SD | | The King of Sudanese Jazz (2014, compil)
+Emmanuel Jal | SS | | Warchild (2008)
+## Musique mandingue & malienne
+Victor Démé | BF | | Victor Démé (2008)
+## Blues touareg & désert
+Noura Mint Seymali | MR | f | Tzenni (2014); Arbina (2016)
+
+# FAMILY Moyen-Orient, Maghreb & Asie
+## Raï & musiques maghrébines
+Ahmed Fakroun | LY | | Mots d'Amour (1983)
+## Tarab & musique arabe classique
+Kazem El Saher | IQ | | Ana Wa Laila (1998)
+## Asie centrale, Caucase & Himalaya | 1960-2025 | Chant ouzbek, mugham, chants bouddhistes népalais : les musiques de la route de la soie et des montagnes.
+Sevara Nazarkhan | UZ | f | Yol Bolsin (2003)
+Ani Choying Drolma | NP | f | Chö (1997)
+## Asie du Sud-Est & Pacifique | 1970-2025 | Rock thaï, pinoy rock, V-pop et musiques de Papouasie : de Bangkok à Port Moresby.
+Carabao | TH | | Made in Thailand (1984)
+Eraserheads | PH | | Ultraelectromagneticpop! (1993); Cutterpillow (1995)
+Sơn Tùng M-TP | VN | | m-tp M-TP (2017)
+George Telek | PG | | Telek (1997)
+
+# FAMILY Musiques d'Europe
+## Balkans & Europe de l'Est | 1950-2025 | Fanfares tziganes, polyphonies bulgares, violons roumains : les musiques populaires des Balkans et des Carpates.
+Goran Bregović | BA | | Time of the Gypsies (1989, BO); Underground (1995, BO)
+Le Mystère des Voix Bulgares | BG | f | Le Mystère des Voix Bulgares (1975); Le Mystère des Voix Bulgares, Volume 2 (1988)
+Taraf de Haïdouks | RO | | Taraf de Haïdouks (1991); Honourable Brigands, Magic Horses and Evil Eye (1994)
+Boban Marković Orkestar | RS | | Boban i Marko (2003)
+
+# FAMILY Jazz
+## Jazz européen & ECM
+Elina Duni | AL | f | Dallëndyshe (2015); Partir (2018)
+Aziza Mustafa Zadeh | AZ | f | Aziza Mustafa Zadeh (1991)
+## Free jazz
+Ganelin Trio | LT | | Ancora da Capo (1982)
+
+# FAMILY Classique moderne, expérimental & BO
+## Néo-classique & modern classical
+2Cellos | HR | | 2Cellos (2011)
+
+# FAMILY Rock
+## Rock expérimental & avant-rock
+The Plastic People of the Universe | CZ | | Egon Bondy's Happy Hearts Club Banned (1978)
+## Rock progressif
+Omega | HU | | 10000 lépés (1969)
+## Indie rock contemporain
+Nanook | GL | | Seqinitta Qinngorlugu (2009)
+
+# FAMILY Pop
+## Singer-songwriters pop & rock (80s-2020s)
+Katie Melua | GE | f | Call Off the Search (2003); Piece by Piece (2005)
+## Pop latine
+Ricardo Arjona | GT | | Si el Norte Fuera el Sur (1996); Adentro (2005)
+
+# FAMILY Reggae & Caraïbes
+## Calypso & soca
+Exuma | BS | | Exuma (1970)
+Kevin Lyttle | VC | | Kevin Lyttle (2004)
+## Reggae international & rocksteady tardif
+Eddy Grant | GY | | Killer on the Rampage (1982)
+
+# FAMILY Amérique latine
+## Nueva canción & folk latino
+Andy Palacio | BZ | | Wátina (2007)
+Aurelio | HN | | Laru Beya (2007) > Andy Palacio
+Los Kjarkas | BO | | Canto a la mujer de mi pueblo (1981)
+Carlos Mejía Godoy | NI | | Misa Campesina Nicaragüense (1975)
+
+# FAMILY Hip-hop
+## Rap alternatif contemporain
+DAM | PS | | Dedication (2006)
+Rich Brian | ID | | Amen (2018); The Sailor (2019)
+
+# FAMILY Soul, R&B & funk
+## R&B alternatif
+Yuna | MY | f | Nocturnal (2013); Chapters (2016)
