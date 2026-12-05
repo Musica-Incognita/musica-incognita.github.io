@@ -282,7 +282,7 @@ function artistTable(list, sub, col) {
 let chartLimit = 100;
 function chartsPage() {
   const C = DB.charts, L = Object.fromEntries(C.lists.map(l => [l.id, l]));
-  const short = id => id === 'RS500' ? 'RS500' : 'P4K ' + id.split(' ')[1];
+  const short = id => id === 'RS500' ? 'Rolling Stone' : 'Pitchfork ' + id.split(' ')[1];
   // filtres : seuls les albums de la base dont l'artiste et l'album passent les filtres restent affichés (rang global conservé)
   const ok = g => { if (!anyFilter()) return true; const a = g.a && A[g.a]; if (!a || !pass(a)) return false;
     const x = a.albums.find(y => y.t === g.t); return !albumFilter() || (x && albumOk(x)); };
@@ -292,20 +292,11 @@ function chartsPage() {
     return `<tr><td class="r">${g.r}${cnt[g.r] > 1 ? ' <span class="eq">ex æquo</span>' : ''}</td>
       <td class="t"><i>${esc(g.t)}</i>${g.y ? ` (${g.y})` : ''}${listen(a || { name: g.ar }, { t: g.t })}</td>
       <td>${a ? aLink(a) : esc(g.ar)}</td>
-      <td class="m">${String(g.m).replace('.', ',')}</td>
       <td class="p">${g.ranks.map(([l, p]) => `<span title="${esc(L[l].name)}">${short(l)} #${p}</span>`).join(' · ')}</td></tr>`; }).join('');
   return `<div class="crumb"><a href="#/">Accueil</a> › Classement agrégé</div>
-  <h2>Classement agrégé des albums</h2><div class="sub-t">${C.albums.length} albums cités dans ${C.lists.length} classements${anyFilter() ? ` · ${list.length} correspondent aux filtres` : ''}</div>
-  <p class="lead">Chaque position rapporte autant de points que son rang (1<sup>er</sup> = 1 point, 3<sup>e</sup> = 3 points…) et l’album est classé selon
-  la <b>moyenne de ses positions</b>, de la plus basse à la plus haute : un album 300<sup>e</sup> et 400<sup>e</sup> a une moyenne de 350, un album 2<sup>e</sup>, 3<sup>e</sup> et 4<sup>e</sup> une moyenne de 3.</p>
-  <p class="lead">À moyenne égale, l’album cité dans le plus de classements passe devant ; puis celui qui a les meilleures positions
-  (on compare la meilleure, puis la suivante…). Si tout est identique, les albums sont ex æquo.
-  Les albums en lien font partie de la base ; les autres sont cités pour mémoire.</p>
-  <h3>Classement</h3>
-  ${list.length ? `<table class="wt rk"><tr><th>Rang</th><th>Album</th><th>Artiste</th><th>Moyenne</th><th>Positions</th></tr>${rows}</table>` : '<p class="empty">Aucun album ne correspond aux filtres.</p>'}
-  ${list.length > chartLimit ? `<div class="more"><button class="btn" id="chartMore">Afficher les ${Math.min(100, list.length - chartLimit)} suivants</button> <span class="meta">${chartLimit} sur ${list.length}</span></div>` : ''}
-  <h3>Sources</h3>
-  <ul>${C.lists.map(l => `<li>${esc(l.name)} — ${l.n} albums (abrégé ${short(l.id)})</li>`).join('')}</ul>`;
+  <h2>Classement agrégé des albums</h2><div class="sub-t">${C.albums.length} albums · Rolling Stone 500, Pitchfork (années 60, 70, 80, 90 et 2010)${anyFilter() ? ` · ${list.length} correspondent aux filtres` : ''}</div>
+  ${list.length ? `<table class="wt rk"><tr><th>Rang</th><th>Album</th><th>Artiste</th><th>Positions dans les classements</th></tr>${rows}</table>` : '<p class="empty">Aucun album ne correspond aux filtres.</p>'}
+  ${list.length > chartLimit ? `<div class="more"><button class="btn" id="chartMore">Afficher les ${Math.min(100, list.length - chartLimit)} suivants</button> <span class="meta">${chartLimit} sur ${list.length}</span></div>` : ''}`;
 }
 function home() {
   if (anyFilter()) return results();
