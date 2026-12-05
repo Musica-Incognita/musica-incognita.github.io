@@ -132,12 +132,18 @@ John Mayer | US |  | * solo
 Marianne Faithfull | GB | f | * solo
 
 # FAMILY Rock
+
+# FAMILY Pop
 ## Baroque pop & sunshine pop
 Brian Wilson | US |  | * solo
+
+# FAMILY Blues
 ## Blues rock
 Alabama Shakes | US | fx | * groupe
 Dr Feelgood | GB |  | * groupe
 Eric Clapton | GB |  | * solo
+
+# FAMILY Rock
 ## Britpop
 Ash | GB | fx | * groupe
 Shack | GB |  | * groupe
@@ -159,11 +165,15 @@ Virginia Astley | GB | f | * solo
 The Hotelier | US |  | * groupe
 
 # FAMILY Rock
+
+# FAMILY Country & folk
 ## Folk rock
 Crosby, Stills & Nash | US |  | * groupe
 Gene Clark | US |  | * solo
 George Harrison | GB |  | * solo
 Rod Stewart | GB |  | * solo
+
+# FAMILY Rock
 ## Garage rock 60s
 The Shaggs | US | f | * groupe
 ## Hard rock
@@ -310,8 +320,12 @@ Deerhoof | US | fx | * groupe
 Glenn Branca | US |  | * solo
 Jim O’Rourke | US |  | * solo
 Yoko Ono | JP | f | * solo
+
+# FAMILY Punk
 ## Rock gothique
 Nick Cave & the Bad Seeds | AU |  | * groupe
+
+# FAMILY Rock
 ## Rock psychédélique
 Shin Joong Hyun & Yup Juns | KR |  | * groupe
 Skip Spence | US |  | * solo
@@ -362,16 +376,24 @@ Skee Mask | DE |  | * solo
 Luomo | FI |  | * solo
 Michael Mayer | DE |  | * solo
 The Field | SE |  | * solo
+
+# FAMILY Classique moderne, expérimental & BO
 ## Musique industrielle
 Nurse With Wound | GB |  | * groupe
 Psychic TV | GB | fx | * groupe
+
+# FAMILY Électronique
 ## Nu-disco & électro française (Ed Banger)
 2 Many DJs | BE |  | * groupe
 Vitalic | FR |  | * solo
+
+# FAMILY Classique moderne, expérimental & BO
 ## Pionniers électroniques & musique concrète
 BBC Radiophonic Workshop | GB | fx | * groupe
 Morton Subotnick | US |  | * solo
 White Noise | GB | fx | * groupe
+
+# FAMILY Pop
 ## Synth-pop
 Bronski Beat | GB |  | * groupe
 Chvrches | GB | fx | * groupe
@@ -379,6 +401,8 @@ Crystal Castles | CA | fx | * groupe
 Cut Copy | AU |  | * groupe
 Hot Chip | GB |  | * groupe
 Junior Boys | CA |  | * groupe
+
+# FAMILY Électronique
 ## Trip-hop
 Goldfrapp | GB | fx | * groupe
 ## Électronique mélodique 2010s

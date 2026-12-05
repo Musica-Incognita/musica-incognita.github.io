@@ -39,6 +39,8 @@ Au Pairs | GB | fx | Playing with a Different Sex (1981)
 @Tom Tom Club
 
 # FAMILY Rock
+
+# FAMILY Pop
 ## Soft rock & yacht rock | 1970-1985 | Songwriting léché, production luxueuse, Californie et FM américaine.
 Steely Dan | US | | Aja (1977); Can't Buy a Thrill (1972); Pretzel Logic (1974)
 Elton John | GB | | Goodbye Yellow Brick Road (1973); Honky Château (1972); Elton John (1970)
@@ -55,6 +57,7 @@ Paul Simon | US | | Graceland (1986); Paul Simon (1972); Still Crazy After All T
 Randy Newman | US | | Sail Away (1972); Good Old Boys (1974); 12 Songs (1970)
 @Fleetwood Mac
 
+# FAMILY Rock
 ## Rock de stade (80s-2000s) | 1980-2010 | Les très grands groupes qui ont rempli les stades du monde entier.
 U2 | IE | | The Joshua Tree (1987); Achtung Baby (1991); War (1983)
 Coldplay | GB | | A Rush of Blood to the Head (2002); Parachutes (2000); Viva la Vida or Death and All His Friends (2008)
@@ -69,6 +72,7 @@ The Cranberries | IE |
 @Bruce Springsteen
 @Queen
 
+# FAMILY Amérique latine
 ## Rock latino & chicano | 1966-1995 | Rock et rythmes latins de la côte Ouest américaine.
 Santana | US | | Abraxas (1970); Santana (1969); Santana III (1971)
 Los Lobos | US | | How Will the Wolf Survive? (1984); Kiko (1992)

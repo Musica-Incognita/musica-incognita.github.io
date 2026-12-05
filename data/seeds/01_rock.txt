@@ -46,6 +46,7 @@ Grateful Dead | US | fx | American Beauty (1970); Workingman's Dead (1970); Live
 Big Brother and the Holding Company | US | fx | Cheap Thrills (1968) > Janis Joplin
 Hawkwind | GB | | In Search of Space (1971); Space Ritual (1973, live); Doremi Fasol Latido (1972)
 
+# FAMILY Pop
 ## Baroque pop & sunshine pop | 1965-1970 | Pop orchestrale, harmonies vocales, arrangements de cordes et de cuivres.
 The Beach Boys | US | | Pet Sounds (1966); Smiley Smile (1967); Sunflower (1970)
 Scott Walker | US | | Scott 4 (1969); Scott 3 (1969); Scott 2 (1968)
@@ -55,6 +56,7 @@ Van Dyke Parks | US | | Song Cycle (1968)
 The Mamas & the Papas | US | fx | If You Can Believe Your Eyes and Ears (1966); The Mamas & the Papas (1966)
 Burt Bacharach | US | | Reach Out (1967)
 
+# FAMILY Country & folk
 ## Folk rock | 1965-1972 | Le folk passé à l'électricité : guitares Rickenbacker, harmonies, textes.
 The Byrds | US | | Mr. Tambourine Man (1965); The Notorious Byrd Brothers (1968); Sweetheart of the Rodeo (1968)
 Simon & Garfunkel | US | | Bridge over Troubled Water (1970); Bookends (1968); Parsley, Sage, Rosemary and Thyme (1966)
@@ -64,6 +66,7 @@ Fairport Convention | GB | fx | Liege & Lief (1969); Unhalfbricking (1969); What
 The Turtles | US | | Happy Together (1967)
 Linda Ronstadt | US | f | Heart Like a Wheel (1974); Simple Dreams (1977); Canciones de mi padre (1987)
 
+# FAMILY Blues
 ## Blues rock | 1966-1975 | Le blues de Chicago rejoué fort par des guitar heroes britanniques et américains.
 Janis Joplin | US | f | Pearl (1971); I Got Dem Ol' Kozmic Blues Again Mama! (1969)
 The Allman Brothers Band | US | | At Fillmore East (1971, live); Eat a Peach (1972); Idlewild South (1970)
@@ -75,6 +78,7 @@ Lynyrd Skynyrd | US | | (Pronounced 'Lĕh-'nérd 'Skin-'nérd) (1973); Second He
 ZZ Top | US | | Tres Hombres (1973); Eliminator (1983)
 The Black Keys | US | | Brothers (2010); El Camino (2011); Rubber Factory (2004)
 
+# FAMILY Rock
 ## Hard rock | 1968-1990 | Riffs massifs, volume, virtuosité : le pont entre blues rock et heavy metal.
 Led Zeppelin | GB | | Led Zeppelin IV (1971); Physical Graffiti (1975); Led Zeppelin II (1969)
 Deep Purple | GB | | Machine Head (1972); In Rock (1970); Made in Japan (1972, live)
@@ -288,6 +292,8 @@ Viagra Boys | SE | | Street Worms (2018); Cave World (2022)
 Molchat Doma | BY | | Etazhi (2018); Monument (2020)
 
 # FAMILY Rock
+
+# FAMILY Punk
 ## Rock gothique | 1979-1990 | Post-punk sombre : réverb, basses lourdes, imaginaire romantique et funèbre.
 Bauhaus | GB | | In the Flat Field (1980); Mask (1981); The Sky's Gone Out (1982)
 The Cure | GB | | Disintegration (1989); Pornography (1982); Faith (1981) > Siouxsie and the Banshees, Joy Division, The Smiths
@@ -309,6 +315,7 @@ Boy Harsher | US | fx | Yr Body Is Nothing (2016); Careful (2019)
 Drab Majesty | US | | The Demonstration (2017); Careless (2015)
 Marie Davidson | CA | f | Working Class Woman (2018); City of Clowns (2024); Adieux au dancefloor (2016)
 
+# FAMILY Rock
 ## Rock alternatif américain (80s) | 1981-1991 | College radio, labels indés, guitares carillonnantes ou bruitistes.
 R.E.M. | US | | Murmur (1983); Automatic for the People (1992); Document (1987)
 Pixies | US | fx | Doolittle (1989); Surfer Rosa (1988); Bossanova (1990)

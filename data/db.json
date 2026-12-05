@@ -14594,9 +14594,6 @@
 "british-invasion",
 "garage-rock-60s",
 "rock-psychedelique",
-"baroque-pop-sunshine-pop",
-"folk-rock",
-"blues-rock",
 "hard-rock",
 "glam-rock",
 "classic-rock-americain",
@@ -14608,8 +14605,6 @@
 "rock-experimental-avant-rock",
 "power-pop",
 "post-punk-revival",
-"rock-gothique",
-"coldwave-darkwave",
 "rock-alternatif-americain-80s",
 "rock-alternatif-90s",
 "auteures-compositrices-rock-90s",
@@ -14629,9 +14624,7 @@
 "post-rock",
 "math-rock",
 "new-wave",
-"soft-rock-yacht-rock",
-"rock-de-stade-80s-2000s",
-"rock-latino-chicano"
+"rock-de-stade-80s-2000s"
 ]
 },
 {
@@ -14647,6 +14640,8 @@
 "ska-punk",
 "post-punk",
 "post-punk-contemporain",
+"rock-gothique",
+"coldwave-darkwave",
 "riot-grrrl",
 "emo-midwest-90s",
 "post-hardcore",
@@ -14695,16 +14690,11 @@
 "id": "electronique",
 "name": "Électronique",
 "subs": [
-"pionniers-electroniques-musique-concrete",
 "berlin-school-musique-planante",
-"synth-pop",
-"techno-pop-japonais",
-"musique-industrielle",
 "ebm-electro-indus",
 "synthwave",
 "vaporwave",
 "chillwave",
-"disco",
 "italo-disco",
 "nu-disco-electro-francaise-ed-banger",
 "french-touch",
@@ -14720,7 +14710,6 @@
 "trance",
 "goa-psytrance",
 "gabber-hardcore",
-"breakbeat-hardcore-rave-uk",
 "big-beat",
 "electronica-rave-uk-90s",
 "idm",
@@ -14731,7 +14720,6 @@
 "downtempo-nu-jazz",
 "electronique-melodique-2010s",
 "edm-electro-house",
-"hyperpop-pc-music",
 "deconstructed-club",
 "footwork-juke",
 "bass-music-globale"
@@ -14741,6 +14729,7 @@
 "id": "drum-bass",
 "name": "Drum & bass",
 "subs": [
+"breakbeat-hardcore-rave-uk",
 "jungle",
 "atmospheric-intelligent-d-b",
 "techstep",
@@ -14796,6 +14785,7 @@
 "id": "soul-r-b-funk",
 "name": "Soul, R&B & funk",
 "subs": [
+"disco",
 "soul-des-origines",
 "southern-soul-stax-muscle-shoals",
 "motown",
@@ -14838,6 +14828,7 @@
 "id": "blues",
 "name": "Blues",
 "subs": [
+"blues-rock",
 "delta-blues",
 "blues-classique-feminin",
 "chicago-blues",
@@ -14849,6 +14840,7 @@
 "id": "country-folk",
 "name": "Country & folk",
 "subs": [
+"folk-rock",
 "country-classique-honky-tonk",
 "outlaw-country",
 "bluegrass",
@@ -14867,6 +14859,10 @@
 "id": "pop",
 "name": "Pop",
 "subs": [
+"baroque-pop-sunshine-pop",
+"synth-pop",
+"techno-pop-japonais",
+"hyperpop-pc-music",
 "girl-groups-pop-60s",
 "pop-80s",
 "art-pop",
@@ -14877,6 +14873,7 @@
 "shibuya-kei",
 "j-rock-indie-japonais",
 "mandopop-cantopop",
+"soft-rock-yacht-rock",
 "eurodance",
 "pop-latine",
 "new-age-musiques-celtiques",
@@ -14929,6 +14926,7 @@
 "rock-latino-rock-en-espanol",
 "tango",
 "flamenco-nuevo-flamenco",
+"rock-latino-chicano",
 "ranchera-musique-regionale-mexicaine"
 ]
 },
@@ -14969,6 +14967,8 @@
 "id": "classique-moderne-experimental-bo",
 "name": "Classique moderne, expérimental & BO",
 "subs": [
+"pionniers-electroniques-musique-concrete",
+"musique-industrielle",
 "minimalisme",
 "neo-classique-modern-classical",
 "drone-ambient-experimental",
@@ -15066,7 +15066,7 @@
 {
 "id": "baroque-pop-sunshine-pop",
 "name": "Baroque pop & sunshine pop",
-"family": "rock",
+"family": "pop",
 "era": "1965-1970",
 "desc": "Pop orchestrale, harmonies vocales, arrangements de cordes et de cuivres.",
 "artists": [
@@ -15083,7 +15083,7 @@
 {
 "id": "folk-rock",
 "name": "Folk rock",
-"family": "rock",
+"family": "country-folk",
 "era": "1965-1972",
 "desc": "Le folk passé à l'électricité : guitares Rickenbacker, harmonies, textes.",
 "artists": [
@@ -15103,7 +15103,7 @@
 {
 "id": "blues-rock",
 "name": "Blues rock",
-"family": "rock",
+"family": "blues",
 "era": "1966-1975",
 "desc": "Le blues de Chicago rejoué fort par des guitar heroes britanniques et américains.",
 "artists": [
@@ -15528,7 +15528,7 @@
 {
 "id": "rock-gothique",
 "name": "Rock gothique",
-"family": "rock",
+"family": "punk",
 "era": "1979-1990",
 "desc": "Post-punk sombre : réverb, basses lourdes, imaginaire romantique et funèbre.",
 "artists": [
@@ -15546,7 +15546,7 @@
 {
 "id": "coldwave-darkwave",
 "name": "Coldwave & darkwave",
-"family": "rock",
+"family": "punk",
 "era": "1980-1990",
 "desc": "Synthés glacés et boîtes à rythmes, en France, Belgique, Allemagne… et son revival.",
 "artists": [
@@ -16415,7 +16415,7 @@
 {
 "id": "pionniers-electroniques-musique-concrete",
 "name": "Pionniers électroniques & musique concrète",
-"family": "electronique",
+"family": "classique-moderne-experimental-bo",
 "era": "1948-1985",
 "desc": "Bandes magnétiques, oscillateurs, premiers synthés : les inventeurs (et inventrices) du son électronique.",
 "artists": [
@@ -16457,7 +16457,7 @@
 {
 "id": "synth-pop",
 "name": "Synth-pop",
-"family": "electronique",
+"family": "pop",
 "era": "1979-1990",
 "desc": "La pop jouée aux synthés et boîtes à rythmes, de Sheffield à Basildon.",
 "artists": [
@@ -16487,7 +16487,7 @@
 {
 "id": "techno-pop-japonais",
 "name": "Techno-pop japonais",
-"family": "electronique",
+"family": "pop",
 "era": "1978-1990",
 "desc": "YMO et la scène tokyoïte qui a inventé une électro-pop futuriste.",
 "artists": [
@@ -16503,7 +16503,7 @@
 {
 "id": "musique-industrielle",
 "name": "Musique industrielle",
-"family": "electronique",
+"family": "classique-moderne-experimental-bo",
 "era": "1976-1990",
 "desc": "Bruit, provocation, machines et bandes : Throbbing Gristle et ses héritiers.",
 "artists": [
@@ -16586,7 +16586,7 @@
 {
 "id": "disco",
 "name": "Disco",
-"family": "electronique",
+"family": "soul-r-b-funk",
 "era": "1974-1981",
 "desc": "Le groove de New York et de Munich : cordes, charleston ouvert, quatre temps.",
 "artists": [
@@ -16891,7 +16891,7 @@
 {
 "id": "breakbeat-hardcore-rave-uk",
 "name": "Breakbeat hardcore & rave UK",
-"family": "electronique",
+"family": "drum-bass",
 "era": "1990-1993",
 "desc": "Breakbeats accélérés, pianos rave, samples rugueux : l'ancêtre direct de la jungle.",
 "artists": [
@@ -17111,7 +17111,7 @@
 {
 "id": "hyperpop-pc-music",
 "name": "Hyperpop & PC Music",
-"family": "electronique",
+"family": "pop",
 "era": "2014-2025",
 "desc": "Pop numérique exagérée, voix pitchées, maximalisme queer.",
 "artists": [
@@ -20141,7 +20141,7 @@
 {
 "id": "soft-rock-yacht-rock",
 "name": "Soft rock & yacht rock",
-"family": "rock",
+"family": "pop",
 "era": "1970-1985",
 "desc": "Songwriting léché, production luxueuse, Californie et FM américaine.",
 "artists": [
@@ -20188,7 +20188,7 @@
 {
 "id": "rock-latino-chicano",
 "name": "Rock latino & chicano",
-"family": "rock",
+"family": "amerique-latine",
 "era": "1966-1995",
 "desc": "Rock et rythmes latins de la côte Ouest américaine.",
 "artists": [
@@ -23618,8 +23618,8 @@
 "v": 1,
 "mb": "fdd96703-7b21-365e-bdea-38029fbeb84e",
 "c": [
-"Pitchfork 60s #2",
 "RS500 #2",
+"Pitchfork 60s #2",
 "Paste 300 #10",
 "Apple 100 #20",
 "NME 500 #26"
@@ -40399,8 +40399,8 @@
 "t": "Nevermind",
 "y": 1991,
 "c": [
-"Pitchfork 90s #6",
 "RS500 #6",
+"Pitchfork 90s #6",
 "Apple 100 #9",
 "NME 500 #11",
 "Ventes #22",
@@ -91082,8 +91082,8 @@
 "c": [
 "RS Hip-hop #1",
 "RS500 #22",
-"Pitchfork 90s #32",
 "Apple 100 #32",
+"Pitchfork 90s #32",
 "Paste 300 #59",
 "NME 500 #338"
 ]
@@ -92006,8 +92006,8 @@
 "c": [
 "Pitchfork 80s #3",
 "RS Hip-hop #49",
-"RS500 #70",
 "Apple 100 #70",
+"RS500 #70",
 "Paste 300 #106"
 ]
 },
@@ -122464,8 +122464,8 @@
 "c": [
 "Paste 300 #50",
 "Pitchfork 60s #58",
-"NME 500 #164",
-"RS500 #164"
+"RS500 #164",
+"NME 500 #164"
 ]
 },
 {
@@ -131225,8 +131225,8 @@
 "y": 1982,
 "c": [
 "Ventes #1",
-"Pitchfork 80s #2",
 "Apple 100 #2",
+"Pitchfork 80s #2",
 "RS500 #12",
 "Paste 300 #121",
 "NME 500 #131"

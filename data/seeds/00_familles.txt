@@ -1,0 +1,23 @@
+# Ordre des familles : il fixe leur place à l'accueil et leur couleur (teinte répartie sur le cercle).
+# Une famille absente de cette liste se place après, dans l'ordre où les seeds la rencontrent.
+
+# FAMILY Rock
+# FAMILY Punk
+# FAMILY Metal
+# FAMILY Électronique
+# FAMILY Drum & bass
+# FAMILY Bass music UK
+# FAMILY Hip-hop
+# FAMILY Rap francophone
+# FAMILY Soul, R&B & funk
+# FAMILY Jazz
+# FAMILY Blues
+# FAMILY Country & folk
+# FAMILY Pop
+# FAMILY Chanson & pop francophone
+# FAMILY Reggae & Caraïbes
+# FAMILY Amérique latine
+# FAMILY Afrique
+# FAMILY Moyen-Orient, Maghreb & Asie
+# FAMILY Classique moderne, expérimental & BO
+# FAMILY Musiques d'Europe

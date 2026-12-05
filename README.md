@@ -88,6 +88,8 @@ The Hold Steady | US | | * groupe
   exclusivement masculin. Une femme trans est codée `f`, un homme trans laissé vide.
 - Albums : `Titre (année)` ou `Titre (année, compil|live|EP|single|BO)`, dans l'ordre de recommandation.
   `* solo` ou `* groupe` : albums repris des classements (artistes ajoutés depuis un classement).
+- `data/seeds/00_familles.txt` fixe l'ordre des familles (place à l'accueil et couleur). Pour changer un sous-genre de
+  famille, il suffit de placer son bloc `## Nom` sous un autre `# FAMILY` : l'ordre des familles ne bouge pas.
 - `## Nom` déjà défini dans la même famille : complète le sous-genre existant au lieu d'en créer un nouveau.
 - `@Artiste` ajoute un artiste déjà défini à un autre sous-genre ; `@Artiste : Album` précise l'album à y mettre en avant.
 - `data/overrides.json` (facultatif) corrige pays ou composition : `{"slug-artiste": {"country": "FR", "g": "f"}}`.
