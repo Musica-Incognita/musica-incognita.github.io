@@ -110,7 +110,8 @@ def main():
                "Kool G Rap / DJ Polo": "Kool G Rap", "Lee Hazlewood / Nancy Sinatra": "Nancy Sinatra", "Palace Music": "Will Oldham",
                "Bruce Springsteen and the E Street Band": "Bruce Springsteen", "Tom Petty": "Tom Petty and the Heartbreakers",
                "Bob Marley": "Bob Marley & the Wailers", "The Wailers": "Bob Marley & the Wailers", "Prince and the Revolution": "Prince",
-               "Sly and the Family Stone": "Sly & the Family Stone", "Simon and Garfunkel": "Simon & Garfunkel"}
+               "Sly and the Family Stone": "Sly & the Family Stone", "Simon and Garfunkel": "Simon & Garfunkel",
+               "Neil Young & Crazy Horse": "Neil Young", "Neil Young and Crazy Horse": "Neil Young"}
 
     def find(art, alb):
         art = ALIASES.get(art, art)
@@ -122,7 +123,8 @@ def main():
                 if nb in albs:
                     return albs[nb]
                 for k, v in albs.items():
-                    if len(nb) > 5 and (nb in k or k in nb):
+                    # inclusion d'un titre dans l'autre, sauf album éponyme (« Led Zeppelin » ≠ « Led Zeppelin IV »)
+                    if build.title_contains(nb, k) and not {nb, k} & {na, "the" + na.removeprefix("the"), cand}:
                         return v
         # artistes composés (« Simon & Garfunkel », « Eric B. & Rakim ») ou crédits avec « and »
         for k, albs in index.items():
@@ -132,20 +134,24 @@ def main():
                     return albs[nb]
         return None
 
-    canon, unmatched = {}, []
+    canon, unmatched, entries = {}, [], []
     for pos, (art, alb) in sorted(rs500().items()):
         key = find(art, alb)
+        entries.append({"list": "RS500", "pos": pos, "artist": art, "album": alb, "key": key, "an": norm(ALIASES.get(art, art)).removeprefix("the")})
         if key:
             canon.setdefault(key, []).append(f"RS500 #{pos}")
         else:
             unmatched.append(f"RS500 #{pos}\t{art}\t{alb}")
     for (dec, pos), (art, alb) in sorted(pitchfork().items()):
         key = find(art, alb)
+        entries.append({"list": f"Pitchfork {dec}", "pos": pos, "artist": art, "album": alb, "key": key, "an": norm(ALIASES.get(art, art)).removeprefix("the")})
         if key:
             canon.setdefault(key, []).append(f"Pitchfork {dec} #{pos}")
         else:
             unmatched.append(f"P4K {dec} #{pos}\t{art}\t{alb}")
     (ROOT / "data" / "cache" / "canon.json").write_text(json.dumps(canon, ensure_ascii=False, indent=0))
+    # toutes les entrées de classement, y compris les albums absents de la base (page d'agrégation)
+    (ROOT / "data" / "cache" / "charts.json").write_text(json.dumps(entries, ensure_ascii=False, indent=0))
     (ROOT / "data" / "canon-unmatched.tsv").write_text("\n".join(unmatched) + "\n")
     print(f"  {len(canon)} albums de la base figurent dans un classement ; {len(unmatched)} entrées de classement absentes de la base")
 

@@ -138,6 +138,76 @@ def load_json(p, default):
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else default
 
 
+CHART_LISTS = {"RS500": "Rolling Stone, 500 Greatest Albums of All Time (2020)",
+               "Pitchfork 60s": "Pitchfork, 200 Best Albums of the 1960s", "Pitchfork 70s": "Pitchfork, Top 100 Albums of the 1970s",
+               "Pitchfork 80s": "Pitchfork, 200 Best Albums of the 1980s", "Pitchfork 90s": "Pitchfork, Top 100 Albums of the 1990s",
+               "Pitchfork 10s": "Pitchfork, 200 Best Albums of the 2010s"}
+
+
+def title_contains(x, y):
+    """Un titre normalisé contient l'autre, hors simple numérotation (« ledzeppelinii » / « ledzeppeliniii »)."""
+    short, long_ = sorted((x, y), key=len)
+    if len(short) < 6 or short not in long_:
+        return False
+    rest = long_.replace(short, "", 1)
+    return not re.fullmatch(r"[ivx0-9]+", rest)
+
+
+def aggregate_charts(artists):
+    """Classement agrégé : chaque position vaut autant de points que son rang (1er = 1 point) ; on classe par
+    moyenne croissante, puis par nombre de classements décroissant, puis en comparant les positions triées
+    (la meilleure d'abord) ; à égalité parfaite, ex aequo (rang partagé, le suivant saute : 1, 2, 2, 4)."""
+    entries = load_json(CACHE / "charts.json", [])
+    bykey = {}
+    for a in artists.values():
+        for i, alb in enumerate(a["albums"]):
+            bykey[norm(a["name"]) + "|" + norm(alb["t"])] = (a, i)
+    # regroupement : même artiste (alias résolus) et même titre, ou un titre contenu dans l'autre
+    # (« The Beatles » / « The Beatles (The White Album) »), parenthèses ignorées
+    TITLE_ALIASES = {"whitealbum": "thebeatles", "thewhitealbum": "thebeatles", "blond": "blonde",
+                     "threefeethighandrising": "3feethighandrising"}
+
+    def tn(t):
+        n = norm(re.sub(r"\s*[\(\[].*?[\)\]]", "", t)) or norm(t)
+        return TITLE_ALIASES.get(n, n)
+    groups, byart = {}, defaultdict(list)
+    for e in entries:
+        an = (e["key"].split("|")[0].removeprefix("the") if e["key"] else None) or e.get("an") or norm(e["artist"])
+        t1 = tn(e["album"]); t2 = TITLE_ALIASES.get(norm(e["album"]), norm(e["album"]))
+        g = None
+        for c in byart[an]:
+            if e["key"] and c.get("key") == e["key"] or any(x == y or (title_contains(x, y)
+                                                                       and an not in (x, y) and "the" + an not in (x, y))
+                                                          for x in (t1, t2) for y in c["tn"]):
+                g = c; break
+        if g is None:
+            g = {"t": e["album"], "ar": e["artist"], "ranks": [], "tn": set()}
+            byart[an].append(g); groups[id(g)] = g
+        g["tn"] |= {t1, t2}
+        if any(r[0] == e["list"] for r in g["ranks"]):  # deux entrées d'une même liste : on ne fusionne pas
+            g = {"t": e["album"], "ar": e["artist"], "ranks": [], "tn": {t1, t2}}
+            byart[an].append(g); groups[id(g)] = g
+        g["ranks"].append([e["list"], e["pos"]])
+        if e["key"] in bykey:
+            a, i = bykey[e["key"]]
+            g.update(key=e["key"], t=a["albums"][i]["t"], ar=a["name"], a=a["id"], y=a["albums"][i].get("y"))
+    out = []
+    for g in groups.values():
+        pos = sorted(p for _, p in g["ranks"])
+        g["m"] = round(sum(pos) / len(pos), 2)
+        g["ranks"].sort(key=lambda r: r[1])
+        g["_k"] = (sum(pos) / len(pos), -len(pos), pos)
+        out.append(g)
+    out.sort(key=lambda g: g["_k"])
+    for i, g in enumerate(out):
+        g["r"] = out[i - 1]["r"] if i and out[i - 1]["_k"] == g["_k"] else i + 1
+    for g in out:
+        for k in ("_k", "tn", "key"):
+            g.pop(k, None)
+    return {"lists": [{"id": k, "name": v, "n": sum(1 for e in entries if e["list"] == k)} for k, v in CHART_LISTS.items()],
+            "albums": out}
+
+
 def main():
     warnings = []
     warn = warnings.append
@@ -183,6 +253,8 @@ def main():
             key = norm(a["name"]) + "|" + norm(alb["t"])
             if key in canon:
                 alb["c"] = canon[key]
+
+    charts = aggregate_charts(artists)
 
     # --- Similarités ----------------------------------------------------------------
     mbid2id = {a["mbid"]: a["id"] for a in artists.values() if a.get("mbid")}
@@ -233,6 +305,7 @@ def main():
     for c in used:
         if c not in COUNTRIES: warn(f"pays sans nom: {c}")
     db = {
+        "charts": charts,
         "families": families, "subgenres": subgenres, "artists": out_artists,
         "countries": {c: COUNTRIES.get(c, c) for c in used},
         "stats": {

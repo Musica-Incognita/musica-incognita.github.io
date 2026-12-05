@@ -1,0 +1,10330 @@
+[
+{
+"list": "RS500",
+"pos": 1,
+"artist": "Marvin Gaye",
+"album": "What’s Going On",
+"key": "marvingaye|whatsgoingon",
+"an": "marvingaye"
+},
+{
+"list": "RS500",
+"pos": 2,
+"artist": "The Beach Boys",
+"album": "Pet Sounds",
+"key": "thebeachboys|petsounds",
+"an": "beachboys"
+},
+{
+"list": "RS500",
+"pos": 3,
+"artist": "Joni Mitchell",
+"album": "Blue",
+"key": "jonimitchell|blue",
+"an": "jonimitchell"
+},
+{
+"list": "RS500",
+"pos": 4,
+"artist": "Stevie Wonder",
+"album": "Songs in the Key of Life",
+"key": "steviewonder|songsinthekeyoflife",
+"an": "steviewonder"
+},
+{
+"list": "RS500",
+"pos": 5,
+"artist": "The Beatles",
+"album": "Abbey Road",
+"key": "thebeatles|abbeyroad",
+"an": "beatles"
+},
+{
+"list": "RS500",
+"pos": 6,
+"artist": "Nirvana",
+"album": "Nevermind",
+"key": "nirvana|nevermind",
+"an": "nirvana"
+},
+{
+"list": "RS500",
+"pos": 7,
+"artist": "Fleetwood Mac",
+"album": "Rumours",
+"key": "fleetwoodmac|rumours",
+"an": "fleetwoodmac"
+},
+{
+"list": "RS500",
+"pos": 8,
+"artist": "Prince and the Revolution",
+"album": "Purple Rain",
+"key": "prince|purplerain",
+"an": "prince"
+},
+{
+"list": "RS500",
+"pos": 9,
+"artist": "Bob Dylan",
+"album": "Blood on the Tracks",
+"key": "bobdylan|bloodonthetracks",
+"an": "bobdylan"
+},
+{
+"list": "RS500",
+"pos": 10,
+"artist": "Lauryn Hill",
+"album": "The Miseducation of Lauryn Hill",
+"key": "laurynhill|themiseducationoflaurynhill",
+"an": "laurynhill"
+},
+{
+"list": "RS500",
+"pos": 11,
+"artist": "The Beatles",
+"album": "Revolver",
+"key": "thebeatles|revolver",
+"an": "beatles"
+},
+{
+"list": "RS500",
+"pos": 12,
+"artist": "Michael Jackson",
+"album": "Thriller",
+"key": "michaeljackson|thriller",
+"an": "michaeljackson"
+},
+{
+"list": "RS500",
+"pos": 13,
+"artist": "Aretha Franklin",
+"album": "I Never Loved a Man the Way I Love You",
+"key": "arethafranklin|ineverlovedamanthewayiloveyou",
+"an": "arethafranklin"
+},
+{
+"list": "RS500",
+"pos": 14,
+"artist": "The Rolling Stones",
+"album": "Exile on Main Street",
+"key": "therollingstones|exileonmainst",
+"an": "rollingstones"
+},
+{
+"list": "RS500",
+"pos": 15,
+"artist": "Public Enemy",
+"album": "It Takes a Nation of Millions to Hold Us Back",
+"key": "publicenemy|ittakesanationofmillionstoholdusback",
+"an": "publicenemy"
+},
+{
+"list": "RS500",
+"pos": 16,
+"artist": "The Clash",
+"album": "London Calling",
+"key": "theclash|londoncalling",
+"an": "clash"
+},
+{
+"list": "RS500",
+"pos": 17,
+"artist": "Kanye West",
+"album": "My Beautiful Dark Twisted Fantasy",
+"key": "kanyewest|mybeautifuldarktwistedfantasy",
+"an": "kanyewest"
+},
+{
+"list": "RS500",
+"pos": 18,
+"artist": "Bob Dylan",
+"album": "Highway 61 Revisited",
+"key": "bobdylan|highway61revisited",
+"an": "bobdylan"
+},
+{
+"list": "RS500",
+"pos": 19,
+"artist": "Kendrick Lamar",
+"album": "To Pimp a Butterfly",
+"key": "kendricklamar|topimpabutterfly",
+"an": "kendricklamar"
+},
+{
+"list": "RS500",
+"pos": 20,
+"artist": "Radiohead",
+"album": "Kid A",
+"key": "radiohead|kida",
+"an": "radiohead"
+},
+{
+"list": "RS500",
+"pos": 21,
+"artist": "Bruce Springsteen",
+"album": "Born to Run",
+"key": "brucespringsteen|borntorun",
+"an": "brucespringsteen"
+},
+{
+"list": "RS500",
+"pos": 22,
+"artist": "The Notorious B.I.G.",
+"album": "Ready to Die",
+"key": "thenotoriousbig|readytodie",
+"an": "notoriousbig"
+},
+{
+"list": "RS500",
+"pos": 23,
+"artist": "The Velvet Underground",
+"album": "The Velvet Underground and Nico",
+"key": "thevelvetunderground|thevelvetundergroundandnico",
+"an": "velvetunderground"
+},
+{
+"list": "RS500",
+"pos": 24,
+"artist": "The Beatles",
+"album": "Sgt. Pepper’s Lonely Hearts Club Band",
+"key": "thebeatles|sgtpepperslonelyheartsclubband",
+"an": "beatles"
+},
+{
+"list": "RS500",
+"pos": 25,
+"artist": "Carole King",
+"album": "Tapestry",
+"key": "caroleking|tapestry",
+"an": "caroleking"
+},
+{
+"list": "RS500",
+"pos": 26,
+"artist": "Patti Smith",
+"album": "Horses",
+"key": "pattismith|horses",
+"an": "pattismith"
+},
+{
+"list": "RS500",
+"pos": 27,
+"artist": "Wu-Tang Clan",
+"album": "Enter the Wu-Tang(36 Chambers)",
+"key": "wutangclan|enterthewutang36chambers",
+"an": "wutangclan"
+},
+{
+"list": "RS500",
+"pos": 28,
+"artist": "D’Angelo",
+"album": "Voodoo",
+"key": "dangelo|voodoo",
+"an": "dangelo"
+},
+{
+"list": "RS500",
+"pos": 29,
+"artist": "The Beatles",
+"album": "White Album",
+"key": null,
+"an": "beatles"
+},
+{
+"list": "RS500",
+"pos": 30,
+"artist": "Jimi Hendrix",
+"album": "Are You Experienced",
+"key": "thejimihendrixexperience|areyouexperienced",
+"an": "jimihendrixexperience"
+},
+{
+"list": "RS500",
+"pos": 31,
+"artist": "Miles Davis",
+"album": "Kind of Blue",
+"key": "milesdavis|kindofblue",
+"an": "milesdavis"
+},
+{
+"list": "RS500",
+"pos": 32,
+"artist": "Beyoncé",
+"album": "Lemonade",
+"key": "beyonce|lemonade",
+"an": "beyonce"
+},
+{
+"list": "RS500",
+"pos": 33,
+"artist": "Amy Winehouse",
+"album": "Back to Black",
+"key": "amywinehouse|backtoblack",
+"an": "amywinehouse"
+},
+{
+"list": "RS500",
+"pos": 34,
+"artist": "Stevie Wonder",
+"album": "Innervisions",
+"key": "steviewonder|innervisions",
+"an": "steviewonder"
+},
+{
+"list": "RS500",
+"pos": 35,
+"artist": "The Beatles",
+"album": "Rubber Soul",
+"key": null,
+"an": "beatles"
+},
+{
+"list": "RS500",
+"pos": 36,
+"artist": "Michael Jackson",
+"album": "Off the Wall",
+"key": "michaeljackson|offthewall",
+"an": "michaeljackson"
+},
+{
+"list": "RS500",
+"pos": 37,
+"artist": "Dr. Dre",
+"album": "The Chronic",
+"key": "drdre|thechronic",
+"an": "drdre"
+},
+{
+"list": "RS500",
+"pos": 38,
+"artist": "Bob Dylan",
+"album": "Blonde on Blonde",
+"key": "bobdylan|blondeonblonde",
+"an": "bobdylan"
+},
+{
+"list": "RS500",
+"pos": 39,
+"artist": "Talking Heads",
+"album": "Remain in Light",
+"key": "talkingheads|remaininlight",
+"an": "talkingheads"
+},
+{
+"list": "RS500",
+"pos": 40,
+"artist": "David Bowie",
+"album": "The Rise and Fall of Ziggy Stardust and the Spiders From Mars",
+"key": "davidbowie|theriseandfallofziggystardustandthespidersfrommars",
+"an": "davidbowie"
+},
+{
+"list": "RS500",
+"pos": 41,
+"artist": "The Rolling Stones",
+"album": "Let It Bleed",
+"key": "therollingstones|letitbleed",
+"an": "rollingstones"
+},
+{
+"list": "RS500",
+"pos": 42,
+"artist": "Radiohead",
+"album": "OK Computer",
+"key": "radiohead|okcomputer",
+"an": "radiohead"
+},
+{
+"list": "RS500",
+"pos": 43,
+"artist": "A Tribe Called Quest",
+"album": "The Low End Theory",
+"key": "atribecalledquest|thelowendtheory",
+"an": "atribecalledquest"
+},
+{
+"list": "RS500",
+"pos": 44,
+"artist": "Nas",
+"album": "Illmatic",
+"key": "nas|illmatic",
+"an": "nas"
+},
+{
+"list": "RS500",
+"pos": 45,
+"artist": "Prince",
+"album": "Sign O’ the Times",
+"key": "prince|signothetimes",
+"an": "prince"
+},
+{
+"list": "RS500",
+"pos": 46,
+"artist": "Paul Simon",
+"album": "Graceland",
+"key": "paulsimon|graceland",
+"an": "paulsimon"
+},
+{
+"list": "RS500",
+"pos": 47,
+"artist": "Ramones",
+"album": "Ramones",
+"key": "ramones|ramones",
+"an": "ramones"
+},
+{
+"list": "RS500",
+"pos": 48,
+"artist": "Bob Marley and the Wailers",
+"album": "Exodus",
+"key": "bobmarleyandthewailers|exodus",
+"an": "bobmarleyandthewailers"
+},
+{
+"list": "RS500",
+"pos": 49,
+"artist": "OutKast",
+"album": "Aquemini",
+"key": "outkast|aquemini",
+"an": "outkast"
+},
+{
+"list": "RS500",
+"pos": 50,
+"artist": "Jay-Z",
+"album": "The Blueprint",
+"key": "jayz|theblueprint",
+"an": "jayz"
+},
+{
+"list": "RS500",
+"pos": 51,
+"artist": "Chuck Berry",
+"album": "The Great Twenty-Eight",
+"key": "chuckberry|thegreattwentyeight",
+"an": "chuckberry"
+},
+{
+"list": "RS500",
+"pos": 52,
+"artist": "David Bowie",
+"album": "Station to Station",
+"key": null,
+"an": "davidbowie"
+},
+{
+"list": "RS500",
+"pos": 53,
+"artist": "Jimi Hendrix",
+"album": "Electric Ladyland",
+"key": "thejimihendrixexperience|electricladyland",
+"an": "jimihendrixexperience"
+},
+{
+"list": "RS500",
+"pos": 54,
+"artist": "James Brown",
+"album": "Star Time",
+"key": null,
+"an": "jamesbrown"
+},
+{
+"list": "RS500",
+"pos": 55,
+"artist": "Pink Floyd",
+"album": "The Dark Side of the Moon",
+"key": "pinkfloyd|thedarksideofthemoon",
+"an": "pinkfloyd"
+},
+{
+"list": "RS500",
+"pos": 56,
+"artist": "Liz Phair",
+"album": "Exile in Guyville",
+"key": "lizphair|exileinguyville",
+"an": "lizphair"
+},
+{
+"list": "RS500",
+"pos": 57,
+"artist": "The Band",
+"album": "The Band",
+"key": "theband|theband",
+"an": "band"
+},
+{
+"list": "RS500",
+"pos": 58,
+"artist": "Led Zeppelin",
+"album": "Led Zeppelin IV",
+"key": "ledzeppelin|ledzeppeliniv",
+"an": "ledzeppelin"
+},
+{
+"list": "RS500",
+"pos": 59,
+"artist": "Stevie Wonder",
+"album": "Talking Book",
+"key": "steviewonder|talkingbook",
+"an": "steviewonder"
+},
+{
+"list": "RS500",
+"pos": 60,
+"artist": "Van Morrison",
+"album": "Astral Weeks",
+"key": "vanmorrison|astralweeks",
+"an": "vanmorrison"
+},
+{
+"list": "RS500",
+"pos": 61,
+"artist": "Eric B. and Rakim",
+"album": "Paid in Full",
+"key": "ericbandrakim|paidinfull",
+"an": "ericbandrakim"
+},
+{
+"list": "RS500",
+"pos": 62,
+"artist": "Guns N’ Roses",
+"album": "Appetite for Destruction",
+"key": "gunsnroses|appetitefordestruction",
+"an": "gunsnroses"
+},
+{
+"list": "RS500",
+"pos": 63,
+"artist": "Steely Dan",
+"album": "Aja",
+"key": "steelydan|aja",
+"an": "steelydan"
+},
+{
+"list": "RS500",
+"pos": 64,
+"artist": "OutKast",
+"album": "Stankonia",
+"key": "outkast|stankonia",
+"an": "outkast"
+},
+{
+"list": "RS500",
+"pos": 65,
+"artist": "James Brown",
+"album": "Live at the Apollo",
+"key": "jamesbrown|liveattheapollo",
+"an": "jamesbrown"
+},
+{
+"list": "RS500",
+"pos": 66,
+"artist": "John Coltrane",
+"album": "A Love Supreme",
+"key": "johncoltrane|alovesupreme",
+"an": "johncoltrane"
+},
+{
+"list": "RS500",
+"pos": 67,
+"artist": "Jay-Z",
+"album": "Reasonable Doubt",
+"key": "jayz|reasonabledoubt",
+"an": "jayz"
+},
+{
+"list": "RS500",
+"pos": 68,
+"artist": "Kate Bush",
+"album": "Hounds of Love",
+"key": "katebush|houndsoflove",
+"an": "katebush"
+},
+{
+"list": "RS500",
+"pos": 69,
+"artist": "Alanis Morissette",
+"album": "Jagged Little Pill",
+"key": "alanismorissette|jaggedlittlepill",
+"an": "alanismorissette"
+},
+{
+"list": "RS500",
+"pos": 70,
+"artist": "N.W.A",
+"album": "Straight Outta Compton",
+"key": "nwa|straightouttacompton",
+"an": "nwa"
+},
+{
+"list": "RS500",
+"pos": 71,
+"artist": "Beyonce",
+"album": "Renaissance",
+"key": "beyonce|renaissance",
+"an": "beyonce"
+},
+{
+"list": "RS500",
+"pos": 72,
+"artist": "Neil Young",
+"album": "Harvest",
+"key": "neilyoung|harvest",
+"an": "neilyoung"
+},
+{
+"list": "RS500",
+"pos": 73,
+"artist": "My Bloody Valentine",
+"album": "Loveless",
+"key": "mybloodyvalentine|loveless",
+"an": "mybloodyvalentine"
+},
+{
+"list": "RS500",
+"pos": 74,
+"artist": "Kanye West",
+"album": "The College Dropout",
+"key": "kanyewest|thecollegedropout",
+"an": "kanyewest"
+},
+{
+"list": "RS500",
+"pos": 75,
+"artist": "Aretha Franklin",
+"album": "Lady Soul",
+"key": "arethafranklin|ladysoul",
+"an": "arethafranklin"
+},
+{
+"list": "RS500",
+"pos": 76,
+"artist": "Curtis Mayfield",
+"album": "Superfly",
+"key": "curtismayfield|superfly",
+"an": "curtismayfield"
+},
+{
+"list": "RS500",
+"pos": 77,
+"artist": "The Who",
+"album": "Who’s Next",
+"key": "thewho|whosnext",
+"an": "who"
+},
+{
+"list": "RS500",
+"pos": 78,
+"artist": "Elvis Presley",
+"album": "The Sun Sessions",
+"key": null,
+"an": "elvispresley"
+},
+{
+"list": "RS500",
+"pos": 79,
+"artist": "Frank Ocean",
+"album": "Blond",
+"key": null,
+"an": "frankocean"
+},
+{
+"list": "RS500",
+"pos": 80,
+"artist": "The Sex Pistols",
+"album": "Never Mind the Bollocks Here’s the Sex Pistols",
+"key": "sexpistols|nevermindthebollocksheresthesexpistols",
+"an": "sexpistols"
+},
+{
+"list": "RS500",
+"pos": 81,
+"artist": "Beyoncé",
+"album": "Beyoncé",
+"key": "beyonce|beyonce",
+"an": "beyonce"
+},
+{
+"list": "RS500",
+"pos": 82,
+"artist": "Sly and the Family Stone",
+"album": "There’s a Riot Goin’ On",
+"key": "slyandthefamilystone|theresariotgoinon",
+"an": "slyandthefamilystone"
+},
+{
+"list": "RS500",
+"pos": 83,
+"artist": "Dusty Springfield",
+"album": "Dusty in Memphis",
+"key": "dustyspringfield|dustyinmemphis",
+"an": "dustyspringfield"
+},
+{
+"list": "RS500",
+"pos": 84,
+"artist": "AC/DC",
+"album": "Back in Black",
+"key": "acdc|backinblack",
+"an": "acdc"
+},
+{
+"list": "RS500",
+"pos": 85,
+"artist": "John Lennon",
+"album": "Plastic Ono Band",
+"key": null,
+"an": "johnlennon"
+},
+{
+"list": "RS500",
+"pos": 86,
+"artist": "The Doors",
+"album": "The Doors",
+"key": "thedoors|thedoors",
+"an": "doors"
+},
+{
+"list": "RS500",
+"pos": 87,
+"artist": "Miles Davis",
+"album": "Bitches Brew",
+"key": "milesdavis|bitchesbrew",
+"an": "milesdavis"
+},
+{
+"list": "RS500",
+"pos": 88,
+"artist": "David Bowie",
+"album": "Hunky Dory",
+"key": "davidbowie|hunkydory",
+"an": "davidbowie"
+},
+{
+"list": "RS500",
+"pos": 89,
+"artist": "Erykah Badu",
+"album": "Baduizm",
+"key": "erykahbadu|baduizm",
+"an": "erykahbadu"
+},
+{
+"list": "RS500",
+"pos": 90,
+"artist": "Neil Young",
+"album": "After the Gold Rush",
+"key": "neilyoung|afterthegoldrush",
+"an": "neilyoung"
+},
+{
+"list": "RS500",
+"pos": 91,
+"artist": "Bruce Springsteen",
+"album": "Darkness on the Edge of Town",
+"key": null,
+"an": "brucespringsteen"
+},
+{
+"list": "RS500",
+"pos": 92,
+"artist": "The Jimi Hendrix Experience",
+"album": "Axis: Bold as Love",
+"key": "thejimihendrixexperience|axisboldaslove",
+"an": "jimihendrixexperience"
+},
+{
+"list": "RS500",
+"pos": 93,
+"artist": "Missy “Misdemeanor” Elliott",
+"album": "Supa Dupa Fly",
+"key": "missyelliott|supadupafly",
+"an": "missyelliott"
+},
+{
+"list": "RS500",
+"pos": 94,
+"artist": "The Stooges",
+"album": "Fun House",
+"key": "thestooges|funhouse",
+"an": "stooges"
+},
+{
+"list": "RS500",
+"pos": 95,
+"artist": "Drake",
+"album": "Take Care",
+"key": "drake|takecare",
+"an": "drake"
+},
+{
+"list": "RS500",
+"pos": 96,
+"artist": "R.E.M.",
+"album": "Automatic for the People",
+"key": "rem|automaticforthepeople",
+"an": "rem"
+},
+{
+"list": "RS500",
+"pos": 97,
+"artist": "Metallica",
+"album": "Master of Puppets",
+"key": "metallica|masterofpuppets",
+"an": "metallica"
+},
+{
+"list": "RS500",
+"pos": 98,
+"artist": "Lucinda Williams",
+"album": "Car Wheels on a Gravel Road",
+"key": "lucindawilliams|carwheelsonagravelroad",
+"an": "lucindawilliams"
+},
+{
+"list": "RS500",
+"pos": 99,
+"artist": "Taylor Swift",
+"album": "Red",
+"key": null,
+"an": "taylorswift"
+},
+{
+"list": "RS500",
+"pos": 100,
+"artist": "The Band",
+"album": "Music From Big Pink",
+"key": "theband|musicfrombigpink",
+"an": "band"
+},
+{
+"list": "RS500",
+"pos": 101,
+"artist": "Led Zeppelin",
+"album": "Led Zeppelin",
+"key": null,
+"an": "ledzeppelin"
+},
+{
+"list": "RS500",
+"pos": 102,
+"artist": "The Clash",
+"album": "The Clash",
+"key": "theclash|theclash",
+"an": "clash"
+},
+{
+"list": "RS500",
+"pos": 103,
+"artist": "De La Soul",
+"album": "Three Feet High And Rising",
+"key": null,
+"an": "delasoul"
+},
+{
+"list": "RS500",
+"pos": 104,
+"artist": "The Rolling Stones",
+"album": "Sticky Fingers",
+"key": "therollingstones|stickyfingers",
+"an": "rollingstones"
+},
+{
+"list": "RS500",
+"pos": 105,
+"artist": "The Allman Brothers",
+"album": "At Fillmore East",
+"key": "theallmanbrothersband|atfillmoreeast",
+"an": "allmanbrothers"
+},
+{
+"list": "RS500",
+"pos": 106,
+"artist": "Hole",
+"album": "Live Through This",
+"key": "hole|livethroughthis",
+"an": "hole"
+},
+{
+"list": "RS500",
+"pos": 107,
+"artist": "Television",
+"album": "Marquee Moon",
+"key": "television|marqueemoon",
+"an": "television"
+},
+{
+"list": "RS500",
+"pos": 108,
+"artist": "Fiona Apple",
+"album": "When the Pawn …",
+"key": "fionaapple|whenthepawn",
+"an": "fionaapple"
+},
+{
+"list": "RS500",
+"pos": 109,
+"artist": "Lou Reed",
+"album": "Transformer",
+"key": "loureed|transformer",
+"an": "loureed"
+},
+{
+"list": "RS500",
+"pos": 110,
+"artist": "Joni Mitchell",
+"album": "Court and Spark",
+"key": "jonimitchell|courtandspark",
+"an": "jonimitchell"
+},
+{
+"list": "RS500",
+"pos": 111,
+"artist": "Janet Jackson",
+"album": "Control",
+"key": "janetjackson|control",
+"an": "janetjackson"
+},
+{
+"list": "RS500",
+"pos": 112,
+"artist": "Elton John",
+"album": "Goodbye Yellow Brick Road",
+"key": "eltonjohn|goodbyeyellowbrickroad",
+"an": "eltonjohn"
+},
+{
+"list": "RS500",
+"pos": 113,
+"artist": "The Smiths",
+"album": "The Queen Is Dead",
+"key": "thesmiths|thequeenisdead",
+"an": "smiths"
+},
+{
+"list": "RS500",
+"pos": 114,
+"artist": "The Strokes",
+"album": "Is This It",
+"key": "thestrokes|isthisit",
+"an": "strokes"
+},
+{
+"list": "RS500",
+"pos": 115,
+"artist": "Kendrick Lamar",
+"album": "good kid, m.A.A.d city",
+"key": "kendricklamar|goodkidmaadcity",
+"an": "kendricklamar"
+},
+{
+"list": "RS500",
+"pos": 116,
+"artist": "The Cure",
+"album": "Disintegration",
+"key": "thecure|disintegration",
+"an": "cure"
+},
+{
+"list": "RS500",
+"pos": 117,
+"artist": "Kanye West",
+"album": "Late Registration",
+"key": "kanyewest|lateregistration",
+"an": "kanyewest"
+},
+{
+"list": "RS500",
+"pos": 118,
+"artist": "The Eagles",
+"album": "Hotel California",
+"key": "eagles|hotelcalifornia",
+"an": "eagles"
+},
+{
+"list": "RS500",
+"pos": 119,
+"artist": "Sly and the Family Stone",
+"album": "Stand!",
+"key": "slyandthefamilystone|stand",
+"an": "slyandthefamilystone"
+},
+{
+"list": "RS500",
+"pos": 120,
+"artist": "Van Morrison",
+"album": "Moondance",
+"key": "vanmorrison|moondance",
+"an": "vanmorrison"
+},
+{
+"list": "RS500",
+"pos": 121,
+"artist": "Elvis Costello",
+"album": "This Year’s Model",
+"key": "elviscostello|thisyearsmodel",
+"an": "elviscostello"
+},
+{
+"list": "RS500",
+"pos": 122,
+"artist": "Nine Inch Nails",
+"album": "The Downward Spiral",
+"key": "nineinchnails|thedownwardspiral",
+"an": "nineinchnails"
+},
+{
+"list": "RS500",
+"pos": 123,
+"artist": "Led Zeppelin",
+"album": "Led Zeppelin II",
+"key": "ledzeppelin|ledzeppelinii",
+"an": "ledzeppelin"
+},
+{
+"list": "RS500",
+"pos": 124,
+"artist": "U2",
+"album": "Achtung Baby",
+"key": "u2|achtungbaby",
+"an": "u2"
+},
+{
+"list": "RS500",
+"pos": 125,
+"artist": "Beastie Boys",
+"album": "Paul’s Boutique",
+"key": "beastieboys|paulsboutique",
+"an": "beastieboys"
+},
+{
+"list": "RS500",
+"pos": 126,
+"artist": "Mary J. Blige",
+"album": "My Life",
+"key": "maryjblige|mylife",
+"an": "maryjblige"
+},
+{
+"list": "RS500",
+"pos": 127,
+"artist": "Ray Charles",
+"album": "Modern Sounds in Country and Western Music",
+"key": "raycharles|modernsoundsincountryandwesternmusic",
+"an": "raycharles"
+},
+{
+"list": "RS500",
+"pos": 128,
+"artist": "Queen",
+"album": "A Night at the Opera",
+"key": "queen|anightattheopera",
+"an": "queen"
+},
+{
+"list": "RS500",
+"pos": 129,
+"artist": "Pink Floyd",
+"album": "The Wall",
+"key": null,
+"an": "pinkfloyd"
+},
+{
+"list": "RS500",
+"pos": 130,
+"artist": "Prince",
+"album": "1999",
+"key": "prince|1999",
+"an": "prince"
+},
+{
+"list": "RS500",
+"pos": 131,
+"artist": "Portishead",
+"album": "Dummy",
+"key": "portishead|dummy",
+"an": "portishead"
+},
+{
+"list": "RS500",
+"pos": 133,
+"artist": "Joni Mitchell",
+"album": "Hejira",
+"key": "jonimitchell|hejira",
+"an": "jonimitchell"
+},
+{
+"list": "RS500",
+"pos": 134,
+"artist": "Fugees",
+"album": "The Score",
+"key": "fugees|thescore",
+"an": "fugees"
+},
+{
+"list": "RS500",
+"pos": 135,
+"artist": "U2",
+"album": "The Joshua Tree",
+"key": "u2|thejoshuatree",
+"an": "u2"
+},
+{
+"list": "RS500",
+"pos": 136,
+"artist": "Funkadelic",
+"album": "Maggot Brain",
+"key": "funkadelic|maggotbrain",
+"an": "funkadelic"
+},
+{
+"list": "RS500",
+"pos": 138,
+"artist": "Madonna",
+"album": "The Immaculate Collection",
+"key": null,
+"an": "madonna"
+},
+{
+"list": "RS500",
+"pos": 139,
+"artist": "Black Sabbath",
+"album": "Paranoid",
+"key": "blacksabbath|paranoid",
+"an": "blacksabbath"
+},
+{
+"list": "RS500",
+"pos": 140,
+"artist": "Bob Marley and the Wailers",
+"album": "Catch a Fire",
+"key": "bobmarleyandthewailers|catchafire",
+"an": "bobmarleyandthewailers"
+},
+{
+"list": "RS500",
+"pos": 141,
+"artist": "Pixies",
+"album": "Doolittle",
+"key": "pixies|doolittle",
+"an": "pixies"
+},
+{
+"list": "RS500",
+"pos": 142,
+"artist": "Bruce Springsteen",
+"album": "Born in the U.S.A.",
+"key": "brucespringsteen|bornintheusa",
+"an": "brucespringsteen"
+},
+{
+"list": "RS500",
+"pos": 143,
+"artist": "The Velvet Underground",
+"album": "The Velvet Underground",
+"key": "thevelvetunderground|thevelvetunderground",
+"an": "velvetunderground"
+},
+{
+"list": "RS500",
+"pos": 144,
+"artist": "Led Zeppelin",
+"album": "Physical Graffiti",
+"key": "ledzeppelin|physicalgraffiti",
+"an": "ledzeppelin"
+},
+{
+"list": "RS500",
+"pos": 145,
+"artist": "Eminem",
+"album": "The Marshall Mathers LP",
+"key": "eminem|themarshallmatherslp",
+"an": "eminem"
+},
+{
+"list": "RS500",
+"pos": 146,
+"artist": "Blondie",
+"album": "Parallel Lines",
+"key": "blondie|parallellines",
+"an": "blondie"
+},
+{
+"list": "RS500",
+"pos": 147,
+"artist": "Jeff Buckley",
+"album": "Grace",
+"key": "jeffbuckley|grace",
+"an": "jeffbuckley"
+},
+{
+"list": "RS500",
+"pos": 148,
+"artist": "Frank Ocean",
+"album": "Channel Orange",
+"key": "frankocean|channelorange",
+"an": "frankocean"
+},
+{
+"list": "RS500",
+"pos": 149,
+"artist": "John Prine",
+"album": "John Prine",
+"key": "johnprine|johnprine",
+"an": "johnprine"
+},
+{
+"list": "RS500",
+"pos": 150,
+"artist": "Bruce Springsteen",
+"album": "Nebraska",
+"key": "brucespringsteen|nebraska",
+"an": "brucespringsteen"
+},
+{
+"list": "RS500",
+"pos": 151,
+"artist": "George Michael",
+"album": "Faith",
+"key": "georgemichael|faith",
+"an": "georgemichael"
+},
+{
+"list": "RS500",
+"pos": 152,
+"artist": "The Pretenders",
+"album": "Pretenders",
+"key": "thepretenders|pretenders",
+"an": "pretenders"
+},
+{
+"list": "RS500",
+"pos": 153,
+"artist": "PJ Harvey",
+"album": "Rid of Me",
+"key": "pjharvey|ridofme",
+"an": "pjharvey"
+},
+{
+"list": "RS500",
+"pos": 154,
+"artist": "Aretha Franklin",
+"album": "Amazing Grace",
+"key": "arethafranklin|amazinggrace",
+"an": "arethafranklin"
+},
+{
+"list": "RS500",
+"pos": 155,
+"artist": "Jay-Z",
+"album": "The Black Album",
+"key": "jayz|theblackalbum",
+"an": "jayz"
+},
+{
+"list": "RS500",
+"pos": 156,
+"artist": "The Replacements",
+"album": "Let It Be",
+"key": "thereplacements|letitbe",
+"an": "replacements"
+},
+{
+"list": "RS500",
+"pos": 157,
+"artist": "Oasis",
+"album": "(What’s the Story) Morning Glory?",
+"key": "oasis|whatsthestorymorningglory",
+"an": "oasis"
+},
+{
+"list": "RS500",
+"pos": 158,
+"artist": "Erykah Badu",
+"album": "Mama’s Gun",
+"key": "erykahbadu|mamasgun",
+"an": "erykahbadu"
+},
+{
+"list": "RS500",
+"pos": 159,
+"artist": "The Police",
+"album": "Synchronicity",
+"key": "thepolice|synchronicity",
+"an": "police"
+},
+{
+"list": "RS500",
+"pos": 160,
+"artist": "Pearl Jam",
+"album": "Ten",
+"key": "pearljam|ten",
+"an": "pearljam"
+},
+{
+"list": "RS500",
+"pos": 161,
+"artist": "Crosby, Stills & Nash",
+"album": "Crosby, Stills & Nash",
+"key": null,
+"an": "crosbystillsandnash"
+},
+{
+"list": "RS500",
+"pos": 162,
+"artist": "Pulp",
+"album": "Different Class",
+"key": "pulp|differentclass",
+"an": "pulp"
+},
+{
+"list": "RS500",
+"pos": 163,
+"artist": "Various Artists",
+"album": "Saturday Night Fever",
+"key": null,
+"an": "variousartists"
+},
+{
+"list": "RS500",
+"pos": 164,
+"artist": "Johnny Cash",
+"album": "At Folsom Prison",
+"key": "johnnycash|atfolsomprison",
+"an": "johnnycash"
+},
+{
+"list": "RS500",
+"pos": 165,
+"artist": "R.E.M.",
+"album": "Murmur",
+"key": "rem|murmur",
+"an": "rem"
+},
+{
+"list": "RS500",
+"pos": 167,
+"artist": "Depeche Mode",
+"album": "Violator",
+"key": "depechemode|violator",
+"an": "depechemode"
+},
+{
+"list": "RS500",
+"pos": 168,
+"artist": "Steely Dan",
+"album": "Can’t Buy a Thrill",
+"key": "steelydan|cantbuyathrill",
+"an": "steelydan"
+},
+{
+"list": "RS500",
+"pos": 169,
+"artist": "Billy Joel",
+"album": "The Stranger",
+"key": "billyjoel|thestranger",
+"an": "billyjoel"
+},
+{
+"list": "RS500",
+"pos": 170,
+"artist": "Taylor Swift",
+"album": "Folklore",
+"key": "taylorswift|folklore",
+"an": "taylorswift"
+},
+{
+"list": "RS500",
+"pos": 171,
+"artist": "Sonic Youth",
+"album": "Daydream Nation",
+"key": "sonicyouth|daydreamnation",
+"an": "sonicyouth"
+},
+{
+"list": "RS500",
+"pos": 172,
+"artist": "Simon and Garfunkel",
+"album": "Bridge Over Troubled Water",
+"key": "simonandgarfunkel|bridgeovertroubledwater",
+"an": "simonandgarfunkel"
+},
+{
+"list": "RS500",
+"pos": 173,
+"artist": "Nirvana",
+"album": "In Utero",
+"key": "nirvana|inutero",
+"an": "nirvana"
+},
+{
+"list": "RS500",
+"pos": 174,
+"artist": "Jimmy Cliff and Various Artists",
+"album": "The Harder They Come: Original Soundtrack",
+"key": null,
+"an": "jimmycliffandvariousartists"
+},
+{
+"list": "RS500",
+"pos": 175,
+"artist": "Kendrick Lamar",
+"album": "DAMN.",
+"key": "kendricklamar|damn",
+"an": "kendricklamar"
+},
+{
+"list": "RS500",
+"pos": 176,
+"artist": "Public Enemy",
+"album": "Fear of a Black Planet",
+"key": "publicenemy|fearofablackplanet",
+"an": "publicenemy"
+},
+{
+"list": "RS500",
+"pos": 177,
+"artist": "Rod Stewart",
+"album": "Every Picture Tells a Story",
+"key": null,
+"an": "rodstewart"
+},
+{
+"list": "RS500",
+"pos": 178,
+"artist": "Otis Redding",
+"album": "Otis Blue",
+"key": "otisredding|otisblueotisreddingsingssoul",
+"an": "otisredding"
+},
+{
+"list": "RS500",
+"pos": 179,
+"artist": "Notorious B.I.G.",
+"album": "Life After Death",
+"key": "thenotoriousbig|lifeafterdeath",
+"an": "notoriousbig"
+},
+{
+"list": "RS500",
+"pos": 180,
+"artist": "Love",
+"album": "Forever Changes",
+"key": "love|foreverchanges",
+"an": "love"
+},
+{
+"list": "RS500",
+"pos": 181,
+"artist": "Bob Dylan",
+"album": "Bringing It All Back Home",
+"key": null,
+"an": "bobdylan"
+},
+{
+"list": "RS500",
+"pos": 182,
+"artist": "James Taylor",
+"album": "Sweet Baby James",
+"key": "jamestaylor|sweetbabyjames",
+"an": "jamestaylor"
+},
+{
+"list": "RS500",
+"pos": 183,
+"artist": "D’Angelo",
+"album": "Brown Sugar",
+"key": "dangelo|brownsugar",
+"an": "dangelo"
+},
+{
+"list": "RS500",
+"pos": 184,
+"artist": "Cyndi Lauper",
+"album": "She’s So Unusual",
+"key": "cyndilauper|shessounusual",
+"an": "cyndilauper"
+},
+{
+"list": "RS500",
+"pos": 185,
+"artist": "The Rolling Stones",
+"album": "Beggars Banquet",
+"key": null,
+"an": "rollingstones"
+},
+{
+"list": "RS500",
+"pos": 186,
+"artist": "Red Hot Chili Peppers",
+"album": "Blood Sugar Sex Magik",
+"key": "redhotchilipeppers|bloodsugarsexmagik",
+"an": "redhotchilipeppers"
+},
+{
+"list": "RS500",
+"pos": 187,
+"artist": "Ice Cube",
+"album": "AmeriKKKa’s Most Wanted",
+"key": "icecube|amerikkkasmostwanted",
+"an": "icecube"
+},
+{
+"list": "RS500",
+"pos": 188,
+"artist": "T. Rex",
+"album": "Electric Warrior",
+"key": "trex|electricwarrior",
+"an": "trex"
+},
+{
+"list": "RS500",
+"pos": 189,
+"artist": "Sleater-Kinney",
+"album": "Dig Me Out",
+"key": "sleaterkinney|digmeout",
+"an": "sleaterkinney"
+},
+{
+"list": "RS500",
+"pos": 190,
+"artist": "The Who",
+"album": "Tommy",
+"key": "thewho|tommy",
+"an": "who"
+},
+{
+"list": "RS500",
+"pos": 191,
+"artist": "Etta James",
+"album": "At Last!",
+"key": "ettajames|atlast",
+"an": "ettajames"
+},
+{
+"list": "RS500",
+"pos": 192,
+"artist": "Beastie Boys",
+"album": "Licensed to Ill",
+"key": "beastieboys|licensedtoill",
+"an": "beastieboys"
+},
+{
+"list": "RS500",
+"pos": 193,
+"artist": "Creedence Clearwater Revival",
+"album": "Willy and the Poor Boys",
+"key": "creedenceclearwaterrevival|willyandthepoorboys",
+"an": "creedenceclearwaterrevival"
+},
+{
+"list": "RS500",
+"pos": 194,
+"artist": "Michael Jackson",
+"album": "Bad",
+"key": "michaeljackson|bad",
+"an": "michaeljackson"
+},
+{
+"list": "RS500",
+"pos": 195,
+"artist": "Leonard Cohen",
+"album": "Songs of Leonard Cohen",
+"key": "leonardcohen|songsofleonardcohen",
+"an": "leonardcohen"
+},
+{
+"list": "RS500",
+"pos": 196,
+"artist": "Robyn",
+"album": "Body Talk",
+"key": "robyn|bodytalk",
+"an": "robyn"
+},
+{
+"list": "RS500",
+"pos": 197,
+"artist": "The Beatles",
+"album": "Meet the Beatles!",
+"key": null,
+"an": "beatles"
+},
+{
+"list": "RS500",
+"pos": 198,
+"artist": "The B-52’s",
+"album": "The B-52’s",
+"key": "theb52s|theb52s",
+"an": "b52s"
+},
+{
+"list": "RS500",
+"pos": 199,
+"artist": "Pavement",
+"album": "Slanted and Enchanted",
+"key": "pavement|slantedandenchanted",
+"an": "pavement"
+},
+{
+"list": "RS500",
+"pos": 200,
+"artist": "Sade",
+"album": "Diamond Life",
+"key": "sade|diamondlife",
+"an": "sade"
+},
+{
+"list": "RS500",
+"pos": 201,
+"artist": "A Tribe Called Quest",
+"album": "Midnight Marauders",
+"key": "atribecalledquest|midnightmarauders",
+"an": "atribecalledquest"
+},
+{
+"list": "RS500",
+"pos": 202,
+"artist": "Björk",
+"album": "Homogenic",
+"key": "bjork|homogenic",
+"an": "bjork"
+},
+{
+"list": "RS500",
+"pos": 203,
+"artist": "Nick Drake",
+"album": "Pink Moon",
+"key": "nickdrake|pinkmoon",
+"an": "nickdrake"
+},
+{
+"list": "RS500",
+"pos": 204,
+"artist": "Kanye West",
+"album": "Graduation",
+"key": null,
+"an": "kanyewest"
+},
+{
+"list": "RS500",
+"pos": 205,
+"artist": "Cat Stevens",
+"album": "Tea for the Tillerman",
+"key": "catstevens|teaforthetillerman",
+"an": "catstevens"
+},
+{
+"list": "RS500",
+"pos": 206,
+"artist": "David Bowie",
+"album": "Low",
+"key": "davidbowie|low",
+"an": "davidbowie"
+},
+{
+"list": "RS500",
+"pos": 207,
+"artist": "Eagles",
+"album": "Eagles",
+"key": "eagles|eagles",
+"an": "eagles"
+},
+{
+"list": "RS500",
+"pos": 208,
+"artist": "Lil Wayne",
+"album": "Tha Carter III",
+"key": "lilwayne|thacarteriii",
+"an": "lilwayne"
+},
+{
+"list": "RS500",
+"pos": 209,
+"artist": "Run-DMC",
+"album": "Raising Hell",
+"key": "rundmc|raisinghell",
+"an": "rundmc"
+},
+{
+"list": "RS500",
+"pos": 210,
+"artist": "Ray Charles",
+"album": "The Birth of Soul",
+"key": null,
+"an": "raycharles"
+},
+{
+"list": "RS500",
+"pos": 211,
+"artist": "Joy Divison",
+"album": "Unknown Pleasures",
+"key": "joydivision|unknownpleasures",
+"an": "joydivision"
+},
+{
+"list": "RS500",
+"pos": 212,
+"artist": "Nina Simone",
+"album": "Wild Is the Wind",
+"key": "ninasimone|wildisthewind",
+"an": "ninasimone"
+},
+{
+"list": "RS500",
+"pos": 213,
+"artist": "Fiona Apple",
+"album": "The Idler Wheel",
+"key": null,
+"an": "fionaapple"
+},
+{
+"list": "RS500",
+"pos": 214,
+"artist": "Tom Petty",
+"album": "Wildflowers",
+"key": "tompettyandtheheartbreakers|wildflowers",
+"an": "tompettyandtheheartbreakers"
+},
+{
+"list": "RS500",
+"pos": 215,
+"artist": "Grateful Dead",
+"album": "American Beauty",
+"key": "gratefuldead|americanbeauty",
+"an": "gratefuldead"
+},
+{
+"list": "RS500",
+"pos": 216,
+"artist": "Elliott Smith",
+"album": "Either/Or",
+"key": "elliottsmith|eitheror",
+"an": "elliottsmith"
+},
+{
+"list": "RS500",
+"pos": 217,
+"artist": "Oasis",
+"album": "Definitely Maybe",
+"key": "oasis|definitelymaybe",
+"an": "oasis"
+},
+{
+"list": "RS500",
+"pos": 218,
+"artist": "TLC",
+"album": "CrazySexyCool",
+"key": "tlc|crazysexycool",
+"an": "tlc"
+},
+{
+"list": "RS500",
+"pos": 219,
+"artist": "Raekwon",
+"album": "Only Built 4 Cuban Linx",
+"key": "raekwon|onlybuilt4cubanlinx",
+"an": "raekwon"
+},
+{
+"list": "RS500",
+"pos": 220,
+"artist": "Crosby, Stills, Nash, and Young",
+"album": "Déjà Vu",
+"key": "crosbystillsnashandyoung|dejavu",
+"an": "crosbystillsnashandyoung"
+},
+{
+"list": "RS500",
+"pos": 221,
+"artist": "Rage Against the Machine",
+"album": "Rage Against the Machine",
+"key": "rageagainstthemachine|rageagainstthemachine",
+"an": "rageagainstthemachine"
+},
+{
+"list": "RS500",
+"pos": 222,
+"artist": "Madonna",
+"album": "Ray of Light",
+"key": "madonna|rayoflight",
+"an": "madonna"
+},
+{
+"list": "RS500",
+"pos": 223,
+"artist": "John Lennon",
+"album": "Imagine",
+"key": null,
+"an": "johnlennon"
+},
+{
+"list": "RS500",
+"pos": 224,
+"artist": "Dixie Chicks",
+"album": "Fly",
+"key": null,
+"an": "dixiechicks"
+},
+{
+"list": "RS500",
+"pos": 225,
+"artist": "Wilco",
+"album": "Yankee Hotel Foxtrot",
+"key": "wilco|yankeehotelfoxtrot",
+"an": "wilco"
+},
+{
+"list": "RS500",
+"pos": 226,
+"artist": "Derek and the Dominos",
+"album": "Layla and Other Assorted Love Songs",
+"key": null,
+"an": "ericclapton"
+},
+{
+"list": "RS500",
+"pos": 227,
+"artist": "Little Richard",
+"album": "Here’s Little Richard",
+"key": "littlerichard|hereslittlerichard",
+"an": "littlerichard"
+},
+{
+"list": "RS500",
+"pos": 228,
+"artist": "De La Soul",
+"album": "De La Soul Is Dead",
+"key": "delasoul|delasoulisdead",
+"an": "delasoul"
+},
+{
+"list": "RS500",
+"pos": 229,
+"artist": "Patsy Cline",
+"album": "The Ultimate Collection",
+"key": null,
+"an": "patsycline"
+},
+{
+"list": "RS500",
+"pos": 230,
+"artist": "Rihanna",
+"album": "Anti",
+"key": "rihanna|anti",
+"an": "rihanna"
+},
+{
+"list": "RS500",
+"pos": 231,
+"artist": "Tom Petty and the Heartbreakers",
+"album": "Damn the Torpedoes",
+"key": "tompettyandtheheartbreakers|damnthetorpedoes",
+"an": "tompettyandtheheartbreakers"
+},
+{
+"list": "RS500",
+"pos": 232,
+"artist": "John Coltrane",
+"album": "Giant Steps",
+"key": "johncoltrane|giantsteps",
+"an": "johncoltrane"
+},
+{
+"list": "RS500",
+"pos": 233,
+"artist": "Tori Amos",
+"album": "Little Earthquakes",
+"key": "toriamos|littleearthquakes",
+"an": "toriamos"
+},
+{
+"list": "RS500",
+"pos": 234,
+"artist": "Black Sabbath",
+"album": "Master of Reality",
+"key": "blacksabbath|masterofreality",
+"an": "blacksabbath"
+},
+{
+"list": "RS500",
+"pos": 235,
+"artist": "Metallica",
+"album": "Metallica (The Black Album)",
+"key": null,
+"an": "metallica"
+},
+{
+"list": "RS500",
+"pos": 236,
+"artist": "Daft Punk",
+"album": "Discovery",
+"key": "daftpunk|discovery",
+"an": "daftpunk"
+},
+{
+"list": "RS500",
+"pos": 237,
+"artist": "Willie Nelson",
+"album": "Red Headed Stranger",
+"key": "willienelson|redheadedstranger",
+"an": "willienelson"
+},
+{
+"list": "RS500",
+"pos": 238,
+"artist": "Kraftwerk",
+"album": "Trans Europe Express",
+"key": "kraftwerk|transeuropeexpress",
+"an": "kraftwerk"
+},
+{
+"list": "RS500",
+"pos": 239,
+"artist": "Boogie Down Productions",
+"album": "Criminal Minded",
+"key": "boogiedownproductions|criminalminded",
+"an": "boogiedownproductions"
+},
+{
+"list": "RS500",
+"pos": 240,
+"artist": "Sam Cooke",
+"album": "Live at the Harlem Square Club, 1963",
+"key": "samcooke|liveattheharlemsquareclub1963",
+"an": "samcooke"
+},
+{
+"list": "RS500",
+"pos": 241,
+"artist": "Massive Attack",
+"album": "Blue Lines",
+"key": "massiveattack|bluelines",
+"an": "massiveattack"
+},
+{
+"list": "RS500",
+"pos": 242,
+"artist": "The Velvet Underground",
+"album": "Loaded",
+"key": null,
+"an": "velvetunderground"
+},
+{
+"list": "RS500",
+"pos": 243,
+"artist": "The Zombies",
+"album": "Odessey and Oracle",
+"key": "thezombies|odesseyandoracle",
+"an": "zombies"
+},
+{
+"list": "RS500",
+"pos": 244,
+"artist": "Kanye West",
+"album": "808s & Heartbreak",
+"key": null,
+"an": "kanyewest"
+},
+{
+"list": "RS500",
+"pos": 245,
+"artist": "Cocteau Twins",
+"album": "Heaven or Las Vegas",
+"key": "cocteautwins|heavenorlasvegas",
+"an": "cocteautwins"
+},
+{
+"list": "RS500",
+"pos": 246,
+"artist": "LL Cool J",
+"album": "Mama Said Knock You Out",
+"key": "llcoolj|mamasaidknockyouout",
+"an": "llcoolj"
+},
+{
+"list": "RS500",
+"pos": 247,
+"artist": "Sade",
+"album": "Love Deluxe",
+"key": "sade|lovedeluxe",
+"an": "sade"
+},
+{
+"list": "RS500",
+"pos": 248,
+"artist": "Green Day",
+"album": "American Idiot",
+"key": "greenday|americanidiot",
+"an": "greenday"
+},
+{
+"list": "RS500",
+"pos": 249,
+"artist": "Whitney Houston",
+"album": "Whitney Houston",
+"key": "whitneyhouston|whitneyhouston",
+"an": "whitneyhouston"
+},
+{
+"list": "RS500",
+"pos": 250,
+"artist": "Buzzcocks",
+"album": "Singles Going Steady",
+"key": "buzzcocks|singlesgoingsteady",
+"an": "buzzcocks"
+},
+{
+"list": "RS500",
+"pos": 251,
+"artist": "Elton John",
+"album": "Honky Château",
+"key": "eltonjohn|honkychateau",
+"an": "eltonjohn"
+},
+{
+"list": "RS500",
+"pos": 252,
+"artist": "Devo",
+"album": "Q: Are We Not Men? A: We Are Devo!",
+"key": "devo|qarewenotmenawearedevo",
+"an": "devo"
+},
+{
+"list": "RS500",
+"pos": 253,
+"artist": "Pink Floyd",
+"album": "The Piper at the Gates of Dawn",
+"key": "pinkfloyd|thepiperatthegatesofdawn",
+"an": "pinkfloyd"
+},
+{
+"list": "RS500",
+"pos": 254,
+"artist": "Herbie Hancock",
+"album": "Head Hunters",
+"key": "herbiehancock|headhunters",
+"an": "herbiehancock"
+},
+{
+"list": "RS500",
+"pos": 255,
+"artist": "Bob Dylan",
+"album": "The Freewheelin’ Bob Dylan",
+"key": null,
+"an": "bobdylan"
+},
+{
+"list": "RS500",
+"pos": 256,
+"artist": "Tracy Chapman",
+"album": "Tracy Chapman",
+"key": "tracychapman|tracychapman",
+"an": "tracychapman"
+},
+{
+"list": "RS500",
+"pos": 257,
+"artist": "Dolly Parton",
+"album": "Coat of Many Colors",
+"key": "dollyparton|coatofmanycolors",
+"an": "dollyparton"
+},
+{
+"list": "RS500",
+"pos": 258,
+"artist": "Joni Mitchell",
+"album": "The Hissing of Summer Lawns",
+"key": null,
+"an": "jonimitchell"
+},
+{
+"list": "RS500",
+"pos": 259,
+"artist": "Janis Joplin",
+"album": "Pearl",
+"key": "janisjoplin|pearl",
+"an": "janisjoplin"
+},
+{
+"list": "RS500",
+"pos": 260,
+"artist": "The Slits",
+"album": "Cut",
+"key": "theslits|cut",
+"an": "slits"
+},
+{
+"list": "RS500",
+"pos": 261,
+"artist": "Beastie Boys",
+"album": "Check Your Head",
+"key": "beastieboys|checkyourhead",
+"an": "beastieboys"
+},
+{
+"list": "RS500",
+"pos": 262,
+"artist": "New Order",
+"album": "Power, Corruption & Lies",
+"key": "neworder|powercorruptionandlies",
+"an": "neworder"
+},
+{
+"list": "RS500",
+"pos": 263,
+"artist": "The Beatles",
+"album": "Hard Day’s Night",
+"key": null,
+"an": "beatles"
+},
+{
+"list": "RS500",
+"pos": 264,
+"artist": "Pink Floyd",
+"album": "Wish You Were Here",
+"key": "pinkfloyd|wishyouwerehere",
+"an": "pinkfloyd"
+},
+{
+"list": "RS500",
+"pos": 265,
+"artist": "Pavement",
+"album": "Wowee Zowee",
+"key": "pavement|woweezowee",
+"an": "pavement"
+},
+{
+"list": "RS500",
+"pos": 266,
+"artist": "The Beatles",
+"album": "Help!",
+"key": null,
+"an": "beatles"
+},
+{
+"list": "RS500",
+"pos": 267,
+"artist": "Minutemen",
+"album": "Double Nickels on the Dime",
+"key": "minutemen|doublenickelsonthedime",
+"an": "minutemen"
+},
+{
+"list": "RS500",
+"pos": 268,
+"artist": "Randy Newman",
+"album": "Sail Away",
+"key": "randynewman|sailaway",
+"an": "randynewman"
+},
+{
+"list": "RS500",
+"pos": 269,
+"artist": "Kanye West",
+"album": "Yeezus",
+"key": null,
+"an": "kanyewest"
+},
+{
+"list": "RS500",
+"pos": 270,
+"artist": "Kacey Musgraves",
+"album": "Golden Hour",
+"key": "kaceymusgraves|goldenhour",
+"an": "kaceymusgraves"
+},
+{
+"list": "RS500",
+"pos": 271,
+"artist": "Mary J. Blige",
+"album": "What’s the 411?",
+"key": "maryjblige|whatsthe411",
+"an": "maryjblige"
+},
+{
+"list": "RS500",
+"pos": 272,
+"artist": "The Velvet Underground",
+"album": "White Light/White Heat",
+"key": "thevelvetunderground|whitelightwhiteheat",
+"an": "velvetunderground"
+},
+{
+"list": "RS500",
+"pos": 273,
+"artist": "Gang of Four",
+"album": "Entertainment!",
+"key": "gangoffour|entertainment",
+"an": "gangoffour"
+},
+{
+"list": "RS500",
+"pos": 274,
+"artist": "The Byrds",
+"album": "Sweetheart of the Rodeo",
+"key": "thebyrds|sweetheartoftherodeo",
+"an": "byrds"
+},
+{
+"list": "RS500",
+"pos": 275,
+"artist": "Curtis Mayfield",
+"album": "Curtis",
+"key": "curtismayfield|curtis",
+"an": "curtismayfield"
+},
+{
+"list": "RS500",
+"pos": 276,
+"artist": "Radiohead",
+"album": "The Bends",
+"key": null,
+"an": "radiohead"
+},
+{
+"list": "RS500",
+"pos": 277,
+"artist": "Alicia Keys",
+"album": "The Diary of Alicia Keys",
+"key": "aliciakeys|thediaryofaliciakeys",
+"an": "aliciakeys"
+},
+{
+"list": "RS500",
+"pos": 278,
+"artist": "Led Zeppelin",
+"album": "Houses of the Holy",
+"key": null,
+"an": "ledzeppelin"
+},
+{
+"list": "RS500",
+"pos": 279,
+"artist": "Nirvana",
+"album": "MTV Unplugged in New York",
+"key": "nirvana|mtvunpluggedinnewyork",
+"an": "nirvana"
+},
+{
+"list": "RS500",
+"pos": 281,
+"artist": "Harry Nilsson",
+"album": "Nilsson Schmilsson",
+"key": "harrynilsson|nilssonschmilsson",
+"an": "harrynilsson"
+},
+{
+"list": "RS500",
+"pos": 282,
+"artist": "Frank Sinatra",
+"album": "In the Wee Small Hours",
+"key": "franksinatra|intheweesmallhours",
+"an": "franksinatra"
+},
+{
+"list": "RS500",
+"pos": 283,
+"artist": "Donna Summer",
+"album": "Bad Girls",
+"key": "donnasummer|badgirls",
+"an": "donnasummer"
+},
+{
+"list": "RS500",
+"pos": 284,
+"artist": "Merle Haggard",
+"album": "Down Every Road 1962-1994",
+"key": null,
+"an": "merlehaggard"
+},
+{
+"list": "RS500",
+"pos": 285,
+"artist": "Big Star",
+"album": "Third/Sister Lovers",
+"key": "bigstar|thirdsisterlovers",
+"an": "bigstar"
+},
+{
+"list": "RS500",
+"pos": 286,
+"artist": "Red Hot Chili Peppers",
+"album": "Californication",
+"key": "redhotchilipeppers|californication",
+"an": "redhotchilipeppers"
+},
+{
+"list": "RS500",
+"pos": 287,
+"artist": "The Byrds",
+"album": "Mr. Tambourine Man",
+"key": "thebyrds|mrtambourineman",
+"an": "byrds"
+},
+{
+"list": "RS500",
+"pos": 288,
+"artist": "The Modern Lovers",
+"album": "The Modern Lovers",
+"key": "themodernlovers|themodernlovers",
+"an": "modernlovers"
+},
+{
+"list": "RS500",
+"pos": 289,
+"artist": "Björk",
+"album": "Post",
+"key": "bjork|post",
+"an": "bjork"
+},
+{
+"list": "RS500",
+"pos": 290,
+"artist": "OutKast",
+"album": "Speakerboxxx/The Love Below",
+"key": null,
+"an": "outkast"
+},
+{
+"list": "RS500",
+"pos": 291,
+"artist": "Destiny’s Child",
+"album": "The Writing’s on the Wall",
+"key": "destinyschild|thewritingsonthewall",
+"an": "destinyschild"
+},
+{
+"list": "RS500",
+"pos": 292,
+"artist": "Van Halen",
+"album": "Van Halen",
+"key": "vanhalen|vanhalen",
+"an": "vanhalen"
+},
+{
+"list": "RS500",
+"pos": 293,
+"artist": "The Breeders",
+"album": "Last Splash",
+"key": "thebreeders|lastsplash",
+"an": "breeders"
+},
+{
+"list": "RS500",
+"pos": 294,
+"artist": "Weezer",
+"album": "Weezer (The Blue Album)",
+"key": null,
+"an": "weezer"
+},
+{
+"list": "RS500",
+"pos": 295,
+"artist": "Daft Punk",
+"album": "Random Access Memories",
+"key": "daftpunk|randomaccessmemories",
+"an": "daftpunk"
+},
+{
+"list": "RS500",
+"pos": 296,
+"artist": "Neil Young",
+"album": "Rust Never Sleeps",
+"key": "neilyoung|rustneversleeps",
+"an": "neilyoung"
+},
+{
+"list": "RS500",
+"pos": 297,
+"artist": "Peter Gabriel",
+"album": "So",
+"key": "petergabriel|so",
+"an": "petergabriel"
+},
+{
+"list": "RS500",
+"pos": 298,
+"artist": "Tom Petty",
+"album": "Full Moon Fever",
+"key": "tompettyandtheheartbreakers|fullmoonfever",
+"an": "tompettyandtheheartbreakers"
+},
+{
+"list": "RS500",
+"pos": 299,
+"artist": "B.B. King",
+"album": "Live at the Regal",
+"key": "bbking|liveattheregal",
+"an": "bbking"
+},
+{
+"list": "RS500",
+"pos": 300,
+"artist": "Shania Twain",
+"album": "Come on Over",
+"key": "shaniatwain|comeonover",
+"an": "shaniatwain"
+},
+{
+"list": "RS500",
+"pos": 301,
+"artist": "New York Dolls",
+"album": "New York Dolls",
+"key": "newyorkdolls|newyorkdolls",
+"an": "newyorkdolls"
+},
+{
+"list": "RS500",
+"pos": 302,
+"artist": "Neil Young",
+"album": "Tonight’s the Night",
+"key": null,
+"an": "neilyoung"
+},
+{
+"list": "RS500",
+"pos": 303,
+"artist": "ABBA",
+"album": "The Definitive Collection",
+"key": null,
+"an": "abba"
+},
+{
+"list": "RS500",
+"pos": 304,
+"artist": "Bill Withers",
+"album": "Just As I Am",
+"key": "billwithers|justasiam",
+"an": "billwithers"
+},
+{
+"list": "RS500",
+"pos": 305,
+"artist": "Kiss",
+"album": "Alive!",
+"key": null,
+"an": "kiss"
+},
+{
+"list": "RS500",
+"pos": 306,
+"artist": "Al Green",
+"album": "I’m Still in Love With You",
+"key": "algreen|imstillinlovewithyou",
+"an": "algreen"
+},
+{
+"list": "RS500",
+"pos": 307,
+"artist": "Sam Cooke",
+"album": "Portrait of a Legend",
+"key": null,
+"an": "samcooke"
+},
+{
+"list": "RS500",
+"pos": 308,
+"artist": "Brian Eno",
+"album": "Here Come the Warm Jets",
+"key": null,
+"an": "brianeno"
+},
+{
+"list": "RS500",
+"pos": 309,
+"artist": "Joy Division",
+"album": "Closer",
+"key": "joydivision|closer",
+"an": "joydivision"
+},
+{
+"list": "RS500",
+"pos": 310,
+"artist": "Wire",
+"album": "Pink Flag",
+"key": "wire|pinkflag",
+"an": "wire"
+},
+{
+"list": "RS500",
+"pos": 311,
+"artist": "Neil Young",
+"album": "On the Beach",
+"key": null,
+"an": "neilyoung"
+},
+{
+"list": "RS500",
+"pos": 312,
+"artist": "Solange",
+"album": "A Seat at the Table",
+"key": "solange|aseatatthetable",
+"an": "solange"
+},
+{
+"list": "RS500",
+"pos": 313,
+"artist": "PJ Harvey",
+"album": "Stories From the City, Stories From the Sea",
+"key": "pjharvey|storiesfromthecitystoriesfromthesea",
+"an": "pjharvey"
+},
+{
+"list": "RS500",
+"pos": 314,
+"artist": "Aaliyah",
+"album": "One in a Million",
+"key": "aaliyah|oneinamillion",
+"an": "aaliyah"
+},
+{
+"list": "RS500",
+"pos": 315,
+"artist": "Rosalía",
+"album": "El Mal Querer",
+"key": "rosalia|elmalquerer",
+"an": "rosalia"
+},
+{
+"list": "RS500",
+"pos": 316,
+"artist": "The Who",
+"album": "The Who Sell Out",
+"key": null,
+"an": "who"
+},
+{
+"list": "RS500",
+"pos": 317,
+"artist": "Billie Holiday",
+"album": "Lady in Satin",
+"key": "billieholiday|ladyinsatin",
+"an": "billieholiday"
+},
+{
+"list": "RS500",
+"pos": 318,
+"artist": "Janet Jackson",
+"album": "The Velvet Rope",
+"key": null,
+"an": "janetjackson"
+},
+{
+"list": "RS500",
+"pos": 319,
+"artist": "The Stone Roses",
+"album": "The Stone Roses",
+"key": "thestoneroses|thestoneroses",
+"an": "stoneroses"
+},
+{
+"list": "RS500",
+"pos": 320,
+"artist": "X",
+"album": "Los Angeles",
+"key": "x|losangeles",
+"an": "x"
+},
+{
+"list": "RS500",
+"pos": 321,
+"artist": "Lana Del Rey",
+"album": "Norman Fucking Rockwell!",
+"key": "lanadelrey|normanfuckingrockwell",
+"an": "lanadelrey"
+},
+{
+"list": "RS500",
+"pos": 322,
+"artist": "Elvis Presley",
+"album": "From Elvis in Memphis",
+"key": "elvispresley|fromelvisinmemphis",
+"an": "elvispresley"
+},
+{
+"list": "RS500",
+"pos": 323,
+"artist": "The Clash",
+"album": "Sandinista!",
+"key": "theclash|sandinista",
+"an": "clash"
+},
+{
+"list": "RS500",
+"pos": 324,
+"artist": "Coldplay",
+"album": "A Rush of Blood to the Head",
+"key": "coldplay|arushofbloodtothehead",
+"an": "coldplay"
+},
+{
+"list": "RS500",
+"pos": 325,
+"artist": "Jerry Lee Lewis",
+"album": "All Killer No Filler!",
+"key": null,
+"an": "jerryleelewis"
+},
+{
+"list": "RS500",
+"pos": 326,
+"artist": "Prince",
+"album": "Dirty Mind",
+"key": null,
+"an": "prince"
+},
+{
+"list": "RS500",
+"pos": 327,
+"artist": "The Who",
+"album": "Live at Leeds",
+"key": null,
+"an": "who"
+},
+{
+"list": "RS500",
+"pos": 328,
+"artist": "Vampire Weekend",
+"album": "Modern Vampires of the City",
+"key": "vampireweekend|modernvampiresofthecity",
+"an": "vampireweekend"
+},
+{
+"list": "RS500",
+"pos": 329,
+"artist": "DJ Shadow",
+"album": "Endtroducing…..",
+"key": "djshadow|endtroducing",
+"an": "djshadow"
+},
+{
+"list": "RS500",
+"pos": 331,
+"artist": "Madonna",
+"album": "Like a Prayer",
+"key": "madonna|likeaprayer",
+"an": "madonna"
+},
+{
+"list": "RS500",
+"pos": 332,
+"artist": "Elvis Presley",
+"album": "Elvis Presley",
+"key": "elvispresley|elvispresley",
+"an": "elvispresley"
+},
+{
+"list": "RS500",
+"pos": 333,
+"artist": "Bill Withers",
+"album": "Still Bill",
+"key": "billwithers|stillbill",
+"an": "billwithers"
+},
+{
+"list": "RS500",
+"pos": 334,
+"artist": "Santana",
+"album": "Abraxas",
+"key": "santana|abraxas",
+"an": "santana"
+},
+{
+"list": "RS500",
+"pos": 335,
+"artist": "Bob Dylan and the Band",
+"album": "The Basement Tapes",
+"key": null,
+"an": "bobdylanandtheband"
+},
+{
+"list": "RS500",
+"pos": 336,
+"artist": "Roxy Music",
+"album": "Avalon",
+"key": "roxymusic|avalon",
+"an": "roxymusic"
+},
+{
+"list": "RS500",
+"pos": 337,
+"artist": "Bob Dylan",
+"album": "John Wesley Harding",
+"key": null,
+"an": "bobdylan"
+},
+{
+"list": "RS500",
+"pos": 338,
+"artist": "Brian Eno",
+"album": "Another Green World",
+"key": "brianeno|anothergreenworld",
+"an": "brianeno"
+},
+{
+"list": "RS500",
+"pos": 339,
+"artist": "Janet Jackson",
+"album": "Rhythm Nation 1814",
+"key": "janetjackson|rhythmnation1814",
+"an": "janetjackson"
+},
+{
+"list": "RS500",
+"pos": 340,
+"artist": "Snoop Doggy Dogg",
+"album": "Doggystyle",
+"key": "snoopdogg|doggystyle",
+"an": "snoopdoggydogg"
+},
+{
+"list": "RS500",
+"pos": 341,
+"artist": "The Smashing Pumpkins",
+"album": "Siamese Dream",
+"key": "smashingpumpkins|siamesedream",
+"an": "smashingpumpkins"
+},
+{
+"list": "RS500",
+"pos": 342,
+"artist": "The Beatles",
+"album": "Let It Be",
+"key": null,
+"an": "beatles"
+},
+{
+"list": "RS500",
+"pos": 343,
+"artist": "Sly and the Family Stone",
+"album": "Greatest Hits",
+"key": null,
+"an": "slyandthefamilystone"
+},
+{
+"list": "RS500",
+"pos": 344,
+"artist": "Toots and the Maytals",
+"album": "Funky Kingston",
+"key": "tootsandthemaytals|funkykingston",
+"an": "tootsandthemaytals"
+},
+{
+"list": "RS500",
+"pos": 345,
+"artist": "Bruce Springsteen",
+"album": "The Wild, the Innocent & the E Street Shuffle",
+"key": null,
+"an": "brucespringsteen"
+},
+{
+"list": "RS500",
+"pos": 346,
+"artist": "Arctic Monkeys",
+"album": "AM",
+"key": "arcticmonkeys|am",
+"an": "arcticmonkeys"
+},
+{
+"list": "RS500",
+"pos": 347,
+"artist": "GZA",
+"album": "Liquid Swords",
+"key": "gza|liquidswords",
+"an": "gza"
+},
+{
+"list": "RS500",
+"pos": 348,
+"artist": "Gillian Welch",
+"album": "Time (The Revelator)",
+"key": "gillianwelch|timetherevelator",
+"an": "gillianwelch"
+},
+{
+"list": "RS500",
+"pos": 349,
+"artist": "MC5",
+"album": "Kick Out the Jams",
+"key": "mc5|kickoutthejams",
+"an": "mc5"
+},
+{
+"list": "RS500",
+"pos": 350,
+"artist": "Stevie Wonder",
+"album": "Music of My Mind",
+"key": null,
+"an": "steviewonder"
+},
+{
+"list": "RS500",
+"pos": 351,
+"artist": "SZA",
+"album": "SOS",
+"key": "sza|sos",
+"an": "sza"
+},
+{
+"list": "RS500",
+"pos": 352,
+"artist": "Eminem",
+"album": "The Slim Shady LP",
+"key": "eminem|theslimshadylp",
+"an": "eminem"
+},
+{
+"list": "RS500",
+"pos": 353,
+"artist": "The Cars",
+"album": "The Cars",
+"key": "thecars|thecars",
+"an": "cars"
+},
+{
+"list": "RS500",
+"pos": 354,
+"artist": "X-Ray Spex",
+"album": "Germfree Adolescents",
+"key": "xrayspex|germfreeadolescents",
+"an": "xrayspex"
+},
+{
+"list": "RS500",
+"pos": 355,
+"artist": "Black Sabbath",
+"album": "Black Sabbath",
+"key": "blacksabbath|blacksabbath",
+"an": "blacksabbath"
+},
+{
+"list": "RS500",
+"pos": 356,
+"artist": "Dr. John",
+"album": "Gris-Gris",
+"key": "drjohn|grisgris",
+"an": "drjohn"
+},
+{
+"list": "RS500",
+"pos": 357,
+"artist": "Tom Waits",
+"album": "Rain Dogs",
+"key": "tomwaits|raindogs",
+"an": "tomwaits"
+},
+{
+"list": "RS500",
+"pos": 358,
+"artist": "Olivia Rodrigo",
+"album": "Sour",
+"key": "oliviarodrigo|sour",
+"an": "oliviarodrigo"
+},
+{
+"list": "RS500",
+"pos": 359,
+"artist": "Big Star",
+"album": "Radio City",
+"key": "bigstar|radiocity",
+"an": "bigstar"
+},
+{
+"list": "RS500",
+"pos": 360,
+"artist": "Funkadelic",
+"album": "One Nation Under a Groove",
+"key": "funkadelic|onenationunderagroove",
+"an": "funkadelic"
+},
+{
+"list": "RS500",
+"pos": 361,
+"artist": "My Chemical Romance",
+"album": "The Black Parade",
+"key": "mychemicalromance|theblackparade",
+"an": "mychemicalromance"
+},
+{
+"list": "RS500",
+"pos": 362,
+"artist": "Luther Vandross",
+"album": "Never Too Much",
+"key": "luthervandross|nevertoomuch",
+"an": "luthervandross"
+},
+{
+"list": "RS500",
+"pos": 363,
+"artist": "Parliament",
+"album": "Mothership Connection",
+"key": "parliament|mothershipconnection",
+"an": "parliament"
+},
+{
+"list": "RS500",
+"pos": 364,
+"artist": "Talking Heads",
+"album": "More Songs About Buildings and Food",
+"key": null,
+"an": "talkingheads"
+},
+{
+"list": "RS500",
+"pos": 365,
+"artist": "Madvillain",
+"album": "Madvillainy",
+"key": "mfdoom|madvillainy",
+"an": "mfdoom"
+},
+{
+"list": "RS500",
+"pos": 366,
+"artist": "Aerosmith",
+"album": "Rocks",
+"key": "aerosmith|rocks",
+"an": "aerosmith"
+},
+{
+"list": "RS500",
+"pos": 367,
+"artist": "Drake",
+"album": "If You’re Reading This It’s Too Late",
+"key": "drake|ifyourereadingthisitstoolate",
+"an": "drake"
+},
+{
+"list": "RS500",
+"pos": 368,
+"artist": "George Harrison",
+"album": "All Things Must Pass",
+"key": null,
+"an": "georgeharrison"
+},
+{
+"list": "RS500",
+"pos": 369,
+"artist": "Mobb Deep",
+"album": "The Infamous",
+"key": "mobbdeep|theinfamous",
+"an": "mobbdeep"
+},
+{
+"list": "RS500",
+"pos": 370,
+"artist": "Lil Wayne",
+"album": "Tha Carter II",
+"key": "lilwayne|thacarterii",
+"an": "lilwayne"
+},
+{
+"list": "RS500",
+"pos": 371,
+"artist": "The Temptations",
+"album": "Anthology",
+"key": null,
+"an": "temptations"
+},
+{
+"list": "RS500",
+"pos": 372,
+"artist": "Big Brother and the Holding Company",
+"album": "Cheap Thrills",
+"key": "bigbrotherandtheholdingcompany|cheapthrills",
+"an": "bigbrotherandtheholdingcompany"
+},
+{
+"list": "RS500",
+"pos": 373,
+"artist": "Isaac Hayes",
+"album": "Hot Buttered Soul",
+"key": "isaachayes|hotbutteredsoul",
+"an": "isaachayes"
+},
+{
+"list": "RS500",
+"pos": 374,
+"artist": "Robert Johnson",
+"album": "King of the Delta Blues Singers",
+"key": "robertjohnson|kingofthedeltabluessingers",
+"an": "robertjohnson"
+},
+{
+"list": "RS500",
+"pos": 375,
+"artist": "Green Day",
+"album": "Dookie",
+"key": "greenday|dookie",
+"an": "greenday"
+},
+{
+"list": "RS500",
+"pos": 376,
+"artist": "Neutral Milk Hotel",
+"album": "In the Aeroplane Over the Sea",
+"key": "neutralmilkhotel|intheaeroplaneoverthesea",
+"an": "neutralmilkhotel"
+},
+{
+"list": "RS500",
+"pos": 377,
+"artist": "Yeah Yeah Yeahs",
+"album": "Fever to Tell",
+"key": "yeahyeahyeahs|fevertotell",
+"an": "yeahyeahyeahs"
+},
+{
+"list": "RS500",
+"pos": 378,
+"artist": "Run-DMC",
+"album": "Run-D.M.C.",
+"key": "rundmc|rundmc",
+"an": "rundmc"
+},
+{
+"list": "RS500",
+"pos": 379,
+"artist": "Rush",
+"album": "Moving Pictures",
+"key": "rush|movingpictures",
+"an": "rush"
+},
+{
+"list": "RS500",
+"pos": 380,
+"artist": "Charles Mingus",
+"album": "Mingus Ah Um",
+"key": "charlesmingus|mingusahum",
+"an": "charlesmingus"
+},
+{
+"list": "RS500",
+"pos": 381,
+"artist": "Lynyrd Skynyrd",
+"album": "(Pronounced ‘Lĕh-‘nérd ‘Skin-‘nérd)",
+"key": "lynyrdskynyrd|pronouncedlehnerdskinnerd",
+"an": "lynyrdskynyrd"
+},
+{
+"list": "RS500",
+"pos": 382,
+"artist": "Tame Impala",
+"album": "Currents",
+"key": "tameimpala|currents",
+"an": "tameimpala"
+},
+{
+"list": "RS500",
+"pos": 383,
+"artist": "Massive Attack",
+"album": "Mezzanine",
+"key": "massiveattack|mezzanine",
+"an": "massiveattack"
+},
+{
+"list": "RS500",
+"pos": 384,
+"artist": "The Kinks",
+"album": "The Kinks Are the Village Green Preservation Society",
+"key": "thekinks|thekinksarethevillagegreenpreservationsociety",
+"an": "kinks"
+},
+{
+"list": "RS500",
+"pos": 385,
+"artist": "Ramones",
+"album": "Rocket to Russia",
+"key": "ramones|rockettorussia",
+"an": "ramones"
+},
+{
+"list": "RS500",
+"pos": 386,
+"artist": "J Dilla",
+"album": "Donuts",
+"key": "jdilla|donuts",
+"an": "jdilla"
+},
+{
+"list": "RS500",
+"pos": 387,
+"artist": "Radiohead",
+"album": "In Rainbows",
+"key": "radiohead|inrainbows",
+"an": "radiohead"
+},
+{
+"list": "RS500",
+"pos": 388,
+"artist": "Aretha Franklin",
+"album": "Young, Gifted and Black",
+"key": null,
+"an": "arethafranklin"
+},
+{
+"list": "RS500",
+"pos": 389,
+"artist": "Mariah Carey",
+"album": "The Emancipation of Mimi",
+"key": "mariahcarey|theemancipationofmimi",
+"an": "mariahcarey"
+},
+{
+"list": "RS500",
+"pos": 390,
+"artist": "Pixies",
+"album": "Surfer Rosa",
+"key": "pixies|surferrosa",
+"an": "pixies"
+},
+{
+"list": "RS500",
+"pos": 391,
+"artist": "Kelis",
+"album": "Kaleidoscope",
+"key": "kelis|kaleidoscope",
+"an": "kelis"
+},
+{
+"list": "RS500",
+"pos": 392,
+"artist": "Ike and Tina Turner",
+"album": "Proud Mary: The Best of Ike and Tina Turner",
+"key": null,
+"an": "ikeandtinaturner"
+},
+{
+"list": "RS500",
+"pos": 393,
+"artist": "Taylor Swift",
+"album": "1989",
+"key": "taylorswift|1989",
+"an": "taylorswift"
+},
+{
+"list": "RS500",
+"pos": 394,
+"artist": "Diana Ross",
+"album": "Diana",
+"key": "dianaross|diana",
+"an": "dianaross"
+},
+{
+"list": "RS500",
+"pos": 395,
+"artist": "D’Angelo and the Vanguard",
+"album": "Black Messiah",
+"key": "dangelo|blackmessiah",
+"an": "dangeloandthevanguard"
+},
+{
+"list": "RS500",
+"pos": 396,
+"artist": "Todd Rundgren",
+"album": "Something/Anything?",
+"key": "toddrundgren|somethinganything",
+"an": "toddrundgren"
+},
+{
+"list": "RS500",
+"pos": 397,
+"artist": "Billie Eilish",
+"album": "When We All Fall Asleep, Where Do We Go?",
+"key": "billieeilish|whenweallfallasleepwheredowego",
+"an": "billieeilish"
+},
+{
+"list": "RS500",
+"pos": 398,
+"artist": "The Raincoats",
+"album": "The Raincoats",
+"key": "theraincoats|theraincoats",
+"an": "raincoats"
+},
+{
+"list": "RS500",
+"pos": 399,
+"artist": "Brian Wilson",
+"album": "Smile",
+"key": null,
+"an": "brianwilson"
+},
+{
+"list": "RS500",
+"pos": 400,
+"artist": "The Go-Go’s",
+"album": "Beauty and the Beat",
+"key": "thegogos|beautyandthebeat",
+"an": "gogos"
+},
+{
+"list": "RS500",
+"pos": 401,
+"artist": "Blondie",
+"album": "Blondie",
+"key": "blondie|blondie",
+"an": "blondie"
+},
+{
+"list": "RS500",
+"pos": 402,
+"artist": "Fela Kuti and Africa 70",
+"album": "Expensive Shit",
+"key": "felakuti|expensiveshit",
+"an": "felakutiandafrica70"
+},
+{
+"list": "RS500",
+"pos": 403,
+"artist": "Ghostface Killah",
+"album": "Supreme Clientele",
+"key": "ghostfacekillah|supremeclientele",
+"an": "ghostfacekillah"
+},
+{
+"list": "RS500",
+"pos": 404,
+"artist": "Anita Baker",
+"album": "Rapture",
+"key": "anitabaker|rapture",
+"an": "anitabaker"
+},
+{
+"list": "RS500",
+"pos": 405,
+"artist": "Various",
+"album": "Nuggets: Original Artyfacts from the First Psychedelic Era",
+"key": null,
+"an": "various"
+},
+{
+"list": "RS500",
+"pos": 407,
+"artist": "Neil Young",
+"album": "Everybody Knows This Is Nowhere",
+"key": null,
+"an": "neilyoung"
+},
+{
+"list": "RS500",
+"pos": 408,
+"artist": "Motörhead",
+"album": "Ace of Spades",
+"key": "motorhead|aceofspades",
+"an": "motorhead"
+},
+{
+"list": "RS500",
+"pos": 409,
+"artist": "Grateful Dead",
+"album": "Workingman’s Dead",
+"key": "gratefuldead|workingmansdead",
+"an": "gratefuldead"
+},
+{
+"list": "RS500",
+"pos": 410,
+"artist": "The Beach Boys",
+"album": "Wild Honey",
+"key": null,
+"an": "beachboys"
+},
+{
+"list": "RS500",
+"pos": 411,
+"artist": "Bob Dylan",
+"album": "Love and Theft",
+"key": null,
+"an": "bobdylan"
+},
+{
+"list": "RS500",
+"pos": 412,
+"artist": "Smokey Robinson and the Miracles",
+"album": "Going to a Go Go",
+"key": "smokeyrobinsonandthemiracles|goingtoagogo",
+"an": "smokeyrobinsonandthemiracles"
+},
+{
+"list": "RS500",
+"pos": 413,
+"artist": "Creedence Clearwater Revival",
+"album": "Cosmo’s Factory",
+"key": "creedenceclearwaterrevival|cosmosfactory",
+"an": "creedenceclearwaterrevival"
+},
+{
+"list": "RS500",
+"pos": 414,
+"artist": "Chic",
+"album": "Risqué",
+"key": "chic|risque",
+"an": "chic"
+},
+{
+"list": "RS500",
+"pos": 415,
+"artist": "The Meters",
+"album": "Looka Py Py",
+"key": null,
+"an": "meters"
+},
+{
+"list": "RS500",
+"pos": 416,
+"artist": "The Roots",
+"album": "Things Fall Apart",
+"key": "theroots|thingsfallapart",
+"an": "roots"
+},
+{
+"list": "RS500",
+"pos": 417,
+"artist": "Ornette Coleman",
+"album": "The Shape of Jazz to Come",
+"key": "ornettecoleman|theshapeofjazztocome",
+"an": "ornettecoleman"
+},
+{
+"list": "RS500",
+"pos": 418,
+"artist": "Dire Straits",
+"album": "Brothers in Arms",
+"key": "direstraits|brothersinarms",
+"an": "direstraits"
+},
+{
+"list": "RS500",
+"pos": 419,
+"artist": "Eric Church",
+"album": "Chief",
+"key": null,
+"an": "ericchurch"
+},
+{
+"list": "RS500",
+"pos": 420,
+"artist": "Earth, Wind and Fire",
+"album": "That’s the Way of the World",
+"key": "earthwindandfire|thatsthewayoftheworld",
+"an": "earthwindandfire"
+},
+{
+"list": "RS500",
+"pos": 421,
+"artist": "M.I.A.",
+"album": "Arular",
+"key": "mia|arular",
+"an": "mia"
+},
+{
+"list": "RS500",
+"pos": 422,
+"artist": "Marvin Gaye",
+"album": "Let’s Get It On",
+"key": "marvingaye|letsgetiton",
+"an": "marvingaye"
+},
+{
+"list": "RS500",
+"pos": 423,
+"artist": "Yo La Tengo",
+"album": "I Can Hear the Heart Beating As One",
+"key": "yolatengo|icanheartheheartbeatingasone",
+"an": "yolatengo"
+},
+{
+"list": "RS500",
+"pos": 424,
+"artist": "Beck",
+"album": "Odelay",
+"key": "beck|odelay",
+"an": "beck"
+},
+{
+"list": "RS500",
+"pos": 425,
+"artist": "Paul Simon",
+"album": "Paul Simon",
+"key": "paulsimon|paulsimon",
+"an": "paulsimon"
+},
+{
+"list": "RS500",
+"pos": 426,
+"artist": "Lucinda Williams",
+"album": "Lucinda Williams",
+"key": "lucindawilliams|lucindawilliams",
+"an": "lucindawilliams"
+},
+{
+"list": "RS500",
+"pos": 427,
+"artist": "Al Green",
+"album": "Call Me",
+"key": "algreen|callme",
+"an": "algreen"
+},
+{
+"list": "RS500",
+"pos": 428,
+"artist": "Hüsker Dü",
+"album": "New Day Rising",
+"key": "huskerdu|newdayrising",
+"an": "huskerdu"
+},
+{
+"list": "RS500",
+"pos": 429,
+"artist": "The Four Tops",
+"album": "Reach Out",
+"key": "fourtops|reachout",
+"an": "fourtops"
+},
+{
+"list": "RS500",
+"pos": 430,
+"artist": "Bad Bunny",
+"album": "Un Verano Sin Ti",
+"key": "badbunny|unveranosinti",
+"an": "badbunny"
+},
+{
+"list": "RS500",
+"pos": 431,
+"artist": "Los Lobos",
+"album": "How Will the Wolf Survive?",
+"key": "loslobos|howwillthewolfsurvive",
+"an": "loslobos"
+},
+{
+"list": "RS500",
+"pos": 432,
+"artist": "Usher",
+"album": "Confessions",
+"key": "usher|confessions",
+"an": "usher"
+},
+{
+"list": "RS500",
+"pos": 433,
+"artist": "LCD Soundsystem",
+"album": "Sound of Silver",
+"key": "lcdsoundsystem|soundofsilver",
+"an": "lcdsoundsystem"
+},
+{
+"list": "RS500",
+"pos": 434,
+"artist": "Pavement",
+"album": "Crooked Rain, Crooked Rain",
+"key": "pavement|crookedraincrookedrain",
+"an": "pavement"
+},
+{
+"list": "RS500",
+"pos": 435,
+"artist": "Pet Shop Boys",
+"album": "Actually",
+"key": "petshopboys|actually",
+"an": "petshopboys"
+},
+{
+"list": "RS500",
+"pos": 436,
+"artist": "2Pac",
+"album": "All Eyez on Me",
+"key": "2pac|alleyezonme",
+"an": "2pac"
+},
+{
+"list": "RS500",
+"pos": 437,
+"artist": "Gorillaz",
+"album": "Demon Days",
+"key": null,
+"an": "gorillaz"
+},
+{
+"list": "RS500",
+"pos": 438,
+"artist": "Blur",
+"album": "Parklife",
+"key": "blur|parklife",
+"an": "blur"
+},
+{
+"list": "RS500",
+"pos": 439,
+"artist": "James Brown",
+"album": "Sex Machine",
+"key": "jamesbrown|sexmachine",
+"an": "jamesbrown"
+},
+{
+"list": "RS500",
+"pos": 440,
+"artist": "Loretta Lynn",
+"album": "Coal Miner’s Daughter",
+"key": "lorettalynn|coalminersdaughter",
+"an": "lorettalynn"
+},
+{
+"list": "RS500",
+"pos": 441,
+"artist": "Britney Spears",
+"album": "Blackout",
+"key": "britneyspears|blackout",
+"an": "britneyspears"
+},
+{
+"list": "RS500",
+"pos": 442,
+"artist": "The Weeknd",
+"album": "Beauty Behind the Madness",
+"key": null,
+"an": "weeknd"
+},
+{
+"list": "RS500",
+"pos": 443,
+"artist": "David Bowie",
+"album": "Scary Monsters",
+"key": null,
+"an": "davidbowie"
+},
+{
+"list": "RS500",
+"pos": 444,
+"artist": "Fiona Apple",
+"album": "Extraordinary Machine",
+"key": null,
+"an": "fionaapple"
+},
+{
+"list": "RS500",
+"pos": 445,
+"artist": "Yes",
+"album": "Close to the Edge",
+"key": "yes|closetotheedge",
+"an": "yes"
+},
+{
+"list": "RS500",
+"pos": 446,
+"artist": "Alice Coltrane",
+"album": "Journey in Satchidanada",
+"key": null,
+"an": "alicecoltrane"
+},
+{
+"list": "RS500",
+"pos": 447,
+"artist": "Bad Bunny",
+"album": "X 100pre",
+"key": "badbunny|x100pre",
+"an": "badbunny"
+},
+{
+"list": "RS500",
+"pos": 448,
+"artist": "Otis Redding",
+"album": "Dictionary of Soul",
+"key": "otisredding|completeandunbelievabletheotisreddingdictionaryofsoul",
+"an": "otisredding"
+},
+{
+"list": "RS500",
+"pos": 449,
+"artist": "The White Stripes",
+"album": "Elephant",
+"key": "thewhitestripes|elephant",
+"an": "whitestripes"
+},
+{
+"list": "RS500",
+"pos": 450,
+"artist": "Paul and Linda McCartney",
+"album": "Ram",
+"key": null,
+"an": "paulandlindamccartney"
+},
+{
+"list": "RS500",
+"pos": 451,
+"artist": "Roberta Flack",
+"album": "First Take",
+"key": "robertaflack|firsttake",
+"an": "robertaflack"
+},
+{
+"list": "RS500",
+"pos": 452,
+"artist": "Diana Ross and the Supremes",
+"album": "Anthology",
+"key": null,
+"an": "supremes"
+},
+{
+"list": "RS500",
+"pos": 453,
+"artist": "Nine Inch Nails",
+"album": "Pretty Hate Machine",
+"key": "nineinchnails|prettyhatemachine",
+"an": "nineinchnails"
+},
+{
+"list": "RS500",
+"pos": 454,
+"artist": "Can",
+"album": "Ege Bamyasi",
+"key": "can|egebamyasi",
+"an": "can"
+},
+{
+"list": "RS500",
+"pos": 455,
+"artist": "Bo Diddley",
+"album": "Bo Diddley/Go Bo Diddley",
+"key": "bodiddley|gobodiddley",
+"an": "bodiddley"
+},
+{
+"list": "RS500",
+"pos": 456,
+"artist": "Al Green",
+"album": "Greatest Hits",
+"key": null,
+"an": "algreen"
+},
+{
+"list": "RS500",
+"pos": 457,
+"artist": "Sinéad O’Connor",
+"album": "I Do Not Want What I Haven’t Got",
+"key": "sineadoconnor|idonotwantwhatihaventgot",
+"an": "sineadoconnor"
+},
+{
+"list": "RS500",
+"pos": 458,
+"artist": "Jason Isbell",
+"album": "Southeastern",
+"key": "jasonisbell|southeastern",
+"an": "jasonisbell"
+},
+{
+"list": "RS500",
+"pos": 459,
+"artist": "Kid Cudi",
+"album": "Man on the Moon: The End of the Day",
+"key": null,
+"an": "kidcudi"
+},
+{
+"list": "RS500",
+"pos": 460,
+"artist": "Lorde",
+"album": "Melodrama",
+"key": "lorde|melodrama",
+"an": "lorde"
+},
+{
+"list": "RS500",
+"pos": 461,
+"artist": "Bon Iver",
+"album": "For Emma",
+"key": "boniver|foremmaforeverago",
+"an": "boniver"
+},
+{
+"list": "RS500",
+"pos": 462,
+"artist": "The Flying Burrito Brothers",
+"album": "The Gilded Palace of Sin",
+"key": "theflyingburritobrothers|thegildedpalaceofsin",
+"an": "flyingburritobrothers"
+},
+{
+"list": "RS500",
+"pos": 463,
+"artist": "Laura Nyro",
+"album": "Eli & the 13th Confession",
+"key": null,
+"an": "lauranyro"
+},
+{
+"list": "RS500",
+"pos": 464,
+"artist": "The Isley Brothers",
+"album": "3 + 3",
+"key": "theisleybrothers|33",
+"an": "isleybrothers"
+},
+{
+"list": "RS500",
+"pos": 465,
+"artist": "King Sunny Adé",
+"album": "The Best of the Classic Years",
+"key": null,
+"an": "kingsunnyade"
+},
+{
+"list": "RS500",
+"pos": 466,
+"artist": "Black Uhuru",
+"album": "Red",
+"key": "blackuhuru|red",
+"an": "blackuhuru"
+},
+{
+"list": "RS500",
+"pos": 467,
+"artist": "Maxwell",
+"album": "BLACKsummers’night",
+"key": null,
+"an": "maxwell"
+},
+{
+"list": "RS500",
+"pos": 468,
+"artist": "The Rolling Stones",
+"album": "Some Girls",
+"key": null,
+"an": "rollingstones"
+},
+{
+"list": "RS500",
+"pos": 469,
+"artist": "Manu Chao",
+"album": "Clandestino",
+"key": "manuchao|clandestino",
+"an": "manuchao"
+},
+{
+"list": "RS500",
+"pos": 470,
+"artist": "Juvenile",
+"album": "400 Degreez",
+"key": "juvenile|400degreez",
+"an": "juvenile"
+},
+{
+"list": "RS500",
+"pos": 471,
+"artist": "Jefferson Airplane",
+"album": "Surrealistic Pillow",
+"key": "jeffersonairplane|surrealisticpillow",
+"an": "jeffersonairplane"
+},
+{
+"list": "RS500",
+"pos": 472,
+"artist": "SZA",
+"album": "Ctrl",
+"key": "sza|ctrl",
+"an": "sza"
+},
+{
+"list": "RS500",
+"pos": 473,
+"artist": "Daddy Yankee",
+"album": "Barrio Fino",
+"key": "daddyyankee|barriofino",
+"an": "daddyyankee"
+},
+{
+"list": "RS500",
+"pos": 474,
+"artist": "Big Star",
+"album": "#1 Record",
+"key": "bigstar|1record",
+"an": "bigstar"
+},
+{
+"list": "RS500",
+"pos": 475,
+"artist": "Sheryl Crow",
+"album": "Sheryl Crow",
+"key": "sherylcrow|sherylcrow",
+"an": "sherylcrow"
+},
+{
+"list": "RS500",
+"pos": 476,
+"artist": "Sparks",
+"album": "Kimono My House",
+"key": "sparks|kimonomyhouse",
+"an": "sparks"
+},
+{
+"list": "RS500",
+"pos": 477,
+"artist": "Howlin’ Wolf",
+"album": "Moanin’ in the Moonlight",
+"key": "howlinwolf|moanininthemoonlight",
+"an": "howlinwolf"
+},
+{
+"list": "RS500",
+"pos": 478,
+"artist": "The Kinks",
+"album": "Something Else by the Kinks",
+"key": "thekinks|somethingelsebythekinks",
+"an": "kinks"
+},
+{
+"list": "RS500",
+"pos": 479,
+"artist": "Selena",
+"album": "Amor Prohibido",
+"key": "selena|amorprohibido",
+"an": "selena"
+},
+{
+"list": "RS500",
+"pos": 480,
+"artist": "Miranda Lambert",
+"album": "The Weight of These Wings",
+"key": "mirandalambert|theweightofthesewings",
+"an": "mirandalambert"
+},
+{
+"list": "RS500",
+"pos": 481,
+"artist": "Belle and Sebastian",
+"album": "If You’re Feeling Sinister",
+"key": "belleandsebastian|ifyourefeelingsinister",
+"an": "belleandsebastian"
+},
+{
+"list": "RS500",
+"pos": 482,
+"artist": "The Pharcyde",
+"album": "Bizarre Ride II the Pharcyde",
+"key": "thepharcyde|bizarrerideiithepharcyde",
+"an": "pharcyde"
+},
+{
+"list": "RS500",
+"pos": 483,
+"artist": "Muddy Waters",
+"album": "The Anthology",
+"key": null,
+"an": "muddywaters"
+},
+{
+"list": "RS500",
+"pos": 484,
+"artist": "Lady Gaga",
+"album": "Born This Way",
+"key": "ladygaga|bornthisway",
+"an": "ladygaga"
+},
+{
+"list": "RS500",
+"pos": 485,
+"artist": "Richard and Linda Thompson",
+"album": "I Want to See the Bright Lights Tonight",
+"key": "richardandlindathompson|iwanttoseethebrightlightstonight",
+"an": "richardandlindathompson"
+},
+{
+"list": "RS500",
+"pos": 486,
+"artist": "John Mayer",
+"album": "Continuum",
+"key": null,
+"an": "johnmayer"
+},
+{
+"list": "RS500",
+"pos": 487,
+"artist": "Black Flag",
+"album": "Damaged",
+"key": "blackflag|damaged",
+"an": "blackflag"
+},
+{
+"list": "RS500",
+"pos": 488,
+"artist": "The Stooges",
+"album": "The Stooges",
+"key": "thestooges|thestooges",
+"an": "stooges"
+},
+{
+"list": "RS500",
+"pos": 489,
+"artist": "Phil Spector and Various Artists",
+"album": "Back to Mono (1958-1969)",
+"key": null,
+"an": "philspectorandvariousartists"
+},
+{
+"list": "RS500",
+"pos": 490,
+"artist": "Linda Ronstadt",
+"album": "Heart Like a Wheel",
+"key": "lindaronstadt|heartlikeawheel",
+"an": "lindaronstadt"
+},
+{
+"list": "RS500",
+"pos": 491,
+"artist": "Harry Styles",
+"album": "Harry’s House",
+"key": "harrystyles|harryshouse",
+"an": "harrystyles"
+},
+{
+"list": "RS500",
+"pos": 492,
+"artist": "Bonnie Raitt",
+"album": "Nick of Time",
+"key": "bonnieraitt|nickoftime",
+"an": "bonnieraitt"
+},
+{
+"list": "RS500",
+"pos": 493,
+"artist": "Marvin Gaye",
+"album": "Here, My Dear",
+"key": null,
+"an": "marvingaye"
+},
+{
+"list": "RS500",
+"pos": 494,
+"artist": "The Ronettes",
+"album": "Presenting the Fabulous Ronettes",
+"key": "theronettes|presentingthefabulousronettesfeaturingveronica",
+"an": "ronettes"
+},
+{
+"list": "RS500",
+"pos": 495,
+"artist": "Boyz II Men",
+"album": "II",
+"key": "boyziimen|ii",
+"an": "boyziimen"
+},
+{
+"list": "RS500",
+"pos": 496,
+"artist": "Shakira",
+"album": "Dónde Están los Ladrones",
+"key": "shakira|dondeestanlosladrones",
+"an": "shakira"
+},
+{
+"list": "RS500",
+"pos": 497,
+"artist": "Various Artists",
+"album": "The Indestructible Beat of Soweto",
+"key": null,
+"an": "variousartists"
+},
+{
+"list": "RS500",
+"pos": 498,
+"artist": "Suicide",
+"album": "Suicide",
+"key": "suicide|suicide",
+"an": "suicide"
+},
+{
+"list": "RS500",
+"pos": 499,
+"artist": "Rufus, Chaka Khan",
+"album": "Ask Rufus",
+"key": null,
+"an": "rufuschakakhan"
+},
+{
+"list": "RS500",
+"pos": 500,
+"artist": "Arcade Fire",
+"album": "Funeral",
+"key": "arcadefire|funeral",
+"an": "arcadefire"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 1,
+"artist": "Frank Ocean",
+"album": "Blonde",
+"key": "frankocean|blonde",
+"an": "frankocean"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 2,
+"artist": "Kanye West",
+"album": "My Beautiful Dark Twisted Fantasy",
+"key": "kanyewest|mybeautifuldarktwistedfantasy",
+"an": "kanyewest"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 3,
+"artist": "Beyoncé",
+"album": "Beyoncé",
+"key": "beyonce|beyonce",
+"an": "beyonce"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 4,
+"artist": "Kendrick Lamar",
+"album": "To Pimp a Butterfly",
+"key": "kendricklamar|topimpabutterfly",
+"an": "kendricklamar"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 5,
+"artist": "Fiona Apple",
+"album": "The Idler Wheel Is Wiser Than the Driver of the Screw and Whipping Cords Will Serve You More Than Ropes Will Ever Do",
+"key": null,
+"an": "fionaapple"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 6,
+"artist": "Solange",
+"album": "A Seat at the Table",
+"key": "solange|aseatatthetable",
+"an": "solange"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 7,
+"artist": "Vampire Weekend",
+"album": "Modern Vampires of the City",
+"key": "vampireweekend|modernvampiresofthecity",
+"an": "vampireweekend"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 8,
+"artist": "Robyn",
+"album": "Body Talk",
+"key": "robyn|bodytalk",
+"an": "robyn"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 9,
+"artist": "D’Angelo & the Vanguard",
+"album": "Black Messiah",
+"key": "dangelo|blackmessiah",
+"an": "dangeloandthevanguard"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 10,
+"artist": "Frank Ocean",
+"album": "Channel Orange",
+"key": "frankocean|channelorange",
+"an": "frankocean"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 11,
+"artist": "Grimes",
+"album": "Art Angels",
+"key": "grimes|artangels",
+"an": "grimes"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 12,
+"artist": "Rihanna",
+"album": "ANTI",
+"key": "rihanna|anti",
+"an": "rihanna"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 13,
+"artist": "Drake",
+"album": "Take Care",
+"key": "drake|takecare",
+"an": "drake"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 14,
+"artist": "Lorde",
+"album": "Melodrama",
+"key": "lorde|melodrama",
+"an": "lorde"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 15,
+"artist": "Kanye West",
+"album": "Yeezus",
+"key": null,
+"an": "kanyewest"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 16,
+"artist": "Joanna Newsom",
+"album": "Have One on Me",
+"key": "joannanewsom|haveoneonme",
+"an": "joannanewsom"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 17,
+"artist": "Sufjan Stevens",
+"album": "Carrie & Lowell",
+"key": "sufjanstevens|carrieandlowell",
+"an": "sufjanstevens"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 18,
+"artist": "Kendrick Lamar",
+"album": "good kid, m.A.A.d. city",
+"key": "kendricklamar|goodkidmaadcity",
+"an": "kendricklamar"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 19,
+"artist": "Lana Del Rey",
+"album": "Norman Fucking Rockwell!",
+"key": "lanadelrey|normanfuckingrockwell",
+"an": "lanadelrey"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 20,
+"artist": "DJ Rashad",
+"album": "Double Cup",
+"key": "djrashad|doublecup",
+"an": "djrashad"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 21,
+"artist": "Beach House",
+"album": "Teen Dream",
+"key": "beachhouse|teendream",
+"an": "beachhouse"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 22,
+"artist": "Destroyer",
+"album": "Kaputt",
+"key": null,
+"an": "destroyer"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 23,
+"artist": "Kacey Musgraves",
+"album": "Golden Hour",
+"key": "kaceymusgraves|goldenhour",
+"an": "kaceymusgraves"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 24,
+"artist": "SZA",
+"album": "CTRL",
+"key": "sza|ctrl",
+"an": "sza"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 25,
+"artist": "Jamie xx",
+"album": "In Colour",
+"key": "jamiexx|incolour",
+"an": "jamiexx"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 26,
+"artist": "Angel Olsen",
+"album": "Burn Your Fire for No Witness",
+"key": "angelolsen|burnyourfirefornowitness",
+"an": "angelolsen"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 27,
+"artist": "Earl Sweatshirt",
+"album": "Some Rap Songs",
+"key": "earlsweatshirt|somerapsongs",
+"an": "earlsweatshirt"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 28,
+"artist": "FKA twigs",
+"album": "LP1",
+"key": "fkatwigs|lp1",
+"an": "fkatwigs"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 29,
+"artist": "Deerhunter",
+"album": "Halcyon Digest",
+"key": "deerhunter|halcyondigest",
+"an": "deerhunter"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 30,
+"artist": "Mitski",
+"album": "Puberty 2",
+"key": "mitski|puberty2",
+"an": "mitski"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 31,
+"artist": "Beyoncé",
+"album": "4",
+"key": null,
+"an": "beyonce"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 32,
+"artist": "Bon Iver",
+"album": "Bon Iver",
+"key": null,
+"an": "boniver"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 33,
+"artist": "Big Thief",
+"album": "U.F.O.F.",
+"key": "bigthief|ufof",
+"an": "bigthief"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 34,
+"artist": "Vince Staples",
+"album": "Summertime ’06",
+"key": "vincestaples|summertime06",
+"an": "vincestaples"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 35,
+"artist": "Blood Orange",
+"album": "Cupid Deluxe",
+"key": "bloodorange|cupiddeluxe",
+"an": "bloodorange"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 36,
+"artist": "Rosalía",
+"album": "El Mal Querer",
+"key": "rosalia|elmalquerer",
+"an": "rosalia"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 37,
+"artist": "David Bowie",
+"album": "Blackstar",
+"key": null,
+"an": "davidbowie"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 38,
+"artist": "Tierra Whack",
+"album": "Whack World",
+"key": "tierrawhack|whackworld",
+"an": "tierrawhack"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 39,
+"artist": "Bill Callahan",
+"album": "Apocalypse",
+"key": "billcallahan|apocalypse",
+"an": "billcallahan"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 40,
+"artist": "Charli XCX",
+"album": "Pop 2",
+"key": "charlixcx|pop2",
+"an": "charlixcx"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 41,
+"artist": "Beyoncé",
+"album": "Lemonade",
+"key": "beyonce|lemonade",
+"an": "beyonce"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 42,
+"artist": "Erykah Badu",
+"album": "New Amerykah Part Two: Return of the Ankh",
+"key": null,
+"an": "erykahbadu"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 43,
+"artist": "Sky Ferreira",
+"album": "Night Time, My Time",
+"key": null,
+"an": "skyferreira"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 44,
+"artist": "A Tribe Called Quest",
+"album": "We got it from Here... Thank You 4 Your service",
+"key": null,
+"an": "atribecalledquest"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 45,
+"artist": "Mount Eerie",
+"album": "A Crow Looked at Me",
+"key": null,
+"an": "mounteerie"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 46,
+"artist": "The Knife",
+"album": "Shaking the Habitual",
+"key": "theknife|shakingthehabitual",
+"an": "knife"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 47,
+"artist": "Carly Rae Jepsen",
+"album": "E•MO•TION",
+"key": "carlyraejepsen|emotion",
+"an": "carlyraejepsen"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 48,
+"artist": "ANOHNI",
+"album": "Hopelessness",
+"key": null,
+"an": "anohni"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 49,
+"artist": "Oneohtrix Point Never",
+"album": "Replica",
+"key": "oneohtrixpointnever|replica",
+"an": "oneohtrixpointnever"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 50,
+"artist": "Grimes",
+"album": "Visions",
+"key": "grimes|visions",
+"an": "grimes"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 51,
+"artist": "DJ Koze",
+"album": "Knock Knock",
+"key": "djkoze|knockknock",
+"an": "djkoze"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 52,
+"artist": "LCD Soundsystem",
+"album": "This Is Happening",
+"key": "lcdsoundsystem|thisishappening",
+"an": "lcdsoundsystem"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 53,
+"artist": "Jlin",
+"album": "Black Origami",
+"key": "jlin|blackorigami",
+"an": "jlin"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 54,
+"artist": "Young Thug",
+"album": "Barter 6",
+"key": "youngthug|barter6",
+"an": "youngthug"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 55,
+"artist": "St. Vincent",
+"album": "Strange Mercy",
+"key": "stvincent|strangemercy",
+"an": "stvincent"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 56,
+"artist": "Björk",
+"album": "Vulnicura",
+"key": null,
+"an": "bjork"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 57,
+"artist": "Kendrick Lamar",
+"album": "DAMN.",
+"key": "kendricklamar|damn",
+"an": "kendricklamar"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 58,
+"artist": "Kamasi Washington",
+"album": "The Epic",
+"key": "kamasiwashington|theepic",
+"an": "kamasiwashington"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 59,
+"artist": "Taylor Swift",
+"album": "Red",
+"key": null,
+"an": "taylorswift"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 60,
+"artist": "King Krule",
+"album": "The OOZ",
+"key": null,
+"an": "kingkrule"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 61,
+"artist": "Arca",
+"album": "Arca",
+"key": "arca|arca",
+"an": "arca"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 62,
+"artist": "Grouper",
+"album": "Ruins",
+"key": "grouper|ruins",
+"an": "grouper"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 63,
+"artist": "Danny Brown",
+"album": "XXX",
+"key": "dannybrown|xxx",
+"an": "dannybrown"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 64,
+"artist": "Mitski",
+"album": "Be the Cowboy",
+"key": "mitski|bethecowboy",
+"an": "mitski"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 65,
+"artist": "Future",
+"album": "Dirty Sprite 2",
+"key": null,
+"an": "future"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 66,
+"artist": "Fever Ray",
+"album": "Plunge",
+"key": "feverray|plunge",
+"an": "feverray"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 67,
+"artist": "Courtney Barnett",
+"album": "Sometimes I Sit and Think, and Sometimes I Just Sit",
+"key": "courtneybarnett|sometimesisitandthinkandsometimesijustsit",
+"an": "courtneybarnett"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 68,
+"artist": "Flying Lotus",
+"album": "Cosmogramma",
+"key": "flyinglotus|cosmogramma",
+"an": "flyinglotus"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 69,
+"artist": "Drake",
+"album": "If You’re Reading This, It’s Too Late",
+"key": "drake|ifyourereadingthisitstoolate",
+"an": "drake"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 70,
+"artist": "Perfume Genius",
+"album": "No Shape",
+"key": "perfumegenius|noshape",
+"an": "perfumegenius"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 71,
+"artist": "Robyn",
+"album": "Honey",
+"key": "robyn|honey",
+"an": "robyn"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 72,
+"artist": "Father John Misty",
+"album": "I Love You, Honeybear",
+"key": "fatherjohnmisty|iloveyouhoneybear",
+"an": "fatherjohnmisty"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 73,
+"artist": "Cardi B",
+"album": "Invasion of Privacy",
+"key": "cardib|invasionofprivacy",
+"an": "cardib"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 74,
+"artist": "SOPHIE",
+"album": "OIL OF EVERY PEARL’s UN-INSIDES",
+"key": "sophie|oilofeverypearlsuninsides",
+"an": "sophie"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 76,
+"artist": "Arcade Fire",
+"album": "The Suburbs",
+"key": "arcadefire|thesuburbs",
+"an": "arcadefire"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 77,
+"artist": "Four Tet",
+"album": "There Is Love in You",
+"key": "fourtet|thereisloveinyou",
+"an": "fourtet"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 78,
+"artist": "Kurt Vile",
+"album": "Smoke Ring for My Halo",
+"key": null,
+"an": "kurtvile"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 79,
+"artist": "Tame Impala",
+"album": "Currents",
+"key": "tameimpala|currents",
+"an": "tameimpala"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 80,
+"artist": "Aphex Twin",
+"album": "Syro",
+"key": null,
+"an": "aphextwin"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 81,
+"artist": "Solange",
+"album": "When I Get Home",
+"key": "solange|whenigethome",
+"an": "solange"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 82,
+"artist": "Girls",
+"album": "Father, Son, Holy Ghost",
+"key": null,
+"an": "girls"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 83,
+"artist": "Burial",
+"album": "Rival Dealer EP",
+"key": null,
+"an": "burial"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 84,
+"artist": "Chance the Rapper",
+"album": "Acid Rap",
+"key": "chancetherapper|acidrap",
+"an": "chancetherapper"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 85,
+"artist": "Jessica Pratt",
+"album": "On Your Own Love Again",
+"key": null,
+"an": "jessicapratt"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 86,
+"artist": "Haim",
+"album": "Days Are Gone",
+"key": null,
+"an": "haim"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 87,
+"artist": "Rae Sremmurd",
+"album": "SremmLife",
+"key": null,
+"an": "raesremmurd"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 88,
+"artist": "Jenny Hval",
+"album": "Apocalypse, girl",
+"key": "jennyhval|apocalypsegirl",
+"an": "jennyhval"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 89,
+"artist": "Caribou",
+"album": "Our Love",
+"key": "caribou|ourlove",
+"an": "caribou"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 90,
+"artist": "Joyce Manor",
+"album": "Never Hungover Again",
+"key": null,
+"an": "joycemanor"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 91,
+"artist": "Bon Iver",
+"album": "22, A Million",
+"key": "boniver|22amillion",
+"an": "boniver"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 92,
+"artist": "JAY-Z / Kanye West",
+"album": "Watch the Throne",
+"key": null,
+"an": "jayzkanyewest"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 93,
+"artist": "Tirzah",
+"album": "Devotion",
+"key": null,
+"an": "tirzah"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 94,
+"artist": "Vampire Weekend",
+"album": "Contra",
+"key": "vampireweekend|contra",
+"an": "vampireweekend"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 95,
+"artist": "Jai Paul",
+"album": "Leak 04-13 (Bait Ones)",
+"key": null,
+"an": "jaipaul"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 96,
+"artist": "Low",
+"album": "Double Negative",
+"key": "low|doublenegative",
+"an": "low"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 97,
+"artist": "The War on Drugs",
+"album": "Lost in the Dream",
+"key": null,
+"an": "warondrugs"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 98,
+"artist": "Todd Terje",
+"album": "It’s Album Time",
+"key": "toddterje|itsalbumtime",
+"an": "toddterje"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 99,
+"artist": "Bad Bunny",
+"album": "X 100PRE",
+"key": "badbunny|x100pre",
+"an": "badbunny"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 100,
+"artist": "Ariana Grande",
+"album": "Sweetener",
+"key": "arianagrande|sweetener",
+"an": "arianagrande"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 101,
+"artist": "Chromatics",
+"album": "Kill for Love",
+"key": null,
+"an": "chromatics"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 102,
+"artist": "Jeremih",
+"album": "Late Nights: The Album",
+"key": null,
+"an": "jeremih"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 103,
+"artist": "Helado Negro",
+"album": "This Is How You Smile",
+"key": null,
+"an": "heladonegro"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 104,
+"artist": "Waxahatchee",
+"album": "Cerulean Salt",
+"key": null,
+"an": "waxahatchee"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 105,
+"artist": "Disclosure",
+"album": "Settle",
+"key": "disclosure|settle",
+"an": "disclosure"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 106,
+"artist": "Moses Sumney",
+"album": "Aromanticism",
+"key": "mosessumney|aromanticism",
+"an": "mosessumney"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 107,
+"artist": "Dirty Projectors",
+"album": "Swing Lo Magellan",
+"key": "dirtyprojectors|swinglomagellan",
+"an": "dirtyprojectors"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 108,
+"artist": "Kaytranada",
+"album": "99.9%",
+"key": "kaytranada|999",
+"an": "kaytranada"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 109,
+"artist": "Julia Holter",
+"album": "Aviary",
+"key": "juliaholter|aviary",
+"an": "juliaholter"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 110,
+"artist": "Waka Flocka Flame",
+"album": "Flockaveli",
+"key": "wakaflockaflame|flockaveli",
+"an": "wakaflockaflame"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 111,
+"artist": "EMA",
+"album": "Past Life Martyred Saints",
+"key": null,
+"an": "ema"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 112,
+"artist": "Daft Punk",
+"album": "Random Access Memories",
+"key": "daftpunk|randomaccessmemories",
+"an": "daftpunk"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 113,
+"artist": "Japandroids",
+"album": "Celebration Rock",
+"key": null,
+"an": "japandroids"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 114,
+"artist": "Sampha",
+"album": "Process",
+"key": "sampha|process",
+"an": "sampha"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 115,
+"artist": "U.S. Girls",
+"album": "In a Poem Unlimited",
+"key": null,
+"an": "usgirls"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 116,
+"artist": "Janelle Monáe",
+"album": "The ArchAndroid",
+"key": "janellemonae|thearchandroid",
+"an": "janellemonae"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 117,
+"artist": "Death Grips",
+"album": "The Money Store",
+"key": "deathgrips|themoneystore",
+"an": "deathgrips"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 118,
+"artist": "Leonard Cohen",
+"album": "You Want It Darker",
+"key": null,
+"an": "leonardcohen"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 119,
+"artist": "Girlpool",
+"album": "Before the World Was Big",
+"key": null,
+"an": "girlpool"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 120,
+"artist": "Tyler, the Creator",
+"album": "Flower Boy",
+"key": "tylerthecreator|flowerboy",
+"an": "tylerthecreator"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 121,
+"artist": "The Hotelier",
+"album": "Home, Like Noplace Is There",
+"key": null,
+"an": "hotelier"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 122,
+"artist": "Snail Mail",
+"album": "Lush",
+"key": "snailmail|lush",
+"an": "snailmail"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 123,
+"artist": "Deafheaven",
+"album": "Sunbather",
+"key": "deafheaven|sunbather",
+"an": "deafheaven"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 124,
+"artist": "Real Estate",
+"album": "Days",
+"key": null,
+"an": "realestate"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 125,
+"artist": "Yves Tumor",
+"album": "Safe in the Hands of Love",
+"key": "yvestumor|safeinthehandsoflove",
+"an": "yvestumor"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 126,
+"artist": "Panda Bear",
+"album": "Tomboy",
+"key": "pandabear|tomboy",
+"an": "pandabear"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 127,
+"artist": "Car Seat Headrest",
+"album": "Teens of Denial",
+"key": null,
+"an": "carseatheadrest"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 128,
+"artist": "Radiohead",
+"album": "A Moon Shaped Pool",
+"key": null,
+"an": "radiohead"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 129,
+"artist": "Various Artists",
+"album": "Bangs and Works Vol. 1: A Chicago Footwork Compilation",
+"key": null,
+"an": "variousartists"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 130,
+"artist": "Tame Impala",
+"album": "Lonerism",
+"key": "tameimpala|lonerism",
+"an": "tameimpala"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 131,
+"artist": "Run the Jewels",
+"album": "Run the Jewels 2",
+"key": "runthejewels|runthejewels2",
+"an": "runthejewels"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 132,
+"artist": "Amen Dunes",
+"album": "Freedom",
+"key": null,
+"an": "amendunes"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 133,
+"artist": "Frankie Cosmos",
+"album": "Zentropy",
+"key": null,
+"an": "frankiecosmos"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 134,
+"artist": "M83",
+"album": "Hurry Up, We’re Dreaming",
+"key": null,
+"an": "m83"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 135,
+"artist": "Fleet Foxes",
+"album": "Helplessness Blues",
+"key": "fleetfoxes|helplessnessblues",
+"an": "fleetfoxes"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 136,
+"artist": "Tim Hecker",
+"album": "Ravedeath, 1972",
+"key": "timhecker|ravedeath1972",
+"an": "timhecker"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 137,
+"artist": "A$AP Rocky",
+"album": "LIVE.LOVE.A$AP",
+"key": "aaprocky|liveloveaap",
+"an": "aaprocky"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 138,
+"artist": "Alabama Shakes",
+"album": "Sound & Color",
+"key": null,
+"an": "alabamashakes"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 139,
+"artist": "Emeralds",
+"album": "Does It Look Like I’m Here?",
+"key": null,
+"an": "emeralds"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 140,
+"artist": "Parquet Courts",
+"album": "Sunbathing Animal",
+"key": null,
+"an": "parquetcourts"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 141,
+"artist": "Rick Ross",
+"album": "Rich Forever",
+"key": "rickross|richforever",
+"an": "rickross"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 142,
+"artist": "Fennesz",
+"album": "Agora",
+"key": null,
+"an": "fennesz"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 143,
+"artist": "Weyes Blood",
+"album": "Titanic Rising",
+"key": "weyesblood|titanicrising",
+"an": "weyesblood"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 144,
+"artist": "PJ Harvey",
+"album": "Let England Shake",
+"key": null,
+"an": "pjharvey"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 145,
+"artist": "Chief Keef",
+"album": "Finally Rich",
+"key": "chiefkeef|finallyrich",
+"an": "chiefkeef"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 146,
+"artist": "Sheer Mag",
+"album": "Compilation",
+"key": null,
+"an": "sheermag"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 147,
+"artist": "The National",
+"album": "High Violet",
+"key": "thenational|highviolet",
+"an": "national"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 148,
+"artist": "Nicolas Jaar",
+"album": "Space Is Only Noise",
+"key": "nicolasjaar|spaceisonlynoise",
+"an": "nicolasjaar"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 149,
+"artist": "Mac DeMarco",
+"album": "2",
+"key": null,
+"an": "macdemarco"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 150,
+"artist": "Playboi Carti",
+"album": "Playboi Carti",
+"key": null,
+"an": "playboicarti"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 151,
+"artist": "Lady Gaga",
+"album": "The Fame Monster",
+"key": "ladygaga|thefamemonster",
+"an": "ladygaga"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 152,
+"artist": "Arctic Monkeys",
+"album": "AM",
+"key": "arcticmonkeys|am",
+"an": "arcticmonkeys"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 153,
+"artist": "Purple Mountains",
+"album": "Purple Mountains",
+"key": null,
+"an": "purplemountains"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 154,
+"artist": "Mica Levi",
+"album": "Under the Skin OST",
+"key": "micalevi|undertheskin",
+"an": "micalevi"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 155,
+"artist": "21 Savage / Metro Boomin",
+"album": "Savage Mode",
+"key": null,
+"an": "21savagemetroboomin"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 156,
+"artist": "Jenny Lewis",
+"album": "The Voyager",
+"key": null,
+"an": "jennylewis"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 157,
+"artist": "The 1975",
+"album": "A Brief Inquiry Into Online Relationships",
+"key": null,
+"an": "1975"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 158,
+"artist": "Sleigh Bells",
+"album": "Treats",
+"key": null,
+"an": "sleighbells"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 159,
+"artist": "Pallbearer",
+"album": "Foundations of Burden",
+"key": "pallbearer|foundationsofburden",
+"an": "pallbearer"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 160,
+"artist": "Noname",
+"album": "Room 25",
+"key": "noname|room25",
+"an": "noname"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 161,
+"artist": "The 1975",
+"album": "I like it when you sleep…",
+"key": null,
+"an": "1975"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 162,
+"artist": "Sturgill Simpson",
+"album": "Metamodern Sounds in Country Music",
+"key": "sturgillsimpson|metamodernsoundsincountrymusic",
+"an": "sturgillsimpson"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 163,
+"artist": "Meek Mill",
+"album": "Dreamchasers 2",
+"key": null,
+"an": "meekmill"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 164,
+"artist": "Hop Along",
+"album": "Painted Shut",
+"key": null,
+"an": "hopalong"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 165,
+"artist": "Jay Som",
+"album": "Everybody Works",
+"key": null,
+"an": "jaysom"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 166,
+"artist": "Nicki Minaj",
+"album": "The Pinkprint",
+"key": "nickiminaj|thepinkprint",
+"an": "nickiminaj"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 167,
+"artist": "(Sandy) Alex G",
+"album": "DSU",
+"key": null,
+"an": "sandyalexg"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 168,
+"artist": "Julianna Barwick",
+"album": "The Magic Place",
+"key": null,
+"an": "juliannabarwick"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 169,
+"artist": "Paramore",
+"album": "After Laughter",
+"key": "paramore|afterlaughter",
+"an": "paramore"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 170,
+"artist": "Skee Mask",
+"album": "Compro",
+"key": null,
+"an": "skeemask"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 171,
+"artist": "JPEGMAFIA",
+"album": "Veteran",
+"key": "jpegmafia|veteran",
+"an": "jpegmafia"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 172,
+"artist": "Popcaan",
+"album": "Where We Come From",
+"key": "popcaan|wherewecomefrom",
+"an": "popcaan"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 173,
+"artist": "Hurray for the Riff Raff",
+"album": "Small Town Heroes",
+"key": null,
+"an": "hurrayfortheriffraff"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 174,
+"artist": "Sharon Van Etten",
+"album": "Are We There",
+"key": "sharonvanetten|arewethere",
+"an": "sharonvanetten"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 175,
+"artist": "Jessie Ware",
+"album": "Devotion",
+"key": "jessieware|devotion",
+"an": "jessieware"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 176,
+"artist": "Gil Scott-Heron",
+"album": "I’m New Here",
+"key": "gilscottheron|imnewhere",
+"an": "gilscottheron"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 177,
+"artist": "Margo Price",
+"album": "All American Made",
+"key": null,
+"an": "margoprice"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 178,
+"artist": "Savages",
+"album": "Silence Yourself",
+"key": "savages|silenceyourself",
+"an": "savages"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 179,
+"artist": "Shabazz Palaces",
+"album": "Black Up",
+"key": "shabazzpalaces|blackup",
+"an": "shabazzpalaces"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 180,
+"artist": "Chvrches",
+"album": "The Bones of What You Believe",
+"key": null,
+"an": "chvrches"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 181,
+"artist": "Jamila Woods",
+"album": "LEGACY! LEGACY!",
+"key": null,
+"an": "jamilawoods"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 182,
+"artist": "G.L.O.S.S.",
+"album": "Trans Day of Revenge",
+"key": null,
+"an": "gloss"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 183,
+"artist": "Elysia Crampton",
+"album": "American Drift",
+"key": null,
+"an": "elysiacrampton"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 184,
+"artist": "Soccer Mommy",
+"album": "Clean",
+"key": "soccermommy|clean",
+"an": "soccermommy"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 185,
+"artist": "Hailu Mergia",
+"album": "Lala Belu",
+"key": "hailumergia|lalabelu",
+"an": "hailumergia"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 186,
+"artist": "Various Artists",
+"album": "Mono No Aware",
+"key": null,
+"an": "variousartists"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 187,
+"artist": "Iceage",
+"album": "Beyondless",
+"key": null,
+"an": "iceage"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 188,
+"artist": "Pusha-T",
+"album": "Daytona",
+"key": "pushat|daytona",
+"an": "pushat"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 189,
+"artist": "Miranda Lambert",
+"album": "The Weight of These Wings",
+"key": "mirandalambert|theweightofthesewings",
+"an": "mirandalambert"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 190,
+"artist": "Huerco S.",
+"album": "For Those of You Who Have Never (and Also Those Who Have)",
+"key": null,
+"an": "huercos"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 191,
+"artist": "Kate Bush",
+"album": "50 Words for Snow",
+"key": null,
+"an": "katebush"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 192,
+"artist": "Kelela",
+"album": "Cut 4 Me",
+"key": null,
+"an": "kelela"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 193,
+"artist": "Lil Peep",
+"album": "Hellboy",
+"key": "lilpeep|hellboy",
+"an": "lilpeep"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 194,
+"artist": "Titus Andronicus",
+"album": "The Monitor",
+"key": null,
+"an": "titusandronicus"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 195,
+"artist": "Downtown Boys",
+"album": "Full Communism",
+"key": null,
+"an": "downtownboys"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 196,
+"artist": "Portal",
+"album": "Vexovoid",
+"key": null,
+"an": "portal"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 197,
+"artist": "Fatima Al Qadiri",
+"album": "Genre-Specific Xperience",
+"key": "fatimaalqadiri|genrespecificxperience",
+"an": "fatimaalqadiri"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 198,
+"artist": "Jean Grae / Quelle Chris",
+"album": "Everything’s Fine",
+"key": null,
+"an": "jeangraequellechris"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 199,
+"artist": "Wu Lyf",
+"album": "Go Tell Fire to the Mountain",
+"key": null,
+"an": "wulyf"
+},
+{
+"list": "Pitchfork 10s",
+"pos": 200,
+"artist": "Ratking",
+"album": "So It Goes",
+"key": null,
+"an": "ratking"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 1,
+"artist": "The Velvet Underground",
+"album": "The Velvet Underground & Nico",
+"key": "thevelvetunderground|thevelvetundergroundandnico",
+"an": "velvetunderground"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 2,
+"artist": "The Beach Boys",
+"album": "Pet Sounds",
+"key": "thebeachboys|petsounds",
+"an": "beachboys"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 3,
+"artist": "John Coltrane",
+"album": "A Love Supreme",
+"key": "johncoltrane|alovesupreme",
+"an": "johncoltrane"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 4,
+"artist": "The Beatles",
+"album": "The Beatles",
+"key": null,
+"an": "beatles"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 5,
+"artist": "Nina Simone",
+"album": "Wild Is the Wind",
+"key": "ninasimone|wildisthewind",
+"an": "ninasimone"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 6,
+"artist": "Bob Dylan",
+"album": "Blonde on Blonde",
+"key": "bobdylan|blondeonblonde",
+"an": "bobdylan"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 7,
+"artist": "James Brown",
+"album": "Live at the Apollo",
+"key": "jamesbrown|liveattheapollo",
+"an": "jamesbrown"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 8,
+"artist": "The Beatles",
+"album": "Revolver",
+"key": "thebeatles|revolver",
+"an": "beatles"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 9,
+"artist": "Miles Davis",
+"album": "In a Silent Way",
+"key": null,
+"an": "milesdavis"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 10,
+"artist": "Aretha Franklin",
+"album": "I Never Loved a Man the Way I Love You",
+"key": "arethafranklin|ineverlovedamanthewayiloveyou",
+"an": "arethafranklin"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 11,
+"artist": "Leonard Cohen",
+"album": "Songs of Leonard Cohen",
+"key": "leonardcohen|songsofleonardcohen",
+"an": "leonardcohen"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 12,
+"artist": "The Velvet Underground",
+"album": "The Velvet Underground",
+"key": "thevelvetunderground|thevelvetunderground",
+"an": "velvetunderground"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 13,
+"artist": "The Jimi Hendrix Experience",
+"album": "Electric Ladyland",
+"key": "thejimihendrixexperience|electricladyland",
+"an": "jimihendrixexperience"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 14,
+"artist": "Bob Dylan",
+"album": "Highway 61 Revisited",
+"key": "bobdylan|highway61revisited",
+"an": "bobdylan"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 15,
+"artist": "Eric Dolphy",
+"album": "Out to Lunch!",
+"key": "ericdolphy|outtolunch",
+"an": "ericdolphy"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 16,
+"artist": "The Beatles",
+"album": "Abbey Road",
+"key": "thebeatles|abbeyroad",
+"an": "beatles"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 17,
+"artist": "Charles Mingus",
+"album": "The Black Saint and the Sinner Lady",
+"key": "charlesmingus|theblacksaintandthesinnerlady",
+"an": "charlesmingus"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 18,
+"artist": "The Rolling Stones",
+"album": "Let It Bleed",
+"key": "therollingstones|letitbleed",
+"an": "rollingstones"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 19,
+"artist": "Dusty Springfield",
+"album": "Dusty in Memphis",
+"key": "dustyspringfield|dustyinmemphis",
+"an": "dustyspringfield"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 20,
+"artist": "The Stooges",
+"album": "The Stooges",
+"key": "thestooges|thestooges",
+"an": "stooges"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 21,
+"artist": "Nina Simone",
+"album": "Pastel Blues",
+"key": "ninasimone|pastelblues",
+"an": "ninasimone"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 22,
+"artist": "The Supremes",
+"album": "Where Did Our Love Go",
+"key": "thesupremes|wheredidourlovego",
+"an": "supremes"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 23,
+"artist": "Isaac Hayes",
+"album": "Hot Buttered Soul",
+"key": "isaachayes|hotbutteredsoul",
+"an": "isaachayes"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 24,
+"artist": "Van Morrison",
+"album": "Astral Weeks",
+"key": "vanmorrison|astralweeks",
+"an": "vanmorrison"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 25,
+"artist": "Sly and the Family Stone",
+"album": "Stand!",
+"key": "slyandthefamilystone|stand",
+"an": "slyandthefamilystone"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 26,
+"artist": "The Velvet Underground",
+"album": "White Light/White Heat",
+"key": "thevelvetunderground|whitelightwhiteheat",
+"an": "velvetunderground"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 27,
+"artist": "The Kinks",
+"album": "The Kinks Are the Village Green Preservation Society",
+"key": "thekinks|thekinksarethevillagegreenpreservationsociety",
+"an": "kinks"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 28,
+"artist": "The Beatles",
+"album": "Sgt. Pepper’s Lonely Hearts Club Band",
+"key": "thebeatles|sgtpepperslonelyheartsclubband",
+"an": "beatles"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 29,
+"artist": "Aretha Franklin",
+"album": "Lady Soul",
+"key": "arethafranklin|ladysoul",
+"an": "arethafranklin"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 30,
+"artist": "Albert Ayler",
+"album": "Spiritual Unity",
+"key": "albertayler|spiritualunity",
+"an": "albertayler"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 31,
+"artist": "The Ronettes",
+"album": "Presenting the Fabulous Ronettes Featuring Veronica",
+"key": "theronettes|presentingthefabulousronettesfeaturingveronica",
+"an": "ronettes"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 32,
+"artist": "Neil Young & Crazy Horse",
+"album": "Everybody Knows This Is Nowhere",
+"key": null,
+"an": "neilyoung"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 33,
+"artist": "Love",
+"album": "Forever Changes",
+"key": "love|foreverchanges",
+"an": "love"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 34,
+"artist": "Otis Redding",
+"album": "Otis Blue: Otis Redding Sings Soul",
+"key": "otisredding|otisblueotisreddingsingssoul",
+"an": "otisredding"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 35,
+"artist": "The Rolling Stones",
+"album": "Beggars Banquet",
+"key": null,
+"an": "rollingstones"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 36,
+"artist": "John Coltrane",
+"album": "Giant Steps",
+"key": "johncoltrane|giantsteps",
+"an": "johncoltrane"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 37,
+"artist": "Led Zeppelin",
+"album": "Led Zeppelin II",
+"key": "ledzeppelin|ledzeppelinii",
+"an": "ledzeppelin"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 38,
+"artist": "Bob Dylan",
+"album": "Bringing It All Back Home",
+"key": null,
+"an": "bobdylan"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 39,
+"artist": "The Jimi Hendrix Experience",
+"album": "Are You Experienced",
+"key": "thejimihendrixexperience|areyouexperienced",
+"an": "jimihendrixexperience"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 40,
+"artist": "Ike & Tina Turner",
+"album": "River Deep – Mountain High",
+"key": null,
+"an": "ikeandtinaturner"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 41,
+"artist": "Terry Riley",
+"album": "In C",
+"key": "terryriley|inc",
+"an": "terryriley"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 42,
+"artist": "Nico",
+"album": "Chelsea Girl",
+"key": "nico|chelseagirl",
+"an": "nico"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 43,
+"artist": "Miles Davis",
+"album": "Sketches of Spain",
+"key": "milesdavis|sketchesofspain",
+"an": "milesdavis"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 44,
+"artist": "Jane Birkin / Serge Gainsbourg",
+"album": "Jane Birkin/Serge Gainsbourg",
+"key": "janebirkin|janebirkinsergegainsbourg",
+"an": "janebirkinsergegainsbourg"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 45,
+"artist": "Scott Walker",
+"album": "Scott 4",
+"key": "scottwalker|scott4",
+"an": "scottwalker"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 46,
+"artist": "The Beatles",
+"album": "Rubber Soul",
+"key": null,
+"an": "beatles"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 47,
+"artist": "The Zombies",
+"album": "Odessey and Oracle",
+"key": "thezombies|odesseyandoracle",
+"an": "zombies"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 48,
+"artist": "Can",
+"album": "Monster Movie",
+"key": null,
+"an": "can"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 49,
+"artist": "The Shangri-Las",
+"album": "Leader of the Pack",
+"key": "theshangrilas|leaderofthepack",
+"an": "shangrilas"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 50,
+"artist": "MC5",
+"album": "Kick Out the Jams",
+"key": "mc5|kickoutthejams",
+"an": "mc5"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 51,
+"artist": "Os Mutantes",
+"album": "Os Mutantes",
+"key": "osmutantes|osmutantes",
+"an": "osmutantes"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 52,
+"artist": "Karen Dalton",
+"album": "It’s So Hard to Tell Who’s Going to Love You the Best",
+"key": "karendalton|itssohardtotellwhosgoingtoloveyouthebest",
+"an": "karendalton"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 53,
+"artist": "Pharoah Sanders",
+"album": "Karma",
+"key": "pharoahsanders|karma",
+"an": "pharoahsanders"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 54,
+"artist": "Captain Beefheart and His Magic Band",
+"album": "Trout Mask Replica",
+"key": "captainbeefheartandhismagicband|troutmaskreplica",
+"an": "captainbeefheartandhismagicband"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 55,
+"artist": "Bob Dylan",
+"album": "The Freewheelin’ Bob Dylan",
+"key": null,
+"an": "bobdylan"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 56,
+"artist": "King Crimson",
+"album": "In the Court of the Crimson King",
+"key": "kingcrimson|inthecourtofthecrimsonking",
+"an": "kingcrimson"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 57,
+"artist": "The Ornette Coleman Quartet",
+"album": "This Is Our Music",
+"key": null,
+"an": "ornettecolemanquartet"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 58,
+"artist": "Johnny Cash",
+"album": "At Folsom Prison",
+"key": "johnnycash|atfolsomprison",
+"an": "johnnycash"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 59,
+"artist": "Bill Evans Trio",
+"album": "Sunday at the Village Vanguard",
+"key": "billevanstrio|sundayatthevillagevanguard",
+"an": "billevanstrio"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 60,
+"artist": "Grateful Dead",
+"album": "Live/Dead",
+"key": "gratefuldead|livedead",
+"an": "gratefuldead"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 61,
+"artist": "Nick Drake",
+"album": "Five Leaves Left",
+"key": "nickdrake|fiveleavesleft",
+"an": "nickdrake"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 62,
+"artist": "Etta James",
+"album": "At Last!",
+"key": "ettajames|atlast",
+"an": "ettajames"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 63,
+"artist": "Laura Nyro",
+"album": "New York Tendaberry",
+"key": "lauranyro|newyorktendaberry",
+"an": "lauranyro"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 64,
+"artist": "The Jimi Hendrix Experience",
+"album": "Axis: Bold as Love",
+"key": "thejimihendrixexperience|axisboldaslove",
+"an": "jimihendrixexperience"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 65,
+"artist": "Captain Beefheart and His Magic Band",
+"album": "Safe as Milk",
+"key": "captainbeefheartandhismagicband|safeasmilk",
+"an": "captainbeefheartandhismagicband"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 66,
+"artist": "Buffy Sainte-Marie",
+"album": "Illuminations",
+"key": "buffysaintemarie|illuminations",
+"an": "buffysaintemarie"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 67,
+"artist": "Thelonious Monk",
+"album": "Solo Monk",
+"key": null,
+"an": "loniousmonk"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 68,
+"artist": "Simon & Garfunkel",
+"album": "Bookends",
+"key": "simonandgarfunkel|bookends",
+"an": "simonandgarfunkel"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 69,
+"artist": "The Who",
+"album": "The Who Sell Out",
+"key": null,
+"an": "who"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 70,
+"artist": "Leonard Cohen",
+"album": "Songs From a Room",
+"key": null,
+"an": "leonardcohen"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 71,
+"artist": "Sam Cooke",
+"album": "Ain’t That Good News",
+"key": "samcooke|aintthatgoodnews",
+"an": "samcooke"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 72,
+"artist": "Led Zeppelin",
+"album": "Led Zeppelin",
+"key": null,
+"an": "ledzeppelin"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 73,
+"artist": "Joni Mitchell",
+"album": "Clouds",
+"key": null,
+"an": "jonimitchell"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 74,
+"artist": "John Fahey",
+"album": "The Transfiguration of Blind Joe Death",
+"key": "johnfahey|thetransfigurationofblindjoedeath",
+"an": "johnfahey"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 75,
+"artist": "Toots and the Maytals",
+"album": "Sweet and Dandy",
+"key": "tootsandthemaytals|sweetanddandy",
+"an": "tootsandthemaytals"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 76,
+"artist": "Steve Reich / Richard Maxfield / Pauline Oliveros",
+"album": "New Sounds in Electronic Music (Come Out / Night Music / I of IV)",
+"key": null,
+"an": "stevereichrichardmaxfieldpaulineoliveros"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 77,
+"artist": "Silver Apples",
+"album": "Silver Apples",
+"key": "silverapples|silverapples",
+"an": "silverapples"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 78,
+"artist": "Creedence Clearwater Revival",
+"album": "Willy and the Poor Boys",
+"key": "creedenceclearwaterrevival|willyandthepoorboys",
+"an": "creedenceclearwaterrevival"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 79,
+"artist": "Caetano Veloso",
+"album": "Caetano Veloso",
+"key": "caetanoveloso|caetanoveloso",
+"an": "caetanoveloso"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 80,
+"artist": "Karlheinz Stockhausen",
+"album": "Kontakte",
+"key": null,
+"an": "karlheinzstockhausen"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 81,
+"artist": "The Band",
+"album": "The Band",
+"key": "theband|theband",
+"an": "band"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 82,
+"artist": "Herbie Hancock",
+"album": "Maiden Voyage",
+"key": "herbiehancock|maidenvoyage",
+"an": "herbiehancock"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 83,
+"artist": "Morton Subotnick",
+"album": "Silver Apples of the Moon",
+"key": null,
+"an": "mortonsubotnick"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 84,
+"artist": "Ray Charles",
+"album": "Modern Sounds in Country and Western Music",
+"key": "raycharles|modernsoundsincountryandwesternmusic",
+"an": "raycharles"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 85,
+"artist": "The Byrds",
+"album": "Sweetheart of the Rodeo",
+"key": "thebyrds|sweetheartoftherodeo",
+"an": "byrds"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 86,
+"artist": "Marvin Gaye / Tammi Terrell",
+"album": "United",
+"key": "tammiterrell|united",
+"an": "marvingayetammiterrell"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 87,
+"artist": "Lee Hazlewood / Nancy Sinatra",
+"album": "Nancy & Lee",
+"key": null,
+"an": "nancysinatra"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 88,
+"artist": "13th Floor Elevators",
+"album": "The Psychedelic Sounds of the 13th Floor Elevators",
+"key": "the13thfloorelevators|thepsychedelicsoundsofthe13thfloorelevators",
+"an": "13thfloorelevators"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 89,
+"artist": "The Temptations",
+"album": "Cloud Nine",
+"key": "thetemptations|cloudnine",
+"an": "temptations"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 90,
+"artist": "Françoise Hardy",
+"album": "Tous Les Garçons Et Les Filles",
+"key": "francoisehardy|touslesgarconsetlesfilles",
+"an": "francoisehardy"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 91,
+"artist": "James Brown",
+"album": "Say It Loud - I’m Black and I’m Proud",
+"key": null,
+"an": "jamesbrown"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 92,
+"artist": "Gal Costa",
+"album": "Gal Costa",
+"key": "galcosta|galcosta",
+"an": "galcosta"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 93,
+"artist": "Van Dyke Parks",
+"album": "Song Cycle",
+"key": "vandykeparks|songcycle",
+"an": "vandykeparks"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 94,
+"artist": "Nina Simone",
+"album": "In Concert",
+"key": null,
+"an": "ninasimone"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 95,
+"artist": "The Doors",
+"album": "The Doors",
+"key": "thedoors|thedoors",
+"an": "doors"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 96,
+"artist": "Howlin’ Wolf",
+"album": "Howlin’ Wolf",
+"key": "howlinwolf|howlinwolf",
+"an": "howlinwolf"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 97,
+"artist": "Randy Newman",
+"album": "Randy Newman",
+"key": null,
+"an": "randynewman"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 98,
+"artist": "The Rolling Stones",
+"album": "Aftermath",
+"key": null,
+"an": "rollingstones"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 99,
+"artist": "Gilberto Gil",
+"album": "Gilberto Gil",
+"key": "gilbertogil|gilbertogil",
+"an": "gilbertogil"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 100,
+"artist": "Sun Ra",
+"album": "The Heliocentric Worlds of Sun Ra",
+"key": null,
+"an": "sunra"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 101,
+"artist": "The Mothers of Invention",
+"album": "Freak Out!",
+"key": null,
+"an": "mothersofinvention"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 102,
+"artist": "Elvis Presley",
+"album": "From Elvis in Memphis",
+"key": "elvispresley|fromelvisinmemphis",
+"an": "elvispresley"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 103,
+"artist": "Stan Getz & João Gilberto",
+"album": "Getz/Gilberto",
+"key": "stangetz|getzgilberto",
+"an": "stangetzandjoaogilberto"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 104,
+"artist": "Patsy Cline",
+"album": "Sentimentally Yours",
+"key": "patsycline|sentimentallyyours",
+"an": "patsycline"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 105,
+"artist": "Simon & Garfunkel",
+"album": "Sounds of Silence",
+"key": null,
+"an": "simonandgarfunkel"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 106,
+"artist": "Ornette Coleman",
+"album": "Free Jazz",
+"key": "ornettecoleman|freejazzacollectiveimprovisation",
+"an": "ornettecoleman"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 107,
+"artist": "Four Tops",
+"album": "Reach Out",
+"key": "fourtops|reachout",
+"an": "fourtops"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 108,
+"artist": "Charles Mingus",
+"album": "Mingus Mingus Mingus Mingus Mingus",
+"key": "charlesmingus|mingusmingusmingusmingusmingus",
+"an": "charlesmingus"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 109,
+"artist": "Terry Riley",
+"album": "A Rainbow in Curved Air",
+"key": "terryriley|arainbowincurvedair",
+"an": "terryriley"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 110,
+"artist": "The Shaggs",
+"album": "Philosophy of the World",
+"key": null,
+"an": "shaggs"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 111,
+"artist": "Tom Zé",
+"album": "Grande Liquidação",
+"key": "tomze|grandeliquidacao",
+"an": "tomze"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 112,
+"artist": "The Paragons",
+"album": "On the Beach",
+"key": "theparagons|onthebeach",
+"an": "paragons"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 113,
+"artist": "Harry Partch",
+"album": "The World of Harry Partch",
+"key": null,
+"an": "harrypartch"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 114,
+"artist": "Thelonious Monk",
+"album": "Straight, No Chaser",
+"key": null,
+"an": "loniousmonk"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 115,
+"artist": "The Fugs",
+"album": "The Fugs First Album",
+"key": null,
+"an": "fugs"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 116,
+"artist": "Miles Davis",
+"album": "Nefertiti",
+"key": null,
+"an": "milesdavis"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 117,
+"artist": "Serge Gainsbourg",
+"album": "Initials B.B.",
+"key": null,
+"an": "sergegainsbourg"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 118,
+"artist": "The Beach Boys",
+"album": "Smiley Smile",
+"key": "thebeachboys|smileysmile",
+"an": "beachboys"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 119,
+"artist": "The Meters",
+"album": "The Meters",
+"key": "themeters|themeters",
+"an": "meters"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 120,
+"artist": "Pink Floyd",
+"album": "The Piper at the Gates of Dawn",
+"key": "pinkfloyd|thepiperatthegatesofdawn",
+"an": "pinkfloyd"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 121,
+"artist": "Desmond Dekker and The Aces",
+"album": "Israelites",
+"key": "desmonddekker|israelites",
+"an": "desmonddekkerandtheaces"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 122,
+"artist": "Mulatu Astatke",
+"album": "Afro-Latin Soul, Vol. 1",
+"key": null,
+"an": "mulatuastatke"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 123,
+"artist": "Marvin Gaye",
+"album": "In the Groove",
+"key": null,
+"an": "marvingaye"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 124,
+"artist": "The Kinks",
+"album": "Something Else By the Kinks",
+"key": "thekinks|somethingelsebythekinks",
+"an": "kinks"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 125,
+"artist": "Sonny Sharrock",
+"album": "Black Woman",
+"key": null,
+"an": "sonnysharrock"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 126,
+"artist": "Tammy Wynette",
+"album": "D-I-V-O-R-C-E",
+"key": "tammywynette|divorce",
+"an": "tammywynette"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 127,
+"artist": "The Monks",
+"album": "Black Monk Time",
+"key": "themonks|blackmonktime",
+"an": "monks"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 128,
+"artist": "John Coltrane",
+"album": "Live at Birdland",
+"key": null,
+"an": "johncoltrane"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 129,
+"artist": "The United States of America",
+"album": "The United States of America",
+"key": null,
+"an": "unitedstatesofamerica"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 130,
+"artist": "Various Artists",
+"album": "A Christmas Gift for You from Phil Spector",
+"key": null,
+"an": "variousartists"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 131,
+"artist": "Jimmy Cliff",
+"album": "Jimmy Cliff",
+"key": "jimmycliff|jimmycliff",
+"an": "jimmycliff"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 132,
+"artist": "The Flying Burrito Brothers",
+"album": "The Gilded Palace of Sin",
+"key": "theflyingburritobrothers|thegildedpalaceofsin",
+"an": "flyingburritobrothers"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 133,
+"artist": "Aretha Franklin",
+"album": "Aretha Now",
+"key": null,
+"an": "arethafranklin"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 134,
+"artist": "Duke Ellington / Charles Mingus / Max Roach",
+"album": "Money Jungle",
+"key": "dukeellington|moneyjungle",
+"an": "dukeellingtoncharlesmingusmaxroach"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 135,
+"artist": "Fred Neil",
+"album": "Fred Neil",
+"key": null,
+"an": "fredneil"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 136,
+"artist": "Roy Orbison",
+"album": "Crying",
+"key": null,
+"an": "royorbison"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 137,
+"artist": "The Isley Brothers",
+"album": "It’s Our Thing",
+"key": null,
+"an": "isleybrothers"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 138,
+"artist": "Sun Ra and His Arkestra",
+"album": "The Magic City",
+"key": null,
+"an": "sunraandhisarkestra"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 139,
+"artist": "Stevie Wonder",
+"album": "For Once in My Life",
+"key": null,
+"an": "steviewonder"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 140,
+"artist": "Mary Lou Williams",
+"album": "Black Christ of the Andes",
+"key": "marylouwilliams|blackchristoftheandes",
+"an": "marylouwilliams"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 141,
+"artist": "Shirley and Dolly Collins",
+"album": "Anthems in Eden",
+"key": "shirleycollins|anthemsineden",
+"an": "shirleycollins"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 142,
+"artist": "Frank Sinatra",
+"album": "September of My Years",
+"key": null,
+"an": "franksinatra"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 143,
+"artist": "Alexander “Skip” Spence",
+"album": "Oar",
+"key": null,
+"an": "alexanderskipspence"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 144,
+"artist": "David Axelrod",
+"album": "Song of Innocence",
+"key": "davidaxelrod|songofinnocence",
+"an": "davidaxelrod"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 145,
+"artist": "Archie Shepp",
+"album": "Blasé",
+"key": null,
+"an": "archieshepp"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 146,
+"artist": "Jorge Ben",
+"album": "Samba Esquema Novo",
+"key": null,
+"an": "jorgeben"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 147,
+"artist": "Don Cherry",
+"album": "Eternal Rhythm",
+"key": null,
+"an": "doncherry"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 148,
+"artist": "Roberta Flack",
+"album": "First Take",
+"key": "robertaflack|firsttake",
+"an": "robertaflack"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 149,
+"artist": "Son House",
+"album": "Father of Folk Blues",
+"key": null,
+"an": "sonhouse"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 150,
+"artist": "John Coltrane",
+"album": "Olé Coltrane",
+"key": null,
+"an": "johncoltrane"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 151,
+"artist": "La Monte Young / Marian Zazeela",
+"album": "The Black Record",
+"key": null,
+"an": "lamonteyoungmarianzazeela"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 152,
+"artist": "Jacques Brel",
+"album": "Ces Gens-là",
+"key": "jacquesbrel|cesgensla",
+"an": "jacquesbrel"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 153,
+"artist": "Max Roach",
+"album": "We Insist! Max Roach’s Freedom Now Suite",
+"key": "maxroach|weinsist",
+"an": "maxroach"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 154,
+"artist": "The Delfonics",
+"album": "La La Means I Love You",
+"key": "thedelfonics|lalameansiloveyou",
+"an": "delfonics"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 155,
+"artist": "Moondog",
+"album": "Moondog",
+"key": null,
+"an": "moondog"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 156,
+"artist": "Ornette Coleman Trio",
+"album": "Live at the “Golden Circle” Stockholm Vol. 1",
+"key": null,
+"an": "ornettecolemantrio"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 157,
+"artist": "Merle Haggard",
+"album": "Mama Tried",
+"key": "merlehaggard|mamatried",
+"an": "merlehaggard"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 158,
+"artist": "Alice Coltrane",
+"album": "A Monastic Trio",
+"key": null,
+"an": "alicecoltrane"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 159,
+"artist": "Ray Barretto",
+"album": "Acid",
+"key": "raybarretto|acid",
+"an": "raybarretto"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 160,
+"artist": "Phil Ochs",
+"album": "I Ain’t Marching Anymore",
+"key": "philochs|iaintmarchinganymore",
+"an": "philochs"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 161,
+"artist": "White Noise",
+"album": "An Electric Storm",
+"key": null,
+"an": "whitenoise"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 162,
+"artist": "Dr. John",
+"album": "Gris-Gris",
+"key": "drjohn|grisgris",
+"an": "drjohn"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 163,
+"artist": "Big Brother & the Holding Company",
+"album": "Cheap Thrills",
+"key": "bigbrotherandtheholdingcompany|cheapthrills",
+"an": "bigbrotherandtheholdingcompany"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 164,
+"artist": "The Beatles",
+"album": "A Hard Day’s Night",
+"key": null,
+"an": "beatles"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 165,
+"artist": "Sonny Rollins",
+"album": "The Bridge",
+"key": "sonnyrollins|thebridge",
+"an": "sonnyrollins"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 166,
+"artist": "The Byrds",
+"album": "The Notorious Byrd Brothers",
+"key": "thebyrds|thenotoriousbyrdbrothers",
+"an": "byrds"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 167,
+"artist": "The Impressions",
+"album": "Keep On Pushing",
+"key": null,
+"an": "impressions"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 168,
+"artist": "The Peter Brötzmann Octet",
+"album": "Machine Gun",
+"key": "peterbrotzmann|machinegun",
+"an": "peterbrotzmannoctet"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 169,
+"artist": "The Sonics",
+"album": "Here Are the Sonics!!!",
+"key": "thesonics|herearethesonics",
+"an": "sonics"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 170,
+"artist": "Roland Kirk",
+"album": "The Inflated Tear",
+"key": "rahsaanrolandkirk|theinflatedtear",
+"an": "rolandkirk"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 171,
+"artist": "Various Artists",
+"album": "Golden Rain",
+"key": null,
+"an": "variousartists"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 172,
+"artist": "Eddie Palmieri",
+"album": "Justicia",
+"key": null,
+"an": "eddiepalmieri"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 173,
+"artist": "Duke Ellington",
+"album": "Far East Suite",
+"key": null,
+"an": "dukeellington"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 174,
+"artist": "Patty Waters",
+"album": "Sings",
+"key": null,
+"an": "pattywaters"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 175,
+"artist": "Ella Fitzgerald / Count Basie",
+"album": "Ella and Basie!",
+"key": null,
+"an": "ellafitzgeraldcountbasie"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 176,
+"artist": "Townes Van Zandt",
+"album": "Townes Van Zandt",
+"key": "townesvanzandt|townesvanzandt",
+"an": "townesvanzandt"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 177,
+"artist": "Herbie Hancock",
+"album": "Empyrean Isles",
+"key": "herbiehancock|empyreanisles",
+"an": "herbiehancock"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 178,
+"artist": "Wendy Carlos",
+"album": "Switched-On Bach",
+"key": "wendycarlos|switchedonbach",
+"an": "wendycarlos"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 179,
+"artist": "Art Ensemble of Chicago",
+"album": "Message to Our Folks",
+"key": null,
+"an": "artensembleofchicago"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 180,
+"artist": "Wilson Pickett",
+"album": "The Exciting Wilson Pickett",
+"key": "wilsonpickett|theexcitingwilsonpickett",
+"an": "wilsonpickett"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 181,
+"artist": "Lesley Gore",
+"album": "I’ll Cry If I Want To",
+"key": "lesleygore|illcryifiwantto",
+"an": "lesleygore"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 182,
+"artist": "The Soft Machine",
+"album": "The Soft Machine",
+"key": null,
+"an": "softmachine"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 183,
+"artist": "Mickey Newbury",
+"album": "Looks Like Rain",
+"key": null,
+"an": "mickeynewbury"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 184,
+"artist": "BBC Radiophonic Workshop",
+"album": "BBC Radiophonic Music",
+"key": null,
+"an": "bbcradiophonicworkshop"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 185,
+"artist": "Charles Mingus",
+"album": "Mingus Plays Piano",
+"key": null,
+"an": "charlesmingus"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 186,
+"artist": "The Kinks",
+"album": "Arthur (Or the Decline and Fall of the British Empire)",
+"key": "thekinks|arthurorthedeclineandfallofthebritishempire",
+"an": "kinks"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 187,
+"artist": "Jefferson Airplane",
+"album": "Surrealistic Pillow",
+"key": "jeffersonairplane|surrealisticpillow",
+"an": "jeffersonairplane"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 188,
+"artist": "Dave Van Ronk",
+"album": "Folksinger",
+"key": null,
+"an": "davevanronk"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 189,
+"artist": "The Cannonball Adderley Quintet",
+"album": "Mercy, Mercy, Mercy! Live at “The Club”",
+"key": null,
+"an": "cannonballadderleyquintet"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 190,
+"artist": "Judy Collins",
+"album": "Wildflowers",
+"key": "judycollins|wildflowers",
+"an": "judycollins"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 191,
+"artist": "Amon Düül II",
+"album": "Phallus Dei",
+"key": null,
+"an": "amonduulii"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 192,
+"artist": "Link Wray & the Wraymen",
+"album": "Link Wray & the Wraymen",
+"key": null,
+"an": "linkwrayandthewraymen"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 193,
+"artist": "The Beach Boys",
+"album": "Surfer Girl",
+"key": null,
+"an": "beachboys"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 194,
+"artist": "Donald Byrd",
+"album": "A New Perspective",
+"key": "donaldbyrd|anewperspective",
+"an": "donaldbyrd"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 195,
+"artist": "Nilsson",
+"album": "Aerial Ballet",
+"key": null,
+"an": "harrynilsson"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 196,
+"artist": "Wanda Jackson",
+"album": "Rockin’ With Wanda",
+"key": "wandajackson|rockinwithwanda",
+"an": "wandajackson"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 197,
+"artist": "Cecil Taylor",
+"album": "Unit Structures",
+"key": "ceciltaylor|unitstructures",
+"an": "ceciltaylor"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 198,
+"artist": "Andrew Hill",
+"album": "Point of Departure",
+"key": "andrewhill|pointofdeparture",
+"an": "andrewhill"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 199,
+"artist": "Donovan",
+"album": "Sunshine Superman",
+"key": null,
+"an": "donovan"
+},
+{
+"list": "Pitchfork 60s",
+"pos": 200,
+"artist": "Ennio Morricone",
+"album": "Il Buono, Il Brutto, Il Cattivo",
+"key": "enniomorricone|ilbuonoilbruttoilcattivo",
+"an": "enniomorricone"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 1,
+"artist": "David Bowie",
+"album": "Low",
+"key": "davidbowie|low",
+"an": "davidbowie"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 2,
+"artist": "The Clash",
+"album": "London Calling",
+"key": "theclash|londoncalling",
+"an": "clash"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 3,
+"artist": "Television",
+"album": "Marquee Moon",
+"key": "television|marqueemoon",
+"an": "television"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 4,
+"artist": "Sly and the Family Stone",
+"album": "There’s a Riot Goin’ On",
+"key": "slyandthefamilystone|theresariotgoinon",
+"an": "slyandthefamilystone"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 5,
+"artist": "Bob Dylan",
+"album": "Blood on the Tracks",
+"key": "bobdylan|bloodonthetracks",
+"an": "bobdylan"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 6,
+"artist": "Kraftwerk",
+"album": "Trans-Europe Express",
+"key": "kraftwerk|transeuropeexpress",
+"an": "kraftwerk"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 7,
+"artist": "Led Zeppelin",
+"album": "Led Zeppelin IV",
+"key": "ledzeppelin|ledzeppeliniv",
+"an": "ledzeppelin"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 8,
+"artist": "Gang of Four",
+"album": "Entertainment!",
+"key": "gangoffour|entertainment",
+"an": "gangoffour"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 9,
+"artist": "Joy Division",
+"album": "Unknown Pleasures",
+"key": "joydivision|unknownpleasures",
+"an": "joydivision"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 10,
+"artist": "Brian Eno",
+"album": "Another Green World",
+"key": "brianeno|anothergreenworld",
+"an": "brianeno"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 11,
+"artist": "The Rolling Stones",
+"album": "Exile on Main St.",
+"key": "therollingstones|exileonmainst",
+"an": "rollingstones"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 12,
+"artist": "The Stooges",
+"album": "Fun House",
+"key": "thestooges|funhouse",
+"an": "stooges"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 13,
+"artist": "Nick Drake",
+"album": "Pink Moon",
+"key": "nickdrake|pinkmoon",
+"an": "nickdrake"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 14,
+"artist": "The Velvet Underground",
+"album": "Loaded",
+"key": null,
+"an": "velvetunderground"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 15,
+"artist": "The Who",
+"album": "Who’s Next",
+"key": "thewho|whosnext",
+"an": "who"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 16,
+"artist": "Buzzcocks",
+"album": "Singles Going Steady",
+"key": "buzzcocks|singlesgoingsteady",
+"an": "buzzcocks"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 17,
+"artist": "Funkadelic",
+"album": "Maggot Brain",
+"key": "funkadelic|maggotbrain",
+"an": "funkadelic"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 18,
+"artist": "Miles Davis",
+"album": "Bitches Brew",
+"key": "milesdavis|bitchesbrew",
+"an": "milesdavis"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 19,
+"artist": "Can",
+"album": "Ege Bamyasi",
+"key": "can|egebamyasi",
+"an": "can"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 20,
+"artist": "T. Rex",
+"album": "Electric Warrior",
+"key": "trex|electricwarrior",
+"an": "trex"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 21,
+"artist": "Serge Gainsbourg",
+"album": "Histoire de Melody Nelson",
+"key": "sergegainsbourg|histoiredemelodynelson",
+"an": "sergegainsbourg"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 22,
+"artist": "Wire",
+"album": "Pink Flag",
+"key": "wire|pinkflag",
+"an": "wire"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 23,
+"artist": "Ramones",
+"album": "Ramones",
+"key": "ramones|ramones",
+"an": "ramones"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 24,
+"artist": "Brian Eno",
+"album": "Here Come the Warm Jets",
+"key": null,
+"an": "brianeno"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 25,
+"artist": "Neu!",
+"album": "Neu!",
+"key": "neu|neu",
+"an": "neu"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 26,
+"artist": "Stevie Wonder",
+"album": "Innervisions",
+"key": "steviewonder|innervisions",
+"an": "steviewonder"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 27,
+"artist": "Led Zeppelin",
+"album": "Led Zeppelin III",
+"key": null,
+"an": "ledzeppelin"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 28,
+"artist": "The Beatles",
+"album": "Let It Be",
+"key": null,
+"an": "beatles"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 29,
+"artist": "Can",
+"album": "Tago Mago",
+"key": "can|tagomago",
+"an": "can"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 30,
+"artist": "Miles Davis",
+"album": "On the Corner",
+"key": null,
+"an": "milesdavis"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 31,
+"artist": "Talking Heads",
+"album": "Fear of Music",
+"key": "talkingheads|fearofmusic",
+"an": "talkingheads"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 32,
+"artist": "Pink Floyd",
+"album": "The Wall",
+"key": null,
+"an": "pinkfloyd"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 33,
+"artist": "Wire",
+"album": "Chairs Missing",
+"key": "wire|chairsmissing",
+"an": "wire"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 34,
+"artist": "Various Artists",
+"album": "Saturday Night Fever",
+"key": null,
+"an": "variousartists"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 35,
+"artist": "The Pop Group",
+"album": "Y",
+"key": "thepopgroup|y",
+"an": "popgroup"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 36,
+"artist": "Pink Floyd",
+"album": "Wish You Were Here",
+"key": "pinkfloyd|wishyouwerehere",
+"an": "pinkfloyd"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 37,
+"artist": "Elvis Costello",
+"album": "My Aim Is True",
+"key": "elviscostello|myaimistrue",
+"an": "elviscostello"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 38,
+"artist": "XTC",
+"album": "Drums and Wires",
+"key": "xtc|drumsandwires",
+"an": "xtc"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 39,
+"artist": "Suicide",
+"album": "Suicide",
+"key": "suicide|suicide",
+"an": "suicide"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 40,
+"artist": "The Modern Lovers",
+"album": "The Modern Lovers",
+"key": "themodernlovers|themodernlovers",
+"an": "modernlovers"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 41,
+"artist": "Fleetwood Mac",
+"album": "Rumours",
+"key": "fleetwoodmac|rumours",
+"an": "fleetwoodmac"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 42,
+"artist": "The Specials",
+"album": "The Specials",
+"key": "thespecials|thespecials",
+"an": "specials"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 43,
+"artist": "Michael Jackson",
+"album": "Off the Wall",
+"key": "michaeljackson|offthewall",
+"an": "michaeljackson"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 44,
+"artist": "The Clash",
+"album": "The Clash",
+"key": "theclash|theclash",
+"an": "clash"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 45,
+"artist": "Talking Heads",
+"album": "More Songs About Buildings and Food",
+"key": null,
+"an": "talkingheads"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 46,
+"artist": "The Congos",
+"album": "Heart of the Congos",
+"key": "thecongos|heartofthecongos",
+"an": "congos"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 47,
+"artist": "Al Green",
+"album": "Call Me",
+"key": "algreen|callme",
+"an": "algreen"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 48,
+"artist": "Miles Davis",
+"album": "Live/Evil",
+"key": null,
+"an": "milesdavis"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 49,
+"artist": "Marvin Gaye",
+"album": "What’s Going On",
+"key": "marvingaye|whatsgoingon",
+"an": "marvingaye"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 50,
+"artist": "Tim Buckley",
+"album": "Starsailor",
+"key": "timbuckley|starsailor",
+"an": "timbuckley"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 51,
+"artist": "Sex Pistols",
+"album": "Never Mind the Bollocks, Here’s the Sex Pistols",
+"key": "sexpistols|nevermindthebollocksheresthesexpistols",
+"an": "sexpistols"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 52,
+"artist": "Elvis Costello & the Attractions",
+"album": "This Year’s Model",
+"key": "elviscostello|thisyearsmodel",
+"an": "elviscostello"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 53,
+"artist": "Steve Reich",
+"album": "Music for 18 Musicians",
+"key": "stevereich|musicfor18musicians",
+"an": "stevereich"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 54,
+"artist": "Creedence Clearwater Revival",
+"album": "Cosmo’s Factory",
+"key": "creedenceclearwaterrevival|cosmosfactory",
+"an": "creedenceclearwaterrevival"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 55,
+"artist": "Nick Drake",
+"album": "Bryter Layter",
+"key": "nickdrake|bryterlayter",
+"an": "nickdrake"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 56,
+"artist": "Can",
+"album": "Future Days",
+"key": "can|futuredays",
+"an": "can"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 57,
+"artist": "Paul Simon",
+"album": "Paul Simon",
+"key": "paulsimon|paulsimon",
+"an": "paulsimon"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 58,
+"artist": "Miles Davis",
+"album": "A Tribute to Jack Johnson",
+"key": null,
+"an": "milesdavis"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 59,
+"artist": "Ramones",
+"album": "Rocket to Russia",
+"key": "ramones|rockettorussia",
+"an": "ramones"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 60,
+"artist": "John Lennon",
+"album": "Plastic Ono Band",
+"key": null,
+"an": "johnlennon"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 61,
+"artist": "The Beach Boys",
+"album": "Surf’s Up",
+"key": null,
+"an": "beachboys"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 62,
+"artist": "The Cars",
+"album": "The Cars",
+"key": "thecars|thecars",
+"an": "cars"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 63,
+"artist": "Cluster",
+"album": "Zuckerzeit",
+"key": "cluster|zuckerzeit",
+"an": "cluster"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 64,
+"artist": "Iggy Pop",
+"album": "Lust for Life",
+"key": null,
+"an": "iggypop"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 65,
+"artist": "Neil Young",
+"album": "On the Beach",
+"key": null,
+"an": "neilyoung"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 66,
+"artist": "Big Star",
+"album": "Third/Sister Lovers",
+"key": "bigstar|thirdsisterlovers",
+"an": "bigstar"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 67,
+"artist": "Pink Floyd",
+"album": "Meddle",
+"key": null,
+"an": "pinkfloyd"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 68,
+"artist": "Herbie Hancock",
+"album": "Head Hunters",
+"key": "herbiehancock|headhunters",
+"an": "herbiehancock"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 69,
+"artist": "Faust",
+"album": "IV",
+"key": null,
+"an": "faust"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 70,
+"artist": "Pink Floyd",
+"album": "The Dark Side of the Moon",
+"key": "pinkfloyd|thedarksideofthemoon",
+"an": "pinkfloyd"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 71,
+"artist": "James Brown",
+"album": "The Payback",
+"key": "jamesbrown|thepayback",
+"an": "jamesbrown"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 72,
+"artist": "King Crimson",
+"album": "Red",
+"key": "kingcrimson|red",
+"an": "kingcrimson"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 73,
+"artist": "Van Halen",
+"album": "Van Halen",
+"key": "vanhalen|vanhalen",
+"an": "vanhalen"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 74,
+"artist": "Leonard Cohen",
+"album": "Songs of Love and Hate",
+"key": "leonardcohen|songsofloveandhate",
+"an": "leonardcohen"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 75,
+"artist": "Led Zeppelin",
+"album": "Houses of the Holy",
+"key": null,
+"an": "ledzeppelin"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 76,
+"artist": "Blondie",
+"album": "Parallel Lines",
+"key": "blondie|parallellines",
+"an": "blondie"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 77,
+"artist": "David Bowie",
+"album": "Aladdin Sane",
+"key": null,
+"an": "davidbowie"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 78,
+"artist": "Fela Kuti / Africa '70",
+"album": "Expensive Shit",
+"key": "felakuti|expensiveshit",
+"an": "felakutiafrica70"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 79,
+"artist": "Randy Newman",
+"album": "Sail Away",
+"key": "randynewman|sailaway",
+"an": "randynewman"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 80,
+"artist": "David Bowie",
+"album": "Hunky Dory",
+"key": "davidbowie|hunkydory",
+"an": "davidbowie"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 81,
+"artist": "David Bowie",
+"album": "The Rise and Fall of Ziggy Stardust and the Spiders From Mars",
+"key": "davidbowie|theriseandfallofziggystardustandthespidersfrommars",
+"an": "davidbowie"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 82,
+"artist": "George Harrison",
+"album": "All Things Must Pass",
+"key": null,
+"an": "georgeharrison"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 83,
+"artist": "The Stooges",
+"album": "Raw Power",
+"key": "thestooges|rawpower",
+"an": "stooges"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 84,
+"artist": "Harry Nilsson",
+"album": "Nilsson Schmilsson",
+"key": "harrynilsson|nilssonschmilsson",
+"an": "harrynilsson"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 85,
+"artist": "Wire",
+"album": "154",
+"key": "wire|154",
+"an": "wire"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 86,
+"artist": "Joni Mitchell",
+"album": "Blue",
+"key": "jonimitchell|blue",
+"an": "jonimitchell"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 87,
+"artist": "Roxy Music",
+"album": "For Your Pleasure",
+"key": "roxymusic|foryourpleasure",
+"an": "roxymusic"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 88,
+"artist": "Giorgio Moroder",
+"album": "From Here to Eternity",
+"key": "giorgiomoroder|fromheretoeternity",
+"an": "giorgiomoroder"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 89,
+"artist": "Devo",
+"album": "Q: Are We Not Men? A: We Are Devo!",
+"key": "devo|qarewenotmenawearedevo",
+"an": "devo"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 90,
+"artist": "Fela Kuti / Africa '70",
+"album": "Zombie",
+"key": "felakuti|zombie",
+"an": "felakutiafrica70"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 91,
+"artist": "Throbbing Gristle",
+"album": "20 Jazz Funk Greats",
+"key": "throbbinggristle|20jazzfunkgreats",
+"an": "throbbinggristle"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 92,
+"artist": "Kraftwerk",
+"album": "The Man-Machine",
+"key": "kraftwerk|themanmachine",
+"an": "kraftwerk"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 93,
+"artist": "Jimi Hendrix",
+"album": "Band of Gypsys",
+"key": null,
+"an": "jimihendrixexperience"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 94,
+"artist": "King Crimson",
+"album": "Starless and Bible Black",
+"key": null,
+"an": "kingcrimson"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 95,
+"artist": "Led Zeppelin",
+"album": "Physical Graffiti",
+"key": "ledzeppelin|physicalgraffiti",
+"an": "ledzeppelin"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 96,
+"artist": "Iggy Pop",
+"album": "The Idiot",
+"key": null,
+"an": "iggypop"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 98,
+"artist": "Robert Wyatt",
+"album": "Rock Bottom",
+"key": "robertwyatt|rockbottom",
+"an": "robertwyatt"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 99,
+"artist": "Neil Young",
+"album": "After the Gold Rush",
+"key": "neilyoung|afterthegoldrush",
+"an": "neilyoung"
+},
+{
+"list": "Pitchfork 70s",
+"pos": 100,
+"artist": "Brian Eno",
+"album": "Before and After Science",
+"key": null,
+"an": "brianeno"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 1,
+"artist": "Prince and the Revolution",
+"album": "Purple Rain",
+"key": "prince|purplerain",
+"an": "prince"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 2,
+"artist": "Michael Jackson",
+"album": "Thriller",
+"key": "michaeljackson|thriller",
+"an": "michaeljackson"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 3,
+"artist": "N.W.A.",
+"album": "Straight Outta Compton",
+"key": "nwa|straightouttacompton",
+"an": "nwa"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 4,
+"artist": "Kate Bush",
+"album": "Hounds of Love",
+"key": "katebush|houndsoflove",
+"an": "katebush"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 5,
+"artist": "Talking Heads",
+"album": "Remain in Light",
+"key": "talkingheads|remaininlight",
+"an": "talkingheads"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 6,
+"artist": "Public Enemy",
+"album": "It Takes a Nation of Millions to Hold Us Back",
+"key": "publicenemy|ittakesanationofmillionstoholdusback",
+"an": "publicenemy"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 7,
+"artist": "Sonic Youth",
+"album": "Daydream Nation",
+"key": "sonicyouth|daydreamnation",
+"an": "sonicyouth"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 8,
+"artist": "Janet Jackson",
+"album": "Control",
+"key": "janetjackson|control",
+"an": "janetjackson"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 9,
+"artist": "The Cure",
+"album": "Disintegration",
+"key": "thecure|disintegration",
+"an": "cure"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 10,
+"artist": "Sade",
+"album": "Diamond Life",
+"key": "sade|diamondlife",
+"an": "sade"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 11,
+"artist": "Eric B. & Rakim",
+"album": "Paid in Full",
+"key": "ericbandrakim|paidinfull",
+"an": "ericbandrakim"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 12,
+"artist": "Joy Division",
+"album": "Closer",
+"key": "joydivision|closer",
+"an": "joydivision"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 13,
+"artist": "The Smiths",
+"album": "The Queen Is Dead",
+"key": "thesmiths|thequeenisdead",
+"an": "smiths"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 14,
+"artist": "Pixies",
+"album": "Doolittle",
+"key": "pixies|doolittle",
+"an": "pixies"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 15,
+"artist": "Beastie Boys",
+"album": "Paul’s Boutique",
+"key": "beastieboys|paulsboutique",
+"an": "beastieboys"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 16,
+"artist": "Madonna",
+"album": "Madonna",
+"key": null,
+"an": "madonna"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 17,
+"artist": "Prince",
+"album": "Sign o’ the Times",
+"key": "prince|signothetimes",
+"an": "prince"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 18,
+"artist": "Kraftwerk",
+"album": "Computer World",
+"key": null,
+"an": "kraftwerk"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 19,
+"artist": "New Order",
+"album": "Power, Corruption & Lies",
+"key": "neworder|powercorruptionandlies",
+"an": "neworder"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 20,
+"artist": "Boogie Down Productions",
+"album": "Criminal Minded",
+"key": "boogiedownproductions|criminalminded",
+"an": "boogiedownproductions"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 21,
+"artist": "De La Soul",
+"album": "3 Feet High and Rising",
+"key": "delasoul|3feethighandrising",
+"an": "delasoul"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 22,
+"artist": "Laurie Anderson",
+"album": "Big Science",
+"key": "laurieanderson|bigscience",
+"an": "laurieanderson"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 23,
+"artist": "Minor Threat",
+"album": "Complete Discography",
+"key": "minorthreat|completediscography",
+"an": "minorthreat"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 24,
+"artist": "Talk Talk",
+"album": "Spirit of Eden",
+"key": "talktalk|spiritofeden",
+"an": "talktalk"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 25,
+"artist": "Arthur Russell",
+"album": "World of Echo",
+"key": "arthurrussell|worldofecho",
+"an": "arthurrussell"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 26,
+"artist": "Prince",
+"album": "1999",
+"key": "prince|1999",
+"an": "prince"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 27,
+"artist": "Cocteau Twins",
+"album": "Treasure",
+"key": "cocteautwins|treasure",
+"an": "cocteautwins"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 28,
+"artist": "Bruce Springsteen",
+"album": "Nebraska",
+"key": "brucespringsteen|nebraska",
+"an": "brucespringsteen"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 29,
+"artist": "Eric B. & Rakim",
+"album": "Follow the Leader",
+"key": "ericbandrakim|followtheleader",
+"an": "ericbandrakim"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 30,
+"artist": "Janet Jackson",
+"album": "Rhythm Nation 1814",
+"key": "janetjackson|rhythmnation1814",
+"an": "janetjackson"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 31,
+"artist": "Slayer",
+"album": "Reign in Blood",
+"key": "slayer|reigninblood",
+"an": "slayer"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 32,
+"artist": "Pixies",
+"album": "Surfer Rosa",
+"key": "pixies|surferrosa",
+"an": "pixies"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 33,
+"artist": "Prince",
+"album": "Dirty Mind",
+"key": null,
+"an": "prince"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 34,
+"artist": "Leonard Cohen",
+"album": "I’m Your Man",
+"key": "leonardcohen|imyourman",
+"an": "leonardcohen"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 35,
+"artist": "The Replacements",
+"album": "Let It Be",
+"key": "thereplacements|letitbe",
+"an": "replacements"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 36,
+"artist": "Black Flag",
+"album": "Damaged",
+"key": "blackflag|damaged",
+"an": "blackflag"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 37,
+"artist": "Sade",
+"album": "Stronger Than Pride",
+"key": null,
+"an": "sade"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 38,
+"artist": "Run-D.M.C.",
+"album": "Raising Hell",
+"key": "rundmc|raisinghell",
+"an": "rundmc"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 39,
+"artist": "R.E.M.",
+"album": "Murmur",
+"key": "rem|murmur",
+"an": "rem"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 40,
+"artist": "The Jesus and Mary Chain",
+"album": "Psychocandy",
+"key": "thejesusandmarychain|psychocandy",
+"an": "jesusandmarychain"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 41,
+"artist": "Bad Brains",
+"album": "Bad Brains",
+"key": "badbrains|badbrains",
+"an": "badbrains"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 42,
+"artist": "Tom Waits",
+"album": "Rain Dogs",
+"key": "tomwaits|raindogs",
+"an": "tomwaits"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 43,
+"artist": "The Smiths",
+"album": "Hatful of Hollow",
+"key": null,
+"an": "smiths"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 44,
+"artist": "Sinéad O’Connor",
+"album": "The Lion and the Cobra",
+"key": "sineadoconnor|thelionandthecobra",
+"an": "sineadoconnor"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 45,
+"artist": "Fugazi",
+"album": "Fugazi",
+"key": null,
+"an": "fugazi"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 46,
+"artist": "Dinosaur Jr.",
+"album": "You’re Living All Over Me",
+"key": "dinosaurjr|yourelivingalloverme",
+"an": "dinosaurjr"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 47,
+"artist": "U2",
+"album": "The Joshua Tree",
+"key": "u2|thejoshuatree",
+"an": "u2"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 48,
+"artist": "Slick Rick",
+"album": "The Great Adventures of Slick Rick",
+"key": "slickrick|thegreatadventuresofslickrick",
+"an": "slickrick"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 49,
+"artist": "Paul Simon",
+"album": "Graceland",
+"key": "paulsimon|graceland",
+"an": "paulsimon"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 50,
+"artist": "ESG",
+"album": "Come Away With ESG",
+"key": "esg|comeawaywithesg",
+"an": "esg"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 51,
+"artist": "Sonic Youth",
+"album": "EVOL",
+"key": null,
+"an": "sonicyouth"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 52,
+"artist": "Minutemen",
+"album": "Double Nickels on the Dime",
+"key": "minutemen|doublenickelsonthedime",
+"an": "minutemen"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 53,
+"artist": "David Bowie",
+"album": "Scary Monsters (And Super Creeps)",
+"key": null,
+"an": "davidbowie"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 54,
+"artist": "The Replacements",
+"album": "Tim",
+"key": "thereplacements|tim",
+"an": "replacements"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 55,
+"artist": "Metallica",
+"album": "Master of Puppets",
+"key": "metallica|masterofpuppets",
+"an": "metallica"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 56,
+"artist": "Bruce Springsteen",
+"album": "Born in the U.S.A.",
+"key": "brucespringsteen|bornintheusa",
+"an": "brucespringsteen"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 57,
+"artist": "Galaxie 500",
+"album": "On Fire",
+"key": "galaxie500|onfire",
+"an": "galaxie500"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 58,
+"artist": "My Bloody Valentine",
+"album": "Isn’t Anything",
+"key": "mybloodyvalentine|isntanything",
+"an": "mybloodyvalentine"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 59,
+"artist": "Kate Bush",
+"album": "The Sensual World",
+"key": null,
+"an": "katebush"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 60,
+"artist": "EPMD",
+"album": "Strictly Business",
+"key": "epmd|strictlybusiness",
+"an": "epmd"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 61,
+"artist": "Talking Heads",
+"album": "Stop Making Sense",
+"key": null,
+"an": "talkingheads"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 62,
+"artist": "Glenn Branca",
+"album": "The Ascension",
+"key": null,
+"an": "glennbranca"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 63,
+"artist": "Nick Cave & the Bad Seeds",
+"album": "From Her to Eternity",
+"key": null,
+"an": "nickcaveandthebadseeds"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 64,
+"artist": "Grace Jones",
+"album": "Nightclubbing",
+"key": "gracejones|nightclubbing",
+"an": "gracejones"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 65,
+"artist": "Violent Femmes",
+"album": "Violent Femmes",
+"key": "violentfemmes|violentfemmes",
+"an": "violentfemmes"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 66,
+"artist": "Vangelis",
+"album": "Blade Runner (Music From the Original Soundtrack)",
+"key": "vangelis|bladerunner",
+"an": "vangelis"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 67,
+"artist": "Julee Cruise",
+"album": "Floating Into the Night",
+"key": "juleecruise|floatingintothenight",
+"an": "juleecruise"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 68,
+"artist": "Hüsker Dü",
+"album": "Zen Arcade",
+"key": "huskerdu|zenarcade",
+"an": "huskerdu"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 69,
+"artist": "Metallica",
+"album": "Ride the Lightning",
+"key": "metallica|ridethelightning",
+"an": "metallica"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 70,
+"artist": "Ultramagnetic MC’s",
+"album": "Critical Beatdown",
+"key": "ultramagneticmcs|criticalbeatdown",
+"an": "ultramagneticmcs"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 71,
+"artist": "Motörhead",
+"album": "Ace of Spades",
+"key": "motorhead|aceofspades",
+"an": "motorhead"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 72,
+"artist": "Michael Jackson",
+"album": "Bad",
+"key": "michaeljackson|bad",
+"an": "michaeljackson"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 73,
+"artist": "This Heat",
+"album": "Deceit",
+"key": "thisheat|deceit",
+"an": "thisheat"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 74,
+"artist": "Bob Marley & the Wailers",
+"album": "Uprising",
+"key": null,
+"an": "bobmarleyandthewailers"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 75,
+"artist": "Siouxsie and the Banshees",
+"album": "Juju",
+"key": "siouxsieandthebanshees|juju",
+"an": "siouxsieandthebanshees"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 76,
+"artist": "Nine Inch Nails",
+"album": "Pretty Hate Machine",
+"key": "nineinchnails|prettyhatemachine",
+"an": "nineinchnails"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 77,
+"artist": "Depeche Mode",
+"album": "Music for the Masses",
+"key": "depechemode|musicforthemasses",
+"an": "depechemode"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 78,
+"artist": "Madonna",
+"album": "Like a Prayer",
+"key": "madonna|likeaprayer",
+"an": "madonna"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 79,
+"artist": "The Fall",
+"album": "This Nation’s Saving Grace",
+"key": "thefall|thisnationssavinggrace",
+"an": "fall"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 80,
+"artist": "Manuel Göttsching",
+"album": "E2-E4",
+"key": "manuelgottsching|e2e4",
+"an": "manuelgottsching"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 81,
+"artist": "Brian Eno / David Byrne",
+"album": "My Life in the Bush of Ghosts",
+"key": null,
+"an": "brianenodavidbyrne"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 82,
+"artist": "Iron Maiden",
+"album": "The Number of the Beast",
+"key": "ironmaiden|thenumberofthebeast",
+"an": "ironmaiden"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 83,
+"artist": "Jungle Brothers",
+"album": "Straight Out the Jungle",
+"key": "junglebrothers|straightoutthejungle",
+"an": "junglebrothers"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 84,
+"artist": "Lucinda Williams",
+"album": "Lucinda Williams",
+"key": "lucindawilliams|lucindawilliams",
+"an": "lucindawilliams"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 85,
+"artist": "The Blue Nile",
+"album": "Hats",
+"key": "thebluenile|hats",
+"an": "bluenile"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 86,
+"artist": "Guns N’ Roses",
+"album": "Appetite for Destruction",
+"key": "gunsnroses|appetitefordestruction",
+"an": "gunsnroses"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 87,
+"artist": "Tears for Fears",
+"album": "Songs From the Big Chair",
+"key": "tearsforfears|songsfromthebigchair",
+"an": "tearsforfears"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 88,
+"artist": "The Stone Roses",
+"album": "The Stone Roses",
+"key": "thestoneroses|thestoneroses",
+"an": "stoneroses"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 89,
+"artist": "Cocteau Twins",
+"album": "Blue Bell Knoll",
+"key": null,
+"an": "cocteautwins"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 90,
+"artist": "R.E.M.",
+"album": "Reckoning",
+"key": null,
+"an": "rem"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 91,
+"artist": "George Michael",
+"album": "Faith",
+"key": "georgemichael|faith",
+"an": "georgemichael"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 92,
+"artist": "Fleetwood Mac",
+"album": "Tango in the Night",
+"key": null,
+"an": "fleetwoodmac"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 93,
+"artist": "Steve Reich",
+"album": "“Different Trains” / “Electric Counterpoint”",
+"key": "stevereich|differenttrains",
+"an": "stevereich"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 94,
+"artist": "Morbid Angel",
+"album": "Altars of Madness",
+"key": "morbidangel|altarsofmadness",
+"an": "morbidangel"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 95,
+"artist": "Brian Eno / Daniel Lanois / Roger Eno",
+"album": "Apollo: Atmospheres and Soundtracks",
+"key": "brianeno|apolloatmospheresandsoundtracks",
+"an": "brianenodaniellanoisrogereno"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 96,
+"artist": "Fela Kuti",
+"album": "Coffin for Head of State",
+"key": null,
+"an": "felakuti"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 97,
+"artist": "The Raincoats",
+"album": "Odyshape",
+"key": "theraincoats|odyshape",
+"an": "raincoats"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 98,
+"artist": "Nirvana",
+"album": "Bleach",
+"key": null,
+"an": "nirvana"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 99,
+"artist": "Kool G Rap / DJ Polo",
+"album": "Road to the Riches",
+"key": null,
+"an": "koolgrap"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 100,
+"artist": "Cyndi Lauper",
+"album": "She’s So Unusual",
+"key": "cyndilauper|shessounusual",
+"an": "cyndilauper"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 101,
+"artist": "Alice Coltrane",
+"album": "Turiya Sings",
+"key": null,
+"an": "alicecoltrane"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 102,
+"artist": "Wipers",
+"album": "Youth of America",
+"key": null,
+"an": "wipers"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 103,
+"artist": "Beastie Boys",
+"album": "Licensed to Ill",
+"key": "beastieboys|licensedtoill",
+"an": "beastieboys"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 104,
+"artist": "Public Image Ltd",
+"album": "Second Edition",
+"key": null,
+"an": "publicimageltd"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 105,
+"artist": "Boogie Down Productions",
+"album": "By All Means Necessary",
+"key": "boogiedownproductions|byallmeansnecessary",
+"an": "boogiedownproductions"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 106,
+"artist": "Laurie Spiegel",
+"album": "The Expanding Universe",
+"key": "lauriespiegel|theexpandinguniverse",
+"an": "lauriespiegel"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 107,
+"artist": "The Feelies",
+"album": "Crazy Rhythms",
+"key": null,
+"an": "feelies"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 108,
+"artist": "Young Marble Giants",
+"album": "Colossal Youth",
+"key": "youngmarblegiants|colossalyouth",
+"an": "youngmarblegiants"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 109,
+"artist": "The Cure",
+"album": "The Head on the Door",
+"key": null,
+"an": "cure"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 110,
+"artist": "X",
+"album": "Los Angeles",
+"key": "x|losangeles",
+"an": "x"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 111,
+"artist": "Roxy Music",
+"album": "Avalon",
+"key": "roxymusic|avalon",
+"an": "roxymusic"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 112,
+"artist": "New Order",
+"album": "Technique",
+"key": "neworder|technique",
+"an": "neworder"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 113,
+"artist": "Spacemen 3",
+"album": "Playing With Fire",
+"key": "spacemen3|playingwithfire",
+"an": "spacemen3"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 114,
+"artist": "INXS",
+"album": "Kick",
+"key": "inxs|kick",
+"an": "inxs"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 115,
+"artist": "Madonna",
+"album": "Like a Virgin",
+"key": null,
+"an": "madonna"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 116,
+"artist": "Misfits",
+"album": "Walk Among Us",
+"key": null,
+"an": "misfits"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 117,
+"artist": "Whitney Houston",
+"album": "Whitney Houston",
+"key": "whitneyhouston|whitneyhouston",
+"an": "whitneyhouston"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 118,
+"artist": "Philip Glass",
+"album": "Solo Piano",
+"key": null,
+"an": "philipglass"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 119,
+"artist": "Steely Dan",
+"album": "Gaucho",
+"key": null,
+"an": "steelydan"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 120,
+"artist": "Run-D.M.C.",
+"album": "Run-D.M.C.",
+"key": "rundmc|rundmc",
+"an": "rundmc"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 121,
+"artist": "Pretenders",
+"album": "Pretenders",
+"key": "thepretenders|pretenders",
+"an": "pretenders"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 122,
+"artist": "Beat Happening",
+"album": "Beat Happening",
+"key": null,
+"an": "beathappening"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 123,
+"artist": "The Go-Go’s",
+"album": "Beauty and the Beat",
+"key": "thegogos|beautyandthebeat",
+"an": "gogos"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 124,
+"artist": "Bruce Springsteen",
+"album": "Tunnel of Love",
+"key": null,
+"an": "brucespringsteen"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 125,
+"artist": "Peter Gabriel",
+"album": "Peter Gabriel",
+"key": null,
+"an": "petergabriel"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 126,
+"artist": "Pet Shop Boys",
+"album": "Actually",
+"key": "petshopboys|actually",
+"an": "petshopboys"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 127,
+"artist": "David Bowie",
+"album": "Let’s Dance",
+"key": null,
+"an": "davidbowie"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 128,
+"artist": "AC/DC",
+"album": "Back in Black",
+"key": "acdc|backinblack",
+"an": "acdc"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 129,
+"artist": "The D.O.C.",
+"album": "No One Can Do It Better",
+"key": null,
+"an": "doc"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 130,
+"artist": "Scientist",
+"album": "Scientist Rids the World of the Evil Curse of the Vampires",
+"key": "scientist|scientistridstheworldoftheevilcurseofthevampires",
+"an": "scientist"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 131,
+"artist": "Echo & the Bunnymen",
+"album": "Ocean Rain",
+"key": "echoandthebunnymen|oceanrain",
+"an": "echoandthebunnymen"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 132,
+"artist": "Prefab Sprout",
+"album": "Steve McQueen",
+"key": "prefabsprout|stevemcqueen",
+"an": "prefabsprout"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 133,
+"artist": "XTC",
+"album": "Skylarking",
+"key": "xtc|skylarking",
+"an": "xtc"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 134,
+"artist": "Jane’s Addiction",
+"album": "Nothing’s Shocking",
+"key": "janesaddiction|nothingsshocking",
+"an": "janesaddiction"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 135,
+"artist": "Big Black",
+"album": "Songs About Fucking",
+"key": "bigblack|songsaboutfucking",
+"an": "bigblack"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 136,
+"artist": "Neneh Cherry",
+"album": "Raw Like Sushi",
+"key": "nenehcherry|rawlikesushi",
+"an": "nenehcherry"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 137,
+"artist": "Horace Andy",
+"album": "Dance Hall Style",
+"key": "horaceandy|dancehallstyle",
+"an": "horaceandy"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 138,
+"artist": "Big Daddy Kane",
+"album": "Long Live the Kane",
+"key": "bigdaddykane|longlivethekane",
+"an": "bigdaddykane"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 139,
+"artist": "The Durutti Column",
+"album": "Vini Reilly",
+"key": null,
+"an": "durutticolumn"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 140,
+"artist": "3rd Bass",
+"album": "The Cactus Album",
+"key": null,
+"an": "3rdbass"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 141,
+"artist": "Celtic Frost",
+"album": "To Mega Therion",
+"key": "celticfrost|tomegatherion",
+"an": "celticfrost"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 142,
+"artist": "Midori Takada",
+"album": "Through the Looking Glass",
+"key": "midoritakada|throughthelookingglass",
+"an": "midoritakada"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 143,
+"artist": "Descendents",
+"album": "Milo Goes to College",
+"key": "descendents|milogoestocollege",
+"an": "descendents"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 144,
+"artist": "The Clash",
+"album": "Sandinista!",
+"key": "theclash|sandinista",
+"an": "clash"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 145,
+"artist": "Daniel Johnston",
+"album": "Hi, How Are You: The Unfinished Album",
+"key": null,
+"an": "danieljohnston"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 146,
+"artist": "Geto Boys",
+"album": "Grip It! On That Other Level",
+"key": null,
+"an": "getoboys"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 147,
+"artist": "Virginia Astley",
+"album": "In the Gardens Where We Feel Secure",
+"key": null,
+"an": "virginiaastley"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 148,
+"artist": "Rites of Spring",
+"album": "Rites of Spring",
+"key": "ritesofspring|ritesofspring",
+"an": "ritesofspring"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 149,
+"artist": "Anita Baker",
+"album": "Rapture",
+"key": "anitabaker|rapture",
+"an": "anitabaker"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 150,
+"artist": "La Monte Young",
+"album": "The Well-Tuned Piano",
+"key": "lamonteyoung|thewelltunedpiano",
+"an": "lamonteyoung"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 151,
+"artist": "The Clean",
+"album": "Compilation",
+"key": null,
+"an": "clean"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 152,
+"artist": "Meat Puppets",
+"album": "II",
+"key": null,
+"an": "meatpuppets"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 153,
+"artist": "Meredith Monk",
+"album": "Dolmen Music",
+"key": "meredithmonk|dolmenmusic",
+"an": "meredithmonk"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 154,
+"artist": "LL Cool J",
+"album": "Radio",
+"key": "llcoolj|radio",
+"an": "llcoolj"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 155,
+"artist": "Elvis Costello & the Attractions",
+"album": "Imperial Bedroom",
+"key": "elviscostello|imperialbedroom",
+"an": "elviscostello"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 156,
+"artist": "Stevie Wonder",
+"album": "Hotter Than July",
+"key": null,
+"an": "steviewonder"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 157,
+"artist": "MC Lyte",
+"album": "Lyte as a Rock",
+"key": "mclyte|lyteasarock",
+"an": "mclyte"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 158,
+"artist": "Judas Priest",
+"album": "British Steel",
+"key": "judaspriest|britishsteel",
+"an": "judaspriest"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 159,
+"artist": "Various Artists",
+"album": "The Indestructible Beat of Soweto",
+"key": null,
+"an": "variousartists"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 160,
+"artist": "Mr. Fingers",
+"album": "Ammnesia",
+"key": "mrfingers|ammnesia",
+"an": "mrfingers"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 161,
+"artist": "Richard and Linda Thompson",
+"album": "Shoot Out the Lights",
+"key": "richardandlindathompson|shootoutthelights",
+"an": "richardandlindathompson"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 162,
+"artist": "King Sunny Adé & His African Beats",
+"album": "Syncro System",
+"key": null,
+"an": "kingsunnyadeandhisafricanbeats"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 163,
+"artist": "Ryuichi Sakamoto",
+"album": "Merry Christmas, Mr. Lawrence",
+"key": null,
+"an": "ryuichisakamoto"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 164,
+"artist": "Pauline Oliveros / Stuart Dempster / Panaiotis",
+"album": "Deep Listening",
+"key": "paulineoliveros|deeplistening",
+"an": "paulineoliverosstuartdempsterpanaiotis"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 165,
+"artist": "Swell Maps",
+"album": "Jane From Occupied Europe",
+"key": null,
+"an": "swellmaps"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 166,
+"artist": "Ice-T",
+"album": "Rhyme Pays",
+"key": null,
+"an": "icet"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 167,
+"artist": "Au Pairs",
+"album": "Playing With a Different Sex",
+"key": "aupairs|playingwithadifferentsex",
+"an": "aupairs"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 168,
+"artist": "Nurse With Wound",
+"album": "Soliloquy for Lilith",
+"key": null,
+"an": "nursewithwound"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 169,
+"artist": "The Faith / Void",
+"album": "The Faith/Void",
+"key": null,
+"an": "faithvoid"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 170,
+"artist": "Yellowman",
+"album": "Mister Yellowman",
+"key": "yellowman|misteryellowman",
+"an": "yellowman"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 171,
+"artist": "Scritti Politti",
+"album": "Cupid & Psyche 85",
+"key": null,
+"an": "scrittipolitti"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 172,
+"artist": "Duran Duran",
+"album": "Rio",
+"key": "duranduran|rio",
+"an": "duranduran"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 173,
+"artist": "Tina Turner",
+"album": "Private Dancer",
+"key": "tinaturner|privatedancer",
+"an": "tinaturner"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 174,
+"artist": "Ornette Coleman",
+"album": "In All Languages",
+"key": null,
+"an": "ornettecoleman"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 175,
+"artist": "Godflesh",
+"album": "Streetcleaner",
+"key": "godflesh|streetcleaner",
+"an": "godflesh"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 176,
+"artist": "Psychic TV",
+"album": "Dreams Less Sweet",
+"key": null,
+"an": "psychictv"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 177,
+"artist": "Queen Latifah",
+"album": "All Hail the Queen",
+"key": "queenlatifah|allhailthequeen",
+"an": "queenlatifah"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 178,
+"artist": "Joe Jackson",
+"album": "Night and Day",
+"key": null,
+"an": "joejackson"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 179,
+"artist": "LiLiPUT",
+"album": "LiLiPUT",
+"key": "liliput|liliput",
+"an": "liliput"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 180,
+"artist": "808 State",
+"album": "90",
+"key": null,
+"an": "808state"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 181,
+"artist": "Nuno Canavarro",
+"album": "Plux Quba",
+"key": null,
+"an": "nunocanavarro"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 182,
+"artist": "ABBA",
+"album": "The Visitors",
+"key": "abba|thevisitors",
+"an": "abba"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 183,
+"artist": "The B-52’s",
+"album": "Wild Planet",
+"key": "theb52s|wildplanet",
+"an": "b52s"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 184,
+"artist": "Change",
+"album": "The Glow of Love",
+"key": "change|theglowoflove",
+"an": "change"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 185,
+"artist": "Too $hort",
+"album": "Life Is... Too $hort",
+"key": null,
+"an": "tooshort"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 186,
+"artist": "Paul McCartney",
+"album": "McCartney II",
+"key": null,
+"an": "paulmccartney"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 187,
+"artist": "Tom Tom Club",
+"album": "Tom Tom Club",
+"key": "tomtomclub|tomtomclub",
+"an": "tomtomclub"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 188,
+"artist": "Yoko Ono",
+"album": "Season of Glass",
+"key": null,
+"an": "yokoono"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 189,
+"artist": "Butthole Surfers",
+"album": "Locust Abortion Technician",
+"key": "buttholesurfers|locustabortiontechnician",
+"an": "buttholesurfers"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 190,
+"artist": "Ini Kamoze",
+"album": "Ini Kamoze",
+"key": "inikamoze|inikamoze",
+"an": "inikamoze"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 191,
+"artist": "Bronski Beat",
+"album": "The Age of Consent",
+"key": null,
+"an": "bronskibeat"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 192,
+"artist": "Salt-N-Pepa",
+"album": "Hot, Cool & Vicious",
+"key": "saltnpepa|hotcoolandvicious",
+"an": "saltnpepa"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 193,
+"artist": "Flipper",
+"album": "Generic Album - Flipper",
+"key": null,
+"an": "flipper"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 194,
+"artist": "Patrice Rushen",
+"album": "Straight From the Heart",
+"key": "patricerushen|straightfromtheheart",
+"an": "patricerushen"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 195,
+"artist": "Cecil Taylor",
+"album": "For Olim",
+"key": null,
+"an": "ceciltaylor"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 196,
+"artist": "Virgo",
+"album": "Virgo",
+"key": null,
+"an": "virgo"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 197,
+"artist": "Whodini",
+"album": "Escape",
+"key": "whodini|escape",
+"an": "whodini"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 198,
+"artist": "Mercyful Fate",
+"album": "Don’t Break the Oath",
+"key": "mercyfulfate|dontbreaktheoath",
+"an": "mercyfulfate"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 199,
+"artist": "Tenor Saw",
+"album": "Fever",
+"key": "tenorsaw|fever",
+"an": "tenorsaw"
+},
+{
+"list": "Pitchfork 80s",
+"pos": 200,
+"artist": "Malcolm McLaren",
+"album": "Duck Rock",
+"key": null,
+"an": "malcolmmclaren"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 1,
+"artist": "Radiohead",
+"album": "OK Computer",
+"key": "radiohead|okcomputer",
+"an": "radiohead"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 2,
+"artist": "My Bloody Valentine",
+"album": "Loveless",
+"key": "mybloodyvalentine|loveless",
+"an": "mybloodyvalentine"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 3,
+"artist": "The Flaming Lips",
+"album": "The Soft Bulletin",
+"key": "theflaminglips|thesoftbulletin",
+"an": "flaminglips"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 4,
+"artist": "Neutral Milk Hotel",
+"album": "In the Aeroplane Over the Sea",
+"key": "neutralmilkhotel|intheaeroplaneoverthesea",
+"an": "neutralmilkhotel"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 5,
+"artist": "Pavement",
+"album": "Slanted & Enchanted",
+"key": "pavement|slantedandenchanted",
+"an": "pavement"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 6,
+"artist": "Nirvana",
+"album": "Nevermind",
+"key": "nirvana|nevermind",
+"an": "nirvana"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 7,
+"artist": "DJ Shadow",
+"album": "...Endtroducing",
+"key": "djshadow|endtroducing",
+"an": "djshadow"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 8,
+"artist": "Pavement",
+"album": "Crooked Rain, Crooked Rain",
+"key": "pavement|crookedraincrookedrain",
+"an": "pavement"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 10,
+"artist": "Guided by Voices",
+"album": "Bee Thousand",
+"key": "guidedbyvoices|beethousand",
+"an": "guidedbyvoices"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 11,
+"artist": "Talk Talk",
+"album": "Laughing Stock",
+"key": "talktalk|laughingstock",
+"an": "talktalk"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 12,
+"artist": "Slint",
+"album": "Spiderland",
+"key": "slint|spiderland",
+"an": "slint"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 13,
+"artist": "Nirvana",
+"album": "In Utero",
+"key": "nirvana|inutero",
+"an": "nirvana"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 14,
+"artist": "Belle & Sebastian",
+"album": "If You're Feeling Sinister",
+"key": "belleandsebastian|ifyourefeelingsinister",
+"an": "belleandsebastian"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 15,
+"artist": "Radiohead",
+"album": "The Bends",
+"key": null,
+"an": "radiohead"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 16,
+"artist": "The Dismemberment Plan",
+"album": "Emergency & I",
+"key": null,
+"an": "dismembermentplan"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 17,
+"artist": "Public Enemy",
+"album": "Fear of a Black Planet",
+"key": "publicenemy|fearofablackplanet",
+"an": "publicenemy"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 18,
+"artist": "Smashing Pumpkins",
+"album": "Siamese Dream",
+"key": "smashingpumpkins|siamesedream",
+"an": "smashingpumpkins"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 19,
+"artist": "Beck",
+"album": "Odelay",
+"key": "beck|odelay",
+"an": "beck"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 20,
+"artist": "Björk",
+"album": "Post",
+"key": "bjork|post",
+"an": "bjork"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 21,
+"artist": "Björk",
+"album": "Homogenic",
+"key": "bjork|homogenic",
+"an": "bjork"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 22,
+"artist": "Built to Spill",
+"album": "Perfect from Now On",
+"key": "builttospill|perfectfromnowon",
+"an": "builttospill"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 23,
+"artist": "The Beta Band",
+"album": "The Three EPs",
+"key": null,
+"an": "betaband"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 24,
+"artist": "Built to Spill",
+"album": "There's Nothing Wrong With Love",
+"key": "builttospill|theresnothingwrongwithlove",
+"an": "builttospill"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 25,
+"artist": "Yo La Tengo",
+"album": "I Can Hear the Heart Beating as One",
+"key": "yolatengo|icanheartheheartbeatingasone",
+"an": "yolatengo"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 26,
+"artist": "Weezer",
+"album": "Weezer",
+"key": "weezer|weezer",
+"an": "weezer"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 27,
+"artist": "Guided by Voices",
+"album": "Alien Lanes",
+"key": "guidedbyvoices|alienlanes",
+"an": "guidedbyvoices"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 28,
+"artist": "Pixies",
+"album": "Bossanova",
+"key": "pixies|bossanova",
+"an": "pixies"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 29,
+"artist": "Modest Mouse",
+"album": "The Lonesome Crowded West",
+"key": "modestmouse|thelonesomecrowdedwest",
+"an": "modestmouse"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 30,
+"artist": "Liz Phair",
+"album": "Exile in Guyville",
+"key": "lizphair|exileinguyville",
+"an": "lizphair"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 31,
+"artist": "Wilco",
+"album": "Summerteeth",
+"key": null,
+"an": "wilco"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 32,
+"artist": "The Notorious B.I.G.",
+"album": "Ready to Die",
+"key": "thenotoriousbig|readytodie",
+"an": "notoriousbig"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 33,
+"artist": "Nas",
+"album": "Illmatic",
+"key": "nas|illmatic",
+"an": "nas"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 34,
+"artist": "Beastie Boys",
+"album": "Check Your Head",
+"key": "beastieboys|checkyourhead",
+"an": "beastieboys"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 35,
+"artist": "Boards of Canada",
+"album": "Music Has the Right to Children",
+"key": "boardsofcanada|musichastherighttochildren",
+"an": "boardsofcanada"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 36,
+"artist": "Wu-Tang Clan",
+"album": "Enter the Wu-Tang (36 Chambers)",
+"key": "wutangclan|enterthewutang36chambers",
+"an": "wutangclan"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 37,
+"artist": "Magnetic Fields",
+"album": "69 Love Songs",
+"key": "magneticfields|69lovesongs",
+"an": "magneticfields"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 38,
+"artist": "The Jesus Lizard",
+"album": "Goat",
+"key": "thejesuslizard|goat",
+"an": "jesuslizard"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 39,
+"artist": "Olivia Tremor Control",
+"album": "Dusk at Cubist Castle",
+"key": null,
+"an": "oliviatremorcontrol"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 40,
+"artist": "Aphex Twin",
+"album": "The Richard D. James Album",
+"key": "aphextwin|richarddjamesalbum",
+"an": "aphextwin"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 41,
+"artist": "Yo La Tengo",
+"album": "Painful",
+"key": "yolatengo|painful",
+"an": "yolatengo"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 42,
+"artist": "Fugazi",
+"album": "Red Medicine",
+"key": null,
+"an": "fugazi"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 43,
+"artist": "R.E.M.",
+"album": "Automatic for the People",
+"key": "rem|automaticforthepeople",
+"an": "rem"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 44,
+"artist": "Boredoms",
+"album": "Super Ae",
+"key": null,
+"an": "boredoms"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 45,
+"artist": "Godspeed You! Black Emperor",
+"album": "F# A# Infinity",
+"key": null,
+"an": "godspeedyoublackemperor"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 46,
+"artist": "Air",
+"album": "Moon Safari",
+"key": "air|moonsafari",
+"an": "air"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 47,
+"artist": "Oval",
+"album": "94diskont",
+"key": null,
+"an": "oval"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 48,
+"artist": "Portishead",
+"album": "Dummy",
+"key": "portishead|dummy",
+"an": "portishead"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 49,
+"artist": "Tom Waits",
+"album": "Bone Machine",
+"key": null,
+"an": "tomwaits"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 50,
+"artist": "Outkast",
+"album": "Aquemini",
+"key": "outkast|aquemini",
+"an": "outkast"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 51,
+"artist": "Stereolab",
+"album": "Emperor Tomato Ketchup",
+"key": "stereolab|emperortomatoketchup",
+"an": "stereolab"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 52,
+"artist": "PJ Harvey",
+"album": "Rid of Me",
+"key": "pjharvey|ridofme",
+"an": "pjharvey"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 53,
+"artist": "Weezer",
+"album": "Pinkerton",
+"key": "weezer|pinkerton",
+"an": "weezer"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 54,
+"artist": "Blur",
+"album": "Parklife",
+"key": "blur|parklife",
+"an": "blur"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 55,
+"artist": "Spiritualized",
+"album": "Ladies and Gentlemen, We Are Floating in Space",
+"key": "spiritualized|ladiesandgentlemenwearefloatinginspace",
+"an": "spiritualized"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 56,
+"artist": "A Tribe Called Quest",
+"album": "The Low-End Theory",
+"key": "atribecalledquest|thelowendtheory",
+"an": "atribecalledquest"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 57,
+"artist": "Brainiac",
+"album": "Bonsai Superstar",
+"key": null,
+"an": "brainiac"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 58,
+"artist": "The Jesus Lizard",
+"album": "Liar",
+"key": "thejesuslizard|liar",
+"an": "jesuslizard"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 59,
+"artist": "Elliott Smith",
+"album": "Either/Or",
+"key": "elliottsmith|eitheror",
+"an": "elliottsmith"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 60,
+"artist": "Palace Music",
+"album": "Viva Last Blues",
+"key": null,
+"an": "willoldham"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 61,
+"artist": "Pulp",
+"album": "Different Class",
+"key": "pulp|differentclass",
+"an": "pulp"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 62,
+"artist": "Aphex Twin",
+"album": "Selected Ambient Works, Vol. II",
+"key": null,
+"an": "aphextwin"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 63,
+"artist": "De La Soul",
+"album": "De La Soul Is Dead",
+"key": "delasoul|delasoulisdead",
+"an": "delasoul"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 64,
+"artist": "The Breeders",
+"album": "Last Splash",
+"key": "thebreeders|lastsplash",
+"an": "breeders"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 65,
+"artist": "Daft Punk",
+"album": "Homework",
+"key": "daftpunk|homework",
+"an": "daftpunk"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 66,
+"artist": "Tricky",
+"album": "Maxinquaye",
+"key": "tricky|maxinquaye",
+"an": "tricky"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 67,
+"artist": "Mouse on Mars",
+"album": "Iaora Tahiti",
+"key": null,
+"an": "mouseonmars"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 68,
+"artist": "Elliott Smith",
+"album": "XO",
+"key": "elliottsmith|xo",
+"an": "elliottsmith"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 69,
+"artist": "Jeff Buckley",
+"album": "Grace",
+"key": "jeffbuckley|grace",
+"an": "jeffbuckley"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 70,
+"artist": "Jawbox",
+"album": "For Your Own Special Sweetheart",
+"key": null,
+"an": "jawbox"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 71,
+"artist": "Dr. Octagon",
+"album": "Octagonecologyst",
+"key": null,
+"an": "droctagon"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 72,
+"artist": "Silver Jews",
+"album": "American Water",
+"key": "silverjews|americanwater",
+"an": "silverjews"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 73,
+"artist": "Brainiac",
+"album": "Hissing Prigs in Static Couture",
+"key": null,
+"an": "brainiac"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 74,
+"artist": "Ride",
+"album": "Nowhere",
+"key": "ride|nowhere",
+"an": "ride"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 75,
+"artist": "A Tribe Called Quest",
+"album": "Midnight Marauders",
+"key": "atribecalledquest|midnightmarauders",
+"an": "atribecalledquest"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 76,
+"artist": "Mercury Rev",
+"album": "Deserter's Songs",
+"key": "mercuryrev|deserterssongs",
+"an": "mercuryrev"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 77,
+"artist": "Primal Scream",
+"album": "Screamadelica",
+"key": "primalscream|screamadelica",
+"an": "primalscream"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 78,
+"artist": "Stereolab",
+"album": "Mars Audiac Quintet",
+"key": null,
+"an": "stereolab"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 79,
+"artist": "Dr. Dre",
+"album": "The Chronic",
+"key": "drdre|thechronic",
+"an": "drdre"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 80,
+"artist": "The Pharcyde",
+"album": "Bizarre Ride II The Pharcyde",
+"key": "thepharcyde|bizarrerideiithepharcyde",
+"an": "pharcyde"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 81,
+"artist": "The Breeders",
+"album": "Pod",
+"key": "thebreeders|pod",
+"an": "breeders"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 82,
+"artist": "Sonic Youth",
+"album": "Goo",
+"key": "sonicyouth|goo",
+"an": "sonicyouth"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 83,
+"artist": "Pixies",
+"album": "Trompe le Monde",
+"key": null,
+"an": "pixies"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 84,
+"artist": "Company Flow",
+"album": "Funcrusher Plus",
+"key": "companyflow|funcrusherplus",
+"an": "companyflow"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 85,
+"artist": "Massive Attack",
+"album": "Blue Lines",
+"key": "massiveattack|bluelines",
+"an": "massiveattack"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 86,
+"artist": "Destroyer",
+"album": "City of Daughters",
+"key": null,
+"an": "destroyer"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 87,
+"artist": "GZA / Genius",
+"album": "Liquid Swords",
+"key": "gza|liquidswords",
+"an": "gza"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 88,
+"artist": "Wilco",
+"album": "Being There",
+"key": "wilco|beingthere",
+"an": "wilco"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 89,
+"artist": "Squarepusher",
+"album": "Music Is Rotted One Note",
+"key": null,
+"an": "squarepusher"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 90,
+"artist": "Cocteau Twins",
+"album": "Heaven or Las Vegas",
+"key": "cocteautwins|heavenorlasvegas",
+"an": "cocteautwins"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 91,
+"artist": "Tortoise",
+"album": "TNT",
+"key": "tortoise|tnt",
+"an": "tortoise"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 92,
+"artist": "Scott Walker",
+"album": "Tilt",
+"key": null,
+"an": "scottwalker"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 93,
+"artist": "Bob Dylan",
+"album": "Time Out of Mind",
+"key": null,
+"an": "bobdylan"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 94,
+"artist": "Frank Black",
+"album": "Teenager of the Year",
+"key": null,
+"an": "frankblack"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 95,
+"artist": "Massive Attack",
+"album": "Mezzanine",
+"key": "massiveattack|mezzanine",
+"an": "massiveattack"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 96,
+"artist": "Herbert",
+"album": "Around the House",
+"key": "matthewherbert|aroundthehouse",
+"an": "herbert"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 97,
+"artist": "Mogwai",
+"album": "Young Team",
+"key": "mogwai|youngteam",
+"an": "mogwai"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 98,
+"artist": "KMD",
+"album": "Mr. Hood",
+"key": null,
+"an": "kmd"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 99,
+"artist": "Raekwon",
+"album": "Only Built 4 Cuban Linx...",
+"key": "raekwon|onlybuilt4cubanlinx",
+"an": "raekwon"
+},
+{
+"list": "Pitchfork 90s",
+"pos": 100,
+"artist": "The Orb",
+"album": "The Orb's Adventures Beyond the Ultraworld",
+"key": "theorb|theorbsadventuresbeyondtheultraworld",
+"an": "orb"
+}
+]

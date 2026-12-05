@@ -1,4 +1,15042 @@
 {
+"charts": {
+"lists": [
+{
+"id": "RS500",
+"name": "Rolling Stone, 500 Greatest Albums of All Time (2020)",
+"n": 494
+},
+{
+"id": "Pitchfork 60s",
+"name": "Pitchfork, 200 Best Albums of the 1960s",
+"n": 200
+},
+{
+"id": "Pitchfork 70s",
+"name": "Pitchfork, Top 100 Albums of the 1970s",
+"n": 99
+},
+{
+"id": "Pitchfork 80s",
+"name": "Pitchfork, 200 Best Albums of the 1980s",
+"n": 200
+},
+{
+"id": "Pitchfork 90s",
+"name": "Pitchfork, Top 100 Albums of the 1990s",
+"n": 99
+},
+{
+"id": "Pitchfork 10s",
+"name": "Pitchfork, 200 Best Albums of the 2010s",
+"n": 199
+}
+],
+"albums": [
+{
+"t": "Pet Sounds",
+"ar": "The Beach Boys",
+"ranks": [
+[
+"RS500",
+2
+],
+[
+"Pitchfork 60s",
+2
+]
+],
+"a": "the-beach-boys",
+"y": 1966,
+"m": 2.0,
+"r": 1
+},
+{
+"t": "The Soft Bulletin",
+"ar": "The Flaming Lips",
+"ranks": [
+[
+"Pitchfork 90s",
+3
+]
+],
+"a": "the-flaming-lips",
+"y": 1999,
+"m": 3.0,
+"r": 2
+},
+{
+"t": "Songs in the Key of Life",
+"ar": "Stevie Wonder",
+"ranks": [
+[
+"RS500",
+4
+]
+],
+"a": "stevie-wonder",
+"y": 1976,
+"m": 4.0,
+"r": 3
+},
+{
+"t": "Purple Rain",
+"ar": "Prince",
+"ranks": [
+[
+"Pitchfork 80s",
+1
+],
+[
+"RS500",
+8
+]
+],
+"a": "prince",
+"y": 1984,
+"m": 4.5,
+"r": 4
+},
+{
+"t": "Nevermind",
+"ar": "Nirvana",
+"ranks": [
+[
+"RS500",
+6
+],
+[
+"Pitchfork 90s",
+6
+]
+],
+"a": "nirvana",
+"y": 1991,
+"m": 6.0,
+"r": 5
+},
+{
+"t": "Thriller",
+"ar": "Michael Jackson",
+"ranks": [
+[
+"Pitchfork 80s",
+2
+],
+[
+"RS500",
+12
+]
+],
+"a": "michael-jackson",
+"y": 1982,
+"m": 7.0,
+"r": 6
+},
+{
+"t": "Blood on the Tracks",
+"ar": "Bob Dylan",
+"ranks": [
+[
+"Pitchfork 70s",
+5
+],
+[
+"RS500",
+9
+]
+],
+"a": "bob-dylan",
+"y": 1975,
+"m": 7.0,
+"r": 7
+},
+{
+"t": "London Calling",
+"ar": "The Clash",
+"ranks": [
+[
+"Pitchfork 70s",
+2
+],
+[
+"RS500",
+16
+]
+],
+"a": "the-clash",
+"y": 1979,
+"m": 9.0,
+"r": 8
+},
+{
+"t": "In a Silent Way",
+"ar": "Miles Davis",
+"ranks": [
+[
+"Pitchfork 60s",
+9
+]
+],
+"m": 9.0,
+"r": 9
+},
+{
+"t": "My Beautiful Dark Twisted Fantasy",
+"ar": "Kanye West",
+"ranks": [
+[
+"Pitchfork 10s",
+2
+],
+[
+"RS500",
+17
+]
+],
+"a": "kanye-west",
+"y": 2010,
+"m": 9.5,
+"r": 10
+},
+{
+"t": "Revolver",
+"ar": "The Beatles",
+"ranks": [
+[
+"Pitchfork 60s",
+8
+],
+[
+"RS500",
+11
+]
+],
+"a": "the-beatles",
+"y": 1966,
+"m": 9.5,
+"r": 11
+},
+{
+"t": "The Miseducation of Lauryn Hill",
+"ar": "Lauryn Hill",
+"ranks": [
+[
+"RS500",
+10
+]
+],
+"a": "lauryn-hill",
+"y": 1998,
+"m": 10.0,
+"r": 12
+},
+{
+"t": "Bee Thousand",
+"ar": "Guided by Voices",
+"ranks": [
+[
+"Pitchfork 90s",
+10
+]
+],
+"a": "guided-by-voices",
+"y": 1994,
+"m": 10.0,
+"r": 12
+},
+{
+"t": "Abbey Road",
+"ar": "The Beatles",
+"ranks": [
+[
+"RS500",
+5
+],
+[
+"Pitchfork 60s",
+16
+]
+],
+"a": "the-beatles",
+"y": 1969,
+"m": 10.5,
+"r": 14
+},
+{
+"t": "It Takes a Nation of Millions to Hold Us Back",
+"ar": "Public Enemy",
+"ranks": [
+[
+"Pitchfork 80s",
+6
+],
+[
+"RS500",
+15
+]
+],
+"a": "public-enemy",
+"y": 1988,
+"m": 10.5,
+"r": 15
+},
+{
+"t": "Art Angels",
+"ar": "Grimes",
+"ranks": [
+[
+"Pitchfork 10s",
+11
+]
+],
+"a": "grimes",
+"y": 2015,
+"m": 11.0,
+"r": 16
+},
+{
+"t": "Laughing Stock",
+"ar": "Talk Talk",
+"ranks": [
+[
+"Pitchfork 90s",
+11
+]
+],
+"a": "talk-talk",
+"y": 1991,
+"m": 11.0,
+"r": 16
+},
+{
+"t": "To Pimp a Butterfly",
+"ar": "Kendrick Lamar",
+"ranks": [
+[
+"Pitchfork 10s",
+4
+],
+[
+"RS500",
+19
+]
+],
+"a": "kendrick-lamar",
+"y": 2015,
+"m": 11.5,
+"r": 18
+},
+{
+"t": "I Never Loved a Man the Way I Love You",
+"ar": "Aretha Franklin",
+"ranks": [
+[
+"Pitchfork 60s",
+10
+],
+[
+"RS500",
+13
+]
+],
+"a": "aretha-franklin",
+"y": 1967,
+"m": 11.5,
+"r": 19
+},
+{
+"t": "The Velvet Underground & Nico",
+"ar": "The Velvet Underground",
+"ranks": [
+[
+"Pitchfork 60s",
+1
+],
+[
+"RS500",
+23
+]
+],
+"a": "the-velvet-underground",
+"y": 1967,
+"m": 12.0,
+"r": 20
+},
+{
+"t": "Spiderland",
+"ar": "Slint",
+"ranks": [
+[
+"Pitchfork 90s",
+12
+]
+],
+"a": "slint",
+"y": 1991,
+"m": 12.0,
+"r": 21
+},
+{
+"t": "Exile on Main St.",
+"ar": "The Rolling Stones",
+"ranks": [
+[
+"Pitchfork 70s",
+11
+],
+[
+"RS500",
+14
+]
+],
+"a": "the-rolling-stones",
+"y": 1972,
+"m": 12.5,
+"r": 22
+},
+{
+"t": "Out to Lunch!",
+"ar": "Eric Dolphy",
+"ranks": [
+[
+"Pitchfork 60s",
+15
+]
+],
+"a": "eric-dolphy",
+"y": 1964,
+"m": 15.0,
+"r": 23
+},
+{
+"t": "Highway 61 Revisited",
+"ar": "Bob Dylan",
+"ranks": [
+[
+"Pitchfork 60s",
+14
+],
+[
+"RS500",
+18
+]
+],
+"a": "bob-dylan",
+"y": 1965,
+"m": 16.0,
+"r": 24
+},
+{
+"t": "Have One on Me",
+"ar": "Joanna Newsom",
+"ranks": [
+[
+"Pitchfork 10s",
+16
+]
+],
+"a": "joanna-newsom",
+"y": 2010,
+"m": 16.0,
+"r": 25
+},
+{
+"t": "Madonna",
+"ar": "Madonna",
+"ranks": [
+[
+"Pitchfork 80s",
+16
+]
+],
+"m": 16.0,
+"r": 25
+},
+{
+"t": "Emergency & I",
+"ar": "The Dismemberment Plan",
+"ranks": [
+[
+"Pitchfork 90s",
+16
+]
+],
+"m": 16.0,
+"r": 25
+},
+{
+"t": "White Album",
+"ar": "The Beatles",
+"ranks": [
+[
+"Pitchfork 60s",
+4
+],
+[
+"RS500",
+29
+]
+],
+"m": 16.5,
+"r": 28
+},
+{
+"t": "Carrie & Lowell",
+"ar": "Sufjan Stevens",
+"ranks": [
+[
+"Pitchfork 10s",
+17
+]
+],
+"a": "sufjan-stevens",
+"y": 2015,
+"m": 17.0,
+"r": 29
+},
+{
+"t": "The Black Saint and the Sinner Lady",
+"ar": "Charles Mingus",
+"ranks": [
+[
+"Pitchfork 60s",
+17
+]
+],
+"a": "charles-mingus",
+"y": 1963,
+"m": 17.0,
+"r": 29
+},
+{
+"t": "Computer World",
+"ar": "Kraftwerk",
+"ranks": [
+[
+"Pitchfork 80s",
+18
+]
+],
+"m": 18.0,
+"r": 31
+},
+{
+"t": "Kid A",
+"ar": "Radiohead",
+"ranks": [
+[
+"RS500",
+20
+]
+],
+"a": "radiohead",
+"y": 2000,
+"m": 20.0,
+"r": 32
+},
+{
+"t": "Double Cup",
+"ar": "DJ Rashad",
+"ranks": [
+[
+"Pitchfork 10s",
+20
+]
+],
+"a": "dj-rashad",
+"y": 2013,
+"m": 20.0,
+"r": 32
+},
+{
+"t": "Born to Run",
+"ar": "Bruce Springsteen",
+"ranks": [
+[
+"RS500",
+21
+]
+],
+"a": "bruce-springsteen",
+"y": 1975,
+"m": 21.0,
+"r": 34
+},
+{
+"t": "Teen Dream",
+"ar": "Beach House",
+"ranks": [
+[
+"Pitchfork 10s",
+21
+]
+],
+"a": "beach-house",
+"y": 2010,
+"m": 21.0,
+"r": 34
+},
+{
+"t": "Pastel Blues",
+"ar": "Nina Simone",
+"ranks": [
+[
+"Pitchfork 60s",
+21
+]
+],
+"a": "nina-simone",
+"y": 1965,
+"m": 21.0,
+"r": 34
+},
+{
+"t": "Histoire de Melody Nelson",
+"ar": "Serge Gainsbourg",
+"ranks": [
+[
+"Pitchfork 70s",
+21
+]
+],
+"a": "serge-gainsbourg",
+"y": 1971,
+"m": 21.0,
+"r": 34
+},
+{
+"t": "OK Computer",
+"ar": "Radiohead",
+"ranks": [
+[
+"Pitchfork 90s",
+1
+],
+[
+"RS500",
+42
+]
+],
+"a": "radiohead",
+"y": 1997,
+"m": 21.5,
+"r": 38
+},
+{
+"t": "Remain in Light",
+"ar": "Talking Heads",
+"ranks": [
+[
+"Pitchfork 80s",
+5
+],
+[
+"RS500",
+39
+]
+],
+"a": "talking-heads",
+"y": 1980,
+"m": 22.0,
+"r": 39
+},
+{
+"t": "Blonde on Blonde",
+"ar": "Bob Dylan",
+"ranks": [
+[
+"Pitchfork 60s",
+6
+],
+[
+"RS500",
+38
+]
+],
+"a": "bob-dylan",
+"y": 1966,
+"m": 22.0,
+"r": 40
+},
+{
+"t": "Kaputt",
+"ar": "Destroyer",
+"ranks": [
+[
+"Pitchfork 10s",
+22
+]
+],
+"m": 22.0,
+"r": 41
+},
+{
+"t": "Where Did Our Love Go",
+"ar": "The Supremes",
+"ranks": [
+[
+"Pitchfork 60s",
+22
+]
+],
+"a": "the-supremes",
+"y": 1964,
+"m": 22.0,
+"r": 41
+},
+{
+"t": "Big Science",
+"ar": "Laurie Anderson",
+"ranks": [
+[
+"Pitchfork 80s",
+22
+]
+],
+"a": "laurie-anderson",
+"y": 1982,
+"m": 22.0,
+"r": 41
+},
+{
+"t": "Perfect from Now On",
+"ar": "Built to Spill",
+"ranks": [
+[
+"Pitchfork 90s",
+22
+]
+],
+"a": "built-to-spill",
+"y": 1997,
+"m": 22.0,
+"r": 41
+},
+{
+"t": "Complete Discography",
+"ar": "Minor Threat",
+"ranks": [
+[
+"Pitchfork 80s",
+23
+]
+],
+"a": "minor-threat",
+"y": 1989,
+"m": 23.0,
+"r": 45
+},
+{
+"t": "The Three EPs",
+"ar": "The Beta Band",
+"ranks": [
+[
+"Pitchfork 90s",
+23
+]
+],
+"m": 23.0,
+"r": 45
+},
+{
+"t": "Rumours",
+"ar": "Fleetwood Mac",
+"ranks": [
+[
+"RS500",
+7
+],
+[
+"Pitchfork 70s",
+41
+]
+],
+"a": "fleetwood-mac",
+"y": 1977,
+"m": 24.0,
+"r": 47
+},
+{
+"t": "Spirit of Eden",
+"ar": "Talk Talk",
+"ranks": [
+[
+"Pitchfork 80s",
+24
+]
+],
+"a": "talk-talk",
+"y": 1988,
+"m": 24.0,
+"r": 48
+},
+{
+"t": "There's Nothing Wrong with Love",
+"ar": "Built to Spill",
+"ranks": [
+[
+"Pitchfork 90s",
+24
+]
+],
+"a": "built-to-spill",
+"y": 1994,
+"m": 24.0,
+"r": 48
+},
+{
+"t": "What's Going On",
+"ar": "Marvin Gaye",
+"ranks": [
+[
+"RS500",
+1
+],
+[
+"Pitchfork 70s",
+49
+]
+],
+"a": "marvin-gaye",
+"y": 1971,
+"m": 25.0,
+"r": 50
+},
+{
+"t": "Tapestry",
+"ar": "Carole King",
+"ranks": [
+[
+"RS500",
+25
+]
+],
+"a": "carole-king",
+"y": 1971,
+"m": 25.0,
+"r": 51
+},
+{
+"t": "In Colour",
+"ar": "Jamie xx",
+"ranks": [
+[
+"Pitchfork 10s",
+25
+]
+],
+"a": "jamie-xx",
+"y": 2015,
+"m": 25.0,
+"r": 51
+},
+{
+"t": "Neu!",
+"ar": "Neu!",
+"ranks": [
+[
+"Pitchfork 70s",
+25
+]
+],
+"a": "neu",
+"y": 1972,
+"m": 25.0,
+"r": 51
+},
+{
+"t": "World of Echo",
+"ar": "Arthur Russell",
+"ranks": [
+[
+"Pitchfork 80s",
+25
+]
+],
+"a": "arthur-russell",
+"y": 1986,
+"m": 25.0,
+"r": 51
+},
+{
+"t": "Sgt. Pepper's Lonely Hearts Club Band",
+"ar": "The Beatles",
+"ranks": [
+[
+"RS500",
+24
+],
+[
+"Pitchfork 60s",
+28
+]
+],
+"a": "the-beatles",
+"y": 1967,
+"m": 26.0,
+"r": 55
+},
+{
+"t": "Horses",
+"ar": "Patti Smith",
+"ranks": [
+[
+"RS500",
+26
+]
+],
+"a": "patti-smith",
+"y": 1975,
+"m": 26.0,
+"r": 56
+},
+{
+"t": "Burn Your Fire for No Witness",
+"ar": "Angel Olsen",
+"ranks": [
+[
+"Pitchfork 10s",
+26
+]
+],
+"a": "angel-olsen",
+"y": 2014,
+"m": 26.0,
+"r": 56
+},
+{
+"t": "Ready to Die",
+"ar": "The Notorious B.I.G.",
+"ranks": [
+[
+"RS500",
+22
+],
+[
+"Pitchfork 90s",
+32
+]
+],
+"a": "the-notorious-b-i-g",
+"y": 1994,
+"m": 27.0,
+"r": 58
+},
+{
+"t": "Some Rap Songs",
+"ar": "Earl Sweatshirt",
+"ranks": [
+[
+"Pitchfork 10s",
+27
+]
+],
+"a": "earl-sweatshirt",
+"y": 2018,
+"m": 27.0,
+"r": 59
+},
+{
+"t": "Led Zeppelin III",
+"ar": "Led Zeppelin",
+"ranks": [
+[
+"Pitchfork 70s",
+27
+]
+],
+"m": 27.0,
+"r": 59
+},
+{
+"t": "Treasure",
+"ar": "Cocteau Twins",
+"ranks": [
+[
+"Pitchfork 80s",
+27
+]
+],
+"a": "cocteau-twins",
+"y": 1984,
+"m": 27.0,
+"r": 59
+},
+{
+"t": "Alien Lanes",
+"ar": "Guided by Voices",
+"ranks": [
+[
+"Pitchfork 90s",
+27
+]
+],
+"a": "guided-by-voices",
+"y": 1995,
+"m": 27.0,
+"r": 59
+},
+{
+"t": "Voodoo",
+"ar": "D'Angelo",
+"ranks": [
+[
+"RS500",
+28
+]
+],
+"a": "d-angelo",
+"y": 2000,
+"m": 28.0,
+"r": 63
+},
+{
+"t": "LP1",
+"ar": "FKA twigs",
+"ranks": [
+[
+"Pitchfork 10s",
+28
+]
+],
+"a": "fka-twigs",
+"y": 2014,
+"m": 28.0,
+"r": 63
+},
+{
+"t": "Bossanova",
+"ar": "Pixies",
+"ranks": [
+[
+"Pitchfork 90s",
+28
+]
+],
+"a": "pixies",
+"y": 1990,
+"m": 28.0,
+"r": 63
+},
+{
+"t": "Halcyon Digest",
+"ar": "Deerhunter",
+"ranks": [
+[
+"Pitchfork 10s",
+29
+]
+],
+"a": "deerhunter",
+"y": 2010,
+"m": 29.0,
+"r": 66
+},
+{
+"t": "Tago Mago",
+"ar": "Can",
+"ranks": [
+[
+"Pitchfork 70s",
+29
+]
+],
+"a": "can",
+"y": 1971,
+"m": 29.0,
+"r": 66
+},
+{
+"t": "Follow the Leader",
+"ar": "Eric B. & Rakim",
+"ranks": [
+[
+"Pitchfork 80s",
+29
+]
+],
+"a": "eric-b-rakim",
+"y": 1988,
+"m": 29.0,
+"r": 66
+},
+{
+"t": "The Lonesome Crowded West",
+"ar": "Modest Mouse",
+"ranks": [
+[
+"Pitchfork 90s",
+29
+]
+],
+"a": "modest-mouse",
+"y": 1997,
+"m": 29.0,
+"r": 66
+},
+{
+"t": "Let It Bleed",
+"ar": "The Rolling Stones",
+"ranks": [
+[
+"Pitchfork 60s",
+18
+],
+[
+"RS500",
+41
+]
+],
+"a": "the-rolling-stones",
+"y": 1969,
+"m": 29.5,
+"r": 70
+},
+{
+"t": "Innervisions",
+"ar": "Stevie Wonder",
+"ranks": [
+[
+"Pitchfork 70s",
+26
+],
+[
+"RS500",
+34
+]
+],
+"a": "stevie-wonder",
+"y": 1973,
+"m": 30.0,
+"r": 71
+},
+{
+"t": "Puberty 2",
+"ar": "Mitski",
+"ranks": [
+[
+"Pitchfork 10s",
+30
+]
+],
+"a": "mitski",
+"y": 2016,
+"m": 30.0,
+"r": 72
+},
+{
+"t": "Spiritual Unity",
+"ar": "Albert Ayler",
+"ranks": [
+[
+"Pitchfork 60s",
+30
+]
+],
+"a": "albert-ayler",
+"y": 1965,
+"m": 30.0,
+"r": 72
+},
+{
+"t": "On the Corner",
+"ar": "Miles Davis",
+"ranks": [
+[
+"Pitchfork 70s",
+30
+]
+],
+"m": 30.0,
+"r": 72
+},
+{
+"t": "Sign o' the Times",
+"ar": "Prince",
+"ranks": [
+[
+"Pitchfork 80s",
+17
+],
+[
+"RS500",
+45
+]
+],
+"a": "prince",
+"y": 1987,
+"m": 31.0,
+"r": 75
+},
+{
+"t": "Kind of Blue",
+"ar": "Miles Davis",
+"ranks": [
+[
+"RS500",
+31
+]
+],
+"a": "miles-davis",
+"y": 1959,
+"m": 31.0,
+"r": 76
+},
+{
+"t": "4",
+"ar": "Beyoncé",
+"ranks": [
+[
+"Pitchfork 10s",
+31
+]
+],
+"m": 31.0,
+"r": 76
+},
+{
+"t": "Fear of Music",
+"ar": "Talking Heads",
+"ranks": [
+[
+"Pitchfork 70s",
+31
+]
+],
+"a": "talking-heads",
+"y": 1979,
+"m": 31.0,
+"r": 76
+},
+{
+"t": "Reign in Blood",
+"ar": "Slayer",
+"ranks": [
+[
+"Pitchfork 80s",
+31
+]
+],
+"a": "slayer",
+"y": 1986,
+"m": 31.0,
+"r": 76
+},
+{
+"t": "Summerteeth",
+"ar": "Wilco",
+"ranks": [
+[
+"Pitchfork 90s",
+31
+]
+],
+"m": 31.0,
+"r": 76
+},
+{
+"t": "Enter the Wu-Tang (36 Chambers)",
+"ar": "Wu-Tang Clan",
+"ranks": [
+[
+"RS500",
+27
+],
+[
+"Pitchfork 90s",
+36
+]
+],
+"a": "wu-tang-clan",
+"y": 1993,
+"m": 31.5,
+"r": 81
+},
+{
+"t": "Bon Iver",
+"ar": "Bon Iver",
+"ranks": [
+[
+"Pitchfork 10s",
+32
+]
+],
+"m": 32.0,
+"r": 82
+},
+{
+"t": "Led Zeppelin IV",
+"ar": "Led Zeppelin",
+"ranks": [
+[
+"Pitchfork 70s",
+7
+],
+[
+"RS500",
+58
+]
+],
+"a": "led-zeppelin",
+"y": 1971,
+"m": 32.5,
+"r": 83
+},
+{
+"t": "Electric Ladyland",
+"ar": "The Jimi Hendrix Experience",
+"ranks": [
+[
+"Pitchfork 60s",
+13
+],
+[
+"RS500",
+53
+]
+],
+"a": "the-jimi-hendrix-experience",
+"y": 1968,
+"m": 33.0,
+"r": 84
+},
+{
+"t": "Back to Black",
+"ar": "Amy Winehouse",
+"ranks": [
+[
+"RS500",
+33
+]
+],
+"a": "amy-winehouse",
+"y": 2006,
+"m": 33.0,
+"r": 85
+},
+{
+"t": "U.F.O.F.",
+"ar": "Big Thief",
+"ranks": [
+[
+"Pitchfork 10s",
+33
+]
+],
+"a": "big-thief",
+"y": 2019,
+"m": 33.0,
+"r": 85
+},
+{
+"t": "Chairs Missing",
+"ar": "Wire",
+"ranks": [
+[
+"Pitchfork 70s",
+33
+]
+],
+"a": "wire",
+"y": 1978,
+"m": 33.0,
+"r": 85
+},
+{
+"t": "Summertime '06",
+"ar": "Vince Staples",
+"ranks": [
+[
+"Pitchfork 10s",
+34
+]
+],
+"a": "vince-staples",
+"y": 2015,
+"m": 34.0,
+"r": 88
+},
+{
+"t": "I'm Your Man",
+"ar": "Leonard Cohen",
+"ranks": [
+[
+"Pitchfork 80s",
+34
+]
+],
+"a": "leonard-cohen",
+"y": 1988,
+"m": 34.0,
+"r": 88
+},
+{
+"t": "A Love Supreme",
+"ar": "John Coltrane",
+"ranks": [
+[
+"Pitchfork 60s",
+3
+],
+[
+"RS500",
+66
+]
+],
+"a": "john-coltrane",
+"y": 1965,
+"m": 34.5,
+"r": 90
+},
+{
+"t": "Are You Experienced",
+"ar": "The Jimi Hendrix Experience",
+"ranks": [
+[
+"RS500",
+30
+],
+[
+"Pitchfork 60s",
+39
+]
+],
+"a": "the-jimi-hendrix-experience",
+"y": 1967,
+"m": 34.5,
+"r": 91
+},
+{
+"t": "Ramones",
+"ar": "Ramones",
+"ranks": [
+[
+"Pitchfork 70s",
+23
+],
+[
+"RS500",
+47
+]
+],
+"a": "ramones",
+"y": 1976,
+"m": 35.0,
+"r": 92
+},
+{
+"t": "Cupid Deluxe",
+"ar": "Blood Orange",
+"ranks": [
+[
+"Pitchfork 10s",
+35
+]
+],
+"a": "blood-orange",
+"y": 2013,
+"m": 35.0,
+"r": 93
+},
+{
+"t": "Y",
+"ar": "The Pop Group",
+"ranks": [
+[
+"Pitchfork 70s",
+35
+]
+],
+"a": "the-pop-group",
+"y": 1979,
+"m": 35.0,
+"r": 93
+},
+{
+"t": "Music Has the Right to Children",
+"ar": "Boards of Canada",
+"ranks": [
+[
+"Pitchfork 90s",
+35
+]
+],
+"a": "boards-of-canada",
+"y": 1998,
+"m": 35.0,
+"r": 93
+},
+{
+"t": "Hounds of Love",
+"ar": "Kate Bush",
+"ranks": [
+[
+"Pitchfork 80s",
+4
+],
+[
+"RS500",
+68
+]
+],
+"a": "kate-bush",
+"y": 1985,
+"m": 36.0,
+"r": 96
+},
+{
+"t": "Live at the Apollo",
+"ar": "James Brown",
+"ranks": [
+[
+"Pitchfork 60s",
+7
+],
+[
+"RS500",
+65
+]
+],
+"a": "james-brown",
+"y": 1963,
+"m": 36.0,
+"r": 97
+},
+{
+"t": "Paid in Full",
+"ar": "Eric B. & Rakim",
+"ranks": [
+[
+"Pitchfork 80s",
+11
+],
+[
+"RS500",
+61
+]
+],
+"a": "eric-b-rakim",
+"y": 1987,
+"m": 36.0,
+"r": 98
+},
+{
+"t": "Straight Outta Compton",
+"ar": "N.W.A",
+"ranks": [
+[
+"Pitchfork 80s",
+3
+],
+[
+"RS500",
+70
+]
+],
+"a": "n-w-a",
+"y": 1988,
+"m": 36.5,
+"r": 99
+},
+{
+"t": "Lemonade",
+"ar": "Beyoncé",
+"ranks": [
+[
+"RS500",
+32
+],
+[
+"Pitchfork 10s",
+41
+]
+],
+"a": "beyonce",
+"y": 2016,
+"m": 36.5,
+"r": 100
+},
+{
+"t": "Blackstar",
+"ar": "David Bowie",
+"ranks": [
+[
+"Pitchfork 10s",
+37
+]
+],
+"m": 37.0,
+"r": 101
+},
+{
+"t": "My Aim Is True",
+"ar": "Elvis Costello",
+"ranks": [
+[
+"Pitchfork 70s",
+37
+]
+],
+"a": "elvis-costello",
+"y": 1977,
+"m": 37.0,
+"r": 101
+},
+{
+"t": "Stronger Than Pride",
+"ar": "Sade",
+"ranks": [
+[
+"Pitchfork 80s",
+37
+]
+],
+"m": 37.0,
+"r": 101
+},
+{
+"t": "69 Love Songs",
+"ar": "Magnetic Fields",
+"ranks": [
+[
+"Pitchfork 90s",
+37
+]
+],
+"a": "magnetic-fields",
+"y": 1999,
+"m": 37.0,
+"r": 101
+},
+{
+"t": "Loveless",
+"ar": "My Bloody Valentine",
+"ranks": [
+[
+"Pitchfork 90s",
+2
+],
+[
+"RS500",
+73
+]
+],
+"a": "my-bloody-valentine",
+"y": 1991,
+"m": 37.5,
+"r": 105
+},
+{
+"t": "Whack World",
+"ar": "Tierra Whack",
+"ranks": [
+[
+"Pitchfork 10s",
+38
+]
+],
+"a": "tierra-whack",
+"y": 2018,
+"m": 38.0,
+"r": 106
+},
+{
+"t": "Drums and Wires",
+"ar": "XTC",
+"ranks": [
+[
+"Pitchfork 70s",
+38
+]
+],
+"a": "xtc",
+"y": 1979,
+"m": 38.0,
+"r": 106
+},
+{
+"t": "Goat",
+"ar": "The Jesus Lizard",
+"ranks": [
+[
+"Pitchfork 90s",
+38
+]
+],
+"a": "the-jesus-lizard",
+"y": 1991,
+"m": 38.0,
+"r": 106
+},
+{
+"t": "Illmatic",
+"ar": "Nas",
+"ranks": [
+[
+"Pitchfork 90s",
+33
+],
+[
+"RS500",
+44
+]
+],
+"a": "nas",
+"y": 1994,
+"m": 38.5,
+"r": 109
+},
+{
+"t": "Apocalypse",
+"ar": "Bill Callahan",
+"ranks": [
+[
+"Pitchfork 10s",
+39
+]
+],
+"a": "bill-callahan",
+"y": 2011,
+"m": 39.0,
+"r": 110
+},
+{
+"t": "Dusk at Cubist Castle",
+"ar": "Olivia Tremor Control",
+"ranks": [
+[
+"Pitchfork 90s",
+39
+]
+],
+"m": 39.0,
+"r": 110
+},
+{
+"t": "Off the Wall",
+"ar": "Michael Jackson",
+"ranks": [
+[
+"RS500",
+36
+],
+[
+"Pitchfork 70s",
+43
+]
+],
+"a": "michael-jackson",
+"y": 1979,
+"m": 39.5,
+"r": 112
+},
+{
+"t": "Blonde",
+"ar": "Frank Ocean",
+"ranks": [
+[
+"Pitchfork 10s",
+1
+],
+[
+"RS500",
+79
+]
+],
+"a": "frank-ocean",
+"y": 2016,
+"m": 40.0,
+"r": 113
+},
+{
+"t": "Pop 2",
+"ar": "Charli XCX",
+"ranks": [
+[
+"Pitchfork 10s",
+40
+]
+],
+"a": "charli-xcx",
+"y": 2017,
+"m": 40.0,
+"r": 114
+},
+{
+"t": "River Deep – Mountain High",
+"ar": "Ike & Tina Turner",
+"ranks": [
+[
+"Pitchfork 60s",
+40
+]
+],
+"m": 40.0,
+"r": 114
+},
+{
+"t": "Psychocandy",
+"ar": "The Jesus and Mary Chain",
+"ranks": [
+[
+"Pitchfork 80s",
+40
+]
+],
+"a": "the-jesus-and-mary-chain",
+"y": 1985,
+"m": 40.0,
+"r": 114
+},
+{
+"t": "Richard D. James Album",
+"ar": "Aphex Twin",
+"ranks": [
+[
+"Pitchfork 90s",
+40
+]
+],
+"a": "aphex-twin",
+"y": 1996,
+"m": 40.0,
+"r": 114
+},
+{
+"t": "Rubber Soul",
+"ar": "The Beatles",
+"ranks": [
+[
+"RS500",
+35
+],
+[
+"Pitchfork 60s",
+46
+]
+],
+"m": 40.5,
+"r": 118
+},
+{
+"t": "In C",
+"ar": "Terry Riley",
+"ranks": [
+[
+"Pitchfork 60s",
+41
+]
+],
+"a": "terry-riley",
+"y": 1968,
+"m": 41.0,
+"r": 119
+},
+{
+"t": "Bad Brains",
+"ar": "Bad Brains",
+"ranks": [
+[
+"Pitchfork 80s",
+41
+]
+],
+"a": "bad-brains",
+"y": 1982,
+"m": 41.0,
+"r": 119
+},
+{
+"t": "Painful",
+"ar": "Yo La Tengo",
+"ranks": [
+[
+"Pitchfork 90s",
+41
+]
+],
+"a": "yo-la-tengo",
+"y": 1993,
+"m": 41.0,
+"r": 119
+},
+{
+"t": "Beyoncé",
+"ar": "Beyoncé",
+"ranks": [
+[
+"Pitchfork 10s",
+3
+],
+[
+"RS500",
+81
+]
+],
+"a": "beyonce",
+"y": 2013,
+"m": 42.0,
+"r": 122
+},
+{
+"t": "Astral Weeks",
+"ar": "Van Morrison",
+"ranks": [
+[
+"Pitchfork 60s",
+24
+],
+[
+"RS500",
+60
+]
+],
+"a": "van-morrison",
+"y": 1968,
+"m": 42.0,
+"r": 123
+},
+{
+"t": "New Amerykah Part Two: Return of the Ankh",
+"ar": "Erykah Badu",
+"ranks": [
+[
+"Pitchfork 10s",
+42
+]
+],
+"m": 42.0,
+"r": 124
+},
+{
+"t": "Chelsea Girl",
+"ar": "Nico",
+"ranks": [
+[
+"Pitchfork 60s",
+42
+]
+],
+"a": "nico",
+"y": 1967,
+"m": 42.0,
+"r": 124
+},
+{
+"t": "The Specials",
+"ar": "The Specials",
+"ranks": [
+[
+"Pitchfork 70s",
+42
+]
+],
+"a": "the-specials",
+"y": 1979,
+"m": 42.0,
+"r": 124
+},
+{
+"t": "Red Medicine",
+"ar": "Fugazi",
+"ranks": [
+[
+"Pitchfork 90s",
+42
+]
+],
+"m": 42.0,
+"r": 124
+},
+{
+"t": "There's a Riot Goin' On",
+"ar": "Sly & the Family Stone",
+"ranks": [
+[
+"Pitchfork 70s",
+4
+],
+[
+"RS500",
+82
+]
+],
+"a": "sly-the-family-stone",
+"y": 1971,
+"m": 43.0,
+"r": 128
+},
+{
+"t": "Exile in Guyville",
+"ar": "Liz Phair",
+"ranks": [
+[
+"Pitchfork 90s",
+30
+],
+[
+"RS500",
+56
+]
+],
+"a": "liz-phair",
+"y": 1993,
+"m": 43.0,
+"r": 129
+},
+{
+"t": "Night Time, My Time",
+"ar": "Sky Ferreira",
+"ranks": [
+[
+"Pitchfork 10s",
+43
+]
+],
+"m": 43.0,
+"r": 130
+},
+{
+"t": "Sketches of Spain",
+"ar": "Miles Davis",
+"ranks": [
+[
+"Pitchfork 60s",
+43
+]
+],
+"a": "miles-davis",
+"y": 1960,
+"m": 43.0,
+"r": 130
+},
+{
+"t": "Hatful of Hollow",
+"ar": "The Smiths",
+"ranks": [
+[
+"Pitchfork 80s",
+43
+]
+],
+"m": 43.0,
+"r": 130
+},
+{
+"t": "We got it from Here... Thank You 4 Your service",
+"ar": "A Tribe Called Quest",
+"ranks": [
+[
+"Pitchfork 10s",
+44
+]
+],
+"m": 44.0,
+"r": 133
+},
+{
+"t": "Jane Birkin/Serge Gainsbourg",
+"ar": "Jane Birkin",
+"ranks": [
+[
+"Pitchfork 60s",
+44
+]
+],
+"a": "jane-birkin",
+"y": 1969,
+"m": 44.0,
+"r": 133
+},
+{
+"t": "The Lion and the Cobra",
+"ar": "Sinéad O'Connor",
+"ranks": [
+[
+"Pitchfork 80s",
+44
+]
+],
+"a": "sinead-o-connor",
+"y": 1987,
+"m": 44.0,
+"r": 133
+},
+{
+"t": "Super Ae",
+"ar": "Boredoms",
+"ranks": [
+[
+"Pitchfork 90s",
+44
+]
+],
+"m": 44.0,
+"r": 133
+},
+{
+"t": "Blue",
+"ar": "Joni Mitchell",
+"ranks": [
+[
+"RS500",
+3
+],
+[
+"Pitchfork 70s",
+86
+]
+],
+"a": "joni-mitchell",
+"y": 1971,
+"m": 44.5,
+"r": 137
+},
+{
+"t": "A Crow Looked at Me",
+"ar": "Mount Eerie",
+"ranks": [
+[
+"Pitchfork 10s",
+45
+]
+],
+"m": 45.0,
+"r": 138
+},
+{
+"t": "Scott 4",
+"ar": "Scott Walker",
+"ranks": [
+[
+"Pitchfork 60s",
+45
+]
+],
+"a": "scott-walker",
+"y": 1969,
+"m": 45.0,
+"r": 138
+},
+{
+"t": "Fugazi",
+"ar": "Fugazi",
+"ranks": [
+[
+"Pitchfork 80s",
+45
+]
+],
+"m": 45.0,
+"r": 138
+},
+{
+"t": "F# A# Infinity",
+"ar": "Godspeed You! Black Emperor",
+"ranks": [
+[
+"Pitchfork 90s",
+45
+]
+],
+"m": 45.0,
+"r": 138
+},
+{
+"t": "Who's Next",
+"ar": "The Who",
+"ranks": [
+[
+"Pitchfork 70s",
+15
+],
+[
+"RS500",
+77
+]
+],
+"a": "the-who",
+"y": 1971,
+"m": 46.0,
+"r": 142
+},
+{
+"t": "Shaking the Habitual",
+"ar": "The Knife",
+"ranks": [
+[
+"Pitchfork 10s",
+46
+]
+],
+"a": "the-knife",
+"y": 2013,
+"m": 46.0,
+"r": 143
+},
+{
+"t": "Heart of the Congos",
+"ar": "The Congos",
+"ranks": [
+[
+"Pitchfork 70s",
+46
+]
+],
+"a": "the-congos",
+"y": 1977,
+"m": 46.0,
+"r": 143
+},
+{
+"t": "You're Living All Over Me",
+"ar": "Dinosaur Jr.",
+"ranks": [
+[
+"Pitchfork 80s",
+46
+]
+],
+"a": "dinosaur-jr",
+"y": 1987,
+"m": 46.0,
+"r": 143
+},
+{
+"t": "Moon Safari",
+"ar": "Air",
+"ranks": [
+[
+"Pitchfork 90s",
+46
+]
+],
+"a": "air",
+"y": 1998,
+"m": 46.0,
+"r": 143
+},
+{
+"t": "Emotion",
+"ar": "Carly Rae Jepsen",
+"ranks": [
+[
+"Pitchfork 10s",
+47
+]
+],
+"a": "carly-rae-jepsen",
+"y": 2015,
+"m": 47.0,
+"r": 147
+},
+{
+"t": "94diskont",
+"ar": "Oval",
+"ranks": [
+[
+"Pitchfork 90s",
+47
+]
+],
+"m": 47.0,
+"r": 147
+},
+{
+"t": "Graceland",
+"ar": "Paul Simon",
+"ranks": [
+[
+"RS500",
+46
+],
+[
+"Pitchfork 80s",
+49
+]
+],
+"a": "paul-simon",
+"y": 1986,
+"m": 47.5,
+"r": 149
+},
+{
+"t": "Exodus",
+"ar": "Bob Marley & the Wailers",
+"ranks": [
+[
+"RS500",
+48
+]
+],
+"a": "bob-marley-the-wailers",
+"y": 1977,
+"m": 48.0,
+"r": 150
+},
+{
+"t": "Hopelessness",
+"ar": "ANOHNI",
+"ranks": [
+[
+"Pitchfork 10s",
+48
+]
+],
+"m": 48.0,
+"r": 150
+},
+{
+"t": "Monster Movie",
+"ar": "Can",
+"ranks": [
+[
+"Pitchfork 60s",
+48
+]
+],
+"m": 48.0,
+"r": 150
+},
+{
+"t": "Live/Evil",
+"ar": "Miles Davis",
+"ranks": [
+[
+"Pitchfork 70s",
+48
+]
+],
+"m": 48.0,
+"r": 150
+},
+{
+"t": "The Great Adventures of Slick Rick",
+"ar": "Slick Rick",
+"ranks": [
+[
+"Pitchfork 80s",
+48
+]
+],
+"a": "slick-rick",
+"y": 1988,
+"m": 48.0,
+"r": 150
+},
+{
+"t": "Replica",
+"ar": "Oneohtrix Point Never",
+"ranks": [
+[
+"Pitchfork 10s",
+49
+]
+],
+"a": "oneohtrix-point-never",
+"y": 2011,
+"m": 49.0,
+"r": 155
+},
+{
+"t": "Leader of the Pack",
+"ar": "The Shangri-Las",
+"ranks": [
+[
+"Pitchfork 60s",
+49
+]
+],
+"a": "the-shangri-las",
+"y": 1965,
+"m": 49.0,
+"r": 155
+},
+{
+"t": "Bone Machine",
+"ar": "Tom Waits",
+"ranks": [
+[
+"Pitchfork 90s",
+49
+]
+],
+"m": 49.0,
+"r": 155
+},
+{
+"t": "The Low End Theory",
+"ar": "A Tribe Called Quest",
+"ranks": [
+[
+"RS500",
+43
+],
+[
+"Pitchfork 90s",
+56
+]
+],
+"a": "a-tribe-called-quest",
+"y": 1991,
+"m": 49.5,
+"r": 158
+},
+{
+"t": "Aquemini",
+"ar": "OutKast",
+"ranks": [
+[
+"RS500",
+49
+],
+[
+"Pitchfork 90s",
+50
+]
+],
+"a": "outkast",
+"y": 1998,
+"m": 49.5,
+"r": 159
+},
+{
+"t": "The Blueprint",
+"ar": "Jay-Z",
+"ranks": [
+[
+"RS500",
+50
+]
+],
+"a": "jay-z",
+"y": 2001,
+"m": 50.0,
+"r": 160
+},
+{
+"t": "Visions",
+"ar": "Grimes",
+"ranks": [
+[
+"Pitchfork 10s",
+50
+]
+],
+"a": "grimes",
+"y": 2012,
+"m": 50.0,
+"r": 160
+},
+{
+"t": "Starsailor",
+"ar": "Tim Buckley",
+"ranks": [
+[
+"Pitchfork 70s",
+50
+]
+],
+"a": "tim-buckley",
+"y": 1970,
+"m": 50.0,
+"r": 160
+},
+{
+"t": "Come Away with ESG",
+"ar": "ESG",
+"ranks": [
+[
+"Pitchfork 80s",
+50
+]
+],
+"a": "esg",
+"y": 1983,
+"m": 50.0,
+"r": 160
+},
+{
+"t": "Dusty in Memphis",
+"ar": "Dusty Springfield",
+"ranks": [
+[
+"Pitchfork 60s",
+19
+],
+[
+"RS500",
+83
+]
+],
+"a": "dusty-springfield",
+"y": 1969,
+"m": 51.0,
+"r": 164
+},
+{
+"t": "The Great Twenty-Eight",
+"ar": "Chuck Berry",
+"ranks": [
+[
+"RS500",
+51
+]
+],
+"a": "chuck-berry",
+"y": 1982,
+"m": 51.0,
+"r": 165
+},
+{
+"t": "Knock Knock",
+"ar": "DJ Koze",
+"ranks": [
+[
+"Pitchfork 10s",
+51
+]
+],
+"a": "dj-koze",
+"y": 2018,
+"m": 51.0,
+"r": 165
+},
+{
+"t": "Os Mutantes",
+"ar": "Os Mutantes",
+"ranks": [
+[
+"Pitchfork 60s",
+51
+]
+],
+"a": "os-mutantes",
+"y": 1968,
+"m": 51.0,
+"r": 165
+},
+{
+"t": "EVOL",
+"ar": "Sonic Youth",
+"ranks": [
+[
+"Pitchfork 80s",
+51
+]
+],
+"m": 51.0,
+"r": 165
+},
+{
+"t": "Emperor Tomato Ketchup",
+"ar": "Stereolab",
+"ranks": [
+[
+"Pitchfork 90s",
+51
+]
+],
+"a": "stereolab",
+"y": 1996,
+"m": 51.0,
+"r": 165
+},
+{
+"t": "Lady Soul",
+"ar": "Aretha Franklin",
+"ranks": [
+[
+"Pitchfork 60s",
+29
+],
+[
+"RS500",
+75
+]
+],
+"a": "aretha-franklin",
+"y": 1968,
+"m": 52.0,
+"r": 170
+},
+{
+"t": "Station to Station",
+"ar": "David Bowie",
+"ranks": [
+[
+"RS500",
+52
+]
+],
+"m": 52.0,
+"r": 171
+},
+{
+"t": "This Is Happening",
+"ar": "LCD Soundsystem",
+"ranks": [
+[
+"Pitchfork 10s",
+52
+]
+],
+"a": "lcd-soundsystem",
+"y": 2010,
+"m": 52.0,
+"r": 171
+},
+{
+"t": "It's So Hard to Tell Who's Going to Love You the Best",
+"ar": "Karen Dalton",
+"ranks": [
+[
+"Pitchfork 60s",
+52
+]
+],
+"a": "karen-dalton",
+"y": 1969,
+"m": 52.0,
+"r": 171
+},
+{
+"t": "Bitches Brew",
+"ar": "Miles Davis",
+"ranks": [
+[
+"Pitchfork 70s",
+18
+],
+[
+"RS500",
+87
+]
+],
+"a": "miles-davis",
+"y": 1970,
+"m": 52.5,
+"r": 174
+},
+{
+"t": "Fun House",
+"ar": "The Stooges",
+"ranks": [
+[
+"Pitchfork 70s",
+12
+],
+[
+"RS500",
+94
+]
+],
+"a": "the-stooges",
+"y": 1970,
+"m": 53.0,
+"r": 175
+},
+{
+"t": "Black Origami",
+"ar": "Jlin",
+"ranks": [
+[
+"Pitchfork 10s",
+53
+]
+],
+"a": "jlin",
+"y": 2017,
+"m": 53.0,
+"r": 176
+},
+{
+"t": "Karma",
+"ar": "Pharoah Sanders",
+"ranks": [
+[
+"Pitchfork 60s",
+53
+]
+],
+"a": "pharoah-sanders",
+"y": 1969,
+"m": 53.0,
+"r": 176
+},
+{
+"t": "Music for 18 Musicians",
+"ar": "Steve Reich",
+"ranks": [
+[
+"Pitchfork 70s",
+53
+]
+],
+"a": "steve-reich",
+"y": 1978,
+"m": 53.0,
+"r": 176
+},
+{
+"t": "Pinkerton",
+"ar": "Weezer",
+"ranks": [
+[
+"Pitchfork 90s",
+53
+]
+],
+"a": "weezer",
+"y": 1996,
+"m": 53.0,
+"r": 176
+},
+{
+"t": "Take Care",
+"ar": "Drake",
+"ranks": [
+[
+"Pitchfork 10s",
+13
+],
+[
+"RS500",
+95
+]
+],
+"a": "drake",
+"y": 2011,
+"m": 54.0,
+"r": 180
+},
+{
+"t": "Star Time",
+"ar": "James Brown",
+"ranks": [
+[
+"RS500",
+54
+]
+],
+"m": 54.0,
+"r": 181
+},
+{
+"t": "Barter 6",
+"ar": "Young Thug",
+"ranks": [
+[
+"Pitchfork 10s",
+54
+]
+],
+"a": "young-thug",
+"y": 2015,
+"m": 54.0,
+"r": 181
+},
+{
+"t": "Trout Mask Replica",
+"ar": "Captain Beefheart & His Magic Band",
+"ranks": [
+[
+"Pitchfork 60s",
+54
+]
+],
+"a": "captain-beefheart-his-magic-band",
+"y": 1969,
+"m": 54.0,
+"r": 181
+},
+{
+"t": "Tim",
+"ar": "The Replacements",
+"ranks": [
+[
+"Pitchfork 80s",
+54
+]
+],
+"a": "the-replacements",
+"y": 1985,
+"m": 54.0,
+"r": 181
+},
+{
+"t": "Marquee Moon",
+"ar": "Television",
+"ranks": [
+[
+"Pitchfork 70s",
+3
+],
+[
+"RS500",
+107
+]
+],
+"a": "television",
+"y": 1977,
+"m": 55.0,
+"r": 185
+},
+{
+"t": "Strange Mercy",
+"ar": "St. Vincent",
+"ranks": [
+[
+"Pitchfork 10s",
+55
+]
+],
+"a": "st-vincent",
+"y": 2011,
+"m": 55.0,
+"r": 186
+},
+{
+"t": "Bryter Layter",
+"ar": "Nick Drake",
+"ranks": [
+[
+"Pitchfork 70s",
+55
+]
+],
+"a": "nick-drake",
+"y": 1971,
+"m": 55.0,
+"r": 186
+},
+{
+"t": "Ladies and Gentlemen We Are Floating in Space",
+"ar": "Spiritualized",
+"ranks": [
+[
+"Pitchfork 90s",
+55
+]
+],
+"a": "spiritualized",
+"y": 1997,
+"m": 55.0,
+"r": 186
+},
+{
+"t": "Vulnicura",
+"ar": "Björk",
+"ranks": [
+[
+"Pitchfork 10s",
+56
+]
+],
+"m": 56.0,
+"r": 189
+},
+{
+"t": "In the Court of the Crimson King",
+"ar": "King Crimson",
+"ranks": [
+[
+"Pitchfork 60s",
+56
+]
+],
+"a": "king-crimson",
+"y": 1969,
+"m": 56.0,
+"r": 189
+},
+{
+"t": "Future Days",
+"ar": "Can",
+"ranks": [
+[
+"Pitchfork 70s",
+56
+]
+],
+"a": "can",
+"y": 1973,
+"m": 56.0,
+"r": 189
+},
+{
+"t": "This Is Our Music",
+"ar": "The Ornette Coleman Quartet",
+"ranks": [
+[
+"Pitchfork 60s",
+57
+]
+],
+"m": 57.0,
+"r": 192
+},
+{
+"t": "On Fire",
+"ar": "Galaxie 500",
+"ranks": [
+[
+"Pitchfork 80s",
+57
+]
+],
+"a": "galaxie-500",
+"y": 1989,
+"m": 57.0,
+"r": 192
+},
+{
+"t": "Bonsai Superstar",
+"ar": "Brainiac",
+"ranks": [
+[
+"Pitchfork 90s",
+57
+]
+],
+"m": 57.0,
+"r": 192
+},
+{
+"t": "The Chronic",
+"ar": "Dr. Dre",
+"ranks": [
+[
+"RS500",
+37
+],
+[
+"Pitchfork 90s",
+79
+]
+],
+"a": "dr-dre",
+"y": 1992,
+"m": 58.0,
+"r": 195
+},
+{
+"t": "The Epic",
+"ar": "Kamasi Washington",
+"ranks": [
+[
+"Pitchfork 10s",
+58
+]
+],
+"a": "kamasi-washington",
+"y": 2015,
+"m": 58.0,
+"r": 196
+},
+{
+"t": "A Tribute to Jack Johnson",
+"ar": "Miles Davis",
+"ranks": [
+[
+"Pitchfork 70s",
+58
+]
+],
+"m": 58.0,
+"r": 196
+},
+{
+"t": "Isn't Anything",
+"ar": "My Bloody Valentine",
+"ranks": [
+[
+"Pitchfork 80s",
+58
+]
+],
+"a": "my-bloody-valentine",
+"y": 1988,
+"m": 58.0,
+"r": 196
+},
+{
+"t": "Liar",
+"ar": "The Jesus Lizard",
+"ranks": [
+[
+"Pitchfork 90s",
+58
+]
+],
+"a": "the-jesus-lizard",
+"y": 1992,
+"m": 58.0,
+"r": 196
+},
+{
+"t": "Talking Book",
+"ar": "Stevie Wonder",
+"ranks": [
+[
+"RS500",
+59
+]
+],
+"a": "stevie-wonder",
+"y": 1972,
+"m": 59.0,
+"r": 200
+},
+{
+"t": "Sunday at the Village Vanguard",
+"ar": "Bill Evans Trio",
+"ranks": [
+[
+"Pitchfork 60s",
+59
+]
+],
+"a": "bill-evans-trio",
+"y": 1961,
+"m": 59.0,
+"r": 200
+},
+{
+"t": "The Sensual World",
+"ar": "Kate Bush",
+"ranks": [
+[
+"Pitchfork 80s",
+59
+]
+],
+"m": 59.0,
+"r": 200
+},
+{
+"t": "Control",
+"ar": "Janet Jackson",
+"ranks": [
+[
+"Pitchfork 80s",
+8
+],
+[
+"RS500",
+111
+]
+],
+"a": "janet-jackson",
+"y": 1986,
+"m": 59.5,
+"r": 203
+},
+{
+"t": "The OOZ",
+"ar": "King Krule",
+"ranks": [
+[
+"Pitchfork 10s",
+60
+]
+],
+"m": 60.0,
+"r": 204
+},
+{
+"t": "Live/Dead",
+"ar": "Grateful Dead",
+"ranks": [
+[
+"Pitchfork 60s",
+60
+]
+],
+"a": "grateful-dead",
+"y": 1969,
+"m": 60.0,
+"r": 204
+},
+{
+"t": "Strictly Business",
+"ar": "EPMD",
+"ranks": [
+[
+"Pitchfork 80s",
+60
+]
+],
+"a": "epmd",
+"y": 1988,
+"m": 60.0,
+"r": 204
+},
+{
+"t": "Viva Last Blues",
+"ar": "Palace Music",
+"ranks": [
+[
+"Pitchfork 90s",
+60
+]
+],
+"m": 60.0,
+"r": 204
+},
+{
+"t": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+"ar": "David Bowie",
+"ranks": [
+[
+"RS500",
+40
+],
+[
+"Pitchfork 70s",
+81
+]
+],
+"a": "david-bowie",
+"y": 1972,
+"m": 60.5,
+"r": 208
+},
+{
+"t": "Arca",
+"ar": "Arca",
+"ranks": [
+[
+"Pitchfork 10s",
+61
+]
+],
+"a": "arca",
+"y": 2017,
+"m": 61.0,
+"r": 209
+},
+{
+"t": "Five Leaves Left",
+"ar": "Nick Drake",
+"ranks": [
+[
+"Pitchfork 60s",
+61
+]
+],
+"a": "nick-drake",
+"y": 1969,
+"m": 61.0,
+"r": 209
+},
+{
+"t": "Surf’s Up",
+"ar": "The Beach Boys",
+"ranks": [
+[
+"Pitchfork 70s",
+61
+]
+],
+"m": 61.0,
+"r": 209
+},
+{
+"t": "Stop Making Sense",
+"ar": "Talking Heads",
+"ranks": [
+[
+"Pitchfork 80s",
+61
+]
+],
+"m": 61.0,
+"r": 209
+},
+{
+"t": "3 Feet High and Rising",
+"ar": "De La Soul",
+"ranks": [
+[
+"Pitchfork 80s",
+21
+],
+[
+"RS500",
+103
+]
+],
+"a": "de-la-soul",
+"y": 1989,
+"m": 62.0,
+"r": 213
+},
+{
+"t": "Ruins",
+"ar": "Grouper",
+"ranks": [
+[
+"Pitchfork 10s",
+62
+]
+],
+"a": "grouper",
+"y": 2014,
+"m": 62.0,
+"r": 214
+},
+{
+"t": "The Ascension",
+"ar": "Glenn Branca",
+"ranks": [
+[
+"Pitchfork 80s",
+62
+]
+],
+"m": 62.0,
+"r": 214
+},
+{
+"t": "Selected Ambient Works, Vol. II",
+"ar": "Aphex Twin",
+"ranks": [
+[
+"Pitchfork 90s",
+62
+]
+],
+"m": 62.0,
+"r": 214
+},
+{
+"t": "Disintegration",
+"ar": "The Cure",
+"ranks": [
+[
+"Pitchfork 80s",
+9
+],
+[
+"RS500",
+116
+]
+],
+"a": "the-cure",
+"y": 1989,
+"m": 62.5,
+"r": 217
+},
+{
+"t": "The Dark Side of the Moon",
+"ar": "Pink Floyd",
+"ranks": [
+[
+"RS500",
+55
+],
+[
+"Pitchfork 70s",
+70
+]
+],
+"a": "pink-floyd",
+"y": 1973,
+"m": 62.5,
+"r": 218
+},
+{
+"t": "The Queen Is Dead",
+"ar": "The Smiths",
+"ranks": [
+[
+"Pitchfork 80s",
+13
+],
+[
+"RS500",
+113
+]
+],
+"a": "the-smiths",
+"y": 1986,
+"m": 63.0,
+"r": 219
+},
+{
+"t": "Aja",
+"ar": "Steely Dan",
+"ranks": [
+[
+"RS500",
+63
+]
+],
+"a": "steely-dan",
+"y": 1977,
+"m": 63.0,
+"r": 220
+},
+{
+"t": "XXX",
+"ar": "Danny Brown",
+"ranks": [
+[
+"Pitchfork 10s",
+63
+]
+],
+"a": "danny-brown",
+"y": 2011,
+"m": 63.0,
+"r": 220
+},
+{
+"t": "New York Tendaberry",
+"ar": "Laura Nyro",
+"ranks": [
+[
+"Pitchfork 60s",
+63
+]
+],
+"a": "laura-nyro",
+"y": 1969,
+"m": 63.0,
+"r": 220
+},
+{
+"t": "Zuckerzeit",
+"ar": "Cluster",
+"ranks": [
+[
+"Pitchfork 70s",
+63
+]
+],
+"a": "cluster",
+"y": 1974,
+"m": 63.0,
+"r": 220
+},
+{
+"t": "From Her to Eternity",
+"ar": "Nick Cave & the Bad Seeds",
+"ranks": [
+[
+"Pitchfork 80s",
+63
+]
+],
+"m": 63.0,
+"r": 220
+},
+{
+"t": "Stankonia",
+"ar": "OutKast",
+"ranks": [
+[
+"RS500",
+64
+]
+],
+"a": "outkast",
+"y": 2000,
+"m": 64.0,
+"r": 225
+},
+{
+"t": "Be the Cowboy",
+"ar": "Mitski",
+"ranks": [
+[
+"Pitchfork 10s",
+64
+]
+],
+"a": "mitski",
+"y": 2018,
+"m": 64.0,
+"r": 225
+},
+{
+"t": "Lust for Life",
+"ar": "Iggy Pop",
+"ranks": [
+[
+"Pitchfork 70s",
+64
+]
+],
+"m": 64.0,
+"r": 225
+},
+{
+"t": "Nightclubbing",
+"ar": "Grace Jones",
+"ranks": [
+[
+"Pitchfork 80s",
+64
+]
+],
+"a": "grace-jones",
+"y": 1981,
+"m": 64.0,
+"r": 225
+},
+{
+"t": "Dirty Sprite 2",
+"ar": "Future",
+"ranks": [
+[
+"Pitchfork 10s",
+65
+]
+],
+"m": 65.0,
+"r": 229
+},
+{
+"t": "Safe as Milk",
+"ar": "Captain Beefheart & His Magic Band",
+"ranks": [
+[
+"Pitchfork 60s",
+65
+]
+],
+"a": "captain-beefheart-his-magic-band",
+"y": 1967,
+"m": 65.0,
+"r": 229
+},
+{
+"t": "Violent Femmes",
+"ar": "Violent Femmes",
+"ranks": [
+[
+"Pitchfork 80s",
+65
+]
+],
+"a": "violent-femmes",
+"y": 1983,
+"m": 65.0,
+"r": 229
+},
+{
+"t": "Homework",
+"ar": "Daft Punk",
+"ranks": [
+[
+"Pitchfork 90s",
+65
+]
+],
+"a": "daft-punk",
+"y": 1997,
+"m": 65.0,
+"r": 229
+},
+{
+"t": "Never Mind the Bollocks, Here's the Sex Pistols",
+"ar": "Sex Pistols",
+"ranks": [
+[
+"Pitchfork 70s",
+51
+],
+[
+"RS500",
+80
+]
+],
+"a": "sex-pistols",
+"y": 1977,
+"m": 65.5,
+"r": 233
+},
+{
+"t": "Plunge",
+"ar": "Fever Ray",
+"ranks": [
+[
+"Pitchfork 10s",
+66
+]
+],
+"a": "fever-ray",
+"y": 2017,
+"m": 66.0,
+"r": 234
+},
+{
+"t": "Illuminations",
+"ar": "Buffy Sainte-Marie",
+"ranks": [
+[
+"Pitchfork 60s",
+66
+]
+],
+"a": "buffy-sainte-marie",
+"y": 1969,
+"m": 66.0,
+"r": 234
+},
+{
+"t": "Blade Runner",
+"ar": "Vangelis",
+"ranks": [
+[
+"Pitchfork 80s",
+66
+]
+],
+"a": "vangelis",
+"y": 1994,
+"m": 66.0,
+"r": 234
+},
+{
+"t": "Maxinquaye",
+"ar": "Tricky",
+"ranks": [
+[
+"Pitchfork 90s",
+66
+]
+],
+"a": "tricky",
+"y": 1995,
+"m": 66.0,
+"r": 234
+},
+{
+"t": "Good Kid, M.A.A.D City",
+"ar": "Kendrick Lamar",
+"ranks": [
+[
+"Pitchfork 10s",
+18
+],
+[
+"RS500",
+115
+]
+],
+"a": "kendrick-lamar",
+"y": 2012,
+"m": 66.5,
+"r": 238
+},
+{
+"t": "Reasonable Doubt",
+"ar": "Jay-Z",
+"ranks": [
+[
+"RS500",
+67
+]
+],
+"a": "jay-z",
+"y": 1996,
+"m": 67.0,
+"r": 239
+},
+{
+"t": "Sometimes I Sit and Think, and Sometimes I Just Sit",
+"ar": "Courtney Barnett",
+"ranks": [
+[
+"Pitchfork 10s",
+67
+]
+],
+"a": "courtney-barnett",
+"y": 2015,
+"m": 67.0,
+"r": 239
+},
+{
+"t": "Solo Monk",
+"ar": "Thelonious Monk",
+"ranks": [
+[
+"Pitchfork 60s",
+67
+]
+],
+"m": 67.0,
+"r": 239
+},
+{
+"t": "Meddle",
+"ar": "Pink Floyd",
+"ranks": [
+[
+"Pitchfork 70s",
+67
+]
+],
+"m": 67.0,
+"r": 239
+},
+{
+"t": "Floating into the Night",
+"ar": "Julee Cruise",
+"ranks": [
+[
+"Pitchfork 80s",
+67
+]
+],
+"a": "julee-cruise",
+"y": 1989,
+"m": 67.0,
+"r": 239
+},
+{
+"t": "Iaora Tahiti",
+"ar": "Mouse on Mars",
+"ranks": [
+[
+"Pitchfork 90s",
+67
+]
+],
+"m": 67.0,
+"r": 239
+},
+{
+"t": "Cosmogramma",
+"ar": "Flying Lotus",
+"ranks": [
+[
+"Pitchfork 10s",
+68
+]
+],
+"a": "flying-lotus",
+"y": 2010,
+"m": 68.0,
+"r": 245
+},
+{
+"t": "Bookends",
+"ar": "Simon & Garfunkel",
+"ranks": [
+[
+"Pitchfork 60s",
+68
+]
+],
+"a": "simon-garfunkel",
+"y": 1968,
+"m": 68.0,
+"r": 245
+},
+{
+"t": "Zen Arcade",
+"ar": "Hüsker Dü",
+"ranks": [
+[
+"Pitchfork 80s",
+68
+]
+],
+"a": "husker-du",
+"y": 1984,
+"m": 68.0,
+"r": 245
+},
+{
+"t": "XO",
+"ar": "Elliott Smith",
+"ranks": [
+[
+"Pitchfork 90s",
+68
+]
+],
+"a": "elliott-smith",
+"y": 1998,
+"m": 68.0,
+"r": 245
+},
+{
+"t": "The Band",
+"ar": "The Band",
+"ranks": [
+[
+"RS500",
+57
+],
+[
+"Pitchfork 60s",
+81
+]
+],
+"a": "the-band",
+"y": 1969,
+"m": 69.0,
+"r": 249
+},
+{
+"t": "Jagged Little Pill",
+"ar": "Alanis Morissette",
+"ranks": [
+[
+"RS500",
+69
+]
+],
+"a": "alanis-morissette",
+"y": 1995,
+"m": 69.0,
+"r": 250
+},
+{
+"t": "IV",
+"ar": "Faust",
+"ranks": [
+[
+"Pitchfork 70s",
+69
+]
+],
+"m": 69.0,
+"r": 250
+},
+{
+"t": "Ride the Lightning",
+"ar": "Metallica",
+"ranks": [
+[
+"Pitchfork 80s",
+69
+]
+],
+"a": "metallica",
+"y": 1984,
+"m": 69.0,
+"r": 250
+},
+{
+"t": "Automatic for the People",
+"ar": "R.E.M.",
+"ranks": [
+[
+"Pitchfork 90s",
+43
+],
+[
+"RS500",
+96
+]
+],
+"a": "r-e-m",
+"y": 1992,
+"m": 69.5,
+"r": 253
+},
+{
+"t": "Paul's Boutique",
+"ar": "Beastie Boys",
+"ranks": [
+[
+"Pitchfork 80s",
+15
+],
+[
+"RS500",
+125
+]
+],
+"a": "beastie-boys",
+"y": 1989,
+"m": 70.0,
+"r": 254
+},
+{
+"t": "No Shape",
+"ar": "Perfume Genius",
+"ranks": [
+[
+"Pitchfork 10s",
+70
+]
+],
+"a": "perfume-genius",
+"y": 2017,
+"m": 70.0,
+"r": 255
+},
+{
+"t": "Songs From a Room",
+"ar": "Leonard Cohen",
+"ranks": [
+[
+"Pitchfork 60s",
+70
+]
+],
+"m": 70.0,
+"r": 255
+},
+{
+"t": "Critical Beatdown",
+"ar": "Ultramagnetic MCs",
+"ranks": [
+[
+"Pitchfork 80s",
+70
+]
+],
+"a": "ultramagnetic-mcs",
+"y": 1988,
+"m": 70.0,
+"r": 255
+},
+{
+"t": "For Your Own Special Sweetheart",
+"ar": "Jawbox",
+"ranks": [
+[
+"Pitchfork 90s",
+70
+]
+],
+"m": 70.0,
+"r": 255
+},
+{
+"t": "Renaissance",
+"ar": "Beyoncé",
+"ranks": [
+[
+"RS500",
+71
+]
+],
+"a": "beyonce",
+"y": 2022,
+"m": 71.0,
+"r": 259
+},
+{
+"t": "Honey",
+"ar": "Robyn",
+"ranks": [
+[
+"Pitchfork 10s",
+71
+]
+],
+"a": "robyn",
+"y": 2018,
+"m": 71.0,
+"r": 259
+},
+{
+"t": "Ain't That Good News",
+"ar": "Sam Cooke",
+"ranks": [
+[
+"Pitchfork 60s",
+71
+]
+],
+"a": "sam-cooke",
+"y": 1964,
+"m": 71.0,
+"r": 259
+},
+{
+"t": "The Payback",
+"ar": "James Brown",
+"ranks": [
+[
+"Pitchfork 70s",
+71
+]
+],
+"a": "james-brown",
+"y": 1973,
+"m": 71.0,
+"r": 259
+},
+{
+"t": "Octagonecologyst",
+"ar": "Dr. Octagon",
+"ranks": [
+[
+"Pitchfork 90s",
+71
+]
+],
+"m": 71.0,
+"r": 259
+},
+{
+"t": "Stand!",
+"ar": "Sly & the Family Stone",
+"ranks": [
+[
+"Pitchfork 60s",
+25
+],
+[
+"RS500",
+119
+]
+],
+"a": "sly-the-family-stone",
+"y": 1969,
+"m": 72.0,
+"r": 264
+},
+{
+"t": "Harvest",
+"ar": "Neil Young",
+"ranks": [
+[
+"RS500",
+72
+]
+],
+"a": "neil-young",
+"y": 1972,
+"m": 72.0,
+"r": 265
+},
+{
+"t": "I Love You, Honeybear",
+"ar": "Father John Misty",
+"ranks": [
+[
+"Pitchfork 10s",
+72
+]
+],
+"a": "father-john-misty",
+"y": 2015,
+"m": 72.0,
+"r": 265
+},
+{
+"t": "Red",
+"ar": "King Crimson",
+"ranks": [
+[
+"Pitchfork 70s",
+72
+]
+],
+"a": "king-crimson",
+"y": 1974,
+"m": 72.0,
+"r": 265
+},
+{
+"t": "American Water",
+"ar": "Silver Jews",
+"ranks": [
+[
+"Pitchfork 90s",
+72
+]
+],
+"a": "silver-jews",
+"y": 1998,
+"m": 72.0,
+"r": 265
+},
+{
+"t": "Plastic Ono Band",
+"ar": "John Lennon",
+"ranks": [
+[
+"Pitchfork 70s",
+60
+],
+[
+"RS500",
+85
+]
+],
+"m": 72.5,
+"r": 269
+},
+{
+"t": "The Clash",
+"ar": "The Clash",
+"ranks": [
+[
+"Pitchfork 70s",
+44
+],
+[
+"RS500",
+102
+]
+],
+"a": "the-clash",
+"y": 1977,
+"m": 73.0,
+"r": 270
+},
+{
+"t": "Invasion of Privacy",
+"ar": "Cardi B",
+"ranks": [
+[
+"Pitchfork 10s",
+73
+]
+],
+"a": "cardi-b",
+"y": 2018,
+"m": 73.0,
+"r": 271
+},
+{
+"t": "Clouds",
+"ar": "Joni Mitchell",
+"ranks": [
+[
+"Pitchfork 60s",
+73
+]
+],
+"m": 73.0,
+"r": 271
+},
+{
+"t": "Deceit",
+"ar": "This Heat",
+"ranks": [
+[
+"Pitchfork 80s",
+73
+]
+],
+"a": "this-heat",
+"y": 1981,
+"m": 73.0,
+"r": 271
+},
+{
+"t": "Hissing Prigs in Static Couture",
+"ar": "Brainiac",
+"ranks": [
+[
+"Pitchfork 90s",
+73
+]
+],
+"m": 73.0,
+"r": 271
+},
+{
+"t": "Appetite for Destruction",
+"ar": "Guns N' Roses",
+"ranks": [
+[
+"RS500",
+62
+],
+[
+"Pitchfork 80s",
+86
+]
+],
+"a": "guns-n-roses",
+"y": 1987,
+"m": 74.0,
+"r": 275
+},
+{
+"t": "The College Dropout",
+"ar": "Kanye West",
+"ranks": [
+[
+"RS500",
+74
+]
+],
+"a": "kanye-west",
+"y": 2004,
+"m": 74.0,
+"r": 276
+},
+{
+"t": "Oil of Every Pearl's Un-Insides",
+"ar": "SOPHIE",
+"ranks": [
+[
+"Pitchfork 10s",
+74
+]
+],
+"a": "sophie",
+"y": 2018,
+"m": 74.0,
+"r": 276
+},
+{
+"t": "The Transfiguration of Blind Joe Death",
+"ar": "John Fahey",
+"ranks": [
+[
+"Pitchfork 60s",
+74
+]
+],
+"a": "john-fahey",
+"y": 1965,
+"m": 74.0,
+"r": 276
+},
+{
+"t": "Songs of Love and Hate",
+"ar": "Leonard Cohen",
+"ranks": [
+[
+"Pitchfork 70s",
+74
+]
+],
+"a": "leonard-cohen",
+"y": 1971,
+"m": 74.0,
+"r": 276
+},
+{
+"t": "Uprising",
+"ar": "Bob Marley & the Wailers",
+"ranks": [
+[
+"Pitchfork 80s",
+74
+]
+],
+"m": 74.0,
+"r": 276
+},
+{
+"t": "Nowhere",
+"ar": "Ride",
+"ranks": [
+[
+"Pitchfork 90s",
+74
+]
+],
+"a": "ride",
+"y": 1990,
+"m": 74.0,
+"r": 276
+},
+{
+"t": "Sweet and Dandy",
+"ar": "Toots & the Maytals",
+"ranks": [
+[
+"Pitchfork 60s",
+75
+]
+],
+"a": "toots-the-maytals",
+"y": 1969,
+"m": 75.0,
+"r": 282
+},
+{
+"t": "Juju",
+"ar": "Siouxsie and the Banshees",
+"ranks": [
+[
+"Pitchfork 80s",
+75
+]
+],
+"a": "siouxsie-and-the-banshees",
+"y": 1981,
+"m": 75.0,
+"r": 282
+},
+{
+"t": "Master of Puppets",
+"ar": "Metallica",
+"ranks": [
+[
+"Pitchfork 80s",
+55
+],
+[
+"RS500",
+97
+]
+],
+"a": "metallica",
+"y": 1986,
+"m": 76.0,
+"r": 284
+},
+{
+"t": "Super Fly",
+"ar": "Curtis Mayfield",
+"ranks": [
+[
+"RS500",
+76
+]
+],
+"a": "curtis-mayfield",
+"y": 1972,
+"m": 76.0,
+"r": 285
+},
+{
+"t": "The Suburbs",
+"ar": "Arcade Fire",
+"ranks": [
+[
+"Pitchfork 10s",
+76
+]
+],
+"a": "arcade-fire",
+"y": 2010,
+"m": 76.0,
+"r": 285
+},
+{
+"t": "New Sounds in Electronic Music (Come Out / Night Music / I of IV)",
+"ar": "Steve Reich / Richard Maxfield / Pauline Oliveros",
+"ranks": [
+[
+"Pitchfork 60s",
+76
+]
+],
+"m": 76.0,
+"r": 285
+},
+{
+"t": "Deserter's Songs",
+"ar": "Mercury Rev",
+"ranks": [
+[
+"Pitchfork 90s",
+76
+]
+],
+"a": "mercury-rev",
+"y": 1998,
+"m": 76.0,
+"r": 285
+},
+{
+"t": "Maggot Brain",
+"ar": "Funkadelic",
+"ranks": [
+[
+"Pitchfork 70s",
+17
+],
+[
+"RS500",
+136
+]
+],
+"a": "funkadelic",
+"y": 1971,
+"m": 76.5,
+"r": 289
+},
+{
+"t": "There Is Love in You",
+"ar": "Four Tet",
+"ranks": [
+[
+"Pitchfork 10s",
+77
+]
+],
+"a": "four-tet",
+"y": 2010,
+"m": 77.0,
+"r": 290
+},
+{
+"t": "Silver Apples",
+"ar": "Silver Apples",
+"ranks": [
+[
+"Pitchfork 60s",
+77
+]
+],
+"a": "silver-apples",
+"y": 1968,
+"m": 77.0,
+"r": 290
+},
+{
+"t": "Aladdin Sane",
+"ar": "David Bowie",
+"ranks": [
+[
+"Pitchfork 70s",
+77
+]
+],
+"m": 77.0,
+"r": 290
+},
+{
+"t": "Music for the Masses",
+"ar": "Depeche Mode",
+"ranks": [
+[
+"Pitchfork 80s",
+77
+]
+],
+"a": "depeche-mode",
+"y": 1987,
+"m": 77.0,
+"r": 290
+},
+{
+"t": "Screamadelica",
+"ar": "Primal Scream",
+"ranks": [
+[
+"Pitchfork 90s",
+77
+]
+],
+"a": "primal-scream",
+"y": 1991,
+"m": 77.0,
+"r": 290
+},
+{
+"t": "The Velvet Underground",
+"ar": "The Velvet Underground",
+"ranks": [
+[
+"Pitchfork 60s",
+12
+],
+[
+"RS500",
+143
+]
+],
+"a": "the-velvet-underground",
+"y": 1969,
+"m": 77.5,
+"r": 295
+},
+{
+"t": "Doolittle",
+"ar": "Pixies",
+"ranks": [
+[
+"Pitchfork 80s",
+14
+],
+[
+"RS500",
+141
+]
+],
+"a": "pixies",
+"y": 1989,
+"m": 77.5,
+"r": 296
+},
+{
+"t": "1999",
+"ar": "Prince",
+"ranks": [
+[
+"Pitchfork 80s",
+26
+],
+[
+"RS500",
+130
+]
+],
+"a": "prince",
+"y": 1982,
+"m": 78.0,
+"r": 297
+},
+{
+"t": "Axis: Bold as Love",
+"ar": "The Jimi Hendrix Experience",
+"ranks": [
+[
+"Pitchfork 60s",
+64
+],
+[
+"RS500",
+92
+]
+],
+"a": "the-jimi-hendrix-experience",
+"y": 1967,
+"m": 78.0,
+"r": 298
+},
+{
+"t": "The Sun Sessions",
+"ar": "Elvis Presley",
+"ranks": [
+[
+"RS500",
+78
+]
+],
+"m": 78.0,
+"r": 299
+},
+{
+"t": "Smoke Ring for My Halo",
+"ar": "Kurt Vile",
+"ranks": [
+[
+"Pitchfork 10s",
+78
+]
+],
+"m": 78.0,
+"r": 299
+},
+{
+"t": "Mars Audiac Quintet",
+"ar": "Stereolab",
+"ranks": [
+[
+"Pitchfork 90s",
+78
+]
+],
+"m": 78.0,
+"r": 299
+},
+{
+"t": "Channel Orange",
+"ar": "Frank Ocean",
+"ranks": [
+[
+"Pitchfork 10s",
+10
+],
+[
+"RS500",
+148
+]
+],
+"a": "frank-ocean",
+"y": 2012,
+"m": 79.0,
+"r": 302
+},
+{
+"t": "Red",
+"ar": "Taylor Swift",
+"ranks": [
+[
+"Pitchfork 10s",
+59
+],
+[
+"RS500",
+99
+]
+],
+"m": 79.0,
+"r": 303
+},
+{
+"t": "Caetano Veloso",
+"ar": "Caetano Veloso",
+"ranks": [
+[
+"Pitchfork 60s",
+79
+]
+],
+"a": "caetano-veloso",
+"y": 1968,
+"m": 79.0,
+"r": 304
+},
+{
+"t": "This Nation's Saving Grace",
+"ar": "The Fall",
+"ranks": [
+[
+"Pitchfork 80s",
+79
+]
+],
+"a": "the-fall",
+"y": 1985,
+"m": 79.0,
+"r": 304
+},
+{
+"t": "Led Zeppelin II",
+"ar": "Led Zeppelin",
+"ranks": [
+[
+"Pitchfork 60s",
+37
+],
+[
+"RS500",
+123
+]
+],
+"a": "led-zeppelin",
+"y": 1969,
+"m": 80.0,
+"r": 306
+},
+{
+"t": "Syro",
+"ar": "Aphex Twin",
+"ranks": [
+[
+"Pitchfork 10s",
+80
+]
+],
+"m": 80.0,
+"r": 307
+},
+{
+"t": "Kontakte",
+"ar": "Karlheinz Stockhausen",
+"ranks": [
+[
+"Pitchfork 60s",
+80
+]
+],
+"m": 80.0,
+"r": 307
+},
+{
+"t": "E2-E4",
+"ar": "Manuel Göttsching",
+"ranks": [
+[
+"Pitchfork 80s",
+80
+]
+],
+"a": "manuel-gottsching",
+"y": 1984,
+"m": 80.0,
+"r": 307
+},
+{
+"t": "The Wall",
+"ar": "Pink Floyd",
+"ranks": [
+[
+"Pitchfork 70s",
+32
+],
+[
+"RS500",
+129
+]
+],
+"m": 80.5,
+"r": 310
+},
+{
+"t": "When I Get Home",
+"ar": "Solange",
+"ranks": [
+[
+"Pitchfork 10s",
+81
+]
+],
+"a": "solange",
+"y": 2019,
+"m": 81.0,
+"r": 311
+},
+{
+"t": "My Life in the Bush of Ghosts",
+"ar": "Brian Eno / David Byrne",
+"ranks": [
+[
+"Pitchfork 80s",
+81
+]
+],
+"m": 81.0,
+"r": 311
+},
+{
+"t": "Pod",
+"ar": "The Breeders",
+"ranks": [
+[
+"Pitchfork 90s",
+81
+]
+],
+"a": "the-breeders",
+"y": 1990,
+"m": 81.0,
+"r": 311
+},
+{
+"t": "Father, Son, Holy Ghost",
+"ar": "Girls",
+"ranks": [
+[
+"Pitchfork 10s",
+82
+]
+],
+"m": 82.0,
+"r": 314
+},
+{
+"t": "Maiden Voyage",
+"ar": "Herbie Hancock",
+"ranks": [
+[
+"Pitchfork 60s",
+82
+]
+],
+"a": "herbie-hancock",
+"y": 1965,
+"m": 82.0,
+"r": 314
+},
+{
+"t": "The Number of the Beast",
+"ar": "Iron Maiden",
+"ranks": [
+[
+"Pitchfork 80s",
+82
+]
+],
+"a": "iron-maiden",
+"y": 1982,
+"m": 82.0,
+"r": 314
+},
+{
+"t": "Goo",
+"ar": "Sonic Youth",
+"ranks": [
+[
+"Pitchfork 90s",
+82
+]
+],
+"a": "sonic-youth",
+"y": 1990,
+"m": 82.0,
+"r": 314
+},
+{
+"t": "Rival Dealer EP",
+"ar": "Burial",
+"ranks": [
+[
+"Pitchfork 10s",
+83
+]
+],
+"m": 83.0,
+"r": 318
+},
+{
+"t": "Silver Apples of the Moon",
+"ar": "Morton Subotnick",
+"ranks": [
+[
+"Pitchfork 60s",
+83
+]
+],
+"m": 83.0,
+"r": 318
+},
+{
+"t": "Raw Power",
+"ar": "The Stooges",
+"ranks": [
+[
+"Pitchfork 70s",
+83
+]
+],
+"a": "the-stooges",
+"y": 1973,
+"m": 83.0,
+"r": 318
+},
+{
+"t": "Straight Out the Jungle",
+"ar": "Jungle Brothers",
+"ranks": [
+[
+"Pitchfork 80s",
+83
+]
+],
+"a": "jungle-brothers",
+"y": 1988,
+"m": 83.0,
+"r": 318
+},
+{
+"t": "Trompe le Monde",
+"ar": "Pixies",
+"ranks": [
+[
+"Pitchfork 90s",
+83
+]
+],
+"m": 83.0,
+"r": 318
+},
+{
+"t": "Hunky Dory",
+"ar": "David Bowie",
+"ranks": [
+[
+"Pitchfork 70s",
+80
+],
+[
+"RS500",
+88
+]
+],
+"a": "david-bowie",
+"y": 1971,
+"m": 84.0,
+"r": 323
+},
+{
+"t": "Acid Rap",
+"ar": "Chance the Rapper",
+"ranks": [
+[
+"Pitchfork 10s",
+84
+]
+],
+"a": "chance-the-rapper",
+"y": 2013,
+"m": 84.0,
+"r": 324
+},
+{
+"t": "Funcrusher Plus",
+"ar": "Company Flow",
+"ranks": [
+[
+"Pitchfork 90s",
+84
+]
+],
+"a": "company-flow",
+"y": 1997,
+"m": 84.0,
+"r": 324
+},
+{
+"t": "On Your Own Love Again",
+"ar": "Jessica Pratt",
+"ranks": [
+[
+"Pitchfork 10s",
+85
+]
+],
+"m": 85.0,
+"r": 326
+},
+{
+"t": "154",
+"ar": "Wire",
+"ranks": [
+[
+"Pitchfork 70s",
+85
+]
+],
+"a": "wire",
+"y": 1979,
+"m": 85.0,
+"r": 326
+},
+{
+"t": "Hats",
+"ar": "The Blue Nile",
+"ranks": [
+[
+"Pitchfork 80s",
+85
+]
+],
+"a": "the-blue-nile",
+"y": 1989,
+"m": 85.0,
+"r": 326
+},
+{
+"t": "Days Are Gone",
+"ar": "Haim",
+"ranks": [
+[
+"Pitchfork 10s",
+86
+]
+],
+"m": 86.0,
+"r": 329
+},
+{
+"t": "United",
+"ar": "Tammi Terrell",
+"ranks": [
+[
+"Pitchfork 60s",
+86
+]
+],
+"a": "tammi-terrell",
+"y": 1967,
+"m": 86.0,
+"r": 329
+},
+{
+"t": "City of Daughters",
+"ar": "Destroyer",
+"ranks": [
+[
+"Pitchfork 90s",
+86
+]
+],
+"m": 86.0,
+"r": 329
+},
+{
+"t": "This Year's Model",
+"ar": "Elvis Costello",
+"ranks": [
+[
+"Pitchfork 70s",
+52
+],
+[
+"RS500",
+121
+]
+],
+"a": "elvis-costello",
+"y": 1978,
+"m": 86.5,
+"r": 332
+},
+{
+"t": "Led Zeppelin",
+"ar": "Led Zeppelin",
+"ranks": [
+[
+"Pitchfork 60s",
+72
+],
+[
+"RS500",
+101
+]
+],
+"m": 86.5,
+"r": 333
+},
+{
+"t": "SremmLife",
+"ar": "Rae Sremmurd",
+"ranks": [
+[
+"Pitchfork 10s",
+87
+]
+],
+"m": 87.0,
+"r": 334
+},
+{
+"t": "Nancy & Lee",
+"ar": "Lee Hazlewood / Nancy Sinatra",
+"ranks": [
+[
+"Pitchfork 60s",
+87
+]
+],
+"m": 87.0,
+"r": 334
+},
+{
+"t": "For Your Pleasure",
+"ar": "Roxy Music",
+"ranks": [
+[
+"Pitchfork 70s",
+87
+]
+],
+"a": "roxy-music",
+"y": 1973,
+"m": 87.0,
+"r": 334
+},
+{
+"t": "Songs from the Big Chair",
+"ar": "Tears for Fears",
+"ranks": [
+[
+"Pitchfork 80s",
+87
+]
+],
+"a": "tears-for-fears",
+"y": 1985,
+"m": 87.0,
+"r": 334
+},
+{
+"t": "Apocalypse, Girl",
+"ar": "Jenny Hval",
+"ranks": [
+[
+"Pitchfork 10s",
+88
+]
+],
+"a": "jenny-hval",
+"y": 2015,
+"m": 88.0,
+"r": 338
+},
+{
+"t": "The Psychedelic Sounds of the 13th Floor Elevators",
+"ar": "The 13th Floor Elevators",
+"ranks": [
+[
+"Pitchfork 60s",
+88
+]
+],
+"a": "the-13th-floor-elevators",
+"y": 1966,
+"m": 88.0,
+"r": 338
+},
+{
+"t": "From Here to Eternity",
+"ar": "Giorgio Moroder",
+"ranks": [
+[
+"Pitchfork 70s",
+88
+]
+],
+"a": "giorgio-moroder",
+"y": 1977,
+"m": 88.0,
+"r": 338
+},
+{
+"t": "Being There",
+"ar": "Wilco",
+"ranks": [
+[
+"Pitchfork 90s",
+88
+]
+],
+"a": "wilco",
+"y": 1996,
+"m": 88.0,
+"r": 338
+},
+{
+"t": "Daydream Nation",
+"ar": "Sonic Youth",
+"ranks": [
+[
+"Pitchfork 80s",
+7
+],
+[
+"RS500",
+171
+]
+],
+"a": "sonic-youth",
+"y": 1988,
+"m": 89.0,
+"r": 342
+},
+{
+"t": "Nebraska",
+"ar": "Bruce Springsteen",
+"ranks": [
+[
+"Pitchfork 80s",
+28
+],
+[
+"RS500",
+150
+]
+],
+"a": "bruce-springsteen",
+"y": 1982,
+"m": 89.0,
+"r": 343
+},
+{
+"t": "Baduizm",
+"ar": "Erykah Badu",
+"ranks": [
+[
+"RS500",
+89
+]
+],
+"a": "erykah-badu",
+"y": 1997,
+"m": 89.0,
+"r": 344
+},
+{
+"t": "Our Love",
+"ar": "Caribou",
+"ranks": [
+[
+"Pitchfork 10s",
+89
+]
+],
+"a": "caribou",
+"y": 2014,
+"m": 89.0,
+"r": 344
+},
+{
+"t": "Cloud Nine",
+"ar": "The Temptations",
+"ranks": [
+[
+"Pitchfork 60s",
+89
+]
+],
+"a": "the-temptations",
+"y": 1969,
+"m": 89.0,
+"r": 344
+},
+{
+"t": "Blue Bell Knoll",
+"ar": "Cocteau Twins",
+"ranks": [
+[
+"Pitchfork 80s",
+89
+]
+],
+"m": 89.0,
+"r": 344
+},
+{
+"t": "Music Is Rotted One Note",
+"ar": "Squarepusher",
+"ranks": [
+[
+"Pitchfork 90s",
+89
+]
+],
+"m": 89.0,
+"r": 344
+},
+{
+"t": "Dummy",
+"ar": "Portishead",
+"ranks": [
+[
+"Pitchfork 90s",
+48
+],
+[
+"RS500",
+131
+]
+],
+"a": "portishead",
+"y": 1994,
+"m": 89.5,
+"r": 349
+},
+{
+"t": "Never Hungover Again",
+"ar": "Joyce Manor",
+"ranks": [
+[
+"Pitchfork 10s",
+90
+]
+],
+"m": 90.0,
+"r": 350
+},
+{
+"t": "Tous les garçons et les filles",
+"ar": "Françoise Hardy",
+"ranks": [
+[
+"Pitchfork 60s",
+90
+]
+],
+"a": "francoise-hardy",
+"y": 1962,
+"m": 90.0,
+"r": 350
+},
+{
+"t": "Zombie",
+"ar": "Fela Kuti",
+"ranks": [
+[
+"Pitchfork 70s",
+90
+]
+],
+"a": "fela-kuti",
+"y": 1976,
+"m": 90.0,
+"r": 350
+},
+{
+"t": "Reckoning",
+"ar": "R.E.M.",
+"ranks": [
+[
+"Pitchfork 80s",
+90
+]
+],
+"m": 90.0,
+"r": 350
+},
+{
+"t": "The Doors",
+"ar": "The Doors",
+"ranks": [
+[
+"RS500",
+86
+],
+[
+"Pitchfork 60s",
+95
+]
+],
+"a": "the-doors",
+"y": 1967,
+"m": 90.5,
+"r": 354
+},
+{
+"t": "The Joshua Tree",
+"ar": "U2",
+"ranks": [
+[
+"Pitchfork 80s",
+47
+],
+[
+"RS500",
+135
+]
+],
+"a": "u2",
+"y": 1987,
+"m": 91.0,
+"r": 355
+},
+{
+"t": "Darkness on the Edge of Town",
+"ar": "Bruce Springsteen",
+"ranks": [
+[
+"RS500",
+91
+]
+],
+"m": 91.0,
+"r": 356
+},
+{
+"t": "22, A Million",
+"ar": "Bon Iver",
+"ranks": [
+[
+"Pitchfork 10s",
+91
+]
+],
+"a": "bon-iver",
+"y": 2016,
+"m": 91.0,
+"r": 356
+},
+{
+"t": "Say It Loud - I’m Black and I’m Proud",
+"ar": "James Brown",
+"ranks": [
+[
+"Pitchfork 60s",
+91
+]
+],
+"m": 91.0,
+"r": 356
+},
+{
+"t": "20 Jazz Funk Greats",
+"ar": "Throbbing Gristle",
+"ranks": [
+[
+"Pitchfork 70s",
+91
+]
+],
+"a": "throbbing-gristle",
+"y": 1979,
+"m": 91.0,
+"r": 356
+},
+{
+"t": "TNT",
+"ar": "Tortoise",
+"ranks": [
+[
+"Pitchfork 90s",
+91
+]
+],
+"a": "tortoise",
+"y": 1998,
+"m": 91.0,
+"r": 356
+},
+{
+"t": "Watch the Throne",
+"ar": "JAY-Z / Kanye West",
+"ranks": [
+[
+"Pitchfork 10s",
+92
+]
+],
+"m": 92.0,
+"r": 361
+},
+{
+"t": "Gal Costa",
+"ar": "Gal Costa",
+"ranks": [
+[
+"Pitchfork 60s",
+92
+]
+],
+"a": "gal-costa",
+"y": 1969,
+"m": 92.0,
+"r": 361
+},
+{
+"t": "The Man-Machine",
+"ar": "Kraftwerk",
+"ranks": [
+[
+"Pitchfork 70s",
+92
+]
+],
+"a": "kraftwerk",
+"y": 1978,
+"m": 92.0,
+"r": 361
+},
+{
+"t": "Tango in the Night",
+"ar": "Fleetwood Mac",
+"ranks": [
+[
+"Pitchfork 80s",
+92
+]
+],
+"m": 92.0,
+"r": 361
+},
+{
+"t": "Tilt",
+"ar": "Scott Walker",
+"ranks": [
+[
+"Pitchfork 90s",
+92
+]
+],
+"m": 92.0,
+"r": 361
+},
+{
+"t": "In Utero",
+"ar": "Nirvana",
+"ranks": [
+[
+"Pitchfork 90s",
+13
+],
+[
+"RS500",
+173
+]
+],
+"a": "nirvana",
+"y": 1993,
+"m": 93.0,
+"r": 366
+},
+{
+"t": "Supa Dupa Fly",
+"ar": "Missy Elliott",
+"ranks": [
+[
+"RS500",
+93
+]
+],
+"a": "missy-elliott",
+"y": 1997,
+"m": 93.0,
+"r": 367
+},
+{
+"t": "Devotion",
+"ar": "Tirzah",
+"ranks": [
+[
+"Pitchfork 10s",
+93
+]
+],
+"m": 93.0,
+"r": 367
+},
+{
+"t": "Song Cycle",
+"ar": "Van Dyke Parks",
+"ranks": [
+[
+"Pitchfork 60s",
+93
+]
+],
+"a": "van-dyke-parks",
+"y": 1968,
+"m": 93.0,
+"r": 367
+},
+{
+"t": "Band of Gypsys",
+"ar": "Jimi Hendrix",
+"ranks": [
+[
+"Pitchfork 70s",
+93
+]
+],
+"m": 93.0,
+"r": 367
+},
+{
+"t": "Different Trains",
+"ar": "Steve Reich",
+"ranks": [
+[
+"Pitchfork 80s",
+93
+]
+],
+"a": "steve-reich",
+"y": 1989,
+"m": 93.0,
+"r": 367
+},
+{
+"t": "Time Out of Mind",
+"ar": "Bob Dylan",
+"ranks": [
+[
+"Pitchfork 90s",
+93
+]
+],
+"m": 93.0,
+"r": 367
+},
+{
+"t": "Contra",
+"ar": "Vampire Weekend",
+"ranks": [
+[
+"Pitchfork 10s",
+94
+]
+],
+"a": "vampire-weekend",
+"y": 2010,
+"m": 94.0,
+"r": 373
+},
+{
+"t": "In Concert",
+"ar": "Nina Simone",
+"ranks": [
+[
+"Pitchfork 60s",
+94
+]
+],
+"m": 94.0,
+"r": 373
+},
+{
+"t": "Starless and Bible Black",
+"ar": "King Crimson",
+"ranks": [
+[
+"Pitchfork 70s",
+94
+]
+],
+"m": 94.0,
+"r": 373
+},
+{
+"t": "Altars of Madness",
+"ar": "Morbid Angel",
+"ranks": [
+[
+"Pitchfork 80s",
+94
+]
+],
+"a": "morbid-angel",
+"y": 1989,
+"m": 94.0,
+"r": 373
+},
+{
+"t": "Teenager of the Year",
+"ar": "Frank Black",
+"ranks": [
+[
+"Pitchfork 90s",
+94
+]
+],
+"m": 94.0,
+"r": 373
+},
+{
+"t": "After the Gold Rush",
+"ar": "Neil Young",
+"ranks": [
+[
+"RS500",
+90
+],
+[
+"Pitchfork 70s",
+99
+]
+],
+"a": "neil-young",
+"y": 1970,
+"m": 94.5,
+"r": 378
+},
+{
+"t": "Leak 04-13 (Bait Ones)",
+"ar": "Jai Paul",
+"ranks": [
+[
+"Pitchfork 10s",
+95
+]
+],
+"m": 95.0,
+"r": 379
+},
+{
+"t": "Apollo: Atmospheres and Soundtracks",
+"ar": "Brian Eno",
+"ranks": [
+[
+"Pitchfork 80s",
+95
+]
+],
+"a": "brian-eno",
+"y": 1983,
+"m": 95.0,
+"r": 379
+},
+{
+"t": "Let It Be",
+"ar": "The Replacements",
+"ranks": [
+[
+"Pitchfork 80s",
+35
+],
+[
+"RS500",
+156
+]
+],
+"a": "the-replacements",
+"y": 1984,
+"m": 95.5,
+"r": 381
+},
+{
+"t": "Double Negative",
+"ar": "Low",
+"ranks": [
+[
+"Pitchfork 10s",
+96
+]
+],
+"a": "low",
+"y": 2018,
+"m": 96.0,
+"r": 382
+},
+{
+"t": "Howlin' Wolf",
+"ar": "Howlin' Wolf",
+"ranks": [
+[
+"Pitchfork 60s",
+96
+]
+],
+"a": "howlin-wolf",
+"y": 1962,
+"m": 96.0,
+"r": 382
+},
+{
+"t": "The Idiot",
+"ar": "Iggy Pop",
+"ranks": [
+[
+"Pitchfork 70s",
+96
+]
+],
+"m": 96.0,
+"r": 382
+},
+{
+"t": "Coffin for Head of State",
+"ar": "Fela Kuti",
+"ranks": [
+[
+"Pitchfork 80s",
+96
+]
+],
+"m": 96.0,
+"r": 382
+},
+{
+"t": "Around the House",
+"ar": "Matthew Herbert",
+"ranks": [
+[
+"Pitchfork 90s",
+96
+]
+],
+"a": "matthew-herbert",
+"y": 1998,
+"m": 96.0,
+"r": 382
+},
+{
+"t": "Fear of a Black Planet",
+"ar": "Public Enemy",
+"ranks": [
+[
+"Pitchfork 90s",
+17
+],
+[
+"RS500",
+176
+]
+],
+"a": "public-enemy",
+"y": 1990,
+"m": 96.5,
+"r": 387
+},
+{
+"t": "Lost in the Dream",
+"ar": "The War on Drugs",
+"ranks": [
+[
+"Pitchfork 10s",
+97
+]
+],
+"m": 97.0,
+"r": 388
+},
+{
+"t": "Randy Newman",
+"ar": "Randy Newman",
+"ranks": [
+[
+"Pitchfork 60s",
+97
+]
+],
+"m": 97.0,
+"r": 388
+},
+{
+"t": "Odyshape",
+"ar": "The Raincoats",
+"ranks": [
+[
+"Pitchfork 80s",
+97
+]
+],
+"a": "the-raincoats",
+"y": 1981,
+"m": 97.0,
+"r": 388
+},
+{
+"t": "Young Team",
+"ar": "Mogwai",
+"ranks": [
+[
+"Pitchfork 90s",
+97
+]
+],
+"a": "mogwai",
+"y": 1997,
+"m": 97.0,
+"r": 388
+},
+{
+"t": "Car Wheels on a Gravel Road",
+"ar": "Lucinda Williams",
+"ranks": [
+[
+"RS500",
+98
+]
+],
+"a": "lucinda-williams",
+"y": 1998,
+"m": 98.0,
+"r": 392
+},
+{
+"t": "It's Album Time",
+"ar": "Todd Terje",
+"ranks": [
+[
+"Pitchfork 10s",
+98
+]
+],
+"a": "todd-terje",
+"y": 2014,
+"m": 98.0,
+"r": 392
+},
+{
+"t": "Aftermath",
+"ar": "The Rolling Stones",
+"ranks": [
+[
+"Pitchfork 60s",
+98
+]
+],
+"m": 98.0,
+"r": 392
+},
+{
+"t": "Rock Bottom",
+"ar": "Robert Wyatt",
+"ranks": [
+[
+"Pitchfork 70s",
+98
+]
+],
+"a": "robert-wyatt",
+"y": 1974,
+"m": 98.0,
+"r": 392
+},
+{
+"t": "Bleach",
+"ar": "Nirvana",
+"ranks": [
+[
+"Pitchfork 80s",
+98
+]
+],
+"m": 98.0,
+"r": 392
+},
+{
+"t": "Mr. Hood",
+"ar": "KMD",
+"ranks": [
+[
+"Pitchfork 90s",
+98
+]
+],
+"m": 98.0,
+"r": 392
+},
+{
+"t": "Saturday Night Fever",
+"ar": "Various Artists",
+"ranks": [
+[
+"Pitchfork 70s",
+34
+],
+[
+"RS500",
+163
+]
+],
+"m": 98.5,
+"r": 398
+},
+{
+"t": "Born in the U.S.A.",
+"ar": "Bruce Springsteen",
+"ranks": [
+[
+"Pitchfork 80s",
+56
+],
+[
+"RS500",
+142
+]
+],
+"a": "bruce-springsteen",
+"y": 1984,
+"m": 99.0,
+"r": 399
+},
+{
+"t": "Gilberto Gil",
+"ar": "Gilberto Gil",
+"ranks": [
+[
+"Pitchfork 60s",
+99
+]
+],
+"a": "gilberto-gil",
+"y": 1968,
+"m": 99.0,
+"r": 400
+},
+{
+"t": "Road to the Riches",
+"ar": "Kool G Rap / DJ Polo",
+"ranks": [
+[
+"Pitchfork 80s",
+99
+]
+],
+"m": 99.0,
+"r": 400
+},
+{
+"t": "Music from Big Pink",
+"ar": "The Band",
+"ranks": [
+[
+"RS500",
+100
+]
+],
+"a": "the-band",
+"y": 1968,
+"m": 100.0,
+"r": 402
+},
+{
+"t": "Sweetener",
+"ar": "Ariana Grande",
+"ranks": [
+[
+"Pitchfork 10s",
+100
+]
+],
+"a": "ariana-grande",
+"y": 2018,
+"m": 100.0,
+"r": 402
+},
+{
+"t": "The Heliocentric Worlds of Sun Ra",
+"ar": "Sun Ra",
+"ranks": [
+[
+"Pitchfork 60s",
+100
+]
+],
+"m": 100.0,
+"r": 402
+},
+{
+"t": "Before and After Science",
+"ar": "Brian Eno",
+"ranks": [
+[
+"Pitchfork 70s",
+100
+]
+],
+"m": 100.0,
+"r": 402
+},
+{
+"t": "The Orb's Adventures Beyond the Ultraworld",
+"ar": "The Orb",
+"ranks": [
+[
+"Pitchfork 90s",
+100
+]
+],
+"a": "the-orb",
+"y": 1991,
+"m": 100.0,
+"r": 402
+},
+{
+"t": "Kill for Love",
+"ar": "Chromatics",
+"ranks": [
+[
+"Pitchfork 10s",
+101
+]
+],
+"m": 101.0,
+"r": 407
+},
+{
+"t": "Freak Out!",
+"ar": "The Mothers of Invention",
+"ranks": [
+[
+"Pitchfork 60s",
+101
+]
+],
+"m": 101.0,
+"r": 407
+},
+{
+"t": "Turiya Sings",
+"ar": "Alice Coltrane",
+"ranks": [
+[
+"Pitchfork 80s",
+101
+]
+],
+"m": 101.0,
+"r": 407
+},
+{
+"t": "Slanted and Enchanted",
+"ar": "Pavement",
+"ranks": [
+[
+"Pitchfork 90s",
+5
+],
+[
+"RS500",
+199
+]
+],
+"a": "pavement",
+"y": 1992,
+"m": 102.0,
+"r": 410
+},
+{
+"t": "Body Talk",
+"ar": "Robyn",
+"ranks": [
+[
+"Pitchfork 10s",
+8
+],
+[
+"RS500",
+196
+]
+],
+"a": "robyn",
+"y": 2010,
+"m": 102.0,
+"r": 411
+},
+{
+"t": "Murmur",
+"ar": "R.E.M.",
+"ranks": [
+[
+"Pitchfork 80s",
+39
+],
+[
+"RS500",
+165
+]
+],
+"a": "r-e-m",
+"y": 1983,
+"m": 102.0,
+"r": 412
+},
+{
+"t": "Late Nights: The Album",
+"ar": "Jeremih",
+"ranks": [
+[
+"Pitchfork 10s",
+102
+]
+],
+"m": 102.0,
+"r": 413
+},
+{
+"t": "Youth of America",
+"ar": "Wipers",
+"ranks": [
+[
+"Pitchfork 80s",
+102
+]
+],
+"m": 102.0,
+"r": 413
+},
+{
+"t": "Rid of Me",
+"ar": "PJ Harvey",
+"ranks": [
+[
+"Pitchfork 90s",
+52
+],
+[
+"RS500",
+153
+]
+],
+"a": "pj-harvey",
+"y": 1993,
+"m": 102.5,
+"r": 415
+},
+{
+"t": "Songs of Leonard Cohen",
+"ar": "Leonard Cohen",
+"ranks": [
+[
+"Pitchfork 60s",
+11
+],
+[
+"RS500",
+195
+]
+],
+"a": "leonard-cohen",
+"y": 1967,
+"m": 103.0,
+"r": 416
+},
+{
+"t": "This Is How You Smile",
+"ar": "Helado Negro",
+"ranks": [
+[
+"Pitchfork 10s",
+103
+]
+],
+"m": 103.0,
+"r": 417
+},
+{
+"t": "Getz/Gilberto",
+"ar": "Stan Getz",
+"ranks": [
+[
+"Pitchfork 60s",
+103
+]
+],
+"a": "stan-getz",
+"y": 1964,
+"m": 103.0,
+"r": 417
+},
+{
+"t": "Low",
+"ar": "David Bowie",
+"ranks": [
+[
+"Pitchfork 70s",
+1
+],
+[
+"RS500",
+206
+]
+],
+"a": "david-bowie",
+"y": 1977,
+"m": 103.5,
+"r": 419
+},
+{
+"t": "Electric Warrior",
+"ar": "T. Rex",
+"ranks": [
+[
+"Pitchfork 70s",
+20
+],
+[
+"RS500",
+188
+]
+],
+"a": "t-rex",
+"y": 1971,
+"m": 104.0,
+"r": 420
+},
+{
+"t": "Sticky Fingers",
+"ar": "The Rolling Stones",
+"ranks": [
+[
+"RS500",
+104
+]
+],
+"a": "the-rolling-stones",
+"y": 1971,
+"m": 104.0,
+"r": 421
+},
+{
+"t": "Cerulean Salt",
+"ar": "Waxahatchee",
+"ranks": [
+[
+"Pitchfork 10s",
+104
+]
+],
+"m": 104.0,
+"r": 421
+},
+{
+"t": "Sentimentally Yours",
+"ar": "Patsy Cline",
+"ranks": [
+[
+"Pitchfork 60s",
+104
+]
+],
+"a": "patsy-cline",
+"y": 1962,
+"m": 104.0,
+"r": 421
+},
+{
+"t": "Second Edition",
+"ar": "Public Image Ltd",
+"ranks": [
+[
+"Pitchfork 80s",
+104
+]
+],
+"m": 104.0,
+"r": 421
+},
+{
+"t": "Diamond Life",
+"ar": "Sade",
+"ranks": [
+[
+"Pitchfork 80s",
+10
+],
+[
+"RS500",
+200
+]
+],
+"a": "sade",
+"y": 1984,
+"m": 105.0,
+"r": 425
+},
+{
+"t": "At Fillmore East",
+"ar": "The Allman Brothers Band",
+"ranks": [
+[
+"RS500",
+105
+]
+],
+"a": "the-allman-brothers-band",
+"y": 1971,
+"m": 105.0,
+"r": 426
+},
+{
+"t": "Settle",
+"ar": "Disclosure",
+"ranks": [
+[
+"Pitchfork 10s",
+105
+]
+],
+"a": "disclosure",
+"y": 2013,
+"m": 105.0,
+"r": 426
+},
+{
+"t": "Sounds of Silence",
+"ar": "Simon & Garfunkel",
+"ranks": [
+[
+"Pitchfork 60s",
+105
+]
+],
+"m": 105.0,
+"r": 426
+},
+{
+"t": "By All Means Necessary",
+"ar": "Boogie Down Productions",
+"ranks": [
+[
+"Pitchfork 80s",
+105
+]
+],
+"a": "boogie-down-productions",
+"y": 1988,
+"m": 105.0,
+"r": 426
+},
+{
+"t": "Modern Sounds in Country and Western Music",
+"ar": "Ray Charles",
+"ranks": [
+[
+"Pitchfork 60s",
+84
+],
+[
+"RS500",
+127
+]
+],
+"a": "ray-charles",
+"y": 1962,
+"m": 105.5,
+"r": 430
+},
+{
+"t": "Otis Blue: Otis Redding Sings Soul",
+"ar": "Otis Redding",
+"ranks": [
+[
+"Pitchfork 60s",
+34
+],
+[
+"RS500",
+178
+]
+],
+"a": "otis-redding",
+"y": 1965,
+"m": 106.0,
+"r": 431
+},
+{
+"t": "Back in Black",
+"ar": "AC/DC",
+"ranks": [
+[
+"RS500",
+84
+],
+[
+"Pitchfork 80s",
+128
+]
+],
+"a": "ac-dc",
+"y": 1980,
+"m": 106.0,
+"r": 432
+},
+{
+"t": "Live Through This",
+"ar": "Hole",
+"ranks": [
+[
+"RS500",
+106
+]
+],
+"a": "hole",
+"y": 1994,
+"m": 106.0,
+"r": 433
+},
+{
+"t": "Aromanticism",
+"ar": "Moses Sumney",
+"ranks": [
+[
+"Pitchfork 10s",
+106
+]
+],
+"a": "moses-sumney",
+"y": 2017,
+"m": 106.0,
+"r": 433
+},
+{
+"t": "Free Jazz: A Collective Improvisation",
+"ar": "Ornette Coleman",
+"ranks": [
+[
+"Pitchfork 60s",
+106
+]
+],
+"a": "ornette-coleman",
+"y": 1961,
+"m": 106.0,
+"r": 433
+},
+{
+"t": "The Expanding Universe",
+"ar": "Laurie Spiegel",
+"ranks": [
+[
+"Pitchfork 80s",
+106
+]
+],
+"a": "laurie-spiegel",
+"y": 1980,
+"m": 106.0,
+"r": 433
+},
+{
+"t": "Forever Changes",
+"ar": "Love",
+"ranks": [
+[
+"Pitchfork 60s",
+33
+],
+[
+"RS500",
+180
+]
+],
+"a": "love",
+"y": 1967,
+"m": 106.5,
+"r": 437
+},
+{
+"t": "Swing Lo Magellan",
+"ar": "Dirty Projectors",
+"ranks": [
+[
+"Pitchfork 10s",
+107
+]
+],
+"a": "dirty-projectors",
+"y": 2012,
+"m": 107.0,
+"r": 438
+},
+{
+"t": "Crazy Rhythms",
+"ar": "The Feelies",
+"ranks": [
+[
+"Pitchfork 80s",
+107
+]
+],
+"m": 107.0,
+"r": 438
+},
+{
+"t": "Pink Moon",
+"ar": "Nick Drake",
+"ranks": [
+[
+"Pitchfork 70s",
+13
+],
+[
+"RS500",
+203
+]
+],
+"a": "nick-drake",
+"y": 1972,
+"m": 108.0,
+"r": 440
+},
+{
+"t": "Grace",
+"ar": "Jeff Buckley",
+"ranks": [
+[
+"Pitchfork 90s",
+69
+],
+[
+"RS500",
+147
+]
+],
+"a": "jeff-buckley",
+"y": 1994,
+"m": 108.0,
+"r": 441
+},
+{
+"t": "When the Pawn...",
+"ar": "Fiona Apple",
+"ranks": [
+[
+"RS500",
+108
+]
+],
+"a": "fiona-apple",
+"y": 1999,
+"m": 108.0,
+"r": 442
+},
+{
+"t": "99.9%",
+"ar": "Kaytranada",
+"ranks": [
+[
+"Pitchfork 10s",
+108
+]
+],
+"a": "kaytranada",
+"y": 2016,
+"m": 108.0,
+"r": 442
+},
+{
+"t": "Mingus Mingus Mingus Mingus Mingus",
+"ar": "Charles Mingus",
+"ranks": [
+[
+"Pitchfork 60s",
+108
+]
+],
+"a": "charles-mingus",
+"y": 1963,
+"m": 108.0,
+"r": 442
+},
+{
+"t": "Colossal Youth",
+"ar": "Young Marble Giants",
+"ranks": [
+[
+"Pitchfork 80s",
+108
+]
+],
+"a": "young-marble-giants",
+"y": 1980,
+"m": 108.0,
+"r": 442
+},
+{
+"t": "Wild Is the Wind",
+"ar": "Nina Simone",
+"ranks": [
+[
+"Pitchfork 60s",
+5
+],
+[
+"RS500",
+212
+]
+],
+"a": "nina-simone",
+"y": 1966,
+"m": 108.5,
+"r": 446
+},
+{
+"t": "The Idler Wheel",
+"ar": "Fiona Apple",
+"ranks": [
+[
+"Pitchfork 10s",
+5
+],
+[
+"RS500",
+213
+]
+],
+"m": 109.0,
+"r": 447
+},
+{
+"t": "Transformer",
+"ar": "Lou Reed",
+"ranks": [
+[
+"RS500",
+109
+]
+],
+"a": "lou-reed",
+"y": 1972,
+"m": 109.0,
+"r": 448
+},
+{
+"t": "Aviary",
+"ar": "Julia Holter",
+"ranks": [
+[
+"Pitchfork 10s",
+109
+]
+],
+"a": "julia-holter",
+"y": 2018,
+"m": 109.0,
+"r": 448
+},
+{
+"t": "A Rainbow in Curved Air",
+"ar": "Terry Riley",
+"ranks": [
+[
+"Pitchfork 60s",
+109
+]
+],
+"a": "terry-riley",
+"y": 1969,
+"m": 109.0,
+"r": 448
+},
+{
+"t": "The Head on the Door",
+"ar": "The Cure",
+"ranks": [
+[
+"Pitchfork 80s",
+109
+]
+],
+"m": 109.0,
+"r": 448
+},
+{
+"t": "Bringing It All Back Home",
+"ar": "Bob Dylan",
+"ranks": [
+[
+"Pitchfork 60s",
+38
+],
+[
+"RS500",
+181
+]
+],
+"m": 109.5,
+"r": 452
+},
+{
+"t": "Unknown Pleasures",
+"ar": "Joy Division",
+"ranks": [
+[
+"Pitchfork 70s",
+9
+],
+[
+"RS500",
+211
+]
+],
+"a": "joy-division",
+"y": 1979,
+"m": 110.0,
+"r": 453
+},
+{
+"t": "Beggars Banquet",
+"ar": "The Rolling Stones",
+"ranks": [
+[
+"Pitchfork 60s",
+35
+],
+[
+"RS500",
+185
+]
+],
+"m": 110.0,
+"r": 454
+},
+{
+"t": "Court and Spark",
+"ar": "Joni Mitchell",
+"ranks": [
+[
+"RS500",
+110
+]
+],
+"a": "joni-mitchell",
+"y": 1974,
+"m": 110.0,
+"r": 455
+},
+{
+"t": "Flockaveli",
+"ar": "Waka Flocka Flame",
+"ranks": [
+[
+"Pitchfork 10s",
+110
+]
+],
+"a": "waka-flocka-flame",
+"y": 2010,
+"m": 110.0,
+"r": 455
+},
+{
+"t": "Philosophy of the World",
+"ar": "The Shaggs",
+"ranks": [
+[
+"Pitchfork 60s",
+110
+]
+],
+"m": 110.0,
+"r": 455
+},
+{
+"t": "At Folsom Prison",
+"ar": "Johnny Cash",
+"ranks": [
+[
+"Pitchfork 60s",
+58
+],
+[
+"RS500",
+164
+]
+],
+"a": "johnny-cash",
+"y": 1968,
+"m": 111.0,
+"r": 458
+},
+{
+"t": "Parallel Lines",
+"ar": "Blondie",
+"ranks": [
+[
+"Pitchfork 70s",
+76
+],
+[
+"RS500",
+146
+]
+],
+"a": "blondie",
+"y": 1978,
+"m": 111.0,
+"r": 459
+},
+{
+"t": "Past Life Martyred Saints",
+"ar": "EMA",
+"ranks": [
+[
+"Pitchfork 10s",
+111
+]
+],
+"m": 111.0,
+"r": 460
+},
+{
+"t": "Grande Liquidação",
+"ar": "Tom Zé",
+"ranks": [
+[
+"Pitchfork 60s",
+111
+]
+],
+"a": "tom-ze",
+"y": 1968,
+"m": 111.0,
+"r": 460
+},
+{
+"t": "Homogenic",
+"ar": "Björk",
+"ranks": [
+[
+"Pitchfork 90s",
+21
+],
+[
+"RS500",
+202
+]
+],
+"a": "bjork",
+"y": 1997,
+"m": 111.5,
+"r": 462
+},
+{
+"t": "Different Class",
+"ar": "Pulp",
+"ranks": [
+[
+"Pitchfork 90s",
+61
+],
+[
+"RS500",
+162
+]
+],
+"a": "pulp",
+"y": 1995,
+"m": 111.5,
+"r": 463
+},
+{
+"t": "Goodbye Yellow Brick Road",
+"ar": "Elton John",
+"ranks": [
+[
+"RS500",
+112
+]
+],
+"a": "elton-john",
+"y": 1973,
+"m": 112.0,
+"r": 464
+},
+{
+"t": "On the Beach",
+"ar": "The Paragons",
+"ranks": [
+[
+"Pitchfork 60s",
+112
+]
+],
+"a": "the-paragons",
+"y": 1967,
+"m": 112.0,
+"r": 464
+},
+{
+"t": "Technique",
+"ar": "New Order",
+"ranks": [
+[
+"Pitchfork 80s",
+112
+]
+],
+"a": "new-order",
+"y": 1989,
+"m": 112.0,
+"r": 464
+},
+{
+"t": "Celebration Rock",
+"ar": "Japandroids",
+"ranks": [
+[
+"Pitchfork 10s",
+113
+]
+],
+"m": 113.0,
+"r": 467
+},
+{
+"t": "The World of Harry Partch",
+"ar": "Harry Partch",
+"ranks": [
+[
+"Pitchfork 60s",
+113
+]
+],
+"m": 113.0,
+"r": 467
+},
+{
+"t": "Playing with Fire",
+"ar": "Spacemen 3",
+"ranks": [
+[
+"Pitchfork 80s",
+113
+]
+],
+"a": "spacemen-3",
+"y": 1989,
+"m": 113.0,
+"r": 467
+},
+{
+"t": "Is This It",
+"ar": "The Strokes",
+"ranks": [
+[
+"RS500",
+114
+]
+],
+"a": "the-strokes",
+"y": 2001,
+"m": 114.0,
+"r": 470
+},
+{
+"t": "Process",
+"ar": "Sampha",
+"ranks": [
+[
+"Pitchfork 10s",
+114
+]
+],
+"a": "sampha",
+"y": 2017,
+"m": 114.0,
+"r": 470
+},
+{
+"t": "Straight, No Chaser",
+"ar": "Thelonious Monk",
+"ranks": [
+[
+"Pitchfork 60s",
+114
+]
+],
+"m": 114.0,
+"r": 470
+},
+{
+"t": "Kick",
+"ar": "INXS",
+"ranks": [
+[
+"Pitchfork 80s",
+114
+]
+],
+"a": "inxs",
+"y": 1987,
+"m": 114.0,
+"r": 470
+},
+{
+"t": "In a Poem Unlimited",
+"ar": "U.S. Girls",
+"ranks": [
+[
+"Pitchfork 10s",
+115
+]
+],
+"m": 115.0,
+"r": 474
+},
+{
+"t": "The Fugs First Album",
+"ar": "The Fugs",
+"ranks": [
+[
+"Pitchfork 60s",
+115
+]
+],
+"m": 115.0,
+"r": 474
+},
+{
+"t": "Like a Virgin",
+"ar": "Madonna",
+"ranks": [
+[
+"Pitchfork 80s",
+115
+]
+],
+"m": 115.0,
+"r": 474
+},
+{
+"t": "DAMN.",
+"ar": "Kendrick Lamar",
+"ranks": [
+[
+"Pitchfork 10s",
+57
+],
+[
+"RS500",
+175
+]
+],
+"a": "kendrick-lamar",
+"y": 2017,
+"m": 116.0,
+"r": 477
+},
+{
+"t": "The ArchAndroid",
+"ar": "Janelle Monáe",
+"ranks": [
+[
+"Pitchfork 10s",
+116
+]
+],
+"a": "janelle-monae",
+"y": 2010,
+"m": 116.0,
+"r": 478
+},
+{
+"t": "Nefertiti",
+"ar": "Miles Davis",
+"ranks": [
+[
+"Pitchfork 60s",
+116
+]
+],
+"m": 116.0,
+"r": 478
+},
+{
+"t": "Walk Among Us",
+"ar": "Misfits",
+"ranks": [
+[
+"Pitchfork 80s",
+116
+]
+],
+"m": 116.0,
+"r": 478
+},
+{
+"t": "Late Registration",
+"ar": "Kanye West",
+"ranks": [
+[
+"RS500",
+117
+]
+],
+"a": "kanye-west",
+"y": 2005,
+"m": 117.0,
+"r": 481
+},
+{
+"t": "The Money Store",
+"ar": "Death Grips",
+"ranks": [
+[
+"Pitchfork 10s",
+117
+]
+],
+"a": "death-grips",
+"y": 2012,
+"m": 117.0,
+"r": 481
+},
+{
+"t": "Initials B.B.",
+"ar": "Serge Gainsbourg",
+"ranks": [
+[
+"Pitchfork 60s",
+117
+]
+],
+"m": 117.0,
+"r": 481
+},
+{
+"t": "Hotel California",
+"ar": "Eagles",
+"ranks": [
+[
+"RS500",
+118
+]
+],
+"a": "eagles",
+"y": 1976,
+"m": 118.0,
+"r": 484
+},
+{
+"t": "You Want It Darker",
+"ar": "Leonard Cohen",
+"ranks": [
+[
+"Pitchfork 10s",
+118
+]
+],
+"m": 118.0,
+"r": 484
+},
+{
+"t": "Smiley Smile",
+"ar": "The Beach Boys",
+"ranks": [
+[
+"Pitchfork 60s",
+118
+]
+],
+"a": "the-beach-boys",
+"y": 1967,
+"m": 118.0,
+"r": 484
+},
+{
+"t": "Solo Piano",
+"ar": "Philip Glass",
+"ranks": [
+[
+"Pitchfork 80s",
+118
+]
+],
+"m": 118.0,
+"r": 484
+},
+{
+"t": "Before the World Was Big",
+"ar": "Girlpool",
+"ranks": [
+[
+"Pitchfork 10s",
+119
+]
+],
+"m": 119.0,
+"r": 488
+},
+{
+"t": "The Meters",
+"ar": "The Meters",
+"ranks": [
+[
+"Pitchfork 60s",
+119
+]
+],
+"a": "the-meters",
+"y": 1969,
+"m": 119.0,
+"r": 488
+},
+{
+"t": "Gaucho",
+"ar": "Steely Dan",
+"ranks": [
+[
+"Pitchfork 80s",
+119
+]
+],
+"m": 119.0,
+"r": 488
+},
+{
+"t": "Physical Graffiti",
+"ar": "Led Zeppelin",
+"ranks": [
+[
+"Pitchfork 70s",
+95
+],
+[
+"RS500",
+144
+]
+],
+"a": "led-zeppelin",
+"y": 1975,
+"m": 119.5,
+"r": 491
+},
+{
+"t": "Moondance",
+"ar": "Van Morrison",
+"ranks": [
+[
+"RS500",
+120
+]
+],
+"a": "van-morrison",
+"y": 1970,
+"m": 120.0,
+"r": 492
+},
+{
+"t": "Flower Boy",
+"ar": "Tyler, the Creator",
+"ranks": [
+[
+"Pitchfork 10s",
+120
+]
+],
+"a": "tyler-the-creator",
+"y": 2017,
+"m": 120.0,
+"r": 492
+},
+{
+"t": "Anti",
+"ar": "Rihanna",
+"ranks": [
+[
+"Pitchfork 10s",
+12
+],
+[
+"RS500",
+230
+]
+],
+"a": "rihanna",
+"y": 2016,
+"m": 121.0,
+"r": 494
+},
+{
+"t": "Faith",
+"ar": "George Michael",
+"ranks": [
+[
+"Pitchfork 80s",
+91
+],
+[
+"RS500",
+151
+]
+],
+"a": "george-michael",
+"y": 1987,
+"m": 121.0,
+"r": 495
+},
+{
+"t": "Home, Like Noplace Is There",
+"ar": "The Hotelier",
+"ranks": [
+[
+"Pitchfork 10s",
+121
+]
+],
+"m": 121.0,
+"r": 496
+},
+{
+"t": "Israelites",
+"ar": "Desmond Dekker",
+"ranks": [
+[
+"Pitchfork 60s",
+121
+]
+],
+"a": "desmond-dekker",
+"y": 1969,
+"m": 121.0,
+"r": 496
+},
+{
+"t": "Trans-Europe Express",
+"ar": "Kraftwerk",
+"ranks": [
+[
+"Pitchfork 70s",
+6
+],
+[
+"RS500",
+238
+]
+],
+"a": "kraftwerk",
+"y": 1977,
+"m": 122.0,
+"r": 498
+},
+{
+"t": "The Downward Spiral",
+"ar": "Nine Inch Nails",
+"ranks": [
+[
+"RS500",
+122
+]
+],
+"a": "nine-inch-nails",
+"y": 1994,
+"m": 122.0,
+"r": 499
+},
+{
+"t": "Lush",
+"ar": "Snail Mail",
+"ranks": [
+[
+"Pitchfork 10s",
+122
+]
+],
+"a": "snail-mail",
+"y": 2018,
+"m": 122.0,
+"r": 499
+},
+{
+"t": "Afro-Latin Soul, Vol. 1",
+"ar": "Mulatu Astatke",
+"ranks": [
+[
+"Pitchfork 60s",
+122
+]
+],
+"m": 122.0,
+"r": 499
+},
+{
+"t": "Beat Happening",
+"ar": "Beat Happening",
+"ranks": [
+[
+"Pitchfork 80s",
+122
+]
+],
+"m": 122.0,
+"r": 499
+},
+{
+"t": "Sunbather",
+"ar": "Deafheaven",
+"ranks": [
+[
+"Pitchfork 10s",
+123
+]
+],
+"a": "deafheaven",
+"y": 2013,
+"m": 123.0,
+"r": 503
+},
+{
+"t": "In the Groove",
+"ar": "Marvin Gaye",
+"ranks": [
+[
+"Pitchfork 60s",
+123
+]
+],
+"m": 123.0,
+"r": 503
+},
+{
+"t": "Raising Hell",
+"ar": "Run-D.M.C.",
+"ranks": [
+[
+"Pitchfork 80s",
+38
+],
+[
+"RS500",
+209
+]
+],
+"a": "run-d-m-c",
+"y": 1986,
+"m": 123.5,
+"r": 505
+},
+{
+"t": "Achtung Baby",
+"ar": "U2",
+"ranks": [
+[
+"RS500",
+124
+]
+],
+"a": "u2",
+"y": 1991,
+"m": 124.0,
+"r": 506
+},
+{
+"t": "Days",
+"ar": "Real Estate",
+"ranks": [
+[
+"Pitchfork 10s",
+124
+]
+],
+"m": 124.0,
+"r": 506
+},
+{
+"t": "Tunnel of Love",
+"ar": "Bruce Springsteen",
+"ranks": [
+[
+"Pitchfork 80s",
+124
+]
+],
+"m": 124.0,
+"r": 506
+},
+{
+"t": "Safe in the Hands of Love",
+"ar": "Yves Tumor",
+"ranks": [
+[
+"Pitchfork 10s",
+125
+]
+],
+"a": "yves-tumor",
+"y": 2018,
+"m": 125.0,
+"r": 509
+},
+{
+"t": "Black Woman",
+"ar": "Sonny Sharrock",
+"ranks": [
+[
+"Pitchfork 60s",
+125
+]
+],
+"m": 125.0,
+"r": 509
+},
+{
+"t": "Peter Gabriel",
+"ar": "Peter Gabriel",
+"ranks": [
+[
+"Pitchfork 80s",
+125
+]
+],
+"m": 125.0,
+"r": 509
+},
+{
+"t": "My Life",
+"ar": "Mary J. Blige",
+"ranks": [
+[
+"RS500",
+126
+]
+],
+"a": "mary-j-blige",
+"y": 1994,
+"m": 126.0,
+"r": 512
+},
+{
+"t": "Tomboy",
+"ar": "Panda Bear",
+"ranks": [
+[
+"Pitchfork 10s",
+126
+]
+],
+"a": "panda-bear",
+"y": 2011,
+"m": 126.0,
+"r": 512
+},
+{
+"t": "D-I-V-O-R-C-E",
+"ar": "Tammy Wynette",
+"ranks": [
+[
+"Pitchfork 60s",
+126
+]
+],
+"a": "tammy-wynette",
+"y": 1968,
+"m": 126.0,
+"r": 512
+},
+{
+"t": "At Last!",
+"ar": "Etta James",
+"ranks": [
+[
+"Pitchfork 60s",
+62
+],
+[
+"RS500",
+191
+]
+],
+"a": "etta-james",
+"y": 1960,
+"m": 126.5,
+"r": 515
+},
+{
+"t": "Teens of Denial",
+"ar": "Car Seat Headrest",
+"ranks": [
+[
+"Pitchfork 10s",
+127
+]
+],
+"m": 127.0,
+"r": 516
+},
+{
+"t": "Black Monk Time",
+"ar": "The Monks",
+"ranks": [
+[
+"Pitchfork 60s",
+127
+]
+],
+"a": "the-monks",
+"y": 1966,
+"m": 127.0,
+"r": 516
+},
+{
+"t": "Let’s Dance",
+"ar": "David Bowie",
+"ranks": [
+[
+"Pitchfork 80s",
+127
+]
+],
+"m": 127.0,
+"r": 516
+},
+{
+"t": "Loaded",
+"ar": "The Velvet Underground",
+"ranks": [
+[
+"Pitchfork 70s",
+14
+],
+[
+"RS500",
+242
+]
+],
+"m": 128.0,
+"r": 519
+},
+{
+"t": "A Night at the Opera",
+"ar": "Queen",
+"ranks": [
+[
+"RS500",
+128
+]
+],
+"a": "queen",
+"y": 1975,
+"m": 128.0,
+"r": 520
+},
+{
+"t": "A Moon Shaped Pool",
+"ar": "Radiohead",
+"ranks": [
+[
+"Pitchfork 10s",
+128
+]
+],
+"m": 128.0,
+"r": 520
+},
+{
+"t": "Live at Birdland",
+"ar": "John Coltrane",
+"ranks": [
+[
+"Pitchfork 60s",
+128
+]
+],
+"m": 128.0,
+"r": 520
+},
+{
+"t": "Bangs and Works Vol. 1: A Chicago Footwork Compilation",
+"ar": "Various Artists",
+"ranks": [
+[
+"Pitchfork 10s",
+129
+]
+],
+"m": 129.0,
+"r": 523
+},
+{
+"t": "The United States of America",
+"ar": "The United States of America",
+"ranks": [
+[
+"Pitchfork 60s",
+129
+]
+],
+"m": 129.0,
+"r": 523
+},
+{
+"t": "No One Can Do It Better",
+"ar": "The D.O.C.",
+"ranks": [
+[
+"Pitchfork 80s",
+129
+]
+],
+"m": 129.0,
+"r": 523
+},
+{
+"t": "Criminal Minded",
+"ar": "Boogie Down Productions",
+"ranks": [
+[
+"Pitchfork 80s",
+20
+],
+[
+"RS500",
+239
+]
+],
+"a": "boogie-down-productions",
+"y": 1987,
+"m": 129.5,
+"r": 526
+},
+{
+"t": "Lonerism",
+"ar": "Tame Impala",
+"ranks": [
+[
+"Pitchfork 10s",
+130
+]
+],
+"a": "tame-impala",
+"y": 2012,
+"m": 130.0,
+"r": 527
+},
+{
+"t": "A Christmas Gift for You from Phil Spector",
+"ar": "Various Artists",
+"ranks": [
+[
+"Pitchfork 60s",
+130
+]
+],
+"m": 130.0,
+"r": 527
+},
+{
+"t": "Scientist Rids the World of the Evil Curse of the Vampires",
+"ar": "Scientist",
+"ranks": [
+[
+"Pitchfork 80s",
+130
+]
+],
+"a": "scientist",
+"y": 1981,
+"m": 130.0,
+"r": 527
+},
+{
+"t": "Run the Jewels 2",
+"ar": "Run the Jewels",
+"ranks": [
+[
+"Pitchfork 10s",
+131
+]
+],
+"a": "run-the-jewels",
+"y": 2014,
+"m": 131.0,
+"r": 530
+},
+{
+"t": "Jimmy Cliff",
+"ar": "Jimmy Cliff",
+"ranks": [
+[
+"Pitchfork 60s",
+131
+]
+],
+"a": "jimmy-cliff",
+"y": 1969,
+"m": 131.0,
+"r": 530
+},
+{
+"t": "Ocean Rain",
+"ar": "Echo & the Bunnymen",
+"ranks": [
+[
+"Pitchfork 80s",
+131
+]
+],
+"a": "echo-the-bunnymen",
+"y": 1984,
+"m": 131.0,
+"r": 530
+},
+{
+"t": "Freedom",
+"ar": "Amen Dunes",
+"ranks": [
+[
+"Pitchfork 10s",
+132
+]
+],
+"m": 132.0,
+"r": 533
+},
+{
+"t": "Steve McQueen",
+"ar": "Prefab Sprout",
+"ranks": [
+[
+"Pitchfork 80s",
+132
+]
+],
+"a": "prefab-sprout",
+"y": 1985,
+"m": 132.0,
+"r": 533
+},
+{
+"t": "Singles Going Steady",
+"ar": "Buzzcocks",
+"ranks": [
+[
+"Pitchfork 70s",
+16
+],
+[
+"RS500",
+250
+]
+],
+"a": "buzzcocks",
+"y": 1979,
+"m": 133.0,
+"r": 535
+},
+{
+"t": "Bad",
+"ar": "Michael Jackson",
+"ranks": [
+[
+"Pitchfork 80s",
+72
+],
+[
+"RS500",
+194
+]
+],
+"a": "michael-jackson",
+"y": 1987,
+"m": 133.0,
+"r": 536
+},
+{
+"t": "Hejira",
+"ar": "Joni Mitchell",
+"ranks": [
+[
+"RS500",
+133
+]
+],
+"a": "joni-mitchell",
+"y": 1976,
+"m": 133.0,
+"r": 537
+},
+{
+"t": "Zentropy",
+"ar": "Frankie Cosmos",
+"ranks": [
+[
+"Pitchfork 10s",
+133
+]
+],
+"m": 133.0,
+"r": 537
+},
+{
+"t": "Aretha Now",
+"ar": "Aretha Franklin",
+"ranks": [
+[
+"Pitchfork 60s",
+133
+]
+],
+"m": 133.0,
+"r": 537
+},
+{
+"t": "Skylarking",
+"ar": "XTC",
+"ranks": [
+[
+"Pitchfork 80s",
+133
+]
+],
+"a": "xtc",
+"y": 1986,
+"m": 133.0,
+"r": 537
+},
+{
+"t": "Giant Steps",
+"ar": "John Coltrane",
+"ranks": [
+[
+"Pitchfork 60s",
+36
+],
+[
+"RS500",
+232
+]
+],
+"a": "john-coltrane",
+"y": 1960,
+"m": 134.0,
+"r": 541
+},
+{
+"t": "The Score",
+"ar": "Fugees",
+"ranks": [
+[
+"RS500",
+134
+]
+],
+"a": "fugees",
+"y": 1996,
+"m": 134.0,
+"r": 542
+},
+{
+"t": "Hurry Up, We’re Dreaming",
+"ar": "M83",
+"ranks": [
+[
+"Pitchfork 10s",
+134
+]
+],
+"m": 134.0,
+"r": 542
+},
+{
+"t": "Money Jungle",
+"ar": "Duke Ellington",
+"ranks": [
+[
+"Pitchfork 60s",
+134
+]
+],
+"a": "duke-ellington",
+"y": 1963,
+"m": 134.0,
+"r": 542
+},
+{
+"t": "Nothing's Shocking",
+"ar": "Jane's Addiction",
+"ranks": [
+[
+"Pitchfork 80s",
+134
+]
+],
+"a": "jane-s-addiction",
+"y": 1988,
+"m": 134.0,
+"r": 542
+},
+{
+"t": "Helplessness Blues",
+"ar": "Fleet Foxes",
+"ranks": [
+[
+"Pitchfork 10s",
+135
+]
+],
+"a": "fleet-foxes",
+"y": 2011,
+"m": 135.0,
+"r": 546
+},
+{
+"t": "Fred Neil",
+"ar": "Fred Neil",
+"ranks": [
+[
+"Pitchfork 60s",
+135
+]
+],
+"m": 135.0,
+"r": 546
+},
+{
+"t": "Songs About Fucking",
+"ar": "Big Black",
+"ranks": [
+[
+"Pitchfork 80s",
+135
+]
+],
+"a": "big-black",
+"y": 1987,
+"m": 135.0,
+"r": 546
+},
+{
+"t": "Willy and the Poor Boys",
+"ar": "Creedence Clearwater Revival",
+"ranks": [
+[
+"Pitchfork 60s",
+78
+],
+[
+"RS500",
+193
+]
+],
+"a": "creedence-clearwater-revival",
+"y": 1969,
+"m": 135.5,
+"r": 549
+},
+{
+"t": "Ravedeath, 1972",
+"ar": "Tim Hecker",
+"ranks": [
+[
+"Pitchfork 10s",
+136
+]
+],
+"a": "tim-hecker",
+"y": 2011,
+"m": 136.0,
+"r": 550
+},
+{
+"t": "Crying",
+"ar": "Roy Orbison",
+"ranks": [
+[
+"Pitchfork 60s",
+136
+]
+],
+"m": 136.0,
+"r": 550
+},
+{
+"t": "Raw Like Sushi",
+"ar": "Neneh Cherry",
+"ranks": [
+[
+"Pitchfork 80s",
+136
+]
+],
+"a": "neneh-cherry",
+"y": 1989,
+"m": 136.0,
+"r": 550
+},
+{
+"t": "Pretenders",
+"ar": "The Pretenders",
+"ranks": [
+[
+"Pitchfork 80s",
+121
+],
+[
+"RS500",
+152
+]
+],
+"a": "the-pretenders",
+"y": 1979,
+"m": 136.5,
+"r": 553
+},
+{
+"t": "Live.Love.A$AP",
+"ar": "A$AP Rocky",
+"ranks": [
+[
+"Pitchfork 10s",
+137
+]
+],
+"a": "a-ap-rocky",
+"y": 2011,
+"m": 137.0,
+"r": 554
+},
+{
+"t": "It’s Our Thing",
+"ar": "The Isley Brothers",
+"ranks": [
+[
+"Pitchfork 60s",
+137
+]
+],
+"m": 137.0,
+"r": 554
+},
+{
+"t": "Dance Hall Style",
+"ar": "Horace Andy",
+"ranks": [
+[
+"Pitchfork 80s",
+137
+]
+],
+"a": "horace-andy",
+"y": 1982,
+"m": 137.0,
+"r": 554
+},
+{
+"t": "Either/Or",
+"ar": "Elliott Smith",
+"ranks": [
+[
+"Pitchfork 90s",
+59
+],
+[
+"RS500",
+216
+]
+],
+"a": "elliott-smith",
+"y": 1997,
+"m": 137.5,
+"r": 557
+},
+{
+"t": "Midnight Marauders",
+"ar": "A Tribe Called Quest",
+"ranks": [
+[
+"Pitchfork 90s",
+75
+],
+[
+"RS500",
+201
+]
+],
+"a": "a-tribe-called-quest",
+"y": 1993,
+"m": 138.0,
+"r": 558
+},
+{
+"t": "The Immaculate Collection",
+"ar": "Madonna",
+"ranks": [
+[
+"RS500",
+138
+]
+],
+"m": 138.0,
+"r": 559
+},
+{
+"t": "Sound & Color",
+"ar": "Alabama Shakes",
+"ranks": [
+[
+"Pitchfork 10s",
+138
+]
+],
+"m": 138.0,
+"r": 559
+},
+{
+"t": "The Magic City",
+"ar": "Sun Ra and His Arkestra",
+"ranks": [
+[
+"Pitchfork 60s",
+138
+]
+],
+"m": 138.0,
+"r": 559
+},
+{
+"t": "Long Live the Kane",
+"ar": "Big Daddy Kane",
+"ranks": [
+[
+"Pitchfork 80s",
+138
+]
+],
+"a": "big-daddy-kane",
+"y": 1988,
+"m": 138.0,
+"r": 559
+},
+{
+"t": "Paranoid",
+"ar": "Black Sabbath",
+"ranks": [
+[
+"RS500",
+139
+]
+],
+"a": "black-sabbath",
+"y": 1970,
+"m": 139.0,
+"r": 563
+},
+{
+"t": "Does It Look Like I’m Here?",
+"ar": "Emeralds",
+"ranks": [
+[
+"Pitchfork 10s",
+139
+]
+],
+"m": 139.0,
+"r": 563
+},
+{
+"t": "For Once in My Life",
+"ar": "Stevie Wonder",
+"ranks": [
+[
+"Pitchfork 60s",
+139
+]
+],
+"m": 139.0,
+"r": 563
+},
+{
+"t": "Vini Reilly",
+"ar": "The Durutti Column",
+"ranks": [
+[
+"Pitchfork 80s",
+139
+]
+],
+"m": 139.0,
+"r": 563
+},
+{
+"t": "Catch a Fire",
+"ar": "Bob Marley & the Wailers",
+"ranks": [
+[
+"RS500",
+140
+]
+],
+"a": "bob-marley-the-wailers",
+"y": 1973,
+"m": 140.0,
+"r": 567
+},
+{
+"t": "Sunbathing Animal",
+"ar": "Parquet Courts",
+"ranks": [
+[
+"Pitchfork 10s",
+140
+]
+],
+"m": 140.0,
+"r": 567
+},
+{
+"t": "Black Christ of the Andes",
+"ar": "Mary Lou Williams",
+"ranks": [
+[
+"Pitchfork 60s",
+140
+]
+],
+"a": "mary-lou-williams",
+"y": 1964,
+"m": 140.0,
+"r": 567
+},
+{
+"t": "The Cactus Album",
+"ar": "3rd Bass",
+"ranks": [
+[
+"Pitchfork 80s",
+140
+]
+],
+"m": 140.0,
+"r": 567
+},
+{
+"t": "Entertainment!",
+"ar": "Gang of Four",
+"ranks": [
+[
+"Pitchfork 70s",
+8
+],
+[
+"RS500",
+273
+]
+],
+"a": "gang-of-four",
+"y": 1979,
+"m": 140.5,
+"r": 571
+},
+{
+"t": "Power, Corruption & Lies",
+"ar": "New Order",
+"ranks": [
+[
+"Pitchfork 80s",
+19
+],
+[
+"RS500",
+262
+]
+],
+"a": "new-order",
+"y": 1983,
+"m": 140.5,
+"r": 572
+},
+{
+"t": "Rich Forever",
+"ar": "Rick Ross",
+"ranks": [
+[
+"Pitchfork 10s",
+141
+]
+],
+"a": "rick-ross",
+"y": 2012,
+"m": 141.0,
+"r": 573
+},
+{
+"t": "Anthems in Eden",
+"ar": "Shirley Collins",
+"ranks": [
+[
+"Pitchfork 60s",
+141
+]
+],
+"a": "shirley-collins",
+"y": 1969,
+"m": 141.0,
+"r": 573
+},
+{
+"t": "To Mega Therion",
+"ar": "Celtic Frost",
+"ranks": [
+[
+"Pitchfork 80s",
+141
+]
+],
+"a": "celtic-frost",
+"y": 1985,
+"m": 141.0,
+"r": 573
+},
+{
+"t": "Yeezus",
+"ar": "Kanye West",
+"ranks": [
+[
+"Pitchfork 10s",
+15
+],
+[
+"RS500",
+269
+]
+],
+"m": 142.0,
+"r": 576
+},
+{
+"t": "She's So Unusual",
+"ar": "Cyndi Lauper",
+"ranks": [
+[
+"Pitchfork 80s",
+100
+],
+[
+"RS500",
+184
+]
+],
+"a": "cyndi-lauper",
+"y": 1983,
+"m": 142.0,
+"r": 577
+},
+{
+"t": "Agora",
+"ar": "Fennesz",
+"ranks": [
+[
+"Pitchfork 10s",
+142
+]
+],
+"m": 142.0,
+"r": 578
+},
+{
+"t": "September of My Years",
+"ar": "Frank Sinatra",
+"ranks": [
+[
+"Pitchfork 60s",
+142
+]
+],
+"m": 142.0,
+"r": 578
+},
+{
+"t": "Through the Looking Glass",
+"ar": "Midori Takada",
+"ranks": [
+[
+"Pitchfork 80s",
+142
+]
+],
+"a": "midori-takada",
+"y": 1983,
+"m": 142.0,
+"r": 578
+},
+{
+"t": "Titanic Rising",
+"ar": "Weyes Blood",
+"ranks": [
+[
+"Pitchfork 10s",
+143
+]
+],
+"a": "weyes-blood",
+"y": 2019,
+"m": 143.0,
+"r": 581
+},
+{
+"t": "Oar",
+"ar": "Alexander “Skip” Spence",
+"ranks": [
+[
+"Pitchfork 60s",
+143
+]
+],
+"m": 143.0,
+"r": 581
+},
+{
+"t": "Milo Goes to College",
+"ar": "Descendents",
+"ranks": [
+[
+"Pitchfork 80s",
+143
+]
+],
+"a": "descendents",
+"y": 1982,
+"m": 143.0,
+"r": 581
+},
+{
+"t": "Let England Shake",
+"ar": "PJ Harvey",
+"ranks": [
+[
+"Pitchfork 10s",
+144
+]
+],
+"m": 144.0,
+"r": 584
+},
+{
+"t": "Song of Innocence",
+"ar": "David Axelrod",
+"ranks": [
+[
+"Pitchfork 60s",
+144
+]
+],
+"a": "david-axelrod",
+"y": 1968,
+"m": 144.0,
+"r": 584
+},
+{
+"t": "Odessey and Oracle",
+"ar": "The Zombies",
+"ranks": [
+[
+"Pitchfork 60s",
+47
+],
+[
+"RS500",
+243
+]
+],
+"a": "the-zombies",
+"y": 1968,
+"m": 145.0,
+"r": 586
+},
+{
+"t": "The Marshall Mathers LP",
+"ar": "Eminem",
+"ranks": [
+[
+"RS500",
+145
+]
+],
+"a": "eminem",
+"y": 2000,
+"m": 145.0,
+"r": 587
+},
+{
+"t": "Finally Rich",
+"ar": "Chief Keef",
+"ranks": [
+[
+"Pitchfork 10s",
+145
+]
+],
+"a": "chief-keef",
+"y": 2012,
+"m": 145.0,
+"r": 587
+},
+{
+"t": "Blasé",
+"ar": "Archie Shepp",
+"ranks": [
+[
+"Pitchfork 60s",
+145
+]
+],
+"m": 145.0,
+"r": 587
+},
+{
+"t": "Hi, How Are You: The Unfinished Album",
+"ar": "Daniel Johnston",
+"ranks": [
+[
+"Pitchfork 80s",
+145
+]
+],
+"m": 145.0,
+"r": 587
+},
+{
+"t": "The Bends",
+"ar": "Radiohead",
+"ranks": [
+[
+"Pitchfork 90s",
+15
+],
+[
+"RS500",
+276
+]
+],
+"m": 145.5,
+"r": 591
+},
+{
+"t": "De La Soul Is Dead",
+"ar": "De La Soul",
+"ranks": [
+[
+"Pitchfork 90s",
+63
+],
+[
+"RS500",
+228
+]
+],
+"a": "de-la-soul",
+"y": 1991,
+"m": 145.5,
+"r": 592
+},
+{
+"t": "Compilation",
+"ar": "Sheer Mag",
+"ranks": [
+[
+"Pitchfork 10s",
+146
+]
+],
+"m": 146.0,
+"r": 593
+},
+{
+"t": "Samba Esquema Novo",
+"ar": "Jorge Ben",
+"ranks": [
+[
+"Pitchfork 60s",
+146
+]
+],
+"m": 146.0,
+"r": 593
+},
+{
+"t": "Grip It! On That Other Level",
+"ar": "Geto Boys",
+"ranks": [
+[
+"Pitchfork 80s",
+146
+]
+],
+"m": 146.0,
+"r": 593
+},
+{
+"t": "Golden Hour",
+"ar": "Kacey Musgraves",
+"ranks": [
+[
+"Pitchfork 10s",
+23
+],
+[
+"RS500",
+270
+]
+],
+"a": "kacey-musgraves",
+"y": 2018,
+"m": 146.5,
+"r": 596
+},
+{
+"t": "High Violet",
+"ar": "The National",
+"ranks": [
+[
+"Pitchfork 10s",
+147
+]
+],
+"a": "the-national",
+"y": 2010,
+"m": 147.0,
+"r": 597
+},
+{
+"t": "Eternal Rhythm",
+"ar": "Don Cherry",
+"ranks": [
+[
+"Pitchfork 60s",
+147
+]
+],
+"m": 147.0,
+"r": 597
+},
+{
+"t": "In the Gardens Where We Feel Secure",
+"ar": "Virginia Astley",
+"ranks": [
+[
+"Pitchfork 80s",
+147
+]
+],
+"m": 147.0,
+"r": 597
+},
+{
+"t": "Check Your Head",
+"ar": "Beastie Boys",
+"ranks": [
+[
+"Pitchfork 90s",
+34
+],
+[
+"RS500",
+261
+]
+],
+"a": "beastie-boys",
+"y": 1992,
+"m": 147.5,
+"r": 600
+},
+{
+"t": "Licensed to Ill",
+"ar": "Beastie Boys",
+"ranks": [
+[
+"Pitchfork 80s",
+103
+],
+[
+"RS500",
+192
+]
+],
+"a": "beastie-boys",
+"y": 1986,
+"m": 147.5,
+"r": 601
+},
+{
+"t": "Space Is Only Noise",
+"ar": "Nicolas Jaar",
+"ranks": [
+[
+"Pitchfork 10s",
+148
+]
+],
+"a": "nicolas-jaar",
+"y": 2011,
+"m": 148.0,
+"r": 602
+},
+{
+"t": "Rites of Spring",
+"ar": "Rites of Spring",
+"ranks": [
+[
+"Pitchfork 80s",
+148
+]
+],
+"a": "rites-of-spring",
+"y": 1985,
+"m": 148.0,
+"r": 602
+},
+{
+"t": "White Light/White Heat",
+"ar": "The Velvet Underground",
+"ranks": [
+[
+"Pitchfork 60s",
+26
+],
+[
+"RS500",
+272
+]
+],
+"a": "the-velvet-underground",
+"y": 1968,
+"m": 149.0,
+"r": 604
+},
+{
+"t": "John Prine",
+"ar": "John Prine",
+"ranks": [
+[
+"RS500",
+149
+]
+],
+"a": "john-prine",
+"y": 1971,
+"m": 149.0,
+"r": 605
+},
+{
+"t": "2",
+"ar": "Mac DeMarco",
+"ranks": [
+[
+"Pitchfork 10s",
+149
+]
+],
+"m": 149.0,
+"r": 605
+},
+{
+"t": "Father of Folk Blues",
+"ar": "Son House",
+"ranks": [
+[
+"Pitchfork 60s",
+149
+]
+],
+"m": 149.0,
+"r": 605
+},
+{
+"t": "Wish You Were Here",
+"ar": "Pink Floyd",
+"ranks": [
+[
+"Pitchfork 70s",
+36
+],
+[
+"RS500",
+264
+]
+],
+"a": "pink-floyd",
+"y": 1975,
+"m": 150.0,
+"r": 608
+},
+{
+"t": "Playboi Carti",
+"ar": "Playboi Carti",
+"ranks": [
+[
+"Pitchfork 10s",
+150
+]
+],
+"m": 150.0,
+"r": 609
+},
+{
+"t": "Olé Coltrane",
+"ar": "John Coltrane",
+"ranks": [
+[
+"Pitchfork 60s",
+150
+]
+],
+"m": 150.0,
+"r": 609
+},
+{
+"t": "The Well-Tuned Piano",
+"ar": "La Monte Young",
+"ranks": [
+[
+"Pitchfork 80s",
+150
+]
+],
+"a": "la-monte-young",
+"y": 1987,
+"m": 150.0,
+"r": 609
+},
+{
+"t": "The Fame Monster",
+"ar": "Lady Gaga",
+"ranks": [
+[
+"Pitchfork 10s",
+151
+]
+],
+"a": "lady-gaga",
+"y": 2009,
+"m": 151.0,
+"r": 612
+},
+{
+"t": "The Black Record",
+"ar": "La Monte Young / Marian Zazeela",
+"ranks": [
+[
+"Pitchfork 60s",
+151
+]
+],
+"m": 151.0,
+"r": 612
+},
+{
+"t": "Compilation",
+"ar": "The Clean",
+"ranks": [
+[
+"Pitchfork 80s",
+151
+]
+],
+"m": 151.0,
+"r": 612
+},
+{
+"t": "Ces gens-là",
+"ar": "Jacques Brel",
+"ranks": [
+[
+"Pitchfork 60s",
+152
+]
+],
+"a": "jacques-brel",
+"y": 1966,
+"m": 152.0,
+"r": 615
+},
+{
+"t": "II",
+"ar": "Meat Puppets",
+"ranks": [
+[
+"Pitchfork 80s",
+152
+]
+],
+"m": 152.0,
+"r": 615
+},
+{
+"t": "Purple Mountains",
+"ar": "Purple Mountains",
+"ranks": [
+[
+"Pitchfork 10s",
+153
+]
+],
+"m": 153.0,
+"r": 617
+},
+{
+"t": "We Insist!",
+"ar": "Max Roach",
+"ranks": [
+[
+"Pitchfork 60s",
+153
+]
+],
+"a": "max-roach",
+"y": 1960,
+"m": 153.0,
+"r": 617
+},
+{
+"t": "Dolmen Music",
+"ar": "Meredith Monk",
+"ranks": [
+[
+"Pitchfork 80s",
+153
+]
+],
+"a": "meredith-monk",
+"y": 1981,
+"m": 153.0,
+"r": 617
+},
+{
+"t": "Amazing Grace",
+"ar": "Aretha Franklin",
+"ranks": [
+[
+"RS500",
+154
+]
+],
+"a": "aretha-franklin",
+"y": 1972,
+"m": 154.0,
+"r": 620
+},
+{
+"t": "Under the Skin",
+"ar": "Mica Levi",
+"ranks": [
+[
+"Pitchfork 10s",
+154
+]
+],
+"a": "mica-levi",
+"y": 2014,
+"m": 154.0,
+"r": 620
+},
+{
+"t": "La La Means I Love You",
+"ar": "The Delfonics",
+"ranks": [
+[
+"Pitchfork 60s",
+154
+]
+],
+"a": "the-delfonics",
+"y": 1968,
+"m": 154.0,
+"r": 620
+},
+{
+"t": "Radio",
+"ar": "LL Cool J",
+"ranks": [
+[
+"Pitchfork 80s",
+154
+]
+],
+"a": "ll-cool-j",
+"y": 1985,
+"m": 154.0,
+"r": 620
+},
+{
+"t": "Post",
+"ar": "Björk",
+"ranks": [
+[
+"Pitchfork 90s",
+20
+],
+[
+"RS500",
+289
+]
+],
+"a": "bjork",
+"y": 1995,
+"m": 154.5,
+"r": 624
+},
+{
+"t": "The Freewheelin’ Bob Dylan",
+"ar": "Bob Dylan",
+"ranks": [
+[
+"Pitchfork 60s",
+55
+],
+[
+"RS500",
+255
+]
+],
+"m": 155.0,
+"r": 625
+},
+{
+"t": "The Black Album",
+"ar": "Jay-Z",
+"ranks": [
+[
+"RS500",
+155
+]
+],
+"a": "jay-z",
+"y": 2003,
+"m": 155.0,
+"r": 626
+},
+{
+"t": "Savage Mode",
+"ar": "21 Savage / Metro Boomin",
+"ranks": [
+[
+"Pitchfork 10s",
+155
+]
+],
+"m": 155.0,
+"r": 626
+},
+{
+"t": "Moondog",
+"ar": "Moondog",
+"ranks": [
+[
+"Pitchfork 60s",
+155
+]
+],
+"m": 155.0,
+"r": 626
+},
+{
+"t": "Imperial Bedroom",
+"ar": "Elvis Costello",
+"ranks": [
+[
+"Pitchfork 80s",
+155
+]
+],
+"a": "elvis-costello",
+"y": 1982,
+"m": 155.0,
+"r": 626
+},
+{
+"t": "The Voyager",
+"ar": "Jenny Lewis",
+"ranks": [
+[
+"Pitchfork 10s",
+156
+]
+],
+"m": 156.0,
+"r": 630
+},
+{
+"t": "Live at the “Golden Circle” Stockholm Vol. 1",
+"ar": "Ornette Coleman Trio",
+"ranks": [
+[
+"Pitchfork 60s",
+156
+]
+],
+"m": 156.0,
+"r": 630
+},
+{
+"t": "Hotter Than July",
+"ar": "Stevie Wonder",
+"ranks": [
+[
+"Pitchfork 80s",
+156
+]
+],
+"m": 156.0,
+"r": 630
+},
+{
+"t": "(What's the Story) Morning Glory?",
+"ar": "Oasis",
+"ranks": [
+[
+"RS500",
+157
+]
+],
+"a": "oasis",
+"y": 1995,
+"m": 157.0,
+"r": 633
+},
+{
+"t": "A Brief Inquiry Into Online Relationships",
+"ar": "The 1975",
+"ranks": [
+[
+"Pitchfork 10s",
+157
+]
+],
+"m": 157.0,
+"r": 633
+},
+{
+"t": "Mama Tried",
+"ar": "Merle Haggard",
+"ranks": [
+[
+"Pitchfork 60s",
+157
+]
+],
+"a": "merle-haggard",
+"y": 1968,
+"m": 157.0,
+"r": 633
+},
+{
+"t": "Lyte as a Rock",
+"ar": "MC Lyte",
+"ranks": [
+[
+"Pitchfork 80s",
+157
+]
+],
+"a": "mc-lyte",
+"y": 1988,
+"m": 157.0,
+"r": 633
+},
+{
+"t": "Mama's Gun",
+"ar": "Erykah Badu",
+"ranks": [
+[
+"RS500",
+158
+]
+],
+"a": "erykah-badu",
+"y": 2000,
+"m": 158.0,
+"r": 637
+},
+{
+"t": "Treats",
+"ar": "Sleigh Bells",
+"ranks": [
+[
+"Pitchfork 10s",
+158
+]
+],
+"m": 158.0,
+"r": 637
+},
+{
+"t": "A Monastic Trio",
+"ar": "Alice Coltrane",
+"ranks": [
+[
+"Pitchfork 60s",
+158
+]
+],
+"m": 158.0,
+"r": 637
+},
+{
+"t": "British Steel",
+"ar": "Judas Priest",
+"ranks": [
+[
+"Pitchfork 80s",
+158
+]
+],
+"a": "judas-priest",
+"y": 1980,
+"m": 158.0,
+"r": 637
+},
+{
+"t": "A Seat at the Table",
+"ar": "Solange",
+"ranks": [
+[
+"Pitchfork 10s",
+6
+],
+[
+"RS500",
+312
+]
+],
+"a": "solange",
+"y": 2016,
+"m": 159.0,
+"r": 641
+},
+{
+"t": "Only Built 4 Cuban Linx...",
+"ar": "Raekwon",
+"ranks": [
+[
+"Pitchfork 90s",
+99
+],
+[
+"RS500",
+219
+]
+],
+"a": "raekwon",
+"y": 1995,
+"m": 159.0,
+"r": 642
+},
+{
+"t": "Synchronicity",
+"ar": "The Police",
+"ranks": [
+[
+"RS500",
+159
+]
+],
+"a": "the-police",
+"y": 1983,
+"m": 159.0,
+"r": 643
+},
+{
+"t": "Foundations of Burden",
+"ar": "Pallbearer",
+"ranks": [
+[
+"Pitchfork 10s",
+159
+]
+],
+"a": "pallbearer",
+"y": 2014,
+"m": 159.0,
+"r": 643
+},
+{
+"t": "Acid",
+"ar": "Ray Barretto",
+"ranks": [
+[
+"Pitchfork 60s",
+159
+]
+],
+"a": "ray-barretto",
+"y": 1968,
+"m": 159.0,
+"r": 643
+},
+{
+"t": "Double Nickels on the Dime",
+"ar": "Minutemen",
+"ranks": [
+[
+"Pitchfork 80s",
+52
+],
+[
+"RS500",
+267
+]
+],
+"a": "minutemen",
+"y": 1984,
+"m": 159.5,
+"r": 646
+},
+{
+"t": "Weezer",
+"ar": "Weezer",
+"ranks": [
+[
+"Pitchfork 90s",
+26
+],
+[
+"RS500",
+294
+]
+],
+"a": "weezer",
+"y": 2001,
+"m": 160.0,
+"r": 647
+},
+{
+"t": "Ten",
+"ar": "Pearl Jam",
+"ranks": [
+[
+"RS500",
+160
+]
+],
+"a": "pearl-jam",
+"y": 1991,
+"m": 160.0,
+"r": 648
+},
+{
+"t": "Room 25",
+"ar": "Noname",
+"ranks": [
+[
+"Pitchfork 10s",
+160
+]
+],
+"a": "noname",
+"y": 2018,
+"m": 160.0,
+"r": 648
+},
+{
+"t": "I Ain't Marching Anymore",
+"ar": "Phil Ochs",
+"ranks": [
+[
+"Pitchfork 60s",
+160
+]
+],
+"a": "phil-ochs",
+"y": 1965,
+"m": 160.0,
+"r": 648
+},
+{
+"t": "Ammnesia",
+"ar": "Mr. Fingers",
+"ranks": [
+[
+"Pitchfork 80s",
+160
+]
+],
+"a": "mr-fingers",
+"y": 1989,
+"m": 160.0,
+"r": 648
+},
+{
+"t": "Closer",
+"ar": "Joy Division",
+"ranks": [
+[
+"Pitchfork 80s",
+12
+],
+[
+"RS500",
+309
+]
+],
+"a": "joy-division",
+"y": 1980,
+"m": 160.5,
+"r": 652
+},
+{
+"t": "Head Hunters",
+"ar": "Herbie Hancock",
+"ranks": [
+[
+"Pitchfork 70s",
+68
+],
+[
+"RS500",
+254
+]
+],
+"a": "herbie-hancock",
+"y": 1973,
+"m": 161.0,
+"r": 653
+},
+{
+"t": "Crosby, Stills & Nash",
+"ar": "Crosby, Stills & Nash",
+"ranks": [
+[
+"RS500",
+161
+]
+],
+"m": 161.0,
+"r": 654
+},
+{
+"t": "I like it when you sleep…",
+"ar": "The 1975",
+"ranks": [
+[
+"Pitchfork 10s",
+161
+]
+],
+"m": 161.0,
+"r": 654
+},
+{
+"t": "An Electric Storm",
+"ar": "White Noise",
+"ranks": [
+[
+"Pitchfork 60s",
+161
+]
+],
+"m": 161.0,
+"r": 654
+},
+{
+"t": "Shoot Out the Lights",
+"ar": "Richard & Linda Thompson",
+"ranks": [
+[
+"Pitchfork 80s",
+161
+]
+],
+"a": "richard-linda-thompson",
+"y": 1982,
+"m": 161.0,
+"r": 654
+},
+{
+"t": "Metamodern Sounds in Country Music",
+"ar": "Sturgill Simpson",
+"ranks": [
+[
+"Pitchfork 10s",
+162
+]
+],
+"a": "sturgill-simpson",
+"y": 2014,
+"m": 162.0,
+"r": 658
+},
+{
+"t": "Syncro System",
+"ar": "King Sunny Adé & His African Beats",
+"ranks": [
+[
+"Pitchfork 80s",
+162
+]
+],
+"m": 162.0,
+"r": 658
+},
+{
+"t": "Blue Lines",
+"ar": "Massive Attack",
+"ranks": [
+[
+"Pitchfork 90s",
+85
+],
+[
+"RS500",
+241
+]
+],
+"a": "massive-attack",
+"y": 1991,
+"m": 163.0,
+"r": 660
+},
+{
+"t": "Dreamchasers 2",
+"ar": "Meek Mill",
+"ranks": [
+[
+"Pitchfork 10s",
+163
+]
+],
+"m": 163.0,
+"r": 661
+},
+{
+"t": "Merry Christmas, Mr. Lawrence",
+"ar": "Ryuichi Sakamoto",
+"ranks": [
+[
+"Pitchfork 80s",
+163
+]
+],
+"m": 163.0,
+"r": 661
+},
+{
+"t": "The Modern Lovers",
+"ar": "The Modern Lovers",
+"ranks": [
+[
+"Pitchfork 70s",
+40
+],
+[
+"RS500",
+288
+]
+],
+"a": "the-modern-lovers",
+"y": 1976,
+"m": 164.0,
+"r": 663
+},
+{
+"t": "Painted Shut",
+"ar": "Hop Along",
+"ranks": [
+[
+"Pitchfork 10s",
+164
+]
+],
+"m": 164.0,
+"r": 664
+},
+{
+"t": "Deep Listening",
+"ar": "Pauline Oliveros",
+"ranks": [
+[
+"Pitchfork 80s",
+164
+]
+],
+"a": "pauline-oliveros",
+"y": 1989,
+"m": 164.0,
+"r": 664
+},
+{
+"t": "Everybody Works",
+"ar": "Jay Som",
+"ranks": [
+[
+"Pitchfork 10s",
+165
+]
+],
+"m": 165.0,
+"r": 666
+},
+{
+"t": "The Bridge",
+"ar": "Sonny Rollins",
+"ranks": [
+[
+"Pitchfork 60s",
+165
+]
+],
+"a": "sonny-rollins",
+"y": 1962,
+"m": 165.0,
+"r": 666
+},
+{
+"t": "Jane From Occupied Europe",
+"ar": "Swell Maps",
+"ranks": [
+[
+"Pitchfork 80s",
+165
+]
+],
+"m": 165.0,
+"r": 666
+},
+{
+"t": "Pink Flag",
+"ar": "Wire",
+"ranks": [
+[
+"Pitchfork 70s",
+22
+],
+[
+"RS500",
+310
+]
+],
+"a": "wire",
+"y": 1977,
+"m": 166.0,
+"r": 669
+},
+{
+"t": "Here Come the Warm Jets",
+"ar": "Brian Eno",
+"ranks": [
+[
+"Pitchfork 70s",
+24
+],
+[
+"RS500",
+308
+]
+],
+"m": 166.0,
+"r": 670
+},
+{
+"t": "The Pinkprint",
+"ar": "Nicki Minaj",
+"ranks": [
+[
+"Pitchfork 10s",
+166
+]
+],
+"a": "nicki-minaj",
+"y": 2014,
+"m": 166.0,
+"r": 671
+},
+{
+"t": "The Notorious Byrd Brothers",
+"ar": "The Byrds",
+"ranks": [
+[
+"Pitchfork 60s",
+166
+]
+],
+"a": "the-byrds",
+"y": 1968,
+"m": 166.0,
+"r": 671
+},
+{
+"t": "Rhyme Pays",
+"ar": "Ice-T",
+"ranks": [
+[
+"Pitchfork 80s",
+166
+]
+],
+"m": 166.0,
+"r": 671
+},
+{
+"t": "Violator",
+"ar": "Depeche Mode",
+"ranks": [
+[
+"RS500",
+167
+]
+],
+"a": "depeche-mode",
+"y": 1990,
+"m": 167.0,
+"r": 674
+},
+{
+"t": "DSU",
+"ar": "(Sandy) Alex G",
+"ranks": [
+[
+"Pitchfork 10s",
+167
+]
+],
+"m": 167.0,
+"r": 674
+},
+{
+"t": "Keep On Pushing",
+"ar": "The Impressions",
+"ranks": [
+[
+"Pitchfork 60s",
+167
+]
+],
+"m": 167.0,
+"r": 674
+},
+{
+"t": "Playing with a Different Sex",
+"ar": "Au Pairs",
+"ranks": [
+[
+"Pitchfork 80s",
+167
+]
+],
+"a": "au-pairs",
+"y": 1981,
+"m": 167.0,
+"r": 674
+},
+{
+"t": "Modern Vampires of the City",
+"ar": "Vampire Weekend",
+"ranks": [
+[
+"Pitchfork 10s",
+7
+],
+[
+"RS500",
+328
+]
+],
+"a": "vampire-weekend",
+"y": 2013,
+"m": 167.5,
+"r": 678
+},
+{
+"t": "Heaven or Las Vegas",
+"ar": "Cocteau Twins",
+"ranks": [
+[
+"Pitchfork 90s",
+90
+],
+[
+"RS500",
+245
+]
+],
+"a": "cocteau-twins",
+"y": 1990,
+"m": 167.5,
+"r": 679
+},
+{
+"t": "Endtroducing.....",
+"ar": "DJ Shadow",
+"ranks": [
+[
+"Pitchfork 90s",
+7
+],
+[
+"RS500",
+329
+]
+],
+"a": "dj-shadow",
+"y": 1996,
+"m": 168.0,
+"r": 680
+},
+{
+"t": "Can't Buy a Thrill",
+"ar": "Steely Dan",
+"ranks": [
+[
+"RS500",
+168
+]
+],
+"a": "steely-dan",
+"y": 1972,
+"m": 168.0,
+"r": 681
+},
+{
+"t": "The Magic Place",
+"ar": "Julianna Barwick",
+"ranks": [
+[
+"Pitchfork 10s",
+168
+]
+],
+"m": 168.0,
+"r": 681
+},
+{
+"t": "Machine Gun",
+"ar": "Peter Brötzmann",
+"ranks": [
+[
+"Pitchfork 60s",
+168
+]
+],
+"a": "peter-brotzmann",
+"y": 1968,
+"m": 168.0,
+"r": 681
+},
+{
+"t": "Soliloquy for Lilith",
+"ar": "Nurse With Wound",
+"ranks": [
+[
+"Pitchfork 80s",
+168
+]
+],
+"m": 168.0,
+"r": 681
+},
+{
+"t": "The Stranger",
+"ar": "Billy Joel",
+"ranks": [
+[
+"RS500",
+169
+]
+],
+"a": "billy-joel",
+"y": 1977,
+"m": 169.0,
+"r": 685
+},
+{
+"t": "After Laughter",
+"ar": "Paramore",
+"ranks": [
+[
+"Pitchfork 10s",
+169
+]
+],
+"a": "paramore",
+"y": 2017,
+"m": 169.0,
+"r": 685
+},
+{
+"t": "Here Are the Sonics",
+"ar": "The Sonics",
+"ranks": [
+[
+"Pitchfork 60s",
+169
+]
+],
+"a": "the-sonics",
+"y": 1965,
+"m": 169.0,
+"r": 685
+},
+{
+"t": "The Faith/Void",
+"ar": "The Faith / Void",
+"ranks": [
+[
+"Pitchfork 80s",
+169
+]
+],
+"m": 169.0,
+"r": 685
+},
+{
+"t": "Norman Fucking Rockwell!",
+"ar": "Lana Del Rey",
+"ranks": [
+[
+"Pitchfork 10s",
+19
+],
+[
+"RS500",
+321
+]
+],
+"a": "lana-del-rey",
+"y": 2019,
+"m": 170.0,
+"r": 689
+},
+{
+"t": "Folklore",
+"ar": "Taylor Swift",
+"ranks": [
+[
+"RS500",
+170
+]
+],
+"a": "taylor-swift",
+"y": 2020,
+"m": 170.0,
+"r": 690
+},
+{
+"t": "Compro",
+"ar": "Skee Mask",
+"ranks": [
+[
+"Pitchfork 10s",
+170
+]
+],
+"m": 170.0,
+"r": 690
+},
+{
+"t": "The Inflated Tear",
+"ar": "Rahsaan Roland Kirk",
+"ranks": [
+[
+"Pitchfork 60s",
+170
+]
+],
+"a": "rahsaan-roland-kirk",
+"y": 1968,
+"m": 170.0,
+"r": 690
+},
+{
+"t": "Mister Yellowman",
+"ar": "Yellowman",
+"ranks": [
+[
+"Pitchfork 80s",
+170
+]
+],
+"a": "yellowman",
+"y": 1982,
+"m": 170.0,
+"r": 690
+},
+{
+"t": "Q: Are We Not Men? A: We Are Devo!",
+"ar": "Devo",
+"ranks": [
+[
+"Pitchfork 70s",
+89
+],
+[
+"RS500",
+252
+]
+],
+"a": "devo",
+"y": 1978,
+"m": 170.5,
+"r": 694
+},
+{
+"t": "Veteran",
+"ar": "JPEGMafia",
+"ranks": [
+[
+"Pitchfork 10s",
+171
+]
+],
+"a": "jpegmafia",
+"y": 2018,
+"m": 171.0,
+"r": 695
+},
+{
+"t": "Golden Rain",
+"ar": "Various Artists",
+"ranks": [
+[
+"Pitchfork 60s",
+171
+]
+],
+"m": 171.0,
+"r": 695
+},
+{
+"t": "Cupid & Psyche 85",
+"ar": "Scritti Politti",
+"ranks": [
+[
+"Pitchfork 80s",
+171
+]
+],
+"m": 171.0,
+"r": 695
+},
+{
+"t": "Bridge over Troubled Water",
+"ar": "Simon & Garfunkel",
+"ranks": [
+[
+"RS500",
+172
+]
+],
+"a": "simon-garfunkel",
+"y": 1970,
+"m": 172.0,
+"r": 698
+},
+{
+"t": "Where We Come From",
+"ar": "Popcaan",
+"ranks": [
+[
+"Pitchfork 10s",
+172
+]
+],
+"a": "popcaan",
+"y": 2014,
+"m": 172.0,
+"r": 698
+},
+{
+"t": "Justicia",
+"ar": "Eddie Palmieri",
+"ranks": [
+[
+"Pitchfork 60s",
+172
+]
+],
+"m": 172.0,
+"r": 698
+},
+{
+"t": "Rio",
+"ar": "Duran Duran",
+"ranks": [
+[
+"Pitchfork 80s",
+172
+]
+],
+"a": "duran-duran",
+"y": 1982,
+"m": 172.0,
+"r": 698
+},
+{
+"t": "Small Town Heroes",
+"ar": "Hurray for the Riff Raff",
+"ranks": [
+[
+"Pitchfork 10s",
+173
+]
+],
+"m": 173.0,
+"r": 702
+},
+{
+"t": "Far East Suite",
+"ar": "Duke Ellington",
+"ranks": [
+[
+"Pitchfork 60s",
+173
+]
+],
+"m": 173.0,
+"r": 702
+},
+{
+"t": "Private Dancer",
+"ar": "Tina Turner",
+"ranks": [
+[
+"Pitchfork 80s",
+173
+]
+],
+"a": "tina-turner",
+"y": 1984,
+"m": 173.0,
+"r": 702
+},
+{
+"t": "Sail Away",
+"ar": "Randy Newman",
+"ranks": [
+[
+"Pitchfork 70s",
+79
+],
+[
+"RS500",
+268
+]
+],
+"a": "randy-newman",
+"y": 1972,
+"m": 173.5,
+"r": 705
+},
+{
+"t": "Another Green World",
+"ar": "Brian Eno",
+"ranks": [
+[
+"Pitchfork 70s",
+10
+],
+[
+"RS500",
+338
+]
+],
+"a": "brian-eno",
+"y": 1975,
+"m": 174.0,
+"r": 706
+},
+{
+"t": "The Harder They Come: Original Soundtrack",
+"ar": "Jimmy Cliff and Various Artists",
+"ranks": [
+[
+"RS500",
+174
+]
+],
+"m": 174.0,
+"r": 707
+},
+{
+"t": "Are We There",
+"ar": "Sharon Van Etten",
+"ranks": [
+[
+"Pitchfork 10s",
+174
+]
+],
+"a": "sharon-van-etten",
+"y": 2014,
+"m": 174.0,
+"r": 707
+},
+{
+"t": "Sings",
+"ar": "Patty Waters",
+"ranks": [
+[
+"Pitchfork 60s",
+174
+]
+],
+"m": 174.0,
+"r": 707
+},
+{
+"t": "In All Languages",
+"ar": "Ornette Coleman",
+"ranks": [
+[
+"Pitchfork 80s",
+174
+]
+],
+"m": 174.0,
+"r": 707
+},
+{
+"t": "Devotion",
+"ar": "Jessie Ware",
+"ranks": [
+[
+"Pitchfork 10s",
+175
+]
+],
+"a": "jessie-ware",
+"y": 2012,
+"m": 175.0,
+"r": 711
+},
+{
+"t": "Ella and Basie!",
+"ar": "Ella Fitzgerald / Count Basie",
+"ranks": [
+[
+"Pitchfork 60s",
+175
+]
+],
+"m": 175.0,
+"r": 711
+},
+{
+"t": "Streetcleaner",
+"ar": "Godflesh",
+"ranks": [
+[
+"Pitchfork 80s",
+175
+]
+],
+"a": "godflesh",
+"y": 1989,
+"m": 175.0,
+"r": 711
+},
+{
+"t": "El mal querer",
+"ar": "Rosalía",
+"ranks": [
+[
+"Pitchfork 10s",
+36
+],
+[
+"RS500",
+315
+]
+],
+"a": "rosalia",
+"y": 2018,
+"m": 175.5,
+"r": 714
+},
+{
+"t": "Third/Sister Lovers",
+"ar": "Big Star",
+"ranks": [
+[
+"Pitchfork 70s",
+66
+],
+[
+"RS500",
+285
+]
+],
+"a": "big-star",
+"y": 1978,
+"m": 175.5,
+"r": 715
+},
+{
+"t": "I'm New Here",
+"ar": "Gil Scott-Heron",
+"ranks": [
+[
+"Pitchfork 10s",
+176
+]
+],
+"a": "gil-scott-heron",
+"y": 2010,
+"m": 176.0,
+"r": 716
+},
+{
+"t": "Townes Van Zandt",
+"ar": "Townes Van Zandt",
+"ranks": [
+[
+"Pitchfork 60s",
+176
+]
+],
+"a": "townes-van-zandt",
+"y": 1969,
+"m": 176.0,
+"r": 716
+},
+{
+"t": "Dreams Less Sweet",
+"ar": "Psychic TV",
+"ranks": [
+[
+"Pitchfork 80s",
+176
+]
+],
+"m": 176.0,
+"r": 716
+},
+{
+"t": "Houses of the Holy",
+"ar": "Led Zeppelin",
+"ranks": [
+[
+"Pitchfork 70s",
+75
+],
+[
+"RS500",
+278
+]
+],
+"m": 176.5,
+"r": 719
+},
+{
+"t": "Every Picture Tells a Story",
+"ar": "Rod Stewart",
+"ranks": [
+[
+"RS500",
+177
+]
+],
+"m": 177.0,
+"r": 720
+},
+{
+"t": "All American Made",
+"ar": "Margo Price",
+"ranks": [
+[
+"Pitchfork 10s",
+177
+]
+],
+"m": 177.0,
+"r": 720
+},
+{
+"t": "Empyrean Isles",
+"ar": "Herbie Hancock",
+"ranks": [
+[
+"Pitchfork 60s",
+177
+]
+],
+"a": "herbie-hancock",
+"y": 1964,
+"m": 177.0,
+"r": 720
+},
+{
+"t": "All Hail the Queen",
+"ar": "Queen Latifah",
+"ranks": [
+[
+"Pitchfork 80s",
+177
+]
+],
+"a": "queen-latifah",
+"y": 1989,
+"m": 177.0,
+"r": 720
+},
+{
+"t": "Silence Yourself",
+"ar": "Savages",
+"ranks": [
+[
+"Pitchfork 10s",
+178
+]
+],
+"a": "savages",
+"y": 2013,
+"m": 178.0,
+"r": 724
+},
+{
+"t": "Switched-On Bach",
+"ar": "Wendy Carlos",
+"ranks": [
+[
+"Pitchfork 60s",
+178
+]
+],
+"a": "wendy-carlos",
+"y": 1968,
+"m": 178.0,
+"r": 724
+},
+{
+"t": "Night and Day",
+"ar": "Joe Jackson",
+"ranks": [
+[
+"Pitchfork 80s",
+178
+]
+],
+"m": 178.0,
+"r": 724
+},
+{
+"t": "Last Splash",
+"ar": "The Breeders",
+"ranks": [
+[
+"Pitchfork 90s",
+64
+],
+[
+"RS500",
+293
+]
+],
+"a": "the-breeders",
+"y": 1993,
+"m": 178.5,
+"r": 727
+},
+{
+"t": "Life After Death",
+"ar": "The Notorious B.I.G.",
+"ranks": [
+[
+"RS500",
+179
+]
+],
+"a": "the-notorious-b-i-g",
+"y": 1997,
+"m": 179.0,
+"r": 728
+},
+{
+"t": "Black Up",
+"ar": "Shabazz Palaces",
+"ranks": [
+[
+"Pitchfork 10s",
+179
+]
+],
+"a": "shabazz-palaces",
+"y": 2011,
+"m": 179.0,
+"r": 728
+},
+{
+"t": "Message to Our Folks",
+"ar": "Art Ensemble of Chicago",
+"ranks": [
+[
+"Pitchfork 60s",
+179
+]
+],
+"m": 179.0,
+"r": 728
+},
+{
+"t": "LiLiPUT",
+"ar": "LiLiPUT",
+"ranks": [
+[
+"Pitchfork 80s",
+179
+]
+],
+"a": "liliput",
+"y": 1982,
+"m": 179.0,
+"r": 728
+},
+{
+"t": "Siamese Dream",
+"ar": "Smashing Pumpkins",
+"ranks": [
+[
+"Pitchfork 90s",
+18
+],
+[
+"RS500",
+341
+]
+],
+"a": "smashing-pumpkins",
+"y": 1993,
+"m": 179.5,
+"r": 732
+},
+{
+"t": "Dirty Mind",
+"ar": "Prince",
+"ranks": [
+[
+"Pitchfork 80s",
+33
+],
+[
+"RS500",
+326
+]
+],
+"m": 179.5,
+"r": 733
+},
+{
+"t": "Sweetheart of the Rodeo",
+"ar": "The Byrds",
+"ranks": [
+[
+"Pitchfork 60s",
+85
+],
+[
+"RS500",
+274
+]
+],
+"a": "the-byrds",
+"y": 1968,
+"m": 179.5,
+"r": 734
+},
+{
+"t": "The Bones of What You Believe",
+"ar": "Chvrches",
+"ranks": [
+[
+"Pitchfork 10s",
+180
+]
+],
+"m": 180.0,
+"r": 735
+},
+{
+"t": "The Exciting Wilson Pickett",
+"ar": "Wilson Pickett",
+"ranks": [
+[
+"Pitchfork 60s",
+180
+]
+],
+"a": "wilson-pickett",
+"y": 1966,
+"m": 180.0,
+"r": 735
+},
+{
+"t": "90",
+"ar": "808 State",
+"ranks": [
+[
+"Pitchfork 80s",
+180
+]
+],
+"m": 180.0,
+"r": 735
+},
+{
+"t": "LEGACY! LEGACY!",
+"ar": "Jamila Woods",
+"ranks": [
+[
+"Pitchfork 10s",
+181
+]
+],
+"m": 181.0,
+"r": 738
+},
+{
+"t": "I'll Cry If I Want To",
+"ar": "Lesley Gore",
+"ranks": [
+[
+"Pitchfork 60s",
+181
+]
+],
+"a": "lesley-gore",
+"y": 1963,
+"m": 181.0,
+"r": 738
+},
+{
+"t": "Plux Quba",
+"ar": "Nuno Canavarro",
+"ranks": [
+[
+"Pitchfork 80s",
+181
+]
+],
+"m": 181.0,
+"r": 738
+},
+{
+"t": "Sweet Baby James",
+"ar": "James Taylor",
+"ranks": [
+[
+"RS500",
+182
+]
+],
+"a": "james-taylor",
+"y": 1970,
+"m": 182.0,
+"r": 741
+},
+{
+"t": "Trans Day of Revenge",
+"ar": "G.L.O.S.S.",
+"ranks": [
+[
+"Pitchfork 10s",
+182
+]
+],
+"m": 182.0,
+"r": 741
+},
+{
+"t": "The Soft Machine",
+"ar": "The Soft Machine",
+"ranks": [
+[
+"Pitchfork 60s",
+182
+]
+],
+"m": 182.0,
+"r": 741
+},
+{
+"t": "The Visitors",
+"ar": "ABBA",
+"ranks": [
+[
+"Pitchfork 80s",
+182
+]
+],
+"a": "abba",
+"y": 1981,
+"m": 182.0,
+"r": 741
+},
+{
+"t": "Van Halen",
+"ar": "Van Halen",
+"ranks": [
+[
+"Pitchfork 70s",
+73
+],
+[
+"RS500",
+292
+]
+],
+"a": "van-halen",
+"y": 1978,
+"m": 182.5,
+"r": 745
+},
+{
+"t": "Nilsson Schmilsson",
+"ar": "Harry Nilsson",
+"ranks": [
+[
+"Pitchfork 70s",
+84
+],
+[
+"RS500",
+281
+]
+],
+"a": "harry-nilsson",
+"y": 1971,
+"m": 182.5,
+"r": 746
+},
+{
+"t": "Whitney Houston",
+"ar": "Whitney Houston",
+"ranks": [
+[
+"Pitchfork 80s",
+117
+],
+[
+"RS500",
+249
+]
+],
+"a": "whitney-houston",
+"y": 1985,
+"m": 183.0,
+"r": 747
+},
+{
+"t": "Brown Sugar",
+"ar": "D'Angelo",
+"ranks": [
+[
+"RS500",
+183
+]
+],
+"a": "d-angelo",
+"y": 1995,
+"m": 183.0,
+"r": 748
+},
+{
+"t": "American Drift",
+"ar": "Elysia Crampton",
+"ranks": [
+[
+"Pitchfork 10s",
+183
+]
+],
+"m": 183.0,
+"r": 748
+},
+{
+"t": "Looks Like Rain",
+"ar": "Mickey Newbury",
+"ranks": [
+[
+"Pitchfork 60s",
+183
+]
+],
+"m": 183.0,
+"r": 748
+},
+{
+"t": "Wild Planet",
+"ar": "The B-52's",
+"ranks": [
+[
+"Pitchfork 80s",
+183
+]
+],
+"a": "the-b-52-s",
+"y": 1980,
+"m": 183.0,
+"r": 748
+},
+{
+"t": "Clean",
+"ar": "Soccer Mommy",
+"ranks": [
+[
+"Pitchfork 10s",
+184
+]
+],
+"a": "soccer-mommy",
+"y": 2018,
+"m": 184.0,
+"r": 752
+},
+{
+"t": "BBC Radiophonic Music",
+"ar": "BBC Radiophonic Workshop",
+"ranks": [
+[
+"Pitchfork 60s",
+184
+]
+],
+"m": 184.0,
+"r": 752
+},
+{
+"t": "The Glow of Love",
+"ar": "Change",
+"ranks": [
+[
+"Pitchfork 80s",
+184
+]
+],
+"a": "change",
+"y": 1980,
+"m": 184.0,
+"r": 752
+},
+{
+"t": "Rhythm Nation 1814",
+"ar": "Janet Jackson",
+"ranks": [
+[
+"Pitchfork 80s",
+30
+],
+[
+"RS500",
+339
+]
+],
+"a": "janet-jackson",
+"y": 1989,
+"m": 184.5,
+"r": 755
+},
+{
+"t": "Let It Be",
+"ar": "The Beatles",
+"ranks": [
+[
+"Pitchfork 70s",
+28
+],
+[
+"RS500",
+342
+]
+],
+"m": 185.0,
+"r": 756
+},
+{
+"t": "Lala Belu",
+"ar": "Hailu Mergia",
+"ranks": [
+[
+"Pitchfork 10s",
+185
+]
+],
+"a": "hailu-mergia",
+"y": 2018,
+"m": 185.0,
+"r": 757
+},
+{
+"t": "Mingus Plays Piano",
+"ar": "Charles Mingus",
+"ranks": [
+[
+"Pitchfork 60s",
+185
+]
+],
+"m": 185.0,
+"r": 757
+},
+{
+"t": "Life Is... Too $hort",
+"ar": "Too $hort",
+"ranks": [
+[
+"Pitchfork 80s",
+185
+]
+],
+"m": 185.0,
+"r": 757
+},
+{
+"t": "Blood Sugar Sex Magik",
+"ar": "Red Hot Chili Peppers",
+"ranks": [
+[
+"RS500",
+186
+]
+],
+"a": "red-hot-chili-peppers",
+"y": 1991,
+"m": 186.0,
+"r": 760
+},
+{
+"t": "Mono No Aware",
+"ar": "Various Artists",
+"ranks": [
+[
+"Pitchfork 10s",
+186
+]
+],
+"m": 186.0,
+"r": 760
+},
+{
+"t": "Arthur (or the Decline and Fall of the British Empire)",
+"ar": "The Kinks",
+"ranks": [
+[
+"Pitchfork 60s",
+186
+]
+],
+"a": "the-kinks",
+"y": 1969,
+"m": 186.0,
+"r": 760
+},
+{
+"t": "McCartney II",
+"ar": "Paul McCartney",
+"ranks": [
+[
+"Pitchfork 80s",
+186
+]
+],
+"m": 186.0,
+"r": 760
+},
+{
+"t": "The Piper at the Gates of Dawn",
+"ar": "Pink Floyd",
+"ranks": [
+[
+"Pitchfork 60s",
+120
+],
+[
+"RS500",
+253
+]
+],
+"a": "pink-floyd",
+"y": 1967,
+"m": 186.5,
+"r": 764
+},
+{
+"t": "AmeriKKKa's Most Wanted",
+"ar": "Ice Cube",
+"ranks": [
+[
+"RS500",
+187
+]
+],
+"a": "ice-cube",
+"y": 1990,
+"m": 187.0,
+"r": 765
+},
+{
+"t": "Beyondless",
+"ar": "Iceage",
+"ranks": [
+[
+"Pitchfork 10s",
+187
+]
+],
+"m": 187.0,
+"r": 765
+},
+{
+"t": "Tom Tom Club",
+"ar": "Tom Tom Club",
+"ranks": [
+[
+"Pitchfork 80s",
+187
+]
+],
+"a": "tom-tom-club",
+"y": 1981,
+"m": 187.0,
+"r": 765
+},
+{
+"t": "On the Beach",
+"ar": "Neil Young",
+"ranks": [
+[
+"Pitchfork 70s",
+65
+],
+[
+"RS500",
+311
+]
+],
+"m": 188.0,
+"r": 768
+},
+{
+"t": "Daytona",
+"ar": "Pusha T",
+"ranks": [
+[
+"Pitchfork 10s",
+188
+]
+],
+"a": "pusha-t",
+"y": 2018,
+"m": 188.0,
+"r": 769
+},
+{
+"t": "Folksinger",
+"ar": "Dave Van Ronk",
+"ranks": [
+[
+"Pitchfork 60s",
+188
+]
+],
+"m": 188.0,
+"r": 769
+},
+{
+"t": "Season of Glass",
+"ar": "Yoko Ono",
+"ranks": [
+[
+"Pitchfork 80s",
+188
+]
+],
+"m": 188.0,
+"r": 769
+},
+{
+"t": "Dig Me Out",
+"ar": "Sleater-Kinney",
+"ranks": [
+[
+"RS500",
+189
+]
+],
+"a": "sleater-kinney",
+"y": 1997,
+"m": 189.0,
+"r": 772
+},
+{
+"t": "Mercy, Mercy, Mercy! Live at “The Club”",
+"ar": "The Cannonball Adderley Quintet",
+"ranks": [
+[
+"Pitchfork 60s",
+189
+]
+],
+"m": 189.0,
+"r": 772
+},
+{
+"t": "Locust Abortion Technician",
+"ar": "Butthole Surfers",
+"ranks": [
+[
+"Pitchfork 80s",
+189
+]
+],
+"a": "butthole-surfers",
+"y": 1987,
+"m": 189.0,
+"r": 772
+},
+{
+"t": "In the Aeroplane Over the Sea",
+"ar": "Neutral Milk Hotel",
+"ranks": [
+[
+"Pitchfork 90s",
+4
+],
+[
+"RS500",
+376
+]
+],
+"a": "neutral-milk-hotel",
+"y": 1998,
+"m": 190.0,
+"r": 775
+},
+{
+"t": "Tommy",
+"ar": "The Who",
+"ranks": [
+[
+"RS500",
+190
+]
+],
+"a": "the-who",
+"y": 1969,
+"m": 190.0,
+"r": 776
+},
+{
+"t": "For Those of You Who Have Never (and Also Those Who Have)",
+"ar": "Huerco S.",
+"ranks": [
+[
+"Pitchfork 10s",
+190
+]
+],
+"m": 190.0,
+"r": 776
+},
+{
+"t": "Wildflowers",
+"ar": "Judy Collins",
+"ranks": [
+[
+"Pitchfork 60s",
+190
+]
+],
+"a": "judy-collins",
+"y": 1967,
+"m": 190.0,
+"r": 776
+},
+{
+"t": "Ini Kamoze",
+"ar": "Ini Kamoze",
+"ranks": [
+[
+"Pitchfork 80s",
+190
+]
+],
+"a": "ini-kamoze",
+"y": 1984,
+"m": 190.0,
+"r": 776
+},
+{
+"t": "50 Words for Snow",
+"ar": "Kate Bush",
+"ranks": [
+[
+"Pitchfork 10s",
+191
+]
+],
+"m": 191.0,
+"r": 780
+},
+{
+"t": "Phallus Dei",
+"ar": "Amon Düül II",
+"ranks": [
+[
+"Pitchfork 60s",
+191
+]
+],
+"m": 191.0,
+"r": 780
+},
+{
+"t": "The Age of Consent",
+"ar": "Bronski Beat",
+"ranks": [
+[
+"Pitchfork 80s",
+191
+]
+],
+"m": 191.0,
+"r": 780
+},
+{
+"t": "Cut 4 Me",
+"ar": "Kelela",
+"ranks": [
+[
+"Pitchfork 10s",
+192
+]
+],
+"m": 192.0,
+"r": 783
+},
+{
+"t": "Link Wray & the Wraymen",
+"ar": "Link Wray & the Wraymen",
+"ranks": [
+[
+"Pitchfork 60s",
+192
+]
+],
+"m": 192.0,
+"r": 783
+},
+{
+"t": "Hot, Cool & Vicious",
+"ar": "Salt-N-Pepa",
+"ranks": [
+[
+"Pitchfork 80s",
+192
+]
+],
+"a": "salt-n-pepa",
+"y": 1986,
+"m": 192.0,
+"r": 783
+},
+{
+"t": "The Who Sell Out",
+"ar": "The Who",
+"ranks": [
+[
+"Pitchfork 60s",
+69
+],
+[
+"RS500",
+316
+]
+],
+"m": 192.5,
+"r": 786
+},
+{
+"t": "Hellboy",
+"ar": "Lil Peep",
+"ranks": [
+[
+"Pitchfork 10s",
+193
+]
+],
+"a": "lil-peep",
+"y": 2016,
+"m": 193.0,
+"r": 787
+},
+{
+"t": "Surfer Girl",
+"ar": "The Beach Boys",
+"ranks": [
+[
+"Pitchfork 60s",
+193
+]
+],
+"m": 193.0,
+"r": 787
+},
+{
+"t": "Generic Album - Flipper",
+"ar": "Flipper",
+"ranks": [
+[
+"Pitchfork 80s",
+193
+]
+],
+"m": 193.0,
+"r": 787
+},
+{
+"t": "The Monitor",
+"ar": "Titus Andronicus",
+"ranks": [
+[
+"Pitchfork 10s",
+194
+]
+],
+"m": 194.0,
+"r": 790
+},
+{
+"t": "A New Perspective",
+"ar": "Donald Byrd",
+"ranks": [
+[
+"Pitchfork 60s",
+194
+]
+],
+"a": "donald-byrd",
+"y": 1964,
+"m": 194.0,
+"r": 790
+},
+{
+"t": "Straight from the Heart",
+"ar": "Patrice Rushen",
+"ranks": [
+[
+"Pitchfork 80s",
+194
+]
+],
+"a": "patrice-rushen",
+"y": 1982,
+"m": 194.0,
+"r": 790
+},
+{
+"t": "Full Communism",
+"ar": "Downtown Boys",
+"ranks": [
+[
+"Pitchfork 10s",
+195
+]
+],
+"m": 195.0,
+"r": 793
+},
+{
+"t": "Aerial Ballet",
+"ar": "Nilsson",
+"ranks": [
+[
+"Pitchfork 60s",
+195
+]
+],
+"m": 195.0,
+"r": 793
+},
+{
+"t": "For Olim",
+"ar": "Cecil Taylor",
+"ranks": [
+[
+"Pitchfork 80s",
+195
+]
+],
+"m": 195.0,
+"r": 793
+},
+{
+"t": "Vexovoid",
+"ar": "Portal",
+"ranks": [
+[
+"Pitchfork 10s",
+196
+]
+],
+"m": 196.0,
+"r": 796
+},
+{
+"t": "Rockin' with Wanda",
+"ar": "Wanda Jackson",
+"ranks": [
+[
+"Pitchfork 60s",
+196
+]
+],
+"a": "wanda-jackson",
+"y": 1960,
+"m": 196.0,
+"r": 796
+},
+{
+"t": "Virgo",
+"ar": "Virgo",
+"ranks": [
+[
+"Pitchfork 80s",
+196
+]
+],
+"m": 196.0,
+"r": 796
+},
+{
+"t": "Meet the Beatles!",
+"ar": "The Beatles",
+"ranks": [
+[
+"RS500",
+197
+]
+],
+"m": 197.0,
+"r": 799
+},
+{
+"t": "Genre-Specific Xperience",
+"ar": "Fatima Al Qadiri",
+"ranks": [
+[
+"Pitchfork 10s",
+197
+]
+],
+"a": "fatima-al-qadiri",
+"y": 2011,
+"m": 197.0,
+"r": 799
+},
+{
+"t": "Unit Structures",
+"ar": "Cecil Taylor",
+"ranks": [
+[
+"Pitchfork 60s",
+197
+]
+],
+"a": "cecil-taylor",
+"y": 1966,
+"m": 197.0,
+"r": 799
+},
+{
+"t": "Escape",
+"ar": "Whodini",
+"ranks": [
+[
+"Pitchfork 80s",
+197
+]
+],
+"a": "whodini",
+"y": 1984,
+"m": 197.0,
+"r": 799
+},
+{
+"t": "Hot Buttered Soul",
+"ar": "Isaac Hayes",
+"ranks": [
+[
+"Pitchfork 60s",
+23
+],
+[
+"RS500",
+373
+]
+],
+"a": "isaac-hayes",
+"y": 1969,
+"m": 198.0,
+"r": 803
+},
+{
+"t": "The B-52's",
+"ar": "The B-52's",
+"ranks": [
+[
+"RS500",
+198
+]
+],
+"a": "the-b-52-s",
+"y": 1979,
+"m": 198.0,
+"r": 804
+},
+{
+"t": "Everything’s Fine",
+"ar": "Jean Grae / Quelle Chris",
+"ranks": [
+[
+"Pitchfork 10s",
+198
+]
+],
+"m": 198.0,
+"r": 804
+},
+{
+"t": "Point of Departure",
+"ar": "Andrew Hill",
+"ranks": [
+[
+"Pitchfork 60s",
+198
+]
+],
+"a": "andrew-hill",
+"y": 1965,
+"m": 198.0,
+"r": 804
+},
+{
+"t": "Don't Break the Oath",
+"ar": "Mercyful Fate",
+"ranks": [
+[
+"Pitchfork 80s",
+198
+]
+],
+"a": "mercyful-fate",
+"y": 1984,
+"m": 198.0,
+"r": 804
+},
+{
+"t": "Go Tell Fire to the Mountain",
+"ar": "Wu Lyf",
+"ranks": [
+[
+"Pitchfork 10s",
+199
+]
+],
+"m": 199.0,
+"r": 808
+},
+{
+"t": "Sunshine Superman",
+"ar": "Donovan",
+"ranks": [
+[
+"Pitchfork 60s",
+199
+]
+],
+"m": 199.0,
+"r": 808
+},
+{
+"t": "Fever",
+"ar": "Tenor Saw",
+"ranks": [
+[
+"Pitchfork 80s",
+199
+]
+],
+"a": "tenor-saw",
+"y": 1986,
+"m": 199.0,
+"r": 808
+},
+{
+"t": "Rain Dogs",
+"ar": "Tom Waits",
+"ranks": [
+[
+"Pitchfork 80s",
+42
+],
+[
+"RS500",
+357
+]
+],
+"a": "tom-waits",
+"y": 1985,
+"m": 199.5,
+"r": 811
+},
+{
+"t": "Kick Out the Jams",
+"ar": "MC5",
+"ranks": [
+[
+"Pitchfork 60s",
+50
+],
+[
+"RS500",
+349
+]
+],
+"a": "mc5",
+"y": 1969,
+"m": 199.5,
+"r": 812
+},
+{
+"t": "So It Goes",
+"ar": "Ratking",
+"ranks": [
+[
+"Pitchfork 10s",
+200
+]
+],
+"m": 200.0,
+"r": 813
+},
+{
+"t": "Il buono, il brutto, il cattivo",
+"ar": "Ennio Morricone",
+"ranks": [
+[
+"Pitchfork 60s",
+200
+]
+],
+"a": "ennio-morricone",
+"y": 1966,
+"m": 200.0,
+"r": 813
+},
+{
+"t": "Duck Rock",
+"ar": "Malcolm McLaren",
+"ranks": [
+[
+"Pitchfork 80s",
+200
+]
+],
+"m": 200.0,
+"r": 813
+},
+{
+"t": "Black Messiah",
+"ar": "D'Angelo",
+"ranks": [
+[
+"Pitchfork 10s",
+9
+],
+[
+"RS500",
+395
+]
+],
+"a": "d-angelo",
+"y": 2014,
+"m": 202.0,
+"r": 816
+},
+{
+"t": "The Stone Roses",
+"ar": "The Stone Roses",
+"ranks": [
+[
+"Pitchfork 80s",
+88
+],
+[
+"RS500",
+319
+]
+],
+"a": "the-stone-roses",
+"y": 1989,
+"m": 203.5,
+"r": 817
+},
+{
+"t": "Random Access Memories",
+"ar": "Daft Punk",
+"ranks": [
+[
+"Pitchfork 10s",
+112
+],
+[
+"RS500",
+295
+]
+],
+"a": "daft-punk",
+"y": 2013,
+"m": 203.5,
+"r": 818
+},
+{
+"t": "Graduation",
+"ar": "Kanye West",
+"ranks": [
+[
+"RS500",
+204
+]
+],
+"m": 204.0,
+"r": 819
+},
+{
+"t": "More Songs About Buildings and Food",
+"ar": "Talking Heads",
+"ranks": [
+[
+"Pitchfork 70s",
+45
+],
+[
+"RS500",
+364
+]
+],
+"m": 204.5,
+"r": 820
+},
+{
+"t": "Like a Prayer",
+"ar": "Madonna",
+"ranks": [
+[
+"Pitchfork 80s",
+78
+],
+[
+"RS500",
+331
+]
+],
+"a": "madonna",
+"y": 1989,
+"m": 204.5,
+"r": 821
+},
+{
+"t": "Tea for the Tillerman",
+"ar": "Cat Stevens",
+"ranks": [
+[
+"RS500",
+205
+]
+],
+"a": "cat-stevens",
+"y": 1970,
+"m": 205.0,
+"r": 822
+},
+{
+"t": "The Kinks Are the Village Green Preservation Society",
+"ar": "The Kinks",
+"ranks": [
+[
+"Pitchfork 60s",
+27
+],
+[
+"RS500",
+384
+]
+],
+"a": "the-kinks",
+"y": 1968,
+"m": 205.5,
+"r": 823
+},
+{
+"t": "Eagles",
+"ar": "Eagles",
+"ranks": [
+[
+"RS500",
+207
+]
+],
+"a": "eagles",
+"y": 1972,
+"m": 207.0,
+"r": 824
+},
+{
+"t": "The Cars",
+"ar": "The Cars",
+"ranks": [
+[
+"Pitchfork 70s",
+62
+],
+[
+"RS500",
+353
+]
+],
+"a": "the-cars",
+"y": 1978,
+"m": 207.5,
+"r": 825
+},
+{
+"t": "Tha Carter III",
+"ar": "Lil Wayne",
+"ranks": [
+[
+"RS500",
+208
+]
+],
+"a": "lil-wayne",
+"y": 2008,
+"m": 208.0,
+"r": 826
+},
+{
+"t": "The Birth of Soul",
+"ar": "Ray Charles",
+"ranks": [
+[
+"RS500",
+210
+]
+],
+"m": 210.0,
+"r": 827
+},
+{
+"t": "Surfer Rosa",
+"ar": "Pixies",
+"ranks": [
+[
+"Pitchfork 80s",
+32
+],
+[
+"RS500",
+390
+]
+],
+"a": "pixies",
+"y": 1988,
+"m": 211.0,
+"r": 828
+},
+{
+"t": "From Elvis in Memphis",
+"ar": "Elvis Presley",
+"ranks": [
+[
+"Pitchfork 60s",
+102
+],
+[
+"RS500",
+322
+]
+],
+"a": "elvis-presley",
+"y": 1969,
+"m": 212.0,
+"r": 829
+},
+{
+"t": "Hard Day’s Night",
+"ar": "The Beatles",
+"ranks": [
+[
+"Pitchfork 60s",
+164
+],
+[
+"RS500",
+263
+]
+],
+"m": 213.5,
+"r": 830
+},
+{
+"t": "Wildflowers",
+"ar": "Tom Petty and the Heartbreakers",
+"ranks": [
+[
+"RS500",
+214
+]
+],
+"a": "tom-petty-and-the-heartbreakers",
+"y": 1994,
+"m": 214.0,
+"r": 831
+},
+{
+"t": "Los Angeles",
+"ar": "X",
+"ranks": [
+[
+"Pitchfork 80s",
+110
+],
+[
+"RS500",
+320
+]
+],
+"a": "x",
+"y": 1980,
+"m": 215.0,
+"r": 832
+},
+{
+"t": "American Beauty",
+"ar": "Grateful Dead",
+"ranks": [
+[
+"RS500",
+215
+]
+],
+"a": "grateful-dead",
+"y": 1970,
+"m": 215.0,
+"r": 833
+},
+{
+"t": "Liquid Swords",
+"ar": "GZA",
+"ranks": [
+[
+"Pitchfork 90s",
+87
+],
+[
+"RS500",
+347
+]
+],
+"a": "gza",
+"y": 1995,
+"m": 217.0,
+"r": 834
+},
+{
+"t": "Definitely Maybe",
+"ar": "Oasis",
+"ranks": [
+[
+"RS500",
+217
+]
+],
+"a": "oasis",
+"y": 1994,
+"m": 217.0,
+"r": 835
+},
+{
+"t": "If You're Reading This It's Too Late",
+"ar": "Drake",
+"ranks": [
+[
+"Pitchfork 10s",
+69
+],
+[
+"RS500",
+367
+]
+],
+"a": "drake",
+"y": 2015,
+"m": 218.0,
+"r": 836
+},
+{
+"t": "CrazySexyCool",
+"ar": "TLC",
+"ranks": [
+[
+"RS500",
+218
+]
+],
+"a": "tlc",
+"y": 1994,
+"m": 218.0,
+"r": 837
+},
+{
+"t": "Everybody Knows This Is Nowhere",
+"ar": "Neil Young",
+"ranks": [
+[
+"Pitchfork 60s",
+32
+],
+[
+"RS500",
+407
+]
+],
+"m": 219.5,
+"r": 838
+},
+{
+"t": "Déjà Vu",
+"ar": "Crosby, Stills, Nash & Young",
+"ranks": [
+[
+"RS500",
+220
+]
+],
+"a": "crosby-stills-nash-young",
+"y": 1970,
+"m": 220.0,
+"r": 839
+},
+{
+"t": "Crooked Rain, Crooked Rain",
+"ar": "Pavement",
+"ranks": [
+[
+"Pitchfork 90s",
+8
+],
+[
+"RS500",
+434
+]
+],
+"a": "pavement",
+"y": 1994,
+"m": 221.0,
+"r": 840
+},
+{
+"t": "Rage Against the Machine",
+"ar": "Rage Against the Machine",
+"ranks": [
+[
+"RS500",
+221
+]
+],
+"a": "rage-against-the-machine",
+"y": 1992,
+"m": 221.0,
+"r": 841
+},
+{
+"t": "Odelay",
+"ar": "Beck",
+"ranks": [
+[
+"Pitchfork 90s",
+19
+],
+[
+"RS500",
+424
+]
+],
+"a": "beck",
+"y": 1996,
+"m": 221.5,
+"r": 842
+},
+{
+"t": "Rocket to Russia",
+"ar": "Ramones",
+"ranks": [
+[
+"Pitchfork 70s",
+59
+],
+[
+"RS500",
+385
+]
+],
+"a": "ramones",
+"y": 1977,
+"m": 222.0,
+"r": 843
+},
+{
+"t": "Ray of Light",
+"ar": "Madonna",
+"ranks": [
+[
+"RS500",
+222
+]
+],
+"a": "madonna",
+"y": 1998,
+"m": 222.0,
+"r": 844
+},
+{
+"t": "Imagine",
+"ar": "John Lennon",
+"ranks": [
+[
+"RS500",
+223
+]
+],
+"m": 223.0,
+"r": 845
+},
+{
+"t": "Avalon",
+"ar": "Roxy Music",
+"ranks": [
+[
+"Pitchfork 80s",
+111
+],
+[
+"RS500",
+336
+]
+],
+"a": "roxy-music",
+"y": 1982,
+"m": 223.5,
+"r": 846
+},
+{
+"t": "I Can Hear the Heart Beating as One",
+"ar": "Yo La Tengo",
+"ranks": [
+[
+"Pitchfork 90s",
+25
+],
+[
+"RS500",
+423
+]
+],
+"a": "yo-la-tengo",
+"y": 1997,
+"m": 224.0,
+"r": 847
+},
+{
+"t": "Fly",
+"ar": "Dixie Chicks",
+"ranks": [
+[
+"RS500",
+224
+]
+],
+"m": 224.0,
+"r": 848
+},
+{
+"t": "All Things Must Pass",
+"ar": "George Harrison",
+"ranks": [
+[
+"Pitchfork 70s",
+82
+],
+[
+"RS500",
+368
+]
+],
+"m": 225.0,
+"r": 849
+},
+{
+"t": "Yankee Hotel Foxtrot",
+"ar": "Wilco",
+"ranks": [
+[
+"RS500",
+225
+]
+],
+"a": "wilco",
+"y": 2002,
+"m": 225.0,
+"r": 850
+},
+{
+"t": "Layla and Other Assorted Love Songs",
+"ar": "Derek and the Dominos",
+"ranks": [
+[
+"RS500",
+226
+]
+],
+"m": 226.0,
+"r": 851
+},
+{
+"t": "Here's Little Richard",
+"ar": "Little Richard",
+"ranks": [
+[
+"RS500",
+227
+]
+],
+"a": "little-richard",
+"y": 1957,
+"m": 227.0,
+"r": 852
+},
+{
+"t": "The Ultimate Collection",
+"ar": "Patsy Cline",
+"ranks": [
+[
+"RS500",
+229
+]
+],
+"m": 229.0,
+"r": 853
+},
+{
+"t": "Currents",
+"ar": "Tame Impala",
+"ranks": [
+[
+"Pitchfork 10s",
+79
+],
+[
+"RS500",
+382
+]
+],
+"a": "tame-impala",
+"y": 2015,
+"m": 230.5,
+"r": 854
+},
+{
+"t": "Damn the Torpedoes",
+"ar": "Tom Petty and the Heartbreakers",
+"ranks": [
+[
+"RS500",
+231
+]
+],
+"a": "tom-petty-and-the-heartbreakers",
+"y": 1979,
+"m": 231.0,
+"r": 855
+},
+{
+"t": "Little Earthquakes",
+"ar": "Tori Amos",
+"ranks": [
+[
+"RS500",
+233
+]
+],
+"a": "tori-amos",
+"y": 1992,
+"m": 233.0,
+"r": 856
+},
+{
+"t": "Cosmo's Factory",
+"ar": "Creedence Clearwater Revival",
+"ranks": [
+[
+"Pitchfork 70s",
+54
+],
+[
+"RS500",
+413
+]
+],
+"a": "creedence-clearwater-revival",
+"y": 1970,
+"m": 233.5,
+"r": 857
+},
+{
+"t": "Sandinista!",
+"ar": "The Clash",
+"ranks": [
+[
+"Pitchfork 80s",
+144
+],
+[
+"RS500",
+323
+]
+],
+"a": "the-clash",
+"y": 1980,
+"m": 233.5,
+"r": 858
+},
+{
+"t": "Master of Reality",
+"ar": "Black Sabbath",
+"ranks": [
+[
+"RS500",
+234
+]
+],
+"a": "black-sabbath",
+"y": 1971,
+"m": 234.0,
+"r": 859
+},
+{
+"t": "Metallica (The Black Album)",
+"ar": "Metallica",
+"ranks": [
+[
+"RS500",
+235
+]
+],
+"m": 235.0,
+"r": 860
+},
+{
+"t": "Discovery",
+"ar": "Daft Punk",
+"ranks": [
+[
+"RS500",
+236
+]
+],
+"a": "daft-punk",
+"y": 2001,
+"m": 236.0,
+"r": 861
+},
+{
+"t": "Ege Bamyasi",
+"ar": "Can",
+"ranks": [
+[
+"Pitchfork 70s",
+19
+],
+[
+"RS500",
+454
+]
+],
+"a": "can",
+"y": 1972,
+"m": 236.5,
+"r": 862
+},
+{
+"t": "Melodrama",
+"ar": "Lorde",
+"ranks": [
+[
+"Pitchfork 10s",
+14
+],
+[
+"RS500",
+460
+]
+],
+"a": "lorde",
+"y": 2017,
+"m": 237.0,
+"r": 863
+},
+{
+"t": "Call Me",
+"ar": "Al Green",
+"ranks": [
+[
+"Pitchfork 70s",
+47
+],
+[
+"RS500",
+427
+]
+],
+"a": "al-green",
+"y": 1973,
+"m": 237.0,
+"r": 864
+},
+{
+"t": "Red Headed Stranger",
+"ar": "Willie Nelson",
+"ranks": [
+[
+"RS500",
+237
+]
+],
+"a": "willie-nelson",
+"y": 1975,
+"m": 237.0,
+"r": 865
+},
+{
+"t": "Mezzanine",
+"ar": "Massive Attack",
+"ranks": [
+[
+"Pitchfork 90s",
+95
+],
+[
+"RS500",
+383
+]
+],
+"a": "massive-attack",
+"y": 1998,
+"m": 239.0,
+"r": 866
+},
+{
+"t": "Ace of Spades",
+"ar": "Motörhead",
+"ranks": [
+[
+"Pitchfork 80s",
+71
+],
+[
+"RS500",
+408
+]
+],
+"a": "motorhead",
+"y": 1980,
+"m": 239.5,
+"r": 867
+},
+{
+"t": "Expensive Shit",
+"ar": "Fela Kuti",
+"ranks": [
+[
+"Pitchfork 70s",
+78
+],
+[
+"RS500",
+402
+]
+],
+"a": "fela-kuti",
+"y": 1975,
+"m": 240.0,
+"r": 868
+},
+{
+"t": "Live at the Harlem Square Club, 1963",
+"ar": "Sam Cooke",
+"ranks": [
+[
+"RS500",
+240
+]
+],
+"a": "sam-cooke",
+"y": 1985,
+"m": 240.0,
+"r": 869
+},
+{
+"t": "Paul Simon",
+"ar": "Paul Simon",
+"ranks": [
+[
+"Pitchfork 70s",
+57
+],
+[
+"RS500",
+425
+]
+],
+"a": "paul-simon",
+"y": 1972,
+"m": 241.0,
+"r": 870
+},
+{
+"t": "808s & Heartbreak",
+"ar": "Kanye West",
+"ranks": [
+[
+"RS500",
+244
+]
+],
+"m": 244.0,
+"r": 871
+},
+{
+"t": "Parklife",
+"ar": "Blur",
+"ranks": [
+[
+"Pitchfork 90s",
+54
+],
+[
+"RS500",
+438
+]
+],
+"a": "blur",
+"y": 1994,
+"m": 246.0,
+"r": 872
+},
+{
+"t": "Mama Said Knock You Out",
+"ar": "LL Cool J",
+"ranks": [
+[
+"RS500",
+246
+]
+],
+"a": "ll-cool-j",
+"y": 1990,
+"m": 246.0,
+"r": 873
+},
+{
+"t": "Love Deluxe",
+"ar": "Sade",
+"ranks": [
+[
+"RS500",
+247
+]
+],
+"a": "sade",
+"y": 1992,
+"m": 247.0,
+"r": 874
+},
+{
+"t": "If You're Feeling Sinister",
+"ar": "Belle and Sebastian",
+"ranks": [
+[
+"Pitchfork 90s",
+14
+],
+[
+"RS500",
+481
+]
+],
+"a": "belle-and-sebastian",
+"y": 1996,
+"m": 247.5,
+"r": 875
+},
+{
+"t": "Ctrl",
+"ar": "SZA",
+"ranks": [
+[
+"Pitchfork 10s",
+24
+],
+[
+"RS500",
+472
+]
+],
+"a": "sza",
+"y": 2017,
+"m": 248.0,
+"r": 876
+},
+{
+"t": "Scary Monsters",
+"ar": "David Bowie",
+"ranks": [
+[
+"Pitchfork 80s",
+53
+],
+[
+"RS500",
+443
+]
+],
+"m": 248.0,
+"r": 877
+},
+{
+"t": "American Idiot",
+"ar": "Green Day",
+"ranks": [
+[
+"RS500",
+248
+]
+],
+"a": "green-day",
+"y": 2004,
+"m": 248.0,
+"r": 878
+},
+{
+"t": "Run-D.M.C.",
+"ar": "Run-D.M.C.",
+"ranks": [
+[
+"Pitchfork 80s",
+120
+],
+[
+"RS500",
+378
+]
+],
+"a": "run-d-m-c",
+"y": 1984,
+"m": 249.0,
+"r": 879
+},
+{
+"t": "AM",
+"ar": "Arctic Monkeys",
+"ranks": [
+[
+"Pitchfork 10s",
+152
+],
+[
+"RS500",
+346
+]
+],
+"a": "arctic-monkeys",
+"y": 2013,
+"m": 249.0,
+"r": 880
+},
+{
+"t": "Honky Château",
+"ar": "Elton John",
+"ranks": [
+[
+"RS500",
+251
+]
+],
+"a": "elton-john",
+"y": 1972,
+"m": 251.0,
+"r": 881
+},
+{
+"t": "The Stooges",
+"ar": "The Stooges",
+"ranks": [
+[
+"Pitchfork 60s",
+20
+],
+[
+"RS500",
+488
+]
+],
+"a": "the-stooges",
+"y": 1969,
+"m": 254.0,
+"r": 882
+},
+{
+"t": "Lucinda Williams",
+"ar": "Lucinda Williams",
+"ranks": [
+[
+"Pitchfork 80s",
+84
+],
+[
+"RS500",
+426
+]
+],
+"a": "lucinda-williams",
+"y": 1988,
+"m": 255.0,
+"r": 883
+},
+{
+"t": "Tracy Chapman",
+"ar": "Tracy Chapman",
+"ranks": [
+[
+"RS500",
+256
+]
+],
+"a": "tracy-chapman",
+"y": 1988,
+"m": 256.0,
+"r": 884
+},
+{
+"t": "Coat of Many Colors",
+"ar": "Dolly Parton",
+"ranks": [
+[
+"RS500",
+257
+]
+],
+"a": "dolly-parton",
+"y": 1971,
+"m": 257.0,
+"r": 885
+},
+{
+"t": "The Hissing of Summer Lawns",
+"ar": "Joni Mitchell",
+"ranks": [
+[
+"RS500",
+258
+]
+],
+"m": 258.0,
+"r": 886
+},
+{
+"t": "Gris-Gris",
+"ar": "Dr. John",
+"ranks": [
+[
+"Pitchfork 60s",
+162
+],
+[
+"RS500",
+356
+]
+],
+"a": "dr-john",
+"y": 1968,
+"m": 259.0,
+"r": 887
+},
+{
+"t": "Pearl",
+"ar": "Janis Joplin",
+"ranks": [
+[
+"RS500",
+259
+]
+],
+"a": "janis-joplin",
+"y": 1971,
+"m": 259.0,
+"r": 888
+},
+{
+"t": "Cut",
+"ar": "The Slits",
+"ranks": [
+[
+"RS500",
+260
+]
+],
+"a": "the-slits",
+"y": 1979,
+"m": 260.0,
+"r": 889
+},
+{
+"t": "Damaged",
+"ar": "Black Flag",
+"ranks": [
+[
+"Pitchfork 80s",
+36
+],
+[
+"RS500",
+487
+]
+],
+"a": "black-flag",
+"y": 1981,
+"m": 261.5,
+"r": 890
+},
+{
+"t": "Beauty and the Beat",
+"ar": "The Go-Go's",
+"ranks": [
+[
+"Pitchfork 80s",
+123
+],
+[
+"RS500",
+400
+]
+],
+"a": "the-go-go-s",
+"y": 1981,
+"m": 261.5,
+"r": 891
+},
+{
+"t": "Presenting the Fabulous Ronettes Featuring Veronica",
+"ar": "The Ronettes",
+"ranks": [
+[
+"Pitchfork 60s",
+31
+],
+[
+"RS500",
+494
+]
+],
+"a": "the-ronettes",
+"y": 1964,
+"m": 262.5,
+"r": 892
+},
+{
+"t": "Pretty Hate Machine",
+"ar": "Nine Inch Nails",
+"ranks": [
+[
+"Pitchfork 80s",
+76
+],
+[
+"RS500",
+453
+]
+],
+"a": "nine-inch-nails",
+"y": 1989,
+"m": 264.5,
+"r": 893
+},
+{
+"t": "Wowee Zowee",
+"ar": "Pavement",
+"ranks": [
+[
+"RS500",
+265
+]
+],
+"a": "pavement",
+"y": 1995,
+"m": 265.0,
+"r": 894
+},
+{
+"t": "Help!",
+"ar": "The Beatles",
+"ranks": [
+[
+"RS500",
+266
+]
+],
+"m": 266.0,
+"r": 895
+},
+{
+"t": "Cheap Thrills",
+"ar": "Big Brother and the Holding Company",
+"ranks": [
+[
+"Pitchfork 60s",
+163
+],
+[
+"RS500",
+372
+]
+],
+"a": "big-brother-and-the-holding-company",
+"y": 1968,
+"m": 267.5,
+"r": 896
+},
+{
+"t": "Reach Out",
+"ar": "Four Tops",
+"ranks": [
+[
+"Pitchfork 60s",
+107
+],
+[
+"RS500",
+429
+]
+],
+"a": "four-tops",
+"y": 1967,
+"m": 268.0,
+"r": 897
+},
+{
+"t": "Suicide",
+"ar": "Suicide",
+"ranks": [
+[
+"Pitchfork 70s",
+39
+],
+[
+"RS500",
+498
+]
+],
+"a": "suicide",
+"y": 1977,
+"m": 268.5,
+"r": 898
+},
+{
+"t": "What's the 411?",
+"ar": "Mary J. Blige",
+"ranks": [
+[
+"RS500",
+271
+]
+],
+"a": "mary-j-blige",
+"y": 1992,
+"m": 271.0,
+"r": 899
+},
+{
+"t": "X 100pre",
+"ar": "Bad Bunny",
+"ranks": [
+[
+"Pitchfork 10s",
+99
+],
+[
+"RS500",
+447
+]
+],
+"a": "bad-bunny",
+"y": 2018,
+"m": 273.0,
+"r": 900
+},
+{
+"t": "Curtis",
+"ar": "Curtis Mayfield",
+"ranks": [
+[
+"RS500",
+275
+]
+],
+"a": "curtis-mayfield",
+"y": 1970,
+"m": 275.0,
+"r": 901
+},
+{
+"t": "Rapture",
+"ar": "Anita Baker",
+"ranks": [
+[
+"Pitchfork 80s",
+149
+],
+[
+"RS500",
+404
+]
+],
+"a": "anita-baker",
+"y": 1986,
+"m": 276.5,
+"r": 902
+},
+{
+"t": "The Diary of Alicia Keys",
+"ar": "Alicia Keys",
+"ranks": [
+[
+"RS500",
+277
+]
+],
+"a": "alicia-keys",
+"y": 2003,
+"m": 277.0,
+"r": 903
+},
+{
+"t": "MTV Unplugged in New York",
+"ar": "Nirvana",
+"ranks": [
+[
+"RS500",
+279
+]
+],
+"a": "nirvana",
+"y": 1994,
+"m": 279.0,
+"r": 904
+},
+{
+"t": "Actually",
+"ar": "Pet Shop Boys",
+"ranks": [
+[
+"Pitchfork 80s",
+126
+],
+[
+"RS500",
+435
+]
+],
+"a": "pet-shop-boys",
+"y": 1987,
+"m": 280.5,
+"r": 905
+},
+{
+"t": "Bizarre Ride II the Pharcyde",
+"ar": "The Pharcyde",
+"ranks": [
+[
+"Pitchfork 90s",
+80
+],
+[
+"RS500",
+482
+]
+],
+"a": "the-pharcyde",
+"y": 1992,
+"m": 281.0,
+"r": 906
+},
+{
+"t": "In the Wee Small Hours",
+"ar": "Frank Sinatra",
+"ranks": [
+[
+"RS500",
+282
+]
+],
+"a": "frank-sinatra",
+"y": 1955,
+"m": 282.0,
+"r": 907
+},
+{
+"t": "Bad Girls",
+"ar": "Donna Summer",
+"ranks": [
+[
+"RS500",
+283
+]
+],
+"a": "donna-summer",
+"y": 1979,
+"m": 283.0,
+"r": 908
+},
+{
+"t": "Down Every Road 1962-1994",
+"ar": "Merle Haggard",
+"ranks": [
+[
+"RS500",
+284
+]
+],
+"m": 284.0,
+"r": 909
+},
+{
+"t": "Californication",
+"ar": "Red Hot Chili Peppers",
+"ranks": [
+[
+"RS500",
+286
+]
+],
+"a": "red-hot-chili-peppers",
+"y": 1999,
+"m": 286.0,
+"r": 910
+},
+{
+"t": "Mr. Tambourine Man",
+"ar": "The Byrds",
+"ranks": [
+[
+"RS500",
+287
+]
+],
+"a": "the-byrds",
+"y": 1965,
+"m": 287.0,
+"r": 911
+},
+{
+"t": "Speakerboxxx/The Love Below",
+"ar": "OutKast",
+"ranks": [
+[
+"RS500",
+290
+]
+],
+"m": 290.0,
+"r": 912
+},
+{
+"t": "The Writing's on the Wall",
+"ar": "Destiny's Child",
+"ranks": [
+[
+"RS500",
+291
+]
+],
+"a": "destiny-s-child",
+"y": 1999,
+"m": 291.0,
+"r": 913
+},
+{
+"t": "Rust Never Sleeps",
+"ar": "Neil Young",
+"ranks": [
+[
+"RS500",
+296
+]
+],
+"a": "neil-young",
+"y": 1979,
+"m": 296.0,
+"r": 914
+},
+{
+"t": "The Gilded Palace of Sin",
+"ar": "The Flying Burrito Brothers",
+"ranks": [
+[
+"Pitchfork 60s",
+132
+],
+[
+"RS500",
+462
+]
+],
+"a": "the-flying-burrito-brothers",
+"y": 1969,
+"m": 297.0,
+"r": 915
+},
+{
+"t": "So",
+"ar": "Peter Gabriel",
+"ranks": [
+[
+"RS500",
+297
+]
+],
+"a": "peter-gabriel",
+"y": 1986,
+"m": 297.0,
+"r": 916
+},
+{
+"t": "Full Moon Fever",
+"ar": "Tom Petty and the Heartbreakers",
+"ranks": [
+[
+"RS500",
+298
+]
+],
+"a": "tom-petty-and-the-heartbreakers",
+"y": 1989,
+"m": 298.0,
+"r": 917
+},
+{
+"t": "Live at the Regal",
+"ar": "B.B. King",
+"ranks": [
+[
+"RS500",
+299
+]
+],
+"a": "b-b-king",
+"y": 1965,
+"m": 299.0,
+"r": 918
+},
+{
+"t": "First Take",
+"ar": "Roberta Flack",
+"ranks": [
+[
+"Pitchfork 60s",
+148
+],
+[
+"RS500",
+451
+]
+],
+"a": "roberta-flack",
+"y": 1969,
+"m": 299.5,
+"r": 919
+},
+{
+"t": "Come On Over",
+"ar": "Shania Twain",
+"ranks": [
+[
+"RS500",
+300
+]
+],
+"a": "shania-twain",
+"y": 1997,
+"m": 300.0,
+"r": 920
+},
+{
+"t": "Something Else by the Kinks",
+"ar": "The Kinks",
+"ranks": [
+[
+"Pitchfork 60s",
+124
+],
+[
+"RS500",
+478
+]
+],
+"a": "the-kinks",
+"y": 1967,
+"m": 301.0,
+"r": 921
+},
+{
+"t": "New York Dolls",
+"ar": "New York Dolls",
+"ranks": [
+[
+"RS500",
+301
+]
+],
+"a": "new-york-dolls",
+"y": 1973,
+"m": 301.0,
+"r": 922
+},
+{
+"t": "Tonight’s the Night",
+"ar": "Neil Young",
+"ranks": [
+[
+"RS500",
+302
+]
+],
+"m": 302.0,
+"r": 923
+},
+{
+"t": "The Definitive Collection",
+"ar": "ABBA",
+"ranks": [
+[
+"RS500",
+303
+]
+],
+"m": 303.0,
+"r": 924
+},
+{
+"t": "Just as I Am",
+"ar": "Bill Withers",
+"ranks": [
+[
+"RS500",
+304
+]
+],
+"a": "bill-withers",
+"y": 1971,
+"m": 304.0,
+"r": 925
+},
+{
+"t": "Alive!",
+"ar": "Kiss",
+"ranks": [
+[
+"RS500",
+305
+]
+],
+"m": 305.0,
+"r": 926
+},
+{
+"t": "I'm Still in Love with You",
+"ar": "Al Green",
+"ranks": [
+[
+"RS500",
+306
+]
+],
+"a": "al-green",
+"y": 1972,
+"m": 306.0,
+"r": 927
+},
+{
+"t": "Portrait of a Legend",
+"ar": "Sam Cooke",
+"ranks": [
+[
+"RS500",
+307
+]
+],
+"m": 307.0,
+"r": 928
+},
+{
+"t": "Stories from the City, Stories from the Sea",
+"ar": "PJ Harvey",
+"ranks": [
+[
+"RS500",
+313
+]
+],
+"a": "pj-harvey",
+"y": 2000,
+"m": 313.0,
+"r": 929
+},
+{
+"t": "One in a Million",
+"ar": "Aaliyah",
+"ranks": [
+[
+"RS500",
+314
+]
+],
+"a": "aaliyah",
+"y": 1996,
+"m": 314.0,
+"r": 930
+},
+{
+"t": "Lady in Satin",
+"ar": "Billie Holiday",
+"ranks": [
+[
+"RS500",
+317
+]
+],
+"a": "billie-holiday",
+"y": 1958,
+"m": 317.0,
+"r": 931
+},
+{
+"t": "The Velvet Rope",
+"ar": "Janet Jackson",
+"ranks": [
+[
+"RS500",
+318
+]
+],
+"m": 318.0,
+"r": 932
+},
+{
+"t": "A Rush of Blood to the Head",
+"ar": "Coldplay",
+"ranks": [
+[
+"RS500",
+324
+]
+],
+"a": "coldplay",
+"y": 2002,
+"m": 324.0,
+"r": 933
+},
+{
+"t": "All Killer No Filler!",
+"ar": "Jerry Lee Lewis",
+"ranks": [
+[
+"RS500",
+325
+]
+],
+"m": 325.0,
+"r": 934
+},
+{
+"t": "Live at Leeds",
+"ar": "The Who",
+"ranks": [
+[
+"RS500",
+327
+]
+],
+"m": 327.0,
+"r": 935
+},
+{
+"t": "The Indestructible Beat of Soweto",
+"ar": "Various Artists",
+"ranks": [
+[
+"Pitchfork 80s",
+159
+],
+[
+"RS500",
+497
+]
+],
+"m": 328.0,
+"r": 936
+},
+{
+"t": "Surrealistic Pillow",
+"ar": "Jefferson Airplane",
+"ranks": [
+[
+"Pitchfork 60s",
+187
+],
+[
+"RS500",
+471
+]
+],
+"a": "jefferson-airplane",
+"y": 1967,
+"m": 329.0,
+"r": 937
+},
+{
+"t": "Elvis Presley",
+"ar": "Elvis Presley",
+"ranks": [
+[
+"RS500",
+332
+]
+],
+"a": "elvis-presley",
+"y": 1956,
+"m": 332.0,
+"r": 938
+},
+{
+"t": "Still Bill",
+"ar": "Bill Withers",
+"ranks": [
+[
+"RS500",
+333
+]
+],
+"a": "bill-withers",
+"y": 1972,
+"m": 333.0,
+"r": 939
+},
+{
+"t": "Abraxas",
+"ar": "Santana",
+"ranks": [
+[
+"RS500",
+334
+]
+],
+"a": "santana",
+"y": 1970,
+"m": 334.0,
+"r": 940
+},
+{
+"t": "The Weight of These Wings",
+"ar": "Miranda Lambert",
+"ranks": [
+[
+"Pitchfork 10s",
+189
+],
+[
+"RS500",
+480
+]
+],
+"a": "miranda-lambert",
+"y": 2016,
+"m": 334.5,
+"r": 941
+},
+{
+"t": "The Basement Tapes",
+"ar": "Bob Dylan and the Band",
+"ranks": [
+[
+"RS500",
+335
+]
+],
+"m": 335.0,
+"r": 942
+},
+{
+"t": "John Wesley Harding",
+"ar": "Bob Dylan",
+"ranks": [
+[
+"RS500",
+337
+]
+],
+"m": 337.0,
+"r": 943
+},
+{
+"t": "Doggystyle",
+"ar": "Snoop Dogg",
+"ranks": [
+[
+"RS500",
+340
+]
+],
+"a": "snoop-dogg",
+"y": 1993,
+"m": 340.0,
+"r": 944
+},
+{
+"t": "Greatest Hits",
+"ar": "Sly and the Family Stone",
+"ranks": [
+[
+"RS500",
+343
+]
+],
+"m": 343.0,
+"r": 945
+},
+{
+"t": "Funky Kingston",
+"ar": "Toots & the Maytals",
+"ranks": [
+[
+"RS500",
+344
+]
+],
+"a": "toots-the-maytals",
+"y": 1973,
+"m": 344.0,
+"r": 946
+},
+{
+"t": "The Wild, the Innocent & the E Street Shuffle",
+"ar": "Bruce Springsteen",
+"ranks": [
+[
+"RS500",
+345
+]
+],
+"m": 345.0,
+"r": 947
+},
+{
+"t": "Time (The Revelator)",
+"ar": "Gillian Welch",
+"ranks": [
+[
+"RS500",
+348
+]
+],
+"a": "gillian-welch",
+"y": 2001,
+"m": 348.0,
+"r": 948
+},
+{
+"t": "Music of My Mind",
+"ar": "Stevie Wonder",
+"ranks": [
+[
+"RS500",
+350
+]
+],
+"m": 350.0,
+"r": 949
+},
+{
+"t": "SOS",
+"ar": "SZA",
+"ranks": [
+[
+"RS500",
+351
+]
+],
+"a": "sza",
+"y": 2022,
+"m": 351.0,
+"r": 950
+},
+{
+"t": "The Slim Shady LP",
+"ar": "Eminem",
+"ranks": [
+[
+"RS500",
+352
+]
+],
+"a": "eminem",
+"y": 1999,
+"m": 352.0,
+"r": 951
+},
+{
+"t": "Germfree Adolescents",
+"ar": "X-Ray Spex",
+"ranks": [
+[
+"RS500",
+354
+]
+],
+"a": "x-ray-spex",
+"y": 1978,
+"m": 354.0,
+"r": 952
+},
+{
+"t": "Black Sabbath",
+"ar": "Black Sabbath",
+"ranks": [
+[
+"RS500",
+355
+]
+],
+"a": "black-sabbath",
+"y": 1970,
+"m": 355.0,
+"r": 953
+},
+{
+"t": "Sour",
+"ar": "Olivia Rodrigo",
+"ranks": [
+[
+"RS500",
+358
+]
+],
+"a": "olivia-rodrigo",
+"y": 2021,
+"m": 358.0,
+"r": 954
+},
+{
+"t": "Radio City",
+"ar": "Big Star",
+"ranks": [
+[
+"RS500",
+359
+]
+],
+"a": "big-star",
+"y": 1974,
+"m": 359.0,
+"r": 955
+},
+{
+"t": "One Nation Under a Groove",
+"ar": "Funkadelic",
+"ranks": [
+[
+"RS500",
+360
+]
+],
+"a": "funkadelic",
+"y": 1978,
+"m": 360.0,
+"r": 956
+},
+{
+"t": "The Black Parade",
+"ar": "My Chemical Romance",
+"ranks": [
+[
+"RS500",
+361
+]
+],
+"a": "my-chemical-romance",
+"y": 2006,
+"m": 361.0,
+"r": 957
+},
+{
+"t": "Never Too Much",
+"ar": "Luther Vandross",
+"ranks": [
+[
+"RS500",
+362
+]
+],
+"a": "luther-vandross",
+"y": 1981,
+"m": 362.0,
+"r": 958
+},
+{
+"t": "Mothership Connection",
+"ar": "Parliament",
+"ranks": [
+[
+"RS500",
+363
+]
+],
+"a": "parliament",
+"y": 1975,
+"m": 363.0,
+"r": 959
+},
+{
+"t": "Madvillainy",
+"ar": "MF DOOM",
+"ranks": [
+[
+"RS500",
+365
+]
+],
+"a": "mf-doom",
+"y": 2004,
+"m": 365.0,
+"r": 960
+},
+{
+"t": "Rocks",
+"ar": "Aerosmith",
+"ranks": [
+[
+"RS500",
+366
+]
+],
+"a": "aerosmith",
+"y": 1976,
+"m": 366.0,
+"r": 961
+},
+{
+"t": "The Infamous",
+"ar": "Mobb Deep",
+"ranks": [
+[
+"RS500",
+369
+]
+],
+"a": "mobb-deep",
+"y": 1995,
+"m": 369.0,
+"r": 962
+},
+{
+"t": "Tha Carter II",
+"ar": "Lil Wayne",
+"ranks": [
+[
+"RS500",
+370
+]
+],
+"a": "lil-wayne",
+"y": 2005,
+"m": 370.0,
+"r": 963
+},
+{
+"t": "Anthology",
+"ar": "The Temptations",
+"ranks": [
+[
+"RS500",
+371
+]
+],
+"m": 371.0,
+"r": 964
+},
+{
+"t": "King of the Delta Blues Singers",
+"ar": "Robert Johnson",
+"ranks": [
+[
+"RS500",
+374
+]
+],
+"a": "robert-johnson",
+"y": 1961,
+"m": 374.0,
+"r": 965
+},
+{
+"t": "Dookie",
+"ar": "Green Day",
+"ranks": [
+[
+"RS500",
+375
+]
+],
+"a": "green-day",
+"y": 1994,
+"m": 375.0,
+"r": 966
+},
+{
+"t": "Fever to Tell",
+"ar": "Yeah Yeah Yeahs",
+"ranks": [
+[
+"RS500",
+377
+]
+],
+"a": "yeah-yeah-yeahs",
+"y": 2003,
+"m": 377.0,
+"r": 967
+},
+{
+"t": "Moving Pictures",
+"ar": "Rush",
+"ranks": [
+[
+"RS500",
+379
+]
+],
+"a": "rush",
+"y": 1981,
+"m": 379.0,
+"r": 968
+},
+{
+"t": "Mingus Ah Um",
+"ar": "Charles Mingus",
+"ranks": [
+[
+"RS500",
+380
+]
+],
+"a": "charles-mingus",
+"y": 1959,
+"m": 380.0,
+"r": 969
+},
+{
+"t": "(Pronounced 'Lĕh-'nérd 'Skin-'nérd)",
+"ar": "Lynyrd Skynyrd",
+"ranks": [
+[
+"RS500",
+381
+]
+],
+"a": "lynyrd-skynyrd",
+"y": 1973,
+"m": 381.0,
+"r": 970
+},
+{
+"t": "Donuts",
+"ar": "J Dilla",
+"ranks": [
+[
+"RS500",
+386
+]
+],
+"a": "j-dilla",
+"y": 2006,
+"m": 386.0,
+"r": 971
+},
+{
+"t": "In Rainbows",
+"ar": "Radiohead",
+"ranks": [
+[
+"RS500",
+387
+]
+],
+"a": "radiohead",
+"y": 2007,
+"m": 387.0,
+"r": 972
+},
+{
+"t": "Young, Gifted and Black",
+"ar": "Aretha Franklin",
+"ranks": [
+[
+"RS500",
+388
+]
+],
+"m": 388.0,
+"r": 973
+},
+{
+"t": "The Emancipation of Mimi",
+"ar": "Mariah Carey",
+"ranks": [
+[
+"RS500",
+389
+]
+],
+"a": "mariah-carey",
+"y": 2005,
+"m": 389.0,
+"r": 974
+},
+{
+"t": "Kaleidoscope",
+"ar": "Kelis",
+"ranks": [
+[
+"RS500",
+391
+]
+],
+"a": "kelis",
+"y": 1999,
+"m": 391.0,
+"r": 975
+},
+{
+"t": "Proud Mary: The Best of Ike and Tina Turner",
+"ar": "Ike and Tina Turner",
+"ranks": [
+[
+"RS500",
+392
+]
+],
+"m": 392.0,
+"r": 976
+},
+{
+"t": "1989",
+"ar": "Taylor Swift",
+"ranks": [
+[
+"RS500",
+393
+]
+],
+"a": "taylor-swift",
+"y": 2014,
+"m": 393.0,
+"r": 977
+},
+{
+"t": "Diana",
+"ar": "Diana Ross",
+"ranks": [
+[
+"RS500",
+394
+]
+],
+"a": "diana-ross",
+"y": 1980,
+"m": 394.0,
+"r": 978
+},
+{
+"t": "Something/Anything?",
+"ar": "Todd Rundgren",
+"ranks": [
+[
+"RS500",
+396
+]
+],
+"a": "todd-rundgren",
+"y": 1972,
+"m": 396.0,
+"r": 979
+},
+{
+"t": "When We All Fall Asleep, Where Do We Go?",
+"ar": "Billie Eilish",
+"ranks": [
+[
+"RS500",
+397
+]
+],
+"a": "billie-eilish",
+"y": 2019,
+"m": 397.0,
+"r": 980
+},
+{
+"t": "The Raincoats",
+"ar": "The Raincoats",
+"ranks": [
+[
+"RS500",
+398
+]
+],
+"a": "the-raincoats",
+"y": 1979,
+"m": 398.0,
+"r": 981
+},
+{
+"t": "Smile",
+"ar": "Brian Wilson",
+"ranks": [
+[
+"RS500",
+399
+]
+],
+"m": 399.0,
+"r": 982
+},
+{
+"t": "Blondie",
+"ar": "Blondie",
+"ranks": [
+[
+"RS500",
+401
+]
+],
+"a": "blondie",
+"y": 1976,
+"m": 401.0,
+"r": 983
+},
+{
+"t": "Supreme Clientele",
+"ar": "Ghostface Killah",
+"ranks": [
+[
+"RS500",
+403
+]
+],
+"a": "ghostface-killah",
+"y": 2000,
+"m": 403.0,
+"r": 984
+},
+{
+"t": "Nuggets: Original Artyfacts from the First Psychedelic Era",
+"ar": "Various",
+"ranks": [
+[
+"RS500",
+405
+]
+],
+"m": 405.0,
+"r": 985
+},
+{
+"t": "Workingman's Dead",
+"ar": "Grateful Dead",
+"ranks": [
+[
+"RS500",
+409
+]
+],
+"a": "grateful-dead",
+"y": 1970,
+"m": 409.0,
+"r": 986
+},
+{
+"t": "Wild Honey",
+"ar": "The Beach Boys",
+"ranks": [
+[
+"RS500",
+410
+]
+],
+"m": 410.0,
+"r": 987
+},
+{
+"t": "Love and Theft",
+"ar": "Bob Dylan",
+"ranks": [
+[
+"RS500",
+411
+]
+],
+"m": 411.0,
+"r": 988
+},
+{
+"t": "Going to a Go-Go",
+"ar": "Smokey Robinson & the Miracles",
+"ranks": [
+[
+"RS500",
+412
+]
+],
+"a": "smokey-robinson-the-miracles",
+"y": 1965,
+"m": 412.0,
+"r": 989
+},
+{
+"t": "Risqué",
+"ar": "Chic",
+"ranks": [
+[
+"RS500",
+414
+]
+],
+"a": "chic",
+"y": 1979,
+"m": 414.0,
+"r": 990
+},
+{
+"t": "Looka Py Py",
+"ar": "The Meters",
+"ranks": [
+[
+"RS500",
+415
+]
+],
+"m": 415.0,
+"r": 991
+},
+{
+"t": "Things Fall Apart",
+"ar": "The Roots",
+"ranks": [
+[
+"RS500",
+416
+]
+],
+"a": "the-roots",
+"y": 1999,
+"m": 416.0,
+"r": 992
+},
+{
+"t": "The Shape of Jazz to Come",
+"ar": "Ornette Coleman",
+"ranks": [
+[
+"RS500",
+417
+]
+],
+"a": "ornette-coleman",
+"y": 1959,
+"m": 417.0,
+"r": 993
+},
+{
+"t": "Brothers in Arms",
+"ar": "Dire Straits",
+"ranks": [
+[
+"RS500",
+418
+]
+],
+"a": "dire-straits",
+"y": 1985,
+"m": 418.0,
+"r": 994
+},
+{
+"t": "Chief",
+"ar": "Eric Church",
+"ranks": [
+[
+"RS500",
+419
+]
+],
+"m": 419.0,
+"r": 995
+},
+{
+"t": "That's the Way of the World",
+"ar": "Earth, Wind & Fire",
+"ranks": [
+[
+"RS500",
+420
+]
+],
+"a": "earth-wind-fire",
+"y": 1975,
+"m": 420.0,
+"r": 996
+},
+{
+"t": "Arular",
+"ar": "M.I.A.",
+"ranks": [
+[
+"RS500",
+421
+]
+],
+"a": "m-i-a",
+"y": 2005,
+"m": 421.0,
+"r": 997
+},
+{
+"t": "Let's Get It On",
+"ar": "Marvin Gaye",
+"ranks": [
+[
+"RS500",
+422
+]
+],
+"a": "marvin-gaye",
+"y": 1973,
+"m": 422.0,
+"r": 998
+},
+{
+"t": "New Day Rising",
+"ar": "Hüsker Dü",
+"ranks": [
+[
+"RS500",
+428
+]
+],
+"a": "husker-du",
+"y": 1985,
+"m": 428.0,
+"r": 999
+},
+{
+"t": "Un verano sin ti",
+"ar": "Bad Bunny",
+"ranks": [
+[
+"RS500",
+430
+]
+],
+"a": "bad-bunny",
+"y": 2022,
+"m": 430.0,
+"r": 1000
+},
+{
+"t": "How Will the Wolf Survive?",
+"ar": "Los Lobos",
+"ranks": [
+[
+"RS500",
+431
+]
+],
+"a": "los-lobos",
+"y": 1984,
+"m": 431.0,
+"r": 1001
+},
+{
+"t": "Confessions",
+"ar": "Usher",
+"ranks": [
+[
+"RS500",
+432
+]
+],
+"a": "usher",
+"y": 2004,
+"m": 432.0,
+"r": 1002
+},
+{
+"t": "Sound of Silver",
+"ar": "LCD Soundsystem",
+"ranks": [
+[
+"RS500",
+433
+]
+],
+"a": "lcd-soundsystem",
+"y": 2007,
+"m": 433.0,
+"r": 1003
+},
+{
+"t": "All Eyez on Me",
+"ar": "2Pac",
+"ranks": [
+[
+"RS500",
+436
+]
+],
+"a": "2pac",
+"y": 1996,
+"m": 436.0,
+"r": 1004
+},
+{
+"t": "Demon Days",
+"ar": "Gorillaz",
+"ranks": [
+[
+"RS500",
+437
+]
+],
+"m": 437.0,
+"r": 1005
+},
+{
+"t": "Sex Machine",
+"ar": "James Brown",
+"ranks": [
+[
+"RS500",
+439
+]
+],
+"a": "james-brown",
+"y": 1970,
+"m": 439.0,
+"r": 1006
+},
+{
+"t": "Coal Miner's Daughter",
+"ar": "Loretta Lynn",
+"ranks": [
+[
+"RS500",
+440
+]
+],
+"a": "loretta-lynn",
+"y": 1971,
+"m": 440.0,
+"r": 1007
+},
+{
+"t": "Blackout",
+"ar": "Britney Spears",
+"ranks": [
+[
+"RS500",
+441
+]
+],
+"a": "britney-spears",
+"y": 2007,
+"m": 441.0,
+"r": 1008
+},
+{
+"t": "Beauty Behind the Madness",
+"ar": "The Weeknd",
+"ranks": [
+[
+"RS500",
+442
+]
+],
+"m": 442.0,
+"r": 1009
+},
+{
+"t": "Extraordinary Machine",
+"ar": "Fiona Apple",
+"ranks": [
+[
+"RS500",
+444
+]
+],
+"m": 444.0,
+"r": 1010
+},
+{
+"t": "Close to the Edge",
+"ar": "Yes",
+"ranks": [
+[
+"RS500",
+445
+]
+],
+"a": "yes",
+"y": 1972,
+"m": 445.0,
+"r": 1011
+},
+{
+"t": "Journey in Satchidanada",
+"ar": "Alice Coltrane",
+"ranks": [
+[
+"RS500",
+446
+]
+],
+"m": 446.0,
+"r": 1012
+},
+{
+"t": "Complete & Unbelievable: The Otis Redding Dictionary of Soul",
+"ar": "Otis Redding",
+"ranks": [
+[
+"RS500",
+448
+]
+],
+"a": "otis-redding",
+"y": 1966,
+"m": 448.0,
+"r": 1013
+},
+{
+"t": "Elephant",
+"ar": "The White Stripes",
+"ranks": [
+[
+"RS500",
+449
+]
+],
+"a": "the-white-stripes",
+"y": 2003,
+"m": 449.0,
+"r": 1014
+},
+{
+"t": "Ram",
+"ar": "Paul and Linda McCartney",
+"ranks": [
+[
+"RS500",
+450
+]
+],
+"m": 450.0,
+"r": 1015
+},
+{
+"t": "Anthology",
+"ar": "Diana Ross and the Supremes",
+"ranks": [
+[
+"RS500",
+452
+]
+],
+"m": 452.0,
+"r": 1016
+},
+{
+"t": "Go Bo Diddley",
+"ar": "Bo Diddley",
+"ranks": [
+[
+"RS500",
+455
+]
+],
+"a": "bo-diddley",
+"y": 1959,
+"m": 455.0,
+"r": 1017
+},
+{
+"t": "Greatest Hits",
+"ar": "Al Green",
+"ranks": [
+[
+"RS500",
+456
+]
+],
+"m": 456.0,
+"r": 1018
+},
+{
+"t": "I Do Not Want What I Haven't Got",
+"ar": "Sinéad O'Connor",
+"ranks": [
+[
+"RS500",
+457
+]
+],
+"a": "sinead-o-connor",
+"y": 1990,
+"m": 457.0,
+"r": 1019
+},
+{
+"t": "Southeastern",
+"ar": "Jason Isbell",
+"ranks": [
+[
+"RS500",
+458
+]
+],
+"a": "jason-isbell",
+"y": 2013,
+"m": 458.0,
+"r": 1020
+},
+{
+"t": "Man on the Moon: The End of the Day",
+"ar": "Kid Cudi",
+"ranks": [
+[
+"RS500",
+459
+]
+],
+"m": 459.0,
+"r": 1021
+},
+{
+"t": "For Emma, Forever Ago",
+"ar": "Bon Iver",
+"ranks": [
+[
+"RS500",
+461
+]
+],
+"a": "bon-iver",
+"y": 2007,
+"m": 461.0,
+"r": 1022
+},
+{
+"t": "Eli & the 13th Confession",
+"ar": "Laura Nyro",
+"ranks": [
+[
+"RS500",
+463
+]
+],
+"m": 463.0,
+"r": 1023
+},
+{
+"t": "3 + 3",
+"ar": "The Isley Brothers",
+"ranks": [
+[
+"RS500",
+464
+]
+],
+"a": "the-isley-brothers",
+"y": 1973,
+"m": 464.0,
+"r": 1024
+},
+{
+"t": "The Best of the Classic Years",
+"ar": "King Sunny Adé",
+"ranks": [
+[
+"RS500",
+465
+]
+],
+"m": 465.0,
+"r": 1025
+},
+{
+"t": "Red",
+"ar": "Black Uhuru",
+"ranks": [
+[
+"RS500",
+466
+]
+],
+"a": "black-uhuru",
+"y": 1981,
+"m": 466.0,
+"r": 1026
+},
+{
+"t": "BLACKsummers’night",
+"ar": "Maxwell",
+"ranks": [
+[
+"RS500",
+467
+]
+],
+"m": 467.0,
+"r": 1027
+},
+{
+"t": "Some Girls",
+"ar": "The Rolling Stones",
+"ranks": [
+[
+"RS500",
+468
+]
+],
+"m": 468.0,
+"r": 1028
+},
+{
+"t": "Clandestino",
+"ar": "Manu Chao",
+"ranks": [
+[
+"RS500",
+469
+]
+],
+"a": "manu-chao",
+"y": 1998,
+"m": 469.0,
+"r": 1029
+},
+{
+"t": "400 Degreez",
+"ar": "Juvenile",
+"ranks": [
+[
+"RS500",
+470
+]
+],
+"a": "juvenile",
+"y": 1998,
+"m": 470.0,
+"r": 1030
+},
+{
+"t": "Barrio fino",
+"ar": "Daddy Yankee",
+"ranks": [
+[
+"RS500",
+473
+]
+],
+"a": "daddy-yankee",
+"y": 2004,
+"m": 473.0,
+"r": 1031
+},
+{
+"t": "#1 Record",
+"ar": "Big Star",
+"ranks": [
+[
+"RS500",
+474
+]
+],
+"a": "big-star",
+"y": 1972,
+"m": 474.0,
+"r": 1032
+},
+{
+"t": "Sheryl Crow",
+"ar": "Sheryl Crow",
+"ranks": [
+[
+"RS500",
+475
+]
+],
+"a": "sheryl-crow",
+"y": 1996,
+"m": 475.0,
+"r": 1033
+},
+{
+"t": "Kimono My House",
+"ar": "Sparks",
+"ranks": [
+[
+"RS500",
+476
+]
+],
+"a": "sparks",
+"y": 1974,
+"m": 476.0,
+"r": 1034
+},
+{
+"t": "Moanin' in the Moonlight",
+"ar": "Howlin' Wolf",
+"ranks": [
+[
+"RS500",
+477
+]
+],
+"a": "howlin-wolf",
+"y": 1959,
+"m": 477.0,
+"r": 1035
+},
+{
+"t": "Amor Prohibido",
+"ar": "Selena",
+"ranks": [
+[
+"RS500",
+479
+]
+],
+"a": "selena",
+"y": 1994,
+"m": 479.0,
+"r": 1036
+},
+{
+"t": "The Anthology",
+"ar": "Muddy Waters",
+"ranks": [
+[
+"RS500",
+483
+]
+],
+"m": 483.0,
+"r": 1037
+},
+{
+"t": "Born This Way",
+"ar": "Lady Gaga",
+"ranks": [
+[
+"RS500",
+484
+]
+],
+"a": "lady-gaga",
+"y": 2011,
+"m": 484.0,
+"r": 1038
+},
+{
+"t": "I Want to See the Bright Lights Tonight",
+"ar": "Richard & Linda Thompson",
+"ranks": [
+[
+"RS500",
+485
+]
+],
+"a": "richard-linda-thompson",
+"y": 1974,
+"m": 485.0,
+"r": 1039
+},
+{
+"t": "Continuum",
+"ar": "John Mayer",
+"ranks": [
+[
+"RS500",
+486
+]
+],
+"m": 486.0,
+"r": 1040
+},
+{
+"t": "Back to Mono (1958-1969)",
+"ar": "Phil Spector and Various Artists",
+"ranks": [
+[
+"RS500",
+489
+]
+],
+"m": 489.0,
+"r": 1041
+},
+{
+"t": "Heart Like a Wheel",
+"ar": "Linda Ronstadt",
+"ranks": [
+[
+"RS500",
+490
+]
+],
+"a": "linda-ronstadt",
+"y": 1974,
+"m": 490.0,
+"r": 1042
+},
+{
+"t": "Harry's House",
+"ar": "Harry Styles",
+"ranks": [
+[
+"RS500",
+491
+]
+],
+"a": "harry-styles",
+"y": 2022,
+"m": 491.0,
+"r": 1043
+},
+{
+"t": "Nick of Time",
+"ar": "Bonnie Raitt",
+"ranks": [
+[
+"RS500",
+492
+]
+],
+"a": "bonnie-raitt",
+"y": 1989,
+"m": 492.0,
+"r": 1044
+},
+{
+"t": "Here, My Dear",
+"ar": "Marvin Gaye",
+"ranks": [
+[
+"RS500",
+493
+]
+],
+"m": 493.0,
+"r": 1045
+},
+{
+"t": "II",
+"ar": "Boyz II Men",
+"ranks": [
+[
+"RS500",
+495
+]
+],
+"a": "boyz-ii-men",
+"y": 1994,
+"m": 495.0,
+"r": 1046
+},
+{
+"t": "Dónde Están los Ladrones?",
+"ar": "Shakira",
+"ranks": [
+[
+"RS500",
+496
+]
+],
+"a": "shakira",
+"y": 1998,
+"m": 496.0,
+"r": 1047
+},
+{
+"t": "Ask Rufus",
+"ar": "Rufus, Chaka Khan",
+"ranks": [
+[
+"RS500",
+499
+]
+],
+"m": 499.0,
+"r": 1048
+},
+{
+"t": "Funeral",
+"ar": "Arcade Fire",
+"ranks": [
+[
+"RS500",
+500
+]
+],
+"a": "arcade-fire",
+"y": 2004,
+"m": 500.0,
+"r": 1049
+}
+]
+},
 "families": [
 {
 "id": "rock",
@@ -5827,16 +20865,16 @@
 "t": "Bo Diddley",
 "y": 1958,
 "v": 1,
-"mb": "f1cedb26-816f-3815-8489-c317ede4cae0",
-"c": [
-"RS500 #455"
-]
+"mb": "f1cedb26-816f-3815-8489-c317ede4cae0"
 },
 {
 "t": "Go Bo Diddley",
 "y": 1959,
 "v": 1,
-"mb": "5aff3ef3-68f5-3043-8399-4569b9a3466b"
+"mb": "5aff3ef3-68f5-3043-8399-4569b9a3466b",
+"c": [
+"RS500 #455"
+]
 },
 {
 "t": "Have Guitar, Will Travel",
@@ -9100,8 +24138,6 @@
 "mb": "2e61da88-39e9-3473-81d2-c964cb394952",
 "c": [
 "RS500 #58",
-"RS500 #101",
-"Pitchfork 60s #72",
 "Pitchfork 70s #7"
 ]
 },
@@ -9122,8 +24158,7 @@
 "mb": "33b4653d-006e-3cc1-8afb-386b15a6cd6e",
 "c": [
 "RS500 #123",
-"Pitchfork 60s #37",
-"Pitchfork 70s #27"
+"Pitchfork 60s #37"
 ]
 }
 ],
@@ -16156,7 +31191,6 @@
 "v": 1,
 "mb": "923d5ba6-7eee-3bce-bcb2-c913b2bd69d4",
 "c": [
-"RS500 #294",
 "Pitchfork 90s #26"
 ]
 },
@@ -16175,7 +31209,6 @@
 "v": 1,
 "mb": "923d5ba6-7eee-3bce-bcb2-c913b2bd69d4",
 "c": [
-"RS500 #294",
 "Pitchfork 90s #26"
 ]
 }
@@ -31349,10 +46382,7 @@
 },
 {
 "t": "F♯ A♯ ∞",
-"y": 1997,
-"c": [
-"Pitchfork 90s #45"
-]
+"y": 1997
 }
 ],
 "subs": [
@@ -32744,10 +47774,7 @@
 },
 {
 "t": "Metallica",
-"y": 1991,
-"c": [
-"RS500 #235"
-]
+"y": 1991
 }
 ],
 "subs": [
@@ -106217,10 +121244,7 @@
 },
 {
 "t": "Bon Iver, Bon Iver",
-"y": 2011,
-"c": [
-"Pitchfork 10s #32"
-]
+"y": 2011
 },
 {
 "t": "22, A Million",
@@ -108681,10 +123705,7 @@
 },
 {
 "t": "Peter Gabriel (III)",
-"y": 1980,
-"c": [
-"Pitchfork 80s #125"
-]
+"y": 1980
 },
 {
 "t": "Us",
@@ -114355,10 +129376,7 @@
 "albums": [
 {
 "t": "Super æ",
-"y": 1998,
-"c": [
-"Pitchfork 90s #44"
-]
+"y": 1998
 },
 {
 "t": "Vision Creation Newsun",

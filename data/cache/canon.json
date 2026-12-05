@@ -201,8 +201,6 @@
 ],
 "ledzeppelin|ledzeppeliniv": [
 "RS500 #58",
-"RS500 #101",
-"Pitchfork 60s #72",
 "Pitchfork 70s #7"
 ],
 "steviewonder|talkingbook": [
@@ -410,8 +408,7 @@
 ],
 "ledzeppelin|ledzeppelinii": [
 "RS500 #123",
-"Pitchfork 60s #37",
-"Pitchfork 70s #27"
+"Pitchfork 60s #37"
 ],
 "u2|achtungbaby": [
 "RS500 #124"
@@ -738,9 +735,6 @@
 "blacksabbath|masterofreality": [
 "RS500 #234"
 ],
-"metallica|metallica": [
-"RS500 #235"
-],
 "daftpunk|discovery": [
 "RS500 #236"
 ],
@@ -903,10 +897,6 @@
 "thebreeders|lastsplash": [
 "RS500 #293",
 "Pitchfork 90s #64"
-],
-"weezer|weezer": [
-"RS500 #294",
-"Pitchfork 90s #26"
 ],
 "daftpunk|randomaccessmemories": [
 "RS500 #295",
@@ -1326,7 +1316,7 @@
 "RS500 #454",
 "Pitchfork 70s #19"
 ],
-"bodiddley|bodiddley": [
+"bodiddley|gobodiddley": [
 "RS500 #455"
 ],
 "sineadoconnor|idonotwantwhatihaventgot": [
@@ -1475,9 +1465,6 @@
 ],
 "mitski|puberty2": [
 "Pitchfork 10s #30"
-],
-"boniver|boniverboniver": [
-"Pitchfork 10s #32"
 ],
 "bigthief|ufof": [
 "Pitchfork 10s #33"
@@ -2169,9 +2156,6 @@
 "inxs|kick": [
 "Pitchfork 80s #114"
 ],
-"petergabriel|petergabrieliii": [
-"Pitchfork 80s #125"
-],
 "scientist|scientistridstheworldoftheevilcurseofthevampires": [
 "Pitchfork 80s #130"
 ],
@@ -2310,6 +2294,9 @@
 "builttospill|theresnothingwrongwithlove": [
 "Pitchfork 90s #24"
 ],
+"weezer|weezer": [
+"Pitchfork 90s #26"
+],
 "guidedbyvoices|alienlanes": [
 "Pitchfork 90s #27"
 ],
@@ -2333,12 +2320,6 @@
 ],
 "yolatengo|painful": [
 "Pitchfork 90s #41"
-],
-"boredoms|super": [
-"Pitchfork 90s #44"
-],
-"godspeedyoublackemperor|fa": [
-"Pitchfork 90s #45"
 ],
 "air|moonsafari": [
 "Pitchfork 90s #46"

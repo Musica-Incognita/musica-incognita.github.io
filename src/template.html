@@ -77,6 +77,11 @@ ol.al i{font-size:15px}
 .sx{font-size:13px;font-weight:700;white-space:nowrap}
 .s-f{color:#9b2a92}.s-m{color:#2d5f96}.s-n{color:#267a5e}.s-x{background:linear-gradient(90deg,#9b2a92 50%,#2d5f96 50%);-webkit-background-clip:text;background-clip:text;color:transparent}
 #fSex .chk{margin-top:4px}
+.navl{display:block;margin-top:10px;font-size:13px}
+table.rk td.m,table.rk td.r{text-align:right;white-space:nowrap}
+table.rk td.p{font-size:12px;color:var(--mut)}
+table.rk .eq{color:var(--mut);font-size:11px}
+.more{margin:8px 0 16px}
 #fSex .cnt{margin-left:auto;color:var(--mut);font-size:11px}
 .ls{margin-left:8px;font-size:11px;white-space:nowrap}
 .ls a{color:var(--mut);border-bottom:1px dotted var(--line);margin-right:6px}
@@ -161,6 +166,7 @@ ul.inl small{color:var(--mut)}
   <label class="chk"><input type="checkbox" id="fCanon"> Avec un album classé <span class="star">★</span></label>
   <label>Décennie de l’album</label><div class="ms" id="msDec"><input placeholder="Choisir des décennies…" autocomplete="off"><div class="dd"></div><div class="sel"></div></div>
   <div style="margin-top:12px;display:flex;gap:6px"><button class="btn" id="reset">Réinitialiser</button><button class="btn" id="home" onclick="location.hash='#/'">Accueil</button></div>
+  <a class="navl" href="#/classements">★ Classement agrégé des albums</a>
   <h4>Sommaire</h4>
   <div class="tree" id="tree"></div>
 </aside>
@@ -272,6 +278,35 @@ function artistTable(list, sub, col) {
       const other = col === 'sub' ? sLink(s) : a.subs.filter(x => x !== s).slice(0, 2).map(sLink).join(', ');
       return `<tr><td class="n">${i + 1}</td><td class="t">${aLink(a)}</td><td>${esc(country(a.country))}</td><td>${albumTxt(pickOf(a, s))}${listen(a, pickOf(a, s))}</td><td>${other}</td></tr>`; }).join('') + '</table>';
 }
+// ---------- classement agrégé ----------
+let chartLimit = 100;
+function chartsPage() {
+  const C = DB.charts, L = Object.fromEntries(C.lists.map(l => [l.id, l]));
+  const short = id => id === 'RS500' ? 'RS500' : 'P4K ' + id.split(' ')[1];
+  // filtres : seuls les albums de la base dont l'artiste et l'album passent les filtres restent affichés (rang global conservé)
+  const ok = g => { if (!anyFilter()) return true; const a = g.a && A[g.a]; if (!a || !pass(a)) return false;
+    const x = a.albums.find(y => y.t === g.t); return !albumFilter() || (x && albumOk(x)); };
+  const list = C.albums.filter(ok);
+  const cnt = {}; C.albums.forEach(g => cnt[g.r] = (cnt[g.r] || 0) + 1);
+  const rows = list.slice(0, chartLimit).map(g => { const a = g.a && A[g.a];
+    return `<tr><td class="r">${g.r}${cnt[g.r] > 1 ? ' <span class="eq">ex æquo</span>' : ''}</td>
+      <td class="t"><i>${esc(g.t)}</i>${g.y ? ` (${g.y})` : ''}${listen(a || { name: g.ar }, { t: g.t })}</td>
+      <td>${a ? aLink(a) : esc(g.ar)}</td>
+      <td class="m">${String(g.m).replace('.', ',')}</td>
+      <td class="p">${g.ranks.map(([l, p]) => `<span title="${esc(L[l].name)}">${short(l)} #${p}</span>`).join(' · ')}</td></tr>`; }).join('');
+  return `<div class="crumb"><a href="#/">Accueil</a> › Classement agrégé</div>
+  <h2>Classement agrégé des albums</h2><div class="sub-t">${C.albums.length} albums cités dans ${C.lists.length} classements${anyFilter() ? ` · ${list.length} correspondent aux filtres` : ''}</div>
+  <p class="lead">Chaque position rapporte autant de points que son rang (1<sup>er</sup> = 1 point, 3<sup>e</sup> = 3 points…) et l’album est classé selon
+  la <b>moyenne de ses positions</b>, de la plus basse à la plus haute : un album 300<sup>e</sup> et 400<sup>e</sup> a une moyenne de 350, un album 2<sup>e</sup>, 3<sup>e</sup> et 4<sup>e</sup> une moyenne de 3.</p>
+  <p class="lead">À moyenne égale, l’album cité dans le plus de classements passe devant ; puis celui qui a les meilleures positions
+  (on compare la meilleure, puis la suivante…). Si tout est identique, les albums sont ex æquo.
+  Les albums en lien font partie de la base ; les autres sont cités pour mémoire.</p>
+  <h3>Classement</h3>
+  ${list.length ? `<table class="wt rk"><tr><th>Rang</th><th>Album</th><th>Artiste</th><th>Moyenne</th><th>Positions</th></tr>${rows}</table>` : '<p class="empty">Aucun album ne correspond aux filtres.</p>'}
+  ${list.length > chartLimit ? `<div class="more"><button class="btn" id="chartMore">Afficher les ${Math.min(100, list.length - chartLimit)} suivants</button> <span class="meta">${chartLimit} sur ${list.length}</span></div>` : ''}
+  <h3>Sources</h3>
+  <ul>${C.lists.map(l => `<li>${esc(l.name)} — ${l.n} albums (abrégé ${short(l.id)})</li>`).join('')}</ul>`;
+}
 function home() {
   if (anyFilter()) return results();
   const s = DB.stats;
@@ -281,6 +316,7 @@ function home() {
   <p class="lead">Ce n’est pas un catalogue : juste les portes d’entrée de <b>${s.subgenres}</b> styles, à travers ${s.artists} artistes de ${s.countries} pays.
   Les filtres à gauche (pays, composition, album classé, décennie) s’appliquent partout. ★ = album présent dans un classement Rolling Stone 500 ou Pitchfork ;
   <span class="sx s-f">♀</span> féminin, <span class="sx s-x">♀♂</span> mixte, <span class="sx s-m">♂</span> masculin, <span class="sx s-n">⚲</span> non binaire.</p>
+  <p>Pour les grands classiques, tous styles confondus : le <a href="#/classements">classement agrégé des albums</a> (Rolling Stone et Pitchfork).</p>
   <h3>Portails</h3>
   <div class="cols">${DB.families.map(f => `<div class="portal"><h4><a href="#/f/${f.id}">${esc(f.name)}</a></h4>
     ${inl(f.subs.map(id => `${sLink(id)} <small>(${S[id].artists.length})</small>`))}</div>`).join('')}</div>`;
@@ -385,6 +421,7 @@ function render() {
   if ((m = h.match(/^#\/a\/(.+)/))) html = artistPage(decodeURIComponent(m[1]));
   else if ((m = h.match(/^#\/g\/(.+)/))) html = subPage(decodeURIComponent(m[1]));
   else if ((m = h.match(/^#\/f\/(.+)/))) html = famPage(decodeURIComponent(m[1]));
+  else if (h.startsWith('#/classements')) html = chartsPage();
   else if (h.startsWith('#/r')) html = anyFilter() ? results() : home();
   else html = home();
   const fl = [];
@@ -400,6 +437,7 @@ function render() {
     [...t.rows].slice(1).forEach(r => [...r.cells].forEach((c, i) => c.dataset.l = hd[i] || '')); });
   const nf = st.country.length + st.dec.length + st.sex.length + (st.canon ? 1 : 0);
   $('#menu').textContent = nf ? `Filtres (${nf})` : 'Filtres';
+  const cm = $('#chartMore'); if (cm) cm.onclick = () => { const y = window.scrollY; chartLimit += 100; render(); window.scrollTo(0, y); };
   const c = $('#clearf'); if (c) c.onclick = e => { e.preventDefault(); $('#reset').click(); };
 }
 function onFilter() {
