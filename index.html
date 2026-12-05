@@ -61,7 +61,8 @@ p.lead{margin:var(--s-3) 0;font-size:var(--t-lead);max-width:72ch}
 .crumb a:hover{color:var(--fg)}
 .meta,.empty{color:var(--mut)}
 .empty{padding:var(--s-4) 0}
-.foot{clear:both;margin-top:var(--s-9);padding-top:var(--s-3);border-top:var(--bw) solid var(--line);font-size:var(--t-xs);color:var(--mut)}
+.foot{clear:both;margin-top:var(--s-9);font-size:var(--t-xs);color:var(--mut);text-align:center}
+.foot .heart{color:var(--f-f)}
 .star{color:var(--gold)}
 .nowrap{white-space:nowrap}
 .dim{opacity:.4}
@@ -633,7 +634,7 @@ function render() {
     : (m = h.match(/^#\/g\/(.+)/)) && S[decodeURIComponent(m[1])] ? S[decodeURIComponent(m[1])].family
     : (m = h.match(/^#\/f\/(.+)/)) && F[decodeURIComponent(m[1])] ? decodeURIComponent(m[1]) : null;
   setFam($('#main'), fam ? HUE[fam] : 45);
-  $('#main').innerHTML = '<div class="w">' + banner + html + `<div class="foot">${T(`Données : sélection éditoriale, vérifiée et enrichie via MusicBrainz & ListenBrainz (voir README). ${DB.stats.mb} artistes identifiés sur MusicBrainz, ${DB.stats.verifiedAlbums} albums vérifiés.`, `Data: editorial selection, checked and enriched with MusicBrainz & ListenBrainz (see README). ${DB.stats.mb} artists identified on MusicBrainz, ${DB.stats.verifiedAlbums} albums verified.`)}</div></div>`;
+  $('#main').innerHTML = '<div class="w">' + banner + html + `<div class="foot">Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div></div>`;
   // en-tête de page (fil d'Ariane, titre, sous-titre) dans un bandeau teinté ; tableaux dans un cadre défilant
   const w = $('#main .w'), h2 = w.querySelector(':scope>h2');
   if (h2) { const ph = document.createElement('div'); ph.className = 'ph'; const cr = w.querySelector(':scope>.crumb'), su = h2.nextElementSibling;
