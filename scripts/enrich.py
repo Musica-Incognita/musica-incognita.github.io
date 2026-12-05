@@ -161,9 +161,16 @@ def stage_lbtop(artists):
 def choose(a, cand, top, rgs_full):
     """Choisit le candidat MusicBrainz dont la discographie colle le mieux aux albums de la seed."""
     best, best_score = None, -1
-    for rank, c in enumerate(ranked_candidates(a, cand)[:3]):
+    # homonyme impossible : actif seulement après le premier album de la seed (ex. collectif « Pink Floyd » de 2023)
+    first = min((x["y"] for x in a["albums"] if x.get("y")), default=None)
+    ok = [c for c in ranked_candidates(a, cand)
+          if not (first and (c.get("begin") or "")[:4].isdigit() and int(c["begin"][:4]) > first + 1)]
+    for rank, c in enumerate(ok[:3]):
         rgs = top.get(c["mbid"], []) + rgs_full.get(c["mbid"], [])
         hits = sum(1 for x in a["albums"] if match_album(x["t"], rgs))
+        if not hits and c.get("country") and c["country"] != a["country"] and c["country"] not in ("XE", "XW"):
+            continue  # autre pays et aucun album en commun : homonyme
+
         score = hits * 10 + (3 if c.get("country") == a["country"] else 0) - rank
         if score > best_score:
             best, best_score = c, score

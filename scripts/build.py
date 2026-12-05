@@ -393,7 +393,8 @@ def main():
         m = mb.get(a["id"]) or {}
         if m.get("mbid"):
             a["mbid"] = m["mbid"]
-            if m.get("begin"): a["begin"] = m["begin"]
+            first = min((x["y"] for x in a["albums"] if x.get("y")), default=9999)
+            if m.get("begin") and m["begin"] <= first + 1: a["begin"] = m["begin"]  # garde-fou chronologique
             if m.get("type"): a["type"] = m["type"]
             # contrôle croisé genre (personnes uniquement)
             if m.get("gender") == "Female" and a["g"] == "":
