@@ -80,8 +80,8 @@ ol.albums .t{font-size:17px;font-weight:600}
   <label for="fFem">Artistes féminines</label>
   <select id="fFem">
     <option value="">Tout le monde</option>
-    <option value="fx">Femmes + groupes menés par une femme</option>
-    <option value="f">Femmes solo / groupes féminins</option>
+    <option value="fx">Femmes + groupes à chanteuse</option>
+    <option value="f">Femmes / groupes féminins</option>
   </select>
   <label for="fDec">Décennie des débuts</label><select id="fDec"></select>
   <div style="margin-top:12px"><button class="btn" id="reset">Réinitialiser</button></div>
@@ -104,6 +104,11 @@ DB.artists.forEach(a => { const y = firstYear(a); a.dec = y < 9999 ? Math.floor(
 
 // ---------- filtres ----------
 const st = { fam: '', country: '', fem: '', dec: '' };
+(() => { const u = new URLSearchParams(location.search); for (const k in st) st[k] = u.get(k) || ''; })();
+function saveUrl() {
+  const u = new URLSearchParams(); for (const k in st) if (st[k]) u.set(k, st[k]);
+  const q = u.toString(); history.replaceState(null, '', location.pathname + (q ? '?' + q : '') + location.hash);
+}
 function pass(a, ignore) {
   if (st.fam && ignore !== 'fam' && !a.fam.includes(st.fam)) return false;
   if (st.country && ignore !== 'country' && a.country !== st.country) return false;
@@ -138,7 +143,7 @@ function tree() {
   $('#tree').innerHTML = DB.families.filter(f => !st.fam || f.id === st.fam).map(f => {
     const subs = f.subs.map(id => { const n = S[id].artists.filter(x => pass(A[x])).length; return { id, n }; });
     const tot = DB.artists.filter(a => a.fam.includes(f.id) && pass(a)).length;
-    return `<details ${st.fam || f.id === curFam ? 'open' : ''}><summary><a style="display:inline;padding:0" href="#/f/${f.id}">${esc(f.name)}</a> <span class="meta" style="font-weight:400;font-size:12px">${tot}</span></summary>` +
+    return `<details ${st.fam || f.id === curFam ? 'open' : ''} style="${tot ? '' : 'opacity:.35'}"><summary><a style="display:inline;padding:0" href="#/f/${f.id}">${esc(f.name)}</a> <span class="meta" style="font-weight:400;font-size:12px">${tot}</span></summary>` +
       subs.map(s => `<a href="#/g/${s.id}" class="${s.id === cur ? 'cur' : ''} ${s.n ? '' : 'zero'}">${esc(S[s.id].name)}<span>${s.n}</span></a>`).join('') + '</details>';
   }).join('');
 }
@@ -242,7 +247,7 @@ function render() {
   else if ((m = h.match(/^#\/f\/(.+)/))) html = famPage(decodeURIComponent(m[1]));
   else html = home();
   $('#main').innerHTML = html + `<div class="foot">Données : sélection éditoriale, vérifiée et enrichie via MusicBrainz & ListenBrainz (voir README). ${DB.stats.mb} artistes identifiés sur MusicBrainz, ${DB.stats.verifiedAlbums} albums vérifiés.</div>`;
-  fillSelects(); tree();
+  fillSelects(); tree(); saveUrl();
 }
 function onFilter() {
   st.fam = $('#fFam').value; st.country = $('#fCountry').value; st.fem = $('#fFem').value; st.dec = $('#fDec').value;
