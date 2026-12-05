@@ -163,6 +163,8 @@ CHART_LISTS = {
     "Hammer 10s": ("Metal Hammer, The 50 Best Metal Albums of the 2010s (vote des lecteurs)", "Metal Hammer 2010s"),
 }
 
+CHART_WEIGHT = {"RS Metal": .5, "RS Hip-hop": .5, "Hammer 21e": .5, "Hammer 10s": .5}  # classements consacrés à un genre
+
 
 def title_contains(x, y):
     """Un titre normalisé contient l'autre, hors simple numérotation (« ledzeppelinii » / « ledzeppeliniii »)."""
@@ -364,19 +366,24 @@ def aggregate_charts(artists):
     (ROOT / "data" / "charts-artistes-absents.tsv").write_text(
         "".join(f"{n}\t" + " ; ".join(f"{t} ({y})" for t, y in v) + "\n" for n, v in sorted(absent.items())), encoding="utf-8")
 
+    # pondération : un classement tous genres confondus vaut 1, un classement consacré à un genre vaut 0,5.
+    # Une position y compte double (10e du classement metal = 20 points) et la présence ne compte que pour moitié :
+    # il faut un poids total d'au moins 2 (deux classements généralistes, ou un généraliste et deux de genre…).
     out = []
     for g in groups.values():
-        pos = sorted(p for _, p in g["ranks"])
-        g["m"] = round(sum(pos) / len(pos), 2)
+        pts = sorted(p / CHART_WEIGHT.get(l, 1) for l, p in g["ranks"])
+        w = sum(CHART_WEIGHT.get(l, 1) for l, _ in g["ranks"])
+        g["m"] = round(sum(pts) / len(pts), 2)
         g["ranks"].sort(key=lambda r: r[1])
-        g["_k"] = (sum(pos) / len(pos), -len(pos), pos)
+        g["_k"] = (sum(pts) / len(pts), -w, pts)
+        g["_w"] = w
         out.append(g)
-    out = [g for g in out if len(g["ranks"]) >= 2]  # seuls les albums présents dans au moins 2 classements
+    out = [g for g in out if g["_w"] >= 2]
     out.sort(key=lambda g: g["_k"])
     for i, g in enumerate(out):
         g["r"] = out[i - 1]["r"] if i and out[i - 1]["_k"] == g["_k"] else i + 1
     for g in out:
-        for k in ("_k", "tn", "key", "an", "num", "aid", "ys"):
+        for k in ("_k", "_w", "tn", "key", "an", "num", "aid", "ys"):
             g.pop(k, None)
     return {"lists": [{"id": k, "name": v[0], "short": v[1], "n": sum(1 for e in entries if e["list"] == k)} for k, v in CHART_LISTS.items()],
             "albums": out}

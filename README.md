@@ -19,9 +19,11 @@ intégrées dans la page.
 - **Navigation** : le sommaire à gauche (familles → sous-genres) et les liens de chaque page ; cliquer sur « Musica Incognita » revient à l’accueil et efface les filtres.
 - **Recherche** (touche `/`) : artistes, albums, sous-genres.
 - **Au hasard** : un artiste tiré au sort dans toute la base (les filtres sont ignorés).
-- **Classement agrégé** (`#/classements`) : les albums cités dans au moins 2 des 16 classements (Rolling Stone, Pitchfork, NME, Paste, Apple Music, Metal Hammer), classés par
-  moyenne de leurs positions (1er = 1 point) ; à moyenne égale, le plus de classements passe devant, puis les meilleures
-  positions (comparées dans l'ordre) ; égalité parfaite = ex æquo. Les filtres s'y appliquent (albums de la base seulement).
+- **Classement agrégé** (`#/classements`) : albums des 16 classements (Rolling Stone, Pitchfork, NME, Paste, Apple Music, Metal Hammer),
+  classés par moyenne de leurs points (1er = 1 point). Les classements consacrés à un genre (Rolling Stone Metal et Hip-hop,
+  Metal Hammer) pèsent moitié moins (`CHART_WEIGHT`) : une position y vaut le double de points et la présence n'y compte
+  que pour 0,5. Il faut un poids total d'au moins 2 (par ex. deux classements généralistes, ou un généraliste et deux de genre).
+  À moyenne égale, le plus grand poids passe devant, puis les meilleures positions ; égalité parfaite = ex æquo. Les filtres s'y appliquent (albums de la base seulement).
 - **Fiche artiste** : 3 albums conseillés (« Par où commencer », ★ = présent dans un classement), suivis
   des autres albums classés de l'artiste : tout album cité par l’un des 16 classements figure sur la fiche de son artiste.
   Les artistes absents de la sélection éditoriale mais présents dans un classement sont ajoutés
