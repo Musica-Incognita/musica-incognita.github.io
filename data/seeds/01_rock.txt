@@ -155,6 +155,7 @@ Cluster | DE | | Zuckerzeit (1974); Sowiesoso (1976)
 Ash Ra Tempel | DE | | Ash Ra Tempel (1971); Schwingungen (1972); Join Inn (1973)
 La Düsseldorf | DE | | La Düsseldorf (1976); Viva (1978)
 
+# FAMILY Punk
 ## Proto-punk | 1967-1976 | Les précurseurs bruts et urbains du punk : Detroit, New York, Boston.
 The Velvet Underground | US | fx | The Velvet Underground & Nico (1967); White Light/White Heat (1968); The Velvet Underground (1969) > Lou Reed, Nico, Sonic Youth
 The Stooges | US | | Fun House (1970); Raw Power (1973); The Stooges (1969)
@@ -166,6 +167,7 @@ Patti Smith | US | f | Horses (1975); Easter (1978); Radio Ethiopia (1976)
 Lou Reed | US | | Transformer (1972); Berlin (1973); New York (1989)
 Nico | DE | f | Chelsea Girl (1967); The Marble Index (1968); Desertshore (1970)
 
+# FAMILY Rock
 ## Rock expérimental & avant-rock | 1967-1985 | Écriture radicale, collages, dissonances et humour absurde.
 Captain Beefheart & His Magic Band | US | | Trout Mask Replica (1969); Safe as Milk (1967); Clear Spot (1972)
 Frank Zappa | US | | Hot Rats (1969); We're Only in It for the Money (1968); Apostrophe (') (1974)
@@ -175,6 +177,7 @@ Pere Ubu | US | | The Modern Dance (1978); Dub Housing (1978)
 This Heat | GB | | This Heat (1979); Deceit (1981)
 Swans | US | fx | Soundtracks for the Blind (1996); The Seer (2012); Children of God (1987)
 
+# FAMILY Punk
 ## Punk rock | 1976-1980 | Trois accords, deux minutes, colère : la déflagration de 1977.
 Ramones | US | | Ramones (1976); Rocket to Russia (1977); Leave Home (1977)
 Sex Pistols | GB | | Never Mind the Bollocks, Here's the Sex Pistols (1977)
@@ -216,6 +219,7 @@ Fall Out Boy | US | | From Under the Cork Tree (2005); Take This to Your Grave (
 Jimmy Eat World | US | | Bleed American (2001); Clarity (1999)
 Weezer | US | | Weezer (1994); Pinkerton (1996); Weezer (2001)
 
+# FAMILY Rock
 ## Power pop | 1971-1995 | Mélodies Beatles, guitares crunchy, refrains parfaits.
 Big Star | US | | #1 Record (1972); Radio City (1974); Third/Sister Lovers (1978)
 Cheap Trick | US | | In Color (1977); Cheap Trick at Budokan (1978, live); Heaven Tonight (1978)
@@ -226,6 +230,7 @@ Teenage Fanclub | GB | | Bandwagonesque (1991); Grand Prix (1995); Songs from No
 The Raspberries | US | | Raspberries (1972); Side 3 (1973)
 The Knack | US | | Get the Knack (1979)
 
+# FAMILY Punk
 ## 2 Tone & ska revival | 1979-1982 | Ska jamaïcain + énergie punk, antiracisme, Coventry et Birmingham.
 The Specials | GB | | The Specials (1979); More Specials (1980)
 Madness | GB | | One Step Beyond... (1979); Absolutely (1980); The Rise & Fall (1982)
@@ -256,6 +261,7 @@ Magazine | GB | | Real Life (1978); The Correct Use of Soap (1980)
 Young Marble Giants | GB | fx | Colossal Youth (1980)
 Delta 5 | GB | fx | See the Whirl (1981)
 
+# FAMILY Rock
 ## Post-punk revival | 2001-2010 | Le retour des guitares nerveuses et des basses rondes au début du millénaire.
 The Strokes | US | | Is This It (2001); Room on Fire (2003)
 Interpol | US | | Turn On the Bright Lights (2002); Antics (2004)
@@ -268,6 +274,7 @@ Bloc Party | GB | | Silent Alarm (2005)
 The Hives | SE | | Veni Vidi Vicious (2000); Tyrannosaurus Hives (2004)
 Savages | GB | f | Silence Yourself (2013); Adore Life (2016)
 
+# FAMILY Punk
 ## Post-punk contemporain | 2015-2025 | La nouvelle vague britannique et irlandaise : spoken word, tension, saxophones.
 IDLES | GB | | Joy as an Act of Resistance. (2018); Brutalism (2017); Crawler (2021)
 Fontaines D.C. | IE | | Dogrel (2019); Skinty Fia (2022); Romance (2024)
@@ -280,6 +287,7 @@ Wet Leg | GB | f | Wet Leg (2022) > Dry Cleaning
 Viagra Boys | SE | | Street Worms (2018); Cave World (2022)
 Molchat Doma | BY | | Etazhi (2018); Monument (2020)
 
+# FAMILY Rock
 ## Rock gothique | 1979-1990 | Post-punk sombre : réverb, basses lourdes, imaginaire romantique et funèbre.
 Bauhaus | GB | | In the Flat Field (1980); Mask (1981); The Sky's Gone Out (1982)
 The Cure | GB | | Disintegration (1989); Pornography (1982); Faith (1981) > Siouxsie and the Banshees, Joy Division, The Smiths
@@ -338,6 +346,7 @@ Aimee Mann | US | f | Bachelor No. 2 (2000); Magnolia (1999, BO); I'm with Stupi
 Jeff Buckley | US | | Grace (1994); Sketches for My Sweetheart the Drunk (1998)
 Elliott Smith | US | | Either/Or (1997); XO (1998); Elliott Smith (1995)
 
+# FAMILY Punk
 ## Riot grrrl | 1991-1998 | Punk féministe d'Olympia et Washington DC, fanzines et colère politique.
 Bikini Kill | US | fx | Pussy Whipped (1993); Reject All American (1996); Bikini Kill (1992, EP)
 Sleater-Kinney | US | f | Dig Me Out (1997); Call the Doctor (1996); The Woods (2005)
@@ -348,6 +357,7 @@ Huggy Bear | GB | fx | Weaponry Listens to Love (1994)
 Team Dresch | US | f | Personal Best (1995); Captain My Captain (1996)
 L7 | US | f | Bricks Are Heavy (1992); Smell the Magic (1990)
 
+# FAMILY Rock
 ## Grunge | 1988-1996 | Le son de Seattle : distorsion boueuse, mélancolie, héritage punk et Sabbath.
 Nirvana | US | | Nevermind (1991); In Utero (1993); MTV Unplugged in New York (1994, live) > Pixies, Melvins, Hole
 Pearl Jam | US | | Ten (1991); Vs. (1993); Vitalogy (1994)
@@ -499,6 +509,7 @@ Acid King | US | fx | Busse Woods (1999)
 Truckfighters | SE | | Gravity X (2005)
 @Sleep
 
+# FAMILY Punk
 ## Emo (midwest & 90s) | 1985-2002 | Post-hardcore émotif, guitares en arpèges, cris et confessions.
 Rites of Spring | US | | Rites of Spring (1985)
 Sunny Day Real Estate | US | | Diary (1994); LP2 (1995)
@@ -518,6 +529,7 @@ Quicksand | US | | Slip (1993)
 Glassjaw | US | | Worship and Tribute (2002)
 Thursday | US | | Full Collapse (2001)
 
+# FAMILY Rock
 ## Post-rock | 1991-2010 | Instruments rock au service de textures, crescendos et ambiances, souvent sans chant.
 Talk Talk | GB | | Spirit of Eden (1988); Laughing Stock (1991); The Colour of Spring (1986)
 Slint | US | | Spiderland (1991)

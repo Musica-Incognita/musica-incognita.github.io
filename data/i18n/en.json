@@ -19,7 +19,8 @@
   "afrique": "Africa",
   "moyen-orient-maghreb-asie": "Middle East, Maghreb & Asia",
   "classique-moderne-experimental-bo": "Modern classical, experimental & soundtracks",
-  "musiques-d-europe": "European music"
+  "musiques-d-europe": "European music",
+  "punk": "Punk"
  },
  "subgenres": {
   "rock-n-roll": [

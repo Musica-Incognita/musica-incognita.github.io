@@ -143,14 +143,22 @@ Ash | GB | fx | * groupe
 Shack | GB |  | * groupe
 Super Furry Animals | GB |  | * groupe
 The Bluetones | GB |  | * groupe
+
+# FAMILY Punk
 ## Dance-punk & disco-punk
 Liars | US |  | * groupe
+
+# FAMILY Rock
 ## Dream pop
 Chromatics | US | fx | * groupe
 The xx | GB | fx | * groupe
 Virginia Astley | GB | f | * solo
+
+# FAMILY Punk
 ## Emo (midwest & 90s)
 The Hotelier | US |  | * groupe
+
+# FAMILY Rock
 ## Folk rock
 Crosby, Stills & Nash | US |  | * groupe
 Gene Clark | US |  | * solo
@@ -161,10 +169,14 @@ The Shaggs | US | f | * groupe
 ## Hard rock
 Andrew W.K. | US |  | * solo
 Kiss | US |  | * groupe
+
+# FAMILY Punk
 ## Hardcore punk
 Flipper | US |  | * groupe
 G.L.O.S.S. | US | f | * groupe
 Turnstile | US |  | * groupe
+
+# FAMILY Rock
 ## Indie rock 2000s
 Band of Horses | US |  | * groupe
 Black Rebel Motorcycle Club | US | fx | * groupe
@@ -236,6 +248,8 @@ Fuck Buttons | GB |  | * groupe
 Mclusky | GB |  | * groupe
 No Age | US |  | * groupe
 Pussy Galore | US | fx | * groupe
+
+# FAMILY Punk
 ## Pop punk & emo pop
 Joyce Manor | US |  | * groupe
 ## Post-hardcore
@@ -250,6 +264,8 @@ Downtown Boys | US | fx | * groupe
 Iceage | DK |  | * groupe
 King Krule | GB |  | * solo
 Parquet Courts | US |  | * groupe
+
+# FAMILY Rock
 ## Post-punk revival
 Art Brut | GB |  | * groupe
 Babyshambles | GB |  | * groupe
@@ -264,6 +280,8 @@ These New Puritans | GB |  | * groupe
 Fountains of Wayne | US |  | * groupe
 Sheer Mag | US | fx | * groupe
 The Exploding Hearts | US |  | * groupe
+
+# FAMILY Punk
 ## Proto-punk
 Iggy Pop | US |  | * solo
 The Fugs | US |  | * groupe
@@ -275,6 +293,8 @@ Misfits | US |  | * groupe
 The Jam | GB |  | * groupe
 The Stranglers | GB |  | * groupe
 Wipers | US |  | * groupe
+
+# FAMILY Rock
 ## Rock 'n' roll
 Link Wray | US |  | * solo
 Roy Orbison | US |  | * solo
