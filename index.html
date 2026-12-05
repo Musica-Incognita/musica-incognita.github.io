@@ -159,7 +159,7 @@ aside label.chk:has(#fCanon){margin-top:var(--s-3)}
 .ph{background:var(--tint)}
 .hero{display:flex;flex-direction:column;align-items:stretch;gap:var(--s-5);margin-bottom:var(--s-2);padding-block:clamp(var(--s-6),3.5vw,var(--s-9));background:var(--box);border-image:var(--rainbow) 1;text-align:center}
 .hero h2{max-width:none;margin:0;font-size:var(--t-3xl);text-wrap:balance}
-.hero p{max-width:none;margin:0 0 var(--s-3);font-size:var(--t-lead);color:var(--mut);text-wrap:pretty}
+.hero p{max-width:none;margin:0 0 var(--s-3);font-size:var(--t-lead);color:var(--mut);text-wrap:balance}
 .hero p.note{margin-bottom:0;font-size:var(--t-body)}
 .hero p.note b{color:var(--fg);font-weight:600}
 .hero .figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s-6);width:100%}
@@ -501,14 +501,13 @@ function home() {
   if (anyFilter()) return results();
   const s = DB.stats;
   return `<section class="hero"><h2>${T('Écoute ce que tu ne connais pas encore.', 'Listen to what you don’t know yet.')}</h2>
-  <div><p>${T(`Une base de données pour appréhender des styles et des artistes nouveaux pour toi : pour chaque sous-genre — jungle, city pop,
-  éthio-jazz, coldwave… — les artistes incontournables et l’album par lequel commencer. Puis rebondis : chaque fiche mène à des artistes
-  proches et à des scènes voisines.`, `A database to get to grips with styles and artists that are new to you: for each subgenre — jungle,
-  city pop, Ethio-jazz, coldwave… — the essential artists and the album to start with. Then keep going: every artist page leads to related
-  artists and neighbouring scenes.`)}</p>
-  <p class="note">${T(`<b>Une sélection, pas un catalogue :</b> la base n’est pas exhaustive. Pour les grands classiques, tous styles
-  confondus : le <a href="#/classements">classement agrégé des albums</a>.`, `<b>A selection, not a catalogue:</b> the database is not
-  exhaustive. For the great classics across all styles: the <a href="#/classements">aggregate album ranking</a>.`)}</p></div>
+  <div><p>${T(`Une base de données pour appréhender des styles et des artistes nouveaux pour toi : pour chaque sous‑genre, les
+  incontournables et l’album par lequel commencer, puis des artistes proches et des scènes voisines.`, `A database to get to grips
+  with styles and artists that are new to you: for each subgenre, the essentials and the album to start with, then related artists
+  and neighbouring scenes.`)}</p>
+  <p class="note">${T(`<b>Une sélection, pas un catalogue :</b> la base n’est pas exhaustive. Les grands classiques sont dans le
+  <a href="#/classements">classement agrégé des albums</a>.`, `<b>A selection, not a catalogue:</b> the database is not exhaustive.
+  The great classics are in the <a href="#/classements">aggregate album ranking</a>.`)}</p></div>
   <div class="figs">${[[s.subgenres, 'styles'], [s.artists, T('artistes', 'artists')], [s.albums, 'albums'], [s.countries, T('pays', 'countries')]].map(([n, l]) => `<div><b>${n.toLocaleString(T('fr-FR', 'en-US'))}</b>${l}</div>`).join('')}</div></section>
   <p class="legend">${T('Les filtres (pays, composition, album classé, décennie) s’appliquent partout.', 'Filters (country, composition, ranked album, decade) apply everywhere.')} <span class="star">★</span> ${T('album présent dans un classement de la critique', 'album in a critics’ ranking')} (Rolling Stone, Pitchfork, NME, Paste, Apple Music, Metal Hammer) ·
   ${['f', 'x', 'm', 'n'].map(k => `<span class="sx s-${k}"></span> ${sexName(k)}`).join(' · ')}</p>
