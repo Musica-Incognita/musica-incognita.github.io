@@ -55,11 +55,10 @@ h3 small{font:400 var(--t-ui) var(--txt);letter-spacing:0;color:var(--mut)}
 p.lead{margin:var(--s-3) 0;font-size:var(--t-lead);max-width:72ch}
 .sub-t,.hat{margin:0;font-size:var(--t-ui);color:var(--mut)}
 .hat{margin-bottom:var(--s-3)}
-.crumb,.legend{font-size:var(--t-sm);color:var(--mut)}
+.crumb{font-size:var(--t-sm);color:var(--mut)}
 .crumb{margin-bottom:var(--s-3)}
 .crumb a{color:inherit}
 .crumb a:hover{color:var(--fg)}
-.legend{margin:var(--s-5) 0 var(--s-1)}
 .meta,.empty{color:var(--mut)}
 .empty{padding:var(--s-4) 0}
 .foot{clear:both;margin-top:var(--s-9);padding-top:var(--s-3);border-top:var(--bw) solid var(--line);font-size:var(--t-xs);color:var(--mut)}
@@ -157,7 +156,7 @@ aside label.chk:has(#fCanon){margin-top:var(--s-3)}
 /* ---------- bandeaux pleine largeur : en-tête de page et accueil ---------- */
 .ph,.hero{margin:0 calc(-1 * var(--gutter)) var(--s-6);padding:var(--s-6) var(--gutter);border-bottom:var(--bw-accent) solid var(--fc)}
 .ph{background:var(--tint)}
-.hero{display:flex;flex-direction:column;align-items:stretch;gap:var(--s-5);margin-bottom:var(--s-2);padding-block:clamp(var(--s-6),3.5vw,var(--s-9));background:var(--box);border-image:var(--rainbow) 1;text-align:center}
+.hero{display:flex;flex-direction:column;align-items:stretch;gap:var(--s-5);padding-block:clamp(var(--s-6),3.5vw,var(--s-9)) var(--s-6);margin-bottom:var(--s-6);background:var(--box);border-image:var(--rainbow) 1;text-align:center}
 .hero h2{max-width:none;margin:0;font-size:var(--t-3xl);text-wrap:balance}
 .hero p{max-width:none;margin:0 0 var(--s-3);font-size:var(--t-lead);color:var(--mut);text-wrap:balance}
 .hero p.note{margin-bottom:0;font-size:var(--t-body)}
@@ -509,9 +508,6 @@ function home() {
   <a href="#/classements">classement agrégé des albums</a>.`, `<b>A selection, not a catalogue:</b> the database is not exhaustive.
   The great classics are in the <a href="#/classements">aggregate album ranking</a>.`)}</p></div>
   <div class="figs">${[[s.subgenres, 'styles'], [s.artists, T('artistes', 'artists')], [s.albums, 'albums'], [s.countries, T('pays', 'countries')]].map(([n, l]) => `<div><b>${n.toLocaleString(T('fr-FR', 'en-US'))}</b>${l}</div>`).join('')}</div></section>
-  <p class="legend">${T('Les filtres (pays, composition, album classé, décennie) s’appliquent partout.', 'Filters (country, composition, ranked album, decade) apply everywhere.')} <span class="star">★</span> ${T('album présent dans un classement de la critique', 'album in a critics’ ranking')} (Rolling Stone, Pitchfork, NME, Paste, Apple Music, Metal Hammer) ·
-  ${['f', 'x', 'm', 'n'].map(k => `<span class="sx s-${k}"></span> ${sexName(k)}`).join(' · ')}</p>
-  <h3>${T('Les familles', 'Families')}</h3>
   <div class="cols">${DB.families.map(f => `<div class="portal" style="${famVars(HUE[f.id])}"><h4><a href="#/f/${f.id}">${esc(f.name)}<span>${f.subs.length} style${f.subs.length > 1 ? 's' : ''}</span></a></h4>
     <div class="clip">${inl(f.subs.map(id => `${sLink(id)} <small>${S[id].artists.length}</small>`))}</div></div>`).join('')}</div>`;
 }
