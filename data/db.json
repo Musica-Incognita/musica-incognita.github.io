@@ -19635,7 +19635,7 @@
 "id": "xmal-deutschland",
 "name": "Xmal Deutschland",
 "country": "DE",
-"g": "f",
+"g": "fx",
 "albums": [
 {
 "t": "Fetisch",
@@ -20700,7 +20700,7 @@
 "id": "throwing-muses",
 "name": "Throwing Muses",
 "country": "US",
-"g": "f",
+"g": "fx",
 "albums": [
 {
 "t": "Throwing Muses",
@@ -20950,7 +20950,7 @@
 "id": "the-breeders",
 "name": "The Breeders",
 "country": "US",
-"g": "f",
+"g": "fx",
 "albums": [
 {
 "t": "Last Splash",
@@ -21432,7 +21432,7 @@
 "id": "veruca-salt",
 "name": "Veruca Salt",
 "country": "US",
-"g": "f",
+"g": "fx",
 "albums": [
 {
 "t": "American Thighs",
@@ -25112,7 +25112,7 @@
 "id": "lush",
 "name": "Lush",
 "country": "GB",
-"g": "f",
+"g": "fx",
 "albums": [
 {
 "t": "Spooky",
@@ -35153,7 +35153,7 @@
 "id": "liturgy",
 "name": "Liturgy",
 "country": "US",
-"g": "f",
+"g": "fx",
 "albums": [
 {
 "t": "Aesthethica",
@@ -59119,7 +59119,7 @@
 "id": "dorian-electra",
 "name": "Dorian Electra",
 "country": "US",
-"g": "",
+"g": "nb",
 "albums": [
 {
 "t": "Flamboyant",
@@ -59480,7 +59480,7 @@
 "id": "yves-tumor",
 "name": "Yves Tumor",
 "country": "US",
-"g": "",
+"g": "nb",
 "albums": [
 {
 "t": "Safe in the Hands of Love",
@@ -76290,7 +76290,7 @@
 "id": "lil-uzi-vert",
 "name": "Lil Uzi Vert",
 "country": "US",
-"g": "",
+"g": "nb",
 "albums": [
 {
 "t": "Luv Is Rage 2",
@@ -106087,7 +106087,7 @@
 "id": "faun-fables",
 "name": "Faun Fables",
 "country": "US",
-"g": "f",
+"g": "fx",
 "albums": [
 {
 "t": "Family Album",
@@ -109264,7 +109264,7 @@
 "id": "kae-tempest",
 "name": "Kae Tempest",
 "country": "GB",
-"g": "",
+"g": "nb",
 "albums": [
 {
 "t": "Let Them Eat Chaos",
@@ -129881,7 +129881,7 @@
 "id": "pabllo-vittar",
 "name": "Pabllo Vittar",
 "country": "BR",
-"g": "",
+"g": "nb",
 "albums": [
 {
 "t": "Vai Passar Mal",
@@ -142236,7 +142236,7 @@
 "id": "les-filles-de-illighadad",
 "name": "Les Filles de Illighadad",
 "country": "NE",
-"g": "f",
+"g": "fx",
 "albums": [
 {
 "t": "Eghass Malan",
@@ -151642,7 +151642,7 @@
 "id": "tom-tom-club",
 "name": "Tom Tom Club",
 "country": "US",
-"g": "f",
+"g": "fx",
 "albums": [
 {
 "t": "Tom Tom Club",
@@ -152283,7 +152283,7 @@
 "id": "css",
 "name": "CSS",
 "country": "BR",
-"g": "f",
+"g": "fx",
 "albums": [
 {
 "t": "Cansei de Ser Sexy",

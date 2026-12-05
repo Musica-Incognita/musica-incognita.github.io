@@ -127,7 +127,7 @@ Animal Collective | US | | Merriweather Post Pavilion (2009); Feels (2005); Sung
 Espers | US | fx | Espers (2004); II (2006)
 Six Organs of Admittance | US | | School of the Flower (2005)
 Vetiver | US | | Vetiver (2004)
-Faun Fables | US | f | Family Album (2004)
+Faun Fables | US | fx | Family Album (2004)
 
 ## Indie folk | 2005-2025 | Folk intimiste, harmonies et chalets isolés.
 Fleet Foxes | US | | Fleet Foxes (2008); Helplessness Blues (2011); Crack-Up (2017)
@@ -193,7 +193,7 @@ Ryuichi Sakamoto | JP |
 Grimes | CA | f | Visions (2012); Art Angels (2015)
 Tune-Yards | US | fx | W H O K I L L (2011); Nikki Nack (2014)
 Anna Calvi | GB | f | Anna Calvi (2011); Hunter (2018)
-Kae Tempest | GB | | Let Them Eat Chaos (2016); Everybody Down (2014)
+Kae Tempest | GB | nb | Let Them Eat Chaos (2016); Everybody Down (2014)
 Perfume Genius | US | | No Shape (2017); Set My Heart on Fire Immediately (2020)
 @Björk
 @David Bowie : Low

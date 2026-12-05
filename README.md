@@ -11,7 +11,7 @@ Ce n'est ni un lecteur, ni un catalogue exhaustif, ni un agrégateur de liens : 
 Ouvrir `index.html` dans un navigateur (double-clic). Aucun serveur, aucune connexion requise : les données sont
 intégrées dans la page.
 
-- **Filtres** (pays, avec au moins une femme ♀, avec un album classé ★, décennie de l'album) : ils s'appliquent à la page
+- **Filtres** (pays, composition ♀ féminin / ♀♂ mixte / ♂ masculin / ⚲ non binaire — cumulables en OU —, avec un album classé ★, décennie de l'album) : ils s'appliquent à la page
   affichée — tableaux d'une famille ou d'un sous-genre, artistes proches d'une fiche, liste filtrée sur l'accueil.
   Pays et décennies : liste déroulante avec recherche, sélection multiple ; plusieurs valeurs d'un même filtre se
   combinent en OU (France ou Japon), les différents filtres en ET. La décennie porte sur les albums conseillés
@@ -45,7 +45,8 @@ DJ Rap | GB | f | Learning Curve (1999)
 ```
 
 - `Artiste | pays ISO | genre | albums > proches` ; genre : `f` = femme ou groupe féminin, `fx` = groupe mixte comptant
-  une femme parmi ses membres permanents et reconnus (quel que soit son rôle), vide sinon.
+  une femme parmi ses membres permanents et reconnus (quel que soit son rôle), `nb` = personne non binaire
+  (d'après MusicBrainz), vide = homme ou groupe exclusivement masculin. Le site affiche ♀, ♀♂, ⚲ ou ♂.
 - Albums : `Titre (année)` ou `Titre (année, compil|live|EP|single|BO)`, dans l'ordre de recommandation.
 - `@Artiste` ajoute un artiste déjà défini à un autre sous-genre ; `@Artiste : Album` précise l'album à mettre en
   avant dans ce sous-genre.

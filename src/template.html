@@ -74,6 +74,10 @@ ol.al i{font-size:15px}
 .tag{font-size:11px;border:1px solid var(--line);border-radius:2px;padding:0 4px;color:var(--mut);margin-left:5px;white-space:nowrap;background:#fff}
 .tag.c{border-color:#c9a227;color:#7a5c00;background:#fff8e1}
 .star{color:#c9a227}
+.sx{font-size:13px;font-weight:700;white-space:nowrap}
+.s-f{color:#9b2a92}.s-m{color:#2d5f96}.s-n{color:#267a5e}.s-x{background:linear-gradient(90deg,#9b2a92 50%,#2d5f96 50%);-webkit-background-clip:text;background-clip:text;color:transparent}
+#fSex .chk{margin-top:4px}
+#fSex .cnt{margin-left:auto;color:var(--mut);font-size:11px}
 .ls{margin-left:8px;font-size:11px;white-space:nowrap}
 .ls a{color:var(--mut);border-bottom:1px dotted var(--line);margin-right:6px}
 .ls a:hover{color:var(--link);text-decoration:none;border-color:var(--link)}
@@ -147,7 +151,13 @@ ul.inl small{color:var(--mut)}
 <aside id="side">
   <div class="drawer-top"><b>Filtres et sommaire</b><button class="btn" id="close">Fermer</button></div>
   <label>Pays</label><div class="ms" id="msCountry"><input placeholder="Rechercher un pays…" autocomplete="off"><div class="dd"></div><div class="sel"></div></div>
-  <label class="chk"><input type="checkbox" id="fFem"> Avec au moins une femme</label>
+  <label>Composition</label>
+  <div id="fSex">
+    <label class="chk"><input type="checkbox" value="f"> <span class="sx s-f">♀</span> Féminin<span class="cnt"></span></label>
+    <label class="chk"><input type="checkbox" value="x"> <span class="sx s-x">♀♂</span> Mixte<span class="cnt"></span></label>
+    <label class="chk"><input type="checkbox" value="m"> <span class="sx s-m">♂</span> Masculin<span class="cnt"></span></label>
+    <label class="chk"><input type="checkbox" value="n"> <span class="sx s-n">⚲</span> Non-binaire<span class="cnt"></span></label>
+  </div>
   <label class="chk"><input type="checkbox" id="fCanon"> Avec un album classé <span class="star">★</span></label>
   <label>Décennie de l’album</label><div class="ms" id="msDec"><input placeholder="Choisir des décennies…" autocomplete="off"><div class="dd"></div><div class="sel"></div></div>
   <div style="margin-top:12px;display:flex;gap:6px"><button class="btn" id="reset">Réinitialiser</button><button class="btn" id="home" onclick="location.hash='#/'">Accueil</button></div>
@@ -171,19 +181,20 @@ DB.artists.forEach((a, i) => { a.order = i; a.decs = [...new Set(a.albums.filter
 
 // ---------- filtres ----------
 // pays et décennies : sélection multiple, combinée en OU à l'intérieur du filtre
-const st = { country: [], fem: '', dec: [], canon: '' };
+const st = { country: [], sex: [], dec: [], canon: '' };
 (() => { const u = new URLSearchParams(location.search); for (const k in st) { const v = u.get(k) || ''; st[k] = Array.isArray(st[k]) ? (v ? v.split(',') : []) : v; } })();
+if (new URLSearchParams(location.search).get('fem') && !st.sex.length) st.sex = ['f', 'x'];
 function saveUrl() {
   const u = new URLSearchParams(); for (const k in st) { const v = Array.isArray(st[k]) ? st[k].join(',') : st[k]; if (v) u.set(k, v); }
   const q = u.toString(); try { history.replaceState(null, '', location.pathname + (q ? '?' + q : '') + location.hash); } catch (e) { /* cadre isolé : l'URL ne peut pas être modifiée */ }
 }
 function pass(a, ignore) {
   if (st.country.length && ignore !== 'country' && !st.country.includes(a.country)) return false;
-  if (st.fem && !(a.g === 'f' || a.g === 'fx')) return false;
+  if (st.sex.length && ignore !== 'sex' && !st.sex.includes(sexOf(a))) return false;
   if ((st.canon || st.dec.length) && !a.albums.some(x => albumOk(x, ignore))) return false;
   return true;
 }
-const anyFilter = () => st.country.length || st.fem || st.dec.length || st.canon;
+const anyFilter = () => st.country.length || st.sex.length || st.dec.length || st.canon;
 // critères qui portent sur les albums : album classé, décennie de sortie
 const decOf = x => x.y ? String(Math.floor(x.y / 10) * 10) : '';
 const albumOk = (x, ignore) => (!st.canon || x.c) && (!st.dec.length || ignore === 'dec' || st.dec.includes(decOf(x)));
@@ -194,7 +205,8 @@ function fillSelects() {
   multi('#msCountry', 'country', Object.keys(DB.countries).sort((x, y) => DB.countries[x].localeCompare(DB.countries[y], 'fr')), cc, country);
   const dc = cnt('dec', a => [...new Set(a.albums.filter(x => x.y && albumOk(x, 'dec')).map(decOf))]);
   multi('#msDec', 'dec', Object.keys(dc).concat(st.dec).filter((v, i, l) => l.indexOf(v) === i).sort(), dc, d => 'Années ' + d);
-  $('#fFem').checked = !!st.fem;
+  const sc = cnt('sex', a => [sexOf(a)]);
+  document.querySelectorAll('#fSex input').forEach(i => { i.checked = st.sex.includes(i.value); i.parentNode.querySelector('.cnt').textContent = sc[i.value] || 0; });
   $('#fCanon').checked = !!st.canon;
 }
 // liste déroulante avec recherche et cases à cocher
@@ -228,8 +240,14 @@ function tree() {
 }
 
 // ---------- rendus ----------
-const femTitle = a => a.g === 'f' ? 'Artiste femme / groupe féminin' : 'Groupe comptant une femme parmi ses membres';
-const femMark = a => a.g ? ` <span class="fem" title="${femTitle(a)}">♀</span>` : '';
+// composition : f = femme ou groupe exclusivement féminin, x = groupe mixte, n = personne non binaire, m = homme ou groupe exclusivement masculin
+const sexOf = a => a.g === 'f' ? 'f' : a.g === 'fx' ? 'x' : a.g === 'nb' ? 'n' : 'm';
+const isGroup = a => a.type === 'Group' || a.type === 'Orchestra' || a.type === 'Choir' || (a.type !== 'Person' && sexOf(a) === 'x');
+const SEX = { f: ['♀', 'Féminin'], x: ['♀♂', 'Mixte'], m: ['♂', 'Masculin'], n: ['⚲', 'Non-binaire'] };
+const sexTitle = a => { const k = sexOf(a), g = isGroup(a);
+  return k === 'n' ? 'Personne non binaire' : k === 'x' ? 'Groupe mixte' : k === 'f' ? (g ? 'Groupe exclusivement féminin' : 'Femme') : (g ? 'Groupe exclusivement masculin' : 'Homme'); };
+const sexSym = a => `<span class="sx s-${sexOf(a)}" title="${sexTitle(a)}">${SEX[sexOf(a)][0]}</span>`;
+const femMark = a => ' ' + sexSym(a);
 const aLink = a => `<a href="#/a/${a.id}">${esc(a.name)}</a>${femMark(a)}`;
 const sLink = id => `<a href="#/g/${id}">${esc(S[id].name)}</a>`;
 const pickOf = (a, sub) => { const p = a.albums[(S[sub] && S[sub].picks && S[sub].picks[a.id]) || 0];
@@ -243,7 +261,7 @@ const listen = (a, x) => { if (!a || !x) return '';
   return `<span class="ls"><a href="https://open.spotify.com/search/${q}" target="_blank" rel="noopener" title="Chercher sur Spotify">Spotify</a><a href="https://listen.tidal.com/search?q=${q}" target="_blank" rel="noopener" title="Chercher sur Tidal">Tidal</a></span>`; };
 const inl = items => items.length ? `<ul class="inl">${items.map(x => `<li>${x}</li>`).join('')}</ul>` : '';
 const notFound = () => '<p class="empty">Page introuvable. <a href="#/">Retour à l’accueil</a></p>';
-const kind = a => a.type === 'Person' ? (a.g === 'f' ? 'une artiste' : 'un artiste') : a.type === 'Group' || a.type === 'Orchestra' || a.type === 'Choir' ? 'un groupe' : (a.g === 'f' ? 'une artiste' : 'un artiste');
+const kind = a => isGroup(a) ? 'un groupe' : (a.g === 'f' ? 'une artiste' : 'un artiste');
 const listFr = l => l.length < 2 ? l.join('') : l.slice(0, -1).join(', ') + ' et ' + l[l.length - 1];
 
 // tableau d'artistes ; col = 'sub' pour afficher le sous-genre au lieu des « aussi »
@@ -259,9 +277,9 @@ function home() {
   const s = DB.stats;
   return `<h2>Bienvenue sur WikiZic</h2>
   <p class="lead">Une encyclopédie de poche pour découvrir des scènes musicales : <b>${s.artists}</b> artistes, <b>${s.albums}</b> albums conseillés,
-  <b>${s.subgenres}</b> sous-genres répartis en ${s.families} familles, ${s.countries} pays — dont ${s.women} artistes femmes ou groupes comptant au moins une femme (♀).</p>
+  <b>${s.subgenres}</b> sous-genres répartis en ${s.families} familles, ${s.countries} pays — dont ${s.women} artistes femmes ou groupes avec au moins une femme. Symboles : <span class="sx s-f">♀</span> féminin, <span class="sx s-x">♀♂</span> mixte, <span class="sx s-m">♂</span> masculin, <span class="sx s-n">⚲</span> non binaire.</p>
   <p class="lead">Ouvre une famille pour voir ses artistes les plus populaires, un sous-genre pour ses incontournables, puis suis les liens d’artiste en artiste.
-  Les filtres à gauche (pays, au moins une femme, album classé, décennie) s’appliquent partout. ★ = album présent dans un classement Rolling Stone 500 ou Pitchfork.</p>
+  Les filtres à gauche (pays, composition, album classé, décennie) s’appliquent partout. ★ = album présent dans un classement Rolling Stone 500 ou Pitchfork.</p>
   <h3>Portails</h3>
   <div class="cols">${DB.families.map(f => `<div class="portal"><h4><a href="#/f/${f.id}">${esc(f.name)}</a></h4>
     ${inl(f.subs.map(id => `${sLink(id)} <small>(${S[id].artists.length})</small>`))}</div>`).join('')}</div>`;
@@ -269,7 +287,7 @@ function home() {
 function results() {
   const list = DB.artists.filter(a => pass(a));
   const parts = [];
-  if (st.fem) parts.push('avec au moins une femme');
+  if (st.sex.length) parts.push(st.sex.map(k => SEX[k][1].toLowerCase()).join(' ou '));
   if (st.country.length) parts.push(st.country.map(country).join(' ou '));
   if (st.dec.length) parts.push('albums des années ' + st.dec.join(' ou '));
   if (st.canon) parts.push('avec un album classé ★');
@@ -311,14 +329,15 @@ function subPage(id) {
   const related = Object.entries(rel).sort((a, b) => b[1] - a[1]).slice(0, 8).map(e => e[0]);
   const cc = {}; ar.forEach(a => cc[a.country] = (cc[a.country] || 0) + 1);
   const topC = Object.entries(cc).sort((a, b) => b[1] - a[1]).slice(0, 3).map(e => country(e[0]));
-  const nf = ar.filter(a => a.g).length;
+  const ns = { f: 0, x: 0, m: 0, n: 0 }; ar.forEach(a => ns[sexOf(a)]++);
   return `<div class="crumb"><a href="#/">Accueil</a> › <a href="#/f/${f.id}">${esc(f.name)}</a> › ${esc(s.name)}</div>
   <h2>${esc(s.name)}</h2><div class="sub-t">Sous-genre · ${esc(f.name)}</div>
   <table class="infobox"><caption>${esc(s.name)}</caption>
    <tr><th>Famille</th><td><a href="#/f/${f.id}">${esc(f.name)}</a></td></tr>
    <tr><th>Période</th><td>${esc(s.era)}</td></tr>
    <tr><th>Origines</th><td>${esc(topC.join(', '))}</td></tr>
-   <tr><th>Artistes</th><td>${ar.length}${nf ? ` (dont ${nf} ♀)` : ''}</td></tr>
+   <tr><th>Artistes</th><td>${ar.length}</td></tr>
+   <tr><th>Composition</th><td>${['f', 'x', 'm', 'n'].filter(k => ns[k]).map(k => `${ns[k]} <span class="sx s-${k}">${SEX[k][0]}</span>`).join(' · ')}</td></tr>
    ${related.length ? `<tr><td colspan="2" class="hd">Sous-genres voisins</td></tr><tr><td colspan="2">${related.map(sLink).join(' · ')}</td></tr>` : ''}
   </table>
   <p class="lead"><b>${esc(s.name)}</b> (${esc(s.era)}) — ${esc(s.desc)}</p>
@@ -345,13 +364,13 @@ function artistPage(id) {
    <tr><td colspan="2" class="hd">Informations générales</td></tr>
    <tr><th>Origine</th><td>${esc(country(a.country))}</td></tr>
    ${a.type ? `<tr><th>Type</th><td>${a.type === 'Person' ? 'Artiste solo' : a.type === 'Group' ? 'Groupe' : esc(a.type)}</td></tr>` : ''}
-   ${a.g ? `<tr><th>Femmes</th><td><span class="fem">♀</span> ${femTitle(a)}</td></tr>` : ''}
+   <tr><th>Composition</th><td>${sexSym(a)} ${sexTitle(a)}</td></tr>
    ${a.begin ? `<tr><th>Actif depuis</th><td>${a.begin}</td></tr>` : ''}
    <tr><th>Genres</th><td>${a.subs.map(sLink).join('<br>')}</td></tr>
    <tr><th>Famille${fams.length > 1 ? 's' : ''}</th><td>${fams.map(x => `<a href="#/f/${x}">${esc(F[x].name)}</a>`).join(', ')}</td></tr>
    ${a.pop ? `<tr><th>Auditeurs</th><td>${fmtPop(a.pop)} <span class="meta">(ListenBrainz)</span></td></tr>` : ''}
   </table>
-  <p class="lead"><b>${esc(a.name)}</b> est ${kind(a)} (${esc(country(a.country))}), figure ${a.subs.length > 1 ? 'des scènes' : 'de la scène'} ${listFr(a.subs.map(sLink))}.${a.g ? ' <span class="fem">♀</span>' : ''}</p>
+  <p class="lead"><b>${esc(a.name)}</b> est ${kind(a)} (${esc(country(a.country))}), figure ${a.subs.length > 1 ? 'des scènes' : 'de la scène'} ${listFr(a.subs.map(sLink))}.</p>
   <h3>Par où commencer</h3>
   <ol class="al">${a.albums.map(x => `<li style="${albumFilter() && !albumOk(x) ? 'opacity:.4' : ''}">${albumTxt(x)}${(x.c || []).map(c => `<span class="tag c">${esc(c)}</span>`).join('')}${listen(a, x)}</li>`).join('')}</ol>
   ${(a.lbTop || []).length ? `<p class="hat">Aussi très écoutés (ListenBrainz) : ${a.lbTop.map(([t, y]) => `<i>${esc(t)}</i>${y ? ' (' + y + ')' : ''}`).join(', ')}.</p>` : ''}
@@ -369,7 +388,7 @@ function render() {
   else html = home();
   const fl = [];
   if (st.country.length) fl.push('pays : ' + esc(st.country.map(country).join(' ou ')));
-  if (st.fem) fl.push('avec au moins une femme ♀');
+  if (st.sex.length) fl.push('composition : ' + st.sex.map(k => SEX[k][1].toLowerCase() + ' ' + SEX[k][0]).join(' ou '));
   if (st.dec.length) fl.push('albums des années ' + st.dec.join(' ou '));
   if (st.canon) fl.push('album classé ★');
   const banner = fl.length ? `<div class="filt">Filtres actifs — ${fl.join(' · ')} · <a href="#" id="clearf">effacer</a></div>` : '';
@@ -378,16 +397,17 @@ function render() {
   // libellés des colonnes, affichés devant chaque cellule quand les tableaux passent en fiches (mobile)
   document.querySelectorAll('#main table.wt').forEach(t => { const hd = [...t.rows[0].cells].map(c => c.textContent);
     [...t.rows].slice(1).forEach(r => [...r.cells].forEach((c, i) => c.dataset.l = hd[i] || '')); });
-  const nf = st.country.length + st.dec.length + (st.fem ? 1 : 0) + (st.canon ? 1 : 0);
+  const nf = st.country.length + st.dec.length + st.sex.length + (st.canon ? 1 : 0);
   $('#menu').textContent = nf ? `Filtres (${nf})` : 'Filtres';
   const c = $('#clearf'); if (c) c.onclick = e => { e.preventDefault(); $('#reset').click(); };
 }
 function onFilter() {
-  st.fem = $('#fFem').checked ? '1' : ''; st.canon = $('#fCanon').checked ? '1' : '';
+  st.sex = [...document.querySelectorAll('#fSex input:checked')].map(i => i.value); st.canon = $('#fCanon').checked ? '1' : '';
   render();
 }
-['#fFem', '#fCanon'].forEach(s => $(s).addEventListener('change', onFilter));
-$('#reset').onclick = () => { st.country = []; st.dec = []; st.fem = st.canon = ''; render(); };
+['#fCanon'].forEach(s => $(s).addEventListener('change', onFilter));
+document.querySelectorAll('#fSex input').forEach(i => i.addEventListener('change', onFilter));
+$('#reset').onclick = () => { st.country = []; st.dec = []; st.sex = []; st.canon = ''; render(); };
 $('#rnd').onclick = () => { const l = DB.artists; location.hash = '#/a/' + l[Math.floor(Math.random() * l.length)].id; };
 window.addEventListener('hashchange', () => { document.body.classList.remove('nav'); render(); window.scrollTo(0, 0); });
 $('#menu').onclick = () => document.body.classList.add('nav');

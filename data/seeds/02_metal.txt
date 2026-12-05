@@ -58,7 +58,7 @@ Wolves in the Throne Room | US | | Two Hunters (2007); Celestial Lineage (2011)
 Agalloch | US | | The Mantle (2002); Ashes Against the Grain (2006)
 Myrkur | DK | f | Mausoleum (2016, live); M (2015); Mareridt (2017)
 Lantlôs | DE | | .neon (2010)
-Liturgy | US | f | Aesthethica (2011); H.A.Q.Q. (2019)
+Liturgy | US | fx | Aesthethica (2011); H.A.Q.Q. (2019)
 
 ## Doom metal | 1984-2015 | Lenteur, lourdeur, désespoir : l'héritage direct de Black Sabbath.
 Candlemass | SE | | Epicus Doomicus Metallicus (1986); Nightfall (1987)
