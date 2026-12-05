@@ -7,7 +7,7 @@ coldwave, blackgaze…), les artistes incontournables ; pour chaque artiste, **l
 Ce n'est ni un lecteur ni un catalogue exhaustif : une base à parcourir, avec pour chaque album un lien de recherche
 Spotify et Tidal.
 
-Environ 3 000 artistes, 250 sous-genres répartis en 18 familles, 78 pays.
+Environ 3 200 artistes, 260 sous-genres répartis en 19 familles, 184 pays.
 
 ## Utilisation
 
