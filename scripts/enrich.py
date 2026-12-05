@@ -168,7 +168,43 @@ def choose(a, cand, top, rgs_full):
     return best
 
 
+# Scènes de niche, non anglophones ou underground : c'est là que les titres approximatifs sont les plus probables.
+# Par défaut, la vérification des albums se limite à leurs artistes (MB_SCOPE=tout pour tout vérifier).
+RISKY_SUBS = set("""
+canterbury-scene rock-progressif-italien zeuhl-prog-francais krautrock rock-experimental-avant-rock coldwave-darkwave
+blackgaze-post-black-metal sludge-metal post-metal grindcore death-metal black-metal emo-midwest-90s math-rock
+slowcore-sadcore lo-fi-indie-rock-90s pionniers-electroniques-musique-concrete berlin-school-musique-planante
+techno-pop-japonais musique-industrielle ebm-electro-indus synthwave vaporwave chillwave italo-disco microhouse-minimal
+electro-detroit-miami dub-techno goa-psytrance gabber-hardcore breakbeat-hardcore-rave-uk breakcore
+ambient-japonais-kankyo-ongaku deconstructed-club footwork-juke hyperpop-pc-music jungle atmospheric-intelligent-d-b
+techstep neurofunk liquid-funk jump-up halftime-d-b-minimale uk-garage-2-step grime post-dubstep-future-garage
+uk-funky-bassline bass-music-globale memphis-rap-chopped-and-screwed hip-hop-instrumental-beat-scene drill
+cloud-rap-emo-rap rap-alternatif-contemporain bounce-dirty-south-2000s rap-francais-annees-90 rap-francais-2000-2025
+blues-classique-feminin hill-country-blues freak-folk-new-weird-america fingerstyle-american-primitive
+nouvelle-scene-jazz-uk spiritual-jazz jazz-europeen-ecm city-pop shibuya-kei j-rock-indie-japonais mandopop-cantopop
+k-pop chanson-quebecoise dub-uk-dub-stepper lovers-rock dancehall calypso-soca kompa-zouk
+funk-carioca-pop-bresilienne-actuelle cumbia-chicha nueva-cancion-folk-latino highlife-juju
+amapiano-musiques-sud-africaines-actuelles musiques-sud-africaines-mbaqanga-jazz-pop musique-mandingue-malienne
+musique-senegalaise-mbalax-co rumba-congolaise-soukous blues-touareg-desert musiques-ethiopiennes-ethio-jazz
+rai-musiques-maghrebines tarab-musique-arabe-classique pop-psyche-anatolienne-et-iranienne musique-filmi-indienne
+musique-classique-indienne-qawwali drone-ambient-experimental musique-bruitiste-noise-power-electronics
+""".split())
+
+
+_cp = ROOT / "data" / "cache" / "canon.json"
+_CANON = json.loads(_cp.read_text()) if _cp.exists() else {}
+
+
+def in_scope(a):
+    """Artiste à vérifier : présent dans une scène de niche, avec au moins un album absent des classements."""
+    if os.environ.get("MB_SCOPE") == "tout":
+        return True
+    unranked = any(f"{build.norm(a['name'])}|{build.norm(x['t'])}" not in _CANON for x in a["albums"])
+    return unranked and any(s in RISKY_SUBS for s in a["subs"])
+
+
 def stage_mbrg(artists):
+    artists = {k: a for k, a in artists.items() if in_scope(a)}
     cand = jload("mb_candidates.json", {})
     top = jload("lb_top.json", {})
     full = jload("mb_rgs.json", {})
@@ -262,9 +298,9 @@ def stage_export(artists):
             h = match_album(x["t"], rgs)
             if h:
                 albums[x["t"]] = {"y": h.get("y"), "id": h["id"], "title": h["t"]}
-            else:
+            elif c["mbid"] in full:  # seulement si la discographie a été interrogée
                 report.append(f"ALBUM?\t{a['name']}\t{x['t']} ({x.get('y')})")
-        if not albums and a["albums"]:
+        if not albums and a["albums"] and c["mbid"] in full:
             report.append(f"MATCH-DOUTEUX\t{a['name']}\t{c['name']} [{c.get('country')}] {c.get('dis')}")
         mb_out[aid] = {"mbid": c["mbid"], "country": c.get("country"), "gender": c.get("gender"), "type": c.get("type"),
                        "begin": int(c["begin"]) if (c.get("begin") or "").isdigit() else None, "albums": albums,

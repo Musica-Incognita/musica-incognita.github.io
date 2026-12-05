@@ -55,6 +55,8 @@ DJ Rap | GB | f | Learning Curve (1999)
 
 ```sh
 python3 scripts/enrich.py      # interroge MusicBrainz/ListenBrainz (incrémental, cache dans data/cache/raw)
+                               # albums vérifiés seulement pour les scènes de niche (RISKY_SUBS) hors albums classés ;
+                               # MB_SCOPE=tout pour tout vérifier, MB_GAP=secondes entre requêtes (1.6 par défaut)
 python3 scripts/canon.py       # classements Rolling Stone / Pitchfork
 python3 scripts/build.py       # génère data/db.json et index.html
 ```
