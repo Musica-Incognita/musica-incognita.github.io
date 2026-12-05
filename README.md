@@ -13,7 +13,8 @@ intégrées dans la page.
 
 - **Arborescence à gauche** : familles → sous-genres (avec le nombre d'artistes correspondant aux filtres).
 - **Filtres** : famille, pays, case « artistes féminines uniquement » (femmes solo, groupes féminins ou menés par
-  une femme), décennie des débuts. Les filtres servent aussi à naviguer : changer un filtre mène à la page correspondante
+  une femme), case « avec un album classé ★ » (artistes ayant au moins un album dans un classement Rolling Stone 500
+  ou Pitchfork ; l’album affiché dans les tableaux devient alors l’album classé), décennie des débuts. Les filtres servent aussi à naviguer : changer un filtre mène à la page correspondante
   (famille choisie → page de la famille ; pays/♀/décennie seuls → liste filtrée par sous-genre ; aucun → accueil).
   Entre deux changements, on peut naviguer librement : les filtres restent appliqués (bandeau « Filtres actifs ») et
   sont conservés dans l'URL.

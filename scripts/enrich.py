@@ -26,10 +26,11 @@ LB_SIM_ALGO = "session_based_days_7500_session_300_contribution_5_threshold_10_l
 norm = build.norm
 
 _last = {"mb": 0.0, "lb": 0.0}
+_stats = {"retry": 0}
 
 
 def get(url, kind="mb", data=None, tries=5):
-    gap = 1.05 if kind == "mb" else 0.34
+    gap = 1.25 if kind == "mb" else 0.34
     for i in range(tries):
         wait = _last[kind] + gap - time.time()
         if wait > 0:
@@ -44,7 +45,8 @@ def get(url, kind="mb", data=None, tries=5):
                 return json.loads(r.read().decode())
         except urllib.error.HTTPError as e:
             if e.code in (429, 503, 502, 504):
-                time.sleep(3 * (i + 1)); continue
+                _stats["retry"] += 1
+                time.sleep(2 + i); continue
             if e.code in (401, 403) and i < 2:
                 time.sleep(5); continue
             if e.code in (400, 401, 403, 404, 500):
@@ -205,7 +207,7 @@ def stage_mbrg(artists):
             out.append({"t": x["title"], "id": x["id"], "type": x.get("primary-type"), "y": int(y) if y.isdigit() else None})
         full[m] = out
         if i % 25 == 0:
-            jsave("mb_rgs.json", full); print(f"  {i}/{len(todo)}", end="\r", flush=True)
+            jsave("mb_rgs.json", full); print(f"  {i}/{len(todo)} (réessais : {_stats['retry']})", end="\r", flush=True)
     jsave("mb_rgs.json", full)
     print()
 
