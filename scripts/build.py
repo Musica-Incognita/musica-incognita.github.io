@@ -251,7 +251,7 @@ def main():
     (ROOT / "data" / "build-warnings.txt").write_text("\n".join(warnings) + "\n", encoding="utf-8")
     st = db["stats"]
     print(f"{st['artists']} artistes, {st['albums']} albums, {st['subgenres']} sous-genres, "
-          f"{st['families']} familles, {st['countries']} pays, {st['women']} artistes femmes/groupes menés par des femmes")
+          f"{st['families']} familles, {st['countries']} pays, {st['women']} artistes femmes ou groupes avec au moins une femme")
     print(f"MusicBrainz: {st['mb']} artistes identifiés, {st['verifiedAlbums']} albums vérifiés")
     print(f"{len(warnings)} avertissements -> data/build-warnings.txt")
 

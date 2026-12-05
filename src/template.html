@@ -147,7 +147,7 @@ ul.inl small{color:var(--mut)}
 <aside id="side">
   <div class="drawer-top"><b>Filtres et sommaire</b><button class="btn" id="close">Fermer</button></div>
   <label>Pays</label><div class="ms" id="msCountry"><input placeholder="Rechercher un pays…" autocomplete="off"><div class="dd"></div><div class="sel"></div></div>
-  <label class="chk"><input type="checkbox" id="fFem"> Artistes féminines uniquement</label>
+  <label class="chk"><input type="checkbox" id="fFem"> Avec au moins une femme</label>
   <label class="chk"><input type="checkbox" id="fCanon"> Avec un album classé <span class="star">★</span></label>
   <label>Décennie de l’album</label><div class="ms" id="msDec"><input placeholder="Choisir des décennies…" autocomplete="off"><div class="dd"></div><div class="sel"></div></div>
   <div style="margin-top:12px;display:flex;gap:6px"><button class="btn" id="reset">Réinitialiser</button><button class="btn" id="home" onclick="location.hash='#/'">Accueil</button></div>
@@ -228,7 +228,7 @@ function tree() {
 }
 
 // ---------- rendus ----------
-const femTitle = a => a.g === 'f' ? 'Artiste femme / groupe féminin' : 'Groupe mené par une femme';
+const femTitle = a => a.g === 'f' ? 'Artiste femme / groupe féminin' : 'Groupe comptant une femme parmi ses membres';
 const femMark = a => a.g ? ` <span class="fem" title="${femTitle(a)}">♀</span>` : '';
 const aLink = a => `<a href="#/a/${a.id}">${esc(a.name)}</a>${femMark(a)}`;
 const sLink = id => `<a href="#/g/${id}">${esc(S[id].name)}</a>`;
@@ -259,9 +259,9 @@ function home() {
   const s = DB.stats;
   return `<h2>Bienvenue sur WikiZic</h2>
   <p class="lead">Une encyclopédie de poche pour découvrir des scènes musicales : <b>${s.artists}</b> artistes, <b>${s.albums}</b> albums conseillés,
-  <b>${s.subgenres}</b> sous-genres répartis en ${s.families} familles, ${s.countries} pays — dont ${s.women} artistes femmes ou groupes menés par une femme (♀).</p>
+  <b>${s.subgenres}</b> sous-genres répartis en ${s.families} familles, ${s.countries} pays — dont ${s.women} artistes femmes ou groupes comptant au moins une femme (♀).</p>
   <p class="lead">Ouvre une famille pour voir ses artistes les plus populaires, un sous-genre pour ses incontournables, puis suis les liens d’artiste en artiste.
-  Les filtres à gauche (pays, artistes féminines, décennie) s’appliquent partout. ★ = album présent dans un classement Rolling Stone 500 ou Pitchfork.</p>
+  Les filtres à gauche (pays, au moins une femme, album classé, décennie) s’appliquent partout. ★ = album présent dans un classement Rolling Stone 500 ou Pitchfork.</p>
   <h3>Portails</h3>
   <div class="cols">${DB.families.map(f => `<div class="portal"><h4><a href="#/f/${f.id}">${esc(f.name)}</a></h4>
     ${inl(f.subs.map(id => `${sLink(id)} <small>(${S[id].artists.length})</small>`))}</div>`).join('')}</div>`;
@@ -269,7 +269,7 @@ function home() {
 function results() {
   const list = DB.artists.filter(a => pass(a));
   const parts = [];
-  if (st.fem) parts.push('artistes féminines');
+  if (st.fem) parts.push('avec au moins une femme');
   if (st.country.length) parts.push(st.country.map(country).join(' ou '));
   if (st.dec.length) parts.push('albums des années ' + st.dec.join(' ou '));
   if (st.canon) parts.push('avec un album classé ★');
@@ -345,7 +345,7 @@ function artistPage(id) {
    <tr><td colspan="2" class="hd">Informations générales</td></tr>
    <tr><th>Origine</th><td>${esc(country(a.country))}</td></tr>
    ${a.type ? `<tr><th>Type</th><td>${a.type === 'Person' ? 'Artiste solo' : a.type === 'Group' ? 'Groupe' : esc(a.type)}</td></tr>` : ''}
-   ${a.g ? `<tr><th>Artiste féminine</th><td><span class="fem">♀</span> ${femTitle(a)}</td></tr>` : ''}
+   ${a.g ? `<tr><th>Femmes</th><td><span class="fem">♀</span> ${femTitle(a)}</td></tr>` : ''}
    ${a.begin ? `<tr><th>Actif depuis</th><td>${a.begin}</td></tr>` : ''}
    <tr><th>Genres</th><td>${a.subs.map(sLink).join('<br>')}</td></tr>
    <tr><th>Famille${fams.length > 1 ? 's' : ''}</th><td>${fams.map(x => `<a href="#/f/${x}">${esc(F[x].name)}</a>`).join(', ')}</td></tr>
@@ -369,7 +369,7 @@ function render() {
   else html = home();
   const fl = [];
   if (st.country.length) fl.push('pays : ' + esc(st.country.map(country).join(' ou ')));
-  if (st.fem) fl.push('artistes féminines ♀');
+  if (st.fem) fl.push('avec au moins une femme ♀');
   if (st.dec.length) fl.push('albums des années ' + st.dec.join(' ou '));
   if (st.canon) fl.push('album classé ★');
   const banner = fl.length ? `<div class="filt">Filtres actifs — ${fl.join(' · ')} · <a href="#" id="clearf">effacer</a></div>` : '';

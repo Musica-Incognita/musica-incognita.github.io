@@ -11,7 +11,7 @@ Ce n'est ni un lecteur, ni un catalogue exhaustif, ni un agrégateur de liens : 
 Ouvrir `index.html` dans un navigateur (double-clic). Aucun serveur, aucune connexion requise : les données sont
 intégrées dans la page.
 
-- **Filtres** (pays, artistes féminines, avec un album classé ★, décennie de l'album) : ils s'appliquent à la page
+- **Filtres** (pays, avec au moins une femme ♀, avec un album classé ★, décennie de l'album) : ils s'appliquent à la page
   affichée — tableaux d'une famille ou d'un sous-genre, artistes proches d'une fiche, liste filtrée sur l'accueil.
   Pays et décennies : liste déroulante avec recherche, sélection multiple ; plusieurs valeurs d'un même filtre se
   combinent en OU (France ou Japon), les différents filtres en ET. La décennie porte sur les albums conseillés
@@ -26,7 +26,7 @@ intégrées dans la page.
 
 | Source | Rôle |
 |---|---|
-| Sélection éditoriale (`data/seeds/*.txt`) | Taxonomie des sous-genres, artistes incontournables, 3 albums d'entrée, liens transversaux, pays, artistes féminines |
+| Sélection éditoriale (`data/seeds/*.txt`) | Taxonomie des sous-genres, artistes incontournables, 3 albums d'entrée, liens transversaux, pays, présence de femmes (♀) |
 | [MusicBrainz](https://musicbrainz.org) | Identification de chaque artiste, vérification de l'existence et de l'année des albums, contrôle du pays et du genre |
 | [ListenBrainz](https://listenbrainz.org) | Popularité (nombre d'auditeurs) pour classer les artistes d'une scène, albums les plus écoutés, artistes similaires (sessions d'écoute) |
 | Rolling Stone *500 Greatest Albums* (2020/2023) | Badge « classique » sur les albums + détection des grands noms manquants |
@@ -44,8 +44,8 @@ DJ Rap | GB | f | Learning Curve (1999)
 @A Guy Called Gerald : Black Secret Technology
 ```
 
-- `Artiste | pays ISO | genre | albums > proches` ; genre : `f` = femme ou groupe féminin, `fx` = groupe mixte mené
-  par une femme, vide sinon.
+- `Artiste | pays ISO | genre | albums > proches` ; genre : `f` = femme ou groupe féminin, `fx` = groupe mixte comptant
+  une femme parmi ses membres permanents et reconnus (quel que soit son rôle), vide sinon.
 - Albums : `Titre (année)` ou `Titre (année, compil|live|EP|single|BO)`, dans l'ordre de recommandation.
 - `@Artiste` ajoute un artiste déjà défini à un autre sous-genre ; `@Artiste : Album` précise l'album à mettre en
   avant dans ce sous-genre.
