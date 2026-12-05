@@ -86,7 +86,50 @@ ul.inl small{color:var(--mut)}
 .filt{background:#fef6e7;border:1px solid #fc3;padding:4px 10px;font-size:12.5px;margin-bottom:10px}
 .hat{font-style:italic;color:var(--mut);font-size:13px;margin:0 0 8px;padding-left:1.6em}
 .foot{clear:both;margin-top:36px;font-size:11.5px;color:var(--mut);border-top:1px solid var(--line);padding-top:8px}
-@media (max-width:800px){.layout{grid-template-columns:1fr}aside{position:static;height:auto}main{padding:14px}.infobox{float:none;width:100%;margin:0 0 12px}}
+.mob{display:none}
+/* ---------- mobile : en-tête sur deux lignes, filtres et sommaire en tiroir, tableaux en fiches ---------- */
+@media (max-width:800px){
+  header{flex-wrap:wrap;gap:8px;padding:8px 12px}
+  header h1{flex:1;font-size:20px}
+  header h1 small{display:none}
+  #rnd{order:1}
+  #menu{order:2}
+  .searchwrap{order:3;flex:1 1 180px;max-width:none}
+  #q,.ms>input{font-size:16px;padding:8px 10px}
+  .btn{padding:8px 12px}
+  .mob{display:inline-block}
+  .layout{display:block}
+  aside{position:fixed;top:0;left:0;bottom:0;height:auto;width:min(330px,86vw);z-index:20;background:var(--page);
+    transform:translateX(-105%);transition:transform .2s;box-shadow:2px 0 16px #0003;padding:12px 16px 24px;font-size:14px}
+  body.nav aside{transform:none}
+  #ov{position:fixed;inset:0;background:#0006;z-index:15;display:none}
+  body.nav #ov{display:block}
+  body.nav{overflow:hidden}
+  .drawer-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:4px}
+  aside label.chk{font-size:14px;padding:4px 0}
+  aside label.chk input{width:18px;height:18px}
+  .ms .dd{top:40px}
+  .ms .dd label{padding:8px 10px;font-size:14px}
+  .ms .sel span{padding:3px 6px;font-size:13px}
+  .ms .sel b{padding:0 2px;font-size:15px}
+  .tree summary{padding:7px 0}
+  .tree a.s{padding:7px 0 7px 16px}
+  main{border:0;padding:14px 14px 24px}
+  h2{font-size:25px}
+  h3{font-size:20px}
+  .infobox{float:none;width:100%;margin:0 0 12px}
+  table.wt,table.wt tbody{display:block;border:0;background:none}
+  table.wt tr:first-child{display:none}
+  table.wt tr{display:block;border:1px solid var(--line);background:var(--box);margin-bottom:6px;padding:7px 10px}
+  table.wt td{display:block;border:0;padding:1px 0;white-space:normal!important}
+  table.wt td:empty{display:none}
+  table.wt td::before{content:attr(data-l) " : ";color:var(--mut);font-size:12px}
+  table.wt td.n,table.wt td.t{display:inline}
+  table.wt td.n{margin-right:6px}
+  table.wt td.n::before,table.wt td.t::before{content:none}
+  table.wt td.t{font-size:15px}
+}
+@media (min-width:801px){#ov,.drawer-top{display:none}}
 </style>
 </head>
 <body>
@@ -94,9 +137,12 @@ ul.inl small{color:var(--mut)}
   <h1><a href="#/">New Music Finder</a><small>l’encyclopédie des scènes</small></h1>
   <div class="searchwrap"><input id="q" placeholder="Chercher un artiste, un album, un sous-genre…" autocomplete="off"><div id="sugg"></div></div>
   <button class="btn" id="rnd" title="Un artiste au hasard dans toute la base">Au hasard</button>
+  <button class="btn mob" id="menu" aria-controls="side">Filtres</button>
 </header>
+<div id="ov"></div>
 <div class="layout">
-<aside>
+<aside id="side">
+  <div class="drawer-top"><b>Filtres et sommaire</b><button class="btn" id="close">Fermer</button></div>
   <label>Pays</label><div class="ms" id="msCountry"><input placeholder="Rechercher un pays…" autocomplete="off"><div class="dd"></div><div class="sel"></div></div>
   <label class="chk"><input type="checkbox" id="fFem"> Artistes féminines uniquement</label>
   <label class="chk"><input type="checkbox" id="fCanon"> Avec un album classé <span class="star">★</span></label>
@@ -199,7 +245,7 @@ function artistTable(list, sub, col) {
   return `<table class="wt"><tr><th>#</th><th>Artiste</th><th>Origine</th><th>Album pour commencer</th><th>${col === 'sub' ? 'Sous-genre' : 'Aussi dans'}</th></tr>` +
     list.map((a, i) => { const s = col === 'sub' ? sub(a) : sub;
       const other = col === 'sub' ? sLink(s) : a.subs.filter(x => x !== s).slice(0, 2).map(sLink).join(', ');
-      return `<tr><td class="n">${i + 1}</td><td>${aLink(a)}</td><td>${esc(country(a.country))}</td><td>${albumTxt(pickOf(a, s))}</td><td>${other}</td></tr>`; }).join('') + '</table>';
+      return `<tr><td class="n">${i + 1}</td><td class="t">${aLink(a)}</td><td>${esc(country(a.country))}</td><td>${albumTxt(pickOf(a, s))}</td><td>${other}</td></tr>`; }).join('') + '</table>';
 }
 function home() {
   if (anyFilter()) return results();
@@ -245,7 +291,7 @@ function famPage(id) {
    <ol class="al">${albs.slice(0, 10).map(o => `<li><i>${esc(o.x.t)}</i> (${o.x.y}) — ${aLink(o.a)}${o.x.c.map(c => `<span class="tag c">${esc(c)}</span>`).join('')}</li>`).join('')}</ol>` : ''}
    <h3>Sous-genres</h3>
    <table class="wt"><tr><th>Sous-genre</th><th>Période</th><th>Description</th><th>Artistes clés</th></tr>${f.subs.map(sid => { const s = S[sid]; const ar = s.artists.map(x => A[x]).filter(a => pass(a));
-     return `<tr><td>${sLink(sid)}</td><td style="white-space:nowrap">${esc(s.era)}</td><td>${esc(s.desc)}</td><td>${ar.slice(0, 4).map(aLink).join(', ') || '<span class="meta">—</span>'}</td></tr>`; }).join('')}</table>`;
+     return `<tr><td class="t">${sLink(sid)}</td><td style="white-space:nowrap">${esc(s.era)}</td><td>${esc(s.desc)}</td><td>${ar.slice(0, 4).map(aLink).join(', ') || '<span class="meta">—</span>'}</td></tr>`; }).join('')}</table>`;
 }
 function subPage(id) {
   const s = S[id]; if (!s) return notFound();
@@ -322,6 +368,11 @@ function render() {
   const banner = fl.length ? `<div class="filt">Filtres actifs — ${fl.join(' · ')} · <a href="#" id="clearf">effacer</a></div>` : '';
   $('#main').innerHTML = '<div class="w">' + banner + html + `<div class="foot">Données : sélection éditoriale, vérifiée et enrichie via MusicBrainz & ListenBrainz (voir README). ${DB.stats.mb} artistes identifiés sur MusicBrainz, ${DB.stats.verifiedAlbums} albums vérifiés.</div></div>`;
   fillSelects(); tree(); saveUrl();
+  // libellés des colonnes, affichés devant chaque cellule quand les tableaux passent en fiches (mobile)
+  document.querySelectorAll('#main table.wt').forEach(t => { const hd = [...t.rows[0].cells].map(c => c.textContent);
+    [...t.rows].slice(1).forEach(r => [...r.cells].forEach((c, i) => c.dataset.l = hd[i] || '')); });
+  const nf = st.country.length + st.dec.length + (st.fem ? 1 : 0) + (st.canon ? 1 : 0);
+  $('#menu').textContent = nf ? `Filtres (${nf})` : 'Filtres';
   const c = $('#clearf'); if (c) c.onclick = e => { e.preventDefault(); $('#reset').click(); };
 }
 function onFilter() {
@@ -331,7 +382,9 @@ function onFilter() {
 ['#fFem', '#fCanon'].forEach(s => $(s).addEventListener('change', onFilter));
 $('#reset').onclick = () => { st.country = []; st.dec = []; st.fem = st.canon = ''; render(); };
 $('#rnd').onclick = () => { const l = DB.artists; location.hash = '#/a/' + l[Math.floor(Math.random() * l.length)].id; };
-window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
+window.addEventListener('hashchange', () => { document.body.classList.remove('nav'); render(); window.scrollTo(0, 0); });
+$('#menu').onclick = () => document.body.classList.add('nav');
+$('#close').onclick = $('#ov').onclick = () => document.body.classList.remove('nav');
 
 // ---------- recherche ----------
 const IDX = [];
