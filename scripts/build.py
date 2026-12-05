@@ -24,7 +24,7 @@ COUNTRIES = {
  "EH":"Sahara occidental","CN":"Chine","CI":"Côte d'Ivoire","ZM":"Zambie","UY":"Uruguay","TN":"Tunisie",
  "SZ":"Eswatini","SL":"Sierra Leone","SI":"Slovénie","GR":"Grèce","GM":"Gambie","EE":"Estonie","BY":"Biélorussie",
  "BB":"Barbade","AM":"Arménie","CZ":"Tchéquie","PT":"Portugal","HU":"Hongrie","MZ":"Mozambique","KE":"Kenya",
- "CM":"Cameroun","CV":"Cap-Vert","AO":"Angola","BJ":"Bénin","MG":"Madagascar","XW":"International","CR":"Costa Rica",
+ "CM":"Cameroun","EC":"Équateur","KW":"Koweït","CV":"Cap-Vert","AO":"Angola","BJ":"Bénin","MG":"Madagascar","XW":"International","CR":"Costa Rica",
 }
 
 ALBUM_RE = re.compile(r"^(.*\S)\s*\((\d{4})(?:,\s*([^)]+))?\)\s*$")
@@ -32,9 +32,10 @@ KINDS = {"compil":"compil","live":"live","ep":"EP","EP":"EP","single":"single","
 
 
 def slug(s):
+    s0 = s
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
     s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
-    return s or "x"
+    return s or "a-" + "".join(f"{ord(c):x}" for c in s0)
 
 
 def norm(s):
@@ -69,8 +70,11 @@ def parse_seeds(warn):
             if not line or (line.startswith("#") and not line.startswith(("# FAMILY", "## "))):
                 continue
             if line.startswith("# FAMILY"):
-                fam = {"id": slug(line[8:].strip()), "name": line[8:].strip(), "subs": []}
-                families.append(fam)
+                fid = slug(line[8:].strip())
+                fam = next((x for x in families if x["id"] == fid), None)
+                if not fam:
+                    fam = {"id": fid, "name": line[8:].strip(), "subs": []}
+                    families.append(fam)
                 continue
             if line.startswith("## "):
                 parts = [p.strip() for p in line[3:].split("|")]
@@ -156,6 +160,9 @@ def main():
                     if hit.get("y") and alb.get("y") and abs(hit["y"] - alb["y"]) >= 1 and not alb.get("k"):
                         warn(f"année différente pour {a['name']} – {alb['t']}: seed {alb['y']} / MB {hit['y']}")
                     if hit.get("id"): alb["mb"] = hit["id"]
+        if m.get("top"):
+            seen = {norm(x["t"]) for x in a["albums"]} | {norm(h.get("title", "")) for h in (m.get("albums") or {}).values()}
+            a["lbTop"] = [[t["t"], t["y"]] for t in m["top"] if t.get("type") == "Album" and norm(t["t"]) not in seen][:3]
         L = lb.get(a.get("mbid", ""), {})
         if L.get("listeners") is not None:
             a["pop"] = L["listeners"]
@@ -212,7 +219,7 @@ def main():
     out_artists = []
     for a in sorted(artists.values(), key=lambda a: a["order"]):
         d = {k: a[k] for k in ("id", "name", "country", "g", "albums", "subs", "sim")}
-        for k in ("pop", "begin", "type", "mbid"):
+        for k in ("pop", "begin", "type", "mbid", "lbTop"):
             if a.get(k) is not None: d[k] = a[k]
         out_artists.append(d)
     used = sorted({a["country"] for a in artists.values()})

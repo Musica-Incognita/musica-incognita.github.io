@@ -1,0 +1,154 @@
+#!/usr/bin/env python3
+"""Récupère des classements « canoniques » d'albums et les associe aux albums de la base.
+
+Sources :
+  - Rolling Stone, The 500 Greatest Albums of All Time (édition 2020, mise à jour 2023)
+  - Pitchfork, The 200 Best Albums of the 1960s / 1970s / 1980s / 1990s / 2000s / 2010s (si accessibles)
+
+Résultat : data/cache/canon.json  { "artiste|album" (normalisés) : ["RS500 #12", ...] }
+Les pages brutes sont mises en cache dans data/cache/raw/canon/.
+"""
+import html, json, re, sys, time, urllib.request
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+import build  # noqa: E402
+
+ROOT = build.ROOT
+RAW = ROOT / "data" / "cache" / "raw" / "canon"
+RAW.mkdir(parents=True, exist_ok=True)
+UA = "Mozilla/5.0 (X11; Linux x86_64) NewMusicFinder/0.1"
+norm = build.norm
+
+
+def fetch(url, name):
+    p = RAW / name
+    if p.exists():
+        return p.read_text(encoding="utf-8")
+    time.sleep(1.5)
+    req = urllib.request.Request(url, headers={"User-Agent": UA})
+    try:
+        with urllib.request.urlopen(req, timeout=40) as r:
+            s = r.read().decode("utf-8", "replace")
+    except Exception as e:  # noqa: BLE001
+        print("  échec", url, e)
+        return ""
+    p.write_text(s, encoding="utf-8")
+    return s
+
+
+def rs500():
+    base = "https://www.rollingstone.com/music/music-lists/best-albums-of-all-time-1062063/"
+    first = fetch(base, "rs500-0.html")
+    pages = sorted(set(re.findall(r"best-albums-of-all-time-1062063/([a-z0-9%-]+-\d{7})", first)))
+    entries = {}
+
+    def parse(s):
+        m = re.search(r"var pmcGalleryExports = (\{.*?\});\s*\n", s, re.S)
+        if not m:
+            return
+        try:
+            g = json.loads(m.group(1))
+        except json.JSONDecodeError:
+            return
+        for it in g.get("gallery", []):
+            t = html.unescape(it.get("title", "")).replace("﻿", "")
+            mm = re.match(r"^(.*?),\s*[‘']\s*(.*?)\s*[’']\s*$", t)
+            if mm and it.get("positionDisplay"):
+                entries[int(it["positionDisplay"])] = (mm.group(1), mm.group(2))
+
+    parse(first)
+    for i, slug in enumerate(pages):
+        if len(entries) >= 500:
+            break
+        parse(fetch(base + slug + "/", f"rs500-{slug}.html"))
+    print(f"  Rolling Stone 500 : {len(entries)} albums récupérés")
+    return {pos: e for pos, e in entries.items()}
+
+
+def pitchfork():
+    out = []
+    urls = {
+        "60s": "https://pitchfork.com/features/lists-and-guides/the-200-best-albums-of-the-1960s/",
+        "70s": "https://pitchfork.com/features/lists-and-guides/5932-top-100-albums-of-the-1970s/",
+        "80s": "https://pitchfork.com/features/lists-and-guides/the-200-best-albums-of-the-1980s/",
+        "90s": "https://pitchfork.com/features/lists-and-guides/5923-top-100-albums-of-the-1990s/",
+        "10s": "https://pitchfork.com/features/lists-and-guides/the-200-best-albums-of-the-2010s/",
+    }
+    for dec, url in urls.items():
+        pagesrc = ""
+        for page in range(1, 11):
+            s = fetch(url + (f"?page={page}" if page > 1 else ""), f"p4k-{dec}-{page}.html")
+            if not s or s in pagesrc:
+                break
+            pagesrc += s
+            found = re.findall(r"\\n(\d{1,3})\.\\n([^\\:]{1,80}?): ([^\\]{1,150}?) \(\d{4}\)\\n", s)
+            if not found:  # ancien gabarit HTML
+                txt = re.sub(r"<[^>]+>", "\n", s)
+                found = re.findall(r"\n\s*(\d{1,3})\.\s*\n+\s*([^\n:]{1,80}?)\s*\n+\s*([^\n]{1,150}?)\s*\n+\s*\[?[^\n]*\d{4}", txt)
+            for pos, art, alb in found:
+                out.append((dec, int(pos), html.unescape(art).strip(), html.unescape(alb).strip()))
+            if not found:
+                break
+    uniq = {(d, p): (a, b) for d, p, a, b in out}
+    print(f"  Pitchfork 200/décennie : {len(uniq)} albums récupérés")
+    return uniq
+
+
+def main():
+    _, _, artists, _ = build.parse_seeds(lambda *_: None)
+    index = {}
+    for a in artists.values():
+        for x in a["albums"]:
+            index.setdefault(norm(a["name"]), {})[norm(x["t"])] = norm(a["name"]) + "|" + norm(x["t"])
+    alias = {norm(a["name"]).removeprefix("the"): norm(a["name"]) for a in artists.values()}
+
+    ALIASES = {"Missy “Misdemeanor” Elliott": "Missy Elliott", "Joy Divison": "Joy Division", "GZA / Genius": "GZA",
+               "Madvillain": "MF DOOM", "Elvis Costello & the Attractions": "Elvis Costello", "Elvis Costello and the Attractions": "Elvis Costello",
+               "Jimi Hendrix": "The Jimi Hendrix Experience", "Nilsson": "Harry Nilsson", "Shirley and Dolly Collins": "Shirley Collins",
+               "Too $hort": "Too Short", "Diana Ross and the Supremes": "The Supremes", "Derek and the Dominos": "Eric Clapton",
+               "Kool G Rap / DJ Polo": "Kool G Rap", "Lee Hazlewood / Nancy Sinatra": "Nancy Sinatra", "Palace Music": "Will Oldham",
+               "Bruce Springsteen and the E Street Band": "Bruce Springsteen", "Tom Petty": "Tom Petty and the Heartbreakers",
+               "Bob Marley": "Bob Marley & the Wailers", "The Wailers": "Bob Marley & the Wailers", "Prince and the Revolution": "Prince",
+               "Sly and the Family Stone": "Sly & the Family Stone", "Simon and Garfunkel": "Simon & Garfunkel"}
+
+    def find(art, alb):
+        art = ALIASES.get(art, art)
+        na = norm(art)
+        for cand in (na, na.removeprefix("the"), alias.get(na.removeprefix("the"), "")):
+            if cand in index:
+                albs = index[cand]
+                nb = norm(alb)
+                if nb in albs:
+                    return albs[nb]
+                for k, v in albs.items():
+                    if len(nb) > 5 and (nb in k or k in nb):
+                        return v
+        # artistes composés (« Simon & Garfunkel », « Eric B. & Rakim ») ou crédits avec « and »
+        for k, albs in index.items():
+            if len(k) > 5 and (k in na or na in k):
+                nb = norm(alb)
+                if nb in albs:
+                    return albs[nb]
+        return None
+
+    canon, unmatched = {}, []
+    for pos, (art, alb) in sorted(rs500().items()):
+        key = find(art, alb)
+        if key:
+            canon.setdefault(key, []).append(f"RS500 #{pos}")
+        else:
+            unmatched.append(f"RS500 #{pos}\t{art}\t{alb}")
+    for (dec, pos), (art, alb) in sorted(pitchfork().items()):
+        key = find(art, alb)
+        if key:
+            canon.setdefault(key, []).append(f"Pitchfork {dec} #{pos}")
+        else:
+            unmatched.append(f"P4K {dec} #{pos}\t{art}\t{alb}")
+    (ROOT / "data" / "cache" / "canon.json").write_text(json.dumps(canon, ensure_ascii=False, indent=0))
+    (ROOT / "data" / "canon-unmatched.tsv").write_text("\n".join(unmatched) + "\n")
+    print(f"  {len(canon)} albums de la base figurent dans un classement ; {len(unmatched)} entrées de classement absentes de la base")
+
+
+if __name__ == "__main__":
+    main()

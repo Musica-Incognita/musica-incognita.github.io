@@ -1,0 +1,277 @@
+#!/usr/bin/env python3
+"""Vérifie et enrichit la base via MusicBrainz et ListenBrainz (API publiques, sans clé).
+
+Étapes (toutes incrémentales, résultats bruts en cache dans data/cache/raw/) :
+  mb      recherche des artistes sur MusicBrainz (requêtes groupées), choix du bon candidat
+  lbtop   albums les plus écoutés par artiste (ListenBrainz) -> vérification des titres
+  mbrg    pour les albums non trouvés : liste complète des release groups MusicBrainz
+  lbpop   nombre d'auditeurs par artiste (ListenBrainz)
+  lbsim   artistes similaires d'après les sessions d'écoute (ListenBrainz labs)
+  export  écrit data/cache/musicbrainz.json et listenbrainz.json pour build.py
+
+Usage : python3 scripts/enrich.py [étape ...]   (sans argument : toutes)
+"""
+import json, sys, time, re, urllib.request, urllib.parse, urllib.error
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).parent))
+import build  # noqa: E402
+
+ROOT = build.ROOT
+RAW = ROOT / "data" / "cache" / "raw"
+RAW.mkdir(parents=True, exist_ok=True)
+UA = "NewMusicFinder/0.1 (personal, non-commercial music discovery project)"
+LB_SIM_ALGO = "session_based_days_7500_session_300_contribution_5_threshold_10_limit_100_filter_True_skip_30"
+norm = build.norm
+
+_last = {"mb": 0.0, "lb": 0.0}
+
+
+def get(url, kind="mb", data=None, tries=5):
+    gap = 1.05 if kind == "mb" else 0.34
+    for i in range(tries):
+        wait = _last[kind] + gap - time.time()
+        if wait > 0:
+            time.sleep(wait)
+        _last[kind] = time.time()
+        req = urllib.request.Request(url, data=data, headers={"User-Agent": UA, "Accept": "application/json",
+                                                              **({"Content-Type": "application/json"} if data else {})})
+        try:
+            with urllib.request.urlopen(req, timeout=40) as r:
+                return json.loads(r.read().decode())
+        except urllib.error.HTTPError as e:
+            if e.code in (429, 503, 502, 504):
+                time.sleep(3 * (i + 1)); continue
+            if e.code in (400, 404):
+                return None
+            raise
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            time.sleep(3 * (i + 1))
+    return None
+
+
+def jload(name, default):
+    p = RAW / name
+    return json.loads(p.read_text()) if p.exists() else default
+
+
+def jsave(name, obj):
+    (RAW / name).write_text(json.dumps(obj, ensure_ascii=False))
+
+
+def search_name(name):
+    return re.sub(r"\s*\((?:UK|IT|italo disco|JP)\)$", "", name)
+
+
+def load_artists():
+    _, _, artists, _ = build.parse_seeds(lambda *_: None)
+    return artists
+
+
+# ---------------------------------------------------------------- MusicBrainz search
+def stage_mb(artists):
+    cand = jload("mb_candidates.json", {})
+    todo = [a for a in artists.values() if a["id"] not in cand]
+    print(f"[mb] {len(todo)} artistes à chercher")
+
+    def pick(a, results):
+        n = norm(search_name(a["name"]))
+        out = []
+        for r in results:
+            names = [r["name"]] + [x.get("name", "") for x in r.get("aliases", [])]
+            if any(norm(x) == n for x in names) or norm(r["name"]).replace("the", "") == n.replace("the", ""):
+                out.append({"mbid": r["id"], "name": r["name"], "score": r.get("score", 0), "country": r.get("country"),
+                            "area": (r.get("area") or {}).get("name"), "type": r.get("type"), "gender": r.get("gender"),
+                            "begin": ((r.get("life-span") or {}).get("begin") or "")[:4], "dis": r.get("disambiguation", "")})
+        return out
+
+    batch = 8
+    for i in range(0, len(todo), batch):
+        grp = todo[i:i + batch]
+        q = " OR ".join('artist:"%s"' % search_name(a["name"]).replace('"', '') for a in grp)
+        d = get("https://musicbrainz.org/ws/2/artist/?" + urllib.parse.urlencode({"query": q, "fmt": "json", "limit": 100}))
+        res = (d or {}).get("artists", [])
+        for a in grp:
+            c = pick(a, res)
+            if not c:  # repli : requête individuelle
+                d2 = get("https://musicbrainz.org/ws/2/artist/?" + urllib.parse.urlencode(
+                    {"query": 'artist:"%s" OR alias:"%s"' % ((search_name(a["name"]).replace('"', ''),) * 2), "fmt": "json", "limit": 25}))
+                c = pick(a, (d2 or {}).get("artists", []))
+            cand[a["id"]] = c
+        jsave("mb_candidates.json", cand)
+        print(f"  {min(i + batch, len(todo))}/{len(todo)}", end="\r", flush=True)
+    print()
+
+
+def ranked_candidates(a, cand):
+    c = cand.get(a["id"], [])
+    # préfère le bon pays, puis le score, puis l'artiste ayant des infos
+    return sorted(c, key=lambda x: (x.get("country") != a["country"] and x.get("area") is not None, -x["score"]))
+
+
+# ---------------------------------------------------------------- album matching
+def tnorm(t):
+    t = re.sub(r"\(.*?\)|\[.*?\]", "", t)
+    return norm(t)
+
+
+def match_album(title, rgs):
+    n, n2 = norm(title), tnorm(title)
+    for rg in rgs:
+        r = norm(rg["t"])
+        if r == n or tnorm(rg["t"]) == n2:
+            return rg
+    for rg in rgs:
+        r = norm(rg["t"])
+        if len(n2) >= 6 and (n2 in r or (len(r) >= 6 and r in n)):
+            return rg
+    return None
+
+
+def stage_lbtop(artists):
+    cand = jload("mb_candidates.json", {})
+    top = jload("lb_top.json", {})
+    need = set()
+    for a in artists.values():
+        for c in ranked_candidates(a, cand)[:3]:
+            need.add(c["mbid"])
+    todo = [m for m in need if m not in top]
+    print(f"[lbtop] {len(todo)} artistes")
+    for i, m in enumerate(todo):
+        d = get(f"https://api.listenbrainz.org/1/popularity/top-release-groups-for-artist/{m}", "lb")
+        top[m] = [{"t": x["release_group"]["name"], "id": x["release_group_mbid"], "type": x["release_group"].get("type"),
+                   "y": int(x["release_group"]["date"][:4]) if (x["release_group"].get("date") or "")[:4].isdigit() else None,
+                   "n": x.get("total_listen_count", 0)} for x in (d or [])]
+        if i % 50 == 0:
+            jsave("lb_top.json", top); print(f"  {i}/{len(todo)}", end="\r", flush=True)
+    jsave("lb_top.json", top)
+    print()
+
+
+def choose(a, cand, top, rgs_full):
+    """Choisit le candidat MusicBrainz dont la discographie colle le mieux aux albums de la seed."""
+    best, best_score = None, -1
+    for rank, c in enumerate(ranked_candidates(a, cand)[:3]):
+        rgs = top.get(c["mbid"], []) + rgs_full.get(c["mbid"], [])
+        hits = sum(1 for x in a["albums"] if match_album(x["t"], rgs))
+        score = hits * 10 + (3 if c.get("country") == a["country"] else 0) - rank
+        if score > best_score:
+            best, best_score = c, score
+    return best
+
+
+def stage_mbrg(artists):
+    cand = jload("mb_candidates.json", {})
+    top = jload("lb_top.json", {})
+    full = jload("mb_rgs.json", {})
+    todo = []
+    for a in artists.values():
+        c = choose(a, cand, top, full)
+        if not c or c["mbid"] in full:
+            continue
+        rgs = top.get(c["mbid"], [])
+        if any(not match_album(x["t"], rgs) for x in a["albums"]):
+            todo.append(c["mbid"])
+        # candidats alternatifs quand rien ne correspond
+        if not any(match_album(x["t"], rgs) for x in a["albums"]):
+            todo += [x["mbid"] for x in ranked_candidates(a, cand)[1:3] if x["mbid"] not in full]
+    todo = list(dict.fromkeys(todo))
+    print(f"[mbrg] {len(todo)} discographies complètes à récupérer")
+    for i, m in enumerate(todo):
+        out, off = [], 0
+        while True:
+            d = get("https://musicbrainz.org/ws/2/release-group?" + urllib.parse.urlencode(
+                {"artist": m, "fmt": "json", "limit": 100, "offset": off}))
+            if not d: break
+            for x in d.get("release-groups", []):
+                y = (x.get("first-release-date") or "")[:4]
+                out.append({"t": x["title"], "id": x["id"], "type": x.get("primary-type"), "y": int(y) if y.isdigit() else None})
+            off += 100
+            if off >= d.get("release-group-count", 0) or off >= 400: break
+        full[m] = out
+        if i % 20 == 0:
+            jsave("mb_rgs.json", full); print(f"  {i}/{len(todo)}", end="\r", flush=True)
+    jsave("mb_rgs.json", full)
+    print()
+
+
+def chosen_map(artists):
+    cand = jload("mb_candidates.json", {})
+    top = jload("lb_top.json", {})
+    full = jload("mb_rgs.json", {})
+    return {aid: choose(a, cand, top, full) for aid, a in artists.items()}, top, full
+
+
+def stage_lbpop(artists):
+    ch, _, _ = chosen_map(artists)
+    pop = jload("lb_pop.json", {})
+    mbids = [c["mbid"] for c in ch.values() if c and c["mbid"] not in pop]
+    print(f"[lbpop] {len(mbids)} artistes")
+    for i in range(0, len(mbids), 100):
+        d = get("https://api.listenbrainz.org/1/popularity/artist", "lb",
+                data=json.dumps({"artist_mbids": mbids[i:i + 100]}).encode())
+        for x in d or []:
+            pop[x["artist_mbid"]] = {"listens": x.get("total_listen_count") or 0, "listeners": x.get("total_user_count") or 0}
+    jsave("lb_pop.json", pop)
+
+
+def stage_lbsim(artists):
+    ch, _, _ = chosen_map(artists)
+    sim = jload("lb_sim.json", {})
+    todo = [c["mbid"] for c in ch.values() if c and c["mbid"] not in sim]
+    print(f"[lbsim] {len(todo)} artistes")
+    for i, m in enumerate(todo):
+        d = get(f"https://labs.api.listenbrainz.org/similar-artists/json?artist_mbids={m}&algorithm={LB_SIM_ALGO}", "lb")
+        sim[m] = [x["artist_mbid"] for x in (d or []) if isinstance(x, dict) and x.get("artist_mbid")][:100]
+        if i % 50 == 0:
+            jsave("lb_sim.json", sim); print(f"  {i}/{len(todo)}", end="\r", flush=True)
+    jsave("lb_sim.json", sim)
+    print()
+
+
+def stage_export(artists):
+    ch, top, full = chosen_map(artists)
+    pop = jload("lb_pop.json", {})
+    sim = jload("lb_sim.json", {})
+    mb_out, lb_out, report = {}, {}, []
+    for aid, a in artists.items():
+        c = ch.get(aid)
+        if not c:
+            report.append(f"INTROUVABLE\t{a['name']}")
+            continue
+        rgs = top.get(c["mbid"], []) + full.get(c["mbid"], [])
+        albums = {}
+        for x in a["albums"]:
+            h = match_album(x["t"], rgs)
+            if h:
+                albums[x["t"]] = {"y": h.get("y"), "id": h["id"], "title": h["t"]}
+            else:
+                report.append(f"ALBUM?\t{a['name']}\t{x['t']} ({x.get('y')})")
+        if not albums and a["albums"]:
+            report.append(f"MATCH-DOUTEUX\t{a['name']}\t{c['name']} [{c.get('country')}] {c.get('dis')}")
+        mb_out[aid] = {"mbid": c["mbid"], "country": c.get("country"), "gender": c.get("gender"), "type": c.get("type"),
+                       "begin": int(c["begin"]) if (c.get("begin") or "").isdigit() else None, "albums": albums,
+                       "top": [{"t": r["t"], "y": r["y"], "type": r["type"], "n": r["n"]} for r in top.get(c["mbid"], [])[:6]]}
+        p = pop.get(c["mbid"], {})
+        lb_out[c["mbid"]] = {"listeners": p.get("listeners"), "listens": p.get("listens"), "similar": sim.get(c["mbid"], [])}
+        if c.get("country") and c["country"] != a["country"] and c["country"] not in ("XE", "XW"):
+            report.append(f"PAYS\t{a['name']}\tseed {a['country']} / MB {c['country']}")
+        if c.get("gender") == "Female" and not a["g"]:
+            report.append(f"GENRE\t{a['name']}\tMB: Female, seed: non-f")
+        if c.get("gender") == "Male" and a["g"] == "f":
+            report.append(f"GENRE\t{a['name']}\tMB: Male, seed: f")
+    (ROOT / "data" / "cache" / "musicbrainz.json").write_text(json.dumps(mb_out, ensure_ascii=False, indent=0))
+    (ROOT / "data" / "cache" / "listenbrainz.json").write_text(json.dumps(lb_out, ensure_ascii=False, indent=0))
+    (ROOT / "data" / "verification-report.tsv").write_text("\n".join(sorted(report)) + "\n")
+    kinds = {}
+    for r in report:
+        kinds[r.split("\t")[0]] = kinds.get(r.split("\t")[0], 0) + 1
+    print(f"[export] {len(mb_out)}/{len(artists)} artistes identifiés ; rapport : {kinds}")
+
+
+STAGES = {"mb": stage_mb, "lbtop": stage_lbtop, "mbrg": stage_mbrg, "lbpop": stage_lbpop, "lbsim": stage_lbsim, "export": stage_export}
+
+if __name__ == "__main__":
+    arts = load_artists()
+    for s in (sys.argv[1:] or list(STAGES)):
+        STAGES[s](arts)
