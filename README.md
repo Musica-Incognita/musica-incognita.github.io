@@ -13,7 +13,10 @@ intégrées dans la page.
 
 - **Arborescence à gauche** : familles → sous-genres (avec le nombre d'artistes correspondant aux filtres).
 - **Filtres** : famille, pays, case « artistes féminines uniquement » (femmes solo, groupes féminins ou menés par
-  une femme), décennie des débuts. Avec un filtre actif, l'accueil liste tous les artistes correspondants par sous-genre.
+  une femme), décennie des débuts. Les filtres servent aussi à naviguer : changer un filtre mène à la page correspondante
+  (famille choisie → page de la famille ; pays/♀/décennie seuls → liste filtrée par sous-genre ; aucun → accueil).
+  Entre deux changements, on peut naviguer librement : les filtres restent appliqués (bandeau « Filtres actifs ») et
+  sont conservés dans l'URL.
 - **Recherche** (touche `/`) : artistes, albums, sous-genres.
 - **Au hasard** : un artiste tiré au sort dans toute la base (les filtres sont ignorés).
 - **Fiche artiste** : 3 albums conseillés (★ = présent dans un classement Rolling Stone 500 / Pitchfork),

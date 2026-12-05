@@ -68,6 +68,7 @@ ul.inl small{color:var(--mut)}
 .portal{border:1px solid var(--line);background:var(--box);padding:8px 12px;margin:0 0 12px;break-inside:avoid}
 .portal h4{font:400 17px var(--serif);margin:0 0 4px;border-bottom:1px solid var(--line)}
 .empty{color:var(--mut);padding:12px 0}
+.filt{background:#fef6e7;border:1px solid #fc3;padding:4px 10px;font-size:12.5px;margin-bottom:10px}
 .hat{font-style:italic;color:var(--mut);font-size:13px;margin:0 0 8px;padding-left:1.6em}
 .foot{clear:both;margin-top:36px;font-size:11.5px;color:var(--mut);border-top:1px solid var(--line);padding-top:8px}
 @media (max-width:800px){.layout{grid-template-columns:1fr}aside{position:static;height:auto}main{padding:14px}.infobox{float:none;width:100%;margin:0 0 12px}}
@@ -173,7 +174,6 @@ function artistTable(list, sub, col) {
       return `<tr><td class="n">${i + 1}</td><td>${aLink(a)}</td><td>${esc(country(a.country))}</td><td>${albumTxt(pickOf(a, s))}</td><td>${other}</td></tr>`; }).join('') + '</table>';
 }
 function home() {
-  if (anyFilter()) return results();
   const s = DB.stats;
   return `<h2>Bienvenue sur New Music Finder</h2>
   <p class="lead">Une encyclopédie de poche pour découvrir des scènes musicales : <b>${s.artists}</b> artistes, <b>${s.albums}</b> albums conseillés,
@@ -283,16 +283,30 @@ function render() {
   if ((m = h.match(/^#\/a\/(.+)/))) html = artistPage(decodeURIComponent(m[1]));
   else if ((m = h.match(/^#\/g\/(.+)/))) html = subPage(decodeURIComponent(m[1]));
   else if ((m = h.match(/^#\/f\/(.+)/))) html = famPage(decodeURIComponent(m[1]));
+  else if (h.startsWith('#/r')) html = anyFilter() ? results() : home();
   else html = home();
-  $('#main').innerHTML = '<div class="w">' + html + `<div class="foot">Données : sélection éditoriale, vérifiée et enrichie via MusicBrainz & ListenBrainz (voir README). ${DB.stats.mb} artistes identifiés sur MusicBrainz, ${DB.stats.verifiedAlbums} albums vérifiés.</div></div>`;
+  const fl = [];
+  if (st.fam) fl.push('famille : ' + esc(F[st.fam].name));
+  if (st.country) fl.push('pays : ' + esc(country(st.country)));
+  if (st.fem) fl.push('artistes féminines ♀');
+  if (st.dec) fl.push('débuts : années ' + st.dec);
+  const banner = fl.length ? `<div class="filt">Filtres actifs — ${fl.join(' · ')} · <a href="#" id="clearf">effacer</a></div>` : '';
+  $('#main').innerHTML = '<div class="w">' + banner + html + `<div class="foot">Données : sélection éditoriale, vérifiée et enrichie via MusicBrainz & ListenBrainz (voir README). ${DB.stats.mb} artistes identifiés sur MusicBrainz, ${DB.stats.verifiedAlbums} albums vérifiés.</div></div>`;
   fillSelects(); tree(); saveUrl();
+  const c = $('#clearf'); if (c) c.onclick = e => { e.preventDefault(); $('#reset').click(); };
 }
 function onFilter() {
   st.fam = $('#fFam').value; st.country = $('#fCountry').value; st.fem = $('#fFem').checked ? '1' : ''; st.dec = $('#fDec').value;
-  if (location.hash.startsWith('#/a/') && anyFilter()) location.hash = '#/'; else render();
+  goFilters();
+}
+// un changement de filtre emmène sur la page correspondante : famille choisie -> page de la famille,
+// autres filtres seuls -> liste filtrée, aucun filtre -> accueil
+function goFilters() {
+  const target = st.fam ? '#/f/' + st.fam : anyFilter() ? '#/r' : '#/';
+  if (location.hash === target) render(); else location.hash = target;
 }
 ['#fFam', '#fCountry', '#fFem', '#fDec'].forEach(s => $(s).addEventListener('change', onFilter));
-$('#reset').onclick = () => { st.fam = st.country = st.fem = st.dec = ''; render(); };
+$('#reset').onclick = () => { st.fam = st.country = st.fem = st.dec = ''; goFilters(); };
 $('#rnd').onclick = () => { const l = DB.artists; location.hash = '#/a/' + l[Math.floor(Math.random() * l.length)].id; };
 window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
 
