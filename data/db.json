@@ -15668,7 +15668,8 @@
 "wu-lyf",
 "ezra-furman",
 "tash-sultana",
-"g-flip"
+"g-flip",
+"mk-gee"
 ]
 },
 {
@@ -15785,7 +15786,8 @@
 "toe",
 "polvo",
 "tera-melos",
-"covet"
+"covet",
+"angine-de-poitrine"
 ]
 },
 {
@@ -15894,7 +15896,9 @@
 "ludicra",
 "gallhammer",
 "sigh",
-"hulder"
+"hulder",
+"gorgoroth",
+"ulver"
 ]
 },
 {
@@ -15933,7 +15937,8 @@
 "sleep",
 "jex-thoth",
 "messa",
-"thorr-s-hammer"
+"thorr-s-hammer",
+"yob"
 ]
 },
 {
@@ -16781,8 +16786,12 @@
 "mono-uk",
 "moloko",
 "beth-gibbons",
-"goldfrapp"
-]
+"goldfrapp",
+"ulver"
+],
+"picks": {
+"ulver": 2
+}
 },
 {
 "id": "downtempo-nu-jazz",
@@ -17499,7 +17508,8 @@
 "leikeli47",
 "ratking",
 "saba",
-"mykki-blanco"
+"mykki-blanco",
+"die-antwoord"
 ]
 },
 {
@@ -17555,7 +17565,8 @@
 "sopico",
 "chilla",
 "le-juiice",
-"aya-nakamura"
+"aya-nakamura",
+"stupeflip"
 ]
 },
 {
@@ -17799,7 +17810,8 @@
 "jazmine-sullivan",
 "khalid",
 "tirzah",
-"dua-saleh"
+"dua-saleh",
+"mk-gee"
 ]
 },
 {
@@ -18558,7 +18570,8 @@
 "lil-nas-x",
 "sam-smith",
 "kim-petras",
-"backstreet-boys"
+"backstreet-boys",
+"king-princess"
 ]
 },
 {
@@ -18775,7 +18788,8 @@
 "mass-hysteria",
 "elli-medeiros",
 "les-wampas",
-"daniel-darc"
+"daniel-darc",
+"superbus"
 ]
 },
 {
@@ -22807,8 +22821,8 @@
 "v": 1,
 "mb": "fdd96703-7b21-365e-bdea-38029fbeb84e",
 "c": [
-"Pitchfork 60s #2",
 "RS500 #2",
+"Pitchfork 60s #2",
 "Paste 300 #10",
 "Apple 100 #20",
 "NME 500 #26"
@@ -49377,6 +49391,10 @@
 [
 "covet",
 "s"
+],
+[
+"angine-de-poitrine",
+"s"
 ]
 ],
 "begin": 1991,
@@ -49433,6 +49451,10 @@
 [
 "covet",
 "s"
+],
+[
+"angine-de-poitrine",
+"s"
 ]
 ],
 "begin": 2002,
@@ -49478,6 +49500,10 @@
 ],
 [
 "covet",
+"s"
+],
+[
+"angine-de-poitrine",
 "s"
 ]
 ],
@@ -49531,6 +49557,10 @@
 [
 "covet",
 "s"
+],
+[
+"angine-de-poitrine",
+"s"
 ]
 ],
 "begin": 2000,
@@ -49582,6 +49612,10 @@
 ],
 [
 "covet",
+"s"
+],
+[
+"angine-de-poitrine",
 "s"
 ]
 ],
@@ -49635,6 +49669,10 @@
 [
 "covet",
 "s"
+],
+[
+"angine-de-poitrine",
+"s"
 ]
 ],
 "begin": 2004,
@@ -49686,6 +49724,10 @@
 ],
 [
 "tera-melos",
+"s"
+],
+[
+"angine-de-poitrine",
 "s"
 ]
 ],
@@ -52237,6 +52279,10 @@
 ],
 "sim": [
 [
+"gorgoroth",
+"es"
+],
+[
 "bathory",
 "s"
 ],
@@ -52270,10 +52316,6 @@
 ],
 [
 "deathspell-omega",
-"s"
-],
-[
-"behemoth",
 "s"
 ]
 ],
@@ -52314,6 +52356,14 @@
 ],
 "sim": [
 [
+"gorgoroth",
+"es"
+],
+[
+"ulver",
+"es"
+],
+[
 "bathory",
 "s"
 ],
@@ -52343,14 +52393,6 @@
 ],
 [
 "blut-aus-nord",
-"s"
-],
-[
-"deathspell-omega",
-"s"
-],
-[
-"behemoth",
 "s"
 ]
 ],
@@ -52385,6 +52427,14 @@
 ],
 "sim": [
 [
+"gorgoroth",
+"es"
+],
+[
+"ulver",
+"es"
+],
+[
 "bathory",
 "s"
 ],
@@ -52414,14 +52464,6 @@
 ],
 [
 "blut-aus-nord",
-"s"
-],
-[
-"deathspell-omega",
-"s"
-],
-[
-"behemoth",
 "s"
 ]
 ],
@@ -53897,6 +53939,10 @@
 ],
 "sim": [
 [
+"yob",
+"es"
+],
+[
 "kyuss",
 "s"
 ],
@@ -53930,10 +53976,6 @@
 ],
 [
 "saint-vitus",
-"s"
-],
-[
-"pentagram",
 "s"
 ]
 ],
@@ -54616,6 +54658,10 @@
 ],
 "sim": [
 [
+"yob",
+"e"
+],
+[
 "melvins",
 "s"
 ],
@@ -54649,10 +54695,6 @@
 ],
 [
 "isis",
-"s"
-],
-[
-"cult-of-luna",
 "s"
 ]
 ],
@@ -105409,8 +105451,8 @@
 "t": "Maggot Brain",
 "y": 1971,
 "c": [
-"Pitchfork 70s #17",
 "Paste 300 #17",
+"Pitchfork 70s #17",
 "RS500 #136"
 ]
 },
@@ -121233,8 +121275,8 @@
 "c": [
 "Paste 300 #50",
 "Pitchfork 60s #58",
-"RS500 #164",
-"NME 500 #164"
+"NME 500 #164",
+"RS500 #164"
 ]
 },
 {
@@ -125165,8 +125207,8 @@
 "t": "Highway 61 Revisited",
 "y": 1965,
 "c": [
-"Apple 100 #14",
 "Pitchfork 60s #14",
+"Apple 100 #14",
 "RS500 #18",
 "NME 500 #64",
 "Paste 300 #220"
@@ -128458,6 +128500,10 @@
 ],
 "sim": [
 [
+"mk-gee",
+"e"
+],
+[
 "phoebe-bridgers",
 "s"
 ],
@@ -128491,10 +128537,6 @@
 ],
 [
 "weyes-blood",
-"s"
-],
-[
-"jose-gonzalez",
 "s"
 ]
 ],
@@ -216768,6 +216810,614 @@
 "begin": 1993,
 "type": "Person",
 "mbid": "2af1b76d-104c-4ba2-8092-49887407f8f3"
+},
+{
+"id": "gorgoroth",
+"name": "Gorgoroth",
+"country": "NO",
+"g": "",
+"albums": [
+{
+"t": "Under the Sign of Hell",
+"y": 1997
+},
+{
+"t": "Pentagram",
+"y": 1994
+},
+{
+"t": "Ad Majorem Sathanas Gloriam",
+"y": 2006
+}
+],
+"subs": [
+"black-metal"
+],
+"sim": [
+[
+"mayhem",
+"es"
+],
+[
+"darkthrone",
+"es"
+],
+[
+"emperor",
+"es"
+],
+[
+"bathory",
+"s"
+],
+[
+"immortal",
+"s"
+],
+[
+"burzum",
+"s"
+],
+[
+"satyricon",
+"s"
+],
+[
+"celtic-frost",
+"s"
+],
+[
+"blut-aus-nord",
+"s"
+],
+[
+"deathspell-omega",
+"s"
+]
+],
+"begin": 1992,
+"type": "Group",
+"mbid": "a1d69fd9-0096-4a60-b277-de34e5a77fca"
+},
+{
+"id": "ulver",
+"name": "Ulver",
+"country": "NO",
+"g": "",
+"albums": [
+{
+"t": "Bergtatt – Et eeventyr i 5 capitler",
+"y": 1995
+},
+{
+"t": "Nattens madrigal",
+"y": 1997
+},
+{
+"t": "Perdition City",
+"y": 2000
+},
+{
+"t": "Shadows of the Sun",
+"y": 2007
+},
+{
+"t": "The Assassination of Julius Caesar",
+"y": 2017
+}
+],
+"subs": [
+"black-metal",
+"trip-hop"
+],
+"sim": [
+[
+"darkthrone",
+"es"
+],
+[
+"emperor",
+"es"
+],
+[
+"bathory",
+"s"
+],
+[
+"mayhem",
+"s"
+],
+[
+"immortal",
+"s"
+],
+[
+"burzum",
+"s"
+],
+[
+"satyricon",
+"s"
+],
+[
+"celtic-frost",
+"s"
+],
+[
+"blut-aus-nord",
+"s"
+],
+[
+"deathspell-omega",
+"s"
+]
+],
+"begin": 1992,
+"type": "Group",
+"mbid": "7d209631-ccb8-4a87-8516-64abe4c22dba"
+},
+{
+"id": "yob",
+"name": "YOB",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Clearing the Path to Ascend",
+"y": 2014
+},
+{
+"t": "The Great Cessation",
+"y": 2009
+},
+{
+"t": "Our Raw Heart",
+"y": 2018
+}
+],
+"subs": [
+"doom-metal"
+],
+"sim": [
+[
+"sleep",
+"es"
+],
+[
+"neurosis",
+"e"
+],
+[
+"candlemass",
+"s"
+],
+[
+"saint-vitus",
+"s"
+],
+[
+"pentagram",
+"s"
+],
+[
+"trouble",
+"s"
+],
+[
+"electric-wizard",
+"s"
+],
+[
+"cathedral",
+"s"
+],
+[
+"my-dying-bride",
+"s"
+],
+[
+"windhand",
+"s"
+]
+],
+"mbid": "58b40a9c-e4f6-4369-826d-1e037619c0c0"
+},
+{
+"id": "angine-de-poitrine",
+"name": "Angine de Poitrine",
+"country": "CA",
+"g": "",
+"albums": [
+{
+"t": "Vol. I",
+"y": 2024
+},
+{
+"t": "Vol. II",
+"y": 2026
+}
+],
+"subs": [
+"math-rock"
+],
+"sim": [
+[
+"don-caballero",
+"s"
+],
+[
+"battles",
+"s"
+],
+[
+"hella",
+"s"
+],
+[
+"toe",
+"s"
+],
+[
+"polvo",
+"s"
+],
+[
+"tera-melos",
+"s"
+],
+[
+"covet",
+"s"
+]
+],
+"begin": 2023,
+"type": "Group",
+"mbid": "5fd29907-c3c5-4b1d-a799-7cf9bbd288fc"
+},
+{
+"id": "mk-gee",
+"name": "Mk.gee",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Two Star & the Dream Police",
+"y": 2024
+},
+{
+"t": "A Museum of Contradiction",
+"y": 2020
+}
+],
+"subs": [
+"indie-rock-contemporain",
+"r-b-alternatif"
+],
+"sim": [
+[
+"bon-iver",
+"e"
+],
+[
+"big-thief",
+"s"
+],
+[
+"mitski",
+"s"
+],
+[
+"phoebe-bridgers",
+"s"
+],
+[
+"boygenius",
+"s"
+],
+[
+"japanese-breakfast",
+"s"
+],
+[
+"snail-mail",
+"s"
+],
+[
+"waxahatchee",
+"s"
+],
+[
+"courtney-barnett",
+"s"
+],
+[
+"soccer-mommy",
+"s"
+]
+],
+"begin": 1997,
+"type": "Person",
+"mbid": "262cf0ce-2af2-4686-a8cc-d6b33e97336d"
+},
+{
+"id": "king-princess",
+"name": "King Princess",
+"country": "US",
+"g": "f",
+"albums": [
+{
+"t": "Cheap Queen",
+"y": 2019
+},
+{
+"t": "Hold On Baby",
+"y": 2022
+},
+{
+"t": "Girl Violence",
+"y": 2025
+}
+],
+"subs": [
+"pop-2000-2025"
+],
+"sim": [
+[
+"charli-xcx",
+"s"
+],
+[
+"beyonce",
+"s"
+],
+[
+"taylor-swift",
+"s"
+],
+[
+"rihanna",
+"s"
+],
+[
+"lady-gaga",
+"s"
+],
+[
+"lorde",
+"s"
+],
+[
+"billie-eilish",
+"s"
+],
+[
+"carly-rae-jepsen",
+"s"
+],
+[
+"dua-lipa",
+"s"
+],
+[
+"ariana-grande",
+"s"
+]
+],
+"begin": 1998,
+"type": "Person",
+"mbid": "158778fe-55c1-4dd5-8a3a-9d1b968a5e52"
+},
+{
+"id": "superbus",
+"name": "Superbus",
+"country": "FR",
+"g": "fx",
+"albums": [
+{
+"t": "Aéromusical",
+"y": 2002
+},
+{
+"t": "Pop'n'Gum",
+"y": 2004
+},
+{
+"t": "Wow",
+"y": 2006
+},
+{
+"t": "Lova Lova",
+"y": 2009
+}
+],
+"subs": [
+"rock-francais"
+],
+"sim": [
+[
+"telephone",
+"s"
+],
+[
+"noir-desir",
+"s"
+],
+[
+"alain-bashung",
+"s"
+],
+[
+"indochine",
+"s"
+],
+[
+"trust",
+"s"
+],
+[
+"les-thugs",
+"s"
+],
+[
+"berurier-noir",
+"s"
+],
+[
+"louise-attaque",
+"s"
+],
+[
+"mano-negra",
+"s"
+],
+[
+"les-negresses-vertes",
+"s"
+]
+],
+"begin": 1999,
+"type": "Group",
+"mbid": "2be7b462-382f-4dd4-a635-99c4801dcd39"
+},
+{
+"id": "stupeflip",
+"name": "Stupeflip",
+"country": "FR",
+"g": "",
+"albums": [
+{
+"t": "Stupeflip",
+"y": 2003
+},
+{
+"t": "Stup Religion",
+"y": 2005
+},
+{
+"t": "The Hypnoflip Invasion",
+"y": 2011
+},
+{
+"t": "Stup Virus",
+"y": 2017
+}
+],
+"subs": [
+"rap-francais-2000-2025"
+],
+"sim": [
+[
+"booba",
+"s"
+],
+[
+"diam-s",
+"s"
+],
+[
+"pnl",
+"s"
+],
+[
+"nekfeu",
+"s"
+],
+[
+"orelsan",
+"s"
+],
+[
+"damso",
+"s"
+],
+[
+"kaaris",
+"s"
+],
+[
+"sch",
+"s"
+],
+[
+"jul",
+"s"
+],
+[
+"keny-arkana",
+"s"
+]
+],
+"begin": 2000,
+"type": "Group",
+"mbid": "754abc13-d242-4585-8276-2c8c45aa37cf"
+},
+{
+"id": "die-antwoord",
+"name": "Die Antwoord",
+"country": "ZA",
+"g": "fx",
+"albums": [
+{
+"t": "$O$",
+"y": 2009
+},
+{
+"t": "Ten$Ion",
+"y": 2012
+},
+{
+"t": "Donker Mag",
+"y": 2014
+}
+],
+"subs": [
+"rap-alternatif-contemporain"
+],
+"sim": [
+[
+"little-simz",
+"s"
+],
+[
+"noname",
+"s"
+],
+[
+"tierra-whack",
+"s"
+],
+[
+"rapsody",
+"s"
+],
+[
+"doechii",
+"s"
+],
+[
+"jpegmafia",
+"s"
+],
+[
+"earl-sweatshirt",
+"s"
+],
+[
+"danny-brown",
+"s"
+],
+[
+"tyler-the-creator",
+"s"
+],
+[
+"denzel-curry",
+"s"
+]
+],
+"begin": 2008,
+"type": "Group",
+"mbid": "7e07ffb5-c0f6-4891-a74d-a5e12a247785"
 }
 ],
 "countries": {
@@ -216851,13 +217501,13 @@
 "ZM": "Zambie"
 },
 "stats": {
-"artists": 3038,
+"artists": 3047,
 "subgenres": 254,
 "families": 18,
-"albums": 5664,
-"women": 1001,
+"albums": 5693,
+"women": 1004,
 "countries": 78,
-"mb": 2985,
+"mb": 2994,
 "verifiedAlbums": 1725
 }
 }

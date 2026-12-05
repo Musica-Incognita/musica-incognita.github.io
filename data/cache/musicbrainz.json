@@ -36536,5 +36536,86 @@
 "begin": 1993,
 "albums": {},
 "top": []
+},
+"gorgoroth": {
+"mbid": "a1d69fd9-0096-4a60-b277-de34e5a77fca",
+"country": "NO",
+"gender": null,
+"type": "Group",
+"begin": 1992,
+"albums": {},
+"top": []
+},
+"ulver": {
+"mbid": "7d209631-ccb8-4a87-8516-64abe4c22dba",
+"country": "NO",
+"gender": null,
+"type": "Group",
+"begin": 1992,
+"albums": {},
+"top": []
+},
+"yob": {
+"mbid": "58b40a9c-e4f6-4369-826d-1e037619c0c0",
+"country": null,
+"gender": null,
+"type": null,
+"begin": null,
+"albums": {},
+"top": []
+},
+"angine-de-poitrine": {
+"mbid": "5fd29907-c3c5-4b1d-a799-7cf9bbd288fc",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 2023,
+"albums": {},
+"top": []
+},
+"mk-gee": {
+"mbid": "262cf0ce-2af2-4686-a8cc-d6b33e97336d",
+"country": null,
+"gender": "male",
+"type": "Person",
+"begin": 1997,
+"albums": {},
+"top": []
+},
+"king-princess": {
+"mbid": "158778fe-55c1-4dd5-8a3a-9d1b968a5e52",
+"country": "US",
+"gender": "non-binary",
+"type": "Person",
+"begin": 1998,
+"albums": {},
+"top": []
+},
+"superbus": {
+"mbid": "2be7b462-382f-4dd4-a635-99c4801dcd39",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1999,
+"albums": {},
+"top": []
+},
+"stupeflip": {
+"mbid": "754abc13-d242-4585-8276-2c8c45aa37cf",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 2000,
+"albums": {},
+"top": []
+},
+"die-antwoord": {
+"mbid": "7e07ffb5-c0f6-4891-a74d-a5e12a247785",
+"country": "ZA",
+"gender": null,
+"type": "Group",
+"begin": 2008,
+"albums": {},
+"top": []
 }
 }

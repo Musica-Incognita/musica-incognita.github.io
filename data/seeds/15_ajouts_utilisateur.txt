@@ -1,0 +1,38 @@
+# Ajouts demandés : artistes absents de la base.
+
+# FAMILY Metal
+## Black metal
+Gorgoroth | NO | | Under the Sign of Hell (1997); Pentagram (1994); Ad Majorem Sathanas Gloriam (2006) > Mayhem, Darkthrone, Emperor
+Ulver | NO | | Bergtatt – Et eeventyr i 5 capitler (1995); Nattens madrigal (1997); Perdition City (2000); Shadows of the Sun (2007); The Assassination of Julius Caesar (2017) > Emperor, Darkthrone
+## Doom metal
+YOB | US | | Clearing the Path to Ascend (2014); The Great Cessation (2009); Our Raw Heart (2018) > Neurosis, Sleep
+
+# FAMILY Électronique
+## Trip-hop
+@Ulver : Perdition City
+
+# FAMILY Rock
+## Math rock
+Angine de Poitrine | CA | | Vol. I (2024); Vol. II (2026)
+## Indie rock contemporain
+Mk.gee | US | | Two Star & the Dream Police (2024); A Museum of Contradiction (2020) > Bon Iver
+
+# FAMILY Soul, R&B & funk
+## R&B alternatif
+@Mk.gee
+
+# FAMILY Pop
+## Pop 2000-2025
+King Princess | US | f | Cheap Queen (2019); Hold On Baby (2022); Girl Violence (2025)
+
+# FAMILY Chanson & pop francophone
+## Rock français
+Superbus | FR | fx | Aéromusical (2002); Pop'n'Gum (2004); Wow (2006); Lova Lova (2009)
+
+# FAMILY Rap francophone
+## Rap français 2000-2025
+Stupeflip | FR | | Stupeflip (2003); Stup Religion (2005); The Hypnoflip Invasion (2011); Stup Virus (2017)
+
+# FAMILY Hip-hop
+## Rap alternatif contemporain
+Die Antwoord | ZA | fx | $O$ (2009); Ten$Ion (2012); Donker Mag (2014)

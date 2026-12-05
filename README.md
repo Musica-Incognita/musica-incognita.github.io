@@ -48,7 +48,7 @@ de sites tiers. `scripts/canon.py` les télécharge de nouveau si besoin.
 | Source | Rôle |
 |---|---|
 | Sélection éditoriale (`data/seeds/*.txt`) | Sous-genres, artistes, albums d'entrée, liens entre artistes, pays, composition |
-| [MusicBrainz](https://musicbrainz.org) (CC0) | Identification des artistes, existence et année des albums, contrôle du pays et du genre, date « Actif depuis » |
+| [MusicBrainz](https://musicbrainz.org) (CC0) | Identification des artistes, existence et année des albums, contrôle du pays et du genre, date « Actif depuis » (groupes) ou de naissance (artistes solo) |
 | [ListenBrainz](https://listenbrainz.org) | Popularité, albums les plus écoutés, artistes similaires (nécessite `LISTENBRAINZ_TOKEN`) |
 | Rolling Stone 500 (2020), 2000s (2011), XXIe siècle (2025) | Positions des albums : badges ★ et classement agrégé |
 | Pitchfork : années 60, 70, 80, 90, 2000, 2010 | Idem |

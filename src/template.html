@@ -508,7 +508,7 @@ function artistPage(id) {
    <tr><th>${T('Origine', 'Origin')}</th><td>${esc(country(a.country))}</td></tr>
    ${a.type ? `<tr><th>Type</th><td>${a.type === 'Person' ? T('Artiste solo', 'Solo artist') : a.type === 'Group' ? T('Groupe', 'Band') : a.type === 'Choir' ? T('Chœur', 'Choir') : esc(a.type)}</td></tr>` : ''}
    <tr><th>Composition</th><td>${sexSym(a)} ${sexTitle(a)}</td></tr>
-   ${a.begin ? `<tr><th>${T('Actif depuis', 'Active since')}</th><td>${a.begin}</td></tr>` : ''}
+   ${a.begin ? `<tr><th>${a.type === 'Person' ? T('Naissance', 'Born') : T('Actif depuis', 'Active since')}</th><td>${a.begin}</td></tr>` : ''}
    <tr><th>Genres</th><td>${a.subs.map(sLink).join('<br>')}</td></tr>
    <tr><th>${fams.length > 1 ? T('Familles', 'Families') : T('Famille', 'Family')}</th><td>${fams.map(x => `<a href="#/f/${x}">${esc(F[x].name)}</a>`).join(', ')}</td></tr>
    ${a.pop ? `<tr><th>${T('Auditeurs', 'Listeners')}</th><td>${fmtPop(a.pop)} <span class="meta">(ListenBrainz)</span></td></tr>` : ''}
