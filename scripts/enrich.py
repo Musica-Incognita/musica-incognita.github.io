@@ -42,7 +42,10 @@ def get(url, kind="mb", data=None, tries=5):
         except urllib.error.HTTPError as e:
             if e.code in (429, 503, 502, 504):
                 time.sleep(3 * (i + 1)); continue
-            if e.code in (400, 404):
+            if e.code in (401, 403) and i < 2:
+                time.sleep(5); continue
+            if e.code in (400, 401, 403, 404, 500):
+                print(f"\n  HTTP {e.code} ignoré : {url[:120]}", flush=True)
                 return None
             raise
         except (urllib.error.URLError, TimeoutError, ConnectionError):

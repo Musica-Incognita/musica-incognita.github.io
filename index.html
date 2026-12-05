@@ -96,7 +96,7 @@ const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const flag = c => c && c.length === 2 && /^[A-Z]{2}$/.test(c) && c !== 'XW' ? String.fromCodePoint(...[...c].map(x => 127397 + x.charCodeAt(0))) : '';
 const country = c => DB.countries[c] || c;
 const firstYear = a => Math.min(...a.albums.map(x => x.y || 9999).concat([a.begin || 9999]));
-DB.artists.forEach(a => { const y = firstYear(a); a.dec = y < 9999 ? Math.floor(y / 10) * 10 : null; a.fam = [...new Set(a.subs.map(s => S[s].family))]; });
+DB.artists.forEach((a, i) => { a.order = i; const y = firstYear(a); a.dec = y < 9999 ? Math.floor(y / 10) * 10 : null; a.fam = [...new Set(a.subs.map(s => S[s].family))]; });
 
 // ---------- filtres ----------
 const st = { fam: '', country: '', fem: '', dec: '' };
@@ -183,11 +183,30 @@ function results() {
    ${order.map(s => `<h3><a href="#/g/${s.id}">${esc(s.name)}</a> <span style="text-transform:none;letter-spacing:0">· ${esc(F[s.family].name)}</span></h3>
      <div class="grid">${S[s.id].artists.filter(id => bySub[s.id].includes(A[id])).map(id => card(A[id], s.id)).join('')}</div>`).join('')}`;
 }
+function famCard(a, sid) {
+  const al = pickOf(a, sid);
+  return `<a class="card" href="#/a/${a.id}"><b>${esc(a.name)}${a.g ? ' <span class="fem">♀</span>' : ''}</b>
+    <small>${esc(S[sid].name)} · ${esc(country(a.country))}</small>
+    ${al ? `<small>▶ ${esc(al.t)} (${al.y || '?'})${al.c ? ' <span style="color:var(--acc)">★</span>' : ''}</small>` : ''}</a>`;
+}
 function famPage(id) {
   const f = F[id]; if (!f) return notFound();
+  // artistes de toute la famille, classés par popularité (ListenBrainz), sinon par rang éditorial dans leur scène
+  const pos = {};
+  f.subs.forEach(sid => S[sid].artists.forEach((x, i) => { if (!(x in pos) || i < pos[x].i) pos[x] = { i, sid }; }));
+  const top = Object.keys(pos).map(x => A[x]).filter(a => pass(a))
+    .sort((a, b) => (b.pop || 0) - (a.pop || 0) || pos[a.id].i - pos[b.id].i || a.order - b.order).slice(0, 24);
+  const albs = [];
+  Object.keys(pos).map(x => A[x]).filter(a => pass(a)).forEach(a => a.albums.forEach(x => { if (x.c) albs.push({ a, x, n: x.c.length, best: Math.min(...x.c.map(c => +c.split('#')[1] || 999)) }); }));
+  albs.sort((p, q) => q.n - p.n || p.best - q.best);
   return `<div class="crumb"><a href="#/">Accueil</a></div><h2>${esc(f.name)}</h2>
-   <p class="meta">${f.subs.length} sous-genres</p>
-   <div class="subgrid" style="margin-top:16px">${f.subs.map(sid => { const s = S[sid]; const ar = s.artists.map(x => A[x]).filter(a => pass(a));
+   <p class="meta">${f.subs.length} sous-genres · ${Object.keys(pos).length} artistes</p>
+   <h3>Les plus populaires, tous sous-genres confondus</h3>
+   <div class="grid">${top.map(a => famCard(a, pos[a.id].sid)).join('') || '<p class="empty">Aucun artiste avec ces filtres.</p>'}</div>
+   ${albs.length ? `<h3>Les albums les plus cités par la critique <span style="text-transform:none;letter-spacing:0;font-weight:400">· Rolling Stone 500, Pitchfork</span></h3>
+   <ol class="albums">${albs.slice(0, 10).map(o => `<li><div><span class="t">${esc(o.x.t)}</span> <span class="meta">(${o.x.y})</span>${o.x.c.map(c => `<span class="tag c">${esc(c)}</span>`).join('')}<br><span class="meta">${aLink(o.a)} · ${esc(S[pos[o.a.id].sid].name)}</span></div></li>`).join('')}</ol>` : ''}
+   <h3>Tous les sous-genres</h3>
+   <div class="subgrid">${f.subs.map(sid => { const s = S[sid]; const ar = s.artists.map(x => A[x]).filter(a => pass(a));
      return `<div class="sub"><h4><a href="#/g/${s.id}">${esc(s.name)}</a></h4><span class="meta" style="font-size:12px">${esc(s.era)}</span><p>${esc(s.desc)}</p>
      <div class="who">${ar.slice(0, 5).map(a => aLink(a)).join(', ') || '<span class="meta">aucun artiste avec ces filtres</span>'}${ar.length > 5 ? ' <span class="meta">+' + (ar.length - 5) + '</span>' : ''}</div></div>`; }).join('')}</div>`;
 }
