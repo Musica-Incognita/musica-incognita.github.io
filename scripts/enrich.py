@@ -20,7 +20,7 @@ import build  # noqa: E402
 ROOT = build.ROOT
 RAW = ROOT / "data" / "cache" / "raw"
 RAW.mkdir(parents=True, exist_ok=True)
-UA = "WikiZic/0.1 (personal, non-commercial music discovery project)"
+UA = "MusicaIncognita/0.1 (personal, non-commercial music discovery project)"
 LB_TOKEN = os.environ.get("LISTENBRAINZ_TOKEN", "").strip()  # jeton personnel : https://listenbrainz.org/settings/
 LB_SIM_ALGO = "session_based_days_7500_session_300_contribution_5_threshold_10_limit_100_filter_True_skip_30"
 norm = build.norm

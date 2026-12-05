@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>WikiZic</title>
+<title>Musica Incognita</title>
 <style>
 :root{--bg:#fff;--page:#f6f6f6;--fg:#202122;--mut:#54595d;--line:#a2a9b1;--soft:#eaecf0;--box:#f8f9fa;--link:#0645ad;--acc:#0645ad;--f:#8a3fa0;--serif:"Linux Libertine","Georgia","Times",serif}
 *{box-sizing:border-box}
@@ -141,7 +141,7 @@ ul.inl small{color:var(--mut)}
 </head>
 <body>
 <header>
-  <h1><a href="#/">WikiZic</a><small>l’encyclopédie des scènes</small></h1>
+  <h1><a href="#/">Musica Incognita</a><small>découvrir un style en 3 albums</small></h1>
   <div class="searchwrap"><input id="q" placeholder="Chercher un artiste, un album, un sous-genre…" autocomplete="off"><div id="sugg"></div></div>
   <button class="btn" id="rnd" title="Un artiste au hasard dans toute la base">Au hasard</button>
   <button class="btn mob" id="menu" aria-controls="side">Filtres</button>
@@ -275,7 +275,7 @@ function artistTable(list, sub, col) {
 function home() {
   if (anyFilter()) return results();
   const s = DB.stats;
-  return `<h2>Bienvenue sur WikiZic</h2>
+  return `<h2>Bienvenue sur Musica Incognita</h2>
   <p class="lead">Une encyclopédie de poche pour découvrir des scènes musicales : <b>${s.artists}</b> artistes, <b>${s.albums}</b> albums conseillés,
   <b>${s.subgenres}</b> sous-genres répartis en ${s.families} familles, ${s.countries} pays — dont ${s.women} artistes femmes ou groupes avec au moins une femme. Symboles : <span class="sx s-f">♀</span> féminin, <span class="sx s-x">♀♂</span> mixte, <span class="sx s-m">♂</span> masculin, <span class="sx s-n">⚲</span> non binaire.</p>
   <p class="lead">Ouvre une famille pour voir ses artistes les plus populaires, un sous-genre pour ses incontournables, puis suis les liens d’artiste en artiste.

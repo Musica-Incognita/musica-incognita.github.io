@@ -1,4 +1,4 @@
-# WikiZic
+# Musica Incognita
 
 Une page web locale, unique et minimale, pour **explorer la musique par scènes** : pour chaque sous-genre précis
 (jungle, neurofunk, dub, city pop, spiritual jazz, coldwave…), les artistes incontournables ; pour chaque artiste,
