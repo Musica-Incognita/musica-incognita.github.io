@@ -497,7 +497,7 @@ function home() {
   <p class="legend">${T('Les filtres (pays, composition, album classé, décennie) s’appliquent partout.', 'Filters (country, composition, ranked album, decade) apply everywhere.')} <span class="star">★</span> ${T('album présent dans un classement de la critique', 'album in a critics’ ranking')} (Rolling Stone, Pitchfork, NME, Paste, Apple Music, Metal Hammer) ·
   ${['f', 'x', 'm', 'n'].map(k => `<span class="sx s-${k}"></span> ${sexName(k)}`).join(' · ')}</p>
   <h3>${T('Les familles', 'Families')}</h3>
-  <div class="cols">${DB.families.map(f => `<div class="portal" style="${famVars(HUE[f.id])}"><h4><a href="#/f/${f.id}">${esc(f.name)}<span>${f.subs.length} styles</span></a></h4>
+  <div class="cols">${DB.families.map(f => `<div class="portal" style="${famVars(HUE[f.id])}"><h4><a href="#/f/${f.id}">${esc(f.name)}<span>${f.subs.length} style${f.subs.length > 1 ? 's' : ''}</span></a></h4>
     <div class="clip">${inl(f.subs.map(id => `${sLink(id)} <small>${S[id].artists.length}</small>`))}</div></div>`).join('')}</div>`;
 }
 function results() {
