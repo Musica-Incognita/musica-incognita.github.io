@@ -25,6 +25,9 @@ Les polices (Archivo, Inter) viennent de Google Fonts ; hors ligne, la page s'af
   classements. Au-delà de 5, les mieux classés sont gardés ; un artiste qui a au moins 3 albums classés ne garde que
   ceux-là. Suivent les artistes proches (lien éditorial ou auditeurs communs) et ceux de la même scène.
 - **Classement agrégé** (`#/classements`) : voir plus bas.
+- **Langue** : anglais ou français (boutons EN / FR en haut). Au premier passage, la langue suit le navigateur
+  (français s'il le préfère, anglais sinon) ; le choix est ensuite mémorisé. `?lang=fr` ou `?lang=en` dans l'URL force une langue.
+  Noms d'artistes et titres d'albums ne sont pas traduits.
 
 ## Publier sur GitHub Pages
 
@@ -88,6 +91,9 @@ The Hold Steady | US | | * groupe
 - `@Artiste` ajoute un artiste déjà défini à un autre sous-genre ; `@Artiste : Album` précise l'album à y mettre en avant.
 - `data/overrides.json` (facultatif) corrige pays ou composition : `{"slug-artiste": {"country": "FR", "g": "f"}}`.
 - `data/chart-years.json` : années des albums classés que les sources ne donnent pas.
+- `data/i18n/en.json` : traduction anglaise des familles, sous-genres (nom et description), pays et noms de classements,
+  par identifiant. Un sous-genre ajouté sans traduction s'affiche en français et `build.py` le signale dans
+  `data/build-warnings.txt`.
 
 ### Reconstruire
 
@@ -115,5 +121,6 @@ scripts/build.py        seeds + caches -> data/db.json + index.html
 scripts/enrich.py       requêtes MusicBrainz / ListenBrainz
 scripts/canon.py        lecture des classements
 data/seeds/             sélection éditoriale
+data/i18n/en.json       traduction anglaise des données
 data/cache/             réponses MusicBrainz/ListenBrainz et entrées de classement
 ```

@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Site statique de découverte musicale (français). Voir README.md pour l'usage et le format des données.
+Site statique de découverte musicale, bilingue anglais / français. Voir README.md pour l'usage et le format des données.
 
 ## Pipeline
 
@@ -34,6 +34,11 @@ Site statique de découverte musicale (français). Voir README.md pour l'usage e
   Filtres dans la query string (`country`, `sex`, `dec`, `canon`).
 - Une teinte par famille (`HUE`, oklch) reprise sur ses pages ; mode sombre via `light-dark()`.
 - Icônes de composition en SVG (`ICO`), pas en caractères Unicode (alignement).
+- Bilingue : tout texte d'interface passe par `T('français', 'English')` ; les textes fixes du HTML portent
+  `data-en` / `data-en-placeholder` / `data-en-title`. Les données (familles, sous-genres, pays, classements) sont
+  traduites dans `data/i18n/en.json` ; `applyLang()` remplace `name`/`desc` en place, le français est gardé dans `.fr`.
+  Langue : `?lang=`, sinon `localStorage` (`mi-lang`), sinon navigateur, sinon anglais. Pas de rechargement au changement.
+  Tout nouveau texte ou sous-genre doit avoir sa version anglaise. Tester avec `--accept-lang=fr-FR` et `en-US`.
 - Vérifier visuellement avec Chromium headless :
   `chromium --headless=new --disable-gpu --no-sandbox --hide-scrollbars --virtual-time-budget=4000 --window-size=1400,900 --screenshot=out.png "file://$PWD/index.html#/a/the-beatles"`
   (largeur 400 pour le mobile, `--force-dark-mode` pour le thème sombre).
@@ -46,5 +51,5 @@ Site statique de découverte musicale (français). Voir README.md pour l'usage e
 
 ## Préférences de l'utilisateur
 
-- Interface et textes en français. Pas de notes ni d'explication de calcul sur la page du classement agrégé.
+- Interface bilingue, anglais par défaut ; seeds, code et commits en français. Pas de notes ni d'explication de calcul sur la page du classement agrégé.
 - Commits en français, un par changement, après reconstruction.

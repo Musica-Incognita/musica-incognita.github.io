@@ -532,8 +532,15 @@ def main():
     used = sorted({a["country"] for a in artists.values()})
     for c in used:
         if c not in COUNTRIES: warn(f"pays sans nom: {c}")
+    # traductions anglaises (familles, sous-genres, pays, noms des classements) : data/i18n/en.json
+    en = json.loads((ROOT / "data" / "i18n" / "en.json").read_text(encoding="utf-8"))
+    for s in subgenres:
+        if s["id"] not in en["subgenres"]: warn(f"sous-genre sans traduction anglaise: {s['id']}")
+    for f in families:
+        if f["id"] not in en["families"]: warn(f"famille sans traduction anglaise: {f['id']}")
     db = {
         "charts": charts,
+        "en": {k: {i: v for i, v in en[k].items() if k != "countries" or i in used} for k in ("families", "subgenres", "countries", "charts")},
         "families": families, "subgenres": subgenres, "artists": out_artists,
         "countries": {c: COUNTRIES.get(c, c) for c in used},
         "stats": {
