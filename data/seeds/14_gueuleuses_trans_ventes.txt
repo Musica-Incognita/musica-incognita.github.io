@@ -1,0 +1,128 @@
+# Ajouts : groupes metal / punk à chanteuses gueuleuses (répertoire gueuleuses.com), artistes trans et non binaires,
+# et artistes des meilleures ventes d'albums (Wikipédia) absents de la base.
+
+# FAMILY Metal
+## Nu metal & rap metal
+Kittie | CA | f | Spit (2000); Oracle (2001)
+Otep | US | fx | Sevas Tra (2002); The Ascension (2007)
+Eths | FR | fx | Soma (2004); Tératologie (2008)
+Flyleaf | US | fx | Flyleaf (2005)
+Infected Rain | MD | fx | Endorphin (2019); Ecdysis (2022)
+## Metalcore & mathcore
+Butcher Babies | US | fx | Goliath (2013); Take It Like a Man (2015)
+iwrestledabearonce | US | fx | It's All Happening (2009); Late for Nothing (2013)
+Rolo Tomassi | GB | fx | Time Will Die and Love Will Bury It (2018); Where Myth Becomes Memory (2022)
+Pupil Slicer | GB | fx | Mirrors (2021); Blossom (2023)
+SeeYouSpaceCowboy | US | fx | The Correlation Between Entrance and Exit Wounds (2019)
+Walls of Jericho | US | fx | With Devils Amongst Us All (2006)
+Despised Icon | CA | fx | Consumed by Your Poison (2002); The Ills of Modern Man (2007)
+PassCode | JP | f | Zenith (2017)
+## Death metal
+Venom Prison | GB | fx | Animus (2016); Samsara (2019)
+Landmine Marathon | US | fx | Rusted Eyes Awake (2008)
+Vastum | US | fx | Hole Below (2015)
+Cerebral Bore | GB | fx | Maniacal Miscreation (2011)
+## Death metal mélodique
+The Agonist | CA | fx | Lullabies for the Dormant Mind (2009); Prisoners (2012)
+Light This City | US | fx | Remains of the Gods (2005)
+## Black metal
+Darkspace | CH | fx | Dark Space III (2008)
+Cadaveria | IT | fx | The Shadows' Madame (2002)
+Opera IX | IT | fx | The Call of the Wood (1995)
+Ludicra | US | fx | The Tenant (2010)
+Gallhammer | JP | f | Ill Innocence (2007)
+Sigh | JP | fx | Imaginary Sonicscape (2001); Scenes from Hell (2010)
+Hulder | US | f | Godslastering: Hymns of a Forlorn Peasantry (2021)
+## Blackgaze & post-black metal
+Sylvaine | NO | f | Atoms Aligned, Coming Undone (2018); Nova (2022)
+## Doom metal
+Thorr's Hammer | NO | fx | Dommedagsnatt (1996)
+## Sludge metal
+Mares of Thrace | CA | f | The Pilgrimage (2012)
+Rwake | US | fx | Voices of Omens (2007)
+## Post-metal
+Obscure Sphinx | PL | fx | Void Mother (2013)
+Svalbard | GB | fx | When I Die, Will I Get Better? (2020)
+## Thrash metal
+Nervosa | BR | f | Agony (2016); Perpetual Chaos (2021)
+## Grindcore
+Fuck the Facts | CA | fx | Disgorge Mexico (2008)
+Grindmother | CA | fx | Age of Enslavement (2016)
+## Metal symphonique & gothique
+Seven Spires | US | fx | Emerald Seas (2020)
+## Viking & folk metal
+Arkona | RU | fx | Goi, Rode, Goi! (2009); Slovo (2011)
+## Metal industriel
+Poppy | US | f | I Disagree (2020); Negative Spaces (2024)
+
+# FAMILY Rock
+## Hardcore punk
+Scowl | US | fx | How Flowers Grow (2021)
+Gouge Away | US | fx | Burnt Sugar (2018)
+The Armed | US | fx | Ultrapop (2021)
+## Punk rock
+The Distillers | US | fx | Sing Sing Death House (2002); Coral Fang (2003)
+Mannequin Pussy | US | fx | Patience (2019); I Got Heaven (2024)
+Against Me! | US | fx | Reinventing Axl Rose (2002); New Wave (2007); Transgender Dysphoria Blues (2014)
+## Pop punk & emo pop
+The Muffs | US | fx | The Muffs (1993); Blonder and Blonder (1995)
+## Post-hardcore
+Circle Takes the Square | US | fx | As the Roots Undo (2004)
+Petrol Girls | GB | fx | Talk of Violence (2016); Baby (2022)
+## Rock expérimental & avant-rock
+Stolen Babies | US | fx | There Be Squabbles Ahead (2006)
+## Indie rock contemporain
+Ezra Furman | US | f | Perpetual Motion People (2015); Transangelic Exodus (2018); All of Us Flames (2022)
+Tash Sultana | AU | nb | Flow State (2018); Terra Firma (2021)
+G Flip | AU | nb | About Us (2019); Drummer (2023)
+## Classic rock américain
+Boston | US |  | Boston (1976); Don't Look Back (1978)
+## Rock de stade (80s-2000s)
+Journey | US |  | Escape (1981); Frontiers (1983)
+Meat Loaf | US |  | Bat Out of Hell (1977)
+## Rock alternatif 90s
+Hootie & the Blowfish | US |  | Cracked Rear View (1994)
+
+# FAMILY Électronique
+## EBM & électro-indus
+Youth Code | US | fx | Youth Code (2013); A Place to Stand (2016)
+## IDM
+Fire-Toolz | US | f | Rainbow Bridge (2020); Eternal Home (2021)
+## Deep house
+Octo Octa | US | f | Where Are We Going? (2017); Resonant Body (2019)
+## Hyperpop & PC Music
+Black Dresses | CA | f | Wasteisolation (2018); Peaceful as Hell (2020)
+
+# FAMILY Classique moderne, expérimental & BO
+## Musique bruitiste (noise & power electronics)
+Lingua Ignota | US | f | Caligula (2019); Sinner Get Ready (2021)
+## Musique de film
+James Horner | US |  | Titanic (1997); Braveheart (1995)
+## Néo-classique & modern classical
+Andrea Bocelli | IT |  | Romanza (1997); Sogno (1999)
+
+# FAMILY Pop
+## Pop 2000-2025
+Sam Smith | GB | nb | In the Lonely Hour (2014); The Thrill of It All (2017); Gloria (2023)
+Kim Petras | DE | f | Clarity (2019); Feed the Beast (2023)
+Backstreet Boys | US |  | Backstreet's Back (1997); Millennium (1999)
+## Art pop
+Planningtorock | GB | nb | W (2011); All Love's Legal (2014); Powerhouse (2018)
+## Pop expérimentale & indie pop 2000s
+Shamir | US | nb | Ratchet (2015); Heterosexuality (2022)
+## Pop 80s
+Lionel Richie | US |  | Lionel Richie (1982); Can't Slow Down (1983)
+
+# FAMILY Hip-hop
+## Rap alternatif contemporain
+Mykki Blanco | US | nb | Mykki (2016); Broken Hearts & Beauty Sleep (2021)
+
+# FAMILY Soul, R&B & funk
+## R&B alternatif
+Dua Saleh | US | nb | I Should Call Them (2024)
+## Soul des origines
+Jackie Shane | US | f | Jackie Shane Live (1967)
+
+# FAMILY Country & folk
+## Indie folk
+Anjimile | US | nb | Giver Taker (2020); The King (2023)

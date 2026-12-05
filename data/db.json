@@ -96,6 +96,12 @@
 "name": "Metal Hammer, The 50 Best Metal Albums of the 2010s (vote des lecteurs)",
 "short": "Metal Hammer 2010s",
 "n": 50
+},
+{
+"id": "Ventes",
+"name": "Wikipédia, List of best-selling albums (ventes mondiales, ordre de la liste)",
+"short": "Meilleures ventes",
+"n": 79
 }
 ],
 "albums": [
@@ -148,6 +154,10 @@
 [
 "Pitchfork 60s",
 16
+],
+[
+"Ventes",
+31
 ],
 [
 "NME 500",
@@ -314,6 +324,10 @@
 11
 ],
 [
+"Ventes",
+22
+],
+[
 "Paste 300",
 65
 ]
@@ -430,6 +444,10 @@
 19
 ],
 [
+"Ventes",
+46
+],
+[
 "NME 500",
 91
 ]
@@ -466,6 +484,10 @@
 [
 "Paste 300",
 36
+],
+[
+"Ventes",
+78
 ]
 ],
 "a": "amy-winehouse",
@@ -480,6 +502,10 @@
 [
 "RS500",
 7
+],
+[
+"Ventes",
+8
 ],
 [
 "Apple 100",
@@ -686,6 +712,10 @@
 [
 "Paste 300",
 28
+],
+[
+"Ventes",
+72
 ],
 [
 "NME 500",
@@ -1206,6 +1236,10 @@
 28
 ],
 [
+"Ventes",
+30
+],
+[
 "NME 500",
 87
 ]
@@ -1260,6 +1294,10 @@
 [
 "Apple 100",
 38
+],
+[
+"Ventes",
+47
 ],
 [
 "NME 500",
@@ -1490,6 +1528,10 @@
 "ar": "Alanis Morissette",
 "ranks": [
 [
+"Ventes",
+13
+],
+[
 "Apple 100",
 31
 ],
@@ -1621,6 +1663,10 @@
 "t": "Thriller",
 "ar": "Michael Jackson",
 "ranks": [
+[
+"Ventes",
+1
+],
 [
 "Apple 100",
 2
@@ -2844,6 +2890,10 @@
 "ar": "Pink Floyd",
 "ranks": [
 [
+"Ventes",
+29
+],
+[
 "Pitchfork 70s",
 32
 ],
@@ -3049,6 +3099,10 @@
 "t": "The Dark Side of the Moon",
 "ar": "Pink Floyd",
 "ranks": [
+[
+"Ventes",
+4
+],
 [
 "Apple 100",
 28
@@ -3780,6 +3834,10 @@
 58
 ],
 [
+"Ventes",
+59
+],
+[
 "NME 500",
 67
 ],
@@ -3824,6 +3882,10 @@
 25
 ],
 [
+"Ventes",
+43
+],
+[
 "RS 21e",
 44
 ],
@@ -3862,6 +3924,10 @@
 7
 ],
 [
+"Ventes",
+11
+],
+[
 "RS500",
 58
 ],
@@ -3894,6 +3960,10 @@
 [
 "Paste 300",
 66
+],
+[
+"Ventes",
+74
 ],
 [
 "NME 500",
@@ -4670,6 +4740,10 @@
 "ar": "Eagles",
 "ranks": [
 [
+"Ventes",
+6
+],
+[
 "Apple 100",
 99
 ],
@@ -4998,6 +5072,10 @@
 22
 ],
 [
+"Ventes",
+56
+],
+[
 "RS 21e",
 68
 ],
@@ -5015,6 +5093,10 @@
 "t": "Appetite for Destruction",
 "ar": "Guns N' Roses",
 "ranks": [
+[
+"Ventes",
+23
+],
 [
 "Apple 100",
 52
@@ -5844,6 +5926,10 @@
 "ar": "George Michael",
 "ranks": [
 [
+"Ventes",
+49
+],
+[
 "Pitchfork 80s",
 91
 ],
@@ -5865,6 +5951,10 @@
 "t": "Back in Black",
 "ar": "AC/DC",
 "ranks": [
+[
+"Ventes",
+2
+],
 [
 "RS500",
 84
@@ -6449,6 +6539,10 @@
 "t": "The Score",
 "ar": "Fugees",
 "ranks": [
+[
+"Ventes",
+60
+],
 [
 "RS Hip-hop",
 70
@@ -7702,6 +7796,10 @@
 36
 ],
 [
+"Ventes",
+77
+],
+[
 "RS500",
 264
 ]
@@ -8045,6 +8143,10 @@
 "t": "Bad",
 "ar": "Michael Jackson",
 "ranks": [
+[
+"Ventes",
+12
+],
 [
 "Pitchfork 80s",
 72
@@ -9020,6 +9122,10 @@
 "ar": "U2",
 "ranks": [
 [
+"Ventes",
+45
+],
+[
 "Pitchfork 80s",
 47
 ],
@@ -9273,6 +9379,10 @@
 "t": "Whitney Houston",
 "ar": "Whitney Houston",
 "ranks": [
+[
+"Ventes",
+41
+],
 [
 "Pitchfork 80s",
 117
@@ -9938,6 +10048,10 @@
 "ar": "Metallica",
 "ranks": [
 [
+"Ventes",
+19
+],
+[
 "RS Metal",
 25
 ],
@@ -10450,6 +10564,10 @@
 "ar": "Bruce Springsteen",
 "ranks": [
 [
+"Ventes",
+24
+],
+[
 "Pitchfork 80s",
 56
 ],
@@ -10662,6 +10780,10 @@
 "ar": "Simon & Garfunkel",
 "ranks": [
 [
+"Ventes",
+50
+],
+[
 "Paste 300",
 101
 ],
@@ -10773,6 +10895,10 @@
 "t": "Dookie",
 "ar": "Green Day",
 "ranks": [
+[
+"Ventes",
+63
+],
 [
 "NME 500",
 75
@@ -13671,7 +13797,8 @@
 "neil-young",
 "the-band",
 "stevie-nicks",
-"pat-benatar"
+"pat-benatar",
+"boston"
 ]
 },
 {
@@ -13794,7 +13921,8 @@
 "deerhoof",
 "glenn-branca",
 "jim-orourke",
-"yoko-ono"
+"yoko-ono",
+"stolen-babies"
 ]
 },
 {
@@ -13821,7 +13949,10 @@
 "the-jam",
 "the-stranglers",
 "wipers",
-"turbonegro"
+"turbonegro",
+"the-distillers",
+"mannequin-pussy",
+"against-me"
 ]
 },
 {
@@ -13844,7 +13975,10 @@
 "turnstile",
 "cancer-bats",
 "gallows",
-"kvelertak"
+"kvelertak",
+"scowl",
+"gouge-away",
+"the-armed"
 ]
 },
 {
@@ -13878,7 +14012,8 @@
 "fall-out-boy",
 "jimmy-eat-world",
 "weezer",
-"joyce-manor"
+"joyce-manor",
+"the-muffs"
 ]
 },
 {
@@ -14083,7 +14218,8 @@
 "eels",
 "frank-black",
 "lemonheads",
-"sugar"
+"sugar",
+"hootie-the-blowfish"
 ]
 },
 {
@@ -14387,7 +14523,10 @@
 "the-war-on-drugs",
 "titus-andronicus",
 "wild-beasts",
-"wu-lyf"
+"wu-lyf",
+"ezra-furman",
+"tash-sultana",
+"g-flip"
 ]
 },
 {
@@ -14468,7 +14607,9 @@
 "and-you-will-know-us-by-the-trail-of-dead",
 "jawbox",
 "pierce-the-veil",
-"letlive"
+"letlive",
+"circle-takes-the-square",
+"petrol-girls"
 ]
 },
 {
@@ -14552,7 +14693,8 @@
 "municipal-waste",
 "pantera",
 "power-trip",
-"voivod"
+"voivod",
+"nervosa"
 ]
 },
 {
@@ -14576,7 +14718,11 @@
 "nile",
 "portal",
 "akercocke",
-"rivers-of-nihil"
+"rivers-of-nihil",
+"venom-prison",
+"landmine-marathon",
+"vastum",
+"cerebral-bore"
 ]
 },
 {
@@ -14599,7 +14745,14 @@
 "behemoth",
 "dimmu-borgir",
 "venom",
-"watain"
+"watain",
+"darkspace",
+"cadaveria",
+"opera-ix",
+"ludicra",
+"gallhammer",
+"sigh",
+"hulder"
 ]
 },
 {
@@ -14615,7 +14768,8 @@
 "agalloch",
 "myrkur",
 "lantlos",
-"liturgy"
+"liturgy",
+"sylvaine"
 ]
 },
 {
@@ -14636,7 +14790,8 @@
 "pallbearer",
 "sleep",
 "jex-thoth",
-"messa"
+"messa",
+"thorr-s-hammer"
 ]
 },
 {
@@ -14654,7 +14809,9 @@
 "kylesa",
 "acid-bath",
 "neurosis",
-"thou"
+"thou",
+"mares-of-thrace",
+"rwake"
 ]
 },
 {
@@ -14673,7 +14830,9 @@
 "jesu",
 "chelsea-wolfe",
 "oathbreaker",
-"year-of-no-light"
+"year-of-no-light",
+"obscure-sphinx",
+"svalbard"
 ]
 },
 {
@@ -14704,7 +14863,15 @@
 "parkway-drive",
 "suicide-silence",
 "trivium",
-"while-she-sleeps"
+"while-she-sleeps",
+"butcher-babies",
+"iwrestledabearonce",
+"rolo-tomassi",
+"pupil-slicer",
+"seeyouspacecowboy",
+"walls-of-jericho",
+"despised-icon",
+"passcode"
 ]
 },
 {
@@ -14727,7 +14894,12 @@
 "disturbed",
 "faith-no-more",
 "five-finger-death-punch",
-"papa-roach"
+"papa-roach",
+"kittie",
+"otep",
+"eths",
+"flyleaf",
+"infected-rain"
 ]
 },
 {
@@ -14748,7 +14920,8 @@
 "3teeth",
 "life-of-agony",
 "strapping-young-lad",
-"white-zombie"
+"white-zombie",
+"poppy"
 ]
 },
 {
@@ -14788,7 +14961,8 @@
 "anathema",
 "babymetal",
 "cradle-of-filth",
-"him"
+"him",
+"seven-spires"
 ]
 },
 {
@@ -14832,7 +15006,9 @@
 "nasum",
 "agoraphobic-nosebleed",
 "naked-city",
-"trap-them"
+"trap-them",
+"fuck-the-facts",
+"grindmother"
 ]
 },
 {
@@ -14954,7 +15130,8 @@
 "skinny-puppy",
 "front-line-assembly",
 "die-krupps",
-"laibach"
+"laibach",
+"youth-code"
 ]
 },
 {
@@ -15154,7 +15331,8 @@
 "peggy-gou",
 "kaytranada",
 "dj-koze",
-"folamour"
+"folamour",
+"octo-octa"
 ]
 },
 {
@@ -15384,7 +15562,8 @@
 "max-tundra",
 "mouse-on-mars",
 "oval",
-"skee-mask"
+"skee-mask",
+"fire-toolz"
 ]
 },
 {
@@ -15538,7 +15717,8 @@
 "hannah-diamond",
 "dorian-electra",
 "danny-l-harle",
-"ecco2k"
+"ecco2k",
+"black-dresses"
 ]
 },
 {
@@ -16176,7 +16356,8 @@
 "sampa-the-great",
 "leikeli47",
 "ratking",
-"saba"
+"saba",
+"mykki-blanco"
 ]
 },
 {
@@ -16252,7 +16433,8 @@
 "mahalia-jackson",
 "the-staple-singers",
 "ike-tina-turner",
-"the-impressions"
+"the-impressions",
+"jackie-shane"
 ]
 },
 {
@@ -16474,7 +16656,8 @@
 "jai-paul",
 "jazmine-sullivan",
 "khalid",
-"tirzah"
+"tirzah",
+"dua-saleh"
 ]
 },
 {
@@ -17064,7 +17247,8 @@
 "mount-eerie",
 "okkervil-river",
 "the-decemberists",
-"the-mountain-goats"
+"the-mountain-goats",
+"anjimile"
 ]
 },
 {
@@ -17111,7 +17295,8 @@
 "kylie-minogue",
 "belinda-carlisle",
 "phil-collins",
-"deulgukhwa"
+"deulgukhwa",
+"lionel-richie"
 ]
 },
 {
@@ -17142,7 +17327,8 @@
 "kae-tempest",
 "perfume-genius",
 "anohni",
-"u-s-girls"
+"u-s-girls",
+"planningtorock"
 ],
 "picks": {
 "david-bowie": 2
@@ -17183,7 +17369,8 @@
 "the-go-team",
 "the-notwist",
 "the-postal-service",
-"the-tough-alliance"
+"the-tough-alliance",
+"shamir"
 ]
 },
 {
@@ -17226,7 +17413,10 @@
 "p-nk",
 "sky-ferreira",
 "the-1975",
-"lil-nas-x"
+"lil-nas-x",
+"sam-smith",
+"kim-petras",
+"backstreet-boys"
 ]
 },
 {
@@ -18292,7 +18482,8 @@
 "rachel-grimes",
 "caroline-shaw",
 "agnes-obel",
-"hauschka"
+"hauschka",
+"andrea-bocelli"
 ]
 },
 {
@@ -18340,7 +18531,8 @@
 "pharmakon",
 "puce-mary",
 "wolf-eyes",
-"the-haters"
+"the-haters",
+"lingua-ignota"
 ]
 },
 {
@@ -18373,7 +18565,8 @@
 "trent-reznor-atticus-ross",
 "ludwig-goransson",
 "germaine-franco",
-"laura-karpman"
+"laura-karpman",
+"james-horner"
 ]
 },
 {
@@ -18472,7 +18665,9 @@
 "muse",
 "the-killers",
 "kings-of-leon",
-"inxs"
+"inxs",
+"journey",
+"meat-loaf"
 ]
 },
 {
@@ -18844,7 +19039,9 @@
 "amorphis",
 "children-of-bodom",
 "in-flames",
-"the-black-dahlia-murder"
+"the-black-dahlia-murder",
+"the-agonist",
+"light-this-city"
 ]
 },
 {
@@ -18870,7 +19067,8 @@
 "amon-amarth",
 "enslaved",
 "the-hu",
-"turisas"
+"turisas",
+"arkona"
 ]
 }
 ],
@@ -18906,6 +19104,14 @@
 "Pitchfork 60s #102",
 "RS500 #322"
 ]
+},
+{
+"t": "Elvis' Christmas Album",
+"y": 1957,
+"c": [
+"Ventes #65"
+],
+"ch": 1
 },
 {
 "t": "The Sun Sessions",
@@ -19488,9 +19694,10 @@
 "mb": "9162580e-5df4-32de-80cc-f45a8d8a9b1d",
 "c": [
 "Apple 100 #3",
-"Paste 300 #5",
 "RS500 #5",
+"Paste 300 #5",
 "Pitchfork 60s #16",
+"Ventes #31",
 "NME 500 #34"
 ]
 },
@@ -19516,6 +19723,7 @@
 "RS500 #24",
 "Paste 300 #26",
 "Pitchfork 60s #28",
+"Ventes #30",
 "NME 500 #87"
 ]
 },
@@ -19527,6 +19735,14 @@
 "NME 500 #9",
 "RS500 #29",
 "Paste 300 #62"
+],
+"ch": 1
+},
+{
+"t": "1",
+"y": 2000,
+"c": [
+"Ventes #18"
 ],
 "ch": 1
 },
@@ -20971,6 +21187,7 @@
 "t": "The Dark Side of the Moon",
 "y": 1973,
 "c": [
+"Ventes #4",
 "Apple 100 #28",
 "RS500 #55",
 "Pitchfork 70s #70",
@@ -20983,6 +21200,7 @@
 "y": 1975,
 "c": [
 "Pitchfork 70s #36",
+"Ventes #77",
 "RS500 #264"
 ]
 },
@@ -20999,6 +21217,7 @@
 "t": "The Wall",
 "y": 1979,
 "c": [
+"Ventes #29",
 "Pitchfork 70s #32",
 "RS500 #129"
 ],
@@ -22083,6 +22302,7 @@
 "v": 1,
 "mb": "840d6dc5-c003-4b94-9426-ab6544574d02",
 "c": [
+"Ventes #50",
 "Paste 300 #101",
 "RS500 #172",
 "NME 500 #382"
@@ -22678,6 +22898,7 @@
 "mb": "416bb5e5-c7d1-3977-8fd7-7c9daf6c2be6",
 "c": [
 "RS500 #7",
+"Ventes #8",
 "Apple 100 #11",
 "Paste 300 #18",
 "Pitchfork 70s #41",
@@ -23218,6 +23439,7 @@
 "mb": "2e61da88-39e9-3473-81d2-c964cb394952",
 "c": [
 "Pitchfork 70s #7",
+"Ventes #11",
 "RS500 #58",
 "NME 500 #106",
 "Paste 300 #215"
@@ -23409,6 +23631,7 @@
 "v": 1,
 "mb": "79c5075c-630c-498d-b7c6-d83b4a982490",
 "c": [
+"Ventes #2",
 "RS500 #84",
 "Apple 100 #90",
 "Pitchfork 80s #128",
@@ -23647,6 +23870,7 @@
 "v": 1,
 "mb": "a0b94d0a-210b-4b15-bd1d-93be2196c14a",
 "c": [
+"Ventes #23",
 "Apple 100 #52",
 "RS500 #62",
 "Pitchfork 80s #86",
@@ -23742,6 +23966,14 @@
 "y": 1977,
 "v": 1,
 "mb": "c172ea98-3a82-3254-b8ad-25a4f465ba03"
+},
+{
+"t": "Greatest Hits",
+"y": 1981,
+"c": [
+"Ventes #37"
+],
+"ch": 1
 },
 {
 "t": "Jazz",
@@ -24720,6 +24952,7 @@
 "v": 1,
 "mb": "6b56d7c1-b1c0-43fb-ba21-1a0b5004ce3e",
 "c": [
+"Ventes #24",
 "Pitchfork 80s #56",
 "RS500 #142",
 "NME 500 #428"
@@ -24903,6 +25136,10 @@
 [
 "pat-benatar",
 "s"
+],
+[
+"boston",
+"s"
 ]
 ],
 "begin": 1959,
@@ -24971,6 +25208,10 @@
 [
 "pat-benatar",
 "s"
+],
+[
+"boston",
+"s"
 ]
 ],
 "begin": 1976,
@@ -24989,6 +25230,7 @@
 "v": 1,
 "mb": "3fbcdb1c-27be-4a83-bc92-377dfa23aef9",
 "c": [
+"Ventes #6",
 "Apple 100 #99",
 "RS500 #118"
 ]
@@ -25007,6 +25249,14 @@
 "y": 1973,
 "v": 1,
 "mb": "9e7b49bb-b4bd-3583-87ba-f516f793eff2"
+},
+{
+"t": "Their Greatest Hits (1971–1975)",
+"y": 1976,
+"c": [
+"Ventes #5"
+],
+"ch": 1
 }
 ],
 "subs": [
@@ -25039,6 +25289,10 @@
 ],
 [
 "pat-benatar",
+"s"
+],
+[
+"boston",
 "s"
 ]
 ],
@@ -25230,6 +25484,10 @@
 [
 "pat-benatar",
 "s"
+],
+[
+"boston",
+"s"
 ]
 ],
 "begin": 1967,
@@ -25286,6 +25544,10 @@
 [
 "pat-benatar",
 "s"
+],
+[
+"boston",
+"s"
 ]
 ],
 "begin": 1948,
@@ -25341,6 +25603,10 @@
 ],
 [
 "stevie-nicks",
+"s"
+],
+[
+"boston",
 "s"
 ]
 ],
@@ -26229,7 +26495,9 @@
 "albums": [
 {
 "t": "The Polite Force",
-"y": 1970
+"y": 1970,
+"v": 1,
+"mb": "516ebdd8-4666-3478-8c11-ebdc0af436ff"
 }
 ],
 "subs": [
@@ -30557,6 +30825,7 @@
 "v": 1,
 "mb": "314cffd4-daa5-3337-85e5-e54165a96113",
 "c": [
+"Ventes #63",
 "NME 500 #75",
 "RS500 #375"
 ]
@@ -30568,6 +30837,7 @@
 "mb": "04ee747f-ab6e-3963-bcd0-caba5b8a9c31",
 "c": [
 "RS 2000s #22",
+"Ventes #56",
 "RS 21e #68",
 "RS500 #248"
 ]
@@ -30613,6 +30883,10 @@
 ],
 [
 "joyce-manor",
+"s"
+],
+[
+"the-muffs",
 "s"
 ]
 ],
@@ -30679,6 +30953,10 @@
 ],
 [
 "joyce-manor",
+"s"
+],
+[
+"the-muffs",
 "s"
 ]
 ],
@@ -30752,6 +31030,10 @@
 [
 "joyce-manor",
 "s"
+],
+[
+"the-muffs",
+"s"
 ]
 ],
 "begin": 2004,
@@ -30814,6 +31096,10 @@
 ],
 [
 "joyce-manor",
+"s"
+],
+[
+"the-muffs",
 "s"
 ]
 ],
@@ -30882,6 +31168,10 @@
 [
 "joyce-manor",
 "s"
+],
+[
+"the-muffs",
+"s"
 ]
 ],
 "begin": 2001,
@@ -30945,6 +31235,10 @@
 [
 "joyce-manor",
 "s"
+],
+[
+"the-muffs",
+"s"
 ]
 ],
 "begin": 2001,
@@ -31007,6 +31301,10 @@
 ],
 [
 "joyce-manor",
+"s"
+],
+[
+"the-muffs",
 "s"
 ]
 ],
@@ -31082,6 +31380,10 @@
 ],
 [
 "joyce-manor",
+"s"
+],
+[
+"the-muffs",
 "s"
 ]
 ],
@@ -36695,8 +36997,8 @@
 "t": "Kid A",
 "y": 2000,
 "c": [
-"Pitchfork 00s #1",
 "RS 2000s #1",
+"Pitchfork 00s #1",
 "RS 21e #2",
 "RS500 #20",
 "Apple 100 #33",
@@ -37528,6 +37830,7 @@
 "t": "Jagged Little Pill",
 "y": 1995,
 "c": [
+"Ventes #13",
 "Apple 100 #31",
 "RS500 #69"
 ]
@@ -38394,6 +38697,7 @@
 "RS500 #6",
 "Apple 100 #9",
 "NME 500 #11",
+"Ventes #22",
 "Paste 300 #65"
 ]
 },
@@ -38860,6 +39164,7 @@
 "y": 1995,
 "c": [
 "Apple 100 #58",
+"Ventes #59",
 "NME 500 #67",
 "RS500 #157"
 ]
@@ -42245,7 +42550,9 @@
 },
 {
 "t": "Transaction de novo",
-"y": 1998
+"y": 1998,
+"v": 1,
+"mb": "e9a34f1b-2434-3d6e-a73d-a16e7ebf983f"
 }
 ],
 "subs": [
@@ -42289,8 +42596,9 @@
 "s"
 ]
 ],
-"type": "Person",
-"mbid": "50e30d58-458f-4aed-abd7-90202a10432d"
+"begin": 1992,
+"type": "Group",
+"mbid": "07ea84a5-34aa-4766-b6d4-e9462a6220c2"
 },
 {
 "id": "cat-power",
@@ -49441,6 +49749,7 @@
 "t": "Metallica",
 "y": 1991,
 "c": [
+"Ventes #19",
 "RS Metal #25",
 "RS500 #235",
 "NME 500 #309"
@@ -51843,6 +52152,10 @@
 [
 "liturgy",
 "s"
+],
+[
+"sylvaine",
+"s"
 ]
 ],
 "begin": 2000,
@@ -51906,6 +52219,10 @@
 [
 "liturgy",
 "s"
+],
+[
+"sylvaine",
+"s"
 ]
 ],
 "begin": 2010,
@@ -51966,6 +52283,10 @@
 [
 "liturgy",
 "s"
+],
+[
+"sylvaine",
+"s"
 ]
 ],
 "begin": 2002,
@@ -52017,6 +52338,10 @@
 ],
 [
 "liturgy",
+"s"
+],
+[
+"sylvaine",
 "s"
 ]
 ],
@@ -52077,6 +52402,10 @@
 [
 "liturgy",
 "s"
+],
+[
+"sylvaine",
+"s"
 ]
 ],
 "begin": 1985,
@@ -52122,6 +52451,10 @@
 ],
 [
 "liturgy",
+"s"
+],
+[
+"sylvaine",
 "s"
 ]
 ],
@@ -52174,6 +52507,10 @@
 ],
 [
 "lantlos",
+"s"
+],
+[
+"sylvaine",
 "s"
 ]
 ],
@@ -53026,6 +53363,10 @@
 [
 "thou",
 "s"
+],
+[
+"mares-of-thrace",
+"s"
 ]
 ],
 "begin": 1983,
@@ -53089,6 +53430,14 @@
 [
 "thou",
 "s"
+],
+[
+"mares-of-thrace",
+"s"
+],
+[
+"rwake",
+"s"
 ]
 ],
 "begin": 1988,
@@ -53148,6 +53497,14 @@
 ],
 [
 "thou",
+"s"
+],
+[
+"mares-of-thrace",
+"s"
+],
+[
+"rwake",
 "s"
 ]
 ],
@@ -53231,6 +53588,14 @@
 [
 "thou",
 "s"
+],
+[
+"mares-of-thrace",
+"s"
+],
+[
+"rwake",
+"s"
 ]
 ],
 "begin": 2000,
@@ -53304,6 +53669,14 @@
 [
 "thou",
 "s"
+],
+[
+"mares-of-thrace",
+"s"
+],
+[
+"rwake",
+"s"
 ]
 ],
 "begin": 2003,
@@ -53364,6 +53737,14 @@
 [
 "thou",
 "s"
+],
+[
+"mares-of-thrace",
+"s"
+],
+[
+"rwake",
+"s"
 ]
 ],
 "begin": 2001,
@@ -53423,6 +53804,14 @@
 ],
 [
 "thou",
+"s"
+],
+[
+"mares-of-thrace",
+"s"
+],
+[
+"rwake",
 "s"
 ]
 ],
@@ -53562,6 +53951,14 @@
 [
 "neurosis",
 "s"
+],
+[
+"mares-of-thrace",
+"s"
+],
+[
+"rwake",
+"s"
 ]
 ],
 "begin": 2005,
@@ -53635,6 +54032,10 @@
 ],
 [
 "year-of-no-light",
+"s"
+],
+[
+"obscure-sphinx",
 "s"
 ]
 ],
@@ -53714,6 +54115,10 @@
 [
 "year-of-no-light",
 "s"
+],
+[
+"obscure-sphinx",
+"s"
 ]
 ],
 "begin": 1998,
@@ -53773,6 +54178,10 @@
 ],
 [
 "year-of-no-light",
+"s"
+],
+[
+"obscure-sphinx",
 "s"
 ]
 ],
@@ -53844,6 +54253,10 @@
 [
 "year-of-no-light",
 "s"
+],
+[
+"obscure-sphinx",
+"s"
 ]
 ],
 "begin": 2004,
@@ -53908,6 +54321,10 @@
 [
 "year-of-no-light",
 "s"
+],
+[
+"obscure-sphinx",
+"s"
 ]
 ],
 "begin": 1999,
@@ -53971,6 +54388,10 @@
 ],
 [
 "year-of-no-light",
+"s"
+],
+[
+"obscure-sphinx",
 "s"
 ]
 ],
@@ -54042,6 +54463,10 @@
 [
 "year-of-no-light",
 "s"
+],
+[
+"obscure-sphinx",
+"s"
 ]
 ],
 "begin": 1983,
@@ -54099,6 +54524,10 @@
 ],
 [
 "year-of-no-light",
+"s"
+],
+[
+"obscure-sphinx",
 "s"
 ]
 ],
@@ -54163,6 +54592,10 @@
 ],
 [
 "oathbreaker",
+"s"
+],
+[
+"obscure-sphinx",
 "s"
 ]
 ],
@@ -54964,7 +55397,10 @@
 "albums": [
 {
 "t": "Hybrid Theory",
-"y": 2000
+"y": 2000,
+"c": [
+"Ventes #44"
+]
 },
 {
 "t": "Meteora",
@@ -58002,6 +58438,10 @@
 [
 "trap-them",
 "s"
+],
+[
+"fuck-the-facts",
+"s"
 ]
 ],
 "begin": 1982,
@@ -58082,6 +58522,10 @@
 [
 "trap-them",
 "s"
+],
+[
+"fuck-the-facts",
+"s"
 ]
 ],
 "begin": 1985,
@@ -58140,6 +58584,10 @@
 [
 "trap-them",
 "s"
+],
+[
+"fuck-the-facts",
+"s"
 ]
 ],
 "begin": 1986,
@@ -58197,6 +58645,10 @@
 ],
 [
 "trap-them",
+"s"
+],
+[
+"fuck-the-facts",
 "s"
 ]
 ],
@@ -58265,6 +58717,10 @@
 [
 "trap-them",
 "s"
+],
+[
+"fuck-the-facts",
+"s"
 ]
 ],
 "begin": 1997,
@@ -58279,11 +58735,15 @@
 "albums": [
 {
 "t": "Need to Control",
-"y": 1994
+"y": 1994,
+"v": 1,
+"mb": "3dec4669-e24d-35ff-873b-3827e759070b"
 },
 {
 "t": "Extreme Conditions Demand Extreme Responses",
-"y": 1992
+"y": 1992,
+"v": 1,
+"mb": "e0e948dd-65b2-30ac-b8b8-f4a28c9db87f"
 }
 ],
 "subs": [
@@ -58325,10 +58785,15 @@
 [
 "trap-them",
 "s"
+],
+[
+"fuck-the-facts",
+"s"
 ]
 ],
+"begin": 1990,
 "type": "Group",
-"mbid": "2a923953-5d42-45b1-b265-eaa91b3cf99f"
+"mbid": "4ddc0620-38e2-40ec-8915-009967520168"
 },
 {
 "id": "nasum",
@@ -58387,6 +58852,10 @@
 ],
 [
 "trap-them",
+"s"
+],
+[
+"fuck-the-facts",
 "s"
 ]
 ],
@@ -58451,6 +58920,10 @@
 ],
 [
 "trap-them",
+"s"
+],
+[
+"fuck-the-facts",
 "s"
 ]
 ],
@@ -61378,6 +61851,10 @@
 [
 "laibach",
 "s"
+],
+[
+"youth-code",
+"s"
 ]
 ],
 "begin": 1981,
@@ -61425,6 +61902,10 @@
 ],
 [
 "laibach",
+"s"
+],
+[
+"youth-code",
 "s"
 ]
 ],
@@ -61476,6 +61957,10 @@
 ],
 [
 "laibach",
+"s"
+],
+[
+"youth-code",
 "s"
 ]
 ],
@@ -61535,6 +62020,10 @@
 [
 "laibach",
 "s"
+],
+[
+"youth-code",
+"s"
 ]
 ],
 "begin": 1982,
@@ -61587,6 +62076,10 @@
 [
 "laibach",
 "s"
+],
+[
+"youth-code",
+"s"
 ]
 ],
 "begin": 1986,
@@ -61636,6 +62129,10 @@
 ],
 [
 "laibach",
+"s"
+],
+[
+"youth-code",
 "s"
 ]
 ],
@@ -61688,6 +62185,10 @@
 ],
 [
 "die-krupps",
+"s"
+],
+[
+"youth-code",
 "s"
 ]
 ],
@@ -62070,11 +62571,15 @@
 "albums": [
 {
 "t": "Gunship",
-"y": 2015
+"y": 2015,
+"v": 1,
+"mb": "85778172-d037-4718-b028-950de54620cf"
 },
 {
 "t": "Dark All Day",
-"y": 2018
+"y": 2018,
+"v": 1,
+"mb": "8ac62de4-5e28-449c-8cc4-74d4a0f7eea2"
 }
 ],
 "subs": [
@@ -62114,7 +62619,9 @@
 "s"
 ]
 ],
-"mbid": "fb2ce2e5-028c-488b-9e4e-5d7c8c307655"
+"begin": 2014,
+"type": "Group",
+"mbid": "df1356d3-3c66-48bc-ac79-475c6cf76266"
 },
 {
 "id": "lazerhawk",
@@ -62177,7 +62684,9 @@
 "albums": [
 {
 "t": "Atlas",
-"y": 2016
+"y": 2016,
+"v": 1,
+"mb": "77f48f84-3d95-4e57-aae0-2d0d80dc7626"
 }
 ],
 "subs": [
@@ -62217,8 +62726,9 @@
 "s"
 ]
 ],
-"type": "Other",
-"mbid": "9877a9e3-ab43-4a25-8a38-bd4a2ec1c629"
+"begin": 1979,
+"type": "Person",
+"mbid": "1bc76772-45fe-4f14-92b5-c4f9ff567fcf"
 },
 {
 "id": "macintosh-plus",
@@ -62976,7 +63486,10 @@
 {
 "t": "Saturday Night Fever",
 "y": 1977,
-"k": "BO"
+"k": "BO",
+"c": [
+"Ventes #10"
+]
 },
 {
 "t": "Spirits Having Flown",
@@ -77388,6 +77901,10 @@
 [
 "ecco2k",
 "s"
+],
+[
+"black-dresses",
+"s"
 ]
 ],
 "type": "Person",
@@ -77446,6 +77963,10 @@
 ],
 [
 "ecco2k",
+"s"
+],
+[
+"black-dresses",
 "s"
 ]
 ],
@@ -77506,6 +78027,10 @@
 ],
 [
 "ecco2k",
+"s"
+],
+[
+"black-dresses",
 "s"
 ]
 ],
@@ -77598,22 +78123,28 @@
 "id": "arca",
 "name": "Arca",
 "country": "VE",
-"g": "f",
+"g": "nb",
 "albums": [
 {
 "t": "Arca",
 "y": 2017,
+"v": 1,
+"mb": "1ef3260d-2f15-4bbf-8c2b-cf6088ba81e6",
 "c": [
 "Pitchfork 10s #61"
 ]
 },
 {
 "t": "Kick I",
-"y": 2020
+"y": 2020,
+"v": 1,
+"mb": "ad20ce4b-6596-4335-b170-64452181fa1b"
 },
 {
 "t": "Xen",
-"y": 2014
+"y": 2014,
+"v": 1,
+"mb": "d20fb182-da98-47dc-91af-b55899a9eb6e"
 }
 ],
 "subs": [
@@ -77662,7 +78193,9 @@
 "s"
 ]
 ],
-"mbid": "ec318a6a-3349-42f4-b2bd-0a65e2c0c9d6"
+"begin": 1989,
+"type": "Person",
+"mbid": "f7625f34-1799-42a4-a1c6-22b5377c767b"
 },
 {
 "id": "hannah-diamond",
@@ -77711,6 +78244,10 @@
 ],
 [
 "ecco2k",
+"s"
+],
+[
+"black-dresses",
 "s"
 ]
 ],
@@ -77772,6 +78309,10 @@
 [
 "ecco2k",
 "s"
+],
+[
+"black-dresses",
+"s"
 ]
 ],
 "begin": 1992,
@@ -77825,6 +78366,10 @@
 ],
 [
 "ecco2k",
+"s"
+],
+[
+"black-dresses",
 "s"
 ]
 ],
@@ -77958,7 +78503,9 @@
 "albums": [
 {
 "t": "Communion",
-"y": 2015
+"y": 2015,
+"v": 1,
+"mb": "4d64d703-dc70-43da-8533-ee3f76fd9790"
 }
 ],
 "subs": [
@@ -77994,7 +78541,8 @@
 "s"
 ]
 ],
-"mbid": "66960119-fce0-43b6-9948-e7d1bd9f845c"
+"type": "Person",
+"mbid": "2e6c4963-cb32-4276-8b51-9c2c61de19ca"
 },
 {
 "id": "elysia-crampton",
@@ -78608,7 +79156,9 @@
 "albums": [
 {
 "t": "Da Trak Genious",
-"y": 2010
+"y": 2010,
+"v": 1,
+"mb": "330dc98a-02e7-4cc1-a18a-cf678eb76928"
 }
 ],
 "subs": [
@@ -78645,7 +79195,7 @@
 ]
 ],
 "type": "Person",
-"mbid": "767e22e5-02dc-4812-a866-fb0add2e58b9"
+"mbid": "43af8f0e-7ba7-458d-a761-a8a6c0bbf87c"
 },
 {
 "id": "jana-rush",
@@ -88833,8 +89383,8 @@
 "c": [
 "RS Hip-hop #1",
 "RS500 #22",
-"Pitchfork 90s #32",
 "Apple 100 #32",
+"Pitchfork 90s #32",
 "Paste 300 #59",
 "NME 500 #338"
 ]
@@ -89425,6 +89975,7 @@
 "t": "The Score",
 "y": 1996,
 "c": [
+"Ventes #60",
 "RS Hip-hop #70",
 "Paste 300 #120",
 "RS500 #134"
@@ -89495,9 +90046,10 @@
 "y": 1998,
 "c": [
 "Apple 100 #1",
-"RS Hip-hop #10",
 "RS500 #10",
+"RS Hip-hop #10",
 "Paste 300 #28",
+"Ventes #72",
 "NME 500 #89"
 ]
 },
@@ -89755,8 +90307,8 @@
 "c": [
 "Pitchfork 80s #3",
 "RS Hip-hop #49",
-"Apple 100 #70",
 "RS500 #70",
+"Apple 100 #70",
 "Paste 300 #106"
 ]
 },
@@ -96227,6 +96779,7 @@
 "c": [
 "RS 2000s #7",
 "RS Hip-hop #25",
+"Ventes #43",
 "RS 21e #44",
 "Apple 100 #80",
 "Pitchfork 00s #119",
@@ -96248,6 +96801,7 @@
 "t": "The Eminem Show",
 "y": 2002,
 "c": [
+"Ventes #34",
 "RS 2000s #84"
 ]
 }
@@ -97790,7 +98344,7 @@
 "id": "princess-nokia",
 "name": "Princess Nokia",
 "country": "US",
-"g": "f",
+"g": "nb",
 "albums": [
 {
 "t": "1992 Deluxe",
@@ -100453,7 +101007,9 @@
 "albums": [
 {
 "t": "Mūn",
-"y": 2019
+"y": 2019,
+"v": 1,
+"mb": "460ee2a1-1156-42d4-8b55-2ba0d3fb5690"
 }
 ],
 "subs": [
@@ -100501,8 +101057,9 @@
 "s"
 ]
 ],
+"begin": 1994,
 "type": "Person",
-"mbid": "0f578ead-8f78-41d3-97e5-67513f88bb20"
+"mbid": "32cccc7b-a96a-42cd-9fad-7d4779a1f5a3"
 },
 {
 "id": "le-juiice",
@@ -104205,8 +104762,8 @@
 "t": "Maggot Brain",
 "y": 1971,
 "c": [
-"Pitchfork 70s #17",
 "Paste 300 #17",
+"Pitchfork 70s #17",
 "RS500 #136"
 ]
 },
@@ -105116,6 +105673,7 @@
 "Apple 100 #4",
 "RS500 #8",
 "Paste 300 #19",
+"Ventes #46",
 "NME 500 #91"
 ]
 },
@@ -108120,7 +108678,8 @@
 "RS 21e #26",
 "NME 500 #28",
 "RS500 #33",
-"Paste 300 #36"
+"Paste 300 #36",
+"Ventes #78"
 ]
 },
 {
@@ -114502,7 +115061,7 @@
 "id": "matana-roberts",
 "name": "Matana Roberts",
 "country": "US",
-"g": "f",
+"g": "nb",
 "albums": [
 {
 "t": "Coin Coin Chapter One: Gens de couleur libres",
@@ -120084,8 +120643,8 @@
 "c": [
 "Paste 300 #50",
 "Pitchfork 60s #58",
-"RS500 #164",
-"NME 500 #164"
+"NME 500 #164",
+"RS500 #164"
 ]
 },
 {
@@ -122128,12 +122687,16 @@
 "t": "Come On Over",
 "y": 1997,
 "c": [
+"Ventes #7",
 "RS500 #300"
 ]
 },
 {
 "t": "The Woman in Me",
-"y": 1995
+"y": 1995,
+"c": [
+"Ventes #69"
+]
 },
 {
 "t": "Up!",
@@ -124025,8 +124588,8 @@
 "t": "Highway 61 Revisited",
 "y": 1965,
 "c": [
-"Pitchfork 60s #14",
 "Apple 100 #14",
+"Pitchfork 60s #14",
 "RS500 #18",
 "NME 500 #64",
 "Paste 300 #220"
@@ -125805,6 +126368,7 @@
 "RS500 #25",
 "Paste 300 #33",
 "Apple 100 #38",
+"Ventes #47",
 "NME 500 #82"
 ]
 },
@@ -128931,6 +129495,7 @@
 "t": "Thriller",
 "y": 1982,
 "c": [
+"Ventes #1",
 "Pitchfork 80s #2",
 "Apple 100 #2",
 "RS500 #12",
@@ -128945,6 +129510,7 @@
 "RS500 #36",
 "Pitchfork 70s #43",
 "Paste 300 #66",
+"Ventes #74",
 "NME 500 #242"
 ]
 },
@@ -128952,10 +129518,27 @@
 "t": "Bad",
 "y": 1987,
 "c": [
+"Ventes #12",
 "Pitchfork 80s #72",
 "RS500 #194",
 "NME 500 #204"
 ]
+},
+{
+"t": "Dangerous",
+"y": 1991,
+"c": [
+"Ventes #16"
+],
+"ch": 1
+},
+{
+"t": "HIStory: Past, Present and Future, Book I",
+"y": 1995,
+"c": [
+"Ventes #57"
+],
+"ch": 1
 }
 ],
 "subs": [
@@ -129025,7 +129608,10 @@
 },
 {
 "t": "True Blue",
-"y": 1986
+"y": 1986,
+"c": [
+"Ventes #48"
+]
 },
 {
 "t": "Ray of Light",
@@ -129044,10 +129630,11 @@
 "ch": 1
 },
 {
-"t": "Music",
-"y": 2000,
+"t": "The Immaculate Collection",
+"y": 1990,
 "c": [
-"RS 21e #88"
+"Ventes #27",
+"RS500 #138"
 ],
 "ch": 1
 },
@@ -129055,15 +129642,16 @@
 "t": "Like a Virgin",
 "y": 1984,
 "c": [
+"Ventes #61",
 "Pitchfork 80s #115"
 ],
 "ch": 1
 },
 {
-"t": "The Immaculate Collection",
-"y": 1990,
+"t": "Music",
+"y": 2000,
 "c": [
-"RS500 #138"
+"RS 21e #88"
 ],
 "ch": 1
 },
@@ -129135,6 +129723,7 @@
 "t": "Whitney Houston",
 "y": 1985,
 "c": [
+"Ventes #41",
 "Pitchfork 80s #117",
 "RS500 #249"
 ]
@@ -129143,13 +129732,17 @@
 "t": "Whitney",
 "y": 1987,
 "c": [
+"Ventes #68",
 "NME 500 #348"
 ]
 },
 {
 "t": "The Bodyguard",
 "y": 1992,
-"k": "BO"
+"k": "BO",
+"c": [
+"Ventes #3"
+]
 }
 ],
 "subs": [
@@ -129281,6 +129874,7 @@
 "t": "Faith",
 "y": 1987,
 "c": [
+"Ventes #49",
 "Pitchfork 80s #91",
 "Paste 300 #131",
 "RS500 #151"
@@ -129719,7 +130313,10 @@
 "albums": [
 {
 "t": "No Jacket Required",
-"y": 1985
+"y": 1985,
+"c": [
+"Ventes #42"
+]
 },
 {
 "t": "Face Value",
@@ -131295,7 +131892,7 @@
 "id": "fever-ray",
 "name": "Fever Ray",
 "country": "SE",
-"g": "f",
+"g": "nb",
 "albums": [
 {
 "t": "Fever Ray",
@@ -132040,12 +132637,21 @@
 "t": "...Baby One More Time",
 "y": 1999,
 "c": [
+"Ventes #38",
 "Paste 300 #289"
 ]
 },
 {
 "t": "In the Zone",
 "y": 2003
+},
+{
+"t": "Oops!... I Did It Again",
+"y": 2000,
+"c": [
+"Ventes #70"
+],
+"ch": 1
 }
 ],
 "subs": [
@@ -132107,12 +132713,16 @@
 "t": "21",
 "y": 2011,
 "c": [
-"Apple 100 #15"
+"Apple 100 #15",
+"Ventes #17"
 ]
 },
 {
 "t": "25",
-"y": 2015
+"y": 2015,
+"c": [
+"Ventes #53"
+]
 },
 {
 "t": "30",
@@ -142857,13 +143467,35 @@
 "t": "Falling into You",
 "y": 1996,
 "v": 1,
-"mb": "4323e5bd-053e-316d-a99a-acb6f73fea68"
+"mb": "4323e5bd-053e-316d-a99a-acb6f73fea68",
+"c": [
+"Ventes #15"
+]
 },
 {
 "t": "Let's Talk About Love",
 "y": 1997,
 "v": 1,
-"mb": "d90d5240-d510-3d82-95ba-13c6624ea28c"
+"mb": "d90d5240-d510-3d82-95ba-13c6624ea28c",
+"c": [
+"Ventes #20"
+]
+},
+{
+"t": "All the Way... A Decade of Song",
+"y": 1999,
+"c": [
+"Ventes #58"
+],
+"ch": 1
+},
+{
+"t": "The Colour of My Love",
+"y": 1993,
+"c": [
+"Ventes #76"
+],
+"ch": 1
 }
 ],
 "subs": [
@@ -143868,6 +144500,14 @@
 "c": [
 "NME 500 #141"
 ]
+},
+{
+"t": "Legend: The Best of Bob Marley & The Wailers",
+"y": 1984,
+"c": [
+"Ventes #21"
+],
+"ch": 1
 },
 {
 "t": "Uprising",
@@ -147674,6 +148314,14 @@
 "y": 2021,
 "v": 1,
 "mb": "397a13cb-cfa9-492c-bc13-16c650ce4eda"
+},
+{
+"t": "Spice Girls",
+"y": 1996,
+"c": [
+"Ventes #54"
+],
+"ch": 1
 }
 ],
 "subs": [
@@ -151970,7 +152618,9 @@
 "albums": [
 {
 "t": "Bom Mesmo É Estar Debaixo d'Água",
-"y": 2020
+"y": 2020,
+"v": 1,
+"mb": "1ea21996-a5fb-448e-b6a2-01367c74172d"
 }
 ],
 "subs": [
@@ -152014,8 +152664,9 @@
 "s"
 ]
 ],
-"type": "Group",
-"mbid": "ee920cf6-34e8-4d8e-9ad7-98b36c3519e9"
+"begin": 1987,
+"type": "Person",
+"mbid": "e538ba99-5bab-434b-ac8d-dadb24a44faa"
 },
 {
 "id": "hector-lavoe",
@@ -155232,7 +155883,7 @@
 "id": "villano-antillano",
 "name": "Villano Antillano",
 "country": "PR",
-"g": "f",
+"g": "nb",
 "albums": [
 {
 "t": "La sustancia X",
@@ -162604,11 +163255,15 @@
 "albums": [
 {
 "t": "Badinyaa Kumoo",
-"y": 2022
+"y": 2022,
+"v": 1,
+"mb": "3c0fd048-3d0c-4962-b163-31190ae99efe"
 },
 {
 "t": "Fasiya",
-"y": 2011
+"y": 2011,
+"v": 1,
+"mb": "60e2d302-5382-4644-9e84-cbacca426f68"
 }
 ],
 "subs": [
@@ -162656,7 +163311,9 @@
 "s"
 ]
 ],
-"mbid": "9282a12f-3fd5-4048-9772-5c2b8f0ca55f"
+"begin": 1983,
+"type": "Person",
+"mbid": "7778142f-c11a-44a1-8917-7e8a5d2d72df"
 },
 {
 "id": "bembeya-jazz-national",
@@ -164238,11 +164895,15 @@
 "albums": [
 {
 "t": "Chatma",
-"y": 2013
+"y": 2013,
+"v": 1,
+"mb": "c33c1bca-4e14-4b38-ba5f-fe14a306fa74"
 },
 {
 "t": "Adagh",
-"y": 2010
+"y": 2010,
+"v": 1,
+"mb": "02d221a6-7a7c-4dca-8784-68d9558d7668"
 }
 ],
 "subs": [
@@ -164298,12 +164959,16 @@
 "albums": [
 {
 "t": "Eghass Malan",
-"y": 2016
+"y": 2016,
+"v": 1,
+"mb": "79df3e35-9262-40df-8e8f-3d162c0293ee"
 },
 {
 "t": "At Pioneer Works",
 "y": 2019,
-"k": "live"
+"k": "live",
+"v": 1,
+"mb": "93b06753-4ace-4208-9679-505f4bba7002"
 }
 ],
 "subs": [
@@ -164358,7 +165023,9 @@
 "albums": [
 {
 "t": "Music in Exile",
-"y": 2015
+"y": 2015,
+"v": 1,
+"mb": "f7f190c5-85fd-45af-a7a2-825804d53ee4"
 }
 ],
 "subs": [
@@ -164414,7 +165081,9 @@
 "albums": [
 {
 "t": "Guitar Music from the Western Sahara",
-"y": 2007
+"y": 2007,
+"v": 1,
+"mb": "b47dce0a-ae3c-3173-8417-e8dd02530a7b"
 }
 ],
 "subs": [
@@ -164469,7 +165138,9 @@
 "albums": [
 {
 "t": "Agadez",
-"y": 2022
+"y": 2022,
+"v": 1,
+"mb": "d53d037b-6d7f-4435-95bc-22670a92b728"
 }
 ],
 "subs": [
@@ -164525,7 +165196,9 @@
 "albums": [
 {
 "t": "Deseos",
-"y": 2005
+"y": 2005,
+"v": 1,
+"mb": "3786a5b8-769f-3bd4-a3d8-cd07afc06bba"
 }
 ],
 "subs": [
@@ -164581,7 +165254,9 @@
 "albums": [
 {
 "t": "Mulatu of Ethiopia",
-"y": 1972
+"y": 1972,
+"v": 1,
+"mb": "eec0dc49-b8b0-3480-9f37-2e67e4571252"
 },
 {
 "t": "Éthiopiques, Vol. 4: Ethio Jazz & Musique Instrumentale",
@@ -164590,7 +165265,9 @@
 },
 {
 "t": "Mulatu Steps Ahead",
-"y": 2010
+"y": 2010,
+"v": 1,
+"mb": "82e51830-7109-4e27-ad68-ce35584d736c"
 },
 {
 "t": "Afro-Latin Soul, Vol. 1",
@@ -164651,6 +165328,8 @@
 {
 "t": "Ere Mela Mela",
 "y": 1975,
+"v": 1,
+"mb": "d32a7318-3770-38c2-9d0f-2ad2ea4b9c6d",
 "c": [
 "Paste 300 #266"
 ]
@@ -164706,7 +165385,9 @@
 {
 "t": "Éthiopiques, Vol. 9",
 "y": 2001,
-"k": "compil"
+"k": "compil",
+"v": 1,
+"mb": "a855edfd-9da9-4b84-a2ad-9988a1435258"
 }
 ],
 "subs": [
@@ -164966,11 +165647,15 @@
 "albums": [
 {
 "t": "Aster",
-"y": 1989
+"y": 1989,
+"v": 1,
+"mb": "73afb703-5a38-3564-bd4c-a91549c0e784"
 },
 {
 "t": "Kabu",
-"y": 1991
+"y": 1991,
+"v": 1,
+"mb": "082efb02-9594-3fe9-acd5-9b4fef344d0a"
 }
 ],
 "subs": [
@@ -165009,7 +165694,10 @@
 "hailu-mergia",
 "s"
 ]
-]
+],
+"begin": 1959,
+"type": "Person",
+"mbid": "a9a3acea-e026-44ac-90d5-7768eaf183ed"
 },
 {
 "id": "hailu-mergia",
@@ -165074,15 +165762,21 @@
 "albums": [
 {
 "t": "Khaled",
-"y": 1992
+"y": 1992,
+"v": 1,
+"mb": "d34aac50-01d1-3614-bffc-d6e9d9c165e2"
 },
 {
 "t": "Sahra",
-"y": 1996
+"y": 1996,
+"v": 1,
+"mb": "e8259c33-09c8-3193-9849-26ea783ee7d9"
 },
 {
 "t": "Kenza",
-"y": 1999
+"y": 1999,
+"v": 1,
+"mb": "6d098cc2-5165-367e-9200-7afa2d019485"
 }
 ],
 "subs": [
@@ -165203,11 +165897,15 @@
 "albums": [
 {
 "t": "Sidi Mansour",
-"y": 1994
+"y": 1994,
+"v": 1,
+"mb": "756606b3-0ff9-304c-a36c-33cf13db3720"
 },
 {
 "t": "N'ta Goudami",
-"y": 2005
+"y": 2005,
+"v": 1,
+"mb": "beb8b3e6-cd0e-446e-8591-79d1478af6b2"
 }
 ],
 "subs": [
@@ -165267,15 +165965,21 @@
 "albums": [
 {
 "t": "Diwân",
-"y": 1998
+"y": 1998,
+"v": 1,
+"mb": "8d055564-307d-39e6-909b-15906b652848"
 },
 {
 "t": "Made in Medina",
-"y": 2000
+"y": 2000,
+"v": 1,
+"mb": "fdf61fa5-ea19-3b98-98bb-55efed5b3974"
 },
 {
 "t": "Tékitoi",
-"y": 2004
+"y": 2004,
+"v": 1,
+"mb": "318762e3-fc85-30cf-8fe3-4f360b445909"
 }
 ],
 "subs": [
@@ -165322,7 +166026,10 @@
 "carte-de-sejour",
 "s"
 ]
-]
+],
+"begin": 1958,
+"type": "Person",
+"mbid": "04dd1f61-c21b-4d6a-b110-55b3c1309fa0"
 },
 {
 "id": "cheb-mami",
@@ -165332,7 +166039,9 @@
 "albums": [
 {
 "t": "Meli Meli",
-"y": 1999
+"y": 1999,
+"v": 1,
+"mb": "6d095b8b-335a-3f95-bbe8-63039058c3fb"
 }
 ],
 "subs": [
@@ -165392,11 +166101,15 @@
 "albums": [
 {
 "t": "Raoui",
-"y": 2001
+"y": 2001,
+"v": 1,
+"mb": "8296e68a-93ca-370e-8a85-c30b77673662"
 },
 {
 "t": "Deb",
-"y": 2003
+"y": 2003,
+"v": 1,
+"mb": "7965d041-be98-3387-bb66-54f6a916c818"
 }
 ],
 "subs": [
@@ -165443,7 +166156,10 @@
 "carte-de-sejour",
 "s"
 ]
-]
+],
+"begin": 1972,
+"type": "Person",
+"mbid": "0f7a9866-5644-4a45-9781-b87e60eb3269"
 },
 {
 "id": "dahmane-el-harrachi",
@@ -165454,7 +166170,9 @@
 {
 "t": "Ya Rayah",
 "y": 1973,
-"k": "single"
+"k": "single",
+"v": 1,
+"mb": "bb8b42eb-82f4-4290-a2a5-c0aec0d7cf1c"
 }
 ],
 "subs": [
@@ -165514,7 +166232,9 @@
 "albums": [
 {
 "t": "Nass El Ghiwane",
-"y": 1973
+"y": 1973,
+"v": 1,
+"mb": "609a2f29-9053-4f4b-b0b2-b888f377e1b2"
 }
 ],
 "subs": [
@@ -165634,7 +166354,9 @@
 "albums": [
 {
 "t": "Nights Without Sleeping",
-"y": 1993
+"y": 1993,
+"v": 1,
+"mb": "4cb5ac00-3758-4e70-84a4-f2d0acde8e97"
 }
 ],
 "subs": [
@@ -165694,7 +166416,9 @@
 "albums": [
 {
 "t": "Rhorhomanie",
-"y": 1984
+"y": 1984,
+"v": 1,
+"mb": "35f81bdc-aa1b-410c-9878-18d2ab6af974"
 }
 ],
 "subs": [
@@ -165754,7 +166478,9 @@
 "albums": [
 {
 "t": "Musique de France",
-"y": 2016
+"y": 2016,
+"v": 1,
+"mb": "5c7a383d-45e7-407c-a49d-f6721d586312"
 }
 ],
 "subs": [
@@ -165815,17 +166541,23 @@
 {
 "t": "Enta Omri",
 "y": 1964,
-"k": "live"
+"k": "live",
+"v": 1,
+"mb": "af7025f2-f308-362c-affc-fcca3657f9ff"
 },
 {
 "t": "Al Atlal",
 "y": 1966,
-"k": "live"
+"k": "live",
+"v": 1,
+"mb": "ef5c3b1b-d470-3660-bbe9-83d329bb28a8"
 },
 {
 "t": "Alf Leila wa Leila",
 "y": 1969,
-"k": "live"
+"k": "live",
+"v": 1,
+"mb": "01ae5147-7c35-4053-b8ef-e9039b0910bd"
 }
 ],
 "subs": [
@@ -165885,7 +166617,9 @@
 },
 {
 "t": "Andaloussiyat",
-"y": 1968
+"y": 1968,
+"v": 1,
+"mb": "5c8481d3-a3e1-37da-b043-562a26168214"
 }
 ],
 "subs": [
@@ -166141,7 +166875,9 @@
 {
 "t": "Asmahan",
 "y": 1990,
-"k": "compil"
+"k": "compil",
+"v": 1,
+"mb": "a3116517-801e-45ca-90e3-bcc2509a7d08"
 }
 ],
 "subs": [
@@ -166180,7 +166916,10 @@
 "ziad-rahbani",
 "s"
 ]
-]
+],
+"begin": 1912,
+"type": "Person",
+"mbid": "04339849-b79b-4c0b-93bb-a5bc9e217d31"
 },
 {
 "id": "sabah-fakhri",
@@ -166299,11 +167038,15 @@
 "albums": [
 {
 "t": "Elektronik Türküler",
-"y": 1974
+"y": 1974,
+"v": 1,
+"mb": "f52505c6-9045-3d5a-8a4e-3bae109c5edb"
 },
 {
 "t": "Erkin Koray",
-"y": 1973
+"y": 1973,
+"v": 1,
+"mb": "820a63a3-44a7-3fa1-9b7f-71442276ed13"
 }
 ],
 "subs": [
@@ -166363,7 +167106,9 @@
 "albums": [
 {
 "t": "Selda",
-"y": 1976
+"y": 1976,
+"v": 1,
+"mb": "6e95375f-a48b-3afd-b1a5-1a4b549023df"
 }
 ],
 "subs": [
@@ -166423,11 +167168,15 @@
 "albums": [
 {
 "t": "2023",
-"y": 1975
+"y": 1975,
+"v": 1,
+"mb": "6429dca2-59c4-3dc0-91a4-7a9888086655"
 },
 {
 "t": "Sakla Samanı Gelir Zamanı",
-"y": 1980
+"y": 1980,
+"v": 1,
+"mb": "081773e0-de8c-4a41-911c-02e6f5f0472f"
 }
 ],
 "subs": [
@@ -166487,11 +167236,15 @@
 "albums": [
 {
 "t": "Nem Kaldı",
-"y": 1975
+"y": 1975,
+"v": 1,
+"mb": "b6b7491e-66c2-4c34-8db5-8e59ea227eb7"
 },
 {
 "t": "Yoksulluk Kader Olamaz",
-"y": 1977
+"y": 1977,
+"v": 1,
+"mb": "d7d134a7-c879-3f6f-97e6-2d353f60f8c2"
 }
 ],
 "subs": [
@@ -166551,7 +167304,9 @@
 "albums": [
 {
 "t": "Moğollar",
-"y": 1976
+"y": 1976,
+"v": 1,
+"mb": "239ccb56-3cff-3b78-a700-5267cc02264d"
 }
 ],
 "subs": [
@@ -166611,11 +167366,15 @@
 "albums": [
 {
 "t": "Gece",
-"y": 2019
+"y": 2019,
+"v": 1,
+"mb": "ecce7218-f134-4460-89a8-8e0ccba66547"
 },
 {
 "t": "Yol",
-"y": 2021
+"y": 2021,
+"v": 1,
+"mb": "b792d7b5-505a-427b-8f3d-f3edd2247252"
 }
 ],
 "subs": [
@@ -166675,7 +167434,9 @@
 "albums": [
 {
 "t": "3 Hürel",
-"y": 1975
+"y": 1975,
+"v": 1,
+"mb": "24d41399-9610-362a-89dd-3a2f35471f6f"
 }
 ],
 "subs": [
@@ -166735,7 +167496,9 @@
 "albums": [
 {
 "t": "Süperstar",
-"y": 1977
+"y": 1977,
+"v": 1,
+"mb": "742e5ef5-9f13-365a-b784-32514a69cbed"
 }
 ],
 "subs": [
@@ -166796,7 +167559,9 @@
 {
 "t": "Googoosh",
 "y": 1974,
-"k": "compil"
+"k": "compil",
+"v": 1,
+"mb": "b588a219-1935-3585-b5e5-75440bd2f805"
 }
 ],
 "subs": [
@@ -166857,7 +167622,9 @@
 {
 "t": "Back from the Brink",
 "y": 2011,
-"k": "compil"
+"k": "compil",
+"v": 1,
+"mb": "9d14a076-e862-4271-bb1f-be7d1c85c004"
 }
 ],
 "subs": [
@@ -166976,11 +167743,15 @@
 "albums": [
 {
 "t": "Gülümse",
-"y": 1991
+"y": 1991,
+"v": 1,
+"mb": "6422322e-c901-3de0-ad38-3645f8bae359"
 },
 {
 "t": "Sen Ağlama",
-"y": 1984
+"y": 1984,
+"v": 1,
+"mb": "2a79890e-e59a-3e4c-b7ba-edd831ee32cd"
 }
 ],
 "subs": [
@@ -167040,7 +167811,9 @@
 "albums": [
 {
 "t": "MFÖ",
-"y": 1984
+"y": 1984,
+"v": 1,
+"mb": "31529f88-c5d0-324b-b24d-f5431e3b6adc"
 }
 ],
 "subs": [
@@ -167101,12 +167874,16 @@
 {
 "t": "Sholay",
 "y": 1975,
-"k": "BO"
+"k": "BO",
+"v": 1,
+"mb": "c1bf340b-69f0-3763-9fe3-0ca0f55f5f33"
 },
 {
 "t": "Hare Rama Hare Krishna",
 "y": 1971,
-"k": "BO"
+"k": "BO",
+"v": 1,
+"mb": "c4a525e2-4efc-4a7f-893a-845aaeb78323"
 }
 ],
 "subs": [
@@ -167158,7 +167935,9 @@
 "albums": [
 {
 "t": "You've Stolen My Heart",
-"y": 2005
+"y": 2005,
+"v": 1,
+"mb": "d054fcfb-a350-3686-b97f-b3ece7cfac32"
 },
 {
 "t": "Dum Maro Dum",
@@ -167327,7 +168106,9 @@
 {
 "t": "Pyaasa",
 "y": 1957,
-"k": "BO"
+"k": "BO",
+"v": 1,
+"mb": "dedf3435-11f2-49db-8d5c-9660f5c45d4d"
 }
 ],
 "subs": [
@@ -167380,17 +168161,23 @@
 {
 "t": "Roja",
 "y": 1992,
-"k": "BO"
+"k": "BO",
+"v": 1,
+"mb": "fc023a2d-7ddb-3911-9ee8-a819a5fae4f1"
 },
 {
 "t": "Dil Se..",
 "y": 1998,
-"k": "BO"
+"k": "BO",
+"v": 1,
+"mb": "4fc8cb2f-cf67-3253-bac7-5419793cd342"
 },
 {
 "t": "Bombay",
 "y": 1995,
-"k": "BO"
+"k": "BO",
+"v": 1,
+"mb": "2cc1a61a-00d6-4160-9acf-42a4c289ddb1"
 }
 ],
 "subs": [
@@ -167443,7 +168230,9 @@
 {
 "t": "Guide",
 "y": 1965,
-"k": "BO"
+"k": "BO",
+"v": 1,
+"mb": "1b58b2a6-9030-48c7-a305-795da7973d4e"
 }
 ],
 "subs": [
@@ -167599,11 +168388,15 @@
 "albums": [
 {
 "t": "Three Ragas",
-"y": 1956
+"y": 1956,
+"v": 1,
+"mb": "d6e56806-e12d-413d-aedc-f6c8b81cd417"
 },
 {
 "t": "West Meets East",
-"y": 1967
+"y": 1967,
+"v": 1,
+"mb": "cd051b43-25e0-4241-9774-432bed18190a"
 },
 {
 "t": "Concert for Bangladesh",
@@ -167668,15 +168461,21 @@
 "albums": [
 {
 "t": "Mustt Mustt",
-"y": 1990
+"y": 1990,
+"v": 1,
+"mb": "eb722fee-1372-3ee2-8797-7cd0044a236e"
 },
 {
 "t": "Shahen-Shah",
-"y": 1989
+"y": 1989,
+"v": 1,
+"mb": "ee54a568-93ac-33c0-917f-009c13886c50"
 },
 {
 "t": "Night Song",
-"y": 1996
+"y": 1996,
+"v": 1,
+"mb": "944642d4-a8a0-3bea-89ef-fe6120ee3362"
 }
 ],
 "subs": [
@@ -167736,7 +168535,9 @@
 "albums": [
 {
 "t": "Morning and Evening Ragas",
-"y": 1955
+"y": 1955,
+"v": 1,
+"mb": "b1d6ca85-2440-44da-a59f-07f23175e677"
 }
 ],
 "subs": [
@@ -167783,7 +168584,10 @@
 "anoushka-shankar",
 "s"
 ]
-]
+],
+"begin": 1922,
+"type": "Person",
+"mbid": "00fa3579-6b4e-4efc-bd26-03a93302ebdc"
 },
 {
 "id": "abida-parveen",
@@ -167793,7 +168597,9 @@
 "albums": [
 {
 "t": "Raqs-e-Bismil",
-"y": 2001
+"y": 2001,
+"v": 1,
+"mb": "201606f4-123c-39b6-beb6-9c88cb62936a"
 }
 ],
 "subs": [
@@ -167853,7 +168659,9 @@
 "albums": [
 {
 "t": "Making Music",
-"y": 1987
+"y": 1987,
+"v": 1,
+"mb": "7c805e7b-b4d8-39db-9cef-45cf85a88927"
 }
 ],
 "subs": [
@@ -167913,7 +168721,9 @@
 "albums": [
 {
 "t": "Call of the Valley",
-"y": 1967
+"y": 1967,
+"v": 1,
+"mb": "6329db5a-77c2-30b4-9fa0-aca1151f7e26"
 }
 ],
 "subs": [
@@ -168093,7 +168903,9 @@
 "albums": [
 {
 "t": "Shehnai Recital",
-"y": 1960
+"y": 1960,
+"v": 1,
+"mb": "7ed5d8da-1e5e-49ec-a0be-82fbfacc98d9"
 }
 ],
 "subs": [
@@ -168213,11 +169025,15 @@
 "albums": [
 {
 "t": "Traces of You",
-"y": 2013
+"y": 2013,
+"v": 1,
+"mb": "c212c35d-8ebe-470d-a5cd-1ae29f6f88e2"
 },
 {
 "t": "Land of Gold",
-"y": 2016
+"y": 2016,
+"v": 1,
+"mb": "9e81e784-8b46-49c0-ab78-a43d1d6f90b1"
 }
 ],
 "subs": [
@@ -168277,11 +169093,15 @@
 "albums": [
 {
 "t": "Vulture Prince",
-"y": 2021
+"y": 2021,
+"v": 1,
+"mb": "68f7ceb6-e159-4326-8ec1-90dddcb2342c"
 },
 {
 "t": "Night Reign",
-"y": 2024
+"y": 2024,
+"v": 1,
+"mb": "4af815ea-5fe3-4649-a342-1e964aa3d6fd"
 }
 ],
 "subs": [
@@ -170318,6 +171138,8 @@
 {
 "t": "Monoliths & Dimensions",
 "y": 2009,
+"v": 1,
+"mb": "2c33e8a0-b2be-3224-8748-92e1d8ea948e",
 "c": [
 "RS Metal #98"
 ]
@@ -170325,13 +171147,17 @@
 {
 "t": "Black One",
 "y": 2005,
+"v": 1,
+"mb": "5cf7cf40-d44c-3393-923e-ad399170d76d",
 "c": [
 "Paste 300 #103"
 ]
 },
 {
 "t": "Life Metal",
-"y": 2019
+"y": 2019,
+"v": 1,
+"mb": "e481b7eb-39c1-4db2-a1e8-e338e0d565b5"
 }
 ],
 "subs": [
@@ -170459,17 +171285,23 @@
 {
 "t": "Ravedeath, 1972",
 "y": 2011,
+"v": 1,
+"mb": "b55c9544-ba14-436f-a97e-2157b10d540d",
 "c": [
 "Pitchfork 10s #136"
 ]
 },
 {
 "t": "Harmony in Ultraviolet",
-"y": 2006
+"y": 2006,
+"v": 1,
+"mb": "c7d3f746-73a7-3159-b3cd-5df644e46072"
 },
 {
 "t": "Virgins",
-"y": 2013
+"y": 2013,
+"v": 1,
+"mb": "8121eda6-f17d-4eaa-bd44-598828df0bc9"
 }
 ],
 "subs": [
@@ -170529,15 +171361,21 @@
 "albums": [
 {
 "t": "Let Night Come on Bells End the Day",
-"y": 2018
+"y": 2018,
+"v": 1,
+"mb": "42734caf-662b-4b27-8c89-eb5f49f2dbd6"
 },
 {
 "t": "Gave in Rest",
-"y": 2018
+"y": 2018,
+"v": 1,
+"mb": "17cdeef7-e70a-495c-a696-fdbcbaa84c20"
 },
 {
 "t": "Cantus, Descant",
-"y": 2020
+"y": 2020,
+"v": 1,
+"mb": "b7f73680-bf43-4518-8919-605bb5e92385"
 }
 ],
 "subs": [
@@ -170584,7 +171422,10 @@
 "fennesz",
 "s"
 ]
-]
+],
+"begin": 1987,
+"type": "Person",
+"mbid": "77803ef6-1029-4901-adb9-29697fb97dad"
 },
 {
 "id": "kali-malone",
@@ -170594,11 +171435,15 @@
 "albums": [
 {
 "t": "The Sacrificial Code",
-"y": 2019
+"y": 2019,
+"v": 1,
+"mb": "eb624200-47f4-40aa-be52-a2d81643327f"
 },
 {
 "t": "Living Torch",
-"y": 2022
+"y": 2022,
+"v": 1,
+"mb": "4a6ab463-7c75-40d2-a4b6-e6f80321bcbd"
 }
 ],
 "subs": [
@@ -170658,11 +171503,15 @@
 "albums": [
 {
 "t": "Heresy",
-"y": 1990
+"y": 1990,
+"v": 1,
+"mb": "f759b7f6-941b-35c0-8674-82d7df1b35f5"
 },
 {
 "t": "The Place Where the Black Stars Hang",
-"y": 1994
+"y": 1994,
+"v": 1,
+"mb": "5652195d-fac4-3fcf-bf51-cdfc30395d08"
 }
 ],
 "subs": [
@@ -170723,13 +171572,17 @@
 {
 "t": "Endless Summer",
 "y": 2001,
+"v": 1,
+"mb": "18a6ec4a-8ea4-3af6-ad6a-fb0d8f5ede94",
 "c": [
 "Pitchfork 00s #26"
 ]
 },
 {
 "t": "Venice",
-"y": 2004
+"y": 2004,
+"v": 1,
+"mb": "86fa7d3b-987b-3fbe-8dfc-f79932b0ed0b"
 },
 {
 "t": "Agora",
@@ -170798,17 +171651,23 @@
 {
 "t": "Replica",
 "y": 2011,
+"v": 1,
+"mb": "2d7c4c68-1e99-41b2-b200-5a6ae41a5a51",
 "c": [
 "Pitchfork 10s #49"
 ]
 },
 {
 "t": "R Plus Seven",
-"y": 2013
+"y": 2013,
+"v": 1,
+"mb": "87bc3567-325f-4032-9ad7-ac4018b22a90"
 },
 {
 "t": "Garden of Delete",
-"y": 2015
+"y": 2015,
+"v": 1,
+"mb": "5acba13f-0e96-4119-856a-6cd561ccd694"
 }
 ],
 "subs": [
@@ -170868,7 +171727,9 @@
 "albums": [
 {
 "t": "Wilderness of Mirrors",
-"y": 2014
+"y": 2014,
+"v": 1,
+"mb": "e4bfd9e5-e9e8-475f-8794-b7b3b7f14058"
 }
 ],
 "subs": [
@@ -170928,11 +171789,15 @@
 "albums": [
 {
 "t": "For Organ and Brass",
-"y": 2017
+"y": 2017,
+"v": 1,
+"mb": "0e194196-d2ab-4e1c-be99-9248ed94c1d3"
 },
 {
 "t": "Chords",
-"y": 2019
+"y": 2019,
+"v": 1,
+"mb": "3257326c-988c-495b-b625-03c6a8438771"
 }
 ],
 "subs": [
@@ -170992,11 +171857,15 @@
 "albums": [
 {
 "t": "Grafts",
-"y": 2017
+"y": 2017,
+"v": 1,
+"mb": "eaf6921a-d066-4405-af8e-a173b7a7fd34"
 },
 {
 "t": "Aftertouches",
-"y": 2015
+"y": 2015,
+"v": 1,
+"mb": "252872f2-742f-4124-bf7a-ff451bac6fd1"
 }
 ],
 "subs": [
@@ -171055,11 +171924,15 @@
 "albums": [
 {
 "t": "Ecstatic Computation",
-"y": 2019
+"y": 2019,
+"v": 1,
+"mb": "eb01b2db-35da-4487-b531-f40a7c93284b"
 },
 {
 "t": "Spirit Exit",
-"y": 2022
+"y": 2022,
+"v": 1,
+"mb": "ee4c03a2-4438-462b-9edf-845685eb6057"
 }
 ],
 "subs": [
@@ -171119,11 +171992,15 @@
 "albums": [
 {
 "t": "Hand in Hand",
-"y": 2017
+"y": 2017,
+"v": 1,
+"mb": "f2922b0f-8f68-437b-a980-f77ead67773f"
 },
 {
 "t": "The Flower and the Vessel",
-"y": 2019
+"y": 2019,
+"v": 1,
+"mb": "3abb5ed2-683b-4bc8-b877-ad819f3eb653"
 }
 ],
 "subs": [
@@ -171183,11 +172060,15 @@
 "albums": [
 {
 "t": "Ears",
-"y": 2016
+"y": 2016,
+"v": 1,
+"mb": "7d786c63-494a-4d97-9e48-8bc1481f321e"
 },
 {
 "t": "The Kid",
-"y": 2017
+"y": 2017,
+"v": 1,
+"mb": "b326ea70-674c-4ca8-ad7b-d0b5d053601a"
 }
 ],
 "subs": [
@@ -171247,11 +172128,15 @@
 "albums": [
 {
 "t": "Hundreds of Days",
-"y": 2018
+"y": 2018,
+"v": 1,
+"mb": "089387e4-2dca-4e89-9fcf-a942b7b4b6e5"
 },
 {
 "t": "Silver Ladders",
-"y": 2020
+"y": 2020,
+"v": 1,
+"mb": "b0556824-d4d7-45d2-92af-678d54e36ab4"
 }
 ],
 "subs": [
@@ -171310,11 +172195,15 @@
 "albums": [
 {
 "t": "¡Ay!",
-"y": 2022
+"y": 2022,
+"v": 1,
+"mb": "f58ae69a-96da-42f6-81e2-dbad6c3e6824"
 },
 {
 "t": "Anticlines",
-"y": 2018
+"y": 2018,
+"v": 1,
+"mb": "7e9bc4ae-43a6-42ba-afaa-dbfabb530b74"
 }
 ],
 "subs": [
@@ -171374,7 +172263,9 @@
 "albums": [
 {
 "t": "Inner Mind Mystique",
-"y": 1996
+"y": 1996,
+"v": 1,
+"mb": "f0959cca-2787-35be-a97c-3ce0fdb58a3e"
 }
 ],
 "subs": [
@@ -171415,6 +172306,10 @@
 ],
 [
 "the-haters",
+"s"
+],
+[
+"lingua-ignota",
 "s"
 ]
 ],
@@ -171472,6 +172367,10 @@
 [
 "the-haters",
 "s"
+],
+[
+"lingua-ignota",
+"s"
 ]
 ],
 "begin": 1952,
@@ -171528,6 +172427,10 @@
 [
 "the-haters",
 "s"
+],
+[
+"lingua-ignota",
+"s"
 ]
 ],
 "begin": 1979,
@@ -171542,11 +172445,15 @@
 "albums": [
 {
 "t": "Birthdeath Experience",
-"y": 1980
+"y": 1980,
+"v": 1,
+"mb": "74749478-a6bb-317f-8261-b1ba8473732a"
 },
 {
 "t": "Great White Death",
-"y": 1985
+"y": 1985,
+"v": 1,
+"mb": "b9255cea-b6e9-3d78-8357-85aeb45f33d1"
 }
 ],
 "subs": [
@@ -171587,6 +172494,10 @@
 ],
 [
 "the-haters",
+"s"
+],
+[
+"lingua-ignota",
 "s"
 ]
 ],
@@ -171602,7 +172513,9 @@
 "albums": [
 {
 "t": "Frozen Niagara Falls",
-"y": 2015
+"y": 2015,
+"v": 1,
+"mb": "2c6ee5bd-e580-478b-b790-70acac023bcd"
 }
 ],
 "subs": [
@@ -171644,6 +172557,10 @@
 [
 "the-haters",
 "s"
+],
+[
+"lingua-ignota",
+"s"
 ]
 ],
 "type": "Person",
@@ -171657,15 +172574,21 @@
 "albums": [
 {
 "t": "Abandon",
-"y": 2013
+"y": 2013,
+"v": 1,
+"mb": "c0c8fcc6-4b70-4760-8f50-9845ddd8b28d"
 },
 {
 "t": "Bestial Burden",
-"y": 2014
+"y": 2014,
+"v": 1,
+"mb": "261cb5ed-62d1-4111-9fb2-a8d20bff2055"
 },
 {
 "t": "Devour",
-"y": 2019
+"y": 2019,
+"v": 1,
+"mb": "1b88d063-b282-452f-922e-506da6d80e0e"
 }
 ],
 "subs": [
@@ -171706,6 +172629,10 @@
 ],
 [
 "the-haters",
+"s"
+],
+[
+"lingua-ignota",
 "s"
 ]
 ],
@@ -171721,11 +172648,15 @@
 "albums": [
 {
 "t": "The Spiral",
-"y": 2016
+"y": 2016,
+"v": 1,
+"mb": "8bbc95e0-7f49-4cf8-9b05-21a487f6ac8b"
 },
 {
 "t": "The Drought",
-"y": 2018
+"y": 2018,
+"v": 1,
+"mb": "3d184d24-c238-4d00-89a0-6d14cfa73716"
 }
 ],
 "subs": [
@@ -171767,6 +172698,10 @@
 [
 "the-haters",
 "s"
+],
+[
+"lingua-ignota",
+"s"
 ]
 ],
 "begin": 1989,
@@ -171781,7 +172716,9 @@
 "albums": [
 {
 "t": "Burned Mind",
-"y": 2004
+"y": 2004,
+"v": 1,
+"mb": "de5853e9-f402-3d32-b06b-7190aeaea152"
 }
 ],
 "subs": [
@@ -171822,6 +172759,10 @@
 ],
 [
 "the-haters",
+"s"
+],
+[
+"lingua-ignota",
 "s"
 ]
 ],
@@ -171878,6 +172819,10 @@
 ],
 [
 "wolf-eyes",
+"s"
+],
+[
+"lingua-ignota",
 "s"
 ]
 ],
@@ -172173,7 +173118,7 @@
 "id": "mica-levi",
 "name": "Mica Levi",
 "country": "GB",
-"g": "f",
+"g": "nb",
 "albums": [
 {
 "t": "Under the Skin",
@@ -174844,6 +175789,14 @@
 {
 "t": "Elton John",
 "y": 1970
+},
+{
+"t": "Greatest Hits",
+"y": 1974,
+"c": [
+"Ventes #51"
+],
+"ch": 1
 }
 ],
 "subs": [
@@ -174989,7 +175942,10 @@
 {
 "t": "Gold: Greatest Hits",
 "y": 1992,
-"k": "compil"
+"k": "compil",
+"c": [
+"Ventes #25"
+]
 },
 {
 "t": "The Definitive Collection",
@@ -175679,6 +176635,7 @@
 "t": "The Joshua Tree",
 "y": 1987,
 "c": [
+"Ventes #45",
 "Pitchfork 80s #47",
 "Apple 100 #49",
 "RS500 #135",
@@ -175862,6 +176819,7 @@
 "t": "Brothers in Arms",
 "y": 1985,
 "c": [
+"Ventes #26",
 "RS500 #418"
 ]
 },
@@ -176014,11 +176972,22 @@
 "albums": [
 {
 "t": "Slippery When Wet",
-"y": 1986
+"y": 1986,
+"c": [
+"Ventes #39"
+]
 },
 {
 "t": "New Jersey",
 "y": 1988
+},
+{
+"t": "Cross Road",
+"y": 1994,
+"c": [
+"Ventes #62"
+],
+"ch": 1
 }
 ],
 "subs": [
@@ -176382,6 +177351,14 @@
 {
 "t": "Santana III",
 "y": 1971
+},
+{
+"t": "Supernatural",
+"y": 1999,
+"c": [
+"Ventes #28"
+],
+"ch": 1
 }
 ],
 "subs": [
@@ -177015,7 +177992,10 @@
 "albums": [
 {
 "t": "Happy Nation",
-"y": 1993
+"y": 1993,
+"c": [
+"Ventes #55"
+]
 },
 {
 "t": "The Bridge",
@@ -178791,6 +179771,7 @@
 "t": "Tracy Chapman",
 "y": 1988,
 "c": [
+"Ventes #73",
 "RS500 #256"
 ]
 },
@@ -181635,7 +182616,10 @@
 },
 {
 "t": "Daydream",
-"y": 1995
+"y": 1995,
+"c": [
+"Ventes #67"
+]
 },
 {
 "t": "Music Box",
@@ -182275,7 +183259,7 @@
 "id": "janelle-monae",
 "name": "Janelle Monáe",
 "country": "US",
-"g": "f",
+"g": "nb",
 "albums": [
 {
 "t": "The ArchAndroid",
@@ -182854,7 +183838,9 @@
 "albums": [
 {
 "t": "Kings of Crunk",
-"y": 2002
+"y": 2002,
+"v": 1,
+"mb": "ee1bc99b-50b1-3e43-9824-6544954f06f0"
 }
 ],
 "subs": [
@@ -182910,7 +183896,9 @@
 "albums": [
 {
 "t": "Just Be Free",
-"y": 2014
+"y": 2014,
+"v": 1,
+"mb": "e099adee-42aa-4a5c-b8dc-9c99fb6ae6ca"
 }
 ],
 "subs": [
@@ -182966,7 +183954,9 @@
 "albums": [
 {
 "t": "Who Is Mike Jones?",
-"y": 2005
+"y": 2005,
+"v": 1,
+"mb": "0aae575b-f177-3864-9822-18f8d2d6fd62"
 }
 ],
 "subs": [
@@ -183022,7 +184012,9 @@
 "albums": [
 {
 "t": "The People's Champ",
-"y": 2005
+"y": 2005,
+"v": 1,
+"mb": "2eb7a775-c072-3fee-8192-018b6b3c8f4d"
 }
 ],
 "subs": [
@@ -183078,11 +184070,15 @@
 "albums": [
 {
 "t": "Word of Mouf",
-"y": 2001
+"y": 2001,
+"v": 1,
+"mb": "ebc3e2cf-a96a-3bb6-aa3d-282d35155518"
 },
 {
 "t": "Chicken-n-Beer",
-"y": 2003
+"y": 2003,
+"v": 1,
+"mb": "051851cb-d955-3d41-86a9-a43df7d518a4"
 }
 ],
 "subs": [
@@ -183140,6 +184136,8 @@
 "t": "Rich Forever",
 "y": 2012,
 "k": "compil",
+"v": 1,
+"mb": "3c6beac7-23c4-4de7-8f33-945320397f5a",
 "c": [
 "Pitchfork 10s #141"
 ]
@@ -183147,6 +184145,8 @@
 {
 "t": "Teflon Don",
 "y": 2010,
+"v": 1,
+"mb": "2d8ce052-bcbd-44a5-a5fa-11609358716f",
 "c": [
 "RS Hip-hop #135"
 ]
@@ -183193,8 +184193,9 @@
 "s"
 ]
 ],
+"begin": 1976,
 "type": "Person",
-"mbid": "3813b7cf-5550-42bb-a23f-3d6977f7943e"
+"mbid": "13bcb2bb-db37-4397-baf5-e0f085be2d64"
 },
 {
 "id": "pimp-c",
@@ -185142,17 +186143,23 @@
 {
 "t": "The Transfiguration of Blind Joe Death",
 "y": 1965,
+"v": 1,
+"mb": "9cfc4950-da42-38e6-8257-8159f6f9cd94",
 "c": [
 "Pitchfork 60s #74"
 ]
 },
 {
 "t": "Days Have Gone By",
-"y": 1967
+"y": 1967,
+"v": 1,
+"mb": "7f2c1b6b-a1a9-380d-a94e-ba00ca72bd54"
 },
 {
 "t": "America",
-"y": 1971
+"y": 1971,
+"v": 1,
+"mb": "804dc1a4-ac5a-307e-9a2a-0b4bf7652531"
 }
 ],
 "subs": [
@@ -185320,7 +186327,9 @@
 "albums": [
 {
 "t": "Kensington Blues",
-"y": 2005
+"y": 2005,
+"v": 1,
+"mb": "b01e6350-9414-34ef-93f0-6e1125bfbd15"
 }
 ],
 "subs": [
@@ -185376,7 +186385,9 @@
 "albums": [
 {
 "t": "Fantasias for Guitar and Banjo",
-"y": 1963
+"y": 1963,
+"v": 1,
+"mb": "d2a7c8d8-ce44-322d-923c-2b069257eb30"
 }
 ],
 "subs": [
@@ -185432,11 +186443,15 @@
 "albums": [
 {
 "t": "Into the Light",
-"y": 2016
+"y": 2016,
+"v": 1,
+"mb": "16e66ddf-df48-4d6b-8806-d82b2cc2bc3b"
 },
 {
 "t": "Cloud Corner",
-"y": 2018
+"y": 2018,
+"v": 1,
+"mb": "2baf45d5-6b0c-40eb-8cde-b37742dada3b"
 }
 ],
 "subs": [
@@ -185492,7 +186507,9 @@
 "albums": [
 {
 "t": "Way Out Weather",
-"y": 2014
+"y": 2014,
+"v": 1,
+"mb": "48c4ed57-97be-4442-aa30-6dc8b6687315"
 }
 ],
 "subs": [
@@ -185548,7 +186565,9 @@
 "albums": [
 {
 "t": "Urban Driftwood",
-"y": 2021
+"y": 2021,
+"v": 1,
+"mb": "9154fc8c-c400-4ac7-a7e8-3cbe00335cb9"
 }
 ],
 "subs": [
@@ -185603,7 +186622,9 @@
 "albums": [
 {
 "t": "Modern Country",
-"y": 2016
+"y": 2016,
+"v": 1,
+"mb": "29568bf7-05a4-42d7-b223-da8ca22ddabd"
 }
 ],
 "subs": [
@@ -185659,7 +186680,9 @@
 "albums": [
 {
 "t": "Black Diamond",
-"y": 2008
+"y": 2008,
+"v": 1,
+"mb": "50035819-c6d1-3060-9bda-7ee43983ff33"
 }
 ],
 "subs": [
@@ -185719,11 +186742,15 @@
 "albums": [
 {
 "t": "Guns Don't Kill People... Lazers Do",
-"y": 2009
+"y": 2009,
+"v": 1,
+"mb": "efd1ad4c-f916-44d8-89d3-54b626a6bf3d"
 },
 {
 "t": "Peace Is the Mission",
-"y": 2015
+"y": 2015,
+"v": 1,
+"mb": "9adbc8fd-b77d-4e99-8951-8c43cfe4897b"
 }
 ],
 "subs": [
@@ -185770,7 +186797,10 @@
 "gaika",
 "s"
 ]
-]
+],
+"begin": 2008,
+"type": "Group",
+"mbid": "75be165a-ad83-4d12-bd28-f589a15c479f"
 },
 {
 "id": "nidia",
@@ -185780,7 +186810,9 @@
 "albums": [
 {
 "t": "Nídia é má, Nídia é fudida",
-"y": 2017
+"y": 2017,
+"v": 1,
+"mb": "a48cc102-8675-4f8e-9263-5eabae9eade0"
 }
 ],
 "subs": [
@@ -185828,7 +186860,8 @@
 "s"
 ]
 ],
-"mbid": "14c2c35b-b2e2-4d21-8e4b-219f4c3dd3e4"
+"type": "Person",
+"mbid": "f276dca5-1abe-4701-89e1-79dc76949678"
 },
 {
 "id": "dj-marfox",
@@ -185839,7 +186872,9 @@
 {
 "t": "Lucky Punch",
 "y": 2016,
-"k": "EP"
+"k": "EP",
+"v": 1,
+"mb": "ec8a0ab5-4025-49b2-9a0a-b0f665936a00"
 }
 ],
 "subs": [
@@ -185897,12 +186932,16 @@
 "albums": [
 {
 "t": "Asiatisch",
-"y": 2014
+"y": 2014,
+"v": 1,
+"mb": "b5d16ef6-5479-44f7-8e8f-aaa6277ed7bd"
 },
 {
 "t": "Genre-Specific Xperience",
 "y": 2011,
 "k": "EP",
+"v": 1,
+"mb": "3530bb1b-6ed2-437c-b302-d7a5d4240d3f",
 "c": [
 "Pitchfork 10s #197"
 ]
@@ -185965,7 +187004,9 @@
 "albums": [
 {
 "t": "Prender el alma",
-"y": 2015
+"y": 2015,
+"v": 1,
+"mb": "cdb66133-2ee8-4dc2-b4dd-1baa7a4e428d"
 }
 ],
 "subs": [
@@ -186025,7 +187066,9 @@
 "albums": [
 {
 "t": "Sonhos & Pesadelos",
-"y": 2019
+"y": 2019,
+"v": 1,
+"mb": "4b10e063-599b-404c-a462-7876aafd6585"
 }
 ],
 "subs": [
@@ -186084,7 +187127,9 @@
 "albums": [
 {
 "t": "Basic Volume",
-"y": 2018
+"y": 2018,
+"v": 1,
+"mb": "05394e74-856d-43fc-8ca5-b9dcf35d9479"
 }
 ],
 "subs": [
@@ -189799,6 +190844,7 @@
 "t": "Come Away With Me",
 "y": 2002,
 "c": [
+"Ventes #33",
 "RS 2000s #54"
 ],
 "ch": 1
@@ -192392,6 +193438,14 @@
 "country": "GB",
 "g": "",
 "albums": [
+{
+"t": "Unplugged",
+"y": 1992,
+"c": [
+"Ventes #36"
+],
+"ch": 1
+},
 {
 "t": "Layla and Other Assorted Love Songs",
 "y": 1970,
@@ -197715,6 +198769,10 @@
 ],
 [
 "weezer",
+"s"
+],
+[
+"the-muffs",
 "s"
 ]
 ],
@@ -205908,6 +206966,14 @@
 [
 "the-black-dahlia-murder",
 "s"
+],
+[
+"the-agonist",
+"s"
+],
+[
+"light-this-city",
+"s"
 ]
 ],
 "type": "Group"
@@ -205941,6 +207007,14 @@
 ],
 [
 "the-black-dahlia-murder",
+"s"
+],
+[
+"the-agonist",
+"s"
+],
+[
+"light-this-city",
 "s"
 ]
 ],
@@ -205976,6 +207050,14 @@
 [
 "the-black-dahlia-murder",
 "s"
+],
+[
+"the-agonist",
+"s"
+],
+[
+"light-this-city",
+"s"
 ]
 ],
 "type": "Group"
@@ -206010,6 +207092,14 @@
 [
 "in-flames",
 "s"
+],
+[
+"the-agonist",
+"s"
+],
+[
+"light-this-city",
+"s"
 ]
 ],
 "type": "Group"
@@ -206025,6 +207115,14 @@
 "y": 1983,
 "c": [
 "RS Metal #52"
+],
+"ch": 1
+},
+{
+"t": "Hysteria",
+"y": 1987,
+"c": [
+"Ventes #71"
 ],
 "ch": 1
 }
@@ -206212,6 +207310,10 @@
 [
 "trap-them",
 "s"
+],
+[
+"fuck-the-facts",
+"s"
 ]
 ],
 "type": "Group"
@@ -206269,6 +207371,10 @@
 ],
 [
 "naked-city",
+"s"
+],
+[
+"fuck-the-facts",
 "s"
 ]
 ],
@@ -208498,7 +209604,7 @@
 "id": "dragonforce",
 "name": "Dragonforce",
 "country": "GB",
-"g": "",
+"g": "fx",
 "albums": [
 {
 "t": "Inhuman Rampage",
@@ -209044,6 +210150,10 @@
 [
 "turisas",
 "s"
+],
+[
+"arkona",
+"s"
 ]
 ],
 "type": "Group"
@@ -209077,6 +210187,10 @@
 ],
 [
 "turisas",
+"s"
+],
+[
+"arkona",
 "s"
 ]
 ],
@@ -209112,6 +210226,10 @@
 [
 "turisas",
 "s"
+],
+[
+"arkona",
+"s"
 ]
 ],
 "type": "Group"
@@ -209145,6 +210263,10 @@
 ],
 [
 "the-hu",
+"s"
+],
+[
+"arkona",
 "s"
 ]
 ],
@@ -210067,6 +211189,4215 @@
 ]
 ],
 "type": "Group"
+},
+{
+"id": "kittie",
+"name": "Kittie",
+"country": "CA",
+"g": "f",
+"albums": [
+{
+"t": "Spit",
+"y": 2000
+},
+{
+"t": "Oracle",
+"y": 2001
+}
+],
+"subs": [
+"nu-metal-rap-metal"
+],
+"sim": [
+[
+"korn",
+"s"
+],
+[
+"deftones",
+"s"
+],
+[
+"linkin-park",
+"s"
+],
+[
+"system-of-a-down",
+"s"
+],
+[
+"slipknot",
+"s"
+],
+[
+"rage-against-the-machine",
+"s"
+],
+[
+"evanescence",
+"s"
+],
+[
+"limp-bizkit",
+"s"
+],
+[
+"spiritbox",
+"s"
+],
+[
+"body-count",
+"s"
+]
+]
+},
+{
+"id": "otep",
+"name": "Otep",
+"country": "US",
+"g": "fx",
+"albums": [
+{
+"t": "Sevas Tra",
+"y": 2002
+},
+{
+"t": "The Ascension",
+"y": 2007
+}
+],
+"subs": [
+"nu-metal-rap-metal"
+],
+"sim": [
+[
+"korn",
+"s"
+],
+[
+"deftones",
+"s"
+],
+[
+"linkin-park",
+"s"
+],
+[
+"system-of-a-down",
+"s"
+],
+[
+"slipknot",
+"s"
+],
+[
+"rage-against-the-machine",
+"s"
+],
+[
+"evanescence",
+"s"
+],
+[
+"limp-bizkit",
+"s"
+],
+[
+"spiritbox",
+"s"
+],
+[
+"body-count",
+"s"
+]
+]
+},
+{
+"id": "eths",
+"name": "Eths",
+"country": "FR",
+"g": "fx",
+"albums": [
+{
+"t": "Soma",
+"y": 2004
+},
+{
+"t": "Tératologie",
+"y": 2008
+}
+],
+"subs": [
+"nu-metal-rap-metal"
+],
+"sim": [
+[
+"korn",
+"s"
+],
+[
+"deftones",
+"s"
+],
+[
+"linkin-park",
+"s"
+],
+[
+"system-of-a-down",
+"s"
+],
+[
+"slipknot",
+"s"
+],
+[
+"rage-against-the-machine",
+"s"
+],
+[
+"evanescence",
+"s"
+],
+[
+"limp-bizkit",
+"s"
+],
+[
+"spiritbox",
+"s"
+],
+[
+"body-count",
+"s"
+]
+]
+},
+{
+"id": "flyleaf",
+"name": "Flyleaf",
+"country": "US",
+"g": "fx",
+"albums": [
+{
+"t": "Flyleaf",
+"y": 2005
+}
+],
+"subs": [
+"nu-metal-rap-metal"
+],
+"sim": [
+[
+"korn",
+"s"
+],
+[
+"deftones",
+"s"
+],
+[
+"linkin-park",
+"s"
+],
+[
+"system-of-a-down",
+"s"
+],
+[
+"slipknot",
+"s"
+],
+[
+"rage-against-the-machine",
+"s"
+],
+[
+"evanescence",
+"s"
+],
+[
+"limp-bizkit",
+"s"
+],
+[
+"spiritbox",
+"s"
+],
+[
+"body-count",
+"s"
+]
+]
+},
+{
+"id": "infected-rain",
+"name": "Infected Rain",
+"country": "MD",
+"g": "fx",
+"albums": [
+{
+"t": "Endorphin",
+"y": 2019
+},
+{
+"t": "Ecdysis",
+"y": 2022
+}
+],
+"subs": [
+"nu-metal-rap-metal"
+],
+"sim": [
+[
+"korn",
+"s"
+],
+[
+"deftones",
+"s"
+],
+[
+"linkin-park",
+"s"
+],
+[
+"system-of-a-down",
+"s"
+],
+[
+"slipknot",
+"s"
+],
+[
+"rage-against-the-machine",
+"s"
+],
+[
+"evanescence",
+"s"
+],
+[
+"limp-bizkit",
+"s"
+],
+[
+"spiritbox",
+"s"
+],
+[
+"body-count",
+"s"
+]
+]
+},
+{
+"id": "butcher-babies",
+"name": "Butcher Babies",
+"country": "US",
+"g": "fx",
+"albums": [
+{
+"t": "Goliath",
+"y": 2013
+},
+{
+"t": "Take It Like a Man",
+"y": 2015
+}
+],
+"subs": [
+"metalcore-mathcore"
+],
+"sim": [
+[
+"converge",
+"s"
+],
+[
+"the-dillinger-escape-plan",
+"s"
+],
+[
+"botch",
+"s"
+],
+[
+"killswitch-engage",
+"s"
+],
+[
+"poison-the-well",
+"s"
+],
+[
+"every-time-i-die",
+"s"
+],
+[
+"code-orange",
+"s"
+],
+[
+"architects",
+"s"
+],
+[
+"jinjer",
+"s"
+],
+[
+"asking-alexandria",
+"s"
+]
+]
+},
+{
+"id": "iwrestledabearonce",
+"name": "iwrestledabearonce",
+"country": "US",
+"g": "fx",
+"albums": [
+{
+"t": "It's All Happening",
+"y": 2009
+},
+{
+"t": "Late for Nothing",
+"y": 2013
+}
+],
+"subs": [
+"metalcore-mathcore"
+],
+"sim": [
+[
+"converge",
+"s"
+],
+[
+"the-dillinger-escape-plan",
+"s"
+],
+[
+"botch",
+"s"
+],
+[
+"killswitch-engage",
+"s"
+],
+[
+"poison-the-well",
+"s"
+],
+[
+"every-time-i-die",
+"s"
+],
+[
+"code-orange",
+"s"
+],
+[
+"architects",
+"s"
+],
+[
+"jinjer",
+"s"
+],
+[
+"asking-alexandria",
+"s"
+]
+]
+},
+{
+"id": "rolo-tomassi",
+"name": "Rolo Tomassi",
+"country": "GB",
+"g": "fx",
+"albums": [
+{
+"t": "Time Will Die and Love Will Bury It",
+"y": 2018
+},
+{
+"t": "Where Myth Becomes Memory",
+"y": 2022
+}
+],
+"subs": [
+"metalcore-mathcore"
+],
+"sim": [
+[
+"converge",
+"s"
+],
+[
+"the-dillinger-escape-plan",
+"s"
+],
+[
+"botch",
+"s"
+],
+[
+"killswitch-engage",
+"s"
+],
+[
+"poison-the-well",
+"s"
+],
+[
+"every-time-i-die",
+"s"
+],
+[
+"code-orange",
+"s"
+],
+[
+"architects",
+"s"
+],
+[
+"jinjer",
+"s"
+],
+[
+"asking-alexandria",
+"s"
+]
+]
+},
+{
+"id": "pupil-slicer",
+"name": "Pupil Slicer",
+"country": "GB",
+"g": "fx",
+"albums": [
+{
+"t": "Mirrors",
+"y": 2021
+},
+{
+"t": "Blossom",
+"y": 2023
+}
+],
+"subs": [
+"metalcore-mathcore"
+],
+"sim": [
+[
+"converge",
+"s"
+],
+[
+"the-dillinger-escape-plan",
+"s"
+],
+[
+"botch",
+"s"
+],
+[
+"killswitch-engage",
+"s"
+],
+[
+"poison-the-well",
+"s"
+],
+[
+"every-time-i-die",
+"s"
+],
+[
+"code-orange",
+"s"
+],
+[
+"architects",
+"s"
+],
+[
+"jinjer",
+"s"
+],
+[
+"asking-alexandria",
+"s"
+]
+]
+},
+{
+"id": "seeyouspacecowboy",
+"name": "SeeYouSpaceCowboy",
+"country": "US",
+"g": "fx",
+"albums": [
+{
+"t": "The Correlation Between Entrance and Exit Wounds",
+"y": 2019
+}
+],
+"subs": [
+"metalcore-mathcore"
+],
+"sim": [
+[
+"converge",
+"s"
+],
+[
+"the-dillinger-escape-plan",
+"s"
+],
+[
+"botch",
+"s"
+],
+[
+"killswitch-engage",
+"s"
+],
+[
+"poison-the-well",
+"s"
+],
+[
+"every-time-i-die",
+"s"
+],
+[
+"code-orange",
+"s"
+],
+[
+"architects",
+"s"
+],
+[
+"jinjer",
+"s"
+],
+[
+"asking-alexandria",
+"s"
+]
+]
+},
+{
+"id": "walls-of-jericho",
+"name": "Walls of Jericho",
+"country": "US",
+"g": "fx",
+"albums": [
+{
+"t": "With Devils Amongst Us All",
+"y": 2006
+}
+],
+"subs": [
+"metalcore-mathcore"
+],
+"sim": [
+[
+"converge",
+"s"
+],
+[
+"the-dillinger-escape-plan",
+"s"
+],
+[
+"botch",
+"s"
+],
+[
+"killswitch-engage",
+"s"
+],
+[
+"poison-the-well",
+"s"
+],
+[
+"every-time-i-die",
+"s"
+],
+[
+"code-orange",
+"s"
+],
+[
+"architects",
+"s"
+],
+[
+"jinjer",
+"s"
+],
+[
+"asking-alexandria",
+"s"
+]
+]
+},
+{
+"id": "despised-icon",
+"name": "Despised Icon",
+"country": "CA",
+"g": "fx",
+"albums": [
+{
+"t": "Consumed by Your Poison",
+"y": 2002
+},
+{
+"t": "The Ills of Modern Man",
+"y": 2007
+}
+],
+"subs": [
+"metalcore-mathcore"
+],
+"sim": [
+[
+"converge",
+"s"
+],
+[
+"the-dillinger-escape-plan",
+"s"
+],
+[
+"botch",
+"s"
+],
+[
+"killswitch-engage",
+"s"
+],
+[
+"poison-the-well",
+"s"
+],
+[
+"every-time-i-die",
+"s"
+],
+[
+"code-orange",
+"s"
+],
+[
+"architects",
+"s"
+],
+[
+"jinjer",
+"s"
+],
+[
+"asking-alexandria",
+"s"
+]
+]
+},
+{
+"id": "passcode",
+"name": "PassCode",
+"country": "JP",
+"g": "f",
+"albums": [
+{
+"t": "Zenith",
+"y": 2017
+}
+],
+"subs": [
+"metalcore-mathcore"
+],
+"sim": [
+[
+"converge",
+"s"
+],
+[
+"the-dillinger-escape-plan",
+"s"
+],
+[
+"botch",
+"s"
+],
+[
+"killswitch-engage",
+"s"
+],
+[
+"poison-the-well",
+"s"
+],
+[
+"every-time-i-die",
+"s"
+],
+[
+"code-orange",
+"s"
+],
+[
+"architects",
+"s"
+],
+[
+"jinjer",
+"s"
+],
+[
+"asking-alexandria",
+"s"
+]
+]
+},
+{
+"id": "venom-prison",
+"name": "Venom Prison",
+"country": "GB",
+"g": "fx",
+"albums": [
+{
+"t": "Animus",
+"y": 2016
+},
+{
+"t": "Samsara",
+"y": 2019
+}
+],
+"subs": [
+"death-metal"
+],
+"sim": [
+[
+"death",
+"s"
+],
+[
+"morbid-angel",
+"s"
+],
+[
+"obituary",
+"s"
+],
+[
+"cannibal-corpse",
+"s"
+],
+[
+"entombed",
+"s"
+],
+[
+"dismember",
+"s"
+],
+[
+"autopsy",
+"s"
+],
+[
+"at-the-gates",
+"s"
+],
+[
+"arch-enemy",
+"s"
+],
+[
+"gorguts",
+"s"
+]
+]
+},
+{
+"id": "landmine-marathon",
+"name": "Landmine Marathon",
+"country": "US",
+"g": "fx",
+"albums": [
+{
+"t": "Rusted Eyes Awake",
+"y": 2008
+}
+],
+"subs": [
+"death-metal"
+],
+"sim": [
+[
+"death",
+"s"
+],
+[
+"morbid-angel",
+"s"
+],
+[
+"obituary",
+"s"
+],
+[
+"cannibal-corpse",
+"s"
+],
+[
+"entombed",
+"s"
+],
+[
+"dismember",
+"s"
+],
+[
+"autopsy",
+"s"
+],
+[
+"at-the-gates",
+"s"
+],
+[
+"arch-enemy",
+"s"
+],
+[
+"gorguts",
+"s"
+]
+]
+},
+{
+"id": "vastum",
+"name": "Vastum",
+"country": "US",
+"g": "fx",
+"albums": [
+{
+"t": "Hole Below",
+"y": 2015
+}
+],
+"subs": [
+"death-metal"
+],
+"sim": [
+[
+"death",
+"s"
+],
+[
+"morbid-angel",
+"s"
+],
+[
+"obituary",
+"s"
+],
+[
+"cannibal-corpse",
+"s"
+],
+[
+"entombed",
+"s"
+],
+[
+"dismember",
+"s"
+],
+[
+"autopsy",
+"s"
+],
+[
+"at-the-gates",
+"s"
+],
+[
+"arch-enemy",
+"s"
+],
+[
+"gorguts",
+"s"
+]
+]
+},
+{
+"id": "cerebral-bore",
+"name": "Cerebral Bore",
+"country": "GB",
+"g": "fx",
+"albums": [
+{
+"t": "Maniacal Miscreation",
+"y": 2011
+}
+],
+"subs": [
+"death-metal"
+],
+"sim": [
+[
+"death",
+"s"
+],
+[
+"morbid-angel",
+"s"
+],
+[
+"obituary",
+"s"
+],
+[
+"cannibal-corpse",
+"s"
+],
+[
+"entombed",
+"s"
+],
+[
+"dismember",
+"s"
+],
+[
+"autopsy",
+"s"
+],
+[
+"at-the-gates",
+"s"
+],
+[
+"arch-enemy",
+"s"
+],
+[
+"gorguts",
+"s"
+]
+]
+},
+{
+"id": "the-agonist",
+"name": "The Agonist",
+"country": "CA",
+"g": "fx",
+"albums": [
+{
+"t": "Lullabies for the Dormant Mind",
+"y": 2009
+},
+{
+"t": "Prisoners",
+"y": 2012
+}
+],
+"subs": [
+"death-metal-melodique"
+],
+"sim": [
+[
+"amorphis",
+"s"
+],
+[
+"children-of-bodom",
+"s"
+],
+[
+"in-flames",
+"s"
+],
+[
+"the-black-dahlia-murder",
+"s"
+],
+[
+"light-this-city",
+"s"
+]
+]
+},
+{
+"id": "light-this-city",
+"name": "Light This City",
+"country": "US",
+"g": "fx",
+"albums": [
+{
+"t": "Remains of the Gods",
+"y": 2005
+}
+],
+"subs": [
+"death-metal-melodique"
+],
+"sim": [
+[
+"amorphis",
+"s"
+],
+[
+"children-of-bodom",
+"s"
+],
+[
+"in-flames",
+"s"
+],
+[
+"the-black-dahlia-murder",
+"s"
+],
+[
+"the-agonist",
+"s"
+]
+]
+},
+{
+"id": "darkspace",
+"name": "Darkspace",
+"country": "CH",
+"g": "fx",
+"albums": [
+{
+"t": "Dark Space III",
+"y": 2008
+}
+],
+"subs": [
+"black-metal"
+],
+"sim": [
+[
+"bathory",
+"s"
+],
+[
+"mayhem",
+"s"
+],
+[
+"darkthrone",
+"s"
+],
+[
+"emperor",
+"s"
+],
+[
+"immortal",
+"s"
+],
+[
+"burzum",
+"s"
+],
+[
+"satyricon",
+"s"
+],
+[
+"celtic-frost",
+"s"
+],
+[
+"blut-aus-nord",
+"s"
+],
+[
+"deathspell-omega",
+"s"
+]
+]
+},
+{
+"id": "cadaveria",
+"name": "Cadaveria",
+"country": "IT",
+"g": "fx",
+"albums": [
+{
+"t": "The Shadows' Madame",
+"y": 2002
+}
+],
+"subs": [
+"black-metal"
+],
+"sim": [
+[
+"bathory",
+"s"
+],
+[
+"mayhem",
+"s"
+],
+[
+"darkthrone",
+"s"
+],
+[
+"emperor",
+"s"
+],
+[
+"immortal",
+"s"
+],
+[
+"burzum",
+"s"
+],
+[
+"satyricon",
+"s"
+],
+[
+"celtic-frost",
+"s"
+],
+[
+"blut-aus-nord",
+"s"
+],
+[
+"deathspell-omega",
+"s"
+]
+]
+},
+{
+"id": "opera-ix",
+"name": "Opera IX",
+"country": "IT",
+"g": "fx",
+"albums": [
+{
+"t": "The Call of the Wood",
+"y": 1995
+}
+],
+"subs": [
+"black-metal"
+],
+"sim": [
+[
+"bathory",
+"s"
+],
+[
+"mayhem",
+"s"
+],
+[
+"darkthrone",
+"s"
+],
+[
+"emperor",
+"s"
+],
+[
+"immortal",
+"s"
+],
+[
+"burzum",
+"s"
+],
+[
+"satyricon",
+"s"
+],
+[
+"celtic-frost",
+"s"
+],
+[
+"blut-aus-nord",
+"s"
+],
+[
+"deathspell-omega",
+"s"
+]
+]
+},
+{
+"id": "ludicra",
+"name": "Ludicra",
+"country": "US",
+"g": "fx",
+"albums": [
+{
+"t": "The Tenant",
+"y": 2010
+}
+],
+"subs": [
+"black-metal"
+],
+"sim": [
+[
+"bathory",
+"s"
+],
+[
+"mayhem",
+"s"
+],
+[
+"darkthrone",
+"s"
+],
+[
+"emperor",
+"s"
+],
+[
+"immortal",
+"s"
+],
+[
+"burzum",
+"s"
+],
+[
+"satyricon",
+"s"
+],
+[
+"celtic-frost",
+"s"
+],
+[
+"blut-aus-nord",
+"s"
+],
+[
+"deathspell-omega",
+"s"
+]
+]
+},
+{
+"id": "gallhammer",
+"name": "Gallhammer",
+"country": "JP",
+"g": "f",
+"albums": [
+{
+"t": "Ill Innocence",
+"y": 2007
+}
+],
+"subs": [
+"black-metal"
+],
+"sim": [
+[
+"bathory",
+"s"
+],
+[
+"mayhem",
+"s"
+],
+[
+"darkthrone",
+"s"
+],
+[
+"emperor",
+"s"
+],
+[
+"immortal",
+"s"
+],
+[
+"burzum",
+"s"
+],
+[
+"satyricon",
+"s"
+],
+[
+"celtic-frost",
+"s"
+],
+[
+"blut-aus-nord",
+"s"
+],
+[
+"deathspell-omega",
+"s"
+]
+]
+},
+{
+"id": "sigh",
+"name": "Sigh",
+"country": "JP",
+"g": "fx",
+"albums": [
+{
+"t": "Imaginary Sonicscape",
+"y": 2001
+},
+{
+"t": "Scenes from Hell",
+"y": 2010
+}
+],
+"subs": [
+"black-metal"
+],
+"sim": [
+[
+"bathory",
+"s"
+],
+[
+"mayhem",
+"s"
+],
+[
+"darkthrone",
+"s"
+],
+[
+"emperor",
+"s"
+],
+[
+"immortal",
+"s"
+],
+[
+"burzum",
+"s"
+],
+[
+"satyricon",
+"s"
+],
+[
+"celtic-frost",
+"s"
+],
+[
+"blut-aus-nord",
+"s"
+],
+[
+"deathspell-omega",
+"s"
+]
+]
+},
+{
+"id": "hulder",
+"name": "Hulder",
+"country": "US",
+"g": "f",
+"albums": [
+{
+"t": "Godslastering: Hymns of a Forlorn Peasantry",
+"y": 2021
+}
+],
+"subs": [
+"black-metal"
+],
+"sim": [
+[
+"bathory",
+"s"
+],
+[
+"mayhem",
+"s"
+],
+[
+"darkthrone",
+"s"
+],
+[
+"emperor",
+"s"
+],
+[
+"immortal",
+"s"
+],
+[
+"burzum",
+"s"
+],
+[
+"satyricon",
+"s"
+],
+[
+"celtic-frost",
+"s"
+],
+[
+"blut-aus-nord",
+"s"
+],
+[
+"deathspell-omega",
+"s"
+]
+]
+},
+{
+"id": "sylvaine",
+"name": "Sylvaine",
+"country": "NO",
+"g": "f",
+"albums": [
+{
+"t": "Atoms Aligned, Coming Undone",
+"y": 2018
+},
+{
+"t": "Nova",
+"y": 2022
+}
+],
+"subs": [
+"blackgaze-post-black-metal"
+],
+"sim": [
+[
+"alcest",
+"s"
+],
+[
+"deafheaven",
+"s"
+],
+[
+"wolves-in-the-throne-room",
+"s"
+],
+[
+"agalloch",
+"s"
+],
+[
+"myrkur",
+"s"
+],
+[
+"lantlos",
+"s"
+],
+[
+"liturgy",
+"s"
+]
+]
+},
+{
+"id": "thorr-s-hammer",
+"name": "Thorr's Hammer",
+"country": "NO",
+"g": "fx",
+"albums": [
+{
+"t": "Dommedagsnatt",
+"y": 1996
+}
+],
+"subs": [
+"doom-metal"
+],
+"sim": [
+[
+"candlemass",
+"s"
+],
+[
+"saint-vitus",
+"s"
+],
+[
+"pentagram",
+"s"
+],
+[
+"trouble",
+"s"
+],
+[
+"electric-wizard",
+"s"
+],
+[
+"cathedral",
+"s"
+],
+[
+"my-dying-bride",
+"s"
+],
+[
+"windhand",
+"s"
+],
+[
+"pallbearer",
+"s"
+],
+[
+"sleep",
+"s"
+]
+]
+},
+{
+"id": "mares-of-thrace",
+"name": "Mares of Thrace",
+"country": "CA",
+"g": "f",
+"albums": [
+{
+"t": "The Pilgrimage",
+"y": 2012
+}
+],
+"subs": [
+"sludge-metal"
+],
+"sim": [
+[
+"melvins",
+"s"
+],
+[
+"eyehategod",
+"s"
+],
+[
+"crowbar",
+"s"
+],
+[
+"mastodon",
+"s"
+],
+[
+"baroness",
+"s"
+],
+[
+"kylesa",
+"s"
+],
+[
+"acid-bath",
+"s"
+],
+[
+"neurosis",
+"s"
+],
+[
+"thou",
+"s"
+],
+[
+"rwake",
+"s"
+]
+]
+},
+{
+"id": "rwake",
+"name": "Rwake",
+"country": "US",
+"g": "fx",
+"albums": [
+{
+"t": "Voices of Omens",
+"y": 2007
+}
+],
+"subs": [
+"sludge-metal"
+],
+"sim": [
+[
+"melvins",
+"s"
+],
+[
+"eyehategod",
+"s"
+],
+[
+"crowbar",
+"s"
+],
+[
+"mastodon",
+"s"
+],
+[
+"baroness",
+"s"
+],
+[
+"kylesa",
+"s"
+],
+[
+"acid-bath",
+"s"
+],
+[
+"neurosis",
+"s"
+],
+[
+"thou",
+"s"
+],
+[
+"mares-of-thrace",
+"s"
+]
+]
+},
+{
+"id": "obscure-sphinx",
+"name": "Obscure Sphinx",
+"country": "PL",
+"g": "fx",
+"albums": [
+{
+"t": "Void Mother",
+"y": 2013
+}
+],
+"subs": [
+"post-metal"
+],
+"sim": [
+[
+"neurosis",
+"s"
+],
+[
+"isis",
+"s"
+],
+[
+"cult-of-luna",
+"s"
+],
+[
+"pelican",
+"s"
+],
+[
+"russian-circles",
+"s"
+],
+[
+"amenra",
+"s"
+],
+[
+"jesu",
+"s"
+],
+[
+"chelsea-wolfe",
+"s"
+],
+[
+"oathbreaker",
+"s"
+],
+[
+"year-of-no-light",
+"s"
+]
+]
+},
+{
+"id": "svalbard",
+"name": "Svalbard",
+"country": "GB",
+"g": "fx",
+"albums": [
+{
+"t": "When I Die, Will I Get Better?",
+"y": 2020
+}
+],
+"subs": [
+"post-metal"
+],
+"sim": [
+[
+"neurosis",
+"s"
+],
+[
+"isis",
+"s"
+],
+[
+"cult-of-luna",
+"s"
+],
+[
+"pelican",
+"s"
+],
+[
+"russian-circles",
+"s"
+],
+[
+"amenra",
+"s"
+],
+[
+"jesu",
+"s"
+],
+[
+"chelsea-wolfe",
+"s"
+],
+[
+"oathbreaker",
+"s"
+],
+[
+"year-of-no-light",
+"s"
+]
+]
+},
+{
+"id": "nervosa",
+"name": "Nervosa",
+"country": "BR",
+"g": "f",
+"albums": [
+{
+"t": "Agony",
+"y": 2016
+},
+{
+"t": "Perpetual Chaos",
+"y": 2021
+}
+],
+"subs": [
+"thrash-metal"
+],
+"sim": [
+[
+"metallica",
+"s"
+],
+[
+"slayer",
+"s"
+],
+[
+"megadeth",
+"s"
+],
+[
+"anthrax",
+"s"
+],
+[
+"exodus",
+"s"
+],
+[
+"testament",
+"s"
+],
+[
+"kreator",
+"s"
+],
+[
+"sepultura",
+"s"
+],
+[
+"sodom",
+"s"
+],
+[
+"holy-moses",
+"s"
+]
+]
+},
+{
+"id": "fuck-the-facts",
+"name": "Fuck the Facts",
+"country": "CA",
+"g": "fx",
+"albums": [
+{
+"t": "Disgorge Mexico",
+"y": 2008
+}
+],
+"subs": [
+"grindcore"
+],
+"sim": [
+[
+"napalm-death",
+"s"
+],
+[
+"carcass",
+"s"
+],
+[
+"repulsion",
+"s"
+],
+[
+"terrorizer",
+"s"
+],
+[
+"pig-destroyer",
+"s"
+],
+[
+"brutal-truth",
+"s"
+],
+[
+"nasum",
+"s"
+],
+[
+"agoraphobic-nosebleed",
+"s"
+],
+[
+"naked-city",
+"s"
+],
+[
+"trap-them",
+"s"
+]
+]
+},
+{
+"id": "grindmother",
+"name": "Grindmother",
+"country": "CA",
+"g": "fx",
+"albums": [
+{
+"t": "Age of Enslavement",
+"y": 2016
+}
+],
+"subs": [
+"grindcore"
+],
+"sim": [
+[
+"napalm-death",
+"s"
+],
+[
+"carcass",
+"s"
+],
+[
+"repulsion",
+"s"
+],
+[
+"terrorizer",
+"s"
+],
+[
+"pig-destroyer",
+"s"
+],
+[
+"brutal-truth",
+"s"
+],
+[
+"nasum",
+"s"
+],
+[
+"agoraphobic-nosebleed",
+"s"
+],
+[
+"naked-city",
+"s"
+],
+[
+"trap-them",
+"s"
+]
+]
+},
+{
+"id": "seven-spires",
+"name": "Seven Spires",
+"country": "US",
+"g": "fx",
+"albums": [
+{
+"t": "Emerald Seas",
+"y": 2020
+}
+],
+"subs": [
+"metal-symphonique-gothique"
+],
+"sim": [
+[
+"nightwish",
+"s"
+],
+[
+"within-temptation",
+"s"
+],
+[
+"epica",
+"s"
+],
+[
+"lacuna-coil",
+"s"
+],
+[
+"the-gathering",
+"s"
+],
+[
+"theatre-of-tragedy",
+"s"
+],
+[
+"tristania",
+"s"
+],
+[
+"type-o-negative",
+"s"
+],
+[
+"paradise-lost",
+"s"
+],
+[
+"anathema",
+"s"
+]
+]
+},
+{
+"id": "arkona",
+"name": "Arkona",
+"country": "RU",
+"g": "fx",
+"albums": [
+{
+"t": "Goi, Rode, Goi!",
+"y": 2009
+},
+{
+"t": "Slovo",
+"y": 2011
+}
+],
+"subs": [
+"viking-folk-metal"
+],
+"sim": [
+[
+"amon-amarth",
+"s"
+],
+[
+"enslaved",
+"s"
+],
+[
+"the-hu",
+"s"
+],
+[
+"turisas",
+"s"
+]
+]
+},
+{
+"id": "poppy",
+"name": "Poppy",
+"country": "US",
+"g": "f",
+"albums": [
+{
+"t": "I Disagree",
+"y": 2020
+},
+{
+"t": "Negative Spaces",
+"y": 2024
+}
+],
+"subs": [
+"metal-industriel"
+],
+"sim": [
+[
+"nine-inch-nails",
+"s"
+],
+[
+"ministry",
+"s"
+],
+[
+"godflesh",
+"s"
+],
+[
+"rammstein",
+"s"
+],
+[
+"marilyn-manson",
+"s"
+],
+[
+"fear-factory",
+"s"
+],
+[
+"kmfdm",
+"s"
+],
+[
+"author-punisher",
+"s"
+],
+[
+"3teeth",
+"s"
+],
+[
+"life-of-agony",
+"s"
+]
+]
+},
+{
+"id": "scowl",
+"name": "Scowl",
+"country": "US",
+"g": "fx",
+"albums": [
+{
+"t": "How Flowers Grow",
+"y": 2021
+}
+],
+"subs": [
+"hardcore-punk"
+],
+"sim": [
+[
+"black-flag",
+"s"
+],
+[
+"minor-threat",
+"s"
+],
+[
+"dead-kennedys",
+"s"
+],
+[
+"bad-brains",
+"s"
+],
+[
+"husker-du",
+"s"
+],
+[
+"minutemen",
+"s"
+],
+[
+"circle-jerks",
+"s"
+],
+[
+"discharge",
+"s"
+],
+[
+"flipper",
+"s"
+],
+[
+"g-l-o-s-s",
+"s"
+]
+]
+},
+{
+"id": "gouge-away",
+"name": "Gouge Away",
+"country": "US",
+"g": "fx",
+"albums": [
+{
+"t": "Burnt Sugar",
+"y": 2018
+}
+],
+"subs": [
+"hardcore-punk"
+],
+"sim": [
+[
+"black-flag",
+"s"
+],
+[
+"minor-threat",
+"s"
+],
+[
+"dead-kennedys",
+"s"
+],
+[
+"bad-brains",
+"s"
+],
+[
+"husker-du",
+"s"
+],
+[
+"minutemen",
+"s"
+],
+[
+"circle-jerks",
+"s"
+],
+[
+"discharge",
+"s"
+],
+[
+"flipper",
+"s"
+],
+[
+"g-l-o-s-s",
+"s"
+]
+]
+},
+{
+"id": "the-armed",
+"name": "The Armed",
+"country": "US",
+"g": "fx",
+"albums": [
+{
+"t": "Ultrapop",
+"y": 2021
+}
+],
+"subs": [
+"hardcore-punk"
+],
+"sim": [
+[
+"black-flag",
+"s"
+],
+[
+"minor-threat",
+"s"
+],
+[
+"dead-kennedys",
+"s"
+],
+[
+"bad-brains",
+"s"
+],
+[
+"husker-du",
+"s"
+],
+[
+"minutemen",
+"s"
+],
+[
+"circle-jerks",
+"s"
+],
+[
+"discharge",
+"s"
+],
+[
+"flipper",
+"s"
+],
+[
+"g-l-o-s-s",
+"s"
+]
+]
+},
+{
+"id": "the-distillers",
+"name": "The Distillers",
+"country": "US",
+"g": "fx",
+"albums": [
+{
+"t": "Sing Sing Death House",
+"y": 2002
+},
+{
+"t": "Coral Fang",
+"y": 2003
+}
+],
+"subs": [
+"punk-rock"
+],
+"sim": [
+[
+"ramones",
+"s"
+],
+[
+"sex-pistols",
+"s"
+],
+[
+"the-clash",
+"s"
+],
+[
+"buzzcocks",
+"s"
+],
+[
+"the-damned",
+"s"
+],
+[
+"x",
+"s"
+],
+[
+"the-slits",
+"s"
+],
+[
+"x-ray-spex",
+"s"
+],
+[
+"wire",
+"s"
+],
+[
+"stiff-little-fingers",
+"s"
+]
+]
+},
+{
+"id": "mannequin-pussy",
+"name": "Mannequin Pussy",
+"country": "US",
+"g": "fx",
+"albums": [
+{
+"t": "Patience",
+"y": 2019
+},
+{
+"t": "I Got Heaven",
+"y": 2024
+}
+],
+"subs": [
+"punk-rock"
+],
+"sim": [
+[
+"ramones",
+"s"
+],
+[
+"sex-pistols",
+"s"
+],
+[
+"the-clash",
+"s"
+],
+[
+"buzzcocks",
+"s"
+],
+[
+"the-damned",
+"s"
+],
+[
+"x",
+"s"
+],
+[
+"the-slits",
+"s"
+],
+[
+"x-ray-spex",
+"s"
+],
+[
+"wire",
+"s"
+],
+[
+"stiff-little-fingers",
+"s"
+]
+]
+},
+{
+"id": "against-me",
+"name": "Against Me!",
+"country": "US",
+"g": "fx",
+"albums": [
+{
+"t": "Reinventing Axl Rose",
+"y": 2002
+},
+{
+"t": "New Wave",
+"y": 2007
+},
+{
+"t": "Transgender Dysphoria Blues",
+"y": 2014
+}
+],
+"subs": [
+"punk-rock"
+],
+"sim": [
+[
+"ramones",
+"s"
+],
+[
+"sex-pistols",
+"s"
+],
+[
+"the-clash",
+"s"
+],
+[
+"buzzcocks",
+"s"
+],
+[
+"the-damned",
+"s"
+],
+[
+"x",
+"s"
+],
+[
+"the-slits",
+"s"
+],
+[
+"x-ray-spex",
+"s"
+],
+[
+"wire",
+"s"
+],
+[
+"stiff-little-fingers",
+"s"
+]
+]
+},
+{
+"id": "the-muffs",
+"name": "The Muffs",
+"country": "US",
+"g": "fx",
+"albums": [
+{
+"t": "The Muffs",
+"y": 1993
+},
+{
+"t": "Blonder and Blonder",
+"y": 1995
+}
+],
+"subs": [
+"pop-punk-emo-pop"
+],
+"sim": [
+[
+"green-day",
+"s"
+],
+[
+"blink-182",
+"s"
+],
+[
+"paramore",
+"s"
+],
+[
+"avril-lavigne",
+"s"
+],
+[
+"my-chemical-romance",
+"s"
+],
+[
+"fall-out-boy",
+"s"
+],
+[
+"jimmy-eat-world",
+"s"
+],
+[
+"weezer",
+"s"
+],
+[
+"joyce-manor",
+"s"
+]
+]
+},
+{
+"id": "circle-takes-the-square",
+"name": "Circle Takes the Square",
+"country": "US",
+"g": "fx",
+"albums": [
+{
+"t": "As the Roots Undo",
+"y": 2004
+}
+],
+"subs": [
+"post-hardcore"
+],
+"sim": [
+[
+"fugazi",
+"s"
+],
+[
+"at-the-drive-in",
+"s"
+],
+[
+"refused",
+"s"
+],
+[
+"drive-like-jehu",
+"s"
+],
+[
+"quicksand",
+"s"
+],
+[
+"glassjaw",
+"s"
+],
+[
+"thursday",
+"s"
+],
+[
+"and-you-will-know-us-by-the-trail-of-dead",
+"s"
+],
+[
+"jawbox",
+"s"
+],
+[
+"pierce-the-veil",
+"s"
+]
+]
+},
+{
+"id": "petrol-girls",
+"name": "Petrol Girls",
+"country": "GB",
+"g": "fx",
+"albums": [
+{
+"t": "Talk of Violence",
+"y": 2016
+},
+{
+"t": "Baby",
+"y": 2022
+}
+],
+"subs": [
+"post-hardcore"
+],
+"sim": [
+[
+"fugazi",
+"s"
+],
+[
+"at-the-drive-in",
+"s"
+],
+[
+"refused",
+"s"
+],
+[
+"drive-like-jehu",
+"s"
+],
+[
+"quicksand",
+"s"
+],
+[
+"glassjaw",
+"s"
+],
+[
+"thursday",
+"s"
+],
+[
+"and-you-will-know-us-by-the-trail-of-dead",
+"s"
+],
+[
+"jawbox",
+"s"
+],
+[
+"pierce-the-veil",
+"s"
+]
+]
+},
+{
+"id": "stolen-babies",
+"name": "Stolen Babies",
+"country": "US",
+"g": "fx",
+"albums": [
+{
+"t": "There Be Squabbles Ahead",
+"y": 2006
+}
+],
+"subs": [
+"rock-experimental-avant-rock"
+],
+"sim": [
+[
+"captain-beefheart-his-magic-band",
+"s"
+],
+[
+"frank-zappa",
+"s"
+],
+[
+"the-residents",
+"s"
+],
+[
+"henry-cow",
+"s"
+],
+[
+"pere-ubu",
+"s"
+],
+[
+"this-heat",
+"s"
+],
+[
+"swans",
+"s"
+],
+[
+"deerhoof",
+"s"
+],
+[
+"glenn-branca",
+"s"
+],
+[
+"jim-orourke",
+"s"
+]
+]
+},
+{
+"id": "ezra-furman",
+"name": "Ezra Furman",
+"country": "US",
+"g": "f",
+"albums": [
+{
+"t": "Perpetual Motion People",
+"y": 2015
+},
+{
+"t": "Transangelic Exodus",
+"y": 2018
+},
+{
+"t": "All of Us Flames",
+"y": 2022
+}
+],
+"subs": [
+"indie-rock-contemporain"
+],
+"sim": [
+[
+"big-thief",
+"s"
+],
+[
+"mitski",
+"s"
+],
+[
+"phoebe-bridgers",
+"s"
+],
+[
+"boygenius",
+"s"
+],
+[
+"japanese-breakfast",
+"s"
+],
+[
+"snail-mail",
+"s"
+],
+[
+"waxahatchee",
+"s"
+],
+[
+"courtney-barnett",
+"s"
+],
+[
+"soccer-mommy",
+"s"
+],
+[
+"angel-olsen",
+"s"
+]
+]
+},
+{
+"id": "tash-sultana",
+"name": "Tash Sultana",
+"country": "AU",
+"g": "nb",
+"albums": [
+{
+"t": "Flow State",
+"y": 2018
+},
+{
+"t": "Terra Firma",
+"y": 2021
+}
+],
+"subs": [
+"indie-rock-contemporain"
+],
+"sim": [
+[
+"big-thief",
+"s"
+],
+[
+"mitski",
+"s"
+],
+[
+"phoebe-bridgers",
+"s"
+],
+[
+"boygenius",
+"s"
+],
+[
+"japanese-breakfast",
+"s"
+],
+[
+"snail-mail",
+"s"
+],
+[
+"waxahatchee",
+"s"
+],
+[
+"courtney-barnett",
+"s"
+],
+[
+"soccer-mommy",
+"s"
+],
+[
+"angel-olsen",
+"s"
+]
+]
+},
+{
+"id": "g-flip",
+"name": "G Flip",
+"country": "AU",
+"g": "nb",
+"albums": [
+{
+"t": "About Us",
+"y": 2019
+},
+{
+"t": "Drummer",
+"y": 2023
+}
+],
+"subs": [
+"indie-rock-contemporain"
+],
+"sim": [
+[
+"big-thief",
+"s"
+],
+[
+"mitski",
+"s"
+],
+[
+"phoebe-bridgers",
+"s"
+],
+[
+"boygenius",
+"s"
+],
+[
+"japanese-breakfast",
+"s"
+],
+[
+"snail-mail",
+"s"
+],
+[
+"waxahatchee",
+"s"
+],
+[
+"courtney-barnett",
+"s"
+],
+[
+"soccer-mommy",
+"s"
+],
+[
+"angel-olsen",
+"s"
+]
+]
+},
+{
+"id": "boston",
+"name": "Boston",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Boston",
+"y": 1976,
+"c": [
+"Ventes #66"
+]
+},
+{
+"t": "Don't Look Back",
+"y": 1978
+}
+],
+"subs": [
+"classic-rock-americain"
+],
+"sim": [
+[
+"bruce-springsteen",
+"s"
+],
+[
+"creedence-clearwater-revival",
+"s"
+],
+[
+"tom-petty-and-the-heartbreakers",
+"s"
+],
+[
+"eagles",
+"s"
+],
+[
+"neil-young",
+"s"
+],
+[
+"the-band",
+"s"
+],
+[
+"stevie-nicks",
+"s"
+],
+[
+"pat-benatar",
+"s"
+]
+]
+},
+{
+"id": "journey",
+"name": "Journey",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Escape",
+"y": 1981
+},
+{
+"t": "Frontiers",
+"y": 1983
+},
+{
+"t": "Greatest Hits",
+"y": 1988,
+"c": [
+"Ventes #40"
+],
+"ch": 1
+}
+],
+"subs": [
+"rock-de-stade-80s-2000s"
+],
+"sim": [
+[
+"queen",
+"s"
+],
+[
+"bruce-springsteen",
+"s"
+],
+[
+"the-cranberries",
+"s"
+],
+[
+"u2",
+"s"
+],
+[
+"coldplay",
+"s"
+],
+[
+"dire-straits",
+"s"
+],
+[
+"red-hot-chili-peppers",
+"s"
+],
+[
+"bon-jovi",
+"s"
+],
+[
+"muse",
+"s"
+],
+[
+"the-killers",
+"s"
+]
+]
+},
+{
+"id": "meat-loaf",
+"name": "Meat Loaf",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Bat Out of Hell",
+"y": 1977,
+"c": [
+"Ventes #9"
+]
+}
+],
+"subs": [
+"rock-de-stade-80s-2000s"
+],
+"sim": [
+[
+"queen",
+"s"
+],
+[
+"bruce-springsteen",
+"s"
+],
+[
+"the-cranberries",
+"s"
+],
+[
+"u2",
+"s"
+],
+[
+"coldplay",
+"s"
+],
+[
+"dire-straits",
+"s"
+],
+[
+"red-hot-chili-peppers",
+"s"
+],
+[
+"bon-jovi",
+"s"
+],
+[
+"muse",
+"s"
+],
+[
+"the-killers",
+"s"
+]
+]
+},
+{
+"id": "hootie-the-blowfish",
+"name": "Hootie & the Blowfish",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Cracked Rear View",
+"y": 1994,
+"c": [
+"Ventes #64"
+]
+}
+],
+"subs": [
+"rock-alternatif-90s"
+],
+"sim": [
+[
+"the-breeders",
+"s"
+],
+[
+"hole",
+"s"
+],
+[
+"the-cranberries",
+"s"
+],
+[
+"garbage",
+"s"
+],
+[
+"smashing-pumpkins",
+"s"
+],
+[
+"radiohead",
+"s"
+],
+[
+"belly",
+"s"
+],
+[
+"veruca-salt",
+"s"
+],
+[
+"babes-in-toyland",
+"s"
+],
+[
+"jane-s-addiction",
+"s"
+]
+]
+},
+{
+"id": "youth-code",
+"name": "Youth Code",
+"country": "US",
+"g": "fx",
+"albums": [
+{
+"t": "Youth Code",
+"y": 2013
+},
+{
+"t": "A Place to Stand",
+"y": 2016
+}
+],
+"subs": [
+"ebm-electro-indus"
+],
+"sim": [
+[
+"front-242",
+"s"
+],
+[
+"daf",
+"s"
+],
+[
+"nitzer-ebb",
+"s"
+],
+[
+"skinny-puppy",
+"s"
+],
+[
+"front-line-assembly",
+"s"
+],
+[
+"die-krupps",
+"s"
+],
+[
+"laibach",
+"s"
+]
+]
+},
+{
+"id": "fire-toolz",
+"name": "Fire-Toolz",
+"country": "US",
+"g": "f",
+"albums": [
+{
+"t": "Rainbow Bridge",
+"y": 2020
+},
+{
+"t": "Eternal Home",
+"y": 2021
+}
+],
+"subs": [
+"idm"
+],
+"sim": [
+[
+"aphex-twin",
+"s"
+],
+[
+"autechre",
+"s"
+],
+[
+"boards-of-canada",
+"s"
+],
+[
+"squarepusher",
+"s"
+],
+[
+"ziq",
+"s"
+],
+[
+"plaid",
+"s"
+],
+[
+"the-black-dog",
+"s"
+],
+[
+"bola",
+"s"
+],
+[
+"telefon-tel-aviv",
+"s"
+],
+[
+"mira-calix",
+"s"
+]
+]
+},
+{
+"id": "octo-octa",
+"name": "Octo Octa",
+"country": "US",
+"g": "f",
+"albums": [
+{
+"t": "Where Are We Going?",
+"y": 2017
+},
+{
+"t": "Resonant Body",
+"y": 2019
+}
+],
+"subs": [
+"deep-house"
+],
+"sim": [
+[
+"larry-heard",
+"s"
+],
+[
+"moodymann",
+"s"
+],
+[
+"theo-parrish",
+"s"
+],
+[
+"st-germain",
+"s"
+],
+[
+"black-coffee",
+"s"
+],
+[
+"honey-dijon",
+"s"
+],
+[
+"the-blessed-madonna",
+"s"
+],
+[
+"peggy-gou",
+"s"
+],
+[
+"kaytranada",
+"s"
+],
+[
+"dj-koze",
+"s"
+]
+]
+},
+{
+"id": "black-dresses",
+"name": "Black Dresses",
+"country": "CA",
+"g": "f",
+"albums": [
+{
+"t": "Wasteisolation",
+"y": 2018
+},
+{
+"t": "Peaceful as Hell",
+"y": 2020
+}
+],
+"subs": [
+"hyperpop-pc-music"
+],
+"sim": [
+[
+"sophie",
+"s"
+],
+[
+"100-gecs",
+"s"
+],
+[
+"a-g-cook",
+"s"
+],
+[
+"charli-xcx",
+"s"
+],
+[
+"arca",
+"s"
+],
+[
+"hannah-diamond",
+"s"
+],
+[
+"dorian-electra",
+"s"
+],
+[
+"danny-l-harle",
+"s"
+],
+[
+"ecco2k",
+"s"
+]
+]
+},
+{
+"id": "lingua-ignota",
+"name": "Lingua Ignota",
+"country": "US",
+"g": "f",
+"albums": [
+{
+"t": "Caligula",
+"y": 2019
+},
+{
+"t": "Sinner Get Ready",
+"y": 2021
+}
+],
+"subs": [
+"musique-bruitiste-noise-power-electronics"
+],
+"sim": [
+[
+"merzbow",
+"s"
+],
+[
+"masonna",
+"s"
+],
+[
+"keiji-haino",
+"s"
+],
+[
+"hijokaidan",
+"s"
+],
+[
+"whitehouse",
+"s"
+],
+[
+"prurient",
+"s"
+],
+[
+"pharmakon",
+"s"
+],
+[
+"puce-mary",
+"s"
+],
+[
+"wolf-eyes",
+"s"
+],
+[
+"the-haters",
+"s"
+]
+]
+},
+{
+"id": "james-horner",
+"name": "James Horner",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Titanic",
+"y": 1997,
+"c": [
+"Ventes #35"
+]
+},
+{
+"t": "Braveheart",
+"y": 1995
+}
+],
+"subs": [
+"musique-de-film"
+],
+"sim": [
+[
+"goblin",
+"s"
+],
+[
+"wendy-carlos",
+"s"
+],
+[
+"vangelis",
+"s"
+],
+[
+"ryuichi-sakamoto",
+"s"
+],
+[
+"joe-hisaishi",
+"s"
+],
+[
+"hildur-gunadottir",
+"s"
+],
+[
+"ennio-morricone",
+"s"
+],
+[
+"john-williams",
+"s"
+],
+[
+"bernard-herrmann",
+"s"
+],
+[
+"hans-zimmer",
+"s"
+]
+]
+},
+{
+"id": "andrea-bocelli",
+"name": "Andrea Bocelli",
+"country": "IT",
+"g": "",
+"albums": [
+{
+"t": "Romanza",
+"y": 1997,
+"c": [
+"Ventes #79"
+]
+},
+{
+"t": "Sogno",
+"y": 1999
+}
+],
+"subs": [
+"neo-classique-modern-classical"
+],
+"sim": [
+[
+"max-richter",
+"s"
+],
+[
+"johann-johannsson",
+"s"
+],
+[
+"nils-frahm",
+"s"
+],
+[
+"olafur-arnalds",
+"s"
+],
+[
+"hildur-gunadottir",
+"s"
+],
+[
+"ludovico-einaudi",
+"s"
+],
+[
+"anna-meredith",
+"s"
+],
+[
+"hania-rani",
+"s"
+],
+[
+"dustin-o-halloran",
+"s"
+],
+[
+"kelly-moran",
+"s"
+]
+]
+},
+{
+"id": "sam-smith",
+"name": "Sam Smith",
+"country": "GB",
+"g": "nb",
+"albums": [
+{
+"t": "In the Lonely Hour",
+"y": 2014
+},
+{
+"t": "The Thrill of It All",
+"y": 2017
+},
+{
+"t": "Gloria",
+"y": 2023
+}
+],
+"subs": [
+"pop-2000-2025"
+],
+"sim": [
+[
+"charli-xcx",
+"s"
+],
+[
+"beyonce",
+"s"
+],
+[
+"taylor-swift",
+"s"
+],
+[
+"rihanna",
+"s"
+],
+[
+"lady-gaga",
+"s"
+],
+[
+"lorde",
+"s"
+],
+[
+"billie-eilish",
+"s"
+],
+[
+"carly-rae-jepsen",
+"s"
+],
+[
+"dua-lipa",
+"s"
+],
+[
+"ariana-grande",
+"s"
+]
+]
+},
+{
+"id": "kim-petras",
+"name": "Kim Petras",
+"country": "DE",
+"g": "f",
+"albums": [
+{
+"t": "Clarity",
+"y": 2019
+},
+{
+"t": "Feed the Beast",
+"y": 2023
+}
+],
+"subs": [
+"pop-2000-2025"
+],
+"sim": [
+[
+"charli-xcx",
+"s"
+],
+[
+"beyonce",
+"s"
+],
+[
+"taylor-swift",
+"s"
+],
+[
+"rihanna",
+"s"
+],
+[
+"lady-gaga",
+"s"
+],
+[
+"lorde",
+"s"
+],
+[
+"billie-eilish",
+"s"
+],
+[
+"carly-rae-jepsen",
+"s"
+],
+[
+"dua-lipa",
+"s"
+],
+[
+"ariana-grande",
+"s"
+]
+]
+},
+{
+"id": "backstreet-boys",
+"name": "Backstreet Boys",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Backstreet's Back",
+"y": 1997
+},
+{
+"t": "Millennium",
+"y": 1999,
+"c": [
+"Ventes #52"
+]
+}
+],
+"subs": [
+"pop-2000-2025"
+],
+"sim": [
+[
+"charli-xcx",
+"s"
+],
+[
+"beyonce",
+"s"
+],
+[
+"taylor-swift",
+"s"
+],
+[
+"rihanna",
+"s"
+],
+[
+"lady-gaga",
+"s"
+],
+[
+"lorde",
+"s"
+],
+[
+"billie-eilish",
+"s"
+],
+[
+"carly-rae-jepsen",
+"s"
+],
+[
+"dua-lipa",
+"s"
+],
+[
+"ariana-grande",
+"s"
+]
+]
+},
+{
+"id": "planningtorock",
+"name": "Planningtorock",
+"country": "GB",
+"g": "nb",
+"albums": [
+{
+"t": "W",
+"y": 2011
+},
+{
+"t": "All Love's Legal",
+"y": 2014
+},
+{
+"t": "Powerhouse",
+"y": 2018
+}
+],
+"subs": [
+"art-pop"
+],
+"sim": [
+[
+"scott-walker",
+"s"
+],
+[
+"david-bowie",
+"s"
+],
+[
+"roxy-music",
+"s"
+],
+[
+"fiona-apple",
+"s"
+],
+[
+"talk-talk",
+"s"
+],
+[
+"ryuichi-sakamoto",
+"s"
+],
+[
+"bjork",
+"s"
+],
+[
+"kate-bush",
+"s"
+],
+[
+"laurie-anderson",
+"s"
+],
+[
+"peter-gabriel",
+"s"
+]
+]
+},
+{
+"id": "shamir",
+"name": "Shamir",
+"country": "US",
+"g": "nb",
+"albums": [
+{
+"t": "Ratchet",
+"y": 2015
+},
+{
+"t": "Heterosexuality",
+"y": 2022
+}
+],
+"subs": [
+"pop-experimentale-indie-pop-2000s"
+],
+"sim": [
+[
+"animal-collective",
+"s"
+],
+[
+"panda-bear",
+"s"
+],
+[
+"dirty-projectors",
+"s"
+],
+[
+"deerhunter",
+"s"
+],
+[
+"grizzly-bear",
+"s"
+],
+[
+"of-montreal",
+"s"
+],
+[
+"mgmt",
+"s"
+],
+[
+"beirut",
+"s"
+],
+[
+"blonde-redhead",
+"s"
+],
+[
+"the-knife",
+"s"
+]
+]
+},
+{
+"id": "lionel-richie",
+"name": "Lionel Richie",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Lionel Richie",
+"y": 1982
+},
+{
+"t": "Can't Slow Down",
+"y": 1983,
+"c": [
+"Ventes #75"
+]
+}
+],
+"subs": [
+"pop-80s"
+],
+"sim": [
+[
+"prince",
+"s"
+],
+[
+"janet-jackson",
+"s"
+],
+[
+"michael-jackson",
+"s"
+],
+[
+"madonna",
+"s"
+],
+[
+"whitney-houston",
+"s"
+],
+[
+"cyndi-lauper",
+"s"
+],
+[
+"george-michael",
+"s"
+],
+[
+"wham",
+"s"
+],
+[
+"a-ha",
+"s"
+],
+[
+"tina-turner",
+"s"
+]
+]
+},
+{
+"id": "mykki-blanco",
+"name": "Mykki Blanco",
+"country": "US",
+"g": "nb",
+"albums": [
+{
+"t": "Mykki",
+"y": 2016
+},
+{
+"t": "Broken Hearts & Beauty Sleep",
+"y": 2021
+}
+],
+"subs": [
+"rap-alternatif-contemporain"
+],
+"sim": [
+[
+"little-simz",
+"s"
+],
+[
+"noname",
+"s"
+],
+[
+"tierra-whack",
+"s"
+],
+[
+"rapsody",
+"s"
+],
+[
+"doechii",
+"s"
+],
+[
+"jpegmafia",
+"s"
+],
+[
+"earl-sweatshirt",
+"s"
+],
+[
+"danny-brown",
+"s"
+],
+[
+"tyler-the-creator",
+"s"
+],
+[
+"denzel-curry",
+"s"
+]
+]
+},
+{
+"id": "dua-saleh",
+"name": "Dua Saleh",
+"country": "US",
+"g": "nb",
+"albums": [
+{
+"t": "I Should Call Them",
+"y": 2024
+}
+],
+"subs": [
+"r-b-alternatif"
+],
+"sim": [
+[
+"sampha",
+"s"
+],
+[
+"fka-twigs",
+"s"
+],
+[
+"frank-ocean",
+"s"
+],
+[
+"sza",
+"s"
+],
+[
+"the-weeknd",
+"s"
+],
+[
+"solange",
+"s"
+],
+[
+"kelela",
+"s"
+],
+[
+"jhene-aiko",
+"s"
+],
+[
+"h-e-r",
+"s"
+],
+[
+"beyonce",
+"s"
+]
+]
+},
+{
+"id": "jackie-shane",
+"name": "Jackie Shane",
+"country": "US",
+"g": "f",
+"albums": [
+{
+"t": "Jackie Shane Live",
+"y": 1967
+}
+],
+"subs": [
+"soul-des-origines"
+],
+"sim": [
+[
+"ray-charles",
+"s"
+],
+[
+"sam-cooke",
+"s"
+],
+[
+"james-brown",
+"s"
+],
+[
+"jackie-wilson",
+"s"
+],
+[
+"etta-james",
+"s"
+],
+[
+"nina-simone",
+"s"
+],
+[
+"dinah-washington",
+"s"
+],
+[
+"mahalia-jackson",
+"s"
+],
+[
+"the-staple-singers",
+"s"
+],
+[
+"ike-tina-turner",
+"s"
+]
+]
+},
+{
+"id": "anjimile",
+"name": "Anjimile",
+"country": "US",
+"g": "nb",
+"albums": [
+{
+"t": "Giver Taker",
+"y": 2020
+},
+{
+"t": "The King",
+"y": 2023
+}
+],
+"subs": [
+"indie-folk"
+],
+"sim": [
+[
+"phoebe-bridgers",
+"s"
+],
+[
+"fleet-foxes",
+"s"
+],
+[
+"bon-iver",
+"s"
+],
+[
+"sufjan-stevens",
+"s"
+],
+[
+"iron-wine",
+"s"
+],
+[
+"first-aid-kit",
+"s"
+],
+[
+"laura-marling",
+"s"
+],
+[
+"adrianne-lenker",
+"s"
+],
+[
+"julia-jacklin",
+"s"
+],
+[
+"weyes-blood",
+"s"
+]
+]
 }
 ],
 "countries": {
@@ -210116,6 +215447,7 @@
 "KW": "Koweït",
 "LB": "Liban",
 "MA": "Maroc",
+"MD": "Moldavie",
 "ML": "Mali",
 "MN": "Mongolie",
 "MX": "Mexique",
@@ -210149,13 +215481,13 @@
 "ZM": "Zambie"
 },
 "stats": {
-"artists": 2966,
+"artists": 3038,
 "subgenres": 254,
 "families": 18,
-"albums": 5654,
-"women": 951,
-"countries": 77,
-"mb": 2541,
-"verifiedAlbums": 1554
+"albums": 5788,
+"women": 1001,
+"countries": 78,
+"mb": 2548,
+"verifiedAlbums": 1715
 }
 }

@@ -150,6 +150,40 @@ def pitchfork():
     return out
 
 
+# --- Wikipédia : List of best-selling albums (tableaux wikitext, un tableau par palier de ventes)
+def _wp_clean(x):
+    x=re.sub(r"<ref[^>]*/>|<ref[^>]*>.*?</ref>","",x,flags=re.S)
+    x=re.sub(r"\{\{sortname\|([^|}]*)\|([^|}]*)[^}]*\}\}",r"\1 \2",x)
+    x=re.sub(r"\[\[(?:[^|\]]*\|)?([^\]]*)\]\]",r"\1",x)
+    x=re.sub(r"\{\{[^}]*\}\}","",x)
+    return re.sub(r"''+","",x).replace("&nbsp;"," ").strip()
+def _wp_parse(w):
+    w=w[:w.find("Timeline of the best-selling")]
+    rows,prev=[],None
+    for b in re.split(r"\n\s*\|-[^\n]*",w):
+        cells=[c.strip() for c in re.findall(r"(?m)^\s*\|(?!\})(?!-)\s?(.*)$",b)]
+        for i,c in enumerate(cells):
+            if c.startswith("''") and i+1<len(cells) and re.match(r"\d{4}",_wp_clean(cells[i+1])):
+                c0=cells[i-1] if i>0 else None
+                if c0 and re.match(r"\s*(rowspan|style|scope|align)[^|\[{]*\|",c0): c0=c0.split('|',1)[1]
+                art=_wp_clean(c0) if c0 and not re.match(r"[\d.]",c0) else prev
+                prev=art
+                rows.append((art,_wp_clean(c),int(_wp_clean(cells[i+1])[:4])))
+                break
+    return rows
+
+
+def wp_bestselling():
+    import urllib.parse
+    url = "https://en.wikipedia.org/w/api.php?" + urllib.parse.urlencode(
+        {"action": "parse", "page": "List of best-selling albums", "prop": "wikitext", "format": "json", "formatversion": "2"})
+    raw = fetch(url, "wp-bestselling.json")
+    w = json.loads(raw)["parse"]["wikitext"] if raw.startswith("{\"") else raw
+    rows = _wp_parse(w)
+    print(f"  wp-ventes : {len(rows)} albums récupérés")
+    return {i + 1: (a.replace(" / Various artists", ""), t, y) for i, (a, t, y) in enumerate(rows)}
+
+
 LOUDER_H = re.compile(r"^(\d{1,3})[.)]\s*(.+?)\s+[-–—]\s+(.+?)(?:\s*\((\d{4})\))?\s*$")
 
 
@@ -214,6 +248,7 @@ def main():
               ("RS Hip-hop", rs_gallery("best-hip-hop-albums-1323916", "rshiphop", 200)),
               ("Hammer 21e", louder("the-100-greatest-metal-albums-of-the-21st-century", "louder21m", 12)),
               ("Hammer 10s", louder("the-50-best-metal-albums-of-the-2010s", "louder10s", 5))]
+    lists.append(("Ventes", wp_bestselling()))
     p4k = pitchfork()
     for dec in ("60s", "70s", "80s", "90s", "10s"):
         lists.append((f"Pitchfork {dec}", {p: v for (d, p), v in p4k.items() if d == dec}))

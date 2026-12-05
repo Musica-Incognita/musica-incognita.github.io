@@ -2105,7 +2105,13 @@
 "gender": null,
 "type": "Group",
 "begin": 1968,
-"albums": {},
+"albums": {
+"The Polite Force": {
+"y": 1971,
+"id": "516ebdd8-4666-3478-8c11-ebdc0af436ff",
+"title": "The Polite Force"
+}
+},
 "top": []
 },
 "national-health": {
@@ -5550,12 +5556,18 @@
 "top": []
 },
 "bedhead": {
-"mbid": "50e30d58-458f-4aed-abd7-90202a10432d",
+"mbid": "07ea84a5-34aa-4766-b6d4-e9462a6220c2",
 "country": null,
 "gender": null,
-"type": "Person",
-"begin": null,
-"albums": {},
+"type": "Group",
+"begin": 1992,
+"albums": {
+"Transaction de novo": {
+"y": 1998,
+"id": "e9a34f1b-2434-3d6e-a73d-a16e7ebf983f",
+"title": "Transaction de Novo"
+}
+},
 "top": []
 },
 "cat-power": {
@@ -8544,12 +8556,23 @@
 "top": []
 },
 "brutal-truth": {
-"mbid": "2a923953-5d42-45b1-b265-eaa91b3cf99f",
+"mbid": "4ddc0620-38e2-40ec-8915-009967520168",
 "country": null,
 "gender": null,
 "type": "Group",
-"begin": null,
-"albums": {},
+"begin": 1990,
+"albums": {
+"Need to Control": {
+"y": 1994,
+"id": "3dec4669-e24d-35ff-873b-3827e759070b",
+"title": "Need to Control"
+},
+"Extreme Conditions Demand Extreme Responses": {
+"y": 1992,
+"id": "e0e948dd-65b2-30ac-b8b8-f4a28c9db87f",
+"title": "Extreme Conditions Demand Extreme Responses"
+}
+},
 "top": []
 },
 "nasum": {
@@ -9596,12 +9619,23 @@
 "top": []
 },
 "gunship": {
-"mbid": "fb2ce2e5-028c-488b-9e4e-5d7c8c307655",
+"mbid": "df1356d3-3c66-48bc-ac79-475c6cf76266",
 "country": null,
 "gender": null,
-"type": null,
-"begin": null,
-"albums": {},
+"type": "Group",
+"begin": 2014,
+"albums": {
+"Gunship": {
+"y": 2015,
+"id": "85778172-d037-4718-b028-950de54620cf",
+"title": "GUNSHIP"
+},
+"Dark All Day": {
+"y": 2018,
+"id": "8ac62de4-5e28-449c-8cc4-74d4a0f7eea2",
+"title": "Dark All Day"
+}
+},
 "top": []
 },
 "lazerhawk": {
@@ -9620,12 +9654,18 @@
 "top": []
 },
 "fm-84": {
-"mbid": "9877a9e3-ab43-4a25-8a38-bd4a2ec1c629",
+"mbid": "1bc76772-45fe-4f14-92b5-c4f9ff567fcf",
 "country": null,
-"gender": null,
-"type": "Other",
-"begin": null,
-"albums": {},
+"gender": "male",
+"type": "Person",
+"begin": 1979,
+"albums": {
+"Atlas": {
+"y": 2016,
+"id": "77f48f84-3d95-4e57-aae0-2d0d80dc7626",
+"title": "Atlas"
+}
+},
 "top": []
 },
 "macintosh-plus": {
@@ -12609,12 +12649,28 @@
 "top": []
 },
 "arca": {
-"mbid": "ec318a6a-3349-42f4-b2bd-0a65e2c0c9d6",
-"country": null,
-"gender": null,
-"type": null,
-"begin": null,
-"albums": {},
+"mbid": "f7625f34-1799-42a4-a1c6-22b5377c767b",
+"country": "ES",
+"gender": "non-binary",
+"type": "Person",
+"begin": 1989,
+"albums": {
+"Arca": {
+"y": 2017,
+"id": "1ef3260d-2f15-4bbf-8c2b-cf6088ba81e6",
+"title": "Arca"
+},
+"Kick I": {
+"y": 2020,
+"id": "ad20ce4b-6596-4335-b170-64452181fa1b",
+"title": "KiCk i"
+},
+"Xen": {
+"y": 2014,
+"id": "d20fb182-da98-47dc-91af-b55899a9eb6e",
+"title": "Xen"
+}
+},
 "top": []
 },
 "hannah-diamond": {
@@ -12703,12 +12759,18 @@
 "top": []
 },
 "rabit": {
-"mbid": "66960119-fce0-43b6-9948-e7d1bd9f845c",
+"mbid": "2e6c4963-cb32-4276-8b51-9c2c61de19ca",
 "country": null,
-"gender": null,
-"type": null,
+"gender": "male",
+"type": "Person",
 "begin": null,
-"albums": {},
+"albums": {
+"Communion": {
+"y": 2015,
+"id": "4d64d703-dc70-43da-8533-ee3f76fd9790",
+"title": "Communion"
+}
+},
 "top": []
 },
 "elysia-crampton": {
@@ -12906,12 +12968,18 @@
 "top": []
 },
 "dj-nate": {
-"mbid": "767e22e5-02dc-4812-a866-fb0add2e58b9",
-"country": "US",
+"mbid": "43af8f0e-7ba7-458d-a761-a8a6c0bbf87c",
+"country": null,
 "gender": "male",
 "type": "Person",
 "begin": null,
-"albums": {},
+"albums": {
+"Da Trak Genious": {
+"y": 2010,
+"id": "330dc98a-02e7-4cc1-a18a-cf678eb76928",
+"title": "Da Trak Genious"
+}
+},
 "top": []
 },
 "jana-rush": {
@@ -17572,12 +17640,18 @@
 "top": []
 },
 "chilla": {
-"mbid": "0f578ead-8f78-41d3-97e5-67513f88bb20",
-"country": null,
-"gender": null,
+"mbid": "32cccc7b-a96a-42cd-9fad-7d4779a1f5a3",
+"country": "FR",
+"gender": "female",
 "type": "Person",
-"begin": null,
-"albums": {},
+"begin": 1994,
+"albums": {
+"Mūn": {
+"y": 2019,
+"id": "460ee2a1-1156-42d4-8b55-2ba0d3fb5690",
+"title": "Mūn"
+}
+},
 "top": []
 },
 "le-juiice": {
@@ -26013,12 +26087,18 @@
 "top": []
 },
 "luedji-luna": {
-"mbid": "ee920cf6-34e8-4d8e-9ad7-98b36c3519e9",
+"mbid": "e538ba99-5bab-434b-ac8d-dadb24a44faa",
 "country": null,
-"gender": null,
-"type": "Group",
-"begin": null,
-"albums": {},
+"gender": "female",
+"type": "Person",
+"begin": 1987,
+"albums": {
+"Bom Mesmo É Estar Debaixo d'Água": {
+"y": 2020,
+"id": "1ea21996-a5fb-448e-b6a2-01367c74172d",
+"title": "Bom mesmo é estar debaixo d'água"
+}
+},
 "top": []
 },
 "hector-lavoe": {
@@ -27942,12 +28022,23 @@
 "top": []
 },
 "sona-jobarteh": {
-"mbid": "9282a12f-3fd5-4048-9772-5c2b8f0ca55f",
+"mbid": "7778142f-c11a-44a1-8917-7e8a5d2d72df",
 "country": null,
-"gender": null,
-"type": null,
-"begin": null,
-"albums": {},
+"gender": "female",
+"type": "Person",
+"begin": 1983,
+"albums": {
+"Badinyaa Kumoo": {
+"y": 2022,
+"id": "3c0fd048-3d0c-4962-b163-31190ae99efe",
+"title": "Badinyaa Kumoo"
+},
+"Fasiya": {
+"y": 2011,
+"id": "60e2d302-5382-4644-9e84-cbacca426f68",
+"title": "Fasiya"
+}
+},
 "top": []
 },
 "bembeya-jazz-national": {
@@ -28395,7 +28486,18 @@
 "gender": null,
 "type": "Group",
 "begin": 2008,
-"albums": {},
+"albums": {
+"Chatma": {
+"y": 2013,
+"id": "c33c1bca-4e14-4b38-ba5f-fe14a306fa74",
+"title": "Chatma"
+},
+"Adagh": {
+"y": 2010,
+"id": "02d221a6-7a7c-4dca-8784-68d9558d7668",
+"title": "Adagh"
+}
+},
 "top": []
 },
 "les-filles-de-illighadad": {
@@ -28404,7 +28506,18 @@
 "gender": null,
 "type": "Group",
 "begin": null,
-"albums": {},
+"albums": {
+"Eghass Malan": {
+"y": 2017,
+"id": "79df3e35-9262-40df-8e8f-3d162c0293ee",
+"title": "Eghass Malan"
+},
+"At Pioneer Works": {
+"y": 2021,
+"id": "93b06753-4ace-4208-9679-505f4bba7002",
+"title": "At Pioneer Works"
+}
+},
 "top": []
 },
 "songhoy-blues": {
@@ -28413,7 +28526,13 @@
 "gender": null,
 "type": "Group",
 "begin": 2012,
-"albums": {},
+"albums": {
+"Music in Exile": {
+"y": 2015,
+"id": "f7f190c5-85fd-45af-a7a2-825804d53ee4",
+"title": "Music in Exile"
+}
+},
 "top": []
 },
 "group-doueh": {
@@ -28422,7 +28541,13 @@
 "gender": null,
 "type": "Group",
 "begin": null,
-"albums": {},
+"albums": {
+"Guitar Music from the Western Sahara": {
+"y": 2007,
+"id": "b47dce0a-ae3c-3173-8417-e8dd02530a7b",
+"title": "Guitar Music from the Western Sahara"
+}
+},
 "top": []
 },
 "etran-de-l-air": {
@@ -28431,7 +28556,13 @@
 "gender": null,
 "type": "Group",
 "begin": 1995,
-"albums": {},
+"albums": {
+"Agadez": {
+"y": 2022,
+"id": "d53d037b-6d7f-4435-95bc-22670a92b728",
+"title": "Agadez"
+}
+},
 "top": []
 },
 "mariem-hassan": {
@@ -28440,7 +28571,13 @@
 "gender": "female",
 "type": "Person",
 "begin": 1958,
-"albums": {},
+"albums": {
+"Deseos": {
+"y": 2005,
+"id": "3786a5b8-769f-3bd4-a3d8-cd07afc06bba",
+"title": "Deseos"
+}
+},
 "top": []
 },
 "mulatu-astatke": {
@@ -28449,7 +28586,18 @@
 "gender": "male",
 "type": "Person",
 "begin": 1943,
-"albums": {},
+"albums": {
+"Mulatu of Ethiopia": {
+"y": 1972,
+"id": "eec0dc49-b8b0-3480-9f37-2e67e4571252",
+"title": "Mulatu of Ethiopia"
+},
+"Mulatu Steps Ahead": {
+"y": 2010,
+"id": "82e51830-7109-4e27-ad68-ce35584d736c",
+"title": "Mulatu Steps Ahead"
+}
+},
 "top": []
 },
 "mahmoud-ahmed": {
@@ -28458,7 +28606,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1941,
-"albums": {},
+"albums": {
+"Ere Mela Mela": {
+"y": 1975,
+"id": "d32a7318-3770-38c2-9d0f-2ad2ea4b9c6d",
+"title": "Erè mèla mèla"
+}
+},
 "top": []
 },
 "alemayehu-eshete": {
@@ -28467,7 +28621,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1941,
-"albums": {},
+"albums": {
+"Éthiopiques, Vol. 9": {
+"y": 2001,
+"id": "a855edfd-9da9-4b84-a2ad-9988a1435258",
+"title": "Ethiopiques, Vol. 9: Alèmayèhu Eshèté 1969-1974"
+}
+},
 "top": []
 },
 "tlahoun-gessesse": {
@@ -28497,6 +28657,26 @@
 "albums": {},
 "top": []
 },
+"aster-aweke": {
+"mbid": "a9a3acea-e026-44ac-90d5-7768eaf183ed",
+"country": "US",
+"gender": "female",
+"type": "Person",
+"begin": 1959,
+"albums": {
+"Aster": {
+"y": 1989,
+"id": "73afb703-5a38-3564-bd4c-a91549c0e784",
+"title": "Aster"
+},
+"Kabu": {
+"y": 1991,
+"id": "082efb02-9594-3fe9-acd5-9b4fef344d0a",
+"title": "Kabu"
+}
+},
+"top": []
+},
 "hailu-mergia": {
 "mbid": "0b40d946-2362-4445-90f6-a3a5f333bd30",
 "country": "ET",
@@ -28512,7 +28692,23 @@
 "gender": "male",
 "type": "Person",
 "begin": 1960,
-"albums": {},
+"albums": {
+"Khaled": {
+"y": 1991,
+"id": "d34aac50-01d1-3614-bffc-d6e9d9c165e2",
+"title": "Khaled"
+},
+"Sahra": {
+"y": 1996,
+"id": "e8259c33-09c8-3193-9849-26ea783ee7d9",
+"title": "Sahra"
+},
+"Kenza": {
+"y": 1999,
+"id": "6d098cc2-5165-367e-9200-7afa2d019485",
+"title": "Kenza"
+}
+},
 "top": []
 },
 "cheb-hasni": {
@@ -28530,7 +28726,43 @@
 "gender": "female",
 "type": "Person",
 "begin": 1923,
-"albums": {},
+"albums": {
+"Sidi Mansour": {
+"y": 1994,
+"id": "756606b3-0ff9-304c-a36c-33cf13db3720",
+"title": "Sidi Mansour"
+},
+"N'ta Goudami": {
+"y": 2005,
+"id": "beb8b3e6-cd0e-446e-8591-79d1478af6b2",
+"title": "N'ta Goudami"
+}
+},
+"top": []
+},
+"rachid-taha": {
+"mbid": "04dd1f61-c21b-4d6a-b110-55b3c1309fa0",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1958,
+"albums": {
+"Diwân": {
+"y": 1998,
+"id": "8d055564-307d-39e6-909b-15906b652848",
+"title": "Diwân"
+},
+"Made in Medina": {
+"y": 2000,
+"id": "fdf61fa5-ea19-3b98-98bb-55efed5b3974",
+"title": "Made in Medina"
+},
+"Tékitoi": {
+"y": 2004,
+"id": "318762e3-fc85-30cf-8fe3-4f360b445909",
+"title": "Tékitoi"
+}
+},
 "top": []
 },
 "cheb-mami": {
@@ -28539,7 +28771,33 @@
 "gender": "male",
 "type": "Person",
 "begin": 1966,
-"albums": {},
+"albums": {
+"Meli Meli": {
+"y": 1999,
+"id": "6d095b8b-335a-3f95-bbe8-63039058c3fb",
+"title": "Meli meli"
+}
+},
+"top": []
+},
+"souad-massi": {
+"mbid": "0f7a9866-5644-4a45-9781-b87e60eb3269",
+"country": "FR",
+"gender": "female",
+"type": "Person",
+"begin": 1972,
+"albums": {
+"Raoui": {
+"y": 2001,
+"id": "8296e68a-93ca-370e-8a85-c30b77673662",
+"title": "Raoui"
+},
+"Deb": {
+"y": 2003,
+"id": "7965d041-be98-3387-bb66-54f6a916c818",
+"title": "Deb"
+}
+},
 "top": []
 },
 "dahmane-el-harrachi": {
@@ -28548,7 +28806,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1925,
-"albums": {},
+"albums": {
+"Ya Rayah": {
+"y": 2020,
+"id": "bb8b42eb-82f4-4290-a2a5-c0aec0d7cf1c",
+"title": "Ya Rayah"
+}
+},
 "top": []
 },
 "nass-el-ghiwane": {
@@ -28557,7 +28821,13 @@
 "gender": null,
 "type": "Group",
 "begin": 1971,
-"albums": {},
+"albums": {
+"Nass El Ghiwane": {
+"y": 1973,
+"id": "609a2f29-9053-4f4b-b0b2-b888f377e1b2",
+"title": "Nass el Ghiwane"
+}
+},
 "top": []
 },
 "hamid-el-kasri": {
@@ -28575,7 +28845,13 @@
 "gender": "female",
 "type": "Person",
 "begin": 1959,
-"albums": {},
+"albums": {
+"Nights Without Sleeping": {
+"y": 1989,
+"id": "4cb5ac00-3758-4e70-84a4-f2d0acde8e97",
+"title": "Nights Without Sleeping"
+}
+},
 "top": []
 },
 "carte-de-sejour": {
@@ -28584,7 +28860,13 @@
 "gender": null,
 "type": "Group",
 "begin": 1981,
-"albums": {},
+"albums": {
+"Rhorhomanie": {
+"y": 1984,
+"id": "35f81bdc-aa1b-410c-9878-18d2ab6af974",
+"title": "Rhorhomanie"
+}
+},
 "top": []
 },
 "acid-arab": {
@@ -28593,7 +28875,13 @@
 "gender": null,
 "type": "Group",
 "begin": 2012,
-"albums": {},
+"albums": {
+"Musique de France": {
+"y": 2016,
+"id": "5c7a383d-45e7-407c-a49d-f6721d586312",
+"title": "Musique de France"
+}
+},
 "top": []
 },
 "oum-kalthoum": {
@@ -28602,7 +28890,23 @@
 "gender": "female",
 "type": "Person",
 "begin": 1898,
-"albums": {},
+"albums": {
+"Enta Omri": {
+"y": 1964,
+"id": "af7025f2-f308-362c-affc-fcca3657f9ff",
+"title": "Enta Omri"
+},
+"Al Atlal": {
+"y": null,
+"id": "ef5c3b1b-d470-3660-bbe9-83d329bb28a8",
+"title": "Al Atlal"
+},
+"Alf Leila wa Leila": {
+"y": 1969,
+"id": "01ae5147-7c35-4053-b8ef-e9039b0910bd",
+"title": "Alf Leila wa Leila"
+}
+},
 "top": []
 },
 "fairuz": {
@@ -28611,7 +28915,13 @@
 "gender": "female",
 "type": "Person",
 "begin": 1935,
-"albums": {},
+"albums": {
+"Andaloussiyat": {
+"y": 1966,
+"id": "5c8481d3-a3e1-37da-b043-562a26168214",
+"title": "Andaloussiyat"
+}
+},
 "top": []
 },
 "abdel-halim-hafez": {
@@ -28630,6 +28940,21 @@
 "type": "Person",
 "begin": 1902,
 "albums": {},
+"top": []
+},
+"asmahan": {
+"mbid": "04339849-b79b-4c0b-93bb-a5bc9e217d31",
+"country": "EG",
+"gender": "female",
+"type": "Person",
+"begin": 1912,
+"albums": {
+"Asmahan": {
+"y": 1992,
+"id": "a3116517-801e-45ca-90e3-bcc2509a7d08",
+"title": "Asmahan, Volume I"
+}
+},
 "top": []
 },
 "sabah-fakhri": {
@@ -28656,7 +28981,18 @@
 "gender": "male",
 "type": "Person",
 "begin": 1941,
-"albums": {},
+"albums": {
+"Elektronik Türküler": {
+"y": 1974,
+"id": "f52505c6-9045-3d5a-8a4e-3bae109c5edb",
+"title": "Elektronik Türküler"
+},
+"Erkin Koray": {
+"y": 1973,
+"id": "820a63a3-44a7-3fa1-9b7f-71442276ed13",
+"title": "Erkin Koray"
+}
+},
 "top": []
 },
 "selda-bagcan": {
@@ -28665,7 +29001,13 @@
 "gender": "female",
 "type": "Person",
 "begin": 1948,
-"albums": {},
+"albums": {
+"Selda": {
+"y": 1976,
+"id": "6e95375f-a48b-3afd-b1a5-1a4b549023df",
+"title": "Selda"
+}
+},
 "top": []
 },
 "bars-manco": {
@@ -28674,7 +29016,18 @@
 "gender": "male",
 "type": "Person",
 "begin": 1943,
-"albums": {},
+"albums": {
+"2023": {
+"y": 1975,
+"id": "6429dca2-59c4-3dc0-91a4-7a9888086655",
+"title": "2023"
+},
+"Sakla Samanı Gelir Zamanı": {
+"y": 1976,
+"id": "081773e0-de8c-4a41-911c-02e6f5f0472f",
+"title": "Sakla Samanı Gelir Zamanı"
+}
+},
 "top": []
 },
 "cem-karaca": {
@@ -28683,7 +29036,18 @@
 "gender": "male",
 "type": "Person",
 "begin": 1945,
-"albums": {},
+"albums": {
+"Nem Kaldı": {
+"y": 1975,
+"id": "b6b7491e-66c2-4c34-8db5-8e59ea227eb7",
+"title": "Nem Kaldı?"
+},
+"Yoksulluk Kader Olamaz": {
+"y": 1977,
+"id": "d7d134a7-c879-3f6f-97e6-2d353f60f8c2",
+"title": "Yoksulluk Kader Olamaz"
+}
+},
 "top": []
 },
 "mogollar": {
@@ -28692,7 +29056,13 @@
 "gender": null,
 "type": "Group",
 "begin": 1967,
-"albums": {},
+"albums": {
+"Moğollar": {
+"y": 1976,
+"id": "239ccb56-3cff-3b78-a700-5267cc02264d",
+"title": "Moğollar"
+}
+},
 "top": []
 },
 "altn-gun": {
@@ -28701,7 +29071,18 @@
 "gender": null,
 "type": "Group",
 "begin": 2016,
-"albums": {},
+"albums": {
+"Gece": {
+"y": 2019,
+"id": "ecce7218-f134-4460-89a8-8e0ccba66547",
+"title": "Gece"
+},
+"Yol": {
+"y": 2021,
+"id": "b792d7b5-505a-427b-8f3d-f3edd2247252",
+"title": "Yol"
+}
+},
 "top": []
 },
 "3-hurel": {
@@ -28710,7 +29091,13 @@
 "gender": null,
 "type": "Group",
 "begin": 1970,
-"albums": {},
+"albums": {
+"3 Hürel": {
+"y": 1973,
+"id": "24d41399-9610-362a-89dd-3a2f35471f6f",
+"title": "3 Hürel"
+}
+},
 "top": []
 },
 "ajda-pekkan": {
@@ -28719,7 +29106,13 @@
 "gender": "female",
 "type": "Person",
 "begin": 1946,
-"albums": {},
+"albums": {
+"Süperstar": {
+"y": 1977,
+"id": "742e5ef5-9f13-365a-b784-32514a69cbed",
+"title": "Süperstar"
+}
+},
 "top": []
 },
 "googoosh": {
@@ -28728,7 +29121,13 @@
 "gender": "female",
 "type": "Person",
 "begin": 1951,
-"albums": {},
+"albums": {
+"Googoosh": {
+"y": 2011,
+"id": "b588a219-1935-3585-b5e5-75440bd2f805",
+"title": "Googoosh"
+}
+},
 "top": []
 },
 "kourosh-yaghmaei": {
@@ -28737,7 +29136,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1946,
-"albums": {},
+"albums": {
+"Back from the Brink": {
+"y": 2011,
+"id": "9d14a076-e862-4271-bb1f-be7d1c85c004",
+"title": "Back From the Brink"
+}
+},
 "top": []
 },
 "ramesh": {
@@ -28755,7 +29160,18 @@
 "gender": "female",
 "type": "Person",
 "begin": 1954,
-"albums": {},
+"albums": {
+"Gülümse": {
+"y": 1991,
+"id": "6422322e-c901-3de0-ad38-3645f8bae359",
+"title": "Gülümse"
+},
+"Sen Ağlama": {
+"y": 1984,
+"id": "2a79890e-e59a-3e4c-b7ba-edd831ee32cd",
+"title": "Sen Ağlama"
+}
+},
 "top": []
 },
 "mazhar-fuat-ozkan": {
@@ -28764,7 +29180,13 @@
 "gender": null,
 "type": "Group",
 "begin": 1971,
-"albums": {},
+"albums": {
+"MFÖ": {
+"y": 2003,
+"id": "31529f88-c5d0-324b-b24d-f5431e3b6adc",
+"title": "MFÖ"
+}
+},
 "top": []
 },
 "r-d-burman": {
@@ -28773,7 +29195,18 @@
 "gender": "male",
 "type": "Person",
 "begin": 1939,
-"albums": {},
+"albums": {
+"Sholay": {
+"y": 1975,
+"id": "c1bf340b-69f0-3763-9fe3-0ca0f55f5f33",
+"title": "Sholay"
+},
+"Hare Rama Hare Krishna": {
+"y": 1971,
+"id": "c4a525e2-4efc-4a7f-893a-845aaeb78323",
+"title": "Haré Rama Haré Krishna"
+}
+},
 "top": []
 },
 "asha-bhosle": {
@@ -28782,7 +29215,13 @@
 "gender": "female",
 "type": "Person",
 "begin": 1933,
-"albums": {},
+"albums": {
+"You've Stolen My Heart": {
+"y": 2005,
+"id": "d054fcfb-a350-3686-b97f-b3ece7cfac32",
+"title": "You’ve Stolen My Heart: Songs From R.D. Burman’s Bollywood"
+}
+},
 "top": []
 },
 "lata-mangeshkar": {
@@ -28809,7 +29248,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1924,
-"albums": {},
+"albums": {
+"Pyaasa": {
+"y": null,
+"id": "dedf3435-11f2-49db-8d5c-9660f5c45d4d",
+"title": "Pyaasa"
+}
+},
 "top": []
 },
 "a-r-rahman": {
@@ -28818,7 +29263,23 @@
 "gender": "male",
 "type": "Person",
 "begin": 1967,
-"albums": {},
+"albums": {
+"Roja": {
+"y": 1992,
+"id": "fc023a2d-7ddb-3911-9ee8-a819a5fae4f1",
+"title": "Roja"
+},
+"Dil Se..": {
+"y": 1998,
+"id": "4fc8cb2f-cf67-3253-bac7-5419793cd342",
+"title": "Dil Se.."
+},
+"Bombay": {
+"y": 1995,
+"id": "2cc1a61a-00d6-4160-9acf-42a4c289ddb1",
+"title": "Bombay"
+}
+},
 "top": []
 },
 "s-d-burman": {
@@ -28827,7 +29288,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1906,
-"albums": {},
+"albums": {
+"Guide": {
+"y": 1965,
+"id": "1b58b2a6-9030-48c7-a305-795da7973d4e",
+"title": "Guide"
+}
+},
 "top": []
 },
 "shankarjaikishan": {
@@ -28854,7 +29321,18 @@
 "gender": "male",
 "type": "Person",
 "begin": 1920,
-"albums": {},
+"albums": {
+"Three Ragas": {
+"y": 2015,
+"id": "d6e56806-e12d-413d-aedc-f6c8b81cd417",
+"title": "The Sounds of India, Improvisations & Three Ragas"
+},
+"West Meets East": {
+"y": 1966,
+"id": "cd051b43-25e0-4241-9774-432bed18190a",
+"title": "West Meets East"
+}
+},
 "top": []
 },
 "nusrat-fateh-ali-khan": {
@@ -28863,7 +29341,38 @@
 "gender": "male",
 "type": "Person",
 "begin": 1948,
-"albums": {},
+"albums": {
+"Mustt Mustt": {
+"y": 1990,
+"id": "eb722fee-1372-3ee2-8797-7cd0044a236e",
+"title": "Mustt Mustt"
+},
+"Shahen-Shah": {
+"y": 1989,
+"id": "ee54a568-93ac-33c0-917f-009c13886c50",
+"title": "Shahen-shah"
+},
+"Night Song": {
+"y": 1996,
+"id": "944642d4-a8a0-3bea-89ef-fe6120ee3362",
+"title": "Night Song"
+}
+},
+"top": []
+},
+"ali-akbar-khan": {
+"mbid": "00fa3579-6b4e-4efc-bd26-03a93302ebdc",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1922,
+"albums": {
+"Morning and Evening Ragas": {
+"y": 1966,
+"id": "b1d6ca85-2440-44da-a59f-07f23175e677",
+"title": "Morning and Evening Ragas"
+}
+},
 "top": []
 },
 "abida-parveen": {
@@ -28872,7 +29381,13 @@
 "gender": "female",
 "type": "Person",
 "begin": 1954,
-"albums": {},
+"albums": {
+"Raqs-e-Bismil": {
+"y": 2000,
+"id": "201606f4-123c-39b6-beb6-9c88cb62936a",
+"title": "Raqs-e-Bismil"
+}
+},
 "top": []
 },
 "zakir-hussain": {
@@ -28881,7 +29396,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1951,
-"albums": {},
+"albums": {
+"Making Music": {
+"y": 1987,
+"id": "7c805e7b-b4d8-39db-9cef-45cf85a88927",
+"title": "Making Music"
+}
+},
 "top": []
 },
 "hariprasad-chaurasia": {
@@ -28890,7 +29411,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1938,
-"albums": {},
+"albums": {
+"Call of the Valley": {
+"y": 1968,
+"id": "6329db5a-77c2-30b4-9fa0-aca1151f7e26",
+"title": "Call of the Valley"
+}
+},
 "top": []
 },
 "kishori-amonkar": {
@@ -28917,7 +29444,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1916,
-"albums": {},
+"albums": {
+"Shehnai Recital": {
+"y": 1963,
+"id": "7ed5d8da-1e5e-49ec-a0be-82fbfacc98d9",
+"title": "Shehnai Recital: Ragas Lalit and Madhmat-Sarang"
+}
+},
 "top": []
 },
 "sabri-brothers": {
@@ -28935,7 +29468,18 @@
 "gender": "female",
 "type": "Person",
 "begin": 1981,
-"albums": {},
+"albums": {
+"Traces of You": {
+"y": 2013,
+"id": "c212c35d-8ebe-470d-a5cd-1ae29f6f88e2",
+"title": "Traces of You"
+},
+"Land of Gold": {
+"y": 2016,
+"id": "9e81e784-8b46-49c0-ab78-a43d1d6f90b1",
+"title": "Land of Gold"
+}
+},
 "top": []
 },
 "arooj-aftab": {
@@ -28944,7 +29488,18 @@
 "gender": "female",
 "type": "Person",
 "begin": 1985,
-"albums": {},
+"albums": {
+"Vulture Prince": {
+"y": 2021,
+"id": "68f7ceb6-e159-4326-8ec1-90dddcb2342c",
+"title": "Vulture Prince"
+},
+"Night Reign": {
+"y": 2024,
+"id": "4af815ea-5fe3-4649-a342-1e964aa3d6fd",
+"title": "Night Reign"
+}
+},
 "top": []
 },
 "steve-reich": {
@@ -29205,7 +29760,23 @@
 "gender": null,
 "type": "Group",
 "begin": 1998,
-"albums": {},
+"albums": {
+"Monoliths & Dimensions": {
+"y": 2009,
+"id": "2c33e8a0-b2be-3224-8748-92e1d8ea948e",
+"title": "Monoliths & Dimensions"
+},
+"Black One": {
+"y": 2005,
+"id": "5cf7cf40-d44c-3393-923e-ad399170d76d",
+"title": "Black One"
+},
+"Life Metal": {
+"y": 2019,
+"id": "e481b7eb-39c1-4db2-a1e8-e338e0d565b5",
+"title": "Life Metal"
+}
+},
 "top": []
 },
 "earth": {
@@ -29223,7 +29794,48 @@
 "gender": "male",
 "type": "Person",
 "begin": 1974,
-"albums": {},
+"albums": {
+"Ravedeath, 1972": {
+"y": 2011,
+"id": "b55c9544-ba14-436f-a97e-2157b10d540d",
+"title": "Ravedeath, 1972"
+},
+"Harmony in Ultraviolet": {
+"y": 2006,
+"id": "c7d3f746-73a7-3159-b3cd-5df644e46072",
+"title": "Harmony in Ultraviolet"
+},
+"Virgins": {
+"y": 2013,
+"id": "8121eda6-f17d-4eaa-bd44-598828df0bc9",
+"title": "Virgins"
+}
+},
+"top": []
+},
+"sarah-davachi": {
+"mbid": "77803ef6-1029-4901-adb9-29697fb97dad",
+"country": "US",
+"gender": "female",
+"type": "Person",
+"begin": 1987,
+"albums": {
+"Let Night Come on Bells End the Day": {
+"y": 2018,
+"id": "42734caf-662b-4b27-8c89-eb5f49f2dbd6",
+"title": "Let Night Come on Bells End the Day"
+},
+"Gave in Rest": {
+"y": 2018,
+"id": "17cdeef7-e70a-495c-a696-fdbcbaa84c20",
+"title": "Gave in Rest"
+},
+"Cantus, Descant": {
+"y": 2020,
+"id": "b7f73680-bf43-4518-8919-605bb5e92385",
+"title": "Cantus, Descant"
+}
+},
 "top": []
 },
 "kali-malone": {
@@ -29232,7 +29844,18 @@
 "gender": "female",
 "type": "Person",
 "begin": 1994,
-"albums": {},
+"albums": {
+"The Sacrificial Code": {
+"y": 2019,
+"id": "eb624200-47f4-40aa-be52-a2d81643327f",
+"title": "The Sacrificial Code"
+},
+"Living Torch": {
+"y": 2022,
+"id": "4a6ab463-7c75-40d2-a4b6-e6f80321bcbd",
+"title": "Living Torch"
+}
+},
 "top": []
 },
 "lustmord": {
@@ -29241,7 +29864,18 @@
 "gender": "male",
 "type": "Person",
 "begin": 1964,
-"albums": {},
+"albums": {
+"Heresy": {
+"y": 1990,
+"id": "f759b7f6-941b-35c0-8674-82d7df1b35f5",
+"title": "Heresy"
+},
+"The Place Where the Black Stars Hang": {
+"y": 1994,
+"id": "5652195d-fac4-3fcf-bf51-cdfc30395d08",
+"title": "The Place Where the Black Stars Hang"
+}
+},
 "top": []
 },
 "fennesz": {
@@ -29250,7 +29884,18 @@
 "gender": "male",
 "type": "Person",
 "begin": 1962,
-"albums": {},
+"albums": {
+"Endless Summer": {
+"y": 2001,
+"id": "18a6ec4a-8ea4-3af6-ad6a-fb0d8f5ede94",
+"title": "Endless Summer"
+},
+"Venice": {
+"y": 2004,
+"id": "86fa7d3b-987b-3fbe-8dfc-f79932b0ed0b",
+"title": "Venice"
+}
+},
 "top": []
 },
 "oneohtrix-point-never": {
@@ -29259,7 +29904,23 @@
 "gender": "male",
 "type": "Person",
 "begin": 1982,
-"albums": {},
+"albums": {
+"Replica": {
+"y": 2011,
+"id": "2d7c4c68-1e99-41b2-b200-5a6ae41a5a51",
+"title": "Replica"
+},
+"R Plus Seven": {
+"y": 2013,
+"id": "87bc3567-325f-4032-9ad7-ac4018b22a90",
+"title": "R Plus Seven"
+},
+"Garden of Delete": {
+"y": 2015,
+"id": "5acba13f-0e96-4119-856a-6cd561ccd694",
+"title": "Garden of Delete"
+}
+},
 "top": []
 },
 "lawrence-english": {
@@ -29268,7 +29929,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1976,
-"albums": {},
+"albums": {
+"Wilderness of Mirrors": {
+"y": 2014,
+"id": "e4bfd9e5-e9e8-475f-8794-b7b3b7f14058",
+"title": "Wilderness of Mirrors"
+}
+},
 "top": []
 },
 "ellen-arkbro": {
@@ -29277,7 +29944,18 @@
 "gender": "female",
 "type": "Person",
 "begin": 1990,
-"albums": {},
+"albums": {
+"For Organ and Brass": {
+"y": 2017,
+"id": "0e194196-d2ab-4e1c-be99-9248ed94c1d3",
+"title": "For Organ and Brass"
+},
+"Chords": {
+"y": 2019,
+"id": "3257326c-988c-495b-b625-03c6a8438771",
+"title": "Chords"
+}
+},
 "top": []
 },
 "kara-lis-coverdale": {
@@ -29286,7 +29964,18 @@
 "gender": "female",
 "type": "Person",
 "begin": null,
-"albums": {},
+"albums": {
+"Grafts": {
+"y": 2017,
+"id": "eaf6921a-d066-4405-af8e-a173b7a7fd34",
+"title": "Grafts"
+},
+"Aftertouches": {
+"y": 2015,
+"id": "252872f2-742f-4124-bf7a-ff451bac6fd1",
+"title": "Aftertouches"
+}
+},
 "top": []
 },
 "caterina-barbieri": {
@@ -29295,7 +29984,18 @@
 "gender": "female",
 "type": "Person",
 "begin": 1990,
-"albums": {},
+"albums": {
+"Ecstatic Computation": {
+"y": 2019,
+"id": "eb01b2db-35da-4487-b531-f40a7c93284b",
+"title": "Ecstatic Computation"
+},
+"Spirit Exit": {
+"y": 2022,
+"id": "ee4c03a2-4438-462b-9edf-845685eb6057",
+"title": "Spirit Exit"
+}
+},
 "top": []
 },
 "felicia-atkinson": {
@@ -29304,7 +30004,18 @@
 "gender": "female",
 "type": "Person",
 "begin": 1981,
-"albums": {},
+"albums": {
+"Hand in Hand": {
+"y": 2017,
+"id": "f2922b0f-8f68-437b-a980-f77ead67773f",
+"title": "Hand in Hand"
+},
+"The Flower and the Vessel": {
+"y": 2019,
+"id": "3abb5ed2-683b-4bc8-b877-ad819f3eb653",
+"title": "The Flower and the Vessel"
+}
+},
 "top": []
 },
 "kaitlyn-aurelia-smith": {
@@ -29313,7 +30024,18 @@
 "gender": "female",
 "type": "Person",
 "begin": 1987,
-"albums": {},
+"albums": {
+"Ears": {
+"y": 2016,
+"id": "7d786c63-494a-4d97-9e48-8bc1481f321e",
+"title": "Ears"
+},
+"The Kid": {
+"y": 2017,
+"id": "b326ea70-674c-4ca8-ad7b-d0b5d053601a",
+"title": "The Kid"
+}
+},
 "top": []
 },
 "mary-lattimore": {
@@ -29322,7 +30044,18 @@
 "gender": "female",
 "type": "Person",
 "begin": null,
-"albums": {},
+"albums": {
+"Hundreds of Days": {
+"y": 2018,
+"id": "089387e4-2dca-4e89-9fcf-a942b7b4b6e5",
+"title": "Hundreds of Days"
+},
+"Silver Ladders": {
+"y": 2020,
+"id": "b0556824-d4d7-45d2-92af-678d54e36ab4",
+"title": "Silver Ladders"
+}
+},
 "top": []
 },
 "lucrecia-dalt": {
@@ -29331,7 +30064,18 @@
 "gender": "female",
 "type": "Person",
 "begin": 1980,
-"albums": {},
+"albums": {
+"¡Ay!": {
+"y": 2022,
+"id": "f58ae69a-96da-42f6-81e2-dbad6c3e6824",
+"title": "¡Ay!"
+},
+"Anticlines": {
+"y": 2018,
+"id": "7e9bc4ae-43a6-42ba-afaa-dbfabb530b74",
+"title": "Anticlines"
+}
+},
 "top": []
 },
 "masonna": {
@@ -29340,7 +30084,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1966,
-"albums": {},
+"albums": {
+"Inner Mind Mystique": {
+"y": 1996,
+"id": "f0959cca-2787-35be-a97c-3ce0fdb58a3e",
+"title": "Inner Mind Mystique"
+}
+},
 "top": []
 },
 "keiji-haino": {
@@ -29367,7 +30117,18 @@
 "gender": null,
 "type": "Group",
 "begin": 1980,
-"albums": {},
+"albums": {
+"Birthdeath Experience": {
+"y": 1980,
+"id": "74749478-a6bb-317f-8261-b1ba8473732a",
+"title": "Birthdeath Experience"
+},
+"Great White Death": {
+"y": 1985,
+"id": "b9255cea-b6e9-3d78-8357-85aeb45f33d1",
+"title": "Great White Death"
+}
+},
 "top": []
 },
 "prurient": {
@@ -29376,7 +30137,13 @@
 "gender": "male",
 "type": "Person",
 "begin": null,
-"albums": {},
+"albums": {
+"Frozen Niagara Falls": {
+"y": 2015,
+"id": "2c6ee5bd-e580-478b-b790-70acac023bcd",
+"title": "Frozen Niagara Falls"
+}
+},
 "top": []
 },
 "pharmakon": {
@@ -29385,7 +30152,23 @@
 "gender": "female",
 "type": "Person",
 "begin": 1990,
-"albums": {},
+"albums": {
+"Abandon": {
+"y": 2013,
+"id": "c0c8fcc6-4b70-4760-8f50-9845ddd8b28d",
+"title": "Abandon"
+},
+"Bestial Burden": {
+"y": 2014,
+"id": "261cb5ed-62d1-4111-9fb2-a8d20bff2055",
+"title": "Bestial Burden"
+},
+"Devour": {
+"y": 2019,
+"id": "1b88d063-b282-452f-922e-506da6d80e0e",
+"title": "Devour"
+}
+},
 "top": []
 },
 "puce-mary": {
@@ -29394,7 +30177,18 @@
 "gender": "female",
 "type": "Person",
 "begin": 1989,
-"albums": {},
+"albums": {
+"The Spiral": {
+"y": 2016,
+"id": "8bbc95e0-7f49-4cf8-9b05-21a487f6ac8b",
+"title": "The Spiral"
+},
+"The Drought": {
+"y": 2018,
+"id": "3d184d24-c238-4d00-89a0-6d14cfa73716",
+"title": "The Drought"
+}
+},
 "top": []
 },
 "wolf-eyes": {
@@ -29403,7 +30197,13 @@
 "gender": null,
 "type": "Group",
 "begin": 1996,
-"albums": {},
+"albums": {
+"Burned Mind": {
+"y": 2004,
+"id": "de5853e9-f402-3d32-b06b-7190aeaea152",
+"title": "Burned Mind"
+}
+},
 "top": []
 },
 "the-haters": {
@@ -30915,7 +31715,13 @@
 "gender": null,
 "type": "Group",
 "begin": 1996,
-"albums": {},
+"albums": {
+"Kings of Crunk": {
+"y": 2002,
+"id": "ee1bc99b-50b1-3e43-9824-6544954f06f0",
+"title": "Kings of Crunk"
+}
+},
 "top": []
 },
 "big-freedia": {
@@ -30924,7 +31730,13 @@
 "gender": "female",
 "type": "Person",
 "begin": 1978,
-"albums": {},
+"albums": {
+"Just Be Free": {
+"y": 2014,
+"id": "e099adee-42aa-4a5c-b8dc-9c99fb6ae6ca",
+"title": "Just Be Free"
+}
+},
 "top": []
 },
 "mike-jones": {
@@ -30933,7 +31745,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1981,
-"albums": {},
+"albums": {
+"Who Is Mike Jones?": {
+"y": 2005,
+"id": "0aae575b-f177-3864-9822-18f8d2d6fd62",
+"title": "Who Is Mike Jones?"
+}
+},
 "top": []
 },
 "paul-wall": {
@@ -30942,7 +31760,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1980,
-"albums": {},
+"albums": {
+"The People's Champ": {
+"y": 2005,
+"id": "2eb7a775-c072-3fee-8192-018b6b3c8f4d",
+"title": "The People’s Champ"
+}
+},
 "top": []
 },
 "ludacris": {
@@ -30951,16 +31775,38 @@
 "gender": "male",
 "type": "Person",
 "begin": 1977,
-"albums": {},
+"albums": {
+"Word of Mouf": {
+"y": 2001,
+"id": "ebc3e2cf-a96a-3bb6-aa3d-282d35155518",
+"title": "Word of Mouf"
+},
+"Chicken-n-Beer": {
+"y": 2003,
+"id": "051851cb-d955-3d41-86a9-a43df7d518a4",
+"title": "Chicken-N-Beer"
+}
+},
 "top": []
 },
 "rick-ross": {
-"mbid": "3813b7cf-5550-42bb-a23f-3d6977f7943e",
-"country": "US",
+"mbid": "13bcb2bb-db37-4397-baf5-e0f085be2d64",
+"country": null,
 "gender": "male",
 "type": "Person",
-"begin": null,
-"albums": {},
+"begin": 1976,
+"albums": {
+"Rich Forever": {
+"y": 2012,
+"id": "3c6beac7-23c4-4de7-8f33-945320397f5a",
+"title": "Rich Forever"
+},
+"Teflon Don": {
+"y": 2010,
+"id": "2d8ce052-bcbd-44a5-a5fa-11609358716f",
+"title": "Teflon Don"
+}
+},
 "top": []
 },
 "pimp-c": {
@@ -31248,7 +32094,23 @@
 "gender": "male",
 "type": "Person",
 "begin": 1939,
-"albums": {},
+"albums": {
+"The Transfiguration of Blind Joe Death": {
+"y": 1965,
+"id": "9cfc4950-da42-38e6-8257-8159f6f9cd94",
+"title": "The Transfiguration of Blind Joe Death"
+},
+"Days Have Gone By": {
+"y": 1967,
+"id": "7f2c1b6b-a1a9-380d-a94e-ba00ca72bd54",
+"title": "Volume 6: Days Have Gone By"
+},
+"America": {
+"y": 1971,
+"id": "804dc1a4-ac5a-307e-9a2a-0b4bf7652531",
+"title": "America"
+}
+},
 "top": []
 },
 "robbie-basho": {
@@ -31275,7 +32137,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1971,
-"albums": {},
+"albums": {
+"Kensington Blues": {
+"y": 2005,
+"id": "b01e6350-9414-34ef-93f0-6e1125bfbd15",
+"title": "Kensington Blues"
+}
+},
 "top": []
 },
 "sandy-bull": {
@@ -31284,7 +32152,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1941,
-"albums": {},
+"albums": {
+"Fantasias for Guitar and Banjo": {
+"y": 1963,
+"id": "d2a7c8d8-ce44-322d-923c-2b069257eb30",
+"title": "Fantasias for Guitar & Banjo"
+}
+},
 "top": []
 },
 "marisa-anderson": {
@@ -31293,7 +32167,18 @@
 "gender": "female",
 "type": "Person",
 "begin": 1970,
-"albums": {},
+"albums": {
+"Into the Light": {
+"y": 2016,
+"id": "16e66ddf-df48-4d6b-8806-d82b2cc2bc3b",
+"title": "Into the Light"
+},
+"Cloud Corner": {
+"y": 2018,
+"id": "2baf45d5-6b0c-40eb-8cde-b37742dada3b",
+"title": "Cloud Corner"
+}
+},
 "top": []
 },
 "steve-gunn": {
@@ -31302,7 +32187,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1977,
-"albums": {},
+"albums": {
+"Way Out Weather": {
+"y": 2014,
+"id": "48c4ed57-97be-4442-aa30-6dc8b6687315",
+"title": "Way Out Weather"
+}
+},
 "top": []
 },
 "yasmin-williams": {
@@ -31311,7 +32202,13 @@
 "gender": "female",
 "type": "Person",
 "begin": null,
-"albums": {},
+"albums": {
+"Urban Driftwood": {
+"y": 2021,
+"id": "9154fc8c-c400-4ac7-a7e8-3cbe00335cb9",
+"title": "Urban Driftwood"
+}
+},
 "top": []
 },
 "william-tyler": {
@@ -31320,7 +32217,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1979,
-"albums": {},
+"albums": {
+"Modern Country": {
+"y": 2016,
+"id": "29568bf7-05a4-42d7-b223-da8ca22ddabd",
+"title": "Modern Country"
+}
+},
 "top": []
 },
 "buraka-som-sistema": {
@@ -31329,16 +32232,48 @@
 "gender": null,
 "type": "Group",
 "begin": 2006,
-"albums": {},
+"albums": {
+"Black Diamond": {
+"y": 2008,
+"id": "50035819-c6d1-3060-9bda-7ee43983ff33",
+"title": "Black Diamond"
+}
+},
+"top": []
+},
+"major-lazer": {
+"mbid": "75be165a-ad83-4d12-bd28-f589a15c479f",
+"country": "JM",
+"gender": null,
+"type": "Group",
+"begin": 2008,
+"albums": {
+"Guns Don't Kill People... Lazers Do": {
+"y": 2009,
+"id": "efd1ad4c-f916-44d8-89d3-54b626a6bf3d",
+"title": "Guns Don’t Kill People… Lazers Do"
+},
+"Peace Is the Mission": {
+"y": 2015,
+"id": "9adbc8fd-b77d-4e99-8951-8c43cfe4897b",
+"title": "Peace Is the Mission"
+}
+},
 "top": []
 },
 "nidia": {
-"mbid": "14c2c35b-b2e2-4d21-8e4b-219f4c3dd3e4",
-"country": null,
-"gender": null,
-"type": null,
+"mbid": "f276dca5-1abe-4701-89e1-79dc76949678",
+"country": "FR",
+"gender": "female",
+"type": "Person",
 "begin": null,
-"albums": {},
+"albums": {
+"Nídia é má, Nídia é fudida": {
+"y": 2017,
+"id": "a48cc102-8675-4f8e-9263-5eabae9eade0",
+"title": "Nídia é má, Nídia é fudida"
+}
+},
 "top": []
 },
 "dj-marfox": {
@@ -31347,7 +32282,13 @@
 "gender": null,
 "type": null,
 "begin": null,
-"albums": {},
+"albums": {
+"Lucky Punch": {
+"y": 2014,
+"id": "ec8a0ab5-4025-49b2-9a0a-b0f665936a00",
+"title": "Lucky Punch"
+}
+},
 "top": []
 },
 "fatima-al-qadiri": {
@@ -31356,7 +32297,18 @@
 "gender": "female",
 "type": "Person",
 "begin": 1981,
-"albums": {},
+"albums": {
+"Asiatisch": {
+"y": 2014,
+"id": "b5d16ef6-5479-44f7-8e8f-aaa6277ed7bd",
+"title": "Asiatisch"
+},
+"Genre-Specific Xperience": {
+"y": 2011,
+"id": "3530bb1b-6ed2-437c-b302-d7a5d4240d3f",
+"title": "Genre-Specific Xperience"
+}
+},
 "top": []
 },
 "nicola-cruz": {
@@ -31365,7 +32317,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1987,
-"albums": {},
+"albums": {
+"Prender el alma": {
+"y": 2015,
+"id": "cdb66133-2ee8-4dc2-b4dd-1baa7a4e428d",
+"title": "Prender el alma"
+}
+},
 "top": []
 },
 "dj-lycox": {
@@ -31374,7 +32332,13 @@
 "gender": "male",
 "type": "Person",
 "begin": null,
-"albums": {},
+"albums": {
+"Sonhos & Pesadelos": {
+"y": 2017,
+"id": "4b10e063-599b-404c-a462-7876aafd6585",
+"title": "Sonhos & pesadelos"
+}
+},
 "top": []
 },
 "gaika": {
@@ -31383,7 +32347,13 @@
 "gender": "male",
 "type": "Person",
 "begin": null,
-"albums": {},
+"albums": {
+"Basic Volume": {
+"y": 2018,
+"id": "05394e74-856d-43fc-8ca5-b9dcf35d9479",
+"title": "Basic Volume"
+}
+},
 "top": []
 },
 "donald-byrd": {

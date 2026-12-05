@@ -19,13 +19,13 @@ intégrées dans la page.
 - **Navigation** : le sommaire à gauche (familles → sous-genres) et les liens de chaque page ; cliquer sur « Musica Incognita » revient à l’accueil et efface les filtres.
 - **Recherche** (touche `/`) : artistes, albums, sous-genres.
 - **Au hasard** : un artiste tiré au sort dans toute la base (les filtres sont ignorés).
-- **Classement agrégé** (`#/classements`) : albums des 16 classements (Rolling Stone, Pitchfork, NME, Paste, Apple Music, Metal Hammer),
+- **Classement agrégé** (`#/classements`) : albums des 17 classements (Rolling Stone, Pitchfork, NME, Paste, Apple Music, Metal Hammer),
   classés par moyenne de leurs points (1er = 1 point). Les classements consacrés à un genre (Rolling Stone Metal et Hip-hop,
   Metal Hammer) pèsent moitié moins (`CHART_WEIGHT`) : une position y vaut le double de points et la présence n'y compte
   que pour 0,5. Il faut un poids total d'au moins 2 (par ex. deux classements généralistes, ou un généraliste et deux de genre).
   À moyenne égale, le plus grand poids passe devant, puis les meilleures positions ; égalité parfaite = ex æquo. Les filtres s'y appliquent (albums de la base seulement).
 - **Fiche artiste** : 3 albums conseillés (« Par où commencer », ★ = présent dans un classement), suivis
-  des autres albums classés de l'artiste : tout album cité par l’un des 16 classements figure sur la fiche de son artiste.
+  des autres albums classés de l'artiste : tout album cité par l’un des 17 classements figure sur la fiche de son artiste.
   Les artistes absents de la sélection éditoriale mais présents dans un classement sont ajoutés
   (`data/seeds/12_classements.txt`, albums `*` repris des classements) ; albums les plus écoutés selon ListenBrainz, artistes proches (lien éditorial ou auditeurs communs) et même scène.
 
@@ -40,6 +40,8 @@ intégrées dans la page.
 | Pitchfork, meilleurs albums des années 60/70/80/90/2000/2010 | Idem |
 | NME 500 (2013), Paste 300 (2024), Apple Music 100 (2024), Rolling Stone 2000s (2011) et XXIe siècle (2025) | Idem ; ensemble, les 16 listes alimentent le classement agrégé |
 | Rolling Stone Metal 100 (2017) et Hip-hop 200 (2022) ; Metal Hammer : 100 meilleurs albums metal du XXIe siècle, 50 meilleurs des années 2010 (vote des lecteurs) | Idem ; artistes absents ajoutés dans `data/seeds/13_classements_metal_hiphop.txt` |
+| Wikipédia, *List of best-selling albums* (79 albums vendus à 20 millions d'exemplaires ou plus) | Badge « Meilleures ventes » sur les fiches ; poids 0 : hors classement critique agrégé |
+| [gueuleuses.com](https://gueuleuses.com/) (répertoire de chanteuses metal/punk au chant saturé) | Sélection de groupes reconnus ajoutés dans `data/seeds/14_gueuleuses_trans_ventes.txt` |
 
 RateYourMusic n'a pas pu être utilisé : le site bloque tout accès automatisé (HTTP 403) et n'a pas d'API.
 

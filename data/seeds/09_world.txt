@@ -232,7 +232,7 @@ Calle 13 | PR | fx | Entren los que quieran (2010); Residente o visitante (2007)
 Young Miko | PR | f | Att. (2024)
 Rauw Alejandro | PR | | Vice Versa (2021); Saturno (2022)
 Feid | CO | | Mor, No Le Temas a la Oscuridad (2023)
-Villano Antillano | PR | f | La sustancia X (2022, EP)
+Villano Antillano | PR | nb | La sustancia X (2022, EP)
 Rosalía | ES | f | Motomami (2022); El mal querer (2018); Los Ángeles (2017)
 
 ## Nueva canción & folk latino | 1955-2000 | Chant politique et poésie andine : Violeta Parra, Víctor Jara, Mercedes Sosa.

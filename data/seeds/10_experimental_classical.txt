@@ -73,7 +73,7 @@ Ennio Morricone | IT | | Il buono, il brutto, il cattivo (1966, BO); C'era una v
 John Williams | US | | Star Wars (1977, BO); Jaws (1975, BO); E.T. the Extra-Terrestrial (1982, BO)
 Bernard Herrmann | US | | Vertigo (1958, BO); Psycho (1960, BO); Taxi Driver (1976, BO)
 Hans Zimmer | DE | | Interstellar (2014, BO); The Lion King (1994, BO); Inception (2010, BO)
-Mica Levi | GB | f | Under the Skin (2014, BO); Jackie (2016, BO)
+Mica Levi | GB | nb | Under the Skin (2014, BO); Jackie (2016, BO)
 Jonny Greenwood | GB | | There Will Be Blood (2007, BO); Phantom Thread (2017, BO)
 Michel Legrand | FR | | Les Parapluies de Cherbourg (1964, BO); Les Demoiselles de Rochefort (1967, BO)
 François de Roubaix | FR | | Les Aventuriers (1967, BO); Le Samouraï (1967, BO)

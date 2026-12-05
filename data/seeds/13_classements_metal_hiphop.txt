@@ -114,7 +114,7 @@ Faith No More | US |  | * groupe
 Five Finger Death Punch | US |  | * groupe
 Papa Roach | US |  | * groupe
 ## Power metal
-Dragonforce | GB |  | * groupe
+Dragonforce | GB | fx | * groupe
 Manowar | US |  | * groupe
 ## Thrash metal
 Lamb of God | US |  | * groupe

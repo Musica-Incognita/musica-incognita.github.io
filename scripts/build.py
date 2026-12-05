@@ -13,7 +13,7 @@ CACHE = ROOT / "data" / "cache"
 OVERRIDES = ROOT / "data" / "overrides.json"
 
 COUNTRIES = {
- "MN":"Mongolie","US":"États-Unis","GB":"Royaume-Uni","FR":"France","DE":"Allemagne","JP":"Japon","CA":"Canada","BR":"Brésil",
+ "MN":"Mongolie","MD":"Moldavie","US":"États-Unis","GB":"Royaume-Uni","FR":"France","DE":"Allemagne","JP":"Japon","CA":"Canada","BR":"Brésil",
  "JM":"Jamaïque","SE":"Suède","IT":"Italie","ZA":"Afrique du Sud","NL":"Pays-Bas","NG":"Nigeria","AR":"Argentine",
  "BE":"Belgique","NO":"Norvège","ML":"Mali","KR":"Corée du Sud","IN":"Inde","CU":"Cuba","CO":"Colombie","AU":"Australie",
  "PR":"Porto Rico","ES":"Espagne","CD":"RD Congo","TR":"Turquie","ET":"Éthiopie","DZ":"Algérie","SN":"Sénégal",
@@ -161,9 +161,10 @@ CHART_LISTS = {
     "RS Hip-hop": ("Rolling Stone, The 200 Greatest Hip-Hop Albums of All Time (2022)", "Rolling Stone Hip-hop 200"),
     "Hammer 21e": ("Metal Hammer, The 100 Greatest Metal Albums of the 21st Century", "Metal Hammer XXIe"),
     "Hammer 10s": ("Metal Hammer, The 50 Best Metal Albums of the 2010s (vote des lecteurs)", "Metal Hammer 2010s"),
+    "Ventes": ("Wikipédia, List of best-selling albums (ventes mondiales, ordre de la liste)", "Meilleures ventes"),
 }
 
-CHART_WEIGHT = {"RS Metal": .5, "RS Hip-hop": .5, "Hammer 21e": .5, "Hammer 10s": .5}  # classements consacrés à un genre
+CHART_WEIGHT = {"Ventes": 0, "RS Metal": .5, "RS Hip-hop": .5, "Hammer 21e": .5, "Hammer 10s": .5}  # classements consacrés à un genre
 
 
 def title_contains(x, y):
@@ -371,8 +372,9 @@ def aggregate_charts(artists):
     # il faut un poids total d'au moins 2 (deux classements généralistes, ou un généraliste et deux de genre…).
     out = []
     for g in groups.values():
-        pts = sorted(p / CHART_WEIGHT.get(l, 1) for l, p in g["ranks"])
-        w = sum(CHART_WEIGHT.get(l, 1) for l, _ in g["ranks"])
+        crit = [(l, p) for l, p in g["ranks"] if CHART_WEIGHT.get(l, 1)]  # poids 0 : listes de ventes, hors classement critique
+        pts = sorted(p / CHART_WEIGHT.get(l, 1) for l, p in crit) or [0]
+        w = sum(CHART_WEIGHT.get(l, 1) for l, _ in crit)
         g["m"] = round(sum(pts) / len(pts), 2)
         g["ranks"].sort(key=lambda r: r[1])
         g["_k"] = (sum(pts) / len(pts), -w, pts)

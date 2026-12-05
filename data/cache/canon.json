@@ -30,6 +30,7 @@
 "Paste 300 #5",
 "NME 500 #34",
 "Apple 100 #3",
+"Ventes #31",
 "Pitchfork 60s #16"
 ],
 "nirvana|nevermind": [
@@ -37,6 +38,7 @@
 "Paste 300 #65",
 "NME 500 #11",
 "Apple 100 #9",
+"Ventes #22",
 "Pitchfork 90s #6"
 ],
 "fleetwoodmac|rumours": [
@@ -44,6 +46,7 @@
 "Paste 300 #18",
 "NME 500 #51",
 "Apple 100 #11",
+"Ventes #8",
 "Pitchfork 70s #41"
 ],
 "prince|purplerain": [
@@ -51,6 +54,7 @@
 "Paste 300 #19",
 "NME 500 #91",
 "Apple 100 #4",
+"Ventes #46",
 "Pitchfork 80s #1"
 ],
 "bobdylan|bloodonthetracks": [
@@ -63,7 +67,8 @@
 "Paste 300 #28",
 "NME 500 #89",
 "Apple 100 #1",
-"RS Hip-hop #10"
+"RS Hip-hop #10",
+"Ventes #72"
 ],
 "thebeatles|revolver": [
 "RS500 #11",
@@ -77,6 +82,7 @@
 "Paste 300 #121",
 "NME 500 #131",
 "Apple 100 #2",
+"Ventes #1",
 "Pitchfork 80s #2"
 ],
 "arethafranklin|ineverlovedamanthewayiloveyou": [
@@ -162,13 +168,15 @@
 "RS500 #24",
 "Paste 300 #26",
 "NME 500 #87",
+"Ventes #30",
 "Pitchfork 60s #28"
 ],
 "caroleking|tapestry": [
 "RS500 #25",
 "Paste 300 #33",
 "NME 500 #82",
-"Apple 100 #38"
+"Apple 100 #38",
+"Ventes #47"
 ],
 "pattismith|horses": [
 "RS500 #26",
@@ -216,7 +224,8 @@
 "RS 21e #26",
 "Paste 300 #36",
 "NME 500 #28",
-"Apple 100 #8"
+"Apple 100 #8",
+"Ventes #78"
 ],
 "steviewonder|innervisions": [
 "RS500 #34",
@@ -229,6 +238,7 @@
 "RS500 #36",
 "Paste 300 #66",
 "NME 500 #242",
+"Ventes #74",
 "Pitchfork 70s #43"
 ],
 "drdre|thechronic": [
@@ -339,6 +349,7 @@
 "Paste 300 #125",
 "NME 500 #132",
 "Apple 100 #28",
+"Ventes #4",
 "Pitchfork 70s #70"
 ],
 "lizphair|exileinguyville": [
@@ -353,6 +364,7 @@
 ],
 "ledzeppelin|ledzeppeliniv": [
 "RS500 #58",
+"Ventes #11",
 "Pitchfork 70s #7"
 ],
 "steviewonder|talkingbook": [
@@ -375,6 +387,7 @@
 "Paste 300 #170",
 "NME 500 #194",
 "Apple 100 #52",
+"Ventes #23",
 "Pitchfork 80s #86"
 ],
 "steelydan|aja": [
@@ -418,7 +431,8 @@
 ],
 "alanismorissette|jaggedlittlepill": [
 "RS500 #69",
-"Apple 100 #31"
+"Apple 100 #31",
+"Ventes #13"
 ],
 "nwa|straightouttacompton": [
 "RS500 #70",
@@ -491,6 +505,7 @@
 "RS500 #84",
 "NME 500 #197",
 "Apple 100 #90",
+"Ventes #2",
 "Pitchfork 80s #128"
 ],
 "thedoors|thedoors": [
@@ -654,7 +669,8 @@
 ],
 "eagles|hotelcalifornia": [
 "RS500 #118",
-"Apple 100 #99"
+"Apple 100 #99",
+"Ventes #6"
 ],
 "slyandthefamilystone|stand": [
 "RS500 #119",
@@ -719,13 +735,15 @@
 "fugees|thescore": [
 "RS500 #134",
 "Paste 300 #120",
-"RS Hip-hop #70"
+"RS Hip-hop #70",
+"Ventes #60"
 ],
 "u2|thejoshuatree": [
 "RS500 #135",
 "Paste 300 #224",
 "NME 500 #424",
 "Apple 100 #49",
+"Ventes #45",
 "Pitchfork 80s #47"
 ],
 "funkadelic|maggotbrain": [
@@ -749,6 +767,7 @@
 "brucespringsteen|bornintheusa": [
 "RS500 #142",
 "NME 500 #428",
+"Ventes #24",
 "Pitchfork 80s #56"
 ],
 "thevelvetunderground|thevelvetunderground": [
@@ -769,7 +788,8 @@
 "Paste 300 #187",
 "NME 500 #135",
 "Apple 100 #80",
-"RS Hip-hop #25"
+"RS Hip-hop #25",
+"Ventes #43"
 ],
 "blondie|parallellines": [
 "RS500 #146",
@@ -803,6 +823,7 @@
 "georgemichael|faith": [
 "RS500 #151",
 "Paste 300 #131",
+"Ventes #49",
 "Pitchfork 80s #91"
 ],
 "thepretenders|pretenders": [
@@ -835,7 +856,8 @@
 "oasis|whatsthestorymorningglory": [
 "RS500 #157",
 "NME 500 #67",
-"Apple 100 #58"
+"Apple 100 #58",
+"Ventes #59"
 ],
 "erykahbadu|mamasgun": [
 "RS500 #158",
@@ -888,7 +910,8 @@
 "simonandgarfunkel|bridgeovertroubledwater": [
 "RS500 #172",
 "Paste 300 #101",
-"NME 500 #382"
+"NME 500 #382",
+"Ventes #50"
 ],
 "nirvana|inutero": [
 "RS500 #173",
@@ -969,6 +992,7 @@
 "michaeljackson|bad": [
 "RS500 #194",
 "NME 500 #204",
+"Ventes #12",
 "Pitchfork 80s #72"
 ],
 "leonardcohen|songsofleonardcohen": [
@@ -1187,10 +1211,12 @@
 "greenday|americanidiot": [
 "RS500 #248",
 "RS 2000s #22",
-"RS 21e #68"
+"RS 21e #68",
+"Ventes #56"
 ],
 "whitneyhouston|whitneyhouston": [
 "RS500 #249",
+"Ventes #41",
 "Pitchfork 80s #117"
 ],
 "buzzcocks|singlesgoingsteady": [
@@ -1215,7 +1241,8 @@
 "Pitchfork 70s #68"
 ],
 "tracychapman|tracychapman": [
-"RS500 #256"
+"RS500 #256",
+"Ventes #73"
 ],
 "dollyparton|coatofmanycolors": [
 "RS500 #257",
@@ -1239,6 +1266,7 @@
 ],
 "pinkfloyd|wishyouwerehere": [
 "RS500 #264",
+"Ventes #77",
 "Pitchfork 70s #36"
 ],
 "pavement|woweezowee": [
@@ -1364,7 +1392,8 @@
 "Paste 300 #100"
 ],
 "shaniatwain|comeonover": [
-"RS500 #300"
+"RS500 #300",
+"Ventes #7"
 ],
 "newyorkdolls|newyorkdolls": [
 "RS500 #301",
@@ -1615,7 +1644,8 @@
 ],
 "greenday|dookie": [
 "RS500 #375",
-"NME 500 #75"
+"NME 500 #75",
+"Ventes #63"
 ],
 "neutralmilkhotel|intheaeroplaneoverthesea": [
 "RS500 #376",
@@ -1768,7 +1798,8 @@
 "Paste 300 #231"
 ],
 "direstraits|brothersinarms": [
-"RS500 #418"
+"RS500 #418",
+"Ventes #26"
 ],
 "earthwindandfire|thatsthewayoftheworld": [
 "RS500 #420"
@@ -2199,7 +2230,8 @@
 "NME 500 #406"
 ],
 "eminem|theeminemshow": [
-"RS 2000s #84"
+"RS 2000s #84",
+"Ventes #34"
 ],
 "coldplay|vivalavidaordeathandallhisfriends": [
 "RS 2000s #85"
@@ -2949,7 +2981,8 @@
 "RS Hip-hop #19"
 ],
 "britneyspears|babyonemoretime": [
-"Paste 300 #289"
+"Paste 300 #289",
+"Ventes #38"
 ],
 "camarondelaisla|laleyendadeltiempo": [
 "Paste 300 #291"
@@ -3195,7 +3228,8 @@
 ],
 "metallica|metallica": [
 "NME 500 #309",
-"RS Metal #25"
+"RS Metal #25",
+"Ventes #19"
 ],
 "cocteautwins|treasure": [
 "NME 500 #312",
@@ -3236,7 +3270,8 @@
 "NME 500 #346"
 ],
 "whitneyhouston|whitney": [
-"NME 500 #348"
+"NME 500 #348",
+"Ventes #68"
 ],
 "pixies|bossanova": [
 "NME 500 #356",
@@ -3372,7 +3407,8 @@
 "NME 500 #499"
 ],
 "adele|21": [
-"Apple 100 #15"
+"Apple 100 #15",
+"Ventes #17"
 ],
 "georgemichael|listenwithoutprejudicevol1": [
 "Apple 100 #91"
@@ -3788,6 +3824,45 @@
 ],
 "jinjer|kingofeverything": [
 "Hammer 10s #43"
+],
+"whitneyhouston|thebodyguard": [
+"Ventes #3"
+],
+"beegees|saturdaynightfever": [
+"Ventes #10"
+],
+"celinedion|fallingintoyou": [
+"Ventes #15"
+],
+"celinedion|letstalkaboutlove": [
+"Ventes #20"
+],
+"abba|goldgreatesthits": [
+"Ventes #25"
+],
+"bonjovi|slipperywhenwet": [
+"Ventes #39"
+],
+"philcollins|nojacketrequired": [
+"Ventes #42"
+],
+"linkinpark|hybridtheory": [
+"Ventes #44"
+],
+"madonna|trueblue": [
+"Ventes #48"
+],
+"adele|25": [
+"Ventes #53"
+],
+"aceofbase|happynation": [
+"Ventes #55"
+],
+"mariahcarey|daydream": [
+"Ventes #67"
+],
+"shaniatwain|thewomaninme": [
+"Ventes #69"
 ],
 "ninasimone|pastelblues": [
 "Pitchfork 60s #21"

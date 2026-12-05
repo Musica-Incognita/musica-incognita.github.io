@@ -2,6 +2,7 @@ année différente pour Little Richard – The Fabulous Little Richard: seed 195
 année différente pour Buddy Holly – The "Chirping" Crickets: seed 1957 / MB 2000
 année différente pour Wanda Jackson – The Party Ain't Over: seed 2011 / MB 2010
 année différente pour Hatfield and the North – Hatfield and the North: seed 1974 / MB 1973
+année différente pour Egg – The Polite Force: seed 1970 / MB 1971
 année différente pour Kraftwerk – Trans-Europe Express: seed 1977 / MB 1999
 année différente pour Kraftwerk – The Man-Machine: seed 1978 / MB 1996
 année différente pour Suicide – Suicide: Alan Vega and Martin Rev: seed 1980 / MB 1977
@@ -122,3 +123,17 @@ année différente pour Zaïko Langa Langa – Zaïko Langa Langa: seed 1974 / M
 année différente pour Tshala Muana – Mutuashi: seed 1988 / MB 2003
 année différente pour Tinariwen – Aman Iman: Water Is Life: seed 2007 / MB 2006
 année différente pour Tinariwen – Amassakoul: seed 2004 / MB 2003
+année différente pour Les Filles de Illighadad – Eghass Malan: seed 2016 / MB 2017
+année différente pour Khaled – Khaled: seed 1992 / MB 1991
+année différente pour Cheba Zahouania – Nights Without Sleeping: seed 1993 / MB 1989
+année différente pour Fairuz – Andaloussiyat: seed 1968 / MB 1966
+année différente pour Barış Manço – Sakla Samanı Gelir Zamanı: seed 1980 / MB 1976
+année différente pour 3 Hürel – 3 Hürel: seed 1975 / MB 1973
+année différente pour Mazhar Fuat Özkan – MFÖ: seed 1984 / MB 2003
+année différente pour Ravi Shankar – Three Ragas: seed 1956 / MB 2015
+année différente pour Ravi Shankar – West Meets East: seed 1967 / MB 1966
+année différente pour Ali Akbar Khan – Morning and Evening Ragas: seed 1955 / MB 1966
+année différente pour Abida Parveen – Raqs-e-Bismil: seed 2001 / MB 2000
+année différente pour Hariprasad Chaurasia – Call of the Valley: seed 1967 / MB 1968
+année différente pour Bismillah Khan – Shehnai Recital: seed 1960 / MB 1963
+année différente pour DJ Lycox – Sonhos & Pesadelos: seed 2019 / MB 2017
