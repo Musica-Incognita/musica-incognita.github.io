@@ -92,3 +92,105 @@ Rich Brian | ID | | Amen (2018); The Sailor (2019)
 # FAMILY Soul, R&B & funk
 ## R&B alternatif
 Yuna | MY | f | Nocturnal (2013); Chapters (2016)
+
+# --- Deuxième vague : pays restants ---
+
+# FAMILY Afrique
+## Musiques lusophones d'Afrique
+Pedro Lima | ST | | Maguidala (1985)
+## Makossa & Afrique centrale
+Mounira Mitchala | TD | f | Chili Houritki (2012)
+Las Hijas del Sol | GQ | f | Kchaba (2000)
+## Rumba congolaise & soukous
+Franklin Boukaka | CG | | L'immortel: The 60's Rumba Revolution in Congo (2023, compil)
+## Afrique de l'Est, australe & océan Indien
+Khadja Nin | BI | f | Sambolera (1996)
+Nawal | KM | f | Kweli (2001)
+The Good Ones | RW | | Kigali Y'Izahabu (2010)
+Malawi Mouse Boys | MW | | He Is #1 (2012)
+Kaya | MU | | Seggae nu la mizik (1989)
+Patrick Victor | SC | | Kouler Lokal (1978)
+## Musiques sud-africaines (mbaqanga, jazz, pop)
+Morena Leraba | LS | | Fela sa Ha Mojela (2023)
+Elemotho | NA | | Beautiful World (2017)
+## Highlife & jùjú
+Bella Bellow | TG | f | Album Souvenir (1977, compil)
+
+# FAMILY Moyen-Orient, Maghreb & Asie
+## Khaleeji & pop arabe | 1960-2025 | Chanson du Golfe (khaleeji), oud et orchestres, puis pop et indie du Levant : de Djeddah à Doha, d'Aden à Amman.
+Mohammed Abdu | SA | | Al Mo'aanat (1995)
+Abu Bakr Salem | YE | | Mata Ana Ashoufak (1968)
+Rashed Al-Majed | BH | | Al-Musafir (1990)
+Fahad Al Kubaisi | QA | | Anta Eshq (2017)
+Hussain Al Jassmi | AE | | Boshret Kheir (2014, single)
+Autostrad | JO | | Autostrad (2011); Turathi (2017)
+## Asie centrale, Caucase & Himalaya
+Ahmad Zahir | AF | | Afghan Music Vol. 1: Dilak am (1973)
+Kheng Sonam Dorji | BT | | Music from the Mountains of Bhutan (2015)
+Tengir-Too | KG | | Tengir-Too: Mountain Music from Kyrgyzstan (2006)
+Ashkhabad | TM | | City of Love (1993)
+Dimash Kudaibergen | KZ | | iD (2019)
+## Musique filmi indienne
+Runa Laila | BD | f | Superuna (1982)
+## Asie du Sud-Est & Pacifique
+Sinn Sisamouth | KH | | Groove Club Vol. 4: Sinn Sisamouth Vol. 1 (2020, compil)
+Bounxeung Synanonh | LA | | Bamboo Voices: Folk Music from Laos (1989)
+U Myint Maung | MM | | Mahagitá: Harp and Vocal Music of Burma (2003)
+Zul F | BN | | Memori Cinta (2011)
+Ego Lemos | TL | | O Hele Le (2009)
+Narasirato | SB | | Warato'o (2012)
+Fiji | FJ | | Born & Raised (1996)
+Opetaia Foa'i | WS | | Moana (2016, BO)
+
+# FAMILY Musiques d'Europe
+## Balkans & Europe de l'Est
+Toše Proeski | MK | | Igri bez granici (2007)
+Rambo Amadeus | ME | | O tugo jesenja (1988)
+Era Istrefi | XK | f | BonBon (2015, single)
+
+# FAMILY Pop
+## Pop 2000-2025
+Anna Vissi | CY | f | Kravgi (2000)
+Ira Losco | MT | f | No Sinner No Saint (2018)
+Prāta Vētra | LV | | Among the Suns (2000); Online (2001)
+Bathiya & Santhush | LK | | Ethnic Lady (2000)
+## Pop 80s
+Elán | SK | | Nie sme zlí (1982); Hodina slovenčiny (1985)
+## Mandopop & cantopop
+Stefanie Sun | SG | f | Yan Zi (2000)
+## Pop latine
+Álvaro Torres | SV | | Nada Se Compara Contigo (1991)
+
+# FAMILY Metal
+## Death metal mélodique
+Persefone | AD | | Spiritual Migration (2013); Aathma (2017)
+## Death metal
+Wrust | BW | | Soulless Machine (2007)
+
+# FAMILY Électronique
+## Deep house
+Boddhi Satva | CF | | Invocation (2012)
+
+# FAMILY Classique moderne, expérimental & BO
+## Néo-classique & modern classical
+Francesco Tristano | LU | | Not for Piano (2007)
+Berta Rojas | PY | f | Legado (2022)
+## Musique sacrée & polyphonie | 1500-2025 | Polyphonie de la Renaissance et chœurs liturgiques, de Palestrina à aujourd'hui.
+Cappella Musicale Pontificia Sistina | VA | | Cantate Domino (2015)
+
+# FAMILY Reggae & Caraïbes
+## Calypso & soca
+Burning Flames | AG | | Dig (1991)
+Lieve Hugo | SR | | King of Kaseko (1974)
+## Kompa & zouk
+Exile One | DM | | Beaucoup D'Gaz A Bo (1975)
+## Dancehall
+Byron Messia | KN | | Talibans (2023, single)
+
+# FAMILY Amérique latine
+## Nueva canción & folk latino
+Editus | CR | | Tiempos (1999)
+
+# FAMILY Hip-hop
+## Rap alternatif contemporain
+K'naan | SO | | The Dusty Foot Philosopher (2005); Troubadour (2009)
