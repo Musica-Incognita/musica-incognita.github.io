@@ -14321,6 +14321,62 @@
 "musique-sacree-polyphonie": [
 "Sacred music & polyphony",
 "Renaissance polyphony and liturgical choirs, from Palestrina to the present day."
+],
+"heavy-metal-epique-speed-metal": [
+"Epic heavy metal & speed metal",
+"1980s American and German heavy metal: sagas, falsettos, speed tempos and underground cult."
+],
+"crossover-thrash": [
+"Crossover thrash",
+"Thrash meets hardcore punk: short songs, skating, moshing and humour."
+],
+"groove-metal": [
+"Groove metal",
+"Thrash slowed down to syncopated riffs and barked vocals: Texas, Louisiana, Brazil."
+],
+"death-metal-technique-brutal": [
+"Technical & brutal death metal",
+"Virtuosity, labyrinthine structures, slams and dissonance: death metal pushed to the extreme."
+],
+"deathcore": [
+"Deathcore",
+"Death metal and metalcore: crushing breakdowns, growls and piercing shrieks."
+],
+"war-metal-black-death-bestial": [
+"War metal & bestial black/death",
+"Primitive, chaotic, saturated black and death metal in the wake of Blasphemy."
+],
+"black-metal-atmospherique": [
+"Atmospheric black metal",
+"Keyboard layers, long hypnotic pieces, forests and landscapes: contemplative black metal."
+],
+"black-metal-depressif-dsbm": [
+"Depressive black metal (DSBM)",
+"Slow tempos, repetitive guitars, despairing screams: the darkest side of black metal."
+],
+"death-doom-funeral-doom": [
+"Death-doom & funeral doom",
+"Doom slowed to a standstill, cavernous growls and funereal melancholy."
+],
+"drone-metal": [
+"Drone metal",
+"Riffs held forever, extreme volume, little or no drums: metal reduced to vibration."
+],
+"metal-avant-garde": [
+"Avant-garde metal",
+"Metal unhinged: cabaret, electronics, jazz, opera and collage."
+],
+"metal-oriental-folk-metal-du-monde": [
+"Oriental metal & world folk metal",
+"Middle Eastern scales, traditional instruments and local languages: from the Middle East to Mongolia and Aotearoa."
+],
+"metal-japonais-kawaii-metal": [
+"Japanese metal & kawaii metal",
+"From Loudness's heavy metal to visual kei, then the idol-metal fusion."
+],
+"neue-deutsche-harte": [
+"Neue Deutsche Härte",
+"Martial riffs, industrial synths and deep German vocals, in Rammstein's wake."
 ]
 },
 "countries": {
@@ -14611,7 +14667,21 @@
 "grindcore",
 "death-metal-melodique",
 "glam-metal",
-"viking-folk-metal"
+"viking-folk-metal",
+"heavy-metal-epique-speed-metal",
+"crossover-thrash",
+"groove-metal",
+"death-metal-technique-brutal",
+"deathcore",
+"war-metal-black-death-bestial",
+"black-metal-atmospherique",
+"black-metal-depressif-dsbm",
+"death-doom-funeral-doom",
+"drone-metal",
+"metal-avant-garde",
+"metal-oriental-folk-metal-du-monde",
+"metal-japonais-kawaii-metal",
+"neue-deutsche-harte"
 ]
 },
 {
@@ -16256,7 +16326,14 @@
 "sabaton",
 "rhapsody",
 "dragonforce",
-"manowar"
+"manowar",
+"angra",
+"hammerfall",
+"iced-earth",
+"edguy",
+"kamelot",
+"battle-beast",
+"powerwolf"
 ]
 },
 {
@@ -20495,7 +20572,10 @@
 "the-black-dahlia-murder",
 "the-agonist",
 "light-this-city",
-"persefone"
+"persefone",
+"dark-tranquillity",
+"soilwork",
+"insomnium"
 ]
 },
 {
@@ -20505,10 +20585,17 @@
 "era": "1981-1991",
 "desc": "Le hard rock maquillé de Los Angeles : laque, riffs accrocheurs, refrains de stade et power ballads.",
 "artists": [
+"bon-jovi",
 "def-leppard",
 "motley-crue",
 "steel-panther",
-"twisted-sister"
+"twisted-sister",
+"quiet-riot",
+"ratt",
+"w-a-s-p",
+"cinderella",
+"poison",
+"skid-row"
 ]
 },
 {
@@ -20518,11 +20605,18 @@
 "era": "1990-…",
 "desc": "Mythologies nordiques, instruments traditionnels et chœurs épiques sur une base black ou death.",
 "artists": [
+"bathory",
 "amon-amarth",
 "enslaved",
 "the-hu",
 "turisas",
-"arkona"
+"arkona",
+"skyclad",
+"korpiklaani",
+"ensiferum",
+"finntroll",
+"moonsorrow",
+"eluveitie"
 ]
 },
 {
@@ -20678,6 +20772,249 @@
 "desc": "Polyphonie de la Renaissance et chœurs liturgiques, de Palestrina à aujourd'hui.",
 "artists": [
 "cappella-musicale-pontificia-sistina"
+]
+},
+{
+"id": "heavy-metal-epique-speed-metal",
+"name": "Heavy metal épique & speed metal",
+"family": "metal",
+"era": "1982-1990",
+"desc": "Le heavy metal américain et allemand des années 80 : épopées, falsettos, tempos speed et culte underground.",
+"artists": [
+"mercyful-fate",
+"manowar",
+"manilla-road",
+"cirith-ungol",
+"omen",
+"fates-warning",
+"riot",
+"exciter",
+"agent-steel",
+"accept",
+"running-wild"
+]
+},
+{
+"id": "crossover-thrash",
+"name": "Crossover thrash",
+"family": "metal",
+"era": "1984-1990",
+"desc": "Le thrash rencontre le hardcore punk : morceaux courts, skate, mosh et humour.",
+"artists": [
+"municipal-waste",
+"power-trip",
+"d-r-i",
+"nuclear-assault",
+"s-o-d",
+"cryptic-slaughter"
+]
+},
+{
+"id": "groove-metal",
+"name": "Groove metal",
+"family": "metal",
+"era": "1990-2005",
+"desc": "Le thrash ralenti sur des riffs syncopés et un chant aboyé : Texas, Louisiane, Brésil.",
+"artists": [
+"sepultura",
+"lamb-of-god",
+"machine-head",
+"pantera",
+"exhorder",
+"prong",
+"down",
+"soulfly",
+"devildriver"
+]
+},
+{
+"id": "death-metal-technique-brutal",
+"name": "Death metal technique & brutal",
+"family": "metal",
+"era": "1990-2025",
+"desc": "Virtuosité, structures labyrinthiques, slams et dissonances : le death metal poussé à l'extrême.",
+"artists": [
+"gorguts",
+"nile",
+"portal",
+"suffocation",
+"atheist",
+"pestilence",
+"cryptopsy",
+"devourment",
+"dying-fetus",
+"decapitated",
+"necrophagist",
+"origin",
+"ulcerate"
+]
+},
+{
+"id": "deathcore",
+"name": "Deathcore",
+"family": "metal",
+"era": "2003-2025",
+"desc": "Death metal et metalcore : breakdowns écrasants, growls et cris suraigus.",
+"artists": [
+"suicide-silence",
+"despised-icon",
+"job-for-a-cowboy",
+"carnifex",
+"whitechapel",
+"chelsea-grin",
+"thy-art-is-murder",
+"lorna-shore"
+]
+},
+{
+"id": "war-metal-black-death-bestial",
+"name": "War metal & black/death bestial",
+"family": "metal",
+"era": "1987-2010",
+"desc": "Black et death metal primitifs, chaotiques et saturés, dans le sillage de Blasphemy.",
+"artists": [
+"behemoth",
+"sarcofago",
+"blasphemy",
+"beherit",
+"conqueror",
+"archgoat",
+"teitanblood"
+]
+},
+{
+"id": "black-metal-atmospherique",
+"name": "Black metal atmosphérique",
+"family": "metal",
+"era": "1995-2025",
+"desc": "Nappes de claviers, longues pièces hypnotiques, forêts et paysages : le black metal contemplatif.",
+"artists": [
+"burzum",
+"darkspace",
+"summoning",
+"drudkh",
+"panopticon",
+"saor",
+"paysage-d-hiver"
+]
+},
+{
+"id": "black-metal-depressif-dsbm",
+"name": "Black metal dépressif (DSBM)",
+"family": "metal",
+"era": "2000-2015",
+"desc": "Tempos lents, guitares répétitives, cris désespérés : le versant le plus sombre du black metal.",
+"artists": [
+"silencer",
+"forgotten-tomb",
+"xasthur",
+"shining",
+"lifelover"
+]
+},
+{
+"id": "death-doom-funeral-doom",
+"name": "Death-doom & funeral doom",
+"family": "metal",
+"era": "1990-2015",
+"desc": "Le doom ralenti jusqu'à l'immobilité, growls caverneux et mélancolie funèbre.",
+"artists": [
+"my-dying-bride",
+"paradise-lost",
+"anathema",
+"disembowelment",
+"thergothon",
+"skepticism",
+"shape-of-despair",
+"evoken",
+"mournful-congregation",
+"swallow-the-sun",
+"ahab",
+"esoteric"
+]
+},
+{
+"id": "drone-metal",
+"name": "Drone metal",
+"family": "metal",
+"era": "1993-2015",
+"desc": "Riffs tenus à l'infini, volume extrême, sans batterie ou presque : le metal réduit à la vibration.",
+"artists": [
+"boris",
+"sunn-o",
+"earth",
+"khanate"
+]
+},
+{
+"id": "metal-avant-garde",
+"name": "Metal avant-garde",
+"family": "metal",
+"era": "1995-2025",
+"desc": "Le metal hors de ses gonds : cabaret, électronique, jazz, opéra et collages.",
+"artists": [
+"igorrr",
+"sigh",
+"ulver",
+"ved-buens-ende",
+"arcturus",
+"ddheimsgard",
+"solefald",
+"sleepytime-gorilla-museum",
+"kayo-dot",
+"diablo-swing-orchestra",
+"unexpect"
+]
+},
+{
+"id": "metal-oriental-folk-metal-du-monde",
+"name": "Metal oriental & folk metal du monde",
+"family": "metal",
+"era": "2000-2025",
+"desc": "Gammes orientales, instruments traditionnels et langues locales : du Moyen-Orient à la Mongolie et à Aotearoa.",
+"artists": [
+"the-hu",
+"orphaned-land",
+"melechesh",
+"arkan",
+"acrassicauda",
+"tengger-cavalry",
+"myrath",
+"alien-weaponry",
+"bloodywood"
+]
+},
+{
+"id": "metal-japonais-kawaii-metal",
+"name": "Metal japonais & kawaii metal",
+"family": "metal",
+"era": "1985-2025",
+"desc": "Du heavy de Loudness au visual kei, puis la fusion idol et metal.",
+"artists": [
+"x-japan",
+"babymetal",
+"passcode",
+"maximum-the-hormone",
+"loudness",
+"dir-en-grey",
+"crossfaith",
+"band-maid",
+"lovebites",
+"hanabie"
+]
+},
+{
+"id": "neue-deutsche-harte",
+"name": "Neue Deutsche Härte",
+"family": "metal",
+"era": "1995-2010",
+"desc": "Riffs martiaux, synthés industriels et chant grave en allemand, dans le sillage de Rammstein.",
+"artists": [
+"rammstein",
+"die-krupps",
+"megaherz",
+"oomph",
+"eisbrecher"
 ]
 }
 ],
@@ -21297,8 +21634,8 @@
 "mb": "9162580e-5df4-32de-80cc-f45a8d8a9b1d",
 "c": [
 "Apple 100 #3",
-"RS500 #5",
 "Paste 300 #5",
+"RS500 #5",
 "Pitchfork 60s #16",
 "Ventes #31",
 "NME 500 #34"
@@ -50885,7 +51222,8 @@
 }
 ],
 "subs": [
-"heavy-metal-nwobhm"
+"heavy-metal-nwobhm",
+"heavy-metal-epique-speed-metal"
 ],
 "sim": [
 [
@@ -51654,9 +51992,22 @@
 }
 ],
 "subs": [
-"thrash-metal"
+"thrash-metal",
+"groove-metal"
 ],
 "sim": [
+[
+"lamb-of-god",
+"s"
+],
+[
+"machine-head",
+"s"
+],
+[
+"pantera",
+"s"
+],
 [
 "metallica",
 "s"
@@ -51683,18 +52034,6 @@
 ],
 [
 "kreator",
-"s"
-],
-[
-"sodom",
-"s"
-],
-[
-"holy-moses",
-"s"
-],
-[
-"lamb-of-god",
 "s"
 ]
 ],
@@ -52509,9 +52848,18 @@
 }
 ],
 "subs": [
-"death-metal"
+"death-metal",
+"death-metal-technique-brutal"
 ],
 "sim": [
+[
+"nile",
+"s"
+],
+[
+"portal",
+"s"
+],
 [
 "death",
 "s"
@@ -52542,14 +52890,6 @@
 ],
 [
 "at-the-gates",
-"s"
-],
-[
-"arch-enemy",
-"s"
-],
-[
-"bolt-thrower",
 "s"
 ]
 ],
@@ -52645,9 +52985,18 @@
 }
 ],
 "subs": [
-"death-metal"
+"death-metal",
+"death-metal-technique-brutal"
 ],
 "sim": [
+[
+"gorguts",
+"s"
+],
+[
+"portal",
+"s"
+],
 [
 "death",
 "s"
@@ -52679,14 +53028,6 @@
 [
 "at-the-gates",
 "s"
-],
-[
-"arch-enemy",
-"s"
-],
-[
-"gorguts",
-"s"
 ]
 ],
 "begin": 1993,
@@ -52716,7 +53057,8 @@
 }
 ],
 "subs": [
-"black-metal"
+"black-metal",
+"viking-folk-metal"
 ],
 "sim": [
 [
@@ -53080,9 +53422,14 @@
 }
 ],
 "subs": [
-"black-metal"
+"black-metal",
+"black-metal-atmospherique"
 ],
 "sim": [
+[
+"darkspace",
+"s"
+],
 [
 "bathory",
 "s"
@@ -53117,10 +53464,6 @@
 ],
 [
 "deathspell-omega",
-"s"
-],
-[
-"behemoth",
 "s"
 ]
 ],
@@ -54237,7 +54580,8 @@
 }
 ],
 "subs": [
-"doom-metal"
+"doom-metal",
+"death-doom-funeral-doom"
 ],
 "sim": [
 [
@@ -57444,7 +57788,8 @@
 }
 ],
 "subs": [
-"metal-industriel"
+"metal-industriel",
+"neue-deutsche-harte"
 ],
 "sim": [
 [
@@ -57476,15 +57821,15 @@
 "s"
 ],
 [
+"die-krupps",
+"s"
+],
+[
 "3teeth",
 "s"
 ],
 [
 "life-of-agony",
-"s"
-],
-[
-"strapping-young-lad",
 "s"
 ]
 ],
@@ -57814,6 +58159,14 @@
 [
 "manowar",
 "s"
+],
+[
+"angra",
+"s"
+],
+[
+"hammerfall",
+"s"
 ]
 ],
 "begin": 1984,
@@ -57874,6 +58227,14 @@
 [
 "manowar",
 "s"
+],
+[
+"angra",
+"s"
+],
+[
+"hammerfall",
+"s"
 ]
 ],
 "begin": 1984,
@@ -57930,6 +58291,14 @@
 [
 "manowar",
 "s"
+],
+[
+"angra",
+"s"
+],
+[
+"hammerfall",
+"s"
 ]
 ],
 "begin": 1984,
@@ -57982,6 +58351,14 @@
 [
 "manowar",
 "s"
+],
+[
+"angra",
+"s"
+],
+[
+"hammerfall",
+"s"
 ]
 ],
 "begin": 1999,
@@ -58033,6 +58410,14 @@
 ],
 [
 "manowar",
+"s"
+],
+[
+"angra",
+"s"
+],
+[
+"hammerfall",
 "s"
 ]
 ],
@@ -58101,6 +58486,14 @@
 [
 "manowar",
 "s"
+],
+[
+"angra",
+"s"
+],
+[
+"hammerfall",
+"s"
 ]
 ],
 "begin": 1999,
@@ -58152,6 +58545,14 @@
 ],
 [
 "manowar",
+"s"
+],
+[
+"angra",
+"s"
+],
+[
+"hammerfall",
 "s"
 ]
 ],
@@ -58743,9 +59144,18 @@
 }
 ],
 "subs": [
-"metal-symphonique-gothique"
+"metal-symphonique-gothique",
+"death-doom-funeral-doom"
 ],
 "sim": [
+[
+"anathema",
+"s"
+],
+[
+"my-dying-bride",
+"s"
+],
 [
 "nightwish",
 "s"
@@ -58776,14 +59186,6 @@
 ],
 [
 "type-o-negative",
-"s"
-],
-[
-"anathema",
-"s"
-],
-[
-"babymetal",
 "s"
 ]
 ],
@@ -58807,9 +59209,18 @@
 }
 ],
 "subs": [
-"metal-symphonique-gothique"
+"metal-symphonique-gothique",
+"death-doom-funeral-doom"
 ],
 "sim": [
+[
+"paradise-lost",
+"s"
+],
+[
+"my-dying-bride",
+"s"
+],
 [
 "nightwish",
 "s"
@@ -58840,14 +59251,6 @@
 ],
 [
 "type-o-negative",
-"s"
-],
-[
-"paradise-lost",
-"s"
-],
-[
-"babymetal",
 "s"
 ]
 ],
@@ -63374,9 +63777,14 @@
 }
 ],
 "subs": [
-"ebm-electro-indus"
+"ebm-electro-indus",
+"neue-deutsche-harte"
 ],
 "sim": [
+[
+"rammstein",
+"s"
+],
 [
 "front-242",
 "s"
@@ -63403,6 +63811,14 @@
 ],
 [
 "youth-code",
+"s"
+],
+[
+"megaherz",
+"s"
+],
+[
+"oomph",
 "s"
 ]
 ],
@@ -75444,7 +75860,8 @@
 }
 ],
 "subs": [
-"breakcore"
+"breakcore",
+"metal-avant-garde"
 ],
 "sim": [
 [
@@ -75469,6 +75886,22 @@
 ],
 [
 "rotator",
+"s"
+],
+[
+"sigh",
+"s"
+],
+[
+"ulver",
+"s"
+],
+[
+"ved-buens-ende",
+"s"
+],
+[
+"arcturus",
 "s"
 ]
 ],
@@ -91305,8 +91738,8 @@
 "y": 1998,
 "c": [
 "Apple 100 #1",
-"RS500 #10",
 "RS Hip-hop #10",
+"RS500 #10",
 "Paste 300 #28",
 "Ventes #72",
 "NME 500 #89"
@@ -130785,8 +131218,8 @@
 "y": 1982,
 "c": [
 "Ventes #1",
-"Apple 100 #2",
 "Pitchfork 80s #2",
+"Apple 100 #2",
 "RS500 #12",
 "Paste 300 #121",
 "NME 500 #131"
@@ -137483,7 +137916,8 @@
 }
 ],
 "subs": [
-"j-rock-indie-japonais"
+"j-rock-indie-japonais",
+"drone-metal"
 ],
 "sim": [
 [
@@ -137885,9 +138319,14 @@
 }
 ],
 "subs": [
-"j-rock-indie-japonais"
+"j-rock-indie-japonais",
+"metal-japonais-kawaii-metal"
 ],
 "sim": [
+[
+"maximum-the-hormone",
+"s"
+],
 [
 "melt-banana",
 "s"
@@ -137922,10 +138361,6 @@
 ],
 [
 "zazen-boys",
-"s"
-],
-[
-"uchu-conbini",
 "s"
 ]
 ],
@@ -172708,9 +173143,14 @@
 }
 ],
 "subs": [
-"drone-ambient-experimental"
+"drone-ambient-experimental",
+"drone-metal"
 ],
 "sim": [
+[
+"earth",
+"s"
+],
 [
 "grouper",
 "s"
@@ -172728,7 +173168,7 @@
 "s"
 ],
 [
-"earth",
+"boris",
 "s"
 ],
 [
@@ -172745,10 +173185,6 @@
 ],
 [
 "lustmord",
-"s"
-],
-[
-"fennesz",
 "s"
 ]
 ],
@@ -172776,9 +173212,14 @@
 }
 ],
 "subs": [
-"drone-ambient-experimental"
+"drone-ambient-experimental",
+"drone-metal"
 ],
 "sim": [
+[
+"sunn-o",
+"s"
+],
 [
 "grouper",
 "s"
@@ -172796,7 +173237,7 @@
 "s"
 ],
 [
-"sunn-o",
+"boris",
 "s"
 ],
 [
@@ -172813,10 +173254,6 @@
 ],
 [
 "lustmord",
-"s"
-],
-[
-"fennesz",
 "s"
 ]
 ],
@@ -178518,7 +178955,8 @@
 }
 ],
 "subs": [
-"rock-de-stade-80s-2000s"
+"rock-de-stade-80s-2000s",
+"glam-metal"
 ],
 "sim": [
 [
@@ -192629,9 +193067,18 @@
 }
 ],
 "subs": [
-"death-metal"
+"death-metal",
+"death-metal-technique-brutal"
 ],
 "sim": [
+[
+"gorguts",
+"s"
+],
+[
+"nile",
+"s"
+],
 [
 "death",
 "s"
@@ -192662,14 +193109,6 @@
 ],
 [
 "at-the-gates",
-"s"
-],
-[
-"arch-enemy",
-"s"
-],
-[
-"gorguts",
 "s"
 ]
 ],
@@ -208768,7 +209207,8 @@
 }
 ],
 "subs": [
-"black-metal"
+"black-metal",
+"war-metal-black-death-bestial"
 ],
 "sim": [
 [
@@ -209178,6 +209618,18 @@
 [
 "persefone",
 "s"
+],
+[
+"dark-tranquillity",
+"s"
+],
+[
+"soilwork",
+"s"
+],
+[
+"insomnium",
+"s"
 ]
 ],
 "begin": 1990,
@@ -209225,6 +209677,18 @@
 ],
 [
 "persefone",
+"s"
+],
+[
+"dark-tranquillity",
+"s"
+],
+[
+"soilwork",
+"s"
+],
+[
+"insomnium",
 "s"
 ]
 ],
@@ -209274,6 +209738,18 @@
 [
 "persefone",
 "s"
+],
+[
+"dark-tranquillity",
+"s"
+],
+[
+"soilwork",
+"s"
+],
+[
+"insomnium",
+"s"
 ]
 ],
 "begin": 1990,
@@ -209322,6 +209798,18 @@
 [
 "persefone",
 "s"
+],
+[
+"dark-tranquillity",
+"s"
+],
+[
+"soilwork",
+"s"
+],
+[
+"insomnium",
+"s"
 ]
 ],
 "begin": 2001,
@@ -209356,6 +209844,10 @@
 ],
 "sim": [
 [
+"bon-jovi",
+"s"
+],
+[
 "motley-crue",
 "s"
 ],
@@ -209365,6 +209857,30 @@
 ],
 [
 "twisted-sister",
+"s"
+],
+[
+"quiet-riot",
+"s"
+],
+[
+"ratt",
+"s"
+],
+[
+"w-a-s-p",
+"s"
+],
+[
+"cinderella",
+"s"
+],
+[
+"poison",
+"s"
+],
+[
+"skid-row",
 "s"
 ]
 ],
@@ -209400,6 +209916,10 @@
 ],
 "sim": [
 [
+"bon-jovi",
+"s"
+],
+[
 "def-leppard",
 "s"
 ],
@@ -209409,6 +209929,30 @@
 ],
 [
 "twisted-sister",
+"s"
+],
+[
+"quiet-riot",
+"s"
+],
+[
+"ratt",
+"s"
+],
+[
+"w-a-s-p",
+"s"
+],
+[
+"cinderella",
+"s"
+],
+[
+"poison",
+"s"
+],
+[
+"skid-row",
 "s"
 ]
 ],
@@ -209436,6 +209980,10 @@
 ],
 "sim": [
 [
+"bon-jovi",
+"s"
+],
+[
 "def-leppard",
 "s"
 ],
@@ -209445,6 +209993,30 @@
 ],
 [
 "twisted-sister",
+"s"
+],
+[
+"quiet-riot",
+"s"
+],
+[
+"ratt",
+"s"
+],
+[
+"w-a-s-p",
+"s"
+],
+[
+"cinderella",
+"s"
+],
+[
+"poison",
+"s"
+],
+[
+"skid-row",
 "s"
 ]
 ],
@@ -209472,6 +210044,10 @@
 ],
 "sim": [
 [
+"bon-jovi",
+"s"
+],
+[
 "def-leppard",
 "s"
 ],
@@ -209481,6 +210057,30 @@
 ],
 [
 "steel-panther",
+"s"
+],
+[
+"quiet-riot",
+"s"
+],
+[
+"ratt",
+"s"
+],
+[
+"w-a-s-p",
+"s"
+],
+[
+"cinderella",
+"s"
+],
+[
+"poison",
+"s"
+],
+[
+"skid-row",
 "s"
 ]
 ],
@@ -210544,7 +211144,8 @@
 }
 ],
 "subs": [
-"metal-symphonique-gothique"
+"metal-symphonique-gothique",
+"metal-japonais-kawaii-metal"
 ],
 "sim": [
 [
@@ -211393,9 +211994,14 @@
 }
 ],
 "subs": [
-"metalcore-mathcore"
+"metalcore-mathcore",
+"deathcore"
 ],
 "sim": [
+[
+"despised-icon",
+"s"
+],
 [
 "converge",
 "s"
@@ -211430,10 +212036,6 @@
 ],
 [
 "jinjer",
-"s"
-],
-[
-"asking-alexandria",
 "s"
 ]
 ],
@@ -211955,6 +212557,14 @@
 [
 "manowar",
 "s"
+],
+[
+"angra",
+"s"
+],
+[
+"hammerfall",
+"s"
 ]
 ],
 "begin": 1999,
@@ -211977,9 +212587,14 @@
 }
 ],
 "subs": [
-"power-metal"
+"power-metal",
+"heavy-metal-epique-speed-metal"
 ],
 "sim": [
+[
+"mercyful-fate",
+"s"
+],
 [
 "helloween",
 "s"
@@ -212011,6 +212626,10 @@
 [
 "dragonforce",
 "s"
+],
+[
+"manilla-road",
+"s"
 ]
 ],
 "begin": 1980,
@@ -212041,9 +212660,22 @@
 }
 ],
 "subs": [
-"thrash-metal"
+"thrash-metal",
+"groove-metal"
 ],
 "sim": [
+[
+"sepultura",
+"s"
+],
+[
+"machine-head",
+"s"
+],
+[
+"pantera",
+"s"
+],
 [
 "metallica",
 "s"
@@ -212070,18 +212702,6 @@
 ],
 [
 "kreator",
-"s"
-],
-[
-"sepultura",
-"s"
-],
-[
-"sodom",
-"s"
-],
-[
-"holy-moses",
 "s"
 ]
 ],
@@ -212113,9 +212733,22 @@
 }
 ],
 "subs": [
-"thrash-metal"
+"thrash-metal",
+"groove-metal"
 ],
 "sim": [
+[
+"sepultura",
+"s"
+],
+[
+"lamb-of-god",
+"s"
+],
+[
+"pantera",
+"s"
+],
 [
 "metallica",
 "s"
@@ -212142,18 +212775,6 @@
 ],
 [
 "kreator",
-"s"
-],
-[
-"sepultura",
-"s"
-],
-[
-"sodom",
-"s"
-],
-[
-"holy-moses",
 "s"
 ]
 ],
@@ -212177,9 +212798,14 @@
 }
 ],
 "subs": [
-"thrash-metal"
+"thrash-metal",
+"crossover-thrash"
 ],
 "sim": [
+[
+"power-trip",
+"s"
+],
 [
 "metallica",
 "s"
@@ -212214,10 +212840,6 @@
 ],
 [
 "sodom",
-"s"
-],
-[
-"holy-moses",
 "s"
 ]
 ],
@@ -212249,9 +212871,22 @@
 }
 ],
 "subs": [
-"thrash-metal"
+"thrash-metal",
+"groove-metal"
 ],
 "sim": [
+[
+"sepultura",
+"s"
+],
+[
+"lamb-of-god",
+"s"
+],
+[
+"machine-head",
+"s"
+],
 [
 "metallica",
 "s"
@@ -212278,18 +212913,6 @@
 ],
 [
 "kreator",
-"s"
-],
-[
-"sepultura",
-"s"
-],
-[
-"sodom",
-"s"
-],
-[
-"holy-moses",
 "s"
 ]
 ],
@@ -212313,9 +212936,14 @@
 }
 ],
 "subs": [
-"thrash-metal"
+"thrash-metal",
+"crossover-thrash"
 ],
 "sim": [
+[
+"municipal-waste",
+"s"
+],
 [
 "metallica",
 "s"
@@ -212350,10 +212978,6 @@
 ],
 [
 "sodom",
-"s"
-],
-[
-"holy-moses",
 "s"
 ]
 ],
@@ -212461,6 +213085,10 @@
 ],
 "sim": [
 [
+"bathory",
+"s"
+],
+[
 "enslaved",
 "s"
 ],
@@ -212474,6 +213102,26 @@
 ],
 [
 "arkona",
+"s"
+],
+[
+"skyclad",
+"s"
+],
+[
+"korpiklaani",
+"s"
+],
+[
+"ensiferum",
+"s"
+],
+[
+"finntroll",
+"s"
+],
+[
+"moonsorrow",
 "s"
 ]
 ],
@@ -212501,6 +213149,10 @@
 ],
 "sim": [
 [
+"bathory",
+"s"
+],
+[
 "amon-amarth",
 "s"
 ],
@@ -212514,6 +213166,26 @@
 ],
 [
 "arkona",
+"s"
+],
+[
+"skyclad",
+"s"
+],
+[
+"korpiklaani",
+"s"
+],
+[
+"ensiferum",
+"s"
+],
+[
+"finntroll",
+"s"
+],
+[
+"moonsorrow",
 "s"
 ]
 ],
@@ -212537,9 +213209,14 @@
 }
 ],
 "subs": [
-"viking-folk-metal"
+"viking-folk-metal",
+"metal-oriental-folk-metal-du-monde"
 ],
 "sim": [
+[
+"bathory",
+"s"
+],
 [
 "amon-amarth",
 "s"
@@ -212554,6 +213231,26 @@
 ],
 [
 "arkona",
+"s"
+],
+[
+"orphaned-land",
+"s"
+],
+[
+"melechesh",
+"s"
+],
+[
+"arkan",
+"s"
+],
+[
+"acrassicauda",
+"s"
+],
+[
+"tengger-cavalry",
 "s"
 ]
 ],
@@ -212581,6 +213278,10 @@
 ],
 "sim": [
 [
+"bathory",
+"s"
+],
+[
 "amon-amarth",
 "s"
 ],
@@ -212594,6 +213295,26 @@
 ],
 [
 "arkona",
+"s"
+],
+[
+"skyclad",
+"s"
+],
+[
+"korpiklaani",
+"s"
+],
+[
+"ensiferum",
+"s"
+],
+[
+"finntroll",
+"s"
+],
+[
+"moonsorrow",
 "s"
 ]
 ],
@@ -214256,9 +214977,14 @@
 }
 ],
 "subs": [
-"metalcore-mathcore"
+"metalcore-mathcore",
+"deathcore"
 ],
 "sim": [
+[
+"suicide-silence",
+"s"
+],
 [
 "converge",
 "s"
@@ -214293,10 +215019,6 @@
 ],
 [
 "jinjer",
-"s"
-],
-[
-"asking-alexandria",
 "s"
 ]
 ],
@@ -214316,7 +215038,8 @@
 }
 ],
 "subs": [
-"metalcore-mathcore"
+"metalcore-mathcore",
+"metal-japonais-kawaii-metal"
 ],
 "sim": [
 [
@@ -214356,7 +215079,7 @@
 "s"
 ],
 [
-"asking-alexandria",
+"x-japan",
 "s"
 ]
 ],
@@ -214660,6 +215383,18 @@
 [
 "persefone",
 "s"
+],
+[
+"dark-tranquillity",
+"s"
+],
+[
+"soilwork",
+"s"
+],
+[
+"insomnium",
+"s"
 ]
 ],
 "begin": 2004,
@@ -214704,6 +215439,18 @@
 [
 "persefone",
 "s"
+],
+[
+"dark-tranquillity",
+"s"
+],
+[
+"soilwork",
+"s"
+],
+[
+"insomnium",
+"s"
 ]
 ],
 "begin": 2002,
@@ -214724,9 +215471,14 @@
 }
 ],
 "subs": [
-"black-metal"
+"black-metal",
+"black-metal-atmospherique"
 ],
 "sim": [
+[
+"burzum",
+"s"
+],
 [
 "bathory",
 "s"
@@ -214745,10 +215497,6 @@
 ],
 [
 "immortal",
-"s"
-],
-[
-"burzum",
 "s"
 ],
 [
@@ -215040,9 +215788,14 @@
 }
 ],
 "subs": [
-"black-metal"
+"black-metal",
+"metal-avant-garde"
 ],
 "sim": [
+[
+"ulver",
+"s"
+],
 [
 "bathory",
 "s"
@@ -215077,10 +215830,6 @@
 ],
 [
 "blut-aus-nord",
-"s"
-],
-[
-"deathspell-omega",
 "s"
 ]
 ],
@@ -215774,6 +216523,10 @@
 ],
 "sim": [
 [
+"bathory",
+"s"
+],
+[
 "amon-amarth",
 "s"
 ],
@@ -215787,6 +216540,26 @@
 ],
 [
 "turisas",
+"s"
+],
+[
+"skyclad",
+"s"
+],
+[
+"korpiklaani",
+"s"
+],
+[
+"ensiferum",
+"s"
+],
+[
+"finntroll",
+"s"
+],
+[
+"moonsorrow",
 "s"
 ]
 ]
@@ -218109,7 +218882,8 @@
 ],
 "subs": [
 "black-metal",
-"trip-hop"
+"trip-hop",
+"metal-avant-garde"
 ],
 "sim": [
 [
@@ -218119,6 +218893,10 @@
 [
 "emperor",
 "es"
+],
+[
+"sigh",
+"s"
 ],
 [
 "bathory",
@@ -218146,10 +218924,6 @@
 ],
 [
 "blut-aus-nord",
-"s"
-],
-[
-"deathspell-omega",
 "s"
 ]
 ],
@@ -218633,12 +219407,17 @@
 ],
 "subs": [
 "nu-metal-rap-metal",
-"j-rock-indie-japonais"
+"j-rock-indie-japonais",
+"metal-japonais-kawaii-metal"
 ],
 "sim": [
 [
 "system-of-a-down",
 "es"
+],
+[
+"x-japan",
+"s"
 ],
 [
 "melt-banana",
@@ -218670,10 +219449,6 @@
 ],
 [
 "limp-bizkit",
-"s"
-],
-[
-"spiritbox",
 "s"
 ]
 ],
@@ -229400,6 +230175,18 @@
 [
 "light-this-city",
 "s"
+],
+[
+"dark-tranquillity",
+"s"
+],
+[
+"soilwork",
+"s"
+],
+[
+"insomnium",
+"s"
 ]
 ]
 },
@@ -229985,6 +230772,5442 @@
 "s"
 ]
 ]
+},
+{
+"id": "manilla-road",
+"name": "Manilla Road",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Crystal Logic",
+"y": 1983
+}
+],
+"subs": [
+"heavy-metal-epique-speed-metal"
+],
+"sim": [
+[
+"mercyful-fate",
+"s"
+],
+[
+"manowar",
+"s"
+],
+[
+"cirith-ungol",
+"s"
+],
+[
+"omen",
+"s"
+],
+[
+"fates-warning",
+"s"
+],
+[
+"riot",
+"s"
+],
+[
+"exciter",
+"s"
+],
+[
+"agent-steel",
+"s"
+],
+[
+"accept",
+"s"
+],
+[
+"running-wild",
+"s"
+]
+]
+},
+{
+"id": "cirith-ungol",
+"name": "Cirith Ungol",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "King of the Dead",
+"y": 1984
+}
+],
+"subs": [
+"heavy-metal-epique-speed-metal"
+],
+"sim": [
+[
+"mercyful-fate",
+"s"
+],
+[
+"manowar",
+"s"
+],
+[
+"manilla-road",
+"s"
+],
+[
+"omen",
+"s"
+],
+[
+"fates-warning",
+"s"
+],
+[
+"riot",
+"s"
+],
+[
+"exciter",
+"s"
+],
+[
+"agent-steel",
+"s"
+],
+[
+"accept",
+"s"
+],
+[
+"running-wild",
+"s"
+]
+]
+},
+{
+"id": "omen",
+"name": "Omen",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Battle Cry",
+"y": 1984
+}
+],
+"subs": [
+"heavy-metal-epique-speed-metal"
+],
+"sim": [
+[
+"mercyful-fate",
+"s"
+],
+[
+"manowar",
+"s"
+],
+[
+"manilla-road",
+"s"
+],
+[
+"cirith-ungol",
+"s"
+],
+[
+"fates-warning",
+"s"
+],
+[
+"riot",
+"s"
+],
+[
+"exciter",
+"s"
+],
+[
+"agent-steel",
+"s"
+],
+[
+"accept",
+"s"
+],
+[
+"running-wild",
+"s"
+]
+]
+},
+{
+"id": "fates-warning",
+"name": "Fates Warning",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Awaken the Guardian",
+"y": 1986
+}
+],
+"subs": [
+"heavy-metal-epique-speed-metal"
+],
+"sim": [
+[
+"mercyful-fate",
+"s"
+],
+[
+"manowar",
+"s"
+],
+[
+"manilla-road",
+"s"
+],
+[
+"cirith-ungol",
+"s"
+],
+[
+"omen",
+"s"
+],
+[
+"riot",
+"s"
+],
+[
+"exciter",
+"s"
+],
+[
+"agent-steel",
+"s"
+],
+[
+"accept",
+"s"
+],
+[
+"running-wild",
+"s"
+]
+]
+},
+{
+"id": "riot",
+"name": "Riot",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Thundersteel",
+"y": 1988
+}
+],
+"subs": [
+"heavy-metal-epique-speed-metal"
+],
+"sim": [
+[
+"mercyful-fate",
+"s"
+],
+[
+"manowar",
+"s"
+],
+[
+"manilla-road",
+"s"
+],
+[
+"cirith-ungol",
+"s"
+],
+[
+"omen",
+"s"
+],
+[
+"fates-warning",
+"s"
+],
+[
+"exciter",
+"s"
+],
+[
+"agent-steel",
+"s"
+],
+[
+"accept",
+"s"
+],
+[
+"running-wild",
+"s"
+]
+]
+},
+{
+"id": "exciter",
+"name": "Exciter",
+"country": "CA",
+"g": "",
+"albums": [
+{
+"t": "Heavy Metal Maniac",
+"y": 1983
+}
+],
+"subs": [
+"heavy-metal-epique-speed-metal"
+],
+"sim": [
+[
+"mercyful-fate",
+"s"
+],
+[
+"manowar",
+"s"
+],
+[
+"manilla-road",
+"s"
+],
+[
+"cirith-ungol",
+"s"
+],
+[
+"omen",
+"s"
+],
+[
+"fates-warning",
+"s"
+],
+[
+"riot",
+"s"
+],
+[
+"agent-steel",
+"s"
+],
+[
+"accept",
+"s"
+],
+[
+"running-wild",
+"s"
+]
+]
+},
+{
+"id": "agent-steel",
+"name": "Agent Steel",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Skeptics Apocalypse",
+"y": 1985
+}
+],
+"subs": [
+"heavy-metal-epique-speed-metal"
+],
+"sim": [
+[
+"mercyful-fate",
+"s"
+],
+[
+"manowar",
+"s"
+],
+[
+"manilla-road",
+"s"
+],
+[
+"cirith-ungol",
+"s"
+],
+[
+"omen",
+"s"
+],
+[
+"fates-warning",
+"s"
+],
+[
+"riot",
+"s"
+],
+[
+"exciter",
+"s"
+],
+[
+"accept",
+"s"
+],
+[
+"running-wild",
+"s"
+]
+]
+},
+{
+"id": "accept",
+"name": "Accept",
+"country": "DE",
+"g": "",
+"albums": [
+{
+"t": "Restless and Wild",
+"y": 1982
+},
+{
+"t": "Balls to the Wall",
+"y": 1983
+}
+],
+"subs": [
+"heavy-metal-epique-speed-metal"
+],
+"sim": [
+[
+"mercyful-fate",
+"s"
+],
+[
+"manowar",
+"s"
+],
+[
+"manilla-road",
+"s"
+],
+[
+"cirith-ungol",
+"s"
+],
+[
+"omen",
+"s"
+],
+[
+"fates-warning",
+"s"
+],
+[
+"riot",
+"s"
+],
+[
+"exciter",
+"s"
+],
+[
+"agent-steel",
+"s"
+],
+[
+"running-wild",
+"s"
+]
+]
+},
+{
+"id": "running-wild",
+"name": "Running Wild",
+"country": "DE",
+"g": "",
+"albums": [
+{
+"t": "Under Jolly Roger",
+"y": 1987
+},
+{
+"t": "Port Royal",
+"y": 1988
+}
+],
+"subs": [
+"heavy-metal-epique-speed-metal"
+],
+"sim": [
+[
+"mercyful-fate",
+"s"
+],
+[
+"manowar",
+"s"
+],
+[
+"manilla-road",
+"s"
+],
+[
+"cirith-ungol",
+"s"
+],
+[
+"omen",
+"s"
+],
+[
+"fates-warning",
+"s"
+],
+[
+"riot",
+"s"
+],
+[
+"exciter",
+"s"
+],
+[
+"agent-steel",
+"s"
+],
+[
+"accept",
+"s"
+]
+]
+},
+{
+"id": "d-r-i",
+"name": "D.R.I.",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Dealing with It!",
+"y": 1985
+}
+],
+"subs": [
+"crossover-thrash"
+],
+"sim": [
+[
+"municipal-waste",
+"s"
+],
+[
+"power-trip",
+"s"
+],
+[
+"nuclear-assault",
+"s"
+],
+[
+"s-o-d",
+"s"
+],
+[
+"cryptic-slaughter",
+"s"
+]
+]
+},
+{
+"id": "nuclear-assault",
+"name": "Nuclear Assault",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Game Over",
+"y": 1986
+}
+],
+"subs": [
+"crossover-thrash"
+],
+"sim": [
+[
+"municipal-waste",
+"s"
+],
+[
+"power-trip",
+"s"
+],
+[
+"d-r-i",
+"s"
+],
+[
+"s-o-d",
+"s"
+],
+[
+"cryptic-slaughter",
+"s"
+]
+]
+},
+{
+"id": "s-o-d",
+"name": "S.O.D.",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Speak English or Die",
+"y": 1985
+}
+],
+"subs": [
+"crossover-thrash"
+],
+"sim": [
+[
+"municipal-waste",
+"s"
+],
+[
+"power-trip",
+"s"
+],
+[
+"d-r-i",
+"s"
+],
+[
+"nuclear-assault",
+"s"
+],
+[
+"cryptic-slaughter",
+"s"
+]
+]
+},
+{
+"id": "cryptic-slaughter",
+"name": "Cryptic Slaughter",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Convicted",
+"y": 1986
+}
+],
+"subs": [
+"crossover-thrash"
+],
+"sim": [
+[
+"municipal-waste",
+"s"
+],
+[
+"power-trip",
+"s"
+],
+[
+"d-r-i",
+"s"
+],
+[
+"nuclear-assault",
+"s"
+],
+[
+"s-o-d",
+"s"
+]
+]
+},
+{
+"id": "exhorder",
+"name": "Exhorder",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Slaughter in the Vatican",
+"y": 1990
+}
+],
+"subs": [
+"groove-metal"
+],
+"sim": [
+[
+"sepultura",
+"s"
+],
+[
+"lamb-of-god",
+"s"
+],
+[
+"machine-head",
+"s"
+],
+[
+"pantera",
+"s"
+],
+[
+"prong",
+"s"
+],
+[
+"down",
+"s"
+],
+[
+"soulfly",
+"s"
+],
+[
+"devildriver",
+"s"
+]
+]
+},
+{
+"id": "prong",
+"name": "Prong",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Cleansing",
+"y": 1994
+}
+],
+"subs": [
+"groove-metal"
+],
+"sim": [
+[
+"sepultura",
+"s"
+],
+[
+"lamb-of-god",
+"s"
+],
+[
+"machine-head",
+"s"
+],
+[
+"pantera",
+"s"
+],
+[
+"exhorder",
+"s"
+],
+[
+"down",
+"s"
+],
+[
+"soulfly",
+"s"
+],
+[
+"devildriver",
+"s"
+]
+]
+},
+{
+"id": "down",
+"name": "Down",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "NOLA",
+"y": 1995
+}
+],
+"subs": [
+"groove-metal"
+],
+"sim": [
+[
+"sepultura",
+"s"
+],
+[
+"lamb-of-god",
+"s"
+],
+[
+"machine-head",
+"s"
+],
+[
+"pantera",
+"s"
+],
+[
+"exhorder",
+"s"
+],
+[
+"prong",
+"s"
+],
+[
+"soulfly",
+"s"
+],
+[
+"devildriver",
+"s"
+]
+]
+},
+{
+"id": "soulfly",
+"name": "Soulfly",
+"country": "BR",
+"g": "",
+"albums": [
+{
+"t": "Soulfly",
+"y": 1998
+}
+],
+"subs": [
+"groove-metal"
+],
+"sim": [
+[
+"sepultura",
+"s"
+],
+[
+"lamb-of-god",
+"s"
+],
+[
+"machine-head",
+"s"
+],
+[
+"pantera",
+"s"
+],
+[
+"exhorder",
+"s"
+],
+[
+"prong",
+"s"
+],
+[
+"down",
+"s"
+],
+[
+"devildriver",
+"s"
+]
+]
+},
+{
+"id": "devildriver",
+"name": "DevilDriver",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "The Fury of Our Maker's Hand",
+"y": 2005
+}
+],
+"subs": [
+"groove-metal"
+],
+"sim": [
+[
+"sepultura",
+"s"
+],
+[
+"lamb-of-god",
+"s"
+],
+[
+"machine-head",
+"s"
+],
+[
+"pantera",
+"s"
+],
+[
+"exhorder",
+"s"
+],
+[
+"prong",
+"s"
+],
+[
+"down",
+"s"
+],
+[
+"soulfly",
+"s"
+]
+]
+},
+{
+"id": "suffocation",
+"name": "Suffocation",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Effigy of the Forgotten",
+"y": 1991
+},
+{
+"t": "Pierced from Within",
+"y": 1995
+}
+],
+"subs": [
+"death-metal-technique-brutal"
+],
+"sim": [
+[
+"gorguts",
+"s"
+],
+[
+"nile",
+"s"
+],
+[
+"portal",
+"s"
+],
+[
+"atheist",
+"s"
+],
+[
+"pestilence",
+"s"
+],
+[
+"cryptopsy",
+"s"
+],
+[
+"devourment",
+"s"
+],
+[
+"dying-fetus",
+"s"
+],
+[
+"decapitated",
+"s"
+],
+[
+"necrophagist",
+"s"
+]
+]
+},
+{
+"id": "atheist",
+"name": "Atheist",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Unquestionable Presence",
+"y": 1991
+}
+],
+"subs": [
+"death-metal-technique-brutal"
+],
+"sim": [
+[
+"gorguts",
+"s"
+],
+[
+"nile",
+"s"
+],
+[
+"portal",
+"s"
+],
+[
+"suffocation",
+"s"
+],
+[
+"pestilence",
+"s"
+],
+[
+"cryptopsy",
+"s"
+],
+[
+"devourment",
+"s"
+],
+[
+"dying-fetus",
+"s"
+],
+[
+"decapitated",
+"s"
+],
+[
+"necrophagist",
+"s"
+]
+]
+},
+{
+"id": "pestilence",
+"name": "Pestilence",
+"country": "NL",
+"g": "",
+"albums": [
+{
+"t": "Testimony of the Ancients",
+"y": 1991
+}
+],
+"subs": [
+"death-metal-technique-brutal"
+],
+"sim": [
+[
+"gorguts",
+"s"
+],
+[
+"nile",
+"s"
+],
+[
+"portal",
+"s"
+],
+[
+"suffocation",
+"s"
+],
+[
+"atheist",
+"s"
+],
+[
+"cryptopsy",
+"s"
+],
+[
+"devourment",
+"s"
+],
+[
+"dying-fetus",
+"s"
+],
+[
+"decapitated",
+"s"
+],
+[
+"necrophagist",
+"s"
+]
+]
+},
+{
+"id": "cryptopsy",
+"name": "Cryptopsy",
+"country": "CA",
+"g": "",
+"albums": [
+{
+"t": "None So Vile",
+"y": 1996
+}
+],
+"subs": [
+"death-metal-technique-brutal"
+],
+"sim": [
+[
+"gorguts",
+"s"
+],
+[
+"nile",
+"s"
+],
+[
+"portal",
+"s"
+],
+[
+"suffocation",
+"s"
+],
+[
+"atheist",
+"s"
+],
+[
+"pestilence",
+"s"
+],
+[
+"devourment",
+"s"
+],
+[
+"dying-fetus",
+"s"
+],
+[
+"decapitated",
+"s"
+],
+[
+"necrophagist",
+"s"
+]
+]
+},
+{
+"id": "devourment",
+"name": "Devourment",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Molesting the Decapitated",
+"y": 1999
+}
+],
+"subs": [
+"death-metal-technique-brutal"
+],
+"sim": [
+[
+"gorguts",
+"s"
+],
+[
+"nile",
+"s"
+],
+[
+"portal",
+"s"
+],
+[
+"suffocation",
+"s"
+],
+[
+"atheist",
+"s"
+],
+[
+"pestilence",
+"s"
+],
+[
+"cryptopsy",
+"s"
+],
+[
+"dying-fetus",
+"s"
+],
+[
+"decapitated",
+"s"
+],
+[
+"necrophagist",
+"s"
+]
+]
+},
+{
+"id": "dying-fetus",
+"name": "Dying Fetus",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Destroy the Opposition",
+"y": 2000
+}
+],
+"subs": [
+"death-metal-technique-brutal"
+],
+"sim": [
+[
+"gorguts",
+"s"
+],
+[
+"nile",
+"s"
+],
+[
+"portal",
+"s"
+],
+[
+"suffocation",
+"s"
+],
+[
+"atheist",
+"s"
+],
+[
+"pestilence",
+"s"
+],
+[
+"cryptopsy",
+"s"
+],
+[
+"devourment",
+"s"
+],
+[
+"decapitated",
+"s"
+],
+[
+"necrophagist",
+"s"
+]
+]
+},
+{
+"id": "decapitated",
+"name": "Decapitated",
+"country": "PL",
+"g": "",
+"albums": [
+{
+"t": "Nihility",
+"y": 2002
+},
+{
+"t": "Organic Hallucinosis",
+"y": 2006
+}
+],
+"subs": [
+"death-metal-technique-brutal"
+],
+"sim": [
+[
+"gorguts",
+"s"
+],
+[
+"nile",
+"s"
+],
+[
+"portal",
+"s"
+],
+[
+"suffocation",
+"s"
+],
+[
+"atheist",
+"s"
+],
+[
+"pestilence",
+"s"
+],
+[
+"cryptopsy",
+"s"
+],
+[
+"devourment",
+"s"
+],
+[
+"dying-fetus",
+"s"
+],
+[
+"necrophagist",
+"s"
+]
+]
+},
+{
+"id": "necrophagist",
+"name": "Necrophagist",
+"country": "DE",
+"g": "",
+"albums": [
+{
+"t": "Epitaph",
+"y": 2004
+}
+],
+"subs": [
+"death-metal-technique-brutal"
+],
+"sim": [
+[
+"gorguts",
+"s"
+],
+[
+"nile",
+"s"
+],
+[
+"portal",
+"s"
+],
+[
+"suffocation",
+"s"
+],
+[
+"atheist",
+"s"
+],
+[
+"pestilence",
+"s"
+],
+[
+"cryptopsy",
+"s"
+],
+[
+"devourment",
+"s"
+],
+[
+"dying-fetus",
+"s"
+],
+[
+"decapitated",
+"s"
+]
+]
+},
+{
+"id": "origin",
+"name": "Origin",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Antithesis",
+"y": 2008
+}
+],
+"subs": [
+"death-metal-technique-brutal"
+],
+"sim": [
+[
+"gorguts",
+"s"
+],
+[
+"nile",
+"s"
+],
+[
+"portal",
+"s"
+],
+[
+"suffocation",
+"s"
+],
+[
+"atheist",
+"s"
+],
+[
+"pestilence",
+"s"
+],
+[
+"cryptopsy",
+"s"
+],
+[
+"devourment",
+"s"
+],
+[
+"dying-fetus",
+"s"
+],
+[
+"decapitated",
+"s"
+]
+]
+},
+{
+"id": "ulcerate",
+"name": "Ulcerate",
+"country": "NZ",
+"g": "",
+"albums": [
+{
+"t": "Everything Is Fire",
+"y": 2009
+},
+{
+"t": "Stare into Death and Be Still",
+"y": 2020
+}
+],
+"subs": [
+"death-metal-technique-brutal"
+],
+"sim": [
+[
+"gorguts",
+"s"
+],
+[
+"nile",
+"s"
+],
+[
+"portal",
+"s"
+],
+[
+"suffocation",
+"s"
+],
+[
+"atheist",
+"s"
+],
+[
+"pestilence",
+"s"
+],
+[
+"cryptopsy",
+"s"
+],
+[
+"devourment",
+"s"
+],
+[
+"dying-fetus",
+"s"
+],
+[
+"decapitated",
+"s"
+]
+]
+},
+{
+"id": "job-for-a-cowboy",
+"name": "Job for a Cowboy",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Genesis",
+"y": 2007
+}
+],
+"subs": [
+"deathcore"
+],
+"sim": [
+[
+"suicide-silence",
+"s"
+],
+[
+"despised-icon",
+"s"
+],
+[
+"carnifex",
+"s"
+],
+[
+"whitechapel",
+"s"
+],
+[
+"chelsea-grin",
+"s"
+],
+[
+"thy-art-is-murder",
+"s"
+],
+[
+"lorna-shore",
+"s"
+]
+]
+},
+{
+"id": "carnifex",
+"name": "Carnifex",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Dead in My Arms",
+"y": 2007
+}
+],
+"subs": [
+"deathcore"
+],
+"sim": [
+[
+"suicide-silence",
+"s"
+],
+[
+"despised-icon",
+"s"
+],
+[
+"job-for-a-cowboy",
+"s"
+],
+[
+"whitechapel",
+"s"
+],
+[
+"chelsea-grin",
+"s"
+],
+[
+"thy-art-is-murder",
+"s"
+],
+[
+"lorna-shore",
+"s"
+]
+]
+},
+{
+"id": "whitechapel",
+"name": "Whitechapel",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "This Is Exile",
+"y": 2008
+}
+],
+"subs": [
+"deathcore"
+],
+"sim": [
+[
+"suicide-silence",
+"s"
+],
+[
+"despised-icon",
+"s"
+],
+[
+"job-for-a-cowboy",
+"s"
+],
+[
+"carnifex",
+"s"
+],
+[
+"chelsea-grin",
+"s"
+],
+[
+"thy-art-is-murder",
+"s"
+],
+[
+"lorna-shore",
+"s"
+]
+]
+},
+{
+"id": "chelsea-grin",
+"name": "Chelsea Grin",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Desolation of Eden",
+"y": 2010
+}
+],
+"subs": [
+"deathcore"
+],
+"sim": [
+[
+"suicide-silence",
+"s"
+],
+[
+"despised-icon",
+"s"
+],
+[
+"job-for-a-cowboy",
+"s"
+],
+[
+"carnifex",
+"s"
+],
+[
+"whitechapel",
+"s"
+],
+[
+"thy-art-is-murder",
+"s"
+],
+[
+"lorna-shore",
+"s"
+]
+]
+},
+{
+"id": "thy-art-is-murder",
+"name": "Thy Art Is Murder",
+"country": "AU",
+"g": "",
+"albums": [
+{
+"t": "Hate",
+"y": 2012
+}
+],
+"subs": [
+"deathcore"
+],
+"sim": [
+[
+"suicide-silence",
+"s"
+],
+[
+"despised-icon",
+"s"
+],
+[
+"job-for-a-cowboy",
+"s"
+],
+[
+"carnifex",
+"s"
+],
+[
+"whitechapel",
+"s"
+],
+[
+"chelsea-grin",
+"s"
+],
+[
+"lorna-shore",
+"s"
+]
+]
+},
+{
+"id": "lorna-shore",
+"name": "Lorna Shore",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Pain Remains",
+"y": 2022
+}
+],
+"subs": [
+"deathcore"
+],
+"sim": [
+[
+"suicide-silence",
+"s"
+],
+[
+"despised-icon",
+"s"
+],
+[
+"job-for-a-cowboy",
+"s"
+],
+[
+"carnifex",
+"s"
+],
+[
+"whitechapel",
+"s"
+],
+[
+"chelsea-grin",
+"s"
+],
+[
+"thy-art-is-murder",
+"s"
+]
+]
+},
+{
+"id": "sarcofago",
+"name": "Sarcófago",
+"country": "BR",
+"g": "",
+"albums": [
+{
+"t": "I.N.R.I.",
+"y": 1987
+}
+],
+"subs": [
+"war-metal-black-death-bestial"
+],
+"sim": [
+[
+"behemoth",
+"s"
+],
+[
+"blasphemy",
+"s"
+],
+[
+"beherit",
+"s"
+],
+[
+"conqueror",
+"s"
+],
+[
+"archgoat",
+"s"
+],
+[
+"teitanblood",
+"s"
+]
+]
+},
+{
+"id": "blasphemy",
+"name": "Blasphemy",
+"country": "CA",
+"g": "",
+"albums": [
+{
+"t": "Fallen Angel of Doom",
+"y": 1990
+}
+],
+"subs": [
+"war-metal-black-death-bestial"
+],
+"sim": [
+[
+"behemoth",
+"s"
+],
+[
+"sarcofago",
+"s"
+],
+[
+"beherit",
+"s"
+],
+[
+"conqueror",
+"s"
+],
+[
+"archgoat",
+"s"
+],
+[
+"teitanblood",
+"s"
+]
+]
+},
+{
+"id": "beherit",
+"name": "Beherit",
+"country": "FI",
+"g": "",
+"albums": [
+{
+"t": "Drawing Down the Moon",
+"y": 1993
+}
+],
+"subs": [
+"war-metal-black-death-bestial"
+],
+"sim": [
+[
+"behemoth",
+"s"
+],
+[
+"sarcofago",
+"s"
+],
+[
+"blasphemy",
+"s"
+],
+[
+"conqueror",
+"s"
+],
+[
+"archgoat",
+"s"
+],
+[
+"teitanblood",
+"s"
+]
+]
+},
+{
+"id": "conqueror",
+"name": "Conqueror",
+"country": "CA",
+"g": "",
+"albums": [
+{
+"t": "War Cult Supremacy",
+"y": 1999
+}
+],
+"subs": [
+"war-metal-black-death-bestial"
+],
+"sim": [
+[
+"behemoth",
+"s"
+],
+[
+"sarcofago",
+"s"
+],
+[
+"blasphemy",
+"s"
+],
+[
+"beherit",
+"s"
+],
+[
+"archgoat",
+"s"
+],
+[
+"teitanblood",
+"s"
+]
+]
+},
+{
+"id": "archgoat",
+"name": "Archgoat",
+"country": "FI",
+"g": "",
+"albums": [
+{
+"t": "Whore of Bethlehem",
+"y": 2006
+}
+],
+"subs": [
+"war-metal-black-death-bestial"
+],
+"sim": [
+[
+"behemoth",
+"s"
+],
+[
+"sarcofago",
+"s"
+],
+[
+"blasphemy",
+"s"
+],
+[
+"beherit",
+"s"
+],
+[
+"conqueror",
+"s"
+],
+[
+"teitanblood",
+"s"
+]
+]
+},
+{
+"id": "teitanblood",
+"name": "Teitanblood",
+"country": "ES",
+"g": "",
+"albums": [
+{
+"t": "Seven Chalices",
+"y": 2009
+}
+],
+"subs": [
+"war-metal-black-death-bestial"
+],
+"sim": [
+[
+"behemoth",
+"s"
+],
+[
+"sarcofago",
+"s"
+],
+[
+"blasphemy",
+"s"
+],
+[
+"beherit",
+"s"
+],
+[
+"conqueror",
+"s"
+],
+[
+"archgoat",
+"s"
+]
+]
+},
+{
+"id": "summoning",
+"name": "Summoning",
+"country": "AT",
+"g": "",
+"albums": [
+{
+"t": "Minas Morgul",
+"y": 1995
+}
+],
+"subs": [
+"black-metal-atmospherique"
+],
+"sim": [
+[
+"burzum",
+"s"
+],
+[
+"darkspace",
+"s"
+],
+[
+"drudkh",
+"s"
+],
+[
+"panopticon",
+"s"
+],
+[
+"saor",
+"s"
+],
+[
+"paysage-d-hiver",
+"s"
+]
+]
+},
+{
+"id": "drudkh",
+"name": "Drudkh",
+"country": "UA",
+"g": "",
+"albums": [
+{
+"t": "Autumn Aurora",
+"y": 2004
+}
+],
+"subs": [
+"black-metal-atmospherique"
+],
+"sim": [
+[
+"burzum",
+"s"
+],
+[
+"darkspace",
+"s"
+],
+[
+"summoning",
+"s"
+],
+[
+"panopticon",
+"s"
+],
+[
+"saor",
+"s"
+],
+[
+"paysage-d-hiver",
+"s"
+]
+]
+},
+{
+"id": "panopticon",
+"name": "Panopticon",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Roads to the North",
+"y": 2014
+}
+],
+"subs": [
+"black-metal-atmospherique"
+],
+"sim": [
+[
+"burzum",
+"s"
+],
+[
+"darkspace",
+"s"
+],
+[
+"summoning",
+"s"
+],
+[
+"drudkh",
+"s"
+],
+[
+"saor",
+"s"
+],
+[
+"paysage-d-hiver",
+"s"
+]
+]
+},
+{
+"id": "saor",
+"name": "Saor",
+"country": "GB",
+"g": "",
+"albums": [
+{
+"t": "Aura",
+"y": 2014
+}
+],
+"subs": [
+"black-metal-atmospherique"
+],
+"sim": [
+[
+"burzum",
+"s"
+],
+[
+"darkspace",
+"s"
+],
+[
+"summoning",
+"s"
+],
+[
+"drudkh",
+"s"
+],
+[
+"panopticon",
+"s"
+],
+[
+"paysage-d-hiver",
+"s"
+]
+]
+},
+{
+"id": "paysage-d-hiver",
+"name": "Paysage d'Hiver",
+"country": "CH",
+"g": "",
+"albums": [
+{
+"t": "Im Wald",
+"y": 2020
+}
+],
+"subs": [
+"black-metal-atmospherique"
+],
+"sim": [
+[
+"burzum",
+"s"
+],
+[
+"darkspace",
+"s"
+],
+[
+"summoning",
+"s"
+],
+[
+"drudkh",
+"s"
+],
+[
+"panopticon",
+"s"
+],
+[
+"saor",
+"s"
+]
+]
+},
+{
+"id": "silencer",
+"name": "Silencer",
+"country": "SE",
+"g": "",
+"albums": [
+{
+"t": "Death – Pierce Me",
+"y": 2001
+}
+],
+"subs": [
+"black-metal-depressif-dsbm"
+],
+"sim": [
+[
+"forgotten-tomb",
+"s"
+],
+[
+"xasthur",
+"s"
+],
+[
+"shining",
+"s"
+],
+[
+"lifelover",
+"s"
+]
+]
+},
+{
+"id": "forgotten-tomb",
+"name": "Forgotten Tomb",
+"country": "IT",
+"g": "",
+"albums": [
+{
+"t": "Springtime Depression",
+"y": 2003
+}
+],
+"subs": [
+"black-metal-depressif-dsbm"
+],
+"sim": [
+[
+"silencer",
+"s"
+],
+[
+"xasthur",
+"s"
+],
+[
+"shining",
+"s"
+],
+[
+"lifelover",
+"s"
+]
+]
+},
+{
+"id": "xasthur",
+"name": "Xasthur",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Telepathic with the Deceased",
+"y": 2004
+}
+],
+"subs": [
+"black-metal-depressif-dsbm"
+],
+"sim": [
+[
+"silencer",
+"s"
+],
+[
+"forgotten-tomb",
+"s"
+],
+[
+"shining",
+"s"
+],
+[
+"lifelover",
+"s"
+]
+]
+},
+{
+"id": "shining",
+"name": "Shining",
+"country": "SE",
+"g": "",
+"albums": [
+{
+"t": "V: Halmstad",
+"y": 2007
+}
+],
+"subs": [
+"black-metal-depressif-dsbm"
+],
+"sim": [
+[
+"silencer",
+"s"
+],
+[
+"forgotten-tomb",
+"s"
+],
+[
+"xasthur",
+"s"
+],
+[
+"lifelover",
+"s"
+]
+]
+},
+{
+"id": "lifelover",
+"name": "Lifelover",
+"country": "SE",
+"g": "",
+"albums": [
+{
+"t": "Konkurs",
+"y": 2008
+}
+],
+"subs": [
+"black-metal-depressif-dsbm"
+],
+"sim": [
+[
+"silencer",
+"s"
+],
+[
+"forgotten-tomb",
+"s"
+],
+[
+"xasthur",
+"s"
+],
+[
+"shining",
+"s"
+]
+]
+},
+{
+"id": "disembowelment",
+"name": "Disembowelment",
+"country": "AU",
+"g": "",
+"albums": [
+{
+"t": "Transcendence into the Peripheral",
+"y": 1993
+}
+],
+"subs": [
+"death-doom-funeral-doom"
+],
+"sim": [
+[
+"my-dying-bride",
+"s"
+],
+[
+"paradise-lost",
+"s"
+],
+[
+"anathema",
+"s"
+],
+[
+"thergothon",
+"s"
+],
+[
+"skepticism",
+"s"
+],
+[
+"shape-of-despair",
+"s"
+],
+[
+"evoken",
+"s"
+],
+[
+"mournful-congregation",
+"s"
+],
+[
+"swallow-the-sun",
+"s"
+],
+[
+"ahab",
+"s"
+]
+]
+},
+{
+"id": "thergothon",
+"name": "Thergothon",
+"country": "FI",
+"g": "",
+"albums": [
+{
+"t": "Stream from the Heavens",
+"y": 1994
+}
+],
+"subs": [
+"death-doom-funeral-doom"
+],
+"sim": [
+[
+"my-dying-bride",
+"s"
+],
+[
+"paradise-lost",
+"s"
+],
+[
+"anathema",
+"s"
+],
+[
+"disembowelment",
+"s"
+],
+[
+"skepticism",
+"s"
+],
+[
+"shape-of-despair",
+"s"
+],
+[
+"evoken",
+"s"
+],
+[
+"mournful-congregation",
+"s"
+],
+[
+"swallow-the-sun",
+"s"
+],
+[
+"ahab",
+"s"
+]
+]
+},
+{
+"id": "skepticism",
+"name": "Skepticism",
+"country": "FI",
+"g": "",
+"albums": [
+{
+"t": "Stormcrowfleet",
+"y": 1995
+}
+],
+"subs": [
+"death-doom-funeral-doom"
+],
+"sim": [
+[
+"my-dying-bride",
+"s"
+],
+[
+"paradise-lost",
+"s"
+],
+[
+"anathema",
+"s"
+],
+[
+"disembowelment",
+"s"
+],
+[
+"thergothon",
+"s"
+],
+[
+"shape-of-despair",
+"s"
+],
+[
+"evoken",
+"s"
+],
+[
+"mournful-congregation",
+"s"
+],
+[
+"swallow-the-sun",
+"s"
+],
+[
+"ahab",
+"s"
+]
+]
+},
+{
+"id": "shape-of-despair",
+"name": "Shape of Despair",
+"country": "FI",
+"g": "fx",
+"albums": [
+{
+"t": "Angels of Distress",
+"y": 2001
+}
+],
+"subs": [
+"death-doom-funeral-doom"
+],
+"sim": [
+[
+"my-dying-bride",
+"s"
+],
+[
+"paradise-lost",
+"s"
+],
+[
+"anathema",
+"s"
+],
+[
+"disembowelment",
+"s"
+],
+[
+"thergothon",
+"s"
+],
+[
+"skepticism",
+"s"
+],
+[
+"evoken",
+"s"
+],
+[
+"mournful-congregation",
+"s"
+],
+[
+"swallow-the-sun",
+"s"
+],
+[
+"ahab",
+"s"
+]
+]
+},
+{
+"id": "evoken",
+"name": "Evoken",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Antithesis of Light",
+"y": 2005
+}
+],
+"subs": [
+"death-doom-funeral-doom"
+],
+"sim": [
+[
+"my-dying-bride",
+"s"
+],
+[
+"paradise-lost",
+"s"
+],
+[
+"anathema",
+"s"
+],
+[
+"disembowelment",
+"s"
+],
+[
+"thergothon",
+"s"
+],
+[
+"skepticism",
+"s"
+],
+[
+"shape-of-despair",
+"s"
+],
+[
+"mournful-congregation",
+"s"
+],
+[
+"swallow-the-sun",
+"s"
+],
+[
+"ahab",
+"s"
+]
+]
+},
+{
+"id": "mournful-congregation",
+"name": "Mournful Congregation",
+"country": "AU",
+"g": "",
+"albums": [
+{
+"t": "The Monad of Creation",
+"y": 2005
+}
+],
+"subs": [
+"death-doom-funeral-doom"
+],
+"sim": [
+[
+"my-dying-bride",
+"s"
+],
+[
+"paradise-lost",
+"s"
+],
+[
+"anathema",
+"s"
+],
+[
+"disembowelment",
+"s"
+],
+[
+"thergothon",
+"s"
+],
+[
+"skepticism",
+"s"
+],
+[
+"shape-of-despair",
+"s"
+],
+[
+"evoken",
+"s"
+],
+[
+"swallow-the-sun",
+"s"
+],
+[
+"ahab",
+"s"
+]
+]
+},
+{
+"id": "swallow-the-sun",
+"name": "Swallow the Sun",
+"country": "FI",
+"g": "",
+"albums": [
+{
+"t": "Ghosts of Loss",
+"y": 2005
+}
+],
+"subs": [
+"death-doom-funeral-doom"
+],
+"sim": [
+[
+"my-dying-bride",
+"s"
+],
+[
+"paradise-lost",
+"s"
+],
+[
+"anathema",
+"s"
+],
+[
+"disembowelment",
+"s"
+],
+[
+"thergothon",
+"s"
+],
+[
+"skepticism",
+"s"
+],
+[
+"shape-of-despair",
+"s"
+],
+[
+"evoken",
+"s"
+],
+[
+"mournful-congregation",
+"s"
+],
+[
+"ahab",
+"s"
+]
+]
+},
+{
+"id": "ahab",
+"name": "Ahab",
+"country": "DE",
+"g": "",
+"albums": [
+{
+"t": "The Call of the Wretched Sea",
+"y": 2006
+}
+],
+"subs": [
+"death-doom-funeral-doom"
+],
+"sim": [
+[
+"my-dying-bride",
+"s"
+],
+[
+"paradise-lost",
+"s"
+],
+[
+"anathema",
+"s"
+],
+[
+"disembowelment",
+"s"
+],
+[
+"thergothon",
+"s"
+],
+[
+"skepticism",
+"s"
+],
+[
+"shape-of-despair",
+"s"
+],
+[
+"evoken",
+"s"
+],
+[
+"mournful-congregation",
+"s"
+],
+[
+"swallow-the-sun",
+"s"
+]
+]
+},
+{
+"id": "esoteric",
+"name": "Esoteric",
+"country": "GB",
+"g": "",
+"albums": [
+{
+"t": "The Maniacal Vale",
+"y": 2008
+}
+],
+"subs": [
+"death-doom-funeral-doom"
+],
+"sim": [
+[
+"my-dying-bride",
+"s"
+],
+[
+"paradise-lost",
+"s"
+],
+[
+"anathema",
+"s"
+],
+[
+"disembowelment",
+"s"
+],
+[
+"thergothon",
+"s"
+],
+[
+"skepticism",
+"s"
+],
+[
+"shape-of-despair",
+"s"
+],
+[
+"evoken",
+"s"
+],
+[
+"mournful-congregation",
+"s"
+],
+[
+"swallow-the-sun",
+"s"
+]
+]
+},
+{
+"id": "khanate",
+"name": "Khanate",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Khanate",
+"y": 2001
+}
+],
+"subs": [
+"drone-metal"
+],
+"sim": [
+[
+"boris",
+"s"
+],
+[
+"sunn-o",
+"s"
+],
+[
+"earth",
+"s"
+]
+]
+},
+{
+"id": "ved-buens-ende",
+"name": "Ved Buens Ende",
+"country": "NO",
+"g": "",
+"albums": [
+{
+"t": "Written in Waters",
+"y": 1995
+}
+],
+"subs": [
+"metal-avant-garde"
+],
+"sim": [
+[
+"igorrr",
+"s"
+],
+[
+"sigh",
+"s"
+],
+[
+"ulver",
+"s"
+],
+[
+"arcturus",
+"s"
+],
+[
+"ddheimsgard",
+"s"
+],
+[
+"solefald",
+"s"
+],
+[
+"sleepytime-gorilla-museum",
+"s"
+],
+[
+"kayo-dot",
+"s"
+],
+[
+"diablo-swing-orchestra",
+"s"
+],
+[
+"unexpect",
+"s"
+]
+]
+},
+{
+"id": "arcturus",
+"name": "Arcturus",
+"country": "NO",
+"g": "",
+"albums": [
+{
+"t": "La Masquerade Infernale",
+"y": 1997
+}
+],
+"subs": [
+"metal-avant-garde"
+],
+"sim": [
+[
+"igorrr",
+"s"
+],
+[
+"sigh",
+"s"
+],
+[
+"ulver",
+"s"
+],
+[
+"ved-buens-ende",
+"s"
+],
+[
+"ddheimsgard",
+"s"
+],
+[
+"solefald",
+"s"
+],
+[
+"sleepytime-gorilla-museum",
+"s"
+],
+[
+"kayo-dot",
+"s"
+],
+[
+"diablo-swing-orchestra",
+"s"
+],
+[
+"unexpect",
+"s"
+]
+]
+},
+{
+"id": "ddheimsgard",
+"name": "Dødheimsgard",
+"country": "NO",
+"g": "",
+"albums": [
+{
+"t": "666 International",
+"y": 1999
+}
+],
+"subs": [
+"metal-avant-garde"
+],
+"sim": [
+[
+"igorrr",
+"s"
+],
+[
+"sigh",
+"s"
+],
+[
+"ulver",
+"s"
+],
+[
+"ved-buens-ende",
+"s"
+],
+[
+"arcturus",
+"s"
+],
+[
+"solefald",
+"s"
+],
+[
+"sleepytime-gorilla-museum",
+"s"
+],
+[
+"kayo-dot",
+"s"
+],
+[
+"diablo-swing-orchestra",
+"s"
+],
+[
+"unexpect",
+"s"
+]
+]
+},
+{
+"id": "solefald",
+"name": "Solefald",
+"country": "NO",
+"g": "",
+"albums": [
+{
+"t": "Neonism",
+"y": 1999
+}
+],
+"subs": [
+"metal-avant-garde"
+],
+"sim": [
+[
+"igorrr",
+"s"
+],
+[
+"sigh",
+"s"
+],
+[
+"ulver",
+"s"
+],
+[
+"ved-buens-ende",
+"s"
+],
+[
+"arcturus",
+"s"
+],
+[
+"ddheimsgard",
+"s"
+],
+[
+"sleepytime-gorilla-museum",
+"s"
+],
+[
+"kayo-dot",
+"s"
+],
+[
+"diablo-swing-orchestra",
+"s"
+],
+[
+"unexpect",
+"s"
+]
+]
+},
+{
+"id": "sleepytime-gorilla-museum",
+"name": "Sleepytime Gorilla Museum",
+"country": "US",
+"g": "fx",
+"albums": [
+{
+"t": "Grand Opening and Closing",
+"y": 2001
+}
+],
+"subs": [
+"metal-avant-garde"
+],
+"sim": [
+[
+"igorrr",
+"s"
+],
+[
+"sigh",
+"s"
+],
+[
+"ulver",
+"s"
+],
+[
+"ved-buens-ende",
+"s"
+],
+[
+"arcturus",
+"s"
+],
+[
+"ddheimsgard",
+"s"
+],
+[
+"solefald",
+"s"
+],
+[
+"kayo-dot",
+"s"
+],
+[
+"diablo-swing-orchestra",
+"s"
+],
+[
+"unexpect",
+"s"
+]
+]
+},
+{
+"id": "kayo-dot",
+"name": "Kayo Dot",
+"country": "US",
+"g": "fx",
+"albums": [
+{
+"t": "Choirs of the Eye",
+"y": 2003
+}
+],
+"subs": [
+"metal-avant-garde"
+],
+"sim": [
+[
+"igorrr",
+"s"
+],
+[
+"sigh",
+"s"
+],
+[
+"ulver",
+"s"
+],
+[
+"ved-buens-ende",
+"s"
+],
+[
+"arcturus",
+"s"
+],
+[
+"ddheimsgard",
+"s"
+],
+[
+"solefald",
+"s"
+],
+[
+"sleepytime-gorilla-museum",
+"s"
+],
+[
+"diablo-swing-orchestra",
+"s"
+],
+[
+"unexpect",
+"s"
+]
+]
+},
+{
+"id": "diablo-swing-orchestra",
+"name": "Diablo Swing Orchestra",
+"country": "SE",
+"g": "fx",
+"albums": [
+{
+"t": "The Butcher's Ballroom",
+"y": 2006
+}
+],
+"subs": [
+"metal-avant-garde"
+],
+"sim": [
+[
+"igorrr",
+"s"
+],
+[
+"sigh",
+"s"
+],
+[
+"ulver",
+"s"
+],
+[
+"ved-buens-ende",
+"s"
+],
+[
+"arcturus",
+"s"
+],
+[
+"ddheimsgard",
+"s"
+],
+[
+"solefald",
+"s"
+],
+[
+"sleepytime-gorilla-museum",
+"s"
+],
+[
+"kayo-dot",
+"s"
+],
+[
+"unexpect",
+"s"
+]
+]
+},
+{
+"id": "unexpect",
+"name": "Unexpect",
+"country": "CA",
+"g": "fx",
+"albums": [
+{
+"t": "In a Flesh Aquarium",
+"y": 2006
+}
+],
+"subs": [
+"metal-avant-garde"
+],
+"sim": [
+[
+"igorrr",
+"s"
+],
+[
+"sigh",
+"s"
+],
+[
+"ulver",
+"s"
+],
+[
+"ved-buens-ende",
+"s"
+],
+[
+"arcturus",
+"s"
+],
+[
+"ddheimsgard",
+"s"
+],
+[
+"solefald",
+"s"
+],
+[
+"sleepytime-gorilla-museum",
+"s"
+],
+[
+"kayo-dot",
+"s"
+],
+[
+"diablo-swing-orchestra",
+"s"
+]
+]
+},
+{
+"id": "orphaned-land",
+"name": "Orphaned Land",
+"country": "IL",
+"g": "",
+"albums": [
+{
+"t": "Mabool",
+"y": 2004
+}
+],
+"subs": [
+"metal-oriental-folk-metal-du-monde"
+],
+"sim": [
+[
+"the-hu",
+"s"
+],
+[
+"melechesh",
+"s"
+],
+[
+"arkan",
+"s"
+],
+[
+"acrassicauda",
+"s"
+],
+[
+"tengger-cavalry",
+"s"
+],
+[
+"myrath",
+"s"
+],
+[
+"alien-weaponry",
+"s"
+],
+[
+"bloodywood",
+"s"
+]
+]
+},
+{
+"id": "melechesh",
+"name": "Melechesh",
+"country": "IL",
+"g": "",
+"albums": [
+{
+"t": "Emissaries",
+"y": 2006
+}
+],
+"subs": [
+"metal-oriental-folk-metal-du-monde"
+],
+"sim": [
+[
+"the-hu",
+"s"
+],
+[
+"orphaned-land",
+"s"
+],
+[
+"arkan",
+"s"
+],
+[
+"acrassicauda",
+"s"
+],
+[
+"tengger-cavalry",
+"s"
+],
+[
+"myrath",
+"s"
+],
+[
+"alien-weaponry",
+"s"
+],
+[
+"bloodywood",
+"s"
+]
+]
+},
+{
+"id": "arkan",
+"name": "Arkan",
+"country": "FR",
+"g": "fx",
+"albums": [
+{
+"t": "Salam",
+"y": 2008
+}
+],
+"subs": [
+"metal-oriental-folk-metal-du-monde"
+],
+"sim": [
+[
+"the-hu",
+"s"
+],
+[
+"orphaned-land",
+"s"
+],
+[
+"melechesh",
+"s"
+],
+[
+"acrassicauda",
+"s"
+],
+[
+"tengger-cavalry",
+"s"
+],
+[
+"myrath",
+"s"
+],
+[
+"alien-weaponry",
+"s"
+],
+[
+"bloodywood",
+"s"
+]
+]
+},
+{
+"id": "acrassicauda",
+"name": "Acrassicauda",
+"country": "IQ",
+"g": "",
+"albums": [
+{
+"t": "Gilgamesh",
+"y": 2010,
+"k": "EP"
+}
+],
+"subs": [
+"metal-oriental-folk-metal-du-monde"
+],
+"sim": [
+[
+"the-hu",
+"s"
+],
+[
+"orphaned-land",
+"s"
+],
+[
+"melechesh",
+"s"
+],
+[
+"arkan",
+"s"
+],
+[
+"tengger-cavalry",
+"s"
+],
+[
+"myrath",
+"s"
+],
+[
+"alien-weaponry",
+"s"
+],
+[
+"bloodywood",
+"s"
+]
+]
+},
+{
+"id": "tengger-cavalry",
+"name": "Tengger Cavalry",
+"country": "CN",
+"g": "",
+"albums": [
+{
+"t": "Ancient Call",
+"y": 2014
+}
+],
+"subs": [
+"metal-oriental-folk-metal-du-monde"
+],
+"sim": [
+[
+"the-hu",
+"s"
+],
+[
+"orphaned-land",
+"s"
+],
+[
+"melechesh",
+"s"
+],
+[
+"arkan",
+"s"
+],
+[
+"acrassicauda",
+"s"
+],
+[
+"myrath",
+"s"
+],
+[
+"alien-weaponry",
+"s"
+],
+[
+"bloodywood",
+"s"
+]
+]
+},
+{
+"id": "myrath",
+"name": "Myrath",
+"country": "TN",
+"g": "",
+"albums": [
+{
+"t": "Legacy",
+"y": 2016
+}
+],
+"subs": [
+"metal-oriental-folk-metal-du-monde"
+],
+"sim": [
+[
+"the-hu",
+"s"
+],
+[
+"orphaned-land",
+"s"
+],
+[
+"melechesh",
+"s"
+],
+[
+"arkan",
+"s"
+],
+[
+"acrassicauda",
+"s"
+],
+[
+"tengger-cavalry",
+"s"
+],
+[
+"alien-weaponry",
+"s"
+],
+[
+"bloodywood",
+"s"
+]
+]
+},
+{
+"id": "alien-weaponry",
+"name": "Alien Weaponry",
+"country": "NZ",
+"g": "",
+"albums": [
+{
+"t": "Tū",
+"y": 2018
+}
+],
+"subs": [
+"metal-oriental-folk-metal-du-monde"
+],
+"sim": [
+[
+"the-hu",
+"s"
+],
+[
+"orphaned-land",
+"s"
+],
+[
+"melechesh",
+"s"
+],
+[
+"arkan",
+"s"
+],
+[
+"acrassicauda",
+"s"
+],
+[
+"tengger-cavalry",
+"s"
+],
+[
+"myrath",
+"s"
+],
+[
+"bloodywood",
+"s"
+]
+]
+},
+{
+"id": "bloodywood",
+"name": "Bloodywood",
+"country": "IN",
+"g": "",
+"albums": [
+{
+"t": "Rakshak",
+"y": 2022
+}
+],
+"subs": [
+"metal-oriental-folk-metal-du-monde"
+],
+"sim": [
+[
+"the-hu",
+"s"
+],
+[
+"orphaned-land",
+"s"
+],
+[
+"melechesh",
+"s"
+],
+[
+"arkan",
+"s"
+],
+[
+"acrassicauda",
+"s"
+],
+[
+"tengger-cavalry",
+"s"
+],
+[
+"myrath",
+"s"
+],
+[
+"alien-weaponry",
+"s"
+]
+]
+},
+{
+"id": "loudness",
+"name": "Loudness",
+"country": "JP",
+"g": "",
+"albums": [
+{
+"t": "Thunder in the East",
+"y": 1985
+}
+],
+"subs": [
+"metal-japonais-kawaii-metal"
+],
+"sim": [
+[
+"x-japan",
+"s"
+],
+[
+"babymetal",
+"s"
+],
+[
+"passcode",
+"s"
+],
+[
+"maximum-the-hormone",
+"s"
+],
+[
+"dir-en-grey",
+"s"
+],
+[
+"crossfaith",
+"s"
+],
+[
+"band-maid",
+"s"
+],
+[
+"lovebites",
+"s"
+],
+[
+"hanabie",
+"s"
+]
+]
+},
+{
+"id": "dir-en-grey",
+"name": "Dir En Grey",
+"country": "JP",
+"g": "",
+"albums": [
+{
+"t": "Uroboros",
+"y": 2008
+}
+],
+"subs": [
+"metal-japonais-kawaii-metal"
+],
+"sim": [
+[
+"x-japan",
+"s"
+],
+[
+"babymetal",
+"s"
+],
+[
+"passcode",
+"s"
+],
+[
+"maximum-the-hormone",
+"s"
+],
+[
+"loudness",
+"s"
+],
+[
+"crossfaith",
+"s"
+],
+[
+"band-maid",
+"s"
+],
+[
+"lovebites",
+"s"
+],
+[
+"hanabie",
+"s"
+]
+]
+},
+{
+"id": "crossfaith",
+"name": "Crossfaith",
+"country": "JP",
+"g": "",
+"albums": [
+{
+"t": "Apocalyze",
+"y": 2013
+}
+],
+"subs": [
+"metal-japonais-kawaii-metal"
+],
+"sim": [
+[
+"x-japan",
+"s"
+],
+[
+"babymetal",
+"s"
+],
+[
+"passcode",
+"s"
+],
+[
+"maximum-the-hormone",
+"s"
+],
+[
+"loudness",
+"s"
+],
+[
+"dir-en-grey",
+"s"
+],
+[
+"band-maid",
+"s"
+],
+[
+"lovebites",
+"s"
+],
+[
+"hanabie",
+"s"
+]
+]
+},
+{
+"id": "band-maid",
+"name": "Band-Maid",
+"country": "JP",
+"g": "f",
+"albums": [
+{
+"t": "World Domination",
+"y": 2018
+}
+],
+"subs": [
+"metal-japonais-kawaii-metal"
+],
+"sim": [
+[
+"x-japan",
+"s"
+],
+[
+"babymetal",
+"s"
+],
+[
+"passcode",
+"s"
+],
+[
+"maximum-the-hormone",
+"s"
+],
+[
+"loudness",
+"s"
+],
+[
+"dir-en-grey",
+"s"
+],
+[
+"crossfaith",
+"s"
+],
+[
+"lovebites",
+"s"
+],
+[
+"hanabie",
+"s"
+]
+]
+},
+{
+"id": "lovebites",
+"name": "Lovebites",
+"country": "JP",
+"g": "f",
+"albums": [
+{
+"t": "Clockwork Immortality",
+"y": 2018
+}
+],
+"subs": [
+"metal-japonais-kawaii-metal"
+],
+"sim": [
+[
+"x-japan",
+"s"
+],
+[
+"babymetal",
+"s"
+],
+[
+"passcode",
+"s"
+],
+[
+"maximum-the-hormone",
+"s"
+],
+[
+"loudness",
+"s"
+],
+[
+"dir-en-grey",
+"s"
+],
+[
+"crossfaith",
+"s"
+],
+[
+"band-maid",
+"s"
+],
+[
+"hanabie",
+"s"
+]
+]
+},
+{
+"id": "hanabie",
+"name": "Hanabie.",
+"country": "JP",
+"g": "f",
+"albums": [
+{
+"t": "Reborn Superstar!",
+"y": 2023
+}
+],
+"subs": [
+"metal-japonais-kawaii-metal"
+],
+"sim": [
+[
+"x-japan",
+"s"
+],
+[
+"babymetal",
+"s"
+],
+[
+"passcode",
+"s"
+],
+[
+"maximum-the-hormone",
+"s"
+],
+[
+"loudness",
+"s"
+],
+[
+"dir-en-grey",
+"s"
+],
+[
+"crossfaith",
+"s"
+],
+[
+"band-maid",
+"s"
+],
+[
+"lovebites",
+"s"
+]
+]
+},
+{
+"id": "megaherz",
+"name": "Megaherz",
+"country": "DE",
+"g": "",
+"albums": [
+{
+"t": "Kopfschuss",
+"y": 1998
+}
+],
+"subs": [
+"neue-deutsche-harte"
+],
+"sim": [
+[
+"rammstein",
+"s"
+],
+[
+"die-krupps",
+"s"
+],
+[
+"oomph",
+"s"
+],
+[
+"eisbrecher",
+"s"
+]
+]
+},
+{
+"id": "oomph",
+"name": "Oomph!",
+"country": "DE",
+"g": "",
+"albums": [
+{
+"t": "Wahrheit oder Pflicht",
+"y": 2004
+}
+],
+"subs": [
+"neue-deutsche-harte"
+],
+"sim": [
+[
+"rammstein",
+"s"
+],
+[
+"die-krupps",
+"s"
+],
+[
+"megaherz",
+"s"
+],
+[
+"eisbrecher",
+"s"
+]
+]
+},
+{
+"id": "eisbrecher",
+"name": "Eisbrecher",
+"country": "DE",
+"g": "",
+"albums": [
+{
+"t": "Antikörper",
+"y": 2006
+}
+],
+"subs": [
+"neue-deutsche-harte"
+],
+"sim": [
+[
+"rammstein",
+"s"
+],
+[
+"die-krupps",
+"s"
+],
+[
+"megaherz",
+"s"
+],
+[
+"oomph",
+"s"
+]
+]
+},
+{
+"id": "dark-tranquillity",
+"name": "Dark Tranquillity",
+"country": "SE",
+"g": "",
+"albums": [
+{
+"t": "The Gallery",
+"y": 1995
+},
+{
+"t": "Damage Done",
+"y": 2002
+}
+],
+"subs": [
+"death-metal-melodique"
+],
+"sim": [
+[
+"amorphis",
+"s"
+],
+[
+"children-of-bodom",
+"s"
+],
+[
+"in-flames",
+"s"
+],
+[
+"the-black-dahlia-murder",
+"s"
+],
+[
+"the-agonist",
+"s"
+],
+[
+"light-this-city",
+"s"
+],
+[
+"persefone",
+"s"
+],
+[
+"soilwork",
+"s"
+],
+[
+"insomnium",
+"s"
+]
+]
+},
+{
+"id": "soilwork",
+"name": "Soilwork",
+"country": "SE",
+"g": "",
+"albums": [
+{
+"t": "Natural Born Chaos",
+"y": 2002
+}
+],
+"subs": [
+"death-metal-melodique"
+],
+"sim": [
+[
+"amorphis",
+"s"
+],
+[
+"children-of-bodom",
+"s"
+],
+[
+"in-flames",
+"s"
+],
+[
+"the-black-dahlia-murder",
+"s"
+],
+[
+"the-agonist",
+"s"
+],
+[
+"light-this-city",
+"s"
+],
+[
+"persefone",
+"s"
+],
+[
+"dark-tranquillity",
+"s"
+],
+[
+"insomnium",
+"s"
+]
+]
+},
+{
+"id": "insomnium",
+"name": "Insomnium",
+"country": "FI",
+"g": "",
+"albums": [
+{
+"t": "Above the Weeping World",
+"y": 2006
+}
+],
+"subs": [
+"death-metal-melodique"
+],
+"sim": [
+[
+"amorphis",
+"s"
+],
+[
+"children-of-bodom",
+"s"
+],
+[
+"in-flames",
+"s"
+],
+[
+"the-black-dahlia-murder",
+"s"
+],
+[
+"the-agonist",
+"s"
+],
+[
+"light-this-city",
+"s"
+],
+[
+"persefone",
+"s"
+],
+[
+"dark-tranquillity",
+"s"
+],
+[
+"soilwork",
+"s"
+]
+]
+},
+{
+"id": "quiet-riot",
+"name": "Quiet Riot",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Metal Health",
+"y": 1983
+}
+],
+"subs": [
+"glam-metal"
+],
+"sim": [
+[
+"bon-jovi",
+"s"
+],
+[
+"def-leppard",
+"s"
+],
+[
+"motley-crue",
+"s"
+],
+[
+"steel-panther",
+"s"
+],
+[
+"twisted-sister",
+"s"
+],
+[
+"ratt",
+"s"
+],
+[
+"w-a-s-p",
+"s"
+],
+[
+"cinderella",
+"s"
+],
+[
+"poison",
+"s"
+],
+[
+"skid-row",
+"s"
+]
+]
+},
+{
+"id": "ratt",
+"name": "Ratt",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Out of the Cellar",
+"y": 1984
+}
+],
+"subs": [
+"glam-metal"
+],
+"sim": [
+[
+"bon-jovi",
+"s"
+],
+[
+"def-leppard",
+"s"
+],
+[
+"motley-crue",
+"s"
+],
+[
+"steel-panther",
+"s"
+],
+[
+"twisted-sister",
+"s"
+],
+[
+"quiet-riot",
+"s"
+],
+[
+"w-a-s-p",
+"s"
+],
+[
+"cinderella",
+"s"
+],
+[
+"poison",
+"s"
+],
+[
+"skid-row",
+"s"
+]
+]
+},
+{
+"id": "w-a-s-p",
+"name": "W.A.S.P.",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "W.A.S.P.",
+"y": 1984
+}
+],
+"subs": [
+"glam-metal"
+],
+"sim": [
+[
+"bon-jovi",
+"s"
+],
+[
+"def-leppard",
+"s"
+],
+[
+"motley-crue",
+"s"
+],
+[
+"steel-panther",
+"s"
+],
+[
+"twisted-sister",
+"s"
+],
+[
+"quiet-riot",
+"s"
+],
+[
+"ratt",
+"s"
+],
+[
+"cinderella",
+"s"
+],
+[
+"poison",
+"s"
+],
+[
+"skid-row",
+"s"
+]
+]
+},
+{
+"id": "cinderella",
+"name": "Cinderella",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Night Songs",
+"y": 1986
+}
+],
+"subs": [
+"glam-metal"
+],
+"sim": [
+[
+"bon-jovi",
+"s"
+],
+[
+"def-leppard",
+"s"
+],
+[
+"motley-crue",
+"s"
+],
+[
+"steel-panther",
+"s"
+],
+[
+"twisted-sister",
+"s"
+],
+[
+"quiet-riot",
+"s"
+],
+[
+"ratt",
+"s"
+],
+[
+"w-a-s-p",
+"s"
+],
+[
+"poison",
+"s"
+],
+[
+"skid-row",
+"s"
+]
+]
+},
+{
+"id": "poison",
+"name": "Poison",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Look What the Cat Dragged In",
+"y": 1986
+}
+],
+"subs": [
+"glam-metal"
+],
+"sim": [
+[
+"bon-jovi",
+"s"
+],
+[
+"def-leppard",
+"s"
+],
+[
+"motley-crue",
+"s"
+],
+[
+"steel-panther",
+"s"
+],
+[
+"twisted-sister",
+"s"
+],
+[
+"quiet-riot",
+"s"
+],
+[
+"ratt",
+"s"
+],
+[
+"w-a-s-p",
+"s"
+],
+[
+"cinderella",
+"s"
+],
+[
+"skid-row",
+"s"
+]
+]
+},
+{
+"id": "skid-row",
+"name": "Skid Row",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Skid Row",
+"y": 1989
+}
+],
+"subs": [
+"glam-metal"
+],
+"sim": [
+[
+"bon-jovi",
+"s"
+],
+[
+"def-leppard",
+"s"
+],
+[
+"motley-crue",
+"s"
+],
+[
+"steel-panther",
+"s"
+],
+[
+"twisted-sister",
+"s"
+],
+[
+"quiet-riot",
+"s"
+],
+[
+"ratt",
+"s"
+],
+[
+"w-a-s-p",
+"s"
+],
+[
+"cinderella",
+"s"
+],
+[
+"poison",
+"s"
+]
+]
+},
+{
+"id": "angra",
+"name": "Angra",
+"country": "BR",
+"g": "",
+"albums": [
+{
+"t": "Angels Cry",
+"y": 1993
+}
+],
+"subs": [
+"power-metal"
+],
+"sim": [
+[
+"helloween",
+"s"
+],
+[
+"blind-guardian",
+"s"
+],
+[
+"stratovarius",
+"s"
+],
+[
+"sonata-arctica",
+"s"
+],
+[
+"gamma-ray",
+"s"
+],
+[
+"sabaton",
+"s"
+],
+[
+"rhapsody",
+"s"
+],
+[
+"dragonforce",
+"s"
+],
+[
+"manowar",
+"s"
+],
+[
+"hammerfall",
+"s"
+]
+]
+},
+{
+"id": "hammerfall",
+"name": "HammerFall",
+"country": "SE",
+"g": "",
+"albums": [
+{
+"t": "Glory to the Brave",
+"y": 1997
+}
+],
+"subs": [
+"power-metal"
+],
+"sim": [
+[
+"helloween",
+"s"
+],
+[
+"blind-guardian",
+"s"
+],
+[
+"stratovarius",
+"s"
+],
+[
+"sonata-arctica",
+"s"
+],
+[
+"gamma-ray",
+"s"
+],
+[
+"sabaton",
+"s"
+],
+[
+"rhapsody",
+"s"
+],
+[
+"dragonforce",
+"s"
+],
+[
+"manowar",
+"s"
+],
+[
+"angra",
+"s"
+]
+]
+},
+{
+"id": "iced-earth",
+"name": "Iced Earth",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Something Wicked This Way Comes",
+"y": 1998
+}
+],
+"subs": [
+"power-metal"
+],
+"sim": [
+[
+"helloween",
+"s"
+],
+[
+"blind-guardian",
+"s"
+],
+[
+"stratovarius",
+"s"
+],
+[
+"sonata-arctica",
+"s"
+],
+[
+"gamma-ray",
+"s"
+],
+[
+"sabaton",
+"s"
+],
+[
+"rhapsody",
+"s"
+],
+[
+"dragonforce",
+"s"
+],
+[
+"manowar",
+"s"
+],
+[
+"angra",
+"s"
+]
+]
+},
+{
+"id": "edguy",
+"name": "Edguy",
+"country": "DE",
+"g": "",
+"albums": [
+{
+"t": "Theater of Salvation",
+"y": 1999
+}
+],
+"subs": [
+"power-metal"
+],
+"sim": [
+[
+"helloween",
+"s"
+],
+[
+"blind-guardian",
+"s"
+],
+[
+"stratovarius",
+"s"
+],
+[
+"sonata-arctica",
+"s"
+],
+[
+"gamma-ray",
+"s"
+],
+[
+"sabaton",
+"s"
+],
+[
+"rhapsody",
+"s"
+],
+[
+"dragonforce",
+"s"
+],
+[
+"manowar",
+"s"
+],
+[
+"angra",
+"s"
+]
+]
+},
+{
+"id": "kamelot",
+"name": "Kamelot",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "The Black Halo",
+"y": 2005
+}
+],
+"subs": [
+"power-metal"
+],
+"sim": [
+[
+"helloween",
+"s"
+],
+[
+"blind-guardian",
+"s"
+],
+[
+"stratovarius",
+"s"
+],
+[
+"sonata-arctica",
+"s"
+],
+[
+"gamma-ray",
+"s"
+],
+[
+"sabaton",
+"s"
+],
+[
+"rhapsody",
+"s"
+],
+[
+"dragonforce",
+"s"
+],
+[
+"manowar",
+"s"
+],
+[
+"angra",
+"s"
+]
+]
+},
+{
+"id": "battle-beast",
+"name": "Battle Beast",
+"country": "FI",
+"g": "fx",
+"albums": [
+{
+"t": "Unholy Savior",
+"y": 2015
+}
+],
+"subs": [
+"power-metal"
+],
+"sim": [
+[
+"helloween",
+"s"
+],
+[
+"blind-guardian",
+"s"
+],
+[
+"stratovarius",
+"s"
+],
+[
+"sonata-arctica",
+"s"
+],
+[
+"gamma-ray",
+"s"
+],
+[
+"sabaton",
+"s"
+],
+[
+"rhapsody",
+"s"
+],
+[
+"dragonforce",
+"s"
+],
+[
+"manowar",
+"s"
+],
+[
+"angra",
+"s"
+]
+]
+},
+{
+"id": "powerwolf",
+"name": "Powerwolf",
+"country": "DE",
+"g": "",
+"albums": [
+{
+"t": "Blessed & Possessed",
+"y": 2015
+}
+],
+"subs": [
+"power-metal"
+],
+"sim": [
+[
+"helloween",
+"s"
+],
+[
+"blind-guardian",
+"s"
+],
+[
+"stratovarius",
+"s"
+],
+[
+"sonata-arctica",
+"s"
+],
+[
+"gamma-ray",
+"s"
+],
+[
+"sabaton",
+"s"
+],
+[
+"rhapsody",
+"s"
+],
+[
+"dragonforce",
+"s"
+],
+[
+"manowar",
+"s"
+],
+[
+"angra",
+"s"
+]
+]
+},
+{
+"id": "skyclad",
+"name": "Skyclad",
+"country": "GB",
+"g": "",
+"albums": [
+{
+"t": "The Wayward Sons of Mother Earth",
+"y": 1991
+}
+],
+"subs": [
+"viking-folk-metal"
+],
+"sim": [
+[
+"bathory",
+"s"
+],
+[
+"amon-amarth",
+"s"
+],
+[
+"enslaved",
+"s"
+],
+[
+"the-hu",
+"s"
+],
+[
+"turisas",
+"s"
+],
+[
+"arkona",
+"s"
+],
+[
+"korpiklaani",
+"s"
+],
+[
+"ensiferum",
+"s"
+],
+[
+"finntroll",
+"s"
+],
+[
+"moonsorrow",
+"s"
+]
+]
+},
+{
+"id": "korpiklaani",
+"name": "Korpiklaani",
+"country": "FI",
+"g": "",
+"albums": [
+{
+"t": "Spirit of the Forest",
+"y": 2003
+}
+],
+"subs": [
+"viking-folk-metal"
+],
+"sim": [
+[
+"bathory",
+"s"
+],
+[
+"amon-amarth",
+"s"
+],
+[
+"enslaved",
+"s"
+],
+[
+"the-hu",
+"s"
+],
+[
+"turisas",
+"s"
+],
+[
+"arkona",
+"s"
+],
+[
+"skyclad",
+"s"
+],
+[
+"ensiferum",
+"s"
+],
+[
+"finntroll",
+"s"
+],
+[
+"moonsorrow",
+"s"
+]
+]
+},
+{
+"id": "ensiferum",
+"name": "Ensiferum",
+"country": "FI",
+"g": "",
+"albums": [
+{
+"t": "Iron",
+"y": 2004
+}
+],
+"subs": [
+"viking-folk-metal"
+],
+"sim": [
+[
+"bathory",
+"s"
+],
+[
+"amon-amarth",
+"s"
+],
+[
+"enslaved",
+"s"
+],
+[
+"the-hu",
+"s"
+],
+[
+"turisas",
+"s"
+],
+[
+"arkona",
+"s"
+],
+[
+"skyclad",
+"s"
+],
+[
+"korpiklaani",
+"s"
+],
+[
+"finntroll",
+"s"
+],
+[
+"moonsorrow",
+"s"
+]
+]
+},
+{
+"id": "finntroll",
+"name": "Finntroll",
+"country": "FI",
+"g": "",
+"albums": [
+{
+"t": "Nattfödd",
+"y": 2004
+}
+],
+"subs": [
+"viking-folk-metal"
+],
+"sim": [
+[
+"bathory",
+"s"
+],
+[
+"amon-amarth",
+"s"
+],
+[
+"enslaved",
+"s"
+],
+[
+"the-hu",
+"s"
+],
+[
+"turisas",
+"s"
+],
+[
+"arkona",
+"s"
+],
+[
+"skyclad",
+"s"
+],
+[
+"korpiklaani",
+"s"
+],
+[
+"ensiferum",
+"s"
+],
+[
+"moonsorrow",
+"s"
+]
+]
+},
+{
+"id": "moonsorrow",
+"name": "Moonsorrow",
+"country": "FI",
+"g": "",
+"albums": [
+{
+"t": "Verisäkeet",
+"y": 2005
+}
+],
+"subs": [
+"viking-folk-metal"
+],
+"sim": [
+[
+"bathory",
+"s"
+],
+[
+"amon-amarth",
+"s"
+],
+[
+"enslaved",
+"s"
+],
+[
+"the-hu",
+"s"
+],
+[
+"turisas",
+"s"
+],
+[
+"arkona",
+"s"
+],
+[
+"skyclad",
+"s"
+],
+[
+"korpiklaani",
+"s"
+],
+[
+"ensiferum",
+"s"
+],
+[
+"finntroll",
+"s"
+]
+]
+},
+{
+"id": "eluveitie",
+"name": "Eluveitie",
+"country": "CH",
+"g": "fx",
+"albums": [
+{
+"t": "Slania",
+"y": 2008
+}
+],
+"subs": [
+"viking-folk-metal"
+],
+"sim": [
+[
+"bathory",
+"s"
+],
+[
+"amon-amarth",
+"s"
+],
+[
+"enslaved",
+"s"
+],
+[
+"the-hu",
+"s"
+],
+[
+"turisas",
+"s"
+],
+[
+"arkona",
+"s"
+],
+[
+"skyclad",
+"s"
+],
+[
+"korpiklaani",
+"s"
+],
+[
+"ensiferum",
+"s"
+],
+[
+"finntroll",
+"s"
+]
+]
 }
 ],
 "countries": {
@@ -230174,11 +236397,11 @@
 "ZW": "Zimbabwe"
 },
 "stats": {
-"artists": 3244,
-"subgenres": 264,
+"artists": 3351,
+"subgenres": 278,
 "families": 19,
-"albums": 6058,
-"women": 1044,
+"albums": 6171,
+"women": 1055,
 "countries": 184,
 "mb": 3084,
 "verifiedAlbums": 1725
