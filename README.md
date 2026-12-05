@@ -16,7 +16,7 @@ intégrées dans la page.
   Pays et décennies : liste déroulante avec recherche, sélection multiple ; plusieurs valeurs d'un même filtre se
   combinent en OU (France ou Japon), les différents filtres en ET. La décennie porte sur les albums conseillés
   (combinée avec ★, il faut un album classé sorti dans l'une des décennies). Les filtres sont conservés dans l'URL.
-- **Navigation** : le sommaire à gauche (familles → sous-genres) et les liens de chaque page.
+- **Navigation** : le sommaire à gauche (familles → sous-genres) et les liens de chaque page ; cliquer sur « Musica Incognita » revient à l’accueil et efface les filtres.
 - **Recherche** (touche `/`) : artistes, albums, sous-genres.
 - **Au hasard** : un artiste tiré au sort dans toute la base (les filtres sont ignorés).
 - **Classement agrégé** (`#/classements`) : les albums cités dans au moins 2 des 12 classements (Rolling Stone, Pitchfork, NME, Paste, Apple Music), classés par

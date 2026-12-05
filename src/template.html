@@ -13,7 +13,6 @@ a:hover{text-decoration:underline}
 header{display:flex;gap:16px;align-items:center;padding:10px 20px;background:var(--page);position:sticky;top:0;z-index:5;border-bottom:1px solid var(--soft)}
 header h1{font:400 22px/1 var(--serif);margin:0;white-space:nowrap}
 header h1 a{color:var(--fg)}
-header h1 small{font:12px sans-serif;color:var(--mut);margin-left:6px}
 .searchwrap{position:relative;flex:1;max-width:520px}
 #q{width:100%;padding:6px 10px;border:1px solid var(--line);border-radius:2px;background:#fff;color:inherit;font:inherit}
 #sugg{position:absolute;top:36px;left:0;right:0;background:#fff;border:1px solid var(--line);box-shadow:0 4px 12px #0002;display:none;max-height:60vh;overflow:auto}
@@ -103,7 +102,6 @@ ul.inl small{color:var(--mut)}
 @media (max-width:800px){
   header{flex-wrap:wrap;gap:8px;padding:8px 12px}
   header h1{flex:1;font-size:20px}
-  header h1 small{display:none}
   #rnd{order:1}
   #menu{order:2}
   .searchwrap{order:3;flex:1 1 180px;max-width:none}
@@ -146,7 +144,7 @@ ul.inl small{color:var(--mut)}
 </head>
 <body>
 <header>
-  <h1><a href="#/">Musica Incognita</a><small>découvrir un style en 3 albums</small></h1>
+  <h1><a href="#/" id="brand">Musica Incognita</a></h1>
   <div class="searchwrap"><input id="q" placeholder="Chercher un artiste, un album, un sous-genre…" autocomplete="off"><div id="sugg"></div></div>
   <button class="btn" id="rnd" title="Un artiste au hasard dans toute la base">Au hasard</button>
   <button class="btn mob" id="menu" aria-controls="side">Filtres</button>
@@ -165,7 +163,7 @@ ul.inl small{color:var(--mut)}
   </div>
   <label class="chk"><input type="checkbox" id="fCanon"> Avec un album classé <span class="star">★</span></label>
   <label>Décennie de l’album</label><div class="ms" id="msDec"><input placeholder="Choisir des décennies…" autocomplete="off"><div class="dd"></div><div class="sel"></div></div>
-  <div style="margin-top:12px;display:flex;gap:6px"><button class="btn" id="reset">Réinitialiser</button><button class="btn" id="home" onclick="location.hash='#/'">Accueil</button></div>
+  <div style="margin-top:12px"><button class="btn" id="reset">Réinitialiser</button></div>
   <a class="navl" href="#/classements">★ Classement agrégé des albums</a>
   <h4>Sommaire</h4>
   <div class="tree" id="tree"></div>
@@ -308,9 +306,9 @@ function home() {
   <p class="lead">Envie d’écouter autre chose ? Choisis un style que tu ne connais pas — jungle, city pop, éthio-jazz, coldwave… —
   et commence par l’album que l’on te conseille pour chaque artiste. Puis rebondis : chaque fiche mène à des artistes proches et à des scènes voisines.</p>
   <p class="lead">Ce n’est pas un catalogue : juste les portes d’entrée de <b>${s.subgenres}</b> styles, à travers ${s.artists} artistes de ${s.countries} pays.
-  Les filtres à gauche (pays, composition, album classé, décennie) s’appliquent partout. ★ = album présent dans un classement Rolling Stone 500 ou Pitchfork ;
+  Les filtres à gauche (pays, composition, album classé, décennie) s’appliquent partout. ★ = album présent dans un classement de la critique (Rolling Stone, Pitchfork, NME, Paste, Apple Music) ;
   <span class="sx s-f">♀</span> féminin, <span class="sx s-x">♀♂</span> mixte, <span class="sx s-m">♂</span> masculin, <span class="sx s-n">⚲</span> non binaire.</p>
-  <p>Pour les grands classiques, tous styles confondus : le <a href="#/classements">classement agrégé des albums</a> (Rolling Stone et Pitchfork).</p>
+  <p>Pour les grands classiques, tous styles confondus : le <a href="#/classements">classement agrégé des albums</a> (Rolling Stone, Pitchfork, NME, Paste, Apple Music).</p>
   <h3>Portails</h3>
   <div class="cols">${DB.families.map(f => `<div class="portal"><h4><a href="#/f/${f.id}">${esc(f.name)}</a></h4>
     ${inl(f.subs.map(id => `${sLink(id)} <small>(${S[id].artists.length})</small>`))}</div>`).join('')}</div>`;
@@ -343,7 +341,7 @@ function famPage(id) {
    <p class="lead">Sous-genres : ${f.subs.map(sLink).join(' · ')}.</p>
    <h3>Artistes les plus populaires <small>· tous sous-genres confondus</small></h3>
    ${artistTable(top, a => pos[a.id].sid, 'sub')}
-   ${albs.length ? `<h3>Albums les plus cités par la critique <small>· Rolling Stone 500, Pitchfork</small></h3>
+   ${albs.length ? `<h3>Albums les plus cités par la critique <small>· Rolling Stone, Pitchfork, NME, Paste, Apple Music</small></h3>
    <ol class="al">${albs.slice(0, 10).map(o => `<li><i>${esc(o.x.t)}</i> (${o.x.y}) — ${aLink(o.a)}${o.x.c.map(ctag).join(' ')}${listen(o.a, o.x)}</li>`).join('')}</ol>` : ''}
    <h3>Sous-genres</h3>
    <table class="wt"><tr><th>Sous-genre</th><th>Période</th><th>Description</th><th>Artistes clés</th></tr>${f.subs.map(sid => { const s = S[sid]; const ar = s.artists.map(x => A[x]).filter(a => pass(a));
@@ -440,6 +438,8 @@ function onFilter() {
 }
 ['#fCanon'].forEach(s => $(s).addEventListener('change', onFilter));
 document.querySelectorAll('#fSex input').forEach(i => i.addEventListener('change', onFilter));
+$('#brand').onclick = e => { e.preventDefault(); st.country = []; st.dec = []; st.sex = []; st.canon = '';
+  if (location.hash && location.hash !== '#/') location.hash = '#/'; else render(); };
 $('#reset').onclick = () => { st.country = []; st.dec = []; st.sex = []; st.canon = ''; render(); };
 $('#rnd').onclick = () => { const l = DB.artists; location.hash = '#/a/' + l[Math.floor(Math.random() * l.length)].id; };
 window.addEventListener('hashchange', () => { document.body.classList.remove('nav'); render(); window.scrollTo(0, 0); });
