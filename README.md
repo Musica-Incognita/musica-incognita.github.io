@@ -19,7 +19,7 @@ intégrées dans la page.
 - **Navigation** : le sommaire à gauche (familles → sous-genres) et les liens de chaque page.
 - **Recherche** (touche `/`) : artistes, albums, sous-genres.
 - **Au hasard** : un artiste tiré au sort dans toute la base (les filtres sont ignorés).
-- **Classement agrégé** (`#/classements`) : tous les albums des classements Rolling Stone 500 et Pitchfork, classés par
+- **Classement agrégé** (`#/classements`) : les albums cités dans au moins 2 des classements Rolling Stone 500 et Pitchfork, classés par
   moyenne de leurs positions (1er = 1 point) ; à moyenne égale, le plus de classements passe devant, puis les meilleures
   positions (comparées dans l'ordre) ; égalité parfaite = ex æquo. Les filtres s'y appliquent (albums de la base seulement).
 - **Fiche artiste** : 3 albums conseillés (★ = présent dans un classement Rolling Stone 500 / Pitchfork),

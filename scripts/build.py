@@ -198,6 +198,7 @@ def aggregate_charts(artists):
         g["ranks"].sort(key=lambda r: r[1])
         g["_k"] = (sum(pos) / len(pos), -len(pos), pos)
         out.append(g)
+    out = [g for g in out if len(g["ranks"]) >= 2]  # seuls les albums présents dans au moins 2 classements
     out.sort(key=lambda g: g["_k"])
     for i, g in enumerate(out):
         g["r"] = out[i - 1]["r"] if i and out[i - 1]["_k"] == g["_k"] else i + 1
