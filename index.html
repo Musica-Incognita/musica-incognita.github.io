@@ -126,7 +126,7 @@ const st = { country: [], fem: '', dec: [], canon: '' };
 (() => { const u = new URLSearchParams(location.search); for (const k in st) { const v = u.get(k) || ''; st[k] = Array.isArray(st[k]) ? (v ? v.split(',') : []) : v; } })();
 function saveUrl() {
   const u = new URLSearchParams(); for (const k in st) { const v = Array.isArray(st[k]) ? st[k].join(',') : st[k]; if (v) u.set(k, v); }
-  const q = u.toString(); history.replaceState(null, '', location.pathname + (q ? '?' + q : '') + location.hash);
+  const q = u.toString(); try { history.replaceState(null, '', location.pathname + (q ? '?' + q : '') + location.hash); } catch (e) { /* cadre isolé : l'URL ne peut pas être modifiée */ }
 }
 function pass(a, ignore) {
   if (st.country.length && ignore !== 'country' && !st.country.includes(a.country)) return false;
