@@ -1,0 +1,539 @@
+# Format : voir README.md
+# Artiste | Pays (ISO) | genre (f = femme / groupe féminin, fx = groupe mixte mené par une femme, vide sinon) | Album (année); Album (année); Album (année) > Proche 1, Proche 2
+
+# FAMILY Rock
+
+## Rock 'n' roll | 1950s | Les fondations : rhythm & blues électrifié, guitare boogie, énergie adolescente.
+Elvis Presley | US | | Elvis Presley (1956); Elvis Is Back! (1960); From Elvis in Memphis (1969)
+Chuck Berry | US | | After School Session (1957); Chuck Berry Is on Top (1959); The Great Twenty-Eight (1982, compil)
+Little Richard | US | | Here's Little Richard (1957); Little Richard (1958); The Fabulous Little Richard (1959)
+Buddy Holly | US | | The "Chirping" Crickets (1957); Buddy Holly (1958); That'll Be the Day (1958)
+Jerry Lee Lewis | US | | Jerry Lee Lewis (1958); Live at the Star Club, Hamburg (1964, live); The Session (1973)
+Wanda Jackson | US | f | Rockin' with Wanda (1960); There's a Party Goin' On (1961); The Party Ain't Over (2011)
+Sister Rosetta Tharpe | US | f | Gospel Train (1956); The Gospel of the Blues (2003, compil) > Muddy Waters, Mahalia Jackson
+Bo Diddley | US | | Bo Diddley (1958); Go Bo Diddley (1959); Have Guitar, Will Travel (1960)
+
+## British Invasion | 1963-1967 | La vague britannique des sixties : beat, rhythm & blues anglais, mod.
+The Beatles | GB | | Abbey Road (1969); Revolver (1966); Sgt. Pepper's Lonely Hearts Club Band (1967) > The Beach Boys, The Byrds, The Zombies
+The Rolling Stones | GB | | Exile on Main St. (1972); Sticky Fingers (1971); Let It Bleed (1969) > The Faces, Muddy Waters
+The Kinks | GB | | The Kinks Are the Village Green Preservation Society (1968); Something Else by the Kinks (1967); Arthur (or the Decline and Fall of the British Empire) (1969)
+The Who | GB | | Who's Next (1971); Tommy (1969); Quadrophenia (1973)
+The Zombies | GB | | Odessey and Oracle (1968); Begin Here (1965)
+The Animals | GB | | The Animals (1964); Animalisms (1966)
+The Yardbirds | GB | | Roger the Engineer (1966); Five Live Yardbirds (1964, live)
+The Hollies | GB | | Butterfly (1967); Evolution (1967)
+Dusty Springfield | GB | f | Dusty in Memphis (1969); A Girl Called Dusty (1964); Where Am I Going? (1967)
+The Faces | GB | | A Nod Is as Good as a Wink... to a Blind Horse (1971); Long Player (1971)
+
+## Garage rock 60s | 1963-1968 | Rock brut joué par des groupes de lycéens américains, ancêtre du punk.
+The Sonics | US | | Here Are the Sonics (1965); Boom (1966)
+The Seeds | US | | The Seeds (1966); A Web of Sound (1966)
+The Standells | US | | Dirty Water (1966)
+? and the Mysterians | US | | 96 Tears (1966)
+The Shadows of Knight | US | | Gloria (1966)
+The Monks | DE | | Black Monk Time (1966)
+The Kingsmen | US | | The Kingsmen in Person (1963, live)
+
+## Rock psychédélique | 1966-1970 | Sons saturés, effets, longues improvisations, contre-culture.
+The Jimi Hendrix Experience | US | | Electric Ladyland (1968); Are You Experienced (1967); Axis: Bold as Love (1967)
+The Doors | US | | The Doors (1967); L.A. Woman (1971); Strange Days (1967)
+Jefferson Airplane | US | fx | Surrealistic Pillow (1967); Volunteers (1969); After Bathing at Baxter's (1967)
+Pink Floyd | GB | | The Dark Side of the Moon (1973); Wish You Were Here (1975); The Piper at the Gates of Dawn (1967)
+Love | US | | Forever Changes (1967); Da Capo (1966)
+Cream | GB | | Disraeli Gears (1967); Wheels of Fire (1968); Fresh Cream (1966)
+The 13th Floor Elevators | US | | The Psychedelic Sounds of the 13th Floor Elevators (1966); Easter Everywhere (1967)
+Grateful Dead | US | | American Beauty (1970); Workingman's Dead (1970); Live/Dead (1969, live)
+Big Brother and the Holding Company | US | fx | Cheap Thrills (1968) > Janis Joplin
+Hawkwind | GB | | In Search of Space (1971); Space Ritual (1973, live); Doremi Fasol Latido (1972)
+
+## Baroque pop & sunshine pop | 1965-1970 | Pop orchestrale, harmonies vocales, arrangements de cordes et de cuivres.
+The Beach Boys | US | | Pet Sounds (1966); Smiley Smile (1967); Sunflower (1970)
+Scott Walker | US | | Scott 4 (1969); Scott 3 (1969); Scott 2 (1968)
+The Left Banke | US | | Walk Away Renée/Pretty Ballerina (1967)
+Harry Nilsson | US | | Nilsson Schmilsson (1971); Harry (1969); The Point! (1971)
+Van Dyke Parks | US | | Song Cycle (1968)
+The Mamas & the Papas | US | fx | If You Can Believe Your Eyes and Ears (1966); The Mamas & the Papas (1966)
+Burt Bacharach | US | | Reach Out (1967)
+
+## Folk rock | 1965-1972 | Le folk passé à l'électricité : guitares Rickenbacker, harmonies, textes.
+The Byrds | US | | Mr. Tambourine Man (1965); The Notorious Byrd Brothers (1968); Sweetheart of the Rodeo (1968)
+Simon & Garfunkel | US | | Bridge over Troubled Water (1970); Bookends (1968); Parsley, Sage, Rosemary and Thyme (1966)
+Buffalo Springfield | US | | Buffalo Springfield Again (1967); Buffalo Springfield (1966)
+Crosby, Stills, Nash & Young | US | | Déjà Vu (1970); Crosby, Stills & Nash (1969)
+Fairport Convention | GB | fx | Liege & Lief (1969); Unhalfbricking (1969); What We Did on Our Holidays (1969)
+The Turtles | US | | Happy Together (1967)
+Linda Ronstadt | US | f | Heart Like a Wheel (1974); Simple Dreams (1977); Canciones de mi padre (1987)
+
+## Blues rock | 1966-1975 | Le blues de Chicago rejoué fort par des guitar heroes britanniques et américains.
+Janis Joplin | US | f | Pearl (1971); I Got Dem Ol' Kozmic Blues Again Mama! (1969)
+The Allman Brothers Band | US | | At Fillmore East (1971, live); Eat a Peach (1972); Idlewild South (1970)
+Fleetwood Mac | GB | fx | Rumours (1977); Fleetwood Mac (1975); Then Play On (1969)
+Stevie Ray Vaughan | US | | Texas Flood (1983); Couldn't Stand the Weather (1984)
+Rory Gallagher | IE | | Irish Tour '74 (1974, live); Tattoo (1973); Deuce (1971)
+Bonnie Raitt | US | f | Nick of Time (1989); Give It Up (1972); Luck of the Draw (1991)
+Lynyrd Skynyrd | US | | (Pronounced 'Lĕh-'nérd 'Skin-'nérd) (1973); Second Helping (1974)
+ZZ Top | US | | Tres Hombres (1973); Eliminator (1983)
+The Black Keys | US | | Brothers (2010); El Camino (2011); Rubber Factory (2004)
+
+## Hard rock | 1968-1990 | Riffs massifs, volume, virtuosité : le pont entre blues rock et heavy metal.
+Led Zeppelin | GB | | Led Zeppelin IV (1971); Physical Graffiti (1975); Led Zeppelin II (1969)
+Deep Purple | GB | | Machine Head (1972); In Rock (1970); Made in Japan (1972, live)
+AC/DC | AU | | Back in Black (1980); Highway to Hell (1979); Let There Be Rock (1977)
+Aerosmith | US | | Toys in the Attic (1975); Rocks (1976); Pump (1989)
+Van Halen | US | | Van Halen (1978); 1984 (1984)
+Guns N' Roses | US | | Appetite for Destruction (1987); Use Your Illusion I (1991); Use Your Illusion II (1991)
+Queen | GB | | A Night at the Opera (1975); Sheer Heart Attack (1974); News of the World (1977)
+Thin Lizzy | IE | | Jailbreak (1976); Live and Dangerous (1978, live); Black Rose: A Rock Legend (1979)
+Heart | US | fx | Dreamboat Annie (1975); Little Queen (1977); Heart (1985)
+Joan Jett & the Blackhearts | US | fx | I Love Rock 'n' Roll (1981); Bad Reputation (1980)
+The Runaways | US | f | The Runaways (1976); Queens of Noise (1977)
+
+## Glam rock | 1971-1975 | Paillettes, androgynie, refrains taillés pour les stades et le Top of the Pops.
+David Bowie | GB | | The Rise and Fall of Ziggy Stardust and the Spiders from Mars (1972); Hunky Dory (1971); Low (1977)
+T. Rex | GB | | Electric Warrior (1971); The Slider (1972)
+Roxy Music | GB | | For Your Pleasure (1973); Roxy Music (1972); Avalon (1982)
+New York Dolls | US | | New York Dolls (1973); Too Much Too Soon (1974)
+Mott the Hoople | GB | | All the Young Dudes (1972); Mott (1973)
+Slade | GB | | Slayed? (1972); Slade Alive! (1972, live)
+Suzi Quatro | US | f | Suzi Quatro (1973); Quatro (1974)
+Sparks | US | | Kimono My House (1974); No. 1 in Heaven (1979); Propaganda (1974)
+
+## Classic rock américain | 1969-1985 | Heartland rock, AOR et songwriting américain des années 70.
+Bruce Springsteen | US | | Born to Run (1975); Born in the U.S.A. (1984); Nebraska (1982)
+Creedence Clearwater Revival | US | | Green River (1969); Willy and the Poor Boys (1969); Cosmo's Factory (1970)
+Tom Petty and the Heartbreakers | US | | Damn the Torpedoes (1979); Full Moon Fever (1989); Wildflowers (1994)
+Eagles | US | | Hotel California (1976); Eagles (1972); Desperado (1973)
+Neil Young | CA | | After the Gold Rush (1970); Harvest (1972); Rust Never Sleeps (1979)
+The Band | CA | | The Band (1969); Music from Big Pink (1968); The Last Waltz (1978, live)
+Stevie Nicks | US | f | Bella Donna (1981); The Wild Heart (1983)
+Pat Benatar | US | f | In the Heat of the Night (1979); Crimes of Passion (1980)
+
+## Rock progressif | 1969-1977 | Morceaux-fleuves, influences classiques et jazz, virtuosité et concept-albums.
+King Crimson | GB | | In the Court of the Crimson King (1969); Red (1974); Larks' Tongues in Aspic (1973)
+Yes | GB | | Close to the Edge (1972); Fragile (1971); The Yes Album (1971)
+Genesis | GB | | Selling England by the Pound (1973); Foxtrot (1972); The Lamb Lies Down on Broadway (1974)
+Jethro Tull | GB | | Aqualung (1971); Thick as a Brick (1972)
+Emerson, Lake & Palmer | GB | | Brain Salad Surgery (1973); Tarkus (1971)
+Rush | CA | | Moving Pictures (1981); 2112 (1976); Hemispheres (1978)
+Camel | GB | | Mirage (1974); Moonmadness (1976)
+Renaissance | GB | fx | Ashes Are Burning (1973); Turn of the Cards (1974); Scheherazade and Other Stories (1975)
+Van der Graaf Generator | GB | | Pawn Hearts (1971); H to He, Who Am the Only One (1970)
+
+## Canterbury scene | 1968-1978 | Prog jazzy, humour britannique, mélodies sinueuses autour de Canterbury.
+Soft Machine | GB | | Third (1970); Volume Two (1969)
+Caravan | GB | | In the Land of Grey and Pink (1971); For Girls Who Grow Plump in the Night (1973)
+Robert Wyatt | GB | | Rock Bottom (1974); Shleep (1997); Old Rottenhat (1985)
+Hatfield and the North | GB | | Hatfield and the North (1974); The Rotters' Club (1975)
+Gong | FR | | Angel's Egg (1973); You (1974); Flying Teapot (1973)
+Egg | GB | | The Polite Force (1970)
+National Health | GB | | Of Queues and Cures (1978)
+
+## Rock progressif italien | 1971-1977 | Le prog lyrique et baroque de la scène italienne.
+Premiata Forneria Marconi | IT | | Per un amico (1972); Storia di un minuto (1972); L'isola di niente (1974)
+Banco del Mutuo Soccorso | IT | | Darwin! (1972); Io sono nato libero (1973); Banco del Mutuo Soccorso (1972)
+Area | IT | | Arbeit macht frei (1973); Crac! (1975)
+Le Orme | IT | | Felona e Sorona (1973); Uomo di pezza (1972)
+Goblin | IT | | Profondo rosso (1975, BO); Roller (1976); Suspiria (1977, BO)
+Il Balletto di Bronzo | IT | | YS (1972)
+
+## Zeuhl & prog français | 1970-1980 | Magma et ses héritiers : rythmiques hypnotiques, chœurs martiaux, langue inventée.
+Magma | FR | | Mëkanïk Dëstruktïẁ Kömmandöh (1973); Köhntarkösz (1974); Üdü Ẁüdü (1976)
+Ange | FR | | Au-delà du délire (1974); Le Cimetière des arlequins (1973)
+Heldon | FR | | Stand By (1979); Un rêve sans conséquence spéciale (1976)
+Univers Zéro | BE | | Heresie (1979); Ceux du dehors (1981)
+Art Zoyd | FR | | Symphonie pour le jour où brûleront les cités (1976); Musique pour l'Odyssée (1979)
+Zao | FR | | Z = 7L (1973)
+
+## Krautrock | 1969-1977 | Rock expérimental allemand : motorik, répétition, électronique et transe.
+Can | DE | | Tago Mago (1971); Ege Bamyasi (1972); Future Days (1973)
+Neu! | DE | | Neu! (1972); Neu! 75 (1975); Neu! 2 (1973)
+Faust | DE | | Faust IV (1973); Faust (1971); The Faust Tapes (1973)
+Kraftwerk | DE | | Trans-Europe Express (1977); The Man-Machine (1978); Autobahn (1974) > Neu!, Yellow Magic Orchestra, Depeche Mode
+Amon Düül II | DE | fx | Yeti (1970); Tanz der Lemminge (1971)
+Harmonia | DE | | Musik von Harmonia (1974); Deluxe (1975)
+Cluster | DE | | Zuckerzeit (1974); Sowiesoso (1976)
+Ash Ra Tempel | DE | | Ash Ra Tempel (1971); Schwingungen (1972); Join Inn (1973)
+La Düsseldorf | DE | | La Düsseldorf (1976); Viva (1978)
+
+## Proto-punk | 1967-1976 | Les précurseurs bruts et urbains du punk : Detroit, New York, Boston.
+The Velvet Underground | US | | The Velvet Underground & Nico (1967); White Light/White Heat (1968); The Velvet Underground (1969) > Lou Reed, Nico, Sonic Youth
+The Stooges | US | | Fun House (1970); Raw Power (1973); The Stooges (1969)
+MC5 | US | | Kick Out the Jams (1969, live); Back in the USA (1970)
+The Modern Lovers | US | | The Modern Lovers (1976)
+Suicide | US | | Suicide (1977); Suicide: Alan Vega and Martin Rev (1980)
+Television | US | | Marquee Moon (1977); Adventure (1978)
+Patti Smith | US | f | Horses (1975); Easter (1978); Radio Ethiopia (1976)
+Lou Reed | US | | Transformer (1972); Berlin (1973); New York (1989)
+Nico | DE | f | Chelsea Girl (1967); The Marble Index (1968); Desertshore (1970)
+
+## Rock expérimental & avant-rock | 1967-1985 | Écriture radicale, collages, dissonances et humour absurde.
+Captain Beefheart & His Magic Band | US | | Trout Mask Replica (1969); Safe as Milk (1967); Clear Spot (1972)
+Frank Zappa | US | | Hot Rats (1969); We're Only in It for the Money (1968); Apostrophe (') (1974)
+The Residents | US | | Eskimo (1979); Not Available (1978); Meet the Residents (1974)
+Henry Cow | GB | fx | Leg End (1973); In Praise of Learning (1975); Unrest (1974)
+Pere Ubu | US | | The Modern Dance (1978); Dub Housing (1978)
+This Heat | GB | | This Heat (1979); Deceit (1981)
+Swans | US | | Soundtracks for the Blind (1996); The Seer (2012); Children of God (1987)
+
+## Punk rock | 1976-1980 | Trois accords, deux minutes, colère : la déflagration de 1977.
+Ramones | US | | Ramones (1976); Rocket to Russia (1977); Leave Home (1977)
+Sex Pistols | GB | | Never Mind the Bollocks, Here's the Sex Pistols (1977)
+The Clash | GB | | London Calling (1979); The Clash (1977); Sandinista! (1980)
+Buzzcocks | GB | | Another Music in a Different Kitchen (1978); Singles Going Steady (1979, compil); Love Bites (1978)
+The Damned | GB | | Damned Damned Damned (1977); Machine Gun Etiquette (1979)
+X | US | fx | Los Angeles (1980); Wild Gift (1981)
+The Slits | GB | f | Cut (1979); Return of the Giant Slits (1981)
+X-Ray Spex | GB | fx | Germfree Adolescents (1978)
+Wire | GB | | Pink Flag (1977); Chairs Missing (1978); 154 (1979)
+Stiff Little Fingers | GB | | Inflammable Material (1979)
+
+## Hardcore punk | 1980-1986 | Punk accéléré, DIY, scène américaine des labels SST et Dischord.
+Black Flag | US | | Damaged (1981); My War (1984)
+Minor Threat | US | | Complete Discography (1989, compil); Out of Step (1983)
+Dead Kennedys | US | | Fresh Fruit for Rotting Vegetables (1980); Plastic Surgery Disasters (1982)
+Bad Brains | US | | Bad Brains (1982); Rock for Light (1983); I Against I (1986)
+Hüsker Dü | US | | Zen Arcade (1984); New Day Rising (1985); Flip Your Wig (1985)
+Minutemen | US | | Double Nickels on the Dime (1984); What Makes a Man Start Fires? (1983)
+Circle Jerks | US | | Group Sex (1980)
+Discharge | GB | | Hear Nothing See Nothing Say Nothing (1982)
+
+## Punk californien & skate punk | 1988-2000 | Punk mélodique rapide, Epitaph & Fat Wreck.
+Bad Religion | US | | Suffer (1988); No Control (1989); Against the Grain (1990)
+NOFX | US | | Punk in Drublic (1994); White Trash, Two Heebs and a Bean (1992)
+The Offspring | US | | Smash (1994); Americana (1998); Ixnay on the Hombre (1997)
+Rancid | US | | ...And Out Come the Wolves (1995); Let's Go (1994)
+Pennywise | US | | About Time (1995); Full Circle (1997)
+Descendents | US | | Milo Goes to College (1982); Everything Sucks (1996)
+Lagwagon | US | | Hoss (1995); Trashed (1994)
+
+## Pop punk & emo pop | 1994-2008 | Punk à refrains, angoisses adolescentes, MTV.
+Green Day | US | | Dookie (1994); American Idiot (2004); Nimrod (1997)
+Blink-182 | US | | Enema of the State (1999); Blink-182 (2003); Dude Ranch (1997)
+Paramore | US | fx | Riot! (2007); After Laughter (2017); This Is Why (2023)
+Avril Lavigne | CA | f | Let Go (2002); Under My Skin (2004)
+My Chemical Romance | US | | The Black Parade (2006); Three Cheers for Sweet Revenge (2004)
+Fall Out Boy | US | | From Under the Cork Tree (2005); Take This to Your Grave (2003)
+Jimmy Eat World | US | | Bleed American (2001); Clarity (1999)
+Weezer | US | | Weezer (1994); Pinkerton (1996); Weezer (2001)
+
+## Power pop | 1971-1995 | Mélodies Beatles, guitares crunchy, refrains parfaits.
+Big Star | US | | #1 Record (1972); Radio City (1974); Third/Sister Lovers (1978)
+Cheap Trick | US | | In Color (1977); Cheap Trick at Budokan (1978, live); Heaven Tonight (1978)
+Badfinger | GB | | Straight Up (1971); No Dice (1970)
+The Go-Go's | US | f | Beauty and the Beat (1981); Vacation (1982)
+The Bangles | US | f | Different Light (1986); All Over the Place (1984)
+Teenage Fanclub | GB | | Bandwagonesque (1991); Grand Prix (1995); Songs from Northern Britain (1997)
+The Raspberries | US | | Raspberries (1972); Side 3 (1973)
+The Knack | US | | Get the Knack (1979)
+
+## 2 Tone & ska revival | 1979-1982 | Ska jamaïcain + énergie punk, antiracisme, Coventry et Birmingham.
+The Specials | GB | | The Specials (1979); More Specials (1980)
+Madness | GB | | One Step Beyond... (1979); Absolutely (1980); The Rise & Fall (1982)
+The Selecter | GB | fx | Too Much Pressure (1980)
+The Beat | GB | | I Just Can't Stop It (1980); Wha'ppen? (1981)
+The Bodysnatchers | GB | f | The Bodysnatchers (2003, compil)
+Bad Manners | GB | | Ska 'n' B (1980); Gosh It's... Bad Manners (1981)
+
+## Ska punk | 1989-2000 | La troisième vague ska, cuivres et guitares punk.
+Operation Ivy | US | | Energy (1989)
+No Doubt | US | fx | Tragic Kingdom (1995); Rock Steady (2001); Return of Saturn (2000)
+The Mighty Mighty Bosstones | US | | Let's Face It (1997); Question the Answers (1994)
+Sublime | US | | Sublime (1996); 40oz. to Freedom (1992)
+Reel Big Fish | US | | Turn the Radio Off (1996)
+Less Than Jake | US | | Losing Streak (1996); Hello Rockview (1998)
+Streetlight Manifesto | US | | Everything Goes Numb (2003); Somewhere in the Between (2007)
+
+## Post-punk | 1978-1984 | L'après-punk anglais : basses en avant, angles, influences dub et funk.
+Joy Division | GB | | Unknown Pleasures (1979); Closer (1980) > New Order, Interpol
+Gang of Four | GB | | Entertainment! (1979); Solid Gold (1981)
+Talking Heads | US | | Remain in Light (1980); Fear of Music (1979); Talking Heads: 77 (1977)
+The Fall | GB | | This Nation's Saving Grace (1985); Hex Enduction Hour (1982); Live at the Witch Trials (1979)
+Siouxsie and the Banshees | GB | fx | Juju (1981); The Scream (1978); Kaleidoscope (1980)
+Public Image Ltd. | GB | | Metal Box (1979); First Issue (1978)
+The Raincoats | GB | f | The Raincoats (1979); Odyshape (1981)
+ESG | US | f | Come Away with ESG (1983); A South Bronx Story (2000, compil)
+Magazine | GB | | Real Life (1978); The Correct Use of Soap (1980)
+Young Marble Giants | GB | fx | Colossal Youth (1980)
+Delta 5 | GB | fx | See the Whirl (1981)
+
+## Post-punk revival | 2001-2010 | Le retour des guitares nerveuses et des basses rondes au début du millénaire.
+The Strokes | US | | Is This It (2001); Room on Fire (2003)
+Interpol | US | | Turn On the Bright Lights (2002); Antics (2004)
+The White Stripes | US | fx | Elephant (2003); White Blood Cells (2001); De Stijl (2000)
+Yeah Yeah Yeahs | US | fx | Fever to Tell (2003); It's Blitz! (2009); Show Your Bones (2006)
+The Libertines | GB | | Up the Bracket (2002); The Libertines (2004)
+Arctic Monkeys | GB | | Whatever People Say I Am, That's What I'm Not (2006); AM (2013); Favourite Worst Nightmare (2007)
+Franz Ferdinand | GB | | Franz Ferdinand (2004); You Could Have It So Much Better (2005)
+Bloc Party | GB | | Silent Alarm (2005)
+The Hives | SE | | Veni Vidi Vicious (2000); Tyrannosaurus Hives (2004)
+Savages | GB | f | Silence Yourself (2013); Adore Life (2016)
+
+## Post-punk contemporain | 2015-2025 | La nouvelle vague britannique et irlandaise : spoken word, tension, saxophones.
+IDLES | GB | | Joy as an Act of Resistance. (2018); Brutalism (2017); Crawler (2021)
+Fontaines D.C. | IE | | Dogrel (2019); Skinty Fia (2022); Romance (2024)
+Black Midi | GB | | Schlagenheim (2019); Cavalcade (2021); Hellfire (2022)
+Black Country, New Road | GB | fx | For the First Time (2021); Ants from Up There (2022)
+Squid | GB | | Bright Green Field (2021); O Monolith (2023)
+Dry Cleaning | GB | fx | New Long Leg (2021); Stumpwork (2022)
+Shame | GB | | Songs of Praise (2018); Drunk Tank Pink (2021)
+Wet Leg | GB | f | Wet Leg (2022) > Dry Cleaning
+Viagra Boys | SE | | Street Worms (2018); Cave World (2022)
+Molchat Doma | BY | | Etazhi (2018); Monument (2020)
+
+## Rock gothique | 1979-1990 | Post-punk sombre : réverb, basses lourdes, imaginaire romantique et funèbre.
+Bauhaus | GB | | In the Flat Field (1980); Mask (1981); The Sky's Gone Out (1982)
+The Cure | GB | | Disintegration (1989); Pornography (1982); Faith (1981) > Siouxsie and the Banshees, Joy Division, The Smiths
+The Sisters of Mercy | GB | | First and Last and Always (1985); Floodland (1987)
+Christian Death | US | | Only Theatre of Pain (1982)
+Fields of the Nephilim | GB | | The Nephilim (1988); Elizium (1990)
+Xmal Deutschland | DE | f | Fetisch (1983); Tocsin (1984)
+The Mission | GB | | God's Own Medicine (1986)
+Dead Can Dance | AU | fx | Within the Realm of a Dying Sun (1987); The Serpent's Egg (1988); Into the Labyrinth (1993)
+
+## Coldwave & darkwave | 1980-1990 | Synthés glacés et boîtes à rythmes, en France, Belgique, Allemagne… et son revival.
+Kas Product | FR | fx | Try Out (1982); By Pass (1983)
+Asylum Party | FR | | Borderline (1989); Mère Silence (1988)
+Trisomie 21 | FR | | Chapter IV (1986); Le Je-Ne-Sais-Quoi (1984)
+Martin Dupont | FR | fx | Just Because (1987)
+Clan of Xymox | NL | | Clan of Xymox (1985); Medusa (1986)
+Lebanon Hanover | DE | fx | Tomb for Two (2012); Besides the Abyss (2015)
+Boy Harsher | US | fx | Yr Body Is Nothing (2016); Careful (2019)
+Drab Majesty | US | | The Demonstration (2017); Careless (2015)
+Marie Davidson | CA | f | Working Class Woman (2018); City of Clowns (2024); Adieux au dancefloor (2016)
+
+## Rock alternatif américain (80s) | 1981-1991 | College radio, labels indés, guitares carillonnantes ou bruitistes.
+R.E.M. | US | | Murmur (1983); Automatic for the People (1992); Document (1987)
+Pixies | US | fx | Doolittle (1989); Surfer Rosa (1988); Bossanova (1990)
+The Replacements | US | | Let It Be (1984); Tim (1985); Pleased to Meet Me (1987)
+Sonic Youth | US | fx | Daydream Nation (1988); Goo (1990); Sister (1987)
+Dinosaur Jr. | US | | You're Living All Over Me (1987); Bug (1988); Where You Been (1993)
+Throwing Muses | US | f | Throwing Muses (1986); The Real Ramona (1991); University (1995)
+Violent Femmes | US | | Violent Femmes (1983); Hallowed Ground (1984)
+Meat Puppets | US | | Meat Puppets II (1984); Up on the Sun (1985)
+The B-52's | US | fx | The B-52's (1979); Cosmic Thing (1989); Wild Planet (1980)
+
+## Rock alternatif 90s | 1990-1999 | Années MTV et Lollapalooza, voix féminines et guitares saturées.
+The Breeders | US | f | Last Splash (1993); Pod (1990)
+Hole | US | fx | Live Through This (1994); Celebrity Skin (1998); Pretty on the Inside (1991)
+The Cranberries | IE | fx | Everybody Else Is Doing It, So Why Can't We? (1993); No Need to Argue (1994)
+Garbage | US | fx | Garbage (1995); Version 2.0 (1998)
+Smashing Pumpkins | US | | Siamese Dream (1993); Mellon Collie and the Infinite Sadness (1995); Gish (1991)
+Radiohead | GB | | OK Computer (1997); Kid A (2000); In Rainbows (2007) > Thom Yorke, Talk Talk, Portishead
+Belly | US | fx | Star (1993)
+Veruca Salt | US | f | American Thighs (1994); Eight Arms to Hold You (1997)
+Babes in Toyland | US | f | Fontanelle (1992); Spanking Machine (1990)
+Jane's Addiction | US | | Nothing's Shocking (1988); Ritual de lo habitual (1990)
+Live | US | | Throwing Copper (1994)
+Foo Fighters | US | | The Colour and the Shape (1997); Foo Fighters (1995); Wasting Light (2011)
+
+## Auteures-compositrices rock (90s) | 1990-2000 | Les grandes voix féminines du rock et de la pop indé des années 90.
+PJ Harvey | GB | f | Rid of Me (1993); To Bring You My Love (1995); Stories from the City, Stories from the Sea (2000)
+Tori Amos | US | f | Little Earthquakes (1992); Under the Pink (1994); Boys for Pele (1996)
+Fiona Apple | US | f | When the Pawn... (1999); Tidal (1996); Fetch the Bolt Cutters (2020)
+Liz Phair | US | f | Exile in Guyville (1993); Whip-Smart (1994)
+Alanis Morissette | CA | f | Jagged Little Pill (1995); Supposed Former Infatuation Junkie (1998)
+Sinéad O'Connor | IE | f | I Do Not Want What I Haven't Got (1990); The Lion and the Cobra (1987)
+Ani DiFranco | US | f | Dilate (1996); Little Plastic Castle (1998)
+Aimee Mann | US | f | Bachelor No. 2 (2000); Magnolia (1999, BO); I'm with Stupid (1995)
+Jeff Buckley | US | | Grace (1994); Sketches for My Sweetheart the Drunk (1998)
+Elliott Smith | US | | Either/Or (1997); XO (1998); Elliott Smith (1995)
+
+## Riot grrrl | 1991-1998 | Punk féministe d'Olympia et Washington DC, fanzines et colère politique.
+Bikini Kill | US | fx | Pussy Whipped (1993); Reject All American (1996); Bikini Kill (1992, EP)
+Sleater-Kinney | US | f | Dig Me Out (1997); Call the Doctor (1996); The Woods (2005)
+Bratmobile | US | f | Pottymouth (1993)
+Heavens to Betsy | US | f | Calculated (1994)
+Le Tigre | US | f | Le Tigre (1999); Feminist Sweepstakes (2001)
+Huggy Bear | GB | fx | Weaponry Listens to Love (1994)
+Team Dresch | US | f | Personal Best (1995); Captain My Captain (1996)
+L7 | US | f | Bricks Are Heavy (1992); Smell the Magic (1990)
+
+## Grunge | 1988-1996 | Le son de Seattle : distorsion boueuse, mélancolie, héritage punk et Sabbath.
+Nirvana | US | | Nevermind (1991); In Utero (1993); MTV Unplugged in New York (1994, live) > Pixies, Melvins, Hole
+Pearl Jam | US | | Ten (1991); Vs. (1993); Vitalogy (1994)
+Soundgarden | US | | Superunknown (1994); Badmotorfinger (1991)
+Alice in Chains | US | | Dirt (1992); Facelift (1990); Jar of Flies (1994, EP)
+Mudhoney | US | | Superfuzz Bigmuff (1988, EP); Every Good Boy Deserves Fudge (1991)
+Screaming Trees | US | | Sweet Oblivion (1992); Dust (1996)
+Stone Temple Pilots | US | | Core (1992); Purple (1994)
+@Hole
+@L7
+
+## Britpop | 1993-1998 | Le rock anglais fier de ses racines sixties, Blur contre Oasis.
+Oasis | GB | | (What's the Story) Morning Glory? (1995); Definitely Maybe (1994); Be Here Now (1997)
+Blur | GB | | Parklife (1994); Blur (1997); Modern Life Is Rubbish (1993)
+Pulp | GB | | Different Class (1995); His 'n' Hers (1994); This Is Hardcore (1998)
+Suede | GB | | Suede (1993); Dog Man Star (1994); Coming Up (1996)
+Elastica | GB | fx | Elastica (1995)
+Supergrass | GB | | I Should Coco (1995); In It for the Money (1997)
+The Verve | GB | | Urban Hymns (1997); A Northern Soul (1995)
+Sleeper | GB | fx | Smart (1995); The It Girl (1996)
+Echobelly | GB | fx | Everyone's Got One (1994); On (1995)
+Manic Street Preachers | GB | | The Holy Bible (1994); Everything Must Go (1996)
+
+## Madchester & baggy | 1988-1992 | Guitares indie et rythmiques house, Haçienda et ecstasy.
+The Stone Roses | GB | | The Stone Roses (1989); Second Coming (1994)
+Happy Mondays | GB | | Pills 'n' Thrills and Bellyaches (1990); Bummed (1988)
+Primal Scream | GB | | Screamadelica (1991); XTRMNTR (2000); Vanishing Point (1997)
+The Charlatans | GB | | Some Friendly (1990); Tellin' Stories (1997)
+Inspiral Carpets | GB | | Life (1990)
+New Order | GB | | Power, Corruption & Lies (1983); Technique (1989); Low-Life (1985) > Joy Division, Depeche Mode, Pet Shop Boys
+James | GB | | Laid (1993); Gold Mother (1990)
+
+## Jangle pop & indie pop | 1980-2000 | Guitares claires, mélancolie lettrée, C86 et Sarah Records.
+The Smiths | GB | | The Queen Is Dead (1986); The Smiths (1984); Meat Is Murder (1985) > Morrissey, The Cure, Belle and Sebastian
+Orange Juice | GB | | You Can't Hide Your Love Forever (1982); Rip It Up (1982)
+Aztec Camera | GB | | High Land, Hard Rain (1983)
+The Go-Betweens | AU | | 16 Lovers Lane (1988); Liberty Belle and the Black Diamond Express (1986)
+Felt | GB | | Forever Breathes the Lonely Word (1986); Ignite the Seven Cannons (1985)
+Belle and Sebastian | GB | | If You're Feeling Sinister (1996); The Boy with the Arab Strap (1998); Tigermilk (1996)
+The Sundays | GB | fx | Reading, Writing and Arithmetic (1990); Static & Silence (1997)
+Camera Obscura | GB | fx | Let's Get Out of This Country (2006); My Maudlin Career (2009)
+Heavenly | GB | fx | Le Jardin de Heavenly (1992)
+Morrissey | GB | | Viva Hate (1988); Vauxhall and I (1994); Your Arsenal (1992)
+
+## Shoegaze | 1988-1995 | Murs de guitares saturées et voix noyées, les yeux rivés sur les pédales d'effets.
+My Bloody Valentine | IE | fx | Loveless (1991); Isn't Anything (1988); m b v (2013)
+Slowdive | GB | fx | Souvlaki (1993); Just for a Day (1991); Slowdive (2017)
+Ride | GB | | Nowhere (1990); Going Blank Again (1992)
+Lush | GB | f | Spooky (1992); Split (1994); Gala (1990, compil)
+The Jesus and Mary Chain | GB | | Psychocandy (1985); Darklands (1987)
+Chapterhouse | GB | | Whirlpool (1991)
+Swervedriver | GB | | Mezcal Head (1993); Raise (1991)
+Pale Saints | GB | | The Comforts of Madness (1990)
+Catherine Wheel | GB | | Ferment (1992); Chrome (1993)
+Alvvays | CA | fx | Antisocialites (2017); Blue Rev (2022); Alvvays (2014)
+Hum | US | | You'd Prefer an Astronaut (1995)
+
+## Dream pop | 1983-2015 | Pop éthérée, réverbération infinie, voix célestes.
+Cocteau Twins | GB | fx | Heaven or Las Vegas (1990); Treasure (1984); Victorialand (1986)
+Beach House | US | fx | Teen Dream (2010); Bloom (2012); Depression Cherry (2015)
+Mazzy Star | US | fx | So Tonight That I Might See (1993); She Hangs Brightly (1990)
+Galaxie 500 | US | | On Fire (1989); Today (1988)
+This Mortal Coil | GB | fx | It'll End in Tears (1984); Filigree & Shadow (1986)
+Julee Cruise | US | f | Floating into the Night (1989)
+Cigarettes After Sex | US | | Cigarettes After Sex (2017)
+Wild Nothing | US | | Gemini (2010); Nocturne (2012)
+
+## Slowcore & sadcore | 1990-2002 | Tempos lents, dépouillement, tristesse magnifique.
+Low | US | fx | I Could Live in Hope (1994); Things We Lost in the Fire (2001); Double Negative (2018)
+Red House Painters | US | | Red House Painters (1993); Down Colorful Hill (1992)
+Codeine | US | | Frigid Stars LP (1990); The White Birch (1994)
+Duster | US | | Stratosphere (1998)
+Bedhead | US | | WhatFunMusicWas (1994); Transaction de novo (1998)
+Cat Power | US | f | Moon Pix (1998); The Greatest (2006); You Are Free (2003)
+Sun Kil Moon | US | | Ghosts of the Great Highway (2003); Benji (2014)
+Grouper | US | f | Dragging a Dead Deer Up a Hill (2008); Ruins (2014); Shade (2021)
+
+## Noise rock | 1983-2000 | Rock agressif et dissonant : feedback, rythmiques martelées.
+Big Black | US | | Songs About Fucking (1987); Atomizer (1986)
+The Jesus Lizard | US | | Goat (1991); Liar (1992)
+Butthole Surfers | US | | Locust Abortion Technician (1987)
+Shellac | US | | At Action Park (1994); 1000 Hurts (2000)
+Lightning Bolt | US | | Wonderful Rainbow (2003); Hypermagic Mountain (2005)
+Melt-Banana | JP | fx | Fetch (2013); Cell-Scape (2003)
+@Sonic Youth
+@Swans
+
+## Lo-fi & indie rock 90s | 1989-1999 | Enregistrements maison, slacker attitude, mélodies tordues.
+Pavement | US | | Slanted and Enchanted (1992); Crooked Rain, Crooked Rain (1994); Wowee Zowee (1995)
+Guided by Voices | US | | Bee Thousand (1994); Alien Lanes (1995)
+Sebadoh | US | | Bakesale (1994); III (1991)
+Neutral Milk Hotel | US | | In the Aeroplane Over the Sea (1998); On Avery Island (1996)
+Built to Spill | US | | Perfect from Now On (1997); Keep It Like a Secret (1999); There's Nothing Wrong with Love (1994)
+Silver Jews | US | | American Water (1998); Starlite Walker (1994)
+Yo La Tengo | US | fx | I Can Hear the Heart Beating as One (1997); And Then Nothing Turned Itself Inside-Out (2000); Painful (1993)
+Modest Mouse | US | | The Moon & Antarctica (2000); The Lonesome Crowded West (1997); Good News for People Who Love Bad News (2004)
+Stereolab | GB | fx | Emperor Tomato Ketchup (1996); Dots and Loops (1997); Transient Random-Noise Bursts with Announcements (1993)
+Bettie Serveert | NL | fx | Palomine (1992)
+
+## Indie rock 2000s | 2000-2012 | L'âge d'or de Pitchfork : fanfares, choeurs et lyrisme.
+Arcade Fire | CA | fx | Funeral (2004); Neon Bible (2007); The Suburbs (2010)
+The National | US | | Boxer (2007); High Violet (2010); Alligator (2005)
+Wilco | US | | Yankee Hotel Foxtrot (2002); A Ghost Is Born (2004); Being There (1996)
+Spoon | US | | Kill the Moonlight (2002); Ga Ga Ga Ga Ga (2007); Gimme Fiction (2005)
+TV on the Radio | US | | Return to Cookie Mountain (2006); Dear Science (2008)
+Broken Social Scene | CA | fx | You Forgot It in People (2002); Broken Social Scene (2005)
+Death Cab for Cutie | US | | Transatlanticism (2003); Plans (2005)
+The Shins | US | | Oh, Inverted World (2001); Chutes Too Narrow (2003)
+Vampire Weekend | US | | Vampire Weekend (2008); Modern Vampires of the City (2013); Contra (2010)
+The New Pornographers | CA | fx | Mass Romantic (2000); Twin Cinema (2005)
+Feist | CA | f | The Reminder (2007); Let It Die (2004); Metals (2011)
+
+## Indie rock contemporain | 2013-2025 | La génération des autrices-compositrices qui domine le rock indé actuel.
+Big Thief | US | fx | Capacity (2017); U.F.O.F. (2019); Dragon New Warm Mountain I Believe in You (2022)
+Mitski | US | f | Be the Cowboy (2018); Puberty 2 (2016); The Land Is Inhospitable and So Are We (2023)
+Phoebe Bridgers | US | f | Punisher (2020); Stranger in the Alps (2017)
+boygenius | US | f | The Record (2023); boygenius (2018, EP)
+Japanese Breakfast | US | f | Jubilee (2021); Soft Sounds from Another Planet (2017); Psychopomp (2016)
+Snail Mail | US | f | Lush (2018); Valentine (2021)
+Waxahatchee | US | f | Saint Cloud (2020); Out in the Storm (2017); Tigers Blood (2024)
+Courtney Barnett | AU | f | Sometimes I Sit and Think, and Sometimes I Just Sit (2015); Tell Me How You Really Feel (2018)
+Soccer Mommy | US | f | Clean (2018); Color Theory (2020)
+Angel Olsen | US | f | Burn Your Fire for No Witness (2014); My Woman (2016); All Mirrors (2019)
+Sharon Van Etten | US | f | Are We There (2014); Remind Me Tomorrow (2019); Tramp (2012)
+St. Vincent | US | f | Strange Mercy (2011); St. Vincent (2014); Masseduction (2017)
+Julien Baker | US | f | Sprained Ankle (2015); Turn Out the Lights (2017)
+Wednesday | US | fx | Rat Saw God (2023)
+
+## Neo-psychédélisme | 1987-2025 | Le psychédélisme réinventé : space rock, fuzz, synthés planants.
+Tame Impala | AU | | Currents (2015); Lonerism (2012); Innerspeaker (2010)
+The Flaming Lips | US | | The Soft Bulletin (1999); Yoshimi Battles the Pink Robots (2002)
+Spacemen 3 | GB | | Playing with Fire (1989); The Perfect Prescription (1987)
+Spiritualized | GB | | Ladies and Gentlemen We Are Floating in Space (1997); Pure Phase (1995)
+Mercury Rev | US | | Deserter's Songs (1998)
+The Brian Jonestown Massacre | US | | Take It from the Man! (1996); Their Satanic Majesties' Second Request (1996)
+King Gizzard & the Lizard Wizard | AU | | Nonagon Infinity (2016); Flying Microtonal Banana (2017); I'm in Your Mind Fuzz (2014)
+Khruangbin | US | fx | Con Todo el Mundo (2018); The Universe Smiles Upon You (2015)
+Unknown Mortal Orchestra | NZ | | Multi-Love (2015); II (2013)
+Temples | GB | | Sun Structures (2014)
+Melody's Echo Chamber | FR | f | Melody's Echo Chamber (2012); Bon voyage (2018)
+
+## Stoner rock & desert rock | 1990-2005 | Riffs fuzz pachydermiques, désert californien, groove psychédélique.
+Kyuss | US | | Blues for the Red Sun (1992); Welcome to Sky Valley (1994)
+Queens of the Stone Age | US | | Songs for the Deaf (2002); Rated R (2000); ...Like Clockwork (2013)
+Fu Manchu | US | | The Action Is Go (1997); In Search Of... (1996)
+Monster Magnet | US | | Dopes to Infinity (1995); Spine of God (1991)
+Clutch | US | | Blast Tyrant (2004); Clutch (1995)
+Acid King | US | fx | Busse Woods (1999)
+Truckfighters | SE | | Gravity X (2005)
+@Sleep
+
+## Emo (midwest & 90s) | 1985-2002 | Post-hardcore émotif, guitares en arpèges, cris et confessions.
+Rites of Spring | US | | Rites of Spring (1985)
+Sunny Day Real Estate | US | | Diary (1994); LP2 (1995)
+American Football | US | | American Football (1999)
+Cap'n Jazz | US | | Analphabetapolothology (1998, compil)
+The Promise Ring | US | | Nothing Feels Good (1997)
+Mineral | US | | The Power of Failing (1997); EndSerenading (1998)
+Jawbreaker | US | | 24 Hour Revenge Therapy (1994); Dear You (1995)
+The Get Up Kids | US | | Something to Write Home About (1999)
+
+## Post-hardcore | 1985-2005 | Hardcore déconstruit : dynamiques, dissonances, engagement.
+Fugazi | US | | Repeater (1990); 13 Songs (1989, compil); In on the Kill Taker (1993)
+At the Drive-In | US | | Relationship of Command (2000); In/Casino/Out (1998)
+Refused | SE | | The Shape of Punk to Come (1998)
+Drive Like Jehu | US | | Yank Crime (1994)
+Quicksand | US | | Slip (1993)
+Glassjaw | US | | Worship and Tribute (2002)
+Thursday | US | | Full Collapse (2001)
+
+## Post-rock | 1991-2010 | Instruments rock au service de textures, crescendos et ambiances, souvent sans chant.
+Talk Talk | GB | | Spirit of Eden (1988); Laughing Stock (1991); The Colour of Spring (1986)
+Slint | US | | Spiderland (1991)
+Tortoise | US | | Millions Now Living Will Never Die (1996); TNT (1998)
+Mogwai | GB | | Young Team (1997); Come On Die Young (1999); Happy Songs for Happy People (2003)
+Godspeed You! Black Emperor | CA | | Lift Your Skinny Fists Like Antennas to Heaven (2000); F♯ A♯ ∞ (1997)
+Explosions in the Sky | US | | The Earth Is Not a Cold Dead Place (2003); All of a Sudden I Miss Everyone (2007)
+Sigur Rós | IS | | Ágætis byrjun (1999); ( ) (2002); Takk... (2005)
+Do Make Say Think | CA | | & Yet & Yet (2002); Winter Hymn Country Hymn Secret Hymn (2003)
+Mono | JP | | Hymn to the Immortal Wind (2009); You Are There (2006)
+
+## Math rock | 1990-2015 | Signatures rythmiques complexes, guitares en tapping, précision chirurgicale.
+Don Caballero | US | | What Burns Never Returns (1998); Don Caballero 2 (1995)
+Battles | US | | Mirrored (2007); Gloss Drop (2011)
+Hella | US | | Hold Your Horse Is (2002)
+toe | JP | | The Book About My Idle Plot on a Vague Anxiety (2005); For Long Tomorrow (2009)
+Polvo | US | | Exploded Drawing (1996); Today's Active Lifestyles (1993)
+Tera Melos | US | | Patagonian Rats (2010); X'ed Out (2013)
+Covet | US | fx | Effloresce (2018); Technicolor (2020)

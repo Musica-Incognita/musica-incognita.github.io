@@ -1,0 +1,246 @@
+#!/usr/bin/env python3
+"""Construit data/db.json et index.html à partir des fichiers seeds + caches d'enrichissement.
+
+Usage : python3 scripts/build.py [--check]
+"""
+import json, re, sys, unicodedata
+from pathlib import Path
+from collections import defaultdict
+
+ROOT = Path(__file__).resolve().parent.parent
+SEEDS = ROOT / "data" / "seeds"
+CACHE = ROOT / "data" / "cache"
+OVERRIDES = ROOT / "data" / "overrides.json"
+
+COUNTRIES = {
+ "US":"États-Unis","GB":"Royaume-Uni","FR":"France","DE":"Allemagne","JP":"Japon","CA":"Canada","BR":"Brésil",
+ "JM":"Jamaïque","SE":"Suède","IT":"Italie","ZA":"Afrique du Sud","NL":"Pays-Bas","NG":"Nigeria","AR":"Argentine",
+ "BE":"Belgique","NO":"Norvège","ML":"Mali","KR":"Corée du Sud","IN":"Inde","CU":"Cuba","CO":"Colombie","AU":"Australie",
+ "PR":"Porto Rico","ES":"Espagne","CD":"RD Congo","TR":"Turquie","ET":"Éthiopie","DZ":"Algérie","SN":"Sénégal",
+ "MX":"Mexique","GH":"Ghana","TT":"Trinité-et-Tobago","CL":"Chili","IE":"Irlande","IS":"Islande","HK":"Hong Kong",
+ "FI":"Finlande","RU":"Russie","PK":"Pakistan","PE":"Pérou","NZ":"Nouvelle-Zélande","NE":"Niger","IL":"Israël",
+ "DK":"Danemark","TW":"Taïwan","LB":"Liban","IR":"Iran","HT":"Haïti","EG":"Égypte","CH":"Suisse","AT":"Autriche",
+ "VE":"Venezuela","UA":"Ukraine","SY":"Syrie","PL":"Pologne","PA":"Panama","MA":"Maroc","GN":"Guinée",
+ "EH":"Sahara occidental","CN":"Chine","CI":"Côte d'Ivoire","ZM":"Zambie","UY":"Uruguay","TN":"Tunisie",
+ "SZ":"Eswatini","SL":"Sierra Leone","SI":"Slovénie","GR":"Grèce","GM":"Gambie","EE":"Estonie","BY":"Biélorussie",
+ "BB":"Barbade","AM":"Arménie","CZ":"Tchéquie","PT":"Portugal","HU":"Hongrie","MZ":"Mozambique","KE":"Kenya",
+ "CM":"Cameroun","CV":"Cap-Vert","AO":"Angola","BJ":"Bénin","MG":"Madagascar","XW":"International","CR":"Costa Rica",
+}
+
+ALBUM_RE = re.compile(r"^(.*\S)\s*\((\d{4})(?:,\s*([^)]+))?\)\s*$")
+KINDS = {"compil":"compil","live":"live","ep":"EP","EP":"EP","single":"single","bo":"BO","BO":"BO"}
+
+
+def slug(s):
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    s = re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+    return s or "x"
+
+
+def norm(s):
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    s = s.replace("&", "and")
+    return re.sub(r"[^a-z0-9]+", "", s)
+
+
+def parse_albums(txt, warn, who):
+    out = []
+    for part in [p.strip() for p in txt.split(";") if p.strip()]:
+        m = ALBUM_RE.match(part)
+        if not m:
+            warn(f"album illisible pour {who}: {part!r}")
+            out.append({"t": part, "y": None})
+            continue
+        a = {"t": m.group(1), "y": int(m.group(2))}
+        if m.group(3):
+            a["k"] = KINDS.get(m.group(3).strip(), m.group(3).strip())
+        out.append(a)
+    return out
+
+
+def parse_seeds(warn):
+    families, subgenres, artists = [], [], {}
+    refs = []  # (sub_id, name)
+    fam = sub = None
+    order = 0
+    for f in sorted(SEEDS.glob("*.txt")):
+        for ln, raw in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+            line = raw.strip()
+            if not line or (line.startswith("#") and not line.startswith(("# FAMILY", "## "))):
+                continue
+            if line.startswith("# FAMILY"):
+                fam = {"id": slug(line[8:].strip()), "name": line[8:].strip(), "subs": []}
+                families.append(fam)
+                continue
+            if line.startswith("## "):
+                parts = [p.strip() for p in line[3:].split("|")]
+                name = parts[0]
+                sid = slug(name)
+                if any(s["id"] == sid for s in subgenres):
+                    sid = slug(fam["name"] + " " + name)
+                sub = {"id": sid, "name": name, "family": fam["id"],
+                       "era": parts[1] if len(parts) > 1 else "",
+                       "desc": parts[2] if len(parts) > 2 else "", "artists": []}
+                subgenres.append(sub)
+                fam["subs"].append(sid)
+                continue
+            if line.startswith("@"):
+                refs.append((sub, line[1:].strip(), f.name, ln))
+                continue
+            parts = [p.strip() for p in line.split("|")]
+            name = parts[0]
+            rest = "|".join(parts[3:]) if len(parts) > 3 else ""
+            if len(parts) < 4 or not rest.strip():
+                refs.append((sub, name, f.name, ln))  # ligne « nom seul » = référence
+                continue
+            sims = []
+            if " > " in rest:
+                head, tail = rest.rsplit(" > ", 1)
+                if not re.search(r"\(\d{4}", tail):
+                    rest = head
+                    sims = [s.strip() for s in tail.split(",") if s.strip()]
+            aid = slug(name)
+            if aid in artists:
+                warn(f"{f.name}:{ln} doublon « {name} » (déjà défini) -> traité comme référence")
+                refs.append((sub, name, f.name, ln))
+                continue
+            order += 1
+            artists[aid] = {
+                "id": aid, "name": name, "country": parts[1].upper(),
+                "g": parts[2].lower(), "albums": parse_albums(rest, warn, name),
+                "subs": [sub["id"]], "seedSims": sims, "order": order,
+            }
+            sub["artists"].append(aid)
+    byname = {norm(a["name"]): a["id"] for a in artists.values()}
+    for sub, name, fn, ln in refs:
+        aid = byname.get(norm(name))
+        if not aid:
+            warn(f"{fn}:{ln} référence inconnue « {name} »")
+            continue
+        if sub["id"] not in artists[aid]["subs"]:
+            artists[aid]["subs"].append(sub["id"])
+            sub["artists"].append(aid)
+    return families, subgenres, artists, byname
+
+
+def load_json(p, default):
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else default
+
+
+def main():
+    warnings = []
+    warn = warnings.append
+    families, subgenres, artists, byname = parse_seeds(warn)
+    mb = load_json(CACHE / "musicbrainz.json", {})
+    lb = load_json(CACHE / "listenbrainz.json", {})
+    canon = load_json(CACHE / "canon.json", {})
+    ov = load_json(OVERRIDES, {})
+
+    # --- Enrichissement MusicBrainz / ListenBrainz -------------------------------
+    for a in artists.values():
+        o = ov.get(a["id"], {})
+        m = mb.get(a["id"]) or {}
+        if m.get("mbid"):
+            a["mbid"] = m["mbid"]
+            if m.get("begin"): a["begin"] = m["begin"]
+            if m.get("type"): a["type"] = m["type"]
+            # contrôle croisé genre (personnes uniquement)
+            if m.get("gender") == "Female" and a["g"] == "":
+                warn(f"MB indique une femme pour « {a['name']} » (marquée non-f)")
+            if m.get("gender") == "Male" and a["g"] in ("f",):
+                warn(f"MB indique un homme pour « {a['name']} » (marquée f)")
+            for alb in a["albums"]:
+                hit = (m.get("albums") or {}).get(alb["t"])
+                if hit:
+                    alb["v"] = 1
+                    if hit.get("y") and alb.get("y") and abs(hit["y"] - alb["y"]) >= 1 and not alb.get("k"):
+                        warn(f"année différente pour {a['name']} – {alb['t']}: seed {alb['y']} / MB {hit['y']}")
+                    if hit.get("id"): alb["mb"] = hit["id"]
+        L = lb.get(a.get("mbid", ""), {})
+        if L.get("listeners") is not None:
+            a["pop"] = L["listeners"]
+        a["lbSims"] = [x for x in L.get("similar", [])]
+        if o.get("country"): a["country"] = o["country"]
+        if "g" in o: a["g"] = o["g"]
+
+    # albums canoniques (classements)
+    for a in artists.values():
+        for alb in a["albums"]:
+            key = norm(a["name"]) + "|" + norm(alb["t"])
+            if key in canon:
+                alb["c"] = canon[key]
+
+    # --- Similarités ----------------------------------------------------------------
+    mbid2id = {a["mbid"]: a["id"] for a in artists.values() if a.get("mbid")}
+    edges = defaultdict(lambda: defaultdict(float))
+    reasons = defaultdict(lambda: defaultdict(set))
+
+    def link(x, y, w, why):
+        if x == y: return
+        edges[x][y] += w; edges[y][x] += w
+        reasons[x][y].add(why); reasons[y][x].add(why)
+
+    for a in artists.values():
+        for s in a["seedSims"]:
+            b = byname.get(norm(s))
+            if b: link(a["id"], b, 5, "e")
+            else: warn(f"proche inconnu « {s} » pour {a['name']}")
+        for rank, smbid in enumerate(a["lbSims"]):
+            b = mbid2id.get(smbid)
+            if b: link(a["id"], b, 4 - min(rank, 30) / 10, "l")
+    for s in subgenres:
+        ids = s["artists"]
+        for i, x in enumerate(ids):
+            for y in ids[i + 1:]:
+                link(x, y, 1, "s")
+
+    def popkey(aid):
+        a = artists[aid]
+        return (-(a.get("pop") or 0), a["order"])
+
+    for a in artists.values():
+        nb = edges[a["id"]]
+        ranked = sorted(nb, key=lambda b: (-nb[b], popkey(b)))
+        # on privilégie les liens éditoriaux / d'écoute, puis la scène
+        a["sim"] = [[b, "".join(sorted(reasons[a["id"]][b]))] for b in ranked[:10]]
+
+    # tri des artistes d'un sous-genre : popularité (ListenBrainz) puis ordre éditorial
+    for s in subgenres:
+        s["artists"].sort(key=popkey)
+
+    # --- Sortie -------------------------------------------------------------------
+    out_artists = []
+    for a in sorted(artists.values(), key=lambda a: a["order"]):
+        d = {k: a[k] for k in ("id", "name", "country", "g", "albums", "subs", "sim")}
+        for k in ("pop", "begin", "type", "mbid"):
+            if a.get(k) is not None: d[k] = a[k]
+        out_artists.append(d)
+    used = sorted({a["country"] for a in artists.values()})
+    for c in used:
+        if c not in COUNTRIES: warn(f"pays sans nom: {c}")
+    db = {
+        "families": families, "subgenres": subgenres, "artists": out_artists,
+        "countries": {c: COUNTRIES.get(c, c) for c in used},
+        "stats": {
+            "artists": len(artists), "subgenres": len(subgenres), "families": len(families),
+            "albums": sum(len(a["albums"]) for a in artists.values()),
+            "women": sum(1 for a in artists.values() if a["g"] in ("f", "fx")),
+            "countries": len(used),
+            "mb": sum(1 for a in artists.values() if a.get("mbid")),
+            "verifiedAlbums": sum(1 for a in artists.values() for x in a["albums"] if x.get("v")),
+        },
+    }
+    (ROOT / "data" / "db.json").write_text(json.dumps(db, ensure_ascii=False, indent=0), encoding="utf-8")
+    tpl = (ROOT / "src" / "template.html").read_text(encoding="utf-8")
+    payload = json.dumps(db, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    (ROOT / "index.html").write_text(tpl.replace("/*__DB__*/null", payload), encoding="utf-8")
+    (ROOT / "data" / "build-warnings.txt").write_text("\n".join(warnings) + "\n", encoding="utf-8")
+    st = db["stats"]
+    print(f"{st['artists']} artistes, {st['albums']} albums, {st['subgenres']} sous-genres, "
+          f"{st['families']} familles, {st['countries']} pays, {st['women']} artistes femmes/groupes menés par des femmes")
+    print(f"MusicBrainz: {st['mb']} artistes identifiés, {st['verifiedAlbums']} albums vérifiés")
+    print(f"{len(warnings)} avertissements -> data/build-warnings.txt")
+
+
+if __name__ == "__main__":
+    main()
