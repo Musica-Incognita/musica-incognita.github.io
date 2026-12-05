@@ -31,7 +31,7 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
 ## Interface
 
 - JS vanilla, routage par hash : `#/`, `#/f/<famille>`, `#/g/<sous-genre>`, `#/a/<artiste>`, `#/classements`.
-  Filtres dans la query string (`country`, `sex`, `dec`, `canon`).
+  Filtres dans la query string (`country`, `sex`, `dec`, `sty` = sous-genres, `canon`).
 - Une teinte par famille (`HUE`, oklch) reprise sur ses pages ; mode sombre via `light-dark()`.
 - Icônes de composition en SVG (`ICO`), pas en caractères Unicode (alignement).
 - Bilingue : tout texte d'interface passe par `T('français', 'English')` ; les textes fixes du HTML portent

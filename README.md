@@ -15,10 +15,10 @@ Ouvrir `index.html` dans un navigateur. Aucun serveur n'est nécessaire : les do
 Les polices (Archivo, Inter) viennent de Google Fonts ; hors ligne, la page s'affiche avec les polices du système.
 
 - **Filtres** : pays, composition (♀ féminin, ♀♂ mixte, ♂ masculin, ⚲ non binaire), album classé ★, décennie de
-  l'album. Ils s'appliquent à la page affichée. Plusieurs valeurs d'un même filtre se combinent en OU (France ou Japon),
+  l'album, styles (familles et sous-genres à cocher ; cocher une famille coche tous ses sous-genres). Ils s'appliquent à la page affichée. Plusieurs valeurs d'un même filtre se combinent en OU (France ou Japon),
   les différents filtres en ET. Les filtres sont conservés dans l'URL.
-- **Navigation** : les familles de l'accueil et les liens de chaque page ; le classement agrégé est accessible depuis
-  l'en-tête. Cliquer sur « Musica Incognita » revient à l'accueil et efface les filtres. Sur ordinateur, le bouton
+- **Navigation** : la liste des styles de la colonne de gauche (les noms mènent aux pages, les cases filtrent), les
+  familles de l'accueil et les liens de chaque page ; le classement agrégé est accessible depuis l'en-tête. Cliquer sur « Musica Incognita » revient à l'accueil et efface les filtres. Sur ordinateur, le bouton
   menu (☰) replie ou affiche la colonne des filtres ; sur mobile, les filtres s'ouvrent en tiroir.
 - **Recherche** (touche `/`) : artistes, albums, sous-genres.
 - **Au hasard** : un artiste tiré au sort dans toute la base ; les filtres sont réinitialisés.
