@@ -17,7 +17,7 @@ import build  # noqa: E402
 ROOT = build.ROOT
 RAW = ROOT / "data" / "cache" / "raw" / "canon"
 RAW.mkdir(parents=True, exist_ok=True)
-UA = "Mozilla/5.0 (X11; Linux x86_64) NewMusicFinder/0.1"
+UA = "Mozilla/5.0 (X11; Linux x86_64) WikiZic/0.1"
 norm = build.norm
 
 
