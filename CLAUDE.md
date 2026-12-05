@@ -1,0 +1,50 @@
+# CLAUDE.md
+
+Site statique de découverte musicale (français). Voir README.md pour l'usage et le format des données.
+
+## Pipeline
+
+- `src/template.html` est le seul fichier d'interface à modifier. `index.html` est généré par `python3 scripts/build.py`
+  (base JSON injectée à la place de `/*__DB__*/null`) : ne jamais l'éditer à la main, toujours reconstruire.
+- `scripts/build.py` : lit `data/seeds/*.txt`, les caches MusicBrainz/ListenBrainz et `data/cache/charts.json`,
+  rattache les albums classés aux fiches, calcule le classement agrégé, limite les albums (`MAX_ALBUMS`), écrit
+  `data/db.json` et `index.html`. Rapide (environ 1 s), sans réseau.
+- `scripts/canon.py` : télécharge et analyse les classements (cache dans `data/cache/raw/canon/`, hors git), écrit
+  `data/cache/charts.json`. Pour ajouter une liste : un analyseur qui renvoie `{rang: (artiste, album, année)}`,
+  l'entrée dans `lists` de `main()`, puis l'identifiant dans `CHART_LISTS` (et `CHART_WEIGHT` si liste de genre ou
+  de ventes) de `build.py`.
+- `scripts/enrich.py` : MusicBrainz (lent : limite de débit, beaucoup de 503 ; `MB_GAP`, `MB_SCOPE`). Étapes :
+  `mb mbrg export` (+ `lbtop lbpop lbsim` si `LISTENBRAINZ_TOKEN`). Le lancer en tâche de fond ; il est incrémental.
+  Par choix de l'utilisateur, la vérification des discographies est limitée aux scènes de niche (`RISKY_SUBS`) :
+  ne pas utiliser `MB_SCOPE=tout` sans le lui demander.
+
+## Conventions de données
+
+- Composition (`g`) : `f`, `fx`, `nb`, vide. `nb` seulement sur déclaration publique claire de l'artiste ; dans le
+  doute, ne rien changer et le signaler.
+- Artistes ajoutés depuis les classements : `data/seeds/12_classements.txt`, `13_classements_metal_hiphop.txt`
+  (albums `* solo` / `* groupe`). Rangés dans des sous-genres existants si possible.
+- Noms d'artistes des classements différents de la base : `CHART_ARTIST_ALIASES` dans `build.py`.
+- Années absentes des sources : `data/chart-years.json` (clé `Artiste|Titre`).
+- Après une reconstruction, vérifier `data/charts-artistes-absents.tsv` (doit rester vide hors compilations).
+
+## Interface
+
+- JS vanilla, routage par hash : `#/`, `#/f/<famille>`, `#/g/<sous-genre>`, `#/a/<artiste>`, `#/classements`.
+  Filtres dans la query string (`country`, `sex`, `dec`, `canon`).
+- Une teinte par famille (`HUE`, oklch) reprise sur ses pages ; mode sombre via `light-dark()`.
+- Icônes de composition en SVG (`ICO`), pas en caractères Unicode (alignement).
+- Vérifier visuellement avec Chromium headless :
+  `chromium --headless=new --disable-gpu --no-sandbox --hide-scrollbars --virtual-time-budget=4000 --window-size=1400,900 --screenshot=out.png "file://$PWD/index.html#/a/the-beatles"`
+  (largeur 400 pour le mobile, `--force-dark-mode` pour le thème sombre).
+
+## Publication
+
+- Publication sur claude.ai : artefact dont le slug est dans `.artifact.json`. Il est public : republier avec
+  `shared_live: "public"` et `artifact_title: "Musica Incognita"`, en partant de la version en ligne.
+- GitHub Pages : servir la racine de `main` ; `index.html` doit être committé à jour.
+
+## Préférences de l'utilisateur
+
+- Interface et textes en français. Pas de notes ni d'explication de calcul sur la page du classement agrégé.
+- Commits en français, un par changement, après reconstruction.

@@ -1,80 +1,119 @@
 # Musica Incognita
 
-Une page web locale, unique et minimale, pour **explorer la musique par scènes** : pour chaque sous-genre précis
-(jungle, neurofunk, dub, city pop, spiritual jazz, coldwave…), les artistes incontournables ; pour chaque artiste,
-**3 albums par lesquels commencer** et des **liens vers des artistes proches**.
+Un site statique pour **découvrir des styles musicaux** : pour chaque sous-genre précis (jungle, city pop, éthio-jazz,
+coldwave, blackgaze…), les artistes incontournables ; pour chaque artiste, **les albums par lesquels commencer** et des
+**liens vers des artistes et des scènes voisines**.
 
-Ce n'est ni un lecteur, ni un catalogue exhaustif, ni un agrégateur de liens : juste une base à parcourir.
+Ce n'est ni un lecteur ni un catalogue exhaustif : une base à parcourir, avec pour chaque album un lien de recherche
+Spotify et Tidal.
+
+Environ 3 000 artistes, 250 sous-genres répartis en 18 familles, 78 pays.
 
 ## Utilisation
 
-Ouvrir `index.html` dans un navigateur (double-clic). Aucun serveur, aucune connexion requise : les données sont
-intégrées dans la page.
+Ouvrir `index.html` dans un navigateur. Aucun serveur n'est nécessaire : les données sont intégrées dans la page.
+Les polices (Archivo, Inter) viennent de Google Fonts ; hors ligne, la page s'affiche avec les polices du système.
 
-- **Filtres** (pays, composition ♀ féminin / ♀♂ mixte / ♂ masculin / ⚲ non binaire — cumulables en OU —, avec un album classé ★, décennie de l'album) : ils s'appliquent à la page
-  affichée — tableaux d'une famille ou d'un sous-genre, artistes proches d'une fiche, liste filtrée sur l'accueil.
-  Pays et décennies : liste déroulante avec recherche, sélection multiple ; plusieurs valeurs d'un même filtre se
-  combinent en OU (France ou Japon), les différents filtres en ET. La décennie porte sur les albums conseillés
-  (combinée avec ★, il faut un album classé sorti dans l'une des décennies). Les filtres sont conservés dans l'URL.
-- **Navigation** : le sommaire à gauche (familles → sous-genres) et les liens de chaque page ; cliquer sur « Musica Incognita » revient à l’accueil et efface les filtres.
+- **Filtres** : pays, composition (♀ féminin, ♀♂ mixte, ♂ masculin, ⚲ non binaire), album classé ★, décennie de
+  l'album. Ils s'appliquent à la page affichée. Plusieurs valeurs d'un même filtre se combinent en OU (France ou Japon),
+  les différents filtres en ET. Les filtres sont conservés dans l'URL.
+- **Navigation** : le sommaire à gauche (familles puis sous-genres) et les liens de chaque page. Cliquer sur
+  « Musica Incognita » revient à l'accueil et efface les filtres.
 - **Recherche** (touche `/`) : artistes, albums, sous-genres.
-- **Au hasard** : un artiste tiré au sort dans toute la base (les filtres sont ignorés).
-- **Classement agrégé** (`#/classements`) : albums des 17 classements (Rolling Stone, Pitchfork, NME, Paste, Apple Music, Metal Hammer),
-  classés par moyenne de leurs points (1er = 1 point). Les classements consacrés à un genre (Rolling Stone Metal et Hip-hop,
-  Metal Hammer) pèsent moitié moins (`CHART_WEIGHT`) : une position y vaut le double de points et la présence n'y compte
-  que pour 0,5. Il faut un poids total d'au moins 2 (par ex. deux classements généralistes, ou un généraliste et deux de genre).
-  À moyenne égale, le plus grand poids passe devant, puis les meilleures positions ; égalité parfaite = ex æquo. Les filtres s'y appliquent (albums de la base seulement).
-- **Fiche artiste** : 3 albums conseillés (« Par où commencer », ★ = présent dans un classement), suivis
-  des autres albums classés de l'artiste : dans la limite de 5 albums par fiche (`MAX_ALBUMS`), les mieux classés étant gardés.
-  Les artistes absents de la sélection éditoriale mais présents dans un classement sont ajoutés
-  (`data/seeds/12_classements.txt`, albums `*` repris des classements) ; albums les plus écoutés selon ListenBrainz, artistes proches (lien éditorial ou auditeurs communs) et même scène.
+- **Au hasard** : un artiste tiré au sort dans toute la base (filtres ignorés).
+- **Fiche artiste** : jusqu'à 5 albums (`MAX_ALBUMS`). D'abord la sélection éditoriale, puis les albums cités par les
+  classements. Au-delà de 5, les mieux classés sont gardés ; un artiste qui a au moins 3 albums classés ne garde que
+  ceux-là. Suivent les artistes proches (lien éditorial ou auditeurs communs) et ceux de la même scène.
+- **Classement agrégé** (`#/classements`) : voir plus bas.
+
+## Publier sur GitHub Pages
+
+Le site est un unique fichier `index.html` à la racine, sans étape de build côté GitHub.
+
+1. Créer un dépôt sur GitHub et y pousser ce dossier (branche `main`).
+2. Dans *Settings > Pages*, choisir *Deploy from a branch*, branche `main`, dossier `/ (root)`.
+3. Le site est servi à `https://<utilisateur>.github.io/<dépôt>/`.
+
+Le fichier `.nojekyll` désactive le traitement Jekyll (inutile ici). Après chaque modification des données, relancer
+`python3 scripts/build.py` et committer le nouvel `index.html`.
+
+Les pages téléchargées pour lire les classements (`data/cache/raw/canon/`) sont exclues du dépôt : ce sont des copies
+de sites tiers. `scripts/canon.py` les télécharge de nouveau si besoin.
 
 ## Les données
 
 | Source | Rôle |
 |---|---|
-| Sélection éditoriale (`data/seeds/*.txt`) | Taxonomie des sous-genres, artistes incontournables, 3 albums d'entrée, liens transversaux, pays, présence de femmes (♀) |
-| [MusicBrainz](https://musicbrainz.org) | Identification de chaque artiste, vérification de l'existence et de l'année des albums, contrôle du pays et du genre |
-| [ListenBrainz](https://listenbrainz.org) | Popularité (nombre d'auditeurs) pour classer les artistes d'une scène, albums les plus écoutés, artistes similaires (sessions d'écoute) |
-| Rolling Stone *500 Greatest Albums* (2020/2023) | Badge « classique » (★) sur les albums + détection des grands noms manquants |
-| Pitchfork, meilleurs albums des années 60/70/80/90/2000/2010 | Idem |
-| NME 500 (2013), Paste 300 (2024), Apple Music 100 (2024), Rolling Stone 2000s (2011) et XXIe siècle (2025) | Idem ; ensemble, les 16 listes alimentent le classement agrégé |
-| Rolling Stone Metal 100 (2017) et Hip-hop 200 (2022) ; Metal Hammer : 100 meilleurs albums metal du XXIe siècle, 50 meilleurs des années 2010 (vote des lecteurs) | Idem ; artistes absents ajoutés dans `data/seeds/13_classements_metal_hiphop.txt` |
-| Wikipédia, *List of best-selling albums* (79 albums vendus à 20 millions d'exemplaires ou plus) | Badge « Meilleures ventes » sur les fiches ; poids 0 : hors classement critique agrégé |
-| [gueuleuses.com](https://gueuleuses.com/) (répertoire de chanteuses metal/punk au chant saturé) | Sélection de groupes reconnus ajoutés dans `data/seeds/14_gueuleuses_trans_ventes.txt` |
+| Sélection éditoriale (`data/seeds/*.txt`) | Sous-genres, artistes, albums d'entrée, liens entre artistes, pays, composition |
+| [MusicBrainz](https://musicbrainz.org) (CC0) | Identification des artistes, existence et année des albums, contrôle du pays et du genre, date « Actif depuis » |
+| [ListenBrainz](https://listenbrainz.org) | Popularité, albums les plus écoutés, artistes similaires (nécessite `LISTENBRAINZ_TOKEN`) |
+| Rolling Stone 500 (2020), 2000s (2011), XXIe siècle (2025) | Positions des albums : badges ★ et classement agrégé |
+| Pitchfork : années 60, 70, 80, 90, 2000, 2010 | Idem |
+| NME 500 (2013), Paste 300 (2024), Apple Music 100 (2024) | Idem |
+| Rolling Stone Metal 100 (2017) et Hip-hop 200 (2022) ; Metal Hammer : XXIe siècle (100) et années 2010 (50, vote des lecteurs) | Idem, avec un poids réduit (classements de genre) |
+| Wikipédia, *List of best-selling albums* | Badge « Meilleures ventes » ; hors classement agrégé |
+| [gueuleuses.com](https://gueuleuses.com/) | Groupes metal et punk à chanteuses au chant saturé (sélection des plus connus) |
+| Catégories Wikipédia, MusicBrainz | Artistes non binaires (code `nb`) |
 
-RateYourMusic n'a pas pu être utilisé : le site bloque tout accès automatisé (HTTP 403) et n'a pas d'API.
+Seuls l'artiste, le titre, l'année et la position sont repris des classements, avec la source citée sur chaque badge.
+RateYourMusic n'a pas pu être utilisé : le site bloque tout accès automatisé.
+
+### Classement agrégé
+
+Chaque position vaut des points (1er = 1 point) ; l'album le mieux placé a la moyenne la plus basse.
+Les classements consacrés à un genre (Rolling Stone Metal et Hip-hop, Metal Hammer) pèsent moitié moins
+(`CHART_WEIGHT` dans `scripts/build.py`) : une position y vaut le double de points, et la présence n'y compte que pour
+0,5. Il faut un poids total d'au moins 2 pour figurer au classement (par exemple deux classements généralistes). À
+moyenne égale, le plus grand poids passe devant, puis les meilleures positions ; égalité parfaite = ex æquo. La liste
+des meilleures ventes a un poids nul. Les filtres s'appliquent au classement.
 
 ### Format des seeds
 
 ```
 # FAMILY Drum & bass
 ## Jungle | 1992-1997 | Description courte du sous-genre.
-Goldie | GB | | Timeless (1995); Saturnz Return (1998); The Journey Man (2017) > Rufige Kru, A Guy Called Gerald
+Goldie | GB | | Timeless (1995); Saturnz Return (1998) > Rufige Kru, A Guy Called Gerald
 DJ Rap | GB | f | Learning Curve (1999)
+The Hold Steady | US | | * groupe
 @A Guy Called Gerald : Black Secret Technology
 ```
 
-- `Artiste | pays ISO | genre | albums > proches` ; genre : `f` = femme ou groupe féminin, `fx` = groupe mixte comptant
-  une femme parmi ses membres permanents et reconnus (quel que soit son rôle), `nb` = personne non binaire
-  (d'après MusicBrainz), vide = homme ou groupe exclusivement masculin. Le site affiche ♀, ♀♂, ⚲ ou ♂.
+- `Artiste | pays ISO | composition | albums > proches`.
+- Composition : `f` = femme ou groupe exclusivement féminin ; `fx` = groupe mixte comptant au moins une femme parmi
+  ses membres permanents ; `nb` = personne non binaire (déclaration publique de l'artiste) ; vide = homme ou groupe
+  exclusivement masculin. Une femme trans est codée `f`, un homme trans laissé vide.
 - Albums : `Titre (année)` ou `Titre (année, compil|live|EP|single|BO)`, dans l'ordre de recommandation.
-- `@Artiste` ajoute un artiste déjà défini à un autre sous-genre ; `@Artiste : Album` précise l'album à mettre en
-  avant dans ce sous-genre.
-- `data/overrides.json` (facultatif) permet de corriger pays/genre : `{"slug-artiste": {"country": "FR", "g": "f"}}`.
+  `* solo` ou `* groupe` : albums repris des classements (artistes ajoutés depuis un classement).
+- `## Nom` déjà défini dans la même famille : complète le sous-genre existant au lieu d'en créer un nouveau.
+- `@Artiste` ajoute un artiste déjà défini à un autre sous-genre ; `@Artiste : Album` précise l'album à y mettre en avant.
+- `data/overrides.json` (facultatif) corrige pays ou composition : `{"slug-artiste": {"country": "FR", "g": "f"}}`.
+- `data/chart-years.json` : années des albums classés que les sources ne donnent pas.
 
 ### Reconstruire
 
 ```sh
-python3 scripts/enrich.py      # interroge MusicBrainz/ListenBrainz (incrémental, cache dans data/cache/raw)
-                               # albums vérifiés seulement pour les scènes de niche (RISKY_SUBS) hors albums classés ;
-                               # MB_SCOPE=tout pour tout vérifier, MB_GAP=secondes entre requêtes (1.6 par défaut)
-python3 scripts/canon.py       # classements Rolling Stone / Pitchfork
+python3 scripts/enrich.py      # MusicBrainz / ListenBrainz (incrémental, cache dans data/cache/raw)
+                               # MB_SCOPE=tout pour vérifier toutes les discographies (sinon scènes de niche seulement)
+                               # MB_GAP=secondes entre requêtes (1.6 par défaut)
+python3 scripts/canon.py       # classements (télécharge les listes, écrit data/cache/charts.json)
 python3 scripts/build.py       # génère data/db.json et index.html
 ```
 
-Fichiers de contrôle produits : `data/verification-report.tsv` (albums introuvables, pays/genre divergents),
-`data/build-warnings.txt`, `data/canon-unmatched.tsv` (albums classés dont l'artiste ou l'album manque à la base). `canon.py` produit aussi
-`data/cache/charts.json` (toutes les entrées de classement), agrégé par `build.py`, qui rattache aussi chaque
-entrée à une fiche (variantes de noms et collaborations : `CHART_ARTIST_ALIASES` ; années manquantes : `data/chart-years.json` ;
-crédits non résolus : `data/charts-artistes-absents.tsv`, vide hors compilations).
+Python 3 seul, sans dépendance. Fichiers de contrôle :
+
+- `data/verification-report.tsv` : albums introuvables, pays ou genre divergents d'après MusicBrainz.
+- `data/build-warnings.txt` : années différentes de MusicBrainz, références inconnues.
+- `data/canon-unmatched.tsv` : entrées de classement absentes de la sélection éditoriale.
+- `data/charts-artistes-absents.tsv` : crédits de classement qu'aucune fiche n'accueille (vide hors compilations).
+
+## Structure
+
+```
+index.html              page générée (ne pas modifier à la main)
+src/template.html       gabarit HTML/CSS/JS ; la base y est injectée à la place de /*__DB__*/null
+scripts/build.py        seeds + caches -> data/db.json + index.html
+scripts/enrich.py       requêtes MusicBrainz / ListenBrainz
+scripts/canon.py        lecture des classements
+data/seeds/             sélection éditoriale
+data/cache/             réponses MusicBrainz/ListenBrainz et entrées de classement
+```

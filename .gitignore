@@ -1,3 +1,6 @@
 __pycache__/
 *.pyc
 /tmp/
+# copies de pages de sites tiers (classements) : retéléchargées par scripts/canon.py
+data/cache/raw/canon/
+.env
