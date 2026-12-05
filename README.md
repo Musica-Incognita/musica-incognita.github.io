@@ -25,7 +25,7 @@ intégrées dans la page.
   que pour 0,5. Il faut un poids total d'au moins 2 (par ex. deux classements généralistes, ou un généraliste et deux de genre).
   À moyenne égale, le plus grand poids passe devant, puis les meilleures positions ; égalité parfaite = ex æquo. Les filtres s'y appliquent (albums de la base seulement).
 - **Fiche artiste** : 3 albums conseillés (« Par où commencer », ★ = présent dans un classement), suivis
-  des autres albums classés de l'artiste : tout album cité par l’un des 17 classements figure sur la fiche de son artiste.
+  des autres albums classés de l'artiste : dans la limite de 5 albums par fiche (`MAX_ALBUMS`), les mieux classés étant gardés.
   Les artistes absents de la sélection éditoriale mais présents dans un classement sont ajoutés
   (`data/seeds/12_classements.txt`, albums `*` repris des classements) ; albums les plus écoutés selon ListenBrainz, artistes proches (lien éditorial ou auditeurs communs) et même scène.
 
