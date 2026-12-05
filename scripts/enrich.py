@@ -30,7 +30,7 @@ _stats = {"retry": 0}
 
 
 def get(url, kind="mb", data=None, tries=5):
-    gap = 1.25 if kind == "mb" else 0.34
+    gap = float(os.environ.get("MB_GAP", "1.6")) if kind == "mb" else 0.34
     for i in range(tries):
         wait = _last[kind] + gap - time.time()
         if wait > 0:
