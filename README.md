@@ -20,7 +20,7 @@ Les polices (Archivo, Inter) viennent de Google Fonts ; hors ligne, la page s'af
 - **Navigation** : le sommaire à gauche (familles puis sous-genres) et les liens de chaque page. Cliquer sur
   « Musica Incognita » revient à l'accueil et efface les filtres.
 - **Recherche** (touche `/`) : artistes, albums, sous-genres.
-- **Au hasard** : un artiste tiré au sort dans toute la base (filtres ignorés).
+- **Au hasard** : un artiste tiré au sort dans toute la base ; les filtres sont réinitialisés.
 - **Fiche artiste** : jusqu'à 5 albums (`MAX_ALBUMS`). D'abord la sélection éditoriale, puis les albums cités par les
   classements. Au-delà de 5, les mieux classés sont gardés ; un artiste qui a au moins 3 albums classés ne garde que
   ceux-là. Suivent les artistes proches (lien éditorial ou auditeurs communs) et ceux de la même scène.

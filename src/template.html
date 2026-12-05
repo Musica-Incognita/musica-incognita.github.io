@@ -578,7 +578,10 @@ document.querySelectorAll('#fSex input').forEach(i => i.addEventListener('change
 $('#brand').onclick = e => { e.preventDefault(); st.country = []; st.dec = []; st.sex = []; st.canon = '';
   if (location.hash && location.hash !== '#/') location.hash = '#/'; else render(); };
 $('#reset').onclick = () => { st.country = []; st.dec = []; st.sex = []; st.canon = ''; render(); };
-$('#rnd').onclick = () => { const l = DB.artists; location.hash = '#/a/' + l[Math.floor(Math.random() * l.length)].id; };
+// au hasard : filtres réinitialisés, puis un artiste tiré dans toute la base
+$('#rnd').onclick = () => { st.country = []; st.dec = []; st.sex = []; st.canon = '';
+  const l = DB.artists, h = '#/a/' + l[Math.floor(Math.random() * l.length)].id;
+  if (location.hash === h) render(); else location.hash = h; };
 window.addEventListener('hashchange', () => { document.body.classList.remove('nav'); render(); window.scrollTo(0, 0); });
 $('#menu').onclick = () => document.body.classList.add('nav');
 $('#close').onclick = $('#ov').onclick = () => document.body.classList.remove('nav');
