@@ -32,7 +32,13 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
 
 - JS vanilla, routage par hash : `#/`, `#/f/<famille>`, `#/g/<sous-genre>`, `#/a/<artiste>`, `#/classements`.
   Filtres dans la query string (`country`, `sex`, `dec`, `sty` = sous-genres, `canon`).
-- Une teinte par famille (`HUE`, oklch) reprise sur ses pages ; mode sombre via `light-dark()`.
+- Une teinte par famille (`HUE`, oklch) reprise sur ses pages ; mode sombre via `light-dark()`. `--fc` pour le
+  texte et les filets, `--fs` pour les aplats sous texte blanc, `--tint` pour les fonds.
+- Design system : artefact « Musica Incognita — Design system » (slug `1fb40df2-cbc7-4818-8dda-28197312dc9a`), mêmes
+  noms que les variables CSS. Aucune valeur en dur ni attribut `style` : échelles `--s-*` (pas de 4px), `--t-*`,
+  `--r-sm/md/pill`, `--control-h` ; réutiliser `.btn`, les pastilles (`.tag`, `ul.inl li`), les menus flottants.
+  Après un changement de style, mettre à jour l'artefact (tokens.json, components/bundle.css = CSS du site sans le
+  bloc `:root` des tokens).
 - Icônes de composition en SVG (`ICO`), pas en caractères Unicode (alignement).
 - Bilingue : tout texte d'interface passe par `T('français', 'English')` ; les textes fixes du HTML portent
   `data-en` / `data-en-placeholder` / `data-en-title`. Les données (familles, sous-genres, pays, classements) sont
