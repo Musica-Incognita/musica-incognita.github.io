@@ -375,7 +375,7 @@ def aggregate_charts(artists):
             x.pop("c", None)
 
     def tag(alb, tags):
-        alb["c"] = sorted(set(alb.get("c", [])) | set(tags), key=lambda t: int(t.rsplit("#", 1)[1]))
+        alb["c"] = sorted(set(alb.get("c", [])) | set(tags), key=lambda t: (int(t.rsplit("#", 1)[1]), t))
     for g in groups.values():
         g["ranks"].sort(key=lambda r: r[1])
         tags = [f"{l} #{p}" for l, p in g["ranks"]]
