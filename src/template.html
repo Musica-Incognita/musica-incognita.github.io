@@ -384,7 +384,7 @@ function home() {
   Puis rebondis : chaque fiche mène à des artistes proches et à des scènes voisines. Pour les grands classiques, tous styles confondus :
   le <a href="#/classements">classement agrégé des albums</a>.</p></div>
   <div class="figs"><div><b>${s.subgenres}</b>styles</div><div><b>${s.artists}</b>artistes</div><div><b>${s.countries}</b>pays</div></div></section>
-  <p class="legend">Les filtres (pays, composition, album classé, décennie) s’appliquent partout. <span class="star">★</span> album présent dans un classement de la critique (Rolling Stone, Pitchfork, NME, Paste, Apple Music) ·
+  <p class="legend">Les filtres (pays, composition, album classé, décennie) s’appliquent partout. <span class="star">★</span> album présent dans un classement de la critique (Rolling Stone, Pitchfork, NME, Paste, Apple Music, Metal Hammer) ·
   <span class="sx s-f"></span> féminin · <span class="sx s-x"></span> mixte · <span class="sx s-m"></span> masculin · <span class="sx s-n"></span> non binaire</p>
   <h3>Les familles</h3>
   <div class="cols">${DB.families.map(f => `<div class="portal" style="--fh:${HUE[f.id]}"><h4><a href="#/f/${f.id}">${esc(f.name)}<span>${f.subs.length} styles</span></a></h4>
@@ -418,7 +418,7 @@ function famPage(id) {
    <div class="clip"><p class="lead">Sous-genres : ${f.subs.map(sLink).join(' · ')}.</p></div>
    <h3>Artistes les plus populaires <small>· tous sous-genres confondus</small></h3>
    ${artistTable(top, a => pos[a.id].sid, 'sub')}
-   ${albs.length ? `<h3>Albums les plus cités par la critique <small>· Rolling Stone, Pitchfork, NME, Paste, Apple Music</small></h3>
+   ${albs.length ? `<h3>Albums les plus cités par la critique <small>· Rolling Stone, Pitchfork, NME, Paste, Apple Music, Metal Hammer</small></h3>
    <ol class="al">${albs.slice(0, 10).map(o => `<li><i>${esc(o.x.t)}</i> (${o.x.y}) — ${aLink(o.a)}${o.x.c.map(ctag).join(' ')}${listen(o.a, o.x)}</li>`).join('')}</ol>` : ''}
    <h3>Sous-genres</h3>
    <table class="wt"><tr><th>Sous-genre</th><th>Période</th><th>Description</th><th>Artistes clés</th></tr>${f.subs.map(sid => { const s = S[sid]; const ar = s.artists.map(x => A[x]).filter(a => pass(a));

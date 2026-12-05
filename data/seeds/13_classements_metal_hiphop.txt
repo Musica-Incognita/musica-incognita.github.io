@@ -1,0 +1,157 @@
+# Artistes ajoutés depuis les classements metal et hip-hop (Rolling Stone, Metal Hammer). Albums « * » : repris des classements.
+
+# FAMILY Hip-hop
+## Boom bap East Coast 90s
+Big Pun | US |  | * solo
+Black Moon | US |  | * groupe
+Camp Lo | US |  | * groupe
+Capone-N-Noreaga | US |  | * groupe
+Gravediggaz | US |  | * groupe
+Jeru the Damaja | US |  | * solo
+Ol’ Dirty Bastard | US |  | * solo
+## Drill
+Polo G | US |  | * solo
+## Gangsta rap & G-funk West Coast
+Above the Law | US |  | * groupe
+Eazy-E | US |  | * solo
+The Jacka | US |  | * solo
+## Golden age hip-hop
+Biz Markie | US |  | * solo
+Brand Nubian | US |  | * groupe
+Main Source | US |  | * groupe
+Marley Marl | US |  | * solo
+## Hip-hop West Coast & East Coast 2010s
+Cupcakke | US | f | * solo
+Drakeo the Ruler | US |  | * solo
+Nipsey Hussle | US |  | * solo
+## Hip-hop alternatif & underground
+Digital Underground | US |  | * groupe
+Freestyle Fellowship | US |  | * groupe
+Handsome Boy Modeling School | US |  | * groupe
+K’Naan | CA |  | * solo
+Little Brother | US |  | * groupe
+Lyrics Born | US |  | * solo
+N.E.R.D. | US |  | * groupe
+Roc Marciano | US |  | * solo
+Slum Village | US |  | * groupe
+Souls of Mischief | US |  | * groupe
+Westside Gunn | US |  | * solo
+## Hip-hop mainstream 2000-2020
+Bone Thugs-N-Harmony | US |  | * groupe
+Eve | US | f | * solo
+## Jazz rap & Native Tongues
+Black Sheep | US |  | * groupe
+## Old school hip-hop
+Afrika Bambaataa | US |  | * solo
+Steinski | US |  | * solo
+## Southern hip-hop
+Big K.R.I.T. | US |  | * solo
+Devin the Dude | US |  | * solo
+## Trap
+Flo Milli | US | f | * solo
+
+# FAMILY Metal
+## Black metal
+Behemoth | PL |  | * groupe
+Dimmu Borgir | NO |  | * groupe
+Venom | GB |  | * groupe
+Watain | SE |  | * groupe
+## Death metal
+Akercocke | GB |  | * groupe
+Rivers Of Nihil | US |  | * groupe
+## Death metal mélodique | 1993-2010 | Le death de Göteborg et de Finlande : riffs harmonisés à la Iron Maiden sur chant growlé.
+Amorphis | FI |  | * groupe
+Children Of Bodom | FI |  | * groupe
+In Flames | SE |  | * groupe
+The Black Dahlia Murder | US |  | * groupe
+## Glam metal | 1981-1991 | Le hard rock maquillé de Los Angeles : laque, riffs accrocheurs, refrains de stade et power ballads.
+Def Leppard | GB |  | * groupe
+Mötley Crüe | US |  | * groupe
+Steel Panther | US |  | * groupe
+Twisted Sister | US |  | * groupe
+## Grindcore
+Naked City | US |  | * groupe
+Trap Them | US |  | * groupe
+## Heavy metal & NWOBHM
+Danzig | US |  | * groupe
+Diamond Head | GB |  | * groupe
+Ghost | SE |  | * groupe
+Heaven & Hell | GB |  | * groupe
+Ozzy Osbourne | GB |  | * solo
+## Metal industriel
+3Teeth | US |  | * groupe
+Life of Agony | US | fx | * groupe
+Strapping Young Lad | CA |  | * groupe
+White Zombie | US | fx | * groupe
+## Metal progressif & djent
+Devin Townsend | CA |  | * solo
+Ihsahn | NO |  | * solo
+Queensrÿche | US |  | * groupe
+Sikth | GB |  | * groupe
+Tesseract | GB |  | * groupe
+## Metal symphonique & gothique
+Babymetal | JP | f | * groupe
+Cradle Of Filth | GB | fx | * groupe
+HIM | FI |  | * groupe
+## Metalcore & mathcore
+Asking Alexandria | GB |  | * groupe
+Atreyu | US |  | * groupe
+Avenged Sevenfold | US |  | * groupe
+Bring Me The Horizon | GB |  | * groupe
+Bullet For My Valentine | GB |  | * groupe
+Chimaira | US |  | * groupe
+Hatebreed | US |  | * groupe
+Marmozets | GB | fx | * groupe
+Of Mice & Men | US |  | * groupe
+Parkway Drive | AU |  | * groupe
+Suicide Silence | US |  | * groupe
+Trivium | US |  | * groupe
+While She Sleeps | GB |  | * groupe
+## Nu metal & rap metal
+Body Count | US |  | * groupe
+Disturbed | US |  | * groupe
+Faith No More | US |  | * groupe
+Five Finger Death Punch | US |  | * groupe
+Papa Roach | US |  | * groupe
+## Power metal
+Dragonforce | GB |  | * groupe
+Manowar | US |  | * groupe
+## Thrash metal
+Lamb of God | US |  | * groupe
+Machine Head | US |  | * groupe
+Municipal Waste | US |  | * groupe
+Pantera | US |  | * groupe
+Power Trip | US |  | * groupe
+Voivod | CA |  | * groupe
+## Viking & folk metal | 1990-… | Mythologies nordiques, instruments traditionnels et chœurs épiques sur une base black ou death.
+Amon Amarth | SE |  | * groupe
+Enslaved | NO |  | * groupe
+The Hu | MN |  | * groupe
+Turisas | FI |  | * groupe
+
+# FAMILY Pop
+## Pop 2000-2025
+Lil Nas X | US |  | * solo
+
+# FAMILY Rock
+## Coldwave & darkwave
+Beastmilk | FI |  | * groupe
+## Hard rock
+Airbourne | AU |  | * groupe
+Halestorm | US | fx | * groupe
+Living Colour | US |  | * groupe
+Scorpions | DE |  | * groupe
+The Darkness | GB |  | * groupe
+## Hardcore punk
+Cancer Bats | CA |  | * groupe
+Gallows | GB |  | * groupe
+Kvelertak | NO |  | * groupe
+## Noise rock
+Helmet | US |  | * groupe
+## Post-hardcore
+Letlive | US |  | * groupe
+## Punk rock
+Turbonegro | NO |  | * groupe
+## Stoner rock & desert rock
+High on Fire | US |  | * groupe
+Orange Goblin | GB |  | * groupe

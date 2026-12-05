@@ -13,7 +13,7 @@ CACHE = ROOT / "data" / "cache"
 OVERRIDES = ROOT / "data" / "overrides.json"
 
 COUNTRIES = {
- "US":"États-Unis","GB":"Royaume-Uni","FR":"France","DE":"Allemagne","JP":"Japon","CA":"Canada","BR":"Brésil",
+ "MN":"Mongolie","US":"États-Unis","GB":"Royaume-Uni","FR":"France","DE":"Allemagne","JP":"Japon","CA":"Canada","BR":"Brésil",
  "JM":"Jamaïque","SE":"Suède","IT":"Italie","ZA":"Afrique du Sud","NL":"Pays-Bas","NG":"Nigeria","AR":"Argentine",
  "BE":"Belgique","NO":"Norvège","ML":"Mali","KR":"Corée du Sud","IN":"Inde","CU":"Cuba","CO":"Colombie","AU":"Australie",
  "PR":"Porto Rico","ES":"Espagne","CD":"RD Congo","TR":"Turquie","ET":"Éthiopie","DZ":"Algérie","SN":"Sénégal",
@@ -157,6 +157,10 @@ CHART_LISTS = {
     "Pitchfork 90s": ("Pitchfork, Top 100 Albums of the 1990s (2003)", "Pitchfork 90s"),
     "Pitchfork 00s": ("Pitchfork, The Top 200 Albums of the 2000s (2009)", "Pitchfork 2000s"),
     "Pitchfork 10s": ("Pitchfork, The 200 Best Albums of the 2010s (2019)", "Pitchfork 2010s"),
+    "RS Metal": ("Rolling Stone, The 100 Greatest Metal Albums of All Time (2017)", "Rolling Stone Metal 100"),
+    "RS Hip-hop": ("Rolling Stone, The 200 Greatest Hip-Hop Albums of All Time (2022)", "Rolling Stone Hip-hop 200"),
+    "Hammer 21e": ("Metal Hammer, The 100 Greatest Metal Albums of the 21st Century", "Metal Hammer XXIe"),
+    "Hammer 10s": ("Metal Hammer, The 50 Best Metal Albums of the 2010s (vote des lecteurs)", "Metal Hammer 2010s"),
 }
 
 
@@ -186,7 +190,7 @@ CHART_ARTIST_ALIASES = {
     "Brian Eno / David Byrne": "Brian Eno", "JAY-Z / Kanye West": "Jay-Z", "21 Savage / Metro Boomin": "21 Savage",
     "21 Savage and Metro Boomin": "21 Savage", "M.I.A. / Diplo": "M.I.A.", "Ella Fitzgerald / Count Basie": "Ella Fitzgerald",
     "Steve Reich / Richard Maxfield / Pauline Oliveros": "Steve Reich", "La Monte Young / Marian Zazeela": "La Monte Young",
-    "Jean Grae / Quelle Chris": "Jean Grae", "Kool G Rap / DJ Polo": "Kool G Rap", "Wu-Tang Clam": "Wu-Tang Clan",
+    "Jean Grae / Quelle Chris": "Jean Grae", "Kool G Rap / DJ Polo": "Kool G Rap", "Wu-Tang Clam": "Wu-Tang Clan", "Genius/GZA": "GZA", "Eazy E": "Eazy-E", "Lamb Of God": "Lamb of God",
     "Neil Young With Crazy Horse": "Neil Young", "Neil Young & Crazy Horse": "Neil Young", "Neil Young and Crazy Horse": "Neil Young",
     "Elvis Costello And The Attractions": "Elvis Costello", "Elvis Costello & the Attractions": "Elvis Costello",
     "Elvis Costello and the Attractions": "Elvis Costello", "Derek and the Dominos": "Eric Clapton",

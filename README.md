@@ -19,11 +19,11 @@ intégrées dans la page.
 - **Navigation** : le sommaire à gauche (familles → sous-genres) et les liens de chaque page ; cliquer sur « Musica Incognita » revient à l’accueil et efface les filtres.
 - **Recherche** (touche `/`) : artistes, albums, sous-genres.
 - **Au hasard** : un artiste tiré au sort dans toute la base (les filtres sont ignorés).
-- **Classement agrégé** (`#/classements`) : les albums cités dans au moins 2 des 12 classements (Rolling Stone, Pitchfork, NME, Paste, Apple Music), classés par
+- **Classement agrégé** (`#/classements`) : les albums cités dans au moins 2 des 16 classements (Rolling Stone, Pitchfork, NME, Paste, Apple Music, Metal Hammer), classés par
   moyenne de leurs positions (1er = 1 point) ; à moyenne égale, le plus de classements passe devant, puis les meilleures
   positions (comparées dans l'ordre) ; égalité parfaite = ex æquo. Les filtres s'y appliquent (albums de la base seulement).
 - **Fiche artiste** : 3 albums conseillés (« Par où commencer », ★ = présent dans un classement), suivis
-  des autres albums classés de l'artiste : tout album cité par l'un des 12 classements figure sur la fiche de son artiste.
+  des autres albums classés de l'artiste : tout album cité par l’un des 16 classements figure sur la fiche de son artiste.
   Les artistes absents de la sélection éditoriale mais présents dans un classement sont ajoutés
   (`data/seeds/12_classements.txt`, albums `*` repris des classements) ; albums les plus écoutés selon ListenBrainz, artistes proches (lien éditorial ou auditeurs communs) et même scène.
 
@@ -36,7 +36,8 @@ intégrées dans la page.
 | [ListenBrainz](https://listenbrainz.org) | Popularité (nombre d'auditeurs) pour classer les artistes d'une scène, albums les plus écoutés, artistes similaires (sessions d'écoute) |
 | Rolling Stone *500 Greatest Albums* (2020/2023) | Badge « classique » (★) sur les albums + détection des grands noms manquants |
 | Pitchfork, meilleurs albums des années 60/70/80/90/2000/2010 | Idem |
-| NME 500 (2013), Paste 300 (2024), Apple Music 100 (2024), Rolling Stone 2000s (2011) et XXIe siècle (2025) | Idem ; ensemble, les 12 listes alimentent le classement agrégé |
+| NME 500 (2013), Paste 300 (2024), Apple Music 100 (2024), Rolling Stone 2000s (2011) et XXIe siècle (2025) | Idem ; ensemble, les 16 listes alimentent le classement agrégé |
+| Rolling Stone Metal 100 (2017) et Hip-hop 200 (2022) ; Metal Hammer : 100 meilleurs albums metal du XXIe siècle, 50 meilleurs des années 2010 (vote des lecteurs) | Idem ; artistes absents ajoutés dans `data/seeds/13_classements_metal_hiphop.txt` |
 
 RateYourMusic n'a pas pu être utilisé : le site bloque tout accès automatisé (HTTP 403) et n'a pas d'API.
 

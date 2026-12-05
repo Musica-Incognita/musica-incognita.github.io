@@ -54,8 +54,9 @@ def rs_gallery(path, tag, size):
             return
         for it in g.get("gallery", []):
             t = html.unescape(it.get("title", "")).replace("\ufeff", "")
-            mm = re.match(r"^(.*?),\s*[‘']\s*(.*?)\s*[’']\s*$", t)
-            y = re.search(r"(19|20)\d\d", it.get("subtitle") or "")  # sous-titre « Label, 2004 »
+            mm = re.match(r"^(.*?),\s*[‘'“\"]\s*(.*?)\s*[’'”\"]\s*(?:\((\d{4})\))?\s*$", t)
+            mm = mm or re.match(r"^(.*?),\s*[‘'’]\s*(.*?)[’'‘\s]*\(\s*(\d{4})\)\s*$", t)  # guillemets mal fermés
+            y = re.search(r"(19|20)\d\d", (it.get("subtitle") or "") + " " + ((mm.group(3) or "") if mm else ""))  # « Label, 2004 » ou « (2004) »
             if mm and it.get("positionDisplay"):
                 entries[int(it["positionDisplay"])] = (mm.group(1), mm.group(2), int(y.group(0)) if y else None)
 
@@ -149,6 +150,22 @@ def pitchfork():
     return out
 
 
+LOUDER_H = re.compile(r"^(\d{1,3})[.)]\s*(.+?)\s+[-–—]\s+(.+?)(?:\s*\((\d{4})\))?\s*$")
+
+
+def louder(slug, tag, pages):
+    """Liste Louder / Metal Hammer : intertitres « 50. Artiste - Album (2017) » répartis sur plusieurs pages."""
+    out = {}
+    for p in range(1, pages + 1):
+        s = fetch(f"https://www.loudersound.com/features/{slug}" + ("" if p == 1 else f"/{p}"), f"{tag}-{p}.html")
+        for h in re.findall(r"<h[23][^>]*>(.*?)</h[23]>", s, re.S):
+            m = LOUDER_H.match(html.unescape(re.sub("<[^>]+>", "", h)).replace("\xa0", " ").strip())
+            if m:
+                out.setdefault(int(m.group(1)), (m.group(2), m.group(3), int(m.group(4)) if m.group(4) else None))
+    print(f"  {tag} : {len(out)} albums récupérés")
+    return out
+
+
 def main():
     _, _, artists, _ = build.parse_seeds(lambda *_: None)
     index = {}
@@ -193,6 +210,10 @@ def main():
              ("RS 2000s", rs_gallery("100-best-albums-of-the-2000s-153375", "rs2000s", 100)),
              ("RS 21e", rs_gallery("best-albums-21st-century-1235177256", "rs21", 250)),
              ("Pitchfork 00s", pitchfork2000s()), ("Paste 300", paste300()), ("NME 500", nme500()), ("Apple 100", apple100())]
+    lists += [("RS Metal", rs_gallery("the-100-greatest-metal-albums-of-all-time-113614", "rsmetal", 100)),
+              ("RS Hip-hop", rs_gallery("best-hip-hop-albums-1323916", "rshiphop", 200)),
+              ("Hammer 21e", louder("the-100-greatest-metal-albums-of-the-21st-century", "louder21m", 12)),
+              ("Hammer 10s", louder("the-50-best-metal-albums-of-the-2010s", "louder10s", 5))]
     p4k = pitchfork()
     for dec in ("60s", "70s", "80s", "90s", "10s"):
         lists.append((f"Pitchfork {dec}", {p: v for (d, p), v in p4k.items() if d == dec}))
