@@ -68,7 +68,7 @@ table.wt td.n{color:var(--mut);text-align:right}
 .infobox th{text-align:left;padding:3px 6px;vertical-align:top;width:40%}
 .infobox td{padding:3px 6px}
 .infobox .hd{background:#d6e4f5;text-align:center;font-weight:700}
-ol.al{margin:4px 0 10px 1.6em;padding:0}
+ol.al{margin:4px 0 10px 0;padding:0 0 0 1.6em;overflow:hidden}
 ol.al li{margin:3px 0}
 ol.al i{font-size:15px}
 .tag{font-size:11px;border:1px solid var(--line);border-radius:2px;padding:0 4px;color:var(--mut);margin-left:5px;white-space:nowrap;background:#fff}
@@ -265,6 +265,9 @@ const albumTxt = x => x ? `<i>${esc(x.t)}</i> (${x.y || '?'})${x.k ? `<span clas
 const listen = (a, x) => { if (!a || !x) return '';
   const q = encodeURIComponent(a.name.replace(/\s*\([^)]*\)$/, '') + ' ' + x.t.replace(/\s*\[[^\]]*\]/g, ''));
   return `<span class="ls"><a href="https://open.spotify.com/search/${q}" target="_blank" rel="noopener" title="Chercher sur Spotify">Spotify</a><a href="https://listen.tidal.com/search?q=${q}" target="_blank" rel="noopener" title="Chercher sur Tidal">Tidal</a></span>`; };
+// badge de classement : « RS 21e #3 » -> « Rolling Stone XXIe #3 », nom complet au survol
+const ctag = c => { const m = c.match(/^(.*) #(\d+)$/), l = m && DB.charts.lists.find(x => x.id === m[1]);
+  return `<span class="tag c" title="${esc(l ? l.name : c)}">${esc(l ? l.short + ' #' + m[2] : c)}</span>`; };
 const inl = items => items.length ? `<ul class="inl">${items.map(x => `<li>${x}</li>`).join('')}</ul>` : '';
 const notFound = () => '<p class="empty">Page introuvable. <a href="#/">Retour à l’accueil</a></p>';
 const kind = a => isGroup(a) ? 'un groupe' : (a.g === 'f' ? 'une artiste' : 'un artiste');
@@ -282,7 +285,7 @@ function artistTable(list, sub, col) {
 let chartLimit = 100;
 function chartsPage() {
   const C = DB.charts, L = Object.fromEntries(C.lists.map(l => [l.id, l]));
-  const short = id => id === 'RS500' ? 'Rolling Stone' : 'Pitchfork ' + id.split(' ')[1];
+  const short = id => (L[id] && L[id].short) || id;
   // filtres : seuls les albums de la base dont l'artiste et l'album passent les filtres restent affichés (rang global conservé)
   const ok = g => { if (!anyFilter()) return true; const a = g.a && A[g.a]; if (!a || !pass(a)) return false;
     const x = a.albums.find(y => y.t === g.t); return !albumFilter() || (x && albumOk(x)); };
@@ -294,7 +297,7 @@ function chartsPage() {
       <td>${a ? aLink(a) : esc(g.ar)}</td>
       <td class="p">${g.ranks.map(([l, p]) => `<span title="${esc(L[l].name)}">${short(l)} #${p}</span>`).join(' · ')}</td></tr>`; }).join('');
   return `<div class="crumb"><a href="#/">Accueil</a> › Classement agrégé</div>
-  <h2>Classement agrégé des albums</h2><div class="sub-t">${C.albums.length} albums · Rolling Stone 500, Pitchfork (années 60, 70, 80, 90 et 2010)${anyFilter() ? ` · ${list.length} correspondent aux filtres` : ''}</div>
+  <h2>Classement agrégé des albums</h2><div class="sub-t">${C.albums.length} albums cités dans au moins deux des ${C.lists.length} classements : ${C.lists.map(l => `<span title="${esc(l.name)}">${esc(l.short)}</span>`).join(', ')}${anyFilter() ? ` · ${list.length} correspondent aux filtres` : ''}</div>
   ${list.length ? `<table class="wt rk"><tr><th>Rang</th><th>Album</th><th>Artiste</th><th>Positions dans les classements</th></tr>${rows}</table>` : '<p class="empty">Aucun album ne correspond aux filtres.</p>'}
   ${list.length > chartLimit ? `<div class="more"><button class="btn" id="chartMore">Afficher les ${Math.min(100, list.length - chartLimit)} suivants</button> <span class="meta">${chartLimit} sur ${list.length}</span></div>` : ''}`;
 }
@@ -341,7 +344,7 @@ function famPage(id) {
    <h3>Artistes les plus populaires <small>· tous sous-genres confondus</small></h3>
    ${artistTable(top, a => pos[a.id].sid, 'sub')}
    ${albs.length ? `<h3>Albums les plus cités par la critique <small>· Rolling Stone 500, Pitchfork</small></h3>
-   <ol class="al">${albs.slice(0, 10).map(o => `<li><i>${esc(o.x.t)}</i> (${o.x.y}) — ${aLink(o.a)}${o.x.c.map(c => `<span class="tag c">${esc(c)}</span>`).join('')}${listen(o.a, o.x)}</li>`).join('')}</ol>` : ''}
+   <ol class="al">${albs.slice(0, 10).map(o => `<li><i>${esc(o.x.t)}</i> (${o.x.y}) — ${aLink(o.a)}${o.x.c.map(ctag).join(' ')}${listen(o.a, o.x)}</li>`).join('')}</ol>` : ''}
    <h3>Sous-genres</h3>
    <table class="wt"><tr><th>Sous-genre</th><th>Période</th><th>Description</th><th>Artistes clés</th></tr>${f.subs.map(sid => { const s = S[sid]; const ar = s.artists.map(x => A[x]).filter(a => pass(a));
      return `<tr><td class="t">${sLink(sid)}</td><td style="white-space:nowrap">${esc(s.era)}</td><td>${esc(s.desc)}</td><td>${ar.slice(0, 4).map(aLink).join(', ') || '<span class="meta">—</span>'}</td></tr>`; }).join('')}</table>`;
@@ -400,7 +403,7 @@ function artistPage(id) {
   </table>
   <p class="lead"><b>${esc(a.name)}</b> est ${kind(a)} (${esc(country(a.country))}), figure ${a.subs.length > 1 ? 'des scènes' : 'de la scène'} ${listFr(a.subs.map(sLink))}.</p>
   <h3>Par où commencer</h3>
-  <ol class="al">${a.albums.map(x => `<li style="${albumFilter() && !albumOk(x) ? 'opacity:.4' : ''}">${albumTxt(x)}${(x.c || []).map(c => `<span class="tag c">${esc(c)}</span>`).join('')}${listen(a, x)}</li>`).join('')}</ol>
+  <ol class="al">${a.albums.map(x => `<li style="${albumFilter() && !albumOk(x) ? 'opacity:.4' : ''}">${albumTxt(x)}${(x.c || []).slice().sort((p, q) => +p.split('#')[1] - +q.split('#')[1]).map(ctag).join(' ')}${listen(a, x)}</li>`).join('')}</ol>
   ${(a.lbTop || []).length ? `<p class="hat">Aussi très écoutés (ListenBrainz) : ${a.lbTop.map(([t, y]) => `<i>${esc(t)}</i>${y ? ' (' + y + ')' : ''}`).join(', ')}.</p>` : ''}
   ${near.length ? `<h3>Artistes proches</h3>${inl(near.map(x => `${aLink(x.a)} <small title="${esc(x.why.split('').map(w => WHY[w]).join(' + '))}">(${esc(S[x.a.subs[0]].name)})</small>`))}` : ''}
   ${scene.length ? `<h3>Même scène</h3>${inl(scene.map(x => `${aLink(x.a)} <small>(${esc(country(x.a.country))})</small>`))}` : ''}`;

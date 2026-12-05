@@ -138,10 +138,21 @@ def load_json(p, default):
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else default
 
 
-CHART_LISTS = {"RS500": "Rolling Stone, 500 Greatest Albums of All Time (2020)",
-               "Pitchfork 60s": "Pitchfork, 200 Best Albums of the 1960s", "Pitchfork 70s": "Pitchfork, Top 100 Albums of the 1970s",
-               "Pitchfork 80s": "Pitchfork, 200 Best Albums of the 1980s", "Pitchfork 90s": "Pitchfork, Top 100 Albums of the 1990s",
-               "Pitchfork 10s": "Pitchfork, 200 Best Albums of the 2010s"}
+# id interne : (nom complet, libellé court affiché)
+CHART_LISTS = {
+    "RS500": ("Rolling Stone, The 500 Greatest Albums of All Time (2020)", "Rolling Stone 500"),
+    "NME 500": ("NME, The 500 Greatest Albums of All Time (2013)", "NME 500"),
+    "Paste 300": ("Paste, The 300 Greatest Albums of All Time (2024)", "Paste 300"),
+    "Apple 100": ("Apple Music, 100 Best Albums (2024)", "Apple Music 100"),
+    "RS 21e": ("Rolling Stone, The 250 Greatest Albums of the 21st Century So Far (2025)", "Rolling Stone XXIe"),
+    "RS 2000s": ("Rolling Stone, 100 Best Albums of the 2000s (2011)", "Rolling Stone 2000s"),
+    "Pitchfork 60s": ("Pitchfork, The 200 Best Albums of the 1960s (2017)", "Pitchfork 60s"),
+    "Pitchfork 70s": ("Pitchfork, Top 100 Albums of the 1970s (2004)", "Pitchfork 70s"),
+    "Pitchfork 80s": ("Pitchfork, The 200 Best Albums of the 1980s (2018)", "Pitchfork 80s"),
+    "Pitchfork 90s": ("Pitchfork, Top 100 Albums of the 1990s (2003)", "Pitchfork 90s"),
+    "Pitchfork 00s": ("Pitchfork, The Top 200 Albums of the 2000s (2009)", "Pitchfork 2000s"),
+    "Pitchfork 10s": ("Pitchfork, The 200 Best Albums of the 2010s (2019)", "Pitchfork 2010s"),
+}
 
 
 def title_contains(x, y):
@@ -170,23 +181,50 @@ def aggregate_charts(artists):
     def tn(t):
         n = norm(re.sub(r"\s*[\(\[].*?[\)\]]", "", t)) or norm(t)
         return TITLE_ALIASES.get(n, n)
-    groups, byart = {}, defaultdict(list)
+    from difflib import SequenceMatcher
+
+    def canon_t(t):  # forme comparable : variantes courantes neutralisées
+        t = norm(t)
+        for a, b in (("volume", "vol"), ("street", "st"), ("and", ""), ("three", "3"), ("fking", "fucking"), ("fcking", "fucking")):
+            t = t.replace(a, b)
+        return TITLE_ALIASES.get(t, t)
+
+    def nums(t):  # numérotation finale (II, III, 2…) : deux albums de numéros différents ne fusionnent jamais
+        m = re.search(r"(?:^|\s)((?:[ivx]+|\d+))\W*$", re.sub(r"\s*[\(\[].*?[\)\]]", "", t.lower()))
+        return m.group(1) if m else ""
+
+    def same_title(e, g):
+        t1, t2 = tn(e["album"]), canon_t(e["album"])
+        if nums(e["album"]) != g["num"]:
+            return False
+        for y in g["tn"]:
+            for x in (t1, t2):
+                if x == y or (title_contains(x, y) and an_of(e) not in (x, y) and "the" + an_of(e) not in (x, y)):
+                    return True
+                if min(len(x), len(y)) >= 6 and SequenceMatcher(None, x, y).ratio() >= 0.9:
+                    return True
+        return False
+
+    def an_of(e):
+        return (e["key"].split("|")[0].removeprefix("the") if e["key"] else None) or e.get("an") or norm(e["artist"])
+
+    groups, buckets = {}, defaultdict(list)
     for e in entries:
-        an = (e["key"].split("|")[0].removeprefix("the") if e["key"] else None) or e.get("an") or norm(e["artist"])
-        t1 = tn(e["album"]); t2 = TITLE_ALIASES.get(norm(e["album"]), norm(e["album"]))
+        if re.fullmatch(r"[ivxIVX]+|\d+", e["album"].strip()):  # titre réduit à un numéro (« IV ») : préfixé par l'artiste
+            e = dict(e, album=e["artist"] + " " + e["album"].strip())
+        an = an_of(e)
         g = None
-        for c in byart[an]:
-            if e["key"] and c.get("key") == e["key"] or any(x == y or (title_contains(x, y)
-                                                                       and an not in (x, y) and "the" + an not in (x, y))
-                                                          for x in (t1, t2) for y in c["tn"]):
-                g = c; break
+        # artistes candidats : même nom, ou nom très proche (fautes de frappe) parmi ceux de même initiale
+        for c in buckets[an[:2]]:
+            if not (c["an"] == an or (min(len(an), len(c["an"])) >= 5 and SequenceMatcher(None, an, c["an"]).ratio() >= 0.85)):
+                continue
+            if (e["key"] and c.get("key") == e["key"]) or same_title(e, c):
+                if not any(r[0] == e["list"] for r in c["ranks"]):  # jamais deux entrées d'une même liste
+                    g = c; break
         if g is None:
-            g = {"t": e["album"], "ar": e["artist"], "ranks": [], "tn": set()}
-            byart[an].append(g); groups[id(g)] = g
-        g["tn"] |= {t1, t2}
-        if any(r[0] == e["list"] for r in g["ranks"]):  # deux entrées d'une même liste : on ne fusionne pas
-            g = {"t": e["album"], "ar": e["artist"], "ranks": [], "tn": {t1, t2}}
-            byart[an].append(g); groups[id(g)] = g
+            g = {"t": e["album"], "ar": e["artist"], "ranks": [], "tn": set(), "an": an, "num": nums(e["album"])}
+            buckets[an[:2]].append(g); groups[id(g)] = g
+        g["tn"] |= {tn(e["album"]), canon_t(e["album"])}
         g["ranks"].append([e["list"], e["pos"]])
         if e["key"] in bykey:
             a, i = bykey[e["key"]]
@@ -203,9 +241,9 @@ def aggregate_charts(artists):
     for i, g in enumerate(out):
         g["r"] = out[i - 1]["r"] if i and out[i - 1]["_k"] == g["_k"] else i + 1
     for g in out:
-        for k in ("_k", "tn", "key"):
+        for k in ("_k", "tn", "key", "an", "num"):
             g.pop(k, None)
-    return {"lists": [{"id": k, "name": v, "n": sum(1 for e in entries if e["list"] == k)} for k, v in CHART_LISTS.items()],
+    return {"lists": [{"id": k, "name": v[0], "short": v[1], "n": sum(1 for e in entries if e["list"] == k)} for k, v in CHART_LISTS.items()],
             "albums": out}
 
 

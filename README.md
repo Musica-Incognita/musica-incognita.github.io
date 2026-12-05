@@ -19,7 +19,7 @@ intégrées dans la page.
 - **Navigation** : le sommaire à gauche (familles → sous-genres) et les liens de chaque page.
 - **Recherche** (touche `/`) : artistes, albums, sous-genres.
 - **Au hasard** : un artiste tiré au sort dans toute la base (les filtres sont ignorés).
-- **Classement agrégé** (`#/classements`) : les albums cités dans au moins 2 des classements Rolling Stone 500 et Pitchfork, classés par
+- **Classement agrégé** (`#/classements`) : les albums cités dans au moins 2 des 12 classements (Rolling Stone, Pitchfork, NME, Paste, Apple Music), classés par
   moyenne de leurs positions (1er = 1 point) ; à moyenne égale, le plus de classements passe devant, puis les meilleures
   positions (comparées dans l'ordre) ; égalité parfaite = ex æquo. Les filtres s'y appliquent (albums de la base seulement).
 - **Fiche artiste** : 3 albums conseillés (★ = présent dans un classement Rolling Stone 500 / Pitchfork),
@@ -32,8 +32,9 @@ intégrées dans la page.
 | Sélection éditoriale (`data/seeds/*.txt`) | Taxonomie des sous-genres, artistes incontournables, 3 albums d'entrée, liens transversaux, pays, présence de femmes (♀) |
 | [MusicBrainz](https://musicbrainz.org) | Identification de chaque artiste, vérification de l'existence et de l'année des albums, contrôle du pays et du genre |
 | [ListenBrainz](https://listenbrainz.org) | Popularité (nombre d'auditeurs) pour classer les artistes d'une scène, albums les plus écoutés, artistes similaires (sessions d'écoute) |
-| Rolling Stone *500 Greatest Albums* (2020/2023) | Badge « classique » sur les albums + détection des grands noms manquants |
-| Pitchfork, meilleurs albums des années 60/70/80/90/2010 | Idem |
+| Rolling Stone *500 Greatest Albums* (2020/2023) | Badge « classique » (★) sur les albums + détection des grands noms manquants |
+| Pitchfork, meilleurs albums des années 60/70/80/90/2000/2010 | Idem |
+| NME 500 (2013), Paste 300 (2024), Apple Music 100 (2024), Rolling Stone 2000s (2011) et XXIe siècle (2025) | Idem ; ensemble, les 12 listes alimentent le classement agrégé |
 
 RateYourMusic n'a pas pu être utilisé : le site bloque tout accès automatisé (HTTP 403) et n'a pas d'API.
 
