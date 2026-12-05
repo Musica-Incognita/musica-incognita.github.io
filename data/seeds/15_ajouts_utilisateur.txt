@@ -3,7 +3,7 @@
 # FAMILY Metal
 ## Black metal
 Gorgoroth | NO | | Under the Sign of Hell (1997); Pentagram (1994); Ad Majorem Sathanas Gloriam (2006) > Mayhem, Darkthrone, Emperor
-Ulver | NO | | Bergtatt – Et eeventyr i 5 capitler (1995); Nattens madrigal (1997); Perdition City (2000); Shadows of the Sun (2007); The Assassination of Julius Caesar (2017) > Emperor, Darkthrone
+Ulver | NO | | Bergtatt – Et eeventyr i 5 capitler (1995); Nattens madrigal (1997); Perdition City (2000) > Emperor, Darkthrone
 ## Doom metal
 YOB | US | | Clearing the Path to Ascend (2014); The Great Cessation (2009); Our Raw Heart (2018) > Neurosis, Sleep
 
@@ -27,12 +27,28 @@ King Princess | US | f | Cheap Queen (2019); Hold On Baby (2022); Girl Violence 
 
 # FAMILY Chanson & pop francophone
 ## Rock français
-Superbus | FR | fx | Aéromusical (2002); Pop'n'Gum (2004); Wow (2006); Lova Lova (2009)
+Superbus | FR | fx | Aéromusical (2002); Pop'n'Gum (2004); Wow (2006)
 
 # FAMILY Rap francophone
 ## Rap français 2000-2025
-Stupeflip | FR | | Stupeflip (2003); Stup Religion (2005); The Hypnoflip Invasion (2011); Stup Virus (2017)
+Stupeflip | FR | | Stupeflip (2003); Stup Religion (2005); Stup Virus (2017)
 
 # FAMILY Hip-hop
 ## Rap alternatif contemporain
 Die Antwoord | ZA | fx | $O$ (2009); Ten$Ion (2012); Donker Mag (2014)
+
+# FAMILY Metal
+## Nu metal & rap metal
+Maximum the Hormone | JP | fx | Buiikikaesu (2007); Yoshū Fukushū (2013); Rokkinpo Goroshi (2005) > System of a Down
+
+# FAMILY Pop
+## J-rock & indie japonais
+@Maximum the Hormone
+## Art pop
+Jacob Collier | GB | | In My Room (2016); Djesse Vol. 1 (2018); Djesse Vol. 3 (2020)
+## Singer-songwriters pop & rock (80s-2020s)
+Jack White | US | | Blunderbuss (2012); Lazaretto (2014); No Name (2024) > The White Stripes
+
+# FAMILY Country & folk
+## Alt-country & americana
+John Butler Trio | AU | | Sunrise Over Sea (2004); Grand National (2007); April Uprising (2010)

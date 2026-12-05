@@ -16046,7 +16046,8 @@
 "otep",
 "eths",
 "flyleaf",
-"infected-rain"
+"infected-rain",
+"maximum-the-hormone"
 ]
 },
 {
@@ -18277,7 +18278,8 @@
 "jenny-lewis",
 "mj-lenderman",
 "purple-mountains",
-"tyler-childers"
+"tyler-childers",
+"john-butler-trio"
 ]
 },
 {
@@ -18482,7 +18484,8 @@
 "perfume-genius",
 "anohni",
 "u-s-girls",
-"planningtorock"
+"planningtorock",
+"jacob-collier"
 ],
 "picks": {
 "david-bowie": 2
@@ -18660,7 +18663,8 @@
 "boredoms",
 "merzbow",
 "x-japan",
-"kikagaku-moyo"
+"kikagaku-moyo",
+"maximum-the-hormone"
 ]
 },
 {
@@ -19937,7 +19941,8 @@
 "joan-as-police-woman",
 "lucy-dacus",
 "john-mayer",
-"marianne-faithfull"
+"marianne-faithfull",
+"jack-white"
 ]
 },
 {
@@ -20844,8 +20849,8 @@
 "mb": "9162580e-5df4-32de-80cc-f45a8d8a9b1d",
 "c": [
 "Apple 100 #3",
-"RS500 #5",
 "Paste 300 #5",
+"RS500 #5",
 "Pitchfork 60s #16",
 "Ventes #31",
 "NME 500 #34"
@@ -22821,8 +22826,8 @@
 "v": 1,
 "mb": "fdd96703-7b21-365e-bdea-38029fbeb84e",
 "c": [
-"RS500 #2",
 "Pitchfork 60s #2",
+"RS500 #2",
 "Paste 300 #10",
 "Apple 100 #20",
 "NME 500 #26"
@@ -34552,6 +34557,10 @@
 ],
 "sim": [
 [
+"jack-white",
+"e"
+],
+[
 "the-strokes",
 "s"
 ],
@@ -34585,10 +34594,6 @@
 ],
 [
 "savages",
-"s"
-],
-[
-"art-brut",
 "s"
 ]
 ],
@@ -39542,8 +39547,8 @@
 "t": "Nevermind",
 "y": 1991,
 "c": [
-"RS500 #6",
 "Pitchfork 90s #6",
+"RS500 #6",
 "Apple 100 #9",
 "NME 500 #11",
 "Ventes #22",
@@ -56280,6 +56285,10 @@
 ],
 "sim": [
 [
+"maximum-the-hormone",
+"es"
+],
+[
 "korn",
 "s"
 ],
@@ -56313,10 +56322,6 @@
 ],
 [
 "body-count",
-"s"
-],
-[
-"disturbed",
 "s"
 ]
 ],
@@ -121275,8 +121280,8 @@
 "c": [
 "Paste 300 #50",
 "Pitchfork 60s #58",
-"NME 500 #164",
-"RS500 #164"
+"RS500 #164",
+"NME 500 #164"
 ]
 },
 {
@@ -130036,8 +130041,8 @@
 "y": 1982,
 "c": [
 "Ventes #1",
-"Apple 100 #2",
 "Pitchfork 80s #2",
+"Apple 100 #2",
 "RS500 #12",
 "Paste 300 #121",
 "NME 500 #131"
@@ -216896,14 +216901,6 @@
 {
 "t": "Perdition City",
 "y": 2000
-},
-{
-"t": "Shadows of the Sun",
-"y": 2007
-},
-{
-"t": "The Assassination of Julius Caesar",
-"y": 2017
 }
 ],
 "subs": [
@@ -217224,10 +217221,6 @@
 {
 "t": "Wow",
 "y": 2006
-},
-{
-"t": "Lova Lova",
-"y": 2009
 }
 ],
 "subs": [
@@ -217292,10 +217285,6 @@
 {
 "t": "Stup Religion",
 "y": 2005
-},
-{
-"t": "The Hypnoflip Invasion",
-"y": 2011
 },
 {
 "t": "Stup Virus",
@@ -217418,6 +217407,279 @@
 "begin": 2008,
 "type": "Group",
 "mbid": "7e07ffb5-c0f6-4891-a74d-a5e12a247785"
+},
+{
+"id": "maximum-the-hormone",
+"name": "Maximum the Hormone",
+"country": "JP",
+"g": "fx",
+"albums": [
+{
+"t": "Buiikikaesu",
+"y": 2007
+},
+{
+"t": "Yoshū Fukushū",
+"y": 2013
+},
+{
+"t": "Rokkinpo Goroshi",
+"y": 2005
+}
+],
+"subs": [
+"nu-metal-rap-metal",
+"j-rock-indie-japonais"
+],
+"sim": [
+[
+"system-of-a-down",
+"es"
+],
+[
+"melt-banana",
+"s"
+],
+[
+"korn",
+"s"
+],
+[
+"deftones",
+"s"
+],
+[
+"linkin-park",
+"s"
+],
+[
+"slipknot",
+"s"
+],
+[
+"rage-against-the-machine",
+"s"
+],
+[
+"evanescence",
+"s"
+],
+[
+"limp-bizkit",
+"s"
+],
+[
+"spiritbox",
+"s"
+]
+],
+"begin": 1998,
+"type": "Group",
+"mbid": "fb01635c-51fc-4cad-b71f-62e18bb3433b"
+},
+{
+"id": "jacob-collier",
+"name": "Jacob Collier",
+"country": "GB",
+"g": "",
+"albums": [
+{
+"t": "In My Room",
+"y": 2016
+},
+{
+"t": "Djesse Vol. 1",
+"y": 2018
+},
+{
+"t": "Djesse Vol. 3",
+"y": 2020
+}
+],
+"subs": [
+"art-pop"
+],
+"sim": [
+[
+"scott-walker",
+"s"
+],
+[
+"david-bowie",
+"s"
+],
+[
+"roxy-music",
+"s"
+],
+[
+"fiona-apple",
+"s"
+],
+[
+"talk-talk",
+"s"
+],
+[
+"ryuichi-sakamoto",
+"s"
+],
+[
+"bjork",
+"s"
+],
+[
+"kate-bush",
+"s"
+],
+[
+"laurie-anderson",
+"s"
+],
+[
+"peter-gabriel",
+"s"
+]
+],
+"begin": 1994,
+"type": "Person",
+"mbid": "1df15ee0-b52b-4315-9cb9-bc5a27a685e9"
+},
+{
+"id": "jack-white",
+"name": "Jack White",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Blunderbuss",
+"y": 2012
+},
+{
+"t": "Lazaretto",
+"y": 2014
+},
+{
+"t": "No Name",
+"y": 2024
+}
+],
+"subs": [
+"singer-songwriters-pop-rock-80s-2020s"
+],
+"sim": [
+[
+"the-white-stripes",
+"e"
+],
+[
+"joni-mitchell",
+"s"
+],
+[
+"kate-bush",
+"s"
+],
+[
+"tracy-chapman",
+"s"
+],
+[
+"sheryl-crow",
+"s"
+],
+[
+"tom-waits",
+"s"
+],
+[
+"john-prine",
+"s"
+],
+[
+"suzanne-vega",
+"s"
+],
+[
+"lana-del-rey",
+"s"
+],
+[
+"beck",
+"s"
+]
+],
+"begin": 1975,
+"type": "Person",
+"mbid": "3ae2fb37-8a23-429d-9920-bac811c4fc22"
+},
+{
+"id": "john-butler-trio",
+"name": "John Butler Trio",
+"country": "AU",
+"g": "",
+"albums": [
+{
+"t": "Sunrise Over Sea",
+"y": 2004
+},
+{
+"t": "Grand National",
+"y": 2007
+},
+{
+"t": "April Uprising",
+"y": 2010
+}
+],
+"subs": [
+"alt-country-americana"
+],
+"sim": [
+[
+"gram-parsons",
+"s"
+],
+[
+"the-flying-burrito-brothers",
+"s"
+],
+[
+"emmylou-harris",
+"s"
+],
+[
+"uncle-tupelo",
+"s"
+],
+[
+"lucinda-williams",
+"s"
+],
+[
+"gillian-welch",
+"s"
+],
+[
+"neko-case",
+"s"
+],
+[
+"jason-isbell",
+"s"
+],
+[
+"sturgill-simpson",
+"s"
+],
+[
+"kacey-musgraves",
+"s"
+]
+],
+"begin": 1998,
+"type": "Group",
+"mbid": "7952b266-9fd4-4a09-a324-7dc84f11b5fc"
 }
 ],
 "countries": {
@@ -217501,13 +217763,13 @@
 "ZM": "Zambie"
 },
 "stats": {
-"artists": 3047,
+"artists": 3051,
 "subgenres": 254,
 "families": 18,
-"albums": 5693,
-"women": 1004,
+"albums": 5701,
+"women": 1005,
 "countries": 78,
-"mb": 2994,
+"mb": 2998,
 "verifiedAlbums": 1725
 }
 }

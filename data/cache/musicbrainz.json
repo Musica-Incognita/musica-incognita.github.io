@@ -36617,5 +36617,41 @@
 "begin": 2008,
 "albums": {},
 "top": []
+},
+"maximum-the-hormone": {
+"mbid": "fb01635c-51fc-4cad-b71f-62e18bb3433b",
+"country": "JP",
+"gender": null,
+"type": "Group",
+"begin": 1998,
+"albums": {},
+"top": []
+},
+"jacob-collier": {
+"mbid": "1df15ee0-b52b-4315-9cb9-bc5a27a685e9",
+"country": "GB",
+"gender": "male",
+"type": "Person",
+"begin": 1994,
+"albums": {},
+"top": []
+},
+"jack-white": {
+"mbid": "3ae2fb37-8a23-429d-9920-bac811c4fc22",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1975,
+"albums": {},
+"top": []
+},
+"john-butler-trio": {
+"mbid": "7952b266-9fd4-4a09-a324-7dc84f11b5fc",
+"country": "AU",
+"gender": null,
+"type": "Group",
+"begin": 1998,
+"albums": {},
+"top": []
 }
 }
