@@ -35,7 +35,7 @@ Soft Cell | GB | | Non-Stop Erotic Cabaret (1981)
 Tears for Fears | GB | | Songs from the Big Chair (1985); The Hurting (1983); The Seeds of Love (1989)
 Duran Duran | GB | | Rio (1982); Duran Duran (1981)
 Alphaville | DE | | Forever Young (1984)
-@Kraftwerk
+@Kraftwerk : The Man-Machine
 @New Order
 
 ## Techno-pop japonais | 1978-1990 | YMO et la scène tokyoïte qui a inventé une électro-pop futuriste.
@@ -276,7 +276,7 @@ Miss K8 | UA | f | Magnolia (2018)
 Partyraiser | NL | | Get the Party Raised (2013)
 
 ## Breakbeat hardcore & rave UK | 1990-1993 | Breakbeats accélérés, pianos rave, samples rugueux : l'ancêtre direct de la jungle.
-The Prodigy | GB | | The Fat of the Land (1997); Music for the Jilted Generation (1994); Experience (1992)
+@The Prodigy : Experience
 Shut Up and Dance | GB | | Death Is Not the End (1992); Dance Before the Police Come! (1990)
 Altern-8 | GB | | Full On... Mask Hysteria (1992)
 SL2 | GB | | On a Ragga Tip (1992, single)
@@ -294,7 +294,7 @@ The Crystal Method | US | | Vegas (1997); Tweekend (2001)
 Lionrock | GB | | An Instinct for Detection (1996)
 Bentley Rhythm Ace | GB | | Bentley Rhythm Ace (1997)
 Junkie XL | NL | | Saturday Teenage Kick (1997)
-@The Prodigy
+The Prodigy | GB | | The Fat of the Land (1997); Music for the Jilted Generation (1994); Experience (1992)
 
 ## Electronica & rave UK 90s | 1991-2000 | Les grands albums électroniques britanniques des années 90.
 Underworld | GB | | Dubnobasswithmyheadman (1994); Second Toughest in the Infants (1996); Beaucoup Fish (1999)

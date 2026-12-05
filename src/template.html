@@ -152,11 +152,13 @@ function albumLabel(x) {
   if (x.k) t += `<span class="tag">${esc(x.k)}</span>`;
   return t;
 }
+const pickOf = (a, sub) => a.albums[(S[sub] && S[sub].picks && S[sub].picks[a.id]) || 0];
 function card(a, sub) {
+  const al = pickOf(a, sub);
   const subs = a.subs.filter(s => s !== sub).map(s => S[s].name);
   return `<a class="card" href="#/a/${a.id}"><b>${esc(a.name)}${a.g ? ' <span class="fem">♀</span>' : ''}</b>
     <small>${esc(country(a.country))}${subs.length ? ' · aussi : ' + esc(subs.slice(0, 2).join(', ')) : ''}</small>
-    ${a.albums[0] ? `<small>▶ ${esc(a.albums[0].t)} (${a.albums[0].y || '?'})</small>` : ''}</a>`;
+    ${al ? `<small>▶ ${esc(al.t)} (${al.y || '?'})${al.c ? ' <span style="color:var(--acc)">★</span>' : ''}</small>` : ''}</a>`;
 }
 function home() {
   if (anyFilter()) return results();
@@ -205,7 +207,7 @@ function subPage(id) {
   <h3>Les incontournables${shown.length !== ar.length ? ` · ${shown.length}/${ar.length} avec les filtres` : ''}</h3>
   <div class="grid">${shown.map(a => card(a, id)).join('') || '<p class="empty">Aucun artiste de ce sous-genre ne correspond aux filtres.</p>'}</div>
   <h3>Pour commencer la scène : un album par artiste</h3>
-  <ol class="albums">${shown.slice(0, 6).filter(a => a.albums[0]).map(a => `<li><div><span class="t">${esc(a.albums[0].t)}</span> <span class="meta">(${a.albums[0].y})</span><br><span class="meta">${aLink(a)}</span></div></li>`).join('')}</ol>
+  <ol class="albums">${shown.slice(0, 6).filter(a => a.albums[0]).map(a => { const al = pickOf(a, id); return `<li><div><span class="t">${esc(al.t)}</span> <span class="meta">(${al.y})</span>${canonStar(al)}<br><span class="meta">${aLink(a)}</span></div></li>`; }).join('')}</ol>
   ${related.length ? `<h3>Sous-genres voisins</h3><div class="chips">${related.map(x => `<a class="chip" href="#/g/${x}">${esc(S[x].name)} <i>${esc(F[S[x].family].name)}</i></a>`).join('')}</div>` : ''}
   <h3>Dans la même famille</h3><div class="chips">${sib.map(x => `<a class="chip" href="#/g/${x}">${esc(S[x].name)}</a>`).join('')}</div>`;
 }
@@ -219,14 +221,17 @@ function artistPage(id) {
   const s0 = S[a.subs[0]];
   return `<div class="crumb"><a href="#/">Accueil</a> › <a href="#/f/${s0.family}">${esc(F[s0.family].name)}</a> › <a href="#/g/${s0.id}">${esc(s0.name)}</a></div>
   <h2>${esc(a.name)}</h2>
-  <p class="meta">${esc(country(a.country))}${a.begin ? ' · actif depuis ' + a.begin : ''}${fem ? ' · <span class="fem">♀ ' + fem + '</span>' : ''}</p>
+  <p class="meta">${esc(country(a.country))}${a.begin ? ' · actif depuis ' + a.begin : ''}${a.pop ? ' · ' + fmtPop(a.pop) + ' auditeurs ListenBrainz' : ''}${fem ? ' · <span class="fem">♀ ' + fem + '</span>' : ''}</p>
   <div class="chips">${a.subs.map(x => `<a class="chip" href="#/g/${x}">${esc(S[x].name)}</a>`).join('')}</div>
   <h3>Par où commencer</h3>
-  <ol class="albums">${a.albums.map(x => `<li><div><span class="t">${esc(x.t)}</span> <span class="meta">(${x.y || '?'})</span>${x.k ? `<span class="tag">${esc(x.k)}</span>` : ''}${(x.c || []).map(c => `<span class="tag c" title="${esc(c)}">${esc(c)}</span>`).join('')}</div></li>`).join('')}</ol>
+  <ol class="albums">${a.albums.map(x => `<li><div><span class="t">${esc(x.t)}</span> <span class="meta">(${x.y || '?'})</span>${x.k ? `<span class="tag">${esc(x.k)}</span>` : ''}${(x.c || []).map(c => `<span class="tag c">${esc(c)}</span>`).join('')}</div></li>`).join('')}</ol>
+  ${(a.lbTop || []).length ? `<h3>Aussi très écoutés <span style="text-transform:none;letter-spacing:0;font-weight:400">· d’après ListenBrainz</span></h3><div class="chips">${a.lbTop.map(([t, y]) => `<span class="chip">${esc(t)} <i>${y || ''}</i></span>`).join('')}</div>` : ''}
   ${near.length ? `<h3>Artistes proches</h3><div class="chips">${near.map(x => `<a class="chip" href="#/a/${x.a.id}" title="${esc(x.why.split('').map(w => WHY[w]).join(' + '))}">${esc(x.a.name)}${x.a.g ? ' <span class="fem">♀</span>' : ''} <i>${esc(S[x.a.subs[0]].name)}</i></a>`).join('')}</div>` : ''}
   ${scene.length ? `<h3>Même scène</h3><div class="chips">${scene.map(x => `<a class="chip" href="#/a/${x.a.id}">${esc(x.a.name)}${x.a.g ? ' <span class="fem">♀</span>' : ''} <i>${esc(country(x.a.country))}</i></a>`).join('')}</div>` : ''}
   `;
 }
+const fmtPop = n => n >= 1000 ? (n / 1000).toFixed(n >= 10000 ? 0 : 1).replace('.', ',') + ' k' : String(n);
+const canonStar = x => (x.c || []).length ? ` <span class="tag c" title="${esc(x.c.join(' · '))}">★ ${esc(x.c[0])}${x.c.length > 1 ? ' +' + (x.c.length - 1) : ''}</span>` : '';
 const notFound = () => '<p class="empty">Page introuvable. <a href="#/">Retour à l’accueil</a></p>';
 
 function render() {

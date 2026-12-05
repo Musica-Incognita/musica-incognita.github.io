@@ -89,13 +89,14 @@ def parse_seeds(warn):
                 fam["subs"].append(sid)
                 continue
             if line.startswith("@"):
-                refs.append((sub, line[1:].strip(), f.name, ln))
+                nm, _, pick = line[1:].partition(" : ")
+                refs.append((sub, nm.strip(), f.name, ln, pick.strip()))
                 continue
             parts = [p.strip() for p in line.split("|")]
             name = parts[0]
             rest = "|".join(parts[3:]) if len(parts) > 3 else ""
             if len(parts) < 4 or not rest.strip():
-                refs.append((sub, name, f.name, ln))  # ligne « nom seul » = référence
+                refs.append((sub, name, f.name, ln, ""))  # ligne « nom seul » = référence
                 continue
             sims = []
             if " > " in rest:
@@ -106,7 +107,7 @@ def parse_seeds(warn):
             aid = slug(name)
             if aid in artists:
                 warn(f"{f.name}:{ln} doublon « {name} » (déjà défini) -> traité comme référence")
-                refs.append((sub, name, f.name, ln))
+                refs.append((sub, name, f.name, ln, ""))
                 continue
             order += 1
             artists[aid] = {
@@ -116,11 +117,17 @@ def parse_seeds(warn):
             }
             sub["artists"].append(aid)
     byname = {norm(a["name"]): a["id"] for a in artists.values()}
-    for sub, name, fn, ln in refs:
+    for sub, name, fn, ln, pick in refs:
         aid = byname.get(norm(name))
         if not aid:
             warn(f"{fn}:{ln} référence inconnue « {name} »")
             continue
+        if pick:
+            idx = next((i for i, x in enumerate(artists[aid]["albums"]) if norm(x["t"]) == norm(pick)), None)
+            if idx is None:
+                warn(f"{fn}:{ln} album « {pick} » absent de la fiche de {name}")
+            else:
+                sub.setdefault("picks", {})[aid] = idx
         if sub["id"] not in artists[aid]["subs"]:
             artists[aid]["subs"].append(sub["id"])
             sub["artists"].append(aid)

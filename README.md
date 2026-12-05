@@ -1,0 +1,60 @@
+# New Music Finder
+
+Une page web locale, unique et minimale, pour **explorer la musique par scènes** : pour chaque sous-genre précis
+(jungle, neurofunk, dub, city pop, spiritual jazz, coldwave…), les artistes incontournables ; pour chaque artiste,
+**3 albums par lesquels commencer** et des **liens vers des artistes proches**.
+
+Ce n'est ni un lecteur, ni un catalogue exhaustif, ni un agrégateur de liens : juste une base à parcourir.
+
+## Utilisation
+
+Ouvrir `index.html` dans un navigateur (double-clic). Aucun serveur, aucune connexion requise : les données sont
+intégrées dans la page.
+
+- **Arborescence à gauche** : familles → sous-genres (avec le nombre d'artistes correspondant aux filtres).
+- **Filtres** : famille, pays, artistes féminines (femmes solo / groupes féminins, ou y compris groupes menés par
+  une femme), décennie des débuts. Avec un filtre actif, l'accueil liste tous les artistes correspondants par sous-genre.
+- **Recherche** (touche `/`) : artistes, albums, sous-genres.
+- **Au hasard** : un artiste tiré au sort parmi ceux qui passent les filtres.
+- **Fiche artiste** : 3 albums conseillés (★ = présent dans un classement Rolling Stone 500 / Pitchfork),
+  albums les plus écoutés selon ListenBrainz, artistes proches (lien éditorial ou auditeurs communs) et même scène.
+
+## Les données
+
+| Source | Rôle |
+|---|---|
+| Sélection éditoriale (`data/seeds/*.txt`) | Taxonomie des sous-genres, artistes incontournables, 3 albums d'entrée, liens transversaux, pays, artistes féminines |
+| [MusicBrainz](https://musicbrainz.org) | Identification de chaque artiste, vérification de l'existence et de l'année des albums, contrôle du pays et du genre |
+| [ListenBrainz](https://listenbrainz.org) | Popularité (nombre d'auditeurs) pour classer les artistes d'une scène, albums les plus écoutés, artistes similaires (sessions d'écoute) |
+| Rolling Stone *500 Greatest Albums* (2020/2023) | Badge « classique » sur les albums + détection des grands noms manquants |
+| Pitchfork, meilleurs albums des années 60/70/80/90/2010 | Idem |
+
+RateYourMusic n'a pas pu être utilisé : le site bloque tout accès automatisé (HTTP 403) et n'a pas d'API.
+
+### Format des seeds
+
+```
+# FAMILY Drum & bass
+## Jungle | 1992-1997 | Description courte du sous-genre.
+Goldie | GB | | Timeless (1995); Saturnz Return (1998); The Journey Man (2017) > Rufige Kru, A Guy Called Gerald
+DJ Rap | GB | f | Learning Curve (1999)
+@A Guy Called Gerald : Black Secret Technology
+```
+
+- `Artiste | pays ISO | genre | albums > proches` ; genre : `f` = femme ou groupe féminin, `fx` = groupe mixte mené
+  par une femme, vide sinon.
+- Albums : `Titre (année)` ou `Titre (année, compil|live|EP|single|BO)`, dans l'ordre de recommandation.
+- `@Artiste` ajoute un artiste déjà défini à un autre sous-genre ; `@Artiste : Album` précise l'album à mettre en
+  avant dans ce sous-genre.
+- `data/overrides.json` (facultatif) permet de corriger pays/genre : `{"slug-artiste": {"country": "FR", "g": "f"}}`.
+
+### Reconstruire
+
+```sh
+python3 scripts/enrich.py      # interroge MusicBrainz/ListenBrainz (incrémental, cache dans data/cache/raw)
+python3 scripts/canon.py       # classements Rolling Stone / Pitchfork
+python3 scripts/build.py       # génère data/db.json et index.html
+```
+
+Fichiers de contrôle produits : `data/verification-report.tsv` (albums introuvables, pays/genre divergents),
+`data/build-warnings.txt`, `data/canon-unmatched.tsv` (albums classés dont l'artiste ou l'album manque à la base).

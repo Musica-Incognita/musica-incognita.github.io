@@ -1581,7 +1581,10 @@
 "tears-for-fears",
 "duran-duran",
 "alphaville"
-]
+],
+"picks": {
+"kraftwerk": 1
+}
 },
 {
 "id": "techno-pop-japonais",
@@ -1981,7 +1984,6 @@
 "era": "1990-1993",
 "desc": "Breakbeats accélérés, pianos rave, samples rugueux : l'ancêtre direct de la jungle.",
 "artists": [
-"the-prodigy",
 "shut-up-and-dance",
 "altern-8",
 "sl2",
@@ -1989,8 +1991,12 @@
 "rufige-kru",
 "the-hyper-on-experience",
 "orbital",
-"4hero"
-]
+"4hero",
+"the-prodigy"
+],
+"picks": {
+"the-prodigy": 2
+}
 },
 {
 "id": "big-beat",
@@ -1999,14 +2005,14 @@
 "era": "1995-2000",
 "desc": "Breakbeats massifs, samples rock et rave, tubes de stade.",
 "artists": [
-"the-prodigy",
 "the-chemical-brothers",
 "fatboy-slim",
 "propellerheads",
 "the-crystal-method",
 "lionrock",
 "bentley-rhythm-ace",
-"junkie-xl"
+"junkie-xl",
+"the-prodigy"
 ]
 },
 {
@@ -2248,7 +2254,10 @@
 "dillinja",
 "lemon-d",
 "origin-unknown"
-]
+],
+"picks": {
+"a-guy-called-gerald": 1
+}
 },
 {
 "id": "atmospheric-intelligent-d-b",
@@ -3253,7 +3262,11 @@
 "billy-cobham",
 "roy-ayers",
 "azymuth"
-]
+],
+"picks": {
+"miles-davis": 1,
+"herbie-hancock": 1
+}
 },
 {
 "id": "jazz-europeen-ecm",
@@ -3697,7 +3710,10 @@
 "anna-calvi",
 "kae-tempest",
 "perfume-genius"
-]
+],
+"picks": {
+"david-bowie": 2
+}
 },
 {
 "id": "pop-experimentale-indie-pop-2000s",
@@ -49471,72 +49487,6 @@
 ]
 },
 {
-"id": "the-prodigy",
-"name": "The Prodigy",
-"country": "GB",
-"g": "",
-"albums": [
-{
-"t": "The Fat of the Land",
-"y": 1997
-},
-{
-"t": "Music for the Jilted Generation",
-"y": 1994
-},
-{
-"t": "Experience",
-"y": 1992
-}
-],
-"subs": [
-"breakbeat-hardcore-rave-uk",
-"big-beat"
-],
-"sim": [
-[
-"shut-up-and-dance",
-"s"
-],
-[
-"altern-8",
-"s"
-],
-[
-"sl2",
-"s"
-],
-[
-"acen",
-"s"
-],
-[
-"rufige-kru",
-"s"
-],
-[
-"the-hyper-on-experience",
-"s"
-],
-[
-"orbital",
-"s"
-],
-[
-"4hero",
-"s"
-],
-[
-"the-chemical-brothers",
-"s"
-],
-[
-"fatboy-slim",
-"s"
-]
-]
-},
-{
 "id": "shut-up-and-dance",
 "name": "Shut Up and Dance",
 "country": "GB",
@@ -49556,10 +49506,6 @@
 ],
 "sim": [
 [
-"the-prodigy",
-"s"
-],
-[
 "altern-8",
 "s"
 ],
@@ -49585,6 +49531,10 @@
 ],
 [
 "4hero",
+"s"
+],
+[
+"the-prodigy",
 "s"
 ]
 ]
@@ -49605,10 +49555,6 @@
 ],
 "sim": [
 [
-"the-prodigy",
-"s"
-],
-[
 "shut-up-and-dance",
 "s"
 ],
@@ -49634,6 +49580,10 @@
 ],
 [
 "4hero",
+"s"
+],
+[
+"the-prodigy",
 "s"
 ]
 ]
@@ -49655,10 +49605,6 @@
 ],
 "sim": [
 [
-"the-prodigy",
-"s"
-],
-[
 "shut-up-and-dance",
 "s"
 ],
@@ -49685,6 +49631,10 @@
 [
 "4hero",
 "s"
+],
+[
+"the-prodigy",
+"s"
 ]
 ]
 },
@@ -49703,10 +49653,6 @@
 "breakbeat-hardcore-rave-uk"
 ],
 "sim": [
-[
-"the-prodigy",
-"s"
-],
 [
 "shut-up-and-dance",
 "s"
@@ -49733,6 +49679,10 @@
 ],
 [
 "4hero",
+"s"
+],
+[
+"the-prodigy",
 "s"
 ]
 ]
@@ -49758,10 +49708,6 @@
 "e"
 ],
 [
-"the-prodigy",
-"s"
-],
-[
 "shut-up-and-dance",
 "s"
 ],
@@ -49788,6 +49734,10 @@
 [
 "4hero",
 "s"
+],
+[
+"the-prodigy",
+"s"
 ]
 ]
 },
@@ -49807,10 +49757,6 @@
 "breakbeat-hardcore-rave-uk"
 ],
 "sim": [
-[
-"the-prodigy",
-"s"
-],
 [
 "shut-up-and-dance",
 "s"
@@ -49837,6 +49783,10 @@
 ],
 [
 "4hero",
+"s"
+],
+[
+"the-prodigy",
 "s"
 ]
 ]
@@ -49866,10 +49816,6 @@
 ],
 "sim": [
 [
-"the-prodigy",
-"s"
-],
-[
 "shut-up-and-dance",
 "s"
 ],
@@ -49895,6 +49841,10 @@
 ],
 [
 "4hero",
+"s"
+],
+[
+"the-prodigy",
 "s"
 ],
 [
@@ -49932,10 +49882,6 @@
 ],
 "sim": [
 [
-"the-prodigy",
-"s"
-],
-[
 "shut-up-and-dance",
 "s"
 ],
@@ -49961,6 +49907,10 @@
 ],
 [
 "orbital",
+"s"
+],
+[
+"the-prodigy",
 "s"
 ],
 [
@@ -49997,10 +49947,6 @@
 ],
 "sim": [
 [
-"the-prodigy",
-"s"
-],
-[
 "fatboy-slim",
 "s"
 ],
@@ -50022,6 +49968,10 @@
 ],
 [
 "junkie-xl",
+"s"
+],
+[
+"the-prodigy",
 "s"
 ]
 ]
@@ -50050,10 +50000,6 @@
 ],
 "sim": [
 [
-"the-prodigy",
-"s"
-],
-[
 "the-chemical-brothers",
 "s"
 ],
@@ -50076,6 +50022,10 @@
 [
 "junkie-xl",
 "s"
+],
+[
+"the-prodigy",
+"s"
 ]
 ]
 },
@@ -50094,10 +50044,6 @@
 "big-beat"
 ],
 "sim": [
-[
-"the-prodigy",
-"s"
-],
 [
 "the-chemical-brothers",
 "s"
@@ -50120,6 +50066,10 @@
 ],
 [
 "junkie-xl",
+"s"
+],
+[
+"the-prodigy",
 "s"
 ]
 ]
@@ -50144,10 +50094,6 @@
 ],
 "sim": [
 [
-"the-prodigy",
-"s"
-],
-[
 "the-chemical-brothers",
 "s"
 ],
@@ -50169,6 +50115,10 @@
 ],
 [
 "junkie-xl",
+"s"
+],
+[
+"the-prodigy",
 "s"
 ]
 ]
@@ -50189,10 +50139,6 @@
 ],
 "sim": [
 [
-"the-prodigy",
-"s"
-],
-[
 "the-chemical-brothers",
 "s"
 ],
@@ -50214,6 +50160,10 @@
 ],
 [
 "junkie-xl",
+"s"
+],
+[
+"the-prodigy",
 "s"
 ]
 ]
@@ -50234,10 +50184,6 @@
 ],
 "sim": [
 [
-"the-prodigy",
-"s"
-],
-[
 "the-chemical-brothers",
 "s"
 ],
@@ -50260,6 +50206,10 @@
 [
 "junkie-xl",
 "s"
+],
+[
+"the-prodigy",
+"s"
 ]
 ]
 },
@@ -50278,10 +50228,6 @@
 "big-beat"
 ],
 "sim": [
-[
-"the-prodigy",
-"s"
-],
 [
 "the-chemical-brothers",
 "s"
@@ -50304,6 +50250,76 @@
 ],
 [
 "bentley-rhythm-ace",
+"s"
+],
+[
+"the-prodigy",
+"s"
+]
+]
+},
+{
+"id": "the-prodigy",
+"name": "The Prodigy",
+"country": "GB",
+"g": "",
+"albums": [
+{
+"t": "The Fat of the Land",
+"y": 1997
+},
+{
+"t": "Music for the Jilted Generation",
+"y": 1994
+},
+{
+"t": "Experience",
+"y": 1992
+}
+],
+"subs": [
+"big-beat",
+"breakbeat-hardcore-rave-uk"
+],
+"sim": [
+[
+"shut-up-and-dance",
+"s"
+],
+[
+"altern-8",
+"s"
+],
+[
+"sl2",
+"s"
+],
+[
+"acen",
+"s"
+],
+[
+"rufige-kru",
+"s"
+],
+[
+"the-hyper-on-experience",
+"s"
+],
+[
+"orbital",
+"s"
+],
+[
+"4hero",
+"s"
+],
+[
+"the-chemical-brothers",
+"s"
+],
+[
+"fatboy-slim",
 "s"
 ]
 ]
