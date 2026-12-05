@@ -11,7 +11,7 @@
 
 Usage : python3 scripts/enrich.py [étape ...]   (sans argument : toutes)
 """
-import json, sys, time, re, urllib.request, urllib.parse, urllib.error
+import json, os, sys, time, re, urllib.request, urllib.parse, urllib.error
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).parent))
@@ -21,6 +21,7 @@ ROOT = build.ROOT
 RAW = ROOT / "data" / "cache" / "raw"
 RAW.mkdir(parents=True, exist_ok=True)
 UA = "NewMusicFinder/0.1 (personal, non-commercial music discovery project)"
+LB_TOKEN = os.environ.get("LISTENBRAINZ_TOKEN", "").strip()  # jeton personnel : https://listenbrainz.org/settings/
 LB_SIM_ALGO = "session_based_days_7500_session_300_contribution_5_threshold_10_limit_100_filter_True_skip_30"
 norm = build.norm
 
@@ -34,8 +35,10 @@ def get(url, kind="mb", data=None, tries=5):
         if wait > 0:
             time.sleep(wait)
         _last[kind] = time.time()
-        req = urllib.request.Request(url, data=data, headers={"User-Agent": UA, "Accept": "application/json",
-                                                              **({"Content-Type": "application/json"} if data else {})})
+        hdr = {"User-Agent": UA, "Accept": "application/json"}
+        if data: hdr["Content-Type"] = "application/json"
+        if kind == "lb" and LB_TOKEN: hdr["Authorization"] = "Token " + LB_TOKEN
+        req = urllib.request.Request(url, data=data, headers=hdr)
         try:
             with urllib.request.urlopen(req, timeout=40) as r:
                 return json.loads(r.read().decode())
@@ -175,24 +178,33 @@ def stage_mbrg(artists):
         rgs = top.get(c["mbid"], [])
         if any(not match_album(x["t"], rgs) for x in a["albums"]):
             todo.append(c["mbid"])
-        # candidats alternatifs quand rien ne correspond
-        if not any(match_album(x["t"], rgs) for x in a["albums"]):
-            todo += [x["mbid"] for x in ranked_candidates(a, cand)[1:3] if x["mbid"] not in full]
+    # 2e passe : candidats alternatifs pour les artistes dont aucune discographie récupérée ne contient un album de la seed
+    for a in artists.values():
+        cs = ranked_candidates(a, cand)[:3]
+        fetched = [c for c in cs if c["mbid"] in full]
+        if fetched and a["albums"] and not any(match_album(x["t"], top.get(c["mbid"], []) + full[c["mbid"]]) for c in fetched for x in a["albums"]):
+            todo += [c["mbid"] for c in cs if c["mbid"] not in full]
     todo = list(dict.fromkeys(todo))
-    print(f"[mbrg] {len(todo)} discographies complètes à récupérer")
+    print(f"[mbrg] {len(todo)} artistes à vérifier sur MusicBrainz")
+    titles = {}
+    for a in artists.values():
+        for c in ranked_candidates(a, cand)[:3]:
+            titles.setdefault(c["mbid"], []).extend(x["t"] for x in a["albums"])
     for i, m in enumerate(todo):
-        out, off = [], 0
-        while True:
-            d = get("https://musicbrainz.org/ws/2/release-group?" + urllib.parse.urlencode(
-                {"artist": m, "fmt": "json", "limit": 100, "offset": off}))
-            if not d: break
-            for x in d.get("release-groups", []):
-                y = (x.get("first-release-date") or "")[:4]
-                out.append({"t": x["title"], "id": x["id"], "type": x.get("primary-type"), "y": int(y) if y.isdigit() else None})
-            off += 100
-            if off >= d.get("release-group-count", 0) or off >= 400: break
+        ts = list(dict.fromkeys(titles.get(m, [])))[:6]
+        if not ts:
+            full[m] = []; continue
+        def q(t):
+            t = re.sub(r'[\\"+\-!(){}\[\]^~*?:/]|&&|\|\|', " ", t).strip()
+            return f'releasegroup:"{t}"'
+        query = f'arid:{m} AND (' + " OR ".join(q(t) for t in ts) + ")"
+        d = get("https://musicbrainz.org/ws/2/release-group/?" + urllib.parse.urlencode({"query": query, "fmt": "json", "limit": 100}))
+        out = []
+        for x in (d or {}).get("release-groups", []):
+            y = (x.get("first-release-date") or "")[:4]
+            out.append({"t": x["title"], "id": x["id"], "type": x.get("primary-type"), "y": int(y) if y.isdigit() else None})
         full[m] = out
-        if i % 20 == 0:
+        if i % 25 == 0:
             jsave("mb_rgs.json", full); print(f"  {i}/{len(todo)}", end="\r", flush=True)
     jsave("mb_rgs.json", full)
     print()
@@ -276,5 +288,12 @@ STAGES = {"mb": stage_mb, "lbtop": stage_lbtop, "mbrg": stage_mbrg, "lbpop": sta
 
 if __name__ == "__main__":
     arts = load_artists()
-    for s in (sys.argv[1:] or list(STAGES)):
+    stages = sys.argv[1:] or list(STAGES)
+    if not LB_TOKEN:
+        skipped = [x for x in stages if x.startswith("lb")]
+        stages = [x for x in stages if not x.startswith("lb")]
+        if skipped:
+            print(f"Pas de LISTENBRAINZ_TOKEN : étapes ListenBrainz ignorées ({', '.join(skipped)}). "
+                  "Albums vérifiés via MusicBrainz uniquement.")
+    for s in stages:
         STAGES[s](arts)
