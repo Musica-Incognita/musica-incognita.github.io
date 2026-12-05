@@ -83,11 +83,10 @@ ul.inl small{color:var(--mut)}
 </header>
 <div class="layout">
 <aside>
-  <label for="fFam">Famille</label><select id="fFam"></select>
   <label for="fCountry">Pays</label><select id="fCountry"></select>
   <label class="chk"><input type="checkbox" id="fFem"> Artistes féminines uniquement</label>
   <label class="chk"><input type="checkbox" id="fCanon"> Avec un album classé <span class="star">★</span></label>
-  <label for="fDec">Décennie des débuts</label><select id="fDec"></select>
+  <label for="fDec">Décennie de l’album</label><select id="fDec"></select>
   <div style="margin-top:12px"><button class="btn" id="reset">Réinitialiser</button></div>
   <h4>Sommaire</h4>
   <div class="tree" id="tree"></div>
@@ -105,24 +104,24 @@ const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const flag = c => c && c.length === 2 && /^[A-Z]{2}$/.test(c) && c !== 'XW' ? String.fromCodePoint(...[...c].map(x => 127397 + x.charCodeAt(0))) : '';
 const country = c => DB.countries[c] || c;
 const firstYear = a => Math.min(...a.albums.map(x => x.y || 9999).concat([a.begin || 9999]));
-DB.artists.forEach((a, i) => { a.order = i; const y = firstYear(a); a.dec = y < 9999 ? Math.floor(y / 10) * 10 : null; a.fam = [...new Set(a.subs.map(s => S[s].family))]; });
+DB.artists.forEach((a, i) => { a.order = i; a.decs = [...new Set(a.albums.filter(x => x.y).map(x => Math.floor(x.y / 10) * 10))]; a.fam = [...new Set(a.subs.map(s => S[s].family))]; });
 
 // ---------- filtres ----------
-const st = { fam: '', country: '', fem: '', dec: '', canon: '' };
+const st = { country: '', fem: '', dec: '', canon: '' };
 (() => { const u = new URLSearchParams(location.search); for (const k in st) st[k] = u.get(k) || ''; })();
 function saveUrl() {
   const u = new URLSearchParams(); for (const k in st) if (st[k]) u.set(k, st[k]);
   const q = u.toString(); history.replaceState(null, '', location.pathname + (q ? '?' + q : '') + location.hash);
 }
 function pass(a, ignore) {
-  if (st.fam && ignore !== 'fam' && !a.fam.includes(st.fam)) return false;
   if (st.country && ignore !== 'country' && a.country !== st.country) return false;
   if (st.fem && !(a.g === 'f' || a.g === 'fx')) return false;
-  if (st.canon && !a.albums.some(x => x.c)) return false;
-  if (st.dec && ignore !== 'dec' && String(a.dec) !== st.dec) return false;
+  if ((st.canon || st.dec) && !a.albums.some(x => albumOk(x, ignore))) return false;
   return true;
 }
-const anyFilter = () => st.fam || st.country || st.fem || st.dec || st.canon;
+const anyFilter = () => st.country || st.fem || st.dec || st.canon;
+// critères qui portent sur les albums : album classé, décennie de sortie
+const albumOk = (x, ignore) => (!st.canon || x.c) && (!st.dec || ignore === 'dec' || (x.y && String(Math.floor(x.y / 10) * 10) === st.dec));
 function fillSelects() {
   const cnt = (key, fn) => { const m = {}; DB.artists.filter(a => pass(a, key)).forEach(a => fn(a).forEach(k => m[k] = (m[k] || 0) + 1)); return m; };
   const cc = cnt('country', a => [a.country]);
@@ -133,10 +132,7 @@ function fillSelects() {
     .map(c => `<option value="${c}">${esc(country(c))} (${cc[c] || 0})</option>`).join('');
   $('#fCountry').value = cur;
   const fc = cnt('fam', a => a.fam);
-  $('#fFam').innerHTML = '<option value="">Toutes les familles</option>' + DB.families
-    .map(f => `<option value="${f.id}">${esc(f.name)} (${fc[f.id] || 0})</option>`).join('');
-  $('#fFam').value = st.fam;
-  const dc = cnt('dec', a => a.dec ? [a.dec] : []);
+  const dc = cnt('dec', a => [...new Set(a.albums.filter(x => x.y && albumOk(x, 'dec')).map(x => Math.floor(x.y / 10) * 10))]);
   $('#fDec').innerHTML = '<option value="">Toutes</option>' + Object.keys(dc).sort()
     .map(d => `<option value="${d}">${d}s (${dc[d]})</option>`).join('');
   $('#fDec').value = st.dec;
@@ -146,10 +142,10 @@ function fillSelects() {
 function tree() {
   const cur = location.hash.match(/^#\/g\/(.+)/)?.[1];
   const curFam = cur ? S[cur]?.family : (location.hash.match(/^#\/f\/(.+)/)?.[1]);
-  $('#tree').innerHTML = DB.families.filter(f => !st.fam || f.id === st.fam).map(f => {
+  $('#tree').innerHTML = DB.families.map(f => {
     const subs = f.subs.map(id => { const n = S[id].artists.filter(x => pass(A[x])).length; return { id, n }; });
     const tot = DB.artists.filter(a => a.fam.includes(f.id) && pass(a)).length;
-    return `<details ${st.fam || f.id === curFam ? 'open' : ''} style="${tot ? '' : 'opacity:.35'}"><summary><a href="#/f/${f.id}">${esc(f.name)}</a> <span>${tot}</span></summary>` +
+    return `<details ${f.id === curFam ? 'open' : ''} style="${tot ? '' : 'opacity:.35'}"><summary><a href="#/f/${f.id}">${esc(f.name)}</a> <span>${tot}</span></summary>` +
       subs.map(s => `<a href="#/g/${s.id}" class="s ${s.id === cur ? 'cur' : ''} ${s.n ? '' : 'zero'}">${esc(S[s.id].name)}<span>${s.n}</span></a>`).join('') + '</details>';
   }).join('');
 }
@@ -160,7 +156,7 @@ const femMark = a => a.g ? ` <span class="fem" title="${femTitle(a)}">♀</span>
 const aLink = a => `<a href="#/a/${a.id}">${esc(a.name)}</a>${femMark(a)}`;
 const sLink = id => `<a href="#/g/${id}">${esc(S[id].name)}</a>`;
 const pickOf = (a, sub) => { const p = a.albums[(S[sub] && S[sub].picks && S[sub].picks[a.id]) || 0];
-  return st.canon && p && !p.c ? (a.albums.find(x => x.c) || p) : p; };
+  return p && (st.canon || st.dec) && !albumOk(p) ? (a.albums.find(x => albumOk(x)) || p) : p; };
 const fmtPop = n => n >= 1000 ? (n / 1000).toFixed(n >= 10000 ? 0 : 1).replace('.', ',') + ' k' : String(n);
 const star = x => x && x.c ? ` <span class="star" title="${esc(x.c.join(' · '))}">★</span>` : '';
 const albumTxt = x => x ? `<i>${esc(x.t)}</i> (${x.y || '?'})${x.k ? `<span class="tag">${esc(x.k)}</span>` : ''}${star(x)}` : '';
@@ -178,6 +174,7 @@ function artistTable(list, sub, col) {
       return `<tr><td class="n">${i + 1}</td><td>${aLink(a)}</td><td>${esc(country(a.country))}</td><td>${albumTxt(pickOf(a, s))}</td><td>${other}</td></tr>`; }).join('') + '</table>';
 }
 function home() {
+  if (anyFilter()) return results();
   const s = DB.stats;
   return `<h2>Bienvenue sur New Music Finder</h2>
   <p class="lead">Une encyclopédie de poche pour découvrir des scènes musicales : <b>${s.artists}</b> artistes, <b>${s.albums}</b> albums conseillés,
@@ -193,11 +190,10 @@ function results() {
   const parts = [];
   if (st.fem) parts.push('artistes féminines');
   if (st.country) parts.push(country(st.country));
-  if (st.dec) parts.push('débuts dans les années ' + st.dec);
-  if (st.fam) parts.push(F[st.fam].name);
+  if (st.dec) parts.push('albums des années ' + st.dec);
   if (st.canon) parts.push('avec un album classé ★');
   const bySub = {};
-  list.forEach(a => a.subs.forEach(s => { if (!st.fam || S[s].family === st.fam) (bySub[s] = bySub[s] || []).push(a); }));
+  list.forEach(a => a.subs.forEach(s => (bySub[s] = bySub[s] || []).push(a)));
   return `<h2>Recherche filtrée</h2><div class="sub-t">${esc(parts.join(' · '))} — ${list.length} artiste${list.length > 1 ? 's' : ''}</div>
    ${list.length ? '' : '<p class="empty">Aucun artiste ne correspond à ces filtres.</p>'}
    ${DB.subgenres.filter(s => bySub[s.id]).map(s => `<h3>${sLink(s.id)} <small>· ${esc(F[s.family].name)}</small></h3>
@@ -256,7 +252,7 @@ function subPage(id) {
 const WHY = { e: 'lien éditorial', l: 'auditeurs communs (ListenBrainz)', s: 'même scène' };
 function artistPage(id) {
   const a = A[id]; if (!a) return notFound();
-  const sims = a.sim.map(([b, why]) => ({ a: A[b], why }));
+  const sims = a.sim.map(([b, why]) => ({ a: A[b], why })).filter(x => pass(x.a));
   const near = sims.filter(x => x.why !== 's');
   const scene = sims.filter(x => x.why === 's');
   const s0 = S[a.subs[0]];
@@ -276,7 +272,7 @@ function artistPage(id) {
   </table>
   <p class="lead"><b>${esc(a.name)}</b> est ${kind(a)} (${esc(country(a.country))}), figure ${a.subs.length > 1 ? 'des scènes' : 'de la scène'} ${listFr(a.subs.map(sLink))}.${a.g ? ' <span class="fem">♀</span>' : ''}</p>
   <h3>Par où commencer</h3>
-  <ol class="al">${a.albums.map(x => `<li>${albumTxt(x)}${(x.c || []).map(c => `<span class="tag c">${esc(c)}</span>`).join('')}</li>`).join('')}</ol>
+  <ol class="al">${a.albums.map(x => `<li style="${(st.canon || st.dec) && !albumOk(x) ? 'opacity:.4' : ''}">${albumTxt(x)}${(x.c || []).map(c => `<span class="tag c">${esc(c)}</span>`).join('')}</li>`).join('')}</ol>
   ${(a.lbTop || []).length ? `<p class="hat">Aussi très écoutés (ListenBrainz) : ${a.lbTop.map(([t, y]) => `<i>${esc(t)}</i>${y ? ' (' + y + ')' : ''}`).join(', ')}.</p>` : ''}
   ${near.length ? `<h3>Artistes proches</h3>${inl(near.map(x => `${aLink(x.a)} <small title="${esc(x.why.split('').map(w => WHY[w]).join(' + '))}">(${esc(S[x.a.subs[0]].name)})</small>`))}` : ''}
   ${scene.length ? `<h3>Même scène</h3>${inl(scene.map(x => `${aLink(x.a)} <small>(${esc(country(x.a.country))})</small>`))}` : ''}`;
@@ -291,10 +287,9 @@ function render() {
   else if (h.startsWith('#/r')) html = anyFilter() ? results() : home();
   else html = home();
   const fl = [];
-  if (st.fam) fl.push('famille : ' + esc(F[st.fam].name));
   if (st.country) fl.push('pays : ' + esc(country(st.country)));
   if (st.fem) fl.push('artistes féminines ♀');
-  if (st.dec) fl.push('débuts : années ' + st.dec);
+  if (st.dec) fl.push('albums des années ' + st.dec);
   if (st.canon) fl.push('album classé ★');
   const banner = fl.length ? `<div class="filt">Filtres actifs — ${fl.join(' · ')} · <a href="#" id="clearf">effacer</a></div>` : '';
   $('#main').innerHTML = '<div class="w">' + banner + html + `<div class="foot">Données : sélection éditoriale, vérifiée et enrichie via MusicBrainz & ListenBrainz (voir README). ${DB.stats.mb} artistes identifiés sur MusicBrainz, ${DB.stats.verifiedAlbums} albums vérifiés.</div></div>`;
@@ -302,17 +297,11 @@ function render() {
   const c = $('#clearf'); if (c) c.onclick = e => { e.preventDefault(); $('#reset').click(); };
 }
 function onFilter() {
-  st.fam = $('#fFam').value; st.country = $('#fCountry').value; st.fem = $('#fFem').checked ? '1' : ''; st.canon = $('#fCanon').checked ? '1' : ''; st.dec = $('#fDec').value;
-  goFilters();
+  st.country = $('#fCountry').value; st.fem = $('#fFem').checked ? '1' : ''; st.canon = $('#fCanon').checked ? '1' : ''; st.dec = $('#fDec').value;
+  render();
 }
-// un changement de filtre emmène sur la page correspondante : famille choisie -> page de la famille,
-// autres filtres seuls -> liste filtrée, aucun filtre -> accueil
-function goFilters() {
-  const target = st.fam ? '#/f/' + st.fam : anyFilter() ? '#/r' : '#/';
-  if (location.hash === target) render(); else location.hash = target;
-}
-['#fFam', '#fCountry', '#fFem', '#fCanon', '#fDec'].forEach(s => $(s).addEventListener('change', onFilter));
-$('#reset').onclick = () => { st.fam = st.country = st.fem = st.dec = st.canon = ''; goFilters(); };
+['#fCountry', '#fFem', '#fCanon', '#fDec'].forEach(s => $(s).addEventListener('change', onFilter));
+$('#reset').onclick = () => { st.country = st.fem = st.dec = st.canon = ''; render(); };
 $('#rnd').onclick = () => { const l = DB.artists; location.hash = '#/a/' + l[Math.floor(Math.random() * l.length)].id; };
 window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
 

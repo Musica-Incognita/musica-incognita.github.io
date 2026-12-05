@@ -11,13 +11,11 @@ Ce n'est ni un lecteur, ni un catalogue exhaustif, ni un agrégateur de liens : 
 Ouvrir `index.html` dans un navigateur (double-clic). Aucun serveur, aucune connexion requise : les données sont
 intégrées dans la page.
 
-- **Arborescence à gauche** : familles → sous-genres (avec le nombre d'artistes correspondant aux filtres).
-- **Filtres** : famille, pays, case « artistes féminines uniquement » (femmes solo, groupes féminins ou menés par
-  une femme), case « avec un album classé ★ » (artistes ayant au moins un album dans un classement Rolling Stone 500
-  ou Pitchfork ; l’album affiché dans les tableaux devient alors l’album classé), décennie des débuts. Les filtres servent aussi à naviguer : changer un filtre mène à la page correspondante
-  (famille choisie → page de la famille ; pays/♀/décennie seuls → liste filtrée par sous-genre ; aucun → accueil).
-  Entre deux changements, on peut naviguer librement : les filtres restent appliqués (bandeau « Filtres actifs ») et
-  sont conservés dans l'URL.
+- **Filtres** (pays, artistes féminines, avec un album classé ★, décennie de l'album) : ils s'appliquent à la page
+  affichée — tableaux d'une famille ou d'un sous-genre, artistes proches d'une fiche, liste filtrée sur l'accueil.
+  La décennie porte sur les albums conseillés (un artiste correspond s'il a un album sorti dans cette décennie ;
+  combinée avec ★, il faut un album classé de cette décennie). Les filtres sont conservés dans l'URL.
+- **Navigation** : le sommaire à gauche (familles → sous-genres) et les liens de chaque page.
 - **Recherche** (touche `/`) : artistes, albums, sous-genres.
 - **Au hasard** : un artiste tiré au sort dans toute la base (les filtres sont ignorés).
 - **Fiche artiste** : 3 albums conseillés (★ = présent dans un classement Rolling Stone 500 / Pitchfork),
