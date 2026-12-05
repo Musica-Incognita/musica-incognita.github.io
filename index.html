@@ -21,7 +21,7 @@
   --line:light-dark(#e4e4ea,#2a2a31);--line-strong:light-dark(#8e8e98,#686874);--soft:light-dark(#f1f1f5,#1c1c21);--box:light-dark(#f7f7fa,#18181c);--input:light-dark(#fff,#1a1a1f);
   --link:light-dark(#2b3cf0,#9aa5ff);--gold:light-dark(#8f6200,#f0c050);--goldbg:light-dark(#fff4d6,#3a2e10);
   --f-f:light-dark(#b0279f,#f08ae0);--f-m:light-dark(#2f63b0,#8cb4f0);--f-n:light-dark(#18866a,#6fd6b4);
-  --on-fc:#ffffff;--scrim:#0007;
+  --on-fc:#ffffff;--ink:#16161a;--scrim:#0007;
   --logo:conic-gradient(#ff4d6d,#ffb020,#2ec27e,#2b8cf0,#9b5cf6,#ff4d6d);
   /* polices et texte */
   --disp:"Archivo",system-ui,sans-serif;--txt:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
@@ -40,7 +40,7 @@
   --header-h:72px;--side-w:260px;--content-w:1240px;--infobox-w:300px;--gutter:clamp(16px,3vw,40px);
   --dur:.2s}
 /* couleur de famille : --fc pour le texte et les filets (lisible sur bg et --tint), --fs pour les aplats sous texte blanc */
-:root,main,.portal{--fc:light-dark(var(--fcl),var(--fcd));--fs:light-dark(var(--fcl),var(--fsd));--tint:color-mix(in oklch,var(--fc) 11%,var(--bg))}
+:root,main,.portal{--fc:light-dark(var(--fcl),var(--fcd));--fs:light-dark(var(--fsl),var(--fsd));--tint:color-mix(in oklch,light-dark(var(--tbl),var(--fcd)) 11%,var(--bg))}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;background:var(--page);color:var(--fg);font:var(--t-body)/var(--lh-body) var(--txt);overflow-x:clip}
@@ -169,7 +169,7 @@ aside label.chk:has(#fCanon){margin-top:var(--s-3)}
 /* ---------- cartes de famille (accueil) ---------- */
 .portal{overflow:hidden;border-radius:var(--r-md);background:var(--tint);break-inside:avoid}
 .portal h4{margin:0;padding:var(--s-4);background:var(--fs);font:800 var(--t-lg)/1.1 var(--disp);letter-spacing:var(--tr-title)}
-.portal h4 a{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s-2);color:var(--on-fc)}
+.portal h4 a{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s-2);color:var(--on-fs)}
 .portal h4 span{font:500 var(--t-sm) var(--txt);white-space:nowrap}
 .portal ul.inl{margin:0;padding:var(--s-3) var(--s-4) var(--s-1);gap:var(--s-1) var(--s-3);line-height:var(--lh-body)}
 .portal .clip.fits ul.inl{padding-bottom:var(--s-4)}
@@ -194,7 +194,7 @@ table.rk td.p{font-size:var(--t-xs);color:var(--mut)}
 table.rk .eq{display:block;font:400 var(--t-xs) var(--txt);color:var(--mut)}
 /* ---------- infobox ---------- */
 .infobox{float:right;clear:right;width:var(--infobox-w);margin:0 0 var(--s-5) var(--s-7);overflow:hidden;border:var(--bw) solid var(--line);border-radius:var(--r-md);border-collapse:separate;border-spacing:0;background:var(--box);font-size:var(--t-sm)}
-.infobox caption{caption-side:top;padding:var(--s-3) var(--s-4);border-radius:var(--r-md) var(--r-md) 0 0;background:var(--fs);color:var(--on-fc);font:700 var(--t-md)/var(--lh-snug) var(--disp);text-align:left}
+.infobox caption{caption-side:top;padding:var(--s-3) var(--s-4);border-radius:var(--r-md) var(--r-md) 0 0;background:var(--fs);color:var(--on-fs);font:700 var(--t-md)/var(--lh-snug) var(--disp);text-align:left}
 .infobox th{width:40%;padding:var(--s-2) var(--s-2) var(--s-2) var(--s-4);color:var(--mut);font-weight:500;text-align:left;vertical-align:top}
 .infobox td{padding:var(--s-2) var(--s-4) var(--s-2) var(--s-2)}
 .infobox tr+tr th,.infobox tr+tr td{border-top:var(--bw) solid var(--line)}
@@ -337,8 +337,10 @@ const inGamut = (l, c, h) => { const a = c * Math.cos(h * Math.PI / 180), b = c 
   return [4.0767416621 * L - 3.3077115913 * M + .2309699292 * S_, -1.2684380046 * L + 2.6097574011 * M - .3413193965 * S_, -.0041960863 * L - .7034186147 * M + 1.707614701 * S_].every(v => v >= 0 && v <= 1); };
 const vivid = (l, cap, h) => { let lo = 0, hi = .4; for (let k = 0; k < 24; k++) { const m = (lo + hi) / 2; inGamut(l, m, h) ? lo = m : hi = m; }
   return `oklch(${l} ${Math.min(cap, lo * .97).toFixed(3)} ${h})`; };
-// --fcl / --fcd : couleur de famille (texte, filets) en clair / sombre ; --fsd : aplat sous texte blanc en sombre
-const famVars = h => `--fcl:${vivid(.49, .21, h)};--fcd:${vivid(.75, .18, h)};--fsd:${vivid(.43, .17, h)}`;
+// --fcl / --fcd : couleur de famille (texte, filets) en clair / sombre ; --fsl / --fsd : aplats ; --tbl : base du fond teinté en clair.
+// Orange et jaune (55-115°) ne sont vifs qu'en clarté haute : leurs aplats sont clairs, avec un texte encre (--on-fs).
+const famVars = h => { const fcl = vivid(.49, .21, h), bright = h >= 55 && h <= 115, b = vivid(h > 80 ? .87 : .8, .2, h);
+  return `--fcl:${fcl};--fcd:${vivid(.75, .18, h)};--fsl:${bright ? b : fcl};--fsd:${bright ? b : vivid(.43, .17, h)};--tbl:${bright ? b : fcl};--on-fs:${bright ? 'var(--ink)' : 'var(--on-fc)'}`; };
 const setFam = (el, h) => famVars(h).split(';').forEach(d => { const [k, v] = d.split(':'); el.style.setProperty(k, v); });
 setFam(document.documentElement, 45);
 document.documentElement.style.setProperty('--rainbow', 'linear-gradient(90deg,' + DB.families.map(f => vivid(.66, .22, HUE[f.id])).join(',') + ')');
