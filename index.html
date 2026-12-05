@@ -24,7 +24,21 @@ header h1 small{font:12px sans-serif;color:var(--mut);margin-left:6px}
 .layout{display:grid;grid-template-columns:250px 1fr;min-height:calc(100vh - 50px)}
 aside{padding:14px 12px 14px 18px;overflow:auto;position:sticky;top:50px;height:calc(100vh - 50px);font-size:13px}
 aside .box{margin-bottom:14px}
-aside h4,aside label{display:block;font-size:12px;color:var(--mut);margin:10px 0 3px;font-weight:400;border-bottom:1px solid #c8ccd1;padding-bottom:2px}
+aside h4,aside label{display:block;font-size:12px;color:var(--mut);margin:10px 0 3px;font-weight:400}
+aside h4{border-bottom:1px solid #c8ccd1;padding-bottom:2px}
+.ms{position:relative}
+.ms>input{width:100%;padding:4px 6px;border:1px solid var(--line);border-radius:2px;background:#fff;font:inherit}
+.ms .dd{display:none;position:absolute;left:0;right:0;top:28px;z-index:10;background:#fff;border:1px solid var(--line);box-shadow:0 4px 12px #0002;max-height:260px;overflow:auto}
+.ms.open .dd{display:block}
+.ms .dd input{margin:0;flex:none}
+.ms .dd label{display:flex;gap:6px;align-items:center;margin:0;padding:3px 8px;color:var(--fg);font-size:13px;cursor:pointer}
+.ms .dd label:hover{background:var(--soft)}
+.ms .dd label span{margin-left:auto;color:var(--mut);font-size:11px}
+.ms .dd .none{padding:4px 8px;color:var(--mut)}
+.ms .sel{display:flex;flex-wrap:wrap;gap:4px;margin-top:4px}
+.ms .sel span{background:#eaf3ff;border:1px solid #a7d7f9;border-radius:2px;padding:0 4px;font-size:12px}
+.ms .sel b{cursor:pointer;color:var(--mut);margin-left:4px;font-weight:400}
+.ms .sel b:hover{color:#d33}
 aside label.chk{display:flex;gap:6px;align-items:center;border:0;color:var(--fg);font-size:13px;margin-top:10px;cursor:pointer}
 aside select{width:100%;padding:3px;border:1px solid var(--line);border-radius:2px;background:#fff;color:inherit;font:inherit}
 .tree details{margin:1px 0}
@@ -83,10 +97,10 @@ ul.inl small{color:var(--mut)}
 </header>
 <div class="layout">
 <aside>
-  <label for="fCountry">Pays</label><select id="fCountry"></select>
+  <label>Pays</label><div class="ms" id="msCountry"><input placeholder="Rechercher un pays…" autocomplete="off"><div class="dd"></div><div class="sel"></div></div>
   <label class="chk"><input type="checkbox" id="fFem"> Artistes féminines uniquement</label>
   <label class="chk"><input type="checkbox" id="fCanon"> Avec un album classé <span class="star">★</span></label>
-  <label for="fDec">Décennie de l’album</label><select id="fDec"></select>
+  <label>Décennie de l’album</label><div class="ms" id="msDec"><input placeholder="Choisir des décennies…" autocomplete="off"><div class="dd"></div><div class="sel"></div></div>
   <div style="margin-top:12px;display:flex;gap:6px"><button class="btn" id="reset">Réinitialiser</button><button class="btn" id="home" onclick="location.hash='#/'">Accueil</button></div>
   <h4>Sommaire</h4>
   <div class="tree" id="tree"></div>
@@ -107,37 +121,51 @@ const firstYear = a => Math.min(...a.albums.map(x => x.y || 9999).concat([a.begi
 DB.artists.forEach((a, i) => { a.order = i; a.decs = [...new Set(a.albums.filter(x => x.y).map(x => Math.floor(x.y / 10) * 10))]; a.fam = [...new Set(a.subs.map(s => S[s].family))]; });
 
 // ---------- filtres ----------
-const st = { country: '', fem: '', dec: '', canon: '' };
-(() => { const u = new URLSearchParams(location.search); for (const k in st) st[k] = u.get(k) || ''; })();
+// pays et décennies : sélection multiple, combinée en OU à l'intérieur du filtre
+const st = { country: [], fem: '', dec: [], canon: '' };
+(() => { const u = new URLSearchParams(location.search); for (const k in st) { const v = u.get(k) || ''; st[k] = Array.isArray(st[k]) ? (v ? v.split(',') : []) : v; } })();
 function saveUrl() {
-  const u = new URLSearchParams(); for (const k in st) if (st[k]) u.set(k, st[k]);
+  const u = new URLSearchParams(); for (const k in st) { const v = Array.isArray(st[k]) ? st[k].join(',') : st[k]; if (v) u.set(k, v); }
   const q = u.toString(); history.replaceState(null, '', location.pathname + (q ? '?' + q : '') + location.hash);
 }
 function pass(a, ignore) {
-  if (st.country && ignore !== 'country' && a.country !== st.country) return false;
+  if (st.country.length && ignore !== 'country' && !st.country.includes(a.country)) return false;
   if (st.fem && !(a.g === 'f' || a.g === 'fx')) return false;
-  if ((st.canon || st.dec) && !a.albums.some(x => albumOk(x, ignore))) return false;
+  if ((st.canon || st.dec.length) && !a.albums.some(x => albumOk(x, ignore))) return false;
   return true;
 }
-const anyFilter = () => st.country || st.fem || st.dec || st.canon;
+const anyFilter = () => st.country.length || st.fem || st.dec.length || st.canon;
 // critères qui portent sur les albums : album classé, décennie de sortie
-const albumOk = (x, ignore) => (!st.canon || x.c) && (!st.dec || ignore === 'dec' || (x.y && String(Math.floor(x.y / 10) * 10) === st.dec));
+const decOf = x => x.y ? String(Math.floor(x.y / 10) * 10) : '';
+const albumOk = (x, ignore) => (!st.canon || x.c) && (!st.dec.length || ignore === 'dec' || st.dec.includes(decOf(x)));
+const albumFilter = () => st.canon || st.dec.length;
 function fillSelects() {
   const cnt = (key, fn) => { const m = {}; DB.artists.filter(a => pass(a, key)).forEach(a => fn(a).forEach(k => m[k] = (m[k] || 0) + 1)); return m; };
   const cc = cnt('country', a => [a.country]);
-  const cur = st.country;
-  $('#fCountry').innerHTML = '<option value="">Tous les pays</option>' + Object.keys(DB.countries)
-    .sort((x, y) => (cc[y] || 0) - (cc[x] || 0) || DB.countries[x].localeCompare(DB.countries[y]))
-    .filter(c => cc[c] || c === cur)
-    .map(c => `<option value="${c}">${esc(country(c))} (${cc[c] || 0})</option>`).join('');
-  $('#fCountry').value = cur;
-  const fc = cnt('fam', a => a.fam);
-  const dc = cnt('dec', a => [...new Set(a.albums.filter(x => x.y && albumOk(x, 'dec')).map(x => Math.floor(x.y / 10) * 10))]);
-  $('#fDec').innerHTML = '<option value="">Toutes</option>' + Object.keys(dc).sort()
-    .map(d => `<option value="${d}">${d}s (${dc[d]})</option>`).join('');
-  $('#fDec').value = st.dec;
+  multi('#msCountry', 'country', Object.keys(DB.countries).sort((x, y) => DB.countries[x].localeCompare(DB.countries[y], 'fr')), cc, country);
+  const dc = cnt('dec', a => [...new Set(a.albums.filter(x => x.y && albumOk(x, 'dec')).map(decOf))]);
+  multi('#msDec', 'dec', Object.keys(dc).concat(st.dec).filter((v, i, l) => l.indexOf(v) === i).sort(), dc, d => 'Années ' + d);
   $('#fFem').checked = !!st.fem;
   $('#fCanon').checked = !!st.canon;
+}
+// liste déroulante avec recherche et cases à cocher
+function multi(sel, key, values, counts, label) {
+  const box = $(sel), inp = box.querySelector('input'), dd = box.querySelector('.dd');
+  const q = norm(inp.value.trim());
+  const shown = values.filter(v => !q || norm(label(v)).split(/[\s'’-]+/).some(w => w.startsWith(q)) || norm(label(v)).startsWith(q));
+  dd.innerHTML = shown.map(v => `<label><input type="checkbox" data-v="${esc(v)}" ${st[key].includes(v) ? 'checked' : ''}> ${esc(label(v))}<span>${counts[v] || 0}</span></label>`).join('') || '<div class="none">Aucun résultat</div>';
+  box.querySelector('.sel').innerHTML = st[key].map(v => `<span>${esc(label(v))}<b data-v="${esc(v)}" title="Retirer">×</b></span>`).join('');
+  if (box.dataset.init) return;
+  box.dataset.init = 1;
+  const toggle = v => { st[key] = st[key].includes(v) ? st[key].filter(x => x !== v) : st[key].concat(v); render(); };
+  inp.addEventListener('focus', () => box.classList.add('open'));
+  inp.addEventListener('input', () => { box.classList.add('open'); fillSelects(); });
+  inp.addEventListener('keydown', e => { if (e.key === 'Escape') { box.classList.remove('open'); inp.blur(); }
+    if (e.key === 'Enter') { const f = dd.querySelector('input'); if (f) { toggle(f.dataset.v); inp.value = ''; fillSelects(); } } });
+  dd.addEventListener('mousedown', e => e.preventDefault());
+  dd.addEventListener('click', e => { const c = e.target.closest('label'); if (!c) return; e.preventDefault(); toggle(c.querySelector('input').dataset.v); });
+  box.querySelector('.sel').addEventListener('click', e => { if (e.target.dataset.v) toggle(e.target.dataset.v); });
+  document.addEventListener('click', e => { if (!box.contains(e.target)) { box.classList.remove('open'); if (inp.value) { inp.value = ''; fillSelects(); } } });
 }
 function tree() {
   const cur = location.hash.match(/^#\/g\/(.+)/)?.[1];
@@ -156,7 +184,7 @@ const femMark = a => a.g ? ` <span class="fem" title="${femTitle(a)}">♀</span>
 const aLink = a => `<a href="#/a/${a.id}">${esc(a.name)}</a>${femMark(a)}`;
 const sLink = id => `<a href="#/g/${id}">${esc(S[id].name)}</a>`;
 const pickOf = (a, sub) => { const p = a.albums[(S[sub] && S[sub].picks && S[sub].picks[a.id]) || 0];
-  return p && (st.canon || st.dec) && !albumOk(p) ? (a.albums.find(x => albumOk(x)) || p) : p; };
+  return p && albumFilter() && !albumOk(p) ? (a.albums.find(x => albumOk(x)) || p) : p; };
 const fmtPop = n => n >= 1000 ? (n / 1000).toFixed(n >= 10000 ? 0 : 1).replace('.', ',') + ' k' : String(n);
 const star = x => x && x.c ? ` <span class="star" title="${esc(x.c.join(' · '))}">★</span>` : '';
 const albumTxt = x => x ? `<i>${esc(x.t)}</i> (${x.y || '?'})${x.k ? `<span class="tag">${esc(x.k)}</span>` : ''}${star(x)}` : '';
@@ -189,8 +217,8 @@ function results() {
   const list = DB.artists.filter(a => pass(a));
   const parts = [];
   if (st.fem) parts.push('artistes féminines');
-  if (st.country) parts.push(country(st.country));
-  if (st.dec) parts.push('albums des années ' + st.dec);
+  if (st.country.length) parts.push(st.country.map(country).join(' ou '));
+  if (st.dec.length) parts.push('albums des années ' + st.dec.join(' ou '));
   if (st.canon) parts.push('avec un album classé ★');
   const bySub = {};
   list.forEach(a => a.subs.forEach(s => (bySub[s] = bySub[s] || []).push(a)));
@@ -272,7 +300,7 @@ function artistPage(id) {
   </table>
   <p class="lead"><b>${esc(a.name)}</b> est ${kind(a)} (${esc(country(a.country))}), figure ${a.subs.length > 1 ? 'des scènes' : 'de la scène'} ${listFr(a.subs.map(sLink))}.${a.g ? ' <span class="fem">♀</span>' : ''}</p>
   <h3>Par où commencer</h3>
-  <ol class="al">${a.albums.map(x => `<li style="${(st.canon || st.dec) && !albumOk(x) ? 'opacity:.4' : ''}">${albumTxt(x)}${(x.c || []).map(c => `<span class="tag c">${esc(c)}</span>`).join('')}</li>`).join('')}</ol>
+  <ol class="al">${a.albums.map(x => `<li style="${albumFilter() && !albumOk(x) ? 'opacity:.4' : ''}">${albumTxt(x)}${(x.c || []).map(c => `<span class="tag c">${esc(c)}</span>`).join('')}</li>`).join('')}</ol>
   ${(a.lbTop || []).length ? `<p class="hat">Aussi très écoutés (ListenBrainz) : ${a.lbTop.map(([t, y]) => `<i>${esc(t)}</i>${y ? ' (' + y + ')' : ''}`).join(', ')}.</p>` : ''}
   ${near.length ? `<h3>Artistes proches</h3>${inl(near.map(x => `${aLink(x.a)} <small title="${esc(x.why.split('').map(w => WHY[w]).join(' + '))}">(${esc(S[x.a.subs[0]].name)})</small>`))}` : ''}
   ${scene.length ? `<h3>Même scène</h3>${inl(scene.map(x => `${aLink(x.a)} <small>(${esc(country(x.a.country))})</small>`))}` : ''}`;
@@ -287,9 +315,9 @@ function render() {
   else if (h.startsWith('#/r')) html = anyFilter() ? results() : home();
   else html = home();
   const fl = [];
-  if (st.country) fl.push('pays : ' + esc(country(st.country)));
+  if (st.country.length) fl.push('pays : ' + esc(st.country.map(country).join(' ou ')));
   if (st.fem) fl.push('artistes féminines ♀');
-  if (st.dec) fl.push('albums des années ' + st.dec);
+  if (st.dec.length) fl.push('albums des années ' + st.dec.join(' ou '));
   if (st.canon) fl.push('album classé ★');
   const banner = fl.length ? `<div class="filt">Filtres actifs — ${fl.join(' · ')} · <a href="#" id="clearf">effacer</a></div>` : '';
   $('#main').innerHTML = '<div class="w">' + banner + html + `<div class="foot">Données : sélection éditoriale, vérifiée et enrichie via MusicBrainz & ListenBrainz (voir README). ${DB.stats.mb} artistes identifiés sur MusicBrainz, ${DB.stats.verifiedAlbums} albums vérifiés.</div></div>`;
@@ -297,11 +325,11 @@ function render() {
   const c = $('#clearf'); if (c) c.onclick = e => { e.preventDefault(); $('#reset').click(); };
 }
 function onFilter() {
-  st.country = $('#fCountry').value; st.fem = $('#fFem').checked ? '1' : ''; st.canon = $('#fCanon').checked ? '1' : ''; st.dec = $('#fDec').value;
+  st.fem = $('#fFem').checked ? '1' : ''; st.canon = $('#fCanon').checked ? '1' : '';
   render();
 }
-['#fCountry', '#fFem', '#fCanon', '#fDec'].forEach(s => $(s).addEventListener('change', onFilter));
-$('#reset').onclick = () => { st.country = st.fem = st.dec = st.canon = ''; render(); };
+['#fFem', '#fCanon'].forEach(s => $(s).addEventListener('change', onFilter));
+$('#reset').onclick = () => { st.country = []; st.dec = []; st.fem = st.canon = ''; render(); };
 $('#rnd').onclick = () => { const l = DB.artists; location.hash = '#/a/' + l[Math.floor(Math.random() * l.length)].id; };
 window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
 

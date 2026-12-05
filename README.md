@@ -13,8 +13,9 @@ intégrées dans la page.
 
 - **Filtres** (pays, artistes féminines, avec un album classé ★, décennie de l'album) : ils s'appliquent à la page
   affichée — tableaux d'une famille ou d'un sous-genre, artistes proches d'une fiche, liste filtrée sur l'accueil.
-  La décennie porte sur les albums conseillés (un artiste correspond s'il a un album sorti dans cette décennie ;
-  combinée avec ★, il faut un album classé de cette décennie). Les filtres sont conservés dans l'URL.
+  Pays et décennies : liste déroulante avec recherche, sélection multiple ; plusieurs valeurs d'un même filtre se
+  combinent en OU (France ou Japon), les différents filtres en ET. La décennie porte sur les albums conseillés
+  (combinée avec ★, il faut un album classé sorti dans l'une des décennies). Les filtres sont conservés dans l'URL.
 - **Navigation** : le sommaire à gauche (familles → sous-genres) et les liens de chaque page.
 - **Recherche** (touche `/`) : artistes, albums, sous-genres.
 - **Au hasard** : un artiste tiré au sort dans toute la base (les filtres sont ignorés).
