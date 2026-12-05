@@ -501,6 +501,7 @@ function famPage(id) {
   const f = F[id]; if (!f) return notFound();
   const pos = {};
   f.subs.forEach(sid => S[sid].artists.forEach((x, i) => { if (!(x in pos) || i < pos[x].i) pos[x] = { i, sid }; }));
+  Object.keys(pos).forEach(x => { pos[x].sid = A[x].subs.find(sid => S[sid].family === id) || pos[x].sid; });
   const all = Object.keys(pos).map(x => A[x]).filter(a => pass(a));
   const top = all.slice().sort((a, b) => (b.pop || 0) - (a.pop || 0) || pos[a.id].i - pos[b.id].i || a.order - b.order).slice(0, 25);
   const albs = [];
