@@ -144,6 +144,18 @@ ul.inl small{color:var(--mut)}
 .hero .figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .hero .figs div{border-top:2px solid var(--line);padding-top:8px;font-size:13px;color:var(--mut)}
 .hero .figs b{color:var(--fg);display:block;font:800 clamp(28px,3.4vw,40px)/1 var(--disp);letter-spacing:-.02em;margin-bottom:4px}
+.clip{max-height:50px;overflow:hidden}
+.clip.open,.clip.fits{max-height:none}
+.clip p.lead{margin:0}
+.portal .clip{max-height:59px;margin:0}
+.portal .clip.open{max-height:none}
+.portal ul.inl{line-height:1.55}
+.all{border:0;background:none;padding:0;margin:6px 0 0;font:600 13.5px var(--txt);color:var(--link);cursor:pointer}
+.all:hover{text-decoration:underline;text-underline-offset:3px}
+.portal .all{margin:0 14px 14px}
+.portal .clip:not(.fits) ul.inl{padding-bottom:4px}
+.portal .clip.fits ul.inl{padding-bottom:14px}
+.clip+.all+h3{margin-top:28px}
 .legend{font-size:13.5px;color:var(--mut);margin:18px 0 4px}
 .empty{color:var(--mut);padding:16px 0}
 .filt{background:var(--goldbg);color:var(--fg);border-radius:10px;padding:8px 14px;font-size:13.5px;margin:16px 0 0}
@@ -377,7 +389,7 @@ function home() {
   <span class="sx s-f"></span> féminin · <span class="sx s-x"></span> mixte · <span class="sx s-m"></span> masculin · <span class="sx s-n"></span> non binaire</p>
   <h3>Les familles</h3>
   <div class="cols">${DB.families.map(f => `<div class="portal" style="--fh:${HUE[f.id]}"><h4><a href="#/f/${f.id}">${esc(f.name)}<span>${f.subs.length} styles</span></a></h4>
-    ${inl(f.subs.map(id => `${sLink(id)} <small>${S[id].artists.length}</small>`))}</div>`).join('')}</div>`;
+    <div class="clip">${inl(f.subs.map(id => `${sLink(id)} <small>${S[id].artists.length}</small>`))}</div></div>`).join('')}</div>`;
 }
 function results() {
   const list = DB.artists.filter(a => pass(a));
@@ -404,7 +416,7 @@ function famPage(id) {
   albs.sort((p, q) => q.n - p.n || p.best - q.best);
   return `<div class="crumb"><a href="#/">Accueil</a> › ${esc(f.name)}</div><h2>${esc(f.name)}</h2>
    <div class="sub-t">Portail · ${f.subs.length} sous-genres · ${Object.keys(pos).length} artistes</div>
-   <p class="lead">Sous-genres : ${f.subs.map(sLink).join(' · ')}.</p>
+   <div class="clip"><p class="lead">Sous-genres : ${f.subs.map(sLink).join(' · ')}.</p></div>
    <h3>Artistes les plus populaires <small>· tous sous-genres confondus</small></h3>
    ${artistTable(top, a => pos[a.id].sid, 'sub')}
    ${albs.length ? `<h3>Albums les plus cités par la critique <small>· Rolling Stone, Pitchfork, NME, Paste, Apple Music</small></h3>
@@ -505,6 +517,10 @@ function render() {
     h2.before(ph); [cr, h2, su && su.classList.contains('sub-t') ? su : null].filter(Boolean).forEach(e => ph.append(e)); }
   w.querySelectorAll('table.wt').forEach(t => { const d = document.createElement('div'); d.className = 'tbl'; t.before(d); d.append(t); });
   document.querySelectorAll('.sx:empty').forEach(e => e.innerHTML = ICO[e.className.match(/s-(\w)/)[1]]);
+  w.querySelectorAll('.clip').forEach(c => { const li = [...c.querySelectorAll('li')];
+    if (li.length ? new Set(li.map(l => l.offsetTop)).size <= 2 : c.scrollHeight <= c.clientHeight + 2) { c.classList.add('fits'); return; }
+    const b = document.createElement('button'); b.className = 'all'; b.textContent = 'Afficher tout';
+    b.onclick = () => { const o = c.classList.toggle('open'); b.textContent = o ? 'Réduire' : 'Afficher tout'; }; c.after(b); });
   fillSelects(); tree(); saveUrl();
   // libellés des colonnes, affichés devant chaque cellule quand les tableaux passent en fiches (mobile)
   document.querySelectorAll('#main table.wt').forEach(t => { const hd = [...t.rows[0].cells].map(c => c.textContent);
