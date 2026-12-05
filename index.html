@@ -18,7 +18,7 @@
 :root{color-scheme:light dark;--h:265;
   /* couleurs */
   --bg:light-dark(#ffffff,#121214);--page:light-dark(#f4f4f6,#0c0c0e);--fg:light-dark(#16161a,#ececf0);--mut:light-dark(#62626c,#a2a2ae);
-  --line:light-dark(#e4e4ea,#2a2a31);--line-strong:light-dark(#8e8e98,#686874);--soft:light-dark(#f1f1f5,#1c1c21);--box:light-dark(#f7f7fa,#18181c);--input:light-dark(#fff,#1a1a1f);
+  --line:light-dark(#e4e4ea,#2a2a31);--line-strong:light-dark(#8e8e98,#686874);--soft:light-dark(#f1f1f5,#1c1c21);--box:light-dark(#f7f7fa,#18181c);--tile:light-dark(#ffffff,#2a2a31);--input:light-dark(#fff,#1a1a1f);
   --link:light-dark(#2b3cf0,#9aa5ff);--gold:light-dark(#8f6200,#f0c050);--goldbg:light-dark(#fff4d6,#3a2e10);
   --f-f:light-dark(#b0279f,#f08ae0);--f-m:light-dark(#2f63b0,#8cb4f0);--f-n:light-dark(#18866a,#6fd6b4);
   --on-fc:#ffffff;--ink:#16161a;--scrim:#0007;
@@ -167,7 +167,7 @@ aside label.chk:has(#fCanon){margin-top:var(--s-3)}
 .filt{margin:var(--s-4) 0 0;padding:var(--s-2) var(--s-4);border-radius:var(--r-md);background:var(--goldbg);color:var(--fg);font-size:var(--t-sm)}
 .filt+.ph,.filt+.hero{margin-top:var(--s-4)}
 /* ---------- cartes de famille (accueil) ---------- */
-.portal{overflow:hidden;border-radius:var(--r-md);background:var(--tint);break-inside:avoid}
+.portal{overflow:hidden;border-radius:var(--r-md);background:light-dark(var(--tint),color-mix(in oklch,var(--fcd) 12%,var(--tile)));break-inside:avoid}
 .portal h4{margin:0;padding:var(--s-4);background:var(--fs);font:800 var(--t-lg)/1.1 var(--disp);letter-spacing:var(--tr-title)}
 .portal h4 a{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s-2);color:var(--on-fs)}
 .portal h4 span{font:500 var(--t-sm) var(--txt);white-space:nowrap}
