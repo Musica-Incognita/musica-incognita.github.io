@@ -74,6 +74,9 @@ ol.al i{font-size:15px}
 .tag{font-size:11px;border:1px solid var(--line);border-radius:2px;padding:0 4px;color:var(--mut);margin-left:5px;white-space:nowrap;background:#fff}
 .tag.c{border-color:#c9a227;color:#7a5c00;background:#fff8e1}
 .star{color:#c9a227}
+.ls{margin-left:8px;font-size:11px;white-space:nowrap}
+.ls a{color:var(--mut);border-bottom:1px dotted var(--line);margin-right:6px}
+.ls a:hover{color:var(--link);text-decoration:none;border-color:var(--link)}
 ul.inl{list-style:none;padding:0;margin:4px 0 10px}
 ul.inl li{display:inline}
 ul.inl li:not(:last-child):after{content:" · ";color:var(--mut)}
@@ -234,6 +237,10 @@ const pickOf = (a, sub) => { const p = a.albums[(S[sub] && S[sub].picks && S[sub
 const fmtPop = n => n >= 1000 ? (n / 1000).toFixed(n >= 10000 ? 0 : 1).replace('.', ',') + ' k' : String(n);
 const star = x => x && x.c ? ` <span class="star" title="${esc(x.c.join(' · '))}">★</span>` : '';
 const albumTxt = x => x ? `<i>${esc(x.t)}</i> (${x.y || '?'})${x.k ? `<span class="tag">${esc(x.k)}</span>` : ''}${star(x)}` : '';
+// liens de recherche (pas de lecture ni d'identifiant de plateforme : la recherche est pré-remplie avec artiste + album)
+const listen = (a, x) => { if (!a || !x) return '';
+  const q = encodeURIComponent(a.name.replace(/\s*\([^)]*\)$/, '') + ' ' + x.t.replace(/\s*\[[^\]]*\]/g, ''));
+  return `<span class="ls"><a href="https://open.spotify.com/search/${q}" target="_blank" rel="noopener" title="Chercher sur Spotify">Spotify</a><a href="https://listen.tidal.com/search?q=${q}" target="_blank" rel="noopener" title="Chercher sur Tidal">Tidal</a></span>`; };
 const inl = items => items.length ? `<ul class="inl">${items.map(x => `<li>${x}</li>`).join('')}</ul>` : '';
 const notFound = () => '<p class="empty">Page introuvable. <a href="#/">Retour à l’accueil</a></p>';
 const kind = a => a.type === 'Person' ? (a.g === 'f' ? 'une artiste' : 'un artiste') : a.type === 'Group' || a.type === 'Orchestra' || a.type === 'Choir' ? 'un groupe' : (a.g === 'f' ? 'une artiste' : 'un artiste');
@@ -245,7 +252,7 @@ function artistTable(list, sub, col) {
   return `<table class="wt"><tr><th>#</th><th>Artiste</th><th>Origine</th><th>Album pour commencer</th><th>${col === 'sub' ? 'Sous-genre' : 'Aussi dans'}</th></tr>` +
     list.map((a, i) => { const s = col === 'sub' ? sub(a) : sub;
       const other = col === 'sub' ? sLink(s) : a.subs.filter(x => x !== s).slice(0, 2).map(sLink).join(', ');
-      return `<tr><td class="n">${i + 1}</td><td class="t">${aLink(a)}</td><td>${esc(country(a.country))}</td><td>${albumTxt(pickOf(a, s))}</td><td>${other}</td></tr>`; }).join('') + '</table>';
+      return `<tr><td class="n">${i + 1}</td><td class="t">${aLink(a)}</td><td>${esc(country(a.country))}</td><td>${albumTxt(pickOf(a, s))}${listen(a, pickOf(a, s))}</td><td>${other}</td></tr>`; }).join('') + '</table>';
 }
 function home() {
   if (anyFilter()) return results();
@@ -288,7 +295,7 @@ function famPage(id) {
    <h3>Artistes les plus populaires <small>· tous sous-genres confondus</small></h3>
    ${artistTable(top, a => pos[a.id].sid, 'sub')}
    ${albs.length ? `<h3>Albums les plus cités par la critique <small>· Rolling Stone 500, Pitchfork</small></h3>
-   <ol class="al">${albs.slice(0, 10).map(o => `<li><i>${esc(o.x.t)}</i> (${o.x.y}) — ${aLink(o.a)}${o.x.c.map(c => `<span class="tag c">${esc(c)}</span>`).join('')}</li>`).join('')}</ol>` : ''}
+   <ol class="al">${albs.slice(0, 10).map(o => `<li><i>${esc(o.x.t)}</i> (${o.x.y}) — ${aLink(o.a)}${o.x.c.map(c => `<span class="tag c">${esc(c)}</span>`).join('')}${listen(o.a, o.x)}</li>`).join('')}</ol>` : ''}
    <h3>Sous-genres</h3>
    <table class="wt"><tr><th>Sous-genre</th><th>Période</th><th>Description</th><th>Artistes clés</th></tr>${f.subs.map(sid => { const s = S[sid]; const ar = s.artists.map(x => A[x]).filter(a => pass(a));
      return `<tr><td class="t">${sLink(sid)}</td><td style="white-space:nowrap">${esc(s.era)}</td><td>${esc(s.desc)}</td><td>${ar.slice(0, 4).map(aLink).join(', ') || '<span class="meta">—</span>'}</td></tr>`; }).join('')}</table>`;
@@ -317,7 +324,7 @@ function subPage(id) {
   <p class="lead"><b>${esc(s.name)}</b> (${esc(s.era)}) — ${esc(s.desc)}</p>
   <h3>Discographie de base</h3>
   <p class="hat">Un album par artiste, pour entrer dans la scène.</p>
-  <ol class="al">${shown.slice(0, 8).filter(a => a.albums[0]).map(a => `<li>${albumTxt(pickOf(a, id))} — ${aLink(a)}</li>`).join('')}</ol>
+  <ol class="al">${shown.slice(0, 8).filter(a => a.albums[0]).map(a => `<li>${albumTxt(pickOf(a, id))} — ${aLink(a)}${listen(a, pickOf(a, id))}</li>`).join('')}</ol>
   <h3>Artistes incontournables${shown.length !== ar.length ? ` <small>· ${shown.length}/${ar.length} avec les filtres</small>` : ''}</h3>
   ${artistTable(shown, id)}
   <h3>Voir aussi</h3>
@@ -346,7 +353,7 @@ function artistPage(id) {
   </table>
   <p class="lead"><b>${esc(a.name)}</b> est ${kind(a)} (${esc(country(a.country))}), figure ${a.subs.length > 1 ? 'des scènes' : 'de la scène'} ${listFr(a.subs.map(sLink))}.${a.g ? ' <span class="fem">♀</span>' : ''}</p>
   <h3>Par où commencer</h3>
-  <ol class="al">${a.albums.map(x => `<li style="${albumFilter() && !albumOk(x) ? 'opacity:.4' : ''}">${albumTxt(x)}${(x.c || []).map(c => `<span class="tag c">${esc(c)}</span>`).join('')}</li>`).join('')}</ol>
+  <ol class="al">${a.albums.map(x => `<li style="${albumFilter() && !albumOk(x) ? 'opacity:.4' : ''}">${albumTxt(x)}${(x.c || []).map(c => `<span class="tag c">${esc(c)}</span>`).join('')}${listen(a, x)}</li>`).join('')}</ol>
   ${(a.lbTop || []).length ? `<p class="hat">Aussi très écoutés (ListenBrainz) : ${a.lbTop.map(([t, y]) => `<i>${esc(t)}</i>${y ? ' (' + y + ')' : ''}`).join(', ')}.</p>` : ''}
   ${near.length ? `<h3>Artistes proches</h3>${inl(near.map(x => `${aLink(x.a)} <small title="${esc(x.why.split('').map(w => WHY[w]).join(' + '))}">(${esc(S[x.a.subs[0]].name)})</small>`))}` : ''}
   ${scene.length ? `<h3>Même scène</h3>${inl(scene.map(x => `${aLink(x.a)} <small>(${esc(country(x.a.country))})</small>`))}` : ''}`;

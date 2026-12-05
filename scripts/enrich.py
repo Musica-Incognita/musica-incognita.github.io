@@ -123,17 +123,19 @@ def tnorm(t):
     return norm(t)
 
 
-def match_album(title, rgs):
+def match_album(title, rgs, year=None):
+    """Release-group correspondant au titre ; parmi plusieurs candidats (rééditions, coffrets, compilations
+    homonymes), préfère un album studio puis l'année la plus proche de celle de la seed (ou la plus ancienne)."""
     n, n2 = norm(title), tnorm(title)
-    for rg in rgs:
-        r = norm(rg["t"])
-        if r == n or tnorm(rg["t"]) == n2:
-            return rg
-    for rg in rgs:
-        r = norm(rg["t"])
-        if len(n2) >= 6 and (n2 in r or (len(r) >= 6 and r in n)):
-            return rg
-    return None
+    def best(hits):
+        if not hits:
+            return None
+        return min(hits, key=lambda rg: (rg.get("type") not in ("Album", "EP", "Single", None),
+                                         abs(rg["y"] - year) if year and rg.get("y") else (rg.get("y") or 9999) - 1900 if not year else 9999))
+    exact = [rg for rg in rgs if norm(rg["t"]) == n or tnorm(rg["t"]) == n2]
+    if exact:
+        return best(exact)
+    return best([rg for rg in rgs if len(n2) >= 6 and (n2 in norm(rg["t"]) or (len(norm(rg["t"])) >= 6 and norm(rg["t"]) in n))])
 
 
 def stage_lbtop(artists):
@@ -295,7 +297,7 @@ def stage_export(artists):
         rgs = top.get(c["mbid"], []) + full.get(c["mbid"], [])
         albums = {}
         for x in a["albums"]:
-            h = match_album(x["t"], rgs)
+            h = match_album(x["t"], rgs, x.get("y"))
             if h:
                 albums[x["t"]] = {"y": h.get("y"), "id": h["id"], "title": h["t"]}
             elif c["mbid"] in full:  # seulement si la discographie a été interrogée
