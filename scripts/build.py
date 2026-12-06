@@ -337,7 +337,7 @@ def trim_albums(artists, subgenres, charts, limit):
 
 def aggregate_charts(artists):
     """Classement agrégé : chaque position vaut autant de points que son rang (1er = 1 point) ; une place dans le
-    top 10 d'un classement compte deux fois dans la moyenne ; on classe par moyenne croissante, puis par nombre de classements décroissant, puis en comparant les positions triées
+    top 3 d'un classement compte trois fois dans la moyenne, dans le top 10 deux fois ; on classe par moyenne croissante, puis par nombre de classements décroissant, puis en comparant les positions triées
     (la meilleure d'abord) ; à égalité parfaite, ex aequo (rang partagé, le suivant saute : 1, 2, 2, 4)."""
     entries = load_json(CACHE / "charts.json", [])
     bykey = {}
@@ -475,9 +475,11 @@ def aggregate_charts(artists):
         crit = [(l, p) for l, p in g["ranks"] if CHART_WEIGHT.get(l, 1)]  # poids 0 : listes de ventes, hors classement critique
         pts = sorted(p / CHART_WEIGHT.get(l, 1) for l, p in crit) or [0]
         w = sum(CHART_WEIGHT.get(l, 1) for l, _ in crit)
-        # une place dans le top 10 d'un classement vaut double : elle compte deux fois dans la moyenne
-        num = sum((2 if p <= 10 else 1) * p / CHART_WEIGHT.get(l, 1) for l, p in crit)
-        den = sum(2 if p <= 10 else 1 for _, p in crit) or 1
+        # une place dans le top 3 d'un classement compte trois fois dans la moyenne, dans le top 10 deux fois
+        def mult(p):
+            return 3 if p <= 3 else 2 if p <= 10 else 1
+        num = sum(mult(p) * p / CHART_WEIGHT.get(l, 1) for l, p in crit)
+        den = sum(mult(p) for _, p in crit) or 1
         mean = num / den
         g["m"] = round(mean, 2)
         g["ranks"].sort(key=lambda r: r[1])
