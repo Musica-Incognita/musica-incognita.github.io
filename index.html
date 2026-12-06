@@ -134,8 +134,8 @@ body.side-off aside{display:none}
 main{min-width:0;padding:0 0 var(--s-8);background:var(--bg);border-left:var(--bw) solid var(--line)}
 main>div.w{padding:0 var(--gutter)}
 .tbl{overflow-x:auto}
-.cols{columns:340px;column-gap:var(--s-4)}
-.cols>div{margin-bottom:var(--s-4);break-inside:avoid}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:var(--s-4);align-items:start}
+.cols>.col{display:flex;flex-direction:column;gap:var(--s-4);min-width:0}
 .mob{display:none}
 /* ---------- colonne des filtres ---------- */
 aside{position:sticky;top:var(--header-h);height:calc(100vh - var(--header-h));overflow:auto;padding:var(--s-5) var(--s-6) var(--s-7);font-size:var(--t-ui);scrollbar-width:thin}
@@ -247,7 +247,7 @@ ol.al i{font-size:var(--t-lead);font-weight:600;font-style:normal}
   .hero .figs{gap:var(--s-4)}
   h3{font-size:var(--t-md)}
   .infobox{float:none;width:100%;margin:0 0 var(--s-4)}
-  .cols{columns:1}
+  .cols{grid-template-columns:minmax(0,1fr)}
   table.wt,table.wt tbody{display:block}
   table.wt tr:first-child{display:none}
   table.wt tr{display:block;margin-bottom:var(--s-2);padding:var(--s-3);border:var(--bw) solid var(--line);border-radius:var(--r-md);background:var(--box)}
@@ -525,6 +525,9 @@ function chartsPage() {
   ${list.length ? `<table class="wt rk"><tr><th>${T('Rang', 'Rank')}</th><th>Album</th><th>${T('Artiste', 'Artist')}</th><th>${T('Positions dans les classements', 'Positions in the rankings')}</th></tr>${rows}</table>` : `<p class="empty">${T('Aucun album ne correspond aux filtres.', 'No album matches the filters.')}</p>`}
   ${list.length > chartLimit ? `<div class="more"><button class="btn" id="chartMore">${T(`Afficher les ${Math.min(100, list.length - chartLimit)} suivants`, `Show the next ${Math.min(100, list.length - chartLimit)}`)}</button> <span class="meta">${chartLimit} ${T('sur', 'of')} ${list.length}</span></div>` : ''}`;
 }
+// cartes de familles : colonnes fixes de 7, dans l'ordre ; déplier une carte ne fait rien changer de colonne
+const FAM_PER_COL = 7;
+const famCols = () => DB.families.reduce((c, f, i) => { (c[Math.floor(i / FAM_PER_COL)] ||= []).push(f); return c; }, []);
 function home() {
   if (anyFilter()) return results();
   const s = DB.stats;
@@ -537,8 +540,8 @@ function home() {
   <a href="#/classements">classement agrégé des albums</a>.`, `<b>A selection, not a catalogue:</b> the database is not exhaustive.
   The great classics are in the <a href="#/classements">aggregate album ranking</a>.`)}</p></div>
   <div class="figs">${[[s.subgenres, 'styles'], [s.artists, T('artistes', 'artists')], [s.albums, 'albums'], [s.countries, T('pays', 'countries')]].map(([n, l]) => `<div><b>${n.toLocaleString(T('fr-FR', 'en-US'))}</b>${l}</div>`).join('')}</div></section>
-  <div class="cols">${DB.families.map(f => `<div class="portal" style="${famVars(HUE[f.id])}"><h4><a href="#/f/${f.id}">${esc(f.name)}<span>${f.subs.length} style${f.subs.length > 1 ? 's' : ''}</span></a></h4>
-    <div class="clip">${inl(f.subs.map(id => `${sLink(id)} <small>${S[id].artists.length}</small>`))}</div></div>`).join('')}</div>`;
+  <div class="cols">${famCols().map(col => `<div class="col">${col.map(f => `<div class="portal" style="${famVars(HUE[f.id])}"><h4><a href="#/f/${f.id}">${esc(f.name)}<span>${f.subs.length} style${f.subs.length > 1 ? 's' : ''}</span></a></h4>
+    <div class="clip">${inl(f.subs.map(id => `${sLink(id)} <small>${S[id].artists.length}</small>`))}</div></div>`).join('')}</div>`).join('')}</div>`;
 }
 function results() {
   const list = DB.artists.filter(a => pass(a));
