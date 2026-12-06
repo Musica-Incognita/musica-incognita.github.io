@@ -354,17 +354,33 @@ def stage_export(artists):
 
 def stage_mbdisc(artists):
     """Taille de la discographie : nombre d'albums studio (release groups « Album » sans type secondaire : ni live,
-    ni compilation, ni BO…) de chaque artiste identifié. Une requête par artiste ; 100 albums suffisent à décider."""
+    ni compilation, ni BO…) de chaque artiste identifié. Toutes les pages sont lues (les albums studio d'un artiste
+    très réédité peuvent être loin dans la liste). Cache : {mbid: {"n": albums studio, "rg": albums au total}} ;
+    les anciennes valeurs entières de 6 ou moins, lues sur une seule page, sont recomptées."""
     disc = jload("mb_disc.json", {})
     mb = json.loads((ROOT / "data" / "cache" / "musicbrainz.json").read_text())
-    todo = [mb[k]["mbid"] for k, a in artists.items() if k in mb and in_scope(a) and mb[k]["mbid"] not in disc]
+
+    def done(m):
+        v = disc.get(m)
+        return isinstance(v, dict) or (isinstance(v, int) and v > 6)
+    todo = [mb[k]["mbid"] for k, a in artists.items() if k in mb and in_scope(a) and not done(mb[k]["mbid"])]
     todo = list(dict.fromkeys(todo))
     print(f"[mbdisc] {len(todo)} discographies à compter")
     for i, m in enumerate(todo):
-        d = get("https://musicbrainz.org/ws/2/release-group?" + urllib.parse.urlencode({"artist": m, "type": "album", "fmt": "json", "limit": 100}))
-        if d is None:
-            continue
-        disc[m] = sum(1 for x in d.get("release-groups", []) if x.get("primary-type") == "Album" and not x.get("secondary-types"))
+        n, off, total, ok = 0, 0, None, True
+        while total is None or off < total:
+            d = get("https://musicbrainz.org/ws/2/release-group?" + urllib.parse.urlencode({"artist": m, "type": "album", "fmt": "json", "limit": 100, "offset": off}))
+            if d is None:
+                ok = False
+                break
+            rgs = d.get("release-groups", [])
+            total = d.get("release-group-count", len(rgs))
+            n += sum(1 for x in rgs if x.get("primary-type") == "Album" and not x.get("secondary-types"))
+            off += 100
+            if not rgs:
+                break
+        if ok:
+            disc[m] = {"n": n, "rg": total or 0}
         if i % 25 == 0:
             jsave("mb_disc.json", disc); print(f"  {i}/{len(todo)} (réessais : {_stats['retry']})", end="\r", flush=True)
     jsave("mb_disc.json", disc)

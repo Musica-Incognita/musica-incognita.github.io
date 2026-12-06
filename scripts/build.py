@@ -545,7 +545,10 @@ def main():
             first = min((x["y"] for x in a["albums"] if x.get("y")), default=9999)
             if m.get("begin") and m["begin"] <= first + 1: a["begin"] = m["begin"]  # garde-fou chronologique
             if m.get("type"): a["type"] = m["type"]
-            if m["mbid"] in disc: a["disc"] = disc[m["mbid"]]
+            v = disc.get(m["mbid"])
+            n = v.get("n") if isinstance(v, dict) else v if (isinstance(v, int) and v > 6) else None
+            if n:  # 0 album studio trouvé : identification douteuse, discographie traitée comme inconnue
+                a["disc"] = n
             # contrôle croisé genre (personnes uniquement)
             if m.get("gender") == "Female" and a["g"] == "":
                 warn(f"MB indique une femme pour « {a['name']} » (marquée non-f)")
