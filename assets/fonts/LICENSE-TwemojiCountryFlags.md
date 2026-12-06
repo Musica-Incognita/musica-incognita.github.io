@@ -5,4 +5,4 @@ C'est un sous-ensemble de « Twemoji Mozilla » ne contenant que les drapeaux.
 
 Les dessins des drapeaux viennent de Twemoji (https://github.com/twitter/twemoji), © Twitter, Inc. et autres contributeurs,
 sous licence Creative Commons Attribution 4.0 International (CC BY 4.0) : https://creativecommons.org/licenses/by/4.0/
-Le site cite cette source dans son pied de page.
+Le site cite cette source dans un commentaire en tête de la page et dans le README.

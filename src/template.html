@@ -6,6 +6,7 @@
 <title>Musica Incognita</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<!-- Drapeaux : Twemoji (https://github.com/twitter/twemoji), © Twitter, Inc. et contributeurs, licence CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). -->
 <style>/* police des drapeaux, intégrée par scripts/build.py (assets/fonts, Twemoji CC BY 4.0) ; ne sert qu'aux drapeaux */
 @font-face{font-family:"Twemoji Country Flags";src:url(data:font/woff2;base64,/*__FLAGFONT__*/) format("woff2");unicode-range:U+1F1E6-1F1FF;font-display:swap}</style>
 <style>
@@ -703,7 +704,7 @@ function render() {
     : (m = h.match(/^#\/g\/(.+)/)) && S[decodeURIComponent(m[1])] ? S[decodeURIComponent(m[1])].family
     : (m = h.match(/^#\/f\/(.+)/)) && F[decodeURIComponent(m[1])] ? decodeURIComponent(m[1]) : null;
   setFam($('#main'), fam ? FAMC[fam] : 45);
-  $('#main').innerHTML = '<div class="w">' + banner + html + `<div class="foot">Made with <span class="heart" aria-label="love">♥</span> and Claude Code · ${T('Drapeaux : ', 'Flags: ')}<a href="https://github.com/twitter/twemoji">Twemoji</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></div>`;
+  $('#main').innerHTML = '<div class="w">' + banner + html + `<div class="foot">Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div></div>`;
   // en-tête de page (fil d'Ariane, titre, sous-titre) dans un bandeau teinté ; tableaux dans un cadre défilant
   const w = $('#main .w'), h2 = w.querySelector(':scope>h2');
   if (h2) { const ph = document.createElement('div'); ph.className = 'ph'; const cr = w.querySelector(':scope>.crumb'), su = h2.nextElementSibling;

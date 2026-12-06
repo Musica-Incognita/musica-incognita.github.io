@@ -50,7 +50,7 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
   bloc `:root` des tokens).
 - Icônes de composition en SVG (`ICO`), pas en caractères Unicode (alignement).
 - Drapeaux : emoji de pays dessinés par la police `assets/fonts/TwemojiCountryFlags.woff2` (Twemoji, CC BY 4.0, crédit
-  dans le pied de page), intégrée en base64 par `build.py` à la place de `/*__FLAGFONT__*/`. `countryF(c)` renvoie
+  dans un commentaire HTML et le README, pas dans le pied de page), intégrée en base64 par `build.py` à la place de `/*__FLAGFONT__*/`. `countryF(c)` renvoie
   le HTML drapeau + nom.
 - Bilingue : tout texte d'interface passe par `T('français', 'English')` ; les textes fixes du HTML portent
   `data-en` / `data-en-placeholder` / `data-en-title`. Les données (familles, sous-genres, pays, classements) sont

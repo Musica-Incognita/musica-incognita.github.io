@@ -127,3 +127,7 @@ data/seeds/             sélection éditoriale
 data/i18n/en.json       traduction anglaise des données
 data/cache/             réponses MusicBrainz/ListenBrainz et entrées de classement
 ```
+
+## Crédits
+
+Drapeaux des pays : [Twemoji](https://github.com/twitter/twemoji) (© Twitter, Inc. et contributeurs), licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), via la police « Twemoji Country Flags » (`assets/fonts/`).
