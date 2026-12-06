@@ -40822,10 +40822,6 @@
 "y": 1989,
 "v": 1,
 "mb": "49ee6d2c-2f1b-31e3-9bb7-0fa95b525b26"
-},
-{
-"t": "Mère Silence",
-"y": 1988
 }
 ],
 "subs": [
@@ -41139,12 +41135,6 @@
 "y": 2016,
 "v": 1,
 "mb": "9325a9ab-1f2f-477b-8c8c-5a585c797f0f"
-},
-{
-"t": "Careful",
-"y": 2019,
-"v": 1,
-"mb": "473c1534-3bf9-4ca3-b22f-1845e8ec4263"
 }
 ],
 "subs": [
@@ -41203,12 +41193,6 @@
 "y": 2017,
 "v": 1,
 "mb": "7685c5f2-9592-4aca-8308-907dc93c6b43"
-},
-{
-"t": "Careless",
-"y": 2015,
-"v": 1,
-"mb": "ecc0fba3-d152-40e3-8b2e-deee90b3455b"
 }
 ],
 "subs": [
@@ -41273,12 +41257,6 @@
 "y": 2024,
 "v": 1,
 "mb": "8b470b51-eeaf-4ff6-b96a-e1f5a1f97385"
-},
-{
-"t": "Adieux au dancefloor",
-"y": 2016,
-"v": 1,
-"mb": "82fe4749-ad5c-42bc-bff4-d57dee5145b2"
 }
 ],
 "subs": [
@@ -43492,10 +43470,6 @@
 "RS500 #147",
 "Paste 300 #219"
 ]
-},
-{
-"t": "Sketches for My Sweetheart the Drunk",
-"y": 1998
 }
 ],
 "subs": [
@@ -43630,15 +43604,6 @@
 {
 "t": "Pussy Whipped",
 "y": 1993
-},
-{
-"t": "Reject All American",
-"y": 1996
-},
-{
-"t": "Bikini Kill",
-"y": 1992,
-"k": "EP"
 }
 ],
 "subs": [
@@ -43855,10 +43820,6 @@
 "c": [
 "NME 500 #389"
 ]
-},
-{
-"t": "Feminist Sweepstakes",
-"y": 2001
 }
 ],
 "subs": [
@@ -43970,12 +43931,6 @@
 "y": 1995,
 "v": 1,
 "mb": "8bcf5afc-ef91-3c2f-976f-8d49324ad10f"
-},
-{
-"t": "Captain My Captain",
-"y": 1996,
-"v": 1,
-"mb": "b09510f2-967c-3405-8b2b-eedaf0197b16"
 }
 ],
 "subs": [
@@ -45320,10 +45275,6 @@
 "Pitchfork 80s #88",
 "RS500 #319"
 ]
-},
-{
-"t": "Second Coming",
-"y": 1994
 }
 ],
 "subs": [
@@ -46140,10 +46091,6 @@
 "c": [
 "NME 500 #277"
 ]
-},
-{
-"t": "Static & Silence",
-"y": 1997
 }
 ],
 "subs": [
@@ -46490,10 +46437,6 @@
 {
 "t": "Just for a Day",
 "y": 1991
-},
-{
-"t": "Slowdive",
-"y": 2017
 }
 ],
 "subs": [
@@ -46624,15 +46567,6 @@
 {
 "t": "Spooky",
 "y": 1992
-},
-{
-"t": "Split",
-"y": 1994
-},
-{
-"t": "Gala",
-"y": 1990,
-"k": "compil"
 }
 ],
 "subs": [
@@ -285049,10 +284983,10 @@
 "artists": 4314,
 "subgenres": 457,
 "families": 21,
-"albums": 7188,
+"albums": 7174,
 "women": 1250,
 "countries": 184,
 "mb": 4203,
-"verifiedAlbums": 2341
+"verifiedAlbums": 2337
 }
 }

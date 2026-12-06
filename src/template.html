@@ -71,7 +71,7 @@ p.lead{margin:var(--s-3) 0;font-size:var(--t-lead);max-width:72ch}
 .nowrap{white-space:nowrap}
 .dim{opacity:.4}
 /* compteurs (filtres, liste des styles, listes déroulantes) */
-.cnt,.tree summary span,.tree label.s span,.ms .dd label span{margin-left:auto;color:var(--mut);font-size:var(--t-xs);font-weight:400;font-variant-numeric:tabular-nums}
+.cnt,.tree summary span,.tree label.s span,.ms .dd label>span:last-child{margin-left:auto;color:var(--mut);font-size:var(--t-xs);font-weight:400;font-variant-numeric:tabular-nums}
 .sx{display:inline-flex;align-items:center;vertical-align:-.14em;line-height:1;white-space:nowrap}
 .sx svg{display:block;height:1em;overflow:visible}
 /* ---------- en-tête ---------- */
@@ -114,8 +114,8 @@ header h1 a::before{content:"";display:inline-block;width:var(--icon);height:var
 .ms .dd .none{color:var(--mut)}
 #sugg a.on,#sugg a:hover,.ms .dd label:hover{background:var(--soft);text-decoration:none}
 /* ---------- pastilles : sm (étiquettes, liens d'écoute), md (artistes, sélections) ---------- */
-.tag,.ls a,.ls button,ul.inl li,.ms .sel span{display:inline-block;padding:var(--s-0) var(--s-2);border:var(--bw) solid var(--line);border-radius:var(--r-pill);background:var(--bg);color:var(--mut);font-size:var(--t-xs);line-height:var(--lh-body);white-space:nowrap}
-ul.inl li,.ms .sel span{padding:var(--s-1) var(--s-3);font-size:var(--t-ui);line-height:var(--lh-snug)}
+.tag,.ls a,.ls button,ul.inl li,.ms .sel>span{display:inline-block;padding:var(--s-0) var(--s-2);border:var(--bw) solid var(--line);border-radius:var(--r-pill);background:var(--bg);color:var(--mut);font-size:var(--t-xs);line-height:var(--lh-body);white-space:nowrap}
+ul.inl li,.ms .sel>span{padding:var(--s-1) var(--s-3);font-size:var(--t-ui);line-height:var(--lh-snug)}
 .tag{margin:var(--s-0) 0 0 var(--s-1)}
 .tag.c{border-color:transparent;background:var(--goldbg);color:var(--gold);font-weight:500}
 .ls{margin-left:var(--s-2);white-space:nowrap}
@@ -128,7 +128,7 @@ ul.inl li,.ms .sel span{padding:var(--s-1) var(--s-3);font-size:var(--t-ui);line
 ul.inl{display:flex;flex-wrap:wrap;gap:var(--s-2);margin:var(--s-1) 0 var(--s-3);padding:0;list-style:none}
 ul.inl li{background:var(--box);color:var(--fg)}
 ul.inl small{color:var(--mut)}
-.ms .sel span{padding-right:var(--s-1);border-color:var(--fg);background:var(--fg);color:var(--bg)}
+.ms .sel>span{padding-right:var(--s-1);border-color:var(--fg);background:var(--fg);color:var(--bg)}
 .ms .sel b{margin-left:var(--s-1);padding:0 var(--s-1);font-weight:400;opacity:.7;cursor:pointer}
 .ms .sel b:hover{opacity:1}
 /* ---------- mise en page ---------- */
@@ -199,6 +199,7 @@ table.wt td.n{width:1%;color:var(--mut);text-align:right;font-variant-numeric:ta
 table.wt td.t{font-weight:600}
 table.rk td.m,table.rk td.r{width:1%;text-align:right;white-space:nowrap;font:800 var(--t-md) var(--disp)}
 table.rk td.p{font-size:var(--t-xs);color:var(--mut)}
+table.rk td{vertical-align:middle}
 table.rk .eq{display:block;font:400 var(--t-xs) var(--txt);color:var(--mut)}
 /* ---------- infobox ---------- */
 .infobox{float:right;clear:right;width:var(--infobox-w);margin:0 0 var(--s-5) var(--s-7);overflow:hidden;border:var(--bw) solid var(--line);border-radius:var(--r-md);border-collapse:separate;border-spacing:0;background:var(--box);font-size:var(--t-sm)}
