@@ -30,7 +30,7 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
 - Noms d'artistes des classements différents de la base : `CHART_ARTIST_ALIASES` dans `build.py`.
 - Années absentes des sources : `data/chart-years.json` (clé `Artiste|Titre`).
 - Après une reconstruction, vérifier `data/charts-artistes-absents.tsv` (doit rester vide hors compilations).
-- Changer un sous-genre de famille : ligne `# MOVE identifiant -> Nom de la famille` en fin de
+- Changer un sous-genre de famille : ligne `# MOVE identifiant -> Nom de la famille` (option `| après identifiant`) en fin de
   `data/seeds/00_familles.txt` (l'identifiant et l'adresse du sous-genre ne changent pas).
 
 ## Interface

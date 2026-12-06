@@ -6,7 +6,7 @@
 # FAMILY Metal
 # FAMILY Électronique
 # FAMILY Drum & bass
-# FAMILY Bass music UK
+# FAMILY Bass music
 # FAMILY Hip-hop
 # FAMILY Rap francophone
 # FAMILY Soul, R&B & funk
@@ -24,12 +24,13 @@
 # FAMILY Musique classique
 
 # Déplacements de sous-genres (après lecture de tous les seeds ; l'identifiant et l'adresse du sous-genre ne changent pas).
-# Syntaxe : « # MOVE identifiant -> Nom exact de la famille ».
-# MOVE post-punk-revival -> Punk
+# Syntaxe : « # MOVE identifiant -> Nom exact de la famille », suivi au besoin de « | après identifiant » pour choisir sa place
+# (sinon : en fin de famille).
+# MOVE post-punk-revival -> Punk | après post-punk
 # MOVE noise-rock -> Punk
 # MOVE stoner-rock-desert-rock -> Metal
 # MOVE breakcore -> Drum & bass
 # MOVE drill-n-bass -> Drum & bass
-# MOVE footwork-juke -> Bass music UK
-# MOVE bass-music-globale -> Bass music UK
-# MOVE future-bass -> Bass music UK
+# MOVE footwork-juke -> Bass music
+# MOVE bass-music-globale -> Bass music
+# MOVE future-bass -> Bass music

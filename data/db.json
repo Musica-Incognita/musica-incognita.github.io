@@ -13249,7 +13249,7 @@
 "metal": "Metal",
 "electronique": "Electronic",
 "drum-bass": "Drum & bass",
-"bass-music-uk": "UK bass music",
+"bass-music": "Bass music",
 "hip-hop": "Hip-hop",
 "rap-francophone": "French-language rap",
 "soul-r-b-funk": "Soul, R&B & funk",
@@ -15370,6 +15370,7 @@
 "2-tone-ska-revival",
 "ska-punk",
 "post-punk",
+"post-punk-revival",
 "post-punk-contemporain",
 "rock-gothique",
 "coldwave-darkwave",
@@ -15393,7 +15394,6 @@
 "cowpunk",
 "queercore",
 "synth-punk",
-"post-punk-revival",
 "noise-rock"
 ]
 },
@@ -15510,8 +15510,8 @@
 ]
 },
 {
-"id": "bass-music-uk",
-"name": "Bass music UK",
+"id": "bass-music",
+"name": "Bass music",
 "subs": [
 "uk-garage-2-step",
 "grime",
@@ -18049,7 +18049,7 @@
 {
 "id": "footwork-juke",
 "name": "Footwork & juke",
-"family": "bass-music-uk",
+"family": "bass-music",
 "era": "2008-2018",
 "desc": "Le son de Chicago à 160 BPM : syncopes vertigineuses, battles de danse.",
 "artists": [
@@ -18207,7 +18207,7 @@
 {
 "id": "uk-garage-2-step",
 "name": "UK garage & 2-step",
-"family": "bass-music-uk",
+"family": "bass-music",
 "era": "1997-2003",
 "desc": "Rythmiques syncopées, basses chaleureuses, voix R&B pitchées : le son des raves londoniennes de la fin des 90s.",
 "artists": [
@@ -18229,7 +18229,7 @@
 {
 "id": "grime",
 "name": "Grime",
-"family": "bass-music-uk",
+"family": "bass-music",
 "era": "2002-2025",
 "desc": "Né à Bow, East London : 140 BPM, synthés glacials, MCs à la diction rapide.",
 "artists": [
@@ -18250,7 +18250,7 @@
 {
 "id": "dubstep",
 "name": "Dubstep",
-"family": "bass-music-uk",
+"family": "bass-music",
 "era": "2004-2012",
 "desc": "Croydon : sub-basses physiques, 140 BPM en halftime, espace et influence dub.",
 "artists": [
@@ -18271,7 +18271,7 @@
 {
 "id": "brostep-dubstep-americain",
 "name": "Brostep & dubstep américain",
-"family": "bass-music-uk",
+"family": "bass-music",
 "era": "2009-2016",
 "desc": "Le dubstep version stade : wobbles agressifs, drops métalliques.",
 "artists": [
@@ -18288,7 +18288,7 @@
 {
 "id": "post-dubstep-future-garage",
 "name": "Post-dubstep & future garage",
-"family": "bass-music-uk",
+"family": "bass-music",
 "era": "2009-2016",
 "desc": "Le dubstep devenu introspectif : voix soul découpées, silences, émotion.",
 "artists": [
@@ -18307,7 +18307,7 @@
 {
 "id": "uk-funky-bassline",
 "name": "UK funky & bassline",
-"family": "bass-music-uk",
+"family": "bass-music",
 "era": "2006-2012",
 "desc": "Percussions afro-house et basses saturées : les clubs de Sheffield et Londres.",
 "artists": [
@@ -21429,7 +21429,7 @@
 {
 "id": "bass-music-globale",
 "name": "Bass music globale",
-"family": "bass-music-uk",
+"family": "bass-music",
 "era": "2005-2025",
 "desc": "Club music hybride : baile funk, kuduro, cumbia digitale, gqom, sons du Sud global.",
 "artists": [
@@ -23855,7 +23855,7 @@
 {
 "id": "future-bass",
 "name": "Future bass",
-"family": "bass-music-uk",
+"family": "bass-music",
 "era": "2012-2020",
 "desc": "Accords de synthés modulés, voix découpées et basses gonflées : l'électro mélodique des années 2010.",
 "artists": [

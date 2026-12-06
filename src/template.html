@@ -340,14 +340,14 @@ applyLang();
 // 1re colonne, du rouge au violet : rock rouge, punk orange, metal noir, country & folk bordeaux, soul/funk violet,
 //   jazz indigo, blues bleu ;
 // 2e colonne, rose, jaune et marron : pop rose, chanson francophone magenta, électronique jaune, drum & bass jaune-vert,
-//   bass music UK olive, hip-hop marron, rap francophone marron roux ;
+//   bass music olive, hip-hop marron, rap francophone marron roux ;
 // 3e colonne, du vert au turquoise : Afrique vert, Amérique latine émeraude, reggae turquoise, Europe bleu canard,
 //   Moyen-Orient & Asie pétrole, classique moderne ardoise, musique classique vert sapin.
 // tone : ton calculé (noir, marron, bordeaux, olive, pétrole, ardoise, sapin) au lieu d'une couleur vive ; light : aplat clair imposé.
 const FAM_COLOR = { rock: { h: 25 }, punk: { h: 50 }, metal: { h: 0, tone: 'black' }, 'country-folk': { h: 12, tone: 'wine' },
   'soul-r-b-funk': { h: 308 }, jazz: { h: 280 }, blues: { h: 264 },
   pop: { h: 352, light: true }, 'chanson-pop-francophone': { h: 328 }, electronique: { h: 95 }, 'drum-bass': { h: 112 },
-  'bass-music-uk': { h: 105, tone: 'olive' }, 'hip-hop': { h: 55, tone: 'brown' }, 'rap-francophone': { h: 35, tone: 'brown' },
+  'bass-music': { h: 105, tone: 'olive' }, 'hip-hop': { h: 55, tone: 'brown' }, 'rap-francophone': { h: 35, tone: 'brown' },
   afrique: { h: 146 }, 'amerique-latine': { h: 165 }, 'reggae-caraibes': { h: 190 }, 'musiques-d-europe': { h: 212 },
   'moyen-orient-maghreb-asie': { h: 195, tone: 'petrol' }, 'classique-moderne-experimental-bo': { h: 235, tone: 'slate' },
   'musique-classique': { h: 155, tone: 'forest' } };
@@ -549,7 +549,7 @@ function chartsPage() {
 // les plus grandes en tête, chaque famille satellite juste sous sa grande famille : guitares et musiques afro-américaines,
 // puis pop, électronique et rap, puis musiques du monde. Une famille absente de la table va dans la dernière colonne.
 const FAM_COLS = [['rock', 'metal', 'punk', 'country-folk', 'soul-r-b-funk', 'jazz', 'blues'],
-  ['pop', 'chanson-pop-francophone', 'electronique', 'drum-bass', 'bass-music-uk', 'hip-hop', 'rap-francophone'],
+  ['pop', 'chanson-pop-francophone', 'electronique', 'drum-bass', 'bass-music', 'hip-hop', 'rap-francophone'],
   ['reggae-caraibes', 'amerique-latine', 'afrique', 'moyen-orient-maghreb-asie', 'musiques-d-europe', 'classique-moderne-experimental-bo', 'musique-classique']];
 const famCols = () => { const F = Object.fromEntries(DB.families.map(f => [f.id, f])), placed = new Set(FAM_COLS.flat());
   const cols = FAM_COLS.map(c => c.filter(id => F[id]).map(id => F[id]));
@@ -670,7 +670,11 @@ function artistPage(id) {
   ${scene.length ? `<h3>${T('Même scène', 'Same scene')}</h3>${inl(scene.map(x => `${aLink(x.a)} <small>(${esc(country(x.a.country))})</small>`))}` : ''}`;
 }
 
+// anciennes adresses de familles renommées
+const FAM_ALIAS = { 'bass-music-uk': 'bass-music' };
 function render() {
+  const old = location.hash.match(/^#\/f\/(.+)/)?.[1];
+  if (FAM_ALIAS[old]) { location.hash = '#/f/' + FAM_ALIAS[old]; return; }
   const h = location.hash || '#/';
   let m, html;
   if ((m = h.match(/^#\/a\/(.+)/))) html = artistPage(decodeURIComponent(m[1]));

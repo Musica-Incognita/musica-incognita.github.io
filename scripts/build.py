@@ -65,13 +65,14 @@ def parse_seeds(warn):
     refs = []  # (sub_id, name)
     fam = sub = None
     order = 0
-    moves = []  # (sub_id, nom de famille, fichier, ligne) : « # MOVE sous-genre -> Famille »
+    moves = []  # (sub_id, famille, sous-genre précédent, fichier, ligne) : « # MOVE sous-genre -> Famille | après sous-genre »
     for f in sorted(SEEDS.glob("*.txt")):
         for ln, raw in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
             line = raw.strip()
             if line.startswith("# MOVE "):
-                sid, _, famname = line[7:].partition(" -> ")
-                moves.append((sid.strip(), famname.strip(), f.name, ln))
+                sid, _, dest = line[7:].partition(" -> ")
+                famname, _, after = dest.partition(" | après ")
+                moves.append((sid.strip(), famname.strip(), after.strip(), f.name, ln))
                 continue
             if not line or (line.startswith("#") and not line.startswith(("# FAMILY", "## "))):
                 continue
@@ -128,7 +129,7 @@ def parse_seeds(warn):
             }
             sub["artists"].append(aid)
     # déplacements de sous-genres d'une famille à une autre (l'identifiant du sous-genre ne change pas)
-    for sid, famname, fn, ln in moves:
+    for sid, famname, after, fn, ln in moves:
         sub = next((x for x in subgenres if x["id"] == sid), None)
         dest = next((x for x in families if x["id"] == slug(famname)), None)
         if not sub or not dest:
@@ -136,7 +137,12 @@ def parse_seeds(warn):
             continue
         src = next(x for x in families if x["id"] == sub["family"])
         src["subs"].remove(sid)
-        dest["subs"].append(sid)
+        if after and after in dest["subs"]:
+            dest["subs"].insert(dest["subs"].index(after) + 1, sid)
+        else:
+            if after:
+                warn(f"{fn}:{ln} « {after} » absent de « {famname} » : « {sid} » placé en fin de famille")
+            dest["subs"].append(sid)
         sub["family"] = dest["id"]
     byname = {norm(a["name"]): a["id"] for a in artists.values()}
     for sub, name, fn, ln, pick in refs:
