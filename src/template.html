@@ -292,7 +292,15 @@ ol.al i{font-size:var(--t-lead);font-weight:600;font-style:normal}
 <main id="main"></main>
 </div>
 <script>
-const DB = /*__DB__*/null;
+// la base est intégrée sous forme compacte (voir compact() dans scripts/build.py) : on rétablit les identifiants
+function unpack(d) {
+  const ids = d.artists.map(a => a.id);
+  d.artists.forEach(a => { a.sim = a.sim.map(x => typeof x === 'number' ? [ids[x], 's'] : [ids[x[0]], x[1]]); });
+  d.subgenres.forEach(s => { s.artists = s.artists.map(i => ids[i]); });
+  d.charts.albums.forEach(g => { if (typeof g.a === 'number') { g.ar = d.artists[g.a].name; g.a = ids[g.a]; } });
+  return d;
+}
+const DB = unpack(/*__DB__*/null);
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const A = Object.fromEntries(DB.artists.map(a => [a.id, a]));

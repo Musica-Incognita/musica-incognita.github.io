@@ -6,6 +6,9 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
 
 - `src/template.html` est le seul fichier d'interface à modifier. `index.html` est généré par `python3 scripts/build.py`
   (base JSON injectée à la place de `/*__DB__*/null`) : ne jamais l'éditer à la main, toujours reconstruire.
+- La base intégrée est compacte (`compact()` dans `build.py` : artistes désignés par leur numéro, champs inutilisés
+  par la page retirés) ; `unpack()` en tête du script de `src/template.html` rétablit la structure de `data/db.json`,
+  qui reste complet. Un nouveau champ utile à la page doit être gardé par `compact()`.
 - `scripts/build.py` : lit `data/seeds/*.txt`, les caches MusicBrainz/ListenBrainz et `data/cache/charts.json`,
   rattache les albums classés aux fiches, calcule le classement agrégé, limite les albums (`MAX_ALBUMS`), écrit
   `data/db.json` et `index.html`. Rapide (environ 1 s), sans réseau.

@@ -435,6 +435,35 @@ def aggregate_charts(artists):
             "albums": out}
 
 
+def compact(db):
+    """Version allégée de la base intégrée à index.html (data/db.json reste complet).
+
+    - retire les champs que la page n'utilise pas : identifiants MusicBrainz (artistes, albums),
+      album vérifié (v), score moyen du classement (m), compteurs MusicBrainz des stats ;
+    - désigne les artistes par leur numéro (position dans artists) : artistes proches, artistes
+      des sous-genres, artiste d'un album du classement (dont le nom crédité devient inutile) ;
+    - un artiste proche « même scène » seulement est un simple numéro, sinon [numéro, raisons].
+    unpack() dans src/template.html reconstruit au chargement la structure de data/db.json.
+    """
+    idx = {a["id"]: i for i, a in enumerate(db["artists"])}
+    artists = []
+    for a in db["artists"]:
+        d = {k: v for k, v in a.items() if k != "mbid"}
+        d["albums"] = [{k: v for k, v in x.items() if k not in ("mb", "v")} for x in a["albums"]]
+        d["sim"] = [idx[b] if why == "s" else [idx[b], why] for b, why in a["sim"]]
+        artists.append(d)
+    subgenres = [dict(s, artists=[idx[x] for x in s["artists"]]) for s in db["subgenres"]]
+    albums = []
+    for g in db["charts"]["albums"]:
+        d = {k: v for k, v in g.items() if k != "m"}
+        if d.get("a"):
+            d["a"] = idx[d["a"]]
+            d.pop("ar", None)
+        albums.append(d)
+    stats = {k: v for k, v in db["stats"].items() if k not in ("mb", "verifiedAlbums")}
+    return dict(db, artists=artists, subgenres=subgenres, charts=dict(db["charts"], albums=albums), stats=stats)
+
+
 def main():
     warnings = []
     warn = warnings.append
@@ -555,7 +584,7 @@ def main():
     }
     (ROOT / "data" / "db.json").write_text(json.dumps(db, ensure_ascii=False, indent=0), encoding="utf-8")
     tpl = (ROOT / "src" / "template.html").read_text(encoding="utf-8")
-    payload = json.dumps(db, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    payload = json.dumps(compact(db), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     (ROOT / "index.html").write_text(tpl.replace("/*__DB__*/null", payload), encoding="utf-8")
     (ROOT / "data" / "build-warnings.txt").write_text("\n".join(warnings) + "\n", encoding="utf-8")
     st = db["stats"]
