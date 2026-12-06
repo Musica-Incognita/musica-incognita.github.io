@@ -17267,7 +17267,8 @@
 "babymetal",
 "cradle-of-filth",
 "him",
-"seven-spires"
+"seven-spires",
+"apocalyptica"
 ]
 },
 {
@@ -20537,7 +20538,8 @@
 "ketama",
 "la-nina-de-los-peines",
 "buika",
-"silvia-perez-cruz"
+"silvia-perez-cruz",
+"rodrigo-y-gabriela"
 ]
 },
 {
@@ -55285,6 +55287,10 @@
 ],
 "sim": [
 [
+"apocalyptica",
+"e"
+],
+[
 "slayer",
 "s"
 ],
@@ -55318,10 +55324,6 @@
 ],
 [
 "holy-moses",
-"s"
-],
-[
-"lamb-of-god",
 "s"
 ]
 ],
@@ -62440,6 +62442,10 @@
 ],
 "sim": [
 [
+"apocalyptica",
+"es"
+],
+[
 "within-temptation",
 "s"
 ],
@@ -62473,10 +62479,6 @@
 ],
 [
 "anathema",
-"s"
-],
-[
-"babymetal",
 "s"
 ]
 ],
@@ -164404,6 +164406,10 @@
 ],
 "sim": [
 [
+"rodrigo-y-gabriela",
+"es"
+],
+[
 "rosalia",
 "s"
 ],
@@ -164437,10 +164443,6 @@
 ],
 [
 "buika",
-"s"
-],
-[
-"silvia-perez-cruz",
 "s"
 ]
 ],
@@ -223944,6 +223946,138 @@
 "begin": 1992,
 "type": "Group",
 "mbid": "f4857fb9-e255-4dc6-bd01-e4ca7cc68544"
+},
+{
+"id": "apocalyptica",
+"name": "Apocalyptica",
+"country": "FI",
+"g": "",
+"albums": [
+{
+"t": "Plays Metallica by Four Cellos",
+"y": 1996
+},
+{
+"t": "Cult",
+"y": 2000
+},
+{
+"t": "Worlds Collide",
+"y": 2007
+}
+],
+"subs": [
+"metal-symphonique-gothique"
+],
+"sim": [
+[
+"nightwish",
+"es"
+],
+[
+"metallica",
+"e"
+],
+[
+"within-temptation",
+"s"
+],
+[
+"epica",
+"s"
+],
+[
+"lacuna-coil",
+"s"
+],
+[
+"the-gathering",
+"s"
+],
+[
+"theatre-of-tragedy",
+"s"
+],
+[
+"tristania",
+"s"
+],
+[
+"type-o-negative",
+"s"
+],
+[
+"paradise-lost",
+"s"
+]
+],
+"type": "Group"
+},
+{
+"id": "rodrigo-y-gabriela",
+"name": "Rodrigo y Gabriela",
+"country": "MX",
+"g": "fx",
+"albums": [
+{
+"t": "Rodrigo y Gabriela",
+"y": 2006
+},
+{
+"t": "11:11",
+"y": 2009
+},
+{
+"t": "Area 52",
+"y": 2012
+}
+],
+"subs": [
+"flamenco-nuevo-flamenco"
+],
+"sim": [
+[
+"paco-de-lucia",
+"es"
+],
+[
+"rosalia",
+"s"
+],
+[
+"camaron-de-la-isla",
+"s"
+],
+[
+"enrique-morente",
+"s"
+],
+[
+"lole-y-manuel",
+"s"
+],
+[
+"estrella-morente",
+"s"
+],
+[
+"nina-pastori",
+"s"
+],
+[
+"ketama",
+"s"
+],
+[
+"la-nina-de-los-peines",
+"s"
+],
+[
+"buika",
+"s"
+]
+],
+"type": "Group"
 },
 {
 "id": "tony-bennett",
@@ -285111,11 +285245,11 @@
 "ZW": "Zimbabwe"
 },
 "stats": {
-"artists": 4312,
+"artists": 4314,
 "subgenres": 457,
 "families": 21,
-"albums": 7222,
-"women": 1249,
+"albums": 7228,
+"women": 1250,
 "countries": 184,
 "mb": 4203,
 "verifiedAlbums": 2360

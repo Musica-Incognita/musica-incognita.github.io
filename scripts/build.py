@@ -121,6 +121,10 @@ def parse_seeds(warn):
                 if not re.search(r"\(\d{4}", tail):
                     rest = head
                     sims = [s.strip() for s in tail.split(",") if s.strip()]
+            kind = None  # « [groupe] » ou « [solo] » en fin de ligne : nature de l'artiste quand MusicBrainz ne la donne pas
+            mk = re.search(r"\s*\[(groupe|solo)\]\s*$", rest)
+            if mk:
+                kind, rest = {"solo": "Person", "groupe": "Group"}[mk.group(1)], rest[:mk.start()]
             aid = slug(name)
             if aid in artists:
                 warn(f"{f.name}:{ln} doublon « {name} » (déjà défini) -> traité comme référence")
@@ -131,6 +135,7 @@ def parse_seeds(warn):
                 "id": aid, "name": name, "country": parts[1].upper(),
                 "g": parts[2].lower(), "albums": [] if rest.strip().startswith("*") else parse_albums(rest, warn, name),
                 **({"type": {"solo": "Person", "groupe": "Group"}[rest.split()[1]]} if re.fullmatch(r"\*\s+(solo|groupe)", rest.strip()) else {}),
+                **({"type": kind} if kind else {}),
                 "subs": [sub["id"]], "seedSims": sims, "order": order,
             }
             sub["artists"].append(aid)

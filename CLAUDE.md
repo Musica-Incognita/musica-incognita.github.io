@@ -25,6 +25,7 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
 
 - Composition (`g`) : `f`, `fx`, `nb`, vide. `nb` seulement sur déclaration publique claire de l'artiste ; dans le
   doute, ne rien changer et le signaler.
+- Nature de l’artiste quand MusicBrainz ne la connaît pas : `[groupe]` ou `[solo]` en fin de ligne de seed.
 - Artistes ajoutés depuis les classements : `data/seeds/12_classements.txt`, `13_classements_metal_hiphop.txt`
   (albums `* solo` / `* groupe`). Rangés dans des sous-genres existants si possible.
 - Noms d'artistes des classements différents de la base : `CHART_ARTIST_ALIASES` dans `build.py`.
