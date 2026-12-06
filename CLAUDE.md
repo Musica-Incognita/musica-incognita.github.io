@@ -19,7 +19,7 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
 - `scripts/enrich.py` : MusicBrainz (lent : limite de débit, beaucoup de 503 ; `MB_GAP`, `MB_SCOPE`). Étapes :
   `mb mbrg export` (+ `lbtop lbpop lbsim` si `LISTENBRAINZ_TOKEN`). Le lancer en tâche de fond ; il est incrémental.
   `mbdisc` compte les albums studio de chaque artiste (`data/cache/raw/mb_disc.json`, lancé sur tous les artistes
-  avec l'accord de l'utilisateur) : `build.py` affiche 1 album si la discographie en compte 3 ou moins, 2 de 4 à 6,
+  avec l'accord de l'utilisateur ; arrêté à environ 3 750 artistes sur 4 300, relance incrémentale possible) : `build.py` affiche 1 album si la discographie en compte 3 ou moins, 2 de 4 à 6,
   3 au-delà ou si elle est inconnue ; avec 2 albums classés ou plus, les albums classés passent (jusqu'à `MAX_ALBUMS`).
   Par choix de l'utilisateur, la vérification des discographies est limitée aux scènes de niche (`RISKY_SUBS`) :
   ne pas utiliser `MB_SCOPE=tout` sans le lui demander.
