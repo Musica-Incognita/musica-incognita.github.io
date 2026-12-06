@@ -1,0 +1,90 @@
+# Musique classique : de la musique médiévale au modernisme du XXe siècle.
+# Pour les compositeurs, l'« album » est l'œuvre, datée de sa composition ou de sa création (usage de RateYourMusic).
+
+# FAMILY Musique classique
+
+## Musique médiévale & Renaissance | 1151-1611 | Chant de Hildegarde, Ars nova de Machaut, polyphonies de Josquin, Palestrina et Tallis, airs de luth de Dowland.
+Hildegard von Bingen | DE | f | Ordo Virtutum (1151)
+Pérotin | FR | | Viderunt omnes (1198)
+Guillaume de Machaut | FR | | Messe de Nostre Dame (1365)
+Josquin des Prez | FR | | Missa Pange lingua (1515)
+Giovanni Pierluigi da Palestrina | IT | | Missa Papae Marcelli (1562)
+Thomas Tallis | GB | | Spem in alium (1570)
+William Byrd | GB | | Mass for Four Voices (1592)
+John Dowland | GB | | Lachrimae, or Seaven Teares (1604)
+Carlo Gesualdo | IT | | Tenebrae Responsoria (1611)
+
+## Baroque | 1607-1749 | Basse continue, contrepoint et virtuosité : de l'opéra naissant de Monteverdi aux concertos de Vivaldi et à Bach.
+Claudio Monteverdi | IT | | L'Orfeo (1607); Vespro della Beata Vergine (1610)
+Barbara Strozzi | IT | f | Diporti di Euterpe (1659)
+Élisabeth Jacquet de La Guerre | FR | f | Pièces de clavecin (1687)
+Henry Purcell | GB | | Dido and Aeneas (1689)
+Arcangelo Corelli | IT | | Concerti grossi, op. 6 (1714)
+François Couperin | FR | | Pièces de clavecin, premier livre (1713)
+George Frideric Handel | DE | | Water Music (1717); Messiah (1742)
+Johann Sebastian Bach | DE | | Brandenburg Concertos (1721); Goldberg Variations (1741); Mass in B minor (1749)
+Antonio Vivaldi | IT | | Le quattro stagioni (1725)
+Jean-Philippe Rameau | FR | | Les Indes galantes (1735)
+
+## Période classique | 1762-1826 | Clarté, forme sonate, symphonie et quatuor : Gluck, Haydn, Mozart et Beethoven.
+Christoph Willibald Gluck | DE | | Orfeo ed Euridice (1762)
+Joseph Haydn | AT | | String Quartets, op. 76 (1797); The Creation (1798)
+Wolfgang Amadeus Mozart | AT | | Le nozze di Figaro (1786); Symphony No. 41 "Jupiter" (1788); Requiem (1791)
+Ludwig van Beethoven | DE | | Symphony No. 5 (1808); Symphony No. 9 (1824); Late String Quartets (1826)
+
+## Romantisme | 1827-1909 | Lieder, piano intime et grands orchestres : l'expression personnelle au cœur de la musique.
+Franz Schubert | AT | | Winterreise (1827); String Quintet in C (1828)
+Hector Berlioz | FR | | Symphonie fantastique (1830)
+Robert Schumann | DE | | Kinderszenen (1838); Dichterliebe (1840)
+Frédéric Chopin | PL | | Préludes, op. 28 (1839); Nocturnes (1846)
+Fanny Mendelssohn | DE | f | Das Jahr (1841)
+Felix Mendelssohn | DE | | A Midsummer Night's Dream (1842)
+Clara Schumann | DE | f | Piano Trio in G minor (1846)
+Franz Liszt | HU | | Piano Sonata in B minor (1853)
+Johannes Brahms | DE | | Ein deutsches Requiem (1868); Symphony No. 4 (1885)
+Edvard Grieg | NO | | Peer Gynt (1876)
+Pyotr Ilyich Tchaikovsky | RU | | Swan Lake (1876); Symphony No. 6 "Pathétique" (1893)
+Antonín Dvořák | CZ | | Symphony No. 9 "From the New World" (1893)
+Gustav Mahler | AT | | Symphony No. 2 "Resurrection" (1894); Das Lied von der Erde (1909)
+Sergei Rachmaninoff | RU | | Piano Concerto No. 2 (1901)
+
+## Opéra | 1816-1926 | Bel canto, drame verdien, drame wagnérien et vérisme : les grandes scènes lyriques.
+Gioachino Rossini | IT | | Il barbiere di Siviglia (1816)
+Giuseppe Verdi | IT | | La traviata (1853); Aida (1871)
+Richard Wagner | DE | | Tristan und Isolde (1865); Der Ring des Nibelungen (1876)
+Modest Mussorgsky | RU | | Boris Godunov (1874)
+Georges Bizet | FR | | Carmen (1875)
+Giacomo Puccini | IT | | La bohème (1896); Tosca (1900); Turandot (1926)
+Maria Callas | GR | f | Lucia di Lammermoor (1953)
+@Wolfgang Amadeus Mozart : Le nozze di Figaro
+
+## Impressionnisme & musique française | 1886-1928 | Couleurs, modes anciens et timbres nouveaux : Debussy, Ravel, Fauré, Lili Boulanger.
+Camille Saint-Saëns | FR | | Le Carnaval des animaux (1886)
+Erik Satie | FR | | Gymnopédies (1888)
+Gabriel Fauré | FR | | Requiem (1890)
+Claude Debussy | FR | | Prélude à l'après-midi d'un faune (1894); La Mer (1905); Préludes (1913)
+Maurice Ravel | FR | | Gaspard de la nuit (1908); Daphnis et Chloé (1912); Boléro (1928)
+Manuel de Falla | ES | | El amor brujo (1915)
+Lili Boulanger | FR | f | Du fond de l'abîme (1917)
+Ottorino Respighi | IT | | Pini di Roma (1924)
+
+## Modernisme du XXe siècle | 1899-1962 | Atonalité, rythmes barbares, folklore réinventé et grandes fresques : Stravinsky, Schoenberg, Bartók, Chostakovitch.
+Arnold Schoenberg | AT | | Verklärte Nacht (1899); Pierrot lunaire (1912)
+Charles Ives | US | | The Unanswered Question (1908)
+Igor Stravinsky | RU | | The Firebird (1910); Le Sacre du printemps (1913)
+George Gershwin | US | | Rhapsody in Blue (1924)
+Alban Berg | AT | | Wozzeck (1925)
+Sergei Prokofiev | RU | | Romeo and Juliet (1935)
+Béla Bartók | HU | | Music for Strings, Percussion and Celesta (1936); Concerto for Orchestra (1943)
+Dmitri Shostakovich | RU | | Symphony No. 5 (1937); String Quartet No. 8 (1960)
+Olivier Messiaen | FR | | Quatuor pour la fin du temps (1941); Turangalîla-Symphonie (1948)
+Heitor Villa-Lobos | BR | | Bachianas Brasileiras (1945)
+Benjamin Britten | GB | | War Requiem (1962)
+
+## Grands interprètes & enregistrements | 1939-1995 | Les disques qui ont fait date : un interprète, une lecture, une référence.
+Pablo Casals | ES | | Bach: Cello Suites (1939)
+Glenn Gould | CA | | Bach: The Goldberg Variations (1955); Bach: The Goldberg Variations (1982)
+Herbert von Karajan | AT | | Beethoven: The 9 Symphonies (1963)
+Jacqueline du Pré | GB | f | Elgar: Cello Concerto (1965)
+Carlos Kleiber | DE | | Beethoven: Symphony No. 5 (1975)
+Mstislav Rostropovich | RU | | Bach: Cello Suites (1995)

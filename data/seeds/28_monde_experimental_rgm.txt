@@ -1,0 +1,59 @@
+# Musiques du monde et expérimentales : scènes manquantes repérées dans la classification de RateYourMusic.
+
+# FAMILY Moyen-Orient, Maghreb & Asie
+
+## Gnawa | 1993-2020 | La musique rituelle des descendants d'esclaves d'Afrique de l'Ouest au Maroc : guembri, crotales qrāqeb et transe.
+Hassan Hakmoun | MA | | Trance (1993)
+Mahmoud Guinia | MA | | The Trance of Seven Colors (1994)
+Gnawa Diffusion | DZ | | Bab El Oued Kingston (1997)
+Bab L'Bluz | MA | fx | Nayda! (2020)
+
+## Musiques savantes persane & ottomane | 1983-2009 | Radif persan, setâr, kamânche et makam ottoman : les grandes traditions classiques d'Iran et d'Istanbul.
+Hossein Alizadeh | IR | | Ney-Nava (1983)
+Mohammad-Reza Shajarian | IR | | Bidad (1985)
+Kayhan Kalhor | IR | | Scattering Stars Like Dust (1998)
+Jordi Savall | ES | | Istanbul (2009)
+
+## Musiques de Chine & de Corée | 1974-2020 | Gayageum, pansori et rock de Pékin : traditions savantes et relectures modernes.
+Hwang Byungki | KR | | Chimhyang-mu (1974)
+@Cui Jian
+Hanggai | CN | | Introducing Hanggai (2008)
+Jambinai | KR | | Différance (2012); A Hermitage (2016)
+Black String | KR | | Mask Dance (2016)
+Leenalchi | KR | fx | Sugungga (2020)
+
+## Hawaï & Océanie autochtone | 1975-2008 | Guitare slack key, ukulélé et chants aborigènes : les musiques du Pacifique.
+Gabby Pahinui | US | | The Gabby Pahinui Hawaiian Band, Vol. 1 (1975)
+Archie Roach | AU | | Charcoal Lane (1990)
+Yothu Yindi | AU | | Tribal Voice (1991)
+Israel Kamakawiwoʻole | US | | Facing Future (1993)
+Keali'i Reichel | US | | Kawaipunahele (1994)
+Geoffrey Gurrumul Yunupingu | AU | | Gurrumul (2008)
+
+# FAMILY Amérique latine
+
+## Candombe & musique uruguayenne | 1968-1985 | Les tambours afro-uruguayens de Montevideo et le rock et la chanson qui s'en sont nourris.
+Los Shakers | UY | | La conferencia secreta del Toto's Bar (1968)
+Rubén Rada | UY | | Rada (1969)
+Eduardo Mateo | UY | | Mateo solo bien se lame (1972)
+Jaime Roos | UY | | Brindis por Pierrot (1985)
+
+# FAMILY Musiques d'Europe
+
+## Schlager | 1956-1982 | La chanson populaire allemande : mélodies sentimentales, refrains de fête et rêves d'ailleurs.
+Freddy Quinn | AT | | Heimweh (1956, single)
+Udo Jürgens | AT | | Merci, Chérie (1966, single)
+Dschinghis Khan | DE | fx | Dschinghis Khan (1979)
+Nicole | DE | f | Ein bißchen Frieden (1982, single)
+@Helene Fischer
+
+# FAMILY Classique moderne, expérimental & BO
+
+## Field recordings & paysages sonores | 1970-2010 | Le son du monde enregistré et composé : forêts, villes, rivières et vie sous l'eau.
+Luc Ferrari | FR | | Presque rien n° 1 (1970)
+World Soundscape Project | CA | | The Vancouver Soundscape (1973)
+Annea Lockwood | NZ | f | A Sound Map of the Hudson River (1989)
+Hildegard Westerkamp | CA | f | Transformations (1996)
+Francisco López | ES | | La Selva (1998)
+Chris Watson | GB | | Outside the Circle of Fire (1998); Weather Report (2003)
+Jana Winderen | NO | f | Energy Field (2010)

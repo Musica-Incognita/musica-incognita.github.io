@@ -342,14 +342,15 @@ applyLang();
 // 2e colonne, rose, jaune et marron : pop rose, chanson francophone magenta, électronique jaune, drum & bass jaune-vert,
 //   bass music UK olive, hip-hop marron, rap francophone marron roux ;
 // 3e colonne, du vert au turquoise : Afrique vert, Amérique latine émeraude, reggae turquoise, Europe bleu canard,
-//   Moyen-Orient & Asie pétrole, classique moderne ardoise.
-// tone : ton calculé (noir, marron, bordeaux, olive, pétrole, ardoise) au lieu d'une couleur vive ; light : aplat clair imposé.
+//   Moyen-Orient & Asie pétrole, classique moderne ardoise, musique classique vert sapin.
+// tone : ton calculé (noir, marron, bordeaux, olive, pétrole, ardoise, sapin) au lieu d'une couleur vive ; light : aplat clair imposé.
 const FAM_COLOR = { rock: { h: 25 }, punk: { h: 50 }, metal: { h: 0, tone: 'black' }, 'country-folk': { h: 12, tone: 'wine' },
   'soul-r-b-funk': { h: 308 }, jazz: { h: 280 }, blues: { h: 264 },
   pop: { h: 352, light: true }, 'chanson-pop-francophone': { h: 328 }, electronique: { h: 95 }, 'drum-bass': { h: 112 },
   'bass-music-uk': { h: 105, tone: 'olive' }, 'hip-hop': { h: 55, tone: 'brown' }, 'rap-francophone': { h: 35, tone: 'brown' },
   afrique: { h: 146 }, 'amerique-latine': { h: 165 }, 'reggae-caraibes': { h: 190 }, 'musiques-d-europe': { h: 212 },
-  'moyen-orient-maghreb-asie': { h: 195, tone: 'petrol' }, 'classique-moderne-experimental-bo': { h: 235, tone: 'slate' } };
+  'moyen-orient-maghreb-asie': { h: 195, tone: 'petrol' }, 'classique-moderne-experimental-bo': { h: 235, tone: 'slate' },
+  'musique-classique': { h: 155, tone: 'forest' } };
 const FAMC = Object.fromEntries(DB.families.map((f, i) => [f.id, FAM_COLOR[f.id] || { h: (i * 137) % 360 }]));
 // chroma la plus forte que l'écran sRGB peut afficher pour cette clarté et cette teinte (couleurs vives sans écrêtage)
 const inGamut = (l, c, h) => { const a = c * Math.cos(h * Math.PI / 180), b = c * Math.sin(h * Math.PI / 180);
@@ -369,11 +370,12 @@ const bestSolid = (h, l0, l1, ok, cap = 1) => { let best = null; for (let l = l0
 const solid = (h, preferLight) => { const green = h >= 120 && h <= 235, dark = bestSolid(h, .40, .60, y => 1.05 / (y + .05) >= 5), light = green ? bestSolid(h, .66, .80, y => (y + .05) / .0587 >= 7, .15) : bestSolid(h, .66, .90, y => (y + .05) / .0587 >= 7);
   const useLight = light && (preferLight || ((!dark || light.c >= .8 * dark.c) && !(h >= 240 && h <= 300)));
   const p = useLight ? light : dark; return { css: `oklch(${p.l} ${p.c.toFixed(3)} ${h})`, ink: useLight }; };
-// tons : noir (metal), marron (hip-hop, rap francophone), bordeaux (country), olive (bass music), pétrole (Moyen-Orient), ardoise (classique) ; l'aplat noir s'éclaircit un peu en thème sombre pour rester visible
+// tons : noir (metal), marron (hip-hop, rap francophone), bordeaux (country), olive (bass music), pétrole (Moyen-Orient), ardoise (classique moderne), sapin (musique classique) ; l'aplat noir s'éclaircit un peu en thème sombre pour rester visible
 const TONES = { black: h => ({ fcl: 'oklch(.30 0 0)', fcd: 'oklch(.84 0 0)', fsl: 'oklch(.20 0 0)', fsd: 'oklch(.34 0 0)' }),
   slate: h => ({ fcl: `oklch(.45 .05 ${h})`, fcd: `oklch(.80 .04 ${h})`, fsl: `oklch(.46 .05 ${h})`, fsd: `oklch(.46 .05 ${h})` }),
   wine: h => ({ fcl: `oklch(.45 .15 ${h})`, fcd: `oklch(.76 .11 ${h})`, fsl: `oklch(.42 .14 ${h})`, fsd: `oklch(.42 .14 ${h})` }),
   olive: h => ({ fcl: `oklch(.45 .09 ${h})`, fcd: `oklch(.80 .10 ${h})`, fsl: `oklch(.45 .09 ${h})`, fsd: `oklch(.45 .09 ${h})` }),
+  forest: h => ({ fcl: `oklch(.45 .08 ${h})`, fcd: `oklch(.80 .09 ${h})`, fsl: `oklch(.42 .08 ${h})`, fsd: `oklch(.42 .08 ${h})` }),
   petrol: h => ({ fcl: `oklch(.45 .08 ${h})`, fcd: `oklch(.80 .08 ${h})`, fsl: `oklch(.45 .085 ${h})`, fsd: `oklch(.45 .085 ${h})` }),
   brown: h => ({ fcl: `oklch(.44 .09 ${h})`, fcd: `oklch(.76 .08 ${h + 5})`, fsl: `oklch(.45 .095 ${h})`, fsd: `oklch(.45 .095 ${h})` }) };
 const famVars = c => { const { h, tone, light } = typeof c === 'number' ? { h: c } : c;
@@ -389,7 +391,7 @@ const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const flag = c => c && c.length === 2 && /^[A-Z]{2}$/.test(c) && c !== 'XW' ? String.fromCodePoint(...[...c].map(x => 127397 + x.charCodeAt(0))) : '';
 const country = c => (LANG === 'en' && DB.en && DB.en.countries[c]) || DB.countries[c] || c;
 const firstYear = a => Math.min(...a.albums.map(x => x.y || 9999).concat([a.begin || 9999]));
-DB.artists.forEach((a, i) => { a.order = i; a.decs = [...new Set(a.albums.filter(x => x.y).map(x => Math.floor(x.y / 10) * 10))]; a.fam = [...new Set(a.subs.map(s => S[s].family))]; });
+DB.artists.forEach((a, i) => { a.order = i; a.fam = [...new Set(a.subs.map(s => S[s].family))]; });
 
 // ---------- filtres ----------
 // pays et décennies : sélection multiple, combinée en OU à l'intérieur du filtre
@@ -409,10 +411,12 @@ function pass(a, ignore) {
 }
 const anyFilter = () => st.country.length || st.sex.length || st.dec.length || st.sty.length || st.canon;
 // critères qui portent sur les albums : album classé, décennie de sortie
-const decOf = x => x.y ? String(Math.floor(x.y / 10) * 10) : '';
+// décennies ; les œuvres d'avant 1900 (musique classique) sont regroupées sous « 0 », affiché « Avant 1900 »
+const decOf = x => !x.y ? '' : x.y < 1900 ? '0' : String(Math.floor(x.y / 10) * 10);
+const decName = d => d === '0' ? T('avant 1900', 'before 1900') : T('années ' + d, 'the ' + d + 's');
 const albumOk = (x, ignore) => (!st.canon || x.c) && (!st.dec.length || ignore === 'dec' || st.dec.includes(decOf(x)));
 const albumFilter = () => st.canon || st.dec.length;
-const decTxt = () => T('albums des années ' + st.dec.join(' ou '), 'albums from the ' + st.dec.map(d => d + 's').join(' or '));
+const decTxt = () => T('albums ', 'albums from ') + st.dec.map(decName).join(T(' ou ', ' or '));
 // styles : familles et sous-genres cochés, combinés en OU ; une famille cochée = tous ses sous-genres
 const styTxt = () => { const fams = DB.families.filter(f => f.subs.every(x => st.sty.includes(x)));
   const rest = st.sty.filter(x => !fams.some(f => f.subs.includes(x)));
@@ -440,7 +444,7 @@ function fillSelects() {
   const cc = cnt('country', a => [a.country]);
   multi('#msCountry', 'country', Object.keys(DB.countries).sort((x, y) => country(x).localeCompare(country(y), LANG)), cc, country);
   const dc = cnt('dec', a => [...new Set(a.albums.filter(x => x.y && albumOk(x, 'dec')).map(decOf))]);
-  multi('#msDec', 'dec', Object.keys(dc).concat(st.dec).filter((v, i, l) => l.indexOf(v) === i).sort(), dc, d => T('Années ' + d, 'The ' + d + 's'));
+  multi('#msDec', 'dec', Object.keys(dc).concat(st.dec).filter((v, i, l) => l.indexOf(v) === i).sort(), dc, d => { const t = decName(d); return t[0].toUpperCase() + t.slice(1); });
   const sc = cnt('sex', a => [sexOf(a)]);
   document.querySelectorAll('#fSex input').forEach(i => { i.checked = st.sex.includes(i.value); i.parentNode.querySelector('.cnt').textContent = sc[i.value] || 0; });
   $('#fCanon').checked = !!st.canon;
@@ -546,7 +550,7 @@ function chartsPage() {
 // puis pop, électronique et rap, puis musiques du monde. Une famille absente de la table va dans la dernière colonne.
 const FAM_COLS = [['rock', 'metal', 'punk', 'country-folk', 'soul-r-b-funk', 'jazz', 'blues'],
   ['pop', 'chanson-pop-francophone', 'electronique', 'drum-bass', 'bass-music-uk', 'hip-hop', 'rap-francophone'],
-  ['reggae-caraibes', 'amerique-latine', 'afrique', 'moyen-orient-maghreb-asie', 'classique-moderne-experimental-bo', 'musiques-d-europe']];
+  ['reggae-caraibes', 'amerique-latine', 'afrique', 'moyen-orient-maghreb-asie', 'musiques-d-europe', 'classique-moderne-experimental-bo', 'musique-classique']];
 const famCols = () => { const F = Object.fromEntries(DB.families.map(f => [f.id, f])), placed = new Set(FAM_COLS.flat());
   const cols = FAM_COLS.map(c => c.filter(id => F[id]).map(id => F[id]));
   cols[cols.length - 1].push(...DB.families.filter(f => !placed.has(f.id))); return cols; };

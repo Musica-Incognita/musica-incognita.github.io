@@ -1,4 +1,4 @@
-# Ordre des familles : il fixe leur place à l'accueil et leur couleur (teinte répartie sur le cercle).
+# Ordre des familles (menu latéral). Leur colonne et leur couleur à l’accueil sont fixées dans src/template.html (FAM_COLS, FAM_COLOR).
 # Une famille absente de cette liste se place après, dans l'ordre où les seeds la rencontrent.
 
 # FAMILY Rock
@@ -21,3 +21,4 @@
 # FAMILY Moyen-Orient, Maghreb & Asie
 # FAMILY Classique moderne, expérimental & BO
 # FAMILY Musiques d'Europe
+# FAMILY Musique classique

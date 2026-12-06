@@ -209,6 +209,14 @@ axe-samba-reggae choro sertanejo musiques-andines-afro-peruviennes tejano-tex-me
 zamrock-afro-rock-70s musique-israelienne enka-musiques-traditionnelles-japonaises glitch-microsound
 exotica-space-age-pop musique-contemporaine-avant-garde fado chanson-italienne-cantautori-canzone neue-deutsche-welle
 rock-chanson-allemands
+dark-ambient chiptune-bitpop hauntology minimal-synth aggrotech-electro-industriel drill-n-bass turntablism
+lo-fi-hip-hop-chillhop wonky-glitch-hop trap-metal detroit-trap-street-rap pub-rock screamo-skramz
+hardcore-new-yorkais-youth-crew melodic-hardcore cowpunk queercore synth-punk black-metal-melodique black-metal-paien
+twee-pop-c86 kayokyoku hypnagogic-pop easy-listening-lounge-library-music folk-psychedelique-acid-folk chamber-folk
+chants-de-marins musiques-autochtones-d-amerique-du-nord third-stream dark-jazz chamber-jazz ragtime-stride
+indo-jazz-jazz-du-monde improvisation-libre swamp-pop street-soul-brit-soul gnawa musiques-savantes-persane-ottomane
+musiques-de-chine-de-coree hawai-oceanie-autochtone candombe-musique-uruguayenne schlager field-recordings-paysages-sonores
+hi-nrg freestyle hard-dance-hardstyle-happy-hardcore grands-interpretes-enregistrements
 """.split())
 
 
