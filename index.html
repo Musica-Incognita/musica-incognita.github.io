@@ -336,16 +336,19 @@ function applyLang() {
   document.querySelectorAll('.lsw button').forEach(b => { b.classList.toggle('on', b.dataset.l === LANG); b.setAttribute('aria-pressed', b.dataset.l === LANG); });
 }
 applyLang();
-// une teinte par famille (intercalaires du bac à disques), reprise sur ses pages
-// teintes : arc-en-ciel du rouge (première famille, 25°) au bleu pur de l'écran (blues, 264°), puis du bleu au rouge pour les suivantes.
-// La zone jaune-vert (75-135°), terne aux clartés lisibles, est traversée plus vite (poids 0,4).
-const hueWalk = (h0, h1, k) => { const xs = [], cum = [0], w = h => (h % 360 >= 75 && h % 360 <= 135) ? .4 : 1;
-  for (let x = h0; x <= h1; x += .25) xs.push(x);
-  for (let j = 1; j < xs.length; j++) cum.push(cum[j - 1] + w((xs[j] + xs[j - 1]) / 2) * .25);
-  return Array.from({ length: k }, (_, i) => { const t = cum[cum.length - 1] * i / k; let j = 0; while (j < cum.length - 1 && cum[j] < t) j++; return Math.round(xs[j]) % 360; }); };
-const HUE = (() => { const n = DB.families.length, iB = DB.families.findIndex(f => f.id === 'blues');
-  const hs = iB > 0 ? hueWalk(25, 264, iB).concat(hueWalk(264, 385, n - iB)) : hueWalk(25, 385, n);
-  return Object.fromEntries(DB.families.map((f, i) => [f.id, hs[i]])); })();
+// une couleur par famille (intercalaires du bac à disques), reprise sur ses pages. Ancrages : hip-hop marron, blues bleu,
+// reggae turquoise, soul violet, pop rose, metal noir ; les autres familles sont placées par parenté sur le cercle :
+// rock rouge → punk orange → country ambre → électronique jaune → drum & bass et bass music en jaune-vert et vert →
+// Afrique vert → Amérique latine émeraude → reggae turquoise → Europe azur → blues bleu → jazz indigo → soul violet →
+// chanson francophone magenta → pop rose clair → Moyen-Orient & Asie cramoisi ; classique moderne en ardoise, neutre.
+// tone : « black » (aplat noir), « brown » (marron) ou « slate » (gris-bleu) au lieu d'une couleur vive ; light : aplat clair imposé.
+const FAM_COLOR = { rock: { h: 25 }, punk: { h: 50 }, metal: { h: 0, tone: 'black' }, electronique: { h: 95 },
+  'drum-bass': { h: 112 }, 'bass-music-uk': { h: 128 }, 'hip-hop': { h: 55, tone: 'brown' },
+  'rap-francophone': { h: 35, tone: 'brown' }, 'soul-r-b-funk': { h: 308 }, jazz: { h: 280 }, blues: { h: 264 },
+  'country-folk': { h: 75 }, pop: { h: 352, light: true }, 'chanson-pop-francophone': { h: 328 }, 'reggae-caraibes': { h: 190 },
+  'amerique-latine': { h: 165 }, afrique: { h: 146 }, 'moyen-orient-maghreb-asie': { h: 8 },
+  'classique-moderne-experimental-bo': { h: 250, tone: 'slate' }, 'musiques-d-europe': { h: 228 } };
+const FAMC = Object.fromEntries(DB.families.map((f, i) => [f.id, FAM_COLOR[f.id] || { h: (i * 137) % 360 }]));
 // chroma la plus forte que l'écran sRGB peut afficher pour cette clarté et cette teinte (couleurs vives sans écrêtage)
 const inGamut = (l, c, h) => { const a = c * Math.cos(h * Math.PI / 180), b = c * Math.sin(h * Math.PI / 180);
   const L = (l + .3963377774 * a + .2158037573 * b) ** 3, M = (l - .1055613458 * a - .0638541728 * b) ** 3, S_ = (l - .0894841775 * a - 1.291485548 * b) ** 3;
@@ -361,14 +364,22 @@ const lum = (l, c, h) => { const a = c * Math.cos(h * Math.PI / 180), b = c * Ma
 const cMax = (l, h) => { let lo = 0, hi = .4; for (let k = 0; k < 24; k++) { const m = (lo + hi) / 2; inGamut(l, m, h) ? lo = m : hi = m; } return lo * .97; };
 const bestSolid = (h, l0, l1, ok, cap = 1) => { let best = null; for (let l = l0; l <= l1 + 1e-9; l += .01) { const c = Math.min(cap, cMax(l, h));
   if (ok(lum(l, c, h)) && (!best || c > best.c)) best = { l: +l.toFixed(2), c }; } return best; };
-const solid = h => { const green = h >= 120 && h <= 235, dark = bestSolid(h, .40, .60, y => 1.05 / (y + .05) >= 5), light = green ? bestSolid(h, .66, .80, y => (y + .05) / .0587 >= 7, .15) : bestSolid(h, .66, .90, y => (y + .05) / .0587 >= 7);
-  const useLight = light && (!dark || light.c >= .8 * dark.c) && !(h >= 240 && h <= 300);
+const solid = (h, preferLight) => { const green = h >= 120 && h <= 235, dark = bestSolid(h, .40, .60, y => 1.05 / (y + .05) >= 5), light = green ? bestSolid(h, .66, .80, y => (y + .05) / .0587 >= 7, .15) : bestSolid(h, .66, .90, y => (y + .05) / .0587 >= 7);
+  const useLight = light && (preferLight || ((!dark || light.c >= .8 * dark.c) && !(h >= 240 && h <= 300)));
   const p = useLight ? light : dark; return { css: `oklch(${p.l} ${p.c.toFixed(3)} ${h})`, ink: useLight }; };
-const famVars = h => { const fcl = vivid(.49, .21, h), so = solid(h);
+// tons neutres : noir (metal), marron (hip-hop, rap francophone), ardoise (classique moderne) ; l'aplat noir s'éclaircit un peu en thème sombre pour rester visible
+const TONES = { black: h => ({ fcl: 'oklch(.30 0 0)', fcd: 'oklch(.84 0 0)', fsl: 'oklch(.20 0 0)', fsd: 'oklch(.34 0 0)' }),
+  slate: h => ({ fcl: `oklch(.45 .05 ${h})`, fcd: `oklch(.80 .04 ${h})`, fsl: `oklch(.46 .05 ${h})`, fsd: `oklch(.46 .05 ${h})` }),
+  brown: h => ({ fcl: `oklch(.44 .09 ${h})`, fcd: `oklch(.76 .08 ${h + 5})`, fsl: `oklch(.45 .095 ${h})`, fsd: `oklch(.45 .095 ${h})` }) };
+const famVars = c => { const { h, tone, light } = typeof c === 'number' ? { h: c } : c;
+  if (tone) { const t = TONES[tone](h); return `--fcl:${t.fcl};--fcd:${t.fcd};--fsl:${t.fsl};--fsd:${t.fsd};--tbl:${t.fsl};--on-fs:var(--on-fc)`; }
+  const fcl = vivid(.49, .21, h), so = solid(h, light);
   return `--fcl:${fcl};--fcd:${vivid(.75, .18, h)};--fsl:${so.css};--fsd:${so.css};--tbl:${so.css};--on-fs:${so.ink ? 'var(--ink)' : 'var(--on-fc)'}`; };
 const setFam = (el, h) => famVars(h).split(';').forEach(d => { const [k, v] = d.split(':'); el.style.setProperty(k, v); });
 setFam(document.documentElement, 45);
-document.documentElement.style.setProperty('--rainbow', 'linear-gradient(90deg,' + DB.families.map(f => vivid(.66, .22, HUE[f.id])).join(',') + ')');
+// filet arc-en-ciel de l'accueil : les couleurs vives des familles, rangées par teinte à partir du rouge
+document.documentElement.style.setProperty('--rainbow', 'linear-gradient(90deg,' + DB.families.map(f => FAMC[f.id]).filter(c => !c.tone)
+  .map(c => c.h).sort((a, b) => ((a - 20 + 360) % 360) - ((b - 20 + 360) % 360)).map(h => vivid(.66, .22, h)).join(',') + ')');
 const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const flag = c => c && c.length === 2 && /^[A-Z]{2}$/.test(c) && c !== 'XW' ? String.fromCodePoint(...[...c].map(x => 127397 + x.charCodeAt(0))) : '';
 const country = c => (LANG === 'en' && DB.en && DB.en.countries[c]) || DB.countries[c] || c;
@@ -540,7 +551,7 @@ function home() {
   <a href="#/classements">classement agrégé des albums</a>.`, `<b>A selection, not a catalogue:</b> the database is not exhaustive.
   The great classics are in the <a href="#/classements">aggregate album ranking</a>.`)}</p></div>
   <div class="figs">${[[s.subgenres, 'styles'], [s.artists, T('artistes', 'artists')], [s.albums, 'albums'], [s.countries, T('pays', 'countries')]].map(([n, l]) => `<div><b>${n.toLocaleString(T('fr-FR', 'en-US'))}</b>${l}</div>`).join('')}</div></section>
-  <div class="cols">${famCols().map(col => `<div class="col">${col.map(f => `<div class="portal" style="${famVars(HUE[f.id])}"><h4><a href="#/f/${f.id}">${esc(f.name)}<span>${f.subs.length} style${f.subs.length > 1 ? 's' : ''}</span></a></h4>
+  <div class="cols">${famCols().map(col => `<div class="col">${col.map(f => `<div class="portal" style="${famVars(FAMC[f.id])}"><h4><a href="#/f/${f.id}">${esc(f.name)}<span>${f.subs.length} style${f.subs.length > 1 ? 's' : ''}</span></a></h4>
     <div class="clip">${inl(f.subs.map(id => `${sLink(id)} <small>${S[id].artists.length}</small>`))}</div></div>`).join('')}</div>`).join('')}</div>`;
 }
 function results() {
@@ -664,7 +675,7 @@ function render() {
   const fam = (m = h.match(/^#\/a\/(.+)/)) && A[decodeURIComponent(m[1])] ? S[A[decodeURIComponent(m[1])].subs[0]].family
     : (m = h.match(/^#\/g\/(.+)/)) && S[decodeURIComponent(m[1])] ? S[decodeURIComponent(m[1])].family
     : (m = h.match(/^#\/f\/(.+)/)) && F[decodeURIComponent(m[1])] ? decodeURIComponent(m[1]) : null;
-  setFam($('#main'), fam ? HUE[fam] : 45);
+  setFam($('#main'), fam ? FAMC[fam] : 45);
   $('#main').innerHTML = '<div class="w">' + banner + html + `<div class="foot">Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div></div>`;
   // en-tête de page (fil d'Ariane, titre, sous-titre) dans un bandeau teinté ; tableaux dans un cadre défilant
   const w = $('#main .w'), h2 = w.querySelector(':scope>h2');
