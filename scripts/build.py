@@ -287,7 +287,15 @@ def chart_artist_resolver(artists):
     return resolve
 
 
-MAX_ALBUMS = 5  # albums affichés par artiste au plus
+MAX_ALBUMS = 5  # albums affichés par artiste au plus (cas des artistes à plusieurs albums classés)
+
+
+def albums_for(disc):
+    """Albums affichés pour un artiste sans plusieurs albums classés, selon la taille de sa discographie (albums
+    studio d'après MusicBrainz) : 3 ou moins -> 1, 4 à 6 -> 2, au-delà -> 3. Discographie inconnue : 3."""
+    if disc is None:
+        return 3
+    return 1 if disc <= 3 else 2 if disc <= 6 else 3
 
 
 def trim_albums(artists, subgenres, charts, limit):
@@ -296,8 +304,12 @@ def trim_albums(artists, subgenres, charts, limit):
     L'ordre d'affichage d'origine est conservé ; les albums « porte d'entrée » des sous-genres sont réindexés."""
     agg = {(g.get("a"), g["t"]): g["r"] for g in charts["albums"]}
     for a in artists.values():
-        if len(a["albums"]) <= limit and (sum(1 for x in a["albums"] if x.get("c")) < 3
-                                           or all(x.get("c") for x in a["albums"])):
+        ranked = [i for i, x in enumerate(a["albums"]) if x.get("c")]
+        if len(ranked) >= 2:  # plusieurs albums classés : jusqu'à `limit`, et seulement les classés s'il y en a 3 ou plus
+            n = limit if len(ranked) < 3 else min(limit, len(ranked))
+        else:  # sinon, selon la taille de la discographie (l'album classé éventuel passe en premier)
+            n = albums_for(a.get("disc"))
+        if len(a["albums"]) <= n:
             continue
 
         def score(ix):
@@ -311,8 +323,6 @@ def trim_albums(artists, subgenres, charts, limit):
             if x.get("c"):
                 return (2, min(int(c.rsplit("#", 1)[1]) for c in x["c"]), i)
             return (3, 0, i)
-        ranked = [i for i, x in enumerate(a["albums"]) if x.get("c")]
-        n = limit if len(ranked) < 3 else min(limit, len(ranked))  # 3 albums classés ou plus : les non classés sortent
         keep = sorted(i for i, _ in sorted(enumerate(a["albums"]), key=score)[:n])
         old = a["albums"]
         a["albums"] = [old[i] for i in keep]
@@ -494,7 +504,7 @@ def compact(db):
     idx = {a["id"]: i for i, a in enumerate(db["artists"])}
     artists = []
     for a in db["artists"]:
-        d = {k: v for k, v in a.items() if k != "mbid"}
+        d = {k: v for k, v in a.items() if k not in ("mbid", "disc")}
         d["albums"] = [{k: v for k, v in x.items() if k not in ("mb", "v")} for x in a["albums"]]
         d["sim"] = [idx[b] if why == "s" else [idx[b], why] for b, why in a["sim"]]
         artists.append(d)
@@ -515,6 +525,7 @@ def main():
     warn = warnings.append
     families, subgenres, artists, byname = parse_seeds(warn)
     mb = load_json(CACHE / "musicbrainz.json", {})
+    disc = load_json(CACHE / "raw" / "mb_disc.json", {})  # nombre d'albums studio par MBID (enrich.py mbdisc)
     lb = load_json(CACHE / "listenbrainz.json", {})
     canon = load_json(CACHE / "canon.json", {})
     ov = load_json(OVERRIDES, {})
@@ -528,6 +539,7 @@ def main():
             first = min((x["y"] for x in a["albums"] if x.get("y")), default=9999)
             if m.get("begin") and m["begin"] <= first + 1: a["begin"] = m["begin"]  # garde-fou chronologique
             if m.get("type"): a["type"] = m["type"]
+            if m["mbid"] in disc: a["disc"] = disc[m["mbid"]]
             # contrôle croisé genre (personnes uniquement)
             if m.get("gender") == "Female" and a["g"] == "":
                 warn(f"MB indique une femme pour « {a['name']} » (marquée non-f)")

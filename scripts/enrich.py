@@ -5,6 +5,7 @@
   mb      recherche des artistes sur MusicBrainz (requêtes groupées), choix du bon candidat
   lbtop   albums les plus écoutés par artiste (ListenBrainz) -> vérification des titres
   mbrg    pour les albums non trouvés : liste complète des release groups MusicBrainz
+  mbdisc  taille de la discographie (albums studio) -> nombre d'albums affichés par artiste
   lbpop   nombre d'auditeurs par artiste (ListenBrainz)
   lbsim   artistes similaires d'après les sessions d'écoute (ListenBrainz labs)
   export  écrit data/cache/musicbrainz.json et listenbrainz.json pour build.py
@@ -351,7 +352,26 @@ def stage_export(artists):
     print(f"[export] {len(mb_out)}/{len(artists)} artistes identifiés ; rapport : {kinds}")
 
 
-STAGES = {"mb": stage_mb, "lbtop": stage_lbtop, "mbrg": stage_mbrg, "lbpop": stage_lbpop, "lbsim": stage_lbsim, "export": stage_export}
+def stage_mbdisc(artists):
+    """Taille de la discographie : nombre d'albums studio (release groups « Album » sans type secondaire : ni live,
+    ni compilation, ni BO…) de chaque artiste identifié. Une requête par artiste ; 100 albums suffisent à décider."""
+    disc = jload("mb_disc.json", {})
+    mb = json.loads((ROOT / "data" / "cache" / "musicbrainz.json").read_text())
+    todo = [mb[k]["mbid"] for k, a in artists.items() if k in mb and in_scope(a) and mb[k]["mbid"] not in disc]
+    todo = list(dict.fromkeys(todo))
+    print(f"[mbdisc] {len(todo)} discographies à compter")
+    for i, m in enumerate(todo):
+        d = get("https://musicbrainz.org/ws/2/release-group?" + urllib.parse.urlencode({"artist": m, "type": "album", "fmt": "json", "limit": 100}))
+        if d is None:
+            continue
+        disc[m] = sum(1 for x in d.get("release-groups", []) if x.get("primary-type") == "Album" and not x.get("secondary-types"))
+        if i % 25 == 0:
+            jsave("mb_disc.json", disc); print(f"  {i}/{len(todo)} (réessais : {_stats['retry']})", end="\r", flush=True)
+    jsave("mb_disc.json", disc)
+    print()
+
+
+STAGES = {"mb": stage_mb, "mbdisc": stage_mbdisc, "lbtop": stage_lbtop, "mbrg": stage_mbrg, "lbpop": stage_lbpop, "lbsim": stage_lbsim, "export": stage_export}
 
 if __name__ == "__main__":
     arts = load_artists()
