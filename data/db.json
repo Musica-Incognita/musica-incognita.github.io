@@ -132,7 +132,7 @@
 ],
 "a": "the-beach-boys",
 "y": 1966,
-"m": 12.0,
+"m": 9.25,
 "r": 1
 },
 {
@@ -166,7 +166,7 @@
 ],
 "a": "the-beatles",
 "y": 1969,
-"m": 12.6,
+"m": 9.5,
 "r": 2
 },
 {
@@ -188,7 +188,7 @@
 ],
 "a": "bob-dylan",
 "y": 1975,
-"m": 14.67,
+"m": 11.6,
 "r": 3
 },
 {
@@ -222,7 +222,7 @@
 ],
 "a": "public-enemy",
 "y": 1988,
-"m": 15.17,
+"m": 13.12,
 "r": 4
 },
 {
@@ -252,7 +252,7 @@
 ],
 "a": "the-beatles",
 "y": 1966,
-"m": 17.4,
+"m": 13.86,
 "r": 5
 },
 {
@@ -282,26 +282,8 @@
 ],
 "a": "kendrick-lamar",
 "y": 2015,
-"m": 17.6,
+"m": 14.57,
 "r": 6
-},
-{
-"t": "Ágætis byrjun",
-"ar": "Sigur Rós",
-"ranks": [
-[
-"Pitchfork 00s",
-8
-],
-[
-"RS 2000s",
-29
-]
-],
-"a": "sigur-ros",
-"y": 1999,
-"m": 18.5,
-"r": 7
 },
 {
 "t": "Nevermind",
@@ -334,7 +316,25 @@
 ],
 "a": "nirvana",
 "y": 1991,
-"m": 19.4,
+"m": 14.75,
+"r": 7
+},
+{
+"t": "Ágætis byrjun",
+"ar": "Sigur Rós",
+"ranks": [
+[
+"Pitchfork 00s",
+8
+],
+[
+"RS 2000s",
+29
+]
+],
+"a": "sigur-ros",
+"y": 1999,
+"m": 15.0,
 "r": 8
 },
 {
@@ -360,7 +360,7 @@
 ],
 "a": "marvin-gaye",
 "y": 1971,
-"m": 20.0,
+"m": 16.2,
 "r": 9
 },
 {
@@ -390,38 +390,8 @@
 ],
 "a": "the-velvet-underground",
 "y": 1967,
-"m": 22.0,
+"m": 16.57,
 "r": 10
-},
-{
-"t": "London Calling",
-"ar": "The Clash",
-"ranks": [
-[
-"Pitchfork 70s",
-2
-],
-[
-"RS500",
-16
-],
-[
-"Paste 300",
-23
-],
-[
-"Apple 100",
-35
-],
-[
-"NME 500",
-39
-]
-],
-"a": "the-clash",
-"y": 1979,
-"m": 23.0,
-"r": 11
 },
 {
 "t": "Purple Rain",
@@ -454,8 +424,252 @@
 ],
 "a": "prince",
 "y": 1984,
-"m": 24.6,
+"m": 17.0,
+"r": 11
+},
+{
+"t": "Blonde",
+"ar": "Frank Ocean",
+"ranks": [
+[
+"Pitchfork 10s",
+1
+],
+[
+"RS 21e",
+3
+],
+[
+"Apple 100",
+5
+],
+[
+"Paste 300",
+49
+],
+[
+"RS500",
+79
+]
+],
+"a": "frank-ocean",
+"y": 2016,
+"m": 18.25,
 "r": 12
+},
+{
+"t": "Kid A",
+"ar": "Radiohead",
+"ranks": [
+[
+"RS 2000s",
+1
+],
+[
+"Pitchfork 00s",
+1
+],
+[
+"RS 21e",
+2
+],
+[
+"RS500",
+20
+],
+[
+"Apple 100",
+33
+],
+[
+"NME 500",
+114
+]
+],
+"a": "radiohead",
+"y": 2000,
+"m": 19.44,
+"r": 13
+},
+{
+"t": "London Calling",
+"ar": "The Clash",
+"ranks": [
+[
+"Pitchfork 70s",
+2
+],
+[
+"RS500",
+16
+],
+[
+"Paste 300",
+23
+],
+[
+"Apple 100",
+35
+],
+[
+"NME 500",
+39
+]
+],
+"a": "the-clash",
+"y": 1979,
+"m": 19.5,
+"r": 14
+},
+{
+"t": "White Album",
+"ar": "The Beatles",
+"ranks": [
+[
+"Pitchfork 60s",
+4
+],
+[
+"NME 500",
+9
+],
+[
+"RS500",
+29
+],
+[
+"Paste 300",
+62
+]
+],
+"y": 1968,
+"a": "the-beatles",
+"m": 19.5,
+"r": 15
+},
+{
+"t": "Lemonade",
+"ar": "Beyoncé",
+"ranks": [
+[
+"RS 21e",
+1
+],
+[
+"Apple 100",
+10
+],
+[
+"RS500",
+32
+],
+[
+"Pitchfork 10s",
+41
+],
+[
+"Paste 300",
+55
+]
+],
+"a": "beyonce",
+"y": 2016,
+"m": 21.43,
+"r": 16
+},
+{
+"t": "Hounds of Love",
+"ar": "Kate Bush",
+"ranks": [
+[
+"Paste 300",
+3
+],
+[
+"Pitchfork 80s",
+4
+],
+[
+"Apple 100",
+50
+],
+[
+"RS500",
+68
+]
+],
+"a": "kate-bush",
+"y": 1985,
+"m": 22.0,
+"r": 17
+},
+{
+"t": "The Miseducation of Lauryn Hill",
+"ar": "Lauryn Hill",
+"ranks": [
+[
+"Apple 100",
+1
+],
+[
+"RS500",
+10
+],
+[
+"RS Hip-hop",
+10
+],
+[
+"Paste 300",
+28
+],
+[
+"Ventes",
+72
+],
+[
+"NME 500",
+89
+]
+],
+"a": "lauryn-hill",
+"y": 1998,
+"m": 22.38,
+"r": 18
+},
+{
+"t": "Rumours",
+"ar": "Fleetwood Mac",
+"ranks": [
+[
+"RS500",
+7
+],
+[
+"Ventes",
+8
+],
+[
+"Apple 100",
+11
+],
+[
+"Paste 300",
+18
+],
+[
+"Pitchfork 70s",
+41
+],
+[
+"NME 500",
+51
+]
+],
+"a": "fleetwood-mac",
+"y": 1977,
+"m": 22.5,
+"r": 19
 },
 {
 "t": "Back to Black",
@@ -492,374 +706,8 @@
 ],
 "a": "amy-winehouse",
 "y": 2006,
-"m": 25.17,
-"r": 13
-},
-{
-"t": "Rumours",
-"ar": "Fleetwood Mac",
-"ranks": [
-[
-"RS500",
-7
-],
-[
-"Ventes",
-8
-],
-[
-"Apple 100",
-11
-],
-[
-"Paste 300",
-18
-],
-[
-"Pitchfork 70s",
-41
-],
-[
-"NME 500",
-51
-]
-],
-"a": "fleetwood-mac",
-"y": 1977,
-"m": 25.6,
-"r": 14
-},
-{
-"t": "White Album",
-"ar": "The Beatles",
-"ranks": [
-[
-"Pitchfork 60s",
-4
-],
-[
-"NME 500",
-9
-],
-[
-"RS500",
-29
-],
-[
-"Paste 300",
-62
-]
-],
-"y": 1968,
-"a": "the-beatles",
-"m": 26.0,
-"r": 15
-},
-{
-"t": "Blonde",
-"ar": "Frank Ocean",
-"ranks": [
-[
-"Pitchfork 10s",
-1
-],
-[
-"RS 21e",
-3
-],
-[
-"Apple 100",
-5
-],
-[
-"Paste 300",
-49
-],
-[
-"RS500",
-79
-]
-],
-"a": "frank-ocean",
-"y": 2016,
-"m": 27.4,
-"r": 16
-},
-{
-"t": "Lemonade",
-"ar": "Beyoncé",
-"ranks": [
-[
-"RS 21e",
-1
-],
-[
-"Apple 100",
-10
-],
-[
-"RS500",
-32
-],
-[
-"Pitchfork 10s",
-41
-],
-[
-"Paste 300",
-55
-]
-],
-"a": "beyonce",
-"y": 2016,
-"m": 27.8,
-"r": 17
-},
-{
-"t": "Kid A",
-"ar": "Radiohead",
-"ranks": [
-[
-"RS 2000s",
-1
-],
-[
-"Pitchfork 00s",
-1
-],
-[
-"RS 21e",
-2
-],
-[
-"RS500",
-20
-],
-[
-"Apple 100",
-33
-],
-[
-"NME 500",
-114
-]
-],
-"a": "radiohead",
-"y": 2000,
-"m": 28.5,
-"r": 18
-},
-{
-"t": "Exile on Main St.",
-"ar": "The Rolling Stones",
-"ranks": [
-[
-"Pitchfork 70s",
-11
-],
-[
-"RS500",
-14
-],
-[
-"Paste 300",
-37
-],
-[
-"Apple 100",
-53
-]
-],
-"a": "the-rolling-stones",
-"y": 1972,
-"m": 28.75,
-"r": 19
-},
-{
-"t": "Amnesiac",
-"ar": "Radiohead",
-"ranks": [
-[
-"RS 2000s",
-25
-],
-[
-"Pitchfork 00s",
-34
-]
-],
-"y": 2001,
-"a": "radiohead",
-"m": 29.5,
+"m": 22.71,
 "r": 20
-},
-{
-"t": "The Miseducation of Lauryn Hill",
-"ar": "Lauryn Hill",
-"ranks": [
-[
-"Apple 100",
-1
-],
-[
-"RS500",
-10
-],
-[
-"RS Hip-hop",
-10
-],
-[
-"Paste 300",
-28
-],
-[
-"Ventes",
-72
-],
-[
-"NME 500",
-89
-]
-],
-"a": "lauryn-hill",
-"y": 1998,
-"m": 29.6,
-"r": 21
-},
-{
-"t": "Black Star",
-"ar": "David Bowie",
-"ranks": [
-[
-"RS 21e",
-24
-],
-[
-"Pitchfork 10s",
-37
-]
-],
-"y": 2016,
-"a": "david-bowie",
-"m": 30.5,
-"r": 22
-},
-{
-"t": "Hounds of Love",
-"ar": "Kate Bush",
-"ranks": [
-[
-"Paste 300",
-3
-],
-[
-"Pitchfork 80s",
-4
-],
-[
-"Apple 100",
-50
-],
-[
-"RS500",
-68
-]
-],
-"a": "kate-bush",
-"y": 1985,
-"m": 31.25,
-"r": 23
-},
-{
-"t": "Remain in Light",
-"ar": "Talking Heads",
-"ranks": [
-[
-"Pitchfork 80s",
-5
-],
-[
-"Paste 300",
-25
-],
-[
-"RS500",
-39
-],
-[
-"Apple 100",
-43
-],
-[
-"NME 500",
-54
-]
-],
-"a": "talking-heads",
-"y": 1980,
-"m": 33.2,
-"r": 24
-},
-{
-"t": "Enter the Wu-Tang (36 Chambers)",
-"ar": "Wu-Tang Clan",
-"ranks": [
-[
-"RS Hip-hop",
-8
-],
-[
-"RS500",
-27
-],
-[
-"NME 500",
-30
-],
-[
-"Pitchfork 90s",
-36
-],
-[
-"Apple 100",
-37
-],
-[
-"Paste 300",
-54
-]
-],
-"a": "wu-tang-clan",
-"y": 1993,
-"m": 33.33,
-"r": 25
-},
-{
-"t": "Born to Run",
-"ar": "Bruce Springsteen",
-"ranks": [
-[
-"Paste 300",
-15
-],
-[
-"RS500",
-21
-],
-[
-"Apple 100",
-22
-],
-[
-"NME 500",
-85
-]
-],
-"a": "bruce-springsteen",
-"y": 1975,
-"m": 35.75,
-"r": 26
 },
 {
 "t": "My Beautiful Dark Twisted Fantasy",
@@ -896,78 +744,90 @@
 ],
 "a": "kanye-west",
 "y": 2010,
-"m": 35.86,
-"r": 27
+"m": 27.3,
+"r": 21
 },
 {
-"t": "Blue",
-"ar": "Joni Mitchell",
+"t": "Songs in the Key of Life",
+"ar": "Stevie Wonder",
 "ranks": [
 [
-"RS500",
-3
+"Paste 300",
+1
 ],
 [
-"Paste 300",
-14
+"RS500",
+4
 ],
 [
 "Apple 100",
-16
+6
 ],
 [
 "NME 500",
-63
-],
-[
-"Pitchfork 70s",
-86
+172
 ]
 ],
-"a": "joni-mitchell",
-"y": 1971,
-"m": 36.4,
-"r": 28
+"a": "stevie-wonder",
+"y": 1976,
+"m": 27.71,
+"r": 22
 },
 {
-"t": "Let It Bleed",
-"ar": "The Rolling Stones",
+"t": "Remain in Light",
+"ar": "Talking Heads",
 "ranks": [
 [
-"Pitchfork 60s",
-18
+"Pitchfork 80s",
+5
+],
+[
+"Paste 300",
+25
 ],
 [
 "RS500",
-41
+39
+],
+[
+"Apple 100",
+43
 ],
 [
 "NME 500",
-52
+54
+]
+],
+"a": "talking-heads",
+"y": 1980,
+"m": 28.5,
+"r": 23
+},
+{
+"t": "Exile on Main St.",
+"ar": "The Rolling Stones",
+"ranks": [
+[
+"Pitchfork 70s",
+11
+],
+[
+"RS500",
+14
+],
+[
+"Paste 300",
+37
+],
+[
+"Apple 100",
+53
 ]
 ],
 "a": "the-rolling-stones",
-"y": 1969,
-"m": 37.0,
-"r": 29
-},
-{
-"t": "The Rising",
-"ar": "Bruce Springsteen",
-"ranks": [
-[
-"RS 2000s",
-15
-],
-[
-"RS 21e",
-60
-]
-],
-"y": 2002,
-"a": "bruce-springsteen",
-"m": 37.5,
-"r": 30
+"y": 1972,
+"m": 28.75,
+"r": 24
 },
 {
 "t": "The Blueprint",
@@ -1004,194 +864,108 @@
 ],
 "a": "jay-z",
 "y": 2001,
-"m": 39.43,
-"r": 31
+"m": 29.1,
+"r": 25
 },
 {
-"t": "Puberty 2",
-"ar": "Mitski",
+"t": "Amnesiac",
+"ar": "Radiohead",
 "ranks": [
-[
-"Pitchfork 10s",
-30
-],
-[
-"RS 21e",
-49
-]
-],
-"a": "mitski",
-"y": 2016,
-"m": 39.5,
-"r": 32
-},
-{
-"t": "Fleet Foxes",
-"ar": "Fleet Foxes",
-"ranks": [
-[
-"Pitchfork 00s",
-32
-],
 [
 "RS 2000s",
-47
+25
+],
+[
+"Pitchfork 00s",
+34
 ]
 ],
-"a": "fleet-foxes",
-"y": 2008,
-"m": 39.5,
-"r": 33
+"y": 2001,
+"a": "radiohead",
+"m": 29.5,
+"r": 26
 },
 {
-"t": "Take Care",
-"ar": "Drake",
-"ranks": [
-[
-"RS Hip-hop",
-11
-],
-[
-"Pitchfork 10s",
-13
-],
-[
-"RS 21e",
-23
-],
-[
-"Apple 100",
-47
-],
-[
-"RS500",
-95
-]
-],
-"a": "drake",
-"y": 2011,
-"m": 40.0,
-"r": 34
-},
-{
-"t": "Horses",
-"ar": "Patti Smith",
-"ranks": [
-[
-"NME 500",
-12
-],
-[
-"RS500",
-26
-],
-[
-"Paste 300",
-40
-],
-[
-"Apple 100",
-83
-]
-],
-"a": "patti-smith",
-"y": 1975,
-"m": 40.25,
-"r": 35
-},
-{
-"t": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+"t": "Black Star",
 "ar": "David Bowie",
 "ranks": [
 [
-"NME 500",
-23
-],
-[
-"Apple 100",
+"RS 21e",
 24
 ],
 [
-"Paste 300",
-34
-],
-[
-"RS500",
-40
-],
-[
-"Pitchfork 70s",
-81
+"Pitchfork 10s",
+37
 ]
 ],
+"y": 2016,
 "a": "david-bowie",
-"y": 1972,
-"m": 40.4,
-"r": 36
+"m": 30.5,
+"r": 27
 },
 {
-"t": "Innervisions",
-"ar": "Stevie Wonder",
+"t": "Blue",
+"ar": "Joni Mitchell",
 "ranks": [
 [
-"Pitchfork 70s",
-26
+"RS500",
+3
 ],
 [
-"RS500",
-34
+"Paste 300",
+14
+],
+[
+"Apple 100",
+16
 ],
 [
 "NME 500",
-42
+63
 ],
 [
-"Apple 100",
-44
-],
-[
-"Paste 300",
-56
+"Pitchfork 70s",
+86
 ]
 ],
-"a": "stevie-wonder",
-"y": 1973,
-"m": 40.4,
-"r": 37
+"a": "joni-mitchell",
+"y": 1971,
+"m": 30.83,
+"r": 28
 },
 {
-"t": "Voodoo",
-"ar": "D'Angelo",
+"t": "Enter the Wu-Tang (36 Chambers)",
+"ar": "Wu-Tang Clan",
 "ranks": [
 [
-"RS 21e",
-11
-],
-[
-"RS 2000s",
-23
+"RS Hip-hop",
+8
 ],
 [
 "RS500",
-28
+27
 ],
 [
-"Pitchfork 00s",
-44
+"NME 500",
+30
+],
+[
+"Pitchfork 90s",
+36
 ],
 [
 "Apple 100",
-57
+37
 ],
 [
 "Paste 300",
-81
+54
 ]
 ],
-"a": "d-angelo",
-"y": 2000,
-"m": 40.67,
-"r": 38
+"a": "wu-tang-clan",
+"y": 1993,
+"m": 30.86,
+"r": 29
 },
 {
 "t": "Loveless",
@@ -1216,128 +990,74 @@
 ],
 "a": "my-bloody-valentine",
 "y": 1991,
-"m": 40.75,
-"r": 39
+"m": 33.0,
+"r": 30
 },
 {
-"t": "Sgt. Pepper's Lonely Hearts Club Band",
-"ar": "The Beatles",
+"t": "Born to Run",
+"ar": "Bruce Springsteen",
 "ranks": [
 [
-"RS500",
-24
+"Paste 300",
+15
 ],
 [
-"Paste 300",
-26
+"RS500",
+21
 ],
+[
+"Apple 100",
+22
+],
+[
+"NME 500",
+85
+]
+],
+"a": "bruce-springsteen",
+"y": 1975,
+"m": 35.75,
+"r": 31
+},
+{
+"t": "The Soft Bulletin",
+"ar": "The Flaming Lips",
+"ranks": [
+[
+"Pitchfork 90s",
+3
+],
+[
+"NME 500",
+102
+]
+],
+"a": "the-flaming-lips",
+"y": 1999,
+"m": 36.0,
+"r": 32
+},
+{
+"t": "Let It Bleed",
+"ar": "The Rolling Stones",
+"ranks": [
 [
 "Pitchfork 60s",
-28
-],
-[
-"Ventes",
-30
-],
-[
-"NME 500",
-87
-]
-],
-"a": "the-beatles",
-"y": 1967,
-"m": 41.25,
-"r": 40
-},
-{
-"t": "The Low End Theory",
-"ar": "A Tribe Called Quest",
-"ranks": [
-[
-"RS Hip-hop",
-9
-],
-[
-"Apple 100",
-29
+18
 ],
 [
 "RS500",
-43
-],
-[
-"Pitchfork 90s",
-56
-],
-[
-"Paste 300",
-67
-]
-],
-"a": "a-tribe-called-quest",
-"y": 1991,
-"m": 42.6,
-"r": 41
-},
-{
-"t": "Tapestry",
-"ar": "Carole King",
-"ranks": [
-[
-"RS500",
-25
-],
-[
-"Paste 300",
-33
-],
-[
-"Apple 100",
-38
-],
-[
-"Ventes",
-47
+41
 ],
 [
 "NME 500",
-82
+52
 ]
 ],
-"a": "carole-king",
-"y": 1971,
-"m": 44.5,
-"r": 42
-},
-{
-"t": "OK Computer",
-"ar": "Radiohead",
-"ranks": [
-[
-"Pitchfork 90s",
-1
-],
-[
-"Apple 100",
-12
-],
-[
-"NME 500",
-20
-],
-[
-"RS500",
-42
-],
-[
-"Paste 300",
-150
-]
-],
-"a": "radiohead",
-"y": 1997,
-"m": 45.0,
-"r": 43
+"a": "the-rolling-stones",
+"y": 1969,
+"m": 37.0,
+"r": 33
 },
 {
 "t": "Blonde on Blonde",
@@ -1362,372 +1082,8 @@
 ],
 "a": "bob-dylan",
 "y": 1966,
-"m": 45.0,
-"r": 44
-},
-{
-"t": "Kind of Blue",
-"ar": "Miles Davis",
-"ranks": [
-[
-"Apple 100",
-25
-],
-[
-"RS500",
-31
-],
-[
-"Paste 300",
-47
-],
-[
-"NME 500",
-79
-]
-],
-"a": "miles-davis",
-"y": 1959,
-"m": 45.5,
-"r": 45
-},
-{
-"t": "Songs in the Key of Life",
-"ar": "Stevie Wonder",
-"ranks": [
-[
-"Paste 300",
-1
-],
-[
-"RS500",
-4
-],
-[
-"Apple 100",
-6
-],
-[
-"NME 500",
-172
-]
-],
-"a": "stevie-wonder",
-"y": 1976,
-"m": 45.75,
-"r": 46
-},
-{
-"t": "White Blood Cells",
-"ar": "The White Stripes",
-"ranks": [
-[
-"Pitchfork 00s",
-12
-],
-[
-"RS 2000s",
-19
-],
-[
-"RS 21e",
-75
-],
-[
-"NME 500",
-77
-]
-],
-"a": "the-white-stripes",
-"y": 2001,
-"m": 45.75,
-"r": 47
-},
-{
-"t": "Exodus",
-"ar": "Bob Marley & the Wailers",
-"ranks": [
-[
-"Apple 100",
-46
-],
-[
-"RS500",
-48
-]
-],
-"a": "bob-marley-the-wailers",
-"y": 1977,
-"m": 47.0,
-"r": 48
-},
-{
-"t": "The Black Saint and the Sinner Lady",
-"ar": "Charles Mingus",
-"ranks": [
-[
-"Pitchfork 60s",
-17
-],
-[
-"Paste 300",
-78
-]
-],
-"a": "charles-mingus",
-"y": 1963,
-"m": 47.5,
-"r": 49
-},
-{
-"t": "Tim",
-"ar": "The Replacements",
-"ranks": [
-[
-"Paste 300",
-41
-],
-[
-"Pitchfork 80s",
-54
-]
-],
-"a": "the-replacements",
-"y": 1985,
-"m": 47.5,
-"r": 50
-},
-{
-"t": "Electric Ladyland",
-"ar": "The Jimi Hendrix Experience",
-"ranks": [
-[
-"Pitchfork 60s",
-13
-],
-[
-"Paste 300",
-27
-],
-[
-"RS500",
-53
-],
-[
-"NME 500",
-103
-]
-],
-"a": "the-jimi-hendrix-experience",
-"y": 1968,
-"m": 49.0,
-"r": 51
-},
-{
-"t": "Jagged Little Pill",
-"ar": "Alanis Morissette",
-"ranks": [
-[
-"Ventes",
-13
-],
-[
-"Apple 100",
-31
-],
-[
-"RS500",
-69
-]
-],
-"a": "alanis-morissette",
-"y": 1995,
-"m": 50.0,
-"r": 52
-},
-{
-"t": "Illmatic",
-"ar": "Nas",
-"ranks": [
-[
-"RS Hip-hop",
-24
-],
-[
-"Pitchfork 90s",
-33
-],
-[
-"Apple 100",
-39
-],
-[
-"RS500",
-44
-],
-[
-"Paste 300",
-69
-],
-[
-"NME 500",
-74
-]
-],
-"a": "nas",
-"y": 1994,
-"m": 51.17,
-"r": 53
-},
-{
-"t": "Screamadelica",
-"ar": "Primal Scream",
-"ranks": [
-[
-"NME 500",
-27
-],
-[
-"Pitchfork 90s",
-77
-]
-],
-"a": "primal-scream",
-"y": 1991,
-"m": 52.0,
-"r": 54
-},
-{
-"t": "Astral Weeks",
-"ar": "Van Morrison",
-"ranks": [
-[
-"Pitchfork 60s",
-24
-],
-[
-"Paste 300",
-58
-],
-[
-"RS500",
-60
-],
-[
-"NME 500",
-68
-]
-],
-"a": "van-morrison",
-"y": 1968,
-"m": 52.5,
-"r": 55
-},
-{
-"t": "The Soft Bulletin",
-"ar": "The Flaming Lips",
-"ranks": [
-[
-"Pitchfork 90s",
-3
-],
-[
-"NME 500",
-102
-]
-],
-"a": "the-flaming-lips",
-"y": 1999,
-"m": 52.5,
-"r": 56
-},
-{
-"t": "Station to Station",
-"ar": "David Bowie",
-"ranks": [
-[
-"RS500",
-52
-],
-[
-"NME 500",
-53
-]
-],
-"y": 1976,
-"a": "david-bowie",
-"m": 52.5,
-"r": 57
-},
-{
-"t": "Thriller",
-"ar": "Michael Jackson",
-"ranks": [
-[
-"Ventes",
-1
-],
-[
-"Apple 100",
-2
-],
-[
-"Pitchfork 80s",
-2
-],
-[
-"RS500",
-12
-],
-[
-"Paste 300",
-121
-],
-[
-"NME 500",
-131
-]
-],
-"a": "michael-jackson",
-"y": 1982,
-"m": 53.6,
-"r": 58
-},
-{
-"t": "Renaissance",
-"ar": "Beyoncé",
-"ranks": [
-[
-"RS 21e",
-37
-],
-[
-"RS500",
-71
-]
-],
-"a": "beyonce",
-"y": 2022,
-"m": 54.0,
-"r": 59
-},
-{
-"t": "Karma",
-"ar": "Pharoah Sanders",
-"ranks": [
-[
-"Pitchfork 60s",
-53
-],
-[
-"Paste 300",
-57
-]
-],
-"a": "pharoah-sanders",
-"y": 1969,
-"m": 55.0,
-"r": 60
+"m": 37.2,
+"r": 34
 },
 {
 "t": "Is This It",
@@ -1764,30 +1120,440 @@
 ],
 "a": "the-strokes",
 "y": 2001,
-"m": 55.57,
-"r": 61
+"m": 37.45,
+"r": 35
 },
 {
-"t": "Maggot Brain",
-"ar": "Funkadelic",
+"t": "The Rising",
+"ar": "Bruce Springsteen",
 "ranks": [
 [
-"Paste 300",
-17
+"RS 2000s",
+15
 ],
 [
-"Pitchfork 70s",
-17
+"RS 21e",
+60
+]
+],
+"y": 2002,
+"a": "bruce-springsteen",
+"m": 37.5,
+"r": 36
+},
+{
+"t": "OK Computer",
+"ar": "Radiohead",
+"ranks": [
+[
+"Pitchfork 90s",
+1
+],
+[
+"Apple 100",
+12
+],
+[
+"NME 500",
+20
 ],
 [
 "RS500",
-136
+42
+],
+[
+"Paste 300",
+150
 ]
 ],
-"a": "funkadelic",
+"a": "radiohead",
+"y": 1997,
+"m": 37.67,
+"r": 37
+},
+{
+"t": "The Low End Theory",
+"ar": "A Tribe Called Quest",
+"ranks": [
+[
+"RS Hip-hop",
+9
+],
+[
+"Apple 100",
+29
+],
+[
+"RS500",
+43
+],
+[
+"Pitchfork 90s",
+56
+],
+[
+"Paste 300",
+67
+]
+],
+"a": "a-tribe-called-quest",
+"y": 1991,
+"m": 38.5,
+"r": 38
+},
+{
+"t": "Thriller",
+"ar": "Michael Jackson",
+"ranks": [
+[
+"Ventes",
+1
+],
+[
+"Apple 100",
+2
+],
+[
+"Pitchfork 80s",
+2
+],
+[
+"RS500",
+12
+],
+[
+"Paste 300",
+121
+],
+[
+"NME 500",
+131
+]
+],
+"a": "michael-jackson",
+"y": 1982,
+"m": 38.86,
+"r": 39
+},
+{
+"t": "Puberty 2",
+"ar": "Mitski",
+"ranks": [
+[
+"Pitchfork 10s",
+30
+],
+[
+"RS 21e",
+49
+]
+],
+"a": "mitski",
+"y": 2016,
+"m": 39.5,
+"r": 40
+},
+{
+"t": "Fleet Foxes",
+"ar": "Fleet Foxes",
+"ranks": [
+[
+"Pitchfork 00s",
+32
+],
+[
+"RS 2000s",
+47
+]
+],
+"a": "fleet-foxes",
+"y": 2008,
+"m": 39.5,
+"r": 41
+},
+{
+"t": "Take Care",
+"ar": "Drake",
+"ranks": [
+[
+"RS Hip-hop",
+11
+],
+[
+"Pitchfork 10s",
+13
+],
+[
+"RS 21e",
+23
+],
+[
+"Apple 100",
+47
+],
+[
+"RS500",
+95
+]
+],
+"a": "drake",
+"y": 2011,
+"m": 40.0,
+"r": 42
+},
+{
+"t": "Horses",
+"ar": "Patti Smith",
+"ranks": [
+[
+"NME 500",
+12
+],
+[
+"RS500",
+26
+],
+[
+"Paste 300",
+40
+],
+[
+"Apple 100",
+83
+]
+],
+"a": "patti-smith",
+"y": 1975,
+"m": 40.25,
+"r": 43
+},
+{
+"t": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+"ar": "David Bowie",
+"ranks": [
+[
+"NME 500",
+23
+],
+[
+"Apple 100",
+24
+],
+[
+"Paste 300",
+34
+],
+[
+"RS500",
+40
+],
+[
+"Pitchfork 70s",
+81
+]
+],
+"a": "david-bowie",
+"y": 1972,
+"m": 40.4,
+"r": 44
+},
+{
+"t": "Innervisions",
+"ar": "Stevie Wonder",
+"ranks": [
+[
+"Pitchfork 70s",
+26
+],
+[
+"RS500",
+34
+],
+[
+"NME 500",
+42
+],
+[
+"Apple 100",
+44
+],
+[
+"Paste 300",
+56
+]
+],
+"a": "stevie-wonder",
+"y": 1973,
+"m": 40.4,
+"r": 45
+},
+{
+"t": "Voodoo",
+"ar": "D'Angelo",
+"ranks": [
+[
+"RS 21e",
+11
+],
+[
+"RS 2000s",
+23
+],
+[
+"RS500",
+28
+],
+[
+"Pitchfork 00s",
+44
+],
+[
+"Apple 100",
+57
+],
+[
+"Paste 300",
+81
+]
+],
+"a": "d-angelo",
+"y": 2000,
+"m": 40.67,
+"r": 46
+},
+{
+"t": "Sgt. Pepper's Lonely Hearts Club Band",
+"ar": "The Beatles",
+"ranks": [
+[
+"RS500",
+24
+],
+[
+"Paste 300",
+26
+],
+[
+"Pitchfork 60s",
+28
+],
+[
+"Ventes",
+30
+],
+[
+"NME 500",
+87
+]
+],
+"a": "the-beatles",
+"y": 1967,
+"m": 41.25,
+"r": 47
+},
+{
+"t": "Hunky Dory",
+"ar": "David Bowie",
+"ranks": [
+[
+"NME 500",
+3
+],
+[
+"Pitchfork 70s",
+80
+],
+[
+"RS500",
+88
+]
+],
+"a": "david-bowie",
 "y": 1971,
-"m": 56.67,
-"r": 62
+"m": 43.5,
+"r": 48
+},
+{
+"t": "Tapestry",
+"ar": "Carole King",
+"ranks": [
+[
+"RS500",
+25
+],
+[
+"Paste 300",
+33
+],
+[
+"Apple 100",
+38
+],
+[
+"Ventes",
+47
+],
+[
+"NME 500",
+82
+]
+],
+"a": "carole-king",
+"y": 1971,
+"m": 44.5,
+"r": 49
+},
+{
+"t": "Kind of Blue",
+"ar": "Miles Davis",
+"ranks": [
+[
+"Apple 100",
+25
+],
+[
+"RS500",
+31
+],
+[
+"Paste 300",
+47
+],
+[
+"NME 500",
+79
+]
+],
+"a": "miles-davis",
+"y": 1959,
+"m": 45.5,
+"r": 50
+},
+{
+"t": "White Blood Cells",
+"ar": "The White Stripes",
+"ranks": [
+[
+"Pitchfork 00s",
+12
+],
+[
+"RS 2000s",
+19
+],
+[
+"RS 21e",
+75
+],
+[
+"NME 500",
+77
+]
+],
+"a": "the-white-stripes",
+"y": 2001,
+"m": 45.75,
+"r": 51
 },
 {
 "t": "Marquee Moon",
@@ -1812,120 +1578,162 @@
 ],
 "a": "television",
 "y": 1977,
-"m": 57.0,
-"r": 63
+"m": 46.2,
+"r": 52
 },
 {
-"t": "Hunky Dory",
-"ar": "David Bowie",
+"t": "Exodus",
+"ar": "Bob Marley & the Wailers",
 "ranks": [
 [
-"NME 500",
-3
-],
-[
-"Pitchfork 70s",
-80
+"Apple 100",
+46
 ],
 [
 "RS500",
-88
-]
-],
-"a": "david-bowie",
-"y": 1971,
-"m": 57.0,
-"r": 64
-},
-{
-"t": "Floating into the Night",
-"ar": "Julee Cruise",
-"ranks": [
-[
-"Paste 300",
 48
-],
-[
-"Pitchfork 80s",
-67
 ]
 ],
-"a": "julee-cruise",
-"y": 1989,
-"m": 57.5,
-"r": 65
+"a": "bob-marley-the-wailers",
+"y": 1977,
+"m": 47.0,
+"r": 53
 },
 {
-"t": "I Am a Bird Now",
-"ar": "ANOHNI",
+"t": "The Black Saint and the Sinner Lady",
+"ar": "Charles Mingus",
 "ranks": [
 [
-"Pitchfork 00s",
-49
-],
-[
-"RS 2000s",
-66
-]
-],
-"y": 2005,
-"a": "anohni",
-"m": 57.5,
-"r": 66
-},
-{
-"t": "Computer World",
-"ar": "Kraftwerk",
-"ranks": [
-[
-"Pitchfork 80s",
-18
-],
-[
-"NME 500",
-101
-]
-],
-"y": 1981,
-"a": "kraftwerk",
-"m": 59.5,
-"r": 67
-},
-{
-"t": "Spirit of Eden",
-"ar": "Talk Talk",
-"ranks": [
-[
-"Pitchfork 80s",
-24
-],
-[
-"NME 500",
-95
-]
-],
-"a": "talk-talk",
-"y": 1988,
-"m": 59.5,
-"r": 68
-},
-{
-"t": "Halcyon Digest",
-"ar": "Deerhunter",
-"ranks": [
-[
-"Pitchfork 10s",
-29
+"Pitchfork 60s",
+17
 ],
 [
 "Paste 300",
-92
+78
 ]
 ],
-"a": "deerhunter",
-"y": 2010,
-"m": 60.5,
-"r": 69
+"a": "charles-mingus",
+"y": 1963,
+"m": 47.5,
+"r": 54
+},
+{
+"t": "Tim",
+"ar": "The Replacements",
+"ranks": [
+[
+"Paste 300",
+41
+],
+[
+"Pitchfork 80s",
+54
+]
+],
+"a": "the-replacements",
+"y": 1985,
+"m": 47.5,
+"r": 55
+},
+{
+"t": "Disintegration",
+"ar": "The Cure",
+"ranks": [
+[
+"Paste 300",
+2
+],
+[
+"Pitchfork 80s",
+9
+],
+[
+"Apple 100",
+56
+],
+[
+"RS500",
+116
+],
+[
+"NME 500",
+139
+]
+],
+"a": "the-cure",
+"y": 1989,
+"m": 47.57,
+"r": 56
+},
+{
+"t": "Wild Is the Wind",
+"ar": "Nina Simone",
+"ranks": [
+[
+"Pitchfork 60s",
+5
+],
+[
+"Paste 300",
+8
+],
+[
+"RS500",
+212
+]
+],
+"a": "nina-simone",
+"y": 1966,
+"m": 47.6,
+"r": 57
+},
+{
+"t": "Electric Ladyland",
+"ar": "The Jimi Hendrix Experience",
+"ranks": [
+[
+"Pitchfork 60s",
+13
+],
+[
+"Paste 300",
+27
+],
+[
+"RS500",
+53
+],
+[
+"NME 500",
+103
+]
+],
+"a": "the-jimi-hendrix-experience",
+"y": 1968,
+"m": 49.0,
+"r": 58
+},
+{
+"t": "Jagged Little Pill",
+"ar": "Alanis Morissette",
+"ranks": [
+[
+"Ventes",
+13
+],
+[
+"Apple 100",
+31
+],
+[
+"RS500",
+69
+]
+],
+"a": "alanis-morissette",
+"y": 1995,
+"m": 50.0,
+"r": 59
 },
 {
 "t": "The Queen Is Dead",
@@ -1954,8 +1762,438 @@
 ],
 "a": "the-smiths",
 "y": 1986,
-"m": 60.6,
+"m": 50.67,
+"r": 60
+},
+{
+"t": "Illmatic",
+"ar": "Nas",
+"ranks": [
+[
+"RS Hip-hop",
+24
+],
+[
+"Pitchfork 90s",
+33
+],
+[
+"Apple 100",
+39
+],
+[
+"RS500",
+44
+],
+[
+"Paste 300",
+69
+],
+[
+"NME 500",
+74
+]
+],
+"a": "nas",
+"y": 1994,
+"m": 51.17,
+"r": 61
+},
+{
+"t": "Screamadelica",
+"ar": "Primal Scream",
+"ranks": [
+[
+"NME 500",
+27
+],
+[
+"Pitchfork 90s",
+77
+]
+],
+"a": "primal-scream",
+"y": 1991,
+"m": 52.0,
+"r": 62
+},
+{
+"t": "Astral Weeks",
+"ar": "Van Morrison",
+"ranks": [
+[
+"Pitchfork 60s",
+24
+],
+[
+"Paste 300",
+58
+],
+[
+"RS500",
+60
+],
+[
+"NME 500",
+68
+]
+],
+"a": "van-morrison",
+"y": 1968,
+"m": 52.5,
+"r": 63
+},
+{
+"t": "Station to Station",
+"ar": "David Bowie",
+"ranks": [
+[
+"RS500",
+52
+],
+[
+"NME 500",
+53
+]
+],
+"y": 1976,
+"a": "david-bowie",
+"m": 52.5,
+"r": 64
+},
+{
+"t": "The Idler Wheel",
+"ar": "Fiona Apple",
+"ranks": [
+[
+"Pitchfork 10s",
+5
+],
+[
+"RS 21e",
+13
+],
+[
+"Paste 300",
+29
+],
+[
+"RS500",
+213
+]
+],
+"y": 2012,
+"a": "fiona-apple",
+"m": 53.0,
+"r": 65
+},
+{
+"t": "Sign o' the Times",
+"ar": "Prince",
+"ranks": [
+[
+"Paste 300",
+4
+],
+[
+"Pitchfork 80s",
+17
+],
+[
+"RS500",
+45
+],
+[
+"Apple 100",
+51
+],
+[
+"NME 500",
+198
+]
+],
+"a": "prince",
+"y": 1987,
+"m": 53.17,
+"r": 66
+},
+{
+"t": "Beyoncé",
+"ar": "Beyoncé",
+"ranks": [
+[
+"Pitchfork 10s",
+3
+],
+[
+"RS 21e",
+16
+],
+[
+"Apple 100",
+36
+],
+[
+"RS500",
+81
+],
+[
+"Paste 300",
+185
+]
+],
+"a": "beyonce",
+"y": 2013,
+"m": 54.0,
+"r": 67
+},
+{
+"t": "Renaissance",
+"ar": "Beyoncé",
+"ranks": [
+[
+"RS 21e",
+37
+],
+[
+"RS500",
+71
+]
+],
+"a": "beyonce",
+"y": 2022,
+"m": 54.0,
+"r": 68
+},
+{
+"t": "Karma",
+"ar": "Pharoah Sanders",
+"ranks": [
+[
+"Pitchfork 60s",
+53
+],
+[
+"Paste 300",
+57
+]
+],
+"a": "pharoah-sanders",
+"y": 1969,
+"m": 55.0,
+"r": 69
+},
+{
+"t": "Paranoid",
+"ar": "Black Sabbath",
+"ranks": [
+[
+"RS Metal",
+1
+],
+[
+"Paste 300",
+79
+],
+[
+"RS500",
+139
+]
+],
+"a": "black-sabbath",
+"y": 1970,
+"m": 55.5,
 "r": 70
+},
+{
+"t": "Maggot Brain",
+"ar": "Funkadelic",
+"ranks": [
+[
+"Paste 300",
+17
+],
+[
+"Pitchfork 70s",
+17
+],
+[
+"RS500",
+136
+]
+],
+"a": "funkadelic",
+"y": 1971,
+"m": 56.67,
+"r": 71
+},
+{
+"t": "Floating into the Night",
+"ar": "Julee Cruise",
+"ranks": [
+[
+"Paste 300",
+48
+],
+[
+"Pitchfork 80s",
+67
+]
+],
+"a": "julee-cruise",
+"y": 1989,
+"m": 57.5,
+"r": 72
+},
+{
+"t": "I Am a Bird Now",
+"ar": "ANOHNI",
+"ranks": [
+[
+"Pitchfork 00s",
+49
+],
+[
+"RS 2000s",
+66
+]
+],
+"y": 2005,
+"a": "anohni",
+"m": 57.5,
+"r": 73
+},
+{
+"t": "A Love Supreme",
+"ar": "John Coltrane",
+"ranks": [
+[
+"Pitchfork 60s",
+3
+],
+[
+"Paste 300",
+35
+],
+[
+"Apple 100",
+54
+],
+[
+"RS500",
+66
+],
+[
+"NME 500",
+188
+]
+],
+"a": "john-coltrane",
+"y": 1965,
+"m": 58.17,
+"r": 74
+},
+{
+"t": "Straight Outta Compton",
+"ar": "N.W.A",
+"ranks": [
+[
+"Pitchfork 80s",
+3
+],
+[
+"RS Hip-hop",
+49
+],
+[
+"RS500",
+70
+],
+[
+"Apple 100",
+70
+],
+[
+"Paste 300",
+106
+]
+],
+"a": "n-w-a",
+"y": 1988,
+"m": 58.33,
+"r": 75
+},
+{
+"t": "Computer World",
+"ar": "Kraftwerk",
+"ranks": [
+[
+"Pitchfork 80s",
+18
+],
+[
+"NME 500",
+101
+]
+],
+"y": 1981,
+"a": "kraftwerk",
+"m": 59.5,
+"r": 76
+},
+{
+"t": "Spirit of Eden",
+"ar": "Talk Talk",
+"ranks": [
+[
+"Pitchfork 80s",
+24
+],
+[
+"NME 500",
+95
+]
+],
+"a": "talk-talk",
+"y": 1988,
+"m": 59.5,
+"r": 77
+},
+{
+"t": "Folklore",
+"ar": "Taylor Swift",
+"ranks": [
+[
+"RS 21e",
+5
+],
+[
+"RS500",
+170
+]
+],
+"a": "taylor-swift",
+"y": 2020,
+"m": 60.0,
+"r": 78
+},
+{
+"t": "Halcyon Digest",
+"ar": "Deerhunter",
+"ranks": [
+[
+"Pitchfork 10s",
+29
+],
+[
+"Paste 300",
+92
+]
+],
+"a": "deerhunter",
+"y": 2010,
+"m": 60.5,
+"r": 79
 },
 {
 "t": "Paul's Boutique",
@@ -1989,1027 +2227,7 @@
 "a": "beastie-boys",
 "y": 1989,
 "m": 61.17,
-"r": 71
-},
-{
-"t": "Led Zeppelin II",
-"ar": "Led Zeppelin",
-"ranks": [
-[
-"Apple 100",
-27
-],
-[
-"Pitchfork 60s",
-37
-],
-[
-"RS500",
-123
-]
-],
-"a": "led-zeppelin",
-"y": 1969,
-"m": 62.33,
-"r": 72
-},
-{
-"t": "Sign o' the Times",
-"ar": "Prince",
-"ranks": [
-[
-"Paste 300",
-4
-],
-[
-"Pitchfork 80s",
-17
-],
-[
-"RS500",
-45
-],
-[
-"Apple 100",
-51
-],
-[
-"NME 500",
-198
-]
-],
-"a": "prince",
-"y": 1987,
-"m": 63.0,
-"r": 73
-},
-{
-"t": "Rubber Soul",
-"ar": "The Beatles",
-"ranks": [
-[
-"RS500",
-35
-],
-[
-"NME 500",
-43
-],
-[
-"Pitchfork 60s",
-46
-],
-[
-"Paste 300",
-128
-]
-],
-"y": 1965,
-"a": "the-beatles",
-"m": 63.0,
-"r": 74
-},
-{
-"t": "Invasion of Privacy",
-"ar": "Cardi B",
-"ranks": [
-[
-"RS Hip-hop",
-16
-],
-[
-"Pitchfork 10s",
-73
-],
-[
-"RS 21e",
-84
-]
-],
-"a": "cardi-b",
-"y": 2018,
-"m": 63.0,
-"r": 75
-},
-{
-"t": "Beyoncé",
-"ar": "Beyoncé",
-"ranks": [
-[
-"Pitchfork 10s",
-3
-],
-[
-"RS 21e",
-16
-],
-[
-"Apple 100",
-36
-],
-[
-"RS500",
-81
-],
-[
-"Paste 300",
-185
-]
-],
-"a": "beyonce",
-"y": 2013,
-"m": 64.2,
-"r": 76
-},
-{
-"t": "Automatic for the People",
-"ar": "R.E.M.",
-"ranks": [
-[
-"Pitchfork 90s",
-43
-],
-[
-"Paste 300",
-53
-],
-[
-"NME 500",
-65
-],
-[
-"RS500",
-96
-]
-],
-"a": "r-e-m",
-"y": 1992,
-"m": 64.25,
-"r": 77
-},
-{
-"t": "Late Registration",
-"ar": "Kanye West",
-"ranks": [
-[
-"Pitchfork 00s",
-18
-],
-[
-"RS 2000s",
-40
-],
-[
-"RS Hip-hop",
-41
-],
-[
-"RS500",
-117
-]
-],
-"a": "kanye-west",
-"y": 2005,
-"m": 64.25,
-"r": 78
-},
-{
-"t": "Kill the Moonlight",
-"ar": "Spoon",
-"ranks": [
-[
-"Pitchfork 00s",
-19
-],
-[
-"RS 2000s",
-51
-],
-[
-"RS 21e",
-123
-]
-],
-"a": "spoon",
-"y": 2002,
-"m": 64.33,
-"r": 79
-},
-{
-"t": "Disintegration",
-"ar": "The Cure",
-"ranks": [
-[
-"Paste 300",
-2
-],
-[
-"Pitchfork 80s",
-9
-],
-[
-"Apple 100",
-56
-],
-[
-"RS500",
-116
-],
-[
-"NME 500",
-139
-]
-],
-"a": "the-cure",
-"y": 1989,
-"m": 64.4,
 "r": 80
-},
-{
-"t": "The Idler Wheel",
-"ar": "Fiona Apple",
-"ranks": [
-[
-"Pitchfork 10s",
-5
-],
-[
-"RS 21e",
-13
-],
-[
-"Paste 300",
-29
-],
-[
-"RS500",
-213
-]
-],
-"y": 2012,
-"a": "fiona-apple",
-"m": 65.0,
-"r": 81
-},
-{
-"t": "Highway 61 Revisited",
-"ar": "Bob Dylan",
-"ranks": [
-[
-"Apple 100",
-14
-],
-[
-"Pitchfork 60s",
-14
-],
-[
-"RS500",
-18
-],
-[
-"NME 500",
-64
-],
-[
-"Paste 300",
-220
-]
-],
-"a": "bob-dylan",
-"y": 1965,
-"m": 66.0,
-"r": 82
-},
-{
-"t": "This Year's Model",
-"ar": "Elvis Costello",
-"ranks": [
-[
-"NME 500",
-25
-],
-[
-"Pitchfork 70s",
-52
-],
-[
-"RS500",
-121
-]
-],
-"a": "elvis-costello",
-"y": 1978,
-"m": 66.0,
-"r": 83
-},
-{
-"t": "The Clash",
-"ar": "The Clash",
-"ranks": [
-[
-"Pitchfork 70s",
-44
-],
-[
-"NME 500",
-61
-],
-[
-"RS500",
-102
-]
-],
-"a": "the-clash",
-"y": 1977,
-"m": 69.0,
-"r": 84
-},
-{
-"t": "A Love Supreme",
-"ar": "John Coltrane",
-"ranks": [
-[
-"Pitchfork 60s",
-3
-],
-[
-"Paste 300",
-35
-],
-[
-"Apple 100",
-54
-],
-[
-"RS500",
-66
-],
-[
-"NME 500",
-188
-]
-],
-"a": "john-coltrane",
-"y": 1965,
-"m": 69.2,
-"r": 85
-},
-{
-"t": "Straight Outta Compton",
-"ar": "N.W.A",
-"ranks": [
-[
-"Pitchfork 80s",
-3
-],
-[
-"RS Hip-hop",
-49
-],
-[
-"RS500",
-70
-],
-[
-"Apple 100",
-70
-],
-[
-"Paste 300",
-106
-]
-],
-"a": "n-w-a",
-"y": 1988,
-"m": 69.4,
-"r": 86
-},
-{
-"t": "Turn On the Bright Lights",
-"ar": "Interpol",
-"ranks": [
-[
-"Pitchfork 00s",
-20
-],
-[
-"RS 2000s",
-59
-],
-[
-"RS 21e",
-70
-],
-[
-"NME 500",
-130
-]
-],
-"a": "interpol",
-"y": 2002,
-"m": 69.75,
-"r": 87
-},
-{
-"t": "3 Feet High and Rising",
-"ar": "De La Soul",
-"ranks": [
-[
-"Pitchfork 80s",
-21
-],
-[
-"RS Hip-hop",
-33
-],
-[
-"Paste 300",
-44
-],
-[
-"Apple 100",
-65
-],
-[
-"RS500",
-103
-],
-[
-"NME 500",
-120
-]
-],
-"a": "de-la-soul",
-"y": 1989,
-"m": 69.83,
-"r": 88
-},
-{
-"t": "Night Time, My Time",
-"ar": "Sky Ferreira",
-"ranks": [
-[
-"Pitchfork 10s",
-43
-],
-[
-"RS 21e",
-98
-]
-],
-"y": 2013,
-"a": "sky-ferreira",
-"m": 70.5,
-"r": 89
-},
-{
-"t": "Hatful Of Hollow",
-"ar": "The Smiths",
-"ranks": [
-[
-"Pitchfork 80s",
-43
-],
-[
-"NME 500",
-100
-]
-],
-"y": 1984,
-"a": "the-smiths",
-"m": 71.5,
-"r": 90
-},
-{
-"t": "Stand!",
-"ar": "Sly & the Family Stone",
-"ranks": [
-[
-"Pitchfork 60s",
-25
-],
-[
-"RS500",
-119
-]
-],
-"a": "sly-the-family-stone",
-"y": 1969,
-"m": 72.0,
-"r": 91
-},
-{
-"t": "Paranoid",
-"ar": "Black Sabbath",
-"ranks": [
-[
-"RS Metal",
-1
-],
-[
-"Paste 300",
-79
-],
-[
-"RS500",
-139
-]
-],
-"a": "black-sabbath",
-"y": 1970,
-"m": 73.33,
-"r": 92
-},
-{
-"t": "In Utero",
-"ar": "Nirvana",
-"ranks": [
-[
-"Pitchfork 90s",
-13
-],
-[
-"NME 500",
-35
-],
-[
-"RS500",
-173
-]
-],
-"a": "nirvana",
-"y": 1993,
-"m": 73.67,
-"r": 93
-},
-{
-"t": "The Band",
-"ar": "The Band",
-"ranks": [
-[
-"RS500",
-57
-],
-[
-"Pitchfork 60s",
-81
-],
-[
-"NME 500",
-83
-]
-],
-"a": "the-band",
-"y": 1969,
-"m": 73.67,
-"r": 94
-},
-{
-"t": "Wild Is the Wind",
-"ar": "Nina Simone",
-"ranks": [
-[
-"Pitchfork 60s",
-5
-],
-[
-"Paste 300",
-8
-],
-[
-"RS500",
-212
-]
-],
-"a": "nina-simone",
-"y": 1966,
-"m": 75.0,
-"r": 95
-},
-{
-"t": "Toxicity",
-"ar": "System of a Down",
-"ranks": [
-[
-"Hammer 21e",
-4
-],
-[
-"RS Metal",
-27
-],
-[
-"RS 2000s",
-44
-],
-[
-"Paste 300",
-114
-],
-[
-"RS 21e",
-159
-]
-],
-"a": "system-of-a-down",
-"y": 2001,
-"m": 75.8,
-"r": 96
-},
-{
-"t": "Baduizm",
-"ar": "Erykah Badu",
-"ranks": [
-[
-"Apple 100",
-64
-],
-[
-"Paste 300",
-77
-],
-[
-"RS500",
-89
-]
-],
-"a": "erykah-badu",
-"y": 1997,
-"m": 76.67,
-"r": 97
-},
-{
-"t": "Dusty in Memphis",
-"ar": "Dusty Springfield",
-"ranks": [
-[
-"Pitchfork 60s",
-19
-],
-[
-"NME 500",
-50
-],
-[
-"RS500",
-83
-],
-[
-"Paste 300",
-156
-]
-],
-"a": "dusty-springfield",
-"y": 1969,
-"m": 77.0,
-"r": 98
-},
-{
-"t": "Out to Lunch!",
-"ar": "Eric Dolphy",
-"ranks": [
-[
-"Pitchfork 60s",
-15
-],
-[
-"Paste 300",
-141
-]
-],
-"a": "eric-dolphy",
-"y": 1964,
-"m": 78.0,
-"r": 99
-},
-{
-"t": "Axis: Bold as Love",
-"ar": "The Jimi Hendrix Experience",
-"ranks": [
-[
-"Pitchfork 60s",
-64
-],
-[
-"RS500",
-92
-]
-],
-"a": "the-jimi-hendrix-experience",
-"y": 1967,
-"m": 78.0,
-"r": 100
-},
-{
-"t": "Selected Ambient Works Volume II",
-"ar": "Aphex Twin",
-"ranks": [
-[
-"Pitchfork 90s",
-62
-],
-[
-"Paste 300",
-95
-]
-],
-"a": "aphex-twin",
-"y": 1994,
-"m": 78.5,
-"r": 101
-},
-{
-"t": "Are You Experienced",
-"ar": "The Jimi Hendrix Experience",
-"ranks": [
-[
-"RS500",
-30
-],
-[
-"Pitchfork 60s",
-39
-],
-[
-"Apple 100",
-63
-],
-[
-"Paste 300",
-118
-],
-[
-"NME 500",
-144
-]
-],
-"a": "the-jimi-hendrix-experience",
-"y": 1967,
-"m": 78.8,
-"r": 102
-},
-{
-"t": "Let England Shake",
-"ar": "PJ Harvey",
-"ranks": [
-[
-"NME 500",
-15
-],
-[
-"Pitchfork 10s",
-144
-]
-],
-"y": 2011,
-"a": "pj-harvey",
-"m": 79.5,
-"r": 103
-},
-{
-"t": "Car Wheels on a Gravel Road",
-"ar": "Lucinda Williams",
-"ranks": [
-[
-"Paste 300",
-61
-],
-[
-"RS500",
-98
-]
-],
-"a": "lucinda-williams",
-"y": 1998,
-"m": 79.5,
-"r": 104
-},
-{
-"t": "Discovery",
-"ar": "Daft Punk",
-"ranks": [
-[
-"Pitchfork 00s",
-3
-],
-[
-"Apple 100",
-23
-],
-[
-"RS 2000s",
-33
-],
-[
-"RS 21e",
-63
-],
-[
-"NME 500",
-76
-],
-[
-"Paste 300",
-126
-],
-[
-"RS500",
-236
-]
-],
-"a": "daft-punk",
-"y": 2001,
-"m": 80.0,
-"r": 105
-},
-{
-"t": "Ramones",
-"ar": "Ramones",
-"ranks": [
-[
-"Pitchfork 70s",
-23
-],
-[
-"RS500",
-47
-],
-[
-"Paste 300",
-123
-],
-[
-"NME 500",
-127
-]
-],
-"a": "ramones",
-"y": 1976,
-"m": 80.0,
-"r": 106
-},
-{
-"t": "U.F.O.F.",
-"ar": "Big Thief",
-"ranks": [
-[
-"Pitchfork 10s",
-33
-],
-[
-"RS 21e",
-127
-]
-],
-"a": "big-thief",
-"y": 2019,
-"m": 80.0,
-"r": 107
-},
-{
-"t": "Heartbreaker",
-"ar": "Ryan Adams",
-"ranks": [
-[
-"RS 2000s",
-38
-],
-[
-"Pitchfork 00s",
-122
-]
-],
-"a": "ryan-adams",
-"y": 2000,
-"m": 80.0,
-"r": 108
-},
-{
-"t": "The Wall",
-"ar": "Pink Floyd",
-"ranks": [
-[
-"Ventes",
-29
-],
-[
-"Pitchfork 70s",
-32
-],
-[
-"RS500",
-129
-]
-],
-"y": 1979,
-"a": "pink-floyd",
-"m": 80.5,
-"r": 109
-},
-{
-"t": "Pinkerton",
-"ar": "Weezer",
-"ranks": [
-[
-"Pitchfork 90s",
-53
-],
-[
-"NME 500",
-108
-]
-],
-"a": "weezer",
-"y": 1996,
-"m": 80.5,
-"r": 110
-},
-{
-"t": "Illinois",
-"ar": "Sufjan Stevens",
-"ranks": [
-[
-"Pitchfork 00s",
-16
-],
-[
-"Paste 300",
-38
-],
-[
-"RS 2000s",
-78
-],
-[
-"RS 21e",
-133
-],
-[
-"NME 500",
-138
-]
-],
-"a": "sufjan-stevens",
-"y": 2005,
-"m": 80.6,
-"r": 111
-},
-{
-"t": "Da Drought 3",
-"ar": "Lil Wayne",
-"ranks": [
-[
-"RS Hip-hop",
-21
-],
-[
-"Pitchfork 00s",
-99
-],
-[
-"RS 21e",
-101
-]
-],
-"y": 2007,
-"a": "lil-wayne",
-"m": 80.67,
-"r": 112
-},
-{
-"t": "Ready to Die",
-"ar": "The Notorious B.I.G.",
-"ranks": [
-[
-"RS Hip-hop",
-1
-],
-[
-"RS500",
-22
-],
-[
-"Apple 100",
-32
-],
-[
-"Pitchfork 90s",
-32
-],
-[
-"Paste 300",
-59
-],
-[
-"NME 500",
-338
-]
-],
-"a": "the-notorious-b-i-g",
-"y": 1994,
-"m": 80.83,
-"r": 113
 },
 {
 "t": "There's a Riot Goin' On",
@@ -3030,320 +2248,8 @@
 ],
 "a": "sly-the-family-stone",
 "y": 1971,
-"m": 81.0,
-"r": 114
-},
-{
-"t": "Whatever People Say I Am, That's What I'm Not",
-"ar": "Arctic Monkeys",
-"ranks": [
-[
-"NME 500",
-19
-],
-[
-"RS 2000s",
-41
-],
-[
-"Pitchfork 00s",
-183
-]
-],
-"a": "arctic-monkeys",
-"y": 2006,
-"m": 81.0,
-"r": 115
-},
-{
-"t": "Acid Rap",
-"ar": "Chance the Rapper",
-"ranks": [
-[
-"RS Hip-hop",
-36
-],
-[
-"Pitchfork 10s",
-84
-],
-[
-"RS 21e",
-87
-]
-],
-"a": "chance-the-rapper",
-"y": 2013,
-"m": 81.0,
-"r": 116
-},
-{
-"t": "Histoire de Melody Nelson",
-"ar": "Serge Gainsbourg",
-"ranks": [
-[
-"Pitchfork 70s",
-21
-],
-[
-"NME 500",
-142
-]
-],
-"a": "serge-gainsbourg",
-"y": 1971,
-"m": 81.5,
-"r": 117
-},
-{
-"t": "The Dark Side of the Moon",
-"ar": "Pink Floyd",
-"ranks": [
-[
-"Ventes",
-4
-],
-[
-"Apple 100",
-28
-],
-[
-"RS500",
-55
-],
-[
-"Pitchfork 70s",
-70
-],
-[
-"Paste 300",
-125
-],
-[
-"NME 500",
-132
-]
-],
-"a": "pink-floyd",
-"y": 1973,
-"m": 82.0,
-"r": 118
-},
-{
-"t": "Forever Changes",
-"ar": "Love",
-"ranks": [
-[
-"Pitchfork 60s",
-33
-],
-[
-"NME 500",
-36
-],
-[
-"RS500",
-180
-]
-],
-"a": "love",
-"y": 1967,
-"m": 83.0,
-"r": 119
-},
-{
-"t": "Live Through This",
-"ar": "Hole",
-"ranks": [
-[
-"Paste 300",
-60
-],
-[
-"NME 500",
-84
-],
-[
-"RS500",
-106
-]
-],
-"a": "hole",
-"y": 1994,
-"m": 83.33,
-"r": 120
-},
-{
-"t": "Live at the Apollo",
-"ar": "James Brown",
-"ranks": [
-[
-"Pitchfork 60s",
-7
-],
-[
-"RS500",
-65
-],
-[
-"NME 500",
-125
-],
-[
-"Paste 300",
-137
-]
-],
-"a": "james-brown",
-"y": 1963,
-"m": 83.5,
-"r": 121
-},
-{
-"t": "Raw Power",
-"ar": "The Stooges",
-"ranks": [
-[
-"NME 500",
-80
-],
-[
-"Pitchfork 70s",
-83
-],
-[
-"Paste 300",
-90
-]
-],
-"a": "the-stooges",
-"y": 1973,
-"m": 84.33,
-"r": 122
-},
-{
-"t": "FutureSex/LoveSounds",
-"ar": "Justin Timberlake",
-"ranks": [
-[
-"RS 2000s",
-46
-],
-[
-"Pitchfork 00s",
-79
-],
-[
-"RS 21e",
-129
-]
-],
-"a": "justin-timberlake",
-"y": 2006,
-"m": 84.67,
-"r": 123
-},
-{
-"t": "Lady Soul",
-"ar": "Aretha Franklin",
-"ranks": [
-[
-"Pitchfork 60s",
-29
-],
-[
-"Paste 300",
-68
-],
-[
-"RS500",
-75
-],
-[
-"NME 500",
-167
-]
-],
-"a": "aretha-franklin",
-"y": 1968,
-"m": 84.75,
-"r": 124
-},
-{
-"t": "Emergency & I",
-"ar": "The Dismemberment Plan",
-"ranks": [
-[
-"Pitchfork 90s",
-16
-],
-[
-"Paste 300",
-155
-]
-],
-"y": 1999,
-"a": "the-dismemberment-plan",
-"m": 85.5,
-"r": 125
-},
-{
-"t": "1999",
-"ar": "Prince",
-"ranks": [
-[
-"Pitchfork 80s",
-26
-],
-[
-"Paste 300",
-102
-],
-[
-"RS500",
-130
-]
-],
-"a": "prince",
-"y": 1982,
-"m": 86.0,
-"r": 126
-},
-{
-"t": "Led Zeppelin",
-"ar": "Led Zeppelin",
-"ranks": [
-[
-"Pitchfork 60s",
-72
-],
-[
-"RS500",
-101
-]
-],
-"y": 1969,
-"a": "led-zeppelin",
-"m": 86.5,
-"r": 127
-},
-{
-"t": "I Put a Spell on You",
-"ar": "Nina Simone",
-"ranks": [
-[
-"Paste 300",
-85
-],
-[
-"Apple 100",
-88
-]
-],
-"a": "nina-simone",
-"y": 1965,
-"m": 86.5,
-"r": 128
+"m": 61.75,
+"r": 81
 },
 {
 "t": "Stankonia",
@@ -3380,8 +2286,342 @@
 ],
 "a": "outkast",
 "y": 2000,
-"m": 86.71,
-"r": 129
+"m": 62.1,
+"r": 82
+},
+{
+"t": "Led Zeppelin II",
+"ar": "Led Zeppelin",
+"ranks": [
+[
+"Apple 100",
+27
+],
+[
+"Pitchfork 60s",
+37
+],
+[
+"RS500",
+123
+]
+],
+"a": "led-zeppelin",
+"y": 1969,
+"m": 62.33,
+"r": 83
+},
+{
+"t": "Rubber Soul",
+"ar": "The Beatles",
+"ranks": [
+[
+"RS500",
+35
+],
+[
+"NME 500",
+43
+],
+[
+"Pitchfork 60s",
+46
+],
+[
+"Paste 300",
+128
+]
+],
+"y": 1965,
+"a": "the-beatles",
+"m": 63.0,
+"r": 84
+},
+{
+"t": "Invasion of Privacy",
+"ar": "Cardi B",
+"ranks": [
+[
+"RS Hip-hop",
+16
+],
+[
+"Pitchfork 10s",
+73
+],
+[
+"RS 21e",
+84
+]
+],
+"a": "cardi-b",
+"y": 2018,
+"m": 63.0,
+"r": 85
+},
+{
+"t": "Automatic for the People",
+"ar": "R.E.M.",
+"ranks": [
+[
+"Pitchfork 90s",
+43
+],
+[
+"Paste 300",
+53
+],
+[
+"NME 500",
+65
+],
+[
+"RS500",
+96
+]
+],
+"a": "r-e-m",
+"y": 1992,
+"m": 64.25,
+"r": 86
+},
+{
+"t": "Late Registration",
+"ar": "Kanye West",
+"ranks": [
+[
+"Pitchfork 00s",
+18
+],
+[
+"RS 2000s",
+40
+],
+[
+"RS Hip-hop",
+41
+],
+[
+"RS500",
+117
+]
+],
+"a": "kanye-west",
+"y": 2005,
+"m": 64.25,
+"r": 87
+},
+{
+"t": "Kill the Moonlight",
+"ar": "Spoon",
+"ranks": [
+[
+"Pitchfork 00s",
+19
+],
+[
+"RS 2000s",
+51
+],
+[
+"RS 21e",
+123
+]
+],
+"a": "spoon",
+"y": 2002,
+"m": 64.33,
+"r": 88
+},
+{
+"t": "Toxicity",
+"ar": "System of a Down",
+"ranks": [
+[
+"Hammer 21e",
+4
+],
+[
+"RS Metal",
+27
+],
+[
+"RS 2000s",
+44
+],
+[
+"Paste 300",
+114
+],
+[
+"RS 21e",
+159
+]
+],
+"a": "system-of-a-down",
+"y": 2001,
+"m": 64.5,
+"r": 89
+},
+{
+"t": "Highway 61 Revisited",
+"ar": "Bob Dylan",
+"ranks": [
+[
+"Apple 100",
+14
+],
+[
+"Pitchfork 60s",
+14
+],
+[
+"RS500",
+18
+],
+[
+"NME 500",
+64
+],
+[
+"Paste 300",
+220
+]
+],
+"a": "bob-dylan",
+"y": 1965,
+"m": 66.0,
+"r": 90
+},
+{
+"t": "This Year's Model",
+"ar": "Elvis Costello",
+"ranks": [
+[
+"NME 500",
+25
+],
+[
+"Pitchfork 70s",
+52
+],
+[
+"RS500",
+121
+]
+],
+"a": "elvis-costello",
+"y": 1978,
+"m": 66.0,
+"r": 91
+},
+{
+"t": "Live at the Apollo",
+"ar": "James Brown",
+"ranks": [
+[
+"Pitchfork 60s",
+7
+],
+[
+"RS500",
+65
+],
+[
+"NME 500",
+125
+],
+[
+"Paste 300",
+137
+]
+],
+"a": "james-brown",
+"y": 1963,
+"m": 68.2,
+"r": 92
+},
+{
+"t": "The Clash",
+"ar": "The Clash",
+"ranks": [
+[
+"Pitchfork 70s",
+44
+],
+[
+"NME 500",
+61
+],
+[
+"RS500",
+102
+]
+],
+"a": "the-clash",
+"y": 1977,
+"m": 69.0,
+"r": 93
+},
+{
+"t": "Ready to Die",
+"ar": "The Notorious B.I.G.",
+"ranks": [
+[
+"RS Hip-hop",
+1
+],
+[
+"RS500",
+22
+],
+[
+"Apple 100",
+32
+],
+[
+"Pitchfork 90s",
+32
+],
+[
+"Paste 300",
+59
+],
+[
+"NME 500",
+338
+]
+],
+"a": "the-notorious-b-i-g",
+"y": 1994,
+"m": 69.57,
+"r": 94
+},
+{
+"t": "Turn On the Bright Lights",
+"ar": "Interpol",
+"ranks": [
+[
+"Pitchfork 00s",
+20
+],
+[
+"RS 2000s",
+59
+],
+[
+"RS 21e",
+70
+],
+[
+"NME 500",
+130
+]
+],
+"a": "interpol",
+"y": 2002,
+"m": 69.75,
+"r": 95
 },
 {
 "t": "Low",
@@ -3406,106 +2646,196 @@
 ],
 "a": "david-bowie",
 "y": 1977,
-"m": 87.0,
-"r": 130
+"m": 69.8,
+"r": 96
 },
 {
-"t": "Folklore",
-"ar": "Taylor Swift",
+"t": "3 Feet High and Rising",
+"ar": "De La Soul",
 "ranks": [
 [
-"RS 21e",
-5
+"Pitchfork 80s",
+21
+],
+[
+"RS Hip-hop",
+33
+],
+[
+"Paste 300",
+44
+],
+[
+"Apple 100",
+65
 ],
 [
 "RS500",
-170
-]
-],
-"a": "taylor-swift",
-"y": 2020,
-"m": 87.5,
-"r": 131
-},
-{
-"t": "All That You Can’t Leave Behind",
-"ar": "U2",
-"ranks": [
-[
-"RS 2000s",
-13
-],
-[
-"RS 21e",
-162
-]
-],
-"y": 2000,
-"a": "u2",
-"m": 87.5,
-"r": 132
-},
-{
-"t": "For Your Pleasure",
-"ar": "Roxy Music",
-"ranks": [
-[
-"Pitchfork 70s",
-87
+103
 ],
 [
 "NME 500",
-88
+120
 ]
 ],
-"a": "roxy-music",
-"y": 1973,
-"m": 87.5,
-"r": 133
+"a": "de-la-soul",
+"y": 1989,
+"m": 69.83,
+"r": 97
 },
 {
-"t": "The Woods",
-"ar": "Sleater-Kinney",
+"t": "Discovery",
+"ar": "Daft Punk",
 "ranks": [
 [
-"RS 21e",
-64
+"Pitchfork 00s",
+3
+],
+[
+"Apple 100",
+23
 ],
 [
 "RS 2000s",
-72
-],
-[
-"Pitchfork 00s",
-127
-]
-],
-"a": "sleater-kinney",
-"y": 2005,
-"m": 87.67,
-"r": 134
-},
-{
-"t": "White Pony",
-"ar": "Deftones",
-"ranks": [
-[
-"Hammer 21e",
-12
-],
-[
-"RS Metal",
-66
+33
 ],
 [
 "RS 21e",
-107
+63
+],
+[
+"NME 500",
+76
+],
+[
+"Paste 300",
+126
+],
+[
+"RS500",
+236
 ]
 ],
-"a": "deftones",
-"y": 2000,
-"m": 87.67,
-"r": 135
+"a": "daft-punk",
+"y": 2001,
+"m": 70.38,
+"r": 98
+},
+{
+"t": "Night Time, My Time",
+"ar": "Sky Ferreira",
+"ranks": [
+[
+"Pitchfork 10s",
+43
+],
+[
+"RS 21e",
+98
+]
+],
+"y": 2013,
+"a": "sky-ferreira",
+"m": 70.5,
+"r": 99
+},
+{
+"t": "Hatful Of Hollow",
+"ar": "The Smiths",
+"ranks": [
+[
+"Pitchfork 80s",
+43
+],
+[
+"NME 500",
+100
+]
+],
+"y": 1984,
+"a": "the-smiths",
+"m": 71.5,
+"r": 100
+},
+{
+"t": "Stand!",
+"ar": "Sly & the Family Stone",
+"ranks": [
+[
+"Pitchfork 60s",
+25
+],
+[
+"RS500",
+119
+]
+],
+"a": "sly-the-family-stone",
+"y": 1969,
+"m": 72.0,
+"r": 101
+},
+{
+"t": "Diamond Life",
+"ar": "Sade",
+"ranks": [
+[
+"Pitchfork 80s",
+10
+],
+[
+"RS500",
+200
+]
+],
+"a": "sade",
+"y": 1984,
+"m": 73.33,
+"r": 102
+},
+{
+"t": "In Utero",
+"ar": "Nirvana",
+"ranks": [
+[
+"Pitchfork 90s",
+13
+],
+[
+"NME 500",
+35
+],
+[
+"RS500",
+173
+]
+],
+"a": "nirvana",
+"y": 1993,
+"m": 73.67,
+"r": 103
+},
+{
+"t": "The Band",
+"ar": "The Band",
+"ranks": [
+[
+"RS500",
+57
+],
+[
+"Pitchfork 60s",
+81
+],
+[
+"NME 500",
+83
+]
+],
+"a": "the-band",
+"y": 1969,
+"m": 73.67,
+"r": 104
 },
 {
 "t": "Kala",
@@ -3534,66 +2864,78 @@
 ],
 "a": "m-i-a",
 "y": 2007,
-"m": 88.0,
-"r": 136
+"m": 74.83,
+"r": 105
 },
 {
-"t": "Lift Your Skinny Fists Like Antennas to Heaven",
-"ar": "Godspeed You! Black Emperor",
-"ranks": [
-[
-"Pitchfork 00s",
-65
-],
-[
-"Paste 300",
-111
-]
-],
-"a": "godspeed-you-black-emperor",
-"y": 2000,
-"m": 88.0,
-"r": 137
-},
-{
-"t": "Z",
-"ar": "My Morning Jacket",
-"ranks": [
-[
-"RS 2000s",
-31
-],
-[
-"Pitchfork 00s",
-146
-]
-],
-"y": 2005,
-"a": "my-morning-jacket",
-"m": 88.5,
-"r": 138
-},
-{
-"t": "Let It Be",
-"ar": "The Replacements",
+"t": "Daydream Nation",
+"ar": "Sonic Youth",
 "ranks": [
 [
 "Pitchfork 80s",
-35
+7
 ],
 [
 "Paste 300",
-76
+119
 ],
 [
 "RS500",
+171
+]
+],
+"a": "sonic-youth",
+"y": 1988,
+"m": 76.0,
+"r": 106
+},
+{
+"t": "Baduizm",
+"ar": "Erykah Badu",
+"ranks": [
+[
+"Apple 100",
+64
+],
+[
+"Paste 300",
+77
+],
+[
+"RS500",
+89
+]
+],
+"a": "erykah-badu",
+"y": 1997,
+"m": 76.67,
+"r": 107
+},
+{
+"t": "Dusty in Memphis",
+"ar": "Dusty Springfield",
+"ranks": [
+[
+"Pitchfork 60s",
+19
+],
+[
+"NME 500",
+50
+],
+[
+"RS500",
+83
+],
+[
+"Paste 300",
 156
 ]
 ],
-"a": "the-replacements",
-"y": 1984,
-"m": 89.0,
-"r": 139
+"a": "dusty-springfield",
+"y": 1969,
+"m": 77.0,
+"r": 108
 },
 {
 "t": "The College Dropout",
@@ -3626,248 +2968,622 @@
 ],
 "a": "kanye-west",
 "y": 2004,
-"m": 89.33,
-"r": 140
+"m": 78.0,
+"r": 109
 },
 {
-"t": "Aquemini",
-"ar": "OutKast",
+"t": "Out to Lunch!",
+"ar": "Eric Dolphy",
 "ranks": [
 [
-"RS Hip-hop",
-27
+"Pitchfork 60s",
+15
 ],
 [
-"Apple 100",
-41
+"Paste 300",
+141
+]
+],
+"a": "eric-dolphy",
+"y": 1964,
+"m": 78.0,
+"r": 110
+},
+{
+"t": "Axis: Bold as Love",
+"ar": "The Jimi Hendrix Experience",
+"ranks": [
+[
+"Pitchfork 60s",
+64
 ],
 [
 "RS500",
-49
+92
+]
 ],
+"a": "the-jimi-hendrix-experience",
+"y": 1967,
+"m": 78.0,
+"r": 111
+},
+{
+"t": "Selected Ambient Works Volume II",
+"ar": "Aphex Twin",
+"ranks": [
 [
 "Pitchfork 90s",
-50
+62
 ],
 [
 "Paste 300",
-257
+95
 ]
 ],
-"a": "outkast",
-"y": 1998,
-"m": 90.2,
-"r": 141
+"a": "aphex-twin",
+"y": 1994,
+"m": 78.5,
+"r": 112
 },
 {
-"t": "Deceit",
-"ar": "This Heat",
+"t": "Led Zeppelin IV",
+"ar": "Led Zeppelin",
 "ranks": [
 [
-"Pitchfork 80s",
-73
+"Pitchfork 70s",
+7
 ],
 [
-"Paste 300",
-108
-]
+"Ventes",
+11
 ],
-"a": "this-heat",
-"y": 1981,
-"m": 90.5,
-"r": 142
-},
-{
-"t": "Graceland",
-"ar": "Paul Simon",
-"ranks": [
 [
 "RS500",
-46
-],
-[
-"Pitchfork 80s",
-49
+58
 ],
 [
 "NME 500",
-124
+106
 ],
 [
 "Paste 300",
+215
+]
+],
+"a": "led-zeppelin",
+"y": 1971,
+"m": 78.6,
+"r": 113
+},
+{
+"t": "Are You Experienced",
+"ar": "The Jimi Hendrix Experience",
+"ranks": [
+[
+"RS500",
+30
+],
+[
+"Pitchfork 60s",
+39
+],
+[
+"Apple 100",
+63
+],
+[
+"Paste 300",
+118
+],
+[
+"NME 500",
 144
 ]
 ],
-"a": "paul-simon",
-"y": 1986,
-"m": 90.75,
-"r": 143
+"a": "the-jimi-hendrix-experience",
+"y": 1967,
+"m": 78.8,
+"r": 114
 },
 {
-"t": "Red",
-"ar": "Taylor Swift",
+"t": "Let England Shake",
+"ar": "PJ Harvey",
 "ranks": [
 [
+"NME 500",
+15
+],
+[
+"Pitchfork 10s",
+144
+]
+],
+"y": 2011,
+"a": "pj-harvey",
+"m": 79.5,
+"r": 115
+},
+{
+"t": "Car Wheels on a Gravel Road",
+"ar": "Lucinda Williams",
+"ranks": [
+[
+"Paste 300",
+61
+],
+[
+"RS500",
+98
+]
+],
+"a": "lucinda-williams",
+"y": 1998,
+"m": 79.5,
+"r": 116
+},
+{
+"t": "Ramones",
+"ar": "Ramones",
+"ranks": [
+[
+"Pitchfork 70s",
+23
+],
+[
+"RS500",
+47
+],
+[
+"Paste 300",
+123
+],
+[
+"NME 500",
+127
+]
+],
+"a": "ramones",
+"y": 1976,
+"m": 80.0,
+"r": 117
+},
+{
+"t": "U.F.O.F.",
+"ar": "Big Thief",
+"ranks": [
+[
+"Pitchfork 10s",
+33
+],
+[
 "RS 21e",
+127
+]
+],
+"a": "big-thief",
+"y": 2019,
+"m": 80.0,
+"r": 118
+},
+{
+"t": "Heartbreaker",
+"ar": "Ryan Adams",
+"ranks": [
+[
+"RS 2000s",
+38
+],
+[
+"Pitchfork 00s",
+122
+]
+],
+"a": "ryan-adams",
+"y": 2000,
+"m": 80.0,
+"r": 119
+},
+{
+"t": "Trans-Europe Express",
+"ar": "Kraftwerk",
+"ranks": [
+[
+"Pitchfork 70s",
+6
+],
+[
+"Apple 100",
+71
+],
+[
+"NME 500",
+81
+],
+[
+"RS500",
+238
+]
+],
+"a": "kraftwerk",
+"y": 1977,
+"m": 80.4,
+"r": 120
+},
+{
+"t": "The Wall",
+"ar": "Pink Floyd",
+"ranks": [
+[
+"Ventes",
+29
+],
+[
+"Pitchfork 70s",
+32
+],
+[
+"RS500",
+129
+]
+],
+"y": 1979,
+"a": "pink-floyd",
+"m": 80.5,
+"r": 121
+},
+{
+"t": "Pinkerton",
+"ar": "Weezer",
+"ranks": [
+[
+"Pitchfork 90s",
+53
+],
+[
+"NME 500",
+108
+]
+],
+"a": "weezer",
+"y": 1996,
+"m": 80.5,
+"r": 122
+},
+{
+"t": "Illinois",
+"ar": "Sufjan Stevens",
+"ranks": [
+[
+"Pitchfork 00s",
+16
+],
+[
+"Paste 300",
+38
+],
+[
+"RS 2000s",
+78
+],
+[
+"RS 21e",
+133
+],
+[
+"NME 500",
+138
+]
+],
+"a": "sufjan-stevens",
+"y": 2005,
+"m": 80.6,
+"r": 123
+},
+{
+"t": "Da Drought 3",
+"ar": "Lil Wayne",
+"ranks": [
+[
+"RS Hip-hop",
+21
+],
+[
+"Pitchfork 00s",
+99
+],
+[
+"RS 21e",
+101
+]
+],
+"y": 2007,
+"a": "lil-wayne",
+"m": 80.67,
+"r": 124
+},
+{
+"t": "Whatever People Say I Am, That's What I'm Not",
+"ar": "Arctic Monkeys",
+"ranks": [
+[
+"NME 500",
+19
+],
+[
+"RS 2000s",
+41
+],
+[
+"Pitchfork 00s",
+183
+]
+],
+"a": "arctic-monkeys",
+"y": 2006,
+"m": 81.0,
+"r": 125
+},
+{
+"t": "Acid Rap",
+"ar": "Chance the Rapper",
+"ranks": [
+[
+"RS Hip-hop",
 36
 ],
 [
 "Pitchfork 10s",
-59
+84
+],
+[
+"RS 21e",
+87
+]
+],
+"a": "chance-the-rapper",
+"y": 2013,
+"m": 81.0,
+"r": 126
+},
+{
+"t": "Histoire de Melody Nelson",
+"ar": "Serge Gainsbourg",
+"ranks": [
+[
+"Pitchfork 70s",
+21
+],
+[
+"NME 500",
+142
+]
+],
+"a": "serge-gainsbourg",
+"y": 1971,
+"m": 81.5,
+"r": 127
+},
+{
+"t": "The Dark Side of the Moon",
+"ar": "Pink Floyd",
+"ranks": [
+[
+"Ventes",
+4
+],
+[
+"Apple 100",
+28
 ],
 [
 "RS500",
-99
+55
+],
+[
+"Pitchfork 70s",
+70
 ],
 [
 "Paste 300",
-171
+125
+],
+[
+"NME 500",
+132
 ]
 ],
-"y": 2012,
-"a": "taylor-swift",
-"m": 91.25,
-"r": 144
+"a": "pink-floyd",
+"y": 1973,
+"m": 82.0,
+"r": 128
 },
 {
-"t": "Modern Sounds in Country and Western Music",
-"ar": "Ray Charles",
+"t": "Forever Changes",
+"ar": "Love",
+"ranks": [
+[
+"Pitchfork 60s",
+33
+],
+[
+"NME 500",
+36
+],
+[
+"RS500",
+180
+]
+],
+"a": "love",
+"y": 1967,
+"m": 83.0,
+"r": 129
+},
+{
+"t": "Live Through This",
+"ar": "Hole",
 "ranks": [
 [
 "Paste 300",
-64
+60
 ],
 [
-"Pitchfork 60s",
+"NME 500",
 84
 ],
 [
 "RS500",
-127
+106
 ]
 ],
-"a": "ray-charles",
-"y": 1962,
-"m": 91.67,
-"r": 145
+"a": "hole",
+"y": 1994,
+"m": 83.33,
+"r": 130
 },
 {
-"t": "Plastic Ono Band",
-"ar": "John Lennon",
+"t": "Channel Orange",
+"ar": "Frank Ocean",
 "ranks": [
 [
-"Pitchfork 70s",
-60
+"Pitchfork 10s",
+10
 ],
 [
-"RS500",
-85
+"RS 21e",
+38
 ],
 [
 "NME 500",
-133
-]
-],
-"y": 1970,
-"a": "john-lennon",
-"m": 92.67,
-"r": 146
-},
-{
-"t": "Songs in A Minor",
-"ar": "Alicia Keys",
-"ranks": [
-[
-"RS 21e",
-91
-],
-[
-"RS 2000s",
-95
-]
-],
-"a": "alicia-keys",
-"y": 2001,
-"m": 93.0,
-"r": 147
-},
-{
-"t": "The Chronic",
-"ar": "Dr. Dre",
-"ranks": [
-[
-"Apple 100",
-19
+147
 ],
 [
 "RS500",
-37
-],
-[
-"RS Hip-hop",
-40
-],
-[
-"Pitchfork 90s",
-79
+148
 ],
 [
 "Paste 300",
-116
-],
-[
-"NME 500",
-231
+149
 ]
 ],
-"a": "dr-dre",
-"y": 1992,
-"m": 93.67,
-"r": 148
+"a": "frank-ocean",
+"y": 2012,
+"m": 83.67,
+"r": 131
 },
 {
-"t": "(What's the Story) Morning Glory?",
-"ar": "Oasis",
+"t": "Raw Power",
+"ar": "The Stooges",
 "ranks": [
 [
-"Apple 100",
-58
-],
-[
-"Ventes",
-59
-],
-[
 "NME 500",
-67
+80
+],
+[
+"Pitchfork 70s",
+83
+],
+[
+"Paste 300",
+90
+]
+],
+"a": "the-stooges",
+"y": 1973,
+"m": 84.33,
+"r": 132
+},
+{
+"t": "FutureSex/LoveSounds",
+"ar": "Justin Timberlake",
+"ranks": [
+[
+"RS 2000s",
+46
+],
+[
+"Pitchfork 00s",
+79
+],
+[
+"RS 21e",
+129
+]
+],
+"a": "justin-timberlake",
+"y": 2006,
+"m": 84.67,
+"r": 133
+},
+{
+"t": "Lady Soul",
+"ar": "Aretha Franklin",
+"ranks": [
+[
+"Pitchfork 60s",
+29
+],
+[
+"Paste 300",
+68
 ],
 [
 "RS500",
-157
-]
-],
-"a": "oasis",
-"y": 1995,
-"m": 94.0,
-"r": 149
-},
-{
-"t": "Neu!",
-"ar": "Neu!",
-"ranks": [
-[
-"Pitchfork 70s",
-25
+75
 ],
 [
 "NME 500",
-163
+167
 ]
 ],
-"a": "neu",
-"y": 1972,
-"m": 94.0,
-"r": 150
+"a": "aretha-franklin",
+"y": 1968,
+"m": 84.75,
+"r": 134
+},
+{
+"t": "Control",
+"ar": "Janet Jackson",
+"ranks": [
+[
+"Pitchfork 80s",
+8
+],
+[
+"Apple 100",
+42
+],
+[
+"RS500",
+111
+],
+[
+"Paste 300",
+258
+]
+],
+"a": "janet-jackson",
+"y": 1986,
+"m": 85.4,
+"r": 135
+},
+{
+"t": "Emergency & I",
+"ar": "The Dismemberment Plan",
+"ranks": [
+[
+"Pitchfork 90s",
+16
+],
+[
+"Paste 300",
+155
+]
+],
+"y": 1999,
+"a": "the-dismemberment-plan",
+"m": 85.5,
+"r": 136
 },
 {
 "t": "The Marshall Mathers LP",
@@ -3912,976 +3628,146 @@
 ],
 "a": "eminem",
 "y": 2000,
-"m": 95.88,
-"r": 151
+"m": 86.0,
+"r": 137
 },
 {
-"t": "Led Zeppelin IV",
-"ar": "Led Zeppelin",
-"ranks": [
-[
-"Pitchfork 70s",
-7
-],
-[
-"Ventes",
-11
-],
-[
-"RS500",
-58
-],
-[
-"NME 500",
-106
-],
-[
-"Paste 300",
-215
-]
-],
-"a": "led-zeppelin",
-"y": 1971,
-"m": 96.5,
-"r": 152
-},
-{
-"t": "Off the Wall",
-"ar": "Michael Jackson",
-"ranks": [
-[
-"RS500",
-36
-],
-[
-"Pitchfork 70s",
-43
-],
-[
-"Paste 300",
-66
-],
-[
-"Ventes",
-74
-],
-[
-"NME 500",
-242
-]
-],
-"a": "michael-jackson",
-"y": 1979,
-"m": 96.75,
-"r": 153
-},
-{
-"t": "And Then Nothing Turned Itself Inside-Out",
-"ar": "Yo La Tengo",
-"ranks": [
-[
-"Pitchfork 00s",
-37
-],
-[
-"RS 2000s",
-77
-],
-[
-"Paste 300",
-178
-]
-],
-"a": "yo-la-tengo",
-"y": 2000,
-"m": 97.33,
-"r": 154
-},
-{
-"t": "Bringing It All Back Home",
-"ar": "Bob Dylan",
-"ranks": [
-[
-"Pitchfork 60s",
-38
-],
-[
-"NME 500",
-73
-],
-[
-"RS500",
-181
-]
-],
-"y": 1965,
-"a": "bob-dylan",
-"m": 97.33,
-"r": 155
-},
-{
-"t": "Bryter Layter",
-"ar": "Nick Drake",
-"ranks": [
-[
-"Pitchfork 70s",
-55
-],
-[
-"NME 500",
-140
-]
-],
-"a": "nick-drake",
-"y": 1971,
-"m": 97.5,
-"r": 156
-},
-{
-"t": "To Bring You My Love",
-"ar": "PJ Harvey",
-"ranks": [
-[
-"Paste 300",
-42
-],
-[
-"NME 500",
-154
-]
-],
-"a": "pj-harvey",
-"y": 1995,
-"m": 98.0,
-"r": 157
-},
-{
-"t": "The Downward Spiral",
-"ar": "Nine Inch Nails",
-"ranks": [
-[
-"Apple 100",
-74
-],
-[
-"RS500",
-122
-]
-],
-"a": "nine-inch-nails",
-"y": 1994,
-"m": 98.0,
-"r": 158
-},
-{
-"t": "Channel Orange",
-"ar": "Frank Ocean",
-"ranks": [
-[
-"Pitchfork 10s",
-10
-],
-[
-"RS 21e",
-38
-],
-[
-"NME 500",
-147
-],
-[
-"RS500",
-148
-],
-[
-"Paste 300",
-149
-]
-],
-"a": "frank-ocean",
-"y": 2012,
-"m": 98.4,
-"r": 159
-},
-{
-"t": "Saturday Night Fever",
-"ar": "Various Artists",
-"ranks": [
-[
-"Pitchfork 70s",
-34
-],
-[
-"RS500",
-163
-]
-],
-"m": 98.5,
-"r": 160
-},
-{
-"t": "Psychocandy",
-"ar": "The Jesus and Mary Chain",
+"t": "1999",
+"ar": "Prince",
 "ranks": [
 [
 "Pitchfork 80s",
-40
+26
 ],
 [
-"NME 500",
-157
+"Paste 300",
+102
+],
+[
+"RS500",
+130
 ]
 ],
-"a": "the-jesus-and-mary-chain",
-"y": 1985,
-"m": 98.5,
-"r": 161
+"a": "prince",
+"y": 1982,
+"m": 86.0,
+"r": 138
 },
 {
-"t": "Transformer",
-"ar": "Lou Reed",
+"t": "Led Zeppelin",
+"ar": "Led Zeppelin",
 "ranks": [
 [
-"NME 500",
+"Pitchfork 60s",
 72
 ],
 [
 "RS500",
-109
-],
-[
-"Paste 300",
-115
+101
 ]
 ],
-"a": "lou-reed",
-"y": 1972,
-"m": 98.67,
-"r": 162
+"y": 1969,
+"a": "led-zeppelin",
+"m": 86.5,
+"r": 139
 },
 {
-"t": "Trans-Europe Express",
-"ar": "Kraftwerk",
+"t": "I Put a Spell on You",
+"ar": "Nina Simone",
 "ranks": [
 [
-"Pitchfork 70s",
-6
+"Paste 300",
+85
 ],
 [
 "Apple 100",
-71
-],
-[
-"NME 500",
-81
-],
-[
-"RS500",
-238
+88
 ]
 ],
-"a": "kraftwerk",
-"y": 1977,
-"m": 99.0,
-"r": 163
+"a": "nina-simone",
+"y": 1965,
+"m": 86.5,
+"r": 140
 },
 {
-"t": "Daydream Nation",
-"ar": "Sonic Youth",
+"t": "All That You Can’t Leave Behind",
+"ar": "U2",
 "ranks": [
 [
-"Pitchfork 80s",
-7
-],
-[
-"Paste 300",
-119
-],
-[
-"RS500",
-171
-]
-],
-"a": "sonic-youth",
-"y": 1988,
-"m": 99.0,
-"r": 164
-},
-{
-"t": "Murmur",
-"ar": "R.E.M.",
-"ranks": [
-[
-"Pitchfork 80s",
-39
-],
-[
-"NME 500",
-69
-],
-[
-"Paste 300",
-124
-],
-[
-"RS500",
-165
-]
-],
-"a": "r-e-m",
-"y": 1983,
-"m": 99.25,
-"r": 165
-},
-{
-"t": "Led Zeppelin III",
-"ar": "Led Zeppelin",
-"ranks": [
-[
-"Pitchfork 70s",
-27
-],
-[
-"NME 500",
-173
-]
-],
-"y": 1970,
-"a": "led-zeppelin",
-"m": 100.0,
-"r": 166
-},
-{
-"t": "Darkness on the Edge of Town",
-"ar": "Bruce Springsteen",
-"ranks": [
-[
-"RS500",
-91
-],
-[
-"NME 500",
-109
-]
-],
-"y": 1978,
-"a": "bruce-springsteen",
-"m": 100.0,
-"r": 167
-},
-{
-"t": "Hell Hath No Fury",
-"ar": "Clipse",
-"ranks": [
-[
-"Pitchfork 00s",
-52
+"RS 2000s",
+13
 ],
 [
 "RS 21e",
-56
-],
-[
-"RS Hip-hop",
-97
-]
-],
-"y": 2006,
-"a": "clipse",
-"m": 100.67,
-"r": 168
-},
-{
-"t": "Exile in Guyville",
-"ar": "Liz Phair",
-"ranks": [
-[
-"Pitchfork 90s",
-30
-],
-[
-"RS500",
-56
-],
-[
-"Paste 300",
-217
-]
-],
-"a": "liz-phair",
-"y": 1993,
-"m": 101.0,
-"r": 169
-},
-{
-"t": "Carrie & Lowell",
-"ar": "Sufjan Stevens",
-"ranks": [
-[
-"Pitchfork 10s",
-17
-],
-[
-"Paste 300",
-186
-]
-],
-"a": "sufjan-stevens",
-"y": 2015,
-"m": 101.5,
-"r": 170
-},
-{
-"t": "Never Mind the Bollocks, Here's the Sex Pistols",
-"ar": "Sex Pistols",
-"ranks": [
-[
-"NME 500",
-38
-],
-[
-"Pitchfork 70s",
-51
-],
-[
-"RS500",
-80
-],
-[
-"Paste 300",
-241
-]
-],
-"a": "sex-pistols",
-"y": 1977,
-"m": 102.5,
-"r": 171
-},
-{
-"t": "Metamodern Sounds in Country Music",
-"ar": "Sturgill Simpson",
-"ranks": [
-[
-"RS 21e",
-43
-],
-[
-"Pitchfork 10s",
 162
 ]
 ],
-"a": "sturgill-simpson",
-"y": 2014,
-"m": 102.5,
-"r": 172
+"y": 2000,
+"a": "u2",
+"m": 87.5,
+"r": 141
 },
 {
-"t": "DAMN.",
-"ar": "Kendrick Lamar",
-"ranks": [
-[
-"Pitchfork 10s",
-57
-],
-[
-"RS Hip-hop",
-60
-],
-[
-"RS 21e",
-66
-],
-[
-"RS500",
-175
-]
-],
-"a": "kendrick-lamar",
-"y": 2017,
-"m": 104.5,
-"r": 173
-},
-{
-"t": "Beggars Banquet",
-"ar": "The Rolling Stones",
-"ranks": [
-[
-"Pitchfork 60s",
-35
-],
-[
-"NME 500",
-94
-],
-[
-"RS500",
-185
-]
-],
-"y": 1968,
-"a": "the-rolling-stones",
-"m": 104.67,
-"r": 174
-},
-{
-"t": "Control",
-"ar": "Janet Jackson",
-"ranks": [
-[
-"Pitchfork 80s",
-8
-],
-[
-"Apple 100",
-42
-],
-[
-"RS500",
-111
-],
-[
-"Paste 300",
-258
-]
-],
-"a": "janet-jackson",
-"y": 1986,
-"m": 104.75,
-"r": 175
-},
-{
-"t": "Fun House",
-"ar": "The Stooges",
+"t": "For Your Pleasure",
+"ar": "Roxy Music",
 "ranks": [
 [
 "Pitchfork 70s",
-12
-],
-[
-"RS500",
-94
-],
-[
-"NME 500",
-104
-],
-[
-"Paste 300",
-209
-]
-],
-"a": "the-stooges",
-"y": 1970,
-"m": 104.75,
-"r": 176
-},
-{
-"t": "Diamond Life",
-"ar": "Sade",
-"ranks": [
-[
-"Pitchfork 80s",
-10
-],
-[
-"RS500",
-200
-]
-],
-"a": "sade",
-"y": 1984,
-"m": 105.0,
-"r": 177
-},
-{
-"t": "( )",
-"ar": "Sigur Rós",
-"ranks": [
-[
-"RS 2000s",
-76
-],
-[
-"Pitchfork 00s",
-135
-]
-],
-"a": "sigur-ros",
-"y": 2002,
-"m": 105.5,
-"r": 178
-},
-{
-"t": "In Rainbows",
-"ar": "Radiohead",
-"ranks": [
-[
-"Pitchfork 00s",
-21
-],
-[
-"RS 2000s",
-30
-],
-[
-"RS 21e",
-55
-],
-[
-"NME 500",
-59
-],
-[
-"Paste 300",
-82
-],
-[
-"RS500",
-387
-]
-],
-"a": "radiohead",
-"y": 2007,
-"m": 105.67,
-"r": 179
-},
-{
-"t": "Doolittle",
-"ar": "Pixies",
-"ranks": [
-[
-"Pitchfork 80s",
-14
-],
-[
-"RS500",
-141
-],
-[
-"Paste 300",
-163
-]
-],
-"a": "pixies",
-"y": 1989,
-"m": 106.0,
-"r": 180
-},
-{
-"t": "In Colour",
-"ar": "Jamie xx",
-"ranks": [
-[
-"Pitchfork 10s",
-25
-],
-[
-"RS 21e",
-187
-]
-],
-"a": "jamie-xx",
-"y": 2015,
-"m": 106.0,
-"r": 181
-},
-{
-"t": "My Life",
-"ar": "Mary J. Blige",
-"ranks": [
-[
-"Apple 100",
-86
-],
-[
-"RS500",
-126
-]
-],
-"a": "mary-j-blige",
-"y": 1994,
-"m": 106.0,
-"r": 182
-},
-{
-"t": "Flower Boy",
-"ar": "Tyler, the Creator",
-"ranks": [
-[
-"Apple 100",
-92
-],
-[
-"Pitchfork 10s",
-120
-]
-],
-"a": "tyler-the-creator",
-"y": 2017,
-"m": 106.0,
-"r": 183
-},
-{
-"t": "Paid in Full",
-"ar": "Eric B. & Rakim",
-"ranks": [
-[
-"Pitchfork 80s",
-11
-],
-[
-"RS Hip-hop",
-15
-],
-[
-"RS500",
-61
-],
-[
-"NME 500",
-185
-],
-[
-"Paste 300",
-245
-]
-],
-"a": "eric-b-rakim",
-"y": 1987,
-"m": 106.4,
-"r": 184
-},
-{
-"t": "Black Origami",
-"ar": "Jlin",
-"ranks": [
-[
-"Pitchfork 10s",
-53
-],
-[
-"RS 21e",
-160
-]
-],
-"a": "jlin",
-"y": 2017,
-"m": 106.5,
-"r": 185
-},
-{
-"t": "Under Construction",
-"ar": "Missy Elliott",
-"ranks": [
-[
-"RS 21e",
-18
-],
-[
-"RS 2000s",
-70
-],
-[
-"RS Hip-hop",
-117
-]
-],
-"a": "missy-elliott",
-"y": 2002,
-"m": 107.33,
-"r": 186
-},
-{
-"t": "Pure Heroine",
-"ar": "Lorde",
-"ranks": [
-[
-"Apple 100",
-96
-],
-[
-"RS 21e",
-119
-]
-],
-"a": "lorde",
-"y": 2013,
-"m": 107.5,
-"r": 187
-},
-{
-"t": "Miss E … So Addictive",
-"ar": "Missy Elliott",
-"ranks": [
-[
-"RS Hip-hop",
-7
-],
-[
-"Pitchfork 00s",
-77
-],
-[
-"RS 21e",
-164
-],
-[
-"NME 500",
-179
-]
-],
-"y": 2001,
-"a": "missy-elliott",
-"m": 108.5,
-"r": 188
-},
-{
-"t": "Hotel California",
-"ar": "Eagles",
-"ranks": [
-[
-"Ventes",
-6
-],
-[
-"Apple 100",
-99
-],
-[
-"RS500",
-118
-]
-],
-"a": "eagles",
-"y": 1976,
-"m": 108.5,
-"r": 189
-},
-{
-"t": "At Folsom Prison",
-"ar": "Johnny Cash",
-"ranks": [
-[
-"Paste 300",
-50
-],
-[
-"Pitchfork 60s",
-58
-],
-[
-"RS500",
-164
-],
-[
-"NME 500",
-164
-]
-],
-"a": "johnny-cash",
-"y": 1968,
-"m": 109.0,
-"r": 190
-},
-{
-"t": "Fear of a Black Planet",
-"ar": "Public Enemy",
-"ranks": [
-[
-"Pitchfork 90s",
-17
-],
-[
-"RS Hip-hop",
-74
-],
-[
-"NME 500",
-96
-],
-[
-"RS500",
-176
-]
-],
-"a": "public-enemy",
-"y": 1990,
-"m": 109.25,
-"r": 191
-},
-{
-"t": "Bitches Brew",
-"ar": "Miles Davis",
-"ranks": [
-[
-"Paste 300",
-12
-],
-[
-"Pitchfork 70s",
-18
-],
-[
-"RS500",
 87
 ],
 [
 "NME 500",
-323
+88
 ]
 ],
-"a": "miles-davis",
-"y": 1970,
-"m": 110.0,
-"r": 192
+"a": "roxy-music",
+"y": 1973,
+"m": 87.5,
+"r": 142
 },
 {
-"t": "Supa Dupa Fly",
-"ar": "Missy Elliott",
+"t": "The Woods",
+"ar": "Sleater-Kinney",
 "ranks": [
 [
-"RS Hip-hop",
-47
+"RS 21e",
+64
 ],
 [
-"Apple 100",
-75
+"RS 2000s",
+72
 ],
 [
-"RS500",
-93
-],
-[
-"Paste 300",
-180
+"Pitchfork 00s",
+127
 ]
 ],
-"a": "missy-elliott",
-"y": 1997,
-"m": 110.5,
-"r": 193
+"a": "sleater-kinney",
+"y": 2005,
+"m": 87.67,
+"r": 143
 },
 {
-"t": "Finally Rich",
-"ar": "Chief Keef",
+"t": "White Pony",
+"ar": "Deftones",
 "ranks": [
 [
-"RS Hip-hop",
-32
+"Hammer 21e",
+12
+],
+[
+"RS Metal",
+66
 ],
 [
 "RS 21e",
-124
-],
-[
-"Pitchfork 10s",
-145
+107
 ]
 ],
-"a": "chief-keef",
-"y": 2012,
-"m": 111.0,
-"r": 194
+"a": "deftones",
+"y": 2000,
+"m": 87.67,
+"r": 144
 },
 {
 "t": "Good Kid, M.A.A.D City",
@@ -4918,8 +3804,1390 @@
 ],
 "a": "kendrick-lamar",
 "y": 2012,
-"m": 111.29,
+"m": 88.0,
+"r": 145
+},
+{
+"t": "Lift Your Skinny Fists Like Antennas to Heaven",
+"ar": "Godspeed You! Black Emperor",
+"ranks": [
+[
+"Pitchfork 00s",
+65
+],
+[
+"Paste 300",
+111
+]
+],
+"a": "godspeed-you-black-emperor",
+"y": 2000,
+"m": 88.0,
+"r": 146
+},
+{
+"t": "Funeral",
+"ar": "Arcade Fire",
+"ranks": [
+[
+"Pitchfork 00s",
+2
+],
+[
+"RS 2000s",
+6
+],
+[
+"NME 500",
+13
+],
+[
+"RS 21e",
+90
+],
+[
+"RS500",
+500
+]
+],
+"a": "arcade-fire",
+"y": 2004,
+"m": 88.43,
+"r": 147
+},
+{
+"t": "Z",
+"ar": "My Morning Jacket",
+"ranks": [
+[
+"RS 2000s",
+31
+],
+[
+"Pitchfork 00s",
+146
+]
+],
+"y": 2005,
+"a": "my-morning-jacket",
+"m": 88.5,
+"r": 148
+},
+{
+"t": "Let It Be",
+"ar": "The Replacements",
+"ranks": [
+[
+"Pitchfork 80s",
+35
+],
+[
+"Paste 300",
+76
+],
+[
+"RS500",
+156
+]
+],
+"a": "the-replacements",
+"y": 1984,
+"m": 89.0,
+"r": 149
+},
+{
+"t": "Miss E … So Addictive",
+"ar": "Missy Elliott",
+"ranks": [
+[
+"RS Hip-hop",
+7
+],
+[
+"Pitchfork 00s",
+77
+],
+[
+"RS 21e",
+164
+],
+[
+"NME 500",
+179
+]
+],
+"y": 2001,
+"a": "missy-elliott",
+"m": 89.6,
+"r": 150
+},
+{
+"t": "Aquemini",
+"ar": "OutKast",
+"ranks": [
+[
+"RS Hip-hop",
+27
+],
+[
+"Apple 100",
+41
+],
+[
+"RS500",
+49
+],
+[
+"Pitchfork 90s",
+50
+],
+[
+"Paste 300",
+257
+]
+],
+"a": "outkast",
+"y": 1998,
+"m": 90.2,
+"r": 151
+},
+{
+"t": "Deceit",
+"ar": "This Heat",
+"ranks": [
+[
+"Pitchfork 80s",
+73
+],
+[
+"Paste 300",
+108
+]
+],
+"a": "this-heat",
+"y": 1981,
+"m": 90.5,
+"r": 152
+},
+{
+"t": "Graceland",
+"ar": "Paul Simon",
+"ranks": [
+[
+"RS500",
+46
+],
+[
+"Pitchfork 80s",
+49
+],
+[
+"NME 500",
+124
+],
+[
+"Paste 300",
+144
+]
+],
+"a": "paul-simon",
+"y": 1986,
+"m": 90.75,
+"r": 153
+},
+{
+"t": "Red",
+"ar": "Taylor Swift",
+"ranks": [
+[
+"RS 21e",
+36
+],
+[
+"Pitchfork 10s",
+59
+],
+[
+"RS500",
+99
+],
+[
+"Paste 300",
+171
+]
+],
+"y": 2012,
+"a": "taylor-swift",
+"m": 91.25,
+"r": 154
+},
+{
+"t": "Modern Sounds in Country and Western Music",
+"ar": "Ray Charles",
+"ranks": [
+[
+"Paste 300",
+64
+],
+[
+"Pitchfork 60s",
+84
+],
+[
+"RS500",
+127
+]
+],
+"a": "ray-charles",
+"y": 1962,
+"m": 91.67,
+"r": 155
+},
+{
+"t": "Plastic Ono Band",
+"ar": "John Lennon",
+"ranks": [
+[
+"Pitchfork 70s",
+60
+],
+[
+"RS500",
+85
+],
+[
+"NME 500",
+133
+]
+],
+"y": 1970,
+"a": "john-lennon",
+"m": 92.67,
+"r": 156
+},
+{
+"t": "Songs in A Minor",
+"ar": "Alicia Keys",
+"ranks": [
+[
+"RS 21e",
+91
+],
+[
+"RS 2000s",
+95
+]
+],
+"a": "alicia-keys",
+"y": 2001,
+"m": 93.0,
+"r": 157
+},
+{
+"t": "Yankee Hotel Foxtrot",
+"ar": "Wilco",
+"ranks": [
+[
+"RS 2000s",
+3
+],
+[
+"Pitchfork 00s",
+4
+],
+[
+"Paste 300",
+20
+],
+[
+"RS 21e",
+30
+],
+[
+"RS500",
+225
+],
+[
+"NME 500",
+458
+]
+],
+"a": "wilco",
+"y": 2002,
+"m": 93.38,
+"r": 158
+},
+{
+"t": "The Chronic",
+"ar": "Dr. Dre",
+"ranks": [
+[
+"Apple 100",
+19
+],
+[
+"RS500",
+37
+],
+[
+"RS Hip-hop",
+40
+],
+[
+"Pitchfork 90s",
+79
+],
+[
+"Paste 300",
+116
+],
+[
+"NME 500",
+231
+]
+],
+"a": "dr-dre",
+"y": 1992,
+"m": 93.67,
+"r": 159
+},
+{
+"t": "(What's the Story) Morning Glory?",
+"ar": "Oasis",
+"ranks": [
+[
+"Apple 100",
+58
+],
+[
+"Ventes",
+59
+],
+[
+"NME 500",
+67
+],
+[
+"RS500",
+157
+]
+],
+"a": "oasis",
+"y": 1995,
+"m": 94.0,
+"r": 160
+},
+{
+"t": "Neu!",
+"ar": "Neu!",
+"ranks": [
+[
+"Pitchfork 70s",
+25
+],
+[
+"NME 500",
+163
+]
+],
+"a": "neu",
+"y": 1972,
+"m": 94.0,
+"r": 161
+},
+{
+"t": "Off the Wall",
+"ar": "Michael Jackson",
+"ranks": [
+[
+"RS500",
+36
+],
+[
+"Pitchfork 70s",
+43
+],
+[
+"Paste 300",
+66
+],
+[
+"Ventes",
+74
+],
+[
+"NME 500",
+242
+]
+],
+"a": "michael-jackson",
+"y": 1979,
+"m": 96.75,
+"r": 162
+},
+{
+"t": "And Then Nothing Turned Itself Inside-Out",
+"ar": "Yo La Tengo",
+"ranks": [
+[
+"Pitchfork 00s",
+37
+],
+[
+"RS 2000s",
+77
+],
+[
+"Paste 300",
+178
+]
+],
+"a": "yo-la-tengo",
+"y": 2000,
+"m": 97.33,
+"r": 163
+},
+{
+"t": "Bringing It All Back Home",
+"ar": "Bob Dylan",
+"ranks": [
+[
+"Pitchfork 60s",
+38
+],
+[
+"NME 500",
+73
+],
+[
+"RS500",
+181
+]
+],
+"y": 1965,
+"a": "bob-dylan",
+"m": 97.33,
+"r": 164
+},
+{
+"t": "Bryter Layter",
+"ar": "Nick Drake",
+"ranks": [
+[
+"Pitchfork 70s",
+55
+],
+[
+"NME 500",
+140
+]
+],
+"a": "nick-drake",
+"y": 1971,
+"m": 97.5,
+"r": 165
+},
+{
+"t": "To Bring You My Love",
+"ar": "PJ Harvey",
+"ranks": [
+[
+"Paste 300",
+42
+],
+[
+"NME 500",
+154
+]
+],
+"a": "pj-harvey",
+"y": 1995,
+"m": 98.0,
+"r": 166
+},
+{
+"t": "The Downward Spiral",
+"ar": "Nine Inch Nails",
+"ranks": [
+[
+"Apple 100",
+74
+],
+[
+"RS500",
+122
+]
+],
+"a": "nine-inch-nails",
+"y": 1994,
+"m": 98.0,
+"r": 167
+},
+{
+"t": "Saturday Night Fever",
+"ar": "Various Artists",
+"ranks": [
+[
+"Pitchfork 70s",
+34
+],
+[
+"RS500",
+163
+]
+],
+"m": 98.5,
+"r": 168
+},
+{
+"t": "Psychocandy",
+"ar": "The Jesus and Mary Chain",
+"ranks": [
+[
+"Pitchfork 80s",
+40
+],
+[
+"NME 500",
+157
+]
+],
+"a": "the-jesus-and-mary-chain",
+"y": 1985,
+"m": 98.5,
+"r": 169
+},
+{
+"t": "Transformer",
+"ar": "Lou Reed",
+"ranks": [
+[
+"NME 500",
+72
+],
+[
+"RS500",
+109
+],
+[
+"Paste 300",
+115
+]
+],
+"a": "lou-reed",
+"y": 1972,
+"m": 98.67,
+"r": 170
+},
+{
+"t": "Murmur",
+"ar": "R.E.M.",
+"ranks": [
+[
+"Pitchfork 80s",
+39
+],
+[
+"NME 500",
+69
+],
+[
+"Paste 300",
+124
+],
+[
+"RS500",
+165
+]
+],
+"a": "r-e-m",
+"y": 1983,
+"m": 99.25,
+"r": 171
+},
+{
+"t": "Definitely Maybe",
+"ar": "Oasis",
+"ranks": [
+[
+"NME 500",
+10
+],
+[
+"Paste 300",
+161
+],
+[
+"RS500",
+217
+]
+],
+"a": "oasis",
+"y": 1994,
+"m": 99.5,
+"r": 172
+},
+{
+"t": "Led Zeppelin III",
+"ar": "Led Zeppelin",
+"ranks": [
+[
+"Pitchfork 70s",
+27
+],
+[
+"NME 500",
+173
+]
+],
+"y": 1970,
+"a": "led-zeppelin",
+"m": 100.0,
+"r": 173
+},
+{
+"t": "Darkness on the Edge of Town",
+"ar": "Bruce Springsteen",
+"ranks": [
+[
+"RS500",
+91
+],
+[
+"NME 500",
+109
+]
+],
+"y": 1978,
+"a": "bruce-springsteen",
+"m": 100.0,
+"r": 174
+},
+{
+"t": "Hell Hath No Fury",
+"ar": "Clipse",
+"ranks": [
+[
+"Pitchfork 00s",
+52
+],
+[
+"RS 21e",
+56
+],
+[
+"RS Hip-hop",
+97
+]
+],
+"y": 2006,
+"a": "clipse",
+"m": 100.67,
+"r": 175
+},
+{
+"t": "Unknown Pleasures",
+"ar": "Joy Division",
+"ranks": [
+[
+"Pitchfork 70s",
+9
+],
+[
+"NME 500",
+40
+],
+[
+"RS500",
+211
+],
+[
+"Paste 300",
+236
+]
+],
+"a": "joy-division",
+"y": 1979,
+"m": 101.0,
+"r": 176
+},
+{
+"t": "Exile in Guyville",
+"ar": "Liz Phair",
+"ranks": [
+[
+"Pitchfork 90s",
+30
+],
+[
+"RS500",
+56
+],
+[
+"Paste 300",
+217
+]
+],
+"a": "liz-phair",
+"y": 1993,
+"m": 101.0,
+"r": 177
+},
+{
+"t": "Carrie & Lowell",
+"ar": "Sufjan Stevens",
+"ranks": [
+[
+"Pitchfork 10s",
+17
+],
+[
+"Paste 300",
+186
+]
+],
+"a": "sufjan-stevens",
+"y": 2015,
+"m": 101.5,
+"r": 178
+},
+{
+"t": "Different Class",
+"ar": "Pulp",
+"ranks": [
+[
+"NME 500",
+6
+],
+[
+"Pitchfork 90s",
+61
+],
+[
+"RS500",
+162
+],
+[
+"Paste 300",
+277
+]
+],
+"a": "pulp",
+"y": 1995,
+"m": 102.4,
+"r": 179
+},
+{
+"t": "Never Mind the Bollocks, Here's the Sex Pistols",
+"ar": "Sex Pistols",
+"ranks": [
+[
+"NME 500",
+38
+],
+[
+"Pitchfork 70s",
+51
+],
+[
+"RS500",
+80
+],
+[
+"Paste 300",
+241
+]
+],
+"a": "sex-pistols",
+"y": 1977,
+"m": 102.5,
+"r": 180
+},
+{
+"t": "Metamodern Sounds in Country Music",
+"ar": "Sturgill Simpson",
+"ranks": [
+[
+"RS 21e",
+43
+],
+[
+"Pitchfork 10s",
+162
+]
+],
+"a": "sturgill-simpson",
+"y": 2014,
+"m": 102.5,
+"r": 181
+},
+{
+"t": "DAMN.",
+"ar": "Kendrick Lamar",
+"ranks": [
+[
+"Pitchfork 10s",
+57
+],
+[
+"RS Hip-hop",
+60
+],
+[
+"RS 21e",
+66
+],
+[
+"RS500",
+175
+]
+],
+"a": "kendrick-lamar",
+"y": 2017,
+"m": 104.5,
+"r": 182
+},
+{
+"t": "Beggars Banquet",
+"ar": "The Rolling Stones",
+"ranks": [
+[
+"Pitchfork 60s",
+35
+],
+[
+"NME 500",
+94
+],
+[
+"RS500",
+185
+]
+],
+"y": 1968,
+"a": "the-rolling-stones",
+"m": 104.67,
+"r": 183
+},
+{
+"t": "Fun House",
+"ar": "The Stooges",
+"ranks": [
+[
+"Pitchfork 70s",
+12
+],
+[
+"RS500",
+94
+],
+[
+"NME 500",
+104
+],
+[
+"Paste 300",
+209
+]
+],
+"a": "the-stooges",
+"y": 1970,
+"m": 104.75,
+"r": 184
+},
+{
+"t": "The Stone Roses",
+"ar": "The Stone Roses",
+"ranks": [
+[
+"NME 500",
+7
+],
+[
+"Pitchfork 80s",
+88
+],
+[
+"RS500",
+319
+]
+],
+"a": "the-stone-roses",
+"y": 1989,
+"m": 105.25,
+"r": 185
+},
+{
+"t": "( )",
+"ar": "Sigur Rós",
+"ranks": [
+[
+"RS 2000s",
+76
+],
+[
+"Pitchfork 00s",
+135
+]
+],
+"a": "sigur-ros",
+"y": 2002,
+"m": 105.5,
+"r": 186
+},
+{
+"t": "In Rainbows",
+"ar": "Radiohead",
+"ranks": [
+[
+"Pitchfork 00s",
+21
+],
+[
+"RS 2000s",
+30
+],
+[
+"RS 21e",
+55
+],
+[
+"NME 500",
+59
+],
+[
+"Paste 300",
+82
+],
+[
+"RS500",
+387
+]
+],
+"a": "radiohead",
+"y": 2007,
+"m": 105.67,
+"r": 187
+},
+{
+"t": "Doolittle",
+"ar": "Pixies",
+"ranks": [
+[
+"Pitchfork 80s",
+14
+],
+[
+"RS500",
+141
+],
+[
+"Paste 300",
+163
+]
+],
+"a": "pixies",
+"y": 1989,
+"m": 106.0,
+"r": 188
+},
+{
+"t": "In Colour",
+"ar": "Jamie xx",
+"ranks": [
+[
+"Pitchfork 10s",
+25
+],
+[
+"RS 21e",
+187
+]
+],
+"a": "jamie-xx",
+"y": 2015,
+"m": 106.0,
+"r": 189
+},
+{
+"t": "My Life",
+"ar": "Mary J. Blige",
+"ranks": [
+[
+"Apple 100",
+86
+],
+[
+"RS500",
+126
+]
+],
+"a": "mary-j-blige",
+"y": 1994,
+"m": 106.0,
+"r": 190
+},
+{
+"t": "Flower Boy",
+"ar": "Tyler, the Creator",
+"ranks": [
+[
+"Apple 100",
+92
+],
+[
+"Pitchfork 10s",
+120
+]
+],
+"a": "tyler-the-creator",
+"y": 2017,
+"m": 106.0,
+"r": 191
+},
+{
+"t": "Paid in Full",
+"ar": "Eric B. & Rakim",
+"ranks": [
+[
+"Pitchfork 80s",
+11
+],
+[
+"RS Hip-hop",
+15
+],
+[
+"RS500",
+61
+],
+[
+"NME 500",
+185
+],
+[
+"Paste 300",
+245
+]
+],
+"a": "eric-b-rakim",
+"y": 1987,
+"m": 106.4,
+"r": 192
+},
+{
+"t": "Black Origami",
+"ar": "Jlin",
+"ranks": [
+[
+"Pitchfork 10s",
+53
+],
+[
+"RS 21e",
+160
+]
+],
+"a": "jlin",
+"y": 2017,
+"m": 106.5,
+"r": 193
+},
+{
+"t": "Body Talk",
+"ar": "Robyn",
+"ranks": [
+[
+"Pitchfork 10s",
+8
+],
+[
+"RS 21e",
+51
+],
+[
+"Apple 100",
+100
+],
+[
+"RS500",
+196
+],
+[
+"Paste 300",
+279
+]
+],
+"a": "robyn",
+"y": 2010,
+"m": 107.0,
+"r": 194
+},
+{
+"t": "Under Construction",
+"ar": "Missy Elliott",
+"ranks": [
+[
+"RS 21e",
+18
+],
+[
+"RS 2000s",
+70
+],
+[
+"RS Hip-hop",
+117
+]
+],
+"a": "missy-elliott",
+"y": 2002,
+"m": 107.33,
 "r": 195
+},
+{
+"t": "Pure Heroine",
+"ar": "Lorde",
+"ranks": [
+[
+"Apple 100",
+96
+],
+[
+"RS 21e",
+119
+]
+],
+"a": "lorde",
+"y": 2013,
+"m": 107.5,
+"r": 196
+},
+{
+"t": "Reign in Blood",
+"ar": "Slayer",
+"ranks": [
+[
+"RS Metal",
+6
+],
+[
+"Pitchfork 80s",
+31
+],
+[
+"Paste 300",
+197
+],
+[
+"NME 500",
+287
+]
+],
+"a": "slayer",
+"y": 1986,
+"m": 107.8,
+"r": 197
+},
+{
+"t": "Hotel California",
+"ar": "Eagles",
+"ranks": [
+[
+"Ventes",
+6
+],
+[
+"Apple 100",
+99
+],
+[
+"RS500",
+118
+]
+],
+"a": "eagles",
+"y": 1976,
+"m": 108.5,
+"r": 198
+},
+{
+"t": "At Folsom Prison",
+"ar": "Johnny Cash",
+"ranks": [
+[
+"Paste 300",
+50
+],
+[
+"Pitchfork 60s",
+58
+],
+[
+"RS500",
+164
+],
+[
+"NME 500",
+164
+]
+],
+"a": "johnny-cash",
+"y": 1968,
+"m": 109.0,
+"r": 199
+},
+{
+"t": "Fear of a Black Planet",
+"ar": "Public Enemy",
+"ranks": [
+[
+"Pitchfork 90s",
+17
+],
+[
+"RS Hip-hop",
+74
+],
+[
+"NME 500",
+96
+],
+[
+"RS500",
+176
+]
+],
+"a": "public-enemy",
+"y": 1990,
+"m": 109.25,
+"r": 200
+},
+{
+"t": "SOS",
+"ar": "SZA",
+"ranks": [
+[
+"RS 21e",
+7
+],
+[
+"Apple 100",
+72
+],
+[
+"RS500",
+351
+]
+],
+"a": "sza",
+"y": 2022,
+"m": 109.25,
+"r": 201
+},
+{
+"t": "Bitches Brew",
+"ar": "Miles Davis",
+"ranks": [
+[
+"Paste 300",
+12
+],
+[
+"Pitchfork 70s",
+18
+],
+[
+"RS500",
+87
+],
+[
+"NME 500",
+323
+]
+],
+"a": "miles-davis",
+"y": 1970,
+"m": 110.0,
+"r": 202
+},
+{
+"t": "Elephant",
+"ar": "The White Stripes",
+"ranks": [
+[
+"RS 2000s",
+5
+],
+[
+"RS 21e",
+14
+],
+[
+"Pitchfork 00s",
+74
+],
+[
+"NME 500",
+116
+],
+[
+"RS500",
+449
+]
+],
+"a": "the-white-stripes",
+"y": 2003,
+"m": 110.5,
+"r": 203
+},
+{
+"t": "Supa Dupa Fly",
+"ar": "Missy Elliott",
+"ranks": [
+[
+"RS Hip-hop",
+47
+],
+[
+"Apple 100",
+75
+],
+[
+"RS500",
+93
+],
+[
+"Paste 300",
+180
+]
+],
+"a": "missy-elliott",
+"y": 1997,
+"m": 110.5,
+"r": 204
+},
+{
+"t": "Finally Rich",
+"ar": "Chief Keef",
+"ranks": [
+[
+"RS Hip-hop",
+32
+],
+[
+"RS 21e",
+124
+],
+[
+"Pitchfork 10s",
+145
+]
+],
+"a": "chief-keef",
+"y": 2012,
+"m": 111.0,
+"r": 205
 },
 {
 "t": "Transatlanticism",
@@ -4937,7 +5205,7 @@
 "a": "death-cab-for-cutie",
 "y": 2003,
 "m": 111.5,
-"r": 196
+"r": 206
 },
 {
 "t": "Tha Carter III",
@@ -4967,7 +5235,7 @@
 "a": "lil-wayne",
 "y": 2008,
 "m": 111.8,
-"r": 197
+"r": 207
 },
 {
 "t": "Teen Dream",
@@ -4985,7 +5253,7 @@
 "a": "beach-house",
 "y": 2010,
 "m": 112.0,
-"r": 198
+"r": 208
 },
 {
 "t": "Perfect from Now On",
@@ -5003,7 +5271,7 @@
 "a": "built-to-spill",
 "y": 1997,
 "m": 112.0,
-"r": 199
+"r": 209
 },
 {
 "t": "I'm Wide Awake, It's Morning",
@@ -5021,7 +5289,7 @@
 "a": "bright-eyes",
 "y": 2005,
 "m": 112.0,
-"r": 200
+"r": 210
 },
 {
 "t": "Closer",
@@ -5043,7 +5311,7 @@
 "a": "joy-division",
 "y": 1980,
 "m": 112.33,
-"r": 201
+"r": 211
 },
 {
 "t": "Sometimes I Sit and Think, and Sometimes I Just Sit",
@@ -5061,7 +5329,7 @@
 "a": "courtney-barnett",
 "y": 2015,
 "m": 112.5,
-"r": 202
+"r": 212
 },
 {
 "t": "American Idiot",
@@ -5087,7 +5355,7 @@
 "a": "green-day",
 "y": 2004,
 "m": 112.67,
-"r": 203
+"r": 213
 },
 {
 "t": "Appetite for Destruction",
@@ -5121,7 +5389,7 @@
 "a": "guns-n-roses",
 "y": 1987,
 "m": 112.8,
-"r": 204
+"r": 214
 },
 {
 "t": "Post",
@@ -5143,7 +5411,7 @@
 "a": "bjork",
 "y": 1995,
 "m": 113.33,
-"r": 205
+"r": 215
 },
 {
 "t": "Sticky Fingers",
@@ -5165,7 +5433,7 @@
 "a": "the-rolling-stones",
 "y": 1971,
 "m": 113.67,
-"r": 206
+"r": 216
 },
 {
 "t": "Deserter's Songs",
@@ -5183,7 +5451,7 @@
 "a": "mercury-rev",
 "y": 1998,
 "m": 114.0,
-"r": 207
+"r": 217
 },
 {
 "t": "Oil of Every Pearl's Un-Insides",
@@ -5205,7 +5473,7 @@
 "a": "sophie",
 "y": 2018,
 "m": 114.33,
-"r": 208
+"r": 218
 },
 {
 "t": "Figure 8",
@@ -5223,7 +5491,7 @@
 "y": 2000,
 "a": "elliott-smith",
 "m": 116.0,
-"r": 209
+"r": 219
 },
 {
 "t": "Yeezus",
@@ -5249,7 +5517,7 @@
 "y": 2013,
 "a": "kanye-west",
 "m": 116.25,
-"r": 210
+"r": 220
 },
 {
 "t": "The Velvet Underground",
@@ -5271,7 +5539,7 @@
 "a": "the-velvet-underground",
 "y": 1969,
 "m": 116.33,
-"r": 211
+"r": 221
 },
 {
 "t": "Norman Fucking Rockwell!",
@@ -5301,7 +5569,7 @@
 "a": "lana-del-rey",
 "y": 2019,
 "m": 117.0,
-"r": 212
+"r": 222
 },
 {
 "t": "Ladies and Gentlemen We Are Floating in Space",
@@ -5323,7 +5591,7 @@
 "a": "spiritualized",
 "y": 1997,
 "m": 117.0,
-"r": 213
+"r": 223
 },
 {
 "t": "Próxima estación: Esperanza",
@@ -5341,7 +5609,7 @@
 "a": "manu-chao",
 "y": 2001,
 "m": 117.0,
-"r": 214
+"r": 224
 },
 {
 "t": "Technique",
@@ -5359,7 +5627,33 @@
 "a": "new-order",
 "y": 1989,
 "m": 117.0,
-"r": 215
+"r": 225
+},
+{
+"t": "Entertainment!",
+"ar": "Gang of Four",
+"ranks": [
+[
+"Pitchfork 70s",
+8
+],
+[
+"Paste 300",
+139
+],
+[
+"NME 500",
+159
+],
+[
+"RS500",
+273
+]
+],
+"a": "gang-of-four",
+"y": 1979,
+"m": 117.4,
+"r": 226
 },
 {
 "t": "You Forgot It in People",
@@ -5377,7 +5671,7 @@
 "a": "broken-social-scene",
 "y": 2002,
 "m": 117.5,
-"r": 216
+"r": 227
 },
 {
 "t": "Sunbather",
@@ -5399,7 +5693,7 @@
 "a": "deafheaven",
 "y": 2013,
 "m": 117.67,
-"r": 217
+"r": 228
 },
 {
 "t": "Settle",
@@ -5417,7 +5711,41 @@
 "a": "disclosure",
 "y": 2013,
 "m": 118.0,
-"r": 218
+"r": 229
+},
+{
+"t": "Master of Puppets",
+"ar": "Metallica",
+"ranks": [
+[
+"RS Metal",
+2
+],
+[
+"Pitchfork 80s",
+55
+],
+[
+"Apple 100",
+69
+],
+[
+"RS500",
+97
+],
+[
+"Paste 300",
+136
+],
+[
+"NME 500",
+462
+]
+],
+"a": "metallica",
+"y": 1986,
+"m": 118.14,
+"r": 230
 },
 {
 "t": "Rage Against the Machine",
@@ -5443,7 +5771,7 @@
 "a": "rage-against-the-machine",
 "y": 1992,
 "m": 118.25,
-"r": 219
+"r": 231
 },
 {
 "t": "Fever to Tell",
@@ -5473,7 +5801,7 @@
 "a": "yeah-yeah-yeahs",
 "y": 2003,
 "m": 118.4,
-"r": 220
+"r": 232
 },
 {
 "t": "The Suburbs",
@@ -5491,7 +5819,7 @@
 "a": "arcade-fire",
 "y": 2010,
 "m": 118.5,
-"r": 221
+"r": 233
 },
 {
 "t": "Return to Cookie Mountain",
@@ -5513,7 +5841,7 @@
 "a": "tv-on-the-radio",
 "y": 2006,
 "m": 118.67,
-"r": 222
+"r": 234
 },
 {
 "t": "Golden Hour",
@@ -5543,7 +5871,7 @@
 "a": "kacey-musgraves",
 "y": 2018,
 "m": 119.0,
-"r": 223
+"r": 235
 },
 {
 "t": "The Bends",
@@ -5565,7 +5893,7 @@
 "y": 1995,
 "a": "radiohead",
 "m": 119.0,
-"r": 224
+"r": 236
 },
 {
 "t": "Give Up",
@@ -5587,7 +5915,7 @@
 "y": 2003,
 "a": "the-postal-service",
 "m": 119.0,
-"r": 225
+"r": 237
 },
 {
 "t": "You're Living All Over Me",
@@ -5605,7 +5933,37 @@
 "a": "dinosaur-jr",
 "y": 1987,
 "m": 119.0,
-"r": 226
+"r": 238
+},
+{
+"t": "I Never Loved a Man the Way I Love You",
+"ar": "Aretha Franklin",
+"ranks": [
+[
+"Pitchfork 60s",
+10
+],
+[
+"RS500",
+13
+],
+[
+"Apple 100",
+40
+],
+[
+"Paste 300",
+164
+],
+[
+"NME 500",
+480
+]
+],
+"a": "aretha-franklin",
+"y": 1967,
+"m": 119.5,
+"r": 239
 },
 {
 "t": "After the Gold Rush",
@@ -5635,7 +5993,33 @@
 "a": "neil-young",
 "y": 1970,
 "m": 119.8,
-"r": 227
+"r": 240
+},
+{
+"t": "Slanted and Enchanted",
+"ar": "Pavement",
+"ranks": [
+[
+"Pitchfork 90s",
+5
+],
+[
+"Paste 300",
+190
+],
+[
+"RS500",
+199
+],
+[
+"NME 500",
+206
+]
+],
+"a": "pavement",
+"y": 1992,
+"m": 121.0,
+"r": 241
 },
 {
 "t": "Untrue",
@@ -5661,7 +6045,7 @@
 "a": "burial",
 "y": 2007,
 "m": 121.25,
-"r": 228
+"r": 242
 },
 {
 "t": "Music Has the Right to Children",
@@ -5683,7 +6067,7 @@
 "a": "boards-of-canada",
 "y": 1998,
 "m": 121.33,
-"r": 229
+"r": 243
 },
 {
 "t": "Where Did Our Love Go",
@@ -5701,7 +6085,7 @@
 "a": "the-supremes",
 "y": 1964,
 "m": 121.5,
-"r": 230
+"r": 244
 },
 {
 "t": "Separation Sunday",
@@ -5719,37 +6103,7 @@
 "y": 2005,
 "a": "the-hold-steady",
 "m": 121.5,
-"r": 231
-},
-{
-"t": "Funeral",
-"ar": "Arcade Fire",
-"ranks": [
-[
-"Pitchfork 00s",
-2
-],
-[
-"RS 2000s",
-6
-],
-[
-"NME 500",
-13
-],
-[
-"RS 21e",
-90
-],
-[
-"RS500",
-500
-]
-],
-"a": "arcade-fire",
-"y": 2004,
-"m": 122.2,
-"r": 232
+"r": 245
 },
 {
 "t": "Isn't Anything",
@@ -5767,7 +6121,7 @@
 "a": "my-bloody-valentine",
 "y": 1988,
 "m": 122.5,
-"r": 233
+"r": 246
 },
 {
 "t": "Supreme Clientele",
@@ -5793,41 +6147,7 @@
 "a": "ghostface-killah",
 "y": 2000,
 "m": 123.0,
-"r": 234
-},
-{
-"t": "Yankee Hotel Foxtrot",
-"ar": "Wilco",
-"ranks": [
-[
-"RS 2000s",
-3
-],
-[
-"Pitchfork 00s",
-4
-],
-[
-"Paste 300",
-20
-],
-[
-"RS 21e",
-30
-],
-[
-"RS500",
-225
-],
-[
-"NME 500",
-458
-]
-],
-"a": "wilco",
-"y": 2002,
-"m": 123.33,
-"r": 235
+"r": 247
 },
 {
 "t": "Anti",
@@ -5857,7 +6177,7 @@
 "a": "rihanna",
 "y": 2016,
 "m": 123.4,
-"r": 236
+"r": 248
 },
 {
 "t": "Fear of Music",
@@ -5879,33 +6199,7 @@
 "a": "talking-heads",
 "y": 1979,
 "m": 123.67,
-"r": 237
-},
-{
-"t": "Unknown Pleasures",
-"ar": "Joy Division",
-"ranks": [
-[
-"Pitchfork 70s",
-9
-],
-[
-"NME 500",
-40
-],
-[
-"RS500",
-211
-],
-[
-"Paste 300",
-236
-]
-],
-"a": "joy-division",
-"y": 1979,
-"m": 124.0,
-"r": 238
+"r": 249
 },
 {
 "t": "Physical Graffiti",
@@ -5927,7 +6221,7 @@
 "a": "led-zeppelin",
 "y": 1975,
 "m": 124.0,
-"r": 239
+"r": 250
 },
 {
 "t": "El mal querer",
@@ -5949,7 +6243,7 @@
 "a": "rosalia",
 "y": 2018,
 "m": 124.33,
-"r": 240
+"r": 251
 },
 {
 "t": "Faith",
@@ -5975,7 +6269,7 @@
 "a": "george-michael",
 "y": 1987,
 "m": 124.33,
-"r": 241
+"r": 252
 },
 {
 "t": "Back in Black",
@@ -6005,7 +6299,7 @@
 "a": "ac-dc",
 "y": 1980,
 "m": 124.75,
-"r": 242
+"r": 253
 },
 {
 "t": "The Fame Monster",
@@ -6031,7 +6325,7 @@
 "a": "lady-gaga",
 "y": 2009,
 "m": 125.0,
-"r": 243
+"r": 254
 },
 {
 "t": "I Love You, Honeybear",
@@ -6049,7 +6343,7 @@
 "a": "father-john-misty",
 "y": 2015,
 "m": 125.0,
-"r": 244
+"r": 255
 },
 {
 "t": "Franz Ferdinand",
@@ -6075,7 +6369,7 @@
 "a": "franz-ferdinand",
 "y": 2004,
 "m": 125.5,
-"r": 245
+"r": 256
 },
 {
 "t": "Heaven or Las Vegas",
@@ -6097,33 +6391,7 @@
 "a": "cocteau-twins",
 "y": 1990,
 "m": 126.0,
-"r": 246
-},
-{
-"t": "Different Class",
-"ar": "Pulp",
-"ranks": [
-[
-"NME 500",
-6
-],
-[
-"Pitchfork 90s",
-61
-],
-[
-"RS500",
-162
-],
-[
-"Paste 300",
-277
-]
-],
-"a": "pulp",
-"y": 1995,
-"m": 126.5,
-"r": 247
+"r": 257
 },
 {
 "t": "At Last!",
@@ -6141,37 +6409,7 @@
 "a": "etta-james",
 "y": 1960,
 "m": 126.5,
-"r": 248
-},
-{
-"t": "Body Talk",
-"ar": "Robyn",
-"ranks": [
-[
-"Pitchfork 10s",
-8
-],
-[
-"RS 21e",
-51
-],
-[
-"Apple 100",
-100
-],
-[
-"RS500",
-196
-],
-[
-"Paste 300",
-279
-]
-],
-"a": "robyn",
-"y": 2010,
-"m": 126.8,
-"r": 249
+"r": 258
 },
 {
 "t": "Oh, Inverted World",
@@ -6193,7 +6431,7 @@
 "a": "the-shins",
 "y": 2001,
 "m": 127.0,
-"r": 250
+"r": 259
 },
 {
 "t": "Aja",
@@ -6215,7 +6453,7 @@
 "a": "steely-dan",
 "y": 1977,
 "m": 128.0,
-"r": 251
+"r": 260
 },
 {
 "t": "Jane Doe",
@@ -6237,7 +6475,7 @@
 "a": "converge",
 "y": 2001,
 "m": 128.0,
-"r": 252
+"r": 261
 },
 {
 "t": "Stadium Arcadium",
@@ -6255,7 +6493,37 @@
 "y": 2006,
 "a": "red-hot-chili-peppers",
 "m": 128.0,
-"r": 253
+"r": 262
+},
+{
+"t": "A Seat at the Table",
+"ar": "Solange",
+"ranks": [
+[
+"Pitchfork 10s",
+6
+],
+[
+"Apple 100",
+93
+],
+[
+"RS 21e",
+128
+],
+[
+"Paste 300",
+226
+],
+[
+"RS500",
+312
+]
+],
+"a": "solange",
+"y": 2016,
+"m": 128.5,
+"r": 263
 },
 {
 "t": "Midnight Marauders",
@@ -6277,7 +6545,7 @@
 "a": "a-tribe-called-quest",
 "y": 1993,
 "m": 128.67,
-"r": 254
+"r": 264
 },
 {
 "t": "Wolfgang Amadeus Phoenix",
@@ -6295,7 +6563,7 @@
 "a": "phoenix",
 "y": 2009,
 "m": 129.0,
-"r": 255
+"r": 265
 },
 {
 "t": "Dummy",
@@ -6325,29 +6593,7 @@
 "a": "portishead",
 "y": 1994,
 "m": 129.2,
-"r": 256
-},
-{
-"t": "Definitely Maybe",
-"ar": "Oasis",
-"ranks": [
-[
-"NME 500",
-10
-],
-[
-"Paste 300",
-161
-],
-[
-"RS500",
-217
-]
-],
-"a": "oasis",
-"y": 1994,
-"m": 129.33,
-"r": 257
+"r": 266
 },
 {
 "t": "Emotion",
@@ -6369,7 +6615,7 @@
 "a": "carly-rae-jepsen",
 "y": 2015,
 "m": 129.67,
-"r": 258
+"r": 267
 },
 {
 "t": "Leviathan",
@@ -6391,7 +6637,7 @@
 "a": "mastodon",
 "y": 2004,
 "m": 129.67,
-"r": 259
+"r": 268
 },
 {
 "t": "808s & Heartbreak",
@@ -6413,7 +6659,7 @@
 "y": 2008,
 "a": "kanye-west",
 "m": 130.0,
-"r": 260
+"r": 269
 },
 {
 "t": "Alligator",
@@ -6431,7 +6677,7 @@
 "a": "the-national",
 "y": 2005,
 "m": 130.0,
-"r": 261
+"r": 270
 },
 {
 "t": "Moon Safari",
@@ -6449,7 +6695,7 @@
 "a": "air",
 "y": 1998,
 "m": 130.0,
-"r": 262
+"r": 271
 },
 {
 "t": "Grace",
@@ -6475,7 +6721,7 @@
 "a": "jeff-buckley",
 "y": 1994,
 "m": 130.25,
-"r": 263
+"r": 272
 },
 {
 "t": "Pink Moon",
@@ -6497,7 +6743,7 @@
 "a": "nick-drake",
 "y": 1972,
 "m": 130.67,
-"r": 264
+"r": 273
 },
 {
 "t": "Only Built 4 Cuban Linx...",
@@ -6519,7 +6765,55 @@
 "a": "raekwon",
 "y": 1995,
 "m": 130.67,
-"r": 265
+"r": 274
+},
+{
+"t": "In the Aeroplane Over the Sea",
+"ar": "Neutral Milk Hotel",
+"ranks": [
+[
+"Pitchfork 90s",
+4
+],
+[
+"NME 500",
+98
+],
+[
+"Paste 300",
+172
+],
+[
+"RS500",
+376
+]
+],
+"a": "neutral-milk-hotel",
+"y": 1998,
+"m": 130.8,
+"r": 275
+},
+{
+"t": "Un verano sin ti",
+"ar": "Bad Bunny",
+"ranks": [
+[
+"RS 21e",
+9
+],
+[
+"Apple 100",
+76
+],
+[
+"RS500",
+430
+]
+],
+"a": "bad-bunny",
+"y": 2022,
+"m": 131.0,
+"r": 276
 },
 {
 "t": "The Glow, Pt. 2",
@@ -6537,7 +6831,7 @@
 "y": 2001,
 "a": "the-microphones",
 "m": 131.0,
-"r": 266
+"r": 277
 },
 {
 "t": "The Score",
@@ -6563,63 +6857,7 @@
 "a": "fugees",
 "y": 1996,
 "m": 131.33,
-"r": 267
-},
-{
-"t": "Elephant",
-"ar": "The White Stripes",
-"ranks": [
-[
-"RS 2000s",
-5
-],
-[
-"RS 21e",
-14
-],
-[
-"Pitchfork 00s",
-74
-],
-[
-"NME 500",
-116
-],
-[
-"RS500",
-449
-]
-],
-"a": "the-white-stripes",
-"y": 2003,
-"m": 131.6,
-"r": 268
-},
-{
-"t": "Reign in Blood",
-"ar": "Slayer",
-"ranks": [
-[
-"RS Metal",
-6
-],
-[
-"Pitchfork 80s",
-31
-],
-[
-"Paste 300",
-197
-],
-[
-"NME 500",
-287
-]
-],
-"a": "slayer",
-"y": 1986,
-"m": 131.75,
-"r": 269
+"r": 278
 },
 {
 "t": "Get Rich or Die Tryin'",
@@ -6645,7 +6883,7 @@
 "a": "50-cent",
 "y": 2003,
 "m": 131.75,
-"r": 270
+"r": 279
 },
 {
 "t": "Singles Going Steady",
@@ -6663,7 +6901,7 @@
 "a": "buzzcocks",
 "y": 1979,
 "m": 133.0,
-"r": 271
+"r": 280
 },
 {
 "t": "Sound of Silver",
@@ -6697,7 +6935,7 @@
 "a": "lcd-soundsystem",
 "y": 2007,
 "m": 133.83,
-"r": 272
+"r": 281
 },
 {
 "t": "Love Deluxe",
@@ -6719,7 +6957,7 @@
 "a": "sade",
 "y": 1992,
 "m": 134.0,
-"r": 273
+"r": 282
 },
 {
 "t": "Giant Steps",
@@ -6737,7 +6975,7 @@
 "a": "john-coltrane",
 "y": 1960,
 "m": 134.0,
-"r": 274
+"r": 283
 },
 {
 "t": "Maxinquaye",
@@ -6755,7 +6993,7 @@
 "a": "tricky",
 "y": 1995,
 "m": 134.0,
-"r": 275
+"r": 284
 },
 {
 "t": "Mama's Gun",
@@ -6773,7 +7011,7 @@
 "a": "erykah-badu",
 "y": 2000,
 "m": 134.5,
-"r": 276
+"r": 285
 },
 {
 "t": "Blue Lines",
@@ -6803,7 +7041,7 @@
 "a": "massive-attack",
 "y": 1991,
 "m": 134.6,
-"r": 277
+"r": 286
 },
 {
 "t": "Parallel Lines",
@@ -6829,7 +7067,7 @@
 "a": "blondie",
 "y": 1978,
 "m": 134.75,
-"r": 278
+"r": 287
 },
 {
 "t": "Sea Change",
@@ -6855,7 +7093,7 @@
 "a": "beck",
 "y": 2002,
 "m": 135.25,
-"r": 279
+"r": 288
 },
 {
 "t": "Willy and the Poor Boys",
@@ -6873,7 +7111,7 @@
 "a": "creedence-clearwater-revival",
 "y": 1969,
 "m": 135.5,
-"r": 280
+"r": 289
 },
 {
 "t": "The Doors",
@@ -6895,7 +7133,7 @@
 "a": "the-doors",
 "y": 1967,
 "m": 135.67,
-"r": 281
+"r": 290
 },
 {
 "t": "On the Beach",
@@ -6921,7 +7159,7 @@
 "y": 1974,
 "a": "neil-young",
 "m": 136.0,
-"r": 282
+"r": 291
 },
 {
 "t": "Boxer",
@@ -6939,7 +7177,7 @@
 "a": "the-national",
 "y": 2007,
 "m": 136.0,
-"r": 283
+"r": 292
 },
 {
 "t": "Licensed to Ill",
@@ -6961,7 +7199,7 @@
 "a": "beastie-boys",
 "y": 1986,
 "m": 136.33,
-"r": 284
+"r": 293
 },
 {
 "t": "Pretenders",
@@ -6979,7 +7217,7 @@
 "a": "the-pretenders",
 "y": 1979,
 "m": 136.5,
-"r": 285
+"r": 294
 },
 {
 "t": "Summertime '06",
@@ -7001,7 +7239,7 @@
 "a": "vince-staples",
 "y": 2015,
 "m": 136.67,
-"r": 286
+"r": 295
 },
 {
 "t": "Who's Next",
@@ -7023,7 +7261,7 @@
 "a": "the-who",
 "y": 1971,
 "m": 137.0,
-"r": 287
+"r": 296
 },
 {
 "t": "Gold",
@@ -7041,7 +7279,7 @@
 "a": "ryan-adams",
 "y": 2001,
 "m": 137.0,
-"r": 288
+"r": 297
 },
 {
 "t": "Young Team",
@@ -7059,41 +7297,7 @@
 "a": "mogwai",
 "y": 1997,
 "m": 137.0,
-"r": 289
-},
-{
-"t": "Master of Puppets",
-"ar": "Metallica",
-"ranks": [
-[
-"RS Metal",
-2
-],
-[
-"Pitchfork 80s",
-55
-],
-[
-"Apple 100",
-69
-],
-[
-"RS500",
-97
-],
-[
-"Paste 300",
-136
-],
-[
-"NME 500",
-462
-]
-],
-"a": "metallica",
-"y": 1986,
-"m": 137.17,
-"r": 290
+"r": 298
 },
 {
 "t": "Nebraska",
@@ -7119,7 +7323,7 @@
 "a": "bruce-springsteen",
 "y": 1982,
 "m": 137.25,
-"r": 291
+"r": 299
 },
 {
 "t": "Some Rap Songs",
@@ -7141,29 +7345,33 @@
 "a": "earl-sweatshirt",
 "y": 2018,
 "m": 137.67,
-"r": 292
+"r": 300
 },
 {
-"t": "The Stone Roses",
-"ar": "The Stone Roses",
+"t": "Modern Vampires of the City",
+"ar": "Vampire Weekend",
 "ranks": [
 [
-"NME 500",
+"Pitchfork 10s",
 7
 ],
 [
-"Pitchfork 80s",
-88
+"RS 21e",
+76
+],
+[
+"Paste 300",
+276
 ],
 [
 "RS500",
-319
+328
 ]
 ],
-"a": "the-stone-roses",
-"y": 1989,
-"m": 138.0,
-"r": 293
+"a": "vampire-weekend",
+"y": 2013,
+"m": 138.8,
+"r": 301
 },
 {
 "t": "Like a Prayer",
@@ -7189,7 +7397,7 @@
 "a": "madonna",
 "y": 1989,
 "m": 139.25,
-"r": 294
+"r": 302
 },
 {
 "t": "Either/Or",
@@ -7215,7 +7423,7 @@
 "a": "elliott-smith",
 "y": 1997,
 "m": 139.5,
-"r": 295
+"r": 303
 },
 {
 "t": "Lust For Life",
@@ -7233,7 +7441,7 @@
 "y": 1977,
 "a": "iggy-pop",
 "m": 140.5,
-"r": 296
+"r": 304
 },
 {
 "t": "Yoshimi Battles the Pink Robots",
@@ -7255,7 +7463,7 @@
 "a": "the-flaming-lips",
 "y": 2002,
 "m": 140.67,
-"r": 297
+"r": 305
 },
 {
 "t": "Surfer Rosa",
@@ -7281,7 +7489,7 @@
 "a": "pixies",
 "y": 1988,
 "m": 140.75,
-"r": 298
+"r": 306
 },
 {
 "t": "The Man-Machine",
@@ -7303,37 +7511,7 @@
 "a": "kraftwerk",
 "y": 1978,
 "m": 141.33,
-"r": 299
-},
-{
-"t": "I Never Loved a Man the Way I Love You",
-"ar": "Aretha Franklin",
-"ranks": [
-[
-"Pitchfork 60s",
-10
-],
-[
-"RS500",
-13
-],
-[
-"Apple 100",
-40
-],
-[
-"Paste 300",
-164
-],
-[
-"NME 500",
-480
-]
-],
-"a": "aretha-franklin",
-"y": 1967,
-"m": 141.4,
-"r": 300
+"r": 307
 },
 {
 "t": "Tallahassee",
@@ -7351,7 +7529,7 @@
 "y": 2002,
 "a": "the-mountain-goats",
 "m": 142.0,
-"r": 301
+"r": 308
 },
 {
 "t": "Donuts",
@@ -7381,7 +7559,7 @@
 "a": "j-dilla",
 "y": 2006,
 "m": 142.6,
-"r": 302
+"r": 309
 },
 {
 "t": "Goodbye Yellow Brick Road",
@@ -7403,29 +7581,7 @@
 "a": "elton-john",
 "y": 1973,
 "m": 142.67,
-"r": 303
-},
-{
-"t": "SOS",
-"ar": "SZA",
-"ranks": [
-[
-"RS 21e",
-7
-],
-[
-"Apple 100",
-72
-],
-[
-"RS500",
-351
-]
-],
-"a": "sza",
-"y": 2022,
-"m": 143.33,
-"r": 304
+"r": 310
 },
 {
 "t": "Electric Warrior",
@@ -7447,7 +7603,7 @@
 "a": "t-rex",
 "y": 1971,
 "m": 144.33,
-"r": 305
+"r": 311
 },
 {
 "t": "Up the Bracket",
@@ -7469,33 +7625,7 @@
 "a": "the-libertines",
 "y": 2002,
 "m": 144.67,
-"r": 306
-},
-{
-"t": "Entertainment!",
-"ar": "Gang of Four",
-"ranks": [
-[
-"Pitchfork 70s",
-8
-],
-[
-"Paste 300",
-139
-],
-[
-"NME 500",
-159
-],
-[
-"RS500",
-273
-]
-],
-"a": "gang-of-four",
-"y": 1979,
-"m": 144.75,
-"r": 307
+"r": 312
 },
 {
 "t": "Odessey and Oracle",
@@ -7517,7 +7647,29 @@
 "a": "the-zombies",
 "y": 1968,
 "m": 145.0,
-"r": 308
+"r": 313
+},
+{
+"t": "Since I Left You",
+"ar": "The Avalanches",
+"ranks": [
+[
+"Pitchfork 00s",
+10
+],
+[
+"Paste 300",
+228
+],
+[
+"NME 500",
+334
+]
+],
+"y": 2000,
+"a": "the-avalanches",
+"m": 145.5,
+"r": 314
 },
 {
 "t": "Mass Romantic",
@@ -7535,7 +7687,7 @@
 "a": "the-new-pornographers",
 "y": 2000,
 "m": 145.5,
-"r": 309
+"r": 315
 },
 {
 "t": "Youth and Young Manhood",
@@ -7553,7 +7705,7 @@
 "y": 2003,
 "a": "kings-of-leon",
 "m": 146.0,
-"r": 310
+"r": 316
 },
 {
 "t": "Love and Theft",
@@ -7575,7 +7727,7 @@
 "y": 2001,
 "a": "bob-dylan",
 "m": 147.0,
-"r": 311
+"r": 317
 },
 {
 "t": "Laughing Stock",
@@ -7593,7 +7745,7 @@
 "a": "talk-talk",
 "y": 1991,
 "m": 147.5,
-"r": 312
+"r": 318
 },
 {
 "t": "Check Your Head",
@@ -7611,7 +7763,7 @@
 "a": "beastie-boys",
 "y": 1992,
 "m": 147.5,
-"r": 313
+"r": 319
 },
 {
 "t": "Hats",
@@ -7629,7 +7781,7 @@
 "a": "the-blue-nile",
 "y": 1989,
 "m": 147.5,
-"r": 314
+"r": 320
 },
 {
 "t": "Leader of the Pack",
@@ -7647,7 +7799,7 @@
 "a": "the-shangri-las",
 "y": 1965,
 "m": 148.0,
-"r": 315
+"r": 321
 },
 {
 "t": "Lost in the Dream",
@@ -7665,7 +7817,7 @@
 "y": 2014,
 "a": "the-war-on-drugs",
 "m": 148.0,
-"r": 316
+"r": 322
 },
 {
 "t": "Rounds",
@@ -7683,7 +7835,7 @@
 "a": "four-tet",
 "y": 2003,
 "m": 148.0,
-"r": 317
+"r": 323
 },
 {
 "t": "Raising Hell",
@@ -7705,7 +7857,7 @@
 "a": "run-d-m-c",
 "y": 1986,
 "m": 149.0,
-"r": 318
+"r": 324
 },
 {
 "t": "Neon Bible",
@@ -7723,7 +7875,7 @@
 "a": "arcade-fire",
 "y": 2007,
 "m": 149.0,
-"r": 319
+"r": 325
 },
 {
 "t": "Dig Me Out",
@@ -7741,7 +7893,7 @@
 "a": "sleater-kinney",
 "y": 1997,
 "m": 149.0,
-"r": 320
+"r": 326
 },
 {
 "t": "Double Nickels on the Dime",
@@ -7763,33 +7915,7 @@
 "a": "minutemen",
 "y": 1984,
 "m": 149.33,
-"r": 321
-},
-{
-"t": "Slanted and Enchanted",
-"ar": "Pavement",
-"ranks": [
-[
-"Pitchfork 90s",
-5
-],
-[
-"Paste 300",
-190
-],
-[
-"RS500",
-199
-],
-[
-"NME 500",
-206
-]
-],
-"a": "pavement",
-"y": 1992,
-"m": 150.0,
-"r": 322
+"r": 327
 },
 {
 "t": "Wish You Were Here",
@@ -7811,7 +7937,7 @@
 "a": "pink-floyd",
 "y": 1975,
 "m": 150.0,
-"r": 323
+"r": 328
 },
 {
 "t": "Super Fly",
@@ -7829,7 +7955,7 @@
 "a": "curtis-mayfield",
 "y": 1972,
 "m": 150.5,
-"r": 324
+"r": 329
 },
 {
 "t": "Celebration Rock",
@@ -7847,7 +7973,7 @@
 "y": 2012,
 "a": "japandroids",
 "m": 150.5,
-"r": 325
+"r": 330
 },
 {
 "t": "Head Hunters",
@@ -7869,7 +7995,7 @@
 "a": "herbie-hancock",
 "y": 1973,
 "m": 150.67,
-"r": 326
+"r": 331
 },
 {
 "t": "The Specials",
@@ -7887,7 +8013,7 @@
 "a": "the-specials",
 "y": 1979,
 "m": 151.0,
-"r": 327
+"r": 332
 },
 {
 "t": "Visions",
@@ -7905,7 +8031,7 @@
 "a": "grimes",
 "y": 2012,
 "m": 151.0,
-"r": 328
+"r": 333
 },
 {
 "t": "Here's Little Richard",
@@ -7923,7 +8049,7 @@
 "a": "little-richard",
 "y": 1957,
 "m": 151.0,
-"r": 329
+"r": 334
 },
 {
 "t": "XTRMNTR",
@@ -7941,7 +8067,7 @@
 "a": "primal-scream",
 "y": 2000,
 "m": 151.0,
-"r": 330
+"r": 335
 },
 {
 "t": "When We All Fall Asleep, Where Do We Go?",
@@ -7963,37 +8089,7 @@
 "a": "billie-eilish",
 "y": 2019,
 "m": 152.67,
-"r": 331
-},
-{
-"t": "A Seat at the Table",
-"ar": "Solange",
-"ranks": [
-[
-"Pitchfork 10s",
-6
-],
-[
-"Apple 100",
-93
-],
-[
-"RS 21e",
-128
-],
-[
-"Paste 300",
-226
-],
-[
-"RS500",
-312
-]
-],
-"a": "solange",
-"y": 2016,
-"m": 153.0,
-"r": 332
+"r": 336
 },
 {
 "t": "Aladdin Sane",
@@ -8011,7 +8107,7 @@
 "y": 1973,
 "a": "david-bowie",
 "m": 153.5,
-"r": 333
+"r": 337
 },
 {
 "t": "Original Pirate Material",
@@ -8041,7 +8137,7 @@
 "y": 2002,
 "a": "the-streets",
 "m": 154.2,
-"r": 334
+"r": 338
 },
 {
 "t": "Siamese Dream",
@@ -8067,7 +8163,7 @@
 "a": "smashing-pumpkins",
 "y": 1993,
 "m": 154.25,
-"r": 335
+"r": 339
 },
 {
 "t": "69 Love Songs",
@@ -8089,7 +8185,7 @@
 "a": "magnetic-fields",
 "y": 1999,
 "m": 154.33,
-"r": 336
+"r": 340
 },
 {
 "t": "Surf’s Up",
@@ -8107,7 +8203,7 @@
 "y": 1971,
 "a": "the-beach-boys",
 "m": 156.0,
-"r": 337
+"r": 341
 },
 {
 "t": "Stories from the City, Stories from the Sea",
@@ -8141,7 +8237,7 @@
 "a": "pj-harvey",
 "y": 2000,
 "m": 156.17,
-"r": 338
+"r": 342
 },
 {
 "t": "Bad",
@@ -8167,7 +8263,7 @@
 "a": "michael-jackson",
 "y": 1987,
 "m": 156.67,
-"r": 339
+"r": 343
 },
 {
 "t": "Vespertine",
@@ -8193,7 +8289,7 @@
 "y": 2001,
 "a": "bjork",
 "m": 156.75,
-"r": 340
+"r": 344
 },
 {
 "t": "American Beauty",
@@ -8211,7 +8307,7 @@
 "a": "grateful-dead",
 "y": 1970,
 "m": 157.0,
-"r": 341
+"r": 345
 },
 {
 "t": "My Aim Is True",
@@ -8229,7 +8325,7 @@
 "a": "elvis-costello",
 "y": 1977,
 "m": 159.0,
-"r": 342
+"r": 346
 },
 {
 "t": "Music from Big Pink",
@@ -8247,7 +8343,7 @@
 "a": "the-band",
 "y": 1968,
 "m": 159.0,
-"r": 343
+"r": 347
 },
 {
 "t": "Court and Spark",
@@ -8265,7 +8361,7 @@
 "a": "joni-mitchell",
 "y": 1974,
 "m": 159.0,
-"r": 344
+"r": 348
 },
 {
 "t": "Boy in da Corner",
@@ -8287,7 +8383,7 @@
 "a": "dizzee-rascal",
 "y": 2003,
 "m": 159.33,
-"r": 345
+"r": 349
 },
 {
 "t": "Five Leaves Left",
@@ -8305,7 +8401,7 @@
 "a": "nick-drake",
 "y": 1969,
 "m": 159.5,
-"r": 346
+"r": 350
 },
 {
 "t": "De La Soul Is Dead",
@@ -8327,7 +8423,29 @@
 "a": "de-la-soul",
 "y": 1991,
 "m": 159.67,
-"r": 347
+"r": 351
+},
+{
+"t": "Another Green World",
+"ar": "Brian Eno",
+"ranks": [
+[
+"Pitchfork 70s",
+10
+],
+[
+"Paste 300",
+282
+],
+[
+"RS500",
+338
+]
+],
+"a": "brian-eno",
+"y": 1975,
+"m": 160.0,
+"r": 352
 },
 {
 "t": "Songs of Leonard Cohen",
@@ -8353,7 +8471,7 @@
 "a": "leonard-cohen",
 "y": 1967,
 "m": 160.25,
-"r": 348
+"r": 353
 },
 {
 "t": "There Is Love in You",
@@ -8371,7 +8489,33 @@
 "a": "four-tet",
 "y": 2010,
 "m": 160.5,
-"r": 349
+"r": 354
+},
+{
+"t": "Black Messiah",
+"ar": "D'Angelo",
+"ranks": [
+[
+"Pitchfork 10s",
+9
+],
+[
+"RS 21e",
+157
+],
+[
+"Paste 300",
+234
+],
+[
+"RS500",
+395
+]
+],
+"a": "d-angelo",
+"y": 2014,
+"m": 160.8,
+"r": 355
 },
 {
 "t": "1989",
@@ -8393,7 +8537,7 @@
 "a": "taylor-swift",
 "y": 2014,
 "m": 161.0,
-"r": 350
+"r": 356
 },
 {
 "t": "Liquid Swords",
@@ -8423,7 +8567,7 @@
 "a": "gza",
 "y": 1995,
 "m": 161.6,
-"r": 351
+"r": 357
 },
 {
 "t": "Nightclubbing",
@@ -8445,33 +8589,7 @@
 "a": "grace-jones",
 "y": 1981,
 "m": 162.33,
-"r": 352
-},
-{
-"t": "In the Aeroplane Over the Sea",
-"ar": "Neutral Milk Hotel",
-"ranks": [
-[
-"Pitchfork 90s",
-4
-],
-[
-"NME 500",
-98
-],
-[
-"Paste 300",
-172
-],
-[
-"RS500",
-376
-]
-],
-"a": "neutral-milk-hotel",
-"y": 1998,
-"m": 162.5,
-"r": 353
+"r": 358
 },
 {
 "t": "Spiderland",
@@ -8489,7 +8607,7 @@
 "a": "slint",
 "y": 1991,
 "m": 163.0,
-"r": 354
+"r": 359
 },
 {
 "t": "World of Echo",
@@ -8507,7 +8625,7 @@
 "a": "arthur-russell",
 "y": 1986,
 "m": 163.0,
-"r": 355
+"r": 360
 },
 {
 "t": "Madvillainy",
@@ -8541,7 +8659,7 @@
 "a": "mf-doom",
 "y": 2004,
 "m": 163.67,
-"r": 356
+"r": 361
 },
 {
 "t": "The Lonesome Crowded West",
@@ -8559,7 +8677,7 @@
 "a": "modest-mouse",
 "y": 1997,
 "m": 164.5,
-"r": 357
+"r": 362
 },
 {
 "t": "John Prine",
@@ -8577,7 +8695,7 @@
 "a": "john-prine",
 "y": 1971,
 "m": 165.0,
-"r": 358
+"r": 363
 },
 {
 "t": "Reasonable Doubt",
@@ -8603,7 +8721,7 @@
 "a": "jay-z",
 "y": 1996,
 "m": 165.5,
-"r": 359
+"r": 364
 },
 {
 "t": "Power, Corruption & Lies",
@@ -8625,7 +8743,7 @@
 "a": "new-order",
 "y": 1983,
 "m": 165.67,
-"r": 360
+"r": 365
 },
 {
 "t": "The Black Album",
@@ -8659,7 +8777,7 @@
 "a": "jay-z",
 "y": 2003,
 "m": 166.33,
-"r": 361
+"r": 366
 },
 {
 "t": "The Velvet Rope",
@@ -8677,7 +8795,7 @@
 "y": 1997,
 "a": "janet-jackson",
 "m": 167.0,
-"r": 362
+"r": 367
 },
 {
 "t": "American Water",
@@ -8695,7 +8813,7 @@
 "a": "silver-jews",
 "y": 1998,
 "m": 167.0,
-"r": 363
+"r": 368
 },
 {
 "t": "Night Ripper",
@@ -8713,7 +8831,7 @@
 "y": 2006,
 "a": "girl-talk",
 "m": 167.0,
-"r": 364
+"r": 369
 },
 {
 "t": "Bad Brains",
@@ -8731,7 +8849,7 @@
 "a": "bad-brains",
 "y": 1982,
 "m": 168.0,
-"r": 365
+"r": 370
 },
 {
 "t": "Ys",
@@ -8753,7 +8871,7 @@
 "a": "joanna-newsom",
 "y": 2006,
 "m": 169.0,
-"r": 366
+"r": 371
 },
 {
 "t": "Treasure",
@@ -8771,7 +8889,7 @@
 "a": "cocteau-twins",
 "y": 1984,
 "m": 169.5,
-"r": 367
+"r": 372
 },
 {
 "t": "Last Splash",
@@ -8797,7 +8915,7 @@
 "a": "the-breeders",
 "y": 1993,
 "m": 169.75,
-"r": 368
+"r": 373
 },
 {
 "t": "Q: Are We Not Men? A: We Are Devo!",
@@ -8815,7 +8933,7 @@
 "a": "devo",
 "y": 1978,
 "m": 170.5,
-"r": 369
+"r": 374
 },
 {
 "t": "The Sunset Tree",
@@ -8833,7 +8951,7 @@
 "y": 2005,
 "a": "the-mountain-goats",
 "m": 170.5,
-"r": 370
+"r": 375
 },
 {
 "t": "Like Water for Chocolate",
@@ -8855,7 +8973,7 @@
 "a": "common",
 "y": 2000,
 "m": 171.0,
-"r": 371
+"r": 376
 },
 {
 "t": "Parklife",
@@ -8877,7 +8995,7 @@
 "a": "blur",
 "y": 1994,
 "m": 171.33,
-"r": 372
+"r": 377
 },
 {
 "t": "Time (The Revelator)",
@@ -8903,55 +9021,7 @@
 "a": "gillian-welch",
 "y": 2001,
 "m": 171.5,
-"r": 373
-},
-{
-"t": "Un verano sin ti",
-"ar": "Bad Bunny",
-"ranks": [
-[
-"RS 21e",
-9
-],
-[
-"Apple 100",
-76
-],
-[
-"RS500",
-430
-]
-],
-"a": "bad-bunny",
-"y": 2022,
-"m": 171.67,
-"r": 374
-},
-{
-"t": "Modern Vampires of the City",
-"ar": "Vampire Weekend",
-"ranks": [
-[
-"Pitchfork 10s",
-7
-],
-[
-"RS 21e",
-76
-],
-[
-"Paste 300",
-276
-],
-[
-"RS500",
-328
-]
-],
-"a": "vampire-weekend",
-"y": 2013,
-"m": 171.75,
-"r": 375
+"r": 378
 },
 {
 "t": "Turiya Sings",
@@ -8969,7 +9039,7 @@
 "y": 1982,
 "a": "alice-coltrane",
 "m": 172.0,
-"r": 376
+"r": 379
 },
 {
 "t": "Parachutes",
@@ -8987,7 +9057,7 @@
 "a": "coldplay",
 "y": 2000,
 "m": 172.5,
-"r": 377
+"r": 380
 },
 {
 "t": "Sail Away",
@@ -9005,7 +9075,7 @@
 "a": "randy-newman",
 "y": 1972,
 "m": 173.5,
-"r": 378
+"r": 381
 },
 {
 "t": "Van Halen",
@@ -9027,7 +9097,7 @@
 "a": "van-halen",
 "y": 1978,
 "m": 174.67,
-"r": 379
+"r": 382
 },
 {
 "t": "Ctrl",
@@ -9049,7 +9119,7 @@
 "a": "sza",
 "y": 2017,
 "m": 175.0,
-"r": 380
+"r": 383
 },
 {
 "t": "Loaded",
@@ -9071,7 +9141,7 @@
 "y": 1970,
 "a": "the-velvet-underground",
 "m": 175.67,
-"r": 381
+"r": 384
 },
 {
 "t": "Arular",
@@ -9093,7 +9163,7 @@
 "a": "m-i-a",
 "y": 2005,
 "m": 175.67,
-"r": 382
+"r": 385
 },
 {
 "t": "Criminal Minded",
@@ -9119,7 +9189,7 @@
 "a": "boogie-down-productions",
 "y": 1987,
 "m": 175.75,
-"r": 383
+"r": 386
 },
 {
 "t": "The Joshua Tree",
@@ -9153,7 +9223,7 @@
 "a": "u2",
 "y": 1987,
 "m": 175.8,
-"r": 384
+"r": 387
 },
 {
 "t": "Houses of the Holy",
@@ -9171,7 +9241,7 @@
 "y": 1973,
 "a": "led-zeppelin",
 "m": 176.5,
-"r": 385
+"r": 388
 },
 {
 "t": "Whack World",
@@ -9193,7 +9263,7 @@
 "a": "tierra-whack",
 "y": 2018,
 "m": 176.67,
-"r": 386
+"r": 389
 },
 {
 "t": "Otis Blue: Otis Redding Sings Soul",
@@ -9219,7 +9289,7 @@
 "a": "otis-redding",
 "y": 1965,
 "m": 177.0,
-"r": 387
+"r": 390
 },
 {
 "t": "Red Headed Stranger",
@@ -9237,7 +9307,7 @@
 "a": "willie-nelson",
 "y": 1975,
 "m": 177.0,
-"r": 388
+"r": 391
 },
 {
 "t": "Rain Dogs",
@@ -9263,7 +9333,7 @@
 "a": "tom-waits",
 "y": 1985,
 "m": 177.75,
-"r": 389
+"r": 392
 },
 {
 "t": "Trout Mask Replica",
@@ -9285,7 +9355,7 @@
 "a": "captain-beefheart-his-magic-band",
 "y": 1969,
 "m": 179.33,
-"r": 390
+"r": 393
 },
 {
 "t": "Homogenic",
@@ -9315,7 +9385,7 @@
 "a": "bjork",
 "y": 1997,
 "m": 179.4,
-"r": 391
+"r": 394
 },
 {
 "t": "She's So Unusual",
@@ -9337,7 +9407,7 @@
 "a": "cyndi-lauper",
 "y": 1983,
 "m": 179.67,
-"r": 392
+"r": 395
 },
 {
 "t": "XXX",
@@ -9359,7 +9429,7 @@
 "a": "danny-brown",
 "y": 2011,
 "m": 181.0,
-"r": 393
+"r": 396
 },
 {
 "t": "Nilsson Schmilsson",
@@ -9377,7 +9447,7 @@
 "a": "harry-nilsson",
 "y": 1971,
 "m": 182.5,
-"r": 394
+"r": 397
 },
 {
 "t": "Whitney Houston",
@@ -9399,7 +9469,7 @@
 "a": "whitney-houston",
 "y": 1985,
 "m": 183.0,
-"r": 395
+"r": 398
 },
 {
 "t": "Homework",
@@ -9417,7 +9487,7 @@
 "a": "daft-punk",
 "y": 1997,
 "m": 183.5,
-"r": 396
+"r": 399
 },
 {
 "t": "Vampire Weekend",
@@ -9439,7 +9509,7 @@
 "a": "vampire-weekend",
 "y": 2008,
 "m": 184.0,
-"r": 397
+"r": 400
 },
 {
 "t": "The Hissing of Summer Lawns",
@@ -9461,7 +9531,7 @@
 "y": 1975,
 "a": "joni-mitchell",
 "m": 184.33,
-"r": 398
+"r": 401
 },
 {
 "t": "Rhythm Nation 1814",
@@ -9479,7 +9549,7 @@
 "a": "janet-jackson",
 "y": 1989,
 "m": 184.5,
-"r": 399
+"r": 402
 },
 {
 "t": "Where We Come From",
@@ -9497,7 +9567,7 @@
 "a": "popcaan",
 "y": 2014,
 "m": 184.5,
-"r": 400
+"r": 403
 },
 {
 "t": "Let It Be",
@@ -9515,7 +9585,7 @@
 "y": 1970,
 "a": "the-beatles",
 "m": 185.0,
-"r": 401
+"r": 404
 },
 {
 "t": "All Eyez on Me",
@@ -9537,7 +9607,7 @@
 "a": "2pac",
 "y": 1996,
 "m": 185.33,
-"r": 402
+"r": 405
 },
 {
 "t": "This Is Happening",
@@ -9555,7 +9625,7 @@
 "a": "lcd-soundsystem",
 "y": 2010,
 "m": 187.0,
-"r": 403
+"r": 406
 },
 {
 "t": "Teens of Denial",
@@ -9573,7 +9643,7 @@
 "y": 2016,
 "a": "car-seat-headrest",
 "m": 187.5,
-"r": 404
+"r": 407
 },
 {
 "t": "The Piper at the Gates of Dawn",
@@ -9595,7 +9665,7 @@
 "a": "pink-floyd",
 "y": 1967,
 "m": 187.67,
-"r": 405
+"r": 408
 },
 {
 "t": "Melodrama",
@@ -9621,7 +9691,33 @@
 "a": "lorde",
 "y": 2017,
 "m": 187.75,
-"r": 406
+"r": 409
+},
+{
+"t": "Endtroducing.....",
+"ar": "DJ Shadow",
+"ranks": [
+[
+"Pitchfork 90s",
+7
+],
+[
+"RS Hip-hop",
+92
+],
+[
+"RS500",
+329
+],
+[
+"NME 500",
+412
+]
+],
+"a": "dj-shadow",
+"y": 1996,
+"m": 187.8,
+"r": 410
 },
 {
 "t": "Things Fall Apart",
@@ -9643,7 +9739,7 @@
 "a": "the-roots",
 "y": 1999,
 "m": 188.0,
-"r": 407
+"r": 411
 },
 {
 "t": "If You're Feeling Sinister",
@@ -9669,7 +9765,7 @@
 "a": "belle-and-sebastian",
 "y": 1996,
 "m": 188.25,
-"r": 408
+"r": 412
 },
 {
 "t": "When the Pawn...",
@@ -9687,7 +9783,7 @@
 "a": "fiona-apple",
 "y": 1999,
 "m": 188.5,
-"r": 409
+"r": 413
 },
 {
 "t": "Speakerboxxx/The Love Below",
@@ -9713,7 +9809,7 @@
 "y": 2003,
 "a": "outkast",
 "m": 188.75,
-"r": 410
+"r": 414
 },
 {
 "t": "Weezer",
@@ -9735,7 +9831,7 @@
 "a": "weezer",
 "y": 2001,
 "m": 190.0,
-"r": 411
+"r": 415
 },
 {
 "t": "Bad Girls",
@@ -9753,29 +9849,7 @@
 "a": "donna-summer",
 "y": 1979,
 "m": 190.5,
-"r": 412
-},
-{
-"t": "Since I Left You",
-"ar": "The Avalanches",
-"ranks": [
-[
-"Pitchfork 00s",
-10
-],
-[
-"Paste 300",
-228
-],
-[
-"NME 500",
-334
-]
-],
-"y": 2000,
-"a": "the-avalanches",
-"m": 190.67,
-"r": 413
+"r": 416
 },
 {
 "t": "Hejira",
@@ -9793,7 +9867,7 @@
 "a": "joni-mitchell",
 "y": 1976,
 "m": 191.0,
-"r": 414
+"r": 417
 },
 {
 "t": "Merriweather Post Pavilion",
@@ -9815,7 +9889,7 @@
 "a": "animal-collective",
 "y": 2009,
 "m": 192.0,
-"r": 415
+"r": 418
 },
 {
 "t": "Bossanova",
@@ -9833,7 +9907,7 @@
 "a": "pixies",
 "y": 1990,
 "m": 192.0,
-"r": 416
+"r": 419
 },
 {
 "t": "The Who Sell Out",
@@ -9851,7 +9925,7 @@
 "y": 1967,
 "a": "the-who",
 "m": 192.5,
-"r": 417
+"r": 420
 },
 {
 "t": "Confessions",
@@ -9873,7 +9947,7 @@
 "a": "usher",
 "y": 2004,
 "m": 193.0,
-"r": 418
+"r": 421
 },
 {
 "t": "Hot Fuss",
@@ -9895,7 +9969,7 @@
 "a": "the-killers",
 "y": 2004,
 "m": 193.33,
-"r": 419
+"r": 422
 },
 {
 "t": "Amazing Grace",
@@ -9913,7 +9987,7 @@
 "a": "aretha-franklin",
 "y": 1972,
 "m": 194.5,
-"r": 420
+"r": 423
 },
 {
 "t": "Run-D.M.C.",
@@ -9935,7 +10009,7 @@
 "a": "run-d-m-c",
 "y": 1984,
 "m": 194.67,
-"r": 421
+"r": 424
 },
 {
 "t": "Dirty Computer",
@@ -9953,7 +10027,7 @@
 "a": "janelle-monae",
 "y": 2018,
 "m": 195.0,
-"r": 422
+"r": 425
 },
 {
 "t": "Painted Shut",
@@ -9971,7 +10045,7 @@
 "y": 2015,
 "a": "hop-along",
 "m": 196.5,
-"r": 423
+"r": 426
 },
 {
 "t": "Rid of Me",
@@ -9997,7 +10071,7 @@
 "a": "pj-harvey",
 "y": 1993,
 "m": 196.75,
-"r": 424
+"r": 427
 },
 {
 "t": "Smile",
@@ -10019,7 +10093,7 @@
 "y": 2004,
 "a": "brian-wilson",
 "m": 197.0,
-"r": 425
+"r": 428
 },
 {
 "t": "Doggystyle",
@@ -10045,7 +10119,7 @@
 "a": "snoop-dogg",
 "y": 1993,
 "m": 197.25,
-"r": 426
+"r": 429
 },
 {
 "t": "Metallica",
@@ -10071,7 +10145,7 @@
 "a": "metallica",
 "y": 1991,
 "m": 198.0,
-"r": 427
+"r": 430
 },
 {
 "t": "Sour",
@@ -10089,7 +10163,7 @@
 "a": "olivia-rodrigo",
 "y": 2021,
 "m": 198.5,
-"r": 428
+"r": 431
 },
 {
 "t": "The Grey Album",
@@ -10111,7 +10185,7 @@
 "y": 2004,
 "a": "danger-mouse",
 "m": 198.67,
-"r": 429
+"r": 432
 },
 {
 "t": "AmeriKKKa's Most Wanted",
@@ -10133,33 +10207,7 @@
 "a": "ice-cube",
 "y": 1990,
 "m": 198.67,
-"r": 430
-},
-{
-"t": "Black Messiah",
-"ar": "D'Angelo",
-"ranks": [
-[
-"Pitchfork 10s",
-9
-],
-[
-"RS 21e",
-157
-],
-[
-"Paste 300",
-234
-],
-[
-"RS500",
-395
-]
-],
-"a": "d-angelo",
-"y": 2014,
-"m": 198.75,
-"r": 431
+"r": 433
 },
 {
 "t": "Extraordinary Machine",
@@ -10181,7 +10229,7 @@
 "y": 2005,
 "a": "fiona-apple",
 "m": 199.33,
-"r": 432
+"r": 434
 },
 {
 "t": "Live at the Regal",
@@ -10199,7 +10247,7 @@
 "a": "b-b-king",
 "y": 1965,
 "m": 199.5,
-"r": 433
+"r": 435
 },
 {
 "t": "Third",
@@ -10217,7 +10265,7 @@
 "a": "portishead",
 "y": 2008,
 "m": 200.5,
-"r": 434
+"r": 436
 },
 {
 "t": "If You're Reading This It's Too Late",
@@ -10243,7 +10291,7 @@
 "a": "drake",
 "y": 2015,
 "m": 201.0,
-"r": 435
+"r": 437
 },
 {
 "t": "Metal Box",
@@ -10261,7 +10309,7 @@
 "a": "public-image-ltd",
 "y": 1979,
 "m": 201.0,
-"r": 436
+"r": 438
 },
 {
 "t": "Graduation",
@@ -10287,7 +10335,7 @@
 "y": 2007,
 "a": "kanye-west",
 "m": 201.5,
-"r": 437
+"r": 439
 },
 {
 "t": "Daytona",
@@ -10309,7 +10357,7 @@
 "a": "pusha-t",
 "y": 2018,
 "m": 201.67,
-"r": 438
+"r": 440
 },
 {
 "t": "Currents",
@@ -10331,7 +10379,7 @@
 "a": "tame-impala",
 "y": 2015,
 "m": 203.0,
-"r": 439
+"r": 441
 },
 {
 "t": "A Rainbow in Curved Air",
@@ -10349,7 +10397,7 @@
 "a": "terry-riley",
 "y": 1969,
 "m": 203.0,
-"r": 440
+"r": 442
 },
 {
 "t": "Ocean Rain",
@@ -10367,7 +10415,7 @@
 "a": "echo-the-bunnymen",
 "y": 1984,
 "m": 203.5,
-"r": 441
+"r": 443
 },
 {
 "t": "A Rush of Blood to the Head",
@@ -10389,7 +10437,7 @@
 "a": "coldplay",
 "y": 2002,
 "m": 203.67,
-"r": 442
+"r": 444
 },
 {
 "t": "More Songs About Buildings and Food",
@@ -10407,7 +10455,7 @@
 "y": 1978,
 "a": "talking-heads",
 "m": 204.5,
-"r": 443
+"r": 445
 },
 {
 "t": "CrazySexyCool",
@@ -10425,7 +10473,7 @@
 "a": "tlc",
 "y": 1994,
 "m": 204.5,
-"r": 444
+"r": 446
 },
 {
 "t": "The Freewheelin’ Bob Dylan",
@@ -10447,7 +10495,7 @@
 "y": 1963,
 "a": "bob-dylan",
 "m": 205.33,
-"r": 445
+"r": 447
 },
 {
 "t": "For Emma, Forever Ago",
@@ -10477,7 +10525,7 @@
 "a": "bon-iver",
 "y": 2007,
 "m": 205.4,
-"r": 446
+"r": 448
 },
 {
 "t": "The Modern Lovers",
@@ -10499,7 +10547,7 @@
 "a": "the-modern-lovers",
 "y": 1976,
 "m": 205.67,
-"r": 447
+"r": 449
 },
 {
 "t": "Hard Day’s Night",
@@ -10521,7 +10569,7 @@
 "y": 1964,
 "a": "the-beatles",
 "m": 207.33,
-"r": 448
+"r": 450
 },
 {
 "t": "The Cars",
@@ -10539,7 +10587,7 @@
 "a": "the-cars",
 "y": 1978,
 "m": 207.5,
-"r": 449
+"r": 451
 },
 {
 "t": "Dear Science",
@@ -10561,7 +10609,7 @@
 "a": "tv-on-the-radio",
 "y": 2008,
 "m": 208.33,
-"r": 450
+"r": 452
 },
 {
 "t": "Born in the U.S.A.",
@@ -10587,29 +10635,7 @@
 "a": "bruce-springsteen",
 "y": 1984,
 "m": 208.67,
-"r": 451
-},
-{
-"t": "Another Green World",
-"ar": "Brian Eno",
-"ranks": [
-[
-"Pitchfork 70s",
-10
-],
-[
-"Paste 300",
-282
-],
-[
-"RS500",
-338
-]
-],
-"a": "brian-eno",
-"y": 1975,
-"m": 210.0,
-"r": 452
+"r": 453
 },
 {
 "t": "Let’s Dance",
@@ -10627,7 +10653,7 @@
 "y": 1983,
 "a": "david-bowie",
 "m": 211.5,
-"r": 453
+"r": 454
 },
 {
 "t": "Strange Mercy",
@@ -10645,7 +10671,7 @@
 "a": "st-vincent",
 "y": 2011,
 "m": 212.0,
-"r": 454
+"r": 455
 },
 {
 "t": "From Elvis in Memphis",
@@ -10663,7 +10689,7 @@
 "a": "elvis-presley",
 "y": 1969,
 "m": 212.0,
-"r": 455
+"r": 456
 },
 {
 "t": "AM",
@@ -10693,7 +10719,7 @@
 "a": "arctic-monkeys",
 "y": 2013,
 "m": 212.6,
-"r": 456
+"r": 457
 },
 {
 "t": "Live at the Harlem Square Club, 1963",
@@ -10715,7 +10741,29 @@
 "a": "sam-cooke",
 "y": 1985,
 "m": 213.33,
-"r": 457
+"r": 458
+},
+{
+"t": "Crooked Rain, Crooked Rain",
+"ar": "Pavement",
+"ranks": [
+[
+"Pitchfork 90s",
+8
+],
+[
+"NME 500",
+408
+],
+[
+"RS500",
+434
+]
+],
+"a": "pavement",
+"y": 1994,
+"m": 214.5,
+"r": 459
 },
 {
 "t": "Los Angeles",
@@ -10733,7 +10781,7 @@
 "a": "x",
 "y": 1980,
 "m": 215.0,
-"r": 458
+"r": 460
 },
 {
 "t": "White Light/White Heat",
@@ -10755,7 +10803,7 @@
 "a": "the-velvet-underground",
 "y": 1968,
 "m": 216.67,
-"r": 459
+"r": 461
 },
 {
 "t": "Savage Mode",
@@ -10777,7 +10825,7 @@
 "y": 2016,
 "a": "21-savage",
 "m": 217.0,
-"r": 460
+"r": 462
 },
 {
 "t": "Bridge over Troubled Water",
@@ -10803,7 +10851,7 @@
 "a": "simon-garfunkel",
 "y": 1970,
 "m": 218.33,
-"r": 461
+"r": 463
 },
 {
 "t": "Tago Mago",
@@ -10821,7 +10869,7 @@
 "a": "can",
 "y": 1971,
 "m": 219.0,
-"r": 462
+"r": 464
 },
 {
 "t": "Songs of Love and Hate",
@@ -10839,7 +10887,7 @@
 "a": "leonard-cohen",
 "y": 1971,
 "m": 220.0,
-"r": 463
+"r": 465
 },
 {
 "t": "Rocket to Russia",
@@ -10857,7 +10905,7 @@
 "a": "ramones",
 "y": 1977,
 "m": 222.0,
-"r": 464
+"r": 466
 },
 {
 "t": "Mclusky Do Dallas",
@@ -10875,7 +10923,7 @@
 "y": 2002,
 "a": "mclusky",
 "m": 223.5,
-"r": 465
+"r": 467
 },
 {
 "t": "Avalon",
@@ -10893,7 +10941,7 @@
 "a": "roxy-music",
 "y": 1982,
 "m": 223.5,
-"r": 466
+"r": 468
 },
 {
 "t": "Dookie",
@@ -10915,7 +10963,7 @@
 "a": "green-day",
 "y": 1994,
 "m": 225.0,
-"r": 467
+"r": 469
 },
 {
 "t": "All Things Must Pass",
@@ -10933,7 +10981,7 @@
 "y": 1970,
 "a": "george-harrison",
 "m": 225.0,
-"r": 468
+"r": 470
 },
 {
 "t": "Imagine",
@@ -10951,7 +10999,7 @@
 "y": 1971,
 "a": "john-lennon",
 "m": 225.0,
-"r": 469
+"r": 471
 },
 {
 "t": "The Tired Sounds of Stars of the Lid",
@@ -10969,7 +11017,7 @@
 "a": "stars-of-the-lid",
 "y": 2001,
 "m": 225.5,
-"r": 470
+"r": 472
 },
 {
 "t": "Déjà Vu",
@@ -10987,7 +11035,7 @@
 "a": "crosby-stills-nash-young",
 "y": 1970,
 "m": 226.5,
-"r": 471
+"r": 473
 },
 {
 "t": "The Kinks Are the Village Green Preservation Society",
@@ -11009,7 +11057,7 @@
 "a": "the-kinks",
 "y": 1968,
 "m": 227.0,
-"r": 472
+"r": 474
 },
 {
 "t": "Rock Bottom",
@@ -11027,7 +11075,7 @@
 "a": "robert-wyatt",
 "y": 1974,
 "m": 228.0,
-"r": 473
+"r": 475
 },
 {
 "t": "Townes Van Zandt",
@@ -11045,7 +11093,7 @@
 "a": "townes-van-zandt",
 "y": 1969,
 "m": 228.0,
-"r": 474
+"r": 476
 },
 {
 "t": "Hail to the Thief",
@@ -11063,7 +11111,7 @@
 "y": 2003,
 "a": "radiohead",
 "m": 228.5,
-"r": 475
+"r": 477
 },
 {
 "t": "Southeastern",
@@ -11085,7 +11133,7 @@
 "a": "jason-isbell",
 "y": 2013,
 "m": 230.33,
-"r": 476
+"r": 478
 },
 {
 "t": "Rust Never Sleeps",
@@ -11103,7 +11151,7 @@
 "a": "neil-young",
 "y": 1979,
 "m": 230.5,
-"r": 477
+"r": 479
 },
 {
 "t": "Astroworld",
@@ -11125,7 +11173,7 @@
 "a": "travis-scott",
 "y": 2018,
 "m": 230.67,
-"r": 478
+"r": 480
 },
 {
 "t": "Mezzanine",
@@ -11147,7 +11195,7 @@
 "a": "massive-attack",
 "y": 1998,
 "m": 231.0,
-"r": 479
+"r": 481
 },
 {
 "t": "Ray of Light",
@@ -11165,7 +11213,7 @@
 "a": "madonna",
 "y": 1998,
 "m": 231.5,
-"r": 480
+"r": 482
 },
 {
 "t": "Chairs Missing",
@@ -11187,33 +11235,7 @@
 "a": "wire",
 "y": 1978,
 "m": 232.67,
-"r": 481
-},
-{
-"t": "Endtroducing.....",
-"ar": "DJ Shadow",
-"ranks": [
-[
-"Pitchfork 90s",
-7
-],
-[
-"RS Hip-hop",
-92
-],
-[
-"RS500",
-329
-],
-[
-"NME 500",
-412
-]
-],
-"a": "dj-shadow",
-"y": 1996,
-"m": 233.0,
-"r": 482
+"r": 483
 },
 {
 "t": "Cosmo's Factory",
@@ -11231,7 +11253,7 @@
 "a": "creedence-clearwater-revival",
 "y": 1970,
 "m": 233.5,
-"r": 483
+"r": 484
 },
 {
 "t": "Sandinista!",
@@ -11249,7 +11271,7 @@
 "a": "the-clash",
 "y": 1980,
 "m": 233.5,
-"r": 484
+"r": 485
 },
 {
 "t": "Germfree Adolescents",
@@ -11271,7 +11293,7 @@
 "a": "x-ray-spex",
 "y": 1978,
 "m": 233.67,
-"r": 485
+"r": 486
 },
 {
 "t": "Rated R",
@@ -11293,7 +11315,7 @@
 "a": "queens-of-the-stone-age",
 "y": 2000,
 "m": 234.0,
-"r": 486
+"r": 487
 },
 {
 "t": "Imperial Bedroom",
@@ -11311,7 +11333,7 @@
 "a": "elvis-costello",
 "y": 1982,
 "m": 235.5,
-"r": 487
+"r": 488
 },
 {
 "t": "Presenting the Fabulous Ronettes Featuring Veronica",
@@ -11333,7 +11355,7 @@
 "a": "the-ronettes",
 "y": 1964,
 "m": 236.0,
-"r": 488
+"r": 489
 },
 {
 "t": "Bizarre Ride II the Pharcyde",
@@ -11355,7 +11377,7 @@
 "a": "the-pharcyde",
 "y": 1992,
 "m": 236.0,
-"r": 489
+"r": 490
 },
 {
 "t": "Raw Like Sushi",
@@ -11373,7 +11395,7 @@
 "a": "neneh-cherry",
 "y": 1989,
 "m": 236.0,
-"r": 490
+"r": 491
 },
 {
 "t": "Pink Flag",
@@ -11395,7 +11417,7 @@
 "a": "wire",
 "y": 1977,
 "m": 236.67,
-"r": 491
+"r": 492
 },
 {
 "t": "Call Me",
@@ -11413,7 +11435,7 @@
 "a": "al-green",
 "y": 1973,
 "m": 237.0,
-"r": 492
+"r": 493
 },
 {
 "t": "The Black Parade",
@@ -11431,7 +11453,7 @@
 "a": "my-chemical-romance",
 "y": 2006,
 "m": 237.0,
-"r": 493
+"r": 494
 },
 {
 "t": "Scott 4",
@@ -11449,7 +11471,7 @@
 "a": "scott-walker",
 "y": 1969,
 "m": 237.5,
-"r": 494
+"r": 495
 },
 {
 "t": "Aha Shake Heartbreak",
@@ -11467,7 +11489,7 @@
 "a": "kings-of-leon",
 "y": 2004,
 "m": 238.5,
-"r": 495
+"r": 496
 },
 {
 "t": "Tommy",
@@ -11485,7 +11507,7 @@
 "a": "the-who",
 "y": 1969,
 "m": 239.0,
-"r": 496
+"r": 497
 },
 {
 "t": "Ace of Spades",
@@ -11503,7 +11525,7 @@
 "a": "motorhead",
 "y": 1980,
 "m": 239.5,
-"r": 497
+"r": 498
 },
 {
 "t": "This Nation's Saving Grace",
@@ -11521,7 +11543,7 @@
 "a": "the-fall",
 "y": 1985,
 "m": 239.5,
-"r": 498
+"r": 499
 },
 {
 "t": "Expensive Shit",
@@ -11539,7 +11561,7 @@
 "a": "fela-kuti",
 "y": 1975,
 "m": 240.0,
-"r": 499
+"r": 500
 },
 {
 "t": "Paul Simon",
@@ -11557,7 +11579,7 @@
 "a": "paul-simon",
 "y": 1972,
 "m": 241.0,
-"r": 500
+"r": 501
 },
 {
 "t": "Every Picture Tells a Story",
@@ -11575,7 +11597,7 @@
 "y": 1971,
 "a": "rod-stewart",
 "m": 241.0,
-"r": 501
+"r": 502
 },
 {
 "t": "Wildflowers",
@@ -11593,7 +11615,7 @@
 "a": "tom-petty-and-the-heartbreakers",
 "y": 1994,
 "m": 241.0,
-"r": 502
+"r": 503
 },
 {
 "t": "Sweetheart of the Rodeo",
@@ -11619,7 +11641,7 @@
 "a": "the-byrds",
 "y": 1968,
 "m": 242.25,
-"r": 503
+"r": 504
 },
 {
 "t": "Going to a Go-Go",
@@ -11637,7 +11659,7 @@
 "a": "smokey-robinson-the-miracles",
 "y": 1965,
 "m": 242.5,
-"r": 504
+"r": 505
 },
 {
 "t": "Kick Out the Jams",
@@ -11659,7 +11681,7 @@
 "a": "mc5",
 "y": 1969,
 "m": 243.33,
-"r": 505
+"r": 506
 },
 {
 "t": "Oracular Spectacular",
@@ -11677,7 +11699,7 @@
 "a": "mgmt",
 "y": 2007,
 "m": 244.5,
-"r": 506
+"r": 507
 },
 {
 "t": "New Day Rising",
@@ -11695,7 +11717,7 @@
 "a": "husker-du",
 "y": 1985,
 "m": 245.5,
-"r": 507
+"r": 508
 },
 {
 "t": "20 Jazz Funk Greats",
@@ -11713,7 +11735,7 @@
 "a": "throbbing-gristle",
 "y": 1979,
 "m": 246.0,
-"r": 508
+"r": 509
 },
 {
 "t": "Tha Carter II",
@@ -11735,7 +11757,7 @@
 "a": "lil-wayne",
 "y": 2005,
 "m": 248.67,
-"r": 509
+"r": 510
 },
 {
 "t": "Duck Rock",
@@ -11753,7 +11775,7 @@
 "y": 1983,
 "a": "malcolm-mclaren",
 "m": 249.0,
-"r": 510
+"r": 511
 },
 {
 "t": "Ten",
@@ -11771,7 +11793,7 @@
 "a": "pearl-jam",
 "y": 1991,
 "m": 249.5,
-"r": 511
+"r": 512
 },
 {
 "t": "Hot Buttered Soul",
@@ -11793,7 +11815,7 @@
 "a": "isaac-hayes",
 "y": 1969,
 "m": 250.0,
-"r": 512
+"r": 513
 },
 {
 "t": "Dirty Mind",
@@ -11815,7 +11837,7 @@
 "y": 1980,
 "a": "prince",
 "m": 250.67,
-"r": 513
+"r": 514
 },
 {
 "t": "Here Come the Warm Jets",
@@ -11837,7 +11859,7 @@
 "y": 1974,
 "a": "brian-eno",
 "m": 253.0,
-"r": 514
+"r": 515
 },
 {
 "t": "The Stooges",
@@ -11855,7 +11877,7 @@
 "a": "the-stooges",
 "y": 1969,
 "m": 254.0,
-"r": 515
+"r": 516
 },
 {
 "t": "Goo",
@@ -11873,7 +11895,7 @@
 "a": "sonic-youth",
 "y": 1990,
 "m": 254.0,
-"r": 516
+"r": 517
 },
 {
 "t": "Lucinda Williams",
@@ -11891,7 +11913,7 @@
 "a": "lucinda-williams",
 "y": 1988,
 "m": 255.0,
-"r": 517
+"r": 518
 },
 {
 "t": "Nancy And Lee",
@@ -11909,7 +11931,7 @@
 "y": 1968,
 "a": "nancy-sinatra",
 "m": 256.0,
-"r": 518
+"r": 519
 },
 {
 "t": "Ege Bamyasi",
@@ -11931,7 +11953,7 @@
 "a": "can",
 "y": 1972,
 "m": 256.67,
-"r": 519
+"r": 520
 },
 {
 "t": "The Slim Shady LP",
@@ -11953,7 +11975,7 @@
 "a": "eminem",
 "y": 1999,
 "m": 256.67,
-"r": 520
+"r": 521
 },
 {
 "t": "Chutes Too Narrow",
@@ -11971,7 +11993,7 @@
 "a": "the-shins",
 "y": 2003,
 "m": 257.0,
-"r": 521
+"r": 522
 },
 {
 "t": "Suicide",
@@ -11993,7 +12015,7 @@
 "a": "suicide",
 "y": 1977,
 "m": 257.67,
-"r": 522
+"r": 523
 },
 {
 "t": "I Can Hear the Heart Beating as One",
@@ -12015,7 +12037,7 @@
 "a": "yo-la-tengo",
 "y": 1997,
 "m": 258.0,
-"r": 523
+"r": 524
 },
 {
 "t": "Barrio fino",
@@ -12033,7 +12055,7 @@
 "a": "daddy-yankee",
 "y": 2004,
 "m": 259.0,
-"r": 524
+"r": 525
 },
 {
 "t": "Gris-Gris",
@@ -12051,7 +12073,7 @@
 "a": "dr-john",
 "y": 1968,
 "m": 259.0,
-"r": 525
+"r": 526
 },
 {
 "t": "Blackout",
@@ -12069,7 +12091,7 @@
 "a": "britney-spears",
 "y": 2007,
 "m": 260.5,
-"r": 526
+"r": 527
 },
 {
 "t": "Odelay",
@@ -12095,7 +12117,7 @@
 "a": "beck",
 "y": 1996,
 "m": 260.75,
-"r": 527
+"r": 528
 },
 {
 "t": "I'm Your Man",
@@ -12113,7 +12135,7 @@
 "a": "leonard-cohen",
 "y": 1988,
 "m": 261.0,
-"r": 528
+"r": 529
 },
 {
 "t": "Beauty and the Beat",
@@ -12131,7 +12153,7 @@
 "a": "the-go-go-s",
 "y": 1981,
 "m": 261.5,
-"r": 529
+"r": 530
 },
 {
 "t": "Coat of Many Colors",
@@ -12149,7 +12171,7 @@
 "a": "dolly-parton",
 "y": 1971,
 "m": 262.0,
-"r": 530
+"r": 531
 },
 {
 "t": "MTV Unplugged in New York",
@@ -12167,7 +12189,7 @@
 "a": "nirvana",
 "y": 1994,
 "m": 262.5,
-"r": 531
+"r": 532
 },
 {
 "t": "Journey in Satchidananda",
@@ -12185,7 +12207,7 @@
 "a": "alice-coltrane",
 "y": 1971,
 "m": 263.0,
-"r": 532
+"r": 533
 },
 {
 "t": "The Warning",
@@ -12203,7 +12225,7 @@
 "y": 2006,
 "a": "hot-chip",
 "m": 263.5,
-"r": 533
+"r": 534
 },
 {
 "t": "Smoke Ring for My Halo",
@@ -12225,7 +12247,7 @@
 "y": 2011,
 "a": "kurt-vile",
 "m": 263.67,
-"r": 534
+"r": 535
 },
 {
 "t": "Pretty Hate Machine",
@@ -12243,7 +12265,7 @@
 "a": "nine-inch-nails",
 "y": 1989,
 "m": 264.5,
-"r": 535
+"r": 536
 },
 {
 "t": "Demon Days",
@@ -12261,7 +12283,7 @@
 "y": 2005,
 "a": "gorillaz",
 "m": 265.0,
-"r": 536
+"r": 537
 },
 {
 "t": "The Emancipation of Mimi",
@@ -12279,7 +12301,7 @@
 "a": "mariah-carey",
 "y": 2005,
 "m": 265.0,
-"r": 537
+"r": 538
 },
 {
 "t": "Third/Sister Lovers",
@@ -12301,7 +12323,7 @@
 "a": "big-star",
 "y": 1978,
 "m": 267.33,
-"r": 538
+"r": 539
 },
 {
 "t": "Reach Out",
@@ -12319,7 +12341,7 @@
 "a": "four-tops",
 "y": 1967,
 "m": 268.0,
-"r": 539
+"r": 540
 },
 {
 "t": "Silent Alarm",
@@ -12337,7 +12359,7 @@
 "a": "bloc-party",
 "y": 2005,
 "m": 268.0,
-"r": 540
+"r": 541
 },
 {
 "t": "Cut",
@@ -12355,7 +12377,7 @@
 "a": "the-slits",
 "y": 1979,
 "m": 269.0,
-"r": 541
+"r": 542
 },
 {
 "t": "Chief",
@@ -12373,7 +12395,7 @@
 "y": 2011,
 "a": "eric-church",
 "m": 270.0,
-"r": 542
+"r": 543
 },
 {
 "t": "Mirrored",
@@ -12391,7 +12413,7 @@
 "a": "battles",
 "y": 2007,
 "m": 270.5,
-"r": 543
+"r": 544
 },
 {
 "t": "Pod",
@@ -12409,7 +12431,7 @@
 "a": "the-breeders",
 "y": 1990,
 "m": 272.0,
-"r": 544
+"r": 545
 },
 {
 "t": "X 100pre",
@@ -12427,7 +12449,7 @@
 "a": "bad-bunny",
 "y": 2018,
 "m": 273.0,
-"r": 545
+"r": 546
 },
 {
 "t": "Rapture",
@@ -12445,7 +12467,7 @@
 "a": "anita-baker",
 "y": 1986,
 "m": 276.5,
-"r": 546
+"r": 547
 },
 {
 "t": "Lady in Satin",
@@ -12467,7 +12489,7 @@
 "a": "billie-holiday",
 "y": 1958,
 "m": 277.0,
-"r": 547
+"r": 548
 },
 {
 "t": "Ram",
@@ -12485,7 +12507,7 @@
 "y": 1971,
 "a": "paul-mccartney",
 "m": 277.5,
-"r": 548
+"r": 549
 },
 {
 "t": "High Violet",
@@ -12507,7 +12529,7 @@
 "a": "the-national",
 "y": 2010,
 "m": 277.67,
-"r": 549
+"r": 550
 },
 {
 "t": "Everybody Knows This Is Nowhere",
@@ -12529,7 +12551,7 @@
 "y": 1969,
 "a": "neil-young",
 "m": 279.0,
-"r": 550
+"r": 551
 },
 {
 "t": "Harry's House",
@@ -12547,7 +12569,7 @@
 "a": "harry-styles",
 "y": 2022,
 "m": 279.0,
-"r": 551
+"r": 552
 },
 {
 "t": "Bleach",
@@ -12565,7 +12587,7 @@
 "y": 1989,
 "a": "nirvana",
 "m": 279.0,
-"r": 552
+"r": 553
 },
 {
 "t": "The Idiot",
@@ -12583,7 +12605,7 @@
 "y": 1977,
 "a": "iggy-pop",
 "m": 281.5,
-"r": 553
+"r": 554
 },
 {
 "t": "Born This Way",
@@ -12601,7 +12623,7 @@
 "a": "lady-gaga",
 "y": 2011,
 "m": 283.0,
-"r": 554
+"r": 555
 },
 {
 "t": "Steve McQueen",
@@ -12619,28 +12641,6 @@
 "a": "prefab-sprout",
 "y": 1985,
 "m": 283.0,
-"r": 555
-},
-{
-"t": "Crooked Rain, Crooked Rain",
-"ar": "Pavement",
-"ranks": [
-[
-"Pitchfork 90s",
-8
-],
-[
-"NME 500",
-408
-],
-[
-"RS500",
-434
-]
-],
-"a": "pavement",
-"y": 1994,
-"m": 283.33,
 "r": 556
 },
 {
@@ -47298,10 +47298,6 @@
 "c": [
 "Pitchfork 80s #57"
 ]
-},
-{
-"t": "Today",
-"y": 1988
 }
 ],
 "subs": [
@@ -47359,14 +47355,6 @@
 "country": "GB",
 "g": "fx",
 "albums": [
-{
-"t": "It'll End in Tears",
-"y": 1984
-},
-{
-"t": "Filigree & Shadow",
-"y": 1986
-},
 {
 "t": "Blood",
 "y": 1991,
@@ -47763,12 +47751,6 @@
 "y": 1990,
 "v": 1,
 "mb": "4508a0d1-7e8e-3cf2-8b74-ec943066dc05"
-},
-{
-"t": "The White Birch",
-"y": 1994,
-"v": 1,
-"mb": "c17656e4-73dd-3a8b-a415-f092386791eb"
 }
 ],
 "subs": [
@@ -47883,12 +47865,6 @@
 {
 "t": "WhatFunMusicWas",
 "y": 1994
-},
-{
-"t": "Transaction de novo",
-"y": 1998,
-"v": 1,
-"mb": "e9a34f1b-2434-3d6e-a73d-a16e7ebf983f"
 }
 ],
 "subs": [
@@ -48803,12 +48779,6 @@
 "Paste 300 #172",
 "RS500 #376"
 ]
-},
-{
-"t": "On Avery Island",
-"y": 1996,
-"v": 1,
-"mb": "32fc6059-148d-3bd6-991f-70c47653fb8c"
 }
 ],
 "subs": [
@@ -50348,10 +50318,6 @@
 "c": [
 "RS 21e #69"
 ]
-},
-{
-"t": "Stranger in the Alps",
-"y": 2017
 }
 ],
 "subs": [
@@ -50416,11 +50382,6 @@
 "c": [
 "RS 21e #181"
 ]
-},
-{
-"t": "boygenius",
-"y": 2018,
-"k": "EP"
 }
 ],
 "subs": [
@@ -50485,10 +50446,6 @@
 {
 "t": "Soft Sounds from Another Planet",
 "y": 2017
-},
-{
-"t": "Psychopomp",
-"y": 2016
 }
 ],
 "subs": [
@@ -50552,10 +50509,6 @@
 "c": [
 "Pitchfork 10s #122"
 ]
-},
-{
-"t": "Valentine",
-"y": 2021
 }
 ],
 "subs": [
@@ -52653,12 +52606,6 @@
 "y": 1997,
 "v": 1,
 "mb": "3ff93a02-eec5-3624-b1fe-7b33a0795cbb"
-},
-{
-"t": "EndSerenading",
-"y": 1998,
-"v": 1,
-"mb": "12409dbf-56d8-3900-89f6-b678737bc0b4"
 }
 ],
 "subs": [
@@ -53165,10 +53112,6 @@
 "country": "US",
 "g": "",
 "albums": [
-{
-"t": "Worship and Tribute",
-"y": 2002
-},
 {
 "t": "Everything You Wanted To Know About Silence",
 "y": 2000,
@@ -284983,10 +284926,10 @@
 "artists": 4314,
 "subgenres": 457,
 "families": 21,
-"albums": 7174,
+"albums": 7162,
 "women": 1250,
 "countries": 184,
 "mb": 4203,
-"verifiedAlbums": 2337
+"verifiedAlbums": 2333
 }
 }
