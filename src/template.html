@@ -116,7 +116,8 @@ ul.inl li,.ms .sel span{padding:var(--s-1) var(--s-3);font-size:var(--t-ui);line
 .tag.c{border-color:transparent;background:var(--goldbg);color:var(--gold);font-weight:500}
 .ls{margin-left:var(--s-2);white-space:nowrap}
 .ls a{margin-right:var(--s-1)}
-.ls button{font-family:inherit;cursor:pointer}
+.ls button{font-family:inherit;cursor:pointer;vertical-align:bottom}
+.ls button svg{display:block;width:calc(var(--t-xs) * var(--lh-body));height:calc(var(--t-xs) * var(--lh-body));padding:var(--s-0)}
 .offscreen{position:fixed;top:0;left:0;opacity:0;pointer-events:none}
 .ls a:hover,.ls button:hover{border-color:var(--fg);background:var(--fg);color:var(--bg);text-decoration:none}
 .ls button.ok{border-color:var(--fg);color:var(--fg)}
@@ -468,9 +469,13 @@ const fmtPop = n => n >= 1000 ? (n / 1000).toFixed(n >= 10000 ? 0 : 1).replace('
 const star = x => x && x.c ? ` <span class="star" title="${esc(x.c.join(' · '))}">★</span>` : '';
 const albumTxt = x => x ? `<i>${esc(x.t)}</i> (${x.y || '?'})${x.k ? `<span class="tag">${esc(LANG === 'en' ? ({ compil: 'compilation', BO: 'soundtrack' })[x.k] || x.k : x.k)}</span>` : ''}${star(x)}` : '';
 // liens de recherche (pas de lecture ni d'identifiant de plateforme : la recherche est pré-remplie avec artiste + album)
+// icônes du bouton « Copier » : deux feuilles superposées ; coche après copie ; croix en cas d'échec
+const ICO_SVG = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+const ICO_COPY = ICO_SVG('<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/>');
+const ICO_OK = ICO_SVG('<path d="M5 12.5 10 17.5 19 7"/>'), ICO_FAIL = ICO_SVG('<path d="M6 6l12 12M18 6 6 18"/>');
 const listen = (a, x) => { if (!a || !x) return '';
   const q = encodeURIComponent(a.name.replace(/\s*\([^)]*\)$/, '') + ' ' + x.t.replace(/\s*\[[^\]]*\]/g, ''));
-  return `<span class="ls"><a href="https://open.spotify.com/search/${q}" target="_blank" rel="noopener" title="${T('Chercher sur', 'Search on')} Spotify">Spotify</a><a href="https://listen.tidal.com/search?q=${q}" target="_blank" rel="noopener" title="${T('Chercher sur', 'Search on')} Tidal">Tidal</a><button type="button" data-copy="${esc(decodeURIComponent(q))}" title="${T('Copier l’artiste et l’album pour chercher ailleurs', 'Copy artist and album to search elsewhere')}">${T('Copier', 'Copy')}</button></span>`; };
+  return `<span class="ls"><a href="https://open.spotify.com/search/${q}" target="_blank" rel="noopener" title="${T('Chercher sur', 'Search on')} Spotify">Spotify</a><a href="https://listen.tidal.com/search?q=${q}" target="_blank" rel="noopener" title="${T('Chercher sur', 'Search on')} Tidal">Tidal</a><button type="button" data-copy="${esc(decodeURIComponent(q))}" title="${T('Copier l’artiste et l’album pour chercher ailleurs', 'Copy artist and album to search elsewhere')}" aria-label="${T('Copier l’artiste et l’album', 'Copy artist and album')}">${ICO_COPY}</button></span>`; };
 // bouton « Copier » : presse-papiers (avec repli execCommand si l'API est bloquée, par exemple dans un iframe)
 async function copyText(t) {
   try { await navigator.clipboard.writeText(t); return true; } catch (e) {}
@@ -478,8 +483,9 @@ async function copyText(t) {
   document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (e) {} ta.remove(); return ok;
 }
 document.addEventListener('click', async e => { const b = e.target.closest('.ls button[data-copy]'); if (!b) return;
-  const ok = await copyText(b.dataset.copy); b.textContent = ok ? T('Copié ✓', 'Copied ✓') : T('Échec', 'Failed'); b.classList.toggle('ok', ok);
-  clearTimeout(b._t); b._t = setTimeout(() => { b.textContent = T('Copier', 'Copy'); b.classList.remove('ok'); }, 1500); });
+  const ok = await copyText(b.dataset.copy); b.innerHTML = ok ? ICO_OK : ICO_FAIL; b.classList.toggle('ok', ok);
+  b.title = ok ? T('Copié', 'Copied') : T('Copie impossible', 'Copy failed');
+  clearTimeout(b._t); b._t = setTimeout(() => { b.innerHTML = ICO_COPY; b.classList.remove('ok'); b.title = T('Copier l’artiste et l’album pour chercher ailleurs', 'Copy artist and album to search elsewhere'); }, 1500); });
 // badge de classement : « RS 21e #3 » -> « Rolling Stone XXIe #3 », nom complet au survol
 const ctag = c => { const m = c.match(/^(.*) #(\d+)$/), l = m && DB.charts.lists.find(x => x.id === m[1]);
   return `<span class="tag c" title="${esc(l ? l.name : c)}">${esc(l ? l.short + ' #' + m[2] : c)}</span>`; };
