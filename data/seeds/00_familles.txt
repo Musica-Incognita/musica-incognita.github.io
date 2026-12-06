@@ -27,10 +27,10 @@
 # Syntaxe : « # MOVE identifiant -> Nom exact de la famille », suivi au besoin de « | après identifiant » pour choisir sa place
 # (sinon : en fin de famille).
 # MOVE post-punk-revival -> Punk | après post-punk
-# MOVE noise-rock -> Punk
-# MOVE stoner-rock-desert-rock -> Metal
-# MOVE breakcore -> Drum & bass
-# MOVE drill-n-bass -> Drum & bass
-# MOVE footwork-juke -> Bass music
-# MOVE bass-music-globale -> Bass music
-# MOVE future-bass -> Bass music
+# MOVE noise-rock -> Punk | après no-wave
+# MOVE stoner-rock-desert-rock -> Metal | après doom-metal
+# MOVE drill-n-bass -> Drum & bass | après techstep
+# MOVE breakcore -> Drum & bass | après drill-n-bass
+# MOVE future-bass -> Bass music | après brostep-dubstep-americain
+# MOVE footwork-juke -> Bass music | après uk-funky-bassline
+# MOVE bass-music-globale -> Bass music | après footwork-juke

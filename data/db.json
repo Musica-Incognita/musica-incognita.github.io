@@ -15383,6 +15383,7 @@
 "crust-d-beat",
 "horror-punk-deathrock",
 "no-wave",
+"noise-rock",
 "folk-punk-punk-celtique",
 "garage-punk",
 "powerviolence",
@@ -15393,8 +15394,7 @@
 "melodic-hardcore",
 "cowpunk",
 "queercore",
-"synth-punk",
-"noise-rock"
+"synth-punk"
 ]
 },
 {
@@ -15407,6 +15407,7 @@
 "black-metal",
 "blackgaze-post-black-metal",
 "doom-metal",
+"stoner-rock-desert-rock",
 "sludge-metal",
 "post-metal",
 "metalcore-mathcore",
@@ -15438,8 +15439,7 @@
 "metal-bresilien",
 "dungeon-synth",
 "black-metal-melodique",
-"black-metal-paien",
-"stoner-rock-desert-rock"
+"black-metal-paien"
 ]
 },
 {
@@ -15501,12 +15501,12 @@
 "jungle",
 "atmospheric-intelligent-d-b",
 "techstep",
+"drill-n-bass",
+"breakcore",
 "neurofunk",
 "liquid-funk",
 "jump-up",
-"halftime-d-b-minimale",
-"breakcore",
-"drill-n-bass"
+"halftime-d-b-minimale"
 ]
 },
 {
@@ -15517,11 +15517,11 @@
 "grime",
 "dubstep",
 "brostep-dubstep-americain",
+"future-bass",
 "post-dubstep-future-garage",
 "uk-funky-bassline",
 "footwork-juke",
-"bass-music-globale",
-"future-bass"
+"bass-music-globale"
 ]
 },
 {
