@@ -197,6 +197,18 @@ amapiano-musiques-sud-africaines-actuelles musiques-sud-africaines-mbaqanga-jazz
 musique-senegalaise-mbalax-co rumba-congolaise-soukous blues-touareg-desert musiques-ethiopiennes-ethio-jazz
 rai-musiques-maghrebines tarab-musique-arabe-classique pop-psyche-anatolienne-et-iranienne musique-filmi-indienne
 musique-classique-indienne-qawwali drone-ambient-experimental musique-bruitiste-noise-power-electronics
+musiques-grecques-rebetiko-laiko-entekhno folk-nordique-joik klezmer-musiques-juives-d-europe
+musiques-bretonnes-regionales-de-france rock-russe-sovietique movida-chanson-espagnole rap-belge rap-quebecois
+rap-d-afrique-francophone rap-allemand rap-italien rap-japonais-coreen rap-espagnol-latino uk-hip-hop-road-rap horrorcore
+bay-area-mob-music-hyphy anarcho-punk crust-d-beat horror-punk-deathrock no-wave garage-punk powerviolence punk-japonais
+psychobilly black-metal-symphonique metal-bresilien dungeon-synth witch-house lo-fi-house-outsider-house
+balearic-cosmic-disco northern-soul go-go jazz-japonais jazz-polonais jazz-bresilien aacm-jazz-d-avant-garde
+piedmont-blues swamp-blues boogie-woogie-piano-blues jump-blues western-swing old-time-musiques-des-appalaches neofolk
+cajun-zydeco texas-country-red-dirt mento dub-poetry mizik-rasin-musiques-haitiennes forro-baiao-mangue-beat
+axe-samba-reggae choro sertanejo musiques-andines-afro-peruviennes tejano-tex-mex kwaito-gqom-afro-house chimurenga-jit
+zamrock-afro-rock-70s musique-israelienne enka-musiques-traditionnelles-japonaises glitch-microsound
+exotica-space-age-pop musique-contemporaine-avant-garde fado chanson-italienne-cantautori-canzone neue-deutsche-welle
+rock-chanson-allemands
 """.split())
 
 
