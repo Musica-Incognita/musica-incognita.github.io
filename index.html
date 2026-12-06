@@ -457,7 +457,7 @@ const sexTitle = a => { const k = sexOf(a), g = isGroup(a);
 const ICO = (() => { const F = (x, c) => `<g stroke="${c}"><circle cx="${x + 6}" cy="6" r="4"/><path d="M${x + 6} 10v5.2M${x + 3.4} 12.7h5.2"/></g>`,
     M = (x, c) => `<g stroke="${c}"><circle cx="${x + 5.5}" cy="10" r="4"/><path d="M${x + 8.4} 7.1l4.6-4.6M${x + 9} 2.5h4v4"/></g>`,
     svg = (w, b) => `<svg viewBox="0 0 ${w} 16" width="${w / 16}em" height="1em" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${b}</svg>`;
-  return { f: svg(12, F(0, 'var(--f-f)')), m: svg(14, M(0, 'var(--f-m)')), x: svg(24, F(0, 'var(--f-f)') + M(9.5, 'var(--f-m)')),
+  return { f: svg(12, F(0, 'var(--f-f)')), m: svg(14, M(0, 'var(--f-m)')), x: svg(29, F(0, 'var(--f-f)') + M(14.5, 'var(--f-m)')),
     n: svg(12, `<g stroke="var(--f-n)"><circle cx="6" cy="6" r="4"/><path d="M6 10v5.2"/></g>`) }; })();
 const sexSym = a => `<span class="sx s-${sexOf(a)}" title="${sexTitle(a)}">${ICO[sexOf(a)]}</span>`;
 const femMark = a => ' ' + sexSym(a);
