@@ -15308,54 +15308,54 @@
 "name": "Rock",
 "subs": [
 "rock-n-roll",
+"surf-rock",
 "british-invasion",
 "garage-rock-60s",
 "rock-psychedelique",
+"acid-rock-raga-rock",
+"jam-bands",
+"roots-rock",
+"southern-rock",
 "hard-rock",
 "glam-rock",
+"art-rock",
 "classic-rock-americain",
+"heartland-rock",
+"pub-rock",
+"funk-rock",
+"jazz-rock",
 "rock-progressif",
 "canterbury-scene",
 "rock-progressif-italien",
 "zeuhl-prog-francais",
 "krautrock",
+"space-rock",
 "rock-experimental-avant-rock",
 "power-pop",
+"new-wave",
+"rock-de-stade-80s-2000s",
+"piano-rock",
+"rock-celtique",
 "rock-alternatif-americain-80s",
+"jangle-pop-indie-pop",
+"noise-pop",
+"shoegaze",
+"dream-pop",
+"madchester-baggy",
 "rock-alternatif-90s",
 "auteures-compositrices-rock-90s",
 "grunge",
+"post-grunge",
+"rock-industriel",
 "britpop",
-"madchester-baggy",
-"jangle-pop-indie-pop",
-"shoegaze",
-"dream-pop",
 "slowcore-sadcore",
 "lo-fi-indie-rock-90s",
-"indie-rock-2000s",
-"indie-rock-contemporain",
-"neo-psychedelisme",
 "post-rock",
 "math-rock",
-"new-wave",
-"rock-de-stade-80s-2000s",
-"surf-rock",
-"southern-rock",
-"heartland-rock",
-"space-rock",
+"neo-psychedelisme",
 "revival-garage-rock-2000s",
-"jam-bands",
-"pub-rock",
-"roots-rock",
-"funk-rock",
-"jazz-rock",
-"acid-rock-raga-rock",
-"rock-industriel",
-"post-grunge",
-"noise-pop",
-"rock-celtique",
-"piano-rock",
-"art-rock"
+"indie-rock-2000s",
+"indie-rock-contemporain"
 ]
 },
 {
@@ -15364,37 +15364,37 @@
 "subs": [
 "proto-punk",
 "punk-rock",
-"hardcore-punk",
-"punk-californien-skate-punk",
-"pop-punk-emo-pop",
+"garage-punk",
+"oi-street-punk",
+"anarcho-punk",
 "2-tone-ska-revival",
 "ska-punk",
+"hardcore-punk",
+"hardcore-new-yorkais-youth-crew",
+"crust-d-beat",
+"powerviolence",
+"punk-japonais",
+"punk-californien-skate-punk",
+"melodic-hardcore",
+"pop-punk-emo-pop",
+"folk-punk-punk-celtique",
+"cowpunk",
+"psychobilly",
+"horror-punk-deathrock",
+"queercore",
+"riot-grrrl",
 "post-punk",
 "post-punk-revival",
 "post-punk-contemporain",
-"rock-gothique",
-"coldwave-darkwave",
-"riot-grrrl",
-"emo-midwest-90s",
-"post-hardcore",
-"dance-punk-disco-punk",
-"oi-street-punk",
-"anarcho-punk",
-"crust-d-beat",
-"horror-punk-deathrock",
 "no-wave",
 "noise-rock",
-"folk-punk-punk-celtique",
-"garage-punk",
-"powerviolence",
-"punk-japonais",
-"psychobilly",
-"screamo-skramz",
-"hardcore-new-yorkais-youth-crew",
-"melodic-hardcore",
-"cowpunk",
-"queercore",
-"synth-punk"
+"synth-punk",
+"rock-gothique",
+"coldwave-darkwave",
+"dance-punk-disco-punk",
+"post-hardcore",
+"emo-midwest-90s",
+"screamo-skramz"
 ]
 },
 {
@@ -15402,44 +15402,44 @@
 "name": "Metal",
 "subs": [
 "heavy-metal-nwobhm",
-"thrash-metal",
-"death-metal",
-"black-metal",
-"blackgaze-post-black-metal",
-"doom-metal",
-"stoner-rock-desert-rock",
-"sludge-metal",
-"post-metal",
-"metalcore-mathcore",
-"nu-metal-rap-metal",
-"metal-industriel",
-"power-metal",
-"metal-symphonique-gothique",
-"metal-progressif-djent",
-"grindcore",
-"death-metal-melodique",
-"glam-metal",
-"viking-folk-metal",
 "heavy-metal-epique-speed-metal",
+"glam-metal",
+"power-metal",
+"thrash-metal",
 "crossover-thrash",
+"metal-bresilien",
 "groove-metal",
+"death-metal",
+"death-metal-melodique",
 "death-metal-technique-brutal",
+"grindcore",
 "deathcore",
+"black-metal",
+"black-metal-melodique",
+"black-metal-symphonique",
+"black-metal-paien",
 "war-metal-black-death-bestial",
 "black-metal-atmospherique",
 "black-metal-depressif-dsbm",
+"blackgaze-post-black-metal",
+"dungeon-synth",
+"doom-metal",
+"stoner-rock-desert-rock",
+"sludge-metal",
 "death-doom-funeral-doom",
 "drone-metal",
-"metal-avant-garde",
+"post-metal",
+"metalcore-mathcore",
+"metal-alternatif",
+"nu-metal-rap-metal",
+"metal-industriel",
+"neue-deutsche-harte",
+"metal-symphonique-gothique",
+"metal-progressif-djent",
+"viking-folk-metal",
 "metal-oriental-folk-metal-du-monde",
 "metal-japonais-kawaii-metal",
-"neue-deutsche-harte",
-"metal-alternatif",
-"black-metal-symphonique",
-"metal-bresilien",
-"dungeon-synth",
-"black-metal-melodique",
-"black-metal-paien"
+"metal-avant-garde"
 ]
 },
 {
@@ -15447,50 +15447,50 @@
 "name": "Électronique",
 "subs": [
 "berlin-school-musique-planante",
-"ebm-electro-indus",
-"synthwave",
-"vaporwave",
-"chillwave",
+"ambient",
+"ambient-japonais-kankyo-ongaku",
+"dark-ambient",
 "italo-disco",
+"hi-nrg",
+"balearic-cosmic-disco",
 "nu-disco-electro-francaise-ed-banger",
 "french-touch",
+"electroclash",
+"minimal-synth",
+"ebm-electro-indus",
+"aggrotech-electro-industriel",
+"electro-detroit-miami",
+"freestyle",
 "chicago-house",
 "acid-house",
 "house-new-yorkaise-garage-house",
 "deep-house",
+"house-progressive-tech-house",
+"lo-fi-house-outsider-house",
 "microhouse-minimal",
 "detroit-techno",
-"electro-detroit-miami",
 "techno-europeenne-berlin-warehouse-hard",
 "dub-techno",
 "trance",
 "goa-psytrance",
 "gabber-hardcore",
+"hard-dance-hardstyle-happy-hardcore",
+"eurobeat-hit-factory",
 "big-beat",
 "electronica-rave-uk-90s",
 "idm",
-"ambient",
-"ambient-japonais-kankyo-ongaku",
 "trip-hop",
 "downtempo-nu-jazz",
+"chiptune-bitpop",
+"plunderphonics-sound-collage",
+"hauntology",
+"synthwave",
+"chillwave",
+"vaporwave",
+"witch-house",
 "electronique-melodique-2010s",
 "edm-electro-house",
-"deconstructed-club",
-"electroclash",
-"witch-house",
-"house-progressive-tech-house",
-"balearic-cosmic-disco",
-"lo-fi-house-outsider-house",
-"dark-ambient",
-"chiptune-bitpop",
-"hauntology",
-"plunderphonics-sound-collage",
-"hi-nrg",
-"freestyle",
-"eurobeat-hit-factory",
-"hard-dance-hardstyle-happy-hardcore",
-"minimal-synth",
-"aggrotech-electro-industriel"
+"deconstructed-club"
 ]
 },
 {
@@ -15531,37 +15531,37 @@
 "old-school-hip-hop",
 "golden-age-hip-hop",
 "jazz-rap-native-tongues",
+"rap-conscient-politique",
 "boom-bap-east-coast-90s",
+"hardcore-hip-hop",
+"horrorcore",
+"turntablism",
 "gangsta-rap-g-funk-west-coast",
+"bay-area-mob-music-hyphy",
+"pop-rap",
 "southern-hip-hop",
 "memphis-rap-chopped-and-screwed",
+"bounce-dirty-south-2000s",
+"crunk-snap",
 "hip-hop-alternatif-underground",
 "hip-hop-instrumental-beat-scene",
+"wonky-glitch-hop",
+"lo-fi-hip-hop-chillhop",
+"hip-hop-mainstream-2000-2020",
 "trap",
 "drill",
+"detroit-trap-street-rap",
 "cloud-rap-emo-rap",
-"hip-hop-mainstream-2000-2020",
-"rap-alternatif-contemporain",
-"bounce-dirty-south-2000s",
+"trap-metal",
+"rage-plugg",
 "hip-hop-west-coast-east-coast-2010s",
+"boom-bap-revival-griselda-co",
+"rap-alternatif-contemporain",
+"uk-hip-hop-road-rap",
 "rap-allemand",
 "rap-italien",
-"rap-japonais-coreen",
 "rap-espagnol-latino",
-"uk-hip-hop-road-rap",
-"horrorcore",
-"bay-area-mob-music-hyphy",
-"rage-plugg",
-"boom-bap-revival-griselda-co",
-"crunk-snap",
-"turntablism",
-"rap-conscient-politique",
-"hardcore-hip-hop",
-"lo-fi-hip-hop-chillhop",
-"pop-rap",
-"wonky-glitch-hop",
-"trap-metal",
-"detroit-trap-street-rap"
+"rap-japonais-coreen"
 ]
 },
 {
@@ -15579,155 +15579,155 @@
 "id": "soul-r-b-funk",
 "name": "Soul, R&B & funk",
 "subs": [
-"disco",
+"doo-wop",
+"gospel",
+"rhythm-blues-de-la-nouvelle-orleans",
+"swamp-pop",
 "soul-des-origines",
-"southern-soul-stax-muscle-shoals",
 "motown",
+"chicago-soul",
+"southern-soul-stax-muscle-shoals",
+"northern-soul",
+"blue-eyed-soul",
 "philly-soul",
 "soul-70s-soul-psychedelique-engagee",
 "funk",
+"p-funk",
+"go-go",
+"disco",
+"quiet-storm-boogie",
 "minneapolis-sound-funk-80s",
+"street-soul-brit-soul",
 "new-jack-swing",
 "r-b-90s",
 "neo-soul",
-"r-b-alternatif",
-"rhythm-blues-de-la-nouvelle-orleans",
-"doo-wop",
-"gospel",
-"quiet-storm-boogie",
 "r-b-2000s",
-"northern-soul",
-"chicago-soul",
-"blue-eyed-soul",
-"go-go",
-"p-funk",
-"revival-soul",
-"swamp-pop",
-"street-soul-brit-soul"
+"r-b-alternatif",
+"revival-soul"
 ]
 },
 {
 "id": "jazz",
 "name": "Jazz",
 "subs": [
+"ragtime-stride",
 "jazz-nouvelle-orleans-swing",
+"big-band",
 "jazz-manouche",
 "jazz-vocal",
 "bebop",
-"hard-bop",
+"latin-jazz-jazz-afro-cubain",
 "cool-jazz-jazz-modal",
+"third-stream",
+"hard-bop",
+"jazz-bresilien",
 "jazz-modal-post-bop",
+"soul-jazz-jazz-funk",
 "spiritual-jazz",
 "free-jazz",
+"aacm-jazz-d-avant-garde",
+"improvisation-libre",
+"chamber-jazz",
+"indo-jazz-jazz-du-monde",
 "jazz-fusion",
 "jazz-europeen-ecm",
-"nouvelle-scene-jazz-uk",
-"jazz-contemporain-americain",
-"soul-jazz-jazz-funk",
-"big-band",
-"latin-jazz-jazz-afro-cubain",
-"jazz-bresilien",
-"aacm-jazz-d-avant-garde",
+"jazz-polonais",
+"jazz-japonais",
 "acid-jazz",
 "smooth-jazz",
-"jazz-japonais",
-"jazz-polonais",
-"electro-swing",
-"third-stream",
 "dark-jazz",
-"chamber-jazz",
-"ragtime-stride",
-"indo-jazz-jazz-du-monde",
-"improvisation-libre"
+"electro-swing",
+"jazz-contemporain-americain",
+"nouvelle-scene-jazz-uk"
 ]
 },
 {
 "id": "blues",
 "name": "Blues",
 "subs": [
-"blues-rock",
-"delta-blues",
 "blues-classique-feminin",
+"delta-blues",
+"piedmont-blues",
+"boogie-woogie-piano-blues",
+"jump-blues",
 "chicago-blues",
 "blues-electrique-texas-memphis-west-coast",
+"swamp-blues",
 "hill-country-blues",
-"jump-blues",
-"piedmont-blues",
 "british-blues-boom",
-"soul-blues-blues-contemporain",
-"boogie-woogie-piano-blues",
-"swamp-blues"
+"blues-rock",
+"soul-blues-blues-contemporain"
 ]
 },
 {
 "id": "country-folk",
 "name": "Country & folk",
 "subs": [
-"folk-rock",
+"old-time-musiques-des-appalaches",
 "country-classique-honky-tonk",
-"outlaw-country",
+"western-swing",
 "bluegrass",
+"cajun-zydeco",
+"rockabilly",
+"nashville-sound-countrypolitan",
+"bakersfield-sound",
+"outlaw-country",
+"texas-country-red-dirt",
 "country-pop-country-moderne",
 "alt-country-americana",
 "folk-revival-americain",
-"folk-britannique",
-"singer-songwriters-70s",
-"freak-folk-new-weird-america",
-"indie-folk",
-"folk-irlandais-celtique",
+"chants-de-marins",
+"musiques-autochtones-d-amerique-du-nord",
 "fingerstyle-american-primitive",
-"rockabilly",
-"western-swing",
-"bakersfield-sound",
-"nashville-sound-countrypolitan",
-"old-time-musiques-des-appalaches",
-"texas-country-red-dirt",
-"cajun-zydeco",
+"folk-britannique",
+"folk-irlandais-celtique",
+"folk-rock",
+"folk-psychedelique-acid-folk",
+"singer-songwriters-70s",
 "neofolk",
 "anti-folk",
-"folk-psychedelique-acid-folk",
-"chamber-folk",
-"chants-de-marins",
-"musiques-autochtones-d-amerique-du-nord"
+"freak-folk-new-weird-america",
+"indie-folk",
+"chamber-folk"
 ]
 },
 {
 "id": "pop",
 "name": "Pop",
 "subs": [
-"baroque-pop-sunshine-pop",
-"synth-pop",
-"techno-pop-japonais",
-"hyperpop-pc-music",
-"girl-groups-pop-60s",
-"pop-80s",
-"art-pop",
-"pop-experimentale-indie-pop-2000s",
-"pop-2000-2025",
-"k-pop",
-"city-pop",
-"shibuya-kei",
-"j-rock-indie-japonais",
-"mandopop-cantopop",
-"soft-rock-yacht-rock",
-"eurodance",
-"pop-latine",
-"new-age-musiques-celtiques",
-"singer-songwriters-pop-rock-80s-2020s",
 "pop-traditionnelle-crooners",
-"j-pop-idols",
-"sophisti-pop",
-"bubblegum-teen-pop",
-"bedroom-pop",
-"chamber-pop",
-"twee-pop-c86",
-"electropop-indietronica",
-"pop-psychedelique",
-"kayokyoku",
-"hypnagogic-pop",
-"adult-contemporary",
 "easy-listening-lounge-library-music",
-"comedie-musicale-cabaret"
+"comedie-musicale-cabaret",
+"girl-groups-pop-60s",
+"bubblegum-teen-pop",
+"baroque-pop-sunshine-pop",
+"pop-psychedelique",
+"soft-rock-yacht-rock",
+"adult-contemporary",
+"pop-80s",
+"synth-pop",
+"sophisti-pop",
+"art-pop",
+"new-age-musiques-celtiques",
+"eurodance",
+"singer-songwriters-pop-rock-80s-2020s",
+"twee-pop-c86",
+"chamber-pop",
+"pop-experimentale-indie-pop-2000s",
+"electropop-indietronica",
+"hypnagogic-pop",
+"bedroom-pop",
+"pop-2000-2025",
+"hyperpop-pc-music",
+"pop-latine",
+"kayokyoku",
+"city-pop",
+"techno-pop-japonais",
+"shibuya-kei",
+"j-pop-idols",
+"j-rock-indie-japonais",
+"k-pop",
+"mandopop-cantopop"
 ]
 },
 {
@@ -15747,17 +15747,17 @@
 "id": "reggae-caraibes",
 "name": "Reggae & Caraïbes",
 "subs": [
+"mento",
+"calypso-soca",
 "ska-rocksteady",
 "roots-reggae",
 "dub-jamaique",
-"dub-uk-dub-stepper",
 "lovers-rock",
-"dancehall",
-"calypso-soca",
-"kompa-zouk",
-"reggae-international-rocksteady-tardif",
-"mento",
+"dub-uk-dub-stepper",
 "dub-poetry",
+"reggae-international-rocksteady-tardif",
+"dancehall",
+"kompa-zouk",
 "mizik-rasin-musiques-haitiennes"
 ]
 },
@@ -15765,53 +15765,53 @@
 "id": "amerique-latine",
 "name": "Amérique latine",
 "subs": [
+"tango",
+"bolero",
+"ranchera-musique-regionale-mexicaine",
+"tejano-tex-mex",
+"musique-cubaine-son-mambo-timba",
+"boogaloo-latin-soul",
+"salsa",
+"bachata-merengue",
+"cumbia-chicha",
+"musiques-andines-afro-peruviennes",
+"nueva-cancion-folk-latino",
+"candombe-musique-uruguayenne",
+"choro",
+"samba",
 "bossa-nova",
 "tropicalia",
 "mpb-70s",
-"samba",
-"funk-carioca-pop-bresilienne-actuelle",
-"salsa",
-"musique-cubaine-son-mambo-timba",
-"cumbia-chicha",
-"reggaeton-urbano-latino",
-"nueva-cancion-folk-latino",
-"rock-latino-rock-en-espanol",
-"tango",
-"flamenco-nuevo-flamenco",
-"rock-latino-chicano",
-"ranchera-musique-regionale-mexicaine",
-"bachata-merengue",
 "forro-baiao-mangue-beat",
 "axe-samba-reggae",
-"choro",
 "sertanejo",
-"boogaloo-latin-soul",
-"bolero",
-"musiques-andines-afro-peruviennes",
-"tejano-tex-mex",
-"candombe-musique-uruguayenne"
+"funk-carioca-pop-bresilienne-actuelle",
+"rock-latino-rock-en-espanol",
+"rock-latino-chicano",
+"flamenco-nuevo-flamenco",
+"reggaeton-urbano-latino"
 ]
 },
 {
 "id": "afrique",
 "name": "Afrique",
 "subs": [
-"afrobeat",
 "highlife-juju",
+"afrobeat",
 "afrobeats",
-"amapiano-musiques-sud-africaines-actuelles",
-"musiques-sud-africaines-mbaqanga-jazz-pop",
+"zamrock-afro-rock-70s",
 "musique-mandingue-malienne",
 "musique-senegalaise-mbalax-co",
-"rumba-congolaise-soukous",
 "blues-touareg-desert",
-"musiques-ethiopiennes-ethio-jazz",
-"musiques-lusophones-d-afrique",
+"rumba-congolaise-soukous",
 "makossa-afrique-centrale",
+"musiques-lusophones-d-afrique",
+"musiques-ethiopiennes-ethio-jazz",
 "afrique-de-l-est-australe-ocean-indien",
-"kwaito-gqom-afro-house",
 "chimurenga-jit",
-"zamrock-afro-rock-70s"
+"musiques-sud-africaines-mbaqanga-jazz-pop",
+"kwaito-gqom-afro-house",
+"amapiano-musiques-sud-africaines-actuelles"
 ]
 },
 {
@@ -15819,19 +15819,19 @@
 "name": "Moyen-Orient, Maghreb & Asie",
 "subs": [
 "rai-musiques-maghrebines",
+"gnawa",
 "tarab-musique-arabe-classique",
-"pop-psyche-anatolienne-et-iranienne",
-"musique-filmi-indienne",
-"musique-classique-indienne-qawwali",
-"asie-centrale-caucase-himalaya",
-"asie-du-sud-est-pacifique",
 "khaleeji-pop-arabe",
 "musique-israelienne",
-"bhangra-asian-underground",
-"enka-musiques-traditionnelles-japonaises",
-"gnawa",
 "musiques-savantes-persane-ottomane",
+"pop-psyche-anatolienne-et-iranienne",
+"asie-centrale-caucase-himalaya",
+"musique-classique-indienne-qawwali",
+"musique-filmi-indienne",
+"bhangra-asian-underground",
 "musiques-de-chine-de-coree",
+"enka-musiques-traditionnelles-japonaises",
+"asie-du-sud-est-pacifique",
 "hawai-oceanie-autochtone"
 ]
 },
@@ -15840,36 +15840,36 @@
 "name": "Classique moderne, expérimental & BO",
 "subs": [
 "pionniers-electroniques-musique-concrete",
-"musique-industrielle",
+"musique-contemporaine-avant-garde",
 "minimalisme",
 "neo-classique-modern-classical",
 "drone-ambient-experimental",
+"field-recordings-paysages-sonores",
+"musique-industrielle",
 "musique-bruitiste-noise-power-electronics",
-"musique-de-film",
-"musique-sacree-polyphonie",
 "glitch-microsound",
-"musique-de-jeu-video",
+"musique-sacree-polyphonie",
 "exotica-space-age-pop",
-"musique-contemporaine-avant-garde",
-"field-recordings-paysages-sonores"
+"musique-de-film",
+"musique-de-jeu-video"
 ]
 },
 {
 "id": "musiques-d-europe",
 "name": "Musiques d'Europe",
 "subs": [
-"balkans-europe-de-l-est",
 "fado",
-"musiques-grecques-rebetiko-laiko-entekhno",
-"chanson-italienne-cantautori-canzone",
-"neue-deutsche-welle",
-"rock-chanson-allemands",
-"folk-nordique-joik",
-"klezmer-musiques-juives-d-europe",
-"musiques-bretonnes-regionales-de-france",
-"rock-russe-sovietique",
 "movida-chanson-espagnole",
-"schlager"
+"musiques-bretonnes-regionales-de-france",
+"chanson-italienne-cantautori-canzone",
+"musiques-grecques-rebetiko-laiko-entekhno",
+"balkans-europe-de-l-est",
+"klezmer-musiques-juives-d-europe",
+"rock-russe-sovietique",
+"schlager",
+"rock-chanson-allemands",
+"neue-deutsche-welle",
+"folk-nordique-joik"
 ]
 },
 {
@@ -17166,7 +17166,9 @@
 "seeyouspacecowboy",
 "walls-of-jericho",
 "despised-icon",
-"passcode"
+"passcode",
+"knocked-loose",
+"landmvrks"
 ]
 },
 {
@@ -42009,13 +42011,17 @@
 {
 "t": "Meat Puppets II",
 "y": 1984,
+"v": 1,
+"mb": "d33dbcf6-ab44-3c91-872b-9563f724dc0f",
 "c": [
 "Pitchfork 80s #152"
 ]
 },
 {
 "t": "Up on the Sun",
-"y": 1985
+"y": 1985,
+"v": 1,
+"mb": "2343b650-5055-3a90-86f7-ef3c10b699b8"
 }
 ],
 "subs": [
@@ -44071,11 +44077,15 @@
 "albums": [
 {
 "t": "Personal Best",
-"y": 1995
+"y": 1995,
+"v": 1,
+"mb": "8bcf5afc-ef91-3c2f-976f-8d49324ad10f"
 },
 {
 "t": "Captain My Captain",
-"y": 1996
+"y": 1996,
+"v": 1,
+"mb": "b09510f2-967c-3405-8b2b-eedaf0197b16"
 }
 ],
 "subs": [
@@ -46370,7 +46380,9 @@
 "albums": [
 {
 "t": "Le Jardin de Heavenly",
-"y": 1992
+"y": 1992,
+"v": 1,
+"mb": "80e25c00-6a2c-3349-bf59-1b3142923585"
 }
 ],
 "subs": [
@@ -69104,11 +69116,15 @@
 "albums": [
 {
 "t": "Step II",
-"y": 1978
+"y": 1978,
+"v": 1,
+"mb": "a11dd6e8-d308-35c1-b248-81a2832d8ad6"
 },
 {
 "t": "Stars",
-"y": 1979
+"y": 1979,
+"v": 1,
+"mb": "fa2d8074-fb31-4e87-92c1-9d4b4fb173b2"
 }
 ],
 "subs": [
@@ -69497,11 +69513,15 @@
 "albums": [
 {
 "t": "Menergy",
-"y": 1981
+"y": 1981,
+"v": 1,
+"mb": "cb628693-4612-4c0c-bde5-a1d98423647a"
 },
 {
 "t": "Mind Warp",
-"y": 1982
+"y": 1982,
+"v": 1,
+"mb": "7ad4d5f8-4178-319f-bc73-c52ed697e238"
 }
 ],
 "subs": [
@@ -79164,6 +79184,8 @@
 {
 "t": "Music Has the Right to Children",
 "y": 1998,
+"v": 1,
+"mb": "17d74d52-c92b-3b8d-9f87-218ab2d1c4a0",
 "c": [
 "Pitchfork 90s #35",
 "Paste 300 #148",
@@ -79173,13 +79195,17 @@
 {
 "t": "Geogaddi",
 "y": 2002,
+"v": 1,
+"mb": "8183834a-6c8a-39ef-a7bc-a82f79b929e9",
 "c": [
 "Pitchfork 00s #30"
 ]
 },
 {
 "t": "Tomorrow's Harvest",
-"y": 2013
+"y": 2013,
+"v": 1,
+"mb": "77d7c506-8d47-4d68-9615-f25db638bbea"
 }
 ],
 "subs": [
@@ -79240,15 +79266,21 @@
 "albums": [
 {
 "t": "Hard Normal Daddy",
-"y": 1997
+"y": 1997,
+"v": 1,
+"mb": "f4168d4e-c0e8-388f-8baa-4de058d852e5"
 },
 {
 "t": "Feed Me Weird Things",
-"y": 1996
+"y": 1996,
+"v": 1,
+"mb": "9d1fe9fa-9e76-3ce0-a845-83431033a160"
 },
 {
 "t": "Ultravisitor",
-"y": 2004
+"y": 2004,
+"v": 1,
+"mb": "0485acfb-c30c-3261-bf84-6f1cda3b0aa6"
 },
 {
 "t": "Music Is Rotted One Note",
@@ -79317,7 +79349,9 @@
 "albums": [
 {
 "t": "Lunatic Harness",
-"y": 1997
+"y": 1997,
+"v": 1,
+"mb": "66da202d-eac8-3371-a568-7dfa490deae0"
 }
 ],
 "subs": [
@@ -91102,7 +91136,9 @@
 "albums": [
 {
 "t": "The Vision",
-"y": 2011
+"y": 2011,
+"v": 1,
+"mb": "407c61f5-d0f6-4a80-9810-cf1b94932ad2"
 }
 ],
 "subs": [
@@ -114166,7 +114202,9 @@
 "albums": [
 {
 "t": "Lewis Taylor",
-"y": 1996
+"y": 1996,
+"v": 1,
+"mb": "ee44e125-7bc9-3e42-86d0-de17c0fae368"
 }
 ],
 "subs": [
@@ -115974,7 +116012,9 @@
 {
 "t": "The Joint Is Jumpin'",
 "y": 1987,
-"k": "compil"
+"k": "compil",
+"v": 1,
+"mb": "73e7a089-767a-3d68-a5f5-97983776485a"
 }
 ],
 "subs": [
@@ -130924,11 +130964,15 @@
 "albums": [
 {
 "t": "It's My Way!",
-"y": 1964
+"y": 1964,
+"v": 1,
+"mb": "f3997c52-9976-3608-a1d8-6364c5bae0a6"
 },
 {
 "t": "Illuminations",
 "y": 1969,
+"v": 1,
+"mb": "2da9451e-677d-3a80-b74a-32206531ba0e",
 "c": [
 "Pitchfork 60s #66"
 ]
@@ -131732,11 +131776,15 @@
 "albums": [
 {
 "t": "The 5000 Spirits or the Layers of the Onion",
-"y": 1967
+"y": 1967,
+"v": 1,
+"mb": "d8d2447d-3411-3c7f-8f82-8b41c7003e1e"
 },
 {
 "t": "The Hangman's Beautiful Daughter",
-"y": 1968
+"y": 1968,
+"v": 1,
+"mb": "a057476f-ad3c-3b54-a763-30bad2497977"
 }
 ],
 "subs": [
@@ -132813,7 +132861,9 @@
 "albums": [
 {
 "t": "Parallelograms",
-"y": 1970
+"y": 1970,
+"v": 1,
+"mb": "0676bfd8-7c4c-39dc-b300-a0035853d9af"
 }
 ],
 "subs": [
@@ -177027,15 +177077,21 @@
 "albums": [
 {
 "t": "Philharmonics",
-"y": 2010
+"y": 2010,
+"v": 1,
+"mb": "6eadffe6-a7d5-4a6f-bbd0-4f06469fbcda"
 },
 {
 "t": "Aventine",
-"y": 2013
+"y": 2013,
+"v": 1,
+"mb": "d0cb9ee9-0697-43d8-8b7c-2c20dfeb63ac"
 },
 {
 "t": "Citizen of Glass",
-"y": 2016
+"y": 2016,
+"v": 1,
+"mb": "84c308ce-c0bc-4d0d-aa06-93e7e907c3a4"
 }
 ],
 "subs": [
@@ -179623,7 +179679,9 @@
 {
 "t": "Svezia, inferno e paradiso",
 "y": 1968,
-"k": "BO"
+"k": "BO",
+"v": 1,
+"mb": "bb82930d-7a12-3fd4-9d8c-ddab0461363c"
 }
 ],
 "subs": [
@@ -237693,7 +237751,9 @@
 "albums": [
 {
 "t": "Autumn Aurora",
-"y": 2004
+"y": 2004,
+"v": 1,
+"mb": "78d224ec-7abc-37a9-975e-76e6c70c66a0"
 }
 ],
 "subs": [
@@ -238728,7 +238788,9 @@
 "albums": [
 {
 "t": "La Masquerade Infernale",
-"y": 1997
+"y": 1997,
+"v": 1,
+"mb": "38945cf4-c987-3311-b414-ba786b598a7e"
 }
 ],
 "subs": [
@@ -238777,7 +238839,9 @@
 "s"
 ]
 ],
-"mbid": "897563ae-1ac8-4d54-93fb-819fcd5e4ede"
+"begin": 1990,
+"type": "Group",
+"mbid": "20953548-6d06-4428-99a9-c284bfaa5514"
 },
 {
 "id": "ddheimsgard",
@@ -242998,7 +243062,9 @@
 "albums": [
 {
 "t": "Nena",
-"y": 1983
+"y": 1983,
+"v": 1,
+"mb": "4897a796-fb40-31ae-8b13-d4caf25a1fc4"
 }
 ],
 "subs": [
@@ -243026,9 +243092,9 @@
 "s"
 ]
 ],
-"begin": 1960,
-"type": "Person",
-"mbid": "38bfaa7f-ee98-48cb-acd0-946d7aeecd76"
+"begin": 1982,
+"type": "Group",
+"mbid": "c954d136-c7fd-4fd9-8bb0-fb0491fc6a02"
 },
 {
 "id": "falco",
@@ -246456,7 +246522,9 @@
 "albums": [
 {
 "t": "Hurra die Welt geht unter",
-"y": 2015
+"y": 2015,
+"v": 1,
+"mb": "162860b0-57a6-4f02-90e0-f93edb7263a1"
 }
 ],
 "subs": [
@@ -246500,9 +246568,9 @@
 "s"
 ]
 ],
-"begin": 1982,
+"begin": 2000,
 "type": "Group",
-"mbid": "7a3be325-3e8c-4843-b7ad-a1fe57355589"
+"mbid": "13c9c494-09aa-4518-8572-9f41dbdff461"
 },
 {
 "id": "shirin-david",
@@ -251437,7 +251505,9 @@
 "albums": [
 {
 "t": "Vengeance",
-"y": 2006
+"y": 2006,
+"v": 1,
+"mb": "d5287765-5599-395d-bd30-fcef3df59af8"
 }
 ],
 "subs": [
@@ -251473,8 +251543,9 @@
 "s"
 ]
 ],
+"begin": 1999,
 "type": "Group",
-"mbid": "0255b7f5-8f9d-4b8d-bfa9-6d3e88385b3f"
+"mbid": "efa0c09f-b0a1-4f21-abd6-a1f2c3d97ab1"
 },
 {
 "id": "disfear",
@@ -256453,7 +256524,9 @@
 "albums": [
 {
 "t": "City of Glass",
-"y": 1952
+"y": 1952,
+"v": 1,
+"mb": "24e550c2-2eb5-419f-9953-be9089c0dbab"
 }
 ],
 "subs": [
@@ -261792,7 +261865,9 @@
 "albums": [
 {
 "t": "Pineapple",
-"y": 1982
+"y": 1982,
+"v": 1,
+"mb": "a0de9f98-5c79-312e-b33e-ac64a1526626"
 }
 ],
 "subs": [
@@ -267894,7 +267969,10 @@
 "carlo-gesualdo",
 "s"
 ]
-]
+],
+"begin": 1098,
+"type": "Person",
+"mbid": "2d923f7b-45a1-4204-beb8-5b106e913b58"
 },
 {
 "id": "perotin",
@@ -267943,7 +268021,10 @@
 "carlo-gesualdo",
 "s"
 ]
-]
+],
+"begin": 1160,
+"type": "Person",
+"mbid": "313d8208-3212-4f90-a4f8-780222390e88"
 },
 {
 "id": "guillaume-de-machaut",
@@ -267992,7 +268073,10 @@
 "carlo-gesualdo",
 "s"
 ]
-]
+],
+"begin": 1300,
+"type": "Person",
+"mbid": "465ece07-367f-42f6-92b4-165a88180199"
 },
 {
 "id": "josquin-des-prez",
@@ -268041,7 +268125,10 @@
 "carlo-gesualdo",
 "s"
 ]
-]
+],
+"begin": 1450,
+"type": "Person",
+"mbid": "bd941ba5-703b-44ec-8f56-1028cb0e30b3"
 },
 {
 "id": "giovanni-pierluigi-da-palestrina",
@@ -268090,7 +268177,10 @@
 "carlo-gesualdo",
 "s"
 ]
-]
+],
+"begin": 1525,
+"type": "Person",
+"mbid": "4daeb526-6c4c-4f77-bdf5-4a0fcb714bfe"
 },
 {
 "id": "thomas-tallis",
@@ -268139,7 +268229,10 @@
 "carlo-gesualdo",
 "s"
 ]
-]
+],
+"begin": 1505,
+"type": "Person",
+"mbid": "e29c77e6-3bc0-4bea-90ed-4caff60f6bc3"
 },
 {
 "id": "william-byrd",
@@ -268188,7 +268281,10 @@
 "carlo-gesualdo",
 "s"
 ]
-]
+],
+"begin": 1540,
+"type": "Person",
+"mbid": "d1cf7a39-f268-45e8-bbc0-6cea5c0272cf"
 },
 {
 "id": "john-dowland",
@@ -268237,7 +268333,10 @@
 "carlo-gesualdo",
 "s"
 ]
-]
+],
+"begin": 1563,
+"type": "Person",
+"mbid": "7c6ef060-fe44-4c66-ae6d-a86791abaf09"
 },
 {
 "id": "carlo-gesualdo",
@@ -268286,7 +268385,10 @@
 "john-dowland",
 "s"
 ]
-]
+],
+"begin": 1566,
+"type": "Person",
+"mbid": "c6c6f154-b3b8-4f82-a500-589373f41556"
 },
 {
 "id": "claudio-monteverdi",
@@ -268343,7 +268445,10 @@
 "jean-philippe-rameau",
 "s"
 ]
-]
+],
+"begin": 1567,
+"type": "Person",
+"mbid": "9a33a7ad-f725-473a-b50a-1d1796183af1"
 },
 {
 "id": "barbara-strozzi",
@@ -268396,7 +268501,10 @@
 "jean-philippe-rameau",
 "s"
 ]
-]
+],
+"begin": 1619,
+"type": "Person",
+"mbid": "cbb8b66c-dab8-43dc-918e-b1af27d20e6f"
 },
 {
 "id": "elisabeth-jacquet-de-la-guerre",
@@ -268449,7 +268557,10 @@
 "jean-philippe-rameau",
 "s"
 ]
-]
+],
+"begin": 1665,
+"type": "Person",
+"mbid": "86233265-959c-4537-a2ee-47160c734e18"
 },
 {
 "id": "henry-purcell",
@@ -268502,7 +268613,10 @@
 "jean-philippe-rameau",
 "s"
 ]
-]
+],
+"begin": 1659,
+"type": "Person",
+"mbid": "ddea5540-2c7d-4266-8507-b367c2635d35"
 },
 {
 "id": "arcangelo-corelli",
@@ -268555,7 +268669,10 @@
 "jean-philippe-rameau",
 "s"
 ]
-]
+],
+"begin": 1653,
+"type": "Person",
+"mbid": "a3546087-fe59-47d3-a3a8-42d58e2573c7"
 },
 {
 "id": "francois-couperin",
@@ -268608,7 +268725,10 @@
 "jean-philippe-rameau",
 "s"
 ]
-]
+],
+"begin": 1668,
+"type": "Person",
+"mbid": "86523090-6085-42c1-80b7-772f1bc80472"
 },
 {
 "id": "george-frideric-handel",
@@ -268726,7 +268846,10 @@
 "jean-philippe-rameau",
 "s"
 ]
-]
+],
+"begin": 1685,
+"type": "Person",
+"mbid": "24f1766e-9635-4d58-a4d4-9413f9f98a4c"
 },
 {
 "id": "antonio-vivaldi",
@@ -268779,7 +268902,10 @@
 "jean-philippe-rameau",
 "s"
 ]
-]
+],
+"begin": 1678,
+"type": "Person",
+"mbid": "ad79836d-9849-44df-8789-180bbc823f3c"
 },
 {
 "id": "jean-philippe-rameau",
@@ -268832,7 +268958,10 @@
 "antonio-vivaldi",
 "s"
 ]
-]
+],
+"begin": 1683,
+"type": "Person",
+"mbid": "b29a3b55-785c-4072-9daf-0153cac864b6"
 },
 {
 "id": "christoph-willibald-gluck",
@@ -268861,7 +268990,10 @@
 "ludwig-van-beethoven",
 "s"
 ]
-]
+],
+"begin": 1714,
+"type": "Person",
+"mbid": "22790383-30ea-4dcc-a8d6-882fb1eb4669"
 },
 {
 "id": "joseph-haydn",
@@ -268894,7 +269026,10 @@
 "ludwig-van-beethoven",
 "s"
 ]
-]
+],
+"begin": 1732,
+"type": "Person",
+"mbid": "c130b0fb-5dce-449d-9f40-1437f889f7fe"
 },
 {
 "id": "wolfgang-amadeus-mozart",
@@ -268960,7 +269095,10 @@
 "maria-callas",
 "s"
 ]
-]
+],
+"begin": 1756,
+"type": "Person",
+"mbid": "b972f589-fb0e-474e-b64a-803b0364fa75"
 },
 {
 "id": "ludwig-van-beethoven",
@@ -268997,7 +269135,10 @@
 "wolfgang-amadeus-mozart",
 "s"
 ]
-]
+],
+"begin": 1770,
+"type": "Person",
+"mbid": "1f9df192-a621-4f54-8850-2c5373b7eac9"
 },
 {
 "id": "franz-schubert",
@@ -269058,7 +269199,10 @@
 "pyotr-ilyich-tchaikovsky",
 "s"
 ]
-]
+],
+"begin": 1797,
+"type": "Person",
+"mbid": "f91e3a88-24ee-4563-8963-fab73d2765ed"
 },
 {
 "id": "hector-berlioz",
@@ -269115,7 +269259,10 @@
 "pyotr-ilyich-tchaikovsky",
 "s"
 ]
-]
+],
+"begin": 1803,
+"type": "Person",
+"mbid": "274774a7-1cde-486a-bc3d-375ec54d552d"
 },
 {
 "id": "robert-schumann",
@@ -269176,7 +269323,10 @@
 "pyotr-ilyich-tchaikovsky",
 "s"
 ]
-]
+],
+"begin": 1810,
+"type": "Person",
+"mbid": "3cd3882c-00f8-4362-a0c2-ad89ed248533"
 },
 {
 "id": "frederic-chopin",
@@ -269237,7 +269387,10 @@
 "pyotr-ilyich-tchaikovsky",
 "s"
 ]
-]
+],
+"begin": 1810,
+"type": "Person",
+"mbid": "09ff1fe8-d61c-4b98-bb82-18487c74d7b7"
 },
 {
 "id": "fanny-mendelssohn",
@@ -269294,7 +269447,10 @@
 "pyotr-ilyich-tchaikovsky",
 "s"
 ]
-]
+],
+"begin": 1805,
+"type": "Person",
+"mbid": "cfb00fff-8895-484a-b459-f050d70abe2c"
 },
 {
 "id": "felix-mendelssohn",
@@ -269351,7 +269507,10 @@
 "pyotr-ilyich-tchaikovsky",
 "s"
 ]
-]
+],
+"begin": 1809,
+"type": "Person",
+"mbid": "0e85eb79-1c05-44ba-827c-7b259a3d941a"
 },
 {
 "id": "clara-schumann",
@@ -269408,7 +269567,10 @@
 "pyotr-ilyich-tchaikovsky",
 "s"
 ]
-]
+],
+"begin": 1819,
+"type": "Person",
+"mbid": "36df8e64-6ec6-4342-9045-e962ab9effb3"
 },
 {
 "id": "franz-liszt",
@@ -269465,7 +269627,10 @@
 "pyotr-ilyich-tchaikovsky",
 "s"
 ]
-]
+],
+"begin": 1811,
+"type": "Person",
+"mbid": "2cd475bb-1abd-40c4-9904-6d4b691c752c"
 },
 {
 "id": "johannes-brahms",
@@ -269526,7 +269691,10 @@
 "pyotr-ilyich-tchaikovsky",
 "s"
 ]
-]
+],
+"begin": 1833,
+"type": "Person",
+"mbid": "c70d12a2-24fe-4f83-a6e6-57d84f8efb51"
 },
 {
 "id": "edvard-grieg",
@@ -269583,7 +269751,10 @@
 "pyotr-ilyich-tchaikovsky",
 "s"
 ]
-]
+],
+"begin": 1843,
+"type": "Person",
+"mbid": "013c8e5b-d72a-4cd3-8dee-6c64d6125823"
 },
 {
 "id": "pyotr-ilyich-tchaikovsky",
@@ -269644,7 +269815,10 @@
 "edvard-grieg",
 "s"
 ]
-]
+],
+"begin": 1840,
+"type": "Person",
+"mbid": "9ddd7abc-9e1b-471d-8031-583bc6bc8be9"
 },
 {
 "id": "antonin-dvorak",
@@ -269701,7 +269875,10 @@
 "edvard-grieg",
 "s"
 ]
-]
+],
+"begin": 1841,
+"type": "Person",
+"mbid": "819eaeb2-8dd8-48a5-ad07-0bcd137985ef"
 },
 {
 "id": "gustav-mahler",
@@ -269762,7 +269939,10 @@
 "edvard-grieg",
 "s"
 ]
-]
+],
+"begin": 1860,
+"type": "Person",
+"mbid": "8d610e51-64b4-4654-b8df-064b0fb7a9d9"
 },
 {
 "id": "sergei-rachmaninoff",
@@ -269819,7 +269999,10 @@
 "edvard-grieg",
 "s"
 ]
-]
+],
+"begin": 1873,
+"type": "Person",
+"mbid": "44b16e44-da77-4580-b851-0d765904573e"
 },
 {
 "id": "gioachino-rossini",
@@ -269864,7 +270047,10 @@
 "maria-callas",
 "s"
 ]
-]
+],
+"begin": 1792,
+"type": "Person",
+"mbid": "846be3c9-5f94-46ab-97b9-531335dd3658"
 },
 {
 "id": "giuseppe-verdi",
@@ -269913,7 +270099,10 @@
 "maria-callas",
 "s"
 ]
-]
+],
+"begin": 1813,
+"type": "Person",
+"mbid": "f1bedf1f-4445-4651-9c35-f4a3f3860a13"
 },
 {
 "id": "richard-wagner",
@@ -269962,7 +270151,10 @@
 "maria-callas",
 "s"
 ]
-]
+],
+"begin": 1813,
+"type": "Person",
+"mbid": "eefd7c1e-abcf-4ccc-ba60-0fd435c9061f"
 },
 {
 "id": "modest-mussorgsky",
@@ -270007,7 +270199,10 @@
 "maria-callas",
 "s"
 ]
-]
+],
+"begin": 1839,
+"type": "Person",
+"mbid": "c1380b12-3909-47d8-a5fd-d20e76123310"
 },
 {
 "id": "georges-bizet",
@@ -270052,7 +270247,10 @@
 "maria-callas",
 "s"
 ]
-]
+],
+"begin": 1838,
+"type": "Person",
+"mbid": "9bd20e6a-b41d-4983-a5b6-c0ff849fa235"
 },
 {
 "id": "giacomo-puccini",
@@ -270105,7 +270303,10 @@
 "maria-callas",
 "s"
 ]
-]
+],
+"begin": 1858,
+"type": "Person",
+"mbid": "a693df4a-8762-4a45-b7fd-6695b558385e"
 },
 {
 "id": "maria-callas",
@@ -270150,7 +270351,10 @@
 "giacomo-puccini",
 "s"
 ]
-]
+],
+"begin": 1923,
+"type": "Person",
+"mbid": "9dee40b2-25ad-404c-9c9a-139feffd4b57"
 },
 {
 "id": "camille-saint-saens",
@@ -270195,7 +270399,10 @@
 "ottorino-respighi",
 "s"
 ]
-]
+],
+"begin": 1835,
+"type": "Person",
+"mbid": "4137c070-15b2-4d00-a9f0-3517d02a9ba8"
 },
 {
 "id": "erik-satie",
@@ -270240,7 +270447,10 @@
 "ottorino-respighi",
 "s"
 ]
-]
+],
+"begin": 1866,
+"type": "Person",
+"mbid": "e1d521ea-5b97-4981-987c-ba988b2a87d7"
 },
 {
 "id": "gabriel-faure",
@@ -270285,7 +270495,10 @@
 "ottorino-respighi",
 "s"
 ]
-]
+],
+"begin": 1845,
+"type": "Person",
+"mbid": "fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f"
 },
 {
 "id": "claude-debussy",
@@ -270338,7 +270551,10 @@
 "ottorino-respighi",
 "s"
 ]
-]
+],
+"begin": 1862,
+"type": "Person",
+"mbid": "be50643c-0377-4968-b48c-47e06b2e2a3b"
 },
 {
 "id": "maurice-ravel",
@@ -270391,7 +270607,10 @@
 "ottorino-respighi",
 "s"
 ]
-]
+],
+"begin": 1875,
+"type": "Person",
+"mbid": "6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a"
 },
 {
 "id": "manuel-de-falla",
@@ -270436,7 +270655,10 @@
 "ottorino-respighi",
 "s"
 ]
-]
+],
+"begin": 1876,
+"type": "Person",
+"mbid": "17268036-f51c-427c-a8a2-241fac69d39f"
 },
 {
 "id": "lili-boulanger",
@@ -270481,7 +270703,10 @@
 "ottorino-respighi",
 "s"
 ]
-]
+],
+"begin": 1893,
+"type": "Person",
+"mbid": "ef8694eb-09d9-4695-8eee-1c2717564a37"
 },
 {
 "id": "ottorino-respighi",
@@ -270526,7 +270751,10 @@
 "lili-boulanger",
 "s"
 ]
-]
+],
+"begin": 1879,
+"type": "Person",
+"mbid": "788c380d-247b-42f0-b7a9-64881e1f0fd9"
 },
 {
 "id": "arnold-schoenberg",
@@ -270587,7 +270815,10 @@
 "benjamin-britten",
 "s"
 ]
-]
+],
+"begin": 1874,
+"type": "Person",
+"mbid": "9b490b96-ad82-4d7b-9055-f0a196ad64cc"
 },
 {
 "id": "charles-ives",
@@ -270644,7 +270875,10 @@
 "benjamin-britten",
 "s"
 ]
-]
+],
+"begin": 1874,
+"type": "Person",
+"mbid": "eb87b85e-857d-4c11-8aa9-4c55f3b54880"
 },
 {
 "id": "igor-stravinsky",
@@ -270705,7 +270939,10 @@
 "benjamin-britten",
 "s"
 ]
-]
+],
+"begin": 1882,
+"type": "Person",
+"mbid": "c278de2c-9696-4fdf-a919-0781cd945e2c"
 },
 {
 "id": "george-gershwin",
@@ -270762,7 +270999,10 @@
 "benjamin-britten",
 "s"
 ]
-]
+],
+"begin": 1898,
+"type": "Person",
+"mbid": "65744963-191a-44ef-a3c7-b693a808a158"
 },
 {
 "id": "alban-berg",
@@ -270819,7 +271059,10 @@
 "benjamin-britten",
 "s"
 ]
-]
+],
+"begin": 1885,
+"type": "Person",
+"mbid": "f61c909a-db95-4a61-bc23-65a86e0d2907"
 },
 {
 "id": "sergei-prokofiev",
@@ -270876,7 +271119,10 @@
 "benjamin-britten",
 "s"
 ]
-]
+],
+"begin": 1891,
+"type": "Person",
+"mbid": "0e43fe9d-c472-4b62-be9e-55f971a023e1"
 },
 {
 "id": "bela-bartok",
@@ -270937,7 +271183,10 @@
 "benjamin-britten",
 "s"
 ]
-]
+],
+"begin": 1881,
+"type": "Person",
+"mbid": "fd14da1b-3c2d-4cc8-9ca6-fc8c62ce6988"
 },
 {
 "id": "dmitri-shostakovich",
@@ -270998,7 +271247,10 @@
 "benjamin-britten",
 "s"
 ]
-]
+],
+"begin": 1906,
+"type": "Person",
+"mbid": "519dd32e-8f30-4380-8826-7aa99169e1bb"
 },
 {
 "id": "olivier-messiaen",
@@ -271059,7 +271311,10 @@
 "benjamin-britten",
 "s"
 ]
-]
+],
+"begin": 1908,
+"type": "Person",
+"mbid": "c6e5c5f4-984e-432a-87b8-b6afa288bca1"
 },
 {
 "id": "heitor-villa-lobos",
@@ -271116,7 +271371,10 @@
 "benjamin-britten",
 "s"
 ]
-]
+],
+"begin": 1887,
+"type": "Person",
+"mbid": "a8dbf22f-9788-4cf6-a0df-c9244384f295"
 },
 {
 "id": "benjamin-britten",
@@ -271173,7 +271431,10 @@
 "heitor-villa-lobos",
 "s"
 ]
-]
+],
+"begin": 1913,
+"type": "Person",
+"mbid": "49ae5227-605a-47a8-9b8e-cd89bf01a97c"
 },
 {
 "id": "pablo-casals",
@@ -271210,7 +271471,10 @@
 "mstislav-rostropovich",
 "s"
 ]
-]
+],
+"begin": 1876,
+"type": "Person",
+"mbid": "2fcffd9a-f02a-4a2c-8085-6257f918949d"
 },
 {
 "id": "glenn-gould",
@@ -271251,7 +271515,10 @@
 "mstislav-rostropovich",
 "s"
 ]
-]
+],
+"begin": 1932,
+"type": "Person",
+"mbid": "7002bf88-1269-4965-a772-4ba1e7a91eaa"
 },
 {
 "id": "herbert-von-karajan",
@@ -271288,7 +271555,10 @@
 "mstislav-rostropovich",
 "s"
 ]
-]
+],
+"begin": 1908,
+"type": "Person",
+"mbid": "d2ced2f1-6b58-47cf-ae87-5943e2ab6d99"
 },
 {
 "id": "jacqueline-du-pre",
@@ -271298,7 +271568,9 @@
 "albums": [
 {
 "t": "Elgar: Cello Concerto",
-"y": 1965
+"y": 1965,
+"v": 1,
+"mb": "f8f2cd9e-7ca1-32c1-8a77-44cc0ea7948c"
 }
 ],
 "subs": [
@@ -271325,7 +271597,10 @@
 "mstislav-rostropovich",
 "s"
 ]
-]
+],
+"begin": 1945,
+"type": "Person",
+"mbid": "6e26a58f-63e8-4397-8cb7-b9f46aedfd32"
 },
 {
 "id": "carlos-kleiber",
@@ -271362,7 +271637,10 @@
 "mstislav-rostropovich",
 "s"
 ]
-]
+],
+"begin": 1930,
+"type": "Person",
+"mbid": "9f83001a-fd49-4efb-a835-05ee6922a10d"
 },
 {
 "id": "mstislav-rostropovich",
@@ -271372,7 +271650,9 @@
 "albums": [
 {
 "t": "Bach: Cello Suites",
-"y": 1995
+"y": 1995,
+"v": 1,
+"mb": "91e4d18e-858e-44a7-9e43-15a0239fc84c"
 }
 ],
 "subs": [
@@ -271399,7 +271679,10 @@
 "carlos-kleiber",
 "s"
 ]
-]
+],
+"begin": 1927,
+"type": "Person",
+"mbid": "e2b294b7-f705-4317-a96b-fd94da3719e5"
 },
 {
 "id": "thomas-koner",
@@ -271409,7 +271692,9 @@
 "albums": [
 {
 "t": "Permafrost",
-"y": 1993
+"y": 1993,
+"v": 1,
+"mb": "24c944e9-ef5f-31c2-ba20-c744cdb5bb3a"
 }
 ],
 "subs": [
@@ -271436,7 +271721,10 @@
 "kammarheit",
 "s"
 ]
-]
+],
+"begin": 1965,
+"type": "Person",
+"mbid": "8d1a5451-a106-4cc8-86b7-9905d5f5238a"
 },
 {
 "id": "raison-d-etre",
@@ -271446,7 +271734,9 @@
 "albums": [
 {
 "t": "In Sadness, Silence and Solitude",
-"y": 1997
+"y": 1997,
+"v": 1,
+"mb": "727793aa-1c92-367c-83bb-347f957daa47"
 }
 ],
 "subs": [
@@ -271473,7 +271763,10 @@
 "kammarheit",
 "s"
 ]
-]
+],
+"begin": 1991,
+"type": "Group",
+"mbid": "1b7ef3e1-f3be-460d-ab5a-2ae848f1ab87"
 },
 {
 "id": "sleep-research-facility",
@@ -271483,7 +271776,9 @@
 "albums": [
 {
 "t": "Nostromo",
-"y": 2001
+"y": 2001,
+"v": 1,
+"mb": "aa8f3222-f657-3007-8d5b-0e32f4ffcbb4"
 }
 ],
 "subs": [
@@ -271510,7 +271805,9 @@
 "kammarheit",
 "s"
 ]
-]
+],
+"type": "Person",
+"mbid": "30b904a4-7ca3-4bc6-bbd7-7acb3dcc0ba8"
 },
 {
 "id": "atrium-carceri",
@@ -271520,7 +271817,9 @@
 "albums": [
 {
 "t": "Cellblock",
-"y": 2003
+"y": 2003,
+"v": 1,
+"mb": "4c62e2ab-14a1-3f88-92c1-d30a9107626d"
 }
 ],
 "subs": [
@@ -271547,7 +271846,10 @@
 "kammarheit",
 "s"
 ]
-]
+],
+"begin": 1977,
+"type": "Person",
+"mbid": "7ef4295f-90a1-432d-85a5-264d4eb6615a"
 },
 {
 "id": "kammarheit",
@@ -271557,7 +271859,9 @@
 "albums": [
 {
 "t": "The Starwheel",
-"y": 2005
+"y": 2005,
+"v": 1,
+"mb": "4837e8bc-5d76-37ee-b171-443a97246b55"
 }
 ],
 "subs": [
@@ -271584,7 +271888,9 @@
 "atrium-carceri",
 "s"
 ]
-]
+],
+"type": "Person",
+"mbid": "ccf9cc7f-28ef-4b98-9488-1d7eb41880bd"
 },
 {
 "id": "ymck",
@@ -271594,7 +271900,9 @@
 "albums": [
 {
 "t": "Family Music",
-"y": 2004
+"y": 2004,
+"v": 1,
+"mb": "d1c3322e-df2a-3596-b422-90d5bec041e5"
 }
 ],
 "subs": [
@@ -271617,7 +271925,10 @@
 "chipzel",
 "s"
 ]
-]
+],
+"begin": 2003,
+"type": "Group",
+"mbid": "3bd74fdb-a35e-4cad-bdd2-f2944c9db3d3"
 },
 {
 "id": "bit-shifter",
@@ -271627,7 +271938,9 @@
 "albums": [
 {
 "t": "Information Chase",
-"y": 2006
+"y": 2006,
+"v": 1,
+"mb": "c3717d21-e2ca-3e48-9533-d35c1c9b7315"
 }
 ],
 "subs": [
@@ -271650,7 +271963,9 @@
 "chipzel",
 "s"
 ]
-]
+],
+"type": "Person",
+"mbid": "09c26e52-0e3c-451a-8a7d-34e8ce7c1062"
 },
 {
 "id": "anamanaguchi",
@@ -271660,11 +271975,15 @@
 "albums": [
 {
 "t": "Dawn Metropolis",
-"y": 2009
+"y": 2009,
+"v": 1,
+"mb": "4d310d3a-1f9e-3b2b-a753-3632c2d28a4f"
 },
 {
 "t": "Endless Fantasy",
-"y": 2013
+"y": 2013,
+"v": 1,
+"mb": "9f95448e-6a68-4636-96ce-015169874a8c"
 }
 ],
 "subs": [
@@ -271687,7 +272006,10 @@
 "chipzel",
 "s"
 ]
-]
+],
+"begin": 2003,
+"type": "Group",
+"mbid": "e4d7cfe5-0bed-46cf-acad-ab9a4dcb7aa6"
 },
 {
 "id": "disasterpeace",
@@ -271721,7 +272043,10 @@
 "chipzel",
 "s"
 ]
-]
+],
+"begin": 1986,
+"type": "Person",
+"mbid": "8a562589-9650-45f6-ab82-332625c0bf2d"
 },
 {
 "id": "chipzel",
@@ -271731,7 +272056,9 @@
 "albums": [
 {
 "t": "Spectra",
-"y": 2014
+"y": 2013,
+"v": 1,
+"mb": "fcee5c91-1797-4789-b75f-129ca5cbadbe"
 }
 ],
 "subs": [
@@ -271754,7 +272081,10 @@
 "disasterpeace",
 "s"
 ]
-]
+],
+"begin": 1991,
+"type": "Person",
+"mbid": "a09cea0e-9d05-48f7-9507-7f60532cf53f"
 },
 {
 "id": "the-caretaker",
@@ -271764,11 +272094,15 @@
 "albums": [
 {
 "t": "Selected Memories from the Haunted Ballroom",
-"y": 2001
+"y": 1999,
+"v": 1,
+"mb": "a417c945-723c-3a3d-81a4-0d178ff36241"
 },
 {
 "t": "An Empty Bliss Beyond This World",
-"y": 2011
+"y": 2011,
+"v": 1,
+"mb": "4fc4a789-7a5d-4c2a-ab57-c3ddf51646c9"
 }
 ],
 "subs": [
@@ -271795,7 +272129,10 @@
 "pye-corner-audio",
 "s"
 ]
-]
+],
+"begin": 1974,
+"type": "Person",
+"mbid": "82c770d1-8c62-4f4d-9021-7bd8a097f7dd"
 },
 {
 "id": "belbury-poly",
@@ -271805,7 +272142,9 @@
 "albums": [
 {
 "t": "The Willows",
-"y": 2004
+"y": 2004,
+"v": 1,
+"mb": "393b0244-0669-3fed-a9de-28e48edf54bf"
 }
 ],
 "subs": [
@@ -271832,7 +272171,9 @@
 "pye-corner-audio",
 "s"
 ]
-]
+],
+"type": "Person",
+"mbid": "bed5e193-573f-4378-98a6-020a8fac350c"
 },
 {
 "id": "the-focus-group",
@@ -271842,7 +272183,9 @@
 "albums": [
 {
 "t": "We Are All Pan's People",
-"y": 2007
+"y": 2007,
+"v": 1,
+"mb": "a07ec491-f10c-3a30-94fe-610651920897"
 }
 ],
 "subs": [
@@ -271869,7 +272212,10 @@
 "pye-corner-audio",
 "s"
 ]
-]
+],
+"begin": 2004,
+"type": "Group",
+"mbid": "9e4b5152-1d7c-4800-827e-2daa339a5b54"
 },
 {
 "id": "the-advisory-circle",
@@ -271879,7 +272225,9 @@
 "albums": [
 {
 "t": "Other Channels",
-"y": 2008
+"y": 2008,
+"v": 1,
+"mb": "5b37a222-e988-3ab6-aeb2-c73d69d4b866"
 }
 ],
 "subs": [
@@ -271906,7 +272254,9 @@
 "pye-corner-audio",
 "s"
 ]
-]
+],
+"type": "Person",
+"mbid": "f3038c99-e176-46be-807c-7047f23fa3e4"
 },
 {
 "id": "pye-corner-audio",
@@ -271916,7 +272266,9 @@
 "albums": [
 {
 "t": "Sleep Games",
-"y": 2012
+"y": 2012,
+"v": 1,
+"mb": "8811240d-2f2d-471b-871d-c8ae6c4e0cb4"
 }
 ],
 "subs": [
@@ -271943,7 +272295,9 @@
 "the-advisory-circle",
 "s"
 ]
-]
+],
+"type": "Person",
+"mbid": "e191b962-717b-4976-a123-48280b648ab5"
 },
 {
 "id": "negativland",
@@ -271976,7 +272330,10 @@
 "john-oswald",
 "s"
 ]
-]
+],
+"begin": 1979,
+"type": "Group",
+"mbid": "78c1866f-92d8-4180-98ea-fe88121aa195"
 },
 {
 "id": "john-oswald",
@@ -272009,7 +272366,10 @@
 "negativland",
 "s"
 ]
-]
+],
+"begin": 1953,
+"type": "Person",
+"mbid": "3eff6744-25d0-4b85-880d-0d3c1f955fb3"
 },
 {
 "id": "miquel-brown",
@@ -272057,7 +272417,9 @@
 "albums": [
 {
 "t": "Heart First",
-"y": 1984
+"y": 1984,
+"v": 1,
+"mb": "175b4366-fbf1-37f3-af43-c1b6f42bcd31"
 }
 ],
 "subs": [
@@ -272084,7 +272446,10 @@
 "evelyn-thomas",
 "s"
 ]
-]
+],
+"begin": 1952,
+"type": "Person",
+"mbid": "bfa07730-ddc7-435c-870b-0b7af60c9dd0"
 },
 {
 "id": "evelyn-thomas",
@@ -272094,7 +272459,9 @@
 "albums": [
 {
 "t": "High Energy",
-"y": 1984
+"y": 1984,
+"v": 1,
+"mb": "87279da3-b88f-4b71-9ac4-9b60b2f87d1f"
 }
 ],
 "subs": [
@@ -272121,7 +272488,10 @@
 "hazell-dean",
 "s"
 ]
-]
+],
+"begin": 1953,
+"type": "Person",
+"mbid": "581d0ede-1cc9-4457-91f0-a5df738e9a31"
 },
 {
 "id": "debbie-deb",
@@ -272132,7 +272502,9 @@
 {
 "t": "When I Hear Music",
 "y": 1983,
-"k": "single"
+"k": "single",
+"v": 1,
+"mb": "c338025a-e04f-4d80-b86a-4876cafa8739"
 }
 ],
 "subs": [
@@ -272163,7 +272535,10 @@
 "information-society",
 "s"
 ]
-]
+],
+"begin": 1966,
+"type": "Person",
+"mbid": "eec5be10-3fb2-48b9-9cce-29c29934794e"
 },
 {
 "id": "shannon",
@@ -272173,7 +272548,9 @@
 "albums": [
 {
 "t": "Let the Music Play",
-"y": 1984
+"y": 1984,
+"v": 1,
+"mb": "9d4181f6-3137-35f6-b379-863d2681c244"
 }
 ],
 "subs": [
@@ -272204,7 +272581,10 @@
 "information-society",
 "s"
 ]
-]
+],
+"begin": 1958,
+"type": "Person",
+"mbid": "6d6faafd-2e49-4ec1-bedc-71c6f46f0dfd"
 },
 {
 "id": "lisa-lisa-cult-jam",
@@ -272214,7 +272594,9 @@
 "albums": [
 {
 "t": "Lisa Lisa & Cult Jam with Full Force",
-"y": 1985
+"y": 1985,
+"v": 1,
+"mb": "152b8cd7-a9cc-3f51-ad76-e198694f7822"
 }
 ],
 "subs": [
@@ -272245,7 +272627,10 @@
 "information-society",
 "s"
 ]
-]
+],
+"begin": 1985,
+"type": "Group",
+"mbid": "504456e7-65c3-4088-9e63-e2bf04fa1ed4"
 },
 {
 "id": "expose",
@@ -272255,7 +272640,9 @@
 "albums": [
 {
 "t": "Exposure",
-"y": 1987
+"y": 1987,
+"v": 1,
+"mb": "88482a4b-5ec1-3f17-8a83-e8f782bc3f1b"
 }
 ],
 "subs": [
@@ -272286,7 +272673,10 @@
 "information-society",
 "s"
 ]
-]
+],
+"begin": 1984,
+"type": "Group",
+"mbid": "c9a9f9c2-2396-446e-8220-603114bef4dc"
 },
 {
 "id": "tka",
@@ -272296,7 +272686,9 @@
 "albums": [
 {
 "t": "Scars of Love",
-"y": 1987
+"y": 1987,
+"v": 1,
+"mb": "6817fb17-db26-326a-88fb-b2fcdd2df244"
 }
 ],
 "subs": [
@@ -272327,7 +272719,10 @@
 "information-society",
 "s"
 ]
-]
+],
+"begin": 1984,
+"type": "Group",
+"mbid": "83a79452-dcb0-48d3-a7ea-2e0af86d7ebd"
 },
 {
 "id": "stevie-b",
@@ -272337,7 +272732,9 @@
 "albums": [
 {
 "t": "Party Your Body",
-"y": 1988
+"y": 1988,
+"v": 1,
+"mb": "683b3097-2f90-3abc-a336-77da2875ea8b"
 }
 ],
 "subs": [
@@ -272368,7 +272765,10 @@
 "information-society",
 "s"
 ]
-]
+],
+"begin": 1958,
+"type": "Person",
+"mbid": "d74c1850-6006-4334-8ad8-ab2306918442"
 },
 {
 "id": "information-society",
@@ -272378,7 +272778,9 @@
 "albums": [
 {
 "t": "Information Society",
-"y": 1988
+"y": 1988,
+"v": 1,
+"mb": "fb4c1296-1b31-3fe0-bbb1-d6844b8a192a"
 }
 ],
 "subs": [
@@ -272409,7 +272811,10 @@
 "stevie-b",
 "s"
 ]
-]
+],
+"begin": 1982,
+"type": "Group",
+"mbid": "051439e5-478e-4c03-8bea-774ad0c28c12"
 },
 {
 "id": "dead-or-alive",
@@ -272442,7 +272847,10 @@
 "bananarama",
 "s"
 ]
-]
+],
+"begin": 1980,
+"type": "Group",
+"mbid": "98720123-fcec-47be-9e88-29a310fb2942"
 },
 {
 "id": "rick-astley",
@@ -272475,7 +272883,10 @@
 "bananarama",
 "s"
 ]
-]
+],
+"begin": 1966,
+"type": "Person",
+"mbid": "db92a151-1ac2-438b-bc43-b82e149ddd50"
 },
 {
 "id": "mel-kim",
@@ -272508,7 +272919,10 @@
 "bananarama",
 "s"
 ]
-]
+],
+"begin": 1986,
+"type": "Group",
+"mbid": "7a9e37d6-4396-415b-80f6-4b23b1c041df"
 },
 {
 "id": "bananarama",
@@ -272541,7 +272955,10 @@
 "mel-kim",
 "s"
 ]
-]
+],
+"begin": 1979,
+"type": "Group",
+"mbid": "84d06499-0643-46b8-9e1f-45f743a53f5e"
 },
 {
 "id": "scooter",
@@ -272551,11 +272968,15 @@
 "albums": [
 {
 "t": "...And the Beat Goes On!",
-"y": 1995
+"y": 1995,
+"v": 1,
+"mb": "412d423f-9750-335c-8d68-463fe658ba55"
 },
 {
 "t": "No Time to Chill",
-"y": 1998
+"y": 1998,
+"v": 1,
+"mb": "4ef4ccbf-ec7e-3014-8ea1-059a1112b0bd"
 }
 ],
 "subs": [
@@ -272574,7 +272995,10 @@
 "darren-styles",
 "s"
 ]
-]
+],
+"begin": 1993,
+"type": "Group",
+"mbid": "83e59f23-3b0b-4304-834d-5bcafd5df6d2"
 },
 {
 "id": "showtek",
@@ -272584,7 +273008,9 @@
 "albums": [
 {
 "t": "Today Is Tomorrow",
-"y": 2007
+"y": 2007,
+"v": 1,
+"mb": "04daa9e5-1ce8-36c1-812c-fa04ca48f3e9"
 }
 ],
 "subs": [
@@ -272603,7 +273029,10 @@
 "darren-styles",
 "s"
 ]
-]
+],
+"begin": 2001,
+"type": "Group",
+"mbid": "5663c716-c38f-4454-99ce-5afb3c5af567"
 },
 {
 "id": "headhunterz",
@@ -272632,7 +273061,10 @@
 "darren-styles",
 "s"
 ]
-]
+],
+"begin": 1985,
+"type": "Person",
+"mbid": "79dbc936-adf2-4a29-8e01-c1fbe5613b0a"
 },
 {
 "id": "darren-styles",
@@ -272642,7 +273074,9 @@
 "albums": [
 {
 "t": "Skydivin'",
-"y": 2008
+"y": 2008,
+"v": 1,
+"mb": "08d57b76-dce8-38df-803b-a8140f57d081"
 }
 ],
 "subs": [
@@ -272661,7 +273095,10 @@
 "headhunterz",
 "s"
 ]
-]
+],
+"begin": 1975,
+"type": "Person",
+"mbid": "94bd816b-af21-44f8-aed7-99d49f8de3e9"
 },
 {
 "id": "mathematiques-modernes",
@@ -272671,7 +273108,9 @@
 "albums": [
 {
 "t": "Les Visiteurs du soir",
-"y": 1981
+"y": 1981,
+"v": 1,
+"mb": "2d26b4dc-9c02-3dc4-af32-1b97c8c3e95c"
 }
 ],
 "subs": [
@@ -272694,7 +273133,9 @@
 "solid-space",
 "s"
 ]
-]
+],
+"type": "Group",
+"mbid": "5964b961-573a-457f-859e-e6c2c8f01dfa"
 },
 {
 "id": "ike-yard",
@@ -272704,7 +273145,9 @@
 "albums": [
 {
 "t": "Ike Yard",
-"y": 1982
+"y": 1982,
+"v": 1,
+"mb": "7ba3aba8-e671-3670-b930-b978a23de609"
 }
 ],
 "subs": [
@@ -272727,7 +273170,10 @@
 "solid-space",
 "s"
 ]
-]
+],
+"begin": 1979,
+"type": "Group",
+"mbid": "fffbde49-3818-4ca5-8fca-4980d4328f4a"
 },
 {
 "id": "solid-space",
@@ -272737,7 +273183,9 @@
 "albums": [
 {
 "t": "Space Museum",
-"y": 1982
+"y": 1982,
+"v": 1,
+"mb": "c218ddbd-9f88-4097-ab55-354db7cb0eb9"
 }
 ],
 "subs": [
@@ -272760,7 +273208,10 @@
 "ike-yard",
 "s"
 ]
-]
+],
+"begin": 1980,
+"type": "Group",
+"mbid": "5b23257b-6cb8-4c0b-8fa1-1eeb564f97e2"
 },
 {
 "id": "wumpscut",
@@ -272770,7 +273221,9 @@
 "albums": [
 {
 "t": "Bunkertor 7",
-"y": 1997
+"y": 1995,
+"v": 1,
+"mb": "9fdb49db-7507-356e-bdc3-804c76033c24"
 }
 ],
 "subs": [
@@ -272801,7 +273254,10 @@
 "combichrist",
 "s"
 ]
-]
+],
+"begin": 1991,
+"type": "Group",
+"mbid": "e4e79264-c1ec-490c-b823-b2918204cd4f"
 },
 {
 "id": "velvet-acid-christ",
@@ -272811,7 +273267,9 @@
 "albums": [
 {
 "t": "Fun with Knives",
-"y": 1999
+"y": 1999,
+"v": 1,
+"mb": "7b765843-8092-3e03-986f-357e6e4af6c0"
 }
 ],
 "subs": [
@@ -272842,7 +273300,10 @@
 "combichrist",
 "s"
 ]
-]
+],
+"begin": 1990,
+"type": "Group",
+"mbid": "68898948-189b-4098-9f05-639333763b44"
 },
 {
 "id": "suicide-commando",
@@ -272852,7 +273313,9 @@
 "albums": [
 {
 "t": "Mindstrip",
-"y": 2000
+"y": 2000,
+"v": 1,
+"mb": "23bc33ed-bf04-3469-aca8-2339fcd93ebb"
 }
 ],
 "subs": [
@@ -272883,7 +273346,10 @@
 "combichrist",
 "s"
 ]
-]
+],
+"begin": 1986,
+"type": "Group",
+"mbid": "c37412cd-f0cc-4507-8825-48f95aef3624"
 },
 {
 "id": "hocico",
@@ -272893,7 +273359,9 @@
 "albums": [
 {
 "t": "Signos de aberración",
-"y": 2002
+"y": 2002,
+"v": 1,
+"mb": "55444087-a957-3581-8c8d-e3de5364bc32"
 }
 ],
 "subs": [
@@ -272924,7 +273392,10 @@
 "combichrist",
 "s"
 ]
-]
+],
+"begin": 1993,
+"type": "Group",
+"mbid": "b16fd684-831e-4128-8120-6626e76f88c6"
 },
 {
 "id": "combichrist",
@@ -272934,7 +273405,9 @@
 "albums": [
 {
 "t": "Joy of Gunz",
-"y": 2003
+"y": 2003,
+"v": 1,
+"mb": "d9ffee7f-f34d-38fc-8fe5-b5ca6a37cfcf"
 }
 ],
 "subs": [
@@ -272965,7 +273438,10 @@
 "hocico",
 "s"
 ]
-]
+],
+"begin": 2003,
+"type": "Group",
+"mbid": "c29f4522-f710-4bb5-a06b-d436fcc3b2fd"
 },
 {
 "id": "flume",
@@ -273002,7 +273478,10 @@
 "louis-the-child",
 "s"
 ]
-]
+],
+"begin": 1991,
+"type": "Person",
+"mbid": "35fd8d42-b4a6-4414-9827-8766bd0daa3c"
 },
 {
 "id": "porter-robinson",
@@ -273035,7 +273514,10 @@
 "louis-the-child",
 "s"
 ]
-]
+],
+"begin": 1992,
+"type": "Person",
+"mbid": "4ae36ade-1798-48c4-b06b-cc68b7d3d83f"
 },
 {
 "id": "san-holo",
@@ -273068,7 +273550,10 @@
 "louis-the-child",
 "s"
 ]
-]
+],
+"begin": 1990,
+"type": "Person",
+"mbid": "23101701-cecf-4c9b-9b4c-d6a249eac118"
 },
 {
 "id": "cashmere-cat",
@@ -273101,7 +273586,10 @@
 "louis-the-child",
 "s"
 ]
-]
+],
+"begin": 1987,
+"type": "Person",
+"mbid": "8fbcd70f-bf1e-4624-b94a-fcff6b0c637e"
 },
 {
 "id": "louis-the-child",
@@ -273134,7 +273622,10 @@
 "cashmere-cat",
 "s"
 ]
-]
+],
+"begin": 2012,
+"type": "Group",
+"mbid": "a56f9cc3-1569-4205-8514-9c5c545d724d"
 },
 {
 "id": "plug",
@@ -273144,7 +273635,9 @@
 "albums": [
 {
 "t": "Drum 'n' Bass for Papa",
-"y": 1996
+"y": 1996,
+"v": 1,
+"mb": "075b3229-b625-3039-8ec4-0453ddb95a36"
 }
 ],
 "subs": [
@@ -273163,7 +273656,10 @@
 "bogdan-raczynski",
 "s"
 ]
-]
+],
+"begin": 1973,
+"type": "Person",
+"mbid": "e334509f-5aa9-4596-8762-50a6c8a422f4"
 },
 {
 "id": "bogdan-raczynski",
@@ -273173,7 +273669,9 @@
 "albums": [
 {
 "t": "Samurai Math Beats",
-"y": 1999
+"y": 1999,
+"v": 1,
+"mb": "b35610b5-cbf2-3da8-8405-643f8b15e26e"
 }
 ],
 "subs": [
@@ -273192,7 +273690,10 @@
 "plug",
 "s"
 ]
-]
+],
+"begin": 1977,
+"type": "Person",
+"mbid": "9bc2888c-f4c8-4cfa-a2c6-7384f331fa01"
 },
 {
 "id": "pastor-troy",
@@ -273225,7 +273726,10 @@
 "soulja-boy",
 "s"
 ]
-]
+],
+"begin": 1977,
+"type": "Person",
+"mbid": "a016df3e-736e-415d-8026-d4c15552bbc1"
 },
 {
 "id": "ying-yang-twins",
@@ -273258,7 +273762,10 @@
 "soulja-boy",
 "s"
 ]
-]
+],
+"begin": 2000,
+"type": "Group",
+"mbid": "2e80ba15-ec0f-4bd4-b263-7e0671f38255"
 },
 {
 "id": "d4l",
@@ -273291,7 +273798,10 @@
 "soulja-boy",
 "s"
 ]
-]
+],
+"begin": 2003,
+"type": "Group",
+"mbid": "6e181837-c4da-4021-8227-d75ef7d65395"
 },
 {
 "id": "soulja-boy",
@@ -273324,7 +273834,10 @@
 "d4l",
 "s"
 ]
-]
+],
+"begin": 1990,
+"type": "Person",
+"mbid": "29eead4d-3793-4625-8727-c03edbb38b8b"
 },
 {
 "id": "the-x-ecutioners",
@@ -273334,11 +273847,15 @@
 "albums": [
 {
 "t": "X-Pressions",
-"y": 1997
+"y": 1997,
+"v": 1,
+"mb": "6b20eb45-c3dd-332b-97a3-144c4ff2fbe7"
 },
 {
 "t": "Built from Scratch",
-"y": 2002
+"y": 2002,
+"v": 1,
+"mb": "21cbaed3-034f-39a4-a345-aebe2a01215b"
 }
 ],
 "subs": [
@@ -273365,7 +273882,10 @@
 "c2c",
 "s"
 ]
-]
+],
+"begin": 1989,
+"type": "Group",
+"mbid": "9bb0ae46-c22c-499f-915f-9b4fc8d4f767"
 },
 {
 "id": "dj-qbert",
@@ -273375,7 +273895,9 @@
 "albums": [
 {
 "t": "Wave Twisters",
-"y": 1998
+"y": 1998,
+"v": 1,
+"mb": "0f3e7411-1a5b-3348-9b56-eebed99b1d03"
 }
 ],
 "subs": [
@@ -273402,7 +273924,10 @@
 "c2c",
 "s"
 ]
-]
+],
+"begin": 1969,
+"type": "Person",
+"mbid": "47b0af85-4a35-4909-8ab5-7f9a5ed37a48"
 },
 {
 "id": "mix-master-mike",
@@ -273412,7 +273937,9 @@
 "albums": [
 {
 "t": "Anti-Theft Device",
-"y": 1998
+"y": 1998,
+"v": 1,
+"mb": "c766d1e1-c3d3-3f89-a029-576c73f2adcd"
 }
 ],
 "subs": [
@@ -273439,7 +273966,10 @@
 "c2c",
 "s"
 ]
-]
+],
+"begin": 1970,
+"type": "Person",
+"mbid": "f874ea71-ab00-478b-a09a-d63a3e6e1677"
 },
 {
 "id": "kid-koala",
@@ -273449,7 +273979,9 @@
 "albums": [
 {
 "t": "Carpal Tunnel Syndrome",
-"y": 2000
+"y": 2000,
+"v": 1,
+"mb": "ac708859-66b3-3258-90b8-64d6b70f4c6e"
 }
 ],
 "subs": [
@@ -273476,7 +274008,10 @@
 "c2c",
 "s"
 ]
-]
+],
+"begin": 1974,
+"type": "Person",
+"mbid": "6080c60a-6e87-44a6-a1e1-e5ff3a613818"
 },
 {
 "id": "cut-chemist",
@@ -273486,7 +274021,9 @@
 "albums": [
 {
 "t": "The Audience's Listening",
-"y": 2006
+"y": 2006,
+"v": 1,
+"mb": "89b3d8eb-dcab-3472-aafe-660c275e38a2"
 }
 ],
 "subs": [
@@ -273513,7 +274050,10 @@
 "c2c",
 "s"
 ]
-]
+],
+"begin": 1972,
+"type": "Person",
+"mbid": "e0975164-e68b-45d6-9854-d5d0ce84e671"
 },
 {
 "id": "c2c",
@@ -273523,7 +274063,9 @@
 "albums": [
 {
 "t": "Tetra",
-"y": 2012
+"y": 2012,
+"v": 1,
+"mb": "75352b3a-e4ed-408d-82ee-8cc0dbc3d48c"
 }
 ],
 "subs": [
@@ -273550,7 +274092,10 @@
 "cut-chemist",
 "s"
 ]
-]
+],
+"begin": 1998,
+"type": "Group",
+"mbid": "b7b79181-af53-4496-be15-a7b7d7cbe71c"
 },
 {
 "id": "paris",
@@ -273587,7 +274132,10 @@
 "brother-ali",
 "s"
 ]
-]
+],
+"begin": 1967,
+"type": "Person",
+"mbid": "431945b6-0754-480a-8634-3e8c2f8ccf27"
 },
 {
 "id": "dead-prez",
@@ -273624,7 +274172,10 @@
 "brother-ali",
 "s"
 ]
-]
+],
+"begin": 1996,
+"type": "Group",
+"mbid": "3b02795b-bd2c-4aac-8f6c-e581514cc2d8"
 },
 {
 "id": "immortal-technique",
@@ -273661,7 +274212,10 @@
 "brother-ali",
 "s"
 ]
-]
+],
+"begin": 1978,
+"type": "Person",
+"mbid": "ef4db186-ff43-4708-a713-3ce1e05657a1"
 },
 {
 "id": "brother-ali",
@@ -273698,7 +274252,10 @@
 "immortal-technique",
 "s"
 ]
-]
+],
+"begin": 1977,
+"type": "Person",
+"mbid": "e0b267df-9e16-4fd3-abb2-b47e61e7a2aa"
 },
 {
 "id": "onyx",
@@ -273727,7 +274284,10 @@
 "m-o-p",
 "s"
 ]
-]
+],
+"begin": 1989,
+"type": "Group",
+"mbid": "fc0fa262-6197-4c29-8e22-22f0e369856a"
 },
 {
 "id": "smif-n-wessun",
@@ -273756,7 +274316,10 @@
 "m-o-p",
 "s"
 ]
-]
+],
+"begin": 1993,
+"type": "Group",
+"mbid": "6177f8df-469c-4e9d-a09f-524b29c4d849"
 },
 {
 "id": "m-o-p",
@@ -273785,7 +274348,10 @@
 "smif-n-wessun",
 "s"
 ]
-]
+],
+"begin": 1992,
+"type": "Group",
+"mbid": "dbe35fab-1b3a-469b-87f0-6a54ef8de3c4"
 },
 {
 "id": "uyama-hiroto",
@@ -273795,7 +274361,9 @@
 "albums": [
 {
 "t": "A Son of the Sun",
-"y": 2008
+"y": 2008,
+"v": 1,
+"mb": "268b369c-91a3-375c-8352-484dfd16853b"
 }
 ],
 "subs": [
@@ -273818,7 +274386,9 @@
 "tomppabeats",
 "s"
 ]
-]
+],
+"type": "Person",
+"mbid": "ff139930-ec21-4c01-8737-4e4c05bdd472"
 },
 {
 "id": "jinsang",
@@ -273828,7 +274398,9 @@
 "albums": [
 {
 "t": "Life",
-"y": 2016
+"y": 2016,
+"v": 1,
+"mb": "fbf3527e-4de5-4b05-ab04-68b1c0b1e20e"
 }
 ],
 "subs": [
@@ -273851,7 +274423,9 @@
 "tomppabeats",
 "s"
 ]
-]
+],
+"type": "Person",
+"mbid": "26772b25-dde6-4112-aca6-01b31482f441"
 },
 {
 "id": "tomppabeats",
@@ -273861,7 +274435,9 @@
 "albums": [
 {
 "t": "Harbor",
-"y": 2016
+"y": 2016,
+"v": 1,
+"mb": "c6a40ec3-af2e-4105-a066-0803622956fb"
 }
 ],
 "subs": [
@@ -273884,7 +274460,10 @@
 "jinsang",
 "s"
 ]
-]
+],
+"begin": 1997,
+"type": "Person",
+"mbid": "50e66415-ca79-4f18-9ba2-3b893b0fd32c"
 },
 {
 "id": "dj-jazzy-jeff-the-fresh-prince",
@@ -273929,7 +274508,10 @@
 "macklemore-ryan-lewis",
 "s"
 ]
-]
+],
+"begin": 1985,
+"type": "Group",
+"mbid": "a663d7d0-754b-40e2-9ea3-3c6c39fd5937"
 },
 {
 "id": "young-mc",
@@ -273974,7 +274556,10 @@
 "macklemore-ryan-lewis",
 "s"
 ]
-]
+],
+"begin": 1967,
+"type": "Person",
+"mbid": "693097c4-17ec-4bb8-9b7c-74a5a2a85723"
 },
 {
 "id": "mc-hammer",
@@ -274019,7 +274604,10 @@
 "macklemore-ryan-lewis",
 "s"
 ]
-]
+],
+"begin": 1962,
+"type": "Person",
+"mbid": "cba94150-9113-4017-acc2-a8cc0313a084"
 },
 {
 "id": "kris-kross",
@@ -274064,7 +274652,10 @@
 "macklemore-ryan-lewis",
 "s"
 ]
-]
+],
+"begin": 1991,
+"type": "Group",
+"mbid": "bf61e8ff-7621-4655-8ebd-68210645c5e9"
 },
 {
 "id": "puff-daddy-the-family",
@@ -274109,7 +274700,10 @@
 "macklemore-ryan-lewis",
 "s"
 ]
-]
+],
+"begin": 1997,
+"type": "Group",
+"mbid": "2072f699-049a-4b78-b039-317a1c7cff94"
 },
 {
 "id": "nelly",
@@ -274154,7 +274748,10 @@
 "macklemore-ryan-lewis",
 "s"
 ]
-]
+],
+"begin": 1974,
+"type": "Person",
+"mbid": "811900b2-68fc-4d41-8bad-69b7a1f4d628"
 },
 {
 "id": "the-black-eyed-peas",
@@ -274199,7 +274796,8 @@
 "macklemore-ryan-lewis",
 "s"
 ]
-]
+],
+"mbid": "20bf92d9-484e-4e7b-a2fe-e69e4f933321"
 },
 {
 "id": "macklemore-ryan-lewis",
@@ -274244,7 +274842,10 @@
 "the-black-eyed-peas",
 "s"
 ]
-]
+],
+"begin": 2009,
+"type": "Group",
+"mbid": "97b226c8-7140-4da3-91ac-15e62e131a81"
 },
 {
 "id": "prefuse-73",
@@ -274281,7 +274882,10 @@
 "machinedrum",
 "s"
 ]
-]
+],
+"begin": 1976,
+"type": "Person",
+"mbid": "fc61dd75-880b-44ba-9ba9-c7b643d33413"
 },
 {
 "id": "dabrye",
@@ -274291,7 +274895,9 @@
 "albums": [
 {
 "t": "Two/Three",
-"y": 2006
+"y": 2006,
+"v": 1,
+"mb": "dc0c7b59-2223-3bf2-8f5c-8eaa43a074b3"
 }
 ],
 "subs": [
@@ -274318,7 +274924,9 @@
 "machinedrum",
 "s"
 ]
-]
+],
+"type": "Person",
+"mbid": "ce0afedf-1a1d-4051-a147-08d035b466b0"
 },
 {
 "id": "hudson-mohawke",
@@ -274328,7 +274936,9 @@
 "albums": [
 {
 "t": "Butter",
-"y": 2009
+"y": 2009,
+"v": 1,
+"mb": "cc766d2b-4703-449e-a5aa-949f27776b9c"
 }
 ],
 "subs": [
@@ -274355,7 +274965,10 @@
 "machinedrum",
 "s"
 ]
-]
+],
+"begin": 1986,
+"type": "Person",
+"mbid": "3d403d44-36ce-465c-ad43-ae877e65adc4"
 },
 {
 "id": "rustie",
@@ -274365,7 +274978,9 @@
 "albums": [
 {
 "t": "Glass Swords",
-"y": 2011
+"y": 2011,
+"v": 1,
+"mb": "a30a39ac-d182-47a3-95e0-e463a43dfa06"
 }
 ],
 "subs": [
@@ -274392,7 +275007,10 @@
 "machinedrum",
 "s"
 ]
-]
+],
+"begin": 1983,
+"type": "Person",
+"mbid": "7ebe7b0c-1e4b-4825-972e-2a618ec584de"
 },
 {
 "id": "machinedrum",
@@ -274402,7 +275020,9 @@
 "albums": [
 {
 "t": "Room(s)",
-"y": 2011
+"y": 2011,
+"v": 1,
+"mb": "c35ded09-4756-4587-8cb3-46150e27c78f"
 }
 ],
 "subs": [
@@ -274429,7 +275049,10 @@
 "rustie",
 "s"
 ]
-]
+],
+"begin": 1982,
+"type": "Person",
+"mbid": "d1785218-d8f4-4a83-a33d-8cf737eef918"
 },
 {
 "id": "uicideboy",
@@ -274439,7 +275062,9 @@
 "albums": [
 {
 "t": "I Want to Die in New Orleans",
-"y": 2018
+"y": 2018,
+"v": 1,
+"mb": "beed277a-c190-42db-86c7-446a39f6a5fd"
 }
 ],
 "subs": [
@@ -274458,7 +275083,10 @@
 "scarlxrd",
 "s"
 ]
-]
+],
+"begin": 2013,
+"type": "Group",
+"mbid": "ef326b3d-61f0-4379-aca0-21237d696d63"
 },
 {
 "id": "ghostemane",
@@ -274472,7 +275100,9 @@
 },
 {
 "t": "Anti-Icon",
-"y": 2020
+"y": 2020,
+"v": 1,
+"mb": "e9cdae82-eacc-4dd2-b550-acd6a9f0a1c3"
 }
 ],
 "subs": [
@@ -274491,7 +275121,10 @@
 "scarlxrd",
 "s"
 ]
-]
+],
+"begin": 1991,
+"type": "Person",
+"mbid": "1989dd59-7f11-4c90-9450-4d728ed07fb0"
 },
 {
 "id": "city-morgue",
@@ -274520,7 +275153,9 @@
 "scarlxrd",
 "s"
 ]
-]
+],
+"type": "Person",
+"mbid": "1753c1f6-a9b4-4645-a57c-1c05ab48e29f"
 },
 {
 "id": "scarlxrd",
@@ -274530,7 +275165,9 @@
 "albums": [
 {
 "t": "Dxxm",
-"y": 2018
+"y": 2018,
+"v": 1,
+"mb": "1ec4ca54-2cc9-491c-ac90-4ab4d09cecde"
 }
 ],
 "subs": [
@@ -274549,7 +275186,10 @@
 "city-morgue",
 "s"
 ]
-]
+],
+"begin": 1994,
+"type": "Person",
+"mbid": "f03c0c1d-eca8-4386-bdf7-566b6f950c3a"
 },
 {
 "id": "tee-grizzley",
@@ -274559,7 +275199,9 @@
 "albums": [
 {
 "t": "My Moment",
-"y": 2017
+"y": 2017,
+"v": 1,
+"mb": "59daa7a0-260f-4cbc-b27c-caa5e1c056ed"
 }
 ],
 "subs": [
@@ -274578,7 +275220,10 @@
 "veeze",
 "s"
 ]
-]
+],
+"begin": 1994,
+"type": "Person",
+"mbid": "babeb28b-5142-4af9-a3c5-9987315f1fc3"
 },
 {
 "id": "sada-baby",
@@ -274588,7 +275233,9 @@
 "albums": [
 {
 "t": "Bartier Bounty",
-"y": 2019
+"y": 2019,
+"v": 1,
+"mb": "a1892d80-ad59-468e-aa5c-35a6b62cdad5"
 }
 ],
 "subs": [
@@ -274607,7 +275254,10 @@
 "veeze",
 "s"
 ]
-]
+],
+"begin": 1992,
+"type": "Person",
+"mbid": "6aa62195-a483-4667-bd6b-8e16efd77944"
 },
 {
 "id": "babyface-ray",
@@ -274617,7 +275267,9 @@
 "albums": [
 {
 "t": "Mob",
-"y": 2022
+"y": 2022,
+"v": 1,
+"mb": "8fd7437d-92d9-4198-9ffd-6b65a949572a"
 }
 ],
 "subs": [
@@ -274636,7 +275288,10 @@
 "veeze",
 "s"
 ]
-]
+],
+"begin": 1991,
+"type": "Person",
+"mbid": "d82481ab-4f2e-4fd7-af2f-9dbaa38704da"
 },
 {
 "id": "veeze",
@@ -274646,7 +275301,9 @@
 "albums": [
 {
 "t": "Ganger",
-"y": 2023
+"y": 2023,
+"v": 1,
+"mb": "611531b2-2146-4d3b-a4c8-408b0eb7dabb"
 }
 ],
 "subs": [
@@ -274665,7 +275322,9 @@
 "babyface-ray",
 "s"
 ]
-]
+],
+"type": "Person",
+"mbid": "a98813f5-9b93-44c3-b479-b826c778f165"
 },
 {
 "id": "brinsley-schwarz",
@@ -274675,7 +275334,9 @@
 "albums": [
 {
 "t": "Silver Pistol",
-"y": 1972
+"y": 1972,
+"v": 1,
+"mb": "0bed6492-6738-38b0-9329-0fa708a412ae"
 }
 ],
 "subs": [
@@ -274714,7 +275375,10 @@
 "dave-edmunds",
 "s"
 ]
-]
+],
+"begin": 1969,
+"type": "Group",
+"mbid": "ebbd8491-967a-4a83-8bbc-496b89be029f"
 },
 {
 "id": "ducks-deluxe",
@@ -274724,7 +275388,9 @@
 "albums": [
 {
 "t": "Ducks Deluxe",
-"y": 1974
+"y": 1974,
+"v": 1,
+"mb": "a6cd5e55-df08-3ba2-a054-b90bdac7aeba"
 }
 ],
 "subs": [
@@ -274763,7 +275429,10 @@
 "dave-edmunds",
 "s"
 ]
-]
+],
+"begin": 1972,
+"type": "Group",
+"mbid": "987bb1be-2043-48fa-8f16-02ffd54d15c1"
 },
 {
 "id": "kilburn-and-the-high-roads",
@@ -274773,7 +275442,9 @@
 "albums": [
 {
 "t": "Handsome",
-"y": 1975
+"y": 1975,
+"v": 1,
+"mb": "bd906566-6457-34f8-bdec-3c6f18f135a4"
 }
 ],
 "subs": [
@@ -274812,7 +275483,10 @@
 "dave-edmunds",
 "s"
 ]
-]
+],
+"begin": 1970,
+"type": "Group",
+"mbid": "dc3c0dd0-f2da-477e-b5ed-4a2d99036348"
 },
 {
 "id": "eddie-and-the-hot-rods",
@@ -274822,7 +275496,9 @@
 "albums": [
 {
 "t": "Teenage Depression",
-"y": 1976
+"y": 1976,
+"v": 1,
+"mb": "f65ef414-20fa-4fa2-bed2-237f1858e5f1"
 }
 ],
 "subs": [
@@ -274861,7 +275537,10 @@
 "dave-edmunds",
 "s"
 ]
-]
+],
+"begin": 1975,
+"type": "Group",
+"mbid": "e062ce8b-19cc-4308-b37b-f62b7adfb6c2"
 },
 {
 "id": "graham-parker-the-rumour",
@@ -274871,7 +275550,9 @@
 "albums": [
 {
 "t": "Howlin' Wind",
-"y": 1976
+"y": 1976,
+"v": 1,
+"mb": "e189ad3d-7fd7-35e4-bbf7-0f6eabb9e3af"
 }
 ],
 "subs": [
@@ -274910,7 +275591,10 @@
 "dave-edmunds",
 "s"
 ]
-]
+],
+"begin": 1976,
+"type": "Group",
+"mbid": "c4e861e5-42d5-4d9c-ac84-4862ed12f585"
 },
 {
 "id": "nick-lowe",
@@ -274920,7 +275604,9 @@
 "albums": [
 {
 "t": "Jesus of Cool",
-"y": 1978
+"y": 1978,
+"v": 1,
+"mb": "6db13ca9-11d0-300e-80da-f37b70a5ab46"
 }
 ],
 "subs": [
@@ -274959,7 +275645,10 @@
 "dave-edmunds",
 "s"
 ]
-]
+],
+"begin": 1949,
+"type": "Person",
+"mbid": "a3d5a6bf-c86d-44d3-969b-f345620009c6"
 },
 {
 "id": "dave-edmunds",
@@ -274969,7 +275658,9 @@
 "albums": [
 {
 "t": "Repeat When Necessary",
-"y": 1979
+"y": 1979,
+"v": 1,
+"mb": "17b6f43e-0f1b-3e24-84e7-c01ae0dbc047"
 }
 ],
 "subs": [
@@ -275008,7 +275699,10 @@
 "nick-lowe",
 "s"
 ]
-]
+],
+"begin": 1944,
+"type": "Person",
+"mbid": "ec4b6d29-527c-4cc0-89bb-8a4775f350d0"
 },
 {
 "id": "little-feat",
@@ -275045,7 +275739,10 @@
 "john-hiatt",
 "s"
 ]
-]
+],
+"begin": 1969,
+"type": "Group",
+"mbid": "9b106beb-12b5-4525-8025-42e295a2b90a"
 },
 {
 "id": "the-blasters",
@@ -275082,7 +275779,10 @@
 "john-hiatt",
 "s"
 ]
-]
+],
+"begin": 1979,
+"type": "Group",
+"mbid": "ce0a5b20-7485-4074-85c8-bdb6a3668d12"
 },
 {
 "id": "john-hiatt",
@@ -275119,7 +275819,10 @@
 "the-blasters",
 "s"
 ]
-]
+],
+"begin": 1952,
+"type": "Person",
+"mbid": "e78202c9-7717-435c-9aac-dd5ebc4e64d5"
 },
 {
 "id": "mother-s-finest",
@@ -275156,7 +275859,10 @@
 "fishbone",
 "s"
 ]
-]
+],
+"begin": 1972,
+"type": "Group",
+"mbid": "7b38a145-7137-4c61-8d04-89ade521a6fc"
 },
 {
 "id": "fishbone",
@@ -275193,7 +275899,10 @@
 "mother-s-finest",
 "s"
 ]
-]
+],
+"begin": 1979,
+"type": "Group",
+"mbid": "9f3764c0-c9f4-4e20-b7a8-9993124fb1b2"
 },
 {
 "id": "colosseum",
@@ -275230,7 +275939,10 @@
 "brand-x",
 "s"
 ]
-]
+],
+"begin": 1968,
+"type": "Group",
+"mbid": "76613929-cd74-4e16-9fc1-b8fd1dda8368"
 },
 {
 "id": "nucleus",
@@ -275267,7 +275979,10 @@
 "brand-x",
 "s"
 ]
-]
+],
+"begin": 1969,
+"type": "Group",
+"mbid": "02614aa0-a9f2-4f0f-85c2-2aea518deb03"
 },
 {
 "id": "brand-x",
@@ -275304,7 +276019,10 @@
 "nucleus",
 "s"
 ]
-]
+],
+"begin": 1976,
+"type": "Group",
+"mbid": "097c86bc-b2b6-4791-833b-39b5385fe3e6"
 },
 {
 "id": "the-electric-prunes",
@@ -275341,7 +276059,10 @@
 "kula-shaker",
 "s"
 ]
-]
+],
+"begin": 1965,
+"type": "Group",
+"mbid": "8cb8b329-e152-4394-80d0-6aab033ec16c"
 },
 {
 "id": "big-brother-the-holding-company",
@@ -275352,6 +276073,8 @@
 {
 "t": "Cheap Thrills",
 "y": 1968,
+"v": 1,
+"mb": "02de8887-e93b-3ea6-8b6d-de072a159bba",
 "c": [
 "Pitchfork 60s #163",
 "NME 500 #315",
@@ -275383,7 +276106,10 @@
 "kula-shaker",
 "s"
 ]
-]
+],
+"begin": 1965,
+"type": "Group",
+"mbid": "3cf5a3be-25ef-4408-98fe-e66fee536be1"
 },
 {
 "id": "blue-cheer",
@@ -275420,7 +276146,10 @@
 "kula-shaker",
 "s"
 ]
-]
+],
+"begin": 1966,
+"type": "Group",
+"mbid": "523b52d7-a819-4111-9085-69fc269c9638"
 },
 {
 "id": "iron-butterfly",
@@ -275457,7 +276186,10 @@
 "kula-shaker",
 "s"
 ]
-]
+],
+"begin": 1966,
+"type": "Group",
+"mbid": "3da3e7e1-e817-47e8-8624-635df4aedbe6"
 },
 {
 "id": "quicksilver-messenger-service",
@@ -275494,7 +276226,10 @@
 "kula-shaker",
 "s"
 ]
-]
+],
+"begin": 1965,
+"type": "Group",
+"mbid": "cbb5f92c-b4a3-4804-b57d-e14d2c0f95f5"
 },
 {
 "id": "kula-shaker",
@@ -275531,7 +276266,10 @@
 "quicksilver-messenger-service",
 "s"
 ]
-]
+],
+"begin": 1995,
+"type": "Group",
+"mbid": "9403a688-503e-464e-bb37-84626c57bb42"
 },
 {
 "id": "filter",
@@ -275568,7 +276306,9 @@
 "stabbing-westward",
 "s"
 ]
-]
+],
+"type": "Group",
+"mbid": "c8f0b459-ad49-4d5b-b534-5c5f101fbb17"
 },
 {
 "id": "stabbing-westward",
@@ -275605,7 +276345,10 @@
 "filter",
 "s"
 ]
-]
+],
+"begin": 1985,
+"type": "Group",
+"mbid": "6f29020d-49c1-4e26-869a-0603d14b7ca7"
 },
 {
 "id": "candlebox",
@@ -275650,7 +276393,10 @@
 "nickelback",
 "s"
 ]
-]
+],
+"begin": 1991,
+"type": "Group",
+"mbid": "8e9516ba-f417-47dd-a8a5-8998b94553f8"
 },
 {
 "id": "bush",
@@ -275695,7 +276441,10 @@
 "nickelback",
 "s"
 ]
-]
+],
+"begin": 1992,
+"type": "Group",
+"mbid": "93ccd76c-3790-4435-a8bf-02bc26294b93"
 },
 {
 "id": "silverchair",
@@ -275740,7 +276489,10 @@
 "nickelback",
 "s"
 ]
-]
+],
+"begin": 1992,
+"type": "Group",
+"mbid": "b0799818-22cb-4564-8e68-3c410d0722ee"
 },
 {
 "id": "collective-soul",
@@ -275785,7 +276537,10 @@
 "nickelback",
 "s"
 ]
-]
+],
+"begin": 1992,
+"type": "Group",
+"mbid": "aa266ac7-d919-4132-982e-76cbd95591a7"
 },
 {
 "id": "matchbox-twenty",
@@ -275830,7 +276585,10 @@
 "nickelback",
 "s"
 ]
-]
+],
+"begin": 1996,
+"type": "Group",
+"mbid": "75af9d25-cf32-49c0-9192-60bd8e9784e6"
 },
 {
 "id": "creed",
@@ -275875,7 +276633,10 @@
 "nickelback",
 "s"
 ]
-]
+],
+"begin": 1995,
+"type": "Group",
+"mbid": "4b1a830b-0a1f-42e5-b8d5-1d6743912e99"
 },
 {
 "id": "nickelback",
@@ -275920,7 +276681,10 @@
 "creed",
 "s"
 ]
-]
+],
+"begin": 1995,
+"type": "Group",
+"mbid": "bc710bcf-8815-42cf-bad2-3f1d12246aeb"
 },
 {
 "id": "black-tambourine",
@@ -275962,7 +276726,10 @@
 "wavves",
 "s"
 ]
-]
+],
+"begin": 1989,
+"type": "Group",
+"mbid": "8cf2cf86-fb95-4a93-be6b-37d98d3df506"
 },
 {
 "id": "velocity-girl",
@@ -276003,7 +276770,10 @@
 "wavves",
 "s"
 ]
-]
+],
+"begin": 1989,
+"type": "Group",
+"mbid": "b199e343-e7f2-4840-8111-6cdb62945025"
 },
 {
 "id": "eric-s-trip",
@@ -276044,7 +276814,10 @@
 "wavves",
 "s"
 ]
-]
+],
+"begin": 1990,
+"type": "Group",
+"mbid": "fe6365d4-74f3-4706-9aea-d061a394722d"
 },
 {
 "id": "times-new-viking",
@@ -276085,7 +276858,10 @@
 "wavves",
 "s"
 ]
-]
+],
+"begin": 2005,
+"type": "Group",
+"mbid": "b1c76fbc-2ce7-4437-bc7b-2f03b9a73157"
 },
 {
 "id": "vivian-girls",
@@ -276126,7 +276902,10 @@
 "wavves",
 "s"
 ]
-]
+],
+"begin": 2007,
+"type": "Group",
+"mbid": "d0676301-7ffc-4ff6-8b38-f8aeb8553115"
 },
 {
 "id": "wavves",
@@ -276167,7 +276946,10 @@
 "vivian-girls",
 "s"
 ]
-]
+],
+"begin": 2008,
+"type": "Group",
+"mbid": "763cf642-45ad-42ed-a1c3-e977eaa3b260"
 },
 {
 "id": "horslips",
@@ -276204,7 +276986,10 @@
 "wolfstone",
 "s"
 ]
-]
+],
+"begin": 1970,
+"type": "Group",
+"mbid": "cdec5425-518d-4311-925b-ffbce165f4a0"
 },
 {
 "id": "big-country",
@@ -276241,7 +277026,10 @@
 "wolfstone",
 "s"
 ]
-]
+],
+"begin": 1981,
+"type": "Group",
+"mbid": "b4013ff1-d7ce-4b1a-af6e-e0b19ca7f378"
 },
 {
 "id": "runrig",
@@ -276278,7 +277066,10 @@
 "wolfstone",
 "s"
 ]
-]
+],
+"begin": 1973,
+"type": "Group",
+"mbid": "b55a7c9f-5a25-4a70-86ab-9dc07ff8dc10"
 },
 {
 "id": "the-waterboys",
@@ -276315,7 +277106,10 @@
 "wolfstone",
 "s"
 ]
-]
+],
+"begin": 1983,
+"type": "Group",
+"mbid": "21666405-49f8-44f6-94bb-e064f202f7ba"
 },
 {
 "id": "wolfstone",
@@ -276352,7 +277146,10 @@
 "the-waterboys",
 "s"
 ]
-]
+],
+"begin": 1989,
+"type": "Group",
+"mbid": "ae84c607-8cf1-49a2-a38e-7aead9115202"
 },
 {
 "id": "supertramp",
@@ -276389,7 +277186,10 @@
 "keane",
 "s"
 ]
-]
+],
+"begin": 1969,
+"type": "Group",
+"mbid": "d2ff6b6b-fc30-48dc-8952-06f9d8fc64f8"
 },
 {
 "id": "ben-folds-five",
@@ -276422,7 +277222,10 @@
 "keane",
 "s"
 ]
-]
+],
+"begin": 1993,
+"type": "Group",
+"mbid": "abe2669a-a612-4bf6-9193-bb4f4b8a9088"
 },
 {
 "id": "keane",
@@ -276455,7 +277258,10 @@
 "ben-folds-five",
 "s"
 ]
-]
+],
+"begin": 1995,
+"type": "Group",
+"mbid": "c7020c6d-cae9-4db3-92a7-e5c561cbad50"
 },
 {
 "id": "10cc",
@@ -276496,7 +277302,10 @@
 "japan",
 "s"
 ]
-]
+],
+"begin": 1972,
+"type": "Group",
+"mbid": "f37c537b-3557-4031-bfd6-ab63ced32854"
 },
 {
 "id": "be-bop-deluxe",
@@ -276537,7 +277346,10 @@
 "japan",
 "s"
 ]
-]
+],
+"begin": 1972,
+"type": "Group",
+"mbid": "96742ec2-b733-4ac6-b493-7e056a43b357"
 },
 {
 "id": "japan",
@@ -276578,7 +277390,10 @@
 "be-bop-deluxe",
 "s"
 ]
-]
+],
+"begin": 1974,
+"type": "Group",
+"mbid": "697e7111-5630-4c77-83f3-39821bacc61a"
 },
 {
 "id": "heroin",
@@ -276588,7 +277403,9 @@
 "albums": [
 {
 "t": "Heroin",
-"y": 1993
+"y": 1993,
+"v": 1,
+"mb": "2c55bf7c-4897-37ed-b293-901ab558ebe5"
 }
 ],
 "subs": [
@@ -276623,7 +277440,10 @@
 "la-dispute",
 "s"
 ]
-]
+],
+"begin": 1991,
+"type": "Group",
+"mbid": "b0731d32-dbee-43fe-93df-5c9cef923eb4"
 },
 {
 "id": "orchid",
@@ -276633,10 +277453,12 @@
 "albums": [
 {
 "t": "Chaos Is Me",
-"y": 1999
+"y": 1999,
+"v": 1,
+"mb": "206828c3-0026-31db-8412-655a831f4af2"
 },
 {
-"t": "Gatefold",
+"t": "Orchid",
 "y": 2002
 }
 ],
@@ -276672,7 +277494,10 @@
 "la-dispute",
 "s"
 ]
-]
+],
+"begin": 1997,
+"type": "Group",
+"mbid": "6cba59a1-6fa4-4d6c-acaf-451c46281d15"
 },
 {
 "id": "jeromes-dream",
@@ -276682,7 +277507,9 @@
 "albums": [
 {
 "t": "Seeing Means More Than Safety",
-"y": 2000
+"y": 2000,
+"v": 1,
+"mb": "4b4a1aba-ffbd-399a-8156-0de942d94162"
 }
 ],
 "subs": [
@@ -276717,7 +277544,10 @@
 "la-dispute",
 "s"
 ]
-]
+],
+"begin": 1997,
+"type": "Group",
+"mbid": "1b52a2f1-31bf-4360-8c4f-459a340dad98"
 },
 {
 "id": "saetia",
@@ -276728,7 +277558,9 @@
 {
 "t": "A Retrospective",
 "y": 2001,
-"k": "compil"
+"k": "compil",
+"v": 1,
+"mb": "3645d7da-ad41-3106-bf12-c430370bad23"
 }
 ],
 "subs": [
@@ -276763,7 +277595,10 @@
 "la-dispute",
 "s"
 ]
-]
+],
+"begin": 1997,
+"type": "Group",
+"mbid": "cd4f7c44-9ff3-4660-9f93-170fef83edfd"
 },
 {
 "id": "pg-99",
@@ -276773,7 +277608,9 @@
 "albums": [
 {
 "t": "Document #8",
-"y": 2001
+"y": 2001,
+"v": 1,
+"mb": "0517d283-296d-388b-a4ce-ca0752de2d55"
 }
 ],
 "subs": [
@@ -276808,7 +277645,10 @@
 "la-dispute",
 "s"
 ]
-]
+],
+"begin": 1998,
+"type": "Group",
+"mbid": "7a3320fe-ec80-444b-ae06-503dbaf7293a"
 },
 {
 "id": "city-of-caterpillar",
@@ -276818,7 +277658,9 @@
 "albums": [
 {
 "t": "City of Caterpillar",
-"y": 2002
+"y": 2002,
+"v": 1,
+"mb": "f5ea41d8-ef6e-3c88-a62e-6063a165a503"
 }
 ],
 "subs": [
@@ -276853,7 +277695,10 @@
 "la-dispute",
 "s"
 ]
-]
+],
+"begin": 2000,
+"type": "Group",
+"mbid": "a39f32cc-1369-4d2b-8236-a2a464332bb2"
 },
 {
 "id": "envy",
@@ -276863,11 +277708,15 @@
 "albums": [
 {
 "t": "A Dead Sinking Story",
-"y": 2003
+"y": 2003,
+"v": 1,
+"mb": "cdbf3f0a-26e8-3c69-b028-0d843fcc6a4c"
 },
 {
 "t": "Insomniac Doze",
-"y": 2006
+"y": 2006,
+"v": 1,
+"mb": "35ff7e77-9b58-3b5b-a617-778bedf4ee43"
 }
 ],
 "subs": [
@@ -276902,7 +277751,10 @@
 "la-dispute",
 "s"
 ]
-]
+],
+"begin": 1992,
+"type": "Group",
+"mbid": "8c4519da-59e7-44b5-868d-350dffb30b51"
 },
 {
 "id": "la-dispute",
@@ -276912,7 +277764,9 @@
 "albums": [
 {
 "t": "Somewhere at the Bottom of the River Between Vega and Altair",
-"y": 2008
+"y": 2008,
+"v": 1,
+"mb": "ab152f07-4fb8-3068-951d-47720622ac6d"
 }
 ],
 "subs": [
@@ -276947,7 +277801,10 @@
 "envy",
 "s"
 ]
-]
+],
+"begin": 2004,
+"type": "Group",
+"mbid": "2ec89bcc-5bf9-4d2a-ac5e-44b7496d115a"
 },
 {
 "id": "agnostic-front",
@@ -276957,7 +277814,9 @@
 "albums": [
 {
 "t": "Victim in Pain",
-"y": 1984
+"y": 1984,
+"v": 1,
+"mb": "48cce2bc-1bd7-3842-996d-a90d1bfe4483"
 }
 ],
 "subs": [
@@ -276988,7 +277847,10 @@
 "sick-of-it-all",
 "s"
 ]
-]
+],
+"begin": 1980,
+"type": "Group",
+"mbid": "40b8a690-94e4-4c82-ad0f-73f4b841e46a"
 },
 {
 "id": "cro-mags",
@@ -276998,7 +277860,9 @@
 "albums": [
 {
 "t": "The Age of Quarrel",
-"y": 1986
+"y": 1986,
+"v": 1,
+"mb": "eb781e95-4c6a-3f55-9222-b6514b5795a9"
 }
 ],
 "subs": [
@@ -277029,7 +277893,10 @@
 "sick-of-it-all",
 "s"
 ]
-]
+],
+"begin": 1982,
+"type": "Group",
+"mbid": "9ffa627f-32c2-4cb1-bfad-00cf348abc70"
 },
 {
 "id": "youth-of-today",
@@ -277039,11 +277906,15 @@
 "albums": [
 {
 "t": "Break Down the Walls",
-"y": 1986
+"y": 1986,
+"v": 1,
+"mb": "7d0e92a6-2386-32c7-bd89-29fc6a90b197"
 },
 {
 "t": "We're Not in This Alone",
-"y": 1988
+"y": 1988,
+"v": 1,
+"mb": "f7e373f4-f745-30c4-8426-15ab582d1f78"
 }
 ],
 "subs": [
@@ -277074,7 +277945,10 @@
 "sick-of-it-all",
 "s"
 ]
-]
+],
+"begin": 1985,
+"type": "Group",
+"mbid": "9ca27db4-f127-4aeb-ae87-29e21f558c13"
 },
 {
 "id": "bold",
@@ -277084,7 +277958,9 @@
 "albums": [
 {
 "t": "Speak Out",
-"y": 1988
+"y": 1988,
+"v": 1,
+"mb": "1672aed5-6a7f-3dce-ae53-4224d5a45c6d"
 }
 ],
 "subs": [
@@ -277115,7 +277991,9 @@
 "sick-of-it-all",
 "s"
 ]
-]
+],
+"type": "Group",
+"mbid": "b024b1bd-2020-4b7c-83f7-4660133c89fa"
 },
 {
 "id": "gorilla-biscuits",
@@ -277125,7 +278003,9 @@
 "albums": [
 {
 "t": "Start Today",
-"y": 1989
+"y": 1989,
+"v": 1,
+"mb": "2076b5a3-b2c6-37f9-890d-3afcff50bd23"
 }
 ],
 "subs": [
@@ -277156,7 +278036,10 @@
 "sick-of-it-all",
 "s"
 ]
-]
+],
+"begin": 1987,
+"type": "Group",
+"mbid": "0320a32e-b781-40df-bf48-5cb5ee842762"
 },
 {
 "id": "judge",
@@ -277166,7 +278049,9 @@
 "albums": [
 {
 "t": "Bringin' It Down",
-"y": 1989
+"y": 1989,
+"v": 1,
+"mb": "2dd5b7a1-a9ea-3ccc-b957-3708bd753fc7"
 }
 ],
 "subs": [
@@ -277197,7 +278082,10 @@
 "sick-of-it-all",
 "s"
 ]
-]
+],
+"begin": 1987,
+"type": "Group",
+"mbid": "3827fbb6-e219-4e2d-9af8-35cc9a7d8d8e"
 },
 {
 "id": "sick-of-it-all",
@@ -277207,7 +278095,9 @@
 "albums": [
 {
 "t": "Blood, Sweat and No Tears",
-"y": 1989
+"y": 1989,
+"v": 1,
+"mb": "2982b044-7e29-383c-964e-b8d112f738c4"
 }
 ],
 "subs": [
@@ -277238,7 +278128,10 @@
 "judge",
 "s"
 ]
-]
+],
+"begin": 1986,
+"type": "Group",
+"mbid": "e204ed91-3684-4561-b29b-d0b53f8459a7"
 },
 {
 "id": "lifetime",
@@ -277248,11 +278141,15 @@
 "albums": [
 {
 "t": "Hello Bastards",
-"y": 1995
+"y": 1995,
+"v": 1,
+"mb": "aa340fa7-d621-386f-a39e-482edef0798f"
 },
 {
 "t": "Jersey's Best Dancers",
-"y": 1997
+"y": 1997,
+"v": 1,
+"mb": "cb27e802-b33a-36a8-bd51-6ac41665fdea"
 }
 ],
 "subs": [
@@ -277283,7 +278180,10 @@
 "verse",
 "s"
 ]
-]
+],
+"begin": 1990,
+"type": "Group",
+"mbid": "c9329809-8510-45b9-9202-5640398ddaee"
 },
 {
 "id": "kid-dynamite",
@@ -277293,7 +278193,9 @@
 "albums": [
 {
 "t": "Kid Dynamite",
-"y": 1998
+"y": 1998,
+"v": 1,
+"mb": "9486ff17-6001-321a-a324-d59bc86d6cbb"
 }
 ],
 "subs": [
@@ -277324,7 +278226,10 @@
 "verse",
 "s"
 ]
-]
+],
+"begin": 1997,
+"type": "Group",
+"mbid": "c5300096-cfb0-4801-b146-166e2d02f08a"
 },
 {
 "id": "ignite",
@@ -277334,7 +278239,9 @@
 "albums": [
 {
 "t": "A Place Called Home",
-"y": 2000
+"y": 2000,
+"v": 1,
+"mb": "f30944da-06ca-3ce3-ac24-ca30dbf21fae"
 }
 ],
 "subs": [
@@ -277365,7 +278272,10 @@
 "verse",
 "s"
 ]
-]
+],
+"begin": 1993,
+"type": "Group",
+"mbid": "4d9fb84a-8104-48c1-aa16-21f53c9053cc"
 },
 {
 "id": "strike-anywhere",
@@ -277375,7 +278285,9 @@
 "albums": [
 {
 "t": "Change Is a Sound",
-"y": 2001
+"y": 2001,
+"v": 1,
+"mb": "d7d91132-acb2-3683-89e8-f0d79ea4f561"
 }
 ],
 "subs": [
@@ -277406,7 +278318,10 @@
 "verse",
 "s"
 ]
-]
+],
+"begin": 1999,
+"type": "Group",
+"mbid": "ac82cb46-f2b2-4f99-9cfa-d0c322a4ba16"
 },
 {
 "id": "comeback-kid",
@@ -277416,7 +278331,9 @@
 "albums": [
 {
 "t": "Wake the Dead",
-"y": 2005
+"y": 2005,
+"v": 1,
+"mb": "567a2d10-4764-3d2c-9b24-a6867aaa598b"
 }
 ],
 "subs": [
@@ -277447,7 +278364,10 @@
 "verse",
 "s"
 ]
-]
+],
+"begin": 2001,
+"type": "Group",
+"mbid": "6d152109-c447-446d-9a06-3621c920bebd"
 },
 {
 "id": "have-heart",
@@ -277457,7 +278377,9 @@
 "albums": [
 {
 "t": "The Things We Carry",
-"y": 2006
+"y": 2006,
+"v": 1,
+"mb": "80ccc475-b7e5-35bb-a0cf-e23d1e8a0210"
 }
 ],
 "subs": [
@@ -277488,7 +278410,10 @@
 "verse",
 "s"
 ]
-]
+],
+"begin": 2002,
+"type": "Group",
+"mbid": "e519e012-e1a3-4592-b3f6-5a16227ab654"
 },
 {
 "id": "verse",
@@ -277498,7 +278423,9 @@
 "albums": [
 {
 "t": "Aggression",
-"y": 2008
+"y": 2008,
+"v": 1,
+"mb": "13d43b0e-72d1-32ad-9c08-73902b60d981"
 }
 ],
 "subs": [
@@ -277529,7 +278456,10 @@
 "have-heart",
 "s"
 ]
-]
+],
+"begin": 2000,
+"type": "Group",
+"mbid": "3337159b-9147-43e9-a257-a0f03a7bf923"
 },
 {
 "id": "the-gun-club",
@@ -277539,7 +278469,9 @@
 "albums": [
 {
 "t": "Fire of Love",
-"y": 1981
+"y": 1981,
+"v": 1,
+"mb": "95b4ac0b-3286-3208-8821-b292ab88dfac"
 }
 ],
 "subs": [
@@ -277566,7 +278498,10 @@
 "the-beat-farmers",
 "s"
 ]
-]
+],
+"begin": 1979,
+"type": "Group",
+"mbid": "e78cc47f-9b89-4ef7-86f8-8f9df4f9dac9"
 },
 {
 "id": "rank-and-file",
@@ -277576,7 +278511,9 @@
 "albums": [
 {
 "t": "Sundown",
-"y": 1982
+"y": 1982,
+"v": 1,
+"mb": "11d4e6e2-90f9-3776-8f5a-d017521cc802"
 }
 ],
 "subs": [
@@ -277603,7 +278540,10 @@
 "the-beat-farmers",
 "s"
 ]
-]
+],
+"begin": 1981,
+"type": "Group",
+"mbid": "2ea03b2b-1826-4338-b92c-cf061f873d07"
 },
 {
 "id": "the-long-ryders",
@@ -277613,7 +278553,9 @@
 "albums": [
 {
 "t": "Native Sons",
-"y": 1984
+"y": 1984,
+"v": 1,
+"mb": "a39ba96d-f782-3292-be82-a8d2ee3e0ff0"
 }
 ],
 "subs": [
@@ -277640,7 +278582,10 @@
 "the-beat-farmers",
 "s"
 ]
-]
+],
+"begin": 1981,
+"type": "Group",
+"mbid": "c26ba79c-dedc-4eae-b42f-1a68ddc3c104"
 },
 {
 "id": "jason-the-scorchers",
@@ -277650,7 +278595,9 @@
 "albums": [
 {
 "t": "Lost & Found",
-"y": 1985
+"y": 1985,
+"v": 1,
+"mb": "97c6325c-e349-3c53-99ac-5df793dbcccd"
 }
 ],
 "subs": [
@@ -277677,7 +278624,10 @@
 "the-beat-farmers",
 "s"
 ]
-]
+],
+"begin": 1981,
+"type": "Group",
+"mbid": "ff168ff4-cc8e-43c6-bda6-44a232f15da8"
 },
 {
 "id": "the-beat-farmers",
@@ -277687,7 +278637,9 @@
 "albums": [
 {
 "t": "Tales of the New West",
-"y": 1985
+"y": 1985,
+"v": 1,
+"mb": "7a643460-ffe1-3c86-b9c9-78c592d03f15"
 }
 ],
 "subs": [
@@ -277714,7 +278666,10 @@
 "jason-the-scorchers",
 "s"
 ]
-]
+],
+"begin": 1983,
+"type": "Group",
+"mbid": "fa5d4d6f-bfca-4412-869e-def05b4974bb"
 },
 {
 "id": "pansy-division",
@@ -277724,7 +278679,9 @@
 "albums": [
 {
 "t": "Undressed",
-"y": 1993
+"y": 1993,
+"v": 1,
+"mb": "1a4a98c7-a2fb-4554-9266-f3ea69532b7e"
 }
 ],
 "subs": [
@@ -277747,7 +278704,10 @@
 "the-need",
 "s"
 ]
-]
+],
+"begin": 1991,
+"type": "Group",
+"mbid": "a7c3f0e1-027a-4f1f-800a-c115422f96f3"
 },
 {
 "id": "fifth-column",
@@ -277780,7 +278740,10 @@
 "the-need",
 "s"
 ]
-]
+],
+"begin": 1981,
+"type": "Group",
+"mbid": "fedb1e5c-b673-4e93-9e56-cd871792715e"
 },
 {
 "id": "tribe-8",
@@ -277790,7 +278753,9 @@
 "albums": [
 {
 "t": "Fist City",
-"y": 1995
+"y": 1995,
+"v": 1,
+"mb": "8f5ca18b-e894-3984-bb6a-0602195f20ed"
 }
 ],
 "subs": [
@@ -277813,7 +278778,10 @@
 "the-need",
 "s"
 ]
-]
+],
+"begin": 1991,
+"type": "Group",
+"mbid": "10df0f02-bd7c-4193-91aa-dc3222e0f37d"
 },
 {
 "id": "the-need",
@@ -277823,7 +278791,9 @@
 "albums": [
 {
 "t": "The Need",
-"y": 1997
+"y": 1997,
+"v": 1,
+"mb": "e54fdf43-4644-3054-9329-a7d03a32f02c"
 }
 ],
 "subs": [
@@ -277846,7 +278816,10 @@
 "tribe-8",
 "s"
 ]
-]
+],
+"begin": 1996,
+"type": "Group",
+"mbid": "d569b477-55e7-4487-8a26-dda5a6ddf3c8"
 },
 {
 "id": "units",
@@ -277856,7 +278829,9 @@
 "albums": [
 {
 "t": "Digital Stimulation",
-"y": 1980
+"y": 1980,
+"v": 1,
+"mb": "6a8765ce-00c2-3c56-8561-9aa2d6b48ca9"
 }
 ],
 "subs": [
@@ -277875,7 +278850,10 @@
 "lost-sounds",
 "s"
 ]
-]
+],
+"begin": 1978,
+"type": "Group",
+"mbid": "a08d716e-a51e-4a02-8092-93c3b0fb1322"
 },
 {
 "id": "nervous-gender",
@@ -277885,7 +278863,9 @@
 "albums": [
 {
 "t": "Music from Hell",
-"y": 1981
+"y": 1981,
+"v": 1,
+"mb": "67988932-5b36-3916-a1da-6ba4134b4ce7"
 }
 ],
 "subs": [
@@ -277904,7 +278884,10 @@
 "lost-sounds",
 "s"
 ]
-]
+],
+"begin": 1978,
+"type": "Group",
+"mbid": "fa39d1ff-d84b-4606-ac91-e91beec7a381"
 },
 {
 "id": "lost-sounds",
@@ -277914,7 +278897,9 @@
 "albums": [
 {
 "t": "Black-Wave",
-"y": 2001
+"y": 2001,
+"v": 1,
+"mb": "ef8d2eac-effb-3d63-9c0b-de033d8e74d1"
 }
 ],
 "subs": [
@@ -277933,7 +278918,10 @@
 "nervous-gender",
 "s"
 ]
-]
+],
+"begin": 1999,
+"type": "Group",
+"mbid": "6f5a8a70-7b4c-456b-8efe-fe9d983d4773"
 },
 {
 "id": "necrophobic",
@@ -277943,7 +278931,9 @@
 "albums": [
 {
 "t": "The Nocturnal Silence",
-"y": 1993
+"y": 1993,
+"v": 1,
+"mb": "86189784-23b7-3bb8-8095-1befe931d3c4"
 }
 ],
 "subs": [
@@ -277974,7 +278964,10 @@
 "dawn",
 "s"
 ]
-]
+],
+"begin": 1989,
+"type": "Group",
+"mbid": "76bea740-9961-400e-845c-33c189ad9eda"
 },
 {
 "id": "dissection",
@@ -277984,7 +278977,9 @@
 "albums": [
 {
 "t": "Storm of the Light's Bane",
-"y": 1995
+"y": 1995,
+"v": 1,
+"mb": "e6cebdb0-4116-39d1-a944-2138b8a7af7c"
 }
 ],
 "subs": [
@@ -278015,7 +279010,10 @@
 "dawn",
 "s"
 ]
-]
+],
+"begin": 1989,
+"type": "Group",
+"mbid": "92d48f3d-a9cb-4011-a002-2e9ac3a6843d"
 },
 {
 "id": "naglfar",
@@ -278025,7 +279023,9 @@
 "albums": [
 {
 "t": "Vittra",
-"y": 1995
+"y": 1995,
+"v": 1,
+"mb": "9555f7d1-24ab-31fa-aa51-466c8bb28e52"
 }
 ],
 "subs": [
@@ -278056,7 +279056,10 @@
 "dawn",
 "s"
 ]
-]
+],
+"begin": 1992,
+"type": "Group",
+"mbid": "320112c6-9a63-4c2b-b0cc-d2b88fce290a"
 },
 {
 "id": "unanimated",
@@ -278066,7 +279069,9 @@
 "albums": [
 {
 "t": "Ancient God of Evil",
-"y": 1995
+"y": 1995,
+"v": 1,
+"mb": "3b90191a-2cc3-36ed-a023-36cc643b1f07"
 }
 ],
 "subs": [
@@ -278097,7 +279102,10 @@
 "dawn",
 "s"
 ]
-]
+],
+"begin": 1986,
+"type": "Group",
+"mbid": "7f33e393-1827-4c2b-9bbd-e69a67b3d45e"
 },
 {
 "id": "sacramentum",
@@ -278107,7 +279115,9 @@
 "albums": [
 {
 "t": "Far Away from the Sun",
-"y": 1996
+"y": 1996,
+"v": 1,
+"mb": "af31346e-1ded-328c-b98a-c2931b7d4183"
 }
 ],
 "subs": [
@@ -278138,7 +279148,10 @@
 "dawn",
 "s"
 ]
-]
+],
+"begin": 1990,
+"type": "Group",
+"mbid": "67673557-2310-41d3-83b9-e6e0cb1d65d5"
 },
 {
 "id": "vinterland",
@@ -278148,7 +279161,9 @@
 "albums": [
 {
 "t": "Welcome My Last Chapter",
-"y": 1996
+"y": 1996,
+"v": 1,
+"mb": "acd83c49-be8d-3cf5-b8d3-f123bf032252"
 }
 ],
 "subs": [
@@ -278179,7 +279194,10 @@
 "dawn",
 "s"
 ]
-]
+],
+"begin": 1992,
+"type": "Group",
+"mbid": "47ff2b65-3a24-47c5-9639-b918d31e00db"
 },
 {
 "id": "dawn",
@@ -278189,7 +279207,9 @@
 "albums": [
 {
 "t": "Slaughtersun (Crown of the Triarchy)",
-"y": 1998
+"y": 1998,
+"v": 1,
+"mb": "685f4106-021a-3612-9b45-70d9cb141108"
 }
 ],
 "subs": [
@@ -278220,7 +279240,10 @@
 "vinterland",
 "s"
 ]
-]
+],
+"begin": 1990,
+"type": "Group",
+"mbid": "d54d92ca-bf64-4730-bc86-32624e04747d"
 },
 {
 "id": "graveland",
@@ -278230,7 +279253,9 @@
 "albums": [
 {
 "t": "Thousand Swords",
-"y": 1995
+"y": 1995,
+"v": 1,
+"mb": "7fe50b5f-f287-3426-a99b-fd92006cc0d5"
 }
 ],
 "subs": [
@@ -278253,7 +279278,10 @@
 "negura-bunget",
 "s"
 ]
-]
+],
+"begin": 1991,
+"type": "Group",
+"mbid": "bee4943f-f762-4ae1-a27a-a3c15069b616"
 },
 {
 "id": "nokturnal-mortum",
@@ -278286,7 +279314,10 @@
 "negura-bunget",
 "s"
 ]
-]
+],
+"begin": 1994,
+"type": "Group",
+"mbid": "656a7ed6-fb23-4bc3-a7f2-90406ca86fc9"
 },
 {
 "id": "primordial",
@@ -278296,7 +279327,9 @@
 "albums": [
 {
 "t": "The Gathering Wilderness",
-"y": 2005
+"y": 2005,
+"v": 1,
+"mb": "9152efcf-7247-3be5-83ab-30dec8c28adc"
 }
 ],
 "subs": [
@@ -278319,7 +279352,10 @@
 "negura-bunget",
 "s"
 ]
-]
+],
+"begin": 1987,
+"type": "Group",
+"mbid": "eacf66a8-8ea0-41e4-879e-fcc61bcb03f0"
 },
 {
 "id": "negura-bunget",
@@ -278329,7 +279365,9 @@
 "albums": [
 {
 "t": "Om",
-"y": 2006
+"y": 2006,
+"v": 1,
+"mb": "fb2eba6e-a173-3da2-84dd-85867c58713d"
 }
 ],
 "subs": [
@@ -278350,6 +279388,139 @@
 ],
 [
 "primordial",
+"s"
+]
+],
+"begin": 1995,
+"type": "Group",
+"mbid": "aeeeaab0-7262-4eef-aa80-198c98b2ba95"
+},
+{
+"id": "knocked-loose",
+"name": "Knocked Loose",
+"country": "US",
+"g": "",
+"albums": [
+{
+"t": "Laugh Tracks",
+"y": 2016
+},
+{
+"t": "A Different Shade of Blue",
+"y": 2019
+},
+{
+"t": "You Won't Go Before You're Supposed To",
+"y": 2024
+}
+],
+"subs": [
+"metalcore-mathcore"
+],
+"sim": [
+[
+"converge",
+"s"
+],
+[
+"the-dillinger-escape-plan",
+"s"
+],
+[
+"botch",
+"s"
+],
+[
+"killswitch-engage",
+"s"
+],
+[
+"poison-the-well",
+"s"
+],
+[
+"every-time-i-die",
+"s"
+],
+[
+"code-orange",
+"s"
+],
+[
+"architects",
+"s"
+],
+[
+"jinjer",
+"s"
+],
+[
+"asking-alexandria",
+"s"
+]
+]
+},
+{
+"id": "landmvrks",
+"name": "Landmvrks",
+"country": "FR",
+"g": "",
+"albums": [
+{
+"t": "Fantasy",
+"y": 2018
+},
+{
+"t": "Lost in the Waves",
+"y": 2021
+},
+{
+"t": "The Darkest Place I've Ever Been",
+"y": 2023
+}
+],
+"subs": [
+"metalcore-mathcore"
+],
+"sim": [
+[
+"converge",
+"s"
+],
+[
+"the-dillinger-escape-plan",
+"s"
+],
+[
+"botch",
+"s"
+],
+[
+"killswitch-engage",
+"s"
+],
+[
+"poison-the-well",
+"s"
+],
+[
+"every-time-i-die",
+"s"
+],
+[
+"code-orange",
+"s"
+],
+[
+"architects",
+"s"
+],
+[
+"jinjer",
+"s"
+],
+[
+"asking-alexandria",
 "s"
 ]
 ]
@@ -278393,7 +279564,10 @@
 "final-fantasy",
 "s"
 ]
-]
+],
+"begin": 1991,
+"type": "Group",
+"mbid": "49c4378b-3c36-4c5a-8999-8d936e74f39b"
 },
 {
 "id": "the-magnetic-fields",
@@ -278434,7 +279608,10 @@
 "final-fantasy",
 "s"
 ]
-]
+],
+"begin": 1990,
+"type": "Group",
+"mbid": "3ff72a59-f39d-411d-9f93-2d4a86413013"
 },
 {
 "id": "final-fantasy",
@@ -278475,7 +279652,8 @@
 "the-magnetic-fields",
 "s"
 ]
-]
+],
+"mbid": "1d11bf14-cc28-4a52-a962-8bd51d5336f1"
 },
 {
 "id": "shop-assistants",
@@ -278512,7 +279690,10 @@
 "talulah-gosh",
 "s"
 ]
-]
+],
+"begin": 1984,
+"type": "Group",
+"mbid": "eb526f04-1dd0-42eb-8386-1ff6579926a1"
 },
 {
 "id": "the-field-mice",
@@ -278522,7 +279703,9 @@
 "albums": [
 {
 "t": "Snowball",
-"y": 1989
+"y": 1989,
+"v": 1,
+"mb": "b345e91e-9cb4-3bc7-ba7f-af5a8e038632"
 }
 ],
 "subs": [
@@ -278549,7 +279732,10 @@
 "talulah-gosh",
 "s"
 ]
-]
+],
+"begin": 1988,
+"type": "Group",
+"mbid": "7a86ff6f-cdfc-4ac3-97ca-6a48b8d1b8cd"
 },
 {
 "id": "tiger-trap",
@@ -278559,7 +279745,9 @@
 "albums": [
 {
 "t": "Tiger Trap",
-"y": 1993
+"y": 1993,
+"v": 1,
+"mb": "32f3a7b2-8da3-3fbd-88e6-6f505cf2196d"
 }
 ],
 "subs": [
@@ -278586,7 +279774,10 @@
 "talulah-gosh",
 "s"
 ]
-]
+],
+"begin": 1992,
+"type": "Group",
+"mbid": "7903b54d-b1ce-4061-91ef-4e8b25fbdc33"
 },
 {
 "id": "the-pastels",
@@ -278596,7 +279787,9 @@
 "albums": [
 {
 "t": "Mobile Safari",
-"y": 1995
+"y": 1995,
+"v": 1,
+"mb": "200f323b-09ca-3cbb-a6fe-a24a9d06d765"
 }
 ],
 "subs": [
@@ -278623,7 +279816,10 @@
 "talulah-gosh",
 "s"
 ]
-]
+],
+"begin": 1982,
+"type": "Group",
+"mbid": "9d6108ad-dbc2-4bf1-a746-edc1044d2749"
 },
 {
 "id": "talulah-gosh",
@@ -278634,7 +279830,9 @@
 {
 "t": "Backwash",
 "y": 1996,
-"k": "compil"
+"k": "compil",
+"v": 1,
+"mb": "44305031-9f5d-3016-8e9b-7bc997c0b49c"
 }
 ],
 "subs": [
@@ -278661,7 +279859,10 @@
 "the-pastels",
 "s"
 ]
-]
+],
+"begin": 1986,
+"type": "Group",
+"mbid": "bba6e208-a089-431e-9a52-177d0ba6b4dc"
 },
 {
 "id": "lali-puna",
@@ -278706,7 +279907,10 @@
 "passion-pit",
 "s"
 ]
-]
+],
+"begin": 1998,
+"type": "Group",
+"mbid": "1b0b533e-9a62-4a95-9c68-f2e140dde9da"
 },
 {
 "id": "passion-pit",
@@ -278751,7 +279955,10 @@
 "lali-puna",
 "s"
 ]
-]
+],
+"begin": 2007,
+"type": "Group",
+"mbid": "daeec599-bf5d-4428-994a-e76ba5f86e2f"
 },
 {
 "id": "the-millennium",
@@ -278788,7 +279995,9 @@
 "the-apples-in-stereo",
 "s"
 ]
-]
+],
+"type": "Group",
+"mbid": "2ba70e66-ec59-4083-89bb-60ec67e624b8"
 },
 {
 "id": "tomorrow",
@@ -278825,7 +280034,10 @@
 "the-apples-in-stereo",
 "s"
 ]
-]
+],
+"begin": 1965,
+"type": "Group",
+"mbid": "0be8eb1c-a6a2-4a43-9585-bcf63e4d9bb7"
 },
 {
 "id": "the-olivia-tremor-control",
@@ -278862,7 +280074,10 @@
 "the-apples-in-stereo",
 "s"
 ]
-]
+],
+"begin": 1992,
+"type": "Group",
+"mbid": "d62842be-03d8-414b-a8d6-36f4b3b563ed"
 },
 {
 "id": "the-apples-in-stereo",
@@ -278899,7 +280114,10 @@
 "the-olivia-tremor-control",
 "s"
 ]
-]
+],
+"begin": 1993,
+"type": "Group",
+"mbid": "ea075268-e5ea-40f7-b9c3-68b039218a88"
 },
 {
 "id": "yosui-inoue",
@@ -278932,7 +280150,10 @@
 "akina-nakamori",
 "s"
 ]
-]
+],
+"begin": 1948,
+"type": "Person",
+"mbid": "278ee887-eea4-432c-81c7-f0fa8790d5fb"
 },
 {
 "id": "pink-lady",
@@ -278966,7 +280187,8 @@
 "akina-nakamori",
 "s"
 ]
-]
+],
+"mbid": "df6c60bb-55ec-407e-bb97-985f19f8eb93"
 },
 {
 "id": "momoe-yamaguchi",
@@ -279000,7 +280222,10 @@
 "akina-nakamori",
 "s"
 ]
-]
+],
+"begin": 1959,
+"type": "Person",
+"mbid": "85c1ff8e-b819-416d-9b73-5be468f7211a"
 },
 {
 "id": "akina-nakamori",
@@ -279033,7 +280258,10 @@
 "momoe-yamaguchi",
 "s"
 ]
-]
+],
+"begin": 1965,
+"type": "Person",
+"mbid": "9f18e7f6-08e8-4b85-a5d9-070a60ee522a"
 },
 {
 "id": "r-stevie-moore",
@@ -279043,7 +280271,9 @@
 "albums": [
 {
 "t": "Phonography",
-"y": 1976
+"y": 1976,
+"v": 1,
+"mb": "9bb45cb9-04af-3a1f-9957-60700c272dd8"
 }
 ],
 "subs": [
@@ -279066,7 +280296,10 @@
 "ford-lopatin",
 "s"
 ]
-]
+],
+"begin": 1952,
+"type": "Person",
+"mbid": "6ac67c73-2833-4af3-b2e7-3bec5a7e3f85"
 },
 {
 "id": "nite-jewel",
@@ -279076,7 +280309,9 @@
 "albums": [
 {
 "t": "Good Evening",
-"y": 2008
+"y": 2008,
+"v": 1,
+"mb": "c3cf508c-2967-4cee-b37a-264c0762e774"
 }
 ],
 "subs": [
@@ -279099,7 +280334,10 @@
 "ford-lopatin",
 "s"
 ]
-]
+],
+"begin": 2008,
+"type": "Group",
+"mbid": "0d58f45e-1a53-4dc3-bea6-16836f03aa1d"
 },
 {
 "id": "ariel-pink-s-haunted-graffiti",
@@ -279109,7 +280347,9 @@
 "albums": [
 {
 "t": "Before Today",
-"y": 2010
+"y": 2010,
+"v": 1,
+"mb": "a7ba0972-7ab4-4e11-8d0d-edfc0caada77"
 }
 ],
 "subs": [
@@ -279132,7 +280372,9 @@
 "ford-lopatin",
 "s"
 ]
-]
+],
+"type": "Group",
+"mbid": "4ac6c2fd-daad-4c31-b266-017c79d2e9a9"
 },
 {
 "id": "james-ferraro",
@@ -279142,7 +280384,9 @@
 "albums": [
 {
 "t": "Far Side Virtual",
-"y": 2011
+"y": 2011,
+"v": 1,
+"mb": "8d495828-ef6e-4058-88cc-f8dc73e25848"
 }
 ],
 "subs": [
@@ -279165,7 +280409,10 @@
 "ford-lopatin",
 "s"
 ]
-]
+],
+"begin": 1986,
+"type": "Person",
+"mbid": "2ad18a65-2298-4902-aae9-fe81c111bb09"
 },
 {
 "id": "ford-lopatin",
@@ -279175,7 +280422,9 @@
 "albums": [
 {
 "t": "Channel Pressure",
-"y": 2011
+"y": 2011,
+"v": 1,
+"mb": "f37ee031-8fa4-4aa8-a9a7-003893011760"
 }
 ],
 "subs": [
@@ -279198,7 +280447,10 @@
 "james-ferraro",
 "s"
 ]
-]
+],
+"begin": 2011,
+"type": "Group",
+"mbid": "57e21541-b070-4a7a-81f0-7988548f0f78"
 },
 {
 "id": "barry-manilow",
@@ -279231,7 +280483,10 @@
 "michael-bolton",
 "s"
 ]
-]
+],
+"begin": 1943,
+"type": "Person",
+"mbid": "7bb60591-46f3-4147-b692-1814a87e832e"
 },
 {
 "id": "michael-bolton",
@@ -279264,7 +280519,10 @@
 "barry-manilow",
 "s"
 ]
-]
+],
+"begin": 1953,
+"type": "Person",
+"mbid": "e8bee5d1-a3a5-4c1a-ada4-f1ca22101e84"
 },
 {
 "id": "ray-conniff",
@@ -279274,7 +280532,9 @@
 "albums": [
 {
 "t": "'s Wonderful!",
-"y": 1956
+"y": 1956,
+"v": 1,
+"mb": "040dc6a4-4162-4527-84fc-c718109371b1"
 }
 ],
 "subs": [
@@ -279309,7 +280569,10 @@
 "combustible-edison",
 "s"
 ]
-]
+],
+"begin": 1916,
+"type": "Person",
+"mbid": "b84dfb67-c437-4ccc-b512-1073fd4612eb"
 },
 {
 "id": "bert-kaempfert",
@@ -279319,7 +280582,9 @@
 "albums": [
 {
 "t": "Wonderland by Night",
-"y": 1960
+"y": 1960,
+"v": 1,
+"mb": "e23fa725-91ae-3d1f-a766-34ddb637c601"
 }
 ],
 "subs": [
@@ -279354,7 +280619,10 @@
 "combustible-edison",
 "s"
 ]
-]
+],
+"begin": 1923,
+"type": "Person",
+"mbid": "9d0828bc-702d-4c89-b66f-4954958b8e11"
 },
 {
 "id": "herb-alpert-the-tijuana-brass",
@@ -279364,7 +280632,9 @@
 "albums": [
 {
 "t": "Whipped Cream & Other Delights",
-"y": 1965
+"y": 1965,
+"v": 1,
+"mb": "4f3ad7c0-abf4-3d58-80f9-1271fc6234e6"
 }
 ],
 "subs": [
@@ -279399,7 +280669,10 @@
 "combustible-edison",
 "s"
 ]
-]
+],
+"begin": 1963,
+"type": "Group",
+"mbid": "012ef4f9-2d35-4000-86e5-bc761f87dab9"
 },
 {
 "id": "james-last",
@@ -279409,7 +280682,9 @@
 "albums": [
 {
 "t": "Non Stop Dancing",
-"y": 1965
+"y": 1965,
+"v": 1,
+"mb": "f8efd771-1eda-4460-90c1-e758b80a9481"
 }
 ],
 "subs": [
@@ -279444,7 +280719,10 @@
 "combustible-edison",
 "s"
 ]
-]
+],
+"begin": 1929,
+"type": "Person",
+"mbid": "0b7ee619-16ed-4e60-b871-6a2111c12b76"
 },
 {
 "id": "basil-kirchin",
@@ -279454,7 +280732,9 @@
 "albums": [
 {
 "t": "Worlds Within Worlds",
-"y": 1971
+"y": 1971,
+"v": 1,
+"mb": "a19e4228-dbda-4d33-836e-a975d8bc4c8d"
 }
 ],
 "subs": [
@@ -279489,7 +280769,10 @@
 "combustible-edison",
 "s"
 ]
-]
+],
+"begin": 1927,
+"type": "Person",
+"mbid": "e8516591-dedf-410b-a810-7baee09ad0e1"
 },
 {
 "id": "combustible-edison",
@@ -279499,7 +280782,9 @@
 "albums": [
 {
 "t": "I, Swinger",
-"y": 1994
+"y": 1994,
+"v": 1,
+"mb": "aeb1ffd9-c020-39bd-a19c-d669468c6859"
 }
 ],
 "subs": [
@@ -279534,7 +280819,10 @@
 "basil-kirchin",
 "s"
 ]
-]
+],
+"begin": 1991,
+"type": "Group",
+"mbid": "7f61c2e6-3d60-437a-8505-07e987b9bd1c"
 },
 {
 "id": "kurt-weill",
@@ -279700,7 +280988,10 @@
 "lin-manuel-miranda",
 "s"
 ]
-]
+],
+"begin": 1918,
+"type": "Person",
+"mbid": "fa39bc82-9b27-4bbb-9425-d719a72e09ac"
 },
 {
 "id": "stephen-sondheim",
@@ -279759,7 +281050,10 @@
 "lin-manuel-miranda",
 "s"
 ]
-]
+],
+"begin": 1930,
+"type": "Person",
+"mbid": "bcd6af9f-afa8-43fd-b1be-acbbbb2f7dc7"
 },
 {
 "id": "andrew-lloyd-webber",
@@ -279817,7 +281111,10 @@
 "lin-manuel-miranda",
 "s"
 ]
-]
+],
+"begin": 1948,
+"type": "Person",
+"mbid": "980ee2d8-2ee9-407b-b48e-48360fbc7437"
 },
 {
 "id": "liza-minnelli",
@@ -279871,7 +281168,10 @@
 "lin-manuel-miranda",
 "s"
 ]
-]
+],
+"begin": 1946,
+"type": "Person",
+"mbid": "34cdf83c-0ba8-4411-814f-c3ef44588521"
 },
 {
 "id": "claude-michel-schonberg",
@@ -279924,7 +281224,10 @@
 "lin-manuel-miranda",
 "s"
 ]
-]
+],
+"begin": 1944,
+"type": "Person",
+"mbid": "e605aaba-e920-456a-9c8a-0836c46d4764"
 },
 {
 "id": "ute-lemper",
@@ -279977,7 +281280,10 @@
 "lin-manuel-miranda",
 "s"
 ]
-]
+],
+"begin": 1963,
+"type": "Person",
+"mbid": "65d509a1-7e8c-47c2-ae57-14fdd882b16a"
 },
 {
 "id": "jonathan-larson",
@@ -280031,7 +281337,10 @@
 "lin-manuel-miranda",
 "s"
 ]
-]
+],
+"begin": 1960,
+"type": "Person",
+"mbid": "2ab30461-12e3-4c97-b716-c39f13015d29"
 },
 {
 "id": "lin-manuel-miranda",
@@ -280085,7 +281394,10 @@
 "jonathan-larson",
 "s"
 ]
-]
+],
+"begin": 1980,
+"type": "Person",
+"mbid": "925c7673-0e85-410f-b7e4-d9705a7aa619"
 },
 {
 "id": "pearls-before-swine",
@@ -280095,7 +281407,9 @@
 "albums": [
 {
 "t": "One Nation Underground",
-"y": 1967
+"y": 1967,
+"v": 1,
+"mb": "e1ac3c85-3d41-3436-8618-4b5999ab2338"
 }
 ],
 "subs": [
@@ -280126,7 +281440,10 @@
 "mellow-candle",
 "s"
 ]
-]
+],
+"begin": 1965,
+"type": "Group",
+"mbid": "e57364a4-9813-41d8-aba0-cd71d17907b5"
 },
 {
 "id": "forest",
@@ -280136,7 +281453,9 @@
 "albums": [
 {
 "t": "Forest",
-"y": 1969
+"y": 1969,
+"v": 1,
+"mb": "c06e4cbe-190b-3636-a411-1e28567ddfab"
 }
 ],
 "subs": [
@@ -280167,7 +281486,10 @@
 "mellow-candle",
 "s"
 ]
-]
+],
+"begin": 1968,
+"type": "Group",
+"mbid": "cfbfd647-a326-4d68-856a-65e9b06eec2d"
 },
 {
 "id": "trees",
@@ -280177,7 +281499,9 @@
 "albums": [
 {
 "t": "The Garden of Jane Delawney",
-"y": 1970
+"y": 1970,
+"v": 1,
+"mb": "a807b74d-e680-3e41-989b-c3ece3bf525e"
 }
 ],
 "subs": [
@@ -280208,7 +281532,10 @@
 "mellow-candle",
 "s"
 ]
-]
+],
+"begin": 1970,
+"type": "Group",
+"mbid": "3df42ccb-60a1-4b81-a867-377b8f8062c3"
 },
 {
 "id": "comus",
@@ -280218,7 +281545,9 @@
 "albums": [
 {
 "t": "First Utterance",
-"y": 1971
+"y": 1971,
+"v": 1,
+"mb": "388aeddf-3bdd-3aa6-9632-75e8e368f59a"
 }
 ],
 "subs": [
@@ -280249,7 +281578,10 @@
 "mellow-candle",
 "s"
 ]
-]
+],
+"begin": 1968,
+"type": "Group",
+"mbid": "b8570b23-8936-4578-9f8a-612a8215aa2f"
 },
 {
 "id": "mellow-candle",
@@ -280259,7 +281591,9 @@
 "albums": [
 {
 "t": "Swaddling Songs",
-"y": 1972
+"y": 1972,
+"v": 1,
+"mb": "ce8e7441-f131-36d3-ac4a-2c6126f52e98"
 }
 ],
 "subs": [
@@ -280290,7 +281624,10 @@
 "comus",
 "s"
 ]
-]
+],
+"begin": 1965,
+"type": "Group",
+"mbid": "335f5fbc-1a45-4912-b70f-00158fd565ec"
 },
 {
 "id": "josephine-foster",
@@ -280300,7 +281637,9 @@
 "albums": [
 {
 "t": "Hazel Eyes, I Will Lead You",
-"y": 2005
+"y": 2005,
+"v": 1,
+"mb": "fb9e8ded-e9a4-37f2-8da2-367f8876313a"
 }
 ],
 "subs": [
@@ -280327,7 +281666,10 @@
 "gregory-alan-isakov",
 "s"
 ]
-]
+],
+"begin": 1974,
+"type": "Person",
+"mbid": "c9c2342e-83e9-4a73-8b62-f38d99cd8050"
 },
 {
 "id": "alela-diane",
@@ -280337,7 +281679,9 @@
 "albums": [
 {
 "t": "The Pirate's Gospel",
-"y": 2006
+"y": 2004,
+"v": 1,
+"mb": "6263932b-00e6-327a-b242-e507ea98246b"
 }
 ],
 "subs": [
@@ -280364,7 +281708,10 @@
 "gregory-alan-isakov",
 "s"
 ]
-]
+],
+"begin": 1983,
+"type": "Person",
+"mbid": "8682866a-4f7a-43f5-83b2-06eabd0f2d4c"
 },
 {
 "id": "marissa-nadler",
@@ -280374,7 +281721,9 @@
 "albums": [
 {
 "t": "Songs III: Bird on the Water",
-"y": 2007
+"y": 2007,
+"v": 1,
+"mb": "c1e2c044-2aea-3e1b-9472-f1845f156409"
 }
 ],
 "subs": [
@@ -280401,7 +281750,10 @@
 "gregory-alan-isakov",
 "s"
 ]
-]
+],
+"begin": 1981,
+"type": "Person",
+"mbid": "06ae569e-0b5b-4cd7-aded-98c3ad743ca3"
 },
 {
 "id": "gregory-alan-isakov",
@@ -280411,7 +281763,9 @@
 "albums": [
 {
 "t": "The Weatherman",
-"y": 2013
+"y": 2013,
+"v": 1,
+"mb": "09d798f2-6cd0-4bc8-872b-81feae06c920"
 }
 ],
 "subs": [
@@ -280438,7 +281792,10 @@
 "marissa-nadler",
 "s"
 ]
-]
+],
+"begin": 1979,
+"type": "Person",
+"mbid": "5c61efe6-3cdf-4160-b43c-9274944369e6"
 },
 {
 "id": "a-l-lloyd-ewan-maccoll",
@@ -280481,7 +281838,9 @@
 "albums": [
 {
 "t": "Fogarty's Cove",
-"y": 1976
+"y": 1976,
+"v": 1,
+"mb": "bb576ae2-19d2-3db5-b295-6eb2e14757a0"
 }
 ],
 "subs": [
@@ -280504,7 +281863,10 @@
 "the-longest-johns",
 "s"
 ]
-]
+],
+"begin": 1949,
+"type": "Person",
+"mbid": "02f1b412-40be-49fa-85aa-677aa1cba7f0"
 },
 {
 "id": "great-big-sea",
@@ -280514,7 +281876,9 @@
 "albums": [
 {
 "t": "Up",
-"y": 1995
+"y": 1995,
+"v": 1,
+"mb": "46884f64-f5b5-3738-847f-6487dd6ced95"
 }
 ],
 "subs": [
@@ -280537,7 +281901,10 @@
 "the-longest-johns",
 "s"
 ]
-]
+],
+"begin": 1993,
+"type": "Group",
+"mbid": "41a52c92-753f-4da4-bd9d-a01186cbbf6a"
 },
 {
 "id": "hal-willner",
@@ -280571,7 +281938,10 @@
 "the-longest-johns",
 "s"
 ]
-]
+],
+"begin": 1956,
+"type": "Person",
+"mbid": "2a791e7c-8012-4d5e-9581-b99a4c1abfed"
 },
 {
 "id": "the-longest-johns",
@@ -280581,7 +281951,9 @@
 "albums": [
 {
 "t": "Between Wind and Water",
-"y": 2018
+"y": 2018,
+"v": 1,
+"mb": "ce2e391e-8a36-4e82-a380-f28d7117f741"
 }
 ],
 "subs": [
@@ -280604,7 +281976,10 @@
 "hal-willner",
 "s"
 ]
-]
+],
+"begin": 2012,
+"type": "Group",
+"mbid": "6a125082-74c4-4a1b-bf4b-d91d9cafde4c"
 },
 {
 "id": "jim-pepper",
@@ -280614,7 +281989,9 @@
 "albums": [
 {
 "t": "Pepper's Pow Wow",
-"y": 1971
+"y": 1971,
+"v": 1,
+"mb": "0f1c16ae-71c2-4a83-a2a9-f2c07ed239ae"
 }
 ],
 "subs": [
@@ -280641,7 +282018,10 @@
 "tanya-tagaq",
 "s"
 ]
-]
+],
+"begin": 1941,
+"type": "Person",
+"mbid": "dc7c2382-e566-43e6-9250-3fe2e3c63713"
 },
 {
 "id": "redbone",
@@ -280651,7 +282031,9 @@
 "albums": [
 {
 "t": "Wovoka",
-"y": 1973
+"y": 1973,
+"v": 1,
+"mb": "b70e7844-a850-3e91-b389-8dd0a15d8125"
 }
 ],
 "subs": [
@@ -280678,7 +282060,10 @@
 "tanya-tagaq",
 "s"
 ]
-]
+],
+"begin": 1968,
+"type": "Group",
+"mbid": "b3fa0e6f-93db-4aa5-b76e-393e24de35ba"
 },
 {
 "id": "r-carlos-nakai",
@@ -280688,7 +282073,9 @@
 "albums": [
 {
 "t": "Canyon Trilogy",
-"y": 1989
+"y": 1989,
+"v": 1,
+"mb": "e7a10e65-e4e5-3bc5-8b4b-4debb504dada"
 }
 ],
 "subs": [
@@ -280715,7 +282102,10 @@
 "tanya-tagaq",
 "s"
 ]
-]
+],
+"begin": 1946,
+"type": "Person",
+"mbid": "3c050ada-9db8-4e87-86fb-11c5294f9711"
 },
 {
 "id": "a-tribe-called-red",
@@ -280725,7 +282115,9 @@
 "albums": [
 {
 "t": "Nation II Nation",
-"y": 2013
+"y": 2013,
+"v": 1,
+"mb": "279fa97d-0b34-4655-b645-3e94590d7d66"
 }
 ],
 "subs": [
@@ -280752,7 +282144,10 @@
 "tanya-tagaq",
 "s"
 ]
-]
+],
+"begin": 2008,
+"type": "Group",
+"mbid": "284ee768-2c9a-440a-be37-db926e90fc1c"
 },
 {
 "id": "tanya-tagaq",
@@ -280762,7 +282157,9 @@
 "albums": [
 {
 "t": "Animism",
-"y": 2014
+"y": 2014,
+"v": 1,
+"mb": "db70e756-07c3-4c92-90b4-9429c5804e2e"
 }
 ],
 "subs": [
@@ -280789,7 +282186,10 @@
 "a-tribe-called-red",
 "s"
 ]
-]
+],
+"begin": 1975,
+"type": "Person",
+"mbid": "511b1817-5adc-49ea-96e7-41497fbf0b27"
 },
 {
 "id": "george-russell",
@@ -280826,7 +282226,10 @@
 "the-modern-jazz-quartet",
 "s"
 ]
-]
+],
+"begin": 1923,
+"type": "Person",
+"mbid": "a4766482-46bd-4333-aa29-4148afac366b"
 },
 {
 "id": "gunther-schuller",
@@ -280859,7 +282262,10 @@
 "the-modern-jazz-quartet",
 "s"
 ]
-]
+],
+"begin": 1925,
+"type": "Person",
+"mbid": "d27e05e6-ddd1-4d84-bf9f-60596bee20c1"
 },
 {
 "id": "the-modern-jazz-quartet",
@@ -280869,7 +282275,9 @@
 "albums": [
 {
 "t": "Third Stream Music",
-"y": 1960
+"y": 1960,
+"v": 1,
+"mb": "8f0c54b7-414f-45ad-9667-eb338f1b5cdd"
 }
 ],
 "subs": [
@@ -280892,7 +282300,10 @@
 "gunther-schuller",
 "s"
 ]
-]
+],
+"begin": 1952,
+"type": "Group",
+"mbid": "75472b2f-55ca-47bb-a192-5ac8601350ba"
 },
 {
 "id": "bohren-der-club-of-gore",
@@ -280902,11 +282313,15 @@
 "albums": [
 {
 "t": "Sunset Mission",
-"y": 2000
+"y": 2000,
+"v": 1,
+"mb": "abdba787-b3cf-3d5b-a9c1-9c675dff56c0"
 },
 {
 "t": "Black Earth",
-"y": 2002
+"y": 2002,
+"v": 1,
+"mb": "4cceeaf7-3122-32a0-8675-bf9e8d8392e3"
 }
 ],
 "subs": [
@@ -280925,7 +282340,10 @@
 "bersarin-quartett",
 "s"
 ]
-]
+],
+"begin": 1992,
+"type": "Group",
+"mbid": "938df0a0-c650-4cf8-9b23-5ad8a5cb4805"
 },
 {
 "id": "dale-cooper-quartet-the-dictaphones",
@@ -280935,7 +282353,9 @@
 "albums": [
 {
 "t": "Parole de Navarre",
-"y": 2006
+"y": 2006,
+"v": 1,
+"mb": "ddb7100d-5ef4-4c9f-8c44-a56f2afd401f"
 }
 ],
 "subs": [
@@ -280954,7 +282374,9 @@
 "bersarin-quartett",
 "s"
 ]
-]
+],
+"type": "Group",
+"mbid": "6e76a626-3731-41d9-a759-1db24b797111"
 },
 {
 "id": "the-kilimanjaro-darkjazz-ensemble",
@@ -280964,7 +282386,9 @@
 "albums": [
 {
 "t": "The Kilimanjaro Darkjazz Ensemble",
-"y": 2006
+"y": 2006,
+"v": 1,
+"mb": "008547ba-4dc4-31c9-a835-50d5e0345055"
 }
 ],
 "subs": [
@@ -280983,7 +282407,10 @@
 "bersarin-quartett",
 "s"
 ]
-]
+],
+"begin": 2000,
+"type": "Group",
+"mbid": "34e0025a-39a9-4dd4-ba09-06ef8427cffe"
 },
 {
 "id": "bersarin-quartett",
@@ -280993,7 +282420,9 @@
 "albums": [
 {
 "t": "Bersarin Quartett",
-"y": 2008
+"y": 2008,
+"v": 1,
+"mb": "918795b7-3e4a-3c64-b0f3-ad576fae7a69"
 }
 ],
 "subs": [
@@ -281012,7 +282441,9 @@
 "the-kilimanjaro-darkjazz-ensemble",
 "s"
 ]
-]
+],
+"type": "Person",
+"mbid": "f8a71980-e810-4702-9de7-be9e8f347ce8"
 },
 {
 "id": "jimmy-giuffre",
@@ -281022,7 +282453,9 @@
 "albums": [
 {
 "t": "Free Fall",
-"y": 1963
+"y": 1963,
+"v": 1,
+"mb": "1a5bb395-7dc2-3f11-9e46-ccbfa33ddd3b"
 }
 ],
 "subs": [
@@ -281045,7 +282478,10 @@
 "codona",
 "s"
 ]
-]
+],
+"begin": 1921,
+"type": "Person",
+"mbid": "a7bd6de6-1739-4927-93f0-693b1f8fed32"
 },
 {
 "id": "oregon",
@@ -281055,7 +282491,9 @@
 "albums": [
 {
 "t": "Distant Hills",
-"y": 1973
+"y": 1973,
+"v": 1,
+"mb": "b3e46fe1-8c2e-362a-843d-1f7a7db99d8b"
 }
 ],
 "subs": [
@@ -281078,7 +282516,10 @@
 "codona",
 "s"
 ]
-]
+],
+"begin": 1970,
+"type": "Group",
+"mbid": "e4a87b96-8178-4f5f-bfa1-22fc95078c7e"
 },
 {
 "id": "ralph-towner",
@@ -281088,7 +282529,9 @@
 "albums": [
 {
 "t": "Solstice",
-"y": 1975
+"y": 1975,
+"v": 1,
+"mb": "6b74a339-4486-3c3e-b9f4-a9f57a6035c5"
 }
 ],
 "subs": [
@@ -281111,7 +282554,10 @@
 "codona",
 "s"
 ]
-]
+],
+"begin": 1940,
+"type": "Person",
+"mbid": "610b8b96-faf7-4633-afd6-d6c338a81144"
 },
 {
 "id": "kenny-wheeler",
@@ -281121,7 +282567,9 @@
 "albums": [
 {
 "t": "Gnu High",
-"y": 1976
+"y": 1976,
+"v": 1,
+"mb": "888c3e40-77e4-31eb-8e42-ae1507addfdf"
 }
 ],
 "subs": [
@@ -281144,7 +282592,10 @@
 "codona",
 "s"
 ]
-]
+],
+"begin": 1930,
+"type": "Person",
+"mbid": "b3f8b449-af84-4766-bced-ff9aa6ba6f2b"
 },
 {
 "id": "codona",
@@ -281154,7 +282605,9 @@
 "albums": [
 {
 "t": "Codona",
-"y": 1979
+"y": 1979,
+"v": 1,
+"mb": "c252a3a6-1b7b-3440-b911-026c1b0c2166"
 }
 ],
 "subs": [
@@ -281177,7 +282630,10 @@
 "kenny-wheeler",
 "s"
 ]
-]
+],
+"begin": 1978,
+"type": "Group",
+"mbid": "605a06d1-c6f2-4f06-b80f-44bf434b0d21"
 },
 {
 "id": "scott-joplin",
@@ -281188,7 +282644,9 @@
 {
 "t": "The Entertainer",
 "y": 1902,
-"k": "single"
+"k": "single",
+"v": 1,
+"mb": "d6721e40-d18e-4e48-8753-dfb16828441b"
 }
 ],
 "subs": [
@@ -281211,7 +282669,10 @@
 "joshua-rifkin",
 "s"
 ]
-]
+],
+"begin": 1868,
+"type": "Person",
+"mbid": "aec8a328-d2e8-4780-b2ea-318c7f8d6f75"
 },
 {
 "id": "james-p-johnson",
@@ -281222,7 +282683,9 @@
 {
 "t": "Carolina Shout",
 "y": 1921,
-"k": "single"
+"k": "single",
+"v": 1,
+"mb": "573ca4f6-67c7-380a-b5d5-227e110c362b"
 }
 ],
 "subs": [
@@ -281245,7 +282708,10 @@
 "joshua-rifkin",
 "s"
 ]
-]
+],
+"begin": 1894,
+"type": "Person",
+"mbid": "2a58b026-9659-4bfb-90c9-56c4ad9125f1"
 },
 {
 "id": "eubie-blake",
@@ -281278,7 +282744,10 @@
 "joshua-rifkin",
 "s"
 ]
-]
+],
+"begin": 1887,
+"type": "Person",
+"mbid": "bdbed61b-6a7e-41b2-b9ba-2c42c65128a9"
 },
 {
 "id": "joshua-rifkin",
@@ -281311,7 +282780,10 @@
 "eubie-blake",
 "s"
 ]
-]
+],
+"begin": 1944,
+"type": "Person",
+"mbid": "d63cbb12-0d16-4fd5-8fbf-a57dc8ddfe83"
 },
 {
 "id": "joe-harriott-john-mayer",
@@ -281354,7 +282826,9 @@
 "albums": [
 {
 "t": "Shakti with John McLaughlin",
-"y": 1976
+"y": 1976,
+"v": 1,
+"mb": "d4fbe619-8eda-3529-ac2b-974613f281d1"
 }
 ],
 "subs": [
@@ -281377,7 +282851,10 @@
 "rudresh-mahanthappa",
 "s"
 ]
-]
+],
+"begin": 1974,
+"type": "Group",
+"mbid": "1eb30e7e-e374-4de7-8d13-ae5855ae6df8"
 },
 {
 "id": "rabih-abou-khalil",
@@ -281387,7 +282864,9 @@
 "albums": [
 {
 "t": "Blue Camel",
-"y": 1992
+"y": 1992,
+"v": 1,
+"mb": "1db0a998-2bb6-34fc-8195-8f25e68e5315"
 }
 ],
 "subs": [
@@ -281410,7 +282889,10 @@
 "rudresh-mahanthappa",
 "s"
 ]
-]
+],
+"begin": 1957,
+"type": "Person",
+"mbid": "4644d754-bdef-4323-9854-9e82acbdaa79"
 },
 {
 "id": "rudresh-mahanthappa",
@@ -281420,7 +282902,9 @@
 "albums": [
 {
 "t": "Kinsmen",
-"y": 2008
+"y": 2008,
+"v": 1,
+"mb": "33f07679-d4cc-398d-9e1f-8426689f9fa8"
 }
 ],
 "subs": [
@@ -281443,7 +282927,10 @@
 "rabih-abou-khalil",
 "s"
 ]
-]
+],
+"begin": 1971,
+"type": "Person",
+"mbid": "d9a169dd-254c-4c2d-b81b-dd68fecfb15e"
 },
 {
 "id": "amm",
@@ -281453,7 +282940,9 @@
 "albums": [
 {
 "t": "AMMMusic",
-"y": 1967
+"y": 1967,
+"v": 1,
+"mb": "9ef75f4d-f687-373b-9e06-9f9d67bd6939"
 }
 ],
 "subs": [
@@ -281472,7 +282961,10 @@
 "evan-parker",
 "s"
 ]
-]
+],
+"begin": 1965,
+"type": "Group",
+"mbid": "b7b3778f-4899-43b6-ac9d-17c52a562658"
 },
 {
 "id": "spontaneous-music-ensemble",
@@ -281482,7 +282974,9 @@
 "albums": [
 {
 "t": "Karyobin",
-"y": 1968
+"y": 1968,
+"v": 1,
+"mb": "8ebb7642-72aa-3c3a-a5ef-dc1eff720ece"
 }
 ],
 "subs": [
@@ -281501,7 +282995,10 @@
 "evan-parker",
 "s"
 ]
-]
+],
+"begin": 1966,
+"type": "Group",
+"mbid": "ce8ff7ff-b932-43ab-9f55-2ad79516480a"
 },
 {
 "id": "derek-bailey",
@@ -281511,7 +283008,9 @@
 "albums": [
 {
 "t": "Solo Guitar",
-"y": 1971
+"y": 1971,
+"v": 1,
+"mb": "bec9e173-a085-37c6-956d-7145b92539fb"
 }
 ],
 "subs": [
@@ -281530,7 +283029,10 @@
 "evan-parker",
 "s"
 ]
-]
+],
+"begin": 1930,
+"type": "Person",
+"mbid": "6cd3b12e-c899-4f59-a770-c217954f247a"
 },
 {
 "id": "evan-parker",
@@ -281540,7 +283042,9 @@
 "albums": [
 {
 "t": "Saxophone Solos",
-"y": 1976
+"y": 1976,
+"v": 1,
+"mb": "eeae5b52-95f1-429f-ba18-97dd9cafc10d"
 }
 ],
 "subs": [
@@ -281559,7 +283063,10 @@
 "derek-bailey",
 "s"
 ]
-]
+],
+"begin": 1944,
+"type": "Person",
+"mbid": "8dba3cd5-5ed9-4472-8b38-c77ffc52b965"
 },
 {
 "id": "cookie-and-the-cupcakes",
@@ -281608,7 +283115,9 @@
 {
 "t": "Just a Dream",
 "y": 1958,
-"k": "single"
+"k": "single",
+"v": 1,
+"mb": "0f39974c-48a2-3aec-b6e6-33c978d312c2"
 }
 ],
 "subs": [
@@ -281635,7 +283144,10 @@
 "freddy-fender",
 "s"
 ]
-]
+],
+"begin": 1938,
+"type": "Person",
+"mbid": "c5e05e09-cae4-47c5-b0b5-6dfcb5e35186"
 },
 {
 "id": "phil-phillips",
@@ -281646,7 +283158,9 @@
 {
 "t": "Sea of Love",
 "y": 1959,
-"k": "single"
+"k": "single",
+"v": 1,
+"mb": "8c6568ba-54ca-32d1-a368-17114f2259e6"
 }
 ],
 "subs": [
@@ -281673,7 +283187,10 @@
 "freddy-fender",
 "s"
 ]
-]
+],
+"begin": 1926,
+"type": "Person",
+"mbid": "5092dda9-9f6a-4b62-8773-35e96ae199b3"
 },
 {
 "id": "rod-bernard",
@@ -281684,7 +283201,9 @@
 {
 "t": "This Should Go On Forever",
 "y": 1959,
-"k": "single"
+"k": "single",
+"v": 1,
+"mb": "e1dfecad-b405-49b5-9ba3-fc85f945a785"
 }
 ],
 "subs": [
@@ -281711,7 +283230,10 @@
 "freddy-fender",
 "s"
 ]
-]
+],
+"begin": 1940,
+"type": "Person",
+"mbid": "54f2ee7c-7f19-4d69-8577-1d61637eafbe"
 },
 {
 "id": "dale-grace",
@@ -281722,7 +283244,9 @@
 {
 "t": "I'm Leaving It Up to You",
 "y": 1963,
-"k": "single"
+"k": "single",
+"v": 1,
+"mb": "3dfbc421-a82e-3f1f-aecd-fbfa6383f0f9"
 }
 ],
 "subs": [
@@ -281749,7 +283273,10 @@
 "freddy-fender",
 "s"
 ]
-]
+],
+"begin": 1963,
+"type": "Group",
+"mbid": "1be3fa94-16a5-43bd-8371-3bdf042899f1"
 },
 {
 "id": "freddy-fender",
@@ -281759,7 +283286,9 @@
 "albums": [
 {
 "t": "Before the Next Teardrop Falls",
-"y": 1975
+"y": 1975,
+"v": 1,
+"mb": "fbe677a1-bd75-4770-980e-79c63dfc4171"
 }
 ],
 "subs": [
@@ -281786,7 +283315,10 @@
 "dale-grace",
 "s"
 ]
-]
+],
+"begin": 1937,
+"type": "Person",
+"mbid": "e2050382-282f-40e5-8f33-01ee4647ad3f"
 },
 {
 "id": "loose-ends",
@@ -281796,7 +283328,9 @@
 "albums": [
 {
 "t": "So Where Are You?",
-"y": 1985
+"y": 1985,
+"v": 1,
+"mb": "f6f5567e-492c-395d-a847-e469e7685729"
 }
 ],
 "subs": [
@@ -281827,7 +283361,10 @@
 "young-disciples",
 "s"
 ]
-]
+],
+"begin": 1980,
+"type": "Group",
+"mbid": "e0fe4ee3-6ce4-4b63-8854-049c78584fc8"
 },
 {
 "id": "mica-paris",
@@ -281837,7 +283374,9 @@
 "albums": [
 {
 "t": "So Good",
-"y": 1988
+"y": 1988,
+"v": 1,
+"mb": "93256ed9-503c-3b6f-aeac-9ac82d287b91"
 }
 ],
 "subs": [
@@ -281868,7 +283407,10 @@
 "young-disciples",
 "s"
 ]
-]
+],
+"begin": 1969,
+"type": "Person",
+"mbid": "8e999f06-978a-4bff-8f18-9832403c1da6"
 },
 {
 "id": "soul-ii-soul",
@@ -281878,7 +283420,9 @@
 "albums": [
 {
 "t": "Club Classics Vol. One",
-"y": 1989
+"y": 1989,
+"v": 1,
+"mb": "cdc4e3e5-8366-3985-aa28-b23b836d2bcc"
 }
 ],
 "subs": [
@@ -281909,7 +283453,10 @@
 "young-disciples",
 "s"
 ]
-]
+],
+"begin": 1988,
+"type": "Group",
+"mbid": "9350241a-d698-4489-92bf-41794f383ff3"
 },
 {
 "id": "caron-wheeler",
@@ -281919,7 +283466,9 @@
 "albums": [
 {
 "t": "UK Blak",
-"y": 1990
+"y": 1990,
+"v": 1,
+"mb": "f6d087f7-2aa4-327d-938b-f46ca0d8d9b9"
 }
 ],
 "subs": [
@@ -281950,7 +283499,10 @@
 "young-disciples",
 "s"
 ]
-]
+],
+"begin": 1963,
+"type": "Person",
+"mbid": "e24587e5-c4c8-4a81-a0cd-6850190f4b94"
 },
 {
 "id": "omar",
@@ -281960,7 +283512,9 @@
 "albums": [
 {
 "t": "There's Nothing Like This",
-"y": 1990
+"y": 1990,
+"v": 1,
+"mb": "66cf8bd9-c642-3ad0-a924-6d5dc9db86af"
 }
 ],
 "subs": [
@@ -281991,7 +283545,10 @@
 "young-disciples",
 "s"
 ]
-]
+],
+"begin": 1968,
+"type": "Person",
+"mbid": "8c41073b-4229-4eda-b45d-34513ed61304"
 },
 {
 "id": "young-disciples",
@@ -282001,7 +283558,9 @@
 "albums": [
 {
 "t": "Road to Freedom",
-"y": 1991
+"y": 1991,
+"v": 1,
+"mb": "a0326d40-5df0-381b-885c-d4b75f090424"
 }
 ],
 "subs": [
@@ -282032,7 +283591,10 @@
 "omar",
 "s"
 ]
-]
+],
+"begin": 1990,
+"type": "Group",
+"mbid": "b05252be-c15b-4f8d-9798-72b06a5b32a9"
 },
 {
 "id": "hassan-hakmoun",
@@ -282071,7 +283633,9 @@
 "albums": [
 {
 "t": "The Trance of Seven Colors",
-"y": 1994
+"y": 1994,
+"v": 1,
+"mb": "561006cd-c48f-3e13-9dae-82b29645fe03"
 }
 ],
 "subs": [
@@ -282090,7 +283654,10 @@
 "bab-l-bluz",
 "s"
 ]
-]
+],
+"begin": 1951,
+"type": "Person",
+"mbid": "f55cc026-59e9-4bbd-80ce-4dd951c840bb"
 },
 {
 "id": "gnawa-diffusion",
@@ -282129,7 +283696,9 @@
 "albums": [
 {
 "t": "Nayda!",
-"y": 2020
+"y": 2020,
+"v": 1,
+"mb": "e3771e61-2b85-4b04-a920-6e8798ca8062"
 }
 ],
 "subs": [
@@ -282148,7 +283717,10 @@
 "gnawa-diffusion",
 "s"
 ]
-]
+],
+"begin": 2018,
+"type": "Group",
+"mbid": "a145aa31-82eb-4e38-95c7-859a2bee4c21"
 },
 {
 "id": "hossein-alizadeh",
@@ -282158,7 +283730,9 @@
 "albums": [
 {
 "t": "Ney-Nava",
-"y": 1983
+"y": 1983,
+"v": 1,
+"mb": "a294cfae-ded4-3f4c-b7b0-7b9ced184e0e"
 }
 ],
 "subs": [
@@ -282177,7 +283751,10 @@
 "jordi-savall",
 "s"
 ]
-]
+],
+"begin": 1951,
+"type": "Person",
+"mbid": "9e167c32-23e9-40c7-be71-9987f1676dc9"
 },
 {
 "id": "mohammad-reza-shajarian",
@@ -282187,7 +283764,9 @@
 "albums": [
 {
 "t": "Bidad",
-"y": 1985
+"y": 1985,
+"v": 1,
+"mb": "760bcc99-1082-4b49-99e3-d3cae8eb31c2"
 }
 ],
 "subs": [
@@ -282206,7 +283785,10 @@
 "jordi-savall",
 "s"
 ]
-]
+],
+"begin": 1940,
+"type": "Person",
+"mbid": "1e6c8164-a1a1-457f-9c39-efbef12942c6"
 },
 {
 "id": "kayhan-kalhor",
@@ -282216,7 +283798,9 @@
 "albums": [
 {
 "t": "Scattering Stars Like Dust",
-"y": 1998
+"y": 1998,
+"v": 1,
+"mb": "382c8483-65b7-3757-87ba-9f4f68e23a69"
 }
 ],
 "subs": [
@@ -282235,7 +283819,10 @@
 "jordi-savall",
 "s"
 ]
-]
+],
+"begin": 1963,
+"type": "Person",
+"mbid": "dd2a84cc-0d01-45fd-ba64-a0f7df21a226"
 },
 {
 "id": "jordi-savall",
@@ -282245,7 +283832,9 @@
 "albums": [
 {
 "t": "Istanbul",
-"y": 2009
+"y": 2009,
+"v": 1,
+"mb": "488205bd-f5be-4db3-abef-e4958834adcc"
 }
 ],
 "subs": [
@@ -282264,7 +283853,10 @@
 "kayhan-kalhor",
 "s"
 ]
-]
+],
+"begin": 1941,
+"type": "Person",
+"mbid": "9a4bb654-35c5-4c88-8460-39d5bb01aa57"
 },
 {
 "id": "hwang-byungki",
@@ -282301,7 +283893,10 @@
 "leenalchi",
 "s"
 ]
-]
+],
+"begin": 1936,
+"type": "Person",
+"mbid": "07902e6e-9978-4147-b8e1-79610b85b56f"
 },
 {
 "id": "hanggai",
@@ -282311,7 +283906,9 @@
 "albums": [
 {
 "t": "Introducing Hanggai",
-"y": 2008
+"y": 2008,
+"v": 1,
+"mb": "22c9c102-4f6a-390a-8471-59665533eee9"
 }
 ],
 "subs": [
@@ -282338,7 +283935,10 @@
 "leenalchi",
 "s"
 ]
-]
+],
+"begin": 2004,
+"type": "Group",
+"mbid": "b0681d9c-357c-4e35-801b-681f9fd782c5"
 },
 {
 "id": "jambinai",
@@ -282352,7 +283952,9 @@
 },
 {
 "t": "A Hermitage",
-"y": 2016
+"y": 2016,
+"v": 1,
+"mb": "d1c08111-093d-4091-9d72-feee4c53d666"
 }
 ],
 "subs": [
@@ -282379,7 +283981,10 @@
 "leenalchi",
 "s"
 ]
-]
+],
+"begin": 2010,
+"type": "Group",
+"mbid": "74c9db5a-cece-4381-afa8-a5f381901487"
 },
 {
 "id": "black-string",
@@ -282389,7 +283994,9 @@
 "albums": [
 {
 "t": "Mask Dance",
-"y": 2016
+"y": 2016,
+"v": 1,
+"mb": "1549b33c-5844-4cb7-806a-e17624dc204f"
 }
 ],
 "subs": [
@@ -282416,7 +284023,10 @@
 "leenalchi",
 "s"
 ]
-]
+],
+"begin": 2011,
+"type": "Group",
+"mbid": "7ec9c010-bd4c-490b-a5ce-71ebdde70e12"
 },
 {
 "id": "leenalchi",
@@ -282453,7 +284063,10 @@
 "black-string",
 "s"
 ]
-]
+],
+"begin": 2019,
+"type": "Group",
+"mbid": "21822f52-470c-4241-8c54-aa92026ac0b8"
 },
 {
 "id": "gabby-pahinui",
@@ -282490,7 +284103,10 @@
 "geoffrey-gurrumul-yunupingu",
 "s"
 ]
-]
+],
+"begin": 1921,
+"type": "Person",
+"mbid": "f7f0a712-5a59-4f65-a36d-5cc5b2ecb029"
 },
 {
 "id": "archie-roach",
@@ -282500,7 +284116,9 @@
 "albums": [
 {
 "t": "Charcoal Lane",
-"y": 1990
+"y": 1990,
+"v": 1,
+"mb": "b0951338-e031-3dfe-9366-a0ce5d374677"
 }
 ],
 "subs": [
@@ -282527,7 +284145,10 @@
 "geoffrey-gurrumul-yunupingu",
 "s"
 ]
-]
+],
+"begin": 1956,
+"type": "Person",
+"mbid": "bf4f57a2-5a76-4a77-be5d-1a00394d7213"
 },
 {
 "id": "yothu-yindi",
@@ -282537,7 +284158,9 @@
 "albums": [
 {
 "t": "Tribal Voice",
-"y": 1991
+"y": 1991,
+"v": 1,
+"mb": "67a42d7c-916a-3793-9e96-db2b88dac922"
 }
 ],
 "subs": [
@@ -282564,7 +284187,10 @@
 "geoffrey-gurrumul-yunupingu",
 "s"
 ]
-]
+],
+"begin": 1986,
+"type": "Group",
+"mbid": "af5958c6-59b0-4335-a245-ddd46c4a4d9e"
 },
 {
 "id": "israel-kamakawiwoole",
@@ -282574,7 +284200,9 @@
 "albums": [
 {
 "t": "Facing Future",
-"y": 1993
+"y": 1993,
+"v": 1,
+"mb": "ddd945b5-b92c-30e5-9083-5442eafb51f6"
 }
 ],
 "subs": [
@@ -282601,7 +284229,10 @@
 "geoffrey-gurrumul-yunupingu",
 "s"
 ]
-]
+],
+"begin": 1959,
+"type": "Person",
+"mbid": "e7ae37b1-624f-47b9-bf4f-53b52ef19528"
 },
 {
 "id": "keali-i-reichel",
@@ -282611,7 +284242,9 @@
 "albums": [
 {
 "t": "Kawaipunahele",
-"y": 1994
+"y": 1994,
+"v": 1,
+"mb": "f194a87b-08b3-32cc-8917-4694c4935c3f"
 }
 ],
 "subs": [
@@ -282638,7 +284271,10 @@
 "geoffrey-gurrumul-yunupingu",
 "s"
 ]
-]
+],
+"begin": 1961,
+"type": "Person",
+"mbid": "99660421-f6a0-4f3b-bfd3-7f2d7d1325a0"
 },
 {
 "id": "geoffrey-gurrumul-yunupingu",
@@ -282648,7 +284284,9 @@
 "albums": [
 {
 "t": "Gurrumul",
-"y": 2008
+"y": 2008,
+"v": 1,
+"mb": "465735ff-71e2-3fa1-a97f-07695cafa996"
 }
 ],
 "subs": [
@@ -282675,7 +284313,10 @@
 "keali-i-reichel",
 "s"
 ]
-]
+],
+"begin": 1970,
+"type": "Person",
+"mbid": "91d4f35d-1bf4-474f-9c96-78201ff2eb40"
 },
 {
 "id": "los-shakers",
@@ -282685,7 +284326,9 @@
 "albums": [
 {
 "t": "La conferencia secreta del Toto's Bar",
-"y": 1968
+"y": 1968,
+"v": 1,
+"mb": "c5224f74-580f-3f4a-bbfb-50eef5d9e3da"
 }
 ],
 "subs": [
@@ -282704,7 +284347,10 @@
 "jaime-roos",
 "s"
 ]
-]
+],
+"begin": 1963,
+"type": "Group",
+"mbid": "5a6d492a-f114-47a1-b23d-1b1b6d61ac1d"
 },
 {
 "id": "ruben-rada",
@@ -282733,7 +284379,10 @@
 "jaime-roos",
 "s"
 ]
-]
+],
+"begin": 1943,
+"type": "Person",
+"mbid": "5b032b22-6131-44c8-bccc-aae7006eec3a"
 },
 {
 "id": "eduardo-mateo",
@@ -282743,7 +284392,9 @@
 "albums": [
 {
 "t": "Mateo solo bien se lame",
-"y": 1972
+"y": 1972,
+"v": 1,
+"mb": "ac7c3b9e-b7ff-4934-aab9-f43778612bad"
 }
 ],
 "subs": [
@@ -282762,7 +284413,10 @@
 "jaime-roos",
 "s"
 ]
-]
+],
+"begin": 1940,
+"type": "Person",
+"mbid": "359b7ce1-2a0a-4411-a4ef-19fe125e6c0a"
 },
 {
 "id": "jaime-roos",
@@ -282772,7 +284426,9 @@
 "albums": [
 {
 "t": "Brindis por Pierrot",
-"y": 1985
+"y": 1985,
+"v": 1,
+"mb": "e6474ae4-22f3-3378-bc86-f9d2fa97ab3f"
 }
 ],
 "subs": [
@@ -282791,7 +284447,10 @@
 "eduardo-mateo",
 "s"
 ]
-]
+],
+"begin": 1953,
+"type": "Person",
+"mbid": "df519476-a287-4aa0-bc86-1098b9de0d20"
 },
 {
 "id": "freddy-quinn",
@@ -282836,7 +284495,9 @@
 {
 "t": "Merci, Chérie",
 "y": 1966,
-"k": "single"
+"k": "single",
+"v": 1,
+"mb": "bfad2d0a-726e-42a0-9a5c-55a3a3983209"
 }
 ],
 "subs": [
@@ -282859,7 +284520,10 @@
 "nicole",
 "s"
 ]
-]
+],
+"begin": 1934,
+"type": "Person",
+"mbid": "20e903b8-4b5f-414a-a467-dd6e46933d3e"
 },
 {
 "id": "dschinghis-khan",
@@ -282869,7 +284533,9 @@
 "albums": [
 {
 "t": "Dschinghis Khan",
-"y": 1979
+"y": 1979,
+"v": 1,
+"mb": "e50128fb-a0cc-36eb-a879-202e009113e6"
 }
 ],
 "subs": [
@@ -282892,7 +284558,10 @@
 "nicole",
 "s"
 ]
-]
+],
+"begin": 1979,
+"type": "Group",
+"mbid": "5898a370-5c9e-4924-97b1-c72b7e0452ca"
 },
 {
 "id": "nicole",
@@ -282903,7 +284572,9 @@
 {
 "t": "Ein bißchen Frieden",
 "y": 1982,
-"k": "single"
+"k": "single",
+"v": 1,
+"mb": "f5a9cdb7-8b40-331c-9044-77a031117ffe"
 }
 ],
 "subs": [
@@ -282926,7 +284597,10 @@
 "dschinghis-khan",
 "s"
 ]
-]
+],
+"begin": 1964,
+"type": "Person",
+"mbid": "2adb0ccf-24c5-4b69-85dd-dc5093020db2"
 },
 {
 "id": "luc-ferrari",
@@ -282967,7 +284641,10 @@
 "jana-winderen",
 "s"
 ]
-]
+],
+"begin": 1929,
+"type": "Person",
+"mbid": "589801f8-fe67-49bd-abcf-cca79c5d0776"
 },
 {
 "id": "world-soundscape-project",
@@ -283018,7 +284695,9 @@
 "albums": [
 {
 "t": "A Sound Map of the Hudson River",
-"y": 1989
+"y": 1989,
+"v": 1,
+"mb": "05d76e9c-873c-3662-b01d-002cd79295c7"
 }
 ],
 "subs": [
@@ -283049,7 +284728,10 @@
 "jana-winderen",
 "s"
 ]
-]
+],
+"begin": 1939,
+"type": "Person",
+"mbid": "a4715848-6a74-404f-ab1d-f4515e72e855"
 },
 {
 "id": "hildegard-westerkamp",
@@ -283059,7 +284741,9 @@
 "albums": [
 {
 "t": "Transformations",
-"y": 1996
+"y": 1996,
+"v": 1,
+"mb": "f83db53f-8054-3e26-ba44-9f6bee7b31e3"
 }
 ],
 "subs": [
@@ -283090,7 +284774,10 @@
 "jana-winderen",
 "s"
 ]
-]
+],
+"begin": 1946,
+"type": "Person",
+"mbid": "08f42fcc-6bcc-4bab-9079-91c6e935e81a"
 },
 {
 "id": "francisco-lopez",
@@ -283100,7 +284787,9 @@
 "albums": [
 {
 "t": "La Selva",
-"y": 1998
+"y": 1998,
+"v": 1,
+"mb": "6d651d81-827e-3157-8072-77332447ae6b"
 }
 ],
 "subs": [
@@ -283131,7 +284820,10 @@
 "jana-winderen",
 "s"
 ]
-]
+],
+"begin": 1964,
+"type": "Person",
+"mbid": "d0649f4d-e1df-466d-ae5c-8f8c06b6163d"
 },
 {
 "id": "chris-watson",
@@ -283141,11 +284833,15 @@
 "albums": [
 {
 "t": "Outside the Circle of Fire",
-"y": 1998
+"y": 1998,
+"v": 1,
+"mb": "cec2c07b-9803-3c28-8f37-4f77b8a0ccbe"
 },
 {
 "t": "Weather Report",
-"y": 2003
+"y": 2003,
+"v": 1,
+"mb": "0a3ca035-9d45-3bb5-b98f-8cdc90795e44"
 }
 ],
 "subs": [
@@ -283176,7 +284872,10 @@
 "jana-winderen",
 "s"
 ]
-]
+],
+"begin": 1952,
+"type": "Person",
+"mbid": "0eb601e6-6c30-4e6c-8267-9e1c70e3863b"
 },
 {
 "id": "jana-winderen",
@@ -283186,7 +284885,9 @@
 "albums": [
 {
 "t": "Energy Field",
-"y": 2010
+"y": 2010,
+"v": 1,
+"mb": "25986f88-059f-47e8-8e2c-26aa996ce9cf"
 }
 ],
 "subs": [
@@ -283217,7 +284918,10 @@
 "chris-watson",
 "s"
 ]
-]
+],
+"begin": 1965,
+"type": "Person",
+"mbid": "345f65c6-8a96-430c-8290-bb109d8e27ed"
 }
 ],
 "countries": {
@@ -283407,13 +285111,13 @@
 "ZW": "Zimbabwe"
 },
 "stats": {
-"artists": 4310,
+"artists": 4312,
 "subgenres": 457,
 "families": 21,
-"albums": 7216,
+"albums": 7222,
 "women": 1249,
 "countries": 184,
-"mb": 3832,
-"verifiedAlbums": 2120
+"mb": 4203,
+"verifiedAlbums": 2360
 }
 }

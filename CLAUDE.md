@@ -45,6 +45,9 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
   Après un changement de style, mettre à jour l'artefact (tokens.json, components/bundle.css = CSS du site sans le
   bloc `:root` des tokens).
 - Icônes de composition en SVG (`ICO`), pas en caractères Unicode (alignement).
+- Drapeaux : emoji de pays dessinés par la police `assets/fonts/TwemojiCountryFlags.woff2` (Twemoji, CC BY 4.0, crédit
+  dans le pied de page), intégrée en base64 par `build.py` à la place de `/*__FLAGFONT__*/`. `countryF(c)` renvoie
+  le HTML drapeau + nom.
 - Bilingue : tout texte d'interface passe par `T('français', 'English')` ; les textes fixes du HTML portent
   `data-en` / `data-en-placeholder` / `data-en-title`. Les données (familles, sous-genres, pays, classements) sont
   traduites dans `data/i18n/en.json` ; `applyLang()` remplace `name`/`desc` en place, le français est gardé dans `.fr`.

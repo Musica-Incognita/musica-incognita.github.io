@@ -3,6 +3,7 @@
 
 Usage : python3 scripts/build.py [--check]
 """
+import base64
 import json, re, sys, unicodedata
 from pathlib import Path
 from collections import defaultdict
@@ -65,10 +66,15 @@ def parse_seeds(warn):
     refs = []  # (sub_id, name)
     fam = sub = None
     order = 0
+    orders = []  # (famille, identifiants dans l'ordre, fichier, ligne) : « # ORDER Famille : id id … »
     moves = []  # (sub_id, famille, sous-genre précédent, fichier, ligne) : « # MOVE sous-genre -> Famille | après sous-genre »
     for f in sorted(SEEDS.glob("*.txt")):
         for ln, raw in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
             line = raw.strip()
+            if line.startswith("# ORDER "):
+                famname, _, ids = line[8:].partition(" : ")
+                orders.append((famname.strip(), ids.split(), f.name, ln))
+                continue
             if line.startswith("# MOVE "):
                 sid, _, dest = line[7:].partition(" -> ")
                 famname, _, after = dest.partition(" | après ")
@@ -144,6 +150,19 @@ def parse_seeds(warn):
                 warn(f"{fn}:{ln} « {after} » absent de « {famname} » : « {sid} » placé en fin de famille")
             dest["subs"].append(sid)
         sub["family"] = dest["id"]
+    # ordre des sous-genres d'une famille ; les oubliés gardent leur ordre, en fin de famille
+    for famname, ids, fn, ln in orders:
+        fam = next((x for x in families if x["id"] == slug(famname)), None)
+        if not fam:
+            warn(f"{fn}:{ln} ordre : famille inconnue « {famname} »")
+            continue
+        for x in ids:
+            if x not in fam["subs"]:
+                warn(f"{fn}:{ln} ordre : « {x} » n'est pas dans « {famname} »")
+        rest = [x for x in fam["subs"] if x not in ids]
+        if rest:
+            warn(f"{fn}:{ln} ordre : sous-genres non placés dans « {famname} » : {', '.join(rest)}")
+        fam["subs"] = [x for x in ids if x in fam["subs"]] + rest
     byname = {norm(a["name"]): a["id"] for a in artists.values()}
     for sub, name, fn, ln, pick in refs:
         aid = byname.get(norm(name))
@@ -607,7 +626,8 @@ def main():
     (ROOT / "data" / "db.json").write_text(json.dumps(db, ensure_ascii=False, indent=0), encoding="utf-8")
     tpl = (ROOT / "src" / "template.html").read_text(encoding="utf-8")
     payload = json.dumps(compact(db), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    (ROOT / "index.html").write_text(tpl.replace("/*__DB__*/null", payload), encoding="utf-8")
+    flagfont = base64.b64encode((ROOT / "assets" / "fonts" / "TwemojiCountryFlags.woff2").read_bytes()).decode()
+    (ROOT / "index.html").write_text(tpl.replace("/*__DB__*/null", payload).replace("/*__FLAGFONT__*/", flagfont), encoding="utf-8")
     (ROOT / "data" / "build-warnings.txt").write_text("\n".join(warnings) + "\n", encoding="utf-8")
     st = db["stats"]
     print(f"{st['artists']} artistes, {st['albums']} albums, {st['subgenres']} sous-genres, "

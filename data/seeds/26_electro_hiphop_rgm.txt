@@ -15,10 +15,10 @@ YMCK | JP | fx | Family Music (2004)
 Bit Shifter | US | | Information Chase (2006)
 Anamanaguchi | US | | Dawn Metropolis (2009); Endless Fantasy (2013)
 Disasterpeace | US | | Fez (2012, BO)
-Chipzel | GB | f | Spectra (2014)
+Chipzel | GB | f | Spectra (2013)
 
 ## Hauntology | 2001-2016 | Souvenirs déformés de la télévision éducative, des bibliothèques sonores et des bals d'antan : la nostalgie qui hante.
-The Caretaker | GB | | Selected Memories from the Haunted Ballroom (2001); An Empty Bliss Beyond This World (2011)
+The Caretaker | GB | | Selected Memories from the Haunted Ballroom (1999); An Empty Bliss Beyond This World (2011)
 Belbury Poly | GB | | The Willows (2004)
 The Focus Group | GB | | We Are All Pan's People (2007)
 The Advisory Circle | GB | | Other Channels (2008)
@@ -72,7 +72,7 @@ Solid Space | GB | | Space Museum (1982)
 ## Aggrotech & électro-industriel | 1990-2003 | L'EBM rendue plus agressive : voix distordues, rythmes martiaux, nappes sombres.
 @Skinny Puppy
 @Front Line Assembly
-:wumpscut: | DE | | Bunkertor 7 (1997)
+:wumpscut: | DE | | Bunkertor 7 (1995)
 Velvet Acid Christ | US | | Fun with Knives (1999)
 Suicide Commando | BE | | Mindstrip (2000)
 Hocico | MX | | Signos de aberración (2002)

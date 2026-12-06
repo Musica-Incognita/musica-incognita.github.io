@@ -6,6 +6,8 @@
 <title>Musica Incognita</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>/* police des drapeaux, intégrée par scripts/build.py (assets/fonts, Twemoji CC BY 4.0) ; ne sert qu'aux drapeaux */
+@font-face{font-family:"Twemoji Country Flags";src:url(data:font/woff2;base64,/*__FLAGFONT__*/) format("woff2");unicode-range:U+1F1E6-1F1FF;font-display:swap}</style>
 <style>
 /* VOICE everyday : un disquaire indépendant, pour flâner entre les bacs
    IDEA les intercalaires colorés d'un bac à disques : chaque famille a sa couleur, reprise sur ses pages
@@ -24,7 +26,7 @@
   --on-fc:#ffffff;--ink:#16161a;--scrim:#0007;
   --logo:conic-gradient(#ff4d6d,#ffb020,#2ec27e,#2b8cf0,#9b5cf6,#ff4d6d);
   /* polices et texte */
-  --disp:"Archivo",system-ui,sans-serif;--txt:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --disp:"Archivo",system-ui,sans-serif;--flag:"Twemoji Country Flags";--txt:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
   --t-xs:12px;--t-sm:13px;--t-ui:14px;--t-body:15px;--t-lead:16px;--t-md:18px;--t-lg:22px;
   --t-xl:clamp(24px,2.6vw,36px);--t-2xl:clamp(30px,4.2vw,46px);--t-3xl:clamp(32px,4.6vw,56px);
   --lh-tight:1.05;--lh-snug:1.2;--lh-body:1.55;--tr-display:-.025em;--tr-title:-.015em;
@@ -62,6 +64,7 @@ p.lead{margin:var(--s-3) 0;font-size:var(--t-lead);max-width:72ch}
 .meta,.empty{color:var(--mut)}
 .empty{padding:var(--s-4) 0}
 .foot{clear:both;margin-top:var(--s-9);font-size:var(--t-xs);color:var(--mut);text-align:center}
+.flag{font-family:var(--flag);font-style:normal}
 .foot .heart{color:var(--f-f)}
 .star{color:var(--gold)}
 .nowrap{white-space:nowrap}
@@ -390,6 +393,11 @@ document.documentElement.style.setProperty('--rainbow', 'linear-gradient(90deg,'
 const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const flag = c => c && c.length === 2 && /^[A-Z]{2}$/.test(c) && c !== 'XW' ? String.fromCodePoint(...[...c].map(x => 127397 + x.charCodeAt(0))) : '';
 const country = c => (LANG === 'en' && DB.en && DB.en.countries[c]) || DB.countries[c] || c;
+// drapeaux : emoji dessinés par la police intégrée « Twemoji Country Flags » (variable --flag), pour qu'ils s'affichent
+// aussi sous Windows et sous Linux sans police emoji. Renvoie du HTML.
+const flagOf = c => flag(c) ? `<span class="flag" aria-hidden="true">${flag(c)}</span>` : '';
+// nom du pays précédé de son drapeau (HTML)
+const countryF = c => (flag(c) ? flagOf(c) + '\u00a0' : '') + esc(country(c));
 const firstYear = a => Math.min(...a.albums.map(x => x.y || 9999).concat([a.begin || 9999]));
 DB.artists.forEach((a, i) => { a.order = i; a.fam = [...new Set(a.subs.map(s => S[s].family))]; });
 
@@ -442,7 +450,7 @@ $('#tree').addEventListener('change', e => { const i = e.target;
 function fillSelects() {
   const cnt = (key, fn) => { const m = {}; DB.artists.filter(a => pass(a, key)).forEach(a => fn(a).forEach(k => m[k] = (m[k] || 0) + 1)); return m; };
   const cc = cnt('country', a => [a.country]);
-  multi('#msCountry', 'country', Object.keys(DB.countries).sort((x, y) => country(x).localeCompare(country(y), LANG)), cc, country);
+  multi('#msCountry', 'country', Object.keys(DB.countries).sort((x, y) => country(x).localeCompare(country(y), LANG)), cc, country, flagOf);
   const dc = cnt('dec', a => [...new Set(a.albums.filter(x => x.y && albumOk(x, 'dec')).map(decOf))]);
   multi('#msDec', 'dec', Object.keys(dc).concat(st.dec).filter((v, i, l) => l.indexOf(v) === i).sort(), dc, d => { const t = decName(d); return t[0].toUpperCase() + t.slice(1); });
   const sc = cnt('sex', a => [sexOf(a)]);
@@ -450,12 +458,12 @@ function fillSelects() {
   $('#fCanon').checked = !!st.canon;
 }
 // liste déroulante avec recherche et cases à cocher
-function multi(sel, key, values, counts, label) {
+function multi(sel, key, values, counts, label, pre = () => '') {
   const box = $(sel), inp = box.querySelector('input'), dd = box.querySelector('.dd');
   const q = norm(inp.value.trim());
   const shown = values.filter(v => !q || norm(label(v)).split(/[\s'’-]+/).some(w => w.startsWith(q)) || norm(label(v)).startsWith(q));
-  dd.innerHTML = shown.map(v => `<label><input type="checkbox" data-v="${esc(v)}" ${st[key].includes(v) ? 'checked' : ''}> ${esc(label(v))}<span>${counts[v] || 0}</span></label>`).join('') || `<div class="none">${T('Aucun résultat', 'No results')}</div>`;
-  box.querySelector('.sel').innerHTML = st[key].map(v => `<span>${esc(label(v))}<b data-v="${esc(v)}" title="${T('Retirer', 'Remove')}">×</b></span>`).join('');
+  dd.innerHTML = shown.map(v => `<label><input type="checkbox" data-v="${esc(v)}" ${st[key].includes(v) ? 'checked' : ''}> ${pre(v) ? pre(v) + '\u00a0' : ''}${esc(label(v))}<span>${counts[v] || 0}</span></label>`).join('') || `<div class="none">${T('Aucun résultat', 'No results')}</div>`;
+  box.querySelector('.sel').innerHTML = st[key].map(v => `<span>${pre(v) ? pre(v) + '\u00a0' : ''}${esc(label(v))}<b data-v="${esc(v)}" title="${T('Retirer', 'Remove')}">×</b></span>`).join('');
   if (box.dataset.init) return;
   box.dataset.init = 1;
   const toggle = v => { st[key] = st[key].includes(v) ? st[key].filter(x => x !== v) : st[key].concat(v); render(); };
@@ -523,7 +531,7 @@ function artistTable(list, sub, col) {
   return `<table class="wt"><tr><th>#</th><th>${T('Artiste', 'Artist')}</th><th>${T('Origine', 'Origin')}</th><th>${T('Album pour commencer', 'Album to start with')}</th><th>${col === 'sub' ? T('Sous-genre', 'Subgenre') : T('Aussi dans', 'Also in')}</th></tr>` +
     list.map((a, i) => { const s = col === 'sub' ? sub(a) : sub;
       const other = col === 'sub' ? sLink(s) : a.subs.filter(x => x !== s).slice(0, 2).map(sLink).join(', ');
-      return `<tr><td class="n">${i + 1}</td><td class="t">${aLink(a)}</td><td>${esc(country(a.country))}</td><td>${albumTxt(pickOf(a, s))}${listen(a, pickOf(a, s))}</td><td>${other}</td></tr>`; }).join('') + '</table>';
+      return `<tr><td class="n">${i + 1}</td><td class="t">${aLink(a)}</td><td>${countryF(a.country)}</td><td>${albumTxt(pickOf(a, s))}${listen(a, pickOf(a, s))}</td><td>${other}</td></tr>`; }).join('') + '</table>';
 }
 // ---------- classement agrégé ----------
 let chartLimit = 100;
@@ -615,14 +623,14 @@ function subPage(id) {
   ar.forEach(a => a.sim.forEach(([b]) => A[b].subs.forEach(x => { if (x !== id && !s.artists.includes(b)) rel[x] = (rel[x] || 0) + .3; })));
   const related = Object.entries(rel).sort((a, b) => b[1] - a[1]).slice(0, 8).map(e => e[0]);
   const cc = {}; ar.forEach(a => cc[a.country] = (cc[a.country] || 0) + 1);
-  const topC = Object.entries(cc).sort((a, b) => b[1] - a[1]).slice(0, 3).map(e => country(e[0]));
+  const topC = Object.entries(cc).sort((a, b) => b[1] - a[1]).slice(0, 3).map(e => countryF(e[0]));
   const ns = { f: 0, x: 0, m: 0, n: 0 }; ar.forEach(a => ns[sexOf(a)]++);
   return `<div class="crumb"><a href="#/">${T('Accueil', 'Home')}</a> › <a href="#/f/${f.id}">${esc(f.name)}</a> › ${esc(s.name)}</div>
   <h2>${esc(s.name)}</h2><div class="sub-t">${T('Sous-genre', 'Subgenre')} · ${esc(f.name)}</div>
   <table class="infobox"><caption>${esc(s.name)}</caption>
    <tr><th>${T('Famille', 'Family')}</th><td><a href="#/f/${f.id}">${esc(f.name)}</a></td></tr>
    <tr><th>${T('Période', 'Period')}</th><td>${esc(s.era)}</td></tr>
-   <tr><th>${T('Origines', 'Origins')}</th><td>${esc(topC.join(', '))}</td></tr>
+   <tr><th>${T('Origines', 'Origins')}</th><td>${topC.join(', ')}</td></tr>
    <tr><th>${T('Artistes', 'Artists')}</th><td>${ar.length}</td></tr>
    <tr><th>Composition</th><td>${['f', 'x', 'm', 'n'].filter(k => ns[k]).map(k => `${ns[k]} <span class="sx s-${k}">${ICO[k]}</span>`).join(' · ')}</td></tr>
    ${related.length ? `<tr><td colspan="2" class="hd">${T('Sous-genres voisins', 'Neighbouring subgenres')}</td></tr><tr><td colspan="2">${related.map(sLink).join(' · ')}</td></tr>` : ''}
@@ -654,7 +662,7 @@ function artistPage(id) {
   <h2>${esc(a.name)}</h2><div class="sub-t">${T('Fiche artiste', 'Artist page')}</div>
   <table class="infobox"><caption>${esc(a.name)}</caption>
    <tr><td colspan="2" class="hd">${T('Informations générales', 'General information')}</td></tr>
-   <tr><th>${T('Origine', 'Origin')}</th><td>${esc(country(a.country))}</td></tr>
+   <tr><th>${T('Origine', 'Origin')}</th><td>${countryF(a.country)}</td></tr>
    ${a.type ? `<tr><th>Type</th><td>${a.type === 'Person' ? T('Artiste solo', 'Solo artist') : a.type === 'Group' ? T('Groupe', 'Band') : a.type === 'Choir' ? T('Chœur', 'Choir') : esc(a.type)}</td></tr>` : ''}
    <tr><th>Composition</th><td>${sexSym(a)} ${sexTitle(a)}</td></tr>
    ${a.begin ? `<tr><th>${a.type === 'Person' ? T('Naissance', 'Born') : T('Actif depuis', 'Active since')}</th><td>${a.begin}</td></tr>` : ''}
@@ -695,7 +703,7 @@ function render() {
     : (m = h.match(/^#\/g\/(.+)/)) && S[decodeURIComponent(m[1])] ? S[decodeURIComponent(m[1])].family
     : (m = h.match(/^#\/f\/(.+)/)) && F[decodeURIComponent(m[1])] ? decodeURIComponent(m[1]) : null;
   setFam($('#main'), fam ? FAMC[fam] : 45);
-  $('#main').innerHTML = '<div class="w">' + banner + html + `<div class="foot">Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div></div>`;
+  $('#main').innerHTML = '<div class="w">' + banner + html + `<div class="foot">Made with <span class="heart" aria-label="love">♥</span> and Claude Code · ${T('Drapeaux : ', 'Flags: ')}<a href="https://github.com/twitter/twemoji">Twemoji</a>, <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></div></div>`;
   // en-tête de page (fil d'Ariane, titre, sous-titre) dans un bandeau teinté ; tableaux dans un cadre défilant
   const w = $('#main .w'), h2 = w.querySelector(':scope>h2');
   if (h2) { const ph = document.createElement('div'); ph.className = 'ph'; const cr = w.querySelector(':scope>.crumb'), su = h2.nextElementSibling;
