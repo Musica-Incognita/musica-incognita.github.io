@@ -110,13 +110,16 @@ header h1 a::before{content:"";display:inline-block;width:var(--icon);height:var
 .ms .dd .none{color:var(--mut)}
 #sugg a.on,#sugg a:hover,.ms .dd label:hover{background:var(--soft);text-decoration:none}
 /* ---------- pastilles : sm (étiquettes, liens d'écoute), md (artistes, sélections) ---------- */
-.tag,.ls a,ul.inl li,.ms .sel span{display:inline-block;padding:var(--s-0) var(--s-2);border:var(--bw) solid var(--line);border-radius:var(--r-pill);background:var(--bg);color:var(--mut);font-size:var(--t-xs);line-height:var(--lh-body);white-space:nowrap}
+.tag,.ls a,.ls button,ul.inl li,.ms .sel span{display:inline-block;padding:var(--s-0) var(--s-2);border:var(--bw) solid var(--line);border-radius:var(--r-pill);background:var(--bg);color:var(--mut);font-size:var(--t-xs);line-height:var(--lh-body);white-space:nowrap}
 ul.inl li,.ms .sel span{padding:var(--s-1) var(--s-3);font-size:var(--t-ui);line-height:var(--lh-snug)}
 .tag{margin:var(--s-0) 0 0 var(--s-1)}
 .tag.c{border-color:transparent;background:var(--goldbg);color:var(--gold);font-weight:500}
 .ls{margin-left:var(--s-2);white-space:nowrap}
 .ls a{margin-right:var(--s-1)}
-.ls a:hover{border-color:var(--fg);background:var(--fg);color:var(--bg);text-decoration:none}
+.ls button{font-family:inherit;cursor:pointer}
+.offscreen{position:fixed;top:0;left:0;opacity:0;pointer-events:none}
+.ls a:hover,.ls button:hover{border-color:var(--fg);background:var(--fg);color:var(--bg);text-decoration:none}
+.ls button.ok{border-color:var(--fg);color:var(--fg)}
 ul.inl{display:flex;flex-wrap:wrap;gap:var(--s-2);margin:var(--s-1) 0 var(--s-3);padding:0;list-style:none}
 ul.inl li{background:var(--box);color:var(--fg)}
 ul.inl small{color:var(--mut)}
@@ -467,7 +470,16 @@ const albumTxt = x => x ? `<i>${esc(x.t)}</i> (${x.y || '?'})${x.k ? `<span clas
 // liens de recherche (pas de lecture ni d'identifiant de plateforme : la recherche est pré-remplie avec artiste + album)
 const listen = (a, x) => { if (!a || !x) return '';
   const q = encodeURIComponent(a.name.replace(/\s*\([^)]*\)$/, '') + ' ' + x.t.replace(/\s*\[[^\]]*\]/g, ''));
-  return `<span class="ls"><a href="https://open.spotify.com/search/${q}" target="_blank" rel="noopener" title="${T('Chercher sur', 'Search on')} Spotify">Spotify</a><a href="https://listen.tidal.com/search?q=${q}" target="_blank" rel="noopener" title="${T('Chercher sur', 'Search on')} Tidal">Tidal</a></span>`; };
+  return `<span class="ls"><a href="https://open.spotify.com/search/${q}" target="_blank" rel="noopener" title="${T('Chercher sur', 'Search on')} Spotify">Spotify</a><a href="https://listen.tidal.com/search?q=${q}" target="_blank" rel="noopener" title="${T('Chercher sur', 'Search on')} Tidal">Tidal</a><button type="button" data-copy="${esc(decodeURIComponent(q))}" title="${T('Copier l’artiste et l’album pour chercher ailleurs', 'Copy artist and album to search elsewhere')}">${T('Copier', 'Copy')}</button></span>`; };
+// bouton « Copier » : presse-papiers (avec repli execCommand si l'API est bloquée, par exemple dans un iframe)
+async function copyText(t) {
+  try { await navigator.clipboard.writeText(t); return true; } catch (e) {}
+  const ta = document.createElement('textarea'); ta.value = t; ta.setAttribute('readonly', ''); ta.className = 'offscreen';
+  document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (e) {} ta.remove(); return ok;
+}
+document.addEventListener('click', async e => { const b = e.target.closest('.ls button[data-copy]'); if (!b) return;
+  const ok = await copyText(b.dataset.copy); b.textContent = ok ? T('Copié ✓', 'Copied ✓') : T('Échec', 'Failed'); b.classList.toggle('ok', ok);
+  clearTimeout(b._t); b._t = setTimeout(() => { b.textContent = T('Copier', 'Copy'); b.classList.remove('ok'); }, 1500); });
 // badge de classement : « RS 21e #3 » -> « Rolling Stone XXIe #3 », nom complet au survol
 const ctag = c => { const m = c.match(/^(.*) #(\d+)$/), l = m && DB.charts.lists.find(x => x.id === m[1]);
   return `<span class="tag c" title="${esc(l ? l.name : c)}">${esc(l ? l.short + ' #' + m[2] : c)}</span>`; };
