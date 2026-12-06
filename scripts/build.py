@@ -211,7 +211,7 @@ CHART_LISTS = {
     "Ventes": ("Wikipédia, List of best-selling albums (ventes mondiales, ordre de la liste)", "Meilleures ventes"),
 }
 
-CHART_WEIGHT = {"Ventes": 0, "RS Metal": .5, "RS Hip-hop": .5, "Hammer 21e": .5, "Hammer 10s": .5}  # classements consacrés à un genre
+CHART_WEIGHT = {"RS Metal": .5, "RS Hip-hop": .5, "Hammer 21e": .5, "Hammer 10s": .5}  # classements consacrés à un genre
 
 
 def title_contains(x, y):
@@ -472,7 +472,7 @@ def aggregate_charts(artists):
     # il faut un poids total d'au moins 2 (deux classements généralistes, ou un généraliste et deux de genre…).
     out = []
     for g in groups.values():
-        crit = [(l, p) for l, p in g["ranks"] if CHART_WEIGHT.get(l, 1)]  # poids 0 : listes de ventes, hors classement critique
+        crit = [(l, p) for l, p in g["ranks"] if CHART_WEIGHT.get(l, 1)]  # poids 0 : liste exclue du calcul (la liste des ventes compte comme un classement normal)
         pts = sorted(p / CHART_WEIGHT.get(l, 1) for l, p in crit) or [0]
         w = sum(CHART_WEIGHT.get(l, 1) for l, _ in crit)
         # une place dans le top 3 d'un classement compte trois fois dans la moyenne, dans le top 10 deux fois

@@ -14,8 +14,8 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
   `data/db.json` et `index.html`. Rapide (environ 1 s), sans réseau.
 - `scripts/canon.py` : télécharge et analyse les classements (cache dans `data/cache/raw/canon/`, hors git), écrit
   `data/cache/charts.json`. Pour ajouter une liste : un analyseur qui renvoie `{rang: (artiste, album, année)}`,
-  l'entrée dans `lists` de `main()`, puis l'identifiant dans `CHART_LISTS` (et `CHART_WEIGHT` si liste de genre ou
-  de ventes) de `build.py`.
+  l'entrée dans `lists` de `main()`, puis l'identifiant dans `CHART_LISTS` (et `CHART_WEIGHT` si liste de genre ;
+  la liste des meilleures ventes compte comme un classement normal, par choix de l'utilisateur) de `build.py`.
 - `scripts/enrich.py` : MusicBrainz (lent : limite de débit, beaucoup de 503 ; `MB_GAP`, `MB_SCOPE`). Étapes :
   `mb mbrg export` (+ `lbtop lbpop lbsim` si `LISTENBRAINZ_TOKEN`). Le lancer en tâche de fond ; il est incrémental.
   `mbdisc` compte les albums studio de chaque artiste (`data/cache/raw/mb_disc.json`, lancé sur tous les artistes
