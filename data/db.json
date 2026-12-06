@@ -15321,7 +15321,6 @@
 "krautrock",
 "rock-experimental-avant-rock",
 "power-pop",
-"post-punk-revival",
 "rock-alternatif-americain-80s",
 "rock-alternatif-90s",
 "auteures-compositrices-rock-90s",
@@ -15332,12 +15331,10 @@
 "shoegaze",
 "dream-pop",
 "slowcore-sadcore",
-"noise-rock",
 "lo-fi-indie-rock-90s",
 "indie-rock-2000s",
 "indie-rock-contemporain",
 "neo-psychedelisme",
-"stoner-rock-desert-rock",
 "post-rock",
 "math-rock",
 "new-wave",
@@ -15395,7 +15392,9 @@
 "melodic-hardcore",
 "cowpunk",
 "queercore",
-"synth-punk"
+"synth-punk",
+"post-punk-revival",
+"noise-rock"
 ]
 },
 {
@@ -15439,7 +15438,8 @@
 "metal-bresilien",
 "dungeon-synth",
 "black-metal-melodique",
-"black-metal-paien"
+"black-metal-paien",
+"stoner-rock-desert-rock"
 ]
 },
 {
@@ -15469,7 +15469,6 @@
 "big-beat",
 "electronica-rave-uk-90s",
 "idm",
-"breakcore",
 "ambient",
 "ambient-japonais-kankyo-ongaku",
 "trip-hop",
@@ -15477,8 +15476,6 @@
 "electronique-melodique-2010s",
 "edm-electro-house",
 "deconstructed-club",
-"footwork-juke",
-"bass-music-globale",
 "electroclash",
 "witch-house",
 "house-progressive-tech-house",
@@ -15493,9 +15490,7 @@
 "eurobeat-hit-factory",
 "hard-dance-hardstyle-happy-hardcore",
 "minimal-synth",
-"aggrotech-electro-industriel",
-"future-bass",
-"drill-n-bass"
+"aggrotech-electro-industriel"
 ]
 },
 {
@@ -15509,7 +15504,9 @@
 "neurofunk",
 "liquid-funk",
 "jump-up",
-"halftime-d-b-minimale"
+"halftime-d-b-minimale",
+"breakcore",
+"drill-n-bass"
 ]
 },
 {
@@ -15521,7 +15518,10 @@
 "dubstep",
 "brostep-dubstep-americain",
 "post-dubstep-future-garage",
-"uk-funky-bassline"
+"uk-funky-bassline",
+"footwork-juke",
+"bass-music-globale",
+"future-bass"
 ]
 },
 {
@@ -16379,7 +16379,7 @@
 {
 "id": "post-punk-revival",
 "name": "Post-punk revival",
-"family": "rock",
+"family": "punk",
 "era": "2001-2010",
 "desc": "Le retour des guitares nerveuses et des basses rondes au début du millénaire.",
 "artists": [
@@ -16691,7 +16691,7 @@
 {
 "id": "noise-rock",
 "name": "Noise rock",
-"family": "rock",
+"family": "punk",
 "era": "1983-2000",
 "desc": "Rock agressif et dissonant : feedback, rythmiques martelées.",
 "artists": [
@@ -16846,7 +16846,7 @@
 {
 "id": "stoner-rock-desert-rock",
 "name": "Stoner rock & desert rock",
-"family": "rock",
+"family": "metal",
 "era": "1990-2005",
 "desc": "Riffs fuzz pachydermiques, désert californien, groove psychédélique.",
 "artists": [
@@ -17873,7 +17873,7 @@
 {
 "id": "breakcore",
 "name": "Breakcore",
-"family": "electronique",
+"family": "drum-bass",
 "era": "1998-2012",
 "desc": "Breakbeats déchiquetés à grande vitesse, collages extrêmes, humour noir.",
 "artists": [
@@ -18049,7 +18049,7 @@
 {
 "id": "footwork-juke",
 "name": "Footwork & juke",
-"family": "electronique",
+"family": "bass-music-uk",
 "era": "2008-2018",
 "desc": "Le son de Chicago à 160 BPM : syncopes vertigineuses, battles de danse.",
 "artists": [
@@ -21429,7 +21429,7 @@
 {
 "id": "bass-music-globale",
 "name": "Bass music globale",
-"family": "electronique",
+"family": "bass-music-uk",
 "era": "2005-2025",
 "desc": "Club music hybride : baile funk, kuduro, cumbia digitale, gqom, sons du Sud global.",
 "artists": [
@@ -23855,7 +23855,7 @@
 {
 "id": "future-bass",
 "name": "Future bass",
-"family": "electronique",
+"family": "bass-music-uk",
 "era": "2012-2020",
 "desc": "Accords de synthés modulés, voix découpées et basses gonflées : l'électro mélodique des années 2010.",
 "artists": [
@@ -23869,7 +23869,7 @@
 {
 "id": "drill-n-bass",
 "name": "Drill 'n' bass",
-"family": "electronique",
+"family": "drum-bass",
 "era": "1996-1999",
 "desc": "Breakbeats de jungle découpés au scalpel par les musiciens de l'IDM : vitesse, chaos et mélodies.",
 "artists": [

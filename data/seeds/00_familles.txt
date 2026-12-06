@@ -22,3 +22,14 @@
 # FAMILY Classique moderne, expérimental & BO
 # FAMILY Musiques d'Europe
 # FAMILY Musique classique
+
+# Déplacements de sous-genres (après lecture de tous les seeds ; l'identifiant et l'adresse du sous-genre ne changent pas).
+# Syntaxe : « # MOVE identifiant -> Nom exact de la famille ».
+# MOVE post-punk-revival -> Punk
+# MOVE noise-rock -> Punk
+# MOVE stoner-rock-desert-rock -> Metal
+# MOVE breakcore -> Drum & bass
+# MOVE drill-n-bass -> Drum & bass
+# MOVE footwork-juke -> Bass music UK
+# MOVE bass-music-globale -> Bass music UK
+# MOVE future-bass -> Bass music UK
