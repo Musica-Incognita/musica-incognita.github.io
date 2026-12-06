@@ -536,9 +536,15 @@ function chartsPage() {
   ${list.length ? `<table class="wt rk"><tr><th>${T('Rang', 'Rank')}</th><th>Album</th><th>${T('Artiste', 'Artist')}</th><th>${T('Positions dans les classements', 'Positions in the rankings')}</th></tr>${rows}</table>` : `<p class="empty">${T('Aucun album ne correspond aux filtres.', 'No album matches the filters.')}</p>`}
   ${list.length > chartLimit ? `<div class="more"><button class="btn" id="chartMore">${T(`Afficher les ${Math.min(100, list.length - chartLimit)} suivants`, `Show the next ${Math.min(100, list.length - chartLimit)}`)}</button> <span class="meta">${chartLimit} ${T('sur', 'of')} ${list.length}</span></div>` : ''}`;
 }
-// cartes de familles : colonnes fixes de 7, dans l'ordre ; déplier une carte ne fait rien changer de colonne
-const FAM_PER_COL = 7;
-const famCols = () => DB.families.reduce((c, f, i) => { (c[Math.floor(i / FAM_PER_COL)] ||= []).push(f); return c; }, []);
+// cartes de familles : colonnes fixes, déplier une carte ne fait rien changer de colonne. Familles proches ensemble,
+// les plus grandes en tête, chaque famille satellite juste sous sa grande famille : guitares et musiques afro-américaines,
+// puis pop, électronique et rap, puis musiques du monde. Une famille absente de la table va dans la dernière colonne.
+const FAM_COLS = [['rock', 'metal', 'punk', 'country-folk', 'soul-r-b-funk', 'jazz', 'blues'],
+  ['pop', 'chanson-pop-francophone', 'electronique', 'drum-bass', 'bass-music-uk', 'hip-hop', 'rap-francophone'],
+  ['reggae-caraibes', 'amerique-latine', 'afrique', 'moyen-orient-maghreb-asie', 'classique-moderne-experimental-bo', 'musiques-d-europe']];
+const famCols = () => { const F = Object.fromEntries(DB.families.map(f => [f.id, f])), placed = new Set(FAM_COLS.flat());
+  const cols = FAM_COLS.map(c => c.filter(id => F[id]).map(id => F[id]));
+  cols[cols.length - 1].push(...DB.families.filter(f => !placed.has(f.id))); return cols; };
 function home() {
   if (anyFilter()) return results();
   const s = DB.stats;
