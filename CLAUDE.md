@@ -65,7 +65,9 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
 
 - Publication sur claude.ai : artefact dont le slug est dans `.artifact.json`. Il est public : republier avec
   `shared_live: "public"` et `artifact_title: "Musica Incognita"`, en partant de la version en ligne.
-- GitHub Pages : servir la racine de `main` ; `index.html` doit être committé à jour.
+- GitHub Pages : dépôt `Musica-Incognita/musica-incognita.github.io` (remote `origin`, clé SSH dédiée via l'hôte
+  `github-musicaincognita` de `~/.ssh/config`), servi depuis la racine de `main` sur https://musica-incognita.github.io/ ;
+  `index.html` doit être committé à jour, puis `git push`. Commits signés Musica-Incognita (adresse noreply GitHub).
 
 ## Préférences de l'utilisateur
 
