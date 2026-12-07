@@ -1,0 +1,42 @@
+# Construit le site (scripts/build.py -> _site/) et le publie sur GitHub Pages à chaque push sur main.
+# Réglage nécessaire une fois : Settings → Pages → Build and deployment → Source : « GitHub Actions ».
+name: Publication GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0  # historique complet : date de mise à jour des données (data_date() dans build.py)
+      - name: Construction du site
+        run: python3 scripts/build.py
+      - name: Contrôles statiques et fichiers
+        run: python3 scripts/check.py --static
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

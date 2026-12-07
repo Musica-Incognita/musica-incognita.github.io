@@ -269,7 +269,7 @@ def main():
     (ROOT / "data" / "cache" / "canon.json").write_text(json.dumps(canon, ensure_ascii=False, indent=0))
     # toutes les entrées de classement, y compris les albums absents de la base (page d'agrégation)
     (ROOT / "data" / "cache" / "charts.json").write_text(json.dumps(entries, ensure_ascii=False, indent=0))
-    (ROOT / "data" / "canon-unmatched.tsv").write_text("\n".join(unmatched) + "\n")
+    (ROOT / "data" / "reports" / "canon-unmatched.tsv").write_text("\n".join(unmatched) + "\n")
     print(f"  {len(canon)} albums de la base figurent dans un classement ; {len(unmatched)} entrées de classement absentes de la base")
 
 

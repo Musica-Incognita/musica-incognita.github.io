@@ -17,8 +17,8 @@ Environ 4 300 artistes, 457 sous-genres répartis en 21 familles, 184 pays.
 
 ## Utilisation
 
-Ouvrir `index.html` dans un navigateur. Aucun serveur n'est nécessaire : les données sont intégrées dans la page.
-Les polices (Archivo, Inter) sont hébergées avec le site (`assets/fonts/`) : aucune requête vers un service tiers, et la page fonctionne aussi hors ligne.
+Ouvrir https://musica-incognita.github.io/, ou `_site/index.html` après `python3 scripts/build.py`. Aucun serveur n'est nécessaire : les données sont intégrées dans la page.
+Les polices (Archivo, Inter) sont hébergées avec le site (`src/static/assets/fonts/`) : aucune requête vers un service tiers, et la page fonctionne aussi hors ligne.
 
 - **Filtres** : pays, composition (♀ féminin, ♀♂ mixte, ♂ masculin, ⚲ non binaire), album classé ★, décennie de
   l'album, styles (familles et sous-genres à cocher ; cocher une famille coche tous ses sous-genres). Ils s'appliquent à la page affichée. Plusieurs valeurs d'un même filtre se combinent en OU (France ou Japon),
@@ -39,29 +39,22 @@ Les polices (Archivo, Inter) sont hébergées avec le site (`assets/fonts/`) : a
 
 ## Publication
 
-Le site est en ligne sur https://musica-incognita.github.io/ (GitHub Pages, servi depuis la racine de `main`). Pas
-d'étape de build côté GitHub : il suffit de pousser `main`.
+Le site est en ligne sur https://musica-incognita.github.io/. À chaque push sur `main`, GitHub Actions
+(`.github/workflows/pages.yml`) lance `scripts/build.py`, les contrôles statiques de `scripts/check.py`, puis publie
+le dossier `_site/` sur GitHub Pages. Le site construit n'est pas versionné.
 
-Fichiers générés par `python3 scripts/build.py` à partir de `src/` et `data/` :
+`python3 scripts/build.py` construit `_site/` à partir de `src/` et `data/` (dossier vidé à chaque fois) :
 
 ```
-index.html          page (structure)
-assets/app.css      style        (copie de src/style.css)
-assets/app.js       code         (copie de src/app.js)
-assets/db.js        données      (window.MI_DB, base compacte)
-404.html            page introuvable de GitHub Pages (copie de src/404.html)
-assets/fonts/       polices Archivo, Inter (licence OFL) et drapeaux
-assets/logo.svg     logo (onglet et en-tête), généré par scripts/logo.py ; icônes PNG (logo-*.png, icon-maskable-512.png),
-                    apple-touch-icon.png et favicon.ico à la racine : scripts/icons.py
-assets/og.png       image d'aperçu des liens partagés, générée par scripts/og.py
-assets/site.webmanifest  manifeste (installation sur l'écran d'accueil d'un téléphone)
+_site/index.html, 404.html      pages (depuis src/index.html et src/404.html)
+_site/assets/app.css, app.js    copies de src/style.css et src/app.js
+_site/assets/db.js              données (window.MI_DB, base compacte)
+_site/docs/design-system/       catalogue des composants (scripts/catalogue.py)
+_site/…                         copie de src/static/ : polices, logo, icônes, manifeste, image d'aperçu, favicon
 ```
 
 Chaque fichier est appelé avec `?v=<empreinte>` : après une mise à jour, les visiteurs ne retéléchargent que ce qui a
-changé. La page fonctionne aussi hors ligne, en ouvrant `index.html` par double-clic.
-
-Le fichier `.nojekyll` désactive le traitement Jekyll (inutile ici). Après chaque modification des données, relancer
-`python3 scripts/build.py` et committer `index.html` et `assets/`.
+changé. La page fonctionne aussi hors ligne, en ouvrant `_site/index.html` par double-clic.
 
 Les pages téléchargées pour lire les classements (`data/cache/raw/canon/`) sont exclues du dépôt : ce sont des copies
 de sites tiers. `scripts/canon.py` les télécharge de nouveau si besoin.
@@ -120,7 +113,7 @@ The Hold Steady | US | | * groupe
 - `data/chart-years.json` : années des albums classés que les sources ne donnent pas.
 - `data/i18n/en.json` : traduction anglaise des familles, sous-genres (nom et description), pays et noms de classements,
   par identifiant. Un sous-genre ajouté sans traduction s'affiche en français et `build.py` le signale dans
-  `data/build-warnings.txt`.
+  `data/reports/build-warnings.txt`.
 
 ### Reconstruire
 
@@ -129,32 +122,35 @@ python3 scripts/enrich.py      # MusicBrainz / ListenBrainz (incrémental, cache
                                # MB_SCOPE=tout pour vérifier toutes les discographies (sinon scènes de niche seulement)
                                # MB_GAP=secondes entre requêtes (1.6 par défaut)
 python3 scripts/canon.py       # classements (télécharge les listes, écrit data/cache/charts.json)
-python3 scripts/build.py       # génère data/db.json et index.html
+python3 scripts/build.py       # génère data/db.json et le site dans _site/
+python3 scripts/check.py       # vérifications (tokens, fichiers, rendu comparé au dernier commit)
+python3 scripts/logo.py        # logo (src/static/assets/logo.svg), puis :
+python3 scripts/icons.py       # icônes (favicon, écran d'accueil iPhone, Android)
+python3 scripts/og.py          # image d'aperçu des liens partagés (après build.py)
 ```
 
-Python 3 seul, sans dépendance. Fichiers de contrôle :
+Python 3 seul pour les données et le site ; Chromium et Pillow pour les images et `check.py`. Rapports de contrôle
+(`data/reports/`, versionnés pour suivre leur évolution) :
 
-- `data/verification-report.tsv` : albums introuvables, pays ou genre divergents d'après MusicBrainz.
-- `data/build-warnings.txt` : années différentes de MusicBrainz, références inconnues.
-- `data/canon-unmatched.tsv` : entrées de classement absentes de la sélection éditoriale.
-- `data/charts-artistes-absents.tsv` : crédits de classement qu'aucune fiche n'accueille (vide hors compilations).
+- `data/reports/verification-report.tsv` : albums introuvables, pays ou genre divergents d'après MusicBrainz.
+- `data/reports/build-warnings.txt` : années différentes de MusicBrainz, références inconnues.
+- `data/reports/canon-unmatched.tsv` : entrées de classement absentes de la sélection éditoriale.
+- `data/reports/charts-artistes-absents.tsv` : crédits de classement qu'aucune fiche n'accueille (vide hors compilations).
 
 ## Structure
 
 ```
-index.html, assets/      site généré (ne pas modifier à la main)
-src/index.html          structure de la page
-src/style.css           style (tokens du design system dans :root)
-src/app.js              code de l'interface
-src/404.html            page introuvable
-docs/design-system/     design system : fondations, composants (échelle xs à xl), catalogue.html (scripts/catalogue.py)
-scripts/build.py        seeds + caches -> data/db.json + site (index.html, 404.html, assets/)
-scripts/logo.py, og.py  logo, image d'aperçu
-scripts/enrich.py       requêtes MusicBrainz / ListenBrainz
-scripts/canon.py        lecture des classements
-data/seeds/             sélection éditoriale
-data/i18n/en.json       traduction anglaise des données
-data/cache/             réponses MusicBrainz/ListenBrainz et entrées de classement
+src/index.html, src/404.html    structure des pages
+src/style.css, src/app.js       style (tokens du design system dans :root) et code de l'interface
+src/static/                     fichiers copiés tels quels dans le site (polices, logo, icônes, manifeste…)
+data/seeds/                     sélection éditoriale
+data/i18n/en.json               traduction anglaise des données
+data/cache/                     réponses MusicBrainz/ListenBrainz et entrées de classement
+data/reports/                   rapports de contrôle
+scripts/                        build, check, enrich, canon, logo, icons, og, catalogue
+docs/design-system/             design system (fondations, composants, pages, captures)
+.github/workflows/pages.yml     construction et publication
+_site/, data/db.json            générés, hors git
 ```
 
 ## Licences
@@ -168,8 +164,8 @@ data/cache/             réponses MusicBrainz/ListenBrainz et entrées de classe
 ## Crédits
 
 - Drapeaux des pays : [Twemoji](https://github.com/twitter/twemoji) (© Twitter, Inc. et contributeurs), licence
-  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), via la police « Twemoji Country Flags » (`assets/fonts/`).
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), via la police « Twemoji Country Flags » (`src/static/assets/fonts/`).
 - Polices : [Archivo](https://github.com/Omnibus-Type/Archivo) et [Inter](https://github.com/rsms/inter), licence
-  [SIL Open Font License 1.1](https://openfontlicense.org/) (`assets/fonts/OFL-*.txt`).
+  [SIL Open Font License 1.1](https://openfontlicense.org/) (`src/static/assets/fonts/OFL-*.txt`).
 - Données : [MusicBrainz](https://musicbrainz.org/), [ListenBrainz](https://listenbrainz.org/), Wikipédia et les
   classements listés plus haut.

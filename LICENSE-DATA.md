@@ -14,9 +14,9 @@ You may share and adapt it for any purpose, including commercially, provided you
 - the selection and classification of styles, subgenres and artists, and the choice of albums
   (`data/seeds/`, `data/chart-years.json`);
 - the descriptions of subgenres and their English translations (`data/i18n/`);
-- the corresponding parts of the generated database (`data/db.json`, `assets/db.js`).
+- the corresponding parts of the generated database (`data/db.json` and `assets/db.js`, built by `scripts/build.py`).
 
-The source code (everything else in this repository: `src/`, `scripts/`, generated `index.html` and `assets/app.*`)
+The source code (everything else in this repository, mainly `src/` and `scripts/`, and the site built from it)
 is licensed under the MIT License, see [LICENSE](LICENSE).
 
 ## What this does not cover (third-party material)
@@ -29,4 +29,4 @@ is licensed under the MIT License, see [LICENSE](LICENSE).
 | Best-selling albums, categories of non-binary artists | [Wikipedia](https://en.wikipedia.org/) | CC BY-SA 4.0 |
 | Metal and punk bands with female harsh vocalists | [gueuleuses.com](https://gueuleuses.com/) | used as a reference list |
 | Country flags | [Twemoji](https://github.com/twitter/twemoji), © Twitter, Inc. and contributors | CC BY 4.0 |
-| Fonts Archivo and Inter | [Google Fonts](https://fonts.google.com/) | SIL Open Font License 1.1 (`assets/fonts/`) |
+| Fonts Archivo and Inter | [Google Fonts](https://fonts.google.com/) | SIL Open Font License 1.1 (`src/static/assets/fonts/`) |

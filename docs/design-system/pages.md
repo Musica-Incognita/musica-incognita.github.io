@@ -71,6 +71,6 @@ d'explication du calcul du classement ici non plus.
 
 ## Page introuvable
 - Adresse interne inconnue (`#/a/…` absent de la base) : message `.empty` « Page introuvable. » et lien de retour à l'accueil.
-- Adresse inexistante sur le serveur : `404.html` de GitHub Pages (source `src/404.html`, copiée par `build.py`, chemins
+- Adresse inexistante sur le serveur : `404.html` de GitHub Pages (source `src/404.html`, écrite dans `_site/` par `build.py`, chemins
   absolus), avec l'en-tête réduit au titre, un bandeau `.ph` bilingue, un bouton `.btn.solid` vers l'accueil et le
   pied de page.

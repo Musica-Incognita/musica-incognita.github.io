@@ -1,5 +1,5 @@
 """Logo de Musica Incognita : un disque vinyle gris anthracite dont l'étiquette est une roue chromatique (couleurs de l'ancien
-point coloré du titre). Écrit assets/logo.svg (un seul logo, clair et sombre) ; les PNG 32, 180 et 512 se font avec Chromium."""
+point coloré du titre). Écrit src/static/assets/logo.svg (un seul logo, clair et sombre) ; les icônes PNG : scripts/icons.py."""
 import math
 from pathlib import Path
 
@@ -49,5 +49,5 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
 <circle cx="{C}" cy="{C}" r="{HOLE}" fill="#0d0d10"/>
 </svg>
 '''
-(ROOT / "assets" / "logo.svg").write_text(svg, encoding="utf-8")
-print("assets/logo.svg", len(svg), "octets")
+(ROOT / "src" / "static" / "assets" / "logo.svg").write_text(svg, encoding="utf-8")
+print("src/static/assets/logo.svg", len(svg), "octets")

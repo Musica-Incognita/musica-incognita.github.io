@@ -44,8 +44,8 @@ tableau donne les sélecteurs CSS correspondants.
 
 Tous les composants dimensionnables partagent une seule échelle de cinq crans, **xs, sm, md, lg, xl**, pour prévoir
 les évolutions sans inventer de nouvelles valeurs. Catalogue visuel de tous les composants, dans toutes les tailles et
-variantes : [catalogue.html](catalogue.html) (généré par `scripts/catalogue.py`, à relancer après un changement de
-composant ; il utilise `assets/app.css`, donc reconstruire le site d'abord).
+variantes : [catalogue en ligne](https://musica-incognita.github.io/docs/design-system/catalogue.html) (généré par
+`scripts/catalogue.py` lors de `scripts/build.py` ; en local : `_site/docs/design-system/catalogue.html`).
 
 **Fonctionnement.** Une classe `.sz-*` pose des variables locales que les composants lisent avec repli sur leur taille
 actuelle (`var(--c-h, var(--control-h))`) :

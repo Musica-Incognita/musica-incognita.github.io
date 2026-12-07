@@ -17,8 +17,8 @@ About 4,300 artists, 457 subgenres in 21 families, 184 countries. The interface 
 
 ## Using the site
 
-Open https://musica-incognita.github.io/, or `index.html` directly in a browser: no server is needed, since the data
-is embedded in the page. The fonts are served with the site (`assets/fonts/`), so the site makes no requests to third
+Open https://musica-incognita.github.io/, or `_site/index.html` after `python3 scripts/build.py`: no server is
+needed, since the data is embedded in the page. The fonts are served with the site (`src/static/assets/fonts/`), so the site makes no requests to third
 parties and also works offline.
 
 - **Filters**: country, line-up (♀ female, ♀♂ mixed, ♂ male, ⚲ non-binary), ranked album ★, album decade, styles
@@ -73,14 +73,15 @@ tied. The best-selling list counts as a general ranking. Filters apply to the ra
 ```sh
 python3 scripts/enrich.py      # MusicBrainz / ListenBrainz (incremental, cache in data/cache/raw)
 python3 scripts/canon.py       # rankings (downloads the lists, writes data/cache/charts.json)
-python3 scripts/build.py       # writes data/db.json and the site (index.html, 404.html, assets/)
-python3 scripts/icons.py       # icons (favicon, iPhone home screen, Android) from assets/logo.svg
-python3 scripts/og.py          # share preview image assets/og.png (after a logo, font or key-figure change)
-python3 scripts/catalogue.py   # design-system catalogue (after a component change)
+python3 scripts/build.py       # writes data/db.json and the whole site into _site/
+python3 scripts/check.py       # checks: tokens, files, rendering compared with the last commit
+python3 scripts/icons.py       # icons (favicon, iPhone home screen, Android) from src/static/assets/logo.svg
+python3 scripts/og.py          # share preview image (after build.py; after a logo, font or key-figure change)
 ```
 
-Python 3 only, no dependencies (Chromium for the images). The site is published with GitHub Pages from the root of
-`main`: there is no build step on GitHub, so the generated files are committed and pushed. Each file is loaded with
+Python 3 only for the data and the site; Chromium and Pillow for the images and `check.py`. On every push to `main`,
+GitHub Actions (`.github/workflows/pages.yml`) builds the site, runs the static checks and publishes `_site/` to GitHub
+Pages: the built site is not versioned. Each file is loaded with
 `?v=<hash>`, so after an update visitors only download what changed.
 
 The seed format, the data conventions and the check files are documented in French in [README.fr.md](README.fr.md).
@@ -90,13 +91,15 @@ The design system is described in [docs/design-system/](docs/design-system/), in
 ## Structure
 
 ```
-index.html, 404.html, assets/   generated site (do not edit by hand)
-src/                            page structure, style (design tokens in :root), code, 404 page
+src/                            pages, style (design tokens in :root), code; src/static/: files copied as is
 data/seeds/                     editorial selection
 data/i18n/en.json               English translation of the data
 data/cache/                     MusicBrainz / ListenBrainz responses and ranking entries
-scripts/                        build, enrichment, rankings, logo, share image, catalogue
+data/reports/                   check reports
+scripts/                        build, check, enrichment, rankings, logo, icons, share image, catalogue
 docs/design-system/             design system
+.github/workflows/pages.yml     build and publication
+_site/, data/db.json            generated, not versioned
 ```
 
 ## Licenses
@@ -110,8 +113,8 @@ docs/design-system/             design system
 ## Credits
 
 - Country flags: [Twemoji](https://github.com/twitter/twemoji) (© Twitter, Inc. and contributors),
-  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), via the “Twemoji Country Flags” font (`assets/fonts/`).
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), via the “Twemoji Country Flags” font (`src/static/assets/fonts/`).
 - Fonts: [Archivo](https://github.com/Omnibus-Type/Archivo) and [Inter](https://github.com/rsms/inter),
-  [SIL Open Font License 1.1](https://openfontlicense.org/) (`assets/fonts/OFL-*.txt`).
+  [SIL Open Font License 1.1](https://openfontlicense.org/) (`src/static/assets/fonts/OFL-*.txt`).
 - Data: [MusicBrainz](https://musicbrainz.org/), [ListenBrainz](https://listenbrainz.org/), Wikipedia and the rankings
   listed above.

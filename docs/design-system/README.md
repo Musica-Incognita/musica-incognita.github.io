@@ -16,7 +16,7 @@ Ce dossier décrit le design system du site. Il est né d'un état des lieux (d�
 | [pages.md](pages.md) | Gabarits des pages (accueil, famille, sous-genre, artiste, classement, à propos, 404) et ordre de leurs blocs |
 | [web.md](web.md) | Mise en page sur ordinateur (plus de 800 px de large) |
 | [mobile.md](mobile.md) | Différences sur mobile (800 px de large ou moins) |
-| [catalogue.html](catalogue.html) | Catalogue visuel : tous les composants dans toutes les tailles (xs à xl) et variantes (généré par `scripts/catalogue.py`) |
+| [Catalogue](https://musica-incognita.github.io/docs/design-system/catalogue.html) | Catalogue visuel : tous les composants dans toutes les tailles (xs à xl) et variantes (généré par `scripts/catalogue.py` lors de la construction ; mise en page : `catalogue.css`) |
 | [constats.md](constats.md) | Écarts relevés pendant l'état des lieux et corrections apportées |
 | [captures/](captures/) | Captures de référence, web et mobile, thèmes clair et sombre |
 
@@ -26,7 +26,7 @@ Ce dossier décrit le design system du site. Il est né d'un état des lieux (d�
   intercalaires colorés d'un bac à disques, et cette couleur est reprise sur toutes ses pages.
 - **Couleurs** : fond blanc et encre presque noire ; une couleur par famille, en oklch ; bleu électrique pour les liens ;
   or pour les albums classés (★). Thème clair et sombre par `light-dark()`.
-- **Typographie** : Archivo (700, 800) pour les titres, Inter pour le texte, toutes deux hébergées avec le site (`assets/fonts/`, licence SIL OFL 1.1).
+- **Typographie** : Archivo (700, 800) pour les titres, Inter pour le texte, toutes deux hébergées avec le site (`src/static/assets/fonts/`, licence SIL OFL 1.1).
 - **Mise en page** : barre du haut, colonne de filtres à gauche, contenu à droite ; chaque page s'ouvre sur un bandeau
   teinté de la couleur de sa famille. Sur mobile, les filtres passent dans un tiroir et les tableaux deviennent des fiches.
 - **Règle de fabrication** : pas de valeur en dur ni d'attribut `style` dans le code, seulement les tokens du `:root`.
@@ -40,6 +40,6 @@ Ce dossier décrit le design system du site. Il est né d'un état des lieux (d�
 | Couleurs de famille (calcul) | `FAM_COLOR`, `TONES`, `famVars()`, `solid()`, `vivid()` dans `src/app.js` ; règles `[data-fam]` dans `<style id="fam-colors">` |
 | Ordre des familles à l'accueil | `FAM_COLS` dans `src/app.js` |
 | Icônes de composition | `ICO` dans `src/app.js` ; icônes de boutons en SVG dans `src/index.html` |
-| Logo | `assets/logo.svg` (un seul logo pour les deux thèmes) et ses icônes PNG/ICO, générés par `scripts/logo.py` et `scripts/icons.py` |
-| Police des drapeaux | `assets/fonts/TwemojiCountryFlags.woff2` |
-| Fichiers servis | `index.html`, `assets/app.css`, `assets/app.js`, `assets/db.js`, générés par `scripts/build.py` |
+| Logo | `src/static/assets/logo.svg` (un seul logo pour les deux thèmes) et ses icônes PNG/ICO, générés par `scripts/logo.py` et `scripts/icons.py` |
+| Police des drapeaux | `src/static/assets/fonts/TwemojiCountryFlags.woff2` |
+| Fichiers servis | dossier `_site/` construit par `scripts/build.py` (pages, `assets/app.css`, `app.js`, `db.js`, copie de `src/static/`) et publié par GitHub Actions |

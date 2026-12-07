@@ -1,7 +1,7 @@
-"""Génère docs/design-system/catalogue.html : tous les composants du design system dans toutes les tailles (xs à xl)
+"""Catalogue du design system (_site/docs/design-system/catalogue.html, écrit par scripts/build.py) : tous les composants du design system dans toutes les tailles (xs à xl)
 et variantes. Les composants viennent de assets/app.css (copie de src/style.css) ; la mise en page du catalogue est
-dans docs/design-system/catalogue.css. Les icônes sont reprises de src/index.html. Relancer après un changement de
-composant : python3 scripts/catalogue.py"""
+dans docs/design-system/catalogue.css. Les icônes sont reprises de src/index.html. En ligne :
+https://musica-incognita.github.io/docs/design-system/catalogue.html ; en local : _site/docs/design-system/catalogue.html."""
 import re
 from pathlib import Path
 
@@ -68,7 +68,7 @@ def body(I):
     return ''.join(H)
 
 
-def main():
+def write(dest):
     page = f'''<!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -79,7 +79,7 @@ def main():
 <link rel="stylesheet" href="../../assets/app.css">
 <link rel="stylesheet" href="catalogue.css">
 </head>
-<!-- Page générée par scripts/catalogue.py : ne pas modifier à la main. Composants : assets/app.css (copie de src/style.css). -->
+<!-- Page générée par scripts/catalogue.py (lors de scripts/build.py). Composants : assets/app.css (copie de src/style.css). -->
 <body class="cat">
 <main><div class="w">
 <div class="ph"><div class="crumb"><a href="../../index.html">Musica Incognita</a> › Design system</div><h2>Catalogue des composants</h2><div class="sub-t">Tous les composants dans toutes les tailles et variantes · thème selon le système</div></div>
@@ -89,9 +89,4 @@ def main():
 </body>
 </html>
 '''
-    (ROOT / "docs" / "design-system" / "catalogue.html").write_text(page, encoding="utf-8")
-    print("docs/design-system/catalogue.html", len(page), "octets")
-
-
-if __name__ == "__main__":
-    main()
+    dest.write_text(page, encoding="utf-8")

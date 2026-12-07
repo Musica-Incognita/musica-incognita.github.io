@@ -4,3 +4,8 @@ __pycache__/
 # copies de pages de sites tiers (classements) : retéléchargées par scripts/canon.py
 data/cache/raw/canon/
 .env
+
+# site construit par scripts/build.py (publié par GitHub Actions, voir .github/workflows/pages.yml)
+/_site/
+# base complète générée par scripts/build.py
+/data/db.json

@@ -116,11 +116,11 @@ Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 | `--txt` | `"Inter", system-ui, -apple-system, "Segoe UI", sans-serif` (texte) |
 | `--flag` | `"Twemoji Country Flags"` (drapeaux seulement) |
 
-Polices auto-hébergées dans `assets/fonts/` (aucune requête vers Google), déclarées par les `@font-face` en tête de
+Polices auto-hébergées dans `src/static/assets/fonts/` (servies sur `assets/fonts/`) (aucune requête vers Google), déclarées par les `@font-face` en tête de
 `src/style.css` : fichiers variables, un par alphabet (latin, latin étendu, vietnamien ; plus cyrillique et grec pour
 Inter), chacun téléchargé seulement si la page contient un caractère de sa plage. Les deux fichiers latins sont
 préchargés (`<link rel="preload">` dans `src/index.html`). Graisses disponibles : Archivo 700 à 800 ; Inter 400 à 700.
-Licences : `assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`.
+Licences : `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`.
 
 **Graisses**
 
@@ -275,7 +275,7 @@ Les transitions sont coupées quand le système demande moins d'animations (`pre
 
 Disque vinyle gris anthracite à sillons, étiquette en roue chromatique (rose, orange, vert, bleu, violet), reflets
 doux et liseré clair marqué. Un seul logo, lisible sur fond clair comme sur fond presque noir (l'ancienne variante
-sombre, devenue le logo unique). Fichiers : `assets/logo.svg` (onglet et en-tête, généré par
+sombre, devenue le logo unique). Fichiers, dans `src/static/` (copiés dans le site par `build.py`) : `assets/logo.svg` (onglet et en-tête, généré par
 `scripts/logo.py`) et ses dérivés, générés par `scripts/icons.py` :
 - fond transparent : `assets/logo-32.png`, `logo-192.png`, `logo-512.png` (le 512 sert d'avatar GitHub), `favicon.ico` ;
 - fond opaque `#121214` (fond du thème sombre) : `apple-touch-icon.png` à la racine (180 px, disque à 86 %, écran

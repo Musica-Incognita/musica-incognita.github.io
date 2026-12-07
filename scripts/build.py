@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Construit data/db.json et le site (index.html, assets/app.css, assets/app.js, assets/db.js) à partir des fichiers seeds + caches d'enrichissement.
+"""Construit data/db.json et le site dans _site/ (publié par GitHub Actions) à partir des seeds et des caches d'enrichissement.
 
 Usage : python3 scripts/build.py [--check]
 """
-import datetime, hashlib, subprocess
+import datetime, hashlib, shutil, subprocess
 import json, re, sys, unicodedata
 from pathlib import Path
 from collections import defaultdict
@@ -12,6 +12,8 @@ ROOT = Path(__file__).resolve().parent.parent
 SEEDS = ROOT / "data" / "seeds"
 CACHE = ROOT / "data" / "cache"
 OVERRIDES = ROOT / "data" / "overrides.json"
+REPORTS = ROOT / "data" / "reports"  # rapports de contrôle (versionnés, non publiés)
+SITE = ROOT / "_site"  # site construit, hors git
 
 COUNTRIES = {
  "MN":"Mongolie","MD":"Moldavie","US":"États-Unis","GB":"Royaume-Uni","FR":"France","DE":"Allemagne","JP":"Japon","CA":"Canada","BR":"Brésil",
@@ -501,7 +503,7 @@ def aggregate_charts(artists):
     for g in groups.values():
         if g.get("a") and not g.get("y"):
             g["y"] = next((x.get("y") for x in artists[g["a"]]["albums"] if x["t"] == g["t"]), None)
-    (ROOT / "data" / "charts-artistes-absents.tsv").write_text(
+    (REPORTS / "charts-artistes-absents.tsv").write_text(
         "".join(f"{n}\t" + " ; ".join(f"{t} ({y})" for t, y in v) + "\n" for n, v in sorted(absent.items())), encoding="utf-8")
 
     # pondération : un classement tous genres confondus vaut 1, un classement consacré à un genre vaut 0,5.
@@ -535,10 +537,17 @@ def aggregate_charts(artists):
 
 
 def write_site(payload):
-    """Site généré : index.html (page légère) et 404.html à la racine ; assets/app.css, assets/app.js (copies de src/) et
-    assets/db.js (base compacte, window.MI_DB). Chaque fichier est appelé avec ?v=<empreinte> pour que le navigateur
-    et GitHub Pages servent tout de suite la nouvelle version. Scripts classiques : la page marche aussi en file://."""
-    src, out = ROOT / "src", ROOT / "assets"
+    """Site complet dans _site/, vidé puis reconstruit à chaque fois :
+    - src/static/ copié tel quel (polices, logo, icônes, manifeste, image d'aperçu, favicon) ;
+    - index.html (page légère) et 404.html à la racine ; assets/app.css, assets/app.js (copies de src/) et
+      assets/db.js (base compacte, window.MI_DB). Chaque fichier est appelé avec ?v=<empreinte> pour que le navigateur
+      et GitHub Pages servent tout de suite la nouvelle version. Scripts classiques : la page marche aussi en file:// ;
+    - docs/design-system/ : catalogue des composants (scripts/catalogue.py) et sa feuille de style."""
+    src = ROOT / "src"
+    if SITE.exists():
+        shutil.rmtree(SITE)
+    shutil.copytree(src / "static", SITE)
+    out = SITE / "assets"
     files = {
         "app.css": (src / "style.css").read_text(encoding="utf-8"),
         "app.js": (src / "app.js").read_text(encoding="utf-8"),
@@ -553,11 +562,18 @@ def write_site(payload):
         assert page.count(mark) == 1, mark
         page = page.replace(mark, f"assets/{name}?v={ver[name]}")
     page = page.replace("__NSUB__", str(payload["stats"]["subgenres"]))  # description (balises meta)
-    (ROOT / "index.html").write_text(page, encoding="utf-8")
+    (SITE / "index.html").write_text(page, encoding="utf-8")
     # page 404 de GitHub Pages : servie à n'importe quelle profondeur, d'où les chemins absolus
     p404 = (src / "404.html").read_text(encoding="utf-8")
     assert p404.count("/*__CSS__*/") == 1
-    (ROOT / "404.html").write_text(p404.replace("/*__CSS__*/", f"/assets/app.css?v={ver['app.css']}"), encoding="utf-8")
+    (SITE / "404.html").write_text(p404.replace("/*__CSS__*/", f"/assets/app.css?v={ver['app.css']}"), encoding="utf-8")
+    # catalogue du design system, servi sur /docs/design-system/catalogue.html
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import catalogue
+    ds = SITE / "docs" / "design-system"
+    ds.mkdir(parents=True)
+    shutil.copy(ROOT / "docs" / "design-system" / "catalogue.css", ds)
+    catalogue.write(ds / "catalogue.html")
 
 
 def compact(db):
@@ -715,12 +731,13 @@ def main():
     }
     (ROOT / "data" / "db.json").write_text(json.dumps(db, ensure_ascii=False, indent=0), encoding="utf-8")
     write_site(compact(db))
-    (ROOT / "data" / "build-warnings.txt").write_text("\n".join(warnings) + "\n", encoding="utf-8")
+    (REPORTS / "build-warnings.txt").write_text("\n".join(warnings) + "\n", encoding="utf-8")
     st = db["stats"]
     print(f"{st['artists']} artistes, {st['albums']} albums, {st['subgenres']} sous-genres, "
           f"{st['families']} familles, {st['countries']} pays, {st['women']} artistes femmes ou groupes avec au moins une femme")
     print(f"MusicBrainz: {st['mb']} artistes identifiés, {st['verifiedAlbums']} albums vérifiés")
-    print(f"{len(warnings)} avertissements -> data/build-warnings.txt")
+    print(f"{len(warnings)} avertissements -> data/reports/build-warnings.txt")
+    print("site -> _site/ (ouvrir _site/index.html)")
 
 
 if __name__ == "__main__":

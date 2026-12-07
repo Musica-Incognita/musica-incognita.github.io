@@ -5,18 +5,19 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
 ## Pipeline
 
 - Interface : modifier seulement `src/index.html` (structure), `src/style.css` (style) et `src/app.js` (code).
-  `python3 scripts/build.py` génère le site : `index.html` à la racine (page légère, les marqueurs `/*__CSS__*/`,
-  `/*__DBJS__*/`, `/*__APPJS__*/` deviennent `assets/…?v=<empreinte>`), `assets/app.css`, `assets/app.js` (copies) et
-  `assets/db.js` (`window.MI_DB = {…}`), ainsi que `404.html` (depuis `src/404.html`, chemins absolus). `__NSUB__`
-  dans `src/index.html` devient le nombre de sous-genres (meta description). Ne jamais éditer ces fichiers générés
-  à la main, toujours reconstruire.
+  `python3 scripts/build.py` construit tout le site dans `_site/` (hors git, vidé à chaque fois) : copie de
+  `src/static/` (polices, logo, icônes, manifeste, image d'aperçu, favicon : arborescence du site), `index.html`
+  (page légère, les marqueurs `/*__CSS__*/`, `/*__DBJS__*/`, `/*__APPJS__*/` deviennent `assets/…?v=<empreinte>`),
+  `assets/app.css`, `assets/app.js` (copies), `assets/db.js` (`window.MI_DB = {…}`), `404.html` (depuis
+  `src/404.html`, chemins absolus) et le catalogue `docs/design-system/catalogue.html` (`scripts/catalogue.py`).
+  `__NSUB__` dans `src/index.html` devient le nombre de sous-genres (meta description). Ouvrir `_site/index.html`.
   Scripts classiques (pas de `fetch` ni de modules) : la page s'ouvre aussi par double-clic (`file://`).
 - La base intégrée est compacte (`compact()` dans `build.py` : artistes désignés par leur numéro, champs inutilisés
   par la page retirés) ; `unpack()` en tête de `src/app.js` rétablit la structure de `data/db.json`,
   qui reste complet. Un nouveau champ utile à la page doit être gardé par `compact()`.
 - `scripts/build.py` : lit `data/seeds/*.txt`, les caches MusicBrainz/ListenBrainz et `data/cache/charts.json`,
   rattache les albums classés aux fiches, calcule le classement agrégé, limite les albums (`MAX_ALBUMS`), écrit
-  `data/db.json` et le site. Rapide (environ 1 s), sans réseau.
+  `data/db.json` (hors git), les rapports `data/reports/` et le site. Rapide (environ 1 s), sans réseau.
 - `scripts/canon.py` : télécharge et analyse les classements (cache dans `data/cache/raw/canon/`, hors git), écrit
   `data/cache/charts.json`. Pour ajouter une liste : un analyseur qui renvoie `{rang: (artiste, album, année)}`,
   l'entrée dans `lists` de `main()`, puis l'identifiant dans `CHART_LISTS` (et `CHART_WEIGHT` si liste de genre ;
@@ -38,7 +39,7 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
   (albums `* solo` / `* groupe`). Rangés dans des sous-genres existants si possible.
 - Noms d'artistes des classements différents de la base : `CHART_ARTIST_ALIASES` dans `build.py`.
 - Années absentes des sources : `data/chart-years.json` (clé `Artiste|Titre`).
-- Après une reconstruction, vérifier `data/charts-artistes-absents.tsv` (doit rester vide hors compilations).
+- Après une reconstruction, vérifier `data/reports/charts-artistes-absents.tsv` (doit rester vide hors compilations).
 - Changer un sous-genre de famille : ligne `# MOVE identifiant -> Nom de la famille` (option `| après identifiant`) en fin de
   `data/seeds/00_familles.txt` (l'identifiant et l'adresse du sous-genre ne changent pas).
 
@@ -54,23 +55,23 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
   graisses `--fw-*`, empilement `--z-*` (valeurs admises en dur : `docs/design-system/fondations.md`).
   Réutiliser les composants (`.btn`, `.pill`, `.field`, `.card`, `.icon`, menus flottants) avec les modificateurs de
   taille `.sz-xs` à `.sz-xl` (sur le composant ou un conteneur), de densité `.dense`/`.airy` et les variantes
-  (`.solid`, `.quiet`, `.accent`, `.fam`, `.soft`, `.gold`) ; voir `docs/design-system/composants.md`. Après un
-  changement de composant : `python3 scripts/catalogue.py` (catalogue `docs/design-system/catalogue.html`).
-- Logo : disque vinyle à étiquette roue chromatique (token `--logo`, aussi devant le titre du site), `scripts/logo.py` -> `assets/logo.svg` ;
-  `scripts/icons.py` en tire les icônes : `assets/logo-32/192/512.png` et `favicon.ico` (transparents),
-  `apple-touch-icon.png` à la racine et `assets/icon-maskable-512.png` (fond opaque : iOS affiche sinon une simple
+  (`.solid`, `.quiet`, `.accent`, `.fam`, `.soft`, `.gold`) ; voir `docs/design-system/composants.md`. Catalogue de
+  tous les composants : `_site/docs/design-system/catalogue.html` (construit par `build.py`).
+- Logo : disque vinyle à étiquette roue chromatique (token `--logo`, aussi devant le titre du site), `scripts/logo.py` -> `src/static/assets/logo.svg` ;
+  `scripts/icons.py` en tire les icônes (dans `src/static/`) : `assets/logo-32/192/512.png` et `favicon.ico`
+  (transparents), `apple-touch-icon.png` à la racine et `assets/icon-maskable-512.png` (fond opaque : iOS affiche sinon une simple
   lettre ; jamais de SVG dans le manifeste, iOS ne le lit pas). Liens et manifeste (`assets/site.webmanifest`) dans
   `src/index.html` et `src/404.html`.
-- Partage : balises Open Graph dans `src/index.html` ; image `assets/og.png` (1200 x 630) générée par `scripts/og.py`
+- Partage : balises Open Graph dans `src/index.html` ; image `src/static/assets/og.png` (1200 x 630) générée par `scripts/og.py` (après `build.py`)
   (à relancer après un changement du logo, des polices ou des chiffres clés). Titre d'onglet par page dans `render()`.
 - Page « À propos » (`#/a-propos`, `aboutPage()`) : sources, adresses des classements (`CHART_URL` dans `build.py`,
   une entrée par classement de `CHART_LISTS`), licences, date des données. Licences du dépôt : `LICENSE` (MIT, code)
   et `LICENSE-DATA.md` (CC BY 4.0, contenu éditorial).
-- Polices Archivo et Inter auto-hébergées (`assets/fonts/*.woff2`, `@font-face` en tête de `src/style.css`,
+- Polices Archivo et Inter auto-hébergées (`src/static/assets/fonts/*.woff2`, `@font-face` en tête de `src/style.css`,
   licence OFL) : pas de Google Fonts ni d'autre requête vers un tiers. Une graisse ou un alphabet en plus se
   télécharge depuis l'API Google Fonts (CSS2, agent utilisateur générique) et s'ajoute aux `@font-face`.
 - Icônes de composition en SVG (`ICO`), pas en caractères Unicode (alignement).
-- Drapeaux : emoji de pays dessinés par la police `assets/fonts/TwemojiCountryFlags.woff2` (Twemoji, CC BY 4.0, crédit
+- Drapeaux : emoji de pays dessinés par la police `src/static/assets/fonts/TwemojiCountryFlags.woff2` (Twemoji, CC BY 4.0, crédit
   dans un commentaire HTML et le README, pas dans le pied de page), chargée par le `@font-face` de `src/style.css`
   (`url(fonts/…)`, relatif à `assets/app.css`). `countryF(c)` renvoie
   le HTML drapeau + nom.
@@ -83,14 +84,15 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
   dur, attributs `style`, pied de page ; fichiers appelés par les pages ; DOM et captures comparés pixel à pixel à
   `--ref` = HEAD par défaut). Tout écart de rendu doit correspondre au changement voulu. `--static` sans Chromium.
 - Vérifier visuellement avec Chromium headless :
-  `chromium --headless=new --disable-gpu --no-sandbox --hide-scrollbars --virtual-time-budget=4000 --window-size=1400,900 --screenshot=out.png "file://$PWD/index.html#/a/the-beatles"`
+  `chromium --headless=new --disable-gpu --no-sandbox --hide-scrollbars --virtual-time-budget=4000 --window-size=1400,900 --screenshot=out.png "file://$PWD/_site/index.html#/a/the-beatles"`
   (largeur 400 pour le mobile, `--force-dark-mode` pour le thème sombre).
 
 ## Publication
 
 - Seule publication : GitHub Pages (plus d'artefacts claude.ai, par choix de l'utilisateur). Dépôt `Musica-Incognita/musica-incognita.github.io` (remote `origin`, clé SSH dédiée via l'hôte
-  `github-musicaincognita` de `~/.ssh/config`), servi depuis la racine de `main` sur https://musica-incognita.github.io/ ;
-  `index.html` et `assets/` doivent être committés à jour, puis `git push`. Commits signés Musica-Incognita (adresse noreply GitHub).
+  `github-musicaincognita` de `~/.ssh/config`), publié sur https://musica-incognita.github.io/ par
+  GitHub Actions (`.github/workflows/pages.yml` : `build.py`, `check.py --static`, publication de `_site/`) à chaque
+  push sur `main`. Le site construit n'est pas versionné : committer les sources, puis `git push`. Commits signés Musica-Incognita (adresse noreply GitHub).
 
 ## Préférences de l'utilisateur
 

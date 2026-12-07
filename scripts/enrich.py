@@ -345,7 +345,7 @@ def stage_export(artists):
             report.append(f"GENRE\t{a['name']}\tMB: Male, seed: f")
     (ROOT / "data" / "cache" / "musicbrainz.json").write_text(json.dumps(mb_out, ensure_ascii=False, indent=0))
     (ROOT / "data" / "cache" / "listenbrainz.json").write_text(json.dumps(lb_out, ensure_ascii=False, indent=0))
-    (ROOT / "data" / "verification-report.tsv").write_text("\n".join(sorted(report)) + "\n")
+    (ROOT / "data" / "reports" / "verification-report.tsv").write_text("\n".join(sorted(report)) + "\n")
     kinds = {}
     for r in report:
         kinds[r.split("\t")[0]] = kinds.get(r.split("\t")[0], 0) + 1
