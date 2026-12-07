@@ -59,13 +59,20 @@ def get(url, kind="mb", data=None, tries=5):
     return None
 
 
+def write(path, text):
+    """Écriture atomique en UTF-8 : un arrêt (Ctrl+C) pendant l'écriture laisse l'ancien fichier intact."""
+    tmp = path.with_name(path.name + ".tmp")
+    tmp.write_text(text, encoding="utf-8")
+    os.replace(tmp, path)
+
+
 def jload(name, default):
     p = RAW / name
-    return json.loads(p.read_text()) if p.exists() else default
+    return json.loads(p.read_text(encoding="utf-8")) if p.exists() else default
 
 
 def jsave(name, obj):
-    (RAW / name).write_text(json.dumps(obj, ensure_ascii=False))
+    write(RAW / name, json.dumps(obj, ensure_ascii=False))
 
 
 def search_name(name):
@@ -343,9 +350,9 @@ def stage_export(artists):
             report.append(f"GENRE\t{a['name']}\tMB: Female, seed: non-f")
         if c.get("gender") == "Male" and a["g"] == "f":
             report.append(f"GENRE\t{a['name']}\tMB: Male, seed: f")
-    (ROOT / "data" / "cache" / "musicbrainz.json").write_text(json.dumps(mb_out, ensure_ascii=False, indent=0))
-    (ROOT / "data" / "cache" / "listenbrainz.json").write_text(json.dumps(lb_out, ensure_ascii=False, indent=0))
-    (ROOT / "data" / "reports" / "verification-report.tsv").write_text("\n".join(sorted(report)) + "\n")
+    write(ROOT / "data" / "cache" / "musicbrainz.json", json.dumps(mb_out, ensure_ascii=False, indent=0))
+    write(ROOT / "data" / "cache" / "listenbrainz.json", json.dumps(lb_out, ensure_ascii=False, indent=0))
+    write(ROOT / "data" / "reports" / "verification-report.tsv", "\n".join(sorted(report)) + "\n")
     kinds = {}
     for r in report:
         kinds[r.split("\t")[0]] = kinds.get(r.split("\t")[0], 0) + 1
@@ -358,7 +365,7 @@ def stage_mbdisc(artists):
     très réédité peuvent être loin dans la liste). Cache : {mbid: {"n": albums studio, "rg": albums au total}} ;
     les anciennes valeurs entières de 6 ou moins, lues sur une seule page, sont recomptées."""
     disc = jload("mb_disc.json", {})
-    mb = json.loads((ROOT / "data" / "cache" / "musicbrainz.json").read_text())
+    mb = json.loads((ROOT / "data" / "cache" / "musicbrainz.json").read_text(encoding="utf-8"))  # écrit par export
 
     def done(m):
         v = disc.get(m)
@@ -387,7 +394,8 @@ def stage_mbdisc(artists):
     print()
 
 
-STAGES = {"mb": stage_mb, "mbdisc": stage_mbdisc, "lbtop": stage_lbtop, "mbrg": stage_mbrg, "lbpop": stage_lbpop, "lbsim": stage_lbsim, "export": stage_export}
+# ordre par défaut : mbdisc après export, dont il lit le résultat (identifiants des artistes ajoutés)
+STAGES = {"mb": stage_mb, "lbtop": stage_lbtop, "mbrg": stage_mbrg, "lbpop": stage_lbpop, "lbsim": stage_lbsim, "export": stage_export, "mbdisc": stage_mbdisc}
 
 if __name__ == "__main__":
     arts = load_artists()
