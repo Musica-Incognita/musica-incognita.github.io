@@ -44,6 +44,7 @@ assets/app.css      style        (copie de src/style.css)
 assets/app.js       code         (copie de src/app.js)
 assets/db.js        données      (window.MI_DB, base compacte)
 assets/fonts/       police des drapeaux
+assets/logo.svg     logo (onglet), généré par scripts/logo.py ; logo-32/180/512.png : versions PNG (512 = avatar)
 ```
 
 Chaque fichier est appelé avec `?v=<empreinte>` : après une mise à jour, les visiteurs ne retéléchargent que ce qui a
