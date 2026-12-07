@@ -17,7 +17,7 @@ dans [LICENSE](../LICENSE) (code) et [LICENSE-DATA.md](../LICENSE-DATA.md) (cont
 ```
 _site/index.html, 404.html       pages (gabarits src/index.html et src/404.html)
 _site/a/, g/, f/, classements/…  une page par adresse, avec titre, description et image d'aperçu en anglais
-_site/sitemap.xml, robots.txt    pour les moteurs de recherche
+_site/robots.txt                 moteurs de recherche exclus (avec <meta name="robots" content="noindex">)
 _site/assets/app.css, app.js     copies de src/style.css et src/app.js
 _site/assets/db.js               données (window.MI_DB, base compacte)
 _site/docs/design-system/        catalogue des composants

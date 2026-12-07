@@ -15,6 +15,16 @@ OVERRIDES = ROOT / "data" / "overrides.json"
 REPORTS = ROOT / "data" / "reports"  # rapports de contrôle (versionnés, non publiés)
 SITE = ROOT / "_site"  # site construit, hors git
 SITE_URL = "https://musica-incognita.github.io"
+# Site personnel, partagé à des proches : pas d'indexation par les moteurs de recherche (choix de l'utilisateur).
+# Les robots des moteurs sont exclus nommément ; les autres (robots d'aperçu de liens des messageries et réseaux, dont
+# certains respectent robots.txt) restent autorisés pour que les liens partagés gardent leur aperçu. Chaque page porte
+# aussi <meta name="robots" content="noindex"> pour les moteurs non listés.
+SEARCH_BOTS = ["Googlebot", "Googlebot-Image", "Bingbot", "Slurp", "DuckDuckBot", "Baiduspider", "YandexBot",
+               "Applebot", "Qwantbot", "Qwantify", "Ecosia", "SeznamBot", "Naverbot", "Yeti", "Sogou", "Exabot",
+               "MojeekBot", "PetalBot", "Amazonbot"]
+ROBOTS = ("# Musica Incognita : site personnel, à ne pas indexer par les moteurs de recherche.\n"
+          "# Les robots d'aperçu de liens (messageries, réseaux sociaux) restent autorisés.\n"
+          + "".join(f"User-agent: {b}\n" for b in SEARCH_BOTS) + "Disallow: /\n\nUser-agent: *\nAllow: /\n")
 
 COUNTRIES = {
  "MN":"Mongolie","MD":"Moldavie","US":"États-Unis","GB":"Royaume-Uni","FR":"France","DE":"Allemagne","JP":"Japon","CA":"Canada","BR":"Brésil",
@@ -598,7 +608,7 @@ def write_site(payload, db):
       ?v=<empreinte> pour que le navigateur et GitHub Pages servent tout de suite la nouvelle version ;
     - une page par adresse (pages()) : index.html à la racine (chemins relatifs : s'ouvre aussi en file://) et
       <route>/index.html (/a/the-beatles/index.html…, chemins absolus), toutes tirées du gabarit src/index.html ;
-      sitemap.xml et robots.txt ;
+      robots.txt (pas d'indexation par les moteurs de recherche, voir ROBOTS) ;
     - 404.html (depuis src/404.html) et le catalogue du design system (docs/design-system/)."""
     src = ROOT / "src"
     if SITE.exists():
@@ -631,9 +641,7 @@ def write_site(payload, db):
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(page, encoding="utf-8")
         urls.append(url)
-    (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
-                                      + "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
-    (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
+    (SITE / "robots.txt").write_text(ROBOTS, encoding="utf-8")
     # page 404 de GitHub Pages : servie à n'importe quelle profondeur, d'où les chemins absolus
     p404 = (src / "404.html").read_text(encoding="utf-8")
     assert p404.count("/*__CSS__*/") == 1
