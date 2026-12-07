@@ -4,6 +4,9 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
 
 ## Pipeline
 
+- Point d'entrée : `python3 scripts/make.py site | check | serve | images | data | all` enchaîne les scripts dans
+  le bon ordre (classements avant MusicBrainz, logo avant icônes, `og.py` entre deux constructions). Chaque script
+  reste utilisable seul.
 - Interface : modifier seulement `src/index.html` (structure), `src/style.css` (style) et `src/app.js` (code).
   `python3 scripts/build.py` construit tout le site dans `_site/` (hors git, vidé à chaque fois) : copie de
   `src/static/` (polices, logo, icônes, manifeste, image d'aperçu, favicon : arborescence du site), `index.html`
@@ -14,7 +17,7 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
   (accueil, `/f/<famille>/`, `/g/<sous-genre>/`, `/a/<artiste>/`, `/classements/`, `/a-propos/` : environ 4 800)
   avec titre, description et image d'aperçu en anglais (marqueurs `__TITLE__`, `__OGTITLE__`, `__DESC__`, `__URL__`,
   `__IMAGE__`, `__IMAGEALT__` ; `__BASE__` : chemins relatifs à la racine, absolus ailleurs), plus `sitemap.xml` et
-  `robots.txt`. En local : `python3 -m http.server -d _site` (vraies adresses), ou `_site/index.html` par double-clic
+  `robots.txt`. En local : `python3 scripts/make.py serve` (vraies adresses), ou `_site/index.html` par double-clic
   (`file://`, routes en `#/…`). Scripts classiques (pas de `fetch` ni de modules).
 - La base intégrée est compacte (`compact()` dans `build.py` : artistes désignés par leur numéro, champs inutilisés
   par la page retirés) ; `unpack()` en tête de `src/app.js` rétablit la structure de `data/db.json`,

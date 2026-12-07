@@ -809,7 +809,7 @@ def main():
           f"{st['families']} familles, {st['countries']} pays, {st['women']} artistes femmes ou groupes avec au moins une femme")
     print(f"MusicBrainz: {st['mb']} artistes identifiés, {st['verifiedAlbums']} albums vérifiés")
     print(f"{len(warnings)} avertissements -> data/reports/build-warnings.txt")
-    print(f"site -> _site/ ({n_pages} pages ; en local : python3 -m http.server -d _site, ou _site/index.html en file://)")
+    print(f"site -> _site/ ({n_pages} pages ; en local : python3 scripts/make.py serve, ou _site/index.html en file://)")
 
 
 if __name__ == "__main__":
