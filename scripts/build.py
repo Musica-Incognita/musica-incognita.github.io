@@ -351,7 +351,9 @@ def albums_for(disc):
 def trim_albums(artists, subgenres, charts, limit):
     """Garde au plus `limit` albums par artiste : les mieux classés d'abord (rang du classement agrégé, puis meilleure
     position pondérée dans un classement critique, puis classement des ventes), les albums non classés ensuite.
-    L'ordre d'affichage d'origine est conservé ; les albums « porte d'entrée » des sous-genres sont réindexés."""
+    L'ordre d'affichage d'origine est conservé ; les albums « porte d'entrée » des sous-genres sont réindexés.
+    Les albums du classement agrégé sont toujours gardés, même au-delà de `limit` (8 au plus, David Bowie) : la page du
+    classement filtre ses albums d'après la fiche, et chaque ligne du classement mène à une fiche qui le cite."""
     agg = {(g.get("a"), g["t"]): g["r"] for g in charts["albums"]}
     for a in artists.values():
         ranked = [i for i, x in enumerate(a["albums"]) if x.get("c")]
@@ -359,6 +361,7 @@ def trim_albums(artists, subgenres, charts, limit):
             n = limit if len(ranked) < 3 else min(limit, len(ranked))
         else:  # sinon, selon la taille de la discographie (l'album classé éventuel passe en premier)
             n = albums_for(a.get("disc"))
+        n = max(n, sum((a["id"], x["t"]) in agg for x in a["albums"]))
         if len(a["albums"]) <= n:
             continue
 

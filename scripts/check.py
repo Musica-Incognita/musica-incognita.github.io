@@ -20,6 +20,7 @@ fichiers échoue ; les écarts de rendu sont seulement affichés."""
 import argparse
 import functools
 import http.server
+import json
 import threading
 import re
 import shutil
@@ -89,6 +90,17 @@ def static_checks():
         ("pied de page modifié", [] if FOOTER in js and FOOTER in pages else ["« Made with ♥ and Claude Code » introuvable"]),
     ]
     return report("Contrôles statiques", results)
+
+
+def data_checks():
+    """Cohérence de la base générée (data/db.json)."""
+    print("== Cohérence des données")
+    db = json.loads((ROOT / "data" / "db.json").read_text(encoding="utf-8"))
+    arts = {a["id"]: a for a in db["artists"]}
+    miss = [f"{g['a']} : {g['t']}" for g in db["charts"]["albums"]
+            if g.get("a") and not any(x["t"] == g["t"] for x in arts[g["a"]]["albums"])]
+    print(f"  albums du classement agrégé absents de leur fiche : {', '.join(miss) or 'aucun'}")
+    return not miss
 
 
 def file_checks(site):
@@ -261,6 +273,7 @@ def main():
     args = ap.parse_args()
     subprocess.run([sys.executable, "scripts/build.py"], cwd=ROOT, check=True, capture_output=True)
     ok = static_checks()
+    ok &= data_checks()
     ok &= file_checks(site_dir(ROOT))
     if not args.static:
         if not shutil.which("chromium"):

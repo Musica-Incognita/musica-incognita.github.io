@@ -131,6 +131,8 @@ deux fois est signalé, la seconde ligne devient une simple référence.
   `mbdisc`) : 1 album pour 3 albums studio ou moins, 2 de 4 à 6, 3 au-delà ou si la discographie est inconnue.
   Un artiste qui a au moins 2 albums classés les affiche (jusqu'à 5, `MAX_ALBUMS`) ; avec 3 albums classés ou plus, il
   ne garde que ceux-là. Les albums classés passent en premier.
+  Les albums du classement agrégé sont toujours affichés, même au-delà de 5 (jusqu'à 8 pour David Bowie) : chaque
+  ligne du classement mène à une fiche qui cite l'album, et les filtres d'album du classement s'appuient sur la fiche.
 - **Artistes proches** : liens éditoriaux (`> proches`), auditeurs communs (ListenBrainz), puis même scène.
 
 ## Classement agrégé

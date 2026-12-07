@@ -45,7 +45,7 @@ Capture : [web-sous-genre.png](captures/web-sous-genre.png), [mobile-sous-genre.
 1. Bandeau `.ph` : fil d'Ariane (accueil › famille › sous-genre › artiste), nom, « Fiche artiste ».
 2. Infobox : informations générales (origine, type, composition, actif depuis / naissance, genres, famille, auditeurs).
 3. Chapeau : « X est un groupe (pays), figure de la scène … ».
-4. « Par où commencer » : liste numérotée des albums (1 à 5 selon la discographie et les classements).
+4. « Par où commencer » : liste numérotée des albums (1 à 5 selon la discographie et les classements ; tous ceux du classement agrégé, jusqu'à 8).
 5. « Aussi très écoutés » (si données ListenBrainz).
 6. « Artistes proches » puis « Même scène » : listes en ligne de pastilles.
 
