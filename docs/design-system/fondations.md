@@ -42,13 +42,17 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 | `--f-n` | `#18866a` | `#6fd6b4` | Icône non binaire |
 | `--on-fc` | `#ffffff` | (identique) | Texte blanc sur aplat de famille foncé |
 | `--ink` | `#16161a` | (identique) | Texte encre sur aplat de famille clair |
-| `--scrim` | `#0007` | (identique) | Voile derrière le tiroir des filtres (mobile) |
-| `--logo` | `url(logo.svg)` | (identique) | Logo devant le titre du site |
+| `--shade` | `#000` | (identique) | Couleur de base des ombres et du voile |
+| `--scrim` | `--shade` à 47 % | (identique) | Voile derrière le tiroir des filtres (mobile) |
+| `--logo` | `url(logo.svg)` | `url(logo-dark.svg)` | Logo devant le titre du site (disque plus clair en thème sombre) |
 
 ## Couleurs de famille
 
-Chaque famille de styles a une teinte (angle oklch). Le JavaScript (`famVars()`) en dérive des variables posées sur
-`#main` (page courante), sur chaque carte `.portal` de l'accueil et, par défaut, sur `<html>` (teinte 45°) :
+Chaque famille de styles a une teinte (angle oklch). Au chargement, le JavaScript (`famVars()`) en dérive des
+variables et les écrit dans une feuille de style générée (`<style id="fam-colors">`), sous forme de règles
+`[data-fam="<famille>"]{…}`. Il suffit de poser `data-fam` sur un élément pour lui donner la couleur d'une famille :
+`#main` (page courante) et chaque carte `.portal` de l'accueil. Les valeurs par défaut (teinte 45°, accueil et
+classement) sont déclarées dans le `:root` de `src/style.css`. Aucun attribut `style` n'est utilisé.
 
 | Variable | Rôle |
 |---|---|
@@ -58,7 +62,7 @@ Chaque famille de styles a une teinte (angle oklch). Le JavaScript (`famVars()`)
 | `--on-fs` | Couleur du texte posé sur l'aplat : `--on-fc` (blanc) ou `--ink` (encre) |
 | `--fc` | `light-dark(--fcl, --fcd)` : titres de cartes, numéros d'albums, filets épais des bandeaux |
 | `--fs` | `light-dark(--fsl, --fsd)` : bandeau des cartes de famille, légende de l'infobox |
-| `--tint` | Fond teinté des bandeaux de page : 11 % de la couleur dans `--bg` |
+| `--tint` | Fond teinté des bandeaux de page : `--mix-tint` (11 %) de la couleur dans `--bg` ; cartes en sombre : `--mix-tile` (12 %) dans `--tile` |
 
 **Calcul des couleurs vives** (`vivid()`, `solid()`) :
 - texte et filets : clarté 0,49 en clair, 0,75 en sombre, avec la chroma la plus forte que l'écran sRGB affiche
@@ -71,7 +75,7 @@ Chaque famille de styles a une teinte (angle oklch). Le JavaScript (`famVars()`)
   rap francophone), bordeaux (country & folk), olive (bass music), pétrole (Moyen-Orient), ardoise (classique moderne),
   sapin (musique classique). L'aplat noir s'éclaircit un peu en thème sombre.
 
-**Filet arc-en-ciel** (`--rainbow`, posé par le JavaScript) : dégradé horizontal des couleurs vives des familles
+**Filet arc-en-ciel** (`--rainbow`, valeur par défaut dans `:root`, remplacée par la feuille générée) : dégradé horizontal des couleurs vives des familles
 (clarté 0,66), rangées par teinte à partir du rouge, sous le bandeau d'accueil. Les familles à ton n'y figurent pas.
 
 **Organisation à l'accueil** (`FAM_COLS`) : trois colonnes fixes de sept familles, chacune dans une gamme :
@@ -118,8 +122,8 @@ Graisses chargées : Archivo 500, 700, 800 ; Inter 400, 500, 600, 700.
 
 | Token | Valeur | Usages principaux |
 |---|---|---|
-| `--t-xs` | 12 px | Compteurs, pastilles sm, en-têtes de tableau, pied de page, positions dans les classements |
-| `--t-sm` | 13 px | Fil d'Ariane, libellés des filtres, infobox, bandeau « Filtres actifs », sous-genres des cartes |
+| `--t-xs` | 12 px | Compteurs, pastilles sm, pied de page, positions dans les classements |
+| `--t-sm` | 13 px | Titres de groupe (filtres, en-têtes de tableau, sous-titres d'infobox), fil d'Ariane, infobox, bandeau « Filtres actifs », sous-genres des cartes |
 | `--t-ui` | 14 px | Boutons, menus, pastilles md, tableaux, colonne des filtres |
 | `--t-body` | 15 px | Texte courant |
 | `--t-lead` | 16 px | Chapeaux (`p.lead`), champ de recherche, titres d'albums, numéros d'albums |
@@ -128,16 +132,20 @@ Graisses chargées : Archivo 500, 700, 800 ; Inter 400, 500, 600, 700.
 | `--t-xl` | 24 à 36 px (`clamp`, 2,6 vw) | Chiffres du bandeau d'accueil |
 | `--t-2xl` | 30 à 46 px (`clamp`, 4,2 vw) | `h2` (titre de page) |
 | `--t-3xl` | 32 à 56 px (`clamp`, 4,6 vw) | Titre de l'accueil |
+| `--t-title-mob` | 14 à 18 px (`clamp(--t-ui, 4,4 vw, --t-md)`) | Titre du site sur mobile |
 
 **Interlignes et approches**
 
 | Token | Valeur | Usage |
 |---|---|---|
+| `--lh-none` | 1 | Titre du site, boutons de langue, touche `/`, icônes de composition |
 | `--lh-tight` | 1,05 | Titres de page |
+| `--lh-card` | 1,1 | Titres des cartes de famille |
 | `--lh-snug` | 1,2 | `h3`, pastilles md, légende de l'infobox |
 | `--lh-body` | 1,55 | Texte courant |
 | `--tr-display` | −0,025 em | Titres de page |
 | `--tr-title` | −0,015 em | `h3`, titre du site, cartes de famille, chiffres |
+| `--tr-caps` | 0,04 em | Boutons EN / FR |
 
 **Styles de texte**
 
@@ -146,20 +154,22 @@ Graisses chargées : Archivo 500, 700, 800 ; Inter 400, 500, 600, 700.
 | `h2` (titre de page) | Archivo 800, `--t-2xl`, `--lh-tight`, `--tr-display` |
 | `h3` (section) | Archivo 700, `--t-lg`, `--lh-snug`, `--tr-title`, marge haute `--s-7` ; un `<small>` éventuel en Inter 400 `--t-ui` `--mut` |
 | Titre du site | Archivo 800, `--t-lg`, interligne 1 |
-| `p.lead` (chapeau) | `--t-lead`, 72 caractères de large au plus |
+| `p.lead` (chapeau) | `--t-lead`, `--text-w` (72 caractères) de large au plus |
+| Titre de groupe | Inter 600 `--t-sm` : libellés des filtres (`--fg`), en-têtes de tableau et sous-titres d'infobox (`--mut`) |
 | `.sub-t`, `.hat` (sous-titre, introduction de liste) | `--t-ui`, `--mut` |
 | `.crumb` (fil d'Ariane) | `--t-sm`, `--mut`, liens de même couleur |
 | `.meta`, `.empty` | `--mut` |
 | Corps | Inter `--t-body` / `--lh-body`, couleur `--fg` |
-| Liens | `--link`, sans soulignement ; soulignés au survol (décalage 3 px) |
+| Liens | `--link`, sans soulignement ; soulignés au survol (décalage `--underline-offset`, 3 px) |
 
 ## Espacements (pas de 4 px)
 
-| `--s-0` | `--s-1` | `--s-2` | `--s-3` | `--s-4` | `--s-5` | `--s-6` | `--s-7` | `--s-8` | `--s-9` | `--s-10` |
-|---|---|---|---|---|---|---|---|---|---|---|
-| 2 px | 4 px | 8 px | 12 px | 16 px | 20 px | 24 px | 32 px | 40 px | 48 px | 64 px |
+| `--s-0` | `--s-1` | `--s-2` | `--s-3` | `--s-4` | `--s-5` | `--s-6` | `--s-7` | `--s-8` | `--s-9` |
+|---|---|---|---|---|---|---|---|---|---|
+| 2 px | 4 px | 8 px | 12 px | 16 px | 20 px | 24 px | 32 px | 40 px | 48 px |
 
-Marge latérale du contenu : `--gutter` = `clamp(16px, 3vw, 40px)`.
+Marge latérale du contenu : `--gutter` = `clamp(16px, 3vw, 40px)`. Marge haute du bandeau d'accueil : `--hero-pad` =
+`clamp(--s-6, 3,5 vw, --s-9)`.
 
 ## Rayons, traits, ombres, focus
 
@@ -171,11 +181,15 @@ Marge latérale du contenu : `--gutter` = `clamp(16px, 3vw, 40px)`.
 | `--bw` | 1 px | Bordures et filets |
 | `--bw-strong` | 2 px | Contour de focus clavier |
 | `--bw-accent` | 4 px | Filet de couleur sous les bandeaux de page et d'accueil |
-| `--shadow-pop` | `0 10px 30px #0002` | Menus flottants |
-| `--shadow-drawer` | `2px 0 24px #0004` | Tiroir des filtres (mobile) |
+| `--shadow-pop` | `0 10px 30px`, `--shade` à 13 % | Menus flottants |
+| `--shadow-drawer` | `2px 0 24px`, `--shade` à 27 % | Tiroir des filtres (mobile) |
 | `--ring` | halo de 4 px, `--link` à 22 % | Focus des champs de saisie |
+| `--focus-offset` | 2 px | Décalage du contour de focus |
+| `--underline-offset` | 3 px | Décalage du soulignement des liens |
+| `--o-dim` | 0,4 | Opacité d'un élément atténué (`.dim`) |
+| `--o-soft` | 0,7 | Opacité de la croix des sélections (1 au survol) |
 
-Focus clavier (`:focus-visible`) : contour `--bw-strong` en `--link`, décalé de 2 px. Les champs utilisent à la place
+Focus clavier (`:focus-visible`) : contour `--bw-strong` en `--link`, décalé de `--focus-offset`. Les champs utilisent à la place
 une bordure `--link` et le halo `--ring`.
 
 ## Dimensions
@@ -190,6 +204,16 @@ une bordure `--link` et le halo `--ring`.
 | `--header-h` | 72 px | (hauteur automatique) | Hauteur de l'en-tête |
 | `--side-w` | 260 px | (tiroir) | Largeur de la colonne des filtres |
 | `--infobox-w` | 300 px | 100 % | Largeur de l'infobox |
+| `--search-w` | 720 px | (pleine largeur) | Largeur maximale de la recherche |
+| `--col-min` | 340 px | (une colonne) | Largeur minimale d'une colonne de cartes à l'accueil |
+| `--text-w` | 72 ch | 72 ch | Largeur maximale d'un chapeau |
+| `--label-w` | 40 % | 40 % | Colonne des libellés de l'infobox |
+| `--menu-h` | 280 px | 280 px | Hauteur maximale d'une liste déroulante |
+| `--sugg-h` | 60 vh | 60 vh | Hauteur maximale des suggestions de recherche |
+| `--drawer-w` | (inutilisé) | `min(330px, 86vw)` | Largeur du tiroir des filtres |
+| `--viewport-h` | 100 vh | 100 vh | Hauteur de l'écran (colonne des filtres, mise en page) |
+| `--chev`, `--chev-gap`, `--chev-bw` | 6 px, 5 px, 1,6 px | idem | Chevron de l'arbre des styles : taille, marge, trait |
+| `--sx-size`, `--sx-shift` | 1 em, −0,14 em | idem | Icône de composition : hauteur et décalage vertical |
 | `--dur` | 0,2 s | 0,2 s | Durée des transitions (chevrons, tiroir) |
 
 Les transitions sont coupées quand le système demande moins d'animations (`prefers-reduced-motion`).
@@ -207,7 +231,9 @@ Les transitions sont coupées quand le système demande moins d'animations (`pre
 ## Logo
 
 Disque vinyle noir à sillons, étiquette en roue chromatique (rose, orange, vert, bleu, violet), reflets doux et liseré
-clair. Fichiers : `assets/logo.svg` (onglet et en-tête), PNG 32, 180 et 512 px (le 512 sert d'avatar GitHub).
+clair. Fichiers : `assets/logo.svg` (onglet et en-tête), `assets/logo-dark.svg` (en-tête en thème sombre : disque gris
+anthracite et liseré plus marqué), PNG 32, 180 et 512 px (le 512 sert d'avatar GitHub). Tous générés par
+`scripts/logo.py` (les PNG à partir du SVG).
 Il est affiché à `--logo-size` devant le titre « Musica Incognita ».
 
 ## Drapeaux

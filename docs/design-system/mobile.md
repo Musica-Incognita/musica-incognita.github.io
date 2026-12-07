@@ -1,7 +1,8 @@
 # Mise en page sur mobile (800 px ou moins)
 
 Tout ce qui n'est pas listé ici est identique à l'ordinateur. Règles dans le bloc `@media (max-width:800px)` de
-`src/style.css`.
+`src/style.css` : c'est le seul point de rupture. Les éléments propres au mobile (`.mob`, `.drawer-top`, `#ov`) sont
+masqués par défaut et affichés dans ce bloc.
 
 | Accueil | Tiroir des filtres | Sous-genre | Classement (sombre) |
 |---|---|---|---|
@@ -18,7 +19,7 @@ Tout ce qui n'est pas listé ici est identique à l'ordinateur. Règles dans le 
 └───────────────────────────────────────────────┘
 ```
 - Grille de 6 colonnes, hauteur automatique, marges `--s-3`.
-- Ligne 1 : logo + titre (taille `clamp(14px, 4,4 vw, --t-md)`, coupé par « … » si trop long), « Classement » (★
+- Ligne 1 : logo + titre (taille `--t-title-mob`, coupé par « … » si trop long), « Classement » (★
   seule), EN / FR (boutons resserrés), thème.
 - Ligne 2 : bouton « Filtres » (avec badge du nombre de filtres actifs : pastille `--link`), recherche pleine largeur,
   « Au hasard » (icône seule).
@@ -26,7 +27,7 @@ Tout ce qui n'est pas listé ici est identique à l'ordinateur. Règles dans le 
 - Champs en `--t-lead` (16 px), pour éviter le zoom automatique d'iOS ; texte d'aide en `--t-ui`.
 
 ## Filtres en tiroir
-- La colonne devient un tiroir fixé à gauche (330 px ou 86 % de l'écran), fond `--bg`, ombre `--shadow-drawer`,
+- La colonne devient un tiroir fixé à gauche (`--drawer-w` : 330 px ou 86 % de l'écran), fond `--bg`, ombre `--shadow-drawer`,
   ouvert par le bouton « Filtres » (glissement en `--dur`).
 - Voile `--scrim` derrière ; la page ne défile plus tant que le tiroir est ouvert.
 - En tête du tiroir : « Filtres » et bouton « Fermer ».

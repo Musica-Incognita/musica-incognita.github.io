@@ -24,16 +24,16 @@
 
 ## En-tête
 - Une ligne de `--header-h` (72 px), collante, fond `--bg`, filet bas `--line`, marges `0 --s-6`, écart `--s-3`.
-- Ordre : menu (☰) · logo + titre · recherche (s'étire, 720 px au plus) · « Classement des albums » (poussé à droite)
+- Ordre : menu (☰) · logo + titre · recherche (s'étire, `--search-w` au plus) · « Classement des albums » (poussé à droite)
   · « Au hasard » · sélecteur EN / FR · thème.
-- Le bouton « Filtres » (mobile) est masqué.
+- Les éléments propres au mobile (bouton « Filtres », en-tête du tiroir, voile) sont masqués ; le bloc mobile les affiche.
 
 ## Contenus
-- **Accueil** : bandeau centré, puis cartes de familles en colonnes de 340 px minimum (`.cols`, `auto-fit`), écart
+- **Accueil** : bandeau centré, puis cartes de familles en colonnes de `--col-min` (340 px) minimum (`.cols`, `auto-fit`), écart
   `--s-4` ; trois colonnes sur un grand écran.
 - **Infobox** : flotte à droite du texte (300 px), le texte et les listes l'entourent.
 - **Tableaux** : vrais tableaux, en-têtes visibles, survol de ligne.
 
 ## Points de rupture
 - 800 px : passage à la mise en page mobile (voir [mobile.md](mobile.md)).
-- La largeur des colonnes de l'accueil s'adapte sans point de rupture (`minmax(340px, 1fr)`).
+- La largeur des colonnes de l'accueil s'adapte sans point de rupture (`minmax(--col-min, 1fr)`).

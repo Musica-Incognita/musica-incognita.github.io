@@ -81,11 +81,15 @@ const famVars = c => { const { h, tone, light } = typeof c === 'number' ? { h: c
   if (tone) { const t = TONES[tone](h); return `--fcl:${t.fcl};--fcd:${t.fcd};--fsl:${t.fsl};--fsd:${t.fsd};--tbl:${t.fsl};--on-fs:var(--on-fc)`; }
   const fcl = vivid(.49, .21, h), so = solid(h, light);
   return `--fcl:${fcl};--fcd:${vivid(.75, .18, h)};--fsl:${so.css};--fsd:${so.css};--tbl:${so.css};--on-fs:${so.ink ? 'var(--ink)' : 'var(--on-fc)'}`; };
-const setFam = (el, h) => famVars(h).split(';').forEach(d => { const [k, v] = d.split(':'); el.style.setProperty(k, v); });
-setFam(document.documentElement, 45);
+// couleurs de famille : une feuille de style générée au chargement (règles [data-fam=<famille>]), sans attribut style ;
+// la teinte par défaut (45°) est déclarée dans le :root de src/style.css
 // filet arc-en-ciel de l'accueil : les couleurs vives des familles, rangées par teinte à partir du rouge
-document.documentElement.style.setProperty('--rainbow', 'linear-gradient(90deg,' + DB.families.map(f => FAMC[f.id]).filter(c => !c.tone)
-  .map(c => c.h).sort((a, b) => ((a - 20 + 360) % 360) - ((b - 20 + 360) % 360)).map(h => vivid(.66, .22, h)).join(',') + ')');
+(() => { const st = document.createElement('style'); st.id = 'fam-colors';
+  st.textContent = ':root{--rainbow:linear-gradient(90deg,' + DB.families.map(f => FAMC[f.id]).filter(c => !c.tone)
+    .map(c => c.h).sort((a, b) => ((a - 20 + 360) % 360) - ((b - 20 + 360) % 360)).map(h => vivid(.66, .22, h)).join(',') + ')}\n'
+    + DB.families.map(f => `[data-fam="${f.id}"]{${famVars(FAMC[f.id])}}`).join('\n');
+  document.head.append(st); })();
+const setFam = (el, id) => { if (id) el.dataset.fam = id; else delete el.dataset.fam; };
 const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const flag = c => c && c.length === 2 && /^[A-Z]{2}$/.test(c) && c !== 'XW' ? String.fromCodePoint(...[...c].map(x => 127397 + x.charCodeAt(0))) : '';
 const country = c => (LANG === 'en' && DB.en && DB.en.countries[c]) || DB.countries[c] || c;
@@ -270,7 +274,7 @@ function home() {
   <a href="#/classements">classement agrégé des albums</a>.`, `<b>A selection, not a catalogue:</b> the database is not exhaustive.
   The great classics are in the <a href="#/classements">aggregate album ranking</a>.`)}</p></div>
   <div class="figs">${[[s.subgenres, 'styles'], [s.artists, T('artistes', 'artists')], [s.albums, 'albums'], [s.countries, T('pays', 'countries')]].map(([n, l]) => `<div><b>${n.toLocaleString(T('fr-FR', 'en-US'))}</b>${l}</div>`).join('')}</div></section>
-  <div class="cols">${famCols().map(col => `<div class="col">${col.map(f => `<div class="portal" style="${famVars(FAMC[f.id])}"><h4><a href="#/f/${f.id}">${esc(f.name)}<span>${f.subs.length} style${f.subs.length > 1 ? 's' : ''}</span></a></h4>
+  <div class="cols">${famCols().map(col => `<div class="col">${col.map(f => `<div class="portal" data-fam="${f.id}"><h4><a href="#/f/${f.id}">${esc(f.name)}<span>${f.subs.length} style${f.subs.length > 1 ? 's' : ''}</span></a></h4>
     <div class="clip">${inl(f.subs.map(id => `${sLink(id)} <small>${S[id].artists.length}</small>`))}</div></div>`).join('')}</div>`).join('')}</div>`;
 }
 function results() {
@@ -398,7 +402,7 @@ function render() {
   const fam = (m = h.match(/^#\/a\/(.+)/)) && A[decodeURIComponent(m[1])] ? S[A[decodeURIComponent(m[1])].subs[0]].family
     : (m = h.match(/^#\/g\/(.+)/)) && S[decodeURIComponent(m[1])] ? S[decodeURIComponent(m[1])].family
     : (m = h.match(/^#\/f\/(.+)/)) && F[decodeURIComponent(m[1])] ? decodeURIComponent(m[1]) : null;
-  setFam($('#main'), fam ? FAMC[fam] : 45);
+  setFam($('#main'), fam);
   $('#main').innerHTML = '<div class="w">' + banner + html + `<div class="foot">Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div></div>`;
   // en-tête de page (fil d'Ariane, titre, sous-titre) dans un bandeau teinté ; tableaux dans un cadre défilant
   const w = $('#main .w'), h2 = w.querySelector(':scope>h2');
@@ -472,12 +476,12 @@ paintTheme();
 let sel = 0;
 $('#q').addEventListener('input', e => {
   const q = norm(e.target.value.trim());
-  if (q.length < 2) { $('#sugg').style.display = 'none'; return; }
+  if (q.length < 2) { $('#sugg').classList.remove('open'); return; }
   const r = IDX.map(x => ({ x, i: x.k.indexOf(q) })).filter(o => o.i >= 0)
     .sort((a, b) => (a.i === 0 ? 0 : 1) - (b.i === 0 ? 0 : 1) || (a.x.w || 0) - (b.x.w || 0) || a.x.k.length - b.x.k.length).slice(0, 12);
   sel = 0;
   $('#sugg').innerHTML = r.map((o, i) => `<a href="${o.x.h}" class="${i ? '' : 'on'}">${o.x.l}</a>`).join('') || `<a class="meta">${T('Aucun résultat', 'No results')}</a>`;
-  $('#sugg').style.display = 'block';
+  $('#sugg').classList.add('open');
 });
 $('#q').addEventListener('keydown', e => {
   const items = [...$('#sugg').querySelectorAll('a[href]')];
@@ -485,8 +489,8 @@ $('#q').addEventListener('keydown', e => {
   if (e.key === 'Enter' && items[sel]) { location.hash = items[sel].getAttribute('href'); close(); }
   if (e.key === 'Escape') close();
 });
-function close() { $('#sugg').style.display = 'none'; $('#q').value = ''; $('#q').blur(); }
+function close() { $('#sugg').classList.remove('open'); $('#q').value = ''; $('#q').blur(); }
 $('#sugg').addEventListener('click', () => setTimeout(close, 0));
-document.addEventListener('click', e => { if (!e.target.closest('.searchwrap')) $('#sugg').style.display = 'none'; });
+document.addEventListener('click', e => { if (!e.target.closest('.searchwrap')) $('#sugg').classList.remove('open'); });
 document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== $('#q')) { e.preventDefault(); $('#q').focus(); } });
 render();

@@ -50,4 +50,9 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
 </svg>
 '''
 (ROOT / "assets" / "logo.svg").write_text(svg, encoding="utf-8")
-print("assets/logo.svg", len(svg), "octets")
+# variante pour le thème sombre : disque plus clair et liseré plus marqué, pour se détacher d'un fond presque noir
+dark = (svg.replace('stop-color="#26262b"', 'stop-color="#4a4a53"').replace('stop-color="#0d0d10"/></radialGradient>', 'stop-color="#2c2c33"/></radialGradient>')
+        .replace('stroke="#fff" stroke-opacity="0.14" stroke-width="3"', 'stroke="#fff" stroke-opacity="0.32" stroke-width="4"'))
+assert dark != svg
+(ROOT / "assets" / "logo-dark.svg").write_text(dark, encoding="utf-8")
+print("assets/logo.svg, assets/logo-dark.svg", len(svg), "octets")

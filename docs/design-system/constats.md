@@ -1,54 +1,29 @@
-# Constats de l'état des lieux
+# Constats de l'état des lieux et corrections
 
-Écarts relevés en décrivant le site, **sans correction** : ils serviront à la prochaine étape. Classés du plus visible
-au plus technique.
+L'état des lieux de décembre 2026 avait relevé 14 écarts. Ils ont été traités en trois itérations de correction et de
+vérification (rendu comparé à la version précédente, contrôles automatiques, tests des interactions). Ce tableau
+garde la trace de chaque constat et de ce qui a été fait.
 
-## Visuel
+| # | Constat | Statut | Ce qui a été fait |
+|---|---|---|---|
+| 1 | Logo peu visible en thème sombre (disque noir sur fond presque noir) | Corrigé | Variante `assets/logo-dark.svg` (disque gris anthracite, liseré plus marqué), choisie par `--logo` en thème sombre, qu'il vienne du système ou du bouton |
+| 2 | Titres de groupe en deux tailles (filtres en `--t-sm`, en-têtes de tableau et sous-titres d'infobox en `--t-xs`) | Corrigé | Tous en Inter 600 `--t-sm` ; seule la couleur change (`--fg` dans les filtres, `--mut` ailleurs) |
+| 3 | Aplats de famille clairs (texte encre) ou foncés (texte blanc) mélangés sur le mur de l'accueil | Conservé, voulu | Chaque aplat est la couleur la plus vive qui garde un contraste de 5:1 (texte blanc) ou 7:1 (texte encre). Tout forcer en foncé ternirait la pop, le punk, l'électronique et les familles vertes, dont les couleurs ont été choisies une par une. La règle est documentée dans [fondations.md](fondations.md#couleurs-de-famille) |
+| 4 | Tokens inutilisés `--h` et `--s-10` | Corrigé | Supprimés |
+| 5 | Variables posées par le JavaScript absentes du `:root` | Corrigé | `--fcl`, `--fcd`, `--fsl`, `--fsd`, `--tbl`, `--on-fs` (teinte par défaut 45°) et `--rainbow` sont déclarées dans le `:root`, avec un commentaire |
+| 6 | Une vingtaine de valeurs en dur hors `:root` | Corrigé | Nouveaux tokens : `--search-w`, `--col-min`, `--text-w`, `--label-w`, `--menu-h`, `--sugg-h`, `--drawer-w`, `--viewport-h`, `--hero-pad`, `--chev`, `--chev-gap`, `--chev-bw`, `--sx-size`, `--sx-shift`, `--underline-offset`, `--focus-offset`, `--t-title-mob`, `--tr-caps`, `--lh-none`, `--lh-card`, `--o-dim`, `--o-soft`, `--mix-tint`, `--mix-tile`. Restent en dur, par nature : `100%`, `50%` (centrage), `1%` (colonne réduite au contenu), `-105%` (tiroir hors écran) |
+| 7 | Couleurs en dur dans les ombres et le voile | Corrigé | Token `--shade` (`#000`) ; ombres et voile en `color-mix` de `--shade` (mêmes opacités qu'avant) |
+| 8 | Attribut `style` sur les cartes de famille ; suggestions affichées par `style.display` | Corrigé | Couleurs de famille dans une feuille générée (`[data-fam]`), posées par l'attribut `data-fam` ; suggestions ouvertes par la classe `.open`. Plus aucun attribut `style` ni `.style` dans le code |
+| 9 | Règle `.crumb` en double | Corrigé | Une seule règle |
+| 10 | Classe `.hlink` sans style | Corrigé | Retirée du HTML |
+| 11 | Commentaire de `src/style.css` périmé (artefact supprimé, rupture à 1180 px) | Corrigé | Renvoie à `docs/design-system/`, annonce le seul point de rupture (800 px) et liste les noms des composants |
+| 12 | Deux mécanismes pour masquer les éléments du mobile | Corrigé | Un seul : `.mob`, `.drawer-top` et `#ov` sont masqués par défaut et affichés dans le bloc mobile ; la requête `min-width: 801px` est supprimée |
+| 13 | Pas de nom de composant stable | Corrigé | Tableau des noms et sélecteurs en tête de [composants.md](composants.md), repris dans le commentaire d'en-tête de `src/style.css` |
+| 14 | Calcul et valeurs des couleurs de famille seulement dans les commentaires du code | Corrigé | Décrits dans [fondations.md](fondations.md#couleurs-de-famille), avec le tableau des valeurs |
 
-1. **Logo en thème sombre** : le disque noir se confond avec le fond de l'en-tête (`#121214`) ; seuls l'étiquette,
-   le liseré et les reflets restent visibles.
-2. **Deux familles de texte d'interface pour un même rôle** : les libellés de groupe des filtres sont en `--t-sm` 600,
-   alors que les en-têtes de tableau et les sous-titres d'infobox (`.hd`) sont en `--t-xs` 600. Trois rôles proches
-   (« titre de groupe ») utilisent deux tailles.
-3. **Aplats de famille clairs ou foncés** : selon la teinte, l'aplat des cartes et de l'infobox porte un texte blanc
-   (rock, jazz…) ou encre (pop, punk, électronique…). C'est voulu (contraste), mais le mur de l'accueil mélange les
-   deux.
+## Changements visibles
 
-## Tokens
-
-4. **Tokens définis mais inutilisés** : `--h` (265) et `--s-10` (64 px).
-5. **Variables posées par le JavaScript et absentes du `:root`** : `--rainbow`, `--fcl`, `--fcd`, `--fsl`, `--fsd`,
-   `--tbl`, `--on-fs`. Elles ne sont documentées que dans les commentaires du code.
-6. **Valeurs en dur dans le CSS** (hors `:root`), contraires à la règle « que des tokens » :
-   - largeurs et hauteurs : recherche 720 px, colonnes de l'accueil 340 px, menu déroulant 280 px, suggestions 60 vh,
-     tiroir `min(330px, 86vw)`, chapeau 72 ch, libellé d'infobox 40 % ;
-   - chevron de l'arbre des styles : 6 px, marge 5 px, trait 1,6 px ;
-   - décalages : soulignement 3 px (deux fois), contour de focus 2 px, icône de composition −0,14 em ;
-   - titre mobile : `clamp(14px, 4.4vw, …)` (14 px n'est pas dans l'échelle `--t-*`) ;
-   - bandeau d'accueil : `clamp(--s-6, 3.5vw, --s-9)` ;
-   - divers : approche des boutons de langue 0,04 em, opacités 0,4 (`.dim`) et 0,7 (croix des sélections),
-     interlignes 1 et 1,1 (titre du site, cartes), 11 % et 12 % de teinte (`--tint`, cartes en sombre).
-7. **Couleurs en dur dans les ombres et le voile** : `#0002`, `#0004`, `#0007`, alors que le reste passe par des tokens
-   nommés.
-
-## Code
-
-8. **Attribut `style` en ligne** : chaque carte de famille de l'accueil reçoit ses variables de couleur par un
-   attribut `style="…"` (seule exception à la règle « pas d'attribut style » dans le HTML généré). Le menu de
-   suggestions est affiché ou masqué par `style.display` en JavaScript, au lieu d'une classe comme `.ms.open`.
-9. **Règle CSS en double** : `.crumb` est déclaré deux fois de suite (taille et couleur, puis marge).
-10. **Classe sans style** : `.hlink` (bouton « Classement des albums ») n'a aucune règle CSS.
-11. **Commentaire périmé en tête de `src/style.css`** :
-    - il renvoie au design system « Musica Incognita — Design system », un artefact claude.ai supprimé ;
-    - il annonce un point de rupture à 1180 px (« bandeau d'accueil sur une colonne ») qui n'existe plus dans le CSS.
-12. **Deux mécanismes de masquage du mobile** : `.mob` (masqué sur ordinateur, `inline-flex` sur mobile) et une
-    requête `min-width: 801px` pour `#ov` et `.drawer-top`.
-
-## Documentation
-
-13. **Pas de nom de composant stable** : les composants sont désignés par leurs sélecteurs (`ul.inl li`, `.ms .sel > span`,
-    `table.wt`…). Plusieurs composants partagent une même règle (les pastilles sm et md), ce qui rend leur frontière
-    floue.
-14. **Couleurs de famille** : le calcul (contraste 5:1 et 7:1, règles par teinte) n'est décrit que dans les
-    commentaires de `src/app.js`, et les valeurs obtenues n'apparaissent nulle part en clair (voir le tableau de
-    [fondations.md](fondations.md#couleurs-de-famille)).
+Les corrections n'ont pas changé le DOM des pages (hors attributs techniques) ni la mise en page, sauf :
+- le logo de l'en-tête en thème sombre (constat 1) ;
+- les en-têtes de tableau et les sous-titres d'infobox, un peu plus grands (12 → 13 px, constat 2), ce qui décale
+  légèrement le contenu situé en dessous.
