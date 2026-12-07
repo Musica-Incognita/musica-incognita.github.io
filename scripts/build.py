@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Construit data/db.json et le site dans _site/ (publié par GitHub Actions) à partir des seeds et des caches d'enrichissement.
 
-Usage : python3 scripts/build.py [--check]
+Usage : python3 scripts/build.py (ou python3 scripts/make.py site)
 """
 import datetime, hashlib, html, shutil, subprocess
 import json, re, sys, unicodedata
@@ -82,6 +82,7 @@ def parse_seeds(warn):
     orders = []  # (famille, identifiants dans l'ordre, fichier, ligne) : « # ORDER Famille : id id … »
     moves = []  # (sub_id, famille, sous-genre précédent, fichier, ligne) : « # MOVE sous-genre -> Famille | après sous-genre »
     for f in sorted(SEEDS.glob("*.txt")):
+        sub = None  # chaque fichier ouvre ses propres sous-genres (ou reprend une famille par « # FAMILY »)
         for ln, raw in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
             line = raw.strip()
             if line.startswith("# ORDER "):
@@ -101,8 +102,12 @@ def parse_seeds(warn):
                 if not fam:
                     fam = {"id": fid, "name": line[8:].strip(), "subs": []}
                     families.append(fam)
+                sub = None  # un artiste doit suivre un « ## sous-genre » de cette famille
                 continue
             if line.startswith("## "):
+                if fam is None:
+                    warn(f"{f.name}:{ln} sous-genre avant tout « # FAMILY » : ligne ignorée")
+                    continue
                 parts = [p.strip() for p in line[3:].split("|")]
                 name = parts[0]
                 same = next((x for x in subgenres if x["name"] == name and x["family"] == fam["id"]), None)
@@ -117,6 +122,9 @@ def parse_seeds(warn):
                        "desc": parts[2] if len(parts) > 2 else "", "artists": []}
                 subgenres.append(sub)
                 fam["subs"].append(sid)
+                continue
+            if sub is None:
+                warn(f"{f.name}:{ln} artiste avant tout « ## sous-genre » : ligne ignorée")
                 continue
             if line.startswith("@"):
                 nm, _, pick = line[1:].partition(" : ")
@@ -138,6 +146,8 @@ def parse_seeds(warn):
             mk = re.search(r"\s*\[(groupe|solo)\]\s*$", rest)
             if mk:
                 kind, rest = {"solo": "Person", "groupe": "Group"}[mk.group(1)], rest[:mk.start()]
+            if parts[2].lower() not in ("", "f", "fx", "nb"):
+                warn(f"{f.name}:{ln} composition inconnue « {parts[2]} » pour « {name} » (attendu : vide, f, fx ou nb)")
             aid = slug(name)
             if aid in artists:
                 warn(f"{f.name}:{ln} doublon « {name} » (déjà défini) -> traité comme référence")
@@ -174,6 +184,9 @@ def parse_seeds(warn):
         if not fam:
             warn(f"{fn}:{ln} ordre : famille inconnue « {famname} »")
             continue
+        if len(set(ids)) < len(ids):
+            warn(f"{fn}:{ln} ordre : identifiant répété dans « {famname} » (première place gardée)")
+            ids = list(dict.fromkeys(ids))
         for x in ids:
             if x not in fam["subs"]:
                 warn(f"{fn}:{ln} ordre : « {x} » n'est pas dans « {famname} »")
@@ -222,6 +235,14 @@ CHART_LISTS = {
     "Hammer 21e": ("Metal Hammer, The 100 Greatest Metal Albums of the 21st Century", "Metal Hammer XXIe"),
     "Hammer 10s": ("Metal Hammer, The 50 Best Metal Albums of the 2010s (vote des lecteurs)", "Metal Hammer 2010s"),
     "Ventes": ("Wikipédia, List of best-selling albums (ventes mondiales, ordre de la liste)", "Meilleures ventes"),
+}
+# anciennes adresses (identifiant renommé ou fiche fusionnée) : la page de la nouvelle adresse y est aussi écrite, et
+# l'application remplace l'adresse (DB.alias). Ajouter une entrée à chaque renommage d'une famille, d'un sous-genre ou
+# d'un artiste dont des liens ont pu circuler.
+ROUTE_ALIASES = {
+    "#/f/bass-music-uk": "#/f/bass-music",
+    "#/a/knaan": "#/a/k-naan",  # doublon venu des classements, fusionné (2026-12)
+    "#/a/olivia-tremor-control": "#/a/the-olivia-tremor-control",  # idem
 }
 SALES_LISTS = {"Ventes"}  # classements de ventes, pas de critique : hors des « albums les plus cités par la critique »
 
@@ -639,7 +660,7 @@ def write_site(payload, db):
     for mark, name in (("/*__CSS__*/", "app.css"), ("/*__APPJS__*/", "app.js"), ("/*__DBJS__*/", "db.js")):
         assert tpl.count(mark) == 1, mark
         tpl = tpl.replace(mark, f"assets/{name}?v={ver[name]}")
-    urls = []
+    urls, written = [], {}
     for p in pages(db):
         path = p["route"][1:].strip("/")  # "" pour l'accueil, "a/the-beatles"…
         url = f"{SITE_URL}/{path + '/' if path else ''}"
@@ -652,6 +673,12 @@ def write_site(payload, db):
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(page, encoding="utf-8")
         urls.append(url)
+        written[p["route"]] = page
+    for old, new in db.get("alias", {}).items():  # anciennes adresses : même page que la nouvelle (aperçu compris)
+        assert new in written and old not in written, (old, new)
+        dest = SITE / old[1:].strip("/") / "index.html"
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_text(written[new], encoding="utf-8")
     (SITE / "robots.txt").write_text(ROBOTS, encoding="utf-8")
     # page 404 de GitHub Pages : servie à n'importe quelle profondeur, d'où les chemins absolus
     p404 = (src / "404.html").read_text(encoding="utf-8")
@@ -703,7 +730,6 @@ def main():
     mb = load_json(CACHE / "musicbrainz.json", {})
     disc = load_json(CACHE / "raw" / "mb_disc.json", {})  # nombre d'albums studio par MBID (enrich.py mbdisc)
     lb = load_json(CACHE / "listenbrainz.json", {})
-    canon = load_json(CACHE / "canon.json", {})
     ov = load_json(OVERRIDES, {})
 
     # --- Enrichissement MusicBrainz / ListenBrainz -------------------------------
@@ -741,13 +767,8 @@ def main():
         if o.get("country"): a["country"] = o["country"]
         if "g" in o: a["g"] = o["g"]
 
-    # albums canoniques (classements)
-    for a in artists.values():
-        for alb in a["albums"]:
-            key = norm(a["name"]) + "|" + norm(alb["t"])
-            if key in canon:
-                alb["c"] = canon[key]
-
+    # badges des classements : posés par aggregate_charts() à partir de data/cache/charts.json (canon.json ne sert
+    # qu'à enrich.py, pour choisir les artistes à vérifier)
     charts = aggregate_charts(artists)
     trim_albums(artists, subgenres, charts, MAX_ALBUMS)
 
@@ -810,6 +831,7 @@ def main():
         "en": {k: {i: v for i, v in en[k].items() if k != "countries" or i in used} for k in ("families", "subgenres", "countries", "charts")},
         "families": families, "subgenres": subgenres, "artists": out_artists,
         "countries": {c: COUNTRIES.get(c, c) for c in used},
+        "alias": ROUTE_ALIASES,
         "stats": {
             "artists": len(artists), "subgenres": len(subgenres), "families": len(families),
             "albums": sum(len(a["albums"]) for a in artists.values()),

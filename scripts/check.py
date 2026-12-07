@@ -51,7 +51,7 @@ SHOTS = [("1400,1000", "", "?lang=fr#/a/the-beatles"), ("1400,1000", "", "?lang=
 XSS = "<img src=x onerror=document.title='XSS'>"
 ROBUST_ROUTES = ["?sty=inconnu#/", "?sex=q&country=ZZ&canon=x#/", "?dec=1975,abc#/classements", f"?dec={XSS}#/",
                  f"?country={XSS}&sty={XSS}#/r", "#/a/inconnu", "#/g/inconnu", "#/f/inconnu", "#/a/%E0", "#/g/%",
-                 "#/inconnu", "?lang=en&sty=jungle&dec=1990&sex=f,x#/r", "#/f/bass-music-uk"]
+                 "#/inconnu", "?lang=en&sty=jungle&dec=1990&sex=f,x#/r", "#/f/bass-music-uk", "#/a/knaan"]
 CHROME = ["chromium", "--headless=new", "--disable-gpu", "--no-sandbox", "--hide-scrollbars"]
 
 
@@ -100,7 +100,22 @@ def data_checks():
     miss = [f"{g['a']} : {g['t']}" for g in db["charts"]["albums"]
             if g.get("a") and not any(x["t"] == g["t"] for x in arts[g["a"]]["albums"])]
     print(f"  albums du classement agrégé absents de leur fiche : {', '.join(miss) or 'aucun'}")
-    return not miss
+    empty = [a["id"] for a in db["artists"] if not a["albums"]]
+    print(f"  artistes sans album : {', '.join(empty) or 'aucun'}")
+    # crédits de classement qu'aucune fiche n'accueille : le rapport doit rester vide, hors compilations
+    absent = [l.split("\t")[0] for l in (ROOT / "data" / "reports" / "charts-artistes-absents.tsv").read_text(encoding="utf-8").splitlines()
+              if l.strip() and not re.search(r"various|compil|soundtrack|bande originale", l, re.I)]
+    print(f"  crédits de classement sans fiche (charts-artistes-absents.tsv) : {', '.join(absent) or 'aucun'}")
+    # traductions : pays utilisés, et classements dont le nom est en français
+    en = json.loads((ROOT / "data" / "i18n" / "en.json").read_text(encoding="utf-8"))
+    no_en = sorted({a["country"] for a in db["artists"] if a.get("country")} - set(en["countries"]))
+    no_en += [l["id"] for l in db["charts"]["lists"] if l["id"] not in en["charts"]
+              and re.search(r"\b(des|vote|ventes|lecteurs|siècle|meilleures)\b", l["name"] + " " + l["short"], re.I)]
+    print(f"  traductions anglaises manquantes (pays, classements) : {', '.join(no_en) or 'aucune'}")
+    bad = [r for r in db.get("alias", {}).values() if not re.match(r"#/(a|g|f)/", r)
+           or r.split("/", 3)[2] not in {"a": arts, "g": {s["id"] for s in db["subgenres"]}, "f": {f["id"] for f in db["families"]}}[r[2]]]
+    print(f"  anciennes adresses menant à une page inexistante : {', '.join(bad) or 'aucune'}")
+    return not (miss or empty or absent or no_en or bad)
 
 
 def file_checks(site):

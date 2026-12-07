@@ -467,11 +467,9 @@ function artistPage(id) {
   ${scene.length ? `<h3>${T('Même scène', 'Same scene')}</h3>${inl(scene.map(x => `${aLink(x.a)} <small>(${esc(country(x.a.country))})</small>`))}` : ''}`;
 }
 
-// anciennes adresses de familles renommées
-const FAM_ALIAS = { 'bass-music-uk': 'bass-music' };
 function render() {
-  const old = route().match(/^#\/f\/(.+)/)?.[1];
-  if (FAM_ALIAS[old]) { go('#/f/' + FAM_ALIAS[old], true); return; }
+  // ancienne adresse (identifiant renommé ou fiche fusionnée, ROUTE_ALIASES dans build.py) : remplacée par la nouvelle
+  if (DB.alias[route()]) { go(DB.alias[route()], true); return; }
   const h = route();
   // page et identifiant de l'adresse ; un identifiant mal encodé (« % » isolé) devient introuvable
   const [, kind, id] = h.match(/^#\/([agf])\/(.+)/) || [];

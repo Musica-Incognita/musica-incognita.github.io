@@ -32,8 +32,10 @@ MusicBrainz ──────┴─ enrich.py ─→ data/cache/*.json, raw/*.j
 
 - `canon.py` passe avant `enrich.py` : ce dernier lit `data/cache/canon.json` pour choisir les artistes à vérifier.
 - `enrich.py` est incrémental (cache dans `data/cache/raw/`) : on peut l'arrêter et le relancer. Étapes : `mb` (artistes),
-  `mbrg` (albums), `mbdisc` (taille des discographies), `export` ; plus `lbtop`, `lbpop`, `lbsim` si
-  `LISTENBRAINZ_TOKEN` est défini. Exemple : `python3 scripts/make.py data mb mbdisc export`.
+  `mbrg` (albums), `export`, `mbdisc` (taille des discographies, après `export` dont il lit le résultat) ; plus `lbtop`, `lbpop`, `lbsim` si
+  `LISTENBRAINZ_TOKEN` est défini. Exemple : `python3 scripts/make.py data mb mbrg export mbdisc`. Les caches sont écrits de façon atomique :
+  un arrêt en cours d'écriture ne les corrompt pas. `canon.py` s'arrête sans rien écrire si une liste a moins de 90 %
+  des entrées attendues (`EXPECTED`), sauf avec `--force`.
 - Variables : `MB_GAP` (secondes entre deux requêtes MusicBrainz, 1,6 par défaut) ; `MB_SCOPE=tout` pour vérifier
   toutes les discographies. Par défaut, seules les scènes de niche (`RISKY_SUBS` dans `enrich.py`) sont vérifiées.
   `MB_SCOPE=tout` demande plusieurs heures de requêtes : ne le lancer que volontairement.
@@ -122,7 +124,8 @@ deux fois est signalé, la seconde ligne devient une simple référence.
 | `data/i18n/en.json` | Traduction anglaise des familles, sous-genres (nom et description), pays et noms de classements, par identifiant. Un sous-genre sans traduction s'affiche en français et est signalé dans `build-warnings.txt` |
 | `data/chart-years.json` | Années des albums classés que les sources ne donnent pas (clé `Artiste\|Titre`) |
 | `data/overrides.json` (facultatif) | Corrections de pays ou de composition : `{"identifiant-artiste": {"country": "FR", "g": "f"}}` |
-| `CHART_ARTIST_ALIASES` (`build.py`) | Noms d'artistes des classements différents de ceux de la base |
+| `CHART_ARTIST_ALIASES` (`build.py`) | Noms d'artistes des classements différents de ceux de la base (table unique, utilisée aussi par `canon.py`) |
+| `ROUTE_ALIASES` (`build.py`) | Anciennes adresses (identifiant renommé, fiche fusionnée) : la nouvelle page y est aussi écrite et l'application corrige l'adresse. Une entrée par renommage d'un artiste, d'un sous-genre ou d'une famille dont des liens ont pu circuler |
 | `CHART_LISTS`, `CHART_URL`, `CHART_WEIGHT` (`build.py`) | Classements utilisés : nom, adresse, poids |
 
 ## Règles d'affichage
@@ -158,7 +161,9 @@ Dans `data/reports/`, versionnés pour suivre leur évolution d'une mise à jour
 | `canon-unmatched.tsv` | `canon.py` | Entrées de classement absentes de la sélection éditoriale | Candidats à ajouter, ou à ignorer |
 | `verification-report.tsv` | `enrich.py` | Albums introuvables, pays ou genre divergents d'après MusicBrainz | À examiner au cas par cas |
 
-`python3 scripts/make.py check` vérifie en plus l'interface et le site construit (tokens, fichiers, une page par
+`check.py` (même en `--static`, donc à chaque déploiement) refuse aussi : un album du classement absent de sa fiche, un
+artiste sans album, un crédit de classement sans fiche (hors compilations), une traduction anglaise de pays ou de
+classement manquante, une ancienne adresse sans destination. `python3 scripts/make.py check` vérifie en plus l'interface et le site construit (tokens, fichiers, une page par
 adresse, rendu comparé au dernier commit).
 
 ## Procédures
@@ -167,13 +172,18 @@ adresse, rendu comparé au dernier commit).
 
 1. Dans le fichier de seeds de sa famille, sous le bon `## Sous-genre` : `Nom | pays | composition | Album (année); …`.
 2. `python3 scripts/make.py site`, puis relire `data/reports/build-warnings.txt`.
-3. Facultatif : `python3 scripts/make.py data mb mbrg mbdisc export` pour le faire vérifier par MusicBrainz.
+3. Facultatif : `python3 scripts/make.py data mb mbrg export mbdisc` pour le faire vérifier par MusicBrainz.
 
 **Ajouter un sous-genre**
 
 1. `## Nom | époque | description` sous la bonne `# FAMILY`, suivi de ses artistes.
 2. Sa traduction dans `data/i18n/en.json` (`"subgenres": {"identifiant": ["Name", "Description."]}`).
 3. `python3 scripts/make.py site` : `build-warnings.txt` signale une traduction manquante.
+
+**Renommer un artiste, un sous-genre ou une famille**
+
+L'identifiant (et l'adresse) suit le nom : ajouter l'ancienne route dans `ROUTE_ALIASES` (`"#/a/ancien": "#/a/nouveau"`)
+pour que les liens déjà partagés fonctionnent. `check.py` vérifie que chaque alias mène à une page existante.
 
 **Changer un sous-genre de famille**
 

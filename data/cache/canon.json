@@ -918,6 +918,9 @@
 "NME 500 #35",
 "Pitchfork 90s #13"
 ],
+"jimmycliff|thehardertheycome": [
+"RS500 #174"
+],
 "kendricklamar|damn": [
 "RS500 #175",
 "RS 21e #66",
@@ -1114,6 +1117,9 @@
 "madonna|rayoflight": [
 "RS500 #222",
 "NME 500 #241"
+],
+"thechicks|fly": [
+"RS500 #224"
 ],
 "wilco|yankeehotelfoxtrot": [
 "RS500 #225",
@@ -1536,6 +1542,7 @@
 "RS500 #347",
 "Paste 300 #174",
 "NME 500 #112",
+"RS Hip-hop #44",
 "Pitchfork 90s #87"
 ],
 "gillianwelch|timetherevelator": [
@@ -2053,6 +2060,9 @@
 "RS500 #498",
 "NME 500 #236",
 "Pitchfork 70s #39"
+],
+"rufus|askrufus": [
+"RS500 #499"
 ],
 "arcadefire|funeral": [
 "RS500 #500",
@@ -2859,6 +2869,9 @@
 "swans|soundtracksfortheblind": [
 "Paste 300 #175"
 ],
+"angelobadalamenti|twinpeaks": [
+"Paste 300 #179"
+],
 "sufjanstevens|carrieandlowell": [
 "Paste 300 #186",
 "Pitchfork 10s #17"
@@ -2891,6 +2904,7 @@
 ],
 "captainbeefheartandhismagicband|troutmaskreplica": [
 "Paste 300 #205",
+"NME 500 #279",
 "Pitchfork 60s #54"
 ],
 "americanfootball|americanfootball": [
@@ -2908,10 +2922,9 @@
 "NME 500 #211",
 "Pitchfork 80s #64"
 ],
-"magneticfields|69lovesongs": [
+"themagneticfields|69lovesongs": [
 "Paste 300 #216",
-"NME 500 #210",
-"Pitchfork 90s #37"
+"NME 500 #210"
 ],
 "thesupremes|wheredidourlovego": [
 "Paste 300 #221",
@@ -3280,6 +3293,9 @@
 "robertwyatt|rockbottom": [
 "NME 500 #358",
 "Pitchfork 70s #98"
+],
+"frankzappa|wereonlyinitforthemoney": [
+"NME 500 #359"
 ],
 "thestrokes|roomonfire": [
 "NME 500 #360"
@@ -3759,6 +3775,9 @@
 "RS Hip-hop #193",
 "Pitchfork 10s #137"
 ],
+"knaan|thedustyfootphilosopher": [
+"RS Hip-hop #194"
+],
 "freddiegibbs|bandana": [
 "RS Hip-hop #197"
 ],
@@ -3828,6 +3847,9 @@
 "whitneyhouston|thebodyguard": [
 "Ventes #3"
 ],
+"meatloaf|batoutofhell": [
+"Ventes #9"
+],
 "beegees|saturdaynightfever": [
 "Ventes #10"
 ],
@@ -3839,6 +3861,9 @@
 ],
 "abba|goldgreatesthits": [
 "Ventes #25"
+],
+"jameshorner|titanic": [
+"Ventes #35"
 ],
 "bonjovi|slipperywhenwet": [
 "Ventes #39"
@@ -3852,17 +3877,35 @@
 "madonna|trueblue": [
 "Ventes #48"
 ],
+"backstreetboys|millennium": [
+"Ventes #52"
+],
 "adele|25": [
 "Ventes #53"
 ],
+"spicegirls|spice": [
+"Ventes #54"
+],
 "aceofbase|happynation": [
 "Ventes #55"
+],
+"hootieandtheblowfish|crackedrearview": [
+"Ventes #64"
+],
+"boston|boston": [
+"Ventes #66"
 ],
 "mariahcarey|daydream": [
 "Ventes #67"
 ],
 "shaniatwain|thewomaninme": [
 "Ventes #69"
+],
+"lionelrichie|cantslowdown": [
+"Ventes #75"
+],
+"andreabocelli|romanza": [
+"Ventes #79"
 ],
 "ninasimone|pastelblues": [
 "Pitchfork 60s #21"
@@ -3990,6 +4033,9 @@
 "dukeellington|moneyjungle": [
 "Pitchfork 60s #134"
 ],
+"sunra|themagiccity": [
+"Pitchfork 60s #138"
+],
 "marylouwilliams|blackchristoftheandes": [
 "Pitchfork 60s #140"
 ],
@@ -4007,6 +4053,9 @@
 ],
 "thedelfonics|lalameansiloveyou": [
 "Pitchfork 60s #154"
+],
+"ornettecoleman|atthegoldencirclestockholm": [
+"Pitchfork 60s #156"
 ],
 "merlehaggard|mamatried": [
 "Pitchfork 60s #157"
@@ -4049,6 +4098,9 @@
 ],
 "thekinks|arthurorthedeclineandfallofthebritishempire": [
 "Pitchfork 60s #186"
+],
+"cannonballadderley|mercymercymercy": [
+"Pitchfork 60s #189"
 ],
 "judycollins|wildflowers": [
 "Pitchfork 60s #190"
@@ -4260,8 +4312,14 @@
 "guidedbyvoices|alienlanes": [
 "Pitchfork 90s #27"
 ],
+"magneticfields|69lovesongs": [
+"Pitchfork 90s #37"
+],
 "thejesuslizard|goat": [
 "Pitchfork 90s #38"
+],
+"theoliviatremorcontrol|duskatcubistcastle": [
+"Pitchfork 90s #39"
 ],
 "aphextwin|richarddjamesalbum": [
 "Pitchfork 90s #40"

@@ -21,6 +21,12 @@ UA = "Mozilla/5.0 (X11; Linux x86_64) MusicaIncognita/0.1"
 norm = build.norm
 
 
+# nombre d'entrées attendu par liste (taille publiée ; Ventes : longueur de la liste Wikipédia en 2026)
+EXPECTED = {"RS500": 500, "NME 500": 500, "Paste 300": 300, "Apple 100": 100, "RS 21e": 250, "RS 2000s": 100,
+            "Pitchfork 60s": 200, "Pitchfork 70s": 100, "Pitchfork 80s": 200, "Pitchfork 90s": 100, "Pitchfork 00s": 200,
+            "Pitchfork 10s": 200, "RS Metal": 100, "RS Hip-hop": 200, "Hammer 21e": 100, "Hammer 10s": 50, "Ventes": 79}
+
+
 def fetch(url, name):
     p = RAW / name
     if p.exists():
@@ -208,15 +214,7 @@ def main():
             index.setdefault(norm(a["name"]), {})[norm(x["t"])] = norm(a["name"]) + "|" + norm(x["t"])
     alias = {norm(a["name"]).removeprefix("the"): norm(a["name"]) for a in artists.values()}
 
-    ALIASES = {"Missy “Misdemeanor” Elliott": "Missy Elliott", "Joy Divison": "Joy Division", "GZA / Genius": "GZA",
-               "Madvillain": "MF DOOM", "Elvis Costello & the Attractions": "Elvis Costello", "Elvis Costello and the Attractions": "Elvis Costello",
-               "Jimi Hendrix": "The Jimi Hendrix Experience", "Nilsson": "Harry Nilsson", "Shirley and Dolly Collins": "Shirley Collins",
-               "Too $hort": "Too Short", "Diana Ross and the Supremes": "The Supremes", "Derek and the Dominos": "Eric Clapton",
-               "Kool G Rap / DJ Polo": "Kool G Rap", "Lee Hazlewood / Nancy Sinatra": "Nancy Sinatra", "Palace Music": "Will Oldham",
-               "Bruce Springsteen and the E Street Band": "Bruce Springsteen", "Tom Petty": "Tom Petty and the Heartbreakers",
-               "Bob Marley": "Bob Marley & the Wailers", "The Wailers": "Bob Marley & the Wailers", "Prince and the Revolution": "Prince",
-               "Sly and the Family Stone": "Sly & the Family Stone", "Simon and Garfunkel": "Simon & Garfunkel",
-               "Neil Young & Crazy Horse": "Neil Young", "Neil Young and Crazy Horse": "Neil Young"}
+    ALIASES = build.CHART_ARTIST_ALIASES  # table unique, partagée avec build.py
 
     def find(art, alb):
         art = ALIASES.get(art, art)
@@ -266,10 +264,16 @@ def main():
                 canon.setdefault(key, []).append(f"{lid} #{pos}")
             else:
                 unmatched.append(f"{lid} #{pos}\t{art}\t{alb}")
-    (ROOT / "data" / "cache" / "canon.json").write_text(json.dumps(canon, ensure_ascii=False, indent=0))
+    # une liste qui ne se télécharge plus, ou dont la page a changé, ne doit pas disparaître du classement en silence
+    count = {lid: len(lst) for lid, lst in lists}
+    short = [f"{lid} : {count.get(lid, 0)} entrées sur {n}" for lid, n in EXPECTED.items() if count.get(lid, 0) < 0.9 * n]
+    if short and "--force" not in sys.argv:
+        sys.exit("Listes incomplètes (moins de 90 % des entrées attendues), rien n'est écrit :\n  " + "\n  ".join(short)
+                 + "\nVérifier la page source (data/cache/raw/canon/), ou relancer avec --force pour écrire quand même.")
+    (ROOT / "data" / "cache" / "canon.json").write_text(json.dumps(canon, ensure_ascii=False, indent=0), encoding="utf-8")
     # toutes les entrées de classement, y compris les albums absents de la base (page d'agrégation)
-    (ROOT / "data" / "cache" / "charts.json").write_text(json.dumps(entries, ensure_ascii=False, indent=0))
-    (ROOT / "data" / "reports" / "canon-unmatched.tsv").write_text("\n".join(unmatched) + "\n")
+    (ROOT / "data" / "cache" / "charts.json").write_text(json.dumps(entries, ensure_ascii=False, indent=0), encoding="utf-8")
+    (ROOT / "data" / "reports" / "canon-unmatched.tsv").write_text("\n".join(unmatched) + "\n", encoding="utf-8")
     print(f"  {len(canon)} albums de la base figurent dans un classement ; {len(unmatched)} entrées de classement absentes de la base")
 
 

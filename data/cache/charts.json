@@ -1535,8 +1535,8 @@
 "artist": "Jimmy Cliff and Various Artists",
 "album": "The Harder They Come: Original Soundtrack",
 "y": 1972,
-"key": null,
-"an": "jimmycliffandvariousartists"
+"key": "jimmycliff|thehardertheycome",
+"an": "jimmycliff"
 },
 {
 "list": "RS500",
@@ -1985,8 +1985,8 @@
 "artist": "Dixie Chicks",
 "album": "Fly",
 "y": 1999,
-"key": null,
-"an": "dixiechicks"
+"key": "thechicks|fly",
+"an": "chicks"
 },
 {
 "list": "RS500",
@@ -2976,7 +2976,7 @@
 "album": "The Basement Tapes",
 "y": 1975,
 "key": null,
-"an": "bobdylanandtheband"
+"an": "bobdylan"
 },
 {
 "list": "RS500",
@@ -4002,7 +4002,7 @@
 "album": "Ram",
 "y": 1971,
 "key": null,
-"an": "paulandlindamccartney"
+"an": "paulmccartney"
 },
 {
 "list": "RS500",
@@ -4353,7 +4353,7 @@
 "album": "Back to Mono (1958-1969)",
 "y": 1991,
 "key": null,
-"an": "philspectorandvariousartists"
+"an": "philspector"
 },
 {
 "list": "RS500",
@@ -4442,8 +4442,8 @@
 "artist": "Rufus, Chaka Khan",
 "album": "Ask Rufus",
 "y": 1977,
-"key": null,
-"an": "rufuschakakhan"
+"key": "rufus|askrufus",
+"an": "rufus"
 },
 {
 "list": "RS500",
@@ -5046,7 +5046,7 @@
 "album": "I Am a Bird Now",
 "y": null,
 "key": null,
-"an": "antonyandthejohnsons"
+"an": "anohni"
 },
 {
 "list": "RS 2000s",
@@ -5631,7 +5631,7 @@
 "album": "Madvillany",
 "y": null,
 "key": null,
-"an": "madvillan"
+"an": "mfdoom"
 },
 {
 "list": "RS 21e",
@@ -6693,7 +6693,7 @@
 "album": "Mirror Traffic",
 "y": null,
 "key": null,
-"an": "stephenmalkmusandthejicks"
+"an": "stephenmalkmus"
 },
 {
 "list": "RS 21e",
@@ -7296,7 +7296,7 @@
 "album": "M!ssundaztood",
 "y": null,
 "key": null,
-"an": "pink"
+"an": "pnk"
 },
 {
 "list": "RS 21e",
@@ -7512,7 +7512,7 @@
 "album": "Savage Mode",
 "y": null,
 "key": null,
-"an": "21savageandmetroboomin"
+"an": "21savage"
 },
 {
 "list": "RS 21e",
@@ -8007,7 +8007,7 @@
 "album": "I Am a Bird Now",
 "y": 2005,
 "key": null,
-"an": "antonyandthejohnsons"
+"an": "anohni"
 },
 {
 "list": "Pitchfork 00s",
@@ -8484,7 +8484,7 @@
 "album": "Piracy Funds Terrorism, Vol. 1",
 "y": 2004,
 "key": null,
-"an": "miadiplo"
+"an": "mia"
 },
 {
 "list": "Pitchfork 00s",
@@ -8943,7 +8943,7 @@
 "album": "The Pretty Toney Album",
 "y": 2004,
 "key": null,
-"an": "ghostface"
+"an": "ghostfacekillah"
 },
 {
 "list": "Pitchfork 00s",
@@ -10293,7 +10293,7 @@
 "album": "Ram",
 "y": 1971,
 "key": null,
-"an": "paulandlindamccartney"
+"an": "paulmccartney"
 },
 {
 "list": "Paste 300",
@@ -10949,8 +10949,8 @@
 "artist": "Angelo Badalementi",
 "album": "Soundtrack from Twin Peaks",
 "y": 1990,
-"key": null,
-"an": "angelobadalementi"
+"key": "angelobadalamenti|twinpeaks",
+"an": "angelobadalamenti"
 },
 {
 "list": "Paste 300",
@@ -11282,7 +11282,7 @@
 "artist": "The Magnetic Fields",
 "album": "69 Love Songs",
 "y": 1999,
-"key": "magneticfields|69lovesongs",
+"key": "themagneticfields|69lovesongs",
 "an": "magneticfields"
 },
 {
@@ -12291,7 +12291,7 @@
 "album": "Enter The Wu-Tang (36 Chamblers)",
 "y": 1993,
 "key": null,
-"an": "wutangclam"
+"an": "wutangclan"
 },
 {
 "list": "NME 500",
@@ -13155,7 +13155,7 @@
 "album": "John Lennon/Plastic Ono Band",
 "y": 1970,
 "key": null,
-"an": "johnlennonplasticonoband"
+"an": "johnlennon"
 },
 {
 "list": "NME 500",
@@ -13829,7 +13829,7 @@
 "artist": "The Magnetic Fields",
 "album": "69 Love Songs",
 "y": 1999,
-"key": "magneticfields|69lovesongs",
+"key": "themagneticfields|69lovesongs",
 "an": "magneticfields"
 },
 {
@@ -14441,8 +14441,8 @@
 "artist": "Captain Beefheart & The Magic Band",
 "album": "Trout Mask Replica",
 "y": 1969,
-"key": null,
-"an": "captainbeefheartandthemagicband"
+"key": "captainbeefheartandhismagicband|troutmaskreplica",
+"an": "captainbeefheartandhismagicband"
 },
 {
 "list": "NME 500",
@@ -14775,7 +14775,7 @@
 "album": "Imperial Bedroom",
 "y": 1982,
 "key": "elviscostello|imperialbedroom",
-"an": "elviscostelloandtheattractions"
+"an": "elviscostello"
 },
 {
 "list": "NME 500",
@@ -14928,7 +14928,7 @@
 "album": "Band On The Run",
 "y": 1973,
 "key": null,
-"an": "paulmccartneyandwings"
+"an": "paulmccartney"
 },
 {
 "list": "NME 500",
@@ -15161,8 +15161,8 @@
 "artist": "The Mothers Of Invention",
 "album": "We’re Only In It For The Money",
 "y": 1968,
-"key": null,
-"an": "mothersofinvention"
+"key": "frankzappa|wereonlyinitforthemoney",
+"an": "frankzappa"
 },
 {
 "list": "NME 500",
@@ -15495,7 +15495,7 @@
 "album": "LAMF",
 "y": 1977,
 "key": null,
-"an": "heartbreakers"
+"an": "johnnythundersandtheheartbreakers"
 },
 {
 "list": "NME 500",
@@ -15513,7 +15513,7 @@
 "album": "Everybody Knows This Is Nowhere",
 "y": 1969,
 "key": null,
-"an": "neilyoungwithcrazyhorse"
+"an": "neilyoung"
 },
 {
 "list": "NME 500",
@@ -15756,7 +15756,7 @@
 "album": "Nancy And Lee",
 "y": 1968,
 "key": null,
-"an": "nancysinatraandleehazlewood"
+"an": "nancysinatra"
 },
 {
 "list": "NME 500",
@@ -16251,7 +16251,7 @@
 "album": "Blood And Chocolate",
 "y": 1986,
 "key": null,
-"an": "elviscostelloandtheattractions"
+"an": "elviscostello"
 },
 {
 "list": "NME 500",
@@ -18599,8 +18599,8 @@
 "artist": "Genius/GZA",
 "album": "Liquid Swords",
 "y": 1995,
-"key": null,
-"an": "geniusgza"
+"key": "gza|liquidswords",
+"an": "gza"
 },
 {
 "list": "RS Hip-hop",
@@ -19338,7 +19338,7 @@
 "album": "Savage Mode",
 "y": 2016,
 "key": null,
-"an": "21savageandmetroboomin"
+"an": "21savage"
 },
 {
 "list": "RS Hip-hop",
@@ -19949,7 +19949,7 @@
 "artist": "K’Naan",
 "album": "The Dusty Foot Philosopher",
 "y": 2005,
-"key": null,
+"key": "knaan|thedustyfootphilosopher",
 "an": "knaan"
 },
 {
@@ -21416,7 +21416,7 @@
 "artist": "Meat Loaf",
 "album": "Bat Out of Hell",
 "y": 1977,
-"key": null,
+"key": "meatloaf|batoutofhell",
 "an": "meatloaf"
 },
 {
@@ -21650,7 +21650,7 @@
 "artist": "James Horner",
 "album": "Titanic: Music from the Motion Picture",
 "y": 1997,
-"key": null,
+"key": "jameshorner|titanic",
 "an": "jameshorner"
 },
 {
@@ -21803,7 +21803,7 @@
 "artist": "Backstreet Boys",
 "album": "Millennium",
 "y": 1999,
-"key": null,
+"key": "backstreetboys|millennium",
 "an": "backstreetboys"
 },
 {
@@ -21821,7 +21821,7 @@
 "artist": "Spice Girls",
 "album": "Spice",
 "y": 1996,
-"key": null,
+"key": "spicegirls|spice",
 "an": "spicegirls"
 },
 {
@@ -21911,7 +21911,7 @@
 "artist": "Hootie & the Blowfish",
 "album": "Cracked Rear View",
 "y": 1994,
-"key": null,
+"key": "hootieandtheblowfish|crackedrearview",
 "an": "hootieandtheblowfish"
 },
 {
@@ -21929,7 +21929,7 @@
 "artist": "Boston",
 "album": "Boston",
 "y": 1976,
-"key": null,
+"key": "boston|boston",
 "an": "boston"
 },
 {
@@ -22010,7 +22010,7 @@
 "artist": "Lionel Richie",
 "album": "Can't Slow Down",
 "y": 1983,
-"key": null,
+"key": "lionelrichie|cantslowdown",
 "an": "lionelrichie"
 },
 {
@@ -22046,7 +22046,7 @@
 "artist": "Andrea Bocelli",
 "album": "Romanza",
 "y": 1997,
-"key": null,
+"key": "andreabocelli|romanza",
 "an": "andreabocelli"
 },
 {
@@ -22560,7 +22560,7 @@
 "album": "This Is Our Music",
 "y": 1961,
 "key": null,
-"an": "ornettecolemanquartet"
+"an": "ornettecoleman"
 },
 {
 "list": "Pitchfork 60s",
@@ -22731,7 +22731,7 @@
 "album": "New Sounds in Electronic Music (Come Out / Night Music / I of IV)",
 "y": 1969,
 "key": null,
-"an": "stevereichrichardmaxfieldpaulineoliveros"
+"an": "stevereich"
 },
 {
 "list": "Pitchfork 60s",
@@ -22956,7 +22956,7 @@
 "album": "Freak Out!",
 "y": 1966,
 "key": null,
-"an": "mothersofinvention"
+"an": "frankzappa"
 },
 {
 "list": "Pitchfork 60s",
@@ -23288,8 +23288,8 @@
 "artist": "Sun Ra and His Arkestra",
 "album": "The Magic City",
 "y": 1966,
-"key": null,
-"an": "sunraandhisarkestra"
+"key": "sunra|themagiccity",
+"an": "sunra"
 },
 {
 "list": "Pitchfork 60s",
@@ -23334,7 +23334,7 @@
 "album": "Oar",
 "y": 1969,
 "key": null,
-"an": "alexanderskipspence"
+"an": "skipspence"
 },
 {
 "list": "Pitchfork 60s",
@@ -23406,7 +23406,7 @@
 "album": "The Black Record",
 "y": 1969,
 "key": null,
-"an": "lamonteyoungmarianzazeela"
+"an": "lamonteyoung"
 },
 {
 "list": "Pitchfork 60s",
@@ -23450,8 +23450,8 @@
 "artist": "Ornette Coleman Trio",
 "album": "Live at the “Golden Circle” Stockholm Vol. 1",
 "y": 1965,
-"key": null,
-"an": "ornettecolemantrio"
+"key": "ornettecoleman|atthegoldencirclestockholm",
+"an": "ornettecoleman"
 },
 {
 "list": "Pitchfork 60s",
@@ -23622,7 +23622,7 @@
 "album": "Ella and Basie!",
 "y": 1963,
 "key": null,
-"an": "ellafitzgeraldcountbasie"
+"an": "ellafitzgerald"
 },
 {
 "list": "Pitchfork 60s",
@@ -23747,8 +23747,8 @@
 "artist": "The Cannonball Adderley Quintet",
 "album": "Mercy, Mercy, Mercy! Live at “The Club”",
 "y": 1966,
-"key": null,
-"an": "cannonballadderleyquintet"
+"key": "cannonballadderley|mercymercymercy",
+"an": "cannonballadderley"
 },
 {
 "list": "Pitchfork 60s",
@@ -23775,7 +23775,7 @@
 "album": "Link Wray & the Wraymen",
 "y": 1960,
 "key": null,
-"an": "linkwrayandthewraymen"
+"an": "linkwray"
 },
 {
 "list": "Pitchfork 60s",
@@ -25467,7 +25467,7 @@
 "album": "My Life in the Bush of Ghosts",
 "y": 1981,
 "key": null,
-"an": "brianenodavidbyrne"
+"an": "brianeno"
 },
 {
 "list": "Pitchfork 80s",
@@ -26196,7 +26196,7 @@
 "album": "Syncro System",
 "y": 1983,
 "key": null,
-"an": "kingsunnyadeandhisafricanbeats"
+"an": "kingsunnyade"
 },
 {
 "list": "Pitchfork 80s",
@@ -26879,7 +26879,7 @@
 "artist": "Olivia Tremor Control",
 "album": "Dusk at Cubist Castle",
 "y": 1996,
-"key": null,
+"key": "theoliviatremorcontrol|duskatcubistcastle",
 "an": "oliviatremorcontrol"
 },
 {
@@ -27069,7 +27069,7 @@
 "album": "Viva Last Blues",
 "y": 1995,
 "key": null,
-"an": "willoldham"
+"an": "bonnieprincebilly"
 },
 {
 "list": "Pitchfork 90s",
@@ -28248,7 +28248,7 @@
 "album": "Watch the Throne",
 "y": 2011,
 "key": null,
-"an": "jayzkanyewest"
+"an": "jayz"
 },
 {
 "list": "Pitchfork 10s",
@@ -28815,7 +28815,7 @@
 "album": "Savage Mode",
 "y": 2016,
 "key": null,
-"an": "21savagemetroboomin"
+"an": "21savage"
 },
 {
 "list": "Pitchfork 10s",
@@ -29202,7 +29202,7 @@
 "album": "Everything’s Fine",
 "y": 2018,
 "key": null,
-"an": "jeangraequellechris"
+"an": "jeangrae"
 },
 {
 "list": "Pitchfork 10s",
