@@ -79,6 +79,9 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
   traduites dans `data/i18n/en.json` ; `applyLang()` remplace `name`/`desc` en place, le français est gardé dans `.fr`.
   Langue : `?lang=`, sinon `localStorage` (`mi-lang`), sinon navigateur, sinon anglais. Pas de rechargement au changement.
   Tout nouveau texte ou sous-genre doit avoir sa version anglaise. Tester avec `--accept-lang=fr-FR` et `en-US`.
+- Après chaque changement : `python3 scripts/check.py` (reconstruit le site ; contrôles statiques des tokens, valeurs en
+  dur, attributs `style`, pied de page ; fichiers appelés par les pages ; DOM et captures comparés pixel à pixel à
+  `--ref` = HEAD par défaut). Tout écart de rendu doit correspondre au changement voulu. `--static` sans Chromium.
 - Vérifier visuellement avec Chromium headless :
   `chromium --headless=new --disable-gpu --no-sandbox --hide-scrollbars --virtual-time-budget=4000 --window-size=1400,900 --screenshot=out.png "file://$PWD/index.html#/a/the-beatles"`
   (largeur 400 pour le mobile, `--force-dark-mode` pour le thème sombre).

@@ -1,0 +1,183 @@
+"""Vérifications du site : à lancer après chaque changement, avant de committer.
+
+    python3 scripts/check.py              # contrôles statiques + fichiers + comparaison avec HEAD
+    python3 scripts/check.py --ref a1b2c3 # comparaison avec un autre commit
+    python3 scripts/check.py --static     # contrôles statiques et fichiers seulement (sans Chromium ni Pillow)
+
+1. Contrôles statiques (src/) : tokens du design system inutilisés, variables CSS non déclarées, valeurs écrites en
+   dur hors du bloc :root (avec ou sans unité, hors valeurs structurelles admises, voir
+   docs/design-system/fondations.md), attributs style, footer immuable.
+2. Fichiers : le site construit contient tout ce que la page et le manifeste appellent.
+3. Comparaison avec un commit de référence (construit dans un git worktree temporaire) : DOM de plusieurs pages
+   (scripts et attributs techniques retirés) et captures d'écran (ordinateur, mobile, clair, sombre) comparées pixel
+   à pixel. Un écart n'est pas forcément une erreur : il doit correspondre au changement voulu.
+
+Le site courant est reconstruit au préalable (scripts/build.py). Code de sortie 1 si un contrôle statique ou de
+fichiers échoue ; les écarts de rendu sont seulement affichés."""
+import argparse
+import re
+import shutil
+import subprocess
+import sys
+import tempfile
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+FOOTER = 'Made with <span class="heart" aria-label="love">♥</span> and Claude Code'
+
+# variables locales des composants (posées par .sz-*, .dense, .airy, data-fam ou le JS), non déclarées dans :root
+LOCAL_VARS = re.compile(r"--(fc|fs|tint|clip|row-p|item-p|[cpk]-[a-z0-9]+)$")
+# valeurs structurelles admises en dur (géométrie, pas un choix de design)
+ALLOWED = {"0", "1", "-1", "1fr", "100%", "50%", "-50%", "1%", "-105%", "4"}
+ALLOWED_PROPS = {"grid-area", "unicode-range"}
+
+DOM_ROUTES = ["?lang=fr#/", "?lang=en#/f/rock", "?lang=fr#/g/british-invasion", "?lang=fr#/a/the-beatles",
+              "?lang=en#/classements", "?lang=fr&country=FR&dec=1970#/", "?lang=fr&sty=jungle#/a/goldie",
+              "?lang=en#/a-propos"]
+SHOTS = [("1400,1000", "", "?lang=fr#/a/the-beatles"), ("1400,1000", "", "?lang=fr#/"),
+         ("1400,1000", "--force-dark-mode", "?lang=fr#/"), ("1400,1000", "--force-dark-mode", "?lang=fr#/g/british-invasion"),
+         ("1400,1000", "", "?lang=fr#/classements"), ("1400,1000", "", "?lang=fr&country=FR#/f/rock"),
+         ("1400,1000", "", "?lang=en#/a-propos"), ("400,1000", "", "?lang=fr#/a/the-beatles"),
+         ("400,1000", "--force-dark-mode", "?lang=fr#/classements")]
+CHROME = ["chromium", "--headless=new", "--disable-gpu", "--no-sandbox", "--hide-scrollbars"]
+
+
+def site_dir(base):
+    """Dossier du site construit : _site/ (déploiement par GitHub Actions) ou la racine (anciennes versions)."""
+    return base / "_site" if (base / "_site" / "index.html").exists() else base
+
+
+def static_checks():
+    s = (ROOT / "src" / "style.css").read_text(encoding="utf-8")
+    js = (ROOT / "src" / "app.js").read_text(encoding="utf-8")
+    pages = "".join((ROOT / "src" / f).read_text(encoding="utf-8") for f in ("index.html", "404.html"))
+    i = s.index(":root{")
+    root = s[i:s.index("}", i)]
+    toks = set(re.findall(r"(--[a-z0-9-]+):", root))
+    used = set(re.findall(r"var\((--[a-z0-9-]+)", s + js))
+    body = re.sub(r"/\*.*?\*/", "", s[s.index("/* couleur de famille"):], flags=re.S)
+    hard = []
+    for m in re.finditer(r"([^{}]+)\{([^{}]*)\}", body):
+        for d in m.group(2).split(";"):
+            if ":" not in d or d.strip().startswith("--"):
+                continue
+            prop, v = (x.strip() for x in d.split(":", 1))
+            if prop in ALLOWED_PROPS:
+                continue
+            while re.search(r"var\([^()]*\)", v):
+                v = re.sub(r"var\([^()]*\)", "", v)
+            v = re.sub(r'"[^"]*"|url\([^)]*\)', "", v)
+            hard += [f"{m.group(1).strip()[-30:]} {{{prop}: {x}}}" for x in
+                     re.findall(r"(?<![\w#-])-?\d*\.?\d+[a-z%]*|#[0-9a-fA-F]{3,8}\b", v) if x not in ALLOWED]
+    results = [
+        ("tokens déclarés mais inutilisés", sorted(toks - used)),
+        ("variables utilisées mais non déclarées", sorted(v for v in used - toks if not LOCAL_VARS.match(v))),
+        ("valeurs écrites en dur hors :root", hard),
+        ("attributs style / .style en JS", re.findall(r'style="', js + pages) + re.findall(r"\.style\.", js)),
+        ("pied de page modifié", [] if FOOTER in js and FOOTER in pages else ["« Made with ♥ and Claude Code » introuvable"]),
+    ]
+    return report("Contrôles statiques", results)
+
+
+def file_checks(site):
+    """Tout fichier local appelé par les pages, la feuille de style ou le manifeste doit exister dans le site."""
+    missing = []
+    for page in ("index.html", "404.html"):
+        p = site / page
+        if not p.exists():
+            missing.append(page)
+            continue
+        for ref in re.findall(r'(?:href|src|content)="([^"#?]+)', p.read_text(encoding="utf-8")):
+            if ref.startswith(("http", "data:", "mailto:")) or " " in ref or "." not in ref.split("/")[-1]:
+                continue
+            if not (site / ref.lstrip("/")).exists():
+                missing.append(f"{page} → {ref}")
+    css = site / "assets" / "app.css"
+    if css.exists():
+        missing += [f"app.css → {u}" for u in re.findall(r"url\(([^)\"']+)\)", css.read_text(encoding="utf-8"))
+                    if not (css.parent / u).exists()]
+    man = site / "assets" / "site.webmanifest"
+    if man.exists():
+        missing += [f"manifeste → {u}" for u in re.findall(r'"src": "([^"]+)"', man.read_text(encoding="utf-8"))
+                    if not (man.parent / u).exists()]
+    for f in ("favicon.ico", "apple-touch-icon.png", "assets/og.png", "docs/design-system/catalogue.html"):
+        if not (site / f).exists():
+            missing.append(f)
+    return report(f"Fichiers du site ({site.relative_to(ROOT) if site != ROOT else '.'})", [("fichiers manquants", missing)])
+
+
+def report(title, results):
+    print(f"== {title}")
+    ok = True
+    for name, items in results:
+        print(f"  {name} : {'aucun' if not items else ''}")
+        for x in items[:30]:
+            print(f"    - {x}")
+        ok &= not items
+    return ok
+
+
+def strip_dom(html):
+    html = html[html.find("<body"):]
+    html = re.sub(r"<script\b[^>]*>.*?</script>", "", html, flags=re.S)
+    html = re.sub(r' (style|data-fam)="[^"]*"', "", html)
+    return re.sub(r">\s+<", "><", html)
+
+
+def dom(site, route):
+    out = subprocess.run(CHROME + ["--virtual-time-budget=5000", "--dump-dom", (site / "index.html").as_uri() + route],
+                         capture_output=True, text=True)
+    return strip_dom(out.stdout)
+
+
+def shot(site, size, flags, route, png):
+    subprocess.run(CHROME + ["--virtual-time-budget=6000", f"--window-size={size}", *flags.split(),
+                             f"--screenshot={png}", (site / "index.html").as_uri() + route], capture_output=True)
+
+
+def compare(ref):
+    from PIL import Image, ImageChops
+    with tempfile.TemporaryDirectory() as tmp:
+        wt = Path(tmp) / "ref"
+        subprocess.run(["git", "worktree", "add", "-q", "--detach", str(wt), ref], cwd=ROOT, check=True)
+        try:
+            subprocess.run([sys.executable, "scripts/build.py"], cwd=wt, check=True, capture_output=True)
+            old, new = site_dir(wt), site_dir(ROOT)
+            print(f"== DOM comparé à {ref}")
+            same = 0
+            for r in DOM_ROUTES:
+                if dom(old, r) == dom(new, r):
+                    same += 1
+                else:
+                    print(f"  différent : {r}")
+            print(f"  identiques : {same} / {len(DOM_ROUTES)}")
+            print(f"== Captures comparées à {ref}")
+            for size, flags, route in SHOTS:
+                a, b = Path(tmp) / "a.png", Path(tmp) / "b.png"
+                shot(old, size, flags, route, a)
+                shot(new, size, flags, route, b)
+                ia, ib = Image.open(a).convert("RGB"), Image.open(b).convert("RGB")
+                d = ImageChops.difference(ia, ib).convert("L").point(lambda x: 255 if x > 8 else 0)
+                bb, n = d.getbbox(), sum(1 for x in d.getdata() if x)
+                print(f"  {size:9} {flags or 'clair':17} {route:34} {'identique' if not bb else f'{n} px différents, zone {bb}'}")
+        finally:
+            subprocess.run(["git", "worktree", "remove", "--force", str(wt)], cwd=ROOT)
+
+
+def main():
+    ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("--ref", default="HEAD", help="commit de référence pour la comparaison (HEAD par défaut)")
+    ap.add_argument("--static", action="store_true", help="contrôles statiques et fichiers seulement")
+    args = ap.parse_args()
+    subprocess.run([sys.executable, "scripts/build.py"], cwd=ROOT, check=True, capture_output=True)
+    ok = static_checks()
+    ok &= file_checks(site_dir(ROOT))
+    if not args.static:
+        if not shutil.which("chromium"):
+            sys.exit("chromium introuvable : comparaison impossible (utiliser --static)")
+        compare(args.ref)
+    sys.exit(0 if ok else 1)
+
+
+if __name__ == "__main__":
+    main()
