@@ -135,6 +135,7 @@ index.html, assets/      site généré (ne pas modifier à la main)
 src/index.html          structure de la page
 src/style.css           style (tokens du design system dans :root)
 src/app.js              code de l'interface
+docs/design-system/     description du design system (état des lieux)
 scripts/build.py        seeds + caches -> data/db.json + site (index.html, assets/)
 scripts/enrich.py       requêtes MusicBrainz / ListenBrainz
 scripts/canon.py        lecture des classements

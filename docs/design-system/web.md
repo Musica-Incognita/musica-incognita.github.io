@@ -1,0 +1,39 @@
+# Mise en page sur ordinateur (plus de 800 px)
+
+![Accueil sur ordinateur](captures/web-accueil.png)
+
+## Grille générale
+
+```
+┌──────────────────────────────────── en-tête (72 px, collant) ───────────────────────────────────┐
+│ ☰  ◉ Musica Incognita   [ 🔍 Chercher un artiste…            / ]   ★ Classement  ⚄ Au hasard  EN|FR  ☾ │
+├──────────────┬──────────────────────────────────────────────────────────────────────────────────┤
+│ Filtres      │ (Filtres actifs)                                                                 │
+│ 260 px       │ ┌ bandeau teinté pleine largeur ─────────────────────────────────────────────┐   │
+│ collant,     │ │ fil d'Ariane / titre / sous-titre                                           │   │
+│ défile       │ └──────────────────────────── filet 4 px couleur de famille ──────────────────┘   │
+│ seul         │ contenu (marges latérales --gutter : 16 à 40 px)          ┌ infobox 300 px ┐      │
+│ fond --page  │ fond --bg, filet gauche --line                            └────────────────┘      │
+└──────────────┴──────────────────────────────────────────────────────────────────────────────────┘
+```
+
+- `.layout` : grille `--side-w` (260 px) + reste. Le bouton ☰ masque la colonne (`body.side-off`), le contenu prend
+  alors toute la largeur ; le choix est mémorisé.
+- La colonne des filtres est collante sous l'en-tête et défile seule (barre de défilement fine).
+- `main` : fond `--bg`, filet gauche `--line`, marge basse `--s-8`. Contenu dans `.w` avec des marges `--gutter`.
+
+## En-tête
+- Une ligne de `--header-h` (72 px), collante, fond `--bg`, filet bas `--line`, marges `0 --s-6`, écart `--s-3`.
+- Ordre : menu (☰) · logo + titre · recherche (s'étire, 720 px au plus) · « Classement des albums » (poussé à droite)
+  · « Au hasard » · sélecteur EN / FR · thème.
+- Le bouton « Filtres » (mobile) est masqué.
+
+## Contenus
+- **Accueil** : bandeau centré, puis cartes de familles en colonnes de 340 px minimum (`.cols`, `auto-fit`), écart
+  `--s-4` ; trois colonnes sur un grand écran.
+- **Infobox** : flotte à droite du texte (300 px), le texte et les listes l'entourent.
+- **Tableaux** : vrais tableaux, en-têtes visibles, survol de ligne.
+
+## Points de rupture
+- 800 px : passage à la mise en page mobile (voir [mobile.md](mobile.md)).
+- La largeur des colonnes de l'accueil s'adapte sans point de rupture (`minmax(340px, 1fr)`).

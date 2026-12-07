@@ -1,0 +1,43 @@
+# Mise en page sur mobile (800 px ou moins)
+
+Tout ce qui n'est pas listé ici est identique à l'ordinateur. Règles dans le bloc `@media (max-width:800px)` de
+`src/style.css`.
+
+| Accueil | Tiroir des filtres | Sous-genre | Classement (sombre) |
+|---|---|---|---|
+| ![](captures/mobile-accueil.png) | ![](captures/mobile-tiroir-filtres.png) | ![](captures/mobile-sous-genre.png) | ![](captures/mobile-classement.png) |
+
+## Tokens modifiés
+- `--control-h` : 44 px (au lieu de 40) ; `--check` : 20 px (au lieu de 16). Cibles tactiles plus grandes.
+
+## En-tête sur deux lignes
+```
+┌───────────────────────────────────────────────┐
+│ ◉ Musica Incognita        ★   EN|FR   ☾       │
+│ ⚟ [ 🔍 Chercher un artiste, un album…  ]  ⚄   │
+└───────────────────────────────────────────────┘
+```
+- Grille de 6 colonnes, hauteur automatique, marges `--s-3`.
+- Ligne 1 : logo + titre (taille `clamp(14px, 4,4 vw, --t-md)`, coupé par « … » si trop long), « Classement » (★
+  seule), EN / FR (boutons resserrés), thème.
+- Ligne 2 : bouton « Filtres » (avec badge du nombre de filtres actifs : pastille `--link`), recherche pleine largeur,
+  « Au hasard » (icône seule).
+- Masqués : le bouton ☰, les libellés de « Classement » et « Au hasard », la touche `/`.
+- Champs en `--t-lead` (16 px), pour éviter le zoom automatique d'iOS ; texte d'aide en `--t-ui`.
+
+## Filtres en tiroir
+- La colonne devient un tiroir fixé à gauche (330 px ou 86 % de l'écran), fond `--bg`, ombre `--shadow-drawer`,
+  ouvert par le bouton « Filtres » (glissement en `--dur`).
+- Voile `--scrim` derrière ; la page ne défile plus tant que le tiroir est ouvert.
+- En tête du tiroir : « Filtres » et bouton « Fermer ».
+- Lignes plus hautes : cases et sous-genres avec marge `--s-2`, options des listes avec `--s-3`, texte en `--t-body`.
+
+## Contenus
+- `main` sans filet ; contenu pleine largeur.
+- `h3` en `--t-md`.
+- Accueil : une seule colonne de cartes ; chiffres clés plus serrés (`--s-4`).
+- **Infobox** : ne flotte plus, pleine largeur, au-dessus du texte.
+- **Tableaux en fiches** : chaque ligne devient une carte (bordure `--line`, rayon `--r-md`, fond `--box`, marge
+  `--s-3`) ; la ligne d'en-têtes disparaît et chaque valeur est précédée de son libellé (« Origine : … », en `--t-xs`
+  `--mut`). Le numéro et le nom restent sur la même ligne, le nom en `--t-lead`. Au classement, rang et « ex æquo »
+  sont sur une ligne.

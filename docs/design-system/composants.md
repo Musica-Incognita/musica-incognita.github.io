@@ -1,0 +1,136 @@
+# Composants
+
+Inventaire des composants du site, avec leur classe CSS, leur anatomie et leurs états. Les variantes mobiles sont
+décrites dans [mobile.md](mobile.md).
+
+## Boutons
+
+### Bouton standard `.btn`
+- Pilule : hauteur `--control-h`, marge intérieure `0 --s-4`, bordure `--bw` `--line`, rayon `--r-pill`, fond `--bg`.
+- Texte Inter 500 `--t-ui` en `--fg`, icône `--icon` à gauche, écart `--s-2`.
+- **Survol** : bordure `--fg`. **Actif** (`.on`, ex. « Classement des albums » sur sa page) : bordure `--fg`, texte 600.
+- Variante **icône seule** `.btn.ic` : carré de `--control-h` (menu, thème, filtres).
+- Utilisé pour : menu (masquer les filtres), « Classement des albums » (avec ★ doré), « Au hasard », thème, filtres
+  (mobile), « Fermer » (tiroir), « Réinitialiser » (pleine largeur, en bas des filtres), « Afficher les 100 suivants ».
+
+### Sélecteur de langue `.lsw`
+- Pilule bordée `--line` de hauteur `--control-h`, deux boutons « EN » / « FR » (Inter 600 `--t-sm`, approche 0,04 em).
+- Bouton actif : fond `--fg`, texte `--bg` (pilule pleine). Inactif : `--mut`, `--fg` au survol.
+
+### Lien-bouton `.all`
+- Texte seul, Inter 600 `--t-sm`, couleur `--link`, souligné au survol.
+- « Afficher tout » / « Réduire » sous un bloc coupé à deux lignes (`.clip`).
+
+## Champs
+
+### Recherche principale `#q` (dans `.searchwrap`)
+- Pilule de `--control-h-lg`, jusqu'à 720 px de large, bordure `--line-strong`, fond `--input`, Inter 500 `--t-lead`.
+- Loupe à gauche (`--icon`, `--mut`) ; indication de raccourci `/` à droite (petite touche bordée, `--t-xs`), masquée
+  au focus.
+- **Focus** : bordure `--link` et halo `--ring`.
+- Suggestions dans un menu flottant `#sugg` (voir plus bas).
+
+### Liste à choix multiples `.ms` (Pays, Décennie de l'album)
+- Champ pilule de `--control-h`, bordure `--line-strong`, fond `--input`, avec texte d'aide (« Rechercher un pays… »).
+- À l'ouverture (`.ms.open`), menu flottant `.dd` de 280 px de haut au plus : options = case + libellé (avec drapeau
+  pour les pays) + compteur aligné à droite.
+- Sélections affichées dessous en **pastilles pleines** (`.sel > span` : fond `--fg`, texte `--bg`, croix `×` à 70 %
+  d'opacité, 100 % au survol).
+
+### Cases à cocher
+- Natives, `--check` de côté, couleur d'accent `--link`.
+- Ligne `label.chk` : case, icône (centrée sur `--s-7` de large), libellé, compteur à droite.
+
+## Menus flottants (`#sugg`, `.ms .dd`)
+- Fond `--input`, bordure `--line`, rayon `--r-md`, ombre `--shadow-pop`, marge intérieure `--s-1`.
+- Options : marge `--s-2`, rayon `--r-sm`, `--t-ui` ; **survol / option active** : fond `--soft`.
+- Suggestions de recherche : jusqu'à 60 % de la hauteur de l'écran, placées `--s-2` sous le champ.
+
+## Pastilles
+
+Deux tailles, toutes en pilule :
+
+| Taille | Classes | Style |
+|---|---|---|
+| sm | `.tag`, `.ls a`, `.ls button`, `.ms .sel > span` (base) | `--s-0 --s-2`, bordure `--line`, fond `--bg`, texte `--mut` `--t-xs` |
+| md | `ul.inl li`, `.ms .sel > span` | `--s-1 --s-3`, texte `--t-ui`, interligne `--lh-snug` |
+
+Variantes :
+- **Étiquette** `.tag` : précision sur un album (« compilation », « BO »).
+- **Badge de classement** `.tag.c` : sans bordure, fond `--goldbg`, texte `--gold` 500, ex. « Rolling Stone 500 #5 » ;
+  nom complet du classement au survol.
+- **Liens d'écoute** `.ls` : « Spotify », « Tidal » et bouton « Copier » (icône deux feuilles). **Survol** : pastille
+  pleine `--fg`. Après copie : coche et bordure `--fg` (`.ok`) pendant 1,5 s, ou croix en cas d'échec.
+- **Liste en ligne** `ul.inl` : pastilles md sur fond `--box`, texte `--fg`, précision en `<small>` `--mut`
+  (artistes proches, même scène).
+
+## Colonne des filtres (`aside`)
+- Titres de groupe (« Pays », « Composition », « Décennie de l'album », « Styles ») : Inter 600 `--t-sm`, `--fg`.
+- Composition : quatre cases avec icône ♀ / ♀♂ / ♂ / non binaire et compteurs ; puis « Avec un album classé » (★).
+- **Arbre des styles** `.tree` : une ligne par famille (`<details>` : chevron, case, nom en gras, compteur), qui se
+  déplie sur ses sous-genres (indentés de `--s-6`, en `--mut`, `--fg` et gras si cochés ou courants).
+- Case de famille partiellement cochée (état intermédiaire) quand une partie de ses sous-genres est sélectionnée.
+- Compteurs `.cnt` : `--t-xs`, `--mut`, chiffres tabulaires, poussés à droite. Une famille ou un sous-genre sans
+  résultat est atténué (`.dim`, 40 % d’opacité).
+
+## Bandeaux
+
+### En-tête de page `.ph`
+- Créé automatiquement autour du fil d'Ariane, du `h2` et du sous-titre de chaque page (sauf l'accueil).
+- Pleine largeur (déborde de `--gutter`), marge intérieure `--s-6 --gutter`, fond `--tint`, filet bas `--bw-accent` en `--fc`.
+
+### Bandeau d'accueil `.hero`
+- Pleine largeur, centré, fond `--box`, filet bas `--bw-accent` en arc-en-ciel (`--rainbow`).
+- Titre `--t-3xl`, texte d'introduction `--t-lead` `--mut`, note en `--t-body` avec un début en gras.
+- Chiffres clés `.figs` : grille de 4 colonnes (styles, artistes, albums, pays), nombre en Archivo 800 `--t-xl`,
+  libellé `--t-sm` `--mut`.
+
+### Bandeau « Filtres actifs » `.filt`
+- Fond `--goldbg`, rayon `--r-md`, `--t-sm` ; liste des filtres séparés par « · » et lien « effacer ».
+
+## Cartes de famille `.portal` (accueil)
+- Rayon `--r-md`, coins coupés ; fond `--tint` en clair, mélange de 12 % de la couleur dans `--tile` en sombre.
+- **Titre** `h4` : bande pleine `--fs`, Archivo 800 `--t-lg`, texte `--on-fs` ; nombre de styles à droite (Inter 500 `--t-sm`).
+- **Corps** : sous-genres en liste en ligne sans pastille (`--t-sm`, `--fg`, couleur de la famille au survol), chacun
+  suivi de son nombre d'artistes en `<small>`.
+- Coupé à deux lignes (`.clip`) avec « Afficher tout » ; la carte s'agrandit sans changer de colonne.
+
+## Bloc coupé `.clip`
+- Hauteur limitée à deux lignes (`--clip`), contenu masqué au-delà ; `.open` ou `.fits` (contenu court) l'enlève.
+- Le bouton `.all` « Afficher tout » / « Réduire » est ajouté seulement si le contenu dépasse.
+
+## Tableaux
+
+### Tableau d'artistes ou de sous-genres `table.wt`
+- Pleine largeur, `--t-ui`, enveloppé dans `.tbl` (défilement horizontal si besoin).
+- En-têtes : Inter 600 `--t-xs` `--mut`, filet bas `--line`.
+- Cellules : marge `--s-3`, filet bas `--line`, alignées en haut ; **survol de ligne** : fond `--box`.
+- Colonnes spéciales : numéro `.n` (étroit, `--mut`, aligné à droite, chiffres tabulaires) ; nom `.t` (600).
+- Colonnes du tableau d'artistes : #, Artiste (avec icône de composition), Origine (drapeau + pays), Album pour
+  commencer (titre en italique gras, année, ★, liens d'écoute), Aussi dans / Sous-genre.
+
+### Classement `table.rk` (en plus de `.wt`)
+- Rang `.r` en Archivo 800 `--t-md` ; « ex æquo » `.eq` en dessous, `--t-xs` `--mut`.
+- Positions dans les classements `.p` en `--t-xs` `--mut`, séparées par « · ».
+- Cellules centrées verticalement.
+
+## Infobox `.infobox`
+- Encadré flottant à droite, `--infobox-w`, bordure `--line`, rayon `--r-md`, fond `--box`, `--t-sm`.
+- Légende : bande pleine `--fs`, texte `--on-fs`, Archivo 700 `--t-md`.
+- Lignes : libellé (40 %, `--mut`, 500) et valeur, séparées par des filets `--line`.
+- Sous-titres de section `.hd` (« Informations générales », « Sous-genres voisins ») : `--t-xs` 600 `--mut`.
+- Contenu : origine (drapeau), type, composition (icône), date, genres, famille, auditeurs.
+
+## Listes d'albums numérotées `ol.al`
+- Une ligne par album, filet bas `--line`, retrait gauche `--s-7`.
+- Numéro en Archivo 800 `--t-lead`, couleur de la famille `--fc`, aligné à droite sur `--s-5`.
+- Titre en `--t-lead` 600 (italique annulé), année, ★, badges de classement, liens d'écoute.
+- Album hors filtres de décennie : ligne atténuée `.dim` (40 % d'opacité).
+
+## Petits éléments
+- **Étoile** `.star` : ★ en `--gold`, avec la liste des classements au survol.
+- **Icône de composition** `.sx` : SVG aligné sur le texte, titre au survol (« Groupe mixte »…).
+- **Drapeau** `.flag` : voir [fondations.md](fondations.md#drapeaux).
+- **Pied de page** `.foot` : centré, `--t-xs` `--mut`, « Made with ♥ and Claude Code » avec le cœur en `--f-f`.
+  Ce texte ne change jamais.
+- **Message vide** `.empty` : texte `--mut` (« Aucun artiste ne correspond aux filtres. »).

@@ -46,7 +46,8 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
   Filtres dans la query string (`country`, `sex`, `dec`, `sty` = sous-genres, `canon`).
 - Une couleur fixe par famille (`FAM_COLOR` : teinte oklch, ou ton noir/marron/bordeaux/olive/pétrole/ardoise, gamme par colonne de l’accueil) reprise sur ses pages ; mode sombre via `light-dark()`. `--fc` pour le
   texte et les filets, `--fs` pour les aplats sous texte blanc, `--tint` pour les fonds.
-- Design system : les tokens sont les variables CSS du bloc `:root` de `src/style.css`. Aucune valeur en dur ni
+- Design system : décrit dans `docs/design-system/` (état des lieux de décembre 2026 : fondations, composants, pages,
+  web, mobile, constats, captures). Les tokens sont les variables CSS du bloc `:root` de `src/style.css`. Aucune valeur en dur ni
   attribut `style` : échelles `--s-*` (pas de 4px), `--t-*`, `--r-sm/md/pill`, `--control-h` ; réutiliser `.btn`, les
   pastilles (`.tag`, `ul.inl li`), les menus flottants.
 - Logo : disque vinyle à étiquette roue chromatique (token `--logo`, aussi devant le titre du site), `scripts/logo.py` -> `assets/logo.svg` ;
