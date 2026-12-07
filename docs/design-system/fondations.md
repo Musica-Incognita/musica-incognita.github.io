@@ -44,7 +44,7 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 | `--ink` | `#16161a` | (identique) | Texte encre sur aplat de famille clair |
 | `--shade` | `#000` | (identique) | Couleur de base des ombres et du voile |
 | `--scrim` | `--shade` à 47 % | (identique) | Voile derrière le tiroir des filtres (mobile) |
-| `--logo` | `url(logo.svg)` | `url(logo-dark.svg)` | Logo devant le titre du site (disque plus clair en thème sombre) |
+| `--logo` | `url(logo.svg)` | `url(logo.svg)` | Logo devant le titre du site (le même dans les deux thèmes) |
 
 ## Couleurs de famille
 
@@ -230,9 +230,9 @@ Les transitions sont coupées quand le système demande moins d'animations (`pre
 
 ## Logo
 
-Disque vinyle noir à sillons, étiquette en roue chromatique (rose, orange, vert, bleu, violet), reflets doux et liseré
-clair. Fichiers : `assets/logo.svg` (onglet et en-tête), `assets/logo-dark.svg` (en-tête en thème sombre : disque gris
-anthracite et liseré plus marqué), PNG 32, 180 et 512 px (le 512 sert d'avatar GitHub). Tous générés par
+Disque vinyle gris anthracite à sillons, étiquette en roue chromatique (rose, orange, vert, bleu, violet), reflets
+doux et liseré clair marqué. Un seul logo, lisible sur fond clair comme sur fond presque noir (l'ancienne variante
+sombre, devenue le logo unique). Fichiers : `assets/logo.svg` (onglet et en-tête), PNG 32, 180 et 512 px (le 512 sert d'avatar GitHub). Tous générés par
 `scripts/logo.py` (les PNG à partir du SVG).
 Il est affiché à `--logo-size` devant le titre « Musica Incognita ».
 

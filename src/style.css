@@ -24,7 +24,7 @@
   --mix-tint:11%;--mix-tile:12%;
   /* filet arc-en-ciel de l'accueil : dégradé des couleurs de famille, remplacé par src/app.js */
   --rainbow:linear-gradient(90deg,var(--fcl),var(--fcl));
-  --logo:url(logo.svg);  /* assets/logo.svg (logo-dark.svg en thème sombre), générés par scripts/logo.py ; chemins relatifs à assets/app.css */
+  --logo:url(logo.svg);  /* assets/logo.svg, généré par scripts/logo.py ; chemin relatif à assets/app.css */
   /* polices et texte */
   --disp:"Archivo",system-ui,sans-serif;--flag:"Twemoji Country Flags";--txt:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
   --t-xs:12px;--t-sm:13px;--t-ui:14px;--t-body:15px;--t-lead:16px;--t-md:18px;--t-lg:22px;
@@ -49,8 +49,7 @@
   --dur:.2s}
 /* couleur de famille : --fc pour le texte et les filets (lisible sur bg et --tint), --fs pour les aplats sous texte blanc */
 :root,main,.portal,[data-fam]{--fc:light-dark(var(--fcl),var(--fcd));--fs:light-dark(var(--fsl),var(--fsd));--tint:color-mix(in oklch,light-dark(var(--tbl),var(--fcd)) var(--mix-tint),var(--bg))}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark;--logo:url(logo-dark.svg)}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--logo:url(logo-dark.svg)}}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box}
 body{margin:0;background:var(--page);color:var(--fg);font:var(--t-body)/var(--lh-body) var(--txt);overflow-x:clip}
 a{color:var(--link);text-decoration:none}

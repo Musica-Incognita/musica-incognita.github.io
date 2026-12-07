@@ -6,7 +6,7 @@ garde la trace de chaque constat et de ce qui a été fait.
 
 | # | Constat | Statut | Ce qui a été fait |
 |---|---|---|---|
-| 1 | Logo peu visible en thème sombre (disque noir sur fond presque noir) | Corrigé | Variante `assets/logo-dark.svg` (disque gris anthracite, liseré plus marqué), choisie par `--logo` en thème sombre, qu'il vienne du système ou du bouton |
+| 1 | Logo peu visible en thème sombre (disque noir sur fond presque noir) | Corrigé | Disque gris anthracite et liseré plus marqué ; d'abord variante sombre, puis logo unique des deux thèmes (choix de l'utilisateur) |
 | 2 | Titres de groupe en deux tailles (filtres en `--t-sm`, en-têtes de tableau et sous-titres d'infobox en `--t-xs`) | Corrigé | Tous en Inter 600 `--t-sm` ; seule la couleur change (`--fg` dans les filtres, `--mut` ailleurs) |
 | 3 | Aplats de famille clairs (texte encre) ou foncés (texte blanc) mélangés sur le mur de l'accueil | Conservé, voulu | Chaque aplat est la couleur la plus vive qui garde un contraste de 5:1 (texte blanc) ou 7:1 (texte encre). Tout forcer en foncé ternirait la pop, le punk, l'électronique et les familles vertes, dont les couleurs ont été choisies une par une. La règle est documentée dans [fondations.md](fondations.md#couleurs-de-famille) |
 | 4 | Tokens inutilisés `--h` et `--s-10` | Corrigé | Supprimés |

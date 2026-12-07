@@ -1,5 +1,5 @@
-"""Logo de Musica Incognita : un disque vinyle dont l'étiquette est une roue chromatique (couleurs de l'ancien
-point coloré du titre). Écrit assets/logo.svg ; l'avatar PNG se fait avec Chromium (voir README)."""
+"""Logo de Musica Incognita : un disque vinyle gris anthracite dont l'étiquette est une roue chromatique (couleurs de l'ancien
+point coloré du titre). Écrit assets/logo.svg (un seul logo, clair et sombre) ; les PNG 32, 180 et 512 se font avec Chromium."""
 import math
 from pathlib import Path
 
@@ -36,23 +36,18 @@ grooves = "".join(f'<circle cx="{C}" cy="{C}" r="{r}" fill="none" stroke="#fff" 
 svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
 <title>Musica Incognita</title>
 <defs>
-<radialGradient id="vinyl" cx="50%" cy="50%" r="50%"><stop offset="0.45" stop-color="#26262b"/><stop offset="1" stop-color="#0d0d10"/></radialGradient>
+<radialGradient id="vinyl" cx="50%" cy="50%" r="50%"><stop offset="0.45" stop-color="#4a4a53"/><stop offset="1" stop-color="#2c2c33"/></radialGradient>
 <filter id="soft" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="16"/></filter>
 <clipPath id="disc"><circle cx="{C}" cy="{C}" r="{R}"/></clipPath>
 </defs>
 <circle cx="{C}" cy="{C}" r="{R}" fill="url(#vinyl)"/>
 {grooves}
 <g clip-path="url(#disc)"><path d="M{C},{C}L{pt(R + 30, 305)}A{R + 30},{R + 30} 0 0 1 {pt(R + 30, 335)}Z" fill="#fff" fill-opacity="0.16" filter="url(#soft)"/><path d="M{C},{C}L{pt(R + 30, 125)}A{R + 30},{R + 30} 0 0 1 {pt(R + 30, 155)}Z" fill="#fff" fill-opacity="0.10" filter="url(#soft)"/></g>
-<circle cx="{C}" cy="{C}" r="{R - 1.5}" fill="none" stroke="#fff" stroke-opacity="0.14" stroke-width="3"/>
+<circle cx="{C}" cy="{C}" r="{R - 1.5}" fill="none" stroke="#fff" stroke-opacity="0.32" stroke-width="4"/>
 <g>{"".join(wedges)}</g>
 <circle cx="{C}" cy="{C}" r="{LABEL}" fill="none" stroke="#0d0d10" stroke-opacity="0.35" stroke-width="3"/>
 <circle cx="{C}" cy="{C}" r="{HOLE}" fill="#0d0d10"/>
 </svg>
 '''
 (ROOT / "assets" / "logo.svg").write_text(svg, encoding="utf-8")
-# variante pour le thème sombre : disque plus clair et liseré plus marqué, pour se détacher d'un fond presque noir
-dark = (svg.replace('stop-color="#26262b"', 'stop-color="#4a4a53"').replace('stop-color="#0d0d10"/></radialGradient>', 'stop-color="#2c2c33"/></radialGradient>')
-        .replace('stroke="#fff" stroke-opacity="0.14" stroke-width="3"', 'stroke="#fff" stroke-opacity="0.32" stroke-width="4"'))
-assert dark != svg
-(ROOT / "assets" / "logo-dark.svg").write_text(dark, encoding="utf-8")
-print("assets/logo.svg, assets/logo-dark.svg", len(svg), "octets")
+print("assets/logo.svg", len(svg), "octets")
