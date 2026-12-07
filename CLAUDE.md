@@ -10,8 +10,12 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
   (page légère, les marqueurs `/*__CSS__*/`, `/*__DBJS__*/`, `/*__APPJS__*/` deviennent `assets/…?v=<empreinte>`),
   `assets/app.css`, `assets/app.js` (copies), `assets/db.js` (`window.MI_DB = {…}`), `404.html` (depuis
   `src/404.html`, chemins absolus) et le catalogue `docs/design-system/catalogue.html` (`scripts/catalogue.py`).
-  `__NSUB__` dans `src/index.html` devient le nombre de sous-genres (meta description). Ouvrir `_site/index.html`.
-  Scripts classiques (pas de `fetch` ni de modules) : la page s'ouvre aussi par double-clic (`file://`).
+  `src/index.html` est le gabarit de toutes les pages : `pages()` dans `build.py` écrit une page par adresse
+  (accueil, `/f/<famille>/`, `/g/<sous-genre>/`, `/a/<artiste>/`, `/classements/`, `/a-propos/` : environ 4 800)
+  avec titre, description et image d'aperçu en anglais (marqueurs `__TITLE__`, `__OGTITLE__`, `__DESC__`, `__URL__`,
+  `__IMAGE__`, `__IMAGEALT__` ; `__BASE__` : chemins relatifs à la racine, absolus ailleurs), plus `sitemap.xml` et
+  `robots.txt`. En local : `python3 -m http.server -d _site` (vraies adresses), ou `_site/index.html` par double-clic
+  (`file://`, routes en `#/…`). Scripts classiques (pas de `fetch` ni de modules).
 - La base intégrée est compacte (`compact()` dans `build.py` : artistes désignés par leur numéro, champs inutilisés
   par la page retirés) ; `unpack()` en tête de `src/app.js` rétablit la structure de `data/db.json`,
   qui reste complet. Un nouveau champ utile à la page doit être gardé par `compact()`.
@@ -45,7 +49,11 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
 
 ## Interface
 
-- JS vanilla, routage par hash : `#/`, `#/f/<famille>`, `#/g/<sous-genre>`, `#/a/<artiste>`, `#/classements`.
+- JS vanilla. Le code raisonne sur des routes `#/`, `#/f/<famille>`, `#/g/<sous-genre>`, `#/a/<artiste>`,
+  `#/classements`, `#/a-propos` (`route()`), et écrit ses liens ainsi. En ligne (`PATHS`), l'adresse visible est un
+  vrai chemin (`/a/<artiste>/`) : `fixLinks()` réécrit les liens, `go()` navigue par l'historique sans recharger, un
+  ancien lien en `#/…` est converti. En `file://`, l'adresse garde le `#`. Toujours naviguer avec `go()`, jamais
+  `location.hash`.
   Filtres dans la query string (`country`, `sex`, `dec`, `sty` = sous-genres, `canon`).
 - Une couleur fixe par famille (`FAM_COLOR` : teinte oklch, ou ton noir/marron/bordeaux/olive/pétrole/ardoise, gamme par colonne de l’accueil) reprise sur ses pages ; mode sombre via `light-dark()`. `--fc` pour le
   texte et les filets, `--fs` pour les aplats sous texte blanc, `--tint` pour les fonds.
@@ -62,7 +70,9 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
   (transparents), `apple-touch-icon.png` à la racine et `assets/icon-maskable-512.png` (fond opaque : iOS affiche sinon une simple
   lettre ; jamais de SVG dans le manifeste, iOS ne le lit pas). Liens et manifeste (`assets/site.webmanifest`) dans
   `src/index.html` et `src/404.html`.
-- Partage : balises Open Graph dans `src/index.html` ; image `src/static/assets/og.png` (1200 x 630) générée par `scripts/og.py` (après `build.py`)
+- Partage : balises Open Graph du gabarit `src/index.html`, remplies par page ; images (1200 x 630) générées par
+  `scripts/og.py` (après `build.py`) : `src/static/assets/og.png` (générale) et `og/<famille>.png` (une par famille,
+  utilisée par ses sous-genres et ses artistes)
   (à relancer après un changement du logo, des polices ou des chiffres clés). Titre d'onglet par page dans `render()`.
 - Page « À propos » (`#/a-propos`, `aboutPage()`) : sources, adresses des classements (`CHART_URL` dans `build.py`,
   une entrée par classement de `CHART_LISTS`), licences, date des données. Licences du dépôt : `LICENSE` (MIT, code)

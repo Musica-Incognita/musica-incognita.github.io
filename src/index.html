@@ -3,30 +3,32 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Musica Incognita</title>
-<meta name="description" content="Discover music styles: for __NSUB__ subgenres, the essential artists and the album to start with, plus related artists and neighbouring scenes. In English and French.">
-<link rel="canonical" href="https://musica-incognita.github.io/">
+<!-- Gabarit de toutes les pages : build.py remplace les marqueurs (titre, description, adresse, image d'aperçu
+     propres à chaque page, en anglais) et le préfixe des chemins (vide à la racine, « / » dans les sous-dossiers /a/<id>/…). -->
+<title>__TITLE__</title>
+<meta name="description" content="__DESC__">
+<link rel="canonical" href="__URL__">
 <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#121214" media="(prefers-color-scheme: dark)">
-<link rel="manifest" href="assets/site.webmanifest">
-<!-- aperçu des liens partagés (Open Graph, X/Twitter) ; image générée par scripts/og.py -->
+<link rel="manifest" href="__BASE__assets/site.webmanifest">
+<!-- aperçu des liens partagés (Open Graph, X/Twitter) ; images générées par scripts/og.py -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Musica Incognita">
-<meta property="og:title" content="Musica Incognita — Listen to what you don’t know yet">
-<meta property="og:description" content="Discover music styles: for __NSUB__ subgenres, the essential artists and the album to start with, plus related artists and neighbouring scenes. In English and French.">
-<meta property="og:url" content="https://musica-incognita.github.io/">
-<meta property="og:image" content="https://musica-incognita.github.io/assets/og.png">
+<meta property="og:title" content="__OGTITLE__">
+<meta property="og:description" content="__DESC__">
+<meta property="og:url" content="__URL__">
+<meta property="og:image" content="__IMAGE__">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Musica Incognita: a vinyl record with a colour-wheel label, and the site’s title">
+<meta property="og:image:alt" content="__IMAGEALT__">
 <meta property="og:locale" content="en_US">
 <meta property="og:locale:alternate" content="fr_FR">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="assets/logo.svg" type="image/svg+xml"><link rel="icon" href="assets/logo-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-<link rel="preload" href="assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="__BASE__assets/logo.svg" type="image/svg+xml"><link rel="icon" href="__BASE__assets/logo-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="preload" href="__BASE__assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="__BASE__assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
 <!-- Drapeaux : Twemoji (https://github.com/twitter/twemoji), © Twitter, Inc. et contributeurs, licence CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/). -->
-<link rel="stylesheet" href="/*__CSS__*/">
+<link rel="stylesheet" href="__BASE__/*__CSS__*/">
 <script>try { const t = localStorage.getItem('mi-theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}</script>
 </head>
 <body>
@@ -61,7 +63,7 @@
 </aside>
 <main id="main"></main>
 </div>
-<script src="/*__DBJS__*/"></script>
-<script src="/*__APPJS__*/"></script>
+<script src="__BASE__/*__DBJS__*/"></script>
+<script src="__BASE__/*__APPJS__*/"></script>
 </body>
 </html>

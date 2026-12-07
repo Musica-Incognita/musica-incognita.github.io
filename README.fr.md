@@ -17,7 +17,10 @@ Environ 4 300 artistes, 457 sous-genres répartis en 21 familles, 184 pays.
 
 ## Utilisation
 
-Ouvrir https://musica-incognita.github.io/, ou `_site/index.html` après `python3 scripts/build.py`. Aucun serveur n'est nécessaire : les données sont intégrées dans la page.
+Ouvrir https://musica-incognita.github.io/. Chaque artiste, sous-genre et famille a sa propre adresse
+(`/a/the-beatles/`, `/g/jungle/`, `/f/rock/`) et son propre aperçu quand on partage le lien. En local, après
+`python3 scripts/build.py` : `python3 -m http.server -d _site`, ou ouvrir `_site/index.html` directement (les adresses
+sont alors en `#/…`). Les données sont intégrées dans la page.
 Les polices (Archivo, Inter) sont hébergées avec le site (`src/static/assets/fonts/`) : aucune requête vers un service tiers, et la page fonctionne aussi hors ligne.
 
 - **Filtres** : pays, composition (♀ féminin, ♀♂ mixte, ♂ masculin, ⚲ non binaire), album classé ★, décennie de
@@ -32,7 +35,7 @@ Les polices (Archivo, Inter) sont hébergées avec le site (`src/static/assets/f
   MusicBrainz) : 1 album pour 3 albums studio ou moins, 2 de 4 à 6, 3 au-delà ou si la discographie est inconnue.
   Un artiste qui a au moins 2 albums classés les affiche (jusqu'à 5, `MAX_ALBUMS`) ; avec 3 albums classés ou plus,
   il ne garde que ceux-là. Les albums classés passent en premier. Suivent les artistes proches (lien éditorial ou auditeurs communs) et ceux de la même scène.
-- **Classement agrégé** (`#/classements`) : voir plus bas.
+- **Classement agrégé** (`/classements/`) : voir plus bas.
 - **Langue** : anglais ou français (boutons EN / FR en haut). Au premier passage, la langue suit le navigateur
   (français s'il le préfère, anglais sinon) ; le choix est ensuite mémorisé. `?lang=fr` ou `?lang=en` dans l'URL force une langue.
   Noms d'artistes et titres d'albums ne sont pas traduits.
@@ -47,6 +50,8 @@ le dossier `_site/` sur GitHub Pages. Le site construit n'est pas versionné.
 
 ```
 _site/index.html, 404.html      pages (depuis src/index.html et src/404.html)
+_site/a/, g/, f/, …             une page par adresse (titre, description, image d'aperçu)
+_site/sitemap.xml, robots.txt   pour les moteurs de recherche
 _site/assets/app.css, app.js    copies de src/style.css et src/app.js
 _site/assets/db.js              données (window.MI_DB, base compacte)
 _site/docs/design-system/       catalogue des composants (scripts/catalogue.py)
@@ -54,7 +59,7 @@ _site/…                         copie de src/static/ : polices, logo, icônes,
 ```
 
 Chaque fichier est appelé avec `?v=<empreinte>` : après une mise à jour, les visiteurs ne retéléchargent que ce qui a
-changé. La page fonctionne aussi hors ligne, en ouvrant `_site/index.html` par double-clic.
+changé. La page fonctionne aussi hors ligne, en ouvrant `_site/index.html` par double-clic (adresses en `#/…`).
 
 Les pages téléchargées pour lire les classements (`data/cache/raw/canon/`) sont exclues du dépôt : ce sont des copies
 de sites tiers. `scripts/canon.py` les télécharge de nouveau si besoin.
@@ -75,7 +80,7 @@ de sites tiers. `scripts/canon.py` les télécharge de nouveau si besoin.
 | Catégories Wikipédia, MusicBrainz | Artistes non binaires (code `nb`) |
 
 Seuls l'artiste, le titre, l'année et la position sont repris des classements, avec la source citée sur chaque badge
-et, avec un lien vers chaque liste, sur la page « À propos » du site (`#/a-propos`).
+et, avec un lien vers chaque liste, sur la page « À propos » du site (`/a-propos/`).
 RateYourMusic n'a pas pu être utilisé : le site bloque tout accès automatisé.
 
 ### Classement agrégé
@@ -126,7 +131,7 @@ python3 scripts/build.py       # génère data/db.json et le site dans _site/
 python3 scripts/check.py       # vérifications (tokens, fichiers, rendu comparé au dernier commit)
 python3 scripts/logo.py        # logo (src/static/assets/logo.svg), puis :
 python3 scripts/icons.py       # icônes (favicon, écran d'accueil iPhone, Android)
-python3 scripts/og.py          # image d'aperçu des liens partagés (après build.py)
+python3 scripts/og.py          # images d'aperçu des liens partagés, générale et par famille (après build.py)
 ```
 
 Python 3 seul pour les données et le site ; Chromium et Pillow pour les images et `check.py`. Rapports de contrôle

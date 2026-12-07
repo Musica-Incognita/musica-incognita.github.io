@@ -7,14 +7,20 @@
 1. Contrôles statiques (src/) : tokens du design system inutilisés, variables CSS non déclarées, valeurs écrites en
    dur hors du bloc :root (avec ou sans unité, hors valeurs structurelles admises, voir
    docs/design-system/fondations.md), attributs style, footer immuable.
-2. Fichiers : le site construit contient tout ce que la page et le manifeste appellent.
+2. Fichiers : le site construit contient tout ce que la page et le manifeste appellent ; une page par adresse
+   (artistes, sous-genres, familles…), chacune avec titre, description et image d'aperçu existante.
 3. Comparaison avec un commit de référence (construit dans un git worktree temporaire) : DOM de plusieurs pages
    (scripts et attributs techniques retirés) et captures d'écran (ordinateur, mobile, clair, sombre) comparées pixel
    à pixel. Un écart n'est pas forcément une erreur : il doit correspondre au changement voulu.
+4. Mode en ligne (vraies adresses /a/<id>/, servies par un serveur local) : même rendu qu'en file:// (#/…), liens
+   internes en chemins.
 
 Le site courant est reconstruit au préalable (scripts/build.py). Code de sortie 1 si un contrôle statique ou de
 fichiers échoue ; les écarts de rendu sont seulement affichés."""
 import argparse
+import functools
+import http.server
+import threading
 import re
 import shutil
 import subprocess
@@ -100,10 +106,28 @@ def file_checks(site):
     if man.exists():
         missing += [f"manifeste → {u}" for u in re.findall(r'"src": "([^"]+)"', man.read_text(encoding="utf-8"))
                     if not (man.parent / u).exists()]
-    for f in ("favicon.ico", "apple-touch-icon.png", "assets/og.png", "docs/design-system/catalogue.html"):
+    for f in ("favicon.ico", "apple-touch-icon.png", "assets/og.png", "docs/design-system/catalogue.html", "sitemap.xml", "robots.txt"):
         if not (site / f).exists():
             missing.append(f)
-    return report(f"Fichiers du site ({site.relative_to(ROOT) if site != ROOT else '.'})", [("fichiers manquants", missing)])
+    results = [("fichiers manquants", missing)]
+    db = ROOT / "data" / "db.json"
+    if site != ROOT and db.exists():  # pages par adresse (depuis la réorganisation en _site/)
+        import json
+        d = json.loads(db.read_text(encoding="utf-8"))
+        want = {""} | {f"f/{x['id']}" for x in d["families"]} | {f"g/{x['id']}" for x in d["subgenres"]} \
+            | {f"a/{x['id']}" for x in d["artists"]} | {"classements", "a-propos"}
+        bad = [f"/{w}/ absente" for w in sorted(want) if not (site / w / "index.html").exists()]
+        for w in sorted(want):
+            f = site / w / "index.html"
+            if not f.exists():
+                continue
+            h = f.read_text(encoding="utf-8").split("<body", 1)[0]
+            img = re.search(r'property="og:image" content="https://[^/]+/([^"]+)"', h)
+            if not re.search(r"<title>[^<]+ — Musica Incognita</title>|<title>Musica Incognita</title>", h) \
+                    or not re.search(r'name="description" content="[^"]{40,}"', h) or not img or not (site / img.group(1)).exists():
+                bad.append(f"/{w}/ : titre, description ou image d'aperçu manquant")
+        results.append((f"pages par adresse ({len(want)} attendues)", bad))
+    return report(f"Fichiers du site ({site.relative_to(ROOT) if site != ROOT else '.'})", results)
 
 
 def report(title, results):
@@ -164,6 +188,46 @@ def compare(ref):
             subprocess.run(["git", "worktree", "remove", "--force", str(wt)], cwd=ROOT)
 
 
+def to_path(route):
+    """?lang=fr#/a/x -> /a/x/?lang=fr (adresse en ligne)."""
+    q, _, h = route.partition("#")
+    p = h.strip("/")
+    return "/" + (p + "/" if p else "") + q
+
+
+def path_mode(site):
+    """Le site servi en http (vraies adresses) doit s'afficher comme en file:// (routes #/…)."""
+    from PIL import Image, ImageChops
+    handler = functools.partial(type("Q", (http.server.SimpleHTTPRequestHandler,), {"log_message": lambda *a: None}), directory=str(site))
+    srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), handler)
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    base = f"http://127.0.0.1:{srv.server_address[1]}"
+    norm = lambda h: re.sub(r'href="/((?:[afg]|classements|a-propos)[^"]*?)/?"', lambda m: f'href="#/{m.group(1)}"', h).replace('href="/"', 'href="#/"')
+    try:
+        print("== Mode en ligne (vraies adresses) comparé au mode file://")
+        same = 0
+        for r in DOM_ROUTES:
+            out = subprocess.run(CHROME + ["--virtual-time-budget=5000", "--dump-dom", base + to_path(r)], capture_output=True, text=True)
+            online = strip_dom(out.stdout)
+            if '"#/' in online.replace('href="#/"', ""):
+                print(f"  liens #/… restants : {to_path(r)}")
+            if norm(online) == dom(site, r):
+                same += 1
+            else:
+                print(f"  différent : {to_path(r)}")
+        print(f"  DOM identiques : {same} / {len(DOM_ROUTES)}")
+        with tempfile.TemporaryDirectory() as tmp:
+            for size, flags, r in SHOTS[:2] + SHOTS[-2:]:
+                a, b = Path(tmp) / "a.png", Path(tmp) / "b.png"
+                shot(site, size, flags, r, a)
+                subprocess.run(CHROME + ["--virtual-time-budget=6000", f"--window-size={size}", *flags.split(),
+                                         f"--screenshot={b}", base + to_path(r)], capture_output=True)
+                bb = ImageChops.difference(Image.open(a).convert("RGB"), Image.open(b).convert("RGB")).getbbox()
+                print(f"  {size:9} {flags or 'clair':17} {to_path(r):34} {'identique' if not bb else f'zone différente {bb}'}")
+    finally:
+        srv.shutdown()
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--ref", default="HEAD", help="commit de référence pour la comparaison (HEAD par défaut)")
@@ -176,6 +240,8 @@ def main():
         if not shutil.which("chromium"):
             sys.exit("chromium introuvable : comparaison impossible (utiliser --static)")
         compare(args.ref)
+        if site_dir(ROOT) != ROOT:
+            path_mode(site_dir(ROOT))
     sys.exit(0 if ok else 1)
 
 

@@ -1,8 +1,13 @@
-"""Image d'aperçu des liens partagés (Open Graph, 1200 x 630) : src/static/assets/og.png.
+"""Images d'aperçu des liens partagés (Open Graph, 1200 x 630), dans src/static/assets/ :
+- og.png : image générale (accueil, classement, à propos) ;
+- og/<famille>.png : une par famille, à sa couleur (pages de la famille, de ses sous-genres et de ses artistes).
 
-Page temporaire mise en forme avec _site/assets/app.css (polices et tokens du site), rendue par Chromium headless.
-Relancer après un changement du logo, des polices ou des chiffres clés : python3 scripts/build.py && python3 scripts/og.py"""
+Pages temporaires mises en forme avec _site/assets/app.css (polices et tokens du site) et la feuille des couleurs de
+famille que calcule src/app.js (lue dans la page rendue), puis rendues par Chromium headless. Relancer après un
+changement du logo, des polices, des couleurs ou des chiffres clés : python3 scripts/build.py && python3 scripts/og.py,
+puis build.py de nouveau pour les copier dans _site/."""
 import json
+import re
 import subprocess
 from pathlib import Path
 
@@ -21,23 +26,19 @@ html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:var(--bg
 .og p.fr{margin-top:8px;font-size:26px;color:var(--mut)}
 .og .figs{display:flex;gap:36px;margin-top:44px;color:var(--mut);font:var(--fw-medium) 22px var(--txt)}
 .og .figs b{display:block;color:var(--fg);font:var(--fw-black) 40px/var(--lh-none) var(--disp)}
+/* image de famille : fond teinté, nom à la couleur de la famille, filet à l'aplat de la famille */
+.og.fam{background:var(--tint);border-image:none;border-bottom-color:var(--fs)}
+.og.fam .kicker{font:var(--fw-bold) 28px var(--disp);color:var(--fg)}
+.og.fam h1{margin-top:10px;color:var(--fc);font-size:72px}
+.og.fam .subs{margin-top:22px;font:var(--fw-medium) 24px/var(--lh-body) var(--txt);color:var(--mut);
+  display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 """
 
 
-def main():
-    st = json.loads((ROOT / "data" / "db.json").read_text(encoding="utf-8"))["stats"]
-    figs = [(st["subgenres"], "styles"), (st["artists"], "artists"), (st["albums"], "albums"), (st["countries"], "countries")]
-    html = f"""<!DOCTYPE html><html lang="en" data-theme="light"><head><meta charset="utf-8">
-<link rel="stylesheet" href="app.css"><style>{CSS}</style></head><body>
-<div class="og"><img src="logo.svg" alt="">
-<div><h1>Musica Incognita</h1><p>Listen to what you don’t know yet.</p><p class="fr" lang="fr">Écoute ce que tu ne connais pas encore.</p>
-<div class="figs">{''.join(f'<div><b>{n:,}</b>{label}</div>' for n, label in figs)}</div></div></div>
-</body></html>"""
-    site = ROOT / "_site" / "assets"
-    if not (site / "app.css").exists():
-        raise SystemExit("lancer d'abord python3 scripts/build.py (le rendu utilise _site/assets/app.css)")
-    out = ROOT / "src" / "static" / "assets" / "og.png"
-    tmp = site / "_og.html"
+def shoot(html, out):
+    """Rend une page (dans _site/assets/, pour les chemins de app.css et logo.svg) en PNG opaque optimisé."""
+    from PIL import Image
+    tmp = ROOT / "_site" / "assets" / "_og.html"
     tmp.write_text(html, encoding="utf-8")
     try:
         subprocess.run(["chromium", "--headless=new", "--disable-gpu", "--no-sandbox", "--hide-scrollbars",
@@ -45,9 +46,49 @@ def main():
                         tmp.as_uri()], check=True, capture_output=True)
     finally:
         tmp.unlink()
-    from PIL import Image
     Image.open(out).convert("RGB").save(out, optimize=True)  # pas de transparence : fichier plus léger
-    print("src/static/assets/og.png", W, "x", H, "(relancer build.py pour le copier dans _site/)")
+
+
+def page(body, extra_css=""):
+    return f"""<!DOCTYPE html><html lang="en" data-theme="light"><head><meta charset="utf-8">
+<link rel="stylesheet" href="app.css"><style>{CSS}{extra_css}</style></head><body>
+{body}
+</body></html>"""
+
+
+def fam_colors():
+    """Feuille <style id="fam-colors"> générée par src/app.js, lue dans la page d'accueil rendue."""
+    dom = subprocess.run(["chromium", "--headless=new", "--disable-gpu", "--no-sandbox", "--virtual-time-budget=4000",
+                          "--dump-dom", (ROOT / "_site" / "index.html").as_uri()], capture_output=True, text=True).stdout
+    m = re.search(r'<style id="fam-colors">(.*?)</style>', dom, re.S)
+    if not m:
+        raise SystemExit("couleurs de famille introuvables dans la page rendue")
+    return m.group(1)
+
+
+def main():
+    site = ROOT / "_site" / "assets"
+    if not (site / "app.css").exists():
+        raise SystemExit("lancer d'abord python3 scripts/build.py (le rendu utilise _site/assets/app.css)")
+    out = ROOT / "src" / "static" / "assets"
+    db = json.loads((ROOT / "data" / "db.json").read_text(encoding="utf-8"))
+    st = db["stats"]
+    figs = [(st["subgenres"], "styles"), (st["artists"], "artists"), (st["albums"], "albums"), (st["countries"], "countries")]
+    shoot(page(f"""<div class="og"><img src="logo.svg" alt="">
+<div><h1>Musica Incognita</h1><p>Listen to what you don’t know yet.</p><p class="fr" lang="fr">Écoute ce que tu ne connais pas encore.</p>
+<div class="figs">{''.join(f'<div><b>{n:,}</b>{label}</div>' for n, label in figs)}</div></div></div>"""), out / "og.png")
+    print("src/static/assets/og.png")
+    colors, en = fam_colors(), db["en"]
+    S = {s["id"]: s for s in db["subgenres"]}
+    (out / "og").mkdir(exist_ok=True)
+    for f in db["families"]:
+        name = en["families"].get(f["id"], f["name"])
+        subs = " · ".join(en["subgenres"].get(i, [S[i]["name"]])[0] for i in f["subs"])
+        n_art = len({x for i in f["subs"] for x in S[i]["artists"]})
+        shoot(page(f"""<div class="og fam" data-fam="{f['id']}"><img src="logo.svg" alt="">
+<div><div class="kicker">Musica Incognita</div><h1>{name}</h1>
+<p>{len(f['subs'])} styles · {n_art:,} artists</p><p class="subs">{subs}</p></div></div>""", colors), out / "og" / f"{f['id']}.png")
+    print(f"src/static/assets/og/ : {len(db['families'])} images de famille (relancer build.py pour les copier dans _site/)")
 
 
 if __name__ == "__main__":

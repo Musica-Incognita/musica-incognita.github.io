@@ -1,6 +1,8 @@
 # Gabarits de pages
 
-Le site est une seule page ; le contenu de `<main>` change selon l'adresse (`#/…`). Chaque page se termine par le pied
+Chaque adresse a sa page HTML (`/a/<artiste>/`…, générée depuis le même gabarit, avec son titre et son aperçu de
+lien), mais l'interface est une seule application : le contenu de `<main>` change selon l'adresse, sans recharger.
+Les titres ci-dessous donnent la route interne (`#/…`, adresse visible en `file://`) ; en ligne : `/f/rock/`, etc. Chaque page se termine par le pied
 de page. Si des filtres sont actifs, le bandeau « Filtres actifs » s'affiche en tête de toutes les pages.
 
 La couleur de la page (`--fc`, `--fs`, `--tint`) est celle de la famille concernée : la famille elle-même, celle du

@@ -101,6 +101,27 @@ const countryF = c => (flag(c) ? flagOf(c) + '\u00a0' : '') + esc(country(c));
 const firstYear = a => Math.min(...a.albums.map(x => x.y || 9999).concat([a.begin || 9999]));
 DB.artists.forEach((a, i) => { a.order = i; a.fam = [...new Set(a.subs.map(s => S[s].family))]; });
 
+// ---------- adresses ----------
+// Le code raisonne sur des routes « #/a/<id> ». En ligne, l'adresse visible est un vrai chemin (/a/<id>/, une page
+// HTML générée par build.py pour l'aperçu des liens partagés) et la navigation interne passe par l'historique, sans
+// rechargement. En local (file://), l'adresse garde le # : _site/index.html s'ouvre par double-clic.
+const PATHS = location.protocol !== 'file:';
+const toPath = r => { const p = r.replace(/^#/, '') || '/'; return p === '/' ? '/' : p.replace(/\/?$/, '/'); };  // #/a/x -> /a/x/
+const toRoute = p => '#' + (p.replace(/index\.html$/, '').replace(/\/+$/, '') || '/');                             // /a/x/ -> #/a/x
+const route = () => PATHS ? toRoute(location.pathname) : (location.hash || '#/');
+// ouvre une route (#/a/x ou /a/x/) ; replace : remplace l'entrée d'historique au lieu d'en ajouter une
+function go(r, replace) {
+  r = r.startsWith('#') ? r : toRoute(r);
+  if (!PATHS) { if (location.hash === r) render(); else location.hash = r; return; }  // hashchange fait le reste
+  const u = toPath(r) + location.search;
+  if (replace) history.replaceState(null, '', u); else if (location.pathname + location.search !== u) history.pushState(null, '', u);
+  document.body.classList.remove('nav'); render(); if (!replace) window.scrollTo(0, 0);
+}
+// liens internes écrits #/… dans le code : vrais chemins en ligne (copier le lien, nouvel onglet, robots)
+const fixLinks = root => { if (PATHS) root.querySelectorAll('a[href^="#/"]').forEach(a => a.setAttribute('href', toPath(a.getAttribute('href')))); };
+// ancien lien en #/… ouvert en ligne : remplacé par le chemin correspondant
+if (PATHS && location.hash.startsWith('#/')) history.replaceState(null, '', toPath(location.hash) + location.search);
+
 // ---------- filtres ----------
 // pays et décennies : sélection multiple, combinée en OU à l'intérieur du filtre
 const st = { country: [], sex: [], dec: [], sty: [], canon: '' };
@@ -130,8 +151,8 @@ const styTxt = () => { const fams = DB.families.filter(f => f.subs.every(x => st
   const rest = st.sty.filter(x => !fams.some(f => f.subs.includes(x)));
   return fams.map(f => f.name).concat(rest.map(x => S[x].name)).join(T(' ou ', ' or ')); };
 function tree() {
-  const cur = location.hash.match(/^#\/g\/(.+)/)?.[1];
-  const curFam = cur ? S[cur]?.family : (location.hash.match(/^#\/f\/(.+)/)?.[1]);
+  const cur = route().match(/^#\/g\/(.+)/)?.[1];
+  const curFam = cur ? S[cur]?.family : (route().match(/^#\/f\/(.+)/)?.[1]);
   const open = new Set([...document.querySelectorAll('#tree details[open]')].map(d => d.dataset.f));
   const ok = DB.artists.filter(a => pass(a, 'sty'));
   $('#tree').innerHTML = DB.families.map(f => {
@@ -418,9 +439,9 @@ function artistPage(id) {
 // anciennes adresses de familles renommées
 const FAM_ALIAS = { 'bass-music-uk': 'bass-music' };
 function render() {
-  const old = location.hash.match(/^#\/f\/(.+)/)?.[1];
-  if (FAM_ALIAS[old]) { location.hash = '#/f/' + FAM_ALIAS[old]; return; }
-  const h = location.hash || '#/';
+  const old = route().match(/^#\/f\/(.+)/)?.[1];
+  if (FAM_ALIAS[old]) { go('#/f/' + FAM_ALIAS[old], true); return; }
+  const h = route();
   let m, html;
   if ((m = h.match(/^#\/a\/(.+)/))) html = artistPage(decodeURIComponent(m[1]));
   else if ((m = h.match(/^#\/g\/(.+)/))) html = subPage(decodeURIComponent(m[1]));
@@ -457,7 +478,7 @@ function render() {
     if (li.length ? new Set(li.map(l => l.offsetTop)).size <= 2 : c.scrollHeight <= c.clientHeight + 2) { c.classList.add('fits'); return; }
     const b = document.createElement('button'); b.className = 'all'; b.textContent = T('Afficher tout', 'Show all');
     b.onclick = () => { const o = c.classList.toggle('open'); b.textContent = o ? T('Réduire', 'Show less') : T('Afficher tout', 'Show all'); }; c.after(b); });
-  fillSelects(); tree(); saveUrl();
+  fillSelects(); tree(); saveUrl(); fixLinks(document);
   $('#rank').classList.toggle('on', h.startsWith('#/classements'));
   // libellés des colonnes, affichés devant chaque cellule quand les tableaux passent en fiches (mobile)
   document.querySelectorAll('#main table.wt').forEach(t => { const hd = [...t.rows[0].cells].map(c => c.textContent);
@@ -475,13 +496,22 @@ function onFilter() {
 ['#fCanon'].forEach(s => $(s).addEventListener('change', onFilter));
 document.querySelectorAll('#fSex input').forEach(i => i.addEventListener('change', onFilter));
 $('#brand').onclick = e => { e.preventDefault(); st.country = []; st.dec = []; st.sex = []; st.sty = []; st.canon = '';
-  if (location.hash && location.hash !== '#/') location.hash = '#/'; else render(); };
+  if (route() !== '#/') go('#/'); else render(); };
 $('#reset').onclick = () => { st.country = []; st.dec = []; st.sex = []; st.sty = []; st.canon = ''; render(); };
 // au hasard : filtres réinitialisés, puis un artiste tiré dans toute la base
 $('#rnd').onclick = () => { st.country = []; st.dec = []; st.sex = []; st.sty = []; st.canon = '';
   const l = DB.artists, h = '#/a/' + l[Math.floor(Math.random() * l.length)].id;
-  if (location.hash === h) render(); else location.hash = h; };
-window.addEventListener('hashchange', () => { document.body.classList.remove('nav'); render(); window.scrollTo(0, 0); });
+  go(h); };
+window.addEventListener('hashchange', () => { if (PATHS) { if (location.hash.startsWith('#/')) go(location.hash, true); return; }
+  document.body.classList.remove('nav'); render(); window.scrollTo(0, 0); });
+if (PATHS) window.addEventListener('popstate', () => { document.body.classList.remove('nav'); render(); });
+// en ligne : un clic sur un lien interne change de page sans recharger (clic du milieu, Ctrl, Cmd : comportement normal)
+document.addEventListener('click', e => {
+  if (!PATHS || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  const a = e.target.closest('a[href^="/"]'); if (!a || a.target || a.hasAttribute('download')) return;
+  const p = a.getAttribute('href').split('?')[0];
+  if (/^\/(assets|docs)\//.test(p) || /\.[a-z0-9]+$/i.test(p)) return;
+  e.preventDefault(); go(p); });
 $('#menu').onclick = () => document.body.classList.add('nav');
 // ordinateur : colonne des filtres repliable (menu burger), état mémorisé
 function sideState(off) { document.body.classList.toggle('side-off', off); const b = $('#burger'); b.setAttribute('aria-expanded', !off);
@@ -524,12 +554,12 @@ $('#q').addEventListener('input', e => {
     .sort((a, b) => (a.i === 0 ? 0 : 1) - (b.i === 0 ? 0 : 1) || (a.x.w || 0) - (b.x.w || 0) || a.x.k.length - b.x.k.length).slice(0, 12);
   sel = 0;
   $('#sugg').innerHTML = r.map((o, i) => `<a href="${o.x.h}" class="${i ? '' : 'on'}">${o.x.l}</a>`).join('') || `<a class="meta">${T('Aucun résultat', 'No results')}</a>`;
-  $('#sugg').classList.add('open');
+  fixLinks($('#sugg')); $('#sugg').classList.add('open');
 });
 $('#q').addEventListener('keydown', e => {
   const items = [...$('#sugg').querySelectorAll('a[href]')];
   if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); sel = (sel + (e.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length; items.forEach((x, i) => x.classList.toggle('on', i === sel)); }
-  if (e.key === 'Enter' && items[sel]) { location.hash = items[sel].getAttribute('href'); close(); }
+  if (e.key === 'Enter' && items[sel]) { go(items[sel].getAttribute('href')); close(); }
   if (e.key === 'Escape') close();
 });
 function close() { $('#sugg').classList.remove('open'); $('#q').value = ''; $('#q').blur(); }

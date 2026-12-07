@@ -3,7 +3,7 @@
 
 Usage : python3 scripts/build.py [--check]
 """
-import datetime, hashlib, shutil, subprocess
+import datetime, hashlib, html, shutil, subprocess
 import json, re, sys, unicodedata
 from pathlib import Path
 from collections import defaultdict
@@ -14,6 +14,7 @@ CACHE = ROOT / "data" / "cache"
 OVERRIDES = ROOT / "data" / "overrides.json"
 REPORTS = ROOT / "data" / "reports"  # rapports de contrôle (versionnés, non publiés)
 SITE = ROOT / "_site"  # site construit, hors git
+SITE_URL = "https://musica-incognita.github.io"
 
 COUNTRIES = {
  "MN":"Mongolie","MD":"Moldavie","US":"États-Unis","GB":"Royaume-Uni","FR":"France","DE":"Allemagne","JP":"Japon","CA":"Canada","BR":"Brésil",
@@ -536,13 +537,69 @@ def aggregate_charts(artists):
             "albums": out}
 
 
-def write_site(payload):
+def clip(text, n=200):
+    """Texte coupé à n caractères au plus, sur une fin de mot."""
+    return text if len(text) <= n else text[:n - 1].rsplit(" ", 1)[0].rstrip(",;:·—") + "…"
+
+
+def pages(db):
+    """Une page HTML par adresse du site, pour l'aperçu des liens partagés et les moteurs de recherche : route (#/…),
+    titre, titre d'aperçu, description et image (une par famille, sinon l'image générale), en anglais."""
+    en, F = db["en"], {f["id"]: f for f in db["families"]}
+    S, A = {s["id"]: s for s in db["subgenres"]}, {a["id"]: a for a in db["artists"]}
+    fam = lambda i: en["families"].get(i, F[i]["name"])
+    sub = lambda i: en["subgenres"].get(i, [S[i]["name"]])[0]
+    sub_desc = lambda i: (en["subgenres"].get(i) or [None, S[i].get("desc", "")])[1] or ""
+    country = lambda c: en["countries"].get(c, db["countries"].get(c, c))
+    names = lambda ids, n=3: ", ".join(A[x]["name"] for x in ids[:n] if x in A)
+    st = db["stats"]
+    def image(f=None):
+        if f and (ROOT / "src" / "static" / "assets" / "og" / f"{f}.png").exists():
+            return f"{SITE_URL}/assets/og/{f}.png", f"Musica Incognita — {fam(f)}"
+        return f"{SITE_URL}/assets/og.png", "Musica Incognita: a vinyl record with a colour-wheel label, and the site’s title"
+    out = [dict(route="#/", title="Musica Incognita", og="Musica Incognita — Listen to what you don’t know yet",
+                desc=f"Discover music styles: for {st['subgenres']} subgenres, the essential artists and the album to start "
+                     "with, plus related artists and neighbouring scenes. In English and French.", img=image())]
+    for f in db["families"]:
+        arts = {x for i in f["subs"] for x in S[i]["artists"]}
+        out.append(dict(route=f"#/f/{f['id']}", title=fam(f["id"]),
+                        desc=clip(f"{fam(f['id'])}: {len(f['subs'])} styles and {len(arts)} artists. "
+                                  + ", ".join(sub(i) for i in f["subs"]) + "."), img=image(f["id"])))
+    for i, s in S.items():
+        era = f" · {s['era']}" if s.get("era") else ""
+        d = sub_desc(i).rstrip(".")
+        out.append(dict(route=f"#/g/{i}", title=sub(i), img=image(s["family"]),
+                        desc=clip(f"{sub(i)} · {fam(s['family'])}{era}. {d + '. ' if d else ''}"
+                                  f"{len(s['artists'])} artists: {names(s['artists'], 4)}…", 220)))
+    for a in db["artists"]:
+        where = " · ".join(filter(None, [", ".join(sub(x) for x in a["subs"][:2]), fam(S[a["subs"][0]]["family"]),
+                                         country(a["country"]) if a.get("country") else ""]))
+        albums = ", ".join(f"{x['t']} ({x['y']})" if x.get("y") else x["t"] for x in a["albums"][:3])
+        rel = names([x if isinstance(x, str) else x[0] for x in a.get("sim", [])])
+        out.append(dict(route=f"#/a/{a['id']}", title=a["name"], img=image(S[a["subs"][0]]["family"]),
+                        desc=clip(f"{where}. Start with: {albums}." + (f" Related: {rel}." if rel else ""), 220)))
+    out.append(dict(route="#/classements", title="Album ranking", img=image(),
+                    desc=f"The albums cited in at least two of {len(db['charts']['lists'])} published album rankings "
+                         "(Rolling Stone, Pitchfork, NME, Paste, Apple Music, Metal Hammer, best-selling albums), in one ranking."))
+    out.append(dict(route="#/a-propos", title="About", img=image(),
+                    desc=f"Sources, licenses and data updates of Musica Incognita, a personal selection of "
+                         f"{st['subgenres']} subgenres and {st['artists']:,} artists."))
+    for p in out:
+        if p["route"] != "#/":
+            p.setdefault("og", f"{p['title']} — Musica Incognita")
+            p["title"] = f"{p['title']} — Musica Incognita"
+    return out
+
+
+def write_site(payload, db):
     """Site complet dans _site/, vidé puis reconstruit à chaque fois :
-    - src/static/ copié tel quel (polices, logo, icônes, manifeste, image d'aperçu, favicon) ;
-    - index.html (page légère) et 404.html à la racine ; assets/app.css, assets/app.js (copies de src/) et
-      assets/db.js (base compacte, window.MI_DB). Chaque fichier est appelé avec ?v=<empreinte> pour que le navigateur
-      et GitHub Pages servent tout de suite la nouvelle version. Scripts classiques : la page marche aussi en file:// ;
-    - docs/design-system/ : catalogue des composants (scripts/catalogue.py) et sa feuille de style."""
+    - src/static/ copié tel quel (polices, logo, icônes, manifeste, images d'aperçu, favicon) ;
+    - assets/app.css, assets/app.js (copies de src/) et assets/db.js (base compacte, window.MI_DB), appelés avec
+      ?v=<empreinte> pour que le navigateur et GitHub Pages servent tout de suite la nouvelle version ;
+    - une page par adresse (pages()) : index.html à la racine (chemins relatifs : s'ouvre aussi en file://) et
+      <route>/index.html (/a/the-beatles/index.html…, chemins absolus), toutes tirées du gabarit src/index.html ;
+      sitemap.xml et robots.txt ;
+    - 404.html (depuis src/404.html) et le catalogue du design system (docs/design-system/)."""
     src = ROOT / "src"
     if SITE.exists():
         shutil.rmtree(SITE)
@@ -557,12 +614,26 @@ def write_site(payload):
     for name, text in files.items():
         (out / name).write_text(text, encoding="utf-8")
         ver[name] = hashlib.sha1(text.encode("utf-8")).hexdigest()[:8]
-    page = (src / "index.html").read_text(encoding="utf-8")
+    tpl = (src / "index.html").read_text(encoding="utf-8")
     for mark, name in (("/*__CSS__*/", "app.css"), ("/*__APPJS__*/", "app.js"), ("/*__DBJS__*/", "db.js")):
-        assert page.count(mark) == 1, mark
-        page = page.replace(mark, f"assets/{name}?v={ver[name]}")
-    page = page.replace("__NSUB__", str(payload["stats"]["subgenres"]))  # description (balises meta)
-    (SITE / "index.html").write_text(page, encoding="utf-8")
+        assert tpl.count(mark) == 1, mark
+        tpl = tpl.replace(mark, f"assets/{name}?v={ver[name]}")
+    urls = []
+    for p in pages(db):
+        path = p["route"][1:].strip("/")  # "" pour l'accueil, "a/the-beatles"…
+        url = f"{SITE_URL}/{path + '/' if path else ''}"
+        page = tpl.replace("__BASE__", "/" if path else "")
+        for mark, val in (("__TITLE__", p["title"]), ("__OGTITLE__", p["og"]), ("__DESC__", p["desc"]),
+                          ("__URL__", url), ("__IMAGE__", p["img"][0]), ("__IMAGEALT__", p["img"][1])):
+            page = page.replace(mark, html.escape(val, quote=True))
+        assert not re.search(r"__(TITLE|OGTITLE|DESC|URL|IMAGE|IMAGEALT|BASE)__", page), p["route"]
+        dest = SITE / path / "index.html"
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_text(page, encoding="utf-8")
+        urls.append(url)
+    (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                                      + "".join(f"<url><loc>{u}</loc></url>\n" for u in urls) + "</urlset>\n", encoding="utf-8")
+    (SITE / "robots.txt").write_text(f"User-agent: *\nAllow: /\nSitemap: {SITE_URL}/sitemap.xml\n", encoding="utf-8")
     # page 404 de GitHub Pages : servie à n'importe quelle profondeur, d'où les chemins absolus
     p404 = (src / "404.html").read_text(encoding="utf-8")
     assert p404.count("/*__CSS__*/") == 1
@@ -574,6 +645,7 @@ def write_site(payload):
     ds.mkdir(parents=True)
     shutil.copy(ROOT / "docs" / "design-system" / "catalogue.css", ds)
     catalogue.write(ds / "catalogue.html")
+    return len(urls)
 
 
 def compact(db):
@@ -730,14 +802,14 @@ def main():
         },
     }
     (ROOT / "data" / "db.json").write_text(json.dumps(db, ensure_ascii=False, indent=0), encoding="utf-8")
-    write_site(compact(db))
+    n_pages = write_site(compact(db), db)
     (REPORTS / "build-warnings.txt").write_text("\n".join(warnings) + "\n", encoding="utf-8")
     st = db["stats"]
     print(f"{st['artists']} artistes, {st['albums']} albums, {st['subgenres']} sous-genres, "
           f"{st['families']} familles, {st['countries']} pays, {st['women']} artistes femmes ou groupes avec au moins une femme")
     print(f"MusicBrainz: {st['mb']} artistes identifiés, {st['verifiedAlbums']} albums vérifiés")
     print(f"{len(warnings)} avertissements -> data/reports/build-warnings.txt")
-    print("site -> _site/ (ouvrir _site/index.html)")
+    print(f"site -> _site/ ({n_pages} pages ; en local : python3 -m http.server -d _site, ou _site/index.html en file://)")
 
 
 if __name__ == "__main__":

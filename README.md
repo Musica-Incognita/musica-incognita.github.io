@@ -17,8 +17,10 @@ About 4,300 artists, 457 subgenres in 21 families, 184 countries. The interface 
 
 ## Using the site
 
-Open https://musica-incognita.github.io/, or `_site/index.html` after `python3 scripts/build.py`: no server is
-needed, since the data is embedded in the page. The fonts are served with the site (`src/static/assets/fonts/`), so the site makes no requests to third
+Open https://musica-incognita.github.io/. Every artist, subgenre and family has its own address
+(`/a/the-beatles/`, `/g/jungle/`, `/f/rock/`) with its own link preview. Locally, after `python3 scripts/build.py`:
+`python3 -m http.server -d _site`, or open `_site/index.html` directly (addresses then use `#/…`). The data is
+embedded in the page. The fonts are served with the site (`src/static/assets/fonts/`), so the site makes no requests to third
 parties and also works offline.
 
 - **Filters**: country, line-up (♀ female, ♀♂ mixed, ♂ male, ⚲ non-binary), ranked album ★, album decade, styles
@@ -35,8 +37,8 @@ parties and also works offline.
   An artist with at least 2 ranked albums shows them (up to 5, `MAX_ALBUMS`); with 3 or more ranked albums, only those
   are kept. Ranked albums come first. Then come related artists (editorial link or shared listeners) and artists from
   the same scene.
-- **Aggregate ranking** (`#/classements`): see below.
-- **About** (`#/a-propos`): sources, links to every ranking, licenses and the date of the data.
+- **Aggregate ranking** (`/classements/`): see below.
+- **About** (`/a-propos/`): sources, links to every ranking, licenses and the date of the data.
 - **Language**: English or French (EN / FR buttons). On the first visit, the language follows the browser (French if
   preferred, English otherwise). The choice is then remembered. `?lang=fr` or `?lang=en` in the URL forces a language.
   Artist names and album titles are not translated.
@@ -76,7 +78,7 @@ python3 scripts/canon.py       # rankings (downloads the lists, writes data/cach
 python3 scripts/build.py       # writes data/db.json and the whole site into _site/
 python3 scripts/check.py       # checks: tokens, files, rendering compared with the last commit
 python3 scripts/icons.py       # icons (favicon, iPhone home screen, Android) from src/static/assets/logo.svg
-python3 scripts/og.py          # share preview image (after build.py; after a logo, font or key-figure change)
+python3 scripts/og.py          # share preview images, general and per family (after build.py)
 ```
 
 Python 3 only for the data and the site; Chromium and Pillow for the images and `check.py`. On every push to `main`,
