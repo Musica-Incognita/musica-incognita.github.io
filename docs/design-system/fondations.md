@@ -118,6 +118,16 @@ Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 
 Graisses chargées : Archivo 500, 700, 800 ; Inter 400, 500, 600, 700.
 
+**Graisses**
+
+| Token | Valeur | Usages principaux |
+|---|---|---|
+| `--fw-regular` | 400 | Texte courant, croix des sélections, sous-titres de titres de section |
+| `--fw-medium` | 500 | Boutons, champ de recherche, badge de classement, en-têtes de l'infobox |
+| `--fw-semibold` | 600 | Titres de groupe, en-têtes de tableau, bouton actif, noms dans les tableaux, sélecteur de langue |
+| `--fw-bold` | 700 | Titres de section `h3`, titre de l'infobox, titre des cartes |
+| `--fw-black` | 800 | Titre du site, titres de page, cartes de famille, chiffres et positions |
+
 **Échelle des tailles**
 
 | Token | Valeur | Usages principaux |
@@ -220,9 +230,30 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--sugg-h` | 60 vh | 60 vh | Hauteur maximale des suggestions de recherche |
 | `--drawer-w` | (inutilisé) | `min(330px, 86vw)` | Largeur du tiroir des filtres |
 | `--viewport-h` | 100 vh | 100 vh | Hauteur de l'écran (colonne des filtres, mise en page) |
-| `--chev`, `--chev-gap`, `--chev-bw` | 6 px, 5 px, 1,6 px | idem | Chevron de l'arbre des styles : taille, marge, trait |
+| `--chev`, `--chev-gap`, `--chev-bw`, `--chev-rot` | 6 px, 5 px, 1,6 px, 45° | idem | Chevron de l'arbre des styles : taille, marge, trait, angle (fermé : `-45°`, ouvert : `45°`) |
+| `--clip-lines` | 2 | idem | Lignes visibles d'un bloc coupé `.clip` fermé |
 | `--sx-size`, `--sx-shift` | 1 em, −0,14 em | idem | Icône de composition : hauteur et décalage vertical |
 | `--dur` | 0,2 s | 0,2 s | Durée des transitions (chevrons, tiroir) |
+
+## Empilement (z-index)
+
+| Token | Valeur | Élément |
+|---|---|---|
+| `--z-header` | 5 | En-tête collant |
+| `--z-menu` | 10 | Menus flottants (suggestions, listes à choix multiples) |
+| `--z-scrim` | 15 | Voile du tiroir (mobile) |
+| `--z-drawer` | 20 | Tiroir des filtres (mobile) |
+
+## Valeurs admises en dur
+
+Hors du bloc `:root`, seules ces valeurs structurelles restent écrites telles quelles (elles décrivent une géométrie,
+pas un choix de design) : `0` ; `1` (opacité pleine, `flex:1`, découpe de `border-image`) ; `-1` dans un `calc()` qui
+inverse un token ; `100%`, `1fr`, `minmax(0, …)` ; le centrage `top:50%` + `translateY(-50%)` ; `width:1%` (colonne
+ajustée à son contenu) ; `-105%` (tiroir hors écran) ; les numéros de lignes de grille (`grid-area`) ; les quatre
+colonnes de chiffres du bandeau d'accueil ; le seuil `800px` des media queries (une variable CSS n'y est pas
+utilisable) ; la géométrie des icônes SVG (`viewBox`, `stroke-width`). Tout le reste passe par un token. Le contrôle
+automatique cherche aussi les nombres sans unité (graisses, z-index, interlignes, angles).
+
 
 Les transitions sont coupées quand le système demande moins d'animations (`prefers-reduced-motion`).
 

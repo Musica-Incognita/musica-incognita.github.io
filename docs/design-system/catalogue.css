@@ -8,7 +8,7 @@ body.cat{background:var(--bg)}
 .cat code{font-size:var(--t-sm);color:var(--mut)}
 .cat .t-xs{font-size:var(--t-xs)}.cat .t-sm{font-size:var(--t-sm)}.cat .t-ui{font-size:var(--t-ui)}.cat .t-body{font-size:var(--t-body)}
 .cat .t-lead{font-size:var(--t-lead)}.cat .t-md{font-size:var(--t-md)}.cat .t-lg{font-size:var(--t-lg)}
-.cat .t-xl{font:800 var(--t-xl)/var(--lh-tight) var(--disp)}.cat .t-2xl{font:800 var(--t-2xl)/var(--lh-tight) var(--disp)}.cat .t-3xl{font:800 var(--t-3xl)/var(--lh-tight) var(--disp)}
+.cat .t-xl{font:var(--fw-black) var(--t-xl)/var(--lh-tight) var(--disp)}.cat .t-2xl{font:var(--fw-black) var(--t-2xl)/var(--lh-tight) var(--disp)}.cat .t-3xl{font:var(--fw-black) var(--t-3xl)/var(--lh-tight) var(--disp)}
 .cat .sw{width:var(--ctl-h-xl);height:var(--ctl-h-md);border:var(--bw) solid var(--line);border-radius:var(--r-sm)}
 .cat .sw.bg{background:var(--bg)}.cat .sw.page{background:var(--page)}.cat .sw.fg{background:var(--fg)}.cat .sw.mut{background:var(--mut)}
 .cat .sw.line{background:var(--line)}.cat .sw.line-strong{background:var(--line-strong)}.cat .sw.soft{background:var(--soft)}.cat .sw.box{background:var(--box)}

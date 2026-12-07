@@ -48,7 +48,8 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
   texte et les filets, `--fs` pour les aplats sous texte blanc, `--tint` pour les fonds.
 - Design system : décrit dans `docs/design-system/` (fondations, composants, pages, web, mobile, constats,
   captures) : le mettre à jour après un changement de style. Couleurs de famille : attribut `data-fam` (feuille générée). Les tokens sont les variables CSS du bloc `:root` de `src/style.css`. Aucune valeur en dur ni
-  attribut `style` : échelles `--s-*` (pas de 4px), `--t-*`, `--r-sm/md/lg/pill`, `--ctl-h-*`, `--icon-*`, `--check-*`.
+  attribut `style` : échelles `--s-*` (pas de 4px), `--t-*`, `--r-sm/md/lg/pill`, `--ctl-h-*`, `--icon-*`, `--check-*`,
+  graisses `--fw-*`, empilement `--z-*` (valeurs admises en dur : `docs/design-system/fondations.md`).
   Réutiliser les composants (`.btn`, `.pill`, `.field`, `.card`, `.icon`, menus flottants) avec les modificateurs de
   taille `.sz-xs` à `.sz-xl` (sur le composant ou un conteneur), de densité `.dense`/`.airy` et les variantes
   (`.solid`, `.quiet`, `.accent`, `.fam`, `.soft`, `.gold`) ; voir `docs/design-system/composants.md`. Après un

@@ -1,6 +1,6 @@
 # Constats de l'état des lieux et corrections
 
-L'état des lieux de décembre 2026 avait relevé 14 écarts. Ils ont été traités en trois itérations de correction et de
+L'état des lieux de décembre 2026 avait relevé 14 écarts (le 15e a été relevé plus tard). Ils ont été traités en trois itérations de correction et de
 vérification (rendu comparé à la version précédente, contrôles automatiques, tests des interactions). Ce tableau
 garde la trace de chaque constat et de ce qui a été fait.
 
@@ -20,6 +20,7 @@ garde la trace de chaque constat et de ce qui a été fait.
 | 12 | Deux mécanismes pour masquer les éléments du mobile | Corrigé | Un seul : `.mob`, `.drawer-top` et `#ov` sont masqués par défaut et affichés dans le bloc mobile ; la requête `min-width: 801px` est supprimée |
 | 13 | Pas de nom de composant stable | Corrigé | Tableau des noms et sélecteurs en tête de [composants.md](composants.md), repris dans le commentaire d'en-tête de `src/style.css` |
 | 14 | Calcul et valeurs des couleurs de famille seulement dans les commentaires du code | Corrigé | Décrits dans [fondations.md](fondations.md#couleurs-de-famille), avec le tableau des valeurs |
+| 15 | Valeurs sans unité écrites en dur, non repérées par le premier contrôle (qui ne cherchait que les nombres avec unité) : interligne `1` des chiffres de l'accueil, graisses 400 à 800, z-index 5/10/15/20, angle du chevron, 2 lignes du bloc coupé | Corrigé | Tokens `--lh-none`, `--fw-*`, `--z-*`, `--chev-rot`, `--clip-lines` ; rendu inchangé |
 
 ## Changements visibles
 
