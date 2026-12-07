@@ -204,18 +204,19 @@ function multi(sel, key, values, counts, label, pre = () => '') {
   const toggle = v => { const kb = dd.contains(document.activeElement);
     st[key] = st[key].includes(v) ? st[key].filter(x => x !== v) : st[key].concat(v); render();
     if (kb) (dd.querySelector(`input[data-v="${CSS.escape(v)}"]`) || inp).focus(); };
-  inp.addEventListener('focus', () => box.classList.add('open'));
-  inp.addEventListener('click', () => box.classList.add('open'));
-  inp.addEventListener('input', () => { box.classList.add('open'); fillSelects(); });
-  inp.addEventListener('keydown', e => { if (e.key === 'Escape') { box.classList.remove('open'); inp.blur(); }
+  const show = b => { box.classList.toggle('open', b); inp.setAttribute('aria-expanded', b); };
+  inp.addEventListener('focus', () => show(true));
+  inp.addEventListener('click', () => show(true));
+  inp.addEventListener('input', () => { show(true); fillSelects(); });
+  inp.addEventListener('keydown', e => { if (e.key === 'Escape') { show(false); inp.blur(); }
     if (e.key === 'Enter') { const f = dd.querySelector('input'); if (f) { toggle(f.dataset.v); inp.value = ''; fillSelects(); } } });
   dd.addEventListener('mousedown', e => e.preventDefault());
   dd.addEventListener('click', e => { const c = e.target.closest('label'); if (!c) return; e.preventDefault(); e.stopPropagation();
     if (inp.value) inp.value = ''; toggle(c.querySelector('input').dataset.v); });
-  dd.addEventListener('keydown', e => { if (e.key === 'Escape') { inp.focus(); box.classList.remove('open'); } });
+  dd.addEventListener('keydown', e => { if (e.key === 'Escape') { inp.focus(); show(false); } });
   box.querySelector('.sel').addEventListener('click', e => { if (e.target.dataset.v) { e.stopPropagation(); toggle(e.target.dataset.v); } });
   // élément retiré du document par render() : ce n'est pas un clic à l'extérieur
-  document.addEventListener('click', e => { if (e.target.isConnected && !box.contains(e.target)) { box.classList.remove('open'); if (inp.value) { inp.value = ''; fillSelects(); } } });
+  document.addEventListener('click', e => { if (e.target.isConnected && !box.contains(e.target)) { show(false); if (inp.value) { inp.value = ''; fillSelects(); } } });
 }
 
 // ---------- rendus ----------
@@ -571,21 +572,26 @@ paintTheme();
 let sel = 0;
 $('#q').addEventListener('input', e => {
   const q = norm(e.target.value.trim());
-  if (q.length < 2) { $('#sugg').classList.remove('open'); return; }
+  if (q.length < 2) { closeSugg(); return; }
   const r = IDX.map(x => ({ x, i: x.k.indexOf(q) })).filter(o => o.i >= 0)
     .sort((a, b) => (a.i === 0 ? 0 : 1) - (b.i === 0 ? 0 : 1) || (a.x.w || 0) - (b.x.w || 0) || a.x.k.length - b.x.k.length).slice(0, 12);
   sel = 0;
-  $('#sugg').innerHTML = r.map((o, i) => `<a href="${o.x.h}" class="${i ? '' : 'on'}">${o.x.l}</a>`).join('') || `<a class="meta">${T('Aucun résultat', 'No results')}</a>`;
-  fixLinks($('#sugg')); $('#sugg').classList.add('open');
+  $('#sugg').innerHTML = r.map((o, i) => `<a href="${o.x.h}" id="sugg-${i}" role="option" aria-selected="${!i}" class="${i ? '' : 'on'}">${o.x.l}</a>`).join('') || `<a class="meta">${T('Aucun résultat', 'No results')}</a>`;
+  fixLinks($('#sugg')); $('#sugg').classList.add('open'); $('#q').setAttribute('aria-expanded', 'true');
+  if (r.length) $('#q').setAttribute('aria-activedescendant', 'sugg-0'); else $('#q').removeAttribute('aria-activedescendant');
 });
 $('#q').addEventListener('keydown', e => {
-  const items = [...$('#sugg').querySelectorAll('a[href]')];
-  if (e.key === 'ArrowDown' || e.key === 'ArrowUp') { e.preventDefault(); sel = (sel + (e.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length; items.forEach((x, i) => x.classList.toggle('on', i === sel)); }
+  if (e.key === 'Escape') return close();
+  // liste fermée (moins de 2 caractères, clic ailleurs) : ni flèches ni Entrée sur des suggestions périmées
+  const items = $('#sugg').classList.contains('open') ? [...$('#sugg').querySelectorAll('a[href]')] : [];
+  if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && items.length) { e.preventDefault(); sel = (sel + (e.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length;
+    items.forEach((x, i) => { x.classList.toggle('on', i === sel); x.setAttribute('aria-selected', i === sel); }); $('#q').setAttribute('aria-activedescendant', items[sel].id); }
   if (e.key === 'Enter' && items[sel]) { go(items[sel].getAttribute('href')); close(); }
-  if (e.key === 'Escape') close();
 });
-function close() { $('#sugg').classList.remove('open'); $('#q').value = ''; $('#q').blur(); }
+function closeSugg() { $('#sugg').classList.remove('open'); $('#sugg').innerHTML = ''; $('#q').setAttribute('aria-expanded', 'false'); $('#q').removeAttribute('aria-activedescendant'); }
+function close() { closeSugg(); $('#q').value = ''; $('#q').blur(); }
 $('#sugg').addEventListener('click', () => setTimeout(close, 0));
-document.addEventListener('click', e => { if (!e.target.closest('.searchwrap')) $('#sugg').classList.remove('open'); });
-document.addEventListener('keydown', e => { if (e.key === '/' && document.activeElement !== $('#q')) { e.preventDefault(); $('#q').focus(); } });
+document.addEventListener('click', e => { if (!e.target.closest('.searchwrap')) { $('#sugg').classList.remove('open'); $('#q').setAttribute('aria-expanded', 'false'); } });
+// « / » : aller à la recherche, sauf en tapant dans un champ
+document.addEventListener('keydown', e => { if (e.key === '/' && !e.target.closest('input, textarea, select, [contenteditable]')) { e.preventDefault(); $('#q').focus(); } });
 render();
