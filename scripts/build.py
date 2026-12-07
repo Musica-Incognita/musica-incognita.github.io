@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
-"""Construit data/db.json et index.html à partir des fichiers seeds + caches d'enrichissement.
+"""Construit data/db.json et le site (index.html, assets/app.css, assets/app.js, assets/db.js) à partir des fichiers seeds + caches d'enrichissement.
 
 Usage : python3 scripts/build.py [--check]
 """
-import base64
+import hashlib
 import json, re, sys, unicodedata
 from pathlib import Path
 from collections import defaultdict
@@ -497,15 +497,36 @@ def aggregate_charts(artists):
             "albums": out}
 
 
+def write_site(payload):
+    """Site généré : index.html (page légère) à la racine ; assets/app.css, assets/app.js (copies de src/) et
+    assets/db.js (base compacte, window.MI_DB). Chaque fichier est appelé avec ?v=<empreinte> pour que le navigateur
+    et GitHub Pages servent tout de suite la nouvelle version. Scripts classiques : la page marche aussi en file://."""
+    src, out = ROOT / "src", ROOT / "assets"
+    files = {
+        "app.css": (src / "style.css").read_text(encoding="utf-8"),
+        "app.js": (src / "app.js").read_text(encoding="utf-8"),
+        "db.js": "window.MI_DB = " + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\n",
+    }
+    ver = {}
+    for name, text in files.items():
+        (out / name).write_text(text, encoding="utf-8")
+        ver[name] = hashlib.sha1(text.encode("utf-8")).hexdigest()[:8]
+    page = (src / "index.html").read_text(encoding="utf-8")
+    for mark, name in (("/*__CSS__*/", "app.css"), ("/*__APPJS__*/", "app.js"), ("/*__DBJS__*/", "db.js")):
+        assert page.count(mark) == 1, mark
+        page = page.replace(mark, f"assets/{name}?v={ver[name]}")
+    (ROOT / "index.html").write_text(page, encoding="utf-8")
+
+
 def compact(db):
-    """Version allégée de la base intégrée à index.html (data/db.json reste complet).
+    """Version allégée de la base du site (assets/db.js) (data/db.json reste complet).
 
     - retire les champs que la page n'utilise pas : identifiants MusicBrainz (artistes, albums),
       album vérifié (v), score moyen du classement (m), compteurs MusicBrainz des stats ;
     - désigne les artistes par leur numéro (position dans artists) : artistes proches, artistes
       des sous-genres, artiste d'un album du classement (dont le nom crédité devient inutile) ;
     - un artiste proche « même scène » seulement est un simple numéro, sinon [numéro, raisons].
-    unpack() dans src/template.html reconstruit au chargement la structure de data/db.json.
+    unpack() dans src/app.js reconstruit au chargement la structure de data/db.json.
     """
     idx = {a["id"]: i for i, a in enumerate(db["artists"])}
     artists = []
@@ -650,10 +671,7 @@ def main():
         },
     }
     (ROOT / "data" / "db.json").write_text(json.dumps(db, ensure_ascii=False, indent=0), encoding="utf-8")
-    tpl = (ROOT / "src" / "template.html").read_text(encoding="utf-8")
-    payload = json.dumps(compact(db), ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
-    flagfont = base64.b64encode((ROOT / "assets" / "fonts" / "TwemojiCountryFlags.woff2").read_bytes()).decode()
-    (ROOT / "index.html").write_text(tpl.replace("/*__DB__*/null", payload).replace("/*__FLAGFONT__*/", flagfont), encoding="utf-8")
+    write_site(compact(db))
     (ROOT / "data" / "build-warnings.txt").write_text("\n".join(warnings) + "\n", encoding="utf-8")
     st = db["stats"]
     print(f"{st['artists']} artistes, {st['albums']} albums, {st['subgenres']} sous-genres, "

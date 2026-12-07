@@ -4,14 +4,17 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
 
 ## Pipeline
 
-- `src/template.html` est le seul fichier d'interface à modifier. `index.html` est généré par `python3 scripts/build.py`
-  (base JSON injectée à la place de `/*__DB__*/null`) : ne jamais l'éditer à la main, toujours reconstruire.
+- Interface : modifier seulement `src/index.html` (structure), `src/style.css` (style) et `src/app.js` (code).
+  `python3 scripts/build.py` génère le site : `index.html` à la racine (page légère, les marqueurs `/*__CSS__*/`,
+  `/*__DBJS__*/`, `/*__APPJS__*/` deviennent `assets/…?v=<empreinte>`), `assets/app.css`, `assets/app.js` (copies) et
+  `assets/db.js` (`window.MI_DB = {…}`). Ne jamais éditer ces fichiers générés à la main, toujours reconstruire.
+  Scripts classiques (pas de `fetch` ni de modules) : la page s'ouvre aussi par double-clic (`file://`).
 - La base intégrée est compacte (`compact()` dans `build.py` : artistes désignés par leur numéro, champs inutilisés
-  par la page retirés) ; `unpack()` en tête du script de `src/template.html` rétablit la structure de `data/db.json`,
+  par la page retirés) ; `unpack()` en tête de `src/app.js` rétablit la structure de `data/db.json`,
   qui reste complet. Un nouveau champ utile à la page doit être gardé par `compact()`.
 - `scripts/build.py` : lit `data/seeds/*.txt`, les caches MusicBrainz/ListenBrainz et `data/cache/charts.json`,
   rattache les albums classés aux fiches, calcule le classement agrégé, limite les albums (`MAX_ALBUMS`), écrit
-  `data/db.json` et `index.html`. Rapide (environ 1 s), sans réseau.
+  `data/db.json` et le site. Rapide (environ 1 s), sans réseau.
 - `scripts/canon.py` : télécharge et analyse les classements (cache dans `data/cache/raw/canon/`, hors git), écrit
   `data/cache/charts.json`. Pour ajouter une liste : un analyseur qui renvoie `{rang: (artiste, album, année)}`,
   l'entrée dans `lists` de `main()`, puis l'identifiant dans `CHART_LISTS` (et `CHART_WEIGHT` si liste de genre ;
@@ -43,12 +46,13 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
   Filtres dans la query string (`country`, `sex`, `dec`, `sty` = sous-genres, `canon`).
 - Une couleur fixe par famille (`FAM_COLOR` : teinte oklch, ou ton noir/marron/bordeaux/olive/pétrole/ardoise, gamme par colonne de l’accueil) reprise sur ses pages ; mode sombre via `light-dark()`. `--fc` pour le
   texte et les filets, `--fs` pour les aplats sous texte blanc, `--tint` pour les fonds.
-- Design system : les tokens sont les variables CSS du bloc `:root` de `src/template.html`. Aucune valeur en dur ni
+- Design system : les tokens sont les variables CSS du bloc `:root` de `src/style.css`. Aucune valeur en dur ni
   attribut `style` : échelles `--s-*` (pas de 4px), `--t-*`, `--r-sm/md/pill`, `--control-h` ; réutiliser `.btn`, les
   pastilles (`.tag`, `ul.inl li`), les menus flottants.
 - Icônes de composition en SVG (`ICO`), pas en caractères Unicode (alignement).
 - Drapeaux : emoji de pays dessinés par la police `assets/fonts/TwemojiCountryFlags.woff2` (Twemoji, CC BY 4.0, crédit
-  dans un commentaire HTML et le README, pas dans le pied de page), intégrée en base64 par `build.py` à la place de `/*__FLAGFONT__*/`. `countryF(c)` renvoie
+  dans un commentaire HTML et le README, pas dans le pied de page), chargée par le `@font-face` de `src/style.css`
+  (`url(fonts/…)`, relatif à `assets/app.css`). `countryF(c)` renvoie
   le HTML drapeau + nom.
 - Bilingue : tout texte d'interface passe par `T('français', 'English')` ; les textes fixes du HTML portent
   `data-en` / `data-en-placeholder` / `data-en-title`. Les données (familles, sous-genres, pays, classements) sont
@@ -63,7 +67,7 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
 
 - Seule publication : GitHub Pages (plus d'artefacts claude.ai, par choix de l'utilisateur). Dépôt `Musica-Incognita/musica-incognita.github.io` (remote `origin`, clé SSH dédiée via l'hôte
   `github-musicaincognita` de `~/.ssh/config`), servi depuis la racine de `main` sur https://musica-incognita.github.io/ ;
-  `index.html` doit être committé à jour, puis `git push`. Commits signés Musica-Incognita (adresse noreply GitHub).
+  `index.html` et `assets/` doivent être committés à jour, puis `git push`. Commits signés Musica-Incognita (adresse noreply GitHub).
 
 ## Préférences de l'utilisateur
 

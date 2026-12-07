@@ -34,8 +34,20 @@ Les polices (Archivo, Inter) viennent de Google Fonts ; hors ligne, la page s'af
 ## Publication
 
 Le site est en ligne sur https://musica-incognita.github.io/ (dépôt `Musica-Incognita/musica-incognita.github.io`,
-servi depuis la racine de `main`). C'est un unique fichier `index.html`, sans étape de build côté GitHub : il suffit
-de pousser `main`.
+servi depuis la racine de `main`). Pas d'étape de build côté GitHub : il suffit de pousser `main`.
+
+Fichiers générés par `python3 scripts/build.py` à partir de `src/` et `data/` :
+
+```
+index.html          page (structure)
+assets/app.css      style        (copie de src/style.css)
+assets/app.js       code         (copie de src/app.js)
+assets/db.js        données      (window.MI_DB, base compacte)
+assets/fonts/       police des drapeaux
+```
+
+Chaque fichier est appelé avec `?v=<empreinte>` : après une mise à jour, les visiteurs ne retéléchargent que ce qui a
+changé. La page fonctionne aussi hors ligne, en ouvrant `index.html` par double-clic.
 
 Le fichier `.nojekyll` désactive le traitement Jekyll (inutile ici). Après chaque modification des données, relancer
 `python3 scripts/build.py` et committer le nouvel `index.html`.
@@ -118,9 +130,11 @@ Python 3 seul, sans dépendance. Fichiers de contrôle :
 ## Structure
 
 ```
-index.html              page générée (ne pas modifier à la main)
-src/template.html       gabarit HTML/CSS/JS ; la base y est injectée à la place de /*__DB__*/null
-scripts/build.py        seeds + caches -> data/db.json + index.html
+index.html, assets/      site généré (ne pas modifier à la main)
+src/index.html          structure de la page
+src/style.css           style (tokens du design system dans :root)
+src/app.js              code de l'interface
+scripts/build.py        seeds + caches -> data/db.json + site (index.html, assets/)
 scripts/enrich.py       requêtes MusicBrainz / ListenBrainz
 scripts/canon.py        lecture des classements
 data/seeds/             sélection éditoriale
