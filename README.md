@@ -22,21 +22,20 @@ Les polices (Archivo, Inter) viennent de Google Fonts ; hors ligne, la page s'af
   menu (☰) replie ou affiche la colonne des filtres ; sur mobile, les filtres s'ouvrent en tiroir.
 - **Recherche** (touche `/`) : artistes, albums, sous-genres.
 - **Au hasard** : un artiste tiré au sort dans toute la base ; les filtres sont réinitialisés.
-- **Fiche artiste** : jusqu'à 5 albums (`MAX_ALBUMS`). D'abord la sélection éditoriale, puis les albums cités par les
-  classements. Au-delà de 5, les mieux classés sont gardés ; un artiste qui a au moins 3 albums classés ne garde que
-  ceux-là. Suivent les artistes proches (lien éditorial ou auditeurs communs) et ceux de la même scène.
+- **Fiche artiste** : le nombre d'albums dépend de la taille de la discographie (albums studio comptés sur
+  MusicBrainz) : 1 album pour 3 albums studio ou moins, 2 de 4 à 6, 3 au-delà ou si la discographie est inconnue.
+  Un artiste qui a au moins 2 albums classés les affiche (jusqu'à 5, `MAX_ALBUMS`) ; avec 3 albums classés ou plus,
+  il ne garde que ceux-là. Les albums classés passent en premier. Suivent les artistes proches (lien éditorial ou auditeurs communs) et ceux de la même scène.
 - **Classement agrégé** (`#/classements`) : voir plus bas.
 - **Langue** : anglais ou français (boutons EN / FR en haut). Au premier passage, la langue suit le navigateur
   (français s'il le préfère, anglais sinon) ; le choix est ensuite mémorisé. `?lang=fr` ou `?lang=en` dans l'URL force une langue.
   Noms d'artistes et titres d'albums ne sont pas traduits.
 
-## Publier sur GitHub Pages
+## Publication
 
-Le site est un unique fichier `index.html` à la racine, sans étape de build côté GitHub.
-
-1. Créer un dépôt sur GitHub et y pousser ce dossier (branche `main`).
-2. Dans *Settings > Pages*, choisir *Deploy from a branch*, branche `main`, dossier `/ (root)`.
-3. Le site est servi à `https://<utilisateur>.github.io/<dépôt>/`.
+Le site est en ligne sur https://musica-incognita.github.io/ (dépôt `Musica-Incognita/musica-incognita.github.io`,
+servi depuis la racine de `main`). C'est un unique fichier `index.html`, sans étape de build côté GitHub : il suffit
+de pousser `main`.
 
 Le fichier `.nojekyll` désactive le traitement Jekyll (inutile ici). Après chaque modification des données, relancer
 `python3 scripts/build.py` et committer le nouvel `index.html`.
@@ -55,7 +54,7 @@ de sites tiers. `scripts/canon.py` les télécharge de nouveau si besoin.
 | Pitchfork : années 60, 70, 80, 90, 2000, 2010 | Idem |
 | NME 500 (2013), Paste 300 (2024), Apple Music 100 (2024) | Idem |
 | Rolling Stone Metal 100 (2017) et Hip-hop 200 (2022) ; Metal Hammer : XXIe siècle (100) et années 2010 (50, vote des lecteurs) | Idem, avec un poids réduit (classements de genre) |
-| Wikipédia, *List of best-selling albums* | Badge « Meilleures ventes » ; hors classement agrégé |
+| Wikipédia, *List of best-selling albums* | Badge « Meilleures ventes » et classement agrégé (comme un classement généraliste) |
 | [gueuleuses.com](https://gueuleuses.com/) | Groupes metal et punk à chanteuses au chant saturé (sélection des plus connus) |
 | Catégories Wikipédia, MusicBrainz | Artistes non binaires (code `nb`) |
 
@@ -64,12 +63,13 @@ RateYourMusic n'a pas pu être utilisé : le site bloque tout accès automatisé
 
 ### Classement agrégé
 
-Chaque position vaut des points (1er = 1 point) ; l'album le mieux placé a la moyenne la plus basse.
+Chaque position vaut des points (1er = 1 point) ; l'album le mieux placé a la moyenne la plus basse. Une place dans
+le top 3 d'un classement compte trois fois dans la moyenne, une place de 4e à 10e deux fois.
 Les classements consacrés à un genre (Rolling Stone Metal et Hip-hop, Metal Hammer) pèsent moitié moins
 (`CHART_WEIGHT` dans `scripts/build.py`) : une position y vaut le double de points, et la présence n'y compte que pour
 0,5. Il faut un poids total d'au moins 2 pour figurer au classement (par exemple deux classements généralistes). À
 moyenne égale, le plus grand poids passe devant, puis les meilleures positions ; égalité parfaite = ex æquo. La liste
-des meilleures ventes a un poids nul. Les filtres s'appliquent au classement.
+des meilleures ventes compte comme un classement généraliste. Les filtres s'appliquent au classement.
 
 ### Format des seeds
 
