@@ -7,7 +7,9 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
 - Interface : modifier seulement `src/index.html` (structure), `src/style.css` (style) et `src/app.js` (code).
   `python3 scripts/build.py` génère le site : `index.html` à la racine (page légère, les marqueurs `/*__CSS__*/`,
   `/*__DBJS__*/`, `/*__APPJS__*/` deviennent `assets/…?v=<empreinte>`), `assets/app.css`, `assets/app.js` (copies) et
-  `assets/db.js` (`window.MI_DB = {…}`). Ne jamais éditer ces fichiers générés à la main, toujours reconstruire.
+  `assets/db.js` (`window.MI_DB = {…}`), ainsi que `404.html` (depuis `src/404.html`, chemins absolus). `__NSUB__`
+  dans `src/index.html` devient le nombre de sous-genres (meta description). Ne jamais éditer ces fichiers générés
+  à la main, toujours reconstruire.
   Scripts classiques (pas de `fetch` ni de modules) : la page s'ouvre aussi par double-clic (`file://`).
 - La base intégrée est compacte (`compact()` dans `build.py` : artistes désignés par leur numéro, champs inutilisés
   par la page retirés) ; `unpack()` en tête de `src/app.js` rétablit la structure de `data/db.json`,
@@ -55,7 +57,13 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
   (`.solid`, `.quiet`, `.accent`, `.fam`, `.soft`, `.gold`) ; voir `docs/design-system/composants.md`. Après un
   changement de composant : `python3 scripts/catalogue.py` (catalogue `docs/design-system/catalogue.html`).
 - Logo : disque vinyle à étiquette roue chromatique (token `--logo`, aussi devant le titre du site), `scripts/logo.py` -> `assets/logo.svg` ;
-  PNG 32/180/512 rendus depuis le SVG avec Chromium (fond transparent) puis réduits. Favicon déclaré dans `src/index.html`.
+  PNG 32/180/192/512 rendus depuis le SVG avec Chromium (fond transparent) puis réduits. Favicon et manifeste
+  (`assets/site.webmanifest`) déclarés dans `src/index.html`.
+- Partage : balises Open Graph dans `src/index.html` ; image `assets/og.png` (1200 x 630) générée par `scripts/og.py`
+  (à relancer après un changement du logo, des polices ou des chiffres clés). Titre d'onglet par page dans `render()`.
+- Page « À propos » (`#/a-propos`, `aboutPage()`) : sources, adresses des classements (`CHART_URL` dans `build.py`,
+  une entrée par classement de `CHART_LISTS`), licences, date des données. Licences du dépôt : `LICENSE` (MIT, code)
+  et `LICENSE-DATA.md` (CC BY 4.0, contenu éditorial).
 - Polices Archivo et Inter auto-hébergées (`assets/fonts/*.woff2`, `@font-face` en tête de `src/style.css`,
   licence OFL) : pas de Google Fonts ni d'autre requête vers un tiers. Une graisse ou un alphabet en plus se
   télécharge depuis l'API Google Fonts (CSS2, agent utilisateur générique) et s'ajoute aux `@font-face`.

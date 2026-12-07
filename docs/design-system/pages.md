@@ -59,5 +59,18 @@ Aucune note ni explication du calcul sur cette page, par choix éditorial.
 
 Capture : [web-classement.png](captures/web-classement.png), [mobile-classement.png](captures/mobile-classement.png).
 
+## À propos `#/a-propos`
+1. Bandeau `.ph` : fil d'Ariane, « À propos », « Sources, licences et mise à jour ».
+2. Paragraphe `p.lead` présentant le projet (chiffres tirés de la base).
+3. Tableaux `table.wt` : sources (MusicBrainz, ListenBrainz, Wikipédia, liens d'écoute), classements d'albums (lien
+   vers chaque liste, adresse dans `CHART_URL` de `scripts/build.py`), licences.
+4. Mise à jour : date des données (`stats.updated`, calculée par `data_date()` dans `build.py`) et lien vers le dépôt.
+
+Liens vers cette page : bas de la colonne des filtres (`#about`, lien-bouton `.all`) et note du bandeau d'accueil. Pas
+d'explication du calcul du classement ici non plus.
+
 ## Page introuvable
-Message `.empty` « Page introuvable. » et lien de retour à l'accueil.
+- Adresse interne inconnue (`#/a/…` absent de la base) : message `.empty` « Page introuvable. » et lien de retour à l'accueil.
+- Adresse inexistante sur le serveur : `404.html` de GitHub Pages (source `src/404.html`, copiée par `build.py`, chemins
+  absolus), avec l'en-tête réduit au titre, un bandeau `.ph` bilingue, un bouton `.btn.solid` vers l'accueil et le
+  pied de page.

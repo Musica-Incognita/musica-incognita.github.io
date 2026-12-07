@@ -5,102 +5,119 @@
 "id": "RS500",
 "name": "Rolling Stone, The 500 Greatest Albums of All Time (2020)",
 "short": "Rolling Stone 500",
+"u": "https://www.rollingstone.com/music/music-lists/best-albums-of-all-time-1062063/",
 "n": 495
 },
 {
 "id": "NME 500",
 "name": "NME, The 500 Greatest Albums of All Time (2013)",
 "short": "NME 500",
+"u": "https://www.nme.com/photos/the-500-greatest-albums-of-all-time-1",
 "n": 485
 },
 {
 "id": "Paste 300",
 "name": "Paste, The 300 Greatest Albums of All Time (2024)",
 "short": "Paste 300",
+"u": "https://www.pastemagazine.com/music/greatest-albums/the-300-greatest-albums-of-all-time-2",
 "n": 299
 },
 {
 "id": "Apple 100",
 "name": "Apple Music, 100 Best Albums (2024)",
 "short": "Apple Music 100",
+"u": "https://100best.music.apple.com/",
 "n": 100
 },
 {
 "id": "RS 21e",
 "name": "Rolling Stone, The 250 Greatest Albums of the 21st Century So Far (2025)",
 "short": "Rolling Stone XXIe",
+"u": "https://www.rollingstone.com/music/music-lists/best-albums-21st-century-1235177256/",
 "n": 246
 },
 {
 "id": "RS 2000s",
 "name": "Rolling Stone, 100 Best Albums of the 2000s (2011)",
 "short": "Rolling Stone 2000s",
+"u": "https://www.rollingstone.com/music/music-lists/100-best-albums-of-the-2000s-153375/",
 "n": 100
 },
 {
 "id": "Pitchfork 60s",
 "name": "Pitchfork, The 200 Best Albums of the 1960s (2017)",
 "short": "Pitchfork 60s",
+"u": "https://pitchfork.com/features/lists-and-guides/the-200-best-albums-of-the-1960s/",
 "n": 200
 },
 {
 "id": "Pitchfork 70s",
 "name": "Pitchfork, Top 100 Albums of the 1970s (2004)",
 "short": "Pitchfork 70s",
+"u": "https://pitchfork.com/features/lists-and-guides/5932-top-100-albums-of-the-1970s/",
 "n": 99
 },
 {
 "id": "Pitchfork 80s",
 "name": "Pitchfork, The 200 Best Albums of the 1980s (2018)",
 "short": "Pitchfork 80s",
+"u": "https://pitchfork.com/features/lists-and-guides/the-200-best-albums-of-the-1980s/",
 "n": 200
 },
 {
 "id": "Pitchfork 90s",
 "name": "Pitchfork, Top 100 Albums of the 1990s (2003)",
 "short": "Pitchfork 90s",
+"u": "https://pitchfork.com/features/lists-and-guides/5923-top-100-albums-of-the-1990s/",
 "n": 99
 },
 {
 "id": "Pitchfork 00s",
 "name": "Pitchfork, The Top 200 Albums of the 2000s (2009)",
 "short": "Pitchfork 2000s",
+"u": "https://pitchfork.com/features/lists-and-guides/7710-the-top-200-albums-of-the-2000s-20-1/",
 "n": 198
 },
 {
 "id": "Pitchfork 10s",
 "name": "Pitchfork, The 200 Best Albums of the 2010s (2019)",
 "short": "Pitchfork 2010s",
+"u": "https://pitchfork.com/features/lists-and-guides/the-200-best-albums-of-the-2010s/",
 "n": 199
 },
 {
 "id": "RS Metal",
 "name": "Rolling Stone, The 100 Greatest Metal Albums of All Time (2017)",
 "short": "Rolling Stone Metal 100",
+"u": "https://www.rollingstone.com/music/music-lists/the-100-greatest-metal-albums-of-all-time-113614/",
 "n": 100
 },
 {
 "id": "RS Hip-hop",
 "name": "Rolling Stone, The 200 Greatest Hip-Hop Albums of All Time (2022)",
 "short": "Rolling Stone Hip-hop 200",
+"u": "https://www.rollingstone.com/music/music-lists/best-hip-hop-albums-1323916/",
 "n": 200
 },
 {
 "id": "Hammer 21e",
 "name": "Metal Hammer, The 100 Greatest Metal Albums of the 21st Century",
 "short": "Metal Hammer XXIe",
+"u": "https://www.loudersound.com/features/the-100-greatest-metal-albums-of-the-21st-century",
 "n": 98
 },
 {
 "id": "Hammer 10s",
 "name": "Metal Hammer, The 50 Best Metal Albums of the 2010s (vote des lecteurs)",
 "short": "Metal Hammer 2010s",
+"u": "https://www.loudersound.com/features/the-50-best-metal-albums-of-the-2010s",
 "n": 50
 },
 {
 "id": "Ventes",
 "name": "Wikipédia, List of best-selling albums (ventes mondiales, ordre de la liste)",
 "short": "Meilleures ventes",
+"u": "https://en.wikipedia.org/wiki/List_of_best-selling_albums",
 "n": 79
 }
 ],
@@ -284242,6 +284259,7 @@
 "women": 1250,
 "countries": 184,
 "mb": 4203,
-"verifiedAlbums": 2262
+"verifiedAlbums": 2262,
+"updated": "2026-12-06"
 }
 }

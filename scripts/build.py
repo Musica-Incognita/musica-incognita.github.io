@@ -3,7 +3,7 @@
 
 Usage : python3 scripts/build.py [--check]
 """
-import hashlib
+import datetime, hashlib, subprocess
 import json, re, sys, unicodedata
 from pathlib import Path
 from collections import defaultdict
@@ -210,6 +210,43 @@ CHART_LISTS = {
     "Hammer 10s": ("Metal Hammer, The 50 Best Metal Albums of the 2010s (vote des lecteurs)", "Metal Hammer 2010s"),
     "Ventes": ("Wikipédia, List of best-selling albums (ventes mondiales, ordre de la liste)", "Meilleures ventes"),
 }
+
+# adresse de chaque classement, citée sur la page « À propos »
+RS, P4K = "https://www.rollingstone.com/music/music-lists/", "https://pitchfork.com/features/lists-and-guides/"
+CHART_URL = {
+    "RS500": RS + "best-albums-of-all-time-1062063/",
+    "NME 500": "https://www.nme.com/photos/the-500-greatest-albums-of-all-time-1",
+    "Paste 300": "https://www.pastemagazine.com/music/greatest-albums/the-300-greatest-albums-of-all-time-2",
+    "Apple 100": "https://100best.music.apple.com/",
+    "RS 21e": RS + "best-albums-21st-century-1235177256/",
+    "RS 2000s": RS + "100-best-albums-of-the-2000s-153375/",
+    "Pitchfork 60s": P4K + "the-200-best-albums-of-the-1960s/",
+    "Pitchfork 70s": P4K + "5932-top-100-albums-of-the-1970s/",
+    "Pitchfork 80s": P4K + "the-200-best-albums-of-the-1980s/",
+    "Pitchfork 90s": P4K + "5923-top-100-albums-of-the-1990s/",
+    "Pitchfork 00s": P4K + "7710-the-top-200-albums-of-the-2000s-20-1/",
+    "Pitchfork 10s": P4K + "the-200-best-albums-of-the-2010s/",
+    "RS Metal": RS + "the-100-greatest-metal-albums-of-all-time-113614/",
+    "RS Hip-hop": RS + "best-hip-hop-albums-1323916/",
+    "Hammer 21e": "https://www.loudersound.com/features/the-100-greatest-metal-albums-of-the-21st-century",
+    "Hammer 10s": "https://www.loudersound.com/features/the-50-best-metal-albums-of-the-2010s",
+    "Ventes": "https://en.wikipedia.org/wiki/List_of_best-selling_albums",
+}
+assert set(CHART_URL) == set(CHART_LISTS)
+
+
+def data_date():
+    """Date de la dernière modification des données (seeds, caches, traductions) : date du dernier commit qui les
+    touche, ou aujourd'hui si elles ont des changements non committés. Affichée sur la page « À propos »."""
+    paths = ["data/seeds", "data/cache", "data/i18n", "data/chart-years.json"]
+    try:
+        run = lambda *a: subprocess.run(["git", *a, "--", *paths], cwd=ROOT, capture_output=True, text=True, check=True).stdout.strip()
+        if not run("status", "--porcelain"):
+            return run("log", "-1", "--format=%cs") or None
+    except (OSError, subprocess.CalledProcessError):
+        pass
+    return datetime.date.today().isoformat()
+
 
 CHART_WEIGHT = {"RS Metal": .5, "RS Hip-hop": .5, "Hammer 21e": .5, "Hammer 10s": .5}  # classements consacrés à un genre
 
@@ -493,12 +530,12 @@ def aggregate_charts(artists):
     for g in out:
         for k in ("_k", "_w", "tn", "key", "an", "num", "aid", "ys"):
             g.pop(k, None)
-    return {"lists": [{"id": k, "name": v[0], "short": v[1], "n": sum(1 for e in entries if e["list"] == k)} for k, v in CHART_LISTS.items()],
+    return {"lists": [{"id": k, "name": v[0], "short": v[1], "u": CHART_URL[k], "n": sum(1 for e in entries if e["list"] == k)} for k, v in CHART_LISTS.items()],
             "albums": out}
 
 
 def write_site(payload):
-    """Site généré : index.html (page légère) à la racine ; assets/app.css, assets/app.js (copies de src/) et
+    """Site généré : index.html (page légère) et 404.html à la racine ; assets/app.css, assets/app.js (copies de src/) et
     assets/db.js (base compacte, window.MI_DB). Chaque fichier est appelé avec ?v=<empreinte> pour que le navigateur
     et GitHub Pages servent tout de suite la nouvelle version. Scripts classiques : la page marche aussi en file://."""
     src, out = ROOT / "src", ROOT / "assets"
@@ -515,7 +552,12 @@ def write_site(payload):
     for mark, name in (("/*__CSS__*/", "app.css"), ("/*__APPJS__*/", "app.js"), ("/*__DBJS__*/", "db.js")):
         assert page.count(mark) == 1, mark
         page = page.replace(mark, f"assets/{name}?v={ver[name]}")
+    page = page.replace("__NSUB__", str(payload["stats"]["subgenres"]))  # description (balises meta)
     (ROOT / "index.html").write_text(page, encoding="utf-8")
+    # page 404 de GitHub Pages : servie à n'importe quelle profondeur, d'où les chemins absolus
+    p404 = (src / "404.html").read_text(encoding="utf-8")
+    assert p404.count("/*__CSS__*/") == 1
+    (ROOT / "404.html").write_text(p404.replace("/*__CSS__*/", f"/assets/app.css?v={ver['app.css']}"), encoding="utf-8")
 
 
 def compact(db):
@@ -668,6 +710,7 @@ def main():
             "countries": len(used),
             "mb": sum(1 for a in artists.values() if a.get("mbid")),
             "verifiedAlbums": sum(1 for a in artists.values() for x in a["albums"] if x.get("v")),
+            "updated": data_date(),
         },
     }
     (ROOT / "data" / "db.json").write_text(json.dumps(db, ensure_ascii=False, indent=0), encoding="utf-8")

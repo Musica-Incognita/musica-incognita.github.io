@@ -253,6 +253,43 @@ function chartsPage() {
   ${list.length ? `<table class="wt rk"><tr><th>${T('Rang', 'Rank')}</th><th>Album</th><th>${T('Artiste', 'Artist')}</th><th>${T('Positions dans les classements', 'Positions in the rankings')}</th></tr>${rows}</table>` : `<p class="empty">${T('Aucun album ne correspond aux filtres.', 'No album matches the filters.')}</p>`}
   ${list.length > chartLimit ? `<div class="more"><button class="btn" id="chartMore">${T(`Afficher les ${Math.min(100, list.length - chartLimit)} suivants`, `Show the next ${Math.min(100, list.length - chartLimit)}`)}</button> <span class="meta">${chartLimit} ${T('sur', 'of')} ${list.length}</span></div>` : ''}`;
 }
+// ---------- à propos : sources, licences, date des données ----------
+const REPO = 'https://github.com/Musica-Incognita/musica-incognita.github.io';
+const ext = (u, t) => `<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
+function aboutPage() {
+  const s = DB.stats, d = s.updated && new Date(s.updated + 'T12:00:00');
+  const src = [
+    [ext('https://musicbrainz.org/', 'MusicBrainz'), T('Pays, dates, identifiants et discographies des artistes et des albums', 'Countries, dates, identifiers and discographies of artists and albums'), 'CC0'],
+    [ext('https://listenbrainz.org/', 'ListenBrainz'), T('Popularité des albums et artistes similaires', 'Album popularity and similar artists'), 'CC0'],
+    [ext('https://en.wikipedia.org/wiki/List_of_best-selling_albums', 'Wikipedia'), T('Liste des albums les plus vendus ; catégories pour repérer les artistes non binaires', 'List of best-selling albums; categories to identify non-binary artists'), 'CC BY-SA 4.0'],
+    [ext('https://gueuleuses.com/', 'gueuleuses.com'), T('Groupes metal et punk à chanteuses au chant saturé', 'Metal and punk bands with female harsh vocalists'), '—'],
+    [T('Spotify, Tidal', 'Spotify, Tidal'), T('Liens de recherche pour écouter (aucune donnée reprise)', 'Search links to listen (no data reused)'), '—']];
+  const lic = [
+    [ext(REPO + '/blob/main/LICENSE', T('Code du site', 'Site code')), 'MIT'],
+    [ext(REPO + '/blob/main/LICENSE-DATA.md', T('Sélection, descriptions et traductions', 'Selection, descriptions and translations')), 'CC BY 4.0'],
+    [ext('https://github.com/twitter/twemoji', T('Drapeaux (Twemoji)', 'Flags (Twemoji)')), 'CC BY 4.0'],
+    [T('Polices Archivo et Inter', 'Archivo and Inter fonts'), 'SIL OFL 1.1']];
+  return `<div class="crumb"><a href="#/">${T('Accueil', 'Home')}</a> › ${T('À propos', 'About')}</div>
+  <h2>${T('À propos', 'About')}</h2><div class="sub-t">${T('Sources, licences et mise à jour', 'Sources, licenses and updates')}</div>
+  <p class="lead">${T(`Musica Incognita est un projet personnel pour découvrir des styles musicaux : une sélection de
+  ${s.subgenres} sous‑genres et ${s.artists.toLocaleString('fr-FR')} artistes, avec pour chacun les albums par lesquels commencer.
+  Ce n’est pas un catalogue exhaustif.`, `Musica Incognita is a personal project for discovering music styles: a selection of
+  ${s.subgenres} subgenres and ${s.artists.toLocaleString('en-US')} artists, each with the albums to start with. It is not an
+  exhaustive catalogue.`)}</p>
+  <h3>Sources</h3>
+  <table class="wt"><tr><th>Source</th><th>${T('Utilisée pour', 'Used for')}</th><th>${T('Licence', 'License')}</th></tr>
+  ${src.map(([a, b, c]) => `<tr><td class="t">${a}</td><td>${b}</td><td>${c}</td></tr>`).join('')}</table>
+  <h3>${T('Classements d’albums', 'Album rankings')} <small>· ${DB.charts.lists.length}</small></h3>
+  <table class="wt"><tr><th>${T('Classement', 'Ranking')}</th><th>${T('Albums retenus', 'Albums used')}</th></tr>
+  ${DB.charts.lists.map(l => `<tr><td class="t">${ext(l.u, esc(l.name))}</td><td>${l.n}</td></tr>`).join('')}</table>
+  <h3>${T('Licences', 'Licenses')}</h3>
+  <table class="wt"><tr><th>${T('Contenu', 'Content')}</th><th>${T('Licence', 'License')}</th></tr>
+  ${lic.map(([a, b]) => `<tr><td class="t">${a}</td><td>${b}</td></tr>`).join('')}</table>
+  <h3>${T('Mise à jour', 'Updates')}</h3>
+  <p>${d ? T(`Données mises à jour le ${d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}.`,
+    `Data updated on ${d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}.`) : ''}
+  ${T('Code source et historique', 'Source code and history')} : ${ext(REPO, 'GitHub')}.</p>`;
+}
 // cartes de familles : colonnes fixes, déplier une carte ne fait rien changer de colonne. Familles proches ensemble,
 // les plus grandes en tête, chaque famille satellite juste sous sa grande famille : guitares et musiques afro-américaines,
 // puis pop, électronique et rap, puis musiques du monde. Une famille absente de la table va dans la dernière colonne.
@@ -272,7 +309,7 @@ function home() {
   and neighbouring scenes.`)}</p>
   <p class="note">${T(`<b>Une sélection, pas un catalogue :</b> la base n’est pas exhaustive. Les grands classiques sont dans le
   <a href="#/classements">classement agrégé des albums</a>.`, `<b>A selection, not a catalogue:</b> the database is not exhaustive.
-  The great classics are in the <a href="#/classements">aggregate album ranking</a>.`)}</p></div>
+  The great classics are in the <a href="#/classements">aggregate album ranking</a>.`)} <a href="#/a-propos">${T('Sources et licences', 'Sources and licenses')}</a>.</p></div>
   <div class="figs">${[[s.subgenres, 'styles'], [s.artists, T('artistes', 'artists')], [s.albums, 'albums'], [s.countries, T('pays', 'countries')]].map(([n, l]) => `<div><b>${n.toLocaleString(T('fr-FR', 'en-US'))}</b>${l}</div>`).join('')}</div></section>
   <div class="cols">${famCols().map(col => `<div class="col">${col.map(f => `<div class="portal" data-fam="${f.id}"><h4><a href="#/f/${f.id}">${esc(f.name)}<span>${f.subs.length} style${f.subs.length > 1 ? 's' : ''}</span></a></h4>
     <div class="clip">${inl(f.subs.map(id => `${sLink(id)} <small>${S[id].artists.length}</small>`))}</div></div>`).join('')}</div>`).join('')}</div>`;
@@ -389,6 +426,7 @@ function render() {
   else if ((m = h.match(/^#\/g\/(.+)/))) html = subPage(decodeURIComponent(m[1]));
   else if ((m = h.match(/^#\/f\/(.+)/))) html = famPage(decodeURIComponent(m[1]));
   else if (h.startsWith('#/classements')) html = chartsPage();
+  else if (h.startsWith('#/a-propos')) html = aboutPage();
   else if (h.startsWith('#/r')) html = anyFilter() ? results() : home();
   else html = home();
   const fl = [];
@@ -403,6 +441,11 @@ function render() {
     : (m = h.match(/^#\/g\/(.+)/)) && S[decodeURIComponent(m[1])] ? S[decodeURIComponent(m[1])].family
     : (m = h.match(/^#\/f\/(.+)/)) && F[decodeURIComponent(m[1])] ? decodeURIComponent(m[1]) : null;
   setFam($('#main'), fam);
+  // titre de l'onglet : nom de la page affichée
+  const ttl = (m = h.match(/^#\/a\/(.+)/)) ? A[decodeURIComponent(m[1])]?.name : (m = h.match(/^#\/g\/(.+)/)) ? S[decodeURIComponent(m[1])]?.name
+    : (m = h.match(/^#\/f\/(.+)/)) ? F[decodeURIComponent(m[1])]?.name : h.startsWith('#/classements') ? T('Classement des albums', 'Album ranking')
+    : h.startsWith('#/a-propos') ? T('À propos', 'About') : anyFilter() ? T('Recherche filtrée', 'Filtered search') : null;
+  document.title = (ttl ? ttl + ' — ' : '') + 'Musica Incognita';
   $('#main').innerHTML = '<div class="w">' + banner + html + `<div class="foot">Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div></div>`;
   // en-tête de page (fil d'Ariane, titre, sous-titre) dans un bandeau teinté ; tableaux dans un cadre défilant
   const w = $('#main .w'), h2 = w.querySelector(':scope>h2');
