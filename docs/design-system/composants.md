@@ -10,15 +10,17 @@ tableau donne les sélecteurs CSS correspondants.
 
 | Composant | Sélecteurs |
 |---|---|
-| Bouton | `.btn`, `.btn.ic` (icône seule), `.btn.on` (actif) |
-| Sélecteur de langue | `.lsw` |
+| Bouton | `.btn`, `.btn.ic` (icône seule), `.btn.on` (actif) ; variantes `.solid`, `.quiet`, `.accent`, `.fam` |
+| Sélecteur de langue (contrôle segmenté) | `.lsw` |
 | Lien-bouton | `.all` |
-| Champ de recherche | `.searchwrap`, `#q` |
+| Champ de recherche | `.searchwrap`, `#q` ; générique `.search > input` |
+| Champ | `.field` (générique, même dessin que `.ms > input`) |
 | Liste à choix multiples | `.ms`, `.ms > input`, `.ms .sel` |
 | Menu flottant | `#sugg`, `.ms .dd` (ouvert : `.open`) |
 | Pastille sm | `.tag`, `.ls a`, `.ls button` |
 | Pastille md | `ul.inl li`, `.ms .sel > span` |
-| Badge de classement | `.tag.c` |
+| Pastille générique | `.pill` ; variantes `.soft`, `.solid`, `.gold`, `.fam` |
+| Badge de classement | `.tag.c` (= `.pill.gold`) |
 | Liens d'écoute | `.ls` |
 | Liste en ligne | `ul.inl` |
 | Case à cocher | `label.chk` |
@@ -33,6 +35,73 @@ tableau donne les sélecteurs CSS correspondants.
 | Infobox | `.infobox` |
 | Liste d'albums | `ol.al` |
 | Pied de page | `.foot` |
+| Icône | `.icon` (SVG seul, à la taille de l'échelle) |
+| Carte générique | `.card` > `.card-h` + `.card-b` ; variante `.plain` |
+| Taille (modificateur) | `.sz-xs`, `.sz-sm`, `.sz-md`, `.sz-lg`, `.sz-xl` |
+| Densité (modificateur) | `.dense`, `.airy` |
+
+## Échelle des tailles
+
+Tous les composants dimensionnables partagent une seule échelle de cinq crans, **xs, sm, md, lg, xl**, pour prévoir
+les évolutions sans inventer de nouvelles valeurs. Catalogue visuel de tous les composants, dans toutes les tailles et
+variantes : [catalogue.html](catalogue.html) (généré par `scripts/catalogue.py`, à relancer après un changement de
+composant ; il utilise `assets/app.css`, donc reconstruire le site d'abord).
+
+**Fonctionnement.** Une classe `.sz-*` pose des variables locales que les composants lisent avec repli sur leur taille
+actuelle (`var(--c-h, var(--control-h))`) :
+
+- `--c-*` pour les contrôles : hauteur `--c-h`, marge latérale `--c-px` (et `--c-px2` pour les segments), texte
+  `--c-fs` (`--c-fs2` pour les segments), icône `--c-icon`, écart `--c-gap`, case `--c-check` ;
+- `--p-*` pour les pastilles : `--p-py`, `--p-px`, `--p-fs`, `--p-lh` ;
+- `--k-*` pour les cartes : rayon `--k-r`, marges `--k-px` / `--k-py`, titre `--k-fs`.
+
+La classe se pose sur le composant (`<button class="btn sz-sm">`) ou sur un conteneur : tout ce qu'il contient prend la
+taille (`<div class="sz-lg">…</div>`). Sans classe `.sz-*`, chaque composant garde sa taille par défaut, si bien que
+l'ajout de l'échelle n'a rien changé au rendu du site.
+
+| Cran | Contrôle (hauteur) | Marge | Texte | Icône | Case | Pastille (texte, marges) | Carte (rayon, titre) |
+|---|---|---|---|---|---|---|---|
+| xs | 28 px (32 mobile) | `--s-2` | `--t-xs` | 14 px | 12 px | `--t-2xs`, 0 / `--s-1` | `--r-sm`, `--t-ui` |
+| sm | 32 px (36 mobile) | `--s-3` | `--t-sm` | 16 px | 14 px | `--t-xs`, `--s-0` / `--s-2` | `--r-sm`, `--t-lead` |
+| md | 40 px (44 mobile) | `--s-4` | `--t-ui` | 20 px | 16 px | `--t-ui`, `--s-1` / `--s-3` | `--r-md`, `--t-md` |
+| lg | 48 px | `--s-5` | `--t-lead` | 24 px | 20 px | `--t-lead`, `--s-2` / `--s-4` | `--r-lg`, `--t-lg` |
+| xl | 56 px | `--s-6` | `--t-md` | 28 px | 24 px | `--t-md`, `--s-2` / `--s-5` | `--r-lg`, `--t-xl` |
+
+Sur mobile, les crans xs, sm et md des contrôles gagnent 4 px pour rester touchables (44 px pour md, comme avant).
+
+**Tailles par défaut des composants existants** (sans classe) :
+
+| Composant | Cran par défaut |
+|---|---|
+| `.btn`, `.lsw`, `.ms > input`, `.field` | md |
+| `#q`, `.search > input` | lg (hauteur), texte `--t-lead` |
+| Pastilles `.tag`, `.ls a`, `.pill` | sm |
+| Pastilles `ul.inl li`, `.ms .sel > span` | md (posé par `:where(ul.inl, .ms .sel)`, de spécificité nulle : une classe `.sz-*` sur la liste l'emporte) |
+| Cases à cocher | md (lg sur mobile) |
+| `.card` | md |
+
+**Densité.** `.dense` et `.airy` changent l'espacement des cellules de tableau (`--row-p` : `--s-2` / `--s-3` par
+défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--s-1` / `--s-2` par défaut / `--s-3`).
+
+**Règles d'usage.**
+
+- Réutiliser un composant existant avec un modificateur plutôt que créer une classe : `.btn.sz-sm.quiet` plutôt qu'un
+  nouveau bouton.
+- Aligner les composants voisins sur le même cran (un champ sm à côté d'un bouton sm).
+- Une valeur qui manque s'ajoute à l'échelle (tokens du `:root`), jamais en dur dans un composant.
+
+## Variantes génériques
+
+- **Bouton** : `.solid` (fond encre, texte inversé), `.quiet` (sans bordure, fond `--soft` au survol), `.accent`
+  (fond `--link`), `.fam` (aplat `--fs` de la famille, texte `--on-fs`) ; `:disabled` à `--o-dim`.
+- **Pastille** `.pill` : neutre (bordure `--line`, texte `--mut`), `.soft` (fond `--box`, comme `ul.inl li`), `.solid`
+  (encre, comme `.ms .sel > span`), `.gold` (comme le badge `.tag.c`), `.fam` (fond `--tint`, texte `--fc`). En `<a>`
+  ou `<button>`, elle s'inverse au survol comme les liens d'écoute.
+- **Champ** `.field` : même dessin que le champ des listes à choix multiples ; `.search` reprend la recherche
+  principale (loupe `.mag` + champ) hors de l'en-tête.
+- **Icône** `.icon` : SVG seul, à la taille `--c-icon` du cran.
+- **Carte** `.card` : modèle de l'infobox (bordure, fond `--box`, rayon), bande de titre `.card-h` à l'aplat de la
+  famille, corps `.card-b` ; `.plain` garde le titre sur le fond de la carte.
 
 ## Boutons
 

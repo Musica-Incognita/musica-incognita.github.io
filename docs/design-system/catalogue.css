@@ -1,0 +1,18 @@
+/* mise en page du catalogue seulement (les composants viennent de assets/app.css) ; uniquement des tokens */
+body.cat{background:var(--bg)}
+.cat main{border:0}
+.cat .row{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s-3);margin:var(--s-3) 0}
+.cat .row>.lab{width:var(--side-w);flex:none;color:var(--mut);font-size:var(--t-sm)}
+.cat .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(var(--infobox-w),1fr));gap:var(--s-4);align-items:start}
+.cat .stack{display:flex;flex-direction:column;gap:var(--s-2)}
+.cat code{font-size:var(--t-sm);color:var(--mut)}
+.cat .t-xs{font-size:var(--t-xs)}.cat .t-sm{font-size:var(--t-sm)}.cat .t-ui{font-size:var(--t-ui)}.cat .t-body{font-size:var(--t-body)}
+.cat .t-lead{font-size:var(--t-lead)}.cat .t-md{font-size:var(--t-md)}.cat .t-lg{font-size:var(--t-lg)}
+.cat .t-xl{font:800 var(--t-xl)/var(--lh-tight) var(--disp)}.cat .t-2xl{font:800 var(--t-2xl)/var(--lh-tight) var(--disp)}.cat .t-3xl{font:800 var(--t-3xl)/var(--lh-tight) var(--disp)}
+.cat .sw{width:var(--ctl-h-xl);height:var(--ctl-h-md);border:var(--bw) solid var(--line);border-radius:var(--r-sm)}
+.cat .sw.bg{background:var(--bg)}.cat .sw.page{background:var(--page)}.cat .sw.fg{background:var(--fg)}.cat .sw.mut{background:var(--mut)}
+.cat .sw.line{background:var(--line)}.cat .sw.line-strong{background:var(--line-strong)}.cat .sw.soft{background:var(--soft)}.cat .sw.box{background:var(--box)}
+.cat .sw.link{background:var(--link)}.cat .sw.gold{background:var(--gold)}.cat .sw.goldbg{background:var(--goldbg)}
+.cat .sw.f-f{background:var(--f-f)}.cat .sw.f-m{background:var(--f-m)}.cat .sw.f-n{background:var(--f-n)}.cat .sw.fs{background:var(--fs)}.cat .sw.tint{background:var(--tint)}
+.cat .row>.field,.cat .row>.search{flex:1;width:auto;max-width:var(--search-w)}
+@media (max-width:800px){.cat .row>.lab{width:100%}}

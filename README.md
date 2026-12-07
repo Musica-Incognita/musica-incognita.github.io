@@ -44,7 +44,7 @@ assets/app.css      style        (copie de src/style.css)
 assets/app.js       code         (copie de src/app.js)
 assets/db.js        données      (window.MI_DB, base compacte)
 assets/fonts/       police des drapeaux
-assets/logo.svg     logo (onglet), généré par scripts/logo.py ; logo-32/180/512.png : versions PNG (512 = avatar)
+assets/logo.svg     logo (onglet et en-tête, thèmes clair et sombre), généré par scripts/logo.py ; logo-32/180/512.png : versions PNG (512 = avatar)
 ```
 
 Chaque fichier est appelé avec `?v=<empreinte>` : après une mise à jour, les visiteurs ne retéléchargent que ce qui a
@@ -135,7 +135,7 @@ index.html, assets/      site généré (ne pas modifier à la main)
 src/index.html          structure de la page
 src/style.css           style (tokens du design system dans :root)
 src/app.js              code de l'interface
-docs/design-system/     description du design system (état des lieux)
+docs/design-system/     design system : fondations, composants (échelle xs à xl), catalogue.html (scripts/catalogue.py)
 scripts/build.py        seeds + caches -> data/db.json + site (index.html, assets/)
 scripts/enrich.py       requêtes MusicBrainz / ListenBrainz
 scripts/canon.py        lecture des classements

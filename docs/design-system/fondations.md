@@ -122,6 +122,7 @@ Graisses chargées : Archivo 500, 700, 800 ; Inter 400, 500, 600, 700.
 
 | Token | Valeur | Usages principaux |
 |---|---|---|
+| `--t-2xs` | 11 px | Pastilles xs (échelle des composants) |
 | `--t-xs` | 12 px | Compteurs, pastilles sm, pied de page, positions dans les classements |
 | `--t-sm` | 13 px | Titres de groupe (filtres, en-têtes de tableau, sous-titres d'infobox), fil d'Ariane, infobox, bandeau « Filtres actifs », sous-genres des cartes |
 | `--t-ui` | 14 px | Boutons, menus, pastilles md, tableaux, colonne des filtres |
@@ -177,6 +178,7 @@ Marge latérale du contenu : `--gutter` = `clamp(16px, 3vw, 40px)`. Marge haute 
 |---|---|---|
 | `--r-sm` | 6 px | Options des menus, touche `/` |
 | `--r-md` | 12 px | Menus flottants, cartes de famille, infobox, bandeau des filtres, fiches mobiles |
+| `--r-lg` | 16 px | Cartes `.card` lg et xl (réserve) |
 | `--r-pill` | 999 px | Boutons, champs, pastilles, sélecteur de langue |
 | `--bw` | 1 px | Bordures et filets |
 | `--bw-strong` | 2 px | Contour de focus clavier |
@@ -194,13 +196,19 @@ une bordure `--link` et le halo `--ring`.
 
 ## Dimensions
 
+Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les tailles xs à xl des composants (voir
+[composants.md](composants.md#échelle-des-tailles)) ; les tokens par défaut (`--control-h`, `--icon`, `--check`) pointent sur leur cran md.
+
 | Token | Ordinateur | Mobile | Usage |
 |---|---|---|---|
-| `--control-h` | 40 px | 44 px | Hauteur des boutons et champs ordinaires |
-| `--control-h-lg` | 48 px | 48 px | Champ de recherche principal |
-| `--icon` | 20 px | 20 px | Icônes des boutons et de la loupe |
+| `--ctl-h-xs` … `--ctl-h-xl` | 28 / 32 / 40 / 48 / 56 px | 32 / 36 / 44 / 48 / 56 px | Échelle des hauteurs de contrôle (boutons, champs, sélecteur de langue) |
+| `--icon-xs` … `--icon-xl` | 14 / 16 / 20 / 24 / 28 px | idem | Échelle des icônes |
+| `--check-xs` … `--check-xl` | 12 / 14 / 16 / 20 / 24 px | idem | Échelle des cases à cocher |
+| `--control-h` | 40 px (`--ctl-h-md`) | 44 px | Hauteur par défaut des boutons et champs ordinaires |
+| `--control-h-lg` | 48 px (`--ctl-h-lg`) | 48 px | Champ de recherche principal |
+| `--icon` | 20 px (`--icon-md`) | 20 px | Icônes des boutons et de la loupe |
 | `--logo-size` | 28 px | 28 px | Logo devant le titre |
-| `--check` | 16 px | 20 px | Cases à cocher |
+| `--check` | 16 px (`--check-md`) | 20 px (`--check-lg`) | Cases à cocher |
 | `--header-h` | 72 px | (hauteur automatique) | Hauteur de l'en-tête |
 | `--side-w` | 260 px | (tiroir) | Largeur de la colonne des filtres |
 | `--infobox-w` | 300 px | 100 % | Largeur de l'infobox |

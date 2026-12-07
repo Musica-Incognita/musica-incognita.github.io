@@ -12,10 +12,11 @@ Ce dossier décrit le design system du site. Il est né d'un état des lieux (d�
 | Fichier | Contenu |
 |---|---|
 | [fondations.md](fondations.md) | Principes, tokens (couleurs, typographie, espacements, rayons, traits, ombres, dimensions, durée), couleurs de famille, icônes, logo, drapeaux |
-| [composants.md](composants.md) | Inventaire des composants : boutons, champs, menus flottants, pastilles, filtres, bandeaux, cartes, tableaux, infobox, listes d'albums… |
+| [composants.md](composants.md) | Échelle des tailles xs à xl, variantes génériques, inventaire des composants : boutons, champs, menus flottants, pastilles, filtres, bandeaux, cartes, tableaux, infobox, listes d'albums… |
 | [pages.md](pages.md) | Gabarits des six types de pages et ordre de leurs blocs |
 | [web.md](web.md) | Mise en page sur ordinateur (plus de 800 px de large) |
 | [mobile.md](mobile.md) | Différences sur mobile (800 px de large ou moins) |
+| [catalogue.html](catalogue.html) | Catalogue visuel : tous les composants dans toutes les tailles (xs à xl) et variantes (généré par `scripts/catalogue.py`) |
 | [constats.md](constats.md) | Écarts relevés pendant l'état des lieux et corrections apportées |
 | [captures/](captures/) | Captures de référence, web et mobile, thèmes clair et sombre |
 
