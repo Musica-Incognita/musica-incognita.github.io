@@ -127,6 +127,12 @@ if (PATHS && location.hash.startsWith('#/')) history.replaceState(null, '', toPa
 const st = { country: [], sex: [], dec: [], sty: [], canon: '' };
 (() => { const u = new URLSearchParams(location.search); for (const k in st) { const v = u.get(k) || ''; st[k] = Array.isArray(st[k]) ? (v ? v.split(',') : []) : v; } })();
 if (new URLSearchParams(location.search).get('fem') && !st.sex.length) st.sex = ['f', 'x'];
+// valeurs venues de l'URL : seules les valeurs connues sont gardées (lien ancien, faute de frappe, lien forgé)
+st.country = st.country.filter(c => c in DB.countries);
+st.sex = st.sex.filter(k => ['f', 'x', 'm', 'n'].includes(k));
+st.dec = st.dec.filter(d => /^(0|1[0-9]{2}0|20[0-9]0)$/.test(d));
+st.sty = st.sty.filter(x => x in S);
+st.canon = st.canon ? '1' : '';
 function saveUrl() {
   const u = new URLSearchParams(); for (const k in st) { const v = Array.isArray(st[k]) ? st[k].join(',') : st[k]; if (v) u.set(k, v); }
   const q = u.toString(); try { history.replaceState(null, '', location.pathname + (q ? '?' + q : '') + location.hash); } catch (e) { /* cadre isolé : l'URL ne peut pas être modifiée */ }
@@ -268,7 +274,7 @@ function chartsPage() {
     return `<tr><td class="r">${g.r}${cnt[g.r] > 1 ? ` <span class="eq">${T('ex æquo', 'tied')}</span>` : ''}</td>
       <td class="t"><i>${esc(g.t)}</i>${g.y ? ` (${g.y})` : ''}${listen(a || { name: g.ar }, { t: g.t })}</td>
       <td>${a ? aLink(a) : esc(g.ar)}</td>
-      <td class="p">${g.ranks.map(([l, p]) => `<span title="${esc(L[l].name)}">${short(l)} #${p}</span>`).join(' · ')}</td></tr>`; }).join('');
+      <td class="p">${g.ranks.map(([l, p]) => `<span title="${esc(L[l].name)}">${esc(short(l))} #${p}</span>`).join(' · ')}</td></tr>`; }).join('');
   return `<div class="crumb"><a href="#/">${T('Accueil', 'Home')}</a> › ${T('Classement agrégé', 'Aggregate ranking')}</div>
   <h2>${T('Classement agrégé des albums', 'Aggregate album ranking')}</h2><div class="sub-t">${C.albums.length} ${T(`albums cités dans au moins deux des ${C.lists.length} classements : `, `albums cited in at least two of the ${C.lists.length} rankings: `)}${C.lists.map(l => `<span title="${esc(l.name)}">${esc(l.short)}</span>`).join(', ')}${anyFilter() ? ` · ${list.length} ${T('correspondent aux filtres', 'match the filters')}` : ''}</div>
   ${list.length ? `<table class="wt rk"><tr><th>${T('Rang', 'Rank')}</th><th>Album</th><th>${T('Artiste', 'Artist')}</th><th>${T('Positions dans les classements', 'Positions in the rankings')}</th></tr>${rows}</table>` : `<p class="empty">${T('Aucun album ne correspond aux filtres.', 'No album matches the filters.')}</p>`}
@@ -442,10 +448,13 @@ function render() {
   const old = route().match(/^#\/f\/(.+)/)?.[1];
   if (FAM_ALIAS[old]) { go('#/f/' + FAM_ALIAS[old], true); return; }
   const h = route();
+  // page et identifiant de l'adresse ; un identifiant mal encodé (« % » isolé) devient introuvable
+  const [, kind, id] = h.match(/^#\/([agf])\/(.+)/) || [];
+  const key = id === undefined ? null : (() => { try { return decodeURIComponent(id); } catch (e) { return ''; } })();
   let m, html;
-  if ((m = h.match(/^#\/a\/(.+)/))) html = artistPage(decodeURIComponent(m[1]));
-  else if ((m = h.match(/^#\/g\/(.+)/))) html = subPage(decodeURIComponent(m[1]));
-  else if ((m = h.match(/^#\/f\/(.+)/))) html = famPage(decodeURIComponent(m[1]));
+  if (kind === 'a') html = artistPage(key);
+  else if (kind === 'g') html = subPage(key);
+  else if (kind === 'f') html = famPage(key);
   else if (h.startsWith('#/classements')) html = chartsPage();
   else if (h.startsWith('#/a-propos')) html = aboutPage();
   else if (h.startsWith('#/r')) html = anyFilter() ? results() : home();
@@ -455,16 +464,15 @@ function render() {
   if (st.sty.length) fl.push(T('styles : ', 'styles: ') + esc(styTxt()));
   if (st.country.length) fl.push(T('pays : ', 'country: ') + esc(st.country.map(country).join(or)));
   if (st.sex.length) fl.push(T('composition : ', 'composition: ') + st.sex.map(k => sexName(k) + ' ' + `<span class="sx">${ICO[k]}</span>`).join(or));
-  if (st.dec.length) fl.push(decTxt());
+  if (st.dec.length) fl.push(esc(decTxt()));
   if (st.canon) fl.push(T('album classé ★', 'ranked album ★'));
   const banner = fl.length ? `<div class="filt">${T('Filtres actifs', 'Active filters')} — ${fl.join(' · ')} · <a href="#" id="clearf">${T('effacer', 'clear')}</a></div>` : '';
-  const fam = (m = h.match(/^#\/a\/(.+)/)) && A[decodeURIComponent(m[1])] ? S[A[decodeURIComponent(m[1])].subs[0]].family
-    : (m = h.match(/^#\/g\/(.+)/)) && S[decodeURIComponent(m[1])] ? S[decodeURIComponent(m[1])].family
-    : (m = h.match(/^#\/f\/(.+)/)) && F[decodeURIComponent(m[1])] ? decodeURIComponent(m[1]) : null;
+  const fam = kind === 'a' && A[key] ? S[A[key].subs[0]].family : kind === 'g' && S[key] ? S[key].family
+    : kind === 'f' && F[key] ? key : null;
   setFam($('#main'), fam);
   // titre de l'onglet : nom de la page affichée
-  const ttl = (m = h.match(/^#\/a\/(.+)/)) ? A[decodeURIComponent(m[1])]?.name : (m = h.match(/^#\/g\/(.+)/)) ? S[decodeURIComponent(m[1])]?.name
-    : (m = h.match(/^#\/f\/(.+)/)) ? F[decodeURIComponent(m[1])]?.name : h.startsWith('#/classements') ? T('Classement des albums', 'Album ranking')
+  const ttl = kind === 'a' ? A[key]?.name : kind === 'g' ? S[key]?.name
+    : kind === 'f' ? F[key]?.name : h.startsWith('#/classements') ? T('Classement des albums', 'Album ranking')
     : h.startsWith('#/a-propos') ? T('À propos', 'About') : anyFilter() ? T('Recherche filtrée', 'Filtered search') : null;
   document.title = (ttl ? ttl + ' — ' : '') + 'Musica Incognita';
   $('#main').innerHTML = '<div class="w">' + banner + html + `<div class="foot">Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div></div>`;
