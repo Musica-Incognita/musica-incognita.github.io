@@ -98,7 +98,6 @@ const country = c => (LANG === 'en' && DB.en && DB.en.countries[c]) || DB.countr
 const flagOf = c => flag(c) ? `<span class="flag" aria-hidden="true">${flag(c)}</span>` : '';
 // nom du pays précédé de son drapeau (HTML)
 const countryF = c => (flag(c) ? flagOf(c) + '\u00a0' : '') + esc(country(c));
-const firstYear = a => Math.min(...a.albums.map(x => x.y || 9999).concat([a.begin || 9999]));
 DB.artists.forEach((a, i) => { a.order = i; a.fam = [...new Set(a.subs.map(s => S[s].family))]; });
 
 // ---------- adresses ----------
@@ -270,10 +269,13 @@ const listFr = l => l.length < 2 ? l.join('') : l.slice(0, -1).join(', ') + T(' 
 // tableau d'artistes ; col = 'sub' pour afficher le sous-genre au lieu des « aussi »
 function artistTable(list, sub, col) {
   if (!list.length) return `<p class="empty">${T('Aucun artiste ne correspond aux filtres.', 'No artist matches the filters.')}</p>`;
-  return `<table class="wt"><tr><th>#</th><th>${T('Artiste', 'Artist')}</th><th>${T('Origine', 'Origin')}</th><th>${T('Album pour commencer', 'Album to start with')}</th><th>${col === 'sub' ? T('Sous-genre', 'Subgenre') : T('Aussi dans', 'Also in')}</th></tr>` +
+  // libellés des colonnes posés ici (cellules en fiches sur mobile) plutôt que par render() : tableaux volumineux
+  const hd = ['#', T('Artiste', 'Artist'), T('Origine', 'Origin'), T('Album pour commencer', 'Album to start with'), col === 'sub' ? T('Sous-genre', 'Subgenre') : T('Aussi dans', 'Also in')];
+  const l = i => ` data-l="${esc(hd[i])}"`;
+  return `<table class="wt"><tr>${hd.map(h => `<th>${h}</th>`).join('')}</tr>` +
     list.map((a, i) => { const s = col === 'sub' ? sub(a) : sub;
       const other = col === 'sub' ? sLink(s) : a.subs.filter(x => x !== s).slice(0, 2).map(sLink).join(', ');
-      return `<tr><td class="n">${i + 1}</td><td class="t">${aLink(a)}</td><td>${countryF(a.country)}</td><td>${albumTxt(pickOf(a, s))}${listen(a, pickOf(a, s))}</td><td>${other}</td></tr>`; }).join('') + '</table>';
+      return `<tr><td class="n"${l(0)}>${i + 1}</td><td class="t"${l(1)}>${aLink(a)}</td><td${l(2)}>${countryF(a.country)}</td><td${l(3)}>${albumTxt(pickOf(a, s))}${listen(a, pickOf(a, s))}</td><td${l(4)}>${other}</td></tr>`; }).join('') + '</table>';
 }
 // ---------- classement agrégé ----------
 let chartLimit = 100;
@@ -357,6 +359,7 @@ function home() {
   <div class="cols">${famCols().map(col => `<div class="col">${col.map(f => `<div class="portal" data-fam="${f.id}"><h4><a href="#/f/${f.id}">${esc(f.name)}<span>${f.subs.length} style${f.subs.length > 1 ? 's' : ''}</span></a></h4>
     <div class="clip">${inl(f.subs.map(id => `${sLink(id)} <small>${S[id].artists.length}</small>`))}</div></div>`).join('')}</div>`).join('')}</div>`;
 }
+let resultLimit = 300;  // artistes affichés par la recherche filtrée avant « Afficher la suite »
 function results() {
   const list = DB.artists.filter(a => pass(a));
   const parts = [];
@@ -366,11 +369,16 @@ function results() {
   if (st.dec.length) parts.push(decTxt());
   if (st.canon) parts.push(T('avec un album classé ★', 'with a ranked album ★'));
   const bySub = {};
-  list.forEach(a => a.subs.forEach(s => (bySub[s] = bySub[s] || []).push(a)));
+  list.forEach(a => a.subs.forEach(s => (bySub[s] = bySub[s] || new Set()).add(a.id)));
+  // sous-genres affichés jusqu'à environ resultLimit artistes, puis bouton pour la suite : un filtre large reste rapide
+  const subs = DB.subgenres.filter(s => bySub[s.id]); let n = 0, k = 0;
+  while (k < subs.length && n < resultLimit) n += bySub[subs[k++].id].size;
+  const rest = subs.slice(k).reduce((m, s) => m + bySub[s.id].size, 0);
   return `<h2>${T('Recherche filtrée', 'Filtered search')}</h2><div class="sub-t">${esc(parts.join(' · '))} — ${list.length} ${T('artiste', 'artist')}${list.length > 1 ? 's' : ''}</div>
    ${list.length ? '' : `<p class="empty">${T('Aucun artiste ne correspond à ces filtres.', 'No artist matches these filters.')}</p>`}
-   ${DB.subgenres.filter(s => bySub[s.id]).map(s => `<h3>${sLink(s.id)} <small>· ${esc(F[s.family].name)}</small></h3>
-     ${artistTable(s.artists.filter(id => bySub[s.id].includes(A[id])).map(id => A[id]), s.id)}`).join('')}`;
+   ${subs.slice(0, k).map(s => `<h3>${sLink(s.id)} <small>· ${esc(F[s.family].name)}</small></h3>
+     ${artistTable(s.artists.filter(id => bySub[s.id].has(id)).map(id => A[id]), s.id)}`).join('')}
+   ${rest ? `<div class="more"><button class="btn" id="resMore">${T(`Afficher la suite (${subs.length - k} sous-genres)`, `Show more (${subs.length - k} subgenres)`)}</button></div>` : ''}`;
 }
 function famPage(id) {
   const f = F[id]; if (!f) return notFound();
@@ -433,8 +441,7 @@ function artistPage(id) {
   const near = sims.filter(x => x.why !== 's');
   const scene = sims.filter(x => x.why === 's');
   const s0 = S[a.subs[0]];
-  const fams = [...new Set(a.subs.map(x => S[x].family))];
-  const first = a.albums.filter(x => x.y).sort((p, q) => p.y - q.y)[0];
+  const fams = a.fam;
   // albums : sélection éditoriale d'abord (« par où commencer ») ; les albums repris des classements ensuite.
   // Pour un artiste venu des classements seulement, ses 3 albums les mieux classés servent de porte d'entrée.
   const albLi = x => `<li class="${albumFilter() && !albumOk(x) ? 'dim' : ''}">${albumTxt(x)}${(x.c || []).map(ctag).join(' ')}${listen(a, x)}</li>`;
@@ -504,14 +511,15 @@ function render() {
     if (li.length ? new Set(li.map(l => l.offsetTop)).size <= 2 : c.scrollHeight <= c.clientHeight + 2) { c.classList.add('fits'); return; }
     const b = document.createElement('button'); b.className = 'all'; b.textContent = T('Afficher tout', 'Show all');
     b.onclick = () => { const o = c.classList.toggle('open'); b.textContent = o ? T('Réduire', 'Show less') : T('Afficher tout', 'Show all'); }; c.after(b); });
-  fillSelects(); tree(); saveUrl(); fixLinks(document);
+  fillSelects(); tree(); saveUrl(); fixLinks($('#main')); fixLinks($('#tree'));
   $('#rank').classList.toggle('on', h.startsWith('#/classements'));
   // libellés des colonnes, affichés devant chaque cellule quand les tableaux passent en fiches (mobile)
-  document.querySelectorAll('#main table.wt').forEach(t => { const hd = [...t.rows[0].cells].map(c => c.textContent);
+  document.querySelectorAll('#main table.wt').forEach(t => { if (t.rows[1]?.cells[0]?.dataset.l !== undefined) return; const hd = [...t.rows[0].cells].map(c => c.textContent);
     [...t.rows].slice(1).forEach(r => [...r.cells].forEach((c, i) => c.dataset.l = hd[i] || '')); });
   const nf = st.country.length + st.dec.length + st.sex.length + st.sty.length + (st.canon ? 1 : 0);
   $('#menu .badge').textContent = nf || '';
   $('#menu').setAttribute('aria-label', T('Filtres', 'Filters') + (nf ? ` (${nf})` : ''));
+  const rm = $('#resMore'); if (rm) rm.onclick = () => { const y = window.scrollY; resultLimit += 300; render(); window.scrollTo(0, y); };
   const cm = $('#chartMore'); if (cm) cm.onclick = () => { const y = window.scrollY; chartLimit += 100; render(); window.scrollTo(0, y); };
   const c = $('#clearf'); if (c) c.onclick = e => { e.preventDefault(); $('#reset').click(); };
 }
@@ -521,11 +529,12 @@ function onFilter() {
 }
 ['#fCanon'].forEach(s => $(s).addEventListener('change', onFilter));
 document.querySelectorAll('#fSex input').forEach(i => i.addEventListener('change', onFilter));
-$('#brand').onclick = e => { e.preventDefault(); st.country = []; st.dec = []; st.sex = []; st.sty = []; st.canon = '';
+const resetFilters = () => { st.country = []; st.dec = []; st.sex = []; st.sty = []; st.canon = ''; resultLimit = 300; };
+$('#brand').onclick = e => { e.preventDefault(); resetFilters();
   if (route() !== '#/') go('#/'); else render(); };
-$('#reset').onclick = () => { st.country = []; st.dec = []; st.sex = []; st.sty = []; st.canon = ''; render(); };
+$('#reset').onclick = () => { resetFilters(); render(); };
 // au hasard : filtres réinitialisés, puis un artiste tiré dans toute la base
-$('#rnd').onclick = () => { st.country = []; st.dec = []; st.sex = []; st.sty = []; st.canon = '';
+$('#rnd').onclick = () => { resetFilters();
   const l = DB.artists, h = '#/a/' + l[Math.floor(Math.random() * l.length)].id;
   go(h); };
 window.addEventListener('hashchange', () => { if (PATHS) { if (location.hash.startsWith('#/')) go(location.hash, true); return; }
@@ -611,4 +620,5 @@ $('#sugg').addEventListener('click', () => setTimeout(close, 0));
 document.addEventListener('click', e => { if (!e.target.closest('.searchwrap')) { $('#sugg').classList.remove('open'); $('#q').setAttribute('aria-expanded', 'false'); } });
 // « / » : aller à la recherche, sauf en tapant dans un champ
 document.addEventListener('keydown', e => { if (e.key === '/' && !e.target.closest('input, textarea, select, [contenteditable]')) { e.preventDefault(); $('#q').focus(); } });
+fixLinks(document);  // liens fixes de l'en-tête et de la colonne (une fois)
 render();
