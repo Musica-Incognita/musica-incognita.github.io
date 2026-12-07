@@ -12,7 +12,7 @@ Environ 4 300 artistes, 457 sous-genres répartis en 21 familles, 184 pays.
 ## Utilisation
 
 Ouvrir `index.html` dans un navigateur. Aucun serveur n'est nécessaire : les données sont intégrées dans la page.
-Les polices (Archivo, Inter) viennent de Google Fonts ; hors ligne, la page s'affiche avec les polices du système.
+Les polices (Archivo, Inter) sont hébergées avec le site (`assets/fonts/`) : aucune requête vers un service tiers, et la page fonctionne aussi hors ligne.
 
 - **Filtres** : pays, composition (♀ féminin, ♀♂ mixte, ♂ masculin, ⚲ non binaire), album classé ★, décennie de
   l'album, styles (familles et sous-genres à cocher ; cocher une famille coche tous ses sous-genres). Ils s'appliquent à la page affichée. Plusieurs valeurs d'un même filtre se combinent en OU (France ou Japon),

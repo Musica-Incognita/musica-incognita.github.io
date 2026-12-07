@@ -56,6 +56,9 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
   changement de composant : `python3 scripts/catalogue.py` (catalogue `docs/design-system/catalogue.html`).
 - Logo : disque vinyle à étiquette roue chromatique (token `--logo`, aussi devant le titre du site), `scripts/logo.py` -> `assets/logo.svg` ;
   PNG 32/180/512 rendus depuis le SVG avec Chromium (fond transparent) puis réduits. Favicon déclaré dans `src/index.html`.
+- Polices Archivo et Inter auto-hébergées (`assets/fonts/*.woff2`, `@font-face` en tête de `src/style.css`,
+  licence OFL) : pas de Google Fonts ni d'autre requête vers un tiers. Une graisse ou un alphabet en plus se
+  télécharge depuis l'API Google Fonts (CSS2, agent utilisateur générique) et s'ajoute aux `@font-face`.
 - Icônes de composition en SVG (`ICO`), pas en caractères Unicode (alignement).
 - Drapeaux : emoji de pays dessinés par la police `assets/fonts/TwemojiCountryFlags.woff2` (Twemoji, CC BY 4.0, crédit
   dans un commentaire HTML et le README, pas dans le pied de page), chargée par le `@font-face` de `src/style.css`

@@ -116,7 +116,11 @@ Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 | `--txt` | `"Inter", system-ui, -apple-system, "Segoe UI", sans-serif` (texte) |
 | `--flag` | `"Twemoji Country Flags"` (drapeaux seulement) |
 
-Graisses chargées : Archivo 500, 700, 800 ; Inter 400, 500, 600, 700.
+Polices auto-hébergées dans `assets/fonts/` (aucune requête vers Google), déclarées par les `@font-face` en tête de
+`src/style.css` : fichiers variables, un par alphabet (latin, latin étendu, vietnamien ; plus cyrillique et grec pour
+Inter), chacun téléchargé seulement si la page contient un caractère de sa plage. Les deux fichiers latins sont
+préchargés (`<link rel="preload">` dans `src/index.html`). Graisses disponibles : Archivo 700 à 800 ; Inter 400 à 700.
+Licences : `assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`.
 
 **Graisses**
 

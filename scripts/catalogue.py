@@ -76,8 +76,6 @@ def main():
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Catalogue des composants — Musica Incognita</title>
 <link rel="icon" href="../../assets/logo.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/app.css">
 <link rel="stylesheet" href="catalogue.css">
 </head>
