@@ -43,11 +43,9 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
   Filtres dans la query string (`country`, `sex`, `dec`, `sty` = sous-genres, `canon`).
 - Une couleur fixe par famille (`FAM_COLOR` : teinte oklch, ou ton noir/marron/bordeaux/olive/pétrole/ardoise, gamme par colonne de l’accueil) reprise sur ses pages ; mode sombre via `light-dark()`. `--fc` pour le
   texte et les filets, `--fs` pour les aplats sous texte blanc, `--tint` pour les fonds.
-- Design system : artefact « Musica Incognita — Design system » (slug `1fb40df2-cbc7-4818-8dda-28197312dc9a`), mêmes
-  noms que les variables CSS. Aucune valeur en dur ni attribut `style` : échelles `--s-*` (pas de 4px), `--t-*`,
-  `--r-sm/md/pill`, `--control-h` ; réutiliser `.btn`, les pastilles (`.tag`, `ul.inl li`), les menus flottants.
-  Après un changement de style, mettre à jour l'artefact (tokens.json, components/bundle.css = CSS du site sans le
-  bloc `:root` des tokens).
+- Design system : les tokens sont les variables CSS du bloc `:root` de `src/template.html`. Aucune valeur en dur ni
+  attribut `style` : échelles `--s-*` (pas de 4px), `--t-*`, `--r-sm/md/pill`, `--control-h` ; réutiliser `.btn`, les
+  pastilles (`.tag`, `ul.inl li`), les menus flottants.
 - Icônes de composition en SVG (`ICO`), pas en caractères Unicode (alignement).
 - Drapeaux : emoji de pays dessinés par la police `assets/fonts/TwemojiCountryFlags.woff2` (Twemoji, CC BY 4.0, crédit
   dans un commentaire HTML et le README, pas dans le pied de page), intégrée en base64 par `build.py` à la place de `/*__FLAGFONT__*/`. `countryF(c)` renvoie
@@ -63,9 +61,7 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
 
 ## Publication
 
-- Publication sur claude.ai : artefact dont le slug est dans `.artifact.json`. Il est public : republier avec
-  `shared_live: "public"` et `artifact_title: "Musica Incognita"`, en partant de la version en ligne.
-- GitHub Pages : dépôt `Musica-Incognita/musica-incognita.github.io` (remote `origin`, clé SSH dédiée via l'hôte
+- Seule publication : GitHub Pages (plus d'artefacts claude.ai, par choix de l'utilisateur). Dépôt `Musica-Incognita/musica-incognita.github.io` (remote `origin`, clé SSH dédiée via l'hôte
   `github-musicaincognita` de `~/.ssh/config`), servi depuis la racine de `main` sur https://musica-incognita.github.io/ ;
   `index.html` doit être committé à jour, puis `git push`. Commits signés Musica-Incognita (adresse noreply GitHub).
 
