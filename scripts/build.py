@@ -223,6 +223,12 @@ CHART_LISTS = {
     "Hammer 10s": ("Metal Hammer, The 50 Best Metal Albums of the 2010s (vote des lecteurs)", "Metal Hammer 2010s"),
     "Ventes": ("Wikipédia, List of best-selling albums (ventes mondiales, ordre de la liste)", "Meilleures ventes"),
 }
+SALES_LISTS = {"Ventes"}  # classements de ventes, pas de critique : hors des « albums les plus cités par la critique »
+
+
+def publishers(lists=CHART_LISTS):
+    """Éditeurs des classements critiques, dans l'ordre de CHART_LISTS (le nom complet commence par l'éditeur)."""
+    return list(dict.fromkeys(name.split(",")[0] for k, (name, _) in lists.items() if k not in SALES_LISTS))
 
 # adresse de chaque classement, citée sur la page « À propos »
 RS, P4K = "https://www.rollingstone.com/music/music-lists/", "https://pitchfork.com/features/lists-and-guides/"
@@ -546,7 +552,9 @@ def aggregate_charts(artists):
     for g in out:
         for k in ("_k", "_w", "tn", "key", "an", "num", "aid", "ys"):
             g.pop(k, None)
-    return {"lists": [{"id": k, "name": v[0], "short": v[1], "u": CHART_URL[k], "n": sum(1 for e in entries if e["list"] == k)} for k, v in CHART_LISTS.items()],
+    return {"lists": [{"id": k, "name": v[0], "short": v[1], "u": CHART_URL[k], "n": sum(1 for e in entries if e["list"] == k),
+                       **({"sales": 1} if k in SALES_LISTS else {})} for k, v in CHART_LISTS.items()],
+            "publishers": publishers(),
             "albums": out}
 
 
@@ -593,7 +601,7 @@ def pages(db):
                         desc=clip(f"{where}. Start with: {albums}." + (f" Related: {rel}." if rel else ""), 220)))
     out.append(dict(route="#/classements", title="Album ranking", img=image(),
                     desc=f"The albums cited in at least two of {len(db['charts']['lists'])} published album rankings "
-                         "(Rolling Stone, Pitchfork, NME, Paste, Apple Music, Metal Hammer, best-selling albums), in one ranking."))
+                         f"({', '.join(publishers())}, best-selling albums), in one ranking."))
     out.append(dict(route="#/a-propos", title="About", img=image(),
                     desc=f"Sources, licenses and data updates of Musica Incognita, a personal selection of "
                          f"{st['subgenres']} subgenres and {st['artists']:,} artists."))
@@ -810,6 +818,9 @@ def main():
             "mb": sum(1 for a in artists.values() if a.get("mbid")),
             "verifiedAlbums": sum(1 for a in artists.values() for x in a["albums"] if x.get("v")),
             "updated": data_date(),
+            # données ListenBrainz publiées (auditeurs, albums écoutés, artistes proches par auditeurs communs) :
+            # sans LISTENBRAINZ_TOKEN, aucune, et la page ne les annonce pas
+            "lb": int(any(a.get("pop") or a.get("lbTop") or any("l" in why for _, why in a.get("sim", [])) for a in artists.values())),
         },
     }
     (ROOT / "data" / "db.json").write_text(json.dumps(db, ensure_ascii=False, indent=0), encoding="utf-8")

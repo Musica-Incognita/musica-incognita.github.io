@@ -302,7 +302,8 @@ function aboutPage() {
   const s = DB.stats, d = s.updated && new Date(s.updated + 'T12:00:00');
   const src = [
     [ext('https://musicbrainz.org/', 'MusicBrainz'), T('Pays, dates, identifiants et discographies des artistes et des albums', 'Countries, dates, identifiers and discographies of artists and albums'), 'CC0'],
-    [ext('https://listenbrainz.org/', 'ListenBrainz'), T('Popularité des albums et artistes similaires', 'Album popularity and similar artists'), 'CC0'],
+    // ListenBrainz cité seulement si ses données sont publiées (étapes lb* d'enrich.py, LISTENBRAINZ_TOKEN)
+    ...(s.lb ? [[ext('https://listenbrainz.org/', 'ListenBrainz'), T('Popularité des albums et artistes similaires', 'Album popularity and similar artists'), 'CC0']] : []),
     [ext('https://en.wikipedia.org/wiki/List_of_best-selling_albums', 'Wikipedia'), T('Liste des albums les plus vendus ; catégories pour repérer les artistes non binaires', 'List of best-selling albums; categories to identify non-binary artists'), 'CC BY-SA 4.0'],
     [ext('https://gueuleuses.com/', 'gueuleuses.com'), T('Groupes metal et punk à chanteuses au chant saturé', 'Metal and punk bands with female harsh vocalists'), '—'],
     [T('Spotify, Tidal', 'Spotify, Tidal'), T('Liens de recherche pour écouter (aucune donnée reprise)', 'Search links to listen (no data reused)'), '—']];
@@ -379,14 +380,16 @@ function famPage(id) {
   const all = Object.keys(pos).map(x => A[x]).filter(a => pass(a));
   const top = all.slice().sort((a, b) => (b.pop || 0) - (a.pop || 0) || pos[a.id].i - pos[b.id].i || a.order - b.order).slice(0, 25);
   const albs = [];
-  all.forEach(a => a.albums.forEach(x => { if (x.c) albs.push({ a, x, n: x.c.length, best: Math.min(...x.c.map(c => +c.split('#')[1] || 999)) }); }));
+  // critique seulement : les classements de ventes ne comptent pas dans les citations
+  const sales = new Set(DB.charts.lists.filter(l => l.sales).map(l => l.id)), crit = x => (x.c || []).filter(c => !sales.has(c.replace(/ #\d+$/, '')));
+  all.forEach(a => a.albums.forEach(x => { const c = crit(x); if (c.length) albs.push({ a, x, n: c.length, best: Math.min(...c.map(c => +c.split('#')[1] || 999)) }); }));
   albs.sort((p, q) => q.n - p.n || p.best - q.best);
   return `<div class="crumb"><a href="#/">${T('Accueil', 'Home')}</a> › ${esc(f.name)}</div><h2>${esc(f.name)}</h2>
    <div class="sub-t">${T('Portail', 'Portal')} · ${f.subs.length} ${T('sous-genres', 'subgenres')} · ${Object.keys(pos).length} ${T('artistes', 'artists')}</div>
    <div class="clip"><p class="lead">${T('Sous-genres : ', 'Subgenres: ')}${f.subs.map(sLink).join(' · ')}.</p></div>
-   <h3>${T('Artistes les plus populaires', 'Most popular artists')} <small>· ${T('tous sous-genres confondus', 'all subgenres')}</small></h3>
+   <h3>${DB.stats.lb ? T('Artistes les plus populaires', 'Most popular artists') : T('Artistes clés', 'Key artists')} <small>· ${T('tous sous-genres confondus', 'all subgenres')}</small></h3>
    ${artistTable(top, a => pos[a.id].sid, 'sub')}
-   ${albs.length ? `<h3>${T('Albums les plus cités par la critique', 'Albums most cited by critics')} <small>· Rolling Stone, Pitchfork, NME, Paste, Apple Music, Metal Hammer</small></h3>
+   ${albs.length ? `<h3>${T('Albums les plus cités par la critique', 'Albums most cited by critics')} <small>· ${esc(DB.charts.publishers.join(', '))}</small></h3>
    <ol class="al">${albs.slice(0, 10).map(o => `<li><i>${esc(o.x.t)}</i> (${o.x.y}) — ${aLink(o.a)}${o.x.c.map(ctag).join(' ')}${listen(o.a, o.x)}</li>`).join('')}</ol>` : ''}
    <h3>${T('Sous-genres', 'Subgenres')}</h3>
    <table class="wt"><tr><th>${T('Sous-genre', 'Subgenre')}</th><th>${T('Période', 'Period')}</th><th>Description</th><th>${T('Artistes clés', 'Key artists')}</th></tr>${f.subs.map(sid => { const s = S[sid]; const ar = s.artists.map(x => A[x]).filter(a => pass(a));

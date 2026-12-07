@@ -57,7 +57,7 @@ Documentation : [format des données et procédures](docs/donnees.md) · [design
 
 - Code : [MIT](LICENSE). Contenu éditorial (sélection, descriptions, traductions) : [CC BY 4.0](LICENSE-DATA.md), en
   citant « Musica Incognita, https://musica-incognita.github.io/ ».
-- Données : [MusicBrainz](https://musicbrainz.org/) et [ListenBrainz](https://listenbrainz.org/) (CC0), Wikipédia
+- Données : [MusicBrainz](https://musicbrainz.org/) (CC0 ; [ListenBrainz](https://listenbrainz.org/), CC0 aussi, quand ses étapes facultatives sont lancées), Wikipédia
   (CC BY-SA 4.0), classements (propriété de leurs éditeurs, cités en référence) ; détail dans
   [LICENSE-DATA.md](LICENSE-DATA.md).
 - Drapeaux : [Twemoji](https://github.com/twitter/twemoji) (© Twitter, Inc. et contributeurs, CC BY 4.0). Polices :

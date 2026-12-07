@@ -56,7 +56,7 @@ Documentation, in French: [data format and procedures](docs/donnees.md) · [desi
 
 - Code: [MIT](LICENSE). Editorial content (selection, descriptions, translations): [CC BY 4.0](LICENSE-DATA.md);
   please credit “Musica Incognita, https://musica-incognita.github.io/”.
-- Data: [MusicBrainz](https://musicbrainz.org/) and [ListenBrainz](https://listenbrainz.org/) (CC0), Wikipedia
+- Data: [MusicBrainz](https://musicbrainz.org/) (CC0; [ListenBrainz](https://listenbrainz.org/), also CC0, when its optional steps are run), Wikipedia
   (CC BY-SA 4.0), rankings (owned by their publishers, cited for reference); details in [LICENSE-DATA.md](LICENSE-DATA.md).
 - Flags: [Twemoji](https://github.com/twitter/twemoji) (© Twitter, Inc. and contributors, CC BY 4.0). Fonts:
   [Archivo](https://github.com/Omnibus-Type/Archivo) and [Inter](https://github.com/rsms/inter) (SIL Open Font License 1.1).

@@ -47,7 +47,7 @@ MusicBrainz ──────┴─ enrich.py ─→ data/cache/*.json, raw/*.j
 |---|---|
 | Sélection éditoriale (`data/seeds/*.txt`) | Familles, sous-genres, artistes, albums d'entrée, liens entre artistes, pays, composition |
 | [MusicBrainz](https://musicbrainz.org) (CC0) | Identification des artistes, existence et année des albums, contrôle du pays et du genre, date « Actif depuis » (groupes) ou de naissance (artistes solo), nombre d'albums studio |
-| [ListenBrainz](https://listenbrainz.org) (CC0) | Popularité, albums les plus écoutés, artistes similaires (nécessite `LISTENBRAINZ_TOKEN`) |
+| [ListenBrainz](https://listenbrainz.org) (CC0) | Popularité, albums les plus écoutés, artistes similaires. Seulement avec `LISTENBRAINZ_TOKEN` (étapes `lb*`) : sans données ListenBrainz (cas actuel), la page « À propos » ne le cite pas et la page de famille titre « Artistes clés » au lieu de « Artistes les plus populaires » (`stats.lb`) |
 | Rolling Stone 500 (2020), 2000s (2011), XXIe siècle (2025) | Positions des albums : badges ★ et classement agrégé |
 | Pitchfork : années 60, 70, 80, 90, 2000, 2010 | Idem |
 | NME 500 (2013), Paste 300 (2024), Apple Music 100 (2024) | Idem |
