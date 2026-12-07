@@ -193,15 +193,22 @@ function multi(sel, key, values, counts, label, pre = () => '') {
   box.querySelector('.sel').innerHTML = st[key].map(v => `<span>${pre(v) ? pre(v) + '\u00a0' : ''}${esc(label(v))}<b data-v="${esc(v)}" title="${T('Retirer', 'Remove')}">×</b></span>`).join('');
   if (box.dataset.init) return;
   box.dataset.init = 1;
-  const toggle = v => { st[key] = st[key].includes(v) ? st[key].filter(x => x !== v) : st[key].concat(v); render(); };
+  // render() reconstruit la liste : la case cochée au clavier retrouve le focus, la liste reste ouverte
+  const toggle = v => { const kb = dd.contains(document.activeElement);
+    st[key] = st[key].includes(v) ? st[key].filter(x => x !== v) : st[key].concat(v); render();
+    if (kb) (dd.querySelector(`input[data-v="${CSS.escape(v)}"]`) || inp).focus(); };
   inp.addEventListener('focus', () => box.classList.add('open'));
+  inp.addEventListener('click', () => box.classList.add('open'));
   inp.addEventListener('input', () => { box.classList.add('open'); fillSelects(); });
   inp.addEventListener('keydown', e => { if (e.key === 'Escape') { box.classList.remove('open'); inp.blur(); }
     if (e.key === 'Enter') { const f = dd.querySelector('input'); if (f) { toggle(f.dataset.v); inp.value = ''; fillSelects(); } } });
   dd.addEventListener('mousedown', e => e.preventDefault());
-  dd.addEventListener('click', e => { const c = e.target.closest('label'); if (!c) return; e.preventDefault(); toggle(c.querySelector('input').dataset.v); });
-  box.querySelector('.sel').addEventListener('click', e => { if (e.target.dataset.v) toggle(e.target.dataset.v); });
-  document.addEventListener('click', e => { if (!box.contains(e.target)) { box.classList.remove('open'); if (inp.value) { inp.value = ''; fillSelects(); } } });
+  dd.addEventListener('click', e => { const c = e.target.closest('label'); if (!c) return; e.preventDefault(); e.stopPropagation();
+    if (inp.value) inp.value = ''; toggle(c.querySelector('input').dataset.v); });
+  dd.addEventListener('keydown', e => { if (e.key === 'Escape') { inp.focus(); box.classList.remove('open'); } });
+  box.querySelector('.sel').addEventListener('click', e => { if (e.target.dataset.v) { e.stopPropagation(); toggle(e.target.dataset.v); } });
+  // élément retiré du document par render() : ce n'est pas un clic à l'extérieur
+  document.addEventListener('click', e => { if (e.target.isConnected && !box.contains(e.target)) { box.classList.remove('open'); if (inp.value) { inp.value = ''; fillSelects(); } } });
 }
 
 // ---------- rendus ----------
