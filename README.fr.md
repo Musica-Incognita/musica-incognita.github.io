@@ -1,5 +1,11 @@
 # Musica Incognita
 
+*[English](README.md) · Français*
+
+**→ https://musica-incognita.github.io/**
+
+![Accueil de Musica Incognita](docs/design-system/captures/web-accueil.png)
+
 Un site statique pour **découvrir des styles musicaux** : pour chaque sous-genre précis (jungle, city pop, éthio-jazz,
 coldwave, blackgaze…), les artistes incontournables ; pour chaque artiste, **les albums par lesquels commencer** et des
 **liens vers des artistes et des scènes voisines**.
@@ -33,8 +39,8 @@ Les polices (Archivo, Inter) sont hébergées avec le site (`assets/fonts/`) : a
 
 ## Publication
 
-Le site est en ligne sur https://musica-incognita.github.io/ (dépôt `Musica-Incognita/musica-incognita.github.io`,
-servi depuis la racine de `main`). Pas d'étape de build côté GitHub : il suffit de pousser `main`.
+Le site est en ligne sur https://musica-incognita.github.io/ (GitHub Pages, servi depuis la racine de `main`). Pas
+d'étape de build côté GitHub : il suffit de pousser `main`.
 
 Fichiers générés par `python3 scripts/build.py` à partir de `src/` et `data/` :
 
@@ -43,15 +49,18 @@ index.html          page (structure)
 assets/app.css      style        (copie de src/style.css)
 assets/app.js       code         (copie de src/app.js)
 assets/db.js        données      (window.MI_DB, base compacte)
-assets/fonts/       police des drapeaux
-assets/logo.svg     logo (onglet et en-tête, thèmes clair et sombre), généré par scripts/logo.py ; logo-32/180/512.png : versions PNG (512 = avatar)
+404.html            page introuvable de GitHub Pages (copie de src/404.html)
+assets/fonts/       polices Archivo, Inter (licence OFL) et drapeaux
+assets/logo.svg     logo (onglet et en-tête), généré par scripts/logo.py ; logo-32/180/192/512.png : versions PNG
+assets/og.png       image d'aperçu des liens partagés, générée par scripts/og.py
+assets/site.webmanifest  manifeste (installation sur l'écran d'accueil d'un téléphone)
 ```
 
 Chaque fichier est appelé avec `?v=<empreinte>` : après une mise à jour, les visiteurs ne retéléchargent que ce qui a
 changé. La page fonctionne aussi hors ligne, en ouvrant `index.html` par double-clic.
 
 Le fichier `.nojekyll` désactive le traitement Jekyll (inutile ici). Après chaque modification des données, relancer
-`python3 scripts/build.py` et committer le nouvel `index.html`.
+`python3 scripts/build.py` et committer `index.html` et `assets/`.
 
 Les pages téléchargées pour lire les classements (`data/cache/raw/canon/`) sont exclues du dépôt : ce sont des copies
 de sites tiers. `scripts/canon.py` les télécharge de nouveau si besoin.
@@ -71,7 +80,8 @@ de sites tiers. `scripts/canon.py` les télécharge de nouveau si besoin.
 | [gueuleuses.com](https://gueuleuses.com/) | Groupes metal et punk à chanteuses au chant saturé (sélection des plus connus) |
 | Catégories Wikipédia, MusicBrainz | Artistes non binaires (code `nb`) |
 
-Seuls l'artiste, le titre, l'année et la position sont repris des classements, avec la source citée sur chaque badge.
+Seuls l'artiste, le titre, l'année et la position sont repris des classements, avec la source citée sur chaque badge
+et, avec un lien vers chaque liste, sur la page « À propos » du site (`#/a-propos`).
 RateYourMusic n'a pas pu être utilisé : le site bloque tout accès automatisé.
 
 ### Classement agrégé
@@ -135,8 +145,10 @@ index.html, assets/      site généré (ne pas modifier à la main)
 src/index.html          structure de la page
 src/style.css           style (tokens du design system dans :root)
 src/app.js              code de l'interface
+src/404.html            page introuvable
 docs/design-system/     design system : fondations, composants (échelle xs à xl), catalogue.html (scripts/catalogue.py)
-scripts/build.py        seeds + caches -> data/db.json + site (index.html, assets/)
+scripts/build.py        seeds + caches -> data/db.json + site (index.html, 404.html, assets/)
+scripts/logo.py, og.py  logo, image d'aperçu
 scripts/enrich.py       requêtes MusicBrainz / ListenBrainz
 scripts/canon.py        lecture des classements
 data/seeds/             sélection éditoriale
@@ -144,6 +156,19 @@ data/i18n/en.json       traduction anglaise des données
 data/cache/             réponses MusicBrainz/ListenBrainz et entrées de classement
 ```
 
+## Licences
+
+- Code (`src/`, `scripts/`, site généré) : [MIT](LICENSE).
+- Contenu éditorial (sélection des styles, artistes et albums, descriptions, traductions) :
+  [CC BY 4.0](LICENSE-DATA.md), en citant « Musica Incognita, https://musica-incognita.github.io/ ».
+- Données de tiers : MusicBrainz et ListenBrainz (CC0), Wikipédia (CC BY-SA 4.0), classements (propriété de leurs
+  éditeurs, cités en référence). Détail dans [LICENSE-DATA.md](LICENSE-DATA.md).
+
 ## Crédits
 
-Drapeaux des pays : [Twemoji](https://github.com/twitter/twemoji) (© Twitter, Inc. et contributeurs), licence [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), via la police « Twemoji Country Flags » (`assets/fonts/`).
+- Drapeaux des pays : [Twemoji](https://github.com/twitter/twemoji) (© Twitter, Inc. et contributeurs), licence
+  [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), via la police « Twemoji Country Flags » (`assets/fonts/`).
+- Polices : [Archivo](https://github.com/Omnibus-Type/Archivo) et [Inter](https://github.com/rsms/inter), licence
+  [SIL Open Font License 1.1](https://openfontlicense.org/) (`assets/fonts/OFL-*.txt`).
+- Données : [MusicBrainz](https://musicbrainz.org/), [ListenBrainz](https://listenbrainz.org/), Wikipédia et les
+  classements listés plus haut.
