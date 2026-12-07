@@ -115,7 +115,7 @@ function go(r, replace) {
   if (!PATHS) { if (location.hash === r) render(); else location.hash = r; return; }  // hashchange fait le reste
   const u = toPath(r) + location.search;
   if (replace) history.replaceState(null, '', u); else if (location.pathname + location.search !== u) history.pushState(null, '', u);
-  document.body.classList.remove('nav'); render(); if (!replace) window.scrollTo(0, 0);
+  drawer(false); render(); if (!replace) { window.scrollTo(0, 0); focusPage(); }
 }
 // liens internes écrits #/… dans le code : vrais chemins en ligne (copier le lien, nouvel onglet, robots)
 const fixLinks = root => { if (PATHS) root.querySelectorAll('a[href^="#/"]').forEach(a => a.setAttribute('href', toPath(a.getAttribute('href')))); };
@@ -208,12 +208,12 @@ function multi(sel, key, values, counts, label, pre = () => '') {
   inp.addEventListener('focus', () => show(true));
   inp.addEventListener('click', () => show(true));
   inp.addEventListener('input', () => { show(true); fillSelects(); });
-  inp.addEventListener('keydown', e => { if (e.key === 'Escape') { show(false); inp.blur(); }
+  inp.addEventListener('keydown', e => { if (e.key === 'Escape' && box.classList.contains('open')) { e.stopPropagation(); show(false); }
     if (e.key === 'Enter') { const f = dd.querySelector('input'); if (f) { toggle(f.dataset.v); inp.value = ''; fillSelects(); } } });
   dd.addEventListener('mousedown', e => e.preventDefault());
   dd.addEventListener('click', e => { const c = e.target.closest('label'); if (!c) return; e.preventDefault(); e.stopPropagation();
     if (inp.value) inp.value = ''; toggle(c.querySelector('input').dataset.v); });
-  dd.addEventListener('keydown', e => { if (e.key === 'Escape') { inp.focus(); show(false); } });
+  dd.addEventListener('keydown', e => { if (e.key === 'Escape') { e.stopPropagation(); inp.focus(); show(false); } });
   box.querySelector('.sel').addEventListener('click', e => { if (e.target.dataset.v) { e.stopPropagation(); toggle(e.target.dataset.v); } });
   // élément retiré du document par render() : ce n'est pas un clic à l'extérieur
   document.addEventListener('click', e => { if (e.target.isConnected && !box.contains(e.target)) { show(false); if (inp.value) { inp.value = ''; fillSelects(); } } });
@@ -526,8 +526,8 @@ $('#rnd').onclick = () => { st.country = []; st.dec = []; st.sex = []; st.sty = 
   const l = DB.artists, h = '#/a/' + l[Math.floor(Math.random() * l.length)].id;
   go(h); };
 window.addEventListener('hashchange', () => { if (PATHS) { if (location.hash.startsWith('#/')) go(location.hash, true); return; }
-  document.body.classList.remove('nav'); readFilters(); render(); window.scrollTo(0, 0); });
-if (PATHS) window.addEventListener('popstate', () => { document.body.classList.remove('nav'); readFilters(); render(); });
+  drawer(false); readFilters(); render(); window.scrollTo(0, 0); focusPage(); });
+if (PATHS) window.addEventListener('popstate', () => { drawer(false); readFilters(); render(); focusPage(); });
 // en ligne : un clic sur un lien interne change de page sans recharger (clic du milieu, Ctrl, Cmd : comportement normal)
 document.addEventListener('click', e => {
   if (!PATHS || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
@@ -535,13 +535,27 @@ document.addEventListener('click', e => {
   const p = a.getAttribute('href').split('?')[0];
   if (/^\/(assets|docs)\//.test(p) || /\.[a-z0-9]+$/i.test(p)) return;
   e.preventDefault(); go(p); });
-$('#menu').onclick = () => document.body.classList.add('nav');
+// mobile : tiroir des filtres. Fermé, ses champs sont hors d'atteinte (inert) ; ouvert, c'est le reste de la page
+const mobile = matchMedia('(max-width:800px)');
+function drawer(open, focus) {
+  const was = document.body.classList.contains('nav');
+  document.body.classList.toggle('nav', open); $('#menu').setAttribute('aria-expanded', open);
+  $('#side').inert = mobile.matches && !open;
+  document.querySelectorAll('header, main, footer').forEach(x => x.inert = open);
+  if (focus && open) $('#close').focus(); else if (focus && was && !open) $('#menu').focus();
+}
+drawer(false);
+mobile.addEventListener('change', () => drawer(false));
+$('#menu').onclick = () => drawer(true, true);
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && document.body.classList.contains('nav')) drawer(false, true); });
+// après une navigation : focus sur le titre de la nouvelle page (clavier, lecteur d'écran)
+function focusPage() { const h = $('#main h2'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); } }
 // ordinateur : colonne des filtres repliable (menu burger), état mémorisé
 function sideState(off) { document.body.classList.toggle('side-off', off); const b = $('#burger'); b.setAttribute('aria-expanded', !off);
   b.dataset.frTitle = off ? 'Afficher les filtres' : 'Masquer les filtres'; b.dataset.enTitle = off ? 'Show filters' : 'Hide filters'; b.title = T(b.dataset.frTitle, b.dataset.enTitle); }
 sideState(store.get('mi-side') === 'off');
 $('#burger').onclick = () => { const off = !document.body.classList.contains('side-off'); sideState(off); store.set('mi-side', off ? 'off' : 'on'); };
-$('#close').onclick = $('#ov').onclick = () => document.body.classList.remove('nav');
+$('#close').onclick = $('#ov').onclick = () => drawer(false, true);
 
 // ---------- recherche ----------
 const IDX = [];
