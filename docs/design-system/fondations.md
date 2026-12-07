@@ -25,13 +25,13 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 | Token | Clair | Sombre | Usage |
 |---|---|---|---|
 | `--bg` | `#ffffff` | `#121214` | Fond du contenu, de l'en-tête, des boutons |
-| `--page` | `#f4f4f6` | `#0c0c0e` | Fond de la page (colonne des filtres) |
+| `--page` | `#f4f4f7` | `#0c0c0e` | Fond de la page (colonne des filtres) |
 | `--fg` | `#16161a` | `#ececf0` | Texte principal |
 | `--mut` | `#62626c` | `#a2a2ae` | Texte secondaire, compteurs, libellés |
 | `--line` | `#e4e4ea` | `#2a2a31` | Filets, bordures de boutons et pastilles |
 | `--line-strong` | `#8e8e98` | `#686874` | Bordure des champs de saisie |
-| `--soft` | `#f1f1f5` | `#1c1c21` | Survol dans les menus flottants |
-| `--box` | `#f7f7fa` | `#18181c` | Fonds discrets : infobox, survol des lignes, pastilles d'artistes, bandeau d'accueil |
+| `--soft` | `#eaeaef` | `#1c1c21` | Survol dans les menus flottants et des boutons discrets |
+| `--box` | `#f4f4f7` | `#18181c` | Fonds discrets : infobox, survol des lignes, pastilles d'artistes, bandeau d'accueil |
 | `--tile` | `#ffffff` | `#2a2a31` | Base des cartes de famille en sombre |
 | `--input` | `#fff` | `#1a1a1f` | Fond des champs et des menus flottants |
 | `--link` | `#2b3cf0` | `#9aa5ff` | Liens, focus, cases cochées, badge du bouton Filtres |
@@ -45,6 +45,20 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 | `--shade` | `#000` | (identique) | Couleur de base des ombres et du voile |
 | `--scrim` | `--shade` à 47 % | (identique) | Voile derrière le tiroir des filtres (mobile) |
 | `--logo` | `url(logo.svg)` | `url(logo.svg)` | Logo devant le titre du site (le même dans les deux thèmes) |
+
+Gris clairs : trois paliers nettement distincts (écart perçu ΔE OKLab × 100), pas de gris intermédiaire :
+
+| Palier | Tokens | Valeur claire | Écart avec le palier précédent |
+|---|---|---|---|
+| Fond | `--bg`, `--input`, `--tile` | `#ffffff` | — |
+| Surface | `--page`, `--box` | `#f4f4f7` | 3,2 |
+| Survol | `--soft` | `#eaeaef` | 3,0 (6,2 sur blanc) |
+| Filet | `--line` | `#e4e4ea` | bordures seulement |
+
+`--page` et `--box` ont la même valeur en clair (colonne des filtres et bandeau d'accueil côte à côte) mais pas en
+sombre, où la page est plus foncée que le contenu et les fonds discrets plus clairs : deux tokens pour deux rôles.
+Avant décembre 2026, `#f7f7fa`, `#f4f4f6` et `#f1f1f5` n'étaient séparés que de 0,9 : trois gris presque identiques
+côte à côte. Un nouveau gris doit s'écarter d'au moins 2 des paliers existants, ou réutiliser l'un d'eux.
 
 ## Couleurs de famille
 
