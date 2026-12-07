@@ -15,7 +15,7 @@
   --link:light-dark(#2b3cf0,#9aa5ff);--gold:light-dark(#8f6200,#f0c050);--goldbg:light-dark(#fff4d6,#3a2e10);
   --f-f:light-dark(#b0279f,#f08ae0);--f-m:light-dark(#2f63b0,#8cb4f0);--f-n:light-dark(#18866a,#6fd6b4);
   --on-fc:#ffffff;--ink:#16161a;--scrim:#0007;
-  --logo:conic-gradient(#ff4d6d,#ffb020,#2ec27e,#2b8cf0,#9b5cf6,#ff4d6d);
+  --logo:url(logo.svg);  /* assets/logo.svg, généré par scripts/logo.py ; chemin relatif à assets/app.css */
   /* polices et texte */
   --disp:"Archivo",system-ui,sans-serif;--flag:"Twemoji Country Flags";--txt:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
   --t-xs:12px;--t-sm:13px;--t-ui:14px;--t-body:15px;--t-lead:16px;--t-md:18px;--t-lg:22px;
@@ -29,7 +29,7 @@
   --shadow-pop:0 10px 30px #0002;--shadow-drawer:2px 0 24px #0004;
   --ring:0 0 0 4px color-mix(in oklch,var(--link) 22%,transparent);
   /* dimensions */
-  --control-h:40px;--control-h-lg:48px;--icon:20px;--check:16px;
+  --control-h:40px;--control-h-lg:48px;--icon:20px;--logo-size:28px;--check:16px;
   --header-h:72px;--side-w:260px;--infobox-w:300px;--gutter:clamp(16px,3vw,40px);
   --dur:.2s}
 /* couleur de famille : --fc pour le texte et les filets (lisible sur bg et --tint), --fs pour les aplats sous texte blanc */
@@ -69,7 +69,8 @@ header{position:sticky;top:0;z-index:5;display:flex;gap:var(--s-3);align-items:c
 header h1{margin:0;font:800 var(--t-lg)/1 var(--disp);letter-spacing:var(--tr-title);white-space:nowrap}
 header h1 a{color:var(--fg)}
 header h1 a:hover{text-decoration:none}
-header h1 a::before{content:"";display:inline-block;width:var(--icon);height:var(--icon);margin-right:var(--s-2);border-radius:50%;vertical-align:-2px;background:radial-gradient(circle,var(--bg) 0 2px,#0000 2.5px),var(--logo)}
+header h1 a{display:inline-flex;align-items:center;gap:var(--s-2)}
+header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--logo-size);background:var(--logo) center/contain no-repeat}
 .searchwrap{position:relative;flex:1;max-width:720px;margin-left:var(--s-3)}
 .searchwrap .mag{position:absolute;left:var(--s-4);top:50%;transform:translateY(-50%);width:var(--icon);height:var(--icon);color:var(--mut);pointer-events:none}
 #q{width:100%;height:var(--control-h-lg);padding:0 var(--s-9);border:var(--bw) solid var(--line-strong);border-radius:var(--r-pill);background:var(--input);color:inherit;font:500 var(--t-lead) var(--txt)}

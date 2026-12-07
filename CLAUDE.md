@@ -49,7 +49,7 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
 - Design system : les tokens sont les variables CSS du bloc `:root` de `src/style.css`. Aucune valeur en dur ni
   attribut `style` : échelles `--s-*` (pas de 4px), `--t-*`, `--r-sm/md/pill`, `--control-h` ; réutiliser `.btn`, les
   pastilles (`.tag`, `ul.inl li`), les menus flottants.
-- Logo : disque vinyle à étiquette roue chromatique (couleurs de `--logo`), `scripts/logo.py` -> `assets/logo.svg` ;
+- Logo : disque vinyle à étiquette roue chromatique (token `--logo`, aussi devant le titre du site), `scripts/logo.py` -> `assets/logo.svg` ;
   PNG 32/180/512 rendus depuis le SVG avec Chromium (fond transparent) puis réduits. Favicon déclaré dans `src/index.html`.
 - Icônes de composition en SVG (`ICO`), pas en caractères Unicode (alignement).
 - Drapeaux : emoji de pays dessinés par la police `assets/fonts/TwemojiCountryFlags.woff2` (Twemoji, CC BY 4.0, crédit

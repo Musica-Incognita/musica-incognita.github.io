@@ -1,10 +1,10 @@
-"""Logo de Musica Incognita : un disque vinyle dont l'étiquette est une roue chromatique (mêmes couleurs que le
-dégradé --logo de src/style.css). Écrit assets/logo.svg ; l'avatar PNG se fait avec Chromium (voir README)."""
+"""Logo de Musica Incognita : un disque vinyle dont l'étiquette est une roue chromatique (couleurs de l'ancien
+point coloré du titre). Écrit assets/logo.svg ; l'avatar PNG se fait avec Chromium (voir README)."""
 import math
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-COLORS = ["#ff4d6d", "#ffb020", "#2ec27e", "#2b8cf0", "#9b5cf6", "#ff4d6d"]  # = --logo
+COLORS = ["#ff4d6d", "#ffb020", "#2ec27e", "#2b8cf0", "#9b5cf6", "#ff4d6d"]  # couleurs de la roue
 C, R = 256, 252          # centre et rayon du disque (viewBox 512)
 LABEL, HOLE = 128, 13    # rayon de l'étiquette (roue chromatique) et du trou central
 STEPS = 120              # secteurs de la roue : assez pour un dégradé continu
