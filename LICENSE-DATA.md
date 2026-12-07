@@ -1,0 +1,30 @@
+# Data license — Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Copyright (c) 2026 Musica Incognita
+
+The **editorial content** of Musica Incognita is licensed under the
+[Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/)
+([full legal code](https://creativecommons.org/licenses/by/4.0/legalcode)).
+
+You may share and adapt it for any purpose, including commercially, provided you give appropriate credit
+(“Musica Incognita, https://musica-incognita.github.io/”), link to the license and indicate if changes were made.
+
+## What this covers
+
+- the selection and classification of styles, subgenres and artists, and the choice of albums
+  (`data/seeds/`, `data/chart-years.json`);
+- the descriptions of subgenres and their English translations (`data/i18n/`);
+- the corresponding parts of the generated database (`data/db.json`, `assets/db.js`).
+
+The source code (everything else in this repository: `src/`, `scripts/`, generated `index.html` and `assets/app.*`)
+is licensed under the MIT License, see [LICENSE](LICENSE).
+
+## What this does not cover (third-party material)
+
+| Material | Source | License |
+|---|---|---|
+| Artist and album metadata (countries, dates, identifiers, discographies) | [MusicBrainz](https://musicbrainz.org/) | CC0 1.0 (core data) |
+| Listening statistics and similar artists | [ListenBrainz](https://listenbrainz.org/) | CC0 1.0 |
+| Album rankings (positions in published lists) | the publishers listed in the README (Rolling Stone, Pitchfork, NME, Paste, Apple Music, Metal Hammer, Wikipedia) | cited for reference; the lists belong to their publishers |
+| Country flags | [Twemoji](https://github.com/twitter/twemoji), © Twitter, Inc. and contributors | CC BY 4.0 |
+| Fonts Archivo and Inter | [Google Fonts](https://fonts.google.com/) | SIL Open Font License 1.1 (`assets/fonts/`) |
