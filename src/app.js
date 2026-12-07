@@ -125,16 +125,23 @@ if (PATHS && location.hash.startsWith('#/')) history.replaceState(null, '', toPa
 // ---------- filtres ----------
 // pays et décennies : sélection multiple, combinée en OU à l'intérieur du filtre
 const st = { country: [], sex: [], dec: [], sty: [], canon: '' };
-(() => { const u = new URLSearchParams(location.search); for (const k in st) { const v = u.get(k) || ''; st[k] = Array.isArray(st[k]) ? (v ? v.split(',') : []) : v; } })();
-if (new URLSearchParams(location.search).get('fem') && !st.sex.length) st.sex = ['f', 'x'];
-// valeurs venues de l'URL : seules les valeurs connues sont gardées (lien ancien, faute de frappe, lien forgé)
-st.country = st.country.filter(c => c in DB.countries);
-st.sex = st.sex.filter(k => ['f', 'x', 'm', 'n'].includes(k));
-st.dec = st.dec.filter(d => /^(0|1[0-9]{2}0|20[0-9]0)$/.test(d));
-st.sty = st.sty.filter(x => x in S);
-st.canon = st.canon ? '1' : '';
+// lus dans l'URL au chargement et à chaque Précédent / Suivant (chaque entrée d'historique garde ses filtres)
+function readFilters() {
+  const u = new URLSearchParams(location.search);
+  for (const k in st) { const v = u.get(k) || ''; st[k] = Array.isArray(st[k]) ? (v ? v.split(',') : []) : v; }
+  if (u.get('fem') && !st.sex.length) st.sex = ['f', 'x'];
+  // seules les valeurs connues sont gardées (lien ancien, faute de frappe, lien forgé)
+  st.country = st.country.filter(c => c in DB.countries);
+  st.sex = st.sex.filter(k => ['f', 'x', 'm', 'n'].includes(k));
+  st.dec = st.dec.filter(d => /^(0|1[0-9]{2}0|20[0-9]0)$/.test(d));
+  st.sty = st.sty.filter(x => x in S);
+  st.canon = st.canon ? '1' : '';
+}
+readFilters();
+// ?lang= reste dans l'adresse s'il y était (lien partagé dans une langue), à jour si l'on change de langue
 function saveUrl() {
-  const u = new URLSearchParams(); for (const k in st) { const v = Array.isArray(st[k]) ? st[k].join(',') : st[k]; if (v) u.set(k, v); }
+  const u = new URLSearchParams(); if (new URLSearchParams(location.search).has('lang')) u.set('lang', LANG);
+  for (const k in st) { const v = Array.isArray(st[k]) ? st[k].join(',') : st[k]; if (v) u.set(k, v); }
   const q = u.toString(); try { history.replaceState(null, '', location.pathname + (q ? '?' + q : '') + location.hash); } catch (e) { /* cadre isolé : l'URL ne peut pas être modifiée */ }
 }
 function pass(a, ignore) {
@@ -518,8 +525,8 @@ $('#rnd').onclick = () => { st.country = []; st.dec = []; st.sex = []; st.sty = 
   const l = DB.artists, h = '#/a/' + l[Math.floor(Math.random() * l.length)].id;
   go(h); };
 window.addEventListener('hashchange', () => { if (PATHS) { if (location.hash.startsWith('#/')) go(location.hash, true); return; }
-  document.body.classList.remove('nav'); render(); window.scrollTo(0, 0); });
-if (PATHS) window.addEventListener('popstate', () => { document.body.classList.remove('nav'); render(); });
+  document.body.classList.remove('nav'); readFilters(); render(); window.scrollTo(0, 0); });
+if (PATHS) window.addEventListener('popstate', () => { document.body.classList.remove('nav'); readFilters(); render(); });
 // en ligne : un clic sur un lien interne change de page sans recharger (clic du milieu, Ctrl, Cmd : comportement normal)
 document.addEventListener('click', e => {
   if (!PATHS || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;

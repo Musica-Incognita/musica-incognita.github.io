@@ -61,7 +61,8 @@ ne pas oublier :
   vrai chemin (`/a/<artiste>/`) : `fixLinks()` réécrit les liens, `go()` navigue par l'historique sans recharger, un
   ancien lien en `#/…` est converti. En `file://`, l'adresse garde le `#`. Toujours naviguer avec `go()`, jamais
   `location.hash`.
-  Filtres dans la query string (`country`, `sex`, `dec`, `sty` = sous-genres, `canon`).
+  Filtres dans la query string (`country`, `sex`, `dec`, `sty` = sous-genres, `canon`), relus par `readFilters()` au
+  chargement et à chaque Précédent / Suivant ; `?lang=` y reste s'il était présent (`saveUrl()`).
 - Une couleur fixe par famille (`FAM_COLOR` : teinte oklch, ou ton noir/marron/bordeaux/olive/pétrole/ardoise, gamme par colonne de l’accueil) reprise sur ses pages ; mode sombre via `light-dark()`. `--fc` pour le
   texte et les filets, `--fs` pour les aplats sous texte blanc, `--tint` pour les fonds.
 - Design system : décrit dans `docs/design-system/` (fondations, composants, pages, web, mobile, constats,
