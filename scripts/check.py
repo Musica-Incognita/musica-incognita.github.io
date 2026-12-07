@@ -45,6 +45,12 @@ SHOTS = [("1400,1000", "", "?lang=fr#/a/the-beatles"), ("1400,1000", "", "?lang=
          ("1400,1000", "", "?lang=fr#/classements"), ("1400,1000", "", "?lang=fr&country=FR#/f/rock"),
          ("1400,1000", "", "?lang=en#/a-propos"), ("400,1000", "", "?lang=fr#/a/the-beatles"),
          ("400,1000", "--force-dark-mode", "?lang=fr#/classements")]
+# adresses à risque : paramètres inconnus ou forgés, identifiants absents ou mal encodés. Chaque page doit s'afficher
+# sans erreur JavaScript, et aucune valeur de l'URL ne doit arriver telle quelle dans la page.
+XSS = "<img src=x onerror=document.title='XSS'>"
+ROBUST_ROUTES = ["?sty=inconnu#/", "?sex=q&country=ZZ&canon=x#/", "?dec=1975,abc#/classements", f"?dec={XSS}#/",
+                 f"?country={XSS}&sty={XSS}#/r", "#/a/inconnu", "#/g/inconnu", "#/f/inconnu", "#/a/%E0", "#/g/%",
+                 "#/inconnu", "?lang=en&sty=jungle&dec=1990&sex=f,x#/r", "#/f/bass-music-uk"]
 CHROME = ["chromium", "--headless=new", "--disable-gpu", "--no-sandbox", "--hide-scrollbars"]
 
 
@@ -154,6 +160,26 @@ def dom(site, route):
     return strip_dom(out.stdout)
 
 
+def js_errors(site):
+    """Erreurs JavaScript (console « Uncaught ») et page vide ou injectée, sur toutes les routes de référence et les
+    adresses à risque."""
+    print("== Erreurs JavaScript et adresses à risque")
+    bad = 0
+    for r in DOM_ROUTES + ROBUST_ROUTES:
+        out = subprocess.run(CHROME + ["--enable-logging=stderr", "--v=0", "--virtual-time-budget=5000", "--dump-dom",
+                                       (site / "index.html").as_uri() + r], capture_output=True, text=True)
+        errs = [m.group(1) for m in re.finditer(r'CONSOLE[^\]]*\] "(Uncaught[^"]*)"', out.stderr)]
+        if 'class="w"' not in out.stdout:
+            errs.append("page vide")
+        if "onerror=" in out.stdout or "<title>XSS" in out.stdout:
+            errs.append("valeur de l'URL injectée dans la page")
+        if errs:
+            bad += 1
+            print(f"  {r} : {' ; '.join(errs)}")
+    print(f"  {'aucune' if not bad else f'{bad} adresse(s) en erreur'} ({len(DOM_ROUTES + ROBUST_ROUTES)} adresses)")
+    return not bad
+
+
 def shot(site, size, flags, route, png):
     subprocess.run(CHROME + ["--virtual-time-budget=6000", f"--window-size={size}", *flags.split(),
                              f"--screenshot={png}", (site / "index.html").as_uri() + route], capture_output=True)
@@ -239,6 +265,7 @@ def main():
     if not args.static:
         if not shutil.which("chromium"):
             sys.exit("chromium introuvable : comparaison impossible (utiliser --static)")
+        ok &= js_errors(site_dir(ROOT))
         compare(args.ref)
         if site_dir(ROOT) != ROOT:
             path_mode(site_dir(ROOT))
