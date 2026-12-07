@@ -1,0 +1,187 @@
+# Les données de Musica Incognita
+
+Manuel de maintenance de la base : d'où viennent les données, comment les écrire, comment les vérifier. Pour
+l'interface, voir [design-system/](design-system/) ; pour l'usage du site, le [README](../README.fr.md).
+
+## Sommaire
+
+- [Chaîne de fabrication](#chaîne-de-fabrication)
+- [Sources](#sources)
+- [Format des seeds](#format-des-seeds)
+- [Conventions](#conventions)
+- [Fichiers complémentaires](#fichiers-complémentaires)
+- [Règles d'affichage](#règles-daffichage)
+- [Classement agrégé](#classement-agrégé)
+- [Rapports de contrôle](#rapports-de-contrôle)
+- [Procédures](#procédures)
+
+## Chaîne de fabrication
+
+```
+data/seeds/*.txt ─┐
+data/i18n/en.json ┤
+classements ──────┼─ canon.py ─→ data/cache/charts.json, canon.json ─┐
+MusicBrainz ──────┴─ enrich.py ─→ data/cache/*.json, raw/*.json ─────┴─ build.py ─→ data/db.json + _site/
+```
+
+| Commande | Effet |
+|---|---|
+| `python3 scripts/make.py data [étapes]` | `canon.py` (classements), puis `enrich.py` (MusicBrainz / ListenBrainz), puis `build.py`. Long, réseau |
+| `python3 scripts/make.py site` | `build.py` seul : environ 4 s, sans réseau |
+| `python3 scripts/make.py check` | construit et vérifie (voir [Rapports de contrôle](#rapports-de-contrôle)) |
+
+- `canon.py` passe avant `enrich.py` : ce dernier lit `data/cache/canon.json` pour choisir les artistes à vérifier.
+- `enrich.py` est incrémental (cache dans `data/cache/raw/`) : on peut l'arrêter et le relancer. Étapes : `mb` (artistes),
+  `mbrg` (albums), `mbdisc` (taille des discographies), `export` ; plus `lbtop`, `lbpop`, `lbsim` si
+  `LISTENBRAINZ_TOKEN` est défini. Exemple : `python3 scripts/make.py data mb mbdisc export`.
+- Variables : `MB_GAP` (secondes entre deux requêtes MusicBrainz, 1,6 par défaut) ; `MB_SCOPE=tout` pour vérifier
+  toutes les discographies. Par défaut, seules les scènes de niche (`RISKY_SUBS` dans `enrich.py`) sont vérifiées.
+  `MB_SCOPE=tout` demande plusieurs heures de requêtes : ne le lancer que volontairement.
+- Les pages des classements téléchargées par `canon.py` (`data/cache/raw/canon/`) restent hors du dépôt : ce sont des
+  copies de sites tiers, retéléchargées si besoin.
+- `data/db.json` (base complète) est généré et hors du dépôt ; la page en reçoit une version compacte (`assets/db.js`).
+
+## Sources
+
+| Source | Rôle |
+|---|---|
+| Sélection éditoriale (`data/seeds/*.txt`) | Familles, sous-genres, artistes, albums d'entrée, liens entre artistes, pays, composition |
+| [MusicBrainz](https://musicbrainz.org) (CC0) | Identification des artistes, existence et année des albums, contrôle du pays et du genre, date « Actif depuis » (groupes) ou de naissance (artistes solo), nombre d'albums studio |
+| [ListenBrainz](https://listenbrainz.org) (CC0) | Popularité, albums les plus écoutés, artistes similaires (nécessite `LISTENBRAINZ_TOKEN`) |
+| Rolling Stone 500 (2020), 2000s (2011), XXIe siècle (2025) | Positions des albums : badges ★ et classement agrégé |
+| Pitchfork : années 60, 70, 80, 90, 2000, 2010 | Idem |
+| NME 500 (2013), Paste 300 (2024), Apple Music 100 (2024) | Idem |
+| Rolling Stone Metal 100 (2017) et Hip-hop 200 (2022) ; Metal Hammer : XXIe siècle (100) et années 2010 (50, vote des lecteurs) | Idem, avec un poids réduit (classements de genre) |
+| Wikipédia, *List of best-selling albums* | Badge « Meilleures ventes » et classement agrégé (comme un classement généraliste) |
+| [gueuleuses.com](https://gueuleuses.com/) | Groupes metal et punk à chanteuses au chant saturé (sélection des plus connus) |
+| Catégories Wikipédia, MusicBrainz | Artistes non binaires (code `nb`) |
+
+Seuls l'artiste, le titre, l'année et la position sont repris des classements. La source est citée sur chaque badge
+et, avec un lien vers chaque liste (`CHART_URL` dans `build.py`), sur la page « À propos » du site.
+RateYourMusic n'a pas pu être utilisé : le site bloque tout accès automatisé (ne pas chercher à contourner un blocage).
+
+## Format des seeds
+
+Les fichiers `data/seeds/*.txt` sont lus dans l'ordre alphabétique. Exemple :
+
+```
+# FAMILY Drum & bass
+## Jungle | 1992-1997 | Description courte du sous-genre.
+Goldie | GB | | Timeless (1995); Saturnz Return (1998) > Rufige Kru, A Guy Called Gerald
+DJ Rap | GB | f | Learning Curve (1999)
+The Hold Steady | US | | * groupe
+Burial | GB | | Untrue (2007) [solo]
+@A Guy Called Gerald : Black Secret Technology
+LTJ Bukem
+```
+
+| Ligne | Sens |
+|---|---|
+| `# FAMILY Nom` | Ouvre une famille (créée si elle n'existe pas encore, complétée sinon) |
+| `## Nom \| époque \| description` | Ouvre un sous-genre ; époque et description facultatives. Un `## Nom` déjà défini dans la même famille complète le sous-genre existant |
+| `Artiste \| pays \| composition \| albums > proches` | Définit un artiste dans le sous-genre courant |
+| `@Artiste` ou `Artiste` seul | Ajoute un artiste déjà défini ailleurs au sous-genre courant |
+| `@Artiste : Album` | Idem, en précisant l'album à mettre en avant dans ce sous-genre |
+| `# MOVE identifiant -> Famille` | Range un sous-genre dans une autre famille (option : `\| après identifiant`) ; son identifiant et son adresse ne changent pas |
+| `# ORDER Famille : id id …` | Fixe l'ordre des sous-genres d'une famille |
+| `# autre chose` | Commentaire |
+
+Champs d'une ligne d'artiste :
+
+- **pays** : code ISO à deux lettres (`GB`, `FR`, `JP`…).
+- **composition** : voir [Conventions](#conventions).
+- **albums** : `Titre (année)` ou `Titre (année, compil|live|EP|single|BO)`, séparés par `;`, dans l'ordre de
+  recommandation. `* solo` ou `* groupe` à la place des albums : artiste ajouté depuis un classement, dont les albums
+  viennent des classements.
+- **`> proches`** : artistes proches, séparés par des virgules (liens éditoriaux, affichés sur la fiche).
+- **`[groupe]` ou `[solo]`** en fin de ligne : nature de l'artiste quand MusicBrainz ne la connaît pas.
+
+L'identifiant (et l'adresse `/a/<identifiant>/`) est tiré du nom : « The Beatles » → `the-beatles`. Un artiste défini
+deux fois est signalé, la seconde ligne devient une simple référence.
+
+`data/seeds/00_familles.txt` fixe l'ordre des familles (place à l'accueil et couleur) et contient les `# MOVE`.
+
+## Conventions
+
+- **Composition** (`g`) :
+  - `f` : femme, ou groupe exclusivement féminin ;
+  - `fx` : groupe mixte comptant au moins une femme parmi ses membres permanents ;
+  - `nb` : personne non binaire, seulement sur déclaration publique claire de l'artiste ; dans le doute, ne rien
+    changer et le signaler ;
+  - vide : homme, ou groupe exclusivement masculin.
+  Une femme trans est codée `f`, un homme trans laissé vide.
+- **Artistes ajoutés depuis les classements** : `data/seeds/12_classements.txt` et `13_classements_metal_hiphop.txt`
+  (albums `* solo` / `* groupe`), rangés dans des sous-genres existants si possible.
+- **Traductions** : tout nouveau sous-genre, famille ou classement a sa version anglaise dans `data/i18n/en.json`.
+- **Seeds en français** (noms des sous-genres, descriptions) ; l'anglais vient de `en.json`.
+
+## Fichiers complémentaires
+
+| Fichier | Contenu |
+|---|---|
+| `data/i18n/en.json` | Traduction anglaise des familles, sous-genres (nom et description), pays et noms de classements, par identifiant. Un sous-genre sans traduction s'affiche en français et est signalé dans `build-warnings.txt` |
+| `data/chart-years.json` | Années des albums classés que les sources ne donnent pas (clé `Artiste\|Titre`) |
+| `data/overrides.json` (facultatif) | Corrections de pays ou de composition : `{"identifiant-artiste": {"country": "FR", "g": "f"}}` |
+| `CHART_ARTIST_ALIASES` (`build.py`) | Noms d'artistes des classements différents de ceux de la base |
+| `CHART_LISTS`, `CHART_URL`, `CHART_WEIGHT` (`build.py`) | Classements utilisés : nom, adresse, poids |
+
+## Règles d'affichage
+
+- **Albums d'une fiche artiste**, selon la taille de la discographie (albums studio comptés sur MusicBrainz, étape
+  `mbdisc`) : 1 album pour 3 albums studio ou moins, 2 de 4 à 6, 3 au-delà ou si la discographie est inconnue.
+  Un artiste qui a au moins 2 albums classés les affiche (jusqu'à 5, `MAX_ALBUMS`) ; avec 3 albums classés ou plus, il
+  ne garde que ceux-là. Les albums classés passent en premier.
+- **Artistes proches** : liens éditoriaux (`> proches`), auditeurs communs (ListenBrainz), puis même scène.
+
+## Classement agrégé
+
+Chaque position vaut des points (1er = 1 point) ; l'album le mieux placé a la moyenne la plus basse. Une place dans
+le top 3 d'un classement compte trois fois dans la moyenne, une place de 4e à 10e deux fois. Les classements
+consacrés à un genre (Rolling Stone Metal et Hip-hop, Metal Hammer) pèsent moitié moins (`CHART_WEIGHT`) : une
+position y vaut le double de points, et la présence n'y compte que pour 0,5. Il faut un poids total d'au moins 2 pour
+figurer au classement (par exemple deux classements généralistes). À moyenne égale, le plus grand poids passe devant,
+puis les meilleures positions ; égalité parfaite = ex æquo. La liste des meilleures ventes compte comme un classement
+généraliste. Les filtres s'appliquent au classement.
+
+Ce calcul est documenté ici seulement : la page du classement n'affiche ni note ni explication, par choix éditorial.
+
+## Rapports de contrôle
+
+Dans `data/reports/`, versionnés pour suivre leur évolution d'une mise à jour à l'autre :
+
+| Fichier | Écrit par | Contenu | Attendu |
+|---|---|---|---|
+| `build-warnings.txt` | `build.py` | Années différentes de MusicBrainz, références inconnues, doublons, traductions manquantes | À relire après chaque changement de seeds |
+| `charts-artistes-absents.tsv` | `build.py` | Crédits de classement qu'aucune fiche n'accueille | Vide, hors compilations |
+| `canon-unmatched.tsv` | `canon.py` | Entrées de classement absentes de la sélection éditoriale | Candidats à ajouter, ou à ignorer |
+| `verification-report.tsv` | `enrich.py` | Albums introuvables, pays ou genre divergents d'après MusicBrainz | À examiner au cas par cas |
+
+`python3 scripts/make.py check` vérifie en plus l'interface et le site construit (tokens, fichiers, une page par
+adresse, rendu comparé au dernier commit).
+
+## Procédures
+
+**Ajouter un artiste**
+
+1. Dans le fichier de seeds de sa famille, sous le bon `## Sous-genre` : `Nom | pays | composition | Album (année); …`.
+2. `python3 scripts/make.py site`, puis relire `data/reports/build-warnings.txt`.
+3. Facultatif : `python3 scripts/make.py data mb mbrg mbdisc export` pour le faire vérifier par MusicBrainz.
+
+**Ajouter un sous-genre**
+
+1. `## Nom | époque | description` sous la bonne `# FAMILY`, suivi de ses artistes.
+2. Sa traduction dans `data/i18n/en.json` (`"subgenres": {"identifiant": ["Name", "Description."]}`).
+3. `python3 scripts/make.py site` : `build-warnings.txt` signale une traduction manquante.
+
+**Changer un sous-genre de famille**
+
+Ajouter `# MOVE identifiant -> Nom de la famille` (option `| après identifiant`) en fin de
+`data/seeds/00_familles.txt`. L'adresse du sous-genre ne change pas.
+
+**Ajouter un classement**
+
+1. Dans `canon.py` : un analyseur qui renvoie `{rang: (artiste, album, année)}`, ajouté à `lists` dans `main()`.
+2. Dans `build.py` : l'identifiant dans `CHART_LISTS` (nom complet, nom court), son adresse dans `CHART_URL`, et
+   `CHART_WEIGHT` à 0,5 si c'est un classement de genre.
+3. Le nom anglais dans `data/i18n/en.json` (`charts`) si besoin.
+4. `python3 scripts/make.py data`, puis relire `canon-unmatched.tsv` et `charts-artistes-absents.tsv`.

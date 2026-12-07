@@ -1,0 +1,31 @@
+# Documentation de Musica Incognita
+
+| Document | Contenu |
+|---|---|
+| [donnees.md](donnees.md) | Données : chaîne de fabrication, sources, format des seeds, conventions, règles d'affichage, classement agrégé, rapports de contrôle, procédures (ajouter un artiste, un sous-genre, un classement) |
+| [design-system/](design-system/) | Interface : fondations (tokens, couleurs de famille, typographie), composants et échelle de tailles, gabarits de pages, web et mobile, constats ; [catalogue en ligne](https://musica-incognita.github.io/docs/design-system/catalogue.html) |
+| [screenshots/](screenshots/) | Captures utilisées par les README |
+
+Les commandes sont réunies dans `scripts/make.py` (`site`, `check`, `serve`, `images`, `data`, `all`) ; les licences
+dans [LICENSE](../LICENSE) (code) et [LICENSE-DATA.md](../LICENSE-DATA.md) (contenu éditorial).
+
+## Construction et publication
+
+`python3 scripts/build.py` (ou `make.py site`) construit `_site/` à partir de `src/` et `data/` ; le dossier est vidé
+à chaque fois et n'est pas versionné.
+
+```
+_site/index.html, 404.html       pages (gabarits src/index.html et src/404.html)
+_site/a/, g/, f/, classements/…  une page par adresse, avec titre, description et image d'aperçu en anglais
+_site/sitemap.xml, robots.txt    pour les moteurs de recherche
+_site/assets/app.css, app.js     copies de src/style.css et src/app.js
+_site/assets/db.js               données (window.MI_DB, base compacte)
+_site/docs/design-system/        catalogue des composants
+_site/…                          copie de src/static/ : polices, logo, icônes, manifeste, images d'aperçu, favicon
+```
+
+Chaque fichier est appelé avec `?v=<empreinte>` : après une mise à jour, les visiteurs ne retéléchargent que ce qui a
+changé. En local : `make.py serve` (vraies adresses), ou `_site/index.html` par double-clic (adresses en `#/…`).
+
+À chaque push sur `main`, GitHub Actions (`.github/workflows/pages.yml`) lance `build.py` et `check.py --static`, puis
+publie `_site/` sur GitHub Pages.
