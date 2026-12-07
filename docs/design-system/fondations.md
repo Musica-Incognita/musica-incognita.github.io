@@ -275,8 +275,12 @@ Les transitions sont coupées quand le système demande moins d'animations (`pre
 
 Disque vinyle gris anthracite à sillons, étiquette en roue chromatique (rose, orange, vert, bleu, violet), reflets
 doux et liseré clair marqué. Un seul logo, lisible sur fond clair comme sur fond presque noir (l'ancienne variante
-sombre, devenue le logo unique). Fichiers : `assets/logo.svg` (onglet et en-tête), PNG 32, 180 et 512 px (le 512 sert d'avatar GitHub). Tous générés par
-`scripts/logo.py` (les PNG à partir du SVG).
+sombre, devenue le logo unique). Fichiers : `assets/logo.svg` (onglet et en-tête, généré par
+`scripts/logo.py`) et ses dérivés, générés par `scripts/icons.py` :
+- fond transparent : `assets/logo-32.png`, `logo-192.png`, `logo-512.png` (le 512 sert d'avatar GitHub), `favicon.ico` ;
+- fond opaque `#121214` (fond du thème sombre) : `apple-touch-icon.png` à la racine (180 px, disque à 86 %, écran
+  d'accueil iOS, qui gère mal la transparence) et `assets/icon-maskable-512.png` (disque à 72 %, dans la zone sûre des
+  icônes Android masquées).
 Il est affiché à `--logo-size` devant le titre « Musica Incognita ».
 
 ## Drapeaux

@@ -40,6 +40,6 @@ Ce dossier décrit le design system du site. Il est né d'un état des lieux (d�
 | Couleurs de famille (calcul) | `FAM_COLOR`, `TONES`, `famVars()`, `solid()`, `vivid()` dans `src/app.js` ; règles `[data-fam]` dans `<style id="fam-colors">` |
 | Ordre des familles à l'accueil | `FAM_COLS` dans `src/app.js` |
 | Icônes de composition | `ICO` dans `src/app.js` ; icônes de boutons en SVG dans `src/index.html` |
-| Logo | `assets/logo.svg` (un seul logo pour les deux thèmes) et ses PNG 32/180/512, générés par `scripts/logo.py` |
+| Logo | `assets/logo.svg` (un seul logo pour les deux thèmes) et ses icônes PNG/ICO, générés par `scripts/logo.py` et `scripts/icons.py` |
 | Police des drapeaux | `assets/fonts/TwemojiCountryFlags.woff2` |
 | Fichiers servis | `index.html`, `assets/app.css`, `assets/app.js`, `assets/db.js`, générés par `scripts/build.py` |

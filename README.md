@@ -4,7 +4,7 @@
 
 **→ https://musica-incognita.github.io/**
 
-![Musica Incognita home page](docs/design-system/captures/web-accueil.png)
+![Musica Incognita home page](docs/screenshots/home-en.png)
 
 A static website for **discovering music styles**: for each precise subgenre (jungle, city pop, Ethio-jazz, coldwave,
 blackgaze…), the essential artists; for each artist, **the albums to start with** and **links to related artists and
@@ -74,6 +74,7 @@ tied. The best-selling list counts as a general ranking. Filters apply to the ra
 python3 scripts/enrich.py      # MusicBrainz / ListenBrainz (incremental, cache in data/cache/raw)
 python3 scripts/canon.py       # rankings (downloads the lists, writes data/cache/charts.json)
 python3 scripts/build.py       # writes data/db.json and the site (index.html, 404.html, assets/)
+python3 scripts/icons.py       # icons (favicon, iPhone home screen, Android) from assets/logo.svg
 python3 scripts/og.py          # share preview image assets/og.png (after a logo, font or key-figure change)
 python3 scripts/catalogue.py   # design-system catalogue (after a component change)
 ```

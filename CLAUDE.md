@@ -57,8 +57,10 @@ Site statique de découverte musicale, bilingue anglais / français. Voir README
   (`.solid`, `.quiet`, `.accent`, `.fam`, `.soft`, `.gold`) ; voir `docs/design-system/composants.md`. Après un
   changement de composant : `python3 scripts/catalogue.py` (catalogue `docs/design-system/catalogue.html`).
 - Logo : disque vinyle à étiquette roue chromatique (token `--logo`, aussi devant le titre du site), `scripts/logo.py` -> `assets/logo.svg` ;
-  PNG 32/180/192/512 rendus depuis le SVG avec Chromium (fond transparent) puis réduits. Favicon et manifeste
-  (`assets/site.webmanifest`) déclarés dans `src/index.html`.
+  `scripts/icons.py` en tire les icônes : `assets/logo-32/192/512.png` et `favicon.ico` (transparents),
+  `apple-touch-icon.png` à la racine et `assets/icon-maskable-512.png` (fond opaque : iOS affiche sinon une simple
+  lettre ; jamais de SVG dans le manifeste, iOS ne le lit pas). Liens et manifeste (`assets/site.webmanifest`) dans
+  `src/index.html` et `src/404.html`.
 - Partage : balises Open Graph dans `src/index.html` ; image `assets/og.png` (1200 x 630) générée par `scripts/og.py`
   (à relancer après un changement du logo, des polices ou des chiffres clés). Titre d'onglet par page dans `render()`.
 - Page « À propos » (`#/a-propos`, `aboutPage()`) : sources, adresses des classements (`CHART_URL` dans `build.py`,

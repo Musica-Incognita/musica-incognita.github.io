@@ -51,7 +51,8 @@ assets/app.js       code         (copie de src/app.js)
 assets/db.js        données      (window.MI_DB, base compacte)
 404.html            page introuvable de GitHub Pages (copie de src/404.html)
 assets/fonts/       polices Archivo, Inter (licence OFL) et drapeaux
-assets/logo.svg     logo (onglet et en-tête), généré par scripts/logo.py ; logo-32/180/192/512.png : versions PNG
+assets/logo.svg     logo (onglet et en-tête), généré par scripts/logo.py ; icônes PNG (logo-*.png, icon-maskable-512.png),
+                    apple-touch-icon.png et favicon.ico à la racine : scripts/icons.py
 assets/og.png       image d'aperçu des liens partagés, générée par scripts/og.py
 assets/site.webmanifest  manifeste (installation sur l'écran d'accueil d'un téléphone)
 ```
