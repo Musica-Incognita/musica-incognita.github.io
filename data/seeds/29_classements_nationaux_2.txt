@@ -464,7 +464,7 @@ Aqua | DK | fx | Aquarium (1997)
 Technotronic | BE | fx | Pump Up the Jam (1989)
 # FAMILY Musiques d'Europe
 ## Pop russe & post-soviétique
-Verka Serduchka | UA | | Ha-Ra-Sho! (2003)
+Verka Serduchka | UA | m | Ha-Ra-Sho! (2003)
 Ani Lorak | UA | f | Rozkazhy (2009)
 ## Rock russe & soviétique
 @Okean Elzy
