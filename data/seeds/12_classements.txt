@@ -311,7 +311,7 @@ Roy Orbison | US |  | * solo
 ## Rock alternatif 90s
 Eels | US | m | * groupe
 Frank Black | US |  | * solo
-Lemonheads | US |  | * groupe
+Lemonheads | US | fx | * groupe
 Sugar | US | m | * groupe
 ## Rock alternatif américain (80s)
 The Feelies | US | fx | * groupe

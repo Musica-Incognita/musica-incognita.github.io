@@ -21,7 +21,7 @@ Mestre Ambrósio | BR | m | Mestre Ambrósio (1996)
 ## Axé & samba-reggae | 1987-1999 | Le carnaval de Salvador de Bahia : blocos afro, tambours géants et pop de trios elétricos.
 Olodum | BR | | Egito Madagascar (1987)
 Daniela Mercury | BR | f | O Canto da Cidade (1992)
-Timbalada | BR | | Timbalada (1993)
+Timbalada | BR | fx | Timbalada (1993)
 Ivete Sangalo | BR | f | Ivete Sangalo (1999)
 
 ## Choro | 1928-2006 | La musique instrumentale de Rio : virtuosité, mandoline, flûte et cavaquinho, ancêtre de la samba.
@@ -138,7 +138,7 @@ Panjabi MC | GB | | Legalised (1998)
 Talvin Singh | GB | | OK (1998)
 Asian Dub Foundation | GB | fx | Rafi's Revenge (1998)
 Nitin Sawhney | GB | | Beyond Skin (1999)
-Cornershop | GB | | When I Was Born for the 7th Time (1997)
+Cornershop | GB | m | When I Was Born for the 7th Time (1997)
 
 ## Enka & musiques traditionnelles japonaises | 1969-1989 | La ballade sentimentale japonaise, vibrato et nostalgie, et le shakuhachi des moines zen.
 Goro Yamaguchi | JP | | A Bell Ringing in the Empty Sky (1969)

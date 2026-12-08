@@ -194,7 +194,7 @@ Carol | JP | m | Moetsukiru: Last Live (1975) > Eikichi Yazawa
 Carmen Maki & OZ | JP | fx | Carmen Maki & OZ (1975)
 Murasaki | JP | m | Murasaki (1976)
 Creation | JP | m | Pure Electric Soul (1977)
-Yuukadan | JP | | Seibun 59 Fun (1977)
+Yuukadan | JP | m | Seibun 59 Fun (1977)
 Eikichi Yazawa | JP | m | Gold Rush (1978) > Carol
 Godiego | JP | m | CM Song Graffiti (1978)
 Shigeru Izumiya | JP | m | '80 no Ballad (1978)
@@ -254,7 +254,7 @@ Kim Hyun-sik | KR | m | Kim Hyun-sik III (1986)
 Jeon In-kwon | KR | m | 1979-1987 Chueok Deulgukhwa (1987); Jeon In-kwon (1988) > Deulgukhwa
 Han Young-ae | KR | f | Barabonda (1988)
 Sinchon Blues | KR | fx | Sinchon Blues (1988); Sinchon Blues II (1989) > Han Young-ae
-Dongmulwon | KR | | Dongmulwon (1988); Dubeonjjae Noraemoeum (1988)
+Dongmulwon | KR | m | Dongmulwon (1988); Dubeonjjae Noraemoeum (1988)
 Spring Summer Fall Winter | KR | m | Spring Summer Fall Winter (1988); Spring Summer Fall Winter 2 (1989)
 Dongseonambuk | KR | | Aju Oraedoen Gieokgwaui Jou (1988)
 Light and Salt | KR | m | Light and Salt Vol. 1 (1990)
@@ -301,9 +301,9 @@ Second Moon | KR | | Second Moon (2005)
 # FAMILY Punk
 ## Punk japonais
 Anarchy (JP) | JP | m | Anarchy (1980)
-Friction (JP) | JP | | Atsureki (1980)
+Friction (JP) | JP | fx | Atsureki (1980)
 INU | JP | m | Meshi Kuuna! (1981)
-Jagatara | JP | | Nanban Torai (1982)
+Jagatara | JP | fx | Nanban Torai (1982)
 Zelda | JP | f | Zelda (1982)
 Aburadako | JP | m | Aburadako (1985)
 Newest Model | JP | m | Pretty Radiation (1988)
@@ -395,7 +395,7 @@ Sumo | AR | m | Divididos por la felicidad (1985); Llegando los monos (1986); Af
 León Gieco | AR | m | De Ushuaia a La Quiaca (1985)
 Fabiana Cantilo | AR | f | Detectives (1985)
 Patricio Rey y sus Redonditos de Ricota | AR | m | Oktubre (1986); ¡Bang! ¡Bang! Estás liquidado (1989); Luzbelito (1996)
-Los Encargados | AR | | Silencio (1986)
+Los Encargados | AR | m | Silencio (1986)
 Fricción | AR | m | Consumación o consumo (1986)
 Don Cornelio y la Zona | AR | m | Don Cornelio y la Zona (1987)
 Ratones Paranoicos | AR | m | Los chicos quieren rock (1988)
