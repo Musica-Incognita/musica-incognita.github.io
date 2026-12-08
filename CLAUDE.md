@@ -34,7 +34,8 @@ Mettre ces documents à jour avec le code.
   l'entrée dans `lists` de `main()`, puis l'identifiant dans `CHART_LISTS` (et `CHART_WEIGHT` si liste de genre ;
   la liste des meilleures ventes compte comme un classement normal, par choix de l'utilisateur) de `build.py`.
 - `scripts/enrich.py` : MusicBrainz (lent : limite de débit, beaucoup de 503 ; `MB_GAP`, `MB_SCOPE`). Étapes :
-  `mb mbrg export mbdisc`. ListenBrainz n'est pas utilisé (jeton requis, choix de l'utilisateur) : ne pas le proposer. Le lancer en tâche de fond ; il est incrémental.
+  `mb mbrg export mbdisc`. Un échec réseau lève `NetworkError` et n'est jamais mis en cache (seuls une réponse ou un
+  404 le sont) ; `--retry-empty` redemande les entrées vides. ListenBrainz n'est pas utilisé (jeton requis, choix de l'utilisateur) : ne pas le proposer. Le lancer en tâche de fond ; il est incrémental.
   `mbdisc` compte les albums studio de chaque artiste (`data/cache/raw/mb_disc.json`, lancé sur tous les artistes
   avec l'accord de l'utilisateur ; arrêté à environ 3 750 artistes sur 4 300, relance incrémentale possible) : `build.py` affiche 1 album si la discographie en compte 3 ou moins, 2 de 4 à 6,
   3 au-delà ou si elle est inconnue ; avec 2 albums classés ou plus, les albums classés passent (jusqu'à `MAX_ALBUMS`).

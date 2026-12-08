@@ -9,7 +9,11 @@
 
 ListenBrainz n'est pas utilisé (il demande un jeton personnel), par choix.
 
-Usage : python3 scripts/enrich.py [étape ...]   (sans argument : toutes)
+Une réponse définitive (trouvé, ou 404 : rien) est mise en cache ; un échec réseau (coupure, 503 répétés) ne l'est
+jamais : l'entrée sera redemandée au prochain passage.
+
+Usage : python3 scripts/enrich.py [--retry-empty] [étape ...]   (sans étape : toutes)
+  --retry-empty  redemande les recherches et discographies vides du cache (anciens échecs réseau possibles)
 """
 import json, os, sys, time, re, urllib.request, urllib.parse, urllib.error
 from pathlib import Path
@@ -24,7 +28,11 @@ UA = "MusicaIncognita/0.1 (personal, non-commercial music discovery project)"
 norm = build.norm
 
 _last = {"mb": 0.0}
-_stats = {"retry": 0}
+_stats = {"retry": 0, "failed": 0}
+
+
+class NetworkError(Exception):
+    """Pas de réponse définitive après tous les essais (coupure, 429/5xx répétés) : rien ne doit être mis en cache."""
 
 
 def get(url, kind="mb", data=None, tries=5):
@@ -41,18 +49,19 @@ def get(url, kind="mb", data=None, tries=5):
             with urllib.request.urlopen(req, timeout=40) as r:
                 return json.loads(r.read().decode())
         except urllib.error.HTTPError as e:
-            if e.code in (429, 503, 502, 504):
+            if e.code in (429, 500, 502, 503, 504):
                 _stats["retry"] += 1
                 time.sleep(2 + i); continue
             if e.code in (401, 403) and i < 2:
                 time.sleep(5); continue
-            if e.code in (400, 401, 403, 404, 500):
+            if e.code in (400, 401, 403, 404):  # réponse définitive : rien à trouver
                 print(f"\n  HTTP {e.code} ignoré : {url[:120]}", flush=True)
                 return None
             raise
         except (urllib.error.URLError, TimeoutError, ConnectionError):
             time.sleep(3 * (i + 1))
-    return None
+    _stats["failed"] += 1
+    raise NetworkError(url)
 
 
 def write(path, text):
@@ -101,18 +110,24 @@ def stage_mb(artists):
     for i in range(0, len(todo), batch):
         grp = todo[i:i + batch]
         q = " OR ".join('artist:"%s"' % search_name(a["name"]).replace('"', '') for a in grp)
-        d = get("https://musicbrainz.org/ws/2/artist/?" + urllib.parse.urlencode({"query": q, "fmt": "json", "limit": 100}))
+        try:
+            d = get("https://musicbrainz.org/ws/2/artist/?" + urllib.parse.urlencode({"query": q, "fmt": "json", "limit": 100}))
+        except NetworkError:
+            continue  # groupe redemandé au prochain passage
         res = (d or {}).get("artists", [])
         for a in grp:
             c = pick(a, res)
             if not c:  # repli : requête individuelle
-                d2 = get("https://musicbrainz.org/ws/2/artist/?" + urllib.parse.urlencode(
-                    {"query": 'artist:"%s" OR alias:"%s"' % ((search_name(a["name"]).replace('"', ''),) * 2), "fmt": "json", "limit": 25}))
+                try:
+                    d2 = get("https://musicbrainz.org/ws/2/artist/?" + urllib.parse.urlencode(
+                        {"query": 'artist:"%s" OR alias:"%s"' % ((search_name(a["name"]).replace('"', ''),) * 2), "fmt": "json", "limit": 25}))
+                except NetworkError:
+                    continue
                 c = pick(a, (d2 or {}).get("artists", []))
             cand[a["id"]] = c
         jsave("mb_candidates.json", cand)
         print(f"  {min(i + batch, len(todo))}/{len(todo)}", end="\r", flush=True)
-    print()
+    print(f"\n  échecs réseau (redemandés au prochain passage) : {_stats['failed']}" if _stats["failed"] else "")
 
 
 def ranked_candidates(a, cand):
@@ -245,7 +260,10 @@ def stage_mbrg(artists):
             t = re.sub(r'[\\"+\-!(){}\[\]^~*?:/]|&&|\|\|', " ", t).strip()
             return f'releasegroup:"{t}"'
         query = f'arid:{m} AND (' + " OR ".join(q(t) for t in ts) + ")"
-        d = get("https://musicbrainz.org/ws/2/release-group/?" + urllib.parse.urlencode({"query": query, "fmt": "json", "limit": 100}))
+        try:
+            d = get("https://musicbrainz.org/ws/2/release-group/?" + urllib.parse.urlencode({"query": query, "fmt": "json", "limit": 100}))
+        except NetworkError:
+            continue  # redemandé au prochain passage
         out = []
         for x in (d or {}).get("release-groups", []):
             y = (x.get("first-release-date") or "")[:4]
@@ -254,7 +272,7 @@ def stage_mbrg(artists):
         if i % 25 == 0:
             jsave("mb_rgs.json", full); print(f"  {i}/{len(todo)} (réessais : {_stats['retry']})", end="\r", flush=True)
     jsave("mb_rgs.json", full)
-    print()
+    print(f"\n  échecs réseau (redemandés au prochain passage) : {_stats['failed']}" if _stats["failed"] else "")
 
 
 def chosen_map(artists):
@@ -314,7 +332,10 @@ def stage_mbdisc(artists):
     for i, m in enumerate(todo):
         n, off, total, ok = 0, 0, None, True
         while total is None or off < total:
-            d = get("https://musicbrainz.org/ws/2/release-group?" + urllib.parse.urlencode({"artist": m, "type": "album", "fmt": "json", "limit": 100, "offset": off}))
+            try:
+                d = get("https://musicbrainz.org/ws/2/release-group?" + urllib.parse.urlencode({"artist": m, "type": "album", "fmt": "json", "limit": 100, "offset": off}))
+            except NetworkError:
+                d = None
             if d is None:
                 ok = False
                 break
@@ -335,9 +356,24 @@ def stage_mbdisc(artists):
 # ordre par défaut : mbdisc après export, dont il lit le résultat (identifiants des artistes ajoutés)
 STAGES = {"mb": stage_mb, "mbrg": stage_mbrg, "export": stage_export, "mbdisc": stage_mbdisc}
 
+def retry_empty():
+    """Retire du cache les recherches et listes de release groups vides : elles seront redemandées."""
+    for name in ("mb_candidates.json", "mb_rgs.json"):
+        d = jload(name, {})
+        empty = [k for k, v in d.items() if v == []]
+        for k in empty:
+            del d[k]
+        jsave(name, d)
+        print(f"[retry-empty] {name} : {len(empty)} entrées vides redemandées")
+
+
 if __name__ == "__main__":
+    args = sys.argv[1:]
+    if "--retry-empty" in args:
+        args.remove("--retry-empty")
+        retry_empty()
     arts = load_artists()
-    stages = sys.argv[1:] or list(STAGES)
+    stages = args or list(STAGES)
     unknown = [s for s in stages if s not in STAGES]
     if unknown:
         sys.exit(f"étape inconnue : {', '.join(unknown)} (étapes : {', '.join(STAGES)})")

@@ -33,7 +33,9 @@ MusicBrainz ──────┴─ enrich.py ─→ data/cache/*.json, raw/*.j
 - `canon.py` passe avant `enrich.py` : ce dernier lit `data/cache/canon.json` pour choisir les artistes à vérifier.
 - `enrich.py` est incrémental (cache dans `data/cache/raw/`) : on peut l'arrêter et le relancer. Étapes : `mb` (artistes),
   `mbrg` (albums), `export`, `mbdisc` (taille des discographies, après `export` dont il lit le résultat). Exemple : `python3 scripts/make.py data mb mbrg export mbdisc`. Les caches sont écrits de façon atomique :
-  un arrêt en cours d'écriture ne les corrompt pas. `canon.py` s'arrête sans rien écrire si une liste a moins de 90 %
+  un arrêt en cours d'écriture ne les corrompt pas. Un échec réseau (coupure, 503 répétés) n'est jamais mis en cache :
+  l'entrée est redemandée au passage suivant. `--retry-empty` redemande aussi les recherches vides déjà en cache
+  (`python3 scripts/enrich.py --retry-empty mb mbrg export mbdisc`). `canon.py` s'arrête sans rien écrire si une liste a moins de 90 %
   des entrées attendues (`EXPECTED`), sauf avec `--force`.
 - Variables : `MB_GAP` (secondes entre deux requêtes MusicBrainz, 1,6 par défaut) ; `MB_SCOPE=tout` pour vérifier
   toutes les discographies. Par défaut, seules les scènes de niche (`RISKY_SUBS` dans `enrich.py`) sont vérifiées.

@@ -120,7 +120,8 @@ def data_checks():
 
 
 def unit_tests():
-    """Tests unitaires (tests/) : lecture des seeds, classement agrégé, albums affichés, base compacte."""
+    """Tests unitaires (tests/) : lecture des seeds, classement agrégé, albums affichés, base compacte,
+    cache de enrich.py (sans réseau)."""
     print("== Tests unitaires (tests/)")
     r = subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests"], cwd=ROOT, capture_output=True, text=True)
     last = [l for l in r.stderr.splitlines() if l.startswith(("Ran ", "OK", "FAILED"))]
