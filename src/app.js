@@ -134,7 +134,7 @@ function readFilters() {
   if (u.get('fem') && !st.sex.length) st.sex = ['f', 'x'];
   // seules les valeurs connues sont gardées (lien ancien, faute de frappe, lien forgé)
   st.country = st.country.filter(c => c in DB.countries);
-  st.sex = st.sex.filter(k => ['f', 'x', 'm', 'n'].includes(k));
+  st.sex = st.sex.filter(k => ['f', 'x', 'm', 'n', 'u'].includes(k));
   st.dec = st.dec.filter(d => /^(0|1[0-9]{2}0|20[0-9]0)$/.test(d));
   st.sty = st.sty.filter(x => x in S);
   st.canon = st.canon ? '1' : '';
@@ -222,18 +222,20 @@ function multi(sel, key, values, counts, label, pre = () => '') {
 }
 
 // ---------- rendus ----------
-// composition : f = femme ou groupe exclusivement féminin, x = groupe mixte, n = personne non binaire, m = homme ou groupe exclusivement masculin
-const sexOf = a => a.g === 'f' ? 'f' : a.g === 'fx' ? 'x' : a.g === 'nb' ? 'n' : 'm';
+// composition : f = femme ou groupe exclusivement féminin, x = groupe mixte, n = personne non binaire, m = homme ou groupe
+// exclusivement masculin (vérifié), u = non vérifiée (composition vide dans la base : jamais « homme par défaut »)
+const sexOf = a => a.g === 'f' ? 'f' : a.g === 'fx' ? 'x' : a.g === 'nb' ? 'n' : a.g === 'm' ? 'm' : 'u';
 const isGroup = a => a.type === 'Group' || a.type === 'Orchestra' || a.type === 'Choir' || (a.type !== 'Person' && sexOf(a) === 'x');
-const sexName = k => ({ f: T('féminin', 'female'), x: T('mixte', 'mixed'), m: T('masculin', 'male'), n: T('non binaire', 'non-binary') })[k];
+const sexName = k => ({ f: T('féminin', 'female'), x: T('mixte', 'mixed'), m: T('masculin', 'male'), n: T('non binaire', 'non-binary'), u: T('non vérifiée', 'unverified') })[k];
 const sexTitle = a => { const k = sexOf(a), g = isGroup(a);
-  return k === 'n' ? T('Personne non binaire', 'Non-binary person') : k === 'x' ? T('Groupe mixte', 'Mixed band') : k === 'f' ? (g ? T('Groupe exclusivement féminin', 'All-female band') : T('Femme', 'Woman')) : (g ? T('Groupe exclusivement masculin', 'All-male band') : T('Homme', 'Man')); };
+  return k === 'u' ? T('Composition non vérifiée', 'Composition not verified') : k === 'n' ? T('Personne non binaire', 'Non-binary person') : k === 'x' ? T('Groupe mixte', 'Mixed band') : k === 'f' ? (g ? T('Groupe exclusivement féminin', 'All-female band') : T('Femme', 'Woman')) : (g ? T('Groupe exclusivement masculin', 'All-male band') : T('Homme', 'Man')); };
 // symboles de composition dessinés en SVG (les glyphes ♀ ♂ ⚲ s'alignent différemment selon les polices)
 const ICO = (() => { const F = (x, c) => `<g stroke="${c}"><circle cx="${x + 6}" cy="6" r="4"/><path d="M${x + 6} 10v5.2M${x + 3.4} 12.7h5.2"/></g>`,
     M = (x, c) => `<g stroke="${c}"><circle cx="${x + 5.5}" cy="10" r="4"/><path d="M${x + 8.4} 7.1l4.6-4.6M${x + 9} 2.5h4v4"/></g>`,
     svg = (w, b) => `<svg viewBox="0 0 ${w} 16" width="${w / 16}em" height="1em" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${b}</svg>`;
   return { f: svg(12, F(0, 'var(--f-f)')), m: svg(14, M(0, 'var(--f-m)')), x: svg(29, F(0, 'var(--f-f)') + M(14.5, 'var(--f-m)')),
-    n: svg(12, `<g stroke="var(--f-n)"><circle cx="6" cy="6" r="4"/><path d="M6 10v5.2"/></g>`) }; })();
+    n: svg(12, `<g stroke="var(--f-n)"><circle cx="6" cy="6" r="4"/><path d="M6 10v5.2"/></g>`),
+    u: svg(12, `<g stroke="var(--f-u)"><path d="M3 5.2a3 3 0 1 1 4.2 2.7C6.4 8.3 6 8.9 6 9.8v1"/><path d="M6 14.2v.1"/></g>`) }; })();
 const sexSym = a => `<span class="sx s-${sexOf(a)}" title="${sexTitle(a)}">${ICO[sexOf(a)]}</span>`;
 const femMark = a => ' ' + sexSym(a);
 const aLink = a => `<a href="#/a/${a.id}">${esc(a.name)}</a>${femMark(a)}`;
@@ -353,7 +355,7 @@ function apiPage() {
     ['name', T('nom ; pour les familles et sous-genres <code>{"fr": …, "en": …}</code>', 'name; for families and subgenres <code>{"fr": …, "en": …}</code>')],
     ['url', T('page de l’entrée sur le site', 'page of the entry on the site')],
     ['api', T('lien vers une autre ressource, relatif à <code>/api/</code>', 'link to another resource, relative to <code>/api/</code>')],
-    ['composition', '<code>male</code>, <code>female</code>, <code>mixed</code>, <code>non-binary</code>'],
+    ['composition', '<code>male</code>, <code>female</code>, <code>mixed</code>, <code>non-binary</code>, <code>unknown</code>'],
     ['albums', T('<code>title</code>, <code>year</code>, <code>kind</code> (<code>live</code>, <code>compil</code>, <code>EP</code>… ; <code>null</code> : album studio), <code>musicbrainz</code>, <code>aggregateRank</code>, <code>charts</code> (liste, position)', '<code>title</code>, <code>year</code>, <code>kind</code> (<code>live</code>, <code>compil</code>, <code>EP</code>…; <code>null</code>: studio album), <code>musicbrainz</code>, <code>aggregateRank</code>, <code>charts</code> (list, position)')],
     ['related', T('artistes proches ; <code>why</code> : <code>same-scene</code>, <code>editorial</code>', 'related artists; <code>why</code>: <code>same-scene</code>, <code>editorial</code>')]];
   const js = `const r = await fetch('${base}artists/the-beatles.json');\nconst artist = await r.json();\nconsole.log(artist.albums.map(a => a.title));`;
@@ -460,7 +462,7 @@ function subPage(id) {
   const related = Object.entries(rel).sort((a, b) => b[1] - a[1]).slice(0, 8).map(e => e[0]);
   const cc = {}; ar.forEach(a => cc[a.country] = (cc[a.country] || 0) + 1);
   const topC = Object.entries(cc).sort((a, b) => b[1] - a[1]).slice(0, 3).map(e => countryF(e[0]));
-  const ns = { f: 0, x: 0, m: 0, n: 0 }; ar.forEach(a => ns[sexOf(a)]++);
+  const ns = { f: 0, x: 0, m: 0, n: 0, u: 0 }; ar.forEach(a => ns[sexOf(a)]++);
   return `<div class="crumb"><a href="#/">${T('Accueil', 'Home')}</a> › <a href="#/f/${f.id}">${esc(f.name)}</a> › ${esc(s.name)}</div>
   <h2>${esc(s.name)}</h2><div class="sub-t">${T('Sous-genre', 'Subgenre')} · ${esc(f.name)}</div>
   <table class="infobox"><caption>${esc(s.name)}</caption>
@@ -468,7 +470,7 @@ function subPage(id) {
    <tr><th>${T('Période', 'Period')}</th><td>${esc(s.era)}</td></tr>
    <tr><th>${T('Origines', 'Origins')}</th><td>${topC.join(', ')}</td></tr>
    <tr><th>${T('Artistes', 'Artists')}</th><td>${ar.length}</td></tr>
-   <tr><th>Composition</th><td>${['f', 'x', 'm', 'n'].filter(k => ns[k]).map(k => `${ns[k]} <span class="sx s-${k}">${ICO[k]}</span>`).join(' · ')}</td></tr>
+   <tr><th>Composition</th><td>${['f', 'x', 'm', 'n', 'u'].filter(k => ns[k]).map(k => `${ns[k]} <span class="sx s-${k}">${ICO[k]}</span>`).join(' · ')}</td></tr>
    ${related.length ? `<tr><td colspan="2" class="hd">${T('Sous-genres voisins', 'Neighbouring subgenres')}</td></tr><tr><td colspan="2">${related.map(sLink).join(' · ')}</td></tr>` : ''}
   </table>
   <p class="lead"><b>${esc(s.name)}</b> (${esc(s.era)}) — ${esc(s.desc)}</p>

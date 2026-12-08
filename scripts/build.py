@@ -146,8 +146,8 @@ def parse_seeds(warn):
             mk = re.search(r"\s*\[(groupe|solo)\]\s*$", rest)
             if mk:
                 kind, rest = {"solo": "Person", "groupe": "Group"}[mk.group(1)], rest[:mk.start()]
-            if parts[2].lower() not in ("", "f", "fx", "nb"):
-                warn(f"{f.name}:{ln} composition inconnue « {parts[2]} » pour « {name} » (attendu : vide, f, fx ou nb)")
+            if parts[2].lower() not in ("", "f", "fx", "m", "nb"):
+                warn(f"{f.name}:{ln} composition inconnue « {parts[2]} » pour « {name} » (attendu : vide, f, fx, m ou nb)")
             aid = slug(name)
             if aid in artists:
                 warn(f"{f.name}:{ln} doublon « {name} » (déjà défini) -> traité comme référence")
@@ -274,6 +274,15 @@ CHART_URL = {
     "Ventes": "https://en.wikipedia.org/wiki/List_of_best-selling_albums",
 }
 assert set(CHART_URL) == set(CHART_LISTS)
+
+
+def composition(g, m):
+    """Composition affichée : celle des seeds si elle est donnée (f, fx, m, nb) ; sinon « m » pour une personne que
+    MusicBrainz dit de genre masculin ; sinon vide = non vérifiée (jamais « homme par défaut »). Un groupe n'est
+    masculin que si les seeds le disent (m), après vérification de tous ses membres."""
+    if g: return g
+    if m.get("type") == "Person" and (m.get("gender") or "").lower() == "male": return "m"
+    return ""
 
 
 def version_from_describe(s):
@@ -777,11 +786,16 @@ def main():
             n = v.get("n") if isinstance(v, dict) else v if (isinstance(v, int) and v > 6) else None
             if n:  # 0 album studio trouvé : identification douteuse, discographie traitée comme inconnue
                 a["disc"] = n
-            # contrôle croisé genre (personnes uniquement)
-            if m.get("gender") == "Female" and a["g"] == "":
-                warn(f"MB indique une femme pour « {a['name']} » (marquée non-f)")
-            if m.get("gender") == "Male" and a["g"] in ("f",):
-                warn(f"MB indique un homme pour « {a['name']} » (marquée f)")
+            # contrôle croisé genre (personnes uniquement ; MusicBrainz écrit « male », « female », « non-binary »)
+            gender = (m.get("gender") or "").lower() if m.get("type") == "Person" else ""
+            if gender == "female" and a["g"] in ("", "m"):
+                warn(f"MB indique une femme pour « {a['name']} » (marquée {a['g'] or 'non vérifiée'})")
+            if gender == "male" and a["g"] in ("f", "nb"):
+                warn(f"MB indique un homme pour « {a['name']} » (marquée {a['g']})")
+            if gender == "non-binary" and a["g"] != "nb":
+                warn(f"MB indique une personne non binaire pour « {a['name']} » (marquée {a['g'] or 'non vérifiée'}) : "
+                     "nb seulement sur déclaration publique claire")
+            a["g"] = composition(a["g"], m)
             for alb in a["albums"]:
                 hit = (m.get("albums") or {}).get(alb["t"])
                 if hit:

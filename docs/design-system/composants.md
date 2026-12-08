@@ -169,7 +169,7 @@ Variantes :
 ## Colonne des filtres (`aside`)
 - Titres de groupe (« Pays », « Composition », « Décennie de l'album », « Styles ») : Inter 600 `--t-sm`, `--fg`
   (même taille que les en-têtes de tableau et les sous-titres d'infobox).
-- Composition : quatre cases avec icône ♀ / ♀♂ / ♂ / non binaire et compteurs ; puis « Avec un album classé » (★).
+- Composition : cinq cases avec icône ♀ / ♀♂ / ♂ / non binaire / ? (non vérifiée) et compteurs ; puis « Avec un album classé » (★).
 - **Arbre des styles** `.tree` : une ligne par famille (`<details>` : chevron, case, nom en gras, compteur), qui se
   déplie sur ses sous-genres (indentés de `--s-6`, en `--mut`, `--fg` et gras si cochés ou courants).
 - Case de famille partiellement cochée (état intermédiaire) quand une partie de ses sous-genres est sélectionnée.

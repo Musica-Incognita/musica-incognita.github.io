@@ -114,8 +114,13 @@ deux fois est signalé, la seconde ligne devient une simple référence.
   - `fx` : groupe mixte comptant au moins une femme parmi ses membres permanents ;
   - `nb` : personne non binaire, seulement sur déclaration publique claire de l'artiste ; dans le doute, ne rien
     changer et le signaler ;
-  - vide : homme, ou groupe exclusivement masculin.
-  Une femme trans est codée `f`, un homme trans laissé vide.
+  - `m` : homme, ou groupe exclusivement masculin, seulement si c'est vérifié (pour un groupe : le genre de tous
+    ses membres permanents est connu) ;
+  - vide : composition non vérifiée (filtre « Non vérifiée »), jamais « homme par défaut ». À la construction, une
+    personne que MusicBrainz dit de genre masculin passe en `m` (`composition()` dans `build.py`) ; un groupe reste
+    non vérifié tant que les seeds ne disent pas `m` ou `fx`.
+  Un groupe dont on sait qu'il compte au moins une femme et un homme est `fx`. Une femme trans est codée `f`, un
+  homme trans `m`.
 - **Artistes ajoutés depuis les classements** : `data/seeds/12_classements.txt` et `13_classements_metal_hiphop.txt`
   (albums `* solo` / `* groupe`), rangés dans des sous-genres existants si possible.
 - **Traductions** : tout nouveau sous-genre, famille ou classement a sa version anglaise dans `data/i18n/en.json`.

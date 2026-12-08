@@ -16,7 +16,7 @@ la page du site. Un changement de format incrémente `version` (`VERSION` dans `
 | `/api/index.json` | `version`, `updated`, `license`, `stats` ; listes des familles, sous-genres, artistes (`id`, `name`, `country`, `api`) et pays ; `aliases` (ancienne ressource → nouvelle, ex. `subgenres/pop-rave-russes.json` → `families/musiques-d-europe.json`) |
 | `/api/families/<id>.json` | famille : `name`, sous-genres (`era`, nombre d'artistes) |
 | `/api/subgenres/<id>.json` | sous-genre : `name`, `family`, `era`, `description`, `artists` (avec `album` quand un album est mis en avant pour ce sous-genre) |
-| `/api/artists/<id>.json` | artiste : `country`, `type` (Person, Group… d'après MusicBrainz), `begin`, `composition` (`male`, `female`, `mixed`, `non-binary` : voir « Composition » dans `donnees.md`), `musicbrainz` (identifiant), `subgenres`, `albums`, `related` |
+| `/api/artists/<id>.json` | artiste : `country`, `type` (Person, Group… d'après MusicBrainz), `begin`, `composition` (`male`, `female`, `mixed`, `non-binary`, `unknown` = non vérifiée : voir « Composition » dans `donnees.md`), `musicbrainz` (identifiant), `subgenres`, `albums`, `related` |
 | `/api/charts.json` | `lists` (classements : nom, adresse, nombre d'entrées, `sales` pour une liste de ventes) et `albums` (classement agrégé : `rank`, positions dans chaque liste) |
 
 Album d'un artiste : `title`, `year`, `kind` (`live`, `compil`, `EP`, `single`, `BO` ou `null` pour un album

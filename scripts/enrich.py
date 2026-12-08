@@ -310,9 +310,9 @@ def stage_export(artists):
                        "begin": int(c["begin"]) if (c.get("begin") or "").isdigit() else None, "albums": albums}
         if c.get("country") and c["country"] != a["country"] and c["country"] not in ("XE", "XW"):
             report.append(f"PAYS\t{a['name']}\tseed {a['country']} / MB {c['country']}")
-        if c.get("gender") == "Female" and not a["g"]:
+        if (c.get("gender") or "").lower() == "female" and a["g"] in ("", "m"):
             report.append(f"GENRE\t{a['name']}\tMB: Female, seed: non-f")
-        if c.get("gender") == "Male" and a["g"] == "f":
+        if (c.get("gender") or "").lower() == "male" and a["g"] == "f":
             report.append(f"GENRE\t{a['name']}\tMB: Male, seed: f")
     write(ROOT / "data" / "cache" / "musicbrainz.json", json.dumps(mb_out, ensure_ascii=False, indent=0))
     write(ROOT / "data" / "reports" / "verification-report.tsv", "\n".join(sorted(report)) + "\n")

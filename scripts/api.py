@@ -14,9 +14,9 @@ import json
 import re
 from pathlib import Path
 
-VERSION = 2  # 2 : aliases en chemins de ressources (un sous-genre retiré peut renvoyer à une famille)
+VERSION = 3  # 2 : aliases en chemins de ressources (un sous-genre retiré peut renvoyer à une famille) ; 3 : composition « unknown »
 LICENSE = "CC BY 4.0, Musica Incognita (LICENSE-DATA.md)"
-COMPOSITION = {"": "male", "f": "female", "fx": "mixed", "nb": "non-binary"}  # docs/donnees.md, « Composition »
+COMPOSITION = {"": "unknown", "m": "male", "f": "female", "fx": "mixed", "nb": "non-binary"}  # docs/donnees.md, « Composition »
 WHY = {"s": "same-scene", "e": "editorial"}
 
 

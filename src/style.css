@@ -33,7 +33,7 @@
   --bg:light-dark(#ffffff,#121214);--page:light-dark(#f4f4f7,#0c0c0e);--fg:light-dark(#16161a,#ececf0);--mut:light-dark(#62626c,#a2a2ae);
   --line:light-dark(#e4e4ea,#2a2a31);--line-strong:light-dark(#8e8e98,#686874);--soft:light-dark(#eaeaef,#1c1c21);--box:light-dark(#f4f4f7,#18181c);--tile:light-dark(#ffffff,#2a2a31);--input:light-dark(#fff,#1a1a1f);
   --link:light-dark(#2b3cf0,#9aa5ff);--gold:light-dark(#8f6200,#f0c050);--goldbg:light-dark(#fff4d6,#3a2e10);
-  --f-f:light-dark(#b0279f,#f08ae0);--f-m:light-dark(#2f63b0,#8cb4f0);--f-n:light-dark(#18866a,#6fd6b4);
+  --f-f:light-dark(#b0279f,#f08ae0);--f-m:light-dark(#2f63b0,#8cb4f0);--f-n:light-dark(#18866a,#6fd6b4);--f-u:var(--mut);
   --on-fc:#ffffff;--ink:#16161a;--shade:#000;--scrim:color-mix(in srgb,var(--shade) 47%,transparent);
   /* couleur de famille : posée par src/app.js (famVars) sur #main et les cartes via data-fam ; valeurs par défaut (teinte 45°) */
   --fcl:oklch(0.49 0.136 45);--fcd:oklch(0.75 0.155 45);--fsl:oklch(0.73 0.171 45);--fsd:oklch(0.73 0.171 45);--tbl:oklch(0.73 0.171 45);--on-fs:var(--ink);

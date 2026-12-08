@@ -40,6 +40,7 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 | `--f-f` | `#b0279f` | `#f08ae0` | Icône féminin, cœur du pied de page |
 | `--f-m` | `#2f63b0` | `#8cb4f0` | Icône masculin |
 | `--f-n` | `#18866a` | `#6fd6b4` | Icône non binaire |
+| `--f-u` | `--mut` | `--mut` | Icône composition non vérifiée |
 | `--on-fc` | `#ffffff` | (identique) | Texte blanc sur aplat de famille foncé |
 | `--ink` | `#16161a` | (identique) | Texte encre sur aplat de famille clair |
 | `--shade` | `#000` | (identique) | Couleur de base des ombres et du voile |
@@ -279,7 +280,7 @@ Les transitions sont coupées quand le système demande moins d'animations (`pre
 ## Icônes
 
 - **Composition** (`ICO`, SVG en ligne, hauteur 1 em, trait 1,7) : féminin ♀ (`--f-f`), masculin ♂ (`--f-m`), mixte
-  (les deux côte à côte), non binaire (cercle et trait, `--f-n`). Toujours en SVG, jamais en caractères Unicode, pour
+  (les deux côte à côte), non binaire (cercle et trait, `--f-n`), non vérifiée (point d'interrogation, `--f-u`). Toujours en SVG, jamais en caractères Unicode, pour
   l'alignement.
 - **Boutons** : SVG au trait (`stroke-width` 2 à 2,4, extrémités arrondies) en `currentColor` : menu, loupe, dé
   (« Au hasard »), lune / soleil, filtres, copier, coche, croix.

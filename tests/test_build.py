@@ -222,3 +222,13 @@ class Version(unittest.TestCase):
         self.assertEqual(build.version_from_describe("v1.3.0-4-gb968bbf"), "1.3.4")
         self.assertEqual(build.version_from_describe("v2.0.0-0-g0123abc"), "2.0.0")
         self.assertIsNone(build.version_from_describe("b968bbf"))
+
+
+class Composition(unittest.TestCase):
+    def test_unknown_is_not_male(self):
+        c = build.composition
+        self.assertEqual(c("", {"type": "Person", "gender": "male"}), "m")
+        self.assertEqual(c("", {"type": "Person", "gender": None}), "")
+        self.assertEqual(c("", {"type": "Group"}), "")  # groupe : non vérifié tant que les seeds ne disent rien
+        self.assertEqual(c("", {}), "")
+        self.assertEqual(c("fx", {"type": "Person", "gender": "male"}), "fx")  # les seeds priment
