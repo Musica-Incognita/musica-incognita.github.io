@@ -21,6 +21,7 @@ import argparse
 import functools
 import http.server
 import json
+from collections import Counter
 import threading
 import re
 import shutil
@@ -145,7 +146,6 @@ def file_checks(site):
     results = [("fichiers manquants", missing)]
     db = ROOT / "data" / "db.json"
     if site != ROOT and db.exists():  # pages par adresse (depuis la réorganisation en _site/)
-        import json
         d = json.loads(db.read_text(encoding="utf-8"))
         want = {""} | {f"f/{x['id']}" for x in d["families"]} | {f"g/{x['id']}" for x in d["subgenres"]} \
             | {f"a/{x['id']}" for x in d["artists"]} | {"classements", "a-propos"}
@@ -212,8 +212,24 @@ def shot(site, size, flags, route, png):
                              f"--screenshot={png}", (site / "index.html").as_uri() + route], capture_output=True)
 
 
-def compare(ref):
+def diff_shots(a, b):
+    """Écart entre deux captures, au pixel près : les captures de Chromium sont reproductibles (aucun pixel ne varie
+    d'une exécution à l'autre), donc tout écart vient d'un changement. Une variation de nuance compte autant qu'un
+    déplacement ; les couleurs remplacées le plus souvent sont citées (ancienne → nouvelle)."""
     from PIL import Image, ImageChops
+    ia, ib = Image.open(a).convert("RGB"), Image.open(b).convert("RGB")
+    if ia.size != ib.size:
+        return f"tailles différentes {ia.size} / {ib.size}"
+    bb = ImageChops.difference(ia, ib).getbbox()
+    if not bb:
+        return "identique"
+    pairs = Counter((x, y) for x, y in zip(ia.crop(bb).getdata(), ib.crop(bb).getdata()) if x != y)
+    hexa = lambda c: "#%02x%02x%02x" % c
+    top = ", ".join(f"{hexa(x)}→{hexa(y)} ({k})" for (x, y), k in pairs.most_common(3))
+    return f"{sum(pairs.values())} px différents, zone {bb} ; couleurs : {top}"
+
+
+def compare(ref):
     with tempfile.TemporaryDirectory() as tmp:
         wt = Path(tmp) / "ref"
         subprocess.run(["git", "worktree", "add", "-q", "--detach", str(wt), ref], cwd=ROOT, check=True)
@@ -233,10 +249,7 @@ def compare(ref):
                 a, b = Path(tmp) / "a.png", Path(tmp) / "b.png"
                 shot(old, size, flags, route, a)
                 shot(new, size, flags, route, b)
-                ia, ib = Image.open(a).convert("RGB"), Image.open(b).convert("RGB")
-                d = ImageChops.difference(ia, ib).convert("L").point(lambda x: 255 if x > 8 else 0)
-                bb, n = d.getbbox(), sum(1 for x in d.getdata() if x)
-                print(f"  {size:9} {flags or 'clair':17} {route:34} {'identique' if not bb else f'{n} px différents, zone {bb}'}")
+                print(f"  {size:9} {flags or 'clair':17} {route:34} {diff_shots(a, b)}")
         finally:
             subprocess.run(["git", "worktree", "remove", "--force", str(wt)], cwd=ROOT)
 
@@ -250,7 +263,6 @@ def to_path(route):
 
 def path_mode(site):
     """Le site servi en http (vraies adresses) doit s'afficher comme en file:// (routes #/…)."""
-    from PIL import Image, ImageChops
     handler = functools.partial(type("Q", (http.server.SimpleHTTPRequestHandler,), {"log_message": lambda *a: None}), directory=str(site))
     srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), handler)
     threading.Thread(target=srv.serve_forever, daemon=True).start()
@@ -275,8 +287,7 @@ def path_mode(site):
                 shot(site, size, flags, r, a)
                 subprocess.run(CHROME + ["--virtual-time-budget=6000", f"--window-size={size}", *flags.split(),
                                          f"--screenshot={b}", base + to_path(r)], capture_output=True)
-                bb = ImageChops.difference(Image.open(a).convert("RGB"), Image.open(b).convert("RGB")).getbbox()
-                print(f"  {size:9} {flags or 'clair':17} {to_path(r):34} {'identique' if not bb else f'zone différente {bb}'}")
+                print(f"  {size:9} {flags or 'clair':17} {to_path(r):34} {diff_shots(a, b)}")
     finally:
         srv.shutdown()
 
