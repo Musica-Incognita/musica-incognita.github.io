@@ -39,7 +39,7 @@ Klute | GB | | Casual Bodies (1998); Lie, Cheat & Steal (2007)
 Ram Trilogy | GB | | Molten (2002, compil)
 
 ## Neurofunk | 2000-2025 | Techstep devenu ultra-technique : basses mutantes, sound design chirurgical, précision funk.
-Noisia | NL | | Split the Atom (2010); Outer Edges (2016)
+Noisia | NL | m | Split the Atom (2010); Outer Edges (2016)
 Black Sun Empire | NL | | Driving Insane (2003); Cruel & Unusual (2005); Lights & Wires (2007)
 Phace | DE | | Plastic Acid (2009); From Oblivion (2010)
 Spor | GB | | Caught in the Rhythm (2008, EP)
@@ -75,8 +75,8 @@ Sub Zero | GB | | Darkside Kid (2012, single)
 Taxman | GB | | Twisted Harmonics (2010, single)
 Bou | GB | | Positive (2019, EP)
 Original Sin | GB | | Vapour (2008, single)
-Pendulum | AU | | Hold Your Colour (2005); In Silico (2008); Immersion (2010)
-Chase & Status | GB | | No More Idols (2011); More Than Alot (2008); Brand New Machine (2013)
+Pendulum | AU | m | Hold Your Colour (2005); In Silico (2008); Immersion (2010)
+Chase & Status | GB | m | No More Idols (2011); More Than Alot (2008); Brand New Machine (2013)
 Sigma | GB | | Life (2015)
 
 ## Halftime & d&b minimale | 2006-2025 | La d&b ralentie de moitié : espace, minimalisme, influences dubstep et hip-hop (Autonomic, Exit, Critical).
@@ -150,7 +150,7 @@ SBTRKT | GB | | SBTRKT (2011)
 Joy Orbison | GB | | Still Slipping Vol. 1 (2021)
 Jessie Ware | GB | f | Devotion (2012); What's Your Pleasure? (2020); That! Feels Good! (2023)
 Sampha | GB | | Process (2017); Lahai (2023)
-Disclosure | GB | | Settle (2013); Caracal (2015)
+Disclosure | GB | m | Settle (2013); Caracal (2015)
 FKA twigs | GB | f | LP1 (2014); Magdalene (2019); Eusexua (2025)
 @Burial
 @Jamie xx

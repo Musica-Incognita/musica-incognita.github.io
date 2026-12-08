@@ -82,10 +82,10 @@ G Flip | AU | nb | About Us (2019); Drummer (2023)
 ## Classic rock américain
 Boston | US |  | Boston (1976); Don't Look Back (1978)
 ## Rock de stade (80s-2000s)
-Journey | US |  | Escape (1981); Frontiers (1983)
+Journey | US | m | Escape (1981); Frontiers (1983)
 Meat Loaf | US |  | Bat Out of Hell (1977)
 ## Rock alternatif 90s
-Hootie & the Blowfish | US |  | Cracked Rear View (1994)
+Hootie & the Blowfish | US | m | Cracked Rear View (1994)
 
 # FAMILY Électronique
 ## EBM & électro-indus
@@ -111,7 +111,7 @@ Andrea Bocelli | IT |  | Romanza (1997); Sogno (1999)
 ## Pop 2000-2025
 Sam Smith | GB | nb | In the Lonely Hour (2014); The Thrill of It All (2017); Gloria (2023)
 Kim Petras | DE | f | Clarity (2019); Feed the Beast (2023)
-Backstreet Boys | US |  | Backstreet's Back (1997); Millennium (1999)
+Backstreet Boys | US | m | Backstreet's Back (1997); Millennium (1999)
 ## Art pop
 Planningtorock | GB | nb | W (2011); All Love's Legal (2014); Powerhouse (2018)
 ## Pop expérimentale & indie pop 2000s

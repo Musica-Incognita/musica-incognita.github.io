@@ -20,18 +20,18 @@ Koriass | CA | | Rue des Saules (2014)
 Loud | CA | | Une année record (2017)
 
 ## Rap d'Afrique francophone | 1996-2025 | Dakar, Ouagadougou, Brazzaville : un rap engagé, en français et en langues nationales, souvent porte-voix politique.
-Positive Black Soul | SN | | Salaam (1996)
+Positive Black Soul | SN | m | Salaam (1996)
 Bisso Na Bisso | FR | | Racines (1999)
-Daara J | SN | | Boomerang (2003)
+Daara J | SN | m | Boomerang (2003)
 Didier Awadi | SN | | Présidents d'Afrique (2010)
 Joey Le Soldat | BF | | Burkin Bâ (2012)
 
 # FAMILY Hip-hop
 
 ## Rap allemand | 1993-2025 | Du hip-hop de Heidelberg et Hambourg au gangsta rap berlinois et aux têtes d'affiche des années 2010.
-Die Fantastischen Vier | DE | | Lauschgift (1995)
+Die Fantastischen Vier | DE | m | Lauschgift (1995)
 Advanced Chemistry | DE | | Advanced Chemistry (1995)
-Fettes Brot | DE | | Auf einem Auge blöd (1995)
+Fettes Brot | DE | m | Auf einem Auge blöd (1995)
 Kool Savas | DE | | Der beste Tag meines Lebens (2002)
 Sido | DE | | Maske (2004)
 Casper | DE | | XOXO (2011)
@@ -43,8 +43,8 @@ Shirin David | DE | f | Supersize (2019)
 ## Rap italien | 1993-2025 | Des posse underground de Milan et Bologne à la trap italienne qui domine les classements.
 Frankie hi-nrg mc | IT | | Verba manent (1993)
 Sangue Misto | IT | | SxM (1994)
-Articolo 31 | IT | | Così com'è (1996)
-Club Dogo | IT | | Mi fist (2003)
+Articolo 31 | IT | m | Così com'è (1996)
+Club Dogo | IT | m | Mi fist (2003)
 Caparezza | IT | | Verità supposte (2003)
 Fabri Fibra | IT | | Tradimento (2006)
 Salmo | IT | | Hellvisback (2016)
@@ -58,16 +58,16 @@ King Giddra | JP | | Sora kara no Chikara (1995)
 Scha Dara Parr | JP | | 5th Wheel 2 the Coach (1995)
 Drunken Tiger | KR | | Year of the Tiger (1999)
 Shing02 | JP | | 400 (2002)
-Epik High | KR | | Map of the Human Soul (2003); Shoebox (2014)
-Dynamic Duo | KR | | Taxi Driver (2004)
+Epik High | KR | m | Map of the Human Soul (2003); Shoebox (2014)
+Dynamic Duo | KR | m | Taxi Driver (2004)
 Beenzino | KR | | 24:26 (2012, EP)
 KOHH | JP | | Dirt (2015)
 Awich | JP | f | Queendom (2022)
 
 ## Rap espagnol & latino | 1997-2025 | Madrid, Saragosse, Santiago, Caracas, Buenos Aires : le rap hispanophone, du boom bap à la trap argentine.
-Control Machete | MX | | Mucho Barato (1996)
+Control Machete | MX | m | Mucho Barato (1996)
 Mala Rodríguez | ES | f | Lujo ibérico (2000)
-Violadores del Verso | ES | | Vivir para contarlo (2006)
+Violadores del Verso | ES | m | Vivir para contarlo (2006)
 @Ana Tijoux
 Canserbero | VE | | Vida (2010); Muerte (2012)
 Kase.O | ES | | El círculo (2016)
@@ -90,7 +90,7 @@ Dave | GB | | Psychodrama (2019)
 Esham | US | | Judgement Day (1992)
 @Gravediggaz
 Brotha Lynch Hung | US | | Season of da Siccness (1995)
-Insane Clown Posse | US | | The Great Milenko (1997)
+Insane Clown Posse | US | m | The Great Milenko (1997)
 Necro | US | | I Need Drugs (2000)
 
 ## Bay Area : mob music & hyphy | 1988-2016 | Le rap d'Oakland et de Vallejo : funk, argot local, indépendance et la folie hyphy des années 2000.

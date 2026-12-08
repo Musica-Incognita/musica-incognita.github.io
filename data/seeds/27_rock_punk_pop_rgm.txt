@@ -3,12 +3,12 @@
 # FAMILY Rock
 
 ## Pub rock | 1972-1979 | Le rock des pubs londoniens : retour au rhythm & blues, concerts sans fard, prélude au punk.
-Brinsley Schwarz | GB | | Silver Pistol (1972)
+Brinsley Schwarz | GB | m | Silver Pistol (1972)
 Ducks Deluxe | GB | | Ducks Deluxe (1974)
 @Dr. Feelgood
-Kilburn and the High Roads | GB | | Handsome (1975)
-Eddie and the Hot Rods | GB | | Teenage Depression (1976)
-Graham Parker & the Rumour | GB | | Howlin' Wind (1976)
+Kilburn and the High Roads | GB | m | Handsome (1975)
+Eddie and the Hot Rods | GB | m | Teenage Depression (1976)
+Graham Parker & the Rumour | GB | m | Howlin' Wind (1976)
 @Ian Dury
 Nick Lowe | GB | | Jesus of Cool (1978)
 Dave Edmunds | GB | | Repeat When Necessary (1979)
@@ -16,8 +16,8 @@ Dave Edmunds | GB | | Repeat When Necessary (1979)
 ## Roots rock | 1968-1987 | Retour aux racines américaines : country, blues, rock'n'roll et soul joués sans artifices.
 @The Band
 @Creedence Clearwater Revival
-Little Feat | US | | Dixie Chicken (1973)
-The Blasters | US | | The Blasters (1981)
+Little Feat | US | m | Dixie Chicken (1973)
+The Blasters | US | m | The Blasters (1981)
 @Los Lobos
 John Hiatt | US | | Bring the Family (1987)
 
@@ -32,36 +32,36 @@ Fishbone | US | | Truth and Soul (1988)
 ## Jazz-rock | 1968-1976 | Cuivres, improvisation et rythmique rock : la rencontre des deux mondes à la fin des années 60.
 @Blood, Sweat & Tears
 @Chicago
-Colosseum | GB | | Valentyne Suite (1969)
+Colosseum | GB | m | Valentyne Suite (1969)
 @Frank Zappa
 Nucleus | GB | | Elastic Rock (1970)
 Brand X | GB | | Unorthodox Behaviour (1976)
 
 ## Acid rock & raga rock | 1967-1996 | Guitares saturées, longues improvisations et sitar : le psychédélisme le plus lourd et le plus oriental.
-The Electric Prunes | US | | I Had Too Much to Dream (Last Night) (1967)
+The Electric Prunes | US | m | I Had Too Much to Dream (Last Night) (1967)
 Big Brother & the Holding Company | US | fx | Cheap Thrills (1968)
-Blue Cheer | US | | Vincebus Eruptum (1968)
-Iron Butterfly | US | | In-A-Gadda-Da-Vida (1968)
-Quicksilver Messenger Service | US | | Happy Trails (1969)
-Kula Shaker | GB | | K (1996)
+Blue Cheer | US | m | Vincebus Eruptum (1968)
+Iron Butterfly | US | m | In-A-Gadda-Da-Vida (1968)
+Quicksilver Messenger Service | US | m | Happy Trails (1969)
+Kula Shaker | GB | m | K (1996)
 
 ## Rock industriel | 1992-1996 | Guitares, samples et machines : le rock passé au filtre de la musique industrielle.
 @Ministry
 @Nine Inch Nails
 @KMFDM
-Filter | US | | Short Bus (1995)
-Stabbing Westward | US | | Wither Blister Burn & Peel (1996)
+Filter | US | m | Short Bus (1995)
+Stabbing Westward | US | m | Wither Blister Burn & Peel (1996)
 @Marilyn Manson
 
 ## Post-grunge | 1993-2001 | Le grunge adouci pour les radios : guitares lourdes, refrains fédérateurs.
-Candlebox | US | | Candlebox (1993)
+Candlebox | US | m | Candlebox (1993)
 @Live
-Bush | GB | | Sixteen Stone (1994)
-Silverchair | AU | | Frogstomp (1995)
-Collective Soul | US | | Collective Soul (1995)
-Matchbox Twenty | US | | Yourself or Someone Like You (1996)
-Creed | US | | Human Clay (1999)
-Nickelback | CA | | Silver Side Up (2001)
+Bush | GB | m | Sixteen Stone (1994)
+Silverchair | AU | m | Frogstomp (1995)
+Collective Soul | US | m | Collective Soul (1995)
+Matchbox Twenty | US | m | Yourself or Someone Like You (1996)
+Creed | US | m | Human Clay (1999)
+Nickelback | CA | m | Silver Side Up (2001)
 
 ## Noise pop | 1985-2009 | Mélodies pop noyées sous le larsen et la saturation.
 @The Jesus and Mary Chain
@@ -70,22 +70,22 @@ Velocity Girl | US | fx | Copacabana Club (1993)
 Eric's Trip | CA | fx | Love Tara (1993)
 Times New Viking | US | fx | Rip It Off (2008)
 Vivian Girls | US | f | Vivian Girls (2008)
-Wavves | US | | Wavves (2009)
+Wavves | US | m | Wavves (2009)
 
 ## Rock celtique | 1973-1994 | Cornemuses, violons et mélodies traditionnelles d'Irlande et d'Écosse sur une base rock.
-Horslips | IE | | The Táin (1973)
-Big Country | GB | | The Crossing (1983)
-Runrig | GB | | The Cutter and the Clan (1987)
+Horslips | IE | m | The Táin (1973)
+Big Country | GB | m | The Crossing (1983)
+Runrig | GB | m | The Cutter and the Clan (1987)
 The Waterboys | GB | | Fisherman's Blues (1988)
 Wolfstone | GB | | Year of the Dog (1994)
 @Alan Stivell
 
 ## Piano rock | 1973-2004 | Le piano en tête du groupe : ballades, refrains et lyrisme.
 @Elton John
-Supertramp | GB | | Crime of the Century (1974); Breakfast in America (1979)
+Supertramp | GB | m | Crime of the Century (1974); Breakfast in America (1979)
 @Billy Joel
 Ben Folds Five | US | | Whatever and Ever Amen (1997)
-Keane | GB | | Hopes and Fears (2004)
+Keane | GB | m | Hopes and Fears (2004)
 
 ## Art rock | 1969-1981 | Le rock qui se rêve en art : concepts, théâtre, arrangements ambitieux, entre glam, prog et avant-garde.
 @Scott Walker
@@ -93,29 +93,29 @@ Keane | GB | | Hopes and Fears (2004)
 10cc | GB | | Sheet Music (1974)
 Be-Bop Deluxe | GB | | Sunburst Finish (1976)
 @Peter Gabriel
-Japan | GB | | Tin Drum (1981)
+Japan | GB | m | Tin Drum (1981)
 @Roxy Music
 
 # FAMILY Punk
 
 ## Screamo & skramz | 1993-2008 | Le hardcore émotif poussé au cri : morceaux courts, ruptures, désespoir.
-Heroin | US | | Heroin (1993)
-Orchid | US | | Chaos Is Me (1999); Orchid (2002)
+Heroin | US | m | Heroin (1993)
+Orchid | US | m | Chaos Is Me (1999); Orchid (2002)
 Jeromes Dream | US | | Seeing Means More Than Safety (2000)
-Saetia | US | | A Retrospective (2001, compil)
-pg.99 | US | | Document #8 (2001)
+Saetia | US | m | A Retrospective (2001, compil)
+pg.99 | US | m | Document #8 (2001)
 City of Caterpillar | US | | City of Caterpillar (2002)
 Envy | JP | | A Dead Sinking Story (2003); Insomniac Doze (2006)
-La Dispute | US | | Somewhere at the Bottom of the River Between Vega and Altair (2008)
+La Dispute | US | m | Somewhere at the Bottom of the River Between Vega and Altair (2008)
 
 ## Hardcore new-yorkais & youth crew | 1984-1989 | Le hardcore de New York : beatdowns, chœurs de gang, straight edge et positivité.
-Agnostic Front | US | | Victim in Pain (1984)
-Cro-Mags | US | | The Age of Quarrel (1986)
-Youth of Today | US | | Break Down the Walls (1986); We're Not in This Alone (1988)
+Agnostic Front | US | m | Victim in Pain (1984)
+Cro-Mags | US | m | The Age of Quarrel (1986)
+Youth of Today | US | m | Break Down the Walls (1986); We're Not in This Alone (1988)
 Bold | US | | Speak Out (1988)
-Gorilla Biscuits | US | | Start Today (1989)
-Judge | US | | Bringin' It Down (1989)
-Sick of It All | US | | Blood, Sweat and No Tears (1989)
+Gorilla Biscuits | US | m | Start Today (1989)
+Judge | US | m | Bringin' It Down (1989)
+Sick of It All | US | m | Blood, Sweat and No Tears (1989)
 
 ## Melodic hardcore | 1995-2008 | La vitesse du hardcore avec des mélodies et des refrains à chanter en chœur.
 Lifetime | US | | Hello Bastards (1995); Jersey's Best Dancers (1997)
@@ -151,7 +151,7 @@ Lost Sounds | US | fx | Black-Wave (2001)
 
 ## Black metal mélodique | 1993-1998 | Le black metal suédois : mélodies de guitares tranchantes, atmosphère froide et épique.
 Necrophobic | SE | | The Nocturnal Silence (1993)
-Dissection | SE | | Storm of the Light's Bane (1995)
+Dissection | SE | m | Storm of the Light's Bane (1995)
 Naglfar | SE | | Vittra (1995)
 Unanimated | SE | | Ancient God of Evil (1995)
 Sacramentum | SE | | Far Away from the Sun (1996)
@@ -160,20 +160,20 @@ Dawn | SE | | Slaughtersun (Crown of the Triarchy) (1998)
 
 ## Black metal païen | 1995-2006 | Le black metal d'Europe de l'Est et des îles : forêts, ancêtres et mythologies païennes.
 Graveland | PL | | Thousand Swords (1995)
-Nokturnal Mortum | UA | | NeChrist (1999)
+Nokturnal Mortum | UA | m | NeChrist (1999)
 @Drudkh
 Primordial | IE | | The Gathering Wilderness (2005)
-Negură Bunget | RO | | Om (2006)
+Negură Bunget | RO | m | Om (2006)
 
 ## Metalcore & mathcore
-Knocked Loose | US | | Laugh Tracks (2016); A Different Shade of Blue (2019); You Won't Go Before You're Supposed To (2024)
-Landmvrks | FR | | Fantasy (2018); Lost in the Waves (2021); The Darkest Place I've Ever Been (2023)
+Knocked Loose | US | m | Laugh Tracks (2016); A Different Shade of Blue (2019); You Won't Go Before You're Supposed To (2024)
+Landmvrks | FR | m | Fantasy (2018); Lost in the Waves (2021); The Darkest Place I've Ever Been (2023)
 
 # FAMILY Pop
 
 ## Chamber pop | 1993-2006 | La pop des orchestres de chambre : cordes, cuivres, clavecin et mélodies soignées.
 @Tindersticks
-The Divine Comedy | GB | | Casanova (1996)
+The Divine Comedy | GB | m | Casanova (1996)
 The Magnetic Fields | US | | 69 Love Songs (1999)
 @Rufus Wainwright
 @Andrew Bird
@@ -290,7 +290,7 @@ Tanya Tagaq | CA | f | Animism (2014)
 George Russell | US | | Jazz Workshop (1957); Ezz-thetics (1961)
 @Gil Evans
 Gunther Schuller | US | | Jazz Abstractions (1961)
-The Modern Jazz Quartet | US | | Third Stream Music (1960)
+The Modern Jazz Quartet | US | m | Third Stream Music (1960)
 
 ## Dark jazz | 2000-2008 | Jazz au ralenti, contrebasse, saxophone et nappes sombres : la bande-son d'un film noir imaginaire.
 Bohren & der Club of Gore | DE | | Sunset Mission (2000); Black Earth (2002)
@@ -300,10 +300,10 @@ Bersarin Quartett | DE | | Bersarin Quartett (2008)
 
 ## Chamber jazz | 1963-1979 | Le jazz en petit comité, acoustique et écrit : retenue, timbres et dialogue.
 Jimmy Giuffre | US | | Free Fall (1963)
-Oregon | US | | Distant Hills (1973)
+Oregon | US | m | Distant Hills (1973)
 Ralph Towner | US | | Solstice (1975)
 Kenny Wheeler | CA | | Gnu High (1976)
-Codona | US | | Codona (1979)
+Codona | US | m | Codona (1979)
 
 ## Ragtime & stride | 1902-1970 | Le piano d'avant le jazz et ses héritiers : rags syncopés, main gauche bondissante.
 Scott Joplin | US | | The Entertainer (1902, single)
@@ -315,7 +315,7 @@ Joshua Rifkin | US | | Scott Joplin: Piano Rags (1970)
 ## Indo jazz & jazz du monde | 1967-2008 | Le jazz qui dialogue avec les ragas indiens, le oud arabe et les musiques d'ailleurs.
 Joe Harriott & John Mayer | GB | | Indo-Jazz Fusions (1967)
 @Don Cherry
-Shakti | GB | | Shakti with John McLaughlin (1976)
+Shakti | GB | m | Shakti with John McLaughlin (1976)
 Rabih Abou-Khalil | LB | | Blue Camel (1992)
 Rudresh Mahanthappa | US | | Kinsmen (2008)
 

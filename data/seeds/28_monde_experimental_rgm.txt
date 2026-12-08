@@ -17,15 +17,15 @@ Jordi Savall | ES | | Istanbul (2009)
 ## Musiques de Chine & de Corée | 1974-2020 | Gayageum, pansori et rock de Pékin : traditions savantes et relectures modernes.
 Hwang Byungki | KR | | Chimhyang-mu (1974)
 @Cui Jian
-Hanggai | CN | | Introducing Hanggai (2008)
-Jambinai | KR | | Différance (2012); A Hermitage (2016)
-Black String | KR | | Mask Dance (2016)
+Hanggai | CN | m | Introducing Hanggai (2008)
+Jambinai | KR | fx | Différance (2012); A Hermitage (2016)
+Black String | KR | fx | Mask Dance (2016)
 Leenalchi | KR | fx | Sugungga (2020)
 
 ## Hawaï & Océanie autochtone | 1975-2008 | Guitare slack key, ukulélé et chants aborigènes : les musiques du Pacifique.
 Gabby Pahinui | US | | The Gabby Pahinui Hawaiian Band, Vol. 1 (1975)
 Archie Roach | AU | | Charcoal Lane (1990)
-Yothu Yindi | AU | | Tribal Voice (1991)
+Yothu Yindi | AU | m | Tribal Voice (1991)
 Israel Kamakawiwoʻole | US | | Facing Future (1993)
 Keali'i Reichel | US | | Kawaipunahele (1994)
 Geoffrey Gurrumul Yunupingu | AU | | Gurrumul (2008)

@@ -3,44 +3,44 @@
 # FAMILY Hip-hop
 ## Boom bap East Coast 90s
 Big Pun | US |  | * solo
-Black Moon | US |  | * groupe
+Black Moon | US | m | * groupe
 Camp Lo | US |  | * groupe
-Capone-N-Noreaga | US |  | * groupe
-Gravediggaz | US |  | * groupe
+Capone-N-Noreaga | US | m | * groupe
+Gravediggaz | US | m | * groupe
 Jeru the Damaja | US |  | * solo
 Ol’ Dirty Bastard | US |  | * solo
 ## Drill
 Polo G | US |  | * solo
 ## Gangsta rap & G-funk West Coast
-Above the Law | US |  | * groupe
+Above the Law | US | m | * groupe
 Eazy-E | US |  | * solo
 The Jacka | US |  | * solo
 ## Golden age hip-hop
 Biz Markie | US |  | * solo
-Brand Nubian | US |  | * groupe
-Main Source | US |  | * groupe
+Brand Nubian | US | m | * groupe
+Main Source | US | m | * groupe
 Marley Marl | US |  | * solo
 ## Hip-hop West Coast & East Coast 2010s
 Cupcakke | US | f | * solo
 Drakeo the Ruler | US |  | * solo
 Nipsey Hussle | US |  | * solo
 ## Hip-hop alternatif & underground
-Digital Underground | US |  | * groupe
+Digital Underground | US | m | * groupe
 Freestyle Fellowship | US |  | * groupe
 Handsome Boy Modeling School | US |  | * groupe
 @K'naan
-Little Brother | US |  | * groupe
+Little Brother | US | m | * groupe
 Lyrics Born | US |  | * solo
-N.E.R.D. | US |  | * groupe
+N.E.R.D. | US | m | * groupe
 Roc Marciano | US |  | * solo
-Slum Village | US |  | * groupe
-Souls of Mischief | US |  | * groupe
+Slum Village | US | m | * groupe
+Souls of Mischief | US | m | * groupe
 Westside Gunn | US |  | * solo
 ## Hip-hop mainstream 2000-2020
-Bone Thugs-N-Harmony | US |  | * groupe
+Bone Thugs-N-Harmony | US | m | * groupe
 Eve | US | f | * solo
 ## Jazz rap & Native Tongues
-Black Sheep | US |  | * groupe
+Black Sheep | US | m | * groupe
 ## Old school hip-hop
 Afrika Bambaataa | US |  | * solo
 Steinski | US |  | * solo
@@ -52,80 +52,80 @@ Flo Milli | US | f | * solo
 
 # FAMILY Metal
 ## Black metal
-Behemoth | PL |  | * groupe
-Dimmu Borgir | NO |  | * groupe
-Venom | GB |  | * groupe
-Watain | SE |  | * groupe
+Behemoth | PL | m | * groupe
+Dimmu Borgir | NO | m | * groupe
+Venom | GB | m | * groupe
+Watain | SE | m | * groupe
 ## Death metal
 Akercocke | GB |  | * groupe
 Rivers Of Nihil | US |  | * groupe
 ## Death metal mélodique | 1993-2010 | Le death de Göteborg et de Finlande : riffs harmonisés à la Iron Maiden sur chant growlé.
-Amorphis | FI |  | * groupe
-Children Of Bodom | FI |  | * groupe
-In Flames | SE |  | * groupe
-The Black Dahlia Murder | US |  | * groupe
+Amorphis | FI | m | * groupe
+Children Of Bodom | FI | m | * groupe
+In Flames | SE | m | * groupe
+The Black Dahlia Murder | US | m | * groupe
 ## Glam metal | 1981-1991 | Le hard rock maquillé de Los Angeles : laque, riffs accrocheurs, refrains de stade et power ballads.
-Def Leppard | GB |  | * groupe
-Mötley Crüe | US |  | * groupe
-Steel Panther | US |  | * groupe
-Twisted Sister | US |  | * groupe
+Def Leppard | GB | m | * groupe
+Mötley Crüe | US | m | * groupe
+Steel Panther | US | m | * groupe
+Twisted Sister | US | m | * groupe
 ## Grindcore
 Naked City | US |  | * groupe
 Trap Them | US |  | * groupe
 ## Heavy metal & NWOBHM
-Danzig | US |  | * groupe
-Diamond Head | GB |  | * groupe
-Ghost | SE |  | * groupe
-Heaven & Hell | GB |  | * groupe
+Danzig | US | m | * groupe
+Diamond Head | GB | m | * groupe
+Ghost | SE | m | * groupe
+Heaven & Hell | GB | m | * groupe
 Ozzy Osbourne | GB |  | * solo
 ## Metal industriel
 3Teeth | US |  | * groupe
 Life of Agony | US | fx | * groupe
-Strapping Young Lad | CA |  | * groupe
+Strapping Young Lad | CA | m | * groupe
 White Zombie | US | fx | * groupe
 ## Metal progressif & djent
 Devin Townsend | CA |  | * solo
 Ihsahn | NO |  | * solo
-Queensrÿche | US |  | * groupe
+Queensrÿche | US | m | * groupe
 Sikth | GB |  | * groupe
 Tesseract | GB |  | * groupe
 ## Metal symphonique & gothique
 Babymetal | JP | f | * groupe
 Cradle Of Filth | GB | fx | * groupe
-HIM | FI |  | * groupe
+HIM | FI | m | * groupe
 ## Metalcore & mathcore
-Asking Alexandria | GB |  | * groupe
-Atreyu | US |  | * groupe
-Avenged Sevenfold | US |  | * groupe
-Bring Me The Horizon | GB |  | * groupe
-Bullet For My Valentine | GB |  | * groupe
-Chimaira | US |  | * groupe
-Hatebreed | US |  | * groupe
+Asking Alexandria | GB | m | * groupe
+Atreyu | US | m | * groupe
+Avenged Sevenfold | US | m | * groupe
+Bring Me The Horizon | GB | m | * groupe
+Bullet For My Valentine | GB | m | * groupe
+Chimaira | US | m | * groupe
+Hatebreed | US | m | * groupe
 Marmozets | GB | fx | * groupe
-Of Mice & Men | US |  | * groupe
-Parkway Drive | AU |  | * groupe
-Suicide Silence | US |  | * groupe
-Trivium | US |  | * groupe
+Of Mice & Men | US | m | * groupe
+Parkway Drive | AU | m | * groupe
+Suicide Silence | US | m | * groupe
+Trivium | US | m | * groupe
 While She Sleeps | GB |  | * groupe
 ## Nu metal & rap metal
-Body Count | US |  | * groupe
-Disturbed | US |  | * groupe
-Faith No More | US |  | * groupe
-Five Finger Death Punch | US |  | * groupe
-Papa Roach | US |  | * groupe
+Body Count | US | m | * groupe
+Disturbed | US | m | * groupe
+Faith No More | US | m | * groupe
+Five Finger Death Punch | US | m | * groupe
+Papa Roach | US | m | * groupe
 ## Power metal
 Dragonforce | GB | fx | * groupe
-Manowar | US |  | * groupe
+Manowar | US | m | * groupe
 ## Thrash metal
-Lamb of God | US |  | * groupe
-Machine Head | US |  | * groupe
-Municipal Waste | US |  | * groupe
-Pantera | US |  | * groupe
-Power Trip | US |  | * groupe
-Voivod | CA |  | * groupe
+Lamb of God | US | m | * groupe
+Machine Head | US | m | * groupe
+Municipal Waste | US | m | * groupe
+Pantera | US | m | * groupe
+Power Trip | US | m | * groupe
+Voivod | CA | m | * groupe
 ## Viking & folk metal | 1990-… | Mythologies nordiques, instruments traditionnels et chœurs épiques sur une base black ou death.
-Amon Amarth | SE |  | * groupe
-Enslaved | NO |  | * groupe
+Amon Amarth | SE | m | * groupe
+Enslaved | NO | m | * groupe
 The Hu | MN |  | * groupe
 Turisas | FI |  | * groupe
 
@@ -141,29 +141,29 @@ Beastmilk | FI |  | * groupe
 
 # FAMILY Rock
 ## Hard rock
-Airbourne | AU |  | * groupe
+Airbourne | AU | m | * groupe
 Halestorm | US | fx | * groupe
-Living Colour | US |  | * groupe
-Scorpions | DE |  | * groupe
-The Darkness | GB |  | * groupe
+Living Colour | US | m | * groupe
+Scorpions | DE | m | * groupe
+The Darkness | GB | m | * groupe
 
 # FAMILY Punk
 ## Hardcore punk
 Cancer Bats | CA |  | * groupe
 Gallows | GB |  | * groupe
-Kvelertak | NO |  | * groupe
+Kvelertak | NO | m | * groupe
 
 # FAMILY Rock
 ## Noise rock
-Helmet | US |  | * groupe
+Helmet | US | m | * groupe
 
 # FAMILY Punk
 ## Post-hardcore
 Letlive | US |  | * groupe
 ## Punk rock
-Turbonegro | NO |  | * groupe
+Turbonegro | NO | m | * groupe
 
 # FAMILY Rock
 ## Stoner rock & desert rock
-High on Fire | US |  | * groupe
-Orange Goblin | GB |  | * groupe
+High on Fire | US | m | * groupe
+Orange Goblin | GB | m | * groupe

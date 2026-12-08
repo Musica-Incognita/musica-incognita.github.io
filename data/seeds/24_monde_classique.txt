@@ -5,7 +5,7 @@
 ## Bachata & merengue | 1989-2011 | Les musiques de la République dominicaine : guitare requinto et romances de la bachata, accordéon et tambora du merengue.
 @Juan Luis Guerra
 Elvis Crespo | US | | Suavemente (1998)
-Aventura | US | | We Broke the Rules (2002); God's Project (2005)
+Aventura | US | m | We Broke the Rules (2002); God's Project (2005)
 Prince Royce | US | | Prince Royce (2010)
 Romeo Santos | US | | Formula, Vol. 1 (2011)
 
@@ -15,7 +15,7 @@ Jackson do Pandeiro | BR | | Sebastiana (1953, single)
 @Alceu Valença
 Zé Ramalho | BR | | Zé Ramalho (1978)
 Elba Ramalho | BR | f | Ave de Prata (1979)
-Chico Science & Nação Zumbi | BR | | Da Lama ao Caos (1994)
+Chico Science & Nação Zumbi | BR | m | Da Lama ao Caos (1994)
 Mestre Ambrósio | BR | | Mestre Ambrósio (1996)
 
 ## Axé & samba-reggae | 1987-1999 | Le carnaval de Salvador de Bahia : blocos afro, tambours géants et pop de trios elétricos.
@@ -31,7 +31,7 @@ Jacob do Bandolim | BR | | Vibrações (1967)
 Hamilton de Holanda | BR | | Brasilianos (2006)
 
 ## Sertanejo | 1991-2017 | La country brésilienne : duos de frères, guitares à dix cordes, romances, devenue la musique la plus écoutée du pays.
-Zezé Di Camargo & Luciano | BR | | Zezé Di Camargo & Luciano (1991)
+Zezé Di Camargo & Luciano | BR | m | Zezé Di Camargo & Luciano (1991)
 Michel Teló | BR | | Na Balada (2011)
 Gusttavo Lima | BR | | Buteco do Gusttavo Lima (2015)
 Marília Mendonça | BR | f | Realidade (2017)
@@ -53,13 +53,13 @@ Diego el Cigala | ES | | Lágrimas negras (2003)
 ## Musiques andines & afro-péruviennes | 1964-2000 | Flûtes, charango et zampoña des Andes, cajón et festejo de la côte noire du Pérou.
 Nicomedes Santa Cruz | PE | | Cumanana (1964)
 @Los Kjarkas
-Los Jaivas | CL | | Alturas de Machu Picchu (1981)
+Los Jaivas | CL | m | Alturas de Machu Picchu (1981)
 @Susana Baca
 
 ## Tejano & tex-mex | 1934-1994 | La musique des Mexicains du Texas : accordéon conjunto, polkas, cumbias et ballades.
 Lydia Mendoza | US | f | Mal Hombre (1934, single)
 Flaco Jiménez | US | | Ay te dejo en San Antonio (1986)
-Texas Tornados | US | | Texas Tornados (1990)
+Texas Tornados | US | m | Texas Tornados (1990)
 @Selena
 
 ## Nueva canción & folk latino
@@ -70,7 +70,7 @@ Carlos Varela | CU | | Monedas al aire (1993)
 José Alfredo Jiménez | MX | | El rey (1971, single)
 @Juan Gabriel
 Lila Downs | MX | f | La Sandunga (1997); Border (2001)
-Los Tigres del Norte | MX | | Jefe de jefes (1997)
+Los Tigres del Norte | MX | m | Jefe de jefes (1997)
 @Vicente Fernández
 Christian Nodal | MX | | Me dejé llevar (2017)
 Natanael Cano | MX | | Corridos tumbados (2019)
@@ -87,7 +87,7 @@ Mandoza | ZA | | Nkalakatha (2000)
 Distruction Boyz | ZA | | Gqom Is the Future (2017)
 
 ## Chimurenga & jit | 1986-1998 | La musique du Zimbabwe : guitares qui imitent la mbira, chants de libération et danse jit.
-Bhundu Boys | ZW | | Shabini (1986)
+Bhundu Boys | ZW | m | Shabini (1986)
 Stella Chiweshe | ZW | f | Ambuya? (1987)
 Thomas Mapfumo | ZW | | Corruption (1989)
 @Oliver Mtukudzi
@@ -96,8 +96,8 @@ Thomas Mapfumo | ZW | | Corruption (1989)
 @Osibisa
 Blo | NG | | Chapter One (1973)
 Ofege | NG | | Try and Love (1973)
-WITCH | ZM | | Lazy Bones!! (1975)
-Amanaz | ZM | | Africa (1975)
+WITCH | ZM | m | Lazy Bones!! (1975)
+Amanaz | ZM | m | Africa (1975)
 Rikki Ililonga | ZM | | Dark Sunrise (1975)
 Ngozi Family | ZM | | Day of Judgement (1976)
 
@@ -126,7 +126,7 @@ Tarkan | TR | | Ölürüm Sana (1997); Karma (2001)
 
 ## Musique israélienne | 1970-2016 | Du rock de Tel-Aviv des années 70 aux chansons yéménites d'Ofra Haza et aux fusions d'aujourd'hui.
 Arik Einstein | IL | | Shablul (1970)
-Kaveret | IL | | Sippurei Poogy (1973)
+Kaveret | IL | m | Sippurei Poogy (1973)
 Ofra Haza | IL | f | Yemenite Songs (1984); Shaday (1988)
 The Idan Raichel Project | IL | | The Idan Raichel Project (2002)
 Balkan Beat Box | IL | | Balkan Beat Box (2005)

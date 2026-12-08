@@ -43,7 +43,7 @@ Jessica Pratt | US | f | * solo
 Mount Eerie | US |  | * solo
 Okkervil River | US |  | * groupe
 The Decemberists | US | fx | * groupe
-The Mountain Goats | US |  | * groupe
+The Mountain Goats | US | m | * groupe
 ## Outlaw country
 Mickey Newbury | US |  | * solo
 ## Singer-songwriters 70s
@@ -54,8 +54,8 @@ Paul McCartney | GB |  | * solo
 ## Gangsta rap & G-funk West Coast
 The D.O.C. | US |  | * groupe
 ## Golden age hip-hop
-3rd Bass | US |  | * groupe
-KMD | US |  | * groupe
+3rd Bass | US | m | * groupe
+KMD | US | m | * groupe
 Kool G Rap | US |  | * groupe
 ## Hip-hop alternatif & underground
 Dr. Octagon | US |  | * solo
@@ -65,14 +65,14 @@ The Coup | US | fx | * groupe
 Danger Mouse | US |  | * solo
 ## Hip-hop mainstream 2000-2020
 Cam'ron | US |  | * solo
-Clipse | US |  | * groupe
+Clipse | US | m | * groupe
 ## Rap alternatif contemporain
 Ratking | US |  | * groupe
 Saba | US |  | * solo
 ## Southern hip-hop
 Killer Mike | US |  | * solo
 ## Trap
-Rae Sremmurd | US |  | * groupe
+Rae Sremmurd | US | m | * groupe
 Rich Gang | US |  | * groupe
 
 # FAMILY Jazz
@@ -94,17 +94,17 @@ U.S. Girls | CA | f | * solo
 Nancy Sinatra | US | f | * solo
 Phil Spector | US |  | * solo
 ## Pop 2000-2025
-*NSYNC | US |  | * groupe
+*NSYNC | US | m | * groupe
 Annie | NO | f | * solo
 Ashlee Simpson | US | f | * solo
-Gnarls Barkley | US |  | * groupe
+Gnarls Barkley | US | m | * groupe
 Halsey | US | f | * solo
 Marina | GB | f | * solo
 Miley Cyrus | US | f | * solo
-One Direction | GB |  | * groupe
+One Direction | GB | m | * groupe
 P!nk | US | f | * solo
 Sky Ferreira | US | f | * solo
-The 1975 | GB |  | * groupe
+The 1975 | GB | m | * groupe
 ## Pop 80s
 Deulgukhwa | KR |  | * groupe
 ## Pop expérimentale & indie pop 2000s
@@ -117,7 +117,7 @@ Helado Negro | US |  | * solo
 Jens Lekman | SE |  | * solo
 Metronomy | GB | fx | * groupe
 Sleigh Bells | US | fx | * groupe
-The Avalanches | AU |  | * groupe
+The Avalanches | AU | m | * groupe
 The Books | US |  | * groupe
 The Fiery Furnaces | US | fx | * groupe
 The Go! Team | GB | fx | * groupe
@@ -140,14 +140,14 @@ Brian Wilson | US |  | * solo
 # FAMILY Blues
 ## Blues rock
 Alabama Shakes | US | fx | * groupe
-Dr Feelgood | GB |  | * groupe
+Dr Feelgood | GB | m | * groupe
 Eric Clapton | GB |  | * solo
 
 # FAMILY Rock
 ## Britpop
 Ash | GB | fx | * groupe
 Shack | GB |  | * groupe
-Super Furry Animals | GB |  | * groupe
+Super Furry Animals | GB | m | * groupe
 The Bluetones | GB |  | * groupe
 
 # FAMILY Punk
@@ -168,7 +168,7 @@ The Hotelier | US |  | * groupe
 
 # FAMILY Country & folk
 ## Folk rock
-Crosby, Stills & Nash | US |  | * groupe
+Crosby, Stills & Nash | US | m | * groupe
 Gene Clark | US |  | * solo
 George Harrison | GB |  | * solo
 Rod Stewart | GB |  | * solo
@@ -178,53 +178,53 @@ Rod Stewart | GB |  | * solo
 The Shaggs | US | f | * groupe
 ## Hard rock
 Andrew W.K. | US |  | * solo
-Kiss | US |  | * groupe
+Kiss | US | m | * groupe
 
 # FAMILY Punk
 ## Hardcore punk
 Flipper | US |  | * groupe
 G.L.O.S.S. | US | f | * groupe
-Turnstile | US |  | * groupe
+Turnstile | US | m | * groupe
 
 # FAMILY Rock
 ## Indie rock 2000s
-Band of Horses | US |  | * groupe
+Band of Horses | US | m | * groupe
 Black Rebel Motorcycle Club | US | fx | * groupe
 Clinic | GB |  | * groupe
 Constantines | CA |  | * groupe
-Destroyer | CA |  | * solo
-Doves | GB |  | * groupe
-Girls | US |  | * groupe
+Destroyer | CA | m | * solo
+Doves | GB | m | * groupe
+Girls | US | m | * groupe
 Glasvegas | GB | fx | * groupe
-Klaxons | GB |  | * groupe
+Klaxons | GB | m | * groupe
 Les Savy Fav | US |  | * groupe
-My Morning Jacket | US |  | * groupe
+My Morning Jacket | US | m | * groupe
 Mystery Jets | GB |  | * groupe
 Rilo Kiley | US | fx | * groupe
 Stephen Malkmus | US |  | * solo
 Ted Leo and the Pharmacists | US |  | * groupe
-The Coral | GB |  | * groupe
-The Hold Steady | US |  | * groupe
+The Coral | GB | m | * groupe
+The Hold Steady | US | m | * groupe
 The Thermals | US | fx | * groupe
 The Wrens | US |  | * groupe
-Wolf Parade | CA |  | * groupe
+Wolf Parade | CA | m | * groupe
 ## Indie rock contemporain
 (Sandy) Alex G | US |  | * solo
-Alt-J | GB |  | * groupe
-Car Seat Headrest | US |  | * groupe
+Alt-J | GB | m | * groupe
+Car Seat Headrest | US | m | * groupe
 EMA | US | f | * solo
 Frankie Cosmos | US | f | * solo
 Girlpool | US | fx | * groupe
 Haim | US | f | * groupe
 Hop Along | US | fx | * groupe
-Japandroids | CA |  | * groupe
+Japandroids | CA | m | * groupe
 Jay Som | US | f | * solo
 Kurt Vile | US |  | * solo
 Mac DeMarco | CA |  | * solo
 Swearin’ | US | fx | * groupe
-The War on Drugs | US |  | * groupe
-Titus Andronicus | US |  | * groupe
-Wild Beasts | GB |  | * groupe
+The War on Drugs | US | m | * groupe
+Titus Andronicus | US | m | * groupe
+Wild Beasts | GB | m | * groupe
 Wu Lyf | GB |  | * groupe
 ## Jangle pop & indie pop
 Beat Happening | US | fx | * groupe
@@ -232,62 +232,62 @@ Real Estate | US |  | * groupe
 The Clean | NZ |  | * groupe
 The Clientele | GB |  | * groupe
 The House Of Love | GB |  | * groupe
-The La’s | GB |  | * groupe
+The La’s | GB | m | * groupe
 The Wedding Present | GB |  | * groupe
 ## Krautrock
 Popol Vuh | DE | fx | * groupe
 ## Lo-fi & indie rock 90s
 Daniel Johnston | US |  | * solo
-The Dismemberment Plan | US |  | * groupe
+The Dismemberment Plan | US | m | * groupe
 The Microphones | US |  | * groupe
 ## Neo-psychédélisme
 @The Olivia Tremor Control
-The Beta Band | GB |  | * groupe
-The Horrors | GB |  | * groupe
+The Beta Band | GB | m | * groupe
+The Horrors | GB | m | * groupe
 Yeasayer | US |  | * groupe
 ## New wave
-ABC | GB |  | * groupe
+ABC | GB | m | * groupe
 Dexys Midnight Runners | GB | fx | * groupe
 Ian Dury | GB |  | * solo
 Joe Jackson | GB |  | * solo
 Malcolm McLaren | GB |  | * solo
 Scritti Politti | GB |  | * groupe
 ## Noise rock
-Brainiac | US |  | * groupe
+Brainiac | US | m | * groupe
 Fuck Buttons | GB |  | * groupe
-Mclusky | GB |  | * groupe
-No Age | US |  | * groupe
+Mclusky | GB | m | * groupe
+No Age | US | m | * groupe
 Pussy Galore | US | fx | * groupe
 
 # FAMILY Punk
 ## Pop punk & emo pop
 Joyce Manor | US |  | * groupe
 ## Post-hardcore
-...And You Will Know Us by the Trail of Dead | US |  | * groupe
+...And You Will Know Us by the Trail of Dead | US | m | * groupe
 Jawbox | US | fx | * groupe
-Pierce the Veil | US |  | * groupe
+Pierce the Veil | US | m | * groupe
 ## Post-punk
-Swell Maps | GB |  | * groupe
+Swell Maps | GB | m | * groupe
 The Durutti Column | GB |  | * groupe
 ## Post-punk contemporain
 Downtown Boys | US | fx | * groupe
-Iceage | DK |  | * groupe
+Iceage | DK | m | * groupe
 King Krule | GB |  | * solo
-Parquet Courts | US |  | * groupe
+Parquet Courts | US | m | * groupe
 
 # FAMILY Rock
 ## Post-punk revival
 Art Brut | GB |  | * groupe
-Babyshambles | GB |  | * groupe
+Babyshambles | GB | m | * groupe
 Life Without Buildings | GB | fx | * groupe
 Love Is All | SE | fx | * groupe
-The Cribs | GB |  | * groupe
-The Futureheads | GB |  | * groupe
+The Cribs | GB | m | * groupe
+The Futureheads | GB | m | * groupe
 The Long Blondes | GB | fx | * groupe
-The Walkmen | US |  | * groupe
+The Walkmen | US | m | * groupe
 These New Puritans | GB |  | * groupe
 ## Power pop
-Fountains of Wayne | US |  | * groupe
+Fountains of Wayne | US | m | * groupe
 Sheer Mag | US | fx | * groupe
 The Exploding Hearts | US |  | * groupe
 
@@ -299,20 +299,20 @@ The Fugs | US |  | * groupe
 Germs | US | fx | * groupe
 Jay Reatard | US |  | * solo
 Johnny Thunders & the Heartbreakers | US |  | * groupe
-Misfits | US |  | * groupe
-The Jam | GB |  | * groupe
-The Stranglers | GB |  | * groupe
-Wipers | US |  | * groupe
+Misfits | US | m | * groupe
+The Jam | GB | m | * groupe
+The Stranglers | GB | m | * groupe
+Wipers | US | m | * groupe
 
 # FAMILY Rock
 ## Rock 'n' roll
 Link Wray | US |  | * solo
 Roy Orbison | US |  | * solo
 ## Rock alternatif 90s
-Eels | US |  | * groupe
+Eels | US | m | * groupe
 Frank Black | US |  | * solo
 Lemonheads | US |  | * groupe
-Sugar | US |  | * groupe
+Sugar | US | m | * groupe
 ## Rock alternatif américain (80s)
 The Feelies | US | fx | * groupe
 ## Rock expérimental & avant-rock
@@ -323,7 +323,7 @@ Yoko Ono | JP | f | * solo
 
 # FAMILY Punk
 ## Rock gothique
-Nick Cave & the Bad Seeds | AU |  | * groupe
+Nick Cave & the Bad Seeds | AU | fx | * groupe
 
 # FAMILY Rock
 ## Rock psychédélique
@@ -334,7 +334,7 @@ The United States of America | US | fx | * groupe
 The Boo Radleys | GB |  | * groupe
 ## Slowcore & sadcore
 Songs: Ohia | US |  | * groupe
-Tindersticks | GB |  | * groupe
+Tindersticks | GB | m | * groupe
 
 # FAMILY Soul, R&B & funk
 ## Neo-soul
@@ -349,7 +349,7 @@ Khalid | US |  | * solo
 Tirzah | GB | f | * solo
 ## Soul des origines
 Ike & Tina Turner | US | fx | * groupe
-The Impressions | US |  | * groupe
+The Impressions | US | m | * groupe
 
 # FAMILY Électronique
 ## Ambient
@@ -363,9 +363,9 @@ Emeralds | US |  | * groupe
 ## Chicago house
 Virgo | US |  | * groupe
 ## Electronica & rave UK 90s
-The KLF | GB |  | * groupe
+The KLF | GB | m | * groupe
 ## House new-yorkaise & garage house
-Basement Jaxx | GB |  | * groupe
+Basement Jaxx | GB | m | * groupe
 Hercules and Love Affair | US | fx | * groupe
 ## IDM
 Max Tundra | GB |  | * solo
@@ -384,7 +384,7 @@ Psychic TV | GB | fx | * groupe
 
 # FAMILY Électronique
 ## Nu-disco & électro française (Ed Banger)
-2 Many DJs | BE |  | * groupe
+2 Many DJs | BE | m | * groupe
 Vitalic | FR |  | * solo
 
 # FAMILY Classique moderne, expérimental & BO
@@ -395,7 +395,7 @@ White Noise | GB | fx | * groupe
 
 # FAMILY Pop
 ## Synth-pop
-Bronski Beat | GB |  | * groupe
+Bronski Beat | GB | m | * groupe
 Chvrches | GB | fx | * groupe
 Crystal Castles | CA | fx | * groupe
 Cut Copy | AU |  | * groupe

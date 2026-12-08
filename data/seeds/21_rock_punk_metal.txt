@@ -3,21 +3,21 @@
 # FAMILY Rock
 
 ## Surf rock | 1960-1966 | Guitares Fender noyées de réverbération, tremolo et batterie galopante : l'instrumental californien et ses héritiers.
-The Ventures | US | | Walk, Don't Run (1960)
-Dick Dale & His Del-Tones | US | | Surfers' Choice (1962)
-The Surfaris | US | | Wipe Out (1963)
-The Chantays | US | | Pipeline (1963)
-Jan and Dean | US | | Surf City and Other Swingin' Cities (1963)
-The Trashmen | US | | Surfin' Bird (1964)
+The Ventures | US | m | Walk, Don't Run (1960)
+Dick Dale & His Del-Tones | US | m | Surfers' Choice (1962)
+The Surfaris | US | m | Wipe Out (1963)
+The Chantays | US | m | Pipeline (1963)
+Jan and Dean | US | m | Surf City and Other Swingin' Cities (1963)
+The Trashmen | US | m | Surfin' Bird (1964)
 Man or Astro-man? | US | | Is It... Man or Astro-man? (1993)
 Los Straitjackets | US | | The Utterly Fantastic and Totally Unbelievable Sound of Los Straitjackets (1995)
 @The Beach Boys
 
 ## Southern rock | 1969-1980 | Le rock du Sud des États-Unis : guitares jumelles, boogie, country et blues, longs solos en concert.
-The Marshall Tucker Band | US | | The Marshall Tucker Band (1973)
-The Charlie Daniels Band | US | | Fire on the Mountain (1974)
-Outlaws | US | | Outlaws (1975)
-Molly Hatchet | US | | Flirtin' with Disaster (1979)
+The Marshall Tucker Band | US | m | The Marshall Tucker Band (1973)
+The Charlie Daniels Band | US | m | Fire on the Mountain (1974)
+Outlaws | US | m | Outlaws (1975)
+Molly Hatchet | US | m | Flirtin' with Disaster (1979)
 @Drive-By Truckers
 Lynyrd Skynyrd
 The Allman Brothers Band
@@ -28,7 +28,7 @@ Southside Johnny & the Asbury Jukes | US | | This Time It's for Real (1977)
 Bob Seger & the Silver Bullet Band | US | | Night Moves (1976)
 John Mellencamp | US | | Scarecrow (1985); The Lonesome Jubilee (1987)
 Melissa Etheridge | US | f | Melissa Etheridge (1988)
-The Gaslight Anthem | US | | The '59 Sound (2008)
+The Gaslight Anthem | US | m | The '59 Sound (2008)
 Bruce Springsteen
 Tom Petty and the Heartbreakers
 
@@ -36,38 +36,38 @@ Tom Petty and the Heartbreakers
 @Hawkwind
 Loop | GB | | Heaven's End (1987); Fade Out (1988)
 Ozric Tentacles | GB | | Erpland (1990)
-Failure | US | | Fantastic Planet (1996)
+Failure | US | m | Fantastic Planet (1996)
 Spacemen 3
 Spiritualized
 Monster Magnet
 
 ## Revival garage rock (2000s) | 2000-2010 | Le retour des guitares sales et des refrains courts au début des années 2000, de Stockholm à Nashville.
 @The Hives
-The Vines | AU | | Highly Evolved (2002)
+The Vines | AU | m | Highly Evolved (2002)
 @The Black Keys
-Jet | AU | | Get Born (2003)
+Jet | AU | m | Get Born (2003)
 @Kings of Leon
 The Kills | US | fx | Keep On Your Mean Side (2003)
-Black Lips | US | | Good Bad Not Evil (2007)
+Black Lips | US | m | Good Bad Not Evil (2007)
 The White Stripes
 
 ## Jam bands | 1965-2025 | Les groupes de scène qui improvisent pendant des heures : rock, bluegrass, funk et jazz mêlés, public de fidèles.
-Widespread Panic | US | | Space Wrangler (1988)
-Dave Matthews Band | US | | Under the Table and Dreaming (1994); Crash (1996)
-Blues Traveler | US | | Four (1994)
-Phish | US | | A Live One (1995, live); Billy Breathes (1996)
-Gov't Mule | US | | Gov't Mule (1995)
+Widespread Panic | US | m | Space Wrangler (1988)
+Dave Matthews Band | US | m | Under the Table and Dreaming (1994); Crash (1996)
+Blues Traveler | US | m | Four (1994)
+Phish | US | m | A Live One (1995, live); Billy Breathes (1996)
+Gov't Mule | US | m | Gov't Mule (1995)
 Grateful Dead
 
 # FAMILY Punk
 
 ## Oi! & street punk | 1977-1985 | Le punk de la classe ouvrière britannique : chœurs de stade, tempos directs, rues et pubs.
-Sham 69 | GB | | Tell Us the Truth (1978)
-Angelic Upstarts | GB | | Teenage Warning (1979)
-Cockney Rejects | GB | | Greatest Hits Vol. 1 (1980)
-The Exploited | GB | | Punks Not Dead (1981)
+Sham 69 | GB | m | Tell Us the Truth (1978)
+Angelic Upstarts | GB | m | Teenage Warning (1979)
+Cockney Rejects | GB | m | Greatest Hits Vol. 1 (1980)
+The Exploited | GB | m | Punks Not Dead (1981)
 The 4-Skins | GB | | The Good, the Bad & the 4-Skins (1982)
-Cock Sparrer | GB | | Shock Troops (1983)
+Cock Sparrer | GB | m | Shock Troops (1983)
 The Business | GB | | Suburban Rebels (1983)
 
 ## Anarcho-punk | 1978-1986 | Le punk comme mouvement politique : pacifisme, autogestion, pochettes collages et labels indépendants.
@@ -107,7 +107,7 @@ Bush Tetras | US | fx | Rituals (1981, EP)
 ESG
 
 ## Folk punk & punk celtique | 1983-2025 | Guitares acoustiques, accordéons, banjos et cornemuses joués avec l'énergie du punk.
-Dropkick Murphys | US | | Do or Die (1998); The Gang's All Here (1999)
+Dropkick Murphys | US | m | Do or Die (1998); The Gang's All Here (1999)
 Flogging Molly | US | fx | Drunken Lullabies (2002)
 @Against Me!
 Gogol Bordello | US | fx | Gypsy Punks: Underdog World Strike (2005)
@@ -128,7 +128,7 @@ Spazz | US | | La Revancha (1997)
 Charles Bronson | US | | Youth Attack! (1997)
 Infest | US | | No Man's Slave (2002, compil)
 Weekend Nachos | US | | Worthless (2011)
-Nails | US | | Unsilent Death (2010); You Will Never Be One of Us (2016)
+Nails | US | m | Unsilent Death (2010); You Will Never Be One of Us (2016)
 
 ## Punk japonais | 1981-2000 | Du punk hardcore radical de Tokyo au punk mélodique populaire : The Stalin, Gauze, The Blue Hearts.
 The Stalin | JP | | Trash (1981); Stop Jap (1982)
@@ -140,19 +140,19 @@ Teengenerate | JP | | Get Action! (1994)
 Guitar Wolf | JP | | Planet of the Wolves (1997); Jet Generation (1999)
 
 ## Psychobilly | 1980-2000 | Rockabilly et punk sous la lune : contrebasse slappée, banane, films d'horreur et vitesse.
-The Meteors | GB | | In Heaven (1981)
-Guana Batz | GB | | Held Down at Last (1985)
-Demented Are Go | GB | | In Sickness & in Health (1986)
-Reverend Horton Heat | US | | Smoke 'em If You Got 'em (1990)
-Nekromantix | DK | | Curse of the Coffin (1991)
-Tiger Army | US | | Tiger Army (1999)
+The Meteors | GB | m | In Heaven (1981)
+Guana Batz | GB | m | Held Down at Last (1985)
+Demented Are Go | GB | m | In Sickness & in Health (1986)
+Reverend Horton Heat | US | m | Smoke 'em If You Got 'em (1990)
+Nekromantix | DK | m | Curse of the Coffin (1991)
+Tiger Army | US | m | Tiger Army (1999)
 The Cramps | US | fx | Songs the Lord Taught Us (1980); Psychedelic Jungle (1981)
 
 # FAMILY Metal
 
 ## Metal alternatif | 1988-2005 | Le metal hors des codes : grooves funk, structures étranges et noirceur, entre Faith No More, Helmet et Tool.
 @Living Colour
-Primus | US | | Sailing the Seas of Cheese (1991)
+Primus | US | m | Sailing the Seas of Cheese (1991)
 @Helmet
 @Life of Agony
 A Perfect Circle | US | | Mer de Noms (2000)
@@ -169,13 +169,13 @@ Cradle of Filth
 Arcturus
 
 ## Metal brésilien | 1986-1995 | Belo Horizonte et São Paulo : un thrash et un death primitifs, sauvages, qui ont inspiré le black metal.
-Vulcano | BR | | Bloody Vengeance (1986)
+Vulcano | BR | m | Bloody Vengeance (1986)
 Dorsal Atlântica | BR | | Antes do fim (1986)
 @Sarcófago
 Mutilator | BR | | Immortal Force (1987)
-Viper | BR | | Theatre of Fate (1989)
-Korzus | BR | | Mass Illusion (1991)
-Krisiun | BR | | Black Force Domain (1995)
+Viper | BR | m | Theatre of Fate (1989)
+Korzus | BR | m | Mass Illusion (1991)
+Krisiun | BR | m | Black Force Domain (1995)
 Sepultura
 
 ## Dungeon synth | 1992-2025 | Né en marge du black metal norvégien : claviers lo-fi, ambiances de donjons, de forêts et de médiéval-fantastique.

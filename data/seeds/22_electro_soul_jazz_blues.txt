@@ -61,23 +61,23 @@ Gene Chandler | US | | The Duke of Earl (1962)
 Major Lance | US | | The Monkey Time (1963)
 @The Impressions
 @Rotary Connection
-The Dells | US | | There Is (1968)
+The Dells | US | m | There Is (1968)
 Jerry Butler | US | | The Ice Man Cometh (1968)
 @Minnie Riperton
-The Chi-Lites | US | | (For God's Sake) Give More Power to the People (1971)
+The Chi-Lites | US | m | (For God's Sake) Give More Power to the People (1971)
 
 ## Blue-eyed soul | 1964-1991 | La soul chantée par des artistes blancs, des Righteous Brothers à Simply Red.
-The Righteous Brothers | US | | You've Lost That Lovin' Feelin' (1964)
-The Young Rascals | US | | Groovin' (1967)
+The Righteous Brothers | US | m | You've Lost That Lovin' Feelin' (1964)
+The Young Rascals | US | m | Groovin' (1967)
 @Hall & Oates
-Average White Band | GB | | AWB (1974)
+Average White Band | GB | m | AWB (1974)
 @Teena Marie
-Simply Red | GB | | Picture Book (1985); Stars (1991)
+Simply Red | GB | m | Picture Book (1985); Stars (1991)
 Lisa Stansfield | GB | f | Affection (1989)
 
 ## Go-go | 1979-1995 | Le funk de Washington : percussions incessantes, appels et réponses avec le public, concerts sans pause.
 Chuck Brown & the Soul Searchers | US | | Bustin' Loose (1979)
-Trouble Funk | US | | Drop the Bomb (1982)
+Trouble Funk | US | m | Drop the Bomb (1982)
 Junkyard Band | US | | The Word (1986, single)
 E.U. | US | | Livin' Large (1989)
 
@@ -119,7 +119,7 @@ Michel Camilo | DO | | Michel Camilo (1988)
 Danilo Pérez | PA | | Motherland (2000)
 
 ## Jazz brésilien | 1962-1979 | Samba jazz, fusion et improvisation : le jazz du Brésil, de Moacir Santos à Hermeto Pascoal.
-Tamba Trio | BR | | Tamba Trio (1962)
+Tamba Trio | BR | m | Tamba Trio (1962)
 Moacir Santos | BR | | Coisas (1965)
 Airto Moreira | BR | | Free (1972)
 @Flora Purim
@@ -162,8 +162,8 @@ Hiroshi Suzuki | JP | | Cat (1975)
 Ryo Fukui | JP | | Scenery (1976)
 Sadao Watanabe | JP | | California Shower (1978)
 Terumasa Hino | JP | | City Connection (1979)
-Casiopea | JP | | Mint Jams (1982)
-T-Square | JP | | Truth (1987)
+Casiopea | JP | m | Mint Jams (1982)
+T-Square | JP | m | Truth (1987)
 
 ## Jazz polonais | 1966-2025 | L'école polonaise, de Komeda et ses musiques de film à Tomasz Stańko et ses héritiers.
 Krzysztof Komeda | PL | | Astigmatic (1966)
@@ -200,11 +200,11 @@ Etta Baker | US | f | One-Dime Blues (1991)
 
 ## British blues boom | 1962-1970 | Les jeunes Anglais qui découvrent le blues de Chicago et le rejouent plus fort : la pépinière du hard rock.
 Alexis Korner's Blues Incorporated | GB | | R&B from the Marquee (1962)
-John Mayall & the Bluesbreakers | GB | | Blues Breakers with Eric Clapton (1966)
+John Mayall & the Bluesbreakers | GB | m | Blues Breakers with Eric Clapton (1966)
 Chicken Shack | GB | fx | 40 Blue Fingers, Freshly Packed and Ready to Serve (1968)
-Ten Years After | GB | | Undead (1968, live)
-Savoy Brown | GB | | Blue Matter (1969)
-Free | GB | | Tons of Sobs (1969); Fire and Water (1970)
+Ten Years After | GB | m | Undead (1968, live)
+Savoy Brown | GB | m | Blue Matter (1969)
+Free | GB | m | Tons of Sobs (1969); Fire and Water (1970)
 Groundhogs | GB | | Thank Christ for the Bomb (1970)
 
 ## Soul blues & blues contemporain | 1968-2025 | Le blues teinté de soul du Sud, puis la relève : guitaristes et chanteurs d'aujourd'hui.

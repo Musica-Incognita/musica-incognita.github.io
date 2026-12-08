@@ -4,15 +4,15 @@
 
 ## Rockabilly | 1956-2008 | Le rock'n'roll blanc du Sud : contrebasse slappée, écho de Sun Records, country accéléré.
 Carl Perkins | US | | Dance Album of Carl Perkins (1957)
-Johnny Burnette and the Rock 'n Roll Trio | US | | Johnny Burnette and the Rock 'n Roll Trio (1956)
-Gene Vincent & His Blue Caps | US | | Bluejean Bop! (1956)
-Stray Cats | US | | Stray Cats (1981)
+Johnny Burnette and the Rock 'n Roll Trio | US | m | Johnny Burnette and the Rock 'n Roll Trio (1956)
+Gene Vincent & His Blue Caps | US | m | Bluejean Bop! (1956)
+Stray Cats | US | m | Stray Cats (1981)
 Imelda May | IE | f | Love Tattoo (2008)
 @Wanda Jackson
 @Elvis Presley : Elvis Presley
 
 ## Western swing | 1938-1998 | La country qui swingue : violons, steel guitar et cuivres pour les dancings du Texas.
-Bob Wills and His Texas Playboys | US | | San Antonio Rose (1938, single); For the Last Time (1974)
+Bob Wills and His Texas Playboys | US | m | San Antonio Rose (1938, single); For the Last Time (1974)
 Spade Cooley | US | | Shame on You (1945, single)
 Asleep at the Wheel | US | fx | Texas Gold (1975)
 Hot Club of Cowtown | US | fx | Swingin' Stampede (1998)
@@ -49,19 +49,19 @@ Jerry Jeff Walker | US | | ¡Viva Terlingua! (1973)
 @Guy Clark
 Joe Ely | US | | Honky Tonk Masquerade (1978)
 Robert Earl Keen | US | | West Textures (1989)
-The Flatlanders | US | | More a Legend Than a Band (1990, compil)
-Turnpike Troubadours | US | | Goodbye Normal Street (2012)
+The Flatlanders | US | m | More a Legend Than a Band (1990, compil)
+Turnpike Troubadours | US | m | Goodbye Normal Street (2012)
 
 ## Cajun & zydeco | 1965-2017 | La Louisiane francophone : accordéon, violon, frottoir, valses et two-steps.
-The Balfa Brothers | US | | The Balfa Brothers Play Traditional Cajun Music (1965)
+The Balfa Brothers | US | m | The Balfa Brothers Play Traditional Cajun Music (1965)
 Clifton Chenier | US | | Bon Ton Roulet! (1967)
 BeauSoleil | US | | Parlez-Nous à Boire (1984)
 Buckwheat Zydeco | US | | On a Night Like This (1987)
-Lost Bayou Ramblers | US | | Kalenda (2017)
+Lost Bayou Ramblers | US | m | Kalenda (2017)
 
 ## Neofolk | 1990-2009 | Guitares acoustiques martiales, percussions et imagerie païenne : le folk sombre issu de l'industriel.
 Sol Invictus | GB | | Trees in Winter (1990)
-Death in June | GB | | But, What Ends When the Symbols Shatter? (1992)
+Death in June | GB | m | But, What Ends When the Symbols Shatter? (1992)
 Current 93 | GB | | Thunder Perfect Mind (1992)
 Rome | LU | | Flowers from Exile (2009)
 
@@ -79,7 +79,7 @@ Daniel Johnston
 ## J-pop & idols | 1982-2025 | La pop grand public japonaise : idols des années 80, divas R&B des années 90, électro-pop et pop internet.
 Seiko Matsuda | JP | f | Pineapple (1982)
 Southern All Stars | JP | fx | Kamakura (1985)
-Mr. Children | JP | | Atomic Heart (1994)
+Mr. Children | JP | m | Atomic Heart (1994)
 Namie Amuro | JP | f | Sweet 19 Blues (1996)
 Hikaru Utada | JP | nb | First Love (1999); Fantôme (2016)
 Ayumi Hamasaki | JP | f | A Song for ×× (1999)
@@ -101,9 +101,9 @@ Sade
 ## Bubblegum & teen pop | 1968-2000 | La pop calibrée pour les adolescents, des studios de 1968 aux boys bands de l'an 2000.
 The Archies | US | fx | The Archies (1968)
 The 1910 Fruitgum Company | US | | Simon Says (1968)
-Bay City Rollers | GB | | Rollin' (1974)
-New Kids on the Block | US | | Hangin' Tough (1988)
-Hanson | US | | Middle of Nowhere (1997)
+Bay City Rollers | GB | m | Rollin' (1974)
+New Kids on the Block | US | m | Hangin' Tough (1988)
+Hanson | US | m | Middle of Nowhere (1997)
 @Backstreet Boys
 @*NSYNC
 Spice Girls | GB | f | Spice (1996)

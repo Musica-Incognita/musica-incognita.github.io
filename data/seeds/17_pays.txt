@@ -33,8 +33,8 @@ Kazem El Saher | IQ | | Ana Wa Laila (1998)
 Sevara Nazarkhan | UZ | f | Yol Bolsin (2003)
 Ani Choying Drolma | NP | f | Chö (1997)
 ## Asie du Sud-Est & Pacifique | 1970-2025 | Rock thaï, pinoy rock, V-pop et musiques de Papouasie : de Bangkok à Port Moresby.
-Carabao | TH | | Made in Thailand (1984)
-Eraserheads | PH | | Ultraelectromagneticpop! (1993); Cutterpillow (1995)
+Carabao | TH | m | Made in Thailand (1984)
+Eraserheads | PH | m | Ultraelectromagneticpop! (1993); Cutterpillow (1995)
 Sơn Tùng M-TP | VN | | m-tp M-TP (2017)
 George Telek | PG | | Telek (1997)
 
@@ -42,8 +42,8 @@ George Telek | PG | | Telek (1997)
 ## Balkans & Europe de l'Est | 1950-2025 | Fanfares tziganes, polyphonies bulgares, violons roumains : les musiques populaires des Balkans et des Carpates.
 Goran Bregović | BA | | Time of the Gypsies (1989, BO); Underground (1995, BO)
 Le Mystère des Voix Bulgares | BG | f | Le Mystère des Voix Bulgares (1975); Le Mystère des Voix Bulgares, Volume 2 (1988)
-Taraf de Haïdouks | RO | | Taraf de Haïdouks (1991); Honourable Brigands, Magic Horses and Evil Eye (1994)
-Boban Marković Orkestar | RS | | Boban i Marko (2003)
+Taraf de Haïdouks | RO | m | Taraf de Haïdouks (1991); Honourable Brigands, Magic Horses and Evil Eye (1994)
+Boban Marković Orkestar | RS | m | Boban i Marko (2003)
 
 # FAMILY Jazz
 ## Jazz européen & ECM
@@ -60,7 +60,7 @@ Ganelin Trio | LT | | Ancora da Capo (1982)
 ## Rock expérimental & avant-rock
 The Plastic People of the Universe | CZ | | Egon Bondy's Happy Hearts Club Banned (1978)
 ## Rock progressif
-Omega | HU | | 10000 lépés (1969)
+Omega | HU | m | 10000 lépés (1969)
 ## Indie rock contemporain
 Nanook | GL | | Seqinitta Qinngorlugu (2009)
 
@@ -81,7 +81,7 @@ Eddy Grant | GY | | Killer on the Rampage (1982)
 ## Nueva canción & folk latino
 Andy Palacio | BZ | | Wátina (2007)
 Aurelio | HN | | Laru Beya (2011) > Andy Palacio
-Los Kjarkas | BO | | Canto a la mujer de mi pueblo (1981)
+Los Kjarkas | BO | m | Canto a la mujer de mi pueblo (1981)
 Carlos Mejía Godoy | NI | | Misa Campesina Nicaragüense (1975)
 
 # FAMILY Hip-hop

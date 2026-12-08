@@ -5,17 +5,17 @@
 
 ## New wave | 1977-1985 | La pop post-punk : synthés, guitares nerveuses, ironie et coupes de cheveux.
 Blondie | US | fx | Parallel Lines (1978); Eat to the Beat (1979); Blondie (1976)
-Devo | US | | Q: Are We Not Men? A: We Are Devo! (1978); Freedom of Choice (1980)
-The Cars | US | | The Cars (1978); Candy-O (1979)
+Devo | US | m | Q: Are We Not Men? A: We Are Devo! (1978); Freedom of Choice (1980)
+The Cars | US | m | The Cars (1978); Candy-O (1979)
 Elvis Costello | GB | | This Year's Model (1978); My Aim Is True (1977); Imperial Bedroom (1982)
 The Pretenders | GB | fx | Pretenders (1979); Learning to Crawl (1984)
-The Police | GB | | Synchronicity (1983); Reggatta de Blanc (1979); Outlandos d'Amour (1978)
-XTC | GB | | Drums and Wires (1979); English Settlement (1982); Skylarking (1986)
-Echo & the Bunnymen | GB | | Ocean Rain (1984); Crocodiles (1980); Heaven Up Here (1981)
-Simple Minds | GB | | New Gold Dream (81–82–83–84) (1982); Once Upon a Time (1985)
+The Police | GB | m | Synchronicity (1983); Reggatta de Blanc (1979); Outlandos d'Amour (1978)
+XTC | GB | m | Drums and Wires (1979); English Settlement (1982); Skylarking (1986)
+Echo & the Bunnymen | GB | m | Ocean Rain (1984); Crocodiles (1980); Heaven Up Here (1981)
+Simple Minds | GB | m | New Gold Dream (81–82–83–84) (1982); Once Upon a Time (1985)
 Tom Tom Club | US | fx | Tom Tom Club (1981)
 Prefab Sprout | GB | fx | Steve McQueen (1985); Jordan: The Comeback (1990)
-The Blue Nile | GB | | Hats (1989); A Walk Across the Rooftops (1984)
+The Blue Nile | GB | m | Hats (1989); A Walk Across the Rooftops (1984)
 Lene Lovich | US | f | Stateless (1978)
 Nina Hagen Band | DE | fx | Nina Hagen Band (1978); Unbehagen (1979)
 @Talking Heads
@@ -30,7 +30,7 @@ The Rapture | US | | Echoes (2003)
 !!! | US | | Louden Up Now (2004)
 CSS | BR | fx | Cansei de Ser Sexy (2005)
 Arthur Russell | US | | World of Echo (1986); Calling Out of Context (2004, compil); Another Thought (1994)
-The Pop Group | GB | | Y (1979); For How Much Longer Do We Tolerate Mass Murder? (1980)
+The Pop Group | GB | m | Y (1979); For How Much Longer Do We Tolerate Mass Murder? (1980)
 LiLiPUT | CH | f | LiLiPUT (1982)
 Au Pairs | GB | fx | Playing with a Different Sex (1981)
 @ESG
@@ -42,16 +42,16 @@ Au Pairs | GB | fx | Playing with a Different Sex (1981)
 
 # FAMILY Pop
 ## Soft rock & yacht rock | 1970-1985 | Songwriting léché, production luxueuse, Californie et FM américaine.
-Steely Dan | US | | Aja (1977); Can't Buy a Thrill (1972); Pretzel Logic (1974)
+Steely Dan | US | m | Aja (1977); Can't Buy a Thrill (1972); Pretzel Logic (1974)
 Elton John | GB | | Goodbye Yellow Brick Road (1973); Honky Château (1972); Elton John (1970)
 Billy Joel | US | | The Stranger (1977); 52nd Street (1978); Piano Man (1973)
 ABBA | SE | fx | Arrival (1976); The Visitors (1981); Gold: Greatest Hits (1992, compil)
 The Carpenters | US | fx | Close to You (1970); A Song for You (1972)
-Hall & Oates | US | | Abandoned Luncheonette (1973); Private Eyes (1981)
-The Doobie Brothers | US | | Minute by Minute (1978); The Captain and Me (1973)
+Hall & Oates | US | m | Abandoned Luncheonette (1973); Private Eyes (1981)
+The Doobie Brothers | US | m | Minute by Minute (1978); The Captain and Me (1973)
 Todd Rundgren | US | | Something/Anything? (1972); A Wizard, a True Star (1973)
 Boz Scaggs | US | | Silk Degrees (1976)
-Toto | US | | Toto IV (1982); Toto (1978)
+Toto | US | m | Toto IV (1982); Toto (1978)
 Christine McVie | GB | f | Christine McVie (1984)
 Paul Simon | US | | Graceland (1986); Paul Simon (1972); Still Crazy After All These Years (1975)
 Randy Newman | US | | Sail Away (1972); Good Old Boys (1974); 12 Songs (1970)
@@ -59,15 +59,15 @@ Randy Newman | US | | Sail Away (1972); Good Old Boys (1974); 12 Songs (1970)
 
 # FAMILY Rock
 ## Rock de stade (80s-2000s) | 1980-2010 | Les très grands groupes qui ont rempli les stades du monde entier.
-U2 | IE | | The Joshua Tree (1987); Achtung Baby (1991); War (1983)
-Coldplay | GB | | A Rush of Blood to the Head (2002); Parachutes (2000); Viva la Vida or Death and All His Friends (2008)
-Dire Straits | GB | | Brothers in Arms (1985); Dire Straits (1978); Making Movies (1980)
-Red Hot Chili Peppers | US | | Blood Sugar Sex Magik (1991); Californication (1999); Mother's Milk (1989)
-Bon Jovi | US | | Slippery When Wet (1986); New Jersey (1988)
-Muse | GB | | Origin of Symmetry (2001); Absolution (2003); Black Holes and Revelations (2006)
-The Killers | US | | Hot Fuss (2004); Sam's Town (2006)
-Kings of Leon | US | | Only by the Night (2008); Aha Shake Heartbreak (2004)
-INXS | AU | | Kick (1987); Listen Like Thieves (1985)
+U2 | IE | m | The Joshua Tree (1987); Achtung Baby (1991); War (1983)
+Coldplay | GB | m | A Rush of Blood to the Head (2002); Parachutes (2000); Viva la Vida or Death and All His Friends (2008)
+Dire Straits | GB | m | Brothers in Arms (1985); Dire Straits (1978); Making Movies (1980)
+Red Hot Chili Peppers | US | m | Blood Sugar Sex Magik (1991); Californication (1999); Mother's Milk (1989)
+Bon Jovi | US | m | Slippery When Wet (1986); New Jersey (1988)
+Muse | GB | m | Origin of Symmetry (2001); Absolution (2003); Black Holes and Revelations (2006)
+The Killers | US | m | Hot Fuss (2004); Sam's Town (2006)
+Kings of Leon | US | m | Only by the Night (2008); Aha Shake Heartbreak (2004)
+INXS | AU | m | Kick (1987); Listen Like Thieves (1985)
 The Cranberries | IE |
 @Bruce Springsteen
 @Queen
@@ -75,7 +75,7 @@ The Cranberries | IE |
 # FAMILY Amérique latine
 ## Rock latino & chicano | 1966-1995 | Rock et rythmes latins de la côte Ouest américaine.
 Santana | US | | Abraxas (1970); Santana (1969); Santana III (1971)
-Los Lobos | US | | How Will the Wolf Survive? (1984); Kiko (1992)
+Los Lobos | US | m | How Will the Wolf Survive? (1984); Kiko (1992)
 War | US |
 Malo | US | | Malo (1972)
 El Chicano | US | | Viva Tirado (1970)
@@ -165,14 +165,14 @@ Jean Knight | US | f | Mr. Big Stuff (1971)
 
 ## Doo-wop | 1951-1963 | Harmonies vocales a cappella des coins de rue, de New York à Los Angeles.
 The Platters | US | fx | The Platters (1956)
-The Drifters | US | | Rockin' & Driftin' (1958); Save the Last Dance for Me (1962)
-The Coasters | US | | The Coasters (1957)
+The Drifters | US | m | Rockin' & Driftin' (1958); Save the Last Dance for Me (1962)
+The Coasters | US | m | The Coasters (1957)
 Frankie Lymon & the Teenagers | US | | The Teenagers Featuring Frankie Lymon (1957)
-The Flamingos | US | | Flamingo Serenade (1959)
+The Flamingos | US | m | Flamingo Serenade (1959)
 The Chantels | US | f | We Are the Chantels (1958)
-The Penguins | US | | The Cool, Cool Penguins (1959)
-The Moonglows | US | | Look! It's the Moonglows (1959)
-The Five Satins | US | | The Five Satins Sing (1957)
+The Penguins | US | m | The Cool, Cool Penguins (1959)
+The Moonglows | US | m | Look! It's the Moonglows (1959)
+The Five Satins | US | m | The Five Satins Sing (1957)
 
 ## Gospel | 1940-2025 | Le chant d'église afro-américain, matrice de la soul.
 Shirley Caesar | US | f | First Lady (1977); Go (1975)
@@ -181,8 +181,8 @@ Kirk Franklin | US | | God's Property (1997); The Nu Nation Project (1998)
 Andraé Crouch | US | | Take Me Back (1975)
 The Edwin Hawkins Singers | US | fx | Let Us Go into the House of the Lord (1968)
 Marion Williams | US | f | Prayer Changes Things (1976)
-The Soul Stirrers | US | | The Soul Stirrers Featuring Sam Cooke (1959, compil)
-The Mighty Clouds of Joy | US | | Live and Direct (1977)
+The Soul Stirrers | US | m | The Soul Stirrers Featuring Sam Cooke (1959, compil)
+The Mighty Clouds of Joy | US | m | Live and Direct (1977)
 @Mahalia Jackson
 @Sister Rosetta Tharpe
 @The Staple Singers
@@ -191,7 +191,7 @@ The Mighty Clouds of Joy | US | | Live and Direct (1977)
 Luther Vandross | US | | Never Too Much (1981); Forever, for Always, for Love (1982); The Night I Fell in Love (1985)
 Anita Baker | US | f | Rapture (1986); Giving You the Best That I Got (1988)
 Mariah Carey | US | f | The Emancipation of Mimi (2005); Butterfly (1997); Daydream (1995)
-The Isley Brothers | US | | 3 + 3 (1973); The Heat Is On (1975); Between the Sheets (1983)
+The Isley Brothers | US | m | 3 + 3 (1973); The Heat Is On (1975); Between the Sheets (1983)
 Patrice Rushen | US | f | Straight from the Heart (1982); Pizzazz (1979)
 Change | IT | | The Glow of Love (1980)
 Smokey Robinson | US | | A Quiet Storm (1975)
@@ -221,7 +221,7 @@ Blood Orange | US | | Cupid Deluxe (2013); Freetown Sound (2016); Negro Swan (20
 
 ## Bounce & dirty south 2000s | 1998-2010 | New Orleans, Houston, Atlanta : Cash Money, crunk et chopped not slopped.
 Juvenile | US | | 400 Degreez (1998)
-Lil Jon & the East Side Boyz | US | | Kings of Crunk (2002)
+Lil Jon & the East Side Boyz | US | m | Kings of Crunk (2002)
 Big Freedia | US | | Just Be Free (2014)
 Mike Jones | US | | Who Is Mike Jones? (2005)
 Paul Wall | US | | The People's Champ (2005)
@@ -243,7 +243,7 @@ YG | US | | My Krazy Life (2014)
 Meek Mill | US | | Championships (2018)
 M.I.A. | GB | f | Arular (2005); Kala (2007); Maya (2010)
 Azealia Banks | US | f | Broke with Expensive Taste (2014)
-Shabazz Palaces | US | | Black Up (2011)
+Shabazz Palaces | US | m | Black Up (2011)
 @Kendrick Lamar
 
 # FAMILY Reggae & Caraïbes
@@ -252,18 +252,18 @@ Shabazz Palaces | US | | Black Up (2011)
 Jimmy Cliff | JM | | The Harder They Come (1972, BO); Jimmy Cliff (1969); Wonderful World, Beautiful People (1970)
 Horace Andy | JM | | Dance Hall Style (1982); In the Light (1977)
 Ini Kamoze | JM | | Ini Kamoze (1984)
-Third World | JM | | 96° in the Shade (1977)
-Aswad | GB | | Live and Direct (1983, live); Distant Thunder (1988)
-UB40 | GB | | Signing Off (1980); Labour of Love (1983)
-Inner Circle | JM | | Bad to the Bone (1992)
+Third World | JM | m | 96° in the Shade (1977)
+Aswad | GB | m | Live and Direct (1983, live); Distant Thunder (1988)
+UB40 | GB | m | Signing Off (1980); Labour of Love (1983)
+Inner Circle | JM | m | Bad to the Bone (1992)
 Tenor Saw | JM | | Fever (1986)
 
 # FAMILY Country & folk
 
 ## Folk irlandais & celtique | 1962-2000 | Uilleann pipes, fiddle, ballades : la tradition irlandaise et ses relectures.
-The Chieftains | IE | | The Chieftains 4 (1973); The Long Black Veil (1995)
-Planxty | IE | | Planxty (1973); The Well Below the Valley (1973)
-The Dubliners | IE | | The Dubliners (1964)
+The Chieftains | IE | m | The Chieftains 4 (1973); The Long Black Veil (1995)
+Planxty | IE | m | Planxty (1973); The Well Below the Valley (1973)
+The Dubliners | IE | m | The Dubliners (1964)
 The Pogues | GB | fx | Rum Sodomy & the Lash (1985); If I Should Fall from Grace with God (1988)
 Altan | IE | fx | Harvest Storm (1992); Island Angel (1993)
 Mary Black | IE | f | No Frontiers (1989)

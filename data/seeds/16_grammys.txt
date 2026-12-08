@@ -39,9 +39,9 @@ Christopher Cross | US | | Christopher Cross (1979); Another Page (1983)
 
 # FAMILY Rock
 ## Classic rock américain
-Chicago | US | | Chicago Transit Authority (1969); Chicago (1970); Chicago X (1976)
+Chicago | US | m | Chicago Transit Authority (1969); Chicago (1970); Chicago X (1976)
 ## Indie rock 2000s
-Cage the Elephant | US | | Melophobia (2013); Tell Me I'm Pretty (2015); Social Cues (2019)
+Cage the Elephant | US | m | Melophobia (2013); Tell Me I'm Pretty (2015); Social Cues (2019)
 
 # FAMILY Hip-hop
 ## Hip-hop mainstream 2000-2020
@@ -74,7 +74,7 @@ Quincy Jones | US | | Walking in Space (1969); Body Heat (1974); The Dude (1981)
 Wes Montgomery | US | | The Incredible Jazz Guitar of Wes Montgomery (1960); Smokin' at the Half Note (1965); Goin' Out of My Head (1965)
 ## Jazz fusion
 Chick Corea | US | | Now He Sings, Now He Sobs (1968); The Leprechaun (1976); My Spanish Heart (1976) > Return to Forever
-Blood, Sweat & Tears | US | | Child Is Father to the Man (1968); Blood, Sweat & Tears (1968)
+Blood, Sweat & Tears | US | m | Child Is Father to the Man (1968); Blood, Sweat & Tears (1968)
 Larry Carlton | US | | Larry Carlton (1978); Sleepwalk (1982)
 John Scofield | US | | A Go Go (1998); Country for Old Men (2016)
 Randy Brecker | US | | Score (1969); Some Skunk Funk (2005, live)
@@ -116,7 +116,7 @@ Ry Cooder | US | | Paradise and Lunch (1974); Chicken Skin Music (1976); Paris, 
 ## Bluegrass
 Béla Fleck | US | | Drive (1988); Throw Down Your Heart (2009); My Bluegrass Heart (2021)
 ## Indie folk
-Mumford & Sons | GB | | Sigh No More (2009); Babel (2012); Wilder Mind (2015)
+Mumford & Sons | GB | m | Sigh No More (2009); Babel (2012); Wilder Mind (2015)
 Sarah Jarosz | US | f | Undercurrent (2016); World on the Ground (2020)
 
 # FAMILY Reggae & Caraïbes
@@ -141,7 +141,7 @@ Eliane Elias | BR | f | Made in Brazil (2015); Mirror Mirror (2021)
 ## Cumbia & chicha
 Carlos Vives | CO | | Clásicos de la Provincia (1993); La Tierra del Olvido (1995); Déjame Entrar (2001)
 ## Rock latino (rock en español)
-Maná | MX | | ¿Dónde Jugarán los Niños? (1992); Sueños Líquidos (1997); Revolución de Amor (2002)
+Maná | MX | m | ¿Dónde Jugarán los Niños? (1992); Sueños Líquidos (1997); Revolución de Amor (2002)
 ## Reggaeton & urbano latino
 Residente | PR | | Residente (2017); Las Letras Ya No Importan (2024) > Calle 13
 ## Ranchera & musique régionale mexicaine | 1940-2025 | Mariachi, ranchera, norteño et corridos : la chanson populaire mexicaine, des charros aux corridos tumbados.

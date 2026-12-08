@@ -50,14 +50,14 @@ Stevie B | US | | Party Your Body (1988)
 Information Society | US | | Information Society (1988)
 
 ## Eurobeat & hit factory | 1985-1988 | Pop dansante calibrée, synthés et basses sautillantes : la machine à tubes Stock Aitken Waterman et ses voisins.
-Dead or Alive | GB | | Youthquake (1985)
+Dead or Alive | GB | m | Youthquake (1985)
 Rick Astley | GB | | Whenever You Need Somebody (1987)
 Mel & Kim | GB | f | F.L.M. (1987)
 Bananarama | GB | f | Wow! (1987)
 @Kylie Minogue
 
 ## Hard dance (hardstyle & happy hardcore) | 1995-2009 | Kicks saturés, mélodies euphoriques et tempos rapides : la dance dure des Pays-Bas, de l'Allemagne et du Royaume-Uni.
-Scooter | DE | | ...And the Beat Goes On! (1995); No Time to Chill (1998)
+Scooter | DE | m | ...And the Beat Goes On! (1995); No Time to Chill (1998)
 Showtek | NL | | Today Is Tomorrow (2007)
 Headhunterz | NL | | Studio Phantasm (2008)
 Darren Styles | GB | | Skydivin' (2008)
@@ -76,7 +76,7 @@ Solid Space | GB | | Space Museum (1982)
 Velvet Acid Christ | US | | Fun with Knives (1999)
 Suicide Commando | BE | | Mindstrip (2000)
 Hocico | MX | | Signos de aberración (2002)
-Combichrist | NO | | Joy of Gunz (2003)
+Combichrist | NO | m | Joy of Gunz (2003)
 
 ## Future bass | 2012-2020 | Accords de synthés modulés, voix découpées et basses gonflées : l'électro mélodique des années 2010.
 Flume | AU | | Flume (2012); Skin (2016)
@@ -96,7 +96,7 @@ Bogdan Raczynski | PL | | Samurai Math Beats (1999)
 ## Crunk & snap | 2001-2007 | Le rap festif d'Atlanta et de Memphis : cris de ralliement, synthés stridents, claquements de doigts.
 Pastor Troy | US | | Face Off (2001)
 @Lil Jon & the East Side Boyz
-Ying Yang Twins | US | | Me & My Brother (2003)
+Ying Yang Twins | US | m | Me & My Brother (2003)
 D4L | US | | Down for Life (2005)
 Soulja Boy | US | | souljaboytellem.com (2007)
 
@@ -111,15 +111,15 @@ C2C | FR | | Tetra (2012)
 ## Rap conscient & politique | 1990-2007 | Le rap qui milite : histoire noire, critique sociale, anti-impérialisme.
 Paris | US | | The Devil Made Me Do It (1990)
 @Black Star
-Dead Prez | US | | Let's Get Free (2000)
+Dead Prez | US | m | Let's Get Free (2000)
 Immortal Technique | US | | Revolutionary Vol. 2 (2003)
 @Lupe Fiasco
 Brother Ali | US | | The Undisputed Truth (2007)
 
 ## Hardcore hip-hop | 1993-1998 | Voix rugueuses, beats lourds et agressivité new-yorkaise.
-Onyx | US | | Bacdafucup (1993)
-Smif-N-Wessun | US | | Dah Shinin' (1995)
-M.O.P. | US | | Firing Squad (1996)
+Onyx | US | m | Bacdafucup (1993)
+Smif-N-Wessun | US | m | Dah Shinin' (1995)
+M.O.P. | US | m | Firing Squad (1996)
 @DMX
 
 ## Lo-fi hip-hop & chillhop | 2005-2016 | Boucles de jazz poussiéreuses, batteries molles et craquements de vinyle : le hip-hop instrumental pour étudier.
@@ -130,14 +130,14 @@ Jinsang | US | | Life (2016)
 Tomppabeats | FI | | Harbor (2016)
 
 ## Pop rap | 1988-2012 | Le rap taillé pour les radios : refrains chantés, samples connus, fête.
-DJ Jazzy Jeff & the Fresh Prince | US | | He's the DJ, I'm the Rapper (1988)
+DJ Jazzy Jeff & the Fresh Prince | US | m | He's the DJ, I'm the Rapper (1988)
 Young MC | US | | Stone Cold Rhymin' (1989)
 MC Hammer | US | | Please Hammer, Don't Hurt 'Em (1990)
-Kris Kross | US | | Totally Krossed Out (1992)
+Kris Kross | US | m | Totally Krossed Out (1992)
 Puff Daddy & the Family | US | | No Way Out (1997)
 Nelly | US | | Country Grammar (2000)
 The Black Eyed Peas | US | fx | Elephunk (2003)
-Macklemore & Ryan Lewis | US | | The Heist (2012)
+Macklemore & Ryan Lewis | US | m | The Heist (2012)
 
 ## Wonky & glitch hop | 2001-2011 | Beats de travers, synthés baveux et rythmes hachés : le hip-hop instrumental passé à l'électronique.
 Prefuse 73 | US | | Vocal Studies + Uprock Narratives (2001)
