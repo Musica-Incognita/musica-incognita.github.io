@@ -3,6 +3,7 @@
 | Document | Contenu |
 |---|---|
 | [donnees.md](donnees.md) | Données : chaîne de fabrication, sources, format des seeds, conventions, règles d'affichage, classement agrégé, rapports de contrôle, procédures (ajouter un artiste, un sous-genre, un classement) |
+| [api.md](api.md) | API statique en lecture seule (`/api/*.json`) : adresses et format |
 | [design-system/](design-system/) | Interface : fondations (tokens, couleurs de famille, typographie), composants et échelle de tailles, gabarits de pages, web et mobile, constats ; [catalogue en ligne](https://musica-incognita.github.io/docs/design-system/catalogue.html) |
 | [screenshots/](screenshots/) | Captures utilisées par les README |
 
@@ -21,6 +22,7 @@ _site/robots.txt                 moteurs de recherche exclus (avec <meta name="r
 _site/assets/app.css, app.js     copies de src/style.css et src/app.js
 _site/assets/db.js               données (window.MI_DB, base compacte)
 _site/docs/design-system/        catalogue des composants
+_site/api/                       API statique (JSON, scripts/api.py)
 _site/…                          copie de src/static/ : polices, logo, icônes, manifeste, images d'aperçu, favicon
 ```
 

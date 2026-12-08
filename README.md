@@ -46,11 +46,11 @@ GitHub Actions builds the site and publishes it to GitHub Pages; the built site 
 src/                 pages, style (design tokens), code; src/static/: files copied as is
 data/                seeds (editorial selection), i18n, caches, check reports
 scripts/             make (entry point), build, check, enrich, canon, logo, icons, og, catalogue
-tests/               unit tests of build.py
+tests/               unit tests
 docs/                data, design system, screenshots
 ```
 
-Documentation, in French: [data format and procedures](docs/donnees.md) · [design system](docs/design-system/) ·
+Documentation, in French: [data format and procedures](docs/donnees.md) · [read-only JSON API](docs/api.md) · [design system](docs/design-system/) ·
 [contents](docs/README.md).
 
 ## Licenses and credits

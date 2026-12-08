@@ -641,7 +641,8 @@ def write_site(payload, db):
     - une page par adresse (pages()) : index.html à la racine (chemins relatifs : s'ouvre aussi en file://) et
       <route>/index.html (/a/the-beatles/index.html…, chemins absolus), toutes tirées du gabarit src/index.html ;
       robots.txt (pas d'indexation par les moteurs de recherche, voir ROBOTS) ;
-    - 404.html (depuis src/404.html) et le catalogue du design system (docs/design-system/)."""
+    - 404.html (depuis src/404.html) et le catalogue du design system (docs/design-system/) ;
+    - l'API statique en lecture seule, api/*.json (scripts/api.py)."""
     src = ROOT / "src"
     if SITE.exists():
         shutil.rmtree(SITE)
@@ -691,6 +692,8 @@ def write_site(payload, db):
     ds.mkdir(parents=True)
     shutil.copy(ROOT / "docs" / "design-system" / "catalogue.css", ds)
     catalogue.write(ds / "catalogue.html", ver["app.css"])
+    import api  # API statique en lecture seule : _site/api/ (scripts/api.py, docs/api.md)
+    api.write(SITE / "api", db, SITE_URL)
     return len(urls)
 
 

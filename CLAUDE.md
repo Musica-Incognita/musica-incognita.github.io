@@ -21,7 +21,8 @@ Mettre ces documents à jour avec le code.
   `__IMAGE__`, `__IMAGEALT__` ; `__BASE__` : chemins relatifs à la racine, absolus ailleurs), plus `robots.txt`.
   Pas d'indexation par les moteurs de recherche (choix de l'utilisateur) : `robots.txt` exclut leurs robots
   (`SEARCH_BOTS` dans `build.py`) sans bloquer les robots d'aperçu de liens, et chaque page porte
-  `<meta name="robots" content="noindex">`. Pas de sitemap. En local : `python3 scripts/make.py serve` (vraies adresses), ou `_site/index.html` par double-clic
+  `<meta name="robots" content="noindex">`. Pas de sitemap. API statique en lecture seule : `_site/api/*.json`
+  (`scripts/api.py`, format dans `docs/api.md` ; incrémenter `VERSION` à tout changement de format). En local : `python3 scripts/make.py serve` (vraies adresses), ou `_site/index.html` par double-clic
   (`file://`, routes en `#/…`). Scripts classiques (pas de `fetch` ni de modules).
 - La base intégrée est compacte (`compact()` dans `build.py` : artistes désignés par leur numéro, champs inutilisés
   par la page retirés) ; `unpack()` en tête de `src/app.js` rétablit la structure de `data/db.json`,
@@ -102,7 +103,8 @@ ne pas oublier :
   traduites dans `data/i18n/en.json` ; `applyLang()` remplace `name`/`desc` en place, le français est gardé dans `.fr`.
   Langue : `?lang=`, sinon `localStorage` (`mi-lang`), sinon navigateur, sinon anglais. Pas de rechargement au changement.
   Tout nouveau texte ou sous-genre doit avoir sa version anglaise. Tester avec `--accept-lang=fr-FR` et `en-US`.
-- Tests unitaires : `tests/test_build.py` (lecture des seeds, classement agrégé, albums affichés, base compacte), lancés
+- Tests unitaires : `tests/` (lecture des seeds, classement agrégé, albums affichés, base compacte, API, cache de
+  `enrich.py`), lancés
   par `check.py` (aussi en CI) ou seuls : `python3 -m unittest discover -s tests`. Un bug corrigé dans `build.py` y
   reçoit un test.
 - Après chaque changement : `python3 scripts/check.py` (reconstruit le site ; tests unitaires ; contrôles statiques des tokens, valeurs en

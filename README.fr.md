@@ -47,11 +47,11 @@ Python 3 seul pour les données et le site ; Chromium et Pillow pour les images 
 src/                 pages, style (tokens du design system), code ; src/static/ : fichiers copiés tels quels
 data/                seeds (sélection éditoriale), i18n, caches, rapports de contrôle
 scripts/             make (point d'entrée), build, check, enrich, canon, logo, icons, og, catalogue
-tests/               tests unitaires de build.py
+tests/               tests unitaires
 docs/                données, design system, captures
 ```
 
-Documentation : [format des données et procédures](docs/donnees.md) · [design system](docs/design-system/) ·
+Documentation : [format des données et procédures](docs/donnees.md) · [API JSON en lecture seule](docs/api.md) · [design system](docs/design-system/) ·
 [sommaire](docs/README.md).
 
 ## Licences et crédits
