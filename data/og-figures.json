@@ -1,8 +1,8 @@
 {
 "site": {
-"subgenres": 459,
-"artists": 4320,
-"albums": 7013,
+"subgenres": 458,
+"artists": 4322,
+"albums": 7018,
 "countries": 184
 },
 "families": {
@@ -191,7 +191,7 @@
 "edm-electro-house",
 "deconstructed-club"
 ],
-"artists": 365
+"artists": 367
 },
 "drum-bass": {
 "subs": [
@@ -259,7 +259,7 @@
 "rap-espagnol-latino",
 "rap-japonais-coreen"
 ],
-"artists": 349
+"artists": 351
 },
 "rap-francophone": {
 "subs": [
@@ -419,7 +419,7 @@
 "k-pop",
 "mandopop-cantopop"
 ],
-"artists": 408
+"artists": 409
 },
 "chanson-pop-francophone": {
 "subs": [
@@ -549,13 +549,12 @@
 "balkans-europe-de-l-est",
 "klezmer-musiques-juives-d-europe",
 "rock-russe-sovietique",
-"pop-rave-russes",
 "schlager",
 "rock-chanson-allemands",
 "neue-deutsche-welle",
 "folk-nordique-joik"
 ],
-"artists": 94
+"artists": 91
 },
 "musique-classique": {
 "subs": [

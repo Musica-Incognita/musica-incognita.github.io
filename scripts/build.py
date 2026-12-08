@@ -241,7 +241,8 @@ CHART_LISTS = {
 # d'un artiste dont des liens ont pu circuler.
 ROUTE_ALIASES = {
     "#/f/bass-music-uk": "#/f/bass-music",
-    "#/a/knaan": "#/a/k-naan",  # doublon venu des classements, fusionné (2026-12)
+    "#/a/knaan": "#/a/k-naan",
+    "#/g/pop-rave-russes": "#/f/musiques-d-europe",  # sous-genre retiré : t.A.T.u., Little Big, Pussy Riot séparés (2026-12)  # doublon venu des classements, fusionné (2026-12)
     "#/a/olivia-tremor-control": "#/a/the-olivia-tremor-control",  # idem
 }
 SALES_LISTS = {"Ventes"}  # classements de ventes, pas de critique : hors des « albums les plus cités par la critique »

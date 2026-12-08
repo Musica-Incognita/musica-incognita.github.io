@@ -24,6 +24,7 @@ Mk.gee | US | | Two Star & the Dream Police (2024); A Museum of Contradiction (2
 # FAMILY Pop
 ## Pop 2000-2025
 King Princess | US | f | Cheap Queen (2019); Hold On Baby (2022); Girl Violence (2025)
+t.A.T.u. | RU | f | 200 Po Vstrechnoy (2001); 200 km/h in the Wrong Lane (2002); Dangerous and Moving (2005)
 
 # FAMILY Chanson & pop francophone
 ## Rock français
@@ -36,6 +37,7 @@ Stupeflip | FR | | Stupeflip (2003); Stup Religion (2005); Stup Virus (2017)
 # FAMILY Hip-hop
 ## Rap alternatif contemporain
 Die Antwoord | ZA | fx | $O$ (2009); Ten$Ion (2012); Donker Mag (2014)
+Little Big | RU | fx | Funeral Rave (2015); With Russia from Love (2013); Antipositive, Part 1 (2018) > Die Antwoord
 
 # FAMILY Metal
 ## Nu metal & rap metal
@@ -64,3 +66,13 @@ Apocalyptica | FI | | Plays Metallica by Four Cellos (1996); Cult (2000); Worlds
 # FAMILY Amérique latine
 ## Flamenco & nuevo flamenco
 Rodrigo y Gabriela | MX | fx | Rodrigo y Gabriela (2006); 11:11 (2009); Area 52 (2012) [groupe] > Paco de Lucía
+
+# FAMILY Électronique
+## Downtempo & nu jazz
+Goldfish | ZA | | Perceptions of Pacha (2006); Caught in the Loop (2008); Get Busy Living (2010) [groupe] > Bonobo, Parov Stelar
+## Trip-hop
+Chinese Man | FR | | Racing with the Sun (2011); Shikantaza (2017) [groupe] > DJ Shadow, Bonobo
+
+# FAMILY Hip-hop
+## Hip-hop instrumental & beat scene
+@Chinese Man
