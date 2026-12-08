@@ -312,8 +312,12 @@ def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--ref", default="HEAD", help="commit de référence pour la comparaison (HEAD par défaut)")
     ap.add_argument("--static", action="store_true", help="contrôles statiques et fichiers seulement")
+    ap.add_argument("--no-build", action="store_true", help="ne pas reconstruire le site (déjà construit, ex. en CI)")
     args = ap.parse_args()
-    subprocess.run([sys.executable, "scripts/build.py"], cwd=ROOT, check=True, capture_output=True)
+    if not args.no_build:
+        b = subprocess.run([sys.executable, "scripts/build.py"], cwd=ROOT, capture_output=True, text=True)
+        if b.returncode:
+            sys.exit(f"build.py a échoué :\n{b.stdout}{b.stderr}")
     ok = static_checks()
     ok &= data_checks()
     ok &= og_checks(strict=not args.static)

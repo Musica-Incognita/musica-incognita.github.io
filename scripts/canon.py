@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""Récupère des classements « canoniques » d'albums et les associe aux albums de la base.
+"""Télécharge les classements d'albums et les associe aux albums de la base.
 
-Sources :
-  - Rolling Stone, The 500 Greatest Albums of All Time (édition 2020, mise à jour 2023)
-  - Pitchfork, The 200 Best Albums of the 1960s / 1970s / 1980s / 1990s / 2000s / 2010s (si accessibles)
+Sources : les 17 listes de CHART_LISTS (scripts/build.py) : Rolling Stone, Pitchfork, NME, Paste, Apple Music,
+Metal Hammer et la liste Wikipédia des meilleures ventes ; adresses dans CHART_URL, tailles attendues dans EXPECTED.
 
-Résultat : data/cache/canon.json  { "artiste|album" (normalisés) : ["RS500 #12", ...] }
+Résultats : data/cache/charts.json (toutes les entrées, lu par build.py) et data/cache/canon.json
+{ "artiste|album" (normalisés) : ["RS500 #12", ...] } (lu par enrich.py pour choisir les artistes à vérifier) ;
+rapport data/reports/canon-unmatched.tsv. Arrêt sans rien écrire si une liste est incomplète (--force pour passer outre).
 Les pages brutes sont mises en cache dans data/cache/raw/canon/.
 """
 import html, json, re, sys, time, urllib.request

@@ -68,15 +68,17 @@ def body(I):
     return ''.join(H)
 
 
-def write(dest):
+def write(dest, css_version=""):
+    """Écrit le catalogue ; css_version : empreinte de assets/app.css (?v=), comme pour les pages du site."""
     page = f'''<!DOCTYPE html>
 <html lang="fr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
 <title>Catalogue des composants — Musica Incognita</title>
 <link rel="icon" href="../../assets/logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../../assets/app.css">
+<link rel="stylesheet" href="../../assets/app.css{"?v=" + css_version if css_version else ""}">
 <link rel="stylesheet" href="catalogue.css">
 </head>
 <!-- Page générée par scripts/catalogue.py (lors de scripts/build.py). Composants : assets/app.css (copie de src/style.css). -->

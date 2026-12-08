@@ -164,7 +164,7 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 #sugg,.ms .dd{position:absolute;left:0;right:0;z-index:var(--z-menu);display:none;padding:var(--s-1);overflow:auto;background:var(--input);border:var(--bw) solid var(--line);border-radius:var(--r-md);box-shadow:var(--shadow-pop)}
 #sugg{top:calc(100% + var(--s-2));max-height:var(--sugg-h)}
 #sugg.open{display:block}
-.ms .dd{top:calc(var(--control-h) + var(--s-1));max-height:var(--menu-h)}
+.ms .dd{top:calc(var(--c-h,var(--control-h)) + var(--s-1));max-height:var(--menu-h)}
 .ms.open .dd{display:block}
 #sugg a,.ms .dd label,.ms .dd .none{padding:var(--item-p,var(--s-2));border-radius:var(--r-sm);color:var(--fg);font-size:var(--t-ui)}
 #sugg a{display:block}

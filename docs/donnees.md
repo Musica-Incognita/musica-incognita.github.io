@@ -27,7 +27,7 @@ MusicBrainz ──────┴─ enrich.py ─→ data/cache/*.json, raw/*.j
 | Commande | Effet |
 |---|---|
 | `python3 scripts/make.py data [étapes]` | `canon.py` (classements), puis `enrich.py` (MusicBrainz), puis `build.py`. Long, réseau |
-| `python3 scripts/make.py site` | `build.py` seul : environ 4 s, sans réseau |
+| `python3 scripts/make.py site` | `build.py` seul : quelques secondes, sans réseau |
 | `python3 scripts/make.py check` | construit et vérifie (voir [Rapports de contrôle](#rapports-de-contrôle)) |
 
 - `canon.py` passe avant `enrich.py` : ce dernier lit `data/cache/canon.json` pour choisir les artistes à vérifier.

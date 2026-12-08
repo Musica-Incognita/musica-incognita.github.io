@@ -1,6 +1,8 @@
 // la base (assets/db.js, window.MI_DB) est compacte (voir compact() dans scripts/build.py) : on rétablit les identifiants
+const TYPES = { P: 'Person', G: 'Group', C: 'Choir', O: 'Orchestra', H: 'Character', X: 'Other' };
 function unpack(d) {
   const ids = d.artists.map(a => a.id);
+  d.artists.forEach(a => { if (a.type in TYPES) a.type = TYPES[a.type]; });
   d.artists.forEach(a => { a.sim = a.sim.map(x => typeof x === 'number' ? [ids[x], 's'] : [ids[x[0]], x[1]]); });
   d.subgenres.forEach(s => { s.artists = s.artists.map(i => ids[i]); });
   d.charts.albums.forEach(g => { if (typeof g.a === 'number') { g.ar = d.artists[g.a].name; g.a = ids[g.a]; } });
@@ -52,17 +54,16 @@ const FAM_COLOR = { rock: { h: 25 }, punk: { h: 50 }, metal: { h: 0, tone: 'blac
   'musique-classique': { h: 155, tone: 'forest' } };
 const FAMC = Object.fromEntries(DB.families.map((f, i) => [f.id, FAM_COLOR[f.id] || { h: (i * 137) % 360 }]));
 // chroma la plus forte que l'écran sRGB peut afficher pour cette clarté et cette teinte (couleurs vives sans écrêtage)
-const inGamut = (l, c, h) => { const a = c * Math.cos(h * Math.PI / 180), b = c * Math.sin(h * Math.PI / 180);
+// OKLCH -> sRGB linéaire (r, g, b)
+const toRGB = (l, c, h) => { const a = c * Math.cos(h * Math.PI / 180), b = c * Math.sin(h * Math.PI / 180);
   const L = (l + .3963377774 * a + .2158037573 * b) ** 3, M = (l - .1055613458 * a - .0638541728 * b) ** 3, S_ = (l - .0894841775 * a - 1.291485548 * b) ** 3;
-  return [4.0767416621 * L - 3.3077115913 * M + .2309699292 * S_, -1.2684380046 * L + 2.6097574011 * M - .3413193965 * S_, -.0041960863 * L - .7034186147 * M + 1.707614701 * S_].every(v => v >= 0 && v <= 1); };
-const vivid = (l, cap, h) => { let lo = 0, hi = .4; for (let k = 0; k < 24; k++) { const m = (lo + hi) / 2; inGamut(l, m, h) ? lo = m : hi = m; }
-  return `oklch(${l} ${Math.min(cap, lo * .97).toFixed(3)} ${h})`; };
+  return [4.0767416621 * L - 3.3077115913 * M + .2309699292 * S_, -1.2684380046 * L + 2.6097574011 * M - .3413193965 * S_, -.0041960863 * L - .7034186147 * M + 1.707614701 * S_]; };
+const inGamut = (l, c, h) => toRGB(l, c, h).every(v => v >= 0 && v <= 1);
+const vivid = (l, cap, h) => `oklch(${l} ${Math.min(cap, cMax(l, h)).toFixed(3)} ${h})`;
 // Aplat de famille (--fs) : la couleur la plus vive possible, soit foncée sous texte blanc (contraste 5:1), soit claire
 // sous texte encre (7:1). La claire l'emporte dès qu'elle atteint 80 % de la chroma de la foncée, sauf pour les bleus
 // et violets (240-300°), plus intenses foncés. Verts et cyans (120-235°) : clarté ≤ .80 et chroma ≤ .15, sinon fluo. --fcl / --fcd : couleur de texte et de filet (clair / sombre).
-const lum = (l, c, h) => { const a = c * Math.cos(h * Math.PI / 180), b = c * Math.sin(h * Math.PI / 180);
-  const L = (l + .3963377774 * a + .2158037573 * b) ** 3, M = (l - .1055613458 * a - .0638541728 * b) ** 3, S_ = (l - .0894841775 * a - 1.291485548 * b) ** 3;
-  return .2126 * (4.0767416621 * L - 3.3077115913 * M + .2309699292 * S_) + .7152 * (-1.2684380046 * L + 2.6097574011 * M - .3413193965 * S_) + .0722 * (-.0041960863 * L - .7034186147 * M + 1.707614701 * S_); };
+const lum = (l, c, h) => { const [r, g, b] = toRGB(l, c, h); return .2126 * r + .7152 * g + .0722 * b; };
 const cMax = (l, h) => { let lo = 0, hi = .4; for (let k = 0; k < 24; k++) { const m = (lo + hi) / 2; inGamut(l, m, h) ? lo = m : hi = m; } return lo * .97; };
 const bestSolid = (h, l0, l1, ok, cap = 1) => { let best = null; for (let l = l0; l <= l1 + 1e-9; l += .01) { const c = Math.min(cap, cMax(l, h));
   if (ok(lum(l, c, h)) && (!best || c > best.c)) best = { l: +l.toFixed(2), c }; } return best; };
@@ -237,7 +238,7 @@ const aLink = a => `<a href="#/a/${a.id}">${esc(a.name)}</a>${femMark(a)}`;
 const sLink = id => `<a href="#/g/${id}">${esc(S[id].name)}</a>`;
 const pickOf = (a, sub) => { const p = a.albums[(S[sub] && S[sub].picks && S[sub].picks[a.id]) || 0];
   return p && albumFilter() && !albumOk(p) ? (a.albums.find(x => albumOk(x)) || p) : p; };
-const star = x => x && x.c ? ` <span class="star" title="${esc(x.c.join(' · '))}">★</span>` : '';
+const star = x => x && x.c ? ` <span class="star" title="${esc(x.c.map(chartName).join(' · '))}">★</span>` : '';
 const albumTxt = x => x ? `<i>${esc(x.t)}</i> (${x.y || '?'})${x.k ? `<span class="tag">${esc(LANG === 'en' ? ({ compil: 'compilation', BO: 'soundtrack' })[x.k] || x.k : x.k)}</span>` : ''}${star(x)}` : '';
 // liens de recherche (pas de lecture ni d'identifiant de plateforme : la recherche est pré-remplie avec artiste + album)
 // icônes du bouton « Copier » : deux feuilles superposées ; coche après copie ; croix en cas d'échec
@@ -258,8 +259,11 @@ document.addEventListener('click', async e => { const b = e.target.closest('.ls 
   b.title = ok ? T('Copié', 'Copied') : T('Copie impossible', 'Copy failed');
   clearTimeout(b._t); b._t = setTimeout(() => { b.innerHTML = ICO_COPY; b.classList.remove('ok'); b.title = T('Copier l’artiste et l’album pour chercher ailleurs', 'Copy artist and album to search elsewhere'); }, 1500); });
 // badge de classement : « RS 21e #3 » -> « Rolling Stone XXIe #3 », nom complet au survol
-const ctag = c => { const m = c.match(/^(.*) #(\d+)$/), l = m && DB.charts.lists.find(x => x.id === m[1]);
-  return `<span class="tag c" title="${esc(l ? l.name : c)}">${esc(l ? l.short + ' #' + m[2] : c)}</span>`; };
+// « RS500 #5 » (identifiant interne) -> « Rolling Stone 500 #5 » (nom court traduit) ; nom complet en infobulle
+const chartOf = c => { const m = c.match(/^(.*) #(\d+)$/), l = m && DB.charts.lists.find(x => x.id === m[1]); return l ? [l, m[2]] : null; };
+const chartName = c => { const o = chartOf(c); return o ? o[0].short + ' #' + o[1] : c; };
+const ctag = c => { const o = chartOf(c);
+  return `<span class="tag c" title="${esc(o ? o[0].name : c)}">${esc(chartName(c))}</span>`; };
 const inl = items => items.length ? `<ul class="inl">${items.map(x => `<li>${x}</li>`).join('')}</ul>` : '';
 const notFound = () => `<p class="empty">${T('Page introuvable.', 'Page not found.')} <a href="#/">${T('Retour à l’accueil', 'Back to home')}</a></p>`;
 const kind = a => isGroup(a) ? T('un groupe', 'a band') : (a.g === 'f' ? T('une artiste', 'an artist') : T('un artiste', 'an artist'));
@@ -371,7 +375,7 @@ function results() {
   const subs = DB.subgenres.filter(s => bySub[s.id]); let n = 0, k = 0;
   while (k < subs.length && n < resultLimit) n += bySub[subs[k++].id].size;
   const rest = subs.slice(k).reduce((m, s) => m + bySub[s.id].size, 0);
-  return `<h2>${T('Recherche filtrée', 'Filtered search')}</h2><div class="sub-t">${esc(parts.join(' · '))} — ${list.length} ${T('artiste', 'artist')}${list.length > 1 ? 's' : ''}</div>
+  return `<h2>${T('Recherche filtrée', 'Filtered search')}</h2><div class="sub-t">${esc(parts.join(' · '))} — ${list.length} ${T(list.length > 1 ? 'artistes' : 'artiste', list.length === 1 ? 'artist' : 'artists')}</div>
    ${list.length ? '' : `<p class="empty">${T('Aucun artiste ne correspond à ces filtres.', 'No artist matches these filters.')}</p>`}
    ${subs.slice(0, k).map(s => `<h3>${sLink(s.id)} <small>· ${esc(F[s.family].name)}</small></h3>
      ${artistTable(s.artists.filter(id => bySub[s.id].has(id)).map(id => A[id]), s.id)}`).join('')}

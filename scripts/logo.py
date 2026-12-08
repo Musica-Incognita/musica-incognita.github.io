@@ -26,14 +26,16 @@ def pt(r, ang):
     return f"{C + r * math.cos(a):.2f},{C + r * math.sin(a):.2f}"
 
 
-wedges = []
-for k in range(STEPS):
-    a0, a1 = 360 * k / STEPS, 360 * (k + 1) / STEPS + 0.6  # léger recouvrement : pas de joint visible
-    wedges.append(f'<path d="M{C},{C}L{pt(LABEL, a0)}A{LABEL},{LABEL} 0 0 1 {pt(LABEL, a1)}Z" fill="{mix(k / STEPS)}" stroke="{mix(k / STEPS)}" stroke-width="1"/>')
+def build_svg():
+    """Texte du fichier logo.svg."""
+    wedges = []
+    for k in range(STEPS):
+        a0, a1 = 360 * k / STEPS, 360 * (k + 1) / STEPS + 0.6  # léger recouvrement : pas de joint visible
+        wedges.append(f'<path d="M{C},{C}L{pt(LABEL, a0)}A{LABEL},{LABEL} 0 0 1 {pt(LABEL, a1)}Z" fill="{mix(k / STEPS)}" stroke="{mix(k / STEPS)}" stroke-width="1"/>')
 
-grooves = "".join(f'<circle cx="{C}" cy="{C}" r="{r}" fill="none" stroke="#fff" stroke-opacity="{0.05 + 0.04 * (i % 3 == 0):.2f}" stroke-width="1.6"/>'
-                  for i, r in enumerate(range(LABEL + 18, R - 10, 9)))
-svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+    grooves = "".join(f'<circle cx="{C}" cy="{C}" r="{r}" fill="none" stroke="#fff" stroke-opacity="{0.05 + 0.04 * (i % 3 == 0):.2f}" stroke-width="1.6"/>'
+                      for i, r in enumerate(range(LABEL + 18, R - 10, 9)))
+    svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
 <title>Musica Incognita</title>
 <defs>
 <radialGradient id="vinyl" cx="50%" cy="50%" r="50%"><stop offset="0.45" stop-color="#4a4a53"/><stop offset="1" stop-color="#2c2c33"/></radialGradient>
@@ -49,5 +51,14 @@ svg = f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
 <circle cx="{C}" cy="{C}" r="{HOLE}" fill="#0d0d10"/>
 </svg>
 '''
-(ROOT / "src" / "static" / "assets" / "logo.svg").write_text(svg, encoding="utf-8")
-print("src/static/assets/logo.svg", len(svg), "octets")
+    return svg
+
+
+def main():
+    svg = build_svg()
+    (ROOT / "src" / "static" / "assets" / "logo.svg").write_text(svg, encoding="utf-8")
+    print("src/static/assets/logo.svg", len(svg), "octets")
+
+
+if __name__ == "__main__":
+    main()

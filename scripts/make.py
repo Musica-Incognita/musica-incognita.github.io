@@ -60,8 +60,25 @@ def data(*stages):
 
 def serve(port="8000", *_):
     run("build.py")
-    handler = functools.partial(type("Q", (http.server.SimpleHTTPRequestHandler,), {"log_message": lambda *a: None}),
-                                directory=str(ROOT / "_site"))
+    site = ROOT / "_site"
+
+    class Handler(http.server.SimpleHTTPRequestHandler):
+        """Comme GitHub Pages : adresse inconnue -> _site/404.html (avec le code 404)."""
+        def log_message(self, *a):
+            pass
+
+        def send_error(self, code, message=None, explain=None):
+            if code != 404:
+                return super().send_error(code, message, explain)
+            body = (site / "404.html").read_bytes()
+            self.send_response(404)
+            self.send_header("Content-Type", "text/html; charset=utf-8")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            if self.command != "HEAD":
+                self.wfile.write(body)
+
+    handler = functools.partial(Handler, directory=str(site))
     srv = http.server.ThreadingHTTPServer(("127.0.0.1", int(port)), handler)
     print(f"Site local : http://127.0.0.1:{port}/  (Ctrl+C pour arrêter)", flush=True)
     try:

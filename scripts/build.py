@@ -690,8 +690,11 @@ def write_site(payload, db):
     ds = SITE / "docs" / "design-system"
     ds.mkdir(parents=True)
     shutil.copy(ROOT / "docs" / "design-system" / "catalogue.css", ds)
-    catalogue.write(ds / "catalogue.html")
+    catalogue.write(ds / "catalogue.html", ver["app.css"])
     return len(urls)
+
+
+TYPE_CODE = {"Person": "P", "Group": "G", "Choir": "C", "Orchestra": "O", "Character": "H", "Other": "X"}  # unpack() : TYPES
 
 
 def compact(db):
@@ -701,13 +704,16 @@ def compact(db):
       album vérifié (v), score moyen du classement (m), compteurs MusicBrainz des stats ;
     - désigne les artistes par leur numéro (position dans artists) : artistes proches, artistes
       des sous-genres, artiste d'un album du classement (dont le nom crédité devient inutile) ;
-    - un artiste proche « même scène » seulement est un simple numéro, sinon [numéro, raisons].
+    - un artiste proche « même scène » seulement est un simple numéro, sinon [numéro, raisons] ;
+    - type d'artiste MusicBrainz codé sur une lettre (TYPE_CODE).
     unpack() dans src/app.js reconstruit au chargement la structure de data/db.json.
     """
     idx = {a["id"]: i for i, a in enumerate(db["artists"])}
     artists = []
     for a in db["artists"]:
         d = {k: v for k, v in a.items() if k not in ("mbid", "disc")}
+        if d.get("type") in TYPE_CODE:
+            d["type"] = TYPE_CODE[d["type"]]
         d["albums"] = [{k: v for k, v in x.items() if k not in ("mb", "v")} for x in a["albums"]]
         d["sim"] = [idx[b] if why == "s" else [idx[b], why] for b, why in a["sim"]]
         artists.append(d)
@@ -719,7 +725,7 @@ def compact(db):
             d["a"] = idx[d["a"]]
             d.pop("ar", None)
         albums.append(d)
-    stats = {k: v for k, v in db["stats"].items() if k not in ("mb", "verifiedAlbums")}
+    stats = {k: v for k, v in db["stats"].items() if k not in ("mb", "verifiedAlbums", "women", "families")}
     return dict(db, artists=artists, subgenres=subgenres, charts=dict(db["charts"], albums=albums), stats=stats)
 
 

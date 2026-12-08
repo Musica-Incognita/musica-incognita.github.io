@@ -28,7 +28,7 @@ Mettre ces documents à jour avec le code.
   qui reste complet. Un nouveau champ utile à la page doit être gardé par `compact()`.
 - `scripts/build.py` : lit `data/seeds/*.txt`, les caches MusicBrainz et `data/cache/charts.json`,
   rattache les albums classés aux fiches, calcule le classement agrégé, limite les albums (`MAX_ALBUMS`), écrit
-  `data/db.json` (hors git), les rapports `data/reports/` et le site. Rapide (environ 1 s), sans réseau.
+  `data/db.json` (hors git), les rapports `data/reports/` et le site. Rapide (quelques secondes), sans réseau.
 - `scripts/canon.py` : télécharge et analyse les classements (cache dans `data/cache/raw/canon/`, hors git), écrit
   `data/cache/charts.json`. Pour ajouter une liste : un analyseur qui renvoie `{rang: (artiste, album, année)}`,
   l'entrée dans `lists` de `main()`, puis l'identifiant dans `CHART_LISTS` (et `CHART_WEIGHT` si liste de genre ;
@@ -62,7 +62,8 @@ ne pas oublier :
   ancien lien en `#/…` est converti. En `file://`, l'adresse garde le `#`. Toujours naviguer avec `go()`, jamais
   `location.hash`.
   Filtres dans la query string (`country`, `sex`, `dec`, `sty` = sous-genres, `canon`), relus par `readFilters()` au
-  chargement et à chaque Précédent / Suivant ; `?lang=` y reste s'il était présent (`saveUrl()`).
+  chargement et à chaque Précédent / Suivant ; `?lang=` y reste s'il était présent (`saveUrl()`). Ancien paramètre
+  `?fem=1` encore accepté (= `sex=f,x`).
 - Une couleur fixe par famille (`FAM_COLOR` : teinte oklch, ou ton noir/marron/bordeaux/olive/pétrole/ardoise, gamme par colonne de l’accueil) reprise sur ses pages ; mode sombre via `light-dark()`. `--fc` pour le
   texte et les filets, `--fs` pour les aplats sous texte blanc, `--tint` pour les fonds.
 - Design system : décrit dans `docs/design-system/` (fondations, composants, pages, web, mobile, constats,
