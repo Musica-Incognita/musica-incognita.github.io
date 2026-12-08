@@ -119,6 +119,47 @@ def data_checks():
     return not (miss or empty or absent or no_en or bad)
 
 
+def unit_tests():
+    """Tests unitaires (tests/) : lecture des seeds, classement agrégé, albums affichés, base compacte."""
+    print("== Tests unitaires (tests/)")
+    r = subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests"], cwd=ROOT, capture_output=True, text=True)
+    last = [l for l in r.stderr.splitlines() if l.startswith(("Ran ", "OK", "FAILED"))]
+    print("  " + " ; ".join(last))
+    if r.returncode:
+        print("\n".join("  " + l for l in r.stderr.splitlines() if l.startswith(("FAIL:", "ERROR:"))))
+    return r.returncode == 0
+
+
+def unpack_check(site):
+    """unpack() (src/app.js) doit rendre exactement data/db.json, moins les champs que compact() retire : test dans
+    Chromium, avec le vrai assets/db.js."""
+    import html as H
+    print("== Base compacte : unpack(compact(db)) = db")
+    app = (ROOT / "src" / "app.js").read_text(encoding="utf-8")
+    src = app[app.index("const TYPES = "):app.index("\n}\n", app.index("function unpack(")) + 3]
+    db_js = next((site / "assets").glob("db.js"))
+    page = site / "unpack-test.html"
+    page.write_text(f'<!DOCTYPE html><meta charset="utf-8"><body><script src="assets/{db_js.name}"></script><script>{src}\n'
+                    "document.body.textContent = JSON.stringify(unpack(window.MI_DB));</script>", encoding="utf-8")
+    try:
+        out = subprocess.run(CHROME + ["--virtual-time-budget=5000", "--dump-dom", page.as_uri()], capture_output=True, text=True).stdout
+    finally:
+        page.unlink()
+    got = json.loads(H.unescape(re.search(r"<body>(.*)</body>", out, re.S).group(1)))
+    db = json.loads((ROOT / "data" / "db.json").read_text(encoding="utf-8"))
+    for a in db["artists"]:
+        for k in ("mbid", "disc"):
+            a.pop(k, None)
+        for x in a["albums"]:
+            x.pop("mb", None); x.pop("v", None)
+    for g in db["charts"]["albums"]:
+        g.pop("m", None)
+    db["stats"] = {k: v for k, v in db["stats"].items() if k not in ("mb", "verifiedAlbums", "women", "families")}
+    diff = sorted(k for k in set(db) | set(got) if db.get(k) != got.get(k))
+    print(f"  clés différentes : {', '.join(diff) or 'aucune'}")
+    return not diff
+
+
 def og_checks(strict):
     """Images d'aperçu à jour : les chiffres et les sous-genres dessinés (data/og-figures.json, écrit par og.py) doivent être ceux de
     la base. En local, un écart fait échouer check.py ; en CI (--static, sans Chromium), il est seulement signalé."""
@@ -319,6 +360,7 @@ def main():
         if b.returncode:
             sys.exit(f"build.py a échoué :\n{b.stdout}{b.stderr}")
     ok = static_checks()
+    ok &= unit_tests()
     ok &= data_checks()
     ok &= og_checks(strict=not args.static)
     ok &= file_checks(site_dir(ROOT))
@@ -326,6 +368,7 @@ def main():
         if not shutil.which("chromium"):
             sys.exit("chromium introuvable : comparaison impossible (utiliser --static)")
         ok &= js_errors(site_dir(ROOT))
+        ok &= unpack_check(site_dir(ROOT))
         compare(args.ref)
         if site_dir(ROOT) != ROOT:
             path_mode(site_dir(ROOT))

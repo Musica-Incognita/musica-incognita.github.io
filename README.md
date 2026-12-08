@@ -34,7 +34,7 @@ preview when the link is shared.
 ```sh
 python3 scripts/make.py site      # builds the site into _site/
 python3 scripts/make.py serve     # serves it locally with the real addresses (http://127.0.0.1:8000/)
-python3 scripts/make.py check     # checks (tokens, files, rendering compared with the last commit)
+python3 scripts/make.py check     # checks (tests, tokens, files, rendering compared with the last commit)
 python3 scripts/make.py images    # logo, icons, share preview images
 python3 scripts/make.py data      # rankings and MusicBrainz (long, network)
 ```
@@ -46,6 +46,7 @@ GitHub Actions builds the site and publishes it to GitHub Pages; the built site 
 src/                 pages, style (design tokens), code; src/static/: files copied as is
 data/                seeds (editorial selection), i18n, caches, check reports
 scripts/             make (entry point), build, check, enrich, canon, logo, icons, og, catalogue
+tests/               unit tests of build.py
 docs/                data, design system, screenshots
 ```
 

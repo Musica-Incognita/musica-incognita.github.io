@@ -35,7 +35,7 @@ aperçu quand on partage le lien.
 ```sh
 python3 scripts/make.py site      # construit le site dans _site/
 python3 scripts/make.py serve     # le sert en local avec les vraies adresses (http://127.0.0.1:8000/)
-python3 scripts/make.py check     # vérifie (tokens, fichiers, rendu comparé au dernier commit)
+python3 scripts/make.py check     # vérifie (tests, tokens, fichiers, rendu comparé au dernier commit)
 python3 scripts/make.py images    # logo, icônes, images d'aperçu
 python3 scripts/make.py data      # classements et MusicBrainz (long, réseau)
 ```
@@ -47,6 +47,7 @@ Python 3 seul pour les données et le site ; Chromium et Pillow pour les images 
 src/                 pages, style (tokens du design system), code ; src/static/ : fichiers copiés tels quels
 data/                seeds (sélection éditoriale), i18n, caches, rapports de contrôle
 scripts/             make (point d'entrée), build, check, enrich, canon, logo, icons, og, catalogue
+tests/               tests unitaires de build.py
 docs/                données, design system, captures
 ```
 

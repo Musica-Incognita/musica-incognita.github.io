@@ -1,0 +1,217 @@
+"""Tests de scripts/build.py (et des tables de canon.py / og.py) : lecture des seeds, classement agrégé, albums
+affichés, base compacte. Lancés par check.py (aussi en CI) ou seuls : python3 -m unittest discover -s tests"""
+import json
+import shutil
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+import build  # noqa: E402
+
+
+class Seeds:
+    """Seeds de test dans un dossier temporaire, à la place de data/seeds/."""
+
+    def __init__(self, **files):
+        self.dir = Path(tempfile.mkdtemp())
+        for name, text in files.items():
+            (self.dir / f"{name}.txt").write_text(text, encoding="utf-8")
+
+    def __enter__(self):
+        self.old, build.SEEDS = build.SEEDS, self.dir
+        self.warnings = []
+        return build.parse_seeds(self.warnings.append), self.warnings
+
+    def __exit__(self, *exc):
+        build.SEEDS = self.old
+        shutil.rmtree(self.dir)
+
+
+BASE = """# FAMILY Rock
+## Hard rock | 1968-1990 | Riffs.
+Led Zeppelin | GB | | Led Zeppelin IV (1971); Physical Graffiti (1975); How the West Was Won (2003, live) > Deep Purple
+Deep Purple | GB | | Machine Head (1972)
+## Glam rock | 1971-1975 | Paillettes.
+The Runaways | US | f | The Runaways (1976)
+@Led Zeppelin : Physical Graffiti
+"""
+
+
+class TestHelpers(unittest.TestCase):
+    def test_slug(self):
+        self.assertEqual(build.slug("The Beatles"), "the-beatles")
+        self.assertEqual(build.slug("t.A.T.u."), "t-a-t-u")
+        self.assertEqual(build.slug("Motörhead"), "motorhead")
+        self.assertTrue(build.slug("坂本龍一").startswith("a-"))  # aucun caractère latin : identifiant de secours
+
+    def test_norm(self):
+        self.assertEqual(build.norm("Simon & Garfunkel"), build.norm("Simon and Garfunkel"))
+        self.assertEqual(build.norm("Björk!"), "bjork")
+
+    def test_parse_albums(self):
+        w = []
+        albums = build.parse_albums("Rising Force (1984); Live in Leningrad (1989, live); Sans année", w.append, "x")
+        self.assertEqual(albums[0], {"t": "Rising Force", "y": 1984})
+        self.assertEqual(albums[1]["k"], "live")
+        self.assertEqual(albums[2]["y"], None)
+        self.assertEqual(len(w), 1)  # album sans année signalé
+
+    def test_albums_for(self):
+        self.assertEqual([build.albums_for(n) for n in (None, 2, 3, 4, 6, 7)], [3, 1, 1, 2, 2, 3])
+
+
+class TestParseSeeds(unittest.TestCase):
+    def test_base(self):
+        with Seeds(a=BASE) as ((families, subgenres, artists, _), warnings):
+            self.assertEqual(warnings, [])
+            self.assertEqual([f["id"] for f in families], ["rock"])
+            self.assertEqual(families[0]["subs"], ["hard-rock", "glam-rock"])
+            lz = artists["led-zeppelin"]
+            self.assertEqual(lz["subs"], ["hard-rock", "glam-rock"])  # référence @ : second sous-genre
+            self.assertEqual(lz["seedSims"], ["Deep Purple"])
+            self.assertEqual(lz["albums"][2]["k"], "live")
+            glam = next(s for s in subgenres if s["id"] == "glam-rock")
+            self.assertEqual(glam["picks"], {"led-zeppelin": 1})  # album mis en avant dans ce sous-genre
+            self.assertEqual(artists["the-runaways"]["g"], "f")
+
+    def test_kinds_and_chart_artists(self):
+        seeds = "# FAMILY Rock\n## Hard rock\nKiss | US | | * groupe\nBurial | GB | | Untrue (2007) [solo]\n"
+        with Seeds(a=seeds) as ((_, _, artists, _), warnings):
+            self.assertEqual(warnings, [])
+            self.assertEqual((artists["kiss"]["type"], artists["kiss"]["albums"]), ("Group", []))
+            self.assertEqual(artists["burial"]["type"], "Person")
+            self.assertEqual(artists["burial"]["albums"][0]["t"], "Untrue")
+
+    def test_duplicate_becomes_reference(self):
+        seeds = BASE + "## Blues rock\nDeep Purple | GB | | In Rock (1970)\n"
+        with Seeds(a=seeds) as ((_, _, artists, _), warnings):
+            self.assertTrue(any("doublon" in w for w in warnings))
+            self.assertEqual(artists["deep-purple"]["subs"], ["hard-rock", "blues-rock"])
+            self.assertEqual(len(artists["deep-purple"]["albums"]), 1)
+
+    def test_errors_reported_with_line(self):
+        seeds = "## Orphelin\nX | GB | | A (2000)\n# FAMILY Rock\nY | GB | | B (2001)\n## Hard rock\nZ | GB | fm | C (2002)\n@Inconnu\n"
+        with Seeds(a=seeds) as ((_, subgenres, artists, _), warnings):
+            text = "\n".join(warnings)
+            self.assertIn("a.txt:1 sous-genre avant tout « # FAMILY »", text)
+            self.assertIn("a.txt:2 artiste avant tout « ## sous-genre »", text)
+            self.assertIn("a.txt:4 artiste avant tout « ## sous-genre »", text)  # nouvelle famille : sous-genre à ouvrir
+            self.assertIn("composition inconnue « fm »", text)
+            self.assertIn("référence inconnue « Inconnu »", text)
+            self.assertEqual(sorted(artists), ["z"])
+            self.assertEqual([s["id"] for s in subgenres], ["hard-rock"])
+
+    def test_subgenre_does_not_leak_across_files(self):
+        with Seeds(a=BASE, b="Orphan | US | | D (2003)\n") as ((_, _, artists, _), warnings):
+            self.assertNotIn("orphan", artists)
+            self.assertTrue(any("b.txt:1" in w for w in warnings))
+
+    def test_move_and_order(self):
+        seeds = BASE + "# FAMILY Metal\n## Doom metal\nCandlemass | SE | | Epicus Doomicus Metallicus (1986)\n"
+        families = ("# MOVE glam-rock -> Metal | après doom-metal\n"
+                    "# ORDER Rock : hard-rock hard-rock\n")
+        with Seeds(a=seeds, z=families) as ((fams, subgenres, _, _), warnings):
+            F = {f["id"]: f for f in fams}
+            self.assertEqual(F["rock"]["subs"], ["hard-rock"])
+            self.assertEqual(F["metal"]["subs"], ["doom-metal", "glam-rock"])
+            self.assertEqual(next(s for s in subgenres if s["id"] == "glam-rock")["family"], "metal")
+            self.assertTrue(any("identifiant répété" in w for w in warnings))
+
+
+class TestCharts(unittest.TestCase):
+    """aggregate_charts() et trim_albums() sur un petit fichier de classements."""
+
+    def setUp(self):
+        self.tmp = Path(tempfile.mkdtemp())
+        self.old = build.CACHE, build.REPORTS
+        build.CACHE, build.REPORTS = self.tmp, self.tmp
+
+    def tearDown(self):
+        build.CACHE, build.REPORTS = self.old
+        shutil.rmtree(self.tmp)
+
+    def run_charts(self, seeds, entries):
+        (self.tmp / "charts.json").write_text(json.dumps(entries), encoding="utf-8")
+        with Seeds(a=seeds) as ((_, subgenres, artists, _), _w):
+            charts = build.aggregate_charts(artists)
+        return charts, artists, subgenres
+
+    @staticmethod
+    def e(lst, pos, artist, album, y=None):
+        return {"list": lst, "pos": pos, "artist": artist, "album": album, "y": y, "key": None, "an": build.norm(artist)}
+
+    def test_ranking_rules(self):
+        seeds = ("# FAMILY Rock\n## Hard rock\nLed Zeppelin | GB | | Led Zeppelin IV (1971)\n"
+                 "Deep Purple | GB | | Machine Head (1972)\nQueen | GB | | A Night at the Opera (1975)\n")
+        e = self.e
+        entries = [e("RS500", 5, "Led Zeppelin", "Led Zeppelin IV"), e("NME 500", 9, "Led Zeppelin", "Led Zeppelin IV"),
+                   e("RS500", 40, "Deep Purple", "Machine Head"), e("Paste 300", 60, "Deep Purple", "Machine Head"),
+                   e("RS500", 50, "Queen", "A Night at the Opera"),                      # un seul classement : absent
+                   e("RS Metal", 2, "Queen", "A Night at the Opera"),                    # + un de genre : poids 1,5
+                   e("NME 500", 100, "Inconnu", "Album absent"), e("Paste 300", 100, "Inconnu", "Album absent")]
+        charts, artists, _ = self.run_charts(seeds, entries)
+        ranked = [(g["t"], g["r"]) for g in charts["albums"]]
+        self.assertEqual(ranked[0], ("Led Zeppelin IV", 1))
+        self.assertIn(("Machine Head", 2), ranked)
+        self.assertNotIn("A Night at the Opera", [t for t, _ in ranked])  # poids total < 2
+        self.assertIn("Album absent", [t for t, _ in ranked])  # album hors base : gardé, sans fiche
+        lz = artists["led-zeppelin"]["albums"][0]
+        self.assertEqual(sorted(lz["c"]), ["NME 500 #9", "RS500 #5"])  # badges posés sur la fiche
+
+    def test_tie(self):
+        seeds = "# FAMILY Rock\n## Hard rock\nA | GB | | X (1970)\nB | GB | | Y (1971)\n"
+        e = self.e
+        charts, _, _ = self.run_charts(seeds, [e("RS500", 20, "A", "X"), e("NME 500", 30, "A", "X"),
+                                               e("RS500", 30, "B", "Y"), e("NME 500", 20, "B", "Y")])
+        self.assertEqual([g["r"] for g in charts["albums"]], [1, 1])  # ex æquo
+
+    def test_trim_keeps_aggregate_albums(self):
+        titles = [f"Album {i}" for i in range(1, 9)]
+        seeds = "# FAMILY Rock\n## Art rock\nDavid Bowie | GB | | " + "; ".join(f"{t} ({1970 + i})" for i, t in enumerate(titles)) + "\n"
+        entries = [self.e(lst, 10 + i, "David Bowie", t) for i, t in enumerate(titles) for lst in ("RS500", "NME 500")]
+        charts, artists, subgenres = self.run_charts(seeds, entries)
+        build.trim_albums(artists, subgenres, charts, build.MAX_ALBUMS)
+        self.assertEqual(len(artists["david-bowie"]["albums"]), 8)  # au-delà de MAX_ALBUMS : tous gardés
+
+    def test_trim_by_discography(self):
+        seeds = "# FAMILY Rock\n## Art rock\nX | GB | | A (1970); B (1971); C (1972); D (1973)\n"
+        charts, artists, subgenres = self.run_charts(seeds, [])
+        artists["x"]["disc"] = 3
+        build.trim_albums(artists, subgenres, charts, build.MAX_ALBUMS)
+        self.assertEqual([a["t"] for a in artists["x"]["albums"]], ["A"])  # petite discographie : 1 album
+
+
+class TestTables(unittest.TestCase):
+    def test_chart_tables_agree(self):
+        import canon
+        self.assertEqual(set(canon.EXPECTED), set(build.CHART_LISTS))
+        self.assertEqual(set(build.CHART_URL), set(build.CHART_LISTS))
+        self.assertLessEqual(build.SALES_LISTS, set(build.CHART_LISTS))
+        self.assertNotIn("Wikipédia", build.publishers())
+
+    def test_route_aliases(self):
+        for old, new in build.ROUTE_ALIASES.items():
+            self.assertRegex(old, r"^#/[afg]/[a-z0-9-]+$")
+            self.assertRegex(new, r"^#/[afg]/[a-z0-9-]+$")
+            self.assertNotIn(new, build.ROUTE_ALIASES)  # pas de chaîne d'alias
+
+
+class TestCompact(unittest.TestCase):
+    """compact() : ce que la page reçoit (assets/db.js). unpack() est testé dans le navigateur par check.py."""
+
+    def test_compact_drops_and_codes(self):
+        db = json.loads((ROOT / "data" / "db.json").read_text(encoding="utf-8"))
+        c = build.compact(db)
+        a = c["artists"][0]
+        self.assertNotIn("mbid", a)
+        self.assertTrue(all(isinstance(x, (int, list)) for x in a["sim"]))
+        self.assertTrue(all(len(x["type"]) == 1 for x in c["artists"] if "type" in x))
+        self.assertTrue(all(isinstance(i, int) for s in c["subgenres"] for i in s["artists"]))
+        self.assertFalse({"mb", "verifiedAlbums", "women", "families"} & set(c["stats"]))
+
+
+if __name__ == "__main__":
+    unittest.main()
