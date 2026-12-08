@@ -112,7 +112,7 @@ Air France | SE | m | * groupe
 Broadcast | GB | fx | * groupe
 Erlend Øye | NO |  | * solo
 Girl Talk | US |  | * solo
-Gorillaz | GB |  | * groupe
+Gorillaz | GB | m | * groupe
 Helado Negro | US |  | * solo
 Jens Lekman | SE |  | * solo
 Metronomy | GB | fx | * groupe
