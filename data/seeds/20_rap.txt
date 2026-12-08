@@ -3,9 +3,9 @@
 # FAMILY Rap francophone
 
 ## Rap belge | 1998-2025 | Bruxelles et Liège : de Starflam à la génération Damso, Hamza et Roméo Elvis, devenue une place forte du rap francophone.
-Starflam | BE | | Survivant (2001)
+Starflam | BE | m | Survivant (2001)
 Baloji | BE | | Hôtel Impala (2007)
-Caballero & JeanJass | BE | | Double Hélice (2016)
+Caballero & JeanJass | BE | m | Double Hélice (2016)
 @Damso
 Roméo Elvis | BE | | Morale 2 (2017); Chocolat (2019)
 @Hamza
@@ -13,9 +13,9 @@ Roméo Elvis | BE | | Morale 2 (2017); Chocolat (2019)
 
 ## Rap québécois | 1999-2025 | Le rap de Montréal, entre français, créole et anglais : du rap engagé de Loco Locass au « franglais » de Dead Obies.
 Muzion | CA | fx | Mentalité moune morne (1999)
-Sans Pression | CA | | 514-50 dans mon réseau (1999)
-Loco Locass | CA | | Manifestif (2000)
-Dead Obies | CA | | Montréal $ud (2013)
+Sans Pression | CA | m | 514-50 dans mon réseau (1999)
+Loco Locass | CA | m | Manifestif (2000)
+Dead Obies | CA | m | Montréal $ud (2013)
 Koriass | CA | | Rue des Saules (2014)
 Loud | CA | | Une année record (2017)
 
@@ -30,19 +30,19 @@ Joey Le Soldat | BF | | Burkin Bâ (2012)
 
 ## Rap allemand | 1993-2025 | Du hip-hop de Heidelberg et Hambourg au gangsta rap berlinois et aux têtes d'affiche des années 2010.
 Die Fantastischen Vier | DE | m | Lauschgift (1995)
-Advanced Chemistry | DE | | Advanced Chemistry (1995)
+Advanced Chemistry | DE | m | Advanced Chemistry (1995)
 Fettes Brot | DE | m | Auf einem Auge blöd (1995)
 Kool Savas | DE | | Der beste Tag meines Lebens (2002)
 Sido | DE | | Maske (2004)
 Casper | DE | | XOXO (2011)
 Cro | DE | | Raop (2012)
 Haftbefehl | DE | | Russisch Roulette (2014)
-K.I.Z | DE | | Hurra die Welt geht unter (2015)
+K.I.Z | DE | m | Hurra die Welt geht unter (2015)
 Shirin David | DE | f | Supersize (2019)
 
 ## Rap italien | 1993-2025 | Des posse underground de Milan et Bologne à la trap italienne qui domine les classements.
 Frankie hi-nrg mc | IT | | Verba manent (1993)
-Sangue Misto | IT | | SxM (1994)
+Sangue Misto | IT | m | SxM (1994)
 Articolo 31 | IT | m | Così com'è (1996)
 Club Dogo | IT | m | Mi fist (2003)
 Caparezza | IT | | Verità supposte (2003)
@@ -54,9 +54,9 @@ Marracash | IT | | Persona (2019)
 Madame | IT | f | Madame (2021)
 
 ## Rap japonais & coréen | 1995-2025 | Le hip-hop de Tokyo et de Séoul : pionniers des années 90, rap conscient et scènes actuelles.
-King Giddra | JP | | Sora kara no Chikara (1995)
-Scha Dara Parr | JP | | 5th Wheel 2 the Coach (1995)
-Drunken Tiger | KR | | Year of the Tiger (1999)
+King Giddra | JP | m | Sora kara no Chikara (1995)
+Scha Dara Parr | JP | m | 5th Wheel 2 the Coach (1995)
+Drunken Tiger | KR | m | Year of the Tiger (1999)
 Shing02 | JP | | 400 (2002)
 Epik High | KR | m | Map of the Human Soul (2003); Shoebox (2014)
 Dynamic Duo | KR | m | Taxi Driver (2004)
@@ -76,7 +76,7 @@ Trueno | AR | | Atrevido (2020)
 @C. Tangana
 
 ## UK hip-hop & road rap | 1990-2025 | Le rap britannique hors grime : pionniers londoniens, rap conscient et road rap de la rue.
-London Posse | GB | | Gangster Chronicle (1990)
+London Posse | GB | m | Gangster Chronicle (1990)
 Roots Manuva | GB | | Run Come Save Me (2001)
 Ty | GB | m | Upwards (2003)
 Skinnyman | GB | | Council Estate of Mind (2004)

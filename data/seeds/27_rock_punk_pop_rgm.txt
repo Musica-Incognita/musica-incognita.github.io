@@ -4,7 +4,7 @@
 
 ## Pub rock | 1972-1979 | Le rock des pubs londoniens : retour au rhythm & blues, concerts sans fard, prélude au punk.
 Brinsley Schwarz | GB | m | Silver Pistol (1972)
-Ducks Deluxe | GB | | Ducks Deluxe (1974)
+Ducks Deluxe | GB | m | Ducks Deluxe (1974)
 @Dr. Feelgood
 Kilburn and the High Roads | GB | m | Handsome (1975)
 Eddie and the Hot Rods | GB | m | Teenage Depression (1976)
@@ -24,7 +24,7 @@ John Hiatt | US | | Bring the Family (1987)
 ## Funk rock | 1969-1991 | Guitares rock sur grooves funk : basse slappée, cuivres et énergie.
 @Sly & the Family Stone
 Mother's Finest | US | fx | Another Mother Further (1977)
-Fishbone | US | | Truth and Soul (1988)
+Fishbone | US | m | Truth and Soul (1988)
 @Living Colour
 @Red Hot Chili Peppers
 @Faith No More
@@ -34,8 +34,8 @@ Fishbone | US | | Truth and Soul (1988)
 @Chicago
 Colosseum | GB | m | Valentyne Suite (1969)
 @Frank Zappa
-Nucleus | GB | | Elastic Rock (1970)
-Brand X | GB | | Unorthodox Behaviour (1976)
+Nucleus | GB | m | Elastic Rock (1970)
+Brand X | GB | m | Unorthodox Behaviour (1976)
 
 ## Acid rock & raga rock | 1967-1996 | Guitares saturées, longues improvisations et sitar : le psychédélisme le plus lourd et le plus oriental.
 The Electric Prunes | US | m | I Had Too Much to Dream (Last Night) (1967)
@@ -77,21 +77,21 @@ Horslips | IE | m | The Táin (1973)
 Big Country | GB | m | The Crossing (1983)
 Runrig | GB | m | The Cutter and the Clan (1987)
 The Waterboys | GB | | Fisherman's Blues (1988)
-Wolfstone | GB | | Year of the Dog (1994)
+Wolfstone | GB | m | Year of the Dog (1994)
 @Alan Stivell
 
 ## Piano rock | 1973-2004 | Le piano en tête du groupe : ballades, refrains et lyrisme.
 @Elton John
 Supertramp | GB | m | Crime of the Century (1974); Breakfast in America (1979)
 @Billy Joel
-Ben Folds Five | US | | Whatever and Ever Amen (1997)
+Ben Folds Five | US | m | Whatever and Ever Amen (1997)
 Keane | GB | m | Hopes and Fears (2004)
 
 ## Art rock | 1969-1981 | Le rock qui se rêve en art : concepts, théâtre, arrangements ambitieux, entre glam, prog et avant-garde.
 @Scott Walker
 @Sparks
-10cc | GB | | Sheet Music (1974)
-Be-Bop Deluxe | GB | | Sunburst Finish (1976)
+10cc | GB | m | Sheet Music (1974)
+Be-Bop Deluxe | GB | m | Sunburst Finish (1976)
 @Peter Gabriel
 Japan | GB | m | Tin Drum (1981)
 @Roxy Music
@@ -101,41 +101,41 @@ Japan | GB | m | Tin Drum (1981)
 ## Screamo & skramz | 1993-2008 | Le hardcore émotif poussé au cri : morceaux courts, ruptures, désespoir.
 Heroin | US | m | Heroin (1993)
 Orchid | US | m | Chaos Is Me (1999); Orchid (2002)
-Jeromes Dream | US | | Seeing Means More Than Safety (2000)
+Jeromes Dream | US | m | Seeing Means More Than Safety (2000)
 Saetia | US | m | A Retrospective (2001, compil)
 pg.99 | US | m | Document #8 (2001)
 City of Caterpillar | US | | City of Caterpillar (2002)
-Envy | JP | | A Dead Sinking Story (2003); Insomniac Doze (2006)
+Envy | JP | m | A Dead Sinking Story (2003); Insomniac Doze (2006)
 La Dispute | US | m | Somewhere at the Bottom of the River Between Vega and Altair (2008)
 
 ## Hardcore new-yorkais & youth crew | 1984-1989 | Le hardcore de New York : beatdowns, chœurs de gang, straight edge et positivité.
 Agnostic Front | US | m | Victim in Pain (1984)
 Cro-Mags | US | m | The Age of Quarrel (1986)
 Youth of Today | US | m | Break Down the Walls (1986); We're Not in This Alone (1988)
-Bold | US | | Speak Out (1988)
+Bold | US | m | Speak Out (1988)
 Gorilla Biscuits | US | m | Start Today (1989)
 Judge | US | m | Bringin' It Down (1989)
 Sick of It All | US | m | Blood, Sweat and No Tears (1989)
 
 ## Melodic hardcore | 1995-2008 | La vitesse du hardcore avec des mélodies et des refrains à chanter en chœur.
-Lifetime | US | | Hello Bastards (1995); Jersey's Best Dancers (1997)
-Kid Dynamite | US | | Kid Dynamite (1998)
-Ignite | US | | A Place Called Home (2000)
-Strike Anywhere | US | | Change Is a Sound (2001)
-Comeback Kid | CA | | Wake the Dead (2005)
-Have Heart | US | | The Things We Carry (2006)
-Verse | US | | Aggression (2008)
+Lifetime | US | m | Hello Bastards (1995); Jersey's Best Dancers (1997)
+Kid Dynamite | US | m | Kid Dynamite (1998)
+Ignite | US | m | A Place Called Home (2000)
+Strike Anywhere | US | m | Change Is a Sound (2001)
+Comeback Kid | CA | m | Wake the Dead (2005)
+Have Heart | US | m | The Things We Carry (2006)
+Verse | US | m | Aggression (2008)
 
 ## Cowpunk | 1981-1985 | Le punk de Los Angeles et du Sud qui retrouve la country, le rockabilly et le blues.
-The Gun Club | US | | Fire of Love (1981)
-Rank and File | US | | Sundown (1982)
-The Long Ryders | US | | Native Sons (1984)
+The Gun Club | US | fx | Fire of Love (1981)
+Rank and File | US | m | Sundown (1982)
+The Long Ryders | US | m | Native Sons (1984)
 @Meat Puppets
-Jason & the Scorchers | US | | Lost & Found (1985)
-The Beat Farmers | US | | Tales of the New West (1985)
+Jason & the Scorchers | US | m | Lost & Found (1985)
+The Beat Farmers | US | m | Tales of the New West (1985)
 
 ## Queercore | 1993-1997 | Le punk des scènes gays, lesbiennes et queer : humour, provocation et revendication.
-Pansy Division | US | | Undressed (1993)
+Pansy Division | US | m | Undressed (1993)
 Fifth Column | CA | f | 36-C (1994)
 @Team Dresch
 Tribe 8 | US | f | Fist City (1995)
@@ -150,19 +150,19 @@ Lost Sounds | US | fx | Black-Wave (2001)
 # FAMILY Metal
 
 ## Black metal mélodique | 1993-1998 | Le black metal suédois : mélodies de guitares tranchantes, atmosphère froide et épique.
-Necrophobic | SE | | The Nocturnal Silence (1993)
+Necrophobic | SE | m | The Nocturnal Silence (1993)
 Dissection | SE | m | Storm of the Light's Bane (1995)
-Naglfar | SE | | Vittra (1995)
-Unanimated | SE | | Ancient God of Evil (1995)
-Sacramentum | SE | | Far Away from the Sun (1996)
-Vinterland | SE | | Welcome My Last Chapter (1996)
-Dawn | SE | | Slaughtersun (Crown of the Triarchy) (1998)
+Naglfar | SE | m | Vittra (1995)
+Unanimated | SE | m | Ancient God of Evil (1995)
+Sacramentum | SE | m | Far Away from the Sun (1996)
+Vinterland | SE | m | Welcome My Last Chapter (1996)
+Dawn | SE | m | Slaughtersun (Crown of the Triarchy) (1998)
 
 ## Black metal païen | 1995-2006 | Le black metal d'Europe de l'Est et des îles : forêts, ancêtres et mythologies païennes.
-Graveland | PL | | Thousand Swords (1995)
+Graveland | PL | m | Thousand Swords (1995)
 Nokturnal Mortum | UA | m | NeChrist (1999)
 @Drudkh
-Primordial | IE | | The Gathering Wilderness (2005)
+Primordial | IE | m | The Gathering Wilderness (2005)
 Negură Bunget | RO | m | Om (2006)
 
 ## Metalcore & mathcore
@@ -174,7 +174,7 @@ Landmvrks | FR | m | Fantasy (2018); Lost in the Waves (2021); The Darkest Place
 ## Chamber pop | 1993-2006 | La pop des orchestres de chambre : cordes, cuivres, clavecin et mélodies soignées.
 @Tindersticks
 The Divine Comedy | GB | m | Casanova (1996)
-The Magnetic Fields | US | | 69 Love Songs (1999)
+The Magnetic Fields | US | fx | 69 Love Songs (1999)
 @Rufus Wainwright
 @Andrew Bird
 Final Fantasy | CA | m | He Poos Clouds (2006)
@@ -195,14 +195,14 @@ Lali Puna | DE | fx | Scary World Theory (2001)
 @Hot Chip
 @The Knife
 @Junior Boys
-Passion Pit | US | | Manners (2009)
+Passion Pit | US | m | Manners (2009)
 @Chvrches
 
 ## Pop psychédélique | 1968-2007 | Mélodies pop, effets de studio et rêveries colorées, des années 60 à leurs héritiers.
-The Millennium | US | | Begin (1968)
-Tomorrow | GB | | Tomorrow (1968)
-The Olivia Tremor Control | US | | Dusk at Cubist Castle (1996)
-The Apples in Stereo | US | | Tone Soul Evolution (1997)
+The Millennium | US | m | Begin (1968)
+Tomorrow | GB | m | Tomorrow (1968)
+The Olivia Tremor Control | US | m | Dusk at Cubist Castle (1996)
+The Apples in Stereo | US | fx | Tone Soul Evolution (1997)
 @Of Montreal
 @MGMT
 
@@ -218,7 +218,7 @@ R. Stevie Moore | US | | Phonography (1976)
 Nite Jewel | US | f | Good Evening (2008)
 Ariel Pink's Haunted Graffiti | US | | Before Today (2010)
 James Ferraro | US | | Far Side Virtual (2011)
-Ford & Lopatin | US | | Channel Pressure (2011)
+Ford & Lopatin | US | m | Channel Pressure (2011)
 
 ## Adult contemporary | 1975-1996 | La pop adulte des radios : ballades, production soignée et grandes voix.
 Barry Manilow | US | | Tryin' to Get the Feeling (1975)
@@ -230,12 +230,12 @@ Michael Bolton | US | | Soul Provider (1989)
 ## Easy listening, lounge & library music | 1956-1994 | Orchestres feutrés, cuivres de velours, bossa de salon et musiques d'illustration pour la télévision.
 Ray Conniff | US | | 's Wonderful! (1956)
 Bert Kaempfert | DE | | Wonderland by Night (1960)
-Herb Alpert & the Tijuana Brass | US | | Whipped Cream & Other Delights (1965)
+Herb Alpert & the Tijuana Brass | US | m | Whipped Cream & Other Delights (1965)
 James Last | DE | | Non Stop Dancing (1965)
 @Burt Bacharach
 Basil Kirchin | GB | | Worlds Within Worlds (1971)
 @Piero Umiliani
-Combustible Edison | US | | I, Swinger (1994)
+Combustible Edison | US | fx | I, Swinger (1994)
 
 ## Comédie musicale & cabaret | 1928-2015 | De Brecht et Weill à Broadway et au West End : les chansons écrites pour la scène.
 Kurt Weill | DE | m | Die Dreigroschenoper (1928)
@@ -254,7 +254,7 @@ Lin-Manuel Miranda | US | | Hamilton (2015, BO)
 ## Folk psychédélique & acid folk | 1967-1972 | Le folk britannique et américain sous influence : instruments du monde, mysticisme et étrangeté.
 @The Incredible String Band
 Pearls Before Swine | US | | One Nation Underground (1967)
-Forest | GB | | Forest (1969)
+Forest | GB | m | Forest (1969)
 @Linda Perhacs
 Trees | GB | fx | The Garden of Jane Delawney (1970)
 Comus | GB | fx | First Utterance (1971)
@@ -271,16 +271,16 @@ Gregory Alan Isakov | US | | The Weatherman (2013)
 ## Chants de marins | 1957-2018 | Shanties et ballades de la mer, chantés en chœur pour tirer les cordages.
 A. L. Lloyd & Ewan MacColl | GB | m | Blow Boys Blow (1957)
 Stan Rogers | CA | | Fogarty's Cove (1976)
-Great Big Sea | CA | | Up (1995)
+Great Big Sea | CA | m | Up (1995)
 Hal Willner | US | | Rogue's Gallery: Pirate Ballads, Sea Songs & Chanteys (2006, compil)
-The Longest Johns | GB | | Between Wind and Water (2018)
+The Longest Johns | GB | m | Between Wind and Water (2018)
 
 ## Musiques autochtones d'Amérique du Nord | 1964-2014 | Chants, flûtes et protestation des Premières Nations : du folk de Buffy Sainte-Marie à l'électro powwow.
 @Buffy Sainte-Marie
 Jim Pepper | US | | Pepper's Pow Wow (1971)
-Redbone | US | | Wovoka (1973)
+Redbone | US | m | Wovoka (1973)
 R. Carlos Nakai | US | | Canyon Trilogy (1989)
-A Tribe Called Red | CA | | Nation II Nation (2013)
+A Tribe Called Red | CA | m | Nation II Nation (2013)
 Tanya Tagaq | CA | f | Animism (2014)
 
 # FAMILY Jazz
@@ -293,7 +293,7 @@ Gunther Schuller | US | | Jazz Abstractions (1961)
 The Modern Jazz Quartet | US | m | Third Stream Music (1960)
 
 ## Dark jazz | 2000-2008 | Jazz au ralenti, contrebasse, saxophone et nappes sombres : la bande-son d'un film noir imaginaire.
-Bohren & der Club of Gore | DE | | Sunset Mission (2000); Black Earth (2002)
+Bohren & der Club of Gore | DE | m | Sunset Mission (2000); Black Earth (2002)
 Dale Cooper Quartet & the Dictaphones | FR | fx | Parole de Navarre (2006)
 The Kilimanjaro Darkjazz Ensemble | NL | fx | The Kilimanjaro Darkjazz Ensemble (2006)
 Bersarin Quartett | DE | | Bersarin Quartett (2008)
@@ -321,7 +321,7 @@ Rudresh Mahanthappa | US | | Kinsmen (2008)
 
 ## Improvisation libre | 1967-1976 | L'improvisation sans thème ni idiome, née à Londres : écoute, textures et liberté totale.
 AMM | GB | | AMMMusic (1967)
-Spontaneous Music Ensemble | GB | | Karyobin (1968)
+Spontaneous Music Ensemble | GB | fx | Karyobin (1968)
 Derek Bailey | GB | | Solo Guitar (1971)
 Evan Parker | GB | | Saxophone Solos (1976)
 

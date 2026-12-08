@@ -38,7 +38,7 @@ Glen Campbell
 The Carter Family | US | fx | Wildwood Flower (1928, single); Can the Circle Be Unbroken (1935, single)
 Dock Boggs | US | | Country Blues: Complete Early Recordings (1997, compil)
 Jean Ritchie | US | f | Singing the Traditional Songs of Her Kentucky Mountain Family (1952)
-The New Lost City Ramblers | US | | The New Lost City Ramblers (1958)
+The New Lost City Ramblers | US | m | The New Lost City Ramblers (1958)
 Roscoe Holcomb | US | | The High Lonesome Sound (1965)
 @Hazel Dickens & Alice Gerrard
 Ola Belle Reed | US | f | Ola Belle Reed (1973)
@@ -55,7 +55,7 @@ Turnpike Troubadours | US | m | Goodbye Normal Street (2012)
 ## Cajun & zydeco | 1965-2017 | La Louisiane francophone : accordéon, violon, frottoir, valses et two-steps.
 The Balfa Brothers | US | m | The Balfa Brothers Play Traditional Cajun Music (1965)
 Clifton Chenier | US | | Bon Ton Roulet! (1967)
-BeauSoleil | US | | Parlez-Nous à Boire (1984)
+BeauSoleil | US | m | Parlez-Nous à Boire (1984)
 Buckwheat Zydeco | US | | On a Night Like This (1987)
 Lost Bayou Ramblers | US | m | Kalenda (2017)
 
@@ -63,14 +63,14 @@ Lost Bayou Ramblers | US | m | Kalenda (2017)
 Sol Invictus | GB | | Trees in Winter (1990)
 Death in June | GB | m | But, What Ends When the Symbols Shatter? (1992)
 Current 93 | GB | | Thunder Perfect Mind (1992)
-Rome | LU | | Flowers from Exile (2009)
+Rome | LU | m | Flowers from Exile (2009)
 
 ## Anti-folk | 2001-2006 | Le folk new-yorkais débraillé et drôle, né en réaction au sérieux des songwriters.
 The Moldy Peaches | US | fx | The Moldy Peaches (2001)
 Adam Green | US | | Friends of Mine (2003)
 Jeffrey Lewis | US | | It's the Ones Who've Cracked That the Light Shines Through (2003)
 Kimya Dawson | US | f | Remember That I Love You (2006)
-Herman Düne | FR | | Giant (2006)
+Herman Düne | FR | m | Giant (2006)
 Regina Spektor | US | f | Soviet Kitsch (2004)
 Daniel Johnston
 
@@ -90,17 +90,17 @@ Yoasobi | JP | fx | The Book (2021)
 
 ## Sophisti-pop | 1982-1989 | La pop britannique en costume : jazz, soul et production léchée, mélancolie élégante.
 @Everything but the Girl
-The Style Council | GB | | Our Favourite Shop (1985)
+The Style Council | GB | fx | Our Favourite Shop (1985)
 @Scritti Politti
 Swing Out Sister | GB | fx | It's Better to Travel (1987)
-Danny Wilson | GB | | Meet Danny Wilson (1987)
+Danny Wilson | GB | m | Meet Danny Wilson (1987)
 Prefab Sprout
 The Blue Nile
 Sade
 
 ## Bubblegum & teen pop | 1968-2000 | La pop calibrée pour les adolescents, des studios de 1968 aux boys bands de l'an 2000.
 The Archies | US | fx | The Archies (1968)
-The 1910 Fruitgum Company | US | | Simon Says (1968)
+The 1910 Fruitgum Company | US | m | Simon Says (1968)
 Bay City Rollers | GB | m | Rollin' (1974)
 New Kids on the Block | US | m | Hangin' Tough (1988)
 Hanson | US | m | Middle of Nowhere (1997)
@@ -113,7 +113,7 @@ Rex Orange County | GB | | Apricot Princess (2017)
 @Clairo
 Cuco | US | | Para mi (2019)
 beabadoobee | GB | f | Fake It Flowers (2020)
-Boy Pablo | NO | | Wachito Rico (2020)
+Boy Pablo | NO | m | Wachito Rico (2020)
 girl in red | NO | f | If I Could Make It Go Quiet (2021)
 Steve Lacy
 Mac DeMarco
@@ -123,7 +123,7 @@ Mac DeMarco
 ## Mento | 1957-2010 | Le folk jamaïcain d'avant le ska : banjo, guitare, rhumba box et paroles grivoises.
 Lord Flea | JM | | Swingin' Calypsos (1957)
 Stanley Beckford | JM | | Stanley Beckford Plays Mento (2002)
-The Jolly Boys | JM | | Great Expectation (2010)
+The Jolly Boys | JM | m | Great Expectation (2010)
 
 ## Dub poetry | 1978-1991 | La poésie dite sur des rythmes reggae : colère, politique et diaspora, entre Kingston et Londres.
 Michael Smith | JM | m | Mi Cyaan Believe It (1982)

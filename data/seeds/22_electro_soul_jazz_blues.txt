@@ -4,7 +4,7 @@
 
 ## Electroclash | 1999-2006 | Synthés 80s, voix froides, ironie et glamour trash : l'electro-pop des clubs new-yorkais, munichois et berlinois.
 Peaches | CA | f | The Teaches of Peaches (2000)
-Fischerspooner | US | | #1 (2001)
+Fischerspooner | US | m | #1 (2001)
 Miss Kittin & The Hacker | FR | fx | First Album (2001)
 Felix da Housecat | US | | Kittenz and Thee Glitz (2001)
 Ladytron | GB | fx | 604 (2001); Light & Magic (2002)
@@ -21,9 +21,9 @@ Crystal Castles
 
 ## House progressive & tech house | 1996-2025 | Montées lentes, nappes et grooves hypnotiques : la house des longs sets, de Sasha à Eric Prydz.
 @BT
-Way Out West | GB | | Way Out West (1997)
+Way Out West | GB | m | Way Out West (1997)
 @Sasha
-Booka Shade | DE | | Movements (2006)
+Booka Shade | DE | m | Movements (2006)
 Lane 8 | US | | Rise (2015)
 Eric Prydz | SE | | Opus (2016)
 
@@ -50,7 +50,7 @@ Ross From Friends | GB | | Family Portrait (2018)
 Gloria Jones | US | f | Tainted Love (1964, single)
 Jimmy Radcliffe | US | | Long After Tonight Is All Over (1964, single)
 The Velvelettes | US | f | Needle in a Haystack (1964, single)
-The Tams | US | | Hey Girl Don't Bother Me (1964, single)
+The Tams | US | m | Hey Girl Don't Bother Me (1964, single)
 Frank Wilson | US | | Do I Love You (Indeed I Do) (1965, single)
 Dobie Gray | US | | Out on the Floor (1966, single)
 R. Dean Taylor | US | m | There's a Ghost in My House (1967, single)
@@ -76,10 +76,10 @@ Simply Red | GB | m | Picture Book (1985); Stars (1991)
 Lisa Stansfield | GB | f | Affection (1989)
 
 ## Go-go | 1979-1995 | Le funk de Washington : percussions incessantes, appels et réponses avec le public, concerts sans pause.
-Chuck Brown & the Soul Searchers | US | | Bustin' Loose (1979)
+Chuck Brown & the Soul Searchers | US | m | Bustin' Loose (1979)
 Trouble Funk | US | m | Drop the Bomb (1982)
 Junkyard Band | US | | The Word (1986, single)
-E.U. | US | | Livin' Large (1989)
+E.U. | US | m | Livin' Large (1989)
 
 ## P-funk | 1976-1985 | La galaxie de George Clinton : funk cosmique, basses élastiques, humour et mythologie extraterrestre.
 @Bootsy's Rubber Band
@@ -97,7 +97,7 @@ Charles Bradley | US | | No Time for Dreaming (2011)
 Lee Fields | US | | Faithful Man (2012)
 Curtis Harding | US | | Soul Power (2014)
 Leon Bridges | US | | Coming Home (2015)
-Durand Jones & the Indications | US | | Durand Jones & the Indications (2016)
+Durand Jones & the Indications | US | m | Durand Jones & the Indications (2016)
 Amy Winehouse
 
 # FAMILY Jazz
@@ -138,8 +138,8 @@ Wadada Leo Smith | US | | Ten Freedom Summers (2012)
 Art Ensemble of Chicago
 
 ## Acid jazz | 1988-2000 | Londres, fin des années 80 : jazz funk, soul et hip-hop pour danser, autour de Gilles Peterson.
-James Taylor Quartet | GB | | Wait a Minute (1988)
-Galliano | GB | | A Joyful Noise Unto the Creator (1992)
+James Taylor Quartet | GB | m | Wait a Minute (1988)
+Galliano | GB | fx | A Joyful Noise Unto the Creator (1992)
 US3 | GB | | Hand on the Torch (1993)
 Incognito | GB | fx | Positivity (1993)
 @Guru
@@ -148,11 +148,11 @@ Jamiroquai
 
 ## Smooth jazz | 1974-1995 | Le jazz instrumental doux et produit des radios FM : saxophone soyeux, groove léger.
 Bob James | US | | One (1974); Touchdown (1978)
-Spyro Gyra | US | | Morning Dance (1979)
+Spyro Gyra | US | m | Morning Dance (1979)
 Grover Washington Jr. | US | | Winelight (1980)
 David Sanborn | US | | Hideaway (1980)
 Kenny G | US | | Duotones (1986)
-Fourplay | US | | Fourplay (1991)
+Fourplay | US | m | Fourplay (1991)
 George Benson | US | | Breezin' (1976)
 
 ## Jazz japonais | 1973-1990 | Le jazz de Tokyo, longtemps confidentiel puis redécouvert : hard bop, piano trio et fusion.
@@ -172,7 +172,7 @@ Michał Urbaniak | PL | | Fusion (1974)
 Urszula Dudziak | PL | f | Urszula (1975)
 @Tomasz Stańko
 Marcin Wasilewski | PL | | January (2008)
-EABS | PL | | Repetitions (Letters to Krzysztof Komeda) (2017)
+EABS | PL | m | Repetitions (Letters to Krzysztof Komeda) (2017)
 
 ## Electro swing | 2008-2015 | Le swing des années 30 sur rythmiques house et hip-hop.
 Caravan Palace | FR | fx | Caravan Palace (2008); Panic (2012)
@@ -194,18 +194,18 @@ Big Mama Thornton
 Blind Willie McTell | US | | Statesboro Blues (1928, single)
 Blind Blake | US | | Diddie Wa Diddie (1929, single)
 @Elizabeth Cotten
-Sonny Terry & Brownie McGhee | US | | Brownie McGhee and Sonny Terry Sing (1958)
+Sonny Terry & Brownie McGhee | US | m | Brownie McGhee and Sonny Terry Sing (1958)
 Rev. Gary Davis | US | m | Harlem Street Singer (1960)
 Etta Baker | US | f | One-Dime Blues (1991)
 
 ## British blues boom | 1962-1970 | Les jeunes Anglais qui découvrent le blues de Chicago et le rejouent plus fort : la pépinière du hard rock.
-Alexis Korner's Blues Incorporated | GB | | R&B from the Marquee (1962)
+Alexis Korner's Blues Incorporated | GB | m | R&B from the Marquee (1962)
 John Mayall & the Bluesbreakers | GB | m | Blues Breakers with Eric Clapton (1966)
 Chicken Shack | GB | fx | 40 Blue Fingers, Freshly Packed and Ready to Serve (1968)
 Ten Years After | GB | m | Undead (1968, live)
 Savoy Brown | GB | m | Blue Matter (1969)
 Free | GB | m | Tons of Sobs (1969); Fire and Water (1970)
-Groundhogs | GB | | Thank Christ for the Bomb (1970)
+Groundhogs | GB | m | Thank Christ for the Bomb (1970)
 
 ## Soul blues & blues contemporain | 1968-2025 | Le blues teinté de soul du Sud, puis la relève : guitaristes et chanteurs d'aujourd'hui.
 Little Milton | US | | Grits Ain't Groceries (1969)

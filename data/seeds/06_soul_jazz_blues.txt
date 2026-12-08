@@ -63,8 +63,8 @@ Marlena Shaw | US | f | Who Is This Bitch, Anyway? (1975)
 @Isaac Hayes
 
 ## Funk | 1967-1980 | Le groove sur le premier temps : basses slappées, guitares rythmiques, cuivres.
-Parliament | US | | Mothership Connection (1975); Chocolate City (1975); Funkentelechy vs. the Placebo Syndrome (1977)
-Funkadelic | US | | Maggot Brain (1971); One Nation Under a Groove (1978); Free Your Mind... and Your Ass Will Follow (1970)
+Parliament | US | fx | Mothership Connection (1975); Chocolate City (1975); Funkentelechy vs. the Placebo Syndrome (1977)
+Funkadelic | US | fx | Maggot Brain (1971); One Nation Under a Groove (1978); Free Your Mind... and Your Ass Will Follow (1970)
 Sly & the Family Stone | US | fx | There's a Riot Goin' On (1971); Stand! (1969); Fresh (1973)
 The Meters | US | m | Rejuvenation (1974); The Meters (1969)
 Kool & the Gang | US | m | Wild and Peaceful (1973); Spirit of the Boogie (1975)
@@ -81,7 +81,7 @@ Bootsy's Rubber Band | US | m | Ahh... The Name Is Bootsy, Baby! (1977); Stretch
 
 ## Minneapolis sound & funk 80s | 1979-1990 | Funk synthétique, boîtes à rythmes et Linn Drum : Prince et son empire.
 Prince | US | | Purple Rain (1984); Sign o' the Times (1987); 1999 (1982)
-The Time | US | | What Time Is It? (1982); Ice Cream Castle (1984)
+The Time | US | m | What Time Is It? (1982); Ice Cream Castle (1984)
 Rick James | US | | Street Songs (1981); Come Get It! (1978)
 Zapp | US | m | Zapp (1980); Zapp II (1982)
 Cameo | US | m | Word Up! (1986); She's Strange (1984)
@@ -95,7 +95,7 @@ Wendy & Lisa | US | f | Wendy and Lisa (1987)
 
 ## New jack swing | 1987-1994 | Swing hip-hop, boîtes à rythmes et R&B : Teddy Riley invente un son.
 Bobby Brown | US | | Don't Be Cruel (1988)
-Guy | US | | Guy (1988); The Future (1990)
+Guy | US | m | Guy (1988); The Future (1990)
 Bell Biv DeVoe | US | m | Poison (1990)
 Keith Sweat | US | | Make It Last Forever (1987)
 Janet Jackson | US | f | Rhythm Nation 1814 (1989); Control (1986); janet. (1993)
@@ -174,7 +174,7 @@ The Boswell Sisters | US | f | It's the Girls (1931, compil)
 Django Reinhardt | BE | m | Djangology (1961, compil); Nuages (1953, compil)
 Stéphane Grappelli | FR | | Live at Carnegie Hall (1983, live)
 Biréli Lagrène | FR | | Routes to Django (1980); Gipsy Project (2001)
-The Rosenberg Trio | NL | | Gipsy Summer (1991)
+The Rosenberg Trio | NL | m | Gipsy Summer (1991)
 Angelo Debarre | FR | | Come Into My Swing (1994)
 Tchavolo Schmitt | FR | | Alors ? Voilà ! (2000)
 Hot Club de France | FR | m | Quintette du Hot Club de France (1936, compil)
@@ -300,7 +300,7 @@ Kokoroko | GB | fx | Could We Be More (2022)
 Alfa Mist | GB | | Antiphon (2017); Structuralism (2019)
 Shabaka | GB | | Perceive Its Beauty, Acknowledge Its Grace (2024)
 Nérija | GB | f | Blume (2019)
-Melt Yourself Down | GB | | Melt Yourself Down (2013)
+Melt Yourself Down | GB | m | Melt Yourself Down (2013)
 
 ## Jazz contemporain américain | 2005-2025 | Le jazz d'aujourd'hui : hip-hop, R&B, composition et virtuosité.
 Esperanza Spalding | US | f | Chamber Music Society (2010); Emily's D+Evolution (2016); Radio Music Society (2012)

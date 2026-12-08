@@ -3,32 +3,32 @@
 # FAMILY Metal
 
 ## Heavy metal épique & speed metal | 1982-1990 | Le heavy metal américain et allemand des années 80 : épopées, falsettos, tempos speed et culte underground.
-Manilla Road | US | | Crystal Logic (1983)
-Cirith Ungol | US | | King of the Dead (1984)
-Omen | US | | Battle Cry (1984)
-Fates Warning | US | | Awaken the Guardian (1986)
-Riot | US | | Thundersteel (1988)
-Exciter | CA | | Heavy Metal Maniac (1983)
-Agent Steel | US | | Skeptics Apocalypse (1985)
+Manilla Road | US | m | Crystal Logic (1983)
+Cirith Ungol | US | m | King of the Dead (1984)
+Omen | US | m | Battle Cry (1984)
+Fates Warning | US | m | Awaken the Guardian (1986)
+Riot | US | m | Thundersteel (1988)
+Exciter | CA | m | Heavy Metal Maniac (1983)
+Agent Steel | US | m | Skeptics Apocalypse (1985)
 Accept | DE | m | Restless and Wild (1982); Balls to the Wall (1983)
 Running Wild | DE | m | Under Jolly Roger (1987); Port Royal (1988)
 @Manowar
 @Mercyful Fate
 
 ## Crossover thrash | 1984-1990 | Le thrash rencontre le hardcore punk : morceaux courts, skate, mosh et humour.
-D.R.I. | US | | Dealing with It! (1985)
-Nuclear Assault | US | | Game Over (1986)
-S.O.D. | US | | Speak English or Die (1985)
-Cryptic Slaughter | US | | Convicted (1986)
+D.R.I. | US | m | Dealing with It! (1985)
+Nuclear Assault | US | m | Game Over (1986)
+S.O.D. | US | m | Speak English or Die (1985)
+Cryptic Slaughter | US | m | Convicted (1986)
 @Municipal Waste
 @Power Trip
 
 ## Groove metal | 1990-2005 | Le thrash ralenti sur des riffs syncopés et un chant aboyé : Texas, Louisiane, Brésil.
-Exhorder | US | | Slaughter in the Vatican (1990)
+Exhorder | US | m | Slaughter in the Vatican (1990)
 Prong | US | m | Cleansing (1994)
 Down | US | m | NOLA (1995)
 Soulfly | BR | m | Soulfly (1998)
-DevilDriver | US | | The Fury of Our Maker's Hand (2005)
+DevilDriver | US | m | The Fury of Our Maker's Hand (2005)
 @Pantera
 @Machine Head
 @Lamb of God
@@ -38,13 +38,13 @@ DevilDriver | US | | The Fury of Our Maker's Hand (2005)
 Suffocation | US | m | Effigy of the Forgotten (1991); Pierced from Within (1995)
 Atheist | US | m | Unquestionable Presence (1991)
 Pestilence | NL | m | Testimony of the Ancients (1991)
-Cryptopsy | CA | | None So Vile (1996)
-Devourment | US | | Molesting the Decapitated (1999)
+Cryptopsy | CA | m | None So Vile (1996)
+Devourment | US | m | Molesting the Decapitated (1999)
 Dying Fetus | US | m | Destroy the Opposition (2000)
-Decapitated | PL | | Nihility (2002); Organic Hallucinosis (2006)
+Decapitated | PL | m | Nihility (2002); Organic Hallucinosis (2006)
 Necrophagist | DE | m | Epitaph (2004)
-Origin | US | | Antithesis (2008)
-Ulcerate | NZ | | Everything Is Fire (2009); Stare into Death and Be Still (2020)
+Origin | US | m | Antithesis (2008)
+Ulcerate | NZ | m | Everything Is Fire (2009); Stare into Death and Be Still (2020)
 @Gorguts
 @Nile
 @Portal
@@ -61,11 +61,11 @@ Lorna Shore | US | m | Pain Remains (2022)
 
 ## War metal & black/death bestial | 1987-2010 | Black et death metal primitifs, chaotiques et saturés, dans le sillage de Blasphemy.
 Sarcófago | BR | m | I.N.R.I. (1987)
-Blasphemy | CA | | Fallen Angel of Doom (1990)
-Beherit | FI | | Drawing Down the Moon (1993)
-Conqueror | CA | | War Cult Supremacy (1999)
-Archgoat | FI | | Whore of Bethlehem (2006)
-Teitanblood | ES | | Seven Chalices (2009)
+Blasphemy | CA | m | Fallen Angel of Doom (1990)
+Beherit | FI | m | Drawing Down the Moon (1993)
+Conqueror | CA | m | War Cult Supremacy (1999)
+Archgoat | FI | m | Whore of Bethlehem (2006)
+Teitanblood | ES | m | Seven Chalices (2009)
 @Behemoth
 
 ## Black metal atmosphérique | 1995-2025 | Nappes de claviers, longues pièces hypnotiques, forêts et paysages : le black metal contemplatif.
@@ -73,27 +73,27 @@ Summoning | AT | m | Minas Morgul (1995)
 Drudkh | UA | m | Autumn Aurora (2004)
 Panopticon | US | m | Roads to the North (2014)
 Saor | GB | m | Aura (2014)
-Paysage d'Hiver | CH | | Im Wald (2020)
+Paysage d'Hiver | CH | m | Im Wald (2020)
 @Burzum
 @Darkspace
 
 ## Black metal dépressif (DSBM) | 2000-2015 | Tempos lents, guitares répétitives, cris désespérés : le versant le plus sombre du black metal.
-Silencer | SE | | Death – Pierce Me (2001)
-Forgotten Tomb | IT | | Springtime Depression (2003)
+Silencer | SE | m | Death – Pierce Me (2001)
+Forgotten Tomb | IT | m | Springtime Depression (2003)
 Xasthur | US | m | Telepathic with the Deceased (2004)
-Shining | SE | | V: Halmstad (2007)
+Shining | SE | m | V: Halmstad (2007)
 Lifelover | SE | | Konkurs (2008)
 
 ## Death-doom & funeral doom | 1990-2015 | Le doom ralenti jusqu'à l'immobilité, growls caverneux et mélancolie funèbre.
-Disembowelment | AU | | Transcendence into the Peripheral (1993)
+Disembowelment | AU | m | Transcendence into the Peripheral (1993)
 Thergothon | FI | m | Stream from the Heavens (1994)
 Skepticism | FI | m | Stormcrowfleet (1995)
 Shape of Despair | FI | fx | Angels of Distress (2001)
 Evoken | US | m | Antithesis of Light (2005)
-Mournful Congregation | AU | | The Monad of Creation (2005)
+Mournful Congregation | AU | m | The Monad of Creation (2005)
 Swallow the Sun | FI | m | Ghosts of Loss (2005)
-Ahab | DE | | The Call of the Wretched Sea (2006)
-Esoteric | GB | | The Maniacal Vale (2008)
+Ahab | DE | m | The Call of the Wretched Sea (2006)
+Esoteric | GB | m | The Maniacal Vale (2008)
 @My Dying Bride
 @Anathema
 @Paradise Lost
@@ -105,10 +105,10 @@ Khanate | US | m | Khanate (2001)
 @Boris
 
 ## Metal avant-garde | 1995-2025 | Le metal hors de ses gonds : cabaret, électronique, jazz, opéra et collages.
-Ved Buens Ende | NO | | Written in Waters (1995)
-Arcturus | NO | | La Masquerade Infernale (1997)
-Dødheimsgard | NO | | 666 International (1999)
-Solefald | NO | | Neonism (1999)
+Ved Buens Ende | NO | m | Written in Waters (1995)
+Arcturus | NO | m | La Masquerade Infernale (1997)
+Dødheimsgard | NO | m | 666 International (1999)
+Solefald | NO | m | Neonism (1999)
 Sleepytime Gorilla Museum | US | fx | Grand Opening and Closing (2001)
 Kayo Dot | US | fx | Choirs of the Eye (2003)
 Diablo Swing Orchestra | SE | fx | The Butcher's Ballroom (2006)
@@ -118,12 +118,12 @@ Unexpect | CA | fx | In a Flesh Aquarium (2006)
 @Ulver
 
 ## Metal oriental & folk metal du monde | 2000-2025 | Gammes orientales, instruments traditionnels et langues locales : du Moyen-Orient à la Mongolie et à Aotearoa.
-Orphaned Land | IL | | Mabool (2004)
+Orphaned Land | IL | m | Mabool (2004)
 Melechesh | IL | m | Emissaries (2006)
 Arkan | FR | fx | Salam (2008)
-Acrassicauda | IQ | | Gilgamesh (2010, EP)
+Acrassicauda | IQ | m | Gilgamesh (2010, EP)
 Tengger Cavalry | CN | m | Ancient Call (2014)
-Myrath | TN | | Legacy (2016)
+Myrath | TN | m | Legacy (2016)
 Alien Weaponry | NZ | m | Tū (2018)
 Bloodywood | IN | m | Rakshak (2022)
 @The Hu
@@ -141,15 +141,15 @@ Hanabie. | JP | f | Reborn Superstar! (2023)
 @PassCode
 
 ## Neue Deutsche Härte | 1995-2010 | Riffs martiaux, synthés industriels et chant grave en allemand, dans le sillage de Rammstein.
-Megaherz | DE | | Kopfschuss (1998)
+Megaherz | DE | m | Kopfschuss (1998)
 Oomph! | DE | m | Wahrheit oder Pflicht (2004)
-Eisbrecher | DE | | Antikörper (2006)
+Eisbrecher | DE | m | Antikörper (2006)
 @Rammstein
 @Die Krupps
 
 ## Death metal mélodique
 Dark Tranquillity | SE | m | The Gallery (1995); Damage Done (2002)
-Soilwork | SE | | Natural Born Chaos (2002)
+Soilwork | SE | m | Natural Born Chaos (2002)
 Insomnium | FI | m | Above the Weeping World (2006)
 
 ## Glam metal
@@ -171,7 +171,7 @@ Battle Beast | FI | fx | Unholy Savior (2015)
 Powerwolf | DE | m | Blessed & Possessed (2015)
 
 ## Viking & folk metal
-Skyclad | GB | | The Wayward Sons of Mother Earth (1991)
+Skyclad | GB | fx | The Wayward Sons of Mother Earth (1991)
 Korpiklaani | FI | m | Spirit of the Forest (2003)
 Ensiferum | FI | m | Iron (2004)
 Finntroll | FI | m | Nattfödd (2004)

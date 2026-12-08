@@ -16,7 +16,7 @@ Jackson do Pandeiro | BR | | Sebastiana (1953, single)
 Zé Ramalho | BR | | Zé Ramalho (1978)
 Elba Ramalho | BR | f | Ave de Prata (1979)
 Chico Science & Nação Zumbi | BR | m | Da Lama ao Caos (1994)
-Mestre Ambrósio | BR | | Mestre Ambrósio (1996)
+Mestre Ambrósio | BR | m | Mestre Ambrósio (1996)
 
 ## Axé & samba-reggae | 1987-1999 | Le carnaval de Salvador de Bahia : blocos afro, tambours géants et pop de trios elétricos.
 Olodum | BR | | Egito Madagascar (1987)
@@ -37,8 +37,8 @@ Gusttavo Lima | BR | | Buteco do Gusttavo Lima (2015)
 Marília Mendonça | BR | f | Realidade (2017)
 
 ## Boogaloo & latin soul | 1966-1968 | Le son des Portoricains de New York : mambo, soul et rhythm & blues, chanté en anglais et en espagnol.
-Joe Cuba Sextet | US | | Wanted Dead or Alive (1966)
-Pete Rodríguez | US | | I Like It Like That (A Mi Me Gusta Asi) (1967)
+Joe Cuba Sextet | US | m | Wanted Dead or Alive (1966)
+Pete Rodríguez | US | m | I Like It Like That (A Mi Me Gusta Asi) (1967)
 Johnny Colón | US | m | Boogaloo Blues (1967)
 Joe Bataan | US | | Gypsy Woman (1967); Riot! (1968)
 Ray Barretto
@@ -80,11 +80,11 @@ Fuerza Regida | US | m | Pa' las baby's y belikeada (2023)
 # FAMILY Afrique
 
 ## Kwaito, gqom & afro house | 1998-2017 | La house de Johannesburg et de Durban : kwaito des townships après l'apartheid, gqom sombre et minimal, afro house.
-TKZee | ZA | | Halloween (1998)
+TKZee | ZA | m | Halloween (1998)
 Mandoza | ZA | | Nkalakatha (2000)
 @Black Coffee
 @Babes Wodumo
-Distruction Boyz | ZA | | Gqom Is the Future (2017)
+Distruction Boyz | ZA | m | Gqom Is the Future (2017)
 
 ## Chimurenga & jit | 1986-1998 | La musique du Zimbabwe : guitares qui imitent la mbira, chants de libération et danse jit.
 Bhundu Boys | ZW | m | Shabini (1986)
@@ -94,12 +94,12 @@ Thomas Mapfumo | ZW | m | Corruption (1989)
 
 ## Zamrock & afro-rock 70s | 1971-1976 | Le rock psychédélique de Zambie et du Nigeria : fuzz, wah-wah et rythmes africains.
 @Osibisa
-Blo | NG | | Chapter One (1973)
-Ofege | NG | | Try and Love (1973)
+Blo | NG | m | Chapter One (1973)
+Ofege | NG | m | Try and Love (1973)
 WITCH | ZM | m | Lazy Bones!! (1975)
 Amanaz | ZM | m | Africa (1975)
-Rikki Ililonga | ZM | | Dark Sunrise (1975)
-Ngozi Family | ZM | | Day of Judgement (1976)
+Rikki Ililonga | ZM | m | Dark Sunrise (1975)
+Ngozi Family | ZM | m | Day of Judgement (1976)
 
 ## Makossa & Afrique centrale
 @Pierre Akendengué
@@ -128,7 +128,7 @@ Tarkan | TR | | Ölürüm Sana (1997); Karma (2001)
 Arik Einstein | IL | | Shablul (1970)
 Kaveret | IL | m | Sippurei Poogy (1973)
 Ofra Haza | IL | f | Yemenite Songs (1984); Shaday (1988)
-The Idan Raichel Project | IL | | The Idan Raichel Project (2002)
+The Idan Raichel Project | IL | fx | The Idan Raichel Project (2002)
 Balkan Beat Box | IL | m | Balkan Beat Box (2005)
 A-WA | IL | f | Habib Galbi (2015)
 
@@ -146,8 +146,8 @@ Sayuri Ishikawa | JP | f | Tsugaru Kaikyō Fuyugeshiki (1977, single)
 Hibari Misora | JP | f | Kawa no Nagare no Yō ni (1989, single)
 
 ## Asie du Sud-Est & Pacifique
-Paradise Bangkok Molam International Band | TH | | 21st Century Molam (2014)
-Khun Narin | TH | | Khun Narin's Electric Phin Band (2014)
+Paradise Bangkok Molam International Band | TH | m | 21st Century Molam (2014)
+Khun Narin | TH | m | Khun Narin's Electric Phin Band (2014)
 
 # FAMILY Classique moderne, expérimental & BO
 
@@ -175,7 +175,7 @@ Les Baxter | US | | Ritual of the Savage (1951)
 Martin Denny | US | | Exotica (1957)
 Arthur Lyman | US | | Taboo (1958)
 Esquivel | MX | | Other Worlds Other Sounds (1958)
-Perrey and Kingsley | US | | The In Sound from Way Out! (1966)
+Perrey and Kingsley | US | m | The In Sound from Way Out! (1966)
 
 ## Musique contemporaine & avant-garde | 1959-1989 | La musique savante de l'après-guerre : hasard, masses sonores, piano mécanique et écoute profonde.
 John Cage | US | | Indeterminacy (1959)
@@ -189,5 +189,5 @@ Benedictine Monks of Santo Domingo de Silos | ES | m | Chant (1994)
 The Tallis Scholars | GB | fx | Allegri: Miserere (1980)
 Gothic Voices | GB | fx | A Feather on the Breath of God (1982)
 Anonymous 4 | US | f | An English Ladymass (1992)
-The Hilliard Ensemble | GB | | Officium (1994)
+The Hilliard Ensemble | GB | m | Officium (1994)
 Sequentia | DE | fx | Canticles of Ecstasy (1994)

@@ -4,7 +4,7 @@
 ## Boom bap East Coast 90s
 Big Pun | US |  | * solo
 Black Moon | US | m | * groupe
-Camp Lo | US |  | * groupe
+Camp Lo | US | m | * groupe
 Capone-N-Noreaga | US | m | * groupe
 Gravediggaz | US | m | * groupe
 Jeru the Damaja | US |  | * solo
@@ -26,8 +26,8 @@ Drakeo the Ruler | US |  | * solo
 Nipsey Hussle | US |  | * solo
 ## Hip-hop alternatif & underground
 Digital Underground | US | m | * groupe
-Freestyle Fellowship | US |  | * groupe
-Handsome Boy Modeling School | US |  | * groupe
+Freestyle Fellowship | US | m | * groupe
+Handsome Boy Modeling School | US | m | * groupe
 @K'naan
 Little Brother | US | m | * groupe
 Lyrics Born | US |  | * solo
@@ -57,8 +57,8 @@ Dimmu Borgir | NO | m | * groupe
 Venom | GB | m | * groupe
 Watain | SE | m | * groupe
 ## Death metal
-Akercocke | GB |  | * groupe
-Rivers Of Nihil | US |  | * groupe
+Akercocke | GB | m | * groupe
+Rivers Of Nihil | US | m | * groupe
 ## Death metal mélodique | 1993-2010 | Le death de Göteborg et de Finlande : riffs harmonisés à la Iron Maiden sur chant growlé.
 Amorphis | FI | m | * groupe
 Children Of Bodom | FI | m | * groupe
@@ -70,8 +70,8 @@ Mötley Crüe | US | m | * groupe
 Steel Panther | US | m | * groupe
 Twisted Sister | US | m | * groupe
 ## Grindcore
-Naked City | US |  | * groupe
-Trap Them | US |  | * groupe
+Naked City | US | m | * groupe
+Trap Them | US | m | * groupe
 ## Heavy metal & NWOBHM
 Danzig | US | m | * groupe
 Diamond Head | GB | m | * groupe
@@ -79,7 +79,7 @@ Ghost | SE | m | * groupe
 Heaven & Hell | GB | m | * groupe
 Ozzy Osbourne | GB |  | * solo
 ## Metal industriel
-3Teeth | US |  | * groupe
+3Teeth | US | m | * groupe
 Life of Agony | US | fx | * groupe
 Strapping Young Lad | CA | m | * groupe
 White Zombie | US | fx | * groupe
@@ -87,8 +87,8 @@ White Zombie | US | fx | * groupe
 Devin Townsend | CA |  | * solo
 Ihsahn | NO |  | * solo
 Queensrÿche | US | m | * groupe
-Sikth | GB |  | * groupe
-Tesseract | GB |  | * groupe
+Sikth | GB | m | * groupe
+Tesseract | GB | m | * groupe
 ## Metal symphonique & gothique
 Babymetal | JP | f | * groupe
 Cradle Of Filth | GB | fx | * groupe
@@ -106,7 +106,7 @@ Of Mice & Men | US | m | * groupe
 Parkway Drive | AU | m | * groupe
 Suicide Silence | US | m | * groupe
 Trivium | US | m | * groupe
-While She Sleeps | GB |  | * groupe
+While She Sleeps | GB | m | * groupe
 ## Nu metal & rap metal
 Body Count | US | m | * groupe
 Disturbed | US | m | * groupe
@@ -126,8 +126,8 @@ Voivod | CA | m | * groupe
 ## Viking & folk metal | 1990-… | Mythologies nordiques, instruments traditionnels et chœurs épiques sur une base black ou death.
 Amon Amarth | SE | m | * groupe
 Enslaved | NO | m | * groupe
-The Hu | MN |  | * groupe
-Turisas | FI |  | * groupe
+The Hu | MN | m | * groupe
+Turisas | FI | fx | * groupe
 
 # FAMILY Pop
 ## Pop 2000-2025
@@ -137,7 +137,7 @@ Lil Nas X | US |  | * solo
 
 # FAMILY Punk
 ## Coldwave & darkwave
-Beastmilk | FI |  | * groupe
+Beastmilk | FI | m | * groupe
 
 # FAMILY Rock
 ## Hard rock
@@ -149,8 +149,8 @@ The Darkness | GB | m | * groupe
 
 # FAMILY Punk
 ## Hardcore punk
-Cancer Bats | CA |  | * groupe
-Gallows | GB |  | * groupe
+Cancer Bats | CA | m | * groupe
+Gallows | GB | m | * groupe
 Kvelertak | NO | m | * groupe
 
 # FAMILY Rock
@@ -159,7 +159,7 @@ Helmet | US | m | * groupe
 
 # FAMILY Punk
 ## Post-hardcore
-Letlive | US |  | * groupe
+Letlive | US | m | * groupe
 ## Punk rock
 Turbonegro | NO | m | * groupe
 

@@ -4,7 +4,7 @@
 ## Musiques lusophones d'Afrique | 1960-2025 | Semba angolais, morna du Cap-Vert, marrabenta mozambicaine, gumbé bissau-guinéen : l'Afrique qui chante en portugais et en créole.
 Cesária Évora | CV | f | Miss Perfumado (1992); Café Atlantico (1999); Voz d'Amor (2003)
 Bonga | AO | | Angola 72 (1972); Angola 74 (1974)
-Ghorwane | MZ | | Majurugenta (1993)
+Ghorwane | MZ | m | Majurugenta (1993)
 Manecas Costa | GW | | Paraíso di Gumbe (2003)
 ## Makossa & Afrique centrale | 1960-2025 | Makossa et bikutsi du Cameroun, chanson gabonaise : le cœur du continent, de Douala à Libreville.
 Manu Dibango | CM | | Soul Makossa (1972); Wakafrika (1994) > Fela Kuti
@@ -50,11 +50,11 @@ Boban Marković Orkestar | RS | m | Boban i Marko (2003)
 Elina Duni | AL | f | Dallëndyshe (2015); Partir (2018)
 Aziza Mustafa Zadeh | AZ | f | Aziza Mustafa Zadeh (1991)
 ## Free jazz
-Ganelin Trio | LT | | Ancora da Capo (1982)
+Ganelin Trio | LT | m | Ancora da Capo (1982)
 
 # FAMILY Classique moderne, expérimental & BO
 ## Néo-classique & modern classical
-2Cellos | HR | | 2Cellos (2011)
+2Cellos | HR | m | 2Cellos (2011)
 
 # FAMILY Rock
 ## Rock expérimental & avant-rock
@@ -62,7 +62,7 @@ The Plastic People of the Universe | CZ | | Egon Bondy's Happy Hearts Club Banne
 ## Rock progressif
 Omega | HU | m | 10000 lépés (1969)
 ## Indie rock contemporain
-Nanook | GL | | Seqinitta Qinngorlugu (2009)
+Nanook | GL | m | Seqinitta Qinngorlugu (2009)
 
 # FAMILY Pop
 ## Singer-songwriters pop & rock (80s-2020s)
@@ -86,7 +86,7 @@ Carlos Mejía Godoy | NI | | Misa Campesina Nicaragüense (1975)
 
 # FAMILY Hip-hop
 ## Rap alternatif contemporain
-DAM | PS | | Dedication (2006)
+DAM | PS | fx | Dedication (2006)
 Rich Brian | ID | | Amen (2018); The Sailor (2019)
 
 # FAMILY Soul, R&B & funk
@@ -106,8 +106,8 @@ Franklin Boukaka | CG | m | L'immortel: The 60's Rumba Revolution in Congo (2023
 ## Afrique de l'Est, australe & océan Indien
 Khadja Nin | BI | f | Sambolera (1996)
 Nawal | KM | f | Kweli (2001)
-The Good Ones | RW | | Kigali Y'Izahabu (2010)
-Malawi Mouse Boys | MW | | He Is #1 (2012)
+The Good Ones | RW | m | Kigali Y'Izahabu (2010)
+Malawi Mouse Boys | MW | m | He Is #1 (2012)
 Kaya | MU | | Seggae nu la mizik (1989)
 Patrick Victor | SC | | Kouler Lokal (1978)
 ## Musiques sud-africaines (mbaqanga, jazz, pop)
@@ -123,12 +123,12 @@ Abu Bakr Salem | YE | m | Mata Ana Ashoufak (1968)
 Rashed Al-Majed | BH | m | Al-Musafir (1990)
 Fahad Al Kubaisi | QA | | Anta Eshq (2017)
 Hussain Al Jassmi | AE | | Boshret Kheir (2014, single)
-Autostrad | JO | | Autostrad (2011); Turathi (2017)
+Autostrad | JO | m | Autostrad (2011); Turathi (2017)
 ## Asie centrale, Caucase & Himalaya
 Ahmad Zahir | AF | | Afghan Music Vol. 1: Dilak am (1973)
 Kheng Sonam Dorji | BT | m | Music from the Mountains of Bhutan (2015)
 Tengir-Too | KG | | Tengir-Too: Mountain Music from Kyrgyzstan (2006)
-Ashkhabad | TM | | City of Love (1993)
+Ashkhabad | TM | m | City of Love (1993)
 Dimash Kudaibergen | KZ | m | iD (2019)
 ## Musique filmi indienne
 Runa Laila | BD | f | Superuna (1982)
@@ -138,7 +138,7 @@ Bounxeung Synanonh | LA | | Bamboo Voices: Folk Music from Laos (1989)
 U Myint Maung | MM | m | Mahagitá: Harp and Vocal Music of Burma (2003)
 Zul F | BN | | Memori Cinta (2011)
 Ego Lemos | TL | | O Hele Le (2009)
-Narasirato | SB | | Warato'o (2012)
+Narasirato | SB | m | Warato'o (2012)
 Fiji | FJ | | Born & Raised (1996)
 Opetaia Foa'i | WS | m | Moana (2016, BO)
 
@@ -152,10 +152,10 @@ Era Istrefi | XK | f | BonBon (2015, single)
 ## Pop 2000-2025
 Anna Vissi | CY | f | Kravgi (2000)
 Ira Losco | MT | f | No Sinner No Saint (2018)
-Prāta Vētra | LV | | Among the Suns (2000); Online (2001)
-Bathiya & Santhush | LK | | Ethnic Lady (2000)
+Prāta Vētra | LV | m | Among the Suns (2000); Online (2001)
+Bathiya & Santhush | LK | m | Ethnic Lady (2000)
 ## Pop 80s
-Elán | SK | | Nie sme zlí (1982); Hodina slovenčiny (1985)
+Elán | SK | m | Nie sme zlí (1982); Hodina slovenčiny (1985)
 ## Mandopop & cantopop
 Stefanie Sun | SG | f | Yan Zi (2000)
 ## Pop latine
@@ -163,9 +163,9 @@ Stefanie Sun | SG | f | Yan Zi (2000)
 
 # FAMILY Metal
 ## Death metal mélodique
-Persefone | AD | | Spiritual Migration (2013); Aathma (2017)
+Persefone | AD | m | Spiritual Migration (2013); Aathma (2017)
 ## Death metal
-Wrust | BW | | Soulless Machine (2007)
+Wrust | BW | m | Soulless Machine (2007)
 
 # FAMILY Électronique
 ## Deep house
@@ -180,16 +180,16 @@ Cappella Musicale Pontificia Sistina | VA | m | Cantate Domino (2015)
 
 # FAMILY Reggae & Caraïbes
 ## Calypso & soca
-Burning Flames | AG | | Dig (1991)
+Burning Flames | AG | m | Dig (1991)
 Lieve Hugo | SR | | King of Kaseko (1974)
 ## Kompa & zouk
-Exile One | DM | | Beaucoup D'Gaz A Bo (1975)
+Exile One | DM | m | Beaucoup D'Gaz A Bo (1975)
 ## Dancehall
 Byron Messia | KN | | Talibans (2023, single)
 
 # FAMILY Amérique latine
 ## Nueva canción & folk latino
-Editus | CR | | Tiempos (1999)
+Editus | CR | m | Tiempos (1999)
 
 # FAMILY Hip-hop
 ## Rap alternatif contemporain
