@@ -100,7 +100,7 @@ Bell Biv DeVoe | US | m | Poison (1990)
 Keith Sweat | US | | Make It Last Forever (1987)
 Janet Jackson | US | f | Rhythm Nation 1814 (1989); Control (1986); janet. (1993)
 Blackstreet | US | m | Another Level (1996)
-Johnny Kemp | US | | Secrets of Flying (1988)
+Johnny Kemp | US | m | Secrets of Flying (1988)
 Karyn White | US | f | Karyn White (1988)
 Jody Watley | US | f | Jody Watley (1987); Larger Than Life (1989)
 Al B. Sure! | US | | In Effect Mode (1988)
@@ -171,13 +171,13 @@ Mary Lou Williams | US | f | Zodiac Suite (1945); Black Christ of the Andes (196
 The Boswell Sisters | US | f | It's the Girls (1931, compil)
 
 ## Jazz manouche | 1934-2025 | Le swing des guitares tsiganes, né au Hot Club de France.
-Django Reinhardt | BE | | Djangology (1961, compil); Nuages (1953, compil)
+Django Reinhardt | BE | m | Djangology (1961, compil); Nuages (1953, compil)
 Stéphane Grappelli | FR | | Live at Carnegie Hall (1983, live)
 Biréli Lagrène | FR | | Routes to Django (1980); Gipsy Project (2001)
 The Rosenberg Trio | NL | | Gipsy Summer (1991)
 Angelo Debarre | FR | | Come Into My Swing (1994)
 Tchavolo Schmitt | FR | | Alors ? Voilà ! (2000)
-Hot Club de France | FR | | Quintette du Hot Club de France (1936, compil)
+Hot Club de France | FR | m | Quintette du Hot Club de France (1936, compil)
 
 ## Jazz vocal | 1935-1975 | Les grandes voix du jazz et du Great American Songbook.
 Billie Holiday | US | f | Lady in Satin (1958); Lady Sings the Blues (1956); Songs for Distingué Lovers (1957)
@@ -248,7 +248,7 @@ Yusef Lateef | US | | Eastern Sounds (1961); The Centaur and the Phoenix (1960)
 Doug Carn | US | | Infant Eyes (1971)
 Jean Carn | US | f | Jean Carn (1977)
 Kamasi Washington | US | | The Epic (2015); Heaven and Earth (2018); Fearless Movement (2024)
-Idris Ackamoor & The Pyramids | US | | Lalibela (1973)
+Idris Ackamoor & The Pyramids | US | fx | Lalibela (1973)
 
 ## Free jazz | 1959-1980 | Abandon des grilles, cris, énergie collective : la révolution free.
 Ornette Coleman | US | | The Shape of Jazz to Come (1959); Free Jazz: A Collective Improvisation (1961); At the Golden Circle Stockholm (1965, live)
@@ -269,7 +269,7 @@ Return to Forever | US | fx | Romantic Warrior (1976); Light as a Feather (1973)
 Jaco Pastorius | US | | Jaco Pastorius (1976)
 The Tony Williams Lifetime | US | m | Emergency! (1969)
 Flora Purim | BR | f | Butterfly Dreams (1973); Stories to Tell (1974)
-Billy Cobham | PA | | Spectrum (1973)
+Billy Cobham | PA | m | Spectrum (1973)
 Roy Ayers | US | | Everybody Loves the Sunshine (1976); Vibrations (1976)
 Azymuth | BR | m | Light as a Feather (1979); Águia não come mosca (1977)
 @Miles Davis : Bitches Brew

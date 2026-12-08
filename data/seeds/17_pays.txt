@@ -12,7 +12,7 @@ Pierre Akendengué | GA | | Nandipo (1974)
 ## Afrique de l'Est, australe & océan Indien | 1960-2025 | Benga, taarab, chimurenga, valiha et groove de la Corne : du Kenya au Zimbabwe, de Djibouti à Madagascar.
 Ayub Ogada | KE | | En Mana Kuoyo (1993)
 Remmy Ongala | TZ | | Songs for the Poor Man (1989)
-Geoffrey Oryema | UG | | Exile (1990)
+Geoffrey Oryema | UG | m | Exile (1990)
 Oliver Mtukudzi | ZW | | Tuku Music (1998)
 Justin Vali | MG | | The Truth (Ny Marina) (1995)
 Groupe RTD | DJ | | The Dancing Devils of Djibouti (2019)
@@ -36,7 +36,7 @@ Ani Choying Drolma | NP | f | Chö (1997)
 Carabao | TH | m | Made in Thailand (1984)
 Eraserheads | PH | m | Ultraelectromagneticpop! (1993); Cutterpillow (1995)
 Sơn Tùng M-TP | VN | | m-tp M-TP (2017)
-George Telek | PG | | Telek (1997)
+George Telek | PG | m | Telek (1997)
 
 # FAMILY Musiques d'Europe
 ## Balkans & Europe de l'Est | 1950-2025 | Fanfares tziganes, polyphonies bulgares, violons roumains : les musiques populaires des Balkans et des Carpates.
@@ -75,7 +75,7 @@ Ricardo Arjona | GT | | Si el Norte Fuera el Sur (1996); Adentro (2005)
 Exuma | BS | | Exuma (1970)
 Kevin Lyttle | VC | | Kevin Lyttle (2004)
 ## Reggae international & rocksteady tardif
-Eddy Grant | GY | | Killer on the Rampage (1982)
+Eddy Grant | GY | m | Killer on the Rampage (1982)
 
 # FAMILY Amérique latine
 ## Nueva canción & folk latino
@@ -102,7 +102,7 @@ Pedro Lima | ST | | Maguidala (1985)
 Mounira Mitchala | TD | f | Chili Houritki (2012)
 Las Hijas del Sol | GQ | f | Kchaba (2000)
 ## Rumba congolaise & soukous
-Franklin Boukaka | CG | | L'immortel: The 60's Rumba Revolution in Congo (2023, compil)
+Franklin Boukaka | CG | m | L'immortel: The 60's Rumba Revolution in Congo (2023, compil)
 ## Afrique de l'Est, australe & océan Indien
 Khadja Nin | BI | f | Sambolera (1996)
 Nawal | KM | f | Kweli (2001)
@@ -119,28 +119,28 @@ Bella Bellow | TG | f | Album Souvenir (1977, compil)
 # FAMILY Moyen-Orient, Maghreb & Asie
 ## Khaleeji & pop arabe | 1960-2025 | Chanson du Golfe (khaleeji), oud et orchestres, puis pop et indie du Levant : de Djeddah à Doha, d'Aden à Amman.
 Mohammed Abdu | SA | | Al Mo'aanat (1995)
-Abu Bakr Salem | YE | | Mata Ana Ashoufak (1968)
-Rashed Al-Majed | BH | | Al-Musafir (1990)
+Abu Bakr Salem | YE | m | Mata Ana Ashoufak (1968)
+Rashed Al-Majed | BH | m | Al-Musafir (1990)
 Fahad Al Kubaisi | QA | | Anta Eshq (2017)
 Hussain Al Jassmi | AE | | Boshret Kheir (2014, single)
 Autostrad | JO | | Autostrad (2011); Turathi (2017)
 ## Asie centrale, Caucase & Himalaya
 Ahmad Zahir | AF | | Afghan Music Vol. 1: Dilak am (1973)
-Kheng Sonam Dorji | BT | | Music from the Mountains of Bhutan (2015)
+Kheng Sonam Dorji | BT | m | Music from the Mountains of Bhutan (2015)
 Tengir-Too | KG | | Tengir-Too: Mountain Music from Kyrgyzstan (2006)
 Ashkhabad | TM | | City of Love (1993)
-Dimash Kudaibergen | KZ | | iD (2019)
+Dimash Kudaibergen | KZ | m | iD (2019)
 ## Musique filmi indienne
 Runa Laila | BD | f | Superuna (1982)
 ## Asie du Sud-Est & Pacifique
 Sinn Sisamouth | KH | | Groove Club Vol. 4: Sinn Sisamouth Vol. 1 (2020, compil)
 Bounxeung Synanonh | LA | | Bamboo Voices: Folk Music from Laos (1989)
-U Myint Maung | MM | | Mahagitá: Harp and Vocal Music of Burma (2003)
+U Myint Maung | MM | m | Mahagitá: Harp and Vocal Music of Burma (2003)
 Zul F | BN | | Memori Cinta (2011)
 Ego Lemos | TL | | O Hele Le (2009)
 Narasirato | SB | | Warato'o (2012)
 Fiji | FJ | | Born & Raised (1996)
-Opetaia Foa'i | WS | | Moana (2016, BO)
+Opetaia Foa'i | WS | m | Moana (2016, BO)
 
 # FAMILY Musiques d'Europe
 ## Balkans & Europe de l'Est
@@ -169,14 +169,14 @@ Wrust | BW | | Soulless Machine (2007)
 
 # FAMILY Électronique
 ## Deep house
-Boddhi Satva | CF | | Invocation (2012)
+Boddhi Satva | CF | m | Invocation (2012)
 
 # FAMILY Classique moderne, expérimental & BO
 ## Néo-classique & modern classical
 Francesco Tristano | LU | | Not for Piano (2007)
 Berta Rojas | PY | f | Legado (2022)
 ## Musique sacrée & polyphonie | 1500-2025 | Polyphonie de la Renaissance et chœurs liturgiques, de Palestrina à aujourd'hui.
-Cappella Musicale Pontificia Sistina | VA | | Cantate Domino (2015)
+Cappella Musicale Pontificia Sistina | VA | m | Cantate Domino (2015)
 
 # FAMILY Reggae & Caraïbes
 ## Calypso & soca
@@ -193,4 +193,4 @@ Editus | CR | | Tiempos (1999)
 
 # FAMILY Hip-hop
 ## Rap alternatif contemporain
-K'naan | SO | | The Dusty Foot Philosopher (2005); Troubadour (2009)
+K'naan | SO | m | The Dusty Foot Philosopher (2005); Troubadour (2009)

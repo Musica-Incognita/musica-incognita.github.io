@@ -147,7 +147,7 @@ Phoenix | FR | m | Wolfgang Amadeus Phoenix (2009); United (2000)
 
 ## Chicago house | 1984-1992 | Les origines de la house : boîtes à rythmes Roland, clubs gays noirs de Chicago.
 Frankie Knuckles | US | | Beyond the Mix (1991)
-Marshall Jefferson | US | | Move Your Body: The Marshall Jefferson Collection (2000, compil)
+Marshall Jefferson | US | m | Move Your Body: The Marshall Jefferson Collection (2000, compil)
 Fingers Inc. | US | | Another Side (1988)
 Mr. Fingers | US | | Ammnesia (1989); Introduction (1992)
 Phuture | US | | Acid Tracks (1987, single)
@@ -271,7 +271,7 @@ Juno Reactor | GB | | Bible of Dreams (1997); Transmissions (1993)
 Shpongle | GB | m | Are You Shpongled? (1998); Tales of the Inexpressible (2001)
 Man With No Name | GB | | Moment of Truth (1996)
 X-Dream | DE | | The Frog (1996)
-Ace Ventura | IL | | Re:Search (2015)
+Ace Ventura | IL | m | Re:Search (2015)
 
 ## Gabber & hardcore | 1992-2010 | Kicks saturés à 180 BPM : la techno extrême de Rotterdam.
 Paul Elstak | NL | | Life Is Like a Dance (1995)
@@ -290,7 +290,7 @@ Altern-8 | GB | | Full On... Mask Hysteria (1992)
 SL2 | GB | | On a Ragga Tip (1992, single)
 Acen | GB | | 75 Minutes (1997)
 Rufige Kru | GB | | Darkrider (1993, EP) > Goldie
-The Hyper-On Experience | GB | | Lords of the Null-Lines (1993, single)
+The Hyper-On Experience | GB | m | Lords of the Null-Lines (1993, single)
 Orbital | GB | m | Orbital 2 (1993); In Sides (1996); Orbital (1991)
 4hero | GB | | In Rough Territory (1991); Parallel Universe (1994); Two Pages (1998)
 
@@ -316,7 +316,7 @@ Röyksopp | NO | m | Melody A.M. (2001); The Understanding (2005)
 @Orbital
 
 ## IDM | 1992-2005 | Intelligent Dance Music : la techno écoutée au casque, structures cérébrales et mélodies abstraites.
-Aphex Twin | GB | | Selected Ambient Works 85–92 (1992); Richard D. James Album (1996); Selected Ambient Works Volume II (1994)
+Aphex Twin | GB | m | Selected Ambient Works 85–92 (1992); Richard D. James Album (1996); Selected Ambient Works Volume II (1994)
 Autechre | GB | m | Tri Repetae (1995); Incunabula (1993); Amber (1994)
 Boards of Canada | GB | m | Music Has the Right to Children (1998); Geogaddi (2002); Tomorrow's Harvest (2013)
 Squarepusher | GB | | Hard Normal Daddy (1997); Feed Me Weird Things (1996); Ultravisitor (2004)
@@ -334,7 +334,7 @@ Bong-Ra | NL | | Monolith (2009)
 Shitmat | GB | | Full English Breakdown (2004)
 Enduser | US | | From Here to Here (2004)
 DJ Scud | GB | | Ambush! (2000)
-Rotator | DE | | Hey You! (2005)
+Rotator | DE | m | Hey You! (2005)
 
 ## Ambient | 1975-2010 | Musique d'ameublement et de paysages : à écouter attentivement ou à oublier.
 Brian Eno | GB | | Ambient 1: Music for Airports (1978); Apollo: Atmospheres and Soundtracks (1983); Another Green World (1975)

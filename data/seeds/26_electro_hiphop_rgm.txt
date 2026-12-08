@@ -12,7 +12,7 @@ Kammarheit | SE | | The Starwheel (2005)
 
 ## Chiptune & bitpop | 2004-2014 | Les puces sonores des consoles et des Game Boy détournées en instruments : mélodies 8 bits, pop et punk.
 YMCK | JP | fx | Family Music (2004)
-Bit Shifter | US | | Information Chase (2006)
+Bit Shifter | US | m | Information Chase (2006)
 Anamanaguchi | US | | Dawn Metropolis (2009); Endless Fantasy (2013)
 Disasterpeace | US | | Fez (2012, BO)
 Chipzel | GB | f | Spectra (2013)

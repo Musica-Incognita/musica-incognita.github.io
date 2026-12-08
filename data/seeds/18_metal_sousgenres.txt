@@ -27,7 +27,7 @@ Cryptic Slaughter | US | | Convicted (1986)
 Exhorder | US | | Slaughter in the Vatican (1990)
 Prong | US | m | Cleansing (1994)
 Down | US | m | NOLA (1995)
-Soulfly | BR | | Soulfly (1998)
+Soulfly | BR | m | Soulfly (1998)
 DevilDriver | US | | The Fury of Our Maker's Hand (2005)
 @Pantera
 @Machine Head
@@ -72,7 +72,7 @@ Teitanblood | ES | | Seven Chalices (2009)
 Summoning | AT | m | Minas Morgul (1995)
 Drudkh | UA | m | Autumn Aurora (2004)
 Panopticon | US | m | Roads to the North (2014)
-Saor | GB | | Aura (2014)
+Saor | GB | m | Aura (2014)
 Paysage d'Hiver | CH | | Im Wald (2020)
 @Burzum
 @Darkspace
@@ -119,7 +119,7 @@ Unexpect | CA | fx | In a Flesh Aquarium (2006)
 
 ## Metal oriental & folk metal du monde | 2000-2025 | Gammes orientales, instruments traditionnels et langues locales : du Moyen-Orient à la Mongolie et à Aotearoa.
 Orphaned Land | IL | | Mabool (2004)
-Melechesh | IL | | Emissaries (2006)
+Melechesh | IL | m | Emissaries (2006)
 Arkan | FR | fx | Salam (2008)
 Acrassicauda | IQ | | Gilgamesh (2010, EP)
 Tengger Cavalry | CN | m | Ancient Call (2014)

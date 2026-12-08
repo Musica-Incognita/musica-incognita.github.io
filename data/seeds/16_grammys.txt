@@ -10,8 +10,8 @@ Natalie Cole | US | f | Inseparable (1975); Unforgettable... with Love (1991); T
 Michael Bublé | CA | | Michael Bublé (2003); It's Time (2005); Crazy Love (2009)
 Laufey | IS | f | Everything I Know About Love (2022); Bewitched (2023); A Matter of Time (2025)
 ## Pop latine
-José Feliciano | PR | | Feliciano! (1968); Me Enamoré (1982)
-Jon Secada | CU | | Jon Secada (1992); Amor (1995)
+José Feliciano | PR | m | Feliciano! (1968); Me Enamoré (1982)
+Jon Secada | CU | m | Jon Secada (1992); Amor (1995)
 Juan Luis Guerra | DO | | Ojalá Que Llueva Café (1989); Bachata Rosa (1990); La Llave de Mi Corazón (2007)
 ## New age & musiques celtiques
 Paul Winter | US | | Icarus (1972); Common Ground (1978); Celtic Solstice (1999)
@@ -24,7 +24,7 @@ Justin Bieber | CA | | Purpose (2015); Justice (2021); Swag (2025)
 Lizzo | US | f | Cuz I Love You (2019); Special (2022)
 Kelly Clarkson | US | f | Breakaway (2004); Stronger (2011)
 ## Singer-songwriters pop & rock (80s-2020s)
-Sting | GB | | The Dream of the Blue Turtles (1985); ...Nothing Like the Sun (1987); Ten Summoner's Tales (1993) > The Police
+Sting | GB | m | The Dream of the Blue Turtles (1985); ...Nothing Like the Sun (1987); Ten Summoner's Tales (1993) > The Police
 Steve Winwood | GB | | Arc of a Diver (1980); Back in the High Life (1986); Roll with It (1988)
 
 # FAMILY Rock
@@ -133,8 +133,8 @@ Spanish Harlem Orchestra | US | | Viva La Tradición (2010); Anniversary (2018)
 Cachao | CU | | Master Sessions Vol. 1 (1994); Ahora Sí! (2004); The Last Mambo (2011)
 Chucho Valdés | CU | | Live at the Village Vanguard (2000, live); Chucho's Steps (2010) > Irakere
 Bebo Valdés | CU | | El Arte del Sabor (2001); Bebo de Cuba (2005)
-Arturo Sandoval | CU | | Danzón (1994); Hot House (1998) > Irakere
-Paquito D'Rivera | CU | | Portraits of Cuba (1996); Song for Maura (2013) > Irakere
+Arturo Sandoval | CU | m | Danzón (1994); Hot House (1998) > Irakere
+Paquito D'Rivera | CU | m | Portraits of Cuba (1996); Song for Maura (2013) > Irakere
 Arturo O'Farrill | US | | Song for Chico (2008); The Offense of the Drum (2014); Four Questions (2020)
 ## Bossa nova
 Eliane Elias | BR | f | Made in Brazil (2015); Mirror Mirror (2021)

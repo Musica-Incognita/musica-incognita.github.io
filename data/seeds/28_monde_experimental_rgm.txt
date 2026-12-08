@@ -3,7 +3,7 @@
 # FAMILY Moyen-Orient, Maghreb & Asie
 
 ## Gnawa | 1993-2020 | La musique rituelle des descendants d'esclaves d'Afrique de l'Ouest au Maroc : guembri, crotales qrāqeb et transe.
-Hassan Hakmoun | MA | | Trance (1993)
+Hassan Hakmoun | MA | m | Trance (1993)
 Mahmoud Guinia | MA | | The Trance of Seven Colors (1994)
 Gnawa Diffusion | DZ | | Bab El Oued Kingston (1997)
 Bab L'Bluz | MA | fx | Nayda! (2020)
@@ -41,7 +41,7 @@ Jaime Roos | UY | | Brindis por Pierrot (1985)
 # FAMILY Musiques d'Europe
 
 ## Schlager | 1956-1982 | La chanson populaire allemande : mélodies sentimentales, refrains de fête et rêves d'ailleurs.
-Freddy Quinn | AT | | Heimweh (1956, single)
+Freddy Quinn | AT | m | Heimweh (1956, single)
 Udo Jürgens | AT | | Merci, Chérie (1966, single)
 Dschinghis Khan | DE | fx | Dschinghis Khan (1979)
 Nicole | DE | f | Ein bißchen Frieden (1982, single)
@@ -51,7 +51,7 @@ Nicole | DE | f | Ein bißchen Frieden (1982, single)
 
 ## Field recordings & paysages sonores | 1970-2010 | Le son du monde enregistré et composé : forêts, villes, rivières et vie sous l'eau.
 Luc Ferrari | FR | | Presque rien n° 1 (1970)
-World Soundscape Project | CA | | The Vancouver Soundscape (1973)
+World Soundscape Project | CA | fx | The Vancouver Soundscape (1973)
 Annea Lockwood | NZ | f | A Sound Map of the Hudson River (1989)
 Hildegard Westerkamp | CA | f | Transformations (1996)
 Francisco López | ES | | La Selva (1998)

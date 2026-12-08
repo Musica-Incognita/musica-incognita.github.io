@@ -177,7 +177,7 @@ The Divine Comedy | GB | m | Casanova (1996)
 The Magnetic Fields | US | | 69 Love Songs (1999)
 @Rufus Wainwright
 @Andrew Bird
-Final Fantasy | CA | | He Poos Clouds (2006)
+Final Fantasy | CA | m | He Poos Clouds (2006)
 @Beirut
 
 ## Twee pop & C86 | 1986-1995 | Guitares claires, voix fragiles et naïveté assumée : l'indie pop des fanzines et des labels Sarah et K.
@@ -238,8 +238,8 @@ Basil Kirchin | GB | | Worlds Within Worlds (1971)
 Combustible Edison | US | | I, Swinger (1994)
 
 ## Comédie musicale & cabaret | 1928-2015 | De Brecht et Weill à Broadway et au West End : les chansons écrites pour la scène.
-Kurt Weill | DE | | Die Dreigroschenoper (1928)
-Richard Rodgers & Oscar Hammerstein II | US | | Oklahoma! (1943, BO); The Sound of Music (1959, BO)
+Kurt Weill | DE | m | Die Dreigroschenoper (1928)
+Richard Rodgers & Oscar Hammerstein II | US | m | Oklahoma! (1943, BO); The Sound of Music (1959, BO)
 Leonard Bernstein | US | | West Side Story (1957, BO)
 Stephen Sondheim | US | | Company (1970, BO); Sweeney Todd (1979, BO)
 Andrew Lloyd Webber | GB | | Jesus Christ Superstar (1970); The Phantom of the Opera (1986, BO)
@@ -269,7 +269,7 @@ Gregory Alan Isakov | US | | The Weatherman (2013)
 @Joanna Newsom
 
 ## Chants de marins | 1957-2018 | Shanties et ballades de la mer, chantés en chœur pour tirer les cordages.
-A. L. Lloyd & Ewan MacColl | GB | | Blow Boys Blow (1957)
+A. L. Lloyd & Ewan MacColl | GB | m | Blow Boys Blow (1957)
 Stan Rogers | CA | | Fogarty's Cove (1976)
 Great Big Sea | CA | | Up (1995)
 Hal Willner | US | | Rogue's Gallery: Pirate Ballads, Sea Songs & Chanteys (2006, compil)
@@ -313,7 +313,7 @@ Eubie Blake | US | | The 86 Years of Eubie Blake (1969)
 Joshua Rifkin | US | | Scott Joplin: Piano Rags (1970)
 
 ## Indo jazz & jazz du monde | 1967-2008 | Le jazz qui dialogue avec les ragas indiens, le oud arabe et les musiques d'ailleurs.
-Joe Harriott & John Mayer | GB | | Indo-Jazz Fusions (1967)
+Joe Harriott & John Mayer | GB | m | Indo-Jazz Fusions (1967)
 @Don Cherry
 Shakti | GB | m | Shakti with John McLaughlin (1976)
 Rabih Abou-Khalil | LB | | Blue Camel (1992)

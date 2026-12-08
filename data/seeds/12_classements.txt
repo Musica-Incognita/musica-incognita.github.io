@@ -328,7 +328,7 @@ Nick Cave & the Bad Seeds | AU | fx | * groupe
 # FAMILY Rock
 ## Rock psychédélique
 Shin Joong Hyun & Yup Juns | KR |  | * groupe
-Skip Spence | US |  | * solo
+Skip Spence | US | m | * solo
 The United States of America | US | fx | * groupe
 ## Shoegaze
 The Boo Radleys | GB |  | * groupe

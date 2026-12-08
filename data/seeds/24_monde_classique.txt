@@ -4,7 +4,7 @@
 
 ## Bachata & merengue | 1989-2011 | Les musiques de la République dominicaine : guitare requinto et romances de la bachata, accordéon et tambora du merengue.
 @Juan Luis Guerra
-Elvis Crespo | US | | Suavemente (1998)
+Elvis Crespo | US | m | Suavemente (1998)
 Aventura | US | m | We Broke the Rules (2002); God's Project (2005)
 Prince Royce | US | | Prince Royce (2010)
 Romeo Santos | US | | Formula, Vol. 1 (2011)
@@ -39,19 +39,19 @@ Marília Mendonça | BR | f | Realidade (2017)
 ## Boogaloo & latin soul | 1966-1968 | Le son des Portoricains de New York : mambo, soul et rhythm & blues, chanté en anglais et en espagnol.
 Joe Cuba Sextet | US | | Wanted Dead or Alive (1966)
 Pete Rodríguez | US | | I Like It Like That (A Mi Me Gusta Asi) (1967)
-Johnny Colón | US | | Boogaloo Blues (1967)
+Johnny Colón | US | m | Boogaloo Blues (1967)
 Joe Bataan | US | | Gypsy Woman (1967); Riot! (1968)
 Ray Barretto
 
 ## Boléro | 1948-2003 | La chanson d'amour latino-américaine : trios de guitares, voix de velours, de Mexico à La Havane.
-Trío Los Panchos | MX | | Sin ti (1948, single)
+Trío Los Panchos | MX | m | Sin ti (1948, single)
 Eydie Gormé | US | f | Amor (1964)
 @Luis Miguel
 @Omara Portuondo
 Diego el Cigala | ES | | Lágrimas negras (2003)
 
 ## Musiques andines & afro-péruviennes | 1964-2000 | Flûtes, charango et zampoña des Andes, cajón et festejo de la côte noire du Pérou.
-Nicomedes Santa Cruz | PE | | Cumanana (1964)
+Nicomedes Santa Cruz | PE | m | Cumanana (1964)
 @Los Kjarkas
 Los Jaivas | CL | m | Alturas de Machu Picchu (1981)
 @Susana Baca
@@ -75,7 +75,7 @@ Los Tigres del Norte | MX | m | Jefe de jefes (1997)
 Christian Nodal | MX | | Me dejé llevar (2017)
 Natanael Cano | MX | | Corridos tumbados (2019)
 Peso Pluma | MX | | Génesis (2023)
-Fuerza Regida | US | | Pa' las baby's y belikeada (2023)
+Fuerza Regida | US | m | Pa' las baby's y belikeada (2023)
 
 # FAMILY Afrique
 
@@ -89,7 +89,7 @@ Distruction Boyz | ZA | | Gqom Is the Future (2017)
 ## Chimurenga & jit | 1986-1998 | La musique du Zimbabwe : guitares qui imitent la mbira, chants de libération et danse jit.
 Bhundu Boys | ZW | m | Shabini (1986)
 Stella Chiweshe | ZW | f | Ambuya? (1987)
-Thomas Mapfumo | ZW | | Corruption (1989)
+Thomas Mapfumo | ZW | m | Corruption (1989)
 @Oliver Mtukudzi
 
 ## Zamrock & afro-rock 70s | 1971-1976 | Le rock psychédélique de Zambie et du Nigeria : fuzz, wah-wah et rythmes africains.
@@ -106,11 +106,11 @@ Ngozi Family | ZM | | Day of Judgement (1976)
 Sam Fan Thomas | CM | | African Typic Collection (1984)
 Sally Nyolo | CM | f | Tribu (1996)
 Richard Bona | CM | | Scenes from My Life (1999)
-Blick Bassy | CM | | Akö (2015)
+Blick Bassy | CM | m | Akö (2015)
 
 ## Musiques lusophones d'Afrique
 @Bonga
-Waldemar Bastos | AO | | Pretaluz (1997)
+Waldemar Bastos | AO | m | Pretaluz (1997)
 Lura | CV | f | Di korpu ku alma (2004)
 Mayra Andrade | CV | f | Navega (2006)
 
@@ -129,7 +129,7 @@ Arik Einstein | IL | | Shablul (1970)
 Kaveret | IL | m | Sippurei Poogy (1973)
 Ofra Haza | IL | f | Yemenite Songs (1984); Shaday (1988)
 The Idan Raichel Project | IL | | The Idan Raichel Project (2002)
-Balkan Beat Box | IL | | Balkan Beat Box (2005)
+Balkan Beat Box | IL | m | Balkan Beat Box (2005)
 A-WA | IL | f | Habib Galbi (2015)
 
 ## Bhangra & Asian underground | 1994-1999 | La diaspora sud-asiatique de Grande-Bretagne : bhangra du Pendjab, tablas et drum & bass, dub et rock.
@@ -161,7 +161,7 @@ Fennesz
 ## Musique de jeu vidéo | 1995-2018 | Des mélodies 16 bits devenues classiques aux bandes originales orchestrales et électroniques des jeux indépendants.
 Yasunori Mitsuda | JP | | Chrono Trigger Original Sound Version (1995, BO)
 Nobuo Uematsu | JP | | Final Fantasy VII Original Soundtrack (1997, BO)
-Koji Kondo | JP | | The Legend of Zelda: Ocarina of Time Original Soundtrack (1998, BO)
+Koji Kondo | JP | m | The Legend of Zelda: Ocarina of Time Original Soundtrack (1998, BO)
 Yoko Shimomura | JP | f | Kingdom Hearts Original Soundtrack (2002, BO)
 C418 | DE | | Minecraft – Volume Alpha (2011, BO)
 Darren Korb | US | | Bastion Original Soundtrack (2011, BO)
@@ -179,13 +179,13 @@ Perrey and Kingsley | US | | The In Sound from Way Out! (1966)
 
 ## Musique contemporaine & avant-garde | 1959-1989 | La musique savante de l'après-guerre : hasard, masses sonores, piano mécanique et écoute profonde.
 John Cage | US | | Indeterminacy (1959)
-Iannis Xenakis | GR | | Persepolis (1972)
-Conlon Nancarrow | MX | | Studies for Player Piano (1977)
+Iannis Xenakis | GR | m | Persepolis (1972)
+Conlon Nancarrow | MX | m | Studies for Player Piano (1977)
 @Meredith Monk
 @Pauline Oliveros
 
 ## Musique sacrée & polyphonie
-Benedictine Monks of Santo Domingo de Silos | ES | | Chant (1994)
+Benedictine Monks of Santo Domingo de Silos | ES | m | Chant (1994)
 The Tallis Scholars | GB | fx | Allegri: Miserere (1980)
 Gothic Voices | GB | fx | A Feather on the Breath of God (1982)
 Anonymous 4 | US | f | An English Ladymass (1992)

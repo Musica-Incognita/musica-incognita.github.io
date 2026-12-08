@@ -53,7 +53,7 @@ The Velvelettes | US | f | Needle in a Haystack (1964, single)
 The Tams | US | | Hey Girl Don't Bother Me (1964, single)
 Frank Wilson | US | | Do I Love You (Indeed I Do) (1965, single)
 Dobie Gray | US | | Out on the Floor (1966, single)
-R. Dean Taylor | US | | There's a Ghost in My House (1967, single)
+R. Dean Taylor | US | m | There's a Ghost in My House (1967, single)
 Edwin Starr | US | | Soul Master (1968)
 
 ## Chicago soul | 1961-1975 | La soul de Chicago : harmonies vocales délicates, cuivres soyeux et messages d'espoir, autour de Curtis Mayfield.
@@ -115,7 +115,7 @@ Count Basie
 Mongo Santamaría | CU | | Watermelon Man! (1963)
 Cal Tjader | US | | Soul Sauce (1965)
 @Irakere
-Michel Camilo | DO | | Michel Camilo (1988)
+Michel Camilo | DO | m | Michel Camilo (1988)
 Danilo Pérez | PA | | Motherland (2000)
 
 ## Jazz brésilien | 1962-1979 | Samba jazz, fusion et improvisation : le jazz du Brésil, de Moacir Santos à Hermeto Pascoal.
@@ -156,9 +156,9 @@ Fourplay | US | | Fourplay (1991)
 George Benson | US | | Breezin' (1976)
 
 ## Jazz japonais | 1973-1990 | Le jazz de Tokyo, longtemps confidentiel puis redécouvert : hard bop, piano trio et fusion.
-Isao Suzuki | JP | | Blow Up (1973)
+Isao Suzuki | JP | m | Blow Up (1973)
 Yosuke Yamashita | JP | | Clay (1974)
-Hiroshi Suzuki | JP | | Cat (1975)
+Hiroshi Suzuki | JP | m | Cat (1975)
 Ryo Fukui | JP | | Scenery (1976)
 Sadao Watanabe | JP | | California Shower (1978)
 Terumasa Hino | JP | | City Connection (1979)
@@ -195,7 +195,7 @@ Blind Willie McTell | US | | Statesboro Blues (1928, single)
 Blind Blake | US | | Diddie Wa Diddie (1929, single)
 @Elizabeth Cotten
 Sonny Terry & Brownie McGhee | US | | Brownie McGhee and Sonny Terry Sing (1958)
-Rev. Gary Davis | US | | Harlem Street Singer (1960)
+Rev. Gary Davis | US | m | Harlem Street Singer (1960)
 Etta Baker | US | f | One-Dime Blues (1991)
 
 ## British blues boom | 1962-1970 | Les jeunes Anglais qui découvrent le blues de Chicago et le rejouent plus fort : la pépinière du hard rock.
@@ -221,7 +221,7 @@ Christone "Kingfish" Ingram | US | | Kingfish (2019)
 Meade Lux Lewis | US | | Honky Tonk Train Blues (1927, single)
 Pinetop Smith | US | | Pinetop's Boogie Woogie (1928, single)
 Albert Ammons | US | | Boogie Woogie Stomp (1936, single)
-Champion Jack Dupree | US | | Blues from the Gutter (1958)
+Champion Jack Dupree | US | m | Blues from the Gutter (1958)
 Memphis Slim | US | | At the Gate of Horn (1959)
 Otis Spann | US | | Otis Spann Is the Blues (1961)
 
