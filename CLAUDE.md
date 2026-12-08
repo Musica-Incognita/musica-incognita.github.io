@@ -26,7 +26,7 @@ Mettre ces documents à jour avec le code.
 - La base intégrée est compacte (`compact()` dans `build.py` : artistes désignés par leur numéro, champs inutilisés
   par la page retirés) ; `unpack()` en tête de `src/app.js` rétablit la structure de `data/db.json`,
   qui reste complet. Un nouveau champ utile à la page doit être gardé par `compact()`.
-- `scripts/build.py` : lit `data/seeds/*.txt`, les caches MusicBrainz/ListenBrainz et `data/cache/charts.json`,
+- `scripts/build.py` : lit `data/seeds/*.txt`, les caches MusicBrainz et `data/cache/charts.json`,
   rattache les albums classés aux fiches, calcule le classement agrégé, limite les albums (`MAX_ALBUMS`), écrit
   `data/db.json` (hors git), les rapports `data/reports/` et le site. Rapide (environ 1 s), sans réseau.
 - `scripts/canon.py` : télécharge et analyse les classements (cache dans `data/cache/raw/canon/`, hors git), écrit
@@ -34,7 +34,7 @@ Mettre ces documents à jour avec le code.
   l'entrée dans `lists` de `main()`, puis l'identifiant dans `CHART_LISTS` (et `CHART_WEIGHT` si liste de genre ;
   la liste des meilleures ventes compte comme un classement normal, par choix de l'utilisateur) de `build.py`.
 - `scripts/enrich.py` : MusicBrainz (lent : limite de débit, beaucoup de 503 ; `MB_GAP`, `MB_SCOPE`). Étapes :
-  `mb mbrg export` (+ `lbtop lbpop lbsim` si `LISTENBRAINZ_TOKEN`). Le lancer en tâche de fond ; il est incrémental.
+  `mb mbrg export mbdisc`. ListenBrainz n'est pas utilisé (jeton requis, choix de l'utilisateur) : ne pas le proposer. Le lancer en tâche de fond ; il est incrémental.
   `mbdisc` compte les albums studio de chaque artiste (`data/cache/raw/mb_disc.json`, lancé sur tous les artistes
   avec l'accord de l'utilisateur ; arrêté à environ 3 750 artistes sur 4 300, relance incrémentale possible) : `build.py` affiche 1 album si la discographie en compte 3 ou moins, 2 de 4 à 6,
   3 au-delà ou si elle est inconnue ; avec 2 albums classés ou plus, les albums classés passent (jusqu'à `MAX_ALBUMS`).

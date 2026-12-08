@@ -36,7 +36,7 @@ python3 scripts/make.py site      # builds the site into _site/
 python3 scripts/make.py serve     # serves it locally with the real addresses (http://127.0.0.1:8000/)
 python3 scripts/make.py check     # checks (tokens, files, rendering compared with the last commit)
 python3 scripts/make.py images    # logo, icons, share preview images
-python3 scripts/make.py data      # rankings and MusicBrainz / ListenBrainz (long, network)
+python3 scripts/make.py data      # rankings and MusicBrainz (long, network)
 ```
 
 Python 3 only for the data and the site; Chromium and Pillow for the images and the checks. On every push to `main`,
@@ -56,7 +56,7 @@ Documentation, in French: [data format and procedures](docs/donnees.md) · [desi
 
 - Code: [MIT](LICENSE). Editorial content (selection, descriptions, translations): [CC BY 4.0](LICENSE-DATA.md);
   please credit “Musica Incognita, https://musica-incognita.github.io/”.
-- Data: [MusicBrainz](https://musicbrainz.org/) (CC0; [ListenBrainz](https://listenbrainz.org/), also CC0, when its optional steps are run), Wikipedia
+- Data: [MusicBrainz](https://musicbrainz.org/) (CC0), Wikipedia
   (CC BY-SA 4.0), rankings (owned by their publishers, cited for reference); details in [LICENSE-DATA.md](LICENSE-DATA.md).
 - Flags: [Twemoji](https://github.com/twitter/twemoji) (© Twitter, Inc. and contributors, CC BY 4.0). Fonts:
   [Archivo](https://github.com/Omnibus-Type/Archivo) and [Inter](https://github.com/rsms/inter) (SIL Open Font License 1.1).

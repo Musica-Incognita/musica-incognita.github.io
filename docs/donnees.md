@@ -26,14 +26,13 @@ MusicBrainz ──────┴─ enrich.py ─→ data/cache/*.json, raw/*.j
 
 | Commande | Effet |
 |---|---|
-| `python3 scripts/make.py data [étapes]` | `canon.py` (classements), puis `enrich.py` (MusicBrainz / ListenBrainz), puis `build.py`. Long, réseau |
+| `python3 scripts/make.py data [étapes]` | `canon.py` (classements), puis `enrich.py` (MusicBrainz), puis `build.py`. Long, réseau |
 | `python3 scripts/make.py site` | `build.py` seul : environ 4 s, sans réseau |
 | `python3 scripts/make.py check` | construit et vérifie (voir [Rapports de contrôle](#rapports-de-contrôle)) |
 
 - `canon.py` passe avant `enrich.py` : ce dernier lit `data/cache/canon.json` pour choisir les artistes à vérifier.
 - `enrich.py` est incrémental (cache dans `data/cache/raw/`) : on peut l'arrêter et le relancer. Étapes : `mb` (artistes),
-  `mbrg` (albums), `export`, `mbdisc` (taille des discographies, après `export` dont il lit le résultat) ; plus `lbtop`, `lbpop`, `lbsim` si
-  `LISTENBRAINZ_TOKEN` est défini. Exemple : `python3 scripts/make.py data mb mbrg export mbdisc`. Les caches sont écrits de façon atomique :
+  `mbrg` (albums), `export`, `mbdisc` (taille des discographies, après `export` dont il lit le résultat). Exemple : `python3 scripts/make.py data mb mbrg export mbdisc`. Les caches sont écrits de façon atomique :
   un arrêt en cours d'écriture ne les corrompt pas. `canon.py` s'arrête sans rien écrire si une liste a moins de 90 %
   des entrées attendues (`EXPECTED`), sauf avec `--force`.
 - Variables : `MB_GAP` (secondes entre deux requêtes MusicBrainz, 1,6 par défaut) ; `MB_SCOPE=tout` pour vérifier
@@ -49,7 +48,6 @@ MusicBrainz ──────┴─ enrich.py ─→ data/cache/*.json, raw/*.j
 |---|---|
 | Sélection éditoriale (`data/seeds/*.txt`) | Familles, sous-genres, artistes, albums d'entrée, liens entre artistes, pays, composition |
 | [MusicBrainz](https://musicbrainz.org) (CC0) | Identification des artistes, existence et année des albums, contrôle du pays et du genre, date « Actif depuis » (groupes) ou de naissance (artistes solo), nombre d'albums studio |
-| [ListenBrainz](https://listenbrainz.org) (CC0) | Popularité, albums les plus écoutés, artistes similaires. Seulement avec `LISTENBRAINZ_TOKEN` (étapes `lb*`) : sans données ListenBrainz (cas actuel), la page « À propos » ne le cite pas et la page de famille titre « Artistes clés » au lieu de « Artistes les plus populaires » (`stats.lb`) |
 | Rolling Stone 500 (2020), 2000s (2011), XXIe siècle (2025) | Positions des albums : badges ★ et classement agrégé |
 | Pitchfork : années 60, 70, 80, 90, 2000, 2010 | Idem |
 | NME 500 (2013), Paste 300 (2024), Apple Music 100 (2024) | Idem |
@@ -60,6 +58,7 @@ MusicBrainz ──────┴─ enrich.py ─→ data/cache/*.json, raw/*.j
 
 Seuls l'artiste, le titre, l'année et la position sont repris des classements. La source est citée sur chaque badge
 et, avec un lien vers chaque liste (`CHART_URL` dans `build.py`), sur la page « À propos » du site.
+ListenBrainz (popularité, artistes similaires) n'est pas utilisé : il demande un jeton personnel.
 RateYourMusic n'a pas pu être utilisé : le site bloque tout accès automatisé (ne pas chercher à contourner un blocage).
 
 ## Format des seeds
@@ -136,7 +135,8 @@ deux fois est signalé, la seconde ligne devient une simple référence.
   ne garde que ceux-là. Les albums classés passent en premier.
   Les albums du classement agrégé sont toujours affichés, même au-delà de 5 (jusqu'à 8 pour David Bowie) : chaque
   ligne du classement mène à une fiche qui cite l'album, et les filtres d'album du classement s'appuient sur la fiche.
-- **Artistes proches** : liens éditoriaux (`> proches`), auditeurs communs (ListenBrainz), puis même scène.
+- **Artistes proches** : liens éditoriaux (`> proches`), puis même scène.
+- **Ordre des artistes** d'un sous-genre ou d'une famille : ordre éditorial (ordre de définition dans les seeds).
 
 ## Classement agrégé
 

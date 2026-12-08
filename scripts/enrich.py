@@ -1,14 +1,13 @@
 #!/usr/bin/env python3
-"""Vérifie et enrichit la base via MusicBrainz et ListenBrainz (API publiques, sans clé).
+"""Vérifie et enrichit la base via MusicBrainz (API publique, sans clé ni jeton).
 
 Étapes (toutes incrémentales, résultats bruts en cache dans data/cache/raw/) :
   mb      recherche des artistes sur MusicBrainz (requêtes groupées), choix du bon candidat
-  lbtop   albums les plus écoutés par artiste (ListenBrainz) -> vérification des titres
   mbrg    pour les albums non trouvés : liste complète des release groups MusicBrainz
   mbdisc  taille de la discographie (albums studio) -> nombre d'albums affichés par artiste
-  lbpop   nombre d'auditeurs par artiste (ListenBrainz)
-  lbsim   artistes similaires d'après les sessions d'écoute (ListenBrainz labs)
-  export  écrit data/cache/musicbrainz.json et listenbrainz.json pour build.py
+  export  écrit data/cache/musicbrainz.json pour build.py
+
+ListenBrainz n'est pas utilisé (il demande un jeton personnel), par choix.
 
 Usage : python3 scripts/enrich.py [étape ...]   (sans argument : toutes)
 """
@@ -22,16 +21,14 @@ ROOT = build.ROOT
 RAW = ROOT / "data" / "cache" / "raw"
 RAW.mkdir(parents=True, exist_ok=True)
 UA = "MusicaIncognita/0.1 (personal, non-commercial music discovery project)"
-LB_TOKEN = os.environ.get("LISTENBRAINZ_TOKEN", "").strip()  # jeton personnel : https://listenbrainz.org/settings/
-LB_SIM_ALGO = "session_based_days_7500_session_300_contribution_5_threshold_10_limit_100_filter_True_skip_30"
 norm = build.norm
 
-_last = {"mb": 0.0, "lb": 0.0}
+_last = {"mb": 0.0}
 _stats = {"retry": 0}
 
 
 def get(url, kind="mb", data=None, tries=5):
-    gap = float(os.environ.get("MB_GAP", "1.6")) if kind == "mb" else 0.34
+    gap = float(os.environ.get("MB_GAP", "1.6"))
     for i in range(tries):
         wait = _last[kind] + gap - time.time()
         if wait > 0:
@@ -39,7 +36,6 @@ def get(url, kind="mb", data=None, tries=5):
         _last[kind] = time.time()
         hdr = {"User-Agent": UA, "Accept": "application/json"}
         if data: hdr["Content-Type"] = "application/json"
-        if kind == "lb" and LB_TOKEN: hdr["Authorization"] = "Token " + LB_TOKEN
         req = urllib.request.Request(url, data=data, headers=hdr)
         try:
             with urllib.request.urlopen(req, timeout=40) as r:
@@ -146,27 +142,7 @@ def match_album(title, rgs, year=None):
     return best([rg for rg in rgs if len(n2) >= 6 and (n2 in norm(rg["t"]) or (len(norm(rg["t"])) >= 6 and norm(rg["t"]) in n))])
 
 
-def stage_lbtop(artists):
-    cand = jload("mb_candidates.json", {})
-    top = jload("lb_top.json", {})
-    need = set()
-    for a in artists.values():
-        for c in ranked_candidates(a, cand)[:3]:
-            need.add(c["mbid"])
-    todo = [m for m in need if m not in top]
-    print(f"[lbtop] {len(todo)} artistes")
-    for i, m in enumerate(todo):
-        d = get(f"https://api.listenbrainz.org/1/popularity/top-release-groups-for-artist/{m}", "lb")
-        top[m] = [{"t": x["release_group"]["name"], "id": x["release_group_mbid"], "type": x["release_group"].get("type"),
-                   "y": int(x["release_group"]["date"][:4]) if (x["release_group"].get("date") or "")[:4].isdigit() else None,
-                   "n": x.get("total_listen_count", 0)} for x in (d or [])]
-        if i % 50 == 0:
-            jsave("lb_top.json", top); print(f"  {i}/{len(todo)}", end="\r", flush=True)
-    jsave("lb_top.json", top)
-    print()
-
-
-def choose(a, cand, top, rgs_full):
+def choose(a, cand, rgs_full):
     """Choisit le candidat MusicBrainz dont la discographie colle le mieux aux albums de la seed."""
     best, best_score = None, -1
     # homonyme impossible : actif seulement après le premier album de la seed (ex. collectif « Pink Floyd » de 2023)
@@ -174,7 +150,7 @@ def choose(a, cand, top, rgs_full):
     ok = [c for c in ranked_candidates(a, cand)
           if not (first and (c.get("begin") or "")[:4].isdigit() and int(c["begin"][:4]) > first + 1)]
     for rank, c in enumerate(ok[:3]):
-        rgs = top.get(c["mbid"], []) + rgs_full.get(c["mbid"], [])
+        rgs = rgs_full.get(c["mbid"], [])
         hits = sum(1 for x in a["albums"] if match_album(x["t"], rgs))
         if not hits and c.get("country") and c["country"] != a["country"] and c["country"] not in ("XE", "XW"):
             continue  # autre pays et aucun album en commun : homonyme
@@ -243,21 +219,17 @@ def in_scope(a):
 def stage_mbrg(artists):
     artists = {k: a for k, a in artists.items() if in_scope(a)}
     cand = jload("mb_candidates.json", {})
-    top = jload("lb_top.json", {})
     full = jload("mb_rgs.json", {})
     todo = []
     for a in artists.values():
-        c = choose(a, cand, top, full)
-        if not c or c["mbid"] in full:
-            continue
-        rgs = top.get(c["mbid"], [])
-        if any(not match_album(x["t"], rgs) for x in a["albums"]):
+        c = choose(a, cand, full)
+        if c and c["mbid"] not in full and a["albums"]:
             todo.append(c["mbid"])
     # 2e passe : candidats alternatifs pour les artistes dont aucune discographie récupérée ne contient un album de la seed
     for a in artists.values():
         cs = ranked_candidates(a, cand)[:3]
         fetched = [c for c in cs if c["mbid"] in full]
-        if fetched and a["albums"] and not any(match_album(x["t"], top.get(c["mbid"], []) + full[c["mbid"]]) for c in fetched for x in a["albums"]):
+        if fetched and a["albums"] and not any(match_album(x["t"], full[c["mbid"]]) for c in fetched for x in a["albums"]):
             todo += [c["mbid"] for c in cs if c["mbid"] not in full]
     todo = list(dict.fromkeys(todo))
     print(f"[mbrg] {len(todo)} artistes à vérifier sur MusicBrainz")
@@ -287,49 +259,19 @@ def stage_mbrg(artists):
 
 def chosen_map(artists):
     cand = jload("mb_candidates.json", {})
-    top = jload("lb_top.json", {})
     full = jload("mb_rgs.json", {})
-    return {aid: choose(a, cand, top, full) for aid, a in artists.items()}, top, full
-
-
-def stage_lbpop(artists):
-    ch, _, _ = chosen_map(artists)
-    pop = jload("lb_pop.json", {})
-    mbids = [c["mbid"] for c in ch.values() if c and c["mbid"] not in pop]
-    print(f"[lbpop] {len(mbids)} artistes")
-    for i in range(0, len(mbids), 100):
-        d = get("https://api.listenbrainz.org/1/popularity/artist", "lb",
-                data=json.dumps({"artist_mbids": mbids[i:i + 100]}).encode())
-        for x in d or []:
-            pop[x["artist_mbid"]] = {"listens": x.get("total_listen_count") or 0, "listeners": x.get("total_user_count") or 0}
-    jsave("lb_pop.json", pop)
-
-
-def stage_lbsim(artists):
-    ch, _, _ = chosen_map(artists)
-    sim = jload("lb_sim.json", {})
-    todo = [c["mbid"] for c in ch.values() if c and c["mbid"] not in sim]
-    print(f"[lbsim] {len(todo)} artistes")
-    for i, m in enumerate(todo):
-        d = get(f"https://labs.api.listenbrainz.org/similar-artists/json?artist_mbids={m}&algorithm={LB_SIM_ALGO}", "lb")
-        sim[m] = [x["artist_mbid"] for x in (d or []) if isinstance(x, dict) and x.get("artist_mbid")][:100]
-        if i % 50 == 0:
-            jsave("lb_sim.json", sim); print(f"  {i}/{len(todo)}", end="\r", flush=True)
-    jsave("lb_sim.json", sim)
-    print()
+    return {aid: choose(a, cand, full) for aid, a in artists.items()}, full
 
 
 def stage_export(artists):
-    ch, top, full = chosen_map(artists)
-    pop = jload("lb_pop.json", {})
-    sim = jload("lb_sim.json", {})
-    mb_out, lb_out, report = {}, {}, []
+    ch, full = chosen_map(artists)
+    mb_out, report = {}, []
     for aid, a in artists.items():
         c = ch.get(aid)
         if not c:
             report.append(f"INTROUVABLE\t{a['name']}")
             continue
-        rgs = top.get(c["mbid"], []) + full.get(c["mbid"], [])
+        rgs = full.get(c["mbid"], [])
         albums = {}
         for x in a["albums"]:
             h = match_album(x["t"], rgs, x.get("y"))
@@ -340,10 +282,7 @@ def stage_export(artists):
         if not albums and a["albums"] and c["mbid"] in full:
             report.append(f"MATCH-DOUTEUX\t{a['name']}\t{c['name']} [{c.get('country')}] {c.get('dis')}")
         mb_out[aid] = {"mbid": c["mbid"], "country": c.get("country"), "gender": c.get("gender"), "type": c.get("type"),
-                       "begin": int(c["begin"]) if (c.get("begin") or "").isdigit() else None, "albums": albums,
-                       "top": [{"t": r["t"], "y": r["y"], "type": r["type"], "n": r["n"]} for r in top.get(c["mbid"], [])[:6]]}
-        p = pop.get(c["mbid"], {})
-        lb_out[c["mbid"]] = {"listeners": p.get("listeners"), "listens": p.get("listens"), "similar": sim.get(c["mbid"], [])}
+                       "begin": int(c["begin"]) if (c.get("begin") or "").isdigit() else None, "albums": albums}
         if c.get("country") and c["country"] != a["country"] and c["country"] not in ("XE", "XW"):
             report.append(f"PAYS\t{a['name']}\tseed {a['country']} / MB {c['country']}")
         if c.get("gender") == "Female" and not a["g"]:
@@ -351,7 +290,6 @@ def stage_export(artists):
         if c.get("gender") == "Male" and a["g"] == "f":
             report.append(f"GENRE\t{a['name']}\tMB: Male, seed: f")
     write(ROOT / "data" / "cache" / "musicbrainz.json", json.dumps(mb_out, ensure_ascii=False, indent=0))
-    write(ROOT / "data" / "cache" / "listenbrainz.json", json.dumps(lb_out, ensure_ascii=False, indent=0))
     write(ROOT / "data" / "reports" / "verification-report.tsv", "\n".join(sorted(report)) + "\n")
     kinds = {}
     for r in report:
@@ -395,16 +333,13 @@ def stage_mbdisc(artists):
 
 
 # ordre par défaut : mbdisc après export, dont il lit le résultat (identifiants des artistes ajoutés)
-STAGES = {"mb": stage_mb, "lbtop": stage_lbtop, "mbrg": stage_mbrg, "lbpop": stage_lbpop, "lbsim": stage_lbsim, "export": stage_export, "mbdisc": stage_mbdisc}
+STAGES = {"mb": stage_mb, "mbrg": stage_mbrg, "export": stage_export, "mbdisc": stage_mbdisc}
 
 if __name__ == "__main__":
     arts = load_artists()
     stages = sys.argv[1:] or list(STAGES)
-    if not LB_TOKEN:
-        skipped = [x for x in stages if x.startswith("lb")]
-        stages = [x for x in stages if not x.startswith("lb")]
-        if skipped:
-            print(f"Pas de LISTENBRAINZ_TOKEN : étapes ListenBrainz ignorées ({', '.join(skipped)}). "
-                  "Albums vérifiés via MusicBrainz uniquement.")
+    unknown = [s for s in stages if s not in STAGES]
+    if unknown:
+        sys.exit(f"étape inconnue : {', '.join(unknown)} (étapes : {', '.join(STAGES)})")
     for s in stages:
         STAGES[s](arts)

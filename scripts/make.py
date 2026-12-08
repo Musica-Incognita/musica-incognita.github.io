@@ -5,7 +5,7 @@
     python3 scripts/make.py serve [port]      # construit et sert _site/ en local avec les vraies adresses (8000)
     python3 scripts/make.py images            # logo, icônes, images d'aperçu (après un changement de logo,
                                               # de couleurs, de polices ou de chiffres clés)
-    python3 scripts/make.py data [étapes]     # classements puis MusicBrainz / ListenBrainz, puis le site (long, réseau)
+    python3 scripts/make.py data [étapes]     # classements puis MusicBrainz, puis le site (long, réseau)
     python3 scripts/make.py all               # data, images, check
 
 Ordre des dépendances :
@@ -13,7 +13,7 @@ Ordre des dépendances :
 - icons.py part du logo écrit par logo.py ;
 - og.py rend ses images avec le site construit (_site/assets/app.css), qu'il faut reconstruire ensuite pour les y copier.
 
-Chaque script reste utilisable seul. Les variables MB_SCOPE, MB_GAP et LISTENBRAINZ_TOKEN gardent leur effet ;
+Chaque script reste utilisable seul. Les variables MB_SCOPE et MB_GAP gardent leur effet ;
 make.py ne lance jamais MB_SCOPE=tout de lui-même. Le workflow GitHub appelle build.py et check.py directement."""
 import functools
 import http.server
@@ -51,7 +51,7 @@ def images(*_):
 
 def data(*stages):
     scope = os.environ.get("MB_SCOPE") or "scènes de niche"
-    print(f"Mise à jour des données : téléchargement des classements, puis requêtes MusicBrainz / ListenBrainz "
+    print(f"Mise à jour des données : téléchargement des classements, puis requêtes MusicBrainz "
           f"(périmètre : {scope}). Long (limite de débit), relance incrémentale possible.", flush=True)
     run("canon.py")
     run("enrich.py", *stages)

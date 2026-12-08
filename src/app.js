@@ -237,7 +237,6 @@ const aLink = a => `<a href="#/a/${a.id}">${esc(a.name)}</a>${femMark(a)}`;
 const sLink = id => `<a href="#/g/${id}">${esc(S[id].name)}</a>`;
 const pickOf = (a, sub) => { const p = a.albums[(S[sub] && S[sub].picks && S[sub].picks[a.id]) || 0];
   return p && albumFilter() && !albumOk(p) ? (a.albums.find(x => albumOk(x)) || p) : p; };
-const fmtPop = n => n >= 1000 ? (n / 1000).toFixed(n >= 10000 ? 0 : 1).replace('.', T(',', '.')) + ' k' : String(n);
 const star = x => x && x.c ? ` <span class="star" title="${esc(x.c.join(' · '))}">★</span>` : '';
 const albumTxt = x => x ? `<i>${esc(x.t)}</i> (${x.y || '?'})${x.k ? `<span class="tag">${esc(LANG === 'en' ? ({ compil: 'compilation', BO: 'soundtrack' })[x.k] || x.k : x.k)}</span>` : ''}${star(x)}` : '';
 // liens de recherche (pas de lecture ni d'identifiant de plateforme : la recherche est pré-remplie avec artiste + album)
@@ -304,8 +303,6 @@ function aboutPage() {
   const s = DB.stats, d = s.updated && new Date(s.updated + 'T12:00:00');
   const src = [
     [ext('https://musicbrainz.org/', 'MusicBrainz'), T('Pays, dates, identifiants et discographies des artistes et des albums', 'Countries, dates, identifiers and discographies of artists and albums'), 'CC0'],
-    // ListenBrainz cité seulement si ses données sont publiées (étapes lb* d'enrich.py, LISTENBRAINZ_TOKEN)
-    ...(s.lb ? [[ext('https://listenbrainz.org/', 'ListenBrainz'), T('Popularité des albums et artistes similaires', 'Album popularity and similar artists'), 'CC0']] : []),
     [ext('https://en.wikipedia.org/wiki/List_of_best-selling_albums', 'Wikipedia'), T('Liste des albums les plus vendus ; catégories pour repérer les artistes non binaires', 'List of best-selling albums; categories to identify non-binary artists'), 'CC BY-SA 4.0'],
     [ext('https://gueuleuses.com/', 'gueuleuses.com'), T('Groupes metal et punk à chanteuses au chant saturé', 'Metal and punk bands with female harsh vocalists'), '—'],
     [T('Spotify, Tidal', 'Spotify, Tidal'), T('Liens de recherche pour écouter (aucune donnée reprise)', 'Search links to listen (no data reused)'), '—']];
@@ -386,7 +383,7 @@ function famPage(id) {
   f.subs.forEach(sid => S[sid].artists.forEach((x, i) => { if (!(x in pos) || i < pos[x].i) pos[x] = { i, sid }; }));
   Object.keys(pos).forEach(x => { pos[x].sid = A[x].subs.find(sid => S[sid].family === id) || pos[x].sid; });
   const all = Object.keys(pos).map(x => A[x]).filter(a => pass(a));
-  const top = all.slice().sort((a, b) => (b.pop || 0) - (a.pop || 0) || pos[a.id].i - pos[b.id].i || a.order - b.order).slice(0, 25);
+  const top = all.slice().sort((a, b) => pos[a.id].i - pos[b.id].i || a.order - b.order).slice(0, 25);
   const albs = [];
   // critique seulement : les classements de ventes ne comptent pas dans les citations
   const sales = new Set(DB.charts.lists.filter(l => l.sales).map(l => l.id)), crit = x => (x.c || []).filter(c => !sales.has(c.replace(/ #\d+$/, '')));
@@ -395,7 +392,7 @@ function famPage(id) {
   return `<div class="crumb"><a href="#/">${T('Accueil', 'Home')}</a> › ${esc(f.name)}</div><h2>${esc(f.name)}</h2>
    <div class="sub-t">${T('Portail', 'Portal')} · ${f.subs.length} ${T('sous-genres', 'subgenres')} · ${Object.keys(pos).length} ${T('artistes', 'artists')}</div>
    <div class="clip"><p class="lead">${T('Sous-genres : ', 'Subgenres: ')}${f.subs.map(sLink).join(' · ')}.</p></div>
-   <h3>${DB.stats.lb ? T('Artistes les plus populaires', 'Most popular artists') : T('Artistes clés', 'Key artists')} <small>· ${T('tous sous-genres confondus', 'all subgenres')}</small></h3>
+   <h3>${T('Artistes clés', 'Key artists')} <small>· ${T('tous sous-genres confondus', 'all subgenres')}</small></h3>
    ${artistTable(top, a => pos[a.id].sid, 'sub')}
    ${albs.length ? `<h3>${T('Albums les plus cités par la critique', 'Albums most cited by critics')} <small>· ${esc(DB.charts.publishers.join(', '))}</small></h3>
    <ol class="al">${albs.slice(0, 10).map(o => `<li><i>${esc(o.x.t)}</i> (${o.x.y}) — ${aLink(o.a)}${o.x.c.map(ctag).join(' ')}${listen(o.a, o.x)}</li>`).join('')}</ol>` : ''}
@@ -434,7 +431,7 @@ function subPage(id) {
   <h3>${T('Voir aussi', 'See also')}</h3>
   <p>${T('Dans la famille', 'In the')} <a href="#/f/${f.id}">${esc(f.name)}</a>${T(' : ', ' family: ')}${f.subs.filter(x => x !== id).map(sLink).join(' · ')}</p>`;
 }
-const WHY = () => ({ e: T('lien éditorial', 'editorial link'), l: T('auditeurs communs (ListenBrainz)', 'shared listeners (ListenBrainz)'), s: T('même scène', 'same scene') });
+const WHY = () => ({ e: T('lien éditorial', 'editorial link'), s: T('même scène', 'same scene') });
 function artistPage(id) {
   const a = A[id]; if (!a) return notFound();
   const sims = a.sim.map(([b, why]) => ({ a: A[b], why })).filter(x => pass(x.a));
@@ -457,12 +454,10 @@ function artistPage(id) {
    ${a.begin ? `<tr><th>${a.type === 'Person' ? T('Naissance', 'Born') : T('Actif depuis', 'Active since')}</th><td>${a.begin}</td></tr>` : ''}
    <tr><th>Genres</th><td>${a.subs.map(sLink).join('<br>')}</td></tr>
    <tr><th>${fams.length > 1 ? T('Familles', 'Families') : T('Famille', 'Family')}</th><td>${fams.map(x => `<a href="#/f/${x}">${esc(F[x].name)}</a>`).join(', ')}</td></tr>
-   ${a.pop ? `<tr><th>${T('Auditeurs', 'Listeners')}</th><td>${fmtPop(a.pop)} <span class="meta">(ListenBrainz)</span></td></tr>` : ''}
   </table>
   <p class="lead"><b>${esc(a.name)}</b> ${T(`est ${kind(a)} (${esc(country(a.country))}), figure ${a.subs.length > 1 ? 'des scènes' : 'de la scène'} ${listFr(a.subs.map(sLink))}.`, `is ${kind(a)} (${esc(country(a.country))}), a key name in the ${listFr(a.subs.map(sLink))} scene${a.subs.length > 1 ? 's' : ''}.`)}</p>
   <h3>${T('Par où commencer', 'Where to start')}</h3>
   <ol class="al">${start.concat(more).map(albLi).join('')}</ol>
-  ${(a.lbTop || []).length ? `<p class="hat">${T('Aussi très écoutés (ListenBrainz) : ', 'Also widely played (ListenBrainz): ')}${a.lbTop.map(([t, y]) => `<i>${esc(t)}</i>${y ? ' (' + y + ')' : ''}`).join(', ')}.</p>` : ''}
   ${near.length ? `<h3>${T('Artistes proches', 'Related artists')}</h3>${inl(near.map(x => `${aLink(x.a)} <small title="${esc(x.why.split('').map(w => WHY()[w]).join(' + '))}">(${esc(S[x.a.subs[0]].name)})</small>`))}` : ''}
   ${scene.length ? `<h3>${T('Même scène', 'Same scene')}</h3>${inl(scene.map(x => `${aLink(x.a)} <small>(${esc(country(x.a.country))})</small>`))}` : ''}`;
 }

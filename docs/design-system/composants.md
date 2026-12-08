@@ -223,7 +223,7 @@ Variantes :
 - Légende : bande pleine `--fs`, texte `--on-fs`, Archivo 700 `--t-md`.
 - Lignes : libellé (`--label-w`, 40 %, `--mut`, 500) et valeur, séparées par des filets `--line`.
 - Sous-titres de section `.hd` (« Informations générales », « Sous-genres voisins ») : `--t-sm` 600 `--mut`.
-- Contenu : origine (drapeau), type, composition (icône), date, genres, famille, auditeurs.
+- Contenu : origine (drapeau), type, composition (icône), date, genres, famille.
 
 ## Listes d'albums numérotées `ol.al`
 - Une ligne par album, filet bas `--line`, retrait gauche `--s-7`.

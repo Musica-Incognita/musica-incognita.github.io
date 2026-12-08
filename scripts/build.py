@@ -729,10 +729,9 @@ def main():
     families, subgenres, artists, byname = parse_seeds(warn)
     mb = load_json(CACHE / "musicbrainz.json", {})
     disc = load_json(CACHE / "raw" / "mb_disc.json", {})  # nombre d'albums studio par MBID (enrich.py mbdisc)
-    lb = load_json(CACHE / "listenbrainz.json", {})
     ov = load_json(OVERRIDES, {})
 
-    # --- Enrichissement MusicBrainz / ListenBrainz -------------------------------
+    # --- Enrichissement MusicBrainz ------------------------------------------------
     for a in artists.values():
         o = ov.get(a["id"], {})
         m = mb.get(a["id"]) or {}
@@ -757,13 +756,6 @@ def main():
                     if hit.get("y") and alb.get("y") and abs(hit["y"] - alb["y"]) >= 1 and not alb.get("k"):
                         warn(f"année différente pour {a['name']} – {alb['t']}: seed {alb['y']} / MB {hit['y']}")
                     if hit.get("id"): alb["mb"] = hit["id"]
-        if m.get("top"):
-            seen = {norm(x["t"]) for x in a["albums"]} | {norm(h.get("title", "")) for h in (m.get("albums") or {}).values()}
-            a["lbTop"] = [[t["t"], t["y"]] for t in m["top"] if t.get("type") == "Album" and norm(t["t"]) not in seen][:3]
-        L = lb.get(a.get("mbid", ""), {})
-        if L.get("listeners") is not None:
-            a["pop"] = L["listeners"]
-        a["lbSims"] = [x for x in L.get("similar", [])]
         if o.get("country"): a["country"] = o["country"]
         if "g" in o: a["g"] = o["g"]
 
@@ -773,7 +765,6 @@ def main():
     trim_albums(artists, subgenres, charts, MAX_ALBUMS)
 
     # --- Similarités ----------------------------------------------------------------
-    mbid2id = {a["mbid"]: a["id"] for a in artists.values() if a.get("mbid")}
     edges = defaultdict(lambda: defaultdict(float))
     reasons = defaultdict(lambda: defaultdict(set))
 
@@ -787,34 +778,30 @@ def main():
             b = byname.get(norm(s))
             if b: link(a["id"], b, 5, "e")
             else: warn(f"proche inconnu « {s} » pour {a['name']}")
-        for rank, smbid in enumerate(a["lbSims"]):
-            b = mbid2id.get(smbid)
-            if b: link(a["id"], b, 4 - min(rank, 30) / 10, "l")
     for s in subgenres:
         ids = s["artists"]
         for i, x in enumerate(ids):
             for y in ids[i + 1:]:
                 link(x, y, 1, "s")
 
-    def popkey(aid):
-        a = artists[aid]
-        return (-(a.get("pop") or 0), a["order"])
+    def order(aid):
+        return artists[aid]["order"]
 
     for a in artists.values():
         nb = edges[a["id"]]
-        ranked = sorted(nb, key=lambda b: (-nb[b], popkey(b)))
-        # on privilégie les liens éditoriaux / d'écoute, puis la scène
+        ranked = sorted(nb, key=lambda b: (-nb[b], order(b)))
+        # liens éditoriaux d'abord, puis la scène
         a["sim"] = [[b, "".join(sorted(reasons[a["id"]][b]))] for b in ranked[:10]]
 
-    # tri des artistes d'un sous-genre : popularité (ListenBrainz) puis ordre éditorial
+    # artistes d'un sous-genre dans l'ordre éditorial (ordre de définition dans les seeds)
     for s in subgenres:
-        s["artists"].sort(key=popkey)
+        s["artists"].sort(key=order)
 
     # --- Sortie -------------------------------------------------------------------
     out_artists = []
     for a in sorted(artists.values(), key=lambda a: a["order"]):
         d = {k: a[k] for k in ("id", "name", "country", "g", "albums", "subs", "sim")}
-        for k in ("pop", "begin", "type", "mbid", "lbTop"):
+        for k in ("begin", "type", "mbid"):
             if a.get(k) is not None: d[k] = a[k]
         out_artists.append(d)
     used = sorted({a["country"] for a in artists.values()})
@@ -840,9 +827,6 @@ def main():
             "mb": sum(1 for a in artists.values() if a.get("mbid")),
             "verifiedAlbums": sum(1 for a in artists.values() for x in a["albums"] if x.get("v")),
             "updated": data_date(),
-            # données ListenBrainz publiées (auditeurs, albums écoutés, artistes proches par auditeurs communs) :
-            # sans LISTENBRAINZ_TOKEN, aucune, et la page ne les annonce pas
-            "lb": int(any(a.get("pop") or a.get("lbTop") or any("l" in why for _, why in a.get("sim", [])) for a in artists.values())),
         },
     }
     (ROOT / "data" / "db.json").write_text(json.dumps(db, ensure_ascii=False, indent=0), encoding="utf-8")

@@ -43,11 +43,10 @@ Capture : [web-sous-genre.png](captures/web-sous-genre.png), [mobile-sous-genre.
 
 ## Artiste `#/a/<artiste>`
 1. Bandeau `.ph` : fil d'Ariane (accueil › famille › sous-genre › artiste), nom, « Fiche artiste ».
-2. Infobox : informations générales (origine, type, composition, actif depuis / naissance, genres, famille, auditeurs).
+2. Infobox : informations générales (origine, type, composition, actif depuis / naissance, genres, famille).
 3. Chapeau : « X est un groupe (pays), figure de la scène … ».
 4. « Par où commencer » : liste numérotée des albums (1 à 5 selon la discographie et les classements ; tous ceux du classement agrégé, jusqu'à 8).
-5. « Aussi très écoutés » (si données ListenBrainz).
-6. « Artistes proches » puis « Même scène » : listes en ligne de pastilles.
+5. « Artistes proches » puis « Même scène » : listes en ligne de pastilles.
 
 Capture : [web-artiste.png](captures/web-artiste.png), [web-artiste-sombre.png](captures/web-artiste-sombre.png),
 [mobile-artiste.png](captures/mobile-artiste.png).
@@ -64,7 +63,7 @@ Capture : [web-classement.png](captures/web-classement.png), [mobile-classement.
 ## À propos `#/a-propos`
 1. Bandeau `.ph` : fil d'Ariane, « À propos », « Sources, licences et mise à jour ».
 2. Paragraphe `p.lead` présentant le projet (chiffres tirés de la base).
-3. Tableaux `table.wt` : sources (MusicBrainz, ListenBrainz, Wikipédia, liens d'écoute), classements d'albums (lien
+3. Tableaux `table.wt` : sources (MusicBrainz, Wikipédia, gueuleuses.com, liens d'écoute), classements d'albums (lien
    vers chaque liste, adresse dans `CHART_URL` de `scripts/build.py`), licences.
 4. Mise à jour : date des données (`stats.updated`, calculée par `data_date()` dans `build.py`) et lien vers le dépôt.
 

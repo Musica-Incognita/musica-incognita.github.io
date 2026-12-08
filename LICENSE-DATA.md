@@ -24,7 +24,6 @@ is licensed under the MIT License, see [LICENSE](LICENSE).
 | Material | Source | License |
 |---|---|---|
 | Artist and album metadata (countries, dates, identifiers, discographies) | [MusicBrainz](https://musicbrainz.org/) | CC0 1.0 (core data) |
-| Listening statistics and similar artists | [ListenBrainz](https://listenbrainz.org/) | CC0 1.0 |
 | Album rankings (positions in published lists) | the publishers listed in [docs/donnees.md](docs/donnees.md#sources) (Rolling Stone, Pitchfork, NME, Paste, Apple Music, Metal Hammer) | cited for reference; the lists belong to their publishers |
 | Best-selling albums, categories of non-binary artists | [Wikipedia](https://en.wikipedia.org/) | CC BY-SA 4.0 |
 | Metal and punk bands with female harsh vocalists | [gueuleuses.com](https://gueuleuses.com/) | used as a reference list |
