@@ -276,6 +276,16 @@ CHART_URL = {
 assert set(CHART_URL) == set(CHART_LISTS)
 
 
+def site_version():
+    """Numéro de version du site : nombre de commits de HEAD et empreinte courte du commit (git), affichés sous le lien
+    « À propos » de la colonne des filtres. Calculé à chaque construction : rien à incrémenter à la main."""
+    try:
+        run = lambda *a: subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True, check=True).stdout.strip()
+        return int(run("rev-list", "--count", "HEAD")), run("rev-parse", "--short=7", "HEAD")
+    except (OSError, subprocess.CalledProcessError, ValueError):
+        return None, None
+
+
 def data_date():
     """Date de la dernière modification des données (seeds, caches, traductions) : date du dernier commit qui les
     touche, ou aujourd'hui si elles ont des changements non committés. Affichée sur la page « À propos »."""
@@ -738,6 +748,7 @@ def compact(db):
 
 def main():
     warnings = []
+    version, commit = site_version()
     warn = warnings.append
     families, subgenres, artists, byname = parse_seeds(warn)
     mb = load_json(CACHE / "musicbrainz.json", {})
@@ -840,6 +851,7 @@ def main():
             "mb": sum(1 for a in artists.values() if a.get("mbid")),
             "verifiedAlbums": sum(1 for a in artists.values() for x in a["albums"] if x.get("v")),
             "updated": data_date(),
+            "version": version, "commit": commit,
         },
     }
     (ROOT / "data" / "db.json").write_text(json.dumps(db, ensure_ascii=False, indent=0), encoding="utf-8")
