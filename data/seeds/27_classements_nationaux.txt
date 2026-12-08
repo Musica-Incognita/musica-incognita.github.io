@@ -1,0 +1,475 @@
+# Classements nationaux (2026-12) : artistes absents de la base, relevés dans des classements d'albums publiés en
+# allemand, espagnol, portugais, japonais, coréen, italien et russe, pour réduire le biais des sources anglophones et
+# francophones. Sources : Rolling Stone Deutschland (Die 50 besten deutschen Alben, 2010), Rolling Stone Argentina
+# (Los 100 mejores discos del rock nacional, 2013), El País (Los 50 mejores discos españoles del último medio siglo,
+# 2025, top 10), Rolling Stone Brasil (Os 100 maiores discos da música brasileira, 2007), Rolling Stone Japan (100
+# Greatest Japanese Rock Albums, 2007), Kyunghyang Shinmun & Gaseum Network (한국대중음악 100대 명반, 2007), Rolling
+# Stone Italia (I 100 dischi italiani più belli di sempre, 2012), Afisha Daily (100 лучших постсоветских альбомов, 2022).
+# Albums : ceux de ces classements.
+
+# FAMILY Musiques d'Europe
+## Rock & chanson allemands
+Blumfeld | DE | | L'Etat et moi (1994); Old Nobody (1999); Ich-Maschine (1992) > Tocotronic
+Rio Reiser | DE | | Rio I. (1986) > Ton Steine Scherben
+Gisbert zu Knyphausen | DE | | Gisbert zu Knyphausen (2008)
+Franz Josef Degenhardt | DE | | Spiel nicht mit den Schmuddelkindern (1965)
+Heinz Rudolf Kunze | DE | | Reine Nervensache (1981)
+Flowerpornoes | DE | | ...red' nicht von Straßen, nicht von Zügen (1994) > Blumfeld
+Beatsteaks | DE | | Smack Smash (2004) > Die Ärzte
+## Neue Deutsche Welle
+Spliff | DE | | 85555 (1982) > Nina Hagen Band
+Abwärts | DE | | Amok Koma (1980) > Fehlfarben
+
+## Movida & chanson espagnole
+Sisa | ES | | Qualsevol nit pot sortir el sol (1975)
+Manel | ES | | 10 milles per veure una bona armadura (2011)
+
+## Chanson italienne (cantautori & canzone)
+Rino Gaetano | IT | | Mio fratello è figlio unico (1976)
+Francesco De Gregori | IT | | Rimmel (1975) > Fabrizio De André
+Edoardo Bennato | IT | | I buoni e i cattivi (1974)
+Eugenio Finardi | IT | | Sugo (1976)
+Giorgio Gaber | IT | | Far finta di essere sani (1973)
+Ivano Fossati | IT | | Panama e dintorni (1981)
+Franco Califano | IT | | Tutto il resto è noia (1977)
+Ivan Graziani | IT | | Pigro (1978)
+Claudio Lolli | IT | | Ho visto anche degli zingari felici (1976)
+Piero Ciampi | IT | | Io e te abbiamo perso la bussola (1973)
+Antonello Venditti | IT | | Sotto il segno dei pesci (1978)
+Enzo Jannacci | IT | | Quelli che... (1975)
+Vinicio Capossela | IT | | Ovunque proteggi (2006)
+Gino Paoli | IT | | Gino Paoli allo Studio A (1965) > Luigi Tenco
+Flavio Giurato | IT | | Il tuffatore (1982)
+Enrico Ruggeri | IT | | Vai Rrouge! (1989)
+Alan Sorrenti | IT | | Aria (1972)
+Sergio Caputo | IT | | Un sabato italiano (1983)
+Alberto Fortis | IT | | Alberto Fortis (1979)
+Luca Carboni | IT | | Carboni (1992)
+Nuova Compagnia di Canto Popolare | IT | fx | La gatta Cenerentola (1976)
+
+## Rock italien | 1977-2025 | Rock de stade, new wave, punk émilien et indie : le rock chanté en italien.
+Vasco Rossi | IT | | Bollicine (1983)
+Ligabue | IT | | Buon compleanno Elvis (1995) > Vasco Rossi
+Litfiba | IT | | 17 re (1986)
+CCCP Fedeli alla linea | IT | fx | 1964-1985 Affinità-divergenze fra il compagno Togliatti e noi del conseguimento della maggiore età (1986) > CSI
+CSI | IT | fx | Linea gotica (1996) > CCCP Fedeli alla linea
+Diaframma | IT | | Siberia (1984) > Litfiba
+Afterhours | IT | | Non è per sempre (1999)
+Marlene Kuntz | IT | | Il vile (1996) > Afterhours
+Verdena | IT | fx | Wow (2011)
+Massimo Volume | IT | fx | Stanze (1993)
+Il Teatro degli Orrori | IT | | A sangue freddo (2009)
+Negrita | IT | | Reset (1999)
+Subsonica | IT | | Microchip emozionale (1999)
+Bluvertigo | IT | | Metallo non metallo (1997)
+Linea 77 | IT | | Horror vacui (2008)
+Prozac+ | IT | fx | Acido acida (1998)
+The Zen Circus | IT | | Andate tutti affanculo (2009)
+Baustelle | IT | fx | La malavita (2005)
+Offlaga Disco Pax | IT | | Socialismo tascabile (2005)
+Perturbazione | IT | fx | In circolo (2002)
+Le Luci della Centrale Elettrica | IT | | Canzoni da spiaggia deturpata (2008)
+Giardini di Mirò | IT | | Punk... Not Diet! (2003)
+Tre Allegri Ragazzi Morti | IT | | La testa indipendente (2001)
+Gaznevada | IT | | Sick Soundtrack (1979)
+Skiantos | IT | | Kinotto (1979)
+Krisma | IT | fx | Chinese Restaurant (1977)
+Faust'o | IT | | Suicidio (1978)
+Garbo | IT | | A Berlino... va bene (1981)
+Alberto Camerini | IT | | Rockmantico (1982)
+Elio e le Storie Tese | IT | | Elio Samaga Hukapan Kariyana Turu (1989)
+Vanadium | IT | | A Race with the Devil (1983)
+Negazione | IT | | Lo spirito continua (1986)
+The Gang | IT | | Le radici e le ali (1991)
+Carmen Consoli | IT | f | Confusa e felice (1997)
+Gianna Nannini | IT | f | Latin Lover (1982)
+Casino Royale | IT | | Sempre più vicini (1995)
+
+## Pop italienne (musica leggera) | 1958-2025 | Les voix et les tubes de la variété italienne, de Celentano à Tiziano Ferro.
+Adriano Celentano | IT | | Adriano Celentano con Giulio Libano e la sua orchestra (1960)
+Gianni Morandi | IT | | Gianni Morandi (1963)
+Patty Pravo | IT | f | Patty Pravo (1968)
+Ornella Vanoni | IT | f | La voglia la pazzia l'incoscienza l'allegria (1976)
+Pooh | IT | | Parsifal (1973)
+Renato Zero | IT | | Zerofobia (1977)
+Squallor | IT | | Pompa (1977)
+Umberto Tozzi | IT | | Gloria (1979)
+Loredana Bertè | IT | f | Traslocando (1982)
+Matia Bazar | IT | fx | Tango (1983)
+Zucchero | IT | | Oro incenso & birra (1989)
+883 | IT | | Hanno ucciso l'Uomo Ragno (1992)
+Jovanotti | IT | | Lorenzo 1994 (1994)
+Elisa | IT | f | Pipes & Flowers (1997)
+Negramaro | IT | | Mentre tutto scorre (2005)
+Cesare Cremonini | IT | | Maggese (2005)
+Tiziano Ferro | IT | | Nessuno è solo (2006)
+
+## Rock russe & soviétique
+Kino | RU | | Chyornyy albom (1990) > Akvarium
+DDT | RU | | Aktrisa Vesna (1992) > Kino
+Agatha Christie | RU | | Opium (1994); Pozornaya zvezda (1993)
+Bravo | RU | | Na perekryostkakh vesny (1996); Moskovskiy bit (1993)
+Boris Grebenshchikov | RU | | Russkiy albom (1992) > Akvarium
+Egor i Opizdenevshie | RU | | Sto let odinochestva (1992) > Grazhdanskaya Oborona
+Yanka Dyagileva | RU | f | Styd i sram (1991) > Grazhdanskaya Oborona
+Korol i Shut | RU | | Kamnem po golove (1996)
+Nol | RU | | Pesnya o bezotvetnoy lyubvi k Rodine (1991); Polundra! (1994)
+Zvuki Mu | RU | | Grubyy zakat (1995); Transnadezhnost (1991)
+Kirpichi | RU | | Kirpichi tyazhely (1997)
+Tequilajazzz | RU | | Tsellyuloid (1998); Virus (1997)
+Khimera | RU | | Zudwa (1997)
+Leningrad | RU | | Dachniki (2000)
+Leonid Fyodorov | RU | | Lilovyy den (2003); Tayal (2005) > Auktyon
+Stuk Bambuka v XI chasov | RU | | Lyogkoye delo kholod (1991)
+Kolibri | RU | f | Bes sakhara (1997)
+Venya D'rkin | RU | | Kryshkin dom (1996)
+Mashnin Band | RU | | Bomba (1998)
+Splean | RU | | Granatovyy albom (1998)
+Nike Borzov | RU | | Zanoza (2002); Supermen (2000)
+Ptitsa Yem | RU | | Davay zabudem o morali (2012)
+Petlya Pristrastiya | RU | | Fobos (2013); Vsem dovolen (2009)
+Krasnoznamyonnaya Diviziya Imeni Moyey Babushki | RU | | Uvy (2018)
+
+## Pop russe & post-soviétique | 1989-2025 | Pop, dance et chanson de l'espace post-soviétique, de la variété des années 90 à la nouvelle scène indépendante.
+Natalia Vetlitskaya | RU | f | Posmotri v glaza (1994)
+Leonid Agutin | RU | | Bosonogiy malchik (1994)
+Mikhail Krug | RU | | Zhigan-limon (1994)
+Ivanushki International | RU | | Konechno on (1996)
+Linda | RU | f | Vorona (1996)
+Boris Moiseev | RU | | Ditya poroka (1996)
+Mikhey i Dzhumandzhi | UA | | Suka lyubov (1999)
+Zhanna Aguzarova | RU | f | Russkiy albom (2000) > Bravo
+Hi-Fi | RU | fx | Pervyy kontakt (2000)
+Diskoteka Avariya | RU | | Manyaki (2001)
+5'Nizza | UA | | 5'Nizza (2003)
+MakSim | RU | f | Trudnyy vozrast (2007)
+Samoe Bolshoe Prostoe Chislo | RU | | Samoe Bolshoe Prostoe Chislo (2007)
+NRKTK | RU | | Planeta lyubov (2009)
+Pompeya | RU | | Tropical (2011)
+Ivan Dorn | UA | | Co'n'Dorn (2012); Randorn (2014)
+Ishome | RU | f | Confession (2013)
+Monatik | UA | | Zvuchit (2016)
+Griby | UA | | Dom na kolyosakh, Ch. 1 (2016)
+Monetochka | RU | f | Raskraski dlya vzroslykh (2018)
+Talnik | RU | | SIPS (2020)
+
+## Balkans & Europe de l'Est
+Okean Elzy | UA | | Tam, de nas nema (1998); Yanebibuv (2000)
+Vopli Vidopliassova | UA | | Muzika (1997)
+Zdob și Zdub | MD | | Hardcore moldovenesc (1997)
+
+# FAMILY Rock
+## Rock expérimental & avant-rock
+Sergey Kuryokhin | RU | | Vorobyinaya oratoriya (1993)
+
+# FAMILY Électronique
+## Witch house
+IC3PEAK | RU | fx | Skazka (2018)
+## Detroit techno
+Ken Ishii | JP | | Jelly Tones (1995)
+## Downtempo & nu jazz
+Hiroshi Fujiwara | JP | | Nothing Much Better to Do (1994)
+
+# FAMILY Classique moderne, expérimental & BO
+## Musique industrielle
+Maurizio Bianchi | IT | | Mectpyo Bakterium (1981)
+## Musique bruitiste (noise & power electronics)
+Violent Onsen Geisha | JP | | Nation of Rhythm Slaves (1996) > Merzbow
+Fushitsusha | JP | | Fushitsusha (1989)
+
+# FAMILY Pop
+## Eurodance
+Black Box | IT | | Dreamland (1990)
+
+## Rock japonais (années 60-80) | 1967-1989 | Group sounds, rock psychédélique et hard, folk-rock et rock de stade : le rock japonais avant les années 90.
+The Jacks | JP | | Jacks no Sekai (1968)
+Flower Travellin' Band | JP | | Satori (1971)
+Kenji Endo | JP | | Manzoku Dekiru Kana (1971)
+Zunou Keisatsu | JP | | Zunou Keisatsu 1 (1972)
+Murahachibu | JP | | Live (1973)
+Sadistic Mika Band | JP | fx | Kurofune (1974)
+Gedo | JP | | Gedo (1974)
+Yonin Bayashi | JP | | Isshoku Sokuhatsu (1974)
+Carol | JP | | Moetsukiru: Last Live (1975) > Eikichi Yazawa
+Carmen Maki & OZ | JP | fx | Carmen Maki & OZ (1975)
+Murasaki | JP | | Murasaki (1976)
+Creation | JP | | Pure Electric Soul (1977)
+Yuukadan | JP | | Seibun 59 Fun (1977)
+Eikichi Yazawa | JP | | Gold Rush (1978) > Carol
+Godiego | JP | | CM Song Graffiti (1978)
+Shigeru Izumiya | JP | | '80 no Ballad (1978)
+Sheena & the Rokkets | JP | fx | Shinkū Pack (1979)
+RC Succession | JP | | Rhapsody (1980); Covers (1988)
+Motoharu Sano | JP | | Someday (1982)
+The Street Sliders | JP | | Slider Joint (1983)
+The Roosters | JP | | Good Dreams (1984)
+Rebecca | JP | fx | Rebecca IV: Maybe Tomorrow (1985)
+Rosa Luxemburg | JP | | Puripuri (1986)
+Boøwy | JP | | Just a Hero (1986)
+Char | JP | | Psyche (1988)
+## City pop
+Yumi Arai | JP | f | Hikōki-gumo (1973)
+Sandii & the Sunsetz | JP | fx | Immigrants (1982)
+## Techno-pop japonais
+Ippu-Do | JP | | Lunatic Menu (1982)
+Moonriders | JP | | Aozora Hyakkei (1982)
+Jun Togawa | JP | f | Tamahime-sama (1984)
+Salon Music | JP | fx | La Paloma Show (1984)
+Towa Tei | JP | | Future Listening! (1994)
+Denki Groove | JP | | A (1997)
+## Shibuya-kei
+Hideki Kaji | JP | | Tea (1998)
+## J-rock & indie japonais
+Elephant Kashimashi | JP | | Elephant Kashimashi II (1988)
+Blankey Jet City | JP | | Bang! (1991)
+Spitz | JP | | Spitz (1991)
+Tama | JP | | Hirune (1991)
+Shonen Knife | JP | f | Let's Knife (1992)
+Buffalo Daughter | JP | fx | Captain Vapour Athletes (1996)
+Sunny Day Service | JP | | Tokyo (1996)
+Theatre Brook | JP | | Talisman (1996)
+Thee Michelle Gun Elephant | JP | | High Time (1996)
+Tamio Okuda | JP | | Matatabi (1998)
+Puffy AmiYumi | JP | f | Jet CD (1998) > Tamio Okuda
+
+## Folk & rock coréens | 1968-1999 | Le rock psychédélique de Shin Joong-hyun, le folk contestataire des années 70, le rock et la chanson militante des années 80.
+Kim Min-ki | KR | | Kim Min-ki (1971)
+Yang Hee-eun | KR | f | Yang Hee-eun Goun Norae Moeum (1971); 1991 (1991) > Kim Min-ki
+Han Dae-soo | KR | | Meolgo Meon Gil (1974); Muhandae (1989)
+Sanullim | KR | | Sanullim 1 (1977); Sanullim 2 (1978); Sanullim 3 (1978)
+Love and Peace | KR | | Handongan Tteumhaesseotji (1978)
+Jung Tae-chun | KR | | Siinui Maeul (1978); Ah, Daehanminguk (1990)
+Cho Dong-jin | KR | | Cho Dong-jin (1979)
+Small Giant | KR | | Jageungeoin 2 (1981)
+Magma (KR) | KR | | Magma (1981)
+Songolmae | KR | | Songolmae (1982)
+Kim Soo-chul | KR | | Kim Soo-chul 1 (1983)
+Noraereul Chatneun Saramdeul | KR | fx | Noraereul Chatneun Saramdeul 1 (1984); Noraereul Chatneun Saramdeul 2 (1989)
+Lee Jung-sun | KR | | 30dae (1985)
+Boohwal | KR | | Rock Will Never Die (1986); Remember (1987)
+Sinawe | KR | | Heavy Metal Sinawe (1986); Down and Up (1987)
+Eoddeonnal | KR | | 1960. 1965 (1986); Eoddeonnal II (1989)
+Poet and the Village Chief | KR | | Pureun Dot (1986); Sup (1988)
+Kim Hyun-sik | KR | | Kim Hyun-sik III (1986)
+Jeon In-kwon | KR | | 1979-1987 Chueok Deulgukhwa (1987); Jeon In-kwon (1988) > Deulgukhwa
+Han Young-ae | KR | f | Barabonda (1988)
+Sinchon Blues | KR | fx | Sinchon Blues (1988); Sinchon Blues II (1989) > Han Young-ae
+Dongmulwon | KR | | Dongmulwon (1988); Dubeonjjae Noraemoeum (1988)
+Spring Summer Fall Winter | KR | | Spring Summer Fall Winter (1988); Spring Summer Fall Winter 2 (1989)
+Dongseonambuk | KR | | Aju Oraedoen Gieokgwaui Jou (1988)
+Light and Salt | KR | | Light and Salt Vol. 1 (1990)
+Kang San-ae | KR | | Kang San-ae Vol. 0 (1992); Naneun Sachungi (1994)
+Kim Kwang-seok | KR | | Dasi Bureugi 1 (1993); Dasi Bureugi 2 (1995); Kim Kwang-seok Fourth (1994)
+Cho Dong-ik | KR | | Donggyeong (1994)
+N.EX.T | KR | | The Return of N.EX.T Part 1: The Being (1994)
+Ahn Chi-hwan | KR | | Ahn Chi-hwan 4 (1995)
+Crash (KR) | KR | | Endless Supply of Pain (1994)
+
+## Pop & indie coréens (avant la K-pop) | 1980-2010 | Ballades et pop d'auteur des années 80, puis rock indépendant et pop de Hongdae.
+Cho Yong-pil | KR | | Cho Yong-pil 1 (1980); Cho Yong-pil 7 (1985)
+Five Fingers | KR | | Five Fingers I (1985)
+Yoo Jae-ha | KR | | Sarang-hagi Ttaemune (1987)
+Lee Moon-sae | KR | | Lee Moon-sae 4 (1987); Lee Moon-sae 5 (1988)
+Kim Hyun-chul | KR | | Kim Hyun-chul Vol. 1 (1989)
+H2O (KR) | KR | | Oneul Naneun (1993)
+Strangers (KR) | KR | fx | Natseon Saramdeul (1993)
+U&I Blue | KR | | Nothing's Good Enough (1994); Cry... Our Wanna Be Nation! (1996)
+Lee Sang-eun | KR | f | Gongmudohaga (1995); Oeropgo Utgin Gage (1997)
+Ppippi Band | KR | fx | Munhwa Hyeongmyeong (1995)
+Panic (KR) | KR | | Panic (1995); Mit (1996)
+Unnine Ibalgwan | KR | | Bidulgineun Haneurui Jwi (1996); Huildam (1999)
+Noizegarden | KR | | Noizegarden (1996)
+Deli Spice | KR | | Deli Spice (1997)
+Jang Pil-soon | KR | f | Naui Woeroumi Neol Bureul Ttae (1997); Soony 6 (2002)
+Huckleberry Finn | KR | fx | 18-irui Suyoil (1998); Ollaengpioui Byeol (2004)
+Mi-seon-i | KR | | Drifting (1998)
+Roller Coaster | KR | fx | Ilsangdabansa (1999)
+Lucid Fall | KR | | Lucid Fall (2000)
+No Brain | KR | | Cheongnyeon Pokdo Maengjingga (2000)
+Brown Eyes | KR | | Brown Eyes (2001)
+Kim Doo-soo | KR | | Jayuhon (2002)
+Asoto Union | KR | | Sound Renovates a Structure (2003)
+Lee Seung-yeol | KR | | Inal, Ittae, Ijeumeume (2003)
+Lee Jang-hyuk | KR | | Lee Jang-hyuk Vol. 1 (2004)
+Mot | KR | | Non-Linear (2004)
+My Aunt Mary | KR | | Just Pop (2004)
+Clazziquai | KR | fx | Instant Pig (2004)
+Lee So-ra | KR | f | Nunsseopdal (2005)
+W & Whale | KR | fx | Where the Story Ends (2005)
+Second Moon | KR | | Second Moon (2005)
+
+# FAMILY Punk
+## Punk japonais
+Anarchy (JP) | JP | | Anarchy (1980)
+Friction (JP) | JP | | Atsureki (1980)
+INU | JP | | Meshi Kuuna! (1981)
+Jagatara | JP | | Nanban Torai (1982)
+Zelda | JP | f | Zelda (1982)
+Aburadako | JP | | Aburadako (1985)
+Newest Model | JP | | Pretty Radiation (1988)
+S.O.B. | JP | | What's the Truth? (1990)
+Hi-Standard | JP | | Angry Fist (1997)
+## 2 Tone & ska revival
+Tokyo Ska Paradise Orchestra | JP | | Tokyo Ska Paradise (1989)
+
+# FAMILY Metal
+## Metal japonais & kawaii metal
+Bow Wow | JP | | Warning from Stardust (1982)
+
+# FAMILY Reggae & Caraïbes
+## Reggae international & rocksteady tardif
+Mute Beat | JP | | Flower (1987)
+Almamegretta | IT | | Sanacore (1995)
+Africa Unite | IT | | Un sole che brucia (2000)
+## Dancehall
+Rankin Taxi | JP | | Wild de Iku zo (1991)
+
+# FAMILY Moyen-Orient, Maghreb & Asie
+## Enka & musiques traditionnelles japonaises
+Shoukichi Kina & Champloose | JP | | Shoukichi Kina & Champloose (1977)
+
+# FAMILY Hip-hop
+## Rap japonais & coréen
+Seiko Ito | JP | | Mess/Age (1989)
+Kan Takagi | JP | | Grass Roots (1992)
+Rip Slyme | JP | | Five (2001)
+Rino Latina II | JP | | Carnival of Rino (2001)
+Deux | KR | | Deuxism (1993); Force Deux (1995)
+DJ DOC | KR | | The Life... DOC Blues (2000)
+DJ Soulscape | KR | | 180g Beats (2000)
+Garion | KR | | Garion (2004)
+## Rap italien
+99 Posse | IT | fx | Curre curre guagliò (1993)
+## Rap allemand
+Absolute Beginner | DE | | Bambule (1998)
+Fischmob | DE | | Männer können seine Gefühle nicht zeigen (1995); Power (1998)
+Eins Zwo | DE | | Gefährliches Halbwissen (1999)
+## Rap conscient & politique
+Racionais MC's | BR | | Sobrevivendo no Inferno (1997); Nada como um Dia após o Outro Dia (2002)
+
+## Rap russe | 1997-2025 | Le rap russophone, de la première vague moscovite à la scène des années 2010.
+Dolphin | RU | | Ne v fokuse (1997); Glubina rezkosti (1999); Zvezda (2004)
+Detsl | RU | | Kto? Ty (2000)
+Kasta | RU | | Gromche vody, vyshe travy (2002)
+Krovostok | RU | | Reka krovi (2004)
+Smoky Mo | RU | | Kara-Te (2004)
+2H Company | RU | | Psikhokhirurgi (2005)
+Guf | RU | | Gorod dorog (2007)
+Noize MC | RU | | The Greatest Hits Vol. 1 (2008)
+4 Pozitsii Bruno | RU | | Ya zakazan (2014)
+LSP | BY | | Magic City (2015); Tragic City (2017)
+Scriptonite | KZ | | Dom s normalnymi yavleniyami (2015); Uroboros: Ulitsa 36 / Zerkala (2017)
+ATL | RU | | Marabu (2015)
+Kaspiyskiy Gruz | RU | | Storona A / Storona B (2015)
+Husky | RU | | Lyubimye pesni (voobrazhayemykh lyudey) (2017)
+Mnogoznaal | RU | | Gostinitsa Kosmos (2018)
+
+# FAMILY Amérique latine
+## Rock argentin (rock nacional) | 1966-2010 | Le rock chanté en espagnol né à Buenos Aires : psychédélisme, blues, progressif, punk et heavy, puis rock de stade et alternatif.
+Los Gatos | AR | | Los Gatos (1967); Rock de la mujer perdida (1970)
+Almendra | AR | | Almendra (1969); Almendra II (1970) > Luis Alberto Spinetta
+Manal | AR | | Manal (1970)
+Moris | AR | | Treinta minutos de vida (1970)
+Vox Dei | AR | | La Biblia (1971)
+Billy Bond y La Pesada del Rock and Roll | AR | | Billy Bond y La Pesada del Rock and Roll (1971)
+Pappo's Blues | AR | | Pappo's Blues Volumen 1 (1971); Pappo's Blues Volumen 2 (1972); Pappo's Blues Volumen 3 (1973)
+Pedro y Pablo | AR | | Conesa (1972)
+Aquelarre | AR | | Aquelarre (1972)
+Arco Iris | AR | | Sudamérica o el regreso a la aurora (1972)
+Color Humano | AR | | Color Humano (1972)
+Pescado Rabioso | AR | | Pescado 2 (1973) > Luis Alberto Spinetta
+Tanguito | AR | | Tango (1973)
+David Lebón | AR | | David Lebón (1973)
+Litto Nebbia | AR | | Muerte en la catedral (1973); Melopea (1974)
+Invisible | AR | | Invisible (1974); El jardín de los presentes (1976) > Luis Alberto Spinetta
+Miguel Abuelo | AR | | Miguel Abuelo & Nada (1975)
+La Máquina de Hacer Pájaros | AR | | Películas (1977) > Charly García
+Serú Girán | AR | | La grasa de las capitales (1979); Bicicleta (1980) > Charly García
+Virus | AR | | Wadu-Wadu (1981); Superficies de placer (1987)
+Riff | AR | | Contenidos (1982)
+Los Abuelos de la Nada | AR | | Los Abuelos de la Nada (1982); Vasos y besos (1983)
+Los Twist | AR | | La dicha en movimiento (1983)
+Los Violadores | AR | | Los Violadores (1983)
+V8 | AR | | Luchando por el metal (1983)
+Sumo | AR | | Divididos por la felicidad (1985); Llegando los monos (1986); After Chabón (1987)
+León Gieco | AR | | De Ushuaia a La Quiaca (1985)
+Fabiana Cantilo | AR | f | Detectives (1985)
+Patricio Rey y sus Redonditos de Ricota | AR | | Oktubre (1986); ¡Bang! ¡Bang! Estás liquidado (1989); Luzbelito (1996)
+Los Encargados | AR | | Silencio (1986)
+Fricción | AR | | Consumación o consumo (1986)
+Don Cornelio y la Zona | AR | | Don Cornelio y la Zona (1987)
+Ratones Paranoicos | AR | | Los chicos quieren rock (1988)
+Attaque 77 | AR | | El cielo puede esperar (1990)
+Rata Blanca | AR | | Magos, espadas y rosas (1990)
+Hermética | AR | | Ácido argentino (1991)
+Los Brujos | AR | | Fin de semana salvaje (1991)
+Los Pericos | AR | | Big Yuyo (1992)
+Los Visitantes | AR | | Salud universal (1992)
+Divididos | AR | | La era de la boludez (1993); Narigón del siglo (2000) > Sumo
+Peligrosos Gorriones | AR | | Peligrosos Gorriones (1993)
+Todos Tus Muertos | AR | | Dale aborigen (1994)
+2 Minutos | AR | | Valentín Alsina (1994)
+Los Auténticos Decadentes | AR | | Mi vida loca (1995)
+Illya Kuryaki and the Valderramas | AR | | Chaco (1995)
+Los Cafres | AR | | Instinto (1995)
+A.N.I.M.A.L. | AR | | El nuevo camino del hombre (1995)
+La Renga | AR | | Despedazado por mil partes (1996)
+Los Piojos | AR | | Tercer arco (1996)
+Andrés Calamaro | AR | | Alta suciedad (1997); Honestidad brutal (1999)
+Cienfuegos | AR | | NS/NC (1998)
+Bersuit Vergarabat | AR | | Libertinaje (1998)
+El Otro Yo | AR | fx | Abrecaminos (1999)
+Fun People | AR | | The Art(e) of Romance (1999)
+Catupecu Machu | AR | | Cuentos decapitados (2000)
+Babasónicos | AR | | Jessico (2001); Infame (2003)
+Leo García | AR | | Mar (2001)
+Mimí Maura | AR | f | Raíces de pasión (2001)
+Las Pelotas | AR | | Esperando el milagro (2003) > Sumo
+Intoxicados | AR | | No es sólo rock & roll (2003)
+Flopa-Manza-Minimal | AR | fx | Flopa-Manza-Minimal (2003)
+Miranda! | AR | fx | Sin restricciones (2004)
+Lucas Martí | AR | | Simplemente (2005)
+Estelares | AR | | Sistema nervioso central (2006)
+El Mató a un Policía Motorizado | AR | | Un millón de euros (2006)
+Massacre (AR) | AR | | El mamut (2007)
+
+## Rock brésilien (Jovem Guarda & BRock) | 1965-2005 | Du rock yé-yé de la Jovem Guarda au BRock des années 80 et à l'indie des années 2000.
+Roberto Carlos | BR | | Roberto Carlos em Ritmo de Aventura (1967); O Inimitável (1968); Roberto Carlos (1971)
+Erasmo Carlos | BR | | Carlos, Erasmo... (1971) > Roberto Carlos
+Raul Seixas | BR | | Krig-ha, Bandolo! (1973); Novo Aeon (1975)
+Blitz | BR | fx | As Aventuras da Blitz 1 (1982)
+Ultraje a Rigor | BR | | Nós Vamos Invadir Sua Praia (1985)
+Legião Urbana | BR | | Legião Urbana (1985); Dois (1986)
+RPM | BR | | Revoluções por Minuto (1985)
+Titãs | BR | | Cabeça Dinossauro (1986); Õ Blésq Blom (1989)
+Os Paralamas do Sucesso | BR | | Selvagem? (1986)
+Ira! | BR | | Vivendo e Não Aprendendo (1986); Psicoacústica (1988)
+Raimundos | BR | | Raimundos (1994)
+Jupiter Apple | BR | | A Sétima Efervescência (1997)
+O Rappa | BR | | Lado B Lado A (1999)
+Los Hermanos | BR | | Bloco do Eu Sozinho (2001); Ventura (2003)
+
+## MPB 70s
+Luiz Melodia | BR | | Pérola Negra (1973)
+Walter Franco | BR | | Revolver (1975)
+Banda Black Rio | BR | | Maria Fumaça (1977)
+Angela Ro Ro | BR | f | Angela Ro Ro (1979)
+Arrigo Barnabé | BR | | Clara Crocodilo (1980)
+Itamar Assumpção | BR | | Beleléu, Leléu, Eu (1980) > Arrigo Barnabé
+## Samba
+Aracy de Almeida | BR | f | Noel Rosa (1950)
+Dorival Caymmi | BR | | Canções Praieiras (1954); Caymmi e Seu Violão (1959)
+Nelson Cavaquinho | BR | | Nelson Cavaquinho (1973)
+Marisa Monte | BR | f | MM (1989); Verde, Anil, Amarelo, Cor-de-Rosa e Carvão (1994)
+## Bossa nova
+Elizeth Cardoso | BR | f | Canção do Amor Demais (1958)
+Tom Jobim | BR | | The Composer of Desafinado, Plays (1963); Wave (1967); Matita Perê (1973)
+Baden Powell | BR | | Os Afro-Sambas (1966)
+João Donato | BR | | A Bad Donato (1970); Quem É Quem (1973)
+## Forró, baião & mangue beat
+Mundo Livre S/A | BR | | Samba Esquema Noise (1994); Carnaval na Obra (1998)
+## Flamenco & nuevo flamenco
+Veneno | ES | | Veneno (1977) [groupe]
+Kiko Veneno | ES | | Échate un cantecito (1992) > Veneno
+## Rock latino (rock en español)
+Extremoduro | ES | | Agila (1996)

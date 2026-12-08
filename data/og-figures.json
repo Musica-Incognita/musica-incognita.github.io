@@ -1,8 +1,8 @@
 {
 "site": {
-"subgenres": 458,
-"artists": 4322,
-"albums": 7018,
+"subgenres": 467,
+"artists": 4712,
+"albums": 7482,
 "countries": 184
 },
 "families": {
@@ -58,7 +58,7 @@
 "indie-rock-2000s",
 "indie-rock-contemporain"
 ],
-"artists": 502
+"artists": 503
 },
 "punk": {
 "subs": [
@@ -96,7 +96,7 @@
 "emo-midwest-90s",
 "screamo-skramz"
 ],
-"artists": 297
+"artists": 307
 },
 "metal": {
 "subs": [
@@ -141,7 +141,7 @@
 "metal-japonais-kawaii-metal",
 "metal-avant-garde"
 ],
-"artists": 414
+"artists": 415
 },
 "electronique": {
 "subs": [
@@ -191,7 +191,7 @@
 "edm-electro-house",
 "deconstructed-club"
 ],
-"artists": 367
+"artists": 370
 },
 "drum-bass": {
 "subs": [
@@ -256,10 +256,11 @@
 "uk-hip-hop-road-rap",
 "rap-allemand",
 "rap-italien",
+"rap-russe",
 "rap-espagnol-latino",
 "rap-japonais-coreen"
 ],
-"artists": 351
+"artists": 379
 },
 "rap-francophone": {
 "subs": [
@@ -411,15 +412,18 @@
 "hyperpop-pc-music",
 "pop-latine",
 "kayokyoku",
+"rock-japonais-annees-60-80",
 "city-pop",
 "techno-pop-japonais",
 "shibuya-kei",
 "j-pop-idols",
 "j-rock-indie-japonais",
+"folk-rock-coreens",
+"pop-indie-coreens-avant-la-k-pop",
 "k-pop",
 "mandopop-cantopop"
 ],
-"artists": 409
+"artists": 517
 },
 "chanson-pop-francophone": {
 "subs": [
@@ -448,7 +452,7 @@
 "kompa-zouk",
 "mizik-rasin-musiques-haitiennes"
 ],
-"artists": 121
+"artists": 125
 },
 "amerique-latine": {
 "subs": [
@@ -467,6 +471,7 @@
 "choro",
 "samba",
 "bossa-nova",
+"rock-bresilien-jovem-guarda-brock",
 "tropicalia",
 "mpb-70s",
 "forro-baiao-mangue-beat",
@@ -474,11 +479,12 @@
 "sertanejo",
 "funk-carioca-pop-bresilienne-actuelle",
 "rock-latino-rock-en-espanol",
+"rock-argentin-rock-nacional",
 "rock-latino-chicano",
 "flamenco-nuevo-flamenco",
 "reggaeton-urbano-latino"
 ],
-"artists": 233
+"artists": 331
 },
 "afrique": {
 "subs": [
@@ -519,7 +525,7 @@
 "asie-du-sud-est-pacifique",
 "hawai-oceanie-autochtone"
 ],
-"artists": 122
+"artists": 123
 },
 "classique-moderne-experimental-bo": {
 "subs": [
@@ -537,7 +543,7 @@
 "musique-de-film",
 "musique-de-jeu-video"
 ],
-"artists": 150
+"artists": 153
 },
 "musiques-d-europe": {
 "subs": [
@@ -545,16 +551,19 @@
 "movida-chanson-espagnole",
 "musiques-bretonnes-regionales-de-france",
 "chanson-italienne-cantautori-canzone",
+"pop-italienne-musica-leggera",
+"rock-italien",
 "musiques-grecques-rebetiko-laiko-entekhno",
 "balkans-europe-de-l-est",
 "klezmer-musiques-juives-d-europe",
 "rock-russe-sovietique",
+"pop-russe-post-sovietique",
 "schlager",
 "rock-chanson-allemands",
 "neue-deutsche-welle",
 "folk-nordique-joik"
 ],
-"artists": 91
+"artists": 224
 },
 "musique-classique": {
 "subs": [

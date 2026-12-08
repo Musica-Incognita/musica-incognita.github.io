@@ -57,6 +57,7 @@ MusicBrainz ──────┴─ enrich.py ─→ data/cache/*.json, raw/*.j
 | Wikipédia, *List of best-selling albums* | Badge « Meilleures ventes » et classement agrégé (comme un classement généraliste) |
 | [gueuleuses.com](https://gueuleuses.com/) | Groupes metal et punk à chanteuses au chant saturé (sélection des plus connus) |
 | Catégories Wikipédia, MusicBrainz | Artistes non binaires (code `nb`) |
+| Classements nationaux (2026-12) : Rolling Stone Deutschland, Argentina, Brasil, Japan et Italia ; El País (top 10) ; Kyunghyang Shinmun & Gaseum Network (Corée) ; Afisha Daily (espace post-soviétique) | Repérage des artistes absents dans les scènes non anglophones (`27_classements_nationaux.txt`, sources en tête du fichier). Pas de badge ni de place dans le classement agrégé |
 
 Seuls l'artiste, le titre, l'année et la position sont repris des classements. La source est citée sur chaque badge
 et, avec un lien vers chaque liste (`CHART_URL` dans `build.py`), sur la page « À propos » du site.

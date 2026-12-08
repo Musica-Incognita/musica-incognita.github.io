@@ -1855,6 +1855,42 @@
   "shred-metal-neo-classique": [
    "Shred & neoclassical metal",
    "The virtuosos of the electric guitar: sweep-picked arpeggios, classical scales played at breakneck speed, instrumental rock and guitar heroes."
+  ],
+  "rock-italien": [
+   "Italian rock",
+   "Stadium rock, new wave, Emilian punk and indie: rock sung in Italian."
+  ],
+  "pop-italienne-musica-leggera": [
+   "Italian pop (musica leggera)",
+   "The voices and hits of Italian popular song, from Celentano to Tiziano Ferro."
+  ],
+  "pop-russe-post-sovietique": [
+   "Russian & post-Soviet pop",
+   "Pop, dance and song from the post-Soviet world, from 90s variety to the new independent scene."
+  ],
+  "rock-japonais-annees-60-80": [
+   "Japanese rock (1960s-80s)",
+   "Group sounds, psychedelic and hard rock, folk rock and arena rock: Japanese rock before the 1990s."
+  ],
+  "folk-rock-coreens": [
+   "Korean folk & rock",
+   "Shin Joong-hyun's psychedelic rock, the protest folk of the 70s, and the rock and activist songs of the 80s."
+  ],
+  "pop-indie-coreens-avant-la-k-pop": [
+   "Korean pop & indie (before K-pop)",
+   "Ballads and singer-songwriter pop of the 80s, then independent rock and Hongdae pop."
+  ],
+  "rap-russe": [
+   "Russian-language rap",
+   "Russian-language rap, from the first Moscow wave to the 2010s scene."
+  ],
+  "rock-argentin-rock-nacional": [
+   "Argentine rock (rock nacional)",
+   "Rock sung in Spanish, born in Buenos Aires: psychedelia, blues, progressive, punk and heavy, then stadium and alternative rock."
+  ],
+  "rock-bresilien-jovem-guarda-brock": [
+   "Brazilian rock (Jovem Guarda & BRock)",
+   "From the yé-yé rock of the Jovem Guarda to 80s BRock and 2000s indie."
   ]
  },
  "countries": {
