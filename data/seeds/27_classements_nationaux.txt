@@ -22,7 +22,7 @@ Abwärts | DE | | Amok Koma (1980) > Fehlfarben
 
 ## Movida & chanson espagnole
 Sisa | ES | | Qualsevol nit pot sortir el sol (1975)
-Manel | ES | | 10 milles per veure una bona armadura (2011)
+Manel | ES | m | 10 milles per veure una bona armadura (2011)
 
 ## Chanson italienne (cantautori & canzone)
 Rino Gaetano | IT | m | Mio fratello è figlio unico (1976)
@@ -69,7 +69,7 @@ Baustelle | IT | fx | La malavita (2005)
 Offlaga Disco Pax | IT | m | Socialismo tascabile (2005)
 Perturbazione | IT | fx | In circolo (2002)
 Le Luci della Centrale Elettrica | IT | m | Canzoni da spiaggia deturpata (2008)
-Giardini di Mirò | IT | | Punk... Not Diet! (2003)
+Giardini di Mirò | IT | m | Punk... Not Diet! (2003)
 Tre Allegri Ragazzi Morti | IT | m | La testa indipendente (2001)
 Gaznevada | IT | m | Sick Soundtrack (1979)
 Skiantos | IT | m | Kinotto (1979)
@@ -110,13 +110,13 @@ DDT | RU | m | Aktrisa Vesna (1992) > Kino
 Agatha Christie | RU | m | Opium (1994); Pozornaya zvezda (1993)
 Bravo | RU | fx | Na perekryostkakh vesny (1996); Moskovskiy bit (1993)
 Boris Grebenshchikov | RU | m | Russkiy albom (1992) > Akvarium
-Egor i Opizdenevshie | RU | | Sto let odinochestva (1992) > Grazhdanskaya Oborona
+Egor i Opizdenevshie | RU | fx | Sto let odinochestva (1992) > Grazhdanskaya Oborona
 Yanka Dyagileva | RU | f | Styd i sram (1991) > Grazhdanskaya Oborona
 Korol i Shut | RU | m | Kamnem po golove (1996)
 Nol | RU | | Pesnya o bezotvetnoy lyubvi k Rodine (1991); Polundra! (1994)
-Zvuki Mu | RU | | Grubyy zakat (1995); Transnadezhnost (1991)
-Kirpichi | RU | | Kirpichi tyazhely (1997)
-Tequilajazzz | RU | | Tsellyuloid (1998); Virus (1997)
+Zvuki Mu | RU | m | Grubyy zakat (1995); Transnadezhnost (1991)
+Kirpichi | RU | m | Kirpichi tyazhely (1997)
+Tequilajazzz | RU | m | Tsellyuloid (1998); Virus (1997)
 Khimera | RU | | Zudwa (1997)
 Leningrad | RU | fx | Dachniki (2000)
 Leonid Fyodorov | RU | m | Lilovyy den (2003); Tayal (2005) > Auktyon

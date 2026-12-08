@@ -9,7 +9,7 @@ The Surfaris | US | m | Wipe Out (1963)
 The Chantays | US | m | Pipeline (1963)
 Jan and Dean | US | m | Surf City and Other Swingin' Cities (1963)
 The Trashmen | US | m | Surfin' Bird (1964)
-Man or Astro-man? | US | | Is It... Man or Astro-man? (1993)
+Man or Astro-man? | US | fx | Is It... Man or Astro-man? (1993)
 Los Straitjackets | US | m | The Utterly Fantastic and Totally Unbelievable Sound of Los Straitjackets (1995)
 @The Beach Boys
 
@@ -112,7 +112,7 @@ Flogging Molly | US | fx | Drunken Lullabies (2002)
 @Against Me!
 Gogol Bordello | US | fx | Gypsy Punks: Underdog World Strike (2005)
 Mischief Brew | US | m | Smash the Windows (2005)
-AJJ | US | | People Who Can Eat People Are the Luckiest People in the World (2007)
+AJJ | US | m | People Who Can Eat People Are the Luckiest People in the World (2007)
 The Pogues
 Violent Femmes
 

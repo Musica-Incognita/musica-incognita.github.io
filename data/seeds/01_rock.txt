@@ -31,7 +31,7 @@ The Seeds | US | m | The Seeds (1966); A Web of Sound (1966)
 The Standells | US | m | Dirty Water (1966)
 ? and the Mysterians | US | m | 96 Tears (1966)
 The Shadows of Knight | US | m | Gloria (1966)
-The Monks | DE | | Black Monk Time (1966)
+The Monks | DE | m | Black Monk Time (1966)
 The Kingsmen | US | m | The Kingsmen in Person (1963, live)
 
 ## Rock psychédélique | 1966-1970 | Sons saturés, effets, longues improvisations, contre-culture.
@@ -158,7 +158,7 @@ Kraftwerk | DE | m | Trans-Europe Express (1977); The Man-Machine (1978); Autoba
 Amon Düül II | DE | fx | Yeti (1970); Tanz der Lemminge (1971)
 Harmonia | DE | m | Musik von Harmonia (1974); Deluxe (1975)
 Cluster | DE | m | Zuckerzeit (1974); Sowiesoso (1976)
-Ash Ra Tempel | DE | | Ash Ra Tempel (1971); Schwingungen (1972); Join Inn (1973)
+Ash Ra Tempel | DE | fx | Ash Ra Tempel (1971); Schwingungen (1972); Join Inn (1973)
 La Düsseldorf | DE | m | La Düsseldorf (1976); Viva (1978)
 
 # FAMILY Punk
@@ -314,7 +314,7 @@ Martin Dupont | FR | fx | Just Because (1987)
 Clan of Xymox | NL | fx | Clan of Xymox (1985); Medusa (1986)
 Lebanon Hanover | DE | fx | Tomb for Two (2012); Besides the Abyss (2015)
 Boy Harsher | US | fx | Yr Body Is Nothing (2016); Careful (2019)
-Drab Majesty | US | | The Demonstration (2017); Careless (2015)
+Drab Majesty | US | m | The Demonstration (2017); Careless (2015)
 Marie Davidson | CA | f | Working Class Woman (2018); City of Clowns (2024); Adieux au dancefloor (2016)
 
 # FAMILY Rock
@@ -398,7 +398,7 @@ Primal Scream | GB | fx | Screamadelica (1991); XTRMNTR (2000); Vanishing Point 
 The Charlatans | GB | m | Some Friendly (1990); Tellin' Stories (1997)
 Inspiral Carpets | GB | m | Life (1990)
 New Order | GB | fx | Power, Corruption & Lies (1983); Technique (1989); Low-Life (1985) > Joy Division, Depeche Mode, Pet Shop Boys
-James | GB | | Laid (1993); Gold Mother (1990)
+James | GB | fx | Laid (1993); Gold Mother (1990)
 
 ## Jangle pop & indie pop | 1980-2000 | Guitares claires, mélancolie lettrée, C86 et Sarah Records.
 The Smiths | GB | m | The Queen Is Dead (1986); The Smiths (1984); Meat Is Murder (1985) > Morrissey, The Cure, Belle and Sebastian

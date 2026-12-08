@@ -60,9 +60,9 @@ Buckwheat Zydeco | US | | On a Night Like This (1987)
 Lost Bayou Ramblers | US | m | Kalenda (2017)
 
 ## Neofolk | 1990-2009 | Guitares acoustiques martiales, percussions et imagerie païenne : le folk sombre issu de l'industriel.
-Sol Invictus | GB | | Trees in Winter (1990)
+Sol Invictus | GB | fx | Trees in Winter (1990)
 Death in June | GB | m | But, What Ends When the Symbols Shatter? (1992)
-Current 93 | GB | | Thunder Perfect Mind (1992)
+Current 93 | GB | fx | Thunder Perfect Mind (1992)
 Rome | LU | m | Flowers from Exile (2009)
 
 ## Anti-folk | 2001-2006 | Le folk new-yorkais débraillé et drôle, né en réaction au sérieux des songwriters.
@@ -134,6 +134,6 @@ Linton Kwesi Johnson
 
 ## Mizik rasin & musiques haïtiennes | 1991-2016 | Le vaudou haïtien électrifié : tambours rara, chants rituels et rock, porté par la contestation politique.
 @Boukman Eksperyans
-Boukan Ginen | HT | | Jou a rive (1995)
+Boukan Ginen | HT | fx | Jou a rive (1995)
 RAM | HT | fx | Aïbobo (1993)
 Lakou Mizik | HT | | Wa Di Yo (2016)

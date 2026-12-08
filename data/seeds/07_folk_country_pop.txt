@@ -126,7 +126,7 @@ CocoRosie | US | f | La maison de mon rêve (2004); Noah's Ark (2005)
 Animal Collective | US | m | Merriweather Post Pavilion (2009); Feels (2005); Sung Tongs (2004)
 Espers | US | fx | Espers (2004); II (2006)
 Six Organs of Admittance | US | | School of the Flower (2005)
-Vetiver | US | | Vetiver (2004)
+Vetiver | US | fx | Vetiver (2004)
 Faun Fables | US | fx | Family Album (2004)
 
 ## Indie folk | 2005-2025 | Folk intimiste, harmonies et chalets isolés.

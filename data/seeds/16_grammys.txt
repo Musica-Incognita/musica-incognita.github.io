@@ -12,7 +12,7 @@ Laufey | IS | f | Everything I Know About Love (2022); Bewitched (2023); A Matte
 ## Pop latine
 José Feliciano | PR | m | Feliciano! (1968); Me Enamoré (1982)
 Jon Secada | CU | m | Jon Secada (1992); Amor (1995)
-Juan Luis Guerra | DO | | Ojalá Que Llueva Café (1989); Bachata Rosa (1990); La Llave de Mi Corazón (2007)
+Juan Luis Guerra | DO | m | Ojalá Que Llueva Café (1989); Bachata Rosa (1990); La Llave de Mi Corazón (2007)
 ## New age & musiques celtiques
 Paul Winter | US | | Icarus (1972); Common Ground (1978); Celtic Solstice (1999)
 Peter Kater | US | | Dancing on Water (2016); Wings (2018)
@@ -87,7 +87,7 @@ Charlie Haden | US | | Liberation Music Orchestra (1970); Nocturne (2001); Land 
 Dave Holland | GB | | Conference of the Birds (1973); What Goes Around (2002); Overtime (2005)
 ## Jazz contemporain américain
 Jon Batiste | US | | Hollywood Africans (2018); We Are (2021); World Music Radio (2023)
-Snarky Puppy | US | | We Like It Here (2014); Sylva (2015); Culcha Vulcha (2016)
+Snarky Puppy | US | m | We Like It Here (2014); Sylva (2015); Culcha Vulcha (2016)
 Christian McBride | US | | Gettin' to It (1995); The Good Feeling (2011); Bringin' It (2017)
 Maria Schneider | US | f | Concert in the Garden (2004); The Thompson Fields (2015); Data Lords (2020)
 Terri Lyne Carrington | US | f | The Mosaic Project (2011); Money Jungle: Provocative in Blue (2013); New Standards Vol. 1 (2022)

@@ -57,7 +57,7 @@ Cabaret Voltaire | GB | m | Red Mecca (1981); The Voice of America (1980); The C
 Einstürzende Neubauten | DE | m | Halber Mensch (1985); Kollaps (1981); Zeichnungen des Patienten O.T. (1983)
 Coil | GB | m | Horse Rotorvator (1986); Love's Secret Domain (1991); Scatology (1984)
 SPK | AU | fx | Leichenschrei (1982)
-Test Dept | GB | | Beating the Retreat (1984)
+Test Dept | GB | m | Beating the Retreat (1984)
 Chris & Cosey | GB | fx | Trance (1982); Songs of Love & Lust (1984)
 
 # FAMILY Électronique
@@ -93,7 +93,7 @@ Chuck Person | US | | Chuck Person's Eccojams Vol. 1 (2010)
 ## Chillwave | 2009-2012 | Synthés délavés, nostalgie estivale, production lo-fi.
 Toro y Moi | US | | Causers of This (2010); Underneath the Pine (2011); Anything in Return (2013)
 Washed Out | US | | Within and Without (2011); Life of Leisure (2009, EP)
-Neon Indian | US | | Psychic Chasms (2009); Era Extraña (2011)
+Neon Indian | US | fx | Psychic Chasms (2009); Era Extraña (2011)
 Memory Tapes | US | | Seek Magic (2009)
 Small Black | US | m | New Chain (2010)
 
@@ -163,7 +163,7 @@ DJ Pierre | US | | Masterpiece (1990)
 Hardfloor | DE | m | TB Resuscitation (1993)
 Armando | US | | One Track Mind (1988)
 Bam Bam | US | | Where's Your Child? (1988, single)
-The Shamen | GB | | En-Tact (1990); Boss Drum (1992)
+The Shamen | GB | fx | En-Tact (1990); Boss Drum (1992)
 
 ## House new-yorkaise & garage house | 1986-1998 | La house soulful et gospel de New York et du New Jersey, grandes divas.
 Masters at Work | US | m | Our Time Is Coming (2002); The Album (1991)
@@ -207,7 +207,7 @@ Model 500 | US | m | Deep Space (1995); Sonic Sunset (1994) > Cybotron
 Derrick May | US | | Innovator (1996, compil)
 Kevin Saunderson | US | | Faces & Phases (1996, compil)
 Jeff Mills | US | | Waveform Transmission Vol. 1 (1992); Waveform Transmission Vol. 3 (1994); Metropolis (2000)
-Underground Resistance | US | | Interstellar Fugitives (1998); Revolution for Change (1992)
+Underground Resistance | US | m | Interstellar Fugitives (1998); Revolution for Change (1992)
 Carl Craig | US | | More Songs About Food and Revolutionary Art (1997); Landcruising (1995)
 Robert Hood | US | | Minimal Nation (1994, EP); Nighttime World Vol. 1 (1995)
 Octave One | US | m | The Collective (2000)
@@ -267,7 +267,7 @@ Emma Hewitt | AU | f | Burn the Sky Down (2012)
 Hallucinogen | GB | | Twisted (1995); The Lone Deranger (1997)
 Infected Mushroom | IL | m | Classical Mushroom (2000); The Gathering (1999); B.P. Empire (2001)
 Astral Projection | IL | m | Trust in Trance (1996); Dancing Galaxy (1997)
-Juno Reactor | GB | | Bible of Dreams (1997); Transmissions (1993)
+Juno Reactor | GB | fx | Bible of Dreams (1997); Transmissions (1993)
 Shpongle | GB | m | Are You Shpongled? (1998); Tales of the Inexpressible (2001)
 Man With No Name | GB | | Moment of Truth (1996)
 X-Dream | DE | m | The Frog (1996)
@@ -377,7 +377,7 @@ Thievery Corporation | US | m | The Mirror Conspiracy (2000); Sounds from the Th
 Bonobo | GB | | Black Sands (2010); Migration (2017); Days to Come (2006)
 Zero 7 | GB | m | Simple Things (2001); When It Falls (2004)
 Nightmares on Wax | GB | m | Smokers Delight (1995); Carboot Soul (1999)
-The Cinematic Orchestra | GB | | Ma Fleur (2007); Every Day (2002)
+The Cinematic Orchestra | GB | m | Ma Fleur (2007); Every Day (2002)
 Lemon Jelly | GB | m | Lost Horizons (2002)
 @St Germain
 @Air

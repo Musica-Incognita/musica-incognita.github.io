@@ -25,9 +25,9 @@ Nina Hagen Band | DE | fx | Nina Hagen Band (1978); Unbehagen (1979)
 ## Dance-punk & disco-punk | 1980-2010 | Basse funk, cowbell et guitares punk : de la No Wave new-yorkaise à DFA.
 LCD Soundsystem | US | fx | Sound of Silver (2007); LCD Soundsystem (2005); This Is Happening (2010)
 Liquid Liquid | US | m | Liquid Liquid (1997, compil)
-A Certain Ratio | GB | | To Each... (1981); Sextet (1982)
+A Certain Ratio | GB | fx | To Each... (1981); Sextet (1982)
 The Rapture | US | m | Echoes (2003)
-!!! | US | | Louden Up Now (2004)
+!!! | US | fx | Louden Up Now (2004)
 CSS | BR | fx | Cansei de Ser Sexy (2005)
 Arthur Russell | US | | World of Echo (1986); Calling Out of Context (2004, compil); Another Thought (1994)
 The Pop Group | GB | m | Y (1979); For How Much Longer Do We Tolerate Mass Murder? (1980)
@@ -74,7 +74,7 @@ The Cranberries | IE |
 
 # FAMILY Amérique latine
 ## Rock latino & chicano | 1966-1995 | Rock et rythmes latins de la côte Ouest américaine.
-Santana | US | | Abraxas (1970); Santana (1969); Santana III (1971)
+Santana | US | fx | Abraxas (1970); Santana (1969); Santana III (1971)
 Los Lobos | US | m | How Will the Wolf Survive? (1984); Kiko (1992)
 War | US |
 Malo | US | m | Malo (1972)
@@ -123,7 +123,7 @@ Loreena McKennitt | CA | f | The Mask and Mirror (1994); The Book of Secrets (19
 Kitaro | JP | m | Silk Road (1980)
 Andreas Vollenweider | CH | | Caverna Magica (1982); White Winds (1984)
 Deep Forest | FR | m | Deep Forest (1992); Boheme (1995)
-Enigma | DE | | MCMXC a.D. (1990); The Cross of Changes (1993)
+Enigma | DE | fx | MCMXC a.D. (1990); The Cross of Changes (1993)
 Constance Demby | US | f | Novus Magnificat (1986)
 @Vangelis
 @Dead Can Dance
@@ -193,7 +193,7 @@ Anita Baker | US | f | Rapture (1986); Giving You the Best That I Got (1988)
 Mariah Carey | US | f | The Emancipation of Mimi (2005); Butterfly (1997); Daydream (1995)
 The Isley Brothers | US | m | 3 + 3 (1973); The Heat Is On (1975); Between the Sheets (1983)
 Patrice Rushen | US | f | Straight from the Heart (1982); Pizzazz (1979)
-Change | IT | | The Glow of Love (1980)
+Change | IT | fx | The Glow of Love (1980)
 Smokey Robinson | US | | A Quiet Storm (1975)
 Stephanie Mills | US | f | Sweet Sensation (1980)
 Evelyn "Champagne" King | US | f | Get Loose (1982)

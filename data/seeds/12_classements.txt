@@ -202,7 +202,7 @@ My Morning Jacket | US | m | * groupe
 Mystery Jets | GB | m | * groupe
 Rilo Kiley | US | fx | * groupe
 Stephen Malkmus | US |  | * solo
-Ted Leo and the Pharmacists | US |  | * groupe
+Ted Leo and the Pharmacists | US | fx | * groupe
 The Coral | GB | m | * groupe
 The Hold Steady | US | m | * groupe
 The Thermals | US | fx | * groupe
@@ -231,7 +231,7 @@ Beat Happening | US | fx | * groupe
 Real Estate | US | m | * groupe
 The Clean | NZ | m | * groupe
 The Clientele | GB | fx | * groupe
-The House Of Love | GB |  | * groupe
+The House Of Love | GB | m | * groupe
 The La’s | GB | m | * groupe
 The Wedding Present | GB | fx | * groupe
 ## Krautrock
