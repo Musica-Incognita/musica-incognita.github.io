@@ -41,11 +41,11 @@ ALLOWED_PROPS = {"grid-area", "unicode-range"}
 
 DOM_ROUTES = ["?lang=fr#/", "?lang=en#/f/rock", "?lang=fr#/g/british-invasion", "?lang=fr#/a/the-beatles",
               "?lang=en#/classements", "?lang=fr&country=FR&dec=1970#/", "?lang=fr&sty=jungle#/a/goldie",
-              "?lang=en#/a-propos"]
+              "?lang=en#/a-propos", "?lang=fr#/api"]
 SHOTS = [("1400,1000", "", "?lang=fr#/a/the-beatles"), ("1400,1000", "", "?lang=fr#/"),
          ("1400,1000", "--force-dark-mode", "?lang=fr#/"), ("1400,1000", "--force-dark-mode", "?lang=fr#/g/british-invasion"),
          ("1400,1000", "", "?lang=fr#/classements"), ("1400,1000", "", "?lang=fr&country=FR#/f/rock"),
-         ("1400,1000", "", "?lang=en#/a-propos"), ("400,1000", "", "?lang=fr#/a/the-beatles"),
+         ("1400,1000", "", "?lang=en#/a-propos"), ("1400,1000", "", "?lang=en#/api"), ("400,1000", "", "?lang=fr#/a/the-beatles"),
          ("400,1000", "--force-dark-mode", "?lang=fr#/classements")]
 # adresses à risque : paramètres inconnus ou forgés, identifiants absents ou mal encodés. Chaque page doit s'afficher
 # sans erreur JavaScript, et aucune valeur de l'URL ne doit arriver telle quelle dans la page.
@@ -207,7 +207,7 @@ def file_checks(site):
     if site != ROOT and db.exists():  # pages par adresse (depuis la réorganisation en _site/)
         d = json.loads(db.read_text(encoding="utf-8"))
         want = {""} | {f"f/{x['id']}" for x in d["families"]} | {f"g/{x['id']}" for x in d["subgenres"]} \
-            | {f"a/{x['id']}" for x in d["artists"]} | {"classements", "a-propos"}
+            | {f"a/{x['id']}" for x in d["artists"]} | {"classements", "a-propos", "api"}
         bad = [f"/{w}/ absente" for w in sorted(want) if not (site / w / "index.html").exists()]
         for w in sorted(want):
             f = site / w / "index.html"
@@ -326,7 +326,9 @@ def path_mode(site):
     srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), handler)
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     base = f"http://127.0.0.1:{srv.server_address[1]}"
-    norm = lambda h: re.sub(r'href="/((?:[afg]|classements|a-propos)[^"]*?)/?"', lambda m: f'href="#/{m.group(1)}"', h).replace('href="/"', 'href="#/"')
+    # liens de page : /a/x/ en ligne, #/a/x en file:// ; fichiers de l'API : /api/….json en ligne, api/….json en file://
+    norm = lambda h: re.sub(r'href="/((?:[afg]|classements|a-propos|api)[^"]*?)/?"', lambda m: f'href="#/{m.group(1)}"',
+                            re.sub(r'href="/(api/[^"]+\.json)"', r'href="\1"', h)).replace('href="/"', 'href="#/"')
     try:
         print("== Mode en ligne (vraies adresses) comparé au mode file://")
         same = 0

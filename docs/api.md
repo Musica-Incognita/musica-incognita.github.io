@@ -1,5 +1,7 @@
 # API statique (lecture seule)
 
+Page de présentation sur le site : https://musica-incognita.github.io/api/ (`apiPage()` dans `src/app.js`).
+
 Le site publie ses données en JSON sous `https://musica-incognita.github.io/api/`. Ce sont des fichiers écrits à
 chaque construction par `scripts/api.py` (appelé par `build.py`) : seulement des requêtes GET, sans paramètres (une
 adresse `?…` renvoie le même fichier), sans authentification. GitHub Pages répond avec

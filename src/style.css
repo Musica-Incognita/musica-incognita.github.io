@@ -42,7 +42,7 @@
   --rainbow:linear-gradient(90deg,var(--fcl),var(--fcl));
   --logo:url(logo.svg);  /* assets/logo.svg, généré par scripts/logo.py ; chemin relatif à assets/app.css */
   /* polices et texte */
-  --disp:"Archivo",system-ui,sans-serif;--flag:"Twemoji Country Flags";--txt:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --disp:"Archivo",system-ui,sans-serif;--flag:"Twemoji Country Flags";--txt:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
   --t-2xs:11px;--t-xs:12px;--t-sm:13px;--t-ui:14px;--t-body:15px;--t-lead:16px;--t-md:18px;--t-lg:22px;
   --t-xl:clamp(24px,2.6vw,36px);--t-2xl:clamp(30px,4.2vw,46px);--t-3xl:clamp(32px,4.6vw,56px);
   --fw-regular:400;--fw-medium:500;--fw-semibold:600;--fw-bold:700;--fw-black:800;
@@ -256,6 +256,9 @@ aside label.chk:has(#fCanon){margin-top:var(--s-3)}
 .clip p.lead{margin:0;max-width:none}
 .portal .clip{--clip:calc(var(--s-3) + 2 * var(--lh-body) * var(--t-sm) + var(--s-1));margin:0}
 /* ---------- tableaux ---------- */
+code{padding:0 var(--s-1);border-radius:var(--r-sm);background:var(--box);font:var(--t-sm)/var(--lh-body) var(--mono)}
+pre.code{margin:var(--s-2) 0 var(--s-4);padding:var(--s-3) var(--s-4);overflow-x:auto;border:var(--bw) solid var(--line);border-radius:var(--r-md);background:var(--box)}
+pre.code code{padding:0;background:none}
 table.wt{width:100%;margin:var(--s-2) 0 var(--s-4);border-collapse:collapse;font-size:var(--t-ui)}
 table.wt th{padding:var(--s-2) var(--row-p,var(--s-3));border-bottom:var(--bw) solid var(--line);font:var(--fw-semibold) var(--t-sm) var(--txt);color:var(--mut);text-align:left}
 table.wt td{padding:var(--row-p,var(--s-3));border-bottom:var(--bw) solid var(--line);text-align:left;vertical-align:top}

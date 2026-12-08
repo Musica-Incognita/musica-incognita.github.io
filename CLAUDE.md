@@ -16,13 +16,14 @@ Mettre ces documents à jour avec le code.
   `assets/app.css`, `assets/app.js` (copies), `assets/db.js` (`window.MI_DB = {…}`), `404.html` (depuis
   `src/404.html`, chemins absolus) et le catalogue `docs/design-system/catalogue.html` (`scripts/catalogue.py`).
   `src/index.html` est le gabarit de toutes les pages : `pages()` dans `build.py` écrit une page par adresse
-  (accueil, `/f/<famille>/`, `/g/<sous-genre>/`, `/a/<artiste>/`, `/classements/`, `/a-propos/` : environ 4 800)
+  (accueil, `/f/<famille>/`, `/g/<sous-genre>/`, `/a/<artiste>/`, `/classements/`, `/a-propos/`, `/api/` : environ 4 800)
   avec titre, description et image d'aperçu en anglais (marqueurs `__TITLE__`, `__OGTITLE__`, `__DESC__`, `__URL__`,
   `__IMAGE__`, `__IMAGEALT__` ; `__BASE__` : chemins relatifs à la racine, absolus ailleurs), plus `robots.txt`.
   Pas d'indexation par les moteurs de recherche (choix de l'utilisateur) : `robots.txt` exclut leurs robots
   (`SEARCH_BOTS` dans `build.py`) sans bloquer les robots d'aperçu de liens, et chaque page porte
   `<meta name="robots" content="noindex">`. Pas de sitemap. API statique en lecture seule : `_site/api/*.json`
-  (`scripts/api.py`, format dans `docs/api.md` ; incrémenter `VERSION` à tout changement de format). En local : `python3 scripts/make.py serve` (vraies adresses), ou `_site/index.html` par double-clic
+  (`scripts/api.py`, format dans `docs/api.md` ; incrémenter `VERSION` à tout changement de format), présentée par
+  la page `#/api` (`apiPage()`, servie sur `/api/` à côté des fichiers ; la tenir à jour avec le format). En local : `python3 scripts/make.py serve` (vraies adresses), ou `_site/index.html` par double-clic
   (`file://`, routes en `#/…`). Scripts classiques (pas de `fetch` ni de modules).
 - La base intégrée est compacte (`compact()` dans `build.py` : artistes désignés par leur numéro, champs inutilisés
   par la page retirés) ; `unpack()` en tête de `src/app.js` rétablit la structure de `data/db.json`,
@@ -59,7 +60,7 @@ ne pas oublier :
 ## Interface
 
 - JS vanilla. Le code raisonne sur des routes `#/`, `#/f/<famille>`, `#/g/<sous-genre>`, `#/a/<artiste>`,
-  `#/classements`, `#/a-propos` (`route()`), et écrit ses liens ainsi. En ligne (`PATHS`), l'adresse visible est un
+  `#/classements`, `#/a-propos`, `#/api` (`route()`), et écrit ses liens ainsi. En ligne (`PATHS`), l'adresse visible est un
   vrai chemin (`/a/<artiste>/`) : `fixLinks()` réécrit les liens, `go()` navigue par l'historique sans recharger, un
   ancien lien en `#/…` est converti. En `file://`, l'adresse garde le `#`. Toujours naviguer avec `go()`, jamais
   `location.hash`.

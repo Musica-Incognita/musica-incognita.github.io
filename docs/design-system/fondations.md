@@ -129,6 +129,7 @@ Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 | `--disp` | `"Archivo", system-ui, sans-serif` (titres, chiffres) |
 | `--txt` | `"Inter", system-ui, -apple-system, "Segoe UI", sans-serif` (texte) |
 | `--flag` | `"Twemoji Country Flags"` (drapeaux seulement) |
+| `--mono` | `ui-monospace, "SF Mono", Menlo, Consolas, monospace` (code : polices du système, aucun téléchargement) |
 
 Polices auto-hébergées dans `src/static/assets/fonts/` (servies sur `assets/fonts/`) (aucune requête vers Google), déclarées par les `@font-face` en tête de
 `src/style.css` : fichiers variables, un par alphabet (latin, latin étendu, vietnamien ; plus cyrillique et grec pour

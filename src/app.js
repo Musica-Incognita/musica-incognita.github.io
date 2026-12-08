@@ -334,7 +334,50 @@ function aboutPage() {
   <h3>${T('Mise à jour', 'Updates')}</h3>
   <p>${d ? T(`Données mises à jour le ${d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}.`,
     `Data updated on ${d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}.`) : ''}
-  ${T('Code source et historique', 'Source code and history')} : ${ext(REPO, 'GitHub')}.</p>`;
+  ${T('Code source et historique', 'Source code and history')} : ${ext(REPO, 'GitHub')}.
+  ${T('Données en JSON', 'Data as JSON')} : <a href="#/api">API</a>.</p>`;
+}
+// documentation de l'API statique (scripts/api.py, docs/api.md) ; les fichiers sont servis à côté de cette page
+function apiPage() {
+  const base = 'https://musica-incognita.github.io/api/', href = p => (PATHS ? '/api/' : 'api/') + p;
+  const u = (p, label) => `<a href="${href(p)}"><code>${esc(label || '/api/' + p)}</code></a>`;
+  const ends = [
+    ['index.json', T('Version, licence, chiffres ; listes des familles, sous-genres, artistes et pays ; anciens identifiants (<code>aliases</code>)', 'Version, license, figures; lists of families, subgenres, artists and countries; former identifiers (<code>aliases</code>)')],
+    ['families/rock.json', T('Une famille et ses sous-genres', 'A family and its subgenres'), '/api/families/<id>.json'],
+    ['subgenres/hard-rock.json', T('Un sous-genre : époque, description, artistes (avec l’album mis en avant)', 'A subgenre: period, description, artists (with the featured album)'), '/api/subgenres/<id>.json'],
+    ['artists/the-beatles.json', T('Un artiste : pays, type, composition, identifiant MusicBrainz, albums et classements, sous-genres, artistes proches', 'An artist: country, type, composition, MusicBrainz identifier, albums and rankings, subgenres, related artists'), '/api/artists/<id>.json'],
+    ['charts.json', T('Les classements d’albums et le classement agrégé', 'The album rankings and the aggregate ranking')]];
+  const fields = [
+    ['name', T('nom ; pour les familles et sous-genres <code>{"fr": …, "en": …}</code>', 'name; for families and subgenres <code>{"fr": …, "en": …}</code>')],
+    ['url', T('page de l’entrée sur le site', 'page of the entry on the site')],
+    ['api', T('lien vers une autre ressource, relatif à <code>/api/</code>', 'link to another resource, relative to <code>/api/</code>')],
+    ['composition', '<code>male</code>, <code>female</code>, <code>mixed</code>, <code>non-binary</code>'],
+    ['albums', T('<code>title</code>, <code>year</code>, <code>kind</code> (<code>live</code>, <code>compil</code>, <code>EP</code>… ; <code>null</code> : album studio), <code>musicbrainz</code>, <code>aggregateRank</code>, <code>charts</code> (liste, position)', '<code>title</code>, <code>year</code>, <code>kind</code> (<code>live</code>, <code>compil</code>, <code>EP</code>…; <code>null</code>: studio album), <code>musicbrainz</code>, <code>aggregateRank</code>, <code>charts</code> (list, position)')],
+    ['related', T('artistes proches ; <code>why</code> : <code>same-scene</code>, <code>editorial</code>', 'related artists; <code>why</code>: <code>same-scene</code>, <code>editorial</code>')]];
+  const js = `const r = await fetch('${base}artists/the-beatles.json');\nconst artist = await r.json();\nconsole.log(artist.albums.map(a => a.title));`;
+  return `<div class="crumb"><a href="#/">${T('Accueil', 'Home')}</a> › API</div>
+  <h2>API</h2><div class="sub-t">${T('Les données du site en JSON, en lecture seule', 'The site’s data as JSON, read-only')}</div>
+  <p class="lead">${T(`Toutes les données de Musica Incognita sont publiées en fichiers JSON sous <code>${base}</code> :
+  ${DB.stats.subgenres} sous‑genres et ${DB.stats.artists.toLocaleString('fr-FR')} artistes, avec leurs albums.`,
+  `All of Musica Incognita’s data is published as JSON files under <code>${base}</code>:
+  ${DB.stats.subgenres} subgenres and ${DB.stats.artists.toLocaleString('en-US')} artists, with their albums.`)}</p>
+  <h3>${T('Adresses', 'Endpoints')}</h3>
+  <table class="wt"><tr><th>${T('Adresse', 'Endpoint')}</th><th>${T('Contenu', 'Content')}</th></tr>
+  ${ends.map(([p, d, label]) => `<tr><td class="t">${u(p, label)}</td><td>${d}</td></tr>`).join('')}</table>
+  <h3>${T('Champs principaux', 'Main fields')}</h3>
+  <table class="wt"><tr><th>${T('Champ', 'Field')}</th><th>Description</th></tr>
+  ${fields.map(([k, d]) => `<tr><td class="t"><code>${k}</code></td><td>${d}</td></tr>`).join('')}</table>
+  <h3>${T('Exemples', 'Examples')}</h3>
+  <pre class="code"><code>curl ${base}artists/the-beatles.json</code></pre>
+  <pre class="code"><code>${esc(js)}</code></pre>
+  <h3>${T('Règles', 'Rules')}</h3>
+  <ul>
+  <li>${T('Requêtes GET seulement, sans authentification ; les paramètres d’adresse (<code>?…</code>) sont ignorés.', 'GET requests only, no authentication; query parameters (<code>?…</code>) are ignored.')}</li>
+  <li>${T('Appel possible depuis n’importe quel site (<code>Access-Control-Allow-Origin: *</code>) ; cache de 10 minutes.', 'Callable from any website (<code>Access-Control-Allow-Origin: *</code>); 10-minute cache.')}</li>
+  <li>${T('Mise à jour avec le site ; un changement de format incrémente <code>version</code> dans <code>index.json</code>.', 'Updated with the site; a format change increments <code>version</code> in <code>index.json</code>.')}</li>
+  <li>${T('Licence', 'License')} ${ext(REPO + '/blob/main/LICENSE-DATA.md', 'CC BY 4.0')} : ${T('citer Musica Incognita.', 'credit Musica Incognita.')}
+  ${T('Documentation complète', 'Full documentation')} : ${ext(REPO + '/blob/main/docs/api.md', 'docs/api.md')}.</li>
+  </ul>`;
 }
 // cartes de familles : colonnes fixes, déplier une carte ne fait rien changer de colonne. Familles proches ensemble,
 // les plus grandes en tête, chaque famille satellite juste sous sa grande famille : guitares et musiques afro-américaines,
@@ -479,6 +522,7 @@ function render() {
   else if (kind === 'f') html = famPage(key);
   else if (h.startsWith('#/classements')) html = chartsPage();
   else if (h.startsWith('#/a-propos')) html = aboutPage();
+  else if (h === '#/api') html = apiPage();
   else if (h.startsWith('#/r')) html = anyFilter() ? results() : home();
   else html = home();
   const fl = [];
@@ -495,7 +539,7 @@ function render() {
   // titre de l'onglet : nom de la page affichée
   const ttl = kind === 'a' ? A[key]?.name : kind === 'g' ? S[key]?.name
     : kind === 'f' ? F[key]?.name : h.startsWith('#/classements') ? T('Classement des albums', 'Album ranking')
-    : h.startsWith('#/a-propos') ? T('À propos', 'About') : anyFilter() ? T('Recherche filtrée', 'Filtered search') : null;
+    : h.startsWith('#/a-propos') ? T('À propos', 'About') : h === '#/api' ? 'API' : anyFilter() ? T('Recherche filtrée', 'Filtered search') : null;
   document.title = (ttl ? ttl + ' — ' : '') + 'Musica Incognita';
   $('#main').innerHTML = '<div class="w">' + banner + html + `<div class="foot">Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div></div>`;
   // en-tête de page (fil d'Ariane, titre, sous-titre) dans un bandeau teinté ; tableaux dans un cadre défilant

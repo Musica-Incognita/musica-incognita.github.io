@@ -70,6 +70,16 @@ Capture : [web-classement.png](captures/web-classement.png), [mobile-classement.
 Liens vers cette page : bas de la colonne des filtres (`#about`, lien-bouton `.all`) et note du bandeau d'accueil. Pas
 d'explication du calcul du classement ici non plus.
 
+## API `#/api` (`/api/`)
+1. Bandeau `.ph` : fil d'Ariane, « API », « Les données du site en JSON, en lecture seule ».
+2. Paragraphe `p.lead` : adresse de base et chiffres tirés de la base.
+3. Tableaux `table.wt` : adresses (liens vers un exemple de chaque fichier, en `code`), champs principaux.
+4. Exemples en blocs `pre.code` (curl, `fetch`), puis règles en liste (GET seulement, CORS, mise à jour, version,
+   licence, lien vers `docs/api.md`).
+
+La page est servie sur `/api/`, à côté des fichiers JSON (`_site/api/index.html`, écrite par `pages()`). Lien depuis
+« À propos » (paragraphe Mise à jour).
+
 ## Page introuvable
 - Adresse interne inconnue (`#/a/…` absent de la base) : message `.empty` « Page introuvable. » et lien de retour à l'accueil.
 - Adresse inexistante sur le serveur : `404.html` de GitHub Pages (source `src/404.html`, écrite dans `_site/` par `build.py`, chemins

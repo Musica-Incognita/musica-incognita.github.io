@@ -237,4 +237,6 @@ Variantes :
 - **Drapeau** `.flag` : voir [fondations.md](fondations.md#drapeaux).
 - **Pied de page** `.foot` : centré, `--t-xs` `--mut`, « Made with ♥ and Claude Code » avec le cœur en `--f-f`.
   Ce texte ne change jamais.
+- **Code** `code` : `--mono` `--t-sm`, fond `--box`, rayon `--r-sm`, marge `0 --s-1`. **Bloc de code** `pre.code` :
+  encadré `--line`, rayon `--r-md`, fond `--box`, marges `--s-3` / `--s-4`, défilement horizontal (page API).
 - **Message vide** `.empty` : texte `--mut` (« Aucun artiste ne correspond aux filtres. »).
