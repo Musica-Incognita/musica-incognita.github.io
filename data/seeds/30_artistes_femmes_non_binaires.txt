@@ -1,0 +1,181 @@
+# Artistes femmes et non binaires (2026-12) : artistes absentes de la base, relevées dans des classements consacrés
+# aux femmes et aux artistes queer, trans et non binaires. Sources : DigitalDreamDoor (200 Best Albums by Female
+# Artists, 2025), The FADER (150 More Great Albums Made by Women, 2017), Autostraddle (50 best albums of the 2010s by
+# queer and trans musicians), WhatCulture (10 transgender and non-binary musicians), Stacker (50 best albums by LGBTQ
+# musicians), LatFem et Ruidosa (encuesta de discos de artistas latinoamericanas, 2021), Billboard (50 Best Female
+# Latin Pop Artists of All Time, 2025). Aucun classement critique en français n'a été trouvé. NPR (Turning the
+# Tables) et Rolling Stone (Women Who Rock) refusent l'accès automatisé : non consultés. Albums : ceux des
+# classements quand ils en donnent un.
+
+# FAMILY Pop
+## Singer-songwriters pop & rock (80s-2020s)
+Sarah McLachlan | CA | f | Fumbling Towards Ecstasy (1993); Surfacing (1997)
+Jewel | US | f | Pieces of You (1995)
+Paula Cole | US | f | This Fire (1996)
+Shawn Colvin | US | f | A Few Small Repairs (1996); Steady On (1989)
+Natalie Merchant | US | f | Tigerlily (1995)
+KT Tunstall | GB | f | Eye to the Telescope (2004)
+Vanessa Carlton | US | f | Be Not Nobody (2002); Harmonium (2004)
+Michelle Branch | US | f | The Spirit Room (2001)
+Dido | GB | f | No Angel (1999); Life for Rent (2003)
+Alannah Myles | CA | f | Alannah Myles (1989)
+Eva Cassidy | US | f | Songbird (1998); Live at Blues Alley (1996)
+Mary Lambert | US | f | Heart on My Sleeve (2014)
+Indigo Girls | US | f | Indigo Girls (1989); Rites of Passage (1992)
+
+## Adult contemporary
+k.d. lang | CA | f | Ingénue (1992); Shadowland (1988)
+Cher | US | f | Believe (1998); Gypsys, Tramps & Thieves (1971)
+Bette Midler | US | f | The Divine Miss M (1972)
+The Corrs | IE | fx | Forgiven, Not Forgotten (1995); In Blue (2000)
+
+## Pop 80s
+Bonnie Tyler | GB | f | Faster Than the Speed of Night (1983)
+Olivia Newton-John | AU | f | Physical (1981)
+Irene Cara | US | f | What a Feelin' (1983)
+Scandal | US | fx | Warrior (1984)
+
+## Pop 2000-2025
+Kesha | US | f | Animal (2010); Rainbow (2017)
+Gwen Stefani | US | f | Love. Angel. Music. Baby. (2004)
+Girls Aloud | GB | f | Tangled Up (2007); Chemistry (2005)
+Hayley Kiyoko | US | f | Expectations (2018)
+Rina Sawayama | GB | f | Sawayama (2020)
+Jennifer Lopez | US | f | J.Lo (2001); On the 6 (1999)
+
+## Électropop & indietronica
+Shura | GB | f | Nothing's Real (2016)
+The Japanese House | GB | f | Good at Falling (2019)
+Tami T | SE | f | High Pitched and Moist (2019)
+
+## Synth-pop
+Molly Nilsson | SE | f | History (2011); Zenith (2015)
+
+## Art pop
+Zola Jesus | US | f | Stridulum II (2010); Conatus (2011)
+
+## Pop latine
+Myriam Hernández | CL | f | Myriam Hernández (1988)
+Kany García | PR | f | Cualquier día (2007)
+
+# FAMILY Country & folk
+## Singer-songwriters 70s
+Rickie Lee Jones | US | f | Rickie Lee Jones (1979); Pirates (1981)
+Janis Ian | US | f | Between the Lines (1975)
+Phoebe Snow | US | f | Phoebe Snow (1974)
+Melanie | US | f | Candles in the Rain (1970)
+
+## Indie folk
+Nina Nastasia | US | f | Dogs (2000); Run to Ruin (2003)
+Rae Spoon | CA | nb | superioryouareinferior (2008); My Prairie Home (2013)
+
+## Chamber folk
+Sibylle Baier | DE | f | Colour Green (2006)
+
+## Folk psychédélique & acid folk
+Meg Baird | US | f | Dear Companion (2007)
+
+## Alt-country & americana
+Lydia Loveless | US | f | Real (2016); Somewhere Else (2014)
+
+# FAMILY Rock
+## New wave
+The Motels | US | fx | All Four One (1982); Careful (1980)
+
+## Hard rock
+Divinyls | AU | fx | Desperate (1983); Divinyls (1991)
+
+## Jangle pop & indie pop
+Saint Etienne | GB | fx | Foxbase Alpha (1991); So Tough (1993)
+
+## Dream pop
+Lower Dens | US | fx | Nootropics (2012); Escape from Evil (2015)
+Au Revoir Simone | US | f | The Bird of Music (2007); Still Night, Still Light (2009)
+
+## Indie rock contemporain
+Bully | US | fx | Feels Like (2015)
+Mal Devisa | US | f | Kiid (2016)
+Aye Nako | US | fx | The Blackest Eye (2015); Silver Haze (2017)
+
+## Indie rock 2000s
+Tegan and Sara | CA | f | The Con (2007); Heartthrob (2013)
+
+# FAMILY Musiques d'Europe
+## Pop & rock suédois
+The Cardigans | SE | fx | Gran Turismo (1998); First Band on the Moon (1996)
+
+## Pop italienne (musica leggera)
+Laura Pausini | IT | f | Laura Pausini (1993); La mia risposta (1998)
+
+# FAMILY Soul, R&B & funk
+## R&B 90s
+702 | US | f | 702 (1999)
+Blaque | US | f | Blaque (1999)
+Faith Evans | US | f | Faith (1995); Keep the Faith (1998)
+Kelly Price | US | f | Soul of a Woman (1998)
+
+## R&B 2000s
+Tamia | CA | f | More (2004)
+Tweet | US | f | Southern Hummingbird (2002)
+Kelly Rowland | US | f | Here I Am (2011); Ms. Kelly (2007)
+Keri Hilson | US | f | In a Perfect World... (2009)
+Cassie | US | f | Cassie (2006)
+Fantasia | US | f | Side Effects of You (2013)
+
+## Neo-soul
+Floetry | GB | f | Floetic (2002)
+Amel Larrieux | US | f | Infinite Possibilities (2000); Morning (2006)
+Corinne Bailey Rae | GB | f | Corinne Bailey Rae (2006); The Sea (2010)
+Meshell Ndegeocello | US | f | Plantation Lullabies (1993); Bitter (1999)
+Be Steadwell | US | f | Queer Love Songs (2018)
+
+## R&B alternatif
+Syd | US | f | Fin (2017)
+Dawn Richard | US | f | Redemption (2016); Blackheart (2015)
+Kelsey Lu | US | f | Blood (2019)
+
+## Motown
+Gladys Knight & the Pips | US | fx | Imagination (1973); Neither One of Us (1973)
+Syreeta | US | f | Stevie Wonder Presents Syreeta (1974); Syreeta (1972)
+
+## Quiet storm & boogie
+Deniece Williams | US | f | This Is Niecy (1976)
+
+# FAMILY Jazz
+## Jazz vocal
+Esther Phillips | US | f | From a Whisper to a Scream (1972)
+
+# FAMILY Hip-hop
+## Hip-hop alternatif & underground
+Ivy Sole | US | f | Overgrown (2018)
+Moor Mother | US | f | Fetish Bones (2016); Jazz Codes (2022)
+
+# FAMILY Punk
+## Post-punk contemporain
+Light Asylum | US | fx | Light Asylum (2012)
+
+## Dance-punk & disco-punk
+Lizzy Mercier Descloux | FR | f | Press Color (1979); Mambo Nassau (1981)
+
+# FAMILY Électronique
+## Ambient
+Joanna Brouk | US | f | Sounds of the Sea (1981)
+Laurel Halo | US | f | Quarantine (2012); Dust (2017); Atlas (2019)
+
+# FAMILY Reggae & Caraïbes
+## Dancehall
+Tanya Stephens | JM | f | Gangsta Blues (2004); Rebelution (2006)
+
+# FAMILY Amérique latine
+## Ranchera & musique régionale mexicaine
+Ana Gabriel | MX | f | Quién como tú (1989); Evidencias (1990)
+Ángela Aguilar | MX | f | Primero soy mexicana (2018)
+
+## Bachata & merengue
+Olga Tañón | PR | f | Mujer de fuego (1993)
+
+## Reggaeton & urbano latino
+Becky G | US | f | Esquemas (2022)
+
+## Rock argentin (rock nacional)
+Rosario Bléfari | AR | f | Estaciones (2007)

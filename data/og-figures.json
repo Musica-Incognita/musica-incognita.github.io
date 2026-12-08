@@ -1,8 +1,8 @@
 {
 "site": {
 "subgenres": 494,
-"artists": 5667,
-"albums": 8528,
+"artists": 5755,
+"albums": 8657,
 "countries": 184
 },
 "families": {
@@ -58,7 +58,7 @@
 "indie-rock-2000s",
 "indie-rock-contemporain"
 ],
-"artists": 526
+"artists": 535
 },
 "punk": {
 "subs": [
@@ -96,7 +96,7 @@
 "emo-midwest-90s",
 "screamo-skramz"
 ],
-"artists": 311
+"artists": 313
 },
 "metal": {
 "subs": [
@@ -191,7 +191,7 @@
 "edm-electro-house",
 "deconstructed-club"
 ],
-"artists": 379
+"artists": 381
 },
 "drum-bass": {
 "subs": [
@@ -260,7 +260,7 @@
 "rap-espagnol-latino",
 "rap-japonais-coreen"
 ],
-"artists": 399
+"artists": 401
 },
 "rap-francophone": {
 "subs": [
@@ -300,7 +300,7 @@
 "r-b-alternatif",
 "revival-soul"
 ],
-"artists": 253
+"artists": 274
 },
 "jazz": {
 "subs": [
@@ -334,7 +334,7 @@
 "jazz-contemporain-americain",
 "nouvelle-scene-jazz-uk"
 ],
-"artists": 260
+"artists": 261
 },
 "blues": {
 "subs": [
@@ -382,7 +382,7 @@
 "indie-folk",
 "chamber-folk"
 ],
-"artists": 262
+"artists": 271
 },
 "pop": {
 "subs": [
@@ -428,7 +428,7 @@
 "pop-rock-thailandais",
 "v-pop-indie-vietnamiens"
 ],
-"artists": 685
+"artists": 719
 },
 "chanson-pop-francophone": {
 "subs": [
@@ -457,7 +457,7 @@
 "kompa-zouk",
 "mizik-rasin-musiques-haitiennes"
 ],
-"artists": 125
+"artists": 126
 },
 "amerique-latine": {
 "subs": [
@@ -490,7 +490,7 @@
 "flamenco-nuevo-flamenco",
 "reggaeton-urbano-latino"
 ],
-"artists": 394
+"artists": 399
 },
 "afrique": {
 "subs": [
@@ -590,7 +590,7 @@
 "pop-rock-norvegiens",
 "pop-rock-danois"
 ],
-"artists": 647
+"artists": 649
 },
 "musique-classique": {
 "subs": [
