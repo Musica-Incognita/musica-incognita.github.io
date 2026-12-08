@@ -104,7 +104,7 @@ Orchid | US | m | Chaos Is Me (1999); Orchid (2002)
 Jeromes Dream | US | m | Seeing Means More Than Safety (2000)
 Saetia | US | m | A Retrospective (2001, compil)
 pg.99 | US | m | Document #8 (2001)
-City of Caterpillar | US | | City of Caterpillar (2002)
+City of Caterpillar | US | m | City of Caterpillar (2002)
 Envy | JP | m | A Dead Sinking Story (2003); Insomniac Doze (2006)
 La Dispute | US | m | Somewhere at the Bottom of the River Between Vega and Altair (2008)
 
@@ -142,7 +142,7 @@ Tribe 8 | US | f | Fist City (1995)
 The Need | US | f | The Need (1997)
 
 ## Synth punk | 1980-2001 | L'énergie du punk jouée aux synthés : boîtes à rythmes, claviers stridents et rage.
-Units | US | | Digital Stimulation (1980)
+Units | US | fx | Digital Stimulation (1980)
 Nervous Gender | US | fx | Music from Hell (1981)
 Lost Sounds | US | fx | Black-Wave (2001)
 @Suicide
@@ -253,7 +253,7 @@ Lin-Manuel Miranda | US | | Hamilton (2015, BO)
 
 ## Folk psychédélique & acid folk | 1967-1972 | Le folk britannique et américain sous influence : instruments du monde, mysticisme et étrangeté.
 @The Incredible String Band
-Pearls Before Swine | US | | One Nation Underground (1967)
+Pearls Before Swine | US | fx | One Nation Underground (1967)
 Forest | GB | m | Forest (1969)
 @Linda Perhacs
 Trees | GB | fx | The Garden of Jane Delawney (1970)
@@ -320,7 +320,7 @@ Rabih Abou-Khalil | LB | | Blue Camel (1992)
 Rudresh Mahanthappa | US | | Kinsmen (2008)
 
 ## Improvisation libre | 1967-1976 | L'improvisation sans thème ni idiome, née à Londres : écoute, textures et liberté totale.
-AMM | GB | | AMMMusic (1967)
+AMM | GB | m | AMMMusic (1967)
 Spontaneous Music Ensemble | GB | fx | Karyobin (1968)
 Derek Bailey | GB | | Solo Guitar (1971)
 Evan Parker | GB | | Saxophone Solos (1976)
@@ -328,7 +328,7 @@ Evan Parker | GB | | Saxophone Solos (1976)
 # FAMILY Soul, R&B & funk
 
 ## Swamp pop | 1958-1975 | Le rhythm & blues des Cajuns et des Créoles de Louisiane : ballades lentes, piano en triolets et saxophones.
-Cookie and the Cupcakes | US | | Mathilda (1958, single)
+Cookie and the Cupcakes | US | m | Mathilda (1958, single)
 Jimmy Clanton | US | | Just a Dream (1958, single)
 Phil Phillips | US | | Sea of Love (1959, single)
 Rod Bernard | US | | This Should Go On Forever (1959, single)
