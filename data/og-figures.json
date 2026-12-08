@@ -1,8 +1,8 @@
 {
 "site": {
-"subgenres": 467,
-"artists": 4712,
-"albums": 7482,
+"subgenres": 494,
+"artists": 5667,
+"albums": 8528,
 "countries": 184
 },
 "families": {
@@ -58,7 +58,7 @@
 "indie-rock-2000s",
 "indie-rock-contemporain"
 ],
-"artists": 503
+"artists": 526
 },
 "punk": {
 "subs": [
@@ -96,7 +96,7 @@
 "emo-midwest-90s",
 "screamo-skramz"
 ],
-"artists": 307
+"artists": 311
 },
 "metal": {
 "subs": [
@@ -141,7 +141,7 @@
 "metal-japonais-kawaii-metal",
 "metal-avant-garde"
 ],
-"artists": 415
+"artists": 439
 },
 "electronique": {
 "subs": [
@@ -191,7 +191,7 @@
 "edm-electro-house",
 "deconstructed-club"
 ],
-"artists": 370
+"artists": 379
 },
 "drum-bass": {
 "subs": [
@@ -260,7 +260,7 @@
 "rap-espagnol-latino",
 "rap-japonais-coreen"
 ],
-"artists": 379
+"artists": 399
 },
 "rap-francophone": {
 "subs": [
@@ -334,7 +334,7 @@
 "jazz-contemporain-americain",
 "nouvelle-scene-jazz-uk"
 ],
-"artists": 251
+"artists": 260
 },
 "blues": {
 "subs": [
@@ -421,9 +421,14 @@
 "folk-rock-coreens",
 "pop-indie-coreens-avant-la-k-pop",
 "k-pop",
-"mandopop-cantopop"
+"mandopop-cantopop",
+"folk-pop-taiwanais-campus-folk",
+"rock-chinois",
+"pop-rock-indonesiens",
+"pop-rock-thailandais",
+"v-pop-indie-vietnamiens"
 ],
-"artists": 517
+"artists": 685
 },
 "chanson-pop-francophone": {
 "subs": [
@@ -480,11 +485,12 @@
 "funk-carioca-pop-bresilienne-actuelle",
 "rock-latino-rock-en-espanol",
 "rock-argentin-rock-nacional",
+"rock-chilien",
 "rock-latino-chicano",
 "flamenco-nuevo-flamenco",
 "reggaeton-urbano-latino"
 ],
-"artists": 331
+"artists": 394
 },
 "afrique": {
 "subs": [
@@ -513,19 +519,28 @@
 "gnawa",
 "tarab-musique-arabe-classique",
 "khaleeji-pop-arabe",
+"scene-alternative-arabe",
 "musique-israelienne",
 "musiques-savantes-persane-ottomane",
 "pop-psyche-anatolienne-et-iranienne",
+"pop-rock-turcs",
+"arabesk",
+"folk-anatolien-turku",
+"pop-persane",
 "asie-centrale-caucase-himalaya",
 "musique-classique-indienne-qawwali",
 "musique-filmi-indienne",
+"rock-indie-d-asie-du-sud",
 "bhangra-asian-underground",
 "musiques-de-chine-de-coree",
 "enka-musiques-traditionnelles-japonaises",
 "asie-du-sud-est-pacifique",
+"dangdut-keroncong",
+"luk-thung-mor-lam",
+"chanson-vietnamienne-tan-nhac",
 "hawai-oceanie-autochtone"
 ],
-"artists": 123
+"artists": 340
 },
 "classique-moderne-experimental-bo": {
 "subs": [
@@ -543,27 +558,39 @@
 "musique-de-film",
 "musique-de-jeu-video"
 ],
-"artists": 153
+"artists": 156
 },
 "musiques-d-europe": {
 "subs": [
 "fado",
 "movida-chanson-espagnole",
+"rock-indie-espagnols",
 "musiques-bretonnes-regionales-de-france",
 "chanson-italienne-cantautori-canzone",
 "pop-italienne-musica-leggera",
 "rock-italien",
 "musiques-grecques-rebetiko-laiko-entekhno",
+"rock-pop-grecs",
 "balkans-europe-de-l-est",
+"rock-pop-hongrois",
+"rock-chanson-tcheques",
+"rock-pop-polonais",
+"rock-pop-roumains",
+"rock-pop-ukrainiens",
 "klezmer-musiques-juives-d-europe",
 "rock-russe-sovietique",
 "pop-russe-post-sovietique",
 "schlager",
 "rock-chanson-allemands",
+"pop-rock-neerlandais-nederpop",
+"pop-rock-belges",
 "neue-deutsche-welle",
-"folk-nordique-joik"
+"folk-nordique-joik",
+"pop-rock-suedois",
+"pop-rock-norvegiens",
+"pop-rock-danois"
 ],
-"artists": 224
+"artists": 647
 },
 "musique-classique": {
 "subs": [
