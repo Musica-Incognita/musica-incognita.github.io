@@ -216,6 +216,13 @@ chants-de-marins musiques-autochtones-d-amerique-du-nord third-stream dark-jazz 
 indo-jazz-jazz-du-monde improvisation-libre swamp-pop street-soul-brit-soul gnawa musiques-savantes-persane-ottomane
 musiques-de-chine-de-coree hawai-oceanie-autochtone candombe-musique-uruguayenne schlager field-recordings-paysages-sonores
 hi-nrg freestyle hard-dance-hardstyle-happy-hardcore grands-interpretes-enregistrements
+rock-italien pop-italienne-musica-leggera pop-russe-post-sovietique rock-japonais-annees-60-80 folk-rock-coreens
+pop-indie-coreens-avant-la-k-pop rap-russe rock-argentin-rock-nacional rock-bresilien-jovem-guarda-brock
+pop-rock-neerlandais-nederpop pop-rock-belges pop-rock-suedois pop-rock-norvegiens pop-rock-danois rock-pop-polonais
+rock-chanson-tcheques rock-pop-hongrois rock-pop-roumains rock-pop-ukrainiens rock-pop-grecs rock-indie-espagnols
+rock-chilien pop-rock-turcs arabesk folk-anatolien-turku pop-persane scene-alternative-arabe rock-indie-d-asie-du-sud
+dangdut-keroncong luk-thung-mor-lam chanson-vietnamienne-tan-nhac folk-pop-taiwanais-campus-folk rock-chinois
+pop-rock-indonesiens pop-rock-thailandais v-pop-indie-vietnamiens
 """.split())
 
 
