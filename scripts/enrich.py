@@ -81,7 +81,7 @@ def jsave(name, obj):
 
 
 def search_name(name):
-    return re.sub(r"\s*\((?:UK|IT|italo disco|JP)\)$", "", name)
+    return re.sub(r"\s*\((?:[A-Z]{2}|italo disco)\)$", "", name)  # « Magma (KR) » : pays ajouté pour distinguer un homonyme
 
 
 def load_artists():
