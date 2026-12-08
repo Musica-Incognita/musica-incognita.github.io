@@ -52,7 +52,9 @@ ne pas oublier :
 
 - Composition `nb` seulement sur déclaration publique claire de l'artiste ; dans le doute, ne rien changer et le
   signaler. Composition vide = non vérifiée, jamais « homme par défaut » : `m` seulement si c'est vérifié (MusicBrainz
-  pour une personne, tous les membres connus pour un groupe ; `composition()` dans `build.py`).
+  pour une personne, tous les membres connus pour un groupe ; `composition()` dans `build.py`). Seuls comptent les
+  membres officiels et durables (une choriste ou une invitée ne rend pas un groupe mixte) ; un collectif aux membres
+  changeants, hommes et femmes selon les albums, est `fx`.
 - Tout nouveau sous-genre, famille ou classement a sa traduction dans `data/i18n/en.json`.
 - Après une reconstruction, relire `data/reports/build-warnings.txt` et vérifier que
   `data/reports/charts-artistes-absents.tsv` reste vide (hors compilations).

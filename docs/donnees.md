@@ -119,6 +119,9 @@ deux fois est signalé, la seconde ligne devient une simple référence.
   - vide : composition non vérifiée (filtre « Non vérifiée »), jamais « homme par défaut ». À la construction, une
     personne que MusicBrainz dit de genre masculin passe en `m` (`composition()` dans `build.py`) ; un groupe reste
     non vérifié tant que les seeds ne disent pas `m` ou `fx`.
+  Seuls comptent les membres officiels et durables : une choriste, une invitée ou une musicienne de tournée ne
+  fait pas d'un groupe masculin un groupe mixte (Pink Floyd est `m`). Un collectif dont les membres changent
+  souvent, avec des hommes et des femmes selon les albums, est `fx`.
   Un groupe dont on sait qu'il compte au moins une femme et un homme est `fx`. Une femme trans est codée `f`, un
   homme trans `m`.
 - **Artistes ajoutés depuis les classements** : `data/seeds/12_classements.txt` et `13_classements_metal_hiphop.txt`
