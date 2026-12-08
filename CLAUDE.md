@@ -81,7 +81,9 @@ ne pas oublier :
 - Partage : balises Open Graph du gabarit `src/index.html`, remplies par page ; images (1200 x 630) générées par
   `scripts/og.py` (après `build.py`) : `src/static/assets/og.png` (générale) et `og/<famille>.png` (une par famille,
   utilisée par ses sous-genres et ses artistes)
-  (à relancer après un changement du logo, des polices ou des chiffres clés). Titre d'onglet par page dans `render()`.
+  (à relancer après un changement du logo, des polices ou des chiffres clés : `make.py images`). `og.py` enregistre les
+  chiffres dessinés dans `data/og-figures.json` ; `check.py` échoue en local s'ils ne sont plus ceux de la base
+  (simple avertissement en CI). Titre d'onglet par page dans `render()`.
 - Page « À propos » (`#/a-propos`, `aboutPage()`) : sources, adresses des classements (`CHART_URL` dans `build.py`,
   une entrée par classement de `CHART_LISTS`), licences, date des données. Licences du dépôt : `LICENSE` (MIT, code)
   et `LICENSE-DATA.md` (CC BY 4.0, contenu éditorial).

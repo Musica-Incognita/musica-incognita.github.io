@@ -66,6 +66,14 @@ def fam_colors():
     return m.group(1)
 
 
+def figures(db):
+    """Chiffres dessinés dans les images d'aperçu ; og.py les enregistre (data/og-figures.json), check.py vérifie qu'ils sont à jour."""
+    st, S = db["stats"], {s["id"]: s for s in db["subgenres"]}
+    return {"site": {k: st[k] for k in ("subgenres", "artists", "albums", "countries")},
+            "families": {f["id"]: {"subs": f["subs"], "artists": len({x for i in f["subs"] for x in S[i]["artists"]})}
+                         for f in db["families"]}}
+
+
 def main():
     site = ROOT / "_site" / "assets"
     if not (site / "app.css").exists():
@@ -88,6 +96,7 @@ def main():
         shoot(page(f"""<div class="og fam" data-fam="{f['id']}"><img src="logo.svg" alt="">
 <div><div class="kicker">Musica Incognita</div><h1>{name}</h1>
 <p>{len(f['subs'])} styles · {n_art:,} artists</p><p class="subs">{subs}</p></div></div>""", colors), out / "og" / f"{f['id']}.png")
+    (ROOT / "data" / "og-figures.json").write_text(json.dumps(figures(db), ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
     print(f"src/static/assets/og/ : {len(db['families'])} images de famille (relancer build.py pour les copier dans _site/)")
 
 

@@ -119,6 +119,22 @@ def data_checks():
     return not (miss or empty or absent or no_en or bad)
 
 
+def og_checks(strict):
+    """Images d'aperçu à jour : les chiffres et les sous-genres dessinés (data/og-figures.json, écrit par og.py) doivent être ceux de
+    la base. En local, un écart fait échouer check.py ; en CI (--static, sans Chromium), il est seulement signalé."""
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import og
+    print("== Images d'aperçu")
+    f = ROOT / "data" / "og-figures.json"
+    db = json.loads((ROOT / "data" / "db.json").read_text(encoding="utf-8"))
+    old, new = (json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}), og.figures(db)
+    stale = [k for k in new["site"] if old.get("site", {}).get(k) != new["site"][k]]
+    stale += [i for i in new["families"] if old.get("families", {}).get(i) != new["families"][i]]
+    print(f"  chiffres périmés : {', '.join(stale) or 'aucun'}"
+          + (" (python3 scripts/make.py images)" if stale else ""))
+    return not (stale and strict)
+
+
 def file_checks(site):
     """Tout fichier local appelé par les pages, la feuille de style ou le manifeste doit exister dans le site."""
     missing = []
@@ -300,6 +316,7 @@ def main():
     subprocess.run([sys.executable, "scripts/build.py"], cwd=ROOT, check=True, capture_output=True)
     ok = static_checks()
     ok &= data_checks()
+    ok &= og_checks(strict=not args.static)
     ok &= file_checks(site_dir(ROOT))
     if not args.static:
         if not shutil.which("chromium"):
