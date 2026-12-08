@@ -13,7 +13,7 @@ la page du site. Un changement de format incrémente `version` (`VERSION` dans `
 
 | Adresse | Contenu |
 |---|---|
-| `/api/index.json` | `version`, `updated`, `license`, `stats` ; listes des familles, sous-genres, artistes (`id`, `name`, `country`, `api`) et pays ; `aliases` (ancien identifiant → nouveau) |
+| `/api/index.json` | `version`, `updated`, `license`, `stats` ; listes des familles, sous-genres, artistes (`id`, `name`, `country`, `api`) et pays ; `aliases` (ancienne ressource → nouvelle, ex. `subgenres/pop-rave-russes.json` → `families/musiques-d-europe.json`) |
 | `/api/families/<id>.json` | famille : `name`, sous-genres (`era`, nombre d'artistes) |
 | `/api/subgenres/<id>.json` | sous-genre : `name`, `family`, `era`, `description`, `artists` (avec `album` quand un album est mis en avant pour ce sous-genre) |
 | `/api/artists/<id>.json` | artiste : `country`, `type` (Person, Group… d'après MusicBrainz), `begin`, `composition` (`male`, `female`, `mixed`, `non-binary` : voir « Composition » dans `donnees.md`), `musicbrainz` (identifiant), `subgenres`, `albums`, `related` |
@@ -23,7 +23,8 @@ Album d'un artiste : `title`, `year`, `kind` (`live`, `compil`, `EP`, `single`, 
 studio), `musicbrainz`, `fromCharts` (ajouté parce que classé), `aggregateRank` (rang dans le classement agrégé),
 `charts` (`list`, `name`, `position`). Artiste proche : `why` = `same-scene` (même sous-genre) et/ou `editorial`.
 
-Les anciens identifiants (`aliases`) ont aussi leur fichier, copie du nouveau.
+Les anciennes ressources (`aliases`) ont aussi leur fichier, copie de la nouvelle (version 2 ; en version 1,
+`aliases` associait deux identifiants).
 
 Exemple :
 

@@ -2,7 +2,7 @@
 construction par build.py, à partir de data/db.json. Aucun code ne tourne côté serveur : les paramètres d'adresse
 (?…) sont ignorés, chaque ressource est un fichier. GitHub Pages répond avec Access-Control-Allow-Origin: *.
 
-  /api/index.json               version, licence, chiffres, familles, sous-genres, artistes, pays, anciens identifiants
+  /api/index.json               version, licence, chiffres, familles, sous-genres, artistes, pays, anciennes adresses
   /api/families/<id>.json       une famille et ses sous-genres
   /api/subgenres/<id>.json      un sous-genre, sa description et ses artistes
   /api/artists/<id>.json        un artiste : albums, classements, sous-genres, artistes proches, identifiant MusicBrainz
@@ -14,10 +14,19 @@ import json
 import re
 from pathlib import Path
 
-VERSION = 1
+VERSION = 2  # 2 : aliases en chemins de ressources (un sous-genre retiré peut renvoyer à une famille)
 LICENSE = "CC BY 4.0, Musica Incognita (LICENSE-DATA.md)"
 COMPOSITION = {"": "male", "f": "female", "fx": "mixed", "nb": "non-binary"}  # docs/donnees.md, « Composition »
 WHY = {"s": "same-scene", "e": "editorial"}
+
+
+KINDS = {"a": "artists", "g": "subgenres", "f": "families"}
+
+
+def alias_path(route):
+    """« #/g/x » -> « subgenres/x.json » (chemin de la ressource, relatif à /api/)."""
+    _, k, i = route.split("/")
+    return f"{KINDS[k]}/{i}.json"
 
 
 def build_api(db, site_url):
@@ -104,7 +113,7 @@ def build_api(db, site_url):
                       for s in db["subgenres"]],
         "artists": [art_short(a) for a in db["artists"]],
         "countries": [country(c) for c in sorted({a["country"] for a in db["artists"]})],
-        "aliases": {old.split("/")[-1]: new.split("/")[-1] for old, new in db.get("alias", {}).items()},
+        "aliases": {alias_path(old): alias_path(new) for old, new in db.get("alias", {}).items()},
         "charts": "charts.json",
     }
     return out
@@ -117,9 +126,6 @@ def write(dest, db, site_url):
         p = Path(dest) / path
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    kinds = {"a": "artists", "g": "subgenres", "f": "families"}
-    for old, new in db.get("alias", {}).items():
-        k, o, n = old.split("/")[1], old.split("/")[2], new.split("/")[2]
-        src = Path(dest) / kinds[k] / f"{n}.json"
-        (Path(dest) / kinds[k] / f"{o}.json").write_bytes(src.read_bytes())
+    for old, new in db.get("alias", {}).items():  # même type ou non (sous-genre retiré -> sa famille)
+        (Path(dest) / alias_path(old)).write_bytes((Path(dest) / alias_path(new)).read_bytes())
     return len(files)

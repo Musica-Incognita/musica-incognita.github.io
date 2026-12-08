@@ -37,6 +37,11 @@ class TestApi(unittest.TestCase):
         missing = {r for o in self.files.values() for r in refs(o)} - set(self.files)
         self.assertEqual(missing, set())
 
+    def test_aliases_resolve(self):
+        for old, new in self.files["index.json"]["aliases"].items():
+            self.assertIn(new, self.files, old)
+            self.assertNotIn(old, self.files)
+
     def test_bilingual_names(self):
         for path, o in self.files.items():
             if path.startswith(("subgenres/", "families/")):

@@ -342,7 +342,7 @@ function apiPage() {
   const base = 'https://musica-incognita.github.io/api/', href = p => (PATHS ? '/api/' : 'api/') + p;
   const u = (p, label) => `<a href="${href(p)}"><code>${esc(label || '/api/' + p)}</code></a>`;
   const ends = [
-    ['index.json', T('Version, licence, chiffres ; listes des familles, sous-genres, artistes et pays ; anciens identifiants (<code>aliases</code>)', 'Version, license, figures; lists of families, subgenres, artists and countries; former identifiers (<code>aliases</code>)')],
+    ['index.json', T('Version, licence, chiffres ; listes des familles, sous-genres, artistes et pays ; anciennes adresses (<code>aliases</code>)', 'Version, license, figures; lists of families, subgenres, artists and countries; former addresses (<code>aliases</code>)')],
     ['families/rock.json', T('Une famille et ses sous-genres', 'A family and its subgenres'), '/api/families/<id>.json'],
     ['subgenres/hard-rock.json', T('Un sous-genre : époque, description, artistes (avec l’album mis en avant)', 'A subgenre: period, description, artists (with the featured album)'), '/api/subgenres/<id>.json'],
     ['artists/the-beatles.json', T('Un artiste : pays, type, composition, identifiant MusicBrainz, albums et classements, sous-genres, artistes proches', 'An artist: country, type, composition, MusicBrainz identifier, albums and rankings, subgenres, related artists'), '/api/artists/<id>.json'],
