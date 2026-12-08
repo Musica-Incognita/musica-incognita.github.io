@@ -35,7 +35,7 @@ function applyLang() {
     [['textContent', 'en'], ['placeholder', 'enPlaceholder'], ['title', 'enTitle']].forEach(([p, k]) => { if (!(k in e.dataset)) return;
       const fk = 'fr' + k.slice(2); if (!(fk in e.dataset)) e.dataset[fk] = e[p]; e[p] = LANG === 'en' ? e.dataset[k] : e.dataset[fk]; }); });
   const ver = document.getElementById('ver'), st = DB.stats;  // numéro de version (site_version() dans build.py)
-  if (ver && st.version) ver.textContent = `${T('Version', 'Version')} ${st.version} · ${st.commit}`;
+  if (ver && st.version) ver.textContent = `${T('Version', 'Version')} ${st.version}`;
   document.querySelectorAll('.lsw button').forEach(b => { b.classList.toggle('on', b.dataset.l === LANG); b.setAttribute('aria-pressed', b.dataset.l === LANG); });
 }
 applyLang();

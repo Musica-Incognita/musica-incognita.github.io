@@ -94,8 +94,9 @@ ne pas oublier :
 - Polices Archivo et Inter auto-hébergées (`src/static/assets/fonts/*.woff2`, `@font-face` en tête de `src/style.css`,
   licence OFL) : pas de Google Fonts ni d'autre requête vers un tiers. Une graisse ou un alphabet en plus se
   télécharge depuis l'API Google Fonts (CSS2, agent utilisateur générique) et s'ajoute aux `@font-face`.
-- Numéro de version sous le lien « À propos » de la colonne des filtres (`#ver`) : nombre de commits · empreinte,
-  calculés à chaque construction par `site_version()` dans `build.py` (`stats.version`, `stats.commit`).
+- Numéro de version x.y.z sous le lien « À propos » de la colonne des filtres (`#ver`), calculé par `site_version()`
+  dans `build.py` (`stats.version`) : x.y = dernier tag git `vX.Y.0` (v1.0.0 = passage sur GitHub Pages), z = commits
+  depuis ce tag. Nouvelle fonctionnalité notable : tag annoté `vX.(Y+1).0` sur son commit, poussé (`git push origin <tag>`).
 - Icônes de composition en SVG (`ICO`), pas en caractères Unicode (alignement).
 - Drapeaux : emoji de pays dessinés par la police `src/static/assets/fonts/TwemojiCountryFlags.woff2` (Twemoji, CC BY 4.0, crédit
   dans un commentaire HTML et le README, pas dans le pied de page), chargée par le `@font-face` de `src/style.css`

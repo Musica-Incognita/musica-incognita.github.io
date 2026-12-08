@@ -215,3 +215,10 @@ class TestCompact(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class Version(unittest.TestCase):
+    def test_describe(self):
+        self.assertEqual(build.version_from_describe("v1.3.0-4-gb968bbf"), "1.3.4")
+        self.assertEqual(build.version_from_describe("v2.0.0-0-g0123abc"), "2.0.0")
+        self.assertIsNone(build.version_from_describe("b968bbf"))

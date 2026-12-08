@@ -276,13 +276,22 @@ CHART_URL = {
 assert set(CHART_URL) == set(CHART_LISTS)
 
 
+def version_from_describe(s):
+    """« v1.3.0-4-gb968bbf » (git describe --tags --long) -> « 1.3.4 » : majeure et mineure du dernier tag, correctif =
+    nombre de commits depuis ce tag."""
+    m = re.fullmatch(r"v(\d+)\.(\d+)(?:\.\d+)?-(\d+)-g[0-9a-f]+", s)
+    return m and f"{m[1]}.{m[2]}.{m[3]}"
+
+
 def site_version():
-    """Numéro de version du site : nombre de commits de HEAD et empreinte courte du commit (git), affichés sous le lien
-    « À propos » de la colonne des filtres. Calculé à chaque construction : rien à incrémenter à la main."""
+    """Numéro de version du site (x.y.z), affiché sous le lien « À propos » de la colonne des filtres, et empreinte du
+    commit. x.y : dernier tag git vX.Y.0 (un tag par jalon : v1.0.0 = passage sur GitHub Pages) ; z : commits depuis ce
+    tag. Calculé à chaque construction : seul un nouveau jalon demande un tag (git tag -a vX.Y.0, puis git push --tags)."""
     try:
         run = lambda *a: subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True, check=True).stdout.strip()
-        return int(run("rev-list", "--count", "HEAD")), run("rev-parse", "--short=7", "HEAD")
-    except (OSError, subprocess.CalledProcessError, ValueError):
+        return (version_from_describe(run("describe", "--tags", "--long", "--match", "v[0-9]*")),
+                run("rev-parse", "--short=7", "HEAD"))
+    except (OSError, subprocess.CalledProcessError):
         return None, None
 
 
