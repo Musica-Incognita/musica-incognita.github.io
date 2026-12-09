@@ -382,7 +382,7 @@ def version_from_describe(s):
 
 
 def site_version():
-    """Numéro de version du site (x.y.z), affiché au survol du nom du site (en-tête), et empreinte du
+    """Numéro de version du site (x.y.z), affiché dans le menu « Paramètres », et empreinte du
     commit. x.y : dernier tag git vX.Y.0 (un tag par jalon : v1.0.0 = passage sur GitHub Pages) ; z : commits depuis ce
     tag. Calculé à chaque construction : seul un nouveau jalon demande un tag (git tag -a vX.Y.0, puis git push --tags)."""
     try:
