@@ -676,7 +676,8 @@ $('#q').addEventListener('keydown', e => {
 function closeSugg() { $('#sugg').classList.remove('open'); $('#sugg').innerHTML = ''; $('#q').setAttribute('aria-expanded', 'false'); $('#q').removeAttribute('aria-activedescendant'); }
 function close() { closeSugg(); $('#q').value = ''; $('#q').blur(); }
 $('#sugg').addEventListener('click', () => setTimeout(close, 0));
-document.addEventListener('click', e => { if (!e.target.closest('.searchwrap')) { $('#sugg').classList.remove('open'); $('#q').setAttribute('aria-expanded', 'false'); } });
+// clic ailleurs : liste fermée (aria-expanded, aria-activedescendant compris), la saisie reste
+document.addEventListener('click', e => { if (!e.target.closest('.searchwrap')) closeSugg(); });
 // « / » : aller à la recherche, sauf en tapant dans un champ
 document.addEventListener('keydown', e => { if (e.key === '/' && !e.target.closest('input, textarea, select, [contenteditable]')) { e.preventDefault(); $('#q').focus(); } });
 fixLinks(document);  // liens fixes de l'en-tête et de la colonne (une fois)
