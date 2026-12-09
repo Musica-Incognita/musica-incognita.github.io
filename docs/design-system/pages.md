@@ -26,7 +26,8 @@ Capture : [web-filtres.png](captures/web-filtres.png).
 1. Bandeau `.ph` : fil d'Ariane, nom, « N sous-genres · N artistes · N albums » (albums affichés de ses artistes).
 2. Chapeau coupé à deux lignes : liste des sous-genres.
 3. « Artistes les plus populaires » : tableau des 25 premiers, colonne Sous-genre.
-4. « Albums les plus cités par la critique » : liste numérotée de 10 albums avec badges de classement.
+4. « Albums les plus cités par la critique » : liste numérotée de 10 albums (album - artiste, liens d'écoute en fin
+   de ligne), badges de classement visibles sur une deuxième ligne `.al-c`.
 5. « Sous-genres » : tableau (sous-genre, période, description, artistes clés).
 
 Capture : [web-famille.png](captures/web-famille.png).

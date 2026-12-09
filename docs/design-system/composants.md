@@ -239,10 +239,11 @@ Variantes :
 ### Tableau d'artistes ou de sous-genres `table.wt`
 - Pleine largeur, `--t-ui`, enveloppé dans `.tbl` (défilement horizontal si besoin).
 - En-têtes : Inter 600 `--t-sm` `--mut`, filet bas `--line`.
-- Cellules : marge `--s-3`, filet bas `--line`, alignées en haut ; **survol de ligne** : fond `--box`.
+- Cellules : marge `--s-3`, filet bas `--line`, alignées en haut ; **survol de ligne** : fond `--row-hover`.
 - Colonnes spéciales : numéro `.n` (étroit, `--mut`, aligné à droite, chiffres tabulaires) ; nom `.t` (600).
 - Colonnes du tableau d'artistes : #, Artiste (avec icône de composition), Origine (drapeau + pays), Album pour
-  commencer (titre en italique gras, année, ★, liens d'écoute), Aussi dans / Sous-genre.
+  commencer (titre en italique gras, année, ★), Aussi dans / Sous-genre, puis liens d'écoute dans une colonne sans
+  titre en fin de ligne (`td.lk`, alignée à droite ; sous la fiche sur mobile).
 
 ### Classement `table.rk` (en plus de `.wt`)
 - Rang `.r` en Archivo 800 `--t-md`, colonne centrée (titre compris) ; « ex æquo » `.eq` en dessous, `--t-xs` `--mut`.

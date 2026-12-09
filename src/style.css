@@ -371,9 +371,9 @@ table.rk td.t{font-size:var(--t-md)}
 /* tableau élargi dans les marges de la page (moitié de la gouttière de chaque côté) */
 .tbl:has(>table.rk){margin-inline:var(--rk-bleed)}
 table.rk td{vertical-align:middle}
-/* colonne des liens d'écoute, en fin de ligne */
-table.rk td.lk{width:1%;white-space:nowrap;text-align:right}
-table.rk td.lk .ls{margin-left:0}
+/* colonne des liens d'écoute, en fin de ligne (classement agrégé, tableaux d'artistes) */
+table.wt td.lk{width:1%;white-space:nowrap;text-align:right}
+table.wt td.lk .ls{margin-left:0}
 table.rk .eq{display:block;font:var(--fw-regular) var(--t-xs) var(--txt);color:var(--mut)}
 /* ---------- infobox ---------- */
 .infobox{float:right;clear:right;width:var(--infobox-w);margin:0 0 var(--s-5) var(--s-7);overflow:hidden;border:var(--bw) solid var(--line);border-radius:var(--r-md);border-collapse:separate;border-spacing:0;background:var(--box);font-size:var(--t-sm)}
@@ -495,8 +495,8 @@ ol.al .ls{margin-left:0}
   :root:lang(en) table.wt td::before{content:attr(data-l) ": "}
   table.wt td.n,table.wt td.t,table.rk td.r{display:inline;width:auto}
   table.wt td.n{margin-right:var(--s-2)}
-  table.wt td.n::before,table.wt td.t::before,table.rk td.r::before,table.rk td.lk::before{content:none}
-  table.rk td.lk{text-align:left;padding-top:var(--s-2)}
+  table.wt td.n::before,table.wt td.t::before,table.rk td.r::before,table.wt td.lk::before{content:none}
+  table.wt td.lk{text-align:left;padding-top:var(--s-2)}
   table.wt td.t{font-size:var(--t-lead)}
   table.rk .eq{display:inline;margin-right:var(--s-2)}
   .tbl:has(>table.rk){margin-inline:0}  /* mobile : cartes dans la largeur de la page */
