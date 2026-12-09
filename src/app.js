@@ -408,7 +408,7 @@ const mapLevel = n => MAP_STEPS.filter(x => n >= x).length;
 const mapCounts = () => { const m = {}; DB.artists.filter(a => pass(a, 'country')).forEach(a => m[a.country] = (m[a.country] || 0) + 1); return m; };
 const nArt = n => `${n.toLocaleString(T('fr-FR', 'en-US'))} ${T(n > 1 ? 'artistes' : 'artiste', n === 1 ? 'artist' : 'artists')}`;
 function mapPage() {
-  const cnt = mapCounts(), top = Object.keys(cnt).sort((x, y) => cnt[y] - cnt[x]).slice(0, 20);
+  const cnt = mapCounts(), top = Object.keys(cnt).sort((x, y) => cnt[y] - cnt[x]).slice(0, 60);
   const list = c => DB.artists.filter(a => a.country === c && pass(a));
   return `<div class="crumb"><a href="#/">${T('Accueil', 'Home')}</a> › ${T('Carte', 'Map')}</div>
   <h2>${T('Carte du monde', 'World map')}</h2><div class="sub-t">${T('Un clic sur un pays l’ajoute au filtre, un second clic l’en retire · molette ou pincement pour zoomer, glisser pour se déplacer · un petit pays se trouve aussi par le champ « Pays » des filtres', 'Click a country to add it to the filter, click it again to remove it · scroll or pinch to zoom, drag to move · small countries can also be found with the “Country” filter')}</div>
@@ -417,23 +417,26 @@ function mapPage() {
     return `<h3>${countryF(c)} <small>· ${nArt(l.length)}</small></h3>${l.length
       ? `<div data-rows="3">${inl(l.map(a => `${aLink(a)} <small>${esc(S[a.subs[0]].name)}</small>`))}</div>`
       : `<p class="empty">${T('Aucun artiste avec les autres filtres.', 'No artist with the other filters.')}</p>`}`; }).join('')
-  : `<h3>${T(`Les ${top.length} pays les plus représentés`, `The ${top.length} best represented countries`)}</h3>${inl(top.map(c => `<a href="#" data-pick="${c}">${countryF(c)}</a> <small>${cnt[c]}</small>`))}`}`;
+  : `<h3>${T('Pays les plus représentés', 'Best represented countries')}</h3>
+  <div data-rows="2" data-fit>${inl(top.map(c => `<a href="#" data-pick="${c}">${countryF(c)}</a> <small>${cnt[c]}</small>`))}</div>`}`;
 }
-// liste en pastilles limitée à n rangées entières (data-rows="n") : les suivantes sont masquées jusqu'au clic
+// liste en pastilles limitée à n rangées entières (data-rows="n") : les suivantes sont masquées jusqu'au clic ;
+// avec data-fit, elles le restent (pas de bouton). Recalculé quand la largeur de la liste change (fenêtre, colonne des
+// filtres repliée ou dépliée)
 function rowsClip(c) {
   const li = [...c.querySelectorAll('li')], n = +c.dataset.rows;
   li.forEach(l => l.classList.remove('x'));
   if (c.nextElementSibling?.classList.contains('all')) c.nextElementSibling.remove();
   const tops = [...new Set(li.map(l => l.offsetTop))];
-  if (tops.length <= n) return;
-  const hid = li.filter(l => l.offsetTop >= tops[n]);
+  const hid = tops.length > n ? li.filter(l => l.offsetTop >= tops[n]) : [];
   hid.forEach(l => l.classList.add('x'));
+  if (!hid.length || 'fit' in c.dataset) return;
   const b = document.createElement('button'), label = () => c.classList.contains('open') ? T('Réduire', 'Show less')
     : T(`Afficher les ${hid.length} autres`, `Show the other ${hid.length}`);
   b.className = 'all'; b.textContent = label(); b.onclick = () => { c.classList.toggle('open'); b.textContent = label(); }; c.after(b);
 }
-let rowsTimer;
-window.addEventListener('resize', () => { clearTimeout(rowsTimer); rowsTimer = setTimeout(() => document.querySelectorAll('[data-rows]').forEach(rowsClip), 150); });
+const rowsW = new WeakMap(), rowsObs = new ResizeObserver(es => es.forEach(({ target: c, contentRect: r }) => {
+  if (rowsW.get(c) !== r.width) { rowsW.set(c, r.width); rowsClip(c); } }));  // largeur seule : masquer change la hauteur
 // pays ajouté au filtre ou retiré ; sans artiste (avec les autres filtres) : rien à filtrer
 function mapPick(c, fromMap) {
   if (!mapCnt[c] && !st.country.includes(c)) return;
@@ -724,7 +727,7 @@ function render() {
     const b = document.createElement('button'); b.className = 'all'; b.textContent = T('Afficher tout', 'Show all');
     b.onclick = () => { const o = c.classList.toggle('open'); b.textContent = o ? T('Réduire', 'Show less') : T('Afficher tout', 'Show all'); }; c.after(b); });
   if (h === '#/map') mountMap();
-  w.querySelectorAll('[data-rows]').forEach(rowsClip);
+  rowsObs.disconnect(); w.querySelectorAll('[data-rows]').forEach(c => rowsObs.observe(c));  // premier appel immédiat : rowsClip
   fillSelects(); tree(); saveUrl(); fixLinks($('#main')); fixLinks($('#tree'));
   $('#rank').classList.toggle('on', h.startsWith('#/classements'));
   $('#mapbtn').classList.toggle('on', h === '#/map');

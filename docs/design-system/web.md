@@ -6,7 +6,7 @@
 
 ```
 ┌──────────────────────────────────── en-tête (72 px, collant) ───────────────────────────────────┐
-│ ☰  ◉ Musica Incognita   [ 🔍 Chercher un artiste…            / ]   ★ Classement  ⚄ Au hasard  EN|FR  ☾ │
+│ ☰  ◉ Musica Incognita   [ 🔍 Chercher un artiste…            / ]   ★ Classement  ⚄ Artiste au hasard  EN|FR  ☾ │
 ├──────────────┬──────────────────────────────────────────────────────────────────────────────────┤
 │ Filtres      │ (Filtres actifs)                                                                 │
 │ 260 px       │ ┌ bandeau teinté pleine largeur ─────────────────────────────────────────────┐   │
@@ -25,7 +25,9 @@
 ## En-tête
 - Une ligne de `--header-h` (72 px), collante, fond `--bg`, filet bas `--line`, marges `0 --s-6`, écart `--s-3`.
 - Ordre : menu (☰) · logo + titre · recherche (s'étire, `--search-w` au plus) · « Classement des albums » (poussé à droite)
-  · « Au hasard » · sélecteur EN / FR · thème.
+  · « Carte » · « Artiste au hasard » · sélecteur EN / FR · thème.
+- Écran moyen, pour rester sur une ligne : « Carte » et « Artiste au hasard » en icône seule de 801 à 1 250 px, et aussi
+  « Classement des albums » de 801 à 1 000 px (libellé en infobulle).
 - Les éléments propres au mobile (bouton « Filtres », en-tête du tiroir, voile) sont masqués ; le bloc mobile les affiche.
 
 ## Contenus

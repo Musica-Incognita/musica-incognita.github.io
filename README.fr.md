@@ -24,7 +24,7 @@ aperçu quand on partage le lien.
   l'adresse.
 - **Navigation** : arbre des styles à gauche (les noms ouvrent les pages, les cases filtrent ; tiroir sur mobile),
   familles de l'accueil, liens de chaque page, classement agrégé (`/classements/`) dans l'en-tête.
-- **Recherche** (touche `/`) : artistes, albums, sous-genres. **Au hasard** : un artiste de toute la base.
+- **Recherche** (touche `/`) : artistes, albums, sous-genres. **Artiste au hasard** : un artiste de toute la base.
 - **Fiche artiste** : les albums par lesquels commencer (de 1 à 5 selon la discographie et les albums classés, plus si l'artiste a davantage d'albums au classement agrégé), puis
   les artistes proches et ceux de la même scène.
 - **Langue** : boutons EN / FR ; au premier passage, celle du navigateur ; `?lang=fr` ou `?lang=en` l'impose.

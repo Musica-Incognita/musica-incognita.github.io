@@ -391,4 +391,8 @@ ol.al i{font-size:var(--t-lead);font-weight:var(--fw-semibold);font-style:normal
   table.wt td.t{font-size:var(--t-lead)}
   table.rk .eq{display:inline;margin-right:var(--s-2)}
 }
+/* écran moyen : « Carte » et « Artiste au hasard » en icône seule (libellé en infobulle), puis aussi « Classement »
+   sous 1 000 px, pour garder la barre sur une ligne */
+@media (min-width:801px) and (max-width:1250px){#mapbtn span,#rnd span{display:none}#mapbtn,#rnd{padding:0 var(--s-3)}}
+@media (min-width:801px) and (max-width:1000px){#rank span:not(.star){display:none}#rank{padding:0 var(--s-3)}}
 @media (prefers-reduced-motion:reduce){aside,.tree summary::before{transition:none}}

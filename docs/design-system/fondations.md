@@ -285,7 +285,7 @@ Les transitions sont coupées quand le système demande moins d'animations (`pre
   (les deux côte à côte), non binaire (cercle et trait, `--f-n`), non vérifiée (point d'interrogation, `--f-u`). Toujours en SVG, jamais en caractères Unicode, pour
   l'alignement.
 - **Boutons** : SVG au trait (`stroke-width` 2 à 2,4, extrémités arrondies) en `currentColor` : menu, loupe, dé
-  (« Au hasard »), lune / soleil, filtres, copier, coche, croix.
+  (« Artiste au hasard »), lune / soleil, filtres, copier, coche, croix.
 - **Étoile** ★ : caractère texte en `--gold`, marque des albums classés.
 - **Chevron** des familles dans les filtres : petit angle dessiné en CSS (bordure), qui pivote à l'ouverture.
 

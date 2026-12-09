@@ -110,7 +110,7 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
 - Texte Inter 500 `--t-ui` en `--fg`, icône `--icon` à gauche, écart `--s-2`.
 - **Survol** : bordure `--fg`. **Actif** (`.on`, ex. « Classement des albums » sur sa page) : bordure `--fg`, texte 600.
 - Variante **icône seule** `.btn.ic` : carré de `--control-h` (menu, thème, filtres).
-- Utilisé pour : menu (masquer les filtres), « Classement des albums » (avec ★ doré), « Au hasard », thème, filtres
+- Utilisé pour : menu (masquer les filtres), « Classement des albums » (avec ★ doré), « Artiste au hasard », thème, filtres
   (mobile), « Fermer » (tiroir), « Réinitialiser » (pleine largeur, en bas des filtres), « Afficher les 100 suivants ».
 
 ### Sélecteur de langue `.lsw`
