@@ -214,7 +214,9 @@ function multi(sel, key, values, counts, label, pre = () => '') {
   inp.addEventListener('click', () => show(true));
   inp.addEventListener('input', () => { show(true); fillSelects(); });
   inp.addEventListener('keydown', e => { if (e.key === 'Escape' && box.classList.contains('open')) { e.stopPropagation(); show(false); }
-    if (e.key === 'Enter') { const f = dd.querySelector('input'); if (f) { toggle(f.dataset.v); inp.value = ''; fillSelects(); } } });
+    // Entrée coche le premier élément trouvé par la saisie ; liste fermée ou champ vide : ouvre seulement la liste
+    if (e.key === 'Enter') { const f = dd.querySelector('input');
+      if (f && box.classList.contains('open') && inp.value.trim()) { toggle(f.dataset.v); inp.value = ''; fillSelects(); } else show(true); } });
   dd.addEventListener('mousedown', e => e.preventDefault());
   dd.addEventListener('click', e => { const c = e.target.closest('label'); if (!c) return; e.preventDefault(); e.stopPropagation();
     if (inp.value) inp.value = ''; toggle(c.querySelector('input').dataset.v); });
