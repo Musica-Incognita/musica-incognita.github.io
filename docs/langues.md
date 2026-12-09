@@ -37,8 +37,8 @@ données (`DATA_LANG`) sont fixées en tête de `scripts/build.py`.
   appelé avec `?v=<empreinte>`.
 - Le script de démarrage des pages (`src/lang.js`, inséré par `build.py`) choisit la langue : `?lang=`, sinon le
   dernier choix (`localStorage` `mi-lang`), sinon une langue du navigateur, sinon la langue par défaut. Il ne charge
-  que ce fichier, en parallèle de la base et du code. Une autre langue est chargée au premier clic sur le sélecteur.
-- Le sélecteur (`.lsw`) a un bouton par langue, généré depuis la liste des langues.
+  que ce fichier, en parallèle de la base et du code. Une autre langue est chargée au premier clic sur son bouton.
+- Le sélecteur (`#langsw`, contrôle segmenté du menu « Paramètres ») a un bouton par langue, généré depuis la liste des langues.
 - La page 404 n'a pas de JavaScript du site : `build.py` y inclut ses quelques textes dans chaque langue.
 - Les pages construites (titre, description, image d'aperçu) sont dans la langue par défaut : une adresse sert toutes
   les langues.

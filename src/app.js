@@ -31,7 +31,8 @@ const A = byId(DB.artists), S = byId(DB.subgenres), F = byId(DB.families);
 // démarrage de la page (src/lang.js) choisit la langue et ne charge que la sienne ; les autres le sont au changement.
 const BOOT = window.MI_BOOT, LANGS = Object.keys(BOOT.langs);
 const store = { get: k => { try { return localStorage.getItem(k); } catch (e) { return null; } },
-  set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* stockage indisponible (cadre isolé) */ } } };
+  set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* stockage indisponible (cadre isolé) */ } },
+  del: k => { try { localStorage.removeItem(k); } catch (e) { /* idem */ } } };
 let LANG = BOOT.lang, PACK, LOCALE, PLURAL;
 // T('clé', { n, … }) : texte de la langue courante ; {nom} remplacé par la variable (nombres au format de la langue) ;
 // texte au pluriel = objet par catégorie CLDR (one, few, many, other…), choisie d'après n
@@ -60,10 +61,10 @@ function applyLang() {
     document.querySelectorAll(`[data-i18n-${a}]`).forEach(e => e.setAttribute(a, T(e.dataset[d]))));
   // numéro de version (site_version() dans build.py) au survol du nom du site
   if (DB.stats.version) $('#brand').title = `Musica Incognita · ${T('header.version', { v: DB.stats.version })}`;
-  document.querySelectorAll('.lsw button').forEach(b => { b.classList.toggle('on', b.dataset.l === LANG); b.setAttribute('aria-pressed', b.dataset.l === LANG); });
+  document.querySelectorAll('#langsw button').forEach(b => { b.classList.toggle('on', b.dataset.l === LANG); b.setAttribute('aria-pressed', b.dataset.l === LANG); });
 }
 // sélecteur de langue : un bouton par langue (code), nom de la langue dans sa propre langue au survol
-$('.lsw').innerHTML = LANGS.map(l => `<button type="button" data-l="${l}" lang="${l}" title="${esc(BOOT.langs[l].name)}">${l.toUpperCase()}</button>`).join('');
+$('#langsw').innerHTML = LANGS.map(l => `<button type="button" data-l="${l}" lang="${l}" title="${esc(BOOT.langs[l].name)}">${l.toUpperCase()}</button>`).join('');
 applyLang();
 // autre langue : son fichier est chargé la première fois (une seule requête par langue)
 const loadLang = l => window.MI_I18N[l] ? Promise.resolve() : new Promise((ok, ko) => {
@@ -843,29 +844,39 @@ DB.families.forEach(f => IDX.push({ k: norm(f.name), h: '#/f/' + f.id, l: `<b>${
 buildIdx();
 // changement de langue : pas de rechargement, la page est recalculée
 // changement de langue : son fichier chargé (une fois), puis la page retraduite sans rechargement
-$('.lsw').addEventListener('click', e => { const l = e.target.closest('button[data-l]')?.dataset.l;
+$('#langsw').addEventListener('click', e => { const l = e.target.closest('button[data-l]')?.dataset.l;
   if (!l || l === LANG) return;
-  loadLang(l).then(() => { LANG = l; store.set('mi-lang', LANG); applyLang(); buildIdx(); render(); paintTheme(); })
+  loadLang(l).then(() => { LANG = l; store.set('mi-lang', LANG); applyLang(); buildIdx(); render(); })
     .catch(() => { /* fichier de langue injoignable (hors ligne) : la langue actuelle reste */ }); });
-// mode jour / nuit : suit le système tant qu'on n'a pas choisi ; le choix est mémorisé (mi-theme)
+// menu « Paramètres » (roue dentée de l'en-tête) : thème et langue ; reste ouvert après un choix (plusieurs réglages à
+// la suite), fermé par Échap (focus rendu au bouton), un clic ou le focus ailleurs
+const setBtn = $('#settings'), setMenu = $('#setmenu');
+function settingsOpen(on, focus) {
+  setMenu.classList.toggle('open', on); setBtn.setAttribute('aria-expanded', on);
+  if (on && focus) setMenu.querySelector('button.on')?.focus();
+  if (!on && focus) setBtn.focus();
+}
+setBtn.addEventListener('click', e => settingsOpen(!setMenu.classList.contains('open'), e.detail === 0));
+setMenu.parentNode.addEventListener('keydown', e => { if (e.key === 'Escape' && setMenu.classList.contains('open')) { e.stopPropagation(); settingsOpen(false, true); } });
+document.addEventListener('click', e => { if (e.target.isConnected && !setMenu.parentNode.contains(e.target)) settingsOpen(false); });
+document.addEventListener('focusin', e => { if (!setMenu.parentNode.contains(e.target)) settingsOpen(false); });
+// thème : automatique (suit le système), clair ou sombre ; le choix est mémorisé (mi-theme, absent = automatique)
 const darkMq = matchMedia('(prefers-color-scheme: dark)');
 const curTheme = () => document.documentElement.dataset.theme || (darkMq.matches ? 'dark' : 'light');
 function paintTheme() {
-  const dark = curTheme() === 'dark', b = $('#theme'),
-    svg = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
-  b.innerHTML = dark ? svg('<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/>')
-    : svg('<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>');
-  b.title = dark ? T('theme.to_light') : T('theme.to_dark');
-  b.setAttribute('aria-label', b.title);
-  // barre du navigateur (mobile) : les deux <meta name="theme-color"> suivent le système ; thème choisi au bouton :
+  const t = document.documentElement.dataset.theme || 'auto';
+  document.querySelectorAll('#themesw button').forEach(b => { b.classList.toggle('on', b.dataset.t === t); b.setAttribute('aria-pressed', b.dataset.t === t); });
+  // barre du navigateur (mobile) : les deux <meta name="theme-color"> suivent le système ; thème choisi :
   // tous deux prennent la couleur de ce thème (couleurs d'origine gardées dans data-c)
-  const metas = [...document.querySelectorAll('meta[name="theme-color"]')];
+  const dark = curTheme() === 'dark', metas = [...document.querySelectorAll('meta[name="theme-color"]')];
   metas.forEach(m => { m.dataset.c ??= m.content; });
   const col = metas.find(m => m.media.includes(dark ? 'dark' : 'light'))?.dataset.c;
   metas.forEach(m => { m.content = document.documentElement.dataset.theme && col ? col : m.dataset.c; });
 }
-$('#theme').onclick = () => { const t = curTheme() === 'dark' ? 'light' : 'dark';
-  document.documentElement.dataset.theme = t; store.set('mi-theme', t); paintTheme(); };
+$('#themesw').addEventListener('click', e => { const t = e.target.closest('button[data-t]')?.dataset.t; if (!t) return;
+  if (t === 'auto') { delete document.documentElement.dataset.theme; store.del('mi-theme'); }
+  else { document.documentElement.dataset.theme = t; store.set('mi-theme', t); }
+  paintTheme(); });
 darkMq.addEventListener('change', paintTheme);
 paintTheme();
 let sel = 0;

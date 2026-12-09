@@ -186,12 +186,20 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 .more{display:flex;gap:var(--s-3);align-items:center;margin:var(--s-3) 0 var(--s-5)}
 .more.end{justify-content:flex-end}  /* en bas à droite, sous le tableau (classement agrégé) */
 /* ---------- menus flottants : suggestions de recherche et listes déroulantes ---------- */
-#sugg,.ms .dd{position:absolute;left:0;right:0;z-index:var(--z-menu);display:none;padding:var(--s-1);overflow:auto;background:var(--input);border:var(--bw) solid var(--line);border-radius:var(--r-md);box-shadow:var(--shadow-pop)}
+#sugg,.ms .dd,.setmenu{position:absolute;left:0;right:0;z-index:var(--z-menu);display:none;padding:var(--s-1);overflow:auto;background:var(--input);border:var(--bw) solid var(--line);border-radius:var(--r-md);box-shadow:var(--shadow-pop)}
 #sugg{top:calc(100% + var(--s-2));max-height:var(--sugg-h)}
 #sugg.open{display:block}
 .ms .dd{top:calc(var(--c-h,var(--control-h)) + var(--s-1));max-height:var(--menu-h)}
 .ms.open .dd{display:block}
 #sugg a,.ms .dd label,.ms .dd .none{padding:var(--item-p,var(--s-2));border-radius:var(--r-sm);color:var(--fg);font-size:var(--t-ui)}
+/* menu « Paramètres » : sous la roue dentée, aligné à droite ; une ligne par réglage (libellé, contrôle segmenté) */
+.setw{position:relative;flex:none}
+#settings[aria-expanded=true]{border-color:var(--fg)}
+.setmenu{top:calc(100% + var(--s-2));left:auto;padding:var(--s-3);overflow:visible}
+.setmenu.open{display:grid;grid-template-columns:auto auto;gap:var(--s-3) var(--s-4);align-items:center}
+.setrow{display:contents}
+.setrow>span{color:var(--mut);font:var(--fw-semibold) var(--t-sm)/var(--lh-none) var(--txt)}
+.setrow .lsw{justify-self:end}
 #sugg a{display:block}
 .ms .dd label{display:flex;gap:var(--s-2);align-items:center;margin:0;cursor:pointer}
 .ms .dd .none{color:var(--mut)}
@@ -370,19 +378,17 @@ ol.al i{font-size:var(--t-lead);font-weight:var(--fw-semibold);font-style:normal
 /* ---------- mobile : en-tête sur deux lignes, filtres en tiroir, tableaux en fiches ---------- */
 @media (max-width:800px){
   :root{--ctl-h-xs:32px;--ctl-h-sm:36px;--ctl-h-md:44px;--check:var(--check-lg);--map-ratio:3/2;--logo-size:36px}
-  /* deux lignes : marque, classement, carte, langue, thème ; puis filtres, recherche, artiste au hasard */
-  header{display:grid;grid-template-columns:var(--control-h) minmax(0,1fr) auto auto auto auto;gap:var(--s-2) var(--s-1);height:auto;padding:var(--s-3)}
-  header h1{display:block;width:auto;margin:0;grid-area:1/1/2/3;overflow:hidden;font-size:var(--t-title-mob);text-overflow:ellipsis}
+  /* deux lignes : marque, classement, carte, paramètres ; puis filtres, recherche, artiste au hasard */
+  header{display:grid;grid-template-columns:var(--control-h) minmax(0,1fr) auto auto auto;gap:var(--s-2) var(--s-1);height:auto;padding:var(--s-3)}
+  header h1{display:block;width:auto;margin:0;padding:0;grid-area:1/1/2/3;overflow:hidden;font-size:var(--t-title-mob);text-overflow:ellipsis}
   #rank{grid-area:1/3}
   #mapbtn{grid-area:1/4}
-  #rnd{grid-area:2/6}
-  .lsw{grid-area:1/5;justify-self:end;margin-left:var(--s-1)}
-  #theme{grid-area:1/6;justify-self:end}
+  #rnd{grid-area:2/5}
+  .setw{grid-area:1/5;justify-self:end}
   #rnd span,#rank span:not(.star),#mapbtn span,.searchwrap kbd,#burger{display:none}
   /* boutons à icône seule : ronds, comme le thème */
   #rank,#mapbtn,#rnd{width:var(--control-h);padding:0;justify-content:center}
-  .lsw button{padding:0 var(--s-2)}
-  .searchwrap{grid-area:2/2/3/6;max-width:none;margin:0 var(--s-1)}
+  .searchwrap{grid-area:2/2/3/5;max-width:none;margin:0 var(--s-1)}
   #menu{grid-area:2/1;position:relative}
   #menu .badge{position:absolute;top:calc(-1 * var(--s-1));right:calc(-1 * var(--s-1));min-width:var(--s-5);height:var(--s-5);padding:0 var(--s-1);border-radius:var(--r-pill);background:var(--link);color:var(--bg);font:var(--fw-semibold) var(--t-xs)/var(--s-5) var(--txt);text-align:center}
   #menu .badge:empty{display:none}

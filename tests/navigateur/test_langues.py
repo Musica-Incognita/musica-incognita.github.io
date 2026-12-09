@@ -12,20 +12,20 @@ class Langues(PageTest):
         self.open("/")
         self.assertEqual([re.search(r"i18n/(\w+)\.js", u).group(1) for u in vus], ["fr"])
         # l'autre langue est chargée au premier changement, une seule fois
-        p.click('.lsw button[data-l="en"]')
+        self.choose_lang("en")
         expect(p.locator("html")).to_have_attribute("lang", "en")
-        p.click('.lsw button[data-l="fr"]')
-        p.click('.lsw button[data-l="en"]')
+        self.choose_lang("fr")
+        self.choose_lang("en")
         expect(p.locator("#rank")).to_contain_text("Album ranking")
         self.assertEqual([re.search(r"i18n/(\w+)\.js", u).group(1) for u in vus], ["fr", "en"])
 
     def test_un_bouton_par_langue(self):
         p = self.page
         self.open("/")
-        boutons = p.locator(".lsw button")
+        boutons = p.locator("#langsw button")
         self.assertEqual(boutons.evaluate_all("l => l.map(b => [b.dataset.l, b.textContent, b.title])"),
                          [["en", "EN", "English"], ["fr", "FR", "Français"]])
-        expect(p.locator('.lsw button[data-l="fr"]')).to_have_attribute("aria-pressed", "true")
+        expect(p.locator('#langsw button[data-l="fr"]')).to_have_attribute("aria-pressed", "true")
 
     def test_textes_fixes_ecrits_dans_la_langue_par_defaut(self):
         # la page servie porte déjà les textes anglais (avant le JavaScript), retraduits ensuite si besoin
@@ -42,7 +42,7 @@ class Langues(PageTest):
         t = lambda js: p.evaluate(js)
         self.assertEqual(t("[T('common.n_artists', { n: 1 }), T('common.n_artists', { n: 1234 })]"), ["1 artiste", "1\u202f234 artistes"])
         self.assertEqual(t("orList(['a', 'b', 'c'])"), "a, b ou c")
-        p.click('.lsw button[data-l="en"]')
+        self.choose_lang("en")
         expect(p.locator("html")).to_have_attribute("lang", "en")
         self.assertEqual(t("[T('common.n_artists', { n: 1 }), T('common.n_artists', { n: 1234 })]"), ["1 artist", "1,234 artists"])
         self.assertEqual(t("andList(['a', 'b', 'c'])"), "a, b, and c")

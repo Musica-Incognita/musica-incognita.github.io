@@ -15,8 +15,9 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 
 ## Thèmes
 
-- `color-scheme: light dark` : le thème suit le système. Le bouton lune / soleil de l'en-tête force un thème
-  (`data-theme="light"` ou `"dark"` sur `<html>`, mémorisé dans `localStorage` sous `mi-theme`).
+- `color-scheme: light dark` : le thème suit le système (« Auto », par défaut). Le menu « Paramètres » de l'en-tête
+  force un thème (« Clair », « Sombre » : `data-theme="light"` ou `"dark"` sur `<html>`, mémorisé dans `localStorage`
+  sous `mi-theme` ; « Auto » retire les deux).
 - Chaque couleur neutre est écrite `light-dark(<clair>, <sombre>)`.
 - Un petit script en ligne dans le `<head>` applique le thème mémorisé avant l'affichage, pour éviter un flash.
 - Barre du navigateur (mobile) : deux `<meta name="theme-color">` (`--bg` clair et sombre) suivent le système ;
@@ -287,7 +288,7 @@ Les transitions sont coupées quand le système demande moins d'animations (`pre
   (les deux côte à côte), non binaire (cercle et trait, `--f-n`), non vérifiée (point d'interrogation, `--f-u`). Toujours en SVG, jamais en caractères Unicode, pour
   l'alignement.
 - **Boutons** : SVG au trait (`stroke-width` 2 à 2,4, extrémités arrondies) en `currentColor` : menu, loupe, dé
-  (« Artiste au hasard »), lune / soleil, filtres, copier, coche, croix.
+  (« Artiste au hasard »), roue dentée (« Paramètres »), filtres, copier, coche, croix.
 - **Étoile** ★ : caractère texte en `--gold`, marque des albums classés.
 - **Chevron** des familles dans les filtres : petit angle dessiné en CSS (bordure), qui pivote à l'ouverture.
 

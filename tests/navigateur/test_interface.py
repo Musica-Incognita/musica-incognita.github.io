@@ -1,4 +1,4 @@
-"""En-tête et colonne : langue, thème, au hasard, retour à l'accueil, colonne repliable, titres d'onglet."""
+"""En-tête et colonne : menu « Paramètres » (langue, thème), au hasard, retour à l'accueil, colonne repliable, titres d'onglet."""
 import re
 import unittest
 
@@ -12,7 +12,7 @@ class Interface(PageTest):
         expect(p.locator("html")).to_have_attribute("lang", "fr")
         expect(p.locator("#rank")).to_contain_text("Classement des albums")
         self.mark()
-        p.click('.lsw button[data-l="en"]')
+        self.choose_lang("en")
         expect(p.locator("html")).to_have_attribute("lang", "en")
         expect(p.locator("#rank")).to_contain_text("Album ranking")
         expect(p.locator("#main h3").first).to_have_text("Where to start")
@@ -25,7 +25,7 @@ class Interface(PageTest):
     def test_langue_de_l_adresse_tenue_a_jour(self):
         p = self.page
         self.open("/classements/?lang=fr")
-        p.click('.lsw button[data-l="en"]')
+        self.choose_lang("en")
         expect(p).to_have_url(re.compile(r"/classements/\?lang=en$"))
         expect(p).to_have_title("Album ranking — Musica Incognita")
 
@@ -33,17 +33,51 @@ class Interface(PageTest):
         # régression : les <meta name="theme-color"> restaient celles du système après un choix au bouton
         p, html = self.page, self.page.locator("html")
         metas = p.locator('meta[name="theme-color"]')
+        theme = lambda t: p.locator(f'#themesw button[data-t="{t}"]')
         self.open("/?lang=fr")
         self.assertEqual(metas.evaluate_all("l => l.map(m => m.content)"), ["#ffffff", "#121214"])
-        p.click("#theme")
+        self.settings()
+        expect(theme("auto")).to_have_attribute("aria-pressed", "true")
+        theme("dark").click()
         expect(html).to_have_attribute("data-theme", "dark")
         self.assertEqual(metas.evaluate_all("l => l.map(m => m.content)"), ["#121214", "#121214"])
-        expect(p.locator("#theme")).to_have_attribute("aria-label", "Passer en mode jour")
+        expect(theme("dark")).to_have_attribute("aria-pressed", "true")
         p.reload()
         expect(html).to_have_attribute("data-theme", "dark")
-        p.click("#theme")
+        self.settings()
+        theme("light").click()
         expect(html).to_have_attribute("data-theme", "light")
         self.assertEqual(metas.evaluate_all("l => l.map(m => m.content)"), ["#ffffff", "#ffffff"])
+        # automatique : plus de thème imposé ni mémorisé, les couleurs du système reviennent
+        theme("auto").click()
+        expect(html).not_to_have_attribute("data-theme", re.compile("."))
+        self.assertEqual(metas.evaluate_all("l => l.map(m => m.content)"), ["#ffffff", "#121214"])
+        self.assertIsNone(p.evaluate("localStorage.getItem('mi-theme')"))
+
+    def test_menu_parametres(self):
+        p, menu, btn = self.page, self.page.locator("#setmenu"), self.page.locator("#settings")
+        self.open("/?lang=fr")
+        expect(menu).to_be_hidden()
+        expect(btn).to_have_attribute("aria-label", "Paramètres")
+        btn.click()
+        expect(menu).to_be_visible()
+        expect(btn).to_have_attribute("aria-expanded", "true")
+        # un choix ne le ferme pas (plusieurs réglages à la suite) ; Échap le ferme et rend la main au bouton
+        self.choose_lang("en")
+        expect(menu).to_be_visible()
+        expect(btn).to_have_attribute("aria-label", "Settings")
+        p.keyboard.press("Escape")
+        expect(menu).to_be_hidden()
+        expect(btn).to_be_focused()
+        expect(btn).to_have_attribute("aria-expanded", "false")
+        # un clic ailleurs le ferme
+        btn.click()
+        p.click("#main h1, #main h2")
+        expect(menu).to_be_hidden()
+        # au clavier : Entrée l'ouvre et met le focus sur le réglage actif
+        btn.focus()
+        p.keyboard.press("Enter")
+        expect(p.locator('#themesw button[data-t="auto"]')).to_be_focused()
 
     def test_au_hasard_sans_les_filtres(self):
         p = self.page

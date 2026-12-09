@@ -11,12 +11,13 @@ tableau donne les sélecteurs CSS correspondants.
 | Composant | Sélecteurs |
 |---|---|
 | Bouton | `.btn`, `.btn.ic` (icône seule), `.btn.on` (actif) ; variantes `.solid`, `.quiet`, `.accent`, `.fam` |
-| Sélecteur de langue (contrôle segmenté) | `.lsw` |
+| Contrôle segmenté (thème, langue) | `.lsw` |
+| Menu « Paramètres » | `.setw`, `#settings`, `.setmenu` (ouvert : `.open`), `.setrow` |
 | Lien-bouton | `.all` |
 | Champ de recherche | `.searchwrap`, `#q` ; générique `.search > input` |
 | Champ | `.field` (générique, même dessin que `.ms > input`) |
 | Liste à choix multiples | `.ms`, `.ms > input`, `.ms .sel` |
-| Menu flottant | `#sugg`, `.ms .dd` (ouvert : `.open`) |
+| Menu flottant | `#sugg`, `.ms .dd`, `.setmenu` (ouvert : `.open`) |
 | Pastille sm | `.tag`, `.ls a`, `.ls button` |
 | Pastille md | `ul.inl li`, `.ms .sel > span` |
 | Pastille générique | `.pill` ; variantes `.soft`, `.solid`, `.gold`, `.fam` |
@@ -113,11 +114,21 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
 - Utilisé pour : menu (masquer les filtres), « Classement des albums » (avec ★ doré), « Artiste au hasard », thème, filtres
   (mobile), « Fermer » (tiroir), « Réinitialiser les filtres » (pleine largeur, dans le pied fixe de la colonne des filtres `.side-foot`, toujours actif), « Afficher les 100 suivants ».
 
-### Sélecteur de langue `.lsw`
-- Pilule bordée `--line` de hauteur `--control-h`, un bouton par langue (code en capitales : « EN », « FR » ; nom de la
-  langue au survol ; généré par `app.js` depuis la liste des langues), Inter 600 `--t-sm`, approche 0,04 em.
-  Au-delà de trois ou quatre langues, à remplacer par un menu (largeur de l'en-tête).
+### Contrôle segmenté `.lsw`
+- Pilule bordée `--line` de hauteur `--control-h` (`.sz-sm` dans le menu « Paramètres »), Inter 600 `--t-sm`,
+  approche 0,04 em. Thème (`#themesw` : « Auto », « Clair », « Sombre ») ; langue (`#langsw` : un bouton par langue,
+  code en capitales « EN », « FR », nom de la langue au survol, généré par `app.js` depuis la liste des langues ;
+  au-delà de cinq ou six langues, à remplacer par une liste dans le menu).
 - Bouton actif : fond `--fg`, texte `--bg` (pilule pleine). Inactif : `--mut`, `--fg` au survol.
+
+### Menu « Paramètres » `.setw`
+- Bouton rond à icône seule `#settings` (roue dentée, `.btn.ic`), dernier de l'en-tête ; bordure `--fg` quand le menu est
+  ouvert (`aria-expanded`).
+- Menu flottant `.setmenu` sous le bouton, aligné à droite, marges `--s-3` : grille de deux colonnes, une ligne
+  `.setrow` par réglage (libellé Inter 600 `--t-sm` en `--mut`, contrôle segmenté `.lsw.sz-sm` aligné à droite).
+  Réglages : thème, langue (d'autres à venir).
+- Reste ouvert après un choix ; fermé par Échap (focus rendu au bouton), un clic ou le focus ailleurs. Au clavier,
+  l'ouverture met le focus sur le premier réglage actif.
 
 ### Lien-bouton `.all`
 - Texte seul, Inter 600 `--t-sm`, couleur `--link`, souligné au survol.

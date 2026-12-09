@@ -221,6 +221,8 @@
  "search.subgenre": "subgenre",
  "sex.female": "female",
  "sex.male": "male",
+ "settings.theme": "Theme",
+ "settings.title": "Settings",
  "sex.mixed": "mixed",
  "sex.non_binary": "non-binary",
  "sex.title_female_band": "All-female band",
@@ -245,6 +247,7 @@
  "table.album_to_start": "Album to start with",
  "table.also_in": "Also in",
  "table.none": "No artist matches the filters.",
- "theme.to_dark": "Switch to dark mode",
- "theme.to_light": "Switch to light mode"
+ "theme.auto": "Auto",
+ "theme.dark": "Dark",
+ "theme.light": "Light"
 }
