@@ -37,6 +37,13 @@ MusicBrainz ──────┴─ enrich.py ─→ data/cache/*.json, raw/*.j
   l'entrée est redemandée au passage suivant. `--retry-empty` redemande aussi les recherches vides déjà en cache
   (`python3 scripts/enrich.py --retry-empty mb mbrg export mbdisc`). `canon.py` s'arrête sans rien écrire si une liste a moins de 90 %
   des entrées attendues (`EXPECTED`), sauf avec `--force`.
+- Identification (`choose()` dans `enrich.py`) : parmi les homonymes trouvés par la recherche, celui dont la
+  discographie contient des albums de la seed. Sinon (discographie non interrogée), le mieux noté par MusicBrainz parmi
+  les trois premiers candidats plausibles (pays de la seed ou inconnu), avec un bonus de 8 points pour le pays de la
+  seed (`COUNTRY_BONUS`) : un homonyme du même pays ne l'emporte pas sur un écart net. Un candidat sans pays, sans
+  album retrouvé, n'est pas retenu si un homonyme d'un autre pays est mieux noté : nom ambigu, artiste laissé non
+  identifié (préciser alors `[groupe]` ou `[solo]` dans les seeds). Le choix se recalcule sans réseau :
+  `python3 scripts/enrich.py export`.
 - Variables : `MB_GAP` (secondes entre deux requêtes MusicBrainz, 1,6 par défaut) ; `MB_SCOPE=tout` pour vérifier
   toutes les discographies. Par défaut, seules les scènes de niche (`RISKY_SUBS` dans `enrich.py`) sont vérifiées.
   `MB_SCOPE=tout` demande plusieurs heures de requêtes : ne le lancer que volontairement.

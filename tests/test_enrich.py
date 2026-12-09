@@ -54,5 +54,44 @@ class TestStageMb(unittest.TestCase):
         self.assertNotIn("anohni", saved)
 
 
+class TestChoose(unittest.TestCase):
+    """Choix du candidat MusicBrainz, sans réseau (caches simulés)."""
+
+    @staticmethod
+    def c(mbid, score, country=None, area=None, begin=""):
+        return {"mbid": mbid, "name": "X", "score": score, "country": country, "area": area, "begin": begin, "dis": ""}
+
+    def choose(self, cands, country="GB", albums=(), rgs=None):
+        a = {"id": "x", "name": "X", "country": country, "albums": [{"t": t, "y": 1990} for t in albums]}
+        return enrich.choose(a, {"x": cands}, rgs or {})["mbid"]
+
+    def test_unknown_country_not_penalized(self):
+        # Sting : le bon candidat n'a qu'une zone (« England »), l'homonyme rien du tout
+        self.assertEqual(self.choose([self.c("disco", 66), self.c("sting", 99, area="England")]), "sting")
+
+    def test_same_country_homonym_does_not_beat_clear_score(self):
+        # Rancid : groupe de goregrind du même pays (65) contre le groupe punk de Berkeley sans pays (88)
+        self.assertEqual(self.choose([self.c("okla", 65, "US"), self.c("rancid", 88, area="Berkeley")], "US"), "rancid")
+
+    def test_country_breaks_close_scores(self):
+        self.assertEqual(self.choose([self.c("autre", 70, area="Paris"), self.c("local", 66, "GB")]), "local")
+
+    def test_foreign_without_album_is_a_homonym(self):
+        self.assertEqual(self.choose([self.c("ailleurs", 95, "US"), self.c("ici", 60, "GB")]), "ici")
+
+    def test_ambiguous_name_left_unidentified(self):
+        # DDT (Russie) : le groupe russe n'est pas dans les résultats ; un groupe espagnol (62) mieux noté que le
+        # groupe canadien sans pays (60) : le nom est ambigu, pas d'identification
+        a = {"id": "x", "name": "DDT", "country": "RU", "albums": []}
+        cands = [self.c("es", 62, "ES"), self.c("ca", 60, area="Vancouver")]
+        self.assertIsNone(enrich.choose(a, {"x": cands}, {}))
+
+    def test_album_found_beats_score(self):
+        # Arca : rattachée à l'Espagne sur MusicBrainz, retrouvée par ses albums
+        rgs = {"arca": [{"t": "Xen", "id": "1", "type": "Album", "y": 2014}]}
+        cands = [self.c("arca", 75, "ES"), self.c("roumain", 58, area="Timișoara")]
+        self.assertEqual(self.choose(cands, "VE", ["Xen"], rgs), "arca")
+
+
 if __name__ == "__main__":
     unittest.main()

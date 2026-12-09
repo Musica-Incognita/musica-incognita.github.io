@@ -106,7 +106,7 @@ Tiziano Ferro | IT | m | Nessuno è solo (2006)
 
 ## Rock russe & soviétique
 Kino | RU | m | Chyornyy albom (1990) > Akvarium
-DDT | RU | m | Aktrisa Vesna (1992) > Kino
+DDT | RU | m | Aktrisa Vesna (1992) [groupe] > Kino
 Agatha Christie | RU | m | Opium (1994); Pozornaya zvezda (1993)
 Bravo | RU | fx | Na perekryostkakh vesny (1996); Moskovskiy bit (1993)
 Boris Grebenshchikov | RU | m | Russkiy albom (1992) > Akvarium
@@ -241,7 +241,7 @@ Love and Peace | KR | m | Handongan Tteumhaesseotji (1978)
 Jung Tae-chun | KR | m | Siinui Maeul (1978); Ah, Daehanminguk (1990)
 Cho Dong-jin | KR | m | Cho Dong-jin (1979)
 Small Giant | KR | | Jageungeoin 2 (1981)
-Magma (KR) | KR | | Magma (1981)
+Magma (KR) | KR | | Magma (1981) [groupe]
 Songolmae | KR | m | Songolmae (1982)
 Kim Soo-chul | KR | m | Kim Soo-chul 1 (1983)
 Noraereul Chatneun Saramdeul | KR | fx | Noraereul Chatneun Saramdeul 1 (1984); Noraereul Chatneun Saramdeul 2 (1989)
@@ -272,7 +272,7 @@ Yoo Jae-ha | KR | m | Sarang-hagi Ttaemune (1987)
 Lee Moon-sae | KR | m | Lee Moon-sae 4 (1987); Lee Moon-sae 5 (1988)
 Kim Hyun-chul | KR | m | Kim Hyun-chul Vol. 1 (1989)
 H2O (KR) | KR | m | Oneul Naneun (1993)
-Strangers (KR) | KR | fx | Natseon Saramdeul (1993)
+Strangers (KR) | KR | fx | Natseon Saramdeul (1993) [groupe]
 U&I Blue | KR | m | Nothing's Good Enough (1994); Cry... Our Wanna Be Nation! (1996)
 Lee Sang-eun | KR | f | Gongmudohaga (1995); Oeropgo Utgin Gage (1997)
 Ppippi Band | KR | fx | Munhwa Hyeongmyeong (1995)
@@ -350,7 +350,7 @@ Racionais MC's | BR | m | Sobrevivendo no Inferno (1997); Nada como um Dia após
 ## Rap russe | 1997-2025 | Le rap russophone, de la première vague moscovite à la scène des années 2010.
 Dolphin | RU | m | Ne v fokuse (1997); Glubina rezkosti (1999); Zvezda (2004)
 Detsl | RU | m | Kto? Ty (2000)
-Kasta | RU | m | Gromche vody, vyshe travy (2002)
+Kasta | RU | m | Gromche vody, vyshe travy (2002) [groupe]
 Krovostok | RU | m | Reka krovi (2004)
 Smoky Mo | RU | m | Kara-Te (2004)
 2H Company | RU | m | Psikhokhirurgi (2005)

@@ -130,10 +130,25 @@ def stage_mb(artists):
     print(f"\n  échecs réseau (redemandés au prochain passage) : {_stats['failed']}" if _stats["failed"] else "")
 
 
+COUNTRY_BONUS = 8  # candidat du pays de la seed : départage des homonymes de scores proches, sans écraser un écart net
+
+
+def foreign(a, c):
+    """Candidat d'un autre pays que la seed. Un candidat sans pays n'est pas étranger : la recherche MusicBrainz ne
+    donne souvent qu'une ville (« Berkeley », « Wallsend »), y compris pour l'artiste le plus connu du nom."""
+    return bool(c.get("country")) and c["country"] != a["country"] and c["country"] not in ("XE", "XW")
+
+
 def ranked_candidates(a, cand):
+    """Candidats plausibles (pays de la seed ou inconnu) d'abord, puis par score MusicBrainz décroissant."""
+    return sorted(cand.get(a["id"], []), key=lambda x: (foreign(a, x), -x["score"]))
+
+
+def to_check(a, cand):
+    """Candidats dont la discographie vaut d'être interrogée (mbrg) : les trois plausibles les mieux notés et les trois
+    mieux notés tous pays confondus (l'artiste peut être rattaché à un autre pays que la seed sur MusicBrainz)."""
     c = cand.get(a["id"], [])
-    # préfère le bon pays, puis le score, puis l'artiste ayant des infos
-    return sorted(c, key=lambda x: (x.get("country") != a["country"] and x.get("area") is not None, -x["score"]))
+    return list({x["mbid"]: x for x in ranked_candidates(a, cand)[:3] + sorted(c, key=lambda x: -x["score"])[:3]}.values())
 
 
 # ---------------------------------------------------------------- album matching
@@ -158,21 +173,28 @@ def match_album(title, rgs, year=None):
 
 
 def choose(a, cand, rgs_full):
-    """Choisit le candidat MusicBrainz dont la discographie colle le mieux aux albums de la seed."""
-    best, best_score = None, -1
+    """Choisit le candidat MusicBrainz dont la discographie colle le mieux aux albums de la seed. Sans album retrouvé
+    (discographie non interrogée, hors RISKY_SUBS), le mieux noté des trois premiers candidats plausibles, avec un
+    bonus s'il est du pays de la seed : le pays départage des scores proches, il ne l'emporte pas sur un écart net
+    (Sting 99 face à un « one-off disco act » 66). Un candidat sans pays ni album retrouvé n'est pas retenu si un
+    homonyme d'un autre pays est mieux noté (artiste russe ou japonais absent des résultats latins : aucun candidat
+    plutôt qu'un homonyme)."""
     # homonyme impossible : actif seulement après le premier album de la seed (ex. collectif « Pink Floyd » de 2023)
     first = min((x["y"] for x in a["albums"] if x.get("y")), default=None)
     ok = [c for c in ranked_candidates(a, cand)
           if not (first and (c.get("begin") or "")[:4].isdigit() and int(c["begin"][:4]) > first + 1)]
-    for rank, c in enumerate(ok[:3]):
-        rgs = rgs_full.get(c["mbid"], [])
-        hits = sum(1 for x in a["albums"] if match_album(x["t"], rgs))
-        if not hits and c.get("country") and c["country"] != a["country"] and c["country"] not in ("XE", "XW"):
-            continue  # autre pays et aucun album en commun : homonyme
-
-        score = hits * 10 + (3 if c.get("country") == a["country"] else 0) - rank
-        if score > best_score:
-            best, best_score = c, score
+    top = {c["mbid"] for c in [c for c in ok if not foreign(a, c)][:3]}
+    foreign_max = max((c["score"] for c in ok if foreign(a, c)), default=0)
+    best, best_key = None, None
+    for c in ok:
+        hits = sum(1 for x in a["albums"] if match_album(x["t"], rgs_full.get(c["mbid"], [])))
+        if not hits and c["mbid"] not in top:
+            continue  # aucun album en commun : autre pays (homonyme), ou trop loin dans la liste
+        if not hits and not c.get("country") and c["score"] < foreign_max:
+            continue  # pays inconnu et homonyme étranger mieux noté : le nom est ambigu, mieux vaut ne pas identifier
+        key = (hits, c["score"] + (COUNTRY_BONUS if c.get("country") == a["country"] else 0))
+        if best_key is None or key > best_key:
+            best, best_key = c, key
     return best
 
 
@@ -249,7 +271,7 @@ def stage_mbrg(artists):
             todo.append(c["mbid"])
     # 2e passe : candidats alternatifs pour les artistes dont aucune discographie récupérée ne contient un album de la seed
     for a in artists.values():
-        cs = ranked_candidates(a, cand)[:3]
+        cs = to_check(a, cand)
         fetched = [c for c in cs if c["mbid"] in full]
         if fetched and a["albums"] and not any(match_album(x["t"], full[c["mbid"]]) for c in fetched for x in a["albums"]):
             todo += [c["mbid"] for c in cs if c["mbid"] not in full]
@@ -257,7 +279,7 @@ def stage_mbrg(artists):
     print(f"[mbrg] {len(todo)} artistes à vérifier sur MusicBrainz")
     titles = {}
     for a in artists.values():
-        for c in ranked_candidates(a, cand)[:3]:
+        for c in to_check(a, cand):
             titles.setdefault(c["mbid"], []).extend(x["t"] for x in a["albums"])
     for i, m in enumerate(todo):
         ts = list(dict.fromkeys(titles.get(m, [])))[:6]
