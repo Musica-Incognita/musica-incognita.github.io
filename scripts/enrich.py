@@ -444,13 +444,18 @@ def stage_wiki(artists):
     MusicBrainz) : une requête SPARQL par paquet d'identifiants. Cache par identifiant (data/cache/raw/wikidata.json ;
     {} = aucun élément Wikidata, réponse définitive), puis data/cache/wikidata.json :
     {mbid: [{"q": élément, "wiki": {langue: titre}, "cc": [pays ISO], "year": année}, …]}, éléments avec au moins un
-    article. Langues : celles du site (src/i18n/*.json). Plusieurs éléments pour un même identifiant (erreur de
+    article. Langues : celles du site (src/i18n/*.json), notées dans le cache ("_langs") : une langue ajoutée au site fait
+    tout redemander. Plusieurs éléments pour un même identifiant (erreur de
     Wikidata : Neil Young et le physicien Thomas Young…) : build.py choisit par l'année."""
     langs = sorted(build.ui_languages())
     mb = json.loads((ROOT / "data" / "cache" / "musicbrainz.json").read_text(encoding="utf-8"))
     ids = sorted({v["mbid"] for v in mb.values() if v.get("mbid")})
     raw = jload("wikidata.json", {})
-    todo = [m for m in ids if m not in raw]
+    if set(langs) - set(raw.get("_langs", [])):
+        todo = ids  # nouvelle langue : chaque identifiant est redemandé, les titres dans toutes les langues
+    else:
+        todo = [m for m in ids if m not in raw]
+    failed = False
     print(f"[wiki] {len(ids)} identifiants MusicBrainz, {len(todo)} à demander à Wikidata")
     for i in range(0, len(todo), 150):
         part = todo[i:i + 150]
@@ -459,6 +464,7 @@ def stage_wiki(artists):
         d = get("https://query.wikidata.org/sparql", kind="wd", data=urllib.parse.urlencode({"query": q, "format": "json"}).encode(),
                 ctype="application/x-www-form-urlencoded")
         if d is None:
+            failed = True
             continue
         got = {m: {} for m in part}
         for b in d["results"]["bindings"]:
@@ -471,6 +477,9 @@ def stage_wiki(artists):
         raw.update(got)
         jsave("wikidata.json", raw)
         print(f"\r[wiki] {min(i + 150, len(todo))}/{len(todo)}", end="", flush=True)
+    if not failed:
+        raw["_langs"] = langs
+        jsave("wikidata.json", raw)
     out = {}
     for m in ids:
         items = [{"q": q, **e} for q, e in sorted((raw.get(m) or {}).items()) if e["wiki"]]

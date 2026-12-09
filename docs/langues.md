@@ -52,5 +52,6 @@ données (`DATA_LANG`) sont fixées en tête de `scripts/build.py`.
    des données), puis vérification visuelle avec `?lang=<code>`.
 4. Au-delà de cinq ou six langues, le sélecteur en boutons ne tiendra plus dans le menu « Paramètres » : le
    remplacer alors par une liste.
-5. `python3 scripts/enrich.py wiki` : les articles Wikipédia des artistes dans la nouvelle langue (lien de la fiche).
+5. `python3 scripts/enrich.py wiki` : les articles Wikipédia des artistes dans la nouvelle langue (lien de la fiche) ;
+   le cache note ses langues, une langue nouvelle fait redemander tous les artistes (quelques minutes).
 6. L'API (`docs/api.md`) ajoute d'elle-même une clé par langue des données à ses textes traduits.
