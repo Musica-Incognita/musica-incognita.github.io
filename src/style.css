@@ -80,7 +80,7 @@
   --map-4:var(--map-mid);--map-5:color-mix(in oklch,var(--map-hi) 33%,var(--map-mid));--map-6:color-mix(in oklch,var(--map-hi) 67%,var(--map-mid));
   --map-7:var(--map-hi);
   --map-on:light-dark(oklch(0.6 0.21 32),oklch(0.72 0.18 32));--map-hover:var(--fg);
-  --map-h:72vh;--map-ratio:9/4;--map-fade:var(--s-6);--map-swatch-w:var(--s-7);--map-swatch-h:var(--s-3);
+  --map-h:72vh;--map-hint-bg:color-mix(in srgb,var(--bg) 55%,transparent);--map-ratio:9/4;--map-fade:var(--s-6);--map-swatch-w:var(--s-7);--map-swatch-h:var(--s-3);
   /* empilement : en-tête < menus flottants < voile mobile < tiroir des filtres */
   --z-header:5;--z-menu:10;--z-scrim:15;--z-drawer:20}
 /* couleur de famille : --fc pour le texte et les filets (lisible sur bg et --tint), --fs pour les aplats sous texte blanc */
@@ -344,6 +344,11 @@ ol.al i{font-size:var(--t-lead);font-weight:var(--fw-semibold);font-style:normal
 .map circle.l0:not(.on){display:none}
 /* bulle du survol : dans la carte, près du curseur, à taille fixe (groupe mis à l'échelle par src/app.js) */
 /* masquée par visibility (pas display:none) : elle reste mise en page, donc mesurable dès le premier survol */
+/* molette sans Ctrl : la page défile, message bref sur la carte (Ctrl + molette pour zoomer) */
+.map-hint{position:absolute;inset:0;display:grid;place-items:center;margin:0;background:var(--map-hint-bg);color:var(--fg);font:var(--fw-semibold) var(--t-md) var(--txt);opacity:0;pointer-events:none;transition:opacity var(--dur)}
+.map-hint.show{opacity:1}
+/* pays au clavier : mis en avant comme au survol (classe hov), sans le cadre du focus */
+.map [data-c]:focus{outline:none}
 .map .tip{visibility:hidden;pointer-events:none}
 .map .tip.show{visibility:visible}
 .map .tip rect{rx:var(--r-sm);fill:var(--bg);stroke:var(--line-strong);stroke-width:var(--bw);vector-effect:non-scaling-stroke}

@@ -61,6 +61,53 @@ class Carte(PageTest):
         expect(p.locator(".map .tip")).to_have_class(re.compile(r"\bshow\b"))
         expect(p.locator(".map .tip")).to_contain_text(re.compile(r"Brésil · \d+ artistes"))
 
+    def test_molette_seule_fait_defiler_la_page(self):
+        # régression : la molette zoomait toujours, la page ne défilait plus au-dessus de la carte
+        p = self.page
+        self.open_map()
+        monde, box = self.vb_width(), p.locator(".map").bounding_box()
+        p.mouse.move(box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
+        y0 = p.evaluate("scrollY")
+        p.mouse.wheel(0, 300)
+        p.wait_for_function(f"scrollY > {y0}")
+        self.assertAlmostEqual(self.vb_width(), monde, delta=1)
+        expect(p.locator(".map-hint")).to_have_class(re.compile(r"\bshow\b"))
+        p.keyboard.down("Control")
+        p.mouse.wheel(0, -300)
+        p.keyboard.up("Control")
+        self.assertLess(self.vb_width(), monde)
+
+    def test_clic_droit_ne_choisit_pas(self):
+        # régression : un clic droit (ou du milieu) sur un pays l'ajoutait au filtre
+        p = self.page
+        self.open_map()
+        for button in ("right", "middle"):
+            p.locator('.map path[data-c="BR"]').click(button=button)
+            p.wait_for_timeout(200)
+            self.assertNotIn("country=", p.url, button)
+
+    def test_pays_au_clavier(self):
+        p, br = self.page, self.page.locator('.map path[data-c="BR"]')
+        self.open_map()
+        expect(br).to_have_attribute("tabindex", "0")
+        br.focus()
+        expect(p.locator(".map .tip")).to_contain_text("Brésil")
+        p.keyboard.press("Enter")
+        expect(p).to_have_url(re.compile(r"country=BR$"))
+        expect(br).to_be_focused()
+        expect(br).to_have_attribute("aria-pressed", "true")
+        p.keyboard.press(" ")
+        expect(p).to_have_url(re.compile(r"/map/\?lang=fr$"))
+
+    def test_bulle_a_jour_apres_le_clic(self):
+        # régression : la bulle gardait son ancien texte jusqu'au mouvement suivant de la souris
+        p, br = self.page, self.page.locator('.map path[data-c="BR"]')
+        self.open_map()
+        br.hover()
+        expect(p.locator(".map .tip")).not_to_contain_text("dans le filtre")
+        br.click()
+        expect(p.locator(".map .tip")).to_contain_text("dans le filtre")
+
 
 if __name__ == "__main__":
     unittest.main()

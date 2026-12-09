@@ -61,14 +61,16 @@ Aucune note ni explication du calcul sur cette page, par choix éditorial.
 Capture : [web-classement.png](captures/web-classement.png), [mobile-classement.png](captures/mobile-classement.png).
 
 ## Carte du monde `#/map` (`/map/`)
-1. Bandeau `.ph` : fil d'Ariane, « Carte du monde », mode d'emploi (clic, molette ou pincement, glisser, champ « Pays »).
+1. Bandeau `.ph` : fil d'Ariane, « Carte du monde », mode d'emploi (clic, Ctrl + molette ou pincement, glisser, champ « Pays »).
 2. Barre `.map-bar` : « Pays au hasard » (parmi les pays qui ont des artistes avec les autres filtres ; remplace les pays
    choisis) et zoom (`.map-z` : +, −, monde entier).
 3. Carte `.map-frame` sans fond ni contour (la mer est la page, bords estompés par un masque quand on zoome) : SVG
    construit une fois par langue depuis `assets/world.js` (chargé à la première visite), zoom et position gardés d'un
    rendu à l'autre. Pays colorés en sept niveaux selon le nombre d'artistes (`MAP_STEPS` : 1, 5, 10, 25, 50, 100, 500+ ;
    `--map-1` à `--map-7`, du jaune pâle au turquoise très foncé, l'inverse en sombre), pays choisis `--map-on`,
-   micro-États en points de 5 px. Survol : contour et bulle (drapeau, nom, nombre d'artistes) près du curseur. Un clic
+   micro-États en points de 5 px. La molette seule fait défiler la page (message bref `.map-hint` « Ctrl + molette pour
+   zoomer »). Survol : contour et bulle (drapeau, nom, nombre d'artistes) près du curseur. Clavier : Tab sur les pays qui
+   ont des artistes (bulle au centre), Entrée ou Espace pour choisir. Un clic gauche
    ajoute le pays au filtre `country`, un second l'en retire ; un pays ajouté ailleurs (champ « Pays », liste, adresse)
    est cadré.
 4. Légende `.map-leg` sous la carte (seuil sous chaque case, tranche au survol).

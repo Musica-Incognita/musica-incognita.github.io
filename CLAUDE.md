@@ -16,7 +16,7 @@ Mettre ces documents à jour avec le code.
   `assets/app.css`, `assets/app.js` (copies), `assets/db.js` (`window.MI_DB = {…}`), `404.html` (depuis
   `src/404.html`, chemins absolus) et le catalogue `docs/design-system/catalogue.html` (`scripts/catalogue.py`).
   `src/index.html` est le gabarit de toutes les pages : `pages()` dans `build.py` écrit une page par adresse
-  (accueil, `/f/<famille>/`, `/g/<sous-genre>/`, `/a/<artiste>/`, `/classements/`, `/a-propos/`, `/api/` : environ 4 800)
+  (accueil, `/f/<famille>/`, `/g/<sous-genre>/`, `/a/<artiste>/`, `/classements/`, `/map/`, `/a-propos/`, `/api/` : environ 4 800)
   avec titre, description et image d'aperçu en anglais (marqueurs `__TITLE__`, `__OGTITLE__`, `__DESC__`, `__URL__`,
   `__IMAGE__`, `__IMAGEALT__` ; chemins absolus partout), plus `robots.txt`.
   Pas d'indexation par les moteurs de recherche (choix de l'utilisateur) : `robots.txt` exclut leurs robots
@@ -32,7 +32,8 @@ Mettre ces documents à jour avec le code.
 - Carte du monde (`#/map`, `mapPage()` / `buildMap()` dans `src/app.js`) : fond `src/static/assets/world.js`
   (`window.MI_WORLD`, versionné) écrit par `scripts/worldmap.py` depuis Natural Earth 50m (domaine public, cache
   `data/cache/raw/naturalearth/` hors git), projection Equal Earth, Antarctique retiré, micro-États en points. À relancer
-  seulement si un pays de la base manque sur la carte.
+  seulement si un pays de la base manque sur la carte ; `app.js` l'appelle avec `?v=<empreinte>` (marqueur `/*__WORLDJS__*/`
+  remplacé par `build.py`). Zoom par Ctrl + molette (la molette seule fait défiler la page), pays au clavier (Tab, Entrée).
 - La base intégrée est compacte (`compact()` dans `build.py` : artistes désignés par leur numéro, champs inutilisés
   par la page retirés) ; `unpack()` en tête de `src/app.js` rétablit la structure de `data/db.json`,
   qui reste complet. Un nouveau champ utile à la page doit être gardé par `compact()`.
@@ -79,7 +80,7 @@ ne pas oublier :
   Filtres dans la query string (`country`, `sex`, `dec`, `sty` = sous-genres, `canon`), relus par `readFilters()` au
   chargement et à chaque Précédent / Suivant ; `?lang=` y reste s'il était présent (`saveUrl()`). Ancien paramètre
   `?fem=1` encore accepté (= `sex=f,x`).
-- Une couleur fixe par famille (`FAM_COLOR` : teinte oklch, ou ton noir/marron/bordeaux/olive/pétrole/ardoise, gamme par colonne de l’accueil) reprise sur ses pages ; mode sombre via `light-dark()`. `--fc` pour le
+- Une couleur fixe par famille (`FAM_COLOR` : teinte oklch, ou ton noir/marron/bordeaux/olive/pétrole/ardoise/beige, gamme par colonne de l’accueil) reprise sur ses pages ; mode sombre via `light-dark()`. `--fc` pour le
   texte et les filets, `--fs` pour les aplats sous texte blanc, `--tint` pour les fonds.
 - Design system : décrit dans `docs/design-system/` (fondations, composants, pages, web, mobile, constats,
   captures) : le mettre à jour après un changement de style. Couleurs de famille : attribut `data-fam` (feuille générée). Les tokens sont les variables CSS du bloc `:root` de `src/style.css`. Aucune valeur en dur ni

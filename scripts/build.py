@@ -349,7 +349,7 @@ def version_from_describe(s):
 
 
 def site_version():
-    """Numéro de version du site (x.y.z), affiché sous le lien « À propos » de la colonne des filtres, et empreinte du
+    """Numéro de version du site (x.y.z), affiché au survol du nom du site (en-tête), et empreinte du
     commit. x.y : dernier tag git vX.Y.0 (un tag par jalon : v1.0.0 = passage sur GitHub Pages) ; z : commits depuis ce
     tag. Calculé à chaque construction : seul un nouveau jalon demande un tag (git tag -a vX.Y.0, puis git push --tags)."""
     try:
@@ -745,9 +745,13 @@ def write_site(payload, db):
         shutil.rmtree(SITE)
     shutil.copytree(src / "static", SITE)
     out = SITE / "assets"
+    # fond de la carte, chargé par app.js à la première visite de /map/ : appelé lui aussi avec ?v=<empreinte>
+    world = hashlib.sha1((src / "static" / "assets" / "world.js").read_bytes()).hexdigest()[:8]
+    app_js = (src / "app.js").read_text(encoding="utf-8")
+    assert app_js.count("/*__WORLDJS__*/") == 1
     files = {
         "app.css": (src / "style.css").read_text(encoding="utf-8"),
-        "app.js": (src / "app.js").read_text(encoding="utf-8"),
+        "app.js": app_js.replace("/*__WORLDJS__*/", f"/assets/world.js?v={world}"),
         "db.js": "window.MI_DB = " + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\n",
     }
     ver = {}

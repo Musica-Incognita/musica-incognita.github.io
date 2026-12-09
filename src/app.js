@@ -396,7 +396,9 @@ const FAM_COLS = [['rock', 'metal', 'punk', 'country-folk', 'soul-r-b-funk', 'ja
 // La carte est construite une fois (par langue), puis replacée dans chaque rendu : le zoom et la position restent.
 // Un clic sur un pays l'ajoute au filtre des pays (st.country), un second clic l'en retire ; un pays ajouté par le
 // champ « Pays » de la colonne des filtres est cadré par la carte (micro-États compris).
-let mapW = null, mapLang = '', mapLoading = false, mapPrev = null, mapClicked = false, mapCnt = {}, mapApply, mapZoomTo;
+let mapW = null, mapLang = '', mapLoading = false, mapPrev = null, mapClicked = false, mapCnt = {}, mapApply, mapZoomTo, mapRetip, mapObs;
+// police chargée après coup (drapeaux) : la bulle affichée est remesurée (un seul écouteur, pour la carte en cours)
+document.fonts.addEventListener('loadingdone', () => { if (mapW?.isConnected) mapRetip(); });
 const mapV = { cx: null, cy: null, k: 1 };  // centre (unités du fond) et zoom (1 : le monde entier)
 // niveaux de couleur : seuils ronds, à peu près logarithmiques (1-4, 5-9, 10-24, 25-49, 50-99, 100-499, 500 et plus) ;
 // le palier à 25 partage la tranche la plus peuplée (31 pays de 10 à 49 artistes, en décembre 2026)
@@ -408,7 +410,7 @@ function mapPage() {
   const cnt = mapCounts(), top = Object.keys(cnt).sort((x, y) => cnt[y] - cnt[x]).slice(0, 60);
   const list = c => DB.artists.filter(a => a.country === c && pass(a));
   return `<div class="crumb"><a href="#/">${T('Accueil', 'Home')}</a> › ${T('Carte', 'Map')}</div>
-  <h2>${T('Carte du monde', 'World map')}</h2><div class="sub-t">${T('Un clic sur un pays l’ajoute au filtre, un second clic l’en retire · molette ou pincement pour zoomer, glisser pour se déplacer · un petit pays se trouve aussi par le champ « Pays » des filtres', 'Click a country to add it to the filter, click it again to remove it · scroll or pinch to zoom, drag to move · small countries can also be found with the “Country” filter')}</div>
+  <h2>${T('Carte du monde', 'World map')}</h2><div class="sub-t">${T('Un clic sur un pays l’ajoute au filtre, un second clic l’en retire · Ctrl + molette ou pincement pour zoomer, glisser pour se déplacer · un petit pays se trouve aussi par le champ « Pays » des filtres', 'Click a country to add it to the filter, click it again to remove it · Ctrl + scroll or pinch to zoom, drag to move · small countries can also be found with the “Country” filter')}</div>
   <div id="mapbox"><p class="empty">${T('Chargement de la carte…', 'Loading the map…')}</p></div>
   ${st.country.length ? st.country.map(c => { const l = list(c);
     return `<h3>${countryF(c)} <small>· ${nArt(l.length)}</small></h3>${l.length
@@ -452,22 +454,26 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-pick
 function mountMap() {
   const box = $('#mapbox');
   if (!window.MI_WORLD) {
-    if (!mapLoading) { mapLoading = true; const s = document.createElement('script'); s.src = '/assets/world.js';
+    if (!mapLoading) { mapLoading = true; const s = document.createElement('script'); s.src = '/*__WORLDJS__*/';  // /assets/world.js?v=<empreinte> (build.py)
       s.onload = () => { if (route() === '#/map') render(); };
       s.onerror = () => { mapLoading = false; const b = $('#mapbox'); if (b) b.innerHTML = `<p class="empty">${T('Carte indisponible.', 'Map unavailable.')}</p>`; };
       document.head.append(s); }
     return;
   }
-  if (!mapW || mapLang !== LANG) { mapW = buildMap(); mapLang = LANG; }
+  if (!mapW || mapLang !== LANG) { mapObs?.disconnect(); mapW = buildMap(); mapLang = LANG; }
   box.replaceChildren(mapW);
   mapCnt = mapCounts();
-  mapW.querySelectorAll('svg [data-c]').forEach(n => { const c = n.dataset.c;
-    n.setAttribute('class', `l${mapLevel(mapCnt[c] || 0)}${st.country.includes(c) ? ' on' : ''}`); });
+  // classes de niveau ; au clavier (Tab, puis Entrée ou Espace), seuls les pays choisis ou qui ont des artistes
+  mapW.querySelectorAll('svg [data-c]').forEach(n => { const c = n.dataset.c, on = st.country.includes(c);
+    n.setAttribute('class', `l${mapLevel(mapCnt[c] || 0)}${on ? ' on' : ''}`);
+    n.setAttribute('tabindex', on || mapCnt[c] ? 0 : -1); n.setAttribute('aria-pressed', on);
+    n.setAttribute('aria-label', `${country(c)} · ${nArt(mapCnt[c] || 0)}`); });
   // pays ajouté par la colonne des filtres, la liste des pays ou l'adresse : la carte le cadre (pas après un clic sur la carte)
   const added = mapPrev ? st.country.filter(c => !mapPrev.includes(c)) : st.country;
   mapApply();
   if (added.length && !mapClicked) mapZoomTo(added);
   mapClicked = false; mapPrev = [...st.country];
+  mapRetip();  // pays survolé qui vient d'être choisi ou retiré : texte de la bulle à jour
 }
 function buildMap() {
   const W = window.MI_WORLD, el = document.createElement('div'), ic = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
@@ -476,7 +482,7 @@ function buildMap() {
   el.className = 'mapw';
   const rnd = `<button type="button" class="btn" data-rnd-country title="${T('Un pays au hasard parmi ceux qui ont des artistes (avec les autres filtres)', 'A random country among those with artists (with the other filters)')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><circle cx="8.5" cy="8.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.3" fill="currentColor" stroke="none"/></svg>${T('Pays au hasard', 'Random country')}</button>`;
   el.innerHTML = `<div class="map-bar">${rnd}<div class="map-z"><button type="button" class="btn ic" data-z="2" aria-label="${T('Zoomer', 'Zoom in')}" title="${T('Zoomer', 'Zoom in')}">${ic('<path d="M12 6v12M6 12h12"/>')}</button><button type="button" class="btn ic" data-z=".5" aria-label="${T('Dézoomer', 'Zoom out')}" title="${T('Dézoomer', 'Zoom out')}">${ic('<path d="M6 12h12"/>')}</button><button type="button" class="btn ic" data-z="0" aria-label="${T('Voir le monde entier', 'Show the whole world')}" title="${T('Voir le monde entier', 'Show the whole world')}">${ic('<circle cx="12" cy="12" r="7.5"/><path d="M4.5 12h15M12 4.5c3.2 3.6 3.2 11.4 0 15M12 4.5c-3.2 3.6-3.2 11.4 0 15"/>')}</button></div></div>
-   <div class="map-frame"><svg class="map" role="img" aria-label="${T('Carte du monde', 'World map')}"><path class="land" d="${W.land}"/>${Object.entries(W.p).map(([c, d]) => `<path data-c="${c}" d="${d}"/>`).join('')}${Object.entries(W.dots).map(([c, [x, y]]) => `<circle data-c="${c}" cx="${x}" cy="${y}"/>`).join('')}<g class="tip"><rect/><text><tspan class="flag"></tspan><tspan></tspan></text></g></svg>
+   <div class="map-frame"><svg class="map" role="group" aria-label="${T('Carte du monde', 'World map')}"><path class="land" d="${W.land}"/>${Object.entries(W.p).map(([c, d]) => `<path data-c="${c}" d="${d}"/>`).join('')}${Object.entries(W.dots).map(([c, [x, y]]) => `<circle data-c="${c}" cx="${x}" cy="${y}"/>`).join('')}<g class="tip"><rect/><text><tspan class="flag"></tspan><tspan></tspan></text></g></svg><p class="map-hint" aria-hidden="true">${T('Ctrl + molette pour zoomer', 'Ctrl + scroll to zoom')}</p>
 </div>
    <div class="map-leg"><b>${T('Artistes', 'Artists')}</b>${MAP_STEPS.map((x, i) => `<span class="l${i + 1}" title="${range(i)}"><i></i><small>${num(x)}${i === last ? '+' : ''}</small></span>`).join('')}</div>`;
   const svg = el.querySelector('svg.map'), tip = svg.querySelector('.tip'), [tFlag, tName] = tip.querySelectorAll('tspan');
@@ -500,16 +506,20 @@ function buildMap() {
     mapV.cx = (x0 + x1) / 2; mapV.cy = (y0 + y1) / 2; mapApply(); };
   el.querySelectorAll('[data-z]').forEach(b => b.onclick = () => { const f = +b.dataset.z, [w, h] = size();
     if (f) zoomAt(w / 2, h / 2, f); else { Object.assign(mapV, { cx: W.w / 2, cy: W.h / 2, k: 1 }); mapApply(); } });
-  svg.addEventListener('wheel', e => { e.preventDefault(); hover(null); const r = svg.getBoundingClientRect();
+  // molette : la page défile ; Ctrl ou Cmd + molette (et le pincement du pavé tactile, qui arrive ainsi) zoome
+  const hint = el.querySelector('.map-hint'); let hintT;
+  svg.addEventListener('wheel', e => {
+    if (!e.ctrlKey && !e.metaKey) { hint.classList.add('show'); clearTimeout(hintT); hintT = setTimeout(() => hint.classList.remove('show'), 1200); return; }
+    e.preventDefault(); hover(null); hint.classList.remove('show'); const r = svg.getBoundingClientRect();
     zoomAt(e.clientX - r.left, e.clientY - r.top, Math.exp(-e.deltaY * (e.deltaMode ? .05 : .0015))); }, { passive: false });
   // survol : pays mis en avant (contour, au premier plan) et bulle près du curseur (nom, nombre d'artistes, sélection)
   let hov = null, lastE = null;
-  // police des drapeaux chargée après coup : la bulle affichée est remesurée
-  document.fonts.addEventListener('loadingdone', () => { if (el.isConnected && hov && lastE) hover(hov, lastE); });
+  mapRetip = () => { if (hov && lastE) hover(hov, lastE); };
   const hover = (n, e) => {
     if (n !== hov) {
       hov?.classList.remove('hov'); hov = n;
-      if (n && n.tagName === 'path') svg.insertBefore(n, svg.querySelector('circle') || tip);
+      // au premier plan (contour entier), sauf au focus : déplacer l'élément lui ferait perdre le focus
+      if (n && n.tagName === 'path' && document.activeElement !== n) svg.insertBefore(n, svg.querySelector('circle') || tip);
       // nouveau texte : Chromium en donne une mesure fausse au premier calcul, juste à l'image suivante
       if (n && e) requestAnimationFrame(() => { if (hov === n && lastE) hover(n, lastE); });
     }
@@ -532,10 +542,12 @@ function buildMap() {
   };
   // glisser : déplacer ; deux doigts : zoomer ; clic sans déplacement : choisir le pays
   const pts = new Map(); let moved = 0, downOn = null, pinch = 0;
-  svg.addEventListener('pointerdown', e => { svg.setPointerCapture(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]); pinch = 0;
-    if (pts.size === 1) { moved = 0; downOn = e.target.closest('[data-c]')?.dataset.c || null; } else downOn = null; });
+  // preventDefault : pas de focus au clic (réservé au clavier), pas de sélection de texte
+  svg.addEventListener('pointerdown', e => { e.preventDefault(); svg.setPointerCapture(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]); pinch = 0;
+    // clic gauche seulement (un clic droit ou du milieu ne choisit pas le pays)
+    if (pts.size === 1) { moved = 0; downOn = e.button === 0 ? e.target.closest('[data-c]')?.dataset.c || null : null; } else downOn = null; });
   svg.addEventListener('pointermove', e => { const p = pts.get(e.pointerId);
-    if (!p) { if (e.pointerType === 'mouse') hover(e.target.closest('[data-c]'), e); return; }
+    if (!p) { if (e.pointerType === 'mouse') { byFocus = false; hover(e.target.closest('[data-c]'), e); } return; }
     const dx = e.clientX - p[0], dy = e.clientY - p[1]; pts.set(e.pointerId, [e.clientX, e.clientY]);
     if (pts.size === 1) { moved += Math.abs(dx) + Math.abs(dy); if (moved > 4) { svg.classList.add('drag'); hover(null); }
       const u = unit(); mapV.cx -= dx * u; mapV.cy -= dy * u; mapApply(); return; }
@@ -546,7 +558,15 @@ function buildMap() {
     if (!pts.size) { svg.classList.remove('drag'); if (e.type === 'pointerup' && moved <= 4 && downOn) mapPick(downOn, true); } };
   svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
   svg.addEventListener('pointerleave', () => hover(null));
-  new ResizeObserver(() => mapApply()).observe(svg);
+  // clavier : pays au focus mis en avant (bulle à son centre), Entrée ou Espace pour le choisir ou le retirer
+  const center = n => { const r = n.getBoundingClientRect(); return { clientX: r.left + r.width / 2, clientY: r.top + r.height / 2 }; };
+  let byFocus = false;  // bulle ouverte par le focus clavier (et non par la souris) : refermée quand il part
+  svg.addEventListener('focusin', e => { const n = e.target.closest('[data-c]'); if (n) { byFocus = true; hover(n, center(n)); } });
+  svg.addEventListener('focusout', () => { if (byFocus) { byFocus = false; hover(null); } });
+  svg.addEventListener('keydown', e => { const n = e.target.closest('[data-c]');
+    if (n && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); const c = n.dataset.c; mapPick(c, true);
+      el.querySelector(`[data-c="${c}"]`)?.focus(); } });  // le rendu a replacé la carte : focus rendu au pays
+  mapObs = new ResizeObserver(() => mapApply()); mapObs.observe(svg);
   return el;
 }
 const famCols = () => { const F = Object.fromEntries(DB.families.map(f => [f.id, f])), placed = new Set(FAM_COLS.flat());
