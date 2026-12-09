@@ -71,7 +71,7 @@
   --control-h:var(--ctl-h-md);--control-h-lg:var(--ctl-h-lg);--icon:var(--icon-md);--logo-size:56px;--t-brand:30px;--check:var(--check-md);
   --header-h:80px;--side-w:260px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--gutter:clamp(16px,3vw,40px);
   --search-w:720px;--col-min:340px;--text-w:72ch;--label-w:40%;--menu-h:280px;--sugg-h:60vh;--drawer-w:min(330px,86vw);
-  --hero-pad:clamp(var(--s-6),3.5vw,var(--s-9));--chev:6px;--chev-gap:5px;--chev-bw:1.6px;--chev-rot:45deg;--clip-lines:2;--sx-shift:-.14em;--sx-size:1em;--viewport-h:100vh;
+  --hero-pad:clamp(var(--s-6),3.5vw,var(--s-9));--chev:6px;--chev-gap:5px;--chev-bw:1.6px;--chev-rot:45deg;--clip-lines:2;--sx-shift:-.14em;--star-shift:-.22em;--sx-size:1em;--viewport-h:100vh;
   --dur:.2s;--dur-side:.3s;--ease-side:cubic-bezier(.2,.7,.2,1);
   /* carte du monde (#/map) : mer, pays sans artiste, sept niveaux selon le nombre d'artistes (seuils de src/app.js :
      1, 5, 10, 25, 50, 100, 500+), du jaune pâle au turquoise très foncé par un vert-turquoise vif (l'inverse en mode nuit) ;
@@ -118,7 +118,8 @@ p.lead.wide{max-width:none}  /* toute la largeur (page « À propos ») */
 .foot .heart{color:var(--f-f)}
 .star{color:var(--gold)}
 /* étoile au trait dans le texte : taille et ligne de base des icônes de composition (.sx) */
-.star svg{display:inline-block;width:var(--sx-size);height:var(--sx-size);vertical-align:var(--sx-shift)}
+/* étoile dans le texte : centrée à l'œil sur « Titre (année) », parenthèses comprises (un peu plus bas que les capitales) */
+.star svg{display:inline-block;width:var(--sx-size);height:var(--sx-size);vertical-align:var(--star-shift)}
 .nowrap{white-space:nowrap}
 .dim{opacity:var(--o-dim)}
 /* ---------- échelle des tailles : variables lues par les composants (--c-* contrôles, --p-* pastilles, --k-* cartes) ---------- */

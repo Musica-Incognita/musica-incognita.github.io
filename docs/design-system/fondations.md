@@ -262,6 +262,7 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--chev`, `--chev-gap`, `--chev-bw`, `--chev-rot` | 6 px, 5 px, 1,6 px, 45° | idem | Chevron de l'arbre des styles : taille, marge, trait, angle (fermé : `-45°`, ouvert : `45°`) |
 | `--clip-lines` | 2 | idem | Lignes visibles d'un bloc coupé `.clip` fermé |
 | `--sx-size`, `--sx-shift` | 1 em, −0,14 em | idem | Icône de composition : hauteur et décalage vertical |
+| `--star-shift` | −0,22 em | idem | Étoile des albums classés dans le texte : décalage vertical (centrée à l'œil sur « Titre (année) ») |
 | `--dur` | 0,2 s | 0,2 s | Durée des transitions (chevrons, tiroir) |
 
 ## Empilement (z-index)
