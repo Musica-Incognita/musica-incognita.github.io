@@ -90,7 +90,8 @@ classement) sont déclarées dans le `:root` de `src/style.css`. Aucun attribut 
   0,15, pour éviter un effet fluo. Une famille peut imposer l'aplat clair (`light: true`, cas de la pop) ;
 - certaines familles utilisent un **ton** fixe plutôt qu'une couleur vive (`TONES`) : noir (metal), marron (hip-hop,
   rap francophone), bordeaux (country & folk), olive (bass music), pétrole (Moyen-Orient), ardoise (classique moderne),
-  sapin (musique classique). L'aplat noir s'éclaircit un peu en thème sombre.
+  beige (musique classique : aplat blanc cassé sous texte foncé `--ink`, texte et filets taupe). L'aplat noir s'éclaircit
+  un peu en thème sombre.
 
 **Filet arc-en-ciel** (`--rainbow`, valeur par défaut dans `:root`, remplacée par la feuille générée) : dégradé horizontal des couleurs vives des familles
 (clarté 0,66), rangées par teinte à partir du rouge, sous le bandeau d'accueil. Les familles à ton n'y figurent pas.
@@ -124,7 +125,7 @@ Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 | 3 | Moyen-Orient, Maghreb & Asie | `moyen-orient-maghreb-asie` | 195° | ton « petrol » | `oklch(.45 .08 195)` | `oklch(.80 .08 195)` | `oklch(.45 .085 195)` | blanc `--on-fc` |
 | 3 | Musiques d'Europe | `musiques-d-europe` | 212° | vive | `oklch(0.49 0.083 212)` | `oklch(0.75 0.127 212)` | `oklch(0.8 0.135 212)` | encre `--ink` |
 | 3 | Classique moderne, expérimental & BO | `classique-moderne-experimental-bo` | 235° | ton « slate » | `oklch(.45 .05 235)` | `oklch(.80 .04 235)` | `oklch(.46 .05 235)` | blanc `--on-fc` |
-| 3 | Musique classique | `musique-classique` | 155° | ton « forest » | `oklch(.45 .08 155)` | `oklch(.80 .09 155)` | `oklch(.42 .08 155)` | blanc `--on-fc` |
+| 3 | Musique classique | `musique-classique` | 80° | ton « ivory » | `oklch(.50 .045 80)` | `oklch(.88 .035 80)` | `oklch(.93 .03 80)` (sombre : `oklch(.88 .035 80)`) | foncé `--ink` |
 ## Typographie
 
 | Token | Valeur |
