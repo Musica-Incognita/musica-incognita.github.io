@@ -63,7 +63,7 @@ Capture : [web-classement.png](captures/web-classement.png), [mobile-classement.
 ## Carte du monde `#/map` (`/map/`)
 1. Bandeau `.ph` : fil d'Ariane, « Carte du monde », mode d'emploi (clic, Ctrl + molette ou pincement, glisser, champ « Pays »).
 2. Barre `.map-bar` : « Pays au hasard » (parmi les pays qui ont des artistes avec les autres filtres ; remplace les pays
-   choisis) et zoom (`.map-z` : +, −, monde entier).
+   choisis) et zoom (`.map-z` : +, −, monde entier ; + double le zoom, jusqu'à × 32).
 3. Carte `.map-frame` sans fond ni contour (la mer est la page, bords estompés par un masque quand on zoome) : SVG
    construit une fois par langue depuis `assets/world.js` (chargé à la première visite), zoom et position gardés d'un
    rendu à l'autre. Pays colorés en sept niveaux selon le nombre d'artistes (`MAP_STEPS` : 1, 5, 10, 25, 50, 100, 500+ ;

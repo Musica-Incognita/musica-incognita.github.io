@@ -80,6 +80,17 @@ class Carte(PageTest):
         p.keyboard.up("Control")
         self.assertLess(self.vb_width(), monde)
 
+    def test_zoom_plafonne_a_cinq_clics(self):
+        # chaque clic sur + double le zoom, jusqu'à × 32 : le sixième ne change plus rien
+        p = self.page
+        self.open_map()
+        plus, largeurs = p.locator('.map-z [data-z="2"]'), [self.vb_width()]
+        for _ in range(6):
+            plus.click()
+            largeurs.append(self.vb_width())
+        self.assertAlmostEqual(largeurs[0] / largeurs[5], 32, delta=0.5)
+        self.assertAlmostEqual(largeurs[6], largeurs[5], delta=0.01)
+
     def test_clic_droit_ne_choisit_pas(self):
         # régression : un clic droit (ou du milieu) sur un pays l'ajoutait au filtre
         p = self.page

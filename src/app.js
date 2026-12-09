@@ -520,7 +520,7 @@ function buildMap() {
     svg.querySelectorAll('circle').forEach(d => d.setAttribute('r', 5 * u)); };  // points des micro-États : 5 px à tout zoom
   // zoom de facteur f autour d'un point de l'écran (px, py), qui reste sous le curseur
   const zoomAt = (px, py, f) => { const [w, h] = size(), u = unit(), wx = mapV.cx + (px - w / 2) * u, wy = mapV.cy + (py - h / 2) * u;
-    mapV.k = Math.min(64, Math.max(1, mapV.k * f)); const u2 = unit();
+    mapV.k = Math.min(32, Math.max(1, mapV.k * f)); const u2 = unit();  // zoom × 32 au plus : cinq clics sur +
     mapV.cx = wx - (px - w / 2) * u2; mapV.cy = wy - (py - h / 2) * u2; mapApply(); };
   // cadrage sur des pays : territoire principal (boîte calculée par worldmap.py), marge autour
   mapZoomTo = codes => { const b = codes.map(c => W.box[c]).filter(Boolean); if (!b.length) return;
