@@ -10,7 +10,7 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 | Idée | Les intercalaires colorés d'un bac à disques : chaque famille a sa couleur, reprise sur ses pages |
 | Image | Le mur de familles en couleurs pleines à l'accueil ; pochettes numérotées teintées pour les albums |
 | Couleur | Blanc / encre presque noire ; couleur de famille (oklch, une teinte par famille) ; bleu électrique pour les liens ; or pour ★ |
-| Typographie | Archivo 800 (titres) + Inter (texte) |
+| Typographie | Archivo 800 (titres) + Inter (texte) ; Righteous pour le seul nom du site |
 | Mise en page | Barre du haut + filtres à gauche ; page en bandeau teinté puis contenu ; mobile : filtres en tiroir, tableaux en fiches |
 
 ## Thèmes
@@ -90,7 +90,8 @@ classement) sont déclarées dans le `:root` de `src/style.css`. Aucun attribut 
   0,15, pour éviter un effet fluo. Une famille peut imposer l'aplat clair (`light: true`, cas de la pop) ;
 - certaines familles utilisent un **ton** fixe plutôt qu'une couleur vive (`TONES`) : noir (metal), marron (hip-hop,
   rap francophone), bordeaux (country & folk), olive (bass music), pétrole (Moyen-Orient), ardoise (classique moderne),
-  sapin (musique classique). L'aplat noir s'éclaircit un peu en thème sombre.
+  beige (musique classique : aplat blanc cassé sous texte foncé `--ink`, texte et filets taupe). L'aplat noir s'éclaircit
+  un peu en thème sombre.
 
 **Filet arc-en-ciel** (`--rainbow`, valeur par défaut dans `:root`, remplacée par la feuille générée) : dégradé horizontal des couleurs vives des familles
 (clarté 0,66), rangées par teinte à partir du rouge, sous le bandeau d'accueil. Les familles à ton n'y figurent pas.
@@ -124,13 +125,14 @@ Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 | 3 | Moyen-Orient, Maghreb & Asie | `moyen-orient-maghreb-asie` | 195° | ton « petrol » | `oklch(.45 .08 195)` | `oklch(.80 .08 195)` | `oklch(.45 .085 195)` | blanc `--on-fc` |
 | 3 | Musiques d'Europe | `musiques-d-europe` | 212° | vive | `oklch(0.49 0.083 212)` | `oklch(0.75 0.127 212)` | `oklch(0.8 0.135 212)` | encre `--ink` |
 | 3 | Classique moderne, expérimental & BO | `classique-moderne-experimental-bo` | 235° | ton « slate » | `oklch(.45 .05 235)` | `oklch(.80 .04 235)` | `oklch(.46 .05 235)` | blanc `--on-fc` |
-| 3 | Musique classique | `musique-classique` | 155° | ton « forest » | `oklch(.45 .08 155)` | `oklch(.80 .09 155)` | `oklch(.42 .08 155)` | blanc `--on-fc` |
+| 3 | Musique classique | `musique-classique` | 80° | ton « ivory » | `oklch(.50 .045 80)` | `oklch(.88 .035 80)` | `oklch(.93 .03 80)` (sombre : `oklch(.88 .035 80)`) | foncé `--ink` |
 ## Typographie
 
 | Token | Valeur |
 |---|---|
 | `--disp` | `"Archivo", system-ui, sans-serif` (titres, chiffres) |
 | `--txt` | `"Inter", system-ui, -apple-system, "Segoe UI", sans-serif` (texte) |
+| `--brand-font` | `"Righteous", var(--disp)` (nom du site dans l'en-tête et les images d'aperçu ; fichier réduit aux lettres du nom) |
 | `--flag` | `"Twemoji Country Flags"` (drapeaux seulement) |
 | `--mono` | `ui-monospace, "SF Mono", Menlo, Consolas, monospace` (code : polices du système, aucun téléchargement) |
 
@@ -138,7 +140,7 @@ Polices auto-hébergées dans `src/static/assets/fonts/` (servies sur `assets/fo
 `src/style.css` : fichiers variables, un par alphabet (latin, latin étendu, vietnamien ; plus cyrillique et grec pour
 Inter), chacun téléchargé seulement si la page contient un caractère de sa plage. Les deux fichiers latins sont
 préchargés (`<link rel="preload">` dans `src/index.html`). Graisses disponibles : Archivo 700 à 800 ; Inter 400 à 700.
-Licences : `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`.
+Licences : `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`, `OFL-Righteous.txt`.
 
 **Graisses**
 
@@ -186,7 +188,7 @@ Licences : `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`.
 |---|---|
 | `h2` (titre de page) | Archivo 800, `--t-2xl`, `--lh-tight`, `--tr-display` |
 | `h3` (section) | Archivo 700, `--t-lg`, `--lh-snug`, `--tr-title`, marge haute `--s-7` ; un `<small>` éventuel en Inter 400 `--t-ui` `--mut` |
-| Titre du site | Archivo 800, `--t-lg`, interligne 1 |
+| Titre du site | Righteous 400 (`--brand-font`), `--t-brand` (28 px), interligne 1, sur deux lignes, vinyle `--logo-size` (52 px) ; en-tête de 80 px ; version au survol (`title`) |
 | `p.lead` (chapeau) | `--t-lead`, `--text-w` (72 caractères) de large au plus |
 | Titre de groupe | Inter 600 `--t-sm` : libellés des filtres (`--fg`), en-têtes de tableau et sous-titres d'infobox (`--mut`) |
 | `.sub-t`, `.hat` (sous-titre, introduction de liste) | `--t-ui`, `--mut` |
@@ -241,7 +243,7 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--icon` | 20 px (`--icon-md`) | 20 px | Icônes des boutons et de la loupe |
 | `--logo-size` | 28 px | 28 px | Logo devant le titre |
 | `--check` | 16 px (`--check-md`) | 20 px (`--check-lg`) | Cases à cocher |
-| `--header-h` | 72 px | (hauteur automatique) | Hauteur de l'en-tête |
+| `--header-h` | 80 px | (hauteur automatique) | Hauteur de l'en-tête |
 | `--side-w` | 260 px | (tiroir) | Largeur de la colonne des filtres |
 | `--infobox-w` | 300 px | 100 % | Largeur de l'infobox |
 | `--search-w` | 720 px | (pleine largeur) | Largeur maximale de la recherche |
@@ -285,7 +287,7 @@ Les transitions sont coupées quand le système demande moins d'animations (`pre
   (les deux côte à côte), non binaire (cercle et trait, `--f-n`), non vérifiée (point d'interrogation, `--f-u`). Toujours en SVG, jamais en caractères Unicode, pour
   l'alignement.
 - **Boutons** : SVG au trait (`stroke-width` 2 à 2,4, extrémités arrondies) en `currentColor` : menu, loupe, dé
-  (« Au hasard »), lune / soleil, filtres, copier, coche, croix.
+  (« Artiste au hasard »), lune / soleil, filtres, copier, coche, croix.
 - **Étoile** ★ : caractère texte en `--gold`, marque des albums classés.
 - **Chevron** des familles dans les filtres : petit angle dessiné en CSS (bordure), qui pivote à l'ouverture.
 

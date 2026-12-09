@@ -71,8 +71,12 @@ class Interface(PageTest):
         expect(burger).to_have_attribute("aria-expanded", "false")
         p.reload()
         expect(p.locator("body")).to_have_class(re.compile(r"\bside-off\b"))
+        # repliée : la colonne devient un rail étroit qui ne garde que le bouton
+        expect(p.locator("#side .side-main")).to_be_hidden()
+        self.assertLess(p.locator("#side").bounding_box()["width"], 100)
         burger.click()
         expect(p.locator("body")).not_to_have_class(re.compile(r"\bside-off\b"))
+        expect(p.locator("#fCountry")).to_be_visible()
 
     def test_titres_d_onglet(self):
         for path, title in (("/?lang=fr", "Musica Incognita"), ("/classements/?lang=fr", "Classement des albums — Musica Incognita"),

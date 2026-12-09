@@ -35,8 +35,8 @@ function applyLang() {
   document.querySelectorAll('[data-en],[data-en-placeholder],[data-en-title]').forEach(e => {
     [['textContent', 'en'], ['placeholder', 'enPlaceholder'], ['title', 'enTitle']].forEach(([p, k]) => { if (!(k in e.dataset)) return;
       const fk = 'fr' + k.slice(2); if (!(fk in e.dataset)) e.dataset[fk] = e[p]; e[p] = LANG === 'en' ? e.dataset[k] : e.dataset[fk]; }); });
-  const ver = document.getElementById('ver'), st = DB.stats;  // numéro de version (site_version() dans build.py)
-  if (ver && st.version) ver.textContent = `${T('Version', 'Version')} ${st.version}`;
+  // numéro de version (site_version() dans build.py) au survol du nom du site
+  if (DB.stats.version) $('#brand').title = `Musica Incognita · ${T('Version', 'Version')} ${DB.stats.version}`;
   document.querySelectorAll('.lsw button').forEach(b => { b.classList.toggle('on', b.dataset.l === LANG); b.setAttribute('aria-pressed', b.dataset.l === LANG); });
 }
 applyLang();
@@ -46,15 +46,15 @@ applyLang();
 // 2e colonne, rose, jaune et marron : pop rose, chanson francophone magenta, électronique jaune, drum & bass jaune-vert,
 //   bass music olive, hip-hop marron, rap francophone marron roux ;
 // 3e colonne, du vert au turquoise : Afrique vert, Amérique latine émeraude, reggae turquoise, Europe bleu canard,
-//   Moyen-Orient & Asie pétrole, classique moderne ardoise, musique classique vert sapin.
-// tone : ton calculé (noir, marron, bordeaux, olive, pétrole, ardoise, sapin) au lieu d'une couleur vive ; light : aplat clair imposé.
+//   Moyen-Orient & Asie pétrole, classique moderne ardoise, musique classique blanc cassé (beige).
+// tone : ton calculé (noir, marron, bordeaux, olive, pétrole, ardoise, beige) au lieu d'une couleur vive ; light : aplat clair imposé.
 const FAM_COLOR = { rock: { h: 25 }, punk: { h: 50 }, metal: { h: 0, tone: 'black' }, 'country-folk': { h: 12, tone: 'wine' },
   'soul-r-b-funk': { h: 308 }, jazz: { h: 280 }, blues: { h: 264 },
   pop: { h: 352, light: true }, 'chanson-pop-francophone': { h: 328 }, electronique: { h: 95 }, 'drum-bass': { h: 112 },
   'bass-music': { h: 105, tone: 'olive' }, 'hip-hop': { h: 55, tone: 'brown' }, 'rap-francophone': { h: 35, tone: 'brown' },
   afrique: { h: 146 }, 'amerique-latine': { h: 165 }, 'reggae-caraibes': { h: 190 }, 'musiques-d-europe': { h: 212 },
   'moyen-orient-maghreb-asie': { h: 195, tone: 'petrol' }, 'classique-moderne-experimental-bo': { h: 235, tone: 'slate' },
-  'musique-classique': { h: 155, tone: 'forest' } };
+  'musique-classique': { h: 80, tone: 'ivory' } };
 const FAMC = Object.fromEntries(DB.families.map((f, i) => [f.id, FAM_COLOR[f.id] || { h: (i * 137) % 360 }]));
 // chroma la plus forte que l'écran sRGB peut afficher pour cette clarté et cette teinte (couleurs vives sans écrêtage)
 // OKLCH -> sRGB linéaire (r, g, b)
@@ -73,16 +73,16 @@ const bestSolid = (h, l0, l1, ok, cap = 1) => { let best = null; for (let l = l0
 const solid = (h, preferLight) => { const green = h >= 120 && h <= 235, dark = bestSolid(h, .40, .60, y => 1.05 / (y + .05) >= 5), light = green ? bestSolid(h, .66, .80, y => (y + .05) / .0587 >= 7, .15) : bestSolid(h, .66, .90, y => (y + .05) / .0587 >= 7);
   const useLight = light && (preferLight || ((!dark || light.c >= .8 * dark.c) && !(h >= 240 && h <= 300)));
   const p = useLight ? light : dark; return { css: `oklch(${p.l} ${p.c.toFixed(3)} ${h})`, ink: useLight }; };
-// tons : noir (metal), marron (hip-hop, rap francophone), bordeaux (country), olive (bass music), pétrole (Moyen-Orient), ardoise (classique moderne), sapin (musique classique) ; l'aplat noir s'éclaircit un peu en thème sombre pour rester visible
+// tons : noir (metal), marron (hip-hop, rap francophone), bordeaux (country), olive (bass music), pétrole (Moyen-Orient), ardoise (classique moderne), beige (musique classique : aplat blanc cassé sous texte foncé, texte et filets taupe) ; l'aplat noir s'éclaircit un peu en thème sombre pour rester visible
 const TONES = { black: h => ({ fcl: 'oklch(.30 0 0)', fcd: 'oklch(.84 0 0)', fsl: 'oklch(.20 0 0)', fsd: 'oklch(.34 0 0)' }),
   slate: h => ({ fcl: `oklch(.45 .05 ${h})`, fcd: `oklch(.80 .04 ${h})`, fsl: `oklch(.46 .05 ${h})`, fsd: `oklch(.46 .05 ${h})` }),
   wine: h => ({ fcl: `oklch(.45 .15 ${h})`, fcd: `oklch(.76 .11 ${h})`, fsl: `oklch(.42 .14 ${h})`, fsd: `oklch(.42 .14 ${h})` }),
   olive: h => ({ fcl: `oklch(.45 .09 ${h})`, fcd: `oklch(.80 .10 ${h})`, fsl: `oklch(.45 .09 ${h})`, fsd: `oklch(.45 .09 ${h})` }),
-  forest: h => ({ fcl: `oklch(.45 .08 ${h})`, fcd: `oklch(.80 .09 ${h})`, fsl: `oklch(.42 .08 ${h})`, fsd: `oklch(.42 .08 ${h})` }),
+  ivory: h => ({ fcl: `oklch(.50 .045 ${h})`, fcd: `oklch(.88 .035 ${h})`, fsl: `oklch(.93 .03 ${h})`, fsd: `oklch(.88 .035 ${h})`, ink: true }),
   petrol: h => ({ fcl: `oklch(.45 .08 ${h})`, fcd: `oklch(.80 .08 ${h})`, fsl: `oklch(.45 .085 ${h})`, fsd: `oklch(.45 .085 ${h})` }),
   brown: h => ({ fcl: `oklch(.44 .09 ${h})`, fcd: `oklch(.76 .08 ${h + 5})`, fsl: `oklch(.45 .095 ${h})`, fsd: `oklch(.45 .095 ${h})` }) };
 const famVars = c => { const { h, tone, light } = typeof c === 'number' ? { h: c } : c;
-  if (tone) { const t = TONES[tone](h); return `--fcl:${t.fcl};--fcd:${t.fcd};--fsl:${t.fsl};--fsd:${t.fsd};--tbl:${t.fsl};--on-fs:var(--on-fc)`; }
+  if (tone) { const t = TONES[tone](h); return `--fcl:${t.fcl};--fcd:${t.fcd};--fsl:${t.fsl};--fsd:${t.fsd};--tbl:${t.fsl};--on-fs:${t.ink ? 'var(--ink)' : 'var(--on-fc)'}`; }
   const fcl = vivid(.49, .21, h), so = solid(h, light);
   return `--fcl:${fcl};--fcd:${vivid(.75, .18, h)};--fsl:${so.css};--fsd:${so.css};--tbl:${so.css};--on-fs:${so.ink ? 'var(--ink)' : 'var(--on-fc)'}`; };
 // couleurs de famille : une feuille de style générée au chargement (règles [data-fam=<famille>]), sans attribut style ;
@@ -192,6 +192,8 @@ function fillSelects() {
   const sc = cnt('sex', a => [sexOf(a)]);
   document.querySelectorAll('#fSex input').forEach(i => { i.checked = st.sex.includes(i.value); i.parentNode.querySelector('.cnt').textContent = sc[i.value] || 0; });
   $('#fCanon').checked = !!st.canon;
+  // sections repliables : nombre de choix actifs à côté du titre, visible même repliée
+  $('#foldSex .fold-n').textContent = st.sex.length || ''; $('#foldSty .fold-n').textContent = st.sty.length || '';
 }
 // liste déroulante avec recherche et cases à cocher
 function multi(sel, key, values, counts, label, pre = () => '') {
@@ -309,11 +311,11 @@ function chartsPage() {
   ${list.length ? `<table class="wt rk"><tr><th>${T('Rang', 'Rank')}</th><th>Album</th><th>${T('Artiste', 'Artist')}</th><th>${T('Positions dans les classements', 'Positions in the rankings')}</th></tr>${rows}</table>` : `<p class="empty">${T('Aucun album ne correspond aux filtres.', 'No album matches the filters.')}</p>`}
   ${list.length > chartLimit ? `<div class="more"><button class="btn" id="chartMore">${T(`Afficher les ${Math.min(100, list.length - chartLimit)} suivants`, `Show the next ${Math.min(100, list.length - chartLimit)}`)}</button> <span class="meta">${chartLimit} ${T('sur', 'of')} ${list.length}</span></div>` : ''}`;
 }
-// ---------- à propos : sources, licences, date des données ----------
+// ---------- à propos : sources, licences ----------
 const REPO = 'https://github.com/Musica-Incognita/musica-incognita.github.io';
 const ext = (u, t) => `<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
 function aboutPage() {
-  const s = DB.stats, d = s.updated && new Date(s.updated + 'T12:00:00');
+  const s = DB.stats;
   const src = [
     [ext('https://musicbrainz.org/', 'MusicBrainz'), T('Pays, dates, identifiants et discographies des artistes et des albums', 'Countries, dates, identifiers and discographies of artists and albums'), 'CC0'],
     [ext('https://en.wikipedia.org/wiki/List_of_best-selling_albums', 'Wikipedia'), T('Liste des albums les plus vendus ; catégories pour repérer les artistes non binaires', 'List of best-selling albums; categories to identify non-binary artists'), 'CC BY-SA 4.0'],
@@ -323,9 +325,9 @@ function aboutPage() {
     [ext(REPO + '/blob/main/LICENSE', T('Code du site', 'Site code')), 'MIT'],
     [ext(REPO + '/blob/main/LICENSE-DATA.md', T('Sélection, descriptions et traductions', 'Selection, descriptions and translations')), 'CC BY 4.0'],
     [ext('https://github.com/twitter/twemoji', T('Drapeaux (Twemoji)', 'Flags (Twemoji)')), 'CC BY 4.0'],
-    [T('Polices Archivo et Inter', 'Archivo and Inter fonts'), 'SIL OFL 1.1']];
+    [T('Polices Archivo, Inter et Righteous', 'Archivo, Inter and Righteous fonts'), 'SIL OFL 1.1']];
   return `<div class="crumb"><a href="#/">${T('Accueil', 'Home')}</a> › ${T('À propos', 'About')}</div>
-  <h2>${T('À propos', 'About')}</h2><div class="sub-t">${T('Sources, licences et mise à jour', 'Sources, licenses and updates')}</div>
+  <h2>${T('À propos', 'About')}</h2><div class="sub-t">${T('Sources et licences', 'Sources and licenses')}</div>
   <p class="lead">${T(`Musica Incognita est un projet personnel pour découvrir des styles musicaux : une sélection de
   ${s.subgenres} sous‑genres et ${s.artists.toLocaleString('fr-FR')} artistes, avec pour chacun les albums par lesquels commencer.
   Ce n’est pas un catalogue exhaustif.`, `Musica Incognita is a personal project for discovering music styles: a selection of
@@ -339,12 +341,7 @@ function aboutPage() {
   ${DB.charts.lists.map(l => `<tr><td class="t">${ext(l.u, esc(l.name))}</td><td>${l.n}</td></tr>`).join('')}</table>
   <h3>${T('Licences', 'Licenses')}</h3>
   <table class="wt"><tr><th>${T('Contenu', 'Content')}</th><th>${T('Licence', 'License')}</th></tr>
-  ${lic.map(([a, b]) => `<tr><td class="t">${a}</td><td>${b}</td></tr>`).join('')}</table>
-  <h3>${T('Mise à jour', 'Updates')}</h3>
-  <p>${d ? T(`Données mises à jour le ${d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}.`,
-    `Data updated on ${d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}.`) : ''}
-  ${T('Code source et historique', 'Source code and history')} : ${ext(REPO, 'GitHub')}.
-  ${T('Données en JSON', 'Data as JSON')} : <a href="#/api">API</a>.</p>`;
+  ${lic.map(([a, b]) => `<tr><td class="t">${a}</td><td>${b}</td></tr>`).join('')}</table>`;
 }
 // documentation de l'API statique (scripts/api.py, docs/api.md) ; les fichiers sont servis à côté de cette page
 function apiPage() {
@@ -394,6 +391,184 @@ function apiPage() {
 const FAM_COLS = [['rock', 'metal', 'punk', 'country-folk', 'soul-r-b-funk', 'jazz', 'blues'],
   ['pop', 'chanson-pop-francophone', 'electronique', 'drum-bass', 'bass-music', 'hip-hop', 'rap-francophone'],
   ['reggae-caraibes', 'amerique-latine', 'afrique', 'moyen-orient-maghreb-asie', 'musiques-d-europe', 'classique-moderne-experimental-bo', 'musique-classique']];
+// ---------- carte du monde (#/map) ----------
+// Fond : assets/world.js (scripts/worldmap.py : Natural Earth, projection Equal Earth), chargé à la première visite.
+// La carte est construite une fois (par langue), puis replacée dans chaque rendu : le zoom et la position restent.
+// Un clic sur un pays l'ajoute au filtre des pays (st.country), un second clic l'en retire ; un pays ajouté par le
+// champ « Pays » de la colonne des filtres est cadré par la carte (micro-États compris).
+let mapW = null, mapLang = '', mapLoading = false, mapPrev = null, mapClicked = false, mapCnt = {}, mapApply, mapZoomTo, mapRetip, mapObs;
+// police chargée après coup (drapeaux) : la bulle affichée est remesurée (un seul écouteur, pour la carte en cours)
+document.fonts.addEventListener('loadingdone', () => { if (mapW?.isConnected) mapRetip(); });
+const mapV = { cx: null, cy: null, k: 1 };  // centre (unités du fond) et zoom (1 : le monde entier)
+// niveaux de couleur : seuils ronds, à peu près logarithmiques (1-4, 5-9, 10-24, 25-49, 50-99, 100-499, 500 et plus) ;
+// le palier à 25 partage la tranche la plus peuplée (31 pays de 10 à 49 artistes, en décembre 2026)
+const MAP_STEPS = [1, 5, 10, 25, 50, 100, 500];
+const mapLevel = n => MAP_STEPS.filter(x => n >= x).length;
+const mapCounts = () => { const m = {}; DB.artists.filter(a => pass(a, 'country')).forEach(a => m[a.country] = (m[a.country] || 0) + 1); return m; };
+const nArt = n => `${n.toLocaleString(T('fr-FR', 'en-US'))} ${T(n > 1 ? 'artistes' : 'artiste', n === 1 ? 'artist' : 'artists')}`;
+function mapPage() {
+  const cnt = mapCounts(), top = Object.keys(cnt).sort((x, y) => cnt[y] - cnt[x]).slice(0, 60);
+  const list = c => DB.artists.filter(a => a.country === c && pass(a));
+  return `<div class="crumb"><a href="#/">${T('Accueil', 'Home')}</a> › ${T('Carte', 'Map')}</div>
+  <h2>${T('Carte du monde', 'World map')}</h2><div class="sub-t">${T('Un clic sur un pays l’ajoute au filtre, un second clic l’en retire · Ctrl + molette ou pincement pour zoomer, glisser pour se déplacer · un petit pays se trouve aussi par le champ « Pays » des filtres', 'Click a country to add it to the filter, click it again to remove it · Ctrl + scroll or pinch to zoom, drag to move · small countries can also be found with the “Country” filter')}</div>
+  <div id="mapbox"><p class="empty">${T('Chargement de la carte…', 'Loading the map…')}</p></div>
+  ${st.country.length ? st.country.map(c => { const l = list(c);
+    return `<h3>${countryF(c)} <small>· ${nArt(l.length)}</small></h3>${l.length
+      ? `<div data-rows="3">${inl(l.map(a => `${aLink(a)} <small>${esc(S[a.subs[0]].name)}</small>`))}</div>`
+      : `<p class="empty">${T('Aucun artiste avec les autres filtres.', 'No artist with the other filters.')}</p>`}`; }).join('')
+  : `<h3>${T('Pays les plus représentés', 'Best represented countries')}</h3>
+  <div data-rows="2" data-fit>${inl(top.map(c => `<a href="#" data-pick="${c}">${countryF(c)}</a> <small>${cnt[c]}</small>`))}</div>`}`;
+}
+// liste en pastilles limitée à n rangées entières (data-rows="n") : les suivantes sont masquées jusqu'au clic ;
+// avec data-fit, elles le restent (pas de bouton). Recalculé quand la largeur de la liste change (fenêtre, colonne des
+// filtres repliée ou dépliée)
+function rowsClip(c) {
+  const li = [...c.querySelectorAll('li')], n = +c.dataset.rows;
+  li.forEach(l => l.classList.remove('x'));
+  if (c.nextElementSibling?.classList.contains('all')) c.nextElementSibling.remove();
+  const tops = [...new Set(li.map(l => l.offsetTop))];
+  const hid = tops.length > n ? li.filter(l => l.offsetTop >= tops[n]) : [];
+  hid.forEach(l => l.classList.add('x'));
+  if (!hid.length || 'fit' in c.dataset) return;
+  const b = document.createElement('button'), label = () => c.classList.contains('open') ? T('Réduire', 'Show less')
+    : T(`Afficher les ${hid.length} autres`, `Show the other ${hid.length}`);
+  b.className = 'all'; b.textContent = label(); b.onclick = () => { c.classList.toggle('open'); b.textContent = label(); }; c.after(b);
+}
+const rowsW = new WeakMap(), rowsObs = new ResizeObserver(es => es.forEach(({ target: c, contentRect: r }) => {
+  if (rowsW.get(c) !== r.width) { rowsW.set(c, r.width); rowsClip(c); } }));  // largeur seule : masquer change la hauteur
+// pays ajouté au filtre ou retiré ; sans artiste (avec les autres filtres) : rien à filtrer
+function mapPick(c, fromMap) {
+  if (!mapCnt[c] && !st.country.includes(c)) return;
+  mapClicked = fromMap;
+  st.country = st.country.includes(c) ? st.country.filter(x => x !== c) : st.country.concat(c);
+  resetLimits(); render();
+}
+// pays au hasard : tiré parmi les pays qui ont des artistes avec les autres filtres, il remplace les pays choisis
+function mapRandom() {
+  const cnt = mapCounts(), l = Object.keys(cnt).filter(c => !st.country.includes(c));
+  if (!l.length) return;
+  mapClicked = false; st.country = [l[Math.floor(Math.random() * l.length)]]; resetLimits(); render();
+}
+document.addEventListener('click', e => { const b = e.target.closest('[data-pick]'); if (b) { e.preventDefault(); mapPick(b.dataset.pick, false); }
+  if (e.target.closest('[data-rnd-country]')) mapRandom(); });
+function mountMap() {
+  const box = $('#mapbox');
+  if (!window.MI_WORLD) {
+    if (!mapLoading) { mapLoading = true; const s = document.createElement('script'); s.src = '/*__WORLDJS__*/';  // /assets/world.js?v=<empreinte> (build.py)
+      s.onload = () => { if (route() === '#/map') render(); };
+      s.onerror = () => { mapLoading = false; const b = $('#mapbox'); if (b) b.innerHTML = `<p class="empty">${T('Carte indisponible.', 'Map unavailable.')}</p>`; };
+      document.head.append(s); }
+    return;
+  }
+  if (!mapW || mapLang !== LANG) { mapObs?.disconnect(); mapW = buildMap(); mapLang = LANG; }
+  box.replaceChildren(mapW);
+  mapCnt = mapCounts();
+  // classes de niveau ; au clavier (Tab, puis Entrée ou Espace), seuls les pays choisis ou qui ont des artistes
+  mapW.querySelectorAll('svg [data-c]').forEach(n => { const c = n.dataset.c, on = st.country.includes(c);
+    n.setAttribute('class', `l${mapLevel(mapCnt[c] || 0)}${on ? ' on' : ''}`);
+    n.setAttribute('tabindex', on || mapCnt[c] ? 0 : -1); n.setAttribute('aria-pressed', on);
+    n.setAttribute('aria-label', `${country(c)} · ${nArt(mapCnt[c] || 0)}`); });
+  // pays ajouté par la colonne des filtres, la liste des pays ou l'adresse : la carte le cadre (pas après un clic sur la carte)
+  const added = mapPrev ? st.country.filter(c => !mapPrev.includes(c)) : st.country;
+  mapApply();
+  if (added.length && !mapClicked) mapZoomTo(added);
+  mapClicked = false; mapPrev = [...st.country];
+  mapRetip();  // pays survolé qui vient d'être choisi ou retiré : texte de la bulle à jour
+}
+function buildMap() {
+  const W = window.MI_WORLD, el = document.createElement('div'), ic = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+  const num = n => n.toLocaleString(T('fr-FR', 'en-US')), last = MAP_STEPS.length - 1;
+  const range = i => i === last ? num(MAP_STEPS[i]) + '+' : MAP_STEPS[i + 1] - 1 === MAP_STEPS[i] ? num(MAP_STEPS[i]) : `${num(MAP_STEPS[i])}–${num(MAP_STEPS[i + 1] - 1)}`;
+  el.className = 'mapw';
+  const rnd = `<button type="button" class="btn" data-rnd-country title="${T('Un pays au hasard parmi ceux qui ont des artistes (avec les autres filtres)', 'A random country among those with artists (with the other filters)')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><circle cx="8.5" cy="8.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.3" fill="currentColor" stroke="none"/></svg>${T('Pays au hasard', 'Random country')}</button>`;
+  el.innerHTML = `<div class="map-bar">${rnd}<div class="map-z"><button type="button" class="btn ic" data-z="2" aria-label="${T('Zoomer', 'Zoom in')}" title="${T('Zoomer', 'Zoom in')}">${ic('<path d="M12 6v12M6 12h12"/>')}</button><button type="button" class="btn ic" data-z=".5" aria-label="${T('Dézoomer', 'Zoom out')}" title="${T('Dézoomer', 'Zoom out')}">${ic('<path d="M6 12h12"/>')}</button><button type="button" class="btn ic" data-z="0" aria-label="${T('Voir le monde entier', 'Show the whole world')}" title="${T('Voir le monde entier', 'Show the whole world')}">${ic('<circle cx="12" cy="12" r="7.5"/><path d="M4.5 12h15M12 4.5c3.2 3.6 3.2 11.4 0 15M12 4.5c-3.2 3.6-3.2 11.4 0 15"/>')}</button></div></div>
+   <div class="map-frame"><svg class="map" role="group" aria-label="${T('Carte du monde', 'World map')}"><path class="land" d="${W.land}"/>${Object.entries(W.p).map(([c, d]) => `<path data-c="${c}" d="${d}"/>`).join('')}${Object.entries(W.dots).map(([c, [x, y]]) => `<circle data-c="${c}" cx="${x}" cy="${y}"/>`).join('')}<g class="tip"><rect/><text><tspan class="flag"></tspan><tspan></tspan></text></g></svg><p class="map-hint" aria-hidden="true">${T('Ctrl + molette pour zoomer', 'Ctrl + scroll to zoom')}</p>
+</div>
+   <div class="map-leg"><b>${T('Artistes', 'Artists')}</b>${MAP_STEPS.map((x, i) => `<span class="l${i + 1}" title="${range(i)}"><i></i><small>${num(x)}${i === last ? '+' : ''}</small></span>`).join('')}</div>`;
+  const svg = el.querySelector('svg.map'), tip = svg.querySelector('.tip'), [tFlag, tName] = tip.querySelectorAll('tspan');
+  if (mapV.cx === null) Object.assign(mapV, { cx: W.w / 2, cy: W.h / 2, k: 1 });
+  const size = () => { const r = svg.getBoundingClientRect(); return [r.width || 1, r.height || 1]; };
+  // unités du fond par pixel : au zoom 1, le monde entier avec une marge (hors du fondu des bords)
+  const base = () => { const [w, h] = size(); return Math.max(W.w / w, W.h / h) * 1.06; }, unit = () => base() / mapV.k;
+  mapApply = () => { const [w, h] = size(), u = unit();
+    mapV.cx = Math.min(W.w, Math.max(0, mapV.cx)); mapV.cy = Math.min(W.h, Math.max(0, mapV.cy));
+    svg.setAttribute('viewBox', `${mapV.cx - w * u / 2} ${mapV.cy - h * u / 2} ${w * u} ${h * u}`);
+    svg.querySelectorAll('circle').forEach(d => d.setAttribute('r', 5 * u)); };  // points des micro-États : 5 px à tout zoom
+  // zoom de facteur f autour d'un point de l'écran (px, py), qui reste sous le curseur
+  const zoomAt = (px, py, f) => { const [w, h] = size(), u = unit(), wx = mapV.cx + (px - w / 2) * u, wy = mapV.cy + (py - h / 2) * u;
+    mapV.k = Math.min(64, Math.max(1, mapV.k * f)); const u2 = unit();
+    mapV.cx = wx - (px - w / 2) * u2; mapV.cy = wy - (py - h / 2) * u2; mapApply(); };
+  // cadrage sur des pays : territoire principal (boîte calculée par worldmap.py), marge autour
+  mapZoomTo = codes => { const b = codes.map(c => W.box[c]).filter(Boolean); if (!b.length) return;
+    const x0 = Math.min(...b.map(r => r[0])), y0 = Math.min(...b.map(r => r[1])), x1 = Math.max(...b.map(r => r[0] + r[2])), y1 = Math.max(...b.map(r => r[1] + r[3]));
+    const [w, h] = size(), b0 = base();
+    mapV.k = Math.min(24, Math.max(1, Math.min(w * b0 / ((x1 - x0) * 1.8 || 1), h * b0 / ((y1 - y0) * 1.8 || 1))));
+    mapV.cx = (x0 + x1) / 2; mapV.cy = (y0 + y1) / 2; mapApply(); };
+  el.querySelectorAll('[data-z]').forEach(b => b.onclick = () => { const f = +b.dataset.z, [w, h] = size();
+    if (f) zoomAt(w / 2, h / 2, f); else { Object.assign(mapV, { cx: W.w / 2, cy: W.h / 2, k: 1 }); mapApply(); } });
+  // molette : la page défile ; Ctrl ou Cmd + molette (et le pincement du pavé tactile, qui arrive ainsi) zoome
+  const hint = el.querySelector('.map-hint'); let hintT;
+  svg.addEventListener('wheel', e => {
+    if (!e.ctrlKey && !e.metaKey) { hint.classList.add('show'); clearTimeout(hintT); hintT = setTimeout(() => hint.classList.remove('show'), 1200); return; }
+    e.preventDefault(); hover(null); hint.classList.remove('show'); const r = svg.getBoundingClientRect();
+    zoomAt(e.clientX - r.left, e.clientY - r.top, Math.exp(-e.deltaY * (e.deltaMode ? .05 : .0015))); }, { passive: false });
+  // survol : pays mis en avant (contour, au premier plan) et bulle près du curseur (nom, nombre d'artistes, sélection)
+  let hov = null, lastE = null;
+  mapRetip = () => { if (hov && lastE) hover(hov, lastE); };
+  const hover = (n, e) => {
+    if (n !== hov) {
+      hov?.classList.remove('hov'); hov = n;
+      // au premier plan (contour entier), sauf au focus : déplacer l'élément lui ferait perdre le focus
+      if (n && n.tagName === 'path' && document.activeElement !== n) svg.insertBefore(n, svg.querySelector('circle') || tip);
+      // nouveau texte : Chromium en donne une mesure fausse au premier calcul, juste à l'image suivante
+      if (n && e) requestAnimationFrame(() => { if (hov === n && lastE) hover(n, lastE); });
+    }
+    n?.classList.add('hov');  // gardé même si le rendu a réécrit les classes (clic sur le pays survolé)
+    tip.classList.toggle('show', !!n);
+    if (!n || !e) return;
+    const c = n.dataset.c;
+    tFlag.textContent = flag(c) ? flag(c) + '\u00a0' : '';
+    tName.textContent = `${country(c)} · ${nArt(mapCnt[c] || 0)}${st.country.includes(c) ? ' · ' + T('dans le filtre', 'in the filter') : ''}`;
+    // bulle en pixels d'écran (groupe mis à l'échelle u), au-dessus à droite du curseur, retournée près des bords
+    const css = getComputedStyle(document.documentElement), px = parseFloat(css.getPropertyValue('--s-2')), py = parseFloat(css.getPropertyValue('--s-1'));
+    const t = tip.querySelector('text');
+    t.setAttribute('y', 0);  // mesure depuis la ligne de base 0 : bb.y est alors la hauteur au-dessus de la ligne de base
+    const bb = t.getBBox(), tw = bb.width + 2 * px, th = bb.height + 2 * py, gap = 2 * px;
+    tip.querySelector('rect').setAttribute('width', tw); tip.querySelector('rect').setAttribute('height', th);
+    t.setAttribute('x', px); t.setAttribute('y', py - bb.y); lastE = e;
+    const r = svg.getBoundingClientRect(), [w, h] = size(), u = unit(), mx = e.clientX - r.left, my = e.clientY - r.top;
+    const x = mx + gap + tw > w ? mx - gap - tw : mx + gap, y = my - gap - th < 0 ? my + gap : my - gap - th;
+    tip.setAttribute('transform', `translate(${mapV.cx + (x - w / 2) * u} ${mapV.cy + (y - h / 2) * u}) scale(${u})`);
+  };
+  // glisser : déplacer ; deux doigts : zoomer ; clic sans déplacement : choisir le pays
+  const pts = new Map(); let moved = 0, downOn = null, pinch = 0;
+  // preventDefault : pas de focus au clic (réservé au clavier), pas de sélection de texte
+  svg.addEventListener('pointerdown', e => { e.preventDefault(); svg.setPointerCapture(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]); pinch = 0;
+    // clic gauche seulement (un clic droit ou du milieu ne choisit pas le pays)
+    if (pts.size === 1) { moved = 0; downOn = e.button === 0 ? e.target.closest('[data-c]')?.dataset.c || null : null; } else downOn = null; });
+  svg.addEventListener('pointermove', e => { const p = pts.get(e.pointerId);
+    if (!p) { if (e.pointerType === 'mouse') { byFocus = false; hover(e.target.closest('[data-c]'), e); } return; }
+    const dx = e.clientX - p[0], dy = e.clientY - p[1]; pts.set(e.pointerId, [e.clientX, e.clientY]);
+    if (pts.size === 1) { moved += Math.abs(dx) + Math.abs(dy); if (moved > 4) { svg.classList.add('drag'); hover(null); }
+      const u = unit(); mapV.cx -= dx * u; mapV.cy -= dy * u; mapApply(); return; }
+    const [a, b] = [...pts.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]), r = svg.getBoundingClientRect();
+    if (pinch) zoomAt((a[0] + b[0]) / 2 - r.left, (a[1] + b[1]) / 2 - r.top, d / pinch);
+    pinch = d; moved = Infinity; });
+  const up = e => { if (!pts.delete(e.pointerId)) return; pinch = 0;
+    if (!pts.size) { svg.classList.remove('drag'); if (e.type === 'pointerup' && moved <= 4 && downOn) mapPick(downOn, true); } };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+  svg.addEventListener('pointerleave', () => hover(null));
+  // clavier : pays au focus mis en avant (bulle à son centre), Entrée ou Espace pour le choisir ou le retirer
+  const center = n => { const r = n.getBoundingClientRect(); return { clientX: r.left + r.width / 2, clientY: r.top + r.height / 2 }; };
+  let byFocus = false;  // bulle ouverte par le focus clavier (et non par la souris) : refermée quand il part
+  svg.addEventListener('focusin', e => { const n = e.target.closest('[data-c]'); if (n) { byFocus = true; hover(n, center(n)); } });
+  svg.addEventListener('focusout', () => { if (byFocus) { byFocus = false; hover(null); } });
+  svg.addEventListener('keydown', e => { const n = e.target.closest('[data-c]');
+    if (n && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); const c = n.dataset.c; mapPick(c, true);
+      el.querySelector(`[data-c="${c}"]`)?.focus(); } });  // le rendu a replacé la carte : focus rendu au pays
+  mapObs = new ResizeObserver(() => mapApply()); mapObs.observe(svg);
+  return el;
+}
 const famCols = () => { const F = Object.fromEntries(DB.families.map(f => [f.id, f])), placed = new Set(FAM_COLS.flat());
   const cols = FAM_COLS.map(c => c.filter(id => F[id]).map(id => F[id]));
   cols[cols.length - 1].push(...DB.families.filter(f => !placed.has(f.id))); return cols; };
@@ -536,6 +711,7 @@ function render() {
   else if (h.startsWith('#/classements')) html = chartsPage();
   else if (h.startsWith('#/a-propos')) html = aboutPage();
   else if (h === '#/api') html = apiPage();
+  else if (h === '#/map') html = mapPage();
   else if (h === '#/') html = home();
   else html = notFound();  // route inconnue (en ligne, une adresse inconnue n'a pas de page : 404.html)
   const fl = [];
@@ -552,10 +728,15 @@ function render() {
   // titre de l'onglet : nom de la page affichée
   const ttl = kind ? ({ a: A, g: S, f: F }[kind][key]?.name || T('Page introuvable', 'Page not found'))
     : h.startsWith('#/classements') ? T('Classement des albums', 'Album ranking')
-    : h.startsWith('#/a-propos') ? T('À propos', 'About') : h === '#/api' ? 'API' : h !== '#/' ? T('Page introuvable', 'Page not found')
+    : h.startsWith('#/a-propos') ? T('À propos', 'About') : h === '#/api' ? 'API' : h === '#/map' ? T('Carte du monde', 'World map')
+    : h !== '#/' ? T('Page introuvable', 'Page not found')
     : anyFilter() ? T('Recherche filtrée', 'Filtered search') : null;
   document.title = (ttl ? ttl + ' — ' : '') + 'Musica Incognita';
-  $('#main').innerHTML = '<div class="w">' + banner + html + `<div class="foot">Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div></div>`;
+  // pied de page : signature, puis liens gris vers les pages annexes et le dépôt, séparés par des barres
+  const footL = [['#/a-propos', T('À propos', 'About')], ['#/classements', T('Classement des albums', 'Album ranking')], ['#/map', T('Carte', 'Map')], ['#/api', 'API']]
+    .map(([u, t]) => `<a href="${u}">${t}</a>`).concat(ext(REPO, 'GitHub'));
+  $('#main').innerHTML = '<div class="w">' + banner + html + `<footer class="foot"><div>Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div>
+  <nav class="foot-nav" aria-label="${T('Pied de page', 'Footer')}">${footL.join('<span aria-hidden="true">|</span>')}</nav></footer></div>`;
   // en-tête de page (fil d'Ariane, titre, sous-titre) dans un bandeau teinté ; tableaux dans un cadre défilant
   const w = $('#main .w'), h2 = w.querySelector(':scope>h2');
   if (h2) { const ph = document.createElement('div'); ph.className = 'ph'; const cr = w.querySelector(':scope>.crumb'), su = h2.nextElementSibling;
@@ -566,8 +747,11 @@ function render() {
     if (li.length ? new Set(li.map(l => l.offsetTop)).size <= 2 : c.scrollHeight <= c.clientHeight + 2) { c.classList.add('fits'); return; }
     const b = document.createElement('button'); b.className = 'all'; b.textContent = T('Afficher tout', 'Show all');
     b.onclick = () => { const o = c.classList.toggle('open'); b.textContent = o ? T('Réduire', 'Show less') : T('Afficher tout', 'Show all'); }; c.after(b); });
+  if (h === '#/map') mountMap();
+  rowsObs.disconnect(); w.querySelectorAll('[data-rows]').forEach(c => rowsObs.observe(c));  // premier appel immédiat : rowsClip
   fillSelects(); tree(); saveUrl(); fixLinks($('#main')); fixLinks($('#tree'));
   $('#rank').classList.toggle('on', h.startsWith('#/classements'));
+  $('#mapbtn').classList.toggle('on', h === '#/map');
   // libellés des colonnes, affichés devant chaque cellule quand les tableaux passent en fiches (mobile)
   document.querySelectorAll('#main table.wt').forEach(t => { if (t.rows[1]?.cells[0]?.dataset.l !== undefined) return; const hd = [...t.rows[0].cells].map(c => c.textContent);
     [...t.rows].slice(1).forEach(r => [...r.cells].forEach((c, i) => c.dataset.l = hd[i] || '')); });
@@ -621,7 +805,19 @@ function focusPage() { const h = $('#main h2'); if (h) { h.setAttribute('tabinde
 function sideState(off) { document.body.classList.toggle('side-off', off); const b = $('#burger'); b.setAttribute('aria-expanded', !off);
   b.dataset.frTitle = off ? 'Afficher les filtres' : 'Masquer les filtres'; b.dataset.enTitle = off ? 'Show filters' : 'Hide filters'; b.title = T(b.dataset.frTitle, b.dataset.enTitle); }
 sideState(store.get('mi-side') === 'off');
-$('#burger').onclick = () => { const off = !document.body.classList.contains('side-off'); sideState(off); store.set('mi-side', off ? 'off' : 'on'); };
+// ouverture et fermeture animées : largeur de la colonne avant et après le changement, puis transition de l'une à l'autre
+// (la colonne de la grille suit, le contenu de la page glisse) ; contenu des filtres en fondu à l'ouverture
+$('#burger').onclick = () => {
+  const a = $('#side'), off = !document.body.classList.contains('side-off'), w0 = a.getBoundingClientRect().width;
+  a.getAnimations().forEach(x => x.cancel());
+  sideState(off); store.set('mi-side', off ? 'off' : 'on');
+  const w1 = a.getBoundingClientRect().width, css = getComputedStyle(document.documentElement);
+  if (w0 === w1 || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const opt = { duration: parseFloat(css.getPropertyValue('--dur-side')) * 1000, easing: css.getPropertyValue('--ease-side').trim() };
+  a.classList.add('anim');
+  a.animate([{ width: `${w0}px` }, { width: `${w1}px` }], opt).finished.then(() => a.classList.remove('anim'), () => {});
+  if (!off) a.querySelectorAll('.side-main,.side-foot').forEach(x => x.animate([{ opacity: 0 }, { opacity: 1 }], opt));
+};
 $('#close').onclick = $('#ov').onclick = () => drawer(false, true);
 
 // ---------- recherche ----------

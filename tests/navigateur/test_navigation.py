@@ -39,6 +39,16 @@ class Navigation(PageTest):
         self.assertRegex(self.path(), r"^/a/the-beatles/")
         expect(self.h2()).to_have_text("The Beatles")
 
+    def test_liens_gris_du_pied_de_page(self):
+        p = self.page
+        self.open("/?lang=fr")
+        nav = p.locator("#main .foot-nav")
+        expect(p.locator("#brand")).to_have_attribute("title", re.compile(r"^Musica Incognita · Version \d+\.\d+\.\d+$"))
+        expect(nav.locator("a", has_text="GitHub")).to_have_attribute("href", re.compile(r"^https://github\.com/"))
+        nav.get_by_text("À propos").click()
+        expect(p).to_have_url(re.compile(r"/a-propos/\?lang=fr$"))
+        expect(self.h2()).to_have_text("À propos")
+
     def test_page_ouverte_directement(self):
         r = self.open("/g/british-invasion/?lang=en")
         self.assertEqual(r.status, 200)

@@ -4,6 +4,8 @@
 @font-face{font-family:"Archivo";font-style:normal;font-weight:700 800;font-display:swap;src:url(fonts/archivo-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"Archivo";font-style:normal;font-weight:700 800;font-display:swap;src:url(fonts/archivo-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:"Archivo";font-style:normal;font-weight:700 800;font-display:swap;src:url(fonts/archivo-vietnamese.woff2) format("woff2");unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
+/* Righteous : nom du site seul (logo), réduite aux lettres de « Musica Incognita » (Google Fonts, paramètre text=) */
+@font-face{font-family:"Righteous";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/righteous-logo.woff2) format("woff2")}
 @font-face{font-family:"Inter";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/inter-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"Inter";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/inter-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:"Inter";font-style:normal;font-weight:400 700;font-display:swap;src:url(fonts/inter-vietnamese.woff2) format("woff2");unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
@@ -42,7 +44,7 @@
   --rainbow:linear-gradient(90deg,var(--fcl),var(--fcl));
   --logo:url(logo.svg);  /* assets/logo.svg, généré par scripts/logo.py ; chemin relatif à assets/app.css */
   /* polices et texte */
-  --disp:"Archivo",system-ui,sans-serif;--flag:"Twemoji Country Flags";--txt:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
+  --disp:"Archivo",system-ui,sans-serif;--brand-font:"Righteous",var(--disp);--flag:"Twemoji Country Flags";--txt:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
   --t-2xs:11px;--t-xs:12px;--t-sm:13px;--t-ui:14px;--t-body:15px;--t-lead:16px;--t-md:18px;--t-lg:22px;
   --t-xl:clamp(24px,2.6vw,36px);--t-2xl:clamp(30px,4.2vw,46px);--t-3xl:clamp(32px,4.6vw,56px);
   --fw-regular:400;--fw-medium:500;--fw-semibold:600;--fw-bold:700;--fw-black:800;
@@ -63,11 +65,22 @@
   --ctl-h-xs:28px;--ctl-h-sm:32px;--ctl-h-md:40px;--ctl-h-lg:48px;--ctl-h-xl:56px;
   --icon-xs:14px;--icon-sm:16px;--icon-md:20px;--icon-lg:24px;--icon-xl:28px;
   --check-xs:12px;--check-sm:14px;--check-md:16px;--check-lg:20px;--check-xl:24px;
-  --control-h:var(--ctl-h-md);--control-h-lg:var(--ctl-h-lg);--icon:var(--icon-md);--logo-size:28px;--check:var(--check-md);
-  --header-h:72px;--side-w:260px;--infobox-w:300px;--gutter:clamp(16px,3vw,40px);
+  --control-h:var(--ctl-h-md);--control-h-lg:var(--ctl-h-lg);--icon:var(--icon-md);--logo-size:52px;--t-brand:28px;--check:var(--check-md);
+  --header-h:80px;--side-w:260px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--gutter:clamp(16px,3vw,40px);
   --search-w:720px;--col-min:340px;--text-w:72ch;--label-w:40%;--menu-h:280px;--sugg-h:60vh;--drawer-w:min(330px,86vw);
   --hero-pad:clamp(var(--s-6),3.5vw,var(--s-9));--chev:6px;--chev-gap:5px;--chev-bw:1.6px;--chev-rot:45deg;--clip-lines:2;--sx-shift:-.14em;--sx-size:1em;--viewport-h:100vh;
-  --dur:.2s;
+  --dur:.2s;--dur-side:.3s;--ease-side:cubic-bezier(.2,.7,.2,1);
+  /* carte du monde (#/map) : mer, pays sans artiste, sept niveaux selon le nombre d'artistes (seuils de src/app.js :
+     1, 5, 10, 25, 50, 100, 500+), du jaune pâle au turquoise très foncé par un vert-turquoise vif (l'inverse en mode nuit) ;
+     pays choisis en rouge orangé, hors de la gamme ; contour du pays survolé */
+  --map-0:var(--soft);--map-edge:var(--bg);--map-lv:var(--map-0);
+  --map-lo:light-dark(oklch(0.96 0.07 105),oklch(0.33 0.05 195));--map-mid:light-dark(oklch(0.72 0.12 165),oklch(0.63 0.11 165));
+  --map-hi:light-dark(oklch(0.31 0.065 195),oklch(0.93 0.15 105));
+  --map-1:var(--map-lo);--map-2:color-mix(in oklch,var(--map-mid) 33%,var(--map-lo));--map-3:color-mix(in oklch,var(--map-mid) 67%,var(--map-lo));
+  --map-4:var(--map-mid);--map-5:color-mix(in oklch,var(--map-hi) 33%,var(--map-mid));--map-6:color-mix(in oklch,var(--map-hi) 67%,var(--map-mid));
+  --map-7:var(--map-hi);
+  --map-on:light-dark(oklch(0.6 0.21 32),oklch(0.72 0.18 32));--map-hover:var(--fg);
+  --map-h:72vh;--map-hint-bg:color-mix(in srgb,var(--bg) 55%,transparent);--map-ratio:9/4;--map-fade:var(--s-6);--map-swatch-w:var(--s-7);--map-swatch-h:var(--s-3);
   /* empilement : en-tête < menus flottants < voile mobile < tiroir des filtres */
   --z-header:5;--z-menu:10;--z-scrim:15;--z-drawer:20}
 /* couleur de famille : --fc pour le texte et les filets (lisible sur bg et --tint), --fs pour les aplats sous texte blanc */
@@ -91,7 +104,12 @@ p.lead{margin:var(--s-3) 0;font-size:var(--t-lead);max-width:var(--text-w)}
 .crumb a:hover{color:var(--fg)}
 .meta,.empty{color:var(--mut)}
 .empty{padding:var(--s-4) 0}
-.foot{clear:both;margin-top:var(--s-9);font-size:var(--t-xs);color:var(--mut);text-align:center}
+.foot{clear:both;display:flex;flex-direction:column;gap:var(--s-3);align-items:center;margin-top:var(--s-9);padding-top:var(--s-5);border-top:var(--bw) solid var(--line);font-size:var(--t-xs);color:var(--mut);text-align:center}
+/* liens gris du pied de page (pages annexes), séparés par des barres */
+.foot-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--s-1) var(--s-3)}
+.foot-nav span{color:var(--line-strong)}
+.foot-nav a{color:var(--mut)}
+.foot-nav a:hover{color:var(--fg);text-decoration:underline}
 .flag{font-family:var(--flag);font-style:normal}
 .foot .heart{color:var(--f-f)}
 .star{color:var(--gold)}
@@ -119,10 +137,14 @@ p.lead{margin:var(--s-3) 0;font-size:var(--t-lead);max-width:var(--text-w)}
 .sx svg{display:block;height:var(--sx-size);overflow:visible}
 /* ---------- en-tête ---------- */
 header{position:sticky;top:0;z-index:var(--z-header);display:flex;gap:var(--s-3);align-items:center;height:var(--header-h);padding:0 var(--s-6);background:var(--bg);border-bottom:var(--bw) solid var(--line)}
-header h1{margin:0;font:var(--fw-black) var(--t-lg)/var(--lh-none) var(--disp);letter-spacing:var(--tr-title);white-space:nowrap}
+/* logo et nom centrés sur la colonne des filtres (même largeur, marge de l'en-tête annulée) : la recherche commence
+   juste après son bord */
+header h1{flex:none;display:flex;justify-content:center;width:var(--side-w);margin:0 calc(-1 * var(--s-3)) 0 calc(-1 * var(--s-6));font:var(--fw-regular) var(--t-brand)/var(--lh-none) var(--brand-font);letter-spacing:normal;white-space:nowrap}
 header h1 a{color:var(--fg)}
 header h1 a:hover{text-decoration:none}
 header h1 a{display:inline-flex;align-items:center;gap:var(--s-2)}
+/* nom sur deux lignes (« Musica » / « Incognita »), vinyle de la même hauteur (--logo-size) */
+header .brand-t{width:min-content;white-space:normal}
 header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--logo-size);background:var(--logo) center/contain no-repeat}
 .searchwrap,.search{position:relative;flex:1;max-width:var(--search-w)}
 .searchwrap{margin-left:var(--s-3)}
@@ -149,9 +171,7 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 .btn:disabled{opacity:var(--o-dim);cursor:default}
 .btn:disabled:hover{border-color:var(--line)}
 #rank{margin-left:auto}
-#reset{width:100%;margin-top:var(--s-5)}
-#about{display:block;margin-top:var(--s-4);text-align:center}
-.ver{margin-top:var(--s-1);font-size:var(--t-2xs);color:var(--mut);text-align:center}
+#reset{width:100%}
 /* page 404 (src/404.html) : contenu sur toute la hauteur sous l'en-tête */
 .p404 main{min-height:calc(var(--viewport-h) - var(--header-h))}
 .lsw{display:inline-flex;align-items:stretch;gap:var(--s-0);flex:none;height:var(--c-h,var(--control-h));padding:var(--s-0);border:var(--bw) solid var(--line);border-radius:var(--r-pill);background:var(--bg)}
@@ -197,9 +217,8 @@ ul.inl small{color:var(--mut)}
 .ms .sel b{margin-left:var(--s-1);padding:0 var(--s-1);font-weight:var(--fw-regular);opacity:var(--o-soft);cursor:pointer}
 .ms .sel b:hover{opacity:1}
 /* ---------- mise en page ---------- */
-.layout{display:grid;grid-template-columns:var(--side-w) minmax(0,1fr);min-height:calc(var(--viewport-h) - var(--header-h))}
-body.side-off .layout{grid-template-columns:minmax(0,1fr)}
-body.side-off aside{display:none}
+/* 1re colonne : largeur de la colonne des filtres (ouverte ou repliée en rail), suivie pendant l'animation */
+.layout{display:grid;grid-template-columns:auto minmax(0,1fr);min-height:calc(var(--viewport-h) - var(--header-h))}
 main{min-width:0;padding:0 0 var(--s-8);background:var(--bg);border-left:var(--bw) solid var(--line)}
 main>div.w{padding:0 var(--gutter)}
 .tbl{overflow-x:auto}
@@ -207,9 +226,13 @@ main>div.w{padding:0 var(--gutter)}
 .cols>.col{display:flex;flex-direction:column;gap:var(--s-4);min-width:0}
 .mob,.drawer-top,#ov{display:none}
 /* ---------- colonne des filtres ---------- */
-aside{position:sticky;top:var(--header-h);height:calc(var(--viewport-h) - var(--header-h));overflow:auto;padding:var(--s-5) var(--s-6) var(--s-7);font-size:var(--t-ui);scrollbar-width:thin}
-aside>label:not(.chk){display:block;margin:var(--s-5) 0 var(--s-2);font:var(--fw-semibold) var(--t-sm) var(--txt);color:var(--fg)}
-aside>label:first-of-type{margin-top:0}
+aside{position:sticky;top:var(--header-h);width:var(--side-w);height:calc(var(--viewport-h) - var(--header-h));overflow:auto;display:flex;flex-direction:column;padding:var(--s-5) var(--s-6) 0;font-size:var(--t-ui);scrollbar-width:thin}
+.side-main>label:not(.chk){display:block;margin:var(--s-5) 0 var(--s-2);font:var(--fw-semibold) var(--t-sm) var(--txt);color:var(--fg)}
+.side-main>label:first-of-type{margin-top:0}
+/* pied de colonne : « Réinitialiser les filtres », affiché s'il y a des filtres ; en bas de la colonne si elle est courte
+   (sections repliées), collé en bas de la zone visible sinon, les filtres défilant dessous */
+.side-main{flex:1 0 auto}
+.side-foot{position:sticky;bottom:0;margin-top:var(--s-5);padding:var(--s-4) 0 var(--s-5);border-top:var(--bw) solid var(--line);background:var(--page)}
 .ms{position:relative}
 .ms>input,.field{width:100%;height:var(--c-h,var(--control-h));padding:0 var(--c-px,var(--s-4));border:var(--bw) solid var(--line-strong);border-radius:var(--r-pill);background:var(--input);color:inherit;font:inherit;font-size:var(--c-fs,1em)}
 .field::placeholder{color:var(--mut)}
@@ -220,6 +243,14 @@ aside label.chk:has(#fCanon){margin-top:var(--s-3)}
 #fSex .sx,aside label.chk .sx.star{justify-content:center;width:var(--s-7);font-size:var(--t-body)}
 .tree summary{display:flex;align-items:center;gap:var(--s-2);padding:var(--s-1) 0;font-weight:var(--fw-semibold);list-style:none;cursor:pointer}
 .tree summary::-webkit-details-marker{display:none}
+/* sections repliables de la colonne des filtres (Composition, Styles) : repliées par défaut, titre comme les autres
+   intitulés, nombre de choix actifs puis chevron à droite */
+.fold>summary{display:flex;align-items:center;gap:var(--s-2);margin:var(--s-5) 0 var(--s-2);font:var(--fw-semibold) var(--t-sm) var(--txt);color:var(--fg);list-style:none;cursor:pointer}
+.fold>summary::-webkit-details-marker{display:none}
+.fold-n{margin-left:auto;font-variant-numeric:tabular-nums}
+.fold-n:not(:empty){padding:0 var(--s-2);border-radius:var(--r-pill);background:var(--soft);font-size:var(--t-xs)}
+.fold>summary::after{content:"";flex:none;width:var(--chev);height:var(--chev);margin:0 var(--chev-gap);border:solid var(--mut);border-width:0 var(--chev-bw) var(--chev-bw) 0;transform:rotate(calc(-1 * var(--chev-rot)));transition:transform var(--dur)}
+.fold[open]>summary::after{transform:rotate(var(--chev-rot))}
 .tree summary::before{content:"";flex:none;width:var(--chev);height:var(--chev);margin:0 var(--chev-gap);border:solid var(--mut);border-width:0 var(--chev-bw) var(--chev-bw) 0;transform:rotate(calc(-1 * var(--chev-rot)));transition:transform var(--dur)}
 .tree details[open]>summary::before{transform:rotate(var(--chev-rot))}
 .tree summary a{flex:1;color:var(--fg)}
@@ -289,20 +320,64 @@ ol.al{margin:var(--s-2) 0 var(--s-3);padding:0;list-style:none;counter-reset:al;
 ol.al li{position:relative;padding:var(--item-p,var(--s-2)) 0 var(--item-p,var(--s-2)) var(--s-7);border-bottom:var(--bw) solid var(--line);counter-increment:al}
 ol.al li::before{content:counter(al);position:absolute;left:0;top:var(--item-p,var(--s-2));width:var(--s-5);text-align:right;font:var(--fw-black) var(--t-lead)/var(--lh-body) var(--disp);color:var(--fc);font-variant-numeric:tabular-nums}
 ol.al i{font-size:var(--t-lead);font-weight:var(--fw-semibold);font-style:normal}
+/* ---------- carte du monde (#/map) : recherche, carte zoomable (src/app.js, buildMap), boutons de zoom, info au survol ---------- */
+.mapw{margin-top:var(--s-5)}
+/* au-dessus de la carte : pays au hasard à gauche, zoom à droite (hors de la carte, qui n'a pas de cadre) */
+.map-bar{display:flex;gap:var(--s-2);align-items:center;justify-content:space-between;margin-bottom:var(--s-2)}
+/* largeur imposée : sans elle, la hauteur maximale rétrécirait aussi la largeur (proportions gardées) et la carte
+   se calerait à gauche. Ni fond ni contour : la mer est la page ; les bords s'estompent (masque) quand on zoome */
+.map-frame{position:relative;width:100%;aspect-ratio:var(--map-ratio);max-height:var(--map-h);overflow:hidden}
+.map{display:block;width:100%;height:100%;cursor:grab;touch-action:none;user-select:none;
+  mask-image:linear-gradient(to right,transparent,var(--shade) var(--map-fade),var(--shade) calc(100% - var(--map-fade)),transparent),
+    linear-gradient(to bottom,transparent,var(--shade) var(--map-fade),var(--shade) calc(100% - var(--map-fade)),transparent);mask-composite:intersect}
+.map.drag{cursor:grabbing}
+:where(.map,.map-leg) .l1{--map-lv:var(--map-1)}:where(.map,.map-leg) .l2{--map-lv:var(--map-2)}:where(.map,.map-leg) .l3{--map-lv:var(--map-3)}
+:where(.map,.map-leg) .l4{--map-lv:var(--map-4)}:where(.map,.map-leg) .l5{--map-lv:var(--map-5)}:where(.map,.map-leg) .l6{--map-lv:var(--map-6)}
+:where(.map,.map-leg) .l7{--map-lv:var(--map-7)}
+.map path,.map circle{fill:var(--map-lv);stroke:var(--map-edge);stroke-width:var(--bw);stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.map .land{fill:var(--map-0)}
+.map [data-c]:not(.l0){cursor:pointer}
+.map.drag,.map.drag *{cursor:grabbing}
+.map .on{fill:var(--map-on)}
+.map circle{stroke:var(--fg)}
+.map .hov{stroke:var(--map-hover);stroke-width:var(--bw-strong)}
+.map circle.l0:not(.on){display:none}
+/* bulle du survol : dans la carte, près du curseur, à taille fixe (groupe mis à l'échelle par src/app.js) */
+/* masquée par visibility (pas display:none) : elle reste mise en page, donc mesurable dès le premier survol */
+/* molette sans Ctrl : la page défile, message bref sur la carte (Ctrl + molette pour zoomer) */
+.map-hint{position:absolute;inset:0;display:grid;place-items:center;margin:0;background:var(--map-hint-bg);color:var(--fg);font:var(--fw-semibold) var(--t-md) var(--txt);opacity:0;pointer-events:none;transition:opacity var(--dur)}
+.map-hint.show{opacity:1}
+/* pays au clavier : mis en avant comme au survol (classe hov), sans le cadre du focus */
+.map [data-c]:focus{outline:none}
+.map .tip{visibility:hidden;pointer-events:none}
+.map .tip.show{visibility:visible}
+.map .tip rect{rx:var(--r-sm);fill:var(--bg);stroke:var(--line-strong);stroke-width:var(--bw);vector-effect:non-scaling-stroke}
+.map .tip text{fill:var(--fg);font:var(--fw-medium) var(--t-sm) var(--txt)}
+.map .tip .flag{font-family:var(--flag)}
+/* liste en pastilles limitée à n rangées entières (data-rows, src/app.js : rowsClip) */
+[data-rows]:not(.open) li.x{display:none}
+.map-z{display:flex;gap:var(--s-1)}
+/* légende : une case par niveau, seuil inférieur écrit dessous (1, 5, 10, 25, 50, 100, 500+) */
+.map-leg{display:flex;gap:var(--s-0);align-items:flex-start;margin-top:var(--s-2);color:var(--mut);font-size:var(--t-2xs);line-height:var(--lh-snug)}
+.map-leg b{margin-right:var(--s-2);color:var(--fg);font-size:var(--t-xs);font-weight:var(--fw-semibold)}
+.map-leg span{display:flex;flex-direction:column;gap:var(--s-0);align-items:flex-start;width:var(--map-swatch-w);font-variant-numeric:tabular-nums}
+.map-leg i{width:100%;height:var(--map-swatch-h);border-radius:var(--s-0);background:var(--map-lv)}
+.map-leg small{font-size:inherit;white-space:nowrap}
 /* ---------- mobile : en-tête sur deux lignes, filtres en tiroir, tableaux en fiches ---------- */
 @media (max-width:800px){
-  :root{--ctl-h-xs:32px;--ctl-h-sm:36px;--ctl-h-md:44px;--check:var(--check-lg)}
+  :root{--ctl-h-xs:32px;--ctl-h-sm:36px;--ctl-h-md:44px;--check:var(--check-lg);--map-ratio:3/2;--logo-size:36px}
   /* deux lignes : marque + actions, puis filtres + recherche pleine largeur */
   header{display:grid;grid-template-columns:var(--control-h) minmax(0,1fr) auto auto auto auto;gap:var(--s-2) var(--s-1);height:auto;padding:var(--s-3)}
-  header h1{grid-area:1/1/2/3;overflow:hidden;font-size:var(--t-title-mob);text-overflow:ellipsis}
+  header h1{display:block;width:auto;margin:0;grid-area:1/1/2/3;overflow:hidden;font-size:var(--t-title-mob);text-overflow:ellipsis}
   #rank{grid-area:1/3}
+  #mapbtn{grid-area:2/5;padding:0 var(--s-3)}
   #rnd{grid-area:2/6}
-  .lsw{grid-area:1/4;margin-left:var(--s-1)}
-  #theme{grid-area:1/5/2/7;justify-self:end}
-  #rnd span,#rank span:not(.star),.searchwrap kbd,#burger{display:none}
+  .lsw{grid-area:1/4/2/6;justify-self:end;margin-left:var(--s-1)}
+  #theme{grid-area:1/6;justify-self:end}
+  #rnd span,#rank span:not(.star),#mapbtn span,.searchwrap kbd,#burger{display:none}
   #rank,#rnd{padding:0 var(--s-3)}
   .lsw button{padding:0 var(--s-2)}
-  .searchwrap{grid-area:2/2/3/6;max-width:none;margin:0 0 0 var(--s-1)}
+  .searchwrap{grid-area:2/2/3/5;max-width:none;margin:0 0 0 var(--s-1)}
   #menu{grid-area:2/1;position:relative}
   #menu .badge{position:absolute;top:calc(-1 * var(--s-1));right:calc(-1 * var(--s-1));min-width:var(--s-5);height:var(--s-5);padding:0 var(--s-1);border-radius:var(--r-pill);background:var(--link);color:var(--bg);font:var(--fw-semibold) var(--t-xs)/var(--s-5) var(--txt);text-align:center}
   #menu .badge:empty{display:none}
@@ -311,11 +386,13 @@ ol.al i{font-size:var(--t-lead);font-weight:var(--fw-semibold);font-style:normal
   .ms>input{font-size:var(--t-lead)}
   .mob{display:inline-flex}
   .layout{display:block}
-  aside{position:fixed;top:0;left:0;bottom:0;z-index:var(--z-drawer);width:var(--drawer-w);height:auto;padding:var(--s-4) var(--s-5) var(--s-6);background:var(--bg);box-shadow:var(--shadow-drawer);font-size:var(--t-body);transform:translateX(-105%);transition:transform var(--dur)}
+  aside{position:fixed;top:0;left:0;bottom:0;z-index:var(--z-drawer);width:var(--drawer-w);height:auto;padding:var(--s-4) var(--s-5) 0;background:var(--bg);box-shadow:var(--shadow-drawer);font-size:var(--t-body);transform:translateX(-105%);transition:transform var(--dur)}
   body.nav aside{transform:none}
+  .side-foot{background:var(--bg)}
   #ov{position:fixed;inset:0;z-index:var(--z-scrim);background:var(--scrim)}
   body.nav #ov{display:block}
   body.nav{overflow:hidden}
+  .side-head{display:none}
   .drawer-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--s-3)}
   aside label.chk{padding:var(--s-2) 0;font-size:var(--t-body)}
   .ms .dd label{padding:var(--s-3);font-size:var(--t-body)}
@@ -341,4 +418,22 @@ ol.al i{font-size:var(--t-lead);font-weight:var(--fw-semibold);font-style:normal
   table.wt td.t{font-size:var(--t-lead)}
   table.rk .eq{display:inline;margin-right:var(--s-2)}
 }
-@media (prefers-reduced-motion:reduce){aside,.tree summary::before{transition:none}}
+/* écran moyen : « Carte » et « Artiste au hasard » en icône seule (libellé en infobulle), puis aussi « Classement »
+   sous 1 000 px, pour garder la barre sur une ligne */
+/* ordinateur : bouton de la colonne des filtres en haut à droite (flèche vers l'extérieur : replier) ; repliée, la
+   colonne devient un rail qui ne garde que ce bouton (menu : déplier). Largeur animée par src/app.js */
+@media (min-width:801px){
+  .side-head{display:flex;flex:none;align-items:center;justify-content:space-between;margin:calc(-1 * var(--s-2)) calc(-1 * var(--s-3)) var(--s-3) 0}
+  .side-head b{font:var(--fw-bold) var(--t-md)/var(--lh-none) var(--disp);color:var(--fg)}
+  #burger .i-open,body.side-off #burger .i-close{display:none}
+  body.side-off #burger .i-open{display:block}
+  body.side-off aside{width:var(--rail-w);padding:var(--s-3);overflow:hidden}
+  body.side-off .side-head{justify-content:center;margin:0}
+  body.side-off .side-head b{display:none}
+  body.side-off :is(.side-main,.side-foot){display:none}
+  aside.anim{overflow:hidden}
+  #burger svg{transition:opacity var(--dur-side) var(--ease-side)}
+}
+@media (min-width:801px) and (max-width:1250px){#mapbtn span,#rnd span{display:none}#mapbtn,#rnd{padding:0 var(--s-3)}}
+@media (min-width:801px) and (max-width:1000px){#rank span:not(.star){display:none}#rank{padding:0 var(--s-3)}}
+@media (prefers-reduced-motion:reduce){aside,.tree summary::before,.fold>summary::after{transition:none}}

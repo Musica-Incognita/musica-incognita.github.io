@@ -16,7 +16,7 @@ Mettre ces documents à jour avec le code.
   `assets/app.css`, `assets/app.js` (copies), `assets/db.js` (`window.MI_DB = {…}`), `404.html` (depuis
   `src/404.html`, chemins absolus) et le catalogue `docs/design-system/catalogue.html` (`scripts/catalogue.py`).
   `src/index.html` est le gabarit de toutes les pages : `pages()` dans `build.py` écrit une page par adresse
-  (accueil, `/f/<famille>/`, `/g/<sous-genre>/`, `/a/<artiste>/`, `/classements/`, `/a-propos/`, `/api/` : environ 4 800)
+  (accueil, `/f/<famille>/`, `/g/<sous-genre>/`, `/a/<artiste>/`, `/classements/`, `/map/`, `/a-propos/`, `/api/` : environ 4 800)
   avec titre, description et image d'aperçu en anglais (marqueurs `__TITLE__`, `__OGTITLE__`, `__DESC__`, `__URL__`,
   `__IMAGE__`, `__IMAGEALT__` ; chemins absolus partout), plus `robots.txt`.
   Pas d'indexation par les moteurs de recherche (choix de l'utilisateur) : `robots.txt` exclut leurs robots
@@ -29,6 +29,11 @@ Mettre ces documents à jour avec le code.
   Pour l'utilisateur, `./serve.sh` (Linux, macOS) et `serve.bat` (Windows, fins de ligne CRLF via `.gitattributes`)
   à la racine font de même et ouvrent le navigateur (`serve --open`). Scripts classiques,
   base intégrée à `assets/db.js`.
+- Carte du monde (`#/map`, `mapPage()` / `buildMap()` dans `src/app.js`) : fond `src/static/assets/world.js`
+  (`window.MI_WORLD`, versionné) écrit par `scripts/worldmap.py` depuis Natural Earth 50m (domaine public, cache
+  `data/cache/raw/naturalearth/` hors git), projection Equal Earth, Antarctique retiré, micro-États en points. À relancer
+  seulement si un pays de la base manque sur la carte ; `app.js` l'appelle avec `?v=<empreinte>` (marqueur `/*__WORLDJS__*/`
+  remplacé par `build.py`). Zoom par Ctrl + molette (la molette seule fait défiler la page), pays au clavier (Tab, Entrée).
 - La base intégrée est compacte (`compact()` dans `build.py` : artistes désignés par leur numéro, champs inutilisés
   par la page retirés) ; `unpack()` en tête de `src/app.js` rétablit la structure de `data/db.json`,
   qui reste complet. Un nouveau champ utile à la page doit être gardé par `compact()`.
@@ -69,13 +74,13 @@ ne pas oublier :
 ## Interface
 
 - JS vanilla. Le code raisonne sur des routes `#/`, `#/f/<famille>`, `#/g/<sous-genre>`, `#/a/<artiste>`,
-  `#/classements`, `#/a-propos`, `#/api` (`route()`), et écrit ses liens ainsi. L'adresse visible est un vrai chemin
+  `#/classements`, `#/map`, `#/a-propos`, `#/api` (`route()`), et écrit ses liens ainsi. L'adresse visible est un vrai chemin
   (`/a/<artiste>/`) : `fixLinks()` réécrit les liens, `go()` navigue par l'historique sans recharger, un ancien lien
   en `#/…` est converti. Toujours naviguer avec `go()`, jamais `location.hash`.
   Filtres dans la query string (`country`, `sex`, `dec`, `sty` = sous-genres, `canon`), relus par `readFilters()` au
   chargement et à chaque Précédent / Suivant ; `?lang=` y reste s'il était présent (`saveUrl()`). Ancien paramètre
   `?fem=1` encore accepté (= `sex=f,x`).
-- Une couleur fixe par famille (`FAM_COLOR` : teinte oklch, ou ton noir/marron/bordeaux/olive/pétrole/ardoise, gamme par colonne de l’accueil) reprise sur ses pages ; mode sombre via `light-dark()`. `--fc` pour le
+- Une couleur fixe par famille (`FAM_COLOR` : teinte oklch, ou ton noir/marron/bordeaux/olive/pétrole/ardoise/beige, gamme par colonne de l’accueil) reprise sur ses pages ; mode sombre via `light-dark()`. `--fc` pour le
   texte et les filets, `--fs` pour les aplats sous texte blanc, `--tint` pour les fonds.
 - Design system : décrit dans `docs/design-system/` (fondations, composants, pages, web, mobile, constats,
   captures) : le mettre à jour après un changement de style. Couleurs de famille : attribut `data-fam` (feuille générée). Les tokens sont les variables CSS du bloc `:root` de `src/style.css`. Aucune valeur en dur ni
@@ -97,12 +102,13 @@ ne pas oublier :
   chiffres dessinés dans `data/og-figures.json` ; `check.py` échoue en local s'ils ne sont plus ceux de la base
   (simple avertissement en CI). Titre d'onglet par page dans `render()`.
 - Page « À propos » (`#/a-propos`, `aboutPage()`) : sources, adresses des classements (`CHART_URL` dans `build.py`,
-  une entrée par classement de `CHART_LISTS`), licences, date des données. Licences du dépôt : `LICENSE` (MIT, code)
+  une entrée par classement de `CHART_LISTS`), licences. Licences du dépôt : `LICENSE` (MIT, code)
   et `LICENSE-DATA.md` (CC BY 4.0, contenu éditorial).
-- Polices Archivo et Inter auto-hébergées (`src/static/assets/fonts/*.woff2`, `@font-face` en tête de `src/style.css`,
+- Polices Archivo et Inter auto-hébergées, plus Righteous pour le seul nom du site (`--brand-font`, réduite aux lettres
+  de « Musica Incognita » : à retélécharger avec `text=` si le nom change) (`src/static/assets/fonts/*.woff2`, `@font-face` en tête de `src/style.css`,
   licence OFL) : pas de Google Fonts ni d'autre requête vers un tiers. Une graisse ou un alphabet en plus se
   télécharge depuis l'API Google Fonts (CSS2, agent utilisateur générique) et s'ajoute aux `@font-face`.
-- Numéro de version x.y.z sous le lien « À propos » de la colonne des filtres (`#ver`), calculé par `site_version()`
+- Numéro de version x.y.z au survol du nom du site (`#brand`, attribut `title`), calculé par `site_version()`
   dans `build.py` (`stats.version`) : x.y = dernier tag git `vX.Y.0` (v1.0.0 = passage sur GitHub Pages), z = commits
   depuis ce tag. Nouvelle fonctionnalité notable : tag annoté `vX.(Y+1).0` sur son commit, poussé (`git push origin <tag>`).
 - Icônes de composition en SVG (`ICO`), pas en caractères Unicode (alignement).
@@ -121,7 +127,7 @@ ne pas oublier :
   reçoit un test.
 - Tests d'interface : `tests/navigateur/` (Playwright, `unittest` ; outils communs dans `commun.py` : site servi par
   `scripts/server.py`, page neuve par test, échec sur toute erreur JavaScript). Navigation et historique, anciens liens,
-  filtres, listes à choix multiples, recherche (ARIA), langue, thème, tiroir mobile. Pas de `__init__.py` : la
+  filtres, listes à choix multiples, recherche (ARIA), langue, thème, tiroir mobile, colonne des filtres, carte du monde. Pas de `__init__.py` : la
   découverte des tests unitaires ne les parcourt pas. Lancés par `check.py` et par GitHub Actions avant chaque
   publication (un échec bloque la publication), ou seuls : `python3 -m unittest discover -s tests/navigateur` (site
   construit au préalable). Version épinglée dans `tests/navigateur/requirements.txt` ; installation locale :

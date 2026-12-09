@@ -60,14 +60,31 @@ Aucune note ni explication du calcul sur cette page, par choix éditorial.
 
 Capture : [web-classement.png](captures/web-classement.png), [mobile-classement.png](captures/mobile-classement.png).
 
+## Carte du monde `#/map` (`/map/`)
+1. Bandeau `.ph` : fil d'Ariane, « Carte du monde », mode d'emploi (clic, Ctrl + molette ou pincement, glisser, champ « Pays »).
+2. Barre `.map-bar` : « Pays au hasard » (parmi les pays qui ont des artistes avec les autres filtres ; remplace les pays
+   choisis) et zoom (`.map-z` : +, −, monde entier).
+3. Carte `.map-frame` sans fond ni contour (la mer est la page, bords estompés par un masque quand on zoome) : SVG
+   construit une fois par langue depuis `assets/world.js` (chargé à la première visite), zoom et position gardés d'un
+   rendu à l'autre. Pays colorés en sept niveaux selon le nombre d'artistes (`MAP_STEPS` : 1, 5, 10, 25, 50, 100, 500+ ;
+   `--map-1` à `--map-7`, du jaune pâle au turquoise très foncé, l'inverse en sombre), pays choisis `--map-on`,
+   micro-États en points de 5 px. La molette seule fait défiler la page (message bref `.map-hint` « Ctrl + molette pour
+   zoomer »). Survol : contour et bulle (drapeau, nom, nombre d'artistes) près du curseur. Clavier : Tab sur les pays qui
+   ont des artistes (bulle au centre), Entrée ou Espace pour choisir. Un clic gauche
+   ajoute le pays au filtre `country`, un second l'en retire ; un pays ajouté ailleurs (champ « Pays », liste, adresse)
+   est cadré.
+4. Légende `.map-leg` sous la carte (seuil sous chaque case, tranche au survol).
+5. Sans pays choisi : « Pays les plus représentés » (liens `data-pick`) sur deux rangées entières (`data-rows="2"
+   data-fit`, recalculé quand la largeur change). Avec des pays : pour chacun, ses artistes en pastilles sur trois
+   rangées puis « Afficher les N autres » (`data-rows="3"`).
+
 ## À propos `#/a-propos`
-1. Bandeau `.ph` : fil d'Ariane, « À propos », « Sources, licences et mise à jour ».
+1. Bandeau `.ph` : fil d'Ariane, « À propos », « Sources et licences ».
 2. Paragraphe `p.lead` présentant le projet (chiffres tirés de la base).
 3. Tableaux `table.wt` : sources (MusicBrainz, Wikipédia, gueuleuses.com, liens d'écoute), classements d'albums (lien
    vers chaque liste, adresse dans `CHART_URL` de `scripts/build.py`), licences.
-4. Mise à jour : date des données (`stats.updated`, calculée par `data_date()` dans `build.py`) et lien vers le dépôt.
 
-Liens vers cette page : bas de la colonne des filtres (`#about`, lien-bouton `.all`) et note du bandeau d'accueil. Sous le lien de la colonne : numéro de version `.ver` (`#ver`, petit texte atténué « Version x.y.z » : `stats.version`, calculé par `site_version()` dans `build.py` à partir des tags git). Pas
+Liens vers cette page : pied de page de toutes les pages (`.foot-nav`) et note du bandeau d'accueil. Numéro de version au survol du nom du site dans l'en-tête (« Musica Incognita · Version x.y.z » : `stats.version`, calculé par `site_version()` dans `build.py` à partir des tags git). Pas
 d'explication du calcul du classement ici non plus.
 
 ## API `#/api` (`/api/`)
@@ -78,7 +95,7 @@ d'explication du calcul du classement ici non plus.
    licence, lien vers `docs/api.md`).
 
 La page est servie sur `/api/`, à côté des fichiers JSON (`_site/api/index.html`, écrite par `pages()`). Lien depuis
-« À propos » (paragraphe Mise à jour).
+le pied de page (`.foot-nav`).
 
 ## Page introuvable
 - Ancien lien `#/a/…` vers un identifiant absent de la base : message `.empty` « Page introuvable. » et lien de retour à l'accueil.

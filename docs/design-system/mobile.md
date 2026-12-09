@@ -22,8 +22,8 @@ masqués par défaut et affichés dans ce bloc.
 - Ligne 1 : logo + titre (taille `--t-title-mob`, coupé par « … » si trop long), « Classement » (★
   seule), EN / FR (boutons resserrés), thème.
 - Ligne 2 : bouton « Filtres » (avec badge du nombre de filtres actifs : pastille `--link`), recherche pleine largeur,
-  « Au hasard » (icône seule).
-- Masqués : le bouton ☰, les libellés de « Classement » et « Au hasard », la touche `/`.
+  « Artiste au hasard » (icône seule).
+- Masqués : le bouton ☰, les libellés de « Classement » et « Artiste au hasard », la touche `/`.
 - Champs en `--t-lead` (16 px), pour éviter le zoom automatique d'iOS ; texte d'aide en `--t-ui`.
 
 ## Filtres en tiroir

@@ -110,8 +110,8 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
 - Texte Inter 500 `--t-ui` en `--fg`, icône `--icon` à gauche, écart `--s-2`.
 - **Survol** : bordure `--fg`. **Actif** (`.on`, ex. « Classement des albums » sur sa page) : bordure `--fg`, texte 600.
 - Variante **icône seule** `.btn.ic` : carré de `--control-h` (menu, thème, filtres).
-- Utilisé pour : menu (masquer les filtres), « Classement des albums » (avec ★ doré), « Au hasard », thème, filtres
-  (mobile), « Fermer » (tiroir), « Réinitialiser » (pleine largeur, en bas des filtres), « Afficher les 100 suivants ».
+- Utilisé pour : menu (masquer les filtres), « Classement des albums » (avec ★ doré), « Artiste au hasard », thème, filtres
+  (mobile), « Fermer » (tiroir), « Réinitialiser les filtres » (pleine largeur, dans le pied fixe de la colonne des filtres `.side-foot`, toujours actif), « Afficher les 100 suivants ».
 
 ### Sélecteur de langue `.lsw`
 - Pilule bordée `--line` de hauteur `--control-h`, deux boutons « EN » / « FR » (Inter 600 `--t-sm`, approche 0,04 em).
@@ -169,6 +169,8 @@ Variantes :
 ## Colonne des filtres (`aside`)
 - Titres de groupe (« Pays », « Composition », « Décennie de l'album », « Styles ») : Inter 600 `--t-sm`, `--fg`
   (même taille que les en-têtes de tableau et les sous-titres d'infobox).
+- « Composition » et « Styles » sont repliables (`details.fold`), repliés par défaut pour garder « Réinitialiser » à
+  portée : chevron à droite du titre, nombre de choix actifs dans une pastille (`.fold-n`) visible même replié.
 - Composition : cinq cases avec icône ♀ / ♀♂ / ♂ / non binaire / ? (non vérifiée) et compteurs ; puis « Avec un album classé » (★).
 - **Arbre des styles** `.tree` : une ligne par famille (`<details>` : chevron, case, nom en gras, compteur), qui se
   déplie sur ses sous-genres (indentés de `--s-6`, en `--mut`, `--fg` et gras si cochés ou courants).
@@ -235,7 +237,9 @@ Variantes :
 - **Étoile** `.star` : ★ en `--gold`, avec la liste des classements au survol.
 - **Icône de composition** `.sx` : SVG aligné sur le texte, titre au survol (« Groupe mixte »…).
 - **Drapeau** `.flag` : voir [fondations.md](fondations.md#drapeaux).
-- **Pied de page** `.foot` : centré, `--t-xs` `--mut`, « Made with ♥ and Claude Code » avec le cœur en `--f-f`.
+- **Pied de page** `.foot` (`<footer>`) : filet au-dessus, centré, `--t-xs` `--mut` ; « Made with ♥ and Claude Code »
+  (immuable) avec le cœur en `--f-f`, puis dessous les liens gris `.foot-nav` (À propos, Classement des albums, Carte, API, GitHub ;
+  séparés par des barres `--line-strong`, soulignés au survol).
   Ce texte ne change jamais.
 - **Code** `code` : `--mono` `--t-sm`, fond `--box`, rayon `--r-sm`, marge `0 --s-1`. **Bloc de code** `pre.code` :
   encadré `--line`, rayon `--r-md`, fond `--box`, marges `--s-3` / `--s-4`, défilement horizontal (page API).

@@ -9,6 +9,7 @@ class Filtres(PageTest):
     def test_composition_dans_l_adresse_et_au_rechargement(self):
         p = self.page
         self.open("/?lang=fr")
+        p.click("#foldSex summary")
         p.check('#fSex input[value="f"]')
         expect(self.h2()).to_have_text("Recherche filtrée")
         p.check('#fSex input[value="x"]')
@@ -40,6 +41,7 @@ class Filtres(PageTest):
         self.open("/?lang=fr&sex=f")
         p.click('#main a[href^="/a/"]')
         expect(p).to_have_url(re.compile(r"/a/[^/]+/\?lang=fr&sex=f$"))
+        p.click("#foldSex summary")
         p.uncheck('#fSex input[value="f"]')
         expect(p).to_have_url(re.compile(r"/a/[^/]+/\?lang=fr$"))
         p.go_back()
@@ -47,9 +49,34 @@ class Filtres(PageTest):
         expect(p.locator('#fSex input[value="f"]')).to_be_checked()
         expect(self.h2()).to_have_text("Recherche filtrée")
 
+    def test_sections_repliees_par_defaut_avec_le_nombre_de_choix(self):
+        p = self.page
+        self.open("/?lang=fr&sex=f,x&sty=surf-rock")
+        for sec in ("#foldSex", "#foldSty"):
+            expect(p.locator(sec)).not_to_have_attribute("open", "")
+        expect(p.locator("#fSex")).to_be_hidden()
+        expect(p.locator("#reset")).to_be_in_viewport()
+        expect(p.locator("#foldSex .fold-n")).to_have_text("2")
+        expect(p.locator("#foldSty .fold-n")).to_have_text("1")
+        p.click("#foldSex summary")
+        expect(p.locator('#fSex input[value="f"]')).to_be_visible()
+        p.uncheck('#fSex input[value="f"]')
+        expect(p.locator("#foldSex .fold-n")).to_have_text("1")
+
+    def test_reinitialiser_toujours_actif(self):
+        p = self.page
+        self.open("/?lang=fr")
+        expect(p.locator("#reset")).to_be_enabled()
+        p.check("#fCanon")
+        expect(p.locator("#reset")).to_have_text("Réinitialiser les filtres")
+        p.click("#reset")
+        expect(p).to_have_url(re.compile(r"/\?lang=fr$"))
+        expect(p.locator("#reset")).to_be_enabled()
+
     def test_famille_cochee_dans_l_arbre(self):
         p = self.page
         self.open("/?lang=fr")
+        p.click("#foldSty summary")
         p.check('#tree input[data-fam="rock"]')
         expect(p).to_have_url(re.compile(r"[?&]sty=rock-n-roll,surf-rock,british-invasion,"))
         expect(p.locator("#main .filt")).to_contain_text("styles : Rock")
@@ -109,6 +136,7 @@ class Filtres(PageTest):
         expect(rows).to_have_count(101)
         p.click("#chartMore")
         expect(rows).to_have_count(201)
+        p.click("#foldSex summary")
         p.check('#fSex input[value="m"]')
         expect(rows).to_have_count(101)
         expect(p.locator("#chartMore")).to_be_visible()

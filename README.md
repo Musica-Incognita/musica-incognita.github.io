@@ -23,7 +23,8 @@ preview when the link is shared.
   Several values of one filter combine with OR, different filters with AND; they stay in the address.
 - **Navigation**: style tree on the left (names open the pages, checkboxes filter; a drawer on mobile), families on
   the home page, links on every page, aggregate album ranking (`/classements/`) in the header.
-- **Search** (`/` key): artists, albums, subgenres. **Random**: an artist from the whole database.
+- **Search** (`/` key): artists, albums, subgenres. **Random artist**: an artist from the whole database.
+- **World map**: countries coloured by number of artists; a click adds a country to the filter, a second click removes it.
 - **Artist page**: the albums to start with (1 to 5, depending on the discography and ranked albums; more if the artist has more albums in the aggregate ranking), then related
   artists and artists from the same scene.
 - **Language**: EN / FR buttons; on the first visit, the browser’s language; `?lang=fr` or `?lang=en` forces one.
@@ -68,4 +69,5 @@ Documentation, in French: [data format and procedures](docs/donnees.md) · [read
 - Data: [MusicBrainz](https://musicbrainz.org/) (CC0), Wikipedia
   (CC BY-SA 4.0), rankings (owned by their publishers, cited for reference); details in [LICENSE-DATA.md](LICENSE-DATA.md).
 - Flags: [Twemoji](https://github.com/twitter/twemoji) (© Twitter, Inc. and contributors, CC BY 4.0). Fonts:
-  [Archivo](https://github.com/Omnibus-Type/Archivo) and [Inter](https://github.com/rsms/inter) (SIL Open Font License 1.1).
+  [Archivo](https://github.com/Omnibus-Type/Archivo), [Inter](https://github.com/rsms/inter) and
+  [Righteous](https://fonts.google.com/specimen/Righteous) (SIL Open Font License 1.1).
