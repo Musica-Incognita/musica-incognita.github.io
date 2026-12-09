@@ -1,0 +1,963 @@
+{
+ "_note": "Écarts d'année seed / MusicBrainz déjà examinés (build.py ne les signale plus tant que ces deux années ne changent pas). Écart d'un an : promo, sortie dans un autre pays ou date à cheval ; MusicBrainz plus tard : seulement des rééditions.",
+ "4hero|Parallel Universe": {
+  "seed": 1994,
+  "mb": 1995,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "A Guy Called Gerald|Hot Lemonade": {
+  "seed": 1989,
+  "mb": 1988,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "A.N.I.M.A.L.|El nuevo camino del hombre": {
+  "seed": 1995,
+  "mb": 1996,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Abdullah Ibrahim|African Marketplace": {
+  "seed": 1979,
+  "mb": 1980,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Abida Parveen|Raqs-e-Bismil": {
+  "seed": 2001,
+  "mb": 2000,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Aguaturbia|Aguaturbia": {
+  "seed": 1969,
+  "mb": 1970,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Ahmed Fakroun|Mots d'Amour": {
+  "seed": 1983,
+  "mb": 1987,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Aisha Kandisha's Jarring Effects|El Buya": {
+  "seed": 1990,
+  "mb": 1991,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Akkezdet Phiai|Akkezdet": {
+  "seed": 2004,
+  "mb": 2005,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Ali Akbar Khan|Morning and Evening Ragas": {
+  "seed": 1955,
+  "mb": 1966,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Ana Tijoux|1977": {
+  "seed": 2010,
+  "mb": 2009,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Anthony Braxton|For Alto": {
+  "seed": 1969,
+  "mb": 1971,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Arif Sağ|Gurbeti ben mi yarattım": {
+  "seed": 1981,
+  "mb": 1998,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Atahualpa Yupanqui|El payador perseguido": {
+  "seed": 1965,
+  "mb": 1964,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Avial|Avial": {
+  "seed": 2008,
+  "mb": 2007,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Avishai Cohen|Seven Seas": {
+  "seed": 2011,
+  "mb": 2010,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Aya RL|Aya RL": {
+  "seed": 1986,
+  "mb": 1985,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Bassekou Kouyaté|Segu Blue": {
+  "seed": 2007,
+  "mb": 2006,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "BeauSoleil|Parlez-Nous à Boire": {
+  "seed": 1984,
+  "mb": 1990,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Bellemou Messaoud|Le Père du raï": {
+  "seed": 1988,
+  "mb": 1989,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Bembeya Jazz National|Regard sur le passé": {
+  "seed": 1969,
+  "mb": 1999,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Bert Kaempfert|Wonderland by Night": {
+  "seed": 1960,
+  "mb": 1985,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Big Mama Thornton|Ball n' Chain": {
+  "seed": 1968,
+  "mb": 1989,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Black Sun Empire|Driving Insane": {
+  "seed": 2003,
+  "mb": 2004,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Blankey Jet City|Bang!": {
+  "seed": 1991,
+  "mb": 1992,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Brenda Fassie|Memeza": {
+  "seed": 1997,
+  "mb": 1998,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Built to Spill|Keep It Like a Secret": {
+  "seed": 1999,
+  "mb": 1998,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Built to Spill|Perfect from Now On": {
+  "seed": 1997,
+  "mb": 1996,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Bulutsuzluk Özlemi|Uçtu uçtu": {
+  "seed": 1990,
+  "mb": 1989,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Bunji Garlin|Differentology": {
+  "seed": 2013,
+  "mb": 2014,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Bëlga|Majd megszokod": {
+  "seed": 2001,
+  "mb": 2002,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Cairokee|Matloob Zaeem": {
+  "seed": 2011,
+  "mb": 2014,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Calibre|Even If": {
+  "seed": 2009,
+  "mb": 2010,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Carlos Mejía Godoy|Misa Campesina Nicaragüense": {
+  "seed": 1975,
+  "mb": 1994,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Carlos Varela|Monedas al aire": {
+  "seed": 1993,
+  "mb": 2005,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Cerebral Bore|Maniacal Miscreation": {
+  "seed": 2011,
+  "mb": 2010,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Char|Psyche": {
+  "seed": 1988,
+  "mb": 1998,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Charlotte Cardin|Phoenix": {
+  "seed": 2020,
+  "mb": 2021,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Cheb Mami|Meli Meli": {
+  "seed": 1999,
+  "mb": 1998,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Clifton Chenier|Bon Ton Roulet!": {
+  "seed": 1967,
+  "mb": 1990,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Cornelis Vreeswijk|Poem, ballader och lite blues": {
+  "seed": 1964,
+  "mb": 1970,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Crash (KR)|Endless Supply of Pain": {
+  "seed": 1994,
+  "mb": 1993,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Crass|The Feeding of the 5000": {
+  "seed": 1978,
+  "mb": 1979,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "DJ Rap|Learning Curve": {
+  "seed": 1999,
+  "mb": 1998,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "DJ Scud|Ambush!": {
+  "seed": 2000,
+  "mb": 2003,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Dan Bárta|Illustratosphere": {
+  "seed": 1999,
+  "mb": 2000,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "De Dijk|Niemand in de stad": {
+  "seed": 1988,
+  "mb": 1989,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Didier Awadi|Présidents d'Afrique": {
+  "seed": 2010,
+  "mb": 2013,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Diomedes Díaz|El cóndor herido": {
+  "seed": 1990,
+  "mb": 1989,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Don Cherry|Mu": {
+  "seed": 1969,
+  "mb": 1971,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Ebba Grön|Kärlek & uppror": {
+  "seed": 1980,
+  "mb": 1981,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Egg|The Polite Force": {
+  "seed": 1970,
+  "mb": 1971,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Elektryczne Gitary|Wielka radość": {
+  "seed": 1991,
+  "mb": 1992,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Emociones Clandestinas|Abajo en la costanera": {
+  "seed": 1987,
+  "mb": 2006,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Esham|Judgement Day": {
+  "seed": 1992,
+  "mb": 2008,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Etherwood|Blue Leaves": {
+  "seed": 2014,
+  "mb": 2015,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Fikret Kızılok|Yana yana": {
+  "seed": 1994,
+  "mb": 1993,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Fonky Family|Si Dieu veut...": {
+  "seed": 1997,
+  "mb": 1998,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Forest|Forest": {
+  "seed": 1969,
+  "mb": 1968,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Franco Califano|Tutto il resto è noia": {
+  "seed": 1977,
+  "mb": 1976,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Fred McDowell|You Gotta Move": {
+  "seed": 1965,
+  "mb": 1994,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Freddy Fender|Before the Next Teardrop Falls": {
+  "seed": 1975,
+  "mb": 1974,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "G.I.S.M.|Detestation": {
+  "seed": 1984,
+  "mb": 1983,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Gang Starr|Step in the Arena": {
+  "seed": 1991,
+  "mb": 1990,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Gas|Königsforst": {
+  "seed": 1999,
+  "mb": 1998,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Gas|Zauberberg": {
+  "seed": 1997,
+  "mb": 1998,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Gauze|Equalizing Distort": {
+  "seed": 1986,
+  "mb": 1990,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Gaznevada|Sick Soundtrack": {
+  "seed": 1979,
+  "mb": 1980,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Gheorghe Zamfir|Flûte de Pan et orgue": {
+  "seed": 1970,
+  "mb": 2006,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Giant Step|Giant on the Move!": {
+  "seed": 1977,
+  "mb": 1976,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Gilles Vigneault|Les Gens de mon pays": {
+  "seed": 1965,
+  "mb": 1971,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Ginette Reno|Je ne suis qu'une chanson": {
+  "seed": 1979,
+  "mb": 1995,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "God Bless|God Bless": {
+  "seed": 1976,
+  "mb": 1975,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Grup Yorum|Haziranda ölmek zor": {
+  "seed": 1987,
+  "mb": 1988,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Gruppo Sportivo|10 Mistakes": {
+  "seed": 1977,
+  "mb": 1978,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Hana Hegerová|Recital": {
+  "seed": 1966,
+  "mb": 1971,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Hariprasad Chaurasia|Call of the Valley": {
+  "seed": 1967,
+  "mb": 1968,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Hatfield and the North|Hatfield and the North": {
+  "seed": 1974,
+  "mb": 1973,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Holograf|Holograf": {
+  "seed": 1983,
+  "mb": 2009,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Hossein Alizadeh|Ney-Nava": {
+  "seed": 1983,
+  "mb": 1995,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Hybrid Minds|Elements": {
+  "seed": 2018,
+  "mb": 2017,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Ida Cox|Blues for Rampart Street": {
+  "seed": 1961,
+  "mb": 1990,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Idir|A Vava Inouva": {
+  "seed": 1976,
+  "mb": 1991,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Jacob do Bandolim|Vibrações": {
+  "seed": 1967,
+  "mb": 1989,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Jean Carn|Jean Carn": {
+  "seed": 1977,
+  "mb": 1976,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Jessie Mae Hemphill|She-Wolf": {
+  "seed": 1981,
+  "mb": 1998,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Joey Yung|Show Up!": {
+  "seed": 2004,
+  "mb": 2003,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "John Cage|Indeterminacy": {
+  "seed": 1959,
+  "mb": 2012,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Jul|Je trouve pas le sommeil": {
+  "seed": 2015,
+  "mb": 2014,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Kalash|Kaos": {
+  "seed": 2017,
+  "mb": 2016,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Karlheinz Stockhausen|Stimmung": {
+  "seed": 1969,
+  "mb": 1970,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Kas Product|Try Out": {
+  "seed": 1982,
+  "mb": 1981,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Katona Klári|Titkaim": {
+  "seed": 1981,
+  "mb": 1997,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Khaled|Khaled": {
+  "seed": 1992,
+  "mb": 1991,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Khayyam|Kabhi Kabhie": {
+  "seed": 1976,
+  "mb": 1975,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Kiefer|Happysad": {
+  "seed": 2017,
+  "mb": 2018,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Kjøtt|Kjøtt": {
+  "seed": 1979,
+  "mb": 1980,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Klaus Mitffoch|Klaus Mitffoch": {
+  "seed": 1985,
+  "mb": 1984,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Klute|Casual Bodies": {
+  "seed": 1998,
+  "mb": 1997,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Kontroll Csoport|1983": {
+  "seed": 1983,
+  "mb": 1992,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Koriass|Rue des Saules": {
+  "seed": 2014,
+  "mb": 2013,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Ladysmith Black Mambazo|Induku Zethu": {
+  "seed": 1983,
+  "mb": 1987,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Laxmikant–Pyarelal|Bobby": {
+  "seed": 1973,
+  "mb": 1972,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Lebanon Hanover|Tomb for Two": {
+  "seed": 2012,
+  "mb": 2013,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Leo Quinteros|Los accidentes del futuro": {
+  "seed": 2007,
+  "mb": 2008,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Les Filles de Illighadad|Eghass Malan": {
+  "seed": 2016,
+  "mb": 2017,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Liesbeth List|Liesbeth List": {
+  "seed": 1967,
+  "mb": 1966,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Little Richard|The Fabulous Little Richard": {
+  "seed": 1959,
+  "mb": 1958,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Loco Locass|Manifestif": {
+  "seed": 2000,
+  "mb": 1999,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "London Elektricity|Pull the Plug": {
+  "seed": 1999,
+  "mb": 1998,
+  "note": "corrigée d'après la première édition"
+ },
+ "Lord Infamous|Lord of Terror": {
+  "seed": 1994,
+  "mb": 1993,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Los Destellos|Los Destellos": {
+  "seed": 1968,
+  "mb": 1967,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Loski|Call Me Loose": {
+  "seed": 2019,
+  "mb": 2018,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Lucid Fall|Lucid Fall": {
+  "seed": 2000,
+  "mb": 2001,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Lucie (CZ)|In the Sky": {
+  "seed": 1994,
+  "mb": 1991,
+  "note": "première date MusicBrainz : maquette, promo ou édition sans label"
+ },
+ "Lê Cát Trọng Lý|Lê Cát Trọng Lý": {
+  "seed": 2010,
+  "mb": 2011,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "ML Buch|Skinned": {
+  "seed": 2021,
+  "mb": 2020,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Maanam|Maanam": {
+  "seed": 1981,
+  "mb": 1980,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Madan Mohan|Woh Kaun Thi?": {
+  "seed": 1964,
+  "mb": 1963,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Mahlathini & the Mahotella Queens|Paris – Soweto": {
+  "seed": 1988,
+  "mb": 1989,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Mahlathini & the Mahotella Queens|Thokozile": {
+  "seed": 1987,
+  "mb": 1988,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Marie Davidson|City of Clowns": {
+  "seed": 2024,
+  "mb": 2025,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Marta Kubišová|Songy a balady": {
+  "seed": 1969,
+  "mb": 1970,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Maurizio Bianchi|Mectpyo Bakterium": {
+  "seed": 1981,
+  "mb": 1982,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Medina Azahara|Medina Azahara": {
+  "seed": 1979,
+  "mb": 1990,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Mefjus|Emulation": {
+  "seed": 2015,
+  "mb": 2014,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Mineral|The Power of Failing": {
+  "seed": 1997,
+  "mb": 1996,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Mircea Vintilă|Mircea Vintilă": {
+  "seed": 1982,
+  "mb": 1989,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Mocca|My Diary": {
+  "seed": 2003,
+  "mb": 2002,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Muhlis Akarsu|Âşık olan durmaz ağlar": {
+  "seed": 1998,
+  "mb": 1999,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Máté Péter|Egy darabot a szívemből": {
+  "seed": 1989,
+  "mb": 1994,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Mňága a Žďorp|Made in Valmez": {
+  "seed": 1990,
+  "mb": 1991,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Naif|Titik cerah": {
+  "seed": 2003,
+  "mb": 2002,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Nükhet Duru|Bir nefes gibi": {
+  "seed": 1976,
+  "mb": 1977,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Omar|There's Nothing Like This": {
+  "seed": 1990,
+  "mb": 1991,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Opera IX|The Call of the Wood": {
+  "seed": 1995,
+  "mb": 1994,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Orchestra Baobab|Pirates Choice": {
+  "seed": 1982,
+  "mb": 1989,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Orhan Gencebay|Batsın bu dünya": {
+  "seed": 1975,
+  "mb": 1976,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Oumou Sangaré|Moussolou": {
+  "seed": 1989,
+  "mb": 1991,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Pansy Division|Undressed": {
+  "seed": 1993,
+  "mb": 1991,
+  "note": "première date MusicBrainz : maquette, promo ou édition sans label"
+ },
+ "Pas Band|4 Through the Sap": {
+  "seed": 1994,
+  "mb": 1993,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Pharoah Sanders|Promises": {
+  "seed": 2021,
+  "mb": 2020,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Piramis|Piramis": {
+  "seed": 1977,
+  "mb": 1980,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Positive Black Soul|Salaam": {
+  "seed": 1996,
+  "mb": 1995,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Progres 2|Mozek": {
+  "seed": 1984,
+  "mb": 2009,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Project Pablo|I Want to Believe": {
+  "seed": 2016,
+  "mb": 2015,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "R. Stevie Moore|Phonography": {
+  "seed": 1976,
+  "mb": 1978,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "RC Succession|Covers": {
+  "seed": 1988,
+  "mb": 1990,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Ralph Towner|Solstice": {
+  "seed": 1975,
+  "mb": 1974,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Ravi Shankar|West Meets East": {
+  "seed": 1967,
+  "mb": 1966,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Ray Conniff|'s Wonderful!": {
+  "seed": 1956,
+  "mb": 1988,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Republika|Nowe sytuacje": {
+  "seed": 1983,
+  "mb": 1982,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Reverend Horton Heat|Smoke 'em If You Got 'em": {
+  "seed": 1990,
+  "mb": 1991,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Rikki Ililonga|Dark Sunrise": {
+  "seed": 1975,
+  "mb": 2010,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Rudresh Mahanthappa|Kinsmen": {
+  "seed": 2008,
+  "mb": 2009,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Salil Chowdhury|Madhumati": {
+  "seed": 1958,
+  "mb": 1976,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Seiko Ito|Mess/Age": {
+  "seed": 1989,
+  "mb": 1995,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Seo Taiji and Boys|Seo Taiji and Boys II": {
+  "seed": 1993,
+  "mb": 1992,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Shut Up and Dance|Death Is Not the End": {
+  "seed": 1992,
+  "mb": 1991,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Silly Fools|Mint": {
+  "seed": 1999,
+  "mb": 2000,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Socrates Drank the Conium|Taste of Conium": {
+  "seed": 1973,
+  "mb": 1972,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Solaris|Marsbéli krónikák": {
+  "seed": 1984,
+  "mb": 1983,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Soulwax|Much Against Everyone's Advice": {
+  "seed": 1998,
+  "mb": 1999,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Sugar Minott|Black Roots": {
+  "seed": 1979,
+  "mb": 1980,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Tabu Ley Rochereau|Muzina": {
+  "seed": 1984,
+  "mb": 1994,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Takako Minekawa|Roomic Cube": {
+  "seed": 1997,
+  "mb": 1996,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "The Balfa Brothers|The Balfa Brothers Play Traditional Cajun Music": {
+  "seed": 1965,
+  "mb": 1967,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "The Bangles|Different Light": {
+  "seed": 1986,
+  "mb": 1985,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "The Idan Raichel Project|The Idan Raichel Project": {
+  "seed": 2002,
+  "mb": 2006,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "The Pastels|Mobile Safari": {
+  "seed": 1995,
+  "mb": 1994,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "The Roosters|Good Dreams": {
+  "seed": 1984,
+  "mb": 1995,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "The Scabs|Royalty in Exile": {
+  "seed": 1987,
+  "mb": 1990,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "The Street Sliders|Slider Joint": {
+  "seed": 1983,
+  "mb": 1986,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "The X-Ecutioners|Built from Scratch": {
+  "seed": 2002,
+  "mb": 2001,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Timpuri Noi|Timpuri Noi": {
+  "seed": 1993,
+  "mb": 1992,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Tinariwen|Aman Iman: Water Is Life": {
+  "seed": 2007,
+  "mb": 2006,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Tinariwen|Amassakoul": {
+  "seed": 2004,
+  "mb": 2003,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Too Short|Life Is...Too Short": {
+  "seed": 1988,
+  "mb": 1989,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Tormentor (HU)|Anno Domini": {
+  "seed": 1989,
+  "mb": 1988,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Trabant (HU)|Trabant": {
+  "seed": 1984,
+  "mb": 2024,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Tshala Muana|Mutuashi": {
+  "seed": 1988,
+  "mb": 2003,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Vama Veche|Vama Veche": {
+  "seed": 1997,
+  "mb": 1999,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Victoria Spivey|Woman Blues!": {
+  "seed": 1961,
+  "mb": 1962,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Visací zámek|Visací zámek": {
+  "seed": 1990,
+  "mb": 1995,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Wanda Jackson|The Party Ain't Over": {
+  "seed": 2011,
+  "mb": 2010,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Youth of Today|Break Down the Walls": {
+  "seed": 1986,
+  "mb": 1987,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Zaïko Langa Langa|Zaïko Langa Langa": {
+  "seed": 1974,
+  "mb": 1976,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Zen (TR)|Bakırköy Akıl Hastanesi'nde": {
+  "seed": 1999,
+  "mb": 1998,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Zounds|The Curse of Zounds": {
+  "seed": 1981,
+  "mb": 1982,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "dBridge|Move Way": {
+  "seed": 2014,
+  "mb": 2013,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Đen Vâu|Show của Đen": {
+  "seed": 2019,
+  "mb": 2021,
+  "note": "MusicBrainz n'a que des rééditions"
+ },
+ "İbrahim Tatlıses|Ayağında kundura": {
+  "seed": 1975,
+  "mb": 1977,
+  "note": "MusicBrainz n'a que des rééditions"
+ }
+}

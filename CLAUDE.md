@@ -71,7 +71,8 @@ ne pas oublier :
   membres officiels et durables (une choriste ou une invitée ne rend pas un groupe mixte) ; un collectif aux membres
   changeants, hommes et femmes selon les albums, est `fx`. On classe l'artiste, pas le personnage (groupe virtuel, drag).
 - Tout nouveau sous-genre, famille ou classement a sa traduction dans chaque `data/i18n/<code>.json`.
-- Après une reconstruction, relire `data/reports/build-warnings.txt` et vérifier que
+- Après une reconstruction, relire `data/reports/build-warnings.txt` (un écart d'année examiné et gardé va dans
+  `data/year-checks.json`, une année fausse se corrige dans la seed) et vérifier que
   `data/reports/charts-artistes-absents.tsv` reste vide (hors compilations).
 - Ne jamais contourner un site qui bloque l'accès automatisé (RateYourMusic, NPR…).
 

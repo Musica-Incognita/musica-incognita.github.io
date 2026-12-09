@@ -159,6 +159,7 @@ l'adresse de la fiche disparue à `ROUTE_ALIASES` (`build.py`).
 |---|---|
 | `data/i18n/en.json` | Traduction anglaise des familles, sous-genres (nom et description), pays et noms de classements, par identifiant. Un sous-genre sans traduction s'affiche en français et est signalé dans `build-warnings.txt` |
 | `data/chart-years.json` | Années des albums classés que les sources ne donnent pas (clé `Artiste\|Titre`) |
+| `data/year-checks.json` | Écarts d'année seed / MusicBrainz déjà examinés (clé `Artiste\|Titre` : `seed`, `mb`, `note`) : plus signalés dans `build-warnings.txt` tant que ces deux années ne changent pas |
 | `data/overrides.json` (facultatif) | Corrections par artiste : `{"identifiant-artiste": {"country": "FR", "g": "f", "mbid": "…", "note": "…"}}`. `country` et `g` (composition) priment sur les seeds ; `mbid` impose l'identifiant MusicBrainz (`null` : ne pas identifier), lu par `enrich.py` (relancer `enrich.py mb export` : `mb` va chercher un identifiant absent des résultats de recherche) ; `note` : la raison |
 | `CHART_ARTIST_ALIASES` (`build.py`) | Noms d'artistes des classements différents de ceux de la base (table unique, utilisée aussi par `canon.py`) |
 | `ROUTE_ALIASES` (`build.py`) | Anciennes adresses (identifiant renommé, fiche fusionnée) : la nouvelle page y est aussi écrite et l'application corrige l'adresse. Une entrée par renommage d'un artiste, d'un sous-genre ou d'une famille dont des liens ont pu circuler |

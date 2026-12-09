@@ -317,11 +317,12 @@ def composition(g, m):
 GROUP_TYPES = {"Group", "Orchestra", "Choir"}  # types MusicBrainz compatibles avec « [groupe] »
 
 
-def merge_mb(a, m, disc, warn):
+def merge_mb(a, m, disc, warn, checked=None):
     """Ajoute à l'artiste les données MusicBrainz (m : son entrée de data/cache/musicbrainz.json, vide s'il n'est pas
     identifié ; disc : albums studio par MBID). La nature écrite dans les seeds (« [solo] », « [groupe] ») prime sur
     celle de MusicBrainz, et un désaccord est signalé (homonyme probable : voir « mbid » dans overrides.json) ; la
-    nature d'une ligne « * solo » ou « * groupe » (ajout depuis un classement) n'est qu'un repli."""
+    nature d'une ligne « * solo » ou « * groupe » (ajout depuis un classement) n'est qu'un repli. Un écart d'année
+    déjà examiné (checked : data/year-checks.json, clé « Artiste|Titre », mêmes années seed et MB) n'est plus signalé."""
     seed = a.pop("seedType", None)
     if not m.get("mbid"):
         return
@@ -353,7 +354,9 @@ def merge_mb(a, m, disc, warn):
         hit = (m.get("albums") or {}).get(alb["t"])
         if hit:
             alb["v"] = 1
-            if hit.get("y") and alb.get("y") and abs(hit["y"] - alb["y"]) >= 1 and not alb.get("k"):
+            seen = (checked or {}).get(f"{a['name']}|{alb['t']}") or {}
+            if hit.get("y") and alb.get("y") and abs(hit["y"] - alb["y"]) >= 1 and not alb.get("k") \
+                    and (seen.get("seed"), seen.get("mb")) != (alb["y"], hit["y"]):
                 warn(f"année différente pour {a['name']} – {alb['t']}: seed {alb['y']} / MB {hit['y']}")
             if hit.get("id"): alb["mb"] = hit["id"]
 
@@ -380,7 +383,7 @@ def site_version():
 def data_date():
     """Date de la dernière modification des données (seeds, caches, traductions) : date du dernier commit qui les
     touche, ou aujourd'hui si elles ont des changements non committés. Affichée sur la page « À propos »."""
-    paths = ["data/seeds", "data/cache", "data/i18n", "data/chart-years.json"]
+    paths = ["data/seeds", "data/cache", "data/i18n", "data/chart-years.json", "data/year-checks.json"]
     try:
         run = lambda *a: subprocess.run(["git", *a, "--", *paths], cwd=ROOT, capture_output=True, text=True, check=True).stdout.strip()
         if not run("status", "--porcelain"):
@@ -915,11 +918,12 @@ def main():
     mb = load_json(CACHE / "musicbrainz.json", {})
     disc = load_json(CACHE / "raw" / "mb_disc.json", {})  # nombre d'albums studio par MBID (enrich.py mbdisc)
     ov = load_json(OVERRIDES, {})
+    year_checks = load_json(ROOT / "data" / "year-checks.json", {})  # écarts d'année déjà examinés
 
     # --- Enrichissement MusicBrainz ------------------------------------------------
     for a in artists.values():
         o = ov.get(a["id"], {})
-        merge_mb(a, mb.get(a["id"]) or {}, disc, warn)
+        merge_mb(a, mb.get(a["id"]) or {}, disc, warn, year_checks)
         if o.get("country"): a["country"] = o["country"]
         if "g" in o: a["g"] = o["g"]
 
