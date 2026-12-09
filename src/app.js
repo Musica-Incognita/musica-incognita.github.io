@@ -61,6 +61,7 @@ function applyLang() {
     document.querySelectorAll(`[data-i18n-${a}]`).forEach(e => e.setAttribute(a, T(e.dataset[d]))));
   // numéro de version (site_version() dans build.py) au survol du nom du site
   if (DB.stats.version) $('#brand').title = `Musica Incognita · ${T('header.version', { v: DB.stats.version })}`;
+  $('#setver').textContent = DB.stats.version ? T('header.version', { v: DB.stats.version }) : '';
   document.querySelectorAll('#langsw button').forEach(b => { b.classList.toggle('on', b.dataset.l === LANG); b.setAttribute('aria-pressed', b.dataset.l === LANG); });
 }
 // sélecteur de langue : un bouton par langue (code), nom de la langue dans sa propre langue au survol
@@ -863,7 +864,7 @@ $('#langsw').addEventListener('click', e => { const l = e.target.closest('button
   if (!l || l === LANG) return;
   loadLang(l).then(() => { LANG = l; store.set('mi-lang', LANG); applyLang(); buildIdx(); render(); })
     .catch(() => { /* fichier de langue injoignable (hors ligne) : la langue actuelle reste */ }); });
-// menu « Paramètres » (roue dentée de l'en-tête) : thème et langue ; reste ouvert après un choix (plusieurs réglages à
+// menu « Paramètres » (roue dentée de l'en-tête) : thème et langue, puis « À propos » et numéro de version ; reste ouvert après un choix (plusieurs réglages à
 // la suite), fermé par Échap (focus rendu au bouton), un clic ou le focus ailleurs
 const setBtn = $('#settings'), setMenu = $('#setmenu');
 function settingsOpen(on, focus) {
@@ -874,6 +875,7 @@ function settingsOpen(on, focus) {
 setBtn.addEventListener('click', e => settingsOpen(!setMenu.classList.contains('open'), e.detail === 0));
 setMenu.parentNode.addEventListener('keydown', e => { if (e.key === 'Escape' && setMenu.classList.contains('open')) { e.stopPropagation(); settingsOpen(false, true); } });
 document.addEventListener('click', e => { if (e.target.isConnected && !setMenu.parentNode.contains(e.target)) settingsOpen(false); });
+setMenu.addEventListener('click', e => { if (e.target.closest('a')) settingsOpen(false); });  // « À propos » : la page change
 document.addEventListener('focusin', e => { if (!setMenu.parentNode.contains(e.target)) settingsOpen(false); });
 // thème : automatique (suit le système), clair ou sombre ; le choix est mémorisé (mi-theme, absent = automatique)
 const darkMq = matchMedia('(prefers-color-scheme: dark)');

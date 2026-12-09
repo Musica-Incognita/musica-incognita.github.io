@@ -126,8 +126,9 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
   ouvert (`aria-expanded`).
 - Menu flottant `.setmenu` sous le bouton, aligné à droite, marges `--s-3` : grille de deux colonnes, une ligne
   `.setrow` par réglage (libellé Inter 600 `--t-sm` en `--mut`, contrôle segmenté `.lsw.sz-sm` aligné à droite).
-  Réglages : thème, langue (d'autres à venir).
-- Reste ouvert après un choix ; fermé par Échap (focus rendu au bouton), un clic ou le focus ailleurs. Au clavier,
+  Réglages : thème, langue (d'autres à venir). Pied `.setfoot` sous un filet `--line` : lien « À propos » et numéro
+  de version (`--mut`), `--t-sm`.
+- Reste ouvert après un choix (fermé en suivant « À propos ») ; fermé par Échap (focus rendu au bouton), un clic ou le focus ailleurs. Au clavier,
   l'ouverture met le focus sur le premier réglage actif.
 
 ### Lien-bouton `.all`

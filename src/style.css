@@ -202,6 +202,9 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 .setrow{display:contents}
 .setrow>span{color:var(--mut);font:var(--fw-semibold) var(--t-sm)/var(--lh-none) var(--txt)}
 .setrow .lsw{justify-self:end}
+/* pied du menu : « À propos » et numéro de version, sous un filet */
+.setfoot{grid-column:1/-1;display:flex;justify-content:space-between;gap:var(--s-4);padding-top:var(--s-3);border-top:var(--bw) solid var(--line);font-size:var(--t-sm)}
+.setfoot span{color:var(--mut)}
 #sugg a,.ms .dd label,.ms .dd .none{padding:var(--item-p,var(--s-2));border-radius:var(--r-sm);color:var(--fg);font-size:var(--t-ui)}
 #sugg a{display:block}
 .ms .dd label{display:flex;gap:var(--s-2);align-items:center;margin:0;cursor:pointer}

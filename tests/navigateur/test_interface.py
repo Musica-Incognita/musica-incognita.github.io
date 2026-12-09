@@ -74,6 +74,12 @@ class Interface(PageTest):
         btn.click()
         p.click("#main h1, #main h2")
         expect(menu).to_be_hidden()
+        # numéro de version, et « À propos » qui ferme le menu en changeant de page
+        btn.click()
+        expect(p.locator("#setver")).to_have_text(re.compile(r"^Version \d+\.\d+\.\d+$"))
+        p.click("#setmenu a")
+        expect(p).to_have_url(re.compile(r"/a-propos/"))
+        expect(menu).to_be_hidden()
         # au clavier : Entrée l'ouvre et met le focus sur le réglage actif
         btn.focus()
         p.keyboard.press("Enter")
