@@ -191,7 +191,7 @@ Licences : `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`, `OFL-Righ
 |---|---|
 | `h2` (titre de page) | Archivo 800, `--t-2xl`, `--lh-tight`, `--tr-display` |
 | `h3` (section) | Archivo 700, `--t-lg`, `--lh-snug`, `--tr-title`, marge haute `--s-7` ; un `<small>` éventuel en Inter 400 `--t-ui` `--mut` |
-| Titre du site | Righteous 400 (`--brand-font`), `--t-brand` (30 px), interligne 1, sur deux lignes, vinyle `--logo-size` (56 px), aligné à gauche sur le contenu de la colonne des filtres (marge `--s-6`) ; en-tête de 80 px ; version au survol (`title`) |
+| Titre du site | Righteous 400 (`--brand-font`), `--t-brand` (30 px), interligne 1, sur deux lignes, vinyle `--logo-size` (56 px), aligné à gauche sur le contenu de la colonne des filtres (marge `--s-6`) ; en-tête de 80 px |
 | `p.lead` (chapeau) | `--t-lead`, `--text-w` (72 caractères) de large au plus |
 | Titre de groupe | Inter 600 `--t-sm` : libellés des filtres (`--fg`), en-têtes de tableau et sous-titres d'infobox (`--mut`) |
 | `.sub-t`, `.hat` (sous-titre, introduction de liste) | `--t-ui`, `--mut` |

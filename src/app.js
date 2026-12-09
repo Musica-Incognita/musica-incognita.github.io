@@ -59,8 +59,7 @@ function applyLang() {
   document.querySelectorAll('[data-i18n]').forEach(e => { e.textContent = T(e.dataset.i18n); });
   [['placeholder', 'i18nPlaceholder'], ['title', 'i18nTitle'], ['aria-label', 'i18nAriaLabel']].forEach(([a, d]) =>
     document.querySelectorAll(`[data-i18n-${a}]`).forEach(e => e.setAttribute(a, T(e.dataset[d]))));
-  // numéro de version (site_version() dans build.py) au survol du nom du site
-  if (DB.stats.version) $('#brand').title = `Musica Incognita · ${T('header.version', { v: DB.stats.version })}`;
+  // numéro de version (site_version() dans build.py), dans le menu « Paramètres »
   $('#setver').textContent = DB.stats.version ? T('header.version', { v: DB.stats.version }) : '';
   document.querySelectorAll('#langsw button').forEach(b => { b.classList.toggle('on', b.dataset.l === LANG); b.setAttribute('aria-pressed', b.dataset.l === LANG); });
 }
@@ -359,7 +358,7 @@ function aboutPage() {
     [ext('https://github.com/twitter/twemoji', T('about.flags')), 'CC BY 4.0'],
     [T('about.fonts'), 'SIL OFL 1.1']];
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › ${T('common.about')}</div>
-  <h2>${T('common.about')}</h2><div class="sub-t">${T('common.sources_and_licenses')}${s.version ? ` · ${T('header.version', { v: s.version })}` : ''}</div>
+  <h2>${T('common.about')}</h2>
   <p class="lead wide">${T('about.intro', { subgenres: s.subgenres, artists: s.artists })}</p>
   <h3>${T('about.sources')}</h3>
   <table class="wt"><tr><th>${T('about.source')}</th><th>${T('about.used_for')}</th><th>${T('common.license')}</th></tr>

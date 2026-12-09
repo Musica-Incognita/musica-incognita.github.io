@@ -79,13 +79,13 @@ Capture : [web-classement.png](captures/web-classement.png), [mobile-classement.
    rangées puis « Afficher les N autres » (`data-rows="3"`).
 
 ## À propos `#/a-propos`
-1. Bandeau `.ph` : fil d'Ariane, « À propos », « Sources et licences · Version x.y.z ». Introduction `.lead.wide`
+1. Bandeau `.ph` : fil d'Ariane, « À propos » (sans sous-titre). Introduction `.lead.wide`
    sur toute la largeur.
 2. Paragraphe `p.lead` présentant le projet (chiffres tirés de la base).
 3. Tableaux `table.wt` : sources (MusicBrainz, Wikipédia, gueuleuses.com, liens d'écoute), classements d'albums (lien
    vers chaque liste, adresse dans `CHART_URL` de `scripts/build.py`), licences.
 
-Liens vers cette page : pied de page de toutes les pages (`.foot-nav`) et note du bandeau d'accueil. Numéro de version au survol du nom du site dans l'en-tête (« Musica Incognita · Version x.y.z » : `stats.version`, calculé par `site_version()` dans `build.py` à partir des tags git). Pas
+Liens vers cette page : pied de page de toutes les pages (`.foot-nav`) et note du bandeau d'accueil. Numéro de version dans le menu « Paramètres » (« Version x.y.z » : `stats.version`, calculé par `site_version()` dans `build.py` à partir des tags git). Pas
 d'explication du calcul du classement ici non plus.
 
 ## API `#/api` (`/api/`)

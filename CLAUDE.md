@@ -114,7 +114,7 @@ ne pas oublier :
   de « Musica Incognita » : à retélécharger avec `text=` si le nom change) (`src/static/assets/fonts/*.woff2`, `@font-face` en tête de `src/style.css`,
   licence OFL) : pas de Google Fonts ni d'autre requête vers un tiers. Une graisse ou un alphabet en plus se
   télécharge depuis l'API Google Fonts (CSS2, agent utilisateur générique) et s'ajoute aux `@font-face`.
-- Numéro de version x.y.z au survol du nom du site (`#brand`, attribut `title`), dans le menu « Paramètres » et sous le titre de « À propos », calculé par `site_version()`
+- Numéro de version x.y.z dans le menu « Paramètres » (`#setver`), calculé par `site_version()`
   dans `build.py` (`stats.version`) : x.y = dernier tag git `vX.Y.0` (v1.0.0 = passage sur GitHub Pages), z = commits
   depuis ce tag. Nouvelle fonctionnalité notable : tag annoté `vX.(Y+1).0` sur son commit, poussé (`git push origin <tag>`).
 - Icônes de composition en SVG (`ICO`), pas en caractères Unicode (alignement).
