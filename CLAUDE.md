@@ -49,7 +49,8 @@ Mettre ces documents à jour avec le code.
   l'entrée dans `lists` de `main()`, puis l'identifiant dans `CHART_LISTS` (et `CHART_WEIGHT` si liste de genre ;
   la liste des meilleures ventes compte comme un classement normal, par choix de l'utilisateur) de `build.py`.
 - `scripts/enrich.py` : MusicBrainz (lent : limite de débit, beaucoup de 503 ; `MB_GAP`, `MB_SCOPE`). Étapes :
-  `mb mbrg export mbdisc`. Un échec réseau lève `NetworkError` et n'est jamais mis en cache (seuls une réponse ou un
+  `mb mbrg export mbdisc wiki` (`wiki` : articles Wikipédia des artistes par Wikidata, après `export`,
+  requêtes SPARQL en POST ; `data/cache/wikidata.json`, servis par langue dans `assets/i18n/<code>.js`). Un échec réseau lève `NetworkError` et n'est jamais mis en cache (seuls une réponse ou un
   404 le sont) ; `--retry-empty` redemande les entrées vides. Un homonyme mal choisi se corrige par `"mbid"`
   (identifiant imposé, ou `null`) dans `data/overrides.json` ; `[groupe]` / `[solo]` des seeds priment sur le type
   MusicBrainz. ListenBrainz n'est pas utilisé (jeton requis, choix de l'utilisateur) : ne pas le proposer. Le lancer en tâche de fond ; il est incrémental.

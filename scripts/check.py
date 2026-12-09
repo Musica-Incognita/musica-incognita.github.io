@@ -216,7 +216,7 @@ def unpack_check(site, base):
     got = json.loads(H.unescape(re.search(r"<body>(.*)</body>", out, re.S).group(1)))
     db = json.loads((ROOT / "data" / "db.json").read_text(encoding="utf-8"))
     for a in db["artists"]:
-        for k in ("mbid", "disc"):
+        for k in ("mbid", "disc", "wiki"):  # articles Wikipédia : servis par langue
             a.pop(k, None)
         for x in a["albums"]:
             x.pop("mb", None); x.pop("v", None)

@@ -47,6 +47,27 @@ class Langues(PageTest):
         self.assertEqual(t("[T('common.n_artists', { n: 1 }), T('common.n_artists', { n: 1234 })]"), ["1 artist", "1,234 artists"])
         self.assertEqual(t("andList(['a', 'b', 'c'])"), "a, b, and c")
 
+    def test_lien_wikipedia_dans_la_langue_sinon_en_anglais(self):
+        p = self.page
+        lien = p.locator(".infobox a[hreflang]")
+        self.open("/a/the-beatles/?lang=fr")
+        expect(lien).to_have_attribute("href", "https://fr.wikipedia.org/wiki/The_Beatles")
+        expect(lien).to_have_text("The Beatles")
+        # pas d'article en français : l'article anglais, langue signalée
+        self.open("/a/nadja/?lang=fr")
+        expect(lien).to_have_attribute("href", "https://en.wikipedia.org/wiki/Nadja_(band)")
+        expect(p.locator(".infobox td:has(a[hreflang]) small")).to_have_text("(anglais)")
+        self.choose_lang("en")
+        expect(lien).to_have_attribute("href", "https://en.wikipedia.org/wiki/Nadja_(band)")
+        expect(p.locator(".infobox td:has(a[hreflang]) small")).to_have_count(0)
+        # en anglais, article en français seulement : celui-ci, langue signalée
+        self.open("/a/partyraiser/?lang=en")
+        expect(lien).to_have_attribute("href", "https://fr.wikipedia.org/wiki/Wesley_van_Swol")
+        expect(p.locator(".infobox td:has(a[hreflang]) small")).to_have_text("(French)")
+        # sans article : pas de ligne
+        self.open("/a/the-faces/?lang=en")
+        expect(lien).to_have_count(0)
+
     def test_langue_du_navigateur_inconnue_langue_par_defaut(self):
         ctx = self.browser.new_context(locale="de-DE")
         self.addCleanup(ctx.close)

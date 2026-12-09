@@ -314,6 +314,19 @@ def composition(g, m):
     return ""
 
 
+def wiki_articles(a, items, warn):
+    """Articles Wikipédia {langue: titre} de l'artiste a, d'après les éléments Wikidata de son MBID (enrich.py wiki).
+    Plusieurs éléments (erreur de Wikidata) : celui dont l'année de naissance ou de création est celle de l'artiste à
+    deux ans près, s'il est seul ; sinon aucun, et c'est signalé."""
+    if len(items) > 1:
+        y = a.get("begin")
+        items = [e for e in items if y and e.get("year") and abs(e["year"] - y) <= 2]
+        if len(items) != 1:
+            warn(f"Wikidata : plusieurs éléments pour le MBID de « {a['name']} », aucun retenu (« wiki » dans overrides.json)")
+            return None
+    return items[0]["wiki"] if items else None
+
+
 GROUP_TYPES = {"Group", "Orchestra", "Choir"}  # types MusicBrainz compatibles avec « [groupe] »
 
 
@@ -750,6 +763,21 @@ def pages(db):
     return out
 
 
+def wiki_links(artists, code):
+    """Article Wikipédia de chaque artiste pour la langue code, dans l'ordre des artistes de la base (même numéro que
+    dans assets/db.js) : titre dans cette langue, sinon ["en", titre] en anglais, sinon dans une autre langue du site
+    (["fr", titre]…) ; 1 à la place du titre quand c'est le nom de l'artiste, 0 sans article."""
+    out = []
+    for a in artists:
+        w = a.get("wiki") or {}
+        l = code if code in w else "en" if "en" in w else next(iter(w), None)
+        t = 1 if l and w[l] == a["name"] else w.get(l, 0)
+        out.append(t if l in (code, None) else [l, t])
+    while out and out[-1] == 0:
+        out.pop()
+    return out
+
+
 def write_site(payload, db):
     """Site complet dans _site/, vidé puis reconstruit à chaque fois :
     - src/static/ copié tel quel (polices, logo, icônes, manifeste, images d'aperçu, favicon) ;
@@ -782,7 +810,7 @@ def write_site(payload, db):
         tr = {} if code == DATA_LANG else {k: {**db["i18n"].get(DEFAULT_LANG, {}).get(k, {}), **db["i18n"].get(code, {}).get(k, {})}
                                             for k in I18N_KINDS}
         pack = {"name": d["_lang"]["name"], "locale": d["_lang"]["locale"], "ui": ui[code],
-                "data": {k: tr.get(k, {}) for k in I18N_KINDS}}
+                "data": {k: tr.get(k, {}) for k in I18N_KINDS}, "wiki": wiki_links(db["artists"], code)}
         files[f"i18n/{code}.js"] = (f"(window.MI_I18N = window.MI_I18N || {{}})[{json.dumps(code)}] = "
                                     + json.dumps(pack, ensure_ascii=False, separators=(",", ":")) + ";\n")
     (out / "i18n").mkdir()
@@ -864,7 +892,8 @@ def fill_i18n(page, ui):
 def compact(db):
     """Version allégée de la base du site (assets/db.js) (data/db.json reste complet).
 
-    - retire les champs que la page n'utilise pas : identifiants MusicBrainz (artistes, albums),
+    - retire les champs que la page n'utilise pas : identifiants MusicBrainz (artistes, albums), articles Wikipédia
+      (servis avec la langue, assets/i18n/<code>.js),
       album vérifié (v), score moyen du classement (m), compteurs MusicBrainz des stats ;
     - désigne les artistes par leur numéro (position dans artists) : artistes proches, artistes
       des sous-genres, artiste d'un album du classement (dont le nom crédité devient inutile) ;
@@ -887,7 +916,7 @@ def compact(db):
         return r
     artists = []
     for a in db["artists"]:
-        d = {k: v for k, v in a.items() if k not in ("mbid", "disc")}
+        d = {k: v for k, v in a.items() if k not in ("mbid", "disc", "wiki")}
         if d.get("type") in TYPE_CODE:
             d["type"] = TYPE_CODE[d["type"]]
         if d["id"] == slug(d["name"]):
@@ -919,6 +948,7 @@ def main():
     disc = load_json(CACHE / "raw" / "mb_disc.json", {})  # nombre d'albums studio par MBID (enrich.py mbdisc)
     ov = load_json(OVERRIDES, {})
     year_checks = load_json(ROOT / "data" / "year-checks.json", {})  # écarts d'année déjà examinés
+    wikidata = load_json(CACHE / "wikidata.json", {})  # articles Wikipédia par MBID (enrich.py wiki)
 
     # --- Enrichissement MusicBrainz ------------------------------------------------
     for a in artists.values():
@@ -926,6 +956,10 @@ def main():
         merge_mb(a, mb.get(a["id"]) or {}, disc, warn, year_checks)
         if o.get("country"): a["country"] = o["country"]
         if "g" in o: a["g"] = o["g"]
+        # articles Wikipédia {langue: titre} : ceux de l'élément Wikidata de son MBID ; « wiki » dans overrides.json
+        # les impose ({langue: titre}) ou les retire (null)
+        wiki = o["wiki"] if "wiki" in o else wiki_articles(a, wikidata.get(a.get("mbid") or "", []), warn)
+        if wiki: a["wiki"] = dict(sorted(wiki.items()))
 
     # badges des classements : posés par aggregate_charts() à partir de data/cache/charts.json (canon.json ne sert
     # qu'à enrich.py, pour choisir les artistes à vérifier)
@@ -969,7 +1003,7 @@ def main():
     out_artists = []
     for a in sorted(artists.values(), key=lambda a: a["order"]):
         d = {k: a[k] for k in ("id", "name", "country", "g", "albums", "subs", "sim")}
-        for k in ("begin", "type", "mbid"):
+        for k in ("begin", "type", "mbid", "wiki"):
             if a.get(k) is not None: d[k] = a[k]
         out_artists.append(d)
     used = sorted({a["country"] for a in artists.values()})

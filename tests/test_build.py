@@ -224,6 +224,40 @@ class TestTables(unittest.TestCase):
             self.assertNotIn(new, build.ROUTE_ALIASES)  # pas de chaîne d'alias
 
 
+class TestWikipedia(unittest.TestCase):
+    """Articles Wikipédia : choix de l'élément Wikidata (wiki_articles) et liens servis par langue (wiki_links)."""
+
+    def test_un_seul_element(self):
+        self.assertEqual(build.wiki_articles({"name": "X"}, [{"q": "Q1", "wiki": {"en": "X"}, "year": 1990}], [].append), {"en": "X"})
+        self.assertIsNone(build.wiki_articles({"name": "X"}, [], [].append))
+
+    def test_plusieurs_elements_departages_par_l_annee(self):
+        # erreur de Wikidata : le MBID de Neil Young est aussi sur l'élément du physicien Thomas Young
+        items = [{"q": "Q633", "wiki": {"en": "Neil Young"}, "year": 1945},
+                 {"q": "Q25820", "wiki": {"en": "Thomas Young (scientist)"}, "year": 1773}]
+        warns = []
+        self.assertEqual(build.wiki_articles({"name": "Neil Young", "begin": 1945}, items, warns.append), {"en": "Neil Young"})
+        self.assertEqual(warns, [])
+        # année inconnue, ou deux éléments plausibles : aucun lien, signalé
+        self.assertIsNone(build.wiki_articles({"name": "Neil Young"}, items, warns.append))
+        items[1]["year"] = 1946
+        self.assertIsNone(build.wiki_articles({"name": "Neil Young", "begin": 1945}, items, warns.append))
+        self.assertEqual(len(warns), 2)
+
+    def test_langue_choisie_sinon_anglais_sinon_autre(self):
+        arts = [{"name": "A", "wiki": {"en": "A", "fr": "A (groupe)"}}, {"name": "B", "wiki": {"en": "B (band)"}},
+                {"name": "C", "wiki": {"fr": "C"}}, {"name": "D"}, {"name": "E"}]
+        self.assertEqual(build.wiki_links(arts, "fr"), ["A (groupe)", ["en", "B (band)"], 1])  # 0 finaux retirés
+        self.assertEqual(build.wiki_links(arts, "en"), [1, "B (band)", ["fr", 1]])
+        # numéros alignés sur les artistes : un artiste sans article au milieu vaut 0
+        self.assertEqual(build.wiki_links(arts[3:4] + arts[:1], "en"), [0, 1])
+
+    def test_pas_dans_la_base_compacte(self):
+        db = json.loads((ROOT / "data" / "db.json").read_text(encoding="utf-8"))
+        self.assertTrue(any("wiki" in a for a in db["artists"]))
+        build.compact(db)  # retiré de assets/db.js (servi par langue) : sinon compact() refuserait ce champ inconnu
+
+
 class TestCompact(unittest.TestCase):
     """compact() : ce que la page reçoit (assets/db.js). unpack() est testé dans le navigateur par check.py."""
 

@@ -346,6 +346,7 @@ function aboutPage() {
   const src = [
     [ext('https://musicbrainz.org/', 'MusicBrainz'), T('about.use_musicbrainz'), 'CC0'],
     [ext('https://en.wikipedia.org/wiki/List_of_best-selling_albums', 'Wikipedia'), T('about.use_wikipedia'), 'CC BY-SA 4.0'],
+    [ext('https://www.wikidata.org/', 'Wikidata'), T('about.use_wikidata'), 'CC0'],
     [ext('https://gueuleuses.com/', 'gueuleuses.com'), T('about.use_gueuleuses'), '—'],
     ['Spotify, Tidal', T('about.use_streaming'), '—']];
   const lic = [
@@ -702,12 +703,24 @@ function artistPage(id) {
    ${a.begin ? `<tr><th>${a.type === 'Person' ? T('artist.born') : T('artist.active_since')}</th><td>${a.begin}</td></tr>` : ''}
    <tr><th>${T('artist.genres')}</th><td>${a.subs.map(sLink).join('<br>')}</td></tr>
    <tr><th>${fams.length > 1 ? T('artist.families') : T('common.family')}</th><td>${fams.map(x => `<a href="#/f/${x}">${esc(F[x].name)}</a>`).join(', ')}</td></tr>
+   ${wikiRow(a)}
   </table>
   <p class="lead"><b>${esc(a.name)}</b> ${T(isGroup(a) ? 'artist.lead_band' : a.g === 'f' ? 'artist.lead_woman' : 'artist.lead_man', { n: a.subs.length, country: esc(country(a.country)), scenes: andList(a.subs.map(sLink)) })}</p>
   <h3>${T('artist.where_to_start')}</h3>
   <ol class="al">${start.concat(more).map(albLi).join('')}</ol>
   ${near.length ? `<h3>${T('artist.related_artists')}</h3>${inl(near.map(x => `${aLink(x.a)} <small title="${esc(x.why.split('').map(w => WHY()[w]).join(' + '))}">(${esc(S[x.a.subs[0]].name)})</small>`))}` : ''}
   ${scene.length ? `<h3>${T('artist.same_scene')}</h3>${inl(scene.map(x => `${aLink(x.a)} <small>(${esc(country(x.a.country))})</small>`))}` : ''}`;
+}
+
+// article Wikipédia (Wikidata, par l'identifiant MusicBrainz ; build.py wiki_links()) : dans la langue choisie, sinon
+// en anglais, sinon dans une autre langue du site, signalée après le titre
+function wikiRow(a) {
+  const w = PACK.wiki[DB.artists.indexOf(a)];
+  if (!w) return '';
+  const [l, t] = Array.isArray(w) ? w : [LANG, w], title = t === 1 ? a.name : t;
+  const url = `https://${l}.wikipedia.org/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}`;
+  const other = l === LANG ? '' : ` <small>(${esc(new Intl.DisplayNames(LOCALE, { type: 'language' }).of(l))})</small>`;
+  return `<tr><th>${T('artist.wikipedia')}</th><td>${ext(url, esc(title)).replace('<a ', `<a hreflang="${l}" lang="${l}" `)}${other}</td></tr>`;
 }
 
 function render() {

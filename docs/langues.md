@@ -50,6 +50,7 @@ données (`DATA_LANG`) sont fixées en tête de `scripts/build.py`.
 2. `data/i18n/<code>.json` : même structure que `data/i18n/en.json` (familles, sous-genres, pays, classements).
 3. `python3 scripts/check.py` : traductions complètes (« Traductions de l'interface », « traductions manquantes »
    des données), puis vérification visuelle avec `?lang=<code>`.
-4. Au-delà de trois ou quatre langues, le sélecteur en boutons ne tiendra plus dans l'en-tête (surtout sur mobile) :
-   le remplacer alors par un menu.
-5. L'API (`docs/api.md`) ajoute d'elle-même une clé par langue des données à ses textes traduits.
+4. Au-delà de cinq ou six langues, le sélecteur en boutons ne tiendra plus dans le menu « Paramètres » : le
+   remplacer alors par une liste.
+5. `python3 scripts/enrich.py wiki` : les articles Wikipédia des artistes dans la nouvelle langue (lien de la fiche).
+6. L'API (`docs/api.md`) ajoute d'elle-même une clé par langue des données à ses textes traduits.
