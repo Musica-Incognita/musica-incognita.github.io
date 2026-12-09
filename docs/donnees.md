@@ -111,7 +111,10 @@ Champs d'une ligne d'artiste :
 - **composition** : voir [Conventions](#conventions).
 - **albums** : `Titre (année)` ou `Titre (année, compil|live|EP|single|BO)`, séparés par `;`, dans l'ordre de
   recommandation. `* solo` ou `* groupe` à la place des albums : artiste ajouté depuis un classement, dont les albums
-  viennent des classements.
+  viennent des classements. Le titre désigne l'album partout (classements, MusicBrainz, API) : deux albums d'un
+  artiste ont des titres distincts, précisés au besoin entre parenthèses, que classements et MusicBrainz ignorent
+  (« Weezer (Blue Album) (1994) ; Weezer (Green Album) (2001) », « Peter Gabriel (III) (1980) »). Un titre répété est
+  signalé dans `build-warnings.txt`.
 - **`> proches`** : artistes proches, séparés par des virgules (liens éditoriaux, affichés sur la fiche).
 - **`[groupe]` ou `[solo]`** en fin de ligne : nature de l'artiste quand MusicBrainz ne la connaît pas.
 

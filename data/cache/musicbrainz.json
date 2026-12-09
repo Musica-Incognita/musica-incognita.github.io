@@ -3382,15 +3382,20 @@
 "type": "Group",
 "begin": 1992,
 "albums": {
-"Weezer": {
-"y": 2001,
-"id": "923d5ba6-7eee-3bce-bcb2-c913b2bd69d4",
+"Weezer (Blue Album)": {
+"y": 1994,
+"id": "c7b245c9-8099-32ea-af95-893acedde2cf",
 "title": "Weezer"
 },
 "Pinkerton": {
 "y": 1996,
 "id": "385f30e2-0483-355d-aded-23e66aa20f87",
 "title": "Pinkerton"
+},
+"Weezer (Green Album)": {
+"y": 2001,
+"id": "923d5ba6-7eee-3bce-bcb2-c913b2bd69d4",
+"title": "Weezer"
 }
 }
 },

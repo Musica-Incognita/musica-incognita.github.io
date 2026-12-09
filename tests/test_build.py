@@ -59,6 +59,15 @@ class TestHelpers(unittest.TestCase):
         self.assertEqual(albums[2]["y"], None)
         self.assertEqual(len(w), 1)  # album sans année signalé
 
+    def test_duplicate_album_title_warned(self):
+        w = []
+        build.parse_albums("Weezer (1994); Pinkerton (1996); Weezer (2001)", w.append, "Weezer")
+        self.assertEqual(len(w), 1)
+        self.assertIn("titre en double", w[0])
+        w = []
+        build.parse_albums("Weezer (Blue Album) (1994); Weezer (Green Album) (2001)", w.append, "Weezer")
+        self.assertEqual(w, [])
+
     def test_albums_for(self):
         self.assertEqual([build.albums_for(n) for n in (None, 2, 3, 4, 6, 7)], [3, 1, 1, 2, 2, 3])
 
@@ -167,6 +176,17 @@ class TestCharts(unittest.TestCase):
         charts, _, _ = self.run_charts(seeds, [e("RS500", 20, "A", "X"), e("NME 500", 30, "A", "X"),
                                                e("RS500", 30, "B", "Y"), e("NME 500", 20, "B", "Y")])
         self.assertEqual([g["r"] for g in charts["albums"]], [1, 1])  # ex æquo
+
+    def test_same_title_albums_kept_apart(self):
+        # Weezer : le Blue Album (1994) est classé, pas le Green Album (2001), même listé en premier
+        seeds = "# FAMILY Rock\n## Power pop\nWeezer | US | m | Weezer (Green Album) (2001); Weezer (Blue Album) (1994)\n"
+        e = self.e
+        charts, artists, _ = self.run_charts(seeds, [e("RS500", 294, "Weezer", "Weezer (The Blue Album)", 1994),
+                                                     e("NME 500", 250, "Weezer", "Weezer", 1994)])
+        self.assertEqual([(g["t"], g["y"]) for g in charts["albums"]], [("Weezer (Blue Album)", 1994)])
+        green, blue = artists["weezer"]["albums"]
+        self.assertNotIn("c", green)
+        self.assertEqual(sorted(blue["c"]), ["NME 500 #250", "RS500 #294"])
 
     def test_trim_keeps_aggregate_albums(self):
         titles = [f"Album {i}" for i in range(1, 9)]

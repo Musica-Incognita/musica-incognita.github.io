@@ -70,6 +70,8 @@ def parse_albums(txt, warn, who):
         a = {"t": m.group(1), "y": int(m.group(2))}
         if m.group(3):
             a["k"] = KINDS.get(m.group(3).strip(), m.group(3).strip())
+        if any(norm(x["t"]) == norm(a["t"]) for x in out):  # le titre désigne l'album partout (classements, MusicBrainz, API)
+            warn(f"titre en double pour {who}: {a['t']!r} (préciser entre parenthèses : « Weezer (Green Album) »)")
         out.append(a)
     return out
 
@@ -449,10 +451,14 @@ def aggregate_charts(artists):
     top 3 d'un classement compte trois fois dans la moyenne, dans le top 10 deux fois ; on classe par moyenne croissante, puis par nombre de classements décroissant, puis en comparant les positions triées
     (la meilleure d'abord) ; à égalité parfaite, ex aequo (rang partagé, le suivant saute : 1, 2, 2, 4)."""
     entries = load_json(CACHE / "charts.json", [])
-    bykey = {}
+    bykey = defaultdict(list)
     for a in artists.values():
         for i, alb in enumerate(a["albums"]):
-            bykey[norm(a["name"]) + "|" + norm(alb["t"])] = (a, i)
+            bykey[norm(a["name"]) + "|" + norm(alb["t"])].append((a, i))
+
+    def closest(items, y, year=lambda x: x.get("y")):  # plusieurs albums possibles (titres qui ne diffèrent que par
+        # une parenthèse : « Weezer (Blue Album) », « Weezer (Green Album) ») : le plus proche de l'année du classement
+        return min(items, key=lambda x: abs(year(x) - y) if year(x) and y else 0)
     # regroupement : même artiste (alias résolus) et même titre, ou un titre contenu dans l'autre
     # (« The Beatles » / « The Beatles (The White Album) »), parenthèses ignorées
     TITLE_ALIASES = {"whitealbum": "thebeatles", "thewhitealbum": "thebeatles", "blond": "blonde",
@@ -530,7 +536,8 @@ def aggregate_charts(artists):
         if e.get("y"):
             g["ys"].append(e["y"])
         if e["key"] in bykey:
-            a, i = bykey[e["key"]]
+            # à égalité, la dernière ligne des seeds (deux artistes de même nom normalisé)
+            a, i = closest(bykey[e["key"]][::-1], e.get("y"), lambda ai: ai[0]["albums"][ai[1]].get("y"))
             g.update(key=e["key"], t=a["albums"][i]["t"], ar=a["name"], a=a["id"], y=a["albums"][i].get("y"))
     # chaque album classé apparaît sur la fiche de son artiste (ajouté s'il n'y est pas encore) ;
     # les badges viennent du regroupement (toutes listes, y compris les titres orthographiés autrement)
@@ -555,7 +562,8 @@ def aggregate_charts(artists):
                 absent[g["ar"]].append((g["t"], y))
             continue
         a = artists[aid]
-        hit = next((x for x in a["albums"] if same_title({"album": x["t"], "key": None, "artist": a["name"]}, g)), None)
+        hits = [x for x in a["albums"] if same_title({"album": x["t"], "key": None, "artist": a["name"]}, g)]
+        hit = closest(hits, y) if hits else None
         if hit:
             tag(hit, tags)
             g.update(t=hit["t"], y=hit.get("y"))
