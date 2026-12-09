@@ -236,10 +236,9 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 .ls a:hover,.ls button:hover,a.pill:hover,button.pill:hover{border-color:var(--fg);background:var(--fg);color:var(--bg);text-decoration:none}
 button.pill{font-family:inherit;cursor:pointer}
 .ls button.ok{border-color:var(--fg);color:var(--fg)}
-/* « ▶ Tidal » / « ▶ Écouter ⌄ » : icônes dans le texte de la pastille ; chevron seul quand un service est choisi */
-.ls .lsgo svg,.ls .lsm svg{display:inline-block;width:var(--t-xs);height:var(--t-xs);padding:0;vertical-align:middle}
-.ls .lsgo svg:first-child,.ls .lsm svg:first-child:not(:only-of-type){margin-right:var(--s-1)}
-.ls .lsm{margin-right:var(--s-1)}
+/* « ▶ Tidal » / « ▶ Écouter » : icône centrée verticalement sur le texte de la pastille */
+.ls .lsgo,.ls .lsm{display:inline-flex;align-items:center;gap:var(--s-1);margin-right:var(--s-1);vertical-align:bottom}
+.ls .lsgo svg,.ls .lsm svg{width:var(--t-xs);height:var(--t-xs);padding:0}
 .ls .lsm.anch{anchor-name:--ls;border-color:var(--fg)}  /* bouton du menu ouvert */
 /* menu des services d'écoute : popover sous son bouton (ancrage CSS ; retourné s'il manque de place) */
 .lsmenu{position-anchor:--ls;inset:auto;top:anchor(bottom);left:anchor(left);position-try-fallbacks:flip-block,flip-inline;margin:var(--s-1) 0 0;padding:var(--s-1);background:var(--input);color:var(--fg);border:var(--bw) solid var(--line);border-radius:var(--r-md);box-shadow:var(--shadow-pop)}

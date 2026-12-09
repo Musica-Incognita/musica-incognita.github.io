@@ -176,9 +176,10 @@ Variantes :
 - **Étiquette** `.tag` : précision sur un album (« compilation », « BO »).
 - **Badge de classement** `.tag.c` : sans bordure, fond `--goldbg`, texte `--gold` 500, ex. « Rolling Stone 500 #5 » ;
   nom complet du classement au survol.
-- **Liens d'écoute** `.ls` : sans service choisi, un bouton `.lsm` « ▶ Écouter ⌄ » qui ouvre le menu des services ;
-  service choisi (mémorisé, `mi-listen`) : lien `.lsgo` « ▶ Tidal » (recherche artiste + album) et bouton chevron `.lsm`
-  vers le menu. Puis bouton « Copier » (icône deux feuilles). Icônes au trait `--t-xs` dans le texte. **Survol** :
+- **Liens d'écoute** `.ls` : sans service choisi, un bouton `.lsm` « ▶ Écouter » qui ouvre le menu des services ;
+  service choisi (mémorisé, `mi-listen`) : lien `.lsgo` « ▶ Tidal » (recherche artiste + album), seul : on change de
+  service dans le menu « Paramètres ». Puis bouton « Copier » (icône deux feuilles). Icône au trait `--t-xs` centrée
+  verticalement sur le texte (`inline-flex`). **Survol** :
   pastille pleine `--fg`. Après copie : coche et bordure `--fg` (`.ok`) pendant 1,5 s, ou croix en cas d'échec.
 - **Menu des services** `#lsmenu.lsmenu` : popover (couche supérieure, jamais coupé par un tableau défilant), sous le
   bouton qui l'ouvre par ancrage CSS (bouton `.anch`, bordure `--fg`), retourné s'il manque de place, centré sans

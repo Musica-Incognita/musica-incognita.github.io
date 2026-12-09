@@ -11,7 +11,7 @@ blackgaze…), the essential artists; for each artist, **the albums to start wit
 neighbouring scenes**.
 
 It is neither a player nor an exhaustive catalogue: it is a selection to browse, with a “Listen” search link for every
-album (Tidal, Spotify, YouTube Music, Apple Music, Amazon Music or Deezer, chosen once and remembered). About 4,300 artists, 457 subgenres in 21 families, 184 countries; the interface is in English,
+album (Tidal, Spotify, YouTube Music, Apple Music, Amazon Music or Deezer, chosen once and remembered, changeable in the settings). About 4,300 artists, 457 subgenres in 21 families, 184 countries; the interface is in English,
 Spanish and French.
 
 ## Using the site

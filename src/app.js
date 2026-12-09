@@ -298,11 +298,11 @@ const ICO_COPY = ICO_SVG('<rect x="9" y="9" width="11" height="11" rx="2"/><path
 // étoile des albums classés : même dessin au trait que les icônes des boutons (carte, dé), en --gold (.star)
 const ICO_STAR = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2l2.7 5.5 6.1.9-4.4 4.3 1 6.1L12 17.1 6.6 20l1-6.1-4.4-4.3 6.1-.9z"/></svg>';
 const ICO_OK = ICO_SVG('<path d="M5 12.5 10 17.5 19 7"/>'), ICO_FAIL = ICO_SVG('<path d="M6 6l12 12M18 6 6 18"/>');
-const ICO_PLAY = ICO_SVG('<path d="M7 4.5v15l12-7.5z"/>'), ICO_CHEV = ICO_SVG('<path d="M6 9l6 6 6-6"/>');
-// service choisi : lien « ▶ Tidal » et chevron vers le menu ; sinon un seul bouton « ▶ Écouter ⌄ » qui ouvre le menu
-const lsInner = q => { const s = service(), m = T('listen.choose');
-  return (s ? `<a class="lsgo" href="${s[2]}${q}" target="_blank" rel="noopener" title="${T('listen.search_on')} ${s[1]}">${ICO_PLAY}${s[1]}</a>` : '')
-    + `<button type="button" class="lsm" aria-haspopup="menu" aria-expanded="false" aria-controls="lsmenu"${s ? ` title="${m}" aria-label="${m}">` : '>' + ICO_PLAY + T('listen.listen')}${ICO_CHEV}</button>`
+const ICO_PLAY = ICO_SVG('<path d="M7 4.5v15l12-7.5z"/>');
+// service choisi : lien « ▶ Tidal » (pour en changer : menu « Paramètres ») ; sinon bouton « ▶ Écouter » qui ouvre le menu
+const lsInner = q => { const s = service();
+  return (s ? `<a class="lsgo" href="${s[2]}${q}" target="_blank" rel="noopener" title="${T('listen.search_on')} ${s[1]}">${ICO_PLAY}${s[1]}</a>`
+    : `<button type="button" class="lsm" aria-haspopup="menu" aria-expanded="false" aria-controls="lsmenu" title="${T('listen.choose')}">${ICO_PLAY}${T('listen.listen')}</button>`)
     + `<button type="button" data-copy="${esc(decodeURIComponent(q))}" title="${T('listen.copy_title')}" aria-label="${T('listen.copy')}">${ICO_COPY}</button>`; };
 const listen = (a, x) => { if (!a || !x) return '';
   const q = encodeURIComponent(a.name.replace(/\s*\([^)]*\)$/, '') + ' ' + x.t.replace(/\s*\[[^\]]*\]/g, ''));

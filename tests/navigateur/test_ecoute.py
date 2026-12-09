@@ -32,6 +32,8 @@ class Ecoute(PageTest):
         expect(ls.locator("a.lsgo")).to_have_text("Deezer")
         expect(ls.locator("a.lsgo")).to_have_attribute("href", "https://www.deezer.com/search/The%20Beatles%20Abbey%20Road")
         self.assertEqual(p.locator(".ls a.lsgo").count(), p.locator(".ls").count())
+        # pas de menu à côté du lien : on change de service dans le menu « Paramètres »
+        expect(p.locator(".ls .lsm")).to_have_count(0)
         self.assertEqual(p.evaluate("localStorage.getItem('mi-listen')"), "deezer")
         # gardé d'une page à l'autre ; le réglage du menu « Paramètres » le montre
         self.open("/g/shoegaze/?lang=fr")
