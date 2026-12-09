@@ -200,6 +200,7 @@ Variantes :
 - Par défaut (classement, carte, à propos, API, recherche filtrée, 404) : comme le bandeau d'accueil, fond `--box` et
   filet multicolore `--rainbow`.
 - `.fam` (familles, sous-genres, artistes) : fond `--tint` et filet `--fc`, couleurs de la famille.
+- Sans sous-titre (sous-genre, artiste), le nom n'a pas de marge basse : seule la marge intérieure le sépare du filet.
 
 ### Bandeau d'accueil `.hero`
 - Pleine largeur, centré, fond `--box`, filet bas `--bw-accent` en arc-en-ciel (`--rainbow`).
@@ -233,7 +234,7 @@ Variantes :
   commencer (titre en italique gras, année, ★, liens d'écoute), Aussi dans / Sous-genre.
 
 ### Classement `table.rk` (en plus de `.wt`)
-- Rang `.r` en Archivo 800 `--t-md` ; « ex æquo » `.eq` en dessous, `--t-xs` `--mut`.
+- Rang `.r` en Archivo 800 `--t-md`, colonne centrée (titre compris) ; « ex æquo » `.eq` en dessous, `--t-xs` `--mut`.
 - Positions dans les classements `.p` en `--t-xs` `--mut`, séparées par « · ».
 - Cellules centrées verticalement.
 

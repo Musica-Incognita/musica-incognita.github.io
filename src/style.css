@@ -282,6 +282,8 @@ aside label.chk:has(#fCanon){margin-top:var(--s-3)}
 /* bandeau de page : par défaut fond de l'accueil et filet multicolore ; familles, sous-genres et artistes (.fam) : teinte
    et filet de leur famille */
 .ph{background:var(--box);border-image:var(--rainbow) 1}
+/* nom sans sous-titre (sous-genre, artiste) : pas de marge sous le titre, le bandeau garde sa marge intérieure */
+.ph>h2:last-child{margin-bottom:0}
 .ph.fam{background:var(--tint);border-image:none}
 .hero{display:flex;flex-direction:column;align-items:stretch;gap:var(--s-5);padding-block:var(--hero-pad) var(--s-6);margin-bottom:var(--s-6);background:var(--box);border-image:var(--rainbow) 1;text-align:center}
 .hero h2{max-width:none;margin:0;font-size:var(--t-3xl);text-wrap:balance}
@@ -320,6 +322,8 @@ table.wt tr:hover td{background:var(--box)}
 table.wt td.n{width:1%;color:var(--mut);text-align:right;font-variant-numeric:tabular-nums}
 table.wt td.t{font-weight:var(--fw-semibold)}
 table.rk td.m,table.rk td.r{width:1%;text-align:right;white-space:nowrap;font:var(--fw-black) var(--t-md) var(--disp)}
+/* rang : colonne centrée, titre compris */
+table.rk th.r,table.rk td.r{text-align:center}
 table.rk td.p{font-size:var(--t-xs);color:var(--mut)}
 table.rk td{vertical-align:middle}
 table.rk .eq{display:block;font:var(--fw-regular) var(--t-xs) var(--txt);color:var(--mut)}
