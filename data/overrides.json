@@ -1,0 +1,26 @@
+{
+ "bravo": {
+  "mbid": "e6f3cd0d-1998-408d-9fd8-c765370af42d",
+  "note": "Браво, groupe de rock'n'roll russe (1983) : absent de la recherche en alphabet latin"
+ },
+ "homicide": {
+  "mbid": "a32ed1f7-ae07-443b-a305-9d7f5ebb5126",
+  "note": "groupe de rap de Bandung (1994), pas le groupe de death metal chilien"
+ },
+ "leukemia": {
+  "mbid": null,
+  "note": "groupe hongrois introuvable sur MusicBrainz (homonymes suédois, « Leukémia » sans pays ni date)"
+ },
+ "syd": {
+  "mbid": "7d3d6c65-e053-4657-8705-0ca61bc012ad",
+  "note": "Syd (ex-Syd tha Kyd, The Internet), pas le batteur Erin Sidney"
+ },
+ "termites": {
+  "mbid": "0665f150-0a64-4d77-a4eb-255700e28884",
+  "note": "Τερμίτες, groupe grec (1983) : absent de la recherche en alphabet latin"
+ },
+ "virgo": {
+  "mbid": "b17172bf-041b-4c08-92bd-7ab0d93021be",
+  "note": "Virgo Four, duo house de Chicago, auteur de « Virgo » (1989), pas Marshall Jefferson"
+ }
+}

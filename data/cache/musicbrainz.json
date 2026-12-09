@@ -31893,11 +31893,11 @@
 "albums": {}
 },
 "virgo": {
-"mbid": "c7eaea5b-9ebf-4de7-893f-569f56eca993",
+"mbid": "b17172bf-041b-4c08-92bd-7ab0d93021be",
 "country": "US",
-"gender": "male",
-"type": "Person",
-"begin": 1959,
+"gender": null,
+"type": "Group",
+"begin": 1980,
 "albums": {}
 },
 "the-klf": {
@@ -45484,11 +45484,11 @@
 "albums": {}
 },
 "bravo": {
-"mbid": "8da8b79d-6439-4c72-a5a8-1e0659e8536f",
-"country": null,
+"mbid": "e6f3cd0d-1998-408d-9fd8-c765370af42d",
+"country": "RU",
 "gender": null,
 "type": "Group",
-"begin": 1989,
+"begin": 1983,
 "albums": {}
 },
 "boris-grebenshchikov": {
@@ -54575,14 +54575,6 @@
 "begin": 1989,
 "albums": {}
 },
-"leukemia": {
-"mbid": "dfef292b-808f-40e9-9192-54e4f6c50767",
-"country": null,
-"gender": null,
-"type": "Group",
-"begin": 1990,
-"albums": {}
-},
 "charlie-hu": {
 "mbid": "f7773785-2f37-4a81-b704-1399fe508101",
 "country": "HU",
@@ -55473,11 +55465,11 @@
 "albums": {}
 },
 "termites": {
-"mbid": "b9c1d319-a595-400c-b44a-c4ecb7f2f1a0",
-"country": null,
+"mbid": "0665f150-0a64-4d77-a4eb-255700e28884",
+"country": "GR",
 "gender": null,
 "type": "Group",
-"begin": null,
+"begin": 1983,
 "albums": {}
 },
 "xylina-spathia": {
@@ -60092,11 +60084,11 @@
 }
 },
 "homicide": {
-"mbid": "bf1eca07-bca8-49da-8d74-3f308277cabb",
+"mbid": "a32ed1f7-ae07-443b-a305-9d7f5ebb5126",
 "country": null,
 "gender": null,
 "type": "Group",
-"begin": 1988,
+"begin": 1994,
 "albums": {}
 },
 "shaggydog": {
@@ -61818,11 +61810,11 @@
 "albums": {}
 },
 "syd": {
-"mbid": "9a612dbc-7354-43f6-b172-461e1fa9903e",
+"mbid": "7d3d6c65-e053-4657-8705-0ca61bc012ad",
 "country": "US",
-"gender": "male",
+"gender": "female",
 "type": "Person",
-"begin": 1982,
+"begin": 1992,
 "albums": {}
 },
 "dawn-richard": {

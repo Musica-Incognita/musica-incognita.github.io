@@ -290,7 +290,7 @@ Máté Péter | HU | m | Egy darabot a szívemből (1989)
 Kispál és a Borz | HU | m | Naphoz holddal (1991); Föld, kaland, ilyesmi (1992)
 Pál Utcai Fiúk | HU | m | A bál (1991)
 Tankcsapda | HU | m | A legjobb méreg (1992)
-Leukémia | HU | m | Közel a fejhajlító-géphez (1993)
+Leukémia | HU | m | Közel a fejhajlító-géphez (1993) [groupe]
 Charlie (HU) | HU | m | Charlie (1994)
 Anima Sound System | HU | fx | Anima (1997)
 Junkies | HU | m | Nihil (1997)
