@@ -36,7 +36,7 @@
  "api.field": "Champ",
  "api.field_albums": "<code>title</code>, <code>year</code>, <code>kind</code> (<code>live</code>, <code>compil</code>, <code>EP</code>… ; <code>null</code> : album studio), <code>musicbrainz</code>, <code>aggregateRank</code>, <code>charts</code> (liste, position)",
  "api.field_href": "lien vers une autre ressource, relatif à <code>/api/</code>",
- "api.field_name": "nom ; pour les familles et sous-genres <code>{\"fr\": …, \"en\": …}</code>",
+ "api.field_name": "nom ; pour les familles et sous-genres, une clé par langue : <code>{\"fr\": …, \"en\": …, \"es\": …}</code>",
  "api.field_similar": "artistes proches ; <code>why</code> : <code>same-scene</code>, <code>editorial</code>",
  "api.field_url": "page de l’entrée sur le site",
  "api.full_documentation": "Documentation complète",

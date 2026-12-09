@@ -36,7 +36,7 @@
  "api.field": "Field",
  "api.field_albums": "<code>title</code>, <code>year</code>, <code>kind</code> (<code>live</code>, <code>compil</code>, <code>EP</code>…; <code>null</code>: studio album), <code>musicbrainz</code>, <code>aggregateRank</code>, <code>charts</code> (list, position)",
  "api.field_href": "link to another resource, relative to <code>/api/</code>",
- "api.field_name": "name; for families and subgenres <code>{\"fr\": …, \"en\": …}</code>",
+ "api.field_name": "name; for families and subgenres, one key per language: <code>{\"fr\": …, \"en\": …, \"es\": …}</code>",
  "api.field_similar": "related artists; <code>why</code>: <code>same-scene</code>, <code>editorial</code>",
  "api.field_url": "page of the entry on the site",
  "api.full_documentation": "Full documentation",

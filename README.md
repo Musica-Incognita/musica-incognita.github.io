@@ -11,8 +11,8 @@ blackgaze…), the essential artists; for each artist, **the albums to start wit
 neighbouring scenes**.
 
 It is neither a player nor an exhaustive catalogue: it is a selection to browse, with Spotify and Tidal search links
-for every album. About 4,300 artists, 457 subgenres in 21 families, 184 countries; the interface is in English and
-French.
+for every album. About 4,300 artists, 457 subgenres in 21 families, 184 countries; the interface is in English,
+Spanish and French.
 
 ## Using the site
 

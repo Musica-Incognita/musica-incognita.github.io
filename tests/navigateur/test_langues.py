@@ -24,7 +24,7 @@ class Langues(PageTest):
         self.open("/")
         boutons = p.locator("#langsw button")
         self.assertEqual(boutons.evaluate_all("l => l.map(b => [b.dataset.l, b.textContent, b.title])"),
-                         [["en", "EN", "English"], ["fr", "FR", "Français"]])
+                         [["en", "EN", "English"], ["es", "ES", "Español"], ["fr", "FR", "Français"]])
         expect(p.locator('#langsw button[data-l="fr"]')).to_have_attribute("aria-pressed", "true")
 
     def test_textes_fixes_ecrits_dans_la_langue_par_defaut(self):
@@ -46,6 +46,10 @@ class Langues(PageTest):
         expect(p.locator("html")).to_have_attribute("lang", "en")
         self.assertEqual(t("[T('common.n_artists', { n: 1 }), T('common.n_artists', { n: 1234 })]"), ["1 artist", "1,234 artists"])
         self.assertEqual(t("andList(['a', 'b', 'c'])"), "a, b, and c")
+        self.choose_lang("es")
+        expect(p.locator("html")).to_have_attribute("lang", "es")
+        self.assertEqual(t("[T('common.n_albums', { n: 1 }), T('common.n_albums', { n: 12345 })]"), ["1 álbum", "12.345 álbumes"])
+        self.assertEqual(t("andList(['a', 'b', 'c'])"), "a, b y c")
 
     def test_lien_wikipedia_dans_la_langue_sinon_en_anglais(self):
         p = self.page
@@ -67,6 +71,13 @@ class Langues(PageTest):
         self.open("/a/partyraiser/?lang=en")
         expect(lien).to_have_attribute("href", "https://fr.wikipedia.org/wiki/Wesley_van_Swol")
         expect(p.locator(".infobox td:has(a[hreflang]) small")).to_have_text("(French)")
+        # en espagnol : article espagnol, sinon anglais
+        self.open("/a/the-beatles/?lang=es")
+        expect(lien).to_have_attribute("href", "https://es.wikipedia.org/wiki/The_Beatles")
+        expect(p.locator(".infobox caption")).to_have_text("Información general")
+        self.open("/a/the-bodysnatchers/?lang=es")
+        expect(lien).to_have_attribute("href", "https://en.wikipedia.org/wiki/The_Bodysnatchers_(band)")
+        expect(p.locator(".infobox td:has(a[hreflang]) small")).to_have_text("(inglés)")
         # sans article : pas de ligne
         self.open("/a/the-faces/?lang=en")
         expect(lien).to_have_count(0)

@@ -1,7 +1,7 @@
 # Langues
 
-Le site est pensé pour un nombre quelconque de langues ; il en a deux aujourd'hui, l'anglais (langue par défaut) et le
-français (langue des seeds). Ajouter une langue ne demande aucun changement de code : seulement ses fichiers.
+Le site est pensé pour un nombre quelconque de langues ; il en a trois aujourd'hui, l'anglais (langue par défaut),
+l'espagnol et le français (langue des seeds). Ajouter une langue ne demande aucun changement de code : seulement ses fichiers.
 
 ## Fichiers
 

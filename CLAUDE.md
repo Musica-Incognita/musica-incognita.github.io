@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Site statique de découverte musicale, multilingue (anglais et français aujourd'hui). Usage : README.md ; données (format des seeds,
+Site statique de découverte musicale, multilingue (anglais, espagnol et français aujourd'hui). Usage : README.md ; données (format des seeds,
 conventions, sources, classement, rapports, procédures) : `docs/donnees.md` ; interface : `docs/design-system/` ;
 langues : `docs/langues.md`.
 Mettre ces documents à jour avec le code.
@@ -130,7 +130,7 @@ ne pas oublier :
   l'original est gardé dans `.src`. Seule la langue choisie est chargée (`assets/i18n/<code>.js`), les autres au changement.
   Langue (`src/lang.js`) : `?lang=`, sinon `localStorage` (`mi-lang`), sinon navigateur, sinon la langue par défaut (anglais). Pas de rechargement au changement.
   Tout nouveau texte ou sous-genre doit avoir sa traduction dans chaque langue (`check.py` le vérifie). Tester avec
-  `--accept-lang=fr-FR` et `en-US`.
+  `--accept-lang=fr-FR`, `es-ES` et `en-US`.
 - Tests unitaires : `tests/` (lecture des seeds, classement agrégé, albums affichés, base compacte, API, cache de
   `enrich.py`), lancés
   par `check.py` (aussi en CI) ou seuls : `python3 -m unittest discover -s tests`. Un bug corrigé dans `build.py` y
@@ -162,5 +162,5 @@ ne pas oublier :
 
 ## Préférences de l'utilisateur
 
-- Interface multilingue (anglais par défaut, français ; d'autres langues prévues), le site doit rester pensé pour X langues ; seeds, code et commits en français. Pas de notes ni d'explication de calcul sur la page du classement agrégé.
+- Interface multilingue (anglais par défaut, espagnol, français ; d'autres langues prévues), le site doit rester pensé pour X langues ; seeds, code et commits en français. Pas de notes ni d'explication de calcul sur la page du classement agrégé.
 - Commits en français, un par changement, après reconstruction.
