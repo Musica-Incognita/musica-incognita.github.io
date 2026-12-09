@@ -39,7 +39,7 @@ Brand X | GB | m | Unorthodox Behaviour (1976)
 
 ## Acid rock & raga rock | 1967-1996 | Guitares saturées, longues improvisations et sitar : le psychédélisme le plus lourd et le plus oriental.
 The Electric Prunes | US | m | I Had Too Much to Dream (Last Night) (1967)
-Big Brother & the Holding Company | US | fx | Cheap Thrills (1968)
+@Big Brother and the Holding Company
 Blue Cheer | US | m | Vincebus Eruptum (1968)
 Iron Butterfly | US | m | In-A-Gadda-Da-Vida (1968)
 Quicksilver Messenger Service | US | m | Happy Trails (1969)
@@ -174,7 +174,7 @@ Landmvrks | FR | m | Fantasy (2018); Lost in the Waves (2021); The Darkest Place
 ## Chamber pop | 1993-2006 | La pop des orchestres de chambre : cordes, cuivres, clavecin et mélodies soignées.
 @Tindersticks
 The Divine Comedy | GB | m | Casanova (1996)
-The Magnetic Fields | US | fx | 69 Love Songs (1999)
+@Magnetic Fields : 69 Love Songs
 @Rufus Wainwright
 @Andrew Bird
 Final Fantasy | CA | m | He Poos Clouds (2006)
@@ -290,7 +290,7 @@ Tanya Tagaq | CA | f | Animism (2014)
 George Russell | US | | Jazz Workshop (1957); Ezz-thetics (1961)
 @Gil Evans
 Gunther Schuller | US | | Jazz Abstractions (1961)
-The Modern Jazz Quartet | US | m | Third Stream Music (1960)
+@Modern Jazz Quartet : Third Stream Music
 
 ## Dark jazz | 2000-2008 | Jazz au ralenti, contrebasse, saxophone et nappes sombres : la bande-son d'un film noir imaginaire.
 Bohren & der Club of Gore | DE | m | Sunset Mission (2000); Black Earth (2002)

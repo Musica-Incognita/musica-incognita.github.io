@@ -123,7 +123,9 @@ Champs d'une ligne d'artiste :
   donne pas.
 
 L'identifiant (et l'adresse `/a/<identifiant>/`) est tiré du nom : « The Beatles » → `the-beatles`. Un artiste défini
-deux fois est signalé, la seconde ligne devient une simple référence.
+deux fois est signalé, la seconde ligne devient une simple référence. Un artiste écrit sous deux graphies (« & » ou
+« and », article « The ») est aussi signalé : garder une ligne, passer les autres en référence `@Artiste`, et ajouter
+l'adresse de la fiche disparue à `ROUTE_ALIASES` (`build.py`).
 
 `data/seeds/00_familles.txt` fixe l'ordre des familles (place à l'accueil et couleur) et contient les `# MOVE`.
 

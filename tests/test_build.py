@@ -101,6 +101,11 @@ class TestParseSeeds(unittest.TestCase):
             self.assertEqual(artists["deep-purple"]["subs"], ["hard-rock", "blues-rock"])
             self.assertEqual(len(artists["deep-purple"]["albums"]), 1)
 
+    def test_spelling_duplicate_warned(self):
+        seeds = BASE + "## Blues rock\nThe Deep Purple | GB | | Machine Head (1972)\n"
+        with Seeds(a=seeds) as ((_, _, artists, _), warnings):
+            self.assertEqual(len([w for w in warnings if "deux graphies" in w]), 1)
+
     def test_errors_reported_with_line(self):
         seeds = "## Orphelin\nX | GB | | A (2000)\n# FAMILY Rock\nY | GB | | B (2001)\n## Hard rock\nZ | GB | fm | C (2002)\n@Inconnu\n"
         with Seeds(a=seeds) as ((_, subgenres, artists, _), warnings):

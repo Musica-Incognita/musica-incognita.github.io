@@ -17924,7 +17924,13 @@
 "gender": null,
 "type": "Group",
 "begin": 1952,
-"albums": {}
+"albums": {
+"Third Stream Music": {
+"y": 1960,
+"id": "8f0c54b7-414f-45ad-9667-eb338f1b5cdd",
+"title": "Third Stream Music"
+}
+}
 },
 "paul-desmond": {
 "mbid": "d5bf3447-c526-4f7c-9931-4b7c80fe34de",
@@ -48609,20 +48615,6 @@
 "begin": 1965,
 "albums": {}
 },
-"big-brother-the-holding-company": {
-"mbid": "3cf5a3be-25ef-4408-98fe-e66fee536be1",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1965,
-"albums": {
-"Cheap Thrills": {
-"y": 1968,
-"id": "02de8887-e93b-3ea6-8b6d-de072a159bba",
-"title": "Cheap Thrills"
-}
-}
-},
 "blue-cheer": {
 "mbid": "523b52d7-a819-4111-9085-69fc269c9638",
 "country": "US",
@@ -49520,14 +49512,6 @@
 "begin": 1991,
 "albums": {}
 },
-"the-magnetic-fields": {
-"mbid": "3ff72a59-f39d-411d-9f93-2d4a86413013",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1990,
-"albums": {}
-},
 "shop-assistants": {
 "mbid": "eb526f04-1dd0-42eb-8386-1ff6579926a1",
 "country": null,
@@ -50167,20 +50151,6 @@
 "type": "Person",
 "begin": 1925,
 "albums": {}
-},
-"the-modern-jazz-quartet": {
-"mbid": "75472b2f-55ca-47bb-a192-5ac8601350ba",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1952,
-"albums": {
-"Third Stream Music": {
-"y": 1960,
-"id": "8f0c54b7-414f-45ad-9667-eb338f1b5cdd",
-"title": "Third Stream Music"
-}
-}
 },
 "bohren-der-club-of-gore": {
 "mbid": "938df0a0-c650-4cf8-9b23-5ad8a5cb4805",
