@@ -80,7 +80,7 @@ classement) sont déclarées dans le `:root` de `src/style.css`. Aucun attribut 
 | `--on-fs` | Couleur du texte posé sur l'aplat : `--on-fc` (blanc) ou `--ink` (encre) |
 | `--fc` | `light-dark(--fcl, --fcd)` : titres de cartes, numéros d'albums, filets épais des bandeaux |
 | `--fs` | `light-dark(--fsl, --fsd)` : bandeau des cartes de famille, légende de l'infobox |
-| `--tint` | Fond teinté des bandeaux de page : `--mix-tint` (11 %) de la couleur dans `--bg` ; cartes en sombre : `--mix-tile` (12 %) dans `--tile` |
+| `--tint` | Fond teinté des bandeaux de famille, sous-genre et artiste (`.ph.fam`) : `--mix-tint` (11 %) de la couleur dans `--bg` ; cartes en sombre : `--mix-tile` (12 %) dans `--tile` |
 
 **Calcul des couleurs vives** (`vivid()`, `solid()`) :
 - texte et filets : clarté 0,49 en clair, 0,75 en sombre, avec la chroma la plus forte que l'écran sRGB affiche
@@ -94,8 +94,10 @@ classement) sont déclarées dans le `:root` de `src/style.css`. Aucun attribut 
   beige (musique classique : aplat blanc cassé sous texte foncé `--ink`, texte et filets taupe). L'aplat noir s'éclaircit
   un peu en thème sombre.
 
-**Filet arc-en-ciel** (`--rainbow`, valeur par défaut dans `:root`, remplacée par la feuille générée) : dégradé horizontal des couleurs vives des familles
-(clarté 0,66), rangées par teinte à partir du rouge, sous le bandeau d'accueil. Les familles à ton n'y figurent pas.
+**Filet arc-en-ciel** (`--rainbow`, calculé par la feuille générée et recopié dans `:root` pour la page 404, égalité
+vérifiée par un test d'interface) : dégradé horizontal des couleurs vives des familles (clarté 0,66), rangées par teinte
+à partir du rouge, sous le bandeau d'accueil et les bandeaux de page hors familles, sous-genres et artistes (avec le
+fond `--box`). Les familles à ton n'y figurent pas.
 
 **Organisation à l'accueil** (`FAM_COLS`) : trois colonnes fixes de sept familles, chacune dans une gamme :
 1. rouge vers violet : guitares et musiques afro-américaines ;

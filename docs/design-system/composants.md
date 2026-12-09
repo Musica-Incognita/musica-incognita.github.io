@@ -26,7 +26,7 @@ tableau donne les sélecteurs CSS correspondants.
 | Liste en ligne | `ul.inl` |
 | Case à cocher | `label.chk` |
 | Arbre des styles | `.tree` |
-| Bandeau de page | `.ph` |
+| Bandeau de page | `.ph` ; `.ph.fam` (familles, sous-genres, artistes) |
 | Bandeau d'accueil | `.hero`, `.figs` |
 | Bandeau de filtres | `.filt` |
 | Carte de famille | `.portal[data-fam]` |
@@ -196,7 +196,10 @@ Variantes :
 
 ### En-tête de page `.ph`
 - Créé automatiquement autour du fil d'Ariane, du `h2` et du sous-titre de chaque page (sauf l'accueil).
-- Pleine largeur (déborde de `--gutter`), marge intérieure `--s-6 --gutter`, fond `--tint`, filet bas `--bw-accent` en `--fc`.
+- Pleine largeur (déborde de `--gutter`), marge intérieure `--s-6 --gutter`, filet bas `--bw-accent`.
+- Par défaut (classement, carte, à propos, API, recherche filtrée, 404) : comme le bandeau d'accueil, fond `--box` et
+  filet multicolore `--rainbow`.
+- `.fam` (familles, sous-genres, artistes) : fond `--tint` et filet `--fc`, couleurs de la famille.
 
 ### Bandeau d'accueil `.hero`
 - Pleine largeur, centré, fond `--box`, filet bas `--bw-accent` en arc-en-ciel (`--rainbow`).

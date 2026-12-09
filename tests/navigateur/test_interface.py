@@ -54,6 +54,25 @@ class Interface(PageTest):
         self.assertEqual(metas.evaluate_all("l => l.map(m => m.content)"), ["#ffffff", "#121214"])
         self.assertIsNone(p.evaluate("localStorage.getItem('mi-theme')"))
 
+    def test_filet_multicolore_recopie(self):
+        # --rainbow est calculé par app.js depuis les couleurs des familles et recopié dans le :root de style.css pour la
+        # page 404 (sans app.js) : les deux doivent rester égaux
+        p = self.page
+        self.open("/")
+        css = p.evaluate("fetch([...document.styleSheets].find(s => s.href && s.href.includes('app.css')).href).then(r => r.text())")
+        recopie = re.search(r"--rainbow:([^;]+);", css).group(1)
+        calcule = re.search(r"--rainbow:([^}]+)\}", p.evaluate("document.getElementById('fam-colors').textContent")).group(1)
+        self.assertEqual(recopie, calcule)
+
+    def test_bandeau_aux_couleurs_de_l_accueil_sauf_familles(self):
+        p = self.page
+        for path, fam in (("/classements/", False), ("/map/", False), ("/a-propos/", False), ("/f/rock/", True),
+                          ("/g/british-invasion/", True), ("/a/the-beatles/", True)):
+            self.open(path + "?lang=fr")
+            self.assertEqual(p.locator(".ph").evaluate("e => e.classList.contains('fam')"), fam, path)
+        p.goto(self.base + "/inexistant/")  # page 404, sans app.js
+        self.assertEqual(p.locator(".ph").evaluate("e => getComputedStyle(e).borderImageSource.startsWith('linear-gradient')"), True)
+
     def test_menu_parametres(self):
         p, menu, btn = self.page, self.page.locator("#setmenu"), self.page.locator("#settings")
         self.open("/?lang=fr")

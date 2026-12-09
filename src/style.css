@@ -42,8 +42,9 @@
   /* couleur de famille : posée par src/app.js (famVars) sur #main et les cartes via data-fam ; valeurs par défaut (teinte 45°) */
   --fcl:oklch(0.49 0.136 45);--fcd:oklch(0.75 0.155 45);--fsl:oklch(0.73 0.171 45);--fsd:oklch(0.73 0.171 45);--tbl:oklch(0.73 0.171 45);--on-fs:var(--ink);
   --mix-tint:11%;--mix-tile:12%;
-  /* filet arc-en-ciel de l'accueil : dégradé des couleurs de famille, remplacé par src/app.js */
-  --rainbow:linear-gradient(90deg,var(--fcl),var(--fcl));
+  /* filet multicolore (accueil, bandeaux de page hors familles, 404) : dégradé des couleurs vives des familles, tel que
+     src/app.js le calcule depuis FAM_COLOR (recopié ici pour la page 404, sans app.js ; un test d'interface vérifie l'égalité) */
+  --rainbow:linear-gradient(90deg,oklch(0.66 0.220 25),oklch(0.66 0.169 50),oklch(0.66 0.131 95),oklch(0.66 0.142 112),oklch(0.66 0.196 146),oklch(0.66 0.135 165),oklch(0.66 0.111 190),oklch(0.66 0.112 212),oklch(0.66 0.175 264),oklch(0.66 0.179 280),oklch(0.66 0.220 308),oklch(0.66 0.220 328),oklch(0.66 0.220 352));
   --logo:url(logo.svg);  /* assets/logo.svg, généré par scripts/logo.py ; chemin relatif à assets/app.css */
   /* polices et texte */
   --disp:"MI Esperluette","Archivo",system-ui,sans-serif;--brand-font:"Righteous",var(--disp);--flag:"Twemoji Country Flags";--txt:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
@@ -278,7 +279,10 @@ aside label.chk:has(#fCanon){margin-top:var(--s-3)}
 .tree label.s:has(input:checked) a,.tree label.s.cur a{color:var(--fg);font-weight:var(--fw-semibold)}
 /* ---------- bandeaux pleine largeur : en-tête de page et accueil ---------- */
 .ph,.hero{margin:0 calc(-1 * var(--gutter)) var(--s-6);padding:var(--s-6) var(--gutter);border-bottom:var(--bw-accent) solid var(--fc)}
-.ph{background:var(--tint)}
+/* bandeau de page : par défaut fond de l'accueil et filet multicolore ; familles, sous-genres et artistes (.fam) : teinte
+   et filet de leur famille */
+.ph{background:var(--box);border-image:var(--rainbow) 1}
+.ph.fam{background:var(--tint);border-image:none}
 .hero{display:flex;flex-direction:column;align-items:stretch;gap:var(--s-5);padding-block:var(--hero-pad) var(--s-6);margin-bottom:var(--s-6);background:var(--box);border-image:var(--rainbow) 1;text-align:center}
 .hero h2{max-width:none;margin:0;font-size:var(--t-3xl);text-wrap:balance}
 .hero p{max-width:none;margin:0 0 var(--s-3);font-size:var(--t-lead);color:var(--mut);text-wrap:balance}
