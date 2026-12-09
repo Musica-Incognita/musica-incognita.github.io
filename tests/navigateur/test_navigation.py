@@ -17,7 +17,7 @@ class Navigation(PageTest):
         expect(p).to_have_url(re.compile(r"/g/british-invasion/\?lang=fr$"))
         p.click('#main a[href="/a/the-beatles/"]')
         expect(self.h2()).to_have_text("The Beatles")
-        expect(p).to_have_title("The Beatles — Musica Incognita")
+        expect(p).to_have_title("The Beatles - Musica Incognita")
         # le focus passe au titre de la nouvelle page (clavier, lecteur d'écran)
         self.assertEqual(self.js("document.activeElement.tagName"), "H2")
         p.go_back()
@@ -52,7 +52,7 @@ class Navigation(PageTest):
         r = self.open("/g/british-invasion/?lang=en")
         self.assertEqual(r.status, 200)
         expect(self.h2()).to_have_text("British Invasion")
-        expect(self.page).to_have_title("British Invasion — Musica Incognita")
+        expect(self.page).to_have_title("British Invasion - Musica Incognita")
 
     def test_ancien_lien_en_diese_converti(self):
         self.open("/?lang=fr#/a/the-beatles")
@@ -84,7 +84,7 @@ class Navigation(PageTest):
             with self.subTest(route=route):
                 self.open("/?lang=fr" + route)
                 expect(self.page.locator("#main .empty")).to_contain_text("Page introuvable")
-                expect(self.page).to_have_title("Page introuvable — Musica Incognita")
+                expect(self.page).to_have_title("Page introuvable - Musica Incognita")
 
     def test_adresse_inexistante_404(self):
         r = self.page.goto(self.base + "/a/inconnu/")

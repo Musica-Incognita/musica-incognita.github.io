@@ -286,7 +286,7 @@ def file_checks(site):
                 continue
             h = f.read_text(encoding="utf-8").split("<body", 1)[0]
             img = re.search(r'property="og:image" content="https://[^/]+/([^"]+)"', h)
-            if not re.search(r"<title>[^<]+ — Musica Incognita</title>|<title>Musica Incognita</title>", h) \
+            if not re.search(r"<title>[^<]+ - Musica Incognita</title>|<title>Musica Incognita</title>", h) \
                     or not re.search(r'name="description" content="[^"]{40,}"', h) or not img or not (site / img.group(1)).exists():
                 bad.append(f"/{w}/ : titre, description ou image d'aperçu manquant")
         results.append((f"pages par adresse ({len(want)} attendues)", bad))

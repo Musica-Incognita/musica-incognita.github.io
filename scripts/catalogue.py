@@ -76,7 +76,7 @@ def write(dest, css_version=""):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Catalogue des composants — Musica Incognita</title>
+<title>Catalogue des composants - Musica Incognita</title>
 <link rel="icon" href="../../assets/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/app.css{"?v=" + css_version if css_version else ""}">
 <link rel="stylesheet" href="catalogue.css">
@@ -86,7 +86,7 @@ def write(dest, css_version=""):
 <main><div class="w">
 <div class="ph"><div class="crumb"><a href="../../index.html">Musica Incognita</a> › Design system</div><h2>Catalogue des composants</h2><div class="sub-t">Tous les composants dans toutes les tailles et variantes · thème selon le système</div></div>
 {body(icons())}
-<div class="foot">Musica Incognita — design system</div>
+<div class="foot">Musica Incognita - design system</div>
 </div></main>
 </body>
 </html>

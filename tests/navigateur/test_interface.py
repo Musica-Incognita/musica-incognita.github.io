@@ -27,7 +27,7 @@ class Interface(PageTest):
         self.open("/classements/?lang=fr")
         self.choose_lang("en")
         expect(p).to_have_url(re.compile(r"/classements/\?lang=en$"))
-        expect(p).to_have_title("Album ranking — Musica Incognita")
+        expect(p).to_have_title("Album ranking - Musica Incognita")
 
     def test_theme_choisi_et_barre_du_navigateur(self):
         # régression : les <meta name="theme-color"> restaient celles du système après un choix au bouton
@@ -140,9 +140,9 @@ class Interface(PageTest):
         expect(p.locator("#fCountry")).to_be_visible()
 
     def test_titres_d_onglet(self):
-        for path, title in (("/?lang=fr", "Musica Incognita"), ("/classements/?lang=fr", "Classement des albums — Musica Incognita"),
-                            ("/a-propos/?lang=fr", "À propos — Musica Incognita"), ("/api/?lang=en", "API — Musica Incognita"),
-                            ("/f/rock/?lang=en", "Rock — Musica Incognita"), ("/?lang=en&sex=n", "Filtered search — Musica Incognita")):
+        for path, title in (("/?lang=fr", "Musica Incognita"), ("/classements/?lang=fr", "Classement des albums - Musica Incognita"),
+                            ("/a-propos/?lang=fr", "À propos - Musica Incognita"), ("/api/?lang=en", "API - Musica Incognita"),
+                            ("/f/rock/?lang=en", "Rock - Musica Incognita"), ("/?lang=en&sex=n", "Filtered search - Musica Incognita")):
             with self.subTest(path=path):
                 self.open(path)
                 expect(self.page).to_have_title(title)

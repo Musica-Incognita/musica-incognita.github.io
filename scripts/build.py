@@ -721,9 +721,9 @@ def pages(db):
     st = db["stats"]
     def image(f=None):
         if f and (ROOT / "src" / "static" / "assets" / "og" / f"{f}.png").exists():
-            return f"{SITE_URL}/assets/og/{f}.png", f"Musica Incognita — {fam(f)}"
+            return f"{SITE_URL}/assets/og/{f}.png", f"Musica Incognita - {fam(f)}"
         return f"{SITE_URL}/assets/og.png", "Musica Incognita: a vinyl record with a colour-wheel label, and the site’s title"
-    out = [dict(route="#/", title="Musica Incognita", og="Musica Incognita — Listen to what you don’t know yet",
+    out = [dict(route="#/", title="Musica Incognita", og="Musica Incognita - Listen to what you don’t know yet",
                 desc=f"Discover music styles: for {st['subgenres']} subgenres, the essential artists and the album to start "
                      "with, plus related artists and neighbouring scenes. In English and French.", img=image())]
     for f in db["families"]:
@@ -758,8 +758,8 @@ def pages(db):
                          f"{st['subgenres']} subgenres and {st['artists']:,} artists."))
     for p in out:
         if p["route"] != "#/":
-            p.setdefault("og", f"{p['title']} — Musica Incognita")
-            p["title"] = f"{p['title']} — Musica Incognita"
+            p.setdefault("og", f"{p['title']} - Musica Incognita")
+            p["title"] = f"{p['title']} - Musica Incognita"
     return out
 
 
@@ -854,7 +854,7 @@ def write_site(payload, db):
     # textes dans la langue par défaut, et ceux de chaque langue pour le script de la page (src/lang.js choisit)
     p404 = (src / "404.html").read_text(encoding="utf-8")
     keys = set(re.findall(r'data-i18n(?:-aria-label)?="([\w.]+)"', p404))
-    title = lambda c: f"{ui[c]['page.not_found']} — Musica Incognita"
+    title = lambda c: f"{ui[c]['page.not_found']} - Musica Incognita"
     boot = {"def": DEFAULT_LANG, "langs": {c: {"name": d["_lang"]["name"]} for c, d in langs.items()},
             "text": {c: {"title": title(c), **{k: ui[c][k] for k in sorted(keys)}} for c in langs}}
     p404 = fill_i18n(p404, ui[DEFAULT_LANG])
