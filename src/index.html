@@ -48,6 +48,7 @@
 <div class="layout">
 <aside id="side">
   <div class="drawer-top"><b data-en="Filters">Filtres</b><button class="btn" id="close" data-en="Close">Fermer</button></div>
+  <div class="side-main">
   <label for="fCountry" data-en="Country">Pays</label><div class="ms" id="msCountry"><input id="fCountry" role="combobox" aria-expanded="false" aria-autocomplete="list" placeholder="Rechercher un pays…" data-en-placeholder="Search for a country…" autocomplete="off"><div class="dd"></div><div class="sel"></div></div>
   <details class="fold" id="foldSex"><summary><span data-en="Composition">Composition</span><span class="fold-n"></span></summary>
   <div id="fSex">
@@ -61,9 +62,12 @@
   <label for="fDec" data-en="Album decade">Décennie de l’album</label><div class="ms" id="msDec"><input id="fDec" role="combobox" aria-expanded="false" aria-autocomplete="list" placeholder="Choisir des décennies…" data-en-placeholder="Choose decades…" autocomplete="off"><div class="dd"></div><div class="sel"></div></div>
   <details class="fold" id="foldSty"><summary><span data-en="Styles">Styles</span><span class="fold-n"></span></summary>
   <div class="tree" id="tree"></div></details>
-  <button class="btn" id="reset" data-en="Reset">Réinitialiser</button>
+  </div>
+  <div class="side-foot">
+    <button class="btn" id="reset" data-en="Reset">Réinitialiser</button>
   <a class="all" id="about" href="#/a-propos" data-en="About · sources and licenses">À propos · sources et licences</a>
   <div class="ver" id="ver"></div>
+  </div>
 </aside>
 <main id="main"></main>
 </div>
