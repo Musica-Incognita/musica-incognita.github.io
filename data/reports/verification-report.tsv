@@ -604,8 +604,8 @@ ALBUM?	Zunou Keisatsu	Zunou Keisatsu 1 (1972)
 ALBUM?	Zülfü Livaneli	Eşkıya dünyaya hükümdar olmaz (1975)
 GENRE	Big Freedia	MB: Female, seed: non-f
 GENRE	Bulletproof	MB: Male, seed: f
+GENRE	Syd	MB: Male, seed: f
 GENRE	Verka Serduchka	MB: Female, seed: non-f
-INTROUVABLE	702
 INTROUVABLE	A Winged Victory for the Sullen
 INTROUVABLE	A. E. Bizottság
 INTROUVABLE	A. L. Lloyd & Ewan MacColl
@@ -614,12 +614,8 @@ INTROUVABLE	Abed Azrié
 INTROUVABLE	Abu Bakr Salem
 INTROUVABLE	Ace Ventura
 INTROUVABLE	Agatha Christie
-INTROUVABLE	Ahmed Wahby
 INTROUVABLE	Ahn Chi-hwan
-INTROUVABLE	Alannah Myles
-INTROUVABLE	Amel Larrieux
 INTROUVABLE	Ammar 808
-INTROUVABLE	Ana Gabriel
 INTROUVABLE	Anggun
 INTROUVABLE	Ani Lorak
 INTROUVABLE	Anna Vissi
@@ -627,54 +623,41 @@ INTROUVABLE	Annapurna Devi
 INTROUVABLE	Arkona
 INTROUVABLE	Arturo Sandoval
 INTROUVABLE	Asanee–Wasan
-INTROUVABLE	Au Revoir Simone
-INTROUVABLE	Aye Nako
 INTROUVABLE	Aziza Mustafa Zadeh
 INTROUVABLE	Bach Yen
 INTROUVABLE	Baden Powell & Vinícius de Moraes
 INTROUVABLE	Bajofondo
 INTROUVABLE	Balkan Beat Box
 INTROUVABLE	Batushka
-INTROUVABLE	Be Steadwell
 INTROUVABLE	Bebe and Louis Barron
-INTROUVABLE	Becky G
 INTROUVABLE	Benedictine Monks of Santo Domingo de Silos
 INTROUVABLE	Benny Moré
-INTROUVABLE	Bergendy
-INTROUVABLE	Bette Midler
 INTROUVABLE	Big Bang
 INTROUVABLE	Big Bang (NO)
 INTROUVABLE	Billy Cobham
 INTROUVABLE	Bird and Hart
 INTROUVABLE	Blacklist Studio
-INTROUVABLE	Blaque
 INTROUVABLE	Blick Bassy
 INTROUVABLE	Blood Orange
 INTROUVABLE	Boddhi Satva
-INTROUVABLE	Bonnie Tyler
 INTROUVABLE	Boombox
 INTROUVABLE	Bounxeung Synanonh
 INTROUVABLE	Brown Sugar
 INTROUVABLE	Buck Owens and His Buckaroos
-INTROUVABLE	Bully
 INTROUVABLE	CCCP Fedeli alla linea
 INTROUVABLE	Caravan (TH)
-INTROUVABLE	Cassie
 INTROUVABLE	Chalermchai Bunsong
 INTROUVABLE	Champion Jack Dupree
 INTROUVABLE	Chao Chuan
 INTROUVABLE	Charlotte Adigery & Bolis Pupul
 INTROUVABLE	Chen Chien-nien
 INTROUVABLE	Cheng Chih-hua
-INTROUVABLE	Cher
 INTROUVABLE	Chiu Chiu
 INTROUVABLE	Cho Dong-ik
 INTROUVABLE	Cho Dong-jin
-INTROUVABLE	Chyi Chin
 INTROUVABLE	Chế Linh
 INTROUVABLE	Conlon Nancarrow
 INTROUVABLE	Cookie and the Cupcakes
-INTROUVABLE	Corinne Bailey Rae
 INTROUVABLE	Cuong Vu
 INTROUVABLE	Cécile McLorin Salvant
 INTROUVABLE	DAF
@@ -682,12 +665,7 @@ INTROUVABLE	DDT
 INTROUVABLE	Dara Puspita
 INTROUVABLE	Darcy James Argue's Secret Society
 INTROUVABLE	Dariush Dolat-Shahi
-INTROUVABLE	Dawn Richard
-INTROUVABLE	Deniece Williams
-INTROUVABLE	Dhafer Youssef
-INTROUVABLE	Dido
 INTROUVABLE	Dimash Kudaibergen
-INTROUVABLE	Divinyls
 INTROUVABLE	Django Reinhardt
 INTROUVABLE	Dolphin
 INTROUVABLE	Dongseonambuk
@@ -696,17 +674,11 @@ INTROUVABLE	Duy Khánh
 INTROUVABLE	Ebi
 INTROUVABLE	Eddy Grant
 INTROUVABLE	El Hadj M'Hamed El Anka
-INTROUVABLE	Eleftheria Arvanitaki
 INTROUVABLE	Elina Duni
 INTROUVABLE	Elli Medeiros
 INTROUVABLE	Elvis Crespo
 INTROUVABLE	Elvis Phương
 INTROUVABLE	Eoddeonnal
-INTROUVABLE	Esther Phillips
-INTROUVABLE	Eva Cassidy
-INTROUVABLE	Faith Evans
-INTROUVABLE	Fanfare Savale
-INTROUVABLE	Fantasia
 INTROUVABLE	Fantastic Plastic Machine
 INTROUVABLE	Fantom-2
 INTROUVABLE	Faramarz Aslani
@@ -714,7 +686,6 @@ INTROUVABLE	Fawzi Al-Aiedy
 INTROUVABLE	Fereydoun Foroughi
 INTROUVABLE	Final Fantasy
 INTROUVABLE	Fishmans
-INTROUVABLE	Floetry
 INTROUVABLE	Franklin Boukaka
 INTROUVABLE	Freddy Quinn
 INTROUVABLE	Fuerza Regida
@@ -723,23 +694,16 @@ INTROUVABLE	Gedo
 INTROUVABLE	Geoffrey Oryema
 INTROUVABLE	George Frideric Handel
 INTROUVABLE	Geraldo Pino
-INTROUVABLE	Girls Aloud
-INTROUVABLE	Gladys Knight & the Pips
-INTROUVABLE	Glykeria
 INTROUVABLE	Gnawa Diffusion
 INTROUVABLE	Grace Jones
 INTROUVABLE	Griby
-INTROUVABLE	Guedra Guedra
 INTROUVABLE	Guruh Gipsy
-INTROUVABLE	Gwen Stefani
 INTROUVABLE	Hailu Mergia & the Walias
-INTROUVABLE	Halász Judit
 INTROUVABLE	Han Dae-soo
 INTROUVABLE	Hans Zimmer
 INTROUVABLE	Hany Shaker
 INTROUVABLE	Happy End
 INTROUVABLE	Hassan Hakmoun
-INTROUVABLE	Hayley Kiyoko
 INTROUVABLE	Hazel Dickens & Alice Gerrard
 INTROUVABLE	Heaven & Hell
 INTROUVABLE	Hedgehog
@@ -755,138 +719,83 @@ INTROUVABLE	Huong Thanh
 INTROUVABLE	Husky
 INTROUVABLE	Iannis Xenakis
 INTROUVABLE	Idris Ackamoor & The Pyramids
-INTROUVABLE	Illés
-INTROUVABLE	Indigo Girls
-INTROUVABLE	Irene Cara
 INTROUVABLE	Iryna Bilyk
 INTROUVABLE	Isao Suzuki
-INTROUVABLE	Ivy Sole
 INTROUVABLE	Jackie Shane
 INTROUVABLE	Jacqueline Taïeb
 INTROUVABLE	Jan Hammer
 INTROUVABLE	Jane Birkin
 INTROUVABLE	Jang Pil-soon
-INTROUVABLE	Janis Ian
 INTROUVABLE	Jaran Manopetch
-INTROUVABLE	Jennifer Lopez
-INTROUVABLE	Jewel
 INTROUVABLE	Jil Jilala
-INTROUVABLE	Joanna Brouk
 INTROUVABLE	Joe Harriott & John Mayer
 INTROUVABLE	Johnny Kemp
 INTROUVABLE	Jon Secada
 INTROUVABLE	José Feliciano
 INTROUVABLE	Jung Tae-chun
 INTROUVABLE	K'naan
-INTROUVABLE	KT Tunstall
 INTROUVABLE	Kan Takagi
-INTROUVABLE	Kany García
 INTROUVABLE	Kaspiyskiy Gruz
 INTROUVABLE	Kasta
 INTROUVABLE	Katie Melua
-INTROUVABLE	Kelly Price
-INTROUVABLE	Kelly Rowland
-INTROUVABLE	Kelsey Lu
-INTROUVABLE	Keri Hilson
-INTROUVABLE	Kesha
-INTROUVABLE	Kex
-INTROUVABLE	Khimera
 INTROUVABLE	Khánh Ly
 INTROUVABLE	Kim Petras
-INTROUVABLE	Kirpichi
 INTROUVABLE	Klein + M.B.O.
 INTROUVABLE	Kode9 & the Spaceape
 INTROUVABLE	Koji Kondo
-INTROUVABLE	Kolibri
-INTROUVABLE	Koncz Zsuzsa
-INTROUVABLE	Kovács Kati
 INTROUVABLE	Krasnoznamyonnaya Diviziya Imeni Moyey Babushki
 INTROUVABLE	Kurt Weill
 INTROUVABLE	La India
 INTROUVABLE	La Pestilencia
-INTROUVABLE	Laura Pausini
-INTROUVABLE	Laurel Halo
 INTROUVABLE	Lee Jung-sun
 INTROUVABLE	Lee Seung-yeol
 INTROUVABLE	Lemchaheb
-INTROUVABLE	Leningrad
 INTROUVABLE	Leonid Fyodorov
 INTROUVABLE	Les Ambassadeurs
 INTROUVABLE	Les McCann & Eddie Harris
 INTROUVABLE	Li Chien-fu
 INTROUVABLE	Li Shou-chuan
-INTROUVABLE	Light Asylum
 INTROUVABLE	Linda
 INTROUVABLE	Liuk
-INTROUVABLE	Lizzy Mercier Descloux
-INTROUVABLE	Locomotiv GT
-INTROUVABLE	Lotfi Bouchnak
 INTROUVABLE	Loud
 INTROUVABLE	Louisa Mark
-INTROUVABLE	Lower Dens
 INTROUVABLE	Lubomyr Melnyk
 INTROUVABLE	Lura
-INTROUVABLE	Lydia Loveless
 INTROUVABLE	Lệ Thu
 INTROUVABLE	MCK
 INTROUVABLE	Maalem Mahmoud Gania
 INTROUVABLE	Magma (KR)
-INTROUVABLE	Mahala Rai Banda
 INTROUVABLE	Main Source
-INTROUVABLE	Majid Bekkas
 INTROUVABLE	MakSim
-INTROUVABLE	Mal Devisa
 INTROUVABLE	Manop Putthan
 INTROUVABLE	Mantra Keruaka
 INTROUVABLE	Maria Arnal & Marcel Bagés
-INTROUVABLE	Maria Farantouri
-INTROUVABLE	Mary Lambert
 INTROUVABLE	Mashnin Band
-INTROUVABLE	Master Musicians of Jajouka
 INTROUVABLE	Max Richter
-INTROUVABLE	Meg Baird
-INTROUVABLE	Melanie
 INTROUVABLE	Melechesh
-INTROUVABLE	Meshell Ndegeocello
 INTROUVABLE	Mi-seon-i
 INTROUVABLE	Michael Smith
 INTROUVABLE	Michel Camilo
-INTROUVABLE	Michelle Branch
 INTROUVABLE	Mikhey i Dzhumandzhi
 INTROUVABLE	Miquel Brown
 INTROUVABLE	Mohsen Namjoo
-INTROUVABLE	Molly Nilsson
 INTROUVABLE	Mon Laferte
 INTROUVABLE	Monetochka
-INTROUVABLE	Moor Mother
-INTROUVABLE	Munir Bashir
 INTROUVABLE	Murahachibu
-INTROUVABLE	Muzsikás
-INTROUVABLE	Myriam Hernández
-INTROUVABLE	Márta Sebestyén
 INTROUVABLE	N.E.R.D.
 INTROUVABLE	Nadah El Shazly
 INTROUVABLE	Najat Aatabou
-INTROUVABLE	Nana Mouskouri
-INTROUVABLE	Naseer Shamma
-INTROUVABLE	Natalie Merchant
 INTROUVABLE	Nazem Al-Ghazali
 INTROUVABLE	New Formosa Band
 INTROUVABLE	Nicomedes Santa Cruz
 INTROUVABLE	Nina Matviienko
-INTROUVABLE	Nina Nastasia
-INTROUVABLE	Olga Tañón
-INTROUVABLE	Olivia Newton-John
 INTROUVABLE	Opetaia Foa'i
 INTROUVABLE	Orville Peck
-INTROUVABLE	Oum
 INTROUVABLE	Pan Yueh-yun
 INTROUVABLE	Paquito D'Rivera
-INTROUVABLE	Paula Cole
 INTROUVABLE	Pete Rodríguez
 INTROUVABLE	Petlya Pristrastiya
 INTROUVABLE	Petrol Girls
-INTROUVABLE	Phoebe Snow
 INTROUVABLE	Phạm Duy
 INTROUVABLE	Plach Yeremii
 INTROUVABLE	Poet and the Village Chief
@@ -894,39 +803,24 @@ INTROUVABLE	Pongsit Kamphee
 INTROUVABLE	Ppippi Band
 INTROUVABLE	Ptitsa Yem
 INTROUVABLE	R. Dean Taylor
-INTROUVABLE	Rae Spoon
-INTROUVABLE	Rahim AlHaj
 INTROUVABLE	Ramesh
 INTROUVABLE	Rashed Al-Majed
 INTROUVABLE	Rasmee Isan Soul
-INTROUVABLE	Raïna Raï
 INTROUVABLE	Rev. Gary Davis
 INTROUVABLE	Richard Rodgers & Oscar Hammerstein II
-INTROUVABLE	Rickie Lee Jones
 INTROUVABLE	Rihanna
-INTROUVABLE	Rina Sawayama
 INTROUVABLE	Riya
-INTROUVABLE	Rosario Bléfari
 INTROUVABLE	Rotator
 INTROUVABLE	Rusko
 INTROUVABLE	Ruslana
-INTROUVABLE	Saad Lamjarred
 INTROUVABLE	Sabah
 INTROUVABLE	Sadat & Alaa 50
-INTROUVABLE	Saint Etienne
-INTROUVABLE	Saliha
 INTROUVABLE	Sally Nyolo
 INTROUVABLE	Sanullim
-INTROUVABLE	Sarah McLachlan
-INTROUVABLE	Scandal
 INTROUVABLE	Scorpion Kings
-INTROUVABLE	Shawn Colvin
-INTROUVABLE	Shura
 INTROUVABLE	Siavash Ghomayshi
-INTROUVABLE	Sibylle Baier
 INTROUVABLE	Sinchon Blues
 INTROUVABLE	Skip Spence
-INTROUVABLE	Skryabin
 INTROUVABLE	Small Giant
 INTROUVABLE	Smoky Mo
 INTROUVABLE	Sofia Rotaru
@@ -938,25 +832,13 @@ INTROUVABLE	Strangers (KR)
 INTROUVABLE	Stuk Bambuka v XI chasov
 INTROUVABLE	Suntaraporn
 INTROUVABLE	Suraphol Sombatcharoen
-INTROUVABLE	Syd
-INTROUVABLE	Syreeta
-INTROUVABLE	Syrius
 INTROUVABLE	Talnik
-INTROUVABLE	Tami T
-INTROUVABLE	Tamia
 INTROUVABLE	Tanok na Maidani Kongo
-INTROUVABLE	Tanya Stephens
-INTROUVABLE	Tegan and Sara
-INTROUVABLE	Tequilajazzz
-INTROUVABLE	The Cardigans
-INTROUVABLE	The Corrs
 INTROUVABLE	The Faces
 INTROUVABLE	The Hyper-On Experience
 INTROUVABLE	The Jacks
-INTROUVABLE	The Japanese House
 INTROUVABLE	The Kills
 INTROUVABLE	The Monks
-INTROUVABLE	The Motels
 INTROUVABLE	The Pretenders
 INTROUVABLE	The VYO
 INTROUVABLE	Thomas Mapfumo
@@ -969,12 +851,10 @@ INTROUVABLE	Trio Bimbo
 INTROUVABLE	Trypes
 INTROUVABLE	Tsai Chin
 INTROUVABLE	Tsai Lan-chin
-INTROUVABLE	Tweet
 INTROUVABLE	U&I Blue
 INTROUVABLE	Ukulele (TW)
 INTROUVABLE	Unnine Ibalgwan
 INTROUVABLE	V'Moto-Rock
-INTROUVABLE	Vanessa Carlton
 INTROUVABLE	Vasilis Tsitsanis
 INTROUVABLE	Venya D'rkin
 INTROUVABLE	Vigen
@@ -983,12 +863,8 @@ INTROUVABLE	Warda
 INTROUVABLE	World Soundscape Project
 INTROUVABLE	Yanka Dyagileva
 INTROUVABLE	Yockie Soerjoprajogo
-INTROUVABLE	Zola Jesus
 INTROUVABLE	Zouk Machine
 INTROUVABLE	Zul F
-INTROUVABLE	Zvuki Mu
-INTROUVABLE	k.d. lang
-INTROUVABLE	Ángela Aguilar
 MATCH-DOUTEUX	2H Company	2H Company [RU] 
 MATCH-DOUTEUX	4 Pozitsii Bruno	4 Позиции Бруно [RU] 
 MATCH-DOUTEUX	5'Nizza	5’nizza [UA] 
