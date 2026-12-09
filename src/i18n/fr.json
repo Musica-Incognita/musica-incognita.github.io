@@ -88,7 +88,6 @@
   "one": "Afficher le suivant",
   "other": "Afficher les {n} suivants"
  },
- "charts.shown_of": "{shown} sur {total}",
  "charts.subtitle": "{n} albums cités dans au moins deux des {k} classements : {lists}",
  "charts.tied": "ex æquo",
  "charts.title": "Classement agrégé des albums",

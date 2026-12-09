@@ -88,7 +88,6 @@
   "one": "Show the next one",
   "other": "Show the next {n}"
  },
- "charts.shown_of": "{shown} of {total}",
  "charts.subtitle": "{n} albums cited in at least two of the {k} rankings: {lists}",
  "charts.tied": "tied",
  "charts.title": "Aggregate album ranking",
