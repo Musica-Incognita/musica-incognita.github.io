@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Choisir la police du logo — Musica Incognita</title>
+<link rel="icon" href="/assets/logo.svg" type="image/svg+xml">
+<!-- Page temporaire de choix (branche map-viewer), à retirer une fois la police choisie.
+     Polices réduites aux lettres de « Musica Incognita » (Google Fonts, paramètre text=), auto-hébergées, licence SIL OFL 1.1. -->
+<style>
+@font-face{font-family:"Archivo";font-weight:700 800;src:url(/assets/fonts/archivo-latin.woff2) format("woff2")}
+@font-face{font-family:"Inter";font-weight:400 700;src:url(/assets/fonts/inter-latin.woff2) format("woff2")}
+@font-face{font-family:"P01";src:url(/assets/fonts/logo-choix/bricolage-grotesque.woff2) format("woff2")}
+@font-face{font-family:"P02";src:url(/assets/fonts/logo-choix/syne.woff2) format("woff2")}
+@font-face{font-family:"P03";src:url(/assets/fonts/logo-choix/unbounded.woff2) format("woff2")}
+@font-face{font-family:"P04";src:url(/assets/fonts/logo-choix/space-grotesk.woff2) format("woff2")}
+@font-face{font-family:"P05";src:url(/assets/fonts/logo-choix/fraunces.woff2) format("woff2")}
+@font-face{font-family:"P06";src:url(/assets/fonts/logo-choix/dm-serif-display.woff2) format("woff2")}
+@font-face{font-family:"P07";src:url(/assets/fonts/logo-choix/bungee.woff2) format("woff2")}
+@font-face{font-family:"P08";src:url(/assets/fonts/logo-choix/righteous.woff2) format("woff2")}
+@font-face{font-family:"P09";src:url(/assets/fonts/logo-choix/monoton.woff2) format("woff2")}
+@font-face{font-family:"P10";src:url(/assets/fonts/logo-choix/shrikhand.woff2) format("woff2")}
+@font-face{font-family:"P11";src:url(/assets/fonts/logo-choix/rubik-mono-one.woff2) format("woff2")}
+@font-face{font-family:"P12";font-style:italic;src:url(/assets/fonts/logo-choix/playfair-display.woff2) format("woff2")}
+:root{color-scheme:light;--bg:#fff;--page:#f4f4f7;--fg:#16161a;--mut:#62626c;--line:#e4e4ea;--dark:#121214;--dark-fg:#f2f2f5;--dark-line:#2a2a31;--accent:#3b3bf5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--fg);font:15px/1.5 Inter,system-ui,sans-serif}
+main{max-width:1200px;margin:0 auto;padding:40px 24px 64px}
+h1{margin:0 0 8px;font:800 36px/1.1 Archivo,sans-serif;letter-spacing:-.02em}
+.intro{max-width:760px;margin:0 0 32px;color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(540px,1fr));gap:20px}
+.card{overflow:hidden;background:var(--bg);border:1px solid var(--line);border-radius:16px}
+.meta{display:flex;align-items:baseline;gap:10px;padding:14px 18px 0}
+.num{display:inline-grid;place-items:center;min-width:30px;height:30px;padding:0 8px;border-radius:999px;background:var(--fg);color:var(--bg);font-weight:700;font-size:13px}
+.name{font-weight:700}
+.why{padding:4px 18px 0;color:var(--mut);font-size:13px}
+.big{padding:22px 18px 10px;font-size:46px;line-height:1.1;white-space:nowrap}
+.big span{display:inline-block}
+/* en-tête réel : 72 px de haut, logo 28 px, nom dans 224 px (largeur de la colonne des filtres) */
+.bars{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:8px;height:72px;padding:0 18px;overflow:hidden}
+.bar.dark{background:var(--dark);color:var(--dark-fg);border-left:1px solid var(--dark-line)}
+.bar img{flex:none;width:28px;height:28px}
+.bar .t{display:flex;flex-direction:column;min-width:0}
+.bar .n{width:max-content;font-size:22px;line-height:1;white-space:nowrap}
+.bar small{margin-top:3px;font:400 11px/1.2 Inter,sans-serif;opacity:.6}
+.fit{padding:6px 18px 12px;font-size:12px;color:var(--mut)}
+.fit.over{color:#c0392b}
+.cur{border-color:var(--accent)}
+footer{margin-top:40px;color:var(--mut);font-size:13px;text-align:center}
+</style>
+</head>
+<body>
+<main>
+<h1>Police du logo « Musica Incognita »</h1>
+<p class="intro">Douze propositions pour le seul nom du site, en haut à gauche (le reste de l'interface garde Archivo et
+Inter), plus la police actuelle pour comparer. Chaque carte montre le nom en grand, puis tel qu'il apparaîtrait dans
+l'en-tête, en clair et en sombre, avec le logo et la version. Le nom doit tenir dans 224 px (largeur de la colonne des
+filtres) : la ligne sous chaque carte indique sa largeur à 22 px. Toutes sont sous licence libre SIL OFL 1.1.
+Donne-moi simplement le numéro choisi.</p>
+<div class="grid" id="grid"></div>
+<footer>Page temporaire, branche map-viewer : elle sera retirée une fois la police choisie.</footer>
+</main>
+<script>
+const P = [
+  ['0', 'Archivo Black (actuelle)', 'Grotesque très grasse, sobre et compacte : la référence.', 'Archivo', 800, 'normal', '-0.02em'],
+  ['1', 'Bricolage Grotesque', 'Grotesque expressive aux détails un peu bricolés : chaleureuse, indépendante, « fanzine ».', 'P01', 800, 'normal', '-0.02em'],
+  ['2', 'Syne', 'Conçue pour un centre d’art : large, étrange, avant-gardiste ; colle à « Incognita ».', 'P02', 800, 'normal', '0'],
+  ['3', 'Unbounded', 'Arrondie et large, très affiche de festival électronique.', 'P03', 700, 'normal', '-0.01em'],
+  ['4', 'Space Grotesk', 'Grotesque géométrique aux accents techniques : moderne, discrète, lisible.', 'P04', 700, 'normal', '-0.02em'],
+  ['5', 'Fraunces', 'Sérif « old style » molle et gourmande : pochette de disque des années 70, classique et jazz.', 'P05', 900, 'normal', '-0.01em'],
+  ['6', 'DM Serif Display', 'Sérif à fort contraste, élégante : maison de disques, catalogue de musique classique.', 'P06', 400, 'normal', '0'],
+  ['7', 'Bungee', 'Lettrage d’enseigne verticale et de rue : salle de concert, hip-hop, punk.', 'P07', 400, 'normal', '0'],
+  ['8', 'Righteous', 'Rétro arrondie, Art déco des années 30 revue années 70 : juke-box, soul et funk.', 'P08', 400, 'normal', '0'],
+  ['9', 'Monoton', 'Néon à lignes parallèles : enseigne de disquaire ou de club, rappelle les sillons d’un vinyle.', 'P09', 400, 'normal', '0'],
+  ['10', 'Shrikhand', 'Script gras penché, très affiche indienne et Bollywood : joyeuse et musicale.', 'P10', 400, 'normal', '0'],
+  ['11', 'Rubik Mono One', 'Capitales grasses à chasse fixe : brutale, graphique, très « label indé ».', 'P11', 400, 'normal', '-0.02em'],
+  ['12', 'Playfair Display Black Italic', 'Didone italique noire : chic et dramatique, couverture de magazine musical.', 'P12', 900, 'italic', '0'],
+];
+const g = document.getElementById('grid');
+for (const [n, name, why, fam, w, sty, ls] of P) {
+  const css = `font-family:"${fam}",serif;font-weight:${w};font-style:${sty};letter-spacing:${ls}`;
+  const bar = cls => `<div class="bar ${cls}"><img src="/assets/logo.svg" alt=""><span class="t"><span class="n" style='${css}'>Musica Incognita</span><small>Version 2.0.0</small></span></div>`;
+  g.insertAdjacentHTML('beforeend', `<section class="card${n === '0' ? ' cur' : ''}"><div class="meta"><span class="num">${n}</span><span class="name">${name}</span></div>
+    <div class="why">${why}</div><div class="big" style='${css}'><span>Musica Incognita</span></div><div class="bars">${bar('')}${bar('dark')}</div><div class="fit"></div></section>`);
+}
+document.fonts.ready.then(() => document.querySelectorAll('.card').forEach(c => {
+  // place du nom dans l'en-tête : 224 px moins le logo (28 px) et l'écart (8 px) ; trop large : taille réduite pour tenir
+  const w = Math.round(c.querySelector('.bar .n').getBoundingClientRect().width), f = c.querySelector('.fit'), fs = Math.floor(22 * 188 / w);
+  if (w > 188) c.querySelectorAll('.bar .n').forEach(n => n.style.fontSize = fs + 'px');
+  f.textContent = w <= 188 ? `${w} px à 22 px : tient dans l’en-tête tel quel.` : `${w} px à 22 px : trop large, affiché ici en ${fs} px pour tenir dans l’en-tête.`;
+  if (w > 188) f.classList.add('over');
+  // nom en grand : réduit s'il dépasse la carte
+  const big = c.querySelector('.big'), bw = big.querySelector('span').getBoundingClientRect().width, room = big.clientWidth - 36;
+  if (bw > room) big.style.fontSize = Math.floor(46 * room / bw) + 'px';
+}));
+</script>
+</body>
+</html>
