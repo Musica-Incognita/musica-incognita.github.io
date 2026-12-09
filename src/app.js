@@ -305,7 +305,7 @@ const ICO_OK = ICO_SVG('<path d="M5 12.5 10 17.5 19 7"/>'), ICO_FAIL = ICO_SVG('
 const ICO_PLAY = ICO_SVG('<path d="M7 4.5v15l12-7.5z"/>');
 // service choisi : lien « ▶ Tidal » (pour en changer : menu « Paramètres ») ; sinon bouton « ▶ Écouter » qui ouvre le menu
 const lsInner = q => { const s = service();
-  return (s ? `<a class="lsgo" href="${s[2]}${q}" target="_blank" rel="noopener" title="${T('listen.search_on')} ${s[1]}">${ICO_PLAY}${s[1]}</a>`
+  return (s ? `<a class="lsgo" data-s="${s[0]}" href="${s[2]}${q}" target="_blank" rel="noopener" title="${T('listen.search_on')} ${s[1]}">${ICO_PLAY}${s[1]}</a>`
     : `<button type="button" class="lsm" aria-haspopup="menu" aria-expanded="false" aria-controls="lsmenu" title="${T('listen.choose')}">${ICO_PLAY}${T('listen.listen')}</button>`)
     + `<button type="button" data-copy="${esc(decodeURIComponent(q))}" title="${T('listen.copy_title')}" aria-label="${T('listen.copy')}">${ICO_COPY}</button>`; };
 const listen = (a, x) => { if (!a || !x) return '';

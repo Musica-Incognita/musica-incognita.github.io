@@ -37,6 +37,11 @@
   --bg:light-dark(#ffffff,#121214);--page:light-dark(#f4f4f7,#0c0c0e);--fg:light-dark(#16161a,#ececf0);--mut:light-dark(#62626c,#a2a2ae);
   --line:light-dark(#e4e4ea,#2a2a31);--line-strong:light-dark(#8e8e98,#686874);--soft:light-dark(#eaeaef,#1c1c21);--box:light-dark(#f4f4f7,#18181c);--tile:light-dark(#ffffff,#2a2a31);--input:light-dark(#fff,#1a1a1f);
   --link:light-dark(#2b3cf0,#9aa5ff);--gold:light-dark(#8f6200,#f0c050);--goldbg:light-dark(#fff4d6,#3a2e10);
+  /* couleurs des services d'écoute, relevées sur leurs icônes et pages officielles (2026) ; texte lisible dessus.
+     Tidal : noir, blanc en mode sombre (logo noir et blanc) */
+  --svc-tidal:light-dark(#000000,#ffffff);--svc-tidal-ink:light-dark(#ffffff,#000000);--svc-spotify:#1ed760;--svc-spotify-ink:#000000;
+  --svc-youtube:#ff0033;--svc-youtube-ink:#ffffff;--svc-apple:#fa2d48;--svc-apple-ink:#ffffff;
+  --svc-amazon:#34dde6;--svc-amazon-ink:#000000;--svc-deezer:#a238ff;--svc-deezer-ink:#ffffff;
   --f-f:light-dark(#b0279f,#f08ae0);--f-m:light-dark(#2f63b0,#8cb4f0);--f-n:light-dark(#18866a,#6fd6b4);--f-u:var(--mut);
   --on-fc:#ffffff;--ink:#16161a;--shade:#000;--scrim:color-mix(in srgb,var(--shade) 47%,transparent);
   /* couleur de famille : posée par src/app.js (famVars) sur #main et les cartes via data-fam ; valeurs par défaut (teinte 45°) */
@@ -243,6 +248,15 @@ button.pill{font-family:inherit;cursor:pointer}
 /* « ▶ Tidal » / « ▶ Écouter » : icône centrée verticalement sur le texte de la pastille */
 .ls .lsgo,.ls .lsm{display:inline-flex;align-items:center;gap:var(--s-1);margin-right:var(--s-1);vertical-align:bottom}
 .ls .lsgo svg,.ls .lsm svg{width:var(--t-xs);height:var(--t-xs);padding:0}
+/* lien du service choisi : aux couleurs du service ; au survol, cerné d'encre */
+.lsgo[data-s=tidal]{--svc:var(--svc-tidal);--svc-ink:var(--svc-tidal-ink)}
+.lsgo[data-s=spotify]{--svc:var(--svc-spotify);--svc-ink:var(--svc-spotify-ink)}
+.lsgo[data-s=youtube]{--svc:var(--svc-youtube);--svc-ink:var(--svc-youtube-ink)}
+.lsgo[data-s=apple]{--svc:var(--svc-apple);--svc-ink:var(--svc-apple-ink)}
+.lsgo[data-s=amazon]{--svc:var(--svc-amazon);--svc-ink:var(--svc-amazon-ink)}
+.lsgo[data-s=deezer]{--svc:var(--svc-deezer);--svc-ink:var(--svc-deezer-ink)}
+.ls a.lsgo,.ls a.lsgo:hover{border-color:var(--svc);background:var(--svc);color:var(--svc-ink);font-weight:var(--fw-medium)}
+.ls a.lsgo:hover{box-shadow:0 0 0 var(--bw) var(--fg)}
 .ls .lsm.anch{anchor-name:--ls;border-color:var(--fg)}  /* bouton du menu ouvert */
 /* menu des services d'écoute : popover sous son bouton (ancrage CSS ; retourné s'il manque de place) */
 .lsmenu{position-anchor:--ls;inset:auto;top:anchor(bottom);left:anchor(left);position-try-fallbacks:flip-block,flip-inline;margin:var(--s-1) 0 0;padding:var(--s-1);background:var(--input);color:var(--fg);border:var(--bw) solid var(--line);border-radius:var(--r-md);box-shadow:var(--shadow-pop)}

@@ -40,6 +40,12 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 | `--link` | `#2b3cf0` | `#9aa5ff` | Liens, focus clavier, cases cochées, badge du bouton Filtres |
 | `--gold` | `#8f6200` | `#f0c050` | Étoile des albums classés et texte des badges de classement |
 | `--goldbg` | `#fff4d6` | `#3a2e10` | Fond des badges de classement et du bandeau « Filtres actifs » |
+| `--svc-tidal` / `-ink` | `#000000` / `#ffffff` | `#ffffff` / `#000000` | Lien d'écoute Tidal (fond / texte) |
+| `--svc-spotify` / `-ink` | `#1ed760` / `#000000` | idem | Lien d'écoute Spotify |
+| `--svc-youtube` / `-ink` | `#ff0033` / `#ffffff` | idem | Lien d'écoute YouTube Music |
+| `--svc-apple` / `-ink` | `#fa2d48` / `#ffffff` | idem | Lien d'écoute Apple Music |
+| `--svc-amazon` / `-ink` | `#34dde6` / `#000000` | idem | Lien d'écoute Amazon Music |
+| `--svc-deezer` / `-ink` | `#a238ff` / `#ffffff` | idem | Lien d'écoute Deezer |
 | `--f-f` | `#b0279f` | `#f08ae0` | Icône féminin, cœur du pied de page |
 | `--f-m` | `#2f63b0` | `#8cb4f0` | Icône masculin |
 | `--f-n` | `#18866a` | `#6fd6b4` | Icône non binaire |
