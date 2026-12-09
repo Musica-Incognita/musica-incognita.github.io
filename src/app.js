@@ -325,7 +325,7 @@ function aboutPage() {
     [ext(REPO + '/blob/main/LICENSE', T('Code du site', 'Site code')), 'MIT'],
     [ext(REPO + '/blob/main/LICENSE-DATA.md', T('Sélection, descriptions et traductions', 'Selection, descriptions and translations')), 'CC BY 4.0'],
     [ext('https://github.com/twitter/twemoji', T('Drapeaux (Twemoji)', 'Flags (Twemoji)')), 'CC BY 4.0'],
-    [T('Polices Archivo et Inter', 'Archivo and Inter fonts'), 'SIL OFL 1.1']];
+    [T('Polices Archivo, Inter et Righteous (logo)', 'Archivo, Inter and Righteous (logo) fonts'), 'SIL OFL 1.1']];
   return `<div class="crumb"><a href="#/">${T('Accueil', 'Home')}</a> › ${T('À propos', 'About')}</div>
   <h2>${T('À propos', 'About')}</h2><div class="sub-t">${T('Sources et licences', 'Sources and licenses')}</div>
   <p class="lead">${T(`Musica Incognita est un projet personnel pour découvrir des styles musicaux : une sélection de

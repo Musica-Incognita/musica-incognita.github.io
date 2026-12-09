@@ -99,7 +99,8 @@ ne pas oublier :
 - Page « À propos » (`#/a-propos`, `aboutPage()`) : sources, adresses des classements (`CHART_URL` dans `build.py`,
   une entrée par classement de `CHART_LISTS`), licences. Licences du dépôt : `LICENSE` (MIT, code)
   et `LICENSE-DATA.md` (CC BY 4.0, contenu éditorial).
-- Polices Archivo et Inter auto-hébergées (`src/static/assets/fonts/*.woff2`, `@font-face` en tête de `src/style.css`,
+- Polices Archivo et Inter auto-hébergées, plus Righteous pour le seul nom du site (`--brand-font`, réduite aux lettres
+  de « Musica Incognita » : à retélécharger avec `text=` si le nom change) (`src/static/assets/fonts/*.woff2`, `@font-face` en tête de `src/style.css`,
   licence OFL) : pas de Google Fonts ni d'autre requête vers un tiers. Une graisse ou un alphabet en plus se
   télécharge depuis l'API Google Fonts (CSS2, agent utilisateur générique) et s'ajoute aux `@font-face`.
 - Numéro de version x.y.z en tout petit sous le nom du site (`#ver`), calculé par `site_version()`

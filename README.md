@@ -68,4 +68,5 @@ Documentation, in French: [data format and procedures](docs/donnees.md) · [read
 - Data: [MusicBrainz](https://musicbrainz.org/) (CC0), Wikipedia
   (CC BY-SA 4.0), rankings (owned by their publishers, cited for reference); details in [LICENSE-DATA.md](LICENSE-DATA.md).
 - Flags: [Twemoji](https://github.com/twitter/twemoji) (© Twitter, Inc. and contributors, CC BY 4.0). Fonts:
-  [Archivo](https://github.com/Omnibus-Type/Archivo) and [Inter](https://github.com/rsms/inter) (SIL Open Font License 1.1).
+  [Archivo](https://github.com/Omnibus-Type/Archivo), [Inter](https://github.com/rsms/inter) and, for the site name,
+  [Righteous](https://fonts.google.com/specimen/Righteous) (SIL Open Font License 1.1).

@@ -10,7 +10,7 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 | Idée | Les intercalaires colorés d'un bac à disques : chaque famille a sa couleur, reprise sur ses pages |
 | Image | Le mur de familles en couleurs pleines à l'accueil ; pochettes numérotées teintées pour les albums |
 | Couleur | Blanc / encre presque noire ; couleur de famille (oklch, une teinte par famille) ; bleu électrique pour les liens ; or pour ★ |
-| Typographie | Archivo 800 (titres) + Inter (texte) |
+| Typographie | Archivo 800 (titres) + Inter (texte) ; Righteous pour le seul nom du site |
 | Mise en page | Barre du haut + filtres à gauche ; page en bandeau teinté puis contenu ; mobile : filtres en tiroir, tableaux en fiches |
 
 ## Thèmes
@@ -132,6 +132,7 @@ Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 |---|---|
 | `--disp` | `"Archivo", system-ui, sans-serif` (titres, chiffres) |
 | `--txt` | `"Inter", system-ui, -apple-system, "Segoe UI", sans-serif` (texte) |
+| `--brand-font` | `"Righteous", var(--disp)` (nom du site dans l'en-tête et les images d'aperçu ; fichier réduit aux lettres du nom) |
 | `--flag` | `"Twemoji Country Flags"` (drapeaux seulement) |
 | `--mono` | `ui-monospace, "SF Mono", Menlo, Consolas, monospace` (code : polices du système, aucun téléchargement) |
 
@@ -139,7 +140,7 @@ Polices auto-hébergées dans `src/static/assets/fonts/` (servies sur `assets/fo
 `src/style.css` : fichiers variables, un par alphabet (latin, latin étendu, vietnamien ; plus cyrillique et grec pour
 Inter), chacun téléchargé seulement si la page contient un caractère de sa plage. Les deux fichiers latins sont
 préchargés (`<link rel="preload">` dans `src/index.html`). Graisses disponibles : Archivo 700 à 800 ; Inter 400 à 700.
-Licences : `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`.
+Licences : `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`, `OFL-Righteous.txt`.
 
 **Graisses**
 
@@ -187,7 +188,7 @@ Licences : `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`.
 |---|---|
 | `h2` (titre de page) | Archivo 800, `--t-2xl`, `--lh-tight`, `--tr-display` |
 | `h3` (section) | Archivo 700, `--t-lg`, `--lh-snug`, `--tr-title`, marge haute `--s-7` ; un `<small>` éventuel en Inter 400 `--t-ui` `--mut` |
-| Titre du site | Archivo 800, `--t-lg`, interligne 1 |
+| Titre du site | Righteous 400 (`--brand-font`), `--t-lg`, interligne 1, approche normale ; version dessous en Inter `--t-2xs` `--mut` |
 | `p.lead` (chapeau) | `--t-lead`, `--text-w` (72 caractères) de large au plus |
 | Titre de groupe | Inter 600 `--t-sm` : libellés des filtres (`--fg`), en-têtes de tableau et sous-titres d'infobox (`--mut`) |
 | `.sub-t`, `.hat` (sous-titre, introduction de liste) | `--t-ui`, `--mut` |

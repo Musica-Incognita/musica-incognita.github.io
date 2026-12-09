@@ -70,4 +70,5 @@ Documentation : [format des données et procédures](docs/donnees.md) · [API JS
   (CC BY-SA 4.0), classements (propriété de leurs éditeurs, cités en référence) ; détail dans
   [LICENSE-DATA.md](LICENSE-DATA.md).
 - Drapeaux : [Twemoji](https://github.com/twitter/twemoji) (© Twitter, Inc. et contributeurs, CC BY 4.0). Polices :
-  [Archivo](https://github.com/Omnibus-Type/Archivo) et [Inter](https://github.com/rsms/inter) (SIL Open Font License 1.1).
+  [Archivo](https://github.com/Omnibus-Type/Archivo), [Inter](https://github.com/rsms/inter) et, pour le nom du site,
+  [Righteous](https://fonts.google.com/specimen/Righteous) (SIL Open Font License 1.1).
