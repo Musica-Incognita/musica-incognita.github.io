@@ -186,7 +186,9 @@ $('#tree').addEventListener('change', e => { const i = e.target;
 function fillSelects() {
   const cnt = (key, fn) => { const m = {}; DB.artists.filter(a => pass(a, key)).forEach(a => fn(a).forEach(k => m[k] = (m[k] || 0) + 1)); return m; };
   const cc = cnt('country', a => [a.country]);
-  multi('#msCountry', 'country', Object.keys(DB.countries).sort((x, y) => country(x).localeCompare(country(y), LANG)), cc, country, flagOf);
+  const countries = Object.keys(DB.countries).sort((x, y) => country(x).localeCompare(country(y), LANG));
+  multi('#msCountry', 'country', countries, cc, country, flagOf);
+  if ($('#msMap')) multi('#msMap', 'country', countries, cc, country, flagOf);  // recherche de la carte (#/map)
   const dc = cnt('dec', a => [...new Set(a.albums.filter(x => x.y && albumOk(x, 'dec')).map(decOf))]);
   multi('#msDec', 'dec', Object.keys(dc).concat(st.dec).filter((v, i, l) => l.indexOf(v) === i).sort(), dc, d => { const t = decName(d); return t[0].toUpperCase() + t.slice(1); });
   const sc = cnt('sex', a => [sexOf(a)]);
@@ -394,6 +396,106 @@ function apiPage() {
 const FAM_COLS = [['rock', 'metal', 'punk', 'country-folk', 'soul-r-b-funk', 'jazz', 'blues'],
   ['pop', 'chanson-pop-francophone', 'electronique', 'drum-bass', 'bass-music', 'hip-hop', 'rap-francophone'],
   ['reggae-caraibes', 'amerique-latine', 'afrique', 'moyen-orient-maghreb-asie', 'musiques-d-europe', 'classique-moderne-experimental-bo', 'musique-classique']];
+// ---------- carte du monde (#/map) ----------
+// Fond : assets/world.js (scripts/worldmap.py : Natural Earth, projection Equal Earth), chargé à la première visite.
+// La carte et sa recherche sont construites une fois (par langue), puis replacées dans chaque rendu : le zoom et la
+// position restent. Un clic sur un pays l'ajoute au filtre des pays (st.country), un second clic l'en retire.
+let mapW = null, mapLang = '', mapLoading = false, mapPrev = null, mapClicked = false, mapCnt = {}, mapApply, mapZoomTo;
+const mapV = { cx: null, cy: null, k: 1 };  // centre (unités du fond) et zoom (1 : le monde entier)
+const mapCounts = () => { const m = {}; DB.artists.filter(a => pass(a, 'country')).forEach(a => m[a.country] = (m[a.country] || 0) + 1); return m; };
+const nArt = n => `${n} ${T(n > 1 ? 'artistes' : 'artiste', n === 1 ? 'artist' : 'artists')}`;
+function mapPage() {
+  const cnt = mapCounts(), top = Object.keys(cnt).sort((x, y) => cnt[y] - cnt[x]).slice(0, 16);
+  const list = c => DB.artists.filter(a => a.country === c && pass(a));
+  return `<div class="crumb"><a href="#/">${T('Accueil', 'Home')}</a> › ${T('Carte', 'Map')}</div>
+  <h2>${T('Carte du monde', 'World map')}</h2><div class="sub-t">${T('Un clic sur un pays l’ajoute au filtre, un second clic l’en retire · molette ou pincement pour zoomer, glisser pour se déplacer', 'Click a country to add it to the filter, click it again to remove it · scroll or pinch to zoom, drag to move')}</div>
+  <div id="mapbox"><p class="empty">${T('Chargement de la carte…', 'Loading the map…')}</p></div>
+  ${st.country.length ? st.country.map(c => { const l = list(c);
+    return `<h3>${countryF(c)} <small>· ${nArt(l.length)}</small></h3>${l.length
+      ? `<div class="clip">${inl(l.map(a => `${aLink(a)} <small>${esc(S[a.subs[0]].name)}</small>`))}</div>`
+      : `<p class="empty">${T('Aucun artiste avec les autres filtres.', 'No artist with the other filters.')}</p>`}`; }).join('')
+  : `<h3>${T('Pays les plus représentés', 'Best represented countries')}</h3>${inl(top.map(c => `<a href="#" data-pick="${c}">${countryF(c)}</a> <small>${cnt[c]}</small>`))}`}`;
+}
+// pays ajouté au filtre ou retiré ; sans artiste (avec les autres filtres) : rien à filtrer
+function mapPick(c, fromMap) {
+  if (!mapCnt[c] && !st.country.includes(c)) return;
+  mapClicked = fromMap;
+  st.country = st.country.includes(c) ? st.country.filter(x => x !== c) : st.country.concat(c);
+  resetLimits(); render();
+}
+document.addEventListener('click', e => { const b = e.target.closest('[data-pick]'); if (b) { e.preventDefault(); mapPick(b.dataset.pick, false); } });
+function mountMap() {
+  const box = $('#mapbox');
+  if (!window.MI_WORLD) {
+    if (!mapLoading) { mapLoading = true; const s = document.createElement('script'); s.src = '/assets/world.js';
+      s.onload = () => { if (route() === '#/map') render(); };
+      s.onerror = () => { mapLoading = false; const b = $('#mapbox'); if (b) b.innerHTML = `<p class="empty">${T('Carte indisponible.', 'Map unavailable.')}</p>`; };
+      document.head.append(s); }
+    return;
+  }
+  if (!mapW || mapLang !== LANG) { mapW = buildMap(); mapLang = LANG; }
+  box.replaceChildren(mapW);
+  mapCnt = mapCounts();
+  const max = Math.max(1, ...Object.values(mapCnt)), lg = Math.log(1 + max);
+  mapW.querySelectorAll('svg [data-c]').forEach(n => { const c = n.dataset.c, k = mapCnt[c] || 0;
+    n.setAttribute('class', (n.tagName === 'circle' ? 'dot ' : '') + 'l' + (k ? Math.max(1, Math.ceil(5 * Math.log(1 + k) / lg)) : 0) + (st.country.includes(c) ? ' on' : '')); });
+  // pays ajouté par la recherche, la colonne des filtres ou l'adresse : la carte le cadre (pas après un clic sur la carte)
+  const added = mapPrev ? st.country.filter(c => !mapPrev.includes(c)) : st.country;
+  mapApply();
+  if (added.length && !mapClicked) mapZoomTo(added);
+  mapClicked = false; mapPrev = [...st.country];
+}
+function buildMap() {
+  const W = window.MI_WORLD, el = document.createElement('div'), ic = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+  el.className = 'mapw';
+  el.innerHTML = `<div class="ms map-q" id="msMap"><input id="fMap" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-label="${T('Rechercher un pays', 'Search for a country')}" placeholder="${T('Rechercher un pays (Vatican, Singapour…)', 'Search for a country (Vatican, Singapore…)')}" autocomplete="off"><div class="dd"></div><div class="sel"></div></div>
+  <div class="map-frame"><svg class="map" role="img" aria-label="${T('Carte du monde', 'World map')}"><path class="land" d="${W.land}"/>${Object.entries(W.p).map(([c, d]) => `<path data-c="${c}" d="${d}"/>`).join('')}${Object.entries(W.dots).map(([c, [x, y]]) => `<circle data-c="${c}" cx="${x}" cy="${y}"/>`).join('')}</svg>
+   <div class="map-z"><button type="button" class="btn ic" data-z="2" aria-label="${T('Zoomer', 'Zoom in')}" title="${T('Zoomer', 'Zoom in')}">${ic('<path d="M12 6v12M6 12h12"/>')}</button><button type="button" class="btn ic" data-z=".5" aria-label="${T('Dézoomer', 'Zoom out')}" title="${T('Dézoomer', 'Zoom out')}">${ic('<path d="M6 12h12"/>')}</button><button type="button" class="btn ic" data-z="0" aria-label="${T('Voir le monde entier', 'Show the whole world')}" title="${T('Voir le monde entier', 'Show the whole world')}">${ic('<circle cx="12" cy="12" r="7.5"/><path d="M4.5 12h15M12 4.5c3.2 3.6 3.2 11.4 0 15M12 4.5c-3.2 3.6-3.2 11.4 0 15"/>')}</button></div>
+   <div class="map-info" aria-live="polite"></div></div>`;
+  const svg = el.querySelector('svg'), info = el.querySelector('.map-info');
+  if (mapV.cx === null) Object.assign(mapV, { cx: W.w / 2, cy: W.h / 2, k: 1 });
+  const size = () => { const r = svg.getBoundingClientRect(); return [r.width || 1, r.height || 1]; };
+  const unit = () => { const [w, h] = size(); return Math.max(W.w / w, W.h / h) / mapV.k; };  // unités du fond par pixel
+  mapApply = () => { const [w, h] = size(), u = unit();
+    mapV.cx = Math.min(W.w, Math.max(0, mapV.cx)); mapV.cy = Math.min(W.h, Math.max(0, mapV.cy));
+    svg.setAttribute('viewBox', `${mapV.cx - w * u / 2} ${mapV.cy - h * u / 2} ${w * u} ${h * u}`);
+    svg.querySelectorAll('circle').forEach(d => d.setAttribute('r', 5 * u)); };  // points des micro-États : 5 px à tout zoom
+  // zoom de facteur f autour d'un point de l'écran (px, py), qui reste sous le curseur
+  const zoomAt = (px, py, f) => { const [w, h] = size(), u = unit(), wx = mapV.cx + (px - w / 2) * u, wy = mapV.cy + (py - h / 2) * u;
+    mapV.k = Math.min(64, Math.max(1, mapV.k * f)); const u2 = unit();
+    mapV.cx = wx - (px - w / 2) * u2; mapV.cy = wy - (py - h / 2) * u2; mapApply(); };
+  // cadrage sur des pays : territoire principal (boîte calculée par worldmap.py), marge autour
+  mapZoomTo = codes => { const b = codes.map(c => W.box[c]).filter(Boolean); if (!b.length) return;
+    const x0 = Math.min(...b.map(r => r[0])), y0 = Math.min(...b.map(r => r[1])), x1 = Math.max(...b.map(r => r[0] + r[2])), y1 = Math.max(...b.map(r => r[1] + r[3]));
+    const [w, h] = size(), base = Math.max(W.w / w, W.h / h);
+    mapV.k = Math.min(24, Math.max(1, Math.min(w * base / ((x1 - x0) * 1.8 || 1), h * base / ((y1 - y0) * 1.8 || 1))));
+    mapV.cx = (x0 + x1) / 2; mapV.cy = (y0 + y1) / 2; mapApply(); };
+  el.querySelectorAll('[data-z]').forEach(b => b.onclick = () => { const f = +b.dataset.z, [w, h] = size();
+    if (f) zoomAt(w / 2, h / 2, f); else { Object.assign(mapV, { cx: W.w / 2, cy: W.h / 2, k: 1 }); mapApply(); } });
+  svg.addEventListener('wheel', e => { e.preventDefault(); const r = svg.getBoundingClientRect();
+    zoomAt(e.clientX - r.left, e.clientY - r.top, Math.exp(-e.deltaY * (e.deltaMode ? .05 : .0015))); }, { passive: false });
+  // glisser : déplacer ; deux doigts : zoomer ; clic sans déplacement : choisir le pays
+  const pts = new Map(); let moved = 0, downOn = null, pinch = 0;
+  svg.addEventListener('pointerdown', e => { svg.setPointerCapture(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]); pinch = 0;
+    if (pts.size === 1) { moved = 0; downOn = e.target.closest('[data-c]')?.dataset.c || null; } else downOn = null; });
+  svg.addEventListener('pointermove', e => { const p = pts.get(e.pointerId);
+    if (!p) { hover(e.target.closest('[data-c]')?.dataset.c); return; }
+    const dx = e.clientX - p[0], dy = e.clientY - p[1]; pts.set(e.pointerId, [e.clientX, e.clientY]);
+    if (pts.size === 1) { moved += Math.abs(dx) + Math.abs(dy); if (moved > 4) svg.classList.add('drag');
+      const u = unit(); mapV.cx -= dx * u; mapV.cy -= dy * u; mapApply(); return; }
+    const [a, b] = [...pts.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]), r = svg.getBoundingClientRect();
+    if (pinch) zoomAt((a[0] + b[0]) / 2 - r.left, (a[1] + b[1]) / 2 - r.top, d / pinch);
+    pinch = d; moved = Infinity; });
+  const up = e => { if (!pts.delete(e.pointerId)) return; pinch = 0;
+    if (!pts.size) { svg.classList.remove('drag'); if (e.type === 'pointerup' && moved <= 4 && downOn) mapPick(downOn, true); } };
+  svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
+  // survol : pays, nombre d'artistes (avec les autres filtres), sélection
+  const hover = c => { if ((c || '') === info.dataset.c) return; info.dataset.c = c || '';
+    info.innerHTML = c ? `${countryF(c)} · ${nArt(mapCnt[c] || 0)}${st.country.includes(c) ? ` · ${T('dans le filtre', 'in the filter')}` : ''}` : ''; };
+  svg.addEventListener('pointerleave', () => hover(null));
+  new ResizeObserver(() => mapApply()).observe(svg);
+  return el;
+}
 const famCols = () => { const F = Object.fromEntries(DB.families.map(f => [f.id, f])), placed = new Set(FAM_COLS.flat());
   const cols = FAM_COLS.map(c => c.filter(id => F[id]).map(id => F[id]));
   cols[cols.length - 1].push(...DB.families.filter(f => !placed.has(f.id))); return cols; };
@@ -536,6 +638,7 @@ function render() {
   else if (h.startsWith('#/classements')) html = chartsPage();
   else if (h.startsWith('#/a-propos')) html = aboutPage();
   else if (h === '#/api') html = apiPage();
+  else if (h === '#/map') html = mapPage();
   else if (h === '#/') html = home();
   else html = notFound();  // route inconnue (en ligne, une adresse inconnue n'a pas de page : 404.html)
   const fl = [];
@@ -552,7 +655,8 @@ function render() {
   // titre de l'onglet : nom de la page affichée
   const ttl = kind ? ({ a: A, g: S, f: F }[kind][key]?.name || T('Page introuvable', 'Page not found'))
     : h.startsWith('#/classements') ? T('Classement des albums', 'Album ranking')
-    : h.startsWith('#/a-propos') ? T('À propos', 'About') : h === '#/api' ? 'API' : h !== '#/' ? T('Page introuvable', 'Page not found')
+    : h.startsWith('#/a-propos') ? T('À propos', 'About') : h === '#/api' ? 'API' : h === '#/map' ? T('Carte du monde', 'World map')
+    : h !== '#/' ? T('Page introuvable', 'Page not found')
     : anyFilter() ? T('Recherche filtrée', 'Filtered search') : null;
   document.title = (ttl ? ttl + ' — ' : '') + 'Musica Incognita';
   $('#main').innerHTML = '<div class="w">' + banner + html + `<div class="foot">Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div></div>`;
@@ -566,8 +670,10 @@ function render() {
     if (li.length ? new Set(li.map(l => l.offsetTop)).size <= 2 : c.scrollHeight <= c.clientHeight + 2) { c.classList.add('fits'); return; }
     const b = document.createElement('button'); b.className = 'all'; b.textContent = T('Afficher tout', 'Show all');
     b.onclick = () => { const o = c.classList.toggle('open'); b.textContent = o ? T('Réduire', 'Show less') : T('Afficher tout', 'Show all'); }; c.after(b); });
+  if (h === '#/map') mountMap();
   fillSelects(); tree(); saveUrl(); fixLinks($('#main')); fixLinks($('#tree'));
   $('#rank').classList.toggle('on', h.startsWith('#/classements'));
+  $('#mapbtn').classList.toggle('on', h === '#/map');
   // libellés des colonnes, affichés devant chaque cellule quand les tableaux passent en fiches (mobile)
   document.querySelectorAll('#main table.wt').forEach(t => { if (t.rows[1]?.cells[0]?.dataset.l !== undefined) return; const hd = [...t.rows[0].cells].map(c => c.textContent);
     [...t.rows].slice(1).forEach(r => [...r.cells].forEach((c, i) => c.dataset.l = hd[i] || '')); });

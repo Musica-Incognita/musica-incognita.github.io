@@ -714,6 +714,9 @@ def pages(db):
     out.append(dict(route="#/classements", title="Album ranking", img=image(),
                     desc=f"The albums cited in at least two of {len(db['charts']['lists'])} published album rankings "
                          f"({', '.join(publishers())}, best-selling albums), in one ranking."))
+    out.append(dict(route="#/map", title="World map", img=image(),
+                    desc=f"A world map of the {len(db['countries'])} countries of Musica Incognita: click a country to "
+                         f"list its artists, or search for one."))
     out.append(dict(route="#/api", title="API", img=image(),
                     desc=f"Read-only JSON API of Musica Incognita: {st['subgenres']} subgenres and {st['artists']:,} "
                          f"artists with their albums and rankings, as static files."))
