@@ -643,7 +643,7 @@ function famPage(id) {
   all.forEach(a => a.albums.forEach(x => { const c = crit(x); if (c.length) albs.push({ a, x, n: c.length, best: Math.min(...c.map(c => +c.split('#')[1] || 999)) }); }));
   albs.sort((p, q) => q.n - p.n || p.best - q.best);
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › ${esc(f.name)}</div><h2>${esc(f.name)}</h2>
-   <div class="sub-t">${T('family.portal')} · ${T('common.n_subgenres', { n: f.subs.length })} · ${nArt(Object.keys(pos).length)}</div>
+   <div class="sub-t">${T('common.n_subgenres', { n: f.subs.length })} · ${nArt(Object.keys(pos).length)} · ${T('common.n_albums', { n: Object.keys(pos).reduce((n, x) => n + A[x].albums.length, 0) })}</div>
    <div class="clip"><p class="lead">${T('family.subgenres_list', { list: f.subs.map(sLink).join(' · ') })}</p></div>
    <h3>${T('family.key_artists')} <small>· ${T('family.all_subgenres')}</small></h3>
    ${artistTable(top, a => pos[a.id].sid, 'sub')}
@@ -666,7 +666,7 @@ function subPage(id) {
   const topC = Object.entries(cc).sort((a, b) => b[1] - a[1]).slice(0, 3).map(e => countryF(e[0]));
   const ns = { f: 0, x: 0, m: 0, n: 0, u: 0 }; ar.forEach(a => ns[sexOf(a)]++);
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › <a href="#/f/${f.id}">${esc(f.name)}</a> › ${esc(s.name)}</div>
-  <h2>${esc(s.name)}</h2><div class="sub-t">${T('common.subgenre')} · ${esc(f.name)}</div>
+  <h2>${esc(s.name)}</h2>
   <table class="infobox"><caption>${esc(s.name)}</caption>
    <tr><th>${T('common.family')}</th><td><a href="#/f/${f.id}">${esc(f.name)}</a></td></tr>
    <tr><th>${T('common.period')}</th><td>${esc(s.era)}</td></tr>
@@ -698,7 +698,7 @@ function artistPage(id) {
   const ed = a.albums.filter(x => !x.ch), chA = a.albums.filter(x => x.ch);
   const start = ed.length ? ed : chA.slice(0, 3), more = ed.length ? chA : chA.slice(3);
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › <a href="#/f/${s0.family}">${esc(F[s0.family].name)}</a> › ${sLink(s0.id)} › ${esc(a.name)}</div>
-  <h2>${esc(a.name)}</h2><div class="sub-t">${T('artist.artist_page')}</div>
+  <h2>${esc(a.name)}</h2>
   <table class="infobox"><caption>${T('artist.general_information')}</caption>
    ${wikiRow(a)}
    <tr><th>${T('common.origin')}</th><td>${countryF(a.country)}</td></tr>

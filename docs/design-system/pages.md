@@ -23,7 +23,7 @@ Capture : [web-accueil.png](captures/web-accueil.png), [web-accueil-sombre.png](
 Capture : [web-filtres.png](captures/web-filtres.png).
 
 ## Famille `#/f/<famille>`
-1. Bandeau `.ph` : fil d'Ariane, nom, « Portail · N sous-genres · N artistes ».
+1. Bandeau `.ph` : fil d'Ariane, nom, « N sous-genres · N artistes · N albums » (albums affichés de ses artistes).
 2. Chapeau coupé à deux lignes : liste des sous-genres.
 3. « Artistes les plus populaires » : tableau des 25 premiers, colonne Sous-genre.
 4. « Albums les plus cités par la critique » : liste numérotée de 10 albums avec badges de classement.
@@ -32,7 +32,7 @@ Capture : [web-filtres.png](captures/web-filtres.png).
 Capture : [web-famille.png](captures/web-famille.png).
 
 ## Sous-genre `#/g/<sous-genre>`
-1. Bandeau `.ph` : fil d'Ariane, nom, « Sous-genre · famille ».
+1. Bandeau `.ph` : fil d'Ariane, nom (sans sous-titre : la famille est dans le fil d'Ariane).
 2. Infobox : famille, période, origines (3 pays), nombre d'artistes, composition, sous-genres voisins.
 3. Chapeau : nom en gras, période, description.
 4. « Discographie de base » : introduction `.hat` et liste numérotée de 8 albums (un par artiste).
@@ -42,7 +42,7 @@ Capture : [web-famille.png](captures/web-famille.png).
 Capture : [web-sous-genre.png](captures/web-sous-genre.png), [mobile-sous-genre.png](captures/mobile-sous-genre.png).
 
 ## Artiste `#/a/<artiste>`
-1. Bandeau `.ph` : fil d'Ariane (accueil › famille › sous-genre › artiste), nom, « Fiche artiste ».
+1. Bandeau `.ph` : fil d'Ariane (accueil › famille › sous-genre › artiste), nom (sans sous-titre).
 2. Infobox : informations générales (origine, type, composition, actif depuis / naissance, genres, famille).
 3. Chapeau : « X est un groupe (pays), figure de la scène … ».
 4. « Par où commencer » : liste numérotée des albums (1 à 5 selon la discographie et les classements ; tous ceux du classement agrégé, jusqu'à 8).
