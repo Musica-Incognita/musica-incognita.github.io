@@ -11,9 +11,10 @@ function unpack(d) {
 const DB = unpack(window.MI_DB);
 const $ = s => document.querySelector(s);
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-const A = Object.fromEntries(DB.artists.map(a => [a.id, a]));
-const S = Object.fromEntries(DB.subgenres.map(s => [s.id, s]));
-const F = Object.fromEntries(DB.families.map(f => [f.id, f]));
+// tables par identifiant, sans prototype : un identifiant venu de l'adresse (« constructor », « __proto__ »…) ne
+// tombe jamais sur une propriété héritée d'Object
+const byId = l => Object.assign(Object.create(null), Object.fromEntries(l.map(x => [x.id, x])));
+const A = byId(DB.artists), S = byId(DB.subgenres), F = byId(DB.families);
 // ---------- langue : anglais par défaut, français si le navigateur le préfère ; choix mémorisé ----------
 const LANGS = ['en', 'fr'];
 const store = { get: k => { try { return localStorage.getItem(k); } catch (e) { return null; } },
@@ -131,7 +132,7 @@ function readFilters() {
   for (const k in st) { const v = u.get(k) || ''; st[k] = Array.isArray(st[k]) ? (v ? v.split(',') : []) : v; }
   if (u.get('fem') && !st.sex.length) st.sex = ['f', 'x'];
   // seules les valeurs connues sont gardées (lien ancien, faute de frappe, lien forgé)
-  st.country = st.country.filter(c => c in DB.countries);
+  st.country = st.country.filter(c => Object.hasOwn(DB.countries, c));
   st.sex = st.sex.filter(k => ['f', 'x', 'm', 'n', 'u'].includes(k));
   st.dec = st.dec.filter(d => /^(0|1[0-9]{2}0|20[0-9]0)$/.test(d));
   st.sty = st.sty.filter(x => x in S);
@@ -549,8 +550,8 @@ function render() {
     : kind === 'f' && F[key] ? key : null;
   setFam($('#main'), fam);
   // titre de l'onglet : nom de la page affichée
-  const ttl = kind === 'a' ? A[key]?.name : kind === 'g' ? S[key]?.name
-    : kind === 'f' ? F[key]?.name : h.startsWith('#/classements') ? T('Classement des albums', 'Album ranking')
+  const ttl = kind ? ({ a: A, g: S, f: F }[kind][key]?.name || T('Page introuvable', 'Page not found'))
+    : h.startsWith('#/classements') ? T('Classement des albums', 'Album ranking')
     : h.startsWith('#/a-propos') ? T('À propos', 'About') : h === '#/api' ? 'API' : h !== '#/' ? T('Page introuvable', 'Page not found')
     : anyFilter() ? T('Recherche filtrée', 'Filtered search') : null;
   document.title = (ttl ? ttl + ' — ' : '') + 'Musica Incognita';
