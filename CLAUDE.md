@@ -25,7 +25,9 @@ Mettre ces documents à jour avec le code.
   (`scripts/api.py`, format dans `docs/api.md` ; incrémenter `VERSION` à tout changement de format), présentée par
   la page `#/api` (`apiPage()`, servie sur `/api/` à côté des fichiers ; la tenir à jour avec le format). Le site est toujours servi en http, jamais ouvert en
   `file://` (choix de l'utilisateur) : en local, `python3 scripts/make.py serve`, qui le sert comme GitHub Pages
-  (`scripts/server.py` : vraies adresses, `404.html` ; aussi utilisé par `check.py` et `og.py`). Scripts classiques,
+  (`scripts/server.py` : vraies adresses, `404.html`, types MIME fixés ; aussi utilisé par `check.py` et `og.py`).
+  Pour l'utilisateur, `./serve.sh` (Linux, macOS) et `serve.bat` (Windows, fins de ligne CRLF via `.gitattributes`)
+  à la racine font de même et ouvrent le navigateur (`serve --open`). Scripts classiques,
   base intégrée à `assets/db.js`.
 - La base intégrée est compacte (`compact()` dans `build.py` : artistes désignés par leur numéro, champs inutilisés
   par la page retirés) ; `unpack()` en tête de `src/app.js` rétablit la structure de `data/db.json`,

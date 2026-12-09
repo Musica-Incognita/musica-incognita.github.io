@@ -1,0 +1,3 @@
+# fins de ligne des scripts de lancement : CRLF pour cmd.exe (Windows), LF pour sh
+*.bat text eol=crlf
+*.sh text eol=lf

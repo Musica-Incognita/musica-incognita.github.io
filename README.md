@@ -31,9 +31,14 @@ preview when the link is shared.
 
 ## Development
 
+Run the site locally: `./serve.sh` (Linux, macOS) or `serve.bat` (Windows, a double-click is enough), from the root
+of the repository. Either one builds the site, serves it at http://127.0.0.1:8000/ exactly like GitHub Pages and opens
+the browser; Ctrl+C stops it. Another port: `./serve.sh 8080`. The site cannot be opened from the file system
+(`file://`).
+
 ```sh
 python3 scripts/make.py site      # builds the site into _site/
-python3 scripts/make.py serve     # serves it locally with the real addresses (http://127.0.0.1:8000/)
+python3 scripts/make.py serve     # serves it locally like GitHub Pages (http://127.0.0.1:8000/; --open: opens the browser)
 python3 scripts/make.py check     # checks (tests, tokens, files, rendering compared with the last commit)
 python3 scripts/make.py images    # logo, icons, share preview images
 python3 scripts/make.py data      # rankings and MusicBrainz (long, network)

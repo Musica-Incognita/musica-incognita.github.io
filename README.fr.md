@@ -32,9 +32,14 @@ aperçu quand on partage le lien.
 
 ## Développement
 
+Lancer le site en local : `./serve.sh` (Linux, macOS) ou `serve.bat` (Windows, un double-clic suffit), depuis la
+racine du dépôt. L'un comme l'autre construit le site, le sert sur http://127.0.0.1:8000/ exactement comme GitHub
+Pages et ouvre le navigateur ; Ctrl+C l'arrête. Autre port : `./serve.sh 8080`. Le site ne s'ouvre pas depuis les
+fichiers (`file://`).
+
 ```sh
 python3 scripts/make.py site      # construit le site dans _site/
-python3 scripts/make.py serve     # le sert en local avec les vraies adresses (http://127.0.0.1:8000/)
+python3 scripts/make.py serve     # le sert en local comme GitHub Pages (http://127.0.0.1:8000/ ; --open : ouvre le navigateur)
 python3 scripts/make.py check     # vérifie (tests, tokens, fichiers, rendu comparé au dernier commit)
 python3 scripts/make.py images    # logo, icônes, images d'aperçu
 python3 scripts/make.py data      # classements et MusicBrainz (long, réseau)

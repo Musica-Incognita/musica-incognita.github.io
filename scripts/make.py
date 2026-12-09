@@ -3,6 +3,7 @@
     python3 scripts/make.py site              # construit le site (_site/)
     python3 scripts/make.py check [--ref X]   # construit et vérifie (comparaison avec le dernier commit ou X)
     python3 scripts/make.py serve [port]      # construit et sert _site/ en local comme GitHub Pages (8000)
+                                              # (--open : ouvre le navigateur ; ./serve.sh, serve.bat)
     python3 scripts/make.py images            # logo, icônes, images d'aperçu (après un changement de logo,
                                               # de couleurs, de polices ou de chiffres clés)
     python3 scripts/make.py data [étapes]     # classements puis MusicBrainz, puis le site (long, réseau)
@@ -56,13 +57,22 @@ def data(*stages):
     run("build.py")
 
 
-def serve(port="8000", *_):
-    """Construit le site et le sert comme GitHub Pages (scripts/server.py) : vraies adresses, 404.html."""
+def serve(*args):
+    """Construit le site et le sert comme GitHub Pages (scripts/server.py) : vraies adresses, 404.html.
+    Arguments : un numéro de port (8000 par défaut) ; --open ouvre le navigateur (serve.sh, serve.bat)."""
+    port = next((a for a in args if not a.startswith("-")), "8000")
     run("build.py")
     sys.path.insert(0, str(ROOT / "scripts"))
     from server import make_server
-    srv = make_server(ROOT / "_site", port)
-    print(f"Site local : http://127.0.0.1:{port}/  (Ctrl+C pour arrêter)", flush=True)
+    try:
+        srv = make_server(ROOT / "_site", port)
+    except OSError as e:
+        sys.exit(f"✗ port {port} indisponible ({e.strerror}) : préciser un autre port, ex. serve 8080")
+    url = f"http://127.0.0.1:{port}/"
+    print(f"Site local : {url}  (Ctrl+C pour arrêter)", flush=True)
+    if "--open" in args:
+        import webbrowser
+        webbrowser.open(url)
     try:
         srv.serve_forever()
     except KeyboardInterrupt:
