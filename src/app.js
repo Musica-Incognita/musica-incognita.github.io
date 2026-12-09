@@ -114,7 +114,10 @@ const route = () => PATHS ? toRoute(location.pathname) : (location.hash || '#/')
 // ouvre une route (#/a/x ou /a/x/) ; replace : remplace l'entrée d'historique au lieu d'en ajouter une
 function go(r, replace) {
   r = r.startsWith('#') ? r : toRoute(r);
-  if (!PATHS) { if (location.hash === r) render(); else location.hash = r; return; }  // hashchange fait le reste
+  if (!PATHS) {  // hashchange fait le reste ; location.hash ajouterait une entrée d'historique même pour replace
+    if (location.hash === r) render(); else if (replace) location.replace(location.pathname + location.search + r); else location.hash = r;
+    return;
+  }
   const u = toPath(r) + location.search;
   if (replace) history.replaceState(null, '', u); else if (location.pathname + location.search !== u) history.pushState(null, '', u);
   drawer(false); render(); if (!replace) { window.scrollTo(0, 0); focusPage(); }
