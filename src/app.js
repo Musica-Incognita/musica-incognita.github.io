@@ -525,8 +525,10 @@ function artistPage(id) {
 }
 
 function render() {
-  // ancienne adresse (identifiant renommé ou fiche fusionnée, ROUTE_ALIASES dans build.py) : remplacée par la nouvelle
-  if (DB.alias[route()]) { go(DB.alias[route()], true); return; }
+  // ancienne adresse (identifiant renommé ou fiche fusionnée, ROUTE_ALIASES dans build.py ; #/r, recherche filtrée
+  // jusqu'au 2026-12-05) : remplacée par la nouvelle, filtres gardés
+  const old = route() === '#/r' ? '#/' : DB.alias[route()];
+  if (old) { go(old, true); return; }
   const h = route();
   // page et identifiant de l'adresse ; un identifiant mal encodé (« % » isolé) devient introuvable
   const [, kind, id] = h.match(/^#\/([agf])\/(.+)/) || [];
@@ -538,8 +540,8 @@ function render() {
   else if (h.startsWith('#/classements')) html = chartsPage();
   else if (h.startsWith('#/a-propos')) html = aboutPage();
   else if (h === '#/api') html = apiPage();
-  else if (h.startsWith('#/r')) html = anyFilter() ? results() : home();
-  else html = home();
+  else if (h === '#/') html = home();
+  else html = notFound();  // route inconnue (en ligne, une adresse inconnue n'a pas de page : 404.html)
   const fl = [];
   const or = T(' ou ', ' or ');
   if (st.sty.length) fl.push(T('styles : ', 'styles: ') + esc(styTxt()));
@@ -554,7 +556,8 @@ function render() {
   // titre de l'onglet : nom de la page affichée
   const ttl = kind === 'a' ? A[key]?.name : kind === 'g' ? S[key]?.name
     : kind === 'f' ? F[key]?.name : h.startsWith('#/classements') ? T('Classement des albums', 'Album ranking')
-    : h.startsWith('#/a-propos') ? T('À propos', 'About') : h === '#/api' ? 'API' : anyFilter() ? T('Recherche filtrée', 'Filtered search') : null;
+    : h.startsWith('#/a-propos') ? T('À propos', 'About') : h === '#/api' ? 'API' : h !== '#/' ? T('Page introuvable', 'Page not found')
+    : anyFilter() ? T('Recherche filtrée', 'Filtered search') : null;
   document.title = (ttl ? ttl + ' — ' : '') + 'Musica Incognita';
   $('#main').innerHTML = '<div class="w">' + banner + html + `<div class="foot">Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div></div>`;
   // en-tête de page (fil d'Ariane, titre, sous-titre) dans un bandeau teinté ; tableaux dans un cadre défilant
