@@ -65,8 +65,8 @@
   --ctl-h-xs:28px;--ctl-h-sm:32px;--ctl-h-md:40px;--ctl-h-lg:48px;--ctl-h-xl:56px;
   --icon-xs:14px;--icon-sm:16px;--icon-md:20px;--icon-lg:24px;--icon-xl:28px;
   --check-xs:12px;--check-sm:14px;--check-md:16px;--check-lg:20px;--check-xl:24px;
-  --control-h:var(--ctl-h-md);--control-h-lg:var(--ctl-h-lg);--icon:var(--icon-md);--logo-size:28px;--check:var(--check-md);
-  --header-h:72px;--side-w:260px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--gutter:clamp(16px,3vw,40px);
+  --control-h:var(--ctl-h-md);--control-h-lg:var(--ctl-h-lg);--icon:var(--icon-md);--logo-size:52px;--t-brand:28px;--check:var(--check-md);
+  --header-h:80px;--side-w:260px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--gutter:clamp(16px,3vw,40px);
   --search-w:720px;--col-min:340px;--text-w:72ch;--label-w:40%;--menu-h:280px;--sugg-h:60vh;--drawer-w:min(330px,86vw);
   --hero-pad:clamp(var(--s-6),3.5vw,var(--s-9));--chev:6px;--chev-gap:5px;--chev-bw:1.6px;--chev-rot:45deg;--clip-lines:2;--sx-shift:-.14em;--sx-size:1em;--viewport-h:100vh;
   --dur:.2s;--dur-side:.3s;--ease-side:cubic-bezier(.2,.7,.2,1);
@@ -138,13 +138,12 @@ p.lead{margin:var(--s-3) 0;font-size:var(--t-lead);max-width:var(--text-w)}
 /* ---------- en-tête ---------- */
 header{position:sticky;top:0;z-index:var(--z-header);display:flex;gap:var(--s-3);align-items:center;height:var(--header-h);padding:0 var(--s-6);background:var(--bg);border-bottom:var(--bw) solid var(--line)}
 /* logo et nom tiennent dans la largeur de la colonne des filtres : la recherche commence à son bord */
-header h1{flex:none;width:calc(var(--side-w) - var(--s-6) - var(--s-3));margin:0;font:var(--fw-regular) var(--t-lg)/var(--lh-none) var(--brand-font);letter-spacing:normal;white-space:nowrap}
+header h1{flex:none;width:calc(var(--side-w) - var(--s-6) - var(--s-3));margin:0;font:var(--fw-regular) var(--t-brand)/var(--lh-none) var(--brand-font);letter-spacing:normal;white-space:nowrap}
 header h1 a{color:var(--fg)}
 header h1 a:hover{text-decoration:none}
 header h1 a{display:inline-flex;align-items:center;gap:var(--s-2)}
-header .brand-t{display:flex;flex-direction:column}
-/* version en tout petit sous le nom du site */
-header .ver{font:var(--fw-regular) var(--t-2xs)/var(--lh-snug) var(--txt);letter-spacing:normal;color:var(--mut)}
+/* nom sur deux lignes (« Musica » / « Incognita »), vinyle de la même hauteur (--logo-size) */
+header .brand-t{width:min-content;white-space:normal}
 header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--logo-size);background:var(--logo) center/contain no-repeat}
 .searchwrap,.search{position:relative;flex:1;max-width:var(--search-w)}
 .searchwrap{margin-left:var(--s-3)}
@@ -360,7 +359,7 @@ ol.al i{font-size:var(--t-lead);font-weight:var(--fw-semibold);font-style:normal
 .map-leg small{font-size:inherit;white-space:nowrap}
 /* ---------- mobile : en-tête sur deux lignes, filtres en tiroir, tableaux en fiches ---------- */
 @media (max-width:800px){
-  :root{--ctl-h-xs:32px;--ctl-h-sm:36px;--ctl-h-md:44px;--check:var(--check-lg);--map-ratio:3/2}
+  :root{--ctl-h-xs:32px;--ctl-h-sm:36px;--ctl-h-md:44px;--check:var(--check-lg);--map-ratio:3/2;--logo-size:36px}
   /* deux lignes : marque + actions, puis filtres + recherche pleine largeur */
   header{display:grid;grid-template-columns:var(--control-h) minmax(0,1fr) auto auto auto auto;gap:var(--s-2) var(--s-1);height:auto;padding:var(--s-3)}
   header h1{width:auto;grid-area:1/1/2/3;overflow:hidden;font-size:var(--t-title-mob);text-overflow:ellipsis}

@@ -5,7 +5,7 @@
 ## Grille générale
 
 ```
-┌──────────────────────────────────── en-tête (72 px, collant) ───────────────────────────────────┐
+┌──────────────────────────────────── en-tête (80 px, collant) ───────────────────────────────────┐
 │ ◉ Musica Incognita      [ 🔍 Chercher un artiste…            / ]   ★ Classement  ⚄ Artiste au hasard  EN|FR  ☾ │
 ├──────────────┬──────────────────────────────────────────────────────────────────────────────────┤
 │ Filtres      │ (Filtres actifs)                                                                 │
@@ -23,7 +23,7 @@
 - `main` : fond `--bg`, filet gauche `--line`, marge basse `--s-8`. Contenu dans `.w` avec des marges `--gutter`.
 
 ## En-tête
-- Une ligne de `--header-h` (72 px), collante, fond `--bg`, filet bas `--line`, marges `0 --s-6`, écart `--s-3`.
+- Une ligne de `--header-h` (80 px), collante, fond `--bg`, filet bas `--line`, marges `0 --s-6`, écart `--s-3`.
 - Ordre : logo + titre (largeur de la colonne des filtres, version en tout petit dessous) · recherche (s'étire, `--search-w` au plus) · « Classement des albums » (poussé à droite)
   · « Carte » · « Artiste au hasard » · sélecteur EN / FR · thème.
 - Écran moyen, pour rester sur une ligne : « Carte » et « Artiste au hasard » en icône seule de 801 à 1 250 px, et aussi

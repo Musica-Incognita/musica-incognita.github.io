@@ -188,7 +188,7 @@ Licences : `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`, `OFL-Righ
 |---|---|
 | `h2` (titre de page) | Archivo 800, `--t-2xl`, `--lh-tight`, `--tr-display` |
 | `h3` (section) | Archivo 700, `--t-lg`, `--lh-snug`, `--tr-title`, marge haute `--s-7` ; un `<small>` éventuel en Inter 400 `--t-ui` `--mut` |
-| Titre du site | Righteous 400 (`--brand-font`), `--t-lg`, interligne 1, approche normale ; version dessous en Inter `--t-2xs` `--mut` |
+| Titre du site | Righteous 400 (`--brand-font`), `--t-brand` (28 px), interligne 1, sur deux lignes, vinyle `--logo-size` (52 px) ; en-tête de 80 px ; version au survol (`title`) |
 | `p.lead` (chapeau) | `--t-lead`, `--text-w` (72 caractères) de large au plus |
 | Titre de groupe | Inter 600 `--t-sm` : libellés des filtres (`--fg`), en-têtes de tableau et sous-titres d'infobox (`--mut`) |
 | `.sub-t`, `.hat` (sous-titre, introduction de liste) | `--t-ui`, `--mut` |
@@ -243,7 +243,7 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--icon` | 20 px (`--icon-md`) | 20 px | Icônes des boutons et de la loupe |
 | `--logo-size` | 28 px | 28 px | Logo devant le titre |
 | `--check` | 16 px (`--check-md`) | 20 px (`--check-lg`) | Cases à cocher |
-| `--header-h` | 72 px | (hauteur automatique) | Hauteur de l'en-tête |
+| `--header-h` | 80 px | (hauteur automatique) | Hauteur de l'en-tête |
 | `--side-w` | 260 px | (tiroir) | Largeur de la colonne des filtres |
 | `--infobox-w` | 300 px | 100 % | Largeur de l'infobox |
 | `--search-w` | 720 px | (pleine largeur) | Largeur maximale de la recherche |

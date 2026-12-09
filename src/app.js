@@ -35,8 +35,8 @@ function applyLang() {
   document.querySelectorAll('[data-en],[data-en-placeholder],[data-en-title]').forEach(e => {
     [['textContent', 'en'], ['placeholder', 'enPlaceholder'], ['title', 'enTitle']].forEach(([p, k]) => { if (!(k in e.dataset)) return;
       const fk = 'fr' + k.slice(2); if (!(fk in e.dataset)) e.dataset[fk] = e[p]; e[p] = LANG === 'en' ? e.dataset[k] : e.dataset[fk]; }); });
-  // numéro de version (site_version() dans build.py), en petit sous le nom du site
-  if (DB.stats.version) $('#ver').textContent = `${T('Version', 'Version')} ${DB.stats.version}`;
+  // numéro de version (site_version() dans build.py) au survol du nom du site
+  if (DB.stats.version) $('#brand').title = `Musica Incognita · ${T('Version', 'Version')} ${DB.stats.version}`;
   document.querySelectorAll('.lsw button').forEach(b => { b.classList.toggle('on', b.dataset.l === LANG); b.setAttribute('aria-pressed', b.dataset.l === LANG); });
 }
 applyLang();
@@ -325,7 +325,7 @@ function aboutPage() {
     [ext(REPO + '/blob/main/LICENSE', T('Code du site', 'Site code')), 'MIT'],
     [ext(REPO + '/blob/main/LICENSE-DATA.md', T('Sélection, descriptions et traductions', 'Selection, descriptions and translations')), 'CC BY 4.0'],
     [ext('https://github.com/twitter/twemoji', T('Drapeaux (Twemoji)', 'Flags (Twemoji)')), 'CC BY 4.0'],
-    [T('Polices Archivo, Inter et Righteous (logo)', 'Archivo, Inter and Righteous (logo) fonts'), 'SIL OFL 1.1']];
+    [T('Polices Archivo, Inter et Righteous', 'Archivo, Inter and Righteous fonts'), 'SIL OFL 1.1']];
   return `<div class="crumb"><a href="#/">${T('Accueil', 'Home')}</a> › ${T('À propos', 'About')}</div>
   <h2>${T('À propos', 'About')}</h2><div class="sub-t">${T('Sources et licences', 'Sources and licenses')}</div>
   <p class="lead">${T(`Musica Incognita est un projet personnel pour découvrir des styles musicaux : une sélection de
