@@ -236,6 +236,19 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 .ls a:hover,.ls button:hover,a.pill:hover,button.pill:hover{border-color:var(--fg);background:var(--fg);color:var(--bg);text-decoration:none}
 button.pill{font-family:inherit;cursor:pointer}
 .ls button.ok{border-color:var(--fg);color:var(--fg)}
+/* « ▶ Tidal » / « ▶ Écouter ⌄ » : icônes dans le texte de la pastille ; chevron seul quand un service est choisi */
+.ls .lsgo svg,.ls .lsm svg{display:inline-block;width:var(--t-xs);height:var(--t-xs);padding:0;vertical-align:middle}
+.ls .lsgo svg:first-child,.ls .lsm svg:first-child:not(:only-of-type){margin-right:var(--s-1)}
+.ls .lsm{margin-right:var(--s-1)}
+.ls .lsm.anch{anchor-name:--ls;border-color:var(--fg)}  /* bouton du menu ouvert */
+/* menu des services d'écoute : popover sous son bouton (ancrage CSS ; retourné s'il manque de place) */
+.lsmenu{position-anchor:--ls;inset:auto;top:anchor(bottom);left:anchor(left);position-try-fallbacks:flip-block,flip-inline;margin:var(--s-1) 0 0;padding:var(--s-1);background:var(--input);color:var(--fg);border:var(--bw) solid var(--line);border-radius:var(--r-md);box-shadow:var(--shadow-pop)}
+.lsmenu:popover-open{display:flex;flex-direction:column}
+.lsmenu a{padding:var(--item-p,var(--s-2));border-radius:var(--r-sm);color:var(--fg);font-size:var(--t-ui)}
+.lsmenu a:hover,.lsmenu a:focus-visible{background:var(--soft);text-decoration:none}
+.lsmenu a.on{font-weight:var(--fw-semibold)}
+@supports not (anchor-name:--ls){.lsmenu{inset:0;margin:auto}}  /* sans ancrage : au centre de l'écran */
+.setrow select{justify-self:end;width:auto}
 ul.inl{display:flex;flex-wrap:wrap;gap:var(--s-2);margin:var(--s-1) 0 var(--s-3);padding:0;list-style:none}
 ul.inl li{background:var(--box);color:var(--fg)}
 ul.inl small{color:var(--mut)}

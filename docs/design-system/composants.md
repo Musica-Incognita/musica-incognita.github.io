@@ -127,7 +127,7 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
 - Menu flottant `.setmenu` sous le bouton, aligné à droite, marges `--s-3` : titre « Paramètres » `.settitle` (Archivo 700
   `--t-md`, centré sur toute la largeur, filet `--line` dessous), puis grille de deux colonnes, une ligne
   `.setrow` par réglage (libellé Inter 600 `--t-sm` en `--mut`, contrôle segmenté `.lsw.sz-sm` aligné à droite).
-  Réglages : thème, langue (d'autres à venir). Pied `.setfoot` sous un filet `--line` : lien « À propos » et numéro
+  Réglages : thème, langue, service d'écoute (liste `select.field.sz-sm` : « Au choix » ou un service). Pied `.setfoot` sous un filet `--line` : lien « À propos » et numéro
   de version (`--mut`), `--t-sm`.
 - Reste ouvert après un choix (fermé en suivant « À propos ») ; fermé par Échap (focus rendu au bouton), un clic ou le focus ailleurs. Au clavier,
   l'ouverture met le focus sur le premier réglage actif.
@@ -176,8 +176,16 @@ Variantes :
 - **Étiquette** `.tag` : précision sur un album (« compilation », « BO »).
 - **Badge de classement** `.tag.c` : sans bordure, fond `--goldbg`, texte `--gold` 500, ex. « Rolling Stone 500 #5 » ;
   nom complet du classement au survol.
-- **Liens d'écoute** `.ls` : « Spotify », « Tidal » et bouton « Copier » (icône deux feuilles). **Survol** : pastille
-  pleine `--fg`. Après copie : coche et bordure `--fg` (`.ok`) pendant 1,5 s, ou croix en cas d'échec.
+- **Liens d'écoute** `.ls` : sans service choisi, un bouton `.lsm` « ▶ Écouter ⌄ » qui ouvre le menu des services ;
+  service choisi (mémorisé, `mi-listen`) : lien `.lsgo` « ▶ Tidal » (recherche artiste + album) et bouton chevron `.lsm`
+  vers le menu. Puis bouton « Copier » (icône deux feuilles). Icônes au trait `--t-xs` dans le texte. **Survol** :
+  pastille pleine `--fg`. Après copie : coche et bordure `--fg` (`.ok`) pendant 1,5 s, ou croix en cas d'échec.
+- **Menu des services** `#lsmenu.lsmenu` : popover (couche supérieure, jamais coupé par un tableau défilant), sous le
+  bouton qui l'ouvre par ancrage CSS (bouton `.anch`, bordure `--fg`), retourné s'il manque de place, centré sans
+  ancrage. Fond `--input`, bordure `--line`, `--r-md`, `--shadow-pop` ; un lien par service (Tidal, Spotify, YouTube
+  Music, Apple Music, Amazon Music, Deezer), `--t-ui`, fond `--soft` au survol, service actuel en 600. Choisir un
+  service ouvre sa recherche et le retient pour tous les albums. Fermé par Échap (focus rendu au bouton), un clic
+  ailleurs, un second clic sur le bouton ou le focus hors du menu.
 - **Liste en ligne** `ul.inl` : pastilles md sur fond `--box`, texte `--fg`, précision en `<small>` `--mut`
   (artistes proches, même scène).
 

@@ -137,7 +137,7 @@ ne pas oublier :
   reçoit un test.
 - Tests d'interface : `tests/navigateur/` (Playwright, `unittest` ; outils communs dans `commun.py` : site servi par
   `scripts/server.py`, page neuve par test, échec sur toute erreur JavaScript). Navigation et historique, anciens liens,
-  filtres, listes à choix multiples, recherche (ARIA), langues (chargement, pluriels), thème, tiroir mobile, colonne des filtres, carte du monde. Pas de `__init__.py` : la
+  filtres, listes à choix multiples, recherche (ARIA), langues (chargement, pluriels), thème, bouton « Écouter », tiroir mobile, colonne des filtres, carte du monde. Pas de `__init__.py` : la
   découverte des tests unitaires ne les parcourt pas. Lancés par `check.py` et par GitHub Actions avant chaque
   publication (un échec bloque la publication), ou seuls : `python3 -m unittest discover -s tests/navigateur` (site
   construit au préalable). Version épinglée dans `tests/navigateur/requirements.txt` ; installation locale :

@@ -33,6 +33,13 @@ const BOOT = window.MI_BOOT, LANGS = Object.keys(BOOT.langs);
 const store = { get: k => { try { return localStorage.getItem(k); } catch (e) { return null; } },
   set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* stockage indisponible (cadre isolé) */ } },
   del: k => { try { localStorage.removeItem(k); } catch (e) { /* idem */ } } };
+// services d'écoute : simples liens de recherche « artiste album » (aucune donnée échangée avec eux) ; ordre du menu,
+// Tidal en tête (choix de l'utilisateur). Un site ne peut pas savoir à quel service on est connecté : le service est
+// choisi au premier clic sur « Écouter » et mémorisé (mi-listen), modifiable dans le menu « Paramètres »
+const SERVICES = [['tidal', 'Tidal', 'https://listen.tidal.com/search?q='], ['spotify', 'Spotify', 'https://open.spotify.com/search/'],
+  ['youtube', 'YouTube Music', 'https://music.youtube.com/search?q='], ['apple', 'Apple Music', 'https://music.apple.com/search?term='],
+  ['amazon', 'Amazon Music', 'https://music.amazon.com/search/'], ['deezer', 'Deezer', 'https://www.deezer.com/search/']];
+const service = () => SERVICES.find(s => s[0] === store.get('mi-listen'));
 let LANG = BOOT.lang, PACK, LOCALE, PLURAL;
 // T('clé', { n, … }) : texte de la langue courante ; {nom} remplacé par la variable (nombres au format de la langue) ;
 // texte au pluriel = objet par catégorie CLDR (one, few, many, other…), choisie d'après n
@@ -61,6 +68,9 @@ function applyLang() {
     document.querySelectorAll(`[data-i18n-${a}]`).forEach(e => e.setAttribute(a, T(e.dataset[d]))));
   // numéro de version (site_version() dans build.py), dans le menu « Paramètres »
   $('#setver').textContent = DB.stats.version ? T('header.version', { v: DB.stats.version }) : '';
+  // service d'écoute : « Au choix » (menu à chaque fois) ou un service
+  $('#listensel').innerHTML = `<option value="">${T('listen.ask')}</option>` + SERVICES.map(([id, n]) => `<option value="${id}">${n}</option>`).join('');
+  $('#listensel').value = service()?.[0] || '';
   document.querySelectorAll('#langsw button').forEach(b => { b.classList.toggle('on', b.dataset.l === LANG); b.setAttribute('aria-pressed', b.dataset.l === LANG); });
 }
 // sélecteur de langue : un bouton par langue (code), nom de la langue dans sa propre langue au survol
@@ -288,9 +298,42 @@ const ICO_COPY = ICO_SVG('<rect x="9" y="9" width="11" height="11" rx="2"/><path
 // étoile des albums classés : même dessin au trait que les icônes des boutons (carte, dé), en --gold (.star)
 const ICO_STAR = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2l2.7 5.5 6.1.9-4.4 4.3 1 6.1L12 17.1 6.6 20l1-6.1-4.4-4.3 6.1-.9z"/></svg>';
 const ICO_OK = ICO_SVG('<path d="M5 12.5 10 17.5 19 7"/>'), ICO_FAIL = ICO_SVG('<path d="M6 6l12 12M18 6 6 18"/>');
+const ICO_PLAY = ICO_SVG('<path d="M7 4.5v15l12-7.5z"/>'), ICO_CHEV = ICO_SVG('<path d="M6 9l6 6 6-6"/>');
+// service choisi : lien « ▶ Tidal » et chevron vers le menu ; sinon un seul bouton « ▶ Écouter ⌄ » qui ouvre le menu
+const lsInner = q => { const s = service(), m = T('listen.choose');
+  return (s ? `<a class="lsgo" href="${s[2]}${q}" target="_blank" rel="noopener" title="${T('listen.search_on')} ${s[1]}">${ICO_PLAY}${s[1]}</a>` : '')
+    + `<button type="button" class="lsm" aria-haspopup="menu" aria-expanded="false" aria-controls="lsmenu"${s ? ` title="${m}" aria-label="${m}">` : '>' + ICO_PLAY + T('listen.listen')}${ICO_CHEV}</button>`
+    + `<button type="button" data-copy="${esc(decodeURIComponent(q))}" title="${T('listen.copy_title')}" aria-label="${T('listen.copy')}">${ICO_COPY}</button>`; };
 const listen = (a, x) => { if (!a || !x) return '';
   const q = encodeURIComponent(a.name.replace(/\s*\([^)]*\)$/, '') + ' ' + x.t.replace(/\s*\[[^\]]*\]/g, ''));
-  return `<span class="ls"><a href="https://open.spotify.com/search/${q}" target="_blank" rel="noopener" title="${T('listen.search_on')} Spotify">Spotify</a><a href="https://listen.tidal.com/search?q=${q}" target="_blank" rel="noopener" title="${T('listen.search_on')} Tidal">Tidal</a><button type="button" data-copy="${esc(decodeURIComponent(q))}" title="${T('listen.copy_title')}" aria-label="${T('listen.copy')}">${ICO_COPY}</button></span>`; };
+  return `<span class="ls" data-q="${q}">${lsInner(q)}</span>`; };
+// liens d'écoute de la page et réglage du menu « Paramètres » redessinés après un changement de service
+function paintListen() {
+  document.querySelectorAll('.ls[data-q]').forEach(e => { e.innerHTML = lsInner(e.dataset.q); });
+  $('#listensel').value = service()?.[0] || '';
+}
+// menu des services : popover (couche supérieure, jamais coupé par un tableau défilant), placé sous le bouton par
+// ancrage CSS (.anch) ; fermé par un clic ailleurs, Échap (focus rendu au bouton) ou le focus hors du menu
+const lsMenu = $('#lsmenu'); let lsFrom = null, lsSkip = false;
+// clic sur le bouton du menu ouvert : le popover se ferme de lui-même (clic hors du menu), ce clic ne le rouvre pas
+addEventListener('pointerdown', e => { lsSkip = lsMenu.matches(':popover-open') && e.target.closest('.lsm') === lsFrom; }, true);
+document.addEventListener('click', e => { const b = e.target.closest('.ls .lsm'); if (!b) return;
+  if (lsSkip) { lsSkip = false; return; }
+  const q = b.closest('.ls').dataset.q, cur = service()?.[0];
+  lsMenu.innerHTML = SERVICES.map(([id, n, u]) => `<a role="menuitem" href="${u}${q}" target="_blank" rel="noopener" data-s="${id}"${id === cur ? ' class="on"' : ''}>${n}</a>`).join('');
+  lsFrom = b; b.classList.add('anch'); b.setAttribute('aria-expanded', 'true');
+  lsMenu.showPopover();
+  if (e.detail === 0) lsMenu.querySelector('a').focus(); });
+lsMenu.addEventListener('toggle', e => { if (e.newState !== 'closed' || !lsFrom) return;
+  lsFrom.classList.remove('anch'); lsFrom.setAttribute('aria-expanded', 'false'); });
+lsMenu.addEventListener('keydown', e => { if (e.key !== 'Escape') return;
+  e.preventDefault(); lsMenu.hidePopover(); lsFrom?.isConnected && lsFrom.focus(); });
+lsMenu.addEventListener('focusout', e => { if (!lsMenu.contains(e.relatedTarget) && lsMenu.matches(':popover-open')) lsMenu.hidePopover(); });
+// choix d'un service : la recherche s'ouvre (lien), le service est mémorisé et les liens de la page suivent
+lsMenu.addEventListener('click', e => { const s = e.target.closest('a[data-s]')?.dataset.s; if (!s) return;
+  store.set('mi-listen', s);
+  setTimeout(() => { lsMenu.hidePopover(); paintListen(); }, 0); });
+$('#listensel').addEventListener('change', e => { e.target.value ? store.set('mi-listen', e.target.value) : store.del('mi-listen'); paintListen(); });
 // bouton « Copier » : presse-papiers (avec repli execCommand si l'API est bloquée, par exemple dans un iframe)
 async function copyText(t) {
   try { await navigator.clipboard.writeText(t); return true; } catch (e) {}
@@ -351,7 +394,7 @@ function aboutPage() {
     [ext('https://en.wikipedia.org/wiki/List_of_best-selling_albums', 'Wikipedia'), T('about.use_wikipedia'), 'CC BY-SA 4.0'],
     [ext('https://www.wikidata.org/', 'Wikidata'), T('about.use_wikidata'), 'CC0'],
     [ext('https://gueuleuses.com/', 'gueuleuses.com'), T('about.use_gueuleuses'), '—'],
-    ['Spotify, Tidal', T('about.use_streaming'), '—']];
+    [SERVICES.map(s => s[1]).join(', '), T('about.use_streaming'), '—']];
   const lic = [
     [ext(REPO + '/blob/main/LICENSE', T('about.site_code')), 'MIT'],
     [ext(REPO + '/blob/main/LICENSE-DATA.md', T('about.editorial')), 'CC BY 4.0'],
