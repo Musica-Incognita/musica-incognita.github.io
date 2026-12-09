@@ -736,7 +736,8 @@ function artistPage(id) {
   const fams = a.fam;
   // albums : sélection éditoriale d'abord (« par où commencer ») ; les albums repris des classements ensuite.
   // Pour un artiste venu des classements seulement, ses 3 albums les mieux classés servent de porte d'entrée.
-  const albLi = x => `<li class="${albumFilter() && !albumOk(x) ? 'dim' : ''}">${albumTxt(x)}${(x.c || []).map(ctag).join(' ')}${listen(a, x)}</li>`;
+  // album, puis lien d'écoute sur la même ligne ; classements sur une deuxième ligne (le lien ne se perd pas au milieu)
+  const albLi = x => `<li class="${albumFilter() && !albumOk(x) ? 'dim' : ''}">${albumTxt(x)}${listen(a, x)}${x.c?.length ? `<div class="al-c">${x.c.map(ctag).join('')}</div>` : ''}</li>`;
   const ed = a.albums.filter(x => !x.ch), chA = a.albums.filter(x => x.ch);
   const start = ed.length ? ed : chA.slice(0, 3), more = ed.length ? chA : chA.slice(3);
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › <a href="#/f/${s0.family}">${esc(F[s0.family].name)}</a> › ${sLink(s0.id)} › ${esc(a.name)}</div>

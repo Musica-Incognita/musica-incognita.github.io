@@ -260,7 +260,8 @@ Variantes :
 ## Listes d'albums numérotées `ol.al`
 - Une ligne par album, filet bas `--line`, retrait gauche `--s-7`.
 - Numéro en Archivo 800 `--t-lead`, couleur de la famille `--fc`, aligné à droite sur `--s-5`.
-- Titre en `--t-lead` 600 (italique annulé), année, ★, badges de classement, liens d'écoute.
+- Titre en `--t-lead` 600 (italique annulé), année, ★, liens d'écoute ; sur la fiche artiste, badges de classement
+  sur une deuxième ligne `.al-c` (flex, écart `--s-1`).
 - Album hors filtres de décennie : ligne atténuée `.dim` (opacité `--o-dim`).
 
 ## Petits éléments

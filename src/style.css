@@ -368,6 +368,9 @@ ol.al{margin:var(--s-2) 0 var(--s-3);padding:0;list-style:none;counter-reset:al;
 ol.al li{position:relative;padding:var(--item-p,var(--s-2)) 0 var(--item-p,var(--s-2)) var(--s-7);border-bottom:var(--bw) solid var(--line);counter-increment:al}
 ol.al li::before{content:counter(al);position:absolute;left:0;top:var(--item-p,var(--s-2));width:var(--s-5);text-align:right;font:var(--fw-black) var(--t-lead)/var(--lh-body) var(--disp);color:var(--fc);font-variant-numeric:tabular-nums}
 ol.al i{font-size:var(--t-lead);font-weight:var(--fw-semibold);font-style:normal}
+/* fiche artiste : badges de classement sur leur propre ligne, sous l'album et son lien d'écoute */
+.al-c{display:flex;flex-wrap:wrap;gap:var(--s-1);margin-top:var(--s-1)}
+.al-c .tag{margin:0}
 /* ---------- carte du monde (#/map) : recherche, carte zoomable (src/app.js, buildMap), boutons de zoom, info au survol ---------- */
 .mapw{margin-top:var(--s-5)}
 /* au-dessus de la carte : pays au hasard à gauche, zoom à droite (hors de la carte, qui n'a pas de cadre) */
