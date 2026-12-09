@@ -54,7 +54,7 @@
   --lh-none:1;--lh-tight:1.05;--lh-card:1.1;--lh-snug:1.2;--lh-body:1.55;--tr-display:-.025em;--tr-title:-.015em;--tr-caps:.04em;
   --t-title-mob:clamp(var(--t-ui),4.4vw,var(--t-md));
   /* espacements (pas de 4px) */
-  --s-0:2px;--s-1:4px;--s-2:8px;--s-3:12px;--s-4:16px;--s-5:20px;--s-6:24px;--s-7:32px;--s-8:40px;--s-9:48px;
+  --s-0:2px;--s-1:4px;--s-2:8px;--s-3:12px;--s-4:16px;--s-5:20px;--s-6:24px;--s-7:32px;--s-9:48px;
   /* rayons, traits, ombres */
   --r-sm:6px;--r-md:12px;--r-lg:16px;--r-pill:999px;
   --bw:1px;--bw-strong:2px;--bw-accent:4px;

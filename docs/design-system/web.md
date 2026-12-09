@@ -20,7 +20,7 @@
 - `.layout` : grille `--side-w` (260 px) + reste. Le bouton ☰ masque la colonne (`body.side-off`), le contenu prend
   alors toute la largeur ; le choix est mémorisé.
 - La colonne des filtres est collante sous l'en-tête et défile seule (barre de défilement fine).
-- `main` : fond `--bg`, filet gauche `--line`, marge basse `--s-8`. Contenu dans `.w` avec des marges `--gutter`.
+- `main` : fond `--bg`, filet gauche `--line`, marge basse `--s-5` (comme au-dessus de la signature du pied de page). Contenu dans `.w` avec des marges `--gutter`.
 
 ## En-tête
 - Une ligne de `--header-h` (80 px), collante, fond `--bg`, filet bas `--line`, marges `0 --s-6`, écart `--s-3`.
