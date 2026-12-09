@@ -31,6 +31,7 @@ retéléchargent que ce qui a changé. Les autres fichiers (polices, logo, icôn
 n'ont pas d'empreinte. En local : `./serve.sh` (Linux, macOS) ou `serve.bat` (Windows), qui appellent `make.py serve --open` : le site est
 servi comme GitHub Pages et le navigateur s'ouvre (le site ne s'ouvre pas en `file://`).
 
-À chaque push sur `main`, GitHub Actions (`.github/workflows/pages.yml`) lance `build.py` et `check.py --static` avec
-Python 3.12, puis publie `_site/` sur GitHub Pages. Le job de construction n'a que des droits de lecture ; seul celui
+À chaque push sur `main`, GitHub Actions (`.github/workflows/pages.yml`) lance `build.py`, `check.py --static` et les
+tests d'interface (`tests/navigateur/`, Playwright et son Chromium sans affichage) avec Python 3.12, puis publie
+`_site/` sur GitHub Pages ; un contrôle ou un test en échec bloque la publication. Le job de construction n'a que des droits de lecture ; seul celui
 de publication peut déployer. Les actions sont épinglées par empreinte de commit.

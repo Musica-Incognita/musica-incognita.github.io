@@ -119,7 +119,16 @@ ne pas oublier :
   `enrich.py`), lancés
   par `check.py` (aussi en CI) ou seuls : `python3 -m unittest discover -s tests`. Un bug corrigé dans `build.py` y
   reçoit un test.
-- Après chaque changement : `python3 scripts/check.py` (reconstruit le site ; tests unitaires ; contrôles statiques des tokens, valeurs en
+- Tests d'interface : `tests/navigateur/` (Playwright, `unittest` ; outils communs dans `commun.py` : site servi par
+  `scripts/server.py`, page neuve par test, échec sur toute erreur JavaScript). Navigation et historique, anciens liens,
+  filtres, listes à choix multiples, recherche (ARIA), langue, thème, tiroir mobile. Pas de `__init__.py` : la
+  découverte des tests unitaires ne les parcourt pas. Lancés par `check.py` et par GitHub Actions avant chaque
+  publication (un échec bloque la publication), ou seuls : `python3 -m unittest discover -s tests/navigateur` (site
+  construit au préalable). Version épinglée dans `tests/navigateur/requirements.txt` ; installation locale :
+  `pip install --user --break-system-packages -r tests/navigateur/requirements.txt` (Python protégé de Linux Mint),
+  puis `python3 -m playwright install --only-shell chromium`. Un bug d'interaction corrigé dans `app.js` y reçoit un
+  test, qui doit échouer sans le correctif.
+- Après chaque changement : `python3 scripts/check.py` (reconstruit le site ; tests unitaires et d'interface ; contrôles statiques des tokens, valeurs en
   dur, attributs `style`, pied de page ; fichiers appelés par les pages ; DOM et captures comparés pixel à pixel à
   `--ref` = HEAD par défaut, au pixel près, couleurs changées citées ; erreurs JavaScript et adresses à risque ;
   `unpack()` comparé à `data/db.json` dans Chromium ; pages servies comme sur GitHub Pages). Tout
@@ -132,7 +141,7 @@ ne pas oublier :
 
 - Seule publication : GitHub Pages (plus d'artefacts claude.ai, par choix de l'utilisateur). Dépôt `Musica-Incognita/musica-incognita.github.io` (remote `origin`, clé SSH dédiée via l'hôte
   `github-musicaincognita` de `~/.ssh/config`), publié sur https://musica-incognita.github.io/ par
-  GitHub Actions (`.github/workflows/pages.yml` : `build.py`, `check.py --static`, publication de `_site/`) à chaque
+  GitHub Actions (`.github/workflows/pages.yml` : `build.py`, `check.py --static`, tests d'interface, publication de `_site/`) à chaque
   push sur `main`. Le site construit n'est pas versionné : committer les sources, puis `git push`. Commits signés Musica-Incognita (adresse noreply GitHub).
 
 ## Préférences de l'utilisateur

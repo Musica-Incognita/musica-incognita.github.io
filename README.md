@@ -44,14 +44,17 @@ python3 scripts/make.py images    # logo, icons, share preview images
 python3 scripts/make.py data      # rankings and MusicBrainz (long, network)
 ```
 
-Python 3 only for the data and the site; Chromium and Pillow for the images and the checks. On every push to `main`,
-GitHub Actions builds the site and publishes it to GitHub Pages; the built site is not versioned.
+Python 3 only for the data and the site; Chromium and Pillow for the images and the checks; Playwright for the
+interface tests (`tests/navigateur/`: navigation, filters, search, mobile; `pip install -r tests/navigateur/requirements.txt`,
+then `python3 -m playwright install --only-shell chromium`). On every push to `main`, GitHub Actions builds the site,
+runs the checks and the interface tests, and publishes it to GitHub Pages only if they pass; the built site is not
+versioned.
 
 ```
 src/                 pages, style (design tokens), code; src/static/: files copied as is
 data/                seeds (editorial selection), i18n, caches, check reports
 scripts/             make (entry point), build, check, enrich, canon, logo, icons, og, catalogue
-tests/               unit tests
+tests/               unit tests; tests/navigateur/: interface tests (Playwright)
 docs/                data, design system, screenshots
 ```
 

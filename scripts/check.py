@@ -11,6 +11,7 @@
    (artistes, sous-genres, familles…), chacune avec titre, description et image d'aperçu existante.
 3. Pages ouvertes dans Chromium, servies comme sur GitHub Pages (scripts/server.py) : aucune erreur JavaScript ni
    valeur de l'URL injectée, sur les pages de référence et des adresses à risque ; liens internes en vrais chemins.
+   Tests d'interface (tests/navigateur/, Playwright) : clics, clavier, historique, filtres, recherche, mobile.
 4. Comparaison avec un commit de référence (construit dans un git worktree temporaire, servi de même) : DOM de
    plusieurs pages (scripts et attributs techniques retirés) et captures d'écran (ordinateur, mobile, clair, sombre)
    comparées pixel à pixel. Un écart n'est pas forcément une erreur : il doit correspondre au changement voulu.
@@ -124,8 +125,25 @@ def data_checks():
 def unit_tests():
     """Tests unitaires (tests/) : lecture des seeds, classement agrégé, albums affichés, base compacte,
     cache de enrich.py (sans réseau)."""
-    print("== Tests unitaires (tests/)")
-    r = subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", "tests"], cwd=ROOT, capture_output=True, text=True)
+    return run_tests("Tests unitaires (tests/)", "tests")
+
+
+def interface_tests():
+    """Tests d'interface (tests/navigateur/, Playwright) : le site servi comme GitHub Pages, piloté au clavier et à la
+    souris (navigation, historique, filtres, recherche, langue, thème, tiroir mobile). Aussi lancés par GitHub Actions
+    avant chaque publication."""
+    try:
+        import playwright  # noqa: F401
+    except ImportError:
+        print("== Tests d'interface (tests/navigateur/)\n  Playwright absent : pip install --user -r tests/navigateur/requirements.txt,"
+              " puis python3 -m playwright install --only-shell chromium")
+        return False
+    return run_tests("Tests d'interface (tests/navigateur/, Playwright)", "tests/navigateur")
+
+
+def run_tests(title, start):
+    print(f"== {title}")
+    r = subprocess.run([sys.executable, "-m", "unittest", "discover", "-s", start], cwd=ROOT, capture_output=True, text=True)
     last = [l for l in r.stderr.splitlines() if l.startswith(("Ran ", "OK", "FAILED"))]
     print("  " + " ; ".join(last))
     if r.returncode:
@@ -342,6 +360,7 @@ def main():
         with served(site_dir(ROOT)) as base:
             ok &= js_errors(base)
             ok &= unpack_check(site_dir(ROOT), base)
+        ok &= interface_tests()
         compare(args.ref)
     sys.exit(0 if ok else 1)
 

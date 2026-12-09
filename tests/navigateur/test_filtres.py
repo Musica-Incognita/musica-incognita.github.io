@@ -1,0 +1,118 @@
+"""Filtres : adresse tenue à jour, rechargement, Précédent / Suivant, listes à choix multiples, limites d'affichage."""
+import re
+import unittest
+
+from commun import PageTest, expect
+
+
+class Filtres(PageTest):
+    def test_composition_dans_l_adresse_et_au_rechargement(self):
+        p = self.page
+        self.open("/?lang=fr")
+        p.check('#fSex input[value="f"]')
+        expect(self.h2()).to_have_text("Recherche filtrée")
+        p.check('#fSex input[value="x"]')
+        # virgules lisibles dans l'adresse (sex=f,x, pas sex=f%2Cx)
+        expect(p).to_have_url(re.compile(r"/\?lang=fr&sex=f,x$"))
+        expect(p.locator("#main .filt")).to_contain_text("Filtres actifs")
+        p.reload()
+        expect(p.locator('#fSex input[value="f"]')).to_be_checked()
+        expect(p.locator('#fSex input[value="x"]')).to_be_checked()
+        expect(self.h2()).to_have_text("Recherche filtrée")
+        p.click("#reset")
+        expect(p).to_have_url(re.compile(r"/\?lang=fr$"))
+        expect(p.locator("#main .hero")).to_be_visible()
+
+    def test_lien_effacer_du_bandeau(self):
+        self.open("/a/the-beatles/?lang=fr&sex=m&canon=1")
+        expect(self.page.locator("#fCanon")).to_be_checked()
+        self.page.click("#clearf")
+        expect(self.page).to_have_url(re.compile(r"/a/the-beatles/\?lang=fr$"))
+        expect(self.page.locator("#main .filt")).to_have_count(0)
+
+    def test_valeurs_inconnues_ignorees(self):
+        self.open("/?sty=constructor&country=toString&sex=q&dec=abc")
+        expect(self.page).to_have_url(re.compile(r"/$"))
+        expect(self.page.locator("#main .hero")).to_be_visible()
+
+    def test_filtres_relus_a_chaque_precedent(self):
+        p = self.page
+        self.open("/?lang=fr&sex=f")
+        p.click('#main a[href^="/a/"]')
+        expect(p).to_have_url(re.compile(r"/a/[^/]+/\?lang=fr&sex=f$"))
+        p.uncheck('#fSex input[value="f"]')
+        expect(p).to_have_url(re.compile(r"/a/[^/]+/\?lang=fr$"))
+        p.go_back()
+        expect(p).to_have_url(re.compile(r"/\?lang=fr&sex=f$"))
+        expect(p.locator('#fSex input[value="f"]')).to_be_checked()
+        expect(self.h2()).to_have_text("Recherche filtrée")
+
+    def test_famille_cochee_dans_l_arbre(self):
+        p = self.page
+        self.open("/?lang=fr")
+        p.check('#tree input[data-fam="rock"]')
+        expect(p).to_have_url(re.compile(r"[?&]sty=rock-n-roll,surf-rock,british-invasion,"))
+        expect(p.locator("#main .filt")).to_contain_text("styles : Rock")
+        p.uncheck('#tree input[data-fam="rock"]')
+        expect(p).to_have_url(re.compile(r"/\?lang=fr$"))
+
+    def test_pays_choisi_au_clavier_puis_retire(self):
+        p = self.page
+        self.open("/?lang=fr")
+        p.fill("#fCountry", "fran")
+        expect(p.locator("#msCountry")).to_have_class(re.compile(r"\bopen\b"))
+        p.press("#fCountry", "Enter")
+        expect(p).to_have_url(re.compile(r"[?&]country=FR$"))
+        expect(p.locator("#fCountry")).to_have_value("")
+        expect(p.locator("#msCountry .sel")).to_contain_text("France")
+        # la liste reste ouverte pour en cocher d'autres (elle recouvre alors les pays choisis) : Échap la ferme
+        p.press("#fCountry", "Escape")
+        p.click('#msCountry .sel b[data-v="FR"]')
+        expect(p).to_have_url(re.compile(r"/\?lang=fr$"))
+        expect(p.locator("#msCountry .sel")).to_have_text("")
+
+    def test_entree_sur_la_liste_fermee_ne_coche_rien(self):
+        # régression : Entrée sur la liste fermée (Échap) cochait le premier pays trouvé par l'ancienne saisie
+        p = self.page
+        self.open("/?lang=fr")
+        p.fill("#fCountry", "fran")
+        p.press("#fCountry", "Escape")
+        expect(p.locator("#msCountry")).not_to_have_class(re.compile(r"\bopen\b"))
+        p.press("#fCountry", "Enter")
+        expect(p.locator("#msCountry")).to_have_class(re.compile(r"\bopen\b"))
+        self.assertNotIn("country=", self.path())
+
+    def test_clic_a_l_exterieur_ferme_la_liste(self):
+        p = self.page
+        self.open("/?lang=fr")
+        p.fill("#fDec", "19")
+        expect(p.locator("#msDec")).to_have_class(re.compile(r"\bopen\b"))
+        p.click("#main h2")
+        expect(p.locator("#msDec")).not_to_have_class(re.compile(r"\bopen\b"))
+        expect(p.locator("#fDec")).to_have_value("")
+        expect(p.locator("#fDec")).to_have_attribute("aria-expanded", "false")
+
+    def test_decennie_cochee_a_la_souris(self):
+        p = self.page
+        self.open("/classements/?lang=fr")
+        p.click("#fDec")
+        p.click('#msDec .dd label:has(input[data-v="1970"])')
+        expect(p).to_have_url(re.compile(r"/classements/\?lang=fr&dec=1970$"))
+        # la liste reste ouverte pour en cocher d'autres
+        expect(p.locator("#msDec")).to_have_class(re.compile(r"\bopen\b"))
+
+    def test_limite_d_affichage_repart_du_debut(self):
+        # régression : « Afficher les suivants » gardait sa limite après un changement de filtre
+        p = self.page
+        rows = p.locator("#main table.rk tr")
+        self.open("/classements/?lang=fr")
+        expect(rows).to_have_count(101)
+        p.click("#chartMore")
+        expect(rows).to_have_count(201)
+        p.check('#fSex input[value="m"]')
+        expect(rows).to_have_count(101)
+        expect(p.locator("#chartMore")).to_be_visible()
+
+
+if __name__ == "__main__":
+    unittest.main()

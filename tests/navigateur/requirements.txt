@@ -1,0 +1,3 @@
+# tests d'interface (tests/navigateur/) : pip install -r tests/navigateur/requirements.txt
+# puis le navigateur : python3 -m playwright install --only-shell chromium
+playwright==1.65.3

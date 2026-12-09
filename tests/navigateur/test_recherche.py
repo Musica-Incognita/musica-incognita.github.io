@@ -1,0 +1,81 @@
+"""Recherche de l'en-tête : suggestions, clavier, souris, accessibilité (combobox ARIA)."""
+import re
+import unittest
+
+from commun import PageTest, expect
+
+
+class Recherche(PageTest):
+    def test_touche_barre_oblique(self):
+        self.open("/?lang=fr")
+        self.page.keyboard.press("/")
+        expect(self.page.locator("#q")).to_be_focused()
+
+    def test_suggestions_au_clavier(self):
+        p, q = self.page, self.page.locator("#q")
+        self.open("/?lang=fr")
+        self.mark()
+        q.fill("jungle")
+        expect(p.locator("#sugg")).to_have_class(re.compile(r"\bopen\b"))
+        expect(q).to_have_attribute("aria-expanded", "true")
+        expect(q).to_have_attribute("aria-activedescendant", "sugg-0")
+        expect(p.locator("#sugg-0")).to_have_attribute("href", "/g/jungle/")
+        q.press("ArrowDown")
+        expect(q).to_have_attribute("aria-activedescendant", "sugg-1")
+        expect(p.locator("#sugg-1")).to_have_attribute("aria-selected", "true")
+        expect(p.locator("#sugg-0")).to_have_attribute("aria-selected", "false")
+        q.press("ArrowUp")
+        expect(q).to_have_attribute("aria-activedescendant", "sugg-0")
+        q.press("Enter")
+        expect(p).to_have_url(re.compile(r"/g/jungle/\?lang=fr$"))
+        expect(self.h2()).to_have_text("Jungle")
+        expect(q).to_have_value("")
+        expect(q).to_have_attribute("aria-expanded", "false")
+        self.assertTrue(self.same_page())
+
+    def test_suggestion_choisie_a_la_souris(self):
+        p = self.page
+        self.open("/?lang=fr")
+        p.fill("#q", "the beatles")
+        p.click('#sugg a[href="/a/the-beatles/"] >> nth=0')
+        expect(self.h2()).to_have_text("The Beatles")
+        expect(p.locator("#q")).to_have_value("")
+        expect(p.locator("#sugg")).not_to_have_class(re.compile(r"\bopen\b"))
+
+    def test_echap_ferme_et_vide(self):
+        q = self.page.locator("#q")
+        self.open("/?lang=fr")
+        q.fill("beatles")
+        q.press("Escape")
+        expect(q).to_have_value("")
+        expect(q).to_have_attribute("aria-expanded", "false")
+        expect(self.page.locator("#sugg a")).to_have_count(0)
+
+    def test_clic_a_l_exterieur_ferme_sans_vider(self):
+        # régression : la liste restait ouverte (et aria-expanded à true) après un clic ailleurs
+        q = self.page.locator("#q")
+        self.open("/?lang=fr")
+        q.fill("beatles")
+        expect(q).to_have_attribute("aria-expanded", "true")
+        self.page.click("#main h2")
+        expect(q).to_have_attribute("aria-expanded", "false")
+        expect(q).not_to_have_attribute("aria-activedescendant", re.compile(".*"))
+        expect(q).to_have_value("beatles")
+        # liste fermée : ni flèches ni Entrée sur des suggestions périmées
+        q.press("Enter")
+        self.assertEqual(self.path(), "/?lang=fr")
+
+    def test_aucun_resultat_et_saisie_trop_courte(self):
+        p, q = self.page, self.page.locator("#q")
+        self.open("/?lang=fr")
+        q.fill("zzqxw")
+        expect(p.locator("#sugg")).to_contain_text("Aucun résultat")
+        expect(q).not_to_have_attribute("aria-activedescendant", re.compile(".*"))
+        q.press("Enter")
+        self.assertEqual(self.path(), "/?lang=fr")
+        q.fill("b")
+        expect(p.locator("#sugg")).not_to_have_class(re.compile(r"\bopen\b"))
+
+
+if __name__ == "__main__":
+    unittest.main()
