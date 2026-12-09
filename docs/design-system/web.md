@@ -6,7 +6,7 @@
 
 ```
 ┌──────────────────────────────────── en-tête (80 px, collant) ───────────────────────────────────┐
-│ ◉ Musica Incognita      [ 🔍 Chercher un artiste…            / ]   ★ Classement  ⚄ Artiste au hasard  EN|FR  ☾ │
+│ ◉ Musica Incognita      [ 🔍 Chercher un artiste…            / ]  ⚄ Artiste au hasard   ★ Classement  EN|FR  ☾ │
 ├──────────────┬──────────────────────────────────────────────────────────────────────────────────┤
 │ Filtres      │ (Filtres actifs)                                                                 │
 │ 260 px       │ ┌ bandeau teinté pleine largeur ─────────────────────────────────────────────┐   │
@@ -24,8 +24,8 @@
 
 ## En-tête
 - Une ligne de `--header-h` (80 px), collante, fond `--bg`, filet bas `--line`, marges `0 --s-6`, écart `--s-3`.
-- Ordre : logo + titre (centrés sur la colonne des filtres, version en tout petit dessous) · recherche (s'étire, `--search-w` au plus) · « Classement des albums » (poussé à droite)
-  · « Carte » · « Artiste au hasard » · sélecteur EN / FR · thème.
+- Ordre : logo + titre (centrés sur la colonne des filtres, version en tout petit dessous) · recherche (s'étire, `--search-w` au plus) · « Artiste au hasard » (collé à la recherche,
+  comme sur mobile) · « Classement des albums » (poussé à droite) · « Carte » · sélecteur de langue · thème.
 - Écran moyen, pour rester sur une ligne : « Carte » et « Artiste au hasard » en icône seule de 801 à 1 250 px, et aussi
   « Classement des albums » de 801 à 1 000 px (libellé en infobulle).
 - Colonne des filtres : titre « Filtres » et, à droite, bouton pour la replier (flèche vers l'extérieur) ; repliée, elle
