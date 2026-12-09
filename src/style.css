@@ -102,7 +102,11 @@ p.lead{margin:var(--s-3) 0;font-size:var(--t-lead);max-width:var(--text-w)}
 .crumb a:hover{color:var(--fg)}
 .meta,.empty{color:var(--mut)}
 .empty{padding:var(--s-4) 0}
-.foot{clear:both;margin-top:var(--s-9);font-size:var(--t-xs);color:var(--mut);text-align:center}
+.foot{clear:both;display:flex;flex-direction:column;gap:var(--s-3);align-items:center;margin-top:var(--s-9);padding-top:var(--s-5);border-top:var(--bw) solid var(--line);font-size:var(--t-xs);color:var(--mut);text-align:center}
+/* liens gris du pied de page (pages annexes) et version */
+.foot-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--s-1) var(--s-4)}
+.foot-nav a{color:var(--mut)}
+.foot-nav a:hover{color:var(--fg);text-decoration:underline}
 .flag{font-family:var(--flag);font-style:normal}
 .foot .heart{color:var(--f-f)}
 .star{color:var(--gold)}
@@ -161,8 +165,6 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 .btn:disabled:hover{border-color:var(--line)}
 #rank{margin-left:auto}
 #reset{width:100%}
-#about{display:block;margin-top:var(--s-3);text-align:center}
-.ver{margin-top:var(--s-1);font-size:var(--t-2xs);color:var(--mut);text-align:center}
 /* page 404 (src/404.html) : contenu sur toute la hauteur sous l'en-tête */
 .p404 main{min-height:calc(var(--viewport-h) - var(--header-h))}
 .lsw{display:inline-flex;align-items:stretch;gap:var(--s-0);flex:none;height:var(--c-h,var(--control-h));padding:var(--s-0);border:var(--bw) solid var(--line);border-radius:var(--r-pill);background:var(--bg)}
@@ -221,8 +223,8 @@ main>div.w{padding:0 var(--gutter)}
 aside{position:sticky;top:var(--header-h);height:calc(var(--viewport-h) - var(--header-h));overflow:auto;display:flex;flex-direction:column;padding:var(--s-5) var(--s-6) 0;font-size:var(--t-ui);scrollbar-width:thin}
 .side-main>label:not(.chk){display:block;margin:var(--s-5) 0 var(--s-2);font:var(--fw-semibold) var(--t-sm) var(--txt);color:var(--fg)}
 .side-main>label:first-of-type{margin-top:0}
-/* pied de colonne : « Réinitialiser », « À propos », version ; en bas de la colonne si elle est courte (sections
-   repliées), collé en bas de la zone visible sinon, les filtres défilant dessous */
+/* pied de colonne : « Réinitialiser les filtres », affiché s'il y a des filtres ; en bas de la colonne si elle est courte
+   (sections repliées), collé en bas de la zone visible sinon, les filtres défilant dessous */
 .side-main{flex:1 0 auto}
 .side-foot{position:sticky;bottom:0;margin-top:var(--s-5);padding:var(--s-4) 0 var(--s-5);border-top:var(--bw) solid var(--line);background:var(--page)}
 .ms{position:relative}

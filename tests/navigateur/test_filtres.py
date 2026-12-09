@@ -63,6 +63,16 @@ class Filtres(PageTest):
         p.uncheck('#fSex input[value="f"]')
         expect(p.locator("#foldSex .fold-n")).to_have_text("1")
 
+    def test_reinitialiser_seulement_avec_des_filtres(self):
+        p = self.page
+        self.open("/?lang=fr")
+        expect(p.locator("#reset")).to_be_hidden()
+        p.check("#fCanon")
+        expect(p.locator("#reset")).to_have_text("Réinitialiser les filtres")
+        p.click("#reset")
+        expect(p).to_have_url(re.compile(r"/\?lang=fr$"))
+        expect(p.locator("#reset")).to_be_hidden()
+
     def test_famille_cochee_dans_l_arbre(self):
         p = self.page
         self.open("/?lang=fr")

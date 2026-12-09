@@ -35,8 +35,6 @@ function applyLang() {
   document.querySelectorAll('[data-en],[data-en-placeholder],[data-en-title]').forEach(e => {
     [['textContent', 'en'], ['placeholder', 'enPlaceholder'], ['title', 'enTitle']].forEach(([p, k]) => { if (!(k in e.dataset)) return;
       const fk = 'fr' + k.slice(2); if (!(fk in e.dataset)) e.dataset[fk] = e[p]; e[p] = LANG === 'en' ? e.dataset[k] : e.dataset[fk]; }); });
-  const ver = document.getElementById('ver'), st = DB.stats;  // numéro de version (site_version() dans build.py)
-  if (ver && st.version) ver.textContent = `${T('Version', 'Version')} ${st.version}`;
   document.querySelectorAll('.lsw button').forEach(b => { b.classList.toggle('on', b.dataset.l === LANG); b.setAttribute('aria-pressed', b.dataset.l === LANG); });
 }
 applyLang();
@@ -717,7 +715,10 @@ function render() {
     : h !== '#/' ? T('Page introuvable', 'Page not found')
     : anyFilter() ? T('Recherche filtrée', 'Filtered search') : null;
   document.title = (ttl ? ttl + ' — ' : '') + 'Musica Incognita';
-  $('#main').innerHTML = '<div class="w">' + banner + html + `<div class="foot">Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div></div>`;
+  // pied de page : liens gris vers les pages annexes, numéro de version (site_version() dans build.py), signature
+  const footL = [['#/a-propos', T('À propos', 'About')], ['#/classements', T('Classement des albums', 'Album ranking')], ['#/map', T('Carte', 'Map')], ['#/api', 'API']];
+  $('#main').innerHTML = '<div class="w">' + banner + html + `<footer class="foot"><nav class="foot-nav" aria-label="${T('Pied de page', 'Footer')}">${footL.map(([u, t]) => `<a href="${u}">${t}</a>`).join('')}${DB.stats.version ? `<span>${T('Version', 'Version')} ${DB.stats.version}</span>` : ''}</nav>
+  <div>Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div></footer></div>`;
   // en-tête de page (fil d'Ariane, titre, sous-titre) dans un bandeau teinté ; tableaux dans un cadre défilant
   const w = $('#main .w'), h2 = w.querySelector(':scope>h2');
   if (h2) { const ph = document.createElement('div'); ph.className = 'ph'; const cr = w.querySelector(':scope>.crumb'), su = h2.nextElementSibling;
@@ -738,6 +739,7 @@ function render() {
     [...t.rows].slice(1).forEach(r => [...r.cells].forEach((c, i) => c.dataset.l = hd[i] || '')); });
   const nf = st.country.length + st.dec.length + st.sex.length + st.sty.length + (st.canon ? 1 : 0);
   $('#menu .badge').textContent = nf || '';
+  $('.side-foot').hidden = !nf;  // « Réinitialiser les filtres » seulement s'il y a des filtres
   $('#menu').setAttribute('aria-label', T('Filtres', 'Filters') + (nf ? ` (${nf})` : ''));
   const rm = $('#resMore'); if (rm) rm.onclick = () => { const y = window.scrollY; resultLimit += 300; render(); window.scrollTo(0, y); };
   const cm = $('#chartMore'); if (cm) cm.onclick = () => { const y = window.scrollY; chartLimit += 100; render(); window.scrollTo(0, y); };

@@ -67,7 +67,7 @@ Capture : [web-classement.png](captures/web-classement.png), [mobile-classement.
    vers chaque liste, adresse dans `CHART_URL` de `scripts/build.py`), licences.
 4. Mise à jour : date des données (`stats.updated`, calculée par `data_date()` dans `build.py`) et lien vers le dépôt.
 
-Liens vers cette page : bas de la colonne des filtres (`#about`, lien-bouton `.all`) et note du bandeau d'accueil. Sous le lien de la colonne : numéro de version `.ver` (`#ver`, petit texte atténué « Version x.y.z » : `stats.version`, calculé par `site_version()` dans `build.py` à partir des tags git). Pas
+Liens vers cette page : pied de page de toutes les pages (`.foot-nav`) et note du bandeau d'accueil. Dans le pied de page, après les liens : numéro de version (« Version x.y.z » : `stats.version`, calculé par `site_version()` dans `build.py` à partir des tags git). Pas
 d'explication du calcul du classement ici non plus.
 
 ## API `#/api` (`/api/`)
