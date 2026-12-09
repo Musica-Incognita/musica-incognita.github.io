@@ -278,12 +278,14 @@ const aLink = a => `<a href="#/a/${a.id}">${esc(a.name)}</a>${femMark(a)}`;
 const sLink = id => `<a href="#/g/${id}">${esc(S[id].name)}</a>`;
 const pickOf = (a, sub) => { const p = a.albums[(S[sub] && S[sub].picks && S[sub].picks[a.id]) || 0];
   return p && albumFilter() && !albumOk(p) ? (a.albums.find(x => albumOk(x)) || p) : p; };
-const star = x => x && x.c ? ` <span class="star" title="${esc(x.c.map(chartName).join(' · '))}">★</span>` : '';
+const star = x => x && x.c ? ` <span class="star" title="${esc(x.c.map(chartName).join(' · '))}">${ICO_STAR}</span>` : '';
 const albumTxt = x => x ? `<i>${esc(x.t)}</i> (${x.y || '?'})${x.k ? `<span class="tag">${esc(({ compil: T('album.kind_compil'), BO: T('album.kind_soundtrack'), live: T('album.kind_live'), single: T('album.kind_single'), EP: T('album.kind_ep') })[x.k] || x.k)}</span>` : ''}${star(x)}` : '';
 // liens de recherche (pas de lecture ni d'identifiant de plateforme : la recherche est pré-remplie avec artiste + album)
 // icônes du bouton « Copier » : deux feuilles superposées ; coche après copie ; croix en cas d'échec
 const ICO_SVG = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
 const ICO_COPY = ICO_SVG('<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"/>');
+// étoile des albums classés : même dessin au trait que les icônes des boutons (carte, dé), en --gold (.star)
+const ICO_STAR = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2l2.7 5.5 6.1.9-4.4 4.3 1 6.1L12 17.1 6.6 20l1-6.1-4.4-4.3 6.1-.9z"/></svg>';
 const ICO_OK = ICO_SVG('<path d="M5 12.5 10 17.5 19 7"/>'), ICO_FAIL = ICO_SVG('<path d="M6 6l12 12M18 6 6 18"/>');
 const listen = (a, x) => { if (!a || !x) return '';
   const q = encodeURIComponent(a.name.replace(/\s*\([^)]*\)$/, '') + ' ' + x.t.replace(/\s*\[[^\]]*\]/g, ''));
@@ -613,14 +615,14 @@ function results() {
   if (st.sex.length) parts.push(orList(st.sex.map(sexName)));
   if (st.country.length) parts.push(orList(st.country.map(country)));
   if (st.dec.length) parts.push(decTxt());
-  if (st.canon) parts.push(T('results.ranked'));
+  if (st.canon) parts.push(T('results.ranked'));  // suivi de l'étoile (HTML) dans le sous-titre
   const bySub = {};
   list.forEach(a => a.subs.forEach(s => (bySub[s] = bySub[s] || new Set()).add(a.id)));
   // sous-genres affichés jusqu'à environ resultLimit artistes, puis bouton pour la suite : un filtre large reste rapide
   const subs = DB.subgenres.filter(s => bySub[s.id]); let n = 0, k = 0;
   while (k < subs.length && n < resultLimit) n += bySub[subs[k++].id].size;
   const rest = subs.slice(k).reduce((m, s) => m + bySub[s.id].size, 0);
-  return `<h2>${T('common.filtered_search')}</h2><div class="sub-t">${esc(parts.join(' · '))} — ${nArt(list.length)}</div>
+  return `<h2>${T('common.filtered_search')}</h2><div class="sub-t">${esc(parts.join(' · '))}${st.canon ? ` <span class="star">${ICO_STAR}</span>` : ''} — ${nArt(list.length)}</div>
    ${list.length ? '' : `<p class="empty">${T('results.none')}</p>`}
    ${subs.slice(0, k).map(s => `<h3>${sLink(s.id)} <small>· ${esc(F[s.family].name)}</small></h3>
      ${artistTable(s.artists.filter(id => bySub[s.id].has(id)).map(id => A[id]), s.id)}`).join('')}
@@ -747,7 +749,7 @@ function render() {
   if (st.country.length) fl.push(T('filters.banner_countries', { n: st.country.length, v: esc(orList(st.country.map(country))) }));
   if (st.sex.length) fl.push(T('filters.banner_composition', { v: orList(st.sex.map(k => sexName(k) + ' ' + `<span class="sx">${ICO[k]}</span>`)) }));
   if (st.dec.length) fl.push(esc(decTxt()));
-  if (st.canon) fl.push(T('filters.banner_ranked'));
+  if (st.canon) fl.push(`${T('filters.banner_ranked')} <span class="star">${ICO_STAR}</span>`);
   const banner = fl.length ? `<div class="filt">${T('filters.active')} — ${fl.join(' · ')} · <a href="#" id="clearf">${T('filters.clear')}</a></div>` : '';
   const fam = kind === 'a' && A[key] ? S[A[key].subs[0]].family : kind === 'g' && S[key] ? S[key].family
     : kind === 'f' && F[key] ? key : null;

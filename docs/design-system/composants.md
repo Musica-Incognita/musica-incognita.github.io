@@ -111,7 +111,7 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
 - Texte Inter 500 `--t-ui` en `--fg`, icône `--icon` à gauche, écart `--s-2`.
 - **Survol** : bordure `--fg`. **Actif** (`.on`, ex. « Classement des albums » sur sa page) : bordure `--fg`, texte 600.
 - Variante **icône seule** `.btn.ic` : carré de `--control-h` (menu, thème, filtres).
-- Utilisé pour : menu (masquer les filtres), « Classement des albums » (avec ★ doré), « Artiste au hasard », thème, filtres
+- Utilisé pour : menu (masquer les filtres), « Classement des albums » (avec l'étoile dorée), « Artiste au hasard », thème, filtres
   (mobile), « Fermer » (tiroir), « Réinitialiser les filtres » (pleine largeur, dans le pied fixe de la colonne des filtres `.side-foot`, toujours actif), « Afficher les 100 suivants ».
 
 ### Contrôle segmenté `.lsw`
@@ -247,7 +247,7 @@ Variantes :
 - Album hors filtres de décennie : ligne atténuée `.dim` (opacité `--o-dim`).
 
 ## Petits éléments
-- **Étoile** `.star` : ★ en `--gold`, avec la liste des classements au survol.
+- **Étoile** `.star` : icône SVG au trait (`ICO_STAR`) en `--gold`, avec la liste des classements au survol.
 - **Icône de composition** `.sx` : SVG aligné sur le texte, titre au survol (« Groupe mixte »…).
 - **Drapeau** `.flag` : voir [fondations.md](fondations.md#drapeaux).
 - **Pied de page** `.foot` (`<footer>`) : filet au-dessus, centré, `--t-xs` `--mut` ; « Made with ♥ and Claude Code »

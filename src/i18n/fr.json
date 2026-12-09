@@ -143,7 +143,7 @@
   "one": "pays : {v}",
   "other": "pays : {v}"
  },
- "filters.banner_ranked": "album classé ★",
+ "filters.banner_ranked": "album classé",
  "filters.banner_styles": "styles : {v}",
  "filters.before_1900": "avant 1900",
  "filters.clear": "effacer",
@@ -213,7 +213,7 @@
  "related.editorial_link": "lien éditorial",
  "related.same_scene": "même scène",
  "results.none": "Aucun artiste ne correspond à ces filtres.",
- "results.ranked": "avec un album classé ★",
+ "results.ranked": "avec un album classé",
  "results.show_more": {
   "one": "Afficher la suite ({n} sous-genre)",
   "other": "Afficher la suite ({n} sous-genres)"

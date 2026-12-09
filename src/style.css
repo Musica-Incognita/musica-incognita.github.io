@@ -19,7 +19,7 @@
 /* VOICE everyday : un disquaire indépendant, pour flâner entre les bacs
    IDEA les intercalaires colorés d'un bac à disques : chaque famille a sa couleur, reprise sur ses pages
    PICTURE le mur de familles en couleurs pleines à l'accueil ; pochettes numérotées teintées pour les albums
-   COLOUR blanc / encre presque noire ; couleur de famille (oklch, une teinte par famille) ; bleu électrique pour les liens ; or pour ★
+   COLOUR blanc / encre presque noire ; couleur de famille (oklch, une teinte par famille) ; bleu électrique pour les liens ; or pour l'étoile
    TYPE Archivo 800 (titres) + Inter (texte)
    LAYOUT barre du haut + filtres à gauche ; page en bandeau teinté puis contenu ; mobile : filtres en tiroir, tableaux en fiches
    ÉCHELLES : n'utiliser que les variables ci-dessous (design system décrit dans docs/design-system/) ;
@@ -116,6 +116,8 @@ p.lead.wide{max-width:none}  /* toute la largeur (page « À propos ») */
 .flag{font-family:var(--flag);font-style:normal}
 .foot .heart{color:var(--f-f)}
 .star{color:var(--gold)}
+/* étoile au trait dans le texte : taille et ligne de base des icônes de composition (.sx) */
+.star svg{display:inline-block;width:var(--sx-size);height:var(--sx-size);vertical-align:var(--sx-shift)}
 .nowrap{white-space:nowrap}
 .dim{opacity:var(--o-dim)}
 /* ---------- échelle des tailles : variables lues par les composants (--c-* contrôles, --p-* pastilles, --k-* cartes) ---------- */

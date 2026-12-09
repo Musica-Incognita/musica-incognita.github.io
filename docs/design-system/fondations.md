@@ -38,7 +38,7 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 | `--tile` | `#ffffff` | `#2a2a31` | Base des cartes de famille en sombre |
 | `--input` | `#fff` | `#1a1a1f` | Fond des champs et des menus flottants |
 | `--link` | `#2b3cf0` | `#9aa5ff` | Liens, focus, cases cochées, badge du bouton Filtres |
-| `--gold` | `#8f6200` | `#f0c050` | Étoile ★ et texte des badges de classement |
+| `--gold` | `#8f6200` | `#f0c050` | Étoile des albums classés et texte des badges de classement |
 | `--goldbg` | `#fff4d6` | `#3a2e10` | Fond des badges de classement et du bandeau « Filtres actifs » |
 | `--f-f` | `#b0279f` | `#f08ae0` | Icône féminin, cœur du pied de page |
 | `--f-m` | `#2f63b0` | `#8cb4f0` | Icône masculin |
@@ -288,8 +288,9 @@ Les transitions sont coupées quand le système demande moins d'animations (`pre
   (les deux côte à côte), non binaire (cercle et trait, `--f-n`), non vérifiée (point d'interrogation, `--f-u`). Toujours en SVG, jamais en caractères Unicode, pour
   l'alignement.
 - **Boutons** : SVG au trait (`stroke-width` 2 à 2,4, extrémités arrondies) en `currentColor` : menu, loupe, dé
-  (« Artiste au hasard »), roue dentée (« Paramètres »), filtres, copier, coche, croix.
-- **Étoile** ★ : caractère texte en `--gold`, marque des albums classés.
+  (« Artiste au hasard »), étoile (« Classement des albums »), roue dentée (« Paramètres »), filtres, copier, coche, croix.
+- **Étoile** (`ICO_STAR` dans `app.js`) : SVG au trait comme les autres icônes, en `--gold` (`.star`), marque des
+  albums classés ; dans le texte, taille et ligne de base des icônes de composition (`--sx-size`, `--sx-shift`).
 - **Chevron** des familles dans les filtres : petit angle dessiné en CSS (bordure), qui pivote à l'ouverture.
 
 ## Logo
