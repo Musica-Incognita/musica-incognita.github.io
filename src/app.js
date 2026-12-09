@@ -401,8 +401,9 @@ const FAM_COLS = [['rock', 'metal', 'punk', 'country-folk', 'soul-r-b-funk', 'ja
 // champ « Pays » de la colonne des filtres est cadré par la carte (micro-États compris).
 let mapW = null, mapLang = '', mapLoading = false, mapPrev = null, mapClicked = false, mapCnt = {}, mapApply, mapZoomTo;
 const mapV = { cx: null, cy: null, k: 1 };  // centre (unités du fond) et zoom (1 : le monde entier)
-// niveaux de couleur : seuils ronds, à peu près logarithmiques (1-4, 5-19, 20-74, 75-249, 250-499, 500 et plus)
-const MAP_STEPS = [1, 5, 20, 75, 250, 500];
+// niveaux de couleur : seuils ronds, à peu près logarithmiques (1-4, 5-9, 10-24, 25-49, 50-99, 100-499, 500 et plus) ;
+// le palier à 25 partage la tranche la plus peuplée (31 pays de 10 à 49 artistes, en décembre 2026)
+const MAP_STEPS = [1, 5, 10, 25, 50, 100, 500];
 const mapLevel = n => MAP_STEPS.filter(x => n >= x).length;
 const mapCounts = () => { const m = {}; DB.artists.filter(a => pass(a, 'country')).forEach(a => m[a.country] = (m[a.country] || 0) + 1); return m; };
 const nArt = n => `${n.toLocaleString(T('fr-FR', 'en-US'))} ${T(n > 1 ? 'artistes' : 'artiste', n === 1 ? 'artist' : 'artists')}`;

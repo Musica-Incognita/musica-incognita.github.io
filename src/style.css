@@ -68,14 +68,15 @@
   --search-w:720px;--col-min:340px;--text-w:72ch;--label-w:40%;--menu-h:280px;--sugg-h:60vh;--drawer-w:min(330px,86vw);
   --hero-pad:clamp(var(--s-6),3.5vw,var(--s-9));--chev:6px;--chev-gap:5px;--chev-bw:1.6px;--chev-rot:45deg;--clip-lines:2;--sx-shift:-.14em;--sx-size:1em;--viewport-h:100vh;
   --dur:.2s;
-  /* carte du monde (#/map) : mer, pays sans artiste, six niveaux selon le nombre d'artistes (seuils de src/app.js :
-     1, 5, 20, 75, 250, 500+), du jaune pâle au turquoise très foncé par un vert-turquoise vif (l'inverse en mode nuit) ;
+  /* carte du monde (#/map) : mer, pays sans artiste, sept niveaux selon le nombre d'artistes (seuils de src/app.js :
+     1, 5, 10, 25, 50, 100, 500+), du jaune pâle au turquoise très foncé par un vert-turquoise vif (l'inverse en mode nuit) ;
      pays choisis en rouge orangé, hors de la gamme ; contour du pays survolé */
   --map-sea:color-mix(in oklch,var(--link) 7%,var(--bg));--map-0:var(--soft);--map-edge:var(--bg);--map-lv:var(--map-0);
   --map-lo:light-dark(oklch(0.96 0.07 105),oklch(0.33 0.05 195));--map-mid:light-dark(oklch(0.72 0.12 165),oklch(0.63 0.11 165));
   --map-hi:light-dark(oklch(0.31 0.065 195),oklch(0.93 0.15 105));
-  --map-1:var(--map-lo);--map-2:color-mix(in oklch,var(--map-mid) 50%,var(--map-lo));--map-3:var(--map-mid);
-  --map-4:color-mix(in oklch,var(--map-hi) 33%,var(--map-mid));--map-5:color-mix(in oklch,var(--map-hi) 67%,var(--map-mid));--map-6:var(--map-hi);
+  --map-1:var(--map-lo);--map-2:color-mix(in oklch,var(--map-mid) 33%,var(--map-lo));--map-3:color-mix(in oklch,var(--map-mid) 67%,var(--map-lo));
+  --map-4:var(--map-mid);--map-5:color-mix(in oklch,var(--map-hi) 33%,var(--map-mid));--map-6:color-mix(in oklch,var(--map-hi) 67%,var(--map-mid));
+  --map-7:var(--map-hi);
   --map-on:light-dark(oklch(0.6 0.21 32),oklch(0.72 0.18 32));--map-hover:var(--fg);
   --map-h:72vh;--map-ratio:2;--map-swatch-w:var(--s-7);--map-swatch-h:var(--s-3);
   /* empilement : en-tête < menus flottants < voile mobile < tiroir des filtres */
@@ -308,6 +309,7 @@ ol.al i{font-size:var(--t-lead);font-weight:var(--fw-semibold);font-style:normal
 .map.drag{cursor:grabbing}
 :where(.map,.map-leg) .l1{--map-lv:var(--map-1)}:where(.map,.map-leg) .l2{--map-lv:var(--map-2)}:where(.map,.map-leg) .l3{--map-lv:var(--map-3)}
 :where(.map,.map-leg) .l4{--map-lv:var(--map-4)}:where(.map,.map-leg) .l5{--map-lv:var(--map-5)}:where(.map,.map-leg) .l6{--map-lv:var(--map-6)}
+:where(.map,.map-leg) .l7{--map-lv:var(--map-7)}
 .map path,.map circle{fill:var(--map-lv);stroke:var(--map-edge);stroke-width:var(--bw);stroke-linejoin:round;vector-effect:non-scaling-stroke}
 .map .land{fill:var(--map-0)}
 .map [data-c]:not(.l0){cursor:pointer}
@@ -326,7 +328,7 @@ ol.al i{font-size:var(--t-lead);font-weight:var(--fw-semibold);font-style:normal
 /* liste en pastilles limitée à n rangées entières (data-rows, src/app.js : rowsClip) */
 [data-rows]:not(.open) li.x{display:none}
 .map-z{position:absolute;top:var(--s-3);right:var(--s-3);display:flex;flex-direction:column;gap:var(--s-1)}
-/* légende : une case par niveau, seuil inférieur écrit dessous (1, 5, 20, 75, 250, 500+) */
+/* légende : une case par niveau, seuil inférieur écrit dessous (1, 5, 10, 25, 50, 100, 500+) */
 .map-leg{position:absolute;left:var(--s-3);bottom:var(--s-3);display:flex;gap:var(--s-0);align-items:flex-start;padding:var(--s-2) var(--s-3);border:var(--bw) solid var(--line);border-radius:var(--r-md);background:var(--bg);color:var(--mut);font-size:var(--t-2xs);line-height:var(--lh-snug)}
 .map-leg b{margin-right:var(--s-2);color:var(--fg);font-size:var(--t-xs);font-weight:var(--fw-semibold)}
 .map-leg span{display:flex;flex-direction:column;gap:var(--s-0);align-items:flex-start;width:var(--map-swatch-w);font-variant-numeric:tabular-nums}
