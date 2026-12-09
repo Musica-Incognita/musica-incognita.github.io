@@ -230,6 +230,9 @@ function multi(sel, key, values, counts, label, pre = () => '') {
 // composition : f = femme ou groupe exclusivement féminin, x = groupe mixte, n = personne non binaire, m = homme ou groupe
 // exclusivement masculin (vérifié), u = non vérifiée (composition vide dans la base : jamais « homme par défaut »)
 const sexOf = a => a.g === 'f' ? 'f' : a.g === 'fx' ? 'x' : a.g === 'nb' ? 'n' : a.g === 'm' ? 'm' : 'u';
+// nature de l'artiste d'après MusicBrainz (les six valeurs de TYPES)
+const typeName = t => ({ Person: T('Artiste solo', 'Solo artist'), Group: T('Groupe', 'Band'), Choir: T('Chœur', 'Choir'),
+  Orchestra: T('Orchestre', 'Orchestra'), Character: T('Personnage', 'Character'), Other: T('Autre', 'Other') })[t] || esc(t);
 const isGroup = a => a.type === 'Group' || a.type === 'Orchestra' || a.type === 'Choir' || (a.type !== 'Person' && sexOf(a) === 'x');
 const sexName = k => ({ f: T('féminin', 'female'), x: T('mixte', 'mixed'), m: T('masculin', 'male'), n: T('non binaire', 'non-binary'), u: T('non vérifiée', 'unverified') })[k];
 const sexTitle = a => { const k = sexOf(a), g = isGroup(a);
@@ -505,7 +508,7 @@ function artistPage(id) {
   <table class="infobox"><caption>${esc(a.name)}</caption>
    <tr><td colspan="2" class="hd">${T('Informations générales', 'General information')}</td></tr>
    <tr><th>${T('Origine', 'Origin')}</th><td>${countryF(a.country)}</td></tr>
-   ${a.type ? `<tr><th>Type</th><td>${a.type === 'Person' ? T('Artiste solo', 'Solo artist') : a.type === 'Group' ? T('Groupe', 'Band') : a.type === 'Choir' ? T('Chœur', 'Choir') : esc(a.type)}</td></tr>` : ''}
+   ${a.type ? `<tr><th>Type</th><td>${typeName(a.type)}</td></tr>` : ''}
    <tr><th>Composition</th><td>${sexSym(a)} ${sexTitle(a)}</td></tr>
    ${a.begin ? `<tr><th>${a.type === 'Person' ? T('Naissance', 'Born') : T('Actif depuis', 'Active since')}</th><td>${a.begin}</td></tr>` : ''}
    <tr><th>Genres</th><td>${a.subs.map(sLink).join('<br>')}</td></tr>
