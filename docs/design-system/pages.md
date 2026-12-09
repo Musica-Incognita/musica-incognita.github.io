@@ -54,7 +54,7 @@ Capture : [web-artiste.png](captures/web-artiste.png), [web-artiste-sombre.png](
 ## Classement agrégé `#/classements`
 1. Bandeau `.ph` : fil d'Ariane, « Classement agrégé des albums », phrase listant les classements utilisés.
 2. Tableau `table.rk` : rang, album (titre, année, liens d'écoute), artiste, positions dans les classements.
-3. Bouton « Afficher les 100 suivants » et compteur.
+3. En bas à droite (`.more.end`) : compteur « 100 sur 598 », puis bouton « Afficher les 100 suivants ».
 
 Aucune note ni explication du calcul sur cette page, par choix éditorial.
 

@@ -335,7 +335,7 @@ function chartsPage() {
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › ${T('charts.aggregate_ranking')}</div>
   <h2>${T('charts.title')}</h2><div class="sub-t">${T('charts.subtitle', { n: C.albums.length, k: C.lists.length, lists: C.lists.map(l => `<span title="${esc(l.name)}">${esc(l.short)}</span>`).join(', ') })}${anyFilter() ? ` · ${T('charts.matching', { n: list.length })}` : ''}</div>
   ${list.length ? `<table class="wt rk"><tr><th>${T('charts.rank')}</th><th>${T('common.album')}</th><th>${T('common.artist')}</th><th>${T('charts.positions')}</th></tr>${rows}</table>` : `<p class="empty">${T('charts.none')}</p>`}
-  ${list.length > chartLimit ? `<div class="more"><button class="btn" id="chartMore">${T('charts.show_next', { n: Math.min(100, list.length - chartLimit) })}</button> <span class="meta">${T('charts.shown_of', { shown: chartLimit, total: list.length })}</span></div>` : ''}`;
+  ${list.length > chartLimit ? `<div class="more end"><span class="meta">${T('charts.shown_of', { shown: chartLimit, total: list.length })}</span> <button class="btn" id="chartMore">${T('charts.show_next', { n: Math.min(100, list.length - chartLimit) })}</button></div>` : ''}`;
 }
 // ---------- à propos : sources, licences ----------
 const REPO = 'https://github.com/Musica-Incognita/musica-incognita.github.io';
