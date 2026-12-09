@@ -81,6 +81,8 @@ class Interface(PageTest):
         btn.click()
         expect(menu).to_be_visible()
         expect(btn).to_have_attribute("aria-expanded", "true")
+        expect(p.locator("#set-title")).to_have_text("Paramètres")
+        expect(menu).to_have_attribute("aria-labelledby", "set-title")
         # un choix ne le ferme pas (plusieurs réglages à la suite) ; Échap le ferme et rend la main au bouton
         self.choose_lang("en")
         expect(menu).to_be_visible()

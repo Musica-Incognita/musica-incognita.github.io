@@ -205,6 +205,8 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 #settings[aria-expanded=true]{border-color:var(--fg)}
 .setmenu{top:calc(100% + var(--s-2));left:auto;padding:var(--s-3);overflow:visible}
 .setmenu.open{display:grid;grid-template-columns:auto auto;gap:var(--s-3) var(--s-4);align-items:center}
+/* titre du menu, sur toute la largeur */
+.settitle{grid-column:1/-1;font:var(--fw-bold) var(--t-md)/var(--lh-tight) var(--disp);letter-spacing:var(--tr-title)}
 .setrow{display:contents}
 .setrow>span{color:var(--mut);font:var(--fw-semibold) var(--t-sm)/var(--lh-none) var(--txt)}
 .setrow .lsw{justify-self:end}
