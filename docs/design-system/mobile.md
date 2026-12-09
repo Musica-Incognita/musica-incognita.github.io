@@ -14,16 +14,18 @@ masqués par défaut et affichés dans ce bloc.
 ## En-tête sur deux lignes
 ```
 ┌───────────────────────────────────────────────┐
-│ ◉ Musica Incognita        ★   EN|FR   ☾       │
+│ ◉ Musica          ★   🌐   EN|FR   ☾          │
+│   Incognita                                   │
 │ ⚟ [ 🔍 Chercher un artiste, un album…  ]  ⚄   │
 └───────────────────────────────────────────────┘
 ```
 - Grille de 6 colonnes, hauteur automatique, marges `--s-3`.
-- Ligne 1 : logo + titre (taille `--t-title-mob`, coupé par « … » si trop long), « Classement » (★
-  seule), EN / FR (boutons resserrés), thème.
+- Ligne 1 : logo + nom du site sur deux lignes (`--t-title-mob` ; sous 360 px, logo seul, nom gardé pour les
+  lecteurs d'écran), « Classement » (★ seule), « Carte » (icône seule), EN / FR (boutons resserrés), thème.
+  Les boutons à icône seule sont ronds (`--control-h` de côté), comme le thème.
 - Ligne 2 : bouton « Filtres » (avec badge du nombre de filtres actifs : pastille `--link`), recherche pleine largeur,
   « Artiste au hasard » (icône seule).
-- Masqués : le bouton ☰, les libellés de « Classement » et « Artiste au hasard », la touche `/`.
+- Masqués : le bouton ☰, les libellés de « Classement », « Carte » et « Artiste au hasard », la touche `/`.
 - Champs en `--t-lead` (16 px), pour éviter le zoom automatique d'iOS ; texte d'aide en `--t-ui`.
 
 ## Filtres en tiroir
