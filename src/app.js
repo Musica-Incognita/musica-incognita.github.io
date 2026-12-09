@@ -124,8 +124,13 @@ function go(r, replace) {
 }
 // liens internes écrits #/… dans le code : vrais chemins en ligne (copier le lien, nouvel onglet, robots)
 const fixLinks = root => { if (PATHS) root.querySelectorAll('a[href^="#/"]').forEach(a => a.setAttribute('href', toPath(a.getAttribute('href')))); };
-// ancien lien en #/… ouvert en ligne : remplacé par le chemin correspondant
-if (PATHS && location.hash.startsWith('#/')) history.replaceState(null, '', toPath(location.hash) + location.search);
+// ancien lien en #/… ouvert en ligne : remplacé par le chemin correspondant. Les liens relatifs de l'en-tête de la page
+// d'accueil (manifeste, icônes) sont d'abord rendus absolus : ils se résoudraient sinon depuis le nouveau chemin (404)
+if (PATHS && location.hash.startsWith('#/')) {
+  document.querySelectorAll('head link[href]').forEach(l => { const u = new URL(l.getAttribute('href'), location.href);
+    if (u.origin === location.origin) l.setAttribute('href', u.pathname + u.search); });
+  history.replaceState(null, '', toPath(location.hash) + location.search);
+}
 
 // ---------- filtres ----------
 // pays et décennies : sélection multiple, combinée en OU à l'intérieur du filtre
