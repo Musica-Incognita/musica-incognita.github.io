@@ -12,19 +12,21 @@ Mettre ces documents à jour avec le code.
 - Interface : modifier seulement `src/index.html` (structure), `src/style.css` (style) et `src/app.js` (code).
   `python3 scripts/build.py` construit tout le site dans `_site/` (hors git, vidé à chaque fois) : copie de
   `src/static/` (polices, logo, icônes, manifeste, image d'aperçu, favicon : arborescence du site), `index.html`
-  (page légère, les marqueurs `/*__CSS__*/`, `/*__DBJS__*/`, `/*__APPJS__*/` deviennent `assets/…?v=<empreinte>`),
+  (page légère, les marqueurs `/*__CSS__*/`, `/*__DBJS__*/`, `/*__APPJS__*/` deviennent `/assets/…?v=<empreinte>`),
   `assets/app.css`, `assets/app.js` (copies), `assets/db.js` (`window.MI_DB = {…}`), `404.html` (depuis
   `src/404.html`, chemins absolus) et le catalogue `docs/design-system/catalogue.html` (`scripts/catalogue.py`).
   `src/index.html` est le gabarit de toutes les pages : `pages()` dans `build.py` écrit une page par adresse
   (accueil, `/f/<famille>/`, `/g/<sous-genre>/`, `/a/<artiste>/`, `/classements/`, `/a-propos/`, `/api/` : environ 4 800)
   avec titre, description et image d'aperçu en anglais (marqueurs `__TITLE__`, `__OGTITLE__`, `__DESC__`, `__URL__`,
-  `__IMAGE__`, `__IMAGEALT__` ; `__BASE__` : chemins relatifs à la racine, absolus ailleurs), plus `robots.txt`.
+  `__IMAGE__`, `__IMAGEALT__` ; chemins absolus partout), plus `robots.txt`.
   Pas d'indexation par les moteurs de recherche (choix de l'utilisateur) : `robots.txt` exclut leurs robots
   (`SEARCH_BOTS` dans `build.py`) sans bloquer les robots d'aperçu de liens, et chaque page porte
   `<meta name="robots" content="noindex">`. Pas de sitemap. API statique en lecture seule : `_site/api/*.json`
   (`scripts/api.py`, format dans `docs/api.md` ; incrémenter `VERSION` à tout changement de format), présentée par
-  la page `#/api` (`apiPage()`, servie sur `/api/` à côté des fichiers ; la tenir à jour avec le format). En local : `python3 scripts/make.py serve` (vraies adresses), ou `_site/index.html` par double-clic
-  (`file://`, routes en `#/…`). Scripts classiques (pas de `fetch` ni de modules).
+  la page `#/api` (`apiPage()`, servie sur `/api/` à côté des fichiers ; la tenir à jour avec le format). Le site est toujours servi en http, jamais ouvert en
+  `file://` (choix de l'utilisateur) : en local, `python3 scripts/make.py serve`, qui le sert comme GitHub Pages
+  (`scripts/server.py` : vraies adresses, `404.html` ; aussi utilisé par `check.py` et `og.py`). Scripts classiques,
+  base intégrée à `assets/db.js`.
 - La base intégrée est compacte (`compact()` dans `build.py` : artistes désignés par leur numéro, champs inutilisés
   par la page retirés) ; `unpack()` en tête de `src/app.js` rétablit la structure de `data/db.json`,
   qui reste complet. Un nouveau champ utile à la page doit être gardé par `compact()`.
@@ -65,10 +67,9 @@ ne pas oublier :
 ## Interface
 
 - JS vanilla. Le code raisonne sur des routes `#/`, `#/f/<famille>`, `#/g/<sous-genre>`, `#/a/<artiste>`,
-  `#/classements`, `#/a-propos`, `#/api` (`route()`), et écrit ses liens ainsi. En ligne (`PATHS`), l'adresse visible est un
-  vrai chemin (`/a/<artiste>/`) : `fixLinks()` réécrit les liens, `go()` navigue par l'historique sans recharger, un
-  ancien lien en `#/…` est converti. En `file://`, l'adresse garde le `#`. Toujours naviguer avec `go()`, jamais
-  `location.hash`.
+  `#/classements`, `#/a-propos`, `#/api` (`route()`), et écrit ses liens ainsi. L'adresse visible est un vrai chemin
+  (`/a/<artiste>/`) : `fixLinks()` réécrit les liens, `go()` navigue par l'historique sans recharger, un ancien lien
+  en `#/…` est converti. Toujours naviguer avec `go()`, jamais `location.hash`.
   Filtres dans la query string (`country`, `sex`, `dec`, `sty` = sous-genres, `canon`), relus par `readFilters()` au
   chargement et à chaque Précédent / Suivant ; `?lang=` y reste s'il était présent (`saveUrl()`). Ancien paramètre
   `?fem=1` encore accepté (= `sex=f,x`).
@@ -118,10 +119,11 @@ ne pas oublier :
   reçoit un test.
 - Après chaque changement : `python3 scripts/check.py` (reconstruit le site ; tests unitaires ; contrôles statiques des tokens, valeurs en
   dur, attributs `style`, pied de page ; fichiers appelés par les pages ; DOM et captures comparés pixel à pixel à
-  `--ref` = HEAD par défaut, au pixel près, couleurs changées citées ; `unpack()` comparé à `data/db.json` dans Chromium). Tout
+  `--ref` = HEAD par défaut, au pixel près, couleurs changées citées ; erreurs JavaScript et adresses à risque ;
+  `unpack()` comparé à `data/db.json` dans Chromium ; pages servies comme sur GitHub Pages). Tout
   écart de rendu doit correspondre au changement voulu. `--static` sans Chromium ; `--no-build` si le site est déjà construit.
-- Vérifier visuellement avec Chromium headless :
-  `chromium --headless=new --disable-gpu --no-sandbox --hide-scrollbars --virtual-time-budget=4000 --window-size=1400,900 --screenshot=out.png "file://$PWD/_site/index.html#/a/the-beatles"`
+- Vérifier visuellement avec Chromium headless, le site servi (`python3 scripts/make.py serve`, en tâche de fond) :
+  `chromium --headless=new --disable-gpu --no-sandbox --hide-scrollbars --virtual-time-budget=4000 --window-size=1400,900 --screenshot=out.png "http://127.0.0.1:8000/a/the-beatles/"`
   (largeur 400 pour le mobile, `--force-dark-mode` pour le thème sombre).
 
 ## Publication

@@ -2,7 +2,7 @@
 
 Chaque adresse a sa page HTML (`/a/<artiste>/`…, générée depuis le même gabarit, avec son titre et son aperçu de
 lien), mais l'interface est une seule application : le contenu de `<main>` change selon l'adresse, sans recharger.
-Les titres ci-dessous donnent la route interne (`#/…`, adresse visible en `file://`) ; en ligne : `/f/rock/`, etc. Chaque page se termine par le pied
+Les titres ci-dessous donnent la route interne (`#/…`) ; l'adresse visible est le chemin correspondant : `/f/rock/`, etc. Chaque page se termine par le pied
 de page. Si des filtres sont actifs, le bandeau « Filtres actifs » s'affiche en tête de toutes les pages.
 
 La couleur de la page (`--fc`, `--fs`, `--tint`) est celle de la famille concernée : la famille elle-même, celle du
@@ -81,7 +81,7 @@ La page est servie sur `/api/`, à côté des fichiers JSON (`_site/api/index.ht
 « À propos » (paragraphe Mise à jour).
 
 ## Page introuvable
-- Adresse interne inconnue (`#/a/…` absent de la base) : message `.empty` « Page introuvable. » et lien de retour à l'accueil.
+- Ancien lien `#/a/…` vers un identifiant absent de la base : message `.empty` « Page introuvable. » et lien de retour à l'accueil.
 - Adresse inexistante sur le serveur : `404.html` de GitHub Pages (source `src/404.html`, écrite dans `_site/` par `build.py`, chemins
   absolus), avec l'en-tête réduit au titre, un bandeau `.ph` bilingue, un bouton `.btn.solid` vers l'accueil et le
   pied de page.

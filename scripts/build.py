@@ -732,8 +732,8 @@ def write_site(payload, db):
     - src/static/ copié tel quel (polices, logo, icônes, manifeste, images d'aperçu, favicon) ;
     - assets/app.css, assets/app.js (copies de src/) et assets/db.js (base compacte, window.MI_DB), appelés avec
       ?v=<empreinte> pour que le navigateur et GitHub Pages servent tout de suite la nouvelle version ;
-    - une page par adresse (pages()) : index.html à la racine (chemins relatifs : s'ouvre aussi en file://) et
-      <route>/index.html (/a/the-beatles/index.html…, chemins absolus), toutes tirées du gabarit src/index.html ;
+    - une page par adresse (pages()) : index.html à la racine et <route>/index.html (/a/the-beatles/index.html…),
+      toutes tirées du gabarit src/index.html (chemins absolus : le site est servi en http, jamais en file://) ;
       robots.txt (pas d'indexation par les moteurs de recherche, voir ROBOTS) ;
     - 404.html (depuis src/404.html) et le catalogue du design system (docs/design-system/) ;
     - l'API statique en lecture seule, api/*.json (scripts/api.py)."""
@@ -754,16 +754,16 @@ def write_site(payload, db):
     tpl = (src / "index.html").read_text(encoding="utf-8")
     for mark, name in (("/*__CSS__*/", "app.css"), ("/*__APPJS__*/", "app.js"), ("/*__DBJS__*/", "db.js")):
         assert tpl.count(mark) == 1, mark
-        tpl = tpl.replace(mark, f"assets/{name}?v={ver[name]}")
+        tpl = tpl.replace(mark, f"/assets/{name}?v={ver[name]}")
     urls, written = [], {}
     for p in pages(db):
         path = p["route"][1:].strip("/")  # "" pour l'accueil, "a/the-beatles"…
         url = f"{SITE_URL}/{path + '/' if path else ''}"
-        page = tpl.replace("__BASE__", "/" if path else "")
+        page = tpl
         for mark, val in (("__TITLE__", p["title"]), ("__OGTITLE__", p["og"]), ("__DESC__", p["desc"]),
                           ("__URL__", url), ("__IMAGE__", p["img"][0]), ("__IMAGEALT__", p["img"][1])):
             page = page.replace(mark, html.escape(val, quote=True))
-        assert not re.search(r"__(TITLE|OGTITLE|DESC|URL|IMAGE|IMAGEALT|BASE)__", page), p["route"]
+        assert not re.search(r"__(TITLE|OGTITLE|DESC|URL|IMAGE|IMAGEALT)__", page), p["route"]
         dest = SITE / path / "index.html"
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(page, encoding="utf-8")
@@ -921,7 +921,7 @@ def main():
           f"{st['families']} familles, {st['countries']} pays, {st['women']} artistes femmes ou groupes avec au moins une femme")
     print(f"MusicBrainz: {st['mb']} artistes identifiés, {st['verifiedAlbums']} albums vérifiés")
     print(f"{len(warnings)} avertissements -> data/reports/build-warnings.txt")
-    print(f"site -> _site/ ({n_pages} pages ; en local : python3 scripts/make.py serve, ou _site/index.html en file://)")
+    print(f"site -> _site/ ({n_pages} pages ; en local : python3 scripts/make.py serve)")
 
 
 if __name__ == "__main__":

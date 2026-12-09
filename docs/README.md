@@ -28,7 +28,7 @@ _site/…                          copie de src/static/ : polices, logo, icônes
 
 `app.css`, `app.js` et `db.js` sont appelés avec `?v=<empreinte>` : après une mise à jour, les visiteurs ne
 retéléchargent que ce qui a changé. Les autres fichiers (polices, logo, icônes, images d'aperçu) changent rarement et
-n'ont pas d'empreinte. En local : `make.py serve` (vraies adresses), ou `_site/index.html` par double-clic (adresses en `#/…`).
+n'ont pas d'empreinte. En local : `make.py serve`, qui sert le site comme GitHub Pages (le site ne s'ouvre pas en `file://`).
 
 À chaque push sur `main`, GitHub Actions (`.github/workflows/pages.yml`) lance `build.py` et `check.py --static` avec
 Python 3.12, puis publie `_site/` sur GitHub Pages. Le job de construction n'a que des droits de lecture ; seul celui

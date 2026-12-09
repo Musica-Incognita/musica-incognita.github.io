@@ -104,33 +104,23 @@ const countryF = c => (flag(c) ? flagOf(c) + '\u00a0' : '') + esc(country(c));
 DB.artists.forEach((a, i) => { a.order = i; a.fam = [...new Set(a.subs.map(s => S[s].family))]; });
 
 // ---------- adresses ----------
-// Le code raisonne sur des routes « #/a/<id> ». En ligne, l'adresse visible est un vrai chemin (/a/<id>/, une page
-// HTML générée par build.py pour l'aperçu des liens partagés) et la navigation interne passe par l'historique, sans
-// rechargement. En local (file://), l'adresse garde le # : _site/index.html s'ouvre par double-clic.
-const PATHS = location.protocol !== 'file:';
+// Le code raisonne sur des routes « #/a/<id> » ; l'adresse visible est un vrai chemin (/a/<id>/, une page HTML générée
+// par build.py pour l'aperçu des liens partagés) et la navigation interne passe par l'historique, sans rechargement.
+// Le site est toujours servi en http (GitHub Pages, ou python3 scripts/make.py serve en local), jamais en file://.
 const toPath = r => { const p = r.replace(/^#/, '') || '/'; return p === '/' ? '/' : p.replace(/\/?$/, '/'); };  // #/a/x -> /a/x/
 const toRoute = p => '#' + (p.replace(/index\.html$/, '').replace(/\/+$/, '') || '/');                             // /a/x/ -> #/a/x
-const route = () => PATHS ? toRoute(location.pathname) : (location.hash || '#/');
+const route = () => toRoute(location.pathname);
 // ouvre une route (#/a/x ou /a/x/) ; replace : remplace l'entrée d'historique au lieu d'en ajouter une
 function go(r, replace) {
   r = r.startsWith('#') ? r : toRoute(r);
-  if (!PATHS) {  // hashchange fait le reste ; location.hash ajouterait une entrée d'historique même pour replace
-    if (location.hash === r) render(); else if (replace) location.replace(location.pathname + location.search + r); else location.hash = r;
-    return;
-  }
   const u = toPath(r) + location.search;
   if (replace) history.replaceState(null, '', u); else if (location.pathname + location.search !== u) history.pushState(null, '', u);
   drawer(false); render(); if (!replace) { window.scrollTo(0, 0); focusPage(); }
 }
-// liens internes écrits #/… dans le code : vrais chemins en ligne (copier le lien, nouvel onglet, robots)
-const fixLinks = root => { if (PATHS) root.querySelectorAll('a[href^="#/"]').forEach(a => a.setAttribute('href', toPath(a.getAttribute('href')))); };
-// ancien lien en #/… ouvert en ligne : remplacé par le chemin correspondant. Les liens relatifs de l'en-tête de la page
-// d'accueil (manifeste, icônes) sont d'abord rendus absolus : ils se résoudraient sinon depuis le nouveau chemin (404)
-if (PATHS && location.hash.startsWith('#/')) {
-  document.querySelectorAll('head link[href]').forEach(l => { const u = new URL(l.getAttribute('href'), location.href);
-    if (u.origin === location.origin) l.setAttribute('href', u.pathname + u.search); });
-  history.replaceState(null, '', toPath(location.hash) + location.search);
-}
+// liens internes écrits #/… dans le code : vrais chemins (copier le lien, nouvel onglet, robots)
+const fixLinks = root => root.querySelectorAll('a[href^="#/"]').forEach(a => a.setAttribute('href', toPath(a.getAttribute('href'))));
+// ancien lien en #/… (adresses d'avant le passage aux vrais chemins) : remplacé par le chemin correspondant
+if (location.hash.startsWith('#/')) history.replaceState(null, '', toPath(location.hash) + location.search);
 
 // ---------- filtres ----------
 // pays et décennies : sélection multiple, combinée en OU à l'intérieur du filtre
@@ -357,7 +347,7 @@ function aboutPage() {
 }
 // documentation de l'API statique (scripts/api.py, docs/api.md) ; les fichiers sont servis à côté de cette page
 function apiPage() {
-  const base = 'https://musica-incognita.github.io/api/', href = p => (PATHS ? '/api/' : 'api/') + p;
+  const base = 'https://musica-incognita.github.io/api/', href = p => '/api/' + p;
   const u = (p, label) => `<a href="${href(p)}"><code>${esc(label || '/api/' + p)}</code></a>`;
   const ends = [
     ['index.json', T('Version, licence, chiffres ; listes des familles, sous-genres, artistes et pays ; anciennes adresses (<code>aliases</code>)', 'Version, license, figures; lists of families, subgenres, artists and countries; former addresses (<code>aliases</code>)')],
@@ -601,12 +591,12 @@ $('#reset').onclick = () => { resetFilters(); render(); };
 $('#rnd').onclick = () => { resetFilters();
   const l = DB.artists, h = '#/a/' + l[Math.floor(Math.random() * l.length)].id;
   go(h); };
-window.addEventListener('hashchange', () => { if (PATHS) { if (location.hash.startsWith('#/')) go(location.hash, true); return; }
-  drawer(false); readFilters(); render(); window.scrollTo(0, 0); focusPage(); });
-if (PATHS) window.addEventListener('popstate', () => { drawer(false); readFilters(); render(); focusPage(); });
-// en ligne : un clic sur un lien interne change de page sans recharger (clic du milieu, Ctrl, Cmd : comportement normal)
+// ancien lien en #/… saisi dans la barre d'adresse : converti en chemin
+window.addEventListener('hashchange', () => { if (location.hash.startsWith('#/')) go(location.hash, true); });
+window.addEventListener('popstate', () => { drawer(false); readFilters(); render(); focusPage(); });
+// un clic sur un lien interne change de page sans recharger (clic du milieu, Ctrl, Cmd : comportement normal)
 document.addEventListener('click', e => {
-  if (!PATHS || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+  if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
   const a = e.target.closest('a[href^="/"]'); if (!a || a.target || a.hasAttribute('download')) return;
   const p = a.getAttribute('href').split('?')[0];
   if (/^\/(assets|docs)\//.test(p) || /\.[a-z0-9]+$/i.test(p)) return;
