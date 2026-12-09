@@ -149,7 +149,8 @@ l'adresse de la fiche disparue à `ROUTE_ALIASES` (`build.py`).
   (Gorillaz), une artiste de drag selon son propre genre (Verka Serduchka, Big Freedia).
 - **Artistes ajoutés depuis les classements** : `data/seeds/12_classements.txt` et `13_classements_metal_hiphop.txt`
   (albums `* solo` / `* groupe`), rangés dans des sous-genres existants si possible.
-- **Traductions** : tout nouveau sous-genre, famille ou classement a sa version anglaise dans `data/i18n/en.json`.
+- **Traductions** : tout nouveau sous-genre, famille ou classement a sa traduction dans chaque `data/i18n/<code>.json`
+  (aujourd'hui `en.json` ; langues : `docs/langues.md`).
 - **Seeds en français** (noms des sous-genres, descriptions) ; l'anglais vient de `en.json`.
 
 ## Fichiers complémentaires

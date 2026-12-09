@@ -1,7 +1,8 @@
 # CLAUDE.md
 
-Site statique de découverte musicale, bilingue anglais / français. Usage : README.md ; données (format des seeds,
-conventions, sources, classement, rapports, procédures) : `docs/donnees.md` ; interface : `docs/design-system/`.
+Site statique de découverte musicale, multilingue (anglais et français aujourd'hui). Usage : README.md ; données (format des seeds,
+conventions, sources, classement, rapports, procédures) : `docs/donnees.md` ; interface : `docs/design-system/` ;
+langues : `docs/langues.md`.
 Mettre ces documents à jour avec le code.
 
 ## Pipeline
@@ -12,12 +13,14 @@ Mettre ces documents à jour avec le code.
 - Interface : modifier seulement `src/index.html` (structure), `src/style.css` (style) et `src/app.js` (code).
   `python3 scripts/build.py` construit tout le site dans `_site/` (hors git, vidé à chaque fois) : copie de
   `src/static/` (polices, logo, icônes, manifeste, image d'aperçu, favicon : arborescence du site), `index.html`
-  (page légère, les marqueurs `/*__CSS__*/`, `/*__DBJS__*/`, `/*__APPJS__*/` deviennent `/assets/…?v=<empreinte>`),
-  `assets/app.css`, `assets/app.js` (copies), `assets/db.js` (`window.MI_DB = {…}`), `404.html` (depuis
+  (page légère : `/*__CSS__*/` devient `/assets/app.css?v=<empreinte>`, `/*__BOOT__*/` la configuration du démarrage
+  (langues, base et code, chacun avec `?v=<empreinte>`), `/*__LANGJS__*/` le script de choix de la langue `src/lang.js`),
+  `assets/app.css`, `assets/app.js` (copies), `assets/db.js` (`window.MI_DB = {…}`), `assets/i18n/<code>.js` (une
+  langue chacun), `404.html` (depuis
   `src/404.html`, chemins absolus) et le catalogue `docs/design-system/catalogue.html` (`scripts/catalogue.py`).
   `src/index.html` est le gabarit de toutes les pages : `pages()` dans `build.py` écrit une page par adresse
   (accueil, `/f/<famille>/`, `/g/<sous-genre>/`, `/a/<artiste>/`, `/classements/`, `/map/`, `/a-propos/`, `/api/` : environ 4 800)
-  avec titre, description et image d'aperçu en anglais (marqueurs `__TITLE__`, `__OGTITLE__`, `__DESC__`, `__URL__`,
+  avec titre, description et image d'aperçu dans la langue par défaut, l'anglais (marqueurs `__TITLE__`, `__OGTITLE__`, `__DESC__`, `__URL__`,
   `__IMAGE__`, `__IMAGEALT__` ; chemins absolus partout), plus `robots.txt`.
   Pas d'indexation par les moteurs de recherche (choix de l'utilisateur) : `robots.txt` exclut leurs robots
   (`SEARCH_BOTS` dans `build.py`) sans bloquer les robots d'aperçu de liens, et chaque page porte
@@ -66,7 +69,7 @@ ne pas oublier :
   pour une personne, tous les membres connus pour un groupe ; `composition()` dans `build.py`). Seuls comptent les
   membres officiels et durables (une choriste ou une invitée ne rend pas un groupe mixte) ; un collectif aux membres
   changeants, hommes et femmes selon les albums, est `fx`. On classe l'artiste, pas le personnage (groupe virtuel, drag).
-- Tout nouveau sous-genre, famille ou classement a sa traduction dans `data/i18n/en.json`.
+- Tout nouveau sous-genre, famille ou classement a sa traduction dans chaque `data/i18n/<code>.json`.
 - Après une reconstruction, relire `data/reports/build-warnings.txt` et vérifier que
   `data/reports/charts-artistes-absents.tsv` reste vide (hors compilations).
 - Ne jamais contourner un site qui bloque l'accès automatisé (RateYourMusic, NPR…).
@@ -116,18 +119,22 @@ ne pas oublier :
   dans un commentaire HTML et le README, pas dans le pied de page), chargée par le `@font-face` de `src/style.css`
   (`url(fonts/…)`, relatif à `assets/app.css`). `countryF(c)` renvoie
   le HTML drapeau + nom.
-- Bilingue : tout texte d'interface passe par `T('français', 'English')` ; les textes fixes du HTML portent
-  `data-en` / `data-en-placeholder` / `data-en-title`. Les données (familles, sous-genres, pays, classements) sont
-  traduites dans `data/i18n/en.json` ; `applyLang()` remplace `name`/`desc` en place, le français est gardé dans `.fr`.
-  Langue : `?lang=`, sinon `localStorage` (`mi-lang`), sinon navigateur, sinon anglais. Pas de rechargement au changement.
-  Tout nouveau texte ou sous-genre doit avoir sa version anglaise. Tester avec `--accept-lang=fr-FR` et `en-US`.
+- Langues (détail et ajout d'une langue : `docs/langues.md`) : tout texte d'interface passe par `T('clé')` ou
+  `T('clé', { variables })`, textes dans `src/i18n/<code>.json` (une langue par fichier, pluriels CLDR, phrases entières,
+  listes par `andList()` / `orList()`) ; les textes fixes du HTML portent `data-i18n` / `data-i18n-placeholder` /
+  `data-i18n-title` / `data-i18n-aria-label`. Les données (familles, sous-genres, pays, classements) sont traduites
+  dans `data/i18n/<code>.json` (le français est la langue des seeds) ; `applyLang()` remplace `name`/`desc` en place,
+  l'original est gardé dans `.src`. Seule la langue choisie est chargée (`assets/i18n/<code>.js`), les autres au changement.
+  Langue (`src/lang.js`) : `?lang=`, sinon `localStorage` (`mi-lang`), sinon navigateur, sinon la langue par défaut (anglais). Pas de rechargement au changement.
+  Tout nouveau texte ou sous-genre doit avoir sa traduction dans chaque langue (`check.py` le vérifie). Tester avec
+  `--accept-lang=fr-FR` et `en-US`.
 - Tests unitaires : `tests/` (lecture des seeds, classement agrégé, albums affichés, base compacte, API, cache de
   `enrich.py`), lancés
   par `check.py` (aussi en CI) ou seuls : `python3 -m unittest discover -s tests`. Un bug corrigé dans `build.py` y
   reçoit un test.
 - Tests d'interface : `tests/navigateur/` (Playwright, `unittest` ; outils communs dans `commun.py` : site servi par
   `scripts/server.py`, page neuve par test, échec sur toute erreur JavaScript). Navigation et historique, anciens liens,
-  filtres, listes à choix multiples, recherche (ARIA), langue, thème, tiroir mobile, colonne des filtres, carte du monde. Pas de `__init__.py` : la
+  filtres, listes à choix multiples, recherche (ARIA), langues (chargement, pluriels), thème, tiroir mobile, colonne des filtres, carte du monde. Pas de `__init__.py` : la
   découverte des tests unitaires ne les parcourt pas. Lancés par `check.py` et par GitHub Actions avant chaque
   publication (un échec bloque la publication), ou seuls : `python3 -m unittest discover -s tests/navigateur` (site
   construit au préalable). Version épinglée dans `tests/navigateur/requirements.txt` ; installation locale :
@@ -135,7 +142,7 @@ ne pas oublier :
   puis `python3 -m playwright install --only-shell chromium`. Un bug d'interaction corrigé dans `app.js` y reçoit un
   test, qui doit échouer sans le correctif.
 - Après chaque changement : `python3 scripts/check.py` (reconstruit le site ; tests unitaires et d'interface ; contrôles statiques des tokens, valeurs en
-  dur, attributs `style`, pied de page ; fichiers appelés par les pages ; DOM et captures comparés pixel à pixel à
+  dur, attributs `style`, pied de page ; traductions de l'interface ; fichiers appelés par les pages ; DOM et captures comparés pixel à pixel à
   `--ref` = HEAD par défaut, au pixel près, couleurs changées citées ; erreurs JavaScript et adresses à risque ;
   `unpack()` comparé à `data/db.json` dans Chromium ; pages servies comme sur GitHub Pages). Tout
   écart de rendu doit correspondre au changement voulu. `--static` sans Chromium ; `--no-build` si le site est déjà construit.
@@ -152,5 +159,5 @@ ne pas oublier :
 
 ## Préférences de l'utilisateur
 
-- Interface bilingue, anglais par défaut ; seeds, code et commits en français. Pas de notes ni d'explication de calcul sur la page du classement agrégé.
+- Interface multilingue (anglais par défaut, français ; d'autres langues prévues), le site doit rester pensé pour X langues ; seeds, code et commits en français. Pas de notes ni d'explication de calcul sur la page du classement agrégé.
 - Commits en français, un par changement, après reconstruction.

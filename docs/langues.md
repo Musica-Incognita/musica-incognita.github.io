@@ -1,0 +1,55 @@
+# Langues
+
+Le site est pensé pour un nombre quelconque de langues ; il en a deux aujourd'hui, l'anglais (langue par défaut) et le
+français (langue des seeds). Ajouter une langue ne demande aucun changement de code : seulement ses fichiers.
+
+## Fichiers
+
+| Fichier | Contenu |
+|---|---|
+| `src/i18n/<code>.json` | Textes de l'interface, par clé (`"map.zoom_in": "Zoom in"`), et `"_lang": {"name", "locale"}` : nom de la langue dans sa propre langue (survol du sélecteur) et locale (nombres, pluriels, listes). |
+| `data/i18n/<code>.json` | Noms des familles, sous-genres (nom et description), pays et classements, par identifiant. Pas de fichier pour le français : c'est la langue des seeds. |
+
+Le code de langue est le nom du fichier (`de`, `es`, `pt-br`…). La langue par défaut (`DEFAULT_LANG`) et celle des
+données (`DATA_LANG`) sont fixées en tête de `scripts/build.py`.
+
+## Textes de l'interface
+
+- Clés « section.nom » en anglais (`artist.where_to_start`, `filters.reset`), triées dans le fichier.
+- Code : `T('clé')`, ou `T('clé', { nom: valeur })` pour un texte à variables `{nom}`. Les nombres passés en variable
+  sont écrits au format de la langue (`1 234`, `1,234`) ; une année doit donc être passée en texte.
+- Pluriel : un objet par catégorie CLDR de la langue (`one`, `few`, `many`, `other`… ; `other` obligatoire),
+  choisie d'après la variable `n` :
+  `"common.n_artists": {"one": "{n} artiste", "other": "{n} artistes"}`.
+- Phrases entières, jamais assemblées par morceaux : l'ordre des mots et les accords changent d'une langue à l'autre
+  (`artist.lead_band`, `artist.lead_woman`, `artist.lead_man` pour la phrase d'introduction d'un artiste). Les listes
+  « a, b et c » / « a, b ou c » passent par `andList()` / `orList()` (`Intl.ListFormat`).
+- Textes fixes des pages (`src/index.html`, `src/404.html`) : `data-i18n="clé"` (contenu), `data-i18n-placeholder`,
+  `data-i18n-title`, `data-i18n-aria-label`. `build.py` y écrit les textes de la langue par défaut (page lisible avant
+  le JavaScript, aperçus de liens) ; `applyLang()` les retraduit.
+- Une clé absente d'une langue est complétée par la langue par défaut dans son fichier construit ; `check.py` signale
+  toutefois toute clé manquante, inutilisée, ou dont les variables diffèrent de la langue par défaut.
+
+## Chargement
+
+- `build.py` écrit pour chaque langue `assets/i18n/<code>.js` (`window.MI_I18N[code]` : textes de l'interface et
+  noms des données, une traduction de donnée manquante reprenant celle de la langue par défaut, puis celle des seeds),
+  appelé avec `?v=<empreinte>`.
+- Le script de démarrage des pages (`src/lang.js`, inséré par `build.py`) choisit la langue : `?lang=`, sinon le
+  dernier choix (`localStorage` `mi-lang`), sinon une langue du navigateur, sinon la langue par défaut. Il ne charge
+  que ce fichier, en parallèle de la base et du code. Une autre langue est chargée au premier clic sur le sélecteur.
+- Le sélecteur (`.lsw`) a un bouton par langue, généré depuis la liste des langues.
+- La page 404 n'a pas de JavaScript du site : `build.py` y inclut ses quelques textes dans chaque langue.
+- Les pages construites (titre, description, image d'aperçu) sont dans la langue par défaut : une adresse sert toutes
+  les langues.
+
+## Ajouter une langue
+
+1. `src/i18n/<code>.json` : copie de `src/i18n/en.json`, `_lang` et textes traduits (pluriels selon les catégories
+   CLDR de la langue).
+2. `data/i18n/<code>.json` : même structure que `data/i18n/en.json` (familles, sous-genres, pays, classements).
+3. `python3 scripts/check.py` : traductions complètes (« Traductions de l'interface », « traductions manquantes »
+   des données), puis vérification visuelle avec `?lang=<code>`.
+4. Au-delà de trois ou quatre langues, le sélecteur en boutons ne tiendra plus dans l'en-tête (surtout sur mobile) :
+   le remplacer alors par un menu.
+5. L'API (`docs/api.md`) ajoute d'elle-même une clé par langue des données à ses textes traduits.

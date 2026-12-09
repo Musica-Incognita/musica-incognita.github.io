@@ -114,7 +114,9 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
   (mobile), « Fermer » (tiroir), « Réinitialiser les filtres » (pleine largeur, dans le pied fixe de la colonne des filtres `.side-foot`, toujours actif), « Afficher les 100 suivants ».
 
 ### Sélecteur de langue `.lsw`
-- Pilule bordée `--line` de hauteur `--control-h`, deux boutons « EN » / « FR » (Inter 600 `--t-sm`, approche 0,04 em).
+- Pilule bordée `--line` de hauteur `--control-h`, un bouton par langue (code en capitales : « EN », « FR » ; nom de la
+  langue au survol ; généré par `app.js` depuis la liste des langues), Inter 600 `--t-sm`, approche 0,04 em.
+  Au-delà de trois ou quatre langues, à remplacer par un menu (largeur de l'en-tête).
 - Bouton actif : fond `--fg`, texte `--bg` (pilule pleine). Inactif : `--mut`, `--fg` au survol.
 
 ### Lien-bouton `.all`
