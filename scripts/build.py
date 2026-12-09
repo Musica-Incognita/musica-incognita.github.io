@@ -844,6 +844,9 @@ def write_site(payload, db):
     return len(urls)
 
 
+# champs d'un artiste et d'un album dans la base compacte, dans cet ordre (unpack() dans src/app.js : mêmes listes)
+ART_KEYS = ("id", "name", "country", "g", "albums", "subs", "sim", "begin", "type")
+ALB_KEYS = ("t", "y", "c", "k", "ch")
 TYPE_CODE = {"Person": "P", "Group": "G", "Choir": "C", "Orchestra": "O", "Character": "H", "Other": "X"}  # unpack() : TYPES
 
 
@@ -864,18 +867,32 @@ def compact(db):
       des sous-genres, artiste d'un album du classement (dont le nom crédité devient inutile) ;
     - un artiste proche « même scène » seulement est un simple numéro, sinon [numéro, raisons] ;
     - type d'artiste MusicBrainz codé sur une lettre (TYPE_CODE) ;
+    - artistes et albums en tableaux de valeurs dans l'ordre de ART_KEYS / ALB_KEYS (null = champ absent, valeurs
+      null finales retirées) plutôt qu'en objets : les noms de champs ne sont pas répétés ;
+    - identifiant d'un artiste omis (null) quand il vaut slug(nom), soit presque toujours ; sous-genres d'un
+      artiste désignés par leur numéro (position dans subgenres) ;
     - sans les traductions des données (i18n), servies à part, langue par langue (assets/i18n/<code>.js).
     unpack() dans src/app.js reconstruit au chargement la structure de data/db.json.
     """
     idx = {a["id"]: i for i, a in enumerate(db["artists"])}
+    sidx = {s["id"]: i for i, s in enumerate(db["subgenres"])}
+    def row(d, keys):
+        assert set(d) <= set(keys), sorted(set(d) - set(keys))  # nouveau champ : à ajouter à ART_KEYS / ALB_KEYS
+        r = [d.get(k) for k in keys]
+        while r and r[-1] is None:
+            r.pop()
+        return r
     artists = []
     for a in db["artists"]:
         d = {k: v for k, v in a.items() if k not in ("mbid", "disc")}
         if d.get("type") in TYPE_CODE:
             d["type"] = TYPE_CODE[d["type"]]
-        d["albums"] = [{k: v for k, v in x.items() if k not in ("mb", "v")} for x in a["albums"]]
+        if d["id"] == slug(d["name"]):
+            del d["id"]
+        d["albums"] = [row({k: v for k, v in x.items() if k not in ("mb", "v")}, ALB_KEYS) for x in a["albums"]]
+        d["subs"] = [sidx[x] for x in a["subs"]]
         d["sim"] = [idx[b] if why == "s" else [idx[b], why] for b, why in a["sim"]]
-        artists.append(d)
+        artists.append(row(d, ART_KEYS))
     subgenres = [dict(s, artists=[idx[x] for x in s["artists"]]) for s in db["subgenres"]]
     albums = []
     for g in db["charts"]["albums"]:

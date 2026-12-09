@@ -230,12 +230,28 @@ class TestCompact(unittest.TestCase):
     def test_compact_drops_and_codes(self):
         db = json.loads((ROOT / "data" / "db.json").read_text(encoding="utf-8"))
         c = build.compact(db)
-        a = c["artists"][0]
-        self.assertNotIn("mbid", a)
-        self.assertTrue(all(isinstance(x, (int, list)) for x in a["sim"]))
-        self.assertTrue(all(len(x["type"]) == 1 for x in c["artists"] if "type" in x))
+        K = {k: i for i, k in enumerate(build.ART_KEYS)}
+        rows = c["artists"]
+        self.assertTrue(all(isinstance(r, list) and len(r) <= len(K) for r in rows))  # tableaux, pas d'objets
+        self.assertTrue(all(isinstance(x, (int, list)) for x in rows[0][K["sim"]]))
+        self.assertTrue(all(len(r[K["type"]]) == 1 for r in rows if len(r) > K["type"] and r[K["type"]]))
+        self.assertTrue(all(isinstance(i, int) for r in rows for i in r[K["subs"]]))
+        self.assertTrue(all(isinstance(x, list) for r in rows for x in r[K["albums"]]))
+        self.assertTrue(all(r and r[-1] is not None for r in rows))  # valeurs null finales retirées
         self.assertTrue(all(isinstance(i, int) for s in c["subgenres"] for i in s["artists"]))
         self.assertFalse({"mb", "verifiedAlbums", "women", "families"} & set(c["stats"]))
+        self.assertNotIn("i18n", c)
+
+    def test_identifiant_deduit_du_nom(self):
+        # identifiant omis quand il vaut slug(nom) ; gardé sinon (unpack() le recalcule à l'identique)
+        db = {"artists": [{"id": "sigur-ros", "name": "Sigur Rós", "country": "IS", "g": "x", "albums": [], "subs": ["post-rock"], "sim": []},
+                          {"id": "autre-id", "name": "Nom", "country": "FR", "g": "", "albums": [{"t": "A", "y": 2000}], "subs": ["post-rock"], "sim": []}],
+              "subgenres": [{"id": "post-rock", "artists": ["sigur-ros", "autre-id"]}], "charts": {"albums": []}, "stats": {}, "i18n": {}}
+        c = build.compact(db)
+        self.assertIsNone(c["artists"][0][0])
+        self.assertEqual(c["artists"][1][0], "autre-id")
+        self.assertEqual(c["artists"][1][4], [["A", 2000]])
+        self.assertEqual(c["artists"][0][5], [0])
 
 
 if __name__ == "__main__":

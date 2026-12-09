@@ -1,6 +1,15 @@
-// la base (assets/db.js, window.MI_DB) est compacte (voir compact() dans scripts/build.py) : on rétablit les identifiants
+// la base (assets/db.js, window.MI_DB) est compacte (voir compact() dans scripts/build.py) : on rétablit la structure
+// de data/db.json (objets, identifiants)
 const TYPES = { P: 'Person', G: 'Group', C: 'Choir', O: 'Orchestra', H: 'Character', X: 'Other' };
+const ART_KEYS = ['id', 'name', 'country', 'g', 'albums', 'subs', 'sim', 'begin', 'type'], ALB_KEYS = ['t', 'y', 'c', 'k', 'ch'];
+// identifiant d'un artiste tiré de son nom : même calcul que slug() dans scripts/build.py
+const slug = s => s.normalize('NFKD').replace(/[^\x00-\x7f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')
+  || 'a-' + [...s].map(c => c.codePointAt(0).toString(16)).join('');
+// tableau de valeurs -> objet (null = champ absent)
+const obj = (r, keys) => { const o = {}; keys.forEach((k, i) => { if (r[i] != null) o[k] = r[i]; }); return o; };
 function unpack(d) {
+  d.artists = d.artists.map(r => { const a = obj(r, ART_KEYS); a.id = a.id || slug(a.name);
+    a.albums = a.albums.map(x => obj(x, ALB_KEYS)); a.subs = a.subs.map(i => d.subgenres[i].id); return a; });
   const ids = d.artists.map(a => a.id);
   d.artists.forEach(a => { if (a.type in TYPES) a.type = TYPES[a.type]; });
   d.artists.forEach(a => { a.sim = a.sim.map(x => typeof x === 'number' ? [ids[x], 's'] : [ids[x[0]], x[1]]); });

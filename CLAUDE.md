@@ -37,9 +37,10 @@ Mettre ces documents à jour avec le code.
   `data/cache/raw/naturalearth/` hors git), projection Equal Earth, Antarctique retiré, micro-États en points. À relancer
   seulement si un pays de la base manque sur la carte ; `app.js` l'appelle avec `?v=<empreinte>` (marqueur `/*__WORLDJS__*/`
   remplacé par `build.py`). Zoom par Ctrl + molette (la molette seule fait défiler la page), pays au clavier (Tab, Entrée).
-- La base intégrée est compacte (`compact()` dans `build.py` : artistes désignés par leur numéro, champs inutilisés
-  par la page retirés) ; `unpack()` en tête de `src/app.js` rétablit la structure de `data/db.json`,
-  qui reste complet. Un nouveau champ utile à la page doit être gardé par `compact()`.
+- La base intégrée est compacte (`compact()` dans `build.py` : artistes et sous-genres désignés par leur numéro,
+  artistes et albums en tableaux dans l'ordre de `ART_KEYS` / `ALB_KEYS`, identifiant d'artiste omis quand il vaut
+  `slug(nom)` (même calcul en JS), champs inutilisés par la page retirés) ; `unpack()` en tête de `src/app.js` rétablit la structure de `data/db.json`,
+  qui reste complet. Un nouveau champ d'artiste ou d'album s'ajoute à `ART_KEYS` / `ALB_KEYS` (dans `build.py` et `app.js`) ; `compact()` refuse un champ inconnu.
 - `scripts/build.py` : lit `data/seeds/*.txt`, les caches MusicBrainz et `data/cache/charts.json`,
   rattache les albums classés aux fiches, calcule le classement agrégé, limite les albums (`MAX_ALBUMS`), écrit
   `data/db.json` (hors git), les rapports `data/reports/` et le site. Rapide (quelques secondes), sans réseau.
