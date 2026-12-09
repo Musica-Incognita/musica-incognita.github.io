@@ -408,7 +408,7 @@ const mapLevel = n => MAP_STEPS.filter(x => n >= x).length;
 const mapCounts = () => { const m = {}; DB.artists.filter(a => pass(a, 'country')).forEach(a => m[a.country] = (m[a.country] || 0) + 1); return m; };
 const nArt = n => `${n.toLocaleString(T('fr-FR', 'en-US'))} ${T(n > 1 ? 'artistes' : 'artiste', n === 1 ? 'artist' : 'artists')}`;
 function mapPage() {
-  const cnt = mapCounts(), top = Object.keys(cnt).sort((x, y) => cnt[y] - cnt[x]).slice(0, 16);
+  const cnt = mapCounts(), top = Object.keys(cnt).sort((x, y) => cnt[y] - cnt[x]).slice(0, 20);
   const list = c => DB.artists.filter(a => a.country === c && pass(a));
   return `<div class="crumb"><a href="#/">${T('Accueil', 'Home')}</a> › ${T('Carte', 'Map')}</div>
   <h2>${T('Carte du monde', 'World map')}</h2><div class="sub-t">${T('Un clic sur un pays l’ajoute au filtre, un second clic l’en retire · molette ou pincement pour zoomer, glisser pour se déplacer · un petit pays se trouve aussi par le champ « Pays » des filtres', 'Click a country to add it to the filter, click it again to remove it · scroll or pinch to zoom, drag to move · small countries can also be found with the “Country” filter')}</div>
@@ -417,7 +417,7 @@ function mapPage() {
     return `<h3>${countryF(c)} <small>· ${nArt(l.length)}</small></h3>${l.length
       ? `<div data-rows="3">${inl(l.map(a => `${aLink(a)} <small>${esc(S[a.subs[0]].name)}</small>`))}</div>`
       : `<p class="empty">${T('Aucun artiste avec les autres filtres.', 'No artist with the other filters.')}</p>`}`; }).join('')
-  : `<h3>${T('Pays les plus représentés', 'Best represented countries')}</h3>${inl(top.map(c => `<a href="#" data-pick="${c}">${countryF(c)}</a> <small>${cnt[c]}</small>`))}`}`;
+  : `<h3>${T(`Les ${top.length} pays les plus représentés`, `The ${top.length} best represented countries`)}</h3>${inl(top.map(c => `<a href="#" data-pick="${c}">${countryF(c)}</a> <small>${cnt[c]}</small>`))}`}`;
 }
 // liste en pastilles limitée à n rangées entières (data-rows="n") : les suivantes sont masquées jusqu'au clic
 function rowsClip(c) {
@@ -441,7 +441,14 @@ function mapPick(c, fromMap) {
   st.country = st.country.includes(c) ? st.country.filter(x => x !== c) : st.country.concat(c);
   resetLimits(); render();
 }
-document.addEventListener('click', e => { const b = e.target.closest('[data-pick]'); if (b) { e.preventDefault(); mapPick(b.dataset.pick, false); } });
+// pays au hasard : tiré parmi les pays qui ont des artistes avec les autres filtres, il remplace les pays choisis
+function mapRandom() {
+  const cnt = mapCounts(), l = Object.keys(cnt).filter(c => !st.country.includes(c));
+  if (!l.length) return;
+  mapClicked = false; st.country = [l[Math.floor(Math.random() * l.length)]]; resetLimits(); render();
+}
+document.addEventListener('click', e => { const b = e.target.closest('[data-pick]'); if (b) { e.preventDefault(); mapPick(b.dataset.pick, false); }
+  if (e.target.closest('[data-rnd-country]')) mapRandom(); });
 function mountMap() {
   const box = $('#mapbox');
   if (!window.MI_WORLD) {
@@ -467,13 +474,16 @@ function buildMap() {
   const num = n => n.toLocaleString(T('fr-FR', 'en-US')), last = MAP_STEPS.length - 1;
   const range = i => i === last ? num(MAP_STEPS[i]) + '+' : MAP_STEPS[i + 1] - 1 === MAP_STEPS[i] ? num(MAP_STEPS[i]) : `${num(MAP_STEPS[i])}–${num(MAP_STEPS[i + 1] - 1)}`;
   el.className = 'mapw';
-  el.innerHTML = `<div class="map-frame"><svg class="map" role="img" aria-label="${T('Carte du monde', 'World map')}"><path class="land" d="${W.land}"/>${Object.entries(W.p).map(([c, d]) => `<path data-c="${c}" d="${d}"/>`).join('')}${Object.entries(W.dots).map(([c, [x, y]]) => `<circle data-c="${c}" cx="${x}" cy="${y}"/>`).join('')}<g class="tip"><rect/><text><tspan class="flag"></tspan><tspan></tspan></text></g></svg>
-   <div class="map-z"><button type="button" class="btn ic" data-z="2" aria-label="${T('Zoomer', 'Zoom in')}" title="${T('Zoomer', 'Zoom in')}">${ic('<path d="M12 6v12M6 12h12"/>')}</button><button type="button" class="btn ic" data-z=".5" aria-label="${T('Dézoomer', 'Zoom out')}" title="${T('Dézoomer', 'Zoom out')}">${ic('<path d="M6 12h12"/>')}</button><button type="button" class="btn ic" data-z="0" aria-label="${T('Voir le monde entier', 'Show the whole world')}" title="${T('Voir le monde entier', 'Show the whole world')}">${ic('<circle cx="12" cy="12" r="7.5"/><path d="M4.5 12h15M12 4.5c3.2 3.6 3.2 11.4 0 15M12 4.5c-3.2 3.6-3.2 11.4 0 15"/>')}</button></div>
-   <div class="map-leg"><b>${T('Artistes', 'Artists')}</b>${MAP_STEPS.map((x, i) => `<span class="l${i + 1}" title="${range(i)}"><i></i><small>${num(x)}${i === last ? '+' : ''}</small></span>`).join('')}</div></div>`;
-  const svg = el.querySelector('svg'), tip = svg.querySelector('.tip'), [tFlag, tName] = tip.querySelectorAll('tspan');
+  const rnd = `<button type="button" class="btn" data-rnd-country title="${T('Un pays au hasard parmi ceux qui ont des artistes (avec les autres filtres)', 'A random country among those with artists (with the other filters)')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><circle cx="8.5" cy="8.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.3" fill="currentColor" stroke="none"/></svg>${T('Pays au hasard', 'Random country')}</button>`;
+  el.innerHTML = `<div class="map-bar">${rnd}<div class="map-z"><button type="button" class="btn ic" data-z="2" aria-label="${T('Zoomer', 'Zoom in')}" title="${T('Zoomer', 'Zoom in')}">${ic('<path d="M12 6v12M6 12h12"/>')}</button><button type="button" class="btn ic" data-z=".5" aria-label="${T('Dézoomer', 'Zoom out')}" title="${T('Dézoomer', 'Zoom out')}">${ic('<path d="M6 12h12"/>')}</button><button type="button" class="btn ic" data-z="0" aria-label="${T('Voir le monde entier', 'Show the whole world')}" title="${T('Voir le monde entier', 'Show the whole world')}">${ic('<circle cx="12" cy="12" r="7.5"/><path d="M4.5 12h15M12 4.5c3.2 3.6 3.2 11.4 0 15M12 4.5c-3.2 3.6-3.2 11.4 0 15"/>')}</button></div></div>
+   <div class="map-frame"><svg class="map" role="img" aria-label="${T('Carte du monde', 'World map')}"><path class="land" d="${W.land}"/>${Object.entries(W.p).map(([c, d]) => `<path data-c="${c}" d="${d}"/>`).join('')}${Object.entries(W.dots).map(([c, [x, y]]) => `<circle data-c="${c}" cx="${x}" cy="${y}"/>`).join('')}<g class="tip"><rect/><text><tspan class="flag"></tspan><tspan></tspan></text></g></svg>
+</div>
+   <div class="map-leg"><b>${T('Artistes', 'Artists')}</b>${MAP_STEPS.map((x, i) => `<span class="l${i + 1}" title="${range(i)}"><i></i><small>${num(x)}${i === last ? '+' : ''}</small></span>`).join('')}</div>`;
+  const svg = el.querySelector('svg.map'), tip = svg.querySelector('.tip'), [tFlag, tName] = tip.querySelectorAll('tspan');
   if (mapV.cx === null) Object.assign(mapV, { cx: W.w / 2, cy: W.h / 2, k: 1 });
   const size = () => { const r = svg.getBoundingClientRect(); return [r.width || 1, r.height || 1]; };
-  const unit = () => { const [w, h] = size(); return Math.max(W.w / w, W.h / h) / mapV.k; };  // unités du fond par pixel
+  // unités du fond par pixel : au zoom 1, le monde entier avec une marge (hors du fondu des bords)
+  const base = () => { const [w, h] = size(); return Math.max(W.w / w, W.h / h) * 1.06; }, unit = () => base() / mapV.k;
   mapApply = () => { const [w, h] = size(), u = unit();
     mapV.cx = Math.min(W.w, Math.max(0, mapV.cx)); mapV.cy = Math.min(W.h, Math.max(0, mapV.cy));
     svg.setAttribute('viewBox', `${mapV.cx - w * u / 2} ${mapV.cy - h * u / 2} ${w * u} ${h * u}`);
@@ -485,8 +495,8 @@ function buildMap() {
   // cadrage sur des pays : territoire principal (boîte calculée par worldmap.py), marge autour
   mapZoomTo = codes => { const b = codes.map(c => W.box[c]).filter(Boolean); if (!b.length) return;
     const x0 = Math.min(...b.map(r => r[0])), y0 = Math.min(...b.map(r => r[1])), x1 = Math.max(...b.map(r => r[0] + r[2])), y1 = Math.max(...b.map(r => r[1] + r[3]));
-    const [w, h] = size(), base = Math.max(W.w / w, W.h / h);
-    mapV.k = Math.min(24, Math.max(1, Math.min(w * base / ((x1 - x0) * 1.8 || 1), h * base / ((y1 - y0) * 1.8 || 1))));
+    const [w, h] = size(), b0 = base();
+    mapV.k = Math.min(24, Math.max(1, Math.min(w * b0 / ((x1 - x0) * 1.8 || 1), h * b0 / ((y1 - y0) * 1.8 || 1))));
     mapV.cx = (x0 + x1) / 2; mapV.cy = (y0 + y1) / 2; mapApply(); };
   el.querySelectorAll('[data-z]').forEach(b => b.onclick = () => { const f = +b.dataset.z, [w, h] = size();
     if (f) zoomAt(w / 2, h / 2, f); else { Object.assign(mapV, { cx: W.w / 2, cy: W.h / 2, k: 1 }); mapApply(); } });

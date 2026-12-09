@@ -71,14 +71,14 @@
   /* carte du monde (#/map) : mer, pays sans artiste, sept niveaux selon le nombre d'artistes (seuils de src/app.js :
      1, 5, 10, 25, 50, 100, 500+), du jaune pâle au turquoise très foncé par un vert-turquoise vif (l'inverse en mode nuit) ;
      pays choisis en rouge orangé, hors de la gamme ; contour du pays survolé */
-  --map-sea:color-mix(in oklch,var(--link) 7%,var(--bg));--map-0:var(--soft);--map-edge:var(--bg);--map-lv:var(--map-0);
+  --map-0:var(--soft);--map-edge:var(--bg);--map-lv:var(--map-0);
   --map-lo:light-dark(oklch(0.96 0.07 105),oklch(0.33 0.05 195));--map-mid:light-dark(oklch(0.72 0.12 165),oklch(0.63 0.11 165));
   --map-hi:light-dark(oklch(0.31 0.065 195),oklch(0.93 0.15 105));
   --map-1:var(--map-lo);--map-2:color-mix(in oklch,var(--map-mid) 33%,var(--map-lo));--map-3:color-mix(in oklch,var(--map-mid) 67%,var(--map-lo));
   --map-4:var(--map-mid);--map-5:color-mix(in oklch,var(--map-hi) 33%,var(--map-mid));--map-6:color-mix(in oklch,var(--map-hi) 67%,var(--map-mid));
   --map-7:var(--map-hi);
   --map-on:light-dark(oklch(0.6 0.21 32),oklch(0.72 0.18 32));--map-hover:var(--fg);
-  --map-h:72vh;--map-ratio:2;--map-swatch-w:var(--s-7);--map-swatch-h:var(--s-3);
+  --map-h:72vh;--map-ratio:9/4;--map-fade:var(--s-6);--map-swatch-w:var(--s-7);--map-swatch-h:var(--s-3);
   /* empilement : en-tête < menus flottants < voile mobile < tiroir des filtres */
   --z-header:5;--z-menu:10;--z-scrim:15;--z-drawer:20}
 /* couleur de famille : --fc pour le texte et les filets (lisible sur bg et --tint), --fs pour les aplats sous texte blanc */
@@ -302,10 +302,14 @@ ol.al li::before{content:counter(al);position:absolute;left:0;top:var(--item-p,v
 ol.al i{font-size:var(--t-lead);font-weight:var(--fw-semibold);font-style:normal}
 /* ---------- carte du monde (#/map) : recherche, carte zoomable (src/app.js, buildMap), boutons de zoom, info au survol ---------- */
 .mapw{margin-top:var(--s-5)}
-/* largeur imposée : sans elle, la hauteur maximale rétrécirait aussi la largeur (proportions gardées) et le cadre
-   se calerait à gauche */
-.map-frame{position:relative;width:100%;aspect-ratio:var(--map-ratio);max-height:var(--map-h);overflow:hidden;border:var(--bw) solid var(--line);border-radius:var(--r-lg);background:var(--map-sea)}
-.map{display:block;width:100%;height:100%;cursor:grab;touch-action:none;user-select:none}
+/* au-dessus de la carte : pays au hasard à gauche, zoom à droite (hors de la carte, qui n'a pas de cadre) */
+.map-bar{display:flex;gap:var(--s-2);align-items:center;justify-content:space-between;margin-bottom:var(--s-2)}
+/* largeur imposée : sans elle, la hauteur maximale rétrécirait aussi la largeur (proportions gardées) et la carte
+   se calerait à gauche. Ni fond ni contour : la mer est la page ; les bords s'estompent (masque) quand on zoome */
+.map-frame{position:relative;width:100%;aspect-ratio:var(--map-ratio);max-height:var(--map-h);overflow:hidden}
+.map{display:block;width:100%;height:100%;cursor:grab;touch-action:none;user-select:none;
+  mask-image:linear-gradient(to right,transparent,var(--shade) var(--map-fade),var(--shade) calc(100% - var(--map-fade)),transparent),
+    linear-gradient(to bottom,transparent,var(--shade) var(--map-fade),var(--shade) calc(100% - var(--map-fade)),transparent);mask-composite:intersect}
 .map.drag{cursor:grabbing}
 :where(.map,.map-leg) .l1{--map-lv:var(--map-1)}:where(.map,.map-leg) .l2{--map-lv:var(--map-2)}:where(.map,.map-leg) .l3{--map-lv:var(--map-3)}
 :where(.map,.map-leg) .l4{--map-lv:var(--map-4)}:where(.map,.map-leg) .l5{--map-lv:var(--map-5)}:where(.map,.map-leg) .l6{--map-lv:var(--map-6)}
@@ -327,16 +331,16 @@ ol.al i{font-size:var(--t-lead);font-weight:var(--fw-semibold);font-style:normal
 .map .tip .flag{font-family:var(--flag)}
 /* liste en pastilles limitée à n rangées entières (data-rows, src/app.js : rowsClip) */
 [data-rows]:not(.open) li.x{display:none}
-.map-z{position:absolute;top:var(--s-3);right:var(--s-3);display:flex;flex-direction:column;gap:var(--s-1)}
+.map-z{display:flex;gap:var(--s-1)}
 /* légende : une case par niveau, seuil inférieur écrit dessous (1, 5, 10, 25, 50, 100, 500+) */
-.map-leg{position:absolute;left:var(--s-3);bottom:var(--s-3);display:flex;gap:var(--s-0);align-items:flex-start;padding:var(--s-2) var(--s-3);border:var(--bw) solid var(--line);border-radius:var(--r-md);background:var(--bg);color:var(--mut);font-size:var(--t-2xs);line-height:var(--lh-snug)}
+.map-leg{display:flex;gap:var(--s-0);align-items:flex-start;margin-top:var(--s-2);color:var(--mut);font-size:var(--t-2xs);line-height:var(--lh-snug)}
 .map-leg b{margin-right:var(--s-2);color:var(--fg);font-size:var(--t-xs);font-weight:var(--fw-semibold)}
 .map-leg span{display:flex;flex-direction:column;gap:var(--s-0);align-items:flex-start;width:var(--map-swatch-w);font-variant-numeric:tabular-nums}
 .map-leg i{width:100%;height:var(--map-swatch-h);border-radius:var(--s-0);background:var(--map-lv)}
 .map-leg small{font-size:inherit;white-space:nowrap}
 /* ---------- mobile : en-tête sur deux lignes, filtres en tiroir, tableaux en fiches ---------- */
 @media (max-width:800px){
-  :root{--ctl-h-xs:32px;--ctl-h-sm:36px;--ctl-h-md:44px;--check:var(--check-lg);--map-ratio:4/5}
+  :root{--ctl-h-xs:32px;--ctl-h-sm:36px;--ctl-h-md:44px;--check:var(--check-lg);--map-ratio:3/2}
   /* deux lignes : marque + actions, puis filtres + recherche pleine largeur */
   header{display:grid;grid-template-columns:var(--control-h) minmax(0,1fr) auto auto auto auto;gap:var(--s-2) var(--s-1);height:auto;padding:var(--s-3)}
   header h1{grid-area:1/1/2/3;overflow:hidden;font-size:var(--t-title-mob);text-overflow:ellipsis}
