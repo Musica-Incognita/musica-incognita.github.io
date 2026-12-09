@@ -61,7 +61,6 @@ ALBUM?	Bou	Positive (2019)
 ALBUM?	Brain Damage	Spoken Dub Manifesto (2010)
 ALBUM?	Braty Hadiukiny	My – khloptsi z Bandershtadtu (1991)
 ALBUM?	Buddy Holly	The "Chirping" Crickets (1957)
-ALBUM?	Bulletproof	Death of the Underground (2019)
 ALBUM?	Burning	Bebiendo gasolina (1978)
 ALBUM?	Bằng Kiều	Mưa nửa đêm (2000)
 ALBUM?	C.V. Jørgensen	Tidens tegn (1980)
@@ -603,7 +602,6 @@ ALBUM?	Ziad Rahbani	Bema Enno (1995)
 ALBUM?	Zunou Keisatsu	Zunou Keisatsu 1 (1972)
 ALBUM?	Zülfü Livaneli	Eşkıya dünyaya hükümdar olmaz (1975)
 GENRE	Big Freedia	MB: Female, seed: non-f
-GENRE	Bulletproof	MB: Male, seed: f
 GENRE	Verka Serduchka	MB: Female, seed: non-f
 INTROUVABLE	A Winged Victory for the Sullen
 INTROUVABLE	A. E. Bizottság
@@ -643,6 +641,7 @@ INTROUVABLE	Boombox
 INTROUVABLE	Bounxeung Synanonh
 INTROUVABLE	Brown Sugar
 INTROUVABLE	Buck Owens and His Buckaroos
+INTROUVABLE	Bulletproof
 INTROUVABLE	CCCP Fedeli alla linea
 INTROUVABLE	Caravan (TH)
 INTROUVABLE	Chalermchai Bunsong
@@ -906,7 +905,6 @@ MATCH-DOUTEUX	Boris Moiseev	Борис Моисеев [RU]
 MATCH-DOUTEUX	Bou	Bou [GB] DJ and producer from Manchester, UK
 MATCH-DOUTEUX	Brain Damage	Brain Damage [FR] French acid punk band
 MATCH-DOUTEUX	Braty Hadiukiny	Брати Гадюкіни [UA] 
-MATCH-DOUTEUX	Bulletproof	Bulletproof [GB] British hard-house producer Paul Chambers
 MATCH-DOUTEUX	Burning	Burning [ES] Spanish rock band
 MATCH-DOUTEUX	Bằng Kiều	Bằng Kiều [VN] 
 MATCH-DOUTEUX	CBC Band	CBC [VN] Vietnamese rock band
