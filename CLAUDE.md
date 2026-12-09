@@ -97,12 +97,12 @@ ne pas oublier :
   chiffres dessinés dans `data/og-figures.json` ; `check.py` échoue en local s'ils ne sont plus ceux de la base
   (simple avertissement en CI). Titre d'onglet par page dans `render()`.
 - Page « À propos » (`#/a-propos`, `aboutPage()`) : sources, adresses des classements (`CHART_URL` dans `build.py`,
-  une entrée par classement de `CHART_LISTS`), licences, date des données. Licences du dépôt : `LICENSE` (MIT, code)
+  une entrée par classement de `CHART_LISTS`), licences. Licences du dépôt : `LICENSE` (MIT, code)
   et `LICENSE-DATA.md` (CC BY 4.0, contenu éditorial).
 - Polices Archivo et Inter auto-hébergées (`src/static/assets/fonts/*.woff2`, `@font-face` en tête de `src/style.css`,
   licence OFL) : pas de Google Fonts ni d'autre requête vers un tiers. Une graisse ou un alphabet en plus se
   télécharge depuis l'API Google Fonts (CSS2, agent utilisateur générique) et s'ajoute aux `@font-face`.
-- Numéro de version x.y.z au survol du nom du site (`#brand`, attribut `title`), calculé par `site_version()`
+- Numéro de version x.y.z en tout petit sous le nom du site (`#ver`), calculé par `site_version()`
   dans `build.py` (`stats.version`) : x.y = dernier tag git `vX.Y.0` (v1.0.0 = passage sur GitHub Pages), z = commits
   depuis ce tag. Nouvelle fonctionnalité notable : tag annoté `vX.(Y+1).0` sur son commit, poussé (`git push origin <tag>`).
 - Icônes de composition en SVG (`ICO`), pas en caractères Unicode (alignement).

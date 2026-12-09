@@ -34,7 +34,7 @@
 </head>
 <body>
 <header>
-  <h1><a href="#/" id="brand">Musica Incognita</a></h1>
+  <h1><a href="#/" id="brand"><span class="brand-t">Musica Incognita<small class="ver" id="ver"></small></span></a></h1>
   <div class="searchwrap"><svg class="mag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input id="q" role="combobox" aria-expanded="false" aria-controls="sugg" aria-autocomplete="list" aria-label="Recherche / Search" placeholder="Chercher un artiste, un album, un sous-genre…" data-en-placeholder="Search for an artist, album or subgenre…" autocomplete="off"><kbd>/</kbd><div id="sugg" role="listbox"></div></div>
   <a class="btn" id="rank" href="#/classements" title="Classement agrégé des albums" data-en-title="Aggregate album ranking"><span class="star">★</span><span data-en="Album ranking">Classement des albums</span></a>
   <a class="btn" id="mapbtn" href="#/map" title="Carte du monde : choisir des pays" data-en-title="World map: choose countries"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M3.5 12h17M12 3.5c2.6 2.4 3.9 5.2 3.9 8.5s-1.3 6.1-3.9 8.5M12 3.5C9.4 5.9 8.1 8.7 8.1 12s1.3 6.1 3.9 8.5"/></svg><span data-en="Map">Carte</span></a>
@@ -46,8 +46,8 @@
 <div id="ov"></div>
 <div class="layout">
 <aside id="side">
-  <!-- ordinateur : replier (flèche vers l'extérieur) ou déplier (menu) la colonne ; repliée, il ne reste que ce bouton -->
-  <button class="btn ic" id="burger" aria-controls="side" aria-expanded="true" title="Masquer les filtres" data-en-title="Hide filters"><svg class="i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16"/></svg><svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5v14M20 12H9M13.5 7.5 9 12l4.5 4.5"/></svg></button>
+  <!-- ordinateur : replier (flèche vers l'extérieur) ou déplier (menu) la colonne ; repliée, il ne reste que ce bouton ; titre « Filtres » quand elle est ouverte -->
+  <div class="side-head"><b data-en="Filters">Filtres</b><button class="btn ic" id="burger" aria-controls="side" aria-expanded="true" title="Masquer les filtres" data-en-title="Hide filters"><svg class="i-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M4 6.5h16M4 12h16M4 17.5h16"/></svg><svg class="i-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5v14M20 12H9M13.5 7.5 9 12l4.5 4.5"/></svg></button></div>
   <div class="drawer-top"><b data-en="Filters">Filtres</b><button class="btn" id="close" data-en="Close">Fermer</button></div>
   <div class="side-main">
   <label for="fCountry" data-en="Country">Pays</label><div class="ms" id="msCountry"><input id="fCountry" role="combobox" aria-expanded="false" aria-autocomplete="list" placeholder="Rechercher un pays…" data-en-placeholder="Search for a country…" autocomplete="off"><div class="dd"></div><div class="sel"></div></div>

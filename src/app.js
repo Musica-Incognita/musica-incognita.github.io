@@ -35,8 +35,8 @@ function applyLang() {
   document.querySelectorAll('[data-en],[data-en-placeholder],[data-en-title]').forEach(e => {
     [['textContent', 'en'], ['placeholder', 'enPlaceholder'], ['title', 'enTitle']].forEach(([p, k]) => { if (!(k in e.dataset)) return;
       const fk = 'fr' + k.slice(2); if (!(fk in e.dataset)) e.dataset[fk] = e[p]; e[p] = LANG === 'en' ? e.dataset[k] : e.dataset[fk]; }); });
-  // numéro de version (site_version() dans build.py) au survol du nom du site
-  if (DB.stats.version) $('#brand').title = `Musica Incognita · ${T('Version', 'Version')} ${DB.stats.version}`;
+  // numéro de version (site_version() dans build.py), en petit sous le nom du site
+  if (DB.stats.version) $('#ver').textContent = `${T('Version', 'Version')} ${DB.stats.version}`;
   document.querySelectorAll('.lsw button').forEach(b => { b.classList.toggle('on', b.dataset.l === LANG); b.setAttribute('aria-pressed', b.dataset.l === LANG); });
 }
 applyLang();
@@ -311,11 +311,11 @@ function chartsPage() {
   ${list.length ? `<table class="wt rk"><tr><th>${T('Rang', 'Rank')}</th><th>Album</th><th>${T('Artiste', 'Artist')}</th><th>${T('Positions dans les classements', 'Positions in the rankings')}</th></tr>${rows}</table>` : `<p class="empty">${T('Aucun album ne correspond aux filtres.', 'No album matches the filters.')}</p>`}
   ${list.length > chartLimit ? `<div class="more"><button class="btn" id="chartMore">${T(`Afficher les ${Math.min(100, list.length - chartLimit)} suivants`, `Show the next ${Math.min(100, list.length - chartLimit)}`)}</button> <span class="meta">${chartLimit} ${T('sur', 'of')} ${list.length}</span></div>` : ''}`;
 }
-// ---------- à propos : sources, licences, date des données ----------
+// ---------- à propos : sources, licences ----------
 const REPO = 'https://github.com/Musica-Incognita/musica-incognita.github.io';
 const ext = (u, t) => `<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
 function aboutPage() {
-  const s = DB.stats, d = s.updated && new Date(s.updated + 'T12:00:00');
+  const s = DB.stats;
   const src = [
     [ext('https://musicbrainz.org/', 'MusicBrainz'), T('Pays, dates, identifiants et discographies des artistes et des albums', 'Countries, dates, identifiers and discographies of artists and albums'), 'CC0'],
     [ext('https://en.wikipedia.org/wiki/List_of_best-selling_albums', 'Wikipedia'), T('Liste des albums les plus vendus ; catégories pour repérer les artistes non binaires', 'List of best-selling albums; categories to identify non-binary artists'), 'CC BY-SA 4.0'],
@@ -327,7 +327,7 @@ function aboutPage() {
     [ext('https://github.com/twitter/twemoji', T('Drapeaux (Twemoji)', 'Flags (Twemoji)')), 'CC BY 4.0'],
     [T('Polices Archivo et Inter', 'Archivo and Inter fonts'), 'SIL OFL 1.1']];
   return `<div class="crumb"><a href="#/">${T('Accueil', 'Home')}</a> › ${T('À propos', 'About')}</div>
-  <h2>${T('À propos', 'About')}</h2><div class="sub-t">${T('Sources, licences et mise à jour', 'Sources, licenses and updates')}</div>
+  <h2>${T('À propos', 'About')}</h2><div class="sub-t">${T('Sources et licences', 'Sources and licenses')}</div>
   <p class="lead">${T(`Musica Incognita est un projet personnel pour découvrir des styles musicaux : une sélection de
   ${s.subgenres} sous‑genres et ${s.artists.toLocaleString('fr-FR')} artistes, avec pour chacun les albums par lesquels commencer.
   Ce n’est pas un catalogue exhaustif.`, `Musica Incognita is a personal project for discovering music styles: a selection of
@@ -341,12 +341,7 @@ function aboutPage() {
   ${DB.charts.lists.map(l => `<tr><td class="t">${ext(l.u, esc(l.name))}</td><td>${l.n}</td></tr>`).join('')}</table>
   <h3>${T('Licences', 'Licenses')}</h3>
   <table class="wt"><tr><th>${T('Contenu', 'Content')}</th><th>${T('Licence', 'License')}</th></tr>
-  ${lic.map(([a, b]) => `<tr><td class="t">${a}</td><td>${b}</td></tr>`).join('')}</table>
-  <h3>${T('Mise à jour', 'Updates')}</h3>
-  <p>${d ? T(`Données mises à jour le ${d.toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}.`,
-    `Data updated on ${d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' })}.`) : ''}
-  ${T('Code source et historique', 'Source code and history')} : ${ext(REPO, 'GitHub')}.
-  ${T('Données en JSON', 'Data as JSON')} : <a href="#/api">API</a>.</p>`;
+  ${lic.map(([a, b]) => `<tr><td class="t">${a}</td><td>${b}</td></tr>`).join('')}</table>`;
 }
 // documentation de l'API statique (scripts/api.py, docs/api.md) ; les fichiers sont servis à côté de cette page
 function apiPage() {
@@ -717,10 +712,11 @@ function render() {
     : h !== '#/' ? T('Page introuvable', 'Page not found')
     : anyFilter() ? T('Recherche filtrée', 'Filtered search') : null;
   document.title = (ttl ? ttl + ' — ' : '') + 'Musica Incognita';
-  // pied de page : signature, puis liens gris vers les pages annexes séparés par des barres
-  const footL = [['#/a-propos', T('À propos', 'About')], ['#/classements', T('Classement des albums', 'Album ranking')], ['#/map', T('Carte', 'Map')], ['#/api', 'API']];
+  // pied de page : signature, puis liens gris vers les pages annexes et le dépôt, séparés par des barres
+  const footL = [['#/a-propos', T('À propos', 'About')], ['#/classements', T('Classement des albums', 'Album ranking')], ['#/map', T('Carte', 'Map')], ['#/api', 'API']]
+    .map(([u, t]) => `<a href="${u}">${t}</a>`).concat(ext(REPO, 'GitHub'));
   $('#main').innerHTML = '<div class="w">' + banner + html + `<footer class="foot"><div>Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div>
-  <nav class="foot-nav" aria-label="${T('Pied de page', 'Footer')}">${footL.map(([u, t]) => `<a href="${u}">${t}</a>`).join('<span aria-hidden="true">|</span>')}</nav></footer></div>`;
+  <nav class="foot-nav" aria-label="${T('Pied de page', 'Footer')}">${footL.join('<span aria-hidden="true">|</span>')}</nav></footer></div>`;
   // en-tête de page (fil d'Ariane, titre, sous-titre) dans un bandeau teinté ; tableaux dans un cadre défilant
   const w = $('#main .w'), h2 = w.querySelector(':scope>h2');
   if (h2) { const ph = document.createElement('div'); ph.className = 'ph'; const cr = w.querySelector(':scope>.crumb'), su = h2.nextElementSibling;

@@ -24,11 +24,11 @@
 
 ## En-tête
 - Une ligne de `--header-h` (72 px), collante, fond `--bg`, filet bas `--line`, marges `0 --s-6`, écart `--s-3`.
-- Ordre : logo + titre (largeur de la colonne des filtres, version au survol) · recherche (s'étire, `--search-w` au plus) · « Classement des albums » (poussé à droite)
+- Ordre : logo + titre (largeur de la colonne des filtres, version en tout petit dessous) · recherche (s'étire, `--search-w` au plus) · « Classement des albums » (poussé à droite)
   · « Carte » · « Artiste au hasard » · sélecteur EN / FR · thème.
 - Écran moyen, pour rester sur une ligne : « Carte » et « Artiste au hasard » en icône seule de 801 à 1 250 px, et aussi
   « Classement des albums » de 801 à 1 000 px (libellé en infobulle).
-- Colonne des filtres repliable par un bouton en haut à droite de la colonne (flèche vers l'extérieur) ; repliée, elle
+- Colonne des filtres : titre « Filtres » et, à droite, bouton pour la replier (flèche vers l'extérieur) ; repliée, elle
   devient un rail de `--rail-w` qui ne garde que le bouton menu (☰). Ouverture et fermeture animées en JS (largeur,
   `--dur-side`, `--ease-side` ; aucune animation si l'utilisateur réduit les animations), état mémorisé (`mi-side`).
 - Les éléments propres au mobile (bouton « Filtres », en-tête du tiroir, voile) sont masqués ; le bloc mobile les affiche.

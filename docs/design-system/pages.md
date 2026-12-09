@@ -61,13 +61,12 @@ Aucune note ni explication du calcul sur cette page, par choix éditorial.
 Capture : [web-classement.png](captures/web-classement.png), [mobile-classement.png](captures/mobile-classement.png).
 
 ## À propos `#/a-propos`
-1. Bandeau `.ph` : fil d'Ariane, « À propos », « Sources, licences et mise à jour ».
+1. Bandeau `.ph` : fil d'Ariane, « À propos », « Sources et licences ».
 2. Paragraphe `p.lead` présentant le projet (chiffres tirés de la base).
 3. Tableaux `table.wt` : sources (MusicBrainz, Wikipédia, gueuleuses.com, liens d'écoute), classements d'albums (lien
    vers chaque liste, adresse dans `CHART_URL` de `scripts/build.py`), licences.
-4. Mise à jour : date des données (`stats.updated`, calculée par `data_date()` dans `build.py`) et lien vers le dépôt.
 
-Liens vers cette page : pied de page de toutes les pages (`.foot-nav`) et note du bandeau d'accueil. Numéro de version au survol du nom du site dans l'en-tête (« Musica Incognita · Version x.y.z » : `stats.version`, calculé par `site_version()` dans `build.py` à partir des tags git). Pas
+Liens vers cette page : pied de page de toutes les pages (`.foot-nav`) et note du bandeau d'accueil. Numéro de version en tout petit sous le nom du site dans l'en-tête (`#ver`, « Version x.y.z » : `stats.version`, calculé par `site_version()` dans `build.py` à partir des tags git). Pas
 d'explication du calcul du classement ici non plus.
 
 ## API `#/api` (`/api/`)
@@ -78,7 +77,7 @@ d'explication du calcul du classement ici non plus.
    licence, lien vers `docs/api.md`).
 
 La page est servie sur `/api/`, à côté des fichiers JSON (`_site/api/index.html`, écrite par `pages()`). Lien depuis
-« À propos » (paragraphe Mise à jour).
+le pied de page (`.foot-nav`).
 
 ## Page introuvable
 - Ancien lien `#/a/…` vers un identifiant absent de la base : message `.empty` « Page introuvable. » et lien de retour à l'accueil.

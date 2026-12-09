@@ -140,6 +140,9 @@ header h1{flex:none;width:calc(var(--side-w) - var(--s-6) - var(--s-3));margin:0
 header h1 a{color:var(--fg)}
 header h1 a:hover{text-decoration:none}
 header h1 a{display:inline-flex;align-items:center;gap:var(--s-2)}
+header .brand-t{display:flex;flex-direction:column}
+/* version en tout petit sous le nom du site */
+header .ver{font:var(--fw-regular) var(--t-2xs)/var(--lh-snug) var(--txt);letter-spacing:normal;color:var(--mut)}
 header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--logo-size);background:var(--logo) center/contain no-repeat}
 .searchwrap,.search{position:relative;flex:1;max-width:var(--search-w)}
 .searchwrap{margin-left:var(--s-3)}
@@ -167,6 +170,8 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 .btn:disabled:hover{border-color:var(--line)}
 #rank{margin-left:auto}
 #reset{width:100%}
+/* grisé sans filtre : contour et texte atténués, mais visible sur le fond de la colonne */
+#reset:disabled{opacity:1;color:var(--mut);background:transparent;border-color:var(--line-strong);border-style:dashed}
 /* page 404 (src/404.html) : contenu sur toute la hauteur sous l'en-tête */
 .p404 main{min-height:calc(var(--viewport-h) - var(--header-h))}
 .lsw{display:inline-flex;align-items:stretch;gap:var(--s-0);flex:none;height:var(--c-h,var(--control-h));padding:var(--s-0);border:var(--bw) solid var(--line);border-radius:var(--r-pill);background:var(--bg)}
@@ -382,6 +387,7 @@ ol.al i{font-size:var(--t-lead);font-weight:var(--fw-semibold);font-style:normal
   #ov{position:fixed;inset:0;z-index:var(--z-scrim);background:var(--scrim)}
   body.nav #ov{display:block}
   body.nav{overflow:hidden}
+  .side-head{display:none}
   .drawer-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--s-3)}
   aside label.chk{padding:var(--s-2) 0;font-size:var(--t-body)}
   .ms .dd label{padding:var(--s-3);font-size:var(--t-body)}
@@ -412,11 +418,13 @@ ol.al i{font-size:var(--t-lead);font-weight:var(--fw-semibold);font-style:normal
 /* ordinateur : bouton de la colonne des filtres en haut à droite (flèche vers l'extérieur : replier) ; repliée, la
    colonne devient un rail qui ne garde que ce bouton (menu : déplier). Largeur animée par src/app.js */
 @media (min-width:801px){
-  #burger{align-self:flex-end;flex:none;margin:calc(-1 * var(--s-2)) calc(-1 * var(--s-3)) var(--s-1) 0}
+  .side-head{display:flex;flex:none;align-items:center;justify-content:space-between;margin:calc(-1 * var(--s-2)) calc(-1 * var(--s-3)) var(--s-3) 0}
+  .side-head b{font:var(--fw-bold) var(--t-md)/var(--lh-none) var(--disp);color:var(--fg)}
   #burger .i-open,body.side-off #burger .i-close{display:none}
   body.side-off #burger .i-open{display:block}
   body.side-off aside{width:var(--rail-w);padding:var(--s-3);overflow:hidden}
-  body.side-off #burger{align-self:center;margin:0}
+  body.side-off .side-head{justify-content:center;margin:0}
+  body.side-off .side-head b{display:none}
   body.side-off :is(.side-main,.side-foot){display:none}
   aside.anim{overflow:hidden}
   #burger svg{transition:opacity var(--dur-side) var(--ease-side)}
