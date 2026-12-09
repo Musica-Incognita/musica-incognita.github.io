@@ -90,7 +90,7 @@ def main():
 <div><h1>Musica Incognita</h1><p>Listen to what you don’t know yet.</p><p class="fr" lang="fr">Écoute ce que tu ne connais pas encore.</p>
 <div class="figs">{''.join(f'<div><b>{n:,}</b>{label}</div>' for n, label in figs)}</div></div></div>"""), out / "og.png")
     print("src/static/assets/og.png")
-    colors, en = fam_colors(), db["en"]
+    colors, en = fam_colors(), db["i18n"]["en"]  # images en anglais (langue par défaut du site)
     S = {s["id"]: s for s in db["subgenres"]}
     (out / "og").mkdir(exist_ok=True)
     for f in db["families"]:

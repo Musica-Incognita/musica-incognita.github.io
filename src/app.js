@@ -15,31 +15,50 @@ const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':
 // tombe jamais sur une propriété héritée d'Object
 const byId = l => Object.assign(Object.create(null), Object.fromEntries(l.map(x => [x.id, x])));
 const A = byId(DB.artists), S = byId(DB.subgenres), F = byId(DB.families);
-// ---------- langue : anglais par défaut, français si le navigateur le préfère ; choix mémorisé ----------
-const LANGS = ['en', 'fr'];
+// ---------- langues ----------
+// Une langue = src/i18n/<code>.json (textes de l'interface, par clé) + data/i18n/<code>.json (noms des familles,
+// sous-genres, pays et classements ; le français des données vient des seeds). build.py les réunit dans
+// assets/i18n/<code>.js (window.MI_I18N[code], clés manquantes complétées par la langue par défaut). Le script de
+// démarrage de la page (src/lang.js) choisit la langue et ne charge que la sienne ; les autres le sont au changement.
+const BOOT = window.MI_BOOT, LANGS = Object.keys(BOOT.langs);
 const store = { get: k => { try { return localStorage.getItem(k); } catch (e) { return null; } },
   set: (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* stockage indisponible (cadre isolé) */ } } };
-let LANG = (() => { const u = new URLSearchParams(location.search).get('lang'); if (LANGS.includes(u)) return u;
-  const s = store.get('mi-lang'); if (LANGS.includes(s)) return s;
-  const nav = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || ''];
-  return nav.map(l => String(l).slice(0, 2).toLowerCase()).find(l => LANGS.includes(l)) || 'en'; })();
-const T = (fr, en) => LANG === 'en' ? en : fr;
-DB.subgenres.forEach(s => s.fr = [s.name, s.desc]); DB.families.forEach(f => f.fr = f.name); DB.charts.lists.forEach(l => l.fr = [l.name, l.short]);
+let LANG = BOOT.lang, PACK, LOCALE, PLURAL;
+// T('clé', { n, … }) : texte de la langue courante ; {nom} remplacé par la variable (nombres au format de la langue) ;
+// texte au pluriel = objet par catégorie CLDR (one, few, many, other…), choisie d'après n
+const num = n => n.toLocaleString(LOCALE);
+function T(k, v) {
+  let t = PACK.ui[k];
+  if (t == null) return k;  // clé inconnue : visible telle quelle (check.py vérifie qu'aucune ne manque)
+  if (typeof t === 'object') t = t[PLURAL.select(v.n)] ?? t.other;
+  return v ? t.replace(/\{(\w+)\}/g, (m, x) => x in v ? (typeof v[x] === 'number' ? num(v[x]) : v[x]) : m) : t;
+}
+// listes « a, b et c » / « a, b ou c » selon la langue
+const andList = l => new Intl.ListFormat(LOCALE, { type: 'conjunction' }).format(l);
+const orList = l => new Intl.ListFormat(LOCALE, { type: 'disjunction' }).format(l);
+// la langue d'origine des données est conservée (.src) pour revenir à elle
+DB.subgenres.forEach(s => s.src = [s.name, s.desc]); DB.families.forEach(f => f.src = f.name); DB.charts.lists.forEach(l => l.src = [l.name, l.short]);
 function applyLang() {
-  const E = (LANG === 'en' && DB.en) || {};
-  DB.subgenres.forEach(s => { [s.name, s.desc] = (E.subgenres && E.subgenres[s.id]) || s.fr; });
-  DB.families.forEach(f => { f.name = (E.families && E.families[f.id]) || f.fr; });
-  DB.charts.lists.forEach(l => { [l.name, l.short] = (E.charts && E.charts[l.id]) || l.fr; });
+  PACK = window.MI_I18N[LANG]; LOCALE = PACK.locale; PLURAL = new Intl.PluralRules(LOCALE);
+  const E = PACK.data;
+  DB.subgenres.forEach(s => { [s.name, s.desc] = E.subgenres[s.id] || s.src; });
+  DB.families.forEach(f => { f.name = E.families[f.id] || f.src; });
+  DB.charts.lists.forEach(l => { [l.name, l.short] = E.charts[l.id] || l.src; });
   document.documentElement.lang = LANG;
-  // textes fixes de la page : data-en (texte), data-en-placeholder, data-en-title ; le français est gardé dans data-fr…
-  document.querySelectorAll('[data-en],[data-en-placeholder],[data-en-title]').forEach(e => {
-    [['textContent', 'en'], ['placeholder', 'enPlaceholder'], ['title', 'enTitle']].forEach(([p, k]) => { if (!(k in e.dataset)) return;
-      const fk = 'fr' + k.slice(2); if (!(fk in e.dataset)) e.dataset[fk] = e[p]; e[p] = LANG === 'en' ? e.dataset[k] : e.dataset[fk]; }); });
+  // textes fixes de la page : data-i18n (texte), data-i18n-placeholder, data-i18n-title, data-i18n-aria-label
+  document.querySelectorAll('[data-i18n]').forEach(e => { e.textContent = T(e.dataset.i18n); });
+  [['placeholder', 'i18nPlaceholder'], ['title', 'i18nTitle'], ['aria-label', 'i18nAriaLabel']].forEach(([a, d]) =>
+    document.querySelectorAll(`[data-i18n-${a}]`).forEach(e => e.setAttribute(a, T(e.dataset[d]))));
   // numéro de version (site_version() dans build.py) au survol du nom du site
-  if (DB.stats.version) $('#brand').title = `Musica Incognita · ${T('Version', 'Version')} ${DB.stats.version}`;
+  if (DB.stats.version) $('#brand').title = `Musica Incognita · ${T('header.version', { v: DB.stats.version })}`;
   document.querySelectorAll('.lsw button').forEach(b => { b.classList.toggle('on', b.dataset.l === LANG); b.setAttribute('aria-pressed', b.dataset.l === LANG); });
 }
+// sélecteur de langue : un bouton par langue (code), nom de la langue dans sa propre langue au survol
+$('.lsw').innerHTML = LANGS.map(l => `<button type="button" data-l="${l}" lang="${l}" title="${esc(BOOT.langs[l].name)}">${l.toUpperCase()}</button>`).join('');
 applyLang();
+// autre langue : son fichier est chargé la première fois (une seule requête par langue)
+const loadLang = l => window.MI_I18N[l] ? Promise.resolve() : new Promise((ok, ko) => {
+  const e = document.createElement('script'); e.src = BOOT.langs[l].src; e.onload = ok; e.onerror = ko; document.head.append(e); });
 // une couleur par famille (intercalaires du bac à disques), reprise sur ses pages, pensée colonne par colonne :
 // 1re colonne, du rouge au violet : rock rouge, punk orange, metal noir, country & folk bordeaux, soul/funk violet,
 //   jazz indigo, blues bleu ;
@@ -96,7 +115,7 @@ const famVars = c => { const { h, tone, light } = typeof c === 'number' ? { h: c
 const setFam = (el, id) => { if (id) el.dataset.fam = id; else delete el.dataset.fam; };
 const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const flag = c => c && c.length === 2 && /^[A-Z]{2}$/.test(c) && c !== 'XW' ? String.fromCodePoint(...[...c].map(x => 127397 + x.charCodeAt(0))) : '';
-const country = c => (LANG === 'en' && DB.en && DB.en.countries[c]) || DB.countries[c] || c;
+const country = c => PACK.data.countries[c] || DB.countries[c] || c;
 // drapeaux : emoji dessinés par la police intégrée « Twemoji Country Flags » (variable --flag), pour qu'ils s'affichent
 // aussi sous Windows et sous Linux sans police emoji. Renvoie du HTML.
 const flagOf = c => flag(c) ? `<span class="flag" aria-hidden="true">${flag(c)}</span>` : '';
@@ -157,14 +176,14 @@ const anyFilter = () => st.country.length || st.sex.length || st.dec.length || s
 // critères qui portent sur les albums : album classé, décennie de sortie
 // décennies ; les œuvres d'avant 1900 (musique classique) sont regroupées sous « 0 », affiché « Avant 1900 »
 const decOf = x => !x.y ? '' : x.y < 1900 ? '0' : String(Math.floor(x.y / 10) * 10);
-const decName = d => d === '0' ? T('avant 1900', 'before 1900') : T('années ' + d, 'the ' + d + 's');
+const decName = d => d === '0' ? T('filters.before_1900') : T('filters.decade', { d });
 const albumOk = (x, ignore) => (!st.canon || x.c) && (!st.dec.length || ignore === 'dec' || st.dec.includes(decOf(x)));
 const albumFilter = () => st.canon || st.dec.length;
-const decTxt = () => T('albums ', 'albums from ') + st.dec.map(decName).join(T(' ou ', ' or '));
+const decTxt = () => T('filters.albums_from', { decades: orList(st.dec.map(decName)) });
 // styles : familles et sous-genres cochés, combinés en OU ; une famille cochée = tous ses sous-genres
 const styTxt = () => { const fams = DB.families.filter(f => f.subs.every(x => st.sty.includes(x)));
   const rest = st.sty.filter(x => !fams.some(f => f.subs.includes(x)));
-  return fams.map(f => f.name).concat(rest.map(x => S[x].name)).join(T(' ou ', ' or ')); };
+  return orList(fams.map(f => f.name).concat(rest.map(x => S[x].name))); };
 function tree() {
   const cur = route().match(/^#\/g\/(.+)/)?.[1];
   const curFam = cur ? S[cur]?.family : (route().match(/^#\/f\/(.+)/)?.[1]);
@@ -200,8 +219,8 @@ function multi(sel, key, values, counts, label, pre = () => '') {
   const box = $(sel), inp = box.querySelector('input'), dd = box.querySelector('.dd');
   const q = norm(inp.value.trim());
   const shown = values.filter(v => !q || norm(label(v)).split(/[\s'’-]+/).some(w => w.startsWith(q)) || norm(label(v)).startsWith(q));
-  dd.innerHTML = shown.map(v => `<label><input type="checkbox" data-v="${esc(v)}" ${st[key].includes(v) ? 'checked' : ''}> ${pre(v) ? pre(v) + '\u00a0' : ''}${esc(label(v))}<span>${counts[v] || 0}</span></label>`).join('') || `<div class="none">${T('Aucun résultat', 'No results')}</div>`;
-  box.querySelector('.sel').innerHTML = st[key].map(v => `<span>${pre(v) ? pre(v) + '\u00a0' : ''}${esc(label(v))}<b data-v="${esc(v)}" title="${T('Retirer', 'Remove')}">×</b></span>`).join('');
+  dd.innerHTML = shown.map(v => `<label><input type="checkbox" data-v="${esc(v)}" ${st[key].includes(v) ? 'checked' : ''}> ${pre(v) ? pre(v) + '\u00a0' : ''}${esc(label(v))}<span>${counts[v] || 0}</span></label>`).join('') || `<div class="none">${T('common.no_results')}</div>`;
+  box.querySelector('.sel').innerHTML = st[key].map(v => `<span>${pre(v) ? pre(v) + '\u00a0' : ''}${esc(label(v))}<b data-v="${esc(v)}" title="${T('filters.remove')}">×</b></span>`).join('');
   if (box.dataset.init) return;
   box.dataset.init = 1;
   // render() reconstruit la liste : la case cochée au clavier retrouve le focus, la liste reste ouverte
@@ -230,12 +249,12 @@ function multi(sel, key, values, counts, label, pre = () => '') {
 // exclusivement masculin (vérifié), u = non vérifiée (composition vide dans la base : jamais « homme par défaut »)
 const sexOf = a => a.g === 'f' ? 'f' : a.g === 'fx' ? 'x' : a.g === 'nb' ? 'n' : a.g === 'm' ? 'm' : 'u';
 // nature de l'artiste d'après MusicBrainz (les six valeurs de TYPES)
-const typeName = t => ({ Person: T('Artiste solo', 'Solo artist'), Group: T('Groupe', 'Band'), Choir: T('Chœur', 'Choir'),
-  Orchestra: T('Orchestre', 'Orchestra'), Character: T('Personnage', 'Character'), Other: T('Autre', 'Other') })[t] || esc(t);
+const typeName = t => ({ Person: T('artist.solo_artist'), Group: T('artist.band'), Choir: T('artist.choir'),
+  Orchestra: T('artist.orchestra'), Character: T('artist.character'), Other: T('artist.other') })[t] || esc(t);
 const isGroup = a => a.type === 'Group' || a.type === 'Orchestra' || a.type === 'Choir' || (a.type !== 'Person' && sexOf(a) === 'x');
-const sexName = k => ({ f: T('féminin', 'female'), x: T('mixte', 'mixed'), m: T('masculin', 'male'), n: T('non binaire', 'non-binary'), u: T('non vérifiée', 'unverified') })[k];
+const sexName = k => ({ f: T('sex.female'), x: T('sex.mixed'), m: T('sex.male'), n: T('sex.non_binary'), u: T('sex.unverified') })[k];
 const sexTitle = a => { const k = sexOf(a), g = isGroup(a);
-  return k === 'u' ? T('Composition non vérifiée', 'Composition not verified') : k === 'n' ? T('Personne non binaire', 'Non-binary person') : k === 'x' ? T('Groupe mixte', 'Mixed band') : k === 'f' ? (g ? T('Groupe exclusivement féminin', 'All-female band') : T('Femme', 'Woman')) : (g ? T('Groupe exclusivement masculin', 'All-male band') : T('Homme', 'Man')); };
+  return k === 'u' ? T('sex.title_unverified') : k === 'n' ? T('sex.title_non_binary') : k === 'x' ? T('sex.title_mixed_band') : k === 'f' ? (g ? T('sex.title_female_band') : T('sex.title_woman')) : (g ? T('sex.title_male_band') : T('sex.title_man')); };
 // symboles de composition dessinés en SVG (les glyphes ♀ ♂ ⚲ s'alignent différemment selon les polices)
 const ICO = (() => { const F = (x, c) => `<g stroke="${c}"><circle cx="${x + 6}" cy="6" r="4"/><path d="M${x + 6} 10v5.2M${x + 3.4} 12.7h5.2"/></g>`,
     M = (x, c) => `<g stroke="${c}"><circle cx="${x + 5.5}" cy="10" r="4"/><path d="M${x + 8.4} 7.1l4.6-4.6M${x + 9} 2.5h4v4"/></g>`,
@@ -250,7 +269,7 @@ const sLink = id => `<a href="#/g/${id}">${esc(S[id].name)}</a>`;
 const pickOf = (a, sub) => { const p = a.albums[(S[sub] && S[sub].picks && S[sub].picks[a.id]) || 0];
   return p && albumFilter() && !albumOk(p) ? (a.albums.find(x => albumOk(x)) || p) : p; };
 const star = x => x && x.c ? ` <span class="star" title="${esc(x.c.map(chartName).join(' · '))}">★</span>` : '';
-const albumTxt = x => x ? `<i>${esc(x.t)}</i> (${x.y || '?'})${x.k ? `<span class="tag">${esc(LANG === 'en' ? ({ compil: 'compilation', BO: 'soundtrack' })[x.k] || x.k : x.k)}</span>` : ''}${star(x)}` : '';
+const albumTxt = x => x ? `<i>${esc(x.t)}</i> (${x.y || '?'})${x.k ? `<span class="tag">${esc(({ compil: T('album.kind_compil'), BO: T('album.kind_soundtrack'), live: T('album.kind_live'), single: T('album.kind_single'), EP: T('album.kind_ep') })[x.k] || x.k)}</span>` : ''}${star(x)}` : '';
 // liens de recherche (pas de lecture ni d'identifiant de plateforme : la recherche est pré-remplie avec artiste + album)
 // icônes du bouton « Copier » : deux feuilles superposées ; coche après copie ; croix en cas d'échec
 const ICO_SVG = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
@@ -258,7 +277,7 @@ const ICO_COPY = ICO_SVG('<rect x="9" y="9" width="11" height="11" rx="2"/><path
 const ICO_OK = ICO_SVG('<path d="M5 12.5 10 17.5 19 7"/>'), ICO_FAIL = ICO_SVG('<path d="M6 6l12 12M18 6 6 18"/>');
 const listen = (a, x) => { if (!a || !x) return '';
   const q = encodeURIComponent(a.name.replace(/\s*\([^)]*\)$/, '') + ' ' + x.t.replace(/\s*\[[^\]]*\]/g, ''));
-  return `<span class="ls"><a href="https://open.spotify.com/search/${q}" target="_blank" rel="noopener" title="${T('Chercher sur', 'Search on')} Spotify">Spotify</a><a href="https://listen.tidal.com/search?q=${q}" target="_blank" rel="noopener" title="${T('Chercher sur', 'Search on')} Tidal">Tidal</a><button type="button" data-copy="${esc(decodeURIComponent(q))}" title="${T('Copier l’artiste et l’album pour chercher ailleurs', 'Copy artist and album to search elsewhere')}" aria-label="${T('Copier l’artiste et l’album', 'Copy artist and album')}">${ICO_COPY}</button></span>`; };
+  return `<span class="ls"><a href="https://open.spotify.com/search/${q}" target="_blank" rel="noopener" title="${T('listen.search_on')} Spotify">Spotify</a><a href="https://listen.tidal.com/search?q=${q}" target="_blank" rel="noopener" title="${T('listen.search_on')} Tidal">Tidal</a><button type="button" data-copy="${esc(decodeURIComponent(q))}" title="${T('listen.copy_title')}" aria-label="${T('listen.copy')}">${ICO_COPY}</button></span>`; };
 // bouton « Copier » : presse-papiers (avec repli execCommand si l'API est bloquée, par exemple dans un iframe)
 async function copyText(t) {
   try { await navigator.clipboard.writeText(t); return true; } catch (e) {}
@@ -267,8 +286,8 @@ async function copyText(t) {
 }
 document.addEventListener('click', async e => { const b = e.target.closest('.ls button[data-copy]'); if (!b) return;
   const ok = await copyText(b.dataset.copy); b.innerHTML = ok ? ICO_OK : ICO_FAIL; b.classList.toggle('ok', ok);
-  b.title = ok ? T('Copié', 'Copied') : T('Copie impossible', 'Copy failed');
-  clearTimeout(b._t); b._t = setTimeout(() => { b.innerHTML = ICO_COPY; b.classList.remove('ok'); b.title = T('Copier l’artiste et l’album pour chercher ailleurs', 'Copy artist and album to search elsewhere'); }, 1500); });
+  b.title = ok ? T('listen.copied') : T('listen.copy_failed');
+  clearTimeout(b._t); b._t = setTimeout(() => { b.innerHTML = ICO_COPY; b.classList.remove('ok'); b.title = T('listen.copy_title'); }, 1500); });
 // badge de classement : « RS 21e #3 » -> « Rolling Stone XXIe #3 », nom complet au survol
 // « RS500 #5 » (identifiant interne) -> « Rolling Stone 500 #5 » (nom court traduit) ; nom complet en infobulle
 const chartOf = c => { const m = c.match(/^(.*) #(\d+)$/), l = m && DB.charts.lists.find(x => x.id === m[1]); return l ? [l, m[2]] : null; };
@@ -276,15 +295,13 @@ const chartName = c => { const o = chartOf(c); return o ? o[0].short + ' #' + o[
 const ctag = c => { const o = chartOf(c);
   return `<span class="tag c" title="${esc(o ? o[0].name : c)}">${esc(chartName(c))}</span>`; };
 const inl = items => items.length ? `<ul class="inl">${items.map(x => `<li>${x}</li>`).join('')}</ul>` : '';
-const notFound = () => `<p class="empty">${T('Page introuvable.', 'Page not found.')} <a href="#/">${T('Retour à l’accueil', 'Back to home')}</a></p>`;
-const kind = a => isGroup(a) ? T('un groupe', 'a band') : (a.g === 'f' ? T('une artiste', 'an artist') : T('un artiste', 'an artist'));
-const listFr = l => l.length < 2 ? l.join('') : l.slice(0, -1).join(', ') + T(' et ', ' and ') + l[l.length - 1];
+const notFound = () => `<p class="empty">${T('page.not_found_text')} <a href="#/">${T('page.back_to_home')}</a></p>`;
 
 // tableau d'artistes ; col = 'sub' pour afficher le sous-genre au lieu des « aussi »
 function artistTable(list, sub, col) {
-  if (!list.length) return `<p class="empty">${T('Aucun artiste ne correspond aux filtres.', 'No artist matches the filters.')}</p>`;
+  if (!list.length) return `<p class="empty">${T('table.none')}</p>`;
   // libellés des colonnes posés ici (cellules en fiches sur mobile) plutôt que par render() : tableaux volumineux
-  const hd = ['#', T('Artiste', 'Artist'), T('Origine', 'Origin'), T('Album pour commencer', 'Album to start with'), col === 'sub' ? T('Sous-genre', 'Subgenre') : T('Aussi dans', 'Also in')];
+  const hd = ['#', T('common.artist'), T('common.origin'), T('table.album_to_start'), col === 'sub' ? T('common.subgenre') : T('table.also_in')];
   const l = i => ` data-l="${esc(hd[i])}"`;
   return `<table class="wt"><tr>${hd.map(h => `<th>${h}</th>`).join('')}</tr>` +
     list.map((a, i) => { const s = col === 'sub' ? sub(a) : sub;
@@ -302,14 +319,14 @@ function chartsPage() {
   const list = C.albums.filter(ok);
   const cnt = {}; C.albums.forEach(g => cnt[g.r] = (cnt[g.r] || 0) + 1);
   const rows = list.slice(0, chartLimit).map(g => { const a = g.a && A[g.a];
-    return `<tr><td class="r">${g.r}${cnt[g.r] > 1 ? ` <span class="eq">${T('ex æquo', 'tied')}</span>` : ''}</td>
+    return `<tr><td class="r">${g.r}${cnt[g.r] > 1 ? ` <span class="eq">${T('charts.tied')}</span>` : ''}</td>
       <td class="t"><i>${esc(g.t)}</i>${g.y ? ` (${g.y})` : ''}${listen(a || { name: g.ar }, { t: g.t })}</td>
       <td>${a ? aLink(a) : esc(g.ar)}</td>
       <td class="p">${g.ranks.map(([l, p]) => `<span title="${esc(L[l].name)}">${esc(short(l))} #${p}</span>`).join(' · ')}</td></tr>`; }).join('');
-  return `<div class="crumb"><a href="#/">${T('Accueil', 'Home')}</a> › ${T('Classement agrégé', 'Aggregate ranking')}</div>
-  <h2>${T('Classement agrégé des albums', 'Aggregate album ranking')}</h2><div class="sub-t">${C.albums.length} ${T(`albums cités dans au moins deux des ${C.lists.length} classements : `, `albums cited in at least two of the ${C.lists.length} rankings: `)}${C.lists.map(l => `<span title="${esc(l.name)}">${esc(l.short)}</span>`).join(', ')}${anyFilter() ? ` · ${list.length} ${T('correspondent aux filtres', 'match the filters')}` : ''}</div>
-  ${list.length ? `<table class="wt rk"><tr><th>${T('Rang', 'Rank')}</th><th>Album</th><th>${T('Artiste', 'Artist')}</th><th>${T('Positions dans les classements', 'Positions in the rankings')}</th></tr>${rows}</table>` : `<p class="empty">${T('Aucun album ne correspond aux filtres.', 'No album matches the filters.')}</p>`}
-  ${list.length > chartLimit ? `<div class="more"><button class="btn" id="chartMore">${T(`Afficher les ${Math.min(100, list.length - chartLimit)} suivants`, `Show the next ${Math.min(100, list.length - chartLimit)}`)}</button> <span class="meta">${chartLimit} ${T('sur', 'of')} ${list.length}</span></div>` : ''}`;
+  return `<div class="crumb"><a href="#/">${T('common.home')}</a> › ${T('charts.aggregate_ranking')}</div>
+  <h2>${T('charts.title')}</h2><div class="sub-t">${T('charts.subtitle', { n: C.albums.length, k: C.lists.length, lists: C.lists.map(l => `<span title="${esc(l.name)}">${esc(l.short)}</span>`).join(', ') })}${anyFilter() ? ` · ${T('charts.matching', { n: list.length })}` : ''}</div>
+  ${list.length ? `<table class="wt rk"><tr><th>${T('charts.rank')}</th><th>${T('common.album')}</th><th>${T('common.artist')}</th><th>${T('charts.positions')}</th></tr>${rows}</table>` : `<p class="empty">${T('charts.none')}</p>`}
+  ${list.length > chartLimit ? `<div class="more"><button class="btn" id="chartMore">${T('charts.show_next', { n: Math.min(100, list.length - chartLimit) })}</button> <span class="meta">${T('charts.shown_of', { shown: chartLimit, total: list.length })}</span></div>` : ''}`;
 }
 // ---------- à propos : sources, licences ----------
 const REPO = 'https://github.com/Musica-Incognita/musica-incognita.github.io';
@@ -317,30 +334,26 @@ const ext = (u, t) => `<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
 function aboutPage() {
   const s = DB.stats;
   const src = [
-    [ext('https://musicbrainz.org/', 'MusicBrainz'), T('Pays, dates, identifiants et discographies des artistes et des albums', 'Countries, dates, identifiers and discographies of artists and albums'), 'CC0'],
-    [ext('https://en.wikipedia.org/wiki/List_of_best-selling_albums', 'Wikipedia'), T('Liste des albums les plus vendus ; catégories pour repérer les artistes non binaires', 'List of best-selling albums; categories to identify non-binary artists'), 'CC BY-SA 4.0'],
-    [ext('https://gueuleuses.com/', 'gueuleuses.com'), T('Groupes metal et punk à chanteuses au chant saturé', 'Metal and punk bands with female harsh vocalists'), '—'],
-    [T('Spotify, Tidal', 'Spotify, Tidal'), T('Liens de recherche pour écouter (aucune donnée reprise)', 'Search links to listen (no data reused)'), '—']];
+    [ext('https://musicbrainz.org/', 'MusicBrainz'), T('about.use_musicbrainz'), 'CC0'],
+    [ext('https://en.wikipedia.org/wiki/List_of_best-selling_albums', 'Wikipedia'), T('about.use_wikipedia'), 'CC BY-SA 4.0'],
+    [ext('https://gueuleuses.com/', 'gueuleuses.com'), T('about.use_gueuleuses'), '—'],
+    ['Spotify, Tidal', T('about.use_streaming'), '—']];
   const lic = [
-    [ext(REPO + '/blob/main/LICENSE', T('Code du site', 'Site code')), 'MIT'],
-    [ext(REPO + '/blob/main/LICENSE-DATA.md', T('Sélection, descriptions et traductions', 'Selection, descriptions and translations')), 'CC BY 4.0'],
-    [ext('https://github.com/twitter/twemoji', T('Drapeaux (Twemoji)', 'Flags (Twemoji)')), 'CC BY 4.0'],
-    [T('Polices Archivo, Inter et Righteous', 'Archivo, Inter and Righteous fonts'), 'SIL OFL 1.1']];
-  return `<div class="crumb"><a href="#/">${T('Accueil', 'Home')}</a> › ${T('À propos', 'About')}</div>
-  <h2>${T('À propos', 'About')}</h2><div class="sub-t">${T('Sources et licences', 'Sources and licenses')}</div>
-  <p class="lead">${T(`Musica Incognita est un projet personnel pour découvrir des styles musicaux : une sélection de
-  ${s.subgenres} sous‑genres et ${s.artists.toLocaleString('fr-FR')} artistes, avec pour chacun les albums par lesquels commencer.
-  Ce n’est pas un catalogue exhaustif.`, `Musica Incognita is a personal project for discovering music styles: a selection of
-  ${s.subgenres} subgenres and ${s.artists.toLocaleString('en-US')} artists, each with the albums to start with. It is not an
-  exhaustive catalogue.`)}</p>
-  <h3>Sources</h3>
-  <table class="wt"><tr><th>Source</th><th>${T('Utilisée pour', 'Used for')}</th><th>${T('Licence', 'License')}</th></tr>
+    [ext(REPO + '/blob/main/LICENSE', T('about.site_code')), 'MIT'],
+    [ext(REPO + '/blob/main/LICENSE-DATA.md', T('about.editorial')), 'CC BY 4.0'],
+    [ext('https://github.com/twitter/twemoji', T('about.flags')), 'CC BY 4.0'],
+    [T('about.fonts'), 'SIL OFL 1.1']];
+  return `<div class="crumb"><a href="#/">${T('common.home')}</a> › ${T('common.about')}</div>
+  <h2>${T('common.about')}</h2><div class="sub-t">${T('common.sources_and_licenses')}</div>
+  <p class="lead">${T('about.intro', { subgenres: s.subgenres, artists: s.artists })}</p>
+  <h3>${T('about.sources')}</h3>
+  <table class="wt"><tr><th>${T('about.source')}</th><th>${T('about.used_for')}</th><th>${T('common.license')}</th></tr>
   ${src.map(([a, b, c]) => `<tr><td class="t">${a}</td><td>${b}</td><td>${c}</td></tr>`).join('')}</table>
-  <h3>${T('Classements d’albums', 'Album rankings')} <small>· ${DB.charts.lists.length}</small></h3>
-  <table class="wt"><tr><th>${T('Classement', 'Ranking')}</th><th>${T('Albums retenus', 'Albums used')}</th></tr>
+  <h3>${T('about.album_rankings')} <small>· ${DB.charts.lists.length}</small></h3>
+  <table class="wt"><tr><th>${T('about.ranking')}</th><th>${T('about.albums_used')}</th></tr>
   ${DB.charts.lists.map(l => `<tr><td class="t">${ext(l.u, esc(l.name))}</td><td>${l.n}</td></tr>`).join('')}</table>
-  <h3>${T('Licences', 'Licenses')}</h3>
-  <table class="wt"><tr><th>${T('Contenu', 'Content')}</th><th>${T('Licence', 'License')}</th></tr>
+  <h3>${T('about.licenses')}</h3>
+  <table class="wt"><tr><th>${T('common.content')}</th><th>${T('common.license')}</th></tr>
   ${lic.map(([a, b]) => `<tr><td class="t">${a}</td><td>${b}</td></tr>`).join('')}</table>`;
 }
 // documentation de l'API statique (scripts/api.py, docs/api.md) ; les fichiers sont servis à côté de cette page
@@ -348,41 +361,38 @@ function apiPage() {
   const base = 'https://musica-incognita.github.io/api/', href = p => '/api/' + p;
   const u = (p, label) => `<a href="${href(p)}"><code>${esc(label || '/api/' + p)}</code></a>`;
   const ends = [
-    ['index.json', T('Version, licence, chiffres ; listes des familles, sous-genres, artistes et pays ; anciennes adresses (<code>aliases</code>)', 'Version, license, figures; lists of families, subgenres, artists and countries; former addresses (<code>aliases</code>)')],
-    ['families/rock.json', T('Une famille et ses sous-genres', 'A family and its subgenres'), '/api/families/<id>.json'],
-    ['subgenres/hard-rock.json', T('Un sous-genre : époque, description, artistes (avec l’album mis en avant)', 'A subgenre: period, description, artists (with the featured album)'), '/api/subgenres/<id>.json'],
-    ['artists/the-beatles.json', T('Un artiste : pays, type, composition, identifiant MusicBrainz, albums et classements, sous-genres, artistes proches', 'An artist: country, type, composition, MusicBrainz identifier, albums and rankings, subgenres, related artists'), '/api/artists/<id>.json'],
-    ['charts.json', T('Les classements d’albums et le classement agrégé', 'The album rankings and the aggregate ranking')]];
+    ['index.json', T('api.endpoint_index')],
+    ['families/rock.json', T('api.endpoint_family'), '/api/families/<id>.json'],
+    ['subgenres/hard-rock.json', T('api.endpoint_subgenre'), '/api/subgenres/<id>.json'],
+    ['artists/the-beatles.json', T('api.endpoint_artist'), '/api/artists/<id>.json'],
+    ['charts.json', T('api.endpoint_charts')]];
   const fields = [
-    ['name', T('nom ; pour les familles et sous-genres <code>{"fr": …, "en": …}</code>', 'name; for families and subgenres <code>{"fr": …, "en": …}</code>')],
-    ['url', T('page de l’entrée sur le site', 'page of the entry on the site')],
-    ['api', T('lien vers une autre ressource, relatif à <code>/api/</code>', 'link to another resource, relative to <code>/api/</code>')],
+    ['name', T('api.field_name')],
+    ['url', T('api.field_url')],
+    ['api', T('api.field_href')],
     ['composition', '<code>male</code>, <code>female</code>, <code>mixed</code>, <code>non-binary</code>, <code>unknown</code>'],
-    ['albums', T('<code>title</code>, <code>year</code>, <code>kind</code> (<code>live</code>, <code>compil</code>, <code>EP</code>… ; <code>null</code> : album studio), <code>musicbrainz</code>, <code>aggregateRank</code>, <code>charts</code> (liste, position)', '<code>title</code>, <code>year</code>, <code>kind</code> (<code>live</code>, <code>compil</code>, <code>EP</code>…; <code>null</code>: studio album), <code>musicbrainz</code>, <code>aggregateRank</code>, <code>charts</code> (list, position)')],
-    ['related', T('artistes proches ; <code>why</code> : <code>same-scene</code>, <code>editorial</code>', 'related artists; <code>why</code>: <code>same-scene</code>, <code>editorial</code>')]];
+    ['albums', T('api.field_albums')],
+    ['related', T('api.field_similar')]];
   const js = `const r = await fetch('${base}artists/the-beatles.json');\nconst artist = await r.json();\nconsole.log(artist.albums.map(a => a.title));`;
-  return `<div class="crumb"><a href="#/">${T('Accueil', 'Home')}</a> › API</div>
-  <h2>API</h2><div class="sub-t">${T('Les données du site en JSON, en lecture seule', 'The site’s data as JSON, read-only')}</div>
-  <p class="lead">${T(`Toutes les données de Musica Incognita sont publiées en fichiers JSON sous <code>${base}</code> :
-  ${DB.stats.subgenres} sous‑genres et ${DB.stats.artists.toLocaleString('fr-FR')} artistes, avec leurs albums.`,
-  `All of Musica Incognita’s data is published as JSON files under <code>${base}</code>:
-  ${DB.stats.subgenres} subgenres and ${DB.stats.artists.toLocaleString('en-US')} artists, with their albums.`)}</p>
-  <h3>${T('Adresses', 'Endpoints')}</h3>
-  <table class="wt"><tr><th>${T('Adresse', 'Endpoint')}</th><th>${T('Contenu', 'Content')}</th></tr>
+  return `<div class="crumb"><a href="#/">${T('common.home')}</a> › API</div>
+  <h2>API</h2><div class="sub-t">${T('api.subtitle')}</div>
+  <p class="lead">${T('api.intro', { base, subgenres: DB.stats.subgenres, artists: DB.stats.artists })}</p>
+  <h3>${T('api.endpoints')}</h3>
+  <table class="wt"><tr><th>${T('api.endpoint')}</th><th>${T('common.content')}</th></tr>
   ${ends.map(([p, d, label]) => `<tr><td class="t">${u(p, label)}</td><td>${d}</td></tr>`).join('')}</table>
-  <h3>${T('Champs principaux', 'Main fields')}</h3>
-  <table class="wt"><tr><th>${T('Champ', 'Field')}</th><th>Description</th></tr>
+  <h3>${T('api.main_fields')}</h3>
+  <table class="wt"><tr><th>${T('api.field')}</th><th>${T('common.description')}</th></tr>
   ${fields.map(([k, d]) => `<tr><td class="t"><code>${k}</code></td><td>${d}</td></tr>`).join('')}</table>
-  <h3>${T('Exemples', 'Examples')}</h3>
+  <h3>${T('api.examples')}</h3>
   <pre class="code"><code>curl ${base}artists/the-beatles.json</code></pre>
   <pre class="code"><code>${esc(js)}</code></pre>
-  <h3>${T('Règles', 'Rules')}</h3>
+  <h3>${T('api.rules')}</h3>
   <ul>
-  <li>${T('Requêtes GET seulement, sans authentification ; les paramètres d’adresse (<code>?…</code>) sont ignorés.', 'GET requests only, no authentication; query parameters (<code>?…</code>) are ignored.')}</li>
-  <li>${T('Appel possible depuis n’importe quel site (<code>Access-Control-Allow-Origin: *</code>) ; cache de 10 minutes.', 'Callable from any website (<code>Access-Control-Allow-Origin: *</code>); 10-minute cache.')}</li>
-  <li>${T('Mise à jour avec le site ; un changement de format incrémente <code>version</code> dans <code>index.json</code>.', 'Updated with the site; a format change increments <code>version</code> in <code>index.json</code>.')}</li>
-  <li>${T('Licence', 'License')} ${ext(REPO + '/blob/main/LICENSE-DATA.md', 'CC BY 4.0')} : ${T('citer Musica Incognita.', 'credit Musica Incognita.')}
-  ${T('Documentation complète', 'Full documentation')} : ${ext(REPO + '/blob/main/docs/api.md', 'docs/api.md')}.</li>
+  <li>${T('api.rule_get')}</li>
+  <li>${T('api.rule_cors')}</li>
+  <li>${T('api.rule_updates')}</li>
+  <li>${T('common.license')} ${ext(REPO + '/blob/main/LICENSE-DATA.md', 'CC BY 4.0')} : ${T('api.rule_license')}
+  ${T('api.full_documentation')} : ${ext(REPO + '/blob/main/docs/api.md', 'docs/api.md')}.</li>
   </ul>`;
 }
 // cartes de familles : colonnes fixes, déplier une carte ne fait rien changer de colonne. Familles proches ensemble,
@@ -405,18 +415,18 @@ const mapV = { cx: null, cy: null, k: 1 };  // centre (unités du fond) et zoom 
 const MAP_STEPS = [1, 5, 10, 25, 50, 100, 500];
 const mapLevel = n => MAP_STEPS.filter(x => n >= x).length;
 const mapCounts = () => { const m = {}; DB.artists.filter(a => pass(a, 'country')).forEach(a => m[a.country] = (m[a.country] || 0) + 1); return m; };
-const nArt = n => `${n.toLocaleString(T('fr-FR', 'en-US'))} ${T(n > 1 ? 'artistes' : 'artiste', n === 1 ? 'artist' : 'artists')}`;
+const nArt = n => T('common.n_artists', { n });
 function mapPage() {
   const cnt = mapCounts(), top = Object.keys(cnt).sort((x, y) => cnt[y] - cnt[x]).slice(0, 60);
   const list = c => DB.artists.filter(a => a.country === c && pass(a));
-  return `<div class="crumb"><a href="#/">${T('Accueil', 'Home')}</a> › ${T('Carte', 'Map')}</div>
-  <h2>${T('Carte du monde', 'World map')}</h2><div class="sub-t">${T('Un clic sur un pays l’ajoute au filtre, un second clic l’en retire · Ctrl + molette ou pincement pour zoomer, glisser pour se déplacer · un petit pays se trouve aussi par le champ « Pays » des filtres', 'Click a country to add it to the filter, click it again to remove it · Ctrl + scroll or pinch to zoom, drag to move · small countries can also be found with the “Country” filter')}</div>
-  <div id="mapbox"><p class="empty">${T('Chargement de la carte…', 'Loading the map…')}</p></div>
+  return `<div class="crumb"><a href="#/">${T('common.home')}</a> › ${T('common.map')}</div>
+  <h2>${T('common.world_map')}</h2><div class="sub-t">${T('map.help')}</div>
+  <div id="mapbox"><p class="empty">${T('map.loading')}</p></div>
   ${st.country.length ? st.country.map(c => { const l = list(c);
     return `<h3>${countryF(c)} <small>· ${nArt(l.length)}</small></h3>${l.length
       ? `<div data-rows="3">${inl(l.map(a => `${aLink(a)} <small>${esc(S[a.subs[0]].name)}</small>`))}</div>`
-      : `<p class="empty">${T('Aucun artiste avec les autres filtres.', 'No artist with the other filters.')}</p>`}`; }).join('')
-  : `<h3>${T('Pays les plus représentés', 'Best represented countries')}</h3>
+      : `<p class="empty">${T('map.none')}</p>`}`; }).join('')
+  : `<h3>${T('map.top_countries')}</h3>
   <div data-rows="2" data-fit>${inl(top.map(c => `<a href="#" data-pick="${c}">${countryF(c)}</a> <small>${cnt[c]}</small>`))}</div>`}`;
 }
 // liste en pastilles limitée à n rangées entières (data-rows="n") : les suivantes sont masquées jusqu'au clic ;
@@ -430,8 +440,8 @@ function rowsClip(c) {
   const hid = tops.length > n ? li.filter(l => l.offsetTop >= tops[n]) : [];
   hid.forEach(l => l.classList.add('x'));
   if (!hid.length || 'fit' in c.dataset) return;
-  const b = document.createElement('button'), label = () => c.classList.contains('open') ? T('Réduire', 'Show less')
-    : T(`Afficher les ${hid.length} autres`, `Show the other ${hid.length}`);
+  const b = document.createElement('button'), label = () => c.classList.contains('open') ? T('common.show_less')
+    : T('common.show_others', { n: hid.length });
   b.className = 'all'; b.textContent = label(); b.onclick = () => { c.classList.toggle('open'); b.textContent = label(); }; c.after(b);
 }
 const rowsW = new WeakMap(), rowsObs = new ResizeObserver(es => es.forEach(({ target: c, contentRect: r }) => {
@@ -456,7 +466,7 @@ function mountMap() {
   if (!window.MI_WORLD) {
     if (!mapLoading) { mapLoading = true; const s = document.createElement('script'); s.src = '/*__WORLDJS__*/';  // /assets/world.js?v=<empreinte> (build.py)
       s.onload = () => { if (route() === '#/map') render(); };
-      s.onerror = () => { mapLoading = false; const b = $('#mapbox'); if (b) b.innerHTML = `<p class="empty">${T('Carte indisponible.', 'Map unavailable.')}</p>`; };
+      s.onerror = () => { mapLoading = false; const b = $('#mapbox'); if (b) b.innerHTML = `<p class="empty">${T('map.unavailable')}</p>`; };
       document.head.append(s); }
     return;
   }
@@ -477,14 +487,14 @@ function mountMap() {
 }
 function buildMap() {
   const W = window.MI_WORLD, el = document.createElement('div'), ic = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
-  const num = n => n.toLocaleString(T('fr-FR', 'en-US')), last = MAP_STEPS.length - 1;
+  const last = MAP_STEPS.length - 1;
   const range = i => i === last ? num(MAP_STEPS[i]) + '+' : MAP_STEPS[i + 1] - 1 === MAP_STEPS[i] ? num(MAP_STEPS[i]) : `${num(MAP_STEPS[i])}–${num(MAP_STEPS[i + 1] - 1)}`;
   el.className = 'mapw';
-  const rnd = `<button type="button" class="btn" data-rnd-country title="${T('Un pays au hasard parmi ceux qui ont des artistes (avec les autres filtres)', 'A random country among those with artists (with the other filters)')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><circle cx="8.5" cy="8.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.3" fill="currentColor" stroke="none"/></svg>${T('Pays au hasard', 'Random country')}</button>`;
-  el.innerHTML = `<div class="map-bar">${rnd}<div class="map-z"><button type="button" class="btn ic" data-z="2" aria-label="${T('Zoomer', 'Zoom in')}" title="${T('Zoomer', 'Zoom in')}">${ic('<path d="M12 6v12M6 12h12"/>')}</button><button type="button" class="btn ic" data-z=".5" aria-label="${T('Dézoomer', 'Zoom out')}" title="${T('Dézoomer', 'Zoom out')}">${ic('<path d="M6 12h12"/>')}</button><button type="button" class="btn ic" data-z="0" aria-label="${T('Voir le monde entier', 'Show the whole world')}" title="${T('Voir le monde entier', 'Show the whole world')}">${ic('<circle cx="12" cy="12" r="7.5"/><path d="M4.5 12h15M12 4.5c3.2 3.6 3.2 11.4 0 15M12 4.5c-3.2 3.6-3.2 11.4 0 15"/>')}</button></div></div>
-   <div class="map-frame"><svg class="map" role="group" aria-label="${T('Carte du monde', 'World map')}"><path class="land" d="${W.land}"/>${Object.entries(W.p).map(([c, d]) => `<path data-c="${c}" d="${d}"/>`).join('')}${Object.entries(W.dots).map(([c, [x, y]]) => `<circle data-c="${c}" cx="${x}" cy="${y}"/>`).join('')}<g class="tip"><rect/><text><tspan class="flag"></tspan><tspan></tspan></text></g></svg><p class="map-hint" aria-hidden="true">${T('Ctrl + molette pour zoomer', 'Ctrl + scroll to zoom')}</p>
+  const rnd = `<button type="button" class="btn" data-rnd-country title="${T('map.random_country_title')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><circle cx="8.5" cy="8.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.3" fill="currentColor" stroke="none"/></svg>${T('map.random_country')}</button>`;
+  el.innerHTML = `<div class="map-bar">${rnd}<div class="map-z"><button type="button" class="btn ic" data-z="2" aria-label="${T('map.zoom_in')}" title="${T('map.zoom_in')}">${ic('<path d="M12 6v12M6 12h12"/>')}</button><button type="button" class="btn ic" data-z=".5" aria-label="${T('map.zoom_out')}" title="${T('map.zoom_out')}">${ic('<path d="M6 12h12"/>')}</button><button type="button" class="btn ic" data-z="0" aria-label="${T('map.whole_world')}" title="${T('map.whole_world')}">${ic('<circle cx="12" cy="12" r="7.5"/><path d="M4.5 12h15M12 4.5c3.2 3.6 3.2 11.4 0 15M12 4.5c-3.2 3.6-3.2 11.4 0 15"/>')}</button></div></div>
+   <div class="map-frame"><svg class="map" role="group" aria-label="${T('common.world_map')}"><path class="land" d="${W.land}"/>${Object.entries(W.p).map(([c, d]) => `<path data-c="${c}" d="${d}"/>`).join('')}${Object.entries(W.dots).map(([c, [x, y]]) => `<circle data-c="${c}" cx="${x}" cy="${y}"/>`).join('')}<g class="tip"><rect/><text><tspan class="flag"></tspan><tspan></tspan></text></g></svg><p class="map-hint" aria-hidden="true">${T('map.wheel_hint')}</p>
 </div>
-   <div class="map-leg"><b>${T('Artistes', 'Artists')}</b>${MAP_STEPS.map((x, i) => `<span class="l${i + 1}" title="${range(i)}"><i></i><small>${num(x)}${i === last ? '+' : ''}</small></span>`).join('')}</div>`;
+   <div class="map-leg"><b>${T('common.artists')}</b>${MAP_STEPS.map((x, i) => `<span class="l${i + 1}" title="${range(i)}"><i></i><small>${num(x)}${i === last ? '+' : ''}</small></span>`).join('')}</div>`;
   const svg = el.querySelector('svg.map'), tip = svg.querySelector('.tip'), [tFlag, tName] = tip.querySelectorAll('tspan');
   if (mapV.cx === null) Object.assign(mapV, { cx: W.w / 2, cy: W.h / 2, k: 1 });
   const size = () => { const r = svg.getBoundingClientRect(); return [r.width || 1, r.height || 1]; };
@@ -528,7 +538,7 @@ function buildMap() {
     if (!n || !e) return;
     const c = n.dataset.c;
     tFlag.textContent = flag(c) ? flag(c) + '\u00a0' : '';
-    tName.textContent = `${country(c)} · ${nArt(mapCnt[c] || 0)}${st.country.includes(c) ? ' · ' + T('dans le filtre', 'in the filter') : ''}`;
+    tName.textContent = `${country(c)} · ${nArt(mapCnt[c] || 0)}${st.country.includes(c) ? ' · ' + T('map.in_filter') : ''}`;
     // bulle en pixels d'écran (groupe mis à l'échelle u), au-dessus à droite du curseur, retournée près des bords
     const css = getComputedStyle(document.documentElement), px = parseFloat(css.getPropertyValue('--s-2')), py = parseFloat(css.getPropertyValue('--s-1'));
     const t = tip.querySelector('text');
@@ -575,16 +585,11 @@ const famCols = () => { const F = Object.fromEntries(DB.families.map(f => [f.id,
 function home() {
   if (anyFilter()) return results();
   const s = DB.stats;
-  return `<section class="hero"><h2>${T('Écoute ce que tu ne connais pas encore.', 'Listen to what you don’t know yet.')}</h2>
-  <div><p>${T(`Une base de données pour appréhender des styles et des artistes nouveaux pour toi : pour chaque sous‑genre, les
-  incontournables et l’album par lequel commencer, puis des artistes proches et des scènes voisines.`, `A database to get to grips
-  with styles and artists that are new to you: for each subgenre, the essentials and the album to start with, then related artists
-  and neighbouring scenes.`)}</p>
-  <p class="note">${T(`<b>Une sélection, pas un catalogue :</b> la base n’est pas exhaustive. Les grands classiques sont dans le
-  <a href="#/classements">classement agrégé des albums</a>.`, `<b>A selection, not a catalogue:</b> the database is not exhaustive.
-  The great classics are in the <a href="#/classements">aggregate album ranking</a>.`)} <a href="#/a-propos">${T('Sources et licences', 'Sources and licenses')}</a>.</p></div>
-  <div class="figs">${[[s.subgenres, 'styles'], [s.artists, T('artistes', 'artists')], [s.albums, 'albums'], [s.countries, T('pays', 'countries')]].map(([n, l]) => `<div><b>${n.toLocaleString(T('fr-FR', 'en-US'))}</b>${l}</div>`).join('')}</div></section>
-  <div class="cols">${famCols().map(col => `<div class="col">${col.map(f => `<div class="portal" data-fam="${f.id}"><h4><a href="#/f/${f.id}">${esc(f.name)}<span>${f.subs.length} style${f.subs.length > 1 ? 's' : ''}</span></a></h4>
+  return `<section class="hero"><h2>${T('home.tagline')}</h2>
+  <div><p>${T('home.intro')}</p>
+  <p class="note">${T('home.note')} <a href="#/a-propos">${T('common.sources_and_licenses')}</a>.</p></div>
+  <div class="figs">${[[s.subgenres, 'home.fig_styles'], [s.artists, 'home.fig_artists'], [s.albums, 'home.fig_albums'], [s.countries, 'home.fig_countries']].map(([n, k]) => `<div><b>${num(n)}</b>${T(k, { n })}</div>`).join('')}</div></section>
+  <div class="cols">${famCols().map(col => `<div class="col">${col.map(f => `<div class="portal" data-fam="${f.id}"><h4><a href="#/f/${f.id}">${esc(f.name)}<span>${T('common.n_styles', { n: f.subs.length })}</span></a></h4>
     <div class="clip">${inl(f.subs.map(id => `${sLink(id)} <small>${S[id].artists.length}</small>`))}</div></div>`).join('')}</div>`).join('')}</div>`;
 }
 let resultLimit = 300;  // artistes affichés par la recherche filtrée avant « Afficher la suite »
@@ -594,21 +599,21 @@ function results() {
   const list = DB.artists.filter(a => pass(a));
   const parts = [];
   if (st.sty.length) parts.push(styTxt());
-  if (st.sex.length) parts.push(st.sex.map(sexName).join(T(' ou ', ' or ')));
-  if (st.country.length) parts.push(st.country.map(country).join(T(' ou ', ' or ')));
+  if (st.sex.length) parts.push(orList(st.sex.map(sexName)));
+  if (st.country.length) parts.push(orList(st.country.map(country)));
   if (st.dec.length) parts.push(decTxt());
-  if (st.canon) parts.push(T('avec un album classé ★', 'with a ranked album ★'));
+  if (st.canon) parts.push(T('results.ranked'));
   const bySub = {};
   list.forEach(a => a.subs.forEach(s => (bySub[s] = bySub[s] || new Set()).add(a.id)));
   // sous-genres affichés jusqu'à environ resultLimit artistes, puis bouton pour la suite : un filtre large reste rapide
   const subs = DB.subgenres.filter(s => bySub[s.id]); let n = 0, k = 0;
   while (k < subs.length && n < resultLimit) n += bySub[subs[k++].id].size;
   const rest = subs.slice(k).reduce((m, s) => m + bySub[s.id].size, 0);
-  return `<h2>${T('Recherche filtrée', 'Filtered search')}</h2><div class="sub-t">${esc(parts.join(' · '))} — ${list.length} ${T(list.length > 1 ? 'artistes' : 'artiste', list.length === 1 ? 'artist' : 'artists')}</div>
-   ${list.length ? '' : `<p class="empty">${T('Aucun artiste ne correspond à ces filtres.', 'No artist matches these filters.')}</p>`}
+  return `<h2>${T('common.filtered_search')}</h2><div class="sub-t">${esc(parts.join(' · '))} — ${nArt(list.length)}</div>
+   ${list.length ? '' : `<p class="empty">${T('results.none')}</p>`}
    ${subs.slice(0, k).map(s => `<h3>${sLink(s.id)} <small>· ${esc(F[s.family].name)}</small></h3>
      ${artistTable(s.artists.filter(id => bySub[s.id].has(id)).map(id => A[id]), s.id)}`).join('')}
-   ${rest ? `<div class="more"><button class="btn" id="resMore">${T(`Afficher la suite (${subs.length - k} sous-genres)`, `Show more (${subs.length - k} subgenres)`)}</button></div>` : ''}`;
+   ${rest ? `<div class="more"><button class="btn" id="resMore">${T('results.show_more', { n: subs.length - k })}</button></div>` : ''}`;
 }
 function famPage(id) {
   const f = F[id]; if (!f) return notFound();
@@ -622,15 +627,15 @@ function famPage(id) {
   const sales = new Set(DB.charts.lists.filter(l => l.sales).map(l => l.id)), crit = x => (x.c || []).filter(c => !sales.has(c.replace(/ #\d+$/, '')));
   all.forEach(a => a.albums.forEach(x => { const c = crit(x); if (c.length) albs.push({ a, x, n: c.length, best: Math.min(...c.map(c => +c.split('#')[1] || 999)) }); }));
   albs.sort((p, q) => q.n - p.n || p.best - q.best);
-  return `<div class="crumb"><a href="#/">${T('Accueil', 'Home')}</a> › ${esc(f.name)}</div><h2>${esc(f.name)}</h2>
-   <div class="sub-t">${T('Portail', 'Portal')} · ${f.subs.length} ${T('sous-genres', 'subgenres')} · ${Object.keys(pos).length} ${T('artistes', 'artists')}</div>
-   <div class="clip"><p class="lead">${T('Sous-genres : ', 'Subgenres: ')}${f.subs.map(sLink).join(' · ')}.</p></div>
-   <h3>${T('Artistes clés', 'Key artists')} <small>· ${T('tous sous-genres confondus', 'all subgenres')}</small></h3>
+  return `<div class="crumb"><a href="#/">${T('common.home')}</a> › ${esc(f.name)}</div><h2>${esc(f.name)}</h2>
+   <div class="sub-t">${T('family.portal')} · ${T('common.n_subgenres', { n: f.subs.length })} · ${nArt(Object.keys(pos).length)}</div>
+   <div class="clip"><p class="lead">${T('family.subgenres_list', { list: f.subs.map(sLink).join(' · ') })}</p></div>
+   <h3>${T('family.key_artists')} <small>· ${T('family.all_subgenres')}</small></h3>
    ${artistTable(top, a => pos[a.id].sid, 'sub')}
-   ${albs.length ? `<h3>${T('Albums les plus cités par la critique', 'Albums most cited by critics')} <small>· ${esc(DB.charts.publishers.join(', '))}</small></h3>
+   ${albs.length ? `<h3>${T('family.most_cited_albums')} <small>· ${esc(DB.charts.publishers.join(', '))}</small></h3>
    <ol class="al">${albs.slice(0, 10).map(o => `<li><i>${esc(o.x.t)}</i> (${o.x.y}) — ${aLink(o.a)}${o.x.c.map(ctag).join(' ')}${listen(o.a, o.x)}</li>`).join('')}</ol>` : ''}
-   <h3>${T('Sous-genres', 'Subgenres')}</h3>
-   <table class="wt"><tr><th>${T('Sous-genre', 'Subgenre')}</th><th>${T('Période', 'Period')}</th><th>Description</th><th>${T('Artistes clés', 'Key artists')}</th></tr>${f.subs.map(sid => { const s = S[sid]; const ar = s.artists.map(x => A[x]).filter(a => pass(a));
+   <h3>${T('family.subgenres')}</h3>
+   <table class="wt"><tr><th>${T('common.subgenre')}</th><th>${T('common.period')}</th><th>${T('common.description')}</th><th>${T('family.key_artists')}</th></tr>${f.subs.map(sid => { const s = S[sid]; const ar = s.artists.map(x => A[x]).filter(a => pass(a));
      return `<tr><td class="t">${sLink(sid)}</td><td class="nowrap">${esc(s.era)}</td><td>${esc(s.desc)}</td><td>${ar.slice(0, 4).map(aLink).join(', ') || '<span class="meta">—</span>'}</td></tr>`; }).join('')}</table>`;
 }
 function subPage(id) {
@@ -645,26 +650,26 @@ function subPage(id) {
   const cc = {}; ar.forEach(a => cc[a.country] = (cc[a.country] || 0) + 1);
   const topC = Object.entries(cc).sort((a, b) => b[1] - a[1]).slice(0, 3).map(e => countryF(e[0]));
   const ns = { f: 0, x: 0, m: 0, n: 0, u: 0 }; ar.forEach(a => ns[sexOf(a)]++);
-  return `<div class="crumb"><a href="#/">${T('Accueil', 'Home')}</a> › <a href="#/f/${f.id}">${esc(f.name)}</a> › ${esc(s.name)}</div>
-  <h2>${esc(s.name)}</h2><div class="sub-t">${T('Sous-genre', 'Subgenre')} · ${esc(f.name)}</div>
+  return `<div class="crumb"><a href="#/">${T('common.home')}</a> › <a href="#/f/${f.id}">${esc(f.name)}</a> › ${esc(s.name)}</div>
+  <h2>${esc(s.name)}</h2><div class="sub-t">${T('common.subgenre')} · ${esc(f.name)}</div>
   <table class="infobox"><caption>${esc(s.name)}</caption>
-   <tr><th>${T('Famille', 'Family')}</th><td><a href="#/f/${f.id}">${esc(f.name)}</a></td></tr>
-   <tr><th>${T('Période', 'Period')}</th><td>${esc(s.era)}</td></tr>
-   <tr><th>${T('Origines', 'Origins')}</th><td>${topC.join(', ')}</td></tr>
-   <tr><th>${T('Artistes', 'Artists')}</th><td>${ar.length}</td></tr>
-   <tr><th>Composition</th><td>${['f', 'x', 'm', 'n', 'u'].filter(k => ns[k]).map(k => `${ns[k]} <span class="sx s-${k}">${ICO[k]}</span>`).join(' · ')}</td></tr>
-   ${related.length ? `<tr><td colspan="2" class="hd">${T('Sous-genres voisins', 'Neighbouring subgenres')}</td></tr><tr><td colspan="2">${related.map(sLink).join(' · ')}</td></tr>` : ''}
+   <tr><th>${T('common.family')}</th><td><a href="#/f/${f.id}">${esc(f.name)}</a></td></tr>
+   <tr><th>${T('common.period')}</th><td>${esc(s.era)}</td></tr>
+   <tr><th>${T('subgenre.origins')}</th><td>${topC.join(', ')}</td></tr>
+   <tr><th>${T('common.artists')}</th><td>${ar.length}</td></tr>
+   <tr><th>${T('common.composition')}</th><td>${['f', 'x', 'm', 'n', 'u'].filter(k => ns[k]).map(k => `${ns[k]} <span class="sx s-${k}">${ICO[k]}</span>`).join(' · ')}</td></tr>
+   ${related.length ? `<tr><td colspan="2" class="hd">${T('subgenre.neighbouring_subgenres')}</td></tr><tr><td colspan="2">${related.map(sLink).join(' · ')}</td></tr>` : ''}
   </table>
   <p class="lead"><b>${esc(s.name)}</b> (${esc(s.era)}) — ${esc(s.desc)}</p>
-  <h3>${T('Discographie de base', 'Core discography')}</h3>
-  <p class="hat">${T('Un album par artiste, pour entrer dans la scène.', 'One album per artist, to get into the scene.')}</p>
+  <h3>${T('subgenre.core_discography')}</h3>
+  <p class="hat">${T('subgenre.core_discography_note')}</p>
   <ol class="al">${shown.slice(0, 8).filter(a => a.albums[0]).map(a => `<li>${albumTxt(pickOf(a, id))} — ${aLink(a)}${listen(a, pickOf(a, id))}</li>`).join('')}</ol>
-  <h3>${T('Artistes incontournables', 'Essential artists')}${shown.length !== ar.length ? ` <small>· ${shown.length}/${ar.length} ${T('avec les filtres', 'with the filters')}</small>` : ''}</h3>
+  <h3>${T('subgenre.essential_artists')}${shown.length !== ar.length ? ` <small>· ${T('subgenre.shown_with_filters', { shown: shown.length, total: ar.length })}</small>` : ''}</h3>
   ${artistTable(shown, id)}
-  <h3>${T('Voir aussi', 'See also')}</h3>
-  <p>${T('Dans la famille', 'In the')} <a href="#/f/${f.id}">${esc(f.name)}</a>${T(' : ', ' family: ')}${f.subs.filter(x => x !== id).map(sLink).join(' · ')}</p>`;
+  <h3>${T('subgenre.see_also')}</h3>
+  <p>${T('subgenre.see_also_family', { family: `<a href="#/f/${f.id}">${esc(f.name)}</a>`, list: f.subs.filter(x => x !== id).map(sLink).join(' · ') })}</p>`;
 }
-const WHY = () => ({ e: T('lien éditorial', 'editorial link'), s: T('même scène', 'same scene') });
+const WHY = () => ({ e: T('related.editorial_link'), s: T('related.same_scene') });
 function artistPage(id) {
   const a = A[id]; if (!a) return notFound();
   const sims = a.sim.map(([b, why]) => ({ a: A[b], why })).filter(x => pass(x.a));
@@ -677,22 +682,22 @@ function artistPage(id) {
   const albLi = x => `<li class="${albumFilter() && !albumOk(x) ? 'dim' : ''}">${albumTxt(x)}${(x.c || []).map(ctag).join(' ')}${listen(a, x)}</li>`;
   const ed = a.albums.filter(x => !x.ch), chA = a.albums.filter(x => x.ch);
   const start = ed.length ? ed : chA.slice(0, 3), more = ed.length ? chA : chA.slice(3);
-  return `<div class="crumb"><a href="#/">${T('Accueil', 'Home')}</a> › <a href="#/f/${s0.family}">${esc(F[s0.family].name)}</a> › ${sLink(s0.id)} › ${esc(a.name)}</div>
-  <h2>${esc(a.name)}</h2><div class="sub-t">${T('Fiche artiste', 'Artist page')}</div>
+  return `<div class="crumb"><a href="#/">${T('common.home')}</a> › <a href="#/f/${s0.family}">${esc(F[s0.family].name)}</a> › ${sLink(s0.id)} › ${esc(a.name)}</div>
+  <h2>${esc(a.name)}</h2><div class="sub-t">${T('artist.artist_page')}</div>
   <table class="infobox"><caption>${esc(a.name)}</caption>
-   <tr><td colspan="2" class="hd">${T('Informations générales', 'General information')}</td></tr>
-   <tr><th>${T('Origine', 'Origin')}</th><td>${countryF(a.country)}</td></tr>
-   ${a.type ? `<tr><th>Type</th><td>${typeName(a.type)}</td></tr>` : ''}
-   <tr><th>Composition</th><td>${sexSym(a)} ${sexTitle(a)}</td></tr>
-   ${a.begin ? `<tr><th>${a.type === 'Person' ? T('Naissance', 'Born') : T('Actif depuis', 'Active since')}</th><td>${a.begin}</td></tr>` : ''}
-   <tr><th>Genres</th><td>${a.subs.map(sLink).join('<br>')}</td></tr>
-   <tr><th>${fams.length > 1 ? T('Familles', 'Families') : T('Famille', 'Family')}</th><td>${fams.map(x => `<a href="#/f/${x}">${esc(F[x].name)}</a>`).join(', ')}</td></tr>
+   <tr><td colspan="2" class="hd">${T('artist.general_information')}</td></tr>
+   <tr><th>${T('common.origin')}</th><td>${countryF(a.country)}</td></tr>
+   ${a.type ? `<tr><th>${T('artist.type')}</th><td>${typeName(a.type)}</td></tr>` : ''}
+   <tr><th>${T('common.composition')}</th><td>${sexSym(a)} ${sexTitle(a)}</td></tr>
+   ${a.begin ? `<tr><th>${a.type === 'Person' ? T('artist.born') : T('artist.active_since')}</th><td>${a.begin}</td></tr>` : ''}
+   <tr><th>${T('artist.genres')}</th><td>${a.subs.map(sLink).join('<br>')}</td></tr>
+   <tr><th>${fams.length > 1 ? T('artist.families') : T('common.family')}</th><td>${fams.map(x => `<a href="#/f/${x}">${esc(F[x].name)}</a>`).join(', ')}</td></tr>
   </table>
-  <p class="lead"><b>${esc(a.name)}</b> ${T(`est ${kind(a)} (${esc(country(a.country))}), figure ${a.subs.length > 1 ? 'des scènes' : 'de la scène'} ${listFr(a.subs.map(sLink))}.`, `is ${kind(a)} (${esc(country(a.country))}), a key name in the ${listFr(a.subs.map(sLink))} scene${a.subs.length > 1 ? 's' : ''}.`)}</p>
-  <h3>${T('Par où commencer', 'Where to start')}</h3>
+  <p class="lead"><b>${esc(a.name)}</b> ${T(isGroup(a) ? 'artist.lead_band' : a.g === 'f' ? 'artist.lead_woman' : 'artist.lead_man', { n: a.subs.length, country: esc(country(a.country)), scenes: andList(a.subs.map(sLink)) })}</p>
+  <h3>${T('artist.where_to_start')}</h3>
   <ol class="al">${start.concat(more).map(albLi).join('')}</ol>
-  ${near.length ? `<h3>${T('Artistes proches', 'Related artists')}</h3>${inl(near.map(x => `${aLink(x.a)} <small title="${esc(x.why.split('').map(w => WHY()[w]).join(' + '))}">(${esc(S[x.a.subs[0]].name)})</small>`))}` : ''}
-  ${scene.length ? `<h3>${T('Même scène', 'Same scene')}</h3>${inl(scene.map(x => `${aLink(x.a)} <small>(${esc(country(x.a.country))})</small>`))}` : ''}`;
+  ${near.length ? `<h3>${T('artist.related_artists')}</h3>${inl(near.map(x => `${aLink(x.a)} <small title="${esc(x.why.split('').map(w => WHY()[w]).join(' + '))}">(${esc(S[x.a.subs[0]].name)})</small>`))}` : ''}
+  ${scene.length ? `<h3>${T('artist.same_scene')}</h3>${inl(scene.map(x => `${aLink(x.a)} <small>(${esc(country(x.a.country))})</small>`))}` : ''}`;
 }
 
 function render() {
@@ -715,28 +720,27 @@ function render() {
   else if (h === '#/') html = home();
   else html = notFound();  // route inconnue (en ligne, une adresse inconnue n'a pas de page : 404.html)
   const fl = [];
-  const or = T(' ou ', ' or ');
-  if (st.sty.length) fl.push(T('styles : ', 'styles: ') + esc(styTxt()));
-  if (st.country.length) fl.push(T('pays : ', 'country: ') + esc(st.country.map(country).join(or)));
-  if (st.sex.length) fl.push(T('composition : ', 'composition: ') + st.sex.map(k => sexName(k) + ' ' + `<span class="sx">${ICO[k]}</span>`).join(or));
+  if (st.sty.length) fl.push(T('filters.banner_styles', { v: esc(styTxt()) }));
+  if (st.country.length) fl.push(T('filters.banner_countries', { n: st.country.length, v: esc(orList(st.country.map(country))) }));
+  if (st.sex.length) fl.push(T('filters.banner_composition', { v: orList(st.sex.map(k => sexName(k) + ' ' + `<span class="sx">${ICO[k]}</span>`)) }));
   if (st.dec.length) fl.push(esc(decTxt()));
-  if (st.canon) fl.push(T('album classé ★', 'ranked album ★'));
-  const banner = fl.length ? `<div class="filt">${T('Filtres actifs', 'Active filters')} — ${fl.join(' · ')} · <a href="#" id="clearf">${T('effacer', 'clear')}</a></div>` : '';
+  if (st.canon) fl.push(T('filters.banner_ranked'));
+  const banner = fl.length ? `<div class="filt">${T('filters.active')} — ${fl.join(' · ')} · <a href="#" id="clearf">${T('filters.clear')}</a></div>` : '';
   const fam = kind === 'a' && A[key] ? S[A[key].subs[0]].family : kind === 'g' && S[key] ? S[key].family
     : kind === 'f' && F[key] ? key : null;
   setFam($('#main'), fam);
   // titre de l'onglet : nom de la page affichée
-  const ttl = kind ? ({ a: A, g: S, f: F }[kind][key]?.name || T('Page introuvable', 'Page not found'))
-    : h.startsWith('#/classements') ? T('Classement des albums', 'Album ranking')
-    : h.startsWith('#/a-propos') ? T('À propos', 'About') : h === '#/api' ? 'API' : h === '#/map' ? T('Carte du monde', 'World map')
-    : h !== '#/' ? T('Page introuvable', 'Page not found')
-    : anyFilter() ? T('Recherche filtrée', 'Filtered search') : null;
+  const ttl = kind ? ({ a: A, g: S, f: F }[kind][key]?.name || T('page.not_found'))
+    : h.startsWith('#/classements') ? T('common.album_ranking')
+    : h.startsWith('#/a-propos') ? T('common.about') : h === '#/api' ? 'API' : h === '#/map' ? T('common.world_map')
+    : h !== '#/' ? T('page.not_found')
+    : anyFilter() ? T('common.filtered_search') : null;
   document.title = (ttl ? ttl + ' — ' : '') + 'Musica Incognita';
   // pied de page : signature, puis liens gris vers les pages annexes et le dépôt, séparés par des barres
-  const footL = [['#/a-propos', T('À propos', 'About')], ['#/classements', T('Classement des albums', 'Album ranking')], ['#/map', T('Carte', 'Map')], ['#/api', 'API']]
+  const footL = [['#/a-propos', T('common.about')], ['#/classements', T('common.album_ranking')], ['#/map', T('common.map')], ['#/api', 'API']]
     .map(([u, t]) => `<a href="${u}">${t}</a>`).concat(ext(REPO, 'GitHub'));
   $('#main').innerHTML = '<div class="w">' + banner + html + `<footer class="foot"><div>Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div>
-  <nav class="foot-nav" aria-label="${T('Pied de page', 'Footer')}">${footL.join('<span aria-hidden="true">|</span>')}</nav></footer></div>`;
+  <nav class="foot-nav" aria-label="${T('page.footer')}">${footL.join('<span aria-hidden="true">|</span>')}</nav></footer></div>`;
   // en-tête de page (fil d'Ariane, titre, sous-titre) dans un bandeau teinté ; tableaux dans un cadre défilant
   const w = $('#main .w'), h2 = w.querySelector(':scope>h2');
   if (h2) { const ph = document.createElement('div'); ph.className = 'ph'; const cr = w.querySelector(':scope>.crumb'), su = h2.nextElementSibling;
@@ -745,8 +749,8 @@ function render() {
   document.querySelectorAll('.sx:empty').forEach(e => e.innerHTML = ICO[e.className.match(/s-(\w)/)[1]]);
   w.querySelectorAll('.clip').forEach(c => { const li = [...c.querySelectorAll('li')];
     if (li.length ? new Set(li.map(l => l.offsetTop)).size <= 2 : c.scrollHeight <= c.clientHeight + 2) { c.classList.add('fits'); return; }
-    const b = document.createElement('button'); b.className = 'all'; b.textContent = T('Afficher tout', 'Show all');
-    b.onclick = () => { const o = c.classList.toggle('open'); b.textContent = o ? T('Réduire', 'Show less') : T('Afficher tout', 'Show all'); }; c.after(b); });
+    const b = document.createElement('button'); b.className = 'all'; b.textContent = T('page.show_all');
+    b.onclick = () => { const o = c.classList.toggle('open'); b.textContent = o ? T('common.show_less') : T('page.show_all'); }; c.after(b); });
   if (h === '#/map') mountMap();
   rowsObs.disconnect(); w.querySelectorAll('[data-rows]').forEach(c => rowsObs.observe(c));  // premier appel immédiat : rowsClip
   fillSelects(); tree(); saveUrl(); fixLinks($('#main')); fixLinks($('#tree'));
@@ -757,7 +761,7 @@ function render() {
     [...t.rows].slice(1).forEach(r => [...r.cells].forEach((c, i) => c.dataset.l = hd[i] || '')); });
   const nf = st.country.length + st.dec.length + st.sex.length + st.sty.length + (st.canon ? 1 : 0);
   $('#menu .badge').textContent = nf || '';
-  $('#menu').setAttribute('aria-label', T('Filtres', 'Filters') + (nf ? ` (${nf})` : ''));
+  $('#menu').setAttribute('aria-label', T('common.filters') + (nf ? ` (${nf})` : ''));
   const rm = $('#resMore'); if (rm) rm.onclick = () => { const y = window.scrollY; resultLimit += 300; render(); window.scrollTo(0, y); };
   const cm = $('#chartMore'); if (cm) cm.onclick = () => { const y = window.scrollY; chartLimit += 100; render(); window.scrollTo(0, y); };
   const c = $('#clearf'); if (c) c.onclick = e => { e.preventDefault(); $('#reset').click(); };
@@ -803,7 +807,7 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape' && document.b
 function focusPage() { const h = $('#main h2'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); } }
 // ordinateur : colonne des filtres repliable (menu burger), état mémorisé
 function sideState(off) { document.body.classList.toggle('side-off', off); const b = $('#burger'); b.setAttribute('aria-expanded', !off);
-  b.dataset.frTitle = off ? 'Afficher les filtres' : 'Masquer les filtres'; b.dataset.enTitle = off ? 'Show filters' : 'Hide filters'; b.title = T(b.dataset.frTitle, b.dataset.enTitle); }
+  b.dataset.i18nTitle = off ? 'side.show_filters' : 'side.hide_filters'; b.title = T(b.dataset.i18nTitle); }
 sideState(store.get('mi-side') === 'off');
 // ouverture et fermeture animées : largeur de la colonne avant et après le changement, puis transition de l'une à l'autre
 // (la colonne de la grille suit, le contenu de la page glisse) ; contenu des filtres en fondu à l'ouverture
@@ -824,13 +828,16 @@ $('#close').onclick = $('#ov').onclick = () => drawer(false, true);
 const IDX = [];
 function buildIdx() { IDX.length = 0;
 DB.artists.forEach(a => { IDX.push({ k: norm(a.name), h: '#/a/' + a.id, l: `${esc(a.name)} <span class="meta">· ${esc(S[a.subs[0]].name)}</span>` });
-  a.albums.forEach(x => IDX.push({ k: norm(x.t), h: '#/a/' + a.id, l: `${esc(x.t)} <span class="meta">· ${T('album de', 'album by')} ${esc(a.name)}</span>`, w: 1 })); });
-DB.subgenres.forEach(s => IDX.push({ k: norm(s.name), h: '#/g/' + s.id, l: `<b>${esc(s.name)}</b> <span class="meta">· ${T('sous-genre', 'subgenre')} (${esc(F[s.family].name)})</span>`, w: -1 }));
-DB.families.forEach(f => IDX.push({ k: norm(f.name), h: '#/f/' + f.id, l: `<b>${esc(f.name)}</b> <span class="meta">· ${T('famille', 'family')}</span>`, w: -2 })); }
+  a.albums.forEach(x => IDX.push({ k: norm(x.t), h: '#/a/' + a.id, l: `${esc(x.t)} <span class="meta">· ${T('search.album_by', { artist: esc(a.name) })}</span>`, w: 1 })); });
+DB.subgenres.forEach(s => IDX.push({ k: norm(s.name), h: '#/g/' + s.id, l: `<b>${esc(s.name)}</b> <span class="meta">· ${T('search.subgenre')} (${esc(F[s.family].name)})</span>`, w: -1 }));
+DB.families.forEach(f => IDX.push({ k: norm(f.name), h: '#/f/' + f.id, l: `<b>${esc(f.name)}</b> <span class="meta">· ${T('search.family')}</span>`, w: -2 })); }
 buildIdx();
 // changement de langue : pas de rechargement, la page est recalculée
-document.querySelectorAll('.lsw button').forEach(b => b.onclick = () => { if (b.dataset.l === LANG) return;
-  LANG = b.dataset.l; store.set('mi-lang', LANG); applyLang(); buildIdx(); render(); paintTheme(); });
+// changement de langue : son fichier chargé (une fois), puis la page retraduite sans rechargement
+$('.lsw').addEventListener('click', e => { const l = e.target.closest('button[data-l]')?.dataset.l;
+  if (!l || l === LANG) return;
+  loadLang(l).then(() => { LANG = l; store.set('mi-lang', LANG); applyLang(); buildIdx(); render(); paintTheme(); })
+    .catch(() => { /* fichier de langue injoignable (hors ligne) : la langue actuelle reste */ }); });
 // mode jour / nuit : suit le système tant qu'on n'a pas choisi ; le choix est mémorisé (mi-theme)
 const darkMq = matchMedia('(prefers-color-scheme: dark)');
 const curTheme = () => document.documentElement.dataset.theme || (darkMq.matches ? 'dark' : 'light');
@@ -839,7 +846,7 @@ function paintTheme() {
     svg = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
   b.innerHTML = dark ? svg('<circle cx="12" cy="12" r="4"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2M5.3 5.3l1.4 1.4M17.3 17.3l1.4 1.4M5.3 18.7l1.4-1.4M17.3 6.7l1.4-1.4"/>')
     : svg('<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>');
-  b.title = dark ? T('Passer en mode jour', 'Switch to light mode') : T('Passer en mode nuit', 'Switch to dark mode');
+  b.title = dark ? T('theme.to_light') : T('theme.to_dark');
   b.setAttribute('aria-label', b.title);
   // barre du navigateur (mobile) : les deux <meta name="theme-color"> suivent le système ; thème choisi au bouton :
   // tous deux prennent la couleur de ce thème (couleurs d'origine gardées dans data-c)
@@ -859,7 +866,7 @@ $('#q').addEventListener('input', e => {
   const r = IDX.map(x => ({ x, i: x.k.indexOf(q) })).filter(o => o.i >= 0)
     .sort((a, b) => (a.i === 0 ? 0 : 1) - (b.i === 0 ? 0 : 1) || (a.x.w || 0) - (b.x.w || 0) || a.x.k.length - b.x.k.length).slice(0, 12);
   sel = 0;
-  $('#sugg').innerHTML = r.map((o, i) => `<a href="${o.x.h}" id="sugg-${i}" role="option" aria-selected="${!i}" class="${i ? '' : 'on'}">${o.x.l}</a>`).join('') || `<a class="meta">${T('Aucun résultat', 'No results')}</a>`;
+  $('#sugg').innerHTML = r.map((o, i) => `<a href="${o.x.h}" id="sugg-${i}" role="option" aria-selected="${!i}" class="${i ? '' : 'on'}">${o.x.l}</a>`).join('') || `<a class="meta">${T('common.no_results')}</a>`;
   fixLinks($('#sugg')); $('#sugg').classList.add('open'); $('#q').setAttribute('aria-expanded', 'true');
   if (r.length) $('#q').setAttribute('aria-activedescendant', 'sugg-0'); else $('#q').removeAttribute('aria-activedescendant');
 });

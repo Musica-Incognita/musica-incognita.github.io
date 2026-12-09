@@ -8,7 +8,7 @@ construction par build.py, à partir de data/db.json. Aucun code ne tourne côt�
   /api/artists/<id>.json        un artiste : albums, classements, sous-genres, artistes proches, identifiant MusicBrainz
   /api/charts.json              les listes de classements et le classement agrégé des albums
 
-Format décrit dans docs/api.md. Clés en anglais ; textes en {"fr": …, "en": …}. Toute modification du format
+Format décrit dans docs/api.md. Clés en anglais ; textes en {"fr": …, "en": …} (une clé par langue des données). Toute modification du format
 incrémente VERSION."""
 import json
 import re
@@ -31,24 +31,25 @@ def alias_path(route):
 
 def build_api(db, site_url):
     """Ressources de l'API : {chemin relatif à /api/ : objet JSON}."""
-    en = db["en"]
+    # textes traduits : une clé par langue des données (« fr », langue des seeds, puis data/i18n/<code>.json), traduction
+    # manquante = texte des seeds
+    tr = db["i18n"]
+    multi = lambda src, get: {"fr": src, **{c: get(t) if get(t) is not None else src for c, t in tr.items()}}
     fam_by, sub_by, art_by = ({x["id"]: x for x in db[k]} for k in ("families", "subgenres", "artists"))
     lists = {x["id"]: x for x in db["charts"]["lists"]}
     countries = dict(db["countries"]) if not isinstance(db["countries"], dict) else db["countries"]
 
     def fam_name(i):
-        return {"fr": fam_by[i]["name"], "en": en["families"].get(i, fam_by[i]["name"])}
+        return multi(fam_by[i]["name"], lambda t: t["families"].get(i))
 
     def sub_name(i):
-        return {"fr": sub_by[i]["name"], "en": en["subgenres"].get(i, [sub_by[i]["name"]])[0]}
+        return multi(sub_by[i]["name"], lambda t: (t["subgenres"].get(i) or [None])[0])
 
     def country(c):
-        return {"code": c, "fr": countries.get(c, c), "en": en["countries"].get(c, countries.get(c, c))}
+        return {"code": c, **multi(countries.get(c, c), lambda t: t["countries"].get(c))}
 
     def chart_name(lid):
-        e = en["charts"].get(lid)
-        l = lists[lid]
-        return {"fr": l["short"], "en": e[1] if e else l["short"]}
+        return multi(lists[lid]["short"], lambda t: (t["charts"].get(lid) or [None, None])[1])
 
     def rank(tag):  # « RS500 #12 » -> {"list": "RS500", "name": …, "position": 12}
         m = re.fullmatch(r"(.*) #(\d+)", tag)
@@ -86,7 +87,7 @@ def build_api(db, site_url):
             "id": s["id"], "name": sub_name(s["id"]), "url": page(f"g/{s['id']}"),
             "family": {"id": s["family"], "name": fam_name(s["family"]), "api": ref("families", s["family"])},
             "era": s.get("era"),
-            "description": {"fr": s.get("desc"), "en": (en["subgenres"].get(s["id"], [None, None]) + [None])[1]},
+            "description": {"fr": s.get("desc"), **{c: (t["subgenres"].get(s["id"], [None, None]) + [None])[1] for c, t in tr.items()}},
             "artists": [dict(art_short(art_by[i]), **({"album": art_by[i]["albums"][picks[i]]["t"]} if i in picks else {}))
                         for i in s["artists"]],
         }
@@ -97,7 +98,7 @@ def build_api(db, site_url):
                            "artists": len(sub_by[s]["artists"]), "api": ref("subgenres", s)} for s in f["subs"]],
         }
     out["charts.json"] = {
-        "lists": [{"id": l["id"], "name": {"fr": l["name"], "en": (en["charts"].get(l["id"]) or [l["name"]])[0]},
+        "lists": [{"id": l["id"], "name": multi(l["name"], lambda t, i=l["id"]: (t["charts"].get(i) or [None])[0]),
                    "short": chart_name(l["id"]), "url": l.get("u"), "entries": l.get("n"), "sales": bool(l.get("sales"))}
                   for l in db["charts"]["lists"]],
         "albums": [{"rank": g["r"], "title": g["t"], "artist": g.get("ar"), "year": g.get("y"),

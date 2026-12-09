@@ -15,6 +15,23 @@ OVERRIDES = ROOT / "data" / "overrides.json"
 REPORTS = ROOT / "data" / "reports"  # rapports de contrôle (versionnés, non publiés)
 SITE = ROOT / "_site"  # site construit, hors git
 SITE_URL = "https://musica-incognita.github.io"
+# Langues : une par fichier src/i18n/<code>.json (textes de l'interface, par clé ; "_lang" : nom et locale) ; les noms
+# des familles, sous-genres, pays et classements sont dans data/i18n/<code>.json, sauf pour la langue des seeds.
+DEFAULT_LANG = "en"  # langue par défaut : aperçus des liens, textes écrits dans les pages, clés manquantes ailleurs
+DATA_LANG = "fr"     # langue des seeds (données) : pas de data/i18n/fr.json
+I18N_KINDS = ("families", "subgenres", "countries", "charts")
+
+
+def ui_languages():
+    """{code: {"_lang": {name, locale}, clé: texte}} pour chaque src/i18n/<code>.json, langue par défaut en tête."""
+    langs = {f.stem: json.loads(f.read_text(encoding="utf-8")) for f in sorted((ROOT / "src" / "i18n").glob("*.json"))}
+    assert DEFAULT_LANG in langs and DATA_LANG in langs, sorted(langs)
+    return {DEFAULT_LANG: langs.pop(DEFAULT_LANG), **langs}
+
+
+def data_translations():
+    """{code: {families|subgenres|countries|charts: {id: traduction}}} pour chaque data/i18n/<code>.json."""
+    return {f.stem: json.loads(f.read_text(encoding="utf-8")) for f in sorted((ROOT / "data" / "i18n").glob("*.json"))}
 # Site personnel, partagé à des proches : pas d'indexation par les moteurs de recherche (choix de l'utilisateur).
 # Les robots des moteurs sont exclus nommément ; les autres (robots d'aperçu de liens des messageries et réseaux, dont
 # certains respectent robots.txt) restent autorisés pour que les liens partagés gardent leur aperçu. Chaque page porte
@@ -678,7 +695,7 @@ def clip(text, n=200):
 def pages(db):
     """Une page HTML par adresse du site, pour l'aperçu des liens partagés et les moteurs de recherche : route (#/…),
     titre, titre d'aperçu, description et image (une par famille, sinon l'image générale), en anglais."""
-    en, F = db["en"], {f["id"]: f for f in db["families"]}
+    en, F = db["i18n"][DEFAULT_LANG], {f["id"]: f for f in db["families"]}
     S, A = {s["id"]: s for s in db["subgenres"]}, {a["id"]: a for a in db["artists"]}
     fam = lambda i: en["families"].get(i, F[i]["name"])
     sub = lambda i: en["subgenres"].get(i, [S[i]["name"]])[0]
@@ -754,14 +771,34 @@ def write_site(payload, db):
         "app.js": app_js.replace("/*__WORLDJS__*/", f"/assets/world.js?v={world}"),
         "db.js": "window.MI_DB = " + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\n",
     }
+    # une langue = assets/i18n/<code>.js : textes de l'interface (clés manquantes prises dans la langue par défaut) et
+    # noms des données (manquants : ceux de la langue par défaut, sinon ceux des seeds, gardés par app.js)
+    langs, ui = ui_languages(), {}
+    for code, d in langs.items():
+        ui[code] = {**{k: v for k, v in langs[DEFAULT_LANG].items() if k != "_lang"}, **{k: v for k, v in d.items() if k != "_lang"}}
+        tr = {} if code == DATA_LANG else {k: {**db["i18n"].get(DEFAULT_LANG, {}).get(k, {}), **db["i18n"].get(code, {}).get(k, {})}
+                                            for k in I18N_KINDS}
+        pack = {"name": d["_lang"]["name"], "locale": d["_lang"]["locale"], "ui": ui[code],
+                "data": {k: tr.get(k, {}) for k in I18N_KINDS}}
+        files[f"i18n/{code}.js"] = (f"(window.MI_I18N = window.MI_I18N || {{}})[{json.dumps(code)}] = "
+                                    + json.dumps(pack, ensure_ascii=False, separators=(",", ":")) + ";\n")
+    (out / "i18n").mkdir()
     ver = {}
     for name, text in files.items():
         (out / name).write_text(text, encoding="utf-8")
         ver[name] = hashlib.sha1(text.encode("utf-8")).hexdigest()[:8]
-    tpl = (src / "index.html").read_text(encoding="utf-8")
-    for mark, name in (("/*__CSS__*/", "app.css"), ("/*__APPJS__*/", "app.js"), ("/*__DBJS__*/", "db.js")):
+    asset = lambda name: f"/assets/{name}?v={ver[name]}"
+    lang_js = (src / "lang.js").read_text(encoding="utf-8").strip()
+    boot = {"def": DEFAULT_LANG, "langs": {c: {"name": d["_lang"]["name"], "src": asset(f"i18n/{c}.js")} for c, d in langs.items()},
+            "db": asset("db.js"), "app": asset("app.js")}
+    tpl = fill_i18n((src / "index.html").read_text(encoding="utf-8"), ui[DEFAULT_LANG])
+    locale_og = lambda c: langs[c]["_lang"]["locale"].replace("-", "_")
+    og_locales = "\n".join([f'<meta property="og:locale" content="{locale_og(DEFAULT_LANG)}">']
+                           + [f'<meta property="og:locale:alternate" content="{locale_og(c)}">' for c in langs if c != DEFAULT_LANG])
+    for mark, val in (("/*__CSS__*/", asset("app.css")), ("/*__BOOT__*/", json.dumps(boot, ensure_ascii=False)),
+                      ("/*__LANGJS__*/", lang_js), ("__OGLOCALES__", og_locales), ("__LANG__", DEFAULT_LANG)):
         assert tpl.count(mark) == 1, mark
-        tpl = tpl.replace(mark, f"/assets/{name}?v={ver[name]}")
+        tpl = tpl.replace(mark, val)
     urls, written = [], {}
     for p in pages(db):
         path = p["route"][1:].strip("/")  # "" pour l'accueil, "a/the-beatles"…
@@ -783,9 +820,18 @@ def write_site(payload, db):
         dest.write_text(written[new], encoding="utf-8")
     (SITE / "robots.txt").write_text(ROBOTS, encoding="utf-8")
     # page 404 de GitHub Pages : servie à n'importe quelle profondeur, d'où les chemins absolus
+    # textes dans la langue par défaut, et ceux de chaque langue pour le script de la page (src/lang.js choisit)
     p404 = (src / "404.html").read_text(encoding="utf-8")
-    assert p404.count("/*__CSS__*/") == 1
-    (SITE / "404.html").write_text(p404.replace("/*__CSS__*/", f"/assets/app.css?v={ver['app.css']}"), encoding="utf-8")
+    keys = set(re.findall(r'data-i18n(?:-aria-label)?="([\w.]+)"', p404))
+    title = lambda c: f"{ui[c]['page.not_found']} — Musica Incognita"
+    boot = {"def": DEFAULT_LANG, "langs": {c: {"name": d["_lang"]["name"]} for c, d in langs.items()},
+            "text": {c: {"title": title(c), **{k: ui[c][k] for k in sorted(keys)}} for c in langs}}
+    p404 = fill_i18n(p404, ui[DEFAULT_LANG])
+    for mark, val in (("/*__CSS__*/", asset("app.css")), ("/*__BOOT__*/", json.dumps(boot, ensure_ascii=False)),
+                      ("/*__LANGJS__*/", lang_js), ("__TITLE__", html.escape(title(DEFAULT_LANG))), ("__LANG__", DEFAULT_LANG)):
+        assert p404.count(mark) == 1, mark
+        p404 = p404.replace(mark, val)
+    (SITE / "404.html").write_text(p404, encoding="utf-8")
     # catalogue du design system, servi sur /docs/design-system/catalogue.html
     sys.path.insert(0, str(ROOT / "scripts"))
     import catalogue
@@ -801,6 +847,14 @@ def write_site(payload, db):
 TYPE_CODE = {"Person": "P", "Group": "G", "Choir": "C", "Orchestra": "O", "Character": "H", "Other": "X"}  # unpack() : TYPES
 
 
+def fill_i18n(page, ui):
+    """Textes fixes d'une page écrits dans une langue (celle par défaut) : contenu des éléments data-i18n="clé" et
+    attributs data-i18n-placeholder / -title / -aria-label="clé" ; la page s'affiche ainsi traduite avant le JavaScript."""
+    page = re.sub(r'(data-i18n="([\w.]+)"[^>]*>)[^<]*', lambda m: m.group(1) + html.escape(ui[m.group(2)], quote=False), page)
+    return re.sub(r'data-i18n-(placeholder|title|aria-label)="([\w.]+)"',
+                  lambda m: f'{m.group(0)} {m.group(1)}="{html.escape(ui[m.group(2)], quote=True)}"', page)
+
+
 def compact(db):
     """Version allégée de la base du site (assets/db.js) (data/db.json reste complet).
 
@@ -809,7 +863,8 @@ def compact(db):
     - désigne les artistes par leur numéro (position dans artists) : artistes proches, artistes
       des sous-genres, artiste d'un album du classement (dont le nom crédité devient inutile) ;
     - un artiste proche « même scène » seulement est un simple numéro, sinon [numéro, raisons] ;
-    - type d'artiste MusicBrainz codé sur une lettre (TYPE_CODE).
+    - type d'artiste MusicBrainz codé sur une lettre (TYPE_CODE) ;
+    - sans les traductions des données (i18n), servies à part, langue par langue (assets/i18n/<code>.js).
     unpack() dans src/app.js reconstruit au chargement la structure de data/db.json.
     """
     idx = {a["id"]: i for i, a in enumerate(db["artists"])}
@@ -830,7 +885,9 @@ def compact(db):
             d.pop("ar", None)
         albums.append(d)
     stats = {k: v for k, v in db["stats"].items() if k not in ("mb", "verifiedAlbums", "women", "families")}
-    return dict(db, artists=artists, subgenres=subgenres, charts=dict(db["charts"], albums=albums), stats=stats)
+    out = dict(db, artists=artists, subgenres=subgenres, charts=dict(db["charts"], albums=albums), stats=stats)
+    del out["i18n"]
+    return out
 
 
 def main():
@@ -897,15 +954,17 @@ def main():
     used = sorted({a["country"] for a in artists.values()})
     for c in used:
         if c not in COUNTRIES: warn(f"pays sans nom: {c}")
-    # traductions anglaises (familles, sous-genres, pays, noms des classements) : data/i18n/en.json
-    en = json.loads((ROOT / "data" / "i18n" / "en.json").read_text(encoding="utf-8"))
-    for s in subgenres:
-        if s["id"] not in en["subgenres"]: warn(f"sous-genre sans traduction anglaise: {s['id']}")
-    for f in families:
-        if f["id"] not in en["families"]: warn(f"famille sans traduction anglaise: {f['id']}")
+    # traductions des données (familles, sous-genres, pays, noms des classements) : data/i18n/<code>.json
+    i18n = data_translations()
+    for code, tr in i18n.items():
+        for s in subgenres:
+            if s["id"] not in tr["subgenres"]: warn(f"sous-genre sans traduction ({code}): {s['id']}")
+        for f in families:
+            if f["id"] not in tr["families"]: warn(f"famille sans traduction ({code}): {f['id']}")
     db = {
         "charts": charts,
-        "en": {k: {i: v for i, v in en[k].items() if k != "countries" or i in used} for k in ("families", "subgenres", "countries", "charts")},
+        "i18n": {code: {k: {i: v for i, v in tr.get(k, {}).items() if k != "countries" or i in used} for k in I18N_KINDS}
+                 for code, tr in i18n.items()},
         "families": families, "subgenres": subgenres, "artists": out_artists,
         "countries": {c: COUNTRIES.get(c, c) for c in used},
         "alias": ROUTE_ALIASES,

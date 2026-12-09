@@ -1,23 +1,29 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="__LANG__">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Page not found — Musica Incognita</title>
+<title>__TITLE__</title>
 <meta name="robots" content="noindex">
 <link rel="icon" href="/assets/logo.svg" type="image/svg+xml"><link rel="icon" href="/assets/logo-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/*__CSS__*/">
 <script>try { const t = localStorage.getItem('mi-theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}</script>
 </head>
-<!-- Page 404 de GitHub Pages : src/404.html, copiée à la racine par scripts/build.py (chemins absolus). -->
+<!-- Page 404 de GitHub Pages : src/404.html, écrite à la racine par scripts/build.py (chemins absolus), textes dans la
+     langue par défaut ; le script de fin les remplace par ceux de la langue choisie (src/lang.js). -->
 <body class="p404">
 <header><h1><a href="/"><span class="brand-t">Musica Incognita</span></a></h1></header>
 <main><div class="w">
-<div class="ph"><h2>Page not found</h2><div class="sub-t" lang="fr">Page introuvable</div></div>
-<p class="lead">This address doesn’t exist, or no longer does. <span lang="fr">Cette adresse n’existe pas, ou plus.</span></p>
-<p><a class="btn solid" href="/">Back to home · Retour à l’accueil</a></p>
+<div class="ph"><h2 data-i18n="page.not_found"></h2></div>
+<p class="lead" data-i18n="page.not_found_explain"></p>
+<p><a class="btn solid" href="/" data-i18n="page.back_to_home"></a></p>
 <footer class="foot"><div>Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div>
-<nav class="foot-nav" aria-label="Footer"><a href="/a-propos/">About · À propos</a><span aria-hidden="true">|</span><a href="/api/">API</a><span aria-hidden="true">|</span><a href="https://github.com/Musica-Incognita/musica-incognita.github.io" target="_blank" rel="noopener">GitHub</a></nav></footer>
+<nav class="foot-nav" data-i18n-aria-label="page.footer"><a href="/a-propos/" data-i18n="common.about"></a><span aria-hidden="true">|</span><a href="/api/">API</a><span aria-hidden="true">|</span><a href="https://github.com/Musica-Incognita/musica-incognita.github.io" target="_blank" rel="noopener">GitHub</a></nav></footer>
 </div></main>
+<script>window.MI_BOOT = /*__BOOT__*/;
+/*__LANGJS__*/
+(() => { const t = MI_BOOT.text[MI_BOOT.lang]; document.title = t.title;
+  document.querySelectorAll('[data-i18n]').forEach(e => { e.textContent = t[e.dataset.i18n]; });
+  document.querySelectorAll('[data-i18n-aria-label]').forEach(e => e.setAttribute('aria-label', t[e.dataset.i18nAriaLabel])); })();</script>
 </body>
 </html>

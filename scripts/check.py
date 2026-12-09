@@ -96,6 +96,51 @@ def static_checks():
     return report("Contrôles statiques", results)
 
 
+def i18n_checks():
+    """Traductions de l'interface (src/i18n/<code>.json) : chaque clé appelée par le code (T('clé')) ou les pages
+    (data-i18n…) existe dans chaque langue, aucune clé n'est orpheline, une traduction a les mêmes variables {x} que la
+    langue par défaut, un texte au pluriel a sa forme « other » et les catégories CLDR de sa langue."""
+    sys.path.insert(0, str(ROOT / "scripts"))
+    import build
+    langs = build.ui_languages()
+    code = (ROOT / "src" / "app.js").read_text(encoding="utf-8")
+    pages = "".join((ROOT / "src" / f).read_text(encoding="utf-8") for f in ("index.html", "404.html"))
+    # clés : chaînes « section.nom » ; appelées = T('…') et pages ; citées = toute chaîne de ce genre (conditions, listes)
+    html_keys = set(re.findall(r'data-i18n(?:-[a-z-]+)?="([\w.]+)"', pages))
+    called = set(re.findall(r"\bT\('([a-z]+\.\w+)'", code)) | html_keys
+    used = set(re.findall(r"'([a-z]+\.[a-z0-9_]+)'", code)) | html_keys
+    ref = {k: v for k, v in langs[build.DEFAULT_LANG].items() if k != "_lang"}
+    vars_of = lambda v: sorted(set(re.findall(r"\{(\w+)\}", json.dumps(v, ensure_ascii=False))))
+    missing, extra, bad = [], [], []
+    for c, d in langs.items():
+        keys = set(d) - {"_lang"}
+        missing += [f"{c}: {k}" for k in sorted(called - keys)]
+        extra += [f"{c}: {k}" for k in sorted(keys - used)]
+        cats = set()
+        try:
+            import subprocess as sp  # catégories de pluriel de la langue (Intl.PluralRules), par Node si présent
+            cats = set(json.loads(sp.run(["node", "-e", f"console.log(JSON.stringify(new Intl.PluralRules({json.dumps(d['_lang']['locale'])}).resolvedOptions().pluralCategories))"],
+                                         capture_output=True, text=True, check=True).stdout))
+        except Exception:
+            pass
+        for k in sorted(keys & set(ref)):
+            v = d[k]
+            if vars_of(v) != vars_of(ref[k]) and not (isinstance(v, dict) and set(vars_of(v)) <= set(vars_of(ref[k]) + ["n"])):
+                bad.append(f"{c}: {k} (variables {vars_of(v)} au lieu de {vars_of(ref[k])})")
+            if isinstance(v, dict) and ("other" not in v or (cats and not set(v) <= cats)):
+                bad.append(f"{c}: {k} (formes de pluriel {sorted(v)})")
+    results = [
+        ("langues", [f"{c} ({d['_lang']['name']}, {len(d) - 1} textes)" for c, d in langs.items()]),
+        ("clés appelées mais absentes", missing),
+        ("clés inutilisées", extra),
+        ("traductions incohérentes", bad),
+    ]
+    print("== Traductions de l'interface")
+    for t, l in results:
+        print(f"  {t} : {', '.join(l) or 'aucune'}")
+    return not (missing or extra or bad)
+
+
 def data_checks():
     """Cohérence de la base générée (data/db.json)."""
     print("== Cohérence des données")
@@ -110,12 +155,14 @@ def data_checks():
     absent = [l.split("\t")[0] for l in (ROOT / "data" / "reports" / "charts-artistes-absents.tsv").read_text(encoding="utf-8").splitlines()
               if l.strip() and not re.search(r"various|compil|soundtrack|bande originale", l, re.I)]
     print(f"  crédits de classement sans fiche (charts-artistes-absents.tsv) : {', '.join(absent) or 'aucun'}")
-    # traductions : pays utilisés, et classements dont le nom est en français
-    en = json.loads((ROOT / "data" / "i18n" / "en.json").read_text(encoding="utf-8"))
-    no_en = sorted({a["country"] for a in db["artists"] if a.get("country")} - set(en["countries"]))
-    no_en += [l["id"] for l in db["charts"]["lists"] if l["id"] not in en["charts"]
-              and re.search(r"\b(des|vote|ventes|lecteurs|siècle|meilleures)\b", l["name"] + " " + l["short"], re.I)]
-    print(f"  traductions anglaises manquantes (pays, classements) : {', '.join(no_en) or 'aucune'}")
+    # traductions des données (data/i18n/<code>.json) : pays utilisés, et classements dont le nom est en français
+    no_en = []
+    for f in sorted((ROOT / "data" / "i18n").glob("*.json")):
+        tr = json.loads(f.read_text(encoding="utf-8"))
+        no_en += [f"{f.stem}: {c}" for c in sorted({a["country"] for a in db["artists"] if a.get("country")} - set(tr["countries"]))]
+        no_en += [f"{f.stem}: {l['id']}" for l in db["charts"]["lists"] if l["id"] not in tr["charts"]
+                  and re.search(r"\b(des|vote|ventes|lecteurs|siècle|meilleures)\b", l["name"] + " " + l["short"], re.I)]
+    print(f"  traductions manquantes (pays, classements) : {', '.join(no_en) or 'aucune'}")
     bad = [r for r in db.get("alias", {}).values() if not re.match(r"#/(a|g|f)/", r)
            or r.split("/", 3)[2] not in {"a": arts, "g": {s["id"] for s in db["subgenres"]}, "f": {f["id"] for f in db["families"]}}[r[2]]]
     print(f"  anciennes adresses menant à une page inexistante : {', '.join(bad) or 'aucune'}")
@@ -176,6 +223,7 @@ def unpack_check(site, base):
     for g in db["charts"]["albums"]:
         g.pop("m", None)
     db["stats"] = {k: v for k, v in db["stats"].items() if k not in ("mb", "verifiedAlbums", "women", "families")}
+    del db["i18n"]  # traductions des données : servies à part (assets/i18n/<code>.js)
     diff = sorted(k for k in set(db) | set(got) if db.get(k) != got.get(k))
     print(f"  clés différentes : {', '.join(diff) or 'aucune'}")
     return not diff
@@ -205,7 +253,10 @@ def file_checks(site):
         if not p.exists():
             missing.append(page)
             continue
-        for ref in re.findall(r'(?:href|src|content)="([^"#?]+)', p.read_text(encoding="utf-8")):
+        text = p.read_text(encoding="utf-8")
+        # fichiers chargés par le script de démarrage (MI_BOOT : langues, base, code), puis attributs
+        refs = re.findall(r'"(?:src|db|app)": "([^"#?]+)', text) + re.findall(r'(?:href|src|content)="([^"#?]+)', text)
+        for ref in refs:
             if ref.startswith(("http", "data:", "mailto:")) or " " in ref or "." not in ref.split("/")[-1]:
                 continue
             if not (site / ref.lstrip("/")).exists():
@@ -350,6 +401,7 @@ def main():
         if b.returncode:
             sys.exit(f"build.py a échoué :\n{b.stdout}{b.stderr}")
     ok = static_checks()
+    ok &= i18n_checks()
     ok &= unit_tests()
     ok &= data_checks()
     ok &= og_checks(strict=not args.static)
