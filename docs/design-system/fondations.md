@@ -259,6 +259,7 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--side-w` | 260 px | (tiroir) | Largeur de la colonne des filtres |
 | `--infobox-w` | 300 px | 100 % | Largeur de l'infobox |
 | `--rk-pos-w` | 30 em | (cartes) | Colonne « Positions dans les classements » du classement agrégé |
+| `--rk-pos-lines` | 3 | (cartes) | Hauteur minimale d'une ligne du classement agrégé, en lignes de positions |
 | `--rk-bleed` | −½ `--gutter` | 0 | Débord du classement agrégé dans les marges de la page |
 | `--search-w` | 720 px | (pleine largeur) | Largeur maximale de la recherche |
 | `--col-min` | 340 px | (une colonne) | Largeur minimale d'une colonne de cartes à l'accueil |
