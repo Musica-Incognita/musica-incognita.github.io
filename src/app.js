@@ -35,8 +35,8 @@ function applyLang() {
   document.querySelectorAll('[data-en],[data-en-placeholder],[data-en-title]').forEach(e => {
     [['textContent', 'en'], ['placeholder', 'enPlaceholder'], ['title', 'enTitle']].forEach(([p, k]) => { if (!(k in e.dataset)) return;
       const fk = 'fr' + k.slice(2); if (!(fk in e.dataset)) e.dataset[fk] = e[p]; e[p] = LANG === 'en' ? e.dataset[k] : e.dataset[fk]; }); });
-  // numéro de version (site_version() dans build.py), en petit sous « Réinitialiser les filtres »
-  if (DB.stats.version) $('#ver').textContent = `${T('Version', 'Version')} ${DB.stats.version}`;
+  // numéro de version (site_version() dans build.py) au survol du nom du site
+  if (DB.stats.version) $('#brand').title = `Musica Incognita · ${T('Version', 'Version')} ${DB.stats.version}`;
   document.querySelectorAll('.lsw button').forEach(b => { b.classList.toggle('on', b.dataset.l === LANG); b.setAttribute('aria-pressed', b.dataset.l === LANG); });
 }
 applyLang();

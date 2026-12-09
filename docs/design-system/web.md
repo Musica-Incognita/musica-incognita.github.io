@@ -24,7 +24,7 @@
 
 ## En-tête
 - Une ligne de `--header-h` (80 px), collante, fond `--bg`, filet bas `--line`, marges `0 --s-6`, écart `--s-3`.
-- Ordre : logo + titre (centrés sur la colonne des filtres) · recherche (s'étire, `--search-w` au plus) · « Classement des albums » (poussé à droite)
+- Ordre : logo + titre (centrés sur la colonne des filtres, version en tout petit dessous) · recherche (s'étire, `--search-w` au plus) · « Classement des albums » (poussé à droite)
   · « Carte » · « Artiste au hasard » · sélecteur EN / FR · thème.
 - Écran moyen, pour rester sur une ligne : « Carte » et « Artiste au hasard » en icône seule de 801 à 1 250 px, et aussi
   « Classement des albums » de 801 à 1 000 px (libellé en infobulle).

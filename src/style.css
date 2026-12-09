@@ -172,7 +172,6 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 .btn:disabled:hover{border-color:var(--line)}
 #rank{margin-left:auto}
 #reset{width:100%}
-.ver{margin-top:var(--s-2);font-size:var(--t-2xs);color:var(--mut);text-align:center}
 /* page 404 (src/404.html) : contenu sur toute la hauteur sous l'en-tête */
 .p404 main{min-height:calc(var(--viewport-h) - var(--header-h))}
 .lsw{display:inline-flex;align-items:stretch;gap:var(--s-0);flex:none;height:var(--c-h,var(--control-h));padding:var(--s-0);border:var(--bw) solid var(--line);border-radius:var(--r-pill);background:var(--bg)}
