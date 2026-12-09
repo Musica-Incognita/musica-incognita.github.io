@@ -67,7 +67,7 @@
   --ctl-h-xs:28px;--ctl-h-sm:32px;--ctl-h-md:40px;--ctl-h-lg:48px;--ctl-h-xl:56px;
   --icon-xs:14px;--icon-sm:16px;--icon-md:20px;--icon-lg:24px;--icon-xl:28px;
   --check-xs:12px;--check-sm:14px;--check-md:16px;--check-lg:20px;--check-xl:24px;
-  --control-h:var(--ctl-h-md);--control-h-lg:var(--ctl-h-lg);--icon:var(--icon-md);--logo-size:52px;--t-brand:28px;--check:var(--check-md);
+  --control-h:var(--ctl-h-md);--control-h-lg:var(--ctl-h-lg);--icon:var(--icon-md);--logo-size:56px;--t-brand:30px;--check:var(--check-md);
   --header-h:80px;--side-w:260px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--gutter:clamp(16px,3vw,40px);
   --search-w:720px;--col-min:340px;--text-w:72ch;--label-w:40%;--menu-h:280px;--sugg-h:60vh;--drawer-w:min(330px,86vw);
   --hero-pad:clamp(var(--s-6),3.5vw,var(--s-9));--chev:6px;--chev-gap:5px;--chev-bw:1.6px;--chev-rot:45deg;--clip-lines:2;--sx-shift:-.14em;--sx-size:1em;--viewport-h:100vh;
@@ -142,15 +142,17 @@ p.lead.wide{max-width:none}  /* toute la largeur (page « À propos ») */
 header{position:sticky;top:0;z-index:var(--z-header);display:flex;gap:var(--s-3);align-items:center;height:var(--header-h);padding:0 var(--s-6);background:var(--bg);border-bottom:var(--bw) solid var(--line)}
 /* logo et nom centrés sur la colonne des filtres (même largeur, marge de l'en-tête annulée) : la recherche commence
    juste après son bord */
-header h1{flex:none;display:flex;justify-content:center;width:var(--side-w);margin:0 calc(-1 * var(--s-3)) 0 calc(-1 * var(--s-6));font:var(--fw-regular) var(--t-brand)/var(--lh-none) var(--brand-font);letter-spacing:normal;white-space:nowrap}
+header h1{flex:none;display:flex;width:var(--side-w);margin:0 calc(-1 * var(--s-3)) 0 calc(-1 * var(--s-6));padding:0 var(--s-6);font:var(--fw-regular) var(--t-brand)/var(--lh-none) var(--brand-font);letter-spacing:normal;white-space:nowrap}
 header h1 a{color:var(--fg)}
 header h1 a:hover{text-decoration:none}
 header h1 a{display:inline-flex;align-items:center;gap:var(--s-2)}
-/* nom sur deux lignes (« Musica » / « Incognita »), vinyle de la même hauteur (--logo-size) */
+/* nom sur deux lignes (« Musica » / « Incognita »), vinyle de la même hauteur (--logo-size), collés ; aligné à gauche sur
+   la colonne des filtres (marge --s-6) */
 header .brand-t{width:min-content;white-space:normal}
 header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--logo-size);background:var(--logo) center/contain no-repeat}
 .searchwrap,.search{position:relative;flex:1;max-width:var(--search-w)}
-.searchwrap{margin-left:var(--s-3)}
+/* en-tête : la recherche prend toute la place laissée par les boutons (même écart --s-3 entre chacun) */
+.searchwrap{max-width:none;margin-left:var(--s-3)}
 .searchwrap .mag,.search .mag{position:absolute;left:var(--s-4);top:50%;transform:translateY(-50%);width:var(--c-icon,var(--icon));height:var(--c-icon,var(--icon));color:var(--mut);pointer-events:none}
 #q,.search>input{width:100%;height:var(--c-h,var(--control-h-lg));padding:0 var(--s-9);border:var(--bw) solid var(--line-strong);border-radius:var(--r-pill);background:var(--input);color:inherit;font:var(--fw-medium) var(--c-fs,var(--t-lead)) var(--txt)}
 #q::placeholder,.search>input::placeholder{color:var(--mut)}
@@ -173,7 +175,6 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 .btn.accent:hover,.btn.fam:hover{border-color:var(--fg)}
 .btn:disabled{opacity:var(--o-dim);cursor:default}
 .btn:disabled:hover{border-color:var(--line)}
-#rank{margin-left:auto}
 #reset{width:100%}
 /* page 404 (src/404.html) : contenu sur toute la hauteur sous l'en-tête */
 .p404 main{min-height:calc(var(--viewport-h) - var(--header-h))}
@@ -191,7 +192,6 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 #sugg.open{display:block}
 .ms .dd{top:calc(var(--c-h,var(--control-h)) + var(--s-1));max-height:var(--menu-h)}
 .ms.open .dd{display:block}
-#sugg a,.ms .dd label,.ms .dd .none{padding:var(--item-p,var(--s-2));border-radius:var(--r-sm);color:var(--fg);font-size:var(--t-ui)}
 /* menu « Paramètres » : sous la roue dentée, aligné à droite ; une ligne par réglage (libellé, contrôle segmenté) */
 .setw{position:relative;flex:none}
 #settings[aria-expanded=true]{border-color:var(--fg)}
@@ -200,6 +200,7 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 .setrow{display:contents}
 .setrow>span{color:var(--mut);font:var(--fw-semibold) var(--t-sm)/var(--lh-none) var(--txt)}
 .setrow .lsw{justify-self:end}
+#sugg a,.ms .dd label,.ms .dd .none{padding:var(--item-p,var(--s-2));border-radius:var(--r-sm);color:var(--fg);font-size:var(--t-ui)}
 #sugg a{display:block}
 .ms .dd label{display:flex;gap:var(--s-2);align-items:center;margin:0;cursor:pointer}
 .ms .dd .none{color:var(--mut)}

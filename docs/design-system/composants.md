@@ -137,7 +137,7 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
 ## Champs
 
 ### Recherche principale `#q` (dans `.searchwrap`)
-- Pilule de `--control-h-lg`, jusqu'à `--search-w` (720 px) de large, bordure `--line-strong`, fond `--input`, Inter 500 `--t-lead`.
+- Pilule de `--control-h-lg`, toute la place libre de l'en-tête (`.search` ailleurs : jusqu'à `--search-w`, 720 px), bordure `--line-strong`, fond `--input`, Inter 500 `--t-lead`.
 - Loupe à gauche (`--icon`, `--mut`) ; indication de raccourci `/` à droite (petite touche bordée, `--t-xs`), masquée
   au focus.
 - **Focus** : bordure `--link` et halo `--ring`.
