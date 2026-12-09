@@ -601,7 +601,7 @@ function home() {
   const s = DB.stats;
   return `<section class="hero"><h2>${T('home.tagline')}</h2>
   <div><p>${T('home.intro')}</p>
-  <p class="note">${T('home.note')} <a href="#/a-propos">${T('common.sources_and_licenses')}</a>.</p></div>
+  <p class="note">${T('home.note')}</p></div>
   <div class="figs">${[[s.subgenres, 'home.fig_styles'], [s.artists, 'home.fig_artists'], [s.albums, 'home.fig_albums'], [s.countries, 'home.fig_countries']].map(([n, k]) => `<div><b>${num(n)}</b>${T(k, { n })}</div>`).join('')}</div></section>
   <div class="cols">${famCols().map(col => `<div class="col">${col.map(f => `<div class="portal" data-fam="${f.id}"><h4><a href="#/f/${f.id}">${esc(f.name)}<span>${T('common.n_styles', { n: f.subs.length })}</span></a></h4>
     <div class="clip">${inl(f.subs.map(id => `${sLink(id)} <small>${S[id].artists.length}</small>`))}</div></div>`).join('')}</div>`).join('')}</div>`;

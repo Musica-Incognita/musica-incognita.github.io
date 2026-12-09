@@ -85,7 +85,7 @@ Capture : [web-classement.png](captures/web-classement.png), [mobile-classement.
 3. Tableaux `table.wt` : sources (MusicBrainz, Wikipédia, gueuleuses.com, liens d'écoute), classements d'albums (lien
    vers chaque liste, adresse dans `CHART_URL` de `scripts/build.py`), licences.
 
-Liens vers cette page : pied de page de toutes les pages (`.foot-nav`) et note du bandeau d'accueil. Numéro de version dans le menu « Paramètres » (« Version x.y.z » : `stats.version`, calculé par `site_version()` dans `build.py` à partir des tags git). Pas
+Liens vers cette page : pied de page de toutes les pages (`.foot-nav`) et menu « Paramètres ». Numéro de version dans le menu « Paramètres » (« Version x.y.z » : `stats.version`, calculé par `site_version()` dans `build.py` à partir des tags git). Pas
 d'explication du calcul du classement ici non plus.
 
 ## API `#/api` (`/api/`)
