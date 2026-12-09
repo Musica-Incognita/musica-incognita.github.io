@@ -53,6 +53,9 @@ class Langues(PageTest):
         self.open("/a/the-beatles/?lang=fr")
         expect(lien).to_have_attribute("href", "https://fr.wikipedia.org/wiki/The_Beatles")
         expect(lien).to_have_text("The Beatles")
+        # première ligne de l'encadré, titré « Informations générales » (le nom est déjà le titre de la page)
+        expect(p.locator(".infobox caption")).to_have_text("Informations générales")
+        expect(p.locator(".infobox tr").first).to_contain_text("Wikipédia")
         # pas d'article en français : l'article anglais, langue signalée
         self.open("/a/nadja/?lang=fr")
         expect(lien).to_have_attribute("href", "https://en.wikipedia.org/wiki/Nadja_(band)")

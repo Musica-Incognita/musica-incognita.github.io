@@ -698,15 +698,14 @@ function artistPage(id) {
   const start = ed.length ? ed : chA.slice(0, 3), more = ed.length ? chA : chA.slice(3);
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › <a href="#/f/${s0.family}">${esc(F[s0.family].name)}</a> › ${sLink(s0.id)} › ${esc(a.name)}</div>
   <h2>${esc(a.name)}</h2><div class="sub-t">${T('artist.artist_page')}</div>
-  <table class="infobox"><caption>${esc(a.name)}</caption>
-   <tr><td colspan="2" class="hd">${T('artist.general_information')}</td></tr>
+  <table class="infobox"><caption>${T('artist.general_information')}</caption>
+   ${wikiRow(a)}
    <tr><th>${T('common.origin')}</th><td>${countryF(a.country)}</td></tr>
    ${a.type ? `<tr><th>${T('artist.type')}</th><td>${typeName(a.type)}</td></tr>` : ''}
    <tr><th>${T('common.composition')}</th><td>${sexSym(a)} ${sexTitle(a)}</td></tr>
    ${a.begin ? `<tr><th>${a.type === 'Person' ? T('artist.born') : T('artist.active_since')}</th><td>${a.begin}</td></tr>` : ''}
    <tr><th>${T('artist.genres')}</th><td>${a.subs.map(sLink).join('<br>')}</td></tr>
    <tr><th>${fams.length > 1 ? T('artist.families') : T('common.family')}</th><td>${fams.map(x => `<a href="#/f/${x}">${esc(F[x].name)}</a>`).join(', ')}</td></tr>
-   ${wikiRow(a)}
   </table>
   <p class="lead"><b>${esc(a.name)}</b> ${T(isGroup(a) ? 'artist.lead_band' : a.g === 'f' ? 'artist.lead_woman' : 'artist.lead_man', { n: a.subs.length, country: esc(country(a.country)), scenes: andList(a.subs.map(sLink)) })}</p>
   <h3>${T('artist.where_to_start')}</h3>

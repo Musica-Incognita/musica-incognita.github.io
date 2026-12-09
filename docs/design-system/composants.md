@@ -236,10 +236,12 @@ Variantes :
 
 ## Infobox `.infobox`
 - Encadré flottant à droite, `--infobox-w`, bordure `--line`, rayon `--r-md`, fond `--box`, `--t-sm`.
-- Légende : bande pleine `--fs`, texte `--on-fs`, Archivo 700 `--t-md`.
+- Légende : bande pleine `--fs`, texte `--on-fs`, Archivo 700 `--t-md` (nom du sous-genre ; « Informations générales » sur
+  la fiche artiste, dont le nom est déjà le titre de la page).
 - Lignes : libellé (`--label-w`, 40 %, `--mut`, 500) et valeur, séparées par des filets `--line`.
-- Sous-titres de section `.hd` (« Informations générales », « Sous-genres voisins ») : `--t-sm` 600 `--mut`.
-- Contenu : origine (drapeau), type, composition (icône), date, genres, famille.
+- Sous-titres de section `.hd` (« Sous-genres voisins ») : `--t-sm` 600 `--mut`.
+- Contenu (fiche artiste) : article Wikipédia (en premier, s'il existe), origine (drapeau), type, composition (icône),
+  date, genres, famille.
 
 ## Listes d'albums numérotées `ol.al`
 - Une ligne par album, filet bas `--line`, retrait gauche `--s-7`.
