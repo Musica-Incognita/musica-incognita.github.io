@@ -85,8 +85,21 @@ def search_name(name):
 
 
 def load_artists():
+    """Artistes des seeds ; « pin » : identifiant MusicBrainz imposé par data/overrides.json (« mbid », None = ne pas
+    identifier), pour corriger un homonyme que choose() ne peut pas départager."""
     _, _, artists, _ = build.parse_seeds(lambda *_: None)
+    for aid, o in build.load_json(build.OVERRIDES, {}).items():
+        if aid in artists and "mbid" in o:
+            artists[aid]["pin"] = o["mbid"]
     return artists
+
+
+def candidate(r, score=None):
+    """Candidat tel que gardé dans mb_candidates.json, depuis un artiste de l'API MusicBrainz (recherche ou fiche)."""
+    return {"mbid": r["id"], "name": r["name"], "score": r.get("score", 0) if score is None else score,
+            "country": r.get("country"), "area": (r.get("area") or {}).get("name"), "type": r.get("type"),
+            "gender": r.get("gender"), "begin": ((r.get("life-span") or {}).get("begin") or "")[:4],
+            "dis": r.get("disambiguation", "")}
 
 
 # ---------------------------------------------------------------- MusicBrainz search
@@ -101,9 +114,7 @@ def stage_mb(artists):
         for r in results:
             names = [r["name"]] + [x.get("name", "") for x in r.get("aliases", [])]
             if any(norm(x) == n for x in names) or norm(r["name"]).replace("the", "") == n.replace("the", ""):
-                out.append({"mbid": r["id"], "name": r["name"], "score": r.get("score", 0), "country": r.get("country"),
-                            "area": (r.get("area") or {}).get("name"), "type": r.get("type"), "gender": r.get("gender"),
-                            "begin": ((r.get("life-span") or {}).get("begin") or "")[:4], "dis": r.get("disambiguation", "")})
+                out.append(candidate(r))
         return out
 
     batch = 8
@@ -127,6 +138,18 @@ def stage_mb(artists):
             cand[a["id"]] = c
         jsave("mb_candidates.json", cand)
         print(f"  {min(i + batch, len(todo))}/{len(todo)}", end="\r", flush=True)
+    # identifiant imposé (overrides.json) absent des résultats de la recherche (nom dans un autre alphabet…) : sa fiche
+    pins = [a for a in artists.values() if a.get("pin") and a["id"] in cand and all(c["mbid"] != a["pin"] for c in cand[a["id"]])]
+    for a in pins:
+        try:
+            r = get(f"https://musicbrainz.org/ws/2/artist/{a['pin']}?fmt=json")
+        except NetworkError:
+            continue
+        if r:
+            cand[a["id"]].append(candidate(r, 100))
+            jsave("mb_candidates.json", cand)
+        else:
+            print(f"\n  identifiant imposé introuvable sur MusicBrainz pour « {a['name']} » : {a['pin']}")
     print(f"\n  échecs réseau (redemandés au prochain passage) : {_stats['failed']}" if _stats["failed"] else "")
 
 
@@ -198,6 +221,8 @@ def choose(a, cand, rgs_full):
     (Sting 99 face à un « one-off disco act » 66). Un candidat sans pays ni album retrouvé n'est pas retenu si un
     homonyme d'un autre pays est mieux noté (artiste russe ou japonais absent des résultats latins : aucun candidat
     plutôt qu'un homonyme)."""
+    if "pin" in a:  # identifiant imposé par overrides.json (None : pas d'identification)
+        return next((c for c in cand.get(a["id"], []) if c["mbid"] == a["pin"]), None)
     # homonyme impossible : actif seulement après le premier album de la seed (ex. collectif « Pink Floyd » de 2023)
     first = min((x["y"] for x in a["albums"] if x.get("y")), default=None)
     ok = [c for c in ranked_candidates(a, cand)

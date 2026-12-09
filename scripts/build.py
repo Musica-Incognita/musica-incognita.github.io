@@ -144,7 +144,7 @@ def parse_seeds(warn):
                 if not re.search(r"\(\d{4}", tail):
                     rest = head
                     sims = [s.strip() for s in tail.split(",") if s.strip()]
-            kind = None  # « [groupe] » ou « [solo] » en fin de ligne : nature de l'artiste quand MusicBrainz ne la donne pas
+            kind = None  # « [groupe] » ou « [solo] » en fin de ligne : nature de l'artiste, prime sur MusicBrainz (merge_mb)
             mk = re.search(r"\s*\[(groupe|solo)\]\s*$", rest)
             if mk:
                 kind, rest = {"solo": "Person", "groupe": "Group"}[mk.group(1)], rest[:mk.start()]
@@ -160,7 +160,7 @@ def parse_seeds(warn):
                 "id": aid, "name": name, "country": parts[1].upper(),
                 "g": parts[2].lower(), "albums": [] if rest.strip().startswith("*") else parse_albums(rest, warn, name),
                 **({"type": {"solo": "Person", "groupe": "Group"}[rest.split()[1]]} if re.fullmatch(r"\*\s+(solo|groupe)", rest.strip()) else {}),
-                **({"type": kind} if kind else {}),
+                **({"type": kind, "seedType": kind} if kind else {}),
                 "subs": [sub["id"]], "seedSims": sims, "order": order,
             }
             sub["artists"].append(aid)
@@ -285,6 +285,50 @@ def composition(g, m):
     if g: return g
     if m.get("type") == "Person" and (m.get("gender") or "").lower() == "male": return "m"
     return ""
+
+
+GROUP_TYPES = {"Group", "Orchestra", "Choir"}  # types MusicBrainz compatibles avec « [groupe] »
+
+
+def merge_mb(a, m, disc, warn):
+    """Ajoute à l'artiste les données MusicBrainz (m : son entrée de data/cache/musicbrainz.json, vide s'il n'est pas
+    identifié ; disc : albums studio par MBID). La nature écrite dans les seeds (« [solo] », « [groupe] ») prime sur
+    celle de MusicBrainz, et un désaccord est signalé (homonyme probable : voir « mbid » dans overrides.json) ; la
+    nature d'une ligne « * solo » ou « * groupe » (ajout depuis un classement) n'est qu'un repli."""
+    seed = a.pop("seedType", None)
+    if not m.get("mbid"):
+        return
+    a["mbid"] = m["mbid"]
+    first = min((x["y"] for x in a["albums"] if x.get("y")), default=9999)
+    if m.get("begin") and m["begin"] <= first + 1: a["begin"] = m["begin"]  # garde-fou chronologique
+    if m.get("type"):
+        if seed and m["type"] != seed and not (seed == "Group" and m["type"] in GROUP_TYPES):
+            warn(f"MB indique {m['type']} pour « {a['name']} », marqué {'[solo]' if seed == 'Person' else '[groupe]'} "
+                 "dans les seeds (gardé)")
+        else:
+            a["type"] = m["type"]
+    v = disc.get(m["mbid"])
+    n = v.get("n") if isinstance(v, dict) else v if (isinstance(v, int) and v > 6) else None
+    if n:  # 0 album studio trouvé : identification douteuse, discographie traitée comme inconnue
+        a["disc"] = n
+    # contrôle croisé genre (personnes uniquement ; MusicBrainz écrit « male », « female », « non-binary »)
+    person = a.get("type") == "Person" and m.get("type") == "Person"
+    gender = (m.get("gender") or "").lower() if person else ""
+    if gender == "female" and a["g"] in ("", "m"):
+        warn(f"MB indique une femme pour « {a['name']} » (marquée {a['g'] or 'non vérifiée'})")
+    if gender == "male" and a["g"] in ("f", "nb"):
+        warn(f"MB indique un homme pour « {a['name']} » (marquée {a['g']})")
+    if gender == "non-binary" and a["g"] != "nb":
+        warn(f"MB indique une personne non binaire pour « {a['name']} » (marquée {a['g'] or 'non vérifiée'}) : "
+             "nb seulement sur déclaration publique claire")
+    a["g"] = composition(a["g"], m if person else dict(m, type=a.get("type")))
+    for alb in a["albums"]:
+        hit = (m.get("albums") or {}).get(alb["t"])
+        if hit:
+            alb["v"] = 1
+            if hit.get("y") and alb.get("y") and abs(hit["y"] - alb["y"]) >= 1 and not alb.get("k"):
+                warn(f"année différente pour {a['name']} – {alb['t']}: seed {alb['y']} / MB {hit['y']}")
+            if hit.get("id"): alb["mb"] = hit["id"]
 
 
 def version_from_describe(s):
@@ -784,33 +828,7 @@ def main():
     # --- Enrichissement MusicBrainz ------------------------------------------------
     for a in artists.values():
         o = ov.get(a["id"], {})
-        m = mb.get(a["id"]) or {}
-        if m.get("mbid"):
-            a["mbid"] = m["mbid"]
-            first = min((x["y"] for x in a["albums"] if x.get("y")), default=9999)
-            if m.get("begin") and m["begin"] <= first + 1: a["begin"] = m["begin"]  # garde-fou chronologique
-            if m.get("type"): a["type"] = m["type"]
-            v = disc.get(m["mbid"])
-            n = v.get("n") if isinstance(v, dict) else v if (isinstance(v, int) and v > 6) else None
-            if n:  # 0 album studio trouvé : identification douteuse, discographie traitée comme inconnue
-                a["disc"] = n
-            # contrôle croisé genre (personnes uniquement ; MusicBrainz écrit « male », « female », « non-binary »)
-            gender = (m.get("gender") or "").lower() if m.get("type") == "Person" else ""
-            if gender == "female" and a["g"] in ("", "m"):
-                warn(f"MB indique une femme pour « {a['name']} » (marquée {a['g'] or 'non vérifiée'})")
-            if gender == "male" and a["g"] in ("f", "nb"):
-                warn(f"MB indique un homme pour « {a['name']} » (marquée {a['g']})")
-            if gender == "non-binary" and a["g"] != "nb":
-                warn(f"MB indique une personne non binaire pour « {a['name']} » (marquée {a['g'] or 'non vérifiée'}) : "
-                     "nb seulement sur déclaration publique claire")
-            a["g"] = composition(a["g"], m)
-            for alb in a["albums"]:
-                hit = (m.get("albums") or {}).get(alb["t"])
-                if hit:
-                    alb["v"] = 1
-                    if hit.get("y") and alb.get("y") and abs(hit["y"] - alb["y"]) >= 1 and not alb.get("k"):
-                        warn(f"année différente pour {a['name']} – {alb['t']}: seed {alb['y']} / MB {hit['y']}")
-                    if hit.get("id"): alb["mb"] = hit["id"]
+        merge_mb(a, mb.get(a["id"]) or {}, disc, warn)
         if o.get("country"): a["country"] = o["country"]
         if "g" in o: a["g"] = o["g"]
 

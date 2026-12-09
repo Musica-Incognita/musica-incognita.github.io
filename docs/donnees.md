@@ -43,7 +43,8 @@ MusicBrainz ──────┴─ enrich.py ─→ data/cache/*.json, raw/*.j
   seed (`COUNTRY_BONUS`) : un homonyme du même pays ne l'emporte pas sur un écart net. Un candidat sans pays, sans
   album retrouvé, n'est pas retenu si un homonyme d'un autre pays est mieux noté : nom ambigu, artiste laissé non
   identifié (préciser alors `[groupe]` ou `[solo]` dans les seeds). Le choix se recalcule sans réseau :
-  `python3 scripts/enrich.py export`.
+  `python3 scripts/enrich.py export`. Un homonyme que ces règles ne départagent pas (artiste absent des résultats,
+  nom écrit dans un autre alphabet sur MusicBrainz) se corrige par `"mbid"` dans `data/overrides.json`.
 - Rattachement d'un album (`match_album()`) : titre identique (parenthèses ignorées), sinon titre inclus dans l'autre
   (sous-titre, nom de l'artiste) à 2 ans au plus de l'année de la seed. Un album est préféré à un EP ou un single du
   même titre ; un EP ou un single n'est à égalité que si la seed le dit (`EP`, `single`), et pour un album de la seed,
@@ -116,7 +117,10 @@ Champs d'une ligne d'artiste :
   (« Weezer (Blue Album) (1994) ; Weezer (Green Album) (2001) », « Peter Gabriel (III) (1980) »). Un titre répété est
   signalé dans `build-warnings.txt`.
 - **`> proches`** : artistes proches, séparés par des virgules (liens éditoriaux, affichés sur la fiche).
-- **`[groupe]` ou `[solo]`** en fin de ligne : nature de l'artiste quand MusicBrainz ne la connaît pas.
+- **`[groupe]` ou `[solo]`** en fin de ligne : nature de l'artiste. Elle prime sur MusicBrainz ; un désaccord est
+  signalé dans `build-warnings.txt` (souvent un homonyme : voir `"mbid"` dans `data/overrides.json`). La nature d'une
+  ligne `* solo` ou `* groupe`, devinée à l'ajout depuis un classement, n'est qu'un repli quand MusicBrainz ne la
+  donne pas.
 
 L'identifiant (et l'adresse `/a/<identifiant>/`) est tiré du nom : « The Beatles » → `the-beatles`. Un artiste défini
 deux fois est signalé, la seconde ligne devient une simple référence.
@@ -152,7 +156,7 @@ deux fois est signalé, la seconde ligne devient une simple référence.
 |---|---|
 | `data/i18n/en.json` | Traduction anglaise des familles, sous-genres (nom et description), pays et noms de classements, par identifiant. Un sous-genre sans traduction s'affiche en français et est signalé dans `build-warnings.txt` |
 | `data/chart-years.json` | Années des albums classés que les sources ne donnent pas (clé `Artiste\|Titre`) |
-| `data/overrides.json` (facultatif) | Corrections de pays ou de composition : `{"identifiant-artiste": {"country": "FR", "g": "f"}}` |
+| `data/overrides.json` (facultatif) | Corrections par artiste : `{"identifiant-artiste": {"country": "FR", "g": "f", "mbid": "…", "note": "…"}}`. `country` et `g` (composition) priment sur les seeds ; `mbid` impose l'identifiant MusicBrainz (`null` : ne pas identifier), lu par `enrich.py` (relancer `enrich.py mb export` : `mb` va chercher un identifiant absent des résultats de recherche) ; `note` : la raison |
 | `CHART_ARTIST_ALIASES` (`build.py`) | Noms d'artistes des classements différents de ceux de la base (table unique, utilisée aussi par `canon.py`) |
 | `ROUTE_ALIASES` (`build.py`) | Anciennes adresses (identifiant renommé, fiche fusionnée) : la nouvelle page y est aussi écrite et l'application corrige l'adresse. Une entrée par renommage d'un artiste, d'un sous-genre ou d'une famille dont des liens ont pu circuler |
 | `CHART_LISTS`, `CHART_URL`, `CHART_WEIGHT` (`build.py`) | Classements utilisés : nom, adresse, poids |

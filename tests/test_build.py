@@ -252,3 +252,33 @@ class Composition(unittest.TestCase):
         self.assertEqual(c("", {"type": "Group"}), "")  # groupe : non vérifié tant que les seeds ne disent rien
         self.assertEqual(c("", {}), "")
         self.assertEqual(c("fx", {"type": "Person", "gender": "male"}), "fx")  # les seeds priment
+
+
+class MergeMb(unittest.TestCase):
+    """merge_mb() : données MusicBrainz ajoutées à un artiste des seeds."""
+
+    def merge(self, line, m):
+        with Seeds(a="# FAMILY Rock\n## Indie\n" + line + "\n") as ((_, _, artists, _), _w):
+            a = next(iter(artists.values()))
+        w = []
+        build.merge_mb(a, m, {}, w.append)
+        return a, w
+
+    def test_seed_nature_wins(self):
+        # « [groupe] » écrit dans les seeds : MusicBrainz (homonyme) ne le change pas, le désaccord est signalé
+        a, w = self.merge("Leukémia | HU | | Album (1993) [groupe]", {"mbid": "x", "type": "Person", "gender": "male"})
+        self.assertEqual(a["type"], "Group")
+        self.assertEqual(a["g"], "")  # pas « homme » d'après le genre d'une personne homonyme
+        self.assertEqual(len(w), 1)
+        self.assertNotIn("seedType", a)  # champ de travail, absent de la base
+
+    def test_compatible_nature_takes_musicbrainz_detail(self):
+        a, w = self.merge("Chœur | BG | | Album (1975) [groupe]", {"mbid": "x", "type": "Choir"})
+        self.assertEqual((a["type"], w), ("Choir", []))
+
+    def test_chart_placeholder_is_only_a_fallback(self):
+        # « * groupe » : nature devinée à l'ajout depuis un classement ; MusicBrainz la corrige sans avertissement
+        a, w = self.merge("Kool G Rap | US | | * groupe", {"mbid": "x", "type": "Person", "gender": "male"})
+        self.assertEqual((a["type"], a["g"], w), ("Person", "m", []))
+        a, w = self.merge("Kool G Rap | US | | * groupe", {})
+        self.assertEqual(a["type"], "Group")  # non identifié : la nature des seeds reste

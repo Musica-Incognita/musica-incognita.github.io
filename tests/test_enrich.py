@@ -93,6 +93,35 @@ class TestChoose(unittest.TestCase):
         self.assertEqual(self.choose(cands, "VE", ["Xen"], rgs), "arca")
 
 
+class TestPin(unittest.TestCase):
+    """Identifiant imposé par data/overrides.json (« mbid ») : prime sur choose(), None = pas d'identification."""
+
+    def test_pin_beats_choice(self):
+        a = {"id": "x", "name": "Bravo", "country": "RU", "albums": [], "pin": "ru"}
+        cands = [TestChoose.c("ar", 58, area="Buenos Aires"), TestChoose.c("ru", 100, "RU")]
+        self.assertEqual(enrich.choose(a, {"x": cands}, {})["mbid"], "ru")
+        self.assertIsNone(enrich.choose(dict(a, pin=None), {"x": cands}, {}))
+        self.assertIsNone(enrich.choose(dict(a, pin="absent"), {"x": cands}, {}))  # pas encore cherché : stage_mb
+
+    def test_stage_mb_fetches_pinned_artist(self):
+        saved = {}
+        cand = {"bravo": [TestChoose.c("ar", 58, area="Buenos Aires")]}
+        fiche = {"id": "ru", "name": "Браво", "country": "RU", "type": "Group", "life-span": {"begin": "1983-03-18"}}
+        with mock.patch.object(enrich, "jload", return_value=cand), \
+             mock.patch.object(enrich, "jsave", side_effect=lambda n, o: saved.update(json.loads(json.dumps(o)))), \
+             mock.patch.object(enrich, "get", return_value=fiche) as get:
+            enrich.stage_mb({"bravo": {"id": "bravo", "name": "Bravo", "country": "RU", "pin": "ru"}})
+        get.assert_called_once()
+        self.assertIn("/artist/ru?", get.call_args[0][0])
+        self.assertEqual([(c["mbid"], c["score"], c["begin"]) for c in saved["bravo"]], [("ar", 58, ""), ("ru", 100, "1983")])
+
+    def test_overrides_read(self):
+        with mock.patch.object(enrich.build, "parse_seeds", return_value=(None, None, {"x": {"id": "x"}, "y": {"id": "y"}}, None)), \
+             mock.patch.object(enrich.build, "load_json", return_value={"x": {"mbid": None}, "y": {"country": "FR"}}):
+            arts = enrich.load_artists()
+        self.assertEqual(("pin" in arts["x"], arts["x"].get("pin"), "pin" in arts["y"]), (True, None, False))
+
+
 class TestMatchAlbum(unittest.TestCase):
     @staticmethod
     def rg(id, t, type, y):
