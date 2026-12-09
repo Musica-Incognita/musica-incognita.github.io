@@ -250,13 +250,12 @@ button.pill{font-family:inherit;cursor:pointer}
 .ls .lsgo,.ls .lsm{display:inline-flex;align-items:center;gap:var(--s-1);margin-right:var(--s-1);vertical-align:bottom}
 .ls .lsgo svg,.ls .lsm svg{width:var(--t-xs);height:var(--t-xs);padding:0}
 /* lien du service choisi : pastille habituelle, aux couleurs du service au survol */
-.lsgo[data-s=tidal]{--svc:var(--svc-tidal);--svc-ink:var(--svc-tidal-ink)}
-.lsgo[data-s=spotify]{--svc:var(--svc-spotify);--svc-ink:var(--svc-spotify-ink)}
-.lsgo[data-s=youtube]{--svc:var(--svc-youtube);--svc-ink:var(--svc-youtube-ink)}
-.lsgo[data-s=apple]{--svc:var(--svc-apple);--svc-ink:var(--svc-apple-ink)}
-.lsgo[data-s=amazon]{--svc:var(--svc-amazon);--svc-ink:var(--svc-amazon-ink)}
-.lsgo[data-s=deezer]{--svc:var(--svc-deezer);--svc-ink:var(--svc-deezer-ink)}
-.ls a.lsgo:hover{border-color:var(--svc);background:var(--svc);color:var(--svc-ink)}
+.ls a.lsgo[data-s=tidal]:hover{border-color:var(--svc-tidal);background:var(--svc-tidal);color:var(--svc-tidal-ink)}
+.ls a.lsgo[data-s=spotify]:hover{border-color:var(--svc-spotify);background:var(--svc-spotify);color:var(--svc-spotify-ink)}
+.ls a.lsgo[data-s=youtube]:hover{border-color:var(--svc-youtube);background:var(--svc-youtube);color:var(--svc-youtube-ink)}
+.ls a.lsgo[data-s=apple]:hover{border-color:var(--svc-apple);background:var(--svc-apple);color:var(--svc-apple-ink)}
+.ls a.lsgo[data-s=amazon]:hover{border-color:var(--svc-amazon);background:var(--svc-amazon);color:var(--svc-amazon-ink)}
+.ls a.lsgo[data-s=deezer]:hover{border-color:var(--svc-deezer);background:var(--svc-deezer);color:var(--svc-deezer-ink)}
 .ls .lsm.anch{anchor-name:--ls;border-color:var(--fg)}  /* bouton du menu ouvert */
 /* menu des services d'écoute : popover sous son bouton (ancrage CSS ; retourné s'il manque de place) */
 .lsmenu{position-anchor:--ls;inset:auto;top:anchor(bottom);left:anchor(left);position-try-fallbacks:flip-block,flip-inline;margin:var(--s-1) 0 0;padding:var(--s-1);background:var(--input);color:var(--fg);border:var(--bw) solid var(--line);border-radius:var(--r-md);box-shadow:var(--shadow-pop)}
