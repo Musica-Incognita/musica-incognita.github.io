@@ -68,12 +68,18 @@
   --search-w:720px;--col-min:340px;--text-w:72ch;--label-w:40%;--menu-h:280px;--sugg-h:60vh;--drawer-w:min(330px,86vw);
   --hero-pad:clamp(var(--s-6),3.5vw,var(--s-9));--chev:6px;--chev-gap:5px;--chev-bw:1.6px;--chev-rot:45deg;--clip-lines:2;--sx-shift:-.14em;--sx-size:1em;--viewport-h:100vh;
   --dur:.2s;
-  /* carte du monde (#/map) : mer, pays sans artiste, cinq niveaux selon le nombre d'artistes, survol, pays choisis */
-  --map-sea:color-mix(in oklch,var(--link) 7%,var(--bg));--map-0:var(--soft);--map-edge:var(--bg);
-  --map-1:color-mix(in oklch,var(--link) 18%,var(--bg));--map-2:color-mix(in oklch,var(--link) 34%,var(--bg));
-  --map-3:color-mix(in oklch,var(--link) 50%,var(--bg));--map-4:color-mix(in oklch,var(--link) 68%,var(--bg));
-  --map-5:color-mix(in oklch,var(--link) 86%,var(--bg));--map-hover:var(--gold);--map-on:var(--fg);
-  --map-h:72vh;--map-ratio:2;--map-search-w:420px;
+  /* carte du monde (#/map) : mer, pays sans artiste, onze niveaux selon le nombre d'artistes (échelle logarithmique :
+     1, 2-3, 4-7… 1 024 et plus), du clair au foncé (du sombre au clair en mode nuit) en passant par le vert et le bleu ;
+     pays choisis en rouge orangé, hors de la gamme ; contour du pays survolé */
+  --map-sea:color-mix(in oklch,var(--link) 7%,var(--bg));--map-0:var(--soft);--map-edge:var(--bg);--map-lv:var(--map-0);
+  --map-lo:light-dark(oklch(0.96 0.07 105),oklch(0.34 0.08 275));--map-hi:light-dark(oklch(0.32 0.15 275),oklch(0.93 0.16 105));
+  --map-1:var(--map-lo);--map-2:color-mix(in oklch,var(--map-hi) 10%,var(--map-lo));--map-3:color-mix(in oklch,var(--map-hi) 20%,var(--map-lo));
+  --map-4:color-mix(in oklch,var(--map-hi) 30%,var(--map-lo));--map-5:color-mix(in oklch,var(--map-hi) 40%,var(--map-lo));
+  --map-6:color-mix(in oklch,var(--map-hi) 50%,var(--map-lo));--map-7:color-mix(in oklch,var(--map-hi) 60%,var(--map-lo));
+  --map-8:color-mix(in oklch,var(--map-hi) 70%,var(--map-lo));--map-9:color-mix(in oklch,var(--map-hi) 80%,var(--map-lo));
+  --map-10:color-mix(in oklch,var(--map-hi) 90%,var(--map-lo));--map-11:var(--map-hi);
+  --map-on:light-dark(oklch(0.6 0.21 32),oklch(0.72 0.18 32));--map-hover:var(--fg);
+  --map-h:72vh;--map-ratio:2;--map-swatch:var(--s-5);
   /* empilement : en-tête < menus flottants < voile mobile < tiroir des filtres */
   --z-header:5;--z-menu:10;--z-scrim:15;--z-drawer:20}
 /* couleur de famille : --fc pour le texte et les filets (lisible sur bg et --tint), --fs pour les aplats sous texte blanc */
@@ -297,19 +303,39 @@ ol.al li::before{content:counter(al);position:absolute;left:0;top:var(--item-p,v
 ol.al i{font-size:var(--t-lead);font-weight:var(--fw-semibold);font-style:normal}
 /* ---------- carte du monde (#/map) : recherche, carte zoomable (src/app.js, buildMap), boutons de zoom, info au survol ---------- */
 .mapw{margin-top:var(--s-5)}
-.map-q{max-width:var(--map-search-w);margin-bottom:var(--s-3)}
-.map-frame{position:relative;aspect-ratio:var(--map-ratio);max-height:var(--map-h);overflow:hidden;border:var(--bw) solid var(--line);border-radius:var(--r-lg);background:var(--map-sea)}
+/* largeur imposée : sans elle, la hauteur maximale rétrécirait aussi la largeur (proportions gardées) et le cadre
+   se calerait à gauche */
+.map-frame{position:relative;width:100%;aspect-ratio:var(--map-ratio);max-height:var(--map-h);overflow:hidden;border:var(--bw) solid var(--line);border-radius:var(--r-lg);background:var(--map-sea)}
 .map{display:block;width:100%;height:100%;cursor:grab;touch-action:none;user-select:none}
 .map.drag{cursor:grabbing}
-.map path,.map circle{fill:var(--map-0);stroke:var(--map-edge);stroke-width:var(--bw);stroke-linejoin:round;vector-effect:non-scaling-stroke}
-.map .l1{fill:var(--map-1)}.map .l2{fill:var(--map-2)}.map .l3{fill:var(--map-3)}.map .l4{fill:var(--map-4)}.map .l5{fill:var(--map-5)}
-.map:not(.drag) [data-c]:not(.l0):hover{fill:var(--map-hover);cursor:pointer}
-.map .on,.map:not(.drag) .on:hover{fill:var(--map-on)}
-.map circle{stroke:var(--map-on)}
+:where(.map,.map-leg) .l1{--map-lv:var(--map-1)}:where(.map,.map-leg) .l2{--map-lv:var(--map-2)}:where(.map,.map-leg) .l3{--map-lv:var(--map-3)}
+:where(.map,.map-leg) .l4{--map-lv:var(--map-4)}:where(.map,.map-leg) .l5{--map-lv:var(--map-5)}:where(.map,.map-leg) .l6{--map-lv:var(--map-6)}
+:where(.map,.map-leg) .l7{--map-lv:var(--map-7)}:where(.map,.map-leg) .l8{--map-lv:var(--map-8)}:where(.map,.map-leg) .l9{--map-lv:var(--map-9)}
+:where(.map,.map-leg) .l10{--map-lv:var(--map-10)}:where(.map,.map-leg) .l11{--map-lv:var(--map-11)}
+.map path,.map circle{fill:var(--map-lv);stroke:var(--map-edge);stroke-width:var(--bw);stroke-linejoin:round;vector-effect:non-scaling-stroke}
+.map .land{fill:var(--map-0)}
+.map [data-c]:not(.l0){cursor:pointer}
+.map.drag,.map.drag *{cursor:grabbing}
+.map .on{fill:var(--map-on)}
+.map circle{stroke:var(--fg)}
+.map .hov{stroke:var(--map-hover);stroke-width:var(--bw-strong)}
 .map circle.l0:not(.on){display:none}
+/* bulle du survol : dans la carte, près du curseur, à taille fixe (groupe mis à l'échelle par src/app.js) */
+/* masquée par visibility (pas display:none) : elle reste mise en page, donc mesurable dès le premier survol */
+.map .tip{visibility:hidden;pointer-events:none}
+.map .tip.show{visibility:visible}
+.map .tip rect{rx:var(--r-sm);fill:var(--bg);stroke:var(--line-strong);stroke-width:var(--bw);vector-effect:non-scaling-stroke}
+.map .tip text{fill:var(--fg);font:var(--fw-medium) var(--t-sm) var(--txt)}
+.map .tip .flag{font-family:var(--flag)}
+/* liste en pastilles limitée à n rangées entières (data-rows, src/app.js : rowsClip) */
+[data-rows]:not(.open) li.x{display:none}
 .map-z{position:absolute;top:var(--s-3);right:var(--s-3);display:flex;flex-direction:column;gap:var(--s-1)}
-.map-info{position:absolute;left:var(--s-3);bottom:var(--s-3);padding:var(--s-1) var(--s-3);border:var(--bw) solid var(--line);border-radius:var(--r-pill);background:var(--bg);font-size:var(--t-sm);pointer-events:none}
-.map-info:empty{display:none}
+/* légende : une case par niveau, seuil inférieur écrit sous un niveau sur deux (1, 4, 16, 64, 256, 1 024+) */
+.map-leg{position:absolute;left:var(--s-3);bottom:var(--s-3);display:flex;gap:var(--s-0);align-items:flex-start;padding:var(--s-2) var(--s-3);border:var(--bw) solid var(--line);border-radius:var(--r-md);background:var(--bg);color:var(--mut);font-size:var(--t-2xs);line-height:var(--lh-snug)}
+.map-leg b{margin-right:var(--s-2);color:var(--fg);font-size:var(--t-xs);font-weight:var(--fw-semibold)}
+.map-leg span{display:flex;flex-direction:column;gap:var(--s-0);align-items:flex-start;min-width:var(--map-swatch);font-variant-numeric:tabular-nums}
+.map-leg i{width:var(--map-swatch);height:var(--map-swatch);border-radius:var(--s-0);background:var(--map-lv)}
+.map-leg small{font-size:inherit;white-space:nowrap}
 /* ---------- mobile : en-tête sur deux lignes, filtres en tiroir, tableaux en fiches ---------- */
 @media (max-width:800px){
   :root{--ctl-h-xs:32px;--ctl-h-sm:36px;--ctl-h-md:44px;--check:var(--check-lg);--map-ratio:4/5}
