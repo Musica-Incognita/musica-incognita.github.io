@@ -75,7 +75,7 @@
   --icon-xs:14px;--icon-sm:16px;--icon-md:20px;--icon-lg:24px;--icon-xl:28px;
   --check-xs:12px;--check-sm:14px;--check-md:16px;--check-lg:20px;--check-xl:24px;
   --control-h:var(--ctl-h-md);--control-h-lg:var(--ctl-h-lg);--icon:var(--icon-md);--logo-size:56px;--t-brand:30px;--check:var(--check-md);
-  --header-h:80px;--side-w:260px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--gutter:clamp(16px,3vw,40px);
+  --header-h:80px;--side-w:260px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--rk-pos-w:30em;--rk-bleed:calc(var(--gutter) / -2);--gutter:clamp(16px,3vw,40px);
   --search-w:720px;--col-min:340px;--text-w:72ch;--label-w:40%;--menu-h:280px;--sugg-h:60vh;--drawer-w:min(330px,86vw);
   --hero-pad:clamp(var(--s-6),3.5vw,var(--s-9));--chev:6px;--chev-gap:5px;--chev-bw:1.6px;--chev-rot:45deg;--clip-lines:2;--sx-shift:-.14em;--star-shift:-.22em;--sx-size:1em;--viewport-h:100vh;
   --dur:.2s;--dur-side:.3s;--ease-side:cubic-bezier(.2,.7,.2,1);
@@ -363,7 +363,10 @@ table.wt td.t{font-weight:var(--fw-semibold)}
 table.rk td.m,table.rk td.r{width:1%;text-align:right;white-space:nowrap;font:var(--fw-black) var(--t-md) var(--disp)}
 /* rang : colonne centrée, titre compris */
 table.rk th.r,table.rk td.r{text-align:center}
-table.rk td.p{font-size:var(--t-xs);color:var(--mut)}
+/* positions : colonne resserrée (album et artiste gagnent la place) */
+table.rk td.p{width:var(--rk-pos-w);font-size:var(--t-xs);color:var(--mut)}
+/* tableau élargi dans les marges de la page (moitié de la gouttière de chaque côté) */
+.tbl:has(>table.rk){margin-inline:var(--rk-bleed)}
 table.rk td{vertical-align:middle}
 /* colonne des liens d'écoute, en fin de ligne */
 table.rk td.lk{width:1%;white-space:nowrap;text-align:right}
@@ -493,6 +496,8 @@ ol.al .ls{margin-left:0}
   table.rk td.lk{text-align:left;padding-top:var(--s-2)}
   table.wt td.t{font-size:var(--t-lead)}
   table.rk .eq{display:inline;margin-right:var(--s-2)}
+  .tbl:has(>table.rk){margin-inline:0}  /* mobile : cartes dans la largeur de la page */
+  table.rk td.p{width:auto}
 }
 /* écran moyen : « Carte » et « Artiste au hasard » en icône seule (libellé en infobulle), puis aussi « Classement »
    sous 1 000 px, pour garder la barre sur une ligne */
