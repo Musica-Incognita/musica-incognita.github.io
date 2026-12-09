@@ -1,0 +1,43 @@
+"""Serveur local du site construit (_site/), qui se comporte comme GitHub Pages : vraies adresses (/a/<id>/ sert
+a/<id>/index.html, /a/<id> est redirigée vers /a/<id>/), adresse inconnue -> 404.html avec le code 404.
+Utilisé par make.py serve (aperçu local), check.py et og.py (pages ouvertes dans Chromium)."""
+import contextlib
+import functools
+import http.server
+import threading
+from pathlib import Path
+
+
+def make_server(site, port=0):
+    """Serveur http sur 127.0.0.1 (port 0 : un port libre au hasard), pas encore démarré."""
+    site = Path(site)
+
+    class Handler(http.server.SimpleHTTPRequestHandler):
+        def log_message(self, *a):
+            pass
+
+        def send_error(self, code, message=None, explain=None):
+            page = site / "404.html"
+            if code != 404 or not page.exists():
+                return super().send_error(code, message, explain)
+            body = page.read_bytes()
+            self.send_response(404)
+            self.send_header("Content-Type", "text/html; charset=utf-8")
+            self.send_header("Content-Length", str(len(body)))
+            self.end_headers()
+            if self.command != "HEAD":
+                self.wfile.write(body)
+
+    return http.server.ThreadingHTTPServer(("127.0.0.1", int(port)), functools.partial(Handler, directory=str(site)))
+
+
+@contextlib.contextmanager
+def served(site, port=0):
+    """with served(_site) as base : site servi en tâche de fond le temps du bloc ; base = « http://127.0.0.1:<port> »."""
+    srv = make_server(site, port)
+    threading.Thread(target=srv.serve_forever, daemon=True).start()
+    try:
+        yield f"http://127.0.0.1:{srv.server_address[1]}"
+    finally:
+        srv.shutdown()
+        srv.server_close()

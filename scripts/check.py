@@ -9,20 +9,17 @@
    docs/design-system/fondations.md), attributs style, footer immuable.
 2. Fichiers : le site construit contient tout ce que la page et le manifeste appellent ; une page par adresse
    (artistes, sous-genres, familles…), chacune avec titre, description et image d'aperçu existante.
-3. Comparaison avec un commit de référence (construit dans un git worktree temporaire) : DOM de plusieurs pages
-   (scripts et attributs techniques retirés) et captures d'écran (ordinateur, mobile, clair, sombre) comparées pixel
-   à pixel. Un écart n'est pas forcément une erreur : il doit correspondre au changement voulu.
-4. Mode en ligne (vraies adresses /a/<id>/, servies par un serveur local) : même rendu qu'en file:// (#/…), liens
-   internes en chemins.
+3. Pages ouvertes dans Chromium, servies comme sur GitHub Pages (scripts/server.py) : aucune erreur JavaScript ni
+   valeur de l'URL injectée, sur les pages de référence et des adresses à risque ; liens internes en vrais chemins.
+4. Comparaison avec un commit de référence (construit dans un git worktree temporaire, servi de même) : DOM de
+   plusieurs pages (scripts et attributs techniques retirés) et captures d'écran (ordinateur, mobile, clair, sombre)
+   comparées pixel à pixel. Un écart n'est pas forcément une erreur : il doit correspondre au changement voulu.
 
 Le site courant est reconstruit au préalable (scripts/build.py). Code de sortie 1 si un contrôle statique ou de
 fichiers échoue ; les écarts de rendu sont seulement affichés."""
 import argparse
-import functools
-import http.server
 import json
 from collections import Counter
-import threading
 import re
 import shutil
 import subprocess
@@ -31,6 +28,8 @@ import tempfile
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+from server import served  # noqa: E402
 FOOTER = 'Made with <span class="heart" aria-label="love">♥</span> and Claude Code'
 
 # variables locales des composants (posées par .sz-*, .dense, .airy, data-fam ou le JS), non déclarées dans :root
@@ -39,20 +38,23 @@ LOCAL_VARS = re.compile(r"--(fc|fs|tint|clip|row-p|item-p|[cpk]-[a-z0-9]+)$")
 ALLOWED = {"0", "1", "-1", "1fr", "100%", "50%", "-50%", "1%", "-105%", "4"}
 ALLOWED_PROPS = {"grid-area", "unicode-range"}
 
-DOM_ROUTES = ["?lang=fr#/", "?lang=en#/f/rock", "?lang=fr#/g/british-invasion", "?lang=fr#/a/the-beatles",
-              "?lang=en#/classements", "?lang=fr&country=FR&dec=1970#/", "?lang=fr&sty=jungle#/a/goldie",
-              "?lang=en#/a-propos", "?lang=fr#/api"]
-SHOTS = [("1400,1000", "", "?lang=fr#/a/the-beatles"), ("1400,1000", "", "?lang=fr#/"),
-         ("1400,1000", "--force-dark-mode", "?lang=fr#/"), ("1400,1000", "--force-dark-mode", "?lang=fr#/g/british-invasion"),
-         ("1400,1000", "", "?lang=fr#/classements"), ("1400,1000", "", "?lang=fr&country=FR#/f/rock"),
-         ("1400,1000", "", "?lang=en#/a-propos"), ("1400,1000", "", "?lang=en#/api"), ("400,1000", "", "?lang=fr#/a/the-beatles"),
-         ("400,1000", "--force-dark-mode", "?lang=fr#/classements")]
+DOM_ROUTES = ["/?lang=fr", "/f/rock/?lang=en", "/g/british-invasion/?lang=fr", "/a/the-beatles/?lang=fr",
+              "/classements/?lang=en", "/?lang=fr&country=FR&dec=1970", "/a/goldie/?lang=fr&sty=jungle",
+              "/a-propos/?lang=en", "/api/?lang=fr"]
+SHOTS = [("1400,1000", "", "/a/the-beatles/?lang=fr"), ("1400,1000", "", "/?lang=fr"),
+         ("1400,1000", "--force-dark-mode", "/?lang=fr"), ("1400,1000", "--force-dark-mode", "/g/british-invasion/?lang=fr"),
+         ("1400,1000", "", "/classements/?lang=fr"), ("1400,1000", "", "/f/rock/?lang=fr&country=FR"),
+         ("1400,1000", "", "/a-propos/?lang=en"), ("1400,1000", "", "/api/?lang=en"), ("400,1000", "", "/a/the-beatles/?lang=fr"),
+         ("400,1000", "--force-dark-mode", "/classements/?lang=fr")]
 # adresses à risque : paramètres inconnus ou forgés, identifiants absents ou mal encodés. Chaque page doit s'afficher
-# sans erreur JavaScript, et aucune valeur de l'URL ne doit arriver telle quelle dans la page.
+# sans erreur JavaScript, et aucune valeur de l'URL ne doit arriver telle quelle dans la page. Une adresse inconnue
+# reçoit 404.html du serveur : les identifiants inconnus passent donc par d'anciens liens en #/…, que l'accueil
+# convertit et que l'application traite (« Page introuvable »).
 XSS = "<img src=x onerror=document.title='XSS'>"
-ROBUST_ROUTES = ["?sty=inconnu#/", "?sex=q&country=ZZ&canon=x#/", "?dec=1975,abc#/classements", f"?dec={XSS}#/",
-                 f"?country={XSS}&sty={XSS}#/", "#/a/inconnu", "#/g/inconnu", "#/f/inconnu", "#/a/%E0", "#/g/%",
-                 "#/inconnu", "?lang=en&sty=jungle&dec=1990&sex=f,x#/r", "#/f/bass-music-uk", "#/a/knaan"]
+ROBUST_ROUTES = ["/?sty=inconnu", "/?sex=q&country=ZZ&canon=x", "/classements/?dec=1975,abc", f"/?dec={XSS}",
+                 f"/?country={XSS}&sty={XSS}", "/#/a/inconnu", "/#/g/inconnu", "/#/f/inconnu", "/#/a/%E0", "/#/g/%",
+                 "/#/inconnu", "/?lang=en&sty=jungle&dec=1990&sex=f,x#/r", "/#/a/the-beatles", "/f/bass-music-uk/",
+                 "/a/knaan/"]
 CHROME = ["chromium", "--headless=new", "--disable-gpu", "--no-sandbox", "--hide-scrollbars"]
 
 
@@ -131,9 +133,9 @@ def unit_tests():
     return r.returncode == 0
 
 
-def unpack_check(site):
+def unpack_check(site, base):
     """unpack() (src/app.js) doit rendre exactement data/db.json, moins les champs que compact() retire : test dans
-    Chromium, avec le vrai assets/db.js."""
+    Chromium, avec le vrai assets/db.js (site servi à l'adresse base)."""
     import html as H
     print("== Base compacte : unpack(compact(db)) = db")
     app = (ROOT / "src" / "app.js").read_text(encoding="utf-8")
@@ -143,7 +145,7 @@ def unpack_check(site):
     page.write_text(f'<!DOCTYPE html><meta charset="utf-8"><body><script src="assets/{db_js.name}"></script><script>{src}\n'
                     "document.body.textContent = JSON.stringify(unpack(window.MI_DB));</script>", encoding="utf-8")
     try:
-        out = subprocess.run(CHROME + ["--virtual-time-budget=5000", "--dump-dom", page.as_uri()], capture_output=True, text=True).stdout
+        out = subprocess.run(CHROME + ["--virtual-time-budget=5000", "--dump-dom", f"{base}/{page.name}"], capture_output=True, text=True).stdout
     finally:
         page.unlink()
     got = json.loads(H.unescape(re.search(r"<body>(.*)</body>", out, re.S).group(1)))
@@ -240,25 +242,26 @@ def strip_dom(html):
     return re.sub(r">\s+<", "><", html)
 
 
-def dom(site, route):
-    out = subprocess.run(CHROME + ["--virtual-time-budget=5000", "--dump-dom", (site / "index.html").as_uri() + route],
-                         capture_output=True, text=True)
+def dom(base, route):
+    out = subprocess.run(CHROME + ["--virtual-time-budget=5000", "--dump-dom", base + route], capture_output=True, text=True)
     return strip_dom(out.stdout)
 
 
-def js_errors(site):
+def js_errors(base):
     """Erreurs JavaScript (console « Uncaught ») et page vide ou injectée, sur toutes les routes de référence et les
-    adresses à risque."""
+    adresses à risque ; liens internes restés en #/… (fixLinks() les écrit en vrais chemins)."""
     print("== Erreurs JavaScript et adresses à risque")
     bad = 0
     for r in DOM_ROUTES + ROBUST_ROUTES:
         out = subprocess.run(CHROME + ["--enable-logging=stderr", "--v=0", "--virtual-time-budget=5000", "--dump-dom",
-                                       (site / "index.html").as_uri() + r], capture_output=True, text=True)
+                                       base + r], capture_output=True, text=True)
         errs = [m.group(1) for m in re.finditer(r'CONSOLE[^\]]*\] "(Uncaught[^"]*)"', out.stderr)]
         if 'class="w"' not in out.stdout:
             errs.append("page vide")
         if "onerror=" in out.stdout or "<title>XSS" in out.stdout:
             errs.append("valeur de l'URL injectée dans la page")
+        if 'href="#/' in out.stdout:
+            errs.append("liens internes en #/…")
         if errs:
             bad += 1
             print(f"  {r} : {' ; '.join(errs)}")
@@ -266,9 +269,9 @@ def js_errors(site):
     return not bad
 
 
-def shot(site, size, flags, route, png):
+def shot(base, size, flags, route, png):
     subprocess.run(CHROME + ["--virtual-time-budget=6000", f"--window-size={size}", *flags.split(),
-                             f"--screenshot={png}", (site / "index.html").as_uri() + route], capture_output=True)
+                             f"--screenshot={png}", base + route], capture_output=True)
 
 
 def diff_shots(a, b):
@@ -294,63 +297,28 @@ def compare(ref):
         subprocess.run(["git", "worktree", "add", "-q", "--detach", str(wt), ref], cwd=ROOT, check=True)
         try:
             subprocess.run([sys.executable, "scripts/build.py"], cwd=wt, check=True, capture_output=True)
-            old, new = site_dir(wt), site_dir(ROOT)
-            print(f"== DOM comparé à {ref}")
-            same = 0
-            for r in DOM_ROUTES:
-                if dom(old, r) == dom(new, r):
-                    same += 1
-                else:
-                    print(f"  différent : {r}")
-            print(f"  identiques : {same} / {len(DOM_ROUTES)}")
-            print(f"== Captures comparées à {ref}")
-            for size, flags, route in SHOTS:
-                a, b = Path(tmp) / "a.png", Path(tmp) / "b.png"
-                shot(old, size, flags, route, a)
-                shot(new, size, flags, route, b)
-                print(f"  {size:9} {flags or 'clair':17} {route:34} {diff_shots(a, b)}")
+            with served(site_dir(wt)) as old, served(site_dir(ROOT)) as new:
+                compare_sites(ref, old, new, tmp)
         finally:
             subprocess.run(["git", "worktree", "remove", "--force", str(wt)], cwd=ROOT)
 
 
-def to_path(route):
-    """?lang=fr#/a/x -> /a/x/?lang=fr (adresse en ligne)."""
-    q, _, h = route.partition("#")
-    p = h.strip("/")
-    return "/" + (p + "/" if p else "") + q
-
-
-def path_mode(site):
-    """Le site servi en http (vraies adresses) doit s'afficher comme en file:// (routes #/…)."""
-    handler = functools.partial(type("Q", (http.server.SimpleHTTPRequestHandler,), {"log_message": lambda *a: None}), directory=str(site))
-    srv = http.server.ThreadingHTTPServer(("127.0.0.1", 0), handler)
-    threading.Thread(target=srv.serve_forever, daemon=True).start()
-    base = f"http://127.0.0.1:{srv.server_address[1]}"
-    # liens de page : /a/x/ en ligne, #/a/x en file:// ; fichiers de l'API : /api/….json en ligne, api/….json en file://
-    norm = lambda h: re.sub(r'href="/((?:[afg]|classements|a-propos|api)[^"]*?)/?"', lambda m: f'href="#/{m.group(1)}"',
-                            re.sub(r'href="/(api/[^"]+\.json)"', r'href="\1"', h)).replace('href="/"', 'href="#/"')
-    try:
-        print("== Mode en ligne (vraies adresses) comparé au mode file://")
-        same = 0
-        for r in DOM_ROUTES:
-            out = subprocess.run(CHROME + ["--virtual-time-budget=5000", "--dump-dom", base + to_path(r)], capture_output=True, text=True)
-            online = strip_dom(out.stdout)
-            if '"#/' in online.replace('href="#/"', ""):
-                print(f"  liens #/… restants : {to_path(r)}")
-            if norm(online) == dom(site, r):
-                same += 1
-            else:
-                print(f"  différent : {to_path(r)}")
-        print(f"  DOM identiques : {same} / {len(DOM_ROUTES)}")
-        with tempfile.TemporaryDirectory() as tmp:
-            for size, flags, r in SHOTS[:2] + SHOTS[-2:]:
-                a, b = Path(tmp) / "a.png", Path(tmp) / "b.png"
-                shot(site, size, flags, r, a)
-                subprocess.run(CHROME + ["--virtual-time-budget=6000", f"--window-size={size}", *flags.split(),
-                                         f"--screenshot={b}", base + to_path(r)], capture_output=True)
-                print(f"  {size:9} {flags or 'clair':17} {to_path(r):34} {diff_shots(a, b)}")
-    finally:
-        srv.shutdown()
+def compare_sites(ref, old, new, tmp):
+    """old, new : adresses des sites servis (référence et site courant)."""
+    print(f"== DOM comparé à {ref}")
+    same = 0
+    for r in DOM_ROUTES:
+        if dom(old, r) == dom(new, r):
+            same += 1
+        else:
+            print(f"  différent : {r}")
+    print(f"  identiques : {same} / {len(DOM_ROUTES)}")
+    print(f"== Captures comparées à {ref}")
+    for size, flags, route in SHOTS:
+        a, b = Path(tmp) / "a.png", Path(tmp) / "b.png"
+        shot(old, size, flags, route, a)
+        shot(new, size, flags, route, b)
+        print(f"  {size:9} {flags or 'clair':17} {route:34} {diff_shots(a, b)}")
 
 
 def main():
@@ -371,11 +339,10 @@ def main():
     if not args.static:
         if not shutil.which("chromium"):
             sys.exit("chromium introuvable : comparaison impossible (utiliser --static)")
-        ok &= js_errors(site_dir(ROOT))
-        ok &= unpack_check(site_dir(ROOT))
+        with served(site_dir(ROOT)) as base:
+            ok &= js_errors(base)
+            ok &= unpack_check(site_dir(ROOT), base)
         compare(args.ref)
-        if site_dir(ROOT) != ROOT:
-            path_mode(site_dir(ROOT))
     sys.exit(0 if ok else 1)
 
 

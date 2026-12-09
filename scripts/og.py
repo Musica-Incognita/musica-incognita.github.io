@@ -57,9 +57,11 @@ def page(body, extra_css=""):
 
 
 def fam_colors():
-    """Feuille <style id="fam-colors"> générée par src/app.js, lue dans la page d'accueil rendue."""
-    dom = subprocess.run(["chromium", "--headless=new", "--disable-gpu", "--no-sandbox", "--virtual-time-budget=4000",
-                          "--dump-dom", (ROOT / "_site" / "index.html").as_uri()], capture_output=True, text=True).stdout
+    """Feuille <style id="fam-colors"> générée par src/app.js, lue dans la page d'accueil rendue (site servi en local)."""
+    from server import served
+    with served(ROOT / "_site") as base:
+        dom = subprocess.run(["chromium", "--headless=new", "--disable-gpu", "--no-sandbox", "--virtual-time-budget=4000",
+                              "--dump-dom", base + "/"], capture_output=True, text=True).stdout
     m = re.search(r'<style id="fam-colors">(.*?)</style>', dom, re.S)
     if not m:
         raise SystemExit("couleurs de famille introuvables dans la page rendue")

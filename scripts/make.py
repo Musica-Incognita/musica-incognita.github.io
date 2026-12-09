@@ -2,7 +2,7 @@
 
     python3 scripts/make.py site              # construit le site (_site/)
     python3 scripts/make.py check [--ref X]   # construit et vérifie (comparaison avec le dernier commit ou X)
-    python3 scripts/make.py serve [port]      # construit et sert _site/ en local avec les vraies adresses (8000)
+    python3 scripts/make.py serve [port]      # construit et sert _site/ en local comme GitHub Pages (8000)
     python3 scripts/make.py images            # logo, icônes, images d'aperçu (après un changement de logo,
                                               # de couleurs, de polices ou de chiffres clés)
     python3 scripts/make.py data [étapes]     # classements puis MusicBrainz, puis le site (long, réseau)
@@ -15,8 +15,6 @@ Ordre des dépendances :
 
 Chaque script reste utilisable seul. Les variables MB_SCOPE et MB_GAP gardent leur effet ;
 make.py ne lance jamais MB_SCOPE=tout de lui-même. Le workflow GitHub appelle build.py et check.py directement."""
-import functools
-import http.server
 import os
 import subprocess
 import sys
@@ -59,27 +57,11 @@ def data(*stages):
 
 
 def serve(port="8000", *_):
+    """Construit le site et le sert comme GitHub Pages (scripts/server.py) : vraies adresses, 404.html."""
     run("build.py")
-    site = ROOT / "_site"
-
-    class Handler(http.server.SimpleHTTPRequestHandler):
-        """Comme GitHub Pages : adresse inconnue -> _site/404.html (avec le code 404)."""
-        def log_message(self, *a):
-            pass
-
-        def send_error(self, code, message=None, explain=None):
-            if code != 404:
-                return super().send_error(code, message, explain)
-            body = (site / "404.html").read_bytes()
-            self.send_response(404)
-            self.send_header("Content-Type", "text/html; charset=utf-8")
-            self.send_header("Content-Length", str(len(body)))
-            self.end_headers()
-            if self.command != "HEAD":
-                self.wfile.write(body)
-
-    handler = functools.partial(Handler, directory=str(site))
-    srv = http.server.ThreadingHTTPServer(("127.0.0.1", int(port)), handler)
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from server import make_server
+    srv = make_server(ROOT / "_site", port)
     print(f"Site local : http://127.0.0.1:{port}/  (Ctrl+C pour arrêter)", flush=True)
     try:
         srv.serve_forever()
