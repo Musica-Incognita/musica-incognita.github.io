@@ -1,0 +1,61 @@
+"""Langues : choix au démarrage, fichier de la langue chargé seul puis à la demande, pluriels et listes."""
+import re
+import unittest
+
+from commun import PageTest, expect
+
+
+class Langues(PageTest):
+    def test_seule_la_langue_choisie_est_chargee(self):
+        p, vus = self.page, []
+        p.on("request", lambda r: vus.append(r.url) if "/assets/i18n/" in r.url else None)
+        self.open("/")
+        self.assertEqual([re.search(r"i18n/(\w+)\.js", u).group(1) for u in vus], ["fr"])
+        # l'autre langue est chargée au premier changement, une seule fois
+        p.click('.lsw button[data-l="en"]')
+        expect(p.locator("html")).to_have_attribute("lang", "en")
+        p.click('.lsw button[data-l="fr"]')
+        p.click('.lsw button[data-l="en"]')
+        expect(p.locator("#rank")).to_contain_text("Album ranking")
+        self.assertEqual([re.search(r"i18n/(\w+)\.js", u).group(1) for u in vus], ["fr", "en"])
+
+    def test_un_bouton_par_langue(self):
+        p = self.page
+        self.open("/")
+        boutons = p.locator(".lsw button")
+        self.assertEqual(boutons.evaluate_all("l => l.map(b => [b.dataset.l, b.textContent, b.title])"),
+                         [["en", "EN", "English"], ["fr", "FR", "Français"]])
+        expect(p.locator('.lsw button[data-l="fr"]')).to_have_attribute("aria-pressed", "true")
+
+    def test_textes_fixes_ecrits_dans_la_langue_par_defaut(self):
+        # la page servie porte déjà les textes anglais (avant le JavaScript), retraduits ensuite si besoin
+        html = self.page.request.get(self.base + "/").text()
+        self.assertIn('<html lang="en">', html)
+        self.assertRegex(html, r'id="reset" data-i18n="filters.reset">Reset filters</button>')
+        self.assertIn('placeholder="Search for an artist, album or subgenre…"', html)
+        self.open("/")
+        expect(self.page.locator("#reset")).to_have_text("Réinitialiser les filtres")
+
+    def test_pluriels_et_listes_selon_la_langue(self):
+        p = self.page
+        self.open("/?lang=fr")
+        t = lambda js: p.evaluate(js)
+        self.assertEqual(t("[T('common.n_artists', { n: 1 }), T('common.n_artists', { n: 1234 })]"), ["1 artiste", "1\u202f234 artistes"])
+        self.assertEqual(t("orList(['a', 'b', 'c'])"), "a, b ou c")
+        p.click('.lsw button[data-l="en"]')
+        expect(p.locator("html")).to_have_attribute("lang", "en")
+        self.assertEqual(t("[T('common.n_artists', { n: 1 }), T('common.n_artists', { n: 1234 })]"), ["1 artist", "1,234 artists"])
+        self.assertEqual(t("andList(['a', 'b', 'c'])"), "a, b, and c")
+
+    def test_langue_du_navigateur_inconnue_langue_par_defaut(self):
+        ctx = self.browser.new_context(locale="de-DE")
+        self.addCleanup(ctx.close)
+        p = ctx.new_page()
+        p.goto(self.base + "/")
+        p.wait_for_selector("#main .w")
+        expect(p.locator("html")).to_have_attribute("lang", "en")
+        expect(p.locator("#reset")).to_have_text("Reset filters")
+
+
+if __name__ == "__main__":
+    unittest.main()

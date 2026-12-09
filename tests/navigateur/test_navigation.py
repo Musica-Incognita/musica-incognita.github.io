@@ -90,7 +90,10 @@ class Navigation(PageTest):
     def test_adresse_inexistante_404(self):
         r = self.page.goto(self.base + "/a/inconnu/")
         self.assertEqual(r.status, 404)
-        expect(self.page).to_have_title(re.compile("Page not found"))
+        # page 404 dans la langue du navigateur (fr-FR), plus dans les deux langues côte à côte
+        expect(self.page).to_have_title(re.compile("^Page introuvable"))
+        expect(self.page.locator("h2")).to_have_text("Page introuvable")
+        expect(self.page.locator("html")).to_have_attribute("lang", "fr")
         self.page.click('a.btn.solid[href="/"]')
         self.page.wait_for_selector("#main .w")
         self.assertEqual(self.path(), "/")
