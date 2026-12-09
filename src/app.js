@@ -462,7 +462,7 @@ function mountMap() {
   box.replaceChildren(mapW);
   mapCnt = mapCounts();
   mapW.querySelectorAll('svg [data-c]').forEach(n => { const c = n.dataset.c;
-    n.setAttribute('class', `${n.tagName === 'circle' ? 'dot ' : ''}l${mapLevel(mapCnt[c] || 0)}${st.country.includes(c) ? ' on' : ''}`); });
+    n.setAttribute('class', `l${mapLevel(mapCnt[c] || 0)}${st.country.includes(c) ? ' on' : ''}`); });
   // pays ajouté par la colonne des filtres, la liste des pays ou l'adresse : la carte le cadre (pas après un clic sur la carte)
   const added = mapPrev ? st.country.filter(c => !mapPrev.includes(c)) : st.country;
   mapApply();
@@ -505,7 +505,7 @@ function buildMap() {
   // survol : pays mis en avant (contour, au premier plan) et bulle près du curseur (nom, nombre d'artistes, sélection)
   let hov = null, lastE = null;
   // police des drapeaux chargée après coup : la bulle affichée est remesurée
-  document.fonts.addEventListener('loadingdone', () => { if (hov && lastE) hover(hov, lastE); });
+  document.fonts.addEventListener('loadingdone', () => { if (el.isConnected && hov && lastE) hover(hov, lastE); });
   const hover = (n, e) => {
     if (n !== hov) {
       hov?.classList.remove('hov'); hov = n;
