@@ -357,7 +357,7 @@ pre.code code{padding:0;background:none}
 table.wt{width:100%;margin:var(--s-2) 0 var(--s-4);border-collapse:collapse;font-size:var(--t-ui)}
 table.wt th{padding:var(--s-2) var(--row-p,var(--s-3));border-bottom:var(--bw) solid var(--line);font:var(--fw-semibold) var(--t-sm) var(--txt);color:var(--mut);text-align:left}
 table.wt td{padding:var(--row-p,var(--s-3));border-bottom:var(--bw) solid var(--line);text-align:left;vertical-align:top}
-table.wt tr:hover td{background:var(--box)}
+table.wt tr:hover td{background:var(--row-hover)}
 table.wt td.n{width:1%;color:var(--mut);text-align:right;font-variant-numeric:tabular-nums}
 table.wt td.t{font-weight:var(--fw-semibold)}
 table.rk td.m,table.rk td.r{width:1%;text-align:right;white-space:nowrap;font:var(--fw-black) var(--t-md) var(--disp)}
@@ -365,6 +365,9 @@ table.rk td.m,table.rk td.r{width:1%;text-align:right;white-space:nowrap;font:va
 table.rk th.r,table.rk td.r{text-align:center}
 table.rk td.p{font-size:var(--t-xs);color:var(--mut)}
 table.rk td{vertical-align:middle}
+/* colonne des liens d'écoute, en fin de ligne */
+table.rk td.lk{width:1%;white-space:nowrap;text-align:right}
+table.rk td.lk .ls{margin-left:0}
 table.rk .eq{display:block;font:var(--fw-regular) var(--t-xs) var(--txt);color:var(--mut)}
 /* ---------- infobox ---------- */
 .infobox{float:right;clear:right;width:var(--infobox-w);margin:0 0 var(--s-5) var(--s-7);overflow:hidden;border:var(--bw) solid var(--line);border-radius:var(--r-md);border-collapse:separate;border-spacing:0;background:var(--box);font-size:var(--t-sm)}
@@ -486,7 +489,8 @@ ol.al .ls{margin-left:0}
   :root:lang(en) table.wt td::before{content:attr(data-l) ": "}
   table.wt td.n,table.wt td.t,table.rk td.r{display:inline;width:auto}
   table.wt td.n{margin-right:var(--s-2)}
-  table.wt td.n::before,table.wt td.t::before,table.rk td.r::before{content:none}
+  table.wt td.n::before,table.wt td.t::before,table.rk td.r::before,table.rk td.lk::before{content:none}
+  table.rk td.lk{text-align:left;padding-top:var(--s-2)}
   table.wt td.t{font-size:var(--t-lead)}
   table.rk .eq{display:inline;margin-right:var(--s-2)}
 }

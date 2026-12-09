@@ -385,12 +385,13 @@ function chartsPage() {
   const cnt = {}; C.albums.forEach(g => cnt[g.r] = (cnt[g.r] || 0) + 1);
   const rows = list.slice(0, chartLimit).map(g => { const a = g.a && A[g.a];
     return `<tr><td class="r">${g.r}${cnt[g.r] > 1 ? ` <span class="eq">${T('charts.tied')}</span>` : ''}</td>
-      <td class="t"><i>${esc(g.t)}</i>${g.y ? ` (${g.y})` : ''}${listen(a || { name: g.ar }, { t: g.t })}</td>
+      <td class="t"><i>${esc(g.t)}</i>${g.y ? ` (${g.y})` : ''}</td>
       <td>${a ? aLink(a) : esc(g.ar)}</td>
-      <td class="p">${g.ranks.map(([l, p]) => `<span title="${esc(L[l].name)}">${esc(short(l))} #${p}</span>`).join(' · ')}</td></tr>`; }).join('');
+      <td class="p">${g.ranks.map(([l, p]) => `<span title="${esc(L[l].name)}">${esc(short(l))} #${p}</span>`).join(' · ')}</td>
+      <td class="lk">${listen(a || { name: g.ar }, { t: g.t })}</td></tr>`; }).join('');
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › ${T('charts.aggregate_ranking')}</div>
   <h2>${T('charts.title')}</h2><div class="sub-t">${T('charts.subtitle', { n: C.albums.length, k: C.lists.length, lists: C.lists.map(l => `<span title="${esc(l.name)}">${esc(l.short)}</span>`).join(', ') })}${anyFilter() ? ` · ${T('charts.matching', { n: list.length })}` : ''}</div>
-  ${list.length ? `<table class="wt rk"><tr><th class="r">${T('charts.rank')}</th><th>${T('common.album')}</th><th>${T('common.artist')}</th><th>${T('charts.positions')}</th></tr>${rows}</table>` : `<p class="empty">${T('charts.none')}</p>`}
+  ${list.length ? `<table class="wt rk"><tr><th class="r">${T('charts.rank')}</th><th>${T('common.album')}</th><th>${T('common.artist')}</th><th>${T('charts.positions')}</th><th class="lk"></th></tr>${rows}</table>` : `<p class="empty">${T('charts.none')}</p>`}
   ${list.length > chartLimit ? `<div class="more end"><button class="btn" id="chartMore">${T('charts.show_next', { n: Math.min(100, list.length - chartLimit) })}</button></div>` : ''}`;
 }
 // ---------- à propos : sources, licences ----------
