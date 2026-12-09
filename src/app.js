@@ -186,7 +186,7 @@ function tree() {
 $('#tree').addEventListener('change', e => { const i = e.target;
   if (i.dataset.sub) st.sty = i.checked ? st.sty.concat(i.dataset.sub) : st.sty.filter(x => x !== i.dataset.sub);
   if (i.dataset.fam) { const subs = F[i.dataset.fam].subs; st.sty = st.sty.filter(x => !subs.includes(x)); if (i.checked) st.sty = st.sty.concat(subs); }
-  render(); });
+  resetLimits(); render(); });
 function fillSelects() {
   const cnt = (key, fn) => { const m = {}; DB.artists.filter(a => pass(a, key)).forEach(a => fn(a).forEach(k => m[k] = (m[k] || 0) + 1)); return m; };
   const cc = cnt('country', a => [a.country]);
@@ -208,7 +208,7 @@ function multi(sel, key, values, counts, label, pre = () => '') {
   box.dataset.init = 1;
   // render() reconstruit la liste : la case cochée au clavier retrouve le focus, la liste reste ouverte
   const toggle = v => { const kb = dd.contains(document.activeElement);
-    st[key] = st[key].includes(v) ? st[key].filter(x => x !== v) : st[key].concat(v); render();
+    st[key] = st[key].includes(v) ? st[key].filter(x => x !== v) : st[key].concat(v); resetLimits(); render();
     if (kb) (dd.querySelector(`input[data-v="${CSS.escape(v)}"]`) || inp).focus(); };
   const show = b => { box.classList.toggle('open', b); inp.setAttribute('aria-expanded', b); };
   inp.addEventListener('focus', () => show(true));
@@ -417,6 +417,8 @@ function home() {
     <div class="clip">${inl(f.subs.map(id => `${sLink(id)} <small>${S[id].artists.length}</small>`))}</div></div>`).join('')}</div>`).join('')}</div>`;
 }
 let resultLimit = 300;  // artistes affichés par la recherche filtrée avant « Afficher la suite »
+// un filtre change la liste : « Afficher la suite » repart du début (recherche filtrée et classement agrégé)
+const resetLimits = () => { resultLimit = 300; chartLimit = 100; };
 function results() {
   const list = DB.artists.filter(a => pass(a));
   const parts = [];
@@ -579,11 +581,11 @@ function render() {
 }
 function onFilter() {
   st.sex = [...document.querySelectorAll('#fSex input:checked')].map(i => i.value); st.canon = $('#fCanon').checked ? '1' : '';
-  render();
+  resetLimits(); render();
 }
 ['#fCanon'].forEach(s => $(s).addEventListener('change', onFilter));
 document.querySelectorAll('#fSex input').forEach(i => i.addEventListener('change', onFilter));
-const resetFilters = () => { st.country = []; st.dec = []; st.sex = []; st.sty = []; st.canon = ''; resultLimit = 300; };
+const resetFilters = () => { st.country = []; st.dec = []; st.sex = []; st.sty = []; st.canon = ''; resetLimits(); };
 $('#brand').onclick = e => { e.preventDefault(); resetFilters();
   if (route() !== '#/') go('#/'); else render(); };
 $('#reset').onclick = () => { resetFilters(); render(); };
