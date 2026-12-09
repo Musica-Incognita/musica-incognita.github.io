@@ -19,6 +19,8 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
   (`data-theme="light"` ou `"dark"` sur `<html>`, mémorisé dans `localStorage` sous `mi-theme`).
 - Chaque couleur neutre est écrite `light-dark(<clair>, <sombre>)`.
 - Un petit script en ligne dans le `<head>` applique le thème mémorisé avant l'affichage, pour éviter un flash.
+- Barre du navigateur (mobile) : deux `<meta name="theme-color">` (`--bg` clair et sombre) suivent le système ;
+  un thème forcé leur donne à toutes deux sa couleur (`paintTheme()`).
 
 ## Couleurs neutres et sémantiques
 

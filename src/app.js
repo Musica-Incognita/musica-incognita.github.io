@@ -649,6 +649,12 @@ function paintTheme() {
     : svg('<path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/>');
   b.title = dark ? T('Passer en mode jour', 'Switch to light mode') : T('Passer en mode nuit', 'Switch to dark mode');
   b.setAttribute('aria-label', b.title);
+  // barre du navigateur (mobile) : les deux <meta name="theme-color"> suivent le système ; thème choisi au bouton :
+  // tous deux prennent la couleur de ce thème (couleurs d'origine gardées dans data-c)
+  const metas = [...document.querySelectorAll('meta[name="theme-color"]')];
+  metas.forEach(m => { m.dataset.c ??= m.content; });
+  const col = metas.find(m => m.media.includes(dark ? 'dark' : 'light'))?.dataset.c;
+  metas.forEach(m => { m.content = document.documentElement.dataset.theme && col ? col : m.dataset.c; });
 }
 $('#theme').onclick = () => { const t = curTheme() === 'dark' ? 'light' : 'dark';
   document.documentElement.dataset.theme = t; store.set('mi-theme', t); paintTheme(); };
