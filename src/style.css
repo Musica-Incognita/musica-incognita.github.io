@@ -243,9 +243,10 @@ ul.inl small{color:var(--mut)}
 /* ---------- mise en page ---------- */
 /* 1re colonne : largeur de la colonne des filtres (ouverte ou repliée en rail), suivie pendant l'animation */
 .layout{display:grid;grid-template-columns:auto minmax(0,1fr);min-height:calc(var(--viewport-h) - var(--header-h))}
-main{display:flex;flex-direction:column;min-width:0;padding:0 0 var(--s-8);background:var(--bg);border-left:var(--bw) solid var(--line)}
+main{display:flex;flex-direction:column;min-width:0;padding:0 0 var(--s-5);background:var(--bg);border-left:var(--bw) solid var(--line)}
 /* contenu étiré : le pied de page (hors de .w) reste en bas d'une page courte */
 main>div.w{flex:1;padding:0 var(--gutter)}
+/* même marge sous le pied (padding de main) qu'entre son filet et la signature (--s-5) */
 main>.foot{margin-inline:var(--gutter)}
 .tbl{overflow-x:auto}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(var(--col-min),1fr));gap:var(--s-4);align-items:start}
