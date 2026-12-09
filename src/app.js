@@ -147,7 +147,8 @@ readFilters();
 function saveUrl() {
   const u = new URLSearchParams(); if (new URLSearchParams(location.search).has('lang')) u.set('lang', LANG);
   for (const k in st) { const v = Array.isArray(st[k]) ? st[k].join(',') : st[k]; if (v) u.set(k, v); }
-  const q = u.toString(); try { history.replaceState(null, '', location.pathname + (q ? '?' + q : '') + location.hash); } catch (e) { /* cadre isolé : l'URL ne peut pas être modifiée */ }
+  // virgules gardées telles quelles (sex=f,x plutôt que sex=f%2Cx) : liens partagés lisibles
+  const q = u.toString().replace(/%2C/g, ','); try { history.replaceState(null, '', location.pathname + (q ? '?' + q : '') + location.hash); } catch (e) { /* cadre isolé : l'URL ne peut pas être modifiée */ }
 }
 function pass(a, ignore) {
   if (st.country.length && ignore !== 'country' && !st.country.includes(a.country)) return false;
