@@ -44,6 +44,12 @@ MusicBrainz ──────┴─ enrich.py ─→ data/cache/*.json, raw/*.j
   album retrouvé, n'est pas retenu si un homonyme d'un autre pays est mieux noté : nom ambigu, artiste laissé non
   identifié (préciser alors `[groupe]` ou `[solo]` dans les seeds). Le choix se recalcule sans réseau :
   `python3 scripts/enrich.py export`.
+- Rattachement d'un album (`match_album()`) : titre identique (parenthèses ignorées), sinon titre inclus dans l'autre
+  (sous-titre, nom de l'artiste) à 2 ans au plus de l'année de la seed. Un album est préféré à un EP ou un single du
+  même titre ; un EP ou un single n'est à égalité que si la seed le dit (`EP`, `single`), et pour un album de la seed,
+  un single ou un EP à plus d'un an de son année est écarté (morceau-titre, réédition). Remixes et autres versions
+  (« remix », « remodel », « edit », « version »…) écartés sauf si la seed les nomme. Un album non rattaché figure dans
+  `verification-report.tsv` (`ALBUM?`).
 - Variables : `MB_GAP` (secondes entre deux requêtes MusicBrainz, 1,6 par défaut) ; `MB_SCOPE=tout` pour vérifier
   toutes les discographies. Par défaut, seules les scènes de niche (`RISKY_SUBS` dans `enrich.py`) sont vérifiées.
   `MB_SCOPE=tout` demande plusieurs heures de requêtes : ne le lancer que volontairement.

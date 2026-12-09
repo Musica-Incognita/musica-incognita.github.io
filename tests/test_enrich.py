@@ -93,5 +93,47 @@ class TestChoose(unittest.TestCase):
         self.assertEqual(self.choose(cands, "VE", ["Xen"], rgs), "arca")
 
 
+class TestMatchAlbum(unittest.TestCase):
+    @staticmethod
+    def rg(id, t, type, y):
+        return {"id": id, "t": t, "type": type, "y": y}
+
+    def test_album_preferred_to_single_of_same_title(self):
+        # Back in Black : le single (1980, même année) ne doit pas passer devant l'album
+        rgs = [self.rg("single", "Back in Black", "Single", 1980), self.rg("album", "Back in Black", "Album", 1980)]
+        self.assertEqual(enrich.match_album("Back in Black", rgs, 1980)["id"], "album")
+        # single réédité plus proche de l'année d'une seed approximative : l'album reste préféré
+        rgs = [self.rg("single", "Trans-Europe Express", "Single", 1977), self.rg("album", "Trans-Europe Express", "Album", 1976)]
+        self.assertEqual(enrich.match_album("Trans-Europe Express", rgs, 1977)["id"], "album")
+
+    def test_single_of_another_year_is_not_the_album(self):
+        rgs = [self.rg("single", "Trans Europe Express", "Single", 1999)]
+        self.assertIsNone(enrich.match_album("Trans-Europe Express", rgs, 1977))
+        self.assertEqual(enrich.match_album("Trans-Europe Express", rgs, 1999)["id"], "single")
+        # sans année (choix du candidat) : le single prouve encore que l'artiste est le bon
+        self.assertEqual(enrich.match_album("Trans-Europe Express", rgs)["id"], "single")
+
+    def test_inclusion_far_from_seed_year_is_a_compilation(self):
+        rgs = [self.rg("compil", "Trans Europe Express / Numbers / Musique Non Stop / Homecomputer", None, 1997)]
+        self.assertIsNone(enrich.match_album("Trans-Europe Express", rgs, 1977))
+        rgs = [self.rg("sub", "Perdition City: Music to an Interior Film", "Album", 2000)]
+        self.assertEqual(enrich.match_album("Perdition City", rgs, 2000)["id"], "sub")
+
+    def test_seed_kind_selects_ep_or_single(self):
+        rgs = [self.rg("album", "Spaces", "Album", 2010), self.rg("ep", "Spaces", "EP", 2009)]
+        self.assertEqual(enrich.match_album("Spaces", rgs, 2009, "EP")["id"], "ep")
+        self.assertEqual(enrich.match_album("Spaces", rgs, 2009)["id"], "album")
+        # single de 1948 : à égalité avec l'album, l'année départage (pas de réédition de 2011)
+        rgs = [self.rg("album", "Chicken Shack Boogie", "Album", 1978),
+               self.rg("remaster", "Chicken-Shack Boogie (Digitally Remastered)", "Single", 2011)]
+        self.assertEqual(enrich.match_album("Chicken Shack Boogie", rgs, 1948, "single")["id"], "album")
+
+    def test_remix_not_matched_by_inclusion(self):
+        rgs = [self.rg("remodel", "Thousand Knives (Thundercat remodel)", "Single", 2022)]
+        self.assertIsNone(enrich.match_album("Thousand Knives", rgs, 1978))
+        rgs = [self.rg("deluxe", "Thousand Knives of Ryuichi Sakamoto", "Album", 1978)]
+        self.assertEqual(enrich.match_album("Thousand Knives", rgs, 1978)["id"], "deluxe")
+
+
 if __name__ == "__main__":
     unittest.main()

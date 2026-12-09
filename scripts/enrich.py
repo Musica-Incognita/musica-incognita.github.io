@@ -157,19 +157,38 @@ def tnorm(t):
     return norm(t)
 
 
-def match_album(title, rgs, year=None):
-    """Release-group correspondant au titre ; parmi plusieurs candidats (rééditions, coffrets, compilations
-    homonymes), préfère un album studio puis l'année la plus proche de celle de la seed (ou la plus ancienne)."""
+# ordre de préférence des types de release-group ; un EP ou un single n'égale un album que si la seed le dit (« k »)
+RG_TYPE_ORDER = {"Album": 0, None: 1, "EP": 2, "Single": 3}
+SEED_KIND_TYPE = {"EP": "EP", "single": "Single"}
+# release-group qui désigne une autre version, écarté sauf si la seed la nomme (« Thousand Knives (Thundercat remodel) »)
+DERIVED = re.compile(r"\b(remix(es|ed)?|remodel(led)?|edits?|versions?|mixes|reworks?|rmx)\b", re.I)
+
+
+def match_album(title, rgs, year=None, kind=None):
+    """Release-group correspondant au titre ; parmi plusieurs candidats (single ou EP homonymes, rééditions, coffrets),
+    préfère un album (ou, à égalité, un EP ou un single si la seed le dit : `kind`), puis l'année la plus proche de
+    celle de la seed (ou la plus ancienne). Un single de 1948 n'a souvent sur MusicBrainz qu'une réédition tardive : à
+    égalité de type, l'année départage. Pour un album de la seed, un single ou un EP à plus d'un an de son année est
+    écarté (Trans-Europe Express, 1977 : pas le single de 1999)."""
     n, n2 = norm(title), tnorm(title)
+    want = SEED_KIND_TYPE.get(kind)
+    order = dict(RG_TYPE_ORDER, **{want: 0}) if want else RG_TYPE_ORDER
     def best(hits):
         if not hits:
             return None
-        return min(hits, key=lambda rg: (rg.get("type") not in ("Album", "EP", "Single", None),
+        return min(hits, key=lambda rg: (order.get(rg.get("type"), 4),
                                          abs(rg["y"] - year) if year and rg.get("y") else (rg.get("y") or 9999) - 1900 if not year else 9999))
+    if not DERIVED.search(title):
+        rgs = [rg for rg in rgs if not DERIVED.search(rg["t"])]
+    if year and not want:  # album de la seed : un single ou un EP d'une autre année est le morceau-titre ou une réédition
+        rgs = [rg for rg in rgs if rg.get("type") not in ("Single", "EP") or not rg.get("y") or abs(rg["y"] - year) <= 1]
     exact = [rg for rg in rgs if norm(rg["t"]) == n or tnorm(rg["t"]) == n2]
     if exact:
         return best(exact)
-    return best([rg for rg in rgs if len(n2) >= 6 and (n2 in norm(rg["t"]) or (len(norm(rg["t"])) >= 6 and norm(rg["t"]) in n))])
+    # titre inclus dans l'autre (sous-titre, nom de l'artiste) : à plus de 2 ans de la seed, c'est une compilation, un
+    # coffret ou une réédition (« Trans Europe Express / Numbers / … » de 1997, « The Best of The Specials »)
+    return best([rg for rg in rgs if len(n2) >= 6 and (n2 in norm(rg["t"]) or (len(norm(rg["t"])) >= 6 and norm(rg["t"]) in n))
+                 and not (year and rg.get("y") and abs(rg["y"] - year) > 2)])
 
 
 def choose(a, cand, rgs_full):
@@ -321,7 +340,7 @@ def stage_export(artists):
         rgs = full.get(c["mbid"], [])
         albums = {}
         for x in a["albums"]:
-            h = match_album(x["t"], rgs, x.get("y"))
+            h = match_album(x["t"], rgs, x.get("y"), x.get("k"))
             if h:
                 albums[x["t"]] = {"y": h.get("y"), "id": h["id"], "title": h["t"]}
             elif c["mbid"] in full:  # seulement si la discographie a été interrogée

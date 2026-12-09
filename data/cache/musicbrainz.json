@@ -78,11 +78,6 @@
 "type": "Person",
 "begin": 1936,
 "albums": {
-"The \"Chirping\" Crickets": {
-"y": 2000,
-"id": "85d4fadd-d777-455b-bd1d-215b0b803f92",
-"title": "The “Chirping” Crickets / Buddy Holly"
-},
 "Buddy Holly": {
 "y": 1958,
 "id": "01522dff-0f0a-4540-a4d3-b9d22b0c12e5",
@@ -789,7 +784,7 @@
 "albums": {
 "Mr. Tambourine Man": {
 "y": 1965,
-"id": "b95f0fea-b9c7-3e27-b49f-70304c33ab6c",
+"id": "2b83d3e4-d461-31d6-9e2a-c99b69421e28",
 "title": "Mr. Tambourine Man"
 },
 "The Notorious Byrd Brothers": {
@@ -813,7 +808,7 @@
 "albums": {
 "Bridge over Troubled Water": {
 "y": 1970,
-"id": "840d6dc5-c003-4b94-9426-ab6544574d02",
+"id": "c39f7f80-d42f-3669-9653-230f8e922083",
 "title": "Bridge Over Troubled Water"
 },
 "Bookends": {
@@ -1037,7 +1032,7 @@
 "albums": {
 "Nick of Time": {
 "y": 1989,
-"id": "0493143e-aefa-4fb3-bc67-1955f06038ed",
+"id": "182a8072-0513-3aa2-b812-9f7a9692731a",
 "title": "Nick of Time"
 },
 "Give It Up": {
@@ -1171,17 +1166,17 @@
 "albums": {
 "Back in Black": {
 "y": 1980,
-"id": "79c5075c-630c-498d-b7c6-d83b4a982490",
+"id": "d3bc1a64-7561-3787-b680-0003aa50f8f1",
 "title": "Back in Black"
 },
 "Highway to Hell": {
 "y": 1979,
-"id": "11019e1c-7eb7-4aaa-a69f-b2b342e3c32f",
+"id": "f85647ec-a69b-3b0a-ad04-bb6076c4dcf1",
 "title": "Highway to Hell"
 },
 "Let There Be Rock": {
 "y": 1977,
-"id": "082bcec9-2e2b-4c66-a67c-017c1850fa49",
+"id": "c9673ff0-15b5-394d-a5ec-3d2a27dfce83",
 "title": "Let There Be Rock"
 }
 }
@@ -1420,7 +1415,7 @@
 },
 "Avalon": {
 "y": 1982,
-"id": "e2341e79-41af-4228-89da-4520e948bc13",
+"id": "4b51d75c-ca0e-3ea7-9950-639eda1f7d1a",
 "title": "Avalon"
 }
 }
@@ -1520,7 +1515,7 @@
 },
 "Propaganda": {
 "y": 1974,
-"id": "3500e8a2-22f4-44f7-860b-f382b77649ae",
+"id": "1ac15e9e-8ed0-3eaa-90f8-94f450839e67",
 "title": "Propaganda"
 }
 }
@@ -1534,12 +1529,12 @@
 "albums": {
 "Born to Run": {
 "y": 1975,
-"id": "e6e5a3fc-80da-4cd9-954f-bd8b6cf1cb75",
+"id": "39b22944-7503-3937-8bba-09b17281cc6a",
 "title": "Born to Run"
 },
 "Born in the U.S.A.": {
 "y": 1984,
-"id": "6b56d7c1-b1c0-43fb-ba21-1a0b5004ce3e",
+"id": "3c39a076-8e52-38f2-8076-260d0672fb23",
 "title": "Born in the U.S.A."
 },
 "Nebraska": {
@@ -2332,19 +2327,9 @@
 "type": "Group",
 "begin": 1970,
 "albums": {
-"Trans-Europe Express": {
-"y": 1999,
-"id": "0e2b636a-3813-476e-898d-d027218e05d2",
-"title": "Trans Europe Express"
-},
-"The Man-Machine": {
-"y": 1996,
-"id": "90a5a689-3431-44b6-a910-b652839fd387",
-"title": "The Man Machine / Radio‐Activity"
-},
 "Autobahn": {
 "y": 1974,
-"id": "5bb58171-9e68-4da2-bdae-f6e5e8ae7524",
+"id": "f73729e8-4501-3088-aa20-44945296036e",
 "title": "Autobahn"
 }
 }
@@ -2536,11 +2521,6 @@
 "y": 1977,
 "id": "702d4a53-9f00-3f57-a723-e5e267518454",
 "title": "Suicide"
-},
-"Suicide: Alan Vega and Martin Rev": {
-"y": 1977,
-"id": "702d4a53-9f00-3f57-a723-e5e267518454",
-"title": "Suicide"
 }
 }
 },
@@ -2574,11 +2554,6 @@
 "y": 1975,
 "id": "ff8f533c-3cb3-3877-9209-11f433edaad2",
 "title": "Horses"
-},
-"Easter": {
-"y": 2008,
-"id": "8912f105-2083-4f72-ac05-2f500f899480",
-"title": "Patti Smith x2: Horses / Easter"
 }
 }
 },
@@ -2665,11 +2640,6 @@
 "y": 1969,
 "id": "3f974fbd-9db8-3dff-9466-b9ae6fd9146c",
 "title": "Hot Rats"
-},
-"We're Only in It for the Money": {
-"y": 1985,
-"id": "4ca2e6ee-7b75-3fba-9312-a1a4bfb4dc54",
-"title": "We’re Only in It for the Money / Lumpy Gravy"
 }
 }
 },
@@ -2830,7 +2800,7 @@
 "albums": {
 "London Calling": {
 "y": 1979,
-"id": "68cd609c-112c-3240-b6e4-9daa51e1f0a7",
+"id": "8d73e45e-7ca1-3cb4-ae28-6da76196c17c",
 "title": "London Calling"
 },
 "The Clash": {
@@ -3276,7 +3246,7 @@
 },
 "American Idiot": {
 "y": 2004,
-"id": "04ee747f-ab6e-3963-bcd0-caba5b8a9c31",
+"id": "de9bf827-a9b0-348b-a7c9-556c03c3fb07",
 "title": "American Idiot"
 },
 "Nimrod": {
@@ -3297,11 +3267,6 @@
 "y": 1999,
 "id": "cd367c59-eb86-384b-bbc7-62f6d2d677b9",
 "title": "Enema of the State"
-},
-"Blink-182": {
-"y": 2008,
-"id": "dbdf9cab-c1a8-4008-a78a-a02494b4aa22",
-"title": "blink-182: Drum Play-Along Volume 10"
 },
 "Dude Ranch": {
 "y": 1997,
@@ -3400,7 +3365,7 @@
 "albums": {
 "Bleed American": {
 "y": 2001,
-"id": "af8acdee-6dad-3a72-af0d-a00391bb3639",
+"id": "a92d9f5f-60a3-3e7d-a0a3-e028c29e5ca5",
 "title": "Bleed American"
 },
 "Clarity": {
@@ -3582,11 +3547,6 @@
 "type": "Group",
 "begin": 1977,
 "albums": {
-"The Specials": {
-"y": 2008,
-"id": "5c86f3a3-dde7-39d0-aef4-b57b2f53bc05",
-"title": "The Best of The Specials"
-},
 "More Specials": {
 "y": 1980,
 "id": "da095ec5-ca70-30ab-bd36-45ef961dced7",
@@ -3603,7 +3563,7 @@
 "albums": {
 "One Step Beyond...": {
 "y": 1979,
-"id": "5f7b6786-181b-491b-aa8d-b5b5b4662017",
+"id": "f1e1b952-ec8d-363a-bd63-4c72d248cb51",
 "title": "One Step Beyond…"
 },
 "Absolutely": {
@@ -3767,7 +3727,7 @@
 "albums": {
 "Losing Streak": {
 "y": 1996,
-"id": "ed9f86dd-b051-3b65-bbb1-aa940c595fb8",
+"id": "979a59e6-0e2e-3a71-a8e8-ea55352ada69",
 "title": "Losing Streak"
 },
 "Hello Rockview": {
@@ -6919,7 +6879,7 @@
 "albums": {
 "Souvenirs d'un autre monde": {
 "y": 2007,
-"id": "eb1bbc9d-8b8d-480d-a0e5-9525d790278f",
+"id": "bd1d028d-fa98-3fe6-b61c-18a0a990cb7e",
 "title": "Souvenirs d’un autre monde"
 },
 "Écailles de lune": {
@@ -8150,11 +8110,6 @@
 "id": "6ceec8e6-3cbb-3802-b64c-7af05ac38965",
 "title": "Messe pour le temps présent et musiques concrètes"
 },
-"Variations pour une porte et un soupir": {
-"y": 1987,
-"id": "51417080-fdae-4d8d-af87-856f1a80fcf0",
-"title": "Variations pour une porte et un soupir / Voile d'Orphée"
-},
 "Le Voyage": {
 "y": 1967,
 "id": "e70483ca-c7b6-330e-86b8-8e35673bc1fc",
@@ -8183,11 +8138,6 @@
 "type": "Person",
 "begin": 1928,
 "albums": {
-"Gesang der Jünglinge": {
-"y": 1962,
-"id": "2e7ae485-3076-41bf-8d3d-25ca8db686eb",
-"title": "Gesang der Jünglinge / Kontakte"
-},
 "Hymnen": {
 "y": 1969,
 "id": "316372f4-4466-3e23-8bc0-cb6e5e44eb81",
@@ -8355,7 +8305,7 @@
 "albums": {
 "Oxygène": {
 "y": 1976,
-"id": "a84ecb83-9622-3f9a-9759-154505443ca8",
+"id": "3055cd07-9b9d-34ed-b227-942ba6977174",
 "title": "Oxygène"
 },
 "Équinoxe": {
@@ -8566,11 +8516,6 @@
 "type": "Person",
 "begin": 1952,
 "albums": {
-"Thousand Knives": {
-"y": 2022,
-"id": "055ff9c3-1293-4b9f-bb83-5cd49bd7b90c",
-"title": "Thousand Knives (Thundercat remodel)"
-},
 "async": {
 "y": 2017,
 "id": "bd6cfcaf-605f-44ff-8d1f-52833306e30c",
@@ -9058,7 +9003,7 @@
 },
 "Dark All Day": {
 "y": 2018,
-"id": "8ac62de4-5e28-449c-8cc4-74d4a0f7eea2",
+"id": "2cf9c054-8cc6-4536-a148-828ea4324b3e",
 "title": "Dark All Day"
 }
 }
@@ -9097,13 +9042,7 @@
 "gender": null,
 "type": null,
 "begin": null,
-"albums": {
-"Floral Shoppe": {
-"y": 2015,
-"id": "907123b9-383e-454f-a917-2d3708af0604",
-"title": "FLORAL SHOPPE 5"
-}
-}
+"albums": {}
 },
 "vektroid": {
 "mbid": "ace273a8-a660-4bce-8d8f-569502346e4b",
@@ -10791,13 +10730,7 @@
 "gender": null,
 "type": "Group",
 "begin": 1992,
-"albums": {
-"Army of Hardcore": {
-"y": 1998,
-"id": "9778478c-9972-488a-b7f3-bae9bf86717c",
-"title": "Army Of Hardcore"
-}
-}
+"albums": {}
 },
 "angerfist": {
 "mbid": "91d8e441-73a6-48a6-aed1-2bef4da87799",
@@ -11162,7 +11095,7 @@
 },
 "Ultravisitor": {
 "y": 2004,
-"id": "0485acfb-c30c-3261-bf84-6f1cda3b0aa6",
+"id": "38e75f50-0c0d-305d-b4c6-2bbf3ba72a3f",
 "title": "Ultravisitor"
 }
 }
@@ -11468,11 +11401,6 @@
 "type": "Person",
 "begin": 1950,
 "albums": {
-"Spirited Away": {
-"y": 2004,
-"id": "b0701a74-cce4-46f2-a392-72eadad32ef4",
-"title": "Hayao Miyazaki - Princess Mononoke / Spirited Away"
-},
 "My Neighbor Totoro": {
 "y": null,
 "id": "3a4e2dce-c1e7-4a2b-96e1-f7d4fdde9c02",
@@ -11928,12 +11856,12 @@
 "albums": {
 "Flamboyant": {
 "y": 2019,
-"id": "cac1757b-0d46-4ffb-9da4-2209355618bf",
+"id": "8964ae5f-ecb7-4d9c-ba0b-94b5a5d48b5d",
 "title": "Flamboyant"
 },
 "My Agenda": {
 "y": 2020,
-"id": "c95b1b71-e51c-4e2c-96ab-a8115ad4c54a",
+"id": "b3bbc65f-ab11-4620-938b-9b8c3ac05ad5",
 "title": "My Agenda"
 }
 }
@@ -12335,7 +12263,7 @@
 "albums": {
 "Black Meaning Good": {
 "y": 1991,
-"id": "a46a3fc8-3c39-41c8-b71c-291bc7e9cb9e",
+"id": "af9203c4-f34a-3a58-8e7d-9cc2c1e1b884",
 "title": "Black Meaning Good"
 },
 "Word, Sound and Power": {
@@ -12641,13 +12569,7 @@
 "gender": null,
 "type": "Group",
 "begin": 1998,
-"albums": {
-"Molten": {
-"y": 1999,
-"id": "f651047b-0483-3f42-b14f-817c00c185b8",
-"title": "Molten Beats"
-}
-}
+"albums": {}
 },
 "noisia": {
 "mbid": "ec22a32b-acab-432e-a88c-ffe6ae68fa16",
@@ -12698,13 +12620,7 @@
 "gender": null,
 "type": "Group",
 "begin": 2000,
-"albums": {
-"Plastic Acid": {
-"y": 2017,
-"id": "210ebed9-8aae-429a-8a6b-55d5299359ec",
-"title": "Plastic Acid"
-}
-}
+"albums": {}
 },
 "spor": {
 "mbid": "8b1ff40c-2f5c-4121-8f3b-3e8db0b80606",
@@ -12849,7 +12765,7 @@
 },
 "Syncopated City": {
 "y": 2008,
-"id": "c698ff86-a879-3d22-bfbb-007825c29aa7",
+"id": "8b152143-9518-353f-a811-9d6ff2d15bc6",
 "title": "Syncopated City"
 }
 }
@@ -12915,7 +12831,7 @@
 "albums": {
 "Recognise": {
 "y": 2014,
-"id": "422fd4be-d672-4c8d-9179-b336ae8b00cb",
+"id": "d531923b-5684-43c9-8c27-294b08c40fd4",
 "title": "Recognise"
 }
 }
@@ -12980,9 +12896,9 @@
 "begin": null,
 "albums": {
 "Mountains": {
-"y": 2014,
-"id": "ee19d5ae-ac06-4d41-80bb-d31191e0be3b",
-"title": "Mountains (remixed)"
+"y": 2013,
+"id": "62595715-e3cd-41b1-923b-cbf7bc6baf3a",
+"title": "Mountains"
 },
 "Elements": {
 "y": 2017,
@@ -13265,7 +13181,7 @@
 "albums": {
 "They Don't Know": {
 "y": 2001,
-"id": "d0510b48-5e22-3caf-a832-f406d66c298f",
+"id": "fe5c6618-338b-3a41-a150-c292dcc9edbd",
 "title": "They Don't Know"
 }
 }
@@ -13816,7 +13732,7 @@
 },
 "What's Your Pleasure?": {
 "y": 2020,
-"id": "970b41f5-8f24-40af-9696-25db6b7fab32",
+"id": "38d0e2a3-06a0-4c2e-ac5d-faf1b2d7e563",
 "title": "What’s Your Pleasure?"
 },
 "That! Feels Good!": {
@@ -13958,13 +13874,7 @@
 "gender": "female",
 "type": "Person",
 "begin": null,
-"albums": {
-"Hold On": {
-"y": 2013,
-"id": "9797575c-91ee-45dd-a1ce-2c213d4408f0",
-"title": "Hold On / Home"
-}
-}
+"albums": {}
 },
 "funky-dee": {
 "mbid": "5198b315-4465-4c40-9f99-65463c1b29ea",
@@ -14192,8 +14102,8 @@
 "title": "Daily Operation"
 },
 "Step in the Arena": {
-"y": 1991,
-"id": "e3977420-0911-3ce4-a8a3-01c8d19ccdd5",
+"y": 1990,
+"id": "b66d223b-f057-3bba-9fee-92ee3db86257",
 "title": "Step in the Arena"
 }
 }
@@ -14679,13 +14589,7 @@
 "gender": "male",
 "type": "Person",
 "begin": 1975,
-"albums": {
-"Volume 16: For Da Summa": {
-"y": 2002,
-"id": "79c3a8c1-04a3-3a13-afa5-b0df60701ec3",
-"title": "Underground, Volume 16: For da Summa"
-}
-}
+"albums": {}
 },
 "gangsta-boo": {
 "mbid": "39964eb9-3bf1-42c2-9cd6-b14079aef98c",
@@ -15178,7 +15082,7 @@
 "albums": {
 "The Voice": {
 "y": 2020,
-"id": "af9d176b-69b1-4918-9982-ad728f828d24",
+"id": "4a76adbd-919b-4bbe-89fb-a4dcb10b40f7",
 "title": "The Voice"
 },
 "7220": {
@@ -15984,12 +15888,12 @@
 },
 "Qui sème le vent récolte le tempo": {
 "y": 1991,
-"id": "e7114b3c-f547-4f2f-b600-a1328c824ff2",
+"id": "424d0675-f87c-3937-bc38-6b29810d1152",
 "title": "Qui sème le vent récolte le tempo"
 },
 "Paradisiaque": {
 "y": 1997,
-"id": "9dae9cf2-38d8-36bc-aadd-d1f20092f82f",
+"id": "ae7c37da-dd33-3907-9037-59998f2013b4",
 "title": "Paradisiaque"
 }
 }
@@ -16333,7 +16237,7 @@
 "albums": {
 "Je trouve pas le sommeil": {
 "y": 2014,
-"id": "0413c5bc-1ba6-40de-ab88-4067939fb508",
+"id": "1a852378-4432-48f2-a336-791546868515",
 "title": "Je trouve pas le sommeil"
 },
 "My World": {
@@ -21095,7 +20999,7 @@
 "albums": {
 "The Boys": {
 "y": 2011,
-"id": "9eb71971-dd72-4e0b-87f8-e7c2c7280b2d",
+"id": "bb623651-209f-406e-b13e-4b910ec632aa",
 "title": "The Boys"
 },
 "Gee": {
@@ -21690,11 +21594,6 @@
 "y": 2005,
 "id": "6c8b3082-65a6-367c-b35f-140ede4ac855",
 "title": "PINK"
-},
-"Akuma no Uta": {
-"y": 2020,
-"id": "b41643e6-3ed6-4caa-be44-18092d54c3cd",
-"title": "Akuma no Uta"
 }
 }
 },
@@ -21742,8 +21641,8 @@
 },
 "Vision Creation Newsun": {
 "y": 1999,
-"id": "0626bb5e-f69d-30a2-a42c-12593a4d4878",
-"title": "VISION△CREATION△NEWSUN△"
+"id": "1c205925-2cfe-35c0-81de-d7ef17df9658",
+"title": "VISION CREATION NEWSUN"
 }
 }
 },
@@ -21813,13 +21712,7 @@
 "gender": "female",
 "type": "Person",
 "begin": 1969,
-"albums": {
-"Faye Wong": {
-"y": 2007,
-"id": "88ec4a38-6413-44c2-8237-72b36e232a63",
-"title": "LPCD45：Faye Wong"
-}
-}
+"albums": {}
 },
 "anita-mui": {
 "mbid": "34245089-97eb-4ebb-8170-978a74dc1cfc",
@@ -21851,9 +21744,9 @@
 "begin": 1979,
 "albums": {
 "Fantasy": {
-"y": 2001,
-"id": "c91314f2-5b6c-39b6-8fd2-74fbc4ad2477",
-"title": "Fantasy Plus"
+"y": null,
+"id": "d42bdd73-b09f-3c30-9952-0a480acfb2bb",
+"title": "Fantasy Show"
 },
 "Jay": {
 "y": 2000,
@@ -22642,11 +22535,6 @@
 "type": "Group",
 "begin": 1972,
 "albums": {
-"Si on avait besoin d'une cinquième saison": {
-"y": 2001,
-"id": "8c304a5d-5e3d-4ecd-8343-a3a3b4a7e9d4",
-"title": "Harmonium / Si on avait besoin d’une cinquième saison"
-},
 "L'Heptade": {
 "y": 1976,
 "id": "43704422-5053-4d4e-8c87-74cb2262577e",
@@ -22748,7 +22636,7 @@
 },
 "Falling into You": {
 "y": 1996,
-"id": "4323e5bd-053e-316d-a99a-acb6f73fea68",
+"id": "7c89982d-e6a6-3811-828d-5462a69f0ddf",
 "title": "Falling Into You"
 },
 "Let's Talk About Love": {
@@ -23559,8 +23447,8 @@
 "albums": {
 "One Two": {
 "y": 1982,
-"id": "aa91229e-5f65-4010-857b-3531683009eb",
-"title": "One Two"
+"id": "ea2d6eee-d6a2-3297-8e68-506d91f0a56e",
+"title": "One, Two..."
 }
 }
 },
@@ -23748,8 +23636,8 @@
 "begin": 1978,
 "albums": {
 "Differentology": {
-"y": 2012,
-"id": "40a13210-53a5-40e4-be81-2338514c493e",
+"y": 2014,
+"id": "1a658684-7eb5-43c6-ad19-121673859cef",
 "title": "Differentology"
 }
 }
@@ -24543,13 +24431,7 @@
 "gender": "female",
 "type": "Person",
 "begin": 1948,
-"albums": {
-"La candela viva": {
-"y": 2013,
-"id": "7fdc2849-403e-4631-9f11-abcc17dd05a9",
-"title": "La candela viva"
-}
-}
+"albums": {}
 },
 "lucho-bermudez": {
 "mbid": "81aa035d-9c0e-4080-b956-9dec7ff921b6",
@@ -24565,13 +24447,7 @@
 "gender": null,
 "type": "Group",
 "begin": 1962,
-"albums": {
-"Los Corraleros de Majagual": {
-"y": 1974,
-"id": "5cc77a47-601d-4fb4-9e7b-409582a1d1c6",
-"title": "Los Corraleros de Majagual y Su Historia Musical"
-}
-}
+"albums": {}
 },
 "los-wembler-s-de-iquitos": {
 "mbid": "8174abea-0428-4480-8f97-7bc5db389244",
@@ -24700,8 +24576,8 @@
 "begin": 1977,
 "albums": {
 "1977": {
-"y": 2010,
-"id": "d2d4a938-ceca-43e7-b793-3775bf9e3902",
+"y": 2009,
+"id": "ed1ece25-e930-4249-a8c6-5e538efce858",
 "title": "1977"
 },
 "Vengo": {
@@ -24988,12 +24864,12 @@
 "albums": {
 "Hasta la raíz": {
 "y": 2015,
-"id": "a9e55708-4ab8-435a-adee-2b81e1fb9ca1",
+"id": "9aa5eade-0bc3-4b6a-b3c3-1801023794e4",
 "title": "Hasta la raíz"
 },
 "De todas las flores": {
 "y": 2022,
-"id": "676f5f1d-e7f2-47f7-8c94-a2efcc7967fa",
+"id": "22f502bb-631f-4b4c-8e53-c1b7cdf3c959",
 "title": "De todas las flores"
 }
 }
@@ -25402,13 +25278,7 @@
 "gender": "male",
 "type": "Person",
 "begin": 1946,
-"albums": {
-"Juju Music": {
-"y": 2007,
-"id": "f630d1b7-1b0e-476e-bceb-4d7d46b42dbc",
-"title": "King of Juju Music"
-}
-}
+"albums": {}
 },
 "ebenezer-obey": {
 "mbid": "2e975c3a-0ab1-45f6-9e21-2eb60388015b",
@@ -25733,7 +25603,7 @@
 "albums": {
 "Pata Pata": {
 "y": 1967,
-"id": "eec1d93a-3a21-3d97-987f-2f24b69772b6",
+"id": "4b3050c0-a78e-3dab-b961-a9b222e34e7a",
 "title": "Pata Pata"
 },
 "The Voice of Africa": {
@@ -26254,13 +26124,7 @@
 "gender": null,
 "type": "Group",
 "begin": null,
-"albums": {
-"Psicodelia Afro-Cubana de Senegal": {
-"y": 2019,
-"id": "330db36d-46dc-4542-8539-2bdb6d094e8a",
-"title": "Star Band de Dakar: Psicodelia Afro-Cubana de Senegal"
-}
-}
+"albums": {}
 },
 "coumba-gawlo": {
 "mbid": "e8e3cf54-3dde-40c6-8a5e-c80d43a5c6d3",
@@ -26370,13 +26234,7 @@
 "gender": "female",
 "type": "Person",
 "begin": 1959,
-"albums": {
-"Faux pas": {
-"y": 2005,
-"id": "33c14c93-85b2-4932-892e-b3f6858e0352",
-"title": "Eswi Yo Wapi/Faux Pas"
-}
-}
+"albums": {}
 },
 "kanda-bongo-man": {
 "mbid": "aee0642c-1d8b-4a64-9993-443f94242b2e",
@@ -26533,8 +26391,8 @@
 "albums": {
 "Afrique Victime": {
 "y": 2021,
-"id": "45f159e3-9a8c-4224-902e-c16231e70ad9",
-"title": "Afrique Victime"
+"id": "6dad7139-7cd5-41bc-b7fc-6bf20fc1155a",
+"title": "Afrique victime"
 },
 "Ilana (The Creator)": {
 "y": 2019,
@@ -26543,7 +26401,7 @@
 },
 "Funeral for Justice": {
 "y": 2024,
-"id": "d704385c-1ad0-4d3e-9d26-89d0af3199c6",
+"id": "591e3145-737f-4765-95b3-297ea7ceb0e2",
 "title": "Funeral for Justice"
 }
 }
@@ -26823,8 +26681,8 @@
 "begin": 1966,
 "albums": {
 "Meli Meli": {
-"y": 1999,
-"id": "6d095b8b-335a-3f95-bbe8-63039058c3fb",
+"y": 1998,
+"id": "e3a20e0b-87fa-31a8-b87b-afdc9b8b7ea8",
 "title": "Meli meli"
 }
 }
@@ -27195,13 +27053,7 @@
 "gender": null,
 "type": "Group",
 "begin": 1971,
-"albums": {
-"MFÖ": {
-"y": 2003,
-"id": "31529f88-c5d0-324b-b24d-f5431e3b6adc",
-"title": "MFÖ"
-}
-}
+"albums": {}
 },
 "r-d-burman": {
 "mbid": "0278f30f-266b-4261-ba3a-67491555eab0",
@@ -27298,8 +27150,8 @@
 "begin": 1906,
 "albums": {
 "Guide": {
-"y": 1965,
-"id": "1b58b2a6-9030-48c7-a305-795da7973d4e",
+"y": 1966,
+"id": "49763754-47f4-43d9-aca7-2ab0d7dac117",
 "title": "Guide"
 }
 }
@@ -27327,11 +27179,6 @@
 "type": "Person",
 "begin": 1920,
 "albums": {
-"Three Ragas": {
-"y": 2015,
-"id": "d6e56806-e12d-413d-aedc-f6c8b81cd417",
-"title": "The Sounds of India, Improvisations & Three Ragas"
-},
 "West Meets East": {
 "y": 1966,
 "id": "cd051b43-25e0-4241-9774-432bed18190a",
@@ -27441,13 +27288,7 @@
 "gender": "male",
 "type": "Person",
 "begin": 1916,
-"albums": {
-"Shehnai Recital": {
-"y": 1963,
-"id": "7ed5d8da-1e5e-49ec-a0be-82fbfacc98d9",
-"title": "Shehnai Recital: Ragas Lalit and Madhmat-Sarang"
-}
-}
+"albums": {}
 },
 "sabri-brothers": {
 "mbid": "758cdd59-8341-4500-a7b7-37341258dc15",
@@ -29616,13 +29457,7 @@
 "gender": "male",
 "type": "Person",
 "begin": 1973,
-"albums": {
-"Sweet James Jones Stories": {
-"y": 2001,
-"id": "3acac530-3471-3029-bb42-e86bc137fcec",
-"title": "The Sweet James Jones Stories"
-}
-}
+"albums": {}
 },
 "vince-staples": {
 "mbid": "78e854b8-9713-4ff2-9218-6b3784893bff",
@@ -33446,7 +33281,7 @@
 },
 "Nova": {
 "y": 2022,
-"id": "643af92d-9892-444c-af83-abcc1c5cbcf5",
+"id": "d7029ae8-13c9-4fc3-aefc-df939ed06711",
 "title": "Nova"
 }
 }
@@ -33698,11 +33533,6 @@
 "y": 2013,
 "id": "479ea704-3ac6-4213-8aa3-78cda8e432b1",
 "title": "Youth Code"
-},
-"A Place to Stand": {
-"y": 2014,
-"id": "659fcfff-f106-4b5d-ab5b-06bbcbff2a9f",
-"title": "A Place to Stand"
 }
 }
 },
@@ -35919,7 +35749,7 @@
 "albums": {
 "Minas Morgul": {
 "y": 1995,
-"id": "0b20d349-cb49-423f-b515-13d0cafcb12e",
+"id": "a055fea6-46be-3dbf-9b9e-f06d655d8790",
 "title": "Minas Morgul"
 }
 }
@@ -36660,13 +36490,7 @@
 "gender": "male",
 "type": "Person",
 "begin": 1925,
-"albums": {
-"Axion Esti": {
-"y": 2005,
-"id": "5c82ab20-0d8f-3f45-8273-a73ecae89390",
-"title": "Axion Esti / Canto General / Liturgie Nr. 2 / Sinfonie Nr. 3 / Sadduzaer-Passion"
-}
-}
+"albums": {}
 },
 "manos-hadjidakis": {
 "mbid": "e34c6bac-7b2b-4898-a488-81792da6aca3",
@@ -36761,7 +36585,7 @@
 },
 "Crêuza de mä": {
 "y": 1984,
-"id": "d2da25e3-ce3d-4127-b8f3-eb3792afb82b",
+"id": "115205fa-3ad9-3097-9252-bf41447089f8",
 "title": "Crêuza de mä"
 }
 }
@@ -36925,7 +36749,7 @@
 "albums": {
 "Trio": {
 "y": 1981,
-"id": "e1d90b49-1320-4484-b81d-0c79d94c34eb",
+"id": "51eb82e9-6cc6-4373-a016-b675764af8f6",
 "title": "Trio"
 }
 }
@@ -37635,8 +37459,8 @@
 "albums": {
 "Mentalité moune morne": {
 "y": 1999,
-"id": "f2cbca65-b2be-4dd1-8071-338a72d101df",
-"title": "Mentalité moune morne"
+"id": "2443fd65-e181-32a7-b14f-c0d5afa8a94c",
+"title": "Mentalité moune morne… (Ils n’ont pas compris)"
 }
 }
 },
@@ -38358,7 +38182,7 @@
 "albums": {
 "Nothing Great About Britain": {
 "y": 2019,
-"id": "7088d267-295c-4460-ab6f-6af40a1ea99c",
+"id": "688870a7-7717-4189-accf-aab360cebec4",
 "title": "Nothing Great About Britain"
 }
 }
@@ -40678,13 +40502,7 @@
 "gender": "male",
 "type": "Person",
 "begin": 1931,
-"albums": {
-"Astigmatic": {
-"y": 1995,
-"id": "4422a1f9-7794-3625-909f-b136343044fd",
-"title": "Astigmatic Live"
-}
-}
+"albums": {}
 },
 "zbigniew-namysowski": {
 "mbid": "1fd07f25-9db5-49b4-b375-8eaaa8b53e58",
@@ -40780,13 +40598,7 @@
 "gender": "male",
 "type": "Person",
 "begin": 1908,
-"albums": {
-"Caldonia": {
-"y": 1993,
-"id": "82a0664c-7a2c-35c2-ae09-95d767534f9a",
-"title": "The Blues Collection: Louis Jordan, Caldonia"
-}
-}
+"albums": {}
 },
 "roy-brown": {
 "mbid": "2054c4db-4d37-4748-a355-de7ee7a6d6fa",
@@ -40990,9 +40802,9 @@
 "begin": 1905,
 "albums": {
 "Honky Tonk Train Blues": {
-"y": 1930,
-"id": "933deb81-d0eb-4063-81f0-616433408c18",
-"title": "Honky Tonk Train Blues / Dearborn St. Breakdown"
+"y": null,
+"id": "44d7d475-b633-4805-84a7-70ba5e7e8183",
+"title": "The Best of Meade Lux Lewis: Honky Tonk Train Blues"
 }
 }
 },
@@ -41161,13 +40973,7 @@
 "gender": "male",
 "type": "Person",
 "begin": 1910,
-"albums": {
-"Shame on You": {
-"y": 2019,
-"id": "589c5b76-d9b1-4b47-9c9f-a1a9db007e1f",
-"title": "Shame On You - Singles Collection 1945-1952"
-}
-}
+"albums": {}
 },
 "asleep-at-the-wheel": {
 "mbid": "79ad8210-274e-4a99-8033-f4c9fe9be8a3",
@@ -42246,13 +42052,7 @@
 "gender": "male",
 "type": "Person",
 "begin": 1939,
-"albums": {
-"Ay te dejo en San Antonio": {
-"y": 1990,
-"id": "6a587eed-daf3-361d-8939-86b0d8b2fd46",
-"title": "Ay te dejo en San Antonio y más!"
-}
-}
+"albums": {}
 },
 "texas-tornados": {
 "mbid": "6316c2bc-3749-4ccf-8e10-f2b136e21448",
@@ -42579,7 +42379,7 @@
 "albums": {
 "Habib Galbi": {
 "y": 2015,
-"id": "c95aa07b-dc2f-4257-8b9a-af4317a795c2",
+"id": "4d96d579-d331-4a17-84e3-06d15fcb737e",
 "title": "Habib Galbi"
 }
 }
@@ -42812,13 +42612,7 @@
 "gender": "male",
 "type": "Person",
 "begin": 1918,
-"albums": {
-"Other Worlds Other Sounds": {
-"y": 1962,
-"id": "10992eeb-0b9d-3cbb-ad7e-ea47795682ca",
-"title": "More of Other Worlds, Other Sounds"
-}
-}
+"albums": {}
 },
 "perrey-and-kingsley": {
 "mbid": "5c05057e-ebb1-4679-85e0-21c928ec01cd",
@@ -43414,13 +43208,7 @@
 "gender": "female",
 "type": "Person",
 "begin": 1945,
-"albums": {
-"Elgar: Cello Concerto": {
-"y": 1996,
-"id": "f8f2cd9e-7ca1-32c1-8a77-44cc0ea7948c",
-"title": "Elgar: Cello Concerto / Bach: Cello Suites No. 1 & 2"
-}
-}
+"albums": {}
 },
 "carlos-kleiber": {
 "mbid": "9f83001a-fd49-4efb-a835-05ee6922a10d",
@@ -43436,13 +43224,7 @@
 "gender": "male",
 "type": "Person",
 "begin": 1927,
-"albums": {
-"Bach: Cello Suites": {
-"y": 2015,
-"id": "91e4d18e-858e-44a7-9e43-15a0239fc84c",
-"title": "BBC Music, Volume 23, Number 4: Rostropovich plays JS Bach Cello Suites Nos 2,3 & 6"
-}
-}
+"albums": {}
 },
 "thomas-koner": {
 "mbid": "8d1a5451-a106-4cc8-86b7-9905d5f5238a",
@@ -45429,7 +45211,7 @@
 "albums": {
 "Confusa e felice": {
 "y": 1997,
-"id": "be7dd5cd-a369-433c-9b77-112334d2e979",
+"id": "9b2ed50c-6695-3436-b584-571ce60b3086",
 "title": "Confusa e felice"
 }
 }
@@ -45655,7 +45437,7 @@
 "albums": {
 "Mentre tutto scorre": {
 "y": 2005,
-"id": "a5b09821-efc4-38e3-8050-94e664552c5d",
+"id": "695b8ec9-601c-3dc4-aa4f-16e8859a76ac",
 "title": "Mentre tutto scorre"
 }
 }
@@ -46901,13 +46683,7 @@
 "gender": null,
 "type": "Group",
 "begin": 1997,
-"albums": {
-"Second Moon": {
-"y": 1998,
-"id": "a648fe71-f84c-4cec-a3a6-07019087efb8",
-"title": "The Second Moon"
-}
-}
+"albums": {}
 },
 "anarchy-jp": {
 "mbid": "ede27893-a51c-44bd-bd0e-57bc9dbdd917",
@@ -46915,13 +46691,7 @@
 "gender": "male",
 "type": "Person",
 "begin": 1981,
-"albums": {
-"Anarchy": {
-"y": 2011,
-"id": "fb0b051c-b2af-4907-b162-f4c3b981da12",
-"title": "Diggin' Anarchy"
-}
-}
+"albums": {}
 },
 "friction-jp": {
 "mbid": "48134b75-f310-47b5-9876-706495dfa748",
@@ -47059,13 +46829,7 @@
 "gender": null,
 "type": "Group",
 "begin": null,
-"albums": {
-"Shoukichi Kina & Champloose": {
-"y": 1992,
-"id": "b7f8949b-37e8-418f-8e44-73e4e496205b",
-"title": "Shoukichi Kina & Champloose – Introducing"
-}
-}
+"albums": {}
 },
 "seiko-ito": {
 "mbid": "c32206a7-128d-4013-88a4-b13efd2867a5",
@@ -48673,7 +48437,7 @@
 "albums": {
 "Teenage Depression": {
 "y": 1976,
-"id": "f65ef414-20fa-4fa2-bed2-237f1858e5f1",
+"id": "7cfa7ccf-7eb0-366a-a9b5-3b79b90c1085",
 "title": "Teenage Depression"
 }
 }
@@ -49949,9 +49713,9 @@
 "begin": 1916,
 "albums": {
 "'s Wonderful!": {
-"y": 1962,
-"id": "040dc6a4-4162-4527-84fc-c718109371b1",
-"title": "'s Wonderful"
+"y": 1988,
+"id": "2c6f9e91-a8ed-3fa0-81fb-6b7f27de888c",
+"title": "'S Wonderful"
 }
 }
 },
@@ -51445,7 +51209,7 @@
 },
 "In the Dutch Mountains": {
 "y": 1987,
-"id": "3c8aaf7a-319d-45d3-b859-c619225270e5",
+"id": "7db8b659-c67b-4986-8a0f-72c74a370577",
 "title": "In the Dutch Mountains"
 }
 }
@@ -51618,13 +51382,7 @@
 "gender": null,
 "type": "Group",
 "begin": 1989,
-"albums": {
-"Origineel Amsterdams": {
-"y": 2000,
-"id": "f93bfe44-0f2a-3338-976c-59a8595ff1fc",
-"title": "Origineel Amsterdams"
-}
-}
+"albums": {}
 },
 "deus": {
 "mbid": "2d0ec174-2bff-4f46-ae1b-dfea0ed9391c",
@@ -51645,7 +51403,7 @@
 },
 "The Ideal Crash": {
 "y": 1999,
-"id": "3fcfc3e0-21a2-3050-9eea-74908db91145",
+"id": "3197f7ca-e392-3d1f-ae88-e504e7788aeb",
 "title": "The Ideal Crash"
 }
 }
@@ -51944,7 +51702,7 @@
 "albums": {
 "Night Owls": {
 "y": 1990,
-"id": "f1dd09d0-c364-4c1d-8e59-da273a967b4e",
+"id": "949c1b9e-fa4e-3195-a86c-a792d37e277e",
 "title": "Night Owls"
 }
 }
@@ -52233,7 +51991,7 @@
 "albums": {
 "Behind the Music": {
 "y": 2001,
-"id": "ca02dc81-623a-37f3-8f5f-2c025d6399d6",
+"id": "7172b8c0-6926-37ec-8eb2-21823f8d1673",
 "title": "Behind the Music"
 }
 }
@@ -52247,7 +52005,7 @@
 "albums": {
 "Känn ingen sorg för mig Göteborg": {
 "y": 2000,
-"id": "e802ca34-88ae-4c53-81a4-cfb3708fc3e7",
+"id": "9dc9f57c-457f-33b5-9012-4a91aee1d3a5",
 "title": "Känn ingen sorg för mig Göteborg"
 }
 }
@@ -52421,7 +52179,7 @@
 "albums": {
 "Amerika": {
 "y": 1996,
-"id": "91a355d8-92fb-49a1-bab0-e0a131399dde",
+"id": "681a481a-5c3e-4aa9-af8f-53aaa3a87232",
 "title": "Amerika"
 }
 }
@@ -52448,9 +52206,9 @@
 "begin": 1928,
 "albums": {
 "Danny's Dream": {
-"y": 2005,
-"id": "9ce0a2cb-455e-4652-90a1-42af2b2c3bd1",
-"title": "1953-55 Vol 8 Danny's Dream"
+"y": null,
+"id": "f15426fc-915a-42e3-9f22-96550cb0b684",
+"title": "Danny's Dream - Lars Gullin 1951-1954"
 }
 }
 },
@@ -53153,7 +52911,7 @@
 "albums": {
 "The Second You Sleep": {
 "y": 2002,
-"id": "31543004-50cf-4737-bcaf-512fc6564324",
+"id": "4d58fcba-8bf2-30b9-ad64-4dd93951f60a",
 "title": "The Second You Sleep"
 }
 }
@@ -55028,7 +54786,7 @@
 "albums": {
 "Dolgom volt": {
 "y": 2021,
-"id": "9132abef-ebe6-4ff7-acd2-623861ef1d37",
+"id": "1ed46f62-29d0-4056-808e-9756a21843e1",
 "title": "Dolgom Volt"
 }
 }
@@ -55095,13 +54853,7 @@
 "gender": null,
 "type": "Group",
 "begin": 1962,
-"albums": {
-"Cantafabule": {
-"y": 1998,
-"id": "e37a326b-8af6-404a-a29c-124afef6f38d",
-"title": "Cantafabule '98"
-}
-}
+"albums": {}
 },
 "sfinx": {
 "mbid": "0c0aee1c-2b89-47a8-a1bc-4e45d480692b",
@@ -55699,13 +55451,7 @@
 "gender": "male",
 "type": "Person",
 "begin": 1972,
-"albums": {
-"Ola kala": {
-"y": 2004,
-"id": "a7b1be62-41e5-47cc-846a-e6689b6cfb78",
-"title": "Ola Kala"
-}
-}
+"albums": {}
 },
 "keep-shelly-in-athens": {
 "mbid": "322855bb-f33b-4208-9205-defe72a20a97",
@@ -55983,7 +55729,7 @@
 },
 "Hacia lo salvaje": {
 "y": 2011,
-"id": "82c3499c-6f5f-49bd-95db-33259d6335f3",
+"id": "2eab8d4c-4fc7-40fc-8bdc-5acf065726f1",
 "title": "Hacia lo salvaje"
 }
 }
@@ -56966,13 +56712,7 @@
 "gender": null,
 "type": "Group",
 "begin": null,
-"albums": {
-"Frente Cumbiero": {
-"y": 2011,
-"id": "bb1df892-885e-4e6d-a1be-399ae297d996",
-"title": "Frente Cumbiero Meets Mad Professor"
-}
-}
+"albums": {}
 },
 "systema-solar": {
 "mbid": "aa895e35-e7c5-446b-9f62-26b27ea5b8a2",
@@ -57807,13 +57547,7 @@
 "gender": "female",
 "type": "Person",
 "begin": 1935,
-"albums": {
-"Burçak tarlası": {
-"y": 2001,
-"id": "b169bc8c-4305-4104-9698-c67925e6b657",
-"title": "’62‐’87 Burçak Tarlası"
-}
-}
+"albums": {}
 },
 "modern-folk-uclusu": {
 "mbid": "50a25f73-8073-4f63-8170-3812469834b9",
@@ -58158,7 +57892,7 @@
 },
 "Wenu Wenu": {
 "y": 2013,
-"id": "ffd7c93c-6188-4080-a448-4aead367c41e",
+"id": "51f0e492-7979-4305-9013-627981d5678b",
 "title": "Wenu Wenu"
 }
 }
@@ -58235,13 +57969,7 @@
 "gender": "male",
 "type": "Person",
 "begin": 1921,
-"albums": {
-"Wadih El Safi": {
-"y": 2002,
-"id": "34b87d47-61e7-4940-bc72-a9f6ad924e32",
-"title": "Wadih El Safi & José Fernandez"
-}
-}
+"albums": {}
 },
 "marcel-khalife": {
 "mbid": "c19ad0d9-4e21-4579-8940-ca61cbca1d8c",
@@ -58355,13 +58083,7 @@
 "gender": "male",
 "type": "Person",
 "begin": 1945,
-"albums": {
-"Nuits d'été": {
-"y": 2016,
-"id": "589b1c91-9fed-4d65-af2d-f4553a34a62b",
-"title": "Nuits d'été avec Abdou El Omari"
-}
-}
+"albums": {}
 },
 "hindi-zahra": {
 "mbid": "34964ede-3103-4023-93c8-ee514abdcb3b",
@@ -58711,7 +58433,7 @@
 "albums": {
 "Disco Deewane": {
 "y": 1981,
-"id": "c0d4bcfd-8507-4f89-905e-792cb791fd33",
+"id": "0357492b-70bd-4043-a861-6900fd886590",
 "title": "Disco Deewane"
 }
 }
@@ -58772,13 +58494,7 @@
 "gender": "male",
 "type": "Person",
 "begin": 1927,
-"albums": {
-"Ghazals": {
-"y": 1988,
-"id": "a489381e-bb75-4ddf-aba6-f4903d5b6f83",
-"title": "Greatest Ghazals (Mehdi Hassan)"
-}
-}
+"albums": {}
 },
 "noor-jehan": {
 "mbid": "d423ecdc-242d-4fbb-aa04-eb69337e75e7",
@@ -59112,13 +58828,7 @@
 "gender": "female",
 "type": "Person",
 "begin": 1934,
-"albums": {
-"Thái Thanh": {
-"y": 1989,
-"id": "27b18276-55b0-4be8-98b6-c9886bf55eeb",
-"title": "Sơn Ca 10 (Tiếng hát Thái Thanh)"
-}
-}
+"albums": {}
 },
 "thanh-thuy": {
 "mbid": "e77ff102-f5b5-4a97-9a5b-fd384370cb8c",
@@ -59164,13 +58874,7 @@
 "gender": null,
 "type": "Group",
 "begin": 2001,
-"albums": {
-"Sodagreen": {
-"y": 2019,
-"id": "84587d99-fff6-4e3f-84cc-d40862f65b87",
-"title": "《530 Sodagreen》蘇打綠日限量紀念組合包 (3EP)"
-}
-}
+"albums": {}
 },
 "jonathan-lee": {
 "mbid": "de7a2dbb-6187-4448-a360-8a4bd97cd75a",
@@ -59392,13 +59096,7 @@
 "gender": null,
 "type": "Person",
 "begin": null,
-"albums": {
-"Black Panther": {
-"y": 2003,
-"id": "8bf1a4c9-c852-4928-9643-42f0fb9bcabf",
-"title": "Black Panther Presents..."
-}
-}
+"albums": {}
 },
 "zhang-chu": {
 "mbid": "7b7a56fd-3bd0-4df3-b83f-b944fead64bd",
@@ -60364,13 +60062,7 @@
 "gender": "female",
 "type": "Person",
 "begin": 1977,
-"albums": {
-"Hà Trần": {
-"y": 2004,
-"id": "3d515951-6698-497e-b458-9bdc0b6c6937",
-"title": "Hà Trần 98-03"
-}
-}
+"albums": {}
 },
 "my-tam": {
 "mbid": "74ba5f84-eec4-48f2-b84a-d0dcc8abf36d",
@@ -60941,7 +60633,7 @@
 },
 "Love Exchange Failure": {
 "y": 2019,
-"id": "d2c3fb10-4193-4aea-92e4-9683703d6e12",
+"id": "6b4f4e9b-00fd-41f6-bc59-675e219f4109",
 "title": "Love Exchange Failure"
 }
 }
