@@ -3,6 +3,8 @@ __pycache__/
 /tmp/
 # copies de pages de sites tiers (classements) : retéléchargées par scripts/canon.py
 data/cache/raw/canon/
+# fond de carte brut (Natural Earth) : retéléchargé par scripts/worldmap.py
+data/cache/raw/naturalearth/
 .env
 
 # site construit par scripts/build.py (publié par GitHub Actions, voir .github/workflows/pages.yml)
