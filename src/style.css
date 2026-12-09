@@ -99,6 +99,7 @@ h2{font:var(--fw-black) var(--t-2xl)/var(--lh-tight) var(--disp);letter-spacing:
 h3{font:var(--fw-bold) var(--t-lg)/var(--lh-snug) var(--disp);letter-spacing:var(--tr-title);margin:var(--s-7) 0 var(--s-3)}
 h3 small{font:var(--fw-regular) var(--t-ui) var(--txt);letter-spacing:0;color:var(--mut)}
 p.lead{margin:var(--s-3) 0;font-size:var(--t-lead);max-width:var(--text-w)}
+p.lead.wide{max-width:none}  /* toute la largeur (page « À propos ») */
 .sub-t,.hat{margin:0;font-size:var(--t-ui);color:var(--mut)}
 .hat{margin-bottom:var(--s-3)}
 .crumb{margin-bottom:var(--s-3);font-size:var(--t-sm);color:var(--mut)}

@@ -353,8 +353,8 @@ function aboutPage() {
     [ext('https://github.com/twitter/twemoji', T('about.flags')), 'CC BY 4.0'],
     [T('about.fonts'), 'SIL OFL 1.1']];
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › ${T('common.about')}</div>
-  <h2>${T('common.about')}</h2><div class="sub-t">${T('common.sources_and_licenses')}</div>
-  <p class="lead">${T('about.intro', { subgenres: s.subgenres, artists: s.artists })}</p>
+  <h2>${T('common.about')}</h2><div class="sub-t">${T('common.sources_and_licenses')}${s.version ? ` · ${T('header.version', { v: s.version })}` : ''}</div>
+  <p class="lead wide">${T('about.intro', { subgenres: s.subgenres, artists: s.artists })}</p>
   <h3>${T('about.sources')}</h3>
   <table class="wt"><tr><th>${T('about.source')}</th><th>${T('about.used_for')}</th><th>${T('common.license')}</th></tr>
   ${src.map(([a, b, c]) => `<tr><td class="t">${a}</td><td>${b}</td><td>${c}</td></tr>`).join('')}</table>
