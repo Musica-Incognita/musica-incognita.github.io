@@ -401,8 +401,9 @@ const FAM_COLS = [['rock', 'metal', 'punk', 'country-folk', 'soul-r-b-funk', 'ja
 // champ « Pays » de la colonne des filtres est cadré par la carte (micro-États compris).
 let mapW = null, mapLang = '', mapLoading = false, mapPrev = null, mapClicked = false, mapCnt = {}, mapApply, mapZoomTo;
 const mapV = { cx: null, cy: null, k: 1 };  // centre (unités du fond) et zoom (1 : le monde entier)
-const MAP_LEVELS = 11;  // niveaux de couleur, échelle logarithmique de base 2 : 1, 2-3, 4-7… 1 024 et plus
-const mapLevel = n => n ? Math.min(MAP_LEVELS, 1 + Math.floor(Math.log2(n))) : 0;
+// niveaux de couleur : seuils ronds, à peu près logarithmiques (1-4, 5-19, 20-74, 75-249, 250-499, 500 et plus)
+const MAP_STEPS = [1, 5, 20, 75, 250, 500];
+const mapLevel = n => MAP_STEPS.filter(x => n >= x).length;
 const mapCounts = () => { const m = {}; DB.artists.filter(a => pass(a, 'country')).forEach(a => m[a.country] = (m[a.country] || 0) + 1); return m; };
 const nArt = n => `${n.toLocaleString(T('fr-FR', 'en-US'))} ${T(n > 1 ? 'artistes' : 'artiste', n === 1 ? 'artist' : 'artists')}`;
 function mapPage() {
@@ -462,11 +463,12 @@ function mountMap() {
 }
 function buildMap() {
   const W = window.MI_WORLD, el = document.createElement('div'), ic = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
-  const lv = [...Array(MAP_LEVELS)].map((_, i) => i + 1), lo = n => (2 ** (n - 1)).toLocaleString(T('fr-FR', 'en-US'));
+  const num = n => n.toLocaleString(T('fr-FR', 'en-US')), last = MAP_STEPS.length - 1;
+  const range = i => i === last ? num(MAP_STEPS[i]) + '+' : MAP_STEPS[i + 1] - 1 === MAP_STEPS[i] ? num(MAP_STEPS[i]) : `${num(MAP_STEPS[i])}–${num(MAP_STEPS[i + 1] - 1)}`;
   el.className = 'mapw';
   el.innerHTML = `<div class="map-frame"><svg class="map" role="img" aria-label="${T('Carte du monde', 'World map')}"><path class="land" d="${W.land}"/>${Object.entries(W.p).map(([c, d]) => `<path data-c="${c}" d="${d}"/>`).join('')}${Object.entries(W.dots).map(([c, [x, y]]) => `<circle data-c="${c}" cx="${x}" cy="${y}"/>`).join('')}<g class="tip"><rect/><text><tspan class="flag"></tspan><tspan></tspan></text></g></svg>
    <div class="map-z"><button type="button" class="btn ic" data-z="2" aria-label="${T('Zoomer', 'Zoom in')}" title="${T('Zoomer', 'Zoom in')}">${ic('<path d="M12 6v12M6 12h12"/>')}</button><button type="button" class="btn ic" data-z=".5" aria-label="${T('Dézoomer', 'Zoom out')}" title="${T('Dézoomer', 'Zoom out')}">${ic('<path d="M6 12h12"/>')}</button><button type="button" class="btn ic" data-z="0" aria-label="${T('Voir le monde entier', 'Show the whole world')}" title="${T('Voir le monde entier', 'Show the whole world')}">${ic('<circle cx="12" cy="12" r="7.5"/><path d="M4.5 12h15M12 4.5c3.2 3.6 3.2 11.4 0 15M12 4.5c-3.2 3.6-3.2 11.4 0 15"/>')}</button></div>
-   <div class="map-leg"><b>${T('Artistes', 'Artists')}</b>${lv.map(n => `<span class="l${n}" title="${n === MAP_LEVELS ? lo(n) + '+' : n === 1 ? '1' : `${lo(n)}–${(2 ** n - 1).toLocaleString(T('fr-FR', 'en-US'))}`}"><i></i><small>${n % 2 ? lo(n) + (n === MAP_LEVELS ? '+' : '') : ''}</small></span>`).join('')}</div></div>`;
+   <div class="map-leg"><b>${T('Artistes', 'Artists')}</b>${MAP_STEPS.map((x, i) => `<span class="l${i + 1}" title="${range(i)}"><i></i><small>${num(x)}${i === last ? '+' : ''}</small></span>`).join('')}</div></div>`;
   const svg = el.querySelector('svg'), tip = svg.querySelector('.tip'), [tFlag, tName] = tip.querySelectorAll('tspan');
   if (mapV.cx === null) Object.assign(mapV, { cx: W.w / 2, cy: W.h / 2, k: 1 });
   const size = () => { const r = svg.getBoundingClientRect(); return [r.width || 1, r.height || 1]; };
