@@ -94,10 +94,16 @@ class Navigation(PageTest):
         expect(self.page).to_have_title(re.compile("^Page introuvable"))
         expect(self.page.locator("h2")).to_have_text("Page introuvable")
         expect(self.page.locator("html")).to_have_attribute("lang", "fr")
+        # même pied de page que le site, collé au bas de l'écran (page courte)
+        liens = lambda: self.page.locator(".foot-nav a").evaluate_all("l => l.map(a => a.textContent)")
+        self.assertEqual(liens(), ["À propos", "Classement des albums", "Carte", "API", "GitHub"])
+        bas = self.page.locator(".foot").evaluate("e => e.getBoundingClientRect().bottom + parseFloat(getComputedStyle(e.parentNode).paddingBottom)")
+        self.assertAlmostEqual(bas, self.viewport["height"], delta=1)
         self.page.click('a.btn.solid[href="/"]')
         self.page.wait_for_selector("#main .w")
         self.assertEqual(self.path(), "/")
         expect(self.page.locator("#main .hero")).to_be_visible()
+        self.assertEqual(liens(), ["À propos", "Classement des albums", "Carte", "API", "GitHub"])
 
 
 if __name__ == "__main__":

@@ -257,7 +257,7 @@ Variantes :
 - **Étoile** `.star` : icône SVG au trait (`ICO_STAR`) en `--gold`, avec la liste des classements au survol.
 - **Icône de composition** `.sx` : SVG aligné sur le texte, titre au survol (« Groupe mixte »…).
 - **Drapeau** `.flag` : voir [fondations.md](fondations.md#drapeaux).
-- **Pied de page** `.foot` (`<footer>`) : filet au-dessus, centré, `--t-xs` `--mut` ; « Made with ♥ and Claude Code »
+- **Pied de page** `.foot` (`<footer>`, dans `main` après `.w`, qui s'étire : en bas de l'écran sur une page courte) : filet au-dessus, centré, `--t-xs` `--mut` ; « Made with ♥ and Claude Code »
   (immuable) avec le cœur en `--f-f`, puis dessous les liens gris `.foot-nav` (À propos, Classement des albums, Carte, API, GitHub ;
   séparés par des barres `--line-strong`, soulignés au survol).
   Ce texte ne change jamais.

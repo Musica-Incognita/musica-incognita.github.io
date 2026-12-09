@@ -180,7 +180,11 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 .btn:disabled:hover{border-color:var(--line)}
 #reset{width:100%}
 /* page 404 (src/404.html) : contenu sur toute la hauteur sous l'en-tête */
-.p404 main{min-height:calc(var(--viewport-h) - var(--header-h))}
+/* page 404 : sans colonne des filtres, la page entière en colonne (main s'étire sous l'en-tête) ; textes et bouton centrés */
+.p404{display:flex;flex-direction:column;min-height:var(--viewport-h)}
+.p404 main{flex:1}
+.p404 main>.w{text-align:center}
+.p404 .lead{margin-inline:auto}
 .lsw{display:inline-flex;align-items:stretch;gap:var(--s-0);flex:none;height:var(--c-h,var(--control-h));padding:var(--s-0);border:var(--bw) solid var(--line);border-radius:var(--r-pill);background:var(--bg)}
 .lsw button{padding:0 var(--c-px2,var(--s-3));border-radius:var(--r-pill);border:0;background:none;color:var(--mut);font:var(--fw-semibold) var(--c-fs2,var(--t-sm))/var(--lh-none) var(--txt);letter-spacing:var(--tr-caps);cursor:pointer}
 .lsw button:hover{color:var(--fg)}
@@ -238,8 +242,10 @@ ul.inl small{color:var(--mut)}
 /* ---------- mise en page ---------- */
 /* 1re colonne : largeur de la colonne des filtres (ouverte ou repliée en rail), suivie pendant l'animation */
 .layout{display:grid;grid-template-columns:auto minmax(0,1fr);min-height:calc(var(--viewport-h) - var(--header-h))}
-main{min-width:0;padding:0 0 var(--s-8);background:var(--bg);border-left:var(--bw) solid var(--line)}
-main>div.w{padding:0 var(--gutter)}
+main{display:flex;flex-direction:column;min-width:0;padding:0 0 var(--s-8);background:var(--bg);border-left:var(--bw) solid var(--line)}
+/* contenu étiré : le pied de page (hors de .w) reste en bas d'une page courte */
+main>div.w{flex:1;padding:0 var(--gutter)}
+main>.foot{margin-inline:var(--gutter)}
 .tbl{overflow-x:auto}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(var(--col-min),1fr));gap:var(--s-4);align-items:start}
 .cols>.col{display:flex;flex-direction:column;gap:var(--s-4);min-width:0}
@@ -410,7 +416,8 @@ ol.al i{font-size:var(--t-lead);font-weight:var(--fw-semibold);font-style:normal
   #q::placeholder{font-size:var(--t-ui)}
   .ms>input{font-size:var(--t-lead)}
   .mob{display:inline-flex}
-  .layout{display:block}
+  .layout{display:flex;flex-direction:column}
+  .layout>main{flex:1}
   aside{position:fixed;top:0;left:0;bottom:0;z-index:var(--z-drawer);width:var(--drawer-w);height:auto;padding:var(--s-4) var(--s-5) 0;background:var(--bg);box-shadow:var(--shadow-drawer);font-size:var(--t-body);transform:translateX(-105%);transition:transform var(--dur)}
   body.nav aside{transform:none}
   .side-foot{background:var(--bg)}

@@ -765,8 +765,9 @@ function render() {
   // pied de page : signature, puis liens gris vers les pages annexes et le dépôt, séparés par des barres
   const footL = [['#/a-propos', T('common.about')], ['#/classements', T('common.album_ranking')], ['#/map', T('common.map')], ['#/api', 'API']]
     .map(([u, t]) => `<a href="${u}">${t}</a>`).concat(ext(REPO, 'GitHub'));
-  $('#main').innerHTML = '<div class="w">' + banner + html + `<footer class="foot"><div>Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div>
-  <nav class="foot-nav" aria-label="${T('page.footer')}">${footL.join('<span aria-hidden="true">|</span>')}</nav></footer></div>`;
+  // pied hors de .w : main est une colonne dont .w s'étire, le pied reste en bas d'une page courte
+  $('#main').innerHTML = '<div class="w">' + banner + html + `</div><footer class="foot"><div>Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div>
+  <nav class="foot-nav" aria-label="${T('page.footer')}">${footL.join('<span aria-hidden="true">|</span>')}</nav></footer>`;
   // en-tête de page (fil d'Ariane, titre, sous-titre) dans un bandeau teinté ; tableaux dans un cadre défilant
   const w = $('#main .w'), h2 = w.querySelector(':scope>h2');
   // bandeau aux couleurs de l'accueil, sauf familles, sous-genres et artistes : couleur de leur famille (.fam)
