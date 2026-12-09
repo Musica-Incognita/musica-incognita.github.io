@@ -29,6 +29,10 @@ Mettre ces documents à jour avec le code.
   Pour l'utilisateur, `./serve.sh` (Linux, macOS) et `serve.bat` (Windows, fins de ligne CRLF via `.gitattributes`)
   à la racine font de même et ouvrent le navigateur (`serve --open`). Scripts classiques,
   base intégrée à `assets/db.js`.
+- Carte du monde (`#/map`, `mapPage()` / `buildMap()` dans `src/app.js`) : fond `src/static/assets/world.js`
+  (`window.MI_WORLD`, versionné) écrit par `scripts/worldmap.py` depuis Natural Earth 50m (domaine public, cache
+  `data/cache/raw/naturalearth/` hors git), projection Equal Earth, Antarctique retiré, micro-États en points. À relancer
+  seulement si un pays de la base manque sur la carte.
 - La base intégrée est compacte (`compact()` dans `build.py` : artistes désignés par leur numéro, champs inutilisés
   par la page retirés) ; `unpack()` en tête de `src/app.js` rétablit la structure de `data/db.json`,
   qui reste complet. Un nouveau champ utile à la page doit être gardé par `compact()`.
@@ -69,7 +73,7 @@ ne pas oublier :
 ## Interface
 
 - JS vanilla. Le code raisonne sur des routes `#/`, `#/f/<famille>`, `#/g/<sous-genre>`, `#/a/<artiste>`,
-  `#/classements`, `#/a-propos`, `#/api` (`route()`), et écrit ses liens ainsi. L'adresse visible est un vrai chemin
+  `#/classements`, `#/map`, `#/a-propos`, `#/api` (`route()`), et écrit ses liens ainsi. L'adresse visible est un vrai chemin
   (`/a/<artiste>/`) : `fixLinks()` réécrit les liens, `go()` navigue par l'historique sans recharger, un ancien lien
   en `#/…` est converti. Toujours naviguer avec `go()`, jamais `location.hash`.
   Filtres dans la query string (`country`, `sex`, `dec`, `sty` = sous-genres, `canon`), relus par `readFilters()` au
@@ -122,7 +126,7 @@ ne pas oublier :
   reçoit un test.
 - Tests d'interface : `tests/navigateur/` (Playwright, `unittest` ; outils communs dans `commun.py` : site servi par
   `scripts/server.py`, page neuve par test, échec sur toute erreur JavaScript). Navigation et historique, anciens liens,
-  filtres, listes à choix multiples, recherche (ARIA), langue, thème, tiroir mobile. Pas de `__init__.py` : la
+  filtres, listes à choix multiples, recherche (ARIA), langue, thème, tiroir mobile, colonne des filtres, carte du monde. Pas de `__init__.py` : la
   découverte des tests unitaires ne les parcourt pas. Lancés par `check.py` et par GitHub Actions avant chaque
   publication (un échec bloque la publication), ou seuls : `python3 -m unittest discover -s tests/navigateur` (site
   construit au préalable). Version épinglée dans `tests/navigateur/requirements.txt` ; installation locale :
