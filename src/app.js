@@ -699,7 +699,7 @@ function famPage(id) {
    <h3>${T('family.key_artists')} <small>· ${T('family.all_subgenres')}</small></h3>
    ${artistTable(top, a => pos[a.id].sid, 'sub')}
    ${albs.length ? `<h3>${T('family.most_cited_albums')} <small>· ${esc(DB.charts.publishers.join(', '))}</small></h3>
-   <ol class="al">${albs.slice(0, 10).map(o => `<li><i>${esc(o.x.t)}</i> (${o.x.y}) - ${aLink(o.a)}${o.x.c.map(ctag).join(' ')}${listen(o.a, o.x)}</li>`).join('')}</ol>` : ''}
+   <ol class="al">${albs.slice(0, 10).map(o => `<li><span class="al-t"><i>${esc(o.x.t)}</i> (${o.x.y}) - ${aLink(o.a)}${o.x.c.map(ctag).join(' ')}</span>${listen(o.a, o.x)}</li>`).join('')}</ol>` : ''}
    <h3>${T('family.subgenres')}</h3>
    <table class="wt"><tr><th>${T('common.subgenre')}</th><th>${T('common.period')}</th><th>${T('common.description')}</th><th>${T('family.key_artists')}</th></tr>${f.subs.map(sid => { const s = S[sid]; const ar = s.artists.map(x => A[x]).filter(a => pass(a));
      return `<tr><td class="t">${sLink(sid)}</td><td class="nowrap">${esc(s.era)}</td><td>${esc(s.desc)}</td><td>${ar.slice(0, 4).map(aLink).join(', ') || '<span class="meta">-</span>'}</td></tr>`; }).join('')}</table>`;
@@ -729,7 +729,7 @@ function subPage(id) {
   <p class="lead"><b>${esc(s.name)}</b> (${esc(s.era)}) - ${esc(s.desc)}</p>
   <h3>${T('subgenre.core_discography')}</h3>
   <p class="hat">${T('subgenre.core_discography_note')}</p>
-  <ol class="al">${shown.slice(0, 8).filter(a => a.albums[0]).map(a => `<li>${albumTxt(pickOf(a, id))} - ${aLink(a)}${listen(a, pickOf(a, id))}</li>`).join('')}</ol>
+  <ol class="al">${shown.slice(0, 8).filter(a => a.albums[0]).map(a => `<li><span class="al-t">${albumTxt(pickOf(a, id))} - ${aLink(a)}</span>${listen(a, pickOf(a, id))}</li>`).join('')}</ol>
   <h3>${T('subgenre.essential_artists')}${shown.length !== ar.length ? ` <small>· ${T('subgenre.shown_with_filters', { shown: shown.length, total: ar.length })}</small>` : ''}</h3>
   ${artistTable(shown, id)}
   <h3>${T('subgenre.see_also')}</h3>
@@ -746,7 +746,7 @@ function artistPage(id) {
   // albums : sélection éditoriale d'abord (« par où commencer ») ; les albums repris des classements ensuite.
   // Pour un artiste venu des classements seulement, ses 3 albums les mieux classés servent de porte d'entrée.
   // album, puis lien d'écoute sur la même ligne ; classements sur une deuxième ligne, affichée par l'étoile
-  const albLi = (x, i) => `<li class="${albumFilter() && !albumOk(x) ? 'dim' : ''}">${albumTxt(x, x.c?.length && 'alc-' + i)}${listen(a, x)}${x.c?.length ? `<div class="al-c" id="alc-${i}" hidden>${x.c.map(ctag).join('')}</div>` : ''}</li>`;
+  const albLi = (x, i) => `<li class="${albumFilter() && !albumOk(x) ? 'dim' : ''}"><span class="al-t">${albumTxt(x, x.c?.length && 'alc-' + i)}</span>${listen(a, x)}${x.c?.length ? `<div class="al-c" id="alc-${i}" hidden>${x.c.map(ctag).join('')}</div>` : ''}</li>`;
   const ed = a.albums.filter(x => !x.ch), chA = a.albums.filter(x => x.ch);
   const start = ed.length ? ed : chA.slice(0, 3), more = ed.length ? chA : chA.slice(3);
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › <a href="#/f/${s0.family}">${esc(F[s0.family].name)}</a> › ${sLink(s0.id)} › ${esc(a.name)}</div>

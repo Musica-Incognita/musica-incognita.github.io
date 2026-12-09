@@ -68,6 +68,7 @@
   /* opacités */
   --o-dim:.4;--o-soft:.7;
   --ring:0 0 0 4px color-mix(in oklch,var(--fg) 8%,transparent);
+  --row-hover:color-mix(in oklch,var(--fg) 4%,transparent);
   /* dimensions */
   /* échelle des tailles de composants (xs à xl) : hauteur des contrôles, icônes, cases */
   --ctl-h-xs:28px;--ctl-h-sm:32px;--ctl-h-md:40px;--ctl-h-lg:48px;--ctl-h-xl:56px;
@@ -248,7 +249,7 @@ button.pill{font-family:inherit;cursor:pointer}
 /* « ▶ Tidal » / « ▶ Écouter » : icône centrée verticalement sur le texte de la pastille */
 .ls .lsgo,.ls .lsm{display:inline-flex;align-items:center;gap:var(--s-1);margin-right:var(--s-1);vertical-align:bottom}
 .ls .lsgo svg,.ls .lsm svg{width:var(--t-xs);height:var(--t-xs);padding:0}
-/* lien du service choisi : aux couleurs du service ; au survol, cerné d'encre */
+/* lien du service choisi : pastille habituelle, aux couleurs du service au survol */
 .lsgo[data-s=tidal]{--svc:var(--svc-tidal);--svc-ink:var(--svc-tidal-ink)}
 .lsgo[data-s=spotify]{--svc:var(--svc-spotify);--svc-ink:var(--svc-spotify-ink)}
 .lsgo[data-s=youtube]{--svc:var(--svc-youtube);--svc-ink:var(--svc-youtube-ink)}
@@ -382,11 +383,14 @@ table.rk .eq{display:block;font:var(--fw-regular) var(--t-xs) var(--txt);color:v
 .card.plain>.card-h{background:none;color:var(--fg)}
 /* ---------- listes d'albums numérotées ---------- */
 ol.al{margin:var(--s-2) 0 var(--s-3);padding:0;list-style:none;counter-reset:al;overflow:hidden}
-ol.al li{position:relative;padding:var(--item-p,var(--s-2)) 0 var(--item-p,var(--s-2)) var(--s-7);border-bottom:var(--bw) solid var(--line);counter-increment:al}
+ol.al li{position:relative;display:grid;grid-template-columns:1fr auto;column-gap:var(--s-3);align-items:baseline;padding:var(--item-p,var(--s-2)) var(--s-2) var(--item-p,var(--s-2)) var(--s-7);border-bottom:var(--bw) solid var(--line);counter-increment:al}
 ol.al li::before{content:counter(al);position:absolute;left:0;top:var(--item-p,var(--s-2));width:var(--s-5);text-align:right;font:var(--fw-black) var(--t-lead)/var(--lh-body) var(--disp);color:var(--fc);font-variant-numeric:tabular-nums}
 ol.al i{font-size:var(--t-lead);font-weight:var(--fw-semibold);font-style:normal}
+/* album (.al-t) à gauche, liens d'écoute en fin de ligne ; teinte légère sur l'album survolé */
+ol.al li:hover{background:var(--row-hover)}
+ol.al .ls{margin-left:0}
 /* fiche artiste : badges de classement sur leur propre ligne, sous l'album et son lien d'écoute */
-.al-c{display:flex;flex-wrap:wrap;gap:var(--s-1);margin-top:var(--s-1)}
+.al-c{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:var(--s-1);margin-top:var(--s-1)}
 .al-c .tag{margin:0}
 .al-c[hidden]{display:none}
 /* ---------- carte du monde (#/map) : recherche, carte zoomable (src/app.js, buildMap), boutons de zoom, info au survol ---------- */

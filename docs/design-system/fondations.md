@@ -231,6 +231,7 @@ Marge latérale du contenu : `--gutter` = `clamp(16px, 3vw, 40px)`. Marge haute 
 | `--shadow-pop` | `0 10px 30px`, `--shade` à 13 % | Menus flottants |
 | `--shadow-drawer` | `2px 0 24px`, `--shade` à 27 % | Tiroir des filtres (mobile) |
 | `--ring` | halo de 4 px, `--fg` à 8 % | Focus des champs de saisie |
+| `--row-hover` | `--fg` à 4 % | Fond d'une ligne d'album survolée (`ol.al`) |
 | `--focus-offset` | 2 px | Décalage du contour de focus |
 | `--underline-offset` | 3 px | Décalage du soulignement des liens |
 | `--o-dim` | 0,4 | Opacité d'un élément atténué (`.dim`) |
