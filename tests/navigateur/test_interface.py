@@ -106,6 +106,24 @@ class Interface(PageTest):
         p.keyboard.press("Enter")
         expect(p.locator('#themesw button[data-t="auto"]')).to_be_focused()
 
+    def test_etoile_affiche_les_classements_de_l_album(self):
+        p = self.page
+        self.open("/a/the-beatles/?lang=fr")
+        etoile, ligne = p.locator("ol.al button.star").first, p.locator("ol.al .al-c").first
+        # classements masqués au départ ; noms des classements au survol de l'étoile
+        expect(ligne).to_be_hidden()
+        expect(etoile).to_have_attribute("aria-expanded", "false")
+        self.assertIn("Rolling Stone", etoile.get_attribute("title"))
+        etoile.click()
+        expect(ligne).to_be_visible()
+        expect(ligne.locator(".tag.c").first).to_be_visible()
+        expect(etoile).to_have_attribute("aria-expanded", "true")
+        expect(etoile).to_have_attribute("aria-label", "Masquer les classements de l’album")
+        # les autres albums restent repliés ; second clic : masqués
+        expect(p.locator("ol.al .al-c").nth(1)).to_be_hidden()
+        etoile.click()
+        expect(ligne).to_be_hidden()
+
     def test_au_hasard_sans_les_filtres(self):
         p = self.page
         self.open("/?lang=fr&sex=f")

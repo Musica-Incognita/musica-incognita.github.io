@@ -117,6 +117,9 @@ p.lead.wide{max-width:none}  /* toute la largeur (page « À propos ») */
 .flag{font-family:var(--flag);font-style:normal}
 .foot .heart{color:var(--f-f)}
 .star{color:var(--gold)}
+/* étoile bouton (fiche artiste) : sans cadre ; pleine quand les classements de l'album sont affichés */
+button.star{padding:0;border:0;background:none;font:inherit;line-height:inherit;cursor:pointer}
+button.star:hover svg,button.star[aria-expanded=true] svg{fill:currentColor}
 /* étoile au trait dans le texte : taille et ligne de base des icônes de composition (.sx) */
 /* étoile dans le texte : centrée à l'œil sur « Titre (année) », parenthèses comprises (un peu plus bas que les capitales) */
 .star svg{display:inline-block;width:var(--sx-size);height:var(--sx-size);vertical-align:var(--star-shift)}
@@ -372,6 +375,7 @@ ol.al i{font-size:var(--t-lead);font-weight:var(--fw-semibold);font-style:normal
 /* fiche artiste : badges de classement sur leur propre ligne, sous l'album et son lien d'écoute */
 .al-c{display:flex;flex-wrap:wrap;gap:var(--s-1);margin-top:var(--s-1)}
 .al-c .tag{margin:0}
+.al-c[hidden]{display:none}
 /* ---------- carte du monde (#/map) : recherche, carte zoomable (src/app.js, buildMap), boutons de zoom, info au survol ---------- */
 .mapw{margin-top:var(--s-5)}
 /* au-dessus de la carte : pays au hasard à gauche, zoom à droite (hors de la carte, qui n'a pas de cadre) */

@@ -289,8 +289,12 @@ const aLink = a => `<a href="#/a/${a.id}">${esc(a.name)}</a>${femMark(a)}`;
 const sLink = id => `<a href="#/g/${id}">${esc(S[id].name)}</a>`;
 const pickOf = (a, sub) => { const p = a.albums[(S[sub] && S[sub].picks && S[sub].picks[a.id]) || 0];
   return p && albumFilter() && !albumOk(p) ? (a.albums.find(x => albumOk(x)) || p) : p; };
-const star = x => x && x.c ? ` <span class="star" title="${esc(x.c.map(chartName).join(' · '))}">${ICO_STAR}</span>` : '';
-const albumTxt = x => x ? `<i>${esc(x.t)}</i> (${x.y || '?'})${x.k ? `<span class="tag">${esc(({ compil: T('album.kind_compil'), BO: T('album.kind_soundtrack'), live: T('album.kind_live'), single: T('album.kind_single'), EP: T('album.kind_ep') })[x.k] || x.k)}</span>` : ''}${star(x)}` : '';
+// étoile d'un album classé : noms des classements au survol ; sur la fiche artiste (id), bouton qui affiche ou masque
+// la ligne des badges de classement (#id), masquée au départ pour alléger la liste
+const star = (x, id) => !x || !x.c ? '' : id
+  ? ` <button type="button" class="star" aria-expanded="false" aria-controls="${id}" title="${esc(x.c.map(chartName).join(' · '))}" aria-label="${T('artist.show_rankings')}">${ICO_STAR}</button>`
+  : ` <span class="star" title="${esc(x.c.map(chartName).join(' · '))}">${ICO_STAR}</span>`;
+const albumTxt = (x, id) => x ? `<i>${esc(x.t)}</i> (${x.y || '?'})${x.k ? `<span class="tag">${esc(({ compil: T('album.kind_compil'), BO: T('album.kind_soundtrack'), live: T('album.kind_live'), single: T('album.kind_single'), EP: T('album.kind_ep') })[x.k] || x.k)}</span>` : ''}${star(x, id)}` : '';
 // liens de recherche (pas de lecture ni d'identifiant de plateforme : la recherche est pré-remplie avec artiste + album)
 // icônes du bouton « Copier » : deux feuilles superposées ; coche après copie ; croix en cas d'échec
 const ICO_SVG = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
@@ -340,6 +344,11 @@ async function copyText(t) {
   const ta = document.createElement('textarea'); ta.value = t; ta.setAttribute('readonly', ''); ta.className = 'offscreen';
   document.body.appendChild(ta); ta.select(); let ok = false; try { ok = document.execCommand('copy'); } catch (e) {} ta.remove(); return ok;
 }
+// étoile de la fiche artiste : affiche ou masque les classements de l'album (étoile pleine quand ils sont visibles)
+document.addEventListener('click', e => { const b = e.target.closest('button.star[aria-controls]'); if (!b) return;
+  const on = b.getAttribute('aria-expanded') !== 'true';
+  b.setAttribute('aria-expanded', on); $('#' + b.getAttribute('aria-controls')).hidden = !on;
+  b.setAttribute('aria-label', T(on ? 'artist.hide_rankings' : 'artist.show_rankings')); });
 document.addEventListener('click', async e => { const b = e.target.closest('.ls button[data-copy]'); if (!b) return;
   const ok = await copyText(b.dataset.copy); b.innerHTML = ok ? ICO_OK : ICO_FAIL; b.classList.toggle('ok', ok);
   b.title = ok ? T('listen.copied') : T('listen.copy_failed');
@@ -736,8 +745,8 @@ function artistPage(id) {
   const fams = a.fam;
   // albums : sélection éditoriale d'abord (« par où commencer ») ; les albums repris des classements ensuite.
   // Pour un artiste venu des classements seulement, ses 3 albums les mieux classés servent de porte d'entrée.
-  // album, puis lien d'écoute sur la même ligne ; classements sur une deuxième ligne (le lien ne se perd pas au milieu)
-  const albLi = x => `<li class="${albumFilter() && !albumOk(x) ? 'dim' : ''}">${albumTxt(x)}${listen(a, x)}${x.c?.length ? `<div class="al-c">${x.c.map(ctag).join('')}</div>` : ''}</li>`;
+  // album, puis lien d'écoute sur la même ligne ; classements sur une deuxième ligne, affichée par l'étoile
+  const albLi = (x, i) => `<li class="${albumFilter() && !albumOk(x) ? 'dim' : ''}">${albumTxt(x, x.c?.length && 'alc-' + i)}${listen(a, x)}${x.c?.length ? `<div class="al-c" id="alc-${i}" hidden>${x.c.map(ctag).join('')}</div>` : ''}</li>`;
   const ed = a.albums.filter(x => !x.ch), chA = a.albums.filter(x => x.ch);
   const start = ed.length ? ed : chA.slice(0, 3), more = ed.length ? chA : chA.slice(3);
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › <a href="#/f/${s0.family}">${esc(F[s0.family].name)}</a> › ${sLink(s0.id)} › ${esc(a.name)}</div>

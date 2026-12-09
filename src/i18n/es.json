@@ -56,6 +56,7 @@
  "artist.families": "Familias",
  "artist.general_information": "Información general",
  "artist.genres": "Géneros",
+ "artist.hide_rankings": "Ocultar las clasificaciones del álbum",
  "artist.lead_band": {
   "one": "es un grupo ({country}), figura de la escena {scenes}.",
   "other": "es un grupo ({country}), figura de las escenas {scenes}."
@@ -72,6 +73,7 @@
  "artist.other": "Otro",
  "artist.related_artists": "Artistas relacionados",
  "artist.same_scene": "Misma escena",
+ "artist.show_rankings": "Mostrar las clasificaciones del álbum",
  "artist.solo_artist": "Artista en solitario",
  "artist.type": "Tipo",
  "artist.where_to_start": "Por dónde empezar",

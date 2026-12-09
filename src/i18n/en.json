@@ -56,6 +56,7 @@
  "artist.families": "Families",
  "artist.general_information": "General information",
  "artist.genres": "Genres",
+ "artist.hide_rankings": "Hide the album’s rankings",
  "artist.lead_band": {
   "one": "is a band ({country}), a key name in the {scenes} scene.",
   "other": "is a band ({country}), a key name in the {scenes} scenes."
@@ -72,6 +73,7 @@
  "artist.other": "Other",
  "artist.related_artists": "Related artists",
  "artist.same_scene": "Same scene",
+ "artist.show_rankings": "Show the album’s rankings",
  "artist.solo_artist": "Solo artist",
  "artist.type": "Type",
  "artist.where_to_start": "Where to start",
