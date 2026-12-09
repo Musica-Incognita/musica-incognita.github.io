@@ -255,8 +255,7 @@ button.pill{font-family:inherit;cursor:pointer}
 .lsgo[data-s=apple]{--svc:var(--svc-apple);--svc-ink:var(--svc-apple-ink)}
 .lsgo[data-s=amazon]{--svc:var(--svc-amazon);--svc-ink:var(--svc-amazon-ink)}
 .lsgo[data-s=deezer]{--svc:var(--svc-deezer);--svc-ink:var(--svc-deezer-ink)}
-.ls a.lsgo,.ls a.lsgo:hover{border-color:var(--svc);background:var(--svc);color:var(--svc-ink);font-weight:var(--fw-medium)}
-.ls a.lsgo:hover{box-shadow:0 0 0 var(--bw) var(--fg)}
+.ls a.lsgo:hover{border-color:var(--svc);background:var(--svc);color:var(--svc-ink)}
 .ls .lsm.anch{anchor-name:--ls;border-color:var(--fg)}  /* bouton du menu ouvert */
 /* menu des services d'écoute : popover sous son bouton (ancrage CSS ; retourné s'il manque de place) */
 .lsmenu{position-anchor:--ls;inset:auto;top:anchor(bottom);left:anchor(left);position-try-fallbacks:flip-block,flip-inline;margin:var(--s-1) 0 0;padding:var(--s-1);background:var(--input);color:var(--fg);border:var(--bw) solid var(--line);border-radius:var(--r-md);box-shadow:var(--shadow-pop)}

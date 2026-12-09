@@ -31,7 +31,10 @@ class Ecoute(PageTest):
         expect(menu).to_be_hidden()
         expect(ls.locator("a.lsgo")).to_have_text("Deezer")
         expect(ls.locator("a.lsgo")).to_have_attribute("href", "https://www.deezer.com/search/The%20Beatles%20Abbey%20Road")
-        # aux couleurs du service : violet Deezer, texte blanc
+        # aux couleurs du service au survol seulement : violet Deezer, texte blanc
+        p.mouse.move(5, 5)
+        expect(ls.locator("a.lsgo")).not_to_have_css("background-color", "rgb(162, 56, 255)")
+        ls.locator("a.lsgo").hover()
         expect(ls.locator("a.lsgo")).to_have_css("background-color", "rgb(162, 56, 255)")
         expect(ls.locator("a.lsgo")).to_have_css("color", "rgb(255, 255, 255)")
         self.assertEqual(p.locator(".ls a.lsgo").count(), p.locator(".ls").count())

@@ -178,8 +178,8 @@ Variantes :
   nom complet du classement au survol.
 - **Liens d'écoute** `.ls` : sans service choisi, un bouton `.lsm` « ▶ Écouter » qui ouvre le menu des services ;
   service choisi (mémorisé, `mi-listen`) : lien `.lsgo` « ▶ Tidal » (recherche artiste + album), seul : on change de
-  service dans le menu « Paramètres ». Lien aux couleurs du service (`--svc-<service>`, texte `--svc-<service>-ink`,
-  500), cerné d'encre `--fg` au survol. Puis bouton « Copier » (icône deux feuilles). Icône au trait `--t-xs` centrée
+  service dans le menu « Paramètres ». Lien aux couleurs du service (`--svc-<service>`, texte `--svc-<service>-ink`)
+  au survol seulement ; pastille habituelle sinon. Puis bouton « Copier » (icône deux feuilles). Icône au trait `--t-xs` centrée
   verticalement sur le texte (`inline-flex`). **Survol** :
   pastille pleine `--fg`. Après copie : coche et bordure `--fg` (`.ok`) pendant 1,5 s, ou croix en cas d'échec.
 - **Menu des services** `#lsmenu.lsmenu` : popover (couche supérieure, jamais coupé par un tableau défilant), sous le
