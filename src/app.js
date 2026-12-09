@@ -192,6 +192,8 @@ function fillSelects() {
   const sc = cnt('sex', a => [sexOf(a)]);
   document.querySelectorAll('#fSex input').forEach(i => { i.checked = st.sex.includes(i.value); i.parentNode.querySelector('.cnt').textContent = sc[i.value] || 0; });
   $('#fCanon').checked = !!st.canon;
+  // sections repliables : nombre de choix actifs à côté du titre, visible même repliée
+  $('#foldSex .fold-n').textContent = st.sex.length || ''; $('#foldSty .fold-n').textContent = st.sty.length || '';
 }
 // liste déroulante avec recherche et cases à cocher
 function multi(sel, key, values, counts, label, pre = () => '') {

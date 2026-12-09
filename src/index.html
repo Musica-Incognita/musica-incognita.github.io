@@ -49,18 +49,18 @@
 <aside id="side">
   <div class="drawer-top"><b data-en="Filters">Filtres</b><button class="btn" id="close" data-en="Close">Fermer</button></div>
   <label for="fCountry" data-en="Country">Pays</label><div class="ms" id="msCountry"><input id="fCountry" role="combobox" aria-expanded="false" aria-autocomplete="list" placeholder="Rechercher un pays…" data-en-placeholder="Search for a country…" autocomplete="off"><div class="dd"></div><div class="sel"></div></div>
-  <label>Composition</label>
+  <details class="fold" id="foldSex"><summary><span data-en="Composition">Composition</span><span class="fold-n"></span></summary>
   <div id="fSex">
     <label class="chk"><input type="checkbox" value="f"> <span class="sx s-f"></span> <span data-en="Female">Féminin</span><span class="cnt"></span></label>
     <label class="chk"><input type="checkbox" value="x"> <span class="sx s-x"></span> <span data-en="Mixed">Mixte</span><span class="cnt"></span></label>
     <label class="chk"><input type="checkbox" value="m"> <span class="sx s-m"></span> <span data-en="Male">Masculin</span><span class="cnt"></span></label>
     <label class="chk"><input type="checkbox" value="n"> <span class="sx s-n"></span> <span data-en="Non-binary">Non-binaire</span><span class="cnt"></span></label>
     <label class="chk"><input type="checkbox" value="u"> <span class="sx s-u"></span> <span data-en="Unverified">Non vérifiée</span><span class="cnt"></span></label>
-  </div>
+  </div></details>
   <label class="chk"><input type="checkbox" id="fCanon"> <span class="sx star" aria-hidden="true">★</span> <span data-en="With a ranked album">Avec un album classé</span></label>
   <label for="fDec" data-en="Album decade">Décennie de l’album</label><div class="ms" id="msDec"><input id="fDec" role="combobox" aria-expanded="false" aria-autocomplete="list" placeholder="Choisir des décennies…" data-en-placeholder="Choose decades…" autocomplete="off"><div class="dd"></div><div class="sel"></div></div>
-  <label data-en="Styles">Styles</label>
-  <div class="tree" id="tree"></div>
+  <details class="fold" id="foldSty"><summary><span data-en="Styles">Styles</span><span class="fold-n"></span></summary>
+  <div class="tree" id="tree"></div></details>
   <button class="btn" id="reset" data-en="Reset">Réinitialiser</button>
   <a class="all" id="about" href="#/a-propos" data-en="About · sources and licenses">À propos · sources et licences</a>
   <div class="ver" id="ver"></div>

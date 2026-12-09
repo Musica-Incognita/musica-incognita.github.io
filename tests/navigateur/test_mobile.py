@@ -39,6 +39,7 @@ class Mobile(PageTest):
         p = self.page
         self.open("/?lang=fr")
         p.click("#menu")
+        p.click("#foldSex summary")
         p.check('#fSex input[value="f"]')
         p.check("#fCanon")
         expect(p.locator("#menu .badge")).to_have_text("2")
@@ -48,6 +49,7 @@ class Mobile(PageTest):
         p = self.page
         self.open("/?lang=fr")
         p.click("#menu")
+        p.click("#foldSty summary")
         p.click('#tree a[href="/f/rock/"]')
         expect(p).to_have_url(re.compile(r"/f/rock/\?lang=fr$"))
         expect(p.locator("body")).not_to_have_class(re.compile(r"\bnav\b"))
