@@ -43,7 +43,7 @@ class Navigation(PageTest):
         p = self.page
         self.open("/?lang=fr")
         nav = p.locator("#main .foot-nav")
-        expect(p.locator("#brand")).to_have_attribute("title", re.compile(r"^Musica Incognita · Version \d+\.\d+\.\d+$"))
+        expect(p.locator("#ver")).to_have_text(re.compile(r"^Version \d+\.\d+\.\d+$"))
         expect(nav.locator("a", has_text="GitHub")).to_have_attribute("href", re.compile(r"^https://github\.com/"))
         nav.get_by_text("À propos").click()
         expect(p).to_have_url(re.compile(r"/a-propos/\?lang=fr$"))
