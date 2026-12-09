@@ -111,7 +111,7 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
 - **Survol** : bordure `--fg`. **Actif** (`.on`, ex. « Classement des albums » sur sa page) : bordure `--fg`, texte 600.
 - Variante **icône seule** `.btn.ic` : carré de `--control-h` (menu, thème, filtres).
 - Utilisé pour : menu (masquer les filtres), « Classement des albums » (avec ★ doré), « Artiste au hasard », thème, filtres
-  (mobile), « Fermer » (tiroir), « Réinitialiser les filtres » (pleine largeur, dans le pied fixe de la colonne des filtres `.side-foot`, affiché seulement s'il y a des filtres), « Afficher les 100 suivants ».
+  (mobile), « Fermer » (tiroir), « Réinitialiser les filtres » (pleine largeur, dans le pied fixe de la colonne des filtres `.side-foot`, grisé (`disabled`) sans filtre), « Afficher les 100 suivants ».
 
 ### Sélecteur de langue `.lsw`
 - Pilule bordée `--line` de hauteur `--control-h`, deux boutons « EN » / « FR » (Inter 600 `--t-sm`, approche 0,04 em).
@@ -237,9 +237,9 @@ Variantes :
 - **Étoile** `.star` : ★ en `--gold`, avec la liste des classements au survol.
 - **Icône de composition** `.sx` : SVG aligné sur le texte, titre au survol (« Groupe mixte »…).
 - **Drapeau** `.flag` : voir [fondations.md](fondations.md#drapeaux).
-- **Pied de page** `.foot` (`<footer>`) : filet au-dessus, centré, `--t-xs` `--mut` ; liens gris `.foot-nav` (À propos,
-  Classement des albums, Carte, API ; soulignés au survol) puis « Version x.y.z », et dessous « Made with ♥ and Claude Code »
-  (immuable) avec le cœur en `--f-f`.
+- **Pied de page** `.foot` (`<footer>`) : filet au-dessus, centré, `--t-xs` `--mut` ; « Made with ♥ and Claude Code »
+  (immuable) avec le cœur en `--f-f`, puis dessous les liens gris `.foot-nav` (À propos, Classement des albums, Carte, API ;
+  séparés par des barres `--line-strong`, soulignés au survol).
   Ce texte ne change jamais.
 - **Code** `code` : `--mono` `--t-sm`, fond `--box`, rayon `--r-sm`, marge `0 --s-1`. **Bloc de code** `pre.code` :
   encadré `--line`, rayon `--r-md`, fond `--box`, marges `--s-3` / `--s-4`, défilement horizontal (page API).

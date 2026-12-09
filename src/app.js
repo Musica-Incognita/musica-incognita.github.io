@@ -35,6 +35,8 @@ function applyLang() {
   document.querySelectorAll('[data-en],[data-en-placeholder],[data-en-title]').forEach(e => {
     [['textContent', 'en'], ['placeholder', 'enPlaceholder'], ['title', 'enTitle']].forEach(([p, k]) => { if (!(k in e.dataset)) return;
       const fk = 'fr' + k.slice(2); if (!(fk in e.dataset)) e.dataset[fk] = e[p]; e[p] = LANG === 'en' ? e.dataset[k] : e.dataset[fk]; }); });
+  // numéro de version (site_version() dans build.py) au survol du nom du site
+  if (DB.stats.version) $('#brand').title = `Musica Incognita · ${T('Version', 'Version')} ${DB.stats.version}`;
   document.querySelectorAll('.lsw button').forEach(b => { b.classList.toggle('on', b.dataset.l === LANG); b.setAttribute('aria-pressed', b.dataset.l === LANG); });
 }
 applyLang();
@@ -715,10 +717,10 @@ function render() {
     : h !== '#/' ? T('Page introuvable', 'Page not found')
     : anyFilter() ? T('Recherche filtrée', 'Filtered search') : null;
   document.title = (ttl ? ttl + ' — ' : '') + 'Musica Incognita';
-  // pied de page : liens gris vers les pages annexes, numéro de version (site_version() dans build.py), signature
+  // pied de page : signature, puis liens gris vers les pages annexes séparés par des barres
   const footL = [['#/a-propos', T('À propos', 'About')], ['#/classements', T('Classement des albums', 'Album ranking')], ['#/map', T('Carte', 'Map')], ['#/api', 'API']];
-  $('#main').innerHTML = '<div class="w">' + banner + html + `<footer class="foot"><nav class="foot-nav" aria-label="${T('Pied de page', 'Footer')}">${footL.map(([u, t]) => `<a href="${u}">${t}</a>`).join('')}${DB.stats.version ? `<span>${T('Version', 'Version')} ${DB.stats.version}</span>` : ''}</nav>
-  <div>Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div></footer></div>`;
+  $('#main').innerHTML = '<div class="w">' + banner + html + `<footer class="foot"><div>Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div>
+  <nav class="foot-nav" aria-label="${T('Pied de page', 'Footer')}">${footL.map(([u, t]) => `<a href="${u}">${t}</a>`).join('<span aria-hidden="true">|</span>')}</nav></footer></div>`;
   // en-tête de page (fil d'Ariane, titre, sous-titre) dans un bandeau teinté ; tableaux dans un cadre défilant
   const w = $('#main .w'), h2 = w.querySelector(':scope>h2');
   if (h2) { const ph = document.createElement('div'); ph.className = 'ph'; const cr = w.querySelector(':scope>.crumb'), su = h2.nextElementSibling;
@@ -739,7 +741,7 @@ function render() {
     [...t.rows].slice(1).forEach(r => [...r.cells].forEach((c, i) => c.dataset.l = hd[i] || '')); });
   const nf = st.country.length + st.dec.length + st.sex.length + st.sty.length + (st.canon ? 1 : 0);
   $('#menu .badge').textContent = nf || '';
-  $('.side-foot').hidden = !nf;  // « Réinitialiser les filtres » seulement s'il y a des filtres
+  $('#reset').disabled = !nf;  // « Réinitialiser les filtres » grisé sans filtre
   $('#menu').setAttribute('aria-label', T('Filtres', 'Filters') + (nf ? ` (${nf})` : ''));
   const rm = $('#resMore'); if (rm) rm.onclick = () => { const y = window.scrollY; resultLimit += 300; render(); window.scrollTo(0, y); };
   const cm = $('#chartMore'); if (cm) cm.onclick = () => { const y = window.scrollY; chartLimit += 100; render(); window.scrollTo(0, y); };
@@ -788,7 +790,19 @@ function focusPage() { const h = $('#main h2'); if (h) { h.setAttribute('tabinde
 function sideState(off) { document.body.classList.toggle('side-off', off); const b = $('#burger'); b.setAttribute('aria-expanded', !off);
   b.dataset.frTitle = off ? 'Afficher les filtres' : 'Masquer les filtres'; b.dataset.enTitle = off ? 'Show filters' : 'Hide filters'; b.title = T(b.dataset.frTitle, b.dataset.enTitle); }
 sideState(store.get('mi-side') === 'off');
-$('#burger').onclick = () => { const off = !document.body.classList.contains('side-off'); sideState(off); store.set('mi-side', off ? 'off' : 'on'); };
+// ouverture et fermeture animées : largeur de la colonne avant et après le changement, puis transition de l'une à l'autre
+// (la colonne de la grille suit, le contenu de la page glisse) ; contenu des filtres en fondu à l'ouverture
+$('#burger').onclick = () => {
+  const a = $('#side'), off = !document.body.classList.contains('side-off'), w0 = a.getBoundingClientRect().width;
+  a.getAnimations().forEach(x => x.cancel());
+  sideState(off); store.set('mi-side', off ? 'off' : 'on');
+  const w1 = a.getBoundingClientRect().width, css = getComputedStyle(document.documentElement);
+  if (w0 === w1 || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const opt = { duration: parseFloat(css.getPropertyValue('--dur-side')) * 1000, easing: css.getPropertyValue('--ease-side').trim() };
+  a.classList.add('anim');
+  a.animate([{ width: `${w0}px` }, { width: `${w1}px` }], opt).finished.then(() => a.classList.remove('anim'), () => {});
+  if (!off) a.querySelectorAll('.side-main,.side-foot').forEach(x => x.animate([{ opacity: 0 }, { opacity: 1 }], opt));
+};
 $('#close').onclick = $('#ov').onclick = () => drawer(false, true);
 
 // ---------- recherche ----------

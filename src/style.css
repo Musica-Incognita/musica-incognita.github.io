@@ -64,10 +64,10 @@
   --icon-xs:14px;--icon-sm:16px;--icon-md:20px;--icon-lg:24px;--icon-xl:28px;
   --check-xs:12px;--check-sm:14px;--check-md:16px;--check-lg:20px;--check-xl:24px;
   --control-h:var(--ctl-h-md);--control-h-lg:var(--ctl-h-lg);--icon:var(--icon-md);--logo-size:28px;--check:var(--check-md);
-  --header-h:72px;--side-w:260px;--infobox-w:300px;--gutter:clamp(16px,3vw,40px);
+  --header-h:72px;--side-w:260px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--gutter:clamp(16px,3vw,40px);
   --search-w:720px;--col-min:340px;--text-w:72ch;--label-w:40%;--menu-h:280px;--sugg-h:60vh;--drawer-w:min(330px,86vw);
   --hero-pad:clamp(var(--s-6),3.5vw,var(--s-9));--chev:6px;--chev-gap:5px;--chev-bw:1.6px;--chev-rot:45deg;--clip-lines:2;--sx-shift:-.14em;--sx-size:1em;--viewport-h:100vh;
-  --dur:.2s;
+  --dur:.2s;--dur-side:.3s;--ease-side:cubic-bezier(.2,.7,.2,1);
   /* carte du monde (#/map) : mer, pays sans artiste, sept niveaux selon le nombre d'artistes (seuils de src/app.js :
      1, 5, 10, 25, 50, 100, 500+), du jaune pâle au turquoise très foncé par un vert-turquoise vif (l'inverse en mode nuit) ;
      pays choisis en rouge orangé, hors de la gamme ; contour du pays survolé */
@@ -103,8 +103,9 @@ p.lead{margin:var(--s-3) 0;font-size:var(--t-lead);max-width:var(--text-w)}
 .meta,.empty{color:var(--mut)}
 .empty{padding:var(--s-4) 0}
 .foot{clear:both;display:flex;flex-direction:column;gap:var(--s-3);align-items:center;margin-top:var(--s-9);padding-top:var(--s-5);border-top:var(--bw) solid var(--line);font-size:var(--t-xs);color:var(--mut);text-align:center}
-/* liens gris du pied de page (pages annexes) et version */
-.foot-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--s-1) var(--s-4)}
+/* liens gris du pied de page (pages annexes), séparés par des barres */
+.foot-nav{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--s-1) var(--s-3)}
+.foot-nav span{color:var(--line-strong)}
 .foot-nav a{color:var(--mut)}
 .foot-nav a:hover{color:var(--fg);text-decoration:underline}
 .flag{font-family:var(--flag);font-style:normal}
@@ -134,7 +135,8 @@ p.lead{margin:var(--s-3) 0;font-size:var(--t-lead);max-width:var(--text-w)}
 .sx svg{display:block;height:var(--sx-size);overflow:visible}
 /* ---------- en-tête ---------- */
 header{position:sticky;top:0;z-index:var(--z-header);display:flex;gap:var(--s-3);align-items:center;height:var(--header-h);padding:0 var(--s-6);background:var(--bg);border-bottom:var(--bw) solid var(--line)}
-header h1{margin:0;font:var(--fw-black) var(--t-lg)/var(--lh-none) var(--disp);letter-spacing:var(--tr-title);white-space:nowrap}
+/* logo et nom tiennent dans la largeur de la colonne des filtres : la recherche commence à son bord */
+header h1{flex:none;width:calc(var(--side-w) - var(--s-6) - var(--s-3));margin:0;font:var(--fw-black) var(--t-lg)/var(--lh-none) var(--disp);letter-spacing:var(--tr-title);white-space:nowrap}
 header h1 a{color:var(--fg)}
 header h1 a:hover{text-decoration:none}
 header h1 a{display:inline-flex;align-items:center;gap:var(--s-2)}
@@ -210,9 +212,8 @@ ul.inl small{color:var(--mut)}
 .ms .sel b{margin-left:var(--s-1);padding:0 var(--s-1);font-weight:var(--fw-regular);opacity:var(--o-soft);cursor:pointer}
 .ms .sel b:hover{opacity:1}
 /* ---------- mise en page ---------- */
-.layout{display:grid;grid-template-columns:var(--side-w) minmax(0,1fr);min-height:calc(var(--viewport-h) - var(--header-h))}
-body.side-off .layout{grid-template-columns:minmax(0,1fr)}
-body.side-off aside{display:none}
+/* 1re colonne : largeur de la colonne des filtres (ouverte ou repliée en rail), suivie pendant l'animation */
+.layout{display:grid;grid-template-columns:auto minmax(0,1fr);min-height:calc(var(--viewport-h) - var(--header-h))}
 main{min-width:0;padding:0 0 var(--s-8);background:var(--bg);border-left:var(--bw) solid var(--line)}
 main>div.w{padding:0 var(--gutter)}
 .tbl{overflow-x:auto}
@@ -220,7 +221,7 @@ main>div.w{padding:0 var(--gutter)}
 .cols>.col{display:flex;flex-direction:column;gap:var(--s-4);min-width:0}
 .mob,.drawer-top,#ov{display:none}
 /* ---------- colonne des filtres ---------- */
-aside{position:sticky;top:var(--header-h);height:calc(var(--viewport-h) - var(--header-h));overflow:auto;display:flex;flex-direction:column;padding:var(--s-5) var(--s-6) 0;font-size:var(--t-ui);scrollbar-width:thin}
+aside{position:sticky;top:var(--header-h);width:var(--side-w);height:calc(var(--viewport-h) - var(--header-h));overflow:auto;display:flex;flex-direction:column;padding:var(--s-5) var(--s-6) 0;font-size:var(--t-ui);scrollbar-width:thin}
 .side-main>label:not(.chk){display:block;margin:var(--s-5) 0 var(--s-2);font:var(--fw-semibold) var(--t-sm) var(--txt);color:var(--fg)}
 .side-main>label:first-of-type{margin-top:0}
 /* pied de colonne : « Réinitialiser les filtres », affiché s'il y a des filtres ; en bas de la colonne si elle est courte
@@ -357,7 +358,7 @@ ol.al i{font-size:var(--t-lead);font-weight:var(--fw-semibold);font-style:normal
   :root{--ctl-h-xs:32px;--ctl-h-sm:36px;--ctl-h-md:44px;--check:var(--check-lg);--map-ratio:3/2}
   /* deux lignes : marque + actions, puis filtres + recherche pleine largeur */
   header{display:grid;grid-template-columns:var(--control-h) minmax(0,1fr) auto auto auto auto;gap:var(--s-2) var(--s-1);height:auto;padding:var(--s-3)}
-  header h1{grid-area:1/1/2/3;overflow:hidden;font-size:var(--t-title-mob);text-overflow:ellipsis}
+  header h1{width:auto;grid-area:1/1/2/3;overflow:hidden;font-size:var(--t-title-mob);text-overflow:ellipsis}
   #rank{grid-area:1/3}
   #mapbtn{grid-area:2/5;padding:0 var(--s-3)}
   #rnd{grid-area:2/6}
@@ -408,6 +409,18 @@ ol.al i{font-size:var(--t-lead);font-weight:var(--fw-semibold);font-style:normal
 }
 /* écran moyen : « Carte » et « Artiste au hasard » en icône seule (libellé en infobulle), puis aussi « Classement »
    sous 1 000 px, pour garder la barre sur une ligne */
+/* ordinateur : bouton de la colonne des filtres en haut à droite (flèche vers l'extérieur : replier) ; repliée, la
+   colonne devient un rail qui ne garde que ce bouton (menu : déplier). Largeur animée par src/app.js */
+@media (min-width:801px){
+  #burger{align-self:flex-end;flex:none;margin:calc(-1 * var(--s-2)) calc(-1 * var(--s-3)) var(--s-1) 0}
+  #burger .i-open,body.side-off #burger .i-close{display:none}
+  body.side-off #burger .i-open{display:block}
+  body.side-off aside{width:var(--rail-w);padding:var(--s-3);overflow:hidden}
+  body.side-off #burger{align-self:center;margin:0}
+  body.side-off :is(.side-main,.side-foot){display:none}
+  aside.anim{overflow:hidden}
+  #burger svg{transition:opacity var(--dur-side) var(--ease-side)}
+}
 @media (min-width:801px) and (max-width:1250px){#mapbtn span,#rnd span{display:none}#mapbtn,#rnd{padding:0 var(--s-3)}}
 @media (min-width:801px) and (max-width:1000px){#rank span:not(.star){display:none}#rank{padding:0 var(--s-3)}}
 @media (prefers-reduced-motion:reduce){aside,.tree summary::before,.fold>summary::after{transition:none}}
