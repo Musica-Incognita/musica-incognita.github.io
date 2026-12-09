@@ -37,7 +37,7 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 | `--box` | `#f4f4f7` | `#18181c` | Fonds discrets : infobox, survol des lignes, pastilles d'artistes, bandeau d'accueil |
 | `--tile` | `#ffffff` | `#2a2a31` | Base des cartes de famille en sombre |
 | `--input` | `#fff` | `#1a1a1f` | Fond des champs et des menus flottants |
-| `--link` | `#2b3cf0` | `#9aa5ff` | Liens, focus, cases cochées, badge du bouton Filtres |
+| `--link` | `#2b3cf0` | `#9aa5ff` | Liens, focus clavier, cases cochées, badge du bouton Filtres |
 | `--gold` | `#8f6200` | `#f0c050` | Étoile des albums classés et texte des badges de classement |
 | `--goldbg` | `#fff4d6` | `#3a2e10` | Fond des badges de classement et du bandeau « Filtres actifs » |
 | `--f-f` | `#b0279f` | `#f08ae0` | Icône féminin, cœur du pied de page |
@@ -222,14 +222,14 @@ Marge latérale du contenu : `--gutter` = `clamp(16px, 3vw, 40px)`. Marge haute 
 | `--bw-accent` | 4 px | Filet de couleur sous les bandeaux de page et d'accueil |
 | `--shadow-pop` | `0 10px 30px`, `--shade` à 13 % | Menus flottants |
 | `--shadow-drawer` | `2px 0 24px`, `--shade` à 27 % | Tiroir des filtres (mobile) |
-| `--ring` | halo de 4 px, `--link` à 22 % | Focus des champs de saisie |
+| `--ring` | halo de 4 px, `--fg` à 8 % | Focus des champs de saisie |
 | `--focus-offset` | 2 px | Décalage du contour de focus |
 | `--underline-offset` | 3 px | Décalage du soulignement des liens |
 | `--o-dim` | 0,4 | Opacité d'un élément atténué (`.dim`) |
 | `--o-soft` | 0,7 | Opacité de la croix des sélections (1 au survol) |
 
 Focus clavier (`:focus-visible`) : contour `--bw-strong` en `--link`, décalé de `--focus-offset`. Les champs utilisent à la place
-une bordure `--link` et le halo `--ring`.
+une bordure multicolore (`--rainbow` sous une bordure transparente) et le halo gris `--ring`.
 
 ## Dimensions
 

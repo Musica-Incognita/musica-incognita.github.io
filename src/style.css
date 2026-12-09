@@ -62,7 +62,7 @@
   --underline-offset:3px;--focus-offset:2px;
   /* opacités */
   --o-dim:.4;--o-soft:.7;
-  --ring:0 0 0 4px color-mix(in oklch,var(--link) 22%,transparent);
+  --ring:0 0 0 4px color-mix(in oklch,var(--fg) 8%,transparent);
   /* dimensions */
   /* échelle des tailles de composants (xs à xl) : hauteur des contrôles, icônes, cases */
   --ctl-h-xs:28px;--ctl-h-sm:32px;--ctl-h-md:40px;--ctl-h-lg:48px;--ctl-h-xl:56px;
@@ -161,8 +161,9 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 #q::placeholder,.search>input::placeholder{color:var(--mut)}
 .searchwrap kbd{position:absolute;right:var(--s-4);top:50%;transform:translateY(-50%);padding:var(--s-1) var(--s-2);border:var(--bw) solid var(--line);border-radius:var(--r-sm);font:var(--fw-semibold) var(--t-xs)/var(--lh-none) var(--txt);color:var(--mut);pointer-events:none}
 #q:focus~kbd{display:none}
-/* champs : un seul état de focus */
-#q:focus,.search>input:focus,.ms>input:focus,.field:focus{border-color:var(--link);box-shadow:var(--ring);outline:0}
+/* champs : un seul état de focus, bordure multicolore (le dégradé de l'accueil peint sous une bordure transparente, le
+   fond du champ par-dessus jusqu'à la bordure : compatible avec les coins arrondis) et halo gris */
+#q:focus,.search>input:focus,.ms>input:focus,.field:focus{border-color:transparent;background:linear-gradient(var(--input),var(--input)) padding-box,var(--rainbow) border-box;box-shadow:var(--ring);outline:0}
 /* ---------- boutons ---------- */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--c-gap,var(--s-2));flex:none;height:var(--c-h,var(--control-h));padding:0 var(--c-px,var(--s-4));border:var(--bw) solid var(--line);border-radius:var(--r-pill);background:var(--bg);color:var(--fg);font:var(--fw-medium) var(--c-fs,var(--t-ui)) var(--txt);white-space:nowrap;cursor:pointer}
 .btn:hover,.btn.on{border-color:var(--fg);text-decoration:none}
