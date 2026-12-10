@@ -37,7 +37,7 @@ Capture : [web-famille.png](captures/web-famille.png).
 2. Infobox : famille, période, origines (3 pays), nombre d'artistes, composition, sous-genres voisins.
 3. Chapeau `p.lead.wide` (toute la largeur disponible) : nom en gras, période, description.
 4. « Discographie de base » : introduction `.hat` et liste numérotée de 8 albums (un par artiste).
-5. « Artistes incontournables » : tableau d'artistes (avec « N/M avec les filtres » si besoin).
+5. « Artistes incontournables » : tableau d'artistes sans colonne de numéro (avec « N/M avec les filtres » si besoin).
 6. « Voir aussi » : les autres sous-genres de la famille.
 
 Capture : [web-sous-genre.png](captures/web-sous-genre.png), [mobile-sous-genre.png](captures/mobile-sous-genre.png).

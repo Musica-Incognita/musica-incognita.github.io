@@ -732,7 +732,7 @@ function subPage(id) {
   <p class="hat">${T('subgenre.core_discography_note')}</p>
   <ol class="al">${shown.slice(0, 8).filter(a => a.albums[0]).map(a => `<li><span class="al-t">${albumTxt(pickOf(a, id))} - ${aLink(a)}</span>${listen(a, pickOf(a, id))}</li>`).join('')}</ol>
   <h3>${T('subgenre.essential_artists')}${shown.length !== ar.length ? ` <small>· ${T('subgenre.shown_with_filters', { shown: shown.length, total: ar.length })}</small>` : ''}</h3>
-  ${artistTable(shown, id)}
+  ${artistTable(shown, id, undefined, false)}
   <h3>${T('subgenre.see_also')}</h3>
   <p>${T('subgenre.see_also_family', { family: `<a href="#/f/${f.id}">${esc(f.name)}</a>`, list: f.subs.filter(x => x !== id).map(sLink).join(' · ') })}</p>`;
 }
