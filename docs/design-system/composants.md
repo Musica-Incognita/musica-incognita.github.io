@@ -241,7 +241,7 @@ Variantes :
 - En-têtes : Inter 600 `--t-sm` `--mut`, filet bas `--line`.
 - Cellules : marge `--s-3`, filet bas `--line`, alignées en haut ; **survol de ligne** : fond `--row-hover`.
 - Colonnes spéciales : numéro `.n` (étroit, `--mut`, aligné à droite, chiffres tabulaires) ; nom `.t` (600).
-- Colonnes du tableau d'artistes : #, Artiste (avec icône de composition), Origine (drapeau + pays), Album pour
+- Colonnes du tableau d'artistes : # (absent des « Artistes clés » d'une famille), Artiste (avec icône de composition), Origine (drapeau + pays), Album pour
   commencer (titre en italique gras, année, ★), Aussi dans / Sous-genre, puis liens d'écoute dans une colonne sans
   titre en fin de ligne (`td.lk`, alignée à droite ; sous la fiche sur mobile).
 
@@ -262,7 +262,9 @@ Variantes :
 ## Listes d'albums numérotées `ol.al`
 - Une ligne par album, filet bas `--line`, retrait gauche `--s-7`.
 - Numéro en Archivo 800 `--t-lead`, couleur de la famille `--fc`, aligné à droite sur `--s-5`.
-- Ligne en grille : album (`.al-t` : titre, année, artiste…) à gauche, liens d'écoute en fin de ligne ; fond
+- Ligne en grille : album (`.al-t` : titre, année, artiste…) à gauche, liens d'écoute en fin de ligne, centrés
+  verticalement sur l'album et sa ligne de classements (zones `grid-template-areas`, `align-self:center` ; sur mobile, sur la ligne de l'album, classements
+  sur toute la largeur) ; fond
   `--row-hover` (encre à 4 %) au survol.
 - Titre en `--t-lead` 600 (italique annulé), année, ★, liens d'écoute ; sur la fiche artiste, badges de classement
   sur une deuxième ligne `.al-c` (flex, écart `--s-1`), masquée au départ : l'étoile est un bouton `button.star`
