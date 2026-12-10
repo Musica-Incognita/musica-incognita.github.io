@@ -238,13 +238,34 @@ Wikipédia limite les requêtes rapprochées (réponse 429 après une dizaine d'
 - Comme toutes seraient des listes de genre ou nationales (poids 0,5), elles ne changeraient presque pas le
   classement agrégé, sauf décision sur le seuil (voir « Point à trancher »).
 
-### Décisions à prendre par l'utilisateur
+### Décisions de l'utilisateur (2026-12-10)
 
-1. Les listes nationales comptent-elles comme listes de genre (poids 0,5) ou comme listes généralistes (poids 1) ?
-   Une liste nationale couvre tous les genres d'un pays.
-2. Accepter Wikipédia comme accès à une liste dont le site d'origine refuse les robots (Jazzwise) ?
-3. Accepter une liste d'enseigne (Fnac) ou de lecteurs (OkayAfrica) ?
-4. Règle d'entrée au classement agrégé pour les albums cités seulement par des listes de genre ou nationales.
+1. **Listes nationales : poids 0,5**, comme les listes de genre (`CHART_WEIGHT`).
+2. **Wikipédia accepté** comme accès à une liste dont le site d'origine refuse les robots (Jazzwise, via Wikipédia
+   en allemand). La source citée reste le média d'origine.
+3. **Ni enseignes ni votes de lecteurs** : la liste Fnac (rap français) et celle d'OkayAfrica sont écartées.
+4. Règle d'entrée au classement agrégé : non tranchée ; la règle actuelle (poids total d'au moins 2) reste en place.
+
+### Listes retenues
+
+Après ces décisions, dans l'ordre d'intégration proposé (familles sans badge d'abord) :
+
+1. Rolling Stone Italia, 100 albums italiens (Wikipédia it) : Musiques d'Europe.
+2. Kyunghyang Shinmun & Gaseum Network, 100 albums coréens ; 200 albums taïwanais ; Rolling Stone Indonesia, 150 ;
+   Hürriyet, 100 albums turcs (Wikipédia ko, zh, id, tr) : Moyen-Orient & Asie.
+3. Rolling Stone Brasil, 100 albums brésiliens (Wikipédia pt) ; Rolling Stone Argentina, 100 (Wikipédia en) ;
+   Rolling Stone, 50 meilleurs albums de rock latino-américain (rollingstone.com) : Amérique latine.
+4. Jazzwise, 100 albums de jazz (Wikipédia de) : Jazz.
+5. MOJO, 50 meilleurs albums reggae (mojo4music.com) : Reggae & Caraïbes.
+6. Pitchfork, 50 albums d'IDM et 50 albums d'ambient ; Thump, 99 albums dance ; The Wire, 100 disques oubliés
+   (Wikipédia de) : Électronique, Bass music, Classique moderne & expérimental.
+7. Rolling Stone, 100 albums country (rollingstone.com) : scènes de niche de Country & folk.
+
+Reportées : BBC Music Magazine (rapprochement des enregistrements classiques à étudier), listes de moins de 50
+albums (Rolling Stone EDM, Rolling Stone en Español metal et punk).
+
+Rappel : chaque liste ajoutée doit laisser `data/reports/charts-artistes-absents.tsv` vide (hors compilations). Les
+artistes qu'elle cite et qui manquent à la base sont à ajouter aux seeds, comme pour les listes précédentes.
 
 ## Suite
 
