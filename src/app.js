@@ -678,8 +678,8 @@ function results() {
   const rest = subs.slice(k).reduce((m, s) => m + bySub[s.id].size, 0);
   return `<h2>${T('common.filtered_search')}</h2><div class="sub-t">${esc(parts.join(' · '))}${st.canon ? ` <span class="star">${ICO_STAR}</span>` : ''} - ${nArt(list.length)}</div>
    ${list.length ? '' : `<p class="empty">${T('results.none')}</p>`}
-   ${subs.slice(0, k).map(s => `<h3>${sLink(s.id)} <small>· ${esc(F[s.family].name)}</small></h3>
-     ${artistTable(s.artists.filter(id => bySub[s.id].has(id)).map(id => A[id]), s.id)}`).join('')}
+   ${subs.slice(0, k).map(s => `<div class="fres" data-fam="${s.family}"><h3>${sLink(s.id)} <small>· ${esc(F[s.family].name)}</small></h3>
+     ${artistTable(s.artists.filter(id => bySub[s.id].has(id)).map(id => A[id]), s.id)}</div>`).join('')}
    ${rest ? `<div class="more"><button class="btn" id="resMore">${T('results.show_more', { n: subs.length - k })}</button></div>` : ''}`;
 }
 function famPage(id) {

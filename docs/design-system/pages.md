@@ -18,7 +18,8 @@ Capture : [web-accueil.png](captures/web-accueil.png), [web-accueil-sombre.png](
 
 ## Recherche filtrée (accueil avec filtres)
 1. Titre « Recherche filtrée » et résumé des filtres avec le nombre d'artistes.
-2. Pour chaque sous-genre concerné : `h3` (sous-genre · famille) puis tableau d'artistes.
+2. Pour chaque sous-genre concerné, un bloc `.fres[data-fam]` (liens dans la couleur de sa famille) : `h3`
+   (sous-genre · famille) puis tableau d'artistes.
 
 Capture : [web-filtres.png](captures/web-filtres.png).
 
