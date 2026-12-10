@@ -727,7 +727,7 @@ function subPage(id) {
    <tr><th>${T('common.composition')}</th><td>${['f', 'x', 'm', 'n', 'u'].filter(k => ns[k]).map(k => `${ns[k]} <span class="sx s-${k}">${ICO[k]}</span>`).join(' · ')}</td></tr>
    ${related.length ? `<tr><td colspan="2" class="hd">${T('subgenre.neighbouring_subgenres')}</td></tr><tr><td colspan="2">${related.map(sLink).join(' · ')}</td></tr>` : ''}
   </table>
-  <p class="lead"><b>${esc(s.name)}</b> (${esc(s.era)}) - ${esc(s.desc)}</p>
+  <p class="lead wide"><b>${esc(s.name)}</b> (${esc(s.era)}) - ${esc(s.desc)}</p>
   <h3>${T('subgenre.core_discography')}</h3>
   <p class="hat">${T('subgenre.core_discography_note')}</p>
   <ol class="al">${shown.slice(0, 8).filter(a => a.albums[0]).map(a => `<li><span class="al-t">${albumTxt(pickOf(a, id))} - ${aLink(a)}</span>${listen(a, pickOf(a, id))}</li>`).join('')}</ol>
