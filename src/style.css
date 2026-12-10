@@ -411,8 +411,11 @@ ol.al li:has(>.al-c:not([hidden]),>.al-s)::before{top:0;bottom:0;display:flex;al
 .al-c{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:var(--s-1);margin-top:var(--s-1)}
 .al-c .tag{margin:0}
 .al-c[hidden]{display:none}
-/* deuxième ligne : artiste (icône de composition) et pays (discographie de base d'un sous-genre) */
-.al-s{grid-column:1/-1;margin-top:var(--s-1);font-size:var(--t-ui);color:var(--mut)}
+/* sous l'album : artiste (icône de composition), puis pays (discographie de base d'un sous-genre) */
+.al-s{grid-column:1/-1;display:grid;gap:var(--s-0);margin-top:var(--s-1);font-size:var(--t-ui);color:var(--mut)}
+/* liste sans numéros */
+ol.al.plain li{padding-left:var(--s-2)}
+ol.al.plain li::before{content:none}
 /* ---------- carte du monde (#/map) : recherche, carte zoomable (src/app.js, buildMap), boutons de zoom, info au survol ---------- */
 .mapw{margin-top:var(--s-5)}
 /* au-dessus de la carte : pays au hasard à gauche, zoom à droite (hors de la carte, qui n'a pas de cadre) */

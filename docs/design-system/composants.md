@@ -271,7 +271,8 @@ Variantes :
 - Titre en `--t-lead` 600 (italique annulé), année, ★, liens d'écoute ; sur la fiche artiste, badges de classement
   sur une deuxième ligne `.al-c` (flex, écart `--s-1`), masquée au départ : l'étoile est un bouton `button.star`
   (`aria-expanded`, `aria-controls`) qui l'affiche ou la masque ; étoile pleine au survol et quand la ligne est visible.
-- Discographie de base d'un sous-genre : deuxième ligne `.al-s` (artiste et pays, `--t-ui` `--mut`), visible.
+- Variante `.plain` (discographie de base d'un sous-genre) : sans numéros (retrait `--s-2`) ;
+  sous l'album, `.al-s` (`--t-ui` `--mut`) : artiste (icône de composition), puis pays sur la ligne suivante.
 - Album hors filtres de décennie : ligne atténuée `.dim` (opacité `--o-dim`).
 
 ## Petits éléments
