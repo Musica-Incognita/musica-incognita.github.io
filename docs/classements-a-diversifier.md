@@ -1,6 +1,6 @@
 # Diversifier les classements : plan de recherche
 
-Document de travail pour une prochaine session : trouver de nouveaux classements d'albums, pour couvrir les
+Document de travail : trouver de nouveaux classements d'albums, pour couvrir les
 familles et les langues que les 17 listes actuelles laissent de côté. Rien n'est encore décidé : chaque piste
 ci-dessous est **à vérifier** (existence, taille, accès), puis l'utilisateur choisit ce qui entre dans le site.
 
@@ -175,7 +175,83 @@ Rock, hip-hop, punk, country & folk, metal, soul et pop ont déjà des listes g�
 genre de plus (par exemple les meilleurs albums country, punk ou de rock progressif de Rolling Stone) n'est utile que
 si elle fait monter des scènes de niche de ces familles.
 
-## Livrable attendu de la prochaine session
+## Résultats de la recherche (2026-12-10)
+
+Méthode : recherches web par famille et par langue, puis **une seule requête par page** avec l'agent de `canon.py`
+(`MusicaIncognita/0.1`), sans contournement : une page qui refuse l'accès est notée comme telle et exclue. La colonne
+« Artistes cités » compte les artistes de la base dont le nom apparaît dans la page : c'est un **ordre de grandeur**
+(le menu ou les articles liés d'une page peuvent ajouter des noms ; les noms écrits en coréen, chinois ou cyrillique ne
+sont pas reconnus, d'où des chiffres bas pour ces listes). Le rapprochement exact se fera avec `canon.py`.
+
+Wikipédia limite les requêtes rapprochées (réponse 429 après une dizaine d'appels de recherche) : espacer les appels.
+
+### Listes accessibles, par famille
+
+| Famille | Liste | Taille | Accès | Artistes cités (dont la famille) | Remarques |
+|---|---|---|---|---|---|
+| Musiques d'Europe | Rolling Stone Italia, *I 100 dischi italiani più belli di sempre* (2012) | 100 | Wikipédia (it), « I 100 migliori album italiani secondo Rolling Stone » | 101 (80) | Déjà utilisée pour repérer des artistes ; meilleur rendement de la recherche |
+| Amérique latine | Rolling Stone Brasil, *Os 100 maiores discos da música brasileira* (2007) | 100 | Wikipédia (pt) | 55 (49) | Déjà utilisée pour repérer des artistes |
+| Amérique latine | Rolling Stone (US), *The 50 Best Latin-American Rock Albums* (2023) | 50 | rollingstone.com, lisible | 130 (59) | Liste récente, six décennies |
+| Amérique latine | Rolling Stone Argentina, *Los 100 mejores discos del rock nacional* (2013) | 100 | Wikipédia (en) | 20 (13) | Déjà utilisée ; peu de noms reconnus sur la page anglaise, à vérifier avec `canon.py` |
+| Amérique latine | Ara (Catalogne), *Los 600 mejores discos latinoamericanos* (1920-2022) | 600 | es.ara.cat, lisible | 52 (39) | Vérifier qu'il s'agit d'un classement numéroté et non d'une sélection par décennie |
+| Moyen-Orient & Asie | Kyunghyang Shinmun & Gaseum Network, *한국대중음악 100대 명반* (2007) | 100 | Wikipédia (ko) | 14 (noms en coréen non comptés) | Déjà utilisée ; Corée |
+| Moyen-Orient & Asie | *台灣流行音樂200最佳專輯* (1975-1992) | 200 | Wikipédia (zh) | 2 (noms en chinois non comptés) | Déjà utilisée ; Taïwan |
+| Moyen-Orient & Asie | Rolling Stone Indonesia, *150 Album Indonesia Terbaik* (2007) | 150 | Wikipédia (id) | 53 (46, comptés en pop) | Déjà utilisée ; artistes rangés surtout en pop |
+| Moyen-Orient & Asie | Hürriyet Kelebek, *Türkiye'nin En İyi 100 Albümü* | 100 | Wikipédia (tr) | 19 (19) | Déjà utilisée ; vérifier la numérotation |
+| Afrique | OkayAfrica, *The 100 Best African Albums (According To Our Readers)* | 100 | okayafrica.com, lisible (une page par album) | 64 (43) | Vote des lecteurs, comme Metal Hammer 2010s |
+| Reggae & Caraïbes | MOJO, *The 50 Greatest Reggae Albums* | 50 | mojo4music.com, lisible | 44 (26) | Seule liste de magazine trouvée pour le reggae |
+| Jazz | Jazzwise, *The 100 Jazz Albums That Shook the World* (1999, réédité 2021) | 100 | **jazzwise.com refuse l'accès (403)** ; liste complète sur Wikipédia (de) | 77 (60) | Passer par Wikipédia n'est pas un contournement (autre source publique), mais à faire valider par l'utilisateur |
+| Électronique | Pitchfork, *The 50 Best IDM Albums of All Time* (2017) | 50 | pitchfork.com, lisible | 105 (32) | Vérifier que les 50 sont sur une seule page |
+| Électronique, expérimental | Pitchfork, *The 50 Best Ambient Albums of All Time* (2016) | 50 | pitchfork.com, lisible | 127 (24 + 16) | Idem |
+| Électronique | Rolling Stone, *The 30 Greatest EDM Albums of All Time* (2012) | 30 | rollingstone.com, lisible | 106 (27) | Moins de 50 albums |
+| Électronique, drum & bass | Thump (Vice), *The 99 Greatest Dance Albums of All Time* | 99 | vice.com, lisible | 124 (32) | Couvre aussi jungle et drum & bass |
+| Classique moderne, expérimental | The Wire, *100 Records That Set the World on Fire (While No One Was Listening)* (1998) | 100 (102) | Wikipédia (de) | 76 (jazz 14, expérimental 6) | Liste d'albums oubliés, mélange de genres |
+| Musique classique | BBC Music Magazine, *The 50 greatest recordings of all time* | 50 | classical-music.com, lisible | 32 (8) | Enregistrements (œuvre + interprète) : rapprochement difficile |
+| Rap francophone | Fnac L'Éclaireur, *Les 100 meilleurs albums du rap français* | 100 | leclaireur.fnac.com, lisible | 42 (26) | Enseigne, pas un média : mêle notes d'utilisateurs (SensCritique…) et sélections de médias. Critère « média reconnu » à trancher |
+| Country & folk | Rolling Stone, *The 100 Greatest Country Albums of All Time* (2022) | 100 | rollingstone.com, lisible | 113 (55) | Famille déjà couverte ; utile pour ses scènes de niche |
+| Metal (ibéro-américain) | Rolling Stone en Español, *25 grandes discos del metal iberoamericano* (2024) | 25 | es.rollingstone.com, lisible | 62 (metal 34, Amérique latine 11) | Moins de 50 albums |
+
+### Pistes écartées ou à reprendre
+
+- **Mixmag**, *The 50 most influential dance music albums of all time* (2018) : refuse l'accès (403). Exclue.
+- **Gramophone**, *250 greatest recordings* (2021) : délai dépassé à la première requête ; à retenter une fois, sans
+  insister.
+- **Chanson & pop francophone** : rien de vérifié. La liste « Les Inrocks 100 Greatest French Albums (2017) » n'existe
+  que sur BestEverAlbums, créée par un utilisateur ; aucune publication des Inrocks retrouvée. Pistes restantes :
+  archives de Télérama, Rolling Stone France (hors-séries), Le Devoir et La Presse pour le Québec.
+- **Rap francophone** : les « 100 classiques du rap français » de l'Abcdr du Son ne sont présentés que par un article
+  de Slate ; la liste elle-même reste à trouver.
+- **Drum & bass** : aucune liste d'albums de média reconnu (seulement des listes de morceaux ou d'utilisateurs) ; le
+  genre serait couvert en partie par la liste de Thump.
+- **Blues** : les listes de référence (Q et MOJO 2005, DownBeat 2003) ne sont pas en ligne ; uDiscover n'est pas
+  numérotée.
+- **Monde arabe** : pas de classement d'albums de tous les temps trouvé (seulement des listes annuelles ou de morceaux).
+- **Rolling Stone Japan** (100 Greatest Japanese Rock Albums), **Rolling Stone Deutschland** (50 besten deutschen
+  Alben) et **Afisha** (100 albums post-soviétiques) : déjà utilisées pour les seeds, mais leur page n'a pas été
+  retrouvée cette fois (recherche Wikipédia interrompue par la limite de requêtes). À retrouver.
+
+### Ce que ces listes apporteraient
+
+- Elles donneraient enfin des badges aux familles qui n'en ont aucun : Musiques d'Europe (Rolling Stone Italia),
+  Moyen-Orient & Asie (Corée, Taïwan, Indonésie, Turquie), rap francophone (si la liste Fnac est acceptée),
+  musique classique (BBC, avec un rapprochement délicat).
+- Comme toutes seraient des listes de genre ou nationales (poids 0,5), elles ne changeraient presque pas le
+  classement agrégé, sauf décision sur le seuil (voir « Point à trancher »).
+
+### Décisions à prendre par l'utilisateur
+
+1. Les listes nationales comptent-elles comme listes de genre (poids 0,5) ou comme listes généralistes (poids 1) ?
+   Une liste nationale couvre tous les genres d'un pays.
+2. Accepter Wikipédia comme accès à une liste dont le site d'origine refuse les robots (Jazzwise) ?
+3. Accepter une liste d'enseigne (Fnac) ou de lecteurs (OkayAfrica) ?
+4. Règle d'entrée au classement agrégé pour les albums cités seulement par des listes de genre ou nationales.
+
+## Suite
+
+Une fois ces décisions prises, intégrer les listes retenues une par une (voir « Comment une liste entre dans
+le site »), en commençant par celles qui couvrent les familles sans aucun badge.
+
+## Livrable attendu (rempli par la section « Résultats »)
 
 Un tableau de propositions, sans rien ajouter au site, avec pour chaque liste trouvée :
 
