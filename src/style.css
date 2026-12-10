@@ -206,6 +206,10 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 .all{margin:var(--s-2) 0 0;padding:0;border:0;background:none;font:var(--fw-semibold) var(--t-sm) var(--txt);color:var(--link);cursor:pointer}
 .all:hover{text-decoration:underline;text-underline-offset:var(--underline-offset)}
 .more{display:flex;gap:var(--s-3);align-items:center;margin:var(--s-3) 0 var(--s-5)}
+/* classement agrégé : « Remonter en haut », en bas à droite de la page (collé au bas de l'écran tant que la page
+   continue, posé sous le tableau à la fin), visible une fois descendu d'un écran (classe .show, src/app.js) */
+.btn.totop{position:sticky;bottom:var(--s-5);display:flex;margin:var(--s-3) 0 0 auto;box-shadow:var(--shadow-pop);opacity:0;visibility:hidden;transition:opacity var(--dur),visibility var(--dur)}
+.btn.totop.show{opacity:1;visibility:visible}
 /* pagination du classement agrégé : une page par centaine, centrée au-dessus et au-dessous du tableau */
 .pager{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--s-2);margin:var(--s-3) 0 var(--s-4)}
 /* ---------- menus flottants : suggestions de recherche et listes déroulantes ---------- */
@@ -547,4 +551,4 @@ ol.al.plain li::before{content:none}
 @media (min-width:801px) and (max-width:1000px){#rank span:not(.star){display:none}#rank{padding:0 var(--s-3)}}
 /* très petits écrans : le nom ne tient plus à côté des boutons, seul le logo reste (nom gardé pour les lecteurs d'écran) */
 @media (max-width:360px){header .brand-t{position:absolute;width:var(--bw);height:var(--bw);overflow:hidden;clip-path:inset(50%);white-space:nowrap}}
-@media (prefers-reduced-motion:reduce){aside,.tree summary::before,.fold>summary::after{transition:none}}
+@media (prefers-reduced-motion:reduce){aside,.tree summary::before,.fold>summary::after,.btn.totop{transition:none}}

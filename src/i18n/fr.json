@@ -83,6 +83,7 @@
   "one": "{n} correspond aux filtres",
   "other": "{n} correspondent aux filtres"
  },
+ "charts.back_to_top": "Remonter en haut de la page",
  "charts.none": "Aucun album ne correspond aux filtres.",
  "charts.pages": "Pages du classement",
  "charts.positions": "Positions dans les classements",

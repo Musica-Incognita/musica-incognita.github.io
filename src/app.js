@@ -307,6 +307,7 @@ const ICO_COPY = ICO_SVG('<rect x="9" y="9" width="11" height="11" rx="2"/><path
 const ICO_STAR = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2l2.7 5.5 6.1.9-4.4 4.3 1 6.1L12 17.1 6.6 20l1-6.1-4.4-4.3 6.1-.9z"/></svg>';
 const ICO_OK = ICO_SVG('<path d="M5 12.5 10 17.5 19 7"/>'), ICO_FAIL = ICO_SVG('<path d="M6 6l12 12M18 6 6 18"/>');
 const ICO_PLAY = ICO_SVG('<path d="M7 4.5v15l12-7.5z"/>');
+const ICO_UP = ICO_SVG('<path d="M12 19V5M5.5 11.5 12 5l6.5 6.5"/>');
 // service choisi : lien « ▶ Tidal » (pour en changer : menu « Paramètres ») ; sinon bouton « ▶ Écouter » qui ouvre le menu
 const lsInner = q => { const s = service();
   return (s ? `<a class="lsgo" data-s="${s[0]}" href="${s[2]}${q}" target="_blank" rel="noopener" title="${T('listen.search_on')} ${s[1]}">${ICO_PLAY}${s[1]}</a>`
@@ -405,7 +406,8 @@ function chartsPage() {
   <h2>${T('charts.title')}</h2><div class="sub-t">${T('charts.subtitle', { n: C.albums.length, k: C.lists.length, lists: C.lists.map(l => `<span title="${esc(l.name)}">${esc(l.short)}</span>`).join(', ') })}${anyFilter() ? ` · ${T('charts.matching', { n: list.length })}` : ''}</div>
   ${pager}
   ${list.length ? `<table class="wt rk"><tr><th class="r">${T('charts.rank')}</th><th>${T('common.album')}</th><th>${T('common.artist')}</th><th>${T('charts.positions')}</th><th class="lk"></th></tr>${rows}</table>` : `<p class="empty">${T('charts.none')}</p>`}
-  ${pager}`;
+  ${pager}
+  <button class="btn ic totop" id="toTop" type="button" title="${T('charts.back_to_top')}" aria-label="${T('charts.back_to_top')}">${ICO_UP}</button>`;
 }
 // ---------- à propos : sources, licences ----------
 const REPO = 'https://github.com/Musica-Incognita/musica-incognita.github.io';
@@ -858,6 +860,8 @@ function render() {
   const rm = $('#resMore'); if (rm) rm.onclick = () => { const y = window.scrollY; resultLimit += 300; render(); window.scrollTo(0, y); };
   // changement de page du classement : la page reste en place depuis la barre du haut ; depuis celle du bas, retour
   // à la barre du haut (sous l'en-tête fixe), pour lire la nouvelle page depuis son début
+  const tt = $('#toTop'); if (tt) { toTopState(); tt.onclick = () => {
+    window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); focusPage(); }; }
   document.querySelectorAll('.pager [data-page]').forEach(b => b.onclick = () => {
     const bottom = b.closest('.pager') !== $('.pager'), y = window.scrollY;
     chartPage = +b.dataset.page; render();
@@ -904,6 +908,9 @@ mobile.addEventListener('change', () => drawer(false));
 $('#menu').onclick = () => drawer(true, true);
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && document.body.classList.contains('nav')) drawer(false, true); });
 // après une navigation : focus sur le titre de la nouvelle page (clavier, lecteur d'écran)
+// classement agrégé : bouton « Remonter en haut » en bas à droite, visible une fois descendu d'un écran
+const toTopState = () => { const b = $('#toTop'); if (b) b.classList.toggle('show', window.scrollY > window.innerHeight); };
+window.addEventListener('scroll', toTopState, { passive: true });
 function focusPage() { const h = $('#main h2'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); } }
 // ordinateur : colonne des filtres repliable (menu burger), état mémorisé
 function sideState(off) { document.body.classList.toggle('side-off', off); const b = $('#burger'); b.setAttribute('aria-expanded', !off);

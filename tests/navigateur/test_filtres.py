@@ -151,5 +151,19 @@ class Filtres(PageTest):
         p.locator("#main table.rk td a").first.click()
         expect(p).to_have_url(re.compile(r"/a/[^?]+/\?lang=fr&sex=m$"))
 
+    def test_remonter_en_haut_du_classement(self):
+        # caché en haut de page, visible une fois descendu d'un écran ; ramène en haut, focus sur le titre
+        p = self.page
+        self.open("/classements/?lang=fr")
+        bouton = p.locator("#toTop")
+        expect(bouton).to_be_hidden()
+        p.mouse.wheel(0, 3000)
+        expect(bouton).to_be_visible()
+        expect(bouton).to_have_attribute("aria-label", "Remonter en haut de la page")
+        bouton.click()
+        p.wait_for_function("scrollY === 0")
+        expect(p.locator("#main h2")).to_be_focused()
+        expect(bouton).to_be_hidden()
+
 if __name__ == "__main__":
     unittest.main()

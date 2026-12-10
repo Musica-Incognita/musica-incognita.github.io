@@ -65,6 +65,9 @@ Capture : [web-artiste.png](captures/web-artiste.png), [web-artiste-sombre.png](
 3. Pagination `nav.pager`, centrée, au-dessus et au-dessous du tableau : un bouton `.btn.sz-sm` par centaine, étiqueté par
    centaine (« 1-100 », « 101-200 »… ; avec des filtres, les rangs globaux couverts, « 3-510 »), page courante en `.solid` avec `aria-current="page"` ; page gardée dans
    l'adresse (`?page=2`), remise à 1 quand les filtres changent. Depuis la barre du bas, retour à celle du haut.
+4. En bas à droite, bouton rond `.btn.ic.totop` « Remonter en haut de la page » (flèche, ombre `--shadow-pop`) : collé au bas
+   de l'écran (`position:sticky`), il apparaît en fondu une fois la page descendue d'un écran ; retour en haut (défilement
+   doux sauf mouvement réduit) et focus sur le titre.
 
 Aucune note ni explication du calcul sur cette page, par choix éditorial.
 

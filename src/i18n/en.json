@@ -83,6 +83,7 @@
   "one": "{n} matches the filters",
   "other": "{n} match the filters"
  },
+ "charts.back_to_top": "Back to top",
  "charts.none": "No album matches the filters.",
  "charts.pages": "Ranking pages",
  "charts.positions": "Positions in the rankings",
