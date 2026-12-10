@@ -75,7 +75,7 @@
   --icon-xs:14px;--icon-sm:16px;--icon-md:20px;--icon-lg:24px;--icon-xl:28px;
   --check-xs:12px;--check-sm:14px;--check-md:16px;--check-lg:20px;--check-xl:24px;
   --control-h:var(--ctl-h-md);--control-h-lg:var(--ctl-h-lg);--icon:var(--icon-md);--logo-size:56px;--t-brand:30px;--check:var(--check-md);
-  --header-h:80px;--side-w:260px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--rk-pos-w:30em;--rk-pos-lines:3;--rk-bleed:calc(var(--gutter) / -2);--gutter:clamp(16px,3vw,40px);
+  --header-h:80px;--side-w:260px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--set-w:288px;--rk-pos-w:30em;--rk-pos-lines:3;--rk-bleed:calc(var(--gutter) / -2);--gutter:clamp(16px,3vw,40px);
   --search-w:720px;--col-min:340px;--text-w:72ch;--label-w:40%;--menu-h:280px;--sugg-h:60vh;--drawer-w:min(330px,86vw);
   --hero-pad:clamp(var(--s-6),3.5vw,var(--s-9));--chev:6px;--chev-gap:5px;--chev-bw:1.6px;--chev-rot:45deg;--clip-lines:2;--sx-shift:-.14em;--star-shift:-.22em;--sx-size:1em;--viewport-h:100vh;
   --dur:.2s;--dur-side:.3s;--ease-side:cubic-bezier(.2,.7,.2,1);
@@ -213,12 +213,13 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 /* menu « Paramètres » : sous la roue dentée, aligné à droite ; une ligne par réglage (libellé, contrôle segmenté) */
 .setw{position:relative;flex:none}
 #settings[aria-expanded=true]{border-color:var(--fg)}
-.setmenu{top:calc(100% + var(--s-2));left:auto;padding:var(--s-3);overflow:visible}
-.setmenu.open{display:grid;grid-template-columns:auto auto;gap:var(--s-3) var(--s-4);align-items:center}
+/* même largeur dans toutes les langues : la plus large (espagnol) tient chaque réglage sur une ligne */
+.setmenu{top:calc(100% + var(--s-2));left:auto;width:var(--set-w);padding:var(--s-3);overflow:visible}
+.setmenu.open{display:grid;grid-template-columns:1fr auto;gap:var(--s-3) var(--s-4);align-items:center}
 /* titre du menu, centré sur toute la largeur, séparé des réglages par un filet (comme le pied du menu) */
 .settitle{grid-column:1/-1;padding-bottom:var(--s-3);border-bottom:var(--bw) solid var(--line);text-align:center;font:var(--fw-bold) var(--t-md)/var(--lh-tight) var(--disp);letter-spacing:var(--tr-title)}
 .setrow{display:contents}
-.setrow>span{color:var(--mut);font:var(--fw-semibold) var(--t-sm)/var(--lh-none) var(--txt)}
+.setrow>span{white-space:nowrap;color:var(--mut);font:var(--fw-semibold) var(--t-sm)/var(--lh-none) var(--txt)}
 .setrow .lsw{justify-self:end}
 /* pied du menu : « À propos » et numéro de version, sous un filet */
 .setfoot{grid-column:1/-1;display:flex;justify-content:space-between;gap:var(--s-4);padding-top:var(--s-3);border-top:var(--bw) solid var(--line);font-size:var(--t-sm)}

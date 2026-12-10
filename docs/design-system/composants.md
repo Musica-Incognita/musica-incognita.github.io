@@ -124,7 +124,8 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
 ### Menu « Paramètres » `.setw`
 - Bouton rond à icône seule `#settings` (roue dentée, `.btn.ic`), dernier de l'en-tête ; bordure `--fg` quand le menu est
   ouvert (`aria-expanded`).
-- Menu flottant `.setmenu` sous le bouton, aligné à droite, marges `--s-3` : titre « Paramètres » `.settitle` (Archivo 700
+- Menu flottant `.setmenu` sous le bouton, aligné à droite, largeur fixe `--set-w` dans toutes les langues (libellés
+  sur une ligne), marges `--s-3` : titre « Paramètres » `.settitle` (Archivo 700
   `--t-md`, centré sur toute la largeur, filet `--line` dessous), puis grille de deux colonnes, une ligne
   `.setrow` par réglage (libellé Inter 600 `--t-sm` en `--mut`, contrôle segmenté `.lsw.sz-sm` aligné à droite).
   Réglages : thème, langue, service d'écoute (liste `select.field.sz-sm` : « Au choix » ou un service). Pied `.setfoot` sous un filet `--line` : lien « À propos » et numéro
