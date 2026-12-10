@@ -166,6 +166,8 @@ if (location.hash.startsWith('#/')) history.replaceState(null, '', toPath(locati
 // ---------- filtres ----------
 // pays et décennies : sélection multiple, combinée en OU à l'intérieur du filtre
 const st = { country: [], sex: [], dec: [], sty: [], canon: '' };
+// page du classement agrégé, par centaines (0 : rangs 1 à 100), gardée dans l'adresse (?page=2 pour la deuxième)
+let chartPage = 0;
 // lus dans l'URL au chargement et à chaque Précédent / Suivant (chaque entrée d'historique garde ses filtres)
 function readFilters() {
   const u = new URLSearchParams(location.search);
@@ -177,12 +179,14 @@ function readFilters() {
   st.dec = st.dec.filter(d => /^(0|1[0-9]{2}0|20[0-9]0)$/.test(d));
   st.sty = st.sty.filter(x => x in S);
   st.canon = st.canon ? '1' : '';
+  chartPage = Math.max(0, (parseInt(u.get('page'), 10) || 1) - 1);
 }
 readFilters();
 // ?lang= reste dans l'adresse s'il y était (lien partagé dans une langue), à jour si l'on change de langue
 function saveUrl() {
   const u = new URLSearchParams(); if (new URLSearchParams(location.search).has('lang')) u.set('lang', LANG);
   for (const k in st) { const v = Array.isArray(st[k]) ? st[k].join(',') : st[k]; if (v) u.set(k, v); }
+  if (chartPage && route().startsWith('#/classements')) u.set('page', chartPage + 1);
   // virgules gardées telles quelles (sex=f,x plutôt que sex=f%2Cx) : liens partagés lisibles
   const q = u.toString().replace(/%2C/g, ','); try { history.replaceState(null, '', location.pathname + (q ? '?' + q : '') + location.hash); } catch (e) { /* cadre isolé : l'URL ne peut pas être modifiée */ }
 }
@@ -374,7 +378,7 @@ function artistTable(list, sub, col, num = true) {
       return `<tr>${num ? `<td class="n"${l(0)}>${i + 1}</td>` : ''}<td class="t"${l(1)}>${aLink(a)}</td><td${l(2)}>${countryF(a.country)}</td><td${l(3)}>${albumTxt(pickOf(a, s))}</td><td${l(4)}>${other}</td><td class="lk">${listen(a, pickOf(a, s))}</td></tr>`; }).join('') + '</table>';
 }
 // ---------- classement agrégé ----------
-let chartLimit = 100;
+const CHART_PAGE = 100;  // albums par page du classement agrégé
 function chartsPage() {
   const C = DB.charts, L = Object.fromEntries(C.lists.map(l => [l.id, l]));
   const short = id => (L[id] && L[id].short) || id;
@@ -383,7 +387,15 @@ function chartsPage() {
     const x = a.albums.find(y => y.t === g.t); return !albumFilter() || (x && albumOk(x)); };
   const list = C.albums.filter(ok);
   const cnt = {}; C.albums.forEach(g => cnt[g.r] = (cnt[g.r] || 0) + 1);
-  const rows = list.slice(0, chartLimit).map(g => { const a = g.a && A[g.a];
+  const pages = Math.ceil(list.length / CHART_PAGE);
+  chartPage = Math.min(chartPage, Math.max(0, pages - 1));
+  const from = chartPage * CHART_PAGE;
+  // une page par centaine : « 101-200 » sans filtre ; avec des filtres, les rangs globaux qu'elle couvre (« 3-510 »)
+  const pager = pages > 1 ? `<nav class="pager" aria-label="${T('charts.pages')}">${Array.from({ length: pages }, (_, i) => {
+    const last = Math.min(list.length, (i + 1) * CHART_PAGE);
+    const r = anyFilter() ? `${list[i * CHART_PAGE].r}-${list[last - 1].r}` : `${i * CHART_PAGE + 1}-${last}`;
+    return `<button class="btn sz-sm${i === chartPage ? ' solid' : ''}" type="button" data-page="${i}"${i === chartPage ? ' aria-current="page"' : ''}>${r}</button>`; }).join('')}</nav>` : '';
+  const rows = list.slice(from, from + CHART_PAGE).map(g => { const a = g.a && A[g.a];
     return `<tr><td class="r">${g.r}${cnt[g.r] > 1 ? ` <span class="eq">${T('charts.tied')}</span>` : ''}</td>
       <td class="t"><i>${esc(g.t)}</i>${g.y ? ` (${g.y})` : ''}</td>
       <td${a ? ` data-fam="${S[a.subs[0]].family}"` : ''}>${a ? aLink(a) : esc(g.ar)}</td>
@@ -391,8 +403,9 @@ function chartsPage() {
       <td class="lk">${listen(a || { name: g.ar }, { t: g.t })}</td></tr>`; }).join('');
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › ${T('charts.aggregate_ranking')}</div>
   <h2>${T('charts.title')}</h2><div class="sub-t">${T('charts.subtitle', { n: C.albums.length, k: C.lists.length, lists: C.lists.map(l => `<span title="${esc(l.name)}">${esc(l.short)}</span>`).join(', ') })}${anyFilter() ? ` · ${T('charts.matching', { n: list.length })}` : ''}</div>
+  ${pager}
   ${list.length ? `<table class="wt rk"><tr><th class="r">${T('charts.rank')}</th><th>${T('common.album')}</th><th>${T('common.artist')}</th><th>${T('charts.positions')}</th><th class="lk"></th></tr>${rows}</table>` : `<p class="empty">${T('charts.none')}</p>`}
-  ${list.length > chartLimit ? `<div class="more end"><button class="btn" id="chartMore">${T('charts.show_next', { n: Math.min(100, list.length - chartLimit) })}</button></div>` : ''}`;
+  ${pager}`;
 }
 // ---------- à propos : sources, licences ----------
 const REPO = 'https://github.com/Musica-Incognita/musica-incognita.github.io';
@@ -661,7 +674,7 @@ function home() {
 }
 let resultLimit = 300;  // artistes affichés par la recherche filtrée avant « Afficher la suite »
 // un filtre change la liste : « Afficher la suite » repart du début (recherche filtrée et classement agrégé)
-const resetLimits = () => { resultLimit = 300; chartLimit = 100; };
+const resetLimits = () => { resultLimit = 300; chartPage = 0; };
 function results() {
   const list = DB.artists.filter(a => pass(a));
   const parts = [];
@@ -843,7 +856,14 @@ function render() {
   $('#menu .badge').textContent = nf || '';
   $('#menu').setAttribute('aria-label', T('common.filters') + (nf ? ` (${nf})` : ''));
   const rm = $('#resMore'); if (rm) rm.onclick = () => { const y = window.scrollY; resultLimit += 300; render(); window.scrollTo(0, y); };
-  const cm = $('#chartMore'); if (cm) cm.onclick = () => { const y = window.scrollY; chartLimit += 100; render(); window.scrollTo(0, y); };
+  // changement de page du classement : la page reste en place depuis la barre du haut ; depuis celle du bas, retour
+  // à la barre du haut (sous l'en-tête fixe), pour lire la nouvelle page depuis son début
+  document.querySelectorAll('.pager [data-page]').forEach(b => b.onclick = () => {
+    const bottom = b.closest('.pager') !== $('.pager'), y = window.scrollY;
+    chartPage = +b.dataset.page; render();
+    if (!bottom) { window.scrollTo(0, y); return; }
+    const top = $('.pager'); window.scrollTo(0, top.getBoundingClientRect().top + window.scrollY - $('header').offsetHeight - top.offsetHeight);
+  });
   const c = $('#clearf'); if (c) c.onclick = e => { e.preventDefault(); $('#reset').click(); };
 }
 function onFilter() {

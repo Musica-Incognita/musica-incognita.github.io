@@ -69,16 +69,12 @@ Mécanisme existant (détail : `docs/donnees.md`, sections « Sources » et « C
 4. Relancer `canon.py`, `build.py`, relire `data/reports/charts-artistes-absents.tsv` (artistes de la liste absents
    des seeds) et `data/reports/canon-unmatched.tsv` (albums non rapprochés), puis `check.py`.
 
-### Point à trancher avant d'ajouter des listes de genre
+### Place des listes de genre dans le classement agrégé (tranché le 2026-12-10)
 
-Un album n'entre au classement agrégé qu'avec un **poids total d'au moins 2** (`build.py`, `g["_w"] >= 2`). Une liste
-de genre pèse 0,5 : un album de jazz cité seulement par des listes de jazz devrait figurer dans **quatre** d'entre
-elles pour y entrer. En pratique, les nouvelles listes de genre donneront surtout des étoiles et des badges sur les
-fiches et les pages de famille, pas des entrées au classement agrégé.
-
-Options à présenter à l'utilisateur : garder la règle (le classement agrégé reste généraliste), donner un poids plus
-fort aux listes de genre des familles peu couvertes, ou abaisser le seuil pour les albums cités par plusieurs
-listes de genre. Ne rien changer sans son accord.
+Le classement agrégé compte désormais 1 000 albums (ou la dernière centaine complète) : les albums d'un poids total
+d'au moins 2 en forment la tête (598 au 2026-12-10), les autres suivent par poids décroissant puis par moyenne. Une
+liste de genre ou nationale (poids 0,5) fait donc entrer ses albums dans la suite du classement, derrière ceux des
+listes généralistes ; elle donne aussi des étoiles et des badges sur les fiches et les pages de famille.
 
 ## Où chercher, par famille
 
@@ -244,7 +240,7 @@ Wikipédia limite les requêtes rapprochées (réponse 429 après une dizaine d'
 2. **Wikipédia accepté** comme accès à une liste dont le site d'origine refuse les robots (Jazzwise, via Wikipédia
    en allemand). La source citée reste le média d'origine.
 3. **Ni enseignes ni votes de lecteurs** : la liste Fnac (rap français) et celle d'OkayAfrica sont écartées.
-4. Règle d'entrée au classement agrégé : non tranchée ; la règle actuelle (poids total d'au moins 2) reste en place.
+4. Classement agrégé : 1 000 albums par centaines complètes, poids d'au moins 2 en tête (voir plus haut).
 
 ### Listes retenues
 

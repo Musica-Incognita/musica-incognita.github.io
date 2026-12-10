@@ -483,6 +483,7 @@ def chart_artist_resolver(artists):
 
 
 MAX_ALBUMS = 5  # albums affichés par artiste au plus (cas des artistes à plusieurs albums classés)
+AGG_MAX = 1000  # taille du classement agrégé : 1 000 albums au plus, coupé à la dernière centaine complète
 
 
 def albums_for(disc):
@@ -497,7 +498,7 @@ def trim_albums(artists, subgenres, charts, limit):
     """Garde au plus `limit` albums par artiste : les mieux classés d'abord (rang du classement agrégé, puis meilleure
     position pondérée dans un classement critique, puis classement des ventes), les albums non classés ensuite.
     L'ordre d'affichage d'origine est conservé ; les albums « porte d'entrée » des sous-genres sont réindexés.
-    Les albums du classement agrégé sont toujours gardés, même au-delà de `limit` (8 au plus, David Bowie) : la page du
+    Les albums du classement agrégé sont toujours gardés, même au-delà de `limit` (9 au plus, Bob Dylan) : la page du
     classement filtre ses albums d'après la fiche, et chaque ligne du classement mène à une fiche qui le cite."""
     agg = {(g.get("a"), g["t"]): g["r"] for g in charts["albums"]}
     for a in artists.values():
@@ -536,7 +537,9 @@ def trim_albums(artists, subgenres, charts, limit):
 def aggregate_charts(artists):
     """Classement agrégé : chaque position vaut autant de points que son rang (1er = 1 point) ; une place dans le
     top 3 d'un classement compte trois fois dans la moyenne, dans le top 10 deux fois ; on classe par moyenne croissante, puis par nombre de classements décroissant, puis en comparant les positions triées
-    (la meilleure d'abord) ; à égalité parfaite, ex aequo (rang partagé, le suivant saute : 1, 2, 2, 4)."""
+    (la meilleure d'abord) ; à égalité parfaite, ex aequo (rang partagé, le suivant saute : 1, 2, 2, 4).
+    Les albums d'un poids total d'au moins 2 passent d'abord ; les autres suivent, par poids décroissant puis par
+    moyenne. Le classement compte AGG_MAX albums au plus, coupé à la dernière centaine complète (moins de 100 : tous)."""
     entries = load_json(CACHE / "charts.json", [])
     bykey = defaultdict(list)
     for a in artists.values():
@@ -673,7 +676,8 @@ def aggregate_charts(artists):
 
     # pondération : un classement tous genres confondus vaut 1, un classement consacré à un genre vaut 0,5.
     # Une position y compte double (10e du classement metal = 20 points) et la présence ne compte que pour moitié :
-    # il faut un poids total d'au moins 2 (deux classements généralistes, ou un généraliste et deux de genre…).
+    # un poids total d'au moins 2 (deux classements généralistes, ou un généraliste et deux de genre…) place l'album
+    # dans la tête du classement ; les albums de poids moindre suivent (poids décroissant, puis moyenne).
     out = []
     for g in groups.values():
         crit = [(l, p) for l, p in g["ranks"] if CHART_WEIGHT.get(l, 1)]  # poids 0 : liste exclue du calcul (la liste des ventes compte comme un classement normal)
@@ -690,8 +694,11 @@ def aggregate_charts(artists):
         g["_k"] = (mean, -w, pts)
         g["_w"] = w
         out.append(g)
-    out = [g for g in out if g["_w"] >= 2]
+    for g in out:
+        mean, w, pts = g["_k"][0], -g["_k"][1], g["_k"][2]
+        g["_k"] = (0, mean, -w, pts) if w >= 2 else (1, -w, mean, pts)
     out.sort(key=lambda g: g["_k"])
+    out = out[:len(out) if len(out) < 100 else min(AGG_MAX, len(out) - len(out) % 100)]
     for i, g in enumerate(out):
         g["r"] = out[i - 1]["r"] if i and out[i - 1]["_k"] == g["_k"] else i + 1
     for g in out:

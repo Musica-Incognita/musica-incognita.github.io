@@ -84,13 +84,10 @@
   "other": "{n} coinciden con los filtros"
  },
  "charts.none": "Ningún álbum coincide con los filtros.",
+ "charts.pages": "Páginas de la clasificación",
  "charts.positions": "Posiciones en las clasificaciones",
  "charts.rank": "Puesto",
- "charts.show_next": {
-  "one": "Mostrar el siguiente",
-  "other": "Mostrar los {n} siguientes"
- },
- "charts.subtitle": "{n} álbumes citados en al menos dos de las {k} clasificaciones: {lists}",
+ "charts.subtitle": "Los {n} álbumes más citados por {k} clasificaciones: {lists}",
  "charts.tied": "empate",
  "charts.title": "Clasificación agregada de álbumes",
  "common.about": "Acerca de",

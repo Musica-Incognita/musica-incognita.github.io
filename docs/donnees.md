@@ -172,7 +172,7 @@ l'adresse de la fiche disparue à `ROUTE_ALIASES` (`build.py`).
   `mbdisc`) : 1 album pour 3 albums studio ou moins, 2 de 4 à 6, 3 au-delà ou si la discographie est inconnue.
   Un artiste qui a au moins 2 albums classés les affiche (jusqu'à 5, `MAX_ALBUMS`) ; avec 3 albums classés ou plus, il
   ne garde que ceux-là. Les albums classés passent en premier.
-  Les albums du classement agrégé sont toujours affichés, même au-delà de 5 (jusqu'à 8 pour David Bowie) : chaque
+  Les albums du classement agrégé sont toujours affichés, même au-delà de 5 (jusqu'à 9 pour Bob Dylan depuis le classement à 1 000 albums) : chaque
   ligne du classement mène à une fiche qui cite l'album, et les filtres d'album du classement s'appuient sur la fiche.
 - **Artistes proches** : liens éditoriaux (`> proches`), puis même scène.
 - **Ordre des artistes** d'un sous-genre ou d'une famille : ordre éditorial (ordre de définition dans les seeds).
@@ -182,9 +182,11 @@ l'adresse de la fiche disparue à `ROUTE_ALIASES` (`build.py`).
 Chaque position vaut des points (1er = 1 point) ; l'album le mieux placé a la moyenne la plus basse. Une place dans
 le top 3 d'un classement compte trois fois dans la moyenne, une place de 4e à 10e deux fois. Les classements
 consacrés à un genre (Rolling Stone Metal et Hip-hop, Metal Hammer) pèsent moitié moins (`CHART_WEIGHT`) : une
-position y vaut le double de points, et la présence n'y compte que pour 0,5. Il faut un poids total d'au moins 2 pour
-figurer au classement (par exemple deux classements généralistes). À moyenne égale, le plus grand poids passe devant,
-puis les meilleures positions ; égalité parfaite = ex æquo. La liste des meilleures ventes compte comme un classement
+position y vaut le double de points, et la présence n'y compte que pour 0,5. Les albums d'un poids total d'au moins 2
+(par exemple deux classements généralistes) forment la tête du classement : à moyenne égale, le plus grand poids passe
+devant, puis les meilleures positions ; égalité parfaite = ex æquo. Les albums de poids moindre suivent, par poids
+décroissant puis par moyenne. Le classement s'arrête à 1 000 albums (`AGG_MAX`), ou à la dernière centaine complète
+s'il y en a moins ; la page le présente par centaines. La liste des meilleures ventes compte comme un classement
 généraliste. Les filtres s'appliquent au classement.
 
 Ce calcul est documenté ici seulement : la page du classement n'affiche ni note ni explication, par choix éditorial.

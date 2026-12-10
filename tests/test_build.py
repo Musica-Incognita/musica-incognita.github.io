@@ -163,17 +163,28 @@ class TestCharts(unittest.TestCase):
         e = self.e
         entries = [e("RS500", 5, "Led Zeppelin", "Led Zeppelin IV"), e("NME 500", 9, "Led Zeppelin", "Led Zeppelin IV"),
                    e("RS500", 40, "Deep Purple", "Machine Head"), e("Paste 300", 60, "Deep Purple", "Machine Head"),
-                   e("RS500", 50, "Queen", "A Night at the Opera"),                      # un seul classement : absent
+                   e("RS500", 50, "Queen", "A Night at the Opera"),                      # un généraliste
                    e("RS Metal", 2, "Queen", "A Night at the Opera"),                    # + un de genre : poids 1,5
                    e("NME 500", 100, "Inconnu", "Album absent"), e("Paste 300", 100, "Inconnu", "Album absent")]
         charts, artists, _ = self.run_charts(seeds, entries)
         ranked = [(g["t"], g["r"]) for g in charts["albums"]]
         self.assertEqual(ranked[0], ("Led Zeppelin IV", 1))
         self.assertIn(("Machine Head", 2), ranked)
-        self.assertNotIn("A Night at the Opera", [t for t, _ in ranked])  # poids total < 2
+        self.assertEqual(ranked[-1], ("A Night at the Opera", 4))  # poids total < 2 : après les albums de poids 2
         self.assertIn("Album absent", [t for t, _ in ranked])  # album hors base : gardé, sans fiche
         lz = artists["led-zeppelin"]["albums"][0]
         self.assertEqual(sorted(lz["c"]), ["NME 500 #9", "RS500 #5"])  # badges posés sur la fiche
+
+    def test_light_albums_follow_and_cut_to_hundreds(self):
+        e = self.e
+        # 249 albums cités une fois (positions 1 à 249) et un album cité deux fois, loin : 250 albums, 200 gardés
+        entries = [e("RS500", p, f"Artiste {p}", f"Album {p}") for p in range(1, 250)]
+        entries += [e("RS500", 400, "Double", "Deux fois"), e("NME 500", 400, "Double", "Deux fois")]
+        charts, _, _ = self.run_charts("# FAMILY Rock\n## Hard rock\nX | GB | | Y (1970)\n", entries)
+        albums = charts["albums"]
+        self.assertEqual(len(albums), 200)  # dernière centaine complète
+        self.assertEqual((albums[0]["t"], albums[0]["r"]), ("Deux fois", 1))  # poids 2 d'abord, malgré sa moyenne
+        self.assertEqual([g["t"] for g in albums[1:3]], ["Album 1", "Album 2"])  # puis par position
 
     def test_tie(self):
         seeds = "# FAMILY Rock\n## Hard rock\nA | GB | | X (1970)\nB | GB | | Y (1971)\n"

@@ -128,19 +128,28 @@ class Filtres(PageTest):
         # la liste reste ouverte pour en cocher d'autres
         expect(p.locator("#msDec")).to_have_class(re.compile(r"\bopen\b"))
 
-    def test_limite_d_affichage_repart_du_debut(self):
-        # régression : « Afficher les suivants » gardait sa limite après un changement de filtre
+    def test_pagination_du_classement(self):
+        # une page par centaine, gardée dans l'adresse ; un changement de filtre ramène à la première ;
+        # la page n'est pas reportée sur les autres pages du site
         p = self.page
-        rows = p.locator("#main table.rk tr")
+        rows, first = p.locator("#main table.rk tr"), p.locator("#main table.rk tr:nth-child(2) td.r")
         self.open("/classements/?lang=fr")
         expect(rows).to_have_count(101)
-        p.click("#chartMore")
-        expect(rows).to_have_count(201)
+        expect(p.locator(".pager").first.locator("button")).to_have_count(10)
+        p.locator(".pager").last.get_by_role("button", name="601-700").click()
+        expect(p).to_have_url(re.compile(r"/classements/\?lang=fr&page=7$"))
+        expect(p.locator(".pager").first.locator('[aria-current="page"]')).to_have_text("601-700")
+        expect(first).to_contain_text("60")
+        p.reload()
+        expect(p.locator(".pager").first.locator('[aria-current="page"]')).to_have_text("601-700")
         p.click("#foldSex summary")
         p.check('#fSex input[value="m"]')
-        expect(rows).to_have_count(101)
-        expect(p.locator("#chartMore")).to_be_visible()
-
+        expect(p).to_have_url(re.compile(r"/classements/\?lang=fr&sex=m$"))
+        expect(first).to_contain_text("1")
+        p.locator(".pager").first.locator("button").nth(1).click()
+        expect(p).to_have_url(re.compile(r"&page=2$"))
+        p.locator("#main table.rk td a").first.click()
+        expect(p).to_have_url(re.compile(r"/a/[^?]+/\?lang=fr&sex=m$"))
 
 if __name__ == "__main__":
     unittest.main()

@@ -49,19 +49,22 @@ Capture : [web-sous-genre.png](captures/web-sous-genre.png), [mobile-sous-genre.
 1. Bandeau `.ph` : fil d'Ariane (accueil › famille › sous-genre › artiste), nom (sans sous-titre).
 2. Infobox : informations générales (origine, type, composition, actif depuis / naissance, genres, famille).
 3. Chapeau : « X est un groupe (pays), figure de la scène … ».
-4. « Par où commencer » : liste numérotée des albums (1 à 5 selon la discographie et les classements ; tous ceux du classement agrégé, jusqu'à 8).
+4. « Par où commencer » : liste numérotée des albums (1 à 5 selon la discographie et les classements ; tous ceux du classement agrégé, jusqu'à 9).
 5. « Artistes proches » puis « Même scène » : listes en ligne de pastilles.
 
 Capture : [web-artiste.png](captures/web-artiste.png), [web-artiste-sombre.png](captures/web-artiste-sombre.png),
 [mobile-artiste.png](captures/mobile-artiste.png).
 
 ## Classement agrégé `#/classements`
-1. Bandeau `.ph` : fil d'Ariane, « Classement agrégé des albums », phrase listant les classements utilisés.
+1. Bandeau `.ph` : fil d'Ariane, « Classement agrégé des albums », phrase « Les 1000 albums les plus cités par 17
+   classements » listant les classements utilisés.
 2. Tableau `table.rk` : rang, album (titre, année), artiste (lien dans la couleur de sa famille, `td[data-fam]`), positions dans les classements, liens d'écoute dans une
    colonne à part en fin de ligne (`td.lk`), positions séparées par des virgules dans une colonne resserrée
    (`--rk-pos-w`, 30 em) ; toutes les lignes à la hauteur de trois
    lignes de positions (`--rk-pos-lines`), titre de l'album en `--t-md` ; tableau élargi d'une demi-gouttière de chaque côté (sauf mobile) ; ligne survolée teintée (`--row-hover`, comme tous les `table.wt`).
-3. En bas à droite (`.more.end`) : bouton « Afficher les 100 suivants » (sans compteur).
+3. Pagination `nav.pager` au-dessus et au-dessous du tableau : un bouton `.btn.sz-sm` par centaine, étiqueté par
+   centaine (« 1-100 », « 101-200 »… ; avec des filtres, les rangs globaux couverts, « 3-510 »), page courante en `.solid` avec `aria-current="page"` ; page gardée dans
+   l'adresse (`?page=2`), remise à 1 quand les filtres changent. Depuis la barre du bas, retour à celle du haut.
 
 Aucune note ni explication du calcul sur cette page, par choix éditorial.
 

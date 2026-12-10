@@ -84,13 +84,10 @@
   "other": "{n} match the filters"
  },
  "charts.none": "No album matches the filters.",
+ "charts.pages": "Ranking pages",
  "charts.positions": "Positions in the rankings",
  "charts.rank": "Rank",
- "charts.show_next": {
-  "one": "Show the next one",
-  "other": "Show the next {n}"
- },
- "charts.subtitle": "{n} albums cited in at least two of the {k} rankings: {lists}",
+ "charts.subtitle": "The {n} albums most cited by {k} rankings: {lists}",
  "charts.tied": "tied",
  "charts.title": "Aggregate album ranking",
  "common.about": "About",

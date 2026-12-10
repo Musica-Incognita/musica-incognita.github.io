@@ -84,13 +84,10 @@
   "other": "{n} correspondent aux filtres"
  },
  "charts.none": "Aucun album ne correspond aux filtres.",
+ "charts.pages": "Pages du classement",
  "charts.positions": "Positions dans les classements",
  "charts.rank": "Rang",
- "charts.show_next": {
-  "one": "Afficher le suivant",
-  "other": "Afficher les {n} suivants"
- },
- "charts.subtitle": "{n} albums cités dans au moins deux des {k} classements : {lists}",
+ "charts.subtitle": "Les {n} albums les plus cités par {k} classements : {lists}",
  "charts.tied": "ex æquo",
  "charts.title": "Classement agrégé des albums",
  "common.about": "À propos",
