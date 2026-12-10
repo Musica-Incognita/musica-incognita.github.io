@@ -243,7 +243,7 @@ Variantes :
 - Cellules : marge `--s-3`, filet bas `--line`, alignées en haut ; tableaux d'artistes et de sous-genres `.tall` :
   hauteur minimale de `--wt-lines` (2) lignes de texte, contenu centré verticalement (pas sur mobile) ; **survol de ligne** : fond `--row-hover`.
 - Colonnes spéciales : numéro `.n` (étroit, `--mut`, aligné à droite, chiffres tabulaires) ; nom `.t` (600).
-- Colonnes du tableau d'artistes : # (seulement dans les résultats filtrés ; absent des « Artistes clés » d'une famille et des « Artistes incontournables » d'un sous-genre), Artiste (avec icône de composition), Origine (drapeau + pays), Album pour
+- Colonnes du tableau d'artistes : # (seulement dans les résultats filtrés ; absent des « Artistes clés » d'une famille), Artiste (avec icône de composition), Origine (drapeau + pays), Album pour
   commencer (titre en italique gras, année, ★), Aussi dans / Sous-genre, puis liens d'écoute dans une colonne sans
   titre en fin de ligne (`td.lk`, alignée à droite ; sous la fiche sur mobile).
 
@@ -271,6 +271,7 @@ Variantes :
 - Titre en `--t-lead` 600 (italique annulé), année, ★, liens d'écoute ; sur la fiche artiste, badges de classement
   sur une deuxième ligne `.al-c` (flex, écart `--s-1`), masquée au départ : l'étoile est un bouton `button.star`
   (`aria-expanded`, `aria-controls`) qui l'affiche ou la masque ; étoile pleine au survol et quand la ligne est visible.
+- Discographie de base d'un sous-genre : deuxième ligne `.al-s` (artiste et pays, `--t-ui` `--mut`), visible.
 - Album hors filtres de décennie : ligne atténuée `.dim` (opacité `--o-dim`).
 
 ## Petits éléments

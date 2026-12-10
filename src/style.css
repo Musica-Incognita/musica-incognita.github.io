@@ -401,14 +401,16 @@ ol.al i{font-size:var(--t-lead);font-weight:var(--fw-semibold);font-style:normal
 ol.al li:hover{background:var(--row-hover)}
 ol.al .ls{margin-left:0}
 /* liens d'écoute centrés verticalement sur l'album et ses classements */
-ol.al li:has(>.al-c:not([hidden])){grid-template-areas:"t ls" "c ls"}
-ol.al li:has(>.al-c:not([hidden]))>.al-t{grid-area:t}
-ol.al li:has(>.al-c:not([hidden]))>.al-c{grid-area:c}
-ol.al li:has(>.al-c:not([hidden]))>.ls{grid-area:ls;align-self:center}
+ol.al li:has(>.al-c:not([hidden]),>.al-s){grid-template-areas:"t ls" "c ls"}
+ol.al li:has(>.al-c:not([hidden]),>.al-s)>.al-t{grid-area:t}
+ol.al li:has(>.al-c:not([hidden]),>.al-s)>:is(.al-c,.al-s){grid-area:c}
+ol.al li:has(>.al-c:not([hidden]),>.al-s)>.ls{grid-area:ls;align-self:center}
 /* fiche artiste : badges de classement sur leur propre ligne, sous l'album et son lien d'écoute */
 .al-c{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:var(--s-1);margin-top:var(--s-1)}
 .al-c .tag{margin:0}
 .al-c[hidden]{display:none}
+/* deuxième ligne : artiste (icône de composition) et pays (discographie de base d'un sous-genre) */
+.al-s{grid-column:1/-1;margin-top:var(--s-1);font-size:var(--t-ui);color:var(--mut)}
 /* ---------- carte du monde (#/map) : recherche, carte zoomable (src/app.js, buildMap), boutons de zoom, info au survol ---------- */
 .mapw{margin-top:var(--s-5)}
 /* au-dessus de la carte : pays au hasard à gauche, zoom à droite (hors de la carte, qui n'a pas de cadre) */
@@ -456,8 +458,8 @@ ol.al li:has(>.al-c:not([hidden]))>.ls{grid-area:ls;align-self:center}
 @media (max-width:800px){
   :root{--ctl-h-xs:32px;--ctl-h-sm:36px;--ctl-h-md:44px;--check:var(--check-lg);--map-ratio:3/2;--logo-size:36px}
   /* listes d'albums : liens d'écoute sur la ligne de l'album, classements sur toute la largeur */
-  ol.al li:has(>.al-c:not([hidden])){grid-template-areas:"t ls" "c c"}
-  ol.al li:has(>.al-c:not([hidden]))>.ls{align-self:baseline}
+  ol.al li:has(>.al-c:not([hidden]),>.al-s){grid-template-areas:"t ls" "c c"}
+  ol.al li:has(>.al-c:not([hidden]),>.al-s)>.ls{align-self:baseline}
   /* deux lignes : marque, classement, carte, paramètres ; puis filtres, recherche, artiste au hasard */
   header{display:grid;grid-template-columns:var(--control-h) minmax(0,1fr) auto auto auto;gap:var(--s-2) var(--s-1);height:auto;padding:var(--s-3)}
   header h1{display:block;width:auto;margin:0;padding:0;grid-area:1/1/2/3;overflow:hidden;font-size:var(--t-title-mob);text-overflow:ellipsis}

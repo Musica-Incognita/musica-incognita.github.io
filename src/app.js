@@ -728,11 +728,10 @@ function subPage(id) {
    ${related.length ? `<tr><td colspan="2" class="hd">${T('subgenre.neighbouring_subgenres')}</td></tr><tr><td colspan="2">${related.map(sLink).join(' · ')}</td></tr>` : ''}
   </table>
   <p class="lead wide"><b>${esc(s.name)}</b> (${esc(s.era)}) - ${esc(s.desc)}</p>
-  <h3>${T('subgenre.core_discography')}</h3>
+  <h3>${T('subgenre.core_discography')}${shown.length !== ar.length ? ` <small>· ${T('subgenre.shown_with_filters', { shown: shown.length, total: ar.length })}</small>` : ''}</h3>
   <p class="hat">${T('subgenre.core_discography_note')}</p>
-  <ol class="al">${shown.slice(0, 8).filter(a => a.albums[0]).map(a => `<li><span class="al-t">${albumTxt(pickOf(a, id))} - ${aLink(a)}</span>${listen(a, pickOf(a, id))}</li>`).join('')}</ol>
-  <h3>${T('subgenre.essential_artists')}${shown.length !== ar.length ? ` <small>· ${T('subgenre.shown_with_filters', { shown: shown.length, total: ar.length })}</small>` : ''}</h3>
-  ${artistTable(shown, id, undefined, false)}
+  ${shown.length ? `<ol class="al">${shown.filter(a => a.albums[0]).map(a => { const x = pickOf(a, id);
+    return `<li><span class="al-t">${albumTxt(x)}</span>${listen(a, x)}<div class="al-s">${aLink(a)} · ${countryF(a.country)}</div></li>`; }).join('')}</ol>` : `<p class="empty">${T('table.none')}</p>`}
   <h3>${T('subgenre.see_also')}</h3>
   <p>${T('subgenre.see_also_family', { family: `<a href="#/f/${f.id}">${esc(f.name)}</a>`, list: f.subs.filter(x => x !== id).map(sLink).join(' · ') })}</p>`;
 }

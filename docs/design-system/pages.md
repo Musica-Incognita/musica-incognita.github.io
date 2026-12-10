@@ -36,9 +36,10 @@ Capture : [web-famille.png](captures/web-famille.png).
 1. Bandeau `.ph` : fil d'Ariane, nom (sans sous-titre : la famille est dans le fil d'Ariane).
 2. Infobox : famille, période, origines (3 pays), nombre d'artistes, composition, sous-genres voisins.
 3. Chapeau `p.lead.wide` (toute la largeur disponible) : nom en gras, période, description.
-4. « Discographie de base » : introduction `.hat` et liste numérotée de 8 albums (un par artiste).
-5. « Artistes incontournables » : tableau d'artistes sans colonne de numéro (avec « N/M avec les filtres » si besoin).
-6. « Voir aussi » : les autres sous-genres de la famille.
+4. « Discographie de base » (avec « N/M avec les filtres » si besoin) : introduction `.hat` et liste numérotée d'un
+   album par artiste, pour tous les artistes du sous-genre (pas de tableau d'artistes : il répétait ces albums) ;
+   deuxième ligne `.al-s` : artiste (icône de composition) · pays ; liens d'écoute centrés verticalement.
+5. « Voir aussi » : les autres sous-genres de la famille.
 
 Capture : [web-sous-genre.png](captures/web-sous-genre.png), [mobile-sous-genre.png](captures/mobile-sous-genre.png).
 
