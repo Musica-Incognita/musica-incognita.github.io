@@ -17,7 +17,8 @@
  "about.use_gueuleuses": "Metal and punk bands with female harsh vocalists",
  "about.use_musicbrainz": "Countries, dates, identifiers and discographies of artists and albums",
  "about.use_streaming": "Search links to listen (no data reused)",
- "about.use_wikipedia": "List of best-selling albums; categories to identify non-binary artists",
+ "about.use_wikidata": "Each artist’s Wikipedia article, from their MusicBrainz identifier",
+ "about.use_wikipedia": "List of best-selling albums; categories to identify non-binary artists; links to artist articles",
  "about.used_for": "Used for",
  "album.kind_compil": "compilation",
  "album.kind_ep": "EP",
@@ -35,7 +36,7 @@
  "api.field": "Field",
  "api.field_albums": "<code>title</code>, <code>year</code>, <code>kind</code> (<code>live</code>, <code>compil</code>, <code>EP</code>…; <code>null</code>: studio album), <code>musicbrainz</code>, <code>aggregateRank</code>, <code>charts</code> (list, position)",
  "api.field_href": "link to another resource, relative to <code>/api/</code>",
- "api.field_name": "name; for families and subgenres <code>{\"fr\": …, \"en\": …}</code>",
+ "api.field_name": "name; for families and subgenres, one key per language: <code>{\"fr\": …, \"en\": …, \"es\": …}</code>",
  "api.field_similar": "related artists; <code>why</code>: <code>same-scene</code>, <code>editorial</code>",
  "api.field_url": "page of the entry on the site",
  "api.full_documentation": "Full documentation",
@@ -48,7 +49,6 @@
  "api.rules": "Rules",
  "api.subtitle": "The site’s data as JSON, read-only",
  "artist.active_since": "Active since",
- "artist.artist_page": "Artist page",
  "artist.band": "Band",
  "artist.born": "Born",
  "artist.character": "Character",
@@ -56,6 +56,7 @@
  "artist.families": "Families",
  "artist.general_information": "General information",
  "artist.genres": "Genres",
+ "artist.hide_rankings": "Hide the album’s rankings",
  "artist.lead_band": {
   "one": "is a band ({country}), a key name in the {scenes} scene.",
   "other": "is a band ({country}), a key name in the {scenes} scenes."
@@ -72,9 +73,11 @@
  "artist.other": "Other",
  "artist.related_artists": "Related artists",
  "artist.same_scene": "Same scene",
+ "artist.show_rankings": "Show the album’s rankings",
  "artist.solo_artist": "Solo artist",
  "artist.type": "Type",
  "artist.where_to_start": "Where to start",
+ "artist.wikipedia": "Wikipedia",
  "charts.aggregate_ranking": "Aggregate ranking",
  "charts.matching": {
   "one": "{n} matches the filters",
@@ -87,7 +90,6 @@
   "one": "Show the next one",
   "other": "Show the next {n}"
  },
- "charts.shown_of": "{shown} of {total}",
  "charts.subtitle": "{n} albums cited in at least two of the {k} rankings: {lists}",
  "charts.tied": "tied",
  "charts.title": "Aggregate album ranking",
@@ -105,6 +107,10 @@
  "common.home": "Home",
  "common.license": "License",
  "common.map": "Map",
+ "common.n_albums": {
+  "one": "{n} album",
+  "other": "{n} albums"
+ },
  "common.n_artists": {
   "one": "{n} artist",
   "other": "{n} artists"
@@ -125,13 +131,11 @@
   "one": "Show the other one",
   "other": "Show the other {n}"
  },
- "common.sources_and_licenses": "Sources and licenses",
  "common.subgenre": "Subgenre",
  "common.world_map": "World map",
  "family.all_subgenres": "all subgenres",
  "family.key_artists": "Key artists",
  "family.most_cited_albums": "Albums most cited by critics",
- "family.portal": "Portal",
  "family.subgenres": "Subgenres",
  "family.subgenres_list": "Subgenres: {list}.",
  "filters.active": "Active filters",
@@ -141,7 +145,7 @@
   "one": "country: {v}",
   "other": "countries: {v}"
  },
- "filters.banner_ranked": "ranked album ★",
+ "filters.banner_ranked": "ranked album",
  "filters.banner_styles": "styles: {v}",
  "filters.before_1900": "before 1900",
  "filters.clear": "clear",
@@ -185,10 +189,13 @@
  "home.intro": "A database to get to grips with styles and artists that are new to you: for each subgenre, the essentials and the album to start with, then related artists and neighbouring scenes.",
  "home.note": "<b>A selection, not a catalogue:</b> the database is not exhaustive. The great classics are in the <a href=\"#/classements\">aggregate album ranking</a>.",
  "home.tagline": "Listen to what you don’t know yet.",
+ "listen.ask": "Ask each time",
+ "listen.choose": "Choose a streaming service",
  "listen.copied": "Copied",
  "listen.copy": "Copy artist and album",
  "listen.copy_failed": "Copy failed",
  "listen.copy_title": "Copy artist and album to search elsewhere",
+ "listen.listen": "Listen",
  "listen.search_on": "Search on",
  "map.help": "Click a country to add it to the filter, click it again to remove it · Ctrl + scroll or pinch to zoom, drag to move · small countries can also be found with the “Country” filter",
  "map.in_filter": "in the filter",
@@ -211,7 +218,7 @@
  "related.editorial_link": "editorial link",
  "related.same_scene": "same scene",
  "results.none": "No artist matches these filters.",
- "results.ranked": "with a ranked album ★",
+ "results.ranked": "with a ranked album",
  "results.show_more": {
   "one": "Show more ({n} subgenre)",
   "other": "Show more ({n} subgenres)"
@@ -219,6 +226,9 @@
  "search.album_by": "album by {artist}",
  "search.family": "family",
  "search.subgenre": "subgenre",
+ "settings.listen": "Listen on",
+ "settings.theme": "Theme",
+ "settings.title": "Settings",
  "sex.female": "female",
  "sex.male": "male",
  "sex.mixed": "mixed",
@@ -236,7 +246,6 @@
  "side.show_filters": "Show filters",
  "subgenre.core_discography": "Core discography",
  "subgenre.core_discography_note": "One album per artist, to get into the scene.",
- "subgenre.essential_artists": "Essential artists",
  "subgenre.neighbouring_subgenres": "Neighbouring subgenres",
  "subgenre.origins": "Origins",
  "subgenre.see_also": "See also",
@@ -245,6 +254,7 @@
  "table.album_to_start": "Album to start with",
  "table.also_in": "Also in",
  "table.none": "No artist matches the filters.",
- "theme.to_dark": "Switch to dark mode",
- "theme.to_light": "Switch to light mode"
+ "theme.auto": "Auto",
+ "theme.dark": "Dark",
+ "theme.light": "Light"
 }

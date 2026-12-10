@@ -19,7 +19,7 @@
 /* VOICE everyday : un disquaire indépendant, pour flâner entre les bacs
    IDEA les intercalaires colorés d'un bac à disques : chaque famille a sa couleur, reprise sur ses pages
    PICTURE le mur de familles en couleurs pleines à l'accueil ; pochettes numérotées teintées pour les albums
-   COLOUR blanc / encre presque noire ; couleur de famille (oklch, une teinte par famille) ; bleu électrique pour les liens ; or pour ★
+   COLOUR blanc / encre presque noire ; couleur de famille (oklch, une teinte par famille) ; bleu électrique pour les liens ; or pour l'étoile
    TYPE Archivo 800 (titres) + Inter (texte)
    LAYOUT barre du haut + filtres à gauche ; page en bandeau teinté puis contenu ; mobile : filtres en tiroir, tableaux en fiches
    ÉCHELLES : n'utiliser que les variables ci-dessous (design system décrit dans docs/design-system/) ;
@@ -36,14 +36,20 @@
   /* couleurs */
   --bg:light-dark(#ffffff,#121214);--page:light-dark(#f4f4f7,#0c0c0e);--fg:light-dark(#16161a,#ececf0);--mut:light-dark(#62626c,#a2a2ae);
   --line:light-dark(#e4e4ea,#2a2a31);--line-strong:light-dark(#8e8e98,#686874);--soft:light-dark(#eaeaef,#1c1c21);--box:light-dark(#f4f4f7,#18181c);--tile:light-dark(#ffffff,#2a2a31);--input:light-dark(#fff,#1a1a1f);
-  --link:light-dark(#2b3cf0,#9aa5ff);--gold:light-dark(#8f6200,#f0c050);--goldbg:light-dark(#fff4d6,#3a2e10);
+  --link:light-dark(#4a5068,#b4b8c8);--gold:light-dark(#8f6200,#f0c050);--goldbg:light-dark(#fff4d6,#3a2e10);
+  /* couleurs des services d'écoute, relevées sur leurs icônes et pages officielles (2026) ; texte lisible dessus.
+     Tidal : noir, blanc en mode sombre (logo noir et blanc) */
+  --svc-tidal:light-dark(#000000,#ffffff);--svc-tidal-ink:light-dark(#ffffff,#000000);--svc-spotify:#1ed760;--svc-spotify-ink:#000000;
+  --svc-youtube:#ff0033;--svc-youtube-ink:#ffffff;--svc-apple:#fa2d48;--svc-apple-ink:#ffffff;
+  --svc-amazon:#34dde6;--svc-amazon-ink:#000000;--svc-deezer:#a238ff;--svc-deezer-ink:#ffffff;
   --f-f:light-dark(#b0279f,#f08ae0);--f-m:light-dark(#2f63b0,#8cb4f0);--f-n:light-dark(#18866a,#6fd6b4);--f-u:var(--mut);
   --on-fc:#ffffff;--ink:#16161a;--shade:#000;--scrim:color-mix(in srgb,var(--shade) 47%,transparent);
   /* couleur de famille : posée par src/app.js (famVars) sur #main et les cartes via data-fam ; valeurs par défaut (teinte 45°) */
   --fcl:oklch(0.49 0.136 45);--fcd:oklch(0.75 0.155 45);--fsl:oklch(0.73 0.171 45);--fsd:oklch(0.73 0.171 45);--tbl:oklch(0.73 0.171 45);--on-fs:var(--ink);
   --mix-tint:11%;--mix-tile:12%;
-  /* filet arc-en-ciel de l'accueil : dégradé des couleurs de famille, remplacé par src/app.js */
-  --rainbow:linear-gradient(90deg,var(--fcl),var(--fcl));
+  /* filet multicolore (accueil, bandeaux de page hors familles, 404) : dégradé des couleurs vives des familles, tel que
+     src/app.js le calcule depuis FAM_COLOR (recopié ici pour la page 404, sans app.js ; un test d'interface vérifie l'égalité) */
+  --rainbow:linear-gradient(90deg,oklch(0.66 0.220 25),oklch(0.66 0.169 50),oklch(0.66 0.131 95),oklch(0.66 0.142 112),oklch(0.66 0.196 146),oklch(0.66 0.135 165),oklch(0.66 0.111 190),oklch(0.66 0.112 212),oklch(0.66 0.175 264),oklch(0.66 0.179 280),oklch(0.66 0.220 308),oklch(0.66 0.220 328),oklch(0.66 0.220 352));
   --logo:url(logo.svg);  /* assets/logo.svg, généré par scripts/logo.py ; chemin relatif à assets/app.css */
   /* polices et texte */
   --disp:"MI Esperluette","Archivo",system-ui,sans-serif;--brand-font:"Righteous",var(--disp);--flag:"Twemoji Country Flags";--txt:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
@@ -53,7 +59,7 @@
   --lh-none:1;--lh-tight:1.05;--lh-card:1.1;--lh-snug:1.2;--lh-body:1.55;--tr-display:-.025em;--tr-title:-.015em;--tr-caps:.04em;
   --t-title-mob:clamp(var(--t-ui),4.4vw,var(--t-md));
   /* espacements (pas de 4px) */
-  --s-0:2px;--s-1:4px;--s-2:8px;--s-3:12px;--s-4:16px;--s-5:20px;--s-6:24px;--s-7:32px;--s-8:40px;--s-9:48px;
+  --s-0:2px;--s-1:4px;--s-2:8px;--s-3:12px;--s-4:16px;--s-5:20px;--s-6:24px;--s-7:32px;--s-9:48px;
   /* rayons, traits, ombres */
   --r-sm:6px;--r-md:12px;--r-lg:16px;--r-pill:999px;
   --bw:1px;--bw-strong:2px;--bw-accent:4px;
@@ -61,16 +67,17 @@
   --underline-offset:3px;--focus-offset:2px;
   /* opacités */
   --o-dim:.4;--o-soft:.7;
-  --ring:0 0 0 4px color-mix(in oklch,var(--link) 22%,transparent);
+  --ring:0 0 0 4px color-mix(in oklch,var(--fg) 8%,transparent);
+  --row-hover:color-mix(in oklch,var(--fg) 4%,transparent);
   /* dimensions */
   /* échelle des tailles de composants (xs à xl) : hauteur des contrôles, icônes, cases */
   --ctl-h-xs:28px;--ctl-h-sm:32px;--ctl-h-md:40px;--ctl-h-lg:48px;--ctl-h-xl:56px;
   --icon-xs:14px;--icon-sm:16px;--icon-md:20px;--icon-lg:24px;--icon-xl:28px;
   --check-xs:12px;--check-sm:14px;--check-md:16px;--check-lg:20px;--check-xl:24px;
-  --control-h:var(--ctl-h-md);--control-h-lg:var(--ctl-h-lg);--icon:var(--icon-md);--logo-size:52px;--t-brand:28px;--check:var(--check-md);
-  --header-h:80px;--side-w:260px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--gutter:clamp(16px,3vw,40px);
+  --control-h:var(--ctl-h-md);--control-h-lg:var(--ctl-h-lg);--icon:var(--icon-md);--logo-size:56px;--t-brand:30px;--check:var(--check-md);
+  --header-h:80px;--side-w:260px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--set-w:288px;--rk-pos-w:30em;--rk-pos-lines:3;--wt-lines:2;--rk-bleed:calc(var(--gutter) / -2);--gutter:clamp(16px,3vw,40px);
   --search-w:720px;--col-min:340px;--text-w:72ch;--label-w:40%;--menu-h:280px;--sugg-h:60vh;--drawer-w:min(330px,86vw);
-  --hero-pad:clamp(var(--s-6),3.5vw,var(--s-9));--chev:6px;--chev-gap:5px;--chev-bw:1.6px;--chev-rot:45deg;--clip-lines:2;--sx-shift:-.14em;--sx-size:1em;--viewport-h:100vh;
+  --hero-pad:clamp(var(--s-6),3.5vw,var(--s-9));--chev:6px;--chev-gap:5px;--chev-bw:1.6px;--chev-rot:45deg;--clip-lines:2;--sx-shift:-.14em;--star-shift:-.22em;--sx-size:1em;--viewport-h:100vh;
   --dur:.2s;--dur-side:.3s;--ease-side:cubic-bezier(.2,.7,.2,1);
   /* carte du monde (#/map) : mer, pays sans artiste, sept niveaux selon le nombre d'artistes (seuils de src/app.js :
      1, 5, 10, 25, 50, 100, 500+), du jaune pâle au turquoise très foncé par un vert-turquoise vif (l'inverse en mode nuit) ;
@@ -91,6 +98,9 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--page);color:var(--fg);font:var(--t-body)/var(--lh-body) var(--txt);overflow-x:clip}
 a{color:var(--link);text-decoration:none}
+/* pages d'une famille, d'un sous-genre ou d'un artiste, chaque sous-genre de la recherche filtrée (.fres) et l'artiste
+   d'une ligne du classement agrégé : liens dans la couleur de la famille ; ailleurs, --link (gris neutre) */
+main[data-fam],.fres[data-fam],table.rk td[data-fam]{--link:var(--fc)}
 a:hover{text-decoration:underline;text-underline-offset:var(--underline-offset)}
 :focus-visible{outline:var(--bw-strong) solid var(--link);outline-offset:var(--focus-offset)}
 input[type=checkbox]{accent-color:var(--link);width:var(--c-check,var(--check));height:var(--c-check,var(--check));margin:0;flex:none}
@@ -99,7 +109,7 @@ h2{font:var(--fw-black) var(--t-2xl)/var(--lh-tight) var(--disp);letter-spacing:
 h3{font:var(--fw-bold) var(--t-lg)/var(--lh-snug) var(--disp);letter-spacing:var(--tr-title);margin:var(--s-7) 0 var(--s-3)}
 h3 small{font:var(--fw-regular) var(--t-ui) var(--txt);letter-spacing:0;color:var(--mut)}
 p.lead{margin:var(--s-3) 0;font-size:var(--t-lead);max-width:var(--text-w)}
-p.lead.wide{max-width:none}  /* toute la largeur (page « À propos ») */
+p.lead.wide{max-width:none}  /* toute la largeur (description d'un sous-genre, page « À propos ») */
 .sub-t,.hat{margin:0;font-size:var(--t-ui);color:var(--mut)}
 .hat{margin-bottom:var(--s-3)}
 .crumb{margin-bottom:var(--s-3);font-size:var(--t-sm);color:var(--mut)}
@@ -116,6 +126,12 @@ p.lead.wide{max-width:none}  /* toute la largeur (page « À propos ») */
 .flag{font-family:var(--flag);font-style:normal}
 .foot .heart{color:var(--f-f)}
 .star{color:var(--gold)}
+/* étoile bouton (fiche artiste) : sans cadre ; pleine quand les classements de l'album sont affichés */
+button.star{padding:0;border:0;background:none;font:inherit;line-height:inherit;cursor:pointer}
+button.star:hover svg,button.star[aria-expanded=true] svg{fill:currentColor}
+/* étoile au trait dans le texte : taille et ligne de base des icônes de composition (.sx) */
+/* étoile dans le texte : centrée à l'œil sur « Titre (année) », parenthèses comprises (un peu plus bas que les capitales) */
+.star svg{display:inline-block;width:var(--sx-size);height:var(--sx-size);vertical-align:var(--star-shift)}
 .nowrap{white-space:nowrap}
 .dim{opacity:var(--o-dim)}
 /* ---------- échelle des tailles : variables lues par les composants (--c-* contrôles, --p-* pastilles, --k-* cartes) ---------- */
@@ -142,22 +158,25 @@ p.lead.wide{max-width:none}  /* toute la largeur (page « À propos ») */
 header{position:sticky;top:0;z-index:var(--z-header);display:flex;gap:var(--s-3);align-items:center;height:var(--header-h);padding:0 var(--s-6);background:var(--bg);border-bottom:var(--bw) solid var(--line)}
 /* logo et nom centrés sur la colonne des filtres (même largeur, marge de l'en-tête annulée) : la recherche commence
    juste après son bord */
-header h1{flex:none;display:flex;justify-content:center;width:var(--side-w);margin:0 calc(-1 * var(--s-3)) 0 calc(-1 * var(--s-6));font:var(--fw-regular) var(--t-brand)/var(--lh-none) var(--brand-font);letter-spacing:normal;white-space:nowrap}
+header h1{flex:none;display:flex;width:var(--side-w);margin:0 calc(-1 * var(--s-3)) 0 calc(-1 * var(--s-6));padding:0 var(--s-6);font:var(--fw-regular) var(--t-brand)/var(--lh-none) var(--brand-font);letter-spacing:normal;white-space:nowrap}
 header h1 a{color:var(--fg)}
 header h1 a:hover{text-decoration:none}
 header h1 a{display:inline-flex;align-items:center;gap:var(--s-2)}
-/* nom sur deux lignes (« Musica » / « Incognita »), vinyle de la même hauteur (--logo-size) */
+/* nom sur deux lignes (« Musica » / « Incognita »), vinyle de la même hauteur (--logo-size), collés ; aligné à gauche sur
+   la colonne des filtres (marge --s-6) */
 header .brand-t{width:min-content;white-space:normal}
 header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--logo-size);background:var(--logo) center/contain no-repeat}
 .searchwrap,.search{position:relative;flex:1;max-width:var(--search-w)}
-.searchwrap{margin-left:var(--s-3)}
+/* en-tête : la recherche prend toute la place laissée par les boutons (même écart --s-3 entre chacun) */
+.searchwrap{max-width:none;margin-left:var(--s-3)}
 .searchwrap .mag,.search .mag{position:absolute;left:var(--s-4);top:50%;transform:translateY(-50%);width:var(--c-icon,var(--icon));height:var(--c-icon,var(--icon));color:var(--mut);pointer-events:none}
 #q,.search>input{width:100%;height:var(--c-h,var(--control-h-lg));padding:0 var(--s-9);border:var(--bw) solid var(--line-strong);border-radius:var(--r-pill);background:var(--input);color:inherit;font:var(--fw-medium) var(--c-fs,var(--t-lead)) var(--txt)}
 #q::placeholder,.search>input::placeholder{color:var(--mut)}
 .searchwrap kbd{position:absolute;right:var(--s-4);top:50%;transform:translateY(-50%);padding:var(--s-1) var(--s-2);border:var(--bw) solid var(--line);border-radius:var(--r-sm);font:var(--fw-semibold) var(--t-xs)/var(--lh-none) var(--txt);color:var(--mut);pointer-events:none}
 #q:focus~kbd{display:none}
-/* champs : un seul état de focus */
-#q:focus,.search>input:focus,.ms>input:focus,.field:focus{border-color:var(--link);box-shadow:var(--ring);outline:0}
+/* champs : un seul état de focus, bordure multicolore (le dégradé de l'accueil peint sous une bordure transparente, le
+   fond du champ par-dessus jusqu'à la bordure : compatible avec les coins arrondis) et halo gris */
+#q:focus,.search>input:focus,.ms>input:focus,.field:focus{border-color:transparent;background:linear-gradient(var(--input),var(--input)) padding-box,var(--rainbow) border-box;box-shadow:var(--ring);outline:0}
 /* ---------- boutons ---------- */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--c-gap,var(--s-2));flex:none;height:var(--c-h,var(--control-h));padding:0 var(--c-px,var(--s-4));border:var(--bw) solid var(--line);border-radius:var(--r-pill);background:var(--bg);color:var(--fg);font:var(--fw-medium) var(--c-fs,var(--t-ui)) var(--txt);white-space:nowrap;cursor:pointer}
 .btn:hover,.btn.on{border-color:var(--fg);text-decoration:none}
@@ -173,10 +192,13 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 .btn.accent:hover,.btn.fam:hover{border-color:var(--fg)}
 .btn:disabled{opacity:var(--o-dim);cursor:default}
 .btn:disabled:hover{border-color:var(--line)}
-#rank{margin-left:auto}
 #reset{width:100%}
 /* page 404 (src/404.html) : contenu sur toute la hauteur sous l'en-tête */
-.p404 main{min-height:calc(var(--viewport-h) - var(--header-h))}
+/* page 404 : sans colonne des filtres, la page entière en colonne (main s'étire sous l'en-tête) ; textes et bouton centrés */
+.p404{display:flex;flex-direction:column;min-height:var(--viewport-h)}
+.p404 main{flex:1}
+.p404 main>.w{text-align:center}
+.p404 .lead{margin-inline:auto}
 .lsw{display:inline-flex;align-items:stretch;gap:var(--s-0);flex:none;height:var(--c-h,var(--control-h));padding:var(--s-0);border:var(--bw) solid var(--line);border-radius:var(--r-pill);background:var(--bg)}
 .lsw button{padding:0 var(--c-px2,var(--s-3));border-radius:var(--r-pill);border:0;background:none;color:var(--mut);font:var(--fw-semibold) var(--c-fs2,var(--t-sm))/var(--lh-none) var(--txt);letter-spacing:var(--tr-caps);cursor:pointer}
 .lsw button:hover{color:var(--fg)}
@@ -186,11 +208,25 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 .more{display:flex;gap:var(--s-3);align-items:center;margin:var(--s-3) 0 var(--s-5)}
 .more.end{justify-content:flex-end}  /* en bas à droite, sous le tableau (classement agrégé) */
 /* ---------- menus flottants : suggestions de recherche et listes déroulantes ---------- */
-#sugg,.ms .dd{position:absolute;left:0;right:0;z-index:var(--z-menu);display:none;padding:var(--s-1);overflow:auto;background:var(--input);border:var(--bw) solid var(--line);border-radius:var(--r-md);box-shadow:var(--shadow-pop)}
+#sugg,.ms .dd,.setmenu{position:absolute;left:0;right:0;z-index:var(--z-menu);display:none;padding:var(--s-1);overflow:auto;background:var(--input);border:var(--bw) solid var(--line);border-radius:var(--r-md);box-shadow:var(--shadow-pop)}
 #sugg{top:calc(100% + var(--s-2));max-height:var(--sugg-h)}
 #sugg.open{display:block}
 .ms .dd{top:calc(var(--c-h,var(--control-h)) + var(--s-1));max-height:var(--menu-h)}
 .ms.open .dd{display:block}
+/* menu « Paramètres » : sous la roue dentée, aligné à droite ; une ligne par réglage (libellé, contrôle segmenté) */
+.setw{position:relative;flex:none}
+#settings[aria-expanded=true]{border-color:var(--fg)}
+/* même largeur dans toutes les langues : la plus large (espagnol) tient chaque réglage sur une ligne */
+.setmenu{top:calc(100% + var(--s-2));left:auto;width:var(--set-w);padding:var(--s-3);overflow:visible}
+.setmenu.open{display:grid;grid-template-columns:1fr auto;gap:var(--s-3) var(--s-4);align-items:center}
+/* titre du menu, centré sur toute la largeur, séparé des réglages par un filet (comme le pied du menu) */
+.settitle{grid-column:1/-1;padding-bottom:var(--s-3);border-bottom:var(--bw) solid var(--line);text-align:center;font:var(--fw-bold) var(--t-md)/var(--lh-tight) var(--disp);letter-spacing:var(--tr-title)}
+.setrow{display:contents}
+.setrow>span{white-space:nowrap;color:var(--mut);font:var(--fw-semibold) var(--t-sm)/var(--lh-none) var(--txt)}
+.setrow .lsw{justify-self:end}
+/* pied du menu : « À propos » et numéro de version, sous un filet */
+.setfoot{grid-column:1/-1;display:flex;justify-content:space-between;gap:var(--s-4);padding-top:var(--s-3);border-top:var(--bw) solid var(--line);font-size:var(--t-sm)}
+.setfoot span{color:var(--mut)}
 #sugg a,.ms .dd label,.ms .dd .none{padding:var(--item-p,var(--s-2));border-radius:var(--r-sm);color:var(--fg);font-size:var(--t-ui)}
 #sugg a{display:block}
 .ms .dd label{display:flex;gap:var(--s-2);align-items:center;margin:0;cursor:pointer}
@@ -214,6 +250,25 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 .ls a:hover,.ls button:hover,a.pill:hover,button.pill:hover{border-color:var(--fg);background:var(--fg);color:var(--bg);text-decoration:none}
 button.pill{font-family:inherit;cursor:pointer}
 .ls button.ok{border-color:var(--fg);color:var(--fg)}
+/* « ▶ Tidal » / « ▶ Écouter » : icône centrée verticalement sur le texte de la pastille */
+.ls .lsgo,.ls .lsm{display:inline-flex;align-items:center;gap:var(--s-1);margin-right:var(--s-1);vertical-align:bottom}
+.ls .lsgo svg,.ls .lsm svg{width:var(--t-xs);height:var(--t-xs);padding:0}
+/* lien du service choisi : pastille habituelle, aux couleurs du service au survol */
+.ls a.lsgo[data-s=tidal]:hover{border-color:var(--svc-tidal);background:var(--svc-tidal);color:var(--svc-tidal-ink)}
+.ls a.lsgo[data-s=spotify]:hover{border-color:var(--svc-spotify);background:var(--svc-spotify);color:var(--svc-spotify-ink)}
+.ls a.lsgo[data-s=youtube]:hover{border-color:var(--svc-youtube);background:var(--svc-youtube);color:var(--svc-youtube-ink)}
+.ls a.lsgo[data-s=apple]:hover{border-color:var(--svc-apple);background:var(--svc-apple);color:var(--svc-apple-ink)}
+.ls a.lsgo[data-s=amazon]:hover{border-color:var(--svc-amazon);background:var(--svc-amazon);color:var(--svc-amazon-ink)}
+.ls a.lsgo[data-s=deezer]:hover{border-color:var(--svc-deezer);background:var(--svc-deezer);color:var(--svc-deezer-ink)}
+.ls .lsm.anch{anchor-name:--ls;border-color:var(--fg)}  /* bouton du menu ouvert */
+/* menu des services d'écoute : popover sous son bouton (ancrage CSS ; retourné s'il manque de place) */
+.lsmenu{position-anchor:--ls;inset:auto;top:anchor(bottom);left:anchor(left);position-try-fallbacks:flip-block,flip-inline;margin:var(--s-1) 0 0;padding:var(--s-1);background:var(--input);color:var(--fg);border:var(--bw) solid var(--line);border-radius:var(--r-md);box-shadow:var(--shadow-pop)}
+.lsmenu:popover-open{display:flex;flex-direction:column}
+.lsmenu a{padding:var(--item-p,var(--s-2));border-radius:var(--r-sm);color:var(--fg);font-size:var(--t-ui)}
+.lsmenu a:hover,.lsmenu a:focus-visible{background:var(--soft);text-decoration:none}
+.lsmenu a.on{font-weight:var(--fw-semibold)}
+@supports not (anchor-name:--ls){.lsmenu{inset:0;margin:auto}}  /* sans ancrage : au centre de l'écran */
+.setrow select{justify-self:end;width:auto}
 ul.inl{display:flex;flex-wrap:wrap;gap:var(--s-2);margin:var(--s-1) 0 var(--s-3);padding:0;list-style:none}
 ul.inl li{background:var(--box);color:var(--fg)}
 ul.inl small{color:var(--mut)}
@@ -223,8 +278,11 @@ ul.inl small{color:var(--mut)}
 /* ---------- mise en page ---------- */
 /* 1re colonne : largeur de la colonne des filtres (ouverte ou repliée en rail), suivie pendant l'animation */
 .layout{display:grid;grid-template-columns:auto minmax(0,1fr);min-height:calc(var(--viewport-h) - var(--header-h))}
-main{min-width:0;padding:0 0 var(--s-8);background:var(--bg);border-left:var(--bw) solid var(--line)}
-main>div.w{padding:0 var(--gutter)}
+main{display:flex;flex-direction:column;min-width:0;padding:0 0 var(--s-5);background:var(--bg);border-left:var(--bw) solid var(--line)}
+/* contenu étiré : le pied de page (hors de .w) reste en bas d'une page courte */
+main>div.w{flex:1;padding:0 var(--gutter)}
+/* même marge sous le pied (padding de main) qu'entre son filet et la signature (--s-5) */
+main>.foot{margin-inline:var(--gutter)}
 .tbl{overflow-x:auto}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(var(--col-min),1fr));gap:var(--s-4);align-items:start}
 .cols>.col{display:flex;flex-direction:column;gap:var(--s-4);min-width:0}
@@ -264,7 +322,12 @@ aside label.chk:has(#fCanon){margin-top:var(--s-3)}
 .tree label.s:has(input:checked) a,.tree label.s.cur a{color:var(--fg);font-weight:var(--fw-semibold)}
 /* ---------- bandeaux pleine largeur : en-tête de page et accueil ---------- */
 .ph,.hero{margin:0 calc(-1 * var(--gutter)) var(--s-6);padding:var(--s-6) var(--gutter);border-bottom:var(--bw-accent) solid var(--fc)}
-.ph{background:var(--tint)}
+/* bandeau de page : par défaut fond de l'accueil et filet multicolore ; familles, sous-genres et artistes (.fam) : teinte
+   et filet de leur famille */
+.ph{background:var(--box);border-image:var(--rainbow) 1}
+/* nom sans sous-titre (sous-genre, artiste) : pas de marge sous le titre, le bandeau garde sa marge intérieure */
+.ph>h2:last-child{margin-bottom:0}
+.ph.fam{background:var(--tint);border-image:none}
 .hero{display:flex;flex-direction:column;align-items:stretch;gap:var(--s-5);padding-block:var(--hero-pad) var(--s-6);margin-bottom:var(--s-6);background:var(--box);border-image:var(--rainbow) 1;text-align:center}
 .hero h2{max-width:none;margin:0;font-size:var(--t-3xl);text-wrap:balance}
 .hero p{max-width:none;margin:0 0 var(--s-3);font-size:var(--t-lead);color:var(--mut);text-wrap:balance}
@@ -285,7 +348,7 @@ aside label.chk:has(#fCanon){margin-top:var(--s-3)}
 .portal ul.inl li{padding:0;border:0;background:none;font-size:var(--t-sm);line-height:inherit}
 .portal ul.inl a{color:var(--fg)}
 .portal ul.inl a:hover{color:var(--fc)}
-.portal .all{margin:0 var(--s-4) var(--s-4)}
+.portal .all{margin:0 var(--s-4) var(--s-4);color:var(--fc)}  /* couleur du genre, comme les sous-genres survolés */
 /* texte coupé à deux lignes + « Afficher tout » */
 .clip{max-height:var(--clip,calc(var(--clip-lines) * var(--lh-body) * var(--t-lead)));overflow:hidden}
 .clip.open,.clip.fits{max-height:none}
@@ -298,12 +361,25 @@ pre.code code{padding:0;background:none}
 table.wt{width:100%;margin:var(--s-2) 0 var(--s-4);border-collapse:collapse;font-size:var(--t-ui)}
 table.wt th{padding:var(--s-2) var(--row-p,var(--s-3));border-bottom:var(--bw) solid var(--line);font:var(--fw-semibold) var(--t-sm) var(--txt);color:var(--mut);text-align:left}
 table.wt td{padding:var(--row-p,var(--s-3));border-bottom:var(--bw) solid var(--line);text-align:left;vertical-align:top}
-table.wt tr:hover td{background:var(--box)}
+table.wt tr:hover td{background:var(--row-hover)}
 table.wt td.n{width:1%;color:var(--mut);text-align:right;font-variant-numeric:tabular-nums}
 table.wt td.t{font-weight:var(--fw-semibold)}
+/* tableaux d'artistes et de sous-genres (.tall) : lignes d'au moins deux lignes de texte, contenu centré verticalement */
+table.wt.tall td{height:calc(var(--wt-lines) * var(--t-ui) * var(--lh-body) + var(--row-p,var(--s-3)) + var(--row-p,var(--s-3)));vertical-align:middle}
 table.rk td.m,table.rk td.r{width:1%;text-align:right;white-space:nowrap;font:var(--fw-black) var(--t-md) var(--disp)}
-table.rk td.p{font-size:var(--t-xs);color:var(--mut)}
+/* rang : colonne centrée, titre compris */
+table.rk th.r,table.rk td.r{text-align:center}
+/* positions : colonne resserrée (album et artiste gagnent la place) */
+table.rk td.p{width:var(--rk-pos-w);font-size:var(--t-xs);color:var(--mut)}
+/* toutes les lignes à la hauteur de trois lignes de positions (les plus longues) : tableau régulier */
+table.rk td.p{height:calc(var(--rk-pos-lines) * var(--t-xs) * var(--lh-body) + var(--row-p,var(--s-3)) + var(--row-p,var(--s-3)))}  /* hauteur d'une cellule = minimum, marges comprises */
+table.rk td.t{font-size:var(--t-md)}
+/* tableau élargi dans les marges de la page (moitié de la gouttière de chaque côté) */
+.tbl:has(>table.rk){margin-inline:var(--rk-bleed)}
 table.rk td{vertical-align:middle}
+/* colonne des liens d'écoute, en fin de ligne (classement agrégé, tableaux d'artistes) */
+table.wt td.lk{width:1%;white-space:nowrap;text-align:right}
+table.wt td.lk .ls{margin-left:0}
 table.rk .eq{display:block;font:var(--fw-regular) var(--t-xs) var(--txt);color:var(--mut)}
 /* ---------- infobox ---------- */
 .infobox{float:right;clear:right;width:var(--infobox-w);margin:0 0 var(--s-5) var(--s-7);overflow:hidden;border:var(--bw) solid var(--line);border-radius:var(--r-md);border-collapse:separate;border-spacing:0;background:var(--box);font-size:var(--t-sm)}
@@ -321,9 +397,28 @@ table.rk .eq{display:block;font:var(--fw-regular) var(--t-xs) var(--txt);color:v
 .card.plain>.card-h{background:none;color:var(--fg)}
 /* ---------- listes d'albums numérotées ---------- */
 ol.al{margin:var(--s-2) 0 var(--s-3);padding:0;list-style:none;counter-reset:al;overflow:hidden}
-ol.al li{position:relative;padding:var(--item-p,var(--s-2)) 0 var(--item-p,var(--s-2)) var(--s-7);border-bottom:var(--bw) solid var(--line);counter-increment:al}
+ol.al li{position:relative;display:grid;grid-template-columns:1fr auto;column-gap:var(--s-3);align-items:baseline;padding:var(--item-p,var(--s-2)) var(--s-2) var(--item-p,var(--s-2)) var(--s-7);border-bottom:var(--bw) solid var(--line);counter-increment:al}
 ol.al li::before{content:counter(al);position:absolute;left:0;top:var(--item-p,var(--s-2));width:var(--s-5);text-align:right;font:var(--fw-black) var(--t-lead)/var(--lh-body) var(--disp);color:var(--fc);font-variant-numeric:tabular-nums}
 ol.al i{font-size:var(--t-lead);font-weight:var(--fw-semibold);font-style:normal}
+/* album (.al-t) à gauche, liens d'écoute en fin de ligne ; teinte légère sur l'album survolé */
+ol.al li:hover{background:var(--row-hover)}
+ol.al .ls{margin-left:0}
+/* liens d'écoute centrés verticalement sur l'album et ses classements */
+ol.al li:has(>.al-c:not([hidden]),>.al-s){grid-template-areas:"t ls" "c ls"}
+ol.al li:has(>.al-c:not([hidden]),>.al-s)>.al-t{grid-area:t}
+ol.al li:has(>.al-c:not([hidden]),>.al-s)>:is(.al-c,.al-s){grid-area:c}
+ol.al li:has(>.al-c:not([hidden]),>.al-s)>.ls{grid-area:ls;align-self:center}
+/* numéro centré verticalement lui aussi (sur toute la hauteur de la ligne, marges comprises) */
+ol.al li:has(>.al-c:not([hidden]),>.al-s)::before{top:0;bottom:0;display:flex;align-items:center;justify-content:flex-end}
+/* fiche artiste : badges de classement sur leur propre ligne, sous l'album et son lien d'écoute */
+.al-c{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:var(--s-1);margin-top:var(--s-1)}
+.al-c .tag{margin:0}
+.al-c[hidden]{display:none}
+/* sous l'album : artiste (icône de composition), puis pays (discographie de base d'un sous-genre) */
+.al-s{grid-column:1/-1;display:grid;gap:var(--s-0);margin-top:var(--s-1);font-size:var(--t-ui);color:var(--mut)}
+/* liste sans numéros */
+ol.al.plain li{padding-left:var(--s-2)}
+ol.al.plain li::before{content:none}
 /* ---------- carte du monde (#/map) : recherche, carte zoomable (src/app.js, buildMap), boutons de zoom, info au survol ---------- */
 .mapw{margin-top:var(--s-5)}
 /* au-dessus de la carte : pays au hasard à gauche, zoom à droite (hors de la carte, qui n'a pas de cadre) */
@@ -370,19 +465,21 @@ ol.al i{font-size:var(--t-lead);font-weight:var(--fw-semibold);font-style:normal
 /* ---------- mobile : en-tête sur deux lignes, filtres en tiroir, tableaux en fiches ---------- */
 @media (max-width:800px){
   :root{--ctl-h-xs:32px;--ctl-h-sm:36px;--ctl-h-md:44px;--check:var(--check-lg);--map-ratio:3/2;--logo-size:36px}
-  /* deux lignes : marque, classement, carte, langue, thème ; puis filtres, recherche, artiste au hasard */
-  header{display:grid;grid-template-columns:var(--control-h) minmax(0,1fr) auto auto auto auto;gap:var(--s-2) var(--s-1);height:auto;padding:var(--s-3)}
-  header h1{display:block;width:auto;margin:0;grid-area:1/1/2/3;overflow:hidden;font-size:var(--t-title-mob);text-overflow:ellipsis}
+  /* listes d'albums : liens d'écoute sur la ligne de l'album, classements sur toute la largeur */
+  ol.al li:has(>.al-c:not([hidden]),>.al-s){grid-template-areas:"t ls" "c c"}
+  ol.al li:has(>.al-c:not([hidden]),>.al-s)>.ls{align-self:baseline}
+  ol.al li:has(>.al-c:not([hidden]),>.al-s)::before{top:var(--item-p,var(--s-2));bottom:auto;display:block}
+  /* deux lignes : marque, classement, carte, paramètres ; puis filtres, recherche, artiste au hasard */
+  header{display:grid;grid-template-columns:var(--control-h) minmax(0,1fr) auto auto auto;gap:var(--s-2) var(--s-1);height:auto;padding:var(--s-3)}
+  header h1{display:block;width:auto;margin:0;padding:0;grid-area:1/1/2/3;overflow:hidden;font-size:var(--t-title-mob);text-overflow:ellipsis}
   #rank{grid-area:1/3}
   #mapbtn{grid-area:1/4}
-  #rnd{grid-area:2/6}
-  .lsw{grid-area:1/5;justify-self:end;margin-left:var(--s-1)}
-  #theme{grid-area:1/6;justify-self:end}
+  #rnd{grid-area:2/5}
+  .setw{grid-area:1/5;justify-self:end}
   #rnd span,#rank span:not(.star),#mapbtn span,.searchwrap kbd,#burger{display:none}
   /* boutons à icône seule : ronds, comme le thème */
   #rank,#mapbtn,#rnd{width:var(--control-h);padding:0;justify-content:center}
-  .lsw button{padding:0 var(--s-2)}
-  .searchwrap{grid-area:2/2/3/6;max-width:none;margin:0 var(--s-1)}
+  .searchwrap{grid-area:2/2/3/5;max-width:none;margin:0 var(--s-1)}
   #menu{grid-area:2/1;position:relative}
   #menu .badge{position:absolute;top:calc(-1 * var(--s-1));right:calc(-1 * var(--s-1));min-width:var(--s-5);height:var(--s-5);padding:0 var(--s-1);border-radius:var(--r-pill);background:var(--link);color:var(--bg);font:var(--fw-semibold) var(--t-xs)/var(--s-5) var(--txt);text-align:center}
   #menu .badge:empty{display:none}
@@ -390,7 +487,8 @@ ol.al i{font-size:var(--t-lead);font-weight:var(--fw-semibold);font-style:normal
   #q::placeholder{font-size:var(--t-ui)}
   .ms>input{font-size:var(--t-lead)}
   .mob{display:inline-flex}
-  .layout{display:block}
+  .layout{display:flex;flex-direction:column}
+  .layout>main{flex:1}
   aside{position:fixed;top:0;left:0;bottom:0;z-index:var(--z-drawer);width:var(--drawer-w);height:auto;padding:var(--s-4) var(--s-5) 0;background:var(--bg);box-shadow:var(--shadow-drawer);font-size:var(--t-body);transform:translateX(-105%);transition:transform var(--dur)}
   body.nav aside{transform:none}
   .side-foot{background:var(--bg)}
@@ -414,14 +512,19 @@ ol.al i{font-size:var(--t-lead);font-weight:var(--fw-semibold);font-style:normal
   table.wt tr{display:block;margin-bottom:var(--s-2);padding:var(--s-3);border:var(--bw) solid var(--line);border-radius:var(--r-md);background:var(--box)}
   table.wt tr:hover td{background:none}
   table.wt td{display:block;width:auto;padding:var(--s-0) 0;border:0;white-space:normal!important}
+  table.wt.tall td{height:auto}
   table.wt td:empty{display:none}
   table.wt td::before{content:attr(data-l) " : ";color:var(--mut);font-size:var(--t-xs)}
   :root:lang(en) table.wt td::before{content:attr(data-l) ": "}
   table.wt td.n,table.wt td.t,table.rk td.r{display:inline;width:auto}
   table.wt td.n{margin-right:var(--s-2)}
-  table.wt td.n::before,table.wt td.t::before,table.rk td.r::before{content:none}
+  table.wt td.n::before,table.wt td.t::before,table.rk td.r::before,table.wt td.lk::before{content:none}
+  table.wt td.lk{text-align:left;padding-top:var(--s-2)}
   table.wt td.t{font-size:var(--t-lead)}
   table.rk .eq{display:inline;margin-right:var(--s-2)}
+  .tbl:has(>table.rk){margin-inline:0}  /* mobile : cartes dans la largeur de la page */
+  table.rk td.p{width:auto}
+  table.rk td.p{height:auto}
 }
 /* écran moyen : « Carte » et « Artiste au hasard » en icône seule (libellé en infobulle), puis aussi « Classement »
    sous 1 000 px, pour garder la barre sur une ligne */

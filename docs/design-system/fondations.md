@@ -15,8 +15,9 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 
 ## Thèmes
 
-- `color-scheme: light dark` : le thème suit le système. Le bouton lune / soleil de l'en-tête force un thème
-  (`data-theme="light"` ou `"dark"` sur `<html>`, mémorisé dans `localStorage` sous `mi-theme`).
+- `color-scheme: light dark` : le thème suit le système (« Auto », par défaut). Le menu « Paramètres » de l'en-tête
+  force un thème (« Clair », « Sombre » : `data-theme="light"` ou `"dark"` sur `<html>`, mémorisé dans `localStorage`
+  sous `mi-theme` ; « Auto » retire les deux).
 - Chaque couleur neutre est écrite `light-dark(<clair>, <sombre>)`.
 - Un petit script en ligne dans le `<head>` applique le thème mémorisé avant l'affichage, pour éviter un flash.
 - Barre du navigateur (mobile) : deux `<meta name="theme-color">` (`--bg` clair et sombre) suivent le système ;
@@ -36,9 +37,15 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 | `--box` | `#f4f4f7` | `#18181c` | Fonds discrets : infobox, survol des lignes, pastilles d'artistes, bandeau d'accueil |
 | `--tile` | `#ffffff` | `#2a2a31` | Base des cartes de famille en sombre |
 | `--input` | `#fff` | `#1a1a1f` | Fond des champs et des menus flottants |
-| `--link` | `#2b3cf0` | `#9aa5ff` | Liens, focus, cases cochées, badge du bouton Filtres |
-| `--gold` | `#8f6200` | `#f0c050` | Étoile ★ et texte des badges de classement |
+| `--link` | `#4a5068` | `#b4b8c8` | Liens (gris ardoise neutre), focus clavier, cases cochées, badge du bouton Filtres ; vaut `--fc` sur les pages d'une famille, d'un sous-genre ou d'un artiste (`main[data-fam]`), dans chaque sous-genre de la recherche filtrée (`.fres[data-fam]`) et pour l'artiste d'une ligne du classement agrégé (`table.rk td[data-fam]`) |
+| `--gold` | `#8f6200` | `#f0c050` | Étoile des albums classés et texte des badges de classement |
 | `--goldbg` | `#fff4d6` | `#3a2e10` | Fond des badges de classement et du bandeau « Filtres actifs » |
+| `--svc-tidal` / `-ink` | `#000000` / `#ffffff` | `#ffffff` / `#000000` | Lien d'écoute Tidal (fond / texte) |
+| `--svc-spotify` / `-ink` | `#1ed760` / `#000000` | idem | Lien d'écoute Spotify |
+| `--svc-youtube` / `-ink` | `#ff0033` / `#ffffff` | idem | Lien d'écoute YouTube Music |
+| `--svc-apple` / `-ink` | `#fa2d48` / `#ffffff` | idem | Lien d'écoute Apple Music |
+| `--svc-amazon` / `-ink` | `#34dde6` / `#000000` | idem | Lien d'écoute Amazon Music |
+| `--svc-deezer` / `-ink` | `#a238ff` / `#ffffff` | idem | Lien d'écoute Deezer |
 | `--f-f` | `#b0279f` | `#f08ae0` | Icône féminin, cœur du pied de page |
 | `--f-m` | `#2f63b0` | `#8cb4f0` | Icône masculin |
 | `--f-n` | `#18866a` | `#6fd6b4` | Icône non binaire |
@@ -79,7 +86,7 @@ classement) sont déclarées dans le `:root` de `src/style.css`. Aucun attribut 
 | `--on-fs` | Couleur du texte posé sur l'aplat : `--on-fc` (blanc) ou `--ink` (encre) |
 | `--fc` | `light-dark(--fcl, --fcd)` : titres de cartes, numéros d'albums, filets épais des bandeaux |
 | `--fs` | `light-dark(--fsl, --fsd)` : bandeau des cartes de famille, légende de l'infobox |
-| `--tint` | Fond teinté des bandeaux de page : `--mix-tint` (11 %) de la couleur dans `--bg` ; cartes en sombre : `--mix-tile` (12 %) dans `--tile` |
+| `--tint` | Fond teinté des bandeaux de famille, sous-genre et artiste (`.ph.fam`) : `--mix-tint` (11 %) de la couleur dans `--bg` ; cartes en sombre : `--mix-tile` (12 %) dans `--tile` |
 
 **Calcul des couleurs vives** (`vivid()`, `solid()`) :
 - texte et filets : clarté 0,49 en clair, 0,75 en sombre, avec la chroma la plus forte que l'écran sRGB affiche
@@ -93,8 +100,10 @@ classement) sont déclarées dans le `:root` de `src/style.css`. Aucun attribut 
   beige (musique classique : aplat blanc cassé sous texte foncé `--ink`, texte et filets taupe). L'aplat noir s'éclaircit
   un peu en thème sombre.
 
-**Filet arc-en-ciel** (`--rainbow`, valeur par défaut dans `:root`, remplacée par la feuille générée) : dégradé horizontal des couleurs vives des familles
-(clarté 0,66), rangées par teinte à partir du rouge, sous le bandeau d'accueil. Les familles à ton n'y figurent pas.
+**Filet arc-en-ciel** (`--rainbow`, calculé par la feuille générée et recopié dans `:root` pour la page 404, égalité
+vérifiée par un test d'interface) : dégradé horizontal des couleurs vives des familles (clarté 0,66), rangées par teinte
+à partir du rouge, sous le bandeau d'accueil et les bandeaux de page hors familles, sous-genres et artistes (avec le
+fond `--box`). Les familles à ton n'y figurent pas.
 
 **Organisation à l'accueil** (`FAM_COLS`) : trois colonnes fixes de sept familles, chacune dans une gamme :
 1. rouge vers violet : guitares et musiques afro-américaines ;
@@ -188,20 +197,22 @@ Licences : `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`, `OFL-Righ
 |---|---|
 | `h2` (titre de page) | Archivo 800, `--t-2xl`, `--lh-tight`, `--tr-display` |
 | `h3` (section) | Archivo 700, `--t-lg`, `--lh-snug`, `--tr-title`, marge haute `--s-7` ; un `<small>` éventuel en Inter 400 `--t-ui` `--mut` |
-| Titre du site | Righteous 400 (`--brand-font`), `--t-brand` (28 px), interligne 1, sur deux lignes, vinyle `--logo-size` (52 px) ; en-tête de 80 px ; version au survol (`title`) |
+| Titre du site | Righteous 400 (`--brand-font`), `--t-brand` (30 px), interligne 1, sur deux lignes, vinyle `--logo-size` (56 px), aligné à gauche sur le contenu de la colonne des filtres (marge `--s-6`) ; en-tête de 80 px |
 | `p.lead` (chapeau) | `--t-lead`, `--text-w` (72 caractères) de large au plus |
 | Titre de groupe | Inter 600 `--t-sm` : libellés des filtres (`--fg`), en-têtes de tableau et sous-titres d'infobox (`--mut`) |
 | `.sub-t`, `.hat` (sous-titre, introduction de liste) | `--t-ui`, `--mut` |
 | `.crumb` (fil d'Ariane) | `--t-sm`, `--mut`, liens de même couleur |
 | `.meta`, `.empty` | `--mut` |
 | Corps | Inter `--t-body` / `--lh-body`, couleur `--fg` |
-| Liens | `--link`, sans soulignement ; soulignés au survol (décalage `--underline-offset`, 3 px) |
+| Liens | `--link` (couleur de la famille sur ses pages et pour les artistes du classement, gris ardoise ailleurs), sans soulignement ; soulignés au survol (décalage `--underline-offset`, 3 px) |
 
 ## Espacements (pas de 4 px)
 
-| `--s-0` | `--s-1` | `--s-2` | `--s-3` | `--s-4` | `--s-5` | `--s-6` | `--s-7` | `--s-8` | `--s-9` |
-|---|---|---|---|---|---|---|---|---|---|
-| 2 px | 4 px | 8 px | 12 px | 16 px | 20 px | 24 px | 32 px | 40 px | 48 px |
+| `--s-0` | `--s-1` | `--s-2` | `--s-3` | `--s-4` | `--s-5` | `--s-6` | `--s-7` | `--s-9` |
+|---|---|---|---|---|---|---|---|---|
+| 2 px | 4 px | 8 px | 12 px | 16 px | 20 px | 24 px | 32 px | 48 px |
+
+(`--s-8`, 40 px, retiré : plus utilisé depuis que la marge sous le pied de page est passée à `--s-5`.)
 
 Marge latérale du contenu : `--gutter` = `clamp(16px, 3vw, 40px)`. Marge haute du bandeau d'accueil : `--hero-pad` =
 `clamp(--s-6, 3,5 vw, --s-9)`.
@@ -219,14 +230,15 @@ Marge latérale du contenu : `--gutter` = `clamp(16px, 3vw, 40px)`. Marge haute 
 | `--bw-accent` | 4 px | Filet de couleur sous les bandeaux de page et d'accueil |
 | `--shadow-pop` | `0 10px 30px`, `--shade` à 13 % | Menus flottants |
 | `--shadow-drawer` | `2px 0 24px`, `--shade` à 27 % | Tiroir des filtres (mobile) |
-| `--ring` | halo de 4 px, `--link` à 22 % | Focus des champs de saisie |
+| `--ring` | halo de 4 px, `--fg` à 8 % | Focus des champs de saisie |
+| `--row-hover` | `--fg` à 4 % | Fond d'une ligne d'album survolée (`ol.al`) |
 | `--focus-offset` | 2 px | Décalage du contour de focus |
 | `--underline-offset` | 3 px | Décalage du soulignement des liens |
 | `--o-dim` | 0,4 | Opacité d'un élément atténué (`.dim`) |
 | `--o-soft` | 0,7 | Opacité de la croix des sélections (1 au survol) |
 
 Focus clavier (`:focus-visible`) : contour `--bw-strong` en `--link`, décalé de `--focus-offset`. Les champs utilisent à la place
-une bordure `--link` et le halo `--ring`.
+une bordure multicolore (`--rainbow` sous une bordure transparente) et le halo gris `--ring`.
 
 ## Dimensions
 
@@ -241,11 +253,16 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--control-h` | 40 px (`--ctl-h-md`) | 44 px | Hauteur par défaut des boutons et champs ordinaires |
 | `--control-h-lg` | 48 px (`--ctl-h-lg`) | 48 px | Champ de recherche principal |
 | `--icon` | 20 px (`--icon-md`) | 20 px | Icônes des boutons et de la loupe |
-| `--logo-size` | 28 px | 28 px | Logo devant le titre |
+| `--logo-size` | 56 px | 36 px | Logo devant le titre |
 | `--check` | 16 px (`--check-md`) | 20 px (`--check-lg`) | Cases à cocher |
 | `--header-h` | 80 px | (hauteur automatique) | Hauteur de l'en-tête |
 | `--side-w` | 260 px | (tiroir) | Largeur de la colonne des filtres |
 | `--infobox-w` | 300 px | 100 % | Largeur de l'infobox |
+| `--set-w` | 288 px | 288 px | Menu « Paramètres », même largeur dans toutes les langues (la plus longue, l'espagnol, sur une ligne par réglage) |
+| `--rk-pos-w` | 30 em | (cartes) | Colonne « Positions dans les classements » du classement agrégé |
+| `--rk-pos-lines` | 3 | (cartes) | Hauteur minimale d'une ligne du classement agrégé, en lignes de positions |
+| `--wt-lines` | 2 | (cartes) | Hauteur minimale d'une ligne des tableaux d'artistes et de sous-genres, en lignes de texte |
+| `--rk-bleed` | −½ `--gutter` | 0 | Débord du classement agrégé dans les marges de la page |
 | `--search-w` | 720 px | (pleine largeur) | Largeur maximale de la recherche |
 | `--col-min` | 340 px | (une colonne) | Largeur minimale d'une colonne de cartes à l'accueil |
 | `--text-w` | 72 ch | 72 ch | Largeur maximale d'un chapeau |
@@ -257,6 +274,7 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--chev`, `--chev-gap`, `--chev-bw`, `--chev-rot` | 6 px, 5 px, 1,6 px, 45° | idem | Chevron de l'arbre des styles : taille, marge, trait, angle (fermé : `-45°`, ouvert : `45°`) |
 | `--clip-lines` | 2 | idem | Lignes visibles d'un bloc coupé `.clip` fermé |
 | `--sx-size`, `--sx-shift` | 1 em, −0,14 em | idem | Icône de composition : hauteur et décalage vertical |
+| `--star-shift` | −0,22 em | idem | Étoile des albums classés dans le texte : décalage vertical (centrée à l'œil sur « Titre (année) ») |
 | `--dur` | 0,2 s | 0,2 s | Durée des transitions (chevrons, tiroir) |
 
 ## Empilement (z-index)
@@ -287,8 +305,9 @@ Les transitions sont coupées quand le système demande moins d'animations (`pre
   (les deux côte à côte), non binaire (cercle et trait, `--f-n`), non vérifiée (point d'interrogation, `--f-u`). Toujours en SVG, jamais en caractères Unicode, pour
   l'alignement.
 - **Boutons** : SVG au trait (`stroke-width` 2 à 2,4, extrémités arrondies) en `currentColor` : menu, loupe, dé
-  (« Artiste au hasard »), lune / soleil, filtres, copier, coche, croix.
-- **Étoile** ★ : caractère texte en `--gold`, marque des albums classés.
+  (« Artiste au hasard »), étoile (« Classement des albums »), roue dentée (« Paramètres »), filtres, copier, coche, croix.
+- **Étoile** (`ICO_STAR` dans `app.js`) : SVG au trait comme les autres icônes, en `--gold` (`.star`), marque des
+  albums classés ; dans le texte, taille et ligne de base des icônes de composition (`--sx-size`, `--sx-shift`).
 - **Chevron** des familles dans les filtres : petit angle dessiné en CSS (bordure), qui pivote à l'ouverture.
 
 ## Logo

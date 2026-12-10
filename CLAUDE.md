@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-Site statique de découverte musicale, multilingue (anglais et français aujourd'hui). Usage : README.md ; données (format des seeds,
+Site statique de découverte musicale, multilingue (anglais, espagnol et français aujourd'hui). Usage : README.md ; données (format des seeds,
 conventions, sources, classement, rapports, procédures) : `docs/donnees.md` ; interface : `docs/design-system/` ;
 langues : `docs/langues.md`.
 Mettre ces documents à jour avec le code.
@@ -49,7 +49,8 @@ Mettre ces documents à jour avec le code.
   l'entrée dans `lists` de `main()`, puis l'identifiant dans `CHART_LISTS` (et `CHART_WEIGHT` si liste de genre ;
   la liste des meilleures ventes compte comme un classement normal, par choix de l'utilisateur) de `build.py`.
 - `scripts/enrich.py` : MusicBrainz (lent : limite de débit, beaucoup de 503 ; `MB_GAP`, `MB_SCOPE`). Étapes :
-  `mb mbrg export mbdisc`. Un échec réseau lève `NetworkError` et n'est jamais mis en cache (seuls une réponse ou un
+  `mb mbrg export mbdisc wiki` (`wiki` : articles Wikipédia des artistes par Wikidata, après `export`,
+  requêtes SPARQL en POST ; `data/cache/wikidata.json`, servis par langue dans `assets/i18n/<code>.js`). Un échec réseau lève `NetworkError` et n'est jamais mis en cache (seuls une réponse ou un
   404 le sont) ; `--retry-empty` redemande les entrées vides. Un homonyme mal choisi se corrige par `"mbid"`
   (identifiant imposé, ou `null`) dans `data/overrides.json` ; `[groupe]` / `[solo]` des seeds priment sur le type
   MusicBrainz. ListenBrainz n'est pas utilisé (jeton requis, choix de l'utilisateur) : ne pas le proposer. Le lancer en tâche de fond ; il est incrémental.
@@ -113,7 +114,7 @@ ne pas oublier :
   de « Musica Incognita » : à retélécharger avec `text=` si le nom change) (`src/static/assets/fonts/*.woff2`, `@font-face` en tête de `src/style.css`,
   licence OFL) : pas de Google Fonts ni d'autre requête vers un tiers. Une graisse ou un alphabet en plus se
   télécharge depuis l'API Google Fonts (CSS2, agent utilisateur générique) et s'ajoute aux `@font-face`.
-- Numéro de version x.y.z au survol du nom du site (`#brand`, attribut `title`) et sous le titre de « À propos », calculé par `site_version()`
+- Numéro de version x.y.z dans le menu « Paramètres » (`#setver`), calculé par `site_version()`
   dans `build.py` (`stats.version`) : x.y = dernier tag git `vX.Y.0` (v1.0.0 = passage sur GitHub Pages), z = commits
   depuis ce tag. Nouvelle fonctionnalité notable : tag annoté `vX.(Y+1).0` sur son commit, poussé (`git push origin <tag>`).
 - Icônes de composition en SVG (`ICO`), pas en caractères Unicode (alignement).
@@ -129,14 +130,14 @@ ne pas oublier :
   l'original est gardé dans `.src`. Seule la langue choisie est chargée (`assets/i18n/<code>.js`), les autres au changement.
   Langue (`src/lang.js`) : `?lang=`, sinon `localStorage` (`mi-lang`), sinon navigateur, sinon la langue par défaut (anglais). Pas de rechargement au changement.
   Tout nouveau texte ou sous-genre doit avoir sa traduction dans chaque langue (`check.py` le vérifie). Tester avec
-  `--accept-lang=fr-FR` et `en-US`.
+  `--accept-lang=fr-FR`, `es-ES` et `en-US`.
 - Tests unitaires : `tests/` (lecture des seeds, classement agrégé, albums affichés, base compacte, API, cache de
   `enrich.py`), lancés
   par `check.py` (aussi en CI) ou seuls : `python3 -m unittest discover -s tests`. Un bug corrigé dans `build.py` y
   reçoit un test.
 - Tests d'interface : `tests/navigateur/` (Playwright, `unittest` ; outils communs dans `commun.py` : site servi par
   `scripts/server.py`, page neuve par test, échec sur toute erreur JavaScript). Navigation et historique, anciens liens,
-  filtres, listes à choix multiples, recherche (ARIA), langues (chargement, pluriels), thème, tiroir mobile, colonne des filtres, carte du monde. Pas de `__init__.py` : la
+  filtres, listes à choix multiples, recherche (ARIA), langues (chargement, pluriels), thème, bouton « Écouter », tiroir mobile, colonne des filtres, carte du monde. Pas de `__init__.py` : la
   découverte des tests unitaires ne les parcourt pas. Lancés par `check.py` et par GitHub Actions avant chaque
   publication (un échec bloque la publication), ou seuls : `python3 -m unittest discover -s tests/navigateur` (site
   construit au préalable). Version épinglée dans `tests/navigateur/requirements.txt` ; installation locale :
@@ -161,5 +162,5 @@ ne pas oublier :
 
 ## Préférences de l'utilisateur
 
-- Interface multilingue (anglais par défaut, français ; d'autres langues prévues), le site doit rester pensé pour X langues ; seeds, code et commits en français. Pas de notes ni d'explication de calcul sur la page du classement agrégé.
+- Interface multilingue (anglais par défaut, espagnol, français ; d'autres langues prévues), le site doit rester pensé pour X langues ; seeds, code et commits en français. Pas de notes ni d'explication de calcul sur la page du classement agrégé.
 - Commits en français, un par changement, après reconstruction.

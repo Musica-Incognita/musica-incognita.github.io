@@ -50,7 +50,7 @@ def body(I):
     H.append(row('Tailles', ''.join(f'<label class="chk sz-{z} row"><input type="checkbox" checked> {z}</label>' for z in S)))
     H.append('<h3>Pastilles <small>· .pill</small></h3>')
     for v, lab in [('', 'Neutre'), ('soft', 'Douce · .soft'), ('solid', 'Pleine · .solid'), ('gold', 'Or · .gold'), ('fam', 'Famille · .fam')]:
-        H.append(row(lab, ''.join(f'<span class="pill {v} sz-{z}">{"★ " if v == "gold" else ""}Pastille {z}</span>' for z in S)))
+        H.append(row(lab, ''.join(f'<span class="pill {v} sz-{z}">{'<span class="star"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2l2.7 5.5 6.1.9-4.4 4.3 1 6.1L12 17.1 6.6 20l1-6.1-4.4-4.3 6.1-.9z"/></svg></span> ' if v == "gold" else ""}Pastille {z}</span>' for z in S)))
     H.append(row('Lien (inversé au survol)', ''.join(f'<a class="pill sz-{z}" href="#">Spotify</a>' for z in S)))
     H.append('<h3>Icônes <small>· .icon</small></h3>')
     H.append(row('Tailles', ''.join(I["menu"].replace('<svg ', f'<svg class="icon sz-{z}" ', 1) for z in S)))
@@ -76,7 +76,7 @@ def write(dest, css_version=""):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Catalogue des composants — Musica Incognita</title>
+<title>Catalogue des composants - Musica Incognita</title>
 <link rel="icon" href="../../assets/logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../../assets/app.css{"?v=" + css_version if css_version else ""}">
 <link rel="stylesheet" href="catalogue.css">
@@ -86,7 +86,7 @@ def write(dest, css_version=""):
 <main><div class="w">
 <div class="ph"><div class="crumb"><a href="../../index.html">Musica Incognita</a> › Design system</div><h2>Catalogue des composants</h2><div class="sub-t">Tous les composants dans toutes les tailles et variantes · thème selon le système</div></div>
 {body(icons())}
-<div class="foot">Musica Incognita — design system</div>
+<div class="foot">Musica Incognita - design system</div>
 </div></main>
 </body>
 </html>

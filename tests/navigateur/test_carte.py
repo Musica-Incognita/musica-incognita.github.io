@@ -72,10 +72,24 @@ class Carte(PageTest):
         p.wait_for_function(f"scrollY > {y0}")
         self.assertAlmostEqual(self.vb_width(), monde, delta=1)
         expect(p.locator(".map-hint")).to_have_class(re.compile(r"\bshow\b"))
+        # la page a défilé : souris replacée au centre de la carte (sa position dépend de la longueur de la page)
+        box = p.locator(".map").bounding_box()
+        p.mouse.move(box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
         p.keyboard.down("Control")
         p.mouse.wheel(0, -300)
         p.keyboard.up("Control")
         self.assertLess(self.vb_width(), monde)
+
+    def test_zoom_plafonne_a_cinq_clics(self):
+        # chaque clic sur + double le zoom, jusqu'à × 32 : le sixième ne change plus rien
+        p = self.page
+        self.open_map()
+        plus, largeurs = p.locator('.map-z [data-z="2"]'), [self.vb_width()]
+        for _ in range(6):
+            plus.click()
+            largeurs.append(self.vb_width())
+        self.assertAlmostEqual(largeurs[0] / largeurs[5], 32, delta=0.5)
+        self.assertAlmostEqual(largeurs[6], largeurs[5], delta=0.01)
 
     def test_clic_droit_ne_choisit_pas(self):
         # régression : un clic droit (ou du milieu) sur un pays l'ajoutait au filtre

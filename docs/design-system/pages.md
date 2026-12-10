@@ -18,31 +18,35 @@ Capture : [web-accueil.png](captures/web-accueil.png), [web-accueil-sombre.png](
 
 ## Recherche filtrée (accueil avec filtres)
 1. Titre « Recherche filtrée » et résumé des filtres avec le nombre d'artistes.
-2. Pour chaque sous-genre concerné : `h3` (sous-genre · famille) puis tableau d'artistes.
+2. Pour chaque sous-genre concerné, un bloc `.fres[data-fam]` (liens dans la couleur de sa famille) : `h3`
+   (sous-genre · famille) puis tableau d'artistes.
 
 Capture : [web-filtres.png](captures/web-filtres.png).
 
 ## Famille `#/f/<famille>`
-1. Bandeau `.ph` : fil d'Ariane, nom, « Portail · N sous-genres · N artistes ».
+1. Bandeau `.ph` : fil d'Ariane, nom, « N sous-genres · N artistes · N albums » (albums affichés de ses artistes).
 2. Chapeau coupé à deux lignes : liste des sous-genres.
-3. « Artistes les plus populaires » : tableau des 25 premiers, colonne Sous-genre.
-4. « Albums les plus cités par la critique » : liste numérotée de 10 albums avec badges de classement.
+3. « Artistes clés » : tableau des 25 premiers, colonne Sous-genre, sans colonne de numéro.
+4. « Albums les plus cités par la critique » : liste numérotée de 10 albums (album - artiste, liens d'écoute en fin
+   de ligne), badges de classement visibles sur une deuxième ligne `.al-c`.
 5. « Sous-genres » : tableau (sous-genre, période, description, artistes clés).
 
 Capture : [web-famille.png](captures/web-famille.png).
 
 ## Sous-genre `#/g/<sous-genre>`
-1. Bandeau `.ph` : fil d'Ariane, nom, « Sous-genre · famille ».
+1. Bandeau `.ph` : fil d'Ariane, nom (sans sous-titre : la famille est dans le fil d'Ariane).
 2. Infobox : famille, période, origines (3 pays), nombre d'artistes, composition, sous-genres voisins.
-3. Chapeau : nom en gras, période, description.
-4. « Discographie de base » : introduction `.hat` et liste numérotée de 8 albums (un par artiste).
-5. « Artistes incontournables » : tableau d'artistes (avec « N/M avec les filtres » si besoin).
-6. « Voir aussi » : les autres sous-genres de la famille.
+3. Chapeau `p.lead.wide` (toute la largeur disponible) : nom en gras, période, description.
+4. « Discographie de base » (avec « N/M avec les filtres » si besoin) : introduction `.hat` et liste sans numéros
+   (`ol.al.plain`) d'un album par artiste, pour tous les artistes du sous-genre (pas de tableau d'artistes : il
+   répétait ces albums) ; puis `.al-s` : artiste (icône de composition), pays en dessous ;
+   liens d'écoute centrés verticalement.
+5. « Voir aussi » : les autres sous-genres de la famille.
 
 Capture : [web-sous-genre.png](captures/web-sous-genre.png), [mobile-sous-genre.png](captures/mobile-sous-genre.png).
 
 ## Artiste `#/a/<artiste>`
-1. Bandeau `.ph` : fil d'Ariane (accueil › famille › sous-genre › artiste), nom, « Fiche artiste ».
+1. Bandeau `.ph` : fil d'Ariane (accueil › famille › sous-genre › artiste), nom (sans sous-titre).
 2. Infobox : informations générales (origine, type, composition, actif depuis / naissance, genres, famille).
 3. Chapeau : « X est un groupe (pays), figure de la scène … ».
 4. « Par où commencer » : liste numérotée des albums (1 à 5 selon la discographie et les classements ; tous ceux du classement agrégé, jusqu'à 8).
@@ -53,8 +57,11 @@ Capture : [web-artiste.png](captures/web-artiste.png), [web-artiste-sombre.png](
 
 ## Classement agrégé `#/classements`
 1. Bandeau `.ph` : fil d'Ariane, « Classement agrégé des albums », phrase listant les classements utilisés.
-2. Tableau `table.rk` : rang, album (titre, année, liens d'écoute), artiste, positions dans les classements.
-3. En bas à droite (`.more.end`) : compteur « 100 sur 598 », puis bouton « Afficher les 100 suivants ».
+2. Tableau `table.rk` : rang, album (titre, année), artiste (lien dans la couleur de sa famille, `td[data-fam]`), positions dans les classements, liens d'écoute dans une
+   colonne à part en fin de ligne (`td.lk`), positions séparées par des virgules dans une colonne resserrée
+   (`--rk-pos-w`, 30 em) ; toutes les lignes à la hauteur de trois
+   lignes de positions (`--rk-pos-lines`), titre de l'album en `--t-md` ; tableau élargi d'une demi-gouttière de chaque côté (sauf mobile) ; ligne survolée teintée (`--row-hover`, comme tous les `table.wt`).
+3. En bas à droite (`.more.end`) : bouton « Afficher les 100 suivants » (sans compteur).
 
 Aucune note ni explication du calcul sur cette page, par choix éditorial.
 
@@ -63,7 +70,7 @@ Capture : [web-classement.png](captures/web-classement.png), [mobile-classement.
 ## Carte du monde `#/map` (`/map/`)
 1. Bandeau `.ph` : fil d'Ariane, « Carte du monde », mode d'emploi (clic, Ctrl + molette ou pincement, glisser, champ « Pays »).
 2. Barre `.map-bar` : « Pays au hasard » (parmi les pays qui ont des artistes avec les autres filtres ; remplace les pays
-   choisis) et zoom (`.map-z` : +, −, monde entier).
+   choisis) et zoom (`.map-z` : +, −, monde entier ; + double le zoom, jusqu'à × 32).
 3. Carte `.map-frame` sans fond ni contour (la mer est la page, bords estompés par un masque quand on zoome) : SVG
    construit une fois par langue depuis `assets/world.js` (chargé à la première visite), zoom et position gardés d'un
    rendu à l'autre. Pays colorés en sept niveaux selon le nombre d'artistes (`MAP_STEPS` : 1, 5, 10, 25, 50, 100, 500+ ;
@@ -79,13 +86,13 @@ Capture : [web-classement.png](captures/web-classement.png), [mobile-classement.
    rangées puis « Afficher les N autres » (`data-rows="3"`).
 
 ## À propos `#/a-propos`
-1. Bandeau `.ph` : fil d'Ariane, « À propos », « Sources et licences · Version x.y.z ». Introduction `.lead.wide`
+1. Bandeau `.ph` : fil d'Ariane, « À propos » (sans sous-titre). Introduction `.lead.wide`
    sur toute la largeur.
 2. Paragraphe `p.lead` présentant le projet (chiffres tirés de la base).
 3. Tableaux `table.wt` : sources (MusicBrainz, Wikipédia, gueuleuses.com, liens d'écoute), classements d'albums (lien
    vers chaque liste, adresse dans `CHART_URL` de `scripts/build.py`), licences.
 
-Liens vers cette page : pied de page de toutes les pages (`.foot-nav`) et note du bandeau d'accueil. Numéro de version au survol du nom du site dans l'en-tête (« Musica Incognita · Version x.y.z » : `stats.version`, calculé par `site_version()` dans `build.py` à partir des tags git). Pas
+Liens vers cette page : pied de page de toutes les pages (`.foot-nav`) et menu « Paramètres ». Numéro de version dans le menu « Paramètres » (« Version x.y.z » : `stats.version`, calculé par `site_version()` dans `build.py` à partir des tags git). Pas
 d'explication du calcul du classement ici non plus.
 
 ## API `#/api` (`/api/`)
@@ -101,5 +108,5 @@ le pied de page (`.foot-nav`).
 ## Page introuvable
 - Ancien lien `#/a/…` vers un identifiant absent de la base : message `.empty` « Page introuvable. » et lien de retour à l'accueil.
 - Adresse inexistante sur le serveur : `404.html` de GitHub Pages (source `src/404.html`, écrite dans `_site/` par `build.py`, chemins
-  absolus), avec l'en-tête réduit au titre, un bandeau `.ph` dans la langue choisie (textes de chaque langue inclus par `build.py`), un bouton `.btn.solid` vers l'accueil et le
-  pied de page.
+  absolus), avec l'en-tête réduit au titre, un bandeau `.ph` dans la langue choisie (textes de chaque langue inclus par `build.py`), un bouton `.btn.solid` vers l'accueil (textes et bouton
+  centrés) et le même pied de page que le site, collé au bas de l'écran.

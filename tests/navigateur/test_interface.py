@@ -1,4 +1,4 @@
-"""En-tête et colonne : langue, thème, au hasard, retour à l'accueil, colonne repliable, titres d'onglet."""
+"""En-tête et colonne : menu « Paramètres » (langue, thème), au hasard, retour à l'accueil, colonne repliable, titres d'onglet."""
 import re
 import unittest
 
@@ -12,7 +12,7 @@ class Interface(PageTest):
         expect(p.locator("html")).to_have_attribute("lang", "fr")
         expect(p.locator("#rank")).to_contain_text("Classement des albums")
         self.mark()
-        p.click('.lsw button[data-l="en"]')
+        self.choose_lang("en")
         expect(p.locator("html")).to_have_attribute("lang", "en")
         expect(p.locator("#rank")).to_contain_text("Album ranking")
         expect(p.locator("#main h3").first).to_have_text("Where to start")
@@ -25,25 +25,104 @@ class Interface(PageTest):
     def test_langue_de_l_adresse_tenue_a_jour(self):
         p = self.page
         self.open("/classements/?lang=fr")
-        p.click('.lsw button[data-l="en"]')
+        self.choose_lang("en")
         expect(p).to_have_url(re.compile(r"/classements/\?lang=en$"))
-        expect(p).to_have_title("Album ranking — Musica Incognita")
+        expect(p).to_have_title("Album ranking - Musica Incognita")
 
     def test_theme_choisi_et_barre_du_navigateur(self):
         # régression : les <meta name="theme-color"> restaient celles du système après un choix au bouton
         p, html = self.page, self.page.locator("html")
         metas = p.locator('meta[name="theme-color"]')
+        theme = lambda t: p.locator(f'#themesw button[data-t="{t}"]')
         self.open("/?lang=fr")
         self.assertEqual(metas.evaluate_all("l => l.map(m => m.content)"), ["#ffffff", "#121214"])
-        p.click("#theme")
+        self.settings()
+        expect(theme("auto")).to_have_attribute("aria-pressed", "true")
+        theme("dark").click()
         expect(html).to_have_attribute("data-theme", "dark")
         self.assertEqual(metas.evaluate_all("l => l.map(m => m.content)"), ["#121214", "#121214"])
-        expect(p.locator("#theme")).to_have_attribute("aria-label", "Passer en mode jour")
+        expect(theme("dark")).to_have_attribute("aria-pressed", "true")
         p.reload()
         expect(html).to_have_attribute("data-theme", "dark")
-        p.click("#theme")
+        self.settings()
+        theme("light").click()
         expect(html).to_have_attribute("data-theme", "light")
         self.assertEqual(metas.evaluate_all("l => l.map(m => m.content)"), ["#ffffff", "#ffffff"])
+        # automatique : plus de thème imposé ni mémorisé, les couleurs du système reviennent
+        theme("auto").click()
+        expect(html).not_to_have_attribute("data-theme", re.compile("."))
+        self.assertEqual(metas.evaluate_all("l => l.map(m => m.content)"), ["#ffffff", "#121214"])
+        self.assertIsNone(p.evaluate("localStorage.getItem('mi-theme')"))
+
+    def test_filet_multicolore_recopie(self):
+        # --rainbow est calculé par app.js depuis les couleurs des familles et recopié dans le :root de style.css pour la
+        # page 404 (sans app.js) : les deux doivent rester égaux
+        p = self.page
+        self.open("/")
+        css = p.evaluate("fetch([...document.styleSheets].find(s => s.href && s.href.includes('app.css')).href).then(r => r.text())")
+        recopie = re.search(r"--rainbow:([^;]+);", css).group(1)
+        calcule = re.search(r"--rainbow:([^}]+)\}", p.evaluate("document.getElementById('fam-colors').textContent")).group(1)
+        self.assertEqual(recopie, calcule)
+
+    def test_bandeau_aux_couleurs_de_l_accueil_sauf_familles(self):
+        p = self.page
+        for path, fam in (("/classements/", False), ("/map/", False), ("/a-propos/", False), ("/f/rock/", True),
+                          ("/g/british-invasion/", True), ("/a/the-beatles/", True)):
+            self.open(path + "?lang=fr")
+            self.assertEqual(p.locator(".ph").evaluate("e => e.classList.contains('fam')"), fam, path)
+        p.goto(self.base + "/inexistant/")  # page 404, sans app.js
+        self.assertEqual(p.locator(".ph").evaluate("e => getComputedStyle(e).borderImageSource.startsWith('linear-gradient')"), True)
+
+    def test_menu_parametres(self):
+        p, menu, btn = self.page, self.page.locator("#setmenu"), self.page.locator("#settings")
+        self.open("/?lang=fr")
+        expect(menu).to_be_hidden()
+        expect(btn).to_have_attribute("aria-label", "Paramètres")
+        btn.click()
+        expect(menu).to_be_visible()
+        expect(btn).to_have_attribute("aria-expanded", "true")
+        expect(p.locator("#set-title")).to_have_text("Paramètres")
+        expect(menu).to_have_attribute("aria-labelledby", "set-title")
+        # un choix ne le ferme pas (plusieurs réglages à la suite) ; Échap le ferme et rend la main au bouton
+        self.choose_lang("en")
+        expect(menu).to_be_visible()
+        expect(btn).to_have_attribute("aria-label", "Settings")
+        p.keyboard.press("Escape")
+        expect(menu).to_be_hidden()
+        expect(btn).to_be_focused()
+        expect(btn).to_have_attribute("aria-expanded", "false")
+        # un clic ailleurs le ferme
+        btn.click()
+        p.click("#main h1, #main h2")
+        expect(menu).to_be_hidden()
+        # numéro de version, et « À propos » qui ferme le menu en changeant de page
+        btn.click()
+        expect(p.locator("#setver")).to_have_text(re.compile(r"^Version \d+\.\d+\.\d+$"))
+        p.click("#setmenu a")
+        expect(p).to_have_url(re.compile(r"/a-propos/"))
+        expect(menu).to_be_hidden()
+        # au clavier : Entrée l'ouvre et met le focus sur le réglage actif
+        btn.focus()
+        p.keyboard.press("Enter")
+        expect(p.locator('#themesw button[data-t="auto"]')).to_be_focused()
+
+    def test_etoile_affiche_les_classements_de_l_album(self):
+        p = self.page
+        self.open("/a/the-beatles/?lang=fr")
+        etoile, ligne = p.locator("ol.al button.star").first, p.locator("ol.al .al-c").first
+        # classements masqués au départ ; noms des classements au survol de l'étoile
+        expect(ligne).to_be_hidden()
+        expect(etoile).to_have_attribute("aria-expanded", "false")
+        self.assertIn("Rolling Stone", etoile.get_attribute("title"))
+        etoile.click()
+        expect(ligne).to_be_visible()
+        expect(ligne.locator(".tag.c").first).to_be_visible()
+        expect(etoile).to_have_attribute("aria-expanded", "true")
+        expect(etoile).to_have_attribute("aria-label", "Masquer les classements de l’album")
+        # les autres albums restent repliés ; second clic : masqués
+        expect(p.locator("ol.al .al-c").nth(1)).to_be_hidden()
+        etoile.click()
+        expect(ligne).to_be_hidden()
 
     def test_au_hasard_sans_les_filtres(self):
         p = self.page
@@ -79,9 +158,9 @@ class Interface(PageTest):
         expect(p.locator("#fCountry")).to_be_visible()
 
     def test_titres_d_onglet(self):
-        for path, title in (("/?lang=fr", "Musica Incognita"), ("/classements/?lang=fr", "Classement des albums — Musica Incognita"),
-                            ("/a-propos/?lang=fr", "À propos — Musica Incognita"), ("/api/?lang=en", "API — Musica Incognita"),
-                            ("/f/rock/?lang=en", "Rock — Musica Incognita"), ("/?lang=en&sex=n", "Filtered search — Musica Incognita")):
+        for path, title in (("/?lang=fr", "Musica Incognita"), ("/classements/?lang=fr", "Classement des albums - Musica Incognita"),
+                            ("/a-propos/?lang=fr", "À propos - Musica Incognita"), ("/api/?lang=en", "API - Musica Incognita"),
+                            ("/f/rock/?lang=en", "Rock - Musica Incognita"), ("/?lang=en&sex=n", "Filtered search - Musica Incognita")):
             with self.subTest(path=path):
                 self.open(path)
                 expect(self.page).to_have_title(title)

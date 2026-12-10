@@ -17,7 +17,7 @@ class Navigation(PageTest):
         expect(p).to_have_url(re.compile(r"/g/british-invasion/\?lang=fr$"))
         p.click('#main a[href="/a/the-beatles/"]')
         expect(self.h2()).to_have_text("The Beatles")
-        expect(p).to_have_title("The Beatles — Musica Incognita")
+        expect(p).to_have_title("The Beatles - Musica Incognita")
         # le focus passe au titre de la nouvelle page (clavier, lecteur d'écran)
         self.assertEqual(self.js("document.activeElement.tagName"), "H2")
         p.go_back()
@@ -43,7 +43,6 @@ class Navigation(PageTest):
         p = self.page
         self.open("/?lang=fr")
         nav = p.locator("#main .foot-nav")
-        expect(p.locator("#brand")).to_have_attribute("title", re.compile(r"^Musica Incognita · Version \d+\.\d+\.\d+$"))
         expect(nav.locator("a", has_text="GitHub")).to_have_attribute("href", re.compile(r"^https://github\.com/"))
         nav.get_by_text("À propos").click()
         expect(p).to_have_url(re.compile(r"/a-propos/\?lang=fr$"))
@@ -53,7 +52,7 @@ class Navigation(PageTest):
         r = self.open("/g/british-invasion/?lang=en")
         self.assertEqual(r.status, 200)
         expect(self.h2()).to_have_text("British Invasion")
-        expect(self.page).to_have_title("British Invasion — Musica Incognita")
+        expect(self.page).to_have_title("British Invasion - Musica Incognita")
 
     def test_ancien_lien_en_diese_converti(self):
         self.open("/?lang=fr#/a/the-beatles")
@@ -85,7 +84,7 @@ class Navigation(PageTest):
             with self.subTest(route=route):
                 self.open("/?lang=fr" + route)
                 expect(self.page.locator("#main .empty")).to_contain_text("Page introuvable")
-                expect(self.page).to_have_title("Page introuvable — Musica Incognita")
+                expect(self.page).to_have_title("Page introuvable - Musica Incognita")
 
     def test_adresse_inexistante_404(self):
         r = self.page.goto(self.base + "/a/inconnu/")
@@ -94,10 +93,16 @@ class Navigation(PageTest):
         expect(self.page).to_have_title(re.compile("^Page introuvable"))
         expect(self.page.locator("h2")).to_have_text("Page introuvable")
         expect(self.page.locator("html")).to_have_attribute("lang", "fr")
+        # même pied de page que le site, collé au bas de l'écran (page courte)
+        liens = lambda: self.page.locator(".foot-nav a").evaluate_all("l => l.map(a => a.textContent)")
+        self.assertEqual(liens(), ["À propos", "Classement des albums", "Carte", "API", "GitHub"])
+        bas = self.page.locator(".foot").evaluate("e => e.getBoundingClientRect().bottom + parseFloat(getComputedStyle(e.parentNode).paddingBottom)")
+        self.assertAlmostEqual(bas, self.viewport["height"], delta=1)
         self.page.click('a.btn.solid[href="/"]')
         self.page.wait_for_selector("#main .w")
         self.assertEqual(self.path(), "/")
         expect(self.page.locator("#main .hero")).to_be_visible()
+        self.assertEqual(liens(), ["À propos", "Classement des albums", "Carte", "API", "GitHub"])
 
 
 if __name__ == "__main__":

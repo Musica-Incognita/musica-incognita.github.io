@@ -1,7 +1,7 @@
 # Langues
 
-Le site est pensé pour un nombre quelconque de langues ; il en a deux aujourd'hui, l'anglais (langue par défaut) et le
-français (langue des seeds). Ajouter une langue ne demande aucun changement de code : seulement ses fichiers.
+Le site est pensé pour un nombre quelconque de langues ; il en a trois aujourd'hui, l'anglais (langue par défaut),
+l'espagnol et le français (langue des seeds). Ajouter une langue ne demande aucun changement de code : seulement ses fichiers.
 
 ## Fichiers
 
@@ -37,8 +37,8 @@ données (`DATA_LANG`) sont fixées en tête de `scripts/build.py`.
   appelé avec `?v=<empreinte>`.
 - Le script de démarrage des pages (`src/lang.js`, inséré par `build.py`) choisit la langue : `?lang=`, sinon le
   dernier choix (`localStorage` `mi-lang`), sinon une langue du navigateur, sinon la langue par défaut. Il ne charge
-  que ce fichier, en parallèle de la base et du code. Une autre langue est chargée au premier clic sur le sélecteur.
-- Le sélecteur (`.lsw`) a un bouton par langue, généré depuis la liste des langues.
+  que ce fichier, en parallèle de la base et du code. Une autre langue est chargée au premier clic sur son bouton.
+- Le sélecteur (`#langsw`, contrôle segmenté du menu « Paramètres ») a un bouton par langue, généré depuis la liste des langues.
 - La page 404 n'a pas de JavaScript du site : `build.py` y inclut ses quelques textes dans chaque langue.
 - Les pages construites (titre, description, image d'aperçu) sont dans la langue par défaut : une adresse sert toutes
   les langues.
@@ -50,6 +50,8 @@ données (`DATA_LANG`) sont fixées en tête de `scripts/build.py`.
 2. `data/i18n/<code>.json` : même structure que `data/i18n/en.json` (familles, sous-genres, pays, classements).
 3. `python3 scripts/check.py` : traductions complètes (« Traductions de l'interface », « traductions manquantes »
    des données), puis vérification visuelle avec `?lang=<code>`.
-4. Au-delà de trois ou quatre langues, le sélecteur en boutons ne tiendra plus dans l'en-tête (surtout sur mobile) :
-   le remplacer alors par un menu.
-5. L'API (`docs/api.md`) ajoute d'elle-même une clé par langue des données à ses textes traduits.
+4. Au-delà de cinq ou six langues, le sélecteur en boutons ne tiendra plus dans le menu « Paramètres » : le
+   remplacer alors par une liste.
+5. `python3 scripts/enrich.py wiki` : les articles Wikipédia des artistes dans la nouvelle langue (lien de la fiche) ;
+   le cache note ses langues, une langue nouvelle fait redemander tous les artistes (quelques minutes).
+6. L'API (`docs/api.md`) ajoute d'elle-même une clé par langue des données à ses textes traduits.

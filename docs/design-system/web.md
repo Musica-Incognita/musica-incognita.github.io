@@ -20,12 +20,13 @@
 - `.layout` : grille `--side-w` (260 px) + reste. Le bouton ☰ masque la colonne (`body.side-off`), le contenu prend
   alors toute la largeur ; le choix est mémorisé.
 - La colonne des filtres est collante sous l'en-tête et défile seule (barre de défilement fine).
-- `main` : fond `--bg`, filet gauche `--line`, marge basse `--s-8`. Contenu dans `.w` avec des marges `--gutter`.
+- `main` : fond `--bg`, filet gauche `--line`, marge basse `--s-5` (comme au-dessus de la signature du pied de page). Contenu dans `.w` avec des marges `--gutter`.
 
 ## En-tête
 - Une ligne de `--header-h` (80 px), collante, fond `--bg`, filet bas `--line`, marges `0 --s-6`, écart `--s-3`.
-- Ordre : logo + titre (centrés sur la colonne des filtres, version en tout petit dessous) · recherche (s'étire, `--search-w` au plus) · « Artiste au hasard » (collé à la recherche,
-  comme sur mobile) · « Classement des albums » (poussé à droite) · « Carte » · sélecteur de langue · thème.
+- Ordre : logo + titre (dans la colonne des filtres, alignés à gauche sur son contenu) · recherche (prend toute la place restante) · « Artiste au hasard » · « Classement des albums » ·
+  « Carte » · « Paramètres » (roue dentée : thème et langue). Les boutons ont la largeur de leur texte, avec le même
+  écart `--s-3` entre chacun et avec la recherche.
 - Écran moyen, pour rester sur une ligne : « Carte » et « Artiste au hasard » en icône seule de 801 à 1 250 px, et aussi
   « Classement des albums » de 801 à 1 000 px (libellé en infobulle).
 - Colonne des filtres : titre « Filtres » et, à droite, bouton pour la replier (flèche vers l'extérieur) ; repliée, elle

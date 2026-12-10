@@ -6,6 +6,8 @@
   mbrg    pour les albums non trouvés : liste complète des release groups MusicBrainz
   mbdisc  taille de la discographie (albums studio) -> nombre d'albums affichés par artiste
   export  écrit data/cache/musicbrainz.json pour build.py
+  wiki    Wikidata (CC0), par identifiant MusicBrainz : article Wikipédia dans chaque langue du site, pays et date
+          (naissance ou création) pour le contrôle croisé -> data/cache/wikidata.json (après export)
 
 ListenBrainz n'est pas utilisé (il demande un jeton personnel), par choix.
 
@@ -27,7 +29,7 @@ RAW.mkdir(parents=True, exist_ok=True)
 UA = "MusicaIncognita/0.1 (personal, non-commercial music discovery project)"
 norm = build.norm
 
-_last = {"mb": 0.0}
+_last = {"mb": 0.0, "wd": 0.0}
 _stats = {"retry": 0, "failed": 0}
 
 
@@ -35,15 +37,15 @@ class NetworkError(Exception):
     """Pas de réponse définitive après tous les essais (coupure, 429/5xx répétés) : rien ne doit être mis en cache."""
 
 
-def get(url, kind="mb", data=None, tries=5):
-    gap = float(os.environ.get("MB_GAP", "1.6"))
+def get(url, kind="mb", data=None, tries=5, ctype="application/json"):
+    gap = float(os.environ.get("MB_GAP", "1.6")) if kind == "mb" else 2.0
     for i in range(tries):
         wait = _last[kind] + gap - time.time()
         if wait > 0:
             time.sleep(wait)
         _last[kind] = time.time()
         hdr = {"User-Agent": UA, "Accept": "application/json"}
-        if data: hdr["Content-Type"] = "application/json"
+        if data: hdr["Content-Type"] = ctype
         req = urllib.request.Request(url, data=data, headers=hdr)
         try:
             with urllib.request.urlopen(req, timeout=40) as r:
@@ -427,7 +429,68 @@ def stage_mbdisc(artists):
 
 
 # ordre par défaut : mbdisc après export, dont il lit le résultat (identifiants des artistes ajoutés)
-STAGES = {"mb": stage_mb, "mbrg": stage_mbrg, "export": stage_export, "mbdisc": stage_mbdisc}
+WIKI_SPARQL = """SELECT ?mbid ?item ?lang ?title ?cc ?date WHERE {
+  VALUES ?mbid { %s }
+  ?item wdt:P434 ?mbid .
+  OPTIONAL { ?art schema:about ?item ; schema:inLanguage ?lang ; schema:name ?title ; schema:isPartOf ?site .
+             FILTER(?lang IN (%s) && ?site = IRI(CONCAT("https://", ?lang, ".wikipedia.org/"))) }
+  OPTIONAL { ?item wdt:P27|wdt:P495|wdt:P17 ?c . ?c wdt:P297 ?cc . }
+  OPTIONAL { ?item wdt:P569|wdt:P571 ?date . }
+}"""
+
+
+def stage_wiki(artists):
+    """Articles Wikipédia des artistes identifiés sur MusicBrainz, par Wikidata (propriété P434 = identifiant
+    MusicBrainz) : une requête SPARQL par paquet d'identifiants. Cache par identifiant (data/cache/raw/wikidata.json ;
+    {} = aucun élément Wikidata, réponse définitive), puis data/cache/wikidata.json :
+    {mbid: [{"q": élément, "wiki": {langue: titre}, "cc": [pays ISO], "year": année}, …]}, éléments avec au moins un
+    article. Langues : celles du site (src/i18n/*.json), notées dans le cache ("_langs") : une langue ajoutée au site fait
+    tout redemander. Plusieurs éléments pour un même identifiant (erreur de
+    Wikidata : Neil Young et le physicien Thomas Young…) : build.py choisit par l'année."""
+    langs = sorted(build.ui_languages())
+    mb = json.loads((ROOT / "data" / "cache" / "musicbrainz.json").read_text(encoding="utf-8"))
+    ids = sorted({v["mbid"] for v in mb.values() if v.get("mbid")})
+    raw = jload("wikidata.json", {})
+    if set(langs) - set(raw.get("_langs", [])):
+        todo = ids  # nouvelle langue : chaque identifiant est redemandé, les titres dans toutes les langues
+    else:
+        todo = [m for m in ids if m not in raw]
+    failed = False
+    print(f"[wiki] {len(ids)} identifiants MusicBrainz, {len(todo)} à demander à Wikidata")
+    for i in range(0, len(todo), 150):
+        part = todo[i:i + 150]
+        q = WIKI_SPARQL % (" ".join(f'"{m}"' for m in part), ", ".join(f'"{l}"' for l in langs))
+        # POST : en GET, une requête de cette longueur est refusée (429)
+        d = get("https://query.wikidata.org/sparql", kind="wd", data=urllib.parse.urlencode({"query": q, "format": "json"}).encode(),
+                ctype="application/x-www-form-urlencoded")
+        if d is None:
+            failed = True
+            continue
+        got = {m: {} for m in part}
+        for b in d["results"]["bindings"]:
+            m, item = b["mbid"]["value"], b["item"]["value"].rsplit("/", 1)[1]
+            e = got[m].setdefault(item, {"wiki": {}, "cc": [], "year": None})
+            if "title" in b: e["wiki"][b["lang"]["value"]] = b["title"]["value"]
+            if "cc" in b and b["cc"]["value"] not in e["cc"]: e["cc"].append(b["cc"]["value"])
+            y = re.match(r"-?\d+", b.get("date", {}).get("value", "")) if "date" in b else None
+            if y and (e["year"] is None or int(y[0]) < e["year"]): e["year"] = int(y[0])
+        raw.update(got)
+        jsave("wikidata.json", raw)
+        print(f"\r[wiki] {min(i + 150, len(todo))}/{len(todo)}", end="", flush=True)
+    if not failed:
+        raw["_langs"] = langs
+        jsave("wikidata.json", raw)
+    out = {}
+    for m in ids:
+        items = [{"q": q, **e} for q, e in sorted((raw.get(m) or {}).items()) if e["wiki"]]
+        if items:
+            out[m] = items
+    (ROOT / "data" / "cache" / "wikidata.json").write_text(json.dumps(out, ensure_ascii=False, indent=0, sort_keys=True) + "\n", encoding="utf-8")
+    n = lambda l: sum(1 for v in out.values() if any(l in e["wiki"] for e in v))
+    print(f"\n[wiki] {len(out)} éléments Wikidata ; articles : " + ", ".join(f"{l} {n(l)}" for l in langs))
+
+
+STAGES = {"mb": stage_mb, "mbrg": stage_mbrg, "export": stage_export, "mbdisc": stage_mbdisc, "wiki": stage_wiki}
 
 def retry_empty():
     """Retire du cache les recherches et listes de release groups vides : elles seront redemandées."""

@@ -50,7 +50,7 @@ def images(*_):
 
 def data(*stages):
     scope = os.environ.get("MB_SCOPE") or "scènes de niche"
-    print(f"Mise à jour des données : téléchargement des classements, puis requêtes MusicBrainz "
+    print(f"Mise à jour des données : téléchargement des classements, puis requêtes MusicBrainz et Wikidata "
           f"(périmètre : {scope}). Long (limite de débit), relance incrémentale possible.", flush=True)
     run("canon.py")
     run("enrich.py", *stages)
