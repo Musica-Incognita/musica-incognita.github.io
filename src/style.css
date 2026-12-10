@@ -206,8 +206,8 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 .all{margin:var(--s-2) 0 0;padding:0;border:0;background:none;font:var(--fw-semibold) var(--t-sm) var(--txt);color:var(--link);cursor:pointer}
 .all:hover{text-decoration:underline;text-underline-offset:var(--underline-offset)}
 .more{display:flex;gap:var(--s-3);align-items:center;margin:var(--s-3) 0 var(--s-5)}
-/* pagination du classement agrégé : une page par centaine, au-dessus et au-dessous du tableau */
-.pager{display:flex;flex-wrap:wrap;gap:var(--s-2);margin:var(--s-3) 0 var(--s-4)}
+/* pagination du classement agrégé : une page par centaine, centrée au-dessus et au-dessous du tableau */
+.pager{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--s-2);margin:var(--s-3) 0 var(--s-4)}
 /* ---------- menus flottants : suggestions de recherche et listes déroulantes ---------- */
 #sugg,.ms .dd,.setmenu{position:absolute;left:0;right:0;z-index:var(--z-menu);display:none;padding:var(--s-1);overflow:auto;background:var(--input);border:var(--bw) solid var(--line);border-radius:var(--r-md);box-shadow:var(--shadow-pop)}
 #sugg{top:calc(100% + var(--s-2));max-height:var(--sugg-h)}
