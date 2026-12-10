@@ -98,6 +98,9 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--page);color:var(--fg);font:var(--t-body)/var(--lh-body) var(--txt);overflow-x:clip}
 a{color:var(--link);text-decoration:none}
+/* pages d'une famille, d'un sous-genre ou d'un artiste : liens dans la couleur de la famille (accueil, classement
+   agrégé et carte gardent --link) */
+main[data-fam]{--link:var(--fc)}
 a:hover{text-decoration:underline;text-underline-offset:var(--underline-offset)}
 :focus-visible{outline:var(--bw-strong) solid var(--link);outline-offset:var(--focus-offset)}
 input[type=checkbox]{accent-color:var(--link);width:var(--c-check,var(--check));height:var(--c-check,var(--check));margin:0;flex:none}
