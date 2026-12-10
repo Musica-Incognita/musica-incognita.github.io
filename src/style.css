@@ -36,7 +36,7 @@
   /* couleurs */
   --bg:light-dark(#ffffff,#121214);--page:light-dark(#f4f4f7,#0c0c0e);--fg:light-dark(#16161a,#ececf0);--mut:light-dark(#62626c,#a2a2ae);
   --line:light-dark(#e4e4ea,#2a2a31);--line-strong:light-dark(#8e8e98,#686874);--soft:light-dark(#eaeaef,#1c1c21);--box:light-dark(#f4f4f7,#18181c);--tile:light-dark(#ffffff,#2a2a31);--input:light-dark(#fff,#1a1a1f);
-  --link:light-dark(#2b3cf0,#9aa5ff);--gold:light-dark(#8f6200,#f0c050);--goldbg:light-dark(#fff4d6,#3a2e10);
+  --link:light-dark(#4a5068,#b4b8c8);--gold:light-dark(#8f6200,#f0c050);--goldbg:light-dark(#fff4d6,#3a2e10);
   /* couleurs des services d'écoute, relevées sur leurs icônes et pages officielles (2026) ; texte lisible dessus.
      Tidal : noir, blanc en mode sombre (logo noir et blanc) */
   --svc-tidal:light-dark(#000000,#ffffff);--svc-tidal-ink:light-dark(#ffffff,#000000);--svc-spotify:#1ed760;--svc-spotify-ink:#000000;
@@ -98,9 +98,9 @@
 *{box-sizing:border-box}
 body{margin:0;background:var(--page);color:var(--fg);font:var(--t-body)/var(--lh-body) var(--txt);overflow-x:clip}
 a{color:var(--link);text-decoration:none}
-/* pages d'une famille, d'un sous-genre ou d'un artiste, et chaque sous-genre de la recherche filtrée (.fres) : liens
-   dans la couleur de la famille (accueil, classement agrégé et carte gardent --link) */
-main[data-fam],.fres[data-fam]{--link:var(--fc)}
+/* pages d'une famille, d'un sous-genre ou d'un artiste, chaque sous-genre de la recherche filtrée (.fres) et l'artiste
+   d'une ligne du classement agrégé : liens dans la couleur de la famille ; ailleurs, --link (gris neutre) */
+main[data-fam],.fres[data-fam],table.rk td[data-fam]{--link:var(--fc)}
 a:hover{text-decoration:underline;text-underline-offset:var(--underline-offset)}
 :focus-visible{outline:var(--bw-strong) solid var(--link);outline-offset:var(--focus-offset)}
 input[type=checkbox]{accent-color:var(--link);width:var(--c-check,var(--check));height:var(--c-check,var(--check));margin:0;flex:none}
