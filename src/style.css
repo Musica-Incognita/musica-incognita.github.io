@@ -75,7 +75,7 @@
   --icon-xs:14px;--icon-sm:16px;--icon-md:20px;--icon-lg:24px;--icon-xl:28px;
   --check-xs:12px;--check-sm:14px;--check-md:16px;--check-lg:20px;--check-xl:24px;
   --control-h:var(--ctl-h-md);--control-h-lg:var(--ctl-h-lg);--icon:var(--icon-md);--logo-size:56px;--t-brand:30px;--check:var(--check-md);
-  --header-h:80px;--side-w:260px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--set-w:288px;--rk-pos-w:30em;--rk-pos-lines:3;--rk-bleed:calc(var(--gutter) / -2);--gutter:clamp(16px,3vw,40px);
+  --header-h:80px;--side-w:260px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--set-w:288px;--rk-pos-w:30em;--rk-pos-lines:3;--wt-lines:2;--rk-bleed:calc(var(--gutter) / -2);--gutter:clamp(16px,3vw,40px);
   --search-w:720px;--col-min:340px;--text-w:72ch;--label-w:40%;--menu-h:280px;--sugg-h:60vh;--drawer-w:min(330px,86vw);
   --hero-pad:clamp(var(--s-6),3.5vw,var(--s-9));--chev:6px;--chev-gap:5px;--chev-bw:1.6px;--chev-rot:45deg;--clip-lines:2;--sx-shift:-.14em;--star-shift:-.22em;--sx-size:1em;--viewport-h:100vh;
   --dur:.2s;--dur-side:.3s;--ease-side:cubic-bezier(.2,.7,.2,1);
@@ -361,6 +361,8 @@ table.wt td{padding:var(--row-p,var(--s-3));border-bottom:var(--bw) solid var(--
 table.wt tr:hover td{background:var(--row-hover)}
 table.wt td.n{width:1%;color:var(--mut);text-align:right;font-variant-numeric:tabular-nums}
 table.wt td.t{font-weight:var(--fw-semibold)}
+/* tableaux d'artistes et de sous-genres (.tall) : lignes d'au moins deux lignes de texte, contenu centré verticalement */
+table.wt.tall td{height:calc(var(--wt-lines) * var(--t-ui) * var(--lh-body) + var(--row-p,var(--s-3)) + var(--row-p,var(--s-3)));vertical-align:middle}
 table.rk td.m,table.rk td.r{width:1%;text-align:right;white-space:nowrap;font:var(--fw-black) var(--t-md) var(--disp)}
 /* rang : colonne centrée, titre compris */
 table.rk th.r,table.rk td.r{text-align:center}
@@ -499,6 +501,7 @@ ol.al li:has(>.al-c:not([hidden]))>.ls{grid-area:ls;align-self:center}
   table.wt tr{display:block;margin-bottom:var(--s-2);padding:var(--s-3);border:var(--bw) solid var(--line);border-radius:var(--r-md);background:var(--box)}
   table.wt tr:hover td{background:none}
   table.wt td{display:block;width:auto;padding:var(--s-0) 0;border:0;white-space:normal!important}
+  table.wt.tall td{height:auto}
   table.wt td:empty{display:none}
   table.wt td::before{content:attr(data-l) " : ";color:var(--mut);font-size:var(--t-xs)}
   :root:lang(en) table.wt td::before{content:attr(data-l) ": "}
