@@ -265,7 +265,7 @@ Variantes :
 - Une ligne par album, filet bas `--line`, retrait gauche `--s-7`.
 - Numéro en Archivo 800 `--t-lead`, couleur de la famille `--fc`, aligné à droite sur `--s-5`.
 - Ligne en grille : album (`.al-t` : titre, année, artiste…) à gauche, liens d'écoute en fin de ligne, centrés
-  verticalement sur l'album et sa ligne de classements (zones `grid-template-areas`, `align-self:center` ; sur mobile, sur la ligne de l'album, classements
+  verticalement sur l'album et sa ligne de classements, comme le numéro (zones `grid-template-areas`, `align-self:center` ; sur mobile, sur la ligne de l'album, classements
   sur toute la largeur) ; fond
   `--row-hover` (encre à 4 %) au survol.
 - Titre en `--t-lead` 600 (italique annulé), année, ★, liens d'écoute ; sur la fiche artiste, badges de classement

@@ -405,6 +405,8 @@ ol.al li:has(>.al-c:not([hidden]),>.al-s){grid-template-areas:"t ls" "c ls"}
 ol.al li:has(>.al-c:not([hidden]),>.al-s)>.al-t{grid-area:t}
 ol.al li:has(>.al-c:not([hidden]),>.al-s)>:is(.al-c,.al-s){grid-area:c}
 ol.al li:has(>.al-c:not([hidden]),>.al-s)>.ls{grid-area:ls;align-self:center}
+/* numéro centré verticalement lui aussi (sur toute la hauteur de la ligne, marges comprises) */
+ol.al li:has(>.al-c:not([hidden]),>.al-s)::before{top:0;bottom:0;display:flex;align-items:center;justify-content:flex-end}
 /* fiche artiste : badges de classement sur leur propre ligne, sous l'album et son lien d'écoute */
 .al-c{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:var(--s-1);margin-top:var(--s-1)}
 .al-c .tag{margin:0}
@@ -460,6 +462,7 @@ ol.al li:has(>.al-c:not([hidden]),>.al-s)>.ls{grid-area:ls;align-self:center}
   /* listes d'albums : liens d'écoute sur la ligne de l'album, classements sur toute la largeur */
   ol.al li:has(>.al-c:not([hidden]),>.al-s){grid-template-areas:"t ls" "c c"}
   ol.al li:has(>.al-c:not([hidden]),>.al-s)>.ls{align-self:baseline}
+  ol.al li:has(>.al-c:not([hidden]),>.al-s)::before{top:var(--item-p,var(--s-2));bottom:auto;display:block}
   /* deux lignes : marque, classement, carte, paramètres ; puis filtres, recherche, artiste au hasard */
   header{display:grid;grid-template-columns:var(--control-h) minmax(0,1fr) auto auto auto;gap:var(--s-2) var(--s-1);height:auto;padding:var(--s-3)}
   header h1{display:block;width:auto;margin:0;padding:0;grid-area:1/1/2/3;overflow:hidden;font-size:var(--t-title-mob);text-overflow:ellipsis}
