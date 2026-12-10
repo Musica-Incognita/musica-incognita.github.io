@@ -2,7 +2,7 @@
 
 Site statique de découverte musicale, multilingue (anglais, espagnol et français aujourd'hui). Usage : README.md ; données (format des seeds,
 conventions, sources, classement, rapports, procédures) : `docs/donnees.md` ; interface : `docs/design-system/` ;
-langues : `docs/langues.md`.
+langues : `docs/langues.md` ; nouveaux classements à chercher : `docs/classements-a-diversifier.md`.
 Mettre ces documents à jour avec le code.
 
 ## Pipeline

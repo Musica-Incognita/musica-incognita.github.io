@@ -189,6 +189,8 @@ généraliste. Les filtres s'appliquent au classement.
 
 Ce calcul est documenté ici seulement : la page du classement n'affiche ni note ni explication, par choix éditorial.
 
+Plan de recherche de nouveaux classements (familles et langues peu couvertes) : `docs/classements-a-diversifier.md`.
+
 ## Rapports de contrôle
 
 Dans `data/reports/`, versionnés pour suivre leur évolution d'une mise à jour à l'autre :
