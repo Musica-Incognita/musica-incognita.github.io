@@ -345,7 +345,7 @@ aside label.chk:has(#fCanon){margin-top:var(--s-3)}
 .portal ul.inl li{padding:0;border:0;background:none;font-size:var(--t-sm);line-height:inherit}
 .portal ul.inl a{color:var(--fg)}
 .portal ul.inl a:hover{color:var(--fc)}
-.portal .all{margin:0 var(--s-4) var(--s-4)}
+.portal .all{margin:0 var(--s-4) var(--s-4);color:var(--fc)}  /* couleur du genre, comme les sous-genres survolés */
 /* texte coupé à deux lignes + « Afficher tout » */
 .clip{max-height:var(--clip,calc(var(--clip-lines) * var(--lh-body) * var(--t-lead)));overflow:hidden}
 .clip.open,.clip.fits{max-height:none}

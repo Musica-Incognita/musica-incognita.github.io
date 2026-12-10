@@ -233,7 +233,7 @@ Variantes :
 
 ## Bloc coupé `.clip`
 - Hauteur limitée à deux lignes (`--clip`), contenu masqué au-delà ; `.open` ou `.fits` (contenu court) l'enlève.
-- Le bouton `.all` « Afficher tout » / « Réduire » est ajouté seulement si le contenu dépasse.
+- Le bouton `.all` « Afficher tout » / « Réduire » est ajouté seulement si le contenu dépasse. Dans une carte, il prend la couleur de la famille `--fc`.
 
 ## Tableaux
 
