@@ -64,7 +64,7 @@
   --r-sm:6px;--r-md:12px;--r-lg:16px;--r-pill:999px;
   --bw:1px;--bw-strong:2px;--bw-accent:4px;
   --shadow-pop:0 10px 30px color-mix(in srgb,var(--shade) 13%,transparent);--shadow-drawer:2px 0 24px color-mix(in srgb,var(--shade) 27%,transparent);
-  --underline-offset:3px;--focus-offset:2px;
+  --underline-offset:3px;--link-line:45%;--focus-offset:2px;
   /* opacités */
   --o-dim:.4;--o-soft:.7;
   --ring:0 0 0 4px color-mix(in oklch,var(--fg) 8%,transparent);
@@ -102,6 +102,10 @@ a{color:var(--link);text-decoration:none}
    d'une ligne du classement agrégé : liens dans la couleur de la famille ; ailleurs, --link (gris neutre) */
 main[data-fam],.fres[data-fam],table.rk td[data-fam]{--link:var(--fc)}
 a:hover{text-decoration:underline;text-underline-offset:var(--underline-offset)}
+/* liens gris dans le texte (accueil, À propos, API) : soulignés en permanence, d'un trait estompé (--link-line) qui
+   prend toute la couleur du lien au survol, et en graisse moyenne : le gris seul ne les distingue pas du texte */
+main:not([data-fam]) :is(p,td.t) a{font-weight:var(--fw-medium);text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor var(--link-line),transparent);text-decoration-thickness:var(--bw);text-underline-offset:var(--underline-offset)}
+main:not([data-fam]) :is(p,td.t) a:hover{text-decoration-color:currentColor}
 :focus-visible{outline:var(--bw-strong) solid var(--link);outline-offset:var(--focus-offset)}
 input[type=checkbox]{accent-color:var(--link);width:var(--c-check,var(--check));height:var(--c-check,var(--check));margin:0;flex:none}
 /* ---------- texte ---------- */

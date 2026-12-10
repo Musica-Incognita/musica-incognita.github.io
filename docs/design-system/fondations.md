@@ -204,7 +204,7 @@ Licences : `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`, `OFL-Righ
 | `.crumb` (fil d'Ariane) | `--t-sm`, `--mut`, liens de même couleur |
 | `.meta`, `.empty` | `--mut` |
 | Corps | Inter `--t-body` / `--lh-body`, couleur `--fg` |
-| Liens | `--link` (couleur de la famille sur ses pages et pour les artistes du classement, gris ardoise ailleurs), sans soulignement ; soulignés au survol (décalage `--underline-offset`, 3 px) |
+| Liens | `--link` (couleur de la famille sur ses pages et pour les artistes du classement, gris ardoise ailleurs), sans soulignement, sauf les liens gris du texte (paragraphes, `td.t` : accueil, À propos, API), soulignés en permanence d'un trait estompé (`--link-line`) et en graisse moyenne ; soulignés au survol (décalage `--underline-offset`, 3 px) |
 
 ## Espacements (pas de 4 px)
 
@@ -234,6 +234,7 @@ Marge latérale du contenu : `--gutter` = `clamp(16px, 3vw, 40px)`. Marge haute 
 | `--row-hover` | `--fg` à 4 % | Fond d'une ligne d'album survolée (`ol.al`) |
 | `--focus-offset` | 2 px | Décalage du contour de focus |
 | `--underline-offset` | 3 px | Décalage du soulignement des liens |
+| `--link-line` | 45 % | Part de la couleur du lien dans le soulignement permanent des liens gris du texte |
 | `--o-dim` | 0,4 | Opacité d'un élément atténué (`.dim`) |
 | `--o-soft` | 0,7 | Opacité de la croix des sélections (1 au survol) |
 
