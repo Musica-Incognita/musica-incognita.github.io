@@ -55,7 +55,7 @@ Mettre ces documents à jour avec le code.
   (identifiant imposé, ou `null`) dans `data/overrides.json` ; `[groupe]` / `[solo]` des seeds priment sur le type
   MusicBrainz. ListenBrainz n'est pas utilisé (jeton requis, choix de l'utilisateur) : ne pas le proposer. Le lancer en tâche de fond ; il est incrémental.
   `mbdisc` compte les albums studio de chaque artiste (`data/cache/raw/mb_disc.json`, lancé sur tous les artistes
-  avec l'accord de l'utilisateur ; arrêté à environ 3 750 artistes sur 4 300, relance incrémentale possible) : `build.py` affiche 1 album si la discographie en compte 3 ou moins, 2 de 4 à 6,
+  avec l'accord de l'utilisateur, `MB_SCOPE=tout` pour cette étape ; terminé le 2026-12-10 : tous les artistes identifiés sont comptés ; relance incrémentale pour les nouveaux) : `build.py` affiche 1 album si la discographie en compte 3 ou moins, 2 de 4 à 6,
   3 au-delà ou si elle est inconnue ; avec 2 albums classés ou plus, les albums classés passent (jusqu'à `MAX_ALBUMS`).
   Les albums du classement agrégé sont toujours gardés, même au-delà (`check.py` le vérifie).
   Par choix de l'utilisateur, la vérification des discographies est limitée aux scènes de niche (`RISKY_SUBS`) :
