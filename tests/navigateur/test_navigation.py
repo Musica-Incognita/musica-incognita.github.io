@@ -39,6 +39,13 @@ class Navigation(PageTest):
         self.assertRegex(self.path(), r"^/artist/the-beatles/")
         expect(self.h2()).to_have_text("The Beatles")
 
+    def test_pas_de_pied_de_page_sur_la_fiche_artiste(self):
+        self.open("/artist/the-beatles/?lang=fr")
+        expect(self.page.locator("#main .art-info")).to_be_visible()
+        expect(self.page.locator("#main .foot")).to_have_count(0)
+        self.open("/subgenre/british-invasion/?lang=fr")
+        expect(self.page.locator("#main .foot")).to_have_count(1)
+
     def test_liens_gris_du_pied_de_page(self):
         p = self.page
         self.open("/?lang=fr")

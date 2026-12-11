@@ -124,6 +124,23 @@ class Interface(PageTest):
         etoile.click()
         expect(ligne).to_be_hidden()
 
+    def test_albums_replies_a_partir_de_cinq(self):
+        # 5 albums ou plus : 3 affichés, « Afficher plus » montre les autres ; 4 ou moins : tous, sans bouton
+        p = self.page
+        self.open("/artist/the-beatles/?lang=fr")
+        albums, bouton = p.locator("ol.al > li:visible"), p.locator("#albMore")
+        expect(albums).to_have_count(3)
+        expect(bouton).to_have_text("Afficher plus (5 albums)")
+        bouton.click()
+        expect(albums).to_have_count(8)
+        expect(bouton).to_have_attribute("aria-expanded", "true")
+        expect(bouton).to_have_text("Réduire")
+        bouton.click()
+        expect(albums).to_have_count(3)
+        self.open("/artist/pixies/?lang=fr")
+        expect(p.locator("ol.al > li:visible")).to_have_count(4)
+        expect(p.locator("#albMore")).to_have_count(0)
+
     def test_pluriel_sans_variables(self):
         # régression : T() sur une clé au pluriel sans { n } levait une TypeError
         self.open("/?lang=fr")

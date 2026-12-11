@@ -75,7 +75,7 @@
   --icon-xs:14px;--icon-sm:16px;--icon-md:20px;--icon-lg:24px;--icon-xl:28px;
   --check-xs:12px;--check-sm:14px;--check-md:16px;--check-lg:20px;--check-xl:24px;
   --control-h:var(--ctl-h-md);--control-h-lg:var(--ctl-h-lg);--icon:var(--icon-md);--logo-size:56px;--t-brand:30px;--check:var(--check-md);
-  --header-h:80px;--side-w:260px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--info-col-w:380px;--set-w:288px;--rk-pos-w:30em;--rk-pos-lines:3;--wt-lines:2;--rk-bleed:calc(var(--gutter) / -2);--gutter:clamp(16px,3vw,40px);
+  --header-h:80px;--side-w:260px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--info-col-w:380px;--crumb-shift:calc(var(--gutter) / -2);--set-w:288px;--rk-pos-w:30em;--rk-pos-lines:3;--wt-lines:2;--rk-bleed:calc(var(--gutter) / -2);--gutter:clamp(16px,3vw,40px);
   --search-w:720px;--col-min:340px;--text-w:72ch;--label-w:40%;--menu-h:280px;--sugg-h:60vh;--drawer-w:min(330px,86vw);
   --hero-pad:clamp(var(--s-6),3.5vw,var(--s-9));--chev:6px;--chev-gap:5px;--chev-bw:1.6px;--chev-rot:45deg;--clip-lines:2;--inline-ico-shift:-.14em;--star-shift:-.22em;--inline-ico-size:1em;--viewport-h:100vh;
   --dur:.2s;--dur-side:.3s;--ease-side:cubic-bezier(.2,.7,.2,1);
@@ -337,6 +337,8 @@ aside label.chk:has(#fRanked){margin-top:var(--s-3)}
 .ph{padding-top:var(--s-4);background:var(--box);border-image:var(--rainbow) 1}  /* un peu moins haut au-dessus du fil d'Ariane */
 /* nom sans sous-titre (sous-genre, artiste) : pas de marge sous le titre, le bandeau garde sa marge intérieure */
 .ph>h2:last-child{margin-bottom:0}
+/* fil d'Ariane en retrait à gauche du titre : moitié de la marge latérale */
+.ph>.crumb{margin-left:var(--crumb-shift)}
 .ph.fam{background:var(--tint);border-image:none;border-bottom-color:var(--fs)}  /* filet de l'aplat de la famille : même couleur que la légende de l'infobox */
 .hero{display:flex;flex-direction:column;align-items:stretch;gap:var(--s-5);padding-block:var(--hero-pad) var(--s-6);margin-bottom:var(--s-6);background:var(--box);border-image:var(--rainbow) 1;text-align:center}
 .hero h2{max-width:none;margin:0;font-size:var(--t-3xl);text-wrap:balance}
@@ -419,6 +421,7 @@ ol.al i{font-size:var(--t-lead);font-weight:var(--fw-semibold);font-style:normal
 /* album (.al-t) à gauche, liens d'écoute en fin de ligne ; teinte légère sur l'album survolé */
 ol.al li:hover{background:var(--row-hover)}
 ol.al .ls{margin-left:0}
+ol.al li[hidden]{display:none}  /* albums repliés (« Afficher plus ») : la grille de li l'emporterait sur [hidden] */
 /* liens d'écoute centrés verticalement sur l'album et ses classements */
 ol.al li:has(>.al-c:not([hidden]),>.al-s){grid-template-areas:"t ls" "c ls"}
 ol.al li:has(>.al-c:not([hidden]),>.al-s)>.al-t{grid-area:t}
@@ -551,13 +554,13 @@ ol.al.plain li::before{content:none}
   .art{flex:1;display:grid;grid-template-columns:minmax(0,1fr) var(--info-col-w);column-gap:var(--s-7);margin:calc(-1 * var(--s-6)) calc(-1 * var(--gutter)) 0 0}
   .art-c{padding:var(--s-6) 0 var(--s-9)}
   /* le tableau remplit la colonne : ses lignes se partagent la hauteur, le filet du pied de page ferme la dernière */
-  .art-info{order:0;display:flex;flex-direction:column;background:var(--box);border-left:var(--bw) solid var(--line)}
+  .art-info{order:0;display:flex;flex-direction:column;padding-bottom:var(--s-5);background:var(--box);border-left:var(--bw) solid var(--line)}
   .art-info .infobox{flex:1;float:none;width:100%;margin:0;border:0;border-radius:0;background:none}
   .art-info .infobox caption{padding:var(--s-4) var(--s-5);border-radius:0;font-size:var(--t-lg);text-align:center}
   .art-info .infobox th{padding:var(--s-3) var(--s-2) var(--s-3) var(--s-5);vertical-align:middle}
   .art-info .infobox td{padding:var(--s-3) var(--s-5) var(--s-3) var(--s-2)}
-  /* pied collé à la colonne ; son filet va jusqu'au bord droit, signature centrée comme ailleurs */
-  main:has(.art)>.foot{margin-top:0;margin-right:0;padding-right:var(--gutter)}
+  /* fiche artiste sans pied de page : la colonne descend jusqu'en bas */
+  main:has(.art){padding-bottom:0}
   .side-head{display:flex;flex:none;align-items:center;justify-content:space-between;margin:calc(-1 * var(--s-2)) calc(-1 * var(--s-3)) var(--s-3) 0}
   .side-head b{font:var(--fw-bold) var(--t-md)/var(--lh-none) var(--disp);color:var(--fg)}
   #burger .i-open,body.side-off #burger .i-close{display:none}

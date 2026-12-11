@@ -766,7 +766,9 @@ function artistPage(id) {
   // albums : sélection éditoriale d'abord (« par où commencer ») ; les albums repris des classements ensuite.
   // Pour un artiste venu des classements seulement, ses 3 albums les mieux classés servent de porte d'entrée.
   // album, puis lien d'écoute sur la même ligne ; classements sur une deuxième ligne, affichée par l'étoile
-  const albLi = (x, i) => `<li class="${albumFilter() && !albumOk(x) ? 'dim' : ''}"><span class="al-t">${albumTxt(x, x.c?.length && 'alc-' + i)}</span>${listen(a, x)}${x.c?.length ? `<div class="al-c" id="alc-${i}" hidden>${x.c.map(ctag).join('')}</div>` : ''}</li>`;
+  // 5 albums ou plus : les 3 premiers, puis « Afficher plus » (4 albums ou moins : tous, le bouton n'en montrerait qu'un)
+  const fold = a.albums.length >= 5;
+  const albLi = (x, i) => `<li${fold && i >= 3 ? ' data-more hidden' : ''} class="${albumFilter() && !albumOk(x) ? 'dim' : ''}"><span class="al-t">${albumTxt(x, x.c?.length && 'alc-' + i)}</span>${listen(a, x)}${x.c?.length ? `<div class="al-c" id="alc-${i}" hidden>${x.c.map(ctag).join('')}</div>` : ''}</li>`;
   const ed = a.albums.filter(x => !x.ch), chA = a.albums.filter(x => x.ch);
   const start = ed.length ? ed : chA.slice(0, 3), more = ed.length ? chA : chA.slice(3);
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › <a href="#/family/${s0.family}">${esc(F[s0.family].name)}</a> › ${sLink(s0.id)} › ${esc(a.name)}</div>
@@ -774,6 +776,7 @@ function artistPage(id) {
   <div class="art"><div class="art-c">
   <h3>${T('artist.where_to_start')}</h3>
   <ol class="al">${start.concat(more).map(albLi).join('')}</ol>
+  ${fold ? `<button class="all" id="albMore" aria-expanded="false">${T('artist.show_more_albums', { n: a.albums.length - 3 })}</button>` : ''}
   ${near.length ? `<h3>${T('artist.related_artists')}</h3>${inl(near.map(x => `${aLink(x.a)} <small title="${esc(x.why.split('').map(w => WHY()[w]).join(' + '))}">(${esc(S[x.a.subs[0]].name)})</small>`))}` : ''}
   ${scene.length ? `<h3>${T('artist.same_scene')}</h3>${inl(scene.map(x => `${aLink(x.a)} <small>(${esc(country(x.a.country))})</small>`))}` : ''}</div>
   <div class="art-info">
@@ -836,9 +839,10 @@ function render() {
   // pied de page : signature, puis liens gris vers les pages annexes et le dépôt, séparés par des barres
   const footL = [['#/about', T('common.about')], ['#/ranking', T('common.album_ranking')], ['#/map', T('common.map')], ['#/api', 'API']]
     .map(([u, t]) => `<a href="${u}">${t}</a>`).concat(ext(REPO, 'GitHub'));
-  // pied hors de .w : main est une colonne dont .w s'étire, le pied reste en bas d'une page courte
-  $('#main').innerHTML = '<div class="w">' + banner + html + `</div><footer class="foot"><div>Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div>
-  <nav class="foot-nav" aria-label="${T('page.footer')}">${footL.join('<span aria-hidden="true">|</span>')}</nav></footer>`;
+  // pied hors de .w : main est une colonne dont .w s'étire, le pied reste en bas d'une page courte ; pas de pied sur la
+  // fiche artiste (choix de l'utilisateur) : la colonne des informations générales descend jusqu'en bas
+  $('#main').innerHTML = '<div class="w">' + banner + html + '</div>' + (kind === 'a' && A[key] ? '' : `<footer class="foot"><div>Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div>
+  <nav class="foot-nav" aria-label="${T('page.footer')}">${footL.join('<span aria-hidden="true">|</span>')}</nav></footer>`);
   // en-tête de page (fil d'Ariane, titre, sous-titre) dans un bandeau teinté ; tableaux dans un cadre défilant
   const w = $('#main .w'), h2 = w.querySelector(':scope>h2');
   // bandeau aux couleurs de l'accueil, sauf familles, sous-genres et artistes : couleur de leur famille (.fam)
@@ -850,6 +854,10 @@ function render() {
     if (li.length ? new Set(li.map(l => l.offsetTop)).size <= 2 : c.scrollHeight <= c.clientHeight + 2) { c.classList.add('fits'); return; }
     const b = document.createElement('button'); b.className = 'all'; b.textContent = T('page.show_all');
     b.onclick = () => { const o = c.classList.toggle('open'); b.textContent = o ? T('common.show_less') : T('page.show_all'); }; c.after(b); });
+  const am = $('#albMore');  // albums repliés de la fiche artiste
+  if (am) am.onclick = () => { const o = am.getAttribute('aria-expanded') !== 'true';
+    w.querySelectorAll('ol.al li[data-more]').forEach(li => li.hidden = !o); am.setAttribute('aria-expanded', o);
+    am.textContent = o ? T('common.show_less') : T('artist.show_more_albums', { n: A[key].albums.length - 3 }); };
   if (h === '#/map') mountMap();
   rowsObs.disconnect(); w.querySelectorAll('[data-rows]').forEach(c => rowsObs.observe(c));  // premier appel immédiat : rowsClip
   fillSelects(); tree(); saveUrl(); fixLinks($('#main')); fixLinks($('#tree'));
