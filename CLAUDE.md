@@ -70,7 +70,7 @@ ne pas oublier :
 
 - Composition `nb` seulement sur déclaration publique claire de l'artiste ; dans le doute, ne rien changer et le
   signaler. Composition vide = non vérifiée, jamais « homme par défaut » : `m` seulement si c'est vérifié (MusicBrainz
-  pour une personne, tous les membres connus pour un groupe ; `composition()` dans `build.py`). Seuls comptent les
+  pour une personne sûrement identifiée, tous les membres connus pour un groupe ; `composition()` et `merge_mb()` dans `build.py`). Seuls comptent les
   membres officiels et durables (une choriste ou une invitée ne rend pas un groupe mixte) ; un collectif aux membres
   changeants, hommes et femmes selon les albums, est `fx`. On classe l'artiste, pas le personnage (groupe virtuel, drag).
 - Tout nouveau sous-genre, famille ou classement a sa traduction dans chaque `data/i18n/<code>.json`.

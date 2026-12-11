@@ -381,7 +381,8 @@ def stage_export(artists):
         if not albums and a["albums"] and c["mbid"] in full:
             report.append(f"MATCH-DOUTEUX\t{a['name']}\t{c['name']} [{c.get('country')}] {c.get('dis')}")
         mb_out[aid] = {"mbid": c["mbid"], "country": c.get("country"), "gender": c.get("gender"), "type": c.get("type"),
-                       "begin": int(c["begin"]) if (c.get("begin") or "").isdigit() else None, "albums": albums}
+                       "begin": int(c["begin"]) if (c.get("begin") or "").isdigit() else None, "albums": albums,
+                       "queried": c["mbid"] in full}  # discographie interrogée (albums cherchés) : sinon albums vide
         if c.get("country") and c["country"] != a["country"] and c["country"] not in ("XE", "XW"):
             report.append(f"PAYS\t{a['name']}\tseed {a['country']} / MB {c['country']}")
         if (c.get("gender") or "").lower() == "female" and a["comp"] in ("", "m"):

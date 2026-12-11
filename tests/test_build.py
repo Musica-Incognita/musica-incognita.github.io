@@ -408,13 +408,27 @@ class FusionMusicBrainz(unittest.TestCase):
         self.assertEqual(len(w), 1)
         self.assertNotIn("seedType", a)  # champ de travail, absent de la base
 
+    def test_homme_seulement_si_identification_sure(self):
+        # v3 : le genre MusicBrainz ne fait « m » que si l'identifiant est sûr (album retrouvé, identifiant imposé, ou
+        # discographie non interrogée et même pays) ; discographie interrogée sans album retrouvé : homonyme possible
+        line = "Shy FX | GB | | Album (2000) [solo]"
+        homme = {"mbid": "x", "type": "Person", "gender": "male", "country": "GB"}
+        self.assertEqual(self.merge(line, homme)[0]["comp"], "m")
+        self.assertEqual(self.merge(line, dict(homme, country="US"))[0]["comp"], "")
+        self.assertEqual(self.merge(line, dict(homme, queried=True))[0]["comp"], "")
+        self.assertEqual(self.merge(line, dict(homme, queried=True, albums={"Album": {"y": 2000}}))[0]["comp"], "m")
+        with Seeds(a="# FAMILY Rock\n## Indie\n" + line + "\n") as ((_, _, artists, _), _w):
+            a = next(iter(artists.values()))
+        build.merge_mb(a, dict(homme, queried=True), {}, [].append, pinned=True)
+        self.assertEqual(a["comp"], "m")
+
     def test_nature_compatible_prend_le_detail_de_musicbrainz(self):
         a, w = self.merge("Chœur | BG | | Album (1975) [groupe]", {"mbid": "x", "type": "Choir"})
         self.assertEqual((a["type"], w), ("Choir", []))
 
     def test_nature_devinee_au_classement_n_est_qu_un_repli(self):
         # « * groupe » : nature devinée à l'ajout depuis un classement ; MusicBrainz la corrige sans avertissement
-        a, w = self.merge("Kool G Rap | US | | * groupe", {"mbid": "x", "type": "Person", "gender": "male"})
+        a, w = self.merge("Kool G Rap | US | | * groupe", {"mbid": "x", "type": "Person", "gender": "male", "country": "US"})
         self.assertEqual((a["type"], a["comp"], w), ("Person", "m", []))
         a, w = self.merge("Kool G Rap | US | | * groupe", {})
         self.assertEqual(a["type"], "Group")  # non identifié : la nature des seeds reste

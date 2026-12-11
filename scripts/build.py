@@ -243,12 +243,13 @@ def publishers(lists=None):
     return list(dict.fromkeys(c["name"].split(",")[0] for c in (lists or CHARTS).values() if not c.get("sales")))
 
 
-def composition(comp, m):
+def composition(comp, m, sure=True):
     """Composition affichée : celle des seeds si elle est donnée (f, fx, m, nb) ; sinon « m » pour une personne que
-    MusicBrainz dit de genre masculin ; sinon vide = non vérifiée (jamais « homme par défaut »). Un groupe n'est
-    masculin que si les seeds le disent (m), après vérification de tous ses membres."""
+    MusicBrainz dit de genre masculin, si l'identification est sûre (sure, calculé par merge_mb()) ; sinon vide = non vérifiée (jamais « homme par défaut » :
+    un homonyme mal choisi donnerait son genre). Un groupe n'est masculin que si les seeds le disent (m), après
+    vérification de tous ses membres."""
     if comp: return comp
-    if m.get("type") == "Person" and (m.get("gender") or "").lower() == "male": return "m"
+    if sure and m.get("type") == "Person" and (m.get("gender") or "").lower() == "male": return "m"
     return ""
 
 
@@ -268,12 +269,15 @@ def wiki_articles(a, items, warn):
 GROUP_TYPES = {"Group", "Orchestra", "Choir"}  # types MusicBrainz compatibles avec « [groupe] »
 
 
-def merge_mb(a, m, disc, warn, checked=None):
+def merge_mb(a, m, disc, warn, checked=None, pinned=False):
     """Ajoute à l'artiste les données MusicBrainz (m : son entrée de data/cache/musicbrainz.json, vide s'il n'est pas
     identifié ; disc : albums studio par MBID). La nature écrite dans les seeds (« [solo] », « [groupe] ») prime sur
     celle de MusicBrainz, et un désaccord est signalé (homonyme probable : voir « mbid » dans overrides.json) ; la
     nature d'une ligne « * solo » ou « * groupe » (ajout depuis un classement) n'est qu'un repli. Un écart d'année
-    déjà examiné (checked : data/year-checks.json, clé « Artiste|Titre », mêmes années seed et MB) n'est plus signalé."""
+    déjà examiné (checked : data/year-checks.json, clé « Artiste|Titre », mêmes années seed et MB) n'est plus signalé.
+    Identification sûre (pour déduire « m » du genre MusicBrainz) : identifiant imposé (pinned : overrides.json), un
+    album des seeds retrouvé, ou, discographie jamais interrogée, le même pays dans les seeds et sur MusicBrainz.
+    Discographie interrogée sans aucun album retrouvé : homonyme possible, composition laissée non vérifiée."""
     seed = a.pop("seedType", None)
     if not m.get("mbid"):
         return
@@ -300,7 +304,6 @@ def merge_mb(a, m, disc, warn, checked=None):
     if gender == "non-binary" and a["comp"] != "nb":
         warn(f"MB indique une personne non binaire pour « {a['name']} » (marquée {a['comp'] or 'non vérifiée'}) : "
              "nb seulement sur déclaration publique claire")
-    a["comp"] = composition(a["comp"], m if person else dict(m, type=a.get("type")))
     for alb in a["albums"]:
         hit = (m.get("albums") or {}).get(alb["t"])
         if hit:
@@ -310,6 +313,8 @@ def merge_mb(a, m, disc, warn, checked=None):
                     and (seen.get("seed"), seen.get("mb")) != (alb["y"], hit["y"]):
                 warn(f"année différente pour {a['name']} – {alb['t']}: seed {alb['y']} / MB {hit['y']}")
             if hit.get("id"): alb["mb"] = hit["id"]
+    sure = pinned or any(alb.get("v") for alb in a["albums"]) or (not m.get("queried") and m.get("country") == a["country"])
+    a["comp"] = composition(a["comp"], m if person else dict(m, type=a.get("type")), sure)
 
 
 def version_from_describe(s):
@@ -903,7 +908,7 @@ def main():
     # --- Enrichissement MusicBrainz ------------------------------------------------
     for a in artists.values():
         o = ov.get(a["id"], {})
-        merge_mb(a, mb.get(a["id"]) or {}, disc, warn, year_checks)
+        merge_mb(a, mb.get(a["id"]) or {}, disc, warn, year_checks, pinned=bool(o.get("mbid")))
         if o.get("country"): a["country"] = o["country"]
         if "comp" in o: a["comp"] = o["comp"]
         # articles Wikipédia {langue: titre} : ceux de l'élément Wikidata de son MBID ; « wiki » dans overrides.json

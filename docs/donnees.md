@@ -145,8 +145,11 @@ citent par `@Artiste`, dans leur propre famille. Les anciennes directives `# MOV
   - `m` : homme, ou groupe exclusivement masculin, seulement si c'est vérifié (pour un groupe : le genre de tous
     ses membres permanents est connu) ;
   - vide : composition non vérifiée (filtre « Non vérifiée »), jamais « homme par défaut ». À la construction, une
-    personne que MusicBrainz dit de genre masculin passe en `m` (`composition()` dans `build.py`) ; un groupe reste
-    non vérifié tant que les seeds ne disent pas `m` ou `fx`.
+    personne que MusicBrainz dit de genre masculin passe en `m` (`composition()` dans `build.py`), si son
+    identification est sûre : un album des seeds retrouvé sur MusicBrainz, un identifiant imposé (`overrides.json`),
+    ou, discographie jamais interrogée, le même pays dans les seeds et sur MusicBrainz (depuis la version 3 : une
+    discographie interrogée sans album retrouvé laisse l'artiste non vérifié, l'homonyme est possible). Un groupe
+    reste non vérifié tant que les seeds ne disent pas `m` ou `fx`.
   Seuls comptent les membres officiels et durables : une choriste, une invitée ou une musicienne de tournée ne
   fait pas d'un groupe masculin un groupe mixte (Pink Floyd est `m`). Un collectif dont les membres changent
   souvent, avec des hommes et des femmes selon les albums, est `fx`.
