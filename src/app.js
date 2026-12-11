@@ -47,7 +47,8 @@ const num = n => n.toLocaleString(LOCALE);
 function T(k, v) {
   let t = PACK.ui[k];
   if (t == null) return k;  // clé inconnue : visible telle quelle (check.py vérifie qu'aucune ne manque)
-  if (typeof t === 'object') t = t[PLURAL.select(v.n)] ?? t.other;
+  // pluriel sans nombre (appel sans variables) : forme « other », plutôt qu'une erreur qui bloquerait la page
+  if (typeof t === 'object') t = (typeof v?.n === 'number' ? t[PLURAL.select(v.n)] : null) ?? t.other;
   return v ? t.replace(/\{(\w+)\}/g, (m, x) => x in v ? (typeof v[x] === 'number' ? num(v[x]) : v[x]) : m) : t;
 }
 // listes « a, b et c » / « a, b ou c » selon la langue

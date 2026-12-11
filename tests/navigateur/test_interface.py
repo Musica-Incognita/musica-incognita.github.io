@@ -132,6 +132,12 @@ class Interface(PageTest):
             self.open(path)
             expect(p.locator("#main p.lead").first).to_contain_text(texte)
 
+    def test_pluriel_sans_variables(self):
+        # régression : T() sur une clé au pluriel sans { n } levait une TypeError
+        self.open("/?lang=fr")
+        self.assertEqual(self.js("T('common.n_artists', { n: 2 })"), "2 artistes")
+        self.assertEqual(self.js("T('common.n_artists')"), "{n} artistes")
+
     def test_au_hasard_sans_les_filtres(self):
         p = self.page
         self.open("/?lang=fr&sex=f")
