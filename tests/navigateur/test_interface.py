@@ -202,6 +202,14 @@ class Interface(PageTest):
         p.wait_for_timeout(300)
         self.assertLessEqual(page(), 0)
 
+    def test_pays_le_plus_long_sur_une_ligne(self):
+        # « República Democrática del Congo », le plus long nom de pays, tient sur la ligne réservée à l'origine
+        self.open("/artist/papa-wemba/?lang=es")
+        self.page.wait_for_function("document.getElementById('dyn').textContent !== ''")
+        v = self.page.locator(".pg-info .infobox tr").nth(1).locator(".v")
+        expect(v).to_contain_text("República Democrática del Congo")
+        self.assertLessEqual(v.evaluate("e => e.scrollHeight - e.clientHeight"), 0)
+
     def test_informations_generales_identiques_entre_artistes(self):
         # 7 lignes toujours présentes, de même hauteur quels que soient les champs connus ; absents : mention grise
         p = self.page

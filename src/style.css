@@ -75,7 +75,7 @@
   --icon-xs:14px;--icon-sm:16px;--icon-md:20px;--icon-lg:24px;--icon-xl:28px;
   --check-xs:12px;--check-sm:14px;--check-md:16px;--check-lg:20px;--check-xl:24px;
   --control-h:var(--ctl-h-md);--control-h-lg:var(--ctl-h-lg);--icon:var(--icon-md);--logo-size:56px;--t-brand:30px;--check:var(--check-md);
-  --header-h:80px;--side-w:260px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--info-col-w:380px;--v-lines:1;
+  --header-h:80px;--side-w:260px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--info-col-w:408px;--info-label-w:96px;--v-lines:1;
   /* infobox de la fiche artiste (ordinateur) : part de hauteur d'une ligne de texte réservée : bloc (écran moins
      en-tête, bandeau, pied) moins la légende, en 10 parts (4 lignes à 1 ligne, 3 à 2 lignes ; la hauteur d'une case
      compte son filet) */
@@ -421,11 +421,14 @@ table.rk .eq{display:block;font:var(--fw-regular) var(--t-xs) var(--txt);color:v
    pleine largeur, collé au filet du bandeau, au-dessus du contenu */
 .pg-info{order:-1;margin:calc(-1 * var(--s-6)) calc(-1 * var(--gutter)) var(--s-5)}
 .pg-box{display:flex;flex-direction:column;background:var(--box);border-bottom:var(--bw) solid var(--line)}
-.pg-info .infobox{flex:1;float:none;width:100%;margin:0;border:0;border-radius:0;background:none;font-size:var(--t-body)}
+.pg-info .infobox{flex:1;float:none;width:100%;margin:0;table-layout:fixed;border:0;border-radius:0;background:none;font-size:var(--t-body)}
 .pg-info .infobox caption{padding:var(--s-4) var(--s-5);border-radius:0;font-size:var(--t-lg);text-align:center}
-.pg-info .infobox th{padding:var(--s-3) var(--s-2) var(--s-3) var(--s-5);vertical-align:middle}
-.pg-info .infobox td{padding:var(--s-3) var(--s-5) var(--s-3) var(--s-2)}
-.pg-info .infobox td[colspan]{padding-left:var(--s-5)}
+/* libellé de largeur fixe (--info-label-w, plus ses marges : tableau en mise en page fixe, colonnes identiques pour tous
+   les artistes ; le plus long libellé des langues : « Activo desde ») ; marges --s-4 aux bords, --s-3 au milieu :
+   un nom de pays de 268 px tient sur une ligne */
+.pg-info .infobox th{width:calc(var(--info-label-w) + var(--s-4) + var(--s-3));padding:var(--s-3) var(--s-3) var(--s-3) var(--s-4);white-space:nowrap;vertical-align:middle}
+.pg-info .infobox td{padding:var(--s-3) var(--s-4) var(--s-3) 0}
+.pg-info .infobox td[colspan]{padding-left:var(--s-4)}
 /* fiche artiste : hauteur de ligne fixe, la même pour tous les artistes : sa part du bloc sur ordinateur
    (--info-unit), au moins ses --v-lines lignes de texte (tr.l1, tr.l2) ; sans marge haute ni basse, le texte centré
    verticalement : une valeur sur 2 lignes ou un écran bas réduisent l'espace autour, jamais la hauteur d'une ligne

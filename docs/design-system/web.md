@@ -13,7 +13,7 @@
 │ collant,     │ │ fil d'Ariane / titre / sous-titre                                           │   │
 │ défile       │ └──────────────────────────── filet 4 px couleur de famille ──────────────────┘   │
 │ seul         │ contenu (marges latérales --gutter : 16 à 40 px)          ┌ infobox 300 px ┐      │
-│              │ (fiche artiste : colonne d'informations 380 px collée à droite, du bandeau au pied)   │
+│              │ (fiche artiste : colonne d'informations 408 px collée à droite, du bandeau au pied)   │
 │ fond --page  │ fond --bg, filet gauche --line                            └────────────────┘      │
 └──────────────┴──────────────────────────────────────────────────────────────────────────────────┘
 ```

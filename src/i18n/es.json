@@ -48,7 +48,7 @@
  "api.rule_updates": "Se actualiza con el sitio; un cambio de formato incrementa <code>version</code> en <code>index.json</code>.",
  "api.rules": "Reglas",
  "api.subtitle": "Los datos del sitio en JSON, de solo lectura",
- "artist.active_since": "En activo desde",
+ "artist.active_since": "Activo desde",
  "artist.band": "Grupo",
  "artist.born": "Nacimiento",
  "artist.character": "Personaje",
