@@ -748,11 +748,11 @@ function subPage(id) {
    ${related.length ? `<tr><td colspan="2" class="hd">${T('subgenre.neighbouring_subgenres')}</td></tr><tr><td colspan="2">${related.map(sLink).join(' · ')}</td></tr>` : ''}
   </table>
   <p class="lead wide"><b>${esc(s.name)}</b> (${esc(s.era)}) - ${esc(s.desc)}</p>
-  <h3>${T('subgenre.core_discography')}${shown.length !== ar.length ? ` <small>· ${T('subgenre.shown_with_filters', { shown: shown.length, total: ar.length })}</small>` : ''}</h3>
+  <h3 class="sec">${T('subgenre.core_discography')}${shown.length !== ar.length ? ` <small>· ${T('subgenre.shown_with_filters', { shown: shown.length, total: ar.length })}</small>` : ''}</h3>
   <p class="hat">${T('subgenre.core_discography_note')}</p>
   ${shown.length ? `<ol class="al plain">${shown.filter(a => a.albums[0]).map(a => { const x = pickOf(a, id);
     return `<li><span class="al-t">${albumTxt(x)}</span>${listen(a, x)}<div class="al-s"><div>${aLink(a)}</div><div>${countryF(a.country)}</div></div></li>`; }).join('')}</ol>` : `<p class="empty">${T('table.none')}</p>`}
-  <h3>${T('subgenre.see_also')}</h3>
+  <h3 class="sec">${T('subgenre.see_also')}</h3>
   <p>${T('subgenre.see_also_family', { family: `<a href="#/family/${f.id}">${esc(f.name)}</a>`, list: f.subs.filter(x => x !== id).map(sLink).join(' · ') })}</p>`;
 }
 const WHY = () => ({ e: T('related.editorial_link'), s: T('related.same_scene') });
@@ -763,7 +763,7 @@ function artistPage(id) {
   const scene = sims.filter(x => x.why === 's');
   const s0 = S[a.subs[0]];
   const fams = a.fam;
-  // albums : sélection éditoriale d'abord (« par où commencer ») ; les albums repris des classements ensuite.
+  // albums : sélection éditoriale d'abord (« albums incontournables ») ; les albums repris des classements ensuite.
   // Pour un artiste venu des classements seulement, ses 3 albums les mieux classés servent de porte d'entrée.
   // album, puis lien d'écoute sur la même ligne ; classements sur une deuxième ligne, affichée par l'étoile
   // 5 albums ou plus : les 3 premiers, puis « Afficher plus » (4 albums ou moins : tous, le bouton n'en montrerait qu'un)
@@ -774,11 +774,11 @@ function artistPage(id) {
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › <a href="#/family/${s0.family}">${esc(F[s0.family].name)}</a> › ${sLink(s0.id)} › ${esc(a.name)}</div>
   <h2>${esc(a.name)}</h2>
   <div class="art"><div class="art-c">
-  <section class="art-s"><h3>${T('artist.essential_albums')}</h3>
+  <section class="art-s"><h3 class="sec">${T('artist.essential_albums')}</h3>
   <ol class="al">${start.concat(more).map(albLi).join('')}</ol>
   ${fold ? `<button class="all" id="albMore" aria-expanded="false">${T('artist.show_more_albums', { n: a.albums.length - 3 })}</button>` : ''}</section>
-  ${near.length ? `<section class="art-s"><h3>${T('artist.related_artists')}</h3>${inl(near.map(x => `${aLink(x.a)} <small title="${esc(x.why.split('').map(w => WHY()[w]).join(' + '))}">(${esc(S[x.a.subs[0]].name)})</small>`))}</section>` : ''}
-  ${scene.length ? `<section class="art-s"><h3>${T('artist.same_scene')}</h3>${inl(scene.map(x => `${aLink(x.a)} <small>(${esc(country(x.a.country))})</small>`))}</section>` : ''}</div>
+  ${near.length ? `<section class="art-s"><h3 class="sec">${T('artist.related_artists')}</h3>${inl(near.map(x => `${aLink(x.a)} <small title="${esc(x.why.split('').map(w => WHY()[w]).join(' + '))}">(${esc(S[x.a.subs[0]].name)})</small>`))}</section>` : ''}
+  ${scene.length ? `<section class="art-s"><h3 class="sec">${T('artist.same_scene')}</h3>${inl(scene.map(x => `${aLink(x.a)} <small>(${esc(country(x.a.country))})</small>`))}</section>` : ''}</div>
   <div class="art-info">
   <table class="infobox"><caption>${T('artist.general_information')}</caption>
     ${wikiRow(a)}

@@ -43,6 +43,9 @@ Capture : [web-famille.png](captures/web-famille.png).
    liens d'écoute centrés verticalement.
 5. « Voir aussi » : les autres sous-genres de la famille.
 
+Titres de section `h3.sec` alignés sur le fil d'Ariane (`--crumb-shift`), comme sur la fiche artiste ; phrase de
+présentation et contenu alignés sur le nom.
+
 Capture : [web-sous-genre.png](captures/web-sous-genre.png), [mobile-sous-genre.png](captures/mobile-sous-genre.png).
 
 ## Artiste `#/artist/<artiste>`
@@ -56,8 +59,9 @@ Capture : [web-sous-genre.png](captures/web-sous-genre.png), [mobile-sous-genre.
 
 Sections (`section.art-s` : albums, proches, même scène) : sur ordinateur, même hauteur allouée entre le bandeau et
 le pied de page (`flex: 1 1 0` ; une section plus longue garde sa hauteur, les autres se partagent le reste), pour
-ne pas laisser de grand vide sous la dernière. Titres `h3` alignés sur le fil d'Ariane (`--crumb-shift`), contenu
-aligné sur le nom de l'artiste.
+ne pas laisser de grand vide sous la dernière. Titres `h3.sec` alignés sur le fil d'Ariane (`--crumb-shift`), contenu
+aligné sur le nom de l'artiste. L'album prime sur la catégorie : titres de section en `--t-lead`, titres d'albums et
+numéros en `--t-lg` (année en `--t-md`) ; sur mobile, albums en `--t-md` (année en `--t-lead`).
 
 Capture : [web-artiste.png](captures/web-artiste.png), [web-artiste-sombre.png](captures/web-artiste-sombre.png),
 [mobile-artiste.png](captures/mobile-artiste.png).

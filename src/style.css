@@ -408,8 +408,12 @@ table.rk .eq{display:block;font:var(--fw-regular) var(--t-xs) var(--txt);color:v
 .art-info{order:-1}
 .art-info .infobox{font-size:var(--t-body)}
 .art-s:first-child>h3{margin-top:0}
-/* titres de section alignés sur le fil d'Ariane, contenu sur le nom de l'artiste */
-.art-s>h3{margin-left:var(--crumb-shift)}
+/* titres de section (fiches artiste et sous-genre) alignés sur le fil d'Ariane, contenu sur le nom */
+h3.sec{margin-left:var(--crumb-shift)}
+/* fiche artiste : l'album recommandé prime sur le nom de la catégorie (titre de section petit, album grand) */
+.art-s>h3{font-size:var(--t-lead)}
+.art-s ol.al li{font-size:var(--t-md)}
+.art-s ol.al i,.art-s ol.al li::before{font-size:var(--t-lg)}
 /* ---------- carte générique : bande de titre à l'aplat de la famille, corps sur fond --box (modèle de l'infobox) ---------- */
 .card{overflow:hidden;border:var(--bw) solid var(--line);border-radius:var(--k-r,var(--r-md));background:var(--box)}
 .card>.card-h{margin:0;padding:var(--k-py,var(--s-3)) var(--k-px,var(--s-4));background:var(--fs);color:var(--on-fs);font:var(--fw-bold) var(--k-fs,var(--t-md))/var(--lh-snug) var(--disp);letter-spacing:var(--tr-title)}
@@ -527,6 +531,8 @@ ol.al.plain li::before{content:none}
   .hero .figs{gap:var(--s-4)}
   h3{font-size:var(--t-md)}
   .infobox{float:none;width:100%;margin:0 0 var(--s-4)}
+  .art-s ol.al li{font-size:var(--t-lead)}
+  .art-s ol.al i,.art-s ol.al li::before{font-size:var(--t-md)}
   .cols{grid-template-columns:minmax(0,1fr)}
   table.wt,table.wt tbody{display:block}
   table.wt tr:first-child{display:none}
