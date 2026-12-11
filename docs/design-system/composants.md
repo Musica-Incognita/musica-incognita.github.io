@@ -263,15 +263,18 @@ Variantes :
 - Sous-titres de section `.hd` (« Sous-genres voisins ») : `--t-sm` 600 `--mut`, dans la même case (`td[colspan]`) que leur contenu.
 - Contenu (fiche artiste) : article Wikipédia (en premier, s'il existe), origine (drapeau), type, composition (icône),
   date, genres, famille.
-- Fiches artiste et sous-genre (`.pg`) : l'infobox remplit une colonne `.pg-info` (`--info-col-w`, 380 px) à droite de `.pg-main` (fiche artiste :
-  albums, proches, même scène ; sous-genre : discographie, voir aussi), du filet du bandeau au pied de page, collée au bord droit : bloc à fond `--box`, filet gauche `--line`,
-  sans bordure ni rayon, texte `--t-body`, légende « Informations générales » `--t-lg` centrée, cellules en
-  `--s-3` / `--s-5`. Le tableau est dans un bloc collant `.pg-box` (sous l'en-tête et le filet de famille quand on fait défiler ;
-  fond `--box` et filet gauche sur ce bloc seulement, la colonne reste blanche dessous) haut de
-  l'écran moins l'en-tête, le bandeau et le pied de page (`--band-h`, `--foot-h` : mesurés par `src/app.js`, écrits
-  en tokens de `:root` dans la feuille `#dyn`) ; il le remplit (lignes de même part de hauteur, libellés et valeurs
-  centrés verticalement). Le pied de page touche la colonne (sans marge haute) et son filet va jusqu'au bord droit. Sur mobile : encadré pleine largeur au-dessus des albums
-  (`order:-1`), en `--t-body`.
+- Fiches artiste et sous-genre (`.pg`) : l'infobox « Informations générales » est dans un bloc `.pg-box` à fond
+  `--box`, sans bordure ni arrondi, trait gris `--line` dessous ; le tableau le remplit (lignes de même part de
+  hauteur, libellés et valeurs centrés verticalement), texte `--t-body`, légende `--t-lg` centrée, cellules en
+  `--s-3` / `--s-5`. Jamais de barre de défilement dans le bloc : il s'agrandit si son contenu l'exige (longue liste
+  de sous-genres voisins).
+  - Ordinateur : colonne `.pg-info` (`--info-col-w`, 380 px) à droite de `.pg-main` (fiche artiste : albums,
+    proches, même scène ; sous-genre : discographie, voir aussi), du filet du bandeau au pied de page, collée au bord
+    droit, filet gauche `--line`. Le bloc est collant sous l'en-tête et le filet de famille, d'au moins la hauteur de
+    l'écran moins l'en-tête, le bandeau et le pied de page (`--band-h`, `--foot-h` : mesurés par `src/app.js`, écrits
+    en tokens de `:root` dans la feuille `#dyn`) ; dessous, la colonne reste blanche. Sans défilement, le filet du
+    pied de page (remonté de `--bw`) recouvre le trait gris du bloc et va jusqu'au bord droit.
+  - Mobile : pleine largeur, collé au filet du bandeau, au-dessus du contenu.
 
 ## Listes d'albums numérotées `ol.al`
 - Une ligne par album, filet bas `--line`, retrait gauche `--s-7`.

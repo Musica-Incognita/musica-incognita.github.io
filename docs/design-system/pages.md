@@ -36,8 +36,8 @@ Capture : [web-famille.png](captures/web-famille.png).
 ## Sous-genre `#/subgenre/<sous-genre>`
 1. Bandeau `.ph` : fil d'Ariane, nom, description du sous-genre en sous-titre (`.sub-t`).
 2. Colonne `.pg-info` à droite, du bandeau au pied de page, collée au bord, comme sur la fiche artiste : infobox
-   « Informations générales » (famille, période, origines (3 pays), nombre d'artistes, composition, sous-genres voisins). Sur mobile, au-dessus
-   de la discographie.
+   « Informations générales » (famille, période, origines (3 pays), nombre d'artistes, composition, sous-genres voisins). Sur mobile, pleine
+   largeur, collée au bandeau, au-dessus de la discographie.
 3. « Discographie de base » (avec « N/M avec les filtres » si besoin) : introduction `.hat` et liste sans numéros
    (`ol.al.plain`) d'un album par artiste, pour tous les artistes du sous-genre (pas de tableau d'artistes : il
    répétait ces albums) ; puis `.al-s` : artiste (icône de composition), pays en dessous ;

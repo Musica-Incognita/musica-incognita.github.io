@@ -408,8 +408,15 @@ table.rk .eq{display:block;font:var(--fw-regular) var(--t-xs) var(--txt);color:v
 /* fiche artiste : contenu à gauche, informations générales en colonne à droite, du bandeau au pied de page, collée
    au bord droit (sur mobile : encadré au-dessus des albums) */
 .pg{display:flex;flex-direction:column}
-.pg-info{order:-1}
-.pg-info .infobox{font-size:var(--t-body)}
+/* bloc des informations : fond --box, sans bordure ni arrondi, trait gris dessous ; le tableau le remplit. Sur mobile,
+   pleine largeur, collé au filet du bandeau, au-dessus du contenu */
+.pg-info{order:-1;margin:calc(-1 * var(--s-6)) calc(-1 * var(--gutter)) var(--s-5)}
+.pg-box{display:flex;flex-direction:column;background:var(--box);border-bottom:var(--bw) solid var(--line)}
+.pg-info .infobox{flex:1;float:none;width:100%;margin:0;border:0;border-radius:0;background:none;font-size:var(--t-body)}
+.pg-info .infobox caption{padding:var(--s-4) var(--s-5);border-radius:0;font-size:var(--t-lg);text-align:center}
+.pg-info .infobox th{padding:var(--s-3) var(--s-2) var(--s-3) var(--s-5);vertical-align:middle}
+.pg-info .infobox td{padding:var(--s-3) var(--s-5) var(--s-3) var(--s-2)}
+.pg-info .infobox td[colspan]{padding-left:var(--s-5)}
 .pg-main>h3:first-child,.art-s:first-child>h3{margin-top:0}
 /* titres de section (fiches artiste et sous-genre) alignés sur le fil d'Ariane, contenu sur le nom */
 h3.sec{margin-left:var(--crumb-shift)}
@@ -569,19 +576,14 @@ ol.al.plain li::before{content:none}
   .pg-main{padding:var(--s-6) 0 var(--s-9)}
   .pg-main:has(>.art-s){display:flex;flex-direction:column}
   .art-s{flex:1 1 0}
-  /* bloc collant sous l'en-tête, haut de l'écran moins l'en-tête, le bandeau et le pied de page (--band-h, --foot-h :
-     mesurés par src/app.js) ; le tableau le remplit, ses lignes se partagent la hauteur */
   .ph-line{position:sticky;top:var(--header-h);z-index:var(--z-sticky)}
-  /* sous le bloc, la colonne reste blanche */
-  .pg-box{position:sticky;top:calc(var(--header-h) + var(--bw-accent));display:flex;flex-direction:column;height:calc(var(--viewport-h) - var(--header-h) - var(--band-h) - var(--foot-h));overflow:auto;background:var(--box);border-left:var(--bw) solid var(--line)}
-  .pg-info{order:0}
-  .pg-info .infobox{flex:1;float:none;width:100%;margin:0;border:0;border-radius:0;background:none}
-  .pg-info .infobox caption{padding:var(--s-4) var(--s-5);border-radius:0;font-size:var(--t-lg);text-align:center}
-  .pg-info .infobox th{padding:var(--s-3) var(--s-2) var(--s-3) var(--s-5);vertical-align:middle}
-  .pg-info .infobox td{padding:var(--s-3) var(--s-5) var(--s-3) var(--s-2)}
-  .pg-info .infobox td[colspan]{padding-left:var(--s-5)}
-  /* pied collé à la colonne ; son filet ferme la dernière ligne et va jusqu'au bord droit, signature centrée comme ailleurs */
-  main:has(.pg)>.foot{margin-top:0;margin-right:0;padding-right:var(--gutter)}
+  /* bloc collant sous l'en-tête et le filet : au moins le haut de l'écran moins l'en-tête, le bandeau et le pied de page
+     (--band-h, --foot-h : mesurés par src/app.js), plus si son contenu l'exige (jamais de barre de défilement) ; ses
+     lignes se partagent la hauteur. Sous le bloc, la colonne reste blanche */
+  .pg-info{order:0;margin:0}
+  .pg-box{position:sticky;top:calc(var(--header-h) + var(--bw-accent));min-height:calc(var(--viewport-h) - var(--header-h) - var(--band-h) - var(--foot-h));border-left:var(--bw) solid var(--line)}
+  /* pied collé à la colonne : son filet recouvre le trait gris du bloc et va jusqu'au bord droit, signature centrée */
+  main:has(.pg)>.foot{margin-top:calc(-1 * var(--bw));margin-right:0;padding-right:var(--gutter)}
   .side-head{display:flex;flex:none;align-items:center;justify-content:space-between;margin:calc(-1 * var(--s-2)) calc(-1 * var(--s-3)) var(--s-3) 0}
   .side-head b{font:var(--fw-bold) var(--t-md)/var(--lh-none) var(--disp);color:var(--fg)}
   #burger .i-open,body.side-off #burger .i-close{display:none}
