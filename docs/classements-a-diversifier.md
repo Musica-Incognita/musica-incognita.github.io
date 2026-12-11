@@ -1,43 +1,52 @@
 # Diversifier les classements : plan de recherche
 
 Document de travail : trouver de nouveaux classements d'albums, pour couvrir les
-familles et les langues que les 17 listes actuelles laissent de côté. Rien n'est encore décidé : chaque piste
+familles et les langues que les 17 listes de départ laissaient de côté. Rien n'est encore décidé : chaque piste
 ci-dessous est **à vérifier** (existence, taille, accès), puis l'utilisateur choisit ce qui entre dans le site.
 
-État au 2026-12-10, version 2.5 ; listes retenues intégrées le 2026-12-11 (voir « Listes retenues »).
+État au 2026-12-11, version 2.5 : listes retenues intégrées (voir « Listes retenues »), tableau du constat recalculé.
 
 ## Constat
 
-Les 17 classements actuels (Rolling Stone 500 et 21e siècle, NME 500, Paste 300, Apple Music 100, Pitchfork par
-décennie, Rolling Stone Metal et Hip-hop, Metal Hammer, meilleures ventes) sont tous anglo-saxons et surtout rock.
-Le rock fournit à lui seul 212 des 598 albums du classement agrégé, et cinq familles n'ont aucun album classé.
+Au départ (2026-12-10), les 17 classements (Rolling Stone 500 et 21e siècle, NME 500, Paste 300, Apple Music 100,
+Pitchfork par décennie, Rolling Stone Metal et Hip-hop, Metal Hammer, meilleures ventes) étaient tous anglo-saxons et
+surtout rock : le rock fournissait 212 des 598 albums du classement agrégé, et cinq familles n'avaient aucun album
+classé (Drum & bass, Rap francophone, Moyen-Orient & Asie, Musiques d'Europe, Musique classique).
+
+Au 2026-12-11, après l'intégration des listes retenues, 27 classements. Le classement agrégé compte 1 000 albums,
+dont 996 rattachés à une fiche ; le rock en fournit 298. Rap francophone et Musique classique n'ont toujours aucun
+album classé ; Musiques d'Europe et Moyen-Orient & Asie ont des badges mais aucun album dans le classement agrégé
+(listes nationales à 0,5, voir plus bas).
 
 Part des albums affichés qui figurent dans au moins un classement, par famille (famille = celle du premier
-sous-genre de l'artiste) :
+sous-genre de l'artiste), au 2026-12-11 :
 
 | Famille | Artistes | Albums | Albums classés | Part | Dans le classement agrégé |
 |---|---|---|---|---|---|
-| Drum & bass | 87 | 123 | 0 | 0 % | 0 |
 | Rap francophone | 54 | 79 | 0 | 0 % | 0 |
-| Moyen-Orient, Maghreb & Asie | 339 | 382 | 0 | 0 % | 0 |
-| Musiques d'Europe | 648 | 708 | 0 | 0 % | 0 |
 | Musique classique | 69 | 98 | 0 | 0 % | 0 |
-| Chanson & pop francophone | 104 | 191 | 9 | 5 % | 1 |
-| Amérique latine | 392 | 550 | 29 | 5 % | 5 |
-| Afrique | 158 | 218 | 14 | 6 % | 1 |
-| Reggae & Caraïbes | 126 | 180 | 21 | 12 % | 2 |
-| Jazz | 253 | 438 | 58 | 13 % | 16 |
-| Classique moderne, expérimental & BO | 146 | 249 | 33 | 13 % | 2 |
-| Électronique | 363 | 550 | 80 | 15 % | 21 |
-| Bass music | 80 | 110 | 16 | 15 % | 5 |
-| Blues | 91 | 139 | 21 | 15 % | 2 |
-| Pop | 681 | 990 | 203 | 21 % | 61 |
-| Soul, R&B & funk | 267 | 474 | 143 | 30 % | 60 |
-| Metal | 429 | 693 | 223 | 32 % | 14 |
-| Country & folk | 263 | 442 | 145 | 33 % | 55 |
-| Punk | 305 | 456 | 174 | 38 % | 64 |
-| Hip-hop | 393 | 582 | 244 | 42 % | 75 |
-| Rock | 504 | 978 | 487 | 50 % | 212 |
+| Moyen-Orient, Maghreb & Asie | 340 | 383 | 5 | 1 % | 0 |
+| Drum & bass | 87 | 123 | 3 | 2 % | 0 |
+| Chanson & pop francophone | 104 | 191 | 11 | 6 % | 7 |
+| Afrique | 158 | 218 | 17 | 8 % | 5 |
+| Musiques d'Europe | 648 | 712 | 84 | 12 % | 0 |
+| Blues | 91 | 139 | 21 | 15 % | 7 |
+| Bass music | 80 | 111 | 21 | 19 % | 9 |
+| Classique moderne, expérimental & BO | 157 | 263 | 54 | 21 % | 15 |
+| Amérique latine | 403 | 580 | 151 | 26 % | 23 |
+| Électronique | 396 | 601 | 169 | 28 % | 52 |
+| Jazz | 280 | 483 | 144 | 30 % | 32 |
+| Soul, R&B & funk | 267 | 474 | 144 | 30 % | 82 |
+| Reggae & Caraïbes | 146 | 205 | 64 | 31 % | 10 |
+| Metal | 429 | 695 | 225 | 32 % | 33 |
+| Pop | 745 | 1076 | 349 | 32 % | 117 |
+| Punk | 305 | 456 | 174 | 38 % | 93 |
+| Hip-hop | 393 | 587 | 255 | 43 % | 123 |
+| Country & folk | 299 | 490 | 222 | 45 % | 90 |
+| Rock | 505 | 987 | 502 | 51 % | 298 |
+
+Moyen-Orient & Asie reste presque vide : ses artistes indonésiens sont rangés en pop (« Pop & rock indonésiens »), et
+les listes coréenne et taïwanaise sont reportées.
 
 Pour recalculer ce tableau : lire `data/db.json` (après `build.py`), compter par famille les albums qui ont un
 champ `c` (classements), et les albums de `charts.albums` par famille de leur artiste.
