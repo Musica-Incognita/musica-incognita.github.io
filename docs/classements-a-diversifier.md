@@ -280,8 +280,9 @@ Après ces décisions, dans l'ordre d'intégration proposé (familles sans badge
 Toutes pèsent 0,5. Les 203 artistes qu'elles citaient et qui manquaient à la base sont dans
 `data/seeds/31_classements_genre.txt`, rangés dans des sous-genres existants. Les crédits qui désignent un artiste
 déjà présent passent par `CHART_ARTIST_ALIASES` (« Roland Kirk », « The Maytals »…). Les albums non rattachés sont
-des compilations, ou des albums d'artistes qui ont déjà 9 albums sur leur fiche (`MAX_ALBUMS` : Miles Davis, Brian
-Eno, Madonna…). Deux corrections du code sont venues avec ces listes :
+des compilations, ou des albums écartés de fiches déjà pleines : un artiste qui a plusieurs albums classés en affiche
+5 au plus (`MAX_ALBUMS`), ceux du classement agrégé d'abord, et un album cité par une seule liste à 0,5 passe après
+(Miles Davis, Brian Eno, Madonna…). Deux corrections du code sont venues avec ces listes :
 - `norm()` réduisait les noms en hangul ou en chinois à une chaîne vide, qui se rattachait à Sigur Rós « ( ) » ou à
   Justice « † » ;
 - le rapprochement « artiste et album inversés » (propre à NME) rattachait « Hollie Cook – *Twice* » au groupe
