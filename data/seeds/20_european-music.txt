@@ -2,7 +2,7 @@
 
 # FAMILY Musiques d'Europe
 
-## Fado | 1930-2025 | Le chant de Lisbonne et de Coimbra : guitare portugaise, voix nue et saudade.
+## Fado | fado | 1930-2025 | Le chant de Lisbonne et de Coimbra : guitare portugaise, voix nue et saudade.
 Amália Rodrigues | PT | f | Busto (1962); Com Que Voz (1970)
 Carlos Paredes | PT | | Guitarra Portuguesa (1967)
 Carlos do Carmo | PT | | Um Homem na Cidade (1977)
@@ -14,7 +14,7 @@ Cristina Branco | PT | f | Ulisses (2005)
 Ana Moura | PT | f | Para Além da Saudade (2007)
 Camané | PT | | Do Amor e dos Dias (2010)
 
-## Movida & chanson espagnole | 1971-2025 | Cantautores de la transition, explosion pop de la Movida madrilène et indie espagnol.
+## Movida & chanson espagnole | movida-spanish-song | 1971-2025 | Cantautores de la transition, explosion pop de la Movida madrilène et indie espagnol.
 Joan Manuel Serrat | ES | | Mediterráneo (1971)
 Alaska y Dinarama | ES | fx | Deseo carnal (1984)
 Mecano | ES | fx | Entre el cielo y el suelo (1986); Descanso dominical (1988)
@@ -31,7 +31,7 @@ Los Secretos | ES | m | Algo prestado (2015)
 Lluís Llach | ES | m | Viatge a Itaca (1975)
 Maria Arnal & Marcel Bagés | ES | fx | 45 cerebros y 1 corazón (2017); Clamor (2021)
 
-## Rock & indie espagnols | 1964-2025 | Pop des années 60, rock andalou, heavy, punk basque et rock urbain, puis indie espagnol des années 90 à aujourd'hui.
+## Rock & indie espagnols | spanish-rock-indie | 1964-2025 | Pop des années 60, rock andalou, heavy, punk basque et rock urbain, puis indie espagnol des années 90 à aujourd'hui.
 Los Brincos | ES | m | Los Brincos (1964)
 Los Bravos | ES | m | Black Is Black (1966)
 Triana | ES | m | El patio (1975)
@@ -56,7 +56,7 @@ Carolina Durante | ES | m | Carolina Durante (2019)
 Toundra | ES | m | Vortex (2018)
 Enrique Bunbury | ES | m | Pequeño (1999); Hellville de Luxe (2008)
 
-## Musiques bretonnes & régionales de France | 1971-2025 | Harpe celtique, fest-noz, gwerz et chant occitan : les langues et musiques des régions.
+## Musiques bretonnes & régionales de France | breton-regional-music-of-france | 1971-2025 | Harpe celtique, fest-noz, gwerz et chant occitan : les langues et musiques des régions.
 @Alan Stivell
 Tri Yann | FR | m | Tri Yann an Naoned (1972)
 Malicorne | FR | fx | Almanach (1976)
@@ -65,7 +65,7 @@ Dan Ar Braz | FR | | Héritage des Celtes (1994)
 Denez Prigent | FR | | Irvi (2000)
 Nolwenn Leroy | FR | f | Bretonne (2010)
 
-## Chanson italienne (cantautori & canzone) | 1960-2000 | Les auteurs-compositeurs italiens et la chanson napolitaine : poésie, engagement et mélodies amples.
+## Chanson italienne (cantautori & canzone) | italian-song-cantautori-canzone | 1960-2000 | Les auteurs-compositeurs italiens et la chanson napolitaine : poésie, engagement et mélodies amples.
 Luigi Tenco | IT | | Luigi Tenco (1962)
 Mina | IT | f | Studio Uno 66 (1966)
 Fabrizio De André | IT | | La buona novella (1970); Non al denaro non all'amore né al cielo (1971); Crêuza de mä (1984)
@@ -98,7 +98,7 @@ Alberto Fortis | IT | m | Alberto Fortis (1979)
 Luca Carboni | IT | m | Carboni (1992)
 Nuova Compagnia di Canto Popolare | IT | fx | La gatta Cenerentola (1976)
 
-## Pop italienne (musica leggera) | 1958-2025 | Les voix et les tubes de la variété italienne, de Celentano à Tiziano Ferro.
+## Pop italienne (musica leggera) | italian-pop-musica-leggera | 1958-2025 | Les voix et les tubes de la variété italienne, de Celentano à Tiziano Ferro.
 Adriano Celentano | IT | m | Adriano Celentano con Giulio Libano e la sua orchestra (1960)
 Gianni Morandi | IT | m | Gianni Morandi (1963)
 Patty Pravo | IT | f | Patty Pravo (1968)
@@ -118,7 +118,7 @@ Cesare Cremonini | IT | m | Maggese (2005)
 Tiziano Ferro | IT | m | Nessuno è solo (2006)
 Laura Pausini | IT | f | Laura Pausini (1993); La mia risposta (1998)
 
-## Rock italien | 1977-2025 | Rock de stade, new wave, punk émilien et indie : le rock chanté en italien.
+## Rock italien | italian-rock | 1977-2025 | Rock de stade, new wave, punk émilien et indie : le rock chanté en italien.
 Vasco Rossi | IT | m | Bollicine (1983)
 Ligabue | IT | m | Buon compleanno Elvis (1995) > Vasco Rossi
 Litfiba | IT | m | 17 re (1986)
@@ -156,7 +156,7 @@ Carmen Consoli | IT | f | Confusa e felice (1997)
 Gianna Nannini | IT | f | Latin Lover (1982)
 Casino Royale | IT | | Sempre più vicini (1995)
 
-## Musiques grecques (rébétiko, laïko, éntekhno) | 1930-2010 | Le blues des ports grecs au bouzouki, puis la chanson savante des grands compositeurs et la pop des tavernes.
+## Musiques grecques (rébétiko, laïko, éntekhno) | greek-music-rebetiko-laiko-entechno | 1930-2010 | Le blues des ports grecs au bouzouki, puis la chanson savante des grands compositeurs et la pop des tavernes.
 Markos Vamvakaris | GR | | Bouzouki Pioneer 1932-1940 (1998, compil)
 Mikis Theodorakis | GR | | Axion Esti (1964)
 Manos Hadjidakis | GR | | To Chamogelo tis Tzokontas (1965)
@@ -176,7 +176,7 @@ Giannis Markopoulos | GR | m | Ithageneia (1976)
 Stavros Xarchakos | GR | m | To megalo mas tsirko (1973)
 Locomondo | GR | m | Rebel Rebel (2009)
 
-## Rock & pop grecs | 1965-2025 | Rock chanté en grec, de Pavlos Sidiropoulos à Trypes et Xylina Spathia, et pop grecque.
+## Rock & pop grecs | greek-rock-pop | 1965-2025 | Rock chanté en grec, de Pavlos Sidiropoulos à Trypes et Xylina Spathia, et pop grecque.
 Pavlos Sidiropoulos | GR | m | Flou (1979)
 Fatme | GR | m | Fatme (1983)
 Termites | GR | m | Termites (1983)
@@ -194,7 +194,7 @@ Sakis Rouvas | GR | m | Ola kala (1999)
 Keep Shelly in Athens | GR | fx | At Home (2013)
 Sigmatropic | GR | | Sixteen Haiku and Other Stories (2003)
 
-## Balkans & Europe de l'Est | 1950-2025 | Fanfares tziganes, polyphonies bulgares, violons roumains : les musiques populaires des Balkans et des Carpates.
+## Balkans & Europe de l'Est | balkans-eastern-europe | 1950-2025 | Fanfares tziganes, polyphonies bulgares, violons roumains : les musiques populaires des Balkans et des Carpates.
 Goran Bregović | BA | | Time of the Gypsies (1989, BO); Underground (1995, BO)
 Le Mystère des Voix Bulgares | BG | f | Le Mystère des Voix Bulgares (1975); Le Mystère des Voix Bulgares, Volume 2 (1988)
 Taraf de Haïdouks | RO | m | Taraf de Haïdouks (1991); Honourable Brigands, Magic Horses and Evil Eye (1994)
@@ -212,7 +212,7 @@ Mahala Rai Banda | RO | | Mahala Rai Banda (2004)
 Muzsikás | HU | fx | Nem arról hajnallik, amerről hajnallott (1986)
 Márta Sebestyén | HU | f | Kismet (1996)
 
-## Rock & pop hongrois | 1965-2025 | Beat et progressif des années 60-70 (Illés, LGT), new wave, underground et punk des années 80, puis indie et rap hongrois.
+## Rock & pop hongrois | hungarian-rock-pop | 1965-2025 | Beat et progressif des années 60-70 (Illés, LGT), new wave, underground et punk des années 80, puis indie et rap hongrois.
 Illés | HU | m | Add a kezed (1972); Illések és pofonok (1969)
 Kex | HU | | Kex 1969-1971 (1971)
 Syrius | HU | | Az ördög álarcosbálja (1971)
@@ -282,7 +282,7 @@ Beton.Hofi | HU | | Playbánia (2022)
 Azahriah | HU | m | Memento (2023)
 Pogány Induló | HU | | Megáll az idő (2023)
 
-## Rock & chanson tchèques | 1964-2025 | Big beat, chanson contestataire de Karel Kryl, underground des années 70, puis rock et indie de la République tchèque.
+## Rock & chanson tchèques | czech-rock-song | 1964-2025 | Big beat, chanson contestataire de Karel Kryl, underground des années 70, puis rock et indie de la République tchèque.
 Karel Kryl | CZ | m | Bratříčku, zavírej vrátka (1969); Rakovina (1969)
 Marta Kubišová | CZ | f | Songy a balady (1969)
 Hana Hegerová | CZ | f | Recital (1966)
@@ -310,7 +310,7 @@ Dan Bárta | CZ | m | Illustratosphere (1999)
 Monkey Business | CZ | fx | Why Be in When You Could Be Out (2001)
 Prago Union | CZ | m | Metronom (2010)
 
-## Rock & pop polonais | 1965-2025 | Big beat des années 60, rock progressif, la vague rock des années 80 (Republika, Maanam, Perfect) et la scène alternative.
+## Rock & pop polonais | polish-rock-pop | 1965-2025 | Big beat des années 60, rock progressif, la vague rock des années 80 (Republika, Maanam, Perfect) et la scène alternative.
 Czesław Niemen | PL | m | Enigmatic (1970)
 Ewa Demarczyk | PL | f | Ewa Demarczyk śpiewa piosenki Zygmunta Koniecznego (1967)
 Marek Grechuta | PL | m | Korowód (1971)
@@ -355,7 +355,7 @@ Brodka | PL | f | Granda (2010)
 Warsaw Village Band | PL | fx | People's Spring (2002)
 Anna Maria Jopek | PL | f | Upojenie (2002)
 
-## Rock & pop roumains | 1964-2025 | Folk-rock et progressif des années 70 (Phoenix, Sfinx), hard rock, rock alternatif et pop roumaine.
+## Rock & pop roumains | romanian-rock-pop | 1964-2025 | Folk-rock et progressif des années 70 (Phoenix, Sfinx), hard rock, rock alternatif et pop roumaine.
 Phoenix (RO) | RO | m | Cantafabule (1975)
 Sfinx | RO | m | Zalmoxe (1978)
 Celelalte Cuvinte | RO | m | Celelalte Cuvinte (1987)
@@ -378,7 +378,7 @@ Dida Drăgan | RO | f | Dida (1984)
 Maria Tănase | RO | f | Cântece și jocuri românești (1958)
 Gheorghe Zamfir | RO | m | Flûte de Pan et orgue (1970)
 
-## Rock & pop ukrainiens | 1988-2025 | Du rock de la perestroïka et de l'indépendance au néo-folk, à l'électronique et à la pop ukrainienne des années 2010-2020.
+## Rock & pop ukrainiens | ukrainian-rock-pop | 1988-2025 | Du rock de la perestroïka et de l'indépendance au néo-folk, à l'électronique et à la pop ukrainienne des années 2010-2020.
 Braty Hadiukiny | UA | m | My – khloptsi z Bandershtadtu (1991)
 Mertvyi Piven | UA | m | Eto (1992)
 Plach Yeremii | UA | m | Dveri, kotri naspravdi ye (1993)
@@ -418,7 +418,7 @@ Nina Matviienko | UA | f | Ukrainski narodni pisni (1975)
 Sofia Rotaru | UA | f | Sofia Rotaru (1974)
 Kvitka Cisyk | US | f | Kvitka: Songs of Ukraine (1980)
 
-## Klezmer & musiques juives d'Europe | 1920-2025 | La musique des mariages juifs d'Europe de l'Est, sa renaissance new-yorkaise et ses relectures punk ou électroniques.
+## Klezmer & musiques juives d'Europe | klezmer-jewish-music-of-europe | 1920-2025 | La musique des mariages juifs d'Europe de l'Est, sa renaissance new-yorkaise et ses relectures punk ou électroniques.
 Naftule Brandwein | US | | King of the Klezmer Clarinet (1997, compil)
 The Klezmatics | US | fx | Rhythm + Jews (1990); Wonder Wheel (2006)
 Brave Old World | US | m | Beyond the Pale (1993)
@@ -427,7 +427,7 @@ Kroke | PL | m | Ten Pieces to Save the World (2003)
 Socalled | CA | | Ghettoblaster (2007)
 Daniel Kahn & the Painted Bird | DE | m | Partisans & Parasites (2009)
 
-## Rock russe & soviétique | 1983-2025 | Le rock des appartements de Léningrad, le punk sibérien et les grands groupes de la perestroïka.
+## Rock russe & soviétique | russian-soviet-rock | 1983-2025 | Le rock des appartements de Léningrad, le punk sibérien et les grands groupes de la perestroïka.
 Akvarium | RU | m | Radio Africa (1983)
 Nautilus Pompilius | RU | m | Razluka (1986)
 Grazhdanskaya Oborona | RU | fx | Russkoe pole eksperimentov (1989)
@@ -460,7 +460,7 @@ Petlya Pristrastiya | RU | | Fobos (2013); Vsem dovolen (2009)
 Krasnoznamyonnaya Diviziya Imeni Moyey Babushki | RU | | Uvy (2018)
 @Okean Elzy
 
-## Pop russe & post-soviétique | 1989-2025 | Pop, dance et chanson de l'espace post-soviétique, de la variété des années 90 à la nouvelle scène indépendante.
+## Pop russe & post-soviétique | russian-post-soviet-pop | 1989-2025 | Pop, dance et chanson de l'espace post-soviétique, de la variété des années 90 à la nouvelle scène indépendante.
 Natalia Vetlitskaya | RU | f | Posmotri v glaza (1994)
 Leonid Agutin | RU | m | Bosonogiy malchik (1994)
 Mikhail Krug | RU | m | Zhigan-limon (1994)
@@ -485,7 +485,7 @@ Talnik | RU | | SIPS (2020)
 Verka Serduchka | UA | m | Ha-Ra-Sho! (2003)
 Ani Lorak | UA | f | Rozkazhy (2009)
 
-## Schlager | 1956-1982 | La chanson populaire allemande : mélodies sentimentales, refrains de fête et rêves d'ailleurs.
+## Schlager | schlager | 1956-1982 | La chanson populaire allemande : mélodies sentimentales, refrains de fête et rêves d'ailleurs.
 @Helene Fischer
 Freddy Quinn | AT | m | Heimweh (1956, single)
 Udo Jürgens | AT | | Merci, Chérie (1966, single)
@@ -493,7 +493,7 @@ Dschinghis Khan | DE | fx | Dschinghis Khan (1979)
 Nicole | DE | f | Ein bißchen Frieden (1982, single)
 Will Tura | BE | m | Hoop doet leven (1993)
 
-## Rock & chanson allemands | 1969-2025 | Liedermacher, Deutschrock, punk et Hamburger Schule : l'autre histoire de la musique chantée en allemand.
+## Rock & chanson allemands | german-rock-song | 1969-2025 | Liedermacher, Deutschrock, punk et Hamburger Schule : l'autre histoire de la musique chantée en allemand.
 Wolf Biermann | DE | | Chausseestraße 131 (1969)
 Ton Steine Scherben | DE | m | Keine Macht für Niemand (1972)
 Reinhard Mey | DE | | Mein achtel Lorbeerblatt (1972)
@@ -514,7 +514,7 @@ Heinz Rudolf Kunze | DE | m | Reine Nervensache (1981)
 Flowerpornoes | DE | | ...red' nicht von Straßen, nicht von Zügen (1994) > Blumfeld
 Beatsteaks | DE | m | Smack Smash (2004) > Die Ärzte
 
-## Pop & rock néerlandais (nederpop) | 1964-2025 | Beat, hard rock et progressif des années 60-70, nederpop chantée en néerlandais, puis indie et rap des Pays-Bas.
+## Pop & rock néerlandais (nederpop) | dutch-pop-rock-nederpop | 1964-2025 | Beat, hard rock et progressif des années 60-70, nederpop chantée en néerlandais, puis indie et rap des Pays-Bas.
 Golden Earring | NL | m | Moontan (1973); Eight Miles High (1969)
 Herman Brood & His Wild Romance | NL | fx | Shpritsz (1978)
 Cuby + Blizzards | NL | m | Groeten uit Grollo (1967); Desolation (1966)
@@ -546,7 +546,7 @@ Typhoon | NL | m | Lobi da basi (2014)
 De Jeugd van Tegenwoordig | NL | m | Parels voor de zwijnen (2005)
 Osdorp Posse | NL | m | Origineel Amsterdams (1992)
 
-## Pop & rock belges | 1978-2025 | La new wave anversoise de TC Matic, la scène indie flamande née autour de dEUS, et la pop belge actuelle.
+## Pop & rock belges | belgian-pop-rock | 1978-2025 | La new wave anversoise de TC Matic, la scène indie flamande née autour de dEUS, et la pop belge actuelle.
 dEUS | BE | m | Worst Case Scenario (1994); In a Bar, Under the Sea (1996); The Ideal Crash (1999)
 Soulwax | BE | m | Much Against Everyone's Advice (1998); Nite Versions (2005)
 Balthazar | BE | fx | Rats (2012); Thin Walls (2015); Fever (2019)
@@ -577,7 +577,7 @@ Vive la Fête | BE | fx | République populaire (2001)
 Zap Mama | BE | f | Adventures in Afropea 1 (1993)
 Sylvie Kreusch | BE | f | Montbray (2021)
 
-## Neue Deutsche Welle | 1979-1985 | La new wave allemande : punk, synthés et chansons en allemand, de l'underground de Düsseldorf aux hit-parades.
+## Neue Deutsche Welle | neue-deutsche-welle | 1979-1985 | La new wave allemande : punk, synthés et chansons en allemand, de l'underground de Düsseldorf aux hit-parades.
 Der Plan | DE | m | Geri Reig (1980)
 Fehlfarben | DE | m | Monarchie und Alltag (1980)
 Ideal | DE | fx | Ideal (1980)
@@ -587,7 +587,7 @@ Falco | AT | | Falco 3 (1985)
 Spliff | DE | m | 85555 (1982) > Nina Hagen Band
 Abwärts | DE | | Amok Koma (1980) > Fehlfarben
 
-## Folk nordique & joik | 1989-2025 | Chants samis, violons et nyckelharpa, transe païenne : les traditions scandinaves et finnoises réinventées.
+## Folk nordique & joik | nordic-folk-joik | 1989-2025 | Chants samis, violons et nyckelharpa, transe païenne : les traditions scandinaves et finnoises réinventées.
 Mari Boine | NO | f | Gula Gula (1989)
 Hedningarna | SE | fx | Kaksi! (1992)
 Värttinä | FI | fx | Seleniko (1992)
@@ -596,7 +596,7 @@ Sinikka Langeland | NO | f | Starflowers (2007)
 Wardruna | NO | fx | Runaljod – gap var Ginnunga (2009)
 Heilung | DK | fx | Ofnir (2015)
 
-## Pop & rock suédois | 1965-2025 | Du progg militant des années 70 au punk d'Ebba Grön, au rock chanté en suédois de Kent et à la pop indépendante de Göteborg.
+## Pop & rock suédois | swedish-pop-rock | 1965-2025 | Du progg militant des années 70 au punk d'Ebba Grön, au rock chanté en suédois de Kent et à la pop indépendante de Göteborg.
 Ebba Grön | SE | m | We're Only in It for the Drugs (1979); Kärlek & uppror (1980)
 Imperiet | SE | m | Synd (1986)
 Ulf Lundell | SE | m | Kär och galen (1982)
@@ -633,7 +633,7 @@ Little Dragon | SE | fx | Machine Dreams (2009)
 Anna von Hausswolff | SE | f | Ceremony (2012); Dead Magic (2018)
 The Cardigans | SE | fx | Gran Turismo (1998); First Band on the Moon (1996)
 
-## Pop & rock norvégiens | 1979-2025 | Punk et rock chantés en norvégien, pop d'auteur et électronique de Bergen et d'Oslo.
+## Pop & rock norvégiens | norwegian-pop-rock | 1979-2025 | Punk et rock chantés en norvégien, pop d'auteur et électronique de Bergen et d'Oslo.
 Radka Toneff | NO | f | Fairytales (1982)
 Kjøtt | NO | m | Kjøtt (1979)
 Knutsen & Ludvigsen | NO | m | Juba juba (1983)
@@ -662,7 +662,7 @@ Hellbillies | NO | m | Sylvspente bein (1994)
 Lars Lillo-Stenberg | NO | m | Lars Lillo-Stenberg (2009)
 Lost Girls | NO | f | Menneskekollektivet (2021)
 
-## Pop & rock danois | 1968-2025 | Du rock chanté en danois de Gasolin' et Kim Larsen au punk de Sort Sol, à l'indie de Mew et Iceage et à la pop électronique actuelle.
+## Pop & rock danois | danish-pop-rock | 1968-2025 | Du rock chanté en danois de Gasolin' et Kim Larsen au punk de Sort Sol, à l'indie de Mew et Iceage et à la pop électronique actuelle.
 Gasolin' | DK | m | Gasolin' 3 (1973); Gas 5 (1975)
 Kim Larsen | DK | m | Værsgo (1973); Midt om natten (1983)
 TV-2 | DK | m | Fantastiske toyota (1981)

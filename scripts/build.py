@@ -130,18 +130,26 @@ def parse_seeds(warn):
                 if fam is None:
                     warn(f"{f.name}:{ln} sous-genre avant tout « # FAMILY » : ligne ignorée")
                     continue
+                # « ## Nom | identifiant | période | description » ; « ## Nom » rouvre un sous-genre de la famille
+                # (ou en crée un, identifiant tiré du nom : tests)
                 parts = [p.strip() for p in line[3:].split("|")]
                 name = parts[0]
                 same = next((x for x in subgenres if x["name"] == name and x["family"] == fam["id"]), None)
                 if same:  # sous-genre déjà défini : on le complète
                     sub = same
                     continue
-                sid = slug(name)
-                if any(s["id"] == sid for s in subgenres):
-                    sid = slug(fam["name"] + " " + name)
+                if len(parts) == 1:
+                    parts.append(slug(name))
+                elif len(parts) != 4 or not parts[1]:
+                    warn(f"{f.name}:{ln} sous-genre « {name} » : il faut « ## Nom | identifiant | période | description »")
+                    parts = [name, slug(name)] + parts[1:3]
+                sid = parts[1]
+                if sid != slug(sid) or any(s["id"] == sid for s in subgenres):
+                    warn(f"{f.name}:{ln} sous-genre « {name} » : identifiant « {sid} » invalide ou déjà pris")
+                    sid = slug(fam["id"] + " " + sid)
                 sub = {"id": sid, "name": name, "family": fam["id"],
-                       "era": parts[1] if len(parts) > 1 else "",
-                       "desc": parts[2] if len(parts) > 2 else "", "artists": []}
+                       "era": parts[2] if len(parts) > 2 else "",
+                       "desc": parts[3] if len(parts) > 3 else "", "artists": []}
                 subgenres.append(sub)
                 fam["subs"].append(sid)
                 continue

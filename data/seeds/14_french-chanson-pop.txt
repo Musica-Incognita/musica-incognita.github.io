@@ -2,7 +2,7 @@
 
 # FAMILY Chanson & pop francophone
 
-## Chanson réaliste & music-hall | 1930-1960 | Les voix gouailleuses et tragiques du Paris d'avant et d'après-guerre.
+## Chanson réaliste & music-hall | chanson-realiste-music-hall | 1930-1960 | Les voix gouailleuses et tragiques du Paris d'avant et d'après-guerre.
 Édith Piaf | FR | f | La Vie en rose (1950, compil); Récital 1961 à l'Olympia (1961, live); Chansons parisiennes (1950, compil)
 Fréhel | FR | f | Où sont mes amants ? (1990, compil)
 Damia | FR | f | Les Grandes Chansons (1990, compil)
@@ -12,7 +12,7 @@ Lucienne Boyer | FR | f | Parlez-moi d'amour (1990, compil)
 Mistinguett | FR | f | Mon homme (1990, compil)
 Charles Aznavour | FR | | La Bohème (1965); Je m'voyais déjà (1961); Qui ? (1963)
 
-## Chanson rive gauche & grands auteurs | 1952-1980 | Les poètes-chanteurs : Brel, Brassens, Ferré, Barbara, Gainsbourg.
+## Chanson rive gauche & grands auteurs | left-bank-chanson-great-songwriters | 1952-1980 | Les poètes-chanteurs : Brel, Brassens, Ferré, Barbara, Gainsbourg.
 Jacques Brel | BE | | Les Marquises (1977); Ces gens-là (1966); Olympia 1964 (1964, live)
 Georges Brassens | FR | | La Mauvaise Réputation (1952); Les Copains d'abord (1964); Supplique pour être enterré à la plage de Sète (1966)
 Léo Ferré | FR | | Amour Anarchie (1970); La Solitude (1971); Ferré 64 (1964)
@@ -29,7 +29,7 @@ Jacques Higelin | FR | | BBH 75 (1974); Champagne pour tout le monde (1979)
 Nino Ferrer | FR | | Métronomie (1971); Nino and Radiah (1974)
 Michel Polnareff | FR | | Polnareff's (1971); Love Me, Please Love Me (1966)
 
-## Yé-yé | 1961-1968 | La pop française des sixties : idoles adolescentes, Salut les copains.
+## Yé-yé | ye-ye | 1961-1968 | La pop française des sixties : idoles adolescentes, Salut les copains.
 Françoise Hardy | FR | f | Tous les garçons et les filles (1962); La Question (1971); Comment te dire adieu (1968)
 France Gall | FR | f | Poupée de cire, poupée de son (1965); Babacar (1987); Débranche ! (1984)
 Sylvie Vartan | FR | f | Sylvie (1962)
@@ -42,7 +42,7 @@ Gillian Hills | GB | f | Zou bisou bisou (1961, EP)
 Stella | FR | f | Si vous connaissez quelqu'un (1965)
 Jane Birkin | GB | f | Jane Birkin/Serge Gainsbourg (1969); Baby Alone in Babylone (1983); Lolita Go Home (1975)
 
-## Pop & variété française 70s-90s | 1970-1999 | La grande variété française : Daho, Mylène, Les Rita Mitsouko, Berger, Souchon.
+## Pop & variété française 70s-90s | french-pop-variete-70s-90s | 1970-1999 | La grande variété française : Daho, Mylène, Les Rita Mitsouko, Berger, Souchon.
 Étienne Daho | FR | | Pop Satori (1986); La Notte, la notte (1984); Paris ailleurs (1991)
 Les Rita Mitsouko | FR | fx | The No Comprendo (1986); Marc & Robert (1988); Rita Mitsouko (1984)
 Mylène Farmer | FR | f | Ainsi soit je... (1988); L'Autre... (1991); Anamorphosée (1995)
@@ -59,7 +59,7 @@ Lio | BE | f | Lio (1980); Suite sixtine (1983)
 Desireless | FR | f | François (1989)
 Patricia Kaas | FR | f | Mademoiselle chante... (1988); Je te dis vous (1993)
 
-## Rock français | 1977-2010 | Téléphone, Noir Désir, Bashung, Indochine : le rock chanté en français.
+## Rock français | french-rock | 1977-2010 | Téléphone, Noir Désir, Bashung, Indochine : le rock chanté en français.
 Téléphone | FR | fx | Dure limite (1982); Crache ton venin (1979); Un autre monde (1984)
 Noir Désir | FR | m | 666.667 Club (1996); Tostaky (1992); Des visages des figures (2001)
 Alain Bashung | FR | | Fantaisie militaire (1998); Osez Joséphine (1991); Bleu pétrole (2008)
@@ -77,7 +77,7 @@ Les Wampas | FR | m | Les Wampas vous aiment (1990)
 Daniel Darc | FR | | Crèvecœur (2004)
 Superbus | FR | fx | Aéromusical (2002); Pop'n'Gum (2004); Wow (2006)
 
-## Nouvelle chanson & pop francophone 2000-2025 | 2000-2025 | Stromae, Christine and the Queens, Angèle : la pop francophone qui s'exporte.
+## Nouvelle chanson & pop francophone 2000-2025 | new-chanson-french-language-pop-2000-2025 | 2000-2025 | Stromae, Christine and the Queens, Angèle : la pop francophone qui s'exporte.
 @Melody's Echo Chamber
 @L'Impératrice
 @Aya Nakamura
@@ -106,7 +106,7 @@ Hoshi | FR | f | Il suffit d'y croire (2018)
 Barbara Pravi | FR | f | On n'enferme pas les oiseaux (2021)
 Philippe Katerine | FR | | Robots après tout (2005); Les Créatures (1999)
 
-## Chanson québécoise | 1960-2025 | Félix Leclerc, Charlebois, Beau Dommage… et la pop québécoise actuelle.
+## Chanson québécoise | quebec-chanson | 1960-2025 | Félix Leclerc, Charlebois, Beau Dommage… et la pop québécoise actuelle.
 Félix Leclerc | CA | | L'Alouette en colère (1972)
 Robert Charlebois | CA | | Robert Charlebois avec Louise Forestier (1968); Un gars ben ordinaire (1971)
 Beau Dommage | CA | fx | Beau Dommage (1974); Où est passée la noce ? (1975)

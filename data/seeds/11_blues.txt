@@ -2,7 +2,7 @@
 
 # FAMILY Blues
 
-## Blues classique féminin | 1920-1955 | Les « blues queens » : vaudeville, cabarets et premières stars du disque noir.
+## Blues classique féminin | classic-women-s-blues | 1920-1955 | Les « blues queens » : vaudeville, cabarets et premières stars du disque noir.
 @Sister Rosetta Tharpe
 @Memphis Minnie
 Bessie Smith | US | f | The Essential Bessie Smith (1997, compil); The World's Greatest Blues Singer (1948, compil)
@@ -14,7 +14,7 @@ Ida Cox | US | f | Blues for Rampart Street (1961)
 LaVern Baker | US | f | LaVern Baker Sings Bessie Smith (1958)
 Ruth Brown | US | f | Rock & Roll (1957)
 
-## Delta blues | 1926-1942 | Guitare slide et voix seule : le blues rural du Mississippi.
+## Delta blues | delta-blues | 1926-1942 | Guitare slide et voix seule : le blues rural du Mississippi.
 Robert Johnson | US | | King of the Delta Blues Singers (1961, compil); King of the Delta Blues Singers, Vol. II (1970, compil)
 Son House | US | | Father of the Delta Blues: The Complete 1965 Sessions (1965)
 Charley Patton | US | | Founder of the Delta Blues (1969, compil)
@@ -25,7 +25,7 @@ Memphis Minnie | US | f | Hoodoo Lady (1933–1937) (1991, compil)
 Blind Willie Johnson | US | | The Complete Blind Willie Johnson (1993, compil)
 Fred McDowell | US | | You Gotta Move (1965); I Do Not Play No Rock 'n' Roll (1969)
 
-## Piedmont blues | 1928-1991 | Le blues de la côte Est : guitare en fingerpicking, ragtime et chanson, plus léger que celui du Delta.
+## Piedmont blues | piedmont-blues | 1928-1991 | Le blues de la côte Est : guitare en fingerpicking, ragtime et chanson, plus léger que celui du Delta.
 @Elizabeth Cotten
 Blind Willie McTell | US | | Statesboro Blues (1928, single)
 Blind Blake | US | | Diddie Wa Diddie (1929, single)
@@ -33,7 +33,7 @@ Sonny Terry & Brownie McGhee | US | m | Brownie McGhee and Sonny Terry Sing (195
 Rev. Gary Davis | US | m | Harlem Street Singer (1960)
 Etta Baker | US | f | One-Dime Blues (1991)
 
-## Boogie-woogie & piano blues | 1927-1960 | Le piano qui roule à la main gauche : des rent parties de Chicago aux pianistes de Chess.
+## Boogie-woogie & piano blues | boogie-woogie-piano-blues | 1927-1960 | Le piano qui roule à la main gauche : des rent parties de Chicago aux pianistes de Chess.
 Meade Lux Lewis | US | | Honky Tonk Train Blues (1927, single)
 Pinetop Smith | US | | Pinetop's Boogie Woogie (1928, single)
 Albert Ammons | US | | Boogie Woogie Stomp (1936, single)
@@ -41,7 +41,7 @@ Champion Jack Dupree | US | m | Blues from the Gutter (1958)
 Memphis Slim | US | | At the Gate of Horn (1959)
 Otis Spann | US | | Otis Spann Is the Blues (1961)
 
-## Jump blues | 1945-1956 | Le blues des petits orchestres de l'après-guerre : saxophones hurleurs, boogie et humour, ancêtre du rock'n'roll.
+## Jump blues | jump-blues | 1945-1956 | Le blues des petits orchestres de l'après-guerre : saxophones hurleurs, boogie et humour, ancêtre du rock'n'roll.
 Big Mama Thornton
 @Ruth Brown
 @Big Joe Turner
@@ -50,7 +50,7 @@ Roy Brown | US | | Good Rocking Tonight (1947, single)
 Amos Milburn | US | | Chicken Shack Boogie (1948, single)
 Wynonie Harris | US | | Good Rockin' Tonight (1948, single)
 
-## Chicago blues | 1948-1970 | Le blues électrifié du South Side : Chess Records et ses géants.
+## Chicago blues | chicago-blues | 1948-1970 | Le blues électrifié du South Side : Chess Records et ses géants.
 Muddy Waters | US | | At Newport 1960 (1960, live); Folk Singer (1964); Hard Again (1977)
 Howlin' Wolf | US | | Moanin' in the Moonlight (1959); Howlin' Wolf (1962)
 Little Walter | US | | The Best of Little Walter (1958, compil)
@@ -62,7 +62,7 @@ Elmore James | US | | Blues After Hours (1960)
 Junior Wells | US | | Hoodoo Man Blues (1965)
 Magic Sam | US | | West Side Soul (1967)
 
-## Blues électrique (Texas, Memphis, West Coast) | 1945-1975 | B.B. King, T-Bone Walker et les rois de la guitare blues.
+## Blues électrique (Texas, Memphis, West Coast) | electric-blues-texas-memphis-west-coast | 1945-1975 | B.B. King, T-Bone Walker et les rois de la guitare blues.
 B.B. King | US | | Live at the Regal (1965, live); Completely Well (1969); Live in Cook County Jail (1971, live)
 Albert King | US | | Born Under a Bad Sign (1967); Live Wire/Blues Power (1968, live)
 Freddie King | US | | Let's Hide Away and Dance Away with Freddy King (1961)
@@ -79,13 +79,13 @@ Delbert McClinton | US | | Nothing Personal (2001); Cost of Living (2005)
 Bobby Rush | US | | Porcupine Meat (2016); Rawer than Raw (2020)
 Fantastic Negrito | US | | The Last Days of Oakland (2016); Please Don't Be Dead (2018); Have You Lost Your Mind Yet? (2020)
 
-## Swamp blues | 1958-1969 | Le blues de Baton Rouge : rythmes paresseux, harmonica et écho, autour du producteur Jay Miller.
+## Swamp blues | swamp-blues | 1958-1969 | Le blues de Baton Rouge : rythmes paresseux, harmonica et écho, autour du producteur Jay Miller.
 Lazy Lester | US | | I'm a Lover Not a Fighter (1958, single)
 Lightnin' Slim | US | | Rooster Blues (1960)
 Slim Harpo | US | | Raining in My Heart (1961)
 Tony Joe White | US | | Black and White (1969)
 
-## Hill country blues | 1990-2010 | Le blues hypnotique du nord du Mississippi : transe, un seul accord, Fat Possum.
+## Hill country blues | hill-country-blues | 1990-2010 | Le blues hypnotique du nord du Mississippi : transe, un seul accord, Fat Possum.
 @Fred McDowell
 R.L. Burnside | US | | Too Bad Jim (1994); A Ass Pocket of Whiskey (1996); Come On In (1998)
 Junior Kimbrough | US | | All Night Long (1992); Sad Days, Lonely Nights (1993)
@@ -94,7 +94,7 @@ T-Model Ford | US | | Pee-Wee Get My Gun (1997)
 North Mississippi Allstars | US | m | Shake Hands with Shorty (2000)
 Cedric Burnside | US | | I Be Trying (2021)
 
-## British blues boom | 1962-1970 | Les jeunes Anglais qui découvrent le blues de Chicago et le rejouent plus fort : la pépinière du hard rock.
+## British blues boom | british-blues-boom | 1962-1970 | Les jeunes Anglais qui découvrent le blues de Chicago et le rejouent plus fort : la pépinière du hard rock.
 Alexis Korner's Blues Incorporated | GB | m | R&B from the Marquee (1962)
 John Mayall & the Bluesbreakers | GB | m | Blues Breakers with Eric Clapton (1966)
 Chicken Shack | GB | fx | 40 Blue Fingers, Freshly Packed and Ready to Serve (1968)
@@ -103,7 +103,7 @@ Savoy Brown | GB | m | Blue Matter (1969)
 Free | GB | m | Tons of Sobs (1969); Fire and Water (1970)
 Groundhogs | GB | m | Thank Christ for the Bomb (1970)
 
-## Blues rock | 1966-1975 | Le blues de Chicago rejoué fort par des guitar heroes britanniques et américains.
+## Blues rock | blues-rock | 1966-1975 | Le blues de Chicago rejoué fort par des guitar heroes britanniques et américains.
 Janis Joplin | US | f | Pearl (1971); I Got Dem Ol' Kozmic Blues Again Mama! (1969)
 The Allman Brothers Band | US | m | At Fillmore East (1971, live); Eat a Peach (1972); Idlewild South (1970)
 Fleetwood Mac | GB | fx | Rumours (1977); Fleetwood Mac (1975); Then Play On (1969)
@@ -117,7 +117,7 @@ Alabama Shakes | US | fx | * groupe
 Dr Feelgood | GB | m | * groupe
 Eric Clapton | GB |  | * solo
 
-## Soul blues & blues contemporain | 1968-2025 | Le blues teinté de soul du Sud, puis la relève : guitaristes et chanteurs d'aujourd'hui.
+## Soul blues & blues contemporain | soul-blues-contemporary-blues | 1968-2025 | Le blues teinté de soul du Sud, puis la relève : guitaristes et chanteurs d'aujourd'hui.
 @Keb' Mo'
 @Robert Cray
 @Fantastic Negrito

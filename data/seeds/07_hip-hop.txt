@@ -2,7 +2,7 @@
 
 # FAMILY Hip-hop
 
-## Old school hip-hop | 1979-1986 | Les block parties du Bronx : breakbeats, DJs, premiers MCs et premiers tubes rap.
+## Old school hip-hop | old-school-hip-hop | 1979-1986 | Les block parties du Bronx : breakbeats, DJs, premiers MCs et premiers tubes rap.
 @Afrika Bambaataa & the Soulsonic Force
 Grandmaster Flash and the Furious Five | US | m | The Message (1982)
 Sugarhill Gang | US | m | Sugarhill Gang (1980)
@@ -16,7 +16,7 @@ The Treacherous Three | US | m | Old School Flava (1994, compil)
 Afrika Bambaataa | US |  | * solo
 Steinski | US |  | * solo
 
-## Golden age hip-hop | 1986-1993 | L'âge d'or : samples foisonnants, flows complexes, conscience politique.
+## Golden age hip-hop | golden-age-hip-hop | 1986-1993 | L'âge d'or : samples foisonnants, flows complexes, conscience politique.
 Public Enemy | US | m | It Takes a Nation of Millions to Hold Us Back (1988); Fear of a Black Planet (1990); Yo! Bum Rush the Show (1987)
 Eric B. & Rakim | US | m | Paid in Full (1987); Follow the Leader (1988); Let the Rhythm Hit 'Em (1990)
 Boogie Down Productions | US | fx | Criminal Minded (1987); By All Means Necessary (1988)
@@ -36,7 +36,7 @@ Brand Nubian | US | m | * groupe
 Main Source | US | m | * groupe
 Marley Marl | US |  | * solo
 
-## Jazz rap & Native Tongues | 1988-2000 | Samples jazz, positivité, humour et afrocentrisme.
+## Jazz rap & Native Tongues | jazz-rap-native-tongues | 1988-2000 | Samples jazz, positivité, humour et afrocentrisme.
 A Tribe Called Quest | US | m | The Low End Theory (1991); Midnight Marauders (1993); People's Instinctive Travels and the Paths of Rhythm (1990)
 De La Soul | US | m | 3 Feet High and Rising (1989); De La Soul Is Dead (1991); Buhloone Mindstate (1993)
 Jungle Brothers | US | m | Done by the Forces of Nature (1989); Straight Out the Jungle (1988)
@@ -50,7 +50,7 @@ Mos Def | US | | Black on Both Sides (1999)
 Guru | US | | Jazzmatazz, Volume 1 (1993)
 Black Sheep | US | m | * groupe
 
-## Rap conscient & politique | 1990-2007 | Le rap qui milite : histoire noire, critique sociale, anti-impérialisme.
+## Rap conscient & politique | conscious-political-rap | 1990-2007 | Le rap qui milite : histoire noire, critique sociale, anti-impérialisme.
 @Black Star
 @Lupe Fiasco
 Paris | US | | The Devil Made Me Do It (1990)
@@ -74,7 +74,7 @@ Paraziții | RO | m | Nici o problemă (1997)
 Alyona Alyona | UA | f | Pushka (2019)
 Fresku | NL | m | Wit is ook een kleur (2011)
 
-## Boom bap East Coast 90s | 1992-1999 | New York au sommet : kicks lourds, samples soul, lyricisme de rue.
+## Boom bap East Coast 90s | 90s-east-coast-boom-bap | 1992-1999 | New York au sommet : kicks lourds, samples soul, lyricisme de rue.
 Nas | US | | Illmatic (1994); It Was Written (1996); Stillmatic (2001)
 Wu-Tang Clan | US | m | Enter the Wu-Tang (36 Chambers) (1993); Wu-Tang Forever (1997)
 The Notorious B.I.G. | US | | Ready to Die (1994); Life After Death (1997)
@@ -98,20 +98,20 @@ Gravediggaz | US | m | * groupe
 Jeru the Damaja | US |  | * solo
 Ol’ Dirty Bastard | US |  | * solo
 
-## Hardcore hip-hop | 1993-1998 | Voix rugueuses, beats lourds et agressivité new-yorkaise.
+## Hardcore hip-hop | hardcore-hip-hop | 1993-1998 | Voix rugueuses, beats lourds et agressivité new-yorkaise.
 @DMX
 Onyx | US | m | Bacdafucup (1993)
 Smif-N-Wessun | US | m | Dah Shinin' (1995)
 M.O.P. | US | m | Firing Squad (1996)
 
-## Horrorcore | 1992-2005 | Le rap qui emprunte au film d'horreur : violence grand-guignol, occultisme et humour noir.
+## Horrorcore | horrorcore | 1992-2005 | Le rap qui emprunte au film d'horreur : violence grand-guignol, occultisme et humour noir.
 @Gravediggaz
 Esham | US | | Judgement Day (1992)
 Brotha Lynch Hung | US | | Season of da Siccness (1995)
 Insane Clown Posse | US | m | The Great Milenko (1997)
 Necro | US | | I Need Drugs (2000)
 
-## Turntablism | 1997-2012 | Les platines comme instrument : scratchs, collages et virtuosité des DJ.
+## Turntablism | turntablism | 1997-2012 | Les platines comme instrument : scratchs, collages et virtuosité des DJ.
 The X-Ecutioners | US | m | X-Pressions (1997); Built from Scratch (2002)
 DJ Qbert | US | | Wave Twisters (1998)
 Mix Master Mike | US | | Anti-Theft Device (1998)
@@ -119,7 +119,7 @@ Kid Koala | CA | | Carpal Tunnel Syndrome (2000)
 Cut Chemist | US | | The Audience's Listening (2006)
 C2C | FR | m | Tetra (2012)
 
-## Gangsta rap & G-funk West Coast | 1988-1998 | Compton et Long Beach : synthés funk, basses rondes, récits de rue.
+## Gangsta rap & G-funk West Coast | west-coast-gangsta-rap-g-funk | 1988-1998 | Compton et Long Beach : synthés funk, basses rondes, récits de rue.
 N.W.A | US | m | Straight Outta Compton (1988); Niggaz4Life (1991)
 Dr. Dre | US | | The Chronic (1992); 2001 (1999)
 Snoop Dogg | US | | Doggystyle (1993); Tha Doggfather (1996)
@@ -138,7 +138,7 @@ Above the Law | US | m | * groupe
 Eazy-E | US |  | * solo
 The Jacka | US |  | * solo
 
-## Bay Area : mob music & hyphy | 1988-2016 | Le rap d'Oakland et de Vallejo : funk, argot local, indépendance et la folie hyphy des années 2000.
+## Bay Area : mob music & hyphy | bay-area-mob-music-hyphy | 1988-2016 | Le rap d'Oakland et de Vallejo : funk, argot local, indépendance et la folie hyphy des années 2000.
 @Too Short
 @E-40
 @The Coup
@@ -146,7 +146,7 @@ The Jacka | US |  | * solo
 Mac Dre | US | | Thizzelle Washington (2002)
 Kamaiyah | US | f | A Good Night in the Ghetto (2016)
 
-## Pop rap | 1988-2012 | Le rap taillé pour les radios : refrains chantés, samples connus, fête.
+## Pop rap | pop-rap | 1988-2012 | Le rap taillé pour les radios : refrains chantés, samples connus, fête.
 DJ Jazzy Jeff & the Fresh Prince | US | m | He's the DJ, I'm the Rapper (1988)
 Young MC | US | | Stone Cold Rhymin' (1989)
 MC Hammer | US | | Please Hammer, Don't Hurt 'Em (1990)
@@ -156,7 +156,7 @@ Nelly | US | | Country Grammar (2000)
 The Black Eyed Peas | US | fx | Elephunk (2003)
 Macklemore & Ryan Lewis | US | m | The Heist (2012)
 
-## Southern hip-hop | 1990-2008 | Atlanta, Houston, New Orleans : le Sud prend le pouvoir.
+## Southern hip-hop | southern-hip-hop | 1990-2008 | Atlanta, Houston, New Orleans : le Sud prend le pouvoir.
 OutKast | US | m | Aquemini (1998); ATLiens (1996); Stankonia (2000)
 UGK | US | m | Ridin' Dirty (1996); Super Tight (1994)
 Geto Boys | US | m | We Can't Be Stopped (1991); The Geto Boys (1990)
@@ -172,7 +172,7 @@ Killer Mike | US |  | * solo
 Big K.R.I.T. | US |  | * solo
 Devin the Dude | US |  | * solo
 
-## Memphis rap & chopped and screwed | 1991-2005 | Cassettes lo-fi, basses 808 caverneuses, ambiance horrifique et sirop codéiné.
+## Memphis rap & chopped and screwed | memphis-rap-chopped-and-screwed | 1991-2005 | Cassettes lo-fi, basses 808 caverneuses, ambiance horrifique et sirop codéiné.
 Three 6 Mafia | US | fx | Mystic Stylez (1995); Chapter 2: World Domination (1997); When the Smoke Clears: Sixty 6, Sixty 1 (2000)
 DJ Screw | US | | 3 'n the Mornin' (Part Two) (1995); All Screwed Up (1995)
 Tommy Wright III | US | | Ashes 2 Ashes, Dust 2 Dust (1994)
@@ -184,7 +184,7 @@ DJ Paul | US | | Volume 16: For Da Summa (1994)
 Gangsta Boo | US | f | Enquiring Minds (1998)
 Lord Infamous | US | | Lord of Terror (1994)
 
-## Bounce & dirty south 2000s | 1998-2010 | New Orleans, Houston, Atlanta : Cash Money, crunk et chopped not slopped.
+## Bounce & dirty south 2000s | bounce-2000s-dirty-south | 1998-2010 | New Orleans, Houston, Atlanta : Cash Money, crunk et chopped not slopped.
 @Lil Wayne
 @T.I.
 Juvenile | US | | 400 Degreez (1998)
@@ -196,14 +196,14 @@ Ludacris | US | | Word of Mouf (2001); Chicken-n-Beer (2003)
 Rick Ross | US | | Rich Forever (2012, compil); Teflon Don (2010)
 Pimp C | US | | Sweet James Jones Stories (2005)
 
-## Crunk & snap | 2001-2007 | Le rap festif d'Atlanta et de Memphis : cris de ralliement, synthés stridents, claquements de doigts.
+## Crunk & snap | crunk-snap | 2001-2007 | Le rap festif d'Atlanta et de Memphis : cris de ralliement, synthés stridents, claquements de doigts.
 @Lil Jon & the East Side Boyz
 Pastor Troy | US | | Face Off (2001)
 Ying Yang Twins | US | m | Me & My Brother (2003)
 D4L | US | m | Down for Life (2005)
 Soulja Boy | US | | souljaboytellem.com (2007)
 
-## Hip-hop alternatif & underground | 1997-2012 | Labels indés (Rawkus, Def Jux, Stones Throw) : abstraction, densité, beats bizarres.
+## Hip-hop alternatif & underground | alternative-underground-hip-hop | 1997-2012 | Labels indés (Rawkus, Def Jux, Stones Throw) : abstraction, densité, beats bizarres.
 MF DOOM | US | | Madvillainy (2004); Operation: Doomsday (1999); MM..Food (2004)
 Company Flow | US | m | Funcrusher Plus (1997)
 Cannibal Ox | US | m | The Cold Vein (2001)
@@ -233,7 +233,7 @@ Westside Gunn | US |  | * solo
 Ivy Sole | US | f | Overgrown (2018)
 Moor Mother | US | f | Fetish Bones (2016); Jazz Codes (2022)
 
-## Hip-hop instrumental & beat scene | 1996-2015 | Les producteurs comme auteurs : boucles, MPC, swing décalé, lo-fi.
+## Hip-hop instrumental & beat scene | instrumental-hip-hop-beat-scene | 1996-2015 | Les producteurs comme auteurs : boucles, MPC, swing décalé, lo-fi.
 @Gang Starr
 J Dilla | US | | Donuts (2006); Welcome 2 Detroit (2001); The Shining (2006)
 DJ Shadow | US | | Endtroducing..... (1996); The Private Press (2002)
@@ -252,7 +252,7 @@ Jazz Liberatorz | FR | | Clin d'Œil (2008) > Nujabes
 Danger Mouse | US |  | * solo
 @Chinese Man
 
-## Wonky & glitch hop | 2001-2011 | Beats de travers, synthés baveux et rythmes hachés : le hip-hop instrumental passé à l'électronique.
+## Wonky & glitch hop | wonky-glitch-hop | 2001-2011 | Beats de travers, synthés baveux et rythmes hachés : le hip-hop instrumental passé à l'électronique.
 @Joker
 Prefuse 73 | US | | Vocal Studies + Uprock Narratives (2001)
 Dabrye | US | | Two/Three (2006)
@@ -260,14 +260,14 @@ Hudson Mohawke | GB | | Butter (2009)
 Rustie | GB | | Glass Swords (2011)
 Machinedrum | US | | Room(s) (2011)
 
-## Lo-fi hip-hop & chillhop | 2005-2016 | Boucles de jazz poussiéreuses, batteries molles et craquements de vinyle : le hip-hop instrumental pour étudier.
+## Lo-fi hip-hop & chillhop | lo-fi-hip-hop-chillhop | 2005-2016 | Boucles de jazz poussiéreuses, batteries molles et craquements de vinyle : le hip-hop instrumental pour étudier.
 @Nujabes
 @Mndsgn
 Uyama Hiroto | JP | | A Son of the Sun (2008)
 Jinsang | US | | Life (2016)
 Tomppabeats | FI | | Harbor (2016)
 
-## Hip-hop mainstream 2000-2020 | 2000-2020 | Les grands noms qui ont dominé les charts et redéfini le rap.
+## Hip-hop mainstream 2000-2020 | mainstream-hip-hop-2000-2020 | 2000-2020 | Les grands noms qui ont dominé les charts et redéfini le rap.
 @Jay-Z
 @Missy Elliott
 Kanye West | US | | My Beautiful Dark Twisted Fantasy (2010); The College Dropout (2004); Late Registration (2005)
@@ -286,7 +286,7 @@ Bone Thugs-N-Harmony | US | m | * groupe
 Eve | US | f | * solo
 Post Malone | US | | Stoney (2016); Beerbongs & Bentleys (2018); Hollywood's Bleeding (2019)
 
-## Trap | 2003-2025 | Atlanta : hi-hats en triolets, 808 saturées, ambiance dark et triomphale.
+## Trap | trap | 2003-2025 | Atlanta : hi-hats en triolets, 808 saturées, ambiance dark et triomphale.
 Gucci Mane | US | | Trap House (2005); The Return of East Atlanta Santa (2016)
 Young Jeezy | US | | Let's Get It: Thug Motivation 101 (2005)
 Future | US | | DS2 (2015); Pluto (2012); HNDRXX (2017)
@@ -305,7 +305,7 @@ Rae Sremmurd | US | m | * groupe
 Rich Gang | US | m | * groupe
 Flo Milli | US | f | * solo
 
-## Drill | 2012-2025 | Chicago puis Londres et Brooklyn : beats sombres et glissants, récits de rue crus.
+## Drill | drill | 2012-2025 | Chicago puis Londres et Brooklyn : beats sombres et glissants, récits de rue crus.
 Chief Keef | US | | Finally Rich (2012); Back from the Dead (2012)
 Lil Durk | US | | The Voice (2020); 7220 (2022)
 King Von | US | | Welcome to O'Block (2020); Levon James (2020)
@@ -319,13 +319,13 @@ Loski | GB | | Call Me Loose (2019)
 Clavish | GB | | Rap Game Awful (2023)
 Polo G | US |  | * solo
 
-## Detroit trap & street rap | 2017-2023 | Flows sans refrain, débit rapide et humour noir : le rap de rue de Detroit.
+## Detroit trap & street rap | detroit-trap-street-rap | 2017-2023 | Flows sans refrain, débit rapide et humour noir : le rap de rue de Detroit.
 Tee Grizzley | US | | My Moment (2017)
 Sada Baby | US | | Bartier Bounty (2019)
 Babyface Ray | US | | Mob (2022)
 Veeze | US | | Ganger (2023)
 
-## Cloud rap & emo rap | 2011-2020 | Rap éthéré et dépressif : nappes vaporeuses, autotune, SoundCloud.
+## Cloud rap & emo rap | cloud-rap-emo-rap | 2011-2020 | Rap éthéré et dépressif : nappes vaporeuses, autotune, SoundCloud.
 @Ecco2k
 @Clams Casino
 Lil Peep | US | | Come Over When You're Sober, Pt. 1 (2017); Hellboy (2016)
@@ -338,20 +338,20 @@ Lil Uzi Vert | US | nb | Luv Is Rage 2 (2017); Eternal Atake (2020)
 Bones | US | | Garbage (2014)
 Night Lovell | CA | | Concept Vague (2014)
 
-## Trap metal | 2018-2020 | Trap hurlée sur des guitares et basses saturées : le rap qui rejoint le metal.
+## Trap metal | trap-metal | 2018-2020 | Trap hurlée sur des guitares et basses saturées : le rap qui rejoint le metal.
 $uicideboy$ | US | m | I Want to Die in New Orleans (2018)
 Ghostemane | US | | N/O/I/S/E (2018); Anti-Icon (2020)
 City Morgue | US | m | City Morgue Vol 1: Hell or High Water (2018)
 Scarlxrd | GB | | Dxxm (2018)
 
-## Rage & plugg | 2019-2025 | Synthés saturés, basses énormes et voix trafiquées : la trap post-Whole Lotta Red et ses mélodies plugg.
+## Rage & plugg | rage-plugg | 2019-2025 | Synthés saturés, basses énormes et voix trafiquées : la trap post-Whole Lotta Red et ses mélodies plugg.
 Playboi Carti
 Pi'erre Bourne | US | | The Life of Pi'erre 4 (2019)
 Ken Carson | US | | X (2022); A Great Chaos (2023)
 Yeat | US | | 2 Alive (2022)
 Destroy Lonely | US | | If Looks Could Kill (2023)
 
-## Hip-hop West Coast & East Coast 2010s | 2010-2025 | La génération post-Kanye : réalisme, introspection et beats aventureux.
+## Hip-hop West Coast & East Coast 2010s | 2010s-west-coast-east-coast-hip-hop | 2010-2025 | La génération post-Kanye : réalisme, introspection et beats aventureux.
 @Kendrick Lamar
 Vince Staples | US | | Summertime '06 (2015); Big Fish Theory (2017); Ramona Park Broke My Heart (2022)
 Pusha T | US | | Daytona (2018); My Name Is My Name (2013)
@@ -369,7 +369,7 @@ Cupcakke | US | f | * solo
 Drakeo the Ruler | US |  | * solo
 Nipsey Hussle | US |  | * solo
 
-## Boom bap revival (Griselda & co) | 2010-2025 | Samples poussiéreux sans batterie, flows froids et luxe de rue : le retour du boom bap new-yorkais par Buffalo.
+## Boom bap revival (Griselda & co) | boom-bap-revival-griselda-co | 2010-2025 | Samples poussiéreux sans batterie, flows froids et luxe de rue : le retour du boom bap new-yorkais par Buffalo.
 @Mach-Hommy
 @Roc Marciano
 @Westside Gunn
@@ -378,7 +378,7 @@ Benny the Butcher | US | | Tana Talk 3 (2018)
 Conway the Machine | US | | From King to a God (2020)
 Boldy James | US | | Bo Jackson (2021)
 
-## Rap alternatif contemporain | 2012-2025 | Le rap créatif d'aujourd'hui : expérimentation, introspection, nombreuses voix féminines.
+## Rap alternatif contemporain | contemporary-alternative-rap | 2012-2025 | Le rap créatif d'aujourd'hui : expérimentation, introspection, nombreuses voix féminines.
 Little Simz | GB | f | Sometimes I Might Be Introvert (2021); Grey Area (2019); No Thank You (2022)
 Noname | US | f | Telefone (2016); Room 25 (2018); Sundial (2023)
 Tierra Whack | US | f | Whack World (2018); World Wide Whack (2024)
@@ -406,7 +406,7 @@ Rich Brian | ID | | Amen (2018); The Sailor (2019)
 K'naan | SO | m | The Dusty Foot Philosopher (2005); Troubadour (2009)
 Akkezdet Phiai | HU | m | Akkezdet (2004)
 
-## UK hip-hop & road rap | 1990-2025 | Le rap britannique hors grime : pionniers londoniens, rap conscient et road rap de la rue.
+## UK hip-hop & road rap | uk-hip-hop-road-rap | 1990-2025 | Le rap britannique hors grime : pionniers londoniens, rap conscient et road rap de la rue.
 @Kae Tempest
 London Posse | GB | m | Gangster Chronicle (1990)
 Roots Manuva | GB | | Run Come Save Me (2001)
@@ -417,7 +417,7 @@ Loyle Carner | GB | | Yesterday's Gone (2017)
 Slowthai | GB | | Nothing Great About Britain (2019)
 Dave | GB | | Psychodrama (2019)
 
-## Rap allemand | 1993-2025 | Du hip-hop de Heidelberg et Hambourg au gangsta rap berlinois et aux têtes d'affiche des années 2010.
+## Rap allemand | german-rap | 1993-2025 | Du hip-hop de Heidelberg et Hambourg au gangsta rap berlinois et aux têtes d'affiche des années 2010.
 Die Fantastischen Vier | DE | m | Lauschgift (1995)
 Advanced Chemistry | DE | m | Advanced Chemistry (1995)
 Fettes Brot | DE | m | Auf einem Auge blöd (1995)
@@ -432,7 +432,7 @@ Absolute Beginner | DE | m | Bambule (1998)
 Fischmob | DE | m | Männer können seine Gefühle nicht zeigen (1995); Power (1998)
 Eins Zwo | DE | m | Gefährliches Halbwissen (1999)
 
-## Rap italien | 1993-2025 | Des posse underground de Milan et Bologne à la trap italienne qui domine les classements.
+## Rap italien | italian-rap | 1993-2025 | Des posse underground de Milan et Bologne à la trap italienne qui domine les classements.
 Frankie hi-nrg mc | IT | | Verba manent (1993)
 Sangue Misto | IT | m | SxM (1994)
 Articolo 31 | IT | m | Così com'è (1996)
@@ -446,7 +446,7 @@ Marracash | IT | | Persona (2019)
 Madame | IT | f | Madame (2021)
 99 Posse | IT | fx | Curre curre guagliò (1993)
 
-## Rap russe | 1997-2025 | Le rap russophone, de la première vague moscovite à la scène des années 2010.
+## Rap russe | russian-language-rap | 1997-2025 | Le rap russophone, de la première vague moscovite à la scène des années 2010.
 Dolphin | RU | m | Ne v fokuse (1997); Glubina rezkosti (1999); Zvezda (2004)
 Detsl | RU | m | Kto? Ty (2000)
 Kasta | RU | m | Gromche vody, vyshe travy (2002) [groupe]
@@ -463,7 +463,7 @@ Kaspiyskiy Gruz | RU | m | Storona A / Storona B (2015)
 Husky | RU | m | Lyubimye pesni (voobrazhayemykh lyudey) (2017)
 Mnogoznaal | RU | m | Gostinitsa Kosmos (2018)
 
-## Rap espagnol & latino | 1997-2025 | Madrid, Saragosse, Santiago, Caracas, Buenos Aires : le rap hispanophone, du boom bap à la trap argentine.
+## Rap espagnol & latino | spanish-latin-rap | 1997-2025 | Madrid, Saragosse, Santiago, Caracas, Buenos Aires : le rap hispanophone, du boom bap à la trap argentine.
 @Ana Tijoux
 @C. Tangana
 Control Machete | MX | m | Mucho Barato (1996)
@@ -478,7 +478,7 @@ Makiza | CL | fx | Aerolíneas Makiza (1999)
 ChocQuibTown | CO | fx | Somos Pacífico (2007)
 Alcolirykoz | CO | m | Servicios ambulatorioz (2017)
 
-## Rap japonais & coréen | 1995-2025 | Le hip-hop de Tokyo et de Séoul : pionniers des années 90, rap conscient et scènes actuelles.
+## Rap japonais & coréen | japanese-korean-rap | 1995-2025 | Le hip-hop de Tokyo et de Séoul : pionniers des années 90, rap conscient et scènes actuelles.
 King Giddra | JP | m | Sora kara no Chikara (1995)
 Scha Dara Parr | JP | m | 5th Wheel 2 the Coach (1995)
 Drunken Tiger | KR | m | Year of the Tiger (1999)

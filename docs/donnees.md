@@ -104,7 +104,7 @@ LTJ Bukem
 |---|---|
 | `# FAMILY Nom \| identifiant` | Déclare une famille et son identifiant anglais (adresse `/f/<identifiant>/`, couleur, image d'aperçu), dans `00_familles.txt` |
 | `# FAMILY Nom` | Ouvre une famille déjà déclarée (ou la crée, identifiant tiré du nom) |
-| `## Nom \| époque \| description` | Ouvre un sous-genre ; époque et description facultatives. Un `## Nom` déjà défini dans la même famille complète le sous-genre existant |
+| `## Nom \| identifiant \| époque \| description` | Ouvre un sous-genre. L'identifiant, en anglais (slug du nom anglais), fait l'adresse `/g/<identifiant>/` et la clé des traductions ; époque et description peuvent rester vides. Un `## Nom` déjà défini dans la même famille complète le sous-genre existant |
 | `Artiste \| pays \| composition \| albums > proches` | Définit un artiste dans le sous-genre courant |
 | `@Artiste` ou `Artiste` seul | Ajoute un artiste déjà défini ailleurs au sous-genre courant |
 | `@Artiste : Album` | Idem, en précisant l'album à mettre en avant dans ce sous-genre |
@@ -247,13 +247,15 @@ adresse, rendu comparé au dernier commit).
 
 **Ajouter un sous-genre**
 
-1. `## Nom | époque | description` dans le fichier de sa famille, à sa place parmi les autres blocs, suivi de ses artistes.
+1. `## Nom | identifiant | époque | description` dans le fichier de sa famille, à sa place parmi les autres blocs, suivi
+   de ses artistes. Identifiant : le nom anglais en minuscules, mots reliés par des tirets (`psychedelic-rock`).
 2. Sa traduction dans `data/i18n/en.json` (`"subgenres": {"identifiant": ["Name", "Description."]}`).
 3. `python3 scripts/make.py site` : `build-warnings.txt` signale une traduction manquante.
 
 **Renommer un artiste, un sous-genre ou une famille**
 
-L'identifiant (et l'adresse) suit le nom. Depuis la version 3, les anciennes adresses ne sont plus redirigées : un
+Un artiste : l'identifiant (et l'adresse) suit le nom. Un sous-genre ou une famille : le nom change seul, l'identifiant
+anglais (et l'adresse) reste, sauf à le changer lui aussi. Depuis la version 3, les anciennes adresses ne sont plus redirigées : un
 lien déjà partagé mène à la page 404. Renommer avec parcimonie, et changer de version majeure si beaucoup d'adresses
 changent.
 

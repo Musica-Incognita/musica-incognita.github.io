@@ -2,7 +2,7 @@
 
 # FAMILY Drum & bass
 
-## Breakbeat hardcore & rave UK | 1990-1993 | Breakbeats accélérés, pianos rave, samples rugueux : l'ancêtre direct de la jungle.
+## Breakbeat hardcore & rave UK | breakbeat-hardcore-uk-rave | 1990-1993 | Breakbeats accélérés, pianos rave, samples rugueux : l'ancêtre direct de la jungle.
 Shut Up and Dance | GB | m | Death Is Not the End (1992); Dance Before the Police Come! (1990)
 Altern-8 | GB | m | Full On... Mask Hysteria (1992)
 SL2 | GB | m | On a Ragga Tip (1992, single)
@@ -13,7 +13,7 @@ Orbital | GB | m | Orbital 2 (1993); In Sides (1996); Orbital (1991)
 4hero | GB | m | In Rough Territory (1991); Parallel Universe (1994); Two Pages (1998)
 @The Prodigy : Experience
 
-## Jungle | 1992-1997 | Breakbeats « Amen » hachés à 160+ BPM, sub-basses dub, MC et samples ragga : la naissance londonienne.
+## Jungle | jungle | 1992-1997 | Breakbeats « Amen » hachés à 160+ BPM, sub-basses dub, MC et samples ragga : la naissance londonienne.
 @A Guy Called Gerald : Black Secret Technology
 Goldie | GB | | Timeless (1995); Saturnz Return (1998); The Journey Man (2017) > Rufige Kru, A Guy Called Gerald
 Omni Trio | GB | | The Deepest Cut Vol. 1 (1995); Haunted Science (1996)
@@ -28,7 +28,7 @@ Dillinja | GB | | Cybotron (1997, single)
 Lemon D | GB | | Feel It (1998)
 Origin Unknown | GB | m | Valley of the Shadows (1993, single)
 
-## Atmospheric & intelligent d&b | 1994-2000 | La drum & bass contemplative : nappes, jazz, breakbeats ciselés (Good Looking, Moving Shadow).
+## Atmospheric & intelligent d&b | atmospheric-intelligent-d-b | 1994-2000 | La drum & bass contemplative : nappes, jazz, breakbeats ciselés (Good Looking, Moving Shadow).
 @4hero
 @Goldie
 LTJ Bukem | GB | | Journey Inwards (2000); Logical Progression (1996, compil)
@@ -41,7 +41,7 @@ Blu Mar Ten | GB | m | Black Water (2007); Famous Last Words (2012)
 DJ Krust | GB | | Coded Language (1999)
 Alex Reece | GB | | So Far (1996)
 
-## Techstep | 1996-2002 | La d&b qui se durcit : basses « reese » distordues, ambiance dystopique et science-fiction.
+## Techstep | techstep | 1996-2002 | La d&b qui se durcit : basses « reese » distordues, ambiance dystopique et science-fiction.
 Ed Rush & Optical | GB | m | Wormhole (1998); The Creeps (2003)
 Bad Company UK | GB | m | Inside the Machine (2000)
 Konflict | GB | m | Messiah (1998, single)
@@ -51,13 +51,13 @@ Matrix | GB | | Sleepwalk (2000, single)
 Klute | GB | | Casual Bodies (1998); Lie, Cheat & Steal (2003)
 Ram Trilogy | GB | m | Molten (2002, compil)
 
-## Drill 'n' bass | 1996-1999 | Breakbeats de jungle découpés au scalpel par les musiciens de l'IDM : vitesse, chaos et mélodies.
+## Drill 'n' bass | drill-n-bass | 1996-1999 | Breakbeats de jungle découpés au scalpel par les musiciens de l'IDM : vitesse, chaos et mélodies.
 @Squarepusher
 @µ-Ziq
 Plug | GB | | Drum 'n' Bass for Papa (1996)
 Bogdan Raczynski | PL | | Samurai Math Beats (1999)
 
-## Breakcore | 1998-2012 | Breakbeats déchiquetés à grande vitesse, collages extrêmes, humour noir.
+## Breakcore | breakcore | 1998-2012 | Breakbeats déchiquetés à grande vitesse, collages extrêmes, humour noir.
 Venetian Snares | CA | | Rossz csillag alatt született (2005); Winnipeg Is a Frozen Shithole (2005); Huge Chrome Cylinder Box Unfolding (2004)
 Igorrr | FR | | Hallelujah (2012); Savage Sinusoid (2017)
 Bong-Ra | NL | | Monolith (2012)
@@ -66,7 +66,7 @@ Enduser | US | | From Here to Here (2004)
 DJ Scud | GB | | Ambush! (2000)
 Rotator | DE | m | Hey You! (2005)
 
-## Neurofunk | 2000-2025 | Techstep devenu ultra-technique : basses mutantes, sound design chirurgical, précision funk.
+## Neurofunk | neurofunk | 2000-2025 | Techstep devenu ultra-technique : basses mutantes, sound design chirurgical, précision funk.
 @Ed Rush & Optical
 Noisia | NL | m | Split the Atom (2010); Outer Edges (2016)
 Black Sun Empire | NL | m | Driving Insane (2003); Cruel & Unusual (2005); Lights & Wires (2010)
@@ -80,7 +80,7 @@ Bulletproof | GB | f | Death of the Underground (2019, EP)
 Gydra | RU | m | Tribe Will Rise (2018, EP)
 Neonlight | DE | m | Alpha (2017, EP)
 
-## Liquid funk | 2000-2025 | La d&b soulful : accords jazz, voix soul, basses rondes (Hospital, Shogun, Liquicity).
+## Liquid funk | liquid-funk | 2000-2025 | La d&b soulful : accords jazz, voix soul, basses rondes (Hospital, Shogun, Liquicity).
 High Contrast | GB | | True Colours (2002); Tough Guys Don't Dance (2007); Confidential (2009)
 Calibre | GB | | Even If (2009); Shine a Light (2005); Musique Concrète (2001)
 London Elektricity | GB | m | Pull the Plug (1999); Billion Dollar Gravy (2003); Syncopated City (2008)
@@ -95,7 +95,7 @@ Hybrid Minds | GB | m | Mountains (2013); Elements (2018)
 Riya | GB | f | Soul Train (2017, EP)
 Charlotte Plank | GB | f | Breathe (2017, single)
 
-## Jump-up | 1996-2025 | D&b de dancefloor festive et sautillante : basses wobble, MCs et énergie brute.
+## Jump-up | jump-up | 1996-2025 | D&b de dancefloor festive et sautillante : basses wobble, MCs et énergie brute.
 DJ Hype | GB | | Wiggle (2007, compil)
 Hazard | GB | | Wolfman (2004, single)
 Macky Gee | GB | | Tour (2016, single)
@@ -107,7 +107,7 @@ Pendulum | AU | m | Hold Your Colour (2005); In Silico (2008); Immersion (2010)
 Chase & Status | GB | m | No More Idols (2011); More Than Alot (2008); Brand New Machine (2013)
 Sigma | GB | m | Life (2015)
 
-## Halftime & d&b minimale | 2006-2025 | La d&b ralentie de moitié : espace, minimalisme, influences dubstep et hip-hop (Autonomic, Exit, Critical).
+## Halftime & d&b minimale | halftime-minimal-d-b | 2006-2025 | La d&b ralentie de moitié : espace, minimalisme, influences dubstep et hip-hop (Autonomic, Exit, Critical).
 @Alix Perez
 dBridge | GB | | The Gemini Principle (2008); Move Way (2014)
 Instra:mental | GB | m | Resolution 653 (2011)

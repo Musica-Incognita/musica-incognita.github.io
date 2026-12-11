@@ -2,7 +2,7 @@
 
 # FAMILY Classique moderne, expérimental & BO
 
-## Pionniers électroniques & musique concrète | 1948-1985 | Bandes magnétiques, oscillateurs, premiers synthés : les inventeurs (et inventrices) du son électronique.
+## Pionniers électroniques & musique concrète | electronic-pioneers-musique-concrete | 1948-1985 | Bandes magnétiques, oscillateurs, premiers synthés : les inventeurs (et inventrices) du son électronique.
 Delia Derbyshire | GB | f | Electrosonic (1972); White Noise – An Electric Storm (1969)
 Wendy Carlos | US | f | Switched-On Bach (1968); Sonic Seasonings (1972); A Clockwork Orange (1972, BO)
 Pierre Henry | FR | | Messe pour le temps présent (1967); Variations pour une porte et un soupir (1963); Le Voyage (1967)
@@ -20,7 +20,7 @@ Morton Subotnick | US |  | * solo
 White Noise | GB | fx | * groupe
 David Behrman | US | | * solo
 
-## Musique contemporaine & avant-garde | 1959-1989 | La musique savante de l'après-guerre : hasard, masses sonores, piano mécanique et écoute profonde.
+## Musique contemporaine & avant-garde | contemporary-avant-garde-music | 1959-1989 | La musique savante de l'après-guerre : hasard, masses sonores, piano mécanique et écoute profonde.
 @Pauline Oliveros
 @Meredith Monk
 John Cage | US | | Indeterminacy (1959)
@@ -28,7 +28,7 @@ Iannis Xenakis | GR | m | Persepolis (1972)
 Conlon Nancarrow | MX | m | Studies for Player Piano (1977)
 Robert Ashley | US | | * solo
 
-## Minimalisme | 1964-1990 | Répétition, pulsation et lente transformation : la musique savante américaine qui a influencé la pop et la techno.
+## Minimalisme | minimalism | 1964-1990 | Répétition, pulsation et lente transformation : la musique savante américaine qui a influencé la pop et la techno.
 Steve Reich | US | | Music for 18 Musicians (1978); Different Trains (1989); Drumming (1974)
 Philip Glass | US | | Glassworks (1982); Einstein on the Beach (1979); Koyaanisqatsi (1983, BO)
 Terry Riley | US | | In C (1968); A Rainbow in Curved Air (1969); Shri Camel (1980)
@@ -45,7 +45,7 @@ Michael Nyman | GB | | The Piano (1993, BO); The Draughtsman's Contract (1982, B
 Harry Partch | US |  | * solo
 Moondog | US |  | * solo
 
-## Néo-classique & modern classical | 2000-2025 | Piano, cordes et électronique discrète : Erased Tapes, Deutsche Grammophon nouvelle génération.
+## Néo-classique & modern classical | neoclassical-modern-classical | 2000-2025 | Piano, cordes et électronique discrète : Erased Tapes, Deutsche Grammophon nouvelle génération.
 @Wim Mertens
 Max Richter | DE | m | The Blue Notebooks (2004); Sleep (2015); Memoryhouse (2002)
 Jóhann Jóhannsson | IS | | Orphée (2016); Fordlândia (2008); IBM 1401, a User's Manual (2006)
@@ -73,7 +73,7 @@ Fazıl Say | TR | m | Nâzım Oratoryosu (2001)
 Zbigniew Preisner | PL | m | La Double Vie de Véronique (1991)
 Bing & Ruth | US | | * groupe
 
-## Drone & ambient expérimental | 1990-2025 | Sons tenus, saturation et immersion : de Sunn O))) aux orgues de Kali Malone.
+## Drone & ambient expérimental | drone-experimental-ambient | 1990-2025 | Sons tenus, saturation et immersion : de Sunn O))) aux orgues de Kali Malone.
 @Grouper
 @Éliane Radigue
 @Stars of the Lid
@@ -98,7 +98,7 @@ Keith Fullerton Whitman | US | | * solo
 Folke Rabe | SE | | * solo
 Windy & Carl | US | | * groupe
 
-## Field recordings & paysages sonores | 1970-2010 | Le son du monde enregistré et composé : forêts, villes, rivières et vie sous l'eau.
+## Field recordings & paysages sonores | field-recordings-soundscapes | 1970-2010 | Le son du monde enregistré et composé : forêts, villes, rivières et vie sous l'eau.
 Luc Ferrari | FR | | Presque rien n° 1 (1970)
 World Soundscape Project | CA | fx | The Vancouver Soundscape (1973)
 Annea Lockwood | NZ | f | A Sound Map of the Hudson River (1989)
@@ -108,7 +108,7 @@ Chris Watson | GB | | Outside the Circle of Fire (1998); Weather Report (2003)
 Jana Winderen | NO | f | Energy Field (2010)
 Ernest Hood | US | | * solo
 
-## Musique industrielle | 1976-1990 | Bruit, provocation, machines et bandes : Throbbing Gristle et ses héritiers.
+## Musique industrielle | industrial-music | 1976-1990 | Bruit, provocation, machines et bandes : Throbbing Gristle et ses héritiers.
 Throbbing Gristle | GB | fx | 20 Jazz Funk Greats (1979); D.o.A: The Third and Final Report (1978); The Second Annual Report (1977)
 Cabaret Voltaire | GB | m | Red Mecca (1981); The Voice of America (1980); The Crackdown (1983)
 Einstürzende Neubauten | DE | m | Halber Mensch (1985); Kollaps (1981); Zeichnungen des Patienten O.T. (1983)
@@ -120,7 +120,7 @@ Nurse With Wound | GB | m | * groupe
 Psychic TV | GB | fx | * groupe
 Maurizio Bianchi | IT | m | Mectpyo Bakterium (1981)
 
-## Musique bruitiste (noise & power electronics) | 1980-2025 | Le son comme matière brute : larsens, harsh noise et japanoise.
+## Musique bruitiste (noise & power electronics) | noise-power-electronics | 1980-2025 | Le son comme matière brute : larsens, harsh noise et japanoise.
 @Merzbow
 Masonna | JP | | Inner Mind Mystique (1996)
 Keiji Haino | JP | | Watashi Dake? (1981)
@@ -135,7 +135,7 @@ Lingua Ignota | US | f | Caligula (2019); Sinner Get Ready (2021)
 Violent Onsen Geisha | JP | m | Nation of Rhythm Slaves (1996) > Merzbow
 Fushitsusha | JP | m | Fushitsusha (1989)
 
-## Glitch & microsound | 1994-2007 | Les erreurs numériques comme matière : clics, CD rayés, ondes sinusoïdales et minimalisme électronique.
+## Glitch & microsound | glitch-microsound | 1994-2007 | Les erreurs numériques comme matière : clics, CD rayés, ondes sinusoïdales et minimalisme électronique.
 @Pole
 Fennesz
 @Oval
@@ -146,7 +146,7 @@ Pan Sonic | FI | | * groupe
 Ekkehard Ehlers | DE | | * solo
 Microstoria | DE | | * groupe
 
-## Musique sacrée & polyphonie | 1500-2025 | Polyphonie de la Renaissance et chœurs liturgiques, de Palestrina à aujourd'hui.
+## Musique sacrée & polyphonie | sacred-music-polyphony | 1500-2025 | Polyphonie de la Renaissance et chœurs liturgiques, de Palestrina à aujourd'hui.
 Cappella Musicale Pontificia Sistina | VA | m | Cantate Domino (2015)
 Benedictine Monks of Santo Domingo de Silos | ES | m | Chant (1994)
 The Tallis Scholars | GB | fx | Allegri: Miserere (1980)
@@ -155,7 +155,7 @@ Anonymous 4 | US | f | An English Ladymass (1992)
 The Hilliard Ensemble | GB | m | Officium (1994)
 Sequentia | DE | fx | Canticles of Ecstasy (1994)
 
-## Exotica & space age pop | 1950-1966 | Les rêves d'îles lointaines et d'espace des années 50 : percussions, chants d'oiseaux, orchestres stéréo.
+## Exotica & space age pop | exotica-space-age-pop | 1950-1966 | Les rêves d'îles lointaines et d'espace des années 50 : percussions, chants d'oiseaux, orchestres stéréo.
 Yma Sumac | PE | f | Voice of the Xtabay (1950)
 Les Baxter | US | | Ritual of the Savage (1951)
 Martin Denny | US | | Exotica (1957)
@@ -163,7 +163,7 @@ Arthur Lyman | US | | Taboo (1958)
 Esquivel | MX | | Other Worlds Other Sounds (1958)
 Perrey and Kingsley | US | m | The In Sound from Way Out! (1966)
 
-## Musique de film | 1958-2025 | Les compositeurs dont les bandes originales sont devenues des albums à part entière.
+## Musique de film | film-music | 1958-2025 | Les compositeurs dont les bandes originales sont devenues des albums à part entière.
 @Goblin
 @Wendy Carlos
 @Vangelis
@@ -191,7 +191,7 @@ Laura Karpman | US | f | The Marvels (2023, BO)
 James Horner | US |  | Titanic (1997); Braveheart (1995)
 Henry Mancini | US | | The Music from Peter Gunn (1958, BO); Breakfast at Tiffany's (1961, BO); The Pink Panther (1964, BO)
 
-## Musique de jeu vidéo | 1995-2018 | Des mélodies 16 bits devenues classiques aux bandes originales orchestrales et électroniques des jeux indépendants.
+## Musique de jeu vidéo | video-game-music | 1995-2018 | Des mélodies 16 bits devenues classiques aux bandes originales orchestrales et électroniques des jeux indépendants.
 Yasunori Mitsuda | JP | | Chrono Trigger Original Sound Version (1995, BO)
 Nobuo Uematsu | JP | | Final Fantasy VII Original Soundtrack (1997, BO)
 Koji Kondo | JP | m | The Legend of Zelda: Ocarina of Time Original Soundtrack (1998, BO)

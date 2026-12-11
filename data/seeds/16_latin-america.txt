@@ -2,7 +2,7 @@
 
 # FAMILY Amérique latine
 
-## Tango | 1917-2025 | Milonga, bandonéon et mélancolie porteña, jusqu'au nuevo tango et à l'électro-tango.
+## Tango | tango | 1917-2025 | Milonga, bandonéon et mélancolie porteña, jusqu'au nuevo tango et à l'électro-tango.
 Carlos Gardel | AR | | Mi Buenos Aires querido (1995, compil)
 Astor Piazzolla | AR | | Tango: Zero Hour (1986); Libertango (1974); Adiós Nonino (1969)
 Aníbal Troilo | AR | | Troilo-Grela (1962)
@@ -13,7 +13,7 @@ Roberto Goyeneche | AR | | Goyeneche canta Troilo (1970)
 Gotan Project | FR | m | La revancha del tango (2001); Lunático (2006)
 Bajofondo | AR | fx | Bajofondo Tango Club (2002)
 
-## Boléro | 1948-2003 | La chanson d'amour latino-américaine : trios de guitares, voix de velours, de Mexico à La Havane.
+## Boléro | bolero | 1948-2003 | La chanson d'amour latino-américaine : trios de guitares, voix de velours, de Mexico à La Havane.
 @Omara Portuondo
 @Luis Miguel
 Trío Los Panchos | MX | m | Sin ti (1948, single)
@@ -22,7 +22,7 @@ Diego el Cigala | ES | | Lágrimas negras (2003)
 Los Ángeles Negros | CL | m | Y volveré (1970)
 Lucho Gatica | CL | m | 50 canciones inmortales (2002, compil)
 
-## Ranchera & musique régionale mexicaine | 1940-2025 | Mariachi, ranchera, norteño et corridos : la chanson populaire mexicaine, des charros aux corridos tumbados.
+## Ranchera & musique régionale mexicaine | ranchera-regional-mexican-music | 1940-2025 | Mariachi, ranchera, norteño et corridos : la chanson populaire mexicaine, des charros aux corridos tumbados.
 @Juan Gabriel
 Vicente Fernández | MX | | Mano a Mano – Tangos a la Manera de Vicente Fernández (2014); Un Azteca en el Azteca, Vol. 1 (2016); A Mis 80's (2020)
 Carín León | MX | | Boca Chueca, Vol. 1 (2024)
@@ -37,13 +37,13 @@ Agustín Lara | MX | m | Agustín Lara y su piano (1957)
 Ana Gabriel | MX | f | Quién como tú (1989); Evidencias (1990)
 Ángela Aguilar | MX | f | Primero soy mexicana (2018)
 
-## Tejano & tex-mex | 1934-1994 | La musique des Mexicains du Texas : accordéon conjunto, polkas, cumbias et ballades.
+## Tejano & tex-mex | tejano-tex-mex | 1934-1994 | La musique des Mexicains du Texas : accordéon conjunto, polkas, cumbias et ballades.
 @Selena
 Lydia Mendoza | US | f | Mal Hombre (1934, single)
 Flaco Jiménez | US | | Ay te dejo en San Antonio (1986)
 Texas Tornados | US | m | Texas Tornados (1990)
 
-## Musique cubaine (son, mambo, timba) | 1930-2025 | Son montuno, boléro, mambo et la renaissance Buena Vista.
+## Musique cubaine (son, mambo, timba) | cuban-music-son-mambo-timba | 1930-2025 | Son montuno, boléro, mambo et la renaissance Buena Vista.
 Buena Vista Social Club | CU | fx | Buena Vista Social Club (1997)
 Compay Segundo | CU | | Lo mejor de la vida (1998)
 Ibrahim Ferrer | CU | | Buena Vista Social Club Presents Ibrahim Ferrer (1999)
@@ -63,14 +63,14 @@ Arturo Sandoval | CU | m | Danzón (1994); Hot House (1998) > Irakere
 Paquito D'Rivera | CU | m | Portraits of Cuba (1996); Song for Maura (2013) > Irakere
 Arturo O'Farrill | US | | Song for Chico (2008); The Offense of the Drum (2014); Four Questions (2020)
 
-## Boogaloo & latin soul | 1966-1968 | Le son des Portoricains de New York : mambo, soul et rhythm & blues, chanté en anglais et en espagnol.
+## Boogaloo & latin soul | boogaloo-latin-soul | 1966-1968 | Le son des Portoricains de New York : mambo, soul et rhythm & blues, chanté en anglais et en espagnol.
 Ray Barretto
 Joe Cuba Sextet | US | m | Wanted Dead or Alive (1966)
 Pete Rodríguez | US | m | I Like It Like That (A Mi Me Gusta Asi) (1967) [solo]
 Johnny Colón | US | m | Boogaloo Blues (1967)
 Joe Bataan | US | | Gypsy Woman (1967); Riot! (1968)
 
-## Salsa | 1964-1985 | New York, Porto Rico, Cuba : le son des Fania All-Stars.
+## Salsa | salsa | 1964-1985 | New York, Porto Rico, Cuba : le son des Fania All-Stars.
 Héctor Lavoe | PR | | La Voz (1975); De ti depende (1976); Comedia (1978)
 Willie Colón | US | | Siembra (1978); El Malo (1967); Lo mato (1973)
 Celia Cruz | CU | f | Celia & Johnny (1974); Tremendo caché (1975)
@@ -88,7 +88,7 @@ Fruko y Sus Tesos | CO | m | El Patillalero (1976)
 Marc Anthony | US | | Contra la Corriente (1997); Amar Sin Mentiras (2004); Pa'lla Voy (2022)
 Spanish Harlem Orchestra | US | | Viva La Tradición (2010); Anniversary (2018)
 
-## Bachata & merengue | 1989-2011 | Les musiques de la République dominicaine : guitare requinto et romances de la bachata, accordéon et tambora du merengue.
+## Bachata & merengue | bachata-merengue | 1989-2011 | Les musiques de la République dominicaine : guitare requinto et romances de la bachata, accordéon et tambora du merengue.
 @Juan Luis Guerra
 Elvis Crespo | US | m | Suavemente (1998)
 Aventura | US | m | We Broke the Rules (2002); God's Project (2005)
@@ -96,7 +96,7 @@ Prince Royce | US | | Prince Royce (2010)
 Romeo Santos | US | | Formula, Vol. 1 (2011)
 Olga Tañón | PR | f | Mujer de fuego (1993)
 
-## Cumbia & chicha | 1950-2025 | Le rythme colombien qui a conquis le continent, jusqu'à la chicha psychédélique péruvienne.
+## Cumbia & chicha | cumbia-chicha | 1950-2025 | Le rythme colombien qui a conquis le continent, jusqu'à la chicha psychédélique péruvienne.
 Totó la Momposina | CO | f | La candela viva (1993)
 Lucho Bermúdez | CO | | Gaitas y cumbias (1958)
 Los Corraleros de Majagual | CO | | Los Corraleros de Majagual (1962)
@@ -121,13 +121,13 @@ Andrés Landero | CO | m | El rey de la cumbia (1974)
 La 33 | CO | | La 33 (2004)
 Rigo Tovar | MX | m | Rigo es amor (1977)
 
-## Musiques andines & afro-péruviennes | 1964-2000 | Flûtes, charango et zampoña des Andes, cajón et festejo de la côte noire du Pérou.
+## Musiques andines & afro-péruviennes | andean-afro-peruvian-music | 1964-2000 | Flûtes, charango et zampoña des Andes, cajón et festejo de la côte noire du Pérou.
 @Susana Baca
 @Los Kjarkas
 Nicomedes Santa Cruz | PE | m | Cumanana (1964)
 Los Jaivas | CL | m | Alturas de Machu Picchu (1981)
 
-## Nueva canción & folk latino | 1955-2000 | Chant politique et poésie andine : Violeta Parra, Víctor Jara, Mercedes Sosa.
+## Nueva canción & folk latino | nueva-cancion-latin-folk | 1955-2000 | Chant politique et poésie andine : Violeta Parra, Víctor Jara, Mercedes Sosa.
 Mercedes Sosa | AR | f | Mujeres argentinas (1969); Homenaje a Violeta Parra (1971); Cantora 1 (2009)
 Violeta Parra | CL | f | Las últimas composiciones (1966)
 Víctor Jara | CL | | Pongo en tus manos abiertas (1969); El derecho de vivir en paz (1971)
@@ -151,20 +151,20 @@ Quilapayún | CL | m | Cantata Santa María de Iquique (1970)
 Leo Quinteros | CL | m | Los accidentes del futuro (2007)
 Mauricio Redolés | CL | m | ¿Quién mató a Gaete? (1996)
 
-## Candombe & musique uruguayenne | 1968-1985 | Les tambours afro-uruguayens de Montevideo et le rock et la chanson qui s'en sont nourris.
+## Candombe & musique uruguayenne | candombe-uruguayan-music | 1968-1985 | Les tambours afro-uruguayens de Montevideo et le rock et la chanson qui s'en sont nourris.
 Los Shakers | UY | m | La conferencia secreta del Toto's Bar (1968)
 Rubén Rada | UY | | Rada (1969)
 Eduardo Mateo | UY | | Mateo solo bien se lame (1972)
 Jaime Roos | UY | | Brindis por Pierrot (1985)
 Totem | UY | | * groupe
 
-## Choro | 1928-2006 | La musique instrumentale de Rio : virtuosité, mandoline, flûte et cavaquinho, ancêtre de la samba.
+## Choro | choro | 1928-2006 | La musique instrumentale de Rio : virtuosité, mandoline, flûte et cavaquinho, ancêtre de la samba.
 Pixinguinha | BR | | Carinhoso (1928, single)
 Waldir Azevedo | BR | | Brasileirinho (1949, single)
 Jacob do Bandolim | BR | | Vibrações (1967)
 Hamilton de Holanda | BR | | Brasilianos (2006)
 
-## Samba | 1930-2025 | Le cœur rythmique du Brésil : écoles de samba, partido alto, roda.
+## Samba | samba | 1930-2025 | Le cœur rythmique du Brésil : écoles de samba, partido alto, roda.
 Cartola | BR | | Cartola (1974); Cartola (II) (1976); Verde que te quero rosa (1977)
 Paulinho da Viola | BR | | Nervos de Aço (1973); Memórias Cantando (1976)
 Clara Nunes | BR | f | Claridade (1975); Alvorecer (1974)
@@ -181,7 +181,7 @@ Dorival Caymmi | BR | m | Canções Praieiras (1954); Caymmi e Seu Violão (1959
 Nelson Cavaquinho | BR | m | Nelson Cavaquinho (1973)
 Marisa Monte | BR | f | MM (1989); Verde, Anil, Amarelo, Cor-de-Rosa e Carvão (1994)
 
-## Bossa nova | 1958-1968 | Samba ralentie et jazz : murmures, guitare syncopée, harmonies raffinées.
+## Bossa nova | bossa-nova | 1958-1968 | Samba ralentie et jazz : murmures, guitare syncopée, harmonies raffinées.
 @Stan Getz
 João Gilberto | BR | | Chega de Saudade (1959); João Gilberto (1973); O Amor, o Sorriso e a Flor (1960)
 Antônio Carlos Jobim | BR | | Wave (1967); Elis & Tom (1974); The Composer of Desafinado, Plays (1963)
@@ -199,7 +199,7 @@ Tom Jobim | BR | m | The Composer of Desafinado, Plays (1963); Wave (1967); Mati
 Baden Powell | BR | m | Os Afro-Sambas (1966)
 João Donato | BR | m | A Bad Donato (1970); Quem É Quem (1973)
 
-## Rock brésilien (Jovem Guarda & BRock) | 1965-2005 | Du rock yé-yé de la Jovem Guarda au BRock des années 80 et à l'indie des années 2000.
+## Rock brésilien (Jovem Guarda & BRock) | brazilian-rock-jovem-guarda-brock | 1965-2005 | Du rock yé-yé de la Jovem Guarda au BRock des années 80 et à l'indie des années 2000.
 Roberto Carlos | BR | m | Roberto Carlos em Ritmo de Aventura (1967); O Inimitável (1968); Roberto Carlos (1971)
 Erasmo Carlos | BR | m | Carlos, Erasmo... (1971) > Roberto Carlos
 Raul Seixas | BR | m | Krig-ha, Bandolo! (1973); Novo Aeon (1975)
@@ -217,7 +217,7 @@ Los Hermanos | BR | m | Bloco do Eu Sozinho (2001); Ventura (2003)
 Júpiter Maçã | BR | | * solo
 Karnak | BR | | * groupe
 
-## Tropicália | 1967-1972 | Le Brésil sous dictature mêle rock psyché, bossa et avant-garde.
+## Tropicália | tropicalia | 1967-1972 | Le Brésil sous dictature mêle rock psyché, bossa et avant-garde.
 Caetano Veloso | BR | | Transa (1972); Caetano Veloso (1968); Cinema Transcendental (1979)
 Gilberto Gil | BR | | Gilberto Gil (1968); Expresso 2222 (1972); Refazenda (1975)
 Os Mutantes | BR | fx | Os Mutantes (1968); Mutantes (1969); A Divina Comédia ou Ando Meio Desligado (1970)
@@ -227,7 +227,7 @@ Rita Lee | BR | f | Fruto Proibido (1975); Rita Lee (1980)
 Jorge Ben | BR | | A Tábua de Esmeralda (1974); África Brasil (1976); Força Bruta (1970)
 Arnaldo Baptista | BR | | Lóki? (1974)
 
-## MPB 70s | 1970-1985 | La musique populaire brésilienne d'auteur : Clube da Esquina, Chico, Milton.
+## MPB 70s | 70s-mpb | 1970-1985 | La musique populaire brésilienne d'auteur : Clube da Esquina, Chico, Milton.
 Milton Nascimento | BR | | Clube da Esquina (1972); Milagre dos Peixes (1973); Minas (1975)
 Chico Buarque | BR | | Construção (1971); Meus Caros Amigos (1976)
 Novos Baianos | BR | fx | Acabou Chorare (1972)
@@ -248,7 +248,7 @@ Angela Ro Ro | BR | f | Angela Ro Ro (1979)
 Arrigo Barnabé | BR | m | Clara Crocodilo (1980)
 Itamar Assumpção | BR | m | Beleléu, Leléu, Eu (1980) > Arrigo Barnabé
 
-## Forró, baião & mangue beat | 1947-1996 | Le Nordeste brésilien : accordéon, zabumba et triangle, jusqu'au mangue beat de Recife qui y mêle rock et hip-hop.
+## Forró, baião & mangue beat | forro-baiao-mangue-beat | 1947-1996 | Le Nordeste brésilien : accordéon, zabumba et triangle, jusqu'au mangue beat de Recife qui y mêle rock et hip-hop.
 @Alceu Valença
 Luiz Gonzaga | BR | | Asa Branca (1947, single)
 Jackson do Pandeiro | BR | | Sebastiana (1953, single)
@@ -258,19 +258,19 @@ Chico Science & Nação Zumbi | BR | m | Da Lama ao Caos (1994)
 Mestre Ambrósio | BR | m | Mestre Ambrósio (1996)
 Mundo Livre S/A | BR | m | Samba Esquema Noise (1994); Carnaval na Obra (1998)
 
-## Axé & samba-reggae | 1987-1999 | Le carnaval de Salvador de Bahia : blocos afro, tambours géants et pop de trios elétricos.
+## Axé & samba-reggae | axe-samba-reggae | 1987-1999 | Le carnaval de Salvador de Bahia : blocos afro, tambours géants et pop de trios elétricos.
 Olodum | BR | | Egito Madagascar (1987)
 Daniela Mercury | BR | f | O Canto da Cidade (1992)
 Timbalada | BR | fx | Timbalada (1993)
 Ivete Sangalo | BR | f | Ivete Sangalo (1999)
 
-## Sertanejo | 1991-2017 | La country brésilienne : duos de frères, guitares à dix cordes, romances, devenue la musique la plus écoutée du pays.
+## Sertanejo | sertanejo | 1991-2017 | La country brésilienne : duos de frères, guitares à dix cordes, romances, devenue la musique la plus écoutée du pays.
 Zezé Di Camargo & Luciano | BR | m | Zezé Di Camargo & Luciano (1991)
 Michel Teló | BR | | Na Balada (2011)
 Gusttavo Lima | BR | | Buteco do Gusttavo Lima (2015)
 Marília Mendonça | BR | f | Realidade (2017)
 
-## Funk carioca & pop brésilienne actuelle | 2000-2025 | Baile funk des favelas de Rio, tamborzão et pop brésilienne globale.
+## Funk carioca & pop brésilienne actuelle | funk-carioca-current-brazilian-pop | 2000-2025 | Baile funk des favelas de Rio, tamborzão et pop brésilienne globale.
 Anitta | BR | f | Funk Generation (2024); Kisses (2019)
 Ludmilla | BR | f | Numanice (2020, EP)
 MC Carol | BR | f | Bandida (2016)
@@ -283,7 +283,7 @@ Baco Exu do Blues | BR | | Esú (2017)
 Luedji Luna | BR | f | Bom Mesmo É Estar Debaixo d'Água (2020)
 Tribalistas | BR | | * groupe
 
-## Rock latino (rock en español) | 1970-2010 | Le rock argentin, mexicain et espagnol.
+## Rock latino (rock en español) | latin-rock-rock-en-espanol | 1970-2010 | Le rock argentin, mexicain et espagnol.
 @Mano Negra
 Soda Stereo | AR | m | Canción animal (1990); Signos (1986); Nada personal (1985)
 Charly García | AR | | Clics modernos (1983); Yendo de la cama al living (1982); Piano bar (1984)
@@ -326,7 +326,7 @@ Puya | PR | | * groupe
 La Revolución de Emiliano Zapata | MX | | * groupe
 Génesis (Colombia) | CO | | * groupe
 
-## Rock argentin (rock nacional) | 1966-2010 | Le rock chanté en espagnol né à Buenos Aires : psychédélisme, blues, progressif, punk et heavy, puis rock de stade et alternatif.
+## Rock argentin (rock nacional) | argentine-rock-rock-nacional | 1966-2010 | Le rock chanté en espagnol né à Buenos Aires : psychédélisme, blues, progressif, punk et heavy, puis rock de stade et alternatif.
 Los Gatos | AR | m | Los Gatos (1967); Rock de la mujer perdida (1970)
 Almendra | AR | m | Almendra (1969); Almendra II (1970) > Luis Alberto Spinetta
 Manal | AR | m | Manal (1970)
@@ -395,7 +395,7 @@ El Mató a un Policía Motorizado | AR | m | Un millón de euros (2006)
 Massacre (AR) | AR | m | El mamut (2007)
 Rosario Bléfari | AR | f | Estaciones (2004)
 
-## Rock chilien | 1964-2025 | De la nueva ola et du psychédélisme de Los Jaivas et Aguaturbia au rock des années 80-90 et à la scène indépendante de Santiago.
+## Rock chilien | chilean-rock | 1964-2025 | De la nueva ola et du psychédélisme de Los Jaivas et Aguaturbia au rock des années 80-90 et à la scène indépendante de Santiago.
 @Los Prisioneros
 Los Tres | CL | m | Los Tres (1991); La espada & la pared (1995); Fome (1997)
 La Ley | CL | m | Doble opuesto (1991); Invisible (1995)
@@ -428,7 +428,7 @@ Camila Moreno | CL | f | Panal (2012)
 Ases Falsos | CL | m | Juventud americana (2012)
 Cómo Asesinar a Felipes | CL | m | Comenzará de nuevo (2012)
 
-## Rock latino & chicano | 1966-1995 | Rock et rythmes latins de la côte Ouest américaine.
+## Rock latino & chicano | latin-chicano-rock | 1966-1995 | Rock et rythmes latins de la côte Ouest américaine.
 War | US |
 Santana | US | fx | Abraxas (1970); Santana (1969); Santana III (1971)
 Los Lobos | US | m | How Will the Wolf Survive? (1984); Kiko (1992)
@@ -437,7 +437,7 @@ El Chicano | US | fx | Viva Tirado (1970)
 Ritchie Valens | US | | Ritchie Valens (1959)
 Ozomatli | US | m | Ozomatli (1998); Embrace the Chaos (2001); Street Signs (2004)
 
-## Flamenco & nuevo flamenco | 1960-2025 | Cante jondo, guitare virtuose et fusions modernes.
+## Flamenco & nuevo flamenco | flamenco-nuevo-flamenco | 1960-2025 | Cante jondo, guitare virtuose et fusions modernes.
 @Rosalía
 Camarón de la Isla | ES | | La leyenda del tiempo (1979); Soy gitano (1989)
 Paco de Lucía | ES | | Fuente y caudal (1973); Almoraima (1976); Entre dos aguas (1981, compil)
@@ -456,7 +456,7 @@ Las Grecas | ES | f | Gipsy Rock (1974)
 Los Chichos | ES | m | Ni más ni menos (1974)
 Rocío Márquez | ES | f | Tercer cielo (2022)
 
-## Reggaeton & urbano latino | 2000-2025 | Le dembow portoricain devenu la pop la plus écoutée au monde.
+## Reggaeton & urbano latino | reggaeton-urbano-latino | 2000-2025 | Le dembow portoricain devenu la pop la plus écoutée au monde.
 Daddy Yankee | PR | | Barrio fino (2004)
 Bad Bunny | PR | | Un verano sin ti (2022); X 100pre (2018); YHLQMDLG (2020)
 J Balvin | CO | | Energía (2016); Vibras (2018)

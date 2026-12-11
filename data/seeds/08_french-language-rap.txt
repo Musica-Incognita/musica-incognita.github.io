@@ -2,7 +2,7 @@
 
 # FAMILY Rap francophone
 
-## Rap français années 90 | 1990-2000 | Marseille et la banlieue parisienne : samples soul et jazz, textes engagés.
+## Rap français années 90 | 90s-french-rap | 1990-2000 | Marseille et la banlieue parisienne : samples soul et jazz, textes engagés.
 IAM | FR | m | L'École du micro d'argent (1997); Ombre est lumière (1993); De la planète Mars (1991)
 Suprême NTM | FR | m | Paris sous les bombes (1995); Suprême NTM (1998); 1993... J'appuie sur la gâchette (1993)
 MC Solaar | FR | | Prose Combat (1994); Qui sème le vent récolte le tempo (1991); Paradisiaque (1997)
@@ -18,7 +18,7 @@ Lady Laistee | FR | f | Black Mama (1999)
 Shurik'n | FR | | Où je vis (1998)
 Hocus Pocus | FR | m | 73 Touches (2005)
 
-## Rap français 2000-2025 | 2000-2025 | Booba, PNL et le reste : le rap devenu la première musique de France.
+## Rap français 2000-2025 | french-rap-2000-2025 | 2000-2025 | Booba, PNL et le reste : le rap devenu la première musique de France.
 Booba | FR | | Temps mort (2002); Ouest Side (2006); Panthéon (2004)
 Diam's | FR | f | Dans ma bulle (2006); Brut de femme (2003)
 PNL | FR | m | Dans la légende (2016); Deux frères (2019); Le Monde Chico (2015)
@@ -46,7 +46,7 @@ Aya Nakamura | FR | f | Nakamura (2018); Aya (2020); DNK (2023)
 Stupeflip | FR | m | Stupeflip (2003); The Hypnoflip Invasion (2011); Stup Religion (2005); Stup Virus (2017)
 Hippocampe Fou | FR | | Aquatrip (2013)
 
-## Rap belge | 1998-2025 | Bruxelles et Liège : de Starflam à la génération Damso, Hamza et Roméo Elvis, devenue une place forte du rap francophone.
+## Rap belge | belgian-rap | 1998-2025 | Bruxelles et Liège : de Starflam à la génération Damso, Hamza et Roméo Elvis, devenue une place forte du rap francophone.
 @Damso
 @Shay
 @Hamza
@@ -55,7 +55,7 @@ Baloji | BE | | Hôtel Impala (2007)
 Caballero & JeanJass | BE | m | Double Hélice (2016)
 Roméo Elvis | BE | | Morale 2 (2017); Chocolat (2019)
 
-## Rap québécois | 1999-2025 | Le rap de Montréal, entre français, créole et anglais : du rap engagé de Loco Locass au « franglais » de Dead Obies.
+## Rap québécois | quebec-rap | 1999-2025 | Le rap de Montréal, entre français, créole et anglais : du rap engagé de Loco Locass au « franglais » de Dead Obies.
 Muzion | CA | fx | Mentalité moune morne (1999)
 Sans Pression | CA | m | 514-50 dans mon réseau (1999)
 Loco Locass | CA | m | Manifestif (2000)
@@ -63,7 +63,7 @@ Dead Obies | CA | m | Montréal $ud (2013)
 Koriass | CA | | Rue des Saules (2014)
 Loud | CA | | Une année record (2017) [solo]
 
-## Rap d'Afrique francophone | 1996-2025 | Dakar, Ouagadougou, Brazzaville : un rap engagé, en français et en langues nationales, souvent porte-voix politique.
+## Rap d'Afrique francophone | french-speaking-african-rap | 1996-2025 | Dakar, Ouagadougou, Brazzaville : un rap engagé, en français et en langues nationales, souvent porte-voix politique.
 Positive Black Soul | SN | m | Salaam (1996)
 Bisso Na Bisso | FR | fx | Racines (1999)
 Daara J | SN | m | Boomerang (2003)

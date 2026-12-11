@@ -3,7 +3,7 @@
 
 # FAMILY Musique classique
 
-## Musique médiévale & Renaissance | 1151-1611 | Chant de Hildegarde, Ars nova de Machaut, polyphonies de Josquin, Palestrina et Tallis, airs de luth de Dowland.
+## Musique médiévale & Renaissance | medieval-renaissance-music | 1151-1611 | Chant de Hildegarde, Ars nova de Machaut, polyphonies de Josquin, Palestrina et Tallis, airs de luth de Dowland.
 Hildegard von Bingen | DE | f | Ordo Virtutum (1151)
 Pérotin | FR | | Viderunt omnes (1198)
 Guillaume de Machaut | FR | | Messe de Nostre Dame (1365)
@@ -14,7 +14,7 @@ William Byrd | GB | | Mass for Four Voices (1592)
 John Dowland | GB | | Lachrimae, or Seaven Teares (1604)
 Carlo Gesualdo | IT | | Tenebrae Responsoria (1611)
 
-## Baroque | 1607-1749 | Basse continue, contrepoint et virtuosité : de l'opéra naissant de Monteverdi aux concertos de Vivaldi et à Bach.
+## Baroque | baroque | 1607-1749 | Basse continue, contrepoint et virtuosité : de l'opéra naissant de Monteverdi aux concertos de Vivaldi et à Bach.
 Claudio Monteverdi | IT | | L'Orfeo (1607); Vespro della Beata Vergine (1610)
 Barbara Strozzi | IT | f | Diporti di Euterpe (1659)
 Élisabeth Jacquet de La Guerre | FR | f | Pièces de clavecin (1687)
@@ -26,13 +26,13 @@ Johann Sebastian Bach | DE | | Brandenburg Concertos (1721); Goldberg Variations
 Antonio Vivaldi | IT | | Le quattro stagioni (1725)
 Jean-Philippe Rameau | FR | | Les Indes galantes (1735)
 
-## Période classique | 1762-1826 | Clarté, forme sonate, symphonie et quatuor : Gluck, Haydn, Mozart et Beethoven.
+## Période classique | classical-period | 1762-1826 | Clarté, forme sonate, symphonie et quatuor : Gluck, Haydn, Mozart et Beethoven.
 Christoph Willibald Gluck | DE | | Orfeo ed Euridice (1762)
 Joseph Haydn | AT | | String Quartets, op. 76 (1797); The Creation (1798)
 Wolfgang Amadeus Mozart | AT | | Le nozze di Figaro (1786); Symphony No. 41 "Jupiter" (1788); Requiem (1791)
 Ludwig van Beethoven | DE | | Symphony No. 5 (1808); Symphony No. 9 (1824); Late String Quartets (1826)
 
-## Romantisme | 1827-1909 | Lieder, piano intime et grands orchestres : l'expression personnelle au cœur de la musique.
+## Romantisme | romanticism | 1827-1909 | Lieder, piano intime et grands orchestres : l'expression personnelle au cœur de la musique.
 Franz Schubert | AT | | Winterreise (1827); String Quintet in C (1828)
 Hector Berlioz | FR | | Symphonie fantastique (1830)
 Robert Schumann | DE | | Kinderszenen (1838); Dichterliebe (1840)
@@ -48,7 +48,7 @@ Antonín Dvořák | CZ | | Symphony No. 9 "From the New World" (1893)
 Gustav Mahler | AT | | Symphony No. 2 "Resurrection" (1894); Das Lied von der Erde (1909)
 Sergei Rachmaninoff | RU | | Piano Concerto No. 2 (1901)
 
-## Opéra | 1816-1926 | Bel canto, drame verdien, drame wagnérien et vérisme : les grandes scènes lyriques.
+## Opéra | opera | 1816-1926 | Bel canto, drame verdien, drame wagnérien et vérisme : les grandes scènes lyriques.
 @Wolfgang Amadeus Mozart : Le nozze di Figaro
 Gioachino Rossini | IT | | Il barbiere di Siviglia (1816)
 Giuseppe Verdi | IT | | La traviata (1853); Aida (1871)
@@ -58,7 +58,7 @@ Georges Bizet | FR | | Carmen (1875)
 Giacomo Puccini | IT | | La bohème (1896); Tosca (1900); Turandot (1926)
 Maria Callas | GR | f | Lucia di Lammermoor (1953)
 
-## Impressionnisme & musique française | 1886-1928 | Couleurs, modes anciens et timbres nouveaux : Debussy, Ravel, Fauré, Lili Boulanger.
+## Impressionnisme & musique française | impressionism-french-music | 1886-1928 | Couleurs, modes anciens et timbres nouveaux : Debussy, Ravel, Fauré, Lili Boulanger.
 Camille Saint-Saëns | FR | | Le Carnaval des animaux (1886)
 Erik Satie | FR | | Gymnopédies (1888)
 Gabriel Fauré | FR | | Requiem (1890)
@@ -68,7 +68,7 @@ Manuel de Falla | ES | | El amor brujo (1915)
 Lili Boulanger | FR | f | Du fond de l'abîme (1917)
 Ottorino Respighi | IT | | Pini di Roma (1924)
 
-## Modernisme du XXe siècle | 1899-1962 | Atonalité, rythmes barbares, folklore réinventé et grandes fresques : Stravinsky, Schoenberg, Bartók, Chostakovitch.
+## Modernisme du XXe siècle | 20th-century-modernism | 1899-1962 | Atonalité, rythmes barbares, folklore réinventé et grandes fresques : Stravinsky, Schoenberg, Bartók, Chostakovitch.
 Arnold Schoenberg | AT | | Verklärte Nacht (1899); Pierrot lunaire (1912)
 Charles Ives | US | | The Unanswered Question (1908)
 Igor Stravinsky | RU | | The Firebird (1910); Le Sacre du printemps (1913)
@@ -81,7 +81,7 @@ Olivier Messiaen | FR | | Quatuor pour la fin du temps (1941); Turangalîla-Symp
 Heitor Villa-Lobos | BR | | Bachianas Brasileiras (1945)
 Benjamin Britten | GB | | War Requiem (1962)
 
-## Grands interprètes & enregistrements | 1939-1995 | Les disques qui ont fait date : un interprète, une lecture, une référence.
+## Grands interprètes & enregistrements | great-performers-recordings | 1939-1995 | Les disques qui ont fait date : un interprète, une lecture, une référence.
 Pablo Casals | ES | | Bach: Cello Suites (1939)
 Glenn Gould | CA | | Bach: The Goldberg Variations (1955); Bach: The Goldberg Variations (1981 recording) (1982)
 Herbert von Karajan | AT | | Beethoven: The 9 Symphonies (1963)

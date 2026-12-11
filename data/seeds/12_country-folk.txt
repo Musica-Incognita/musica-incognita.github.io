@@ -2,7 +2,7 @@
 
 # FAMILY Country & folk
 
-## Old-time & musiques des Appalaches | 1928-2025 | Violons, banjos et ballades des montagnes : la musique rurale d'avant la country et son revival.
+## Old-time & musiques des Appalaches | old-time-appalachian-music | 1928-2025 | Violons, banjos et ballades des montagnes : la musique rurale d'avant la country et son revival.
 @Hazel Dickens & Alice Gerrard
 The Carter Family | US | fx | Wildwood Flower (1928, single); Can the Circle Be Unbroken (1935, single)
 Dock Boggs | US | | Country Blues: Complete Early Recordings (1997, compil)
@@ -13,7 +13,7 @@ Ola Belle Reed | US | f | Ola Belle Reed (1973)
 Carolina Chocolate Drops | US | fx | Genuine Negro Jig (2010)
 Jimmie Rodgers | US | | * solo
 
-## Country classique & honky-tonk | 1947-1975 | Steel guitar, violon et cœurs brisés : Nashville et les juke-joints.
+## Country classique & honky-tonk | classic-country-honky-tonk | 1947-1975 | Steel guitar, violon et cœurs brisés : Nashville et les juke-joints.
 Hank Williams | US | | Moanin' the Blues (1952, compil); 40 Greatest Hits (1978, compil)
 Patsy Cline | US | f | Showcase (1961); Sentimentally Yours (1962); 12 Greatest Hits (1967, compil)
 Johnny Cash | US | | At Folsom Prison (1968, live); At San Quentin (1969, live); American Recordings (1994)
@@ -41,14 +41,14 @@ Maddox Brothers and Rose | US | | * groupe
 Hank Snow | CA | | * solo
 Ernest Tubb | US | | * solo
 
-## Western swing | 1938-1998 | La country qui swingue : violons, steel guitar et cuivres pour les dancings du Texas.
+## Western swing | western-swing | 1938-1998 | La country qui swingue : violons, steel guitar et cuivres pour les dancings du Texas.
 Bob Wills and His Texas Playboys | US | m | San Antonio Rose (1938, single); For the Last Time (1974)
 Spade Cooley | US | | Shame on You (1945, single)
 Asleep at the Wheel | US | fx | Texas Gold (1975)
 Hot Club of Cowtown | US | fx | Swingin' Stampede (1998)
 Hank Thompson | US | | * solo
 
-## Bluegrass | 1945-2025 | Banjo trois doigts, mandoline, harmonies « high lonesome » des Appalaches.
+## Bluegrass | bluegrass | 1945-2025 | Banjo trois doigts, mandoline, harmonies « high lonesome » des Appalaches.
 Bill Monroe | US | | Knee Deep in Bluegrass (1958); The High, Lonesome Sound of Bill Monroe (1966, compil)
 Flatt & Scruggs | US | m | Foggy Mountain Banjo (1961); Foggy Mountain Jamboree (1957)
 The Stanley Brothers | US | m | The Stanley Brothers and the Clinch Mountain Boys (1959)
@@ -65,14 +65,14 @@ Béla Fleck | US | | Drive (1988); Throw Down Your Heart (2009); My Bluegrass He
 Nitty Gritty Dirt Band | US | | * groupe
 Dierks Bentley | US | | * solo
 
-## Cajun & zydeco | 1965-2017 | La Louisiane francophone : accordéon, violon, frottoir, valses et two-steps.
+## Cajun & zydeco | cajun-zydeco | 1965-2017 | La Louisiane francophone : accordéon, violon, frottoir, valses et two-steps.
 The Balfa Brothers | US | m | The Balfa Brothers Play Traditional Cajun Music (1965)
 Clifton Chenier | US | | Bon Ton Roulet! (1967)
 BeauSoleil | US | m | Parlez-Nous à Boire (1984)
 Buckwheat Zydeco | US | | On a Night Like This (1987)
 Lost Bayou Ramblers | US | m | Kalenda (2017)
 
-## Rockabilly | 1956-2008 | Le rock'n'roll blanc du Sud : contrebasse slappée, écho de Sun Records, country accéléré.
+## Rockabilly | rockabilly | 1956-2008 | Le rock'n'roll blanc du Sud : contrebasse slappée, écho de Sun Records, country accéléré.
 @Elvis Presley : Elvis Presley
 @Wanda Jackson
 Carl Perkins | US | | Dance Album of Carl Perkins (1957)
@@ -81,7 +81,7 @@ Gene Vincent & His Blue Caps | US | m | Bluejean Bop! (1956)
 Stray Cats | US | m | Stray Cats (1981)
 Imelda May | IE | f | Love Tattoo (2008)
 
-## Nashville sound & countrypolitan | 1959-1973 | La country des studios de Nashville : cordes, chœurs feutrés et voix de velours pour conquérir la pop.
+## Nashville sound & countrypolitan | nashville-sound-countrypolitan | 1959-1973 | La country des studios de Nashville : cordes, chœurs feutrés et voix de velours pour conquérir la pop.
 Patsy Cline
 Tammy Wynette
 @Lynn Anderson
@@ -96,14 +96,14 @@ Jeannie C. Riley | US | f | * solo
 Linda Martell | US | f | * solo
 Connie Smith | US | f | * solo
 
-## Bakersfield sound | 1956-1986 | La réponse californienne au Nashville léché : Telecaster tranchante, rythmique rock et honky-tonk.
+## Bakersfield sound | bakersfield-sound | 1956-1986 | La réponse californienne au Nashville léché : Telecaster tranchante, rythmique rock et honky-tonk.
 Merle Haggard
 Jean Shepard | US | f | Songs of a Love Affair (1956)
 Buck Owens and His Buckaroos | US | m | I've Got a Tiger by the Tail (1965); Carnegie Hall Concert (1966, live)
 Wynn Stewart | US | | It's Such a Pretty World Today (1967)
 Dwight Yoakam | US | | Guitars, Cadillacs, Etc., Etc. (1986)
 
-## Outlaw country | 1972-1980 | La country rebelle d'Austin contre le Nashville sound.
+## Outlaw country | outlaw-country | 1972-1980 | La country rebelle d'Austin contre le Nashville sound.
 Willie Nelson | US | | Red Headed Stranger (1975); Stardust (1978); Shotgun Willie (1973)
 Waylon Jennings | US | | Honky Tonk Heroes (1973); Dreaming My Dreams (1975)
 Kris Kristofferson | US | | Kristofferson (1970); The Silver Tongued Devil and I (1971)
@@ -117,7 +117,7 @@ Mickey Newbury | US |  | * solo
 Johnny Paycheck | US | | * solo
 Sammi Smith | US | f | * solo
 
-## Texas country & red dirt | 1973-2012 | Les songwriters texans et le country-rock de l'Oklahoma : routes, bars et récits.
+## Texas country & red dirt | texas-country-red-dirt | 1973-2012 | Les songwriters texans et le country-rock de l'Oklahoma : routes, bars et récits.
 @Guy Clark
 Jerry Jeff Walker | US | | ¡Viva Terlingua! (1973)
 Joe Ely | US | | Honky Tonk Masquerade (1978)
@@ -126,7 +126,7 @@ The Flatlanders | US | m | More a Legend Than a Band (1990, compil)
 Turnpike Troubadours | US | m | Goodbye Normal Street (2012)
 Terry Allen | US | | * solo
 
-## Country pop & country moderne | 1990-2025 | Le versant mainstream : stades, crossovers pop, grands chiffres de vente.
+## Country pop & country moderne | country-pop-modern-country | 1990-2025 | Le versant mainstream : stades, crossovers pop, grands chiffres de vente.
 Shania Twain | CA | f | Come On Over (1997); The Woman in Me (1995); Up! (2002)
 Garth Brooks | US | | No Fences (1990); Ropin' the Wind (1991)
 The Chicks | US | f | Wide Open Spaces (1998); Fly (1999); Taking the Long Way (2006)
@@ -155,7 +155,7 @@ Keith Urban | AU | | * solo
 Kenny Chesney | US | | * solo
 Brandy Clark | US | f | * solo
 
-## Alt-country & americana | 1973-2025 | La country revisitée par le rock indé et le songwriting : Gram Parsons, No Depression…
+## Alt-country & americana | alt-country-americana | 1973-2025 | La country revisitée par le rock indé et le songwriting : Gram Parsons, No Depression…
 Gram Parsons | US | | Grievous Angel (1974); GP (1973)
 The Flying Burrito Brothers | US | m | The Gilded Palace of Sin (1969)
 Emmylou Harris | US | f | Pieces of the Sky (1975); Wrecking Ball (1995); Elite Hotel (1975)
@@ -188,7 +188,7 @@ Lydia Loveless | US | f | Real (2016); Somewhere Else (2014)
 Iris DeMent | US | f | * solo
 The Highwomen | US | | * groupe
 
-## Folk revival américain | 1940-1966 | Chants de protestation, guitares acoustiques et Greenwich Village.
+## Folk revival américain | american-folk-revival | 1940-1966 | Chants de protestation, guitares acoustiques et Greenwich Village.
 Bob Dylan | US | | Highway 61 Revisited (1965); Blonde on Blonde (1966); Blood on the Tracks (1975)
 Joan Baez | US | f | Joan Baez (1960); Joan Baez in Concert (1962, live); Diamonds & Rust (1975)
 Woody Guthrie | US | | Dust Bowl Ballads (1940)
@@ -203,14 +203,14 @@ Karen Dalton | US | f | In My Own Time (1971); It's So Hard to Tell Who's Going 
 Elizabeth Cotten | US | f | Folksongs and Instrumentals with Guitar (1958)
 Fred Neil | US |  | * solo
 
-## Chants de marins | 1957-2018 | Shanties et ballades de la mer, chantés en chœur pour tirer les cordages.
+## Chants de marins | sea-shanties | 1957-2018 | Shanties et ballades de la mer, chantés en chœur pour tirer les cordages.
 A. L. Lloyd & Ewan MacColl | GB | m | Blow Boys Blow (1957)
 Stan Rogers | CA | | Fogarty's Cove (1976)
 Great Big Sea | CA | m | Up (1995)
 Hal Willner | US | | Rogue's Gallery: Pirate Ballads, Sea Songs & Chanteys (2006, compil)
 The Longest Johns | GB | m | Between Wind and Water (2018)
 
-## Musiques autochtones d'Amérique du Nord | 1964-2014 | Chants, flûtes et protestation des Premières Nations : du folk de Buffy Sainte-Marie à l'électro powwow.
+## Musiques autochtones d'Amérique du Nord | indigenous-music-of-north-america | 1964-2014 | Chants, flûtes et protestation des Premières Nations : du folk de Buffy Sainte-Marie à l'électro powwow.
 @Buffy Sainte-Marie
 Jim Pepper | US | | Pepper's Pow Wow (1971)
 Redbone | US | m | Wovoka (1973)
@@ -218,7 +218,7 @@ R. Carlos Nakai | US | | Canyon Trilogy (1989)
 A Tribe Called Red | CA | m | Nation II Nation (2013)
 Tanya Tagaq | CA | f | Animism (2014)
 
-## Fingerstyle & American primitive | 1959-2025 | Guitare acoustique en solo, open tunings et blues rêveur : John Fahey et ses héritiers.
+## Fingerstyle & American primitive | fingerstyle-american-primitive | 1959-2025 | Guitare acoustique en solo, open tunings et blues rêveur : John Fahey et ses héritiers.
 @Bert Jansch
 John Fahey | US | | The Transfiguration of Blind Joe Death (1965); Days Have Gone By (1967); America (1971)
 Robbie Basho | US | | Venus in Cancer (1969)
@@ -230,7 +230,7 @@ Steve Gunn | US | | Way Out Weather (2014)
 Yasmin Williams | US | f | Urban Driftwood (2021)
 William Tyler | US | | Modern Country (2016)
 
-## Folk britannique | 1965-1975 | Ballades traditionnelles, open tunings et folk rock à l'anglaise.
+## Folk britannique | british-folk | 1965-1975 | Ballades traditionnelles, open tunings et folk rock à l'anglaise.
 @Fairport Convention
 Nick Drake | GB | | Pink Moon (1972); Bryter Layter (1971); Five Leaves Left (1969)
 Sandy Denny | GB | f | The North Star Grassman and the Ravens (1971); Sandy (1972)
@@ -248,7 +248,7 @@ Billy Bragg | GB |  | * solo
 Donovan | GB |  | * solo
 Roy Harper | GB |  | * solo
 
-## Folk irlandais & celtique | 1962-2000 | Uilleann pipes, fiddle, ballades : la tradition irlandaise et ses relectures.
+## Folk irlandais & celtique | irish-celtic-folk | 1962-2000 | Uilleann pipes, fiddle, ballades : la tradition irlandaise et ses relectures.
 @Enya
 @Clannad
 The Chieftains | IE | m | The Chieftains 4 (1973); The Long Black Veil (1995)
@@ -262,7 +262,7 @@ Lankum | IE | fx | False Lankum (2023); The Livelong Day (2019)
 Alan Stivell | FR | | Renaissance de la harpe celtique (1971); À l'Olympia (1972, live)
 Dolores Keane | IE | f | Dolores Keane (1988)
 
-## Folk rock | 1965-1972 | Le folk passé à l'électricité : guitares Rickenbacker, harmonies, textes.
+## Folk rock | folk-rock | 1965-1972 | Le folk passé à l'électricité : guitares Rickenbacker, harmonies, textes.
 The Byrds | US | m | Mr. Tambourine Man (1965); The Notorious Byrd Brothers (1968); Sweetheart of the Rodeo (1968)
 Simon & Garfunkel | US | m | Bridge over Troubled Water (1970); Bookends (1968); Parsley, Sage, Rosemary and Thyme (1966)
 Buffalo Springfield | US | m | Buffalo Springfield Again (1967); Buffalo Springfield (1966)
@@ -275,7 +275,7 @@ Gene Clark | US |  | * solo
 George Harrison | GB |  | * solo
 Rod Stewart | GB |  | * solo
 
-## Folk psychédélique & acid folk | 1967-1972 | Le folk britannique et américain sous influence : instruments du monde, mysticisme et étrangeté.
+## Folk psychédélique & acid folk | psychedelic-folk-acid-folk | 1967-1972 | Le folk britannique et américain sous influence : instruments du monde, mysticisme et étrangeté.
 @The Incredible String Band
 @Linda Perhacs
 Pearls Before Swine | US | fx | One Nation Underground (1967)
@@ -285,7 +285,7 @@ Comus | GB | fx | First Utterance (1971)
 Mellow Candle | IE | fx | Swaddling Songs (1972)
 Meg Baird | US | f | Dear Companion (2007)
 
-## Singer-songwriters 70s | 1968-1980 | L'introspection à la guitare ou au piano : Laurel Canyon et au-delà.
+## Singer-songwriters 70s | 70s-singer-songwriters | 1968-1980 | L'introspection à la guitare ou au piano : Laurel Canyon et au-delà.
 @Neil Young
 Joni Mitchell | CA | f | Blue (1971); Court and Spark (1974); Hejira (1976)
 Carole King | US | f | Tapestry (1971); Music (1971)
@@ -309,13 +309,13 @@ Janis Ian | US | f | Between the Lines (1975)
 Phoebe Snow | US | f | Phoebe Snow (1974)
 Melanie | US | f | Candles in the Rain (1970)
 
-## Neofolk | 1990-2009 | Guitares acoustiques martiales, percussions et imagerie païenne : le folk sombre issu de l'industriel.
+## Neofolk | neofolk | 1990-2009 | Guitares acoustiques martiales, percussions et imagerie païenne : le folk sombre issu de l'industriel.
 Sol Invictus | GB | fx | Trees in Winter (1990)
 Death in June | GB | m | But, What Ends When the Symbols Shatter? (1992)
 Current 93 | GB | fx | Thunder Perfect Mind (1992)
 Rome | LU | m | Flowers from Exile (2009)
 
-## Anti-folk | 2001-2006 | Le folk new-yorkais débraillé et drôle, né en réaction au sérieux des songwriters.
+## Anti-folk | anti-folk | 2001-2006 | Le folk new-yorkais débraillé et drôle, né en réaction au sérieux des songwriters.
 Daniel Johnston
 The Moldy Peaches | US | fx | The Moldy Peaches (2001)
 Adam Green | US | | Friends of Mine (2003)
@@ -324,7 +324,7 @@ Kimya Dawson | US | f | Remember That I Love You (2006)
 Herman Düne | FR | m | Giant (2006)
 Regina Spektor | US | f | Soviet Kitsch (2004)
 
-## Freak folk & new weird America | 2002-2010 | Folk psychédélique et bricolé des années 2000.
+## Freak folk & new weird America | freak-folk-new-weird-america | 2002-2010 | Folk psychédélique et bricolé des années 2000.
 Devendra Banhart | US | | Cripple Crow (2005); Rejoicing in the Hands (2004)
 Joanna Newsom | US | f | Ys (2006); Have One on Me (2010); The Milk-Eyed Mender (2004)
 CocoRosie | US | f | La maison de mon rêve (2004); Noah's Ark (2005)
@@ -335,7 +335,7 @@ Vetiver | US | fx | Vetiver (2004)
 Faun Fables | US | fx | Family Album (2004)
 Califone | US | m | * groupe
 
-## Indie folk | 2005-2025 | Folk intimiste, harmonies et chalets isolés.
+## Indie folk | indie-folk | 2005-2025 | Folk intimiste, harmonies et chalets isolés.
 @Phoebe Bridgers
 Fleet Foxes | US | m | Fleet Foxes (2008); Helplessness Blues (2011); Crack-Up (2017)
 Bon Iver | US | m | For Emma, Forever Ago (2007); Bon Iver, Bon Iver (2011); 22, A Million (2016)
@@ -365,7 +365,7 @@ Sarah Jarosz | US | f | Undercurrent (2016); World on the Ground (2020)
 Nina Nastasia | US | f | Dogs (2000); Run to Ruin (2003)
 Rae Spoon | CA | nb | superioryouareinferior (2008); My Prairie Home (2013)
 
-## Chamber folk | 2005-2013 | Le folk intime enrichi de cordes, de harpe et de piano.
+## Chamber folk | chamber-folk | 2005-2013 | Le folk intime enrichi de cordes, de harpe et de piano.
 @Joanna Newsom
 @Agnes Obel
 Josephine Foster | US | f | Hazel Eyes, I Will Lead You (2005)

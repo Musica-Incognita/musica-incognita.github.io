@@ -2,7 +2,7 @@
 
 # FAMILY Moyen-Orient, Maghreb & Asie
 
-## Raï & musiques maghrébines | 1975-2025 | Oran et ses chebs, chaâbi, gnawa et la nouvelle scène nord-africaine.
+## Raï & musiques maghrébines | rai-north-african-music | 1975-2025 | Oran et ses chebs, chaâbi, gnawa et la nouvelle scène nord-africaine.
 Khaled | DZ | | Khaled (1992); Sahra (1996); Kenza (1999)
 Cheb Hasni | DZ | | Galbi (1989, compil)
 Cheikha Rimitti | DZ | f | Sidi Mansour (1994); N'ta Goudami (2005)
@@ -37,7 +37,7 @@ Raïna Raï | DZ | m | Raïna Raï (1983)
 Hedi Jouini | TN | m | Lamouni elli gharou menni (1960, compil)
 Saliha | TN | f | Saliha (1950, compil)
 
-## Gnawa | 1993-2020 | La musique rituelle des descendants d'esclaves d'Afrique de l'Ouest au Maroc : guembri, crotales qrāqeb et transe.
+## Gnawa | gnawa | 1993-2020 | La musique rituelle des descendants d'esclaves d'Afrique de l'Ouest au Maroc : guembri, crotales qrāqeb et transe.
 Hassan Hakmoun | MA | m | Trance (1993)
 Mahmoud Guinia | MA | | The Trance of Seven Colors (1994)
 Gnawa Diffusion | DZ | | Bab El Oued Kingston (1997)
@@ -48,7 +48,7 @@ Master Musicians of Jajouka | MA | m | Brian Jones Presents the Pipes of Pan at 
 Oum | MA | f | Soul of Morocco (2013); Daba (2019)
 Guedra Guedra | MA | m | Vexillology (2021)
 
-## Tarab & musique arabe classique | 1930-1980 | Les grandes voix de l'âge d'or égyptien et libanais.
+## Tarab & musique arabe classique | tarab-classical-arabic-music | 1930-1980 | Les grandes voix de l'âge d'or égyptien et libanais.
 Oum Kalthoum | EG | f | Enta Omri (1964, live); Al Atlal (1966, live); Alf Leila wa Leila (1969, live)
 Fairuz | LB | f | Wahdon (1979); Maarifti Feek (1987); Andaloussiyat (1966)
 Abdel Halim Hafez | EG | | Qariat al-Fingan (1976, live)
@@ -76,7 +76,7 @@ Rahim AlHaj | IQ | m | Little Earth (2010)
 Dhafer Youssef | TN | m | Diwan of Beauty and Odd (2016)
 Lotfi Bouchnak | TN | m | Malouf tunisien (1993)
 
-## Khaleeji & pop arabe | 1960-2025 | Chanson du Golfe (khaleeji), oud et orchestres, puis pop et indie du Levant : de Djeddah à Doha, d'Aden à Amman.
+## Khaleeji & pop arabe | khaleeji-arabic-pop | 1960-2025 | Chanson du Golfe (khaleeji), oud et orchestres, puis pop et indie du Levant : de Djeddah à Doha, d'Aden à Amman.
 Mohammed Abdu | SA | | Al Mo'aanat (1995)
 Abu Bakr Salem | YE | m | Mata Ana Ashoufak (1968)
 Rashed Al-Majed | BH | m | Al-Musafir (1990)
@@ -92,7 +92,7 @@ George Wassouf | SY | m | Kalam El Nas (1992)
 Ilham al-Madfai | IQ | m | Ilham al-Madfai (1999)
 Saad Lamjarred | MA | m | Lm3allem (2015, compil)
 
-## Scène alternative arabe | 1975-2025 | Rock, électronique et chanson indépendante du Caire, de Beyrouth et de Tunis, et mahraganat égyptien.
+## Scène alternative arabe | arab-alternative-scene | 1975-2025 | Rock, électronique et chanson indépendante du Caire, de Beyrouth et de Tunis, et mahraganat égyptien.
 Sheikh Imam | EG | m | Sheikh Imam (1976)
 Mohamed Mounir | EG | m | Shababeek (1981)
 Ahmed Adaweya | EG | m | Al Sah Al Dah Ambo (1974)
@@ -116,7 +116,7 @@ Omar Souleyman | SY | m | Highway to Hassake (2007); Wenu Wenu (2013)
 Bedouine | SY | f | Bedouine (2017)
 Hoba Hoba Spirit | MA | m | Blad Skizo (2005)
 
-## Musique israélienne | 1970-2016 | Du rock de Tel-Aviv des années 70 aux chansons yéménites d'Ofra Haza et aux fusions d'aujourd'hui.
+## Musique israélienne | israeli-music | 1970-2016 | Du rock de Tel-Aviv des années 70 aux chansons yéménites d'Ofra Haza et aux fusions d'aujourd'hui.
 Arik Einstein | IL | | Shablul (1970)
 Kaveret | IL | m | Sippurei Poogy (1973)
 Ofra Haza | IL | f | Yemenite Songs (1984); Shaday (1988)
@@ -124,7 +124,7 @@ The Idan Raichel Project | IL | fx | The Idan Raichel Project (2002)
 Balkan Beat Box | IL | m | Balkan Beat Box (2005)
 A-WA | IL | f | Habib Galbi (2015)
 
-## Musiques savantes persane & ottomane | 1983-2009 | Radif persan, setâr, kamânche et makam ottoman : les grandes traditions classiques d'Iran et d'Istanbul.
+## Musiques savantes persane & ottomane | persian-ottoman-art-music | 1983-2009 | Radif persan, setâr, kamânche et makam ottoman : les grandes traditions classiques d'Iran et d'Istanbul.
 Hossein Alizadeh | IR | | Ney-Nava (1983)
 Mohammad-Reza Shajarian | IR | | Bidad (1985)
 Kayhan Kalhor | IR | | Scattering Stars Like Dust (1998)
@@ -134,7 +134,7 @@ Münir Nurettin Selçuk | TR | m | İstanbul konseri (2012)
 Shahram Nazeri | IR | m | Gol-e sad barg (1984)
 Kamkars | IR | fx | Nightingale with a Broken Wing (1997)
 
-## Pop & psyché anatolienne et iranienne | 1965-1980 | Saz électrique, orgues fuzz et voix légendaires de Turquie et d'Iran pré-révolution.
+## Pop & psyché anatolienne et iranienne | anatolian-iranian-pop-and-psych | 1965-1980 | Saz électrique, orgues fuzz et voix légendaires de Turquie et d'Iran pré-révolution.
 Erkin Koray | TR | | Elektronik Türküler (1974); Erkin Koray (1973)
 Selda Bağcan | TR | f | Selda (1976)
 Barış Manço | TR | | 2023 (1975); Sakla Samanı Gelir Zamanı (1976)
@@ -150,7 +150,7 @@ Sezen Aksu | TR | f | Gülümse (1991); Sen Ağlama (1984)
 Mazhar Fuat Özkan | TR | m | MFÖ (1984)
 Tarkan | TR | | Ölürüm Sana (1997); Karma (2001)
 
-## Pop & rock turcs | 1975-2025 | La pop d'auteur de Sezen Aksu et MFÖ, le rock turc des années 90-2000 et la scène indépendante d'Istanbul.
+## Pop & rock turcs | turkish-pop-rock | 1975-2025 | La pop d'auteur de Sezen Aksu et MFÖ, le rock turc des années 90-2000 et la scène indépendante d'Istanbul.
 MFÖ | TR | m | Ele güne karşı yapayalnız (1984); Peki peki anladık (1985)
 Bülent Ortaçgil | TR | m | Benimle oynar mısın (1974)
 Fikret Kızılok | TR | m | Zaman zaman (1983); Yana yana (1994)
@@ -189,7 +189,7 @@ She Past Away | TR | m | Belirdi gece (2012)
 Gaye Su Akyol | TR | f | Hologram İmparatorluğu (2016)
 Kâzım Koyuncu | TR | m | Hayde (2004)
 
-## Arabesk | 1968-2005 | La chanson populaire urbaine turque, entre musique arabe, makam et orchestres à cordes.
+## Arabesk | arabesk | 1968-2005 | La chanson populaire urbaine turque, entre musique arabe, makam et orchestres à cordes.
 Orhan Gencebay | TR | m | Batsın bu dünya (1975)
 Müslüm Gürses | TR | m | Aşk tesadüfleri sever (2006)
 Ferdi Tayfur | TR | m | Prangalar (1992)
@@ -197,7 +197,7 @@ Ferdi Tayfur | TR | m | Prangalar (1992)
 Coşkun Sabah | TR | m | Ağlamak istiyorum (1989)
 Muazzez Ersoy | TR | f | Nostalji (1995)
 
-## Folk anatolien (türkü) | 1960-2010 | Bağlama, aşıks et chanson engagée : le folk d'Anatolie, de Ruhi Su à Neşet Ertaş et Kardeş Türküler.
+## Folk anatolien (türkü) | anatolian-folk-turku | 1960-2010 | Bağlama, aşıks et chanson engagée : le folk d'Anatolie, de Ruhi Su à Neşet Ertaş et Kardeş Türküler.
 Neşet Ertaş | TR | m | Gönül dağı (1999)
 Arif Sağ | TR | m | Gurbeti ben mi yarattım (1981)
 Ruhi Su | TR | m | Seferberlik türküleri ve Kuvayi Milliye destanı (1971)
@@ -211,7 +211,7 @@ Tülay German | TR | f | Burçak tarlası (1964)
 Modern Folk Üçlüsü | TR | m | 40 yıl sonra (1974)
 Edip Akbayram | TR | m | Edip Akbayram ve Dostlar (1975)
 
-## Pop persane | 1965-2025 | La pop iranienne d'avant 1979, la scène de l'exil à Los Angeles et la musique indépendante et le rap de Téhéran.
+## Pop persane | persian-pop | 1965-2025 | La pop iranienne d'avant 1979, la scène de l'exil à Los Angeles et la musique indépendante et le rap de Téhéran.
 Ebi | IR | m | Khalij (1990)
 Dariush | IR | m | Faryad zir-e ab (1977)
 Vigen | IR | m | Mahtab (1960)
@@ -229,7 +229,7 @@ Dariush Dolat-Shahi | IR | m | Electronic Music, Tar and Sehtar (1985)
 Sote | IR | | Sacred Horror in Design (2017)
 Sadaf | IR | f | History of Heat (2019)
 
-## Asie centrale, Caucase & Himalaya | 1960-2025 | Chant ouzbek, mugham, chants bouddhistes népalais : les musiques de la route de la soie et des montagnes.
+## Asie centrale, Caucase & Himalaya | central-asia-caucasus-himalaya | 1960-2025 | Chant ouzbek, mugham, chants bouddhistes népalais : les musiques de la route de la soie et des montagnes.
 Sevara Nazarkhan | UZ | f | Yol Bolsin (2003)
 Ani Choying Drolma | NP | f | Chö (1997)
 Ahmad Zahir | AF | | Afghan Music Vol. 1: Dilak am (1973)
@@ -238,7 +238,7 @@ Tengir-Too | KG | | Tengir-Too: Mountain Music from Kyrgyzstan (2006)
 Ashkhabad | TM | m | City of Love (1993)
 Dimash Kudaibergen | KZ | m | iD (2019)
 
-## Musique classique indienne & qawwali | 1955-2025 | Ragas hindoustanis et carnatiques, transe soufie du qawwali.
+## Musique classique indienne & qawwali | indian-classical-music-qawwali | 1955-2025 | Ragas hindoustanis et carnatiques, transe soufie du qawwali.
 Ravi Shankar | IN | | Three Ragas (1956); West Meets East (1967); Concert for Bangladesh (1971, live)
 Nusrat Fateh Ali Khan | PK | | Mustt Mustt (1990); Shahen-Shah (1989); Night Song (1996)
 Ali Akbar Khan | IN | | Morning and Evening Ragas (1955)
@@ -258,7 +258,7 @@ Sundaram Balachander | IN | m | Marvellous Melakarta Melodies Vol. 1 (1970)
 Mehdi Hassan | PK | m | Ghazals (1978, compil)
 Noor Jehan | PK | f | Noor Jehan (1960, compil)
 
-## Musique filmi indienne | 1950-2010 | Les chansons de Bollywood et leurs compositeurs, voix de playback légendaires.
+## Musique filmi indienne | indian-filmi-music | 1950-2010 | Les chansons de Bollywood et leurs compositeurs, voix de playback légendaires.
 R.D. Burman | IN | | Sholay (1975, BO); Hare Rama Hare Krishna (1971, BO)
 Asha Bhosle | IN | f | You've Stolen My Heart (2005); Dum Maro Dum (1971, BO)
 Lata Mangeshkar | IN | f | Pakeezah (1972, BO); Mughal-e-Azam (1960, BO)
@@ -289,7 +289,7 @@ Bappi Lahiri | IN | m | Disco Dancer (1982)
 Nazia Hassan | PK | f | Disco Deewane (1981)
 Ilaiyaraaja | IN | m | Solla Solla (2011, compil)
 
-## Rock & indie d'Asie du Sud | 1988-2025 | Rock indien et pakistanais, metal du Kerala et scène indépendante des années 2010.
+## Rock & indie d'Asie du Sud | south-asian-rock-indie | 1988-2025 | Rock indien et pakistanais, metal du Kerala et scène indépendante des années 2010.
 Rock Machine | IN | m | Rock 'n' Roll Renegade (1988)
 Indus Creed | IN | m | Indus Creed (1995)
 Parikrama | IN | m | But Is It Rock 'n' Roll? (1997)
@@ -304,7 +304,7 @@ Junoon | PK | m | Azadi (1997)
 Vital Signs | PK | m | Vital Signs 1 (1989)
 Ali Sethi | PK | m | Intiha (2023)
 
-## Bhangra & Asian underground | 1994-1999 | La diaspora sud-asiatique de Grande-Bretagne : bhangra du Pendjab, tablas et drum & bass, dub et rock.
+## Bhangra & Asian underground | bhangra-asian-underground | 1994-1999 | La diaspora sud-asiatique de Grande-Bretagne : bhangra du Pendjab, tablas et drum & bass, dub et rock.
 Bally Sagoo | GB | | Bollywood Flashback (1994)
 Panjabi MC | GB | | Legalised (1998)
 Talvin Singh | GB | | OK (1998)
@@ -312,7 +312,7 @@ Asian Dub Foundation | GB | fx | Rafi's Revenge (1998)
 Nitin Sawhney | GB | | Beyond Skin (1999)
 Cornershop | GB | m | When I Was Born for the 7th Time (1997)
 
-## Musiques de Chine & de Corée | 1974-2020 | Gayageum, pansori et rock de Pékin : traditions savantes et relectures modernes.
+## Musiques de Chine & de Corée | music-of-china-korea | 1974-2020 | Gayageum, pansori et rock de Pékin : traditions savantes et relectures modernes.
 @Cui Jian
 Hwang Byungki | KR | | Chimhyang-mu (1974)
 Hanggai | CN | m | Introducing Hanggai (2008)
@@ -320,13 +320,13 @@ Jambinai | KR | fx | Différance (2012); A Hermitage (2016)
 Black String | KR | fx | Mask Dance (2016)
 Leenalchi | KR | fx | Sugungga (2020)
 
-## Enka & musiques traditionnelles japonaises | 1969-1989 | La ballade sentimentale japonaise, vibrato et nostalgie, et le shakuhachi des moines zen.
+## Enka & musiques traditionnelles japonaises | enka-traditional-japanese-music | 1969-1989 | La ballade sentimentale japonaise, vibrato et nostalgie, et le shakuhachi des moines zen.
 Goro Yamaguchi | JP | | A Bell Ringing in the Empty Sky (1969)
 Sayuri Ishikawa | JP | f | Tsugaru Kaikyō Fuyugeshiki (1977, single)
 Hibari Misora | JP | f | Kawa no Nagare no Yō ni (1989, single)
 Shoukichi Kina & Champloose | JP | | Shoukichi Kina & Champloose (1977)
 
-## Asie du Sud-Est & Pacifique | 1970-2025 | Rock thaï, pinoy rock, V-pop et musiques de Papouasie : de Bangkok à Port Moresby.
+## Asie du Sud-Est & Pacifique | southeast-asia-pacific | 1970-2025 | Rock thaï, pinoy rock, V-pop et musiques de Papouasie : de Bangkok à Port Moresby.
 Carabao | TH | m | Made in Thailand (1984)
 Eraserheads | PH | m | Ultraelectromagneticpop! (1993); Cutterpillow (1995)
 Sơn Tùng M-TP | VN | | m-tp M-TP (2017)
@@ -346,7 +346,7 @@ Sambasunda | ID | fx | Takbiran (2005)
 Gabber Modus Operandi | ID | | HOXXXYA (2019)
 Pongsit Kamphee | TH | m | Kon Kap Kwai (1993, compil)
 
-## Dangdut & keroncong | 1950-2000 | Keroncong de Java, puis dangdut, la musique populaire indonésienne mêlant orkes melayu, film indien et rock.
+## Dangdut & keroncong | dangdut-keroncong | 1950-2000 | Keroncong de Java, puis dangdut, la musique populaire indonésienne mêlant orkes melayu, film indien et rock.
 Rhoma Irama | ID | m | Begadang (1974)
 Elvy Sukaesih | ID | f | Gula-Gula (1977)
 Waldjinah | ID | f | Ratu Kembang Katjang (1958)
@@ -358,7 +358,7 @@ Ida Laila | ID | f | Suara hati (1978)
 Itoh Masyitoh | ID | f | Naon margina (1980)
 Pancaran Sinar Petromak | ID | | * groupe
 
-## Luk thung & mor lam | 1960-2025 | Les chansons de la campagne thaïlandaise et la transe du khène de l'Isan, de Suraphol Sombatcharoen à Pumpuang Duangjan.
+## Luk thung & mor lam | luk-thung-mor-lam | 1960-2025 | Les chansons de la campagne thaïlandaise et la transe du khène de l'Isan, de Suraphol Sombatcharoen à Pumpuang Duangjan.
 Suraphol Sombatcharoen | TH | m | Khong plom (1968)
 Pumpuang Duangjan | TH | f | Sao na sang faen (1984)
 Yodrak Salakjai | TH | m | 30 yang jaew (1985)
@@ -367,7 +367,7 @@ Chalermchai Bunsong | TH | | Molam Lam Phloen (2015, compil)
 Sombat Simla | TH | m | Master of Bamboo Mouth Organ (2018)
 Rasmee Isan Soul | TH | f | Isan Soul (2016)
 
-## Chanson vietnamienne (tân nhạc) | 1950-1995 | Tân nhạc, nhạc vàng et chanson de Saigon : Trịnh Công Sơn, Phạm Duy, Khánh Ly, et la soul et le rock de Saigon des années 60-70.
+## Chanson vietnamienne (tân nhạc) | vietnamese-song-tan-nhac | 1950-1995 | Tân nhạc, nhạc vàng et chanson de Saigon : Trịnh Công Sơn, Phạm Duy, Khánh Ly, et la soul et le rock de Saigon des années 60-70.
 Trịnh Công Sơn | VN | m | Ca khúc da vàng (1967)
 Khánh Ly | VN | f | Hát cho quê hương Việt Nam (1969)
 Phạm Duy | VN | m | Tâm ca (1965)
@@ -383,7 +383,7 @@ Hương Lan | VN | f | Hương Lan (1990, compil)
 Huong Thanh | VN | f | Mangustao (2004)
 Bach Yen | VN | f | Vietnam: Dreams & Reality (2007)
 
-## Hawaï & Océanie autochtone | 1975-2008 | Guitare slack key, ukulélé et chants aborigènes : les musiques du Pacifique.
+## Hawaï & Océanie autochtone | hawaii-indigenous-oceania | 1975-2008 | Guitare slack key, ukulélé et chants aborigènes : les musiques du Pacifique.
 Gabby Pahinui | US | | The Gabby Pahinui Hawaiian Band, Vol. 1 (1975)
 Archie Roach | AU | | Charcoal Lane (1990)
 Yothu Yindi | AU | m | Tribal Voice (1991)

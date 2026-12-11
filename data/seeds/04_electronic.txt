@@ -2,7 +2,7 @@
 
 # FAMILY Électronique
 
-## Berlin school & musique planante | 1972-1985 | Séquenceurs hypnotiques, nappes de Moog : le cosmos synthétique.
+## Berlin school & musique planante | berlin-school-cosmic-music | 1972-1985 | Séquenceurs hypnotiques, nappes de Moog : le cosmos synthétique.
 Tangerine Dream | DE | m | Phaedra (1974); Rubycon (1975); Stratosfear (1976)
 Klaus Schulze | DE | | Timewind (1975); Irrlicht (1972); Moondawn (1976)
 Jean-Michel Jarre | FR | | Oxygène (1976); Équinoxe (1978); Zoolook (1984)
@@ -13,7 +13,7 @@ Edgar Froese | DE | | Aqua (1974)
 Software | DE | m | Digital-Dance (1988)
 Emeralds | US | m | * groupe
 
-## Ambient | 1975-2010 | Musique d'ameublement et de paysages : à écouter attentivement ou à oublier.
+## Ambient | ambient | 1975-2010 | Musique d'ameublement et de paysages : à écouter attentivement ou à oublier.
 @Grouper
 @Suzanne Ciani
 Brian Eno | GB | | Ambient 1: Music for Airports (1978); Apollo: Atmospheres and Soundtracks (1983); Another Green World (1975)
@@ -33,7 +33,7 @@ Laurel Halo | US | f | Quarantine (2012); Dust (2017); Atlas (2019)
 Steve Roach | US | | * solo
 Eluvium | US | | * solo
 
-## Ambient japonais (kankyō ongaku) | 1980-1990 | La « musique d'environnement » japonaise des années 80, redécouverte récemment.
+## Ambient japonais (kankyō ongaku) | japanese-ambient-kankyo-ongaku | 1980-1990 | La « musique d'environnement » japonaise des années 80, redécouverte récemment.
 @Haruomi Hosono
 Hiroshi Yoshimura | JP | | Music for Nine Post Cards (1982); Green (1986); Surround (1986)
 Midori Takada | JP | f | Through the Looking Glass (1983)
@@ -42,7 +42,7 @@ Yoshio Ojima | JP | | Une Collection des Chainons I (1988)
 Inoyama Land | JP | m | Danzindan-Pojidon (1983)
 Joe Hisaishi | JP | | Information (1982); Spirited Away (2001, BO); My Neighbor Totoro (1988, BO)
 
-## Dark ambient | 1990-2005 | Nappes caverneuses, grondements et silences : l'ambient tourné vers l'ombre, le rituel et l'abîme.
+## Dark ambient | dark-ambient | 1990-2005 | Nappes caverneuses, grondements et silences : l'ambient tourné vers l'ombre, le rituel et l'abîme.
 @Lustmord
 Thomas Köner | DE | | Permafrost (1993)
 Raison d'être | SE | m | In Sadness, Silence and Solitude (1997)
@@ -52,7 +52,7 @@ Kammarheit | SE | | The Starwheel (2005)
 Lubomyr Melnyk | UA | m | Corollaries (2013)
 Deathprod | NO | | * solo
 
-## Italo disco | 1979-1988 | Disco synthétique italienne : vocodeurs, mélodies naïves et arpeggiators.
+## Italo disco | italo-disco | 1979-1988 | Disco synthétique italienne : vocodeurs, mélodies naïves et arpeggiators.
 Gazebo | IT | | Gazebo (1983)
 Klein + M.B.O. | IT | | First (1982)
 Righeira | IT | m | Righeira (1983)
@@ -63,7 +63,7 @@ Valerie Dore | IT | f | The Legend (1986)
 Den Harrow | IT | m | Overpower (1985)
 Sabrina | IT | f | Sabrina (1987)
 
-## Hi-NRG | 1978-1985 | Disco accélérée, basses octaviées et synthés : la musique des clubs gays du début des années 80.
+## Hi-NRG | hi-nrg | 1978-1985 | Disco accélérée, basses octaviées et synthés : la musique des clubs gays du début des années 80.
 @Sylvester
 @Patrick Cowley
 @Bronski Beat
@@ -71,7 +71,7 @@ Miquel Brown | US | f | So Many Men, So Little Time (1983, single)
 Hazell Dean | GB | f | Heart First (1984)
 Evelyn Thomas | US | f | High Energy (1984)
 
-## Balearic & cosmic disco | 1986-2025 | La disco ralentie et rêveuse d'Ibiza et de Norvège : guitares, synthés planants et couchers de soleil.
+## Balearic & cosmic disco | balearic-cosmic-disco | 1986-2025 | La disco ralentie et rêveuse d'Ibiza et de Norvège : guitares, synthés planants et couchers de soleil.
 Todd Terje
 @Gigi Masin
 A Man Called Adam | GB | fx | The Apple (1991)
@@ -80,7 +80,7 @@ Prins Thomas | NO | | Prins Thomas (2010)
 Metro Area | US | | * groupe
 Classixx | US | | * groupe
 
-## Nu-disco & électro française (Ed Banger) | 2003-2015 | Le son « filtré-saturé » parisien et la French Touch 2.0.
+## Nu-disco & électro française (Ed Banger) | nu-disco-french-electro-ed-banger | 2003-2015 | Le son « filtré-saturé » parisien et la French Touch 2.0.
 Justice | FR | m | † (2007); Audio, Video, Disco (2011); Woman (2016)
 SebastiAn | FR | | Total (2011); Thirst (2019)
 Uffie | US | f | Sex Dreams and Denim Jeans (2010)
@@ -95,7 +95,7 @@ Simian Mobile Disco | GB | | * groupe
 Boys Noize | DE | | * solo
 The Presets | AU | | * groupe
 
-## French touch | 1995-2003 | La house filtrée française : samples disco, compresseurs, Paris-Versailles.
+## French touch | french-touch | 1995-2003 | La house filtrée française : samples disco, compresseurs, Paris-Versailles.
 Daft Punk | FR | m | Discovery (2001); Homework (1997); Random Access Memories (2013) > Justice, Cassius, Air
 Cassius | FR | m | 1999 (1999); Au rêve (2002)
 Étienne de Crécy | FR | | Super Discount (1996); Tempovision (2000)
@@ -106,7 +106,7 @@ Motorbass | FR | m | Pansoul (1996)
 Bob Sinclar | FR | | Paradise (1998); Champs Elysées (2000)
 Phoenix | FR | m | Wolfgang Amadeus Phoenix (2009); United (2000)
 
-## Electroclash | 1999-2006 | Synthés 80s, voix froides, ironie et glamour trash : l'electro-pop des clubs new-yorkais, munichois et berlinois.
+## Electroclash | electroclash | 1999-2006 | Synthés 80s, voix froides, ironie et glamour trash : l'electro-pop des clubs new-yorkais, munichois et berlinois.
 Peaches | CA | f | The Teaches of Peaches (2000)
 Fischerspooner | US | m | #1 (2001)
 Miss Kittin & The Hacker | FR | fx | First Album (2001)
@@ -117,14 +117,14 @@ Adult. | US | fx | Anxiety Always (2003)
 Tiga | CA | | Sexor (2006)
 Les Rythmes Digitales | GB | | * solo
 
-## Minimal synth | 1981-1987 | Synthés bon marché, boîtes à rythmes et voix froides : la cold wave domestique des cassettes du début des années 80.
+## Minimal synth | minimal-synth | 1981-1987 | Synthés bon marché, boîtes à rythmes et voix froides : la cold wave domestique des cassettes du début des années 80.
 @Kas Product
 @Martin Dupont
 Mathématiques Modernes | FR | fx | Les Visiteurs du soir (1981)
 Ike Yard | US | m | Ike Yard (1982)
 Solid Space | GB | m | Space Museum (1982)
 
-## EBM & électro-indus | 1981-1995 | Electronic Body Music : séquences martiales, voix aboyées, dancefloor sombre.
+## EBM & électro-indus | ebm-electro-industrial | 1981-1995 | Electronic Body Music : séquences martiales, voix aboyées, dancefloor sombre.
 Front 242 | BE | m | Official Version (1987); Front by Front (1988); Geography (1982)
 DAF | DE | m | Alles ist gut (1981); Gold und Liebe (1981) [groupe]
 Nitzer Ebb | GB | m | That Total Age (1987); Belief (1989)
@@ -137,7 +137,7 @@ Lords of Acid | BE | fx | Lust (1991)
 Praga Khan | BE | | Twenty First Century Skizo (1996)
 Telex | BE | m | Looking for Saint-Tropez (1979)
 
-## Aggrotech & électro-industriel | 1990-2003 | L'EBM rendue plus agressive : voix distordues, rythmes martiaux, nappes sombres.
+## Aggrotech & électro-industriel | aggrotech-electro-industrial | 1990-2003 | L'EBM rendue plus agressive : voix distordues, rythmes martiaux, nappes sombres.
 @Skinny Puppy
 @Front Line Assembly
 :wumpscut: | DE | m | Bunkertor 7 (1995)
@@ -146,7 +146,7 @@ Suicide Commando | BE | m | Mindstrip (2000)
 Hocico | MX | m | Signos de aberración (2002)
 Combichrist | NO | m | Joy of Gunz (2003)
 
-## Electro (Detroit & Miami) | 1982-2000 | La TR-808 et le funk robotique : du Planet Rock à Drexciya.
+## Electro (Detroit & Miami) | electro-detroit-miami | 1982-2000 | La TR-808 et le funk robotique : du Planet Rock à Drexciya.
 Cybotron | US | m | Enter (1983)
 Afrika Bambaataa & the Soulsonic Force | US | m | Planet Rock: The Album (1986)
 Egyptian Lover | US | | On the Nile (1984)
@@ -157,7 +157,7 @@ Anthony Rother | DE | | Sex with the Machines (1997)
 The Other People Place | US | | Lifestyles of the Laptop Café (2001)
 Urban Tribe | US | | * groupe
 
-## Freestyle | 1983-1988 | L'électro-pop latine de New York et Miami : boîtes à rythmes électro, synthés et refrains romantiques.
+## Freestyle | freestyle | 1983-1988 | L'électro-pop latine de New York et Miami : boîtes à rythmes électro, synthés et refrains romantiques.
 Debbie Deb | US | f | When I Hear Music (1983, single)
 Shannon | US | f | Let the Music Play (1984)
 Lisa Lisa & Cult Jam | US | fx | Lisa Lisa & Cult Jam with Full Force (1985)
@@ -166,7 +166,7 @@ TKA | US | m | Scars of Love (1987)
 Stevie B | US | | Party Your Body (1988)
 Information Society | US | | Information Society (1988)
 
-## Chicago house | 1984-1992 | Les origines de la house : boîtes à rythmes Roland, clubs gays noirs de Chicago.
+## Chicago house | chicago-house | 1984-1992 | Les origines de la house : boîtes à rythmes Roland, clubs gays noirs de Chicago.
 Frankie Knuckles | US | | Beyond the Mix (1991)
 Marshall Jefferson | US | m | Move Your Body: The Marshall Jefferson Collection (2000, compil)
 Fingers Inc. | US | m | Another Side (1988)
@@ -178,7 +178,7 @@ Robert Owens | US | | Rhythms in Me (1990)
 Ultra Naté | US | f | Blue Notes in the Basement (1991); Situation: Critical (1998)
 Virgo | US |  | * groupe
 
-## Acid house | 1987-1992 | Le gargouillis de la TB-303 et l'été de l'amour britannique.
+## Acid house | acid-house | 1987-1992 | Le gargouillis de la TB-303 et l'été de l'amour britannique.
 808 State | GB | m | Ninety (1989); ex:el (1991); Quadrastate (1989)
 A Guy Called Gerald | GB | | Hot Lemonade (1989); Black Secret Technology (1995) > Goldie, 808 State
 DJ Pierre | US | | Masterpiece (1990)
@@ -187,7 +187,7 @@ Armando | US | | One Track Mind (1988)
 Bam Bam | US | | Where's Your Child? (1988, single)
 The Shamen | GB | fx | En-Tact (1990); Boss Drum (1992)
 
-## House new-yorkaise & garage house | 1986-1998 | La house soulful et gospel de New York et du New Jersey, grandes divas.
+## House new-yorkaise & garage house | new-york-house-garage-house | 1986-1998 | La house soulful et gospel de New York et du New Jersey, grandes divas.
 Masters at Work | US | m | Our Time Is Coming (2002); The Album (1991)
 Todd Terry | US | | A Day in the Life (1995); To the Batmobile Let's Go (1988)
 Kerri Chandler | US | | Trax on da Rocks (1998, EP); Computer Games (2008, EP)
@@ -203,7 +203,7 @@ Hercules and Love Affair | US | fx | * groupe
 C+C Music Factory | US | | * groupe
 Deee-Lite | US | | * groupe
 
-## Deep house | 1987-2025 | La house introspective : accords jazz, basses chaudes, tempo posé.
+## Deep house | deep-house | 1987-2025 | La house introspective : accords jazz, basses chaudes, tempo posé.
 Larry Heard | US | | Sceneries Not Songs, Volume One (1994); Alien (1996)
 Moodymann | US | | Silentintroduction (1997); Mahogany Brown (1998); Forevernevermore (2000)
 Theo Parrish | US | | First Floor (1998); Sound Sculptures Vol. 1 (2007)
@@ -220,7 +220,7 @@ Boddhi Satva | CF | m | Invocation (2012)
 Gorgon City | GB | | * groupe
 Colette | US | f | * solo
 
-## House progressive & tech house | 1996-2025 | Montées lentes, nappes et grooves hypnotiques : la house des longs sets, de Sasha à Eric Prydz.
+## House progressive & tech house | progressive-house-tech-house | 1996-2025 | Montées lentes, nappes et grooves hypnotiques : la house des longs sets, de Sasha à Eric Prydz.
 @BT
 @Sasha
 Way Out West | GB | m | Way Out West (1997)
@@ -230,13 +230,13 @@ Eric Prydz | SE | | Opus (2016)
 Kaskade | US | | * solo
 Deep Dish | US | | * groupe
 
-## Lo-fi house & outsider house | 2013-2020 | House poussiéreuse et saturée, enregistrée comme sur cassette, entre mélancolie et nostalgie.
+## Lo-fi house & outsider house | lo-fi-house-outsider-house | 2013-2020 | House poussiéreuse et saturée, enregistrée comme sur cassette, entre mélancolie et nostalgie.
 @Huerco S.
 Project Pablo | CA | | I Want to Believe (2016)
 DJ Seinfeld | SE | | Time Spent Away from U (2017)
 Ross From Friends | GB | | Family Portrait (2018)
 
-## Microhouse & minimal | 1998-2008 | House et techno réduites à l'os, clics et textures : Cologne, Berlin, Montréal.
+## Microhouse & minimal | microhouse-minimal | 1998-2008 | House et techno réduites à l'os, clics et textures : Cologne, Berlin, Montréal.
 Ricardo Villalobos | CL | | Alcachofa (2003); Thé au harem d'Archimède (2004); Fizheuer Zieheuer (2006, EP)
 Akufen | CA | | My Way (2002)
 Isolée | DE | | Rest (2000); We Are Monster (2005)
@@ -259,7 +259,7 @@ SND | GB | | * groupe
 Burger/Ink | DE | | * groupe
 M:I:5 | DE | | * solo
 
-## Detroit techno | 1985-1999 | Le futurisme afro-américain de Belleville : la techno originelle.
+## Detroit techno | detroit-techno | 1985-1999 | Le futurisme afro-américain de Belleville : la techno originelle.
 Model 500 | US | m | Deep Space (1995); Sonic Sunset (1994) > Cybotron
 Derrick May | US | | Innovator (1996, compil)
 Kevin Saunderson | US | | Faces & Phases (1996, compil)
@@ -272,7 +272,7 @@ Kenny Larkin | US | | Azimuth (1994)
 K-Hand | US | f | Global Warning (1995)
 Ken Ishii | JP | m | Jelly Tones (1995)
 
-## Techno européenne (Berlin, warehouse, hard) | 1992-2025 | Kick sec et implacable, Berghain et Tresor : la techno des clubs européens.
+## Techno européenne (Berlin, warehouse, hard) | european-techno-berlin-warehouse-hard | 1992-2025 | Kick sec et implacable, Berghain et Tresor : la techno des clubs européens.
 Jeff Mills | US |
 Basic Channel | DE | m | BCD (1995, compil); BCD-2 (2009, compil)
 Ben Klock | DE | | One (2009)
@@ -290,7 +290,7 @@ Laurent Garnier | FR | | 30 (1997); Unreasonable Behaviour (2000); Shades of Gre
 Dax J | GB | | Offending Public Morality (2017, EP)
 DZ'OB | UA | m | Beings for Throbbing (2018)
 
-## Dub techno | 1993-2010 | Techno noyée dans l'écho et la réverb, héritée du dub jamaïcain.
+## Dub techno | dub-techno | 1993-2010 | Techno noyée dans l'écho et la réverb, héritée du dub jamaïcain.
 @Gas
 @Basic Channel
 Rhythm & Sound | DE | m | Rhythm & Sound (2001); w/ the Artists (2003); See Mi Yah (2005)
@@ -301,7 +301,7 @@ Deepchord | US | | Hash-Bar Loops (2011)
 Echospace | US | m | The Coldest Season (2007)
 Pole | DE | | 1 (1998); 2 (1999); 3 (2000)
 
-## Trance | 1992-2008 | Montées euphoriques, nappes et arpèges : Francfort, Ibiza, Hollande.
+## Trance | trance | 1992-2008 | Montées euphoriques, nappes et arpèges : Francfort, Ibiza, Hollande.
 Paul van Dyk | DE | | Out There and Back (2000); Seven Ways (1996)
 Armin van Buuren | NL | | 76 (2003); Imagine (2008)
 Tiësto | NL | | In My Memory (2001); Just Be (2004)
@@ -313,7 +313,7 @@ Sasha | GB | | Airdrawndagger (2002)
 Emma Hewitt | AU | f | Burn the Sky Down (2012)
 Paul Oakenfold | GB | | * solo
 
-## Goa & psytrance | 1993-2005 | Trance psychédélique née sur les plages de Goa : basses roulantes, sons acides.
+## Goa & psytrance | goa-psytrance | 1993-2005 | Trance psychédélique née sur les plages de Goa : basses roulantes, sons acides.
 Hallucinogen | GB | | Twisted (1995); The Lone Deranger (1997)
 Infected Mushroom | IL | m | Classical Mushroom (2000); The Gathering (1999); B.P. Empire (2001)
 Astral Projection | IL | m | Trust in Trance (1996); Dancing Galaxy (1997)
@@ -323,7 +323,7 @@ Man With No Name | GB | | Moment of Truth (1996)
 X-Dream | DE | m | The Frog (1996)
 Ace Ventura | IL | m | Re:Search (2015)
 
-## Gabber & hardcore | 1992-2010 | Kicks saturés à 180 BPM : la techno extrême de Rotterdam.
+## Gabber & hardcore | gabber-hardcore | 1992-2010 | Kicks saturés à 180 BPM : la techno extrême de Rotterdam.
 Paul Elstak | NL | | Life Is Like a Dance (1995)
 Neophyte | NL | m | Army of Hardcore (2008)
 Angerfist | NL | | Pissin' Razorbladez (2006); Mutilate (2008)
@@ -332,20 +332,20 @@ Rotterdam Terror Corps | NL | m | Stand Up and Fight (2000)
 Miss K8 | UA | f | Magnolia (2018)
 Partyraiser | NL | | Get the Party Raised (2013)
 
-## Hard dance (hardstyle & happy hardcore) | 1995-2009 | Kicks saturés, mélodies euphoriques et tempos rapides : la dance dure des Pays-Bas, de l'Allemagne et du Royaume-Uni.
+## Hard dance (hardstyle & happy hardcore) | hard-dance-hardstyle-happy-hardcore | 1995-2009 | Kicks saturés, mélodies euphoriques et tempos rapides : la dance dure des Pays-Bas, de l'Allemagne et du Royaume-Uni.
 Scooter | DE | m | ...And the Beat Goes On! (1995); No Time to Chill (1998)
 Showtek | NL | m | Today Is Tomorrow (2007)
 Headhunterz | NL | | Studio Phantasm (2008)
 Darren Styles | GB | | Skydivin' (2008)
 
-## Eurobeat & hit factory | 1985-1988 | Pop dansante calibrée, synthés et basses sautillantes : la machine à tubes Stock Aitken Waterman et ses voisins.
+## Eurobeat & hit factory | eurobeat-the-hit-factory | 1985-1988 | Pop dansante calibrée, synthés et basses sautillantes : la machine à tubes Stock Aitken Waterman et ses voisins.
 @Kylie Minogue
 Dead or Alive | GB | m | Youthquake (1985)
 Rick Astley | GB | | Whenever You Need Somebody (1987)
 Mel & Kim | GB | f | F.L.M. (1987)
 Bananarama | GB | f | Wow! (1987)
 
-## Big beat | 1995-2000 | Breakbeats massifs, samples rock et rave, tubes de stade.
+## Big beat | big-beat | 1995-2000 | Breakbeats massifs, samples rock et rave, tubes de stade.
 The Chemical Brothers | GB | m | Dig Your Own Hole (1997); Exit Planet Dust (1995); Surrender (1999)
 Fatboy Slim | GB | | You've Come a Long Way, Baby (1998); Better Living Through Chemistry (1996); Halfway Between the Gutter and the Stars (2000)
 Propellerheads | GB | m | Decksandrumsandrockandroll (1998)
@@ -355,7 +355,7 @@ Bentley Rhythm Ace | GB | m | Bentley Rhythm Ace (1997)
 Junkie XL | NL | | Saturday Teenage Kick (1997)
 The Prodigy | GB | m | The Fat of the Land (1997); Music for the Jilted Generation (1994); Experience (1992)
 
-## Electronica & rave UK 90s | 1991-2000 | Les grands albums électroniques britanniques des années 90.
+## Electronica & rave UK 90s | 90s-uk-electronica-rave | 1991-2000 | Les grands albums électroniques britanniques des années 90.
 @Orbital
 Underworld | GB | m | Dubnobasswithmyheadman (1994); Second Toughest in the Infants (1996); Beaucoup Fish (1999)
 Leftfield | GB | m | Leftism (1995); Rhythm and Stealth (1999)
@@ -366,7 +366,7 @@ Björk | IS | f | Homogenic (1997); Post (1995); Debut (1993)
 Röyksopp | NO | m | Melody A.M. (2001); The Understanding (2005)
 The KLF | GB | m | * groupe
 
-## IDM | 1992-2005 | Intelligent Dance Music : la techno écoutée au casque, structures cérébrales et mélodies abstraites.
+## IDM | idm | 1992-2005 | Intelligent Dance Music : la techno écoutée au casque, structures cérébrales et mélodies abstraites.
 Aphex Twin | GB | m | Selected Ambient Works 85–92 (1992); Richard D. James Album (1996); Selected Ambient Works Volume II (1994)
 Autechre | GB | m | Tri Repetae (1995); Incunabula (1993); Amber (1994)
 Boards of Canada | GB | m | Music Has the Right to Children (1998); Geogaddi (2002); Tomorrow's Harvest (2013)
@@ -392,7 +392,7 @@ Anthony Manning | GB | | * solo
 Arovane | DE | | * solo
 Blectum from Blechdom | US | | * groupe
 
-## Trip-hop | 1991-2000 | Le Bristol sound : hip-hop ralenti, basses dub, voix soul et mélancolie cinématographique.
+## Trip-hop | trip-hop | 1991-2000 | Le Bristol sound : hip-hop ralenti, basses dub, voix soul et mélancolie cinématographique.
 Massive Attack | GB | m | Mezzanine (1998); Blue Lines (1991); Protection (1994)
 Portishead | GB | fx | Dummy (1994); Third (2008); Portishead (1997)
 Tricky | GB | | Maxinquaye (1995); Pre-Millennium Tension (1996)
@@ -409,7 +409,7 @@ Goldfrapp | GB | fx | * groupe
 Chinese Man | FR | m | Racing with the Sun (2011); Shikantaza (2017) [groupe] > DJ Shadow, Bonobo
 Archive | GB | | You All Look the Same to Me (2002) > Massive Attack, Portishead
 
-## Downtempo & nu jazz | 1994-2010 | Électronique feutrée, samples jazz et bossa, cocktail et canapé.
+## Downtempo & nu jazz | downtempo-nu-jazz | 1994-2010 | Électronique feutrée, samples jazz et bossa, cocktail et canapé.
 @Air
 @St Germain
 @Hooverphonic
@@ -426,14 +426,14 @@ Kraak & Smaak | NL | m | Boogie Angst (2005)
 Wax Tailor | FR | | Hope & Sorrow (2007) > Chinese Man
 Groove Armada | GB | | * groupe
 
-## Chiptune & bitpop | 2004-2014 | Les puces sonores des consoles et des Game Boy détournées en instruments : mélodies 8 bits, pop et punk.
+## Chiptune & bitpop | chiptune-bitpop | 2004-2014 | Les puces sonores des consoles et des Game Boy détournées en instruments : mélodies 8 bits, pop et punk.
 YMCK | JP | fx | Family Music (2004)
 Bit Shifter | US | m | Information Chase (2006)
 Anamanaguchi | US | m | Dawn Metropolis (2009); Endless Fantasy (2013)
 Disasterpeace | US | | Fez (2012, BO)
 Chipzel | GB | f | Spectra (2013)
 
-## Plunderphonics & sound collage | 1987-2010 | La musique faite de musiques : échantillons, collages et détournements, du manifeste d'Oswald aux mash-ups.
+## Plunderphonics & sound collage | plunderphonics-sound-collage | 1987-2010 | La musique faite de musiques : échantillons, collages et détournements, du manifeste d'Oswald aux mash-ups.
 @Girl Talk
 @The Avalanches
 @The Books
@@ -441,7 +441,7 @@ Negativland | US | m | Escape from Noise (1987)
 John Oswald | CA | | Plunderphonic (1989)
 Jason Forrest | US | | * solo
 
-## Hauntology | 2001-2016 | Souvenirs déformés de la télévision éducative, des bibliothèques sonores et des bals d'antan : la nostalgie qui hante.
+## Hauntology | hauntology | 2001-2016 | Souvenirs déformés de la télévision éducative, des bibliothèques sonores et des bals d'antan : la nostalgie qui hante.
 @Boards of Canada
 The Caretaker | GB | | Selected Memories from the Haunted Ballroom (1999); An Empty Bliss Beyond This World (2011)
 Belbury Poly | GB | | The Willows (2004)
@@ -449,7 +449,7 @@ The Focus Group | GB | m | We Are All Pan's People (2007)
 The Advisory Circle | GB | | Other Channels (2008)
 Pye Corner Audio | GB | | Sleep Games (2012)
 
-## Synthwave | 2008-2020 | La nostalgie des années 80 : synthés de films d'action, néons et VHS.
+## Synthwave | synthwave | 2008-2020 | La nostalgie des années 80 : synthés de films d'action, néons et VHS.
 Kavinsky | FR | | OutRun (2013); Reborn (2022)
 Perturbator | FR | | Dangerous Days (2014); The Uncanny Valley (2016); Lustful Sacraments (2021)
 Carpenter Brut | FR | | Trilogy (2015, compil); Leather Teeth (2018)
@@ -460,7 +460,7 @@ Gunship | GB | m | Gunship (2015); Dark All Day (2018)
 Lazerhawk | US | | Redline (2010)
 FM-84 | US | | Atlas (2016)
 
-## Chillwave | 2009-2012 | Synthés délavés, nostalgie estivale, production lo-fi.
+## Chillwave | chillwave | 2009-2012 | Synthés délavés, nostalgie estivale, production lo-fi.
 Toro y Moi | US | | Causers of This (2010); Underneath the Pine (2011); Anything in Return (2013)
 Washed Out | US | | Within and Without (2011); Life of Leisure (2009, EP)
 Neon Indian | US | fx | Psychic Chasms (2009); Era Extraña (2011)
@@ -468,7 +468,7 @@ Memory Tapes | US | | Seek Magic (2009)
 Small Black | US | m | New Chain (2010)
 Tycho | US | | Dive (2011) > Boards of Canada
 
-## Vaporwave | 2010-2016 | Samples ralentis de muzak et de pop 80s : la mélancolie du capitalisme numérique.
+## Vaporwave | vaporwave | 2010-2016 | Samples ralentis de muzak et de pop 80s : la mélancolie du capitalisme numérique.
 Macintosh Plus | US | f | Floral Shoppe (2011)
 Vektroid | US | f | Seconds Before (2014)
 Saint Pepsi | US | | Hit Vibes (2013)
@@ -477,7 +477,7 @@ Blank Banshee | CA | | Blank Banshee 0 (2012); Blank Banshee 1 (2013)
 Hong Kong Express | US | | Big City Nights (2014)
 Chuck Person | US | | Chuck Person's Eccojams Vol. 1 (2010)
 
-## Witch house | 2009-2013 | Basses ralenties façon chopped and screwed, synthés spectraux, voix noyées et esthétique occulte.
+## Witch house | witch-house | 2009-2013 | Basses ralenties façon chopped and screwed, synthés spectraux, voix noyées et esthétique occulte.
 Crystal Castles
 Salem | US | fx | King Night (2010)
 oOoOO | US | | oOoOO (2010, EP)
@@ -485,7 +485,7 @@ Balam Acab | US | | Wander/Wonder (2011)
 Holy Other | GB | | Held (2012)
 IC3PEAK | RU | fx | Skazka (2018)
 
-## Électronique mélodique 2010s | 2010-2025 | La génération qui a ramené l'électronique vers l'émotion : festivals, euphorie et mélancolie.
+## Électronique mélodique 2010s | 2010s-melodic-electronic | 2010-2025 | La génération qui a ramené l'électronique vers l'émotion : festivals, euphorie et mélancolie.
 @Marie Davidson
 Four Tet | GB | | There Is Love in You (2010); Rounds (2003); Sixteen Oceans (2020)
 Caribou | CA | | Swim (2010); Our Love (2014); Suddenly (2020)
@@ -502,7 +502,7 @@ Daniel Avery | GB | | Drone Logic (2013); Song for Alpha (2018)
 Nicolas Jaar | US | | Space Is Only Noise (2011); Sirens (2016)
 M83 | FR | fx | * groupe
 
-## EDM & electro house | 2007-2020 | La dance music des festivals géants : drops, supersaws, Las Vegas et Tomorrowland.
+## EDM & electro house | edm-electro-house | 2007-2020 | La dance music des festivals géants : drops, supersaws, Las Vegas et Tomorrowland.
 deadmau5 | CA | | 4x4=12 (2010); Random Album Title (2008); For Lack of a Better Name (2009)
 Avicii | SE | | True (2013); Stories (2015)
 Swedish House Mafia | SE | m | Until One (2010, compil); Paradise Again (2022)
@@ -514,7 +514,7 @@ Martin Garrix | NL | | Sentio (2022)
 Zedd | DE | | Clarity (2012)
 Kid Sister | US | f | * solo
 
-## Deconstructed club | 2014-2022 | Club music fragmentée et expérimentale : textures métalliques, rythmes brisés.
+## Deconstructed club | deconstructed-club | 2014-2022 | Club music fragmentée et expérimentale : textures métalliques, rythmes brisés.
 @Arca
 Lotic | US | f | Power (2018); Water (2021)
 Rabit | US | | Communion (2015)

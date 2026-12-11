@@ -247,50 +247,50 @@ def choose(a, cand, rgs_full):
 # Scènes de niche, non anglophones ou underground : c'est là que les titres approximatifs sont les plus probables.
 # Par défaut, la vérification des albums se limite à leurs artistes (MB_SCOPE=tout pour tout vérifier).
 RISKY_SUBS = set("""
-canterbury-scene rock-progressif-italien zeuhl-prog-francais krautrock rock-experimental-avant-rock coldwave-darkwave
+canterbury-scene italian-progressive-rock zeuhl-french-prog krautrock experimental-rock-avant-rock coldwave-darkwave
 blackgaze-post-black-metal sludge-metal post-metal grindcore death-metal black-metal emo-midwest-90s math-rock
-slowcore-sadcore lo-fi-indie-rock-90s pionniers-electroniques-musique-concrete berlin-school-musique-planante
-techno-pop-japonais musique-industrielle ebm-electro-indus synthwave vaporwave chillwave italo-disco microhouse-minimal
-electro-detroit-miami dub-techno goa-psytrance gabber-hardcore breakbeat-hardcore-rave-uk breakcore
-ambient-japonais-kankyo-ongaku deconstructed-club footwork-juke hyperpop-pc-music jungle atmospheric-intelligent-d-b
-techstep neurofunk liquid-funk jump-up halftime-d-b-minimale uk-garage-2-step grime post-dubstep-future-garage
-uk-funky-bassline bass-music-globale memphis-rap-chopped-and-screwed hip-hop-instrumental-beat-scene drill
-cloud-rap-emo-rap rap-alternatif-contemporain bounce-dirty-south-2000s rap-francais-annees-90 rap-francais-2000-2025
-blues-classique-feminin hill-country-blues freak-folk-new-weird-america fingerstyle-american-primitive
-nouvelle-scene-jazz-uk spiritual-jazz jazz-europeen-ecm city-pop shibuya-kei j-rock-indie-japonais mandopop-cantopop
-k-pop chanson-quebecoise dub-uk-dub-stepper lovers-rock dancehall calypso-soca kompa-zouk
-funk-carioca-pop-bresilienne-actuelle cumbia-chicha nueva-cancion-folk-latino highlife-juju
-amapiano-musiques-sud-africaines-actuelles musiques-sud-africaines-mbaqanga-jazz-pop musique-mandingue-malienne
-musique-senegalaise-mbalax-co rumba-congolaise-soukous blues-touareg-desert musiques-ethiopiennes-ethio-jazz
-rai-musiques-maghrebines tarab-musique-arabe-classique pop-psyche-anatolienne-et-iranienne musique-filmi-indienne
-musique-classique-indienne-qawwali drone-ambient-experimental musique-bruitiste-noise-power-electronics
-musiques-grecques-rebetiko-laiko-entekhno folk-nordique-joik klezmer-musiques-juives-d-europe
-musiques-bretonnes-regionales-de-france rock-russe-sovietique movida-chanson-espagnole rap-belge rap-quebecois
-rap-d-afrique-francophone rap-allemand rap-italien rap-japonais-coreen rap-espagnol-latino uk-hip-hop-road-rap horrorcore
-bay-area-mob-music-hyphy anarcho-punk crust-d-beat horror-punk-deathrock no-wave garage-punk powerviolence punk-japonais
-psychobilly black-metal-symphonique metal-bresilien dungeon-synth witch-house lo-fi-house-outsider-house
-balearic-cosmic-disco northern-soul go-go jazz-japonais jazz-polonais jazz-bresilien aacm-jazz-d-avant-garde
-piedmont-blues swamp-blues boogie-woogie-piano-blues jump-blues western-swing old-time-musiques-des-appalaches neofolk
-cajun-zydeco texas-country-red-dirt mento dub-poetry mizik-rasin-musiques-haitiennes forro-baiao-mangue-beat
-axe-samba-reggae choro sertanejo musiques-andines-afro-peruviennes tejano-tex-mex kwaito-gqom-afro-house chimurenga-jit
-zamrock-afro-rock-70s musique-israelienne enka-musiques-traditionnelles-japonaises glitch-microsound
-exotica-space-age-pop musique-contemporaine-avant-garde fado chanson-italienne-cantautori-canzone neue-deutsche-welle
-rock-chanson-allemands
-dark-ambient chiptune-bitpop hauntology minimal-synth aggrotech-electro-industriel drill-n-bass turntablism
+slowcore-sadcore lo-fi-90s-indie-rock electronic-pioneers-musique-concrete berlin-school-cosmic-music
+japanese-techno-pop industrial-music ebm-electro-industrial synthwave vaporwave chillwave italo-disco microhouse-minimal
+electro-detroit-miami dub-techno goa-psytrance gabber-hardcore breakbeat-hardcore-uk-rave breakcore
+japanese-ambient-kankyo-ongaku deconstructed-club footwork-juke hyperpop-pc-music jungle atmospheric-intelligent-d-b
+techstep neurofunk liquid-funk jump-up halftime-minimal-d-b uk-garage-2-step grime post-dubstep-future-garage
+uk-funky-bassline global-bass-music memphis-rap-chopped-and-screwed instrumental-hip-hop-beat-scene drill
+cloud-rap-emo-rap contemporary-alternative-rap bounce-2000s-dirty-south 90s-french-rap french-rap-2000-2025
+classic-women-s-blues hill-country-blues freak-folk-new-weird-america fingerstyle-american-primitive
+new-uk-jazz-scene spiritual-jazz european-jazz-ecm city-pop shibuya-kei j-rock-japanese-indie mandopop-cantopop
+k-pop quebec-chanson uk-dub-steppers lovers-rock dancehall calypso-soca kompa-zouk
+funk-carioca-current-brazilian-pop cumbia-chicha nueva-cancion-latin-folk highlife-juju
+amapiano-current-south-african-music south-african-music-mbaqanga-jazz-pop mande-malian-music
+senegalese-music-mbalax-more congolese-rumba-soukous tuareg-desert-blues ethiopian-music-ethio-jazz
+rai-north-african-music tarab-classical-arabic-music anatolian-iranian-pop-and-psych indian-filmi-music
+indian-classical-music-qawwali drone-experimental-ambient noise-power-electronics
+greek-music-rebetiko-laiko-entechno nordic-folk-joik klezmer-jewish-music-of-europe
+breton-regional-music-of-france russian-soviet-rock movida-spanish-song belgian-rap quebec-rap
+french-speaking-african-rap german-rap italian-rap japanese-korean-rap spanish-latin-rap uk-hip-hop-road-rap horrorcore
+bay-area-mob-music-hyphy anarcho-punk crust-d-beat horror-punk-deathrock no-wave garage-punk powerviolence japanese-punk
+psychobilly symphonic-black-metal brazilian-metal dungeon-synth witch-house lo-fi-house-outsider-house
+balearic-cosmic-disco northern-soul go-go japanese-jazz polish-jazz brazilian-jazz aacm-avant-garde-jazz
+piedmont-blues swamp-blues boogie-woogie-piano-blues jump-blues western-swing old-time-appalachian-music neofolk
+cajun-zydeco texas-country-red-dirt mento dub-poetry mizik-rasin-haitian-music forro-baiao-mangue-beat
+axe-samba-reggae choro sertanejo andean-afro-peruvian-music tejano-tex-mex kwaito-gqom-afro-house chimurenga-jit
+zamrock-70s-afro-rock israeli-music enka-traditional-japanese-music glitch-microsound
+exotica-space-age-pop contemporary-avant-garde-music fado italian-song-cantautori-canzone neue-deutsche-welle
+german-rock-song
+dark-ambient chiptune-bitpop hauntology minimal-synth aggrotech-electro-industrial drill-n-bass turntablism
 lo-fi-hip-hop-chillhop wonky-glitch-hop trap-metal detroit-trap-street-rap pub-rock screamo-skramz
-hardcore-new-yorkais-youth-crew melodic-hardcore cowpunk queercore synth-punk black-metal-melodique black-metal-paien
-twee-pop-c86 kayokyoku hypnagogic-pop easy-listening-lounge-library-music folk-psychedelique-acid-folk chamber-folk
-chants-de-marins musiques-autochtones-d-amerique-du-nord third-stream dark-jazz chamber-jazz ragtime-stride
-indo-jazz-jazz-du-monde improvisation-libre swamp-pop street-soul-brit-soul gnawa musiques-savantes-persane-ottomane
-musiques-de-chine-de-coree hawai-oceanie-autochtone candombe-musique-uruguayenne schlager field-recordings-paysages-sonores
-hi-nrg freestyle hard-dance-hardstyle-happy-hardcore grands-interpretes-enregistrements
-rock-italien pop-italienne-musica-leggera pop-russe-post-sovietique rock-japonais-annees-60-80 folk-rock-coreens
-pop-indie-coreens-avant-la-k-pop rap-russe rock-argentin-rock-nacional rock-bresilien-jovem-guarda-brock
-pop-rock-neerlandais-nederpop pop-rock-belges pop-rock-suedois pop-rock-norvegiens pop-rock-danois rock-pop-polonais
-rock-chanson-tcheques rock-pop-hongrois rock-pop-roumains rock-pop-ukrainiens rock-pop-grecs rock-indie-espagnols
-rock-chilien pop-rock-turcs arabesk folk-anatolien-turku pop-persane scene-alternative-arabe rock-indie-d-asie-du-sud
-dangdut-keroncong luk-thung-mor-lam chanson-vietnamienne-tan-nhac folk-pop-taiwanais-campus-folk rock-chinois
-pop-rock-indonesiens pop-rock-thailandais v-pop-indie-vietnamiens
+new-york-hardcore-youth-crew melodic-hardcore cowpunk queercore synth-punk melodic-black-metal pagan-black-metal
+twee-pop-c86 kayokyoku hypnagogic-pop easy-listening-lounge-library-music psychedelic-folk-acid-folk chamber-folk
+sea-shanties indigenous-music-of-north-america third-stream dark-jazz chamber-jazz ragtime-stride
+indo-jazz-world-jazz free-improvisation swamp-pop street-soul-brit-soul gnawa persian-ottoman-art-music
+music-of-china-korea hawaii-indigenous-oceania candombe-uruguayan-music schlager field-recordings-soundscapes
+hi-nrg freestyle hard-dance-hardstyle-happy-hardcore great-performers-recordings
+italian-rock italian-pop-musica-leggera russian-post-soviet-pop japanese-rock-1960s-80s korean-folk-rock
+korean-pop-indie-before-k-pop russian-language-rap argentine-rock-rock-nacional brazilian-rock-jovem-guarda-brock
+dutch-pop-rock-nederpop belgian-pop-rock swedish-pop-rock norwegian-pop-rock danish-pop-rock polish-rock-pop
+czech-rock-song hungarian-rock-pop romanian-rock-pop ukrainian-rock-pop greek-rock-pop spanish-rock-indie
+chilean-rock turkish-pop-rock arabesk anatolian-folk-turku persian-pop arab-alternative-scene south-asian-rock-indie
+dangdut-keroncong luk-thung-mor-lam vietnamese-song-tan-nhac taiwanese-folk-pop-campus-folk chinese-rock
+indonesian-pop-rock thai-pop-rock v-pop-vietnamese-indie
 """.split())
 
 

@@ -2,7 +2,7 @@
 
 # FAMILY Metal
 
-## Heavy metal & NWOBHM | 1970-1985 | Les fondateurs et la New Wave of British Heavy Metal : riffs, cuir et twin guitars.
+## Heavy metal & NWOBHM | heavy-metal-nwobhm | 1970-1985 | Les fondateurs et la New Wave of British Heavy Metal : riffs, cuir et twin guitars.
 Black Sabbath | GB | m | Paranoid (1970); Master of Reality (1971); Black Sabbath (1970)
 Judas Priest | GB | m | British Steel (1980); Screaming for Vengeance (1982); Painkiller (1990)
 Iron Maiden | GB | m | The Number of the Beast (1982); Powerslave (1984); Piece of Mind (1983)
@@ -25,7 +25,7 @@ Barón Rojo | ES | m | Volumen brutal (1982)
 Obús | ES | m | Prepárate (1981)
 Kraken (CO) | CO | m | Kraken (1987)
 
-## Heavy metal épique & speed metal | 1982-1990 | Le heavy metal américain et allemand des années 80 : épopées, falsettos, tempos speed et culte underground.
+## Heavy metal épique & speed metal | epic-heavy-metal-speed-metal | 1982-1990 | Le heavy metal américain et allemand des années 80 : épopées, falsettos, tempos speed et culte underground.
 @Mercyful Fate
 @Manowar
 Manilla Road | US | m | Crystal Logic (1983)
@@ -38,7 +38,7 @@ Agent Steel | US | m | Skeptics Apocalypse (1985)
 Accept | DE | m | Restless and Wild (1982); Balls to the Wall (1983)
 Running Wild | DE | m | Under Jolly Roger (1987); Port Royal (1988)
 
-## Glam metal | 1981-1991 | Le hard rock maquillé de Los Angeles : laque, riffs accrocheurs, refrains de stade et power ballads.
+## Glam metal | glam-metal | 1981-1991 | Le hard rock maquillé de Los Angeles : laque, riffs accrocheurs, refrains de stade et power ballads.
 @Bon Jovi
 Def Leppard | GB | m | * groupe
 Mötley Crüe | US | m | * groupe
@@ -51,7 +51,7 @@ Cinderella | US | m | Night Songs (1986)
 Poison | US | m | Look What the Cat Dragged In (1986)
 Skid Row | US | m | Skid Row (1989)
 
-## Power metal | 1985-2005 | Mélodies épiques, chant haut perché, doubles pédales et fantasy.
+## Power metal | power-metal | 1985-2005 | Mélodies épiques, chant haut perché, doubles pédales et fantasy.
 Helloween | DE | m | Keeper of the Seven Keys: Part II (1988); Keeper of the Seven Keys: Part I (1987); Walls of Jericho (1985)
 Blind Guardian | DE | m | Nightfall in Middle-Earth (1998); Imaginations from the Other Side (1995); Somewhere Far Beyond (1992)
 Stratovarius | FI | m | Visions (1997); Episode (1996)
@@ -69,14 +69,14 @@ Kamelot | US | m | The Black Halo (2005)
 Battle Beast | FI | fx | Unholy Savior (2015)
 Powerwolf | DE | m | Blessed & Possessed (2015)
 
-## Shred & metal néo-classique | 1984-2020 | Les virtuoses de la guitare électrique : arpèges balayés, gammes classiques jouées à toute vitesse, rock instrumental et guitar heroes.
+## Shred & metal néo-classique | shred-neoclassical-metal | 1984-2020 | Les virtuoses de la guitare électrique : arpèges balayés, gammes classiques jouées à toute vitesse, rock instrumental et guitar heroes.
 Yngwie Malmsteen | SE | | Rising Force (1984); Trilogy (1986); Odyssey (1988) > Rainbow, Deep Purple
 Joe Satriani | US | | Surfing with the Alien (1987); Flying in a Blue Dream (1989); The Extremist (1992) > Steve Vai
 Steve Vai | US | | Passion and Warfare (1990); Flex-Able (1984); Sex & Religion (1993) > Frank Zappa, Joe Satriani, Van Halen
 Jason Becker | US | | Perpetual Burn (1988); Perspective (1996) > Yngwie Malmsteen, Megadeth
 Orianthi | AU | f | Believe (2009); Heaven in This Hell (2013); O (2020) > Michael Jackson, Steve Vai
 
-## Thrash metal | 1983-1991 | Vitesse, riffs palm-muted, Bay Area et Ruhr.
+## Thrash metal | thrash-metal | 1983-1991 | Vitesse, riffs palm-muted, Bay Area et Ruhr.
 Metallica | US | m | Master of Puppets (1986); Ride the Lightning (1984); Metallica (1991)
 Slayer | US | m | Reign in Blood (1986); South of Heaven (1988); Seasons in the Abyss (1990)
 Megadeth | US | m | Rust in Peace (1990); Peace Sells... but Who's Buying? (1986); Countdown to Extinction (1992)
@@ -95,7 +95,7 @@ Power Trip | US | m | * groupe
 Voivod | CA | m | * groupe
 Nervosa | BR | f | Agony (2016); Perpetual Chaos (2021)
 
-## Crossover thrash | 1984-1990 | Le thrash rencontre le hardcore punk : morceaux courts, skate, mosh et humour.
+## Crossover thrash | crossover-thrash | 1984-1990 | Le thrash rencontre le hardcore punk : morceaux courts, skate, mosh et humour.
 @Municipal Waste
 @Power Trip
 D.R.I. | US | m | Dealing with It! (1985)
@@ -103,7 +103,7 @@ Nuclear Assault | US | m | Game Over (1986)
 S.O.D. | US | m | Speak English or Die (1985)
 Cryptic Slaughter | US | m | Convicted (1986)
 
-## Metal brésilien | 1986-1995 | Belo Horizonte et São Paulo : un thrash et un death primitifs, sauvages, qui ont inspiré le black metal.
+## Metal brésilien | brazilian-metal | 1986-1995 | Belo Horizonte et São Paulo : un thrash et un death primitifs, sauvages, qui ont inspiré le black metal.
 Sepultura
 @Sarcófago
 Vulcano | BR | m | Bloody Vengeance (1986)
@@ -113,7 +113,7 @@ Viper | BR | m | Theatre of Fate (1989)
 Korzus | BR | m | Mass Illusion (1991)
 Krisiun | BR | m | Black Force Domain (1995)
 
-## Groove metal | 1990-2005 | Le thrash ralenti sur des riffs syncopés et un chant aboyé : Texas, Louisiane, Brésil.
+## Groove metal | groove-metal | 1990-2005 | Le thrash ralenti sur des riffs syncopés et un chant aboyé : Texas, Louisiane, Brésil.
 @Sepultura
 @Lamb of God
 @Machine Head
@@ -124,7 +124,7 @@ Down | US | m | NOLA (1995)
 Soulfly | BR | m | Soulfly (1998)
 DevilDriver | US | m | The Fury of Our Maker's Hand (2005)
 
-## Death metal | 1987-1995 | Growls, blast beats, riffs chromatiques : Floride, Suède, Angleterre.
+## Death metal | death-metal | 1987-1995 | Growls, blast beats, riffs chromatiques : Floride, Suède, Angleterre.
 Death | US | m | Symbolic (1995); Human (1991); Scream Bloody Gore (1987)
 Morbid Angel | US | m | Altars of Madness (1989); Blessed Are the Sick (1991); Covenant (1993)
 Obituary | US | m | Cause of Death (1990); Slowly We Rot (1989)
@@ -149,7 +149,7 @@ Vader | PL | m | De Profundis (1995)
 Septicflesh | GR | m | Communion (2008)
 Dead Congregation | GR | m | Promulgation of the Fall (2014)
 
-## Death metal mélodique | 1993-2010 | Le death de Göteborg et de Finlande : riffs harmonisés à la Iron Maiden sur chant growlé.
+## Death metal mélodique | melodic-death-metal | 1993-2010 | Le death de Göteborg et de Finlande : riffs harmonisés à la Iron Maiden sur chant growlé.
 Amorphis | FI | m | * groupe
 Children Of Bodom | FI | m | * groupe
 In Flames | SE | m | * groupe
@@ -161,7 +161,7 @@ Dark Tranquillity | SE | m | The Gallery (1995); Damage Done (2002)
 Soilwork | SE | m | Natural Born Chaos (2002)
 Insomnium | FI | m | Above the Weeping World (2006)
 
-## Death metal technique & brutal | 1990-2025 | Virtuosité, structures labyrinthiques, slams et dissonances : le death metal poussé à l'extrême.
+## Death metal technique & brutal | technical-brutal-death-metal | 1990-2025 | Virtuosité, structures labyrinthiques, slams et dissonances : le death metal poussé à l'extrême.
 @Gorguts
 @Nile
 @Portal
@@ -176,7 +176,7 @@ Necrophagist | DE | m | Epitaph (2004)
 Origin | US | m | Antithesis (2008)
 Ulcerate | NZ | m | Everything Is Fire (2009); Stare into Death and Be Still (2020)
 
-## Grindcore | 1986-2005 | Le plus court, le plus rapide, le plus brutal : blasts et morceaux de 30 secondes.
+## Grindcore | grindcore | 1986-2005 | Le plus court, le plus rapide, le plus brutal : blasts et morceaux de 30 secondes.
 Napalm Death | GB | m | Scum (1987); From Enslavement to Obliteration (1988); Utopia Banished (1992)
 Carcass | GB | m | Heartwork (1993); Symphonies of Sickness (1989); Necroticism – Descanting the Insalubrious (1991)
 Repulsion | US | m | Horrified (1989)
@@ -190,7 +190,7 @@ Trap Them | US | m | * groupe
 Fuck the Facts | CA | fx | Disgorge Mexico (2008)
 Grindmother | CA | fx | Age of Enslavement (2016)
 
-## Deathcore | 2003-2025 | Death metal et metalcore : breakdowns écrasants, growls et cris suraigus.
+## Deathcore | deathcore | 2003-2025 | Death metal et metalcore : breakdowns écrasants, growls et cris suraigus.
 @Suicide Silence
 @Despised Icon
 Job for a Cowboy | US | m | Genesis (2007)
@@ -200,7 +200,7 @@ Chelsea Grin | US | m | Desolation of Eden (2010)
 Thy Art Is Murder | AU | m | Hate (2012)
 Lorna Shore | US | m | Pain Remains (2022)
 
-## Black metal | 1984-2000 | Tremolo picking, production glaciale, corpse paint : de Bathory à la Norvège.
+## Black metal | black-metal | 1984-2000 | Tremolo picking, production glaciale, corpse paint : de Bathory à la Norvège.
 Bathory | SE | m | Under the Sign of the Black Mark (1987); Blood Fire Death (1988)
 Mayhem | NO | m | De Mysteriis Dom Sathanas (1994); Live in Leipzig (1993, live)
 Darkthrone | NO | m | A Blaze in the Northern Sky (1992); Transilvanian Hunger (1994); Under a Funeral Moon (1993)
@@ -230,7 +230,7 @@ Master's Hammer | CZ | m | Ritual (1991)
 Tormentor (HU) | HU | m | Anno Domini (1989)
 Rotting Christ | GR | m | Non Serviam (1994)
 
-## Black metal mélodique | 1993-1998 | Le black metal suédois : mélodies de guitares tranchantes, atmosphère froide et épique.
+## Black metal mélodique | melodic-black-metal | 1993-1998 | Le black metal suédois : mélodies de guitares tranchantes, atmosphère froide et épique.
 Necrophobic | SE | m | The Nocturnal Silence (1993)
 Dissection | SE | m | Storm of the Light's Bane (1995)
 Naglfar | SE | m | Vittra (1995)
@@ -239,7 +239,7 @@ Sacramentum | SE | m | Far Away from the Sun (1996)
 Vinterland | SE | m | Welcome My Last Chapter (1996)
 Dawn | SE | m | Slaughtersun (Crown of the Triarchy) (1998)
 
-## Black metal symphonique | 1994-2015 | Le black metal en cinémascope : claviers orchestraux, chœurs et grandiloquence.
+## Black metal symphonique | symphonic-black-metal | 1994-2015 | Le black metal en cinémascope : claviers orchestraux, chœurs et grandiloquence.
 Emperor
 @Dimmu Borgir
 Cradle of Filth
@@ -248,14 +248,14 @@ Limbonic Art | NO | m | Moon in the Scorpio (1996)
 Old Man's Child | NO | m | The Pagan Prosperity (1997)
 Carach Angren | NL | m | This Is No Fairytale (2015)
 
-## Black metal païen | 1995-2006 | Le black metal d'Europe de l'Est et des îles : forêts, ancêtres et mythologies païennes.
+## Black metal païen | pagan-black-metal | 1995-2006 | Le black metal d'Europe de l'Est et des îles : forêts, ancêtres et mythologies païennes.
 @Drudkh
 Graveland | PL | m | Thousand Swords (1995)
 Nokturnal Mortum | UA | m | NeChrist (1999)
 Primordial | IE | m | The Gathering Wilderness (2005)
 Negură Bunget | RO | m | Om (2006)
 
-## War metal & black/death bestial | 1987-2010 | Black et death metal primitifs, chaotiques et saturés, dans le sillage de Blasphemy.
+## War metal & black/death bestial | war-metal-bestial-black-death | 1987-2010 | Black et death metal primitifs, chaotiques et saturés, dans le sillage de Blasphemy.
 @Behemoth
 Sarcófago | BR | m | I.N.R.I. (1987)
 Blasphemy | CA | m | Fallen Angel of Doom (1990)
@@ -264,7 +264,7 @@ Conqueror | CA | m | War Cult Supremacy (1999)
 Archgoat | FI | m | Whore of Bethlehem (2006)
 Teitanblood | ES | m | Seven Chalices (2009)
 
-## Black metal atmosphérique | 1995-2025 | Nappes de claviers, longues pièces hypnotiques, forêts et paysages : le black metal contemplatif.
+## Black metal atmosphérique | atmospheric-black-metal | 1995-2025 | Nappes de claviers, longues pièces hypnotiques, forêts et paysages : le black metal contemplatif.
 @Burzum
 @Darkspace
 Summoning | AT | m | Minas Morgul (1995)
@@ -274,7 +274,7 @@ Saor | GB | m | Aura (2014)
 Paysage d'Hiver | CH | m | Im Wald (2020)
 Dordeduh | RO | m | Dar de duh (2012)
 
-## Black metal dépressif (DSBM) | 2000-2015 | Tempos lents, guitares répétitives, cris désespérés : le versant le plus sombre du black metal.
+## Black metal dépressif (DSBM) | depressive-black-metal-dsbm | 2000-2015 | Tempos lents, guitares répétitives, cris désespérés : le versant le plus sombre du black metal.
 Silencer | SE | m | Death – Pierce Me (2001)
 Forgotten Tomb | IT | m | Springtime Depression (2003)
 Xasthur | US | m | Telepathic with the Deceased (2004)
@@ -282,7 +282,7 @@ Shining | SE | m | V: Halmstad (2007)
 Lifelover | SE | m | Konkurs (2008)
 Austere | AU | m | To Lay Like Old Ashes (2009)
 
-## Blackgaze & post-black metal | 2005-2020 | Black metal croisé avec le shoegaze et le post-rock.
+## Blackgaze & post-black metal | blackgaze-post-black-metal | 2005-2020 | Black metal croisé avec le shoegaze et le post-rock.
 Alcest | FR | m | Souvenirs d'un autre monde (2007); Écailles de lune (2010); Kodama (2016)
 Deafheaven | US | m | Sunbather (2013); New Bermuda (2015); Ordinary Corrupt Human Love (2018)
 Wolves in the Throne Room | US | m | Two Hunters (2007); Celestial Lineage (2011)
@@ -293,7 +293,7 @@ Liturgy | US | fx | Aesthethica (2011); H.A.Q.Q. (2019)
 Sylvaine | NO | f | Atoms Aligned, Coming Undone (2018); Nova (2022)
 White Ward | UA | m | Futility Report (2017); Love Exchange Failure (2019)
 
-## Dungeon synth | 1992-2025 | Né en marge du black metal norvégien : claviers lo-fi, ambiances de donjons, de forêts et de médiéval-fantastique.
+## Dungeon synth | dungeon-synth | 1992-2025 | Né en marge du black metal norvégien : claviers lo-fi, ambiances de donjons, de forêts et de médiéval-fantastique.
 Burzum
 @Summoning
 Mortiis | NO | m | Født til å herske (1994); Ånden som gjorde opprør (1994)
@@ -302,7 +302,7 @@ Erang | FR | m | Tome I (2012)
 Old Tower | NL | | The Old King of Witches (2017)
 Fief | US | | I (2016)
 
-## Doom metal | 1984-2015 | Lenteur, lourdeur, désespoir : l'héritage direct de Black Sabbath.
+## Doom metal | doom-metal | 1984-2015 | Lenteur, lourdeur, désespoir : l'héritage direct de Black Sabbath.
 Candlemass | SE | m | Epicus Doomicus Metallicus (1986); Nightfall (1987)
 Saint Vitus | US | m | Born Too Late (1986)
 Pentagram | US | m | Relentless (1985); Day of Reckoning (1987)
@@ -318,7 +318,7 @@ Messa | IT | fx | Close (2022); Feast for Water (2018)
 Thorr's Hammer | NO | fx | Dommedagsnatt (1996)
 YOB | US | m | Clearing the Path to Ascend (2014); The Great Cessation (2009); Our Raw Heart (2018) > Neurosis, Sleep
 
-## Stoner rock & desert rock | 1990-2005 | Riffs fuzz pachydermiques, désert californien, groove psychédélique.
+## Stoner rock & desert rock | stoner-rock-desert-rock | 1990-2005 | Riffs fuzz pachydermiques, désert californien, groove psychédélique.
 Kyuss | US | m | Blues for the Red Sun (1992); Welcome to Sky Valley (1994)
 Queens of the Stone Age | US | m | Songs for the Deaf (2002); Rated R (2000); ...Like Clockwork (2013)
 Fu Manchu | US | m | The Action Is Go (1997); In Search Of... (1996)
@@ -334,7 +334,7 @@ Naxatras | GR | m | Naxatras (2015)
 Villagers of Ioannina City | GR | m | Age of Aquarius (2019)
 Them Crooked Vultures | US | m | Them Crooked Vultures (2009) > Queens of the Stone Age, Foo Fighters
 
-## Sludge metal | 1987-2012 | Doom + hardcore : lent, boueux, hurlé. Louisiane, Géorgie.
+## Sludge metal | sludge-metal | 1987-2012 | Doom + hardcore : lent, boueux, hurlé. Louisiane, Géorgie.
 Melvins | US | fx | Houdini (1993); Bullhead (1991); Stoner Witch (1994)
 Eyehategod | US | m | Take as Needed for Pain (1993); Dopesick (1996)
 Crowbar | US | m | Crowbar (1993); Odd Fellows Rest (1998)
@@ -347,7 +347,7 @@ Thou | US | fx | Heathen (2014); Magus (2018)
 Mares of Thrace | CA | f | The Pilgrimage (2012)
 Rwake | US | fx | Voices of Omens (2007)
 
-## Death-doom & funeral doom | 1990-2015 | Le doom ralenti jusqu'à l'immobilité, growls caverneux et mélancolie funèbre.
+## Death-doom & funeral doom | death-doom-funeral-doom | 1990-2015 | Le doom ralenti jusqu'à l'immobilité, growls caverneux et mélancolie funèbre.
 @My Dying Bride
 @Paradise Lost
 @Anathema
@@ -361,7 +361,7 @@ Swallow the Sun | FI | m | Ghosts of Loss (2005)
 Ahab | DE | m | The Call of the Wretched Sea (2006)
 Esoteric | GB | m | The Maniacal Vale (2008)
 
-## Drone metal | 1993-2015 | Riffs tenus à l'infini, volume extrême, sans batterie ou presque : le metal réduit à la vibration.
+## Drone metal | drone-metal | 1993-2015 | Riffs tenus à l'infini, volume extrême, sans batterie ou presque : le metal réduit à la vibration.
 @Boris
 @Sunn O)))
 @Earth
@@ -370,7 +370,7 @@ Nadja | CA | fx | Radiance of Shadows (2007)
 Teeth of Lions Rule the Divine | GB | m | Rampton (2002)
 Locrian | US | m | Return to Annihilation (2013)
 
-## Post-metal | 1996-2015 | Métal atmosphérique et progressif, crescendos post-rock et lourdeur sludge.
+## Post-metal | post-metal | 1996-2015 | Métal atmosphérique et progressif, crescendos post-rock et lourdeur sludge.
 @Neurosis
 Isis | US | m | Oceanic (2002); Panopticon (2004); Celestial (2000)
 Cult of Luna | SE | m | Somewhere Along the Highway (2006); Salvation (2004); Vertikal (2013)
@@ -384,7 +384,7 @@ Year of No Light | FR | m | Ausserwelt (2010); Nord (2006)
 Obscure Sphinx | PL | fx | Void Mother (2013)
 Svalbard | GB | fx | When I Die, Will I Get Better? (2020)
 
-## Metalcore & mathcore | 1997-2010 | Hardcore et metal fusionnés : breakdowns, chaos rythmique.
+## Metalcore & mathcore | metalcore-mathcore | 1997-2010 | Hardcore et metal fusionnés : breakdowns, chaos rythmique.
 Converge | US | m | Jane Doe (2001); You Fail Me (2004); Axe to Fall (2009)
 The Dillinger Escape Plan | US | m | Calculating Infinity (1999); Miss Machine (2004); Ire Works (2007)
 Botch | US | m | We Are the Romans (1999)
@@ -418,7 +418,7 @@ PassCode | JP | f | Zenith (2017)
 Knocked Loose | US | m | Laugh Tracks (2016); A Different Shade of Blue (2019); You Won't Go Before You're Supposed To (2024)
 Landmvrks | FR | m | Fantasy (2018); Lost in the Waves (2021); The Darkest Place I've Ever Been (2023)
 
-## Metal alternatif | 1988-2005 | Le metal hors des codes : grooves funk, structures étranges et noirceur, entre Faith No More, Helmet et Tool.
+## Metal alternatif | alternative-metal | 1988-2005 | Le metal hors des codes : grooves funk, structures étranges et noirceur, entre Faith No More, Helmet et Tool.
 Tool
 @Life of Agony
 Faith No More
@@ -428,7 +428,7 @@ Primus | US | m | Sailing the Seas of Cheese (1991)
 A Perfect Circle | US | fx | Mer de Noms (2000)
 Volbeat | DK | m | Guitar Gangsters & Cadillac Blood (2008); Beyond Hell/Above Heaven (2010)
 
-## Nu metal & rap metal | 1994-2003 | Riffs downtuned, groove hip-hop, MTV.
+## Nu metal & rap metal | nu-metal-rap-metal | 1994-2003 | Riffs downtuned, groove hip-hop, MTV.
 Korn | US | m | Korn (1994); Follow the Leader (1998); Issues (1999)
 Deftones | US | m | White Pony (2000); Around the Fur (1997); Diamond Eyes (2010)
 Linkin Park | US | m | Hybrid Theory (2000); Meteora (2003)
@@ -450,7 +450,7 @@ Flyleaf | US | fx | Flyleaf (2005)
 Infected Rain | MD | fx | Endorphin (2019); Ecdysis (2022)
 Maximum the Hormone | JP | fx | Buiikikaesu (2007); Yoshū Fukushū (2013); Rokkinpo Goroshi (2005) > System of a Down
 
-## Metal industriel | 1988-2000 | Machines, samples et guitares : NIN, Ministry, Rammstein.
+## Metal industriel | industrial-metal | 1988-2000 | Machines, samples et guitares : NIN, Ministry, Rammstein.
 Nine Inch Nails | US | m | The Downward Spiral (1994); Pretty Hate Machine (1989); The Fragile (1999)
 Ministry | US | m | The Land of Rape and Honey (1988); Psalm 69 (1992); The Mind Is a Terrible Thing to Taste (1989)
 Godflesh | GB | m | Streetcleaner (1989); Pure (1992)
@@ -465,14 +465,14 @@ Strapping Young Lad | CA | m | * groupe
 White Zombie | US | fx | * groupe
 Poppy | US | f | I Disagree (2020); Negative Spaces (2024)
 
-## Neue Deutsche Härte | 1995-2010 | Riffs martiaux, synthés industriels et chant grave en allemand, dans le sillage de Rammstein.
+## Neue Deutsche Härte | neue-deutsche-harte | 1995-2010 | Riffs martiaux, synthés industriels et chant grave en allemand, dans le sillage de Rammstein.
 @Rammstein
 @Die Krupps
 Megaherz | DE | m | Kopfschuss (1998)
 Oomph! | DE | m | Wahrheit oder Pflicht (2004)
 Eisbrecher | DE | m | Antikörper (2006)
 
-## Metal symphonique & gothique | 1995-2010 | Orchestrations, chant lyrique féminin, romantisme sombre.
+## Metal symphonique & gothique | symphonic-gothic-metal | 1995-2010 | Orchestrations, chant lyrique féminin, romantisme sombre.
 Nightwish | FI | fx | Once (2004); Oceanborn (1998); Wishmaster (2000)
 Within Temptation | NL | fx | Mother Earth (2000); The Silent Force (2004)
 Epica | NL | fx | The Divine Conspiracy (2007); Consign to Oblivion (2005)
@@ -491,7 +491,7 @@ Apocalyptica | FI | m | Plays Metallica by Four Cellos (1996); Cult (2000); Worl
 Delain | NL | fx | Lucidity (2006)
 After Forever | NL | fx | Invisible Circles (2004)
 
-## Metal progressif & djent | 1989-2020 | Signatures complexes, polyrythmies, virtuosité et ambitions conceptuelles.
+## Metal progressif & djent | progressive-metal-djent | 1989-2020 | Signatures complexes, polyrythmies, virtuosité et ambitions conceptuelles.
 Dream Theater | US | m | Images and Words (1992); Metropolis Pt. 2: Scenes from a Memory (1999); Awake (1994)
 Tool | US | m | Lateralus (2001); Ænima (1996); 10,000 Days (2006)
 Opeth | SE | m | Blackwater Park (2001); Still Life (1999); Ghost Reveries (2005)
@@ -510,7 +510,7 @@ Sikth | GB | m | * groupe
 Tesseract | GB | m | * groupe
 Ayreon | NL | m | Into the Electric Castle (1998); The Human Equation (2004)
 
-## Viking & folk metal | 1990-… | Mythologies nordiques, instruments traditionnels et chœurs épiques sur une base black ou death.
+## Viking & folk metal | viking-folk-metal | 1990-… | Mythologies nordiques, instruments traditionnels et chœurs épiques sur une base black ou death.
 @Bathory
 Amon Amarth | SE | m | * groupe
 Enslaved | NO | m | * groupe
@@ -525,7 +525,7 @@ Moonsorrow | FI | m | Verisäkeet (2005)
 Eluveitie | CH | fx | Slania (2008)
 Mägo de Oz | ES | fx | La leyenda de la Mancha (1998)
 
-## Metal oriental & folk metal du monde | 2000-2025 | Gammes orientales, instruments traditionnels et langues locales : du Moyen-Orient à la Mongolie et à Aotearoa.
+## Metal oriental & folk metal du monde | oriental-metal-world-folk-metal | 2000-2025 | Gammes orientales, instruments traditionnels et langues locales : du Moyen-Orient à la Mongolie et à Aotearoa.
 @The Hu
 Orphaned Land | IL | m | Mabool (2004)
 Melechesh | IL | m | Emissaries (2006)
@@ -536,7 +536,7 @@ Myrath | TN | m | Legacy (2016)
 Alien Weaponry | NZ | m | Tū (2018)
 Bloodywood | IN | m | Rakshak (2022)
 
-## Metal japonais & kawaii metal | 1985-2025 | Du heavy de Loudness au visual kei, puis la fusion idol et metal.
+## Metal japonais & kawaii metal | japanese-metal-kawaii-metal | 1985-2025 | Du heavy de Loudness au visual kei, puis la fusion idol et metal.
 @X Japan
 @Babymetal
 @PassCode
@@ -549,7 +549,7 @@ Lovebites | JP | f | Clockwork Immortality (2018)
 Hanabie. | JP | f | Reborn Superstar! (2023)
 Bow Wow | JP | m | Warning from Stardust (1982)
 
-## Metal avant-garde | 1995-2025 | Le metal hors de ses gonds : cabaret, électronique, jazz, opéra et collages.
+## Metal avant-garde | avant-garde-metal | 1995-2025 | Le metal hors de ses gonds : cabaret, électronique, jazz, opéra et collages.
 @Igorrr
 @Sigh
 @Ulver

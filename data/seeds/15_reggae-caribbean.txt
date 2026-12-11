@@ -2,12 +2,12 @@
 
 # FAMILY Reggae & Caraïbes
 
-## Mento | 1957-2010 | Le folk jamaïcain d'avant le ska : banjo, guitare, rhumba box et paroles grivoises.
+## Mento | mento | 1957-2010 | Le folk jamaïcain d'avant le ska : banjo, guitare, rhumba box et paroles grivoises.
 Lord Flea | JM | | Swingin' Calypsos (1957)
 Stanley Beckford | JM | | Stanley Beckford Plays Mento (2002)
 The Jolly Boys | JM | m | Great Expectation (2010)
 
-## Calypso & soca | 1950-2025 | Les sons de Trinidad : calypso satirique, puis soca de carnaval.
+## Calypso & soca | calypso-soca | 1950-2025 | Les sons de Trinidad : calypso satirique, puis soca de carnaval.
 Mighty Sparrow | GD | | Sparrow Calypso Carnival (1958)
 Lord Kitchener | TT | | Klassic Kitchener (1993, compil)
 Calypso Rose | TT | f | Far from Home (2016); Calypso Rose (1977)
@@ -21,7 +21,7 @@ Kevin Lyttle | VC | | Kevin Lyttle (2004)
 Burning Flames | AG | m | Dig (1991)
 Lieve Hugo | SR | | King of Kaseko (1974)
 
-## Ska & rocksteady | 1960-1969 | Les débuts jamaïcains : contretemps de ska, puis le tempo ralenti du rocksteady.
+## Ska & rocksteady | ska-rocksteady | 1960-1969 | Les débuts jamaïcains : contretemps de ska, puis le tempo ralenti du rocksteady.
 The Skatalites | JM | m | Ska Authentic (1964); Ska Boo-Da-Ba (1965)
 Prince Buster | JM | | Fabulous Greatest Hits (1967, compil); I Feel the Spirit (1963)
 Desmond Dekker | JM | | Israelites (1969); This Is Desmond Dekkar (1969)
@@ -36,7 +36,7 @@ Don Drummond | JM | | * solo
 Roland Alphonso | JM | | * solo
 Ken Boothe | JM | | * solo
 
-## Roots reggae | 1972-1982 | Reggae rastafari : basses profondes, one drop, spiritualité et résistance.
+## Roots reggae | roots-reggae | 1972-1982 | Reggae rastafari : basses profondes, one drop, spiritualité et résistance.
 Bob Marley & the Wailers | JM | fx | Exodus (1977); Catch a Fire (1973); Natty Dread (1974)
 Burning Spear | JM | | Marcus Garvey (1975); Man in the Hills (1976); Social Living (1978)
 Peter Tosh | JM | | Legalize It (1976); Equal Rights (1977)
@@ -64,7 +64,7 @@ Luciano | JM | | * solo
 The Mighty Diamonds | JM | | * groupe
 Garnet Silk | JM | | * solo
 
-## Dub (Jamaïque) | 1972-1985 | Le remix comme art : échos, réverbs, basse et batterie mises à nu par les ingénieurs du son.
+## Dub (Jamaïque) | dub-jamaica | 1972-1985 | Le remix comme art : échos, réverbs, basse et batterie mises à nu par les ingénieurs du son.
 King Tubby | JM | | King Tubby Meets Rockers Uptown (1976); Dub from the Roots (1974)
 Lee "Scratch" Perry | JM | | Super Ape (1976); Blackboard Jungle Dub (1973); Return of the Super Ape (1978)
 Scientist | JM | | Scientist Rids the World of the Evil Curse of the Vampires (1981); Scientist Meets the Space Invaders (1981)
@@ -79,7 +79,7 @@ Joe Gibbs | JM | | * solo
 Mikey Dread | JM | | * solo
 Herman Chin Loy | JM | | * solo
 
-## Lovers rock | 1975-1985 | Le reggae romantique du sud de Londres, porté par des chanteuses.
+## Lovers rock | lovers-rock | 1975-1985 | Le reggae romantique du sud de Londres, porté par des chanteuses.
 Janet Kay | GB | f | Capricorn Woman (1979)
 Carroll Thompson | GB | f | Hopelessly in Love (1981)
 Louisa Mark | GB | f | Breakout (1981)
@@ -92,7 +92,7 @@ Sylvia Tella | GB | f | Spell (1981)
 Susan Cadogan | JM | f | Hurt So Good (1975)
 Hollie Cook | GB | f | * solo
 
-## Dub UK & dub stepper | 1980-2025 | Le dub des sound systems britanniques et français : steppers, digital, On-U Sound.
+## Dub UK & dub stepper | uk-dub-steppers | 1980-2025 | Le dub des sound systems britanniques et français : steppers, digital, On-U Sound.
 Mad Professor | GB | | Dub Me Crazy (1982); No Protection (1995)
 Jah Shaka | GB | | Commandments of Dub (1982)
 Adrian Sherwood | GB | | Never Trust a Hippy (2003)
@@ -109,14 +109,14 @@ Dub Inc | FR | m | Hors contrôle (2010); Paradise (2013)
 Manudigital | FR | | Digital Pixel (2016)
 The Bug | GB | | * solo
 
-## Dub poetry | 1978-1991 | La poésie dite sur des rythmes reggae : colère, politique et diaspora, entre Kingston et Londres.
+## Dub poetry | dub-poetry | 1978-1991 | La poésie dite sur des rythmes reggae : colère, politique et diaspora, entre Kingston et Londres.
 Linton Kwesi Johnson
 Michael Smith | JM | m | Mi Cyaan Believe It (1982)
 Mutabaruka | JM | | Check It! (1983)
 Benjamin Zephaniah | GB | | Rasta (1983)
 Jean Binta Breeze | JM | f | Tracks (1991)
 
-## Reggae international & rocksteady tardif | 1968-1985 | Les stars qui ont fait voyager le reggae hors de Jamaïque.
+## Reggae international & rocksteady tardif | international-reggae-late-rocksteady | 1968-1985 | Les stars qui ont fait voyager le reggae hors de Jamaïque.
 Jimmy Cliff | JM | | The Harder They Come (1972, BO); Jimmy Cliff (1969); Wonderful World, Beautiful People (1970)
 Horace Andy | JM | | Dance Hall Style (1982); In the Light (1977)
 Ini Kamoze | JM | | Ini Kamoze (1984)
@@ -134,7 +134,7 @@ Almamegretta | IT | fx | Sanacore (1995)
 Africa Unite | IT | | Un sole che brucia (2000)
 John Holt | JM | | * solo
 
-## Dancehall | 1980-2025 | Deejays sur des riddims numériques, slackness et énergie de sound-system.
+## Dancehall | dancehall | 1980-2025 | Deejays sur des riddims numériques, slackness et énergie de sound-system.
 Yellowman | JM | | Mister Yellowman (1982); Zungguzungguguzungguzeng (1983)
 Shabba Ranks | JM | | As Raw as Ever (1991); Rough & Ready Vol. 1 (1992)
 Super Cat | JM | | Don Dada (1992)
@@ -157,7 +157,7 @@ Sizzla | JM | | * solo
 Eek-a-Mouse | JM | | * solo
 Barrington Levy | JM | | * solo
 
-## Kompa & zouk | 1955-2025 | Haïti et Antilles françaises : le konpa direk et le zouk de Kassav'.
+## Kompa & zouk | kompa-zouk | 1955-2025 | Haïti et Antilles françaises : le konpa direk et le zouk de Kassav'.
 Kassav' | FR | fx | Yélélé (1984); Vini pou (1987); Majestik Zouk (1989)
 Tabou Combo | HT | m | 8th Sacrement (1974)
 Nemours Jean-Baptiste | HT | | Musical Tour of Haiti (1976, compil)
@@ -168,7 +168,7 @@ Boukman Eksperyans | HT | fx | Vodou Adjae (1991)
 Kalash | FR | | Kaos (2017)
 Exile One | DM | m | Beaucoup D'Gaz A Bo (1975)
 
-## Mizik rasin & musiques haïtiennes | 1991-2016 | Le vaudou haïtien électrifié : tambours rara, chants rituels et rock, porté par la contestation politique.
+## Mizik rasin & musiques haïtiennes | mizik-rasin-haitian-music | 1991-2016 | Le vaudou haïtien électrifié : tambours rara, chants rituels et rock, porté par la contestation politique.
 @Boukman Eksperyans
 Boukan Ginen | HT | fx | Jou a rive (1993)
 RAM | HT | fx | Aïbobo (1993)

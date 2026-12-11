@@ -31,10 +31,10 @@ class Seeds:
 
 
 BASE = """# FAMILY Rock
-## Hard rock | 1968-1990 | Riffs.
+## Hard rock | hard-rock | 1968-1990 | Riffs.
 Led Zeppelin | GB | | Led Zeppelin IV (1971); Physical Graffiti (1975); How the West Was Won (2003, live) > Deep Purple
 Deep Purple | GB | | Machine Head (1972)
-## Glam rock | 1971-1975 | Paillettes.
+## Glam rock | glam-rock | 1971-1975 | Paillettes.
 The Runaways | US | f | The Runaways (1976)
 @Led Zeppelin : Physical Graffiti
 """
@@ -122,6 +122,14 @@ class LectureSeeds(unittest.TestCase):
         with Seeds(a=BASE, b="Orphan | US | | D (2003)\n") as ((_, _, artists, _), warnings):
             self.assertNotIn("orphan", artists)
             self.assertTrue(any("b.txt:1" in w for w in warnings))
+
+    def test_identifiant_de_sous_genre_explicite(self):
+        seeds = "# FAMILY Rock\n## Rock psychédélique | psychedelic-rock | 1965-1972 | Fuzz.\nX | GB | | A (1967)\n" \
+                "## Glam rock | 1971-1975 | Paillettes.\nY | GB | | B (1972)\n"
+        with Seeds(a=seeds) as ((_, subgenres, _, _), warnings):
+            self.assertEqual([(s["id"], s["era"], s["desc"]) for s in subgenres],
+                             [("psychedelic-rock", "1965-1972", "Fuzz."), ("glam-rock", "1971-1975", "Paillettes.")])
+            self.assertTrue(any("Glam rock" in w and "identifiant" in w for w in warnings))  # ancienne forme signalée
 
     def test_identifiant_de_famille_explicite(self):
         # « # FAMILY Nom | identifiant » : identifiant anglais, repris quand la famille est rouverte par son seul nom

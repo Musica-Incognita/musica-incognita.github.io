@@ -2,7 +2,7 @@
 
 # FAMILY Pop
 
-## Pop traditionnelle & crooners | 1945-2025 | Grandes voix, orchestres et Great American Songbook : de Judy Garland et Tony Bennett à Michael Bublé et Laufey.
+## Pop traditionnelle & crooners | traditional-pop-crooners | 1945-2025 | Grandes voix, orchestres et Great American Songbook : de Judy Garland et Tony Bennett à Michael Bublé et Laufey.
 Tony Bennett | US | | I Left My Heart in San Francisco (1962); Perfectly Frank (1992); MTV Unplugged (1994, live)
 Barbra Streisand | US | f | The Barbra Streisand Album (1963); People (1964); Guilty (1980)
 Judy Garland | US | f | Judy at Carnegie Hall (1961, live)
@@ -10,7 +10,7 @@ Natalie Cole | US | f | Inseparable (1975); Unforgettable... with Love (1991); T
 Michael Bublé | CA | | Michael Bublé (2003); It's Time (2005); Crazy Love (2009)
 Laufey | IS | f | Everything I Know About Love (2022); Bewitched (2023); A Matter of Time (2025)
 
-## Easy listening, lounge & library music | 1956-1994 | Orchestres feutrés, cuivres de velours, bossa de salon et musiques d'illustration pour la télévision.
+## Easy listening, lounge & library music | easy-listening-lounge-library-music | 1956-1994 | Orchestres feutrés, cuivres de velours, bossa de salon et musiques d'illustration pour la télévision.
 @Burt Bacharach
 @Piero Umiliani
 Ray Conniff | US | | 's Wonderful! (1956)
@@ -20,7 +20,7 @@ James Last | DE | | Non Stop Dancing (1965)
 Basil Kirchin | GB | | Worlds Within Worlds (1971)
 Combustible Edison | US | fx | I, Swinger (1994)
 
-## Comédie musicale & cabaret | 1928-2015 | De Brecht et Weill à Broadway et au West End : les chansons écrites pour la scène.
+## Comédie musicale & cabaret | musicals-cabaret | 1928-2015 | De Brecht et Weill à Broadway et au West End : les chansons écrites pour la scène.
 Kurt Weill | DE | m | Die Dreigroschenoper (1928)
 Richard Rodgers & Oscar Hammerstein II | US | m | Oklahoma! (1943, BO); The Sound of Music (1959, BO)
 Leonard Bernstein | US | | West Side Story (1957, BO)
@@ -32,7 +32,7 @@ Ute Lemper | DE | f | Ute Lemper Sings Kurt Weill (1988)
 Jonathan Larson | US | | Rent (1996, BO)
 Lin-Manuel Miranda | US | | Hamilton (2015, BO)
 
-## Girl groups & pop 60s | 1960-1967 | Wall of sound, Brill Building et premiers groupes vocaux féminins.
+## Girl groups & pop 60s | girl-groups-60s-pop | 1960-1967 | Wall of sound, Brill Building et premiers groupes vocaux féminins.
 @Dusty Springfield
 @The Supremes
 The Ronettes | US | f | Presenting the Fabulous Ronettes Featuring Veronica (1964)
@@ -48,7 +48,7 @@ Brenda Lee | US | f | Brenda Lee (1960)
 Nancy Sinatra | US | f | * solo
 Phil Spector | US |  | * solo
 
-## Bubblegum & teen pop | 1968-2000 | La pop calibrée pour les adolescents, des studios de 1968 aux boys bands de l'an 2000.
+## Bubblegum & teen pop | bubblegum-teen-pop | 1968-2000 | La pop calibrée pour les adolescents, des studios de 1968 aux boys bands de l'an 2000.
 @*NSYNC
 @Backstreet Boys
 The Archies | US | fx | The Archies (1968)
@@ -58,7 +58,7 @@ New Kids on the Block | US | m | Hangin' Tough (1988)
 Hanson | US | m | Middle of Nowhere (1997)
 Spice Girls | GB | f | Spice (1996)
 
-## Baroque pop & sunshine pop | 1965-1970 | Pop orchestrale, harmonies vocales, arrangements de cordes et de cuivres.
+## Baroque pop & sunshine pop | baroque-pop-sunshine-pop | 1965-1970 | Pop orchestrale, harmonies vocales, arrangements de cordes et de cuivres.
 The Beach Boys | US | m | Pet Sounds (1966); Smiley Smile (1967); Sunflower (1970)
 Scott Walker | US | | Scott 4 (1969); Scott 3 (1969); Scott 2 (1968)
 The Left Banke | US | m | Walk Away Renée/Pretty Ballerina (1967)
@@ -68,7 +68,7 @@ The Mamas & the Papas | US | fx | If You Can Believe Your Eyes and Ears (1966); 
 Burt Bacharach | US | | Reach Out (1967)
 Brian Wilson | US |  | * solo
 
-## Pop psychédélique | 1968-2007 | Mélodies pop, effets de studio et rêveries colorées, des années 60 à leurs héritiers.
+## Pop psychédélique | psychedelic-pop | 1968-2007 | Mélodies pop, effets de studio et rêveries colorées, des années 60 à leurs héritiers.
 @Of Montreal
 @MGMT
 The Millennium | US | m | Begin (1968)
@@ -76,7 +76,7 @@ Tomorrow | GB | m | Tomorrow (1968)
 The Olivia Tremor Control | US | m | Dusk at Cubist Castle (1996)
 The Apples in Stereo | US | fx | Tone Soul Evolution (1997)
 
-## Soft rock & yacht rock | 1970-1985 | Songwriting léché, production luxueuse, Californie et FM américaine.
+## Soft rock & yacht rock | soft-rock-yacht-rock | 1970-1985 | Songwriting léché, production luxueuse, Californie et FM américaine.
 @Fleetwood Mac
 Steely Dan | US | m | Aja (1977); Can't Buy a Thrill (1972); Pretzel Logic (1974)
 Elton John | GB | | Goodbye Yellow Brick Road (1973); Honky Château (1972); Elton John (1970)
@@ -93,7 +93,7 @@ Paul Simon | US | | Graceland (1986); Paul Simon (1972); Still Crazy After All T
 Randy Newman | US | | Sail Away (1972); Good Old Boys (1974); 12 Songs (1970)
 Christopher Cross | US | | Christopher Cross (1979); Another Page (1983)
 
-## Adult contemporary | 1975-1996 | La pop adulte des radios : ballades, production soignée et grandes voix.
+## Adult contemporary | adult-contemporary | 1975-1996 | La pop adulte des radios : ballades, production soignée et grandes voix.
 @Phil Collins
 @Celine Dion
 @Lionel Richie
@@ -104,7 +104,7 @@ Cher | US | f | Believe (1998); Gypsys, Tramps & Thieves (1971)
 Bette Midler | US | f | The Divine Miss M (1972)
 The Corrs | IE | fx | Forgiven, Not Forgotten (1995); In Blue (2000)
 
-## Pop 80s | 1980-1990 | Les superstars de l'ère MTV.
+## Pop 80s | 80s-pop | 1980-1990 | Les superstars de l'ère MTV.
 @Prince
 @Janet Jackson
 Michael Jackson | US | | Thriller (1982); Off the Wall (1979); Bad (1987)
@@ -127,7 +127,7 @@ Olivia Newton-John | AU | f | Physical (1981)
 Irene Cara | US | f | What a Feelin' (1983)
 Scandal | US | fx | Warrior (1984)
 
-## Synth-pop | 1979-1990 | La pop jouée aux synthés et boîtes à rythmes, de Sheffield à Basildon.
+## Synth-pop | synth-pop | 1979-1990 | La pop jouée aux synthés et boîtes à rythmes, de Sheffield à Basildon.
 @Kraftwerk : The Man-Machine
 @New Order
 Depeche Mode | GB | m | Violator (1990); Music for the Masses (1987); Black Celebration (1986)
@@ -149,7 +149,7 @@ Junior Boys | CA | m | * groupe
 Molly Nilsson | SE | f | History (2011); Zenith (2015)
 Erasure | GB | | * groupe
 
-## Sophisti-pop | 1982-1989 | La pop britannique en costume : jazz, soul et production léchée, mélancolie élégante.
+## Sophisti-pop | sophisti-pop | 1982-1989 | La pop britannique en costume : jazz, soul et production léchée, mélancolie élégante.
 Sade
 Prefab Sprout
 The Blue Nile
@@ -159,7 +159,7 @@ The Style Council | GB | fx | Our Favourite Shop (1985)
 Swing Out Sister | GB | fx | It's Better to Travel (1987)
 Danny Wilson | GB | m | Meet Danny Wilson (1987)
 
-## Art pop | 1972-2025 | Pop ambitieuse et expérimentale, de Bowie à Björk : la pop comme œuvre d'art.
+## Art pop | art-pop | 1972-2025 | Pop ambitieuse et expérimentale, de Bowie à Björk : la pop comme œuvre d'art.
 @Scott Walker
 @David Bowie : Low
 @Roxy Music
@@ -186,7 +186,7 @@ Planningtorock | GB | nb | W (2011); All Love's Legal (2014); Powerhouse (2018)
 Jacob Collier | GB | | In My Room (2016); Djesse Vol. 1 (2018); Djesse Vol. 3 (2020)
 Zola Jesus | US | f | Stridulum II (2010); Conatus (2011)
 
-## New age & musiques celtiques | 1973-2000 | Nappes, harpes, chœurs éthérés : Enya, Mike Oldfield et le grand public planant.
+## New age & musiques celtiques | new-age-celtic-music | 1973-2000 | Nappes, harpes, chœurs éthérés : Enya, Mike Oldfield et le grand public planant.
 @Dead Can Dance
 @Vangelis
 Enya | IE | f | Watermark (1988); Shepherd Moons (1991); The Memory of Trees (1995)
@@ -204,7 +204,7 @@ White Sun | US | fx | White Sun II (2016); Mystic Mirror (2022)
 Carla Patullo | US | f | So She Howls (2023)
 Iasos | US | | * solo
 
-## Eurodance | 1990-1999 | Kicks 4/4, refrains chantés par des voix féminines, couplets rappés : les tubes européens des années 90.
+## Eurodance | eurodance | 1990-1999 | Kicks 4/4, refrains chantés par des voix féminines, couplets rappés : les tubes européens des années 90.
 2 Unlimited | NL | fx | Get Ready! (1992); No Limits! (1993)
 Haddaway | DE | | The Album (1993)
 Dr. Alban | SE | | One Love (1992)
@@ -226,7 +226,7 @@ Akcent | RO | m | Kylie (2005)
 Aqua | DK | fx | Aquarium (1997)
 Technotronic | BE | fx | Pump Up the Jam (1989)
 
-## Singer-songwriters pop & rock (80s-2020s) | 1980-2025 | Grandes plumes et voix solistes au-delà des scènes indé.
+## Singer-songwriters pop & rock (80s-2020s) | pop-rock-singer-songwriters-80s-2020s | 1980-2025 | Grandes plumes et voix solistes au-delà des scènes indé.
 Joni Mitchell | CA |
 Kate Bush | GB |
 Tracy Chapman | US | f | Tracy Chapman (1988); Crossroads (1989); New Beginning (1995)
@@ -267,7 +267,7 @@ Eva Cassidy | US | f | Songbird (1998); Live at Blues Alley (1996)
 Mary Lambert | US | f | Heart on My Sleeve (2014)
 Indigo Girls | US | f | Indigo Girls (1989); Rites of Passage (1992)
 
-## Twee pop & C86 | 1986-1995 | Guitares claires, voix fragiles et naïveté assumée : l'indie pop des fanzines et des labels Sarah et K.
+## Twee pop & C86 | twee-pop-c86 | 1986-1995 | Guitares claires, voix fragiles et naïveté assumée : l'indie pop des fanzines et des labels Sarah et K.
 @Heavenly
 Shop Assistants | GB | fx | Will Anything Happen (1986)
 The Field Mice | GB | fx | Snowball (1989)
@@ -275,7 +275,7 @@ Tiger Trap | US | f | Tiger Trap (1993)
 The Pastels | GB | fx | Mobile Safari (1995)
 Talulah Gosh | GB | fx | Backwash (1996, compil)
 
-## Chamber pop | 1993-2006 | La pop des orchestres de chambre : cordes, cuivres, clavecin et mélodies soignées.
+## Chamber pop | chamber-pop | 1993-2006 | La pop des orchestres de chambre : cordes, cuivres, clavecin et mélodies soignées.
 @Beirut
 @Magnetic Fields : 69 Love Songs
 @Rufus Wainwright
@@ -284,7 +284,7 @@ Talulah Gosh | GB | fx | Backwash (1996, compil)
 The Divine Comedy | GB | m | Casanova (1996)
 Final Fantasy | CA | m | He Poos Clouds (2006)
 
-## Pop expérimentale & indie pop 2000s | 2002-2015 | Animal Collective, Dirty Projectors, Deerhunter : pop indé aventureuse.
+## Pop expérimentale & indie pop 2000s | experimental-pop-2000s-indie-pop | 2002-2015 | Animal Collective, Dirty Projectors, Deerhunter : pop indé aventureuse.
 @Animal Collective
 Panda Bear | US | | Person Pitch (2007); Tomboy (2011)
 Dirty Projectors | US | fx | Bitte Orca (2009); Swing Lo Magellan (2012)
@@ -316,7 +316,7 @@ The Postal Service | US | m | * groupe
 The Tough Alliance | SE | m | * groupe
 Shamir | US | nb | Ratchet (2015); Heterosexuality (2022)
 
-## Électropop & indietronica | 2001-2013 | La pop indépendante passée aux synthés et aux machines : mélodies douces, beats électroniques.
+## Électropop & indietronica | electropop-indietronica | 2001-2013 | La pop indépendante passée aux synthés et aux machines : mélodies douces, beats électroniques.
 @The Knife
 @Angèle
 @The Postal Service
@@ -335,14 +335,14 @@ Tami T | SE | f | High Pitched and Moist (2019)
 Róisín Murphy | IE | f | * solo
 Chromeo | CA | | * groupe
 
-## Hypnagogic pop | 1976-2011 | La pop vue à travers une VHS usée : souvenirs de radio FM, synthés flous et lo-fi.
+## Hypnagogic pop | hypnagogic-pop | 1976-2011 | La pop vue à travers une VHS usée : souvenirs de radio FM, synthés flous et lo-fi.
 R. Stevie Moore | US | | Phonography (1976)
 Nite Jewel | US | f | Good Evening (2008)
 Ariel Pink's Haunted Graffiti | US | | Before Today (2010)
 James Ferraro | US | | Far Side Virtual (2011)
 Ford & Lopatin | US | m | Channel Pressure (2011)
 
-## Bedroom pop | 2017-2022 | La pop enregistrée seul dans sa chambre et partagée en ligne : guitares douces, voix proches, mélodies intimes.
+## Bedroom pop | bedroom-pop | 2017-2022 | La pop enregistrée seul dans sa chambre et partagée en ligne : guitares douces, voix proches, mélodies intimes.
 Steve Lacy
 @Clairo
 Mac DeMarco
@@ -352,7 +352,7 @@ beabadoobee | GB | f | Fake It Flowers (2020)
 Boy Pablo | NO | m | Wachito Rico (2020)
 girl in red | NO | f | If I Could Make It Go Quiet (2021)
 
-## Pop 2000-2025 | 2000-2025 | La pop mainstream contemporaine et ses grandes autrices.
+## Pop 2000-2025 | pop-2000-2025 | 2000-2025 | La pop mainstream contemporaine et ses grandes autrices.
 @Charli XCX
 @Beyoncé
 @Taylor Swift
@@ -408,7 +408,7 @@ Rina Sawayama | GB | f | Sawayama (2020)
 Jennifer Lopez | US | f | J.Lo (2001); On the 6 (1999)
 Clean Bandit | GB | | * groupe
 
-## Hyperpop & PC Music | 2014-2025 | Pop numérique exagérée, voix pitchées, maximalisme queer.
+## Hyperpop & PC Music | hyperpop-pc-music | 2014-2025 | Pop numérique exagérée, voix pitchées, maximalisme queer.
 SOPHIE | GB | f | Oil of Every Pearl's Un-Insides (2018); Product (2015, compil); Sophie (2024)
 100 gecs | US | fx | 1000 gecs (2019); 10,000 gecs (2023)
 A. G. Cook | GB | | 7G (2020); Apple (2020)
@@ -420,7 +420,7 @@ Danny L Harle | GB | | Harlecore (2021)
 Ecco2k | SE | | E (2019)
 Black Dresses | CA | f | Wasteisolation (2018); Peaceful as Hell (2020)
 
-## Pop latine | 1975-2025 | Les superstars de la pop hispanophone, des ballades aux tubes planétaires.
+## Pop latine | latin-pop | 1975-2025 | Les superstars de la pop hispanophone, des ballades aux tubes planétaires.
 @Natalia Lafourcade
 @Julieta Venegas
 Shakira | CO | f | Dónde Están los Ladrones? (1998); Laundry Service (2001); Pies Descalzos (1995)
@@ -448,14 +448,14 @@ Monsieur Periné | CO | fx | Hecho a mano (2012)
 Myriam Hernández | CL | f | Myriam Hernández (1988)
 Kany García | PR | f | Cualquier día (2007)
 
-## Kayōkyoku | 1973-1986 | La variété japonaise d'avant la J-pop : idoles, ballades orchestrées et chanteurs à texte.
+## Kayōkyoku | kayokyoku | 1973-1986 | La variété japonaise d'avant la J-pop : idoles, ballades orchestrées et chanteurs à texte.
 @Seiko Matsuda
 Yōsui Inoue | JP | | Kōri no Sekai (1973)
 Pink Lady | JP | f | Pepper Keibu (1976, single)
 Momoe Yamaguchi | JP | f | Playback Part 2 (1978, single)
 Akina Nakamori | JP | f | Fushigi (1986)
 
-## Rock japonais (années 60-80) | 1967-1989 | Group sounds, rock psychédélique et hard, folk-rock et rock de stade : le rock japonais avant les années 90.
+## Rock japonais (années 60-80) | japanese-rock-1960s-80s | 1967-1989 | Group sounds, rock psychédélique et hard, folk-rock et rock de stade : le rock japonais avant les années 90.
 The Jacks | JP | m | Jacks no Sekai (1968)
 Flower Travellin' Band | JP | m | Satori (1971)
 Kenji Endo | JP | m | Manzoku Dekiru Kana (1971)
@@ -482,7 +482,7 @@ Rosa Luxemburg | JP | m | Puripuri (1986)
 Boøwy | JP | m | Just a Hero (1986)
 Char | JP | m | Psyche (1988)
 
-## City pop | 1977-1988 | La pop urbaine et luxueuse du Japon de la bulle : AOR, funk et soirées à Tokyo.
+## City pop | city-pop | 1977-1988 | La pop urbaine et luxueuse du Japon de la bulle : AOR, funk et soirées à Tokyo.
 @Haruomi Hosono
 Tatsuro Yamashita | JP | | For You (1982); Ride on Time (1980); Spacy (1977)
 Mariya Takeuchi | JP | f | Variety (1984); Miss M (1980)
@@ -501,7 +501,7 @@ Happy End | JP | m | Kazemachi Roman (1971)
 Yumi Arai | JP | f | Hikōki-gumo (1973)
 Sandii & the Sunsetz | JP | fx | Immigrants (1982)
 
-## Techno-pop japonais | 1978-1990 | YMO et la scène tokyoïte qui a inventé une électro-pop futuriste.
+## Techno-pop japonais | japanese-techno-pop | 1978-1990 | YMO et la scène tokyoïte qui a inventé une électro-pop futuriste.
 Yellow Magic Orchestra | JP | m | Solid State Survivor (1979); BGM (1981); Technodelic (1981)
 Ryuichi Sakamoto | JP | | Thousand Knives (1978); B-2 Unit (1980); async (2017)
 Haruomi Hosono | JP | | Philharmony (1982); Hosono House (1973); Paraiso (1978)
@@ -516,7 +516,7 @@ Salon Music | JP | fx | La Paloma Show (1984)
 Towa Tei | JP | m | Future Listening! (1994)
 Denki Groove | JP | m | A (1997)
 
-## Shibuya-kei | 1990-2000 | Pop tokyoïte cosmopolite : samples, bossa, yéyé, easy listening et cut-up.
+## Shibuya-kei | shibuya-kei | 1990-2000 | Pop tokyoïte cosmopolite : samples, bossa, yéyé, easy listening et cut-up.
 Pizzicato Five | JP | fx | Made in USA (1994); Happy End of the World (1997); Romantique 96 (1995)
 Flipper's Guitar | JP | m | Doctor Head's World Tower (1991); Camera Talk (1990)
 Cornelius | JP | | Fantasma (1997); Point (2001); Mellow Waves (2017)
@@ -527,7 +527,7 @@ Fantastic Plastic Machine | JP | m | The Fantastic Plastic Machine (1997)
 Kenji Ozawa | JP | | Life (1994)
 Hideki Kaji | JP | m | Tea (1998)
 
-## J-pop & idols | 1982-2025 | La pop grand public japonaise : idols des années 80, divas R&B des années 90, électro-pop et pop internet.
+## J-pop & idols | j-pop-idols | 1982-2025 | La pop grand public japonaise : idols des années 80, divas R&B des années 90, électro-pop et pop internet.
 Seiko Matsuda | JP | f | Pineapple (1982)
 Southern All Stars | JP | fx | Kamakura (1985)
 Mr. Children | JP | m | Atomic Heart (1994)
@@ -539,7 +539,7 @@ Perfume | JP | f | GAME (2008)
 Kyary Pamyu Pamyu | JP | f | Pamyu Pamyu Revolution (2012)
 Yoasobi | JP | fx | The Book (2021)
 
-## J-rock & indie japonais | 1990-2025 | Rock japonais : de Number Girl à Shiina Ringo.
+## J-rock & indie japonais | j-rock-japanese-indie | 1990-2025 | Rock japonais : de Number Girl à Shiina Ringo.
 Melt-Banana | JP |
 Shiina Ringo | JP | f | Shōso Strip (2000); Muzai Moratorium (1999); Karuki Zamen Kuri no Hana (2003)
 Tokyo Jihen | JP | fx | Kyōiku (2004); Adult (2006)
@@ -568,7 +568,7 @@ Thee Michelle Gun Elephant | JP | m | High Time (1996)
 Tamio Okuda | JP | m | Matatabi (1998)
 Puffy AmiYumi | JP | f | Jet CD (1998) > Tamio Okuda
 
-## Folk & rock coréens | 1968-1999 | Le rock psychédélique de Shin Joong-hyun, le folk contestataire des années 70, le rock et la chanson militante des années 80.
+## Folk & rock coréens | korean-folk-rock | 1968-1999 | Le rock psychédélique de Shin Joong-hyun, le folk contestataire des années 70, le rock et la chanson militante des années 80.
 Kim Min-ki | KR | m | Kim Min-ki (1971)
 Yang Hee-eun | KR | f | Yang Hee-eun Goun Norae Moeum (1971); 1991 (1991) > Kim Min-ki
 Han Dae-soo | KR | m | Meolgo Meon Gil (1974); Muhandae (1989)
@@ -601,7 +601,7 @@ N.EX.T | KR | m | The Return of N.EX.T Part 1: The Being (1994)
 Ahn Chi-hwan | KR | m | Ahn Chi-hwan 4 (1995)
 Crash (KR) | KR | m | Endless Supply of Pain (1994)
 
-## Pop & indie coréens (avant la K-pop) | 1980-2010 | Ballades et pop d'auteur des années 80, puis rock indépendant et pop de Hongdae.
+## Pop & indie coréens (avant la K-pop) | korean-pop-indie-before-k-pop | 1980-2010 | Ballades et pop d'auteur des années 80, puis rock indépendant et pop de Hongdae.
 Cho Yong-pil | KR | m | Cho Yong-pil 1 (1980); Cho Yong-pil 7 (1985)
 Five Fingers | KR | | Five Fingers I (1985)
 Yoo Jae-ha | KR | m | Sarang-hagi Ttaemune (1987)
@@ -634,7 +634,7 @@ Lee So-ra | KR | f | Nunsseopdal (2005)
 W & Whale | KR | fx | Where the Story Ends (2005)
 Second Moon | KR | | Second Moon (2005)
 
-## K-pop | 1992-2025 | La pop sud-coréenne : idoles, chorégraphies et production maximaliste.
+## K-pop | k-pop | 1992-2025 | La pop sud-coréenne : idoles, chorégraphies et production maximaliste.
 Seo Taiji and Boys | KR | m | Seo Taiji and Boys (1992); Seo Taiji and Boys II (1993)
 BTS | KR | m | Map of the Soul: 7 (2020); Love Yourself: Answer (2018, compil); Wings (2016)
 Blackpink | KR | f | The Album (2020); Born Pink (2022); Square Up (2018, EP)
@@ -651,7 +651,7 @@ Aespa | KR | f | Armageddon (2024); Savage (2021, EP)
 Le Sserafim | KR | f | Easy (2024, EP); Unforgiven (2023)
 Stray Kids | KR | m | Noeasy (2021); 5-Star (2023)
 
-## Mandopop & cantopop | 1975-2025 | Les grandes voix de Hong Kong, Taïwan et Chine.
+## Mandopop & cantopop | mandopop-cantopop | 1975-2025 | Les grandes voix de Hong Kong, Taïwan et Chine.
 Teresa Teng | TW | f | Light Exquisite Feeling (1983)
 Faye Wong | CN | f | Restless (1994); Faye Wong (1997)
 Anita Mui | HK | f | Bad Girl (1985)
@@ -686,7 +686,7 @@ Sam Hui | HK | m | Games Gamblers Play (1974)
 Beyond | HK | m | Secret Police (1988); Continue the Revolution (1991)
 My Little Airport | HK | fx | The OK Thing to Do on Sunday Afternoon Is to Toddle in the Zoo (2004)
 
-## Folk & pop taïwanais (campus folk) | 1975-1995 | Le « folk de campus » des années 70, puis la chanson d'auteur et le rock de Taïwan sous et après la loi martiale.
+## Folk & pop taïwanais (campus folk) | taiwanese-folk-pop-campus-folk | 1975-1995 | Le « folk de campus » des années 70, puis la chanson d'auteur et le rock de Taïwan sous et après la loi martiale.
 Lo Ta-yu | TW | m | Zhi hu zhe ye (1982); Weilai de zhurenweng (1983)
 Chyi Yu | TW | f | The Olive Tree (1979)
 Pan Yueh-yun | TW | f | Tian tian tian lan (1982)
@@ -710,7 +710,7 @@ Huang Shu-chun | TW | | Ma bu ting ti de youshang (1988)
 New Formosa Band | TW | m | Xin baodao kangle dui (1992)
 Chen Chien-nien | TW | m | Haiyang (1999)
 
-## Rock chinois | 1986-2025 | Le rock de Pékin né avec Cui Jian, la vague des années 90 (Tang Dynasty, Dou Wei, Zhang Chu), le punk et l'indie des années 2000-2020.
+## Rock chinois | chinese-rock | 1986-2025 | Le rock de Pékin né avec Cui Jian, la vague des années 90 (Tang Dynasty, Dou Wei, Zhang Chu), le punk et l'indie des années 2000-2020.
 @Cui Jian
 Tang Dynasty | CN | m | A Dream Return to Tang Dynasty (1992)
 Black Panther | CN | m | Black Panther (1991)
@@ -726,7 +726,7 @@ Omnipotent Youth Society | CN | m | Omnipotent Youth Society (2010); Inside the 
 Chinese Football | CN | m | Chinese Football (2015)
 Rolling Bowling | CN | | Love, Not Tomorrow (2016)
 
-## Pop & rock indonésiens | 1964-2025 | Beat des Koes Bersaudara, rock et progressif des années 70, pop de Chrisye et Fariz RM, puis rock, indie et metal indonésiens.
+## Pop & rock indonésiens | indonesian-pop-rock | 1964-2025 | Beat des Koes Bersaudara, rock et progressif des années 70, pop de Chrisye et Fariz RM, puis rock, indie et metal indonésiens.
 Koes Bersaudara | ID | m | To the So Called "The Guilties" (1967)
 Koes Plus | ID | m | Dheg Dheg Plas (1969); Koes Plus Volume 2 (1970)
 Dara Puspita | ID | f | Jang pertama (1965)
@@ -840,7 +840,7 @@ The Groove | ID | | * groupe
 Tipe-X | ID | | * groupe
 Goodnight Electric | ID | | * groupe
 
-## Pop & rock thaïlandais | 1978-2025 | La chanson engagée (phleng phuea chiwit) de Caravan et Carabao, la pop de Bird Thongchai et le rock et l'indie de Bangkok.
+## Pop & rock thaïlandais | thai-pop-rock | 1978-2025 | La chanson engagée (phleng phuea chiwit) de Caravan et Carabao, la pop de Bird Thongchai et le rock et l'indie de Bangkok.
 Caravan (TH) | TH | m | Khon kap kwai (1975); Thailand: Songs for Life (1978) [groupe]
 Suntaraporn | TH | fx | Kho hai muean doem (1960, compil)
 Charin Nanthanakhon | TH | m | Aphimaha amata (1970, compil)
@@ -863,7 +863,7 @@ Phum Viphurit | TH | m | Manchild (2017)
 Hybs | TH | | Well Done (2024)
 Slowwves | TH | | Perfect Evasion (2025)
 
-## V-pop & indie vietnamiens | 1995-2025 | La pop vietnamienne depuis le Đổi Mới : chanteuses des années 90-2000, rock de Hanoï, indie et rap de la génération 2010.
+## V-pop & indie vietnamiens | v-pop-vietnamese-indie | 1995-2025 | La pop vietnamienne depuis le Đổi Mới : chanteuses des années 90-2000, rock de Hanoï, indie et rap de la génération 2010.
 Bức Tường | VN | m | Tâm hồn của đá (2002)
 Microwave (VN) | VN | m | Microwave (2004)
 Thanh Lam | VN | f | Này em có nhớ (1996)

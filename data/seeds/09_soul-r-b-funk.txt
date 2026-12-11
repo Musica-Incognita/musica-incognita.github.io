@@ -2,7 +2,7 @@
 
 # FAMILY Soul, R&B & funk
 
-## Doo-wop | 1951-1963 | Harmonies vocales a cappella des coins de rue, de New York à Los Angeles.
+## Doo-wop | doo-wop | 1951-1963 | Harmonies vocales a cappella des coins de rue, de New York à Los Angeles.
 The Platters | US | fx | The Platters (1956)
 The Drifters | US | m | Rockin' & Driftin' (1958); Save the Last Dance for Me (1962)
 The Coasters | US | m | The Coasters (1957)
@@ -13,7 +13,7 @@ The Penguins | US | m | The Cool, Cool Penguins (1959)
 The Moonglows | US | m | Look! It's the Moonglows (1959)
 The Five Satins | US | m | The Five Satins Sing (1957)
 
-## Gospel | 1940-2025 | Le chant d'église afro-américain, matrice de la soul.
+## Gospel | gospel | 1940-2025 | Le chant d'église afro-américain, matrice de la soul.
 @Sister Rosetta Tharpe
 @Mahalia Jackson
 @The Staple Singers
@@ -26,7 +26,7 @@ Marion Williams | US | f | Prayer Changes Things (1976)
 The Soul Stirrers | US | m | The Soul Stirrers Featuring Sam Cooke (1959, compil)
 The Mighty Clouds of Joy | US | m | Live and Direct (1977)
 
-## Rhythm & blues de La Nouvelle-Orléans | 1949-1975 | Piano boogie, second line et funk naissant : le son du Crescent City.
+## Rhythm & blues de La Nouvelle-Orléans | new-orleans-rhythm-blues | 1949-1975 | Piano boogie, second line et funk naissant : le son du Crescent City.
 @The Meters
 Fats Domino | US | | This Is Fats Domino! (1956); Rock and Rollin' with Fats Domino (1956)
 Professor Longhair | US | | Crawfish Fiesta (1980); New Orleans Piano (1972, compil)
@@ -37,7 +37,7 @@ Lee Dorsey | US | | Yes We Can (1970)
 Ernie K-Doe | US | | Mother-in-Law (1961)
 Jean Knight | US | f | Mr. Big Stuff (1971)
 
-## Swamp pop | 1958-1975 | Le rhythm & blues des Cajuns et des Créoles de Louisiane : ballades lentes, piano en triolets et saxophones.
+## Swamp pop | swamp-pop | 1958-1975 | Le rhythm & blues des Cajuns et des Créoles de Louisiane : ballades lentes, piano en triolets et saxophones.
 Cookie and the Cupcakes | US | m | Mathilda (1958, single)
 Jimmy Clanton | US | | Just a Dream (1958, single)
 Phil Phillips | US | | Sea of Love (1959, single)
@@ -45,7 +45,7 @@ Rod Bernard | US | | This Should Go On Forever (1959, single)
 Dale & Grace | US | fx | I'm Leaving It Up to You (1963, single)
 Freddy Fender | US | | Before the Next Teardrop Falls (1975)
 
-## Soul des origines | 1955-1965 | Gospel + rhythm & blues : la naissance de la soul.
+## Soul des origines | early-soul | 1955-1965 | Gospel + rhythm & blues : la naissance de la soul.
 Ray Charles | US | | Modern Sounds in Country and Western Music (1962); The Genius of Ray Charles (1959); Ray Charles (1957)
 Sam Cooke | US | | Live at the Harlem Square Club, 1963 (1985, live); Night Beat (1963); Ain't That Good News (1964)
 James Brown | US | | Live at the Apollo (1963, live); Sex Machine (1970, live); The Payback (1973)
@@ -59,7 +59,7 @@ Ike & Tina Turner | US | fx | * groupe
 The Impressions | US | m | * groupe
 Jackie Shane | US | f | Jackie Shane Live (1967)
 
-## Motown | 1960-1975 | « The Sound of Young America » : la machine à tubes de Detroit.
+## Motown | motown | 1960-1975 | « The Sound of Young America » : la machine à tubes de Detroit.
 Marvin Gaye | US | | What's Going On (1971); Let's Get It On (1973); I Want You (1976)
 Stevie Wonder | US | | Songs in the Key of Life (1976); Innervisions (1973); Talking Book (1972)
 The Supremes | US | f | Where Did Our Love Go (1964); The Supremes A' Go-Go (1966); I Hear a Symphony (1966)
@@ -73,7 +73,7 @@ Tammi Terrell | US | f | Irresistible (1969); United (1967)
 Gladys Knight & the Pips | US | fx | Imagination (1973); Neither One of Us (1973)
 Syreeta | US | f | Stevie Wonder Presents Syreeta (1974); Syreeta (1972)
 
-## Chicago soul | 1961-1975 | La soul de Chicago : harmonies vocales délicates, cuivres soyeux et messages d'espoir, autour de Curtis Mayfield.
+## Chicago soul | chicago-soul | 1961-1975 | La soul de Chicago : harmonies vocales délicates, cuivres soyeux et messages d'espoir, autour de Curtis Mayfield.
 @Minnie Riperton
 @Rotary Connection
 @The Impressions
@@ -83,7 +83,7 @@ The Dells | US | m | There Is (1968)
 Jerry Butler | US | | The Ice Man Cometh (1968)
 The Chi-Lites | US | m | (For God's Sake) Give More Power to the People (1971)
 
-## Southern soul (Stax, Muscle Shoals) | 1962-1975 | Soul du Sud : cuivres secs, sections rythmiques légendaires, voix brûlantes.
+## Southern soul (Stax, Muscle Shoals) | southern-soul-stax-muscle-shoals | 1962-1975 | Soul du Sud : cuivres secs, sections rythmiques légendaires, voix brûlantes.
 Otis Redding | US | | Otis Blue: Otis Redding Sings Soul (1965); Complete & Unbelievable: The Otis Redding Dictionary of Soul (1966); The Dock of the Bay (1968)
 Aretha Franklin | US | f | I Never Loved a Man the Way I Love You (1967); Lady Soul (1968); Amazing Grace (1972, live)
 Wilson Pickett | US | | The Exciting Wilson Pickett (1966); In the Midnight Hour (1965)
@@ -97,7 +97,7 @@ Isaac Hayes | US | | Hot Buttered Soul (1969); Shaft (1971, BO); Black Moses (19
 Bettye Swann | US | f | The Soul View Now! (1968)
 Percy Sledge | US | | When a Man Loves a Woman (1966)
 
-## Northern soul | 1964-1975 | Les 45 tours soul américains rares, rapides et dansants, vénérés dans les clubs du Nord de l'Angleterre.
+## Northern soul | northern-soul | 1964-1975 | Les 45 tours soul américains rares, rapides et dansants, vénérés dans les clubs du Nord de l'Angleterre.
 Gloria Jones | US | f | Tainted Love (1964, single)
 Jimmy Radcliffe | US | | Long After Tonight Is All Over (1964, single)
 The Velvelettes | US | f | Needle in a Haystack (1964, single)
@@ -107,7 +107,7 @@ Dobie Gray | US | | Out on the Floor (1966, single)
 R. Dean Taylor | US | m | There's a Ghost in My House (1967, single)
 Edwin Starr | US | | Soul Master (1968)
 
-## Blue-eyed soul | 1964-1991 | La soul chantée par des artistes blancs, des Righteous Brothers à Simply Red.
+## Blue-eyed soul | blue-eyed-soul | 1964-1991 | La soul chantée par des artistes blancs, des Righteous Brothers à Simply Red.
 @Teena Marie
 @Hall & Oates
 The Righteous Brothers | US | m | You've Lost That Lovin' Feelin' (1964)
@@ -116,7 +116,7 @@ Average White Band | GB | m | AWB (1974)
 Simply Red | GB | m | Picture Book (1985); Stars (1991)
 Lisa Stansfield | GB | f | Affection (1989)
 
-## Philly soul | 1968-1978 | Soul orchestrale de Philadelphie : cordes luxuriantes, prémices du disco.
+## Philly soul | philly-soul | 1968-1978 | Soul orchestrale de Philadelphie : cordes luxuriantes, prémices du disco.
 The O'Jays | US | m | Back Stabbers (1972); Ship Ahoy (1973)
 Harold Melvin & the Blue Notes | US | m | Harold Melvin & the Blue Notes (1972); Wake Up Everybody (1975)
 The Delfonics | US | m | La La Means I Love You (1968)
@@ -127,7 +127,7 @@ The Three Degrees | US | f | The Three Degrees (1973)
 Labelle | US | f | Nightbirds (1974)
 Billy Paul | US | | 360 Degrees of Billy Paul (1972)
 
-## Soul 70s (soul psychédélique & engagée) | 1969-1979 | La soul devient album : orchestrations ambitieuses, conscience sociale.
+## Soul 70s (soul psychédélique & engagée) | 70s-soul-psychedelic-socially-conscious | 1969-1979 | La soul devient album : orchestrations ambitieuses, conscience sociale.
 @Isaac Hayes
 Curtis Mayfield | US | | Super Fly (1972, BO); Curtis (1970); There's No Place Like America Today (1975)
 Bill Withers | US | | Just as I Am (1971); Still Bill (1972); Live at Carnegie Hall (1973, live)
@@ -141,7 +141,7 @@ Rotary Connection | US | fx | Songs (1969)
 Terry Callier | US | | What Color Is Love (1972); Occasional Rain (1972)
 Marlena Shaw | US | f | Who Is This Bitch, Anyway? (1975)
 
-## Funk | 1967-1980 | Le groove sur le premier temps : basses slappées, guitares rythmiques, cuivres.
+## Funk | funk | 1967-1980 | Le groove sur le premier temps : basses slappées, guitares rythmiques, cuivres.
 @James Brown
 Parliament | US | fx | Mothership Connection (1975); Chocolate City (1975); Funkentelechy vs. the Placebo Syndrome (1977)
 Funkadelic | US | fx | Maggot Brain (1971); One Nation Under a Groove (1978); Free Your Mind... and Your Ass Will Follow (1970)
@@ -159,7 +159,7 @@ War | US | m | The World Is a Ghetto (1972); Why Can't We Be Friends? (1975)
 Bootsy's Rubber Band | US | m | Ahh... The Name Is Bootsy, Baby! (1977); Stretchin' Out in Bootsy's Rubber Band (1976)
 Jamiroquai | GB | m | Emergency on Planet Earth (1993); The Return of the Space Cowboy (1994); Travelling Without Moving (1996)
 
-## P-funk | 1976-1985 | La galaxie de George Clinton : funk cosmique, basses élastiques, humour et mythologie extraterrestre.
+## P-funk | p-funk | 1976-1985 | La galaxie de George Clinton : funk cosmique, basses élastiques, humour et mythologie extraterrestre.
 Parliament
 Funkadelic
 @Bootsy's Rubber Band
@@ -168,13 +168,13 @@ The Brides of Funkenstein | US | f | Funk or Walk (1978)
 Parlet | US | f | Pleasure Principle (1978)
 George Clinton | US | | Computer Games (1982)
 
-## Go-go | 1979-1995 | Le funk de Washington : percussions incessantes, appels et réponses avec le public, concerts sans pause.
+## Go-go | go-go | 1979-1995 | Le funk de Washington : percussions incessantes, appels et réponses avec le public, concerts sans pause.
 Chuck Brown & the Soul Searchers | US | m | Bustin' Loose (1979)
 Trouble Funk | US | m | Drop the Bomb (1982)
 Junkyard Band | US | | The Word (1986, single)
 E.U. | US | m | Livin' Large (1989)
 
-## Disco | 1974-1981 | Le groove de New York et de Munich : cordes, charleston ouvert, quatre temps.
+## Disco | disco | 1974-1981 | Le groove de New York et de Munich : cordes, charleston ouvert, quatre temps.
 Chic | US | fx | C'est Chic (1978); Risqué (1979); Chic (1977)
 Donna Summer | US | f | Bad Girls (1979); I Remember Yesterday (1977); Love to Love You Baby (1975)
 Giorgio Moroder | IT | | From Here to Eternity (1977); E=MC² (1979); Midnight Express (1978, BO)
@@ -188,7 +188,7 @@ Diana Ross | US | f | Diana (1980); The Boss (1979)
 Patrick Cowley | US | | Menergy (1981); Mind Warp (1982)
 Loleatta Holloway | US | f | Loleatta (1976); Queen of the Night (1978)
 
-## Quiet storm & boogie | 1975-1992 | R&B adulte et velouté, puis le groove synthétique post-disco.
+## Quiet storm & boogie | quiet-storm-boogie | 1975-1992 | R&B adulte et velouté, puis le groove synthétique post-disco.
 @Sade
 @Whitney Houston
 Luther Vandross | US | | Never Too Much (1981); Forever, for Always, for Love (1982); The Night I Fell in Love (1985)
@@ -204,7 +204,7 @@ Yarbrough & Peoples | US | fx | The Two of Us (1980)
 Kashif | US | | Kashif (1983)
 Deniece Williams | US | f | This Is Niecy (1976)
 
-## Minneapolis sound & funk 80s | 1979-1990 | Funk synthétique, boîtes à rythmes et Linn Drum : Prince et son empire.
+## Minneapolis sound & funk 80s | minneapolis-sound-80s-funk | 1979-1990 | Funk synthétique, boîtes à rythmes et Linn Drum : Prince et son empire.
 Prince | US | | Purple Rain (1984); Sign o' the Times (1987); 1999 (1982)
 The Time | US | m | What Time Is It? (1982); Ice Cream Castle (1984)
 Rick James | US | | Street Songs (1981); Come Get It! (1978)
@@ -218,7 +218,7 @@ Teena Marie | US | f | It Must Be Magic (1981); Irons in the Fire (1980)
 Mary Jane Girls | US | f | Mary Jane Girls (1983)
 Wendy & Lisa | US | f | Wendy and Lisa (1987)
 
-## Street soul & Brit soul | 1985-1996 | La soul britannique des années 80-90 : R&B, sound systems et jazz, de Loose Ends à Soul II Soul.
+## Street soul & Brit soul | street-soul-brit-soul | 1985-1996 | La soul britannique des années 80-90 : R&B, sound systems et jazz, de Loose Ends à Soul II Soul.
 @Lewis Taylor
 Loose Ends | GB | fx | So Where Are You? (1985)
 Mica Paris | GB | f | So Good (1988)
@@ -227,7 +227,7 @@ Caron Wheeler | GB | f | UK Blak (1990)
 Omar | GB | | There's Nothing Like This (1990)
 Young Disciples | GB | fx | Road to Freedom (1991)
 
-## New jack swing | 1987-1994 | Swing hip-hop, boîtes à rythmes et R&B : Teddy Riley invente un son.
+## New jack swing | new-jack-swing | 1987-1994 | Swing hip-hop, boîtes à rythmes et R&B : Teddy Riley invente un son.
 Bobby Brown | US | | Don't Be Cruel (1988)
 Guy | US | m | Guy (1988); The Future (1990)
 Bell Biv DeVoe | US | m | Poison (1990)
@@ -239,7 +239,7 @@ Karyn White | US | f | Karyn White (1988)
 Jody Watley | US | f | Jody Watley (1987); Larger Than Life (1989)
 Al B. Sure! | US | | In Effect Mode (1988)
 
-## R&B 90s | 1991-2001 | L'âge d'or du R&B contemporain : girl groups, divas hip-hop soul.
+## R&B 90s | 90s-r-b | 1991-2001 | L'âge d'or du R&B contemporain : girl groups, divas hip-hop soul.
 Mary J. Blige | US | f | My Life (1994); What's the 411? (1992); Share My World (1997)
 TLC | US | f | CrazySexyCool (1994); FanMail (1999); Ooooooohhh... On the TLC Tip (1992)
 Aaliyah | US | f | One in a Million (1996); Aaliyah (2001); Age Ain't Nothing but a Number (1994)
@@ -259,7 +259,7 @@ Blaque | US | f | Blaque (1999)
 Faith Evans | US | f | Faith (1995); Keep the Faith (1998)
 Kelly Price | US | f | Soul of a Woman (1998)
 
-## Neo-soul | 1995-2005 | Retour aux racines soul et jazz, grooves organiques, Soulquarians.
+## Neo-soul | neo-soul | 1995-2005 | Retour aux racines soul et jazz, grooves organiques, Soulquarians.
 @Lauryn Hill
 D'Angelo | US | | Voodoo (2000); Brown Sugar (1995); Black Messiah (2014)
 Erykah Badu | US | f | Baduizm (1997); Mama's Gun (2000); New Amerykah Part One (4th World War) (2008)
@@ -281,7 +281,7 @@ Corinne Bailey Rae | GB | f | Corinne Bailey Rae (2006); The Sea (2010)
 Meshell Ndegeocello | US | f | Plantation Lullabies (1993); Bitter (1999)
 Be Steadwell | US | f | Queer Love Songs (2018)
 
-## R&B 2000s | 2000-2012 | Le R&B des années 2000 : Timbaland, Neptunes, divas et crooners.
+## R&B 2000s | 2000s-r-b | 2000-2012 | Le R&B des années 2000 : Timbaland, Neptunes, divas et crooners.
 Brandy | US |
 @Usher
 @Alicia Keys
@@ -305,7 +305,7 @@ Keri Hilson | US | f | In a Perfect World... (2009)
 Cassie | US | f | Cassie (2006)
 Fantasia | US | f | Side Effects of You (2013)
 
-## R&B alternatif | 2011-2025 | R&B introspectif et atmosphérique : production électronique, vulnérabilité.
+## R&B alternatif | alternative-r-b | 2011-2025 | R&B introspectif et atmosphérique : production électronique, vulnérabilité.
 @Sampha
 @FKA twigs
 Frank Ocean | US | | Blonde (2016); Channel Orange (2012); Nostalgia, Ultra (2011)
@@ -336,7 +336,7 @@ Syd | US | f | Fin (2017)
 Dawn Richard | US | f | Redemption (2016); Blackheart (2015)
 Kelsey Lu | US | f | Blood (2019)
 
-## Revival soul | 2005-2025 | La soul des années 60 rejouée sur instruments d'époque, autour du label Daptone et de ses héritiers.
+## Revival soul | soul-revival | 2005-2025 | La soul des années 60 rejouée sur instruments d'époque, autour du label Daptone et de ses héritiers.
 Amy Winehouse
 Sharon Jones & the Dap-Kings | US | fx | Naturally (2005); 100 Days, 100 Nights (2007)
 Aloe Blacc | US | | Good Things (2010)
