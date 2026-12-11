@@ -15,7 +15,9 @@ class Filtres(PageTest):
         p.check('#fComp input[value="fx"]')
         # virgules lisibles dans l'adresse (comp=f,fx, pas comp=f%2Cfx)
         expect(p).to_have_url(re.compile(r"/\?lang=fr&comp=f,fx$"))
-        expect(p.locator("#main .filt")).to_contain_text("Filtres actifs")
+        # recherche filtrée : pas de bandeau « Filtres actifs », le sous-titre dit déjà les filtres
+        expect(p.locator("#main .filt")).to_have_count(0)
+        expect(p.locator("#main .ph .sub-t")).to_be_visible()
         p.reload()
         expect(p.locator('#fComp input[value="f"]')).to_be_checked()
         expect(p.locator('#fComp input[value="fx"]')).to_be_checked()
@@ -79,7 +81,7 @@ class Filtres(PageTest):
         p.click("#foldSubgenre summary")
         p.check('#tree input[data-fam="rock"]')
         expect(p).to_have_url(re.compile(r"[?&]subgenre=rock-n-roll,surf-rock,british-invasion,"))
-        expect(p.locator("#main .filt")).to_contain_text("styles : Rock")
+        expect(p.locator("#main .ph .sub-t")).to_contain_text("Rock")
         p.uncheck('#tree input[data-fam="rock"]')
         expect(p).to_have_url(re.compile(r"/\?lang=fr$"))
 

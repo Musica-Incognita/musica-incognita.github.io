@@ -345,12 +345,6 @@ aside label.chk:has(#fRanked){margin-top:var(--s-3)}
 .ph>h2:last-child{margin-bottom:0}
 /* fil d'Ariane en retrait à gauche du titre : moitié de la marge latérale */
 .ph>.crumb{margin-left:var(--crumb-shift)}
-/* fil d'Ariane à gauche, filtres actifs à droite, sur une ligne (à la ligne si la place manque) ; sans fil d'Ariane, les
-   filtres seuls en tête du bandeau */
-.ph-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s-2) var(--s-4);margin:0 0 var(--s-3) var(--crumb-shift)}
-.ph-top>.crumb{margin:0}
-.ph-top>.filt,.ph>.filt{margin:0;padding-block:var(--s-1)}
-.ph>.filt{margin:0 0 var(--s-3) var(--crumb-shift)}
 .ph.fam{margin-bottom:0;background:var(--tint);border-image:none;border-bottom:0}
 /* filet de la famille (familles, sous-genres, artistes), à l'aplat comme la légende de l'infobox : élément à part,
    collé sous l'en-tête quand on fait défiler (ordinateur) */
@@ -365,6 +359,10 @@ aside label.chk:has(#fRanked){margin-top:var(--s-3)}
 .hero .figs b{display:block;margin-bottom:var(--s-1);color:var(--fg);font:var(--fw-black) var(--t-xl)/var(--lh-none) var(--disp);letter-spacing:var(--tr-title);white-space:nowrap}
 .filt{margin:var(--s-4) 0 0;padding:var(--s-2) var(--s-4);border-radius:var(--r-md);background:var(--goldbg);color:var(--fg);font-size:var(--t-sm)}
 .filt+.ph,.filt+.hero{margin-top:var(--s-4)}
+/* filtres actifs juste sous le bandeau, alignés sur les titres de section ; fiches (mobile) : sous les informations */
+:is(.ph,.ph-line)+.filt{margin:calc(-1 * var(--s-2)) 0 var(--s-5) var(--crumb-shift)}
+.pg>.filt{margin:0 0 var(--s-4)}
+.art-s>.filt{margin:0 0 var(--s-5) var(--crumb-shift)}  /* fiche artiste : en tête des albums, défile avec eux */
 /* ---------- cartes de famille (accueil) ---------- */
 .portal{overflow:hidden;border-radius:var(--r-md);background:light-dark(var(--tint),color-mix(in oklch,var(--fcd) var(--mix-tile),var(--tile)));break-inside:avoid}
 .portal h4{margin:0;padding:var(--s-4);background:var(--fs);font:var(--fw-black) var(--t-lg)/var(--lh-card) var(--disp);letter-spacing:var(--tr-title)}
@@ -603,7 +601,14 @@ ol.al.plain li::before{content:none}
 @media (min-width:801px){
   /* fiches artiste et sous-genre : contenu à gauche, colonne d'informations à droite du bandeau au pied de page */
   main>div.w:has(>.pg){display:flex;flex-direction:column}
-  .pg{flex:1;display:grid;grid-template-columns:minmax(0,1fr) var(--info-col-w);margin:calc(-1 * var(--s-6)) calc(-1 * var(--gutter)) 0 0}
+  .pg{flex:1;display:grid;grid-template-columns:minmax(0,1fr) var(--info-col-w);grid-template-rows:auto 1fr;margin:calc(-1 * var(--s-6)) calc(-1 * var(--gutter)) 0 0}
+  /* filtres actifs (ligne 1, vide sans filtre) au-dessus du contenu, la colonne d'informations sur les deux lignes */
+  .pg>.filt{grid-area:1 / 1;margin:var(--s-5) var(--s-6) 0 var(--crumb-shift)}
+  .pg-main{grid-area:2 / 1}
+  .pg-info{grid-area:1 / 2 / span 2}
+  /* fiche artiste : la grille tient entre le bandeau et le pied de page ; la zone qui défile prend ce que les filtres
+     laissent (pas de mesure : ligne 1fr) */
+  .pg:has(>.pg-main>.art-s){flex:none;height:calc(var(--viewport-h) - var(--header-h) - var(--band-h) - var(--foot-h));grid-template-rows:auto minmax(0,1fr)}
   /* sections (albums, proches, même scène) : même hauteur allouée entre le bandeau et le pied de page ; une section
      plus longue garde sa hauteur, les autres se partagent le reste */
   /* écart avec la colonne d'informations dans la marge droite du contenu : la barre de défilement de la fiche artiste
@@ -612,7 +617,7 @@ ol.al.plain li::before{content:none}
   /* fiche artiste : la page ne défile pas ; la partie albums et artistes proches tient entre le bandeau et le pied de
      page et défile seule (barre à elle) quand on déplie une liste ; élargie à gauche du retrait des titres, que le
      défilement couperait sinon */
-  .pg-main:has(>.art-s){display:flex;flex-direction:column;margin-left:var(--crumb-shift);padding:var(--s-6) var(--s-6) var(--s-5) calc(-1 * var(--crumb-shift));height:calc(var(--viewport-h) - var(--header-h) - var(--band-h) - var(--foot-h));overflow-y:auto}
+  .pg-main:has(>.art-s){display:flex;flex-direction:column;margin-left:var(--crumb-shift);padding:var(--s-6) var(--s-6) var(--s-5) calc(-1 * var(--crumb-shift));min-height:0;overflow-y:auto}
   /* les albums gardent au moins la moitié haute (plus --s-6 sous « Afficher plus » quand ils la remplissent : le bouton
      reste plus près des albums que du titre suivant) ; les artistes proches prennent le reste et ne grandissent que
      vers le bas : « Artistes proches » est au milieu de la zone et ne bouge pas quand on déplie ses artistes */

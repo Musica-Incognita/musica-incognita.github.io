@@ -203,15 +203,12 @@ class Interface(PageTest):
         self.assertLessEqual(page(), 0)
 
     def test_fiche_artiste_filtree_sans_defilement_de_la_page(self):
-        # « Filtres actifs » sur la ligne du fil d'Ariane, dans le bandeau, compté dans sa hauteur : pas de défilement global
+        # « Filtres actifs » en tête de la zone qui défile (albums et artistes proches) : pas de défilement global
         p = self.page
         self.open("/artist/the-beatles/?country=GB&comp=m&lang=fr")
         p.wait_for_function("document.getElementById('dyn').textContent !== ''")
-        expect(p.locator("#main .ph-top > .filt")).to_contain_text("Filtres actifs")
+        expect(p.locator("#main .pg-main > .art-s:first-of-type > .filt:first-child")).to_contain_text("Filtres actifs")
         self.assertLessEqual(self.js("document.documentElement.scrollHeight - innerHeight"), 0)
-        # même ligne que le fil d'Ariane : centres verticaux confondus (à un pixel près)
-        centre = lambda s: (lambda b: b["y"] + b["height"] / 2)(p.locator(s).bounding_box())
-        self.assertLess(abs(centre("#main .ph-top > .filt") - centre("#main .ph-top > .crumb")), 1)
 
     def test_pays_le_plus_long_sur_une_ligne(self):
         # « República Democrática del Congo », le plus long nom de pays, tient sur la ligne réservée à l'origine

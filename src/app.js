@@ -854,7 +854,8 @@ function render() {
   if (st.comp.length) fl.push(T('filters.banner_composition', { v: orList(st.comp.map(k => compName(k) + ' ' + `<span class="inline-ico">${ICO[k]}</span>`)) }));
   if (st.decade.length) fl.push(esc(decadeTxt()));
   if (st.ranked) fl.push(`${T('filters.banner_ranked')} <span class="star">${ICO_STAR}</span>`);
-  const banner = fl.length ? `<div class="filt">${T('filters.active')} - ${fl.join(' · ')} · <a href="#" id="clearf">${T('filters.clear')}</a></div>` : '';
+  // recherche filtrée : pas de bandeau, son sous-titre dit déjà les filtres
+  const banner = fl.length && h !== '#/' ? `<div class="filt">${T('filters.active')} - ${fl.join(' · ')} · <a href="#" id="clearf">${T('filters.clear')}</a></div>` : '';
   const fam = kind === 'a' && A[key] ? S[A[key].subs[0]].family : kind === 'g' && S[key] ? S[key].family
     : kind === 'f' && F[key] ? key : null;
   setFam($('#main'), fam);
@@ -875,12 +876,12 @@ function render() {
   const w = $('#main .w'), h2 = w.querySelector(':scope>h2');
   // bandeau aux couleurs de l'accueil, sauf familles, sous-genres et artistes : couleur de leur famille (.fam)
   if (h2) { const ph = document.createElement('div'); ph.className = fam ? 'ph fam' : 'ph'; const cr = w.querySelector(':scope>.crumb'), su = h2.nextElementSibling;
-    // fil d'Ariane et filtres actifs sur la même ligne en tête du bandeau (.ph-top) : comptés dans sa hauteur (--band-h),
-    // la fiche artiste tient dans l'écran
-    const fb = w.querySelector(':scope>.filt'), top = cr && fb ? Object.assign(document.createElement('div'), { className: 'ph-top' }) : null;
-    if (top) top.append(cr, fb);
-    h2.before(ph); [top || fb || cr, h2, su && su.classList.contains('sub-t') ? su : null].filter(Boolean).forEach(e => ph.append(e));
-    if (fam) ph.after(Object.assign(document.createElement('div'), { className: 'ph-line' })); }
+    h2.before(ph); [cr, h2, su && su.classList.contains('sub-t') ? su : null].filter(Boolean).forEach(e => ph.append(e));
+    if (fam) ph.after(Object.assign(document.createElement('div'), { className: 'ph-line' }));
+    // filtres actifs en haut de la partie centrale, juste sous le bandeau : fiche artiste, en tête de la première section
+    // (ils défilent avec elle) ; sous-genre, en tête de la grille .pg ; ailleurs, après le bandeau
+    const fb = w.querySelector(':scope>.filt'), pg = w.querySelector(':scope>.pg'), sec = pg && pg.querySelector('.pg-main>.art-s');
+    if (fb) sec ? sec.prepend(fb) : pg ? pg.prepend(fb) : (w.querySelector(':scope>.ph-line') || ph).after(fb); }
   w.querySelectorAll('table.wt').forEach(t => { const d = document.createElement('div'); d.className = 'tbl'; t.before(d); d.append(t); });
   document.querySelectorAll('.inline-ico:empty').forEach(e => e.innerHTML = ICO[e.className.match(/\bcomp-(f|fx|m|nb|u)\b/)[1]]);
   w.querySelectorAll('.clip').forEach(c => { const li = [...c.querySelectorAll('li')];
