@@ -1,5 +1,6 @@
 """Serveur local du site construit (_site/), qui se comporte comme GitHub Pages : vraies adresses (/artist/<id>/ sert
-a/<id>/index.html, /artist/<id> est redirigée vers /artist/<id>/), adresse inconnue -> 404.html avec le code 404.
+artist/<id>/index.html, /artist/<id> est redirigée vers /artist/<id>/), adresse inconnue -> 404.html avec le code 404,
+dossier sans index.html (/family/, /api/artists/…) aussi : jamais de liste des fichiers.
 Utilisé par make.py serve (aperçu local), check.py et og.py (pages ouvertes dans Chromium)."""
 import contextlib
 import functools
@@ -22,6 +23,11 @@ def make_server(site, port=0):
 
         def log_message(self, *a):
             pass
+
+        def list_directory(self, path):
+            # GitHub Pages ne liste pas un dossier sans index.html : page 404 du site
+            self.send_error(404)
+            return None
 
         def send_error(self, code, message=None, explain=None):
             page = site / "404.html"

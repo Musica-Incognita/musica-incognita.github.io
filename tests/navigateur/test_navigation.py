@@ -74,6 +74,14 @@ class Navigation(PageTest):
         expect(self.page).to_have_url(re.compile(r"/\?lang=fr#/a/the-beatles$"))
         expect(self.h2()).not_to_have_text("The Beatles")
 
+    def test_dossier_sans_page_404(self):
+        # /family/, /subgenre/, /artist/ (et les dossiers de l'API) : page 404 du site, comme GitHub Pages, jamais la
+        # liste des fichiers que servait le serveur local
+        for path in ("/family/", "/subgenre/", "/artist/", "/api/artists/"):
+            with self.subTest(path=path):
+                self.assertEqual(self.page.goto(self.base + path).status, 404)
+                expect(self.page.locator("h2")).to_have_text("Page introuvable")
+
     def test_adresse_inexistante_404(self):
         r = self.page.goto(self.base + "/artist/inconnu/")
         self.assertEqual(r.status, 404)
