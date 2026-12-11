@@ -212,8 +212,9 @@ Variantes :
   d'Ariane en retrait d'une demi-marge (`--gutter` / 2) à gauche du titre, filet bas `--bw-accent`.
 - Par défaut (classement, carte, à propos, API, recherche filtrée, 404) : comme le bandeau d'accueil, fond `--box` et
   filet multicolore `--rainbow`.
-- `.fam` (familles, sous-genres, artistes) : fond `--tint` et filet `--fs` (aplat de la famille, comme la légende de
-  l'infobox qu'il touche), couleurs de la famille.
+- `.fam` (familles, sous-genres, artistes) : fond `--tint` ; le filet est un élément à part, `.ph-line` (créé par
+  `render()` après le bandeau), à l'aplat `--fs` de la famille comme la légende de l'infobox, collé sous l'en-tête
+  quand on fait défiler (ordinateur, `--z-sticky`).
 - Sans sous-titre (sous-genre, artiste), le nom n'a pas de marge basse : seule la marge intérieure le sépare du filet.
 
 ### Bandeau d'accueil `.hero`
@@ -263,9 +264,10 @@ Variantes :
 - Contenu (fiche artiste) : article Wikipédia (en premier, s'il existe), origine (drapeau), type, composition (icône),
   date, genres, famille.
 - Fiches artiste et sous-genre (`.pg`) : l'infobox remplit une colonne `.pg-info` (`--info-col-w`, 380 px) à droite de `.pg-main` (fiche artiste :
-  albums, proches, même scène ; sous-genre : discographie, voir aussi), du filet du bandeau au pied de page, collée au bord droit : fond `--box`, filet gauche `--line`,
+  albums, proches, même scène ; sous-genre : discographie, voir aussi), du filet du bandeau au pied de page, collée au bord droit : bloc à fond `--box`, filet gauche `--line`,
   sans bordure ni rayon, texte `--t-body`, légende « Informations générales » `--t-lg` centrée, cellules en
-  `--s-3` / `--s-5`. Le tableau est dans un bloc collant `.pg-box` (sous l'en-tête quand on fait défiler) haut de
+  `--s-3` / `--s-5`. Le tableau est dans un bloc collant `.pg-box` (sous l'en-tête et le filet de famille quand on fait défiler ;
+  fond `--box` et filet gauche sur ce bloc seulement, la colonne reste blanche dessous) haut de
   l'écran moins l'en-tête, le bandeau et le pied de page (`--band-h`, `--foot-h` : mesurés par `src/app.js`, écrits
   en tokens de `:root` dans la feuille `#dyn`) ; il le remplit (lignes de même part de hauteur, libellés et valeurs
   centrés verticalement). Le pied de page touche la colonne (sans marge haute) et son filet va jusqu'au bord droit. Sur mobile : encadré pleine largeur au-dessus des albums

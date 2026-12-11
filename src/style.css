@@ -91,7 +91,7 @@
   --map-on:light-dark(oklch(0.6 0.21 32),oklch(0.72 0.18 32));--map-hover:var(--fg);
   --map-h:72vh;--map-hint-bg:color-mix(in srgb,var(--bg) 55%,transparent);--map-ratio:9/4;--map-fade:var(--s-6);--map-swatch-w:var(--s-7);--map-swatch-h:var(--s-3);
   /* empilement : en-tête < menus flottants < voile mobile < tiroir des filtres */
-  --z-header:5;--z-menu:10;--z-scrim:15;--z-drawer:20}
+  --z-sticky:4;--z-header:5;--z-menu:10;--z-scrim:15;--z-drawer:20}
 /* couleur de famille : --fc pour le texte et les filets (lisible sur bg et --tint), --fs pour les aplats sous texte blanc */
 :root,main,.portal,[data-fam]{--fc:light-dark(var(--fcl),var(--fcd));--fs:light-dark(var(--fsl),var(--fsd));--tint:color-mix(in oklch,light-dark(var(--tbl),var(--fcd)) var(--mix-tint),var(--bg))}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -339,7 +339,10 @@ aside label.chk:has(#fRanked){margin-top:var(--s-3)}
 .ph>h2:last-child{margin-bottom:0}
 /* fil d'Ariane en retrait à gauche du titre : moitié de la marge latérale */
 .ph>.crumb{margin-left:var(--crumb-shift)}
-.ph.fam{background:var(--tint);border-image:none;border-bottom-color:var(--fs)}  /* filet de l'aplat de la famille : même couleur que la légende de l'infobox */
+.ph.fam{margin-bottom:0;background:var(--tint);border-image:none;border-bottom:0}
+/* filet de la famille (familles, sous-genres, artistes), à l'aplat comme la légende de l'infobox : élément à part,
+   collé sous l'en-tête quand on fait défiler (ordinateur) */
+.ph-line{height:var(--bw-accent);margin:0 calc(-1 * var(--gutter)) var(--s-6);background:var(--fs)}
 .hero{display:flex;flex-direction:column;align-items:stretch;gap:var(--s-5);padding-block:var(--hero-pad) var(--s-6);margin-bottom:var(--s-6);background:var(--box);border-image:var(--rainbow) 1;text-align:center}
 .hero h2{max-width:none;margin:0;font-size:var(--t-3xl);text-wrap:balance}
 .hero p{max-width:none;margin:0 0 var(--s-3);font-size:var(--t-lead);color:var(--mut);text-wrap:balance}
@@ -568,8 +571,10 @@ ol.al.plain li::before{content:none}
   .art-s{flex:1 1 0}
   /* bloc collant sous l'en-tête, haut de l'écran moins l'en-tête, le bandeau et le pied de page (--band-h, --foot-h :
      mesurés par src/app.js) ; le tableau le remplit, ses lignes se partagent la hauteur */
-  .pg-box{position:sticky;top:var(--header-h);display:flex;flex-direction:column;height:calc(var(--viewport-h) - var(--header-h) - var(--band-h) - var(--foot-h));overflow:auto}
-  .pg-info{order:0;background:var(--box);border-left:var(--bw) solid var(--line)}
+  .ph-line{position:sticky;top:var(--header-h);z-index:var(--z-sticky)}
+  /* sous le bloc, la colonne reste blanche */
+  .pg-box{position:sticky;top:calc(var(--header-h) + var(--bw-accent));display:flex;flex-direction:column;height:calc(var(--viewport-h) - var(--header-h) - var(--band-h) - var(--foot-h));overflow:auto;background:var(--box);border-left:var(--bw) solid var(--line)}
+  .pg-info{order:0}
   .pg-info .infobox{flex:1;float:none;width:100%;margin:0;border:0;border-radius:0;background:none}
   .pg-info .infobox caption{padding:var(--s-4) var(--s-5);border-radius:0;font-size:var(--t-lg);text-align:center}
   .pg-info .infobox th{padding:var(--s-3) var(--s-2) var(--s-3) var(--s-5);vertical-align:middle}

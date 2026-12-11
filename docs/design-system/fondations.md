@@ -285,6 +285,7 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 
 | Token | Valeur | Élément |
 |---|---|---|
+| `--z-sticky` | 4 | Filet de famille collé sous l'en-tête (`.ph-line`) |
 | `--z-header` | 5 | En-tête collant |
 | `--z-menu` | 10 | Menus flottants (suggestions, listes à choix multiples) |
 | `--z-scrim` | 15 | Voile du tiroir (mobile) |

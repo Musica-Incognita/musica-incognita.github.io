@@ -808,8 +808,8 @@ function wikiRow(a) {
 // colonne d'informations (fiches artiste et sous-genre) : hauteurs du bandeau et du pied de page mesurées, écrites
 // en tokens de :root dans la feuille #dyn (jamais d'attribut style) ; le CSS en tire la hauteur du bloc collant
 const DYN = document.head.appendChild(Object.assign(document.createElement('style'), { id: 'dyn' }));
-const pgSize = new ResizeObserver(() => { const ph = $('#main .ph'), ft = $('#main .foot');
-  DYN.textContent = ph && ft ? `:root{--band-h:${ph.offsetHeight}px;--foot-h:${ft.offsetHeight + parseFloat(getComputedStyle($('#main')).paddingBottom)}px}` : ''; });
+const pgSize = new ResizeObserver(() => { const ph = $('#main .ph'), ln = $('#main .ph-line'), ft = $('#main .foot');
+  DYN.textContent = ph && ft ? `:root{--band-h:${ph.offsetHeight + (ln ? ln.offsetHeight : 0)}px;--foot-h:${ft.offsetHeight + parseFloat(getComputedStyle($('#main')).paddingBottom)}px}` : ''; });
 
 function render() {
   const h = route();
@@ -854,7 +854,8 @@ function render() {
   const w = $('#main .w'), h2 = w.querySelector(':scope>h2');
   // bandeau aux couleurs de l'accueil, sauf familles, sous-genres et artistes : couleur de leur famille (.fam)
   if (h2) { const ph = document.createElement('div'); ph.className = fam ? 'ph fam' : 'ph'; const cr = w.querySelector(':scope>.crumb'), su = h2.nextElementSibling;
-    h2.before(ph); [cr, h2, su && su.classList.contains('sub-t') ? su : null].filter(Boolean).forEach(e => ph.append(e)); }
+    h2.before(ph); [cr, h2, su && su.classList.contains('sub-t') ? su : null].filter(Boolean).forEach(e => ph.append(e));
+    if (fam) ph.after(Object.assign(document.createElement('div'), { className: 'ph-line' })); }
   w.querySelectorAll('table.wt').forEach(t => { const d = document.createElement('div'); d.className = 'tbl'; t.before(d); d.append(t); });
   document.querySelectorAll('.inline-ico:empty').forEach(e => e.innerHTML = ICO[e.className.match(/\bcomp-(f|fx|m|nb|u)\b/)[1]]);
   w.querySelectorAll('.clip').forEach(c => { const li = [...c.querySelectorAll('li')];
