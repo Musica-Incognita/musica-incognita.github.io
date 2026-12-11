@@ -461,8 +461,11 @@ def stage_wiki(artists):
         part = todo[i:i + 150]
         q = WIKI_SPARQL % (" ".join(f'"{m}"' for m in part), ", ".join(f'"{l}"' for l in langs))
         # POST : en GET, une requête de cette longueur est refusée (429)
-        d = get("https://query.wikidata.org/sparql", kind="wd", data=urllib.parse.urlencode({"query": q, "format": "json"}).encode(),
-                ctype="application/x-www-form-urlencoded")
+        try:
+            d = get("https://query.wikidata.org/sparql", kind="wd", data=urllib.parse.urlencode({"query": q, "format": "json"}).encode(),
+                    ctype="application/x-www-form-urlencoded")
+        except NetworkError:
+            d = None  # Wikidata injoignable : paquet redemandé au prochain passage, les suivants sont tentés
         if d is None:
             failed = True
             continue

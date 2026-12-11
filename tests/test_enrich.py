@@ -54,6 +54,23 @@ class TestStageMb(unittest.TestCase):
         self.assertNotIn("anohni", saved)
 
 
+class TestStageWiki(unittest.TestCase):
+    def test_network_failure_neither_crashes_nor_is_cached(self):
+        # régression : une panne de Wikidata (NetworkError) arrêtait toute la commande
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            cache = Path(tmp) / "data" / "cache"
+            cache.mkdir(parents=True)
+            (cache / "musicbrainz.json").write_text(json.dumps({"x": {"mbid": "m1"}}), encoding="utf-8")
+            saved = {}
+            with mock.patch.object(enrich, "ROOT", Path(tmp)), mock.patch.object(enrich, "jload", return_value={}), \
+                 mock.patch.object(enrich, "jsave", side_effect=lambda n, o: saved.update(o)), \
+                 mock.patch.object(enrich, "get", side_effect=enrich.NetworkError("x")):
+                enrich.stage_wiki({})
+            self.assertNotIn("m1", saved)
+            self.assertNotIn("_langs", saved)  # pas marqué comme complet : redemandé au prochain passage
+
+
 class TestChoose(unittest.TestCase):
     """Choix du candidat MusicBrainz, sans réseau (caches simulés)."""
 
