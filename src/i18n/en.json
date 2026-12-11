@@ -57,22 +57,6 @@
  "artist.general_information": "General information",
  "artist.genres": "Genres",
  "artist.hide_rankings": "Hide the album’s rankings",
- "artist.lead_band": {
-  "one": "is a band ({country}), a key name in the {scenes} scene.",
-  "other": "is a band ({country}), a key name in the {scenes} scenes."
- },
- "artist.lead_man": {
-  "one": "is an artist ({country}), a key name in the {scenes} scene.",
-  "other": "is an artist ({country}), a key name in the {scenes} scenes."
- },
- "artist.lead_person": {
-  "one": "is an artist ({country}), a key name in the {scenes} scene.",
-  "other": "is an artist ({country}), a key name in the {scenes} scenes."
- },
- "artist.lead_woman": {
-  "one": "is an artist ({country}), a key name in the {scenes} scene.",
-  "other": "is an artist ({country}), a key name in the {scenes} scenes."
- },
  "artist.orchestra": "Orchestra",
  "artist.other": "Other",
  "artist.related_artists": "Related artists",

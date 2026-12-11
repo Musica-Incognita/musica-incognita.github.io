@@ -48,10 +48,8 @@ Capture : [web-sous-genre.png](captures/web-sous-genre.png), [mobile-sous-genre.
 ## Artiste `#/artist/<artiste>`
 1. Bandeau `.ph` : fil d'Ariane (accueil › famille › sous-genre › artiste), nom (sans sous-titre).
 2. Infobox : informations générales (origine, type, composition, actif depuis / naissance, genres, famille).
-3. Chapeau `p.lead.fit` : « X est un groupe (pays), figure de la scène … », de la largeur de la liste d'albums
-   (tout l'espace à côté de l'infobox, contexte de formatage autonome).
-4. « Par où commencer » : liste numérotée des albums (1 à 5 selon la discographie et les classements ; tous ceux du classement agrégé, jusqu'à 9).
-5. « Artistes proches » puis « Même scène » : listes en ligne de pastilles.
+3. « Par où commencer » : liste numérotée des albums (1 à 5 selon la discographie et les classements ; tous ceux du classement agrégé, jusqu'à 9).
+4. « Artistes proches » puis « Même scène » : listes en ligne de pastilles.
 
 Capture : [web-artiste.png](captures/web-artiste.png), [web-artiste-sombre.png](captures/web-artiste-sombre.png),
 [mobile-artiste.png](captures/mobile-artiste.png).

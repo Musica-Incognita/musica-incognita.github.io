@@ -22,7 +22,7 @@ données (`DATA_LANG`) sont fixées en tête de `scripts/build.py`.
   choisie d'après la variable `n` :
   `"common.n_artists": {"one": "{n} artiste", "other": "{n} artistes"}`.
 - Phrases entières, jamais assemblées par morceaux : l'ordre des mots et les accords changent d'une langue à l'autre
-  (`artist.lead_band`, `artist.lead_woman`, `artist.lead_man` pour la phrase d'introduction d'un artiste). Les listes
+  (`charts.subtitle`, `filters.banner_countries`…). Les listes
   « a, b et c » / « a, b ou c » passent par `andList()` / `orList()` (`Intl.ListFormat`).
 - Textes fixes des pages (`src/index.html`, `src/404.html`) : `data-i18n="clé"` (contenu), `data-i18n-placeholder`,
   `data-i18n-title`, `data-i18n-aria-label`. `build.py` y écrit les textes de la langue par défaut (page lisible avant

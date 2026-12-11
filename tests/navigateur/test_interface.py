@@ -124,14 +124,6 @@ class Interface(PageTest):
         etoile.click()
         expect(ligne).to_be_hidden()
 
-    def test_phrase_d_introduction_jamais_masculine_par_defaut(self):
-        # régression : « est un artiste » pour une personne non binaire ou à la composition non vérifiée
-        p = self.page
-        for path, texte in (("/artist/arca/?lang=fr", "est un·e artiste"), ("/artist/rrose/?lang=fr", "est un·e artiste"),
-                            ("/artist/arca/?lang=es", "es un/a artista"), ("/artist/elvis-presley/?lang=fr", "est un artiste")):
-            self.open(path)
-            expect(p.locator("#main p.lead").first).to_contain_text(texte)
-
     def test_pluriel_sans_variables(self):
         # régression : T() sur une clé au pluriel sans { n } levait une TypeError
         self.open("/?lang=fr")

@@ -115,7 +115,6 @@ h3{font:var(--fw-bold) var(--t-lg)/var(--lh-snug) var(--disp);letter-spacing:var
 h3 small{font:var(--fw-regular) var(--t-ui) var(--txt);letter-spacing:0;color:var(--mut)}
 p.lead{margin:var(--s-3) 0;font-size:var(--t-lead);max-width:var(--text-w)}
 p.lead.wide{max-width:none}  /* toute la largeur (description d'un sous-genre, page « À propos ») */
-p.lead.fit{max-width:none;display:flow-root}  /* largeur de la liste d'albums : tout l'espace à côté de l'infobox (fiche artiste) */
 .sub-t,.hat{margin:0;font-size:var(--t-ui);color:var(--mut)}
 .hat{margin-bottom:var(--s-3)}
 .crumb{margin-bottom:var(--s-3);font-size:var(--t-sm);color:var(--mut)}
