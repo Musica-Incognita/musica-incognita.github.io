@@ -809,7 +809,8 @@ function wikiRow(a) {
 // en tokens de :root dans la feuille #dyn (jamais d'attribut style) ; le CSS en tire la hauteur du bloc collant
 const DYN = document.head.appendChild(Object.assign(document.createElement('style'), { id: 'dyn' }));
 const pgSize = new ResizeObserver(() => { const ph = $('#main .ph'), ln = $('#main .ph-line'), ft = $('#main .foot');
-  DYN.textContent = ph && ft ? `:root{--band-h:${ph.offsetHeight + (ln ? ln.offsetHeight : 0)}px;--foot-h:${ft.offsetHeight + parseFloat(getComputedStyle($('#main')).paddingBottom)}px}` : ''; });
+  const h = e => e ? e.getBoundingClientRect().height : 0;  // hauteurs exactes (fractions de pixel) : pas de défilement d'un pixel
+  DYN.textContent = ph && ft ? `:root{--band-h:${h(ph) + h(ln)}px;--foot-h:${h(ft) + parseFloat(getComputedStyle($('#main')).paddingBottom)}px}` : ''; });
 
 // liste en ligne repliée sur FOLD_ROWS lignes, suivie de « Afficher plus (n) » / « Réduire » ; repliée, elle se
 // recalcule quand sa largeur change (lignes qui tiennent selon la largeur de l'écran)

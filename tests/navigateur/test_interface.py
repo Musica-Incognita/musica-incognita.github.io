@@ -159,6 +159,19 @@ class Interface(PageTest):
         bouton.click()
         expect(liste.locator("li:visible")).to_have_count(visibles)
 
+    def test_fiche_artiste_sans_defilement_de_la_page(self):
+        # ordinateur : repliée, la fiche tient dans l'écran ; dépliée, seule la partie albums et artistes proches défile
+        p = self.page
+        self.open("/artist/the-beatles/?lang=fr")
+        page = lambda: self.js("document.documentElement.scrollHeight - innerHeight")
+        zone = lambda: self.js("(m => m.scrollHeight - m.clientHeight)(document.querySelector('.pg-main'))")
+        p.wait_for_function("document.getElementById('dyn').textContent !== ''")
+        self.assertLessEqual(page(), 0)
+        self.assertLessEqual(zone(), 0)
+        p.locator("#albMore").click()
+        self.assertLessEqual(page(), 0)
+        self.assertGreater(zone(), 0)
+
     def test_pluriel_sans_variables(self):
         # régression : T() sur une clé au pluriel sans { n } levait une TypeError
         self.open("/?lang=fr")

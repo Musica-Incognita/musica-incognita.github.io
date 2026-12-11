@@ -59,8 +59,10 @@ Capture : [web-sous-genre.png](captures/web-sous-genre.png), [mobile-sous-genre.
 4. « Artistes proches » : liens éditoriaux puis même scène, en une liste de pastilles (nom, composition, drapeau,
    genre entre parenthèses), repliée sur 3 lignes (`foldRows()`) avec « Afficher plus (n artistes) » / « Réduire ».
 
-Sections (`section.art-s` : albums, artistes proches) : sur ordinateur, même hauteur allouée entre le bandeau et
-le pied de page (`flex: 1 1 0` ; une section plus longue garde sa hauteur, les autres se partagent le reste), pour
+Sur ordinateur, la page ne défile pas : la partie albums et artistes proches (`.pg-main`) tient entre le bandeau et
+le pied de page (hauteur de l'écran moins l'en-tête, `--band-h` et `--foot-h`) et défile seule, avec sa barre, quand
+on déplie une liste (« Afficher plus ») ; sa barre touche la colonne d'informations (écart `--s-6` en marge
+intérieure droite du contenu, comme sur la page de sous-genre). Sections (`section.art-s` : albums, artistes proches) : même hauteur allouée (`flex: 1 1 0` ; une section plus longue garde sa hauteur, les autres se partagent le reste), pour
 ne pas laisser de grand vide sous la dernière. Titres `h3.sec` alignés sur le fil d'Ariane (`--crumb-shift`), contenu
 aligné sur le nom de l'artiste. L'album prime sur la catégorie : titres de section en `--t-lead`, titres d'albums et
 numéros en `--t-lg` (année en `--t-md`) ; sur mobile, albums en `--t-md` (année en `--t-lead`).

@@ -578,11 +578,16 @@ ol.al.plain li::before{content:none}
 @media (min-width:801px){
   /* fiches artiste et sous-genre : contenu à gauche, colonne d'informations à droite du bandeau au pied de page */
   main>div.w:has(>.pg){display:flex;flex-direction:column}
-  .pg{flex:1;display:grid;grid-template-columns:minmax(0,1fr) var(--info-col-w);column-gap:var(--s-7);margin:calc(-1 * var(--s-6)) calc(-1 * var(--gutter)) 0 0}
+  .pg{flex:1;display:grid;grid-template-columns:minmax(0,1fr) var(--info-col-w);margin:calc(-1 * var(--s-6)) calc(-1 * var(--gutter)) 0 0}
   /* sections (albums, proches, même scène) : même hauteur allouée entre le bandeau et le pied de page ; une section
      plus longue garde sa hauteur, les autres se partagent le reste */
-  .pg-main{padding:var(--s-6) 0 var(--s-9)}
-  .pg-main:has(>.art-s){display:flex;flex-direction:column}
+  /* écart avec la colonne d'informations dans la marge droite du contenu : la barre de défilement de la fiche artiste
+     touche la colonne */
+  .pg-main{padding:var(--s-6) var(--s-6) var(--s-9) 0}
+  /* fiche artiste : la page ne défile pas ; la partie albums et artistes proches tient entre le bandeau et le pied de
+     page et défile seule (barre à elle) quand on déplie une liste ; élargie à gauche du retrait des titres, que le
+     défilement couperait sinon */
+  .pg-main:has(>.art-s){display:flex;flex-direction:column;margin-left:var(--crumb-shift);padding:var(--s-6) var(--s-6) var(--s-5) calc(-1 * var(--crumb-shift));height:calc(var(--viewport-h) - var(--header-h) - var(--band-h) - var(--foot-h));overflow-y:auto}
   .art-s{flex:1 1 0}
   .ph-line{position:sticky;top:var(--header-h);z-index:var(--z-sticky)}
   /* bloc collant sous l'en-tête et le filet : au moins le haut de l'écran moins l'en-tête, le bandeau et le pied de page
