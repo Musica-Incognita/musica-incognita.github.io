@@ -75,7 +75,7 @@
   --icon-xs:14px;--icon-sm:16px;--icon-md:20px;--icon-lg:24px;--icon-xl:28px;
   --check-xs:12px;--check-sm:14px;--check-md:16px;--check-lg:20px;--check-xl:24px;
   --control-h:var(--ctl-h-md);--control-h-lg:var(--ctl-h-lg);--icon:var(--icon-md);--logo-size:56px;--t-brand:30px;--check:var(--check-md);
-  --header-h:80px;--side-w:260px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--set-w:288px;--rk-pos-w:30em;--rk-pos-lines:3;--wt-lines:2;--rk-bleed:calc(var(--gutter) / -2);--gutter:clamp(16px,3vw,40px);
+  --header-h:80px;--side-w:260px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--info-col-w:380px;--set-w:288px;--rk-pos-w:30em;--rk-pos-lines:3;--wt-lines:2;--rk-bleed:calc(var(--gutter) / -2);--gutter:clamp(16px,3vw,40px);
   --search-w:720px;--col-min:340px;--text-w:72ch;--label-w:40%;--menu-h:280px;--sugg-h:60vh;--drawer-w:min(330px,86vw);
   --hero-pad:clamp(var(--s-6),3.5vw,var(--s-9));--chev:6px;--chev-gap:5px;--chev-bw:1.6px;--chev-rot:45deg;--clip-lines:2;--inline-ico-shift:-.14em;--star-shift:-.22em;--inline-ico-size:1em;--viewport-h:100vh;
   --dur:.2s;--dur-side:.3s;--ease-side:cubic-bezier(.2,.7,.2,1);
@@ -400,6 +400,12 @@ table.rk .eq{display:block;font:var(--fw-regular) var(--t-xs) var(--txt);color:v
 .infobox .hd{padding:var(--s-3) var(--s-4) var(--s-1);background:none;font-size:var(--t-sm);font-weight:var(--fw-semibold);color:var(--mut);text-align:left}
 .infobox tr:has(.hd)+tr>*{border-top:0}
 .infobox td[colspan]{padding-left:var(--s-4)}
+/* fiche artiste : contenu à gauche, informations générales en colonne à droite, du bandeau au pied de page, collée
+   au bord droit (sur mobile : encadré au-dessus des albums) */
+.art{display:flex;flex-direction:column}
+.art-info{order:-1}
+.art-info .infobox{font-size:var(--t-body)}
+.art-c>h3:first-child{margin-top:0}
 /* ---------- carte générique : bande de titre à l'aplat de la famille, corps sur fond --box (modèle de l'infobox) ---------- */
 .card{overflow:hidden;border:var(--bw) solid var(--line);border-radius:var(--k-r,var(--r-md));background:var(--box)}
 .card>.card-h{margin:0;padding:var(--k-py,var(--s-3)) var(--k-px,var(--s-4));background:var(--fs);color:var(--on-fs);font:var(--fw-bold) var(--k-fs,var(--t-md))/var(--lh-snug) var(--disp);letter-spacing:var(--tr-title)}
@@ -541,6 +547,17 @@ ol.al.plain li::before{content:none}
 /* ordinateur : bouton de la colonne des filtres en haut à droite (flèche vers l'extérieur : replier) ; repliée, la
    colonne devient un rail qui ne garde que ce bouton (menu : déplier). Largeur animée par src/app.js */
 @media (min-width:801px){
+  main>div.w:has(>.art){display:flex;flex-direction:column}
+  .art{flex:1;display:grid;grid-template-columns:minmax(0,1fr) var(--info-col-w);column-gap:var(--s-7);margin:calc(-1 * var(--s-6)) calc(-1 * var(--gutter)) 0 0}
+  .art-c{padding:var(--s-6) 0 var(--s-9)}
+  .art-info{order:0;background:var(--box);border-left:var(--bw) solid var(--line)}
+  .art-info .infobox{float:none;width:100%;margin:0;border:0;border-radius:0;background:none}
+  .art-info .infobox caption{padding:var(--s-4) var(--s-5);border-radius:0;font-size:var(--t-lg)}
+  .art-info .infobox th{padding:var(--s-3) var(--s-2) var(--s-3) var(--s-5)}
+  .art-info .infobox td{padding:var(--s-3) var(--s-5) var(--s-3) var(--s-2)}
+  .art-info .infobox tr:last-child>*{border-bottom:var(--bw) solid var(--line)}
+  /* pied collé à la colonne ; son filet va jusqu'au bord droit, signature centrée comme ailleurs */
+  main:has(.art)>.foot{margin-top:0;margin-right:0;padding-right:var(--gutter)}
   .side-head{display:flex;flex:none;align-items:center;justify-content:space-between;margin:calc(-1 * var(--s-2)) calc(-1 * var(--s-3)) var(--s-3) 0}
   .side-head b{font:var(--fw-bold) var(--t-md)/var(--lh-none) var(--disp);color:var(--fg)}
   #burger .i-open,body.side-off #burger .i-close{display:none}

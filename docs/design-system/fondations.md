@@ -258,7 +258,8 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--check` | 16 px (`--check-md`) | 20 px (`--check-lg`) | Cases à cocher |
 | `--header-h` | 80 px | (hauteur automatique) | Hauteur de l'en-tête |
 | `--side-w` | 260 px | (tiroir) | Largeur de la colonne des filtres |
-| `--infobox-w` | 300 px | 100 % | Largeur de l'infobox |
+| `--infobox-w` | 300 px | 100 % | Largeur de l'infobox (sous-genre) |
+| `--info-col-w` | 380 px | 100 % | Colonne des informations générales de la fiche artiste |
 | `--set-w` | 288 px | 288 px | Menu « Paramètres », même largeur dans toutes les langues (la plus longue, l'espagnol, sur une ligne par réglage) |
 | `--rk-pos-w` | 30 em | (cartes) | Colonne « Positions dans les classements » du classement agrégé |
 | `--rk-pos-lines` | 3 | (cartes) | Hauteur minimale d'une ligne du classement agrégé, en lignes de positions |

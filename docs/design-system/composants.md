@@ -260,6 +260,11 @@ Variantes :
 - Sous-titres de section `.hd` (« Sous-genres voisins ») : `--t-sm` 600 `--mut`.
 - Contenu (fiche artiste) : article Wikipédia (en premier, s'il existe), origine (drapeau), type, composition (icône),
   date, genres, famille.
+- Fiche artiste : l'infobox remplit une colonne `.art-info` (`--info-col-w`, 380 px) à droite de `.art-c` (albums,
+  proches, même scène), du filet du bandeau au pied de page, collée au bord droit : fond `--box`, filet gauche `--line`,
+  sans bordure ni rayon, texte `--t-body`, légende `--t-lg`, cellules en `--s-3` / `--s-5`. Le pied de page la touche
+  (sans marge haute) et son filet va jusqu'au bord droit. Sur mobile : encadré pleine largeur au-dessus des albums
+  (`order:-1`), en `--t-body`.
 
 ## Listes d'albums numérotées `ol.al`
 - Une ligne par album, filet bas `--line`, retrait gauche `--s-7`.

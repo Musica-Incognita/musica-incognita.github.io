@@ -771,19 +771,22 @@ function artistPage(id) {
   const start = ed.length ? ed : chA.slice(0, 3), more = ed.length ? chA : chA.slice(3);
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › <a href="#/family/${s0.family}">${esc(F[s0.family].name)}</a> › ${sLink(s0.id)} › ${esc(a.name)}</div>
   <h2>${esc(a.name)}</h2>
-  <table class="infobox"><caption>${T('artist.general_information')}</caption>
-   ${wikiRow(a)}
-   <tr><th>${T('common.origin')}</th><td>${countryF(a.country)}</td></tr>
-   ${a.type ? `<tr><th>${T('artist.type')}</th><td>${typeName(a.type)}</td></tr>` : ''}
-   <tr><th>${T('common.composition')}</th><td>${compSym(a)} ${compTitle(a)}</td></tr>
-   ${a.begin ? `<tr><th>${a.type === 'Person' ? T('artist.born') : T('artist.active_since')}</th><td>${a.begin}</td></tr>` : ''}
-   <tr><th>${T('artist.genres')}</th><td>${a.subs.map(sLink).join('<br>')}</td></tr>
-   <tr><th>${fams.length > 1 ? T('artist.families') : T('common.family')}</th><td>${fams.map(x => `<a href="#/family/${x}">${esc(F[x].name)}</a>`).join(', ')}</td></tr>
-  </table>
+  <div class="art"><div class="art-c">
   <h3>${T('artist.where_to_start')}</h3>
   <ol class="al">${start.concat(more).map(albLi).join('')}</ol>
   ${near.length ? `<h3>${T('artist.related_artists')}</h3>${inl(near.map(x => `${aLink(x.a)} <small title="${esc(x.why.split('').map(w => WHY()[w]).join(' + '))}">(${esc(S[x.a.subs[0]].name)})</small>`))}` : ''}
-  ${scene.length ? `<h3>${T('artist.same_scene')}</h3>${inl(scene.map(x => `${aLink(x.a)} <small>(${esc(country(x.a.country))})</small>`))}` : ''}`;
+  ${scene.length ? `<h3>${T('artist.same_scene')}</h3>${inl(scene.map(x => `${aLink(x.a)} <small>(${esc(country(x.a.country))})</small>`))}` : ''}</div>
+  <div class="art-info">
+  <table class="infobox"><caption>${T('artist.general_information')}</caption>
+    ${wikiRow(a)}
+    <tr><th>${T('common.origin')}</th><td>${countryF(a.country)}</td></tr>
+    ${a.type ? `<tr><th>${T('artist.type')}</th><td>${typeName(a.type)}</td></tr>` : ''}
+    <tr><th>${T('common.composition')}</th><td>${compSym(a)} ${compTitle(a)}</td></tr>
+    ${a.begin ? `<tr><th>${a.type === 'Person' ? T('artist.born') : T('artist.active_since')}</th><td>${a.begin}</td></tr>` : ''}
+    <tr><th>${T('artist.genres')}</th><td>${a.subs.map(sLink).join('<br>')}</td></tr>
+    <tr><th>${fams.length > 1 ? T('artist.families') : T('common.family')}</th><td>${fams.map(x => `<a href="#/family/${x}">${esc(F[x].name)}</a>`).join(', ')}</td></tr>
+   </table>
+  </div></div>`;
 }
 
 // article Wikipédia (Wikidata, par l'identifiant MusicBrainz ; build.py wiki_links()) : dans la langue choisie, sinon
