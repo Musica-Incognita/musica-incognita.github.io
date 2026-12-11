@@ -193,7 +193,7 @@
   "other": "styles"
  },
  "home.intro": "A database to get to grips with styles and artists that are new to you: for each subgenre, the essentials and the album to start with, then related artists and neighbouring scenes.",
- "home.note": "<b>A selection, not a catalogue:</b> the database is not exhaustive. The great classics are in the <a href=\"#/classements\">aggregate album ranking</a>.",
+ "home.note": "<b>A selection, not a catalogue:</b> the database is not exhaustive. The great classics are in the <a href=\"#/ranking\">aggregate album ranking</a>.",
  "home.tagline": "Listen to what you don’t know yet.",
  "listen.ask": "Ask each time",
  "listen.choose": "Choose a streaming service",

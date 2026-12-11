@@ -187,7 +187,7 @@ readFilters();
 function saveUrl() {
   const u = new URLSearchParams(); if (new URLSearchParams(location.search).has('lang')) u.set('lang', LANG);
   for (const k in st) { const v = Array.isArray(st[k]) ? st[k].join(',') : st[k]; if (v) u.set(k, v); }
-  if (chartPage && route().startsWith('#/classements')) u.set('page', chartPage + 1);
+  if (chartPage && route().startsWith('#/ranking')) u.set('page', chartPage + 1);
   // virgules gardées telles quelles (sex=f,x plutôt que sex=f%2Cx) : liens partagés lisibles
   const q = u.toString().replace(/%2C/g, ','); try { history.replaceState(null, '', location.pathname + (q ? '?' + q : '') + location.hash); } catch (e) { /* cadre isolé : l'URL ne peut pas être modifiée */ }
 }
@@ -810,8 +810,8 @@ function render() {
   if (kind === 'a') html = artistPage(key);
   else if (kind === 'g') html = subPage(key);
   else if (kind === 'f') html = famPage(key);
-  else if (h.startsWith('#/classements')) html = chartsPage();
-  else if (h.startsWith('#/a-propos')) html = aboutPage();
+  else if (h.startsWith('#/ranking')) html = chartsPage();
+  else if (h.startsWith('#/about')) html = aboutPage();
   else if (h === '#/api') html = apiPage();
   else if (h === '#/map') html = mapPage();
   else if (h === '#/') html = home();
@@ -828,13 +828,13 @@ function render() {
   setFam($('#main'), fam);
   // titre de l'onglet : nom de la page affichée
   const ttl = kind ? ({ a: A, g: S, f: F }[kind][key]?.name || T('page.not_found'))
-    : h.startsWith('#/classements') ? T('common.album_ranking')
-    : h.startsWith('#/a-propos') ? T('common.about') : h === '#/api' ? 'API' : h === '#/map' ? T('common.world_map')
+    : h.startsWith('#/ranking') ? T('common.album_ranking')
+    : h.startsWith('#/about') ? T('common.about') : h === '#/api' ? 'API' : h === '#/map' ? T('common.world_map')
     : h !== '#/' ? T('page.not_found')
     : anyFilter() ? T('common.filtered_search') : null;
   document.title = (ttl ? ttl + ' - ' : '') + 'Musica Incognita';
   // pied de page : signature, puis liens gris vers les pages annexes et le dépôt, séparés par des barres
-  const footL = [['#/a-propos', T('common.about')], ['#/classements', T('common.album_ranking')], ['#/map', T('common.map')], ['#/api', 'API']]
+  const footL = [['#/about', T('common.about')], ['#/ranking', T('common.album_ranking')], ['#/map', T('common.map')], ['#/api', 'API']]
     .map(([u, t]) => `<a href="${u}">${t}</a>`).concat(ext(REPO, 'GitHub'));
   // pied hors de .w : main est une colonne dont .w s'étire, le pied reste en bas d'une page courte
   $('#main').innerHTML = '<div class="w">' + banner + html + `</div><footer class="foot"><div>Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div>
@@ -853,7 +853,7 @@ function render() {
   if (h === '#/map') mountMap();
   rowsObs.disconnect(); w.querySelectorAll('[data-rows]').forEach(c => rowsObs.observe(c));  // premier appel immédiat : rowsClip
   fillSelects(); tree(); saveUrl(); fixLinks($('#main')); fixLinks($('#tree'));
-  $('#rank').classList.toggle('on', h.startsWith('#/classements'));
+  $('#rank').classList.toggle('on', h.startsWith('#/ranking'));
   $('#mapbtn').classList.toggle('on', h === '#/map');
   // libellés des colonnes, affichés devant chaque cellule quand les tableaux passent en fiches (mobile)
   document.querySelectorAll('#main table.wt').forEach(t => { if (t.rows[1]?.cells[0]?.dataset.l !== undefined) return; const hd = [...t.rows[0].cells].map(c => c.textContent);

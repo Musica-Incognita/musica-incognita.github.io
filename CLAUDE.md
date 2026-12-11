@@ -19,7 +19,7 @@ Mettre ces documents à jour avec le code.
   langue chacun), `404.html` (depuis
   `src/404.html`, chemins absolus) et le catalogue `docs/design-system/catalogue.html` (`scripts/catalogue.py`).
   `src/index.html` est le gabarit de toutes les pages : `pages()` dans `build.py` écrit une page par adresse
-  (accueil, `/f/<famille>/`, `/g/<sous-genre>/`, `/a/<artiste>/`, `/classements/`, `/map/`, `/a-propos/`, `/api/` : environ 4 800)
+  (accueil, `/f/<famille>/`, `/g/<sous-genre>/`, `/a/<artiste>/`, `/ranking/`, `/map/`, `/about/`, `/api/` : environ 4 800)
   avec titre, description et image d'aperçu dans la langue par défaut, l'anglais (marqueurs `__TITLE__`, `__OGTITLE__`, `__DESC__`, `__URL__`,
   `__IMAGE__`, `__IMAGEALT__` ; chemins absolus partout), plus `robots.txt`.
   Pas d'indexation par les moteurs de recherche (choix de l'utilisateur) : `robots.txt` exclut leurs robots
@@ -81,7 +81,7 @@ ne pas oublier :
 ## Interface
 
 - JS vanilla. Le code raisonne sur des routes `#/`, `#/f/<famille>`, `#/g/<sous-genre>`, `#/a/<artiste>`,
-  `#/classements`, `#/map`, `#/a-propos`, `#/api` (`route()`), et écrit ses liens ainsi. L'adresse visible est un vrai chemin
+  `#/ranking`, `#/map`, `#/about`, `#/api` (`route()`), et écrit ses liens ainsi. L'adresse visible est un vrai chemin
   (`/a/<artiste>/`) : `fixLinks()` réécrit les liens, `go()` navigue par l'historique sans recharger, un ancien lien
   en `#/…` est converti. Toujours naviguer avec `go()`, jamais `location.hash`.
   Filtres dans la query string (`country`, `sex`, `dec`, `sty` = sous-genres, `canon`), relus par `readFilters()` au
@@ -108,7 +108,7 @@ ne pas oublier :
   (à relancer après un changement du logo, des polices ou des chiffres clés : `make.py images`). `og.py` enregistre les
   chiffres dessinés dans `data/og-figures.json` ; `check.py` échoue en local s'ils ne sont plus ceux de la base
   (simple avertissement en CI). Titre d'onglet par page dans `render()`.
-- Page « À propos » (`#/a-propos`, `aboutPage()`) : sources, adresses des classements (`CHART_URL` dans `build.py`,
+- Page « À propos » (`#/about`, `aboutPage()`) : sources, adresses des classements (`CHART_URL` dans `build.py`,
   une entrée par classement de `CHART_LISTS`), licences. Licences du dépôt : `LICENSE` (MIT, code)
   et `LICENSE-DATA.md` (CC BY 4.0, contenu éditorial).
 - Polices Archivo et Inter auto-hébergées, plus Righteous pour le seul nom du site (`--brand-font`, réduite aux lettres

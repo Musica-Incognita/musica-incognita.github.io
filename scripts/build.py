@@ -253,6 +253,8 @@ ROUTE_ALIASES = {
     "#/a/the-magnetic-fields": "#/a/magnetic-fields",  # idem
     "#/a/the-modern-jazz-quartet": "#/a/modern-jazz-quartet",  # idem
     "#/g/pop-rave-russes": "#/f/musiques-d-europe",  # sous-genre retiré : t.A.T.u., Little Big, Pussy Riot séparés (2026-12)
+    "#/classements": "#/ranking",  # adresses des pages en anglais, comme /map/ et /api/ (2026-12)
+    "#/a-propos": "#/about",
 }
 SALES_LISTS = {"Ventes"}  # classements de ventes, pas de critique : hors des « albums les plus cités par la critique »
 
@@ -762,7 +764,7 @@ def pages(db):
         rel = names([x if isinstance(x, str) else x[0] for x in a.get("sim", [])])
         out.append(dict(route=f"#/a/{a['id']}", title=a["name"], img=image(S[a["subs"][0]]["family"]),
                         desc=clip(f"{where}. Start with: {albums}." + (f" Related: {rel}." if rel else ""), 220)))
-    out.append(dict(route="#/classements", title="Album ranking", img=image(),
+    out.append(dict(route="#/ranking", title="Album ranking", img=image(),
                     desc=clip(f"The {len(db['charts']['albums']):,} albums most cited by {len(db['charts']['lists'])} published "
                               f"album rankings, in one ranking: {', '.join(publishers())}, best-selling albums.", 220)))
     out.append(dict(route="#/map", title="World map", img=image(),
@@ -771,7 +773,7 @@ def pages(db):
     out.append(dict(route="#/api", title="API", img=image(),
                     desc=f"Read-only JSON API of Musica Incognita: {st['subgenres']} subgenres and {st['artists']:,} "
                          f"artists with their albums and rankings, as static files."))
-    out.append(dict(route="#/a-propos", title="About", img=image(),
+    out.append(dict(route="#/about", title="About", img=image(),
                     desc=f"Sources, licenses and data updates of Musica Incognita, a personal selection of "
                          f"{st['subgenres']} subgenres and {st['artists']:,} artists."))
     for p in out:

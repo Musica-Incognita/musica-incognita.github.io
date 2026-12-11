@@ -55,7 +55,7 @@ Capture : [web-sous-genre.png](captures/web-sous-genre.png), [mobile-sous-genre.
 Capture : [web-artiste.png](captures/web-artiste.png), [web-artiste-sombre.png](captures/web-artiste-sombre.png),
 [mobile-artiste.png](captures/mobile-artiste.png).
 
-## Classement agrégé `#/classements`
+## Classement agrégé `#/ranking`
 1. Bandeau `.ph` : fil d'Ariane, « Classement agrégé des albums », phrase « Les 1000 albums les plus cités par 17
    classements » listant les classements utilisés.
 2. Tableau `table.rk` : rang, album (titre, année), artiste (lien dans la couleur de sa famille, `td[data-fam]`), positions dans les classements, liens d'écoute dans une
@@ -91,7 +91,7 @@ Capture : [web-classement.png](captures/web-classement.png), [mobile-classement.
    data-fit`, recalculé quand la largeur change). Avec des pays : pour chacun, ses artistes en pastilles sur trois
    rangées puis « Afficher les N autres » (`data-rows="3"`).
 
-## À propos `#/a-propos`
+## À propos `#/about`
 1. Bandeau `.ph` : fil d'Ariane, « À propos » (sans sous-titre). Introduction `.lead.wide`
    sur toute la largeur.
 2. Paragraphe `p.lead` présentant le projet (chiffres tirés de la base).

@@ -24,9 +24,9 @@ class Interface(PageTest):
 
     def test_langue_de_l_adresse_tenue_a_jour(self):
         p = self.page
-        self.open("/classements/?lang=fr")
+        self.open("/ranking/?lang=fr")
         self.choose_lang("en")
-        expect(p).to_have_url(re.compile(r"/classements/\?lang=en$"))
+        expect(p).to_have_url(re.compile(r"/ranking/\?lang=en$"))
         expect(p).to_have_title("Album ranking - Musica Incognita")
 
     def test_theme_choisi_et_barre_du_navigateur(self):
@@ -66,7 +66,7 @@ class Interface(PageTest):
 
     def test_bandeau_aux_couleurs_de_l_accueil_sauf_familles(self):
         p = self.page
-        for path, fam in (("/classements/", False), ("/map/", False), ("/a-propos/", False), ("/f/rock/", True),
+        for path, fam in (("/ranking/", False), ("/map/", False), ("/about/", False), ("/f/rock/", True),
                           ("/g/british-invasion/", True), ("/a/the-beatles/", True)):
             self.open(path + "?lang=fr")
             self.assertEqual(p.locator(".ph").evaluate("e => e.classList.contains('fam')"), fam, path)
@@ -99,7 +99,7 @@ class Interface(PageTest):
         btn.click()
         expect(p.locator("#setver")).to_have_text(re.compile(r"^Version \d+\.\d+\.\d+$"))
         p.click("#setmenu a")
-        expect(p).to_have_url(re.compile(r"/a-propos/"))
+        expect(p).to_have_url(re.compile(r"/about/"))
         expect(menu).to_be_hidden()
         # au clavier : Entrée l'ouvre et met le focus sur le réglage actif
         btn.focus()
@@ -180,8 +180,8 @@ class Interface(PageTest):
         expect(p.locator("#fCountry")).to_be_visible()
 
     def test_titres_d_onglet(self):
-        for path, title in (("/?lang=fr", "Musica Incognita"), ("/classements/?lang=fr", "Classement des albums - Musica Incognita"),
-                            ("/a-propos/?lang=fr", "À propos - Musica Incognita"), ("/api/?lang=en", "API - Musica Incognita"),
+        for path, title in (("/?lang=fr", "Musica Incognita"), ("/ranking/?lang=fr", "Classement des albums - Musica Incognita"),
+                            ("/about/?lang=fr", "À propos - Musica Incognita"), ("/api/?lang=en", "API - Musica Incognita"),
                             ("/f/rock/?lang=en", "Rock - Musica Incognita"), ("/?lang=en&sex=n", "Filtered search - Musica Incognita")):
             with self.subTest(path=path):
                 self.open(path)

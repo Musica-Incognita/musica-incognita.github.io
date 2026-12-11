@@ -40,19 +40,19 @@ ALLOWED = {"0", "1", "-1", "1fr", "100%", "50%", "-50%", "1%", "-105%", "4"}
 ALLOWED_PROPS = {"grid-area", "unicode-range"}
 
 DOM_ROUTES = ["/?lang=fr", "/f/rock/?lang=en", "/g/british-invasion/?lang=fr", "/a/the-beatles/?lang=fr",
-              "/classements/?lang=en", "/?lang=fr&country=FR&dec=1970", "/a/goldie/?lang=fr&sty=jungle",
-              "/a-propos/?lang=en", "/api/?lang=fr"]
+              "/ranking/?lang=en", "/?lang=fr&country=FR&dec=1970", "/a/goldie/?lang=fr&sty=jungle",
+              "/about/?lang=en", "/api/?lang=fr"]
 SHOTS = [("1400,1000", "", "/a/the-beatles/?lang=fr"), ("1400,1000", "", "/?lang=fr"),
          ("1400,1000", "--force-dark-mode", "/?lang=fr"), ("1400,1000", "--force-dark-mode", "/g/british-invasion/?lang=fr"),
-         ("1400,1000", "", "/classements/?lang=fr"), ("1400,1000", "", "/f/rock/?lang=fr&country=FR"),
-         ("1400,1000", "", "/a-propos/?lang=en"), ("1400,1000", "", "/api/?lang=en"), ("400,1000", "", "/a/the-beatles/?lang=fr"),
-         ("400,1000", "--force-dark-mode", "/classements/?lang=fr")]
+         ("1400,1000", "", "/ranking/?lang=fr"), ("1400,1000", "", "/f/rock/?lang=fr&country=FR"),
+         ("1400,1000", "", "/about/?lang=en"), ("1400,1000", "", "/api/?lang=en"), ("400,1000", "", "/a/the-beatles/?lang=fr"),
+         ("400,1000", "--force-dark-mode", "/ranking/?lang=fr")]
 # adresses à risque : paramètres inconnus ou forgés, identifiants absents ou mal encodés. Chaque page doit s'afficher
 # sans erreur JavaScript, et aucune valeur de l'URL ne doit arriver telle quelle dans la page. Une adresse inconnue
 # reçoit 404.html du serveur : les identifiants inconnus passent donc par d'anciens liens en #/…, que l'accueil
 # convertit et que l'application traite (« Page introuvable »).
 XSS = "<img src=x onerror=document.title='XSS'>"
-ROBUST_ROUTES = ["/?sty=inconnu", "/?sex=q&country=ZZ&canon=x", "/classements/?dec=1975,abc", f"/?dec={XSS}",
+ROBUST_ROUTES = ["/?sty=inconnu", "/?sex=q&country=ZZ&canon=x", "/ranking/?dec=1975,abc", f"/?dec={XSS}",
                  f"/?country={XSS}&sty={XSS}", "/#/a/inconnu", "/#/g/inconnu", "/#/f/inconnu", "/#/a/%E0", "/#/g/%",
                  "/#/inconnu", "/?lang=en&sty=jungle&dec=1990&sex=f,x#/r", "/#/a/the-beatles", "/f/bass-music-uk/",
                  "/a/knaan/", "/#/a/constructor", "/#/g/toString", "/#/f/__proto__", "/?sty=constructor&country=toString"]
@@ -163,8 +163,9 @@ def data_checks():
         no_en += [f"{f.stem}: {l['id']}" for l in db["charts"]["lists"] if l["id"] not in tr["charts"]
                   and re.search(r"\b(des|vote|ventes|lecteurs|siècle|meilleures)\b", l["name"] + " " + l["short"], re.I)]
     print(f"  traductions manquantes (pays, classements) : {', '.join(no_en) or 'aucune'}")
-    bad = [r for r in db.get("alias", {}).values() if not re.match(r"#/(a|g|f)/", r)
-           or r.split("/", 3)[2] not in {"a": arts, "g": {s["id"] for s in db["subgenres"]}, "f": {f["id"] for f in db["families"]}}[r[2]]]
+    pages = {"#/ranking", "#/about", "#/map", "#/api"}  # pages sans identifiant
+    bad = [r for r in db.get("alias", {}).values() if r not in pages and (not re.match(r"#/(a|g|f)/", r)
+           or r.split("/", 3)[2] not in {"a": arts, "g": {s["id"] for s in db["subgenres"]}, "f": {f["id"] for f in db["families"]}}[r[2]])]
     print(f"  anciennes adresses menant à une page inexistante : {', '.join(bad) or 'aucune'}")
     return not (miss or empty or absent or no_en or bad)
 
@@ -278,7 +279,7 @@ def file_checks(site):
     if site != ROOT and db.exists():  # pages par adresse (depuis la réorganisation en _site/)
         d = json.loads(db.read_text(encoding="utf-8"))
         want = {""} | {f"f/{x['id']}" for x in d["families"]} | {f"g/{x['id']}" for x in d["subgenres"]} \
-            | {f"a/{x['id']}" for x in d["artists"]} | {"classements", "a-propos", "api"}
+            | {f"a/{x['id']}" for x in d["artists"]} | {"ranking", "about", "map", "api"}
         bad = [f"/{w}/ absente" for w in sorted(want) if not (site / w / "index.html").exists()]
         for w in sorted(want):
             f = site / w / "index.html"

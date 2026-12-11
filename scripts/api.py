@@ -29,6 +29,11 @@ def alias_path(route):
     return f"{KINDS[k]}/{i}.json"
 
 
+def resource_aliases(db):
+    """Anciennes ressources -> nouvelles. Une ancienne adresse de page (#/classements -> #/ranking) n'a pas de ressource."""
+    return {alias_path(old): alias_path(new) for old, new in db.get("alias", {}).items() if new.split("/")[1] in KINDS}
+
+
 def build_api(db, site_url):
     """Ressources de l'API : {chemin relatif à /api/ : objet JSON}."""
     # textes traduits : une clé par langue des données (« fr », langue des seeds, puis data/i18n/<code>.json), traduction
@@ -115,7 +120,7 @@ def build_api(db, site_url):
                       for s in db["subgenres"]],
         "artists": [art_short(a) for a in db["artists"]],
         "countries": [country(c) for c in sorted({a["country"] for a in db["artists"]})],
-        "aliases": {alias_path(old): alias_path(new) for old, new in db.get("alias", {}).items()},
+        "aliases": resource_aliases(db),
         "charts": "charts.json",
     }
     return out
@@ -128,6 +133,6 @@ def write(dest, db, site_url):
         p = Path(dest) / path
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    for old, new in db.get("alias", {}).items():  # même type ou non (sous-genre retiré -> sa famille)
-        (Path(dest) / alias_path(old)).write_bytes((Path(dest) / alias_path(new)).read_bytes())
+    for old, new in resource_aliases(db).items():  # même type ou non (sous-genre retiré -> sa famille)
+        (Path(dest) / old).write_bytes((Path(dest) / new).read_bytes())
     return len(files)

@@ -193,7 +193,7 @@
   "other": "styles"
  },
  "home.intro": "Une base de données pour appréhender des styles et des artistes nouveaux pour toi : pour chaque sous‑genre, les incontournables et l’album par lequel commencer, puis des artistes proches et des scènes voisines.",
- "home.note": "<b>Une sélection, pas un catalogue :</b> la base n’est pas exhaustive. Les grands classiques sont dans le <a href=\"#/classements\">classement agrégé des albums</a>.",
+ "home.note": "<b>Une sélection, pas un catalogue :</b> la base n’est pas exhaustive. Les grands classiques sont dans le <a href=\"#/ranking\">classement agrégé des albums</a>.",
  "home.tagline": "Écoute ce que tu ne connais pas encore.",
  "listen.ask": "Au choix",
  "listen.choose": "Choisir le service d’écoute",

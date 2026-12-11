@@ -42,6 +42,12 @@ class TestApi(unittest.TestCase):
             self.assertIn(new, self.files, old)
             self.assertNotIn(old, self.files)
 
+    def test_page_aliases_have_no_resource(self):
+        # une ancienne adresse de page (#/classements -> #/ranking) n'est pas une ressource : ignorée, sans erreur
+        db = dict(self.db, alias={"#/classements": "#/ranking", "#/a/x-old": "#/a/" + self.db["artists"][0]["id"]})
+        aliases = api.build_api(db, "https://example.org")["index.json"]["aliases"]
+        self.assertEqual(list(aliases), ["artists/x-old.json"])
+
     def test_bilingual_names(self):
         for path, o in self.files.items():
             if path.startswith(("subgenres/", "families/")):

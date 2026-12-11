@@ -193,7 +193,7 @@
   "other": "estilos"
  },
  "home.intro": "Una base de datos para adentrarse en estilos y artistas nuevos para ti: para cada subgénero, lo esencial y el álbum por el que empezar, y después artistas relacionados y escenas vecinas.",
- "home.note": "<b>Una selección, no un catálogo:</b> la base no es exhaustiva. Los grandes clásicos están en la <a href=\"#/classements\">clasificación agregada de álbumes</a>.",
+ "home.note": "<b>Una selección, no un catálogo:</b> la base no es exhaustiva. Los grandes clásicos están en la <a href=\"#/ranking\">clasificación agregada de álbumes</a>.",
  "home.tagline": "Escucha lo que aún no conoces.",
  "listen.ask": "Preguntar",
  "listen.choose": "Elegir el servicio de streaming",

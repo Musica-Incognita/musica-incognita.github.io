@@ -45,7 +45,7 @@ class Navigation(PageTest):
         nav = p.locator("#main .foot-nav")
         expect(nav.locator("a", has_text="GitHub")).to_have_attribute("href", re.compile(r"^https://github\.com/"))
         nav.get_by_text("À propos").click()
-        expect(p).to_have_url(re.compile(r"/a-propos/\?lang=fr$"))
+        expect(p).to_have_url(re.compile(r"/about/\?lang=fr$"))
         expect(self.h2()).to_have_text("À propos")
 
     def test_page_ouverte_directement(self):
@@ -72,6 +72,17 @@ class Navigation(PageTest):
         self.open("/a/big-brother-the-holding-company/?lang=fr&sex=x")
         expect(self.page).to_have_url(re.compile(r"/a/big-brother-and-the-holding-company/\?lang=fr&sex=x$"))
         expect(self.h2()).to_have_text("Big Brother and the Holding Company")
+
+    def test_anciennes_adresses_en_francais(self):
+        # /classements/ et /a-propos/ devenues /ranking/ et /about/ (2026-12) : liens partagés redirigés, filtres gardés
+        for old, new, titre in (("/classements/?lang=fr&dec=1970&page=2", r"/ranking/\?lang=fr&dec=1970&page=2$", "Classement des albums"),
+                                ("/a-propos/?lang=en", r"/about/\?lang=en$", "About"), ("/?lang=fr#/classements", r"/ranking/\?lang=fr$", None)):
+            with self.subTest(old=old):
+                r = self.page.goto(self.base + old)
+                self.assertEqual(r.status, 200)
+                expect(self.page).to_have_url(re.compile(new))
+                if titre:
+                    expect(self.page).to_have_title(f"{titre} - Musica Incognita")
 
     def test_ancienne_recherche_filtree(self):
         self.open("/?lang=en&sty=jungle#/r")

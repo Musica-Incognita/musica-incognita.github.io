@@ -252,8 +252,9 @@ class TestTables(unittest.TestCase):
 
     def test_route_aliases(self):
         for old, new in build.ROUTE_ALIASES.items():
-            self.assertRegex(old, r"^#/[afg]/[a-z0-9-]+$")
-            self.assertRegex(new, r"^#/[afg]/[a-z0-9-]+$")
+            # fiche (artiste, sous-genre, famille) ou page sans identifiant (/classements/ -> /ranking/)
+            self.assertRegex(old, r"^#/([afg]/)?[a-z0-9-]+$")
+            self.assertRegex(new, r"^#/([afg]/)?[a-z0-9-]+$")
             self.assertNotIn(new, build.ROUTE_ALIASES)  # pas de chaîne d'alias
 
 
@@ -337,7 +338,7 @@ class Pages(unittest.TestCase):
 
     def test_classement_sans_regle_perimee(self):
         # régression : « cited in at least two rankings », faux depuis le classement à 1 000 albums
-        d = self.desc["#/classements"]
+        d = self.desc["#/ranking"]
         self.assertNotIn("at least two", d)
         self.assertIn(f"{len(self.db['charts']['albums']):,} albums", d)
         self.assertLessEqual(len(d), 220)
