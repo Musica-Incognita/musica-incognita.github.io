@@ -390,6 +390,17 @@ class Composition(unittest.TestCase):
         self.assertEqual(c("fx", {"type": "Person", "gender": "male"}), "fx")  # les seeds priment
 
 
+class Proches(unittest.TestCase):
+    def test_nom_avec_virgules_recolle(self):
+        # régression : « > Emerson, Lake & Palmer, Yes » était lu comme trois noms inconnus et Yes
+        seeds = ("# FAMILY Rock\n## Prog\nEmerson, Lake & Palmer | GB | m | Tarkus (1971)\nYes | GB | m | Fragile (1971)\n"
+                 "Asia | GB | m | Asia (1982) > Emerson, Lake & Palmer, Yes, Inconnu\n")
+        with Seeds(a=seeds) as ((_, _, artists, byname), _w):
+            w = []
+            self.assertEqual(build.seed_links(artists["asia"], byname, w.append), ["emerson-lake-palmer", "yes"])
+            self.assertEqual(w, ["proche inconnu « Inconnu » pour Asia"])
+
+
 class FusionMusicBrainz(unittest.TestCase):
     """merge_mb() : données MusicBrainz ajoutées à un artiste des seeds."""
 

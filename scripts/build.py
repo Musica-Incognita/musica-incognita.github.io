@@ -317,6 +317,22 @@ def merge_mb(a, m, disc, warn, checked=None, pinned=False):
     a["comp"] = composition(a["comp"], m if person else dict(m, type=a.get("type")), sure)
 
 
+def seed_links(a, byname, warn):
+    """Identifiants des proches écrits après « > » dans les seeds (a["seedSims"] : morceaux séparés par des virgules).
+    Un nom qui contient une virgule (« Emerson, Lake & Palmer ») est recollé : la plus longue suite de morceaux qui
+    forme un nom connu l'emporte. Un nom inconnu est signalé."""
+    p, i, out = a["seedSims"], 0, []
+    while i < len(p):
+        j = next((j for j in range(len(p), i, -1) if norm(", ".join(p[i:j])) in byname), None)
+        if j:
+            out.append(byname[norm(", ".join(p[i:j]))])
+            i = j
+        else:
+            warn(f"proche inconnu « {p[i]} » pour {a['name']}")
+            i += 1
+    return out
+
+
 def version_from_describe(s):
     """« v1.3.0-4-gb968bbf » (git describe --tags --long) -> « 1.3.4 » : majeure et mineure du dernier tag, correctif =
     nombre de commits depuis ce tag."""
@@ -930,10 +946,8 @@ def main():
         reasons[x][y].add(why); reasons[y][x].add(why)
 
     for a in artists.values():
-        for s in a["seedSims"]:
-            b = byname.get(norm(s))
-            if b: link(a["id"], b, 5, "e")
-            else: warn(f"proche inconnu « {s} » pour {a['name']}")
+        for b in seed_links(a, byname, warn):
+            link(a["id"], b, 5, "e")
     for s in subgenres:
         ids = s["artists"]
         for i, x in enumerate(ids):
