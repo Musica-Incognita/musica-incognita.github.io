@@ -207,7 +207,7 @@ depuis 2026-12 (l'historique reste dans git). Vagues successives :
 
 Chaque position vaut des points (1er = 1 point) ; l'album le mieux placé a la moyenne la plus basse. Une place dans
 le top 3 d'un classement compte trois fois dans la moyenne, une place de 4e à 10e deux fois. Les classements
-consacrés à un genre (Rolling Stone Metal et Hip-hop, Metal Hammer) pèsent moitié moins (`weight` dans `data/chart-lists.json`) : une
+consacrés à un genre ou à un pays (Rolling Stone Metal, Jazzwise, Rolling Stone Italia…) pèsent moitié moins (`weight` dans `data/chart-lists.json`) : une
 position y vaut le double de points, et la présence n'y compte que pour 0,5. Les albums d'un poids total d'au moins 2
 (par exemple deux classements généralistes) forment la tête du classement : à moyenne égale, le plus grand poids passe
 devant, puis les meilleures positions ; égalité parfaite = ex æquo. Les albums de poids moindre suivent, par poids
@@ -217,7 +217,10 @@ généraliste. Les filtres s'appliquent au classement.
 
 Ce calcul est documenté ici seulement : la page du classement n'affiche ni note ni explication, par choix éditorial.
 
-Plan de recherche de nouveaux classements (familles et langues peu couvertes) : `docs/classements-a-diversifier.md`.
+Un album cité par une seule liste de genre ou nationale (poids 0,5) n'entre pas dans les 1 000 albums : les
+albums d'une seule liste généraliste les remplissent déjà. Ces listes donnent surtout des badges sur les fiches.
+
+Couverture par famille et pistes de nouveaux classements : `docs/classements-a-diversifier.md`.
 
 ## Rapports de contrôle
 
@@ -259,6 +262,19 @@ Déplacer son bloc `##` (avec ses lignes) à sa place dans le fichier de l'autre
 change pas (elle vient de son nom).
 
 **Ajouter un classement**
+
+Critères (décisions de l'utilisateur, 2026-12-10) :
+
+- **Accès** : page publique lisible sans contourner de blocage (ni RateYourMusic, ni NPR, ni aucun site fermé aux
+  robots). Une page Wikipédia qui reproduit la liste est acceptée quand le site d'origine refuse les robots ; la
+  source citée reste le média d'origine.
+- **Source** : média reconnu ou institution, avec un classement numéroté (pas une sélection sans ordre). Ni enseigne
+  (Fnac…), ni vote des lecteurs.
+- **Taille** : 50 albums environ au moins.
+- **Poids** : 1 pour une liste tous genres, 0,5 pour une liste de genre ou nationale.
+- **Pas de doublon** : une version plus récente de la même liste remplace l'ancienne.
+- Les artistes qu'elle cite et qui manquent à la base sont ajoutés aux seeds : `charts-artistes-absents.tsv` reste
+  vide (hors compilations).
 
 1. Dans `charts.py` : un analyseur qui renvoie `{rang: (artiste, album, année)}`, ajouté à `lists` dans `main()`. Une liste en tableau Wikipédia se lit avec `wp_table()` (langue, page, colonnes).
 2. Son entrée dans `data/chart-lists.json` (nom, libellé, adresse, taille, `weight` à 0,5 si c'est un classement de
