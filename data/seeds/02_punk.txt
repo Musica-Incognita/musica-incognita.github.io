@@ -110,7 +110,7 @@ Gorilla Biscuits | US | m | Start Today (1989)
 Judge | US | m | Bringin' It Down (1989)
 Sick of It All | US | m | Blood, Sweat and No Tears (1989)
 
-## Crust & d-beat | crust-d-beat | 1982-2010 | Le hardcore noirci par le metal : rythme d-beat de Discharge, guitares grasses et visions d'apocalypse.
+## Crust & d-beat | crust-dbeat | 1982-2010 | Le hardcore noirci par le metal : rythme d-beat de Discharge, guitares grasses et visions d'apocalypse.
 Discharge
 Antisect | GB | fx | In Darkness, There Is No Choice (1983)
 Amebix | GB | m | Arise! (1985)
@@ -376,7 +376,7 @@ Circle Takes the Square | US | fx | As the Roots Undo (2004)
 Petrol Girls | GB | fx | Talk of Violence (2016); Baby (2022)
 Ataxia | US | m | Automatic Writing (2004) [groupe] > Red Hot Chili Peppers, Fugazi
 
-## Emo (midwest & 90s) | emo-midwest-90s | 1985-2002 | Post-hardcore émotif, guitares en arpèges, cris et confessions.
+## Emo (midwest & 90s) | midwest-emo | 1985-2002 | Post-hardcore émotif, guitares en arpèges, cris et confessions.
 Rites of Spring | US | m | Rites of Spring (1985)
 Sunny Day Real Estate | US | m | Diary (1994); LP2 (1995)
 American Football | US | m | American Football (1999)

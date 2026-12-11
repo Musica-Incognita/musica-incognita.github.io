@@ -83,7 +83,7 @@ The Dells | US | m | There Is (1968)
 Jerry Butler | US | | The Ice Man Cometh (1968)
 The Chi-Lites | US | m | (For God's Sake) Give More Power to the People (1971)
 
-## Southern soul (Stax, Muscle Shoals) | southern-soul-stax-muscle-shoals | 1962-1975 | Soul du Sud : cuivres secs, sections rythmiques légendaires, voix brûlantes.
+## Southern soul (Stax, Muscle Shoals) | southern-soul | 1962-1975 | Soul du Sud : cuivres secs, sections rythmiques légendaires, voix brûlantes.
 Otis Redding | US | | Otis Blue: Otis Redding Sings Soul (1965); Complete & Unbelievable: The Otis Redding Dictionary of Soul (1966); The Dock of the Bay (1968)
 Aretha Franklin | US | f | I Never Loved a Man the Way I Love You (1967); Lady Soul (1968); Amazing Grace (1972, live)
 Wilson Pickett | US | | The Exciting Wilson Pickett (1966); In the Midnight Hour (1965)
@@ -127,7 +127,7 @@ The Three Degrees | US | f | The Three Degrees (1973)
 Labelle | US | f | Nightbirds (1974)
 Billy Paul | US | | 360 Degrees of Billy Paul (1972)
 
-## Soul 70s (soul psychédélique & engagée) | 70s-soul-psychedelic-socially-conscious | 1969-1979 | La soul devient album : orchestrations ambitieuses, conscience sociale.
+## Soul 70s (soul psychédélique & engagée) | 70s-soul | 1969-1979 | La soul devient album : orchestrations ambitieuses, conscience sociale.
 @Isaac Hayes
 Curtis Mayfield | US | | Super Fly (1972, BO); Curtis (1970); There's No Place Like America Today (1975)
 Bill Withers | US | | Just as I Am (1971); Still Bill (1972); Live at Carnegie Hall (1973, live)
@@ -204,7 +204,7 @@ Yarbrough & Peoples | US | fx | The Two of Us (1980)
 Kashif | US | | Kashif (1983)
 Deniece Williams | US | f | This Is Niecy (1976)
 
-## Minneapolis sound & funk 80s | minneapolis-sound-80s-funk | 1979-1990 | Funk synthétique, boîtes à rythmes et Linn Drum : Prince et son empire.
+## Minneapolis sound & funk 80s | minneapolis-sound | 1979-1990 | Funk synthétique, boîtes à rythmes et Linn Drum : Prince et son empire.
 Prince | US | | Purple Rain (1984); Sign o' the Times (1987); 1999 (1982)
 The Time | US | m | What Time Is It? (1982); Ice Cream Castle (1984)
 Rick James | US | | Street Songs (1981); Come Get It! (1978)
@@ -239,7 +239,7 @@ Karyn White | US | f | Karyn White (1988)
 Jody Watley | US | f | Jody Watley (1987); Larger Than Life (1989)
 Al B. Sure! | US | | In Effect Mode (1988)
 
-## R&B 90s | 90s-r-b | 1991-2001 | L'âge d'or du R&B contemporain : girl groups, divas hip-hop soul.
+## R&B 90s | 90s-rnb | 1991-2001 | L'âge d'or du R&B contemporain : girl groups, divas hip-hop soul.
 Mary J. Blige | US | f | My Life (1994); What's the 411? (1992); Share My World (1997)
 TLC | US | f | CrazySexyCool (1994); FanMail (1999); Ooooooohhh... On the TLC Tip (1992)
 Aaliyah | US | f | One in a Million (1996); Aaliyah (2001); Age Ain't Nothing but a Number (1994)
@@ -281,7 +281,7 @@ Corinne Bailey Rae | GB | f | Corinne Bailey Rae (2006); The Sea (2010)
 Meshell Ndegeocello | US | f | Plantation Lullabies (1993); Bitter (1999)
 Be Steadwell | US | f | Queer Love Songs (2018)
 
-## R&B 2000s | 2000s-r-b | 2000-2012 | Le R&B des années 2000 : Timbaland, Neptunes, divas et crooners.
+## R&B 2000s | 2000s-rnb | 2000-2012 | Le R&B des années 2000 : Timbaland, Neptunes, divas et crooners.
 Brandy | US |
 @Usher
 @Alicia Keys
@@ -305,7 +305,7 @@ Keri Hilson | US | f | In a Perfect World... (2009)
 Cassie | US | f | Cassie (2006)
 Fantasia | US | f | Side Effects of You (2013)
 
-## R&B alternatif | alternative-r-b | 2011-2025 | R&B introspectif et atmosphérique : production électronique, vulnérabilité.
+## R&B alternatif | alternative-rnb | 2011-2025 | R&B introspectif et atmosphérique : production électronique, vulnérabilité.
 @Sampha
 @FKA twigs
 Frank Ocean | US | | Blonde (2016); Channel Orange (2012); Nostalgia, Ultra (2011)

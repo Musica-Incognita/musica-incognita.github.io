@@ -33,7 +33,7 @@ Laurel Halo | US | f | Quarantine (2012); Dust (2017); Atlas (2019)
 Steve Roach | US | | * solo
 Eluvium | US | | * solo
 
-## Ambient japonais (kankyō ongaku) | japanese-ambient-kankyo-ongaku | 1980-1990 | La « musique d'environnement » japonaise des années 80, redécouverte récemment.
+## Ambient japonais (kankyō ongaku) | kankyo-ongaku | 1980-1990 | La « musique d'environnement » japonaise des années 80, redécouverte récemment.
 @Haruomi Hosono
 Hiroshi Yoshimura | JP | | Music for Nine Post Cards (1982); Green (1986); Surround (1986)
 Midori Takada | JP | f | Through the Looking Glass (1983)
@@ -80,7 +80,7 @@ Prins Thomas | NO | | Prins Thomas (2010)
 Metro Area | US | | * groupe
 Classixx | US | | * groupe
 
-## Nu-disco & électro française (Ed Banger) | nu-disco-french-electro-ed-banger | 2003-2015 | Le son « filtré-saturé » parisien et la French Touch 2.0.
+## Nu-disco & électro française (Ed Banger) | nu-disco-french-electro | 2003-2015 | Le son « filtré-saturé » parisien et la French Touch 2.0.
 Justice | FR | m | † (2007); Audio, Video, Disco (2011); Woman (2016)
 SebastiAn | FR | | Total (2011); Thirst (2019)
 Uffie | US | f | Sex Dreams and Denim Jeans (2010)
@@ -272,7 +272,7 @@ Kenny Larkin | US | | Azimuth (1994)
 K-Hand | US | f | Global Warning (1995)
 Ken Ishii | JP | m | Jelly Tones (1995)
 
-## Techno européenne (Berlin, warehouse, hard) | european-techno-berlin-warehouse-hard | 1992-2025 | Kick sec et implacable, Berghain et Tresor : la techno des clubs européens.
+## Techno européenne (Berlin, warehouse, hard) | european-techno | 1992-2025 | Kick sec et implacable, Berghain et Tresor : la techno des clubs européens.
 Jeff Mills | US |
 Basic Channel | DE | m | BCD (1995, compil); BCD-2 (2009, compil)
 Ben Klock | DE | | One (2009)
@@ -332,7 +332,7 @@ Rotterdam Terror Corps | NL | m | Stand Up and Fight (2000)
 Miss K8 | UA | f | Magnolia (2018)
 Partyraiser | NL | | Get the Party Raised (2013)
 
-## Hard dance (hardstyle & happy hardcore) | hard-dance-hardstyle-happy-hardcore | 1995-2009 | Kicks saturés, mélodies euphoriques et tempos rapides : la dance dure des Pays-Bas, de l'Allemagne et du Royaume-Uni.
+## Hard dance (hardstyle & happy hardcore) | hardstyle-happy-hardcore | 1995-2009 | Kicks saturés, mélodies euphoriques et tempos rapides : la dance dure des Pays-Bas, de l'Allemagne et du Royaume-Uni.
 Scooter | DE | m | ...And the Beat Goes On! (1995); No Time to Chill (1998)
 Showtek | NL | m | Today Is Tomorrow (2007)
 Headhunterz | NL | | Studio Phantasm (2008)

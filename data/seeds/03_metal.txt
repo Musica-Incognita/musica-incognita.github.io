@@ -259,7 +259,7 @@ Nokturnal Mortum | UA | m | NeChrist (1999)
 Primordial | IE | m | The Gathering Wilderness (2005)
 Negură Bunget | RO | m | Om (2006)
 
-## War metal & black/death bestial | war-metal-bestial-black-death | 1987-2010 | Black et death metal primitifs, chaotiques et saturés, dans le sillage de Blasphemy.
+## War metal & black/death bestial | war-metal | 1987-2010 | Black et death metal primitifs, chaotiques et saturés, dans le sillage de Blasphemy.
 @Behemoth
 Sarcófago | BR | m | I.N.R.I. (1987)
 Blasphemy | CA | m | Fallen Angel of Doom (1990)
@@ -539,7 +539,7 @@ Moonsorrow | FI | m | Verisäkeet (2005)
 Eluveitie | CH | fx | Slania (2008)
 Mägo de Oz | ES | fx | La leyenda de la Mancha (1998)
 
-## Metal oriental & folk metal du monde | oriental-metal-world-folk-metal | 2000-2025 | Gammes orientales, instruments traditionnels et langues locales : du Moyen-Orient à la Mongolie et à Aotearoa.
+## Metal oriental & folk metal du monde | oriental-world-folk-metal | 2000-2025 | Gammes orientales, instruments traditionnels et langues locales : du Moyen-Orient à la Mongolie et à Aotearoa.
 @The Hu
 Orphaned Land | IL | m | Mabool (2004)
 Melechesh | IL | m | Emissaries (2006)

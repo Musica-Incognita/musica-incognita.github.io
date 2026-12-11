@@ -22,7 +22,7 @@ Diego el Cigala | ES | | Lágrimas negras (2003)
 Los Ángeles Negros | CL | m | Y volveré (1970)
 Lucho Gatica | CL | m | 50 canciones inmortales (2002, compil)
 
-## Ranchera & musique régionale mexicaine | ranchera-regional-mexican-music | 1940-2025 | Mariachi, ranchera, norteño et corridos : la chanson populaire mexicaine, des charros aux corridos tumbados.
+## Ranchera & musique régionale mexicaine | ranchera-regional-mexican | 1940-2025 | Mariachi, ranchera, norteño et corridos : la chanson populaire mexicaine, des charros aux corridos tumbados.
 @Juan Gabriel
 Vicente Fernández | MX | | Mano a Mano – Tangos a la Manera de Vicente Fernández (2014); Un Azteca en el Azteca, Vol. 1 (2016); A Mis 80's (2020)
 Carín León | MX | | Boca Chueca, Vol. 1 (2024)
@@ -201,7 +201,7 @@ Tom Jobim | BR | m | The Composer of Desafinado, Plays (1963); Wave (1967); Mati
 Baden Powell | BR | m | Os Afro-Sambas (1966)
 João Donato | BR | m | A Bad Donato (1970); Quem É Quem (1973)
 
-## Rock brésilien (Jovem Guarda & BRock) | brazilian-rock-jovem-guarda-brock | 1965-2005 | Du rock yé-yé de la Jovem Guarda au BRock des années 80 et à l'indie des années 2000.
+## Rock brésilien (Jovem Guarda & BRock) | brazilian-rock | 1965-2005 | Du rock yé-yé de la Jovem Guarda au BRock des années 80 et à l'indie des années 2000.
 Roberto Carlos | BR | m | Roberto Carlos em Ritmo de Aventura (1967); O Inimitável (1968); Roberto Carlos (1971)
 Erasmo Carlos | BR | m | Carlos, Erasmo... (1971) > Roberto Carlos
 Raul Seixas | BR | m | Krig-ha, Bandolo! (1973); Novo Aeon (1975)
@@ -272,7 +272,7 @@ Michel Teló | BR | | Na Balada (2011)
 Gusttavo Lima | BR | | Buteco do Gusttavo Lima (2015)
 Marília Mendonça | BR | f | Realidade (2017)
 
-## Funk carioca & pop brésilienne actuelle | funk-carioca-current-brazilian-pop | 2000-2025 | Baile funk des favelas de Rio, tamborzão et pop brésilienne globale.
+## Funk carioca & pop brésilienne actuelle | funk-carioca | 2000-2025 | Baile funk des favelas de Rio, tamborzão et pop brésilienne globale.
 Anitta | BR | f | Funk Generation (2024); Kisses (2019)
 Ludmilla | BR | f | Numanice (2020, EP)
 MC Carol | BR | f | Bandida (2016)

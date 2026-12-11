@@ -43,7 +43,7 @@ Simi | NG | f | Omo Charlie Champagne Vol. 1 (2019)
 Black Sherif | GH | | The Villain I Never Was (2022)
 Amaarae | GH | f | The Angel You Don't Know (2020); Fountain Baby (2023)
 
-## Zamrock & afro-rock 70s | zamrock-70s-afro-rock | 1971-1976 | Le rock psychédélique de Zambie et du Nigeria : fuzz, wah-wah et rythmes africains.
+## Zamrock & afro-rock 70s | zamrock-afro-rock | 1971-1976 | Le rock psychédélique de Zambie et du Nigeria : fuzz, wah-wah et rythmes africains.
 @Osibisa
 Blo | NG | m | Chapter One (1973)
 Ofege | NG | m | Try and Love (1973)
@@ -140,7 +140,7 @@ Emahoy Tsegué-Maryam Guèbrou | ET | f | Éthiopiques, Vol. 21: Piano Solo (200
 Aster Aweke | ET | f | Aster (1989); Kabu (1991)
 Hailu Mergia | ET | | Lala Belu (2018)
 
-## Afrique de l'Est, australe & océan Indien | east-southern-africa-indian-ocean | 1960-2025 | Benga, taarab, chimurenga, valiha et groove de la Corne : du Kenya au Zimbabwe, de Djibouti à Madagascar.
+## Afrique de l'Est, australe & océan Indien | east-southern-africa | 1960-2025 | Benga, taarab, chimurenga, valiha et groove de la Corne : du Kenya au Zimbabwe, de Djibouti à Madagascar.
 Ayub Ogada | KE | | En Mana Kuoyo (1993)
 Remmy Ongala | TZ | | Songs for the Poor Man (1989)
 Geoffrey Oryema | UG | m | Exile (1990)
@@ -163,7 +163,7 @@ Bhundu Boys | ZW | m | Shabini (1986)
 Stella Chiweshe | ZW | f | Ambuya? (1987)
 Thomas Mapfumo | ZW | m | Corruption (1989)
 
-## Musiques sud-africaines (mbaqanga, jazz, pop) | south-african-music-mbaqanga-jazz-pop | 1955-1995 | Township jazz, mbaqanga et voix légendaires.
+## Musiques sud-africaines (mbaqanga, jazz, pop) | south-african-music | 1955-1995 | Township jazz, mbaqanga et voix légendaires.
 Miriam Makeba | ZA | f | Pata Pata (1967); The Voice of Africa (1964); Miriam Makeba (1960)
 Hugh Masekela | ZA | | Home Is Where the Music Is (1972); Hope (1994, live)
 Brenda Fassie | ZA | f | Memeza (1997); Too Late for Mama (1989)
@@ -185,7 +185,7 @@ TKZee | ZA | m | Halloween (1998)
 Mandoza | ZA | | Nkalakatha (2000)
 Distruction Boyz | ZA | m | Gqom Is the Future (2017)
 
-## Amapiano & musiques sud-africaines actuelles | amapiano-current-south-african-music | 2016-2025 | Log drums, nappes deep house, gqom : la club music de Johannesburg et Durban.
+## Amapiano & musiques sud-africaines actuelles | amapiano | 2016-2025 | Log drums, nappes deep house, gqom : la club music de Johannesburg et Durban.
 Black Coffee | ZA |
 Kabza De Small | ZA | | I Am the King of Amapiano: Sweet & Dust (2020)
 Scorpion Kings | ZA | m | Scorpion Kings (2019)

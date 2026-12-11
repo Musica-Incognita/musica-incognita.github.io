@@ -134,7 +134,7 @@ Münir Nurettin Selçuk | TR | m | İstanbul konseri (2012)
 Shahram Nazeri | IR | m | Gol-e sad barg (1984)
 Kamkars | IR | fx | Nightingale with a Broken Wing (1997)
 
-## Pop & psyché anatolienne et iranienne | anatolian-iranian-pop-and-psych | 1965-1980 | Saz électrique, orgues fuzz et voix légendaires de Turquie et d'Iran pré-révolution.
+## Pop & psyché anatolienne et iranienne | anatolian-iranian-psych | 1965-1980 | Saz électrique, orgues fuzz et voix légendaires de Turquie et d'Iran pré-révolution.
 Erkin Koray | TR | | Elektronik Türküler (1974); Erkin Koray (1973)
 Selda Bağcan | TR | f | Selda (1976)
 Barış Manço | TR | | 2023 (1975); Sakla Samanı Gelir Zamanı (1976)
@@ -238,7 +238,7 @@ Tengir-Too | KG | | Tengir-Too: Mountain Music from Kyrgyzstan (2006)
 Ashkhabad | TM | m | City of Love (1993)
 Dimash Kudaibergen | KZ | m | iD (2019)
 
-## Musique classique indienne & qawwali | indian-classical-music-qawwali | 1955-2025 | Ragas hindoustanis et carnatiques, transe soufie du qawwali.
+## Musique classique indienne & qawwali | indian-classical-qawwali | 1955-2025 | Ragas hindoustanis et carnatiques, transe soufie du qawwali.
 Ravi Shankar | IN | | Three Ragas (1956); West Meets East (1967); Concert for Bangladesh (1971, live)
 Nusrat Fateh Ali Khan | PK | | Mustt Mustt (1990); Shahen-Shah (1989); Night Song (1996)
 Ali Akbar Khan | IN | | Morning and Evening Ragas (1955)
@@ -320,7 +320,7 @@ Jambinai | KR | fx | Différance (2012); A Hermitage (2016)
 Black String | KR | fx | Mask Dance (2016)
 Leenalchi | KR | fx | Sugungga (2020)
 
-## Enka & musiques traditionnelles japonaises | enka-traditional-japanese-music | 1969-1989 | La ballade sentimentale japonaise, vibrato et nostalgie, et le shakuhachi des moines zen.
+## Enka & musiques traditionnelles japonaises | enka-traditional-japanese | 1969-1989 | La ballade sentimentale japonaise, vibrato et nostalgie, et le shakuhachi des moines zen.
 Goro Yamaguchi | JP | | A Bell Ringing in the Empty Sky (1969)
 Sayuri Ishikawa | JP | f | Tsugaru Kaikyō Fuyugeshiki (1977, single)
 Hibari Misora | JP | f | Kawa no Nagare no Yō ni (1989, single)

@@ -10,7 +10,7 @@ Natalie Cole | US | f | Inseparable (1975); Unforgettable... with Love (1991); T
 Michael Bublé | CA | | Michael Bublé (2003); It's Time (2005); Crazy Love (2009)
 Laufey | IS | f | Everything I Know About Love (2022); Bewitched (2023); A Matter of Time (2025)
 
-## Easy listening, lounge & library music | easy-listening-lounge-library-music | 1956-1994 | Orchestres feutrés, cuivres de velours, bossa de salon et musiques d'illustration pour la télévision.
+## Easy listening, lounge & library music | easy-listening-lounge | 1956-1994 | Orchestres feutrés, cuivres de velours, bossa de salon et musiques d'illustration pour la télévision.
 @Burt Bacharach
 @Piero Umiliani
 Ray Conniff | US | | 's Wonderful! (1956)
@@ -32,7 +32,7 @@ Ute Lemper | DE | f | Ute Lemper Sings Kurt Weill (1988)
 Jonathan Larson | US | | Rent (1996, BO)
 Lin-Manuel Miranda | US | | Hamilton (2015, BO)
 
-## Girl groups & pop 60s | girl-groups-60s-pop | 1960-1967 | Wall of sound, Brill Building et premiers groupes vocaux féminins.
+## Girl groups & pop 60s | girl-groups | 1960-1967 | Wall of sound, Brill Building et premiers groupes vocaux féminins.
 @Dusty Springfield
 @The Supremes
 The Ronettes | US | f | Presenting the Fabulous Ronettes Featuring Veronica (1964)
@@ -230,7 +230,7 @@ Akcent | RO | m | Kylie (2005)
 Aqua | DK | fx | Aquarium (1997)
 Technotronic | BE | fx | Pump Up the Jam (1989)
 
-## Singer-songwriters pop & rock (80s-2020s) | pop-rock-singer-songwriters-80s-2020s | 1980-2025 | Grandes plumes et voix solistes au-delà des scènes indé.
+## Singer-songwriters pop & rock (80s-2020s) | pop-rock-singer-songwriters | 1980-2025 | Grandes plumes et voix solistes au-delà des scènes indé.
 Joni Mitchell | CA |
 Kate Bush | GB |
 Tracy Chapman | US | f | Tracy Chapman (1988); Crossroads (1989); New Beginning (1995)
@@ -290,7 +290,7 @@ Talulah Gosh | GB | fx | Backwash (1996, compil)
 The Divine Comedy | GB | m | Casanova (1996)
 Final Fantasy | CA | m | He Poos Clouds (2006)
 
-## Pop expérimentale & indie pop 2000s | experimental-pop-2000s-indie-pop | 2002-2015 | Animal Collective, Dirty Projectors, Deerhunter : pop indé aventureuse.
+## Pop expérimentale & indie pop 2000s | experimental-indie-pop | 2002-2015 | Animal Collective, Dirty Projectors, Deerhunter : pop indé aventureuse.
 @Animal Collective
 Panda Bear | US | | Person Pitch (2007); Tomboy (2011)
 Dirty Projectors | US | fx | Bitte Orca (2009); Swing Lo Magellan (2012)
@@ -463,7 +463,7 @@ Pink Lady | JP | f | Pepper Keibu (1976, single)
 Momoe Yamaguchi | JP | f | Playback Part 2 (1978, single)
 Akina Nakamori | JP | f | Fushigi (1986)
 
-## Rock japonais (années 60-80) | japanese-rock-1960s-80s | 1967-1989 | Group sounds, rock psychédélique et hard, folk-rock et rock de stade : le rock japonais avant les années 90.
+## Rock japonais (années 60-80) | japanese-rock-60s-80s | 1967-1989 | Group sounds, rock psychédélique et hard, folk-rock et rock de stade : le rock japonais avant les années 90.
 The Jacks | JP | m | Jacks no Sekai (1968)
 Flower Travellin' Band | JP | m | Satori (1971)
 Kenji Endo | JP | m | Manzoku Dekiru Kana (1971)
@@ -609,7 +609,7 @@ N.EX.T | KR | m | The Return of N.EX.T Part 1: The Being (1994)
 Ahn Chi-hwan | KR | m | Ahn Chi-hwan 4 (1995)
 Crash (KR) | KR | m | Endless Supply of Pain (1994)
 
-## Pop & indie coréens (avant la K-pop) | korean-pop-indie-before-k-pop | 1980-2010 | Ballades et pop d'auteur des années 80, puis rock indépendant et pop de Hongdae.
+## Pop & indie coréens (avant la K-pop) | early-korean-pop | 1980-2010 | Ballades et pop d'auteur des années 80, puis rock indépendant et pop de Hongdae.
 Cho Yong-pil | KR | m | Cho Yong-pil 1 (1980); Cho Yong-pil 7 (1985)
 Five Fingers | KR | | Five Fingers I (1985)
 Yoo Jae-ha | KR | m | Sarang-hagi Ttaemune (1987)
@@ -695,7 +695,7 @@ Sam Hui | HK | m | Games Gamblers Play (1974)
 Beyond | HK | m | Secret Police (1988); Continue the Revolution (1991)
 My Little Airport | HK | fx | The OK Thing to Do on Sunday Afternoon Is to Toddle in the Zoo (2004)
 
-## Folk & pop taïwanais (campus folk) | taiwanese-folk-pop-campus-folk | 1975-1995 | Le « folk de campus » des années 70, puis la chanson d'auteur et le rock de Taïwan sous et après la loi martiale.
+## Folk & pop taïwanais (campus folk) | taiwanese-campus-folk | 1975-1995 | Le « folk de campus » des années 70, puis la chanson d'auteur et le rock de Taïwan sous et après la loi martiale.
 Lo Ta-yu | TW | m | Zhi hu zhe ye (1982); Weilai de zhurenweng (1983)
 Chyi Yu | TW | f | The Olive Tree (1979)
 Pan Yueh-yun | TW | f | Tian tian tian lan (1982)

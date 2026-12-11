@@ -118,7 +118,7 @@ Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 | 1 | Metal | `metal` | 0° | ton « black » | `oklch(.30 0 0)` | `oklch(.84 0 0)` | `oklch(.20 0 0)` | blanc `--on-fc` |
 | 1 | Punk | `punk` | 50° | vive | `oklch(0.49 0.126 50)` | `oklch(0.75 0.161 50)` | `oklch(0.73 0.177 50)` | encre `--ink` |
 | 1 | Country & folk | `country-folk` | 12° | ton « wine » | `oklch(.45 .15 12)` | `oklch(.76 .11 12)` | `oklch(.42 .14 12)` | blanc `--on-fc` |
-| 1 | Soul, R&B & funk | `soul-r-b-funk` | 308° | vive | `oklch(0.49 0.210 308)` | `oklch(0.75 0.163 308)` | `oklch(0.58 0.288 308)` | blanc `--on-fc` |
+| 1 | Soul, R&B & funk | `soul-rnb-funk` | 308° | vive | `oklch(0.49 0.210 308)` | `oklch(0.75 0.163 308)` | `oklch(0.58 0.288 308)` | blanc `--on-fc` |
 | 1 | Jazz | `jazz` | 280° | vive | `oklch(0.49 0.210 280)` | `oklch(0.75 0.127 280)` | `oklch(0.49 0.286 280)` | blanc `--on-fc` |
 | 1 | Blues | `blues` | 264° | vive | `oklch(0.49 0.210 264)` | `oklch(0.75 0.124 264)` | `oklch(0.49 0.276 264)` | blanc `--on-fc` |
 | 2 | Pop | `pop` | 352° | vive, aplat clair imposé | `oklch(0.49 0.197 352)` | `oklch(0.75 0.171 352)` | `oklch(0.74 0.180 352)` | encre `--ink` |
@@ -133,7 +133,7 @@ Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 | 3 | Afrique | `africa` | 146° | vive | `oklch(0.49 0.145 146)` | `oklch(0.75 0.180 146)` | `oklch(0.7 0.150 146)` | encre `--ink` |
 | 3 | Moyen-Orient, Maghreb & Asie | `middle-east-maghreb-asia` | 195° | ton « petrol » | `oklch(.45 .08 195)` | `oklch(.80 .08 195)` | `oklch(.45 .085 195)` | blanc `--on-fc` |
 | 3 | Musiques d'Europe | `european-music` | 212° | vive | `oklch(0.49 0.083 212)` | `oklch(0.75 0.127 212)` | `oklch(0.8 0.135 212)` | encre `--ink` |
-| 3 | Classique moderne, expérimental & BO | `modern-classical-experimental-soundtracks` | 235° | ton « slate » | `oklch(.45 .05 235)` | `oklch(.80 .04 235)` | `oklch(.46 .05 235)` | blanc `--on-fc` |
+| 3 | Classique moderne, expérimental & BO | `modern-classical-experimental` | 235° | ton « slate » | `oklch(.45 .05 235)` | `oklch(.80 .04 235)` | `oklch(.46 .05 235)` | blanc `--on-fc` |
 | 3 | Musique classique | `classical-music` | 80° | ton « ivory » | `oklch(.50 .045 80)` | `oklch(.88 .035 80)` | `oklch(.93 .03 80)` (sombre : `oklch(.88 .035 80)`) | foncé `--ink` |
 ## Typographie
 

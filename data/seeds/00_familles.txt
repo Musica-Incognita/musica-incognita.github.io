@@ -11,7 +11,7 @@
 # FAMILY Bass music | bass-music
 # FAMILY Hip-hop | hip-hop
 # FAMILY Rap francophone | french-language-rap
-# FAMILY Soul, R&B & funk | soul-r-b-funk
+# FAMILY Soul, R&B & funk | soul-rnb-funk
 # FAMILY Jazz | jazz
 # FAMILY Blues | blues
 # FAMILY Country & folk | country-folk
@@ -21,6 +21,6 @@
 # FAMILY Amérique latine | latin-america
 # FAMILY Afrique | africa
 # FAMILY Moyen-Orient, Maghreb & Asie | middle-east-maghreb-asia
-# FAMILY Classique moderne, expérimental & BO | modern-classical-experimental-soundtracks
+# FAMILY Classique moderne, expérimental & BO | modern-classical-experimental
 # FAMILY Musiques d'Europe | european-music
 # FAMILY Musique classique | classical-music

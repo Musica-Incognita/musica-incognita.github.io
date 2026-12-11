@@ -2,7 +2,7 @@
 
 # FAMILY Classique moderne, expérimental & BO
 
-## Pionniers électroniques & musique concrète | electronic-pioneers-musique-concrete | 1948-1985 | Bandes magnétiques, oscillateurs, premiers synthés : les inventeurs (et inventrices) du son électronique.
+## Pionniers électroniques & musique concrète | electronic-pioneers | 1948-1985 | Bandes magnétiques, oscillateurs, premiers synthés : les inventeurs (et inventrices) du son électronique.
 Delia Derbyshire | GB | f | Electrosonic (1972); White Noise – An Electric Storm (1969)
 Wendy Carlos | US | f | Switched-On Bach (1968); Sonic Seasonings (1972); A Clockwork Orange (1972, BO)
 Pierre Henry | FR | | Messe pour le temps présent (1967); Variations pour une porte et un soupir (1963); Le Voyage (1967)
@@ -20,7 +20,7 @@ Morton Subotnick | US |  | * solo
 White Noise | GB | fx | * groupe
 David Behrman | US | | * solo
 
-## Musique contemporaine & avant-garde | contemporary-avant-garde-music | 1959-1989 | La musique savante de l'après-guerre : hasard, masses sonores, piano mécanique et écoute profonde.
+## Musique contemporaine & avant-garde | contemporary-avant-garde | 1959-1989 | La musique savante de l'après-guerre : hasard, masses sonores, piano mécanique et écoute profonde.
 @Pauline Oliveros
 @Meredith Monk
 John Cage | US | | Indeterminacy (1959)

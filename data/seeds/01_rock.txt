@@ -339,7 +339,7 @@ Malcolm McLaren | GB |  | * solo
 Scritti Politti | GB | m | * groupe
 The Motels | US | fx | All Four One (1982); Careful (1980)
 
-## Rock de stade (80s-2000s) | stadium-rock-80s-2000s | 1980-2010 | Les très grands groupes qui ont rempli les stades du monde entier.
+## Rock de stade (80s-2000s) | stadium-rock | 1980-2010 | Les très grands groupes qui ont rempli les stades du monde entier.
 @Queen
 @Bruce Springsteen
 The Cranberries | IE |
@@ -372,7 +372,7 @@ Runrig | GB | m | The Cutter and the Clan (1987)
 The Waterboys | GB | | Fisherman's Blues (1988)
 Wolfstone | GB | m | Year of the Dog (1994)
 
-## Rock alternatif américain (80s) | american-alternative-rock-80s | 1981-1991 | College radio, labels indés, guitares carillonnantes ou bruitistes.
+## Rock alternatif américain (80s) | 80s-alternative-rock | 1981-1991 | College radio, labels indés, guitares carillonnantes ou bruitistes.
 R.E.M. | US | m | Murmur (1983); Automatic for the People (1992); Document (1987)
 Pixies | US | fx | Doolittle (1989); Surfer Rosa (1988); Bossanova (1990)
 The Replacements | US | m | Let It Be (1984); Tim (1985); Pleased to Meet Me (1987)
@@ -474,7 +474,7 @@ Sugar | US | m | * groupe
 Hootie & the Blowfish | US | m | Cracked Rear View (1994)
 Zwan | US | fx | Mary Star of the Sea (2003) [groupe] > Slint, A Perfect Circle, Tortoise
 
-## Auteures-compositrices rock (90s) | women-singer-songwriters-in-rock-90s | 1990-2000 | Les grandes voix féminines du rock et de la pop indé des années 90.
+## Auteures-compositrices rock (90s) | 90s-women-singer-songwriters | 1990-2000 | Les grandes voix féminines du rock et de la pop indé des années 90.
 PJ Harvey | GB | f | Rid of Me (1993); To Bring You My Love (1995); Stories from the City, Stories from the Sea (2000)
 Tori Amos | US | f | Little Earthquakes (1992); Under the Pink (1994); Boys for Pele (1996)
 Fiona Apple | US | f | When the Pawn... (1999); Tidal (1996); Fetch the Bolt Cutters (2020)
@@ -548,7 +548,7 @@ Grouper | US | f | Dragging a Dead Deer Up a Hill (2008); Ruins (2014); Shade (2
 Songs: Ohia | US | m | * groupe
 Tindersticks | GB | m | * groupe
 
-## Lo-fi & indie rock 90s | lo-fi-90s-indie-rock | 1989-1999 | Enregistrements maison, slacker attitude, mélodies tordues.
+## Lo-fi & indie rock 90s | lo-fi-indie-rock | 1989-1999 | Enregistrements maison, slacker attitude, mélodies tordues.
 Pavement | US | m | Slanted and Enchanted (1992); Crooked Rain, Crooked Rain (1994); Wowee Zowee (1995)
 Guided by Voices | US | m | Bee Thousand (1994); Alien Lanes (1995)
 Sebadoh | US | m | Bakesale (1994); III (1991)
@@ -603,7 +603,7 @@ The Horrors | GB | m | * groupe
 Yeasayer | US | m | * groupe
 @The Olivia Tremor Control
 
-## Revival garage rock (2000s) | garage-rock-revival-2000s | 2000-2010 | Le retour des guitares sales et des refrains courts au début des années 2000, de Stockholm à Nashville.
+## Revival garage rock (2000s) | garage-rock-revival | 2000-2010 | Le retour des guitares sales et des refrains courts au début des années 2000, de Stockholm à Nashville.
 @The Black Keys
 The White Stripes
 @The Hives

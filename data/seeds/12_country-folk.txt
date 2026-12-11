@@ -212,7 +212,7 @@ Great Big Sea | CA | m | Up (1995)
 Hal Willner | US | | Rogue's Gallery: Pirate Ballads, Sea Songs & Chanteys (2006, compil)
 The Longest Johns | GB | m | Between Wind and Water (2018)
 
-## Musiques autochtones d'Amérique du Nord | indigenous-music-of-north-america | 1964-2014 | Chants, flûtes et protestation des Premières Nations : du folk de Buffy Sainte-Marie à l'électro powwow.
+## Musiques autochtones d'Amérique du Nord | north-american-indigenous-music | 1964-2014 | Chants, flûtes et protestation des Premières Nations : du folk de Buffy Sainte-Marie à l'électro powwow.
 @Buffy Sainte-Marie
 Jim Pepper | US | | Pepper's Pow Wow (1971)
 Redbone | US | m | Wovoka (1973)
@@ -220,7 +220,7 @@ R. Carlos Nakai | US | | Canyon Trilogy (1989)
 A Tribe Called Red | CA | m | Nation II Nation (2013)
 Tanya Tagaq | CA | f | Animism (2014)
 
-## Fingerstyle & American primitive | fingerstyle-american-primitive | 1959-2025 | Guitare acoustique en solo, open tunings et blues rêveur : John Fahey et ses héritiers.
+## Fingerstyle & American primitive | american-primitive | 1959-2025 | Guitare acoustique en solo, open tunings et blues rêveur : John Fahey et ses héritiers.
 @Bert Jansch
 John Fahey | US | | The Transfiguration of Blind Joe Death (1965); Days Have Gone By (1967); America (1971)
 Robbie Basho | US | | Venus in Cancer (1969)

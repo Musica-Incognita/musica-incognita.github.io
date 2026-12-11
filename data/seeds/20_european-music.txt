@@ -56,7 +56,7 @@ Carolina Durante | ES | m | Carolina Durante (2019)
 Toundra | ES | m | Vortex (2018)
 Enrique Bunbury | ES | m | Pequeño (1999); Hellville de Luxe (2008)
 
-## Musiques bretonnes & régionales de France | breton-regional-music-of-france | 1971-2025 | Harpe celtique, fest-noz, gwerz et chant occitan : les langues et musiques des régions.
+## Musiques bretonnes & régionales de France | french-regional-music | 1971-2025 | Harpe celtique, fest-noz, gwerz et chant occitan : les langues et musiques des régions.
 @Alan Stivell
 Tri Yann | FR | m | Tri Yann an Naoned (1972)
 Malicorne | FR | fx | Almanach (1976)
@@ -65,7 +65,7 @@ Dan Ar Braz | FR | | Héritage des Celtes (1994)
 Denez Prigent | FR | | Irvi (2000)
 Nolwenn Leroy | FR | f | Bretonne (2010)
 
-## Chanson italienne (cantautori & canzone) | italian-song-cantautori-canzone | 1960-2000 | Les auteurs-compositeurs italiens et la chanson napolitaine : poésie, engagement et mélodies amples.
+## Chanson italienne (cantautori & canzone) | cantautori-canzone | 1960-2000 | Les auteurs-compositeurs italiens et la chanson napolitaine : poésie, engagement et mélodies amples.
 Luigi Tenco | IT | | Luigi Tenco (1962)
 Mina | IT | f | Studio Uno 66 (1966)
 Fabrizio De André | IT | | La buona novella (1970); Non al denaro non all'amore né al cielo (1971); Crêuza de mä (1984)
@@ -156,7 +156,7 @@ Carmen Consoli | IT | f | Confusa e felice (1997)
 Gianna Nannini | IT | f | Latin Lover (1982)
 Casino Royale | IT | | Sempre più vicini (1995)
 
-## Musiques grecques (rébétiko, laïko, éntekhno) | greek-music-rebetiko-laiko-entechno | 1930-2010 | Le blues des ports grecs au bouzouki, puis la chanson savante des grands compositeurs et la pop des tavernes.
+## Musiques grecques (rébétiko, laïko, éntekhno) | greek-music | 1930-2010 | Le blues des ports grecs au bouzouki, puis la chanson savante des grands compositeurs et la pop des tavernes.
 Markos Vamvakaris | GR | | Bouzouki Pioneer 1932-1940 (1998, compil)
 Mikis Theodorakis | GR | | Axion Esti (1964)
 Manos Hadjidakis | GR | | To Chamogelo tis Tzokontas (1965)
@@ -418,7 +418,7 @@ Nina Matviienko | UA | f | Ukrainski narodni pisni (1975)
 Sofia Rotaru | UA | f | Sofia Rotaru (1974)
 Kvitka Cisyk | US | f | Kvitka: Songs of Ukraine (1980)
 
-## Klezmer & musiques juives d'Europe | klezmer-jewish-music-of-europe | 1920-2025 | La musique des mariages juifs d'Europe de l'Est, sa renaissance new-yorkaise et ses relectures punk ou électroniques.
+## Klezmer & musiques juives d'Europe | klezmer | 1920-2025 | La musique des mariages juifs d'Europe de l'Est, sa renaissance new-yorkaise et ses relectures punk ou électroniques.
 Naftule Brandwein | US | | King of the Klezmer Clarinet (1997, compil)
 The Klezmatics | US | fx | Rhythm + Jews (1990); Wonder Wheel (2006)
 Brave Old World | US | m | Beyond the Pale (1993)

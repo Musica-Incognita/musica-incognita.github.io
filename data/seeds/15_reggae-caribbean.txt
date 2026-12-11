@@ -116,7 +116,7 @@ Mutabaruka | JM | | Check It! (1983)
 Benjamin Zephaniah | GB | | Rasta (1983)
 Jean Binta Breeze | JM | f | Tracks (1991)
 
-## Reggae international & rocksteady tardif | international-reggae-late-rocksteady | 1968-1985 | Les stars qui ont fait voyager le reggae hors de Jamaïque.
+## Reggae international & rocksteady tardif | international-reggae | 1968-1985 | Les stars qui ont fait voyager le reggae hors de Jamaïque.
 Jimmy Cliff | JM | | The Harder They Come (1972, BO); Jimmy Cliff (1969); Wonderful World, Beautiful People (1970)
 Horace Andy | JM | | Dance Hall Style (1982); In the Light (1977)
 Ini Kamoze | JM | | Ini Kamoze (1984)

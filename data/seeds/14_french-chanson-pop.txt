@@ -12,7 +12,7 @@ Lucienne Boyer | FR | f | Parlez-moi d'amour (1990, compil)
 Mistinguett | FR | f | Mon homme (1990, compil)
 Charles Aznavour | FR | | La Bohème (1965); Je m'voyais déjà (1961); Qui ? (1963)
 
-## Chanson rive gauche & grands auteurs | left-bank-chanson-great-songwriters | 1952-1980 | Les poètes-chanteurs : Brel, Brassens, Ferré, Barbara, Gainsbourg.
+## Chanson rive gauche & grands auteurs | left-bank-chanson | 1952-1980 | Les poètes-chanteurs : Brel, Brassens, Ferré, Barbara, Gainsbourg.
 Jacques Brel | BE | | Les Marquises (1977); Ces gens-là (1966); Olympia 1964 (1964, live)
 Georges Brassens | FR | | La Mauvaise Réputation (1952); Les Copains d'abord (1964); Supplique pour être enterré à la plage de Sète (1966)
 Léo Ferré | FR | | Amour Anarchie (1970); La Solitude (1971); Ferré 64 (1964)
@@ -42,7 +42,7 @@ Gillian Hills | GB | f | Zou bisou bisou (1961, EP)
 Stella | FR | f | Si vous connaissez quelqu'un (1965)
 Jane Birkin | GB | f | Jane Birkin/Serge Gainsbourg (1969); Baby Alone in Babylone (1983); Lolita Go Home (1975)
 
-## Pop & variété française 70s-90s | french-pop-variete-70s-90s | 1970-1999 | La grande variété française : Daho, Mylène, Les Rita Mitsouko, Berger, Souchon.
+## Pop & variété française 70s-90s | french-variete | 1970-1999 | La grande variété française : Daho, Mylène, Les Rita Mitsouko, Berger, Souchon.
 Étienne Daho | FR | | Pop Satori (1986); La Notte, la notte (1984); Paris ailleurs (1991)
 Les Rita Mitsouko | FR | fx | The No Comprendo (1986); Marc & Robert (1988); Rita Mitsouko (1984)
 Mylène Farmer | FR | f | Ainsi soit je... (1988); L'Autre... (1991); Anamorphosée (1995)
@@ -78,7 +78,7 @@ Daniel Darc | FR | | Crèvecœur (2004)
 Superbus | FR | fx | Aéromusical (2002); Pop'n'Gum (2004); Wow (2006)
 Los Carayos | FR | m | Hot Chicken Wings (1986) [groupe] > Mano Negra, Manu Chao, Les Wampas
 
-## Nouvelle chanson & pop francophone 2000-2025 | new-chanson-french-language-pop-2000-2025 | 2000-2025 | Stromae, Christine and the Queens, Angèle : la pop francophone qui s'exporte.
+## Nouvelle chanson & pop francophone 2000-2025 | new-chanson | 2000-2025 | Stromae, Christine and the Queens, Angèle : la pop francophone qui s'exporte.
 @Melody's Echo Chamber
 @L'Impératrice
 @Aya Nakamura

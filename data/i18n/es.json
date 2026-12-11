@@ -8,7 +8,7 @@
   "bass-music": "Bass music",
   "hip-hop": "Hip-hop",
   "french-language-rap": "Rap francófono",
-  "soul-r-b-funk": "Soul, R&B y funk",
+  "soul-rnb-funk": "Soul, R&B y funk",
   "jazz": "Jazz",
   "blues": "Blues",
   "country-folk": "Country y folk",
@@ -18,7 +18,7 @@
   "latin-america": "América Latina",
   "africa": "África",
   "middle-east-maghreb-asia": "Oriente Medio, Magreb y Asia",
-  "modern-classical-experimental-soundtracks": "Clásica moderna, experimental y bandas sonoras",
+  "modern-classical-experimental": "Clásica moderna, experimental y bandas sonoras",
   "european-music": "Músicas de Europa",
   "punk": "Punk",
   "classical-music": "Música clásica"
@@ -140,7 +140,7 @@
    "Coldwave y darkwave",
    "Sintetizadores gélidos y cajas de ritmos en Francia, Bélgica, Alemania… y su revival."
   ],
-  "american-alternative-rock-80s": [
+  "80s-alternative-rock": [
    "Rock alternativo estadounidense (años 80)",
    "Radios universitarias, sellos independientes, guitarras cristalinas o ruidosas."
   ],
@@ -148,7 +148,7 @@
    "Rock alternativo de los 90",
    "Los años de MTV y Lollapalooza, voces femeninas y guitarras distorsionadas."
   ],
-  "women-singer-songwriters-in-rock-90s": [
+  "90s-women-singer-songwriters": [
    "Cantautoras de rock (años 90)",
    "Las grandes voces femeninas del rock y el pop independiente de los noventa."
   ],
@@ -188,7 +188,7 @@
    "Noise rock",
    "Rock agresivo y disonante: acoples, ritmos machacones."
   ],
-  "lo-fi-90s-indie-rock": [
+  "lo-fi-indie-rock": [
    "Lo-fi e indie rock de los 90",
    "Grabaciones caseras, actitud slacker, melodías torcidas."
   ],
@@ -208,7 +208,7 @@
    "Stoner rock y desert rock",
    "Riffs de fuzz elefantiásicos, el desierto californiano, groove psicodélico."
   ],
-  "emo-midwest-90s": [
+  "midwest-emo": [
    "Emo (Midwest y años 90)",
    "Post-hardcore emocional, guitarras arpegiadas, gritos y confesiones."
   ],
@@ -284,7 +284,7 @@
    "Grindcore",
    "Lo más corto, rápido y brutal: blast beats y canciones de 30 segundos."
   ],
-  "electronic-pioneers-musique-concrete": [
+  "electronic-pioneers": [
    "Pioneros electrónicos y música concreta",
    "Cinta magnética, osciladores, primeros sintetizadores: los inventores del sonido electrónico."
   ],
@@ -328,7 +328,7 @@
    "Italo disco",
    "Disco italiana de sintetizadores: vocoders, melodías ingenuas y arpegiadores."
   ],
-  "nu-disco-french-electro-ed-banger": [
+  "nu-disco-french-electro": [
    "Nu-disco y electro francesa (Ed Banger)",
    "El sonido parisino filtrado y saturado, el French Touch 2.0."
   ],
@@ -364,7 +364,7 @@
    "Electro (Detroit y Miami)",
    "La TR-808 y el funk robótico: de Planet Rock a Drexciya."
   ],
-  "european-techno-berlin-warehouse-hard": [
+  "european-techno": [
    "Techno europeo (Berlín, warehouse, hard)",
    "Un bombo seco e implacable, Berghain y Tresor: el techno de los clubes europeos."
   ],
@@ -408,7 +408,7 @@
    "Ambient",
    "Música de mobiliario y paisajes sonoros: tan ignorable como interesante."
   ],
-  "japanese-ambient-kankyo-ongaku": [
+  "kankyo-ongaku": [
    "Ambient japonés (kankyō ongaku)",
    "La «música ambiental» japonesa de los años 80, redescubierta recientemente."
   ],
@@ -444,7 +444,7 @@
    "Jungle",
    "Breaks «Amen» troceados a más de 160 BPM, subgraves dub, MC y samples ragga: nacido en Londres."
   ],
-  "atmospheric-intelligent-d-b": [
+  "intelligent-dnb": [
    "D&b atmosférico e intelligent",
    "Drum & bass contemplativo: colchones, jazz, breakbeats finamente cortados (Good Looking, Moving Shadow)."
   ],
@@ -464,7 +464,7 @@
    "Jump-up",
    "D&b festivo y saltarín para la pista: bajos wobble, MC y energía bruta."
   ],
-  "halftime-minimal-d-b": [
+  "halftime-minimal-dnb": [
    "Halftime y d&b minimal",
    "D&b a media velocidad: espacio, minimalismo, influencias dubstep y hip-hop (Autonomic, Exit, Critical)."
   ],
@@ -508,7 +508,7 @@
    "Boom bap de la Costa Este (años 90)",
    "Nueva York en su apogeo: bombos pesados, samples soul, lirismo callejero."
   ],
-  "west-coast-gangsta-rap-g-funk": [
+  "gangsta-rap-g-funk": [
    "Gangsta rap y G-funk de la Costa Oeste",
    "Compton y Long Beach: sintetizadores funk, bajos redondos, historias de la calle."
   ],
@@ -516,7 +516,7 @@
    "Hip-hop sureño",
    "Atlanta, Houston, Nueva Orleans: el Sur toma el relevo."
   ],
-  "memphis-rap-chopped-and-screwed": [
+  "memphis-rap": [
    "Rap de Memphis y chopped and screwed",
    "Casetes lo-fi, 808 cavernosas, ambiente de terror y jarabe de codeína."
   ],
@@ -524,7 +524,7 @@
    "Hip-hop alternativo y underground",
    "Sellos independientes (Rawkus, Def Jux, Stones Throw): abstracción, densidad, beats extraños."
   ],
-  "instrumental-hip-hop-beat-scene": [
+  "instrumental-hip-hop": [
    "Hip-hop instrumental y beat scene",
    "Productores como autores: loops, MPC, swing descuadrado, lo-fi."
   ],
@@ -540,7 +540,7 @@
    "Cloud rap y emo rap",
    "Rap etéreo y depresivo: colchones brumosos, autotune, SoundCloud."
   ],
-  "mainstream-hip-hop-2000-2020": [
+  "mainstream-hip-hop": [
    "Hip-hop mainstream 2000-2020",
    "Los grandes nombres que dominaron las listas y redefinieron el rap."
   ],
@@ -552,7 +552,7 @@
    "Rap francés de los 90",
    "Marsella y los suburbios de París: samples de soul y jazz, letras comprometidas."
   ],
-  "french-rap-2000-2025": [
+  "french-rap": [
    "Rap francés 2000-2025",
    "Booba, PNL y los demás: el rap se convirtió en la primera música de Francia."
   ],
@@ -560,7 +560,7 @@
    "Soul de los orígenes",
    "Góspel más rhythm & blues: el nacimiento del soul."
   ],
-  "southern-soul-stax-muscle-shoals": [
+  "southern-soul": [
    "Southern soul (Stax, Muscle Shoals)",
    "El soul del Sur: metales precisos, secciones rítmicas legendarias, voces ardientes."
   ],
@@ -572,7 +572,7 @@
    "Philly soul",
    "Soul orquestal de Filadelfia: cuerdas exuberantes, el germen de la disco."
   ],
-  "70s-soul-psychedelic-socially-conscious": [
+  "70s-soul": [
    "Soul de los 70 (psicodélico y comprometido)",
    "El soul se hace álbum: orquestaciones ambiciosas, conciencia social."
   ],
@@ -580,7 +580,7 @@
    "Funk",
    "Groove en el primer tiempo: bajo slap, guitarras rítmicas, metales."
   ],
-  "minneapolis-sound-80s-funk": [
+  "minneapolis-sound": [
    "Minneapolis sound y funk de los 80",
    "Funk sintético, cajas de ritmos y LinnDrum: Prince y su imperio."
   ],
@@ -588,7 +588,7 @@
    "New jack swing",
    "Swing hip-hop, cajas de ritmos y R&B: Teddy Riley inventa un sonido."
   ],
-  "90s-r-b": [
+  "90s-rnb": [
    "R&B de los 90",
    "La edad de oro del R&B contemporáneo: grupos femeninos, divas del hip-hop soul."
   ],
@@ -596,7 +596,7 @@
    "Neo soul",
    "Vuelta a las raíces soul y jazz, grooves orgánicos, los Soulquarians."
   ],
-  "alternative-r-b": [
+  "alternative-rnb": [
    "R&B alternativo",
    "R&B introspectivo y atmosférico: producción electrónica, vulnerabilidad."
   ],
@@ -656,7 +656,7 @@
    "Blues del Delta",
    "Guitarra slide y una voz sola: el blues rural de Misisipi."
   ],
-  "classic-women-s-blues": [
+  "classic-womens-blues": [
    "Blues clásico femenino",
    "Las reinas del blues: vodevil, cabarés y las primeras estrellas del disco negro."
   ],
@@ -664,7 +664,7 @@
    "Blues de Chicago",
    "El blues electrificado del South Side: Chess Records y sus gigantes."
   ],
-  "electric-blues-texas-memphis-west-coast": [
+  "electric-blues": [
    "Blues eléctrico (Texas, Memphis, Costa Oeste)",
    "B.B. King, T-Bone Walker y los reyes de la guitarra blues."
   ],
@@ -712,7 +712,7 @@
    "Indie folk",
    "Folk íntimo, armonías y cabañas aisladas."
   ],
-  "girl-groups-60s-pop": [
+  "girl-groups": [
    "Girl groups y pop de los 60",
    "Wall of Sound, el Brill Building y los primeros grupos vocales femeninos."
   ],
@@ -724,7 +724,7 @@
    "Art pop",
    "Pop ambicioso y experimental de Bowie a Björk: el pop como obra de arte."
   ],
-  "experimental-pop-2000s-indie-pop": [
+  "experimental-indie-pop": [
    "Pop experimental e indie pop de los 2000",
    "Animal Collective, Dirty Projectors, Deerhunter: un indie pop aventurero."
   ],
@@ -756,7 +756,7 @@
    "Chanson réaliste y music hall",
    "Las voces pícaras y trágicas del París de antes y después de la guerra."
   ],
-  "left-bank-chanson-great-songwriters": [
+  "left-bank-chanson": [
    "Chanson de la Rive Gauche y grandes autores",
    "Los poetas cantantes: Brel, Brassens, Ferré, Barbara, Gainsbourg."
   ],
@@ -764,7 +764,7 @@
    "Yeyé",
    "El pop francés de los sesenta: ídolos juveniles, Salut les copains."
   ],
-  "french-pop-variete-70s-90s": [
+  "french-variete": [
    "Pop y variété francesa 70-90",
    "El gran pop francés: Daho, Mylène Farmer, Les Rita Mitsouko, Berger, Souchon."
   ],
@@ -772,7 +772,7 @@
    "Rock francés",
    "Téléphone, Noir Désir, Bashung, Indochine: el rock cantado en francés."
   ],
-  "new-chanson-french-language-pop-2000-2025": [
+  "new-chanson": [
    "Nueva chanson y pop francófono 2000-2025",
    "Stromae, Christine and the Queens, Angèle: un pop en francés que viaja."
   ],
@@ -828,7 +828,7 @@
    "Samba",
    "El corazón rítmico de Brasil: escuelas de samba, partido alto, roda."
   ],
-  "funk-carioca-current-brazilian-pop": [
+  "funk-carioca": [
    "Funk carioca y pop brasileño actual",
    "El baile funk de las favelas de Río, el tamborzão y el pop brasileño global."
   ],
@@ -876,11 +876,11 @@
    "Afrobeats",
    "El pop nigeriano y ghanés convertido en fenómeno mundial."
   ],
-  "amapiano-current-south-african-music": [
+  "amapiano": [
    "Amapiano y música sudafricana actual",
    "Log drums, colchones de deep house, gqom: la música de club de Johannesburgo y Durban."
   ],
-  "south-african-music-mbaqanga-jazz-pop": [
+  "south-african-music": [
    "Música sudafricana (mbaqanga, jazz, pop)",
    "Jazz de los townships, mbaqanga y voces legendarias."
   ],
@@ -912,7 +912,7 @@
    "Tarab y música árabe clásica",
    "Las grandes voces de la edad de oro egipcia y libanesa."
   ],
-  "anatolian-iranian-pop-and-psych": [
+  "anatolian-iranian-psych": [
    "Pop y psicodelia anatolia e iraní",
    "Saz eléctrico, órganos fuzz y voces legendarias de Turquía y del Irán prerrevolucionario."
   ],
@@ -920,7 +920,7 @@
    "Música filmi india",
    "Las canciones de Bollywood y sus compositores, legendarios cantantes de playback."
   ],
-  "indian-classical-music-qawwali": [
+  "indian-classical-qawwali": [
    "Música clásica india y qawwali",
    "Ragas indostaníes y carnáticos, el trance sufí del qawwali."
   ],
@@ -956,7 +956,7 @@
    "Soft rock y yacht rock",
    "Canciones pulidas, producción lujosa, California y la radio FM estadounidense."
   ],
-  "stadium-rock-80s-2000s": [
+  "stadium-rock": [
    "Rock de estadio (80-2000)",
    "Los grupos enormes que llenaron estadios en todo el mundo."
   ],
@@ -976,7 +976,7 @@
    "New age y música celta",
    "Colchones, arpas, coros etéreos: Enya, Mike Oldfield y el ambient para el gran público."
   ],
-  "pop-rock-singer-songwriters-80s-2020s": [
+  "pop-rock-singer-songwriters": [
    "Cantautores pop y rock (80-2020)",
    "Grandes autores y voces solistas más allá de las escenas indie."
   ],
@@ -996,19 +996,19 @@
    "Quiet storm y boogie",
    "R&B adulto y suave, luego el groove sintético post-disco."
   ],
-  "2000s-r-b": [
+  "2000s-rnb": [
    "R&B de los 2000",
    "El R&B de los años 2000: Timbaland, los Neptunes, divas y crooners."
   ],
-  "bounce-2000s-dirty-south": [
+  "bounce-dirty-south": [
    "Bounce y dirty south de los 2000",
    "Nueva Orleans, Houston, Atlanta: Cash Money, crunk y chopped not slopped."
   ],
-  "2010s-west-coast-east-coast-hip-hop": [
+  "2010s-hip-hop": [
    "Hip-hop de la Costa Oeste y la Costa Este (años 2010)",
    "La generación post-Kanye: realismo, introspección y beats aventureros."
   ],
-  "international-reggae-late-rocksteady": [
+  "international-reggae": [
    "Reggae internacional y rocksteady tardío",
    "Las estrellas que llevaron el reggae más allá de Jamaica."
   ],
@@ -1016,7 +1016,7 @@
    "Folk irlandés y celta",
    "Uilleann pipes, violín, baladas: la tradición irlandesa y sus relecturas."
   ],
-  "fingerstyle-american-primitive": [
+  "american-primitive": [
    "Fingerstyle y american primitive",
    "Guitarra acústica solista, afinaciones abiertas y blues soñador: John Fahey y sus herederos."
   ],
@@ -1044,7 +1044,7 @@
    "Pop tradicional y crooners",
    "Grandes voces, orquestas y el Great American Songbook: de Judy Garland y Tony Bennett a Michael Bublé y Laufey."
   ],
-  "ranchera-regional-mexican-music": [
+  "ranchera-regional-mexican": [
    "Ranchera y regional mexicano",
    "Mariachi, ranchera, norteño y corridos: la canción popular de México, de los charros a los corridos tumbados."
   ],
@@ -1056,7 +1056,7 @@
    "Makossa y África central",
    "Makossa y bikutsi cameruneses, canción gabonesa: el corazón del continente, de Duala a Libreville."
   ],
-  "east-southern-africa-indian-ocean": [
+  "east-southern-africa": [
    "África oriental y austral, océano Índico",
    "Benga, taarab, chimurenga, valiha y grooves del Cuerno de África: de Kenia a Zimbabue, de Yibuti a Madagascar."
   ],
@@ -1100,7 +1100,7 @@
    "Deathcore",
    "Death metal y metalcore: breakdowns aplastantes, guturales y chillidos agudos."
   ],
-  "war-metal-bestial-black-death": [
+  "war-metal": [
    "War metal y black/death bestial",
    "Black y death metal primitivos, caóticos y saturados, en la estela de Blasphemy."
   ],
@@ -1124,7 +1124,7 @@
    "Metal de vanguardia",
    "Un metal desatado: cabaret, electrónica, jazz, ópera y collage."
   ],
-  "oriental-metal-world-folk-metal": [
+  "oriental-world-folk-metal": [
    "Metal oriental y folk metal del mundo",
    "Escalas de Oriente Próximo, instrumentos tradicionales y lenguas locales: de Oriente Medio a Mongolia y Aotearoa."
   ],
@@ -1140,11 +1140,11 @@
    "Fado",
    "La canción de Lisboa y Coímbra: guitarra portuguesa, voz desnuda y saudade."
   ],
-  "greek-music-rebetiko-laiko-entechno": [
+  "greek-music": [
    "Música griega (rebetiko, laiko, entechno)",
    "El blues de los puertos griegos al buzuki, luego la canción culta de los grandes compositores y el pop de taberna."
   ],
-  "italian-song-cantautori-canzone": [
+  "cantautori-canzone": [
    "Canción italiana (cantautori y canzone)",
    "Los cantautores italianos y la canción napolitana: poesía, compromiso y melodías amplias."
   ],
@@ -1160,11 +1160,11 @@
    "Folk nórdico y joik",
    "Canto sami, violines y nyckelharpa, trance pagano: las tradiciones escandinavas y finlandesas reinventadas."
   ],
-  "klezmer-jewish-music-of-europe": [
+  "klezmer": [
    "Klezmer y músicas judías de Europa",
    "La música de bodas de los judíos de Europa del Este, su revival neoyorquino y sus relecturas punk o electrónicas."
   ],
-  "breton-regional-music-of-france": [
+  "french-regional-music": [
    "Música bretona y regional de Francia",
    "Arpa celta, fest-noz, gwerz y canción occitana: las lenguas y músicas de las regiones de Francia."
   ],
@@ -1240,7 +1240,7 @@
    "Space rock",
    "Riffs hipnóticos, drones de sintetizador y efectos cósmicos: un rock que despega, de Hawkwind a Spiritualized."
   ],
-  "garage-rock-revival-2000s": [
+  "garage-rock-revival": [
    "Revival garage rock (años 2000)",
    "El regreso de las guitarras sucias y los estribillos cortos a principios de los 2000, de Estocolmo a Nashville."
   ],
@@ -1256,7 +1256,7 @@
    "Anarcopunk",
    "El punk como movimiento político: pacifismo, DIY, portadas en collage y sellos independientes."
   ],
-  "crust-d-beat": [
+  "crust-dbeat": [
    "Crust y d-beat",
    "Hardcore ennegrecido por el metal: el d-beat de Discharge, guitarras grasientas y visiones apocalípticas."
   ],
@@ -1396,7 +1396,7 @@
    "British blues boom",
    "Jóvenes británicos que descubrieron el blues de Chicago y lo tocaron más fuerte: el caldo de cultivo del hard rock."
   ],
-  "soul-blues-contemporary-blues": [
+  "soul-blues": [
    "Soul blues y blues contemporáneo",
    "Un blues teñido de southern soul, luego la nueva generación: guitarristas y cantantes de hoy."
   ],
@@ -1516,7 +1516,7 @@
    "Chimurenga y jit",
    "La música de Zimbabue: guitarras que imitan la mbira, cantos de liberación y baile jit."
   ],
-  "zamrock-70s-afro-rock": [
+  "zamrock-afro-rock": [
    "Zamrock y afro-rock de los 70",
    "El rock psicodélico de Zambia y Nigeria: fuzz, wah-wah y ritmos africanos."
   ],
@@ -1528,7 +1528,7 @@
    "Bhangra y Asian underground",
    "La diáspora surasiática del Reino Unido: bhangra panyabí, tablas y drum & bass, dub y rock."
   ],
-  "enka-traditional-japanese-music": [
+  "enka-traditional-japanese": [
    "Enka y música tradicional japonesa",
    "La balada sentimental japonesa, vibrato y nostalgia, y el shakuhachi de los monjes zen."
   ],
@@ -1544,7 +1544,7 @@
    "Exotica y space age pop",
    "Los sueños de islas lejanas y espacio exterior de los años 50: percusiones, cantos de pájaros, orquestas en estéreo."
   ],
-  "contemporary-avant-garde-music": [
+  "contemporary-avant-garde": [
    "Música contemporánea y de vanguardia",
    "La música culta de posguerra: azar, masas sonoras, pianola y escucha profunda."
   ],
@@ -1608,7 +1608,7 @@
    "Eurobeat y fábrica de éxitos",
    "Dance-pop a medida, sintetizadores y bajos saltarines: la máquina de éxitos de Stock Aitken Waterman y sus vecinos."
   ],
-  "hard-dance-hardstyle-happy-hardcore": [
+  "hardstyle-happy-hardcore": [
    "Hard dance (hardstyle y happy hardcore)",
    "Bombos distorsionados, melodías eufóricas y tempos rápidos: la música de baile dura de los Países Bajos, Alemania y el Reino Unido."
   ],
@@ -1768,7 +1768,7 @@
    "Adult contemporary",
    "Pop de radio para adultos: baladas, producción pulida y grandes voces."
   ],
-  "easy-listening-lounge-library-music": [
+  "easy-listening-lounge": [
    "Easy listening, lounge y música de librería",
    "Orquestas suaves, metales aterciopelados, bossa de cóctel y música de catálogo para la televisión."
   ],
@@ -1788,7 +1788,7 @@
    "Canciones de marineros",
    "Shanties y baladas marineras, cantadas a coro para halar los cabos."
   ],
-  "indigenous-music-of-north-america": [
+  "north-american-indigenous-music": [
    "Músicas indígenas de Norteamérica",
    "Cantos, flautas y protesta de las Primeras Naciones: del folk de Buffy Sainte-Marie al powwow eléctrico."
   ],
@@ -1868,7 +1868,7 @@
    "Pop ruso y postsoviético",
    "Pop, dance y canción del mundo postsoviético, de la variété de los 90 a la nueva escena independiente."
   ],
-  "japanese-rock-1960s-80s": [
+  "japanese-rock-60s-80s": [
    "Rock japonés (años 60-80)",
    "Group sounds, rock psicodélico y hard rock, folk rock y rock de estadio: el rock japonés antes de los 90."
   ],
@@ -1876,7 +1876,7 @@
    "Folk y rock coreanos",
    "El rock psicodélico de Shin Joong-hyun, el folk protesta de los 70 y el rock y las canciones militantes de los 80."
   ],
-  "korean-pop-indie-before-k-pop": [
+  "early-korean-pop": [
    "Pop e indie coreanos (antes del K-pop)",
    "Baladas y pop de autor de los 80, luego el rock independiente y el pop de Hongdae."
   ],
@@ -1888,7 +1888,7 @@
    "Rock argentino (rock nacional)",
    "El rock cantado en español nacido en Buenos Aires: psicodelia, blues, progresivo, punk y heavy, luego rock de estadio y alternativo."
   ],
-  "brazilian-rock-jovem-guarda-brock": [
+  "brazilian-rock": [
    "Rock brasileño (Jovem Guarda y BRock)",
    "Del rock yeyé de la Jovem Guarda al BRock de los 80 y el indie de los 2000."
   ],
@@ -1980,7 +1980,7 @@
    "Canción vietnamita (tân nhạc)",
    "Tân nhạc, nhạc vàng y canción de Saigón: Trịnh Công Sơn, Phạm Duy, Khánh Ly, y el soul y el rock del Saigón de los 60-70."
   ],
-  "taiwanese-folk-pop-campus-folk": [
+  "taiwanese-campus-folk": [
    "Folk y pop taiwaneses (campus folk)",
    "El movimiento campus folk de los 70, luego el pop de autor y el rock de Taiwán durante y después de la ley marcial."
   ],

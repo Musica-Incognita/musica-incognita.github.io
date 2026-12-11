@@ -89,11 +89,11 @@ const loadLang = l => window.MI_I18N[l] ? Promise.resolve() : new Promise((ok, k
 //   Moyen-Orient & Asie pétrole, classique moderne ardoise, musique classique blanc cassé (beige).
 // tone : ton calculé (noir, marron, bordeaux, olive, pétrole, ardoise, beige) au lieu d'une couleur vive ; light : aplat clair imposé.
 const FAM_COLOR = { rock: { h: 25 }, punk: { h: 50 }, metal: { h: 0, tone: 'black' }, 'country-folk': { h: 12, tone: 'wine' },
-  'soul-r-b-funk': { h: 308 }, jazz: { h: 280 }, blues: { h: 264 },
+  'soul-rnb-funk': { h: 308 }, jazz: { h: 280 }, blues: { h: 264 },
   pop: { h: 352, light: true }, 'french-chanson-pop': { h: 328 }, electronic: { h: 95 }, 'drum-bass': { h: 112 },
   'bass-music': { h: 105, tone: 'olive' }, 'hip-hop': { h: 55, tone: 'brown' }, 'french-language-rap': { h: 35, tone: 'brown' },
   africa: { h: 146 }, 'latin-america': { h: 165 }, 'reggae-caribbean': { h: 190 }, 'european-music': { h: 212 },
-  'middle-east-maghreb-asia': { h: 195, tone: 'petrol' }, 'modern-classical-experimental-soundtracks': { h: 235, tone: 'slate' },
+  'middle-east-maghreb-asia': { h: 195, tone: 'petrol' }, 'modern-classical-experimental': { h: 235, tone: 'slate' },
   'classical-music': { h: 80, tone: 'ivory' } };
 const FAMC = Object.fromEntries(DB.families.map((f, i) => [f.id, FAM_COLOR[f.id] || { h: (i * 137) % 360 }]));
 // chroma la plus forte que l'écran sRGB peut afficher pour cette clarté et cette teinte (couleurs vives sans écrêtage)
@@ -484,9 +484,9 @@ function apiPage() {
 // cartes de familles : colonnes fixes, déplier une carte ne fait rien changer de colonne. Familles proches ensemble,
 // les plus grandes en tête, chaque famille satellite juste sous sa grande famille : guitares et musiques afro-américaines,
 // puis pop, électronique et rap, puis musiques du monde. Une famille absente de la table va dans la dernière colonne.
-const FAM_COLS = [['rock', 'metal', 'punk', 'country-folk', 'soul-r-b-funk', 'jazz', 'blues'],
+const FAM_COLS = [['rock', 'metal', 'punk', 'country-folk', 'soul-rnb-funk', 'jazz', 'blues'],
   ['pop', 'french-chanson-pop', 'electronic', 'drum-bass', 'bass-music', 'hip-hop', 'french-language-rap'],
-  ['reggae-caribbean', 'latin-america', 'africa', 'middle-east-maghreb-asia', 'european-music', 'modern-classical-experimental-soundtracks', 'classical-music']];
+  ['reggae-caribbean', 'latin-america', 'africa', 'middle-east-maghreb-asia', 'european-music', 'modern-classical-experimental', 'classical-music']];
 // ---------- carte du monde (#/map) ----------
 // Fond : assets/world.js (scripts/worldmap.py : Natural Earth, projection Equal Earth), chargé à la première visite.
 // La carte est construite une fois (par langue), puis replacée dans chaque rendu : le zoom et la position restent.

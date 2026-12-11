@@ -119,7 +119,7 @@ Kid Koala | CA | | Carpal Tunnel Syndrome (2000)
 Cut Chemist | US | | The Audience's Listening (2006)
 C2C | FR | m | Tetra (2012)
 
-## Gangsta rap & G-funk West Coast | west-coast-gangsta-rap-g-funk | 1988-1998 | Compton et Long Beach : synthés funk, basses rondes, récits de rue.
+## Gangsta rap & G-funk West Coast | gangsta-rap-g-funk | 1988-1998 | Compton et Long Beach : synthés funk, basses rondes, récits de rue.
 N.W.A | US | m | Straight Outta Compton (1988); Niggaz4Life (1991)
 Dr. Dre | US | | The Chronic (1992); 2001 (1999)
 Snoop Dogg | US | | Doggystyle (1993); Tha Doggfather (1996)
@@ -172,7 +172,7 @@ Killer Mike | US |  | * solo
 Big K.R.I.T. | US |  | * solo
 Devin the Dude | US |  | * solo
 
-## Memphis rap & chopped and screwed | memphis-rap-chopped-and-screwed | 1991-2005 | Cassettes lo-fi, basses 808 caverneuses, ambiance horrifique et sirop codéiné.
+## Memphis rap & chopped and screwed | memphis-rap | 1991-2005 | Cassettes lo-fi, basses 808 caverneuses, ambiance horrifique et sirop codéiné.
 Three 6 Mafia | US | fx | Mystic Stylez (1995); Chapter 2: World Domination (1997); When the Smoke Clears: Sixty 6, Sixty 1 (2000)
 DJ Screw | US | | 3 'n the Mornin' (Part Two) (1995); All Screwed Up (1995)
 Tommy Wright III | US | | Ashes 2 Ashes, Dust 2 Dust (1994)
@@ -184,7 +184,7 @@ DJ Paul | US | | Volume 16: For Da Summa (1994)
 Gangsta Boo | US | f | Enquiring Minds (1998)
 Lord Infamous | US | | Lord of Terror (1994)
 
-## Bounce & dirty south 2000s | bounce-2000s-dirty-south | 1998-2010 | New Orleans, Houston, Atlanta : Cash Money, crunk et chopped not slopped.
+## Bounce & dirty south 2000s | bounce-dirty-south | 1998-2010 | New Orleans, Houston, Atlanta : Cash Money, crunk et chopped not slopped.
 @Lil Wayne
 @T.I.
 Juvenile | US | | 400 Degreez (1998)
@@ -233,7 +233,7 @@ Westside Gunn | US |  | * solo
 Ivy Sole | US | f | Overgrown (2018)
 Moor Mother | US | f | Fetish Bones (2016); Jazz Codes (2022)
 
-## Hip-hop instrumental & beat scene | instrumental-hip-hop-beat-scene | 1996-2015 | Les producteurs comme auteurs : boucles, MPC, swing décalé, lo-fi.
+## Hip-hop instrumental & beat scene | instrumental-hip-hop | 1996-2015 | Les producteurs comme auteurs : boucles, MPC, swing décalé, lo-fi.
 @Gang Starr
 J Dilla | US | | Donuts (2006); Welcome 2 Detroit (2001); The Shining (2006)
 DJ Shadow | US | | Endtroducing..... (1996); The Private Press (2002)
@@ -267,7 +267,7 @@ Uyama Hiroto | JP | | A Son of the Sun (2008)
 Jinsang | US | | Life (2016)
 Tomppabeats | FI | | Harbor (2016)
 
-## Hip-hop mainstream 2000-2020 | mainstream-hip-hop-2000-2020 | 2000-2020 | Les grands noms qui ont dominé les charts et redéfini le rap.
+## Hip-hop mainstream 2000-2020 | mainstream-hip-hop | 2000-2020 | Les grands noms qui ont dominé les charts et redéfini le rap.
 @Jay-Z
 @Missy Elliott
 Kanye West | US | | My Beautiful Dark Twisted Fantasy (2010); The College Dropout (2004); Late Registration (2005)
@@ -351,7 +351,7 @@ Ken Carson | US | | X (2022); A Great Chaos (2023)
 Yeat | US | | 2 Alive (2022)
 Destroy Lonely | US | | If Looks Could Kill (2023)
 
-## Hip-hop West Coast & East Coast 2010s | 2010s-west-coast-east-coast-hip-hop | 2010-2025 | La génération post-Kanye : réalisme, introspection et beats aventureux.
+## Hip-hop West Coast & East Coast 2010s | 2010s-hip-hop | 2010-2025 | La génération post-Kanye : réalisme, introspection et beats aventureux.
 @Kendrick Lamar
 Vince Staples | US | | Summertime '06 (2015); Big Fish Theory (2017); Ramona Park Broke My Heart (2022)
 Pusha T | US | | Daytona (2018); My Name Is My Name (2013)

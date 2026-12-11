@@ -2,7 +2,7 @@
 
 # FAMILY Blues
 
-## Blues classique féminin | classic-women-s-blues | 1920-1955 | Les « blues queens » : vaudeville, cabarets et premières stars du disque noir.
+## Blues classique féminin | classic-womens-blues | 1920-1955 | Les « blues queens » : vaudeville, cabarets et premières stars du disque noir.
 @Sister Rosetta Tharpe
 @Memphis Minnie
 Bessie Smith | US | f | The Essential Bessie Smith (1997, compil); The World's Greatest Blues Singer (1948, compil)
@@ -62,7 +62,7 @@ Elmore James | US | | Blues After Hours (1960)
 Junior Wells | US | | Hoodoo Man Blues (1965)
 Magic Sam | US | | West Side Soul (1967)
 
-## Blues électrique (Texas, Memphis, West Coast) | electric-blues-texas-memphis-west-coast | 1945-1975 | B.B. King, T-Bone Walker et les rois de la guitare blues.
+## Blues électrique (Texas, Memphis, West Coast) | electric-blues | 1945-1975 | B.B. King, T-Bone Walker et les rois de la guitare blues.
 B.B. King | US | | Live at the Regal (1965, live); Completely Well (1969); Live in Cook County Jail (1971, live)
 Albert King | US | | Born Under a Bad Sign (1967); Live Wire/Blues Power (1968, live)
 Freddie King | US | | Let's Hide Away and Dance Away with Freddy King (1961)
@@ -120,7 +120,7 @@ Alabama Shakes | US | fx | * groupe
 Dr Feelgood | GB | m | * groupe
 Eric Clapton | GB |  | * solo
 
-## Soul blues & blues contemporain | soul-blues-contemporary-blues | 1968-2025 | Le blues teinté de soul du Sud, puis la relève : guitaristes et chanteurs d'aujourd'hui.
+## Soul blues & blues contemporain | soul-blues | 1968-2025 | Le blues teinté de soul du Sud, puis la relève : guitaristes et chanteurs d'aujourd'hui.
 @Keb' Mo'
 @Robert Cray
 @Fantastic Negrito
