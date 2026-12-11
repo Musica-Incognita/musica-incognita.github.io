@@ -328,7 +328,7 @@ class BaseCompacte(unittest.TestCase):
         self.assertTrue(all(isinstance(x, list) for r in rows for x in r[K["albums"]]))
         self.assertTrue(all(r and r[-1] is not None for r in rows))  # valeurs null finales retirées
         self.assertTrue(all(isinstance(i, int) for s in c["subgenres"] for i in s["artists"]))
-        self.assertFalse({"mb", "verifiedAlbums", "women", "families"} & set(c["stats"]))
+        self.assertFalse({"mb", "verifiedAlbums", "withWomen", "families"} & set(c["stats"]))
         self.assertNotIn("i18n", c)
 
     def test_identifiant_deduit_du_nom(self):

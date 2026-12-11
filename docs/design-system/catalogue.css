@@ -13,6 +13,6 @@ body.cat{background:var(--bg)}
 .cat .sw.bg{background:var(--bg)}.cat .sw.page{background:var(--page)}.cat .sw.fg{background:var(--fg)}.cat .sw.mut{background:var(--mut)}
 .cat .sw.line{background:var(--line)}.cat .sw.line-strong{background:var(--line-strong)}.cat .sw.soft{background:var(--soft)}.cat .sw.box{background:var(--box)}
 .cat .sw.link{background:var(--link)}.cat .sw.gold{background:var(--gold)}.cat .sw.goldbg{background:var(--goldbg)}
-.cat .sw.f-f{background:var(--f-f)}.cat .sw.f-m{background:var(--f-m)}.cat .sw.f-n{background:var(--f-n)}.cat .sw.fs{background:var(--fs)}.cat .sw.tint{background:var(--tint)}
+.cat .sw.f-f{background:var(--comp-f)}.cat .sw.f-m{background:var(--comp-m)}.cat .sw.f-n{background:var(--comp-nb)}.cat .sw.fs{background:var(--fs)}.cat .sw.tint{background:var(--tint)}
 .cat .row>.field,.cat .row>.search{flex:1;width:auto;max-width:var(--search-w)}
 @media (max-width:800px){.cat .row>.lab{width:100%}}

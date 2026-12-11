@@ -46,10 +46,10 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 | `--svc-apple` / `-ink` | `#fa2d48` / `#ffffff` | idem | Lien d'écoute Apple Music |
 | `--svc-amazon` / `-ink` | `#34dde6` / `#000000` | idem | Lien d'écoute Amazon Music |
 | `--svc-deezer` / `-ink` | `#a238ff` / `#ffffff` | idem | Lien d'écoute Deezer |
-| `--f-f` | `#b0279f` | `#f08ae0` | Icône féminin, cœur du pied de page |
-| `--f-m` | `#2f63b0` | `#8cb4f0` | Icône masculin |
-| `--f-n` | `#18866a` | `#6fd6b4` | Icône non binaire |
-| `--f-u` | `--mut` | `--mut` | Icône composition non vérifiée |
+| `--comp-f` | `#b0279f` | `#f08ae0` | Icône féminin, cœur du pied de page |
+| `--comp-m` | `#2f63b0` | `#8cb4f0` | Icône masculin |
+| `--comp-nb` | `#18866a` | `#6fd6b4` | Icône non binaire |
+| `--comp-u` | `--mut` | `--mut` | Icône composition non vérifiée |
 | `--on-fc` | `#ffffff` | (identique) | Texte blanc sur aplat de famille foncé |
 | `--ink` | `#16161a` | (identique) | Texte encre sur aplat de famille clair |
 | `--shade` | `#000` | (identique) | Couleur de base des ombres et du voile |
@@ -274,7 +274,7 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--viewport-h` | 100 vh | 100 vh | Hauteur de l'écran (colonne des filtres, mise en page) |
 | `--chev`, `--chev-gap`, `--chev-bw`, `--chev-rot` | 6 px, 5 px, 1,6 px, 45° | idem | Chevron de l'arbre des styles : taille, marge, trait, angle (fermé : `-45°`, ouvert : `45°`) |
 | `--clip-lines` | 2 | idem | Lignes visibles d'un bloc coupé `.clip` fermé |
-| `--sx-size`, `--sx-shift` | 1 em, −0,14 em | idem | Icône de composition : hauteur et décalage vertical |
+| `--inline-ico-size`, `--inline-ico-shift` | 1 em, −0,14 em | idem | Icône de composition : hauteur et décalage vertical |
 | `--star-shift` | −0,22 em | idem | Étoile des albums classés dans le texte : décalage vertical (centrée à l'œil sur « Titre (année) ») |
 | `--dur` | 0,2 s | 0,2 s | Durée des transitions (chevrons, tiroir) |
 
@@ -302,13 +302,13 @@ Les transitions sont coupées quand le système demande moins d'animations (`pre
 
 ## Icônes
 
-- **Composition** (`ICO`, SVG en ligne, hauteur 1 em, trait 1,7) : féminin ♀ (`--f-f`), masculin ♂ (`--f-m`), mixte
-  (les deux côte à côte), non binaire (cercle et trait, `--f-n`), non vérifiée (point d'interrogation, `--f-u`). Toujours en SVG, jamais en caractères Unicode, pour
+- **Composition** (`ICO`, SVG en ligne, hauteur 1 em, trait 1,7) : féminin ♀ (`--comp-f`), masculin ♂ (`--comp-m`), mixte
+  (les deux côte à côte), non binaire (cercle et trait, `--comp-nb`), non vérifiée (point d'interrogation, `--comp-u`). Toujours en SVG, jamais en caractères Unicode, pour
   l'alignement.
 - **Boutons** : SVG au trait (`stroke-width` 2 à 2,4, extrémités arrondies) en `currentColor` : menu, loupe, dé
   (« Artiste au hasard »), étoile (« Classement des albums »), roue dentée (« Paramètres »), filtres, copier, coche, croix.
 - **Étoile** (`ICO_STAR` dans `app.js`) : SVG au trait comme les autres icônes, en `--gold` (`.star`), marque des
-  albums classés ; dans le texte, taille et ligne de base des icônes de composition (`--sx-size`, `--sx-shift`).
+  albums classés ; dans le texte, taille et ligne de base des icônes de composition (`--inline-ico-size`, `--inline-ico-shift`).
 - **Chevron** des familles dans les filtres : petit angle dessiné en CSS (bordure), qui pivote à l'ouverture.
 
 ## Logo

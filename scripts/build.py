@@ -911,7 +911,7 @@ def compact(db):
             d["a"] = idx[d["a"]]
             d.pop("ar", None)
         albums.append(d)
-    stats = {k: v for k, v in db["stats"].items() if k not in ("mb", "verifiedAlbums", "women", "families")}
+    stats = {k: v for k, v in db["stats"].items() if k not in ("mb", "verifiedAlbums", "withWomen", "families")}
     out = dict(db, artists=artists, subgenres=subgenres, charts=dict(db["charts"], albums=albums), stats=stats)
     del out["i18n"]
     return out
@@ -996,7 +996,7 @@ def main():
         "stats": {
             "artists": len(artists), "subgenres": len(subgenres), "families": len(families),
             "albums": sum(len(a["albums"]) for a in artists.values()),
-            "women": sum(1 for a in artists.values() if a["comp"] in ("f", "fx")),
+            "withWomen": sum(1 for a in artists.values() if a["comp"] in ("f", "fx")),
             "countries": len(used),
             "mb": sum(1 for a in artists.values() if a.get("mbid")),
             "verifiedAlbums": sum(1 for a in artists.values() for x in a["albums"] if x.get("v")),
@@ -1009,7 +1009,7 @@ def main():
     (REPORTS / "build-warnings.txt").write_text("\n".join(warnings) + "\n", encoding="utf-8")
     st = db["stats"]
     print(f"{st['artists']} artistes, {st['albums']} albums, {st['subgenres']} sous-genres, "
-          f"{st['families']} familles, {st['countries']} pays, {st['women']} artistes femmes ou groupes avec au moins une femme")
+          f"{st['families']} familles, {st['countries']} pays, {st['withWomen']} artistes femmes ou groupes avec au moins une femme")
     print(f"MusicBrainz: {st['mb']} artistes identifiés, {st['verifiedAlbums']} albums vérifiés")
     print(f"{len(warnings)} avertissements -> data/reports/build-warnings.txt")
     print(f"site -> _site/ ({n_pages} pages ; en local : python3 scripts/make.py serve)")

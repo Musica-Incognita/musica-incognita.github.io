@@ -218,7 +218,7 @@ def unpack_check(site, base):
             x.pop("mb", None); x.pop("v", None)
     for g in db["charts"]["albums"]:
         g.pop("m", None)
-    db["stats"] = {k: v for k, v in db["stats"].items() if k not in ("mb", "verifiedAlbums", "women", "families")}
+    db["stats"] = {k: v for k, v in db["stats"].items() if k not in ("mb", "verifiedAlbums", "withWomen", "families")}
     del db["i18n"]  # traductions des données : servies à part (assets/i18n/<code>.js)
     diff = sorted(k for k in set(db) | set(got) if db.get(k) != got.get(k))
     print(f"  clés différentes : {', '.join(diff) or 'aucune'}")

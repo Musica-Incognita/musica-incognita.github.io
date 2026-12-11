@@ -204,13 +204,13 @@ function pass(a, ignore) {
 const anyFilter = () => st.country.length || st.comp.length || st.decade.length || st.subgenre.length || st.ranked;
 // critères qui portent sur les albums : album classé, décennie de sortie
 // décennies ; les œuvres d'avant 1900 (musique classique) sont regroupées sous « 0 », affiché « Avant 1900 »
-const decOf = x => !x.y ? '' : x.y < 1900 ? '0' : String(Math.floor(x.y / 10) * 10);
-const decName = d => d === '0' ? T('filters.before_1900') : T('filters.decade', { d });
-const albumOk = (x, ignore) => (!st.ranked || x.c) && (!st.decade.length || ignore === 'decade' || st.decade.includes(decOf(x)));
+const decadeOf = x => !x.y ? '' : x.y < 1900 ? '0' : String(Math.floor(x.y / 10) * 10);
+const decadeName = d => d === '0' ? T('filters.before_1900') : T('filters.decade', { d });
+const albumOk = (x, ignore) => (!st.ranked || x.c) && (!st.decade.length || ignore === 'decade' || st.decade.includes(decadeOf(x)));
 const albumFilter = () => st.ranked || st.decade.length;
-const decTxt = () => T('filters.albums_from', { decades: orList(st.decade.map(decName)) });
+const decadeTxt = () => T('filters.albums_from', { decades: orList(st.decade.map(decadeName)) });
 // styles : familles et sous-genres cochés, combinés en OU ; une famille cochée = tous ses sous-genres
-const styTxt = () => { const fams = DB.families.filter(f => f.subs.every(x => st.subgenre.includes(x)));
+const subgenreTxt = () => { const fams = DB.families.filter(f => f.subs.every(x => st.subgenre.includes(x)));
   const rest = st.subgenre.filter(x => !fams.some(f => f.subs.includes(x)));
   return orList(fams.map(f => f.name).concat(rest.map(x => S[x].name))); };
 function tree() {
@@ -235,13 +235,13 @@ function fillSelects() {
   const cnt = (key, fn) => { const m = {}; DB.artists.filter(a => pass(a, key)).forEach(a => fn(a).forEach(k => m[k] = (m[k] || 0) + 1)); return m; };
   const cc = cnt('country', a => [a.country]);
   multi('#msCountry', 'country', Object.keys(DB.countries).sort((x, y) => country(x).localeCompare(country(y), LANG)), cc, country, flagOf);
-  const dc = cnt('decade', a => [...new Set(a.albums.filter(x => x.y && albumOk(x, 'decade')).map(decOf))]);
-  multi('#msDec', 'decade', Object.keys(dc).concat(st.decade).filter((v, i, l) => l.indexOf(v) === i).sort(), dc, d => { const t = decName(d); return t[0].toUpperCase() + t.slice(1); });
+  const dc = cnt('decade', a => [...new Set(a.albums.filter(x => x.y && albumOk(x, 'decade')).map(decadeOf))]);
+  multi('#msDecade', 'decade', Object.keys(dc).concat(st.decade).filter((v, i, l) => l.indexOf(v) === i).sort(), dc, d => { const t = decadeName(d); return t[0].toUpperCase() + t.slice(1); });
   const sc = cnt('comp', a => [compOf(a)]);
-  document.querySelectorAll('#fSex input').forEach(i => { i.checked = st.comp.includes(i.value); i.parentNode.querySelector('.cnt').textContent = sc[i.value] || 0; });
-  $('#fCanon').checked = !!st.ranked;
+  document.querySelectorAll('#fComp input').forEach(i => { i.checked = st.comp.includes(i.value); i.parentNode.querySelector('.cnt').textContent = sc[i.value] || 0; });
+  $('#fRanked').checked = !!st.ranked;
   // sections repliables : nombre de choix actifs à côté du titre, visible même repliée
-  $('#foldSex .fold-n').textContent = st.comp.length || ''; $('#foldSty .fold-n').textContent = st.subgenre.length || '';
+  $('#foldComp .fold-n').textContent = st.comp.length || ''; $('#foldSubgenre .fold-n').textContent = st.subgenre.length || '';
 }
 // liste déroulante avec recherche et cases à cocher
 function multi(sel, key, values, counts, label, pre = () => '') {
@@ -281,17 +281,17 @@ const compOf = a => a.comp || 'u';
 const typeName = t => ({ Person: T('artist.solo_artist'), Group: T('artist.band'), Choir: T('artist.choir'),
   Orchestra: T('artist.orchestra'), Character: T('artist.character'), Other: T('artist.other') })[t] || esc(t);
 const isGroup = a => a.type === 'Group' || a.type === 'Orchestra' || a.type === 'Choir' || (a.type !== 'Person' && compOf(a) === 'fx');
-const compName = k => ({ f: T('sex.female'), fx: T('sex.mixed'), m: T('sex.male'), nb: T('sex.non_binary'), u: T('sex.unverified') })[k];
+const compName = k => ({ f: T('comp.female'), fx: T('comp.mixed'), m: T('comp.male'), nb: T('comp.non_binary'), u: T('comp.unverified') })[k];
 const compTitle = a => { const k = compOf(a), g = isGroup(a);
-  return k === 'u' ? T('sex.title_unverified') : k === 'nb' ? T('sex.title_non_binary') : k === 'fx' ? T('sex.title_mixed_band') : k === 'f' ? (g ? T('sex.title_female_band') : T('sex.title_woman')) : (g ? T('sex.title_male_band') : T('sex.title_man')); };
+  return k === 'u' ? T('comp.title_unverified') : k === 'nb' ? T('comp.title_non_binary') : k === 'fx' ? T('comp.title_mixed_band') : k === 'f' ? (g ? T('comp.title_female_band') : T('comp.title_woman')) : (g ? T('comp.title_male_band') : T('comp.title_man')); };
 // symboles de composition dessinés en SVG (les glyphes ♀ ♂ ⚲ s'alignent différemment selon les polices)
 const ICO = (() => { const F = (x, c) => `<g stroke="${c}"><circle cx="${x + 6}" cy="6" r="4"/><path d="M${x + 6} 10v5.2M${x + 3.4} 12.7h5.2"/></g>`,
     M = (x, c) => `<g stroke="${c}"><circle cx="${x + 5.5}" cy="10" r="4"/><path d="M${x + 8.4} 7.1l4.6-4.6M${x + 9} 2.5h4v4"/></g>`,
     svg = (w, b) => `<svg viewBox="0 0 ${w} 16" width="${w / 16}em" height="1em" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${b}</svg>`;
-  return { f: svg(12, F(0, 'var(--f-f)')), m: svg(14, M(0, 'var(--f-m)')), fx: svg(29, F(0, 'var(--f-f)') + M(14.5, 'var(--f-m)')),
-    nb: svg(12, `<g stroke="var(--f-n)"><circle cx="6" cy="6" r="4"/><path d="M6 10v5.2"/></g>`),
-    u: svg(12, `<g stroke="var(--f-u)"><path d="M3 5.2a3 3 0 1 1 4.2 2.7C6.4 8.3 6 8.9 6 9.8v1"/><path d="M6 14.2v.1"/></g>`) }; })();
-const compSym = a => `<span class="sx s-${compOf(a)}" title="${compTitle(a)}">${ICO[compOf(a)]}</span>`;
+  return { f: svg(12, F(0, 'var(--comp-f)')), m: svg(14, M(0, 'var(--comp-m)')), fx: svg(29, F(0, 'var(--comp-f)') + M(14.5, 'var(--comp-m)')),
+    nb: svg(12, `<g stroke="var(--comp-nb)"><circle cx="6" cy="6" r="4"/><path d="M6 10v5.2"/></g>`),
+    u: svg(12, `<g stroke="var(--comp-u)"><path d="M3 5.2a3 3 0 1 1 4.2 2.7C6.4 8.3 6 8.9 6 9.8v1"/><path d="M6 14.2v.1"/></g>`) }; })();
+const compSym = a => `<span class="inline-ico comp-${compOf(a)}" title="${compTitle(a)}">${ICO[compOf(a)]}</span>`;
 const compMark = a => ' ' + compSym(a);
 const aLink = a => `<a href="#/artist/${a.id}">${esc(a.name)}</a>${compMark(a)}`;
 const sLink = id => `<a href="#/subgenre/${id}">${esc(S[id].name)}</a>`;
@@ -684,10 +684,10 @@ const resetLimits = () => { resultLimit = 300; chartPage = 0; };
 function results() {
   const list = DB.artists.filter(a => pass(a));
   const parts = [];
-  if (st.subgenre.length) parts.push(styTxt());
+  if (st.subgenre.length) parts.push(subgenreTxt());
   if (st.comp.length) parts.push(orList(st.comp.map(compName)));
   if (st.country.length) parts.push(orList(st.country.map(country)));
-  if (st.decade.length) parts.push(decTxt());
+  if (st.decade.length) parts.push(decadeTxt());
   if (st.ranked) parts.push(T('results.ranked'));  // suivi de l'étoile (HTML) dans le sous-titre
   const bySub = {};
   list.forEach(a => a.subs.forEach(s => (bySub[s] = bySub[s] || new Set()).add(a.id)));
@@ -744,7 +744,7 @@ function subPage(id) {
    <tr><th>${T('common.period')}</th><td>${esc(s.era)}</td></tr>
    <tr><th>${T('subgenre.origins')}</th><td>${topC.join(', ')}</td></tr>
    <tr><th>${T('common.artists')}</th><td>${ar.length}</td></tr>
-   <tr><th>${T('common.composition')}</th><td>${COMPS.filter(k => ns[k]).map(k => `${ns[k]} <span class="sx s-${k}">${ICO[k]}</span>`).join(' · ')}</td></tr>
+   <tr><th>${T('common.composition')}</th><td>${COMPS.filter(k => ns[k]).map(k => `${ns[k]} <span class="inline-ico comp-${k}">${ICO[k]}</span>`).join(' · ')}</td></tr>
    ${related.length ? `<tr><td colspan="2" class="hd">${T('subgenre.neighbouring_subgenres')}</td></tr><tr><td colspan="2">${related.map(sLink).join(' · ')}</td></tr>` : ''}
   </table>
   <p class="lead wide"><b>${esc(s.name)}</b> (${esc(s.era)}) - ${esc(s.desc)}</p>
@@ -817,10 +817,10 @@ function render() {
   else if (h === '#/') html = home();
   else html = notFound();  // route inconnue (en ligne, une adresse inconnue n'a pas de page : 404.html)
   const fl = [];
-  if (st.subgenre.length) fl.push(T('filters.banner_styles', { v: esc(styTxt()) }));
+  if (st.subgenre.length) fl.push(T('filters.banner_styles', { v: esc(subgenreTxt()) }));
   if (st.country.length) fl.push(T('filters.banner_countries', { n: st.country.length, v: esc(orList(st.country.map(country))) }));
-  if (st.comp.length) fl.push(T('filters.banner_composition', { v: orList(st.comp.map(k => compName(k) + ' ' + `<span class="sx">${ICO[k]}</span>`)) }));
-  if (st.decade.length) fl.push(esc(decTxt()));
+  if (st.comp.length) fl.push(T('filters.banner_composition', { v: orList(st.comp.map(k => compName(k) + ' ' + `<span class="inline-ico">${ICO[k]}</span>`)) }));
+  if (st.decade.length) fl.push(esc(decadeTxt()));
   if (st.ranked) fl.push(`${T('filters.banner_ranked')} <span class="star">${ICO_STAR}</span>`);
   const banner = fl.length ? `<div class="filt">${T('filters.active')} - ${fl.join(' · ')} · <a href="#" id="clearf">${T('filters.clear')}</a></div>` : '';
   const fam = kind === 'a' && A[key] ? S[A[key].subs[0]].family : kind === 'g' && S[key] ? S[key].family
@@ -845,7 +845,7 @@ function render() {
   if (h2) { const ph = document.createElement('div'); ph.className = fam ? 'ph fam' : 'ph'; const cr = w.querySelector(':scope>.crumb'), su = h2.nextElementSibling;
     h2.before(ph); [cr, h2, su && su.classList.contains('sub-t') ? su : null].filter(Boolean).forEach(e => ph.append(e)); }
   w.querySelectorAll('table.wt').forEach(t => { const d = document.createElement('div'); d.className = 'tbl'; t.before(d); d.append(t); });
-  document.querySelectorAll('.sx:empty').forEach(e => e.innerHTML = ICO[e.className.match(/s-(\w+)/)[1]]);
+  document.querySelectorAll('.inline-ico:empty').forEach(e => e.innerHTML = ICO[e.className.match(/\bcomp-(f|fx|m|nb|u)\b/)[1]]);
   w.querySelectorAll('.clip').forEach(c => { const li = [...c.querySelectorAll('li')];
     if (li.length ? new Set(li.map(l => l.offsetTop)).size <= 2 : c.scrollHeight <= c.clientHeight + 2) { c.classList.add('fits'); return; }
     const b = document.createElement('button'); b.className = 'all'; b.textContent = T('page.show_all');
@@ -875,11 +875,11 @@ function render() {
   const c = $('#clearf'); if (c) c.onclick = e => { e.preventDefault(); $('#reset').click(); };
 }
 function onFilter() {
-  st.comp = [...document.querySelectorAll('#fSex input:checked')].map(i => i.value); st.ranked = $('#fCanon').checked ? '1' : '';
+  st.comp = [...document.querySelectorAll('#fComp input:checked')].map(i => i.value); st.ranked = $('#fRanked').checked ? '1' : '';
   resetLimits(); render();
 }
-['#fCanon'].forEach(s => $(s).addEventListener('change', onFilter));
-document.querySelectorAll('#fSex input').forEach(i => i.addEventListener('change', onFilter));
+['#fRanked'].forEach(s => $(s).addEventListener('change', onFilter));
+document.querySelectorAll('#fComp input').forEach(i => i.addEventListener('change', onFilter));
 const resetFilters = () => { st.country = []; st.decade = []; st.comp = []; st.subgenre = []; st.ranked = ''; resetLimits(); };
 $('#brand').onclick = e => { e.preventDefault(); resetFilters();
   if (route() !== '#/') go('#/'); else render(); };

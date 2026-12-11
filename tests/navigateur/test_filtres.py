@@ -9,16 +9,16 @@ class Filtres(PageTest):
     def test_composition_dans_l_adresse_et_au_rechargement(self):
         p = self.page
         self.open("/?lang=fr")
-        p.click("#foldSex summary")
-        p.check('#fSex input[value="f"]')
+        p.click("#foldComp summary")
+        p.check('#fComp input[value="f"]')
         expect(self.h2()).to_have_text("Recherche filtrée")
-        p.check('#fSex input[value="fx"]')
+        p.check('#fComp input[value="fx"]')
         # virgules lisibles dans l'adresse (comp=f,fx, pas comp=f%2Cfx)
         expect(p).to_have_url(re.compile(r"/\?lang=fr&comp=f,fx$"))
         expect(p.locator("#main .filt")).to_contain_text("Filtres actifs")
         p.reload()
-        expect(p.locator('#fSex input[value="f"]')).to_be_checked()
-        expect(p.locator('#fSex input[value="fx"]')).to_be_checked()
+        expect(p.locator('#fComp input[value="f"]')).to_be_checked()
+        expect(p.locator('#fComp input[value="fx"]')).to_be_checked()
         expect(self.h2()).to_have_text("Recherche filtrée")
         p.click("#reset")
         expect(p).to_have_url(re.compile(r"/\?lang=fr$"))
@@ -26,7 +26,7 @@ class Filtres(PageTest):
 
     def test_lien_effacer_du_bandeau(self):
         self.open("/artist/the-beatles/?lang=fr&comp=m&ranked=1")
-        expect(self.page.locator("#fCanon")).to_be_checked()
+        expect(self.page.locator("#fRanked")).to_be_checked()
         self.page.click("#clearf")
         expect(self.page).to_have_url(re.compile(r"/artist/the-beatles/\?lang=fr$"))
         expect(self.page.locator("#main .filt")).to_have_count(0)
@@ -41,33 +41,33 @@ class Filtres(PageTest):
         self.open("/?lang=fr&comp=f")
         p.click('#main a[href^="/artist/"]')
         expect(p).to_have_url(re.compile(r"/artist/[^/]+/\?lang=fr&comp=f$"))
-        p.click("#foldSex summary")
-        p.uncheck('#fSex input[value="f"]')
+        p.click("#foldComp summary")
+        p.uncheck('#fComp input[value="f"]')
         expect(p).to_have_url(re.compile(r"/artist/[^/]+/\?lang=fr$"))
         p.go_back()
         expect(p).to_have_url(re.compile(r"/\?lang=fr&comp=f$"))
-        expect(p.locator('#fSex input[value="f"]')).to_be_checked()
+        expect(p.locator('#fComp input[value="f"]')).to_be_checked()
         expect(self.h2()).to_have_text("Recherche filtrée")
 
     def test_sections_repliees_par_defaut_avec_le_nombre_de_choix(self):
         p = self.page
         self.open("/?lang=fr&comp=f,fx&subgenre=surf-rock")
-        for sec in ("#foldSex", "#foldSty"):
+        for sec in ("#foldComp", "#foldSubgenre"):
             expect(p.locator(sec)).not_to_have_attribute("open", "")
-        expect(p.locator("#fSex")).to_be_hidden()
+        expect(p.locator("#fComp")).to_be_hidden()
         expect(p.locator("#reset")).to_be_in_viewport()
-        expect(p.locator("#foldSex .fold-n")).to_have_text("2")
-        expect(p.locator("#foldSty .fold-n")).to_have_text("1")
-        p.click("#foldSex summary")
-        expect(p.locator('#fSex input[value="f"]')).to_be_visible()
-        p.uncheck('#fSex input[value="f"]')
-        expect(p.locator("#foldSex .fold-n")).to_have_text("1")
+        expect(p.locator("#foldComp .fold-n")).to_have_text("2")
+        expect(p.locator("#foldSubgenre .fold-n")).to_have_text("1")
+        p.click("#foldComp summary")
+        expect(p.locator('#fComp input[value="f"]')).to_be_visible()
+        p.uncheck('#fComp input[value="f"]')
+        expect(p.locator("#foldComp .fold-n")).to_have_text("1")
 
     def test_reinitialiser_toujours_actif(self):
         p = self.page
         self.open("/?lang=fr")
         expect(p.locator("#reset")).to_be_enabled()
-        p.check("#fCanon")
+        p.check("#fRanked")
         expect(p.locator("#reset")).to_have_text("Réinitialiser les filtres")
         p.click("#reset")
         expect(p).to_have_url(re.compile(r"/\?lang=fr$"))
@@ -76,7 +76,7 @@ class Filtres(PageTest):
     def test_famille_cochee_dans_l_arbre(self):
         p = self.page
         self.open("/?lang=fr")
-        p.click("#foldSty summary")
+        p.click("#foldSubgenre summary")
         p.check('#tree input[data-fam="rock"]')
         expect(p).to_have_url(re.compile(r"[?&]subgenre=rock-n-roll,surf-rock,british-invasion,"))
         expect(p.locator("#main .filt")).to_contain_text("styles : Rock")
@@ -112,21 +112,21 @@ class Filtres(PageTest):
     def test_clic_a_l_exterieur_ferme_la_liste(self):
         p = self.page
         self.open("/?lang=fr")
-        p.fill("#fDec", "19")
-        expect(p.locator("#msDec")).to_have_class(re.compile(r"\bopen\b"))
+        p.fill("#fDecade", "19")
+        expect(p.locator("#msDecade")).to_have_class(re.compile(r"\bopen\b"))
         p.click("#main h2")
-        expect(p.locator("#msDec")).not_to_have_class(re.compile(r"\bopen\b"))
-        expect(p.locator("#fDec")).to_have_value("")
-        expect(p.locator("#fDec")).to_have_attribute("aria-expanded", "false")
+        expect(p.locator("#msDecade")).not_to_have_class(re.compile(r"\bopen\b"))
+        expect(p.locator("#fDecade")).to_have_value("")
+        expect(p.locator("#fDecade")).to_have_attribute("aria-expanded", "false")
 
     def test_decennie_cochee_a_la_souris(self):
         p = self.page
         self.open("/ranking/?lang=fr")
-        p.click("#fDec")
-        p.click('#msDec .dd label:has(input[data-v="1970"])')
+        p.click("#fDecade")
+        p.click('#msDecade .dd label:has(input[data-v="1970"])')
         expect(p).to_have_url(re.compile(r"/ranking/\?lang=fr&decade=1970$"))
         # la liste reste ouverte pour en cocher d'autres
-        expect(p.locator("#msDec")).to_have_class(re.compile(r"\bopen\b"))
+        expect(p.locator("#msDecade")).to_have_class(re.compile(r"\bopen\b"))
 
     def test_pagination_du_classement(self):
         # une page par centaine, gardée dans l'adresse ; un changement de filtre ramène à la première ;
@@ -142,8 +142,8 @@ class Filtres(PageTest):
         expect(first).to_contain_text("60")
         p.reload()
         expect(p.locator(".pager").first.locator('[aria-current="page"]')).to_have_text("601-700")
-        p.click("#foldSex summary")
-        p.check('#fSex input[value="m"]')
+        p.click("#foldComp summary")
+        p.check('#fComp input[value="m"]')
         expect(p).to_have_url(re.compile(r"/ranking/\?lang=fr&comp=m$"))
         expect(first).to_contain_text("1")
         p.locator(".pager").first.locator("button").nth(1).click()

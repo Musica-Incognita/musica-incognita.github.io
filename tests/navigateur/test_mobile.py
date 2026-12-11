@@ -39,9 +39,9 @@ class Mobile(PageTest):
         p = self.page
         self.open("/?lang=fr")
         p.click("#menu")
-        p.click("#foldSex summary")
-        p.check('#fSex input[value="f"]')
-        p.check("#fCanon")
+        p.click("#foldComp summary")
+        p.check('#fComp input[value="f"]')
+        p.check("#fRanked")
         expect(p.locator("#menu .badge")).to_have_text("2")
         expect(p.locator("#menu")).to_have_attribute("aria-label", "Filtres (2)")
 
@@ -49,7 +49,7 @@ class Mobile(PageTest):
         p = self.page
         self.open("/?lang=fr")
         p.click("#menu")
-        p.click("#foldSty summary")
+        p.click("#foldSubgenre summary")
         p.click('#tree a[href="/family/rock/"]')
         expect(p).to_have_url(re.compile(r"/family/rock/\?lang=fr$"))
         expect(p.locator("body")).not_to_have_class(re.compile(r"\bnav\b"))

@@ -42,7 +42,7 @@
   --svc-tidal:light-dark(#000000,#ffffff);--svc-tidal-ink:light-dark(#ffffff,#000000);--svc-spotify:#1ed760;--svc-spotify-ink:#000000;
   --svc-youtube:#ff0033;--svc-youtube-ink:#ffffff;--svc-apple:#fa2d48;--svc-apple-ink:#ffffff;
   --svc-amazon:#34dde6;--svc-amazon-ink:#000000;--svc-deezer:#a238ff;--svc-deezer-ink:#ffffff;
-  --f-f:light-dark(#b0279f,#f08ae0);--f-m:light-dark(#2f63b0,#8cb4f0);--f-n:light-dark(#18866a,#6fd6b4);--f-u:var(--mut);
+  --comp-f:light-dark(#b0279f,#f08ae0);--comp-m:light-dark(#2f63b0,#8cb4f0);--comp-nb:light-dark(#18866a,#6fd6b4);--comp-u:var(--mut);
   --on-fc:#ffffff;--ink:#16161a;--shade:#000;--scrim:color-mix(in srgb,var(--shade) 47%,transparent);
   /* couleur de famille : posée par src/app.js (famVars) sur #main et les cartes via data-fam ; valeurs par défaut (teinte 45°) */
   --fcl:oklch(0.49 0.136 45);--fcd:oklch(0.75 0.155 45);--fsl:oklch(0.73 0.171 45);--fsd:oklch(0.73 0.171 45);--tbl:oklch(0.73 0.171 45);--on-fs:var(--ink);
@@ -77,7 +77,7 @@
   --control-h:var(--ctl-h-md);--control-h-lg:var(--ctl-h-lg);--icon:var(--icon-md);--logo-size:56px;--t-brand:30px;--check:var(--check-md);
   --header-h:80px;--side-w:260px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--set-w:288px;--rk-pos-w:30em;--rk-pos-lines:3;--wt-lines:2;--rk-bleed:calc(var(--gutter) / -2);--gutter:clamp(16px,3vw,40px);
   --search-w:720px;--col-min:340px;--text-w:72ch;--label-w:40%;--menu-h:280px;--sugg-h:60vh;--drawer-w:min(330px,86vw);
-  --hero-pad:clamp(var(--s-6),3.5vw,var(--s-9));--chev:6px;--chev-gap:5px;--chev-bw:1.6px;--chev-rot:45deg;--clip-lines:2;--sx-shift:-.14em;--star-shift:-.22em;--sx-size:1em;--viewport-h:100vh;
+  --hero-pad:clamp(var(--s-6),3.5vw,var(--s-9));--chev:6px;--chev-gap:5px;--chev-bw:1.6px;--chev-rot:45deg;--clip-lines:2;--inline-ico-shift:-.14em;--star-shift:-.22em;--inline-ico-size:1em;--viewport-h:100vh;
   --dur:.2s;--dur-side:.3s;--ease-side:cubic-bezier(.2,.7,.2,1);
   /* carte du monde (#/map) : mer, pays sans artiste, sept niveaux selon le nombre d'artistes (seuils de src/app.js :
      1, 5, 10, 25, 50, 100, 500+), du jaune pâle au turquoise très foncé par un vert-turquoise vif (l'inverse en mode nuit) ;
@@ -129,14 +129,14 @@ p.lead.wide{max-width:none}  /* toute la largeur (description d'un sous-genre, p
 .foot-nav a{color:var(--mut)}
 .foot-nav a:hover{color:var(--fg);text-decoration:underline}
 .flag{font-family:var(--flag);font-style:normal}
-.foot .heart{color:var(--f-f)}
+.foot .heart{color:var(--comp-f)}
 .star{color:var(--gold)}
 /* étoile bouton (fiche artiste) : sans cadre ; pleine quand les classements de l'album sont affichés */
 button.star{padding:0;border:0;background:none;font:inherit;line-height:inherit;cursor:pointer}
 button.star:hover svg,button.star[aria-expanded=true] svg{fill:currentColor}
-/* étoile au trait dans le texte : taille et ligne de base des icônes de composition (.sx) */
+/* étoile au trait dans le texte : taille et ligne de base des icônes de composition (.inline-ico) */
 /* étoile dans le texte : centrée à l'œil sur « Titre (année) », parenthèses comprises (un peu plus bas que les capitales) */
-.star svg{display:inline-block;width:var(--sx-size);height:var(--sx-size);vertical-align:var(--star-shift)}
+.star svg{display:inline-block;width:var(--inline-ico-size);height:var(--inline-ico-size);vertical-align:var(--star-shift)}
 .nowrap{white-space:nowrap}
 .dim{opacity:var(--o-dim)}
 /* ---------- échelle des tailles : variables lues par les composants (--c-* contrôles, --p-* pastilles, --k-* cartes) ---------- */
@@ -157,8 +157,8 @@ button.star:hover svg,button.star[aria-expanded=true] svg{fill:currentColor}
 .icon{display:inline-block;flex:none;width:var(--c-icon,var(--icon));height:var(--c-icon,var(--icon));vertical-align:middle}
 /* compteurs (filtres, liste des styles, listes déroulantes) */
 .cnt,.tree summary span,.tree label.s span,.ms .dd label>span:last-child{margin-left:auto;color:var(--mut);font-size:var(--t-xs);font-weight:var(--fw-regular);font-variant-numeric:tabular-nums}
-.sx{display:inline-flex;align-items:center;vertical-align:var(--sx-shift);line-height:var(--lh-none);white-space:nowrap}
-.sx svg{display:block;height:var(--sx-size);overflow:visible}
+.inline-ico{display:inline-flex;align-items:center;vertical-align:var(--inline-ico-shift);line-height:var(--lh-none);white-space:nowrap}
+.inline-ico svg{display:block;height:var(--inline-ico-size);overflow:visible}
 /* ---------- en-tête ---------- */
 header{position:sticky;top:0;z-index:var(--z-header);display:flex;gap:var(--s-3);align-items:center;height:var(--header-h);padding:0 var(--s-6);background:var(--bg);border-bottom:var(--bw) solid var(--line)}
 /* logo et nom centrés sur la colonne des filtres (même largeur, marge de l'en-tête annulée) : la recherche commence
@@ -311,8 +311,8 @@ aside{position:sticky;top:var(--header-h);width:var(--side-w);height:calc(var(--
 .ms .sel{display:flex;flex-wrap:wrap;gap:var(--s-1);margin-top:var(--s-2)}
 .ms .sel:empty{display:none}
 aside label.chk{display:flex;gap:var(--s-2);align-items:center;margin:0;padding:var(--s-1) 0;color:var(--fg);font-size:var(--t-ui);cursor:pointer}
-aside label.chk:has(#fCanon){margin-top:var(--s-3)}
-#fSex .sx,aside label.chk .sx.star{justify-content:center;width:var(--s-7);font-size:var(--t-body)}
+aside label.chk:has(#fRanked){margin-top:var(--s-3)}
+#fComp .inline-ico,aside label.chk .inline-ico.star{justify-content:center;width:var(--s-7);font-size:var(--t-body)}
 .tree summary{display:flex;align-items:center;gap:var(--s-2);padding:var(--s-1) 0;font-weight:var(--fw-semibold);list-style:none;cursor:pointer}
 .tree summary::-webkit-details-marker{display:none}
 /* sections repliables de la colonne des filtres (Composition, Styles) : repliées par défaut, titre comme les autres
