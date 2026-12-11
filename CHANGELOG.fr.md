@@ -1,0 +1,153 @@
+# Journal des versions
+
+*[English](CHANGELOG.md) · Français*
+
+Évolutions de Musica Incognita, version par version. Le numéro x.y vient du dernier tag git `vX.Y.0` ; le troisième
+chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres » du site).
+
+## Non publié : 3.0.0 (branche `v3`)
+
+Version de rupture : les anciennes adresses ne sont plus redirigées.
+
+**Adresses et API**
+- Adresses en mots anglais : `/artist/`, `/subgenre/`, `/family/`, `/ranking/`, `/about/` ; identifiants de familles et
+  de sous-genres en anglais ; identifiants d'artistes maladroits retouchés à la main.
+- Paramètres des filtres en anglais (`country`, `comp`, `decade`, `subgenre`, `ranked`).
+- Anciens liens (`#/…`, alias, `?fem=1`) : plus de redirection.
+- API version 4 : identifiants de classements en anglais, vocabulaire aligné sur le site (`ranking.json`, `source`,
+  `rank`), composition en codes des seeds (champ `comp`).
+
+**Données**
+- Wikidata complète les fiches : articles Wikipédia trouvés aussi par titre, composition déduite du sexe ou genre
+  quand elle manquait ; 19 personnes vérifiées à la main.
+- « Homme » déduit de MusicBrainz seulement sur identification sûre.
+- 70 supergroupes reliés aux groupes de leurs membres ; 10 albums ajoutés.
+- Classements : un seul rattachement des listes, une seule description par liste ; Metal Hammer 2010s retiré (vote
+  des lecteurs).
+
+**Recherche**
+- Ponctuation, espaces, majuscules et accents facultatifs.
+
+**Fiche artiste**
+- Informations générales dans une colonne à droite, du bandeau au pied de page, collante au défilement : 6 lignes
+  toujours présentes et de même hauteur pour tous les artistes (Wikipédia, origine, composition, année, genres,
+  famille), mention grise quand une information manque.
+- La page ne défile plus : seule la partie albums et artistes proches défile, quand on la déplie.
+- « Album(s) incontournable(s) » : 3 albums affichés à partir de 5, « Afficher plus » pour la suite.
+- « Artistes proches » et « Même scène » regroupés, avec drapeau et genre de chaque artiste, repliés sur 3 lignes.
+- Phrase de présentation retirée ; composition en une ligne (« Groupe masculin », « Groupe féminin »).
+- Mobile : bandeau réduit au nom centré, informations générales en pleine largeur.
+
+**Pages de sous-genre**
+- Même mise en page en colonne que la fiche artiste ; description en sous-titre du bandeau.
+- « Autres genres de la famille X » en pastilles, repliés sur 3 lignes.
+
+**Interface**
+- Filtres actifs juste sous le bandeau ; absents de la recherche filtrée, dont le sous-titre dit déjà les filtres.
+- En-tête de la colonne des filtres fixe quand elle défile.
+- Listes repliées : jamais « Afficher plus » pour un seul élément.
+- Pas de trait sous la dernière ligne visible d'un tableau ou d'une liste d'albums.
+- Filet du pied de page sur toute la largeur.
+
+## 2.5.x (publiée en continu depuis le 2026-12-10)
+
+- Discographies comptées sur MusicBrainz pour tous les artistes.
+- Classement agrégé : 1 000 albums, par pages de 100, bouton « Remonter en haut de la page ».
+- Dix nouveaux classements de genre et nationaux (Rolling Stone Italia, Indonésie, Brésil, rock latino, country,
+  jazz, reggae, IDM, ambient, dance).
+- Années d'albums corrigées d'après MusicBrainz.
+- Seeds : un fichier par famille.
+- Adresses `/ranking/` et `/about/` en anglais.
+- Page de famille : nombre de classements au lieu des éditeurs.
+- Liens gris du texte soulignés ; liens d'artistes colorés dans la recherche filtrée.
+- Actions GitHub sur Node 24.
+
+## 2.5.0 (2026-12-10)
+
+Espagnol, bouton « Écouter », liens aux couleurs des genres, pages revues.
+
+- Liens dans la couleur de la famille sur ses pages et dans la recherche filtrée.
+- Page de sous-genre : discographie de base complète (un album par artiste), sans tableau d'artistes ; description
+  sur toute la largeur.
+- Tableaux d'artistes et de sous-genres sur deux lignes, contenu centré.
+- Menu « Paramètres » de même largeur dans toutes les langues.
+
+## 2.1.0 (2026-12-10)
+
+Lien Wikipédia des artistes, menu « Paramètres », langue espagnole, bouton « Écouter », en-tête et bandeaux revus.
+
+- Langue espagnole ; une langue par fichier, chargée à la demande, pour en ajouter d'autres.
+- Fiche artiste : encadré « Informations générales » avec le lien vers l'article Wikipédia.
+- Menu « Paramètres » (roue dentée) : thème, langue, « À propos », numéro de version.
+- Bouton « Écouter » : service d'écoute choisi une fois et mémorisé, couleur du service au survol.
+- Étoile des albums classés : affiche ou masque les classements de l'album.
+- Bandeaux de page aux couleurs de l'accueil ; pied de page collé au bas de l'écran.
+- Classement agrégé : colonne d'écoute, positions resserrées.
+- Base allégée : `db.js` passe de 1,63 à 1,03 Mo.
+- 57 années d'albums corrigées dans les seeds.
+
+## 2.0.0 (2026-12-09)
+
+Carte du monde et légère refonte graphique.
+
+- Carte du monde (`/map/`) : artistes par pays, pays cliquables, recherche de pays, pays les plus représentés.
+- Colonne des filtres en rail animé ; « Composition » et « Styles » repliables.
+- Logo : nom du site en Righteous, sur deux lignes, centré sur la colonne des filtres.
+- Pied de page à liens gris (À propos, classement, carte, API, GitHub).
+
+## 1.5.0 (2026-12-09)
+
+Site toujours servi en http, tests d'interface avant chaque publication.
+
+- Composition vérifiée pour plus de 2 400 artistes (MusicBrainz, Wikipédia, Wikidata) ; seuls comptent les membres
+  officiels et durables d'un groupe.
+- Données MusicBrainz : 5 401 artistes identifiés, 3 075 albums vérifiés ; meilleur choix parmi les homonymes.
+- Fin du mode `file://` : `serve.sh` (Linux, macOS) et `serve.bat` (Windows) lancent un serveur local.
+- Tests d'interface Playwright, lancés avant chaque publication.
+- Route inconnue : « Page introuvable » ; types d'artistes MusicBrainz traduits.
+
+## 1.4.0 (2026-12-08)
+
+Composition non vérifiée, plus d'homme par défaut.
+
+- Une composition inconnue est « non vérifiée », jamais « homme » par défaut.
+- 955 artistes repérés dans des classements de vingt autres langues ; 88 artistes femmes et non binaires repérées
+  dans des classements dédiés.
+- Numéro de version x.y.z tiré des tags git.
+
+## 1.3.0 (2026-12-08)
+
+Artistes des classements nationaux non anglophones.
+
+- 390 artistes repérés dans des classements nationaux non anglophones.
+- Page de documentation de l'API sur le site (`/api/`).
+
+## 1.2.0 (2026-12-08)
+
+API statique en lecture seule sous `/api/`.
+
+- API JSON statique : familles, sous-genres, artistes, classements.
+- `scripts/make.py` : une seule commande pour construire, vérifier, servir et régénérer.
+- Pas d'indexation par les moteurs de recherche.
+- Filtres et adresses validés ; listes Pays et Décennies utilisables au clavier ; recherche accessible (ARIA).
+- Vérifications : erreurs JavaScript, captures comparées au pixel près, tests unitaires.
+
+## 1.1.0 (2026-12-08)
+
+Vraies pages : une adresse et un aperçu de lien par artiste, sous-genre et famille.
+
+## 1.0.0 (2026-12-08)
+
+Site construit dans `_site/` et publié sur GitHub Pages par GitHub Actions. Cette version réunit tout le travail
+depuis la première base, le 2026-12-05 :
+
+- Base éditoriale : familles, sous-genres et artistes, avec pour chacun les albums par lesquels commencer ; nombre
+  d'albums affichés selon la taille de la discographie.
+- Classement agrégé des albums à partir des grands classements de la critique, pondéré (classements de genre à
+  moitié, top 10 et top 3 renforcés).
+- Filtres dans l'adresse : pays, composition, décennie de l'album, styles, albums classés.
+- Composition de chaque artiste (femme, homme, mixte, non binaire) avec icônes SVG.
+- Version anglaise, anglais par défaut ; mode sombre ; version mobile avec filtres en tiroir.
+- Design : polices Archivo et Inter auto-hébergées, une couleur par famille, design system documenté.
+- Recherche mise en avant (raccourci `/`), « Artiste au hasard », boutons d'écoute et de copie.
+- Logo vinyle, icônes d'écran d'accueil, aperçus de partage, page 404, licences MIT (code) et CC BY 4.0 (contenu).

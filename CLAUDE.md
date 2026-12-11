@@ -122,6 +122,8 @@ ne pas oublier :
 - Numéro de version x.y.z dans le menu « Paramètres » (`#setver`), calculé par `site_version()`
   dans `build.py` (`stats.version`) : x.y = dernier tag git `vX.Y.0` (v1.0.0 = passage sur GitHub Pages), z = commits
   depuis ce tag. Nouvelle fonctionnalité notable : tag annoté `vX.(Y+1).0` sur son commit, poussé (`git push origin <tag>`).
+  Chaque tag a sa section dans `CHANGELOG.md` (anglais) et `CHANGELOG.fr.md` (français) : évolutions visibles, en
+  bref ; ce qui est publié depuis le dernier tag va dans la section « x.y.x » ou « Non publié ».
   À chaque version majeure ou mineure (x ou y change, pas z) : refaire les captures de `docs/design-system/captures/` et
   `docs/screenshots/home-en.png` (mêmes pages, tailles et thèmes ; liste dans `docs/design-system/README.md`).
 - Icônes de composition en SVG (`ICO`), pas en caractères Unicode (alignement).

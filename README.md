@@ -61,6 +61,7 @@ docs/                data, design system, screenshots
 
 Documentation, in French: [data format and procedures](docs/donnees.md) · [read-only JSON API](docs/api.md) · [design system](docs/design-system/) ·
 [contents](docs/README.md).
+Release history: [changelog](CHANGELOG.md).
 
 ## Licenses and credits
 

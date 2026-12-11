@@ -62,6 +62,7 @@ docs/                données, design system, captures
 
 Documentation : [format des données et procédures](docs/donnees.md) · [API JSON en lecture seule](docs/api.md) · [design system](docs/design-system/) ·
 [sommaire](docs/README.md).
+Historique des versions : [journal des versions](CHANGELOG.fr.md).
 
 ## Licences et crédits
 
