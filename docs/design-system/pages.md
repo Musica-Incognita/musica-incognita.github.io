@@ -63,8 +63,8 @@ Capture : [web-sous-genre.png](captures/web-sous-genre.png), [mobile-sous-genre.
 Sur ordinateur, la page ne défile pas : la partie albums et artistes proches (`.pg-main`) tient entre le bandeau et
 le pied de page (hauteur de l'écran moins l'en-tête, `--band-h` et `--foot-h`) et défile seule, avec sa barre, quand
 on déplie une liste (« Afficher plus ») ; sa barre touche la colonne d'informations (écart `--s-6` en marge
-intérieure droite du contenu, comme sur la page de sous-genre). Sections (`section.art-s` : albums, artistes proches) : chacune au moins la moitié de la zone (`min-height: 50%`), ne grandissant que vers le bas : « Artistes proches » est au milieu de la zone et ne
-bouge pas quand on déplie ses artistes (la zone défile) ; titres sans marge haute ; « Afficher plus » à `--s-2` de sa liste, pour
+intérieure droite du contenu, comme sur la page de sous-genre). Sections (`section.art-s` : albums, artistes proches) : les albums au moins la moitié haute de la zone (`min-height: 50%`, plus `--s-6` sous « Afficher plus » quand ils la remplissent : écran bas), les
+artistes proches le reste, ne grandissant que vers le bas : « Artistes proches » est au milieu de la zone et ne bouge pas quand on déplie ses artistes (la zone défile) ; titres sans marge haute ; « Afficher plus » à `--s-2` de sa liste, pour
 ne pas laisser de grand vide sous la dernière. Titres `h3.sec` alignés sur le fil d'Ariane (`--crumb-shift`), contenu
 aligné sur le nom de l'artiste. L'album prime sur la catégorie : titres de section en `--t-lead`, titres d'albums et
 numéros en `--t-lg` (année en `--t-md`) ; sur mobile, albums en `--t-md` (année en `--t-lead`).

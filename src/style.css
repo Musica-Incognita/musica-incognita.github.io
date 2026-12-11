@@ -607,9 +607,11 @@ ol.al.plain li::before{content:none}
      page et défile seule (barre à elle) quand on déplie une liste ; élargie à gauche du retrait des titres, que le
      défilement couperait sinon */
   .pg-main:has(>.art-s){display:flex;flex-direction:column;margin-left:var(--crumb-shift);padding:var(--s-6) var(--s-6) var(--s-5) calc(-1 * var(--crumb-shift));height:calc(var(--viewport-h) - var(--header-h) - var(--band-h) - var(--foot-h));overflow-y:auto}
-  /* chaque section garde au moins sa moitié et ne grandit que vers le bas : « Artistes proches » reste au milieu de la
-     zone quand on déplie ses artistes (la zone défile) ; titres en haut de leur moitié */
-  .art-s{flex:none;min-height:50%}
+  /* les albums gardent au moins la moitié haute (plus --s-6 sous « Afficher plus » quand ils la remplissent : le bouton
+     reste plus près des albums que du titre suivant) ; les artistes proches prennent le reste et ne grandissent que
+     vers le bas : « Artistes proches » est au milieu de la zone et ne bouge pas quand on déplie ses artistes */
+  .art-s:first-child{flex:none;min-height:50%;padding-bottom:var(--s-6)}
+  .art-s+.art-s{flex:1 0 auto}
   .art-s>h3{margin-top:0}
   .ph-line{position:sticky;top:var(--header-h);z-index:var(--z-sticky)}
   /* bloc collant sous l'en-tête et le filet : au moins le haut de l'écran moins l'en-tête, le bandeau et le pied de page
