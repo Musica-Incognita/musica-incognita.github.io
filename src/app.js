@@ -782,7 +782,7 @@ function artistPage(id) {
    <tr><th>${T('artist.genres')}</th><td>${a.subs.map(sLink).join('<br>')}</td></tr>
    <tr><th>${fams.length > 1 ? T('artist.families') : T('common.family')}</th><td>${fams.map(x => `<a href="#/family/${x}">${esc(F[x].name)}</a>`).join(', ')}</td></tr>
   </table>
-  <p class="lead"><b>${esc(a.name)}</b> ${T(isGroup(a) ? 'artist.lead_band' : a.comp === 'f' ? 'artist.lead_woman' : a.comp === 'm' ? 'artist.lead_man' : 'artist.lead_person', { n: a.subs.length, country: esc(country(a.country)), scenes: andList(a.subs.map(sLink)) })}</p>
+  <p class="lead fit"><b>${esc(a.name)}</b> ${T(isGroup(a) ? 'artist.lead_band' : a.comp === 'f' ? 'artist.lead_woman' : a.comp === 'm' ? 'artist.lead_man' : 'artist.lead_person', { n: a.subs.length, country: esc(country(a.country)), scenes: andList(a.subs.map(sLink)) })}</p>
   <h3>${T('artist.where_to_start')}</h3>
   <ol class="al">${start.concat(more).map(albLi).join('')}</ol>
   ${near.length ? `<h3>${T('artist.related_artists')}</h3>${inl(near.map(x => `${aLink(x.a)} <small title="${esc(x.why.split('').map(w => WHY()[w]).join(' + '))}">(${esc(S[x.a.subs[0]].name)})</small>`))}` : ''}
