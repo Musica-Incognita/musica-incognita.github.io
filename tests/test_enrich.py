@@ -17,35 +17,35 @@ def http_error(code):
     return urllib.error.HTTPError("https://musicbrainz.org/x", code, "err", {}, io.BytesIO())
 
 
-class TestGet(unittest.TestCase):
+class Requetes(unittest.TestCase):
     def setUp(self):
         os.environ["MB_GAP"] = "0"
         self.sleep = mock.patch.object(enrich.time, "sleep").start()
         self.addCleanup(mock.patch.stopall)
 
-    def test_repeated_503_raises(self):
+    def test_503_repetes_levent_une_erreur(self):
         with mock.patch.object(enrich.urllib.request, "urlopen", side_effect=http_error(503)):
             with self.assertRaises(enrich.NetworkError):
                 enrich.get("https://musicbrainz.org/x")
 
-    def test_network_down_raises(self):
+    def test_reseau_coupe_leve_une_erreur(self):
         with mock.patch.object(enrich.urllib.request, "urlopen", side_effect=urllib.error.URLError("down")):
             with self.assertRaises(enrich.NetworkError):
                 enrich.get("https://musicbrainz.org/x")
 
-    def test_404_is_a_definitive_answer(self):
+    def test_404_est_une_reponse_definitive(self):
         with mock.patch.object(enrich.urllib.request, "urlopen", side_effect=http_error(404)):
             self.assertIsNone(enrich.get("https://musicbrainz.org/x"))
 
-    def test_retry_then_success(self):
+    def test_nouvel_essai_puis_succes(self):
         ok = mock.MagicMock()
         ok.__enter__.return_value.read.return_value = json.dumps({"artists": []}).encode()
         with mock.patch.object(enrich.urllib.request, "urlopen", side_effect=[http_error(503), ok]):
             self.assertEqual(enrich.get("https://musicbrainz.org/x"), {"artists": []})
 
 
-class TestStageMb(unittest.TestCase):
-    def test_failure_not_cached(self):
+class EtapeMb(unittest.TestCase):
+    def test_echec_jamais_en_cache(self):
         saved = {}
         with mock.patch.object(enrich, "jload", return_value={}), \
              mock.patch.object(enrich, "jsave", side_effect=lambda n, o: saved.update(o)), \
@@ -54,8 +54,8 @@ class TestStageMb(unittest.TestCase):
         self.assertNotIn("anohni", saved)
 
 
-class TestStageWiki(unittest.TestCase):
-    def test_network_failure_neither_crashes_nor_is_cached(self):
+class EtapeWiki(unittest.TestCase):
+    def test_panne_reseau_ni_arret_ni_cache(self):
         # régression : une panne de Wikidata (NetworkError) arrêtait toute la commande
         import tempfile
         with tempfile.TemporaryDirectory() as tmp:
@@ -71,7 +71,7 @@ class TestStageWiki(unittest.TestCase):
             self.assertNotIn("_langs", saved)  # pas marqué comme complet : redemandé au prochain passage
 
 
-class TestChoose(unittest.TestCase):
+class ChoixArtiste(unittest.TestCase):
     """Choix du candidat MusicBrainz, sans réseau (caches simulés)."""
 
     @staticmethod
@@ -82,47 +82,47 @@ class TestChoose(unittest.TestCase):
         a = {"id": "x", "name": "X", "country": country, "albums": [{"t": t, "y": 1990} for t in albums]}
         return enrich.choose(a, {"x": cands}, rgs or {})["mbid"]
 
-    def test_unknown_country_not_penalized(self):
+    def test_pays_inconnu_non_penalise(self):
         # Sting : le bon candidat n'a qu'une zone (« England »), l'homonyme rien du tout
         self.assertEqual(self.choose([self.c("disco", 66), self.c("sting", 99, area="England")]), "sting")
 
-    def test_same_country_homonym_does_not_beat_clear_score(self):
+    def test_homonyme_du_meme_pays_ne_bat_pas_un_score_net(self):
         # Rancid : groupe de goregrind du même pays (65) contre le groupe punk de Berkeley sans pays (88)
         self.assertEqual(self.choose([self.c("okla", 65, "US"), self.c("rancid", 88, area="Berkeley")], "US"), "rancid")
 
-    def test_country_breaks_close_scores(self):
+    def test_pays_departage_des_scores_proches(self):
         self.assertEqual(self.choose([self.c("autre", 70, area="Paris"), self.c("local", 66, "GB")]), "local")
 
-    def test_foreign_without_album_is_a_homonym(self):
+    def test_etranger_sans_album_est_un_homonyme(self):
         self.assertEqual(self.choose([self.c("ailleurs", 95, "US"), self.c("ici", 60, "GB")]), "ici")
 
-    def test_ambiguous_name_left_unidentified(self):
+    def test_nom_ambigu_non_identifie(self):
         # DDT (Russie) : le groupe russe n'est pas dans les résultats ; un groupe espagnol (62) mieux noté que le
         # groupe canadien sans pays (60) : le nom est ambigu, pas d'identification
         a = {"id": "x", "name": "DDT", "country": "RU", "albums": []}
         cands = [self.c("es", 62, "ES"), self.c("ca", 60, area="Vancouver")]
         self.assertIsNone(enrich.choose(a, {"x": cands}, {}))
 
-    def test_album_found_beats_score(self):
+    def test_album_trouve_prime_sur_le_score(self):
         # Arca : rattachée à l'Espagne sur MusicBrainz, retrouvée par ses albums
         rgs = {"arca": [{"t": "Xen", "id": "1", "type": "Album", "y": 2014}]}
         cands = [self.c("arca", 75, "ES"), self.c("roumain", 58, area="Timișoara")]
         self.assertEqual(self.choose(cands, "VE", ["Xen"], rgs), "arca")
 
 
-class TestPin(unittest.TestCase):
+class IdentifiantImpose(unittest.TestCase):
     """Identifiant imposé par data/overrides.json (« mbid ») : prime sur choose(), None = pas d'identification."""
 
-    def test_pin_beats_choice(self):
+    def test_identifiant_impose_prime_sur_le_choix(self):
         a = {"id": "x", "name": "Bravo", "country": "RU", "albums": [], "pin": "ru"}
-        cands = [TestChoose.c("ar", 58, area="Buenos Aires"), TestChoose.c("ru", 100, "RU")]
+        cands = [ChoixArtiste.c("ar", 58, area="Buenos Aires"), ChoixArtiste.c("ru", 100, "RU")]
         self.assertEqual(enrich.choose(a, {"x": cands}, {})["mbid"], "ru")
         self.assertIsNone(enrich.choose(dict(a, pin=None), {"x": cands}, {}))
         self.assertIsNone(enrich.choose(dict(a, pin="absent"), {"x": cands}, {}))  # pas encore cherché : stage_mb
 
-    def test_stage_mb_fetches_pinned_artist(self):
+    def test_etape_mb_va_chercher_l_identifiant_impose(self):
         saved = {}
-        cand = {"bravo": [TestChoose.c("ar", 58, area="Buenos Aires")]}
+        cand = {"bravo": [ChoixArtiste.c("ar", 58, area="Buenos Aires")]}
         fiche = {"id": "ru", "name": "Браво", "country": "RU", "type": "Group", "life-span": {"begin": "1983-03-18"}}
         with mock.patch.object(enrich, "jload", return_value=cand), \
              mock.patch.object(enrich, "jsave", side_effect=lambda n, o: saved.update(json.loads(json.dumps(o)))), \
@@ -132,19 +132,19 @@ class TestPin(unittest.TestCase):
         self.assertIn("/artist/ru?", get.call_args[0][0])
         self.assertEqual([(c["mbid"], c["score"], c["begin"]) for c in saved["bravo"]], [("ar", 58, ""), ("ru", 100, "1983")])
 
-    def test_overrides_read(self):
+    def test_overrides_lus(self):
         with mock.patch.object(enrich.build, "parse_seeds", return_value=(None, None, {"x": {"id": "x"}, "y": {"id": "y"}}, None)), \
              mock.patch.object(enrich.build, "load_json", return_value={"x": {"mbid": None}, "y": {"country": "FR"}}):
             arts = enrich.load_artists()
         self.assertEqual(("pin" in arts["x"], arts["x"].get("pin"), "pin" in arts["y"]), (True, None, False))
 
 
-class TestMatchAlbum(unittest.TestCase):
+class RapprochementAlbum(unittest.TestCase):
     @staticmethod
     def rg(id, t, type, y):
         return {"id": id, "t": t, "type": type, "y": y}
 
-    def test_album_preferred_to_single_of_same_title(self):
+    def test_album_prefere_au_single_de_meme_titre(self):
         # Back in Black : le single (1980, même année) ne doit pas passer devant l'album
         rgs = [self.rg("single", "Back in Black", "Single", 1980), self.rg("album", "Back in Black", "Album", 1980)]
         self.assertEqual(enrich.match_album("Back in Black", rgs, 1980)["id"], "album")
@@ -152,20 +152,20 @@ class TestMatchAlbum(unittest.TestCase):
         rgs = [self.rg("single", "Trans-Europe Express", "Single", 1977), self.rg("album", "Trans-Europe Express", "Album", 1976)]
         self.assertEqual(enrich.match_album("Trans-Europe Express", rgs, 1977)["id"], "album")
 
-    def test_single_of_another_year_is_not_the_album(self):
+    def test_single_d_une_autre_annee_n_est_pas_l_album(self):
         rgs = [self.rg("single", "Trans Europe Express", "Single", 1999)]
         self.assertIsNone(enrich.match_album("Trans-Europe Express", rgs, 1977))
         self.assertEqual(enrich.match_album("Trans-Europe Express", rgs, 1999)["id"], "single")
         # sans année (choix du candidat) : le single prouve encore que l'artiste est le bon
         self.assertEqual(enrich.match_album("Trans-Europe Express", rgs)["id"], "single")
 
-    def test_inclusion_far_from_seed_year_is_a_compilation(self):
+    def test_inclusion_loin_de_l_annee_est_une_compilation(self):
         rgs = [self.rg("compil", "Trans Europe Express / Numbers / Musique Non Stop / Homecomputer", None, 1997)]
         self.assertIsNone(enrich.match_album("Trans-Europe Express", rgs, 1977))
         rgs = [self.rg("sub", "Perdition City: Music to an Interior Film", "Album", 2000)]
         self.assertEqual(enrich.match_album("Perdition City", rgs, 2000)["id"], "sub")
 
-    def test_seed_kind_selects_ep_or_single(self):
+    def test_nature_des_seeds_choisit_ep_ou_single(self):
         rgs = [self.rg("album", "Spaces", "Album", 2010), self.rg("ep", "Spaces", "EP", 2009)]
         self.assertEqual(enrich.match_album("Spaces", rgs, 2009, "EP")["id"], "ep")
         self.assertEqual(enrich.match_album("Spaces", rgs, 2009)["id"], "album")
@@ -174,7 +174,7 @@ class TestMatchAlbum(unittest.TestCase):
                self.rg("remaster", "Chicken-Shack Boogie (Digitally Remastered)", "Single", 2011)]
         self.assertEqual(enrich.match_album("Chicken Shack Boogie", rgs, 1948, "single")["id"], "album")
 
-    def test_remix_not_matched_by_inclusion(self):
+    def test_remix_non_rapproche_par_inclusion(self):
         rgs = [self.rg("remodel", "Thousand Knives (Thundercat remodel)", "Single", 2022)]
         self.assertIsNone(enrich.match_album("Thousand Knives", rgs, 1978))
         rgs = [self.rg("deluxe", "Thousand Knives of Ryuichi Sakamoto", "Album", 1978)]
