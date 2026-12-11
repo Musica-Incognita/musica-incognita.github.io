@@ -212,36 +212,22 @@ def load_json(p, default):
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else default
 
 
-# id interne : (nom complet, libellé court affiché)
-CHART_LISTS = {
-    "RS500": ("Rolling Stone, The 500 Greatest Albums of All Time (2020)", "Rolling Stone 500"),
-    "NME 500": ("NME, The 500 Greatest Albums of All Time (2013)", "NME 500"),
-    "Paste 300": ("Paste, The 300 Greatest Albums of All Time (2024)", "Paste 300"),
-    "Apple 100": ("Apple Music, 100 Best Albums (2024)", "Apple Music 100"),
-    "RS 21e": ("Rolling Stone, The 250 Greatest Albums of the 21st Century So Far (2025)", "Rolling Stone XXIe"),
-    "RS 2000s": ("Rolling Stone, 100 Best Albums of the 2000s (2011)", "Rolling Stone 2000s"),
-    "Pitchfork 60s": ("Pitchfork, The 200 Best Albums of the 1960s (2017)", "Pitchfork 60s"),
-    "Pitchfork 70s": ("Pitchfork, Top 100 Albums of the 1970s (2004)", "Pitchfork 70s"),
-    "Pitchfork 80s": ("Pitchfork, The 200 Best Albums of the 1980s (2018)", "Pitchfork 80s"),
-    "Pitchfork 90s": ("Pitchfork, Top 100 Albums of the 1990s (2003)", "Pitchfork 90s"),
-    "Pitchfork 00s": ("Pitchfork, The Top 200 Albums of the 2000s (2009)", "Pitchfork 2000s"),
-    "Pitchfork 10s": ("Pitchfork, The 200 Best Albums of the 2010s (2019)", "Pitchfork 2010s"),
-    "RS Metal": ("Rolling Stone, The 100 Greatest Metal Albums of All Time (2017)", "Rolling Stone Metal 100"),
-    "RS Hip-hop": ("Rolling Stone, The 200 Greatest Hip-Hop Albums of All Time (2022)", "Rolling Stone Hip-hop 200"),
-    "Hammer 21e": ("Metal Hammer, The 100 Greatest Metal Albums of the 21st Century", "Metal Hammer XXIe"),
-    "Hammer 10s": ("Metal Hammer, The 50 Best Metal Albums of the 2010s (vote des lecteurs)", "Metal Hammer 2010s"),
-    "Ventes": ("Wikipédia, List of best-selling albums (ventes mondiales, ordre de la liste)", "Meilleures ventes"),
-    "RS Italia": ("Rolling Stone Italia, I 100 dischi italiani più belli di sempre (2012)", "Rolling Stone Italia"),
-    "RS Indonesia": ("Rolling Stone Indonesia, 150 Album Indonesia Terbaik (2007)", "Rolling Stone Indonesia"),
-    "RS Brasil": ("Rolling Stone Brasil, Os 100 maiores discos da música brasileira (2007)", "Rolling Stone Brasil"),
-    "RS Latin 50": ("Rolling Stone, The 50 Best Latin-American Rock Albums (2023)", "Rolling Stone Latin Rock 50"),
-    "RS Country": ("Rolling Stone, The 100 Greatest Country Albums of All Time (2022)", "Rolling Stone Country 100"),
-    "Jazzwise 100": ("Jazzwise, The 100 Jazz Albums That Shook the World (2006)", "Jazzwise 100"),
-    "MOJO Reggae": ("MOJO, The 50 Greatest Reggae Albums (2023)", "MOJO Reggae 50"),
-    "Pitchfork IDM": ("Pitchfork, The 50 Best IDM Albums of All Time (2017)", "Pitchfork IDM 50"),
-    "Pitchfork Ambient": ("Pitchfork, The 50 Best Ambient Albums of All Time (2016)", "Pitchfork Ambient 50"),
-    "Thump 99": ("Thump (Vice), The 99 Greatest Dance Albums of All Time (2015)", "Thump 99"),
-}
+# classements : une entrée par liste (id, nom complet, libellé court, adresse citée sur la page « À propos », taille
+# attendue, poids s'il n'est pas 1, « sales » pour une liste de ventes, note), dans l'ordre d'affichage. L'analyseur de
+# chaque liste est dans scripts/charts.py (main) ; un nouveau classement a sa traduction dans data/i18n/<code>.json.
+CHARTS = {c["id"]: c for c in load_json(ROOT / "data" / "chart-lists.json", [])}
+
+
+def chart_weight(lid):
+    """Poids d'un classement : 1 (tous genres), 0,5 (genre ou pays : choix de l'utilisateur, 2026-12-10)."""
+    return CHARTS.get(lid, {}).get("weight", 1)
+
+
+def publishers(lists=None):
+    """Éditeurs des classements critiques (hors ventes), dans l'ordre des listes (le nom complet commence par l'éditeur)."""
+    return list(dict.fromkeys(c["name"].split(",")[0] for c in (lists or CHARTS).values() if not c.get("sales")))
+
+
 # anciennes adresses (identifiant renommé ou fiche fusionnée) : la page de la nouvelle adresse y est aussi écrite, et
 # l'application remplace l'adresse (DB.alias). Ajouter une entrée à chaque renommage d'une famille, d'un sous-genre ou
 # d'un artiste dont des liens ont pu circuler.
@@ -256,47 +242,6 @@ ROUTE_ALIASES = {
     "#/classements": "#/ranking",  # adresses des pages en anglais, comme /map/ et /api/ (2026-12)
     "#/a-propos": "#/about",
 }
-SALES_LISTS = {"Ventes"}  # classements de ventes, pas de critique : hors des « albums les plus cités par la critique »
-
-
-def publishers(lists=CHART_LISTS):
-    """Éditeurs des classements critiques, dans l'ordre de CHART_LISTS (le nom complet commence par l'éditeur)."""
-    return list(dict.fromkeys(name.split(",")[0] for k, (name, _) in lists.items() if k not in SALES_LISTS))
-
-# adresse de chaque classement, citée sur la page « À propos »
-RS, P4K = "https://www.rollingstone.com/music/music-lists/", "https://pitchfork.com/features/lists-and-guides/"
-CHART_URL = {
-    "RS500": RS + "best-albums-of-all-time-1062063/",
-    "NME 500": "https://www.nme.com/photos/the-500-greatest-albums-of-all-time-1",
-    "Paste 300": "https://www.pastemagazine.com/music/greatest-albums/the-300-greatest-albums-of-all-time-2",
-    "Apple 100": "https://100best.music.apple.com/",
-    "RS 21e": RS + "best-albums-21st-century-1235177256/",
-    "RS 2000s": RS + "100-best-albums-of-the-2000s-153375/",
-    "Pitchfork 60s": P4K + "the-200-best-albums-of-the-1960s/",
-    "Pitchfork 70s": P4K + "5932-top-100-albums-of-the-1970s/",
-    "Pitchfork 80s": P4K + "the-200-best-albums-of-the-1980s/",
-    "Pitchfork 90s": P4K + "5923-top-100-albums-of-the-1990s/",
-    "Pitchfork 00s": P4K + "7710-the-top-200-albums-of-the-2000s-20-1/",
-    "Pitchfork 10s": P4K + "the-200-best-albums-of-the-2010s/",
-    "RS Metal": RS + "the-100-greatest-metal-albums-of-all-time-113614/",
-    "RS Hip-hop": RS + "best-hip-hop-albums-1323916/",
-    "Hammer 21e": "https://www.loudersound.com/features/the-100-greatest-metal-albums-of-the-21st-century",
-    "Hammer 10s": "https://www.loudersound.com/features/the-50-best-metal-albums-of-the-2010s",
-    "Ventes": "https://en.wikipedia.org/wiki/List_of_best-selling_albums",
-    # liste retirée du site de Rolling Stone Italia : page Wikipédia qui la reproduit
-    "RS Italia": "https://it.wikipedia.org/wiki/I_100_migliori_album_italiani_secondo_Rolling_Stone",
-    "RS Indonesia": "https://id.wikipedia.org/wiki/150_Album_Indonesia_Terbaik",
-    "RS Brasil": "https://pt.wikipedia.org/wiki/Lista_dos_100_maiores_discos_da_música_brasileira_pela_Rolling_Stone_Brasil",
-    "RS Latin 50": RS + "best-latin-american-rock-albums-1234818717/",
-    "RS Country": RS + "best-country-albums-1234581876/",
-    # jazzwise.com refuse les robots : page Wikipédia qui reproduit la liste (accord de l'utilisateur, 2026-12-10)
-    "Jazzwise 100": "https://de.wikipedia.org/wiki/The_100_Jazz_Albums_That_Shook_the_World",
-    "MOJO Reggae": "https://www.mojo4music.com/articles/the-mojo-list/the-50-greatest-reggae-albums",
-    "Pitchfork IDM": P4K + "10011-the-50-best-idm-albums-of-all-time/",
-    "Pitchfork Ambient": P4K + "9948-the-50-best-ambient-albums-of-all-time/",
-    "Thump 99": "https://www.vice.com/en/article/the-99-greatest-dance-albums-of-all-time",
-}
-assert set(CHART_URL) == set(CHART_LISTS)
 
 
 def composition(g, m):
@@ -400,10 +345,6 @@ def data_date():
     return datetime.date.today().isoformat()
 
 
-# classements consacrés à un genre ou à un pays (listes nationales : choix de l'utilisateur, 2026-12-10)
-CHART_WEIGHT = {k: .5 for k in ("RS Metal", "RS Hip-hop", "Hammer 21e", "Hammer 10s", "RS Italia", "RS Indonesia",
-                                 "RS Brasil", "RS Latin 50", "RS Country", "Jazzwise 100", "MOJO Reggae", "Pitchfork IDM", "Pitchfork Ambient", "Thump 99")}
-
 
 def title_contains(x, y):
     """Un titre normalisé contient l'autre, hors simple numérotation (« ledzeppelinii » / « ledzeppeliniii »)."""
@@ -414,51 +355,11 @@ def title_contains(x, y):
     return not re.fullmatch(r"[ivx0-9]+", rest)
 
 
-# Crédits des classements -> nom d'artiste de la base (variantes, collaborations, fautes de frappe des sources)
-CHART_ARTIST_ALIASES = {
-    "Consorzio Suonatori Indipendenti": "CSI", "Zucchero Fornaciari": "Zucchero",  # Rolling Stone Italia
-    # listes de genre et nationales (2026-12-11) : crédits d'un artiste déjà dans la base
-    "Roland Kirk": "Rahsaan Roland Kirk", "The Maytals": "Toots & the Maytals", "Marian Zazeela / La Monte Young": "La Monte Young",
-    "Joe Harriott-John Mayer Double Quintet": "Joe Harriott & John Mayer", "Gilberto Gil e Jorge Ben": "Gilberto Gil",
-    "Ashra": "Ash Ra Tempel", "New Rollies": "The Rollies", "Polygon Window": "Aphex Twin", "Fripp & Eno": "Brian Eno",
-    "Rhythm & Sound w/ Tikiman": "Rhythm & Sound", "Sizzle": "Sizzla", "Steve Coleman and the Five Elements": "Steve Coleman",
-    "Ernest Tubb And His Texas Troubadours": "Ernest Tubb",
-    "Génesis": "Génesis (Colombia)",  # groupe colombien (Rolling Stone, rock latino-américain), pas Genesis
-    "Guruh Soekarnoputra & Gipsy": "Guruh Gipsy", "Clifford Brown/ Max Roach Quintet": "Clifford Brown & Max Roach",
-    "Ghostface": "Ghostface Killah", "The Mothers of Invention": "Frank Zappa", "The Mothers Of Invention": "Frank Zappa",
-    "Captain Beefheart & The Magic Band": "Captain Beefheart & His Magic Band", "Madvillain": "MF DOOM", "Madvillan": "MF DOOM",
-    "Paul and Linda McCartney": "Paul McCartney", "Paul & Linda McCartney": "Paul McCartney", "Paul McCartney And Wings": "Paul McCartney",
-    "Paul McCartney and Wings": "Paul McCartney", "Wings": "Paul McCartney", "John Lennon/Plastic Ono Band": "John Lennon",
-    "Rufus, Chaka Khan": "Rufus", "Rufus & Chaka Khan": "Rufus", "Dixie Chicks": "The Chicks", "Palace Music": "Bonnie “Prince” Billy",
-    "Bonnie ‘Prince’ Billy": "Bonnie “Prince” Billy", "Antony & the Johnsons": "ANOHNI", "Antony and the Johnsons": "ANOHNI",
-    "Nick Cave And The Bad Seeds": "Nick Cave & the Bad Seeds", "Nick Cave & The Bad Seeds": "Nick Cave & the Bad Seeds",
-    "Cam’ron": "Cam'ron", "Dexy’s Midnight Runners": "Dexys Midnight Runners", "Ike and Tina Turner": "Ike & Tina Turner",
-    "Nancy Sinatra and Lee Hazlewood": "Nancy Sinatra", "Lee Hazlewood / Nancy Sinatra": "Nancy Sinatra",
-    "Ornette Coleman Trio": "Ornette Coleman", "The Ornette Coleman Quartet": "Ornette Coleman",
-    "The Cannonball Adderley Quintet": "Cannonball Adderley", "Sun Ra and His Arkestra": "Sun Ra",
-    "King Sunny Adé & His African Beats": "King Sunny Adé", "Link Wray & the Wraymen": "Link Wray", "Bob Dylan and the Band": "Bob Dylan",
-    "Brian Eno / David Byrne": "Brian Eno", "JAY-Z / Kanye West": "Jay-Z", "21 Savage / Metro Boomin": "21 Savage",
-    "21 Savage and Metro Boomin": "21 Savage", "M.I.A. / Diplo": "M.I.A.", "Ella Fitzgerald / Count Basie": "Ella Fitzgerald",
-    "Steve Reich / Richard Maxfield / Pauline Oliveros": "Steve Reich", "La Monte Young / Marian Zazeela": "La Monte Young",
-    "Jean Grae / Quelle Chris": "Jean Grae", "Kool G Rap / DJ Polo": "Kool G Rap", "Wu-Tang Clam": "Wu-Tang Clan", "Genius/GZA": "GZA", "Eazy E": "Eazy-E", "Lamb Of God": "Lamb of God",
-    "Neil Young With Crazy Horse": "Neil Young", "Neil Young & Crazy Horse": "Neil Young", "Neil Young and Crazy Horse": "Neil Young",
-    "Elvis Costello And The Attractions": "Elvis Costello", "Elvis Costello & the Attractions": "Elvis Costello",
-    "Elvis Costello and the Attractions": "Elvis Costello", "Derek and the Dominos": "Eric Clapton",
-    "Stephen Malkmus and the Jicks": "Stephen Malkmus", "Heartbreakers": "Johnny Thunders & the Heartbreakers",
-    "Jimmy Cliff and Various Artists": "Jimmy Cliff", "Phil Spector and Various Artists": "Phil Spector",
-    "Alexander “Skip” Spence": "Skip Spence", "Dismemberment Plan": "The Dismemberment Plan", "Angelo Badalementi": "Angelo Badalamenti",
-    "Missy “Misdemeanor” Elliott": "Missy Elliott", "Joy Divison": "Joy Division", "GZA / Genius": "GZA", "Nilsson": "Harry Nilsson",
-    "Jimi Hendrix": "The Jimi Hendrix Experience", "Too $hort": "Too Short", "Diana Ross and the Supremes": "The Supremes",
-    "Bruce Springsteen and the E Street Band": "Bruce Springsteen", "Tom Petty": "Tom Petty and the Heartbreakers",
-    "Bob Marley": "Bob Marley & the Wailers", "The Wailers": "Bob Marley & the Wailers", "Prince and the Revolution": "Prince",
-    "Sly and the Family Stone": "Sly & the Family Stone", "Simon and Garfunkel": "Simon & Garfunkel",
-    "Shirley and Dolly Collins": "Shirley Collins", "‘NSync": "*NSYNC", "Pink": "P!nk",
-}
-ALBUM_ARTIST = {"Various Artists": {"A Christmas Gift for You from Phil Spector": "Phil Spector"},
-                "John Zorn": {"Naked City": "Naked City"}}  # Jazzwise crédite Zorn, l'album est celui de son groupe
-# crédits qui ne désignent pas un artiste (compilations), en plusieurs langues : listes nationales
-NOT_AN_ARTIST = {"variousartists", "various", "thefaithvoid", "artistivari", "variosartistas", "variosinterpretes",
-                 "artistasvarios", "kompilasi"}  # « (kompilasi) » : Rolling Stone Indonesia
+# corrections des crédits des classements (data/chart-fixes.json : alias d'artistes, albums attribués, compilations)
+_FIX = load_json(ROOT / "data" / "chart-fixes.json", {})
+CHART_ARTIST_ALIASES = _FIX.get("artist_aliases", {})
+ALBUM_ARTIST = _FIX.get("album_artist", {})
+NOT_AN_ARTIST = set(_FIX.get("not_an_artist", []))
 
 
 def chart_artist_resolver(artists):
@@ -523,8 +424,8 @@ def trim_albums(artists, subgenres, charts, limit):
             i, x = ix
             if (a["id"], x["t"]) in agg:
                 return (0, agg[(a["id"], x["t"])], i)
-            crit = [int(c.rsplit("#", 1)[1]) / CHART_WEIGHT.get(c.rsplit(" #", 1)[0], 1)
-                    for c in x.get("c", []) if CHART_WEIGHT.get(c.rsplit(" #", 1)[0], 1)]
+            crit = [int(c.rsplit("#", 1)[1]) / chart_weight(c.rsplit(" #", 1)[0])
+                    for c in x.get("c", []) if chart_weight(c.rsplit(" #", 1)[0])]
             if crit:
                 return (1, min(crit), i)
             if x.get("c"):
@@ -725,13 +626,13 @@ def aggregate_charts(artists):
     # dans la tête du classement ; les albums de poids moindre suivent (poids décroissant, puis moyenne).
     out = []
     for g in groups.values():
-        crit = [(l, p) for l, p in g["ranks"] if CHART_WEIGHT.get(l, 1)]  # poids 0 : liste exclue du calcul (la liste des ventes compte comme un classement normal)
-        pts = sorted(p / CHART_WEIGHT.get(l, 1) for l, p in crit) or [0]
-        w = sum(CHART_WEIGHT.get(l, 1) for l, _ in crit)
+        crit = [(l, p) for l, p in g["ranks"] if chart_weight(l)]  # poids 0 : liste exclue du calcul (la liste des ventes compte comme un classement normal)
+        pts = sorted(p / chart_weight(l) for l, p in crit) or [0]
+        w = sum(chart_weight(l) for l, _ in crit)
         # une place dans le top 3 d'un classement compte trois fois dans la moyenne, dans le top 10 deux fois
         def mult(p):
             return 3 if p <= 3 else 2 if p <= 10 else 1
-        num = sum(mult(p) * p / CHART_WEIGHT.get(l, 1) for l, p in crit)
+        num = sum(mult(p) * p / chart_weight(l) for l, p in crit)
         den = sum(mult(p) for _, p in crit) or 1
         mean = num / den
         g["m"] = round(mean, 2)
@@ -749,8 +650,8 @@ def aggregate_charts(artists):
     for g in out:
         for k in ("_k", "_w", "tn", "key", "an", "num", "aid", "ys"):
             g.pop(k, None)
-    return {"lists": [{"id": k, "name": v[0], "short": v[1], "u": CHART_URL[k], "n": sum(1 for e in entries if e["list"] == k),
-                       **({"sales": 1} if k in SALES_LISTS else {})} for k, v in CHART_LISTS.items()],
+    return {"lists": [{"id": k, "name": c["name"], "short": c["short"], "u": c["url"], "n": sum(1 for e in entries if e["list"] == k),
+                       **({"sales": 1} if c.get("sales") else {})} for k, c in CHARTS.items()],
             "publishers": publishers(),
             "albums": out}
 

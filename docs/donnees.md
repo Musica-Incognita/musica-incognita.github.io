@@ -38,7 +38,7 @@ MusicBrainz ──────┴─ enrich.py ─→ data/cache/*.json, raw/*.j
   un arrêt en cours d'écriture ne les corrompt pas. Un échec réseau (coupure, 503 répétés) n'est jamais mis en cache :
   l'entrée est redemandée au passage suivant. `--retry-empty` redemande aussi les recherches vides déjà en cache
   (`python3 scripts/enrich.py --retry-empty mb mbrg export mbdisc`). `charts.py` s'arrête sans rien écrire si une liste a moins de 90 %
-  des entrées attendues (`EXPECTED`), sauf avec `--force`.
+  des entrées attendues (`size` dans `data/chart-lists.json`), sauf avec `--force`.
 - Identification (`choose()` dans `enrich.py`) : parmi les homonymes trouvés par la recherche, celui dont la
   discographie contient des albums de la seed. Sinon (discographie non interrogée), le mieux noté par MusicBrainz parmi
   les trois premiers candidats plausibles (pays de la seed ou inconnu), avec un bonus de 8 points pour le pays de la
@@ -78,7 +78,7 @@ MusicBrainz ──────┴─ enrich.py ─→ data/cache/*.json, raw/*.j
 | Artistes femmes et non binaires (2026-12) : DigitalDreamDoor (200 Best Albums by Female Artists) ; The FADER (150 More Great Albums Made by Women) ; Autostraddle, WhatCulture et Stacker (artistes queer, trans et non binaires) ; LatFem et Ruidosa ; Billboard (50 Best Female Latin Pop Artists) | Artistes absentes de la base |
 
 Seuls l'artiste, le titre, l'année et la position sont repris des classements. La source est citée sur chaque badge
-et, avec un lien vers chaque liste (`CHART_URL` dans `build.py`), sur la page « À propos » du site.
+et, avec un lien vers chaque liste (`url` dans `data/chart-lists.json`), sur la page « À propos » du site.
 ListenBrainz (popularité, artistes similaires) n'est pas utilisé : il demande un jeton personnel.
 RateYourMusic n'a pas pu être utilisé : le site bloque tout accès automatisé (ne pas chercher à contourner un blocage).
 
@@ -186,10 +186,10 @@ depuis 2026-12 (l'historique reste dans git). Vagues successives :
 | `data/year-checks.json` | Écarts d'année seed / MusicBrainz déjà examinés (clé `Artiste\|Titre` : `seed`, `mb`, `note`) : plus signalés dans `build-warnings.txt` tant que ces deux années ne changent pas |
 | `data/cache/wikidata.json` | Articles Wikipédia par identifiant MusicBrainz, dans chaque langue du site (`enrich.py wiki`, Wikidata, CC0) : `{mbid: [{"q": élément, "wiki": {langue: titre}, "cc", "year"}]}`. Plusieurs éléments (erreur de Wikidata) : `build.py` garde celui dont l'année est celle de l'artiste à deux ans près. Lien de la fiche : article dans la langue choisie, sinon en anglais, sinon dans une autre langue du site |
 | `data/overrides.json` (facultatif) | Corrections par artiste : `{"identifiant-artiste": {"country": "FR", "g": "f", "mbid": "…", "wiki": {"fr": "…"}, "note": "…"}}`. `wiki` impose les articles Wikipédia (`null` : aucun). `country` et `g` (composition) priment sur les seeds ; `mbid` impose l'identifiant MusicBrainz (`null` : ne pas identifier), lu par `enrich.py` (relancer `enrich.py mb export` : `mb` va chercher un identifiant absent des résultats de recherche) ; `note` : la raison |
-| `CHART_ARTIST_ALIASES` (`build.py`) | Noms d'artistes des classements différents de ceux de la base |
-| `ALBUM_ARTIST` (`build.py`) | Album crédité à un autre nom que son artiste, par album (compilation de producteur, album d'un groupe crédité à son leader) ; seules les listes NME voient en plus leurs colonnes artiste et album inversées quand l'artiste est inconnu |
+| `data/chart-lists.json` | Classements utilisés, dans l'ordre d'affichage : `id`, `name` (nom complet, l'éditeur avant la virgule), `short` (libellé), `url` (page « À propos »), `size` (taille attendue par `charts.py`), `weight` (0,5 pour une liste de genre ou nationale ; 1 par défaut), `sales` (liste de ventes), `note` |
+| `data/chart-fixes.json` | Corrections des crédits des classements : `artist_aliases` (noms d'artistes des classements différents de ceux de la base), `album_artist`, `not_an_artist` (crédits de compilation), `notes` |
+| `album_artist` (`data/chart-fixes.json`) | Album crédité à un autre nom que son artiste, par album (compilation de producteur, album d'un groupe crédité à son leader) ; seules les listes NME voient en plus leurs colonnes artiste et album inversées quand l'artiste est inconnu |
 | `ROUTE_ALIASES` (`build.py`) | Anciennes adresses (identifiant renommé, fiche fusionnée) : la nouvelle page y est aussi écrite et l'application corrige l'adresse. Une entrée par renommage d'un artiste, d'un sous-genre ou d'une famille dont des liens ont pu circuler |
-| `CHART_LISTS`, `CHART_URL`, `CHART_WEIGHT` (`build.py`) | Classements utilisés : nom, adresse, poids |
 
 ## Règles d'affichage
 
@@ -207,7 +207,7 @@ depuis 2026-12 (l'historique reste dans git). Vagues successives :
 
 Chaque position vaut des points (1er = 1 point) ; l'album le mieux placé a la moyenne la plus basse. Une place dans
 le top 3 d'un classement compte trois fois dans la moyenne, une place de 4e à 10e deux fois. Les classements
-consacrés à un genre (Rolling Stone Metal et Hip-hop, Metal Hammer) pèsent moitié moins (`CHART_WEIGHT`) : une
+consacrés à un genre (Rolling Stone Metal et Hip-hop, Metal Hammer) pèsent moitié moins (`weight` dans `data/chart-lists.json`) : une
 position y vaut le double de points, et la présence n'y compte que pour 0,5. Les albums d'un poids total d'au moins 2
 (par exemple deux classements généralistes) forment la tête du classement : à moyenne égale, le plus grand poids passe
 devant, puis les meilleures positions ; égalité parfaite = ex æquo. Les albums de poids moindre suivent, par poids
@@ -260,10 +260,9 @@ change pas (elle vient de son nom).
 
 **Ajouter un classement**
 
-1. Dans `charts.py` : un analyseur qui renvoie `{rang: (artiste, album, année)}`, ajouté à `lists` dans `main()`, et la
-   taille attendue dans `EXPECTED`. Une liste en tableau Wikipédia se lit avec `wp_table()` (langue, page, colonnes).
-2. Dans `build.py` : l'identifiant dans `CHART_LISTS` (nom complet, nom court), son adresse dans `CHART_URL`, et
-   `CHART_WEIGHT` à 0,5 si c'est un classement de genre ou national. Un artiste crédité autrement que dans la base
-   (« Zucchero Fornaciari ») va dans `CHART_ARTIST_ALIASES`.
+1. Dans `charts.py` : un analyseur qui renvoie `{rang: (artiste, album, année)}`, ajouté à `lists` dans `main()`. Une liste en tableau Wikipédia se lit avec `wp_table()` (langue, page, colonnes).
+2. Son entrée dans `data/chart-lists.json` (nom, libellé, adresse, taille, `weight` à 0,5 si c'est un classement de
+   genre ou national). Un artiste crédité autrement que dans la base (« Zucchero Fornaciari ») va dans
+   `artist_aliases` de `data/chart-fixes.json`.
 3. Le nom anglais dans `data/i18n/en.json` (`charts`) si besoin.
 4. `python3 scripts/make.py data`, puis relire `charts-artistes-absents.tsv`.

@@ -72,8 +72,8 @@ Mécanisme existant (détail : `docs/donnees.md`, sections « Sources » et « C
 1. `scripts/charts.py` : un analyseur qui renvoie `{rang: (artiste, album, année)}`, ajouté à `lists` dans `main()`.
    Le cache des pages téléchargées va dans `data/cache/raw/charts/` (hors git) ; `charts.py` refuse d'écrire si une
    liste a moins de 90 % de ses entrées.
-2. `scripts/build.py` : l'identifiant dans `CHART_LISTS`, l'adresse dans `CHART_URL` (page « À propos »), et le poids
-   dans `CHART_WEIGHT` si la liste est consacrée à un genre (0,5 aujourd'hui pour Metal et Hip-hop).
+2. `data/chart-lists.json` : son entrée (nom, libellé, adresse citée sur la page « À propos », taille attendue), avec
+   `weight` à 0,5 si la liste est consacrée à un genre ou à un pays.
 3. Traduction du nom de la liste dans chaque `data/i18n/<code>.json` (`check.py` le vérifie).
 4. Relancer `charts.py`, `build.py`, relire `data/reports/charts-artistes-absents.tsv` (artistes de la liste absents
    des seeds), puis `check.py`.
@@ -247,7 +247,7 @@ Wikipédia limite les requêtes rapprochées (réponse 429 après une dizaine d'
 
 ### Décisions de l'utilisateur (2026-12-10)
 
-1. **Listes nationales : poids 0,5**, comme les listes de genre (`CHART_WEIGHT`).
+1. **Listes nationales : poids 0,5**, comme les listes de genre (`weight`).
 2. **Wikipédia accepté** comme accès à une liste dont le site d'origine refuse les robots (Jazzwise, via Wikipédia
    en allemand). La source citée reste le média d'origine.
 3. **Ni enseignes ni votes de lecteurs** : la liste Fnac (rap français) et celle d'OkayAfrica sont écartées.
@@ -288,7 +288,7 @@ Après ces décisions, dans l'ordre d'intégration proposé (familles sans badge
 
 Toutes pèsent 0,5. Les 203 artistes qu'elles citaient et qui manquaient à la base sont dans
 les seeds de leur famille, rangés dans des sous-genres existants. Les crédits qui désignent un artiste
-déjà présent passent par `CHART_ARTIST_ALIASES` (« Roland Kirk », « The Maytals »…). Les albums non rattachés sont
+déjà présent passent par `artist_aliases` (`data/chart-fixes.json`) (« Roland Kirk », « The Maytals »…). Les albums non rattachés sont
 des compilations, ou des albums écartés de fiches déjà pleines : un artiste qui a plusieurs albums classés en affiche
 5 au plus (`MAX_ALBUMS`), ceux du classement agrégé d'abord, et un album cité par une seule liste à 0,5 passe après
 (Miles Davis, Brian Eno, Madonna…). Deux corrections du code sont venues avec ces listes :

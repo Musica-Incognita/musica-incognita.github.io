@@ -245,9 +245,11 @@ class TestCharts(unittest.TestCase):
 class TestTables(unittest.TestCase):
     def test_chart_tables_agree(self):
         import charts
-        self.assertEqual(set(charts.EXPECTED), set(build.CHART_LISTS))
-        self.assertEqual(set(build.CHART_URL), set(build.CHART_LISTS))
-        self.assertLessEqual(build.SALES_LISTS, set(build.CHART_LISTS))
+        self.assertEqual(set(charts.EXPECTED), set(build.CHARTS))
+        for k, c in build.CHARTS.items():  # chaque liste : nom, libellé, adresse, taille ; poids 1 ou 0,5
+            self.assertLessEqual({"id", "name", "short", "url", "size"}, set(c), k)
+            self.assertIn(c.get("weight", 1), (1, .5), k)
+        self.assertLessEqual(set(build.CHART_ARTIST_ALIASES.values()) & set(build.CHART_ARTIST_ALIASES), set())  # pas de chaîne
         self.assertNotIn("Wikipédia", build.publishers())
 
     def test_route_aliases(self):

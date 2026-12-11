@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Télécharge et lit les classements d'albums (le rattachement aux fiches se fait dans build.py).
 
-Sources : les listes de CHART_LISTS (scripts/build.py) : Rolling Stone, Pitchfork, NME, Paste, Apple Music,
-Metal Hammer, la liste Wikipédia des meilleures ventes et des listes nationales (Rolling Stone Italia…) ; adresses dans CHART_URL, tailles attendues dans EXPECTED.
+Sources : les listes de data/chart-lists.json (nom, adresse, taille attendue, poids) : Rolling Stone, Pitchfork, NME,
+Paste, Apple Music, Metal Hammer, la liste Wikipédia des meilleures ventes, des listes de genre et nationales.
 
 Résultat : data/cache/charts.json, toutes les entrées {list, pos, artist, album, y}, lu par build.py. Arrêt sans rien
 écrire si une liste est incomplète (--force pour passer outre). Pages brutes en cache dans data/cache/raw/charts/.
@@ -19,13 +19,8 @@ RAW.mkdir(parents=True, exist_ok=True)
 UA = "Mozilla/5.0 (X11; Linux x86_64) MusicaIncognita/0.1"
 
 
-# nombre d'entrées attendu par liste (taille publiée ; Ventes : longueur de la liste Wikipédia en 2026)
-EXPECTED = {"RS500": 500, "NME 500": 500, "Paste 300": 300, "Apple 100": 100, "RS 21e": 250, "RS 2000s": 100,
-            "Pitchfork 60s": 200, "Pitchfork 70s": 100, "Pitchfork 80s": 200, "Pitchfork 90s": 100, "Pitchfork 00s": 200,
-            "Pitchfork 10s": 200, "RS Metal": 100, "RS Hip-hop": 200, "Hammer 21e": 100, "Hammer 10s": 50, "Ventes": 79,
-            "RS Italia": 100, "RS Indonesia": 150,
-            "RS Brasil": 100, "RS Latin 50": 50, "Jazzwise 100": 100, "MOJO Reggae": 50, "Pitchfork IDM": 50,
-            "Pitchfork Ambient": 50, "Thump 99": 99, "RS Country": 100}
+# nombre d'entrées attendu par liste : « size » de data/chart-lists.json (taille publiée)
+EXPECTED = {k: c["size"] for k, c in build.CHARTS.items()}
 
 
 def fetch(url, name):
@@ -308,7 +303,7 @@ def main():
               ("Hammer 21e", louder("the-100-greatest-metal-albums-of-the-21st-century", "louder21m", 12)),
               ("Hammer 10s", louder("the-50-best-metal-albums-of-the-2010s", "louder10s", 5))]
     lists.append(("Ventes", wp_bestselling()))
-    # listes nationales (poids 0,5, CHART_WEIGHT) : pages Wikipédia quand le média d'origine n'a plus la liste en ligne
+    # listes nationales (poids 0,5 : « weight » de data/chart-lists.json) : pages Wikipédia quand le média d'origine n'a plus la liste en ligne
     lists += [("RS Italia", wp_table("it", "I 100 migliori album italiani secondo Rolling Stone", "rs-italia",
                                      ("pos", "album", "artist", "year"), section="Classifica")),
               ("RS Indonesia", wp_table("id", "150 Album Indonesia Terbaik", "rsid150", ("pos", "year", "album", "artist"),

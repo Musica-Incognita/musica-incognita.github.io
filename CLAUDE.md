@@ -46,8 +46,9 @@ Mettre ces documents à jour avec le code.
   `data/db.json` (hors git), les rapports `data/reports/` et le site. Rapide (quelques secondes), sans réseau.
 - `scripts/charts.py` : télécharge et lit les classements (cache dans `data/cache/raw/charts/`, hors git), écrit
   `data/cache/charts.json` ; `build.py` en rattache les entrées aux fiches (`aggregate_charts`). Pour ajouter une liste : un analyseur qui renvoie `{rang: (artiste, album, année)}`,
-  l'entrée dans `lists` de `main()`, puis l'identifiant dans `CHART_LISTS` (et `CHART_WEIGHT` si liste de genre ;
-  la liste des meilleures ventes compte comme un classement normal, par choix de l'utilisateur) de `build.py`.
+  l'entrée dans `lists` de `main()`, puis sa description dans `data/chart-lists.json` (une entrée par classement : nom,
+  libellé, adresse, taille attendue, `weight` à 0,5 si liste de genre ou nationale ; la liste des meilleures ventes
+  compte comme un classement normal, par choix de l'utilisateur). Corrections des crédits : `data/chart-fixes.json`.
 - `scripts/enrich.py` : MusicBrainz (lent : limite de débit, beaucoup de 503 ; `MB_GAP`, `MB_SCOPE`). Étapes :
   `mb mbrg export mbdisc wiki` (`wiki` : articles Wikipédia des artistes par Wikidata, après `export`,
   requêtes SPARQL en POST ; `data/cache/wikidata.json`, servis par langue dans `assets/i18n/<code>.js`). Un échec réseau lève `NetworkError` et n'est jamais mis en cache (seuls une réponse ou un
@@ -108,8 +109,8 @@ ne pas oublier :
   (à relancer après un changement du logo, des polices ou des chiffres clés : `make.py images`). `og.py` enregistre les
   chiffres dessinés dans `data/og-figures.json` ; `check.py` échoue en local s'ils ne sont plus ceux de la base
   (simple avertissement en CI). Titre d'onglet par page dans `render()`.
-- Page « À propos » (`#/about`, `aboutPage()`) : sources, adresses des classements (`CHART_URL` dans `build.py`,
-  une entrée par classement de `CHART_LISTS`), licences. Licences du dépôt : `LICENSE` (MIT, code)
+- Page « À propos » (`#/about`, `aboutPage()`) : sources, adresses des classements (`url` de chaque entrée de
+  `data/chart-lists.json`), licences. Licences du dépôt : `LICENSE` (MIT, code)
   et `LICENSE-DATA.md` (CC BY 4.0, contenu éditorial).
 - Polices Archivo et Inter auto-hébergées, plus Righteous pour le seul nom du site (`--brand-font`, réduite aux lettres
   de « Musica Incognita » : à retélécharger avec `text=` si le nom change) (`src/static/assets/fonts/*.woff2`, `@font-face` en tête de `src/style.css`,
