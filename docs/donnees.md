@@ -126,7 +126,9 @@ Champs d'une ligne d'artiste :
   ligne `* solo` ou `* groupe`, devinée à l'ajout depuis un classement, n'est qu'un repli quand MusicBrainz ne la
   donne pas.
 
-L'identifiant (et l'adresse `/artist/<identifiant>/`) est tiré du nom : « The Beatles » → `the-beatles`. Un artiste défini
+L'identifiant (et l'adresse `/artist/<identifiant>/`) est tiré du nom : « The Beatles » → `the-beatles`. Un nom sans lettre
+latine ni chiffre reçoit un identifiant choisi dans `ARTIST_IDS` (`build.py` : « !!! » → `chk-chk-chk`) ; sinon
+`build.py` le signale. Un artiste défini
 deux fois est signalé, la seconde ligne devient une simple référence. Un artiste écrit sous deux graphies (« & » ou
 « and », article « The ») est aussi signalé : garder une ligne, passer les autres en référence `@Artiste` (l'adresse de la
 fiche disparue n'est pas redirigée).

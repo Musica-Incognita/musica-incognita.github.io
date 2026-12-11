@@ -66,6 +66,11 @@ ALBUM_RE = re.compile(r"^(.*\S)\s*\((\d{4})(?:,\s*([^)]+))?\)\s*$")
 KINDS = {"compil":"compil","live":"live","ep":"EP","EP":"EP","single":"single","bo":"BO","BO":"BO"}
 
 
+# identifiants d'artistes choisis à la main, pour un nom sans lettre latine ni chiffre (slug() n'en tire qu'un
+# identifiant de secours en « a-<hexadécimal> », signalé à la construction)
+ARTIST_IDS = {"!!!": "chk-chk-chk"}
+
+
 def slug(s):
     s0 = s
     s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
@@ -179,7 +184,9 @@ def parse_seeds(warn):
                 kind, rest = {"solo": "Person", "groupe": "Group"}[mk.group(1)], rest[:mk.start()]
             if parts[2].lower() not in ("", "f", "fx", "m", "nb"):
                 warn(f"{f.name}:{ln} composition inconnue « {parts[2]} » pour « {name} » (attendu : vide, f, fx, m ou nb)")
-            aid = slug(name)
+            aid = ARTIST_IDS.get(name) or slug(name)
+            if re.fullmatch(r"a-[0-9a-f]+", aid) and not re.search(r"[A-Za-z0-9]", name):
+                warn(f"{f.name}:{ln} « {name} » : identifiant de secours « {aid} », en choisir un dans ARTIST_IDS")
             if aid in artists:
                 warn(f"{f.name}:{ln} doublon « {name} » (déjà défini) -> traité comme référence")
                 refs.append((sub, name, f.name, ln, "", seq))

@@ -123,6 +123,13 @@ class LectureSeeds(unittest.TestCase):
             self.assertNotIn("orphan", artists)
             self.assertTrue(any("b.txt:1" in w for w in warnings))
 
+    def test_identifiant_d_artiste_sans_lettre_latine(self):
+        # « !!! » : identifiant choisi (ARTIST_IDS) ; un autre nom sans lettre ni chiffre est signalé
+        seeds = "# FAMILY Punk\n## Dance-punk\n!!! | US | fx | Louden Up Now (2004)\n??? | US | | Album (2000)\n"
+        with Seeds(a=seeds) as ((_, _, artists, _), warnings):
+            self.assertIn("chk-chk-chk", artists)
+            self.assertTrue(any("??? » : identifiant de secours" in w for w in warnings))
+
     def test_identifiant_de_sous_genre_explicite(self):
         seeds = "# FAMILY Rock\n## Rock psychédélique | psychedelic-rock | 1965-1972 | Fuzz.\nX | GB | | A (1967)\n" \
                 "## Glam rock | 1971-1975 | Paillettes.\nY | GB | | B (1972)\n"
