@@ -9,6 +9,7 @@ puis build.py de nouveau pour les copier dans _site/."""
 import json
 import re
 import subprocess
+import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -37,15 +38,16 @@ html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:var(--bg
 """
 
 
-def shoot(html, out):
-    """Rend une page (dans _site/assets/, pour les chemins de app.css et logo.svg) en PNG opaque optimisé."""
+def shoot(html, out, base):
+    """Rend une page en PNG opaque optimisé. La page est écrite dans _site/assets/ (chemins de app.css et logo.svg) et
+    ouverte sur le site servi en http (base : scripts/server.py), comme le site lui-même, jamais en file://."""
     from PIL import Image
     tmp = ROOT / "_site" / "assets" / "_og.html"
     tmp.write_text(html, encoding="utf-8")
     try:
         subprocess.run(["chromium", "--headless=new", "--disable-gpu", "--no-sandbox", "--hide-scrollbars",
                         "--virtual-time-budget=4000", f"--window-size={W},{H}", f"--screenshot={out}",
-                        tmp.as_uri()], check=True, capture_output=True)
+                        f"{base}/assets/{tmp.name}"], check=True, capture_output=True)
     finally:
         tmp.unlink()
     Image.open(out).convert("RGB").save(out, optimize=True)  # pas de transparence : fichier plus léger
@@ -58,12 +60,10 @@ def page(body, extra_css=""):
 </body></html>"""
 
 
-def fam_colors():
+def fam_colors(base):
     """Feuille <style id="fam-colors"> générée par src/app.js, lue dans la page d'accueil rendue (site servi en local)."""
-    from server import served
-    with served(ROOT / "_site") as base:
-        dom = subprocess.run(["chromium", "--headless=new", "--disable-gpu", "--no-sandbox", "--virtual-time-budget=4000",
-                              "--dump-dom", base + "/"], capture_output=True, text=True).stdout
+    dom = subprocess.run(["chromium", "--headless=new", "--disable-gpu", "--no-sandbox", "--virtual-time-budget=4000",
+                          "--dump-dom", base + "/"], capture_output=True, text=True).stdout
     m = re.search(r'<style id="fam-colors">(.*?)</style>', dom, re.S)
     if not m:
         raise SystemExit("couleurs de famille introuvables dans la page rendue")
@@ -82,15 +82,23 @@ def main():
     site = ROOT / "_site" / "assets"
     if not (site / "app.css").exists():
         raise SystemExit("lancer d'abord python3 scripts/build.py (le rendu utilise _site/assets/app.css)")
+    sys.path.insert(0, str(ROOT / "scripts"))
+    from server import served
+    with served(ROOT / "_site") as base:
+        draw(base)
+
+
+def draw(base):
+    """Images générale et de famille, rendues sur le site servi à l'adresse base."""
     out = ROOT / "src" / "static" / "assets"
     db = json.loads((ROOT / "data" / "db.json").read_text(encoding="utf-8"))
     st = db["stats"]
     figs = [(st["subgenres"], "styles"), (st["artists"], "artists"), (st["albums"], "albums"), (st["countries"], "countries")]
     shoot(page(f"""<div class="og"><img src="logo.svg" alt="">
 <div><h1>Musica Incognita</h1><p>Listen to what you don’t know yet.</p><p class="fr" lang="fr">Écoute ce que tu ne connais pas encore.</p>
-<div class="figs">{''.join(f'<div><b>{n:,}</b>{label}</div>' for n, label in figs)}</div></div></div>"""), out / "og.png")
+<div class="figs">{''.join(f'<div><b>{n:,}</b>{label}</div>' for n, label in figs)}</div></div></div>"""), out / "og.png", base)
     print("src/static/assets/og.png")
-    colors, en = fam_colors(), db["i18n"]["en"]  # images en anglais (langue par défaut du site)
+    colors, en = fam_colors(base), db["i18n"]["en"]  # images en anglais (langue par défaut du site)
     S = {s["id"]: s for s in db["subgenres"]}
     (out / "og").mkdir(exist_ok=True)
     for f in db["families"]:
@@ -99,7 +107,7 @@ def main():
         n_art = len({x for i in f["subs"] for x in S[i]["artists"]})
         shoot(page(f"""<div class="og fam" data-fam="{f['id']}"><img src="logo.svg" alt="">
 <div><div class="kicker">Musica Incognita</div><h1>{name}</h1>
-<p>{len(f['subs'])} styles · {n_art:,} artists</p><p class="subs">{subs}</p></div></div>""", colors), out / "og" / f"{f['id']}.png")
+<p>{len(f['subs'])} styles · {n_art:,} artists</p><p class="subs">{subs}</p></div></div>""", colors), out / "og" / f"{f['id']}.png", base)
     (ROOT / "data" / "og-figures.json").write_text(json.dumps(figures(db), ensure_ascii=False, indent=0) + "\n", encoding="utf-8")
     print(f"src/static/assets/og/ : {len(db['families'])} images de famille (relancer build.py pour les copier dans _site/)")
 
