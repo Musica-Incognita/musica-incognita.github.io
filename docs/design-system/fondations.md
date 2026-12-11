@@ -204,7 +204,7 @@ Licences : `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`, `OFL-Righ
 | `.crumb` (fil d'Ariane) | `--t-sm`, `--mut`, liens de même couleur |
 | `.meta`, `.empty` | `--mut` |
 | Corps | Inter `--t-body` / `--lh-body`, couleur `--fg` |
-| Liens | `--link` (couleur de la famille sur ses pages et pour les artistes du classement, gris ardoise ailleurs), sans soulignement, sauf les liens gris du texte (paragraphes, `td.t` : accueil, À propos, API), soulignés en permanence d'un trait estompé (`--link-line`) et en graisse moyenne ; soulignés au survol (décalage `--underline-offset`, 3 px) |
+| Liens | `--link` (couleur de la famille sur ses pages et pour les artistes du classement, gris ardoise ailleurs), sans soulignement, sauf les liens gris du texte (paragraphes, `td.t` hors de tout `[data-fam]` : accueil, À propos, API ; pas la recherche filtrée), soulignés en permanence d'un trait estompé (`--link-line`) et en graisse moyenne ; soulignés au survol (décalage `--underline-offset`, 3 px) |
 
 ## Espacements (pas de 4 px)
 

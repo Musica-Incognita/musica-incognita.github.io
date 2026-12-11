@@ -103,9 +103,10 @@ a{color:var(--link);text-decoration:none}
 main[data-fam],.fres[data-fam],table.rk td[data-fam]{--link:var(--fc)}
 a:hover{text-decoration:underline;text-underline-offset:var(--underline-offset)}
 /* liens gris dans le texte (accueil, À propos, API) : soulignés en permanence, d'un trait estompé (--link-line) qui
-   prend toute la couleur du lien au survol, et en graisse moyenne : le gris seul ne les distingue pas du texte */
-main:not([data-fam]) :is(p,td.t) a{font-weight:var(--fw-medium);text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor var(--link-line),transparent);text-decoration-thickness:var(--bw);text-underline-offset:var(--underline-offset)}
-main:not([data-fam]) :is(p,td.t) a:hover{text-decoration-color:currentColor}
+   prend toute la couleur du lien au survol, et en graisse moyenne : le gris seul ne les distingue pas du texte.
+   Les liens dans la couleur d'une famille (sous un [data-fam] : pages de famille, recherche filtrée) n'en ont pas besoin */
+:is(p,td.t) a:not([data-fam] *){font-weight:var(--fw-medium);text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor var(--link-line),transparent);text-decoration-thickness:var(--bw);text-underline-offset:var(--underline-offset)}
+:is(p,td.t) a:not([data-fam] *):hover{text-decoration-color:currentColor}
 :focus-visible{outline:var(--bw-strong) solid var(--link);outline-offset:var(--focus-offset)}
 input[type=checkbox]{accent-color:var(--link);width:var(--c-check,var(--check));height:var(--c-check,var(--check));margin:0;flex:none}
 /* ---------- texte ---------- */
