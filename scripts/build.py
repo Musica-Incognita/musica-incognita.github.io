@@ -97,23 +97,17 @@ def parse_albums(txt, warn, who):
 
 def parse_seeds(warn):
     families, subgenres, artists = [], [], {}
-    refs = []  # (sub_id, name)
+    pos = {}  # (sous-genre, artiste) -> rang de sa ligne
+    refs = []  # (sous-genre, nom, fichier, ligne, album choisi, rang de la ligne)
     fam = sub = None
-    order = 0
-    orders = []  # (famille, identifiants dans l'ordre, fichier, ligne) : « # ORDER Famille : id id … »
-    moves = []  # (sub_id, famille, sous-genre précédent, fichier, ligne) : « # MOVE sous-genre -> Famille | après sous-genre »
+    order = 0  # ordre de définition des artistes (départage des proches à égalité)
+    seq = 0  # rang de chaque ligne d'artiste : l'ordre d'un sous-genre est celui de ses lignes (définitions et « @ »)
     for f in sorted(SEEDS.glob("*.txt")):
         sub = None  # chaque fichier ouvre ses propres sous-genres (ou reprend une famille par « # FAMILY »)
         for ln, raw in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
             line = raw.strip()
-            if line.startswith("# ORDER "):
-                famname, _, ids = line[8:].partition(" : ")
-                orders.append((famname.strip(), ids.split(), f.name, ln))
-                continue
-            if line.startswith("# MOVE "):
-                sid, _, dest = line[7:].partition(" -> ")
-                famname, _, after = dest.partition(" | après ")
-                moves.append((sid.strip(), famname.strip(), after.strip(), f.name, ln))
+            if line.startswith(("# ORDER ", "# MOVE ")):
+                warn(f"{f.name}:{ln} directive retirée (2026-12) : ranger le sous-genre à sa place dans le fichier de sa famille")
                 continue
             if not line or (line.startswith("#") and not line.startswith(("# FAMILY", "## "))):
                 continue
@@ -147,15 +141,16 @@ def parse_seeds(warn):
             if sub is None:
                 warn(f"{f.name}:{ln} artiste avant tout « ## sous-genre » : ligne ignorée")
                 continue
+            seq += 1
             if line.startswith("@"):
                 nm, _, pick = line[1:].partition(" : ")
-                refs.append((sub, nm.strip(), f.name, ln, pick.strip()))
+                refs.append((sub, nm.strip(), f.name, ln, pick.strip(), seq))
                 continue
             parts = [p.strip() for p in line.split("|")]
             name = parts[0]
             rest = "|".join(parts[3:]) if len(parts) > 3 else ""
             if len(parts) < 4 or not rest.strip():
-                refs.append((sub, name, f.name, ln, ""))  # ligne « nom seul » = référence
+                refs.append((sub, name, f.name, ln, "", seq))  # ligne « nom seul » = référence
                 continue
             sims = []
             if " > " in rest:
@@ -172,7 +167,7 @@ def parse_seeds(warn):
             aid = slug(name)
             if aid in artists:
                 warn(f"{f.name}:{ln} doublon « {name} » (déjà défini) -> traité comme référence")
-                refs.append((sub, name, f.name, ln, ""))
+                refs.append((sub, name, f.name, ln, "", seq))
                 continue
             order += 1
             artists[aid] = {
@@ -183,40 +178,9 @@ def parse_seeds(warn):
                 "subs": [sub["id"]], "seedSims": sims, "order": order,
             }
             sub["artists"].append(aid)
-    # déplacements de sous-genres d'une famille à une autre (l'identifiant du sous-genre ne change pas)
-    for sid, famname, after, fn, ln in moves:
-        sub = next((x for x in subgenres if x["id"] == sid), None)
-        dest = next((x for x in families if x["id"] == slug(famname)), None)
-        if not sub or not dest:
-            warn(f"{fn}:{ln} déplacement impossible : « {sid} » -> « {famname} »")
-            continue
-        src = next(x for x in families if x["id"] == sub["family"])
-        src["subs"].remove(sid)
-        if after and after in dest["subs"]:
-            dest["subs"].insert(dest["subs"].index(after) + 1, sid)
-        else:
-            if after:
-                warn(f"{fn}:{ln} « {after} » absent de « {famname} » : « {sid} » placé en fin de famille")
-            dest["subs"].append(sid)
-        sub["family"] = dest["id"]
-    # ordre des sous-genres d'une famille ; les oubliés gardent leur ordre, en fin de famille
-    for famname, ids, fn, ln in orders:
-        fam = next((x for x in families if x["id"] == slug(famname)), None)
-        if not fam:
-            warn(f"{fn}:{ln} ordre : famille inconnue « {famname} »")
-            continue
-        if len(set(ids)) < len(ids):
-            warn(f"{fn}:{ln} ordre : identifiant répété dans « {famname} » (première place gardée)")
-            ids = list(dict.fromkeys(ids))
-        for x in ids:
-            if x not in fam["subs"]:
-                warn(f"{fn}:{ln} ordre : « {x} » n'est pas dans « {famname} »")
-        rest = [x for x in fam["subs"] if x not in ids]
-        if rest:
-            warn(f"{fn}:{ln} ordre : sous-genres non placés dans « {famname} » : {', '.join(rest)}")
-        fam["subs"] = [x for x in ids if x in fam["subs"]] + rest
+            pos[sub["id"], aid] = seq
     byname = {norm(a["name"]): a["id"] for a in artists.values()}
-    for sub, name, fn, ln, pick in refs:
+    for sub, name, fn, ln, pick, rank in refs:
         aid = byname.get(norm(name))
         if not aid:
             warn(f"{fn}:{ln} référence inconnue « {name} »")
@@ -230,6 +194,10 @@ def parse_seeds(warn):
         if sub["id"] not in artists[aid]["subs"]:
             artists[aid]["subs"].append(sub["id"])
             sub["artists"].append(aid)
+            pos[sub["id"], aid] = rank
+    # artistes d'un sous-genre dans l'ordre éditorial : ordre de leurs lignes dans le bloc du sous-genre
+    for s in subgenres:
+        s["artists"].sort(key=lambda aid: pos[s["id"], aid])
     # même artiste écrit autrement (« Big Brother & the Holding Company », « The Magnetic Fields ») : deux fiches
     spellings = defaultdict(list)
     for a in artists.values():
@@ -1044,10 +1012,6 @@ def main():
         ranked = sorted(nb, key=lambda b: (-nb[b], order(b)))
         # liens éditoriaux d'abord, puis la scène
         a["sim"] = [[b, "".join(sorted(reasons[a["id"]][b]))] for b in ranked[:10]]
-
-    # artistes d'un sous-genre dans l'ordre éditorial (ordre de définition dans les seeds)
-    for s in subgenres:
-        s["artists"].sort(key=order)
 
     # --- Sortie -------------------------------------------------------------------
     out_artists = []

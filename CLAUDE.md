@@ -63,7 +63,8 @@ Mettre ces documents à jour avec le code.
 
 ## Conventions de données
 
-Détail dans `docs/donnees.md` (format des seeds, `# MOVE`, `# ORDER`, fichiers complémentaires, procédures). Règles à
+Détail dans `docs/donnees.md` (format des seeds : un fichier par famille, ordre des blocs et des lignes = ordre affiché ;
+origine des artistes, fichiers complémentaires, procédures). Règles à
 ne pas oublier :
 
 - Composition `nb` seulement sur déclaration publique claire de l'artiste ; dans le doute, ne rien changer et le

@@ -1,0 +1,368 @@
+# Jazz : sous-genres et artistes (format : docs/donnees.md, « Format des seeds »).
+
+# FAMILY Jazz
+
+## Ragtime & stride | 1902-1970 | Le piano d'avant le jazz et ses héritiers : rags syncopés, main gauche bondissante.
+@Fats Waller
+Scott Joplin | US | | The Entertainer (1902, single)
+James P. Johnson | US | | Carolina Shout (1921, single)
+Eubie Blake | US | | The 86 Years of Eubie Blake (1969)
+Joshua Rifkin | US | | Scott Joplin: Piano Rags (1970)
+Art Tatum | US | | * solo
+
+## Jazz Nouvelle-Orléans & swing | 1925-1945 | Des Hot Five aux big bands : le jazz comme musique populaire.
+Louis Armstrong | US | | The Complete Hot Five and Hot Seven Recordings (2000, compil); Louis Armstrong Plays W.C. Handy (1954); Ella and Louis (1956)
+Duke Ellington | US | | Ellington at Newport (1956, live); Money Jungle (1963); Such Sweet Thunder (1957)
+Count Basie | US | | The Atomic Mr. Basie (1958); April in Paris (1956)
+Benny Goodman | US | | The Famous 1938 Carnegie Hall Jazz Concert (1950, live)
+Sidney Bechet | US | | Jazz Classics Vol. 1 (1950, compil)
+Jelly Roll Morton | US | | Birth of the Hot (1995, compil)
+Fats Waller | US | | The Joint Is Jumpin' (1987, compil)
+Mary Lou Williams | US | f | Zodiac Suite (1945); Black Christ of the Andes (1964)
+The Boswell Sisters | US | f | It's the Girls (1931, compil)
+Al Hirt | US | | Honey in the Horn (1963); Cotton Candy (1964)
+Woody Herman | US | | Encore (1963); Giant Steps (1973)
+Lester Young | US | | * solo
+Coleman Hawkins | US | | * solo
+
+## Big band | 1938-2010 | Les grands orchestres : sections de cuivres, arrangements sophistiqués, du swing de Carnegie Hall aux orchestres d'aujourd'hui.
+Count Basie
+@Benny Goodman
+@Maria Schneider
+Stan Kenton | US | | City of Glass (1952)
+Gil Evans | US | | Out of the Cool (1961)
+Toshiko Akiyoshi | JP | f | Kogun (1974)
+Darcy James Argue's Secret Society | US | | Infernal Machines (2009)
+
+## Jazz manouche | 1934-2025 | Le swing des guitares tsiganes, né au Hot Club de France.
+Django Reinhardt | BE | m | Djangology (1961, compil); Nuages (1953, compil)
+Stéphane Grappelli | FR | | Live at Carnegie Hall (1983, live)
+Biréli Lagrène | FR | | Routes to Django (1980); Gipsy Project (2001)
+The Rosenberg Trio | NL | m | Gipsy Summer (1991)
+Angelo Debarre | FR | | Come Into My Swing (1994)
+Tchavolo Schmitt | FR | | Alors ? Voilà ! (2000)
+Hot Club de France | FR | m | Quintette du Hot Club de France (1936, compil)
+
+## Jazz vocal | 1935-1975 | Les grandes voix du jazz et du Great American Songbook.
+@Nina Simone
+@Dinah Washington
+Billie Holiday | US | f | Lady in Satin (1958); Lady Sings the Blues (1956); Songs for Distingué Lovers (1957)
+Ella Fitzgerald | US | f | Ella Fitzgerald Sings the Cole Porter Song Book (1956); Ella in Berlin: Mack the Knife (1960, live); Ella and Louis (1956)
+Sarah Vaughan | US | f | Sarah Vaughan (1955); Sarah Vaughan with Clifford Brown (1955)
+Frank Sinatra | US | | In the Wee Small Hours (1955); Songs for Swingin' Lovers! (1956); Frank Sinatra Sings for Only the Lonely (1958)
+Chet Baker | US | | Chet Baker Sings (1954); Chet (1959)
+Nat King Cole | US | | After Midnight (1957); Love Is the Thing (1957)
+Abbey Lincoln | US | f | Straight Ahead (1961); That's Him! (1957)
+Betty Carter | US | f | The Audience with Betty Carter (1980, live); Betty Carter Album (1976)
+Carmen McRae | US | f | Carmen Sings Monk (1990)
+Peggy Lee | US | f | Black Coffee (1953); Pass Me By (1965)
+Julie London | US | f | Julie Is Her Name (1955)
+Anita O'Day | US | f | Anita O'Day Sings the Winners (1958); This Is Anita (1956)
+Norah Jones | US | f | * solo
+@Tony Bennett
+@Laufey
+Dianne Reeves | US | f | The Calling (2001); A Little Moonlight (2003); Beautiful Life (2014)
+Al Jarreau | US | | Look to the Rainbow (1977); All Fly Home (1978); Breakin' Away (1981)
+Diana Krall | CA | f | When I Look in Your Eyes (1999); The Look of Love (2001); Live in Paris (2002, live)
+Cassandra Wilson | US | f | Blue Light 'til Dawn (1993); New Moon Daughter (1995); Loverly (2008)
+Dee Dee Bridgewater | US | f | Dear Ella (1997); Eleanora Fagan (1915–1959): To Billie with Love from Dee Dee (2010)
+Kurt Elling | US | | The Messenger (1997); Dedicated to You (2009); Secrets Are the Best Stories (2020)
+Nancy Wilson | US | f | How Glad I Am (1964); R.S.V.P. (Rare Songs, Very Personal) (2004); Turned to Blue (2006)
+Gregory Porter | US | | Water (2010); Liquid Spirit (2013); Take Me to the Alley (2016)
+Esther Phillips | US | f | From a Whisper to a Scream (1972)
+
+## Bebop | 1944-1955 | Tempos vertigineux, harmonies complexes : le jazz devient art d'improvisateurs.
+Charlie Parker | US | | Jazz at Massey Hall (1953, live); Bird and Diz (1952); Charlie Parker with Strings (1950)
+Dizzy Gillespie | US | | Groovin' High (1955, compil); Afro (1954)
+Thelonious Monk | US | | Brilliant Corners (1957); Monk's Dream (1963); Genius of Modern Music: Volume 1 (1951, compil)
+Bud Powell | US | | The Amazing Bud Powell (1951); The Genius of Bud Powell (1956)
+Max Roach | US | | We Insist! (1960); Drums Unlimited (1966)
+Fats Navarro | US | | The Fabulous Fats Navarro (1957, compil)
+Dexter Gordon | US | | Go (1962); Our Man in Paris (1963)
+Phil Woods | US | | Alive and Well in Paris (1968); Live from the Showboat (1977, live)
+Oscar Peterson | CA | | * solo
+
+## Latin jazz & jazz afro-cubain | 1963-2000 | Le jazz sur clave cubaine : congas, montunos de piano et improvisation.
+@Irakere
+Mongo Santamaría | CU | | Watermelon Man! (1963)
+Cal Tjader | US | | Soul Sauce (1965)
+Michel Camilo | DO | m | Michel Camilo (1988)
+Danilo Pérez | PA | | Motherland (2000)
+Murcof | MX | m | Remembranza (2005)
+Nortec Collective | MX | m | The Tijuana Sessions Vol. 1 (2001)
+
+## Cool jazz & jazz modal | 1949-1965 | Retenue, espace, modes plutôt qu'accords : Kind of Blue et sa galaxie.
+Chet Baker | US |
+Miles Davis | US | | Kind of Blue (1959); Bitches Brew (1970); Sketches of Spain (1960)
+Dave Brubeck Quartet | US | m | Time Out (1959); Jazz at Oberlin (1953, live)
+Bill Evans Trio | US | m | Sunday at the Village Vanguard (1961, live); Waltz for Debby (1962, live); Portrait in Jazz (1960)
+Gerry Mulligan | US | | Gerry Mulligan Quartet (1952)
+Stan Getz | US | | Getz/Gilberto (1964); Focus (1961); Jazz Samba (1962)
+Modern Jazz Quartet | US | m | Django (1956); Fontessa (1956); Third Stream Music (1960)
+Paul Desmond | US | | Desmond Blue (1962)
+Ahmad Jamal | US | | * solo
+Lennie Tristano | US | | * solo
+
+## Third stream | 1951-1961 | La rencontre du jazz et de la musique savante : écriture orchestrale, contrepoint et improvisation.
+@Modern Jazz Quartet : Third Stream Music
+@Stan Kenton
+@Gil Evans
+George Russell | US | | Jazz Workshop (1957); Ezz-thetics (1961)
+Gunther Schuller | US | | Jazz Abstractions (1961)
+
+## Hard bop | 1954-1965 | Bebop + blues et gospel : le son Blue Note.
+Art Blakey and the Jazz Messengers | US | m | Moanin' (1958); Free for All (1964); A Night at Birdland (1954, live)
+Horace Silver | US | | Song for My Father (1965); Blowin' the Blues Away (1959)
+Lee Morgan | US | | The Sidewinder (1964); Search for the New Land (1966); Candy (1958)
+Clifford Brown & Max Roach | US | m | Clifford Brown & Max Roach (1954); Study in Brown (1955)
+Cannonball Adderley | US | | Somethin' Else (1958); Mercy, Mercy, Mercy! (1966, live)
+Sonny Rollins | US | | Saxophone Colossus (1956); Way Out West (1957); The Bridge (1962)
+Hank Mobley | US | | Soul Station (1960); Roll Call (1961)
+Charles Mingus | US | | Mingus Ah Um (1959); The Black Saint and the Sinner Lady (1963); Mingus Mingus Mingus Mingus Mingus (1963)
+Jimmy Smith | US | | Back at the Chicken Shack (1963); The Sermon! (1959)
+Grant Green | US | | Idle Moments (1965); Green Street (1961)
+Jackie McLean | US | | * solo
+Bubi Chen | ID | | * solo
+Jopie Item & Idris Sardi | ID | | * groupe
+
+## Jazz brésilien | 1962-1979 | Samba jazz, fusion et improvisation : le jazz du Brésil, de Moacir Santos à Hermeto Pascoal.
+@Flora Purim
+@Azymuth
+Tamba Trio | BR | m | Tamba Trio (1962)
+Moacir Santos | BR | | Coisas (1965)
+Airto Moreira | BR | | Free (1972)
+Hermeto Pascoal | BR | | Slaves Mass (1977)
+Egberto Gismonti | BR | | Dança das Cabeças (1977)
+
+## Jazz modal & post-bop | 1960-1970 | Coltrane, Shorter, Hancock : liberté harmonique et intensité.
+John Coltrane | US | | A Love Supreme (1965); Giant Steps (1960); Blue Train (1958)
+Wayne Shorter | US | | Speak No Evil (1966); JuJu (1965); Adam's Apple (1967)
+Herbie Hancock | US | | Maiden Voyage (1965); Head Hunters (1973); Empyrean Isles (1964)
+McCoy Tyner | US | | The Real McCoy (1967); Sahara (1972)
+Eric Dolphy | US | | Out to Lunch! (1964); Out There (1960)
+Andrew Hill | US | | Point of Departure (1965)
+Bobby Hutcherson | US | | Dialogue (1965); Happenings (1966)
+Joe Henderson | US | | Page One (1963); Inner Urge (1966)
+Freddie Hubbard | US | | Red Clay (1970); Hub-Tones (1963)
+Michael Brecker | US | | Michael Brecker (1987); Tales from the Hudson (1996); Pilgrimage (2007)
+Branford Marsalis | US | | Trio Jeepy (1989); I Heard You Twice the First Time (1992); Contemporary Jazz (2000)
+John Handy | US | | * solo
+Charles Lloyd | US | | * solo
+Oliver Nelson | US | | * solo
+
+## Soul jazz & jazz funk | 1958-1978 | Orgue Hammond, grooves funky et cuivres : le jazz qui fait danser.
+@Jimmy Smith
+@Grant Green
+@Roy Ayers
+Donald Byrd | US | | A New Perspective (1964); Black Byrd (1973); Places and Spaces (1975)
+Rahsaan Roland Kirk | US | | The Inflated Tear (1968); Volunteered Slavery (1969)
+Lou Donaldson | US | | Alligator Bogaloo (1967)
+Ramsey Lewis | US | | The In Crowd (1965, live); Sun Goddess (1974)
+Les McCann & Eddie Harris | US | m | Swiss Movement (1969, live)
+David Axelrod | US | | Song of Innocence (1968); Songs of Experience (1969)
+Shirley Scott | US | f | Blue Flames (1964)
+Brother Jack McDuff | US | | Live! (1963, live)
+Bobbi Humphrey | US | f | Blacks and Blues (1973); Satin Doll (1974)
+Gene Harris | US | | Astral Signal (1974)
+Quincy Jones | US | | Walking in Space (1969); Body Heat (1974); The Dude (1981)
+Wes Montgomery | US | | The Incredible Jazz Guitar of Wes Montgomery (1960); Smokin' at the Half Note (1965); Goin' Out of My Head (1965)
+Medeski, Martin & Wood | US | | * groupe
+
+## Spiritual jazz | 1965-1980 | Jazz mystique et cosmique : transe, harpe, Afrique et Orient.
+Pharoah Sanders | US | | Karma (1969); Thembi (1971); Promises (2021)
+Alice Coltrane | US | f | Journey in Satchidananda (1971); Ptah, the El Daoud (1970); World Galaxy (1972)
+Sun Ra | US | | Space Is the Place (1973); Lanquidity (1978); The Magic City (1966)
+Dorothy Ashby | US | f | Afro-Harping (1968); The Rubáiyát of Dorothy Ashby (1970)
+Lonnie Liston Smith | US | | Expansions (1975); Astral Traveling (1973)
+Don Cherry | US | | Brown Rice (1975); Organic Music Society (1972); Mu (1969)
+Yusef Lateef | US | | Eastern Sounds (1961); The Centaur and the Phoenix (1960)
+Doug Carn | US | | Infant Eyes (1971)
+Jean Carn | US | f | Jean Carn (1977)
+Kamasi Washington | US | | The Epic (2015); Heaven and Earth (2018); Fearless Movement (2024)
+Idris Ackamoor & The Pyramids | US | fx | Lalibela (1973)
+
+## Free jazz | 1959-1980 | Abandon des grilles, cris, énergie collective : la révolution free.
+@Pharoah Sanders
+Ornette Coleman | US | | The Shape of Jazz to Come (1959); Free Jazz: A Collective Improvisation (1961); At the Golden Circle Stockholm (1965, live)
+Albert Ayler | US | | Spiritual Unity (1965); Bells (1965); Love Cry (1968)
+Cecil Taylor | US | | Unit Structures (1966); Conquistador! (1966)
+Archie Shepp | US | | Fire Music (1965); Attica Blues (1972)
+Art Ensemble of Chicago | US | m | Les Stances à Sophie (1970, BO); People in Sorrow (1969); Full Force (1980)
+Peter Brötzmann | DE | | Machine Gun (1968)
+Irène Schweizer | CH | f | Wilde Señoritas (1977)
+Marilyn Crispell | US | f | Nothing Ever Was, Anyway (1997)
+Matana Roberts | US | nb | Coin Coin Chapter One: Gens de couleur libres (2011)
+Patty Waters | US | f | * solo
+Sonny Sharrock | US |  | * solo
+Charlie Haden | US | | Liberation Music Orchestra (1970); Nocturne (2001); Land of the Sun (2004)
+Ganelin Trio | LT | m | Ancora da Capo (1982)
+
+## AACM & jazz d'avant-garde | 1966-2025 | Les musiciens de l'AACM de Chicago et leurs héritiers : composition, silence, petites percussions et grands formats.
+Art Ensemble of Chicago
+@Matana Roberts
+Roscoe Mitchell | US | | Sound (1966)
+Muhal Richard Abrams | US | | Levels and Degrees of Light (1968)
+Anthony Braxton | US | | For Alto (1969)
+Amina Claudine Myers | US | f | Amina Claudine Myers Salutes Bessie Smith (1980)
+Henry Threadgill | US | | Easily Slip into Another World (1988)
+Wadada Leo Smith | US | | Ten Freedom Summers (2012)
+
+## Improvisation libre | 1967-1976 | L'improvisation sans thème ni idiome, née à Londres : écoute, textures et liberté totale.
+AMM | GB | m | AMMMusic (1967)
+Spontaneous Music Ensemble | GB | fx | Karyobin (1968)
+Derek Bailey | GB | | Solo Guitar (1971)
+Evan Parker | GB | | Saxophone Solos (1976)
+Music Improvisation Company | GB | | * groupe
+
+## Chamber jazz | 1963-1979 | Le jazz en petit comité, acoustique et écrit : retenue, timbres et dialogue.
+Jimmy Giuffre | US | | Free Fall (1963)
+Oregon | US | m | Distant Hills (1973)
+Ralph Towner | US | | Solstice (1975)
+Kenny Wheeler | CA | | Gnu High (1976)
+Codona | US | m | Codona (1979)
+
+## Indo jazz & jazz du monde | 1967-2008 | Le jazz qui dialogue avec les ragas indiens, le oud arabe et les musiques d'ailleurs.
+@Don Cherry
+Joe Harriott & John Mayer | GB | m | Indo-Jazz Fusions (1967)
+Shakti | GB | m | Shakti with John McLaughlin (1976)
+Rabih Abou-Khalil | LB | | Blue Camel (1992)
+Rudresh Mahanthappa | US | | Kinsmen (2008)
+Aydın Esen | TR | m | Anadolu (1992)
+Charbel Rouhana | LB | m | Salamat (1997)
+Cuong Vu | VN | m | It's Mostly Residual (2005)
+
+## Jazz fusion | 1969-1980 | Jazz électrique : rock, funk et synthés.
+@Miles Davis : Bitches Brew
+@Herbie Hancock : Head Hunters
+Weather Report | US | m | Heavy Weather (1977); Mysterious Traveller (1974); Black Market (1976)
+Mahavishnu Orchestra | US | m | The Inner Mounting Flame (1971); Birds of Fire (1973)
+Return to Forever | US | fx | Romantic Warrior (1976); Light as a Feather (1973)
+Jaco Pastorius | US | | Jaco Pastorius (1976)
+The Tony Williams Lifetime | US | m | Emergency! (1969)
+Flora Purim | BR | f | Butterfly Dreams (1973); Stories to Tell (1974)
+Billy Cobham | PA | m | Spectrum (1973)
+Roy Ayers | US | | Everybody Loves the Sunshine (1976); Vibrations (1976)
+Azymuth | BR | m | Light as a Feather (1979); Águia não come mosca (1977)
+Chick Corea | US | | Now He Sings, Now He Sobs (1968); The Leprechaun (1976); My Spanish Heart (1976) > Return to Forever
+Blood, Sweat & Tears | US | m | Child Is Father to the Man (1968); Blood, Sweat & Tears (1968)
+Larry Carlton | US | | Larry Carlton (1978); Sleepwalk (1982)
+John Scofield | US | | A Go Go (1998); Country for Old Men (2016)
+Randy Brecker | US | | Score (1969); Some Skunk Funk (2005, live)
+John McLaughlin | GB | | * solo
+Steps Ahead | US | | * groupe
+Karimata | ID | | * groupe
+Simak Dialog | ID | | * groupe
+Java Jazz | ID | | * groupe
+
+## Jazz européen & ECM | 1970-2025 | Lyrisme nordique, espace et réverbération : le son ECM et ses cousins.
+Keith Jarrett | US | | The Köln Concert (1975, live); My Song (1978); Belonging (1974)
+Jan Garbarek | NO | | Officium (1994); Dis (1977); Witchi-Tai-To (1974)
+Pat Metheny | US | | Bright Size Life (1976); Pat Metheny Group (1978); Still Life (Talking) (1987)
+Esbjörn Svensson Trio | SE | m | Seven Days of Falling (2003); Strange Place for Snow (2002)
+Tomasz Stańko | PL | | Litania (1997); Soul of Things (2002)
+Carla Bley | US | f | Escalator over the Hill (1971); Dinner Music (1977)
+Nils Petter Molvær | NO | | Khmer (1997)
+Anouar Brahem | TN | | Le Pas du chat noir (2002); Thimar (1998)
+Michel Petrucciani | FR | | Music (1989); Michel Plays Petrucciani (1988)
+Avishai Cohen | IL | | Seven Seas (2011); Gently Disturbed (2008)
+Tigran Hamasyan | AM | | Mockroot (2015); Shadow Theater (2013)
+Dave Holland | GB | | Conference of the Birds (1973); What Goes Around (2002); Overtime (2005)
+Elina Duni | AL | f | Dallëndyshe (2015); Partir (2018)
+Aziza Mustafa Zadeh | AZ | f | Aziza Mustafa Zadeh (1991)
+Toots Thielemans | BE | m | Only Trust Your Heart (1988)
+Miroslav Vitouš | CZ | m | Infinite Search (1970)
+Jan Hammer | CZ | m | The First Seven Days (1975)
+Stan Tracey | GB | | * solo
+John Surman | GB | | * solo
+Eberhard Weber | DE | | * solo
+
+## Jazz polonais | 1966-2025 | L'école polonaise, de Komeda et ses musiques de film à Tomasz Stańko et ses héritiers.
+@Tomasz Stańko
+Krzysztof Komeda | PL | | Astigmatic (1966)
+Zbigniew Namysłowski | PL | | Winobranie (1973)
+Michał Urbaniak | PL | | Fusion (1974)
+Urszula Dudziak | PL | f | Urszula (1975)
+Marcin Wasilewski | PL | | January (2008)
+EABS | PL | m | Repetitions (Letters to Krzysztof Komeda) (2017)
+Leszek Możdżer | PL | m | Chopin – Impressions (1994)
+
+## Jazz japonais | 1973-1990 | Le jazz de Tokyo, longtemps confidentiel puis redécouvert : hard bop, piano trio et fusion.
+Isao Suzuki | JP | m | Blow Up (1973)
+Yosuke Yamashita | JP | | Clay (1974)
+Hiroshi Suzuki | JP | m | Cat (1975)
+Ryo Fukui | JP | | Scenery (1976)
+Sadao Watanabe | JP | | California Shower (1978)
+Terumasa Hino | JP | | City Connection (1979)
+Casiopea | JP | m | Mint Jams (1982)
+T-Square | JP | m | Truth (1987)
+
+## Acid jazz | 1988-2000 | Londres, fin des années 80 : jazz funk, soul et hip-hop pour danser, autour de Gilles Peterson.
+@Guru
+Jamiroquai
+James Taylor Quartet | GB | m | Wait a Minute (1988)
+Galliano | GB | fx | A Joyful Noise Unto the Creator (1992)
+US3 | GB | fx | Hand on the Torch (1993)
+Incognito | GB | fx | Positivity (1993)
+The Brand New Heavies | GB | fx | Brother Sister (1994)
+
+## Smooth jazz | 1974-1995 | Le jazz instrumental doux et produit des radios FM : saxophone soyeux, groove léger.
+Bob James | US | | One (1974); Touchdown (1978)
+Spyro Gyra | US | m | Morning Dance (1979)
+Grover Washington Jr. | US | | Winelight (1980)
+David Sanborn | US | | Hideaway (1980)
+Kenny G | US | | Duotones (1986)
+Fourplay | US | m | Fourplay (1991)
+George Benson | US | | Breezin' (1976)
+
+## Dark jazz | 2000-2008 | Jazz au ralenti, contrebasse, saxophone et nappes sombres : la bande-son d'un film noir imaginaire.
+Bohren & der Club of Gore | DE | m | Sunset Mission (2000); Black Earth (2002)
+Dale Cooper Quartet & the Dictaphones | FR | fx | Parole de Navarre (2006)
+The Kilimanjaro Darkjazz Ensemble | NL | fx | The Kilimanjaro Darkjazz Ensemble (2006)
+Bersarin Quartett | DE | | Bersarin Quartett (2008)
+
+## Electro swing | 2008-2015 | Le swing des années 30 sur rythmiques house et hip-hop.
+Caravan Palace | FR | fx | Caravan Palace (2008); Panic (2012)
+Parov Stelar | AT | | Coco (2009)
+Caro Emerald | NL | f | Deleted Scenes from the Cutting Room Floor (2010)
+
+## Jazz contemporain américain | 2005-2025 | Le jazz d'aujourd'hui : hip-hop, R&B, composition et virtuosité.
+Esperanza Spalding | US | f | Chamber Music Society (2010); Emily's D+Evolution (2016); Radio Music Society (2012)
+Robert Glasper | US | | Black Radio (2012); Black Radio 2 (2013)
+Cécile McLorin Salvant | US | f | WomanChild (2013); For One to Love (2015); Ghost Song (2022)
+Makaya McCraven | US | | Universal Beings (2018); In the Moment (2015); In These Times (2022)
+Mary Halvorson | US | f | Amaryllis (2022); Away with You (2016)
+Brad Mehldau | US | | Largo (2002); Highway Rider (2010)
+Ambrose Akinmusire | US | | The Imagined Savior Is Far Easier to Paint (2014)
+Christian Scott aTunde Adjuah | US | | Ancestral Recall (2019)
+Thundercat | US | | Drunk (2017); It Is What It Is (2020); Apocalypse (2013)
+Brittany Howard | US | f | Jaime (2019)
+Domi & JD Beck | US | fx | Not Tight (2022)
+Immanuel Wilkins | US | | Omega (2020)
+Jazzmeia Horn | US | f | A Social Call (2017)
+Samara Joy | US | f | Linger Awhile (2022)
+Jon Batiste | US | | Hollywood Africans (2018); We Are (2021); World Music Radio (2023)
+Snarky Puppy | US | m | We Like It Here (2014); Sylva (2015); Culcha Vulcha (2016)
+Christian McBride | US | | Gettin' to It (1995); The Good Feeling (2011); Bringin' It (2017)
+Maria Schneider | US | f | Concert in the Garden (2004); The Thompson Fields (2015); Data Lords (2020)
+Terri Lyne Carrington | US | f | The Mosaic Project (2011); Money Jungle: Provocative in Blue (2013); New Standards Vol. 1 (2022)
+Billy Childs | US | | Rebirth (2017); The Winds of Change (2023)
+Taylor Eigsti | US | | Tree Falls (2021); Plot Armor (2024)
+Steve Coleman | US | | * solo
+Wynton Marsalis | US | | * solo
+The Bad Plus | US | | * groupe
+
+## Nouvelle scène jazz UK | 2015-2025 | Londres : jazz nourri de grime, afrobeat, dub et broken beat.
+Sons of Kemet | GB | m | Your Queen Is a Reptile (2018); Black to the Future (2021)
+The Comet Is Coming | GB | m | Trust in the Lifeforce of the Deep Mystery (2019); Channel the Spirits (2016)
+Nubya Garcia | GB | f | Source (2020); Odyssey (2024)
+Ezra Collective | GB | m | Where I'm Meant to Be (2022); You Can't Steal My Joy (2019)
+Moses Boyd | GB | | Dark Matter (2020)
+Yussef Kamaal | GB | m | Black Focus (2016)
+Emma-Jean Thackray | GB | f | Yellow (2021)
+Kokoroko | GB | fx | Could We Be More (2022)
+Alfa Mist | GB | | Antiphon (2017); Structuralism (2019)
+Shabaka | GB | | Perceive Its Beauty, Acknowledge Its Grace (2024)
+Nérija | GB | f | Blume (2019)
+Melt Yourself Down | GB | m | Melt Yourself Down (2013)
+Courtney Pine | GB | | * solo
+Polar Bear | GB | | * groupe

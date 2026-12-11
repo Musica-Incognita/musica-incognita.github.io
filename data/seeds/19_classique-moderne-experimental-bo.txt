@@ -1,0 +1,203 @@
+# Classique moderne, expérimental & BO : sous-genres et artistes (format : docs/donnees.md, « Format des seeds »).
+
+# FAMILY Classique moderne, expérimental & BO
+
+## Pionniers électroniques & musique concrète | 1948-1985 | Bandes magnétiques, oscillateurs, premiers synthés : les inventeurs (et inventrices) du son électronique.
+Delia Derbyshire | GB | f | Electrosonic (1972); White Noise – An Electric Storm (1969)
+Wendy Carlos | US | f | Switched-On Bach (1968); Sonic Seasonings (1972); A Clockwork Orange (1972, BO)
+Pierre Henry | FR | | Messe pour le temps présent (1967); Variations pour une porte et un soupir (1963); Le Voyage (1967)
+Pierre Schaeffer | FR | | L'Œuvre musicale (1990, compil)
+Karlheinz Stockhausen | DE | | Gesang der Jünglinge (1956); Hymnen (1969); Stimmung (1969)
+Suzanne Ciani | US | f | Seven Waves (1982); Buchla Concerts 1975 (2016, live)
+Laurie Spiegel | US | f | The Expanding Universe (1980)
+Pauline Oliveros | US | f | Deep Listening (1989); Accordion & Voice (1982)
+Éliane Radigue | FR | f | Trilogie de la mort (1998); Adnos I-III (2002)
+Daphne Oram | GB | f | Oramics (2007, compil)
+Bebe and Louis Barron | US | fx | Forbidden Planet (1956, BO)
+Silver Apples | US | m | Silver Apples (1968); Contact (1969)
+BBC Radiophonic Workshop | GB | fx | * groupe
+Morton Subotnick | US |  | * solo
+White Noise | GB | fx | * groupe
+David Behrman | US | | * solo
+
+## Musique contemporaine & avant-garde | 1959-1989 | La musique savante de l'après-guerre : hasard, masses sonores, piano mécanique et écoute profonde.
+@Pauline Oliveros
+@Meredith Monk
+John Cage | US | | Indeterminacy (1959)
+Iannis Xenakis | GR | m | Persepolis (1972)
+Conlon Nancarrow | MX | m | Studies for Player Piano (1977)
+Robert Ashley | US | | * solo
+
+## Minimalisme | 1964-1990 | Répétition, pulsation et lente transformation : la musique savante américaine qui a influencé la pop et la techno.
+Steve Reich | US | | Music for 18 Musicians (1978); Different Trains (1989); Drumming (1974)
+Philip Glass | US | | Glassworks (1982); Einstein on the Beach (1979); Koyaanisqatsi (1983, BO)
+Terry Riley | US | | In C (1968); A Rainbow in Curved Air (1969); Shri Camel (1980)
+Arvo Pärt | EE | | Tabula Rasa (1984); Alina (1999); Arbos (1987)
+Meredith Monk | US | f | Dolmen Music (1981); Book of Days (1990); Facing North (1992)
+Julius Eastman | US | | Femenine (2016, compil); Unjust Malaise (2005, compil)
+John Adams | US | | Harmonielehre (1985); Shaker Loops (1983)
+Gavin Bryars | GB | | The Sinking of the Titanic (1975); Jesus' Blood Never Failed Me Yet (1975)
+La Monte Young | US | | The Well-Tuned Piano (1987)
+Charlemagne Palestine | US | | Strumming Music (1974)
+Simeon ten Holt | NL | | Canto Ostinato (1984)
+Wim Mertens | BE | | Struggle for Pleasure (1983); Maximizing the Audience (1984)
+Michael Nyman | GB | | The Piano (1993, BO); The Draughtsman's Contract (1982, BO)
+Harry Partch | US |  | * solo
+Moondog | US |  | * solo
+
+## Néo-classique & modern classical | 2000-2025 | Piano, cordes et électronique discrète : Erased Tapes, Deutsche Grammophon nouvelle génération.
+@Wim Mertens
+Max Richter | DE | m | The Blue Notebooks (2004); Sleep (2015); Memoryhouse (2002)
+Jóhann Jóhannsson | IS | | Orphée (2016); Fordlândia (2008); IBM 1401, a User's Manual (2006)
+Nils Frahm | DE | | Spaces (2013, live); Felt (2011); All Melody (2018)
+Ólafur Arnalds | IS | | ...And They Have Escaped the Weight of Darkness (2010); re:member (2018)
+Hildur Guðnadóttir | IS | f | Saman (2014); Chernobyl (2019, BO); Joker (2019, BO)
+Ludovico Einaudi | IT | | I Giorni (2001); Divenire (2006); Nightbook (2009)
+Anna Meredith | GB | f | Varmints (2016); Fibs (2019)
+Hania Rani | PL | f | Esja (2019); Home (2020)
+Dustin O'Halloran | US | | Lumiere (2011)
+Kelly Moran | US | f | Ultraviolet (2018)
+Poppy Ackroyd | GB | f | Feathers (2014)
+Clarice Jensen | US | f | Drone Studies (2020)
+A Winged Victory for the Sullen | BE | m | A Winged Victory for the Sullen (2011); Atomos (2014)
+Rachel Grimes | US | f | The Clearing (2015)
+Caroline Shaw | US | f | Partita for 8 Voices (2016); Orange (2019)
+Agnes Obel | DK | f | Philharmonics (2010); Aventine (2013); Citizen of Glass (2016)
+Hauschka | DE | | The Prepared Piano (2005); Ferndorf (2008)
+Andrea Bocelli | IT |  | Romanza (1997); Sogno (1999)
+2Cellos | HR | m | 2Cellos (2011)
+Francesco Tristano | LU | | Not for Piano (2007)
+Berta Rojas | PY | f | Legado (2022)
+Jacaszek | PL | m | Treny (2008)
+Fazıl Say | TR | m | Nâzım Oratoryosu (2001)
+Zbigniew Preisner | PL | m | La Double Vie de Véronique (1991)
+Bing & Ruth | US | | * groupe
+
+## Drone & ambient expérimental | 1990-2025 | Sons tenus, saturation et immersion : de Sunn O))) aux orgues de Kali Malone.
+@Grouper
+@Éliane Radigue
+@Stars of the Lid
+@William Basinski
+Sunn O))) | US | m | Monoliths & Dimensions (2009); Black One (2005); Life Metal (2019)
+Earth | US | fx | Earth 2: Special Low Frequency Version (1993); Hex: Or Printing in the Infernal Method (2005); The Bees Made Honey in the Lion's Skull (2008)
+Tim Hecker | CA | | Ravedeath, 1972 (2011); Harmony in Ultraviolet (2006); Virgins (2013)
+Sarah Davachi | CA | f | Let Night Come on Bells End the Day (2018); Gave in Rest (2018); Cantus, Descant (2020)
+Kali Malone | US | f | The Sacrificial Code (2019); Living Torch (2022)
+Lustmord | GB | | Heresy (1990); The Place Where the Black Stars Hang (1994)
+Fennesz | AT | | Endless Summer (2001); Venice (2004)
+Oneohtrix Point Never | US | | Replica (2011); R Plus Seven (2013); Garden of Delete (2015)
+Lawrence English | AU | | Wilderness of Mirrors (2014)
+Ellen Arkbro | SE | f | For Organ and Brass (2017); Chords (2019)
+Kara-Lis Coverdale | CA | f | Grafts (2017); Aftertouches (2015)
+Caterina Barbieri | IT | f | Ecstatic Computation (2019); Spirit Exit (2022)
+Félicia Atkinson | FR | f | Hand in Hand (2017); The Flower and the Vessel (2019)
+Kaitlyn Aurelia Smith | US | f | Ears (2016); The Kid (2017)
+Mary Lattimore | US | f | Hundreds of Days (2018); Silver Ladders (2020)
+Lucrecia Dalt | CO | f | ¡Ay! (2022); Anticlines (2018)
+Keith Fullerton Whitman | US | | * solo
+Folke Rabe | SE | | * solo
+Windy & Carl | US | | * groupe
+
+## Field recordings & paysages sonores | 1970-2010 | Le son du monde enregistré et composé : forêts, villes, rivières et vie sous l'eau.
+Luc Ferrari | FR | | Presque rien n° 1 (1970)
+World Soundscape Project | CA | fx | The Vancouver Soundscape (1973)
+Annea Lockwood | NZ | f | A Sound Map of the Hudson River (1989)
+Hildegard Westerkamp | CA | f | Transformations (1996)
+Francisco López | ES | | La Selva (1998)
+Chris Watson | GB | | Outside the Circle of Fire (1998); Weather Report (2003)
+Jana Winderen | NO | f | Energy Field (2010)
+Ernest Hood | US | | * solo
+
+## Musique industrielle | 1976-1990 | Bruit, provocation, machines et bandes : Throbbing Gristle et ses héritiers.
+Throbbing Gristle | GB | fx | 20 Jazz Funk Greats (1979); D.o.A: The Third and Final Report (1978); The Second Annual Report (1977)
+Cabaret Voltaire | GB | m | Red Mecca (1981); The Voice of America (1980); The Crackdown (1983)
+Einstürzende Neubauten | DE | m | Halber Mensch (1985); Kollaps (1981); Zeichnungen des Patienten O.T. (1983)
+Coil | GB | m | Horse Rotorvator (1986); Love's Secret Domain (1991); Scatology (1984)
+SPK | AU | fx | Leichenschrei (1982)
+Test Dept | GB | m | Beating the Retreat (1984)
+Chris & Cosey | GB | fx | Trance (1982); Songs of Love & Lust (1984)
+Nurse With Wound | GB | m | * groupe
+Psychic TV | GB | fx | * groupe
+Maurizio Bianchi | IT | m | Mectpyo Bakterium (1981)
+
+## Musique bruitiste (noise & power electronics) | 1980-2025 | Le son comme matière brute : larsens, harsh noise et japanoise.
+@Merzbow
+Masonna | JP | | Inner Mind Mystique (1996)
+Keiji Haino | JP | | Watashi Dake? (1981)
+Hijokaidan | JP | fx | Zouroku no Kiyoku (1982)
+Whitehouse | GB | m | Birthdeath Experience (1980); Great White Death (1985)
+Prurient | US | | Frozen Niagara Falls (2015)
+Pharmakon | US | f | Abandon (2013); Bestial Burden (2014); Devour (2019)
+Puce Mary | DK | f | The Spiral (2016); The Drought (2018)
+Wolf Eyes | US | m | Burned Mind (2004)
+The Haters | US | m | Wind Licked Dirt (1987)
+Lingua Ignota | US | f | Caligula (2019); Sinner Get Ready (2021)
+Violent Onsen Geisha | JP | m | Nation of Rhythm Slaves (1996) > Merzbow
+Fushitsusha | JP | m | Fushitsusha (1989)
+
+## Glitch & microsound | 1994-2007 | Les erreurs numériques comme matière : clics, CD rayés, ondes sinusoïdales et minimalisme électronique.
+@Pole
+Fennesz
+@Oval
+Ryoji Ikeda | JP | | +/- (1996); Dataplex (2005)
+Alva Noto | DE | | Xerrox Vol. 1 (2007)
+Jan Jelinek | DE | | * solo
+Pan Sonic | FI | | * groupe
+Ekkehard Ehlers | DE | | * solo
+Microstoria | DE | | * groupe
+
+## Musique sacrée & polyphonie | 1500-2025 | Polyphonie de la Renaissance et chœurs liturgiques, de Palestrina à aujourd'hui.
+Cappella Musicale Pontificia Sistina | VA | m | Cantate Domino (2015)
+Benedictine Monks of Santo Domingo de Silos | ES | m | Chant (1994)
+The Tallis Scholars | GB | fx | Allegri: Miserere (1980)
+Gothic Voices | GB | fx | A Feather on the Breath of God (1982)
+Anonymous 4 | US | f | An English Ladymass (1992)
+The Hilliard Ensemble | GB | m | Officium (1994)
+Sequentia | DE | fx | Canticles of Ecstasy (1994)
+
+## Exotica & space age pop | 1950-1966 | Les rêves d'îles lointaines et d'espace des années 50 : percussions, chants d'oiseaux, orchestres stéréo.
+Yma Sumac | PE | f | Voice of the Xtabay (1950)
+Les Baxter | US | | Ritual of the Savage (1951)
+Martin Denny | US | | Exotica (1957)
+Arthur Lyman | US | | Taboo (1958)
+Esquivel | MX | | Other Worlds Other Sounds (1958)
+Perrey and Kingsley | US | m | The In Sound from Way Out! (1966)
+
+## Musique de film | 1958-2025 | Les compositeurs dont les bandes originales sont devenues des albums à part entière.
+@Goblin
+@Wendy Carlos
+@Vangelis
+Ryuichi Sakamoto | JP |
+@Joe Hisaishi
+@Hildur Guðnadóttir
+Ennio Morricone | IT | | Il buono, il brutto, il cattivo (1966, BO); C'era una volta il West (1968, BO); The Mission (1986, BO)
+John Williams | US | | Star Wars (1977, BO); Jaws (1975, BO); E.T. the Extra-Terrestrial (1982, BO)
+Bernard Herrmann | US | | Vertigo (1958, BO); Psycho (1960, BO); Taxi Driver (1976, BO)
+Hans Zimmer | DE | m | Interstellar (2014, BO); The Lion King (1994, BO); Inception (2010, BO)
+Mica Levi | GB | nb | Under the Skin (2014, BO); Jackie (2016, BO)
+Jonny Greenwood | GB | | There Will Be Blood (2007, BO); Phantom Thread (2017, BO)
+Michel Legrand | FR | | Les Parapluies de Cherbourg (1964, BO); Les Demoiselles de Rochefort (1967, BO)
+François de Roubaix | FR | | Les Aventuriers (1967, BO); Le Samouraï (1967, BO)
+Nino Rota | IT | | The Godfather (1972, BO); 8½ (1963, BO); Amarcord (1973, BO)
+Angelo Badalamenti | US | | Twin Peaks (1990, BO); Blue Velvet (1986, BO)
+Rachel Portman | GB | f | Chocolat (2000, BO); Emma (1996, BO)
+Piero Umiliani | IT | | Svezia, inferno e paradiso (1968, BO)
+Lalo Schifrin | AR | | Bullitt (1968, BO); Mission: Impossible (1967, BO); Enter the Dragon (1973, BO)
+Alessandro Alessandroni | IT | | Industria (1972)
+Trent Reznor & Atticus Ross | US | m | The Social Network (2010, BO); Gone Girl (2014, BO)
+Ludwig Göransson | SE | | Oppenheimer (2023, BO); Black Panther (2018, BO)
+Germaine Franco | US | f | Coco (2017, BO)
+Laura Karpman | US | f | The Marvels (2023, BO)
+James Horner | US |  | Titanic (1997); Braveheart (1995)
+Henry Mancini | US | | The Music from Peter Gunn (1958, BO); Breakfast at Tiffany's (1961, BO); The Pink Panther (1964, BO)
+
+## Musique de jeu vidéo | 1995-2018 | Des mélodies 16 bits devenues classiques aux bandes originales orchestrales et électroniques des jeux indépendants.
+Yasunori Mitsuda | JP | | Chrono Trigger Original Sound Version (1995, BO)
+Nobuo Uematsu | JP | | Final Fantasy VII Original Soundtrack (1997, BO)
+Koji Kondo | JP | m | The Legend of Zelda: Ocarina of Time Original Soundtrack (1998, BO)
+Yoko Shimomura | JP | f | Kingdom Hearts Original Soundtrack (2002, BO)
+C418 | DE | | Minecraft – Volume Alpha (2011, BO)
+Darren Korb | US | | Bastion Original Soundtrack (2011, BO)
+Austin Wintory | US | | Journey (2012, BO)
+Toby Fox | US | | Undertale Soundtrack (2015, BO)
+Lena Raine | US | f | Celeste (Original Soundtrack) (2018, BO)

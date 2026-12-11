@@ -1,0 +1,175 @@
+# Reggae & Caraïbes : sous-genres et artistes (format : docs/donnees.md, « Format des seeds »).
+
+# FAMILY Reggae & Caraïbes
+
+## Mento | 1957-2010 | Le folk jamaïcain d'avant le ska : banjo, guitare, rhumba box et paroles grivoises.
+Lord Flea | JM | | Swingin' Calypsos (1957)
+Stanley Beckford | JM | | Stanley Beckford Plays Mento (2002)
+The Jolly Boys | JM | m | Great Expectation (2010)
+
+## Calypso & soca | 1950-2025 | Les sons de Trinidad : calypso satirique, puis soca de carnaval.
+Mighty Sparrow | GD | | Sparrow Calypso Carnival (1958)
+Lord Kitchener | TT | | Klassic Kitchener (1993, compil)
+Calypso Rose | TT | f | Far from Home (2016); Calypso Rose (1977)
+Harry Belafonte | US | | Calypso (1956)
+Machel Montano | TT | | Flame On (2006)
+Bunji Garlin | TT | | Differentology (2013)
+Destra Garcia | TT | f | Red, White & Black (2004)
+Ras Shorty I | TT | | Endless Vibrations (1974)
+Exuma | BS | | Exuma (1970)
+Kevin Lyttle | VC | | Kevin Lyttle (2004)
+Burning Flames | AG | m | Dig (1991)
+Lieve Hugo | SR | | King of Kaseko (1974)
+
+## Ska & rocksteady | 1960-1969 | Les débuts jamaïcains : contretemps de ska, puis le tempo ralenti du rocksteady.
+The Skatalites | JM | m | Ska Authentic (1964); Ska Boo-Da-Ba (1965)
+Prince Buster | JM | | Fabulous Greatest Hits (1967, compil); I Feel the Spirit (1963)
+Desmond Dekker | JM | | Israelites (1969); This Is Desmond Dekkar (1969)
+Toots & the Maytals | JM | m | Funky Kingston (1973); Monkey Man (1970); Sweet and Dandy (1969)
+Alton Ellis | JM | | Mr. Soul of Jamaica (1967)
+The Paragons | JM | m | On the Beach (1967)
+Millie Small | JM | f | My Boy Lollipop (1964)
+Phyllis Dillon | JM | f | One Life to Live (1972)
+The Melodians | JM | m | Swing and Dine (1969)
+Hortense Ellis | JM | f | Jamaica's First Lady of Song (1977)
+Don Drummond | JM | | * solo
+Roland Alphonso | JM | | * solo
+Ken Boothe | JM | | * solo
+
+## Roots reggae | 1972-1982 | Reggae rastafari : basses profondes, one drop, spiritualité et résistance.
+Bob Marley & the Wailers | JM | fx | Exodus (1977); Catch a Fire (1973); Natty Dread (1974)
+Burning Spear | JM | | Marcus Garvey (1975); Man in the Hills (1976); Social Living (1978)
+Peter Tosh | JM | | Legalize It (1976); Equal Rights (1977)
+Culture | JM | m | Two Sevens Clash (1977)
+The Abyssinians | JM | m | Satta Massagana (1976)
+The Congos | JM | m | Heart of the Congos (1977)
+Max Romeo | JM | | War Ina Babylon (1976)
+Israel Vibration | JM | m | The Same Song (1978)
+Judy Mowatt | JM | f | Black Woman (1979)
+Marcia Griffiths | JM | f | Steppin' (1979); Naturally (1978)
+Rita Marley | JM | f | Who Feels It Knows It (1980)
+Steel Pulse | GB | m | Handsworth Revolution (1978); True Democracy (1982)
+Bunny Wailer | JM | | Blackheart Man (1976)
+Dennis Brown | JM | | Visions of Dennis Brown (1978); Wolf & Leopards (1977)
+Black Uhuru | JM | fx | Red (1981); Sinsemilla (1980); Anthem (1983)
+Linton Kwesi Johnson | GB | | Forces of Victory (1979); Bass Culture (1980); Dread Beat an' Blood (1978)
+Tiken Jah Fakoly | CI | | Françafrique (2002); Coup de gueule (2004)
+Alpha Blondy | CI | | Jerusalem (1986); Cocody Rock!!! (1984); Apartheid Is Nazism (1985)
+Big Youth | JM | | * solo
+Dr. Alimantado | JM | | * solo
+U-Roy | JM | | * solo
+Dillinger | JM | | * solo
+The Heptones | JM | | * groupe
+Luciano | JM | | * solo
+The Mighty Diamonds | JM | | * groupe
+Garnet Silk | JM | | * solo
+
+## Dub (Jamaïque) | 1972-1985 | Le remix comme art : échos, réverbs, basse et batterie mises à nu par les ingénieurs du son.
+King Tubby | JM | | King Tubby Meets Rockers Uptown (1976); Dub from the Roots (1974)
+Lee "Scratch" Perry | JM | | Super Ape (1976); Blackboard Jungle Dub (1973); Return of the Super Ape (1978)
+Scientist | JM | | Scientist Rids the World of the Evil Curse of the Vampires (1981); Scientist Meets the Space Invaders (1981)
+Augustus Pablo | JM | | King Tubbys Meets Rockers Uptown (1976); East of the River Nile (1977); This Is Augustus Pablo (1974)
+Prince Jammy | JM | | Kamikazi Dub (1979)
+Keith Hudson | JM | | Pick a Dub (1974)
+Errol Thompson | JM | | Black Faith (1977)
+Sly & Robbie | JM | m | Sly & Robbie Present Taxi (1981); Language Barrier (1985)
+The Upsetters | JM | m | Blackboard Jungle Dub (1973); Super Ape (1976)
+Yabby You | JM | | Conquering Lion (1975)
+Joe Gibbs | JM | | * solo
+Mikey Dread | JM | | * solo
+Herman Chin Loy | JM | | * solo
+
+## Lovers rock | 1975-1985 | Le reggae romantique du sud de Londres, porté par des chanteuses.
+Janet Kay | GB | f | Capricorn Woman (1979)
+Carroll Thompson | GB | f | Hopelessly in Love (1981)
+Louisa Mark | GB | f | Breakout (1981)
+Brown Sugar | GB | f | Brown Sugar (1977) [groupe]
+Gregory Isaacs | JM | | Night Nurse (1982); Cool Ruler (1978); Soon Forward (1979)
+Sugar Minott | JM | | Black Roots (1979)
+Beres Hammond | JM | | Let's Make a Deal? (1980)
+Dennis Bovell | GB | | Brain Damage (1981)
+Sylvia Tella | GB | f | Spell (1981)
+Susan Cadogan | JM | f | Hurt So Good (1975)
+Hollie Cook | GB | f | * solo
+
+## Dub UK & dub stepper | 1980-2025 | Le dub des sound systems britanniques et français : steppers, digital, On-U Sound.
+Mad Professor | GB | | Dub Me Crazy (1982); No Protection (1995)
+Jah Shaka | GB | | Commandments of Dub (1982)
+Adrian Sherwood | GB | | Never Trust a Hippy (2003)
+African Head Charge | GB | m | My Life in a Hole in the Ground (1981); Songs of Praise (1990)
+Dub Syndicate | GB | m | Tunes from the Missing Channel (1985)
+Iration Steppas | GB | m | Turbo Charged (1996)
+Zion Train | GB | fx | Homegrown Fantasy (1995)
+High Tone | FR | m | Wave Digger (2005); Opus Incertum (2000)
+Brain Damage | FR | m | Spoken Dub Manifesto (2010)
+Kanka | FR | | Dub Gone Mad (2009)
+Panda Dub | FR | | Psychedelic Dub Experience (2011)
+Ondubground | FR | m | Dub Will Never Die (2013)
+Dub Inc | FR | m | Hors contrôle (2010); Paradise (2013)
+Manudigital | FR | | Digital Pixel (2016)
+The Bug | GB | | * solo
+
+## Dub poetry | 1978-1991 | La poésie dite sur des rythmes reggae : colère, politique et diaspora, entre Kingston et Londres.
+Linton Kwesi Johnson
+Michael Smith | JM | m | Mi Cyaan Believe It (1982)
+Mutabaruka | JM | | Check It! (1983)
+Benjamin Zephaniah | GB | | Rasta (1983)
+Jean Binta Breeze | JM | f | Tracks (1991)
+
+## Reggae international & rocksteady tardif | 1968-1985 | Les stars qui ont fait voyager le reggae hors de Jamaïque.
+Jimmy Cliff | JM | | The Harder They Come (1972, BO); Jimmy Cliff (1969); Wonderful World, Beautiful People (1970)
+Horace Andy | JM | | Dance Hall Style (1982); In the Light (1977)
+Ini Kamoze | JM | | Ini Kamoze (1984)
+Third World | JM | m | 96° in the Shade (1977)
+Aswad | GB | m | Live and Direct (1983, live); Distant Thunder (1988)
+UB40 | GB | m | Signing Off (1980); Labour of Love (1983)
+Inner Circle | JM | m | Bad to the Bone (1992)
+Tenor Saw | JM | | Fever (1986)
+Ziggy Marley | JM | | Conscious Party (1988); Fallen Is Babylon (1997); Love Is My Religion (2006) > Bob Marley & the Wailers
+Stephen Marley | JM | | Mind Control (2007); Revelation Pt. 1 – The Root of Life (2011) > Bob Marley & the Wailers
+Damian Marley | JM | | Halfway Tree (2001); Welcome to Jamrock (2005); Stony Hill (2017) > Bob Marley & the Wailers
+Eddy Grant | GY | m | Killer on the Rampage (1982)
+Mute Beat | JP | m | Flower (1987)
+Almamegretta | IT | fx | Sanacore (1995)
+Africa Unite | IT | | Un sole che brucia (2000)
+John Holt | JM | | * solo
+
+## Dancehall | 1980-2025 | Deejays sur des riddims numériques, slackness et énergie de sound-system.
+Yellowman | JM | | Mister Yellowman (1982); Zungguzungguguzungguzeng (1983)
+Shabba Ranks | JM | | As Raw as Ever (1991); Rough & Ready Vol. 1 (1992)
+Super Cat | JM | | Don Dada (1992)
+Buju Banton | JM | | 'Til Shiloh (1995); Voice of Jamaica (1993)
+Beenie Man | JM | | Many Moods of Moses (1997)
+Sister Nancy | JM | f | One Two (1982)
+Lady Saw | JM | f | Passion (1997)
+Sean Paul | JM | | Dutty Rock (2002); The Trinity (2005)
+Vybz Kartel | JM | | Kingston Story (2011)
+Spice | JM | f | 10 (2021)
+Shenseea | JM | f | Alpha (2022)
+Koffee | JM | f | Gifted (2022); Rapture (2019, EP)
+Popcaan | JM | | Where We Come From (2014)
+Chronixx | JM | | Chronology (2017)
+Lady Patra | JM | f | Queen of the Pack (1993)
+Byron Messia | KN | | Talibans (2023, single)
+Rankin Taxi | JP | m | Wild de Iku zo (1991)
+Tanya Stephens | JM | f | Gangsta Blues (2004); Rebelution (2006)
+Sizzla | JM | | * solo
+Eek-a-Mouse | JM | | * solo
+Barrington Levy | JM | | * solo
+
+## Kompa & zouk | 1955-2025 | Haïti et Antilles françaises : le konpa direk et le zouk de Kassav'.
+Kassav' | FR | fx | Yélélé (1984); Vini pou (1987); Majestik Zouk (1989)
+Tabou Combo | HT | m | 8th Sacrement (1974)
+Nemours Jean-Baptiste | HT | | Musical Tour of Haiti (1976, compil)
+Jocelyne Béroard | FR | f | Siwo (1986)
+Zouk Machine | FR | f | Clin d'œil (1989)
+Malavoi | FR | | La Case à Lucie (1986)
+Boukman Eksperyans | HT | fx | Vodou Adjae (1991)
+Kalash | FR | | Kaos (2017)
+Exile One | DM | m | Beaucoup D'Gaz A Bo (1975)
+
+## Mizik rasin & musiques haïtiennes | 1991-2016 | Le vaudou haïtien électrifié : tambours rara, chants rituels et rock, porté par la contestation politique.
+@Boukman Eksperyans
+Boukan Ginen | HT | fx | Jou a rive (1993)
+RAM | HT | fx | Aïbobo (1993)
+Lakou Mizik | HT | | Wa Di Yo (2016)

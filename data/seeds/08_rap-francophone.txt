@@ -1,0 +1,70 @@
+# Rap francophone : sous-genres et artistes (format : docs/donnees.md, « Format des seeds »).
+
+# FAMILY Rap francophone
+
+## Rap français années 90 | 1990-2000 | Marseille et la banlieue parisienne : samples soul et jazz, textes engagés.
+IAM | FR | m | L'École du micro d'argent (1997); Ombre est lumière (1993); De la planète Mars (1991)
+Suprême NTM | FR | m | Paris sous les bombes (1995); Suprême NTM (1998); 1993... J'appuie sur la gâchette (1993)
+MC Solaar | FR | | Prose Combat (1994); Qui sème le vent récolte le tempo (1991); Paradisiaque (1997)
+Oxmo Puccino | FR | | Opéra Puccino (1998); L'Amour est mort (2001)
+Lunatic | FR | m | Mauvais œil (2000)
+Ärsenik | FR | m | Quelques gouttes suffisent... (1998)
+Fonky Family | FR | m | Si Dieu veut... (1997); Art de rue (2001)
+Ministère A.M.E.R. | FR | m | 95200 (1994)
+Saïan Supa Crew | FR | m | KLR (1999)
+Assassin | FR | m | L'Homicide volontaire (1995)
+Les Sages Poètes de la Rue | FR | m | Qu'est-ce qui fait marcher les sages ? (1995)
+Lady Laistee | FR | f | Black Mama (1999)
+Shurik'n | FR | | Où je vis (1998)
+Hocus Pocus | FR | m | 73 Touches (2005)
+
+## Rap français 2000-2025 | 2000-2025 | Booba, PNL et le reste : le rap devenu la première musique de France.
+Booba | FR | | Temps mort (2002); Ouest Side (2006); Panthéon (2004)
+Diam's | FR | f | Dans ma bulle (2006); Brut de femme (2003)
+PNL | FR | m | Dans la légende (2016); Deux frères (2019); Le Monde Chico (2015)
+Nekfeu | FR | | Feu (2015); Cyborg (2016); Les Étoiles vagabondes (2019)
+Orelsan | FR | | La fête est finie (2017); Le Chant des sirènes (2011); Civilisation (2021)
+Damso | BE | | Ipséité (2017); Lithopédion (2018); QALF (2020)
+Kaaris | FR | | Or noir (2013)
+SCH | FR | | JVLIVS (2018); A7 (2015)
+Jul | FR | | Je trouve pas le sommeil (2015); My World (2015)
+Keny Arkana | FR | f | Entre ciment et belle étoile (2006); Tout tourne autour du soleil (2012)
+Casey | FR | f | Tragédie d'une trajectoire (2006); Libérez la bête (2010)
+Shay | BE | f | Jolie garce (2016)
+Lala &ce | FR | f | Everything Tasteful (2021)
+Sniper | FR | m | Du rire aux larmes (2001)
+Rohff | FR | | La vie avant la mort (2001); La Fierté des nôtres (2004)
+Sefyu | FR | | Qui suis-je ? (2006)
+Hamza | BE | | Paradise (2019)
+Laylow | FR | | Trinity (2020); L'Étrange Histoire de Mr. Anderson (2021)
+Vald | FR | | Agartha (2017); Xeu (2018)
+Ninho | FR | | Destin (2019); Comme prévu (2017)
+Sopico | FR | | Nuages (2021)
+Chilla | CH | f | Mūn (2019)
+Le Juiice | FR | f | Mélanine (2022)
+Aya Nakamura | FR | f | Nakamura (2018); Aya (2020); DNK (2023)
+Stupeflip | FR | m | Stupeflip (2003); Stup Religion (2005); Stup Virus (2017)
+
+## Rap belge | 1998-2025 | Bruxelles et Liège : de Starflam à la génération Damso, Hamza et Roméo Elvis, devenue une place forte du rap francophone.
+@Damso
+@Shay
+@Hamza
+Starflam | BE | m | Survivant (2001)
+Baloji | BE | | Hôtel Impala (2007)
+Caballero & JeanJass | BE | m | Double Hélice (2016)
+Roméo Elvis | BE | | Morale 2 (2017); Chocolat (2019)
+
+## Rap québécois | 1999-2025 | Le rap de Montréal, entre français, créole et anglais : du rap engagé de Loco Locass au « franglais » de Dead Obies.
+Muzion | CA | fx | Mentalité moune morne (1999)
+Sans Pression | CA | m | 514-50 dans mon réseau (1999)
+Loco Locass | CA | m | Manifestif (2000)
+Dead Obies | CA | m | Montréal $ud (2013)
+Koriass | CA | | Rue des Saules (2014)
+Loud | CA | | Une année record (2017) [solo]
+
+## Rap d'Afrique francophone | 1996-2025 | Dakar, Ouagadougou, Brazzaville : un rap engagé, en français et en langues nationales, souvent porte-voix politique.
+Positive Black Soul | SN | m | Salaam (1996)
+Bisso Na Bisso | FR | fx | Racines (1999)
+Daara J | SN | m | Boomerang (2003)
+Didier Awadi | SN | | Présidents d'Afrique (2010)
+Joey Le Soldat | BF | | Burkin Bâ (2012)

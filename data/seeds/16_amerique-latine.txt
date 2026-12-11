@@ -1,0 +1,476 @@
+# Amérique latine : sous-genres et artistes (format : docs/donnees.md, « Format des seeds »).
+
+# FAMILY Amérique latine
+
+## Tango | 1917-2025 | Milonga, bandonéon et mélancolie porteña, jusqu'au nuevo tango et à l'électro-tango.
+Carlos Gardel | AR | | Mi Buenos Aires querido (1995, compil)
+Astor Piazzolla | AR | | Tango: Zero Hour (1986); Libertango (1974); Adiós Nonino (1969)
+Aníbal Troilo | AR | | Troilo-Grela (1962)
+Osvaldo Pugliese | AR | | La yumba (1990, compil)
+Susana Rinaldi | AR | f | Tangos de mi ciudad (1970)
+Tita Merello | AR | f | Se dice de mí (1990, compil)
+Roberto Goyeneche | AR | | Goyeneche canta Troilo (1970)
+Gotan Project | FR | m | La revancha del tango (2001); Lunático (2006)
+Bajofondo | AR | fx | Bajofondo Tango Club (2002)
+
+## Boléro | 1948-2003 | La chanson d'amour latino-américaine : trios de guitares, voix de velours, de Mexico à La Havane.
+@Omara Portuondo
+@Luis Miguel
+Trío Los Panchos | MX | m | Sin ti (1948, single)
+Eydie Gormé | US | f | Amor (1964)
+Diego el Cigala | ES | | Lágrimas negras (2003)
+Los Ángeles Negros | CL | m | Y volveré (1970)
+Lucho Gatica | CL | m | 50 canciones inmortales (2002, compil)
+
+## Ranchera & musique régionale mexicaine | 1940-2025 | Mariachi, ranchera, norteño et corridos : la chanson populaire mexicaine, des charros aux corridos tumbados.
+@Juan Gabriel
+Vicente Fernández | MX | | Mano a Mano – Tangos a la Manera de Vicente Fernández (2014); Un Azteca en el Azteca, Vol. 1 (2016); A Mis 80's (2020)
+Carín León | MX | | Boca Chueca, Vol. 1 (2024)
+José Alfredo Jiménez | MX | | El rey (1971, single)
+Lila Downs | MX | f | La Sandunga (1997); Border (2001)
+Los Tigres del Norte | MX | m | Jefe de jefes (1997)
+Christian Nodal | MX | | Me dejé llevar (2017)
+Natanael Cano | MX | | Corridos tumbados (2019)
+Peso Pluma | MX | | Génesis (2023)
+Fuerza Regida | US | m | Pa' las baby's y belikeada (2023)
+Agustín Lara | MX | m | Agustín Lara y su piano (1957)
+Ana Gabriel | MX | f | Quién como tú (1989); Evidencias (1990)
+Ángela Aguilar | MX | f | Primero soy mexicana (2018)
+
+## Tejano & tex-mex | 1934-1994 | La musique des Mexicains du Texas : accordéon conjunto, polkas, cumbias et ballades.
+@Selena
+Lydia Mendoza | US | f | Mal Hombre (1934, single)
+Flaco Jiménez | US | | Ay te dejo en San Antonio (1986)
+Texas Tornados | US | m | Texas Tornados (1990)
+
+## Musique cubaine (son, mambo, timba) | 1930-2025 | Son montuno, boléro, mambo et la renaissance Buena Vista.
+Buena Vista Social Club | CU | fx | Buena Vista Social Club (1997)
+Compay Segundo | CU | | Lo mejor de la vida (1998)
+Ibrahim Ferrer | CU | | Buena Vista Social Club Presents Ibrahim Ferrer (1999)
+Omara Portuondo | CU | f | Buena Vista Social Club Presents Omara Portuondo (2000); Magia negra (1959)
+Benny Moré | CU | m | Sonero mayor (1958, compil)
+Pérez Prado | CU | | Havana 3 A.M. (1956)
+Los Van Van | CU | fx | Llegó... Van Van (1999)
+Irakere | CU | m | Irakere (1979)
+Arsenio Rodríguez | CU | | Quindembo (1963)
+Orquesta Aragón | CU | m | That Cuban Cha Cha Cha (1956)
+Daymé Arocena | CU | f | Cubafonía (2017); Nueva Era (2015)
+Cimafunk | CU | | El Alimento (2021)
+Cachao | CU | | Master Sessions Vol. 1 (1994); Ahora Sí! (2004); The Last Mambo (2011)
+Chucho Valdés | CU | | Live at the Village Vanguard (2000, live); Chucho's Steps (2010) > Irakere
+Bebo Valdés | CU | | El Arte del Sabor (2001); Bebo de Cuba (2005)
+Arturo Sandoval | CU | m | Danzón (1994); Hot House (1998) > Irakere
+Paquito D'Rivera | CU | m | Portraits of Cuba (1996); Song for Maura (2013) > Irakere
+Arturo O'Farrill | US | | Song for Chico (2008); The Offense of the Drum (2014); Four Questions (2020)
+
+## Boogaloo & latin soul | 1966-1968 | Le son des Portoricains de New York : mambo, soul et rhythm & blues, chanté en anglais et en espagnol.
+Ray Barretto
+Joe Cuba Sextet | US | m | Wanted Dead or Alive (1966)
+Pete Rodríguez | US | m | I Like It Like That (A Mi Me Gusta Asi) (1967) [solo]
+Johnny Colón | US | m | Boogaloo Blues (1967)
+Joe Bataan | US | | Gypsy Woman (1967); Riot! (1968)
+
+## Salsa | 1964-1985 | New York, Porto Rico, Cuba : le son des Fania All-Stars.
+Héctor Lavoe | PR | | La Voz (1975); De ti depende (1976); Comedia (1978)
+Willie Colón | US | | Siembra (1978); El Malo (1967); Lo mato (1973)
+Celia Cruz | CU | f | Celia & Johnny (1974); Tremendo caché (1975)
+Fania All-Stars | US | fx | Live at the Cheetah, Vol. 1 (1972, live); Live at Yankee Stadium (1975, live)
+Eddie Palmieri | US | | Azúcar pa' ti (1965); Vámonos pa'l monte (1971); The Sun of Latin Music (1974)
+Ray Barretto | US | | Acid (1968); Indestructible (1973)
+Rubén Blades | PA | | Buscando América (1984); Maestra vida (1980)
+Tito Puente | US | | Dance Mania (1958)
+La Lupe | CU | f | La Lupe es la reina (1969)
+Joe Arroyo | CO | | Fuego en mi mente (1988)
+Grupo Niche | CO | m | Cielo de tambores (1990)
+Ismael Rivera | PR | | Esto sí es lo mío (1978)
+La India | PR | f | Dicen que soy (1994)
+Fruko y Sus Tesos | CO | m | El Patillalero (1976)
+Marc Anthony | US | | Contra la Corriente (1997); Amar Sin Mentiras (2004); Pa'lla Voy (2022)
+Spanish Harlem Orchestra | US | | Viva La Tradición (2010); Anniversary (2018)
+
+## Bachata & merengue | 1989-2011 | Les musiques de la République dominicaine : guitare requinto et romances de la bachata, accordéon et tambora du merengue.
+@Juan Luis Guerra
+Elvis Crespo | US | m | Suavemente (1998)
+Aventura | US | m | We Broke the Rules (2002); God's Project (2005)
+Prince Royce | US | | Prince Royce (2010)
+Romeo Santos | US | | Formula, Vol. 1 (2011)
+Olga Tañón | PR | f | Mujer de fuego (1993)
+
+## Cumbia & chicha | 1950-2025 | Le rythme colombien qui a conquis le continent, jusqu'à la chicha psychédélique péruvienne.
+Totó la Momposina | CO | f | La candela viva (1993)
+Lucho Bermúdez | CO | | Gaitas y cumbias (1958)
+Los Corraleros de Majagual | CO | | Los Corraleros de Majagual (1962)
+Los Wembler's de Iquitos | PE | m | Los Wembler's de Iquitos (1979)
+Los Destellos | PE | m | Los Destellos (1968)
+Juaneco y Su Combo | PE | m | Masters of Chicha Vol. 1 (2008, compil)
+Celso Piña | MX | | Barrio bravo (2001)
+Bomba Estéreo | CO | fx | Amanecer (2015); Blow Up (2008)
+La Sonora Dinamita | CO | fx | La Sonora Dinamita (1980)
+Los Ángeles Azules | MX | fx | De buenas raíces (2018)
+Chancha Vía Circuito | AR | | Amansara (2014)
+Lido Pimienta | CO | f | La papessa (2016); Miss Colombia (2020)
+Ana Tijoux | CL | f | 1977 (2010); Vengo (2014)
+Carlos Vives | CO | | Clásicos de la Provincia (1993); La Tierra del Olvido (1995); Déjame Entrar (2001)
+Ondatrópica | CO | fx | Ondatrópica (2012)
+Frente Cumbiero | CO | | Frente Cumbiero (2014)
+Systema Solar | CO | fx | La revancha del burro (2013)
+Sidestepper | CO | fx | 3 AM: In Beats We Trust (2003)
+Petrona Martínez | CO | f | Bonito que canta (1998); Ancestras (2021)
+Diomedes Díaz | CO | m | El cóndor herido (1990)
+Andrés Landero | CO | m | El rey de la cumbia (1974)
+La 33 | CO | | La 33 (2004)
+Rigo Tovar | MX | m | Rigo es amor (1977)
+
+## Musiques andines & afro-péruviennes | 1964-2000 | Flûtes, charango et zampoña des Andes, cajón et festejo de la côte noire du Pérou.
+@Susana Baca
+@Los Kjarkas
+Nicomedes Santa Cruz | PE | m | Cumanana (1964)
+Los Jaivas | CL | m | Alturas de Machu Picchu (1981)
+
+## Nueva canción & folk latino | 1955-2000 | Chant politique et poésie andine : Violeta Parra, Víctor Jara, Mercedes Sosa.
+Mercedes Sosa | AR | f | Mujeres argentinas (1969); Homenaje a Violeta Parra (1971); Cantora 1 (2009)
+Violeta Parra | CL | f | Las últimas composiciones (1966)
+Víctor Jara | CL | | Pongo en tus manos abiertas (1969); El derecho de vivir en paz (1971)
+Atahualpa Yupanqui | AR | | El payador perseguido (1965)
+Silvio Rodríguez | CU | | Días y flores (1975); Al final de este viaje... (1978)
+Pablo Milanés | CU | | Canta a Nicolás Guillén (1975)
+Inti-Illimani | CL | m | Canto de pueblos andinos (1973)
+Chavela Vargas | MX | f | Noche bohemia (1961); Piensa en mí (1991)
+Lhasa de Sela | CA | f | La Llorona (1997); The Living Road (2003)
+Natalia Lafourcade | MX | f | Hasta la raíz (2015); Musas (2017); De todas las flores (2022)
+Susana Baca | PE | f | Eco de sombras (2000); Lamento negro (2001)
+Facundo Cabral | AR | | Este es un concierto (1984, live)
+Soledad Bravo | VE | f | Soledad Bravo canta a Violeta Parra (1971)
+Andy Palacio | BZ | | Wátina (2007)
+Aurelio | HN | | Laru Beya (2011) > Andy Palacio
+Los Kjarkas | BO | m | Canto a la mujer de mi pueblo (1981)
+Carlos Mejía Godoy | NI | | Misa Campesina Nicaragüense (1975)
+Editus | CR | m | Tiempos (1999)
+Carlos Varela | CU | | Monedas al aire (1993)
+Quilapayún | CL | m | Cantata Santa María de Iquique (1970)
+Leo Quinteros | CL | m | Los accidentes del futuro (2007)
+Mauricio Redolés | CL | m | ¿Quién mató a Gaete? (1996)
+
+## Candombe & musique uruguayenne | 1968-1985 | Les tambours afro-uruguayens de Montevideo et le rock et la chanson qui s'en sont nourris.
+Los Shakers | UY | m | La conferencia secreta del Toto's Bar (1968)
+Rubén Rada | UY | | Rada (1969)
+Eduardo Mateo | UY | | Mateo solo bien se lame (1972)
+Jaime Roos | UY | | Brindis por Pierrot (1985)
+Totem | UY | | * groupe
+
+## Choro | 1928-2006 | La musique instrumentale de Rio : virtuosité, mandoline, flûte et cavaquinho, ancêtre de la samba.
+Pixinguinha | BR | | Carinhoso (1928, single)
+Waldir Azevedo | BR | | Brasileirinho (1949, single)
+Jacob do Bandolim | BR | | Vibrações (1967)
+Hamilton de Holanda | BR | | Brasilianos (2006)
+
+## Samba | 1930-2025 | Le cœur rythmique du Brésil : écoles de samba, partido alto, roda.
+Cartola | BR | | Cartola (1974); Cartola (II) (1976); Verde que te quero rosa (1977)
+Paulinho da Viola | BR | | Nervos de Aço (1973); Memórias Cantando (1976)
+Clara Nunes | BR | f | Claridade (1975); Alvorecer (1974)
+Beth Carvalho | BR | f | De Pé no Chão (1978)
+Elza Soares | BR | f | A Mulher do Fim do Mundo (2015); Se Acaso Você Chegasse (1960)
+Martinho da Vila | BR | | Martinho da Vila (1969); Canta Canta, Minha Gente (1974)
+Alcione | BR | f | A Voz do Samba (1975)
+Zeca Pagodinho | BR | | Zeca Pagodinho (1986)
+Dona Ivone Lara | BR | f | Sorriso de Criança (1979)
+Jovelina Pérola Negra | BR | f | Jovelina Pérola Negra (1986)
+Noel Rosa | BR | | Noel Rosa (1955, compil)
+Aracy de Almeida | BR | f | Noel Rosa (1950)
+Dorival Caymmi | BR | m | Canções Praieiras (1954); Caymmi e Seu Violão (1959)
+Nelson Cavaquinho | BR | m | Nelson Cavaquinho (1973)
+Marisa Monte | BR | f | MM (1989); Verde, Anil, Amarelo, Cor-de-Rosa e Carvão (1994)
+
+## Bossa nova | 1958-1968 | Samba ralentie et jazz : murmures, guitare syncopée, harmonies raffinées.
+@Stan Getz
+João Gilberto | BR | | Chega de Saudade (1959); João Gilberto (1973); O Amor, o Sorriso e a Flor (1960)
+Antônio Carlos Jobim | BR | | Wave (1967); Elis & Tom (1974); The Composer of Desafinado, Plays (1963)
+Astrud Gilberto | BR | f | The Astrud Gilberto Album (1965); Beach Samba (1967)
+Nara Leão | BR | f | Nara (1964); Dez anos depois (1971)
+Baden Powell & Vinícius de Moraes | BR | m | Os Afro-Sambas (1966)
+Sérgio Mendes & Brasil '66 | BR | fx | Herb Alpert Presents Sergio Mendes & Brasil '66 (1966)
+Elis Regina | BR | f | Elis & Tom (1974); Falso Brilhante (1976); Elis (1972)
+Marcos Valle | BR | | Previsão do Tempo (1973); Samba '68 (1968)
+Wanda Sá | BR | f | Vagamente (1964)
+Sylvia Telles | BR | f | Amor de Gente Moça (1959)
+Eliane Elias | BR | f | Made in Brazil (2015); Mirror Mirror (2021)
+Elizeth Cardoso | BR | f | Canção do Amor Demais (1958)
+Tom Jobim | BR | m | The Composer of Desafinado, Plays (1963); Wave (1967); Matita Perê (1973)
+Baden Powell | BR | m | Os Afro-Sambas (1966)
+João Donato | BR | m | A Bad Donato (1970); Quem É Quem (1973)
+
+## Rock brésilien (Jovem Guarda & BRock) | 1965-2005 | Du rock yé-yé de la Jovem Guarda au BRock des années 80 et à l'indie des années 2000.
+Roberto Carlos | BR | m | Roberto Carlos em Ritmo de Aventura (1967); O Inimitável (1968); Roberto Carlos (1971)
+Erasmo Carlos | BR | m | Carlos, Erasmo... (1971) > Roberto Carlos
+Raul Seixas | BR | m | Krig-ha, Bandolo! (1973); Novo Aeon (1975)
+Blitz | BR | fx | As Aventuras da Blitz 1 (1982)
+Ultraje a Rigor | BR | m | Nós Vamos Invadir Sua Praia (1985)
+Legião Urbana | BR | m | Legião Urbana (1985); Dois (1986)
+RPM | BR | m | Revoluções por Minuto (1985)
+Titãs | BR | m | Cabeça Dinossauro (1986); Õ Blésq Blom (1989)
+Os Paralamas do Sucesso | BR | m | Selvagem? (1986)
+Ira! | BR | m | Vivendo e Não Aprendendo (1986); Psicoacústica (1988)
+Raimundos | BR | m | Raimundos (1994)
+Jupiter Apple | BR | m | A Sétima Efervescência (1997)
+O Rappa | BR | m | Lado B Lado A (1999)
+Los Hermanos | BR | m | Bloco do Eu Sozinho (2001); Ventura (2003)
+Júpiter Maçã | BR | | * solo
+Karnak | BR | | * groupe
+
+## Tropicália | 1967-1972 | Le Brésil sous dictature mêle rock psyché, bossa et avant-garde.
+Caetano Veloso | BR | | Transa (1972); Caetano Veloso (1968); Cinema Transcendental (1979)
+Gilberto Gil | BR | | Gilberto Gil (1968); Expresso 2222 (1972); Refazenda (1975)
+Os Mutantes | BR | fx | Os Mutantes (1968); Mutantes (1969); A Divina Comédia ou Ando Meio Desligado (1970)
+Gal Costa | BR | f | Gal Costa (1969); Fa-Tal – Gal a Todo Vapor (1971, live); Índia (1973)
+Tom Zé | BR | | Estudando o Samba (1976); Grande Liquidação (1968)
+Rita Lee | BR | f | Fruto Proibido (1975); Rita Lee (1980)
+Jorge Ben | BR | | A Tábua de Esmeralda (1974); África Brasil (1976); Força Bruta (1970)
+Arnaldo Baptista | BR | | Lóki? (1974)
+
+## MPB 70s | 1970-1985 | La musique populaire brésilienne d'auteur : Clube da Esquina, Chico, Milton.
+Milton Nascimento | BR | | Clube da Esquina (1972); Milagre dos Peixes (1973); Minas (1975)
+Chico Buarque | BR | | Construção (1971); Meus Caros Amigos (1976)
+Novos Baianos | BR | fx | Acabou Chorare (1972)
+Tim Maia | BR | | Racional Vol. 1 (1975); Tim Maia (1970)
+Secos & Molhados | BR | m | Secos & Molhados (1973)
+Maria Bethânia | BR | f | Álibi (1978); Drama – Anjo Exterminado (1972)
+Alceu Valença | BR | | Espelho Cristalino (1977)
+Lô Borges | BR | | Lô Borges (1972)
+Djavan | BR | | Luz (1982); Seduzir (1981)
+Joyce | BR | f | Feminina (1980); Água e Luz (1981)
+Cassiano | BR | | Cuban Soul: 18 Kilates (1976)
+Sessa | BR | | Grandeza (2019); Estrela acesa (2022)
+Ednardo | BR | | O Romance do Pavão Mysteriozo (1974)
+Luiz Melodia | BR | m | Pérola Negra (1973)
+Walter Franco | BR | m | Revolver (1975)
+Banda Black Rio | BR | m | Maria Fumaça (1977)
+Angela Ro Ro | BR | f | Angela Ro Ro (1979)
+Arrigo Barnabé | BR | m | Clara Crocodilo (1980)
+Itamar Assumpção | BR | m | Beleléu, Leléu, Eu (1980) > Arrigo Barnabé
+
+## Forró, baião & mangue beat | 1947-1996 | Le Nordeste brésilien : accordéon, zabumba et triangle, jusqu'au mangue beat de Recife qui y mêle rock et hip-hop.
+@Alceu Valença
+Luiz Gonzaga | BR | | Asa Branca (1947, single)
+Jackson do Pandeiro | BR | | Sebastiana (1953, single)
+Zé Ramalho | BR | | Zé Ramalho (1978)
+Elba Ramalho | BR | f | Ave de Prata (1979)
+Chico Science & Nação Zumbi | BR | m | Da Lama ao Caos (1994)
+Mestre Ambrósio | BR | m | Mestre Ambrósio (1996)
+Mundo Livre S/A | BR | m | Samba Esquema Noise (1994); Carnaval na Obra (1998)
+
+## Axé & samba-reggae | 1987-1999 | Le carnaval de Salvador de Bahia : blocos afro, tambours géants et pop de trios elétricos.
+Olodum | BR | | Egito Madagascar (1987)
+Daniela Mercury | BR | f | O Canto da Cidade (1992)
+Timbalada | BR | fx | Timbalada (1993)
+Ivete Sangalo | BR | f | Ivete Sangalo (1999)
+
+## Sertanejo | 1991-2017 | La country brésilienne : duos de frères, guitares à dix cordes, romances, devenue la musique la plus écoutée du pays.
+Zezé Di Camargo & Luciano | BR | m | Zezé Di Camargo & Luciano (1991)
+Michel Teló | BR | | Na Balada (2011)
+Gusttavo Lima | BR | | Buteco do Gusttavo Lima (2015)
+Marília Mendonça | BR | f | Realidade (2017)
+
+## Funk carioca & pop brésilienne actuelle | 2000-2025 | Baile funk des favelas de Rio, tamborzão et pop brésilienne globale.
+Anitta | BR | f | Funk Generation (2024); Kisses (2019)
+Ludmilla | BR | f | Numanice (2020, EP)
+MC Carol | BR | f | Bandida (2016)
+Pabllo Vittar | BR | nb | Vai Passar Mal (2017)
+Tati Quebra Barraco | BR | f | Boladona (2004)
+DJ Marlboro | BR | | Funk Brasil (1989, compil)
+Liniker | BR | f | Caju (2024); Indigo Borboleta Anil (2021)
+Marina Sena | BR | f | De Primeira (2021)
+Baco Exu do Blues | BR | | Esú (2017)
+Luedji Luna | BR | f | Bom Mesmo É Estar Debaixo d'Água (2020)
+Tribalistas | BR | | * groupe
+
+## Rock latino (rock en español) | 1970-2010 | Le rock argentin, mexicain et espagnol.
+@Mano Negra
+Soda Stereo | AR | m | Canción animal (1990); Signos (1986); Nada personal (1985)
+Charly García | AR | | Clics modernos (1983); Yendo de la cama al living (1982); Piano bar (1984)
+Luis Alberto Spinetta | AR | | Artaud (1973); Kamikaze (1982)
+Café Tacvba | MX | m | Re (1994); Avalancha de éxitos (1996)
+Caifanes | MX | m | El silencio (1992); El diablito (1990)
+Los Fabulosos Cadillacs | AR | m | Vasos vacíos (1993, compil); Fabulosos calavera (1997)
+Aterciopelados | CO | fx | La pipa de la paz (1996); El Dorado (1995)
+Héroes del Silencio | ES | m | Senderos de traición (1990); Avalancha (1995)
+Los Prisioneros | CL | m | La voz de los '80 (1984); Pateando piedras (1986)
+Julieta Venegas | MX | f | Aquí (1997); Sí (2003)
+Mon Laferte | CL | f | Mon Laferte, Vol. 1 (2015); La trenza (2017)
+Sui Generis | AR | m | Pequeñas anécdotas sobre las instituciones (1974); Vida (1972)
+Gustavo Cerati | AR | | Bocanada (1999); Fuerza natural (2009)
+Zoé | MX | m | Memo Rex Commander y el Corazón Atómico de la Vía Láctea (2006)
+Fito Páez | AR | | El amor después del amor (1992)
+Manu Chao | FR | | Clandestino (1998); Próxima estación: Esperanza (2001)
+Maná | MX | m | ¿Dónde Jugarán los Niños? (1992); Sueños Líquidos (1997); Revolución de Amor (2002)
+Extremoduro | ES | m | Agila (1996)
+Maldita Vecindad | MX | m | El circo (1991)
+El Tri | MX | m | Simplemente (1984)
+Molotov | MX | m | ¿Dónde jugarán las niñas? (1997)
+Santa Sabina | MX | fx | Símbolos (1994); Mar adentro en la sangre (2000)
+La Barranca | MX | m | El fuego de la noche (1996)
+Porter | MX | m | Atemahawke (2007)
+Plastilina Mosh | MX | m | Aquamosh (1998)
+Kinky | MX | m | Kinky (2002)
+El Gran Silencio | MX | m | Chuntaros Radio Poder (2001)
+Zurdok | MX | m | Hombre sintetizador (1999)
+The Warning | MX | f | Queen of the Murder Scene (2018)
+La Pestilencia | CO | m | Balística (2001)
+Ultrágeno | CO | m | Código fuente (2002)
+Doctor Krápula | CO | m | Corazón bombea (2011)
+Diamante Eléctrico | CO | m | B (2015)
+Los Amigos Invisibles | VE | | * groupe
+No Te Va Gustar | UY | | * groupe
+Banda Nueva | CO | | * groupe
+Traffic Sound | PE | | * groupe
+Puya | PR | | * groupe
+La Revolución de Emiliano Zapata | MX | | * groupe
+Génesis (Colombia) | CO | | * groupe
+
+## Rock argentin (rock nacional) | 1966-2010 | Le rock chanté en espagnol né à Buenos Aires : psychédélisme, blues, progressif, punk et heavy, puis rock de stade et alternatif.
+Los Gatos | AR | m | Los Gatos (1967); Rock de la mujer perdida (1970)
+Almendra | AR | m | Almendra (1969); Almendra II (1970) > Luis Alberto Spinetta
+Manal | AR | m | Manal (1970)
+Moris | AR | m | Treinta minutos de vida (1970)
+Vox Dei | AR | m | La Biblia (1971)
+Billy Bond y La Pesada del Rock and Roll | AR | m | Billy Bond y La Pesada del Rock and Roll (1971)
+Pappo's Blues | AR | m | Pappo's Blues Volumen 1 (1971); Pappo's Blues Volumen 2 (1972); Pappo's Blues Volumen 3 (1973)
+Pedro y Pablo | AR | m | Conesa (1972)
+Aquelarre | AR | m | Aquelarre (1972)
+Arco Iris | AR | fx | Sudamérica o el regreso a la aurora (1972)
+Color Humano | AR | m | Color Humano (1972)
+Pescado Rabioso | AR | m | Pescado 2 (1973) > Luis Alberto Spinetta
+Tanguito | AR | m | Tango (1973)
+David Lebón | AR | m | David Lebón (1973)
+Litto Nebbia | AR | m | Muerte en la catedral (1973); Melopea (1974)
+Invisible | AR | m | Invisible (1974); El jardín de los presentes (1976) > Luis Alberto Spinetta
+Miguel Abuelo | AR | m | Miguel Abuelo & Nada (1975)
+La Máquina de Hacer Pájaros | AR | m | Películas (1977) > Charly García
+Serú Girán | AR | m | La grasa de las capitales (1979); Bicicleta (1980) > Charly García
+Virus | AR | m | Wadu-Wadu (1981); Superficies de placer (1987)
+Riff | AR | m | Contenidos (1982)
+Los Abuelos de la Nada | AR | m | Los Abuelos de la Nada (1982); Vasos y besos (1983)
+Los Twist | AR | fx | La dicha en movimiento (1983)
+Los Violadores | AR | m | Los Violadores (1983)
+V8 | AR | m | Luchando por el metal (1983)
+Sumo | AR | m | Divididos por la felicidad (1985); Llegando los monos (1986); After Chabón (1987)
+León Gieco | AR | m | De Ushuaia a La Quiaca (1985)
+Fabiana Cantilo | AR | f | Detectives (1985)
+Patricio Rey y sus Redonditos de Ricota | AR | m | Oktubre (1986); ¡Bang! ¡Bang! Estás liquidado (1989); Luzbelito (1996)
+Los Encargados | AR | m | Silencio (1986)
+Fricción | AR | m | Consumación o consumo (1986)
+Don Cornelio y la Zona | AR | m | Don Cornelio y la Zona (1987)
+Ratones Paranoicos | AR | m | Los chicos quieren rock (1988)
+Attaque 77 | AR | m | El cielo puede esperar (1990)
+Rata Blanca | AR | m | Magos, espadas y rosas (1990)
+Hermética | AR | m | Ácido argentino (1991)
+Los Brujos | AR | m | Fin de semana salvaje (1991)
+Los Pericos | AR | m | Big Yuyo (1992)
+Los Visitantes | AR | m | Salud universal (1992)
+Divididos | AR | m | La era de la boludez (1993); Narigón del siglo (2000) > Sumo
+Peligrosos Gorriones | AR | m | Peligrosos Gorriones (1993)
+Todos Tus Muertos | AR | m | Dale aborigen (1994)
+2 Minutos | AR | m | Valentín Alsina (1994)
+Los Auténticos Decadentes | AR | m | Mi vida loca (1995)
+Illya Kuryaki and the Valderramas | AR | m | Chaco (1995)
+Los Cafres | AR | m | Instinto (1995)
+A.N.I.M.A.L. | AR | m | El nuevo camino del hombre (1995)
+La Renga | AR | m | Despedazado por mil partes (1996)
+Los Piojos | AR | m | Tercer arco (1996)
+Andrés Calamaro | AR | m | Alta suciedad (1997); Honestidad brutal (1999)
+Cienfuegos | AR | m | NS/NC (1998)
+Bersuit Vergarabat | AR | m | Libertinaje (1998)
+El Otro Yo | AR | fx | Abrecaminos (1999)
+Fun People | AR | m | The Art(e) of Romance (1999)
+Catupecu Machu | AR | m | Cuentos decapitados (2000)
+Babasónicos | AR | m | Jessico (2001); Infame (2003)
+Leo García | AR | m | Mar (2001)
+Mimí Maura | AR | f | Raíces de pasión (2001)
+Las Pelotas | AR | m | Esperando el milagro (2003) > Sumo
+Intoxicados | AR | m | No es sólo rock & roll (2003)
+Flopa-Manza-Minimal | AR | fx | Flopa-Manza-Minimal (2003)
+Miranda! | AR | fx | Sin restricciones (2004)
+Lucas Martí | AR | m | Simplemente (2005)
+Estelares | AR | m | Sistema nervioso central (2006)
+El Mató a un Policía Motorizado | AR | m | Un millón de euros (2006)
+Massacre (AR) | AR | m | El mamut (2007)
+Rosario Bléfari | AR | f | Estaciones (2004)
+
+## Rock chilien | 1964-2025 | De la nueva ola et du psychédélisme de Los Jaivas et Aguaturbia au rock des années 80-90 et à la scène indépendante de Santiago.
+@Los Prisioneros
+Los Tres | CL | m | Los Tres (1991); La espada & la pared (1995); Fome (1997)
+La Ley | CL | m | Doble opuesto (1991); Invisible (1995)
+Lucybell | CL | m | Peces (1995); Viajar (1996)
+Los Bunkers | CL | m | La culpa (2003); Vida de perros (2005)
+Aguaturbia | CL | fx | Aguaturbia (1969)
+Congreso | CL | m | Terra incógnita (1975); Para los arqueólogos del futuro (1989)
+Los Vidrios Quebrados | CL | m | Fictions (1967)
+Los Mac's | CL | m | Kaleidoscope Men (1967)
+Los Jockers | CL | m | En la onda de los Jockers (1967)
+Blops | CL | m | Blops (1970)
+Congregación | CL | m | Viene... (1972)
+Supersordo | CL | m | Supersórdido (1992)
+Electrodomésticos | CL | fx | ¡Viva Chile! (1986); Carrera de éxitos (1987)
+Emociones Clandestinas | CL | m | Abajo en la costanera (1987)
+De Kiruza | CL | | De Kiruza (1988)
+Fulano | CL | fx | En el bunker (1989)
+Fiskales Ad-Hok | CL | m | Traga (1995); Fiesta (1998)
+Chancho en Piedra | CL | m | Peor es mascar lauchas (1995); Ríndanse terrícolas (1998)
+Los Tetas | CL | m | Mama Funk (1995)
+Pánico (CL) | CL | fx | Pornostar (1995)
+La Floripondio | CL | m | Antotahuayoprensao (1997)
+Joe Vasconcellos | CL | m | Toque (1995); Vivo (1999)
+Weichafe | CL | | Weichafe (2002)
+Petinellis | CL | m | Petinellis (2002)
+Mecánica Popular | CL | m | Fatamorgana (2003)
+Gepe | CL | m | Gepinto (2005)
+Javiera Mena | CL | f | Esquemas juveniles (2006)
+Camila Moreno | CL | f | Panal (2012)
+Ases Falsos | CL | m | Juventud americana (2012)
+Cómo Asesinar a Felipes | CL | m | Comenzará de nuevo (2012)
+
+## Rock latino & chicano | 1966-1995 | Rock et rythmes latins de la côte Ouest américaine.
+War | US |
+Santana | US | fx | Abraxas (1970); Santana (1969); Santana III (1971)
+Los Lobos | US | m | How Will the Wolf Survive? (1984); Kiko (1992)
+Malo | US | m | Malo (1972)
+El Chicano | US | fx | Viva Tirado (1970)
+Ritchie Valens | US | | Ritchie Valens (1959)
+Ozomatli | US | m | Ozomatli (1998); Embrace the Chaos (2001); Street Signs (2004)
+
+## Flamenco & nuevo flamenco | 1960-2025 | Cante jondo, guitare virtuose et fusions modernes.
+@Rosalía
+Camarón de la Isla | ES | | La leyenda del tiempo (1979); Soy gitano (1989)
+Paco de Lucía | ES | | Fuente y caudal (1973); Almoraima (1976); Entre dos aguas (1981, compil)
+Enrique Morente | ES | | Omega (1996)
+Lole y Manuel | ES | fx | Nuevo día (1975)
+Estrella Morente | ES | f | Mi cante y un poema (2001)
+Niña Pastori | ES | f | Entre dos puertos (1996)
+Ketama | ES | m | Ketama (1985)
+La Niña de los Peines | ES | f | Pastora Pavón (1996, compil)
+Buika | ES | f | Niña de fuego (2008)
+Silvia Pérez Cruz | ES | f | 11 de novembre (2012); Granada (2014)
+Rodrigo y Gabriela | MX | fx | Rodrigo y Gabriela (2006); 11:11 (2009); Area 52 (2012) [groupe] > Paco de Lucía
+Veneno | ES | m | Veneno (1977) [groupe]
+Kiko Veneno | ES | m | Échate un cantecito (1992) > Veneno
+Las Grecas | ES | f | Gipsy Rock (1974)
+Los Chichos | ES | m | Ni más ni menos (1974)
+Rocío Márquez | ES | f | Tercer cielo (2022)
+
+## Reggaeton & urbano latino | 2000-2025 | Le dembow portoricain devenu la pop la plus écoutée au monde.
+Daddy Yankee | PR | | Barrio fino (2004)
+Bad Bunny | PR | | Un verano sin ti (2022); X 100pre (2018); YHLQMDLG (2020)
+J Balvin | CO | | Energía (2016); Vibras (2018)
+Don Omar | PR | | The Last Don (2003); King of Kings (2006)
+Tego Calderón | PR | | El Abayarde (2002)
+Wisin & Yandel | PR | m | Pa'l mundo (2005)
+Ivy Queen | PR | f | Diva (2003); The Original Rude Girl (1998)
+Karol G | CO | f | Mañana será bonito (2023); KG0516 (2021)
+Calle 13 | PR | fx | Entren los que quieran (2010); Residente o visitante (2007)
+Young Miko | PR | f | Att. (2024)
+Rauw Alejandro | PR | | Vice Versa (2021); Saturno (2022)
+Feid | CO | | Mor, No Le Temas a la Oscuridad (2023)
+Villano Antillano | PR | nb | La sustancia X (2022, EP)
+Rosalía | ES | f | Motomami (2022); El mal querer (2018); Los Ángeles (2017)
+Tainy | PR |  | * solo
+Residente | PR | | Residente (2017); Las Letras Ya No Importan (2024) > Calle 13
+Becky G | US | f | Esquemas (2022)

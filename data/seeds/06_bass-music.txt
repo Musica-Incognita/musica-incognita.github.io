@@ -1,0 +1,108 @@
+# Bass music : sous-genres et artistes (format : docs/donnees.md, « Format des seeds »).
+
+# FAMILY Bass music
+
+## UK garage & 2-step | 1997-2003 | Rythmiques syncopées, basses chaleureuses, voix R&B pitchées : le son des raves londoniennes de la fin des 90s.
+MJ Cole | GB | | Sincere (2000)
+Artful Dodger | GB | m | It's All About the Stragglers (2000)
+Craig David | GB | | Born to Do It (2000)
+So Solid Crew | GB | fx | They Don't Know (2001)
+Todd Edwards | US | | Prima Edizione (2002, compil)
+Ms. Dynamite | GB | f | A Little Deeper (2002)
+Wookie | GB | | Wookie (2000)
+Sweet Female Attitude | GB | f | Flowers (2000, single)
+Shanks & Bigfoot | GB | m | Swings and Roundabouts (2000)
+Sunship | GB | | Is This Love? (1999, single)
+Oxide & Neutrino | GB | m | Execute (2001)
+El-B | GB | | Locked On: El-B Presents (2004, compil)
+The Streets | GB |  | * groupe
+
+## Grime | 2002-2025 | Né à Bow, East London : 140 BPM, synthés glacials, MCs à la diction rapide.
+Dizzee Rascal | GB | | Boy in da Corner (2003); Showtime (2004); Tongue n' Cheek (2009)
+Wiley | GB | | Treddin' on Thin Ice (2004); Playtime Is Over (2007)
+Kano | GB | | Home Sweet Home (2005); Made in the Manor (2016); Hoodies All Summer (2019)
+Skepta | GB | | Konnichiwa (2016); Ignorance Is Bliss (2019)
+Stormzy | GB | | Gang Signs & Prayer (2017); Heavy Is the Head (2019); This Is What I Mean (2022)
+JME | GB | | Integrity> (2015); Grime MC (2019)
+Ghetts | GB | | Conflict of Interest (2021); Ghetto Gospel: The New Testament (2018)
+Lady Leshurr | GB | f | Queen's Speech (2016, EP)
+Shystie | GB | f | Diamond in the Dirt (2004)
+D Double E | GB | | Jackuum! (2018)
+Flowdan | GB | | Full Mood (2025, EP)
+Little Simz | GB | f |
+
+## Dubstep | 2004-2012 | Croydon : sub-basses physiques, 140 BPM en halftime, espace et influence dub.
+Burial | GB | | Untrue (2007); Burial (2006); Antidawn (2022, EP)
+Skream | GB | | Skream! (2006); Outside the Box (2010)
+Benga | GB | | Diary of an Afro Warrior (2008); Newstep (2006)
+Mala | GB | | Mala in Cuba (2012); Return II Space (2011, EP)
+Kode9 & the Spaceape | GB | m | Memories of the Future (2006); Black Sun (2011)
+Loefah | GB | | Mud (2005, single)
+Coki | GB | | Spongebob (2008, single)
+Joker | GB | | The Vision (2011)
+Ikonika | GB | f | Contact, Love, Want, Have (2010); Aerotropolis (2013)
+Distance | GB | | My Demons (2007)
+Digital Mystikz | GB | m | Return II Space (2011, EP)
+Mary Anne Hobbs | GB | f | Warrior Queen (2007, compil)
+
+## Brostep & dubstep américain | 2009-2016 | Le dubstep version stade : wobbles agressifs, drops métalliques.
+@Skrillex
+Rusko | GB | m | O.M.G.! (2010)
+Excision | CA | | X Rated (2011)
+Flux Pavilion | GB | | Tesla (2015)
+Zomboy | GB | | The Outbreak (2011, EP)
+Nero | GB | fx | Welcome Reality (2011); Between II Worlds (2015)
+Rezz | CA | f | Mass Manipulation (2017); Certain Kind of Magic (2018)
+Virtual Riot | DE | | Simulation (2019)
+
+## Future bass | 2012-2020 | Accords de synthés modulés, voix découpées et basses gonflées : l'électro mélodique des années 2010.
+Flume | AU | | Flume (2012); Skin (2016)
+Porter Robinson | US | | Worlds (2014)
+San Holo | NL | | Album1 (2018)
+Cashmere Cat | NO | | 9 (2019)
+Louis the Child | US | m | Here for Now (2020)
+
+## Post-dubstep & future garage | 2009-2016 | Le dubstep devenu introspectif : voix soul découpées, silences, émotion.
+@Jamie xx
+@Burial
+James Blake | GB | | James Blake (2011); Overgrown (2013); Assume Form (2019)
+Mount Kimbie | GB | m | Crooks & Lovers (2010); Cold Spring Fault Less Youth (2013); Love What Survives (2017)
+SBTRKT | GB | | SBTRKT (2011)
+Joy Orbison | GB | | Still Slipping Vol. 1 (2021)
+Jessie Ware | GB | f | Devotion (2012); What's Your Pleasure? (2020); That! Feels Good! (2023)
+Sampha | GB | | Process (2017); Lahai (2023)
+Disclosure | GB | m | Settle (2013); Caracal (2015)
+FKA twigs | GB | f | LP1 (2014); Magdalene (2019); Eusexua (2025)
+
+## UK funky & bassline | 2006-2012 | Percussions afro-house et basses saturées : les clubs de Sheffield et Londres.
+T2 | GB | | Heartbroken (2007, single)
+H "Two" O | GB | m | What's It Gonna Be (2008, single)
+Crazy Cousinz | GB | m | Bongo Jam (2008, single)
+Roska | GB | | Rinse:12 (2010, compil)
+Cooly G | GB | f | Playin' Me (2012)
+Flava D | GB | f | Hold On (2016, EP)
+Funky Dee | GB | m | Are You Ready (2009, single)
+
+## Footwork & juke | 2008-2018 | Le son de Chicago à 160 BPM : syncopes vertigineuses, battles de danse.
+DJ Rashad | US | | Double Cup (2013); I Don't Give a Fuck (2013, EP)
+RP Boo | US | | Legacy (2013); Fingers, Bank Pads & Shoe Prints (2015)
+Traxman | US | | Da Mind of Traxman (2012)
+DJ Spinn | US | | Spinn Mode (2014)
+Jlin | US | f | Dark Energy (2015); Black Origami (2017); Akoma (2024)
+DJ Paypal | US | | Sold Out (2015)
+DJ Nate | US | | Da Trak Genious (2010)
+Jana Rush | US | f | Painful Enlightenment (2021)
+
+## Bass music globale | 2005-2025 | Club music hybride : baile funk, kuduro, cumbia digitale, gqom, sons du Sud global.
+@Kode9 & the Spaceape
+@DJ Lag
+@M.I.A.
+Buraka Som Sistema | PT | fx | Black Diamond (2008)
+Major Lazer | US | m | Guns Don't Kill People... Lazers Do (2009); Peace Is the Mission (2015)
+Nídia | PT | f | Nídia é má, Nídia é fudida (2017)
+DJ Marfox | PT | m | Lucky Punch (2016, EP)
+Fatima Al Qadiri | KW | f | Asiatisch (2014); Genre-Specific Xperience (2011, EP)
+Nicola Cruz | EC | | Prender el alma (2015)
+DJ Lycox | PT | | Sonhos & Pesadelos (2017)
+Gaika | GB | | Basic Volume (2018)
+DJ /rupture | US |  | * solo

@@ -8,6 +8,7 @@ l'interface, voir [design-system/](design-system/) ; pour l'usage du site, le [R
 - [Chaîne de fabrication](#chaîne-de-fabrication)
 - [Sources](#sources)
 - [Format des seeds](#format-des-seeds)
+- [Origine des artistes](#origine-des-artistes)
 - [Conventions](#conventions)
 - [Fichiers complémentaires](#fichiers-complémentaires)
 - [Règles d'affichage](#règles-daffichage)
@@ -71,9 +72,9 @@ MusicBrainz ──────┴─ enrich.py ─→ data/cache/*.json, raw/*.j
 | Wikipédia, *List of best-selling albums* | Badge « Meilleures ventes » et classement agrégé (comme un classement généraliste) |
 | [gueuleuses.com](https://gueuleuses.com/) | Groupes metal et punk à chanteuses au chant saturé (sélection des plus connus) |
 | Catégories Wikipédia, MusicBrainz | Artistes non binaires (code `nb`) |
-| Classements nationaux (2026-12) : Rolling Stone Deutschland, Argentina, Brasil, Japan et Italia ; El País (top 10) ; Kyunghyang Shinmun & Gaseum Network (Corée) ; Afisha Daily (espace post-soviétique) | Repérage des artistes absents dans les scènes non anglophones (`27_classements_nationaux.txt`, sources en tête du fichier). Pas de badge ni de place dans le classement agrégé |
-| Classements nationaux, seconde série (2026-12) : 台灣流行音樂200最佳專輯 (Taïwan) ; Rolling Stone Indonesia ; Rolling Stone Chile et Nación Rock ; Rolling Stone en Español (Colombie) ; Hürriyet Kelebek (Turquie) ; Telex et HVG (Hongrie) ; Lust for Life (Pays-Bas) ; Espreso (Ukraine) ; Mr & Mrs 55 et Film Companion (Bollywood) ; à défaut, classements par pays de BestEverAlbums, complétés par une sélection éditoriale | Idem pour vingt autres langues (`29_classements_nationaux_2.txt`, sources en tête du fichier) |
-| Artistes femmes et non binaires (2026-12) : DigitalDreamDoor (200 Best Albums by Female Artists) ; The FADER (150 More Great Albums Made by Women) ; Autostraddle, WhatCulture et Stacker (artistes queer, trans et non binaires) ; LatFem et Ruidosa ; Billboard (50 Best Female Latin Pop Artists) | Artistes absentes de la base (`30_artistes_femmes_non_binaires.txt`, sources en tête du fichier) |
+| Classements nationaux (2026-12) : Rolling Stone Deutschland, Argentina, Brasil, Japan et Italia ; El País (top 10) ; Kyunghyang Shinmun & Gaseum Network (Corée) ; Afisha Daily (espace post-soviétique) | Repérage des artistes absents dans les scènes non anglophones (sources : [Origine des artistes](#origine-des-artistes)). Pas de badge ni de place dans le classement agrégé |
+| Classements nationaux, seconde série (2026-12) : 台灣流行音樂200最佳專輯 (Taïwan) ; Rolling Stone Indonesia ; Rolling Stone Chile et Nación Rock ; Rolling Stone en Español (Colombie) ; Hürriyet Kelebek (Turquie) ; Telex et HVG (Hongrie) ; Lust for Life (Pays-Bas) ; Espreso (Ukraine) ; Mr & Mrs 55 et Film Companion (Bollywood) ; à défaut, classements par pays de BestEverAlbums, complétés par une sélection éditoriale | Idem pour vingt autres langues |
+| Artistes femmes et non binaires (2026-12) : DigitalDreamDoor (200 Best Albums by Female Artists) ; The FADER (150 More Great Albums Made by Women) ; Autostraddle, WhatCulture et Stacker (artistes queer, trans et non binaires) ; LatFem et Ruidosa ; Billboard (50 Best Female Latin Pop Artists) | Artistes absentes de la base |
 
 Seuls l'artiste, le titre, l'année et la position sont repris des classements. La source est citée sur chaque badge
 et, avec un lien vers chaque liste (`CHART_URL` dans `build.py`), sur la page « À propos » du site.
@@ -82,7 +83,10 @@ RateYourMusic n'a pas pu être utilisé : le site bloque tout accès automatisé
 
 ## Format des seeds
 
-Les fichiers `data/seeds/*.txt` sont lus dans l'ordre alphabétique. Exemple :
+Un fichier par famille, `data/seeds/NN_<famille>.txt` (`01_rock.txt` … `21_musique-classique.txt`), dans l'ordre des
+familles ; `00_familles.txt` fixe cet ordre (place à l'accueil, couleur). Les fichiers sont lus dans l'ordre alphabétique.
+L'ordre des blocs `##` d'un fichier est celui des sous-genres de la famille sur le site (par filiation et par époque),
+l'ordre des lignes d'un bloc celui de ses artistes (définitions et références `@` mêlées). Exemple :
 
 ```
 # FAMILY Drum & bass
@@ -102,8 +106,6 @@ LTJ Bukem
 | `Artiste \| pays \| composition \| albums > proches` | Définit un artiste dans le sous-genre courant |
 | `@Artiste` ou `Artiste` seul | Ajoute un artiste déjà défini ailleurs au sous-genre courant |
 | `@Artiste : Album` | Idem, en précisant l'album à mettre en avant dans ce sous-genre |
-| `# MOVE identifiant -> Famille` | Range un sous-genre dans une autre famille (option : `\| après identifiant`) ; son identifiant et son adresse ne changent pas |
-| `# ORDER Famille : id id …` | Fixe l'ordre des sous-genres d'une famille |
 | `# autre chose` | Commentaire |
 
 Champs d'une ligne d'artiste :
@@ -127,7 +129,9 @@ deux fois est signalé, la seconde ligne devient une simple référence. Un arti
 « and », article « The ») est aussi signalé : garder une ligne, passer les autres en référence `@Artiste`, et ajouter
 l'adresse de la fiche disparue à `ROUTE_ALIASES` (`build.py`).
 
-`data/seeds/00_familles.txt` fixe l'ordre des familles (place à l'accueil et couleur) et contient les `# MOVE`.
+Un artiste se définit une seule fois, dans le sous-genre principal (le premier de sa fiche) ; ses autres sous-genres le
+citent par `@Artiste`, dans leur propre famille. Les anciennes directives `# MOVE` et `# ORDER` sont retirées (2026-12) :
+`build-warnings.txt` les signale.
 
 ## Conventions
 
@@ -147,11 +151,30 @@ l'adresse de la fiche disparue à `ROUTE_ALIASES` (`build.py`).
   Un groupe dont on sait qu'il compte au moins une femme et un homme est `fx`. Une femme trans est codée `f`, un
   homme trans `m`. On classe l'artiste, pas le personnage : un groupe virtuel selon ses membres réels
   (Gorillaz), une artiste de drag selon son propre genre (Verka Serduchka, Big Freedia).
-- **Artistes ajoutés depuis les classements** : `data/seeds/12_classements.txt` et `13_classements_metal_hiphop.txt`
-  (albums `* solo` / `* groupe`), rangés dans des sous-genres existants si possible.
+- **Artistes ajoutés depuis les classements** : albums `* solo` / `* groupe`, rangés dans des sous-genres existants si
+  possible.
 - **Traductions** : tout nouveau sous-genre, famille ou classement a sa traduction dans chaque `data/i18n/<code>.json`
   (aujourd'hui `en.json` ; langues : `docs/langues.md`).
 - **Seeds en français** (noms des sous-genres, descriptions) ; l'anglais vient de `en.json`.
+
+## Origine des artistes
+
+Les seeds ont d'abord été écrits par vagues d'ajouts, un fichier par vague ; ils sont regroupés par famille
+depuis 2026-12 (l'historique reste dans git). Vagues successives :
+
+- **Base initiale** : dix fichiers de genres (rock, metal, électronique, drum & bass et UK bass, hip-hop, soul jazz blues, folk country pop, francophone, monde, expérimental et classique).
+- **Itération 2** : trous révélés par la comparaison avec les classements Rolling Stone 500 et Pitchfork, et grands noms oubliés.
+- **Classements de la critique** : artistes des classements absents de la base, généralistes puis metal et hip-hop (Rolling Stone, Metal Hammer) ; albums `*` repris des classements.
+- **Gueuleuses, artistes trans, ventes** : groupes metal et punk à chanteuses au chant saturé (répertoire gueuleuses.com), artistes trans et non binaires, artistes des meilleures ventes d'albums (Wikipédia).
+- **Ajouts demandés** : artistes absents signalés par l'utilisateur.
+- **Grammys** : lauréat de l'album de l'année, ou au moins deux Grammys du meilleur album, ou deux nominations à l'album de l'année.
+- **Pays** : un artiste (le plus connu à l'international) pour chaque pays absent de la base.
+- **Scènes manquantes** : passe sur le metal, musiques d'Europe, rap hors de France et des États-Unis, puis toutes les familles ; scènes repérées dans la classification de RateYourMusic (consultée à la main : le site bloque l'accès automatisé).
+- **Musique classique** : de la musique médiévale au modernisme du XXe siècle.
+- **Classements nationaux (2026-12)** : artistes absents de la base, relevés dans des classements d'albums publiés en allemand, espagnol, portugais, japonais, coréen, italien et russe, pour réduire le biais des sources anglophones et francophones. Sources : Rolling Stone Deutschland (Die 50 besten deutschen Alben, 2010), Rolling Stone Argentina (Los 100 mejores discos del rock nacional, 2013), El País (Los 50 mejores discos españoles del último medio siglo, 2025, top 10), Rolling Stone Brasil (Os 100 maiores discos da música brasileira, 2007), Rolling Stone Japan (100 Greatest Japanese Rock Albums, 2007), Kyunghyang Shinmun & Gaseum Network (한국대중음악 100대 명반, 2007), Rolling Stone Italia (I 100 dischi italiani più belli di sempre, 2012), Afisha Daily (100 лучших постсоветских альбомов, 2022). Albums : ceux de ces classements.
+- **Classements nationaux, seconde série (2026-12)** : artistes absents de la base, relevés dans des classements d'albums en chinois, indonésien, espagnol, arabe, turc, polonais, persan, thaï, vietnamien, suédois, norvégien, néerlandais, flamand, grec, ukrainien, danois, hindi, tchèque, hongrois et roumain. Sources : 台灣流行音樂200最佳專輯 (1975-1992, Taïwan), Rolling Stone Indonesia (150 Album Indonesia Terbaik, 2007), Rolling Stone Chile (Los 50 mejores discos chilenos, 2008), Nación Rock (51 mejores discos de rock chileno, 2016), Rolling Stone en Español (50 grandes álbumes colombianos del siglo XXI), Hürriyet Kelebek (Türkiye'nin en iyi 100 albümü), Telex (A 100 legfontosabb magyar lemez, 2026) et HVG (Minden idők legjobb magyar lemezei, 2014), Lust for Life (Holland Troef, 2018), Espreso (30 альбомів України, 2021), Mr & Mrs 55 (Top 30 classic Bollywood soundtracks) et Film Companion (albums de la décennie 2010) ; à défaut de classement critique national accessible (Suède, Norvège, Danemark, Belgique, Pologne, République tchèque, Roumanie, Grèce, Mexique, Espagne, Égypte, Liban, Maroc, Tunisie, Syrie, Irak, Iran, Inde, Thaïlande, Viêt Nam) : classements par pays de BestEverAlbums, complétés par une sélection éditoriale des artistes majeurs de ces scènes. Albums : ceux des classements quand ils en donnent un.
+- **Artistes femmes et non binaires (2026-12)** : artistes absentes de la base, relevées dans des classements consacrés aux femmes et aux artistes queer, trans et non binaires. Sources : DigitalDreamDoor (200 Best Albums by Female Artists, 2025), The FADER (150 More Great Albums Made by Women, 2017), Autostraddle (50 best albums of the 2010s by queer and trans musicians), WhatCulture (10 transgender and non-binary musicians), Stacker (50 best albums by LGBTQ musicians), LatFem et Ruidosa (encuesta de discos de artistas latinoamericanas, 2021), Billboard (50 Best Female Latin Pop Artists of All Time, 2025). Aucun classement critique en français n'a été trouvé. NPR (Turning the Tables) et Rolling Stone (Women Who Rock) refusent l'accès automatisé : non consultés. Albums : ceux des classements quand ils en donnent un.
+- **Classements de genre et nationaux, troisième série (2026-12-11)** : artistes absents de la base, cités par Rolling Stone Indonesia (150 Album Indonesia Terbaik, 2007), Rolling Stone Brasil (2007), Rolling Stone (50 Best Latin-American Rock Albums, 2023 ; 100 Greatest Country Albums, 2022), Jazzwise (100 Jazz Albums That Shook the World, 2006), MOJO (50 Greatest Reggae Albums, 2023), Pitchfork (50 Best IDM Albums, 2017 ; 50 Best Ambient Albums, 2016) et Thump (99 Greatest Dance Albums, 2015). Albums : ceux des classements. Composition : femmes d'après MusicBrainz, hommes déduits de MusicBrainz au build ; groupes non vérifiés.
 
 ## Fichiers complémentaires
 
@@ -176,7 +199,8 @@ l'adresse de la fiche disparue à `ROUTE_ALIASES` (`build.py`).
   Les albums du classement agrégé sont toujours affichés, même au-delà de 5 (jusqu'à 9 pour Bob Dylan depuis le classement à 1 000 albums) : chaque
   ligne du classement mène à une fiche qui cite l'album, et les filtres d'album du classement s'appuient sur la fiche.
 - **Artistes proches** : liens éditoriaux (`> proches`), puis même scène.
-- **Ordre des artistes** d'un sous-genre ou d'une famille : ordre éditorial (ordre de définition dans les seeds).
+- **Ordre des artistes** d'un sous-genre : ordre de ses lignes dans les seeds. Ailleurs (famille, recherche, carte,
+  artistes proches à égalité) : ordre de définition dans les seeds, famille par famille.
 
 ## Classement agrégé
 
@@ -220,7 +244,7 @@ adresse, rendu comparé au dernier commit).
 
 **Ajouter un sous-genre**
 
-1. `## Nom | époque | description` sous la bonne `# FAMILY`, suivi de ses artistes.
+1. `## Nom | époque | description` dans le fichier de sa famille, à sa place parmi les autres blocs, suivi de ses artistes.
 2. Sa traduction dans `data/i18n/en.json` (`"subgenres": {"identifiant": ["Name", "Description."]}`).
 3. `python3 scripts/make.py site` : `build-warnings.txt` signale une traduction manquante.
 
@@ -231,8 +255,8 @@ pour que les liens déjà partagés fonctionnent. `check.py` vérifie que chaque
 
 **Changer un sous-genre de famille**
 
-Ajouter `# MOVE identifiant -> Nom de la famille` (option `| après identifiant`) en fin de
-`data/seeds/00_familles.txt`. L'adresse du sous-genre ne change pas.
+Déplacer son bloc `##` (avec ses lignes) à sa place dans le fichier de l'autre famille. L'adresse du sous-genre ne
+change pas (elle vient de son nom).
 
 **Ajouter un classement**
 

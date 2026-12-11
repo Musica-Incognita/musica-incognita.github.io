@@ -1,0 +1,199 @@
+# Afrique : sous-genres et artistes (format : docs/donnees.md, « Format des seeds »).
+
+# FAMILY Afrique
+
+## Highlife & jùjú | 1955-1990 | Guitares joyeuses et cuivres du Ghana, polyrythmies yoruba du Nigeria.
+E.T. Mensah | GH | | All for You (1986, compil)
+Prince Nico Mbarga | NG | | Sweet Mother (1976)
+King Sunny Adé | NG | | Juju Music (1982); Synchro System (1983)
+Ebenezer Obey | NG | | Juju Jubilee (1985)
+Osibisa | GH | m | Osibisa (1971); Woyaya (1971)
+Oriental Brothers | NG | m | Murtala Muhammed (1976)
+Victor Olaiya | NG | | Highlife Reign (1965)
+Amakye Dede | GH | | Iron Boy (1988)
+Gyedu-Blay Ambolley | GH | | Simigwa (1975)
+Christy Essien-Igbokwe | NG | f | Freedom (1977)
+Lijadu Sisters | NG | f | Danger (1976); Horizon Unlimited (1979)
+Bella Bellow | TG | f | Album Souvenir (1977, compil)
+
+## Afrobeat | 1970-1985 | Fela Kuti fusionne highlife, funk et jazz : grooves fleuves et charge politique.
+Fela Kuti | NG | | Zombie (1976); Expensive Shit (1975); Gentleman (1973)
+Tony Allen | NG | | Jealousy (1975); Progress (1977); Film of Life (2014)
+Ebo Taylor | GH | | Love and Death (2010); Conflict (1980)
+William Onyeabor | NG | | Atomic Bomb (1978); Who Is William Onyeabor? (2013, compil)
+Femi Kuti | NG | | Shoki Shoki (1998); Fight to Win (2001)
+Antibalas | US | | Talkatif (2002); Security (2007)
+Pat Thomas | GH | | Pat Thomas & Kwashibu Area Band (2015)
+Orlando Julius | NG | | Super Afro Soul (1966)
+Seun Kuti | NG | | Many Things (2008)
+Geraldo Pino | SL | m | Heavy Heavy Heavy (1970)
+Angélique Kidjo | BJ | f | Logozo (1991); Oremi (1998); Mother Nature (2021)
+
+## Afrobeats | 2010-2025 | La pop nigériane et ghanéenne devenue phénomène mondial.
+Burna Boy | NG | | African Giant (2019); Twice as Tall (2020); Love, Damini (2022)
+Wizkid | NG | | Made in Lagos (2020); Ayo (2014)
+Davido | NG | | A Good Time (2019); Timeless (2023)
+Tems | NG | f | Born in the Wild (2024); If Orange Was a Place (2021, EP)
+Ayra Starr | NG | f | 19 & Dangerous (2021); The Year I Turned 21 (2024)
+Tiwa Savage | NG | f | Celia (2020); Once Upon a Time (2013)
+Rema | NG | | Rave & Roses (2022); HEIS (2024)
+Asake | NG | | Mr. Money with the Vibe (2022); Work of Art (2023)
+Yemi Alade | NG | f | King of Queens (2014); Woman of Steel (2019)
+Simi | NG | f | Omo Charlie Champagne Vol. 1 (2019)
+Black Sherif | GH | | The Villain I Never Was (2022)
+Amaarae | GH | f | The Angel You Don't Know (2020); Fountain Baby (2023)
+
+## Zamrock & afro-rock 70s | 1971-1976 | Le rock psychédélique de Zambie et du Nigeria : fuzz, wah-wah et rythmes africains.
+@Osibisa
+Blo | NG | m | Chapter One (1973)
+Ofege | NG | m | Try and Love (1973)
+WITCH | ZM | m | Lazy Bones!! (1975)
+Amanaz | ZM | m | Africa (1975)
+Rikki Ililonga | ZM | m | Dark Sunrise (1975)
+Ngozi Family | ZM | m | Day of Judgement (1976)
+
+## Musique mandingue & malienne | 1970-2025 | Kora, n'goni et griottes : l'Afrique de l'Ouest mandingue.
+Salif Keita | ML | | Soro (1987); Moffou (2002); Folon (1995)
+Oumou Sangaré | ML | f | Moussolou (1989); Seya (2009); Mogoya (2017)
+Toumani Diabaté | ML | | Kaira (1988); In the Heart of the Moon (2005); The Mandé Variations (2008)
+Amadou & Mariam | ML | fx | Dimanche à Bamako (2004); Welcome to Mali (2008)
+Rokia Traoré | ML | f | Bowmboï (2003); Tchamantché (2008); Wanita (2000)
+Fatoumata Diawara | ML | f | Fatou (2011); Fenfo (2018)
+Ali Farka Touré | ML | | Talking Timbuktu (1994); Niafunké (1999); Savane (2006)
+Boubacar Traoré | ML | | Kar Kar (1992)
+Bassekou Kouyaté | ML | | Segu Blue (2007)
+Mory Kanté | GN | | Akwaba Beach (1987)
+Les Ambassadeurs | ML | m | Les Ambassadeurs internationaux featuring Salif Keita (1980, compil)
+Nahawa Doumbia | ML | f | Didadi (1988)
+Sona Jobarteh | GM | f | Badinyaa Kumoo (2022); Fasiya (2011)
+Bembeya Jazz National | GN | m | Regard sur le passé (1969)
+Kandia Kouyaté | ML | f | Kita Kan (1999)
+Ballaké Sissoko | ML | | Chamber Music (2009)
+Victor Démé | BF | | Victor Démé (2008)
+
+## Musique sénégalaise (mbalax & co) | 1970-2025 | Sabar, guitares cubaines et voix de griots : Dakar.
+Youssou N'Dour | SN | | Immigrés (1984); The Lion (1989); Egypt (2004)
+Orchestra Baobab | SN | m | Pirates Choice (1982); Specialist in All Styles (2002)
+Baaba Maal | SN | | Djam Leelii (1989); Firin' in Fouta (1994)
+Ismaël Lô | SN | | Iso (1994)
+Star Band de Dakar | SN | m | Psicodelia Afro-Cubana de Senegal (2003, compil)
+Coumba Gawlo | SN | f | Yo Malé (1998)
+Aby Ngana Diop | SN | f | Liital (1994)
+Cheikh Lô | SN | | Ne La Thiass (1996)
+
+## Blues touareg & désert | 1990-2025 | Guitares hypnotiques du Sahara : le « assouf » des Kel Tamasheq.
+@Ali Farka Touré
+Tinariwen | ML | m | Aman Iman: Water Is Life (2007); Amassakoul (2004); Tassili (2011)
+Bombino | NE | | Agadez (2011); Nomad (2013); Azel (2016)
+Mdou Moctar | NE | | Afrique Victime (2021); Ilana (The Creator) (2019); Funeral for Justice (2024)
+Tamikrest | ML | m | Chatma (2013); Adagh (2010)
+Les Filles de Illighadad | NE | fx | Eghass Malan (2016); At Pioneer Works (2019, live)
+Songhoy Blues | ML | m | Music in Exile (2015)
+Group Doueh | EH | fx | Guitar Music from the Western Sahara (2007)
+Etran de L'Aïr | NE | m | Agadez (2022)
+Mariem Hassan | EH | f | Deseos (2005)
+Noura Mint Seymali | MR | f | Tzenni (2014); Arbina (2016)
+
+## Rumba congolaise & soukous | 1955-2000 | Guitares cristallines et danses du Congo : la musique qui a fait danser l'Afrique.
+Franco & TPOK Jazz | CD | fx | Francophonic (2008, compil); Mario (1985)
+Tabu Ley Rochereau | CD | | Muzina (1984)
+Papa Wemba | CD | | Emotion (1995); Le Voyageur (1992)
+Koffi Olomidé | CD | | Loi (1997); Noblesse oblige (1993)
+M'bilia Bel | CD | f | Faux pas (1984)
+Kanda Bongo Man | CD | | Kwassa Kwassa (1989)
+Zaïko Langa Langa | CD | m | Zaïko Langa Langa (1974)
+Pépé Kallé | CD | | Gigantafrique! (1990)
+Tshala Muana | CD | f | Mutuashi (1988)
+Mbongwana Star | CD | m | From Kinshasa (2015)
+Konono Nº1 | CD | m | Congotronics (2004)
+Kasai Allstars | CD | | In the 7th Moon, the Chief Turned into a Swimming Fish and Ate the Head of His Enemy by Magic (2008)
+Franklin Boukaka | CG | m | L'immortel: The 60's Rumba Revolution in Congo (2023, compil)
+
+## Makossa & Afrique centrale | 1960-2025 | Makossa et bikutsi du Cameroun, chanson gabonaise : le cœur du continent, de Douala à Libreville.
+Manu Dibango | CM | | Soul Makossa (1972); Wakafrika (1994) > Fela Kuti
+Pierre Akendengué | GA | | Nandipo (1974)
+Mounira Mitchala | TD | f | Chili Houritki (2012)
+Las Hijas del Sol | GQ | f | Kchaba (2000)
+Sam Fan Thomas | CM | | African Typic Collection (1984)
+Sally Nyolo | CM | f | Tribu (1996)
+Richard Bona | CM | | Scenes from My Life (1999)
+Blick Bassy | CM | m | Akö (2015)
+
+## Musiques lusophones d'Afrique | 1960-2025 | Semba angolais, morna du Cap-Vert, marrabenta mozambicaine, gumbé bissau-guinéen : l'Afrique qui chante en portugais et en créole.
+Cesária Évora | CV | f | Miss Perfumado (1992); Café Atlantico (1999); Voz d'Amor (2003)
+Bonga | AO | | Angola 72 (1972); Angola 74 (1974)
+Ghorwane | MZ | m | Majurugenta (1993)
+Manecas Costa | GW | | Paraíso di Gumbe (2003)
+Pedro Lima | ST | | Maguidala (1985)
+Waldemar Bastos | AO | m | Pretaluz (1997)
+Lura | CV | f | Di korpu ku alma (2004)
+Mayra Andrade | CV | f | Navega (2006)
+
+## Musiques éthiopiennes & éthio-jazz | 1965-1978 | L'âge d'or d'Addis-Abeba : gammes pentatoniques, cuivres, groove (série Éthiopiques).
+Mulatu Astatke | ET | | Mulatu of Ethiopia (1972); Éthiopiques, Vol. 4: Ethio Jazz & Musique Instrumentale (1998, compil); Mulatu Steps Ahead (2010)
+Mahmoud Ahmed | ET | | Ere Mela Mela (1975)
+Alemayehu Eshete | ET | | Éthiopiques, Vol. 9 (2001, compil)
+Tlahoun Gèssèssè | ET | | Éthiopiques, Vol. 17 (2005, compil)
+Hailu Mergia & the Walias | ET | m | Tche Belew (1977)
+Getatchew Mekurya | ET | | Éthiopiques, Vol. 14: Negus of Ethiopian Sax (2003, compil)
+Emahoy Tsegué-Maryam Guèbrou | ET | f | Éthiopiques, Vol. 21: Piano Solo (2006, compil)
+Aster Aweke | ET | f | Aster (1989); Kabu (1991)
+Hailu Mergia | ET | | Lala Belu (2018)
+
+## Afrique de l'Est, australe & océan Indien | 1960-2025 | Benga, taarab, chimurenga, valiha et groove de la Corne : du Kenya au Zimbabwe, de Djibouti à Madagascar.
+Ayub Ogada | KE | | En Mana Kuoyo (1993)
+Remmy Ongala | TZ | | Songs for the Poor Man (1989)
+Geoffrey Oryema | UG | m | Exile (1990)
+Oliver Mtukudzi | ZW | | Tuku Music (1998)
+Justin Vali | MG | | The Truth (Ny Marina) (1995)
+Groupe RTD | DJ | fx | The Dancing Devils of Djibouti (2019)
+Asmara All Stars | ER | | Eritrea's Got Soul (2010)
+Sharhabil Ahmed | SD | | The King of Sudanese Jazz (2014, compil)
+Emmanuel Jal | SS | | Warchild (2008)
+Khadja Nin | BI | f | Sambolera (1996)
+Nawal | KM | f | Kweli (2001)
+The Good Ones | RW | m | Kigali Y'Izahabu (2010)
+Malawi Mouse Boys | MW | m | He Is #1 (2012)
+Kaya | MU | | Seggae nu la mizik (1989)
+Patrick Victor | SC | | Kouler Lokal (1978)
+
+## Chimurenga & jit | 1986-1998 | La musique du Zimbabwe : guitares qui imitent la mbira, chants de libération et danse jit.
+@Oliver Mtukudzi
+Bhundu Boys | ZW | m | Shabini (1986)
+Stella Chiweshe | ZW | f | Ambuya? (1987)
+Thomas Mapfumo | ZW | m | Corruption (1989)
+
+## Musiques sud-africaines (mbaqanga, jazz, pop) | 1955-1995 | Township jazz, mbaqanga et voix légendaires.
+Miriam Makeba | ZA | f | Pata Pata (1967); The Voice of Africa (1964); Miriam Makeba (1960)
+Hugh Masekela | ZA | | Home Is Where the Music Is (1972); Hope (1994, live)
+Brenda Fassie | ZA | f | Memeza (1997); Too Late for Mama (1989)
+Mahlathini & the Mahotella Queens | ZA | fx | Thokozile (1987); Paris – Soweto (1988)
+Ladysmith Black Mambazo | ZA | m | Shaka Zulu (1987); Induku Zethu (1983)
+Abdullah Ibrahim | ZA | | Mannenberg – 'Is Where It's Happening' (1974); African Marketplace (1979)
+Juluka | ZA | m | Scatterlings (1982)
+Letta Mbulu | ZA | f | Naturally (1973); There's Music in the Air (1976)
+Busi Mhlongo | ZA | f | Urbanzulu (1999)
+Yvonne Chaka Chaka | ZA | f | I'm in Love with a DJ (1986)
+Thandiswa Mazwai | ZA | f | Zabalaza (2004)
+Morena Leraba | LS | | Fela sa Ha Mojela (2023)
+Elemotho | NA | | Beautiful World (2017)
+
+## Kwaito, gqom & afro house | 1998-2017 | La house de Johannesburg et de Durban : kwaito des townships après l'apartheid, gqom sombre et minimal, afro house.
+@Black Coffee
+@Babes Wodumo
+TKZee | ZA | m | Halloween (1998)
+Mandoza | ZA | | Nkalakatha (2000)
+Distruction Boyz | ZA | m | Gqom Is the Future (2017)
+
+## Amapiano & musiques sud-africaines actuelles | 2016-2025 | Log drums, nappes deep house, gqom : la club music de Johannesburg et Durban.
+Black Coffee | ZA |
+Kabza De Small | ZA | | I Am the King of Amapiano: Sweet & Dust (2020)
+Scorpion Kings | ZA | m | Scorpion Kings (2019)
+Focalistic | ZA | | Ghetto Gospel (2022)
+Major League DJz | ZA | m | Pianochella (2019, EP)
+Uncle Waffles | SZ | f | Red Dragon (2022, EP)
+Tyla | ZA | f | Tyla (2024)
+Kamo Mphela | ZA | f | Nkulunkulu (2021, single)
+DJ Lag | ZA | | Uhuru (2019, EP)
+Babes Wodumo | ZA | f | Gqom Queen Vol. 1 (2016)
+Sho Madjozi | ZA | f | Limpopo Champions League (2018)

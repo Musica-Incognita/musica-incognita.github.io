@@ -1,4 +1,4 @@
-# Musique classique : de la musique médiévale au modernisme du XXe siècle.
+# Musique classique : sous-genres et artistes (format : docs/donnees.md, « Format des seeds »).
 # Pour les compositeurs, l'« album » est l'œuvre, datée de sa composition ou de sa création (usage de RateYourMusic).
 
 # FAMILY Musique classique
@@ -49,6 +49,7 @@ Gustav Mahler | AT | | Symphony No. 2 "Resurrection" (1894); Das Lied von der Er
 Sergei Rachmaninoff | RU | | Piano Concerto No. 2 (1901)
 
 ## Opéra | 1816-1926 | Bel canto, drame verdien, drame wagnérien et vérisme : les grandes scènes lyriques.
+@Wolfgang Amadeus Mozart : Le nozze di Figaro
 Gioachino Rossini | IT | | Il barbiere di Siviglia (1816)
 Giuseppe Verdi | IT | | La traviata (1853); Aida (1871)
 Richard Wagner | DE | | Tristan und Isolde (1865); Der Ring des Nibelungen (1876)
@@ -56,7 +57,6 @@ Modest Mussorgsky | RU | | Boris Godunov (1874)
 Georges Bizet | FR | | Carmen (1875)
 Giacomo Puccini | IT | | La bohème (1896); Tosca (1900); Turandot (1926)
 Maria Callas | GR | f | Lucia di Lammermoor (1953)
-@Wolfgang Amadeus Mozart : Le nozze di Figaro
 
 ## Impressionnisme & musique française | 1886-1928 | Couleurs, modes anciens et timbres nouveaux : Debussy, Ravel, Fauré, Lili Boulanger.
 Camille Saint-Saëns | FR | | Le Carnaval des animaux (1886)

@@ -287,7 +287,7 @@ Après ces décisions, dans l'ordre d'intégration proposé (familles sans badge
 7. Rolling Stone, 100 albums country (2022) : **intégrée** (`RS Country`), 99 albums rattachés.
 
 Toutes pèsent 0,5. Les 203 artistes qu'elles citaient et qui manquaient à la base sont dans
-`data/seeds/31_classements_genre.txt`, rangés dans des sous-genres existants. Les crédits qui désignent un artiste
+les seeds de leur famille, rangés dans des sous-genres existants. Les crédits qui désignent un artiste
 déjà présent passent par `CHART_ARTIST_ALIASES` (« Roland Kirk », « The Maytals »…). Les albums non rattachés sont
 des compilations, ou des albums écartés de fiches déjà pleines : un artiste qui a plusieurs albums classés en affiche
 5 au plus (`MAX_ALBUMS`), ceux du classement agrégé d'abord, et un album cité par une seule liste à 0,5 passe après

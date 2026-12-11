@@ -1,3 +1,5 @@
+# Chanson & pop francophone : sous-genres et artistes (format : docs/donnees.md, « Format des seeds »).
+
 # FAMILY Chanson & pop francophone
 
 ## Chanson réaliste & music-hall | 1930-1960 | Les voix gouailleuses et tragiques du Paris d'avant et d'après-guerre.
@@ -73,8 +75,12 @@ Mass Hysteria | FR | m | Contraddiction (1999)
 Elli Medeiros | UY | f | Elli (1987)
 Les Wampas | FR | m | Les Wampas vous aiment (1990)
 Daniel Darc | FR | | Crèvecœur (2004)
+Superbus | FR | fx | Aéromusical (2002); Pop'n'Gum (2004); Wow (2006)
 
 ## Nouvelle chanson & pop francophone 2000-2025 | 2000-2025 | Stromae, Christine and the Queens, Angèle : la pop francophone qui s'exporte.
+@Melody's Echo Chamber
+@L'Impératrice
+@Aya Nakamura
 Stromae | BE | | Racine carrée (2013); Cheese (2010); Multitude (2022)
 Christine and the Queens | FR | | Chaleur humaine (2014); Chris (2018); Paranoïa, Angels, True Love (2023)
 Angèle | BE | f | Brol (2018); Nonante-Cinq (2021)
@@ -99,9 +105,6 @@ Aloïse Sauvage | FR | f | Dévorantes (2020)
 Hoshi | FR | f | Il suffit d'y croire (2018)
 Barbara Pravi | FR | f | On n'enferme pas les oiseaux (2021)
 Philippe Katerine | FR | | Robots après tout (2005); Les Créatures (1999)
-@Aya Nakamura
-@L'Impératrice
-@Melody's Echo Chamber
 
 ## Chanson québécoise | 1960-2025 | Félix Leclerc, Charlebois, Beau Dommage… et la pop québécoise actuelle.
 Félix Leclerc | CA | | L'Alouette en colère (1972)

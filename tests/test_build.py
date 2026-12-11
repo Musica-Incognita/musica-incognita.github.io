@@ -123,16 +123,20 @@ class TestParseSeeds(unittest.TestCase):
             self.assertNotIn("orphan", artists)
             self.assertTrue(any("b.txt:1" in w for w in warnings))
 
-    def test_move_and_order(self):
-        seeds = BASE + "# FAMILY Metal\n## Doom metal\nCandlemass | SE | | Epicus Doomicus Metallicus (1986)\n"
-        families = ("# MOVE glam-rock -> Metal | après doom-metal\n"
-                    "# ORDER Rock : hard-rock hard-rock\n")
-        with Seeds(a=seeds, z=families) as ((fams, subgenres, _, _), warnings):
-            F = {f["id"]: f for f in fams}
-            self.assertEqual(F["rock"]["subs"], ["hard-rock"])
-            self.assertEqual(F["metal"]["subs"], ["doom-metal", "glam-rock"])
-            self.assertEqual(next(s for s in subgenres if s["id"] == "glam-rock")["family"], "metal")
-            self.assertTrue(any("identifiant répété" in w for w in warnings))
+    def test_subgenre_order_is_line_order(self):
+        # ordre d'un sous-genre = ordre de ses lignes, références « @ » comprises, même vers un artiste défini plus loin
+        seeds = BASE + "## Glam rock\n@Suzi Quatro\nSweet | GB | m | Desolation Boulevard (1974)\n"
+        more = "# FAMILY Pop\n## Pop 70s\nSuzi Quatro | US | f | Suzi Quatro (1973)\n"
+        with Seeds(a=seeds, b=more) as ((_, subgenres, artists, _), warnings):
+            glam = next(s for s in subgenres if s["id"] == "glam-rock")
+            self.assertEqual(glam["artists"], ["the-runaways", "led-zeppelin", "suzi-quatro", "sweet"])
+            self.assertEqual(artists["suzi-quatro"]["subs"], ["pop-70s", "glam-rock"])  # sous-genre principal : sa définition
+            self.assertEqual(warnings, [])
+
+    def test_removed_directives_are_reported(self):
+        with Seeds(a=BASE, z="# MOVE glam-rock -> Metal\n# ORDER Rock : glam-rock hard-rock\n") as ((fams, _, _, _), warnings):
+            self.assertEqual(fams[0]["subs"], ["hard-rock", "glam-rock"])  # ignorées : ordre des blocs
+            self.assertEqual(sum("directive retirée" in w for w in warnings), 2)
 
 
 class TestCharts(unittest.TestCase):
