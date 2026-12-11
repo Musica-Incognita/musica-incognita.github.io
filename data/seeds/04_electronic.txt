@@ -134,7 +134,7 @@ Die Krupps | DE | m | Volle Kraft voraus! (1982); II – The Final Option (1993)
 Laibach | SI | m | Opus Dei (1987); Kapital (1992)
 Youth Code | US | fx | Youth Code (2013); A Place to Stand (2016)
 Lords of Acid | BE | fx | Lust (1991)
-Praga Khan | BE | | Twenty First Century Skizo (1996)
+Praga Khan | BE | m | Twenty First Century Skizo (1996)
 Telex | BE | m | Looking for Saint-Tropez (1979)
 
 ## Aggrotech & électro-industriel | aggrotech-electro-industrial | 1990-2003 | L'EBM rendue plus agressive : voix distordues, rythmes martiaux, nappes sombres.
@@ -287,7 +287,7 @@ Nina Kraviz | RU | f | Nina Kraviz (2012)
 Ancient Methods | DE | m | Turn Ancient Wheels (2010, EP)
 Rrose | US | | Hymn to Moisture (2019)
 Laurent Garnier | FR | | 30 (1997); Unreasonable Behaviour (2000); Shades of Grey (1994)
-Dax J | GB | | Offending Public Morality (2017, EP)
+Dax J | GB | m | Offending Public Morality (2017, EP)
 DZ'OB | UA | m | Beings for Throbbing (2018)
 
 ## Dub techno | dub-techno | 1993-2010 | Techno noyée dans l'écho et la réverb, héritée du dub jamaïcain.
@@ -388,7 +388,7 @@ Matmos | US | | * groupe
 Two Lone Swordsmen | GB | | * groupe
 Seefeel | GB | | * groupe
 Leila | GB | f | * solo
-Anthony Manning | GB | | * solo
+Anthony Manning | GB | m | * solo
 Arovane | DE | | * solo
 Blectum from Blechdom | US | | * groupe
 

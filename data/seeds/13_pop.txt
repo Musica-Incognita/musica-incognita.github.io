@@ -714,7 +714,7 @@ Chao Chuan | TW | m | Wo hen chou, keshi wo hen wenrou (1988)
 Hsueh Yueh | TW | m | Sheng lao bing si (1990)
 Chen Ming-chang | TW | m | Xiawu de yi chu xi (1990)
 Bobby Chen | TW | m | Yongji de leyuan (1988)
-Chang Hung-liang | TW | | Tuibian (1990)
+Chang Hung-liang | TW | m | Tuibian (1990)
 Huang Shu-chun | TW | | Ma bu ting ti de youshang (1988)
 New Formosa Band | TW | m | Xin baodao kangle dui (1992)
 Chen Chien-nien | TW | m | Haiyang (1999)
@@ -801,7 +801,7 @@ Andi Meriem Matalatta | ID | f | * solo
 Utha Likumahuwa | ID | | * solo
 Broery Pesolima | ID | | * solo
 January Christy | ID | f | * solo
-Dian Pramana Poetra | ID | | * solo
+Dian Pramana Poetra | ID | m | * solo
 Lemon Tree's Anno '69 | ID | | * groupe
 Discus | ID | | * groupe
 Humania | ID | | * groupe
@@ -821,8 +821,8 @@ Kubik | ID | | * groupe
 The Brandals | ID | | * groupe
 The Adams | ID | | * groupe
 Maliq & D'Essentials | ID | | * groupe
-Peterpan | ID | | * groupe
-Titi Dwijayati | ID | | * solo
+Peterpan | ID | m | * groupe
+Titi Dwijayati | ID | f | * solo
 Kahitna | ID | | * groupe
 Reza Artamevia | ID | f | * solo
 Ari Lasso | ID | | * solo
@@ -832,7 +832,7 @@ Rotor | ID | | * groupe
 Guest Band | ID | | * groupe
 Ernie Djohan | ID | f | * solo
 Waiting Room | ID | | * groupe
-Remi Sylado | ID | | * solo
+Remi Sylado | ID | m | * solo
 Potret | ID | | * groupe
 Power Metal | ID | | * groupe
 Flowers | ID | | * groupe
@@ -844,7 +844,7 @@ Cokelat | ID | | * groupe
 Endi & Adi | ID | | * groupe
 Imanez | ID | | * solo
 Melly Goeslaw | ID | f | * solo
-Oppie | ID | | * solo
+Oppie | ID | f | * solo
 The Groove | ID | | * groupe
 Tipe-X | ID | | * groupe
 Goodnight Electric | ID | | * groupe
