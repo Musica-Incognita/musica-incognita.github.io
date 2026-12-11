@@ -96,6 +96,9 @@ class Navigation(PageTest):
         # même pied de page que le site, collé au bas de l'écran (page courte)
         liens = lambda: self.page.locator(".foot-nav a").evaluate_all("l => l.map(a => a.textContent)")
         self.assertEqual(liens(), ["À propos", "Classement des albums", "Carte", "API", "GitHub"])
+        # bouton « Retour à l'accueil » : un bouton, jamais souligné comme un lien de paragraphe
+        bouton = self.page.locator("a.btn", has_text="accueil")
+        self.assertEqual(bouton.evaluate("e => getComputedStyle(e).textDecorationLine"), "none")
         bas = self.page.locator(".foot").evaluate("e => e.getBoundingClientRect().bottom + parseFloat(getComputedStyle(e.parentNode).paddingBottom)")
         self.assertAlmostEqual(bas, self.viewport["height"], delta=1)
         self.page.click('a.btn.solid[href="/"]')
