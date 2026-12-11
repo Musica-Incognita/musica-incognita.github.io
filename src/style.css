@@ -334,7 +334,7 @@ aside label.chk:has(#fRanked){margin-top:var(--s-3)}
 .ph,.hero{margin:0 calc(-1 * var(--gutter)) var(--s-6);padding:var(--s-6) var(--gutter);border-bottom:var(--bw-accent) solid var(--fc)}
 /* bandeau de page : par défaut fond de l'accueil et filet multicolore ; familles, sous-genres et artistes (.fam) : teinte
    et filet de leur famille */
-.ph{padding-top:var(--s-4);background:var(--box);border-image:var(--rainbow) 1}  /* un peu moins haut au-dessus du fil d'Ariane */
+.ph{padding-block:var(--s-4);background:var(--box);border-image:var(--rainbow) 1}  /* même marge au-dessus du fil d'Ariane et sous le titre */
 /* nom sans sous-titre (sous-genre, artiste) : pas de marge sous le titre, le bandeau garde sa marge intérieure */
 .ph>h2:last-child{margin-bottom:0}
 /* fil d'Ariane en retrait à gauche du titre : moitié de la marge latérale */
@@ -554,13 +554,13 @@ ol.al.plain li::before{content:none}
   .art{flex:1;display:grid;grid-template-columns:minmax(0,1fr) var(--info-col-w);column-gap:var(--s-7);margin:calc(-1 * var(--s-6)) calc(-1 * var(--gutter)) 0 0}
   .art-c{padding:var(--s-6) 0 var(--s-9)}
   /* le tableau remplit la colonne : ses lignes se partagent la hauteur, le filet du pied de page ferme la dernière */
-  .art-info{order:0;display:flex;flex-direction:column;padding-bottom:var(--s-5);background:var(--box);border-left:var(--bw) solid var(--line)}
+  .art-info{order:0;display:flex;flex-direction:column;background:var(--box);border-left:var(--bw) solid var(--line)}
   .art-info .infobox{flex:1;float:none;width:100%;margin:0;border:0;border-radius:0;background:none}
   .art-info .infobox caption{padding:var(--s-4) var(--s-5);border-radius:0;font-size:var(--t-lg);text-align:center}
   .art-info .infobox th{padding:var(--s-3) var(--s-2) var(--s-3) var(--s-5);vertical-align:middle}
   .art-info .infobox td{padding:var(--s-3) var(--s-5) var(--s-3) var(--s-2)}
-  /* fiche artiste sans pied de page : la colonne descend jusqu'en bas */
-  main:has(.art){padding-bottom:0}
+  /* pied collé à la colonne ; son filet ferme la dernière ligne et va jusqu'au bord droit, signature centrée comme ailleurs */
+  main:has(.art)>.foot{margin-top:0;margin-right:0;padding-right:var(--gutter)}
   .side-head{display:flex;flex:none;align-items:center;justify-content:space-between;margin:calc(-1 * var(--s-2)) calc(-1 * var(--s-3)) var(--s-3) 0}
   .side-head b{font:var(--fw-bold) var(--t-md)/var(--lh-none) var(--disp);color:var(--fg)}
   #burger .i-open,body.side-off #burger .i-close{display:none}

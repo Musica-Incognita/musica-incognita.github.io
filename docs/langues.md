@@ -15,7 +15,7 @@ données (`DATA_LANG`) sont fixées en tête de `scripts/build.py`.
 
 ## Textes de l'interface
 
-- Clés « section.nom » en anglais (`artist.where_to_start`, `filters.reset`), triées dans le fichier.
+- Clés « section.nom » en anglais (`artist.essential_albums`, `filters.reset`), triées dans le fichier.
 - Code : `T('clé')`, ou `T('clé', { nom: valeur })` pour un texte à variables `{nom}`. Les nombres passés en variable
   sont écrits au format de la langue (`1 234`, `1,234`) ; une année doit donc être passée en texte.
 - Pluriel : un objet par catégorie CLDR de la langue (`one`, `few`, `many`, `other`… ; `other` obligatoire),

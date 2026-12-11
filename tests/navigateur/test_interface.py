@@ -15,7 +15,7 @@ class Interface(PageTest):
         self.choose_lang("en")
         expect(p.locator("html")).to_have_attribute("lang", "en")
         expect(p.locator("#rank")).to_contain_text("Album ranking")
-        expect(p.locator("#main h3").first).to_have_text("Where to start")
+        expect(p.locator("#main h3").first).to_have_text("Essential albums")
         expect(p.locator("#q")).to_have_attribute("placeholder", re.compile("^Search"))
         self.assertTrue(self.same_page())
         # choix mémorisé

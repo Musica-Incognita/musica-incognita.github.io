@@ -208,7 +208,7 @@ Variantes :
 
 ### En-tête de page `.ph`
 - Créé automatiquement autour du fil d'Ariane, du `h2` et du sous-titre de chaque page (sauf l'accueil).
-- Pleine largeur (déborde de `--gutter`), marge intérieure `--s-6 --gutter` (`--s-4` au-dessus du fil d'Ariane), fil
+- Pleine largeur (déborde de `--gutter`), marge intérieure `--s-4 --gutter` (au-dessus du fil d'Ariane comme sous le titre), fil
   d'Ariane en retrait d'une demi-marge (`--gutter` / 2) à gauche du titre, filet bas `--bw-accent`.
 - Par défaut (classement, carte, à propos, API, recherche filtrée, 404) : comme le bandeau d'accueil, fond `--box` et
   filet multicolore `--rainbow`.
@@ -265,8 +265,8 @@ Variantes :
 - Fiche artiste : l'infobox remplit une colonne `.art-info` (`--info-col-w`, 380 px) à droite de `.art-c` (albums,
   proches, même scène), du filet du bandeau au pied de page, collée au bord droit : fond `--box`, filet gauche `--line`,
   sans bordure ni rayon, texte `--t-body`, légende `--t-lg` centrée, cellules en `--s-3` / `--s-5`. Le tableau
-  remplit la colonne (ses lignes se partagent la hauteur, libellés et valeurs centrés verticalement) jusqu'en bas
-  de la page, avec une marge `--s-5` sous la dernière ligne : la fiche artiste n'a pas de pied de page. Sur mobile : encadré pleine largeur au-dessus des albums
+  remplit la colonne (ses lignes se partagent la hauteur, libellés et valeurs centrés verticalement) : la dernière
+  ligne se ferme sur le filet du pied de page, qui touche la colonne (sans marge haute) et va jusqu'au bord droit. Sur mobile : encadré pleine largeur au-dessus des albums
   (`order:-1`), en `--t-body`.
 
 ## Listes d'albums numérotées `ol.al`

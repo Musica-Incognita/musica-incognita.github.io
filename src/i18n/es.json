@@ -53,6 +53,7 @@
  "artist.born": "Nacimiento",
  "artist.character": "Personaje",
  "artist.choir": "Coro",
+ "artist.essential_albums": "Álbumes imprescindibles",
  "artist.families": "Familias",
  "artist.general_information": "Información general",
  "artist.genres": "Géneros",
@@ -68,7 +69,6 @@
  "artist.show_rankings": "Mostrar las clasificaciones del álbum",
  "artist.solo_artist": "Artista en solitario",
  "artist.type": "Tipo",
- "artist.where_to_start": "Por dónde empezar",
  "artist.wikipedia": "Wikipedia",
  "charts.aggregate_ranking": "Clasificación agregada",
  "charts.matching": {

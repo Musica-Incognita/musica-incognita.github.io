@@ -774,7 +774,7 @@ function artistPage(id) {
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › <a href="#/family/${s0.family}">${esc(F[s0.family].name)}</a> › ${sLink(s0.id)} › ${esc(a.name)}</div>
   <h2>${esc(a.name)}</h2>
   <div class="art"><div class="art-c">
-  <h3>${T('artist.where_to_start')}</h3>
+  <h3>${T('artist.essential_albums')}</h3>
   <ol class="al">${start.concat(more).map(albLi).join('')}</ol>
   ${fold ? `<button class="all" id="albMore" aria-expanded="false">${T('artist.show_more_albums', { n: a.albums.length - 3 })}</button>` : ''}
   ${near.length ? `<h3>${T('artist.related_artists')}</h3>${inl(near.map(x => `${aLink(x.a)} <small title="${esc(x.why.split('').map(w => WHY()[w]).join(' + '))}">(${esc(S[x.a.subs[0]].name)})</small>`))}` : ''}
@@ -839,10 +839,9 @@ function render() {
   // pied de page : signature, puis liens gris vers les pages annexes et le dépôt, séparés par des barres
   const footL = [['#/about', T('common.about')], ['#/ranking', T('common.album_ranking')], ['#/map', T('common.map')], ['#/api', 'API']]
     .map(([u, t]) => `<a href="${u}">${t}</a>`).concat(ext(REPO, 'GitHub'));
-  // pied hors de .w : main est une colonne dont .w s'étire, le pied reste en bas d'une page courte ; pas de pied sur la
-  // fiche artiste (choix de l'utilisateur) : la colonne des informations générales descend jusqu'en bas
-  $('#main').innerHTML = '<div class="w">' + banner + html + '</div>' + (kind === 'a' && A[key] ? '' : `<footer class="foot"><div>Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div>
-  <nav class="foot-nav" aria-label="${T('page.footer')}">${footL.join('<span aria-hidden="true">|</span>')}</nav></footer>`);
+  // pied hors de .w : main est une colonne dont .w s'étire, le pied reste en bas d'une page courte
+  $('#main').innerHTML = '<div class="w">' + banner + html + `</div><footer class="foot"><div>Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div>
+  <nav class="foot-nav" aria-label="${T('page.footer')}">${footL.join('<span aria-hidden="true">|</span>')}</nav></footer>`;
   // en-tête de page (fil d'Ariane, titre, sous-titre) dans un bandeau teinté ; tableaux dans un cadre défilant
   const w = $('#main .w'), h2 = w.querySelector(':scope>h2');
   // bandeau aux couleurs de l'accueil, sauf familles, sous-genres et artistes : couleur de leur famille (.fam)

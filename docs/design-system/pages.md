@@ -47,14 +47,12 @@ Capture : [web-sous-genre.png](captures/web-sous-genre.png), [mobile-sous-genre.
 
 ## Artiste `#/artist/<artiste>`
 1. Bandeau `.ph` : fil d'Ariane (accueil › famille › sous-genre › artiste), nom (sans sous-titre).
-2. Colonne `.art-info` à droite, du bandeau au bas de la page, collée au bord : infobox des informations générales
+2. Colonne `.art-info` à droite, du bandeau au pied de page, collée au bord : infobox des informations générales
    (Wikipédia, origine, type, composition, actif depuis / naissance, genres, famille). Sur mobile, au-dessus des albums.
-3. « Par où commencer » : liste numérotée des albums (1 à 5 selon la discographie et les classements ; tous ceux du classement agrégé, jusqu'à 9).
+3. « Albums incontournables » : liste numérotée des albums (1 à 5 selon la discographie et les classements ; tous ceux du classement agrégé, jusqu'à 9).
    À partir de 5 albums, seuls les 3 premiers sont affichés, suivis du bouton `.all` « Afficher plus (n albums) » /
    « Réduire » ; avec 4 albums ou moins, tous (le bouton n'en montrerait qu'un).
 4. « Artistes proches » puis « Même scène » : listes en ligne de pastilles.
-
-Pas de pied de page (choix de l'utilisateur) : la colonne des informations descend jusqu'en bas.
 
 Capture : [web-artiste.png](captures/web-artiste.png), [web-artiste-sombre.png](captures/web-artiste-sombre.png),
 [mobile-artiste.png](captures/mobile-artiste.png).
@@ -102,7 +100,7 @@ Capture : [web-classement.png](captures/web-classement.png), [mobile-classement.
 3. Tableaux `table.wt` : sources (MusicBrainz, Wikipédia, gueuleuses.com, liens d'écoute), classements d'albums (lien
    vers chaque liste, adresse dans `data/chart-lists.json`), licences.
 
-Liens vers cette page : pied de page de toutes les pages sauf les fiches artiste (`.foot-nav`) et menu « Paramètres ». Numéro de version dans le menu « Paramètres » (« Version x.y.z » : `stats.version`, calculé par `site_version()` dans `build.py` à partir des tags git). Pas
+Liens vers cette page : pied de page de toutes les pages (`.foot-nav`) et menu « Paramètres ». Numéro de version dans le menu « Paramètres » (« Version x.y.z » : `stats.version`, calculé par `site_version()` dans `build.py` à partir des tags git). Pas
 d'explication du calcul du classement ici non plus.
 
 ## API `#/api` (`/api/`)
