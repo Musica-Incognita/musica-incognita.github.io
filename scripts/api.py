@@ -16,7 +16,8 @@ from pathlib import Path
 
 VERSION = 4  # 2 : aliases en chemins de ressources (un sous-genre retiré peut renvoyer à une famille) ; 3 : composition « unknown » ;
 # 4 : identifiants des classements en anglais, sans espace (rs-500, best-sellers…) ; plus d'anciennes ressources
-# (aliases et leurs fichiers)
+# (aliases et leurs fichiers) ; identifiants des familles et sous-genres en anglais ; url des pages en /artist/,
+# /subgenre/, /family/
 LICENSE = "CC BY 4.0, Musica Incognita (LICENSE-DATA.md)"
 COMPOSITION = {"": "unknown", "m": "male", "f": "female", "fx": "mixed", "nb": "non-binary"}  # docs/donnees.md, « Composition »
 WHY = {"s": "same-scene", "e": "editorial"}
@@ -63,7 +64,7 @@ def build_api(db, site_url):
     agg = {(g.get("a"), g["t"]): g["r"] for g in db["charts"]["albums"] if g.get("a")}
     for a in db["artists"]:
         out[ref("artists", a["id"])] = {
-            "id": a["id"], "name": a["name"], "url": page(f"a/{a['id']}"),
+            "id": a["id"], "name": a["name"], "url": page(f"artist/{a['id']}"),
             "country": country(a["country"]),
             "type": a.get("type"), "begin": a.get("begin"),
             "composition": COMPOSITION.get(a["comp"], a["comp"]),
@@ -77,7 +78,7 @@ def build_api(db, site_url):
     for s in db["subgenres"]:
         picks = s.get("picks", {})
         out[ref("subgenres", s["id"])] = {
-            "id": s["id"], "name": sub_name(s["id"]), "url": page(f"g/{s['id']}"),
+            "id": s["id"], "name": sub_name(s["id"]), "url": page(f"subgenre/{s['id']}"),
             "family": {"id": s["family"], "name": fam_name(s["family"]), "api": ref("families", s["family"])},
             "era": s.get("era"),
             # traduction manquante : texte des seeds, comme pour les noms (multi)
@@ -87,7 +88,7 @@ def build_api(db, site_url):
         }
     for f in db["families"]:
         out[ref("families", f["id"])] = {
-            "id": f["id"], "name": fam_name(f["id"]), "url": page(f"f/{f['id']}"),
+            "id": f["id"], "name": fam_name(f["id"]), "url": page(f"family/{f['id']}"),
             "subgenres": [{"id": s, "name": sub_name(s), "era": sub_by[s].get("era"),
                            "artists": len(sub_by[s]["artists"]), "api": ref("subgenres", s)} for s in f["subs"]],
         }

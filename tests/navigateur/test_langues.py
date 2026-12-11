@@ -54,32 +54,32 @@ class Langues(PageTest):
     def test_lien_wikipedia_dans_la_langue_sinon_en_anglais(self):
         p = self.page
         lien = p.locator(".infobox a[hreflang]")
-        self.open("/a/the-beatles/?lang=fr")
+        self.open("/artist/the-beatles/?lang=fr")
         expect(lien).to_have_attribute("href", "https://fr.wikipedia.org/wiki/The_Beatles")
         expect(lien).to_have_text("The Beatles")
         # première ligne de l'encadré, titré « Informations générales » (le nom est déjà le titre de la page)
         expect(p.locator(".infobox caption")).to_have_text("Informations générales")
         expect(p.locator(".infobox tr").first).to_contain_text("Wikipédia")
         # pas d'article en français : l'article anglais, langue signalée
-        self.open("/a/nadja/?lang=fr")
+        self.open("/artist/nadja/?lang=fr")
         expect(lien).to_have_attribute("href", "https://en.wikipedia.org/wiki/Nadja_(band)")
         expect(p.locator(".infobox td:has(a[hreflang]) small")).to_have_text("(anglais)")
         self.choose_lang("en")
         expect(lien).to_have_attribute("href", "https://en.wikipedia.org/wiki/Nadja_(band)")
         expect(p.locator(".infobox td:has(a[hreflang]) small")).to_have_count(0)
         # en anglais, article en français seulement : celui-ci, langue signalée
-        self.open("/a/partyraiser/?lang=en")
+        self.open("/artist/partyraiser/?lang=en")
         expect(lien).to_have_attribute("href", "https://fr.wikipedia.org/wiki/Wesley_van_Swol")
         expect(p.locator(".infobox td:has(a[hreflang]) small")).to_have_text("(French)")
         # en espagnol : article espagnol, sinon anglais
-        self.open("/a/the-beatles/?lang=es")
+        self.open("/artist/the-beatles/?lang=es")
         expect(lien).to_have_attribute("href", "https://es.wikipedia.org/wiki/The_Beatles")
         expect(p.locator(".infobox caption")).to_have_text("Información general")
-        self.open("/a/the-bodysnatchers/?lang=es")
+        self.open("/artist/the-bodysnatchers/?lang=es")
         expect(lien).to_have_attribute("href", "https://en.wikipedia.org/wiki/The_Bodysnatchers_(band)")
         expect(p.locator(".infobox td:has(a[hreflang]) small")).to_have_text("(inglés)")
         # sans article : pas de ligne
-        self.open("/a/the-faces/?lang=en")
+        self.open("/artist/the-faces/?lang=en")
         expect(lien).to_have_count(0)
 
     def test_langue_du_navigateur_inconnue_langue_par_defaut(self):

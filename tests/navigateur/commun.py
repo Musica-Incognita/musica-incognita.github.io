@@ -53,7 +53,7 @@ class PageTest(unittest.TestCase):
 
     # ---------- raccourcis ----------
     def open(self, path):
-        """Ouvre une adresse du site (« /a/the-beatles/?lang=fr ») ; renvoie la réponse du serveur."""
+        """Ouvre une adresse du site (« /artist/the-beatles/?lang=fr ») ; renvoie la réponse du serveur."""
         r = self.page.goto(self.base + path)
         self.page.wait_for_selector("#main .w")
         return r
@@ -78,7 +78,7 @@ class PageTest(unittest.TestCase):
         return self.page.evaluate("window.__marque") == 1
 
     def path(self):
-        """Chemin et paramètres de l'adresse affichée (« /a/the-beatles/?lang=fr »)."""
+        """Chemin et paramètres de l'adresse affichée (« /artist/the-beatles/?lang=fr »)."""
         return re.sub(r"^https?://[^/]+", "", self.page.url)
 
     def h2(self):

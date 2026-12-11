@@ -1,8 +1,8 @@
 # Gabarits de pages
 
-Chaque adresse a sa page HTML (`/a/<artiste>/`…, générée depuis le même gabarit, avec son titre et son aperçu de
+Chaque adresse a sa page HTML (`/artist/<artiste>/`…, générée depuis le même gabarit, avec son titre et son aperçu de
 lien), mais l'interface est une seule application : le contenu de `<main>` change selon l'adresse, sans recharger.
-Les titres ci-dessous donnent la route interne (`#/…`) ; l'adresse visible est le chemin correspondant : `/f/rock/`, etc. Chaque page se termine par le pied
+Les titres ci-dessous donnent la route interne (`#/…`) ; l'adresse visible est le chemin correspondant : `/family/rock/`, etc. Chaque page se termine par le pied
 de page. Si des filtres sont actifs, le bandeau « Filtres actifs » s'affiche en tête de toutes les pages.
 
 La couleur de la page (`--fc`, `--fs`, `--tint`) est celle de la famille concernée : la famille elle-même, celle du
@@ -23,7 +23,7 @@ Capture : [web-accueil.png](captures/web-accueil.png), [web-accueil-sombre.png](
 
 Capture : [web-filtres.png](captures/web-filtres.png).
 
-## Famille `#/f/<famille>`
+## Famille `#/family/<famille>`
 1. Bandeau `.ph` : fil d'Ariane, nom, « N sous-genres · N artistes · N albums » (albums affichés de ses artistes).
 2. Chapeau coupé à deux lignes : liste des sous-genres.
 3. « Artistes clés » : tableau des 25 premiers, colonne Sous-genre, sans colonne de numéro.
@@ -33,7 +33,7 @@ Capture : [web-filtres.png](captures/web-filtres.png).
 
 Capture : [web-famille.png](captures/web-famille.png).
 
-## Sous-genre `#/g/<sous-genre>`
+## Sous-genre `#/subgenre/<sous-genre>`
 1. Bandeau `.ph` : fil d'Ariane, nom (sans sous-titre : la famille est dans le fil d'Ariane).
 2. Infobox : famille, période, origines (3 pays), nombre d'artistes, composition, sous-genres voisins.
 3. Chapeau `p.lead.wide` (toute la largeur disponible) : nom en gras, période, description.
@@ -45,7 +45,7 @@ Capture : [web-famille.png](captures/web-famille.png).
 
 Capture : [web-sous-genre.png](captures/web-sous-genre.png), [mobile-sous-genre.png](captures/mobile-sous-genre.png).
 
-## Artiste `#/a/<artiste>`
+## Artiste `#/artist/<artiste>`
 1. Bandeau `.ph` : fil d'Ariane (accueil › famille › sous-genre › artiste), nom (sans sous-titre).
 2. Infobox : informations générales (origine, type, composition, actif depuis / naissance, genres, famille).
 3. Chapeau : « X est un groupe (pays), figure de la scène … ».

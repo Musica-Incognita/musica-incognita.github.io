@@ -53,9 +53,9 @@ défilement :
 | Fichier | Adresse | Taille | Thème |
 |---|---|---|---|
 | `web-accueil.png`, `web-accueil-sombre.png` | `/` | 1400 × 1100 | clair, sombre |
-| `web-famille.png` | `/f/rock/` | 1400 × 1100 | clair |
-| `web-sous-genre.png` | `/g/british-invasion/` | 1400 × 1100 | clair |
-| `web-artiste.png`, `web-artiste-sombre.png` | `/a/the-beatles/` | 1400 × 1000 | clair, sombre |
+| `web-famille.png` | `/family/rock/` | 1400 × 1100 | clair |
+| `web-sous-genre.png` | `/subgenre/british-invasion/` | 1400 × 1100 | clair |
+| `web-artiste.png`, `web-artiste-sombre.png` | `/artist/the-beatles/` | 1400 × 1000 | clair, sombre |
 | `web-filtres.png` | `/?country=FR&dec=1970` | 1400 × 1000 | clair |
 | `web-classement.png` | `/ranking/` | 1400 × 1000 | clair |
 | `mobile-accueil.png`, `mobile-sous-genre.png`, `mobile-artiste.png`, `mobile-classement.png` | mêmes pages | 400 × 1000 | clair |

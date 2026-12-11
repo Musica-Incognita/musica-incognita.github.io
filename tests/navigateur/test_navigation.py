@@ -10,18 +10,18 @@ class Navigation(PageTest):
         p = self.page
         self.open("/?lang=fr")
         self.mark()
-        p.click('.portal a[href="/f/rock/"]')
-        expect(p).to_have_url(re.compile(r"/f/rock/\?lang=fr$"))
+        p.click('.portal a[href="/family/rock/"]')
+        expect(p).to_have_url(re.compile(r"/family/rock/\?lang=fr$"))
         expect(self.h2()).to_have_text("Rock")
-        p.click('#main a[href="/g/british-invasion/"]')
-        expect(p).to_have_url(re.compile(r"/g/british-invasion/\?lang=fr$"))
-        p.click('#main a[href="/a/the-beatles/"]')
+        p.click('#main a[href="/subgenre/british-invasion/"]')
+        expect(p).to_have_url(re.compile(r"/subgenre/british-invasion/\?lang=fr$"))
+        p.click('#main a[href="/artist/the-beatles/"]')
         expect(self.h2()).to_have_text("The Beatles")
         expect(p).to_have_title("The Beatles - Musica Incognita")
         # le focus passe au titre de la nouvelle page (clavier, lecteur d'écran)
         self.assertEqual(self.js("document.activeElement.tagName"), "H2")
         p.go_back()
-        expect(p).to_have_url(re.compile(r"/g/british-invasion/\?lang=fr$"))
+        expect(p).to_have_url(re.compile(r"/subgenre/british-invasion/\?lang=fr$"))
         expect(self.h2()).to_have_text("British Invasion")
         p.go_back()
         expect(self.h2()).to_have_text("Rock")
@@ -31,12 +31,12 @@ class Navigation(PageTest):
 
     def test_ctrl_clic_ouvre_un_onglet_sans_changer_de_page(self):
         p = self.page
-        self.open("/a/the-beatles/?lang=fr")
+        self.open("/artist/the-beatles/?lang=fr")
         with self.ctx.expect_page() as onglet:
-            p.click('#main a[href="/g/british-invasion/"]', modifiers=["Control"])
+            p.click('#main a[href="/subgenre/british-invasion/"]', modifiers=["Control"])
         onglet.value.wait_for_load_state()
-        self.assertIn("/g/british-invasion/", onglet.value.url)
-        self.assertRegex(self.path(), r"^/a/the-beatles/")
+        self.assertIn("/subgenre/british-invasion/", onglet.value.url)
+        self.assertRegex(self.path(), r"^/artist/the-beatles/")
         expect(self.h2()).to_have_text("The Beatles")
 
     def test_liens_gris_du_pied_de_page(self):
@@ -49,7 +49,7 @@ class Navigation(PageTest):
         expect(self.h2()).to_have_text("À propos")
 
     def test_page_ouverte_directement(self):
-        r = self.open("/g/british-invasion/?lang=en")
+        r = self.open("/subgenre/british-invasion/?lang=en")
         self.assertEqual(r.status, 200)
         expect(self.h2()).to_have_text("British Invasion")
         expect(self.page).to_have_title("British Invasion - Musica Incognita")
@@ -57,7 +57,7 @@ class Navigation(PageTest):
     def test_identifiant_inconnu(self):
         # route vers un identifiant absent (navigation interne), y compris les noms de propriétés d'Object
         # (« constructor »…) : ni page vide ni erreur JavaScript
-        for route in ("#/a/inconnu", "#/g/inconnu", "#/a/constructor", "#/g/toString", "#/f/__proto__", "#/a/%E0"):
+        for route in ("#/artist/inconnu", "#/subgenre/inconnu", "#/artist/constructor", "#/subgenre/toString", "#/family/__proto__", "#/artist/%E0"):
             with self.subTest(route=route):
                 self.open("/?lang=fr")
                 self.js(f"go('{route}')")
@@ -65,8 +65,9 @@ class Navigation(PageTest):
                 expect(self.page).to_have_title("Page introuvable - Musica Incognita")
 
     def test_anciens_liens_plus_pris_en_charge(self):
-        # v3 : anciennes adresses (/classements/, fiches fusionnées) en 404 ; un « # » dans l'adresse est ignoré
-        for old in ("/classements/", "/a-propos/", "/a/knaan/", "/f/bass-music-uk/"):
+        # v3 : adresses de la v2 (/a/, /g/, /f/, identifiants français) et plus anciennes en 404 ; un « # » est ignoré
+        for old in ("/a/the-beatles/", "/g/jungle/", "/f/rock/", "/subgenre/rock-psychedelique/", "/family/electronique/",
+                    "/classements/", "/a-propos/", "/artist/knaan/"):
             with self.subTest(old=old):
                 self.assertEqual(self.page.goto(self.base + old).status, 404)
         self.open("/?lang=fr#/a/the-beatles")
@@ -74,7 +75,7 @@ class Navigation(PageTest):
         expect(self.h2()).not_to_have_text("The Beatles")
 
     def test_adresse_inexistante_404(self):
-        r = self.page.goto(self.base + "/a/inconnu/")
+        r = self.page.goto(self.base + "/artist/inconnu/")
         self.assertEqual(r.status, 404)
         # page 404 dans la langue du navigateur (fr-FR), plus dans les deux langues côte à côte
         expect(self.page).to_have_title(re.compile("^Page introuvable"))

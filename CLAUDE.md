@@ -19,7 +19,7 @@ Mettre ces documents à jour avec le code.
   langue chacun), `404.html` (depuis
   `src/404.html`, chemins absolus) et le catalogue `docs/design-system/catalogue.html` (`scripts/catalogue.py`).
   `src/index.html` est le gabarit de toutes les pages : `pages()` dans `build.py` écrit une page par adresse
-  (accueil, `/f/<famille>/`, `/g/<sous-genre>/`, `/a/<artiste>/`, `/ranking/`, `/map/`, `/about/`, `/api/` : environ 4 800)
+  (accueil, `/family/<famille>/`, `/subgenre/<sous-genre>/`, `/artist/<artiste>/`, `/ranking/`, `/map/`, `/about/`, `/api/` : environ 4 800)
   avec titre, description et image d'aperçu dans la langue par défaut, l'anglais (marqueurs `__TITLE__`, `__OGTITLE__`, `__DESC__`, `__URL__`,
   `__IMAGE__`, `__IMAGEALT__` ; chemins absolus partout), plus `robots.txt`.
   Pas d'indexation par les moteurs de recherche (choix de l'utilisateur) : `robots.txt` exclut leurs robots
@@ -82,9 +82,9 @@ ne pas oublier :
 
 ## Interface
 
-- JS vanilla. Le code raisonne sur des routes `#/`, `#/f/<famille>`, `#/g/<sous-genre>`, `#/a/<artiste>`,
+- JS vanilla. Le code raisonne sur des routes `#/`, `#/family/<famille>`, `#/subgenre/<sous-genre>`, `#/artist/<artiste>`,
   `#/ranking`, `#/map`, `#/about`, `#/api` (`route()`), et écrit ses liens ainsi. L'adresse visible est un vrai chemin
-  (`/a/<artiste>/`) : `fixLinks()` réécrit les liens, `go()` navigue par l'historique sans recharger. Les anciennes
+  (`/artist/<artiste>/`) : `fixLinks()` réécrit les liens, `go()` navigue par l'historique sans recharger. Les anciennes
   adresses ne sont pas redirigées (version 3 : ni alias, ni liens en `#/…`, ni `?fem=1`). Toujours naviguer avec `go()`, jamais `location.hash`.
   Filtres dans la query string (`country`, `sex`, `dec`, `sty` = sous-genres, `canon`), relus par `readFilters()` au
   chargement et à chaque Précédent / Suivant ; `?lang=` y reste s'il était présent (`saveUrl()`). Composition : codes des seeds partout (`f`, `fx`, `m`, `nb`, `u` = non vérifiée ;

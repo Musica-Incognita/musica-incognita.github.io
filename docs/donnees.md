@@ -102,9 +102,9 @@ LTJ Bukem
 
 | Ligne | Sens |
 |---|---|
-| `# FAMILY Nom \| identifiant` | Déclare une famille et son identifiant anglais (adresse `/f/<identifiant>/`, couleur, image d'aperçu), dans `00_familles.txt` |
+| `# FAMILY Nom \| identifiant` | Déclare une famille et son identifiant anglais (adresse `/family/<identifiant>/`, couleur, image d'aperçu), dans `00_familles.txt` |
 | `# FAMILY Nom` | Ouvre une famille déjà déclarée (ou la crée, identifiant tiré du nom) |
-| `## Nom \| identifiant \| époque \| description` | Ouvre un sous-genre. L'identifiant, en anglais (slug du nom anglais), fait l'adresse `/g/<identifiant>/` et la clé des traductions ; époque et description peuvent rester vides. Un `## Nom` déjà défini dans la même famille complète le sous-genre existant |
+| `## Nom \| identifiant \| époque \| description` | Ouvre un sous-genre. L'identifiant, en anglais (slug du nom anglais), fait l'adresse `/subgenre/<identifiant>/` et la clé des traductions ; époque et description peuvent rester vides. Un `## Nom` déjà défini dans la même famille complète le sous-genre existant |
 | `Artiste \| pays \| composition \| albums > proches` | Définit un artiste dans le sous-genre courant |
 | `@Artiste` ou `Artiste` seul | Ajoute un artiste déjà défini ailleurs au sous-genre courant |
 | `@Artiste : Album` | Idem, en précisant l'album à mettre en avant dans ce sous-genre |
@@ -126,7 +126,7 @@ Champs d'une ligne d'artiste :
   ligne `* solo` ou `* groupe`, devinée à l'ajout depuis un classement, n'est qu'un repli quand MusicBrainz ne la
   donne pas.
 
-L'identifiant (et l'adresse `/a/<identifiant>/`) est tiré du nom : « The Beatles » → `the-beatles`. Un artiste défini
+L'identifiant (et l'adresse `/artist/<identifiant>/`) est tiré du nom : « The Beatles » → `the-beatles`. Un artiste défini
 deux fois est signalé, la seconde ligne devient une simple référence. Un artiste écrit sous deux graphies (« & » ou
 « and », article « The ») est aussi signalé : garder une ligne, passer les autres en référence `@Artiste` (l'adresse de la
 fiche disparue n'est pas redirigée).

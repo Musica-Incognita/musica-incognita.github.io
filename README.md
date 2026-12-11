@@ -16,7 +16,7 @@ Spanish and French.
 
 ## Using the site
 
-Every artist, subgenre and family has its own address (`/a/the-beatles/`, `/g/jungle/`, `/f/rock/`) and its own
+Every artist, subgenre and family has its own address (`/artist/the-beatles/`, `/subgenre/jungle/`, `/family/rock/`) and its own
 preview when the link is shared.
 
 - **Filters**: country, line-up (♀ female, ♀♂ mixed, ♂ male, ⚲ non-binary), ranked album ★, album decade, styles.

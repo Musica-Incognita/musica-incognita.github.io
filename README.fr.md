@@ -16,7 +16,7 @@ anglais et en français.
 
 ## Utilisation
 
-Chaque artiste, sous-genre et famille a sa propre adresse (`/a/the-beatles/`, `/g/jungle/`, `/f/rock/`) et son propre
+Chaque artiste, sous-genre et famille a sa propre adresse (`/artist/the-beatles/`, `/subgenre/jungle/`, `/family/rock/`) et son propre
 aperçu quand on partage le lien.
 
 - **Filtres** : pays, composition (♀ féminin, ♀♂ mixte, ♂ masculin, ⚲ non binaire), album classé ★, décennie de

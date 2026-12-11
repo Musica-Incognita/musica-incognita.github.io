@@ -44,7 +44,7 @@ class Api(unittest.TestCase):
 
     def test_champs_d_artiste(self):
         a = self.files["artists/the-beatles.json"]
-        self.assertEqual(a["url"], "https://example.org/a/the-beatles/")
+        self.assertEqual(a["url"], "https://example.org/artist/the-beatles/")
         self.assertIn(a["composition"], api.COMPOSITION.values())
         ranked = [x for x in a["albums"] if x["aggregateRank"]]
         self.assertTrue(ranked and all(c.get("position") for x in ranked for c in x["charts"]))

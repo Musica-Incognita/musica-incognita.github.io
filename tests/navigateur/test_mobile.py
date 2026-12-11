@@ -50,8 +50,8 @@ class Mobile(PageTest):
         self.open("/?lang=fr")
         p.click("#menu")
         p.click("#foldSty summary")
-        p.click('#tree a[href="/f/rock/"]')
-        expect(p).to_have_url(re.compile(r"/f/rock/\?lang=fr$"))
+        p.click('#tree a[href="/family/rock/"]')
+        expect(p).to_have_url(re.compile(r"/family/rock/\?lang=fr$"))
         expect(p.locator("body")).not_to_have_class(re.compile(r"\bnav\b"))
         self.assertTrue(self.inert("#side"))
 

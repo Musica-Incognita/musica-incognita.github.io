@@ -146,13 +146,13 @@ const countryF = c => (flag(c) ? flagOf(c) + '\u00a0' : '') + esc(country(c));
 DB.artists.forEach((a, i) => { a.order = i; a.fam = [...new Set(a.subs.map(s => S[s].family))]; });
 
 // ---------- adresses ----------
-// Le code raisonne sur des routes « #/a/<id> » ; l'adresse visible est un vrai chemin (/a/<id>/, une page HTML générée
+// Le code raisonne sur des routes « #/artist/<id> » ; l'adresse visible est un vrai chemin (/artist/<id>/, une page HTML générée
 // par build.py pour l'aperçu des liens partagés) et la navigation interne passe par l'historique, sans rechargement.
 // Le site est toujours servi en http (GitHub Pages, ou python3 scripts/make.py serve en local), jamais en file://.
-const toPath = r => { const p = r.replace(/^#/, '') || '/'; return p === '/' ? '/' : p.replace(/\/?$/, '/'); };  // #/a/x -> /a/x/
-const toRoute = p => '#' + (p.replace(/index\.html$/, '').replace(/\/+$/, '') || '/');                             // /a/x/ -> #/a/x
+const toPath = r => { const p = r.replace(/^#/, '') || '/'; return p === '/' ? '/' : p.replace(/\/?$/, '/'); };  // #/artist/x -> /artist/x/
+const toRoute = p => '#' + (p.replace(/index\.html$/, '').replace(/\/+$/, '') || '/');                             // /artist/x/ -> #/artist/x
 const route = () => toRoute(location.pathname);
-// ouvre une route (#/a/x ou /a/x/) ; replace : remplace l'entrée d'historique au lieu d'en ajouter une
+// ouvre une route (#/artist/x ou /artist/x/) ; replace : remplace l'entrée d'historique au lieu d'en ajouter une
 function go(r, replace) {
   r = r.startsWith('#') ? r : toRoute(r);
   const u = toPath(r) + location.search;
@@ -218,8 +218,8 @@ function tree() {
     const n = id => S[id].artists.filter(x => pass(A[x], 'sty')).length;
     const tot = ok.filter(a => a.fam.includes(f.id)).length;
     const sel = f.subs.filter(x => st.sty.includes(x)).length;
-    return `<details data-f="${f.id}" ${f.id === curFam || open.has(f.id) || (sel && sel < f.subs.length) ? 'open' : ''} class="${tot ? '' : 'dim'}"><summary><input type="checkbox" data-fam="${f.id}" ${sel === f.subs.length ? 'checked' : ''} ${sel && sel < f.subs.length ? 'data-mixed="1"' : ''} aria-label="${esc(f.name)}"> <a href="#/f/${f.id}">${esc(f.name)}</a> <span>${tot}</span></summary>` +
-      f.subs.map(id => { const k = n(id); return `<label class="s ${id === cur ? 'cur' : ''} ${k ? '' : 'dim'}"><input type="checkbox" data-sub="${id}" ${st.sty.includes(id) ? 'checked' : ''}> <a href="#/g/${id}">${esc(S[id].name)}</a><span>${k}</span></label>`; }).join('') + '</details>';
+    return `<details data-f="${f.id}" ${f.id === curFam || open.has(f.id) || (sel && sel < f.subs.length) ? 'open' : ''} class="${tot ? '' : 'dim'}"><summary><input type="checkbox" data-fam="${f.id}" ${sel === f.subs.length ? 'checked' : ''} ${sel && sel < f.subs.length ? 'data-mixed="1"' : ''} aria-label="${esc(f.name)}"> <a href="#/family/${f.id}">${esc(f.name)}</a> <span>${tot}</span></summary>` +
+      f.subs.map(id => { const k = n(id); return `<label class="s ${id === cur ? 'cur' : ''} ${k ? '' : 'dim'}"><input type="checkbox" data-sub="${id}" ${st.sty.includes(id) ? 'checked' : ''}> <a href="#/subgenre/${id}">${esc(S[id].name)}</a><span>${k}</span></label>`; }).join('') + '</details>';
   }).join('');
   $('#tree').querySelectorAll('input[data-mixed]').forEach(i => i.indeterminate = true);
 }
@@ -289,8 +289,8 @@ const ICO = (() => { const F = (x, c) => `<g stroke="${c}"><circle cx="${x + 6}"
     u: svg(12, `<g stroke="var(--f-u)"><path d="M3 5.2a3 3 0 1 1 4.2 2.7C6.4 8.3 6 8.9 6 9.8v1"/><path d="M6 14.2v.1"/></g>`) }; })();
 const compSym = a => `<span class="sx s-${compOf(a)}" title="${compTitle(a)}">${ICO[compOf(a)]}</span>`;
 const compMark = a => ' ' + compSym(a);
-const aLink = a => `<a href="#/a/${a.id}">${esc(a.name)}</a>${compMark(a)}`;
-const sLink = id => `<a href="#/g/${id}">${esc(S[id].name)}</a>`;
+const aLink = a => `<a href="#/artist/${a.id}">${esc(a.name)}</a>${compMark(a)}`;
+const sLink = id => `<a href="#/subgenre/${id}">${esc(S[id].name)}</a>`;
 const pickOf = (a, sub) => { const p = a.albums[(S[sub] && S[sub].picks && S[sub].picks[a.id]) || 0];
   return p && albumFilter() && !albumOk(p) ? (a.albums.find(x => albumOk(x)) || p) : p; };
 // étoile d'un album classé : noms des classements au survol ; sur la fiche artiste (id), bouton qui affiche ou masque
@@ -671,7 +671,7 @@ function home() {
   <div><p>${T('home.intro')}</p>
   <p class="note">${T('home.note')}</p></div>
   <div class="figs">${[[s.subgenres, 'home.fig_styles'], [s.artists, 'home.fig_artists'], [s.albums, 'home.fig_albums'], [s.countries, 'home.fig_countries']].map(([n, k]) => `<div><b>${num(n)}</b>${T(k, { n })}</div>`).join('')}</div></section>
-  <div class="cols">${famCols().map(col => `<div class="col">${col.map(f => `<div class="portal" data-fam="${f.id}"><h4><a href="#/f/${f.id}">${esc(f.name)}<span>${T('common.n_styles', { n: f.subs.length })}</span></a></h4>
+  <div class="cols">${famCols().map(col => `<div class="col">${col.map(f => `<div class="portal" data-fam="${f.id}"><h4><a href="#/family/${f.id}">${esc(f.name)}<span>${T('common.n_styles', { n: f.subs.length })}</span></a></h4>
     <div class="clip">${inl(f.subs.map(id => `${sLink(id)} <small>${S[id].artists.length}</small>`))}</div></div>`).join('')}</div>`).join('')}</div>`;
 }
 let resultLimit = 300;  // artistes affichés par la recherche filtrée avant « Afficher la suite »
@@ -733,10 +733,10 @@ function subPage(id) {
   const cc = {}; ar.forEach(a => cc[a.country] = (cc[a.country] || 0) + 1);
   const topC = Object.entries(cc).sort((a, b) => b[1] - a[1]).slice(0, 3).map(e => countryF(e[0]));
   const ns = Object.fromEntries(COMPS.map(k => [k, 0])); ar.forEach(a => ns[compOf(a)]++);
-  return `<div class="crumb"><a href="#/">${T('common.home')}</a> › <a href="#/f/${f.id}">${esc(f.name)}</a> › ${esc(s.name)}</div>
+  return `<div class="crumb"><a href="#/">${T('common.home')}</a> › <a href="#/family/${f.id}">${esc(f.name)}</a> › ${esc(s.name)}</div>
   <h2>${esc(s.name)}</h2>
   <table class="infobox"><caption>${esc(s.name)}</caption>
-   <tr><th>${T('common.family')}</th><td><a href="#/f/${f.id}">${esc(f.name)}</a></td></tr>
+   <tr><th>${T('common.family')}</th><td><a href="#/family/${f.id}">${esc(f.name)}</a></td></tr>
    <tr><th>${T('common.period')}</th><td>${esc(s.era)}</td></tr>
    <tr><th>${T('subgenre.origins')}</th><td>${topC.join(', ')}</td></tr>
    <tr><th>${T('common.artists')}</th><td>${ar.length}</td></tr>
@@ -749,7 +749,7 @@ function subPage(id) {
   ${shown.length ? `<ol class="al plain">${shown.filter(a => a.albums[0]).map(a => { const x = pickOf(a, id);
     return `<li><span class="al-t">${albumTxt(x)}</span>${listen(a, x)}<div class="al-s"><div>${aLink(a)}</div><div>${countryF(a.country)}</div></div></li>`; }).join('')}</ol>` : `<p class="empty">${T('table.none')}</p>`}
   <h3>${T('subgenre.see_also')}</h3>
-  <p>${T('subgenre.see_also_family', { family: `<a href="#/f/${f.id}">${esc(f.name)}</a>`, list: f.subs.filter(x => x !== id).map(sLink).join(' · ') })}</p>`;
+  <p>${T('subgenre.see_also_family', { family: `<a href="#/family/${f.id}">${esc(f.name)}</a>`, list: f.subs.filter(x => x !== id).map(sLink).join(' · ') })}</p>`;
 }
 const WHY = () => ({ e: T('related.editorial_link'), s: T('related.same_scene') });
 function artistPage(id) {
@@ -767,7 +767,7 @@ function artistPage(id) {
   const albLi = (x, i) => `<li class="${albumFilter() && !albumOk(x) ? 'dim' : ''}"><span class="al-t">${albumTxt(x, x.c?.length && 'alc-' + i)}</span>${listen(a, x)}${x.c?.length ? `<div class="al-c" id="alc-${i}" hidden>${x.c.map(ctag).join('')}</div>` : ''}</li>`;
   const ed = a.albums.filter(x => !x.ch), chA = a.albums.filter(x => x.ch);
   const start = ed.length ? ed : chA.slice(0, 3), more = ed.length ? chA : chA.slice(3);
-  return `<div class="crumb"><a href="#/">${T('common.home')}</a> › <a href="#/f/${s0.family}">${esc(F[s0.family].name)}</a> › ${sLink(s0.id)} › ${esc(a.name)}</div>
+  return `<div class="crumb"><a href="#/">${T('common.home')}</a> › <a href="#/family/${s0.family}">${esc(F[s0.family].name)}</a> › ${sLink(s0.id)} › ${esc(a.name)}</div>
   <h2>${esc(a.name)}</h2>
   <table class="infobox"><caption>${T('artist.general_information')}</caption>
    ${wikiRow(a)}
@@ -776,7 +776,7 @@ function artistPage(id) {
    <tr><th>${T('common.composition')}</th><td>${compSym(a)} ${compTitle(a)}</td></tr>
    ${a.begin ? `<tr><th>${a.type === 'Person' ? T('artist.born') : T('artist.active_since')}</th><td>${a.begin}</td></tr>` : ''}
    <tr><th>${T('artist.genres')}</th><td>${a.subs.map(sLink).join('<br>')}</td></tr>
-   <tr><th>${fams.length > 1 ? T('artist.families') : T('common.family')}</th><td>${fams.map(x => `<a href="#/f/${x}">${esc(F[x].name)}</a>`).join(', ')}</td></tr>
+   <tr><th>${fams.length > 1 ? T('artist.families') : T('common.family')}</th><td>${fams.map(x => `<a href="#/family/${x}">${esc(F[x].name)}</a>`).join(', ')}</td></tr>
   </table>
   <p class="lead"><b>${esc(a.name)}</b> ${T(isGroup(a) ? 'artist.lead_band' : a.comp === 'f' ? 'artist.lead_woman' : a.comp === 'm' ? 'artist.lead_man' : 'artist.lead_person', { n: a.subs.length, country: esc(country(a.country)), scenes: andList(a.subs.map(sLink)) })}</p>
   <h3>${T('artist.where_to_start')}</h3>
@@ -799,7 +799,8 @@ function wikiRow(a) {
 function render() {
   const h = route();
   // page et identifiant de l'adresse ; un identifiant mal encodé (« % » isolé) devient introuvable
-  const [, kind, id] = h.match(/^#\/([agf])\/(.+)/) || [];
+  const [, word, id] = h.match(/^#\/(artist|subgenre|family)\/(.+)/) || [];
+  const kind = word && { artist: 'a', subgenre: 'g', family: 'f' }[word];
   const key = id === undefined ? null : (() => { try { return decodeURIComponent(id); } catch (e) { return ''; } })();
   let m, html;
   if (kind === 'a') html = artistPage(key);
@@ -881,7 +882,7 @@ $('#brand').onclick = e => { e.preventDefault(); resetFilters();
 $('#reset').onclick = () => { resetFilters(); render(); };
 // au hasard : filtres réinitialisés, puis un artiste tiré dans toute la base
 $('#rnd').onclick = () => { resetFilters();
-  const l = DB.artists, h = '#/a/' + l[Math.floor(Math.random() * l.length)].id;
+  const l = DB.artists, h = '#/artist/' + l[Math.floor(Math.random() * l.length)].id;
   go(h); };
 window.addEventListener('popstate', () => { drawer(false); readFilters(); render(); focusPage(); });
 // un clic sur un lien interne change de page sans recharger (clic du milieu, Ctrl, Cmd : comportement normal)
@@ -931,10 +932,10 @@ $('#close').onclick = $('#ov').onclick = () => drawer(false, true);
 // ---------- recherche ----------
 const IDX = [];
 function buildIdx() { IDX.length = 0;
-DB.artists.forEach(a => { IDX.push({ k: norm(a.name), h: '#/a/' + a.id, l: `${esc(a.name)} <span class="meta">· ${esc(S[a.subs[0]].name)}</span>` });
-  a.albums.forEach(x => IDX.push({ k: norm(x.t), h: '#/a/' + a.id, l: `${esc(x.t)} <span class="meta">· ${T('search.album_by', { artist: esc(a.name) })}</span>`, w: 1 })); });
-DB.subgenres.forEach(s => IDX.push({ k: norm(s.name), h: '#/g/' + s.id, l: `<b>${esc(s.name)}</b> <span class="meta">· ${T('search.subgenre')} (${esc(F[s.family].name)})</span>`, w: -1 }));
-DB.families.forEach(f => IDX.push({ k: norm(f.name), h: '#/f/' + f.id, l: `<b>${esc(f.name)}</b> <span class="meta">· ${T('search.family')}</span>`, w: -2 })); }
+DB.artists.forEach(a => { IDX.push({ k: norm(a.name), h: '#/artist/' + a.id, l: `${esc(a.name)} <span class="meta">· ${esc(S[a.subs[0]].name)}</span>` });
+  a.albums.forEach(x => IDX.push({ k: norm(x.t), h: '#/artist/' + a.id, l: `${esc(x.t)} <span class="meta">· ${T('search.album_by', { artist: esc(a.name) })}</span>`, w: 1 })); });
+DB.subgenres.forEach(s => IDX.push({ k: norm(s.name), h: '#/subgenre/' + s.id, l: `<b>${esc(s.name)}</b> <span class="meta">· ${T('search.subgenre')} (${esc(F[s.family].name)})</span>`, w: -1 }));
+DB.families.forEach(f => IDX.push({ k: norm(f.name), h: '#/family/' + f.id, l: `<b>${esc(f.name)}</b> <span class="meta">· ${T('search.family')}</span>`, w: -2 })); }
 buildIdx();
 // changement de langue : pas de rechargement, la page est recalculée
 // changement de langue : son fichier chargé (une fois), puis la page retraduite sans rechargement

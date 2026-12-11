@@ -115,7 +115,7 @@ def parse_seeds(warn):
             if not line or (line.startswith("#") and not line.startswith(("# FAMILY", "## "))):
                 continue
             if line.startswith("# FAMILY"):
-                # « # FAMILY Nom | identifiant » (00_familles.txt : identifiant anglais, adresse /f/<identifiant>/) ;
+                # « # FAMILY Nom | identifiant » (00_familles.txt : identifiant anglais, adresse /family/<identifiant>/) ;
                 # ensuite « # FAMILY Nom » suffit. Sans identifiant, celui-ci est tiré du nom.
                 name, _, fid = (p.strip() for p in line[8:].partition("|"))
                 fam = next((x for x in families if x["name"] == name), None)
@@ -683,13 +683,13 @@ def pages(db):
                 img=image())]
     for f in db["families"]:
         arts = {x for i in f["subs"] for x in S[i]["artists"]}
-        out.append(dict(route=f"#/f/{f['id']}", title=fam(f["id"]),
+        out.append(dict(route=f"#/family/{f['id']}", title=fam(f["id"]),
                         desc=clip(f"{fam(f['id'])}: {len(f['subs'])} styles and {len(arts)} artists. "
                                   + ", ".join(sub(i) for i in f["subs"]) + "."), img=image(f["id"])))
     for i, s in S.items():
         era = f" · {s['era']}" if s.get("era") else ""
         d = sub_desc(i).rstrip(".")
-        out.append(dict(route=f"#/g/{i}", title=sub(i), img=image(s["family"]),
+        out.append(dict(route=f"#/subgenre/{i}", title=sub(i), img=image(s["family"]),
                         desc=clip(f"{sub(i)} · {fam(s['family'])}{era}. {d + '. ' if d else ''}"
                                   f"{len(s['artists'])} artists: {names(s['artists'], 4)}…", 220)))
     for a in db["artists"]:
@@ -697,7 +697,7 @@ def pages(db):
                                          country(a["country"]) if a.get("country") else ""]))
         albums = ", ".join(f"{x['t']} ({x['y']})" if x.get("y") else x["t"] for x in a["albums"][:3])
         rel = names([x if isinstance(x, str) else x[0] for x in a.get("sim", [])])
-        out.append(dict(route=f"#/a/{a['id']}", title=a["name"], img=image(S[a["subs"][0]]["family"]),
+        out.append(dict(route=f"#/artist/{a['id']}", title=a["name"], img=image(S[a["subs"][0]]["family"]),
                         desc=clip(f"{where}. Start with: {albums}." + (f" Related: {rel}." if rel else ""), 220)))
     out.append(dict(route="#/ranking", title="Album ranking", img=image(),
                     desc=clip(f"The {len(db['charts']['albums']):,} albums most cited by {len(db['charts']['lists'])} published "
@@ -738,7 +738,7 @@ def write_site(payload, db):
     - src/static/ copié tel quel (polices, logo, icônes, manifeste, images d'aperçu, favicon) ;
     - assets/app.css, assets/app.js (copies de src/) et assets/db.js (base compacte, window.MI_DB), appelés avec
       ?v=<empreinte> pour que le navigateur et GitHub Pages servent tout de suite la nouvelle version ;
-    - une page par adresse (pages()) : index.html à la racine et <route>/index.html (/a/the-beatles/index.html…),
+    - une page par adresse (pages()) : index.html à la racine et <route>/index.html (/artist/the-beatles/index.html…),
       toutes tirées du gabarit src/index.html (chemins absolus : le site est servi en http, jamais en file://) ;
       robots.txt (pas d'indexation par les moteurs de recherche, voir ROBOTS) ;
     - 404.html (depuis src/404.html) et le catalogue du design system (docs/design-system/) ;
@@ -787,7 +787,7 @@ def write_site(payload, db):
         tpl = tpl.replace(mark, val)
     urls, written = [], {}
     for p in pages(db):
-        path = p["route"][1:].strip("/")  # "" pour l'accueil, "a/the-beatles"…
+        path = p["route"][1:].strip("/")  # "" pour l'accueil, "artist/the-beatles"…
         url = f"{SITE_URL}/{path + '/' if path else ''}"
         page = tpl
         for mark, val in (("__TITLE__", p["title"]), ("__OGTITLE__", p["og"]), ("__DESC__", p["desc"]),

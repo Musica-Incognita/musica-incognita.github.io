@@ -8,7 +8,7 @@ from commun import PageTest, expect
 class Interface(PageTest):
     def test_langue_du_navigateur_puis_changement_sans_rechargement(self):
         p = self.page
-        self.open("/a/the-beatles/")
+        self.open("/artist/the-beatles/")
         expect(p.locator("html")).to_have_attribute("lang", "fr")
         expect(p.locator("#rank")).to_contain_text("Classement des albums")
         self.mark()
@@ -66,8 +66,8 @@ class Interface(PageTest):
 
     def test_bandeau_aux_couleurs_de_l_accueil_sauf_familles(self):
         p = self.page
-        for path, fam in (("/ranking/", False), ("/map/", False), ("/about/", False), ("/f/rock/", True),
-                          ("/g/british-invasion/", True), ("/a/the-beatles/", True)):
+        for path, fam in (("/ranking/", False), ("/map/", False), ("/about/", False), ("/family/rock/", True),
+                          ("/subgenre/british-invasion/", True), ("/artist/the-beatles/", True)):
             self.open(path + "?lang=fr")
             self.assertEqual(p.locator(".ph").evaluate("e => e.classList.contains('fam')"), fam, path)
         p.goto(self.base + "/inexistant/")  # page 404, sans app.js
@@ -108,7 +108,7 @@ class Interface(PageTest):
 
     def test_etoile_affiche_les_classements_de_l_album(self):
         p = self.page
-        self.open("/a/the-beatles/?lang=fr")
+        self.open("/artist/the-beatles/?lang=fr")
         etoile, ligne = p.locator("ol.al button.star").first, p.locator("ol.al .al-c").first
         # classements masqués au départ ; noms des classements au survol de l'étoile
         expect(ligne).to_be_hidden()
@@ -127,8 +127,8 @@ class Interface(PageTest):
     def test_phrase_d_introduction_jamais_masculine_par_defaut(self):
         # régression : « est un artiste » pour une personne non binaire ou à la composition non vérifiée
         p = self.page
-        for path, texte in (("/a/arca/?lang=fr", "est un·e artiste"), ("/a/rrose/?lang=fr", "est un·e artiste"),
-                            ("/a/arca/?lang=es", "es un/a artista"), ("/a/elvis-presley/?lang=fr", "est un artiste")):
+        for path, texte in (("/artist/arca/?lang=fr", "est un·e artiste"), ("/artist/rrose/?lang=fr", "est un·e artiste"),
+                            ("/artist/arca/?lang=es", "es un/a artista"), ("/artist/elvis-presley/?lang=fr", "est un artiste")):
             self.open(path)
             expect(p.locator("#main p.lead").first).to_contain_text(texte)
 
@@ -141,7 +141,7 @@ class Interface(PageTest):
     def test_albums_les_plus_cites_editeurs_au_survol(self):
         # la liste des éditeurs (18 noms) allongeait l'en-tête : nombre de classements, éditeurs au survol
         p = self.page
-        self.open("/f/jazz/?lang=fr")
+        self.open("/family/jazz/?lang=fr")
         small = p.locator("#main h3", has_text="Albums les plus cités").locator("small")
         expect(small).to_have_text(re.compile(r"^· \d+ classements$"))
         self.assertIn("Jazzwise", small.get_attribute("title"))
@@ -151,13 +151,13 @@ class Interface(PageTest):
         self.open("/?lang=fr&sex=f")
         self.mark()
         p.click("#rnd")
-        expect(p).to_have_url(re.compile(r"/a/[^/?]+/\?lang=fr$"))
+        expect(p).to_have_url(re.compile(r"/artist/[^/?]+/\?lang=fr$"))
         expect(p.locator("#main .infobox")).to_be_visible()
         self.assertTrue(self.same_page())
 
     def test_titre_du_site_ramene_a_l_accueil_sans_filtres(self):
         p = self.page
-        self.open("/a/the-beatles/?lang=fr&canon=1")
+        self.open("/artist/the-beatles/?lang=fr&canon=1")
         p.click("#brand")
         expect(p).to_have_url(re.compile(r"/\?lang=fr$"))
         expect(p.locator("#main .hero")).to_be_visible()
@@ -182,7 +182,7 @@ class Interface(PageTest):
     def test_titres_d_onglet(self):
         for path, title in (("/?lang=fr", "Musica Incognita"), ("/ranking/?lang=fr", "Classement des albums - Musica Incognita"),
                             ("/about/?lang=fr", "À propos - Musica Incognita"), ("/api/?lang=en", "API - Musica Incognita"),
-                            ("/f/rock/?lang=en", "Rock - Musica Incognita"), ("/?lang=en&sex=nb", "Filtered search - Musica Incognita")):
+                            ("/family/rock/?lang=en", "Rock - Musica Incognita"), ("/?lang=en&sex=nb", "Filtered search - Musica Incognita")):
             with self.subTest(path=path):
                 self.open(path)
                 expect(self.page).to_have_title(title)

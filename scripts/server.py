@@ -1,5 +1,5 @@
-"""Serveur local du site construit (_site/), qui se comporte comme GitHub Pages : vraies adresses (/a/<id>/ sert
-a/<id>/index.html, /a/<id> est redirigée vers /a/<id>/), adresse inconnue -> 404.html avec le code 404.
+"""Serveur local du site construit (_site/), qui se comporte comme GitHub Pages : vraies adresses (/artist/<id>/ sert
+a/<id>/index.html, /artist/<id> est redirigée vers /artist/<id>/), adresse inconnue -> 404.html avec le code 404.
 Utilisé par make.py serve (aperçu local), check.py et og.py (pages ouvertes dans Chromium)."""
 import contextlib
 import functools
