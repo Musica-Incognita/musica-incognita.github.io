@@ -2206,19 +2206,19 @@
   "ZW": "Zimbabue"
  },
  "charts": {
-  "RS 21e": [
+  "rs-21st-century": [
    "Rolling Stone, The 250 Greatest Albums of the 21st Century So Far (2025)",
    "Rolling Stone s. XXI"
   ],
-  "Hammer 21e": [
+  "metal-hammer-21st-century": [
    "Metal Hammer, The 100 Greatest Metal Albums of the 21st Century",
    "Metal Hammer s. XXI"
   ],
-  "Hammer 10s": [
+  "metal-hammer-2010s": [
    "Metal Hammer, The 50 Best Metal Albums of the 2010s (votación de lectores)",
    "Metal Hammer años 2010"
   ],
-  "Ventes": [
+  "best-sellers": [
    "Wikipedia, lista de los álbumes más vendidos (ventas mundiales, orden de la lista)",
    "Más vendidos"
   ]

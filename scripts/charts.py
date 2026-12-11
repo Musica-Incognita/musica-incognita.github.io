@@ -294,41 +294,41 @@ def louder(slug, tag, pages):
 
 def main():
     entries = []
-    lists = [("RS500", rs500()),
-             ("RS 2000s", rs_gallery("100-best-albums-of-the-2000s-153375", "rs2000s", 100)),
-             ("RS 21e", rs_gallery("best-albums-21st-century-1235177256", "rs21", 250)),
-             ("Pitchfork 00s", pitchfork2000s()), ("Paste 300", paste300()), ("NME 500", nme500()), ("Apple 100", apple100())]
-    lists += [("RS Metal", rs_gallery("the-100-greatest-metal-albums-of-all-time-113614", "rsmetal", 100)),
-              ("RS Hip-hop", rs_gallery("best-hip-hop-albums-1323916", "rshiphop", 200)),
-              ("Hammer 21e", louder("the-100-greatest-metal-albums-of-the-21st-century", "louder21m", 12)),
-              ("Hammer 10s", louder("the-50-best-metal-albums-of-the-2010s", "louder10s", 5))]
-    lists.append(("Ventes", wp_bestselling()))
+    lists = [("rs-500", rs500()),
+             ("rs-2000s", rs_gallery("100-best-albums-of-the-2000s-153375", "rs2000s", 100)),
+             ("rs-21st-century", rs_gallery("best-albums-21st-century-1235177256", "rs21", 250)),
+             ("pitchfork-2000s", pitchfork2000s()), ("paste-300", paste300()), ("nme-500", nme500()), ("apple-100", apple100())]
+    lists += [("rs-metal", rs_gallery("the-100-greatest-metal-albums-of-all-time-113614", "rsmetal", 100)),
+              ("rs-hip-hop", rs_gallery("best-hip-hop-albums-1323916", "rshiphop", 200)),
+              ("metal-hammer-21st-century", louder("the-100-greatest-metal-albums-of-the-21st-century", "louder21m", 12)),
+              ("metal-hammer-2010s", louder("the-50-best-metal-albums-of-the-2010s", "louder10s", 5))]
+    lists.append(("best-sellers", wp_bestselling()))
     # listes nationales (poids 0,5 : « weight » de data/chart-lists.json) : pages Wikipédia quand le média d'origine n'a plus la liste en ligne
-    lists += [("RS Italia", wp_table("it", "I 100 migliori album italiani secondo Rolling Stone", "rs-italia",
+    lists += [("rs-italia", wp_table("it", "I 100 migliori album italiani secondo Rolling Stone", "rs-italia",
                                      ("pos", "album", "artist", "year"), section="Classifica")),
-              ("RS Indonesia", wp_table("id", "150 Album Indonesia Terbaik", "rsid150", ("pos", "year", "album", "artist"),
+              ("rs-indonesia", wp_table("id", "150 Album Indonesia Terbaik", "rsid150", ("pos", "year", "album", "artist"),
                                         fix=lambda a, b: (re.sub(r"\s+dkk\.?$", "", a), b))),  # « dkk. » : et al.
-              ("RS Brasil", wp_table("pt", "Lista dos 100 maiores discos da música brasileira pela Rolling Stone Brasil", "rsbr100",
+              ("rs-brasil", wp_table("pt", "Lista dos 100 maiores discos da música brasileira pela Rolling Stone Brasil", "rsbr100",
                                      ("pos", "album", "year", "artist")))]
     # listes de genre (poids 0,5)
-    lists += [("RS Latin 50", rs_gallery("best-latin-american-rock-albums-1234818717", "rslatin50", 50)),
-              ("RS Country", rs_gallery("best-country-albums-1234581876", "rscountry", 100)),
-              ("Jazzwise 100", wp_table("de", "The 100 Jazz Albums That Shook the World", "jazzwise100",  # jazzwise.com : 403
+    lists += [("rs-latin-rock", rs_gallery("best-latin-american-rock-albums-1234818717", "rslatin50", 50)),
+              ("rs-country", rs_gallery("best-country-albums-1234581876", "rscountry", 100)),
+              ("jazzwise-100", wp_table("de", "The 100 Jazz Albums That Shook the World", "jazzwise100",  # jazzwise.com : 403
                                         ("pos", "artist", "album", None, "year"))),
-              ("MOJO Reggae", mojo_reggae()),
-              ("Pitchfork IDM", p4k_list("10011-the-50-best-idm-albums-of-all-time", "p4k-idm")),
-              ("Pitchfork Ambient", p4k_list("9948-the-50-best-ambient-albums-of-all-time", "p4k-ambient")),
-              ("Thump 99", thump99())]
+              ("mojo-reggae", mojo_reggae()),
+              ("pitchfork-idm", p4k_list("10011-the-50-best-idm-albums-of-all-time", "p4k-idm")),
+              ("pitchfork-ambient", p4k_list("9948-the-50-best-ambient-albums-of-all-time", "p4k-ambient")),
+              ("thump-99", thump99())]
     p4k = pitchfork()
     for dec in ("60s", "70s", "80s", "90s", "10s"):
-        lists.append((f"Pitchfork {dec}", {p: v for (d, p), v in p4k.items() if d == dec}))
+        lists.append((f"pitchfork-{'20' if dec == '10s' else '19'}{dec}", {p: v for (d, p), v in p4k.items() if d == dec}))
     # erreurs manifestes des sources (vérifiées sur la page : image et texte se contredisent)
-    CORRECTIONS = {("NME 500", 77): ("The White Stripes", "White Blood Cells", 2001),  # NME affiche « De Stijl », déjà classé 395e
+    CORRECTIONS = {("nme-500", 77): ("The White Stripes", "White Blood Cells", 2001),  # NME affiche « De Stijl », déjà classé 395e
                    # entrées mal formées sur la page (titres inversés, ponctuation dans le nom, deux-points après le rang)
-                   ("RS Latin 50", 1): ("Café Tacvba", "Ré", 1994), ("RS Latin 50", 20): ("Moris", "Treinta minutos de vida", 1970),
-                   ("Pitchfork IDM", 45): ("M:I:5", "Maßstab 1:5", 1997), ("Thump 99", 55): ("Björk", "Debut", 1993),
-                   ("Thump 99", 84): ("Classixx", "Hanging Gardens", 2013), ("Thump 99", 14): ("Justice", "†", 2007),
-                   ("MOJO Reggae", 33): ("Augustus Pablo", "East of the River Nile", 1977)}
+                   ("rs-latin-rock", 1): ("Café Tacvba", "Ré", 1994), ("rs-latin-rock", 20): ("Moris", "Treinta minutos de vida", 1970),
+                   ("pitchfork-idm", 45): ("M:I:5", "Maßstab 1:5", 1997), ("thump-99", 55): ("Björk", "Debut", 1993),
+                   ("thump-99", 84): ("Classixx", "Hanging Gardens", 2013), ("thump-99", 14): ("Justice", "†", 2007),
+                   ("mojo-reggae", 33): ("Augustus Pablo", "East of the River Nile", 1977)}
     for lid, lst in lists:
         for (l2, p2), v in CORRECTIONS.items():
             if l2 == lid:

@@ -165,11 +165,11 @@ class TestCharts(unittest.TestCase):
         seeds = ("# FAMILY Rock\n## Hard rock\nLed Zeppelin | GB | | Led Zeppelin IV (1971)\n"
                  "Deep Purple | GB | | Machine Head (1972)\nQueen | GB | | A Night at the Opera (1975)\n")
         e = self.e
-        entries = [e("RS500", 5, "Led Zeppelin", "Led Zeppelin IV"), e("NME 500", 9, "Led Zeppelin", "Led Zeppelin IV"),
-                   e("RS500", 40, "Deep Purple", "Machine Head"), e("Paste 300", 60, "Deep Purple", "Machine Head"),
-                   e("RS500", 50, "Queen", "A Night at the Opera"),                      # un généraliste
-                   e("RS Metal", 2, "Queen", "A Night at the Opera"),                    # + un de genre : poids 1,5
-                   e("NME 500", 100, "Inconnu", "Album absent"), e("Paste 300", 100, "Inconnu", "Album absent")]
+        entries = [e("rs-500", 5, "Led Zeppelin", "Led Zeppelin IV"), e("nme-500", 9, "Led Zeppelin", "Led Zeppelin IV"),
+                   e("rs-500", 40, "Deep Purple", "Machine Head"), e("paste-300", 60, "Deep Purple", "Machine Head"),
+                   e("rs-500", 50, "Queen", "A Night at the Opera"),                      # un généraliste
+                   e("rs-metal", 2, "Queen", "A Night at the Opera"),                    # + un de genre : poids 1,5
+                   e("nme-500", 100, "Inconnu", "Album absent"), e("paste-300", 100, "Inconnu", "Album absent")]
         charts, artists, _ = self.run_charts(seeds, entries)
         ranked = [(g["t"], g["r"]) for g in charts["albums"]]
         self.assertEqual(ranked[0], ("Led Zeppelin IV", 1))
@@ -177,13 +177,13 @@ class TestCharts(unittest.TestCase):
         self.assertEqual(ranked[-1], ("A Night at the Opera", 4))  # poids total < 2 : après les albums de poids 2
         self.assertIn("Album absent", [t for t, _ in ranked])  # album hors base : gardé, sans fiche
         lz = artists["led-zeppelin"]["albums"][0]
-        self.assertEqual(sorted(lz["c"]), ["NME 500 #9", "RS500 #5"])  # badges posés sur la fiche
+        self.assertEqual(sorted(lz["c"]), ["nme-500 #9", "rs-500 #5"])  # badges posés sur la fiche
 
     def test_light_albums_follow_and_cut_to_hundreds(self):
         e = self.e
         # 249 albums cités une fois (positions 1 à 249) et un album cité deux fois, loin : 250 albums, 200 gardés
-        entries = [e("RS500", p, f"Artiste {p}", f"Album {p}") for p in range(1, 250)]
-        entries += [e("RS500", 400, "Double", "Deux fois"), e("NME 500", 400, "Double", "Deux fois")]
+        entries = [e("rs-500", p, f"Artiste {p}", f"Album {p}") for p in range(1, 250)]
+        entries += [e("rs-500", 400, "Double", "Deux fois"), e("nme-500", 400, "Double", "Deux fois")]
         charts, _, _ = self.run_charts("# FAMILY Rock\n## Hard rock\nX | GB | | Y (1970)\n", entries)
         albums = charts["albums"]
         self.assertEqual(len(albums), 200)  # dernière centaine complète
@@ -193,8 +193,8 @@ class TestCharts(unittest.TestCase):
     def test_tie(self):
         seeds = "# FAMILY Rock\n## Hard rock\nA | GB | | X (1970)\nB | GB | | Y (1971)\n"
         e = self.e
-        charts, _, _ = self.run_charts(seeds, [e("RS500", 20, "A", "X"), e("NME 500", 30, "A", "X"),
-                                               e("RS500", 30, "B", "Y"), e("NME 500", 20, "B", "Y")])
+        charts, _, _ = self.run_charts(seeds, [e("rs-500", 20, "A", "X"), e("nme-500", 30, "A", "X"),
+                                               e("rs-500", 30, "B", "Y"), e("nme-500", 20, "B", "Y")])
         self.assertEqual([g["r"] for g in charts["albums"]], [1, 1])  # ex æquo
 
     def test_artist_album_swap_only_for_nme(self):
@@ -202,15 +202,15 @@ class TestCharts(unittest.TestCase):
         seeds = ("# FAMILY Rock\n## Hard rock\nTwice | KR | | Fancy (2019)\n"
                  "Eric B. & Rakim | US | | Paid in Full (1987)\n")
         e = self.e
-        charts, artists, _ = self.run_charts(seeds, [e("MOJO Reggae", 31, "Hollie Cook", "Twice", 2014),
-                                                     e("NME 500", 185, "Paid in Full", "Eric B & Rakim")])
+        charts, artists, _ = self.run_charts(seeds, [e("mojo-reggae", 31, "Hollie Cook", "Twice", 2014),
+                                                     e("nme-500", 185, "Paid in Full", "Eric B & Rakim")])
         self.assertFalse(any("c" in a for a in artists["twice"]["albums"]))
-        self.assertEqual(artists["eric-b-rakim"]["albums"][0]["c"], ["NME 500 #185"])  # NME inverse bien ses colonnes
+        self.assertEqual(artists["eric-b-rakim"]["albums"][0]["c"], ["nme-500 #185"])  # NME inverse bien ses colonnes
 
     def test_chart_album_without_year(self):
         # régression : un album classé sans année recevait « y: null », que la base compacte omet (unpack ≠ db.json)
         charts, artists, _ = self.run_charts("# FAMILY Rock\n## Hard rock\nX | GB | | Y (1970)\n",
-                                             [self.e("RS Latin 50", 36, "X", "Sans date")])
+                                             [self.e("rs-latin-rock", 36, "X", "Sans date")])
         added = [x for x in artists["x"]["albums"] if x["t"] == "Sans date"]
         self.assertEqual(len(added), 1)
         self.assertNotIn("y", added[0])
@@ -219,17 +219,17 @@ class TestCharts(unittest.TestCase):
         # Weezer : le Blue Album (1994) est classé, pas le Green Album (2001), même listé en premier
         seeds = "# FAMILY Rock\n## Power pop\nWeezer | US | m | Weezer (Green Album) (2001); Weezer (Blue Album) (1994)\n"
         e = self.e
-        charts, artists, _ = self.run_charts(seeds, [e("RS500", 294, "Weezer", "Weezer (The Blue Album)", 1994),
-                                                     e("NME 500", 250, "Weezer", "Weezer", 1994)])
+        charts, artists, _ = self.run_charts(seeds, [e("rs-500", 294, "Weezer", "Weezer (The Blue Album)", 1994),
+                                                     e("nme-500", 250, "Weezer", "Weezer", 1994)])
         self.assertEqual([(g["t"], g["y"]) for g in charts["albums"]], [("Weezer (Blue Album)", 1994)])
         green, blue = artists["weezer"]["albums"]
         self.assertNotIn("c", green)
-        self.assertEqual(sorted(blue["c"]), ["NME 500 #250", "RS500 #294"])
+        self.assertEqual(sorted(blue["c"]), ["nme-500 #250", "rs-500 #294"])
 
     def test_trim_keeps_aggregate_albums(self):
         titles = [f"Album {i}" for i in range(1, 9)]
         seeds = "# FAMILY Rock\n## Art rock\nDavid Bowie | GB | | " + "; ".join(f"{t} ({1970 + i})" for i, t in enumerate(titles)) + "\n"
-        entries = [self.e(lst, 10 + i, "David Bowie", t) for i, t in enumerate(titles) for lst in ("RS500", "NME 500")]
+        entries = [self.e(lst, 10 + i, "David Bowie", t) for i, t in enumerate(titles) for lst in ("rs-500", "nme-500")]
         charts, artists, subgenres = self.run_charts(seeds, entries)
         build.trim_albums(artists, subgenres, charts, build.MAX_ALBUMS)
         self.assertEqual(len(artists["david-bowie"]["albums"]), 8)  # au-delà de MAX_ALBUMS : tous gardés

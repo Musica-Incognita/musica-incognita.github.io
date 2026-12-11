@@ -360,7 +360,7 @@ document.addEventListener('click', async e => { const b = e.target.closest('.ls 
   b.title = ok ? T('listen.copied') : T('listen.copy_failed');
   clearTimeout(b._t); b._t = setTimeout(() => { b.innerHTML = ICO_COPY; b.classList.remove('ok'); b.title = T('listen.copy_title'); }, 1500); });
 // badge de classement : « RS 21e #3 » -> « Rolling Stone XXIe #3 », nom complet au survol
-// « RS500 #5 » (identifiant interne) -> « Rolling Stone 500 #5 » (nom court traduit) ; nom complet en infobulle
+// « rs-500 #5 » (identifiant interne) -> « Rolling Stone 500 #5 » (nom court traduit) ; nom complet en infobulle
 const chartOf = c => { const m = c.match(/^(.*) #(\d+)$/), l = m && DB.charts.lists.find(x => x.id === m[1]); return l ? [l, m[2]] : null; };
 const chartName = c => { const o = chartOf(c); return o ? o[0].short + ' #' + o[1] : c; };
 const ctag = c => { const o = chartOf(c);

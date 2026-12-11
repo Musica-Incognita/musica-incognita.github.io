@@ -21,7 +21,8 @@ la page du site. Un changement de format incrémente `version` (`VERSION` dans `
 
 Album d'un artiste : `title`, `year` (`null` si inconnue), `kind` (`live`, `compil`, `EP`, `single`, `BO` ou `null` pour un album
 studio), `musicbrainz`, `fromCharts` (ajouté parce que classé), `aggregateRank` (rang dans le classement agrégé),
-`charts` (`list`, `name`, `position`). Artiste proche : `why` = `same-scene` (même sous-genre) et/ou `editorial`.
+`charts` (`list`, `name`, `position` ; `list` : identifiant du classement, en anglais, sans espace, ex. `rs-500`,
+`pitchfork-1990s`, `best-sellers` depuis la version 4). Artiste proche : `why` = `same-scene` (même sous-genre) et/ou `editorial`.
 
 Les anciennes ressources (`aliases`) ont aussi leur fichier, copie de la nouvelle (version 2 ; en version 1,
 `aliases` associait deux identifiants).

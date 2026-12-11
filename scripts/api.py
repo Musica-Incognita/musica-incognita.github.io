@@ -14,7 +14,8 @@ import json
 import re
 from pathlib import Path
 
-VERSION = 3  # 2 : aliases en chemins de ressources (un sous-genre retiré peut renvoyer à une famille) ; 3 : composition « unknown »
+VERSION = 4  # 2 : aliases en chemins de ressources (un sous-genre retiré peut renvoyer à une famille) ; 3 : composition « unknown » ;
+# 4 : identifiants des classements en anglais, sans espace (rs-500, best-sellers…)
 LICENSE = "CC BY 4.0, Musica Incognita (LICENSE-DATA.md)"
 COMPOSITION = {"": "unknown", "m": "male", "f": "female", "fx": "mixed", "nb": "non-binary"}  # docs/donnees.md, « Composition »
 WHY = {"s": "same-scene", "e": "editorial"}
@@ -56,7 +57,7 @@ def build_api(db, site_url):
     def chart_name(lid):
         return multi(lists[lid]["short"], lambda t: (t["charts"].get(lid) or [None, None])[1])
 
-    def rank(tag):  # « RS500 #12 » -> {"list": "RS500", "name": …, "position": 12}
+    def rank(tag):  # « rs-500 #12 » -> {"list": "rs-500", "name": …, "position": 12}
         m = re.fullmatch(r"(.*) #(\d+)", tag)
         if not m or m.group(1) not in lists:
             return {"list": tag}

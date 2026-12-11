@@ -549,7 +549,7 @@ def aggregate_charts(artists):
         if e["artist"] in ALBUM_ARTIST:  # compilation attribuable à un artiste (producteur)
             e = dict(e, artist=ALBUM_ARTIST[e["artist"]].get(e["album"], e["artist"]))
         # artiste et album inversés par la source : NME seulement (ailleurs, un titre peut être le nom d'un autre artiste)
-        if e["list"].startswith("NME") and not e["key"] and not aid_of(e) and resolve(e["album"]):
+        if e["list"] == "nme-500" and not e["key"] and not aid_of(e) and resolve(e["album"]):
             e = dict(e, artist=e["album"], album=e["artist"])
         if re.fullmatch(r"[IVX]+", e["album"].strip()):  # titre réduit à un numéro (« IV ») : préfixé par l'artiste
             e = dict(e, album=e["artist"] + " " + e["album"].strip())
