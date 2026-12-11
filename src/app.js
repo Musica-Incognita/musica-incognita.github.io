@@ -761,6 +761,7 @@ const WHY = () => ({ e: T('related.editorial_link'), s: T('related.same_scene') 
 function artistPage(id) {
   const a = A[id]; if (!a) return notFound();
   const sims = a.sim.map(([b, why]) => ({ a: A[b], why })).filter(x => pass(x.a));
+  // artistes proches : liens éditoriaux d'abord, puis même scène ; drapeau et genre de chacun
   const near = sims.filter(x => x.why !== 's');
   const scene = sims.filter(x => x.why === 's');
   const s0 = S[a.subs[0]];
@@ -779,8 +780,7 @@ function artistPage(id) {
   <section class="art-s"><h3 class="sec">${T('artist.essential_albums', { n: a.albums.length })}</h3>
   <ol class="al">${start.concat(more).map(albLi).join('')}</ol>
   ${fold ? `<button class="all" id="albMore" aria-expanded="false">${T('artist.show_more_albums', { n: a.albums.length - 3 })}</button>` : ''}</section>
-  ${near.length ? `<section class="art-s"><h3 class="sec">${T('artist.related_artists')}</h3>${inl(near.map(x => `${aLink(x.a)} <small title="${esc(x.why.split('').map(w => WHY()[w]).join(' + '))}">(${esc(S[x.a.subs[0]].name)})</small>`))}</section>` : ''}
-  ${scene.length ? `<section class="art-s"><h3 class="sec">${T('artist.same_scene')}</h3>${inl(scene.map(x => `${aLink(x.a)} <small>(${esc(country(x.a.country))})</small>`))}</section>` : ''}</div>
+  ${sims.length ? `<section class="art-s"><h3 class="sec">${T('artist.related_artists')}</h3>${inl(near.concat(scene).map(x => `${aLink(x.a)} <small title="${esc(x.why.split('').map(w => WHY()[w]).join(' + '))}"><span title="${esc(country(x.a.country))}">${flagOf(x.a.country)}</span> (${esc(S[x.a.subs[0]].name)})</small>`)).replace('<ul class="inl">', '<ul class="inl" id="simList">')}</section>` : ''}</div>
   <div class="pg-info">
   <div class="pg-box"><table class="infobox"><caption>${T('common.general_information')}</caption>
     ${wikiRow(a)}
@@ -810,6 +810,21 @@ function wikiRow(a) {
 const DYN = document.head.appendChild(Object.assign(document.createElement('style'), { id: 'dyn' }));
 const pgSize = new ResizeObserver(() => { const ph = $('#main .ph'), ln = $('#main .ph-line'), ft = $('#main .foot');
   DYN.textContent = ph && ft ? `:root{--band-h:${ph.offsetHeight + (ln ? ln.offsetHeight : 0)}px;--foot-h:${ft.offsetHeight + parseFloat(getComputedStyle($('#main')).paddingBottom)}px}` : ''; });
+
+// liste en ligne repliée sur FOLD_ROWS lignes, suivie de « Afficher plus (n) » / « Réduire » ; repliée, elle se
+// recalcule quand sa largeur change (lignes qui tiennent selon la largeur de l'écran)
+const FOLD_ROWS = 3;
+function foldRows(ul, label) {
+  const b = Object.assign(document.createElement('button'), { className: 'all' }); b.setAttribute('aria-expanded', 'false'); ul.after(b);
+  const fit = () => { if (b.getAttribute('aria-expanded') === 'true') return;
+    const li = [...ul.children]; li.forEach(l => l.hidden = false);
+    const cut = [...new Set(li.map(l => l.offsetTop))].sort((x, y) => x - y)[FOLD_ROWS];
+    const hide = cut === undefined ? [] : li.filter(l => l.offsetTop >= cut);
+    hide.forEach(l => l.hidden = true); b.hidden = !hide.length; b.textContent = label(hide.length); };
+  b.onclick = () => { const o = b.getAttribute('aria-expanded') !== 'true'; b.setAttribute('aria-expanded', o);
+    if (o) { [...ul.children].forEach(l => l.hidden = false); b.textContent = T('common.show_less'); } else fit(); };
+  new ResizeObserver(fit).observe(ul);
+}
 
 function render() {
   const h = route();
@@ -864,6 +879,7 @@ function render() {
     b.onclick = () => { const o = c.classList.toggle('open'); b.textContent = o ? T('common.show_less') : T('page.show_all'); }; c.after(b); });
   pgSize.disconnect(); DYN.textContent = '';
   if (w.querySelector('.pg')) ['.ph', '.foot'].forEach(x => pgSize.observe($('#main ' + x)));
+  const sl = $('#simList'); if (sl) foldRows(sl, n => T('artist.show_more_artists', { n }));
   const am = $('#albMore');  // albums repliés de la fiche artiste
   if (am) am.onclick = () => { const o = am.getAttribute('aria-expanded') !== 'true';
     w.querySelectorAll('ol.al li[data-more]').forEach(li => li.hidden = !o); am.setAttribute('aria-expanded', o);

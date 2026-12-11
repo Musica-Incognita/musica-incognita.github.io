@@ -56,9 +56,10 @@ Capture : [web-sous-genre.png](captures/web-sous-genre.png), [mobile-sous-genre.
 3. « Albums incontournables » : liste numérotée des albums (1 à 5 selon la discographie et les classements ; tous ceux du classement agrégé, jusqu'à 9).
    À partir de 5 albums, seuls les 3 premiers sont affichés, suivis du bouton `.all` « Afficher plus (n albums) » /
    « Réduire » ; avec 4 albums ou moins, tous (le bouton n'en montrerait qu'un).
-4. « Artistes proches » puis « Même scène » : listes en ligne de pastilles.
+4. « Artistes proches » : liens éditoriaux puis même scène, en une liste de pastilles (nom, composition, drapeau,
+   genre entre parenthèses), repliée sur 3 lignes (`foldRows()`) avec « Afficher plus (n artistes) » / « Réduire ».
 
-Sections (`section.art-s` : albums, proches, même scène) : sur ordinateur, même hauteur allouée entre le bandeau et
+Sections (`section.art-s` : albums, artistes proches) : sur ordinateur, même hauteur allouée entre le bandeau et
 le pied de page (`flex: 1 1 0` ; une section plus longue garde sa hauteur, les autres se partagent le reste), pour
 ne pas laisser de grand vide sous la dernière. Titres `h3.sec` alignés sur le fil d'Ariane (`--crumb-shift`), contenu
 aligné sur le nom de l'artiste. L'album prime sur la catégorie : titres de section en `--t-lead`, titres d'albums et

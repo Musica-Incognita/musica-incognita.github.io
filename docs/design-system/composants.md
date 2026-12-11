@@ -190,7 +190,8 @@ Variantes :
   service ouvre sa recherche et le retient pour tous les albums. Fermé par Échap (focus rendu au bouton), un clic
   ailleurs, un second clic sur le bouton ou le focus hors du menu.
 - **Liste en ligne** `ul.inl` : pastilles md sur fond `--box`, texte `--fg`, précision en `<small>` `--mut`
-  (artistes proches, même scène).
+  (artistes proches : drapeau et genre). Repliable sur `FOLD_ROWS` (3) lignes par `foldRows()` (`app.js`) : pastilles
+  au-delà masquées (`li[hidden]`), bouton `.all` « Afficher plus (n) » / « Réduire », recalculé quand la largeur change.
 
 ## Colonne des filtres (`aside`)
 - Titres de groupe (« Pays », « Composition », « Décennie de l'album », « Styles ») : Inter 600 `--t-sm`, `--fg`
@@ -269,7 +270,7 @@ Variantes :
   `--s-3` / `--s-5`. Jamais de barre de défilement dans le bloc : il s'agrandit si son contenu l'exige (longue liste
   de sous-genres voisins).
   - Ordinateur : colonne `.pg-info` (`--info-col-w`, 380 px) à droite de `.pg-main` (fiche artiste : albums,
-    proches, même scène ; sous-genre : discographie, voir aussi), du filet du bandeau au pied de page, collée au bord
+    proches ; sous-genre : discographie, voir aussi), du filet du bandeau au pied de page, collée au bord
     droit, filet gauche `--line`. Le bloc est collant sous l'en-tête et le filet de famille, d'au moins la hauteur de
     l'écran moins l'en-tête, le bandeau et le pied de page (`--band-h`, `--foot-h` : mesurés par `src/app.js`, écrits
     en tokens de `:root` dans la feuille `#dyn`) ; dessous, la colonne reste blanche. Sans défilement, le filet du

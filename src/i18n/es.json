@@ -63,10 +63,13 @@
  "artist.orchestra": "Orquesta",
  "artist.other": "Otro",
  "artist.related_artists": "Artistas relacionados",
- "artist.same_scene": "Misma escena",
  "artist.show_more_albums": {
   "one": "Mostrar más ({n} álbum)",
   "other": "Mostrar más ({n} álbumes)"
+ },
+ "artist.show_more_artists": {
+  "one": "Mostrar más ({n} artista)",
+  "other": "Mostrar más ({n} artistas)"
  },
  "artist.show_rankings": "Mostrar las clasificaciones del álbum",
  "artist.solo_artist": "Artista en solitario",

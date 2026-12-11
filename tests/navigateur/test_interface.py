@@ -141,6 +141,24 @@ class Interface(PageTest):
         expect(p.locator("ol.al > li:visible")).to_have_count(4)
         expect(p.locator("#albMore")).to_have_count(0)
 
+    def test_artistes_proches_replies_sur_trois_lignes(self):
+        # liens éditoriaux et même scène dans une seule liste, repliée sur 3 lignes ; « Afficher plus » montre le reste
+        p = self.page
+        self.open("/artist/the-beatles/?lang=fr")
+        liste, bouton = p.locator("#simList"), p.locator("#simList + button.all")
+        lignes = lambda: liste.evaluate("u => new Set([...u.children].filter(l => !l.hidden).map(l => l.offsetTop)).size")
+        total = liste.locator("li").count()
+        visibles = liste.locator("li:visible").count()
+        self.assertLessEqual(lignes(), 3)
+        self.assertLess(visibles, total)
+        expect(bouton).to_have_text(f"Afficher plus ({total - visibles} artistes)")
+        expect(liste.locator("li").first.locator(".flag")).to_have_count(1)
+        bouton.click()
+        expect(liste.locator("li:visible")).to_have_count(total)
+        expect(bouton).to_have_text("Réduire")
+        bouton.click()
+        expect(liste.locator("li:visible")).to_have_count(visibles)
+
     def test_pluriel_sans_variables(self):
         # régression : T() sur une clé au pluriel sans { n } levait une TypeError
         self.open("/?lang=fr")

@@ -282,6 +282,7 @@ button.pill{font-family:inherit;cursor:pointer}
 ul.inl{display:flex;flex-wrap:wrap;gap:var(--s-2);margin:var(--s-1) 0 var(--s-3);padding:0;list-style:none}
 ul.inl li{background:var(--box);color:var(--fg)}
 ul.inl small{color:var(--mut)}
+ul.inl li[hidden]{display:none}  /* repliée (« Afficher plus ») : display des pastilles l'emporterait sur [hidden] */
 .ms .sel>span{padding-right:var(--s-1);border-color:var(--fg);background:var(--fg);color:var(--bg)}
 .ms .sel b{margin-left:var(--s-1);padding:0 var(--s-1);font-weight:var(--fw-regular);opacity:var(--o-soft);cursor:pointer}
 .ms .sel b:hover{opacity:1}
