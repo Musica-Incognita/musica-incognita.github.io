@@ -75,7 +75,10 @@
   --icon-xs:14px;--icon-sm:16px;--icon-md:20px;--icon-lg:24px;--icon-xl:28px;
   --check-xs:12px;--check-sm:14px;--check-md:16px;--check-lg:20px;--check-xl:24px;
   --control-h:var(--ctl-h-md);--control-h-lg:var(--ctl-h-lg);--icon:var(--icon-md);--logo-size:56px;--t-brand:30px;--check:var(--check-md);
-  --header-h:80px;--side-w:260px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--info-col-w:380px;--band-h:0px;--foot-h:0px;--crumb-shift:calc(var(--gutter) / -2);--set-w:288px;--rk-pos-w:30em;--rk-pos-lines:3;--wt-lines:2;--rk-bleed:calc(var(--gutter) / -2);--gutter:clamp(16px,3vw,40px);
+  --header-h:80px;--side-w:260px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--info-col-w:380px;--v-lines:1;
+  /* infobox de la fiche artiste (ordinateur) : part de hauteur d'une ligne de texte réservée : bloc (écran moins
+     en-tête, bandeau, pied) moins la légende et les 6 filets, en 11 parts (3 lignes à 1 ligne, 4 à 2 lignes) */
+  --info-unit:calc((var(--viewport-h) - var(--header-h) - var(--band-h) - var(--foot-h) - 2 * var(--s-4) - var(--t-lg) * var(--lh-snug) - 6 * var(--bw)) / 11);--band-h:0px;--foot-h:0px;--crumb-shift:calc(var(--gutter) / -2);--set-w:288px;--rk-pos-w:30em;--rk-pos-lines:3;--wt-lines:2;--rk-bleed:calc(var(--gutter) / -2);--gutter:clamp(16px,3vw,40px);
   --search-w:720px;--col-min:340px;--text-w:72ch;--label-w:40%;--menu-h:280px;--sugg-h:60vh;--drawer-w:min(330px,86vw);
   --hero-pad:clamp(var(--s-6),3.5vw,var(--s-9));--chev:6px;--chev-gap:5px;--chev-bw:1.6px;--chev-rot:45deg;--clip-lines:2;--inline-ico-shift:-.14em;--star-shift:-.22em;--inline-ico-size:1em;--viewport-h:100vh;
   --dur:.2s;--dur-side:.3s;--ease-side:cubic-bezier(.2,.7,.2,1);
@@ -421,6 +424,12 @@ table.rk .eq{display:block;font:var(--fw-regular) var(--t-xs) var(--txt);color:v
 .pg-info .infobox th{padding:var(--s-3) var(--s-2) var(--s-3) var(--s-5);vertical-align:middle}
 .pg-info .infobox td{padding:var(--s-3) var(--s-5) var(--s-3) var(--s-2)}
 .pg-info .infobox td[colspan]{padding-left:var(--s-5)}
+/* fiche artiste : --v-lines lignes réservées par valeur (tr.l1, tr.l2 : hauteur de la case), coupée au-delà, centrée
+   verticalement comme le libellé ; même hauteur pour tous les artistes */
+.pg-info .infobox tr[class^="l"]>td{height:max(var(--v-lines) * var(--lh-body) * var(--t-body),var(--v-lines) * var(--info-unit) - var(--s-6));vertical-align:middle}  /* --s-6 : marges haute et basse (--s-3) */
+.pg-info .infobox .v{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:var(--v-lines);overflow:hidden}
+.pg-info .infobox tr.l2{--v-lines:2}
+.infobox .na{color:var(--mut)}
 .pg-main>h3:first-child,.art-s:first-child>h3{margin-top:0}
 /* titres de section (fiches artiste et sous-genre) alignés sur le fil d'Ariane, contenu sur le nom */
 h3.sec{margin-left:var(--crumb-shift)}
@@ -551,6 +560,7 @@ ol.al.plain li::before{content:none}
   main>div.w:has(.art-s)>.ph>h2{text-align:center}
   .pg:has(.art-s) .infobox caption{position:absolute;width:var(--bw);height:var(--bw);overflow:hidden;clip-path:inset(50%);white-space:nowrap}
   .art-s ol.al li{font-size:var(--t-lead)}
+  .pg-info{--info-unit:0px}  /* mobile : lignes à leur hauteur réservée, sans étirement */
   .art-s ol.al i,.art-s ol.al li::before{font-size:var(--t-md)}
   .cols{grid-template-columns:minmax(0,1fr)}
   table.wt,table.wt tbody{display:block}

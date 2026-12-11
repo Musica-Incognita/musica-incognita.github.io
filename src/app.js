@@ -784,12 +784,12 @@ function artistPage(id) {
   <div class="pg-info">
   <div class="pg-box"><table class="infobox"><caption>${T('common.general_information')}</caption>
     ${wikiRow(a)}
-    <tr><th>${T('common.origin')}</th><td>${countryF(a.country)}</td></tr>
-    ${a.type ? `<tr><th>${T('artist.type')}</th><td>${typeName(a.type)}</td></tr>` : ''}
-    <tr><th>${T('common.composition')}</th><td>${compSym(a)} ${compTitle(a)}</td></tr>
-    ${a.begin ? `<tr><th>${a.type === 'Person' ? T('artist.born') : T('artist.active_since')}</th><td>${a.begin}</td></tr>` : ''}
-    <tr><th>${T('artist.genres')}</th><td>${a.subs.map(sLink).join('<br>')}</td></tr>
-    <tr><th>${fams.length > 1 ? T('artist.families') : T('common.family')}</th><td>${fams.map(x => `<a href="#/family/${x}">${esc(F[x].name)}</a>`).join(', ')}</td></tr>
+    ${infoRow(T('common.origin'), countryF(a.country), 1, country(a.country))}
+    ${infoRow(T('artist.type'), a.type && typeName(a.type), 1)}
+    ${infoRow(T('common.composition'), `${compSym(a)} ${compTitle(a)}`, 2)}
+    ${infoRow(a.type === 'Person' ? T('artist.born') : T('artist.active_since'), a.begin, 1)}
+    ${infoRow(T('artist.genres'), a.subs.map(sLink).join(', '), 2, a.subs.map(x => S[x].name).join(', '))}
+    ${infoRow(fams.length > 1 ? T('artist.families') : T('common.family'), fams.map(x => `<a href="#/family/${x}">${esc(F[x].name)}</a>`).join(', '), 2, fams.map(x => F[x].name).join(', '))}
    </table></div>
   </div></div>`;
 }
@@ -798,12 +798,17 @@ function artistPage(id) {
 // en anglais, sinon dans une autre langue du site, signalée après le titre
 function wikiRow(a) {
   const w = PACK.wiki[DB.artists.indexOf(a)];
-  if (!w) return '';
+  if (!w) return infoRow(T('artist.wikipedia'), '', 2, '', T('artist.no_wikipedia'));
   const [l, t] = Array.isArray(w) ? w : [LANG, w], title = t === 1 ? a.name : t;
   const url = `https://${l}.wikipedia.org/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}`;
   const other = l === LANG ? '' : ` <small>(${esc(new Intl.DisplayNames(LOCALE, { type: 'language' }).of(l))})</small>`;
-  return `<tr><th>${T('artist.wikipedia')}</th><td>${ext(url, esc(title)).replace('<a ', `<a hreflang="${l}" lang="${l}" `)}${other}</td></tr>`;
+  return infoRow(T('artist.wikipedia'), `${ext(url, esc(title)).replace('<a ', `<a hreflang="${l}" lang="${l}" `)}${other}`, 2, title);
 }
+// ligne de l'infobox de la fiche artiste : 7 lignes toujours présentes, de même hauteur pour tous les artistes ; valeur
+// sur n lignes réservées (1 : origine, type, année ; 2 : les autres), coupée au-delà (texte entier en infobulle) ;
+// valeur absente : mention grise
+const infoRow = (label, html, n, title = '', none = T('artist.not_available')) =>
+  `<tr class="l${n}"><th>${label}</th><td><div class="v"${title ? ` title="${esc(title)}"` : ''}>${html || `<span class="na">${none}</span>`}</div></td></tr>`;
 
 // colonne d'informations (fiches artiste et sous-genre) : hauteurs du bandeau et du pied de page mesurées, écrites
 // en tokens de :root dans la feuille #dyn (jamais d'attribut style) ; le CSS en tire la hauteur du bloc collant

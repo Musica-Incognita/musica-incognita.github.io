@@ -60,6 +60,8 @@
  "artist.families": "Familias",
  "artist.genres": "Géneros",
  "artist.hide_rankings": "Ocultar las clasificaciones del álbum",
+ "artist.no_wikipedia": "Sin artículo en Wikipedia",
+ "artist.not_available": "No disponible",
  "artist.orchestra": "Orquesta",
  "artist.other": "Otro",
  "artist.related_artists": "Artistas relacionados",

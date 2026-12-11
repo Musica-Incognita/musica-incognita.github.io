@@ -178,6 +178,19 @@ class Interface(PageTest):
         self.assertLessEqual(page(), 0)
         self.assertGreater(zone(), 0)
 
+    def test_informations_generales_identiques_entre_artistes(self):
+        # 7 lignes toujours présentes, de même hauteur quels que soient les champs connus ; absents : mention grise
+        p = self.page
+        hauteurs = lambda: p.locator(".pg-info .infobox tr").evaluate_all("l => l.map(r => Math.round(r.getBoundingClientRect().height))")
+        self.open("/artist/the-beatles/?lang=fr")
+        p.wait_for_function("document.getElementById('dyn').textContent !== ''")
+        beatles = hauteurs()
+        self.assertEqual(len(beatles), 7)
+        self.open("/artist/the-faces/?lang=fr")  # sans article Wikipédia, type ni année
+        p.wait_for_function("document.getElementById('dyn').textContent !== ''")
+        self.assertEqual(hauteurs(), beatles)
+        expect(p.locator(".pg-info .infobox .na").first).to_have_text("Pas d’article Wikipédia")
+
     def test_pluriel_sans_variables(self):
         # régression : T() sur une clé au pluriel sans { n } levait une TypeError
         self.open("/?lang=fr")
