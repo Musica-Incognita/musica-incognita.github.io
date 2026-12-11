@@ -738,22 +738,24 @@ function subPage(id) {
   const topC = Object.entries(cc).sort((a, b) => b[1] - a[1]).slice(0, 3).map(e => countryF(e[0]));
   const ns = Object.fromEntries(COMPS.map(k => [k, 0])); ar.forEach(a => ns[compOf(a)]++);
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › <a href="#/family/${f.id}">${esc(f.name)}</a> › ${esc(s.name)}</div>
-  <h2>${esc(s.name)}</h2>
-  <table class="infobox"><caption>${esc(s.name)}</caption>
-   <tr><th>${T('common.family')}</th><td><a href="#/family/${f.id}">${esc(f.name)}</a></td></tr>
-   <tr><th>${T('common.period')}</th><td>${esc(s.era)}</td></tr>
-   <tr><th>${T('subgenre.origins')}</th><td>${topC.join(', ')}</td></tr>
-   <tr><th>${T('common.artists')}</th><td>${ar.length}</td></tr>
-   <tr><th>${T('common.composition')}</th><td>${COMPS.filter(k => ns[k]).map(k => `${ns[k]} <span class="inline-ico comp-${k}">${ICO[k]}</span>`).join(' · ')}</td></tr>
-   ${related.length ? `<tr><td colspan="2" class="hd">${T('subgenre.neighbouring_subgenres')}</td></tr><tr><td colspan="2">${related.map(sLink).join(' · ')}</td></tr>` : ''}
-  </table>
-  <p class="lead wide"><b>${esc(s.name)}</b> (${esc(s.era)}) - ${esc(s.desc)}</p>
+  <h2>${esc(s.name)}</h2><div class="sub-t">${esc(s.desc)}</div>
+  <div class="pg"><div class="pg-main">
   <h3 class="sec">${T('subgenre.core_discography')}${shown.length !== ar.length ? ` <small>· ${T('subgenre.shown_with_filters', { shown: shown.length, total: ar.length })}</small>` : ''}</h3>
   <p class="hat">${T('subgenre.core_discography_note')}</p>
   ${shown.length ? `<ol class="al plain">${shown.filter(a => a.albums[0]).map(a => { const x = pickOf(a, id);
     return `<li><span class="al-t">${albumTxt(x)}</span>${listen(a, x)}<div class="al-s"><div>${aLink(a)}</div><div>${countryF(a.country)}</div></div></li>`; }).join('')}</ol>` : `<p class="empty">${T('table.none')}</p>`}
   <h3 class="sec">${T('subgenre.see_also')}</h3>
-  <p>${T('subgenre.see_also_family', { family: `<a href="#/family/${f.id}">${esc(f.name)}</a>`, list: f.subs.filter(x => x !== id).map(sLink).join(' · ') })}</p>`;
+  <p>${T('subgenre.see_also_family', { family: `<a href="#/family/${f.id}">${esc(f.name)}</a>`, list: f.subs.filter(x => x !== id).map(sLink).join(' · ') })}</p></div>
+  <div class="pg-info">
+  <div class="pg-box"><table class="infobox"><caption>${T('common.general_information')}</caption>
+    <tr><th>${T('common.family')}</th><td><a href="#/family/${f.id}">${esc(f.name)}</a></td></tr>
+    <tr><th>${T('common.period')}</th><td>${esc(s.era)}</td></tr>
+    <tr><th>${T('subgenre.origins')}</th><td>${topC.join(', ')}</td></tr>
+    <tr><th>${T('common.artists')}</th><td>${ar.length}</td></tr>
+    <tr><th>${T('common.composition')}</th><td>${COMPS.filter(k => ns[k]).map(k => `${ns[k]} <span class="inline-ico comp-${k}">${ICO[k]}</span>`).join(' · ')}</td></tr>
+    ${related.length ? `<tr><td colspan="2"><div class="hd">${T('subgenre.neighbouring_subgenres')}</div>${related.map(sLink).join(' · ')}</td></tr>` : ''}
+   </table></div>
+  </div></div>`;
 }
 const WHY = () => ({ e: T('related.editorial_link'), s: T('related.same_scene') });
 function artistPage(id) {
@@ -773,14 +775,14 @@ function artistPage(id) {
   const start = ed.length ? ed : chA.slice(0, 3), more = ed.length ? chA : chA.slice(3);
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › <a href="#/family/${s0.family}">${esc(F[s0.family].name)}</a> › ${sLink(s0.id)} › ${esc(a.name)}</div>
   <h2>${esc(a.name)}</h2>
-  <div class="art"><div class="art-c">
-  <section class="art-s"><h3 class="sec">${T('artist.essential_albums')}</h3>
+  <div class="pg"><div class="pg-main">
+  <section class="art-s"><h3 class="sec">${T('artist.essential_albums', { n: a.albums.length })}</h3>
   <ol class="al">${start.concat(more).map(albLi).join('')}</ol>
   ${fold ? `<button class="all" id="albMore" aria-expanded="false">${T('artist.show_more_albums', { n: a.albums.length - 3 })}</button>` : ''}</section>
   ${near.length ? `<section class="art-s"><h3 class="sec">${T('artist.related_artists')}</h3>${inl(near.map(x => `${aLink(x.a)} <small title="${esc(x.why.split('').map(w => WHY()[w]).join(' + '))}">(${esc(S[x.a.subs[0]].name)})</small>`))}</section>` : ''}
   ${scene.length ? `<section class="art-s"><h3 class="sec">${T('artist.same_scene')}</h3>${inl(scene.map(x => `${aLink(x.a)} <small>(${esc(country(x.a.country))})</small>`))}</section>` : ''}</div>
-  <div class="art-info">
-  <table class="infobox"><caption>${T('artist.general_information')}</caption>
+  <div class="pg-info">
+  <div class="pg-box"><table class="infobox"><caption>${T('common.general_information')}</caption>
     ${wikiRow(a)}
     <tr><th>${T('common.origin')}</th><td>${countryF(a.country)}</td></tr>
     ${a.type ? `<tr><th>${T('artist.type')}</th><td>${typeName(a.type)}</td></tr>` : ''}
@@ -788,7 +790,7 @@ function artistPage(id) {
     ${a.begin ? `<tr><th>${a.type === 'Person' ? T('artist.born') : T('artist.active_since')}</th><td>${a.begin}</td></tr>` : ''}
     <tr><th>${T('artist.genres')}</th><td>${a.subs.map(sLink).join('<br>')}</td></tr>
     <tr><th>${fams.length > 1 ? T('artist.families') : T('common.family')}</th><td>${fams.map(x => `<a href="#/family/${x}">${esc(F[x].name)}</a>`).join(', ')}</td></tr>
-   </table>
+   </table></div>
   </div></div>`;
 }
 
@@ -802,6 +804,12 @@ function wikiRow(a) {
   const other = l === LANG ? '' : ` <small>(${esc(new Intl.DisplayNames(LOCALE, { type: 'language' }).of(l))})</small>`;
   return `<tr><th>${T('artist.wikipedia')}</th><td>${ext(url, esc(title)).replace('<a ', `<a hreflang="${l}" lang="${l}" `)}${other}</td></tr>`;
 }
+
+// colonne d'informations (fiches artiste et sous-genre) : hauteurs du bandeau et du pied de page mesurées, écrites
+// en tokens de :root dans la feuille #dyn (jamais d'attribut style) ; le CSS en tire la hauteur du bloc collant
+const DYN = document.head.appendChild(Object.assign(document.createElement('style'), { id: 'dyn' }));
+const pgSize = new ResizeObserver(() => { const ph = $('#main .ph'), ft = $('#main .foot');
+  DYN.textContent = ph && ft ? `:root{--band-h:${ph.offsetHeight}px;--foot-h:${ft.offsetHeight + parseFloat(getComputedStyle($('#main')).paddingBottom)}px}` : ''; });
 
 function render() {
   const h = route();
@@ -853,6 +861,8 @@ function render() {
     if (li.length ? new Set(li.map(l => l.offsetTop)).size <= 2 : c.scrollHeight <= c.clientHeight + 2) { c.classList.add('fits'); return; }
     const b = document.createElement('button'); b.className = 'all'; b.textContent = T('page.show_all');
     b.onclick = () => { const o = c.classList.toggle('open'); b.textContent = o ? T('common.show_less') : T('page.show_all'); }; c.after(b); });
+  pgSize.disconnect(); DYN.textContent = '';
+  if (w.querySelector('.pg')) ['.ph', '.foot'].forEach(x => pgSize.observe($('#main ' + x)));
   const am = $('#albMore');  // albums repliés de la fiche artiste
   if (am) am.onclick = () => { const o = am.getAttribute('aria-expanded') !== 'true';
     w.querySelectorAll('ol.al li[data-more]').forEach(li => li.hidden = !o); am.setAttribute('aria-expanded', o);

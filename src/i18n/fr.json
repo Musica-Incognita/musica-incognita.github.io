@@ -53,9 +53,11 @@
  "artist.born": "Naissance",
  "artist.character": "Personnage",
  "artist.choir": "Chœur",
- "artist.essential_albums": "Albums incontournables",
+ "artist.essential_albums": {
+  "one": "Album incontournable",
+  "other": "Albums incontournables"
+ },
  "artist.families": "Familles",
- "artist.general_information": "Informations générales",
  "artist.genres": "Genres",
  "artist.hide_rankings": "Masquer les classements de l’album",
  "artist.orchestra": "Orchestre",
@@ -94,6 +96,7 @@
  "common.family": "Famille",
  "common.filtered_search": "Recherche filtrée",
  "common.filters": "Filtres",
+ "common.general_information": "Informations générales",
  "common.home": "Accueil",
  "common.license": "Licence",
  "common.map": "Carte",

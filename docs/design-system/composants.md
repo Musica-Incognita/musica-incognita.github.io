@@ -259,14 +259,16 @@ Variantes :
 - Légende : bande pleine `--fs`, texte `--on-fs`, Archivo 700 `--t-md` (nom du sous-genre ; « Informations générales » sur
   la fiche artiste, dont le nom est déjà le titre de la page).
 - Lignes : libellé (`--label-w`, 40 %, `--mut`, 500) et valeur, séparées par des filets `--line`.
-- Sous-titres de section `.hd` (« Sous-genres voisins ») : `--t-sm` 600 `--mut`.
+- Sous-titres de section `.hd` (« Sous-genres voisins ») : `--t-sm` 600 `--mut`, dans la même case (`td[colspan]`) que leur contenu.
 - Contenu (fiche artiste) : article Wikipédia (en premier, s'il existe), origine (drapeau), type, composition (icône),
   date, genres, famille.
-- Fiche artiste : l'infobox remplit une colonne `.art-info` (`--info-col-w`, 380 px) à droite de `.art-c` (albums,
-  proches, même scène), du filet du bandeau au pied de page, collée au bord droit : fond `--box`, filet gauche `--line`,
-  sans bordure ni rayon, texte `--t-body`, légende `--t-lg` centrée, cellules en `--s-3` / `--s-5`. Le tableau
-  remplit la colonne (ses lignes se partagent la hauteur, libellés et valeurs centrés verticalement) : la dernière
-  ligne se ferme sur le filet du pied de page, qui touche la colonne (sans marge haute) et va jusqu'au bord droit. Sur mobile : encadré pleine largeur au-dessus des albums
+- Fiches artiste et sous-genre (`.pg`) : l'infobox remplit une colonne `.pg-info` (`--info-col-w`, 380 px) à droite de `.pg-main` (fiche artiste :
+  albums, proches, même scène ; sous-genre : discographie, voir aussi), du filet du bandeau au pied de page, collée au bord droit : fond `--box`, filet gauche `--line`,
+  sans bordure ni rayon, texte `--t-body`, légende « Informations générales » `--t-lg` centrée, cellules en
+  `--s-3` / `--s-5`. Le tableau est dans un bloc collant `.pg-box` (sous l'en-tête quand on fait défiler) haut de
+  l'écran moins l'en-tête, le bandeau et le pied de page (`--band-h`, `--foot-h` : mesurés par `src/app.js`, écrits
+  en tokens de `:root` dans la feuille `#dyn`) ; il le remplit (lignes de même part de hauteur, libellés et valeurs
+  centrés verticalement). Le pied de page touche la colonne (sans marge haute) et son filet va jusqu'au bord droit. Sur mobile : encadré pleine largeur au-dessus des albums
   (`order:-1`), en `--t-body`.
 
 ## Listes d'albums numérotées `ol.al`

@@ -53,9 +53,11 @@
  "artist.born": "Born",
  "artist.character": "Character",
  "artist.choir": "Choir",
- "artist.essential_albums": "Essential albums",
+ "artist.essential_albums": {
+  "one": "Essential album",
+  "other": "Essential albums"
+ },
  "artist.families": "Families",
- "artist.general_information": "General information",
  "artist.genres": "Genres",
  "artist.hide_rankings": "Hide the album’s rankings",
  "artist.orchestra": "Orchestra",
@@ -94,6 +96,7 @@
  "common.family": "Family",
  "common.filtered_search": "Filtered search",
  "common.filters": "Filters",
+ "common.general_information": "General information",
  "common.home": "Home",
  "common.license": "License",
  "common.map": "Map",

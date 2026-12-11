@@ -34,23 +34,24 @@ Capture : [web-filtres.png](captures/web-filtres.png).
 Capture : [web-famille.png](captures/web-famille.png).
 
 ## Sous-genre `#/subgenre/<sous-genre>`
-1. Bandeau `.ph` : fil d'Ariane, nom (sans sous-titre : la famille est dans le fil d'Ariane).
-2. Infobox : famille, période, origines (3 pays), nombre d'artistes, composition, sous-genres voisins.
-3. Chapeau `p.lead.wide` (toute la largeur disponible) : nom en gras, période, description.
-4. « Discographie de base » (avec « N/M avec les filtres » si besoin) : introduction `.hat` et liste sans numéros
+1. Bandeau `.ph` : fil d'Ariane, nom, description du sous-genre en sous-titre (`.sub-t`).
+2. Colonne `.pg-info` à droite, du bandeau au pied de page, collée au bord, comme sur la fiche artiste : infobox
+   « Informations générales » (famille, période, origines (3 pays), nombre d'artistes, composition, sous-genres voisins). Sur mobile, au-dessus
+   de la discographie.
+3. « Discographie de base » (avec « N/M avec les filtres » si besoin) : introduction `.hat` et liste sans numéros
    (`ol.al.plain`) d'un album par artiste, pour tous les artistes du sous-genre (pas de tableau d'artistes : il
    répétait ces albums) ; puis `.al-s` : artiste (icône de composition), pays en dessous ;
    liens d'écoute centrés verticalement.
-5. « Voir aussi » : les autres sous-genres de la famille.
+4. « Voir aussi » : les autres sous-genres de la famille.
 
-Titres de section `h3.sec` alignés sur le fil d'Ariane (`--crumb-shift`), comme sur la fiche artiste ; phrase de
-présentation et contenu alignés sur le nom.
+Titres de section `h3.sec` alignés sur le fil d'Ariane (`--crumb-shift`), comme sur la fiche artiste ; contenu aligné
+sur le nom.
 
 Capture : [web-sous-genre.png](captures/web-sous-genre.png), [mobile-sous-genre.png](captures/mobile-sous-genre.png).
 
 ## Artiste `#/artist/<artiste>`
 1. Bandeau `.ph` : fil d'Ariane (accueil › famille › sous-genre › artiste), nom (sans sous-titre).
-2. Colonne `.art-info` à droite, du bandeau au pied de page, collée au bord : infobox des informations générales
+2. Colonne `.pg-info` à droite, du bandeau au pied de page, collée au bord : infobox des informations générales
    (Wikipédia, origine, type, composition, actif depuis / naissance, genres, famille). Sur mobile, au-dessus des albums.
 3. « Albums incontournables » : liste numérotée des albums (1 à 5 selon la discographie et les classements ; tous ceux du classement agrégé, jusqu'à 9).
    À partir de 5 albums, seuls les 3 premiers sont affichés, suivis du bouton `.all` « Afficher plus (n albums) » /

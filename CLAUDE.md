@@ -94,7 +94,7 @@ ne pas oublier :
 - Une couleur fixe par famille (`FAM_COLOR` : teinte oklch, ou ton noir/marron/bordeaux/olive/pétrole/ardoise/beige, gamme par colonne de l’accueil) reprise sur ses pages ; mode sombre via `light-dark()`. `--fc` pour le
   texte et les filets, `--fs` pour les aplats sous texte blanc, `--tint` pour les fonds.
 - Design system : décrit dans `docs/design-system/` (fondations, composants, pages, web, mobile, constats,
-  captures) : le mettre à jour après un changement de style. Couleurs de famille : attribut `data-fam` (feuille générée). Les tokens sont les variables CSS du bloc `:root` de `src/style.css`. Aucune valeur en dur ni
+  captures) : le mettre à jour après un changement de style. Couleurs de famille : attribut `data-fam` (feuille générée). Seules valeurs mesurées : `--band-h` et `--foot-h` (hauteurs du bandeau et du pied de page, écrites en tokens de `:root` dans la feuille `#dyn` par `src/app.js`). Les tokens sont les variables CSS du bloc `:root` de `src/style.css`. Aucune valeur en dur ni
   attribut `style` : échelles `--s-*` (pas de 4px), `--t-*`, `--r-sm/md/lg/pill`, `--ctl-h-*`, `--icon-*`, `--check-*`,
   graisses `--fw-*`, empilement `--z-*` (valeurs admises en dur : `docs/design-system/fondations.md`).
   Réutiliser les composants (`.btn`, `.pill`, `.field`, `.card`, `.icon`, menus flottants) avec les modificateurs de
