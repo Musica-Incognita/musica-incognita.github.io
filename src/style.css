@@ -308,7 +308,7 @@ aside{position:sticky;top:var(--header-h);width:var(--side-w);height:calc(var(--
 /* pied de colonne : « Réinitialiser les filtres », affiché s'il y a des filtres ; en bas de la colonne si elle est courte
    (sections repliées), collé en bas de la zone visible sinon, les filtres défilant dessous */
 .side-main{flex:1 0 auto}
-.side-foot{position:sticky;bottom:0;margin-top:var(--s-5);padding:var(--s-4) 0 var(--s-5);border-top:var(--bw) solid var(--line);background:var(--page)}
+.side-foot{position:sticky;bottom:0;margin-top:var(--s-5);padding:var(--s-4) 0 var(--s-5);background:var(--page)}  /* sans filet : l'espacement seul le sépare */
 .ms{position:relative}
 .ms>input,.field{width:100%;height:var(--c-h,var(--control-h));padding:0 var(--c-px,var(--s-4));border:var(--bw) solid var(--line-strong);border-radius:var(--r-pill);background:var(--input);color:inherit;font:inherit;font-size:var(--c-fs,1em)}
 .field::placeholder{color:var(--mut)}
@@ -608,12 +608,14 @@ ol.al.plain li::before{content:none}
   .pg-box{position:sticky;top:calc(var(--header-h) + var(--bw-accent));min-height:calc(var(--viewport-h) - var(--header-h) - var(--band-h) - var(--foot-h));border-left:var(--bw) solid var(--line)}
   /* pied collé à la colonne : son filet recouvre le trait gris du bloc et va jusqu'au bord droit, signature centrée */
   main:has(.pg)>.foot{margin-top:calc(-1 * var(--bw));margin-right:0;padding-right:var(--gutter)}
-  .side-head{display:flex;flex:none;align-items:center;justify-content:space-between;margin:calc(-1 * var(--s-2)) calc(-1 * var(--s-3)) var(--s-3) 0}
+  /* en-tête « Filtres » et bouton de repli remontés et fixes quand les filtres défilent (fond pour masquer ce qui passe dessous) */
+  aside{padding-top:0}
+  .side-head{position:sticky;top:0;z-index:var(--z-sticky);display:flex;flex:none;align-items:center;justify-content:space-between;margin:0 calc(-1 * var(--s-3)) var(--s-1) 0;padding:var(--s-1) 0 var(--s-2);background:var(--page)}
   .side-head b{font:var(--fw-bold) var(--t-md)/var(--lh-none) var(--disp);color:var(--fg)}
   #burger .i-open,body.side-off #burger .i-close{display:none}
   body.side-off #burger .i-open{display:block}
   body.side-off aside{width:var(--rail-w);padding:var(--s-3);overflow:hidden}
-  body.side-off .side-head{justify-content:center;margin:0}
+  body.side-off .side-head{justify-content:center;margin:0;padding:0}
   body.side-off .side-head b{display:none}
   body.side-off :is(.side-main,.side-foot){display:none}
   aside.anim{overflow:hidden}
