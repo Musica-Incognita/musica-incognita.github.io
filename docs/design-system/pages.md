@@ -58,7 +58,8 @@ Capture : [web-sous-genre.png](captures/web-sous-genre.png), [mobile-sous-genre.
    À partir de 5 albums, seuls les 3 premiers sont affichés, suivis du bouton `.all` « Afficher plus (n albums) » /
    « Réduire » ; avec 4 albums ou moins, tous (le bouton n'en montrerait qu'un).
 4. « Artistes proches » : liens éditoriaux puis même scène, en une liste de pastilles (nom, composition, drapeau,
-   genre entre parenthèses), repliée sur 3 lignes (`foldRows()`) avec « Afficher plus (n artistes) » / « Réduire ».
+   genre entre parenthèses), repliée sur 3 lignes (`foldRows()`) avec « Afficher plus (n artistes) » / « Réduire » ;
+   jamais pour un seul élément caché : la liste se replie alors sur 2 lignes (règle de `foldRows()`, comme les albums).
 
 Sur ordinateur, la page ne défile pas : la partie albums et artistes proches (`.pg-main`) tient entre le bandeau et
 le pied de page (hauteur de l'écran moins l'en-tête, `--band-h` et `--foot-h`) et défile seule, avec sa barre, quand

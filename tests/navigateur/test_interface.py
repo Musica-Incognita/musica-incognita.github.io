@@ -147,6 +147,15 @@ class Interface(PageTest):
         expect(p.locator("ol.al > li:visible")).to_have_count(4)
         expect(p.locator("#albMore")).to_have_count(0)
 
+    def test_jamais_afficher_plus_pour_un_seul_artiste(self):
+        # 3 lignes et un seul artiste caché : repliée sur 2 lignes, le reste derrière « Afficher plus »
+        p = self.page
+        self.open("/artist/the-beatles/?country=GB&comp=m&lang=fr")
+        liste, bouton = p.locator("#simList"), p.locator("#simList + button.all")
+        expect(bouton).to_be_visible()
+        expect(bouton).not_to_have_text("Afficher plus (1 artiste)")
+        self.assertEqual(liste.evaluate("u => new Set([...u.children].filter(l => !l.hidden).map(l => l.offsetTop)).size"), 2)
+
     def test_genres_de_la_famille_replies_sur_trois_lignes(self):
         # page de sous-genre : les autres genres de la famille en pastilles, repliés sur 3 lignes, dépliables et repliables
         p = self.page

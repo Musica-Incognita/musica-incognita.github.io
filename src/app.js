@@ -814,15 +814,16 @@ const pgSize = new ResizeObserver(() => { const ph = $('#main .ph'), ln = $('#ma
   const h = e => e ? e.getBoundingClientRect().height : 0;  // hauteurs exactes (fractions de pixel) : pas de défilement d'un pixel
   DYN.textContent = ph && ft ? `:root{--band-h:${h(ph) + h(ln)}px;--foot-h:${h(ft) + parseFloat(getComputedStyle($('#main')).paddingBottom)}px}` : ''; });
 
-// liste en ligne repliée sur FOLD_ROWS lignes, suivie de « Afficher plus (n) » / « Réduire » ; repliée, elle se
+// liste en ligne repliée sur FOLD_ROWS lignes (une de moins s'il ne restait qu'un élément caché), suivie de « Afficher plus (n) » / « Réduire » ; repliée, elle se
 // recalcule quand sa largeur change (lignes qui tiennent selon la largeur de l'écran)
 const FOLD_ROWS = 3;
 function foldRows(ul, label) {
   const b = Object.assign(document.createElement('button'), { className: 'all' }); b.setAttribute('aria-expanded', 'false'); ul.after(b);
   const fit = () => { if (b.getAttribute('aria-expanded') === 'true') return;
     const li = [...ul.children]; li.forEach(l => l.hidden = false);
-    const cut = [...new Set(li.map(l => l.offsetTop))].sort((x, y) => x - y)[FOLD_ROWS];
-    const hide = cut === undefined ? [] : li.filter(l => l.offsetTop >= cut);
+    const tops = [...new Set(li.map(l => l.offsetTop))].sort((x, y) => x - y), from = k => tops[k] === undefined ? [] : li.filter(l => l.offsetTop >= tops[k]);
+    // jamais « Afficher plus (1) » : un seul élément caché, on replie une ligne plus tôt (comme les albums : 3 sur 5 et plus)
+    let hide = from(FOLD_ROWS); if (hide.length === 1) hide = from(FOLD_ROWS - 1);
     hide.forEach(l => l.hidden = true); b.hidden = !hide.length; b.textContent = label(hide.length); };
   b.onclick = () => { const o = b.getAttribute('aria-expanded') !== 'true'; b.setAttribute('aria-expanded', o);
     if (o) { [...ul.children].forEach(l => l.hidden = false); b.textContent = T('common.show_less'); } else fit(); };
