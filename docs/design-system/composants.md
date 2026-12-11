@@ -226,8 +226,8 @@ Variantes :
 
 ### Bandeau « Filtres actifs » `.filt`
 - Fond `--goldbg`, rayon `--r-md`, `--t-sm` ; liste des filtres séparés par « · » et lien « effacer ».
-- Sur les pages à bandeau (`.ph`), en tête du bandeau, aligné sur le fil d'Ariane, marge `--s-3` dessous : compté dans
-  `--band-h`, la fiche artiste filtrée tient dans l'écran sans défilement de la page. Ailleurs, au-dessus du contenu.
+- Sur les pages à bandeau (`.ph`), sur la ligne du fil d'Ariane, à droite (`.ph-top` : flex, à la ligne si la place
+  manque ; cadre resserré, `--s-1` en hauteur), marge `--s-3` dessous : compté dans `--band-h`, la fiche artiste filtrée tient dans l'écran sans défilement de la page. Ailleurs, au-dessus du contenu.
 
 ## Cartes de famille `.portal` (accueil)
 - Couleur donnée par l'attribut `data-fam="<famille>"` (règles générées, voir [fondations.md](fondations.md#couleurs-de-famille)).

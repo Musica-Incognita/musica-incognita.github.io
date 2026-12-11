@@ -345,7 +345,12 @@ aside label.chk:has(#fRanked){margin-top:var(--s-3)}
 .ph>h2:last-child{margin-bottom:0}
 /* fil d'Ariane en retrait à gauche du titre : moitié de la marge latérale */
 .ph>.crumb{margin-left:var(--crumb-shift)}
-.ph>.filt{margin:0 0 var(--s-3) var(--crumb-shift)}  /* filtres actifs en tête du bandeau, alignés sur le fil d'Ariane */
+/* fil d'Ariane à gauche, filtres actifs à droite, sur une ligne (à la ligne si la place manque) ; sans fil d'Ariane, les
+   filtres seuls en tête du bandeau */
+.ph-top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s-2) var(--s-4);margin:0 0 var(--s-3) var(--crumb-shift)}
+.ph-top>.crumb{margin:0}
+.ph-top>.filt,.ph>.filt{margin:0;padding-block:var(--s-1)}
+.ph>.filt{margin:0 0 var(--s-3) var(--crumb-shift)}
 .ph.fam{margin-bottom:0;background:var(--tint);border-image:none;border-bottom:0}
 /* filet de la famille (familles, sous-genres, artistes), à l'aplat comme la légende de l'infobox : élément à part,
    collé sous l'en-tête quand on fait défiler (ordinateur) */
@@ -565,7 +570,7 @@ ol.al.plain li::before{content:none}
   .infobox{float:none;width:100%;margin:0 0 var(--s-4)}
   /* fiche artiste : le bandeau ne garde que le nom, centré ; légende « Informations générales » masquée à l'écran
      (gardée pour les lecteurs d'écran) */
-  main>div.w:has(.art-s)>.ph>.crumb{display:none}
+  main>div.w:has(.art-s)>.ph .crumb{display:none}
   main>div.w:has(.art-s)>.ph>h2{text-align:center}
   .pg:has(.art-s) .infobox caption{position:absolute;width:var(--bw);height:var(--bw);overflow:hidden;clip-path:inset(50%);white-space:nowrap}
   .art-s ol.al li{font-size:var(--t-lead)}
