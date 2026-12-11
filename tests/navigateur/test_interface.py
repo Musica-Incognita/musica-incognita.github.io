@@ -137,6 +137,12 @@ class Interface(PageTest):
         expect(bouton).to_have_text("Réduire")
         bouton.click()
         expect(albums).to_have_count(3)
+        # pas de trait sous la dernière ligne visible : la 3e repliée, la 8e dépliée
+        traits = lambda: albums.evaluate_all("l => l.map(e => getComputedStyle(e).borderBottomWidth)")
+        self.assertEqual(traits(), ["1px", "1px", "0px"])
+        bouton.click()
+        self.assertEqual(traits()[-2:], ["1px", "0px"])
+        bouton.click()
         self.open("/artist/pixies/?lang=fr")
         expect(p.locator("ol.al > li:visible")).to_have_count(4)
         expect(p.locator("#albMore")).to_have_count(0)
