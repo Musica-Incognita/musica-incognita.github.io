@@ -2,11 +2,11 @@
 construction par build.py, à partir de data/db.json. Aucun code ne tourne côté serveur : les paramètres d'adresse
 (?…) sont ignorés, chaque ressource est un fichier. GitHub Pages répond avec Access-Control-Allow-Origin: *.
 
-  /api/index.json               version, licence, chiffres, familles, sous-genres, artistes, pays, anciennes adresses
+  /api/index.json               version, licence, chiffres, familles, sous-genres, artistes, pays
   /api/families/<id>.json       une famille et ses sous-genres
   /api/subgenres/<id>.json      un sous-genre, sa description et ses artistes
   /api/artists/<id>.json        un artiste : albums, classements, sous-genres, artistes proches, identifiant MusicBrainz
-  /api/charts.json              les listes de classements et le classement agrégé des albums
+  /api/ranking.json             les classements d'albums et le classement agrégé (page /ranking/ du site)
 
 Format décrit dans docs/api.md. Clés en anglais ; textes en {"fr": …, "en": …} (une clé par langue des données). Toute modification du format
 incrémente VERSION."""
@@ -17,8 +17,10 @@ from pathlib import Path
 VERSION = 4  # 2 : aliases en chemins de ressources (un sous-genre retiré peut renvoyer à une famille) ; 3 : composition « unknown » ;
 # 4 : identifiants des classements en anglais, sans espace (rs-500, best-sellers…) ; plus d'anciennes ressources
 # (aliases et leurs fichiers) ; identifiants des familles et sous-genres en anglais ; url des pages en /artist/,
-# /subgenre/, /family/
+# /subgenre/, /family/ ; charts.json devient ranking.json (lists -> charts) ; albums : fromCharts -> source,
+# aggregateRank -> rank, charts[].list -> chart, kind en mots anglais (compilation, soundtrack)
 LICENSE = "CC BY 4.0, Musica Incognita (LICENSE-DATA.md)"
+KIND = {"compil": "compilation", "BO": "soundtrack"}  # codes des seeds -> mots anglais (live, EP, single : inchangés)
 COMPOSITION = {"": "unknown", "m": "male", "f": "female", "fx": "mixed", "nb": "non-binary"}  # docs/donnees.md, « Composition »
 WHY = {"s": "same-scene", "e": "editorial"}
 
@@ -45,11 +47,11 @@ def build_api(db, site_url):
     def chart_name(lid):
         return multi(lists[lid]["short"], lambda t: (t["charts"].get(lid) or [None, None])[1])
 
-    def rank(tag):  # « rs-500 #12 » -> {"list": "rs-500", "name": …, "position": 12}
+    def rank(tag):  # « rs-500 #12 » -> {"chart": "rs-500", "name": …, "position": 12}
         m = re.fullmatch(r"(.*) #(\d+)", tag)
         if not m or m.group(1) not in lists:
-            return {"list": tag}
-        return {"list": m.group(1), "name": chart_name(m.group(1)), "position": int(m.group(2))}
+            return {"chart": tag}
+        return {"chart": m.group(1), "name": chart_name(m.group(1)), "position": int(m.group(2))}
 
     def ref(kind, i):
         return f"{kind}/{i}.json"
@@ -70,8 +72,8 @@ def build_api(db, site_url):
             "composition": COMPOSITION.get(a["comp"], a["comp"]),
             "musicbrainz": a.get("mbid"),
             "subgenres": [{"id": s, "name": sub_name(s), "api": ref("subgenres", s)} for s in a["subs"]],
-            "albums": [{"title": x["t"], "year": x.get("y"), "kind": x.get("k"), "musicbrainz": x.get("mb"),
-                        "fromCharts": bool(x.get("ch")), "aggregateRank": agg.get((a["id"], x["t"])),
+            "albums": [{"title": x["t"], "year": x.get("y"), "kind": KIND.get(x.get("k"), x.get("k")), "musicbrainz": x.get("mb"),
+                        "source": "charts" if x.get("ch") else "editorial", "rank": agg.get((a["id"], x["t"])),
                         "charts": [rank(c) for c in x.get("c", [])]} for x in a["albums"]],
             "related": [dict(art_short(art_by[b]), why=[WHY[w] for w in why if w in WHY]) for b, why in a["sim"] if b in art_by],
         }
@@ -92,13 +94,13 @@ def build_api(db, site_url):
             "subgenres": [{"id": s, "name": sub_name(s), "era": sub_by[s].get("era"),
                            "artists": len(sub_by[s]["artists"]), "api": ref("subgenres", s)} for s in f["subs"]],
         }
-    out["charts.json"] = {
-        "lists": [{"id": l["id"], "name": multi(l["name"], lambda t, i=l["id"]: (t["charts"].get(i) or [None])[0]),
+    out["ranking.json"] = {
+        "charts": [{"id": l["id"], "name": multi(l["name"], lambda t, i=l["id"]: (t["charts"].get(i) or [None])[0]),
                    "short": chart_name(l["id"]), "url": l.get("u"), "entries": l.get("n"), "sales": bool(l.get("sales"))}
                   for l in db["charts"]["lists"]],
         "albums": [{"rank": g["r"], "title": g["t"], "artist": g.get("ar"), "year": g.get("y"),
                     **({"api": ref("artists", g["a"])} if g.get("a") else {}),
-                    "charts": [{"list": l, "position": p} for l, p in g["ranks"]]} for g in db["charts"]["albums"]],
+                    "charts": [{"chart": l, "position": p} for l, p in g["ranks"]]} for g in db["charts"]["albums"]],
     }
     st = db["stats"]
     out["index.json"] = {
@@ -109,7 +111,7 @@ def build_api(db, site_url):
                       for s in db["subgenres"]],
         "artists": [art_short(a) for a in db["artists"]],
         "countries": [country(c) for c in sorted({a["country"] for a in db["artists"]})],
-        "charts": "charts.json",
+        "ranking": "ranking.json",
     }
     return out
 

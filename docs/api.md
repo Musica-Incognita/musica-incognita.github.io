@@ -17,14 +17,18 @@ la page du site. Un changement de format incrémente `version` (`VERSION` dans `
 | `/api/families/<id>.json` | famille : `name`, sous-genres (`era`, nombre d'artistes) |
 | `/api/subgenres/<id>.json` | sous-genre : `name`, `family`, `era`, `description`, `artists` (avec `album` quand un album est mis en avant pour ce sous-genre) |
 | `/api/artists/<id>.json` | artiste : `country`, `type` (Person, Group… d'après MusicBrainz), `begin`, `composition` (`male`, `female`, `mixed`, `non-binary`, `unknown` = non vérifiée : voir « Composition » dans `donnees.md`), `musicbrainz` (identifiant), `subgenres`, `albums`, `related` |
-| `/api/charts.json` | `lists` (classements : nom, adresse, nombre d'entrées, `sales` pour une liste de ventes) et `albums` (classement agrégé : `rank`, positions dans chaque liste) |
+| `/api/ranking.json` | `charts` (classements : nom, adresse, nombre d'entrées, `sales` pour une liste de ventes) et `albums` (classement agrégé de la page `/ranking/` : `rank`, `charts` = position dans chaque classement) |
 
-Album d'un artiste : `title`, `year` (`null` si inconnue), `kind` (`live`, `compil`, `EP`, `single`, `BO` ou `null` pour un album
-studio), `musicbrainz`, `fromCharts` (ajouté parce que classé), `aggregateRank` (rang dans le classement agrégé),
-`charts` (`list`, `name`, `position` ; `list` : identifiant du classement, en anglais, sans espace, ex. `rs-500`,
-`pitchfork-1990s`, `best-sellers` depuis la version 4). Artiste proche : `why` = `same-scene` (même sous-genre) et/ou `editorial`.
+Album d'un artiste : `title`, `year` (`null` si inconnue), `kind` (`live`, `compilation`, `EP`, `single`, `soundtrack` ou
+`null` pour un album studio), `musicbrainz`, `source` (`editorial` : choisi pour la fiche ; `charts` : ajouté parce que
+classé), `rank` (rang dans le classement agrégé, ou `null`), `charts` (`chart`, `name`, `position` ; `chart` :
+identifiant du classement, en anglais, sans espace, ex. `rs-500`, `pitchfork-1990s`, `best-sellers`). Artiste proche : `why` = `same-scene` (même sous-genre) et/ou `editorial`.
 
-Une ressource renommée n'a plus de fichier à son ancien chemin (version 4 ; les versions 1 à 3 publiaient `aliases`).
+Une ressource renommée n'a plus de fichier à son ancien chemin.
+
+Version 4 (site 3.0) : identifiants des familles, sous-genres et classements en anglais ; `url` en `/artist/`,
+`/subgenre/`, `/family/` ; `charts.json` devient `ranking.json` (`lists` → `charts`) ; albums : `fromCharts` → `source`,
+`aggregateRank` → `rank`, `list` → `chart`, `kind` en mots anglais ; plus d'`aliases`.
 
 Exemple :
 

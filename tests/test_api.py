@@ -27,7 +27,7 @@ class Api(unittest.TestCase):
         def refs(o):
             if isinstance(o, dict):
                 for k, v in o.items():
-                    if k in ("api", "charts") and isinstance(v, str):
+                    if k in ("api", "ranking") and isinstance(v, str):
                         yield v
                     else:
                         yield from refs(v)
@@ -46,8 +46,17 @@ class Api(unittest.TestCase):
         a = self.files["artists/the-beatles.json"]
         self.assertEqual(a["url"], "https://example.org/artist/the-beatles/")
         self.assertIn(a["composition"], api.COMPOSITION.values())
-        ranked = [x for x in a["albums"] if x["aggregateRank"]]
-        self.assertTrue(ranked and all(c.get("position") for x in ranked for c in x["charts"]))
+        ranked = [x for x in a["albums"] if x["rank"]]
+        self.assertTrue(ranked and all(c.get("chart") and c.get("position") for x in ranked for c in x["charts"]))
+        self.assertTrue(all(x["source"] in ("editorial", "charts") for x in a["albums"]))
+        kinds = {x["kind"] for o in self.files.values() for x in o.get("albums", []) if isinstance(x, dict) and "kind" in x}
+        self.assertFalse(kinds & {"compil", "BO"})  # mots anglais dans l'API
+
+    def test_classement_agrege(self):
+        r = self.files["ranking.json"]
+        self.assertEqual(self.files["index.json"]["ranking"], "ranking.json")
+        self.assertTrue(r["charts"] and all(c["id"] and c["name"] for c in r["charts"]))
+        self.assertEqual([g["rank"] for g in r["albums"][:3]], [1, 2, 3])
 
 
 class RepliTraduction(unittest.TestCase):

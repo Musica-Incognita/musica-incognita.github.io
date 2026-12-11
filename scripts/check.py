@@ -266,7 +266,7 @@ def file_checks(site):
         missing += [f"manifeste → {u}" for u in re.findall(r'"src": "([^"]+)"', man.read_text(encoding="utf-8"))
                     if not (man.parent / u).exists()]
     for f in ("favicon.ico", "apple-touch-icon.png", "assets/og.png", "docs/design-system/catalogue.html", "robots.txt",
-              "api/index.json", "api/charts.json"):
+              "api/index.json", "api/ranking.json"):
         if not (site / f).exists():
             missing.append(f)
     results = [("fichiers manquants", missing)]
