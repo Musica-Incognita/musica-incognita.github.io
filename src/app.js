@@ -278,8 +278,6 @@ function multi(sel, key, values, counts, label, pre = () => '') {
 // exclusivement masculin (vérifié), u = non vérifiée (composition vide dans la base : jamais « homme par défaut »)
 const compOf = a => a.comp || 'u';
 // nature de l'artiste d'après MusicBrainz (les six valeurs de TYPES)
-const typeName = t => ({ Person: T('artist.solo_artist'), Group: T('artist.band'), Choir: T('artist.choir'),
-  Orchestra: T('artist.orchestra'), Character: T('artist.character'), Other: T('artist.other') })[t] || esc(t);
 const isGroup = a => a.type === 'Group' || a.type === 'Orchestra' || a.type === 'Choir' || (a.type !== 'Person' && compOf(a) === 'fx');
 const compName = k => ({ f: T('comp.female'), fx: T('comp.mixed'), m: T('comp.male'), nb: T('comp.non_binary'), u: T('comp.unverified') })[k];
 const compTitle = a => { const k = compOf(a), g = isGroup(a);
@@ -784,8 +782,7 @@ function artistPage(id) {
   <div class="pg-info">
   <div class="pg-box"><table class="infobox"><caption>${T('common.general_information')}</caption>
     ${wikiRow(a)}
-    ${infoRow(T('common.origin'), countryF(a.country), 1, country(a.country))}
-    ${infoRow(T('artist.type'), a.type && typeName(a.type), 1)}
+    ${infoRow(T('common.origin'), countryF(a.country), 2, country(a.country))}
     ${infoRow(T('common.composition'), `${compSym(a)} ${compTitle(a)}`, 1, compTitle(a))}
     ${infoRow(a.type === 'Person' ? T('artist.born') : T('artist.active_since'), a.begin, 1)}
     ${infoRow(T('artist.genres'), a.subs.map(sLink).join(', '), 2, a.subs.map(x => S[x].name).join(', '))}
@@ -804,8 +801,8 @@ function wikiRow(a) {
   const other = l === LANG ? '' : ` <small>(${esc(new Intl.DisplayNames(LOCALE, { type: 'language' }).of(l))})</small>`;
   return infoRow(T('artist.wikipedia'), `${ext(url, esc(title)).replace('<a ', `<a hreflang="${l}" lang="${l}" `)}${other}`, 2, title);
 }
-// ligne de l'infobox de la fiche artiste : 7 lignes toujours présentes, de même hauteur pour tous les artistes ; valeur
-// sur n lignes réservées (1 : origine, type, composition, année ; 2 : Wikipédia, genres, famille), coupée au-delà (texte entier en infobulle) ;
+// ligne de l'infobox de la fiche artiste : 6 lignes toujours présentes (pas de type : la composition dit groupe ou personne), de même hauteur pour tous les artistes ; valeur
+// sur n lignes réservées (1 : composition, année ; 2 : Wikipédia, origine, genres, famille), coupée au-delà (texte entier en infobulle) ;
 // valeur absente : mention grise
 const infoRow = (label, html, n, title = '', none = T('artist.not_available')) =>
   `<tr class="l${n}"><th>${label}</th><td><div class="v"${title ? ` title="${esc(title)}"` : ''}>${html || `<span class="na">${none}</span>`}</div></td></tr>`;

@@ -210,8 +210,8 @@ class Interface(PageTest):
         expect(p.locator("#main .pg-main > .art-s:first-of-type > .filt:first-child")).to_contain_text("Filtres actifs")
         self.assertLessEqual(self.js("document.documentElement.scrollHeight - innerHeight"), 0)
 
-    def test_pays_le_plus_long_sur_une_ligne(self):
-        # « República Democrática del Congo », le plus long nom de pays, tient sur la ligne réservée à l'origine
+    def test_pays_le_plus_long_sans_coupure(self):
+        # « República Democrática del Congo », le plus long nom de pays, tient sur les 2 lignes réservées à l'origine
         self.open("/artist/papa-wemba/?lang=es")
         self.page.wait_for_function("document.getElementById('dyn').textContent !== ''")
         v = self.page.locator(".pg-info .infobox tr").nth(1).locator(".v")
@@ -219,14 +219,14 @@ class Interface(PageTest):
         self.assertLessEqual(v.evaluate("e => e.scrollHeight - e.clientHeight"), 0)
 
     def test_informations_generales_identiques_entre_artistes(self):
-        # 7 lignes toujours présentes, de même hauteur quels que soient les champs connus ; absents : mention grise
+        # 6 lignes toujours présentes, de même hauteur quels que soient les champs connus ; absents : mention grise
         p = self.page
         hauteurs = lambda: p.locator(".pg-info .infobox tr").evaluate_all("l => l.map(r => Math.round(r.getBoundingClientRect().height))")
         self.open("/artist/the-beatles/?lang=fr")
         p.wait_for_function("document.getElementById('dyn').textContent !== ''")
         beatles = hauteurs()
-        self.assertEqual(len(beatles), 7)
-        self.open("/artist/the-faces/?lang=fr")  # sans article Wikipédia, type ni année
+        self.assertEqual(len(beatles), 6)
+        self.open("/artist/the-faces/?lang=fr")  # sans article Wikipédia ni année
         p.wait_for_function("document.getElementById('dyn').textContent !== ''")
         self.assertEqual(hauteurs(), beatles)
         expect(p.locator(".pg-info .infobox .na").first).to_have_text("Pas d’article Wikipédia")

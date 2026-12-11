@@ -48,11 +48,8 @@
  "api.rule_updates": "Se actualiza con el sitio; un cambio de formato incrementa <code>version</code> en <code>index.json</code>.",
  "api.rules": "Reglas",
  "api.subtitle": "Los datos del sitio en JSON, de solo lectura",
- "artist.active_since": "Activo desde",
- "artist.band": "Grupo",
+ "artist.active_since": "En activo desde",
  "artist.born": "Nacimiento",
- "artist.character": "Personaje",
- "artist.choir": "Coro",
  "artist.essential_albums": {
   "one": "Álbum imprescindible",
   "other": "Álbumes imprescindibles"
@@ -62,8 +59,6 @@
  "artist.hide_rankings": "Ocultar las clasificaciones del álbum",
  "artist.no_wikipedia": "Sin artículo en Wikipedia",
  "artist.not_available": "No disponible",
- "artist.orchestra": "Orquesta",
- "artist.other": "Otro",
  "artist.related_artists": "Artistas relacionados",
  "artist.show_more_albums": {
   "one": "Mostrar más ({n} álbum)",
@@ -74,8 +69,6 @@
   "other": "Mostrar más ({n} artistas)"
  },
  "artist.show_rankings": "Mostrar las clasificaciones del álbum",
- "artist.solo_artist": "Artista en solitario",
- "artist.type": "Tipo",
  "artist.wikipedia": "Wikipedia",
  "charts.aggregate_ranking": "Clasificación agregada",
  "charts.matching": {

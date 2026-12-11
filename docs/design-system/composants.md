@@ -277,19 +277,18 @@ Variantes :
   hauteur, libellés et valeurs centrés verticalement), texte `--t-body`, légende `--t-lg` centrée, cellules en
   `--s-3` / `--s-5`. Jamais de barre de défilement dans le bloc : il s'agrandit si son contenu l'exige (longue liste
   de sous-genres voisins).
-  - Ordinateur : colonne `.pg-info` (`--info-col-w`, 408 px) à droite de `.pg-main` (fiche artiste : albums,
+  - Ordinateur : colonne `.pg-info` (`--info-col-w`, 380 px) à droite de `.pg-main` (fiche artiste : albums,
     proches ; sous-genre : discographie, voir aussi), du filet du bandeau au pied de page, collée au bord
     droit, filet gauche `--line`. Le bloc est collant sous l'en-tête et le filet de famille, d'au moins la hauteur de
     l'écran moins l'en-tête, le bandeau et le pied de page (`--band-h`, `--foot-h` : mesurés par `src/app.js`, écrits
     en tokens de `:root` dans la feuille `#dyn`) ; dessous, la colonne reste blanche. Sans défilement, le filet du
     pied de page (remonté de `--bw`) recouvre le trait gris du bloc.
   - Mobile : pleine largeur, collé au filet du bandeau, au-dessus du contenu.
-  - Tableau en mise en page fixe : libellé `--info-label-w` (96 px, le plus long libellé des langues : « Activo desde »),
-    marges `--s-4` aux bords et `--s-3` au milieu ; le plus long nom de pays (« República Democrática del Congo »,
-    262 px) tient sur une ligne (267 px).
-- Fiche artiste : 7 lignes toujours présentes (Wikipédia, origine, type, composition, naissance / actif depuis,
-  genres, famille), de même hauteur pour tous les artistes : `tr.l1` (origine, type, composition, année) réserve 1 ligne de
-  texte, `tr.l2` (Wikipédia, genres, famille) 2 lignes (`--v-lines`) ; la valeur (`.v`) est coupée au-delà (texte entier en infobulle) et
+  - Tableau en mise en page fixe (colonnes identiques pour tous) : libellé 40 % (`--label-w`), marges `--s-5` aux bords
+    et `--s-2` au milieu.
+- Fiche artiste : 6 lignes toujours présentes (Wikipédia, origine, composition, naissance / actif depuis, genres,
+  famille ; pas de type : la composition dit groupe ou personne), de même hauteur pour tous les artistes : `tr.l1`
+  (composition, année) réserve 1 ligne de texte, `tr.l2` (Wikipédia, origine, genres, famille) 2 lignes (`--v-lines`) ; la valeur (`.v`) est coupée au-delà (texte entier en infobulle) et
   centrée verticalement comme le libellé, sans marge haute ni basse fixe :
   une valeur sur 2 lignes réduit l'espace autour d'elle, jamais la hauteur de la ligne (le tableau n'est pas étiré). Valeur absente : mention grise `.na` (« Pas d’article Wikipédia », « Non
   renseigné »). Sur ordinateur, les lignes se partagent la hauteur du bloc en 10 parts (`--info-unit`), sans

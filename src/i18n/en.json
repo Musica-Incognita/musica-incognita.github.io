@@ -49,10 +49,7 @@
  "api.rules": "Rules",
  "api.subtitle": "The site’s data as JSON, read-only",
  "artist.active_since": "Active since",
- "artist.band": "Band",
  "artist.born": "Born",
- "artist.character": "Character",
- "artist.choir": "Choir",
  "artist.essential_albums": {
   "one": "Essential album",
   "other": "Essential albums"
@@ -62,8 +59,6 @@
  "artist.hide_rankings": "Hide the album’s rankings",
  "artist.no_wikipedia": "No Wikipedia article",
  "artist.not_available": "Not available",
- "artist.orchestra": "Orchestra",
- "artist.other": "Other",
  "artist.related_artists": "Related artists",
  "artist.show_more_albums": {
   "one": "Show more ({n} album)",
@@ -74,8 +69,6 @@
   "other": "Show more ({n} artists)"
  },
  "artist.show_rankings": "Show the album’s rankings",
- "artist.solo_artist": "Solo artist",
- "artist.type": "Type",
  "artist.wikipedia": "Wikipedia",
  "charts.aggregate_ranking": "Aggregate ranking",
  "charts.matching": {

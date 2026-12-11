@@ -49,10 +49,7 @@
  "api.rules": "Règles",
  "api.subtitle": "Les données du site en JSON, en lecture seule",
  "artist.active_since": "Actif depuis",
- "artist.band": "Groupe",
  "artist.born": "Naissance",
- "artist.character": "Personnage",
- "artist.choir": "Chœur",
  "artist.essential_albums": {
   "one": "Album incontournable",
   "other": "Albums incontournables"
@@ -62,8 +59,6 @@
  "artist.hide_rankings": "Masquer les classements de l’album",
  "artist.no_wikipedia": "Pas d’article Wikipédia",
  "artist.not_available": "Non renseigné",
- "artist.orchestra": "Orchestre",
- "artist.other": "Autre",
  "artist.related_artists": "Artistes proches",
  "artist.show_more_albums": {
   "one": "Afficher plus ({n} album)",
@@ -74,8 +69,6 @@
   "other": "Afficher plus ({n} artistes)"
  },
  "artist.show_rankings": "Afficher les classements de l’album",
- "artist.solo_artist": "Artiste solo",
- "artist.type": "Type",
  "artist.wikipedia": "Wikipédia",
  "charts.aggregate_ranking": "Classement agrégé",
  "charts.matching": {
