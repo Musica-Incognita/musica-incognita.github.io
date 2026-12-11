@@ -83,11 +83,10 @@ ne pas oublier :
 
 - JS vanilla. Le code raisonne sur des routes `#/`, `#/f/<famille>`, `#/g/<sous-genre>`, `#/a/<artiste>`,
   `#/ranking`, `#/map`, `#/about`, `#/api` (`route()`), et écrit ses liens ainsi. L'adresse visible est un vrai chemin
-  (`/a/<artiste>/`) : `fixLinks()` réécrit les liens, `go()` navigue par l'historique sans recharger, un ancien lien
-  en `#/…` est converti. Toujours naviguer avec `go()`, jamais `location.hash`.
+  (`/a/<artiste>/`) : `fixLinks()` réécrit les liens, `go()` navigue par l'historique sans recharger. Les anciennes
+  adresses ne sont pas redirigées (version 3 : ni alias, ni liens en `#/…`, ni `?fem=1`). Toujours naviguer avec `go()`, jamais `location.hash`.
   Filtres dans la query string (`country`, `sex`, `dec`, `sty` = sous-genres, `canon`), relus par `readFilters()` au
-  chargement et à chaque Précédent / Suivant ; `?lang=` y reste s'il était présent (`saveUrl()`). Ancien paramètre
-  `?fem=1` encore accepté (= `sex=f,fx`). Composition : codes des seeds partout (`f`, `fx`, `m`, `nb`, `u` = non vérifiée ;
+  chargement et à chaque Précédent / Suivant ; `?lang=` y reste s'il était présent (`saveUrl()`). Composition : codes des seeds partout (`f`, `fx`, `m`, `nb`, `u` = non vérifiée ;
   champ `comp`), en mots dans l'API.
 - Une couleur fixe par famille (`FAM_COLOR` : teinte oklch, ou ton noir/marron/bordeaux/olive/pétrole/ardoise/beige, gamme par colonne de l’accueil) reprise sur ses pages ; mode sombre via `light-dark()`. `--fc` pour le
   texte et les filets, `--fs` pour les aplats sous texte blanc, `--tint` pour les fonds.
@@ -141,7 +140,7 @@ ne pas oublier :
   par `check.py` (aussi en CI) ou seuls : `python3 -m unittest discover -s tests`. Un bug corrigé dans `build.py` y
   reçoit un test.
 - Tests d'interface : `tests/navigateur/` (Playwright, `unittest` ; outils communs dans `commun.py` : site servi par
-  `scripts/server.py`, page neuve par test, échec sur toute erreur JavaScript). Navigation et historique, anciens liens,
+  `scripts/server.py`, page neuve par test, échec sur toute erreur JavaScript). Navigation et historique, anciens liens en 404,
   filtres, listes à choix multiples, recherche (ARIA), langues (chargement, pluriels), thème, bouton « Écouter », tiroir mobile, colonne des filtres, carte du monde. Pas de `__init__.py` : la
   découverte des tests unitaires ne les parcourt pas. Lancés par `check.py` et par GitHub Actions avant chaque
   publication (un échec bloque la publication), ou seuls : `python3 -m unittest discover -s tests/navigateur` (site

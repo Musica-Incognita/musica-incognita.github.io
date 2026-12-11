@@ -127,8 +127,8 @@ Champs d'une ligne d'artiste :
 
 L'identifiant (et l'adresse `/a/<identifiant>/`) est tiré du nom : « The Beatles » → `the-beatles`. Un artiste défini
 deux fois est signalé, la seconde ligne devient une simple référence. Un artiste écrit sous deux graphies (« & » ou
-« and », article « The ») est aussi signalé : garder une ligne, passer les autres en référence `@Artiste`, et ajouter
-l'adresse de la fiche disparue à `ROUTE_ALIASES` (`build.py`).
+« and », article « The ») est aussi signalé : garder une ligne, passer les autres en référence `@Artiste` (l'adresse de la
+fiche disparue n'est pas redirigée).
 
 Un artiste se définit une seule fois, dans le sous-genre principal (le premier de sa fiche) ; ses autres sous-genres le
 citent par `@Artiste`, dans leur propre famille. Les anciennes directives `# MOVE` et `# ORDER` sont retirées (2026-12) :
@@ -189,7 +189,6 @@ depuis 2026-12 (l'historique reste dans git). Vagues successives :
 | `data/chart-lists.json` | Classements utilisés, dans l'ordre d'affichage : `id`, `name` (nom complet, l'éditeur avant la virgule), `short` (libellé), `url` (page « À propos »), `size` (taille attendue par `charts.py`), `weight` (0,5 pour une liste de genre ou nationale ; 1 par défaut), `sales` (liste de ventes), `note` |
 | `data/chart-fixes.json` | Corrections des crédits des classements : `artist_aliases` (noms d'artistes des classements différents de ceux de la base), `album_artist`, `not_an_artist` (crédits de compilation), `notes` |
 | `album_artist` (`data/chart-fixes.json`) | Album crédité à un autre nom que son artiste, par album (compilation de producteur, album d'un groupe crédité à son leader) ; seules les listes NME voient en plus leurs colonnes artiste et album inversées quand l'artiste est inconnu |
-| `ROUTE_ALIASES` (`build.py`) | Anciennes adresses (identifiant renommé, fiche fusionnée) : la nouvelle page y est aussi écrite et l'application corrige l'adresse. Une entrée par renommage d'un artiste, d'un sous-genre ou d'une famille dont des liens ont pu circuler |
 
 ## Règles d'affichage
 
@@ -234,7 +233,7 @@ Dans `data/reports/`, versionnés pour suivre leur évolution d'une mise à jour
 
 `check.py` (même en `--static`, donc à chaque déploiement) refuse aussi : un album du classement absent de sa fiche, un
 artiste sans album, un crédit de classement sans fiche (hors compilations), une traduction anglaise de pays ou de
-classement manquante, une ancienne adresse sans destination. `python3 scripts/make.py check` vérifie en plus l'interface et le site construit (tokens, fichiers, une page par
+classement manquante. `python3 scripts/make.py check` vérifie en plus l'interface et le site construit (tokens, fichiers, une page par
 adresse, rendu comparé au dernier commit).
 
 ## Procédures
@@ -253,8 +252,9 @@ adresse, rendu comparé au dernier commit).
 
 **Renommer un artiste, un sous-genre ou une famille**
 
-L'identifiant (et l'adresse) suit le nom : ajouter l'ancienne route dans `ROUTE_ALIASES` (`"#/a/ancien": "#/a/nouveau"`)
-pour que les liens déjà partagés fonctionnent. `check.py` vérifie que chaque alias mène à une page existante.
+L'identifiant (et l'adresse) suit le nom. Depuis la version 3, les anciennes adresses ne sont plus redirigées : un
+lien déjà partagé mène à la page 404. Renommer avec parcimonie, et changer de version majeure si beaucoup d'adresses
+changent.
 
 **Changer un sous-genre de famille**
 

@@ -15,24 +15,11 @@ import re
 from pathlib import Path
 
 VERSION = 4  # 2 : aliases en chemins de ressources (un sous-genre retiré peut renvoyer à une famille) ; 3 : composition « unknown » ;
-# 4 : identifiants des classements en anglais, sans espace (rs-500, best-sellers…)
+# 4 : identifiants des classements en anglais, sans espace (rs-500, best-sellers…) ; plus d'anciennes ressources
+# (aliases et leurs fichiers)
 LICENSE = "CC BY 4.0, Musica Incognita (LICENSE-DATA.md)"
 COMPOSITION = {"": "unknown", "m": "male", "f": "female", "fx": "mixed", "nb": "non-binary"}  # docs/donnees.md, « Composition »
 WHY = {"s": "same-scene", "e": "editorial"}
-
-
-KINDS = {"a": "artists", "g": "subgenres", "f": "families"}
-
-
-def alias_path(route):
-    """« #/g/x » -> « subgenres/x.json » (chemin de la ressource, relatif à /api/)."""
-    _, k, i = route.split("/")
-    return f"{KINDS[k]}/{i}.json"
-
-
-def resource_aliases(db):
-    """Anciennes ressources -> nouvelles. Une ancienne adresse de page (#/classements -> #/ranking) n'a pas de ressource."""
-    return {alias_path(old): alias_path(new) for old, new in db.get("alias", {}).items() if new.split("/")[1] in KINDS}
 
 
 def build_api(db, site_url):
@@ -121,19 +108,16 @@ def build_api(db, site_url):
                       for s in db["subgenres"]],
         "artists": [art_short(a) for a in db["artists"]],
         "countries": [country(c) for c in sorted({a["country"] for a in db["artists"]})],
-        "aliases": resource_aliases(db),
         "charts": "charts.json",
     }
     return out
 
 
 def write(dest, db, site_url):
-    """Écrit l'API dans dest (_site/api/) ; les anciens identifiants (db["alias"]) reçoivent le fichier du nouveau."""
+    """Écrit l'API dans dest (_site/api/)."""
     files = build_api(db, site_url)
     for path, obj in files.items():
         p = Path(dest) / path
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")), encoding="utf-8")
-    for old, new in resource_aliases(db).items():  # même type ou non (sous-genre retiré -> sa famille)
-        (Path(dest) / old).write_bytes((Path(dest) / new).read_bytes())
     return len(files)

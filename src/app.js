@@ -161,8 +161,6 @@ function go(r, replace) {
 }
 // liens internes écrits #/… dans le code : vrais chemins (copier le lien, nouvel onglet, robots)
 const fixLinks = root => root.querySelectorAll('a[href^="#/"]').forEach(a => a.setAttribute('href', toPath(a.getAttribute('href'))));
-// ancien lien en #/… (adresses d'avant le passage aux vrais chemins) : remplacé par le chemin correspondant
-if (location.hash.startsWith('#/')) history.replaceState(null, '', toPath(location.hash) + location.search);
 
 // ---------- filtres ----------
 // pays et décennies : sélection multiple, combinée en OU à l'intérieur du filtre
@@ -175,7 +173,6 @@ let chartPage = 0;
 function readFilters() {
   const u = new URLSearchParams(location.search);
   for (const k in st) { const v = u.get(k) || ''; st[k] = Array.isArray(st[k]) ? (v ? v.split(',') : []) : v; }
-  if (u.get('fem') && !st.sex.length) st.sex = ['f', 'fx'];
   // seules les valeurs connues sont gardées (lien ancien, faute de frappe, lien forgé)
   st.country = st.country.filter(c => Object.hasOwn(DB.countries, c));
   st.sex = st.sex.filter(k => COMPS.includes(k));
@@ -800,10 +797,6 @@ function wikiRow(a) {
 }
 
 function render() {
-  // ancienne adresse (identifiant renommé ou fiche fusionnée, ROUTE_ALIASES dans build.py ; #/r, recherche filtrée
-  // jusqu'au 2026-12-05) : remplacée par la nouvelle, filtres gardés
-  const old = route() === '#/r' ? '#/' : DB.alias[route()];
-  if (old) { go(old, true); return; }
   const h = route();
   // page et identifiant de l'adresse ; un identifiant mal encodé (« % » isolé) devient introuvable
   const [, kind, id] = h.match(/^#\/([agf])\/(.+)/) || [];
@@ -890,8 +883,6 @@ $('#reset').onclick = () => { resetFilters(); render(); };
 $('#rnd').onclick = () => { resetFilters();
   const l = DB.artists, h = '#/a/' + l[Math.floor(Math.random() * l.length)].id;
   go(h); };
-// ancien lien en #/… saisi dans la barre d'adresse : converti en chemin
-window.addEventListener('hashchange', () => { if (location.hash.startsWith('#/')) go(location.hash, true); });
 window.addEventListener('popstate', () => { drawer(false); readFilters(); render(); focusPage(); });
 // un clic sur un lien interne change de page sans recharger (clic du milieu, Ctrl, Cmd : comportement normal)
 document.addEventListener('click', e => {

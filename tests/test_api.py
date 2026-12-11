@@ -37,17 +37,6 @@ class Api(unittest.TestCase):
         missing = {r for o in self.files.values() for r in refs(o)} - set(self.files)
         self.assertEqual(missing, set())
 
-    def test_anciennes_ressources_resolues(self):
-        for old, new in self.files["index.json"]["aliases"].items():
-            self.assertIn(new, self.files, old)
-            self.assertNotIn(old, self.files)
-
-    def test_ancienne_adresse_de_page_sans_ressource(self):
-        # une ancienne adresse de page (#/classements -> #/ranking) n'est pas une ressource : ignorée, sans erreur
-        db = dict(self.db, alias={"#/classements": "#/ranking", "#/a/x-old": "#/a/" + self.db["artists"][0]["id"]})
-        aliases = api.build_api(db, "https://example.org")["index.json"]["aliases"]
-        self.assertEqual(list(aliases), ["artists/x-old.json"])
-
     def test_noms_dans_chaque_langue(self):
         for path, o in self.files.items():
             if path.startswith(("subgenres/", "families/")):
@@ -67,7 +56,7 @@ class RepliTraduction(unittest.TestCase):
         empty = {"families": {}, "subgenres": {}, "countries": {}, "charts": {}}
         db = {"families": [{"id": "rock", "name": "Rock", "subs": ["x"]}],
               "subgenres": [{"id": "x", "name": "X", "family": "rock", "era": "", "desc": "Texte des seeds.", "artists": []}],
-              "artists": [], "charts": {"lists": [], "albums": []}, "countries": {}, "alias": {}, "stats": {},
+              "artists": [], "charts": {"lists": [], "albums": []}, "countries": {}, "stats": {},
               "i18n": {"en": empty}}
         d = api.build_api(db, "https://example.org")["subgenres/x.json"]
         self.assertEqual(d["description"], {"fr": "Texte des seeds.", "en": "Texte des seeds."})

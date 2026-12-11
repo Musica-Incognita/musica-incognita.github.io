@@ -228,22 +228,6 @@ def publishers(lists=None):
     return list(dict.fromkeys(c["name"].split(",")[0] for c in (lists or CHARTS).values() if not c.get("sales")))
 
 
-# anciennes adresses (identifiant renommé ou fiche fusionnée) : la page de la nouvelle adresse y est aussi écrite, et
-# l'application remplace l'adresse (DB.alias). Ajouter une entrée à chaque renommage d'une famille, d'un sous-genre ou
-# d'un artiste dont des liens ont pu circuler.
-ROUTE_ALIASES = {
-    "#/f/bass-music-uk": "#/f/bass-music",
-    "#/a/knaan": "#/a/k-naan",  # doublon venu des classements, fusionné (2026-12)
-    "#/a/olivia-tremor-control": "#/a/the-olivia-tremor-control",  # idem
-    "#/a/big-brother-the-holding-company": "#/a/big-brother-and-the-holding-company",  # même artiste écrit autrement
-    "#/a/the-magnetic-fields": "#/a/magnetic-fields",  # idem
-    "#/a/the-modern-jazz-quartet": "#/a/modern-jazz-quartet",  # idem
-    "#/g/pop-rave-russes": "#/f/musiques-d-europe",  # sous-genre retiré : t.A.T.u., Little Big, Pussy Riot séparés (2026-12)
-    "#/classements": "#/ranking",  # adresses des pages en anglais, comme /map/ et /api/ (2026-12)
-    "#/a-propos": "#/about",
-}
-
-
 def composition(comp, m):
     """Composition affichée : celle des seeds si elle est donnée (f, fx, m, nb) ; sinon « m » pour une personne que
     MusicBrainz dit de genre masculin ; sinon vide = non vérifiée (jamais « homme par défaut »). Un groupe n'est
@@ -800,11 +784,6 @@ def write_site(payload, db):
         dest.write_text(page, encoding="utf-8")
         urls.append(url)
         written[p["route"]] = page
-    for old, new in db.get("alias", {}).items():  # anciennes adresses : même page que la nouvelle (aperçu compris)
-        assert new in written and old not in written, (old, new)
-        dest = SITE / old[1:].strip("/") / "index.html"
-        dest.parent.mkdir(parents=True, exist_ok=True)
-        dest.write_text(written[new], encoding="utf-8")
     (SITE / "robots.txt").write_text(ROBOTS, encoding="utf-8")
     # page 404 de GitHub Pages : servie à n'importe quelle profondeur, d'où les chemins absolus
     # textes dans la langue par défaut, et ceux de chaque langue pour le script de la page (src/lang.js choisit)
@@ -973,7 +952,6 @@ def main():
                  for code, tr in i18n.items()},
         "families": families, "subgenres": subgenres, "artists": out_artists,
         "countries": {c: COUNTRIES.get(c, c) for c in used},
-        "alias": ROUTE_ALIASES,
         "stats": {
             "artists": len(artists), "subgenres": len(subgenres), "families": len(families),
             "albums": sum(len(a["albums"]) for a in artists.values()),

@@ -252,12 +252,6 @@ class Tables(unittest.TestCase):
         self.assertLessEqual(set(build.CHART_ARTIST_ALIASES.values()) & set(build.CHART_ARTIST_ALIASES), set())  # pas de chaîne
         self.assertNotIn("Wikipédia", build.publishers())
 
-    def test_anciennes_adresses(self):
-        for old, new in build.ROUTE_ALIASES.items():
-            # fiche (artiste, sous-genre, famille) ou page sans identifiant (/classements/ -> /ranking/)
-            self.assertRegex(old, r"^#/([afg]/)?[a-z0-9-]+$")
-            self.assertRegex(new, r"^#/([afg]/)?[a-z0-9-]+$")
-            self.assertNotIn(new, build.ROUTE_ALIASES)  # pas de chaîne d'alias
 
 
 class Wikipedia(unittest.TestCase):

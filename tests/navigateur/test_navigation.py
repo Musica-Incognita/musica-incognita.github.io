@@ -54,48 +54,24 @@ class Navigation(PageTest):
         expect(self.h2()).to_have_text("British Invasion")
         expect(self.page).to_have_title("British Invasion - Musica Incognita")
 
-    def test_ancien_lien_en_diese_converti(self):
-        self.open("/?lang=fr#/a/the-beatles")
-        expect(self.page).to_have_url(re.compile(r"/a/the-beatles/\?lang=fr$"))
-        expect(self.h2()).to_have_text("The Beatles")
-
-    def test_diese_saisi_apres_chargement(self):
-        self.open("/?lang=fr")
-        self.mark()
-        self.js("location.hash = '#/a/goldie'")
-        expect(self.page).to_have_url(re.compile(r"/a/goldie/\?lang=fr$"))
-        expect(self.h2()).to_have_text("Goldie")
-        self.assertTrue(self.same_page())
-
-    def test_ancienne_adresse_renommee(self):
-        # identifiant fusionné (ROUTE_ALIASES dans build.py) : adresse remplacée, filtres gardés
-        self.open("/a/big-brother-the-holding-company/?lang=fr&sex=fx")
-        expect(self.page).to_have_url(re.compile(r"/a/big-brother-and-the-holding-company/\?lang=fr&sex=fx$"))
-        expect(self.h2()).to_have_text("Big Brother and the Holding Company")
-
-    def test_anciennes_adresses_en_francais(self):
-        # /classements/ et /a-propos/ devenues /ranking/ et /about/ (2026-12) : liens partagés redirigés, filtres gardés
-        for old, new, titre in (("/classements/?lang=fr&dec=1970&page=2", r"/ranking/\?lang=fr&dec=1970&page=2$", "Classement des albums"),
-                                ("/a-propos/?lang=en", r"/about/\?lang=en$", "About"), ("/?lang=fr#/classements", r"/ranking/\?lang=fr$", None)):
-            with self.subTest(old=old):
-                r = self.page.goto(self.base + old)
-                self.assertEqual(r.status, 200)
-                expect(self.page).to_have_url(re.compile(new))
-                if titre:
-                    expect(self.page).to_have_title(f"{titre} - Musica Incognita")
-
-    def test_ancienne_recherche_filtree(self):
-        self.open("/?lang=en&sty=jungle#/r")
-        expect(self.page).to_have_url(re.compile(r"/\?lang=en&sty=jungle$"))
-        expect(self.h2()).to_have_text("Filtered search")
-
-    def test_identifiant_inconnu_dans_un_ancien_lien(self):
-        # y compris les noms de propriétés d'Object (« constructor »…) : ni page vide ni erreur JavaScript
+    def test_identifiant_inconnu(self):
+        # route vers un identifiant absent (navigation interne), y compris les noms de propriétés d'Object
+        # (« constructor »…) : ni page vide ni erreur JavaScript
         for route in ("#/a/inconnu", "#/g/inconnu", "#/a/constructor", "#/g/toString", "#/f/__proto__", "#/a/%E0"):
             with self.subTest(route=route):
-                self.open("/?lang=fr" + route)
+                self.open("/?lang=fr")
+                self.js(f"go('{route}')")
                 expect(self.page.locator("#main .empty")).to_contain_text("Page introuvable")
                 expect(self.page).to_have_title("Page introuvable - Musica Incognita")
+
+    def test_anciens_liens_plus_pris_en_charge(self):
+        # v3 : anciennes adresses (/classements/, fiches fusionnées) en 404 ; un « # » dans l'adresse est ignoré
+        for old in ("/classements/", "/a-propos/", "/a/knaan/", "/f/bass-music-uk/"):
+            with self.subTest(old=old):
+                self.assertEqual(self.page.goto(self.base + old).status, 404)
+        self.open("/?lang=fr#/a/the-beatles")
+        expect(self.page).to_have_url(re.compile(r"/\?lang=fr#/a/the-beatles$"))
+        expect(self.h2()).not_to_have_text("The Beatles")
 
     def test_adresse_inexistante_404(self):
         r = self.page.goto(self.base + "/a/inconnu/")

@@ -13,7 +13,7 @@ la page du site. Un changement de format incrémente `version` (`VERSION` dans `
 
 | Adresse | Contenu |
 |---|---|
-| `/api/index.json` | `version`, `updated`, `license`, `stats` ; listes des familles, sous-genres, artistes (`id`, `name`, `country`, `api`) et pays ; `aliases` (ancienne ressource → nouvelle, ex. `subgenres/pop-rave-russes.json` → `families/musiques-d-europe.json`) |
+| `/api/index.json` | `version`, `updated`, `license`, `stats` ; listes des familles, sous-genres, artistes (`id`, `name`, `country`, `api`) et pays |
 | `/api/families/<id>.json` | famille : `name`, sous-genres (`era`, nombre d'artistes) |
 | `/api/subgenres/<id>.json` | sous-genre : `name`, `family`, `era`, `description`, `artists` (avec `album` quand un album est mis en avant pour ce sous-genre) |
 | `/api/artists/<id>.json` | artiste : `country`, `type` (Person, Group… d'après MusicBrainz), `begin`, `composition` (`male`, `female`, `mixed`, `non-binary`, `unknown` = non vérifiée : voir « Composition » dans `donnees.md`), `musicbrainz` (identifiant), `subgenres`, `albums`, `related` |
@@ -24,8 +24,7 @@ studio), `musicbrainz`, `fromCharts` (ajouté parce que classé), `aggregateRank
 `charts` (`list`, `name`, `position` ; `list` : identifiant du classement, en anglais, sans espace, ex. `rs-500`,
 `pitchfork-1990s`, `best-sellers` depuis la version 4). Artiste proche : `why` = `same-scene` (même sous-genre) et/ou `editorial`.
 
-Les anciennes ressources (`aliases`) ont aussi leur fichier, copie de la nouvelle (version 2 ; en version 1,
-`aliases` associait deux identifiants).
+Une ressource renommée n'a plus de fichier à son ancien chemin (version 4 ; les versions 1 à 3 publiaient `aliases`).
 
 Exemple :
 
