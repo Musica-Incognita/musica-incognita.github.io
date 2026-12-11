@@ -79,7 +79,7 @@ def build_api(db, site_url):
             "id": a["id"], "name": a["name"], "url": page(f"a/{a['id']}"),
             "country": country(a["country"]),
             "type": a.get("type"), "begin": a.get("begin"),
-            "composition": COMPOSITION.get(a["g"], a["g"]),
+            "composition": COMPOSITION.get(a["comp"], a["comp"]),
             "musicbrainz": a.get("mbid"),
             "subgenres": [{"id": s, "name": sub_name(s), "api": ref("subgenres", s)} for s in a["subs"]],
             "albums": [{"title": x["t"], "year": x.get("y"), "kind": x.get("k"), "musicbrainz": x.get("mb"),

@@ -69,8 +69,8 @@ class Navigation(PageTest):
 
     def test_ancienne_adresse_renommee(self):
         # identifiant fusionné (ROUTE_ALIASES dans build.py) : adresse remplacée, filtres gardés
-        self.open("/a/big-brother-the-holding-company/?lang=fr&sex=x")
-        expect(self.page).to_have_url(re.compile(r"/a/big-brother-and-the-holding-company/\?lang=fr&sex=x$"))
+        self.open("/a/big-brother-the-holding-company/?lang=fr&sex=fx")
+        expect(self.page).to_have_url(re.compile(r"/a/big-brother-and-the-holding-company/\?lang=fr&sex=fx$"))
         expect(self.h2()).to_have_text("Big Brother and the Holding Company")
 
     def test_anciennes_adresses_en_francais(self):

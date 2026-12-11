@@ -84,7 +84,7 @@ class TestParseSeeds(unittest.TestCase):
             self.assertEqual(lz["albums"][2]["k"], "live")
             glam = next(s for s in subgenres if s["id"] == "glam-rock")
             self.assertEqual(glam["picks"], {"led-zeppelin": 1})  # album mis en avant dans ce sous-genre
-            self.assertEqual(artists["the-runaways"]["g"], "f")
+            self.assertEqual(artists["the-runaways"]["comp"], "f")
 
     def test_kinds_and_chart_artists(self):
         seeds = "# FAMILY Rock\n## Hard rock\nKiss | US | | * groupe\nBurial | GB | | Untrue (2007) [solo]\n"
@@ -314,8 +314,8 @@ class TestCompact(unittest.TestCase):
 
     def test_identifiant_deduit_du_nom(self):
         # identifiant omis quand il vaut slug(nom) ; gardé sinon (unpack() le recalcule à l'identique)
-        db = {"artists": [{"id": "sigur-ros", "name": "Sigur Rós", "country": "IS", "g": "x", "albums": [], "subs": ["post-rock"], "sim": []},
-                          {"id": "autre-id", "name": "Nom", "country": "FR", "g": "", "albums": [{"t": "A", "y": 2000}], "subs": ["post-rock"], "sim": []}],
+        db = {"artists": [{"id": "sigur-ros", "name": "Sigur Rós", "country": "IS", "comp": "fx", "albums": [], "subs": ["post-rock"], "sim": []},
+                          {"id": "autre-id", "name": "Nom", "country": "FR", "comp": "", "albums": [{"t": "A", "y": 2000}], "subs": ["post-rock"], "sim": []}],
               "subgenres": [{"id": "post-rock", "artists": ["sigur-ros", "autre-id"]}], "charts": {"albums": []}, "stats": {}, "i18n": {}}
         c = build.compact(db)
         self.assertIsNone(c["artists"][0][0])
@@ -392,7 +392,7 @@ class MergeMb(unittest.TestCase):
         # « [groupe] » écrit dans les seeds : MusicBrainz (homonyme) ne le change pas, le désaccord est signalé
         a, w = self.merge("Leukémia | HU | | Album (1993) [groupe]", {"mbid": "x", "type": "Person", "gender": "male"})
         self.assertEqual(a["type"], "Group")
-        self.assertEqual(a["g"], "")  # pas « homme » d'après le genre d'une personne homonyme
+        self.assertEqual(a["comp"], "")  # pas « homme » d'après le genre d'une personne homonyme
         self.assertEqual(len(w), 1)
         self.assertNotIn("seedType", a)  # champ de travail, absent de la base
 
@@ -403,6 +403,6 @@ class MergeMb(unittest.TestCase):
     def test_chart_placeholder_is_only_a_fallback(self):
         # « * groupe » : nature devinée à l'ajout depuis un classement ; MusicBrainz la corrige sans avertissement
         a, w = self.merge("Kool G Rap | US | | * groupe", {"mbid": "x", "type": "Person", "gender": "male"})
-        self.assertEqual((a["type"], a["g"], w), ("Person", "m", []))
+        self.assertEqual((a["type"], a["comp"], w), ("Person", "m", []))
         a, w = self.merge("Kool G Rap | US | | * groupe", {})
         self.assertEqual(a["type"], "Group")  # non identifié : la nature des seeds reste

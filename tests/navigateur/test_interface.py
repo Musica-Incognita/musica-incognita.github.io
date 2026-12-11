@@ -182,7 +182,7 @@ class Interface(PageTest):
     def test_titres_d_onglet(self):
         for path, title in (("/?lang=fr", "Musica Incognita"), ("/ranking/?lang=fr", "Classement des albums - Musica Incognita"),
                             ("/about/?lang=fr", "À propos - Musica Incognita"), ("/api/?lang=en", "API - Musica Incognita"),
-                            ("/f/rock/?lang=en", "Rock - Musica Incognita"), ("/?lang=en&sex=n", "Filtered search - Musica Incognita")):
+                            ("/f/rock/?lang=en", "Rock - Musica Incognita"), ("/?lang=en&sex=nb", "Filtered search - Musica Incognita")):
             with self.subTest(path=path):
                 self.open(path)
                 expect(self.page).to_have_title(title)

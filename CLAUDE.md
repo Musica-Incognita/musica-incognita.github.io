@@ -87,7 +87,8 @@ ne pas oublier :
   en `#/…` est converti. Toujours naviguer avec `go()`, jamais `location.hash`.
   Filtres dans la query string (`country`, `sex`, `dec`, `sty` = sous-genres, `canon`), relus par `readFilters()` au
   chargement et à chaque Précédent / Suivant ; `?lang=` y reste s'il était présent (`saveUrl()`). Ancien paramètre
-  `?fem=1` encore accepté (= `sex=f,x`).
+  `?fem=1` encore accepté (= `sex=f,fx`). Composition : codes des seeds partout (`f`, `fx`, `m`, `nb`, `u` = non vérifiée ;
+  champ `comp`), en mots dans l'API.
 - Une couleur fixe par famille (`FAM_COLOR` : teinte oklch, ou ton noir/marron/bordeaux/olive/pétrole/ardoise/beige, gamme par colonne de l’accueil) reprise sur ses pages ; mode sombre via `light-dark()`. `--fc` pour le
   texte et les filets, `--fs` pour les aplats sous texte blanc, `--tint` pour les fonds.
 - Design system : décrit dans `docs/design-system/` (fondations, composants, pages, web, mobile, constats,

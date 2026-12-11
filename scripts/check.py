@@ -54,7 +54,7 @@ SHOTS = [("1400,1000", "", "/a/the-beatles/?lang=fr"), ("1400,1000", "", "/?lang
 XSS = "<img src=x onerror=document.title='XSS'>"
 ROBUST_ROUTES = ["/?sty=inconnu", "/?sex=q&country=ZZ&canon=x", "/ranking/?dec=1975,abc", f"/?dec={XSS}",
                  f"/?country={XSS}&sty={XSS}", "/#/a/inconnu", "/#/g/inconnu", "/#/f/inconnu", "/#/a/%E0", "/#/g/%",
-                 "/#/inconnu", "/?lang=en&sty=jungle&dec=1990&sex=f,x#/r", "/#/a/the-beatles", "/f/bass-music-uk/",
+                 "/#/inconnu", "/?lang=en&sty=jungle&dec=1990&sex=f,fx#/r", "/#/a/the-beatles", "/f/bass-music-uk/",
                  "/a/knaan/", "/#/a/constructor", "/#/g/toString", "/#/f/__proto__", "/?sty=constructor&country=toString"]
 CHROME = ["chromium", "--headless=new", "--disable-gpu", "--no-sandbox", "--hide-scrollbars"]
 

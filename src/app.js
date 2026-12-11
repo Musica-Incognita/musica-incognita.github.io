@@ -1,7 +1,7 @@
 // la base (assets/db.js, window.MI_DB) est compacte (voir compact() dans scripts/build.py) : on rétablit la structure
 // de data/db.json (objets, identifiants)
 const TYPES = { P: 'Person', G: 'Group', C: 'Choir', O: 'Orchestra', H: 'Character', X: 'Other' };
-const ART_KEYS = ['id', 'name', 'country', 'g', 'albums', 'subs', 'sim', 'begin', 'type'], ALB_KEYS = ['t', 'y', 'c', 'k', 'ch'];
+const ART_KEYS = ['id', 'name', 'country', 'comp', 'albums', 'subs', 'sim', 'begin', 'type'], ALB_KEYS = ['t', 'y', 'c', 'k', 'ch'];
 // identifiant d'un artiste tiré de son nom : même calcul que slug() dans scripts/build.py
 const slug = s => s.normalize('NFKD').replace(/[^\x00-\x7f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')
   || 'a-' + [...s].map(c => c.codePointAt(0).toString(16)).join('');
@@ -166,6 +166,8 @@ if (location.hash.startsWith('#/')) history.replaceState(null, '', toPath(locati
 
 // ---------- filtres ----------
 // pays et décennies : sélection multiple, combinée en OU à l'intérieur du filtre
+// composition : codes des seeds (f, fx, m, nb), u = non vérifiée (vide dans les seeds) ; mêmes codes dans l'adresse (sex=)
+const COMPS = ['f', 'fx', 'm', 'nb', 'u'];
 const st = { country: [], sex: [], dec: [], sty: [], canon: '' };
 // page du classement agrégé, par centaines (0 : rangs 1 à 100), gardée dans l'adresse (?page=2 pour la deuxième)
 let chartPage = 0;
@@ -173,10 +175,10 @@ let chartPage = 0;
 function readFilters() {
   const u = new URLSearchParams(location.search);
   for (const k in st) { const v = u.get(k) || ''; st[k] = Array.isArray(st[k]) ? (v ? v.split(',') : []) : v; }
-  if (u.get('fem') && !st.sex.length) st.sex = ['f', 'x'];
+  if (u.get('fem') && !st.sex.length) st.sex = ['f', 'fx'];
   // seules les valeurs connues sont gardées (lien ancien, faute de frappe, lien forgé)
   st.country = st.country.filter(c => Object.hasOwn(DB.countries, c));
-  st.sex = st.sex.filter(k => ['f', 'x', 'm', 'n', 'u'].includes(k));
+  st.sex = st.sex.filter(k => COMPS.includes(k));
   st.dec = st.dec.filter(d => /^(0|1[0-9]{2}0|20[0-9]0)$/.test(d));
   st.sty = st.sty.filter(x => x in S);
   st.canon = st.canon ? '1' : '';
@@ -188,13 +190,13 @@ function saveUrl() {
   const u = new URLSearchParams(); if (new URLSearchParams(location.search).has('lang')) u.set('lang', LANG);
   for (const k in st) { const v = Array.isArray(st[k]) ? st[k].join(',') : st[k]; if (v) u.set(k, v); }
   if (chartPage && route().startsWith('#/ranking')) u.set('page', chartPage + 1);
-  // virgules gardées telles quelles (sex=f,x plutôt que sex=f%2Cx) : liens partagés lisibles
+  // virgules gardées telles quelles (sex=f,fx plutôt que sex=f%2Cfx) : liens partagés lisibles
   const q = u.toString().replace(/%2C/g, ','); try { history.replaceState(null, '', location.pathname + (q ? '?' + q : '') + location.hash); } catch (e) { /* cadre isolé : l'URL ne peut pas être modifiée */ }
 }
 function pass(a, ignore) {
   if (st.country.length && ignore !== 'country' && !st.country.includes(a.country)) return false;
   if (st.sty.length && ignore !== 'sty' && !a.subs.some(x => st.sty.includes(x))) return false;
-  if (st.sex.length && ignore !== 'sex' && !st.sex.includes(sexOf(a))) return false;
+  if (st.sex.length && ignore !== 'sex' && !st.sex.includes(compOf(a))) return false;
   if ((st.canon || st.dec.length) && !a.albums.some(x => albumOk(x, ignore))) return false;
   return true;
 }
@@ -234,7 +236,7 @@ function fillSelects() {
   multi('#msCountry', 'country', Object.keys(DB.countries).sort((x, y) => country(x).localeCompare(country(y), LANG)), cc, country, flagOf);
   const dc = cnt('dec', a => [...new Set(a.albums.filter(x => x.y && albumOk(x, 'dec')).map(decOf))]);
   multi('#msDec', 'dec', Object.keys(dc).concat(st.dec).filter((v, i, l) => l.indexOf(v) === i).sort(), dc, d => { const t = decName(d); return t[0].toUpperCase() + t.slice(1); });
-  const sc = cnt('sex', a => [sexOf(a)]);
+  const sc = cnt('sex', a => [compOf(a)]);
   document.querySelectorAll('#fSex input').forEach(i => { i.checked = st.sex.includes(i.value); i.parentNode.querySelector('.cnt').textContent = sc[i.value] || 0; });
   $('#fCanon').checked = !!st.canon;
   // sections repliables : nombre de choix actifs à côté du titre, visible même repliée
@@ -273,24 +275,24 @@ function multi(sel, key, values, counts, label, pre = () => '') {
 // ---------- rendus ----------
 // composition : f = femme ou groupe exclusivement féminin, x = groupe mixte, n = personne non binaire, m = homme ou groupe
 // exclusivement masculin (vérifié), u = non vérifiée (composition vide dans la base : jamais « homme par défaut »)
-const sexOf = a => a.g === 'f' ? 'f' : a.g === 'fx' ? 'x' : a.g === 'nb' ? 'n' : a.g === 'm' ? 'm' : 'u';
+const compOf = a => a.comp || 'u';
 // nature de l'artiste d'après MusicBrainz (les six valeurs de TYPES)
 const typeName = t => ({ Person: T('artist.solo_artist'), Group: T('artist.band'), Choir: T('artist.choir'),
   Orchestra: T('artist.orchestra'), Character: T('artist.character'), Other: T('artist.other') })[t] || esc(t);
-const isGroup = a => a.type === 'Group' || a.type === 'Orchestra' || a.type === 'Choir' || (a.type !== 'Person' && sexOf(a) === 'x');
-const sexName = k => ({ f: T('sex.female'), x: T('sex.mixed'), m: T('sex.male'), n: T('sex.non_binary'), u: T('sex.unverified') })[k];
-const sexTitle = a => { const k = sexOf(a), g = isGroup(a);
-  return k === 'u' ? T('sex.title_unverified') : k === 'n' ? T('sex.title_non_binary') : k === 'x' ? T('sex.title_mixed_band') : k === 'f' ? (g ? T('sex.title_female_band') : T('sex.title_woman')) : (g ? T('sex.title_male_band') : T('sex.title_man')); };
+const isGroup = a => a.type === 'Group' || a.type === 'Orchestra' || a.type === 'Choir' || (a.type !== 'Person' && compOf(a) === 'fx');
+const compName = k => ({ f: T('sex.female'), fx: T('sex.mixed'), m: T('sex.male'), nb: T('sex.non_binary'), u: T('sex.unverified') })[k];
+const compTitle = a => { const k = compOf(a), g = isGroup(a);
+  return k === 'u' ? T('sex.title_unverified') : k === 'nb' ? T('sex.title_non_binary') : k === 'fx' ? T('sex.title_mixed_band') : k === 'f' ? (g ? T('sex.title_female_band') : T('sex.title_woman')) : (g ? T('sex.title_male_band') : T('sex.title_man')); };
 // symboles de composition dessinés en SVG (les glyphes ♀ ♂ ⚲ s'alignent différemment selon les polices)
 const ICO = (() => { const F = (x, c) => `<g stroke="${c}"><circle cx="${x + 6}" cy="6" r="4"/><path d="M${x + 6} 10v5.2M${x + 3.4} 12.7h5.2"/></g>`,
     M = (x, c) => `<g stroke="${c}"><circle cx="${x + 5.5}" cy="10" r="4"/><path d="M${x + 8.4} 7.1l4.6-4.6M${x + 9} 2.5h4v4"/></g>`,
     svg = (w, b) => `<svg viewBox="0 0 ${w} 16" width="${w / 16}em" height="1em" fill="none" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${b}</svg>`;
-  return { f: svg(12, F(0, 'var(--f-f)')), m: svg(14, M(0, 'var(--f-m)')), x: svg(29, F(0, 'var(--f-f)') + M(14.5, 'var(--f-m)')),
-    n: svg(12, `<g stroke="var(--f-n)"><circle cx="6" cy="6" r="4"/><path d="M6 10v5.2"/></g>`),
+  return { f: svg(12, F(0, 'var(--f-f)')), m: svg(14, M(0, 'var(--f-m)')), fx: svg(29, F(0, 'var(--f-f)') + M(14.5, 'var(--f-m)')),
+    nb: svg(12, `<g stroke="var(--f-n)"><circle cx="6" cy="6" r="4"/><path d="M6 10v5.2"/></g>`),
     u: svg(12, `<g stroke="var(--f-u)"><path d="M3 5.2a3 3 0 1 1 4.2 2.7C6.4 8.3 6 8.9 6 9.8v1"/><path d="M6 14.2v.1"/></g>`) }; })();
-const sexSym = a => `<span class="sx s-${sexOf(a)}" title="${sexTitle(a)}">${ICO[sexOf(a)]}</span>`;
-const femMark = a => ' ' + sexSym(a);
-const aLink = a => `<a href="#/a/${a.id}">${esc(a.name)}</a>${femMark(a)}`;
+const compSym = a => `<span class="sx s-${compOf(a)}" title="${compTitle(a)}">${ICO[compOf(a)]}</span>`;
+const compMark = a => ' ' + compSym(a);
+const aLink = a => `<a href="#/a/${a.id}">${esc(a.name)}</a>${compMark(a)}`;
 const sLink = id => `<a href="#/g/${id}">${esc(S[id].name)}</a>`;
 const pickOf = (a, sub) => { const p = a.albums[(S[sub] && S[sub].picks && S[sub].picks[a.id]) || 0];
   return p && albumFilter() && !albumOk(p) ? (a.albums.find(x => albumOk(x)) || p) : p; };
@@ -682,7 +684,7 @@ function results() {
   const list = DB.artists.filter(a => pass(a));
   const parts = [];
   if (st.sty.length) parts.push(styTxt());
-  if (st.sex.length) parts.push(orList(st.sex.map(sexName)));
+  if (st.sex.length) parts.push(orList(st.sex.map(compName)));
   if (st.country.length) parts.push(orList(st.country.map(country)));
   if (st.dec.length) parts.push(decTxt());
   if (st.canon) parts.push(T('results.ranked'));  // suivi de l'étoile (HTML) dans le sous-titre
@@ -733,7 +735,7 @@ function subPage(id) {
   const related = Object.entries(rel).sort((a, b) => b[1] - a[1]).slice(0, 8).map(e => e[0]);
   const cc = {}; ar.forEach(a => cc[a.country] = (cc[a.country] || 0) + 1);
   const topC = Object.entries(cc).sort((a, b) => b[1] - a[1]).slice(0, 3).map(e => countryF(e[0]));
-  const ns = { f: 0, x: 0, m: 0, n: 0, u: 0 }; ar.forEach(a => ns[sexOf(a)]++);
+  const ns = Object.fromEntries(COMPS.map(k => [k, 0])); ar.forEach(a => ns[compOf(a)]++);
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › <a href="#/f/${f.id}">${esc(f.name)}</a> › ${esc(s.name)}</div>
   <h2>${esc(s.name)}</h2>
   <table class="infobox"><caption>${esc(s.name)}</caption>
@@ -741,7 +743,7 @@ function subPage(id) {
    <tr><th>${T('common.period')}</th><td>${esc(s.era)}</td></tr>
    <tr><th>${T('subgenre.origins')}</th><td>${topC.join(', ')}</td></tr>
    <tr><th>${T('common.artists')}</th><td>${ar.length}</td></tr>
-   <tr><th>${T('common.composition')}</th><td>${['f', 'x', 'm', 'n', 'u'].filter(k => ns[k]).map(k => `${ns[k]} <span class="sx s-${k}">${ICO[k]}</span>`).join(' · ')}</td></tr>
+   <tr><th>${T('common.composition')}</th><td>${COMPS.filter(k => ns[k]).map(k => `${ns[k]} <span class="sx s-${k}">${ICO[k]}</span>`).join(' · ')}</td></tr>
    ${related.length ? `<tr><td colspan="2" class="hd">${T('subgenre.neighbouring_subgenres')}</td></tr><tr><td colspan="2">${related.map(sLink).join(' · ')}</td></tr>` : ''}
   </table>
   <p class="lead wide"><b>${esc(s.name)}</b> (${esc(s.era)}) - ${esc(s.desc)}</p>
@@ -774,12 +776,12 @@ function artistPage(id) {
    ${wikiRow(a)}
    <tr><th>${T('common.origin')}</th><td>${countryF(a.country)}</td></tr>
    ${a.type ? `<tr><th>${T('artist.type')}</th><td>${typeName(a.type)}</td></tr>` : ''}
-   <tr><th>${T('common.composition')}</th><td>${sexSym(a)} ${sexTitle(a)}</td></tr>
+   <tr><th>${T('common.composition')}</th><td>${compSym(a)} ${compTitle(a)}</td></tr>
    ${a.begin ? `<tr><th>${a.type === 'Person' ? T('artist.born') : T('artist.active_since')}</th><td>${a.begin}</td></tr>` : ''}
    <tr><th>${T('artist.genres')}</th><td>${a.subs.map(sLink).join('<br>')}</td></tr>
    <tr><th>${fams.length > 1 ? T('artist.families') : T('common.family')}</th><td>${fams.map(x => `<a href="#/f/${x}">${esc(F[x].name)}</a>`).join(', ')}</td></tr>
   </table>
-  <p class="lead"><b>${esc(a.name)}</b> ${T(isGroup(a) ? 'artist.lead_band' : a.g === 'f' ? 'artist.lead_woman' : a.g === 'm' ? 'artist.lead_man' : 'artist.lead_person', { n: a.subs.length, country: esc(country(a.country)), scenes: andList(a.subs.map(sLink)) })}</p>
+  <p class="lead"><b>${esc(a.name)}</b> ${T(isGroup(a) ? 'artist.lead_band' : a.comp === 'f' ? 'artist.lead_woman' : a.comp === 'm' ? 'artist.lead_man' : 'artist.lead_person', { n: a.subs.length, country: esc(country(a.country)), scenes: andList(a.subs.map(sLink)) })}</p>
   <h3>${T('artist.where_to_start')}</h3>
   <ol class="al">${start.concat(more).map(albLi).join('')}</ol>
   ${near.length ? `<h3>${T('artist.related_artists')}</h3>${inl(near.map(x => `${aLink(x.a)} <small title="${esc(x.why.split('').map(w => WHY()[w]).join(' + '))}">(${esc(S[x.a.subs[0]].name)})</small>`))}` : ''}
@@ -819,7 +821,7 @@ function render() {
   const fl = [];
   if (st.sty.length) fl.push(T('filters.banner_styles', { v: esc(styTxt()) }));
   if (st.country.length) fl.push(T('filters.banner_countries', { n: st.country.length, v: esc(orList(st.country.map(country))) }));
-  if (st.sex.length) fl.push(T('filters.banner_composition', { v: orList(st.sex.map(k => sexName(k) + ' ' + `<span class="sx">${ICO[k]}</span>`)) }));
+  if (st.sex.length) fl.push(T('filters.banner_composition', { v: orList(st.sex.map(k => compName(k) + ' ' + `<span class="sx">${ICO[k]}</span>`)) }));
   if (st.dec.length) fl.push(esc(decTxt()));
   if (st.canon) fl.push(`${T('filters.banner_ranked')} <span class="star">${ICO_STAR}</span>`);
   const banner = fl.length ? `<div class="filt">${T('filters.active')} - ${fl.join(' · ')} · <a href="#" id="clearf">${T('filters.clear')}</a></div>` : '';
@@ -845,7 +847,7 @@ function render() {
   if (h2) { const ph = document.createElement('div'); ph.className = fam ? 'ph fam' : 'ph'; const cr = w.querySelector(':scope>.crumb'), su = h2.nextElementSibling;
     h2.before(ph); [cr, h2, su && su.classList.contains('sub-t') ? su : null].filter(Boolean).forEach(e => ph.append(e)); }
   w.querySelectorAll('table.wt').forEach(t => { const d = document.createElement('div'); d.className = 'tbl'; t.before(d); d.append(t); });
-  document.querySelectorAll('.sx:empty').forEach(e => e.innerHTML = ICO[e.className.match(/s-(\w)/)[1]]);
+  document.querySelectorAll('.sx:empty').forEach(e => e.innerHTML = ICO[e.className.match(/s-(\w+)/)[1]]);
   w.querySelectorAll('.clip').forEach(c => { const li = [...c.querySelectorAll('li')];
     if (li.length ? new Set(li.map(l => l.offsetTop)).size <= 2 : c.scrollHeight <= c.clientHeight + 2) { c.classList.add('fits'); return; }
     const b = document.createElement('button'); b.className = 'all'; b.textContent = T('page.show_all');

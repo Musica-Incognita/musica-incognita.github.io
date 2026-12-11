@@ -172,7 +172,7 @@ def parse_seeds(warn):
             order += 1
             artists[aid] = {
                 "id": aid, "name": name, "country": parts[1].upper(),
-                "g": parts[2].lower(), "albums": [] if rest.strip().startswith("*") else parse_albums(rest, warn, name),
+                "comp": parts[2].lower(), "albums": [] if rest.strip().startswith("*") else parse_albums(rest, warn, name),
                 **({"type": {"solo": "Person", "groupe": "Group"}[rest.split()[1]]} if re.fullmatch(r"\*\s+(solo|groupe)", rest.strip()) else {}),
                 **({"type": kind, "seedType": kind} if kind else {}),
                 "subs": [sub["id"]], "seedSims": sims, "order": order,
@@ -244,11 +244,11 @@ ROUTE_ALIASES = {
 }
 
 
-def composition(g, m):
+def composition(comp, m):
     """Composition affichée : celle des seeds si elle est donnée (f, fx, m, nb) ; sinon « m » pour une personne que
     MusicBrainz dit de genre masculin ; sinon vide = non vérifiée (jamais « homme par défaut »). Un groupe n'est
     masculin que si les seeds le disent (m), après vérification de tous ses membres."""
-    if g: return g
+    if comp: return comp
     if m.get("type") == "Person" and (m.get("gender") or "").lower() == "male": return "m"
     return ""
 
@@ -294,14 +294,14 @@ def merge_mb(a, m, disc, warn, checked=None):
     # contrôle croisé genre (personnes uniquement ; MusicBrainz écrit « male », « female », « non-binary »)
     person = a.get("type") == "Person" and m.get("type") == "Person"
     gender = (m.get("gender") or "").lower() if person else ""
-    if gender == "female" and a["g"] in ("", "m"):
-        warn(f"MB indique une femme pour « {a['name']} » (marquée {a['g'] or 'non vérifiée'})")
-    if gender == "male" and a["g"] in ("f", "nb"):
-        warn(f"MB indique un homme pour « {a['name']} » (marquée {a['g']})")
-    if gender == "non-binary" and a["g"] != "nb":
-        warn(f"MB indique une personne non binaire pour « {a['name']} » (marquée {a['g'] or 'non vérifiée'}) : "
+    if gender == "female" and a["comp"] in ("", "m"):
+        warn(f"MB indique une femme pour « {a['name']} » (marquée {a['comp'] or 'non vérifiée'})")
+    if gender == "male" and a["comp"] in ("f", "nb"):
+        warn(f"MB indique un homme pour « {a['name']} » (marquée {a['comp']})")
+    if gender == "non-binary" and a["comp"] != "nb":
+        warn(f"MB indique une personne non binaire pour « {a['name']} » (marquée {a['comp'] or 'non vérifiée'}) : "
              "nb seulement sur déclaration publique claire")
-    a["g"] = composition(a["g"], m if person else dict(m, type=a.get("type")))
+    a["comp"] = composition(a["comp"], m if person else dict(m, type=a.get("type")))
     for alb in a["albums"]:
         hit = (m.get("albums") or {}).get(alb["t"])
         if hit:
@@ -832,7 +832,7 @@ def write_site(payload, db):
 
 
 # champs d'un artiste et d'un album dans la base compacte, dans cet ordre (unpack() dans src/app.js : mêmes listes)
-ART_KEYS = ("id", "name", "country", "g", "albums", "subs", "sim", "begin", "type")
+ART_KEYS = ("id", "name", "country", "comp", "albums", "subs", "sim", "begin", "type")
 ALB_KEYS = ("t", "y", "c", "k", "ch")
 TYPE_CODE = {"Person": "P", "Group": "G", "Choir": "C", "Orchestra": "O", "Character": "H", "Other": "X"}  # unpack() : TYPES
 
@@ -911,7 +911,7 @@ def main():
         o = ov.get(a["id"], {})
         merge_mb(a, mb.get(a["id"]) or {}, disc, warn, year_checks)
         if o.get("country"): a["country"] = o["country"]
-        if "g" in o: a["g"] = o["g"]
+        if "comp" in o: a["comp"] = o["comp"]
         # articles Wikipédia {langue: titre} : ceux de l'élément Wikidata de son MBID ; « wiki » dans overrides.json
         # les impose ({langue: titre}) ou les retire (null)
         wiki = o["wiki"] if "wiki" in o else wiki_articles(a, wikidata.get(a.get("mbid") or "", []), warn)
@@ -953,7 +953,7 @@ def main():
     # --- Sortie -------------------------------------------------------------------
     out_artists = []
     for a in sorted(artists.values(), key=lambda a: a["order"]):
-        d = {k: a[k] for k in ("id", "name", "country", "g", "albums", "subs", "sim")}
+        d = {k: a[k] for k in ("id", "name", "country", "comp", "albums", "subs", "sim")}
         for k in ("begin", "type", "mbid", "wiki"):
             if a.get(k) is not None: d[k] = a[k]
         out_artists.append(d)
@@ -977,7 +977,7 @@ def main():
         "stats": {
             "artists": len(artists), "subgenres": len(subgenres), "families": len(families),
             "albums": sum(len(a["albums"]) for a in artists.values()),
-            "women": sum(1 for a in artists.values() if a["g"] in ("f", "fx")),
+            "women": sum(1 for a in artists.values() if a["comp"] in ("f", "fx")),
             "countries": len(used),
             "mb": sum(1 for a in artists.values() if a.get("mbid")),
             "verifiedAlbums": sum(1 for a in artists.values() for x in a["albums"] if x.get("v")),

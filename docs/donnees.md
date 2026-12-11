@@ -136,7 +136,7 @@ citent par `@Artiste`, dans leur propre famille. Les anciennes directives `# MOV
 
 ## Conventions
 
-- **Composition** (`g`) :
+- **Composition** (champ `comp` ; mêmes codes dans le filtre de l'adresse, `sex=f,fx`, avec `u` pour « non vérifiée ») :
   - `f` : femme, ou groupe exclusivement féminin ;
   - `fx` : groupe mixte comptant au moins une femme parmi ses membres permanents ;
   - `nb` : personne non binaire, seulement sur déclaration publique claire de l'artiste ; dans le doute, ne rien
@@ -185,7 +185,7 @@ depuis 2026-12 (l'historique reste dans git). Vagues successives :
 | `data/chart-years.json` | Années des albums classés que les sources ne donnent pas (clé `Artiste\|Titre`) |
 | `data/year-checks.json` | Écarts d'année seed / MusicBrainz déjà examinés (clé `Artiste\|Titre` : `seed`, `mb`, `note`) : plus signalés dans `build-warnings.txt` tant que ces deux années ne changent pas |
 | `data/cache/wikidata.json` | Articles Wikipédia par identifiant MusicBrainz, dans chaque langue du site (`enrich.py wiki`, Wikidata, CC0) : `{mbid: [{"q": élément, "wiki": {langue: titre}, "cc", "year"}]}`. Plusieurs éléments (erreur de Wikidata) : `build.py` garde celui dont l'année est celle de l'artiste à deux ans près. Lien de la fiche : article dans la langue choisie, sinon en anglais, sinon dans une autre langue du site |
-| `data/overrides.json` (facultatif) | Corrections par artiste : `{"identifiant-artiste": {"country": "FR", "g": "f", "mbid": "…", "wiki": {"fr": "…"}, "note": "…"}}`. `wiki` impose les articles Wikipédia (`null` : aucun). `country` et `g` (composition) priment sur les seeds ; `mbid` impose l'identifiant MusicBrainz (`null` : ne pas identifier), lu par `enrich.py` (relancer `enrich.py mb export` : `mb` va chercher un identifiant absent des résultats de recherche) ; `note` : la raison |
+| `data/overrides.json` (facultatif) | Corrections par artiste : `{"identifiant-artiste": {"country": "FR", "comp": "f", "mbid": "…", "wiki": {"fr": "…"}, "note": "…"}}`. `wiki` impose les articles Wikipédia (`null` : aucun). `country` et `comp` (composition) priment sur les seeds ; `mbid` impose l'identifiant MusicBrainz (`null` : ne pas identifier), lu par `enrich.py` (relancer `enrich.py mb export` : `mb` va chercher un identifiant absent des résultats de recherche) ; `note` : la raison |
 | `data/chart-lists.json` | Classements utilisés, dans l'ordre d'affichage : `id`, `name` (nom complet, l'éditeur avant la virgule), `short` (libellé), `url` (page « À propos »), `size` (taille attendue par `charts.py`), `weight` (0,5 pour une liste de genre ou nationale ; 1 par défaut), `sales` (liste de ventes), `note` |
 | `data/chart-fixes.json` | Corrections des crédits des classements : `artist_aliases` (noms d'artistes des classements différents de ceux de la base), `album_artist`, `not_an_artist` (crédits de compilation), `notes` |
 | `album_artist` (`data/chart-fixes.json`) | Album crédité à un autre nom que son artiste, par album (compilation de producteur, album d'un groupe crédité à son leader) ; seules les listes NME voient en plus leurs colonnes artiste et album inversées quand l'artiste est inconnu |

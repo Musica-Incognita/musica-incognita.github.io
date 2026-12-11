@@ -12,13 +12,13 @@ class Filtres(PageTest):
         p.click("#foldSex summary")
         p.check('#fSex input[value="f"]')
         expect(self.h2()).to_have_text("Recherche filtrée")
-        p.check('#fSex input[value="x"]')
-        # virgules lisibles dans l'adresse (sex=f,x, pas sex=f%2Cx)
-        expect(p).to_have_url(re.compile(r"/\?lang=fr&sex=f,x$"))
+        p.check('#fSex input[value="fx"]')
+        # virgules lisibles dans l'adresse (sex=f,fx, pas sex=f%2Cfx)
+        expect(p).to_have_url(re.compile(r"/\?lang=fr&sex=f,fx$"))
         expect(p.locator("#main .filt")).to_contain_text("Filtres actifs")
         p.reload()
         expect(p.locator('#fSex input[value="f"]')).to_be_checked()
-        expect(p.locator('#fSex input[value="x"]')).to_be_checked()
+        expect(p.locator('#fSex input[value="fx"]')).to_be_checked()
         expect(self.h2()).to_have_text("Recherche filtrée")
         p.click("#reset")
         expect(p).to_have_url(re.compile(r"/\?lang=fr$"))
@@ -51,7 +51,7 @@ class Filtres(PageTest):
 
     def test_sections_repliees_par_defaut_avec_le_nombre_de_choix(self):
         p = self.page
-        self.open("/?lang=fr&sex=f,x&sty=surf-rock")
+        self.open("/?lang=fr&sex=f,fx&sty=surf-rock")
         for sec in ("#foldSex", "#foldSty"):
             expect(p.locator(sec)).not_to_have_attribute("open", "")
         expect(p.locator("#fSex")).to_be_hidden()
