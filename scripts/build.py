@@ -261,6 +261,7 @@ CHART_LISTS = {
     "Hammer 21e": ("Metal Hammer, The 100 Greatest Metal Albums of the 21st Century", "Metal Hammer XXIe"),
     "Hammer 10s": ("Metal Hammer, The 50 Best Metal Albums of the 2010s (vote des lecteurs)", "Metal Hammer 2010s"),
     "Ventes": ("Wikipédia, List of best-selling albums (ventes mondiales, ordre de la liste)", "Meilleures ventes"),
+    "RS Italia": ("Rolling Stone Italia, I 100 dischi italiani più belli di sempre (2012)", "Rolling Stone Italia"),
 }
 # anciennes adresses (identifiant renommé ou fiche fusionnée) : la page de la nouvelle adresse y est aussi écrite, et
 # l'application remplace l'adresse (DB.alias). Ajouter une entrée à chaque renommage d'une famille, d'un sous-genre ou
@@ -301,6 +302,8 @@ CHART_URL = {
     "Hammer 21e": "https://www.loudersound.com/features/the-100-greatest-metal-albums-of-the-21st-century",
     "Hammer 10s": "https://www.loudersound.com/features/the-50-best-metal-albums-of-the-2010s",
     "Ventes": "https://en.wikipedia.org/wiki/List_of_best-selling_albums",
+    # liste retirée du site de Rolling Stone Italia : page Wikipédia qui la reproduit
+    "RS Italia": "https://it.wikipedia.org/wiki/I_100_migliori_album_italiani_secondo_Rolling_Stone",
 }
 assert set(CHART_URL) == set(CHART_LISTS)
 
@@ -406,7 +409,8 @@ def data_date():
     return datetime.date.today().isoformat()
 
 
-CHART_WEIGHT = {"RS Metal": .5, "RS Hip-hop": .5, "Hammer 21e": .5, "Hammer 10s": .5}  # classements consacrés à un genre
+# classements consacrés à un genre ou à un pays (listes nationales : choix de l'utilisateur, 2026-12-10)
+CHART_WEIGHT = {"RS Metal": .5, "RS Hip-hop": .5, "Hammer 21e": .5, "Hammer 10s": .5, "RS Italia": .5}
 
 
 def title_contains(x, y):
@@ -420,6 +424,7 @@ def title_contains(x, y):
 
 # Crédits des classements -> nom d'artiste de la base (variantes, collaborations, fautes de frappe des sources)
 CHART_ARTIST_ALIASES = {
+    "Consorzio Suonatori Indipendenti": "CSI", "Zucchero Fornaciari": "Zucchero",  # Rolling Stone Italia
     "Ghostface": "Ghostface Killah", "The Mothers of Invention": "Frank Zappa", "The Mothers Of Invention": "Frank Zappa",
     "Captain Beefheart & The Magic Band": "Captain Beefheart & His Magic Band", "Madvillain": "MF DOOM", "Madvillan": "MF DOOM",
     "Paul and Linda McCartney": "Paul McCartney", "Paul & Linda McCartney": "Paul McCartney", "Paul McCartney And Wings": "Paul McCartney",
@@ -450,7 +455,9 @@ CHART_ARTIST_ALIASES = {
     "Shirley and Dolly Collins": "Shirley Collins", "‘NSync": "*NSYNC", "Pink": "P!nk",
 }
 ALBUM_ARTIST = {"Various Artists": {"A Christmas Gift for You from Phil Spector": "Phil Spector"}}
-NOT_AN_ARTIST = {"variousartists", "various", "thefaithvoid"}
+# crédits qui ne désignent pas un artiste (compilations), en plusieurs langues : listes nationales
+NOT_AN_ARTIST = {"variousartists", "various", "thefaithvoid", "artistivari", "variosartistas", "variosinterpretes",
+                 "artistasvarios"}
 
 
 def chart_artist_resolver(artists):

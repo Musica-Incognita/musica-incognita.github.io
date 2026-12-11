@@ -2140,6 +2140,14 @@
 }
 }
 },
+"biglietto-per-l-inferno": {
+"mbid": "3ceb73ec-26e1-40fe-a2b8-3f3ed43a841e",
+"country": "IT",
+"gender": null,
+"type": "Group",
+"begin": 1972,
+"albums": {}
+},
 "magma": {
 "mbid": "7f89e84d-4c35-4d53-a965-4f3ce1c4ef4f",
 "country": "FR",
@@ -10004,12 +10012,18 @@
 }
 },
 "magda": {
-"mbid": "e8bcf055-f7a4-4b5e-b3fc-495a9a612f70",
-"country": "US",
-"gender": null,
+"mbid": "4e1bdec1-eaf4-495b-93ba-efaed66a86f2",
+"country": "PL",
+"gender": "female",
 "type": "Person",
-"begin": null,
-"albums": {}
+"begin": 1975,
+"albums": {
+"From the Fallen Page": {
+"y": 2010,
+"id": "35251fd6-7ef9-4698-9eb8-5080e71e357b",
+"title": "From the Fallen Page"
+}
+}
 },
 "lusine": {
 "mbid": "24ee4021-50ac-4285-b76e-860082d0d731",
@@ -11750,7 +11764,23 @@
 "gender": "female",
 "type": "Person",
 "begin": 1985,
-"albums": {}
+"albums": {
+"Oil of Every Pearl's Un-Insides": {
+"y": 2018,
+"id": "e11aa3a6-9820-483c-98f8-603b5823178b",
+"title": "OIL OF EVERY PEARL’S UN‐INSIDES"
+},
+"Product": {
+"y": 2015,
+"id": "787dc5d8-8a38-4a1c-b9f1-9edf7bcd653d",
+"title": "PRODUCT"
+},
+"Sophie": {
+"y": 2024,
+"id": "856511d5-9fbc-4f0f-907e-13e78a6b06e4",
+"title": "SOPHIE"
+}
+}
 },
 "100-gecs": {
 "mbid": "d6d45dda-2377-4faa-947b-e071efa085c0",
@@ -15526,7 +15556,23 @@
 "gender": "female",
 "type": "Person",
 "begin": 1991,
-"albums": {}
+"albums": {
+"Telefone": {
+"y": 2016,
+"id": "e9b2a5dc-26e2-4bf4-9993-b5ab39dff8af",
+"title": "Telefone"
+},
+"Room 25": {
+"y": 2018,
+"id": "a32980ce-a8cd-4472-9e3c-0101236f21a1",
+"title": "Room 25"
+},
+"Sundial": {
+"y": 2023,
+"id": "f8c51f7d-b7d0-4e82-8197-36169fc1db90",
+"title": "Sundial"
+}
+}
 },
 "tierra-whack": {
 "mbid": "ae952d46-0f36-414c-90d4-f202ea2d4a71",
@@ -16316,7 +16362,13 @@
 "gender": null,
 "type": "Group",
 "begin": 1997,
-"albums": {}
+"albums": {
+"Du rire aux larmes": {
+"y": 2001,
+"id": "85456807-63cd-3f21-9766-831d344cc32c",
+"title": "Du rire aux larmes"
+}
+}
 },
 "rohff": {
 "mbid": "f4a92aac-995b-47ab-80a5-33218a3e7823",
@@ -21796,6 +21848,20 @@
 }
 }
 },
+"g-e-m": {
+"mbid": "7c5e567c-0f96-4623-a981-fbe67aeaa0c9",
+"country": "CN",
+"gender": "female",
+"type": "Person",
+"begin": 1991,
+"albums": {
+"Xposed": {
+"y": 2012,
+"id": "f80be2c4-7d47-475e-9c6c-02b1fbd26d11",
+"title": "Xposed"
+}
+}
+},
 "edith-piaf": {
 "mbid": "4f8ef4a3-40fa-46b5-8773-97686a8424f4",
 "country": "FR",
@@ -23181,11 +23247,11 @@
 }
 },
 "brain-damage": {
-"mbid": "5cd7bffe-6167-4e15-9f06-66357708b4cc",
-"country": "FR",
+"mbid": "9d19a058-3bb8-4858-937b-39dc2b817fc8",
+"country": null,
 "gender": null,
 "type": "Group",
-"begin": 1977,
+"begin": 1999,
 "albums": {}
 },
 "kanka": {
@@ -23272,6 +23338,14 @@
 "title": "Hopelessly in Love"
 }
 }
+},
+"brown-sugar": {
+"mbid": "7b83b3d1-c5bc-49d9-8745-5b0fecb269a4",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {}
 },
 "gregory-isaacs": {
 "mbid": "9abff216-e204-4dbc-9849-d1dbe1fbbda8",
@@ -27625,7 +27699,23 @@
 "gender": null,
 "type": "Group",
 "begin": 1990,
-"albums": {}
+"albums": {
+"Earth 2: Special Low Frequency Version": {
+"y": 1993,
+"id": "98cb9c21-38dc-3592-b201-6eefb452068e",
+"title": "Earth 2: Special Low Frequency Version"
+},
+"Hex: Or Printing in the Infernal Method": {
+"y": 2005,
+"id": "82343fc7-9b2c-35e8-a992-b35058dfab27",
+"title": "HEX; or Printing in the Infernal Method"
+},
+"The Bees Made Honey in the Lion's Skull": {
+"y": 2008,
+"id": "229f1ff5-e887-3052-8390-9fda436bb309",
+"title": "The Bees Made Honey in the Lion’s Skull"
+}
+}
 },
 "tim-hecker": {
 "mbid": "c7ee3bc9-780c-42c0-91e9-4cd70ad692d3",
@@ -29540,7 +29630,18 @@
 "gender": "female",
 "type": "Person",
 "begin": 1975,
-"albums": {}
+"albums": {
+"Arular": {
+"y": 2005,
+"id": "32d38e25-27e8-45bc-b79b-931f5a609546",
+"title": "Arular"
+},
+"Kala": {
+"y": 2007,
+"id": "44261ea6-06cf-3fd3-a05c-42dee49c295a",
+"title": "Kala"
+}
+}
 },
 "azealia-banks": {
 "mbid": "0c3505e7-d884-43cf-9028-d318607190a4",
@@ -33834,7 +33935,18 @@
 "gender": null,
 "type": "Group",
 "begin": 2013,
-"albums": {}
+"albums": {
+"Funeral Rave": {
+"y": 2015,
+"id": "d310f54f-b6bc-4ba6-a246-d3e98b075e38",
+"title": "Funeral Rave"
+},
+"With Russia from Love": {
+"y": 2014,
+"id": "906e6323-12ff-43c8-ace4-68e1e15fa360",
+"title": "With Russia from Love"
+}
+}
 },
 "maximum-the-hormone": {
 "mbid": "fb01635c-51fc-4cad-b71f-62e18bb3433b",
@@ -38132,7 +38244,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1972,
-"albums": {}
+"albums": {
+"Upwards": {
+"y": 2003,
+"id": "30310d90-7c61-3039-aad3-e88b72513192",
+"title": "Upwards"
+}
+}
 },
 "skinnyman": {
 "mbid": "29b7fa6e-2933-4ef7-93c2-51cd538d09b5",
@@ -44453,7 +44571,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1948,
-"albums": {}
+"albums": {
+"Qualsevol nit pot sortir el sol": {
+"y": 1975,
+"id": "05e03ccb-1556-3f29-9345-5e4456fca359",
+"title": "Qualsevol nit pot sortir el sol"
+}
+}
 },
 "manel": {
 "mbid": "4e7209ee-ef02-4cb7-bdff-815b0473c27c",
@@ -45551,7 +45675,13 @@
 "gender": null,
 "type": "Group",
 "begin": 1990,
-"albums": {}
+"albums": {
+"Zudwa": {
+"y": 1997,
+"id": "fbded23a-29cb-407a-a1da-44bb4db283c3",
+"title": "Zudwa"
+}
+}
 },
 "leningrad": {
 "mbid": "2bf704b3-4c05-441f-ad54-52722c1bdba9",
@@ -46902,7 +47032,13 @@
 "gender": null,
 "type": "Group",
 "begin": 1994,
-"albums": {}
+"albums": {
+"Five": {
+"y": 2001,
+"id": "19dd341f-defd-3074-b1f3-0d8415dbacc5",
+"title": "FIVE"
+}
+}
 },
 "rino-latina-ii": {
 "mbid": "f6fedd3f-d3bb-4479-8d7a-1011cecfba27",
@@ -47407,7 +47543,18 @@
 "gender": null,
 "type": "Group",
 "begin": 1980,
-"albums": {}
+"albums": {
+"Wadu-Wadu": {
+"y": 1981,
+"id": "eb98eb21-f8b1-3957-8be3-2c572a889769",
+"title": "Wadu-Wadu"
+},
+"Superficies de placer": {
+"y": 1987,
+"id": "0fad6545-d29a-3cb3-83cd-25d020c66b7a",
+"title": "Superficies de placer"
+}
+}
 },
 "riff": {
 "mbid": "f07c6b7a-9b6d-481d-9958-d95b537c711b",
@@ -47476,7 +47623,13 @@
 "gender": null,
 "type": "Group",
 "begin": 1978,
-"albums": {}
+"albums": {
+"Luchando por el metal": {
+"y": 1983,
+"id": "61b6dd07-8f97-3313-b59c-4d6754a5ceda",
+"title": "Luchando por el metal"
+}
+}
 },
 "sumo": {
 "mbid": "abfbd5c8-c763-45e0-b321-14f6268c8410",
@@ -47522,7 +47675,13 @@
 "gender": "female",
 "type": "Person",
 "begin": 1959,
-"albums": {}
+"albums": {
+"Detectives": {
+"y": 1985,
+"id": "569f6f64-d023-3bfa-85e9-4049228084ef",
+"title": "Detectives"
+}
+}
 },
 "patricio-rey-y-sus-redonditos-de-ricota": {
 "mbid": "956301d0-4b3c-4ffc-9898-b39305d25112",
@@ -51249,7 +51408,13 @@
 "gender": null,
 "type": "Group",
 "begin": 1966,
-"albums": {}
+"albums": {
+"Paradise Now": {
+"y": 1969,
+"id": "ca6a2aae-0698-4311-9d37-bedc4e77dff1",
+"title": "Paradise Now"
+}
+}
 },
 "de-staat": {
 "mbid": "873ba42d-4a18-4580-8893-3f9ff7b3e282",
@@ -52322,7 +52487,13 @@
 "gender": "female",
 "type": "Person",
 "begin": 1952,
-"albums": {}
+"albums": {
+"Fairytales": {
+"y": 1986,
+"id": "834fcc37-20c9-363f-8f50-db361c01b2d7",
+"title": "Fairytales"
+}
+}
 },
 "kjtt": {
 "mbid": "f0d0996a-98db-4e33-89b1-59184b80c9d2",
@@ -52721,7 +52892,13 @@
 "gender": null,
 "type": "Group",
 "begin": 1973,
-"albums": {}
+"albums": {
+"Shu-bi-dua 2": {
+"y": 1975,
+"id": "58f7310a-2578-372c-bbcb-01a79670e4c0",
+"title": "Shu•bi•dua 2"
+}
+}
 },
 "savage-rose": {
 "mbid": "56712745-7be6-4914-a676-dac6789124f5",
@@ -52835,7 +53012,18 @@
 "gender": null,
 "type": "Group",
 "begin": 1995,
-"albums": {}
+"albums": {
+"Frengers": {
+"y": 2003,
+"id": "63828849-e721-3a90-aa2f-ee43226119c5",
+"title": "Frengers"
+},
+"And the Glass Handed Kites": {
+"y": 2005,
+"id": "0f025d54-ab97-3e83-8360-efa6999f6e7a",
+"title": "And the Glass Handed Kites"
+}
+}
 },
 "kashmir": {
 "mbid": "cd08ab5e-a823-4985-975d-3a3438b9b5d5",
@@ -52843,7 +53031,18 @@
 "gender": null,
 "type": "Group",
 "begin": 1991,
-"albums": {}
+"albums": {
+"The Good Life": {
+"y": 1999,
+"id": "b9fa6c9c-c3e5-3151-84ce-3024f2234fd6",
+"title": "The Good Life"
+},
+"Zitilites": {
+"y": 2003,
+"id": "79ca1138-769a-3d6f-9eb9-25e238c7a56a",
+"title": "Zitilites"
+}
+}
 },
 "trentemller": {
 "mbid": "95e9aba6-f85c-48a0-9ec9-395d4f0e3875",
@@ -52865,7 +53064,18 @@
 "gender": null,
 "type": "Group",
 "begin": 2000,
-"albums": {}
+"albums": {
+"Pretty in Black": {
+"y": 2005,
+"id": "0c6571a1-1376-3a70-9533-a9fe531b2ee1",
+"title": "Pretty in Black"
+},
+"In and Out of Control": {
+"y": 2009,
+"id": "c722f4db-178e-4638-94c5-898bc22c3bcb",
+"title": "In and Out of Control"
+}
+}
 },
 "figurines": {
 "mbid": "35d8c40f-6c73-447f-9dc0-2e90d2aa38cc",
@@ -52901,7 +53111,13 @@
 "gender": null,
 "type": "Group",
 "begin": 1995,
-"albums": {}
+"albums": {
+"Det er mig der holder træerne sammen": {
+"y": 2002,
+"id": "0a4b1de4-af17-3f2b-947d-098f26bff2ad",
+"title": "Det er mig der holder træerne sammen"
+}
+}
 },
 "tim-christensen": {
 "mbid": "f862ed4c-e865-423f-a3d9-e84128f7a34d",
@@ -52951,7 +53167,13 @@
 "gender": null,
 "type": "Group",
 "begin": 1999,
-"albums": {}
+"albums": {
+"Prima Nocte": {
+"y": 2007,
+"id": "3d423963-8ca0-3783-921a-51b8eb6e0c9f",
+"title": "Prima Nocte"
+}
+}
 },
 "den-sorte-skole": {
 "mbid": "2e2c5529-f009-4b78-9864-dfe10f9af154",
@@ -52981,7 +53203,13 @@
 "gender": null,
 "type": "Group",
 "begin": 2007,
-"albums": {}
+"albums": {
+"Fruit": {
+"y": 2008,
+"id": "a7820455-db02-3a12-8bfe-8d80d7a69116",
+"title": "Fruit"
+}
+}
 },
 "alphabeat": {
 "mbid": "ce6d5579-1f03-4992-8189-a40f8f0489b0",
@@ -52989,7 +53217,13 @@
 "gender": null,
 "type": "Group",
 "begin": 2004,
-"albums": {}
+"albums": {
+"This Is Alphabeat": {
+"y": 2007,
+"id": "7fe03873-1960-3b32-9d68-9d5e94c1fc98",
+"title": "This Is Alphabeat"
+}
+}
 },
 "m": {
 "mbid": "3ab2ee23-1c2f-458c-9c8c-ca4844729120",
@@ -52997,7 +53231,13 @@
 "gender": "female",
 "type": "Person",
 "begin": 1988,
-"albums": {}
+"albums": {
+"No Mythologies to Follow": {
+"y": 2014,
+"id": "95369241-b235-4f24-acf0-17c715fe48ce",
+"title": "No Mythologies to Follow"
+}
+}
 },
 "medina-dk": {
 "mbid": "9bfda160-0f1d-4a90-aaa6-b7142ac0dd55",
@@ -53548,7 +53788,13 @@
 "gender": "female",
 "type": "Person",
 "begin": 1965,
-"albums": {}
+"albums": {
+"Sen": {
+"y": 1994,
+"id": "f8b78c54-6f9d-3dd7-9d0f-f15f720b52d3",
+"title": "Sen"
+}
+}
 },
 "kayah": {
 "mbid": "b040c4d9-f3e7-4970-a98a-b47b93d631d7",
@@ -54025,7 +54271,18 @@
 "gender": null,
 "type": "Group",
 "begin": 1988,
-"albums": {}
+"albums": {
+"Futuretro": {
+"y": 2000,
+"id": "6f827286-ccf2-37e0-878c-a78a892c007c",
+"title": "Futuretro"
+},
+"Biorytmy": {
+"y": 2002,
+"id": "84b1797c-b1d5-3918-84c7-6ff45db06e48",
+"title": "Biorytmy"
+}
+}
 },
 "vypsana-fixa": {
 "mbid": "06a9eb28-1dc5-488f-9572-a0ce6c6597c8",
@@ -54103,7 +54360,13 @@
 "gender": null,
 "type": "Group",
 "begin": 1999,
-"albums": {}
+"albums": {
+"Why Be in When You Could Be Out": {
+"y": 2000,
+"id": "45ab87b6-d30a-3914-81fe-43ccc1b6e64e",
+"title": "Why Be In When You Could Be Out"
+}
+}
 },
 "prago-union": {
 "mbid": "47ed3841-9391-4d06-9279-4e10faeb4503",
@@ -54125,7 +54388,18 @@
 "gender": null,
 "type": "Group",
 "begin": 1957,
-"albums": {}
+"albums": {
+"Add a kezed": {
+"y": 1972,
+"id": "44ac4fd4-2b8c-333b-a640-f33908af7854",
+"title": "Add a kezed"
+},
+"Illések és pofonok": {
+"y": 1969,
+"id": "0ff40c6b-984e-308a-9832-9d0373dcbe9f",
+"title": "Illések és pofonok"
+}
+}
 },
 "kex": {
 "mbid": "5f0b738d-2942-4cad-9ca2-17325be34dc7",
@@ -54149,7 +54423,13 @@
 "gender": null,
 "type": "Group",
 "begin": 1959,
-"albums": {}
+"albums": {
+"Hétfő": {
+"y": 1973,
+"id": "ce3efc92-8824-3283-aa66-2597e383b24f",
+"title": "Hétfő"
+}
+}
 },
 "locomotiv-gt": {
 "mbid": "9c85bf62-f575-41db-acb6-61104a1838c2",
@@ -54157,7 +54437,18 @@
 "gender": null,
 "type": "Group",
 "begin": 1971,
-"albums": {}
+"albums": {
+"Bummm!": {
+"y": 1973,
+"id": "805c02e5-c554-3eff-8b26-0ddda1ba53d2",
+"title": "Bummm!"
+},
+"Loksi": {
+"y": 1980,
+"id": "cfa900a7-f76e-340b-b23a-ca17a6808a51",
+"title": "Loksi"
+}
+}
 },
 "koncz-zsuzsa": {
 "mbid": "8a7974bf-ac23-404d-9782-9b04439bcb99",
@@ -54165,7 +54456,13 @@
 "gender": "female",
 "type": "Person",
 "begin": 1946,
-"albums": {}
+"albums": {
+"Jelbeszéd": {
+"y": 1973,
+"id": "3f32a039-c364-38f5-a7ed-6b64e325b30e",
+"title": "Jelbeszéd"
+}
+}
 },
 "halasz-judit": {
 "mbid": "dc3f731d-fe5c-4dd3-b5e8-3d953746e064",
@@ -54173,7 +54470,13 @@
 "gender": "female",
 "type": "Person",
 "begin": 1942,
-"albums": {}
+"albums": {
+"Kép a tükörben": {
+"y": 1973,
+"id": "0c4e0477-9a49-4ff5-a74a-0f417d29b3e4",
+"title": "Kép a tükörben"
+}
+}
 },
 "kovacs-kati": {
 "mbid": "8dd96504-f19d-45e1-a80d-4d1ea627233d",
@@ -54181,7 +54484,13 @@
 "gender": "female",
 "type": "Person",
 "begin": 1944,
-"albums": {}
+"albums": {
+"Kovács Kati és a Locomotiv GT": {
+"y": 1974,
+"id": "26d031f8-dfb9-4369-af18-62e17ba18c88",
+"title": "Kovács Kati és a Locomotiv GT"
+}
+}
 },
 "zoran": {
 "mbid": "538785c5-5c7d-4477-93ff-624d9b5ce154",
@@ -54189,7 +54498,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1942,
-"albums": {}
+"albums": {
+"Zorán": {
+"y": 1977,
+"id": "8d2d596d-4226-42a5-98d0-c4cf22a1ddc0",
+"title": "Zorán"
+}
+}
 },
 "general": {
 "mbid": "5f61f110-f2be-458b-9d87-9bcc7bdee569",
@@ -54233,7 +54548,13 @@
 "gender": null,
 "type": "Group",
 "begin": 1968,
-"albums": {}
+"albums": {
+"Vissza a városba": {
+"y": 1978,
+"id": "de5e6c59-3de2-4eca-b40d-873015751ca2",
+"title": "Vissza A Városba"
+}
+}
 },
 "cseh-tamas": {
 "mbid": "6863be56-685d-46a1-b69f-5f309c369aba",
@@ -54372,7 +54693,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1948,
-"albums": {}
+"albums": {
+"Rossz vér": {
+"y": 1984,
+"id": "c8f427f3-27c8-35bb-805a-a0beb5435dcb",
+"title": "Rossz vér"
+}
+}
 },
 "hobo-blues-band": {
 "mbid": "b7519a66-31fa-474c-8079-0c564445cd94",
@@ -54436,7 +54763,13 @@
 "gender": null,
 "type": "Group",
 "begin": 1981,
-"albums": {}
+"albums": {
+"Popzene": {
+"y": 1987,
+"id": "a4e06874-8721-3a37-ba30-d7bab3348469",
+"title": "Popzene"
+}
+}
 },
 "neurotic": {
 "mbid": "e55062a8-eaa7-42fa-becc-03e8ff01c760",
@@ -54535,7 +54868,13 @@
 "gender": null,
 "type": "Group",
 "begin": 1989,
-"albums": {}
+"albums": {
+"A legjobb méreg": {
+"y": 1992,
+"id": "118e4097-816a-4b0c-87d9-28a40889605e",
+"title": "A legjobb méreg"
+}
+}
 },
 "charlie-hu": {
 "mbid": "f7773785-2f37-4a81-b704-1399fe508101",
@@ -54646,7 +54985,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1980,
-"albums": {}
+"albums": {
+"Shallow and Profound": {
+"y": 2000,
+"id": "77f6dd2f-9f7b-3832-a4d4-819d88191ef2",
+"title": "Shallow and Profound"
+}
+}
 },
 "emil-rulez": {
 "mbid": "cd861cb0-6be2-4396-831b-a769909813eb",
@@ -54682,7 +55027,13 @@
 "gender": null,
 "type": "Group",
 "begin": 2001,
-"albums": {}
+"albums": {
+"Local Broadcast": {
+"y": 2002,
+"id": "7e4ac3e4-88b5-3d7e-baaf-cd806a57ab6b",
+"title": "Local Broadcast"
+}
+}
 },
 "neo-hu": {
 "mbid": "6424e4b9-b49a-4432-8108-4ee87623cc35",
@@ -54690,7 +55041,13 @@
 "gender": null,
 "type": "Group",
 "begin": 1998,
-"albums": {}
+"albums": {
+"Kontroll": {
+"y": 2003,
+"id": "5d86abd1-208c-3d77-a654-c90f23df6212",
+"title": "Kontroll"
+}
+}
 },
 "30y": {
 "mbid": "0c77c6d8-53aa-4aeb-a209-5f60335cf1e3",
@@ -54748,7 +55105,13 @@
 "gender": null,
 "type": "Group",
 "begin": 2010,
-"albums": {}
+"albums": {
+"Mama, Don't You Recognize Ivan & the Parazol?": {
+"y": 2012,
+"id": "a9ceb10a-92a9-441a-8cfc-acbd4e689a8e",
+"title": "Mama Don’t You Recognize Ivan & the Parazol?"
+}
+}
 },
 "middlemist-red": {
 "mbid": "ec89a30d-6b43-43bb-b0b2-916191a254b3",
@@ -55580,7 +55943,13 @@
 "gender": null,
 "type": "Group",
 "begin": 1965,
-"albums": {}
+"albums": {
+"Black Is Black": {
+"y": 1966,
+"id": "5f568f57-1bda-4b71-9960-bb9a4916b7ca",
+"title": "Black Is Black"
+}
+}
 },
 "triana": {
 "mbid": "035813fb-7e1b-4a32-a066-ca280a5a425c",
@@ -55708,7 +56077,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1974,
-"albums": {}
+"albums": {
+"Desaparezca aquí": {
+"y": 2005,
+"id": "cdde2569-f83f-3d4d-b417-69d29620daf5",
+"title": "Desaparezca aquí"
+}
+}
 },
 "vetusta-morla": {
 "mbid": "b185451a-9edd-46df-8046-1db7e9594f5a",
@@ -55847,7 +56222,13 @@
 "gender": null,
 "type": "Group",
 "begin": 2007,
-"albums": {}
+"albums": {
+"Vortex": {
+"y": 2018,
+"id": "463303e8-4940-4b57-8fc7-67c7a5030c04",
+"title": "Vortex"
+}
+}
 },
 "enrique-bunbury": {
 "mbid": "9047fd95-770f-4a8a-a6e3-3b071a882e4d",
@@ -55916,7 +56297,13 @@
 "gender": null,
 "type": "Group",
 "begin": 1980,
-"albums": {}
+"albums": {
+"Algo prestado": {
+"y": 2015,
+"id": "47b9bd5d-b2bb-4e5f-9480-fb0cbbb1b8f3",
+"title": "Algo prestado"
+}
+}
 },
 "lluis-llach": {
 "mbid": "c231e5c5-2191-460a-80e0-602a6b519538",
@@ -56010,7 +56397,13 @@
 "gender": "female",
 "type": "Person",
 "begin": 1934,
-"albums": {}
+"albums": {
+"Nana Mouskouri": {
+"y": 1962,
+"id": "077e0ad8-ba1a-4a91-84c9-1884029fe7b7",
+"title": "Nana Mouskouri"
+}
+}
 },
 "eleftheria-arvanitaki": {
 "mbid": "136f6a21-6768-427b-92f7-9fcc41945751",
@@ -56158,7 +56551,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1940,
-"albums": {}
+"albums": {
+"Hoop doet leven": {
+"y": 1993,
+"id": "b7ccd382-1941-4ff9-9a9a-6939ddfb94dd",
+"title": "Hoop doet leven"
+}
+}
 },
 "los-tres": {
 "mbid": "0bca46d2-184f-41d0-9abe-37c99d3c023f",
@@ -56487,7 +56886,18 @@
 "gender": "male",
 "type": "Person",
 "begin": 1959,
-"albums": {}
+"albums": {
+"Toque": {
+"y": 1995,
+"id": "68f8faf7-ca06-3ac2-85d8-384d28445652",
+"title": "Toque"
+},
+"Vivo": {
+"y": 1999,
+"id": "ef638089-6442-3d8f-9040-582f48ee3548",
+"title": "Vivo"
+}
+}
 },
 "weichafe": {
 "mbid": "396848d6-a219-4bd7-a480-0a438fbed3a3",
@@ -56667,7 +57077,13 @@
 "gender": null,
 "type": "Group",
 "begin": 1997,
-"albums": {}
+"albums": {
+"Aerolíneas Makiza": {
+"y": 2003,
+"id": "1bb6d7b3-2bc6-3c44-9fa5-664b7812055f",
+"title": "Aerolineas Makiza"
+}
+}
 },
 "chocquibtown": {
 "mbid": "82297b90-705c-4bb5-81b7-88d83fd1d0b4",
@@ -56847,7 +57263,13 @@
 "gender": null,
 "type": "Group",
 "begin": null,
-"albums": {}
+"albums": {
+"Ondatrópica": {
+"y": 2012,
+"id": "16200795-03c7-4d93-a183-1a8bc580ca47",
+"title": "Ondatrópica"
+}
+}
 },
 "frente-cumbiero": {
 "mbid": "01029849-8b34-4138-8d8b-ddfadeeb9d49",
@@ -57562,7 +57984,13 @@
 "gender": "female",
 "type": "Person",
 "begin": null,
-"albums": {}
+"albums": {
+"Nostalji": {
+"y": 1995,
+"id": "13e72d1c-cf4d-32e7-8917-9593defb7ec3",
+"title": "Nostalji 1"
+}
+}
 },
 "neset-ertas": {
 "mbid": "9e42d92e-a2b4-426b-9b3f-51c36f86b785",
@@ -57838,7 +58266,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1972,
-"albums": {}
+"albums": {
+"Sacred Horror in Design": {
+"y": 2017,
+"id": "51b36273-4e87-41a4-b2a8-d3b20c56852e",
+"title": "Sacred Horror in Design"
+}
+}
 },
 "sadaf": {
 "mbid": "402c5793-71b2-4c07-8df7-58835518eb56",
@@ -57846,7 +58280,13 @@
 "gender": null,
 "type": "Person",
 "begin": null,
-"albums": {}
+"albums": {
+"History of Heat": {
+"y": 2019,
+"id": "ca398460-5f3d-467f-90cd-cf800839d699",
+"title": "History of Heat"
+}
+}
 },
 "sheikh-imam": {
 "mbid": "7adfd1f9-03ef-4f09-bb14-749f37ccfea4",
@@ -57922,7 +58362,13 @@
 "gender": "male",
 "type": "Person",
 "begin": null,
-"albums": {}
+"albums": {
+"Elephantine": {
+"y": 2019,
+"id": "0532a656-6c27-4824-a3dc-e909d33e3470",
+"title": "Elephantine"
+}
+}
 },
 "zuli": {
 "mbid": "99fb64a0-0eca-4afe-af99-0d13c126b58a",
@@ -58148,7 +58594,13 @@
 "gender": "female",
 "type": "Person",
 "begin": 1980,
-"albums": {}
+"albums": {
+"Shamat": {
+"y": 2007,
+"id": "b13c659a-fa21-435f-9c5d-61bb2943bbf8",
+"title": "Shamat"
+}
+}
 },
 "munir-bashir": {
 "mbid": "842267e2-bffd-40df-a28f-46a27cd3ee18",
@@ -58156,7 +58608,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1930,
-"albums": {}
+"albums": {
+"Babylon Mood": {
+"y": 1972,
+"id": "0d41ddf2-64b8-37a8-8a85-c37ae89f1142",
+"title": "Babylon Mood"
+}
+}
 },
 "naseer-shamma": {
 "mbid": "65fed400-b1b5-41db-b281-331f16adbcf1",
@@ -58164,7 +58622,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1963,
-"albums": {}
+"albums": {
+"Maqamat Ziryab": {
+"y": 2005,
+"id": "f9fe9525-d0b5-3e5c-ae88-e5cdbfa5dc59",
+"title": "Maqamat Ziryab"
+}
+}
 },
 "rahim-alhaj": {
 "mbid": "4ba66b37-a9dc-45fe-9c56-8db63a6d53e8",
@@ -58172,7 +58636,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1968,
-"albums": {}
+"albums": {
+"Little Earth": {
+"y": 2010,
+"id": "b08b4059-ab4c-40b9-a961-6e0dd4b589e6",
+"title": "Little Earth"
+}
+}
 },
 "dhafer-youssef": {
 "mbid": "e193397d-a888-4b4d-b11d-2a602c24b023",
@@ -58180,7 +58650,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1967,
-"albums": {}
+"albums": {
+"Diwan of Beauty and Odd": {
+"y": 2016,
+"id": "8785f06c-9ea1-41e9-ac74-0ed0f8e62437",
+"title": "Diwan of Beauty and Odd"
+}
+}
 },
 "lotfi-bouchnak": {
 "mbid": "2f5549e4-a738-49cb-ae19-486efb86867d",
@@ -58282,7 +58758,13 @@
 "gender": "female",
 "type": "Person",
 "begin": 1979,
-"albums": {}
+"albums": {
+"Handmade": {
+"y": 2010,
+"id": "60b9c6e5-df67-4560-93a3-e751aa0b0929",
+"title": "Handmade"
+}
+}
 },
 "fnaire": {
 "mbid": "565a3315-fce5-4d23-9541-2fb1c2d5f10b",
@@ -58378,7 +58860,13 @@
 "gender": null,
 "type": "Group",
 "begin": 1980,
-"albums": {}
+"albums": {
+"Raïna Raï": {
+"y": 2000,
+"id": "c46cf242-fedc-4010-b334-23008b320e38",
+"title": "Raïna Raï"
+}
+}
 },
 "saliha": {
 "mbid": "f3ce05fe-cb20-4c91-8631-8d659de05597",
@@ -58394,7 +58882,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1957,
-"albums": {}
+"albums": {
+"African Gnaoua Blues": {
+"y": 2001,
+"id": "ea605a38-d1b9-3297-a9b0-d54911b260c9",
+"title": "African Gnaoua Blues"
+}
+}
 },
 "master-musicians-of-jajouka": {
 "mbid": "6090a491-7af6-47fe-b083-18727224851f",
@@ -58410,7 +58904,18 @@
 "gender": "female",
 "type": "Person",
 "begin": 1978,
-"albums": {}
+"albums": {
+"Soul of Morocco": {
+"y": 2013,
+"id": "740a5b21-5aeb-444c-a63a-356a2228991e",
+"title": "Soul of Morocco"
+},
+"Daba": {
+"y": 2019,
+"id": "9156b0db-520e-48d2-8f93-0cec86b0c0c8",
+"title": "Daba"
+}
+}
 },
 "guedra-guedra": {
 "mbid": "886ef094-9b67-4c07-894c-47b240a07210",
@@ -58418,7 +58923,13 @@
 "gender": null,
 "type": "Person",
 "begin": null,
-"albums": {}
+"albums": {
+"Vexillology": {
+"y": 2021,
+"id": "d8ac57a8-4e87-42c9-bc99-75f9e406cfbb",
+"title": "Vexillology"
+}
+}
 },
 "naushad": {
 "mbid": "b281aaff-d87d-42a3-b64a-dbd898c4bfae",
@@ -58600,7 +59111,18 @@
 "gender": "male",
 "type": "Person",
 "begin": 1979,
-"albums": {}
+"albums": {
+"Udaan": {
+"y": 2010,
+"id": "35eccd11-3e11-4c68-a2a5-13d4ddf3676d",
+"title": "Udaan"
+},
+"Bombay Velvet": {
+"y": 2015,
+"id": "4b893bf1-da15-47e6-a9d9-87cee87c95e6",
+"title": "Bombay Velvet"
+}
+}
 },
 "ram-sampath": {
 "mbid": "72da533e-cb78-414e-8968-9d7dac0e80df",
@@ -58669,7 +59191,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1952,
-"albums": {}
+"albums": {
+"Disco Dancer": {
+"y": 1982,
+"id": "5fc3645f-e24c-3d52-86ba-03dcf978d78b",
+"title": "Disco Dancer"
+}
+}
 },
 "nazia-hassan": {
 "mbid": "c2110835-2d01-400a-8c66-22b65c6eecbf",
@@ -60051,7 +60579,13 @@
 "gender": null,
 "type": "Group",
 "begin": 1994,
-"albums": {}
+"albums": {
+"Tha Nekrophone Dayz": {
+"y": 2006,
+"id": "b59fd037-af42-40fd-9cdf-5333fa975ae5",
+"title": "Tha Nekrophone Dayz"
+}
+}
 },
 "shaggydog": {
 "mbid": "5ca1c38d-5091-4701-8f89-2d20306022f1",
@@ -60087,7 +60621,18 @@
 "gender": null,
 "type": "Group",
 "begin": 2001,
-"albums": {}
+"albums": {
+"Efek Rumah Kaca": {
+"y": 2007,
+"id": "da7d0b82-d618-302d-8e9f-7b1bca8c202b",
+"title": "Efek Rumah Kaca"
+},
+"Sinestesia": {
+"y": 2015,
+"id": "3e53bd39-1f55-4aff-9713-810779f5a1f2",
+"title": "Sinestesia"
+}
+}
 },
 "the-trees-the-wild": {
 "mbid": "36883057-c409-4207-b0a7-6c8456658055",
@@ -60193,7 +60738,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1981,
-"albums": {}
+"albums": {
+"Old Tyme Religion": {
+"y": 2011,
+"id": "3c3264b1-3706-4501-ac1f-4308c1608fe8",
+"title": "Old Tyme Religion"
+}
+}
 },
 "yellow-fang": {
 "mbid": "50e162e6-06c1-4e39-9a90-4d2c544623a9",
@@ -61083,7 +61634,13 @@
 "gender": null,
 "type": "Person",
 "begin": null,
-"albums": {}
+"albums": {
+"Vin ploile": {
+"y": 2015,
+"id": "0778a2f7-6de0-46e9-aae6-e8b8e5569203",
+"title": "Vin Ploile"
+}
+}
 },
 "rhadoo": {
 "mbid": "0077892c-db4d-4ce2-84e2-d6e948b9d65c",
@@ -61193,7 +61750,13 @@
 "gender": "male",
 "type": "Person",
 "begin": 1965,
-"albums": {}
+"albums": {
+"Salamat": {
+"y": 1997,
+"id": "c9f84f6e-1e05-44b5-8a60-fe4af36fff53",
+"title": "Salamat"
+}
+}
 },
 "jacaszek": {
 "mbid": "91823f68-5bbf-4ae7-ab1d-e003046e0db3",
@@ -61545,7 +62108,13 @@
 "gender": "female",
 "type": "Person",
 "begin": 1955,
-"albums": {}
+"albums": {
+"Colour Green": {
+"y": 2006,
+"id": "a6d9dc68-9bc3-3898-a528-0f2cd844d9f3",
+"title": "Colour Green"
+}
+}
 },
 "meg-baird": {
 "mbid": "bb927dc9-51a1-4e98-be97-e5d22695a1e3",
@@ -61553,7 +62122,13 @@
 "gender": "female",
 "type": "Person",
 "begin": null,
-"albums": {}
+"albums": {
+"Dear Companion": {
+"y": 2007,
+"id": "860e829d-7fcf-3570-ac52-eea7d452d974",
+"title": "Dear Companion"
+}
+}
 },
 "lydia-loveless": {
 "mbid": "c306218f-6818-40ce-97ce-7cadd3d5213f",
@@ -61641,7 +62216,18 @@
 "gender": null,
 "type": "Group",
 "begin": 1992,
-"albums": {}
+"albums": {
+"Gran Turismo": {
+"y": 1998,
+"id": "80f8c2b9-c92a-32bf-a267-6119bc80f513",
+"title": "Gran Turismo"
+},
+"First Band on the Moon": {
+"y": 1996,
+"id": "33a35fc0-1126-30c2-a046-b2803116f882",
+"title": "First Band on the Moon"
+}
+}
 },
 "laura-pausini": {
 "mbid": "472b9953-1f10-4aed-b1ec-d0c23ffb2cf1",
@@ -61649,7 +62235,18 @@
 "gender": "female",
 "type": "Person",
 "begin": 1974,
-"albums": {}
+"albums": {
+"Laura Pausini": {
+"y": 1993,
+"id": "daeaf3fe-b76c-39f4-8a96-4edb96341fbf",
+"title": "Laura Pausini"
+},
+"La mia risposta": {
+"y": 1998,
+"id": "6fcfb7e2-0718-3f1b-b638-c288c26e4d69",
+"title": "La mia risposta"
+}
+}
 },
 "702": {
 "mbid": "4822d466-5c1f-4e04-80e9-e33e8295c26b",
@@ -61881,7 +62478,18 @@
 "gender": "female",
 "type": "Person",
 "begin": 1973,
-"albums": {}
+"albums": {
+"Gangsta Blues": {
+"y": 2004,
+"id": "077efaf0-a011-3ba4-b9e8-325adc893f2d",
+"title": "Gangsta Blues"
+},
+"Rebelution": {
+"y": 2006,
+"id": "9c6d2ef1-d57b-3a09-b0b3-c4138b657c05",
+"title": "Rebelution"
+}
+}
 },
 "ana-gabriel": {
 "mbid": "3c6a29ce-5056-4d07-9be5-81393956dd4e",
@@ -61921,6 +62529,12 @@
 "gender": "female",
 "type": "Person",
 "begin": 1965,
-"albums": {}
+"albums": {
+"Estaciones": {
+"y": 2004,
+"id": "543490d4-a05e-3aa3-9f28-d3dc251735f7",
+"title": "Estaciones"
+}
+}
 }
 }

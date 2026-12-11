@@ -1,8 +1,8 @@
 {
 "site": {
 "subgenres": 494,
-"artists": 5752,
-"albums": 8639,
+"artists": 5753,
+"albums": 8647,
 "countries": 184
 },
 "families": {
@@ -58,7 +58,7 @@
 "indie-rock-2000s",
 "indie-rock-contemporain"
 ],
-"artists": 534
+"artists": 535
 },
 "punk": {
 "subs": [

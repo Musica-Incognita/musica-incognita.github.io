@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Télécharge les classements d'albums et les associe aux albums de la base.
 
-Sources : les 17 listes de CHART_LISTS (scripts/build.py) : Rolling Stone, Pitchfork, NME, Paste, Apple Music,
-Metal Hammer et la liste Wikipédia des meilleures ventes ; adresses dans CHART_URL, tailles attendues dans EXPECTED.
+Sources : les listes de CHART_LISTS (scripts/build.py) : Rolling Stone, Pitchfork, NME, Paste, Apple Music,
+Metal Hammer, la liste Wikipédia des meilleures ventes et des listes nationales (Rolling Stone Italia…) ; adresses dans CHART_URL, tailles attendues dans EXPECTED.
 
 Résultats : data/cache/charts.json (toutes les entrées, lu par build.py) et data/cache/canon.json
 { "artiste|album" (normalisés) : ["RS500 #12", ...] } (lu par enrich.py pour choisir les artistes à vérifier) ;
@@ -25,7 +25,8 @@ norm = build.norm
 # nombre d'entrées attendu par liste (taille publiée ; Ventes : longueur de la liste Wikipédia en 2026)
 EXPECTED = {"RS500": 500, "NME 500": 500, "Paste 300": 300, "Apple 100": 100, "RS 21e": 250, "RS 2000s": 100,
             "Pitchfork 60s": 200, "Pitchfork 70s": 100, "Pitchfork 80s": 200, "Pitchfork 90s": 100, "Pitchfork 00s": 200,
-            "Pitchfork 10s": 200, "RS Metal": 100, "RS Hip-hop": 200, "Hammer 21e": 100, "Hammer 10s": 50, "Ventes": 79}
+            "Pitchfork 10s": 200, "RS Metal": 100, "RS Hip-hop": 200, "Hammer 21e": 100, "Hammer 10s": 50, "Ventes": 79,
+            "RS Italia": 100}
 
 
 def fetch(url, name):
@@ -191,6 +192,40 @@ def wp_bestselling():
     return {i + 1: (a.replace(" / Various artists", ""), t, y) for i, (a, t, y) in enumerate(rows)}
 
 
+def wp_wikitext(lang, page, name):
+    """Texte source d'une page Wikipédia (API, mis en cache)."""
+    import urllib.parse
+    url = f"https://{lang}.wikipedia.org/w/api.php?" + urllib.parse.urlencode(
+        {"action": "parse", "page": page, "prop": "wikitext", "format": "json", "formatversion": "2", "redirects": "1"})
+    raw = fetch(url, name)
+    return json.loads(raw)["parse"]["wikitext"] if raw.startswith("{\"") else ""
+
+
+WP_ATTR = re.compile(r'^\s*(?:[a-z-]+\s*=\s*(?:"[^"]*"|[^\s|]+)\s*)+\|(?!\|)')
+
+
+def wp_table(lang, page, tag, cols, section=None):
+    """Classement présenté en tableau Wikipédia, une ligne par album. cols nomme les colonnes dans l'ordre
+    (« pos », « album », « artist », « year », None pour une colonne ignorée) ; section : titre de la section
+    qui contient le tableau (sinon le premier tableau de la page)."""
+    w = wp_wikitext(lang, page, f"wp-{tag}.json")
+    if section:
+        w = w[w.find(f"== {section} =="):]
+    w = w[w.find("{|"):]
+    w = w[:w.find("\n|}")]
+    out = {}
+    for row in re.split(r"\n\|-[^\n]*", w)[1:]:
+        if row.lstrip().startswith("!"):
+            continue  # ligne d'en-tête
+        cells = [WP_ATTR.sub("", c) for c in re.split(r"\n\||\|\|", row.strip().removeprefix("|"))]
+        v = dict(zip(cols, (_wp_clean(c) for c in cells)))
+        pos, year = re.match(r"\d+", v.get("pos", "")), re.match(r"\d{4}", v.get("year", ""))
+        if pos and v.get("album") and v.get("artist"):
+            out.setdefault(int(pos.group()), (v["artist"], v["album"], int(year.group()) if year else None))
+    print(f"  {tag} : {len(out)} albums récupérés")
+    return out
+
+
 LOUDER_H = re.compile(r"^(\d{1,3})[.)]\s*(.+?)\s+[-–—]\s+(.+?)(?:\s*\((\d{4})\))?\s*$")
 
 
@@ -248,6 +283,9 @@ def main():
               ("Hammer 21e", louder("the-100-greatest-metal-albums-of-the-21st-century", "louder21m", 12)),
               ("Hammer 10s", louder("the-50-best-metal-albums-of-the-2010s", "louder10s", 5))]
     lists.append(("Ventes", wp_bestselling()))
+    # listes nationales (poids 0,5, CHART_WEIGHT) : pages Wikipédia quand le média d'origine n'a plus la liste en ligne
+    lists += [("RS Italia", wp_table("it", "I 100 migliori album italiani secondo Rolling Stone", "rs-italia",
+                                     ("pos", "album", "artist", "year"), section="Classifica"))]
     p4k = pitchfork()
     for dec in ("60s", "70s", "80s", "90s", "10s"):
         lists.append((f"Pitchfork {dec}", {p: v for (d, p), v in p4k.items() if d == dec}))

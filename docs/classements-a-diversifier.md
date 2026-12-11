@@ -72,9 +72,11 @@ Mécanisme existant (détail : `docs/donnees.md`, sections « Sources » et « C
 ### Place des listes de genre dans le classement agrégé (tranché le 2026-12-10)
 
 Le classement agrégé compte désormais 1 000 albums (ou la dernière centaine complète) : les albums d'un poids total
-d'au moins 2 en forment la tête (598 au 2026-12-10), les autres suivent par poids décroissant puis par moyenne. Une
-liste de genre ou nationale (poids 0,5) fait donc entrer ses albums dans la suite du classement, derrière ceux des
-listes généralistes ; elle donne aussi des étoiles et des badges sur les fiches et les pages de famille.
+d'au moins 2 en forment la tête (598 au 2026-12-10), les autres suivent par poids décroissant puis par moyenne. Les
+albums cités par une seule liste généraliste (poids 1) remplissent déjà les 1 000 places : un album cité seulement
+par une liste de genre ou nationale (poids 0,5) n'y entre pas (constaté avec Rolling Stone Italia, 2026-12-11). Il
+lui faut un deuxième classement. Ces listes donnent surtout des étoiles et des badges sur les fiches et les pages de
+famille.
 
 ## Où chercher, par famille
 
@@ -246,7 +248,8 @@ Wikipédia limite les requêtes rapprochées (réponse 429 après une dizaine d'
 
 Après ces décisions, dans l'ordre d'intégration proposé (familles sans badge d'abord) :
 
-1. Rolling Stone Italia, 100 albums italiens (Wikipédia it) : Musiques d'Europe.
+1. Rolling Stone Italia, 100 albums italiens (Wikipédia it) : Musiques d'Europe. **Intégrée le 2026-12-11** (`RS Italia`,
+   analyseur générique `wp_table()` de `canon.py`) : 99 albums rattachés, le 100e est une compilation (« Artisti vari »).
 2. Kyunghyang Shinmun & Gaseum Network, 100 albums coréens ; 200 albums taïwanais ; Rolling Stone Indonesia, 150 ;
    Hürriyet, 100 albums turcs (Wikipédia ko, zh, id, tr) : Moyen-Orient & Asie.
 3. Rolling Stone Brasil, 100 albums brésiliens (Wikipédia pt) ; Rolling Stone Argentina, 100 (Wikipédia en) ;

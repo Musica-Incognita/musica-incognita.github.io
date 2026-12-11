@@ -2922,9 +2922,10 @@
 "NME 500 #211",
 "Pitchfork 80s #64"
 ],
-"themagneticfields|69lovesongs": [
+"magneticfields|69lovesongs": [
 "Paste 300 #216",
-"NME 500 #210"
+"NME 500 #210",
+"Pitchfork 90s #37"
 ],
 "thesupremes|wheredidourlovego": [
 "Paste 300 #221",
@@ -3167,10 +3168,6 @@
 ],
 "theprodigy|thefatoftheland": [
 "NME 500 #249"
-],
-"weezer|weezer": [
-"NME 500 #250",
-"Pitchfork 90s #26"
 ],
 "grimes|visions": [
 "NME 500 #252",
@@ -3907,6 +3904,279 @@
 "andreabocelli|romanza": [
 "Ventes #79"
 ],
+"vascorossi|bollicine": [
+"RS Italia #1"
+],
+"francobattiato|lavocedelpadrone": [
+"RS Italia #2"
+],
+"fabriziodeandre|creuzadema": [
+"RS Italia #4"
+],
+"jovanotti|lorenzo1994": [
+"RS Italia #5"
+],
+"viniciocapossela|ovunqueproteggi": [
+"RS Italia #6"
+],
+"diaframma|siberia": [
+"RS Italia #7"
+],
+"csi|lineagotica": [
+"RS Italia #8"
+],
+"area|arbeitmachtfrei": [
+"RS Italia #9"
+],
+"adrianocelentano|adrianocelentanocongiuliolibanoelasuaorchestra": [
+"RS Italia #10"
+],
+"ligabue|buoncompleannoelvis": [
+"RS Italia #11"
+],
+"cccpfedeliallalinea|19641985affinitadivergenzefrailcompagnotogliattienoidelconseguimentodellamaggioreeta": [
+"RS Italia #12"
+],
+"edoardobennato|ibuonieicattivi": [
+"RS Italia #13"
+],
+"rinogaetano|miofratelloefigliounico": [
+"RS Italia #14"
+],
+"elioelestorietese|eliosamagahukapankariyanaturu": [
+"RS Italia #15"
+],
+"subsonica|microchipemozionale": [
+"RS Italia #16"
+],
+"pinodaniele|neroameta": [
+"RS Italia #17"
+],
+"massimovolume|stanze": [
+"RS Italia #18"
+],
+"verdena|wow": [
+"RS Italia #19"
+],
+"francescodegregori|rimmel": [
+"RS Italia #20"
+],
+"baustelle|lamalavita": [
+"RS Italia #21"
+],
+"luigitenco|luigitenco": [
+"RS Italia #22"
+],
+"offlagadiscopax|socialismotascabile": [
+"RS Italia #23"
+],
+"loredanaberte|traslocando": [
+"RS Italia #24"
+],
+"sanguemisto|sxm": [
+"RS Italia #25"
+],
+"eugeniofinardi|sugo": [
+"RS Italia #27"
+],
+"caparezza|veritasupposte": [
+"RS Italia #28"
+],
+"ilteatrodegliorrori|asanguefreddo": [
+"RS Italia #30"
+],
+"blackbox|dreamland": [
+"RS Italia #31"
+],
+"carmenconsoli|confusaefelice": [
+"RS Italia #32"
+],
+"treallegriragazzimorti|latestaindipendente": [
+"RS Italia #33"
+],
+"casinoroyale|semprepiuvicini": [
+"RS Italia #34"
+],
+"renatozero|zerofobia": [
+"RS Italia #35"
+],
+"almamegretta|sanacore": [
+"RS Italia #36"
+],
+"sergiocaputo|unsabatoitaliano": [
+"RS Italia #37"
+],
+"negramaro|mentretuttoscorre": [
+"RS Italia #38"
+],
+"luciodalla|luciodalla": [
+"RS Italia #40"
+],
+"afterhours|nonepersempre": [
+"RS Italia #41"
+],
+"gaznevada|sicksoundtrack": [
+"RS Italia #42"
+],
+"linea77|horrorvacui": [
+"RS Italia #43"
+],
+"premiataforneriamarconi|storiadiunminuto": [
+"RS Italia #44"
+],
+"fausto|suicidio": [
+"RS Italia #45"
+],
+"lelucidellacentraleelettrica|canzonidaspiaggiadeturpata": [
+"RS Italia #46"
+],
+"giorgiogaber|farfintadiesseresani": [
+"RS Italia #48"
+],
+"99posse|currecurreguaglio": [
+"RS Italia #49"
+],
+"ivanofossati|panamaedintorni": [
+"RS Italia #50"
+],
+"leorme|uomodipezza": [
+"RS Italia #51"
+],
+"alansorrenti|aria": [
+"RS Italia #52"
+],
+"883|hannouccisoluomoragno": [
+"RS Italia #53"
+],
+"enricoruggeri|vairrouge": [
+"RS Italia #54"
+],
+"garbo|aberlinovabene": [
+"RS Italia #55"
+],
+"francocalifano|tuttoilrestoenoia": [
+"RS Italia #57"
+],
+"pooh|parsifal": [
+"RS Italia #58"
+],
+"goblin|profondorosso": [
+"RS Italia #59"
+],
+"tizianoferro|nessunoesolo": [
+"RS Italia #60"
+],
+"ivangraziani|pigro": [
+"RS Italia #61"
+],
+"albertocamerini|rockmantico": [
+"RS Italia #62"
+],
+"vanadium|aracewiththedevil": [
+"RS Italia #63"
+],
+"krisma|chineserestaurant": [
+"RS Italia #65"
+],
+"skiantos|kinotto": [
+"RS Italia #66"
+],
+"claudiololli|hovistoanchedeglizingarifelici": [
+"RS Italia #67"
+],
+"marlenekuntz|ilvile": [
+"RS Italia #68"
+],
+"negazione|lospiritocontinua": [
+"RS Italia #69"
+],
+"giannanannini|latinlover": [
+"RS Italia #71"
+],
+"matiabazar|tango": [
+"RS Italia #72"
+],
+"pattypravo|pattypravo": [
+"RS Italia #73"
+],
+"elisa|pipesandflowers": [
+"RS Italia #74"
+],
+"giannimorandi|giannimorandi": [
+"RS Italia #75"
+],
+"ornellavanoni|lavoglialapazzialincoscienzalallegria": [
+"RS Italia #76"
+],
+"negrita|reset": [
+"RS Italia #77"
+],
+"cesarecremonini|maggese": [
+"RS Italia #78"
+],
+"albertofortis|albertofortis": [
+"RS Italia #79"
+],
+"ginopaoli|ginopaoliallostudioa": [
+"RS Italia #80"
+],
+"giardinidimiro|punknotdiet": [
+"RS Italia #82"
+],
+"nuovacompagniadicantopopolare|lagattacenerentola": [
+"RS Italia #83"
+],
+"flaviogiurato|iltuffatore": [
+"RS Italia #84"
+],
+"bigliettoperlinferno|bigliettoperlinferno": [
+"RS Italia #85"
+],
+"litfiba|17re": [
+"RS Italia #86"
+],
+"squallor|pompa": [
+"RS Italia #87"
+],
+"perturbazione|incircolo": [
+"RS Italia #88"
+],
+"thegang|leradicieleali": [
+"RS Italia #89"
+],
+"pierociampi|ioeteabbiamopersolabussola": [
+"RS Italia #90"
+],
+"umbertotozzi|gloria": [
+"RS Italia #91"
+],
+"bancodelmutuosoccorso|darwin": [
+"RS Italia #92"
+],
+"bluvertigo|metallononmetallo": [
+"RS Italia #93"
+],
+"lucacarboni|carboni": [
+"RS Italia #94"
+],
+"thezencircus|andatetuttiaffanculo": [
+"RS Italia #95"
+],
+"africaunite|unsolechebrucia": [
+"RS Italia #96"
+],
+"enzojannacci|quelliche": [
+"RS Italia #97"
+],
+"prozac|acidoacida": [
+"RS Italia #98"
+],
+"mauriziobianchi|mectpyobakterium": [
+"RS Italia #99"
+],
+"antonellovenditti|sottoilsegnodeipesci": [
+"RS Italia #100"
+],
 "ninasimone|pastelblues": [
 "Pitchfork 60s #21"
 ],
@@ -4311,9 +4581,6 @@
 ],
 "guidedbyvoices|alienlanes": [
 "Pitchfork 90s #27"
-],
-"magneticfields|69lovesongs": [
-"Pitchfork 90s #37"
 ],
 "thejesuslizard|goat": [
 "Pitchfork 90s #38"

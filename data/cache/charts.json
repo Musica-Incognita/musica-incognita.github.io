@@ -11282,7 +11282,7 @@
 "artist": "The Magnetic Fields",
 "album": "69 Love Songs",
 "y": 1999,
-"key": "themagneticfields|69lovesongs",
+"key": "magneticfields|69lovesongs",
 "an": "magneticfields"
 },
 {
@@ -13829,7 +13829,7 @@
 "artist": "The Magnetic Fields",
 "album": "69 Love Songs",
 "y": 1999,
-"key": "themagneticfields|69lovesongs",
+"key": "magneticfields|69lovesongs",
 "an": "magneticfields"
 },
 {
@@ -14189,7 +14189,7 @@
 "artist": "Weezer",
 "album": "Weezer",
 "y": 1994,
-"key": "weezer|weezer",
+"key": null,
 "an": "weezer"
 },
 {
@@ -22050,6 +22050,906 @@
 "an": "andreabocelli"
 },
 {
+"list": "RS Italia",
+"pos": 1,
+"artist": "Vasco Rossi",
+"album": "Bollicine",
+"y": 1983,
+"key": "vascorossi|bollicine",
+"an": "vascorossi"
+},
+{
+"list": "RS Italia",
+"pos": 2,
+"artist": "Franco Battiato",
+"album": "La voce del padrone",
+"y": 1981,
+"key": "francobattiato|lavocedelpadrone",
+"an": "francobattiato"
+},
+{
+"list": "RS Italia",
+"pos": 3,
+"artist": "Lucio Battisti",
+"album": "Una donna per amico",
+"y": 1978,
+"key": null,
+"an": "luciobattisti"
+},
+{
+"list": "RS Italia",
+"pos": 4,
+"artist": "Fabrizio De André",
+"album": "Creuza de mä",
+"y": 1984,
+"key": "fabriziodeandre|creuzadema",
+"an": "fabriziodeandre"
+},
+{
+"list": "RS Italia",
+"pos": 5,
+"artist": "Jovanotti",
+"album": "Lorenzo 1994",
+"y": 1994,
+"key": "jovanotti|lorenzo1994",
+"an": "jovanotti"
+},
+{
+"list": "RS Italia",
+"pos": 6,
+"artist": "Vinicio Capossela",
+"album": "Ovunque proteggi",
+"y": 2006,
+"key": "viniciocapossela|ovunqueproteggi",
+"an": "viniciocapossela"
+},
+{
+"list": "RS Italia",
+"pos": 7,
+"artist": "Diaframma",
+"album": "Siberia",
+"y": 1984,
+"key": "diaframma|siberia",
+"an": "diaframma"
+},
+{
+"list": "RS Italia",
+"pos": 8,
+"artist": "Consorzio Suonatori Indipendenti",
+"album": "Linea Gotica",
+"y": 1996,
+"key": "csi|lineagotica",
+"an": "csi"
+},
+{
+"list": "RS Italia",
+"pos": 9,
+"artist": "Area",
+"album": "Arbeit macht frei",
+"y": 1973,
+"key": "area|arbeitmachtfrei",
+"an": "area"
+},
+{
+"list": "RS Italia",
+"pos": 10,
+"artist": "Adriano Celentano",
+"album": "Adriano Celentano con Giulio Libano e la sua orchestra",
+"y": 1960,
+"key": "adrianocelentano|adrianocelentanocongiuliolibanoelasuaorchestra",
+"an": "adrianocelentano"
+},
+{
+"list": "RS Italia",
+"pos": 11,
+"artist": "Luciano Ligabue",
+"album": "Buon compleanno Elvis",
+"y": 1995,
+"key": "ligabue|buoncompleannoelvis",
+"an": "lucianoligabue"
+},
+{
+"list": "RS Italia",
+"pos": 12,
+"artist": "CCCP - Fedeli alla linea",
+"album": "Affinità-divergenze fra il compagno Togliatti e noi",
+"y": 1985,
+"key": "cccpfedeliallalinea|19641985affinitadivergenzefrailcompagnotogliattienoidelconseguimentodellamaggioreeta",
+"an": "cccpfedeliallalinea"
+},
+{
+"list": "RS Italia",
+"pos": 13,
+"artist": "Edoardo Bennato",
+"album": "I buoni e i cattivi",
+"y": 1974,
+"key": "edoardobennato|ibuonieicattivi",
+"an": "edoardobennato"
+},
+{
+"list": "RS Italia",
+"pos": 14,
+"artist": "Rino Gaetano",
+"album": "Mio fratello è figlio unico",
+"y": 1976,
+"key": "rinogaetano|miofratelloefigliounico",
+"an": "rinogaetano"
+},
+{
+"list": "RS Italia",
+"pos": 15,
+"artist": "Elio e le Storie Tese",
+"album": "Elio Samaga Hukapan Kariyana Turu",
+"y": 1989,
+"key": "elioelestorietese|eliosamagahukapankariyanaturu",
+"an": "elioelestorietese"
+},
+{
+"list": "RS Italia",
+"pos": 16,
+"artist": "Subsonica",
+"album": "Microchip emozionale",
+"y": 1999,
+"key": "subsonica|microchipemozionale",
+"an": "subsonica"
+},
+{
+"list": "RS Italia",
+"pos": 17,
+"artist": "Pino Daniele",
+"album": "Nero a metà",
+"y": 1980,
+"key": "pinodaniele|neroameta",
+"an": "pinodaniele"
+},
+{
+"list": "RS Italia",
+"pos": 18,
+"artist": "Massimo Volume",
+"album": "Stanze",
+"y": 1993,
+"key": "massimovolume|stanze",
+"an": "massimovolume"
+},
+{
+"list": "RS Italia",
+"pos": 19,
+"artist": "Verdena",
+"album": "Wow",
+"y": 2011,
+"key": "verdena|wow",
+"an": "verdena"
+},
+{
+"list": "RS Italia",
+"pos": 20,
+"artist": "Francesco De Gregori",
+"album": "Rimmel",
+"y": 1975,
+"key": "francescodegregori|rimmel",
+"an": "francescodegregori"
+},
+{
+"list": "RS Italia",
+"pos": 21,
+"artist": "Baustelle",
+"album": "La malavita",
+"y": 2005,
+"key": "baustelle|lamalavita",
+"an": "baustelle"
+},
+{
+"list": "RS Italia",
+"pos": 22,
+"artist": "Luigi Tenco",
+"album": "Luigi Tenco",
+"y": 1962,
+"key": "luigitenco|luigitenco",
+"an": "luigitenco"
+},
+{
+"list": "RS Italia",
+"pos": 23,
+"artist": "Offlaga Disco Pax",
+"album": "Socialismo tascabile (Prove tecniche di trasmissione)",
+"y": 2005,
+"key": "offlagadiscopax|socialismotascabile",
+"an": "offlagadiscopax"
+},
+{
+"list": "RS Italia",
+"pos": 24,
+"artist": "Loredana Bertè",
+"album": "Traslocando",
+"y": 1982,
+"key": "loredanaberte|traslocando",
+"an": "loredanaberte"
+},
+{
+"list": "RS Italia",
+"pos": 25,
+"artist": "Sangue Misto",
+"album": "SxM",
+"y": 1994,
+"key": "sanguemisto|sxm",
+"an": "sanguemisto"
+},
+{
+"list": "RS Italia",
+"pos": 26,
+"artist": "Zucchero Fornaciari",
+"album": "Oro, incenso e birra",
+"y": 1989,
+"key": null,
+"an": "zucchero"
+},
+{
+"list": "RS Italia",
+"pos": 27,
+"artist": "Eugenio Finardi",
+"album": "Sugo",
+"y": 1976,
+"key": "eugeniofinardi|sugo",
+"an": "eugeniofinardi"
+},
+{
+"list": "RS Italia",
+"pos": 28,
+"artist": "Caparezza",
+"album": "Verità supposte",
+"y": 2003,
+"key": "caparezza|veritasupposte",
+"an": "caparezza"
+},
+{
+"list": "RS Italia",
+"pos": 29,
+"artist": "Francesco Guccini",
+"album": "Via Paolo Fabbri 43",
+"y": 1976,
+"key": null,
+"an": "francescoguccini"
+},
+{
+"list": "RS Italia",
+"pos": 30,
+"artist": "Il Teatro degli Orrori",
+"album": "A sangue freddo",
+"y": 2009,
+"key": "ilteatrodegliorrori|asanguefreddo",
+"an": "ilteatrodegliorrori"
+},
+{
+"list": "RS Italia",
+"pos": 31,
+"artist": "Black Box",
+"album": "Dreamland",
+"y": 1990,
+"key": "blackbox|dreamland",
+"an": "blackbox"
+},
+{
+"list": "RS Italia",
+"pos": 32,
+"artist": "Carmen Consoli",
+"album": "Confusa e felice",
+"y": 1997,
+"key": "carmenconsoli|confusaefelice",
+"an": "carmenconsoli"
+},
+{
+"list": "RS Italia",
+"pos": 33,
+"artist": "Tre Allegri Ragazzi Morti",
+"album": "La testa indipendente",
+"y": 2001,
+"key": "treallegriragazzimorti|latestaindipendente",
+"an": "treallegriragazzimorti"
+},
+{
+"list": "RS Italia",
+"pos": 34,
+"artist": "Casino Royale",
+"album": "Sempre più vicini",
+"y": 1995,
+"key": "casinoroyale|semprepiuvicini",
+"an": "casinoroyale"
+},
+{
+"list": "RS Italia",
+"pos": 35,
+"artist": "Renato Zero",
+"album": "Zerofobia",
+"y": 1977,
+"key": "renatozero|zerofobia",
+"an": "renatozero"
+},
+{
+"list": "RS Italia",
+"pos": 36,
+"artist": "Almamegretta",
+"album": "Sanacore",
+"y": 1995,
+"key": "almamegretta|sanacore",
+"an": "almamegretta"
+},
+{
+"list": "RS Italia",
+"pos": 37,
+"artist": "Sergio Caputo",
+"album": "Un sabato italiano",
+"y": 1983,
+"key": "sergiocaputo|unsabatoitaliano",
+"an": "sergiocaputo"
+},
+{
+"list": "RS Italia",
+"pos": 38,
+"artist": "Negramaro",
+"album": "Mentre tutto scorre",
+"y": 2005,
+"key": "negramaro|mentretuttoscorre",
+"an": "negramaro"
+},
+{
+"list": "RS Italia",
+"pos": 39,
+"artist": "Frankie hi-nrg mc",
+"album": "La morte dei miracoli",
+"y": 1997,
+"key": null,
+"an": "frankiehinrgmc"
+},
+{
+"list": "RS Italia",
+"pos": 40,
+"artist": "Lucio Dalla",
+"album": "Lucio Dalla",
+"y": 1979,
+"key": "luciodalla|luciodalla",
+"an": "luciodalla"
+},
+{
+"list": "RS Italia",
+"pos": 41,
+"artist": "Afterhours",
+"album": "Non è per sempre",
+"y": 1999,
+"key": "afterhours|nonepersempre",
+"an": "afterhours"
+},
+{
+"list": "RS Italia",
+"pos": 42,
+"artist": "Gaznevada",
+"album": "Sick Soundtrack",
+"y": 1980,
+"key": "gaznevada|sicksoundtrack",
+"an": "gaznevada"
+},
+{
+"list": "RS Italia",
+"pos": 43,
+"artist": "Linea 77",
+"album": "Horror vacui",
+"y": 2008,
+"key": "linea77|horrorvacui",
+"an": "linea77"
+},
+{
+"list": "RS Italia",
+"pos": 44,
+"artist": "Premiata Forneria Marconi",
+"album": "Storia di un minuto",
+"y": 1972,
+"key": "premiataforneriamarconi|storiadiunminuto",
+"an": "premiataforneriamarconi"
+},
+{
+"list": "RS Italia",
+"pos": 45,
+"artist": "Faust'O",
+"album": "Suicidio",
+"y": 1978,
+"key": "fausto|suicidio",
+"an": "fausto"
+},
+{
+"list": "RS Italia",
+"pos": 46,
+"artist": "Le luci della centrale elettrica",
+"album": "Canzoni da spiaggia deturpata",
+"y": 2008,
+"key": "lelucidellacentraleelettrica|canzonidaspiaggiadeturpata",
+"an": "lelucidellacentraleelettrica"
+},
+{
+"list": "RS Italia",
+"pos": 47,
+"artist": "Fabri Fibra",
+"album": "Controcultura",
+"y": 2010,
+"key": null,
+"an": "fabrifibra"
+},
+{
+"list": "RS Italia",
+"pos": 48,
+"artist": "Giorgio Gaber",
+"album": "Far finta di essere sani",
+"y": 1973,
+"key": "giorgiogaber|farfintadiesseresani",
+"an": "giorgiogaber"
+},
+{
+"list": "RS Italia",
+"pos": 49,
+"artist": "99 Posse",
+"album": "Curre curre guaglió",
+"y": 1993,
+"key": "99posse|currecurreguaglio",
+"an": "99posse"
+},
+{
+"list": "RS Italia",
+"pos": 50,
+"artist": "Ivano Fossati",
+"album": "Panama e dintorni",
+"y": 1981,
+"key": "ivanofossati|panamaedintorni",
+"an": "ivanofossati"
+},
+{
+"list": "RS Italia",
+"pos": 51,
+"artist": "Le Orme",
+"album": "Uomo di pezza",
+"y": 1972,
+"key": "leorme|uomodipezza",
+"an": "leorme"
+},
+{
+"list": "RS Italia",
+"pos": 52,
+"artist": "Alan Sorrenti",
+"album": "Aria",
+"y": 1972,
+"key": "alansorrenti|aria",
+"an": "alansorrenti"
+},
+{
+"list": "RS Italia",
+"pos": 53,
+"artist": "883",
+"album": "Hanno ucciso l'Uomo Ragno",
+"y": 1992,
+"key": "883|hannouccisoluomoragno",
+"an": "883"
+},
+{
+"list": "RS Italia",
+"pos": 54,
+"artist": "Enrico Ruggeri",
+"album": "Vai Rrouge!",
+"y": 1987,
+"key": "enricoruggeri|vairrouge",
+"an": "enricoruggeri"
+},
+{
+"list": "RS Italia",
+"pos": 55,
+"artist": "Garbo",
+"album": "A Berlino... va bene",
+"y": 1981,
+"key": "garbo|aberlinovabene",
+"an": "garbo"
+},
+{
+"list": "RS Italia",
+"pos": 56,
+"artist": "Artisti vari",
+"album": "Rock '80",
+"y": 1980,
+"key": null,
+"an": "artistivari"
+},
+{
+"list": "RS Italia",
+"pos": 57,
+"artist": "Franco Califano",
+"album": "Tutto il resto è noia",
+"y": 1977,
+"key": "francocalifano|tuttoilrestoenoia",
+"an": "francocalifano"
+},
+{
+"list": "RS Italia",
+"pos": 58,
+"artist": "Pooh",
+"album": "Parsifal",
+"y": 1973,
+"key": "pooh|parsifal",
+"an": "pooh"
+},
+{
+"list": "RS Italia",
+"pos": 59,
+"artist": "Goblin",
+"album": "Profondo rosso",
+"y": 1975,
+"key": "goblin|profondorosso",
+"an": "goblin"
+},
+{
+"list": "RS Italia",
+"pos": 60,
+"artist": "Tiziano Ferro",
+"album": "Nessuno è solo",
+"y": 2006,
+"key": "tizianoferro|nessunoesolo",
+"an": "tizianoferro"
+},
+{
+"list": "RS Italia",
+"pos": 61,
+"artist": "Ivan Graziani",
+"album": "Pigro",
+"y": 1978,
+"key": "ivangraziani|pigro",
+"an": "ivangraziani"
+},
+{
+"list": "RS Italia",
+"pos": 62,
+"artist": "Alberto Camerini",
+"album": "Rockmantico",
+"y": 1982,
+"key": "albertocamerini|rockmantico",
+"an": "albertocamerini"
+},
+{
+"list": "RS Italia",
+"pos": 63,
+"artist": "Vanadium",
+"album": "A Race with the Devil",
+"y": 1983,
+"key": "vanadium|aracewiththedevil",
+"an": "vanadium"
+},
+{
+"list": "RS Italia",
+"pos": 64,
+"artist": "Il Balletto di Bronzo",
+"album": "Sirio 2222",
+"y": 1970,
+"key": null,
+"an": "ilballettodibronzo"
+},
+{
+"list": "RS Italia",
+"pos": 65,
+"artist": "Krisma",
+"album": "Chinese Restaurant",
+"y": 1977,
+"key": "krisma|chineserestaurant",
+"an": "krisma"
+},
+{
+"list": "RS Italia",
+"pos": 66,
+"artist": "Skiantos",
+"album": "Kinotto",
+"y": 1979,
+"key": "skiantos|kinotto",
+"an": "skiantos"
+},
+{
+"list": "RS Italia",
+"pos": 67,
+"artist": "Claudio Lolli",
+"album": "Ho visto anche degli zingari felici",
+"y": 1976,
+"key": "claudiololli|hovistoanchedeglizingarifelici",
+"an": "claudiololli"
+},
+{
+"list": "RS Italia",
+"pos": 68,
+"artist": "Marlene Kuntz",
+"album": "Il vile",
+"y": 1996,
+"key": "marlenekuntz|ilvile",
+"an": "marlenekuntz"
+},
+{
+"list": "RS Italia",
+"pos": 69,
+"artist": "Negazione",
+"album": "Lo spirito continua",
+"y": 1986,
+"key": "negazione|lospiritocontinua",
+"an": "negazione"
+},
+{
+"list": "RS Italia",
+"pos": 70,
+"artist": "Paolo Conte",
+"album": "Concerti",
+"y": 1985,
+"key": null,
+"an": "paoloconte"
+},
+{
+"list": "RS Italia",
+"pos": 71,
+"artist": "Gianna Nannini",
+"album": "Latin Lover",
+"y": 1982,
+"key": "giannanannini|latinlover",
+"an": "giannanannini"
+},
+{
+"list": "RS Italia",
+"pos": 72,
+"artist": "Matia Bazar",
+"album": "Tango",
+"y": 1983,
+"key": "matiabazar|tango",
+"an": "matiabazar"
+},
+{
+"list": "RS Italia",
+"pos": 73,
+"artist": "Patty Pravo",
+"album": "Patty Pravo",
+"y": 1968,
+"key": "pattypravo|pattypravo",
+"an": "pattypravo"
+},
+{
+"list": "RS Italia",
+"pos": 74,
+"artist": "Elisa",
+"album": "Pipes & Flowers",
+"y": 1997,
+"key": "elisa|pipesandflowers",
+"an": "elisa"
+},
+{
+"list": "RS Italia",
+"pos": 75,
+"artist": "Gianni Morandi",
+"album": "Gianni Morandi",
+"y": 1963,
+"key": "giannimorandi|giannimorandi",
+"an": "giannimorandi"
+},
+{
+"list": "RS Italia",
+"pos": 76,
+"artist": "Ornella Vanoni, Toquinho, Vinícius de Moraes",
+"album": "La voglia la pazzia l'incoscienza l'allegria",
+"y": 1976,
+"key": "ornellavanoni|lavoglialapazzialincoscienzalallegria",
+"an": "ornellavanonitoquinhoviniciusdemoraes"
+},
+{
+"list": "RS Italia",
+"pos": 77,
+"artist": "Negrita",
+"album": "Reset",
+"y": 1999,
+"key": "negrita|reset",
+"an": "negrita"
+},
+{
+"list": "RS Italia",
+"pos": 78,
+"artist": "Cesare Cremonini",
+"album": "Maggese",
+"y": 2005,
+"key": "cesarecremonini|maggese",
+"an": "cesarecremonini"
+},
+{
+"list": "RS Italia",
+"pos": 79,
+"artist": "Alberto Fortis",
+"album": "Alberto Fortis",
+"y": 1979,
+"key": "albertofortis|albertofortis",
+"an": "albertofortis"
+},
+{
+"list": "RS Italia",
+"pos": 80,
+"artist": "Gino Paoli",
+"album": "Gino Paoli allo Studio A",
+"y": 1965,
+"key": "ginopaoli|ginopaoliallostudioa",
+"an": "ginopaoli"
+},
+{
+"list": "RS Italia",
+"pos": 81,
+"artist": "Mina",
+"album": "Mina Live '78",
+"y": 1978,
+"key": null,
+"an": "mina"
+},
+{
+"list": "RS Italia",
+"pos": 82,
+"artist": "Giardini di Mirò",
+"album": "Punk... Not Diet!",
+"y": 2003,
+"key": "giardinidimiro|punknotdiet",
+"an": "giardinidimiro"
+},
+{
+"list": "RS Italia",
+"pos": 83,
+"artist": "Nuova Compagnia di Canto Popolare",
+"album": "La gatta Cenerentola",
+"y": 1976,
+"key": "nuovacompagniadicantopopolare|lagattacenerentola",
+"an": "nuovacompagniadicantopopolare"
+},
+{
+"list": "RS Italia",
+"pos": 84,
+"artist": "Flavio Giurato",
+"album": "Il tuffatore",
+"y": 1982,
+"key": "flaviogiurato|iltuffatore",
+"an": "flaviogiurato"
+},
+{
+"list": "RS Italia",
+"pos": 85,
+"artist": "Biglietto per l'Inferno",
+"album": "Biglietto per l'Inferno",
+"y": 1974,
+"key": "bigliettoperlinferno|bigliettoperlinferno",
+"an": "bigliettoperlinferno"
+},
+{
+"list": "RS Italia",
+"pos": 86,
+"artist": "Litfiba",
+"album": "17 re",
+"y": 1986,
+"key": "litfiba|17re",
+"an": "litfiba"
+},
+{
+"list": "RS Italia",
+"pos": 87,
+"artist": "Squallor",
+"album": "Pompa",
+"y": 1977,
+"key": "squallor|pompa",
+"an": "squallor"
+},
+{
+"list": "RS Italia",
+"pos": 88,
+"artist": "Perturbazione",
+"album": "In circolo",
+"y": 2002,
+"key": "perturbazione|incircolo",
+"an": "perturbazione"
+},
+{
+"list": "RS Italia",
+"pos": 89,
+"artist": "Gang",
+"album": "Le radici e le ali",
+"y": 1991,
+"key": "thegang|leradicieleali",
+"an": "gang"
+},
+{
+"list": "RS Italia",
+"pos": 90,
+"artist": "Piero Ciampi",
+"album": "Io e te abbiamo perso la bussola",
+"y": 1973,
+"key": "pierociampi|ioeteabbiamopersolabussola",
+"an": "pierociampi"
+},
+{
+"list": "RS Italia",
+"pos": 91,
+"artist": "Umberto Tozzi",
+"album": "Gloria",
+"y": 1979,
+"key": "umbertotozzi|gloria",
+"an": "umbertotozzi"
+},
+{
+"list": "RS Italia",
+"pos": 92,
+"artist": "Banco del Mutuo Soccorso",
+"album": "Darwin!",
+"y": 1972,
+"key": "bancodelmutuosoccorso|darwin",
+"an": "bancodelmutuosoccorso"
+},
+{
+"list": "RS Italia",
+"pos": 93,
+"artist": "Bluvertigo",
+"album": "Metallo non metallo",
+"y": 1997,
+"key": "bluvertigo|metallononmetallo",
+"an": "bluvertigo"
+},
+{
+"list": "RS Italia",
+"pos": 94,
+"artist": "Luca Carboni",
+"album": "Carboni",
+"y": 1992,
+"key": "lucacarboni|carboni",
+"an": "lucacarboni"
+},
+{
+"list": "RS Italia",
+"pos": 95,
+"artist": "The Zen Circus",
+"album": "Andate tutti affanculo",
+"y": 2009,
+"key": "thezencircus|andatetuttiaffanculo",
+"an": "zencircus"
+},
+{
+"list": "RS Italia",
+"pos": 96,
+"artist": "Africa Unite",
+"album": "Un sole che brucia",
+"y": 1995,
+"key": "africaunite|unsolechebrucia",
+"an": "africaunite"
+},
+{
+"list": "RS Italia",
+"pos": 97,
+"artist": "Enzo Jannacci",
+"album": "Quelli che...",
+"y": 1975,
+"key": "enzojannacci|quelliche",
+"an": "enzojannacci"
+},
+{
+"list": "RS Italia",
+"pos": 98,
+"artist": "Prozac+",
+"album": "Acido Acida",
+"y": 1998,
+"key": "prozac|acidoacida",
+"an": "prozac"
+},
+{
+"list": "RS Italia",
+"pos": 99,
+"artist": "Maurizio Bianchi",
+"album": "Mectpyo Bakterium",
+"y": 1982,
+"key": "mauriziobianchi|mectpyobakterium",
+"an": "mauriziobianchi"
+},
+{
+"list": "RS Italia",
+"pos": 100,
+"artist": "Antonello Venditti",
+"album": "Sotto il segno dei pesci",
+"y": 1978,
+"key": "antonellovenditti|sottoilsegnodeipesci",
+"an": "antonellovenditti"
+},
+{
 "list": "Pitchfork 60s",
 "pos": 1,
 "artist": "The Velvet Underground",
@@ -26762,7 +27662,7 @@
 "artist": "Weezer",
 "album": "Weezer",
 "y": 1994,
-"key": "weezer|weezer",
+"key": null,
 "an": "weezer"
 },
 {

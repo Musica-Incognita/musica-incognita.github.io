@@ -16114,6 +16114,19 @@
 "year": 1989
 }
 ],
+"3ceb73ec-26e1-40fe-a2b8-3f3ed43a841e": [
+{
+"cc": [
+"IT"
+],
+"q": "Q3639871",
+"wiki": {
+"en": "Biglietto Per L'Inferno",
+"fr": "Biglietto per l'Inferno"
+},
+"year": null
+}
+],
 "3ceeddbd-fba5-4bdb-99f7-2d028ed5afda": [
 {
 "cc": [
@@ -20942,6 +20955,18 @@
 "year": 1993
 }
 ],
+"4e1bdec1-eaf4-495b-93ba-efaed66a86f2": [
+{
+"cc": [
+"PL"
+],
+"q": "Q545647",
+"wiki": {
+"fr": "Magda (musicienne)"
+},
+"year": 1975
+}
+],
 "4e3f4f52-968c-43ec-b165-741122d7cc28": [
 {
 "cc": [
@@ -24931,17 +24956,6 @@
 "fr": "Boubacar Traoré"
 },
 "year": 1942
-}
-],
-"5cd7bffe-6167-4e15-9f06-66357708b4cc": [
-{
-"cc": [],
-"q": "Q2923592",
-"wiki": {
-"en": "Brain Damage (band)",
-"fr": "Brain Damage (groupe)"
-},
-"year": null
 }
 ],
 "5cec93ac-6c6e-4902-b791-c3227742db15": [
@@ -33299,6 +33313,18 @@
 "year": 1982
 }
 ],
+"7b83b3d1-c5bc-49d9-8745-5b0fecb269a4": [
+{
+"cc": [
+"GB"
+],
+"q": "Q4976282",
+"wiki": {
+"en": "Brown Sugar (group)"
+},
+"year": null
+}
+],
 "7b85a62b-1d39-4580-bfcc-8668a70fcfcd": [
 {
 "cc": [],
@@ -33594,6 +33620,28 @@
 "en": "The Rumour Said Fire"
 },
 "year": 2008
+}
+],
+"7c5e567c-0f96-4623-a981-fbe67aeaa0c9": [
+{
+"cc": [],
+"q": "Q134962962",
+"wiki": {
+"en": "I Am Gloria"
+},
+"year": null
+},
+{
+"cc": [
+"CN"
+],
+"q": "Q665090",
+"wiki": {
+"en": "G.E.M.",
+"es": "G.E.M.",
+"fr": "GEM (chanteuse)"
+},
+"year": 1991
 }
 ],
 "7c6ef060-fe44-4c66-ae6d-a86791abaf09": [
@@ -42614,6 +42662,18 @@
 "fr": "Bert Kaempfert"
 },
 "year": 1923
+}
+],
+"9d19a058-3bb8-4858-937b-39dc2b817fc8": [
+{
+"cc": [],
+"q": "Q2923594",
+"wiki": {
+"en": "Brain Damage (dub band)",
+"es": "Brain damage (banda)",
+"fr": "Brain Damage (groupe de dub)"
+},
+"year": null
 }
 ],
 "9d1bc10a-24fe-4b41-8338-ea92d8101a09": [

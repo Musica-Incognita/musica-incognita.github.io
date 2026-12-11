@@ -235,8 +235,10 @@ Ajouter `# MOVE identifiant -> Nom de la famille` (option `| après identifiant`
 
 **Ajouter un classement**
 
-1. Dans `canon.py` : un analyseur qui renvoie `{rang: (artiste, album, année)}`, ajouté à `lists` dans `main()`.
+1. Dans `canon.py` : un analyseur qui renvoie `{rang: (artiste, album, année)}`, ajouté à `lists` dans `main()`, et la
+   taille attendue dans `EXPECTED`. Une liste en tableau Wikipédia se lit avec `wp_table()` (langue, page, colonnes).
 2. Dans `build.py` : l'identifiant dans `CHART_LISTS` (nom complet, nom court), son adresse dans `CHART_URL`, et
-   `CHART_WEIGHT` à 0,5 si c'est un classement de genre.
+   `CHART_WEIGHT` à 0,5 si c'est un classement de genre ou national. Un artiste crédité autrement que dans la base
+   (« Zucchero Fornaciari ») va dans `CHART_ARTIST_ALIASES`.
 3. Le nom anglais dans `data/i18n/en.json` (`charts`) si besoin.
 4. `python3 scripts/make.py data`, puis relire `canon-unmatched.tsv` et `charts-artistes-absents.tsv`.
