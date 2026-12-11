@@ -260,8 +260,8 @@ def composition(comp, m, sure=True):
     return ""
 
 
-def wiki_articles(a, items, warn):
-    """Articles Wikipédia {langue: titre} de l'artiste a, d'après les éléments Wikidata de son MBID (enrich.py wiki).
+def wiki_item(a, items, warn):
+    """Élément Wikidata de l'artiste a parmi ceux de son MBID (enrich.py wiki) : {"wiki": {langue: titre}, "sex", …}.
     Plusieurs éléments (erreur de Wikidata) : celui dont l'année de naissance ou de création est celle de l'artiste à
     deux ans près, s'il est seul ; sinon aucun, et c'est signalé."""
     if len(items) > 1:
@@ -270,7 +270,29 @@ def wiki_articles(a, items, warn):
         if len(items) != 1:
             warn(f"Wikidata : plusieurs éléments pour le MBID de « {a['name']} », aucun retenu (« wiki » dans overrides.json)")
             return None
-    return items[0]["wiki"] if items else None
+    return items[0] if items else None
+
+
+# sexe ou genre (P21) dans Wikidata : homme (dont homme trans), femme (dont femme trans) ; les autres valeurs (non
+# binaire, genderqueer…) sont seulement signalées : « nb » demande une déclaration publique claire, vérifiée à la main
+WD_MALE, WD_FEMALE = {"Q6581097", "Q2449503"}, {"Q6581072", "Q1052281"}
+
+
+def wiki_composition(a, e, warn):
+    """Composition d'une personne non vérifiée d'après son élément Wikidata e (sûrement identifié) : « m » ou « f » si
+    Wikidata la dit humaine et donne un seul sexe ou genre, homme ou femme ; sinon inchangée. Un désaccord avec une
+    composition écrite est signalé."""
+    sex = set(e.get("sex") or [])
+    if not e.get("human") or not sex or a.get("type") not in (None, "Person"):
+        return a["comp"]
+    k = "m" if sex <= WD_MALE else "f" if sex <= WD_FEMALE else None
+    if k is None:  # signalé seulement si la composition est vide : une composition écrite a déjà été choisie à la main
+        if not a["comp"]:
+            warn(f"Wikidata : sexe ou genre « {', '.join(sorted(sex))} » pour « {a['name']} » (non binaire ? à vérifier à la main)")
+        return a["comp"]
+    if a["comp"] in ("m", "f") and a["comp"] != k:
+        warn(f"Wikidata indique {'un homme' if k == 'm' else 'une femme'} pour « {a['name']} » (marqué {a['comp']})")
+    return a["comp"] or k
 
 
 GROUP_TYPES = {"Group", "Orchestra", "Choir"}  # types MusicBrainz compatibles avec « [groupe] »
@@ -287,7 +309,7 @@ def merge_mb(a, m, disc, warn, checked=None, pinned=False):
     Discographie interrogée sans aucun album retrouvé : homonyme possible, composition laissée non vérifiée."""
     seed = a.pop("seedType", None)
     if not m.get("mbid"):
-        return
+        return False
     a["mbid"] = m["mbid"]
     first = min((x["y"] for x in a["albums"] if x.get("y")), default=9999)
     if m.get("begin") and m["begin"] <= first + 1: a["begin"] = m["begin"]  # garde-fou chronologique
@@ -322,6 +344,7 @@ def merge_mb(a, m, disc, warn, checked=None, pinned=False):
             if hit.get("id"): alb["mb"] = hit["id"]
     sure = pinned or any(alb.get("v") for alb in a["albums"]) or (not m.get("queried") and m.get("country") == a["country"])
     a["comp"] = composition(a["comp"], m if person else dict(m, type=a.get("type")), sure)
+    return sure
 
 
 def seed_links(a, byname, warn):
@@ -926,17 +949,27 @@ def main():
     disc = load_json(CACHE / "raw" / "mb_disc.json", {})  # nombre d'albums studio par MBID (enrich.py mbdisc)
     ov = load_json(OVERRIDES, {})
     year_checks = load_json(ROOT / "data" / "year-checks.json", {})  # écarts d'année déjà examinés
-    wikidata = load_json(CACHE / "wikidata.json", {})  # articles Wikipédia par MBID (enrich.py wiki)
+    wikidata = load_json(CACHE / "wikidata.json", {})  # éléments Wikidata par MBID (enrich.py wiki)
+    wikinames = load_json(CACHE / "wikidata-names.json", {})  # par titre d'article, artistes sans élément par MBID
 
     # --- Enrichissement MusicBrainz ------------------------------------------------
     for a in artists.values():
         o = ov.get(a["id"], {})
-        merge_mb(a, mb.get(a["id"]) or {}, disc, warn, year_checks, pinned=bool(o.get("mbid")))
+        sure = merge_mb(a, mb.get(a["id"]) or {}, disc, warn, year_checks, pinned=bool(o.get("mbid")))
         if o.get("country"): a["country"] = o["country"]
+        # élément Wikidata : celui de son MBID (sûr si l'identification MusicBrainz l'est, ou si Wikidata donne le pays
+        # des seeds), sinon celui trouvé par le titre de l'article (enrich.py : un seul candidat, tout concorde)
+        e = wiki_item(a, wikidata.get(a.get("mbid") or "", []), warn)
+        if e is not None:
+            sure = sure or a["country"] in (e.get("cc") or [])
+        elif a["id"] in wikinames:
+            e, sure = wikinames[a["id"]], True
+        if e and sure and "comp" not in o:
+            a["comp"] = wiki_composition(a, e, warn)
         if "comp" in o: a["comp"] = o["comp"]
-        # articles Wikipédia {langue: titre} : ceux de l'élément Wikidata de son MBID ; « wiki » dans overrides.json
-        # les impose ({langue: titre}) ou les retire (null)
-        wiki = o["wiki"] if "wiki" in o else wiki_articles(a, wikidata.get(a.get("mbid") or "", []), warn)
+        # articles Wikipédia {langue: titre} : ceux de cet élément ; « wiki » dans overrides.json les impose
+        # ({langue: titre}) ou les retire (null)
+        wiki = o["wiki"] if "wiki" in o else (e or {}).get("wiki")
         if wiki: a["wiki"] = dict(sorted(wiki.items()))
 
     # badges des classements : posés par aggregate_charts() à partir de data/cache/charts.json (scripts/charts.py)

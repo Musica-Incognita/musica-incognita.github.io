@@ -280,23 +280,23 @@ class Tables(unittest.TestCase):
 
 
 class Wikipedia(unittest.TestCase):
-    """Articles Wikipédia : choix de l'élément Wikidata (wiki_articles) et liens servis par langue (wiki_links)."""
+    """Articles Wikipédia : choix de l'élément Wikidata (wiki_item) et liens servis par langue (wiki_links)."""
 
     def test_un_seul_element(self):
-        self.assertEqual(build.wiki_articles({"name": "X"}, [{"q": "Q1", "wiki": {"en": "X"}, "year": 1990}], [].append), {"en": "X"})
-        self.assertIsNone(build.wiki_articles({"name": "X"}, [], [].append))
+        self.assertEqual(build.wiki_item({"name": "X"}, [{"q": "Q1", "wiki": {"en": "X"}, "year": 1990}], [].append)["wiki"], {"en": "X"})
+        self.assertIsNone(build.wiki_item({"name": "X"}, [], [].append))
 
     def test_plusieurs_elements_departages_par_l_annee(self):
         # erreur de Wikidata : le MBID de Neil Young est aussi sur l'élément du physicien Thomas Young
         items = [{"q": "Q633", "wiki": {"en": "Neil Young"}, "year": 1945},
                  {"q": "Q25820", "wiki": {"en": "Thomas Young (scientist)"}, "year": 1773}]
         warns = []
-        self.assertEqual(build.wiki_articles({"name": "Neil Young", "begin": 1945}, items, warns.append), {"en": "Neil Young"})
+        self.assertEqual(build.wiki_item({"name": "Neil Young", "begin": 1945}, items, warns.append)["wiki"], {"en": "Neil Young"})
         self.assertEqual(warns, [])
         # année inconnue, ou deux éléments plausibles : aucun lien, signalé
-        self.assertIsNone(build.wiki_articles({"name": "Neil Young"}, items, warns.append))
+        self.assertIsNone(build.wiki_item({"name": "Neil Young"}, items, warns.append))
         items[1]["year"] = 1946
-        self.assertIsNone(build.wiki_articles({"name": "Neil Young", "begin": 1945}, items, warns.append))
+        self.assertIsNone(build.wiki_item({"name": "Neil Young", "begin": 1945}, items, warns.append))
         self.assertEqual(len(warns), 2)
 
     def test_langue_choisie_sinon_anglais_sinon_autre(self):
@@ -439,6 +439,21 @@ class FusionMusicBrainz(unittest.TestCase):
             a = next(iter(artists.values()))
         build.merge_mb(a, dict(homme, queried=True), {}, [].append, pinned=True)
         self.assertEqual(a["comp"], "m")
+
+    def test_composition_d_apres_wikidata(self):
+        # personne non vérifiée : « m » ou « f » d'après le sexe ou genre de Wikidata (P21) ; autre valeur : signalée
+        a = lambda comp="", t="Person": {"name": "X", "comp": comp, "type": t}
+        e = lambda *sex, human=True: {"sex": list(sex), "human": human}
+        w = []
+        self.assertEqual(build.wiki_composition(a(), e("Q6581097"), w.append), "m")
+        self.assertEqual(build.wiki_composition(a(), e("Q6581072", "Q1052281"), w.append), "f")  # femme trans : f
+        self.assertEqual(build.wiki_composition(a(), e("Q48270"), w.append), "")  # non binaire : à la main
+        self.assertEqual(build.wiki_composition(a(), e("Q6581097", "Q6581072"), w.append), "")  # contradictoire
+        self.assertEqual(build.wiki_composition(a(t="Group"), e("Q6581097"), w.append), "")  # un groupe n'a pas de sexe
+        self.assertEqual(build.wiki_composition(a(), e("Q6581097", human=False), w.append), "")
+        self.assertEqual(build.wiki_composition(a("f"), e("Q6581097"), w.append), "f")  # les seeds priment, écart signalé
+        self.assertEqual(build.wiki_composition(a("nb"), e("Q48270"), w.append), "nb")  # déjà choisie : pas de signal
+        self.assertEqual(len(w), 3)
 
     def test_nature_compatible_prend_le_detail_de_musicbrainz(self):
         a, w = self.merge("Chœur | BG | | Album (1975) [groupe]", {"mbid": "x", "type": "Choir"})

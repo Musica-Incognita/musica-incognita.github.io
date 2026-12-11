@@ -436,14 +436,80 @@ def stage_mbdisc(artists):
 
 
 # ordre par défaut : mbdisc après export, dont il lit le résultat (identifiants des artistes ajoutés)
-WIKI_SPARQL = """SELECT ?mbid ?item ?lang ?title ?cc ?date WHERE {
-  VALUES ?mbid { %s }
-  ?item wdt:P434 ?mbid .
+# champs lus pour chaque élément : articles, pays, année de naissance ou de création, sexe ou genre (P21), humain (P31 Q5)
+WIKI_FIELDS = """
   OPTIONAL { ?art schema:about ?item ; schema:inLanguage ?lang ; schema:name ?title ; schema:isPartOf ?site .
              FILTER(?lang IN (%s) && ?site = IRI(CONCAT("https://", ?lang, ".wikipedia.org/"))) }
   OPTIONAL { ?item wdt:P27|wdt:P495|wdt:P17 ?c . ?c wdt:P297 ?cc . }
   OPTIONAL { ?item wdt:P569|wdt:P571 ?date . }
-}"""
+  OPTIONAL { ?item wdt:P21 ?sex . }
+  OPTIONAL { ?item wdt:P31 ?human . FILTER(?human = wd:Q5) }"""
+WIKI_SPARQL = """SELECT ?mbid ?item ?lang ?title ?cc ?date ?sex ?human WHERE {
+  VALUES ?mbid { %s }
+  ?item wdt:P434 ?mbid .""" + WIKI_FIELDS + "\n}"
+WIKI_ITEMS_SPARQL = """SELECT ?item ?lang ?title ?cc ?date ?sex ?human WHERE {
+  VALUES ?item { %s }""" + WIKI_FIELDS + "\n}"
+# recherche par titre d'article (artistes sans élément relié par leur MBID) : personnes et groupes de musique seulement
+WIKI_TITLES_SPARQL = """SELECT ?title ?item WHERE {
+  VALUES ?title { %s }
+  ?art schema:name ?title ; schema:isPartOf ?site ; schema:about ?item .
+  FILTER(?site IN (<https://en.wikipedia.org/>, <https://fr.wikipedia.org/>, <https://es.wikipedia.org/>))
+  { ?item wdt:P31 wd:Q5 ; wdt:P106/wdt:P279* ?occ .
+    VALUES ?occ { wd:Q639669 wd:Q177220 wd:Q36834 wd:Q130857 wd:Q183945 wd:Q753110 wd:Q2252262 wd:Q488205 } }
+  UNION { ?item wdt:P31/wdt:P279* wd:Q215380 }
+}"""  # personnes : métier de la musique (musicien, chanteur, compositeur, DJ, producteur, auteur, rappeur, chanteur-compositeur)
+# suffixes d'homonymie des titres d'articles, par langue
+WIKI_SUFFIXES = {"en": ["", " (musician)", " (band)", " (rapper)", " (singer)", " (DJ)", " (producer)", " (record producer)",
+                        " (group)", " (composer)"],
+                 "fr": ["", " (musicien)", " (groupe)", " (rappeur)", " (chanteur)", " (chanteuse)", " (DJ)"],
+                 "es": ["", " (músico)", " (banda)", " (grupo)", " (rapero)", " (cantante)"]}
+WIKI_VERSION = 2  # 2 : sexe ou genre (P21) et humain (P31 Q5) dans chaque élément
+WIKI_TITLES_VERSION = 2  # 2 : personnes limitées aux métiers de la musique
+
+
+def wiki_rows(d, key, out):
+    """Lignes SPARQL -> out[clé][élément] = {"wiki", "cc", "year", "sex", "human"} (key : variable de la clé)."""
+    for b in d["results"]["bindings"]:
+        k, item = b[key]["value"].rsplit("/", 1)[-1], b["item"]["value"].rsplit("/", 1)[1]
+        e = out.setdefault(k, {}).setdefault(item, {"wiki": {}, "cc": [], "year": None, "sex": [], "human": False})
+        if "title" in b: e["wiki"][b["lang"]["value"]] = b["title"]["value"]
+        if "cc" in b and b["cc"]["value"] not in e["cc"]: e["cc"].append(b["cc"]["value"])
+        y = re.match(r"-?\d+", b.get("date", {}).get("value", "")) if "date" in b else None
+        if y and (e["year"] is None or int(y[0]) < e["year"]): e["year"] = int(y[0])
+        s = b.get("sex", {}).get("value", "").rsplit("/", 1)[-1]
+        if s and s not in e["sex"]: e["sex"].append(s)
+        if "human" in b: e["human"] = True
+
+
+def sparql(q):
+    """Requête SPARQL en POST (en GET, une requête longue est refusée : 429) ; None si Wikidata est injoignable."""
+    try:
+        return get("https://query.wikidata.org/sparql", kind="wd", data=urllib.parse.urlencode({"query": q, "format": "json"}).encode(),
+                   ctype="application/x-www-form-urlencoded")
+    except NetworkError:
+        return None
+
+
+def name_match(a, items, kind=None):
+    """Élément Wikidata trouvé par titre d'article retenu pour l'artiste a : le seul candidat dont le pays (s'il est
+    connu) est celui de l'artiste, dont l'année de naissance ou de création précède son premier album (de 70 ans au
+    plus), dont la nature (kind : « Person » ou autre, d'après MusicBrainz ou les seeds) concorde, dont aucun article
+    ne porte un suffixe d'homonymie étranger à la musique (« Hiroshi Suzuki (swimmer) ») et que confirme un pays ou une
+    année connus (sans eux, un homonyme passerait : « Cheng Yi ») ; sinon aucun."""
+    first = min((x["y"] for x in a["albums"] if x.get("y")), default=None)
+    music = {s.strip() for l in WIKI_SUFFIXES.values() for s in l if s}
+    def ok(e):
+        if not e["wiki"] or (e["cc"] and a["country"] not in e["cc"]):
+            return False
+        if any(re.search(r"\s\([^)]*\)$", t) and re.search(r"\([^)]*\)$", t)[0] not in music for t in e["wiki"].values()):
+            return False
+        if first is not None and e["year"] is not None and not first - 70 <= e["year"] <= first + 1:
+            return False
+        if kind and (kind == "Person") != e["human"]:
+            return False
+        return bool(e["cc"] or e["year"])
+    found = [(q, e) for q, e in items.items() if ok(e)]
+    return found[0] if len(found) == 1 else None
 
 
 def stage_wiki(artists):
@@ -458,37 +524,25 @@ def stage_wiki(artists):
     mb = json.loads((ROOT / "data" / "cache" / "musicbrainz.json").read_text(encoding="utf-8"))
     ids = sorted({v["mbid"] for v in mb.values() if v.get("mbid")})
     raw = jload("wikidata.json", {})
-    if set(langs) - set(raw.get("_langs", [])):
-        todo = ids  # nouvelle langue : chaque identifiant est redemandé, les titres dans toutes les langues
+    if set(langs) - set(raw.get("_langs", [])) or raw.get("_v") != WIKI_VERSION:
+        todo = ids  # nouvelle langue ou nouveaux champs : chaque identifiant est redemandé
     else:
         todo = [m for m in ids if m not in raw]
     failed = False
     print(f"[wiki] {len(ids)} identifiants MusicBrainz, {len(todo)} à demander à Wikidata")
     for i in range(0, len(todo), 150):
         part = todo[i:i + 150]
-        q = WIKI_SPARQL % (" ".join(f'"{m}"' for m in part), ", ".join(f'"{l}"' for l in langs))
-        # POST : en GET, une requête de cette longueur est refusée (429)
-        try:
-            d = get("https://query.wikidata.org/sparql", kind="wd", data=urllib.parse.urlencode({"query": q, "format": "json"}).encode(),
-                    ctype="application/x-www-form-urlencoded")
-        except NetworkError:
-            d = None  # Wikidata injoignable : paquet redemandé au prochain passage, les suivants sont tentés
-        if d is None:
+        d = sparql(WIKI_SPARQL % (" ".join(f'"{m}"' for m in part), ", ".join(f'"{l}"' for l in langs)))
+        if d is None:  # Wikidata injoignable : paquet redemandé au prochain passage, les suivants sont tentés
             failed = True
             continue
         got = {m: {} for m in part}
-        for b in d["results"]["bindings"]:
-            m, item = b["mbid"]["value"], b["item"]["value"].rsplit("/", 1)[1]
-            e = got[m].setdefault(item, {"wiki": {}, "cc": [], "year": None})
-            if "title" in b: e["wiki"][b["lang"]["value"]] = b["title"]["value"]
-            if "cc" in b and b["cc"]["value"] not in e["cc"]: e["cc"].append(b["cc"]["value"])
-            y = re.match(r"-?\d+", b.get("date", {}).get("value", "")) if "date" in b else None
-            if y and (e["year"] is None or int(y[0]) < e["year"]): e["year"] = int(y[0])
+        wiki_rows(d, "mbid", got)
         raw.update(got)
         jsave("wikidata.json", raw)
         print(f"\r[wiki] {min(i + 150, len(todo))}/{len(todo)}", end="", flush=True)
     if not failed:
-        raw["_langs"] = langs
+        raw["_langs"], raw["_v"] = langs, WIKI_VERSION
         jsave("wikidata.json", raw)
     out = {}
     for m in ids:
@@ -498,6 +552,55 @@ def stage_wiki(artists):
     (ROOT / "data" / "cache" / "wikidata.json").write_text(json.dumps(out, ensure_ascii=False, indent=0, sort_keys=True) + "\n", encoding="utf-8")
     n = lambda l: sum(1 for v in out.values() if any(l in e["wiki"] for e in v))
     print(f"\n[wiki] {len(out)} éléments Wikidata ; articles : " + ", ".join(f"{l} {n(l)}" for l in langs))
+    wiki_by_title(artists, mb, out, langs)
+
+
+def wiki_by_title(artists, mb, by_mbid, langs):
+    """Artistes sans élément Wikidata relié par leur MBID (Mk.gee…) : recherche par titre exact d'article (nom, puis nom
+    suivi d'un suffixe d'homonymie : « (musician) », « (groupe) »…) en anglais, français et espagnol ; seuls les
+    personnes et groupes de musique comptent, puis name_match() départage. Cache data/cache/raw/wikidata_titles.json
+    ({titre@langue: [éléments]}, réponse définitive) ; résultat data/cache/wikidata-names.json : {artiste: élément}."""
+    raw = jload("wikidata_titles.json", {})
+    if raw.get("_v") != WIKI_TITLES_VERSION or set(langs) - set(raw.get("_langs", [])):
+        raw = {"_v": WIKI_TITLES_VERSION, "_langs": langs, "titles": {}, "items": {}}
+    ov = build.load_json(build.OVERRIDES, {})
+    todo_a = [a for a in artists.values() if not by_mbid.get((mb.get(a["id"]) or {}).get("mbid") or "")
+              and "wiki" not in ov.get(a["id"], {})]
+    keys = lambda a: [f"{a['name']}{s}@{l}" for l in WIKI_SUFFIXES for s in WIKI_SUFFIXES[l]]
+    todo = sorted({k for a in todo_a for k in keys(a)} - set(raw["titles"]))
+    print(f"[wiki] {len(todo_a)} artistes sans élément relié par MusicBrainz ; {len(todo)} titres à chercher")
+    lit = lambda k: '"%s"@%s' % (k.rsplit("@", 1)[0].replace("\\", "\\\\").replace('"', '\\"'), k.rsplit("@", 1)[1])
+    for i in range(0, len(todo), 200):
+        part = todo[i:i + 200]
+        d = sparql(WIKI_TITLES_SPARQL % " ".join(lit(k) for k in part))
+        if d is None:
+            continue
+        found = {k: [] for k in part}
+        for b in d["results"]["bindings"]:
+            k = f"{b['title']['value']}@{b['title']['xml:lang']}"
+            q = b["item"]["value"].rsplit("/", 1)[1]
+            if k in found and q not in found[k]: found[k].append(q)
+        raw["titles"].update(found)
+        jsave("wikidata_titles.json", raw)
+        print(f"\r[wiki] titres {min(i + 200, len(todo))}/{len(todo)}", end="", flush=True)
+    items = sorted({q for a in todo_a for k in keys(a) for q in raw["titles"].get(k, [])} - set(raw["items"]))
+    for i in range(0, len(items), 150):
+        part = items[i:i + 150]
+        d = sparql(WIKI_ITEMS_SPARQL % (" ".join(f"wd:{q}" for q in part), ", ".join(f'"{l}"' for l in langs)))
+        if d is None:
+            continue
+        got = {}
+        wiki_rows(d, "item", got)  # got[q][q]
+        raw["items"].update({q: got.get(q, {}).get(q, {"wiki": {}, "cc": [], "year": None, "sex": [], "human": False}) for q in part})
+        jsave("wikidata_titles.json", raw)
+    out = {}
+    for a in todo_a:
+        cand = {q: raw["items"][q] for k in keys(a) for q in raw["titles"].get(k, []) if q in raw["items"]}
+        m = name_match(a, cand, (mb.get(a["id"]) or {}).get("type") or a.get("seedType"))
+        if m:
+            out[a["id"]] = {"q": m[0], **m[1]}
+    (ROOT / "data" / "cache" / "wikidata-names.json").write_text(json.dumps(out, ensure_ascii=False, indent=0, sort_keys=True) + "\n", encoding="utf-8")
+    print(f"\n[wiki] {len(out)} artistes reliés par le titre de leur article")
 
 
 STAGES = {"mb": stage_mb, "mbrg": stage_mbrg, "export": stage_export, "mbdisc": stage_mbdisc, "wiki": stage_wiki}

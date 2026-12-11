@@ -150,8 +150,11 @@ citent par `@Artiste`, dans leur propre famille. Les anciennes directives `# MOV
     personne que MusicBrainz dit de genre masculin passe en `m` (`composition()` dans `build.py`), si son
     identification est sûre : un album des seeds retrouvé sur MusicBrainz, un identifiant imposé (`overrides.json`),
     ou, discographie jamais interrogée, le même pays dans les seeds et sur MusicBrainz (depuis la version 3 : une
-    discographie interrogée sans album retrouvé laisse l'artiste non vérifié, l'homonyme est possible). Un groupe
-    reste non vérifié tant que les seeds ne disent pas `m` ou `fx`.
+    discographie interrogée sans album retrouvé laisse l'artiste non vérifié, l'homonyme est possible). Une personne
+    encore non vérifiée prend `m` ou `f` d'après le sexe ou genre de son élément Wikidata (P21 : homme, femme, y
+    compris trans), si cet élément est sûr : relié par son identifiant MusicBrainz sûr ou par le pays des seeds, ou
+    trouvé par le titre de son article (voir « Sources »). Une autre valeur (non binaire, genderqueer…) est seulement
+    signalée dans `build-warnings.txt`. Un groupe reste non vérifié tant que les seeds ne disent pas `m` ou `fx`.
   Seuls comptent les membres officiels et durables : une choriste, une invitée ou une musicienne de tournée ne
   fait pas d'un groupe masculin un groupe mixte (Pink Floyd est `m`). Un collectif dont les membres changent
   souvent, avec des hommes et des femmes selon les albums, est `fx`.
@@ -191,7 +194,8 @@ depuis 2026-12 (l'historique reste dans git). Vagues successives :
 | `data/i18n/en.json` | Traduction anglaise des familles, sous-genres (nom et description), pays et noms de classements, par identifiant. Un sous-genre sans traduction s'affiche en français et est signalé dans `build-warnings.txt` |
 | `data/chart-years.json` | Années des albums classés que les sources ne donnent pas (clé `Artiste\|Titre`) |
 | `data/year-checks.json` | Écarts d'année seed / MusicBrainz déjà examinés (clé `Artiste\|Titre` : `seed`, `mb`, `note`) : plus signalés dans `build-warnings.txt` tant que ces deux années ne changent pas |
-| `data/cache/wikidata.json` | Articles Wikipédia par identifiant MusicBrainz, dans chaque langue du site (`enrich.py wiki`, Wikidata, CC0) : `{mbid: [{"q": élément, "wiki": {langue: titre}, "cc", "year"}]}`. Plusieurs éléments (erreur de Wikidata) : `build.py` garde celui dont l'année est celle de l'artiste à deux ans près. Lien de la fiche : article dans la langue choisie, sinon en anglais, sinon dans une autre langue du site |
+| `data/cache/wikidata.json` | Articles Wikipédia par identifiant MusicBrainz, dans chaque langue du site (`enrich.py wiki`, Wikidata, CC0) : `{mbid: [{"q": élément, "wiki": {langue: titre}, "cc", "year", "sex" (P21), "human"}]}`. Plusieurs éléments (erreur de Wikidata) : `build.py` garde celui dont l'année est celle de l'artiste à deux ans près. Lien de la fiche : article dans la langue choisie, sinon en anglais, sinon dans une autre langue du site |
+| `data/cache/wikidata-names.json` | Même chose, par identifiant d'artiste, pour les artistes qu'aucun élément ne relie par leur MBID (Mk.gee…) : élément trouvé par le titre exact d'un article en anglais, français ou espagnol (nom seul ou suivi d'un suffixe d'homonymie musical : « (musician) », « (groupe) »…), seulement une personne exerçant un métier de la musique ou un groupe, gardé s'il est le seul candidat, que son pays ou son année confirme la fiche (pays des seeds, naissance ou création avant le premier album), que sa nature concorde et qu'aucun de ses articles ne porte un suffixe étranger à la musique (`name_match()` dans `enrich.py` ; cache des recherches : `data/cache/raw/wikidata_titles.json`) |
 | `data/overrides.json` (facultatif) | Corrections par artiste : `{"identifiant-artiste": {"country": "FR", "comp": "f", "mbid": "…", "wiki": {"fr": "…"}, "note": "…"}}`. `wiki` impose les articles Wikipédia (`null` : aucun). `country` et `comp` (composition) priment sur les seeds ; `mbid` impose l'identifiant MusicBrainz (`null` : ne pas identifier), lu par `enrich.py` (relancer `enrich.py mb export` : `mb` va chercher un identifiant absent des résultats de recherche) ; `note` : la raison |
 | `data/chart-lists.json` | Classements utilisés, dans l'ordre d'affichage : `id`, `name` (nom complet, l'éditeur avant la virgule), `short` (libellé), `url` (page « À propos »), `size` (taille attendue par `charts.py`), `weight` (0,5 pour une liste de genre ou nationale ; 1 par défaut), `sales` (liste de ventes), `note` |
 | `data/chart-fixes.json` | Corrections des crédits des classements : `artist_aliases` (noms d'artistes des classements différents de ceux de la base), `album_artist`, `not_an_artist` (crédits de compilation), `notes` |

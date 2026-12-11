@@ -17,6 +17,33 @@ def http_error(code):
     return urllib.error.HTTPError("https://musicbrainz.org/x", code, "err", {}, io.BytesIO())
 
 
+class WikidataParTitre(unittest.TestCase):
+    """name_match() : élément Wikidata trouvé par le titre exact de l'article (artistes sans élément par leur MBID)."""
+    a = {"name": "Trace", "country": "GB", "albums": [{"y": 1997}]}
+
+    @staticmethod
+    def e(title, cc=(), year=None, human=True):
+        return {"wiki": {"en": title}, "cc": list(cc), "year": year, "sex": [], "human": human}
+
+    def test_un_seul_candidat_concordant(self):
+        m = enrich.name_match(self.a, {"Q1": self.e("Trace (musician)", ["GB"], 1970), "Q2": self.e("Trace (band)", ["NL"], 1974, False)})
+        self.assertEqual(m[0], "Q1")
+
+    def test_sans_pays_ni_annee_ecarte(self):
+        # sans pays ni année, rien ne rattache l'élément à la fiche, même au nom exact (homonyme : « Cheng Yi »)
+        self.assertIsNone(enrich.name_match(self.a, {"Q2": self.e("Trace (band)", human=False)}))
+        self.assertIsNone(enrich.name_match(self.a, {"Q3": self.e("Trace", human=False)}))
+
+    def test_suffixe_hors_musique_ecarte(self):
+        e = self.e("Trace", ["GB"], 1970); e["wiki"]["fr"] = "Trace (nageur)"
+        self.assertIsNone(enrich.name_match(self.a, {"Q1": e}))
+
+    def test_nature_et_annees(self):
+        self.assertIsNone(enrich.name_match(self.a, {"Q1": self.e("Trace", ["GB"], 1970)}, "Group"))  # personne / groupe
+        self.assertIsNone(enrich.name_match(self.a, {"Q1": self.e("Trace", ["GB"], 1900)}))  # né 97 ans avant l'album
+        self.assertIsNone(enrich.name_match(self.a, {"Q1": self.e("Trace", ["GB"], 1970), "Q4": self.e("Trace", ["GB"], 1975)}))
+
+
 class Requetes(unittest.TestCase):
     def setUp(self):
         os.environ["MB_GAP"] = "0"

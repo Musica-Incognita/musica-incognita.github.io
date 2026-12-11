@@ -51,7 +51,9 @@ Mettre ces documents à jour avec le code.
   compte comme un classement normal, par choix de l'utilisateur). Corrections des crédits : `data/chart-fixes.json`.
 - `scripts/enrich.py` : MusicBrainz (lent : limite de débit, beaucoup de 503 ; `MB_GAP`, `MB_SCOPE`). Étapes :
   `mb mbrg export mbdisc wiki` (`wiki` : articles Wikipédia des artistes par Wikidata, après `export`,
-  requêtes SPARQL en POST ; `data/cache/wikidata.json`, servis par langue dans `assets/i18n/<code>.js`). Un échec réseau lève `NetworkError` et n'est jamais mis en cache (seuls une réponse ou un
+  requêtes SPARQL en POST ; `data/cache/wikidata.json`, puis, pour les artistes sans élément relié par leur MBID,
+  recherche par titre exact d'article : `data/cache/wikidata-names.json` ; servis par langue dans `assets/i18n/<code>.js` ;
+  le sexe ou genre Wikidata complète une composition vide : `wiki_composition()` dans `build.py`). Un échec réseau lève `NetworkError` et n'est jamais mis en cache (seuls une réponse ou un
   404 le sont) ; `--retry-empty` redemande les entrées vides. Un homonyme mal choisi se corrige par `"mbid"`
   (identifiant imposé, ou `null`) dans `data/overrides.json` ; `[groupe]` / `[solo]` des seeds priment sur le type
   MusicBrainz. ListenBrainz n'est pas utilisé (jeton requis, choix de l'utilisateur) : ne pas le proposer. Le lancer en tâche de fond ; il est incrémental.
