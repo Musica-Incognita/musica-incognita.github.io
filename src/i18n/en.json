@@ -250,9 +250,12 @@
  "subgenre.core_discography_note": "One album per artist, to get into the scene.",
  "subgenre.neighbouring_subgenres": "Neighbouring subgenres",
  "subgenre.origins": "Origins",
- "subgenre.see_also": "See also",
- "subgenre.see_also_family": "In the {family} family: {list}",
+ "subgenre.other_in_family": "Other genres in the {family} family",
  "subgenre.shown_with_filters": "{shown}/{total} with the filters",
+ "subgenre.show_more_subgenres": {
+  "one": "Show more ({n} subgenre)",
+  "other": "Show more ({n} subgenres)"
+ },
  "table.album_to_start": "Album to start with",
  "table.also_in": "Also in",
  "table.none": "No artist matches the filters.",

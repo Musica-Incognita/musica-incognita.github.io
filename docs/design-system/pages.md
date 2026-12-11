@@ -42,7 +42,8 @@ Capture : [web-famille.png](captures/web-famille.png).
    (`ol.al.plain`) d'un album par artiste, pour tous les artistes du sous-genre (pas de tableau d'artistes : il
    répétait ces albums) ; puis `.al-s` : artiste (icône de composition), pays en dessous ;
    liens d'écoute centrés verticalement.
-4. « Voir aussi » : les autres sous-genres de la famille.
+4. « Autres genres de la famille X » (lien vers la famille) : les autres sous-genres de la famille en pastilles
+   (`ul.inl#famList`), repliées sur 3 lignes avec « Afficher plus (n sous-genres) » / « Réduire » (`foldRows`).
 
 Titres de section `h3.sec` alignés sur le fil d'Ariane (`--crumb-shift`), comme sur la fiche artiste ; contenu aligné
 sur le nom.

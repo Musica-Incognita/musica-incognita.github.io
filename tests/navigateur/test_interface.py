@@ -147,6 +147,22 @@ class Interface(PageTest):
         expect(p.locator("ol.al > li:visible")).to_have_count(4)
         expect(p.locator("#albMore")).to_have_count(0)
 
+    def test_genres_de_la_famille_replies_sur_trois_lignes(self):
+        # page de sous-genre : les autres genres de la famille en pastilles, repliés sur 3 lignes, dépliables et repliables
+        p = self.page
+        self.open("/subgenre/british-invasion/?lang=fr")
+        expect(p.get_by_role("heading", name="Autres genres de la famille Rock")).to_be_visible()
+        expect(p.get_by_text("Dans la famille")).to_have_count(0)
+        liste, bouton = p.locator("#famList"), p.locator("#famList + button.all")
+        total, visibles = liste.locator("li").count(), liste.locator("li:visible").count()
+        self.assertLessEqual(liste.evaluate("u => new Set([...u.children].filter(l => !l.hidden).map(l => l.offsetTop)).size"), 3)
+        self.assertLess(visibles, total)
+        expect(bouton).to_have_text(f"Afficher plus ({total - visibles} sous-genres)")
+        bouton.click()
+        expect(liste.locator("li:visible")).to_have_count(total)
+        bouton.click()
+        expect(liste.locator("li:visible")).to_have_count(visibles)
+
     def test_artistes_proches_replies_sur_trois_lignes(self):
         # liens éditoriaux et même scène dans une seule liste, repliée sur 3 lignes ; « Afficher plus » montre le reste
         p = self.page
