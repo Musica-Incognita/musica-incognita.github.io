@@ -84,8 +84,8 @@ classement) sont déclarées dans le `:root` de `src/style.css`. Aucun attribut 
 | `--fsl` / `--fsd` | Aplat (fond plein) sous texte, version claire / sombre |
 | `--tbl` | Base de la teinte de fond en thème clair |
 | `--on-fs` | Couleur du texte posé sur l'aplat : `--on-fc` (blanc) ou `--ink` (encre) |
-| `--fc` | `light-dark(--fcl, --fcd)` : titres de cartes, numéros d'albums, filets épais des bandeaux |
-| `--fs` | `light-dark(--fsl, --fsd)` : bandeau des cartes de famille, légende de l'infobox |
+| `--fc` | `light-dark(--fcl, --fcd)` : titres de cartes, numéros d'albums |
+| `--fs` | `light-dark(--fsl, --fsd)` : bandeau des cartes de famille, légende de l'infobox, filet des bandeaux de famille, sous-genre et artiste |
 | `--tint` | Fond teinté des bandeaux de famille, sous-genre et artiste (`.ph.fam`) : `--mix-tint` (11 %) de la couleur dans `--bg` ; cartes en sombre : `--mix-tile` (12 %) dans `--tile` |
 
 **Calcul des couleurs vives** (`vivid()`, `solid()`) :

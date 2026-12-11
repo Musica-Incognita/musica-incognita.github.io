@@ -208,10 +208,11 @@ Variantes :
 
 ### En-tête de page `.ph`
 - Créé automatiquement autour du fil d'Ariane, du `h2` et du sous-titre de chaque page (sauf l'accueil).
-- Pleine largeur (déborde de `--gutter`), marge intérieure `--s-6 --gutter`, filet bas `--bw-accent`.
+- Pleine largeur (déborde de `--gutter`), marge intérieure `--s-6 --gutter` (`--s-4` au-dessus du fil d'Ariane), filet bas `--bw-accent`.
 - Par défaut (classement, carte, à propos, API, recherche filtrée, 404) : comme le bandeau d'accueil, fond `--box` et
   filet multicolore `--rainbow`.
-- `.fam` (familles, sous-genres, artistes) : fond `--tint` et filet `--fc`, couleurs de la famille.
+- `.fam` (familles, sous-genres, artistes) : fond `--tint` et filet `--fs` (aplat de la famille, comme la légende de
+  l'infobox qu'il touche), couleurs de la famille.
 - Sans sous-titre (sous-genre, artiste), le nom n'a pas de marge basse : seule la marge intérieure le sépare du filet.
 
 ### Bandeau d'accueil `.hero`
@@ -262,8 +263,9 @@ Variantes :
   date, genres, famille.
 - Fiche artiste : l'infobox remplit une colonne `.art-info` (`--info-col-w`, 380 px) à droite de `.art-c` (albums,
   proches, même scène), du filet du bandeau au pied de page, collée au bord droit : fond `--box`, filet gauche `--line`,
-  sans bordure ni rayon, texte `--t-body`, légende `--t-lg`, cellules en `--s-3` / `--s-5`. Le pied de page la touche
-  (sans marge haute) et son filet va jusqu'au bord droit. Sur mobile : encadré pleine largeur au-dessus des albums
+  sans bordure ni rayon, texte `--t-body`, légende `--t-lg` centrée, cellules en `--s-3` / `--s-5`. Le tableau
+  remplit la colonne (ses lignes se partagent la hauteur, libellés et valeurs centrés verticalement) : la dernière
+  ligne se ferme sur le filet du pied de page, qui touche la colonne (sans marge haute) et va jusqu'au bord droit. Sur mobile : encadré pleine largeur au-dessus des albums
   (`order:-1`), en `--t-body`.
 
 ## Listes d'albums numérotées `ol.al`

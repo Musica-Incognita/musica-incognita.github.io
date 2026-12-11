@@ -334,10 +334,10 @@ aside label.chk:has(#fRanked){margin-top:var(--s-3)}
 .ph,.hero{margin:0 calc(-1 * var(--gutter)) var(--s-6);padding:var(--s-6) var(--gutter);border-bottom:var(--bw-accent) solid var(--fc)}
 /* bandeau de page : par défaut fond de l'accueil et filet multicolore ; familles, sous-genres et artistes (.fam) : teinte
    et filet de leur famille */
-.ph{background:var(--box);border-image:var(--rainbow) 1}
+.ph{padding-top:var(--s-4);background:var(--box);border-image:var(--rainbow) 1}  /* un peu moins haut au-dessus du fil d'Ariane */
 /* nom sans sous-titre (sous-genre, artiste) : pas de marge sous le titre, le bandeau garde sa marge intérieure */
 .ph>h2:last-child{margin-bottom:0}
-.ph.fam{background:var(--tint);border-image:none}
+.ph.fam{background:var(--tint);border-image:none;border-bottom-color:var(--fs)}  /* filet de l'aplat de la famille : même couleur que la légende de l'infobox */
 .hero{display:flex;flex-direction:column;align-items:stretch;gap:var(--s-5);padding-block:var(--hero-pad) var(--s-6);margin-bottom:var(--s-6);background:var(--box);border-image:var(--rainbow) 1;text-align:center}
 .hero h2{max-width:none;margin:0;font-size:var(--t-3xl);text-wrap:balance}
 .hero p{max-width:none;margin:0 0 var(--s-3);font-size:var(--t-lead);color:var(--mut);text-wrap:balance}
@@ -550,12 +550,12 @@ ol.al.plain li::before{content:none}
   main>div.w:has(>.art){display:flex;flex-direction:column}
   .art{flex:1;display:grid;grid-template-columns:minmax(0,1fr) var(--info-col-w);column-gap:var(--s-7);margin:calc(-1 * var(--s-6)) calc(-1 * var(--gutter)) 0 0}
   .art-c{padding:var(--s-6) 0 var(--s-9)}
-  .art-info{order:0;background:var(--box);border-left:var(--bw) solid var(--line)}
-  .art-info .infobox{float:none;width:100%;margin:0;border:0;border-radius:0;background:none}
-  .art-info .infobox caption{padding:var(--s-4) var(--s-5);border-radius:0;font-size:var(--t-lg)}
-  .art-info .infobox th{padding:var(--s-3) var(--s-2) var(--s-3) var(--s-5)}
+  /* le tableau remplit la colonne : ses lignes se partagent la hauteur, le filet du pied de page ferme la dernière */
+  .art-info{order:0;display:flex;flex-direction:column;background:var(--box);border-left:var(--bw) solid var(--line)}
+  .art-info .infobox{flex:1;float:none;width:100%;margin:0;border:0;border-radius:0;background:none}
+  .art-info .infobox caption{padding:var(--s-4) var(--s-5);border-radius:0;font-size:var(--t-lg);text-align:center}
+  .art-info .infobox th{padding:var(--s-3) var(--s-2) var(--s-3) var(--s-5);vertical-align:middle}
   .art-info .infobox td{padding:var(--s-3) var(--s-5) var(--s-3) var(--s-2)}
-  .art-info .infobox tr:last-child>*{border-bottom:var(--bw) solid var(--line)}
   /* pied collé à la colonne ; son filet va jusqu'au bord droit, signature centrée comme ailleurs */
   main:has(.art)>.foot{margin-top:0;margin-right:0;padding-right:var(--gutter)}
   .side-head{display:flex;flex:none;align-items:center;justify-content:space-between;margin:calc(-1 * var(--s-2)) calc(-1 * var(--s-3)) var(--s-3) 0}
