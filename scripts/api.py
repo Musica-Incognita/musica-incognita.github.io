@@ -87,7 +87,8 @@ def build_api(db, site_url):
             "id": s["id"], "name": sub_name(s["id"]), "url": page(f"g/{s['id']}"),
             "family": {"id": s["family"], "name": fam_name(s["family"]), "api": ref("families", s["family"])},
             "era": s.get("era"),
-            "description": {"fr": s.get("desc"), **{c: (t["subgenres"].get(s["id"], [None, None]) + [None])[1] for c, t in tr.items()}},
+            # traduction manquante : texte des seeds, comme pour les noms (multi)
+            "description": multi(s.get("desc"), lambda t, i=s["id"]: ((t["subgenres"].get(i) or []) + [None, None])[1]),
             "artists": [dict(art_short(art_by[i]), **({"album": art_by[i]["albums"][picks[i]]["t"]} if i in picks else {}))
                         for i in s["artists"]],
         }

@@ -8,7 +8,7 @@ adresse `?…` renvoie le même fichier), sans authentification. GitHub Pages r�
 `Access-Control-Allow-Origin: *` (appel possible depuis n'importe quel site) et un cache de 10 minutes. Mise à jour
 à chaque publication. Licence des données : CC BY 4.0, Musica Incognita (`LICENSE-DATA.md`).
 
-Clés en anglais ; noms et descriptions en `{"fr": …, "en": …}` (une clé par langue des données : une nouvelle langue du site s'y ajoute). Les champs `api` sont relatifs à `/api/`. `url` :
+Clés en anglais ; noms et descriptions en `{"fr": …, "en": …}` (une clé par langue des données : une nouvelle langue du site s'y ajoute ; texte non traduit : celui des seeds, en français). Les champs `api` sont relatifs à `/api/`. `url` :
 la page du site. Un changement de format incrémente `version` (`VERSION` dans `scripts/api.py`).
 
 | Adresse | Contenu |

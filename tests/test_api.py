@@ -55,5 +55,18 @@ class TestApi(unittest.TestCase):
         self.assertTrue(ranked and all(c.get("position") for x in ranked for c in x["charts"]))
 
 
+class TestTranslationFallback(unittest.TestCase):
+    def test_untranslated_description_falls_back_to_seeds(self):
+        # régression : une description de sous-genre non traduite valait null au lieu du texte des seeds
+        empty = {"families": {}, "subgenres": {}, "countries": {}, "charts": {}}
+        db = {"families": [{"id": "rock", "name": "Rock", "subs": ["x"]}],
+              "subgenres": [{"id": "x", "name": "X", "family": "rock", "era": "", "desc": "Texte des seeds.", "artists": []}],
+              "artists": [], "charts": {"lists": [], "albums": []}, "countries": {}, "alias": {}, "stats": {},
+              "i18n": {"en": empty}}
+        d = api.build_api(db, "https://example.org")["subgenres/x.json"]
+        self.assertEqual(d["description"], {"fr": "Texte des seeds.", "en": "Texte des seeds."})
+        self.assertEqual(d["name"], {"fr": "X", "en": "X"})
+
+
 if __name__ == "__main__":
     unittest.main()
