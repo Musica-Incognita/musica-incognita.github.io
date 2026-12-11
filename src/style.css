@@ -345,6 +345,7 @@ aside label.chk:has(#fRanked){margin-top:var(--s-3)}
 .ph>h2:last-child{margin-bottom:0}
 /* fil d'Ariane en retrait à gauche du titre : moitié de la marge latérale */
 .ph>.crumb{margin-left:var(--crumb-shift)}
+.ph>.filt{margin:0 0 var(--s-3) var(--crumb-shift)}  /* filtres actifs en tête du bandeau, alignés sur le fil d'Ariane */
 .ph.fam{margin-bottom:0;background:var(--tint);border-image:none;border-bottom:0}
 /* filet de la famille (familles, sous-genres, artistes), à l'aplat comme la légende de l'infobox : élément à part,
    collé sous l'en-tête quand on fait défiler (ordinateur) */

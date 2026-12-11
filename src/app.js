@@ -875,7 +875,8 @@ function render() {
   const w = $('#main .w'), h2 = w.querySelector(':scope>h2');
   // bandeau aux couleurs de l'accueil, sauf familles, sous-genres et artistes : couleur de leur famille (.fam)
   if (h2) { const ph = document.createElement('div'); ph.className = fam ? 'ph fam' : 'ph'; const cr = w.querySelector(':scope>.crumb'), su = h2.nextElementSibling;
-    h2.before(ph); [cr, h2, su && su.classList.contains('sub-t') ? su : null].filter(Boolean).forEach(e => ph.append(e));
+    // filtres actifs en tête du bandeau : comptés dans sa hauteur (--band-h), la fiche artiste tient dans l'écran
+    h2.before(ph); [w.querySelector(':scope>.filt'), cr, h2, su && su.classList.contains('sub-t') ? su : null].filter(Boolean).forEach(e => ph.append(e));
     if (fam) ph.after(Object.assign(document.createElement('div'), { className: 'ph-line' })); }
   w.querySelectorAll('table.wt').forEach(t => { const d = document.createElement('div'); d.className = 'tbl'; t.before(d); d.append(t); });
   document.querySelectorAll('.inline-ico:empty').forEach(e => e.innerHTML = ICO[e.className.match(/\bcomp-(f|fx|m|nb|u)\b/)[1]]);

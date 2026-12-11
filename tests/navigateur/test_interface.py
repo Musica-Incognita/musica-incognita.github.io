@@ -202,6 +202,14 @@ class Interface(PageTest):
         p.wait_for_timeout(300)
         self.assertLessEqual(page(), 0)
 
+    def test_fiche_artiste_filtree_sans_defilement_de_la_page(self):
+        # le bandeau « Filtres actifs » est dans le bandeau de la page, compté dans sa hauteur : pas de défilement global
+        p = self.page
+        self.open("/artist/the-beatles/?country=GB&comp=m&lang=fr")
+        p.wait_for_function("document.getElementById('dyn').textContent !== ''")
+        expect(p.locator("#main .ph > .filt")).to_contain_text("Filtres actifs")
+        self.assertLessEqual(self.js("document.documentElement.scrollHeight - innerHeight"), 0)
+
     def test_pays_le_plus_long_sur_une_ligne(self):
         # « República Democrática del Congo », le plus long nom de pays, tient sur la ligne réservée à l'origine
         self.open("/artist/papa-wemba/?lang=es")
