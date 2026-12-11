@@ -42,6 +42,17 @@ class Recherche(PageTest):
         expect(p.locator("#q")).to_have_value("")
         expect(p.locator("#sugg")).not_to_have_class(re.compile(r"\bopen\b"))
 
+    def test_ponctuation_espaces_et_majuscules_facultatifs(self):
+        # « dr dre » trouve « Dr. Dre » : ni la ponctuation, ni les espaces, ni les majuscules, ni les accents ne comptent
+        p = self.page
+        self.open("/?lang=fr")
+        for saisie, href in (("dr dre", "/artist/dr-dre/"), ("DRDRE", "/artist/dr-dre/"), ("ac dc", "/artist/ac-dc/"),
+                             ("clin d oeil", "/artist/jazz-liberatorz/"), ("motorhead", "/artist/motorhead/"),
+                             ("simon and garfunkel", "/artist/simon-garfunkel/")):
+            with self.subTest(saisie=saisie):
+                p.fill("#q", saisie)
+                expect(p.locator(f'#sugg a[href="{href}"]').first).to_be_visible()
+
     def test_echap_ferme_et_vide(self):
         q = self.page.locator("#q")
         self.open("/?lang=fr")

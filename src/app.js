@@ -136,6 +136,10 @@ const famVars = c => { const { h, tone, light } = typeof c === 'number' ? { h: c
   document.head.append(st); })();
 const setFam = (el, id) => { if (id) el.dataset.fam = id; else delete el.dataset.fam; };
 const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+// clé de la recherche globale : sans accents, majuscules, espaces ni ponctuation (« dr dre » trouve « Dr. Dre »,
+// « ac dc » « AC/DC », « clin d oeil » « Clin d'Œil ») ; « & » vaut « and » ; lettres de tous les alphabets gardées
+const searchKey = s => norm(s).replace(/œ/g, 'oe').replace(/æ/g, 'ae').replace(/ß/g, 'ss').replace(/&/g, 'and')
+  .replace(/[^\p{L}\p{N}]/gu, '');
 const flag = c => c && c.length === 2 && /^[A-Z]{2}$/.test(c) && c !== 'XW' ? String.fromCodePoint(...[...c].map(x => 127397 + x.charCodeAt(0))) : '';
 const country = c => PACK.data.countries[c] || DB.countries[c] || c;
 // drapeaux : emoji dessinés par la police intégrée « Twemoji Country Flags » (variable --flag), pour qu'ils s'affichent
@@ -932,10 +936,10 @@ $('#close').onclick = $('#ov').onclick = () => drawer(false, true);
 // ---------- recherche ----------
 const IDX = [];
 function buildIdx() { IDX.length = 0;
-DB.artists.forEach(a => { IDX.push({ k: norm(a.name), h: '#/artist/' + a.id, l: `${esc(a.name)} <span class="meta">· ${esc(S[a.subs[0]].name)}</span>` });
-  a.albums.forEach(x => IDX.push({ k: norm(x.t), h: '#/artist/' + a.id, l: `${esc(x.t)} <span class="meta">· ${T('search.album_by', { artist: esc(a.name) })}</span>`, w: 1 })); });
-DB.subgenres.forEach(s => IDX.push({ k: norm(s.name), h: '#/subgenre/' + s.id, l: `<b>${esc(s.name)}</b> <span class="meta">· ${T('search.subgenre')} (${esc(F[s.family].name)})</span>`, w: -1 }));
-DB.families.forEach(f => IDX.push({ k: norm(f.name), h: '#/family/' + f.id, l: `<b>${esc(f.name)}</b> <span class="meta">· ${T('search.family')}</span>`, w: -2 })); }
+DB.artists.forEach(a => { IDX.push({ k: searchKey(a.name), h: '#/artist/' + a.id, l: `${esc(a.name)} <span class="meta">· ${esc(S[a.subs[0]].name)}</span>` });
+  a.albums.forEach(x => IDX.push({ k: searchKey(x.t), h: '#/artist/' + a.id, l: `${esc(x.t)} <span class="meta">· ${T('search.album_by', { artist: esc(a.name) })}</span>`, w: 1 })); });
+DB.subgenres.forEach(s => IDX.push({ k: searchKey(s.name), h: '#/subgenre/' + s.id, l: `<b>${esc(s.name)}</b> <span class="meta">· ${T('search.subgenre')} (${esc(F[s.family].name)})</span>`, w: -1 }));
+DB.families.forEach(f => IDX.push({ k: searchKey(f.name), h: '#/family/' + f.id, l: `<b>${esc(f.name)}</b> <span class="meta">· ${T('search.family')}</span>`, w: -2 })); }
 buildIdx();
 // changement de langue : pas de rechargement, la page est recalculée
 // changement de langue : son fichier chargé (une fois), puis la page retraduite sans rechargement
@@ -977,7 +981,7 @@ darkMq.addEventListener('change', paintTheme);
 paintTheme();
 let sel = 0;
 $('#q').addEventListener('input', e => {
-  const q = norm(e.target.value.trim());
+  const q = searchKey(e.target.value);
   if (q.length < 2) { closeSugg(); return; }
   const r = IDX.map(x => ({ x, i: x.k.indexOf(q) })).filter(o => o.i >= 0)
     .sort((a, b) => (a.i === 0 ? 0 : 1) - (b.i === 0 ? 0 : 1) || (a.x.w || 0) - (b.x.w || 0) || a.x.k.length - b.x.k.length).slice(0, 12);
