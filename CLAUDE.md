@@ -117,6 +117,8 @@ ne pas oublier :
 - Numéro de version x.y.z dans le menu « Paramètres » (`#setver`), calculé par `site_version()`
   dans `build.py` (`stats.version`) : x.y = dernier tag git `vX.Y.0` (v1.0.0 = passage sur GitHub Pages), z = commits
   depuis ce tag. Nouvelle fonctionnalité notable : tag annoté `vX.(Y+1).0` sur son commit, poussé (`git push origin <tag>`).
+  À chaque version majeure ou mineure (x ou y change, pas z) : refaire les captures de `docs/design-system/captures/` et
+  `docs/screenshots/home-en.png` (mêmes pages, tailles et thèmes ; liste dans `docs/design-system/README.md`).
 - Icônes de composition en SVG (`ICO`), pas en caractères Unicode (alignement).
 - Drapeaux : emoji de pays dessinés par la police `src/static/assets/fonts/TwemojiCountryFlags.woff2` (Twemoji, CC BY 4.0, crédit
   dans un commentaire HTML et le README, pas dans le pied de page), chargée par le `@font-face` de `src/style.css`

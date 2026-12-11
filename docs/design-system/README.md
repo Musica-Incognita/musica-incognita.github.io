@@ -18,7 +18,7 @@ Ce dossier décrit le design system du site. Il est né d'un état des lieux (d�
 | [mobile.md](mobile.md) | Différences sur mobile (800 px de large ou moins) |
 | [Catalogue](https://musica-incognita.github.io/docs/design-system/catalogue.html) | Catalogue visuel : tous les composants dans toutes les tailles (xs à xl) et variantes (généré par `scripts/catalogue.py` lors de la construction ; mise en page : `catalogue.css`) |
 | [constats.md](constats.md) | Écarts relevés pendant l'état des lieux et corrections apportées |
-| [captures/](captures/) | Captures de référence, web et mobile, thèmes clair et sombre |
+| [captures/](captures/) | Captures de référence, web et mobile, thèmes clair et sombre, refaites à chaque version majeure ou mineure (voir ci-dessous) |
 
 ## En bref
 
@@ -43,3 +43,21 @@ Ce dossier décrit le design system du site. Il est né d'un état des lieux (d�
 | Logo | `src/static/assets/logo.svg` (un seul logo pour les deux thèmes) et ses icônes PNG/ICO, générés par `scripts/logo.py` et `scripts/icons.py` |
 | Police des drapeaux | `src/static/assets/fonts/TwemojiCountryFlags.woff2` |
 | Fichiers servis | dossier `_site/` construit par `scripts/build.py` (pages, `assets/app.css`, `app.js`, `db.js`, copie de `src/static/`) et publié par GitHub Actions |
+
+## Captures
+
+Refaites à chaque version majeure ou mineure (2.5 → 2.6, 2.x → 3.0), pas à chaque version de build (2.5.1 → 2.5.2),
+sur le site servi en local (`python3 scripts/make.py serve`), en français sauf la capture du README (anglais), sans
+défilement :
+
+| Fichier | Adresse | Taille | Thème |
+|---|---|---|---|
+| `web-accueil.png`, `web-accueil-sombre.png` | `/` | 1400 × 1100 | clair, sombre |
+| `web-famille.png` | `/f/rock/` | 1400 × 1100 | clair |
+| `web-sous-genre.png` | `/g/british-invasion/` | 1400 × 1100 | clair |
+| `web-artiste.png`, `web-artiste-sombre.png` | `/a/the-beatles/` | 1400 × 1000 | clair, sombre |
+| `web-filtres.png` | `/?country=FR&dec=1970` | 1400 × 1000 | clair |
+| `web-classement.png` | `/classements/` | 1400 × 1000 | clair |
+| `mobile-accueil.png`, `mobile-sous-genre.png`, `mobile-artiste.png`, `mobile-classement.png` | mêmes pages | 400 × 1000 | clair |
+| `mobile-tiroir-filtres.png` | `/`, bouton Filtres ouvert | 400 × 1000 | clair |
+| `docs/screenshots/home-en.png` (README) | `/?lang=en` | 1400 × 1100 | clair |
