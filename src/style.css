@@ -378,6 +378,8 @@ table.wt{width:100%;margin:var(--s-2) 0 var(--s-4);border-collapse:collapse;font
 table.wt th{padding:var(--s-2) var(--row-p,var(--s-3));border-bottom:var(--bw) solid var(--line);font:var(--fw-semibold) var(--t-sm) var(--txt);color:var(--mut);text-align:left}
 table.wt td{padding:var(--row-p,var(--s-3));border-bottom:var(--bw) solid var(--line);text-align:left;vertical-align:top}
 table.wt tr:hover td{background:var(--row-hover)}
+/* tableau en fin de page (sous-genres d'une famille…) : pas de trait sous la dernière ligne, le filet du pied de page suit */
+main>div.w>.tbl:last-child table.wt tr:last-child>td{border-bottom:0}
 table.wt td.n{width:1%;color:var(--mut);text-align:right;font-variant-numeric:tabular-nums}
 table.wt td.t{font-weight:var(--fw-semibold)}
 /* tableaux d'artistes et de sous-genres (.tall) : lignes d'au moins deux lignes de texte, contenu centré verticalement */
