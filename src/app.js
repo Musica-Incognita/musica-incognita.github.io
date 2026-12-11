@@ -164,9 +164,9 @@ const fixLinks = root => root.querySelectorAll('a[href^="#/"]').forEach(a => a.s
 
 // ---------- filtres ----------
 // pays et décennies : sélection multiple, combinée en OU à l'intérieur du filtre
-// composition : codes des seeds (f, fx, m, nb), u = non vérifiée (vide dans les seeds) ; mêmes codes dans l'adresse (sex=)
+// composition : codes des seeds (f, fx, m, nb), u = non vérifiée (vide dans les seeds) ; mêmes codes dans l'adresse (comp=)
 const COMPS = ['f', 'fx', 'm', 'nb', 'u'];
-const st = { country: [], sex: [], dec: [], sty: [], canon: '' };
+const st = { country: [], comp: [], decade: [], subgenre: [], ranked: '' };  // noms des paramètres de l'adresse
 // page du classement agrégé, par centaines (0 : rangs 1 à 100), gardée dans l'adresse (?page=2 pour la deuxième)
 let chartPage = 0;
 // lus dans l'URL au chargement et à chaque Précédent / Suivant (chaque entrée d'historique garde ses filtres)
@@ -175,10 +175,10 @@ function readFilters() {
   for (const k in st) { const v = u.get(k) || ''; st[k] = Array.isArray(st[k]) ? (v ? v.split(',') : []) : v; }
   // seules les valeurs connues sont gardées (lien ancien, faute de frappe, lien forgé)
   st.country = st.country.filter(c => Object.hasOwn(DB.countries, c));
-  st.sex = st.sex.filter(k => COMPS.includes(k));
-  st.dec = st.dec.filter(d => /^(0|1[0-9]{2}0|20[0-9]0)$/.test(d));
-  st.sty = st.sty.filter(x => x in S);
-  st.canon = st.canon ? '1' : '';
+  st.comp = st.comp.filter(k => COMPS.includes(k));
+  st.decade = st.decade.filter(d => /^(0|1[0-9]{2}0|20[0-9]0)$/.test(d));
+  st.subgenre = st.subgenre.filter(x => x in S);
+  st.ranked = st.ranked ? '1' : '';
   chartPage = Math.max(0, (parseInt(u.get('page'), 10) || 1) - 1);
 }
 readFilters();
@@ -187,57 +187,57 @@ function saveUrl() {
   const u = new URLSearchParams(); if (new URLSearchParams(location.search).has('lang')) u.set('lang', LANG);
   for (const k in st) { const v = Array.isArray(st[k]) ? st[k].join(',') : st[k]; if (v) u.set(k, v); }
   if (chartPage && route().startsWith('#/ranking')) u.set('page', chartPage + 1);
-  // virgules gardées telles quelles (sex=f,fx plutôt que sex=f%2Cfx) : liens partagés lisibles
+  // virgules gardées telles quelles (comp=f,fx plutôt que comp=f%2Cfx) : liens partagés lisibles
   const q = u.toString().replace(/%2C/g, ','); try { history.replaceState(null, '', location.pathname + (q ? '?' + q : '') + location.hash); } catch (e) { /* cadre isolé : l'URL ne peut pas être modifiée */ }
 }
 function pass(a, ignore) {
   if (st.country.length && ignore !== 'country' && !st.country.includes(a.country)) return false;
-  if (st.sty.length && ignore !== 'sty' && !a.subs.some(x => st.sty.includes(x))) return false;
-  if (st.sex.length && ignore !== 'sex' && !st.sex.includes(compOf(a))) return false;
-  if ((st.canon || st.dec.length) && !a.albums.some(x => albumOk(x, ignore))) return false;
+  if (st.subgenre.length && ignore !== 'subgenre' && !a.subs.some(x => st.subgenre.includes(x))) return false;
+  if (st.comp.length && ignore !== 'comp' && !st.comp.includes(compOf(a))) return false;
+  if ((st.ranked || st.decade.length) && !a.albums.some(x => albumOk(x, ignore))) return false;
   return true;
 }
-const anyFilter = () => st.country.length || st.sex.length || st.dec.length || st.sty.length || st.canon;
+const anyFilter = () => st.country.length || st.comp.length || st.decade.length || st.subgenre.length || st.ranked;
 // critères qui portent sur les albums : album classé, décennie de sortie
 // décennies ; les œuvres d'avant 1900 (musique classique) sont regroupées sous « 0 », affiché « Avant 1900 »
 const decOf = x => !x.y ? '' : x.y < 1900 ? '0' : String(Math.floor(x.y / 10) * 10);
 const decName = d => d === '0' ? T('filters.before_1900') : T('filters.decade', { d });
-const albumOk = (x, ignore) => (!st.canon || x.c) && (!st.dec.length || ignore === 'dec' || st.dec.includes(decOf(x)));
-const albumFilter = () => st.canon || st.dec.length;
-const decTxt = () => T('filters.albums_from', { decades: orList(st.dec.map(decName)) });
+const albumOk = (x, ignore) => (!st.ranked || x.c) && (!st.decade.length || ignore === 'decade' || st.decade.includes(decOf(x)));
+const albumFilter = () => st.ranked || st.decade.length;
+const decTxt = () => T('filters.albums_from', { decades: orList(st.decade.map(decName)) });
 // styles : familles et sous-genres cochés, combinés en OU ; une famille cochée = tous ses sous-genres
-const styTxt = () => { const fams = DB.families.filter(f => f.subs.every(x => st.sty.includes(x)));
-  const rest = st.sty.filter(x => !fams.some(f => f.subs.includes(x)));
+const styTxt = () => { const fams = DB.families.filter(f => f.subs.every(x => st.subgenre.includes(x)));
+  const rest = st.subgenre.filter(x => !fams.some(f => f.subs.includes(x)));
   return orList(fams.map(f => f.name).concat(rest.map(x => S[x].name))); };
 function tree() {
   const cur = route().match(/^#\/g\/(.+)/)?.[1];
   const curFam = cur ? S[cur]?.family : (route().match(/^#\/f\/(.+)/)?.[1]);
   const open = new Set([...document.querySelectorAll('#tree details[open]')].map(d => d.dataset.f));
-  const ok = DB.artists.filter(a => pass(a, 'sty'));
+  const ok = DB.artists.filter(a => pass(a, 'subgenre'));
   $('#tree').innerHTML = DB.families.map(f => {
-    const n = id => S[id].artists.filter(x => pass(A[x], 'sty')).length;
+    const n = id => S[id].artists.filter(x => pass(A[x], 'subgenre')).length;
     const tot = ok.filter(a => a.fam.includes(f.id)).length;
-    const sel = f.subs.filter(x => st.sty.includes(x)).length;
+    const sel = f.subs.filter(x => st.subgenre.includes(x)).length;
     return `<details data-f="${f.id}" ${f.id === curFam || open.has(f.id) || (sel && sel < f.subs.length) ? 'open' : ''} class="${tot ? '' : 'dim'}"><summary><input type="checkbox" data-fam="${f.id}" ${sel === f.subs.length ? 'checked' : ''} ${sel && sel < f.subs.length ? 'data-mixed="1"' : ''} aria-label="${esc(f.name)}"> <a href="#/family/${f.id}">${esc(f.name)}</a> <span>${tot}</span></summary>` +
-      f.subs.map(id => { const k = n(id); return `<label class="s ${id === cur ? 'cur' : ''} ${k ? '' : 'dim'}"><input type="checkbox" data-sub="${id}" ${st.sty.includes(id) ? 'checked' : ''}> <a href="#/subgenre/${id}">${esc(S[id].name)}</a><span>${k}</span></label>`; }).join('') + '</details>';
+      f.subs.map(id => { const k = n(id); return `<label class="s ${id === cur ? 'cur' : ''} ${k ? '' : 'dim'}"><input type="checkbox" data-sub="${id}" ${st.subgenre.includes(id) ? 'checked' : ''}> <a href="#/subgenre/${id}">${esc(S[id].name)}</a><span>${k}</span></label>`; }).join('') + '</details>';
   }).join('');
   $('#tree').querySelectorAll('input[data-mixed]').forEach(i => i.indeterminate = true);
 }
 $('#tree').addEventListener('change', e => { const i = e.target;
-  if (i.dataset.sub) st.sty = i.checked ? st.sty.concat(i.dataset.sub) : st.sty.filter(x => x !== i.dataset.sub);
-  if (i.dataset.fam) { const subs = F[i.dataset.fam].subs; st.sty = st.sty.filter(x => !subs.includes(x)); if (i.checked) st.sty = st.sty.concat(subs); }
+  if (i.dataset.sub) st.subgenre = i.checked ? st.subgenre.concat(i.dataset.sub) : st.subgenre.filter(x => x !== i.dataset.sub);
+  if (i.dataset.fam) { const subs = F[i.dataset.fam].subs; st.subgenre = st.subgenre.filter(x => !subs.includes(x)); if (i.checked) st.subgenre = st.subgenre.concat(subs); }
   resetLimits(); render(); });
 function fillSelects() {
   const cnt = (key, fn) => { const m = {}; DB.artists.filter(a => pass(a, key)).forEach(a => fn(a).forEach(k => m[k] = (m[k] || 0) + 1)); return m; };
   const cc = cnt('country', a => [a.country]);
   multi('#msCountry', 'country', Object.keys(DB.countries).sort((x, y) => country(x).localeCompare(country(y), LANG)), cc, country, flagOf);
-  const dc = cnt('dec', a => [...new Set(a.albums.filter(x => x.y && albumOk(x, 'dec')).map(decOf))]);
-  multi('#msDec', 'dec', Object.keys(dc).concat(st.dec).filter((v, i, l) => l.indexOf(v) === i).sort(), dc, d => { const t = decName(d); return t[0].toUpperCase() + t.slice(1); });
-  const sc = cnt('sex', a => [compOf(a)]);
-  document.querySelectorAll('#fSex input').forEach(i => { i.checked = st.sex.includes(i.value); i.parentNode.querySelector('.cnt').textContent = sc[i.value] || 0; });
-  $('#fCanon').checked = !!st.canon;
+  const dc = cnt('decade', a => [...new Set(a.albums.filter(x => x.y && albumOk(x, 'decade')).map(decOf))]);
+  multi('#msDec', 'decade', Object.keys(dc).concat(st.decade).filter((v, i, l) => l.indexOf(v) === i).sort(), dc, d => { const t = decName(d); return t[0].toUpperCase() + t.slice(1); });
+  const sc = cnt('comp', a => [compOf(a)]);
+  document.querySelectorAll('#fSex input').forEach(i => { i.checked = st.comp.includes(i.value); i.parentNode.querySelector('.cnt').textContent = sc[i.value] || 0; });
+  $('#fCanon').checked = !!st.ranked;
   // sections repliables : nombre de choix actifs à côté du titre, visible même repliée
-  $('#foldSex .fold-n').textContent = st.sex.length || ''; $('#foldSty .fold-n').textContent = st.sty.length || '';
+  $('#foldSex .fold-n').textContent = st.comp.length || ''; $('#foldSty .fold-n').textContent = st.subgenre.length || '';
 }
 // liste déroulante avec recherche et cases à cocher
 function multi(sel, key, values, counts, label, pre = () => '') {
@@ -680,18 +680,18 @@ const resetLimits = () => { resultLimit = 300; chartPage = 0; };
 function results() {
   const list = DB.artists.filter(a => pass(a));
   const parts = [];
-  if (st.sty.length) parts.push(styTxt());
-  if (st.sex.length) parts.push(orList(st.sex.map(compName)));
+  if (st.subgenre.length) parts.push(styTxt());
+  if (st.comp.length) parts.push(orList(st.comp.map(compName)));
   if (st.country.length) parts.push(orList(st.country.map(country)));
-  if (st.dec.length) parts.push(decTxt());
-  if (st.canon) parts.push(T('results.ranked'));  // suivi de l'étoile (HTML) dans le sous-titre
+  if (st.decade.length) parts.push(decTxt());
+  if (st.ranked) parts.push(T('results.ranked'));  // suivi de l'étoile (HTML) dans le sous-titre
   const bySub = {};
   list.forEach(a => a.subs.forEach(s => (bySub[s] = bySub[s] || new Set()).add(a.id)));
   // sous-genres affichés jusqu'à environ resultLimit artistes, puis bouton pour la suite : un filtre large reste rapide
   const subs = DB.subgenres.filter(s => bySub[s.id]); let n = 0, k = 0;
   while (k < subs.length && n < resultLimit) n += bySub[subs[k++].id].size;
   const rest = subs.slice(k).reduce((m, s) => m + bySub[s.id].size, 0);
-  return `<h2>${T('common.filtered_search')}</h2><div class="sub-t">${esc(parts.join(' · '))}${st.canon ? ` <span class="star">${ICO_STAR}</span>` : ''} - ${nArt(list.length)}</div>
+  return `<h2>${T('common.filtered_search')}</h2><div class="sub-t">${esc(parts.join(' · '))}${st.ranked ? ` <span class="star">${ICO_STAR}</span>` : ''} - ${nArt(list.length)}</div>
    ${list.length ? '' : `<p class="empty">${T('results.none')}</p>`}
    ${subs.slice(0, k).map(s => `<div class="fres" data-fam="${s.family}"><h3>${sLink(s.id)} <small>· ${esc(F[s.family].name)}</small></h3>
      ${artistTable(s.artists.filter(id => bySub[s.id].has(id)).map(id => A[id]), s.id)}</div>`).join('')}
@@ -813,11 +813,11 @@ function render() {
   else if (h === '#/') html = home();
   else html = notFound();  // route inconnue (en ligne, une adresse inconnue n'a pas de page : 404.html)
   const fl = [];
-  if (st.sty.length) fl.push(T('filters.banner_styles', { v: esc(styTxt()) }));
+  if (st.subgenre.length) fl.push(T('filters.banner_styles', { v: esc(styTxt()) }));
   if (st.country.length) fl.push(T('filters.banner_countries', { n: st.country.length, v: esc(orList(st.country.map(country))) }));
-  if (st.sex.length) fl.push(T('filters.banner_composition', { v: orList(st.sex.map(k => compName(k) + ' ' + `<span class="sx">${ICO[k]}</span>`)) }));
-  if (st.dec.length) fl.push(esc(decTxt()));
-  if (st.canon) fl.push(`${T('filters.banner_ranked')} <span class="star">${ICO_STAR}</span>`);
+  if (st.comp.length) fl.push(T('filters.banner_composition', { v: orList(st.comp.map(k => compName(k) + ' ' + `<span class="sx">${ICO[k]}</span>`)) }));
+  if (st.decade.length) fl.push(esc(decTxt()));
+  if (st.ranked) fl.push(`${T('filters.banner_ranked')} <span class="star">${ICO_STAR}</span>`);
   const banner = fl.length ? `<div class="filt">${T('filters.active')} - ${fl.join(' · ')} · <a href="#" id="clearf">${T('filters.clear')}</a></div>` : '';
   const fam = kind === 'a' && A[key] ? S[A[key].subs[0]].family : kind === 'g' && S[key] ? S[key].family
     : kind === 'f' && F[key] ? key : null;
@@ -854,7 +854,7 @@ function render() {
   // libellés des colonnes, affichés devant chaque cellule quand les tableaux passent en fiches (mobile)
   document.querySelectorAll('#main table.wt').forEach(t => { if (t.rows[1]?.cells[0]?.dataset.l !== undefined) return; const hd = [...t.rows[0].cells].map(c => c.textContent);
     [...t.rows].slice(1).forEach(r => [...r.cells].forEach((c, i) => c.dataset.l = hd[i] || '')); });
-  const nf = st.country.length + st.dec.length + st.sex.length + st.sty.length + (st.canon ? 1 : 0);
+  const nf = st.country.length + st.decade.length + st.comp.length + st.subgenre.length + (st.ranked ? 1 : 0);
   $('#menu .badge').textContent = nf || '';
   $('#menu').setAttribute('aria-label', T('common.filters') + (nf ? ` (${nf})` : ''));
   const rm = $('#resMore'); if (rm) rm.onclick = () => { const y = window.scrollY; resultLimit += 300; render(); window.scrollTo(0, y); };
@@ -871,12 +871,12 @@ function render() {
   const c = $('#clearf'); if (c) c.onclick = e => { e.preventDefault(); $('#reset').click(); };
 }
 function onFilter() {
-  st.sex = [...document.querySelectorAll('#fSex input:checked')].map(i => i.value); st.canon = $('#fCanon').checked ? '1' : '';
+  st.comp = [...document.querySelectorAll('#fSex input:checked')].map(i => i.value); st.ranked = $('#fCanon').checked ? '1' : '';
   resetLimits(); render();
 }
 ['#fCanon'].forEach(s => $(s).addEventListener('change', onFilter));
 document.querySelectorAll('#fSex input').forEach(i => i.addEventListener('change', onFilter));
-const resetFilters = () => { st.country = []; st.dec = []; st.sex = []; st.sty = []; st.canon = ''; resetLimits(); };
+const resetFilters = () => { st.country = []; st.decade = []; st.comp = []; st.subgenre = []; st.ranked = ''; resetLimits(); };
 $('#brand').onclick = e => { e.preventDefault(); resetFilters();
   if (route() !== '#/') go('#/'); else render(); };
 $('#reset').onclick = () => { resetFilters(); render(); };

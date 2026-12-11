@@ -40,7 +40,7 @@ ALLOWED = {"0", "1", "-1", "1fr", "100%", "50%", "-50%", "1%", "-105%", "4"}
 ALLOWED_PROPS = {"grid-area", "unicode-range"}
 
 DOM_ROUTES = ["/?lang=fr", "/family/rock/?lang=en", "/subgenre/british-invasion/?lang=fr", "/artist/the-beatles/?lang=fr",
-              "/ranking/?lang=en", "/?lang=fr&country=FR&dec=1970", "/artist/goldie/?lang=fr&sty=jungle",
+              "/ranking/?lang=en", "/?lang=fr&country=FR&decade=1970", "/artist/goldie/?lang=fr&subgenre=jungle",
               "/about/?lang=en", "/api/?lang=fr"]
 SHOTS = [("1400,1000", "", "/artist/the-beatles/?lang=fr"), ("1400,1000", "", "/?lang=fr"),
          ("1400,1000", "--force-dark-mode", "/?lang=fr"), ("1400,1000", "--force-dark-mode", "/subgenre/british-invasion/?lang=fr"),
@@ -51,10 +51,10 @@ SHOTS = [("1400,1000", "", "/artist/the-beatles/?lang=fr"), ("1400,1000", "", "/
 # sans erreur JavaScript, et aucune valeur de l'URL ne doit arriver telle quelle dans la page. Une adresse inconnue
 # reçoit 404.html du serveur ; un « # » dans l'adresse est ignoré.
 XSS = "<img src=x onerror=document.title='XSS'>"
-ROBUST_ROUTES = ["/?sty=inconnu", "/?sex=q&country=ZZ&canon=x", "/ranking/?dec=1975,abc", f"/?dec={XSS}",
-                 f"/?country={XSS}&sty={XSS}", "/artist/inconnu/", "/subgenre/inconnu/", "/family/inconnu/", "/artist/%E0/", "/inconnu/",
-                 "/?lang=en&sty=jungle&dec=1990&sex=f,fx", "/#/a/the-beatles", "/artist/constructor/", "/family/__proto__/",
-                 "/?sty=constructor&country=toString"]
+ROBUST_ROUTES = ["/?subgenre=inconnu", "/?comp=q&country=ZZ&ranked=x", "/ranking/?decade=1975,abc", f"/?decade={XSS}",
+                 f"/?country={XSS}&subgenre={XSS}", "/artist/inconnu/", "/subgenre/inconnu/", "/family/inconnu/", "/artist/%E0/", "/inconnu/",
+                 "/?lang=en&subgenre=jungle&decade=1990&comp=f,fx", "/#/a/the-beatles", "/artist/constructor/", "/family/__proto__/",
+                 "/?subgenre=constructor&country=toString"]
 CHROME = ["chromium", "--headless=new", "--disable-gpu", "--no-sandbox", "--hide-scrollbars"]
 
 

@@ -86,7 +86,7 @@ ne pas oublier :
   `#/ranking`, `#/map`, `#/about`, `#/api` (`route()`), et écrit ses liens ainsi. L'adresse visible est un vrai chemin
   (`/artist/<artiste>/`) : `fixLinks()` réécrit les liens, `go()` navigue par l'historique sans recharger. Les anciennes
   adresses ne sont pas redirigées (version 3 : ni alias, ni liens en `#/…`, ni `?fem=1`). Toujours naviguer avec `go()`, jamais `location.hash`.
-  Filtres dans la query string (`country`, `sex`, `dec`, `sty` = sous-genres, `canon`), relus par `readFilters()` au
+  Filtres dans la query string (`country`, `comp`, `decade`, `subgenre`, `ranked` : noms anglais, mêmes clés que `st` ; version 3), relus par `readFilters()` au
   chargement et à chaque Précédent / Suivant ; `?lang=` y reste s'il était présent (`saveUrl()`). Composition : codes des seeds partout (`f`, `fx`, `m`, `nb`, `u` = non vérifiée ;
   champ `comp`), en mots dans l'API.
 - Une couleur fixe par famille (`FAM_COLOR` : teinte oklch, ou ton noir/marron/bordeaux/olive/pétrole/ardoise/beige, gamme par colonne de l’accueil) reprise sur ses pages ; mode sombre via `light-dark()`. `--fc` pour le

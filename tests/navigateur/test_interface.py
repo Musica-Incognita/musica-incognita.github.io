@@ -148,7 +148,7 @@ class Interface(PageTest):
 
     def test_au_hasard_sans_les_filtres(self):
         p = self.page
-        self.open("/?lang=fr&sex=f")
+        self.open("/?lang=fr&comp=f")
         self.mark()
         p.click("#rnd")
         expect(p).to_have_url(re.compile(r"/artist/[^/?]+/\?lang=fr$"))
@@ -157,7 +157,7 @@ class Interface(PageTest):
 
     def test_titre_du_site_ramene_a_l_accueil_sans_filtres(self):
         p = self.page
-        self.open("/artist/the-beatles/?lang=fr&canon=1")
+        self.open("/artist/the-beatles/?lang=fr&ranked=1")
         p.click("#brand")
         expect(p).to_have_url(re.compile(r"/\?lang=fr$"))
         expect(p.locator("#main .hero")).to_be_visible()
@@ -182,7 +182,7 @@ class Interface(PageTest):
     def test_titres_d_onglet(self):
         for path, title in (("/?lang=fr", "Musica Incognita"), ("/ranking/?lang=fr", "Classement des albums - Musica Incognita"),
                             ("/about/?lang=fr", "À propos - Musica Incognita"), ("/api/?lang=en", "API - Musica Incognita"),
-                            ("/family/rock/?lang=en", "Rock - Musica Incognita"), ("/?lang=en&sex=nb", "Filtered search - Musica Incognita")):
+                            ("/family/rock/?lang=en", "Rock - Musica Incognita"), ("/?lang=en&comp=nb", "Filtered search - Musica Incognita")):
             with self.subTest(path=path):
                 self.open(path)
                 expect(self.page).to_have_title(title)

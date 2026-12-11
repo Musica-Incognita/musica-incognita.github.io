@@ -137,7 +137,7 @@ citent par `@Artiste`, dans leur propre famille. Les anciennes directives `# MOV
 
 ## Conventions
 
-- **Composition** (champ `comp` ; mêmes codes dans le filtre de l'adresse, `sex=f,fx`, avec `u` pour « non vérifiée ») :
+- **Composition** (champ `comp` ; mêmes codes dans le filtre de l'adresse, `comp=f,fx`, avec `u` pour « non vérifiée ») :
   - `f` : femme, ou groupe exclusivement féminin ;
   - `fx` : groupe mixte comptant au moins une femme parmi ses membres permanents ;
   - `nb` : personne non binaire, seulement sur déclaration publique claire de l'artiste ; dans le doute, ne rien
