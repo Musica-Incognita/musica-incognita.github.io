@@ -190,9 +190,17 @@ class Interface(PageTest):
         p.wait_for_function("document.getElementById('dyn').textContent !== ''")
         self.assertLessEqual(page(), 0)
         self.assertLessEqual(zone(), 0)
+        titre = lambda: p.locator(".art-s h3").nth(1).bounding_box()["y"]
+        avant = titre()
+        p.locator("#simList + button.all").click()  # les artistes s'affichent dessous, le titre ne remonte pas
+        self.assertEqual(titre(), avant)
+        p.locator("#simList + button.all").click()
         p.locator("#albMore").click()
         self.assertLessEqual(page(), 0)
         self.assertGreater(zone(), 0)
+        p.set_viewport_size({"width": 1280, "height": 720})  # écran bas : l'infobox se resserre, la page ne défile pas
+        p.wait_for_timeout(300)
+        self.assertLessEqual(page(), 0)
 
     def test_informations_generales_identiques_entre_artistes(self):
         # 7 lignes toujours présentes, de même hauteur quels que soient les champs connus ; absents : mention grise

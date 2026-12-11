@@ -77,8 +77,9 @@
   --control-h:var(--ctl-h-md);--control-h-lg:var(--ctl-h-lg);--icon:var(--icon-md);--logo-size:56px;--t-brand:30px;--check:var(--check-md);
   --header-h:80px;--side-w:260px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--info-col-w:380px;--v-lines:1;
   /* infobox de la fiche artiste (ordinateur) : part de hauteur d'une ligne de texte réservée : bloc (écran moins
-     en-tête, bandeau, pied) moins la légende et les 6 filets, en 10 parts (4 lignes à 1 ligne, 3 à 2 lignes) */
-  --info-unit:calc((var(--viewport-h) - var(--header-h) - var(--band-h) - var(--foot-h) - 2 * var(--s-4) - var(--t-lg) * var(--lh-snug) - 6 * var(--bw)) / 10);--band-h:0px;--foot-h:0px;--crumb-shift:calc(var(--gutter) / -2);--set-w:288px;--rk-pos-w:30em;--rk-pos-lines:3;--wt-lines:2;--rk-bleed:calc(var(--gutter) / -2);--gutter:clamp(16px,3vw,40px);
+     en-tête, bandeau, pied) moins la légende, en 10 parts (4 lignes à 1 ligne, 3 à 2 lignes ; la hauteur d'une case
+     compte son filet) */
+  --info-unit:calc((var(--viewport-h) - var(--header-h) - var(--band-h) - var(--foot-h) - 2 * var(--s-4) - var(--t-lg) * var(--lh-snug)) / 10);--band-h:0px;--foot-h:0px;--crumb-shift:calc(var(--gutter) / -2);--set-w:288px;--rk-pos-w:30em;--rk-pos-lines:3;--wt-lines:2;--rk-bleed:calc(var(--gutter) / -2);--gutter:clamp(16px,3vw,40px);
   --search-w:720px;--col-min:340px;--text-w:72ch;--label-w:40%;--menu-h:280px;--sugg-h:60vh;--drawer-w:min(330px,86vw);
   --hero-pad:clamp(var(--s-6),3.5vw,var(--s-9));--chev:6px;--chev-gap:5px;--chev-bw:1.6px;--chev-rot:45deg;--clip-lines:2;--inline-ico-shift:-.14em;--star-shift:-.22em;--inline-ico-size:1em;--viewport-h:100vh;
   --dur:.2s;--dur-side:.3s;--ease-side:cubic-bezier(.2,.7,.2,1);
@@ -285,6 +286,7 @@ button.pill{font-family:inherit;cursor:pointer}
 ul.inl{display:flex;flex-wrap:wrap;gap:var(--s-2);margin:var(--s-1) 0 var(--s-3);padding:0;list-style:none}
 ul.inl li{background:var(--box);color:var(--fg)}
 ul.inl small{color:var(--mut)}
+.pg-main :is(ul.inl,ol.al):has(+ .all){margin-bottom:0}  /* « Afficher plus » près de la liste qu'il déplie */
 ul.inl li[hidden]{display:none}  /* repliée (« Afficher plus ») : display des pastilles l'emporterait sur [hidden] */
 .ms .sel>span{padding-right:var(--s-1);border-color:var(--fg);background:var(--fg);color:var(--bg)}
 .ms .sel b{margin-left:var(--s-1);padding:0 var(--s-1);font-weight:var(--fw-regular);opacity:var(--o-soft);cursor:pointer}
@@ -296,7 +298,7 @@ main{display:flex;flex-direction:column;min-width:0;padding:0 0 var(--s-5);backg
 /* contenu étiré : le pied de page (hors de .w) reste en bas d'une page courte */
 main>div.w{flex:1;padding:0 var(--gutter)}
 /* même marge sous le pied (padding de main) qu'entre son filet et la signature (--s-5) */
-main>.foot{margin-inline:var(--gutter)}
+main>.foot{margin-inline:0;padding-inline:var(--gutter)}  /* filet sur toute la largeur de la page, à droite des filtres */
 .tbl{overflow-x:auto}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(var(--col-min),1fr));gap:var(--s-4);align-items:start}
 .cols>.col{display:flex;flex-direction:column;gap:var(--s-4);min-width:0}
@@ -424,12 +426,12 @@ table.rk .eq{display:block;font:var(--fw-regular) var(--t-xs) var(--txt);color:v
 .pg-info .infobox th{padding:var(--s-3) var(--s-2) var(--s-3) var(--s-5);vertical-align:middle}
 .pg-info .infobox td{padding:var(--s-3) var(--s-5) var(--s-3) var(--s-2)}
 .pg-info .infobox td[colspan]{padding-left:var(--s-5)}
-/* fiche artiste : hauteur de ligne fixe, la même pour tous les artistes : --v-lines lignes de texte réservées (tr.l1,
-   tr.l2) plus une marge, ou sa part du bloc sur ordinateur (--info-unit) ; sans marge haute ni basse fixe, le texte
-   centré verticalement : une valeur ou un libellé sur 2 lignes réduit l'espace autour, jamais la hauteur. Le tableau
-   n'est pas étiré (l'étirement se répartirait selon le contenu) */
+/* fiche artiste : hauteur de ligne fixe, la même pour tous les artistes : sa part du bloc sur ordinateur
+   (--info-unit), au moins ses --v-lines lignes de texte (tr.l1, tr.l2) ; sans marge haute ni basse, le texte centré
+   verticalement : une valeur sur 2 lignes ou un écran bas réduisent l'espace autour, jamais la hauteur d'une ligne
+   d'un artiste à l'autre, et la page ne défile pas. Le tableau n'est pas étiré (l'étirement suivrait le contenu) */
 .pg-info .infobox:has(tr[class^="l"]){flex:none}
-.pg-info .infobox tr[class^="l"]>*{height:max(var(--v-lines) * var(--lh-body) * var(--t-body) + var(--s-6),var(--v-lines) * var(--info-unit));padding-block:0;vertical-align:middle}
+.pg-info .infobox tr[class^="l"]>*{height:max(var(--v-lines) * var(--lh-body) * var(--t-body),var(--v-lines) * var(--info-unit));padding-block:0;vertical-align:middle}
 .pg-info .infobox .v{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:var(--v-lines);overflow:hidden}
 .pg-info .infobox tr.l2{--v-lines:2}
 .infobox .na{color:var(--mut)}
@@ -563,7 +565,7 @@ ol.al.plain li::before{content:none}
   main>div.w:has(.art-s)>.ph>h2{text-align:center}
   .pg:has(.art-s) .infobox caption{position:absolute;width:var(--bw);height:var(--bw);overflow:hidden;clip-path:inset(50%);white-space:nowrap}
   .art-s ol.al li{font-size:var(--t-lead)}
-  .pg-info{--info-unit:0px}  /* mobile : lignes à leur hauteur réservée, sans étirement */
+  .pg-info .infobox tr[class^="l"]>*{height:calc(var(--v-lines) * var(--lh-body) * var(--t-body) + var(--s-6))}  /* mobile : lignes de texte réservées et marge */
   .art-s ol.al i,.art-s ol.al li::before{font-size:var(--t-md)}
   .cols{grid-template-columns:minmax(0,1fr)}
   table.wt,table.wt tbody{display:block}
@@ -602,8 +604,10 @@ ol.al.plain li::before{content:none}
      page et défile seule (barre à elle) quand on déplie une liste ; élargie à gauche du retrait des titres, que le
      défilement couperait sinon */
   .pg-main:has(>.art-s){display:flex;flex-direction:column;margin-left:var(--crumb-shift);padding:var(--s-6) var(--s-6) var(--s-5) calc(-1 * var(--crumb-shift));height:calc(var(--viewport-h) - var(--header-h) - var(--band-h) - var(--foot-h));overflow-y:auto}
-  .art-s{flex:1 1 0}
-  .art-s>h3{margin-top:0}  /* titres en haut de leur moitié : « Artistes proches » au milieu de la zone */
+  /* chaque section garde au moins sa moitié et ne grandit que vers le bas : « Artistes proches » reste au milieu de la
+     zone quand on déplie ses artistes (la zone défile) ; titres en haut de leur moitié */
+  .art-s{flex:none;min-height:50%}
+  .art-s>h3{margin-top:0}
   .ph-line{position:sticky;top:var(--header-h);z-index:var(--z-sticky)}
   /* bloc collant sous l'en-tête et le filet : au moins le haut de l'écran moins l'en-tête, le bandeau et le pied de page
      (--band-h, --foot-h : mesurés par src/app.js), plus si son contenu l'exige (jamais de barre de défilement) ; ses
@@ -611,7 +615,7 @@ ol.al.plain li::before{content:none}
   .pg-info{order:0;margin:0}
   .pg-box{position:sticky;top:calc(var(--header-h) + var(--bw-accent));min-height:calc(var(--viewport-h) - var(--header-h) - var(--band-h) - var(--foot-h));border-left:var(--bw) solid var(--line)}
   /* pied collé à la colonne : son filet recouvre le trait gris du bloc et va jusqu'au bord droit, signature centrée */
-  main:has(.pg)>.foot{margin-top:calc(-1 * var(--bw));margin-right:0;padding-right:var(--gutter)}
+  main:has(.pg)>.foot{margin-top:calc(-1 * var(--bw))}
   /* en-tête « Filtres » et bouton de repli remontés et fixes quand les filtres défilent (fond pour masquer ce qui passe dessous) */
   aside{padding-top:0}
   .side-head{position:sticky;top:0;z-index:var(--z-sticky);display:flex;flex:none;align-items:center;justify-content:space-between;margin:0 calc(-1 * var(--s-3)) var(--s-1) 0;padding:var(--s-1) 0 var(--s-2);background:var(--page)}

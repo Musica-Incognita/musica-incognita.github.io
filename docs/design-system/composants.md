@@ -277,7 +277,7 @@ Variantes :
     droit, filet gauche `--line`. Le bloc est collant sous l'en-tête et le filet de famille, d'au moins la hauteur de
     l'écran moins l'en-tête, le bandeau et le pied de page (`--band-h`, `--foot-h` : mesurés par `src/app.js`, écrits
     en tokens de `:root` dans la feuille `#dyn`) ; dessous, la colonne reste blanche. Sans défilement, le filet du
-    pied de page (remonté de `--bw`) recouvre le trait gris du bloc et va jusqu'au bord droit.
+    pied de page (remonté de `--bw`) recouvre le trait gris du bloc.
   - Mobile : pleine largeur, collé au filet du bandeau, au-dessus du contenu.
 - Fiche artiste : 7 lignes toujours présentes (Wikipédia, origine, type, composition, naissance / actif depuis,
   genres, famille), de même hauteur pour tous les artistes : `tr.l1` (origine, type, composition, année) réserve 1 ligne de
@@ -285,7 +285,8 @@ Variantes :
   centrée verticalement comme le libellé, sans marge haute ni basse fixe :
   une valeur sur 2 lignes réduit l'espace autour d'elle, jamais la hauteur de la ligne (le tableau n'est pas étiré). Valeur absente : mention grise `.na` (« Pas d’article Wikipédia », « Non
   renseigné »). Sur ordinateur, les lignes se partagent la hauteur du bloc en 10 parts (`--info-unit`), sans
-  descendre sous leur hauteur réservée.
+  descendre sous leurs lignes de texte : sur un écran bas, l'espace autour du texte disparaît, la page ne défile pas.
+  Mobile : lignes de texte réservées plus `--s-6`.
 
 ## Listes d'albums numérotées `ol.al`
 - Une ligne par album, filet bas `--line`, retrait gauche `--s-7`.

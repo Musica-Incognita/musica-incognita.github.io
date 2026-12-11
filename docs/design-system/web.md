@@ -24,6 +24,7 @@
   (« Filtres » et bouton de repli, sans marge haute) reste fixe quand elle défile ; « Réinitialiser les filtres » est
   séparé du reste par l'espacement seul (pas de filet).
 - `main` : fond `--bg`, filet gauche `--line`, marge basse `--s-5` (comme au-dessus de la signature du pied de page). Contenu dans `.w` avec des marges `--gutter`.
+  Le filet du pied de page va de la colonne des filtres au bord droit de l'écran (marges `--gutter` intérieures).
 
 ## En-tête
 - Une ligne de `--header-h` (80 px), collante, fond `--bg`, filet bas `--line`, marges `0 --s-6`, écart `--s-3`.
