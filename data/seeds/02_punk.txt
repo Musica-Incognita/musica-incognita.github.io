@@ -153,6 +153,7 @@ Rancid | US | m | ...And Out Come the Wolves (1995); Let's Go (1994)
 Pennywise | US | m | About Time (1995); Full Circle (1997)
 Descendents | US | m | Milo Goes to College (1982); Everything Sucks (1996)
 Lagwagon | US | m | Hoss (1995); Trashed (1994)
+Me First and the Gimme Gimmes | US | m | Have a Ball (1997) [groupe] > NOFX, Lagwagon, Foo Fighters
 
 ## Melodic hardcore | melodic-hardcore | 1995-2008 | La vitesse du hardcore avec des mélodies et des refrains à chanter en chœur.
 Lifetime | US | m | Hello Bastards (1995); Jersey's Best Dancers (1997)
@@ -174,6 +175,8 @@ Jimmy Eat World | US | m | Bleed American (2001); Clarity (1999)
 Weezer | US | m | Weezer (Blue Album) (1994); Pinkerton (1996); Weezer (Green Album) (2001)
 Joyce Manor | US | m | * groupe
 The Muffs | US | fx | The Muffs (1993); Blonder and Blonder (1995)
+Angels & Airwaves | US | m | We Don't Need to Whisper (2006) [groupe] > Blink-182
++44 | US | m | When Your Heart Stops Beating (2006) [groupe] > Blink-182
 
 ## Folk punk & punk celtique | folk-punk-celtic-punk | 1983-2025 | Guitares acoustiques, accordéons, banjos et cornemuses joués avec l'énergie du punk.
 Violent Femmes
@@ -371,6 +374,7 @@ Pierce the Veil | US | m | * groupe
 Letlive | US | m | * groupe
 Circle Takes the Square | US | fx | As the Roots Undo (2004)
 Petrol Girls | GB | fx | Talk of Violence (2016); Baby (2022)
+Ataxia | US | m | Automatic Writing (2004) [groupe] > Red Hot Chili Peppers, Fugazi
 
 ## Emo (midwest & 90s) | emo-midwest-90s | 1985-2002 | Post-hardcore émotif, guitares en arpèges, cris et confessions.
 Rites of Spring | US | m | Rites of Spring (1985)

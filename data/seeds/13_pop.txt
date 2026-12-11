@@ -66,6 +66,7 @@ Harry Nilsson | US | | Nilsson Schmilsson (1971); Harry (1969); The Point! (1971
 Van Dyke Parks | US | | Song Cycle (1968)
 The Mamas & the Papas | US | fx | If You Can Believe Your Eyes and Ears (1966); The Mamas & the Papas (1966)
 Burt Bacharach | US | | Reach Out (1967)
+The Last Shadow Puppets | GB | m | The Age of the Understatement (2008) [groupe] > Arctic Monkeys
 Brian Wilson | US |  | * solo
 
 ## Pop psychédélique | psychedelic-pop | 1968-2007 | Mélodies pop, effets de studio et rêveries colorées, des années 60 à leurs héritiers.
@@ -126,6 +127,7 @@ Bonnie Tyler | GB | f | Faster Than the Speed of Night (1983)
 Olivia Newton-John | AU | f | Physical (1981)
 Irene Cara | US | f | What a Feelin' (1983)
 Scandal | US | fx | Warrior (1984)
+The Power Station | GB | m | The Power Station (1985) [groupe] > Duran Duran, Chic
 
 ## Synth-pop | synth-pop | 1979-1990 | La pop jouée aux synthés et boîtes à rythmes, de Sheffield à Basildon.
 @Kraftwerk : The Man-Machine
@@ -185,6 +187,8 @@ U.S. Girls | CA | f | * solo
 Planningtorock | GB | nb | W (2011); All Love's Legal (2014); Powerhouse (2018)
 Jacob Collier | GB | | In My Room (2016); Djesse Vol. 1 (2018); Djesse Vol. 3 (2020)
 Zola Jesus | US | f | Stridulum II (2010); Conatus (2011)
+The Good, the Bad & the Queen | GB | m | The Good, the Bad & the Queen (2007) [groupe] > Blur, Gorillaz, The Clash, The Verve, Tony Allen
+FFS | GB | m | FFS (2015) [groupe] > Franz Ferdinand, Sparks
 
 ## New age & musiques celtiques | new-age-celtic-music | 1973-2000 | Nappes, harpes, chœurs éthérés : Enya, Mike Oldfield et le grand public planant.
 @Dead Can Dance
@@ -266,6 +270,8 @@ Alannah Myles | CA | f | Alannah Myles (1989)
 Eva Cassidy | US | f | Songbird (1998); Live at Blues Alley (1996)
 Mary Lambert | US | f | Heart on My Sleeve (2014)
 Indigo Girls | US | f | Indigo Girls (1989); Rites of Passage (1992)
+Traveling Wilburys | US | m | Traveling Wilburys Vol. 1 (1988); Traveling Wilburys Vol. 3 (1990) [groupe] > The Beatles, George Harrison, Bob Dylan, Tom Petty and the Heartbreakers, Roy Orbison
+SuperHeavy | GB | fx | SuperHeavy (2011) [groupe] > The Rolling Stones, Eurythmics, Damian Marley, A. R. Rahman
 
 ## Twee pop & C86 | twee-pop-c86 | 1986-1995 | Guitares claires, voix fragiles et naïveté assumée : l'indie pop des fanzines et des labels Sarah et K.
 @Heavenly
@@ -332,6 +338,7 @@ Charlotte Adigery & Bolis Pupul | BE | fx | Topical Dancer (2022)
 Shura | GB | f | Nothing's Real (2016)
 The Japanese House | GB | f | Good at Falling (2019)
 Tami T | SE | f | High Pitched and Moist (2019)
+Atoms for Peace | GB | m | Amok (2013) [groupe] > Radiohead, Red Hot Chili Peppers, Beck
 Róisín Murphy | IE | f | * solo
 Chromeo | CA | | * groupe
 
@@ -406,6 +413,7 @@ Girls Aloud | GB | f | Tangled Up (2007); Chemistry (2005)
 Hayley Kiyoko | US | f | Expectations (2018)
 Rina Sawayama | GB | f | Sawayama (2020)
 Jennifer Lopez | US | f | J.Lo (2001); On the 6 (1999)
+LSD | US | fx | Labrinth, Sia & Diplo Present... LSD (2019) [groupe] > Sia, Diplo, Major Lazer
 Clean Bandit | GB | | * groupe
 
 ## Hyperpop & PC Music | hyperpop-pc-music | 2014-2025 | Pop numérique exagérée, voix pitchées, maximalisme queer.
@@ -650,6 +658,7 @@ Shinee | KR | m | The Misconceptions of Us (2013, compil); Odd (2015)
 Aespa | KR | f | Armageddon (2024); Savage (2021, EP)
 Le Sserafim | KR | f | Easy (2024, EP); Unforgiven (2023)
 Stray Kids | KR | m | Noeasy (2021); 5-Star (2023)
+SuperM | KR | m | Super One (2020) [groupe] > SHINee
 
 ## Mandopop & cantopop | mandopop-cantopop | 1975-2025 | Les grandes voix de Hong Kong, Taïwan et Chine.
 Teresa Teng | TW | f | Light Exquisite Feeling (1983)

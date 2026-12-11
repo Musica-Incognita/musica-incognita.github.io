@@ -62,6 +62,7 @@ Molly Tuttle | US | f | Crooked Tree (2022); When You're Ready (2019)
 Rhonda Vincent | US | f | All American Bluegrass Girl (2006)
 Sierra Hull | US | f | Weighted Mind (2016)
 Béla Fleck | US | | Drive (1988); Throw Down Your Heart (2009); My Bluegrass Heart (2021)
+Muleskinner | US | m | Muleskinner (1973) [groupe] > The Byrds, Bill Monroe
 Nitty Gritty Dirt Band | US | | * groupe
 Dierks Bentley | US | | * solo
 
@@ -113,6 +114,7 @@ David Allan Coe | US | | Penitentiary Blues (1970)
 Townes Van Zandt | US | | Live at the Old Quarter, Houston, Texas (1977, live); Townes Van Zandt (1969); Our Mother the Mountain (1969)
 Guy Clark | US | | Old No. 1 (1975)
 Bobby Bare | US | | Lullabys, Legends and Lies (1973)
+The Highwaymen | US | m | Highwayman (1985) [groupe] > Johnny Cash, Willie Nelson, Waylon Jennings, Kris Kristofferson
 Mickey Newbury | US |  | * solo
 Johnny Paycheck | US | | * solo
 Sammi Smith | US | f | * solo
@@ -266,7 +268,7 @@ Dolores Keane | IE | f | Dolores Keane (1988)
 The Byrds | US | m | Mr. Tambourine Man (1965); The Notorious Byrd Brothers (1968); Sweetheart of the Rodeo (1968)
 Simon & Garfunkel | US | m | Bridge over Troubled Water (1970); Bookends (1968); Parsley, Sage, Rosemary and Thyme (1966)
 Buffalo Springfield | US | m | Buffalo Springfield Again (1967); Buffalo Springfield (1966)
-Crosby, Stills, Nash & Young | US | m | Déjà Vu (1970); Crosby, Stills & Nash (1969)
+Crosby, Stills, Nash & Young | US | m | Déjà Vu (1970); Crosby, Stills & Nash (1969) > The Byrds, Buffalo Springfield, The Hollies, Neil Young
 Fairport Convention | GB | fx | Liege & Lief (1969); Unhalfbricking (1969); What We Did on Our Holidays (1969)
 The Turtles | US | m | Happy Together (1967)
 Linda Ronstadt | US | f | Heart Like a Wheel (1974); Simple Dreams (1977); Canciones de mi padre (1987)
@@ -364,6 +366,7 @@ Mumford & Sons | GB | m | Sigh No More (2009); Babel (2012); Wilder Mind (2015)
 Sarah Jarosz | US | f | Undercurrent (2016); World on the Ground (2020)
 Nina Nastasia | US | f | Dogs (2000); Run to Ruin (2003)
 Rae Spoon | CA | nb | superioryouareinferior (2008); My Prairie Home (2013)
+Monsters of Folk | US | m | Monsters of Folk (2009) [groupe] > Bright Eyes, My Morning Jacket
 
 ## Chamber folk | chamber-folk | 2005-2013 | Le folk intime enrichi de cordes, de harpe et de piano.
 @Joanna Newsom

@@ -120,9 +120,11 @@ Krisiun | BR | m | Black Force Domain (1995)
 @Pantera
 Exhorder | US | m | Slaughter in the Vatican (1990)
 Prong | US | m | Cleansing (1994)
-Down | US | m | NOLA (1995)
+Down | US | m | NOLA (1995) > Pantera, Crowbar, Eyehategod
 Soulfly | BR | m | Soulfly (1998)
 DevilDriver | US | m | The Fury of Our Maker's Hand (2005)
+Nailbomb | GB | m | Point Blank (1994) [groupe] > Sepultura, Fear Factory, Dead Kennedys
+Hellyeah | US | m | Hellyeah (2007) [groupe] > Pantera
 
 ## Death metal | death-metal | 1987-1995 | Growls, blast beats, riffs chromatiques : Floride, Suède, Angleterre.
 Death | US | m | Symbolic (1995); Human (1991); Scream Bloody Gore (1987)
@@ -148,6 +150,7 @@ Wrust | BW | m | Soulless Machine (2007)
 Vader | PL | m | De Profundis (1995)
 Septicflesh | GR | m | Communion (2008)
 Dead Congregation | GR | m | Promulgation of the Fall (2014)
+Sinsaenum | FR | m | Echoes of the Tortured (2016) [groupe] > DragonForce, Slipknot, Mayhem
 
 ## Death metal mélodique | melodic-death-metal | 1993-2010 | Le death de Göteborg et de Finlande : riffs harmonisés à la Iron Maiden sur chant growlé.
 Amorphis | FI | m | Tales from the Thousand Lakes (1994); Queen of Time (2018) [groupe]
@@ -229,6 +232,7 @@ Batushka | PL | m | Litourgiya (2015)
 Master's Hammer | CZ | m | Ritual (1991)
 Tormentor (HU) | HU | m | Anno Domini (1989)
 Rotting Christ | GR | m | Non Serviam (1994)
+I | NO | m | Between Two Worlds (2006) [groupe] > Immortal, Gorgoroth, Enslaved
 
 ## Black metal mélodique | melodic-black-metal | 1993-1998 | Le black metal suédois : mélodies de guitares tranchantes, atmosphère froide et épique.
 Necrophobic | SE | m | The Nocturnal Silence (1993)
@@ -332,7 +336,7 @@ Orange Goblin | GB | m | * groupe
 Stoned Jesus | UA | m | Seven Thunders Roar (2012); Harvest (2015)
 Naxatras | GR | m | Naxatras (2015)
 Villagers of Ioannina City | GR | m | Age of Aquarius (2019)
-Them Crooked Vultures | US | m | Them Crooked Vultures (2009) > Queens of the Stone Age, Foo Fighters
+Them Crooked Vultures | US | m | Them Crooked Vultures (2009) > Queens of the Stone Age, Foo Fighters, Led Zeppelin, Nirvana, Kyuss
 
 ## Sludge metal | sludge-metal | 1987-2012 | Doom + hardcore : lent, boueux, hurlé. Louisiane, Géorgie.
 Melvins | US | fx | Houdini (1993); Bullhead (1991); Stoner Witch (1994)
@@ -346,6 +350,7 @@ Neurosis | US | m | Through Silver in Blood (1996); Times of Grace (1999); Enemy
 Thou | US | fx | Heathen (2014); Magus (2018)
 Mares of Thrace | CA | f | The Pilgrimage (2012)
 Rwake | US | fx | Voices of Omens (2007)
+Superjoint Ritual | US | m | Use Once and Destroy (2002) [groupe] > Pantera, Eyehategod, Down
 
 ## Death-doom & funeral doom | death-doom-funeral-doom | 1990-2015 | Le doom ralenti jusqu'à l'immobilité, growls caverneux et mélancolie funèbre.
 @My Dying Bride
@@ -360,6 +365,7 @@ Mournful Congregation | AU | m | The Monad of Creation (2005)
 Swallow the Sun | FI | m | Ghosts of Loss (2005)
 Ahab | DE | m | The Call of the Wretched Sea (2006)
 Esoteric | GB | m | The Maniacal Vale (2008)
+Vallenfyre | GB | m | A Fragile King (2011) [groupe] > Paradise Lost, My Dying Bride, At the Gates
 
 ## Drone metal | drone-metal | 1993-2015 | Riffs tenus à l'infini, volume extrême, sans batterie ou presque : le metal réduit à la vibration.
 @Boris
@@ -383,6 +389,7 @@ Oathbreaker | BE | fx | Rheia (2016)
 Year of No Light | FR | m | Ausserwelt (2010); Nord (2006)
 Obscure Sphinx | PL | fx | Void Mother (2013)
 Svalbard | GB | fx | When I Die, Will I Get Better? (2020)
+Palms | US | m | Palms (2013) [groupe] > Isis, Deftones
 
 ## Metalcore & mathcore | metalcore-mathcore | 1997-2010 | Hardcore et metal fusionnés : breakdowns, chaos rythmique.
 Converge | US | m | Jane Doe (2001); You Fail Me (2004); Axe to Fall (2009)
@@ -425,8 +432,10 @@ Faith No More
 @Living Colour
 @Helmet
 Primus | US | m | Sailing the Seas of Cheese (1991)
-A Perfect Circle | US | fx | Mer de Noms (2000)
+A Perfect Circle | US | fx | Mer de Noms (2000) > Tool, Nine Inch Nails, Marilyn Manson
 Volbeat | DK | m | Guitar Gangsters & Cadillac Blood (2008); Beyond Hell/Above Heaven (2010)
+Scars on Broadway | US | m | Scars on Broadway (2008) [groupe] > System of a Down
+Tomahawk | US | m | Tomahawk (2001); Mit Gas (2003) [groupe] > Faith No More, The Jesus Lizard, Helmet, Melvins, Fantômas
 
 ## Nu metal & rap metal | nu-metal-rap-metal | 1994-2003 | Riffs downtuned, groove hip-hop, MTV.
 Korn | US | m | Korn (1994); Follow the Leader (1998); Issues (1999)
@@ -449,6 +458,8 @@ Eths | FR | fx | Soma (2004); Tératologie (2008)
 Flyleaf | US | fx | Flyleaf (2005)
 Infected Rain | MD | fx | Endorphin (2019); Ecdysis (2022)
 Maximum the Hormone | JP | fx | Buiikikaesu (2007); Yoshū Fukushū (2013); Rokkinpo Goroshi (2005) > System of a Down
+One Day as a Lion | US | m | One Day as a Lion (2008, EP) [groupe] > Rage Against the Machine
+Prophets of Rage | US | m | Prophets of Rage (2017) [groupe] > Rage Against the Machine, Public Enemy, Cypress Hill, Audioslave
 
 ## Metal industriel | industrial-metal | 1988-2000 | Machines, samples et guitares : NIN, Ministry, Rammstein.
 Nine Inch Nails | US | m | The Downward Spiral (1994); Pretty Hate Machine (1989); The Fragile (1999)
@@ -509,6 +520,9 @@ Queensrÿche | US | m | * groupe
 Sikth | GB | m | * groupe
 Tesseract | GB | m | * groupe
 Ayreon | NL | m | Into the Electric Castle (1998); The Human Equation (2004)
+Liquid Tension Experiment | US | m | Liquid Tension Experiment (1998); Liquid Tension Experiment 2 (1999) [groupe] > Dream Theater, King Crimson
+Flying Colors | US | m | Flying Colors (2012) [groupe] > Dream Theater, Deep Purple, Transatlantic
+Whom Gods Destroy | US | m | Insanium (2024) [groupe] > Dream Theater, Guns N' Roses
 
 ## Viking & folk metal | viking-folk-metal | 1990-… | Mythologies nordiques, instruments traditionnels et chœurs épiques sur une base black ou death.
 @Bathory
@@ -548,6 +562,7 @@ Band-Maid | JP | f | World Domination (2018)
 Lovebites | JP | f | Clockwork Immortality (2018)
 Hanabie. | JP | f | Reborn Superstar! (2023)
 Bow Wow | JP | m | Warning from Stardust (1982)
+Sukekiyo | JP | m | Immortalis (2014) [groupe] > Dir En Grey
 
 ## Metal avant-garde | avant-garde-metal | 1995-2025 | Le metal hors de ses gonds : cabaret, électronique, jazz, opéra et collages.
 @Igorrr
@@ -562,3 +577,4 @@ Kayo Dot | US | fx | Choirs of the Eye (2003)
 Diablo Swing Orchestra | SE | fx | The Butcher's Ballroom (2006)
 Unexpect | CA | fx | In a Flesh Aquarium (2006)
 Thy Catafalque | HU | m | Rengeteg (2011)
+Fantômas | US | m | Fantômas (1999); The Director's Cut (2001) [groupe] > Faith No More, Melvins, Slayer

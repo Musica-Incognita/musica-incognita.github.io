@@ -922,6 +922,24 @@
 "albums": {},
 "queried": false
 },
+"oysterhead": {
+"mbid": "2d196645-cab3-430e-88f6-bd57d95940ea",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2000,
+"albums": {},
+"queried": false
+},
+"colonel-claypool-s-bucket-of-bernie-brains": {
+"mbid": "4297d19f-4483-494c-a993-0e29a5afac33",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2002,
+"albums": {},
+"queried": false
+},
 "little-feat": {
 "mbid": "9b106beb-12b5-4525-8025-42e295a2b90a",
 "country": "US",
@@ -1345,6 +1363,96 @@
 "gender": null,
 "type": "Group",
 "begin": 1981,
+"albums": {},
+"queried": false
+},
+"beck-bogert-appice": {
+"mbid": "f16e80f0-8ee1-4bad-81d0-ff7c2893a250",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1972,
+"albums": {},
+"queried": false
+},
+"west-bruce-laing": {
+"mbid": "6181419b-3123-4b8a-8a86-b55ce9bda2a8",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1972,
+"albums": {},
+"queried": false
+},
+"bad-company": {
+"mbid": "0053dbd9-bfbc-4e38-9f08-66a27d914c38",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1973,
+"albums": {},
+"queried": false
+},
+"the-firm": {
+"mbid": "c08ced1f-d248-4368-90e5-bf579b3bf5de",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1984,
+"albums": {},
+"queried": false
+},
+"neurotic-outsiders": {
+"mbid": "897dc9d4-f6ca-4646-8a74-e8ef08aa0fb5",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1995,
+"albums": {},
+"queried": false
+},
+"velvet-revolver": {
+"mbid": "3a528006-1429-47f4-ae9b-2ea95343e16a",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2002,
+"albums": {},
+"queried": false
+},
+"chickenfoot": {
+"mbid": "28830d2c-95d7-492c-82d3-7d1240bb1c6b",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2008,
+"albums": {},
+"queried": false
+},
+"black-country-communion": {
+"mbid": "9ebaa4d9-d8ca-4783-a262-cd895c5ad168",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2009,
+"albums": {},
+"queried": false
+},
+"the-winery-dogs": {
+"mbid": "cd59e6bf-9720-4c9e-bac8-bf77db63824c",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2012,
+"albums": {},
+"queried": false
+},
+"hollywood-vampires": {
+"mbid": "d30a1d2b-e88d-4470-89cb-69d8c335ce3d",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2015,
 "albums": {},
 "queried": false
 },
@@ -1916,6 +2024,15 @@
 "albums": {},
 "queried": false
 },
+"infectious-grooves": {
+"mbid": "7e14cf06-532b-4789-8c03-5aa13da4f6f3",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1990,
+"albums": {},
+"queried": false
+},
 "colosseum": {
 "mbid": "76613929-cd74-4e16-9fc1-b8fd1dda8368",
 "country": "GB",
@@ -2262,6 +2379,60 @@
 "gender": null,
 "type": "Group",
 "begin": null,
+"albums": {},
+"queried": false
+},
+"the-nice": {
+"mbid": "db301158-fdfd-49f6-be50-4909dbbc1e53",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1967,
+"albums": {},
+"queried": false
+},
+"uk": {
+"mbid": "6b8dd132-4321-434e-bd6e-b4074a57f91f",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1977,
+"albums": {},
+"queried": false
+},
+"emerson-lake-powell": {
+"mbid": "9a78e16a-2e3b-44b5-8aee-4546f4f4177f",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1985,
+"albums": {},
+"queried": false
+},
+"gtr": {
+"mbid": "961f8f63-e143-4570-9431-166e3b624287",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1984,
+"albums": {},
+"queried": false
+},
+"anderson-bruford-wakeman-howe": {
+"mbid": "21561489-8e3b-4010-a681-37d3c481ecad",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1988,
+"albums": {},
+"queried": false
+},
+"transatlantic": {
+"mbid": "a57fb9e3-ac21-4c53-87f1-e3b25cb6944a",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1999,
 "albums": {},
 "queried": false
 },
@@ -3589,6 +3760,24 @@
 "albums": {},
 "queried": false
 },
+"asia": {
+"mbid": "8f695099-c714-4ad0-8888-36eca37fee84",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1981,
+"albums": {},
+"queried": false
+},
+"bad-english": {
+"mbid": "90b88492-37c1-42e0-8de4-049b7a260f0a",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1987,
+"albums": {},
+"queried": false
+},
 "supertramp": {
 "mbid": "d2ff6b6b-fc30-48dc-8952-06f9d8fc64f8",
 "country": "GB",
@@ -4101,6 +4290,15 @@
 "albums": {},
 "queried": false
 },
+"minor-victories": {
+"mbid": "203177c9-05e8-42f9-9426-637c6c08c61a",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 2015,
+"albums": {},
+"queried": false
+},
 "cocteau-twins": {
 "mbid": "000fc734-b7e1-4a01-92d1-f544261b43f5",
 "country": null,
@@ -4281,6 +4479,15 @@
 "albums": {},
 "queried": false
 },
+"electronic": {
+"mbid": "3cdb360e-d0a2-459f-92f6-f0f28e62127d",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1989,
+"albums": {},
+"queried": false
+},
 "the-breeders": {
 "mbid": "667e856e-f3a7-42e9-8244-95422ef31321",
 "country": "US",
@@ -4431,6 +4638,15 @@
 "gender": null,
 "type": "Group",
 "begin": 1989,
+"albums": {},
+"queried": false
+},
+"zwan": {
+"mbid": "5af2629b-36de-486c-ad50-a89a28ff050f",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2001,
 "albums": {},
 "queried": false
 },
@@ -4587,6 +4803,33 @@
 "albums": {},
 "queried": false
 },
+"temple-of-the-dog": {
+"mbid": "e9571c17-817f-4d34-ae3f-0c7a96f822c1",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1990,
+"albums": {},
+"queried": false
+},
+"mad-season": {
+"mbid": "bfd085b8-0bbf-46b3-8ab9-193bca5c85e7",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1994,
+"albums": {},
+"queried": false
+},
+"3rd-secret": {
+"mbid": "257f77a9-d394-48c3-ba87-05bce2d60199",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 2021,
+"albums": {},
+"queried": false
+},
 "candlebox": {
 "mbid": "8e9516ba-f417-47dd-a8a5-8998b94553f8",
 "country": "US",
@@ -4647,6 +4890,24 @@
 "gender": null,
 "type": "Group",
 "begin": 1995,
+"albums": {},
+"queried": false
+},
+"audioslave": {
+"mbid": "020bfbb4-05c3-4c86-b372-17825c262094",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2001,
+"albums": {},
+"queried": false
+},
+"army-of-anyone": {
+"mbid": "0d501a8e-e923-4885-8a50-4c6cb11265d6",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2005,
 "albums": {},
 "queried": false
 },
@@ -5590,6 +5851,15 @@
 "gender": null,
 "type": "Group",
 "begin": 2009,
+"albums": {},
+"queried": false
+},
+"the-raconteurs": {
+"mbid": "be407b02-f3e6-4ed5-9489-f8e5f0ab36dc",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2005,
 "albums": {},
 "queried": false
 },
@@ -8116,6 +8386,15 @@
 },
 "queried": true
 },
+"me-first-and-the-gimme-gimmes": {
+"mbid": "9478e346-7c52-4780-9555-3d1577f0b905",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1995,
+"albums": {},
+"queried": false
+},
 "lifetime": {
 "mbid": "c9329809-8510-45b9-9202-5640398ddaee",
 "country": "US",
@@ -8416,6 +8695,24 @@
 "gender": null,
 "type": "Group",
 "begin": 1991,
+"albums": {},
+"queried": false
+},
+"angels-airwaves": {
+"mbid": "05071a7e-e71c-4306-a509-591cd3686893",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2005,
+"albums": {},
+"queried": false
+},
+"44": {
+"mbid": "c2a44e93-3a2b-44aa-bd8b-7a71bb76e3b5",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2004,
 "albums": {},
 "queried": false
 },
@@ -10142,6 +10439,15 @@
 "albums": {},
 "queried": false
 },
+"ataxia": {
+"mbid": "c2b5da4f-31c2-4a02-80a1-e00008378157",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2004,
+"albums": {},
+"queried": false
+},
 "rites-of-spring": {
 "mbid": "b2ff1a6d-9198-4646-b068-8965242d245b",
 "country": "US",
@@ -11267,6 +11573,24 @@
 "albums": {},
 "queried": false
 },
+"nailbomb": {
+"mbid": "03d46d6b-adf7-4cd7-9b30-7c29063b06b3",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1993,
+"albums": {},
+"queried": false
+},
+"hellyeah": {
+"mbid": "680d9f43-3287-4f16-a9ab-b5904746f745",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2006,
+"albums": {},
+"queried": false
+},
 "death": {
 "mbid": "dbb3b771-ae77-4381-b61c-758b5b7898ec",
 "country": "US",
@@ -11666,6 +11990,21 @@
 "y": 2014,
 "id": "11333384-891f-4f78-ba57-60bf0bb0d44c",
 "title": "Promulgation of the Fall"
+}
+},
+"queried": true
+},
+"sinsaenum": {
+"mbid": "16773849-820f-4f39-8e7f-446a225555a4",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 2016,
+"albums": {
+"Echoes of the Tortured": {
+"y": 2016,
+"id": "137cba05-7046-483f-82fd-1cc61e8d7711",
+"title": "Echoes of the Tortured"
 }
 },
 "queried": true
@@ -13680,6 +14019,21 @@
 },
 "queried": true
 },
+"superjoint-ritual": {
+"mbid": "052fce41-d2c0-4a84-92ae-0ca2ac21a9cb",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1993,
+"albums": {
+"Use Once and Destroy": {
+"y": 2002,
+"id": "55f5e86e-9e9a-3ec6-bd30-56c392d974fa",
+"title": "Use Once and Destroy"
+}
+},
+"queried": true
+},
 "disembowelment": {
 "mbid": "7dd749db-e477-40d4-9e05-fab2f300aebb",
 "country": "AU",
@@ -13758,6 +14112,15 @@
 "gender": null,
 "type": "Group",
 "begin": 1992,
+"albums": {},
+"queried": false
+},
+"vallenfyre": {
+"mbid": "f6daaae9-ef51-4237-a3e0-7700f76ecfb7",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 2010,
 "albums": {},
 "queried": false
 },
@@ -14018,6 +14381,21 @@
 "y": 2020,
 "id": "1243b390-9c1f-47da-96b5-efa5b86b0c6b",
 "title": "When I Die, Will I Get Better?"
+}
+},
+"queried": true
+},
+"palms": {
+"mbid": "9c651ba1-59d3-4772-9fed-cd233af44465",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2012,
+"albums": {
+"Palms": {
+"y": 2013,
+"id": "79bc41ef-8b12-409e-986f-130d196f413e",
+"title": "Palms"
 }
 },
 "queried": true
@@ -14337,6 +14715,24 @@
 "albums": {},
 "queried": false
 },
+"scars-on-broadway": {
+"mbid": "66f0dcaa-1680-4ef3-9b63-8b2ac24d0b58",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 2006,
+"albums": {},
+"queried": false
+},
+"tomahawk": {
+"mbid": "947911f8-60bc-44ab-9782-f97020f15b43",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2000,
+"albums": {},
+"queried": false
+},
 "korn": {
 "mbid": "ac865b2e-bba8-4f5a-8756-dd40d5e39f46",
 "country": "US",
@@ -14516,6 +14912,24 @@
 "begin": 1998,
 "albums": {},
 "queried": true
+},
+"one-day-as-a-lion": {
+"mbid": "4ab20a44-3df1-48bc-9cc1-d130ef2179d4",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2008,
+"albums": {},
+"queried": false
+},
+"prophets-of-rage": {
+"mbid": "ef217163-645d-43e6-a487-985ffe9b14ca",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2016,
+"albums": {},
+"queried": false
 },
 "nine-inch-nails": {
 "mbid": "b7ffd2af-418f-4be2-bdd1-22f8b48613da",
@@ -14967,6 +15381,33 @@
 "albums": {},
 "queried": false
 },
+"liquid-tension-experiment": {
+"mbid": "bc641be9-ca36-4c61-9394-5230433f6646",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1997,
+"albums": {},
+"queried": false
+},
+"flying-colors": {
+"mbid": "c9ef4e0c-ac8d-4d99-9356-62a11128f15f",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2011,
+"albums": {},
+"queried": false
+},
+"whom-gods-destroy": {
+"mbid": "5a936f9a-0b59-4d6e-90fc-3aaca24f5717",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2023,
+"albums": {},
+"queried": false
+},
 "amon-amarth": {
 "mbid": "5b687684-ad34-4a9f-b425-0e7aa81fbd38",
 "country": "SE",
@@ -15192,6 +15633,15 @@
 "albums": {},
 "queried": false
 },
+"sukekiyo": {
+"mbid": "5f95cf98-cfeb-484d-bc6b-5753c3961b5e",
+"country": "JP",
+"gender": null,
+"type": "Group",
+"begin": 2013,
+"albums": {},
+"queried": false
+},
 "ved-buens-ende": {
 "mbid": "e11c6f03-0bcd-44ca-b4fb-9446fdf08af5",
 "country": "NO",
@@ -15273,6 +15723,15 @@
 "thy-catafalque": {
 "mbid": "37913756-d32b-4fc0-8dd0-cdecc6e605bf",
 "country": "HU",
+"gender": null,
+"type": "Group",
+"begin": 1998,
+"albums": {},
+"queried": false
+},
+"fantomas": {
+"mbid": "057aa66c-cf6e-499d-bda8-5adc47ad4197",
+"country": "US",
 "gender": null,
 "type": "Group",
 "begin": 1998,
@@ -34511,6 +34970,15 @@
 "albums": {},
 "queried": false
 },
+"blind-faith": {
+"mbid": "53fa91ca-a2b9-463d-b78e-daca9894082a",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1968,
+"albums": {},
+"queried": false
+},
 "janis-joplin": {
 "mbid": "76c9a186-75bd-436a-85c0-823e3efddb7f",
 "country": "US",
@@ -34710,6 +35178,24 @@
 }
 },
 "queried": true
+},
+"derek-and-the-dominos": {
+"mbid": "2155a81a-f0c6-417a-9b16-2f86f98bb8bc",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1970,
+"albums": {},
+"queried": false
+},
+"bbm": {
+"mbid": "4a532b18-6744-40c8-a774-89eca68d0bd1",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1994,
+"albums": {},
+"queried": false
 },
 "alabama-shakes": {
 "mbid": "40419b33-18e9-4d5a-a674-30b4bb14bac2",
@@ -35303,6 +35789,15 @@
 "albums": {},
 "queried": false
 },
+"muleskinner": {
+"mbid": "a932293c-b3bd-4f27-a7c2-396e12d93d42",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1973,
+"albums": {},
+"queried": false
+},
 "nitty-gritty-dirt-band": {
 "mbid": "ac8a45f8-5520-4463-9fda-f63f8844cb50",
 "country": "US",
@@ -35633,6 +36128,15 @@
 "gender": "male",
 "type": "Person",
 "begin": 1935,
+"albums": {},
+"queried": false
+},
+"the-highwaymen": {
+"mbid": "c685765c-b778-4ed6-9035-8f7088431765",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1985,
 "albums": {},
 "queried": false
 },
@@ -37917,6 +38421,15 @@
 "albums": {},
 "queried": false
 },
+"monsters-of-folk": {
+"mbid": "e003d316-67fa-4509-8aac-779bae553bee",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2004,
+"albums": {},
+"queried": false
+},
 "josephine-foster": {
 "mbid": "c9c2342e-83e9-4a73-8b62-f38d99cd8050",
 "country": "US",
@@ -38488,6 +39001,15 @@
 },
 "queried": true
 },
+"the-last-shadow-puppets": {
+"mbid": "8a3e1c4f-59a8-457a-826c-fe961419a8ae",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 2007,
+"albums": {},
+"queried": false
+},
 "brian-wilson": {
 "mbid": "634fe78e-fc6b-4b2a-ba83-c8c66e13a8aa",
 "country": "US",
@@ -38875,6 +39397,15 @@
 "albums": {},
 "queried": false
 },
+"the-power-station": {
+"mbid": "9b0534f9-8582-40b9-b34b-17aed3a638f0",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1984,
+"albums": {},
+"queried": false
+},
 "depeche-mode": {
 "mbid": "8538e728-ca0b-4321-b7e5-cff6565dd4c0",
 "country": "GB",
@@ -39225,6 +39756,24 @@
 "gender": "female",
 "type": "Person",
 "begin": 1989,
+"albums": {},
+"queried": false
+},
+"the-good-the-bad-the-queen": {
+"mbid": "0f211bfc-8c69-4cb7-9165-acbe4353cb0a",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 2006,
+"albums": {},
+"queried": false
+},
+"ffs": {
+"mbid": "6b4fbe0d-c8ea-451c-9fe1-afcb90f5e605",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2014,
 "albums": {},
 "queried": false
 },
@@ -39858,6 +40407,24 @@
 "albums": {},
 "queried": false
 },
+"traveling-wilburys": {
+"mbid": "4387b544-e4d0-4f18-b74e-d4a5ba1582ab",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1988,
+"albums": {},
+"queried": false
+},
+"superheavy": {
+"mbid": "7c891f6b-1abd-4b35-bb48-b163bdbf9c0e",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2009,
+"albums": {},
+"queried": false
+},
 "shop-assistants": {
 "mbid": "eb526f04-1dd0-42eb-8386-1ff6579926a1",
 "country": null,
@@ -40239,6 +40806,15 @@
 "gender": null,
 "type": "Person",
 "begin": 1987,
+"albums": {},
+"queried": false
+},
+"atoms-for-peace": {
+"mbid": "9e299bee-d7e2-49f3-8cd7-d6b28ab204d1",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2009,
 "albums": {},
 "queried": false
 },
@@ -40800,6 +41376,15 @@
 "gender": "female",
 "type": "Person",
 "begin": 1969,
+"albums": {},
+"queried": false
+},
+"lsd": {
+"mbid": "8d79b49a-143c-4807-bd44-6c985a4655bf",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 2018,
 "albums": {},
 "queried": false
 },
@@ -43282,6 +43867,21 @@
 "y": 2021,
 "id": "dc8b1089-fcdb-4d4a-9a41-ac37d8a03ce7",
 "title": "NOEASY"
+}
+},
+"queried": true
+},
+"superm": {
+"mbid": "5a35701f-9209-4742-ad44-7432d3230127",
+"country": "KR",
+"gender": null,
+"type": "Group",
+"begin": 2019,
+"albums": {
+"Super One": {
+"y": 2020,
+"id": "3d7d6e29-d2de-4804-bba5-704e65e1ce42",
+"title": "Super One"
 }
 },
 "queried": true
@@ -45977,6 +46577,15 @@
 "albums": {},
 "queried": false
 },
+"los-carayos": {
+"mbid": "caef90de-dcb4-47ca-b72e-63bd100d3435",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {},
+"queried": false
+},
 "stromae": {
 "mbid": "ab2528d9-719f-4261-8098-21849222a0f2",
 "country": "BE",
@@ -48516,6 +49125,15 @@
 "albums": {},
 "queried": false
 },
+"afro-cuban-all-stars": {
+"mbid": "7744962e-b74f-47e0-b77f-83a2d31dfd31",
+"country": "CU",
+"gender": null,
+"type": "Group",
+"begin": 1996,
+"albums": {},
+"queried": false
+},
 "joe-cuba-sextet": {
 "mbid": "15a1d7e4-30bc-4580-a441-abc8a51fcc34",
 "country": "US",
@@ -48675,6 +49293,15 @@
 "gender": null,
 "type": "Group",
 "begin": 2000,
+"albums": {},
+"queried": false
+},
+"africando": {
+"mbid": "5cdff2f4-7220-492f-b443-11d8ab8f20ea",
+"country": "SN",
+"gender": null,
+"type": "Group",
+"begin": 1992,
 "albums": {},
 "queried": false
 },
