@@ -770,9 +770,12 @@ def pages(db):
         if f and (ROOT / "src" / "static" / "assets" / "og" / f"{f}.png").exists():
             return f"{SITE_URL}/assets/og/{f}.png", f"Musica Incognita - {fam(f)}"
         return f"{SITE_URL}/assets/og.png", "Musica Incognita: a vinyl record with a colour-wheel label, and the site’s title"
+    # langues du site : leur nom dans leur propre langue (src/i18n/<code>.json), la langue par défaut en tête
+    langs = [d["_lang"]["name"] for d in ui_languages().values()]
     out = [dict(route="#/", title="Musica Incognita", og="Musica Incognita - Listen to what you don’t know yet",
                 desc=f"Discover music styles: for {st['subgenres']} subgenres, the essential artists and the album to start "
-                     "with, plus related artists and neighbouring scenes. In English and French.", img=image())]
+                     f"with, plus related artists and neighbouring scenes. In {', '.join(langs[:-1])} and {langs[-1]}.",
+                img=image())]
     for f in db["families"]:
         arts = {x for i in f["subs"] for x in S[i]["artists"]}
         out.append(dict(route=f"#/f/{f['id']}", title=fam(f["id"]),
@@ -792,8 +795,8 @@ def pages(db):
         out.append(dict(route=f"#/a/{a['id']}", title=a["name"], img=image(S[a["subs"][0]]["family"]),
                         desc=clip(f"{where}. Start with: {albums}." + (f" Related: {rel}." if rel else ""), 220)))
     out.append(dict(route="#/classements", title="Album ranking", img=image(),
-                    desc=f"The albums cited in at least two of {len(db['charts']['lists'])} published album rankings "
-                         f"({', '.join(publishers())}, best-selling albums), in one ranking."))
+                    desc=clip(f"The {len(db['charts']['albums']):,} albums most cited by {len(db['charts']['lists'])} published "
+                              f"album rankings, in one ranking: {', '.join(publishers())}, best-selling albums.", 220)))
     out.append(dict(route="#/map", title="World map", img=image(),
                     desc=f"A world map of the {len(db['countries'])} countries of Musica Incognita: click a country to "
                          f"list its artists, click it again to remove it."))

@@ -317,6 +317,28 @@ class TestCompact(unittest.TestCase):
         self.assertEqual(c["artists"][0][5], [0])
 
 
+@unittest.skipUnless((ROOT / "data" / "db.json").exists(), "data/db.json absent : lancer build.py")
+class Pages(unittest.TestCase):
+    """Descriptions d'aperçu des pages (pages()) : elles suivent la base au lieu de chiffres ou de langues écrits en dur."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.db = json.loads((ROOT / "data" / "db.json").read_text(encoding="utf-8"))
+        cls.desc = {p["route"]: p["desc"] for p in build.pages(cls.db)}
+
+    def test_accueil_cite_chaque_langue(self):
+        # régression : « In English and French » restait après l'ajout de l'espagnol
+        for d in build.ui_languages().values():
+            self.assertIn(d["_lang"]["name"], self.desc["#/"])
+
+    def test_classement_sans_regle_perimee(self):
+        # régression : « cited in at least two rankings », faux depuis le classement à 1 000 albums
+        d = self.desc["#/classements"]
+        self.assertNotIn("at least two", d)
+        self.assertIn(f"{len(self.db['charts']['albums']):,} albums", d)
+        self.assertLessEqual(len(d), 220)
+
+
 class Norm(unittest.TestCase):
     def test_noms_non_latins_distincts(self):
         # régression : hangul, chinois et symboles devenaient tous « » et se rattachaient entre eux
