@@ -407,7 +407,9 @@ table.rk .eq{display:block;font:var(--fw-regular) var(--t-xs) var(--txt);color:v
 .art{display:flex;flex-direction:column}
 .art-info{order:-1}
 .art-info .infobox{font-size:var(--t-body)}
-.art-c>h3:first-child{margin-top:0}
+.art-s:first-child>h3{margin-top:0}
+/* titres de section alignés sur le fil d'Ariane, contenu sur le nom de l'artiste */
+.art-s>h3{margin-left:var(--crumb-shift)}
 /* ---------- carte générique : bande de titre à l'aplat de la famille, corps sur fond --box (modèle de l'infobox) ---------- */
 .card{overflow:hidden;border:var(--bw) solid var(--line);border-radius:var(--k-r,var(--r-md));background:var(--box)}
 .card>.card-h{margin:0;padding:var(--k-py,var(--s-3)) var(--k-px,var(--s-4));background:var(--fs);color:var(--on-fs);font:var(--fw-bold) var(--k-fs,var(--t-md))/var(--lh-snug) var(--disp);letter-spacing:var(--tr-title)}
@@ -552,7 +554,10 @@ ol.al.plain li::before{content:none}
 @media (min-width:801px){
   main>div.w:has(>.art){display:flex;flex-direction:column}
   .art{flex:1;display:grid;grid-template-columns:minmax(0,1fr) var(--info-col-w);column-gap:var(--s-7);margin:calc(-1 * var(--s-6)) calc(-1 * var(--gutter)) 0 0}
-  .art-c{padding:var(--s-6) 0 var(--s-9)}
+  /* sections (albums, proches, même scène) : même hauteur allouée entre le bandeau et le pied de page ; une section
+     plus longue garde sa hauteur, les autres se partagent le reste */
+  .art-c{display:flex;flex-direction:column;padding:var(--s-6) 0 var(--s-9)}
+  .art-s{flex:1 1 0}
   /* le tableau remplit la colonne : ses lignes se partagent la hauteur, le filet du pied de page ferme la dernière */
   .art-info{order:0;display:flex;flex-direction:column;background:var(--box);border-left:var(--bw) solid var(--line)}
   .art-info .infobox{flex:1;float:none;width:100%;margin:0;border:0;border-radius:0;background:none}

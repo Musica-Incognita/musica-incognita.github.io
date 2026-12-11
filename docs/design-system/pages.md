@@ -54,6 +54,11 @@ Capture : [web-sous-genre.png](captures/web-sous-genre.png), [mobile-sous-genre.
    « Réduire » ; avec 4 albums ou moins, tous (le bouton n'en montrerait qu'un).
 4. « Artistes proches » puis « Même scène » : listes en ligne de pastilles.
 
+Sections (`section.art-s` : albums, proches, même scène) : sur ordinateur, même hauteur allouée entre le bandeau et
+le pied de page (`flex: 1 1 0` ; une section plus longue garde sa hauteur, les autres se partagent le reste), pour
+ne pas laisser de grand vide sous la dernière. Titres `h3` alignés sur le fil d'Ariane (`--crumb-shift`), contenu
+aligné sur le nom de l'artiste.
+
 Capture : [web-artiste.png](captures/web-artiste.png), [web-artiste-sombre.png](captures/web-artiste-sombre.png),
 [mobile-artiste.png](captures/mobile-artiste.png).
 

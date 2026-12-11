@@ -774,11 +774,11 @@ function artistPage(id) {
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › <a href="#/family/${s0.family}">${esc(F[s0.family].name)}</a> › ${sLink(s0.id)} › ${esc(a.name)}</div>
   <h2>${esc(a.name)}</h2>
   <div class="art"><div class="art-c">
-  <h3>${T('artist.essential_albums')}</h3>
+  <section class="art-s"><h3>${T('artist.essential_albums')}</h3>
   <ol class="al">${start.concat(more).map(albLi).join('')}</ol>
-  ${fold ? `<button class="all" id="albMore" aria-expanded="false">${T('artist.show_more_albums', { n: a.albums.length - 3 })}</button>` : ''}
-  ${near.length ? `<h3>${T('artist.related_artists')}</h3>${inl(near.map(x => `${aLink(x.a)} <small title="${esc(x.why.split('').map(w => WHY()[w]).join(' + '))}">(${esc(S[x.a.subs[0]].name)})</small>`))}` : ''}
-  ${scene.length ? `<h3>${T('artist.same_scene')}</h3>${inl(scene.map(x => `${aLink(x.a)} <small>(${esc(country(x.a.country))})</small>`))}` : ''}</div>
+  ${fold ? `<button class="all" id="albMore" aria-expanded="false">${T('artist.show_more_albums', { n: a.albums.length - 3 })}</button>` : ''}</section>
+  ${near.length ? `<section class="art-s"><h3>${T('artist.related_artists')}</h3>${inl(near.map(x => `${aLink(x.a)} <small title="${esc(x.why.split('').map(w => WHY()[w]).join(' + '))}">(${esc(S[x.a.subs[0]].name)})</small>`))}</section>` : ''}
+  ${scene.length ? `<section class="art-s"><h3>${T('artist.same_scene')}</h3>${inl(scene.map(x => `${aLink(x.a)} <small>(${esc(country(x.a.country))})</small>`))}</section>` : ''}</div>
   <div class="art-info">
   <table class="infobox"><caption>${T('artist.general_information')}</caption>
     ${wikiRow(a)}
