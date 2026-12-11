@@ -124,6 +124,14 @@ class Interface(PageTest):
         etoile.click()
         expect(ligne).to_be_hidden()
 
+    def test_phrase_d_introduction_jamais_masculine_par_defaut(self):
+        # régression : « est un artiste » pour une personne non binaire ou à la composition non vérifiée
+        p = self.page
+        for path, texte in (("/a/arca/?lang=fr", "est un·e artiste"), ("/a/rrose/?lang=fr", "est un·e artiste"),
+                            ("/a/arca/?lang=es", "es un/a artista"), ("/a/elvis-presley/?lang=fr", "est un artiste")):
+            self.open(path)
+            expect(p.locator("#main p.lead").first).to_contain_text(texte)
+
     def test_au_hasard_sans_les_filtres(self):
         p = self.page
         self.open("/?lang=fr&sex=f")

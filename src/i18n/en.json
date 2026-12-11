@@ -65,6 +65,10 @@
   "one": "is an artist ({country}), a key name in the {scenes} scene.",
   "other": "is an artist ({country}), a key name in the {scenes} scenes."
  },
+ "artist.lead_person": {
+  "one": "is an artist ({country}), a key name in the {scenes} scene.",
+  "other": "is an artist ({country}), a key name in the {scenes} scenes."
+ },
  "artist.lead_woman": {
   "one": "is an artist ({country}), a key name in the {scenes} scene.",
   "other": "is an artist ({country}), a key name in the {scenes} scenes."

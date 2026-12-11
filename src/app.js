@@ -758,6 +758,8 @@ function artistPage(id) {
   const scene = sims.filter(x => x.why === 's');
   const s0 = S[a.subs[0]];
   const fams = a.fam;
+  // phrase d'introduction : masculine ou féminine seulement si la composition le dit (vérifiée) ; sinon écriture
+  // inclusive (« un·e artiste », « un/a artista ») : composition non vérifiée, personne non binaire
   // albums : sélection éditoriale d'abord (« par où commencer ») ; les albums repris des classements ensuite.
   // Pour un artiste venu des classements seulement, ses 3 albums les mieux classés servent de porte d'entrée.
   // album, puis lien d'écoute sur la même ligne ; classements sur une deuxième ligne, affichée par l'étoile
@@ -775,7 +777,7 @@ function artistPage(id) {
    <tr><th>${T('artist.genres')}</th><td>${a.subs.map(sLink).join('<br>')}</td></tr>
    <tr><th>${fams.length > 1 ? T('artist.families') : T('common.family')}</th><td>${fams.map(x => `<a href="#/f/${x}">${esc(F[x].name)}</a>`).join(', ')}</td></tr>
   </table>
-  <p class="lead"><b>${esc(a.name)}</b> ${T(isGroup(a) ? 'artist.lead_band' : a.g === 'f' ? 'artist.lead_woman' : 'artist.lead_man', { n: a.subs.length, country: esc(country(a.country)), scenes: andList(a.subs.map(sLink)) })}</p>
+  <p class="lead"><b>${esc(a.name)}</b> ${T(isGroup(a) ? 'artist.lead_band' : a.g === 'f' ? 'artist.lead_woman' : a.g === 'm' ? 'artist.lead_man' : 'artist.lead_person', { n: a.subs.length, country: esc(country(a.country)), scenes: andList(a.subs.map(sLink)) })}</p>
   <h3>${T('artist.where_to_start')}</h3>
   <ol class="al">${start.concat(more).map(albLi).join('')}</ol>
   ${near.length ? `<h3>${T('artist.related_artists')}</h3>${inl(near.map(x => `${aLink(x.a)} <small title="${esc(x.why.split('').map(w => WHY()[w]).join(' + '))}">(${esc(S[x.a.subs[0]].name)})</small>`))}` : ''}

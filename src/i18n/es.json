@@ -65,6 +65,10 @@
   "one": "es un artista ({country}), figura de la escena {scenes}.",
   "other": "es un artista ({country}), figura de las escenas {scenes}."
  },
+ "artist.lead_person": {
+  "one": "es un/a artista ({country}), figura de la escena {scenes}.",
+  "other": "es un/a artista ({country}), figura de las escenas {scenes}."
+ },
  "artist.lead_woman": {
   "one": "es una artista ({country}), figura de la escena {scenes}.",
   "other": "es una artista ({country}), figura de las escenas {scenes}."
