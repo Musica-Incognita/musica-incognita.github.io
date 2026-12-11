@@ -959,5 +959,40 @@
   "seed": 1975,
   "mb": 1977,
   "note": "MusicBrainz n'a que des rééditions"
+ },
+ "Majid Bekkas|African Gnaoua Blues": {
+  "seed": 2002,
+  "mb": 2001,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Makiza|Aerolíneas Makiza": {
+  "seed": 1999,
+  "mb": 2003,
+  "note": "sortie 1999 chez Sony (presse chilienne) ; MusicBrainz date une réédition"
+ },
+ "Monkey Business|Why Be in When You Could Be Out": {
+  "seed": 2001,
+  "mb": 2000,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Radka Toneff|Fairytales": {
+  "seed": 1982,
+  "mb": 1986,
+  "note": "LP 1982 (Odin), CD 1986 : MusicBrainz date le CD"
+ },
+ "Raïna Raï|Raïna Raï": {
+  "seed": 1983,
+  "mb": 2000,
+  "note": "1982 ou 1983 selon les sources ; MusicBrainz date une réédition"
+ },
+ "The Asteroids Galaxy Tour|Fruit": {
+  "seed": 2009,
+  "mb": 2008,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
+ },
+ "Žagar|Local Broadcast": {
+  "seed": 2001,
+  "mb": 2002,
+  "note": "un an d'écart (promo, autre pays, date à cheval)"
  }
 }

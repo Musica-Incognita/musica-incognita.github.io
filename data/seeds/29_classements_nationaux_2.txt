@@ -426,7 +426,7 @@ Enrique Bunbury | ES | m | Pequeño (1999); Hellville de Luxe (2008)
 Nacha Pop | ES | m | Buena disposición (1980)
 Golpes Bajos | ES | m | A santa compaña (1984)
 Parálisis Permanente | ES | fx | El acto (1982)
-Los Secretos | ES | m | Algo prestado (1991)
+Los Secretos | ES | m | Algo prestado (2015)
 Lluís Llach | ES | m | Viatge a Itaca (1975)
 Maria Arnal & Marcel Bagés | ES | fx | 45 cerebros y 1 corazón (2017); Clamor (2021)
 # FAMILY Amérique latine
@@ -478,7 +478,7 @@ Leszek Możdżer | PL | m | Chopin – Impressions (1994)
 @Tomasz Stańko
 # FAMILY Musiques d'Europe
 ## Schlager
-Will Tura | BE | m | Hoop doet leven (1964)
+Will Tura | BE | m | Hoop doet leven (1993)
 
 # FAMILY Amérique latine
 ## Rock chilien | 1964-2025 | De la nueva ola et du psychédélisme de Los Jaivas et Aguaturbia au rock des années 80-90 et à la scène indépendante de Santiago.
@@ -685,8 +685,8 @@ Marcel Khalife | LB | m | Promises of the Storm (1976)
 Majida El Roumi | LB | f | Kalimat (1991)
 Lena Chamamyan | SY | f | Shamat (2007)
 Abed Azrié | SY | m | Aromates (1990)
-Munir Bashir | IQ | m | Babylon Mood (1974)
-Naseer Shamma | IQ | m | Maqamat Ziryab (2003)
+Munir Bashir | IQ | m | Babylon Mood (1972)
+Naseer Shamma | IQ | m | Maqamat Ziryab (2005)
 Nazem Al-Ghazali | IQ | m | Fog El Nakhal (1960, compil)
 Fawzi Al-Aiedy | IQ | m | Silence (1975)
 Rahim AlHaj | IQ | m | Little Earth (2010)
@@ -1112,7 +1112,7 @@ Jan Hammer | CZ | m | The First Seven Days (1975)
 ## Indo jazz & jazz du monde
 @Rabih Abou-Khalil
 Aydın Esen | TR | m | Anadolu (1992)
-Charbel Rouhana | LB | m | Salamat (2002)
+Charbel Rouhana | LB | m | Salamat (1997)
 Cuong Vu | VN | m | It's Mostly Residual (2005)
 
 # FAMILY Classique moderne, expérimental & BO
