@@ -424,9 +424,12 @@ table.rk .eq{display:block;font:var(--fw-regular) var(--t-xs) var(--txt);color:v
 .pg-info .infobox th{padding:var(--s-3) var(--s-2) var(--s-3) var(--s-5);vertical-align:middle}
 .pg-info .infobox td{padding:var(--s-3) var(--s-5) var(--s-3) var(--s-2)}
 .pg-info .infobox td[colspan]{padding-left:var(--s-5)}
-/* fiche artiste : --v-lines lignes réservées par valeur (tr.l1, tr.l2 : hauteur de la case), coupée au-delà, centrée
-   verticalement comme le libellé ; même hauteur pour tous les artistes */
-.pg-info .infobox tr[class^="l"]>td{height:max(var(--v-lines) * var(--lh-body) * var(--t-body),var(--v-lines) * var(--info-unit) - var(--s-6));vertical-align:middle}  /* --s-6 : marges haute et basse (--s-3) */
+/* fiche artiste : hauteur de ligne fixe, la même pour tous les artistes : --v-lines lignes de texte réservées (tr.l1,
+   tr.l2) plus une marge, ou sa part du bloc sur ordinateur (--info-unit) ; sans marge haute ni basse fixe, le texte
+   centré verticalement : une valeur ou un libellé sur 2 lignes réduit l'espace autour, jamais la hauteur. Le tableau
+   n'est pas étiré (l'étirement se répartirait selon le contenu) */
+.pg-info .infobox:has(tr[class^="l"]){flex:none}
+.pg-info .infobox tr[class^="l"]>*{height:max(var(--v-lines) * var(--lh-body) * var(--t-body) + var(--s-6),var(--v-lines) * var(--info-unit));padding-block:0;vertical-align:middle}
 .pg-info .infobox .v{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:var(--v-lines);overflow:hidden}
 .pg-info .infobox tr.l2{--v-lines:2}
 .infobox .na{color:var(--mut)}

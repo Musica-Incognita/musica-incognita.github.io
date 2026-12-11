@@ -190,6 +190,9 @@ class Interface(PageTest):
         p.wait_for_function("document.getElementById('dyn').textContent !== ''")
         self.assertEqual(hauteurs(), beatles)
         expect(p.locator(".pg-info .infobox .na").first).to_have_text("Pas d’article Wikipédia")
+        self.open("/artist/bruce-springsteen/?lang=fr")  # genres sur 2 lignes : les marges cèdent, pas la hauteur
+        p.wait_for_function("document.getElementById('dyn').textContent !== ''")
+        self.assertEqual(hauteurs(), beatles)
 
     def test_pluriel_sans_variables(self):
         # régression : T() sur une clé au pluriel sans { n } levait une TypeError

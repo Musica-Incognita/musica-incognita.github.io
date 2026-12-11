@@ -282,7 +282,8 @@ Variantes :
 - Fiche artiste : 7 lignes toujours présentes (Wikipédia, origine, type, composition, naissance / actif depuis,
   genres, famille), de même hauteur pour tous les artistes : `tr.l1` (origine, type, composition, année) réserve 1 ligne de
   texte, `tr.l2` (Wikipédia, genres, famille) 2 lignes (`--v-lines`) ; la valeur (`.v`) est coupée au-delà (texte entier en infobulle) et
-  centrée verticalement comme le libellé. Valeur absente : mention grise `.na` (« Pas d’article Wikipédia », « Non
+  centrée verticalement comme le libellé, sans marge haute ni basse fixe :
+  une valeur sur 2 lignes réduit l'espace autour d'elle, jamais la hauteur de la ligne (le tableau n'est pas étiré). Valeur absente : mention grise `.na` (« Pas d’article Wikipédia », « Non
   renseigné »). Sur ordinateur, les lignes se partagent la hauteur du bloc en 10 parts (`--info-unit`), sans
   descendre sous leur hauteur réservée.
 
