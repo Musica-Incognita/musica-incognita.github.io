@@ -453,8 +453,8 @@ CHART_ARTIST_ALIASES = {
     "Ashra": "Ash Ra Tempel", "New Rollies": "The Rollies", "Polygon Window": "Aphex Twin", "Fripp & Eno": "Brian Eno",
     "Rhythm & Sound w/ Tikiman": "Rhythm & Sound", "Sizzle": "Sizzla", "Steve Coleman and the Five Elements": "Steve Coleman",
     "Ernest Tubb And His Texas Troubadours": "Ernest Tubb",
-    "Génesis": "Génesis (Colombia)",
-    "Guruh Soekarnoputra & Gipsy": "Guruh Gipsy", "Clifford Brown/ Max Roach Quintet": "Clifford Brown & Max Roach",  # groupe colombien (Rolling Stone, rock latino-américain), pas Genesis
+    "Génesis": "Génesis (Colombia)",  # groupe colombien (Rolling Stone, rock latino-américain), pas Genesis
+    "Guruh Soekarnoputra & Gipsy": "Guruh Gipsy", "Clifford Brown/ Max Roach Quintet": "Clifford Brown & Max Roach",
     "Ghostface": "Ghostface Killah", "The Mothers of Invention": "Frank Zappa", "The Mothers Of Invention": "Frank Zappa",
     "Captain Beefheart & The Magic Band": "Captain Beefheart & His Magic Band", "Madvillain": "MF DOOM", "Madvillan": "MF DOOM",
     "Paul and Linda McCartney": "Paul McCartney", "Paul & Linda McCartney": "Paul McCartney", "Paul McCartney And Wings": "Paul McCartney",
