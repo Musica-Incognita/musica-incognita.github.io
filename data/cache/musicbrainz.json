@@ -10626,7 +10626,13 @@
 "gender": null,
 "type": "Group",
 "begin": 2009,
-"albums": {}
+"albums": {
+"Where Owls Know My Name": {
+"y": 2018,
+"id": "c6ea1274-8725-4892-81d4-6cca59967259",
+"title": "Where Owls Know My Name"
+}
+}
 },
 "venom-prison": {
 "mbid": "1fa3ae66-386f-4f9a-be17-3492a8658f10",

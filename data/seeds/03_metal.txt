@@ -91,7 +91,7 @@ Lamb of God | US | m | * groupe
 Machine Head | US | m | * groupe
 Municipal Waste | US | m | * groupe
 Pantera | US | m | * groupe
-Power Trip | US | m | * groupe
+Power Trip | US | m | Nightmare Logic (2017) [groupe]
 Voivod | CA | m | * groupe
 Nervosa | BR | f | Agony (2016); Perpetual Chaos (2021)
 
@@ -139,7 +139,7 @@ Bolt Thrower | GB | fx | The IVth Crusade (1992); Realm of Chaos (1989)
 Nile | US | m | Annihilation of the Wicked (2005); In Their Darkened Shrines (2002)
 Portal | AU | m | * groupe
 Akercocke | GB | m | * groupe
-Rivers Of Nihil | US | m | * groupe
+Rivers Of Nihil | US | m | Where Owls Know My Name (2018) [groupe]
 Venom Prison | GB | fx | Animus (2016); Samsara (2019)
 Landmine Marathon | US | fx | Rusted Eyes Awake (2008)
 Vastum | US | fx | Hole Below (2015)
@@ -150,7 +150,7 @@ Septicflesh | GR | m | Communion (2008)
 Dead Congregation | GR | m | Promulgation of the Fall (2014)
 
 ## Death metal mélodique | melodic-death-metal | 1993-2010 | Le death de Göteborg et de Finlande : riffs harmonisés à la Iron Maiden sur chant growlé.
-Amorphis | FI | m | * groupe
+Amorphis | FI | m | Tales from the Thousand Lakes (1994); Queen of Time (2018) [groupe]
 Children Of Bodom | FI | m | * groupe
 In Flames | SE | m | * groupe
 The Black Dahlia Murder | US | m | * groupe
@@ -459,7 +459,7 @@ Marilyn Manson | US | m | Antichrist Superstar (1996); Mechanical Animals (1998)
 Fear Factory | US | m | Demanufacture (1995)
 KMFDM | DE | fx | Nihil (1995); Angst (1993)
 Author & Punisher | US | | Krüller (2022); Beastland (2018)
-3Teeth | US | m | * groupe
+3Teeth | US | m | Metawar (2019) [groupe]
 Life of Agony | US | fx | * groupe
 Strapping Young Lad | CA | m | * groupe
 White Zombie | US | fx | * groupe
@@ -503,7 +503,7 @@ Periphery | US | m | Periphery (2010); Periphery II: This Time It's Personal (20
 Animals as Leaders | US | m | Animals as Leaders (2009); The Joy of Motion (2014)
 Haken | GB | m | The Mountain (2013); Affinity (2016)
 Leprous | NO | m | The Congregation (2015); Pitfalls (2019)
-Devin Townsend | CA |  | * solo
+Devin Townsend | CA |  | Empath (2019) [solo]
 Ihsahn | NO |  | * solo
 Queensrÿche | US | m | * groupe
 Sikth | GB | m | * groupe
@@ -514,7 +514,7 @@ Ayreon | NL | m | Into the Electric Castle (1998); The Human Equation (2004)
 @Bathory
 Amon Amarth | SE | m | * groupe
 Enslaved | NO | m | * groupe
-The Hu | MN | m | * groupe
+The Hu | MN | m | The Gereg (2019) [groupe]
 Turisas | FI | fx | * groupe
 Arkona | RU | fx | Goi, Rode, Goi! (2009); Slovo (2011)
 Skyclad | GB | fx | The Wayward Sons of Mother Earth (1991)

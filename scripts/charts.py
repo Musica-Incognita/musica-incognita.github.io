@@ -300,8 +300,7 @@ def main():
              ("pitchfork-2000s", pitchfork2000s()), ("paste-300", paste300()), ("nme-500", nme500()), ("apple-100", apple100())]
     lists += [("rs-metal", rs_gallery("the-100-greatest-metal-albums-of-all-time-113614", "rsmetal", 100)),
               ("rs-hip-hop", rs_gallery("best-hip-hop-albums-1323916", "rshiphop", 200)),
-              ("metal-hammer-21st-century", louder("the-100-greatest-metal-albums-of-the-21st-century", "louder21m", 12)),
-              ("metal-hammer-2010s", louder("the-50-best-metal-albums-of-the-2010s", "louder10s", 5))]
+              ("metal-hammer-21st-century", louder("the-100-greatest-metal-albums-of-the-21st-century", "louder21m", 12))]
     lists.append(("best-sellers", wp_bestselling()))
     # listes nationales (poids 0,5 : « weight » de data/chart-lists.json) : pages Wikipédia quand le média d'origine n'a plus la liste en ligne
     lists += [("rs-italia", wp_table("it", "I 100 migliori album italiani secondo Rolling Stone", "rs-italia",

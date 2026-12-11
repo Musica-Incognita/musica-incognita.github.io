@@ -69,7 +69,7 @@ MusicBrainz ──────┴─ enrich.py ─→ data/cache/*.json, raw/*.j
 | Rolling Stone 500 (2020), 2000s (2011), XXIe siècle (2025) | Positions des albums : badges ★ et classement agrégé |
 | Pitchfork : années 60, 70, 80, 90, 2000, 2010 | Idem |
 | NME 500 (2013), Paste 300 (2024), Apple Music 100 (2024) | Idem |
-| Rolling Stone Metal 100 (2017) et Hip-hop 200 (2022) ; Metal Hammer : XXIe siècle (100) et années 2010 (50, vote des lecteurs) | Idem, avec un poids réduit (classements de genre) |
+| Rolling Stone Metal 100 (2017) et Hip-hop 200 (2022) ; Metal Hammer : XXIe siècle (100) | Idem, avec un poids réduit (classements de genre) |
 | Wikipédia, *List of best-selling albums* | Badge « Meilleures ventes » et classement agrégé (comme un classement généraliste) |
 | [gueuleuses.com](https://gueuleuses.com/) | Groupes metal et punk à chanteuses au chant saturé (sélection des plus connus) |
 | Catégories Wikipédia, MusicBrainz | Artistes non binaires (code `nb`) |

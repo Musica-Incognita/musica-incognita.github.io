@@ -7,12 +7,12 @@ classement »). L'historique des recherches et des intégrations reste dans git.
 ## Couverture par famille
 
 Part des albums affichés qui figurent dans au moins un classement, par famille (famille = celle du premier
-sous-genre de l'artiste), au 2026-12-11 (27 classements ; classement agrégé : 1 000 albums, dont 996 rattachés à une
+sous-genre de l'artiste), au 2026-12-11 (26 classements ; classement agrégé : 1 000 albums, dont 996 rattachés à une
 fiche) :
 
 | Famille | Artistes | Albums | Albums classés | Part | Dans le classement agrégé |
 |---|---|---|---|---|---|
-| Rap francophone | 54 | 79 | 0 | 0 % | 0 |
+| Rap francophone | 55 | 80 | 0 | 0 % | 0 |
 | Musique classique | 69 | 98 | 0 | 0 % | 0 |
 | Moyen-Orient, Maghreb & Asie | 340 | 383 | 5 | 1 % | 0 |
 | Drum & bass | 87 | 123 | 3 | 2 % | 0 |
@@ -23,16 +23,16 @@ fiche) :
 | Bass music | 80 | 111 | 21 | 19 % | 9 |
 | Classique moderne, expérimental & BO | 157 | 263 | 54 | 21 % | 15 |
 | Amérique latine | 403 | 580 | 151 | 26 % | 23 |
-| Électronique | 396 | 601 | 169 | 28 % | 52 |
-| Jazz | 280 | 483 | 144 | 30 % | 32 |
-| Soul, R&B & funk | 267 | 474 | 144 | 30 % | 82 |
+| Metal | 430 | 671 | 184 | 27 % | 28 |
+| Électronique | 399 | 604 | 169 | 28 % | 53 |
+| Jazz | 281 | 484 | 144 | 30 % | 32 |
+| Soul, R&B & funk | 267 | 474 | 144 | 30 % | 83 |
 | Reggae & Caraïbes | 146 | 205 | 64 | 31 % | 10 |
-| Metal | 429 | 695 | 225 | 32 % | 33 |
 | Pop | 745 | 1076 | 349 | 32 % | 117 |
-| Punk | 305 | 456 | 174 | 38 % | 93 |
-| Hip-hop | 393 | 587 | 255 | 43 % | 123 |
+| Punk | 305 | 456 | 174 | 38 % | 94 |
+| Hip-hop | 394 | 588 | 255 | 43 % | 123 |
 | Country & folk | 299 | 490 | 222 | 45 % | 90 |
-| Rock | 505 | 987 | 502 | 51 % | 298 |
+| Rock | 507 | 989 | 501 | 51 % | 300 |
 
 Pour recalculer ce tableau : lire `data/db.json` (après `build.py`), compter par famille les albums qui ont un
 champ `c` (classements), et les albums de `charts.albums` par famille de leur artiste.
@@ -72,6 +72,7 @@ champ `c` (classements), et les albums de `charts.albums` par famille de leur ar
 | Mixmag, *The 50 most influential dance music albums* (2018) | Refuse l'accès (403) |
 | Fnac L'Éclaireur, *Les 100 meilleurs albums du rap français* | Enseigne, pas un média |
 | OkayAfrica, *The 100 Best African Albums* | Vote des lecteurs |
+| Metal Hammer, *The 50 Best Metal Albums of the 2010s* | Vote des lecteurs (retirée en v3) |
 | Hürriyet Kelebek, *Türkiye'nin En İyi 100 Albümü* | Wikipédia (tr) n'en donne que les 10 premiers |
 | Rolling Stone Argentina, *Los 100 mejores discos del rock nacional* | Wikipédia n'en donne que les 20 (en) ou 10 (es) premiers |
 | The Wire, *100 Records That Set the World on Fire* | Liste alphabétique, sans classement |
