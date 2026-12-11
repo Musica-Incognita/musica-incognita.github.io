@@ -710,12 +710,13 @@ function famPage(id) {
   const sales = new Set(DB.charts.lists.filter(l => l.sales).map(l => l.id)), crit = x => (x.c || []).filter(c => !sales.has(c.replace(/ #\d+$/, '')));
   all.forEach(a => a.albums.forEach(x => { const c = crit(x); if (c.length) albs.push({ a, x, n: c.length, best: Math.min(...c.map(c => +c.split('#')[1] || 999)) }); }));
   albs.sort((p, q) => q.n - p.n || p.best - q.best);
+  // en-tête : nombre de classements critiques, leurs éditeurs au survol (la liste complète serait trop longue)
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › ${esc(f.name)}</div><h2>${esc(f.name)}</h2>
    <div class="sub-t">${T('common.n_subgenres', { n: f.subs.length })} · ${nArt(Object.keys(pos).length)} · ${T('common.n_albums', { n: Object.keys(pos).reduce((n, x) => n + A[x].albums.length, 0) })}</div>
    <div class="clip"><p class="lead">${T('family.subgenres_list', { list: f.subs.map(sLink).join(' · ') })}</p></div>
    <h3>${T('family.key_artists')} <small>· ${T('family.all_subgenres')}</small></h3>
    ${artistTable(top, a => pos[a.id].sid, 'sub', false)}
-   ${albs.length ? `<h3>${T('family.most_cited_albums')} <small>· ${esc(DB.charts.publishers.join(', '))}</small></h3>
+   ${albs.length ? `<h3>${T('family.most_cited_albums')} <small title="${esc(DB.charts.publishers.join(', '))}">· ${T('family.n_rankings', { n: DB.charts.lists.filter(l => !l.sales).length })}</small></h3>
    <ol class="al">${albs.slice(0, 10).map(o => `<li><span class="al-t"><i>${esc(o.x.t)}</i>${o.x.y ? ` (${o.x.y})` : ''} - ${aLink(o.a)}</span>${listen(o.a, o.x)}<div class="al-c">${o.x.c.map(ctag).join('')}</div></li>`).join('')}</ol>` : ''}
    <h3>${T('family.subgenres')}</h3>
    <table class="wt tall"><tr><th>${T('common.subgenre')}</th><th>${T('common.period')}</th><th>${T('common.description')}</th><th>${T('family.key_artists')}</th></tr>${f.subs.map(sid => { const s = S[sid]; const ar = s.artists.map(x => A[x]).filter(a => pass(a));

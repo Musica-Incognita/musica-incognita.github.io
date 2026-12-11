@@ -138,6 +138,14 @@ class Interface(PageTest):
         self.assertEqual(self.js("T('common.n_artists', { n: 2 })"), "2 artistes")
         self.assertEqual(self.js("T('common.n_artists')"), "{n} artistes")
 
+    def test_albums_les_plus_cites_editeurs_au_survol(self):
+        # la liste des éditeurs (18 noms) allongeait l'en-tête : nombre de classements, éditeurs au survol
+        p = self.page
+        self.open("/f/jazz/?lang=fr")
+        small = p.locator("#main h3", has_text="Albums les plus cités").locator("small")
+        expect(small).to_have_text(re.compile(r"^· \d+ classements$"))
+        self.assertIn("Jazzwise", small.get_attribute("title"))
+
     def test_au_hasard_sans_les_filtres(self):
         p = self.page
         self.open("/?lang=fr&sex=f")

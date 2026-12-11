@@ -138,6 +138,10 @@
  "family.all_subgenres": "all subgenres",
  "family.key_artists": "Key artists",
  "family.most_cited_albums": "Albums most cited by critics",
+ "family.n_rankings": {
+  "one": "{n} ranking",
+  "other": "{n} rankings"
+ },
  "family.subgenres": "Subgenres",
  "family.subgenres_list": "Subgenres: {list}.",
  "filters.active": "Active filters",
