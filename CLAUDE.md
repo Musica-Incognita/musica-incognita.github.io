@@ -77,7 +77,8 @@ ne pas oublier :
 - Après une reconstruction, relire `data/reports/build-warnings.txt` (un écart d'année examiné et gardé va dans
   `data/year-checks.json`, une année fausse se corrige dans la seed) et vérifier que
   `data/reports/charts-artistes-absents.tsv` reste vide (hors compilations).
-- Ne jamais contourner un site qui bloque l'accès automatisé (RateYourMusic, NPR…).
+- Ne jamais contourner un site qui bloque l'accès automatisé (RateYourMusic, NPR…). Toutes les requêtes des scripts
+  se présentent sous `USER_AGENT` (`build.py`) : un robot qui dit son nom, jamais un navigateur.
 
 ## Interface
 

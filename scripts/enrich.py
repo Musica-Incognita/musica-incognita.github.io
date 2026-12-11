@@ -26,7 +26,7 @@ import build  # noqa: E402
 ROOT = build.ROOT
 RAW = ROOT / "data" / "cache" / "raw"
 RAW.mkdir(parents=True, exist_ok=True)
-UA = "MusicaIncognita/0.1 (personal, non-commercial music discovery project)"
+UA = build.USER_AGENT
 norm = build.norm
 
 _last = {"mb": 0.0, "wd": 0.0}

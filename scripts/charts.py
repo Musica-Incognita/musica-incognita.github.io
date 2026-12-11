@@ -16,7 +16,7 @@ import build  # noqa: E402
 ROOT = build.ROOT
 RAW = ROOT / "data" / "cache" / "raw" / "charts"
 RAW.mkdir(parents=True, exist_ok=True)
-UA = "Mozilla/5.0 (X11; Linux x86_64) MusicaIncognita/0.1"
+UA = build.USER_AGENT
 
 
 # nombre d'entrées attendu par liste : « size » de data/chart-lists.json (taille publiée)

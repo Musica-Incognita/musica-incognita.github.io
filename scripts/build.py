@@ -15,6 +15,9 @@ OVERRIDES = ROOT / "data" / "overrides.json"
 REPORTS = ROOT / "data" / "reports"  # rapports de contrôle (versionnés, non publiés)
 SITE = ROOT / "_site"  # site construit, hors git
 SITE_URL = "https://musica-incognita.github.io"
+# agent des requêtes réseau (charts.py, enrich.py, worldmap.py) : un robot qui se présente comme tel, jamais comme
+# un navigateur ; un site qui le refuse est exclu, sans contournement
+USER_AGENT = f"MusicaIncognita (personal, non-commercial music discovery site; {SITE_URL})"
 # Langues : une par fichier src/i18n/<code>.json (textes de l'interface, par clé ; "_lang" : nom et locale) ; les noms
 # des familles, sous-genres, pays et classements sont dans data/i18n/<code>.json, sauf pour la langue des seeds.
 DEFAULT_LANG = "en"  # langue par défaut : aperçus des liens, textes écrits dans les pages, clés manquantes ailleurs
