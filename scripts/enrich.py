@@ -294,15 +294,21 @@ pop-rock-indonesiens pop-rock-thailandais v-pop-indie-vietnamiens
 """.split())
 
 
-_cp = ROOT / "data" / "cache" / "canon.json"
-_CANON = json.loads(_cp.read_text()) if _cp.exists() else {}
+def ranked_albums():
+    """Titres (normalisés) des albums classés de chaque artiste, d'après la dernière base construite (data/db.json,
+    rattachements de build.py) ; base absente : aucun album classé (périmètre plus large)."""
+    db = build.load_json(ROOT / "data" / "db.json", {"artists": []})
+    return {a["id"]: {build.norm(x["t"]) for x in a["albums"] if x.get("c")} for a in db["artists"]}
+
+
+_RANKED = ranked_albums()
 
 
 def in_scope(a):
     """Artiste à vérifier : présent dans une scène de niche, avec au moins un album absent des classements."""
     if os.environ.get("MB_SCOPE") == "tout":
         return True
-    unranked = any(f"{build.norm(a['name'])}|{build.norm(x['t'])}" not in _CANON for x in a["albums"])
+    unranked = any(build.norm(x["t"]) not in _RANKED.get(a["id"], ()) for x in a["albums"])
     return unranked and any(s in RISKY_SUBS for s in a["subs"])
 
 

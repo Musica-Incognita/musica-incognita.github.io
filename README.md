@@ -54,7 +54,7 @@ versioned.
 ```
 src/                 pages, style (design tokens), code; src/static/: files copied as is
 data/                seeds (editorial selection), i18n, caches, check reports
-scripts/             make (entry point), build, check, enrich, canon, logo, icons, og, catalogue
+scripts/             make (entry point), build, check, enrich, charts, logo, icons, og, catalogue
 tests/               unit tests; tests/navigateur/: interface tests (Playwright)
 docs/                data, design system, screenshots
 ```

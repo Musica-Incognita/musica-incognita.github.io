@@ -21,22 +21,23 @@ l'interface, voir [design-system/](design-system/) ; pour l'usage du site, le [R
 ```
 data/seeds/*.txt ─┐
 data/i18n/en.json ┤
-classements ──────┼─ canon.py ─→ data/cache/charts.json, canon.json ─┐
-MusicBrainz ──────┴─ enrich.py ─→ data/cache/*.json, raw/*.json ─────┴─ build.py ─→ data/db.json + _site/
+classements ──────┼─ charts.py ─→ data/cache/charts.json ────────┐
+MusicBrainz ──────┴─ enrich.py ─→ data/cache/*.json, raw/*.json ─┴─ build.py ─→ data/db.json + _site/
 ```
 
 | Commande | Effet |
 |---|---|
-| `python3 scripts/make.py data [étapes]` | `canon.py` (classements), puis `enrich.py` (MusicBrainz), puis `build.py`. Long, réseau |
+| `python3 scripts/make.py data [étapes]` | `charts.py` (classements), `build.py`, `enrich.py` (MusicBrainz), puis `build.py` à nouveau. Long, réseau |
 | `python3 scripts/make.py site` | `build.py` seul : quelques secondes, sans réseau |
 | `python3 scripts/make.py check` | construit et vérifie (voir [Rapports de contrôle](#rapports-de-contrôle)) |
 
-- `canon.py` passe avant `enrich.py` : ce dernier lit `data/cache/canon.json` pour choisir les artistes à vérifier.
+- `charts.py` ne fait que télécharger et lire les listes ; `build.py` rattache leurs entrées aux fiches. `enrich.py`
+  lit ces rattachements dans `data/db.json` pour choisir les artistes à vérifier : d'où une construction avant lui.
 - `enrich.py` est incrémental (cache dans `data/cache/raw/`) : on peut l'arrêter et le relancer. Étapes : `mb` (artistes),
   `mbrg` (albums), `export`, `mbdisc` (taille des discographies, après `export` dont il lit le résultat). Exemple : `python3 scripts/make.py data mb mbrg export mbdisc`. Les caches sont écrits de façon atomique :
   un arrêt en cours d'écriture ne les corrompt pas. Un échec réseau (coupure, 503 répétés) n'est jamais mis en cache :
   l'entrée est redemandée au passage suivant. `--retry-empty` redemande aussi les recherches vides déjà en cache
-  (`python3 scripts/enrich.py --retry-empty mb mbrg export mbdisc`). `canon.py` s'arrête sans rien écrire si une liste a moins de 90 %
+  (`python3 scripts/enrich.py --retry-empty mb mbrg export mbdisc`). `charts.py` s'arrête sans rien écrire si une liste a moins de 90 %
   des entrées attendues (`EXPECTED`), sauf avec `--force`.
 - Identification (`choose()` dans `enrich.py`) : parmi les homonymes trouvés par la recherche, celui dont la
   discographie contient des albums de la seed. Sinon (discographie non interrogée), le mieux noté par MusicBrainz parmi
@@ -55,7 +56,7 @@ MusicBrainz ──────┴─ enrich.py ─→ data/cache/*.json, raw/*.j
 - Variables : `MB_GAP` (secondes entre deux requêtes MusicBrainz, 1,6 par défaut) ; `MB_SCOPE=tout` pour vérifier
   toutes les discographies. Par défaut, seules les scènes de niche (`RISKY_SUBS` dans `enrich.py`) sont vérifiées.
   `MB_SCOPE=tout` demande plusieurs heures de requêtes : ne le lancer que volontairement.
-- Les pages des classements téléchargées par `canon.py` (`data/cache/raw/canon/`) restent hors du dépôt : ce sont des
+- Les pages des classements téléchargées par `charts.py` (`data/cache/raw/charts/`) restent hors du dépôt : ce sont des
   copies de sites tiers, retéléchargées si besoin.
 - `data/db.json` (base complète) est généré et hors du dépôt ; la page en reçoit une version compacte (`assets/db.js`).
 
@@ -185,7 +186,7 @@ depuis 2026-12 (l'historique reste dans git). Vagues successives :
 | `data/year-checks.json` | Écarts d'année seed / MusicBrainz déjà examinés (clé `Artiste\|Titre` : `seed`, `mb`, `note`) : plus signalés dans `build-warnings.txt` tant que ces deux années ne changent pas |
 | `data/cache/wikidata.json` | Articles Wikipédia par identifiant MusicBrainz, dans chaque langue du site (`enrich.py wiki`, Wikidata, CC0) : `{mbid: [{"q": élément, "wiki": {langue: titre}, "cc", "year"}]}`. Plusieurs éléments (erreur de Wikidata) : `build.py` garde celui dont l'année est celle de l'artiste à deux ans près. Lien de la fiche : article dans la langue choisie, sinon en anglais, sinon dans une autre langue du site |
 | `data/overrides.json` (facultatif) | Corrections par artiste : `{"identifiant-artiste": {"country": "FR", "g": "f", "mbid": "…", "wiki": {"fr": "…"}, "note": "…"}}`. `wiki` impose les articles Wikipédia (`null` : aucun). `country` et `g` (composition) priment sur les seeds ; `mbid` impose l'identifiant MusicBrainz (`null` : ne pas identifier), lu par `enrich.py` (relancer `enrich.py mb export` : `mb` va chercher un identifiant absent des résultats de recherche) ; `note` : la raison |
-| `CHART_ARTIST_ALIASES` (`build.py`) | Noms d'artistes des classements différents de ceux de la base (table unique, utilisée aussi par `canon.py`) |
+| `CHART_ARTIST_ALIASES` (`build.py`) | Noms d'artistes des classements différents de ceux de la base |
 | `ALBUM_ARTIST` (`build.py`) | Album crédité à un autre nom que son artiste, par album (compilation de producteur, album d'un groupe crédité à son leader) ; seules les listes NME voient en plus leurs colonnes artiste et album inversées quand l'artiste est inconnu |
 | `ROUTE_ALIASES` (`build.py`) | Anciennes adresses (identifiant renommé, fiche fusionnée) : la nouvelle page y est aussi écrite et l'application corrige l'adresse. Une entrée par renommage d'un artiste, d'un sous-genre ou d'une famille dont des liens ont pu circuler |
 | `CHART_LISTS`, `CHART_URL`, `CHART_WEIGHT` (`build.py`) | Classements utilisés : nom, adresse, poids |
@@ -226,7 +227,6 @@ Dans `data/reports/`, versionnés pour suivre leur évolution d'une mise à jour
 |---|---|---|---|
 | `build-warnings.txt` | `build.py` | Années différentes de MusicBrainz, références inconnues, doublons, traductions manquantes | À relire après chaque changement de seeds |
 | `charts-artistes-absents.tsv` | `build.py` | Crédits de classement qu'aucune fiche n'accueille | Vide, hors compilations |
-| `canon-unmatched.tsv` | `canon.py` | Entrées de classement absentes de la sélection éditoriale | Candidats à ajouter, ou à ignorer |
 | `verification-report.tsv` | `enrich.py` | Albums introuvables, pays ou genre divergents d'après MusicBrainz | À examiner au cas par cas |
 
 `check.py` (même en `--static`, donc à chaque déploiement) refuse aussi : un album du classement absent de sa fiche, un
@@ -260,10 +260,10 @@ change pas (elle vient de son nom).
 
 **Ajouter un classement**
 
-1. Dans `canon.py` : un analyseur qui renvoie `{rang: (artiste, album, année)}`, ajouté à `lists` dans `main()`, et la
+1. Dans `charts.py` : un analyseur qui renvoie `{rang: (artiste, album, année)}`, ajouté à `lists` dans `main()`, et la
    taille attendue dans `EXPECTED`. Une liste en tableau Wikipédia se lit avec `wp_table()` (langue, page, colonnes).
 2. Dans `build.py` : l'identifiant dans `CHART_LISTS` (nom complet, nom court), son adresse dans `CHART_URL`, et
    `CHART_WEIGHT` à 0,5 si c'est un classement de genre ou national. Un artiste crédité autrement que dans la base
    (« Zucchero Fornaciari ») va dans `CHART_ARTIST_ALIASES`.
 3. Le nom anglais dans `data/i18n/en.json` (`charts`) si besoin.
-4. `python3 scripts/make.py data`, puis relire `canon-unmatched.tsv` et `charts-artistes-absents.tsv`.
+4. `python3 scripts/make.py data`, puis relire `charts-artistes-absents.tsv`.

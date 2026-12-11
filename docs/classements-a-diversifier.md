@@ -69,14 +69,14 @@ champ `c` (classements), et les albums de `charts.albums` par famille de leur ar
 
 Mécanisme existant (détail : `docs/donnees.md`, sections « Sources » et « Classement agrégé ») :
 
-1. `scripts/canon.py` : un analyseur qui renvoie `{rang: (artiste, album, année)}`, ajouté à `lists` dans `main()`.
-   Le cache des pages téléchargées va dans `data/cache/raw/canon/` (hors git) ; `canon.py` refuse d'écrire si une
+1. `scripts/charts.py` : un analyseur qui renvoie `{rang: (artiste, album, année)}`, ajouté à `lists` dans `main()`.
+   Le cache des pages téléchargées va dans `data/cache/raw/charts/` (hors git) ; `charts.py` refuse d'écrire si une
    liste a moins de 90 % de ses entrées.
 2. `scripts/build.py` : l'identifiant dans `CHART_LISTS`, l'adresse dans `CHART_URL` (page « À propos »), et le poids
    dans `CHART_WEIGHT` si la liste est consacrée à un genre (0,5 aujourd'hui pour Metal et Hip-hop).
 3. Traduction du nom de la liste dans chaque `data/i18n/<code>.json` (`check.py` le vérifie).
-4. Relancer `canon.py`, `build.py`, relire `data/reports/charts-artistes-absents.tsv` (artistes de la liste absents
-   des seeds) et `data/reports/canon-unmatched.tsv` (albums non rapprochés), puis `check.py`.
+4. Relancer `charts.py`, `build.py`, relire `data/reports/charts-artistes-absents.tsv` (artistes de la liste absents
+   des seeds), puis `check.py`.
 
 ### Place des listes de genre dans le classement agrégé (tranché le 2026-12-10)
 
@@ -184,11 +184,11 @@ si elle fait monter des scènes de niche de ces familles.
 
 ## Résultats de la recherche (2026-12-10)
 
-Méthode : recherches web par famille et par langue, puis **une seule requête par page** avec l'agent de `canon.py`
+Méthode : recherches web par famille et par langue, puis **une seule requête par page** avec l'agent de `charts.py`
 (`MusicaIncognita/0.1`), sans contournement : une page qui refuse l'accès est notée comme telle et exclue. La colonne
 « Artistes cités » compte les artistes de la base dont le nom apparaît dans la page : c'est un **ordre de grandeur**
 (le menu ou les articles liés d'une page peuvent ajouter des noms ; les noms écrits en coréen, chinois ou cyrillique ne
-sont pas reconnus, d'où des chiffres bas pour ces listes). Le rapprochement exact se fera avec `canon.py`.
+sont pas reconnus, d'où des chiffres bas pour ces listes). Le rapprochement exact se fera avec `charts.py`.
 
 Wikipédia limite les requêtes rapprochées (réponse 429 après une dizaine d'appels de recherche) : espacer les appels.
 
@@ -199,7 +199,7 @@ Wikipédia limite les requêtes rapprochées (réponse 429 après une dizaine d'
 | Musiques d'Europe | Rolling Stone Italia, *I 100 dischi italiani più belli di sempre* (2012) | 100 | Wikipédia (it), « I 100 migliori album italiani secondo Rolling Stone » | 101 (80) | Déjà utilisée pour repérer des artistes ; meilleur rendement de la recherche |
 | Amérique latine | Rolling Stone Brasil, *Os 100 maiores discos da música brasileira* (2007) | 100 | Wikipédia (pt) | 55 (49) | Déjà utilisée pour repérer des artistes |
 | Amérique latine | Rolling Stone (US), *The 50 Best Latin-American Rock Albums* (2023) | 50 | rollingstone.com, lisible | 130 (59) | Liste récente, six décennies |
-| Amérique latine | Rolling Stone Argentina, *Los 100 mejores discos del rock nacional* (2013) | 100 | Wikipédia (en) | 20 (13) | Déjà utilisée ; peu de noms reconnus sur la page anglaise, à vérifier avec `canon.py` |
+| Amérique latine | Rolling Stone Argentina, *Los 100 mejores discos del rock nacional* (2013) | 100 | Wikipédia (en) | 20 (13) | Déjà utilisée ; peu de noms reconnus sur la page anglaise, à vérifier avec `charts.py` |
 | Amérique latine | Ara (Catalogne), *Los 600 mejores discos latinoamericanos* (1920-2022) | 600 | es.ara.cat, lisible | 52 (39) | Vérifier qu'il s'agit d'un classement numéroté et non d'une sélection par décennie |
 | Moyen-Orient & Asie | Kyunghyang Shinmun & Gaseum Network, *한국대중음악 100대 명반* (2007) | 100 | Wikipédia (ko) | 14 (noms en coréen non comptés) | Déjà utilisée ; Corée |
 | Moyen-Orient & Asie | *台灣流行音樂200最佳專輯* (1975-1992) | 200 | Wikipédia (zh) | 2 (noms en chinois non comptés) | Déjà utilisée ; Taïwan |
@@ -258,7 +258,7 @@ Wikipédia limite les requêtes rapprochées (réponse 429 après une dizaine d'
 Après ces décisions, dans l'ordre d'intégration proposé (familles sans badge d'abord) :
 
 1. Rolling Stone Italia, 100 albums italiens (Wikipédia it) : Musiques d'Europe. **Intégrée le 2026-12-11** (`RS Italia`,
-   analyseur générique `wp_table()` de `canon.py`) : 99 albums rattachés, le 100e est une compilation (« Artisti vari »).
+   analyseur générique `wp_table()` de `charts.py`) : 99 albums rattachés, le 100e est une compilation (« Artisti vari »).
 2. Moyen-Orient & Asie :
    - Rolling Stone Indonesia, 150 (Wikipédia id) : **intégrée le 2026-12-11** (`RS Indonesia`), 143 albums rattachés,
      les 7 autres sont des compilations.

@@ -542,13 +542,48 @@ def trim_albums(artists, subgenres, charts, limit):
                     del sub["picks"][a["id"]]
 
 
+def chart_album_finder(artists):
+    """Rapprochement direct d'une entrée de classement avec un album des seeds -> clé « artiste|album » (normalisés) ou
+    None : même artiste (alias, article « The ») et même titre, ou un titre contenu dans l'autre (sauf album éponyme) ;
+    artistes composés (« Simon & Garfunkel ») en dernier recours. aggregate_charts() complète par ses propres règles."""
+    index = {}
+    for a in artists.values():
+        for x in a["albums"]:
+            index.setdefault(norm(a["name"]), {})[norm(x["t"])] = norm(a["name"]) + "|" + norm(x["t"])
+    alias = {norm(a["name"]).removeprefix("the"): norm(a["name"]) for a in artists.values()}
+
+    def find(art, alb):
+        art = CHART_ARTIST_ALIASES.get(art, art)
+        na = norm(art)
+        for cand in (na, na.removeprefix("the"), alias.get(na.removeprefix("the"), "")):
+            if cand in index:
+                albs = index[cand]
+                nb = norm(alb)
+                if nb in albs:
+                    return albs[nb]
+                for k, v in albs.items():
+                    # inclusion d'un titre dans l'autre, sauf album éponyme (« Led Zeppelin » ≠ « Led Zeppelin IV »)
+                    if title_contains(nb, k) and not {nb, k} & {na, "the" + na.removeprefix("the"), cand}:
+                        return v
+        # artistes composés (« Simon & Garfunkel », « Eric B. & Rakim ») ou crédits avec « and »
+        for k, albs in index.items():
+            if len(k) > 5 and (k in na or na in k):
+                nb = norm(alb)
+                if nb in albs:
+                    return albs[nb]
+        return None
+    return find
+
+
 def aggregate_charts(artists):
     """Classement agrégé : chaque position vaut autant de points que son rang (1er = 1 point) ; une place dans le
     top 3 d'un classement compte trois fois dans la moyenne, dans le top 10 deux fois ; on classe par moyenne croissante, puis par nombre de classements décroissant, puis en comparant les positions triées
     (la meilleure d'abord) ; à égalité parfaite, ex aequo (rang partagé, le suivant saute : 1, 2, 2, 4).
     Les albums d'un poids total d'au moins 2 passent d'abord ; les autres suivent, par poids décroissant puis par
     moyenne. Le classement compte AGG_MAX albums au plus, coupé à la dernière centaine complète (moins de 100 : tous)."""
-    entries = load_json(CACHE / "charts.json", [])
+    find = chart_album_finder(artists)
+    entries = [dict(e, key=find(e["artist"], e["album"]), an=norm(CHART_ARTIST_ALIASES.get(e["artist"], e["artist"])).removeprefix("the"))
+               for e in load_json(CACHE / "charts.json", [])]  # entrées de scripts/charts.py : liste, rang, artiste, album, année
     bykey = defaultdict(list)
     for a in artists.values():
         for i, alb in enumerate(a["albums"]):
@@ -981,8 +1016,7 @@ def main():
         wiki = o["wiki"] if "wiki" in o else wiki_articles(a, wikidata.get(a.get("mbid") or "", []), warn)
         if wiki: a["wiki"] = dict(sorted(wiki.items()))
 
-    # badges des classements : posés par aggregate_charts() à partir de data/cache/charts.json (canon.json ne sert
-    # qu'à enrich.py, pour choisir les artistes à vérifier)
+    # badges des classements : posés par aggregate_charts() à partir de data/cache/charts.json (scripts/charts.py)
     charts = aggregate_charts(artists)
     trim_albums(artists, subgenres, charts, MAX_ALBUMS)
 

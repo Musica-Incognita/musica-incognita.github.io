@@ -1,13 +1,11 @@
 #!/usr/bin/env python3
-"""Télécharge les classements d'albums et les associe aux albums de la base.
+"""Télécharge et lit les classements d'albums (le rattachement aux fiches se fait dans build.py).
 
 Sources : les listes de CHART_LISTS (scripts/build.py) : Rolling Stone, Pitchfork, NME, Paste, Apple Music,
 Metal Hammer, la liste Wikipédia des meilleures ventes et des listes nationales (Rolling Stone Italia…) ; adresses dans CHART_URL, tailles attendues dans EXPECTED.
 
-Résultats : data/cache/charts.json (toutes les entrées, lu par build.py) et data/cache/canon.json
-{ "artiste|album" (normalisés) : ["RS500 #12", ...] } (lu par enrich.py pour choisir les artistes à vérifier) ;
-rapport data/reports/canon-unmatched.tsv. Arrêt sans rien écrire si une liste est incomplète (--force pour passer outre).
-Les pages brutes sont mises en cache dans data/cache/raw/canon/.
+Résultat : data/cache/charts.json, toutes les entrées {list, pos, artist, album, y}, lu par build.py. Arrêt sans rien
+écrire si une liste est incomplète (--force pour passer outre). Pages brutes en cache dans data/cache/raw/charts/.
 """
 import html, json, re, sys, time, urllib.request
 from pathlib import Path
@@ -16,10 +14,9 @@ sys.path.insert(0, str(Path(__file__).parent))
 import build  # noqa: E402
 
 ROOT = build.ROOT
-RAW = ROOT / "data" / "cache" / "raw" / "canon"
+RAW = ROOT / "data" / "cache" / "raw" / "charts"
 RAW.mkdir(parents=True, exist_ok=True)
 UA = "Mozilla/5.0 (X11; Linux x86_64) MusicaIncognita/0.1"
-norm = build.norm
 
 
 # nombre d'entrées attendu par liste (taille publiée ; Ventes : longueur de la liste Wikipédia en 2026)
@@ -301,37 +298,7 @@ def louder(slug, tag, pages):
 
 
 def main():
-    _, _, artists, _ = build.parse_seeds(lambda *_: None)
-    index = {}
-    for a in artists.values():
-        for x in a["albums"]:
-            index.setdefault(norm(a["name"]), {})[norm(x["t"])] = norm(a["name"]) + "|" + norm(x["t"])
-    alias = {norm(a["name"]).removeprefix("the"): norm(a["name"]) for a in artists.values()}
-
-    ALIASES = build.CHART_ARTIST_ALIASES  # table unique, partagée avec build.py
-
-    def find(art, alb):
-        art = ALIASES.get(art, art)
-        na = norm(art)
-        for cand in (na, na.removeprefix("the"), alias.get(na.removeprefix("the"), "")):
-            if cand in index:
-                albs = index[cand]
-                nb = norm(alb)
-                if nb in albs:
-                    return albs[nb]
-                for k, v in albs.items():
-                    # inclusion d'un titre dans l'autre, sauf album éponyme (« Led Zeppelin » ≠ « Led Zeppelin IV »)
-                    if build.title_contains(nb, k) and not {nb, k} & {na, "the" + na.removeprefix("the"), cand}:
-                        return v
-        # artistes composés (« Simon & Garfunkel », « Eric B. & Rakim ») ou crédits avec « and »
-        for k, albs in index.items():
-            if len(k) > 5 and (k in na or na in k):
-                nb = norm(alb)
-                if nb in albs:
-                    return albs[nb]
-        return None
-
-    canon, unmatched, entries = {}, [], []
+    entries = []
     lists = [("RS500", rs500()),
              ("RS 2000s", rs_gallery("100-best-albums-of-the-2000s-153375", "rs2000s", 100)),
              ("RS 21e", rs_gallery("best-albums-21st-century-1235177256", "rs21", 250)),
@@ -372,24 +339,16 @@ def main():
             if l2 == lid:
                 lst[p2] = v
         for pos, (art, alb, y) in sorted(lst.items()):
-            key = find(art, alb)
-            entries.append({"list": lid, "pos": pos, "artist": art, "album": alb, "y": y, "key": key,
-                            "an": norm(ALIASES.get(art, art)).removeprefix("the")})
-            if key:
-                canon.setdefault(key, []).append(f"{lid} #{pos}")
-            else:
-                unmatched.append(f"{lid} #{pos}\t{art}\t{alb}")
+            entries.append({"list": lid, "pos": pos, "artist": art, "album": alb, "y": y})
     # une liste qui ne se télécharge plus, ou dont la page a changé, ne doit pas disparaître du classement en silence
     count = {lid: len(lst) for lid, lst in lists}
     short = [f"{lid} : {count.get(lid, 0)} entrées sur {n}" for lid, n in EXPECTED.items() if count.get(lid, 0) < 0.9 * n]
     if short and "--force" not in sys.argv:
         sys.exit("Listes incomplètes (moins de 90 % des entrées attendues), rien n'est écrit :\n  " + "\n  ".join(short)
-                 + "\nVérifier la page source (data/cache/raw/canon/), ou relancer avec --force pour écrire quand même.")
-    (ROOT / "data" / "cache" / "canon.json").write_text(json.dumps(canon, ensure_ascii=False, indent=0), encoding="utf-8")
-    # toutes les entrées de classement, y compris les albums absents de la base (page d'agrégation)
+                 + "\nVérifier la page source (data/cache/raw/charts/), ou relancer avec --force pour écrire quand même.")
+    # toutes les entrées de classement ; build.py les rattache aux fiches (aggregate_charts)
     (ROOT / "data" / "cache" / "charts.json").write_text(json.dumps(entries, ensure_ascii=False, indent=0), encoding="utf-8")
-    (ROOT / "data" / "reports" / "canon-unmatched.tsv").write_text("\n".join(unmatched) + "\n", encoding="utf-8")
-    print(f"  {len(canon)} albums de la base figurent dans un classement ; {len(unmatched)} entrées de classement absentes de la base")
+    print(f"  {len(entries)} entrées de classement, {len(lists)} listes -> data/cache/charts.json")
 
 
 if __name__ == "__main__":

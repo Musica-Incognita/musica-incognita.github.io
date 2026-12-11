@@ -10,7 +10,8 @@
     python3 scripts/make.py all               # data, images, check
 
 Ordre des dépendances :
-- canon.py écrit data/cache/canon.json, que enrich.py lit (périmètre des vérifications) : classements d'abord ;
+- charts.py écrit data/cache/charts.json, que build.py rattache aux fiches ; enrich.py lit ces rattachements dans
+  data/db.json (périmètre des vérifications) : classements, construction, MusicBrainz, puis construction finale ;
 - icons.py part du logo écrit par logo.py ;
 - og.py rend ses images avec le site construit (_site/assets/app.css), qu'il faut reconstruire ensuite pour les y copier.
 
@@ -52,7 +53,8 @@ def data(*stages):
     scope = os.environ.get("MB_SCOPE") or "scènes de niche"
     print(f"Mise à jour des données : téléchargement des classements, puis requêtes MusicBrainz et Wikidata "
           f"(périmètre : {scope}). Long (limite de débit), relance incrémentale possible.", flush=True)
-    run("canon.py")
+    run("charts.py")
+    run("build.py")  # rattachements des classements, lus par enrich.py
     run("enrich.py", *stages)
     run("build.py")
 

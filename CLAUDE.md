@@ -44,8 +44,8 @@ Mettre ces documents à jour avec le code.
 - `scripts/build.py` : lit `data/seeds/*.txt`, les caches MusicBrainz et `data/cache/charts.json`,
   rattache les albums classés aux fiches, calcule le classement agrégé, limite les albums (`MAX_ALBUMS`), écrit
   `data/db.json` (hors git), les rapports `data/reports/` et le site. Rapide (quelques secondes), sans réseau.
-- `scripts/canon.py` : télécharge et analyse les classements (cache dans `data/cache/raw/canon/`, hors git), écrit
-  `data/cache/charts.json`. Pour ajouter une liste : un analyseur qui renvoie `{rang: (artiste, album, année)}`,
+- `scripts/charts.py` : télécharge et lit les classements (cache dans `data/cache/raw/charts/`, hors git), écrit
+  `data/cache/charts.json` ; `build.py` en rattache les entrées aux fiches (`aggregate_charts`). Pour ajouter une liste : un analyseur qui renvoie `{rang: (artiste, album, année)}`,
   l'entrée dans `lists` de `main()`, puis l'identifiant dans `CHART_LISTS` (et `CHART_WEIGHT` si liste de genre ;
   la liste des meilleures ventes compte comme un classement normal, par choix de l'utilisateur) de `build.py`.
 - `scripts/enrich.py` : MusicBrainz (lent : limite de débit, beaucoup de 503 ; `MB_GAP`, `MB_SCOPE`). Étapes :

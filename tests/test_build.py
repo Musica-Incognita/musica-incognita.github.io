@@ -1,4 +1,4 @@
-"""Tests de scripts/build.py (et des tables de canon.py / og.py) : lecture des seeds, classement agrégé, albums
+"""Tests de scripts/build.py (et des tables de charts.py / og.py) : lecture des seeds, classement agrégé, albums
 affichés, base compacte. Lancés par check.py (aussi en CI) ou seuls : python3 -m unittest discover -s tests"""
 import json
 import shutil
@@ -244,8 +244,8 @@ class TestCharts(unittest.TestCase):
 
 class TestTables(unittest.TestCase):
     def test_chart_tables_agree(self):
-        import canon
-        self.assertEqual(set(canon.EXPECTED), set(build.CHART_LISTS))
+        import charts
+        self.assertEqual(set(charts.EXPECTED), set(build.CHART_LISTS))
         self.assertEqual(set(build.CHART_URL), set(build.CHART_LISTS))
         self.assertLessEqual(build.SALES_LISTS, set(build.CHART_LISTS))
         self.assertNotIn("Wikipédia", build.publishers())
