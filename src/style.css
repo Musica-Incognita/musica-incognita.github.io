@@ -541,6 +541,11 @@ ol.al.plain li::before{content:none}
   .hero .figs{gap:var(--s-4)}
   h3{font-size:var(--t-md)}
   .infobox{float:none;width:100%;margin:0 0 var(--s-4)}
+  /* fiche artiste : le bandeau ne garde que le nom, centré ; légende « Informations générales » masquée à l'écran
+     (gardée pour les lecteurs d'écran) */
+  main>div.w:has(.art-s)>.ph>.crumb{display:none}
+  main>div.w:has(.art-s)>.ph>h2{text-align:center}
+  .pg:has(.art-s) .infobox caption{position:absolute;width:var(--bw);height:var(--bw);overflow:hidden;clip-path:inset(50%);white-space:nowrap}
   .art-s ol.al li{font-size:var(--t-lead)}
   .art-s ol.al i,.art-s ol.al li::before{font-size:var(--t-md)}
   .cols{grid-template-columns:minmax(0,1fr)}

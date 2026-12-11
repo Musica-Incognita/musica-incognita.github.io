@@ -38,6 +38,8 @@ masqués par défaut et affichés dans ce bloc.
 ## Contenus
 - `main` sans filet ; contenu pleine largeur.
 - `h3` en `--t-md`.
+- Fiche artiste : bandeau réduit au nom, centré (fil d'Ariane masqué) ; bloc des informations pleine largeur collé au
+  bandeau, sans sa légende « Informations générales » (masquée à l'écran, gardée pour les lecteurs d'écran).
 - Accueil : une seule colonne de cartes ; chiffres clés plus serrés (`--s-4`).
 - **Infobox** : ne flotte plus, pleine largeur, au-dessus du texte.
 - **Tableaux en fiches** : chaque ligne devient une carte (bordure `--line`, rayon `--r-md`, fond `--box`, marge
