@@ -1,8 +1,8 @@
 {
 "site": {
 "subgenres": 494,
-"artists": 5956,
-"albums": 8951,
+"artists": 5965,
+"albums": 8960,
 "countries": 184
 },
 "families": {
@@ -58,7 +58,7 @@
 "indie-rock-2000s",
 "indie-rock-contemporain"
 ],
-"artists": 535
+"artists": 537
 },
 "punk": {
 "subs": [
@@ -141,7 +141,7 @@
 "metal-japonais-kawaii-metal",
 "metal-avant-garde"
 ],
-"artists": 439
+"artists": 440
 },
 "electronic": {
 "subs": [
@@ -191,7 +191,7 @@
 "edm-electro-house",
 "deconstructed-club"
 ],
-"artists": 414
+"artists": 417
 },
 "drum-bass": {
 "subs": [
@@ -260,7 +260,7 @@
 "rap-espagnol-latino",
 "rap-japonais-coreen"
 ],
-"artists": 401
+"artists": 402
 },
 "french-language-rap": {
 "subs": [
@@ -270,7 +270,7 @@
 "rap-quebecois",
 "rap-d-afrique-francophone"
 ],
-"artists": 54
+"artists": 55
 },
 "soul-r-b-funk": {
 "subs": [
@@ -334,7 +334,7 @@
 "jazz-contemporain-americain",
 "nouvelle-scene-jazz-uk"
 ],
-"artists": 287
+"artists": 288
 },
 "blues": {
 "subs": [
