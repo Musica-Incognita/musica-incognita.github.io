@@ -84,8 +84,8 @@ RateYourMusic n'a pas pu être utilisé : le site bloque tout accès automatisé
 
 ## Format des seeds
 
-Un fichier par famille, `data/seeds/NN_<famille>.txt` (`01_rock.txt` … `21_musique-classique.txt`), dans l'ordre des
-familles ; `00_familles.txt` fixe cet ordre (place à l'accueil, couleur). Les fichiers sont lus dans l'ordre alphabétique.
+Un fichier par famille, `data/seeds/NN_<famille>.txt` (`01_rock.txt` … `21_classical-music.txt`, nommés d'après l'identifiant), dans l'ordre des
+familles ; `00_familles.txt` fixe cet ordre (place à l'accueil, couleur) et l'identifiant anglais de chaque famille. Les fichiers sont lus dans l'ordre alphabétique.
 L'ordre des blocs `##` d'un fichier est celui des sous-genres de la famille sur le site (par filiation et par époque),
 l'ordre des lignes d'un bloc celui de ses artistes (définitions et références `@` mêlées). Exemple :
 
@@ -102,7 +102,8 @@ LTJ Bukem
 
 | Ligne | Sens |
 |---|---|
-| `# FAMILY Nom` | Ouvre une famille (créée si elle n'existe pas encore, complétée sinon) |
+| `# FAMILY Nom \| identifiant` | Déclare une famille et son identifiant anglais (adresse `/f/<identifiant>/`, couleur, image d'aperçu), dans `00_familles.txt` |
+| `# FAMILY Nom` | Ouvre une famille déjà déclarée (ou la crée, identifiant tiré du nom) |
 | `## Nom \| époque \| description` | Ouvre un sous-genre ; époque et description facultatives. Un `## Nom` déjà défini dans la même famille complète le sous-genre existant |
 | `Artiste \| pays \| composition \| albums > proches` | Définit un artiste dans le sous-genre courant |
 | `@Artiste` ou `Artiste` seul | Ajoute un artiste déjà défini ailleurs au sous-genre courant |

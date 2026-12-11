@@ -123,6 +123,16 @@ class LectureSeeds(unittest.TestCase):
             self.assertNotIn("orphan", artists)
             self.assertTrue(any("b.txt:1" in w for w in warnings))
 
+    def test_identifiant_de_famille_explicite(self):
+        # « # FAMILY Nom | identifiant » : identifiant anglais, repris quand la famille est rouverte par son seul nom
+        fams = "# FAMILY Électronique | electronic\n# FAMILY Rock\n"
+        seeds = "# FAMILY Électronique\n## Techno\nJeff Mills | US | m | Waveform Transmission Vol. 1 (1992)\n" \
+                "# FAMILY Électronique | autre\n"
+        with Seeds(a=fams, b=seeds) as ((fams, subgenres, _, _), warnings):
+            self.assertEqual([f["id"] for f in fams], ["electronic", "rock"])  # sans identifiant : tiré du nom
+            self.assertEqual(subgenres[0]["family"], "electronic")
+            self.assertTrue(any("identifiant « autre »" in w for w in warnings))
+
     def test_ordre_du_sous_genre_ordre_des_lignes(self):
         # ordre d'un sous-genre = ordre de ses lignes, références « @ » comprises, même vers un artiste défini plus loin
         seeds = BASE + "## Glam rock\n@Suzi Quatro\nSweet | GB | m | Desolation Boulevard (1974)\n"

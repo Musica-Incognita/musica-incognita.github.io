@@ -1,25 +1,26 @@
 # Ordre des familles (menu latéral). Leur colonne et leur couleur à l’accueil sont fixées dans src/app.js (FAM_COLS, FAM_COLOR).
 # Une famille absente de cette liste se place après, dans l'ordre où les seeds la rencontrent.
+# « | identifiant » : identifiant anglais de la famille (adresse /f/<identifiant>/, couleur, image d'aperçu).
 # Une famille par fichier (01_rock.txt …) : l'ordre des blocs ## et des lignes y est celui du site (docs/donnees.md).
 
-# FAMILY Rock
-# FAMILY Punk
-# FAMILY Metal
-# FAMILY Électronique
-# FAMILY Drum & bass
-# FAMILY Bass music
-# FAMILY Hip-hop
-# FAMILY Rap francophone
-# FAMILY Soul, R&B & funk
-# FAMILY Jazz
-# FAMILY Blues
-# FAMILY Country & folk
-# FAMILY Pop
-# FAMILY Chanson & pop francophone
-# FAMILY Reggae & Caraïbes
-# FAMILY Amérique latine
-# FAMILY Afrique
-# FAMILY Moyen-Orient, Maghreb & Asie
-# FAMILY Classique moderne, expérimental & BO
-# FAMILY Musiques d'Europe
-# FAMILY Musique classique
+# FAMILY Rock | rock
+# FAMILY Punk | punk
+# FAMILY Metal | metal
+# FAMILY Électronique | electronic
+# FAMILY Drum & bass | drum-bass
+# FAMILY Bass music | bass-music
+# FAMILY Hip-hop | hip-hop
+# FAMILY Rap francophone | french-language-rap
+# FAMILY Soul, R&B & funk | soul-r-b-funk
+# FAMILY Jazz | jazz
+# FAMILY Blues | blues
+# FAMILY Country & folk | country-folk
+# FAMILY Pop | pop
+# FAMILY Chanson & pop francophone | french-chanson-pop
+# FAMILY Reggae & Caraïbes | reggae-caribbean
+# FAMILY Amérique latine | latin-america
+# FAMILY Afrique | africa
+# FAMILY Moyen-Orient, Maghreb & Asie | middle-east-maghreb-asia
+# FAMILY Classique moderne, expérimental & BO | modern-classical-experimental-soundtracks
+# FAMILY Musiques d'Europe | european-music
+# FAMILY Musique classique | classical-music

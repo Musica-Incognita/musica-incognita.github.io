@@ -122,19 +122,19 @@ Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 | 1 | Jazz | `jazz` | 280° | vive | `oklch(0.49 0.210 280)` | `oklch(0.75 0.127 280)` | `oklch(0.49 0.286 280)` | blanc `--on-fc` |
 | 1 | Blues | `blues` | 264° | vive | `oklch(0.49 0.210 264)` | `oklch(0.75 0.124 264)` | `oklch(0.49 0.276 264)` | blanc `--on-fc` |
 | 2 | Pop | `pop` | 352° | vive, aplat clair imposé | `oklch(0.49 0.197 352)` | `oklch(0.75 0.171 352)` | `oklch(0.74 0.180 352)` | encre `--ink` |
-| 2 | Chanson & pop francophone | `chanson-pop-francophone` | 328° | vive | `oklch(0.49 0.210 328)` | `oklch(0.75 0.180 328)` | `oklch(0.75 0.250 328)` | encre `--ink` |
-| 2 | Électronique | `electronique` | 95° | vive | `oklch(0.49 0.098 95)` | `oklch(0.75 0.149 95)` | `oklch(0.88 0.175 95)` | encre `--ink` |
+| 2 | Chanson & pop francophone | `french-chanson-pop` | 328° | vive | `oklch(0.49 0.210 328)` | `oklch(0.75 0.180 328)` | `oklch(0.75 0.250 328)` | encre `--ink` |
+| 2 | Électronique | `electronic` | 95° | vive | `oklch(0.49 0.098 95)` | `oklch(0.75 0.149 95)` | `oklch(0.88 0.175 95)` | encre `--ink` |
 | 2 | Drum & bass | `drum-bass` | 112° | vive | `oklch(0.49 0.105 112)` | `oklch(0.75 0.161 112)` | `oklch(0.9 0.193 112)` | encre `--ink` |
 | 2 | Bass music | `bass-music` | 105° | ton « olive » | `oklch(.45 .09 105)` | `oklch(.80 .10 105)` | `oklch(.45 .09 105)` | blanc `--on-fc` |
 | 2 | Hip-hop | `hip-hop` | 55° | ton « brown » | `oklch(.44 .09 55)` | `oklch(.76 .08 60)` | `oklch(.45 .095 55)` | blanc `--on-fc` |
-| 2 | Rap francophone | `rap-francophone` | 35° | ton « brown » | `oklch(.44 .09 35)` | `oklch(.76 .08 40)` | `oklch(.45 .095 35)` | blanc `--on-fc` |
-| 3 | Reggae & Caraïbes | `reggae-caraibes` | 190° | vive | `oklch(0.49 0.082 190)` | `oklch(0.75 0.126 190)` | `oklch(0.8 0.134 190)` | encre `--ink` |
-| 3 | Amérique latine | `amerique-latine` | 165° | vive | `oklch(0.49 0.100 165)` | `oklch(0.75 0.153 165)` | `oklch(0.74 0.150 165)` | encre `--ink` |
-| 3 | Afrique | `afrique` | 146° | vive | `oklch(0.49 0.145 146)` | `oklch(0.75 0.180 146)` | `oklch(0.7 0.150 146)` | encre `--ink` |
-| 3 | Moyen-Orient, Maghreb & Asie | `moyen-orient-maghreb-asie` | 195° | ton « petrol » | `oklch(.45 .08 195)` | `oklch(.80 .08 195)` | `oklch(.45 .085 195)` | blanc `--on-fc` |
-| 3 | Musiques d'Europe | `musiques-d-europe` | 212° | vive | `oklch(0.49 0.083 212)` | `oklch(0.75 0.127 212)` | `oklch(0.8 0.135 212)` | encre `--ink` |
-| 3 | Classique moderne, expérimental & BO | `classique-moderne-experimental-bo` | 235° | ton « slate » | `oklch(.45 .05 235)` | `oklch(.80 .04 235)` | `oklch(.46 .05 235)` | blanc `--on-fc` |
-| 3 | Musique classique | `musique-classique` | 80° | ton « ivory » | `oklch(.50 .045 80)` | `oklch(.88 .035 80)` | `oklch(.93 .03 80)` (sombre : `oklch(.88 .035 80)`) | foncé `--ink` |
+| 2 | Rap francophone | `french-language-rap` | 35° | ton « brown » | `oklch(.44 .09 35)` | `oklch(.76 .08 40)` | `oklch(.45 .095 35)` | blanc `--on-fc` |
+| 3 | Reggae & Caraïbes | `reggae-caribbean` | 190° | vive | `oklch(0.49 0.082 190)` | `oklch(0.75 0.126 190)` | `oklch(0.8 0.134 190)` | encre `--ink` |
+| 3 | Amérique latine | `latin-america` | 165° | vive | `oklch(0.49 0.100 165)` | `oklch(0.75 0.153 165)` | `oklch(0.74 0.150 165)` | encre `--ink` |
+| 3 | Afrique | `africa` | 146° | vive | `oklch(0.49 0.145 146)` | `oklch(0.75 0.180 146)` | `oklch(0.7 0.150 146)` | encre `--ink` |
+| 3 | Moyen-Orient, Maghreb & Asie | `middle-east-maghreb-asia` | 195° | ton « petrol » | `oklch(.45 .08 195)` | `oklch(.80 .08 195)` | `oklch(.45 .085 195)` | blanc `--on-fc` |
+| 3 | Musiques d'Europe | `european-music` | 212° | vive | `oklch(0.49 0.083 212)` | `oklch(0.75 0.127 212)` | `oklch(0.8 0.135 212)` | encre `--ink` |
+| 3 | Classique moderne, expérimental & BO | `modern-classical-experimental-soundtracks` | 235° | ton « slate » | `oklch(.45 .05 235)` | `oklch(.80 .04 235)` | `oklch(.46 .05 235)` | blanc `--on-fc` |
+| 3 | Musique classique | `classical-music` | 80° | ton « ivory » | `oklch(.50 .045 80)` | `oklch(.88 .035 80)` | `oklch(.93 .03 80)` (sombre : `oklch(.88 .035 80)`) | foncé `--ink` |
 ## Typographie
 
 | Token | Valeur |

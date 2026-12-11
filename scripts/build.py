@@ -112,11 +112,15 @@ def parse_seeds(warn):
             if not line or (line.startswith("#") and not line.startswith(("# FAMILY", "## "))):
                 continue
             if line.startswith("# FAMILY"):
-                fid = slug(line[8:].strip())
-                fam = next((x for x in families if x["id"] == fid), None)
+                # « # FAMILY Nom | identifiant » (00_familles.txt : identifiant anglais, adresse /f/<identifiant>/) ;
+                # ensuite « # FAMILY Nom » suffit. Sans identifiant, celui-ci est tiré du nom.
+                name, _, fid = (p.strip() for p in line[8:].partition("|"))
+                fam = next((x for x in families if x["name"] == name), None)
                 if not fam:
-                    fam = {"id": fid, "name": line[8:].strip(), "subs": []}
+                    fam = {"id": fid or slug(name), "name": name, "subs": []}
                     families.append(fam)
+                elif fid and fid != fam["id"]:
+                    warn(f"{f.name}:{ln} famille « {name} » : identifiant « {fid} » différent de « {fam['id']} » (ignoré)")
                 sub = None  # un artiste doit suivre un « ## sous-genre » de cette famille
                 continue
             if line.startswith("## "):

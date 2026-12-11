@@ -143,7 +143,7 @@
 ],
 "artists": 439
 },
-"electronique": {
+"electronic": {
 "subs": [
 "berlin-school-musique-planante",
 "ambient",
@@ -262,7 +262,7 @@
 ],
 "artists": 401
 },
-"rap-francophone": {
+"french-language-rap": {
 "subs": [
 "rap-francais-annees-90",
 "rap-francais-2000-2025",
@@ -430,7 +430,7 @@
 ],
 "artists": 782
 },
-"chanson-pop-francophone": {
+"french-chanson-pop": {
 "subs": [
 "chanson-realiste-music-hall",
 "chanson-rive-gauche-grands-auteurs",
@@ -442,7 +442,7 @@
 ],
 "artists": 107
 },
-"reggae-caraibes": {
+"reggae-caribbean": {
 "subs": [
 "mento",
 "calypso-soca",
@@ -459,7 +459,7 @@
 ],
 "artists": 146
 },
-"amerique-latine": {
+"latin-america": {
 "subs": [
 "tango",
 "bolero",
@@ -492,7 +492,7 @@
 ],
 "artists": 410
 },
-"afrique": {
+"africa": {
 "subs": [
 "highlife-juju",
 "afrobeat",
@@ -513,7 +513,7 @@
 ],
 "artists": 159
 },
-"moyen-orient-maghreb-asie": {
+"middle-east-maghreb-asia": {
 "subs": [
 "rai-musiques-maghrebines",
 "gnawa",
@@ -542,7 +542,7 @@
 ],
 "artists": 341
 },
-"classique-moderne-experimental-bo": {
+"modern-classical-experimental-soundtracks": {
 "subs": [
 "pionniers-electroniques-musique-concrete",
 "musique-contemporaine-avant-garde",
@@ -560,7 +560,7 @@
 ],
 "artists": 167
 },
-"musiques-d-europe": {
+"european-music": {
 "subs": [
 "fado",
 "movida-chanson-espagnole",
@@ -592,7 +592,7 @@
 ],
 "artists": 649
 },
-"musique-classique": {
+"classical-music": {
 "subs": [
 "musique-medievale-renaissance",
 "baroque",
