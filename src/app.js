@@ -715,7 +715,7 @@ function famPage(id) {
    <h3>${T('family.key_artists')} <small>· ${T('family.all_subgenres')}</small></h3>
    ${artistTable(top, a => pos[a.id].sid, 'sub', false)}
    ${albs.length ? `<h3>${T('family.most_cited_albums')} <small>· ${esc(DB.charts.publishers.join(', '))}</small></h3>
-   <ol class="al">${albs.slice(0, 10).map(o => `<li><span class="al-t"><i>${esc(o.x.t)}</i> (${o.x.y}) - ${aLink(o.a)}</span>${listen(o.a, o.x)}<div class="al-c">${o.x.c.map(ctag).join('')}</div></li>`).join('')}</ol>` : ''}
+   <ol class="al">${albs.slice(0, 10).map(o => `<li><span class="al-t"><i>${esc(o.x.t)}</i>${o.x.y ? ` (${o.x.y})` : ''} - ${aLink(o.a)}</span>${listen(o.a, o.x)}<div class="al-c">${o.x.c.map(ctag).join('')}</div></li>`).join('')}</ol>` : ''}
    <h3>${T('family.subgenres')}</h3>
    <table class="wt tall"><tr><th>${T('common.subgenre')}</th><th>${T('common.period')}</th><th>${T('common.description')}</th><th>${T('family.key_artists')}</th></tr>${f.subs.map(sid => { const s = S[sid]; const ar = s.artists.map(x => A[x]).filter(a => pass(a));
      return `<tr><td class="t">${sLink(sid)}</td><td class="nowrap">${esc(s.era)}</td><td>${esc(s.desc)}</td><td>${ar.slice(0, 4).map(aLink).join(', ') || '<span class="meta">-</span>'}</td></tr>`; }).join('')}</table>`;

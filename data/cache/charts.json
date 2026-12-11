@@ -1180,6 +1180,15 @@
 },
 {
 "list": "RS500",
+"pos": 132,
+"artist": "Hank Williams",
+"album": "40 Greatest Hits",
+"y": 1978,
+"key": "hankwilliams|40greatesthits",
+"an": "hankwilliams"
+},
+{
+"list": "RS500",
 "pos": 133,
 "artist": "Joni Mitchell",
 "album": "Hejira",
@@ -1213,6 +1222,15 @@
 "y": 1971,
 "key": "funkadelic|maggotbrain",
 "an": "funkadelic"
+},
+{
+"list": "RS500",
+"pos": 137,
+"artist": "Adele",
+"album": "21",
+"y": 2011,
+"key": "adele|21",
+"an": "adele"
 },
 {
 "list": "RS500",
@@ -1465,6 +1483,15 @@
 "y": 1983,
 "key": "rem|murmur",
 "an": "rem"
+},
+{
+"list": "RS500",
+"pos": 166,
+"artist": "Buddy Holly",
+"album": "20 Golden Greats",
+"y": 1978,
+"key": null,
+"an": "buddyholly"
 },
 {
 "list": "RS500",
@@ -2935,6 +2962,15 @@
 },
 {
 "list": "RS500",
+"pos": 330,
+"artist": "Burna Boy",
+"album": "African Giant",
+"y": 2019,
+"key": "burnaboy|africangiant",
+"an": "burnaboy"
+},
+{
+"list": "RS500",
 "pos": 331,
 "artist": "Madonna",
 "album": "Like a Prayer",
@@ -3607,6 +3643,15 @@
 "y": 1972,
 "key": null,
 "an": "various"
+},
+{
+"list": "RS500",
+"pos": 406,
+"artist": "Magnetic Fields",
+"album": "69 Love Songs",
+"y": 1999,
+"key": "magneticfields|69lovesongs",
+"an": "magneticfields"
 },
 {
 "list": "RS500",
@@ -5135,7 +5180,7 @@
 "artist": "Sigur Ros",
 "album": "()",
 "y": null,
-"key": "sigurros|",
+"key": "sigurros|()",
 "an": "sigurros"
 },
 {
@@ -5497,6 +5542,15 @@
 "y": null,
 "key": "beyonce|beyonce",
 "an": "beyonce"
+},
+{
+"list": "RS 21e",
+"pos": 17,
+"artist": "Adele",
+"album": "21",
+"y": null,
+"key": "adele|21",
+"an": "adele"
 },
 {
 "list": "RS 21e",
@@ -6028,6 +6082,15 @@
 "y": null,
 "key": "vampireweekend|modernvampiresofthecity",
 "an": "vampireweekend"
+},
+{
+"list": "RS 21e",
+"pos": 77,
+"artist": "Adele",
+"album": "25",
+"y": null,
+"key": "adele|25",
+"an": "adele"
 },
 {
 "list": "RS 21e",
@@ -6811,6 +6874,15 @@
 "y": null,
 "key": null,
 "an": "missyelliott"
+},
+{
+"list": "RS 21e",
+"pos": 165,
+"artist": "Brandy Clark",
+"album": "12 Stories",
+"y": null,
+"key": null,
+"an": "brandyclark"
 },
 {
 "list": "RS 21e",
@@ -8519,7 +8591,7 @@
 "artist": "Justice",
 "album": "†",
 "y": 2007,
-"key": "justice|",
+"key": "justice|†",
 "an": "justice"
 },
 {
@@ -8771,7 +8843,7 @@
 "artist": "Sigur Rós",
 "album": "( )",
 "y": 2002,
-"key": "sigurros|",
+"key": "sigurros|()",
 "an": "sigurros"
 },
 {
@@ -22950,6 +23022,6747 @@
 "an": "antonellovenditti"
 },
 {
+"list": "RS Indonesia",
+"pos": 1,
+"artist": "Chrisye",
+"album": "Badai Pasti Berlalu",
+"y": 1977,
+"key": "chrisye|badaipastiberlalu",
+"an": "chrisye"
+},
+{
+"list": "RS Indonesia",
+"pos": 2,
+"artist": "Guruh Soekarnoputra & Gipsy",
+"album": "Guruh Gipsy",
+"y": 1976,
+"key": null,
+"an": "guruhsoekarnoputraandgipsy"
+},
+{
+"list": "RS Indonesia",
+"pos": 3,
+"artist": "(kompilasi)",
+"album": "Lomba Cipta Lagu Remaja 1978",
+"y": 1978,
+"key": null,
+"an": "kompilasi"
+},
+{
+"list": "RS Indonesia",
+"pos": 4,
+"artist": "Koes Plus",
+"album": "Dheg Dheg Plas",
+"y": 1969,
+"key": "koesplus|dhegdhegplas",
+"an": "koesplus"
+},
+{
+"list": "RS Indonesia",
+"pos": 5,
+"artist": "Slank",
+"album": "Suit-Suit...He-He (Gadis Sexy)",
+"y": 1990,
+"key": "slank|suitsuithehe",
+"an": "slank"
+},
+{
+"list": "RS Indonesia",
+"pos": 6,
+"artist": "Koes Bersaudara",
+"album": "To the So Called \"the Guilties\"",
+"y": 1967,
+"key": "koesbersaudara|tothesocalledtheguilties",
+"an": "koesbersaudara"
+},
+{
+"list": "RS Indonesia",
+"pos": 7,
+"artist": "Rien Djamain",
+"album": "Api Asmara",
+"y": 1975,
+"key": "riendjamain|apiasmara",
+"an": "riendjamain"
+},
+{
+"list": "RS Indonesia",
+"pos": 8,
+"artist": "Swami",
+"album": "Swami",
+"y": 1989,
+"key": "swamiid|swami",
+"an": "swami"
+},
+{
+"list": "RS Indonesia",
+"pos": 9,
+"artist": "Pas Band",
+"album": "4 Through the Sap",
+"y": 1994,
+"key": "pasband|4throughthesap",
+"an": "pasband"
+},
+{
+"list": "RS Indonesia",
+"pos": 10,
+"artist": "Harry Roesli",
+"album": "Ken Arok",
+"y": 1977,
+"key": "harryroesli|kenarok",
+"an": "harryroesli"
+},
+{
+"list": "RS Indonesia",
+"pos": 11,
+"artist": "Oma Irama",
+"album": "Begadang",
+"y": 1974,
+"key": "rhomairama|begadang",
+"an": "omairama"
+},
+{
+"list": "RS Indonesia",
+"pos": 12,
+"artist": "Jopie Item & Idris Sardi",
+"album": "Yopie Item & Idris Sardi Live",
+"y": 1977,
+"key": null,
+"an": "jopieitemandidrissardi"
+},
+{
+"list": "RS Indonesia",
+"pos": 13,
+"artist": "Yockie Soerjoprajogo",
+"album": "Musik Saya Adalah Saya",
+"y": 1979,
+"key": "yockiesoerjoprajogo|musiksayaadalahsaya",
+"an": "yockiesoerjoprajogo"
+},
+{
+"list": "RS Indonesia",
+"pos": 14,
+"artist": "Koes Bersaudara",
+"album": "Koes Bersaudara",
+"y": 1964,
+"key": null,
+"an": "koesbersaudara"
+},
+{
+"list": "RS Indonesia",
+"pos": 15,
+"artist": "Roxx",
+"album": "Roxx",
+"y": 1992,
+"key": "roxx|roxx",
+"an": "roxx"
+},
+{
+"list": "RS Indonesia",
+"pos": 16,
+"artist": "Pure Saturday",
+"album": "Pure Saturday",
+"y": 1996,
+"key": "puresaturday|puresaturday",
+"an": "puresaturday"
+},
+{
+"list": "RS Indonesia",
+"pos": 17,
+"artist": "Fariz RM",
+"album": "Sakura",
+"y": 1980,
+"key": "farizrm|sakura",
+"an": "farizrm"
+},
+{
+"list": "RS Indonesia",
+"pos": 18,
+"artist": "Orkes Gumarang",
+"album": "Lagu Gumarang Jang Terkenal",
+"y": 1960,
+"key": "orkesgumarang|lagugumarangjangterkenal",
+"an": "orkesgumarang"
+},
+{
+"list": "RS Indonesia",
+"pos": 19,
+"artist": "Trio Bimbo",
+"album": "Trio Bimbo 1971",
+"y": 1971,
+"key": "triobimbo|triobimbo1971",
+"an": "triobimbo"
+},
+{
+"list": "RS Indonesia",
+"pos": 20,
+"artist": "Dara Puspita",
+"album": "Jang Pertama",
+"y": 1965,
+"key": "darapuspita|jangpertama",
+"an": "darapuspita"
+},
+{
+"list": "RS Indonesia",
+"pos": 21,
+"artist": "Koes Plus",
+"album": "Koes Plus Volume 2",
+"y": 1970,
+"key": "koesplus|koesplusvolume2",
+"an": "koesplus"
+},
+{
+"list": "RS Indonesia",
+"pos": 22,
+"artist": "Naif",
+"album": "Naif",
+"y": 1998,
+"key": "naif|naif",
+"an": "naif"
+},
+{
+"list": "RS Indonesia",
+"pos": 23,
+"artist": "Ebiet G. Ade",
+"album": "Camellia I",
+"y": 1979,
+"key": "ebietgade|camelliai",
+"an": "ebietgade"
+},
+{
+"list": "RS Indonesia",
+"pos": 24,
+"artist": "Vina Panduwinata",
+"album": "Citra Ceria",
+"y": 1984,
+"key": "vinapanduwinata|citraceria",
+"an": "vinapanduwinata"
+},
+{
+"list": "RS Indonesia",
+"pos": 25,
+"artist": "Benyamin S.",
+"album": "Si Djampang",
+"y": 1969,
+"key": "benyaminsueb|sidjampang",
+"an": "benyamins"
+},
+{
+"list": "RS Indonesia",
+"pos": 26,
+"artist": "Dewa19",
+"album": "Terbaik Terbaik",
+"y": 1995,
+"key": "dewa19|terbaikterbaik",
+"an": "dewa19"
+},
+{
+"list": "RS Indonesia",
+"pos": 27,
+"artist": "Iwan Fals",
+"album": "Sarjana Muda",
+"y": 1981,
+"key": "iwanfals|sarjanamuda",
+"an": "iwanfals"
+},
+{
+"list": "RS Indonesia",
+"pos": 28,
+"artist": "Gombloh",
+"album": "Kebyar Kebyar",
+"y": 1979,
+"key": "gombloh|kebyarkebyar",
+"an": "gombloh"
+},
+{
+"list": "RS Indonesia",
+"pos": 29,
+"artist": "Kla Project",
+"album": "Kedua",
+"y": 1990,
+"key": "klaproject|kedua",
+"an": "klaproject"
+},
+{
+"list": "RS Indonesia",
+"pos": 30,
+"artist": "Koes Plus",
+"album": "Koes Plus Volume 4",
+"y": 1971,
+"key": null,
+"an": "koesplus"
+},
+{
+"list": "RS Indonesia",
+"pos": 31,
+"artist": "Nicky Astria",
+"album": "Tangan Tangan Setan",
+"y": 1985,
+"key": "nickyastria|tangantangansetan",
+"an": "nickyastria"
+},
+{
+"list": "RS Indonesia",
+"pos": 32,
+"artist": "Saiful Bahri",
+"album": "Semalam di Malaya",
+"y": 1961,
+"key": "saifulbahri|semalamdimalaya",
+"an": "saifulbahri"
+},
+{
+"list": "RS Indonesia",
+"pos": 33,
+"artist": "Sheila On 7",
+"album": "Sheila On 7",
+"y": 1999,
+"key": "sheilaon7|sheilaon7",
+"an": "sheilaon7"
+},
+{
+"list": "RS Indonesia",
+"pos": 34,
+"artist": "Harry Roesli's Gang",
+"album": "Philosophy Gang",
+"y": 1973,
+"key": "harryroesli|philosophygang",
+"an": "harryroeslisgang"
+},
+{
+"list": "RS Indonesia",
+"pos": 35,
+"artist": "Transs",
+"album": "Hotel San Vicente",
+"y": 1981,
+"key": "transs|hotelsanvicente",
+"an": "transs"
+},
+{
+"list": "RS Indonesia",
+"pos": 36,
+"artist": "Giant Step",
+"album": "Giant on the Move!",
+"y": 1977,
+"key": "giantstep|giantonthemove",
+"an": "giantstep"
+},
+{
+"list": "RS Indonesia",
+"pos": 37,
+"artist": "Oslan Husein",
+"album": "Oslan Husein",
+"y": 1964,
+"key": null,
+"an": "oslanhusein"
+},
+{
+"list": "RS Indonesia",
+"pos": 38,
+"artist": "Koes Plus",
+"album": "Koes Plus Volume 5",
+"y": 1971,
+"key": null,
+"an": "koesplus"
+},
+{
+"list": "RS Indonesia",
+"pos": 39,
+"artist": "Chaseiro",
+"album": "Pemuda",
+"y": 1978,
+"key": null,
+"an": "chaseiro"
+},
+{
+"list": "RS Indonesia",
+"pos": 40,
+"artist": "Sore",
+"album": "Centralismo",
+"y": 2005,
+"key": "soreid|centralismo",
+"an": "sore"
+},
+{
+"list": "RS Indonesia",
+"pos": 41,
+"artist": "Indra Lesmana",
+"album": "Reborn",
+"y": 2000,
+"key": "indralesmana|reborn",
+"an": "indralesmana"
+},
+{
+"list": "RS Indonesia",
+"pos": 42,
+"artist": "Leo Kristi",
+"album": "Nyanyian Fajar",
+"y": 1976,
+"key": "leokristi|nyanyianfajar",
+"an": "leokristi"
+},
+{
+"list": "RS Indonesia",
+"pos": 43,
+"artist": "God Bless",
+"album": "God Bless",
+"y": 1976,
+"key": "godbless|godbless",
+"an": "godbless"
+},
+{
+"list": "RS Indonesia",
+"pos": 44,
+"artist": "Keenan Nasution",
+"album": "Di Batas Angan Angan",
+"y": 1978,
+"key": "keenannasution|dibatasanganangan",
+"an": "keenannasution"
+},
+{
+"list": "RS Indonesia",
+"pos": 45,
+"artist": "Duo Kribo",
+"album": "Duo Kribo Original Soundtrack",
+"y": 1978,
+"key": null,
+"an": "duokribo"
+},
+{
+"list": "RS Indonesia",
+"pos": 46,
+"artist": "Gigi",
+"album": "Dunia",
+"y": 1995,
+"key": "gigiid|dunia",
+"an": "gigi"
+},
+{
+"list": "RS Indonesia",
+"pos": 47,
+"artist": "(kompilasi)",
+"album": "Papaja Mangga Pisang Jambu",
+"y": 1957,
+"key": null,
+"an": "kompilasi"
+},
+{
+"list": "RS Indonesia",
+"pos": 48,
+"artist": "Franky & Jane",
+"album": "Musim Bunga",
+"y": 1977,
+"key": null,
+"an": "frankyandjane"
+},
+{
+"list": "RS Indonesia",
+"pos": 49,
+"artist": "Candra Darusman",
+"album": "Indahnya Sepi",
+"y": 1981,
+"key": null,
+"an": "candradarusman"
+},
+{
+"list": "RS Indonesia",
+"pos": 50,
+"artist": "Yockie Soerjoprajogo",
+"album": "Jurang Pemisah",
+"y": 1978,
+"key": null,
+"an": "yockiesoerjoprajogo"
+},
+{
+"list": "RS Indonesia",
+"pos": 51,
+"artist": "Chrisye",
+"album": "Sabda Alam",
+"y": 1978,
+"key": "chrisye|sabdaalam",
+"an": "chrisye"
+},
+{
+"list": "RS Indonesia",
+"pos": 52,
+"artist": "Titiek Puspa",
+"album": "Doa Ibu",
+"y": 1966,
+"key": "titiekpuspa|doaibu",
+"an": "titiekpuspa"
+},
+{
+"list": "RS Indonesia",
+"pos": 53,
+"artist": "Harry Roesli",
+"album": "Titik Api",
+"y": 1976,
+"key": null,
+"an": "harryroesli"
+},
+{
+"list": "RS Indonesia",
+"pos": 54,
+"artist": "Fariz RM",
+"album": "Panggung Perak",
+"y": 1981,
+"key": null,
+"an": "farizrm"
+},
+{
+"list": "RS Indonesia",
+"pos": 55,
+"artist": "Padi",
+"album": "Sesuatu Yang Tertunda",
+"y": 2001,
+"key": "padiid|sesuatuyangtertunda",
+"an": "padi"
+},
+{
+"list": "RS Indonesia",
+"pos": 56,
+"artist": "Slank",
+"album": "Kampungan",
+"y": 1991,
+"key": "slank|kampungan",
+"an": "slank"
+},
+{
+"list": "RS Indonesia",
+"pos": 57,
+"artist": "Chrisye",
+"album": "Puspa Indah",
+"y": 1979,
+"key": null,
+"an": "chrisye"
+},
+{
+"list": "RS Indonesia",
+"pos": 58,
+"artist": "Bing Slamet",
+"album": "Kisah Pasar Baru",
+"y": 1959,
+"key": null,
+"an": "bingslamet"
+},
+{
+"list": "RS Indonesia",
+"pos": 59,
+"artist": "Mocca",
+"album": "My Diary",
+"y": 2003,
+"key": "mocca|mydiary",
+"an": "mocca"
+},
+{
+"list": "RS Indonesia",
+"pos": 60,
+"artist": "Krakatau",
+"album": "Krakatau",
+"y": 1987,
+"key": "krakatau|krakatau",
+"an": "krakatau"
+},
+{
+"list": "RS Indonesia",
+"pos": 61,
+"artist": "Koil",
+"album": "Megaloblast",
+"y": 2001,
+"key": "koil|megaloblast",
+"an": "koil"
+},
+{
+"list": "RS Indonesia",
+"pos": 62,
+"artist": "Eka Sapta",
+"album": "Eka Sapta",
+"y": 1963,
+"key": null,
+"an": "ekasapta"
+},
+{
+"list": "RS Indonesia",
+"pos": 63,
+"artist": "Bubi Chen",
+"album": "Bubi Chen And His Fabulous 5",
+"y": 1962,
+"key": null,
+"an": "bubichen"
+},
+{
+"list": "RS Indonesia",
+"pos": 64,
+"artist": "Kantata Takwa",
+"album": "Kantata Takwa",
+"y": 1990,
+"key": "kantatatakwa|kantatatakwa",
+"an": "kantatatakwa"
+},
+{
+"list": "RS Indonesia",
+"pos": 65,
+"artist": "Netral",
+"album": "Netral",
+"y": 1995,
+"key": "netral|netral",
+"an": "netral"
+},
+{
+"list": "RS Indonesia",
+"pos": 66,
+"artist": "New Rollies",
+"album": "Kemarau",
+"y": 1979,
+"key": null,
+"an": "rollies"
+},
+{
+"list": "RS Indonesia",
+"pos": 67,
+"artist": "Iwan Fals",
+"album": "Mata Dewa",
+"y": 1989,
+"key": "iwanfals|matadewa",
+"an": "iwanfals"
+},
+{
+"list": "RS Indonesia",
+"pos": 68,
+"artist": "God Bless",
+"album": "Semut Hitam",
+"y": 1988,
+"key": "godbless|semuthitam",
+"an": "godbless"
+},
+{
+"list": "RS Indonesia",
+"pos": 69,
+"artist": "Iwan Fals",
+"album": "Orang Gila",
+"y": 1994,
+"key": null,
+"an": "iwanfals"
+},
+{
+"list": "RS Indonesia",
+"pos": 70,
+"artist": "Abbhama",
+"album": "Alam Raya",
+"y": 1979,
+"key": null,
+"an": "abbhama"
+},
+{
+"list": "RS Indonesia",
+"pos": 71,
+"artist": "Fariz RM",
+"album": "Living In The Western World",
+"y": 1989,
+"key": null,
+"an": "farizrm"
+},
+{
+"list": "RS Indonesia",
+"pos": 72,
+"artist": "Naif",
+"album": "Titik Cerah",
+"y": 2003,
+"key": "naif|titikcerah",
+"an": "naif"
+},
+{
+"list": "RS Indonesia",
+"pos": 73,
+"artist": "The Rollies",
+"album": "The Rollies (1972)",
+"y": 1972,
+"key": null,
+"an": "rollies"
+},
+{
+"list": "RS Indonesia",
+"pos": 74,
+"artist": "Andi Meriem Matalatta",
+"album": "Bahtera Asmara",
+"y": 1978,
+"key": null,
+"an": "andimeriemmatalatta"
+},
+{
+"list": "RS Indonesia",
+"pos": 75,
+"artist": "Utha Likumahuwa",
+"album": "Aku Pasti Datang",
+"y": 1985,
+"key": null,
+"an": "uthalikumahuwa"
+},
+{
+"list": "RS Indonesia",
+"pos": 76,
+"artist": "Broery Pesolima",
+"album": "Manisku",
+"y": 1976,
+"key": null,
+"an": "broerypesolima"
+},
+{
+"list": "RS Indonesia",
+"pos": 77,
+"artist": "Indra Lesmana",
+"album": "Rumah Ketujuh",
+"y": 2002,
+"key": null,
+"an": "indralesmana"
+},
+{
+"list": "RS Indonesia",
+"pos": 78,
+"artist": "January Christy",
+"album": "Melayang",
+"y": 1986,
+"key": null,
+"an": "januarychristy"
+},
+{
+"list": "RS Indonesia",
+"pos": 79,
+"artist": "Karimata",
+"album": "Pasti",
+"y": 1986,
+"key": null,
+"an": "karimata"
+},
+{
+"list": "RS Indonesia",
+"pos": 80,
+"artist": "Dian Pramana Poetra",
+"album": "Intermezzo",
+"y": 1984,
+"key": null,
+"an": "dianpramanapoetra"
+},
+{
+"list": "RS Indonesia",
+"pos": 81,
+"artist": "The Rollies",
+"album": "Sing of Love",
+"y": 1973,
+"key": null,
+"an": "rollies"
+},
+{
+"list": "RS Indonesia",
+"pos": 82,
+"artist": "Chrisye",
+"album": "Resesi",
+"y": 1983,
+"key": null,
+"an": "chrisye"
+},
+{
+"list": "RS Indonesia",
+"pos": 83,
+"artist": "Java Jazz",
+"album": "Bulan Di Asia",
+"y": 1991,
+"key": null,
+"an": "javajazz"
+},
+{
+"list": "RS Indonesia",
+"pos": 84,
+"artist": "White Shoes & The Couples Company",
+"album": "White Shoes & The Couples Company",
+"y": 2005,
+"key": "whiteshoesandthecouplescompany|whiteshoesandthecouplescompany",
+"an": "whiteshoesandthecouplescompany"
+},
+{
+"list": "RS Indonesia",
+"pos": 85,
+"artist": "Lemon Tree's Anno '69",
+"album": "Nadia & Atmospheer",
+"y": 1978,
+"key": null,
+"an": "lemontreesanno69"
+},
+{
+"list": "RS Indonesia",
+"pos": 86,
+"artist": "Discus",
+"album": "Discus 1st",
+"y": 1999,
+"key": null,
+"an": "discus"
+},
+{
+"list": "RS Indonesia",
+"pos": 87,
+"artist": "Humania",
+"album": "Interaksi",
+"y": 2000,
+"key": null,
+"an": "humania"
+},
+{
+"list": "RS Indonesia",
+"pos": 88,
+"artist": "Noor Bersaudara",
+"album": "Noor Bersaudara",
+"y": 1977,
+"key": null,
+"an": "noorbersaudara"
+},
+{
+"list": "RS Indonesia",
+"pos": 89,
+"artist": "EdanE",
+"album": "The Beast",
+"y": 1992,
+"key": null,
+"an": "edane"
+},
+{
+"list": "RS Indonesia",
+"pos": 90,
+"artist": "Iwan Fals",
+"album": "Aku Sayang Kamu!",
+"y": 1986,
+"key": null,
+"an": "iwanfals"
+},
+{
+"list": "RS Indonesia",
+"pos": 91,
+"artist": "Kidnap Katrina",
+"album": "Kidnap Katrina",
+"y": 1993,
+"key": null,
+"an": "kidnapkatrina"
+},
+{
+"list": "RS Indonesia",
+"pos": 92,
+"artist": "Barong's Band",
+"album": "Barong's Band",
+"y": 1976,
+"key": null,
+"an": "barongsband"
+},
+{
+"list": "RS Indonesia",
+"pos": 93,
+"artist": "Karimata",
+"album": "Jézz",
+"y": 1991,
+"key": null,
+"an": "karimata"
+},
+{
+"list": "RS Indonesia",
+"pos": 94,
+"artist": "Shark Move",
+"album": "Ghede Chokra's",
+"y": 1973,
+"key": "sharkmove|ghedechokras",
+"an": "sharkmove"
+},
+{
+"list": "RS Indonesia",
+"pos": 95,
+"artist": "(kompilasi)",
+"album": "Festival Lagu Populer Indonesia 1987",
+"y": 1987,
+"key": null,
+"an": "kompilasi"
+},
+{
+"list": "RS Indonesia",
+"pos": 96,
+"artist": "Dewa",
+"album": "Bintang Lima",
+"y": 2000,
+"key": null,
+"an": "dewa"
+},
+{
+"list": "RS Indonesia",
+"pos": 97,
+"artist": "Harvey Malaiholo",
+"album": "Gempita dalam Dada",
+"y": 1986,
+"key": null,
+"an": "harveymalaiholo"
+},
+{
+"list": "RS Indonesia",
+"pos": 98,
+"artist": "Sherina",
+"album": "Andai Aku Besar Nanti",
+"y": 1997,
+"key": null,
+"an": "sherina"
+},
+{
+"list": "RS Indonesia",
+"pos": 99,
+"artist": "Rara Ragadi",
+"album": "Rara Ragadi",
+"y": 1979,
+"key": null,
+"an": "rararagadi"
+},
+{
+"list": "RS Indonesia",
+"pos": 100,
+"artist": "Wow!",
+"album": "Produk Hijau",
+"y": 1983,
+"key": null,
+"an": "wow"
+},
+{
+"list": "RS Indonesia",
+"pos": 101,
+"artist": "Pas Band",
+"album": "In (No) Sensation",
+"y": 1995,
+"key": null,
+"an": "pasband"
+},
+{
+"list": "RS Indonesia",
+"pos": 102,
+"artist": "Simak Dialog",
+"album": "Baur",
+"y": 1999,
+"key": null,
+"an": "simakdialog"
+},
+{
+"list": "RS Indonesia",
+"pos": 103,
+"artist": "The Rollies",
+"album": "The Rollies (1969)",
+"y": 1969,
+"key": null,
+"an": "rollies"
+},
+{
+"list": "RS Indonesia",
+"pos": 104,
+"artist": "Symphony",
+"album": "Trapesium",
+"y": 1982,
+"key": null,
+"an": "symphony"
+},
+{
+"list": "RS Indonesia",
+"pos": 105,
+"artist": "The Upstairs",
+"album": "Matraman",
+"y": 2004,
+"key": "theupstairs|matraman",
+"an": "upstairs"
+},
+{
+"list": "RS Indonesia",
+"pos": 106,
+"artist": "Puppen",
+"album": "MK II",
+"y": 1997,
+"key": null,
+"an": "puppen"
+},
+{
+"list": "RS Indonesia",
+"pos": 107,
+"artist": "(kompilasi)",
+"album": "JKT:SKRG",
+"y": 2004,
+"key": null,
+"an": "kompilasi"
+},
+{
+"list": "RS Indonesia",
+"pos": 108,
+"artist": "Pahama",
+"album": "Pahama Vol. 1",
+"y": 1977,
+"key": null,
+"an": "pahama"
+},
+{
+"list": "RS Indonesia",
+"pos": 109,
+"artist": "Kubik",
+"album": "Kubik",
+"y": 1997,
+"key": null,
+"an": "kubik"
+},
+{
+"list": "RS Indonesia",
+"pos": 110,
+"artist": "Padi",
+"album": "Save My Soul",
+"y": 2003,
+"key": null,
+"an": "padi"
+},
+{
+"list": "RS Indonesia",
+"pos": 111,
+"artist": "The Brandals",
+"album": "The Brandals",
+"y": 2003,
+"key": null,
+"an": "brandals"
+},
+{
+"list": "RS Indonesia",
+"pos": 112,
+"artist": "The Adams",
+"album": "V2.05",
+"y": 2006,
+"key": null,
+"an": "adams"
+},
+{
+"list": "RS Indonesia",
+"pos": 113,
+"artist": "Burgerkill",
+"album": "Beyond Coma And Despair",
+"y": 2006,
+"key": "burgerkill|beyondcomaanddespair",
+"an": "burgerkill"
+},
+{
+"list": "RS Indonesia",
+"pos": 114,
+"artist": "Maliq & D'Essentials",
+"album": "1st",
+"y": 2005,
+"key": null,
+"an": "maliqanddessentials"
+},
+{
+"list": "RS Indonesia",
+"pos": 115,
+"artist": "(kompilasi)",
+"album": "Masaindahbangetsekalipisan",
+"y": 1997,
+"key": null,
+"an": "kompilasi"
+},
+{
+"list": "RS Indonesia",
+"pos": 116,
+"artist": "Peterpan",
+"album": "Bintang di Surga",
+"y": 2004,
+"key": null,
+"an": "peterpan"
+},
+{
+"list": "RS Indonesia",
+"pos": 117,
+"artist": "Iwa K",
+"album": "Ku Ingin Kembali",
+"y": 1993,
+"key": "iwak|kuinginkembali",
+"an": "iwak"
+},
+{
+"list": "RS Indonesia",
+"pos": 118,
+"artist": "Titi Dwijayati",
+"album": "Ekspresi",
+"y": 1988,
+"key": null,
+"an": "titidwijayati"
+},
+{
+"list": "RS Indonesia",
+"pos": 119,
+"artist": "Kahitna",
+"album": "Cerita Cinta",
+"y": 1994,
+"key": null,
+"an": "kahitna"
+},
+{
+"list": "RS Indonesia",
+"pos": 120,
+"artist": "Reza Artamevia",
+"album": "Keajaiban",
+"y": 1997,
+"key": null,
+"an": "rezaartamevia"
+},
+{
+"list": "RS Indonesia",
+"pos": 121,
+"artist": "Ari Lasso",
+"album": "Keseimbangan",
+"y": 2003,
+"key": null,
+"an": "arilasso"
+},
+{
+"list": "RS Indonesia",
+"pos": 122,
+"artist": "Seringai",
+"album": "High Octane Rock",
+"y": 2004,
+"key": "seringai|highoctanerock",
+"an": "seringai"
+},
+{
+"list": "RS Indonesia",
+"pos": 123,
+"artist": "(kompilasi)",
+"album": "10 Finalis Festival Rock Se-Indonesia Ke-V",
+"y": 1989,
+"key": null,
+"an": "kompilasi"
+},
+{
+"list": "RS Indonesia",
+"pos": 124,
+"artist": "Homicide",
+"album": "Tha Nekrophone Dayz: Remnants and Traces from the Years Worth Living",
+"y": 2006,
+"key": "homicide|thanekrophonedayz",
+"an": "homicide"
+},
+{
+"list": "RS Indonesia",
+"pos": 125,
+"artist": "Getah",
+"album": "Getah",
+"y": 1995,
+"key": null,
+"an": "getah"
+},
+{
+"list": "RS Indonesia",
+"pos": 126,
+"artist": "Makara",
+"album": "Laron Laron",
+"y": 1986,
+"key": null,
+"an": "makara"
+},
+{
+"list": "RS Indonesia",
+"pos": 127,
+"artist": "(kompilasi)",
+"album": "Suara Persaudaraan",
+"y": 1986,
+"key": null,
+"an": "kompilasi"
+},
+{
+"list": "RS Indonesia",
+"pos": 128,
+"artist": "Goodnight Electric",
+"album": "Love and Turbo Action",
+"y": 2004,
+"key": null,
+"an": "goodnightelectric"
+},
+{
+"list": "RS Indonesia",
+"pos": 129,
+"artist": "Pancaran Sinar Petromak",
+"album": "Pancaran Sinar Petromak",
+"y": 1979,
+"key": null,
+"an": "pancaransinarpetromak"
+},
+{
+"list": "RS Indonesia",
+"pos": 130,
+"artist": "Rotor",
+"album": "Behind the 8th Ball",
+"y": 1992,
+"key": null,
+"an": "rotor"
+},
+{
+"list": "RS Indonesia",
+"pos": 131,
+"artist": "Guest Band",
+"album": "Ta'kan",
+"y": 1991,
+"key": null,
+"an": "guestband"
+},
+{
+"list": "RS Indonesia",
+"pos": 132,
+"artist": "Ernie Djohan",
+"album": "Teluk Bayur",
+"y": 1964,
+"key": null,
+"an": "erniedjohan"
+},
+{
+"list": "RS Indonesia",
+"pos": 133,
+"artist": "Waiting Room",
+"album": "Buaya Ska",
+"y": 1997,
+"key": null,
+"an": "waitingroom"
+},
+{
+"list": "RS Indonesia",
+"pos": 134,
+"artist": "Remi Sylado",
+"album": "Orexas",
+"y": 1980,
+"key": null,
+"an": "remisylado"
+},
+{
+"list": "RS Indonesia",
+"pos": 135,
+"artist": "Potret",
+"album": "Potret II",
+"y": 1997,
+"key": null,
+"an": "potret"
+},
+{
+"list": "RS Indonesia",
+"pos": 136,
+"artist": "Power Metal",
+"album": "Power One",
+"y": 1991,
+"key": null,
+"an": "powermetal"
+},
+{
+"list": "RS Indonesia",
+"pos": 137,
+"artist": "Shaggydog",
+"album": "Kembali Berdansa",
+"y": 2006,
+"key": "shaggydog|kembaliberdansa",
+"an": "shaggydog"
+},
+{
+"list": "RS Indonesia",
+"pos": 138,
+"artist": "Flowers",
+"album": "17 Th Keatas",
+"y": 1997,
+"key": null,
+"an": "flowers"
+},
+{
+"list": "RS Indonesia",
+"pos": 139,
+"artist": "Plastik",
+"album": "Insting, Psiko & Harmoni",
+"y": 1997,
+"key": null,
+"an": "plastik"
+},
+{
+"list": "RS Indonesia",
+"pos": 140,
+"artist": "Cherry Bombshell",
+"album": "Waktu Hijau Dulu",
+"y": 1997,
+"key": null,
+"an": "cherrybombshell"
+},
+{
+"list": "RS Indonesia",
+"pos": 141,
+"artist": "Elfa's Singers",
+"album": "Kasmaran",
+"y": 1987,
+"key": null,
+"an": "elfassingers"
+},
+{
+"list": "RS Indonesia",
+"pos": 142,
+"artist": "Andre Hehanusa",
+"album": "Bidadari",
+"y": 1995,
+"key": null,
+"an": "andrehehanusa"
+},
+{
+"list": "RS Indonesia",
+"pos": 143,
+"artist": "Cokelat",
+"album": "Rasa Baru",
+"y": 2001,
+"key": null,
+"an": "cokelat"
+},
+{
+"list": "RS Indonesia",
+"pos": 144,
+"artist": "Endi & Adi",
+"album": "Balonku",
+"y": 1963,
+"key": null,
+"an": "endiandadi"
+},
+{
+"list": "RS Indonesia",
+"pos": 145,
+"artist": "Imanez",
+"album": "Anak Pantai",
+"y": 1994,
+"key": null,
+"an": "imanez"
+},
+{
+"list": "RS Indonesia",
+"pos": 146,
+"artist": "Melly Goeslaw",
+"album": "Melly",
+"y": 1998,
+"key": null,
+"an": "mellygoeslaw"
+},
+{
+"list": "RS Indonesia",
+"pos": 147,
+"artist": "Oppie",
+"album": "Albumnya Oppie",
+"y": 1993,
+"key": null,
+"an": "oppie"
+},
+{
+"list": "RS Indonesia",
+"pos": 148,
+"artist": "The Groove",
+"album": "Ku Ingin",
+"y": 1999,
+"key": null,
+"an": "groove"
+},
+{
+"list": "RS Indonesia",
+"pos": 149,
+"artist": "Superman Is Dead",
+"album": "Kuta Rock City",
+"y": 2003,
+"key": "supermanisdead|kutarockcity",
+"an": "supermanisdead"
+},
+{
+"list": "RS Indonesia",
+"pos": 150,
+"artist": "Tipe-X",
+"album": "SKA Phobia",
+"y": 1999,
+"key": null,
+"an": "tipex"
+},
+{
+"list": "RS Brasil",
+"pos": 1,
+"artist": "Novos Baianos",
+"album": "Acabou Chorare",
+"y": 1972,
+"key": "novosbaianos|acabouchorare",
+"an": "novosbaianos"
+},
+{
+"list": "RS Brasil",
+"pos": 2,
+"artist": "Caetano Veloso, Gilberto Gil, Gal Costa, Tom Zé, Os Mutantes, Nara Leão, Torquato Neto, Capinam, Rogério Duprat",
+"album": "Tropicalia ou Panis et Circencis",
+"y": 1968,
+"key": null,
+"an": "caetanovelosogilbertogilgalcostatomzeosmutantesnaraleaotorquatonetocapinamrogerioduprat"
+},
+{
+"list": "RS Brasil",
+"pos": 3,
+"artist": "Chico Buarque",
+"album": "Construção",
+"y": 1971,
+"key": "chicobuarque|construcao",
+"an": "chicobuarque"
+},
+{
+"list": "RS Brasil",
+"pos": 4,
+"artist": "João Gilberto",
+"album": "Chega de Saudade",
+"y": 1959,
+"key": "joaogilberto|chegadesaudade",
+"an": "joaogilberto"
+},
+{
+"list": "RS Brasil",
+"pos": 5,
+"artist": "Secos & Molhados",
+"album": "Secos & Molhados",
+"y": 1973,
+"key": "secosandmolhados|secosandmolhados",
+"an": "secosandmolhados"
+},
+{
+"list": "RS Brasil",
+"pos": 6,
+"artist": "Jorge Ben",
+"album": "A Tábua de Esmeralda",
+"y": 1974,
+"key": "jorgeben|atabuadeesmeralda",
+"an": "jorgeben"
+},
+{
+"list": "RS Brasil",
+"pos": 7,
+"artist": "Milton Nascimento & Lô Borges",
+"album": "Clube da Esquina",
+"y": 1972,
+"key": "miltonnascimento|clubedaesquina",
+"an": "miltonnascimentoandloborges"
+},
+{
+"list": "RS Brasil",
+"pos": 8,
+"artist": "Cartola",
+"album": "Cartola",
+"y": 1976,
+"key": "cartola|cartola",
+"an": "cartola"
+},
+{
+"list": "RS Brasil",
+"pos": 9,
+"artist": "Os Mutantes",
+"album": "Os Mutantes",
+"y": 1968,
+"key": "osmutantes|osmutantes",
+"an": "osmutantes"
+},
+{
+"list": "RS Brasil",
+"pos": 10,
+"artist": "Caetano Veloso",
+"album": "Transa",
+"y": 1972,
+"key": "caetanoveloso|transa",
+"an": "caetanoveloso"
+},
+{
+"list": "RS Brasil",
+"pos": 11,
+"artist": "Elis Regina e Tom Jobim",
+"album": "Elis & Tom",
+"y": 1974,
+"key": "elisregina|elisandtom",
+"an": "elisreginaetomjobim"
+},
+{
+"list": "RS Brasil",
+"pos": 12,
+"artist": "Raul Seixas",
+"album": "Krig-ha, Bandolo!",
+"y": 1973,
+"key": "raulseixas|krighabandolo",
+"an": "raulseixas"
+},
+{
+"list": "RS Brasil",
+"pos": 13,
+"artist": "Chico Science & Nação Zumbi",
+"album": "Da Lama ao Caos",
+"y": 1994,
+"key": "chicoscienceandnacaozumbi|dalamaaocaos",
+"an": "chicoscienceandnacaozumbi"
+},
+{
+"list": "RS Brasil",
+"pos": 14,
+"artist": "Racionais MC's",
+"album": "Sobrevivendo no Inferno",
+"y": 1997,
+"key": "racionaismcs|sobrevivendonoinferno",
+"an": "racionaismcs"
+},
+{
+"list": "RS Brasil",
+"pos": 15,
+"artist": "Jorge Ben",
+"album": "Samba Esquema Novo",
+"y": 1963,
+"key": null,
+"an": "jorgeben"
+},
+{
+"list": "RS Brasil",
+"pos": 16,
+"artist": "Rita Lee & Tutti Frutti",
+"album": "Fruto Proibido",
+"y": 1975,
+"key": "ritalee|frutoproibido",
+"an": "ritaleeandtuttifrutti"
+},
+{
+"list": "RS Brasil",
+"pos": 17,
+"artist": "Tim Maia",
+"album": "Racional",
+"y": 1975,
+"key": "timmaia|racionalvol1",
+"an": "timmaia"
+},
+{
+"list": "RS Brasil",
+"pos": 18,
+"artist": "Chico Science & Nação Zumbi",
+"album": "Afrociberdelia",
+"y": 1996,
+"key": null,
+"an": "chicoscienceandnacaozumbi"
+},
+{
+"list": "RS Brasil",
+"pos": 19,
+"artist": "Titãs",
+"album": "Cabeça Dinossauro",
+"y": 1986,
+"key": "titas|cabecadinossauro",
+"an": "titas"
+},
+{
+"list": "RS Brasil",
+"pos": 20,
+"artist": "Gal Costa",
+"album": "Fa-Tal - Gal A Todo Vapor",
+"y": 1971,
+"key": "galcosta|fatalgalatodovapor",
+"an": "galcosta"
+},
+{
+"list": "RS Brasil",
+"pos": 21,
+"artist": "Legião Urbana",
+"album": "Dois",
+"y": 1986,
+"key": "legiaourbana|dois",
+"an": "legiaourbana"
+},
+{
+"list": "RS Brasil",
+"pos": 22,
+"artist": "Os Mutantes",
+"album": "A Divina Comédia ou Ando Meio Desligado",
+"y": 1970,
+"key": "osmutantes|adivinacomediaouandomeiodesligado",
+"an": "osmutantes"
+},
+{
+"list": "RS Brasil",
+"pos": 23,
+"artist": "Moacir Santos",
+"album": "Coisas",
+"y": 1965,
+"key": "moacirsantos|coisas",
+"an": "moacirsantos"
+},
+{
+"list": "RS Brasil",
+"pos": 24,
+"artist": "Roberto Carlos",
+"album": "Roberto Carlos Em Ritmo de Aventura",
+"y": 1967,
+"key": "robertocarlos|robertocarlosemritmodeaventura",
+"an": "robertocarlos"
+},
+{
+"list": "RS Brasil",
+"pos": 25,
+"artist": "Tim Maia",
+"album": "Tim Maia",
+"y": 1970,
+"key": "timmaia|timmaia",
+"an": "timmaia"
+},
+{
+"list": "RS Brasil",
+"pos": 26,
+"artist": "Gilberto Gil",
+"album": "Expresso 2222",
+"y": 1972,
+"key": "gilbertogil|expresso2222",
+"an": "gilbertogil"
+},
+{
+"list": "RS Brasil",
+"pos": 27,
+"artist": "Ultraje a Rigor",
+"album": "Nós Vamos Invadir sua Praia",
+"y": 1985,
+"key": "ultrajearigor|nosvamosinvadirsuapraia",
+"an": "ultrajearigor"
+},
+{
+"list": "RS Brasil",
+"pos": 28,
+"artist": "Roberto Carlos",
+"album": "Roberto Carlos",
+"y": 1971,
+"key": "robertocarlos|robertocarlos",
+"an": "robertocarlos"
+},
+{
+"list": "RS Brasil",
+"pos": 29,
+"artist": "Baden Powell e Vinicius de Moraes",
+"album": "Os Afro-Sambas",
+"y": 1966,
+"key": "badenpowell|osafrosambas",
+"an": "badenpowelleviniciusdemoraes"
+},
+{
+"list": "RS Brasil",
+"pos": 30,
+"artist": "Paulinho da Viola",
+"album": "A Dança da Solidão",
+"y": 1972,
+"key": null,
+"an": "paulinhodaviola"
+},
+{
+"list": "RS Brasil",
+"pos": 31,
+"artist": "Erasmo Carlos",
+"album": "Carlos, Erasmo",
+"y": 1971,
+"key": "erasmocarlos|carloserasmo",
+"an": "erasmocarlos"
+},
+{
+"list": "RS Brasil",
+"pos": 32,
+"artist": "Luiz Melodia",
+"album": "Pérola Negra",
+"y": 1973,
+"key": "luizmelodia|perolanegra",
+"an": "luizmelodia"
+},
+{
+"list": "RS Brasil",
+"pos": 33,
+"artist": "Dorival Caymmi",
+"album": "Caymmi e Seu Violão",
+"y": 1959,
+"key": "dorivalcaymmi|caymmieseuviolao",
+"an": "dorivalcaymmi"
+},
+{
+"list": "RS Brasil",
+"pos": 34,
+"artist": "Arnaldo Baptista",
+"album": "Lóki?",
+"y": 1974,
+"key": "arnaldobaptista|loki",
+"an": "arnaldobaptista"
+},
+{
+"list": "RS Brasil",
+"pos": 35,
+"artist": "Tom Zé",
+"album": "Estudando o Samba",
+"y": 1976,
+"key": "tomze|estudandoosamba",
+"an": "tomze"
+},
+{
+"list": "RS Brasil",
+"pos": 36,
+"artist": "Elis Regina",
+"album": "Falso Brilhante",
+"y": 1976,
+"key": "elisregina|falsobrilhante",
+"an": "elisregina"
+},
+{
+"list": "RS Brasil",
+"pos": 37,
+"artist": "Caetano Veloso",
+"album": "Caetano Veloso",
+"y": 1968,
+"key": "caetanoveloso|caetanoveloso",
+"an": "caetanoveloso"
+},
+{
+"list": "RS Brasil",
+"pos": 38,
+"artist": "Banda Black Rio",
+"album": "Maria Fumaça",
+"y": 1977,
+"key": "bandablackrio|mariafumaca",
+"an": "bandablackrio"
+},
+{
+"list": "RS Brasil",
+"pos": 39,
+"artist": "Os Paralamas do Sucesso",
+"album": "Selvagem?",
+"y": 1986,
+"key": "osparalamasdosucesso|selvagem",
+"an": "osparalamasdosucesso"
+},
+{
+"list": "RS Brasil",
+"pos": 40,
+"artist": "Legião Urbana",
+"album": "Legião Urbana",
+"y": 1985,
+"key": "legiaourbana|legiaourbana",
+"an": "legiaourbana"
+},
+{
+"list": "RS Brasil",
+"pos": 41,
+"artist": "Chico Buarque",
+"album": "Meus Caros Amigos",
+"y": 1976,
+"key": "chicobuarque|meuscarosamigos",
+"an": "chicobuarque"
+},
+{
+"list": "RS Brasil",
+"pos": 42,
+"artist": "Los Hermanos",
+"album": "Bloco do Eu Sozinho",
+"y": 2001,
+"key": "loshermanos|blocodoeusozinho",
+"an": "loshermanos"
+},
+{
+"list": "RS Brasil",
+"pos": 43,
+"artist": "Gilberto Gil",
+"album": "Refazenda",
+"y": 1975,
+"key": "gilbertogil|refazenda",
+"an": "gilbertogil"
+},
+{
+"list": "RS Brasil",
+"pos": 44,
+"artist": "Os Mutantes",
+"album": "Mutantes",
+"y": 1969,
+"key": "osmutantes|mutantes",
+"an": "osmutantes"
+},
+{
+"list": "RS Brasil",
+"pos": 45,
+"artist": "Raimundos",
+"album": "Raimundos",
+"y": 1994,
+"key": "raimundos|raimundos",
+"an": "raimundos"
+},
+{
+"list": "RS Brasil",
+"pos": 46,
+"artist": "Sepultura",
+"album": "Chaos A.D.",
+"y": 1993,
+"key": null,
+"an": "sepultura"
+},
+{
+"list": "RS Brasil",
+"pos": 47,
+"artist": "João Gilberto",
+"album": "João Gilberto",
+"y": 1973,
+"key": "joaogilberto|joaogilberto",
+"an": "joaogilberto"
+},
+{
+"list": "RS Brasil",
+"pos": 48,
+"artist": "Blitz",
+"album": "As Aventuras da Blitz",
+"y": 1982,
+"key": null,
+"an": "blitz"
+},
+{
+"list": "RS Brasil",
+"pos": 49,
+"artist": "Tim Maia",
+"album": "Tim Maia Racional Vol 2",
+"y": 1976,
+"key": null,
+"an": "timmaia"
+},
+{
+"list": "RS Brasil",
+"pos": 50,
+"artist": "Walter Franco",
+"album": "Revolver",
+"y": 1975,
+"key": "walterfranco|revolver",
+"an": "walterfranco"
+},
+{
+"list": "RS Brasil",
+"pos": 51,
+"artist": "Arrigo Barnabé",
+"album": "Clara Crocodilo",
+"y": 1980,
+"key": "arrigobarnabe|claracrocodilo",
+"an": "arrigobarnabe"
+},
+{
+"list": "RS Brasil",
+"pos": 52,
+"artist": "Cartola",
+"album": "Cartola",
+"y": 1974,
+"key": "cartola|cartola",
+"an": "cartola"
+},
+{
+"list": "RS Brasil",
+"pos": 53,
+"artist": "Raul Seixas",
+"album": "Novo Aeon",
+"y": 1975,
+"key": "raulseixas|novoaeon",
+"an": "raulseixas"
+},
+{
+"list": "RS Brasil",
+"pos": 54,
+"artist": "Gilberto Gil",
+"album": "Refavela",
+"y": 1977,
+"key": null,
+"an": "gilbertogil"
+},
+{
+"list": "RS Brasil",
+"pos": 55,
+"artist": "Paulinho da Viola",
+"album": "Nervos de Aço",
+"y": 1973,
+"key": "paulinhodaviola|nervosdeaco",
+"an": "paulinhodaviola"
+},
+{
+"list": "RS Brasil",
+"pos": 56,
+"artist": "João Gilberto",
+"album": "Amoroso",
+"y": 1977,
+"key": "joaogilberto|oamorosorrisoeaflor",
+"an": "joaogilberto"
+},
+{
+"list": "RS Brasil",
+"pos": 57,
+"artist": "Sepultura",
+"album": "Roots",
+"y": 1996,
+"key": "sepultura|roots",
+"an": "sepultura"
+},
+{
+"list": "RS Brasil",
+"pos": 58,
+"artist": "Tom Jobim",
+"album": "The Composer of Desafinado, Plays",
+"y": 1963,
+"key": "tomjobim|thecomposerofdesafinadoplays",
+"an": "tomjobim"
+},
+{
+"list": "RS Brasil",
+"pos": 59,
+"artist": "Elizeth Cardoso",
+"album": "Canção do Amor Demais",
+"y": 1958,
+"key": "elizethcardoso|cancaodoamordemais",
+"an": "elizethcardoso"
+},
+{
+"list": "RS Brasil",
+"pos": 60,
+"artist": "Gilberto Gil e Jorge Ben",
+"album": "Gil & Jorge: Ogum, Xangô",
+"y": 1975,
+"key": null,
+"an": "gilbertogil"
+},
+{
+"list": "RS Brasil",
+"pos": 61,
+"artist": "Jorge Ben",
+"album": "Força Bruta",
+"y": 1970,
+"key": "jorgeben|forcabruta",
+"an": "jorgeben"
+},
+{
+"list": "RS Brasil",
+"pos": 62,
+"artist": "Marisa Monte",
+"album": "MM",
+"y": 1989,
+"key": "marisamonte|mm",
+"an": "marisamonte"
+},
+{
+"list": "RS Brasil",
+"pos": 63,
+"artist": "Milton Nascimento",
+"album": "Milagre dos Peixes",
+"y": 1973,
+"key": "miltonnascimento|milagredospeixes",
+"an": "miltonnascimento"
+},
+{
+"list": "RS Brasil",
+"pos": 64,
+"artist": "Nara Leão, João do Vale e Zé Kéti",
+"album": "Show Opinião",
+"y": 1965,
+"key": null,
+"an": "naraleaojoaodovaleezeketi"
+},
+{
+"list": "RS Brasil",
+"pos": 65,
+"artist": "Nelson Cavaquinho",
+"album": "Nelson Cavaquinho",
+"y": 1973,
+"key": "nelsoncavaquinho|nelsoncavaquinho",
+"an": "nelsoncavaquinho"
+},
+{
+"list": "RS Brasil",
+"pos": 66,
+"artist": "Caetano Veloso",
+"album": "Cinema Transcendental",
+"y": 1979,
+"key": "caetanoveloso|cinematranscendental",
+"an": "caetanoveloso"
+},
+{
+"list": "RS Brasil",
+"pos": 67,
+"artist": "Jorge Ben",
+"album": "África Brasil",
+"y": 1976,
+"key": "jorgeben|africabrasil",
+"an": "jorgeben"
+},
+{
+"list": "RS Brasil",
+"pos": 68,
+"artist": "Los Hermanos",
+"album": "Ventura",
+"y": 2003,
+"key": "loshermanos|ventura",
+"an": "loshermanos"
+},
+{
+"list": "RS Brasil",
+"pos": 69,
+"artist": "Mundo Livre S/A",
+"album": "Samba Esquema Noise",
+"y": 1994,
+"key": "mundolivresa|sambaesquemanoise",
+"an": "mundolivresa"
+},
+{
+"list": "RS Brasil",
+"pos": 70,
+"artist": "João Gilberto, Stan Getz e Tom Jobim",
+"album": "Getz/Gilberto",
+"y": 1963,
+"key": "stangetz|getzgilberto",
+"an": "joaogilbertostangetzetomjobim"
+},
+{
+"list": "RS Brasil",
+"pos": 71,
+"artist": "Aracy de Almeida",
+"album": "Noel Rosa e Aracy de Almeida",
+"y": 1950,
+"key": "aracydealmeida|noelrosa",
+"an": "aracydealmeida"
+},
+{
+"list": "RS Brasil",
+"pos": 72,
+"artist": "Os Mutantes",
+"album": "Jardim Elétrico",
+"y": 1971,
+"key": null,
+"an": "osmutantes"
+},
+{
+"list": "RS Brasil",
+"pos": 73,
+"artist": "Angela Ro Ro",
+"album": "Angela Ro Ro",
+"y": 1979,
+"key": "angelaroro|angelaroro",
+"an": "angelaroro"
+},
+{
+"list": "RS Brasil",
+"pos": 74,
+"artist": "Titãs",
+"album": "Õ Blésq Blom",
+"y": 1989,
+"key": "titas|oblesqblom",
+"an": "titas"
+},
+{
+"list": "RS Brasil",
+"pos": 75,
+"artist": "Tim Maia",
+"album": "Tim Maia",
+"y": 1971,
+"key": "timmaia|timmaia",
+"an": "timmaia"
+},
+{
+"list": "RS Brasil",
+"pos": 76,
+"artist": "João Donato",
+"album": "A Bad Donato",
+"y": 1970,
+"key": "joaodonato|abaddonato",
+"an": "joaodonato"
+},
+{
+"list": "RS Brasil",
+"pos": 77,
+"artist": "Dorival Caymmi",
+"album": "Canções Praieiras",
+"y": 1954,
+"key": "dorivalcaymmi|cancoespraieiras",
+"an": "dorivalcaymmi"
+},
+{
+"list": "RS Brasil",
+"pos": 78,
+"artist": "Gilberto Gil",
+"album": "Gilberto Gil",
+"y": 1968,
+"key": "gilbertogil|gilbertogil",
+"an": "gilbertogil"
+},
+{
+"list": "RS Brasil",
+"pos": 79,
+"artist": "Maria Bethânia",
+"album": "Álibi",
+"y": 1978,
+"key": "mariabethania|alibi",
+"an": "mariabethania"
+},
+{
+"list": "RS Brasil",
+"pos": 80,
+"artist": "Gal Costa",
+"album": "Gal Costa",
+"y": 1969,
+"key": "galcosta|galcosta",
+"an": "galcosta"
+},
+{
+"list": "RS Brasil",
+"pos": 81,
+"artist": "Ira!",
+"album": "Psicoacústica",
+"y": 1988,
+"key": "ira|psicoacustica",
+"an": "ira"
+},
+{
+"list": "RS Brasil",
+"pos": 82,
+"artist": "Roberto Carlos",
+"album": "O Inimitável",
+"y": 1968,
+"key": "robertocarlos|oinimitavel",
+"an": "robertocarlos"
+},
+{
+"list": "RS Brasil",
+"pos": 83,
+"artist": "Tom Jobim",
+"album": "Matita Perê",
+"y": 1973,
+"key": "tomjobim|matitapere",
+"an": "tomjobim"
+},
+{
+"list": "RS Brasil",
+"pos": 84,
+"artist": "Caetano Veloso",
+"album": "Qualquer Coisa/Jóia",
+"y": 1975,
+"key": null,
+"an": "caetanoveloso"
+},
+{
+"list": "RS Brasil",
+"pos": 85,
+"artist": "Roberto Carlos",
+"album": "Jovem Guarda",
+"y": 1965,
+"key": null,
+"an": "robertocarlos"
+},
+{
+"list": "RS Brasil",
+"pos": 86,
+"artist": "Itamar Assumpção e Banda Isca de Polícia",
+"album": "Beleléu, Leléu, Eu",
+"y": 1980,
+"key": "itamarassumpcao|beleleuleleueu",
+"an": "itamarassumpcaoebandaiscadepolicia"
+},
+{
+"list": "RS Brasil",
+"pos": 87,
+"artist": "Marisa Monte",
+"album": "Verde, Anil, Amarelo, Cor-de-Rosa e Carvão",
+"y": 1994,
+"key": "marisamonte|verdeanilamarelocorderosaecarvao",
+"an": "marisamonte"
+},
+{
+"list": "RS Brasil",
+"pos": 88,
+"artist": "Racionais MC's",
+"album": "Nada como um Dia após o Outro Dia",
+"y": 2002,
+"key": "racionaismcs|nadacomoumdiaaposooutrodia",
+"an": "racionaismcs"
+},
+{
+"list": "RS Brasil",
+"pos": 89,
+"artist": "Mundo Livre S/A",
+"album": "Carnaval na Obra",
+"y": 1998,
+"key": "mundolivresa|carnavalnaobra",
+"an": "mundolivresa"
+},
+{
+"list": "RS Brasil",
+"pos": 90,
+"artist": "João Donato",
+"album": "Quem é Quem",
+"y": 1973,
+"key": "joaodonato|quemequem",
+"an": "joaodonato"
+},
+{
+"list": "RS Brasil",
+"pos": 91,
+"artist": "Gal Costa",
+"album": "Cantar",
+"y": 1974,
+"key": null,
+"an": "galcosta"
+},
+{
+"list": "RS Brasil",
+"pos": 92,
+"artist": "Tom Jobim",
+"album": "Wave",
+"y": 1967,
+"key": "tomjobim|wave",
+"an": "tomjobim"
+},
+{
+"list": "RS Brasil",
+"pos": 93,
+"artist": "O Rappa",
+"album": "Lado B Lado A",
+"y": 1999,
+"key": "orappa|ladobladoa",
+"an": "orappa"
+},
+{
+"list": "RS Brasil",
+"pos": 94,
+"artist": "Ira!",
+"album": "Vivendo e Não Aprendendo",
+"y": 1986,
+"key": "ira|vivendoenaoaprendendo",
+"an": "ira"
+},
+{
+"list": "RS Brasil",
+"pos": 95,
+"artist": "Caetano Veloso, Gal Costa, Gilberto Gil e Maria Bethânia",
+"album": "Doces Bárbaros",
+"y": 1976,
+"key": null,
+"an": "caetanovelosogalcostagilbertogilemariabethania"
+},
+{
+"list": "RS Brasil",
+"pos": 96,
+"artist": "Júpiter Maçã",
+"album": "A Sétima Efervescência",
+"y": 1997,
+"key": null,
+"an": "jupitermaca"
+},
+{
+"list": "RS Brasil",
+"pos": 97,
+"artist": "Caetano Veloso",
+"album": "Araçá Azul",
+"y": 1973,
+"key": null,
+"an": "caetanoveloso"
+},
+{
+"list": "RS Brasil",
+"pos": 98,
+"artist": "Elis Regina",
+"album": "Elis",
+"y": 1972,
+"key": "elisregina|elis",
+"an": "elisregina"
+},
+{
+"list": "RS Brasil",
+"pos": 99,
+"artist": "RPM",
+"album": "Revoluções por Minuto",
+"y": 1985,
+"key": "rpm|revolucoesporminuto",
+"an": "rpm"
+},
+{
+"list": "RS Brasil",
+"pos": 100,
+"artist": "Egberto Gismonti",
+"album": "Circense",
+"y": 1980,
+"key": null,
+"an": "egbertogismonti"
+},
+{
+"list": "RS Latin 50",
+"pos": 1,
+"artist": "Café Tacvba",
+"album": "Ré",
+"y": 1994,
+"key": "cafetacvba|re",
+"an": "cafetacvba"
+},
+{
+"list": "RS Latin 50",
+"pos": 2,
+"artist": "Gustavo Cerati",
+"album": "Bocanada",
+"y": null,
+"key": "gustavocerati|bocanada",
+"an": "gustavocerati"
+},
+{
+"list": "RS Latin 50",
+"pos": 3,
+"artist": "Aterciopelados",
+"album": "La Pipa de la Paz",
+"y": null,
+"key": "aterciopelados|lapipadelapaz",
+"an": "aterciopelados"
+},
+{
+"list": "RS Latin 50",
+"pos": 4,
+"artist": "Milton Nascimento",
+"album": "Clube da Esquina",
+"y": null,
+"key": "miltonnascimento|clubedaesquina",
+"an": "miltonnascimento"
+},
+{
+"list": "RS Latin 50",
+"pos": 5,
+"artist": "Los Fabulosos Cadillacs",
+"album": "Fabulosos Calavera",
+"y": null,
+"key": "losfabulososcadillacs|fabulososcalavera",
+"an": "losfabulososcadillacs"
+},
+{
+"list": "RS Latin 50",
+"pos": 6,
+"artist": "Os Mutantes",
+"album": "Os Mutantes",
+"y": null,
+"key": "osmutantes|osmutantes",
+"an": "osmutantes"
+},
+{
+"list": "RS Latin 50",
+"pos": 7,
+"artist": "Babasónicos",
+"album": "Jessico",
+"y": null,
+"key": "babasonicos|jessico",
+"an": "babasonicos"
+},
+{
+"list": "RS Latin 50",
+"pos": 8,
+"artist": "Maldita Vecindad y los Hijos del Quinto Patio",
+"album": "El Circo",
+"y": null,
+"key": "malditavecindad|elcirco",
+"an": "malditavecindadyloshijosdelquintopatio"
+},
+{
+"list": "RS Latin 50",
+"pos": 9,
+"artist": "Charly García",
+"album": "Clics Modernos",
+"y": null,
+"key": "charlygarcia|clicsmodernos",
+"an": "charlygarcia"
+},
+{
+"list": "RS Latin 50",
+"pos": 10,
+"artist": "Julieta Venegas",
+"album": "Bueninvento",
+"y": null,
+"key": null,
+"an": "julietavenegas"
+},
+{
+"list": "RS Latin 50",
+"pos": 11,
+"artist": "Santana",
+"album": "Abraxas",
+"y": null,
+"key": "santana|abraxas",
+"an": "santana"
+},
+{
+"list": "RS Latin 50",
+"pos": 12,
+"artist": "Caifanes",
+"album": "El Silencio",
+"y": null,
+"key": "caifanes|elsilencio",
+"an": "caifanes"
+},
+{
+"list": "RS Latin 50",
+"pos": 13,
+"artist": "Pescado Rabioso",
+"album": "Artaud",
+"y": null,
+"key": null,
+"an": "pescadorabioso"
+},
+{
+"list": "RS Latin 50",
+"pos": 14,
+"artist": "Los Amigos Invisibles",
+"album": "The New Sound of the Venezuelan Gozadera",
+"y": null,
+"key": null,
+"an": "losamigosinvisibles"
+},
+{
+"list": "RS Latin 50",
+"pos": 15,
+"artist": "Natalia Lafourcade",
+"album": "Hasta la Raíz",
+"y": null,
+"key": "natalialafourcade|hastalaraiz",
+"an": "natalialafourcade"
+},
+{
+"list": "RS Latin 50",
+"pos": 16,
+"artist": "Soda Stereo",
+"album": "Canción Animal",
+"y": null,
+"key": "sodastereo|cancionanimal",
+"an": "sodastereo"
+},
+{
+"list": "RS Latin 50",
+"pos": 17,
+"artist": "Karnak",
+"album": "Karnak",
+"y": null,
+"key": null,
+"an": "karnak"
+},
+{
+"list": "RS Latin 50",
+"pos": 18,
+"artist": "Sumo",
+"album": "Llegando los Monos",
+"y": null,
+"key": "sumo|llegandolosmonos",
+"an": "sumo"
+},
+{
+"list": "RS Latin 50",
+"pos": 19,
+"artist": "Roberto Carlos",
+"album": "Em Ritmo de Aventura",
+"y": null,
+"key": "robertocarlos|robertocarlosemritmodeaventura",
+"an": "robertocarlos"
+},
+{
+"list": "RS Latin 50",
+"pos": 20,
+"artist": "Moris",
+"album": "Treinta minutos de vida",
+"y": 1970,
+"key": "moris|treintaminutosdevida",
+"an": "moris"
+},
+{
+"list": "RS Latin 50",
+"pos": 21,
+"artist": "Tribalistas",
+"album": "Tribalistas",
+"y": null,
+"key": null,
+"an": "tribalistas"
+},
+{
+"list": "RS Latin 50",
+"pos": 22,
+"artist": "Fito Páez",
+"album": "El Amor Después Del Amor",
+"y": null,
+"key": "fitopaez|elamordespuesdelamor",
+"an": "fitopaez"
+},
+{
+"list": "RS Latin 50",
+"pos": 23,
+"artist": "Los Prisioneros",
+"album": "Corazones",
+"y": null,
+"key": null,
+"an": "losprisioneros"
+},
+{
+"list": "RS Latin 50",
+"pos": 24,
+"artist": "Andrés Calamaro",
+"album": "El Salmón",
+"y": null,
+"key": null,
+"an": "andrescalamaro"
+},
+{
+"list": "RS Latin 50",
+"pos": 25,
+"artist": "Molotov",
+"album": "¿Dónde Jugarán Las Niñas?",
+"y": null,
+"key": "molotov|dondejugaranlasninas",
+"an": "molotov"
+},
+{
+"list": "RS Latin 50",
+"pos": 26,
+"artist": "Carlos Vives",
+"album": "El Rock de mi Pueblo",
+"y": null,
+"key": null,
+"an": "carlosvives"
+},
+{
+"list": "RS Latin 50",
+"pos": 27,
+"artist": "Totem",
+"album": "Totem",
+"y": null,
+"key": null,
+"an": "totem"
+},
+{
+"list": "RS Latin 50",
+"pos": 28,
+"artist": "Mon Laferte",
+"album": "Vol. 1",
+"y": null,
+"key": null,
+"an": "monlaferte"
+},
+{
+"list": "RS Latin 50",
+"pos": 29,
+"artist": "Los Hermanos",
+"album": "Ventura",
+"y": null,
+"key": "loshermanos|ventura",
+"an": "loshermanos"
+},
+{
+"list": "RS Latin 50",
+"pos": 30,
+"artist": "Santa Sabina",
+"album": "Santa Sabina",
+"y": null,
+"key": null,
+"an": "santasabina"
+},
+{
+"list": "RS Latin 50",
+"pos": 31,
+"artist": "Eduardo Mateo",
+"album": "Mateo Solo Bien Se Lame",
+"y": null,
+"key": "eduardomateo|mateosolobienselame",
+"an": "eduardomateo"
+},
+{
+"list": "RS Latin 50",
+"pos": 32,
+"artist": "Los Tres",
+"album": "Fome",
+"y": null,
+"key": "lostres|fome",
+"an": "lostres"
+},
+{
+"list": "RS Latin 50",
+"pos": 33,
+"artist": "No Te Va Gustar",
+"album": "Este Fuerte Viento Que Sopla",
+"y": null,
+"key": null,
+"an": "notevagustar"
+},
+{
+"list": "RS Latin 50",
+"pos": 34,
+"artist": "Os Paralamas do Sucesso",
+"album": "Selvagem?",
+"y": null,
+"key": "osparalamasdosucesso|selvagem",
+"an": "osparalamasdosucesso"
+},
+{
+"list": "RS Latin 50",
+"pos": 35,
+"artist": "Él Mató a un Policía Motorizado",
+"album": "La Síntesis O’Konor",
+"y": null,
+"key": null,
+"an": "elmatoaunpoliciamotorizado"
+},
+{
+"list": "RS Latin 50",
+"pos": 36,
+"artist": "Banda Nueva",
+"album": "La Gran Feria",
+"y": null,
+"key": null,
+"an": "bandanueva"
+},
+{
+"list": "RS Latin 50",
+"pos": 37,
+"artist": "El Gran Silencio",
+"album": "Chúntaros Radio Poder",
+"y": null,
+"key": "elgransilencio|chuntarosradiopoder",
+"an": "elgransilencio"
+},
+{
+"list": "RS Latin 50",
+"pos": 38,
+"artist": "Traffic Sound",
+"album": "Virgin",
+"y": null,
+"key": null,
+"an": "trafficsound"
+},
+{
+"list": "RS Latin 50",
+"pos": 39,
+"artist": "Puya",
+"album": "Fundamental",
+"y": null,
+"key": null,
+"an": "puya"
+},
+{
+"list": "RS Latin 50",
+"pos": 40,
+"artist": "Zoé",
+"album": "Memo Rex Commander",
+"y": null,
+"key": "zoe|memorexcommanderyelcorazonatomicodelavialactea",
+"an": "zoe"
+},
+{
+"list": "RS Latin 50",
+"pos": 41,
+"artist": "Rita Lee & Tutti Frutti",
+"album": "Fruto Proibido",
+"y": null,
+"key": "ritalee|frutoproibido",
+"an": "ritaleeandtuttifrutti"
+},
+{
+"list": "RS Latin 50",
+"pos": 42,
+"artist": "Juanes",
+"album": "Un Día Normal",
+"y": null,
+"key": "juanes|undianormal",
+"an": "juanes"
+},
+{
+"list": "RS Latin 50",
+"pos": 43,
+"artist": "Raul Seixas",
+"album": "Krig-ha Bandolo!",
+"y": null,
+"key": "raulseixas|krighabandolo",
+"an": "raulseixas"
+},
+{
+"list": "RS Latin 50",
+"pos": 44,
+"artist": "Génesis",
+"album": "Génesis",
+"y": null,
+"key": null,
+"an": "genesiscolombia"
+},
+{
+"list": "RS Latin 50",
+"pos": 45,
+"artist": "Los Bunkers",
+"album": "Vida De Perros",
+"y": null,
+"key": "losbunkers|vidadeperros",
+"an": "losbunkers"
+},
+{
+"list": "RS Latin 50",
+"pos": 46,
+"artist": "Los Van Van",
+"album": "Los Van Van",
+"y": null,
+"key": null,
+"an": "losvanvan"
+},
+{
+"list": "RS Latin 50",
+"pos": 47,
+"artist": "Los Jaivas",
+"album": "Alturas De Macchu Picchu",
+"y": null,
+"key": null,
+"an": "losjaivas"
+},
+{
+"list": "RS Latin 50",
+"pos": 48,
+"artist": "La Revolución de Emiliano Zapata",
+"album": "Revolución de Emiliano Zapata",
+"y": null,
+"key": null,
+"an": "larevoluciondeemilianozapata"
+},
+{
+"list": "RS Latin 50",
+"pos": 49,
+"artist": "Diamante Eléctrico",
+"album": "Mira Lo Que Me Hiciste Hacer",
+"y": null,
+"key": null,
+"an": "diamanteelectrico"
+},
+{
+"list": "RS Latin 50",
+"pos": 50,
+"artist": "Los Shakers",
+"album": "La Conferencia Secreta Del Toto’s Bar",
+"y": null,
+"key": "losshakers|laconferenciasecretadeltotosbar",
+"an": "losshakers"
+},
+{
+"list": "RS Country",
+"pos": 1,
+"artist": "Dolly Parton",
+"album": "Coat of Many Colors",
+"y": 1971,
+"key": "dollyparton|coatofmanycolors",
+"an": "dollyparton"
+},
+{
+"list": "RS Country",
+"pos": 2,
+"artist": "Waylon Jennings",
+"album": "Dreaming My Dreams",
+"y": 1975,
+"key": "waylonjennings|dreamingmydreams",
+"an": "waylonjennings"
+},
+{
+"list": "RS Country",
+"pos": 3,
+"artist": "Willie Nelson",
+"album": "Red Headed Stranger",
+"y": 1975,
+"key": "willienelson|redheadedstranger",
+"an": "willienelson"
+},
+{
+"list": "RS Country",
+"pos": 4,
+"artist": "Ray Charles",
+"album": "Modern Sounds in Country and Western Music",
+"y": 1962,
+"key": "raycharles|modernsoundsincountryandwesternmusic",
+"an": "raycharles"
+},
+{
+"list": "RS Country",
+"pos": 5,
+"artist": "The Chicks",
+"album": "Fly",
+"y": 1999,
+"key": "thechicks|fly",
+"an": "chicks"
+},
+{
+"list": "RS Country",
+"pos": 6,
+"artist": "Lucinda Williams",
+"album": "Car Wheels on a Gravel Road",
+"y": 1998,
+"key": "lucindawilliams|carwheelsonagravelroad",
+"an": "lucindawilliams"
+},
+{
+"list": "RS Country",
+"pos": 7,
+"artist": "Merle Haggard",
+"album": "Serving 190 Proof",
+"y": 1979,
+"key": null,
+"an": "merlehaggard"
+},
+{
+"list": "RS Country",
+"pos": 8,
+"artist": "Shania Twain",
+"album": "Come on Over",
+"y": 1997,
+"key": "shaniatwain|comeonover",
+"an": "shaniatwain"
+},
+{
+"list": "RS Country",
+"pos": 9,
+"artist": "Randy Travis",
+"album": "Storms of Life",
+"y": 1986,
+"key": null,
+"an": "randytravis"
+},
+{
+"list": "RS Country",
+"pos": 10,
+"artist": "Taylor Swift",
+"album": "Fearless",
+"y": 2008,
+"key": "taylorswift|fearless",
+"an": "taylorswift"
+},
+{
+"list": "RS Country",
+"pos": 11,
+"artist": "Johnny Cash",
+"album": "At Folsom Prison",
+"y": 1968,
+"key": "johnnycash|atfolsomprison",
+"an": "johnnycash"
+},
+{
+"list": "RS Country",
+"pos": 12,
+"artist": "The Judds",
+"album": "Why Not Me",
+"y": 1984,
+"key": null,
+"an": "judds"
+},
+{
+"list": "RS Country",
+"pos": 13,
+"artist": "Miranda Lambert",
+"album": "The Weight of These Wings",
+"y": 2016,
+"key": "mirandalambert|theweightofthesewings",
+"an": "mirandalambert"
+},
+{
+"list": "RS Country",
+"pos": 14,
+"artist": "George Jones",
+"album": "I Am What I Am",
+"y": 1980,
+"key": "georgejones|iamwhatiam",
+"an": "georgejones"
+},
+{
+"list": "RS Country",
+"pos": 15,
+"artist": "Patsy Cline",
+"album": "Showcase",
+"y": 1961,
+"key": "patsycline|showcase",
+"an": "patsycline"
+},
+{
+"list": "RS Country",
+"pos": 16,
+"artist": "Tom T. Hall",
+"album": "In Search of a Song",
+"y": 1971,
+"key": null,
+"an": "tomthall"
+},
+{
+"list": "RS Country",
+"pos": 17,
+"artist": "Loretta Lynn",
+"album": "Coal Miner’s Daughter",
+"y": 1970,
+"key": "lorettalynn|coalminersdaughter",
+"an": "lorettalynn"
+},
+{
+"list": "RS Country",
+"pos": 18,
+"artist": "Gary Stewart",
+"album": "Out of Hand",
+"y": 1975,
+"key": null,
+"an": "garystewart"
+},
+{
+"list": "RS Country",
+"pos": 19,
+"artist": "George Strait",
+"album": "Strait From the Heart",
+"y": 1982,
+"key": null,
+"an": "georgestrait"
+},
+{
+"list": "RS Country",
+"pos": 20,
+"artist": "Rosanne Cash",
+"album": "Seven Year Ache",
+"y": 1981,
+"key": null,
+"an": "rosannecash"
+},
+{
+"list": "RS Country",
+"pos": 21,
+"artist": "Kris Kristofferson",
+"album": "Kristofferson",
+"y": 1970,
+"key": "kriskristofferson|kristofferson",
+"an": "kriskristofferson"
+},
+{
+"list": "RS Country",
+"pos": 22,
+"artist": "John Prine",
+"album": "John Prine",
+"y": 1971,
+"key": "johnprine|johnprine",
+"an": "johnprine"
+},
+{
+"list": "RS Country",
+"pos": 23,
+"artist": "The Carter Family",
+"album": "Can the Circle Be Unbroken: Country Music’s First Family",
+"y": 2000,
+"key": "thecarterfamily|canthecirclebeunbroken",
+"an": "carterfamily"
+},
+{
+"list": "RS Country",
+"pos": 24,
+"artist": "Guy Clark",
+"album": "Old No. 1",
+"y": 1975,
+"key": "guyclark|oldno1",
+"an": "guyclark"
+},
+{
+"list": "RS Country",
+"pos": 25,
+"artist": "Sturgill Simpson",
+"album": "Metamodern Sounds in Country Music",
+"y": 2014,
+"key": "sturgillsimpson|metamodernsoundsincountrymusic",
+"an": "sturgillsimpson"
+},
+{
+"list": "RS Country",
+"pos": 26,
+"artist": "John Anderson",
+"album": "Wild & Blue",
+"y": 1982,
+"key": null,
+"an": "johnanderson"
+},
+{
+"list": "RS Country",
+"pos": 27,
+"artist": "Sammi Smith",
+"album": "Help Me Make It Through the Night",
+"y": 1970,
+"key": null,
+"an": "sammismith"
+},
+{
+"list": "RS Country",
+"pos": 28,
+"artist": "Waylon Jennings",
+"album": "Honky Tonk Heroes",
+"y": 1973,
+"key": "waylonjennings|honkytonkheroes",
+"an": "waylonjennings"
+},
+{
+"list": "RS Country",
+"pos": 29,
+"artist": "Hank Williams",
+"album": "Moanin' the Blues",
+"y": 1952,
+"key": "hankwilliams|moanintheblues",
+"an": "hankwilliams"
+},
+{
+"list": "RS Country",
+"pos": 30,
+"artist": "Kacey Musgraves",
+"album": "Golden Hour",
+"y": 2018,
+"key": "kaceymusgraves|goldenhour",
+"an": "kaceymusgraves"
+},
+{
+"list": "RS Country",
+"pos": 31,
+"artist": "Clint Black",
+"album": "Killin’ Time",
+"y": 1989,
+"key": null,
+"an": "clintblack"
+},
+{
+"list": "RS Country",
+"pos": 32,
+"artist": "Johnny Paycheck",
+"album": "Take This Job and Shove It",
+"y": 1977,
+"key": null,
+"an": "johnnypaycheck"
+},
+{
+"list": "RS Country",
+"pos": 33,
+"artist": "Emmylou Harris",
+"album": "Pieces of the Sky",
+"y": 1975,
+"key": "emmylouharris|piecesofthesky",
+"an": "emmylouharris"
+},
+{
+"list": "RS Country",
+"pos": 34,
+"artist": "Chris Stapleton",
+"album": "Traveller",
+"y": 2015,
+"key": "chrisstapleton|traveller",
+"an": "chrisstapleton"
+},
+{
+"list": "RS Country",
+"pos": 35,
+"artist": "Johnny Cash",
+"album": "American II: Unchained",
+"y": 1996,
+"key": null,
+"an": "johnnycash"
+},
+{
+"list": "RS Country",
+"pos": 36,
+"artist": "Merle Haggard and the Strangers",
+"album": "I’m a Lonesome Fugitive",
+"y": 1967,
+"key": null,
+"an": "merlehaggardandthestrangers"
+},
+{
+"list": "RS Country",
+"pos": 37,
+"artist": "Charley Pride",
+"album": "Charley Pride’s 10th Album",
+"y": 1970,
+"key": null,
+"an": "charleypride"
+},
+{
+"list": "RS Country",
+"pos": 38,
+"artist": "Nitty Gritty Dirt Band",
+"album": "Will the Circle Be Unbroken",
+"y": 1972,
+"key": null,
+"an": "nittygrittydirtband"
+},
+{
+"list": "RS Country",
+"pos": 39,
+"artist": "Willie Nelson",
+"album": "Stardust",
+"y": 1978,
+"key": "willienelson|stardust",
+"an": "willienelson"
+},
+{
+"list": "RS Country",
+"pos": 40,
+"artist": "Lee Ann Womack",
+"album": "I Hope You Dance",
+"y": 2000,
+"key": null,
+"an": "leeannwomack"
+},
+{
+"list": "RS Country",
+"pos": 41,
+"artist": "Garth Brooks",
+"album": "No Fences",
+"y": 1990,
+"key": "garthbrooks|nofences",
+"an": "garthbrooks"
+},
+{
+"list": "RS Country",
+"pos": 42,
+"artist": "Tanya Tucker",
+"album": "While I’m Livin’",
+"y": 2019,
+"key": null,
+"an": "tanyatucker"
+},
+{
+"list": "RS Country",
+"pos": 43,
+"artist": "Eric Church",
+"album": "Chief",
+"y": 2011,
+"key": null,
+"an": "ericchurch"
+},
+{
+"list": "RS Country",
+"pos": 44,
+"artist": "Jimmie Rodgers",
+"album": "RCA Country Legends",
+"y": 2002,
+"key": null,
+"an": "jimmierodgers"
+},
+{
+"list": "RS Country",
+"pos": 45,
+"artist": "Charlie Rich",
+"album": "Behind Closed Doors",
+"y": 1973,
+"key": "charlierich|behindcloseddoors",
+"an": "charlierich"
+},
+{
+"list": "RS Country",
+"pos": 46,
+"artist": "Bob Wills and His Texas Playboys",
+"album": "Anthology 1935-1973",
+"y": 1991,
+"key": null,
+"an": "bobwillsandhistexasplayboys"
+},
+{
+"list": "RS Country",
+"pos": 47,
+"artist": "Dolly Parton, Linda Ronstadt, and Emmylou Harris",
+"album": "Trio",
+"y": 1987,
+"key": "dollyparton|trio",
+"an": "dollypartonlindaronstadtandemmylouharris"
+},
+{
+"list": "RS Country",
+"pos": 48,
+"artist": "Jerry Lee Lewis",
+"album": "Another Place Another Time",
+"y": 1968,
+"key": null,
+"an": "jerryleelewis"
+},
+{
+"list": "RS Country",
+"pos": 49,
+"artist": "Tammy Wynette",
+"album": "D-I-V-O-R-C-E",
+"y": 1968,
+"key": "tammywynette|divorce",
+"an": "tammywynette"
+},
+{
+"list": "RS Country",
+"pos": 50,
+"artist": "Iris DeMent",
+"album": "Infamous Angel",
+"y": 1992,
+"key": null,
+"an": "irisdement"
+},
+{
+"list": "RS Country",
+"pos": 51,
+"artist": "Willie Nelson",
+"album": "Phases and Stages",
+"y": 1974,
+"key": null,
+"an": "willienelson"
+},
+{
+"list": "RS Country",
+"pos": 52,
+"artist": "Gillian Welch",
+"album": "Time (The Revelator)",
+"y": 2001,
+"key": "gillianwelch|timetherevelator",
+"an": "gillianwelch"
+},
+{
+"list": "RS Country",
+"pos": 53,
+"artist": "Steve Earle",
+"album": "Guitar Town",
+"y": 1986,
+"key": "steveearle|guitartown",
+"an": "steveearle"
+},
+{
+"list": "RS Country",
+"pos": 54,
+"artist": "Pistol Annies",
+"album": "Hell on Heels",
+"y": 2011,
+"key": null,
+"an": "pistolannies"
+},
+{
+"list": "RS Country",
+"pos": 55,
+"artist": "Roger Miller",
+"album": "Roger and Out",
+"y": 1964,
+"key": "rogermiller|rogerandout",
+"an": "rogermiller"
+},
+{
+"list": "RS Country",
+"pos": 56,
+"artist": "Jeannie C. Riley",
+"album": "Harper Valley P.T.A.",
+"y": 1968,
+"key": null,
+"an": "jeanniecriley"
+},
+{
+"list": "RS Country",
+"pos": 57,
+"artist": "Reba McEntire",
+"album": "Rumor Has It",
+"y": 1990,
+"key": "rebamcentire|rumorhasit",
+"an": "rebamcentire"
+},
+{
+"list": "RS Country",
+"pos": 58,
+"artist": "Terry Allen",
+"album": "Lubbock (On Everything)",
+"y": 1979,
+"key": null,
+"an": "terryallen"
+},
+{
+"list": "RS Country",
+"pos": 59,
+"artist": "Merle Haggard and the Strangers",
+"album": "Mama Tried",
+"y": 1966,
+"key": "merlehaggard|mamatried",
+"an": "merlehaggardandthestrangers"
+},
+{
+"list": "RS Country",
+"pos": 60,
+"artist": "Bobbie Gentry",
+"album": "Ode to Billie Joe",
+"y": 1967,
+"key": "bobbiegentry|odetobilliejoe",
+"an": "bobbiegentry"
+},
+{
+"list": "RS Country",
+"pos": 61,
+"artist": "Patty Loveless",
+"album": "When Fallen Angels Fly",
+"y": 1994,
+"key": null,
+"an": "pattyloveless"
+},
+{
+"list": "RS Country",
+"pos": 62,
+"artist": "Lefty Frizzell",
+"album": "Look What Thoughts Will Do",
+"y": 1951,
+"key": null,
+"an": "leftyfrizzell"
+},
+{
+"list": "RS Country",
+"pos": 63,
+"artist": "Buck Owens",
+"album": "Carnegie Hall Concert",
+"y": 1966,
+"key": "buckowensandhisbuckaroos|carnegiehallconcert",
+"an": "buckowens"
+},
+{
+"list": "RS Country",
+"pos": 64,
+"artist": "Various Artists",
+"album": "From Where I Stand: The Black Experience in Country Music",
+"y": 1998,
+"key": null,
+"an": "variousartists"
+},
+{
+"list": "RS Country",
+"pos": 65,
+"artist": "Flatt & Scruggs",
+"album": "Foggy Mountain Jamboree",
+"y": 1957,
+"key": "flattandscruggs|foggymountainjamboree",
+"an": "flattandscruggs"
+},
+{
+"list": "RS Country",
+"pos": 66,
+"artist": "Dwight Yoakam",
+"album": "This Time",
+"y": 1993,
+"key": null,
+"an": "dwightyoakam"
+},
+{
+"list": "RS Country",
+"pos": 67,
+"artist": "George Jones and Tammy Wynette",
+"album": "Golden Ring",
+"y": 1976,
+"key": null,
+"an": "georgejonesandtammywynette"
+},
+{
+"list": "RS Country",
+"pos": 68,
+"artist": "Jerry Jeff Walker",
+"album": "Viva Terlingua",
+"y": 1973,
+"key": "jerryjeffwalker|vivaterlingua",
+"an": "jerryjeffwalker"
+},
+{
+"list": "RS Country",
+"pos": 69,
+"artist": "The Louvin Brothers",
+"album": "Satan Is Real",
+"y": 1959,
+"key": null,
+"an": "louvinbrothers"
+},
+{
+"list": "RS Country",
+"pos": 70,
+"artist": "Hazel Dickens and Alice Garrard",
+"album": "Hazel & Alice",
+"y": 1973,
+"key": null,
+"an": "hazeldickensandalicegarrard"
+},
+{
+"list": "RS Country",
+"pos": 71,
+"artist": "Dolly Parton",
+"album": "Here You Come Again",
+"y": 1977,
+"key": null,
+"an": "dollyparton"
+},
+{
+"list": "RS Country",
+"pos": 72,
+"artist": "Elvis Presley",
+"album": "Elvis Country (I'm A Thousand Years Old)",
+"y": 1971,
+"key": null,
+"an": "elvispresley"
+},
+{
+"list": "RS Country",
+"pos": 73,
+"artist": "Linda Martell",
+"album": "Color Me Country",
+"y": 1970,
+"key": null,
+"an": "lindamartell"
+},
+{
+"list": "RS Country",
+"pos": 74,
+"artist": "Jason Isbell",
+"album": "Southeastern",
+"y": 2013,
+"key": "jasonisbell|southeastern",
+"an": "jasonisbell"
+},
+{
+"list": "RS Country",
+"pos": 75,
+"artist": "Mary Chapin Carpenter",
+"album": "Come On Come On",
+"y": 1992,
+"key": null,
+"an": "marychapincarpenter"
+},
+{
+"list": "RS Country",
+"pos": 76,
+"artist": "Hank Williams Jr.",
+"album": "Whiskey Bent and Hell Bound",
+"y": 1979,
+"key": null,
+"an": "hankwilliamsjr"
+},
+{
+"list": "RS Country",
+"pos": 77,
+"artist": "Dierks Bentley",
+"album": "Up on the Ridge",
+"y": 2010,
+"key": null,
+"an": "dierksbentley"
+},
+{
+"list": "RS Country",
+"pos": 78,
+"artist": "Alan Jackson",
+"album": "Don’t Rock the Jukebox",
+"y": 1991,
+"key": null,
+"an": "alanjackson"
+},
+{
+"list": "RS Country",
+"pos": 79,
+"artist": "Alison Krauss & Union Station",
+"album": "Every Time You Say Goodbye",
+"y": 1992,
+"key": null,
+"an": "alisonkraussandunionstation"
+},
+{
+"list": "RS Country",
+"pos": 80,
+"artist": "Vince Gill",
+"album": "When Love Finds You",
+"y": 1994,
+"key": null,
+"an": "vincegill"
+},
+{
+"list": "RS Country",
+"pos": 81,
+"artist": "Margo Price",
+"album": "Midwest Farmer's Daughter",
+"y": 2016,
+"key": "margoprice|midwestfarmersdaughter",
+"an": "margoprice"
+},
+{
+"list": "RS Country",
+"pos": 82,
+"artist": "Brandy Clark",
+"album": "12 Stories",
+"y": 2013,
+"key": null,
+"an": "brandyclark"
+},
+{
+"list": "RS Country",
+"pos": 83,
+"artist": "Freddy Fender",
+"album": "Before the Next Teardrop Falls",
+"y": 1974,
+"key": "freddyfender|beforethenextteardropfalls",
+"an": "freddyfender"
+},
+{
+"list": "RS Country",
+"pos": 84,
+"artist": "Jessi Colter",
+"album": "I’m Jessi Colter",
+"y": 1975,
+"key": "jessicolter|imjessicolter",
+"an": "jessicolter"
+},
+{
+"list": "RS Country",
+"pos": 85,
+"artist": "Marty Robbins",
+"album": "Gunfighter Ballads and Trail Songs",
+"y": 1959,
+"key": null,
+"an": "martyrobbins"
+},
+{
+"list": "RS Country",
+"pos": 86,
+"artist": "Brad Paisley",
+"album": "American Saturday Night",
+"y": 2009,
+"key": null,
+"an": "bradpaisley"
+},
+{
+"list": "RS Country",
+"pos": 87,
+"artist": "Faith Hill",
+"album": "Faith",
+"y": 1998,
+"key": null,
+"an": "faithhill"
+},
+{
+"list": "RS Country",
+"pos": 88,
+"artist": "Glen Campbell",
+"album": "Ghost on the Canvas",
+"y": 2011,
+"key": null,
+"an": "glencampbell"
+},
+{
+"list": "RS Country",
+"pos": 89,
+"artist": "Maddox Brothers and Rose",
+"album": "America's Most Colorful Hillbilly Band: Their Original Recordings 1946-1951, Vol. 1",
+"y": 1961,
+"key": null,
+"an": "maddoxbrothersandrose"
+},
+{
+"list": "RS Country",
+"pos": 90,
+"artist": "Hank Snow",
+"album": "The Essential Hank Snow",
+"y": 1997,
+"key": null,
+"an": "hanksnow"
+},
+{
+"list": "RS Country",
+"pos": 91,
+"artist": "Connie Smith",
+"album": "Connie Smith",
+"y": 1965,
+"key": null,
+"an": "conniesmith"
+},
+{
+"list": "RS Country",
+"pos": 92,
+"artist": "The Flying Burrito Brothers",
+"album": "The Gilded Palace of Sin",
+"y": 1969,
+"key": "theflyingburritobrothers|thegildedpalaceofsin",
+"an": "flyingburritobrothers"
+},
+{
+"list": "RS Country",
+"pos": 93,
+"artist": "The Highwomen",
+"album": "The Highwomen",
+"y": 2019,
+"key": null,
+"an": "highwomen"
+},
+{
+"list": "RS Country",
+"pos": 94,
+"artist": "Kenny Rogers",
+"album": "The Gambler",
+"y": 1978,
+"key": null,
+"an": "kennyrogers"
+},
+{
+"list": "RS Country",
+"pos": 95,
+"artist": "Ernest Tubb And His Texas Troubadours",
+"album": "The Ernest Tubb Story",
+"y": 1959,
+"key": null,
+"an": "ernesttubbandhistexastroubadours"
+},
+{
+"list": "RS Country",
+"pos": 96,
+"artist": "Hank Thompson",
+"album": "A Six Pack to Go",
+"y": 1966,
+"key": null,
+"an": "hankthompson"
+},
+{
+"list": "RS Country",
+"pos": 97,
+"artist": "The Flatlanders",
+"album": "More a Legend Than a Band",
+"y": 1990,
+"key": "theflatlanders|morealegendthanaband",
+"an": "flatlanders"
+},
+{
+"list": "RS Country",
+"pos": 98,
+"artist": "Keith Urban",
+"album": "Golden Road",
+"y": 2002,
+"key": null,
+"an": "keithurban"
+},
+{
+"list": "RS Country",
+"pos": 99,
+"artist": "Kitty Wells",
+"album": "Kitty Wells' Country Hit Parade",
+"y": 1956,
+"key": "kittywells|countryhitparade",
+"an": "kittywells"
+},
+{
+"list": "RS Country",
+"pos": 100,
+"artist": "Kenny Chesney",
+"album": "No Shirt, No Shoes, No Problem",
+"y": 2002,
+"key": null,
+"an": "kennychesney"
+},
+{
+"list": "Jazzwise 100",
+"pos": 1,
+"artist": "Miles Davis",
+"album": "Kind of Blue",
+"y": 1959,
+"key": "milesdavis|kindofblue",
+"an": "milesdavis"
+},
+{
+"list": "Jazzwise 100",
+"pos": 2,
+"artist": "John Coltrane",
+"album": "A Love Supreme",
+"y": 1964,
+"key": "johncoltrane|alovesupreme",
+"an": "johncoltrane"
+},
+{
+"list": "Jazzwise 100",
+"pos": 3,
+"artist": "Ornette Coleman",
+"album": "The Shape of Jazz to Come",
+"y": 1959,
+"key": "ornettecoleman|theshapeofjazztocome",
+"an": "ornettecoleman"
+},
+{
+"list": "Jazzwise 100",
+"pos": 4,
+"artist": "Bill Evans Trio",
+"album": "Sunday at the Village Vanguard",
+"y": 1961,
+"key": "billevanstrio|sundayatthevillagevanguard",
+"an": "billevanstrio"
+},
+{
+"list": "Jazzwise 100",
+"pos": 5,
+"artist": "Sonny Rollins",
+"album": "Saxophone Colossus",
+"y": 1956,
+"key": "sonnyrollins|saxophonecolossus",
+"an": "sonnyrollins"
+},
+{
+"list": "Jazzwise 100",
+"pos": 6,
+"artist": "Thelonious Monk",
+"album": "Brilliant Corners",
+"y": 1956,
+"key": "theloniousmonk|brilliantcorners",
+"an": "loniousmonk"
+},
+{
+"list": "Jazzwise 100",
+"pos": 7,
+"artist": "Charles Mingus",
+"album": "Mingus Ah Um",
+"y": 1959,
+"key": "charlesmingus|mingusahum",
+"an": "charlesmingus"
+},
+{
+"list": "Jazzwise 100",
+"pos": 8,
+"artist": "Charlie Parker",
+"album": "Bird: The Complete Original Master Takes. The Savoy Recordings",
+"y": 1945,
+"key": null,
+"an": "charlieparker"
+},
+{
+"list": "Jazzwise 100",
+"pos": 9,
+"artist": "Miles Davis",
+"album": "Bitches Brew",
+"y": 1969,
+"key": "milesdavis|bitchesbrew",
+"an": "milesdavis"
+},
+{
+"list": "Jazzwise 100",
+"pos": 10,
+"artist": "Keith Jarrett",
+"album": "The Köln Concert",
+"y": 1975,
+"key": "keithjarrett|thekolnconcert",
+"an": "keithjarrett"
+},
+{
+"list": "Jazzwise 100",
+"pos": 11,
+"artist": "John Coltrane",
+"album": "Giant Steps",
+"y": 1959,
+"key": "johncoltrane|giantsteps",
+"an": "johncoltrane"
+},
+{
+"list": "Jazzwise 100",
+"pos": 12,
+"artist": "Eric Dolphy",
+"album": "Out to Lunch!",
+"y": 1964,
+"key": "ericdolphy|outtolunch",
+"an": "ericdolphy"
+},
+{
+"list": "Jazzwise 100",
+"pos": 13,
+"artist": "Louis Armstrong",
+"album": "The Complete Hot Fives and Hot Seven Recordings",
+"y": 1925,
+"key": null,
+"an": "louisarmstrong"
+},
+{
+"list": "Jazzwise 100",
+"pos": 14,
+"artist": "Duke Ellington",
+"album": "The Blanton-Webster Band",
+"y": 1940,
+"key": null,
+"an": "dukeellington"
+},
+{
+"list": "Jazzwise 100",
+"pos": 15,
+"artist": "Mahavishnu Orchestra",
+"album": "The Inner Mounting Flame",
+"y": 1971,
+"key": "mahavishnuorchestra|theinnermountingflame",
+"an": "mahavishnuorchestra"
+},
+{
+"list": "Jazzwise 100",
+"pos": 16,
+"artist": "Albert Ayler",
+"album": "Spiritual Unity",
+"y": 1964,
+"key": "albertayler|spiritualunity",
+"an": "albertayler"
+},
+{
+"list": "Jazzwise 100",
+"pos": 17,
+"artist": "Herbie Hancock",
+"album": "Head Hunters",
+"y": 1973,
+"key": "herbiehancock|headhunters",
+"an": "herbiehancock"
+},
+{
+"list": "Jazzwise 100",
+"pos": 18,
+"artist": "Dave Brubeck",
+"album": "Time Out",
+"y": 1959,
+"key": "davebrubeckquartet|timeout",
+"an": "davebrubeck"
+},
+{
+"list": "Jazzwise 100",
+"pos": 19,
+"artist": "Ornette Coleman",
+"album": "Free Jazz",
+"y": 1960,
+"key": "ornettecoleman|freejazzacollectiveimprovisation",
+"an": "ornettecoleman"
+},
+{
+"list": "Jazzwise 100",
+"pos": 20,
+"artist": "Weather Report",
+"album": "Heavy Weather",
+"y": 1976,
+"key": "weatherreport|heavyweather",
+"an": "weatherreport"
+},
+{
+"list": "Jazzwise 100",
+"pos": 21,
+"artist": "Ahmad Jamal",
+"album": "At the Pershing: But Not for Me",
+"y": 1958,
+"key": null,
+"an": "ahmadjamal"
+},
+{
+"list": "Jazzwise 100",
+"pos": 22,
+"artist": "Jelly Roll Morton",
+"album": "Volume 1",
+"y": 1926,
+"key": null,
+"an": "jellyrollmorton"
+},
+{
+"list": "Jazzwise 100",
+"pos": 23,
+"artist": "Frank Sinatra",
+"album": "Songs for Swingin’ Lovers",
+"y": 1955,
+"key": "franksinatra|songsforswinginlovers",
+"an": "franksinatra"
+},
+{
+"list": "Jazzwise 100",
+"pos": 24,
+"artist": "Wes Montgomery",
+"album": "The Incredible Jazz Guitar of Wes Montgomery",
+"y": 1960,
+"key": "wesmontgomery|theincrediblejazzguitarofwesmontgomery",
+"an": "wesmontgomery"
+},
+{
+"list": "Jazzwise 100",
+"pos": 25,
+"artist": "Modern Jazz Quartet",
+"album": "Fontessa",
+"y": 1956,
+"key": "modernjazzquartet|fontessa",
+"an": "modernjazzquartet"
+},
+{
+"list": "Jazzwise 100",
+"pos": 26,
+"artist": "Bud Powell",
+"album": "The Genius of Bud Powell",
+"y": 1951,
+"key": "budpowell|thegeniusofbudpowell",
+"an": "budpowell"
+},
+{
+"list": "Jazzwise 100",
+"pos": 27,
+"artist": "Cecil Taylor",
+"album": "At the Café Montmartre",
+"y": 1962,
+"key": null,
+"an": "ceciltaylor"
+},
+{
+"list": "Jazzwise 100",
+"pos": 28,
+"artist": "Art Blakey",
+"album": "Moanin’",
+"y": 1958,
+"key": "artblakeyandthejazzmessengers|moanin",
+"an": "artblakey"
+},
+{
+"list": "Jazzwise 100",
+"pos": 29,
+"artist": "Herbie Hancock",
+"album": "Maiden Voyage",
+"y": 1965,
+"key": "herbiehancock|maidenvoyage",
+"an": "herbiehancock"
+},
+{
+"list": "Jazzwise 100",
+"pos": 30,
+"artist": "Stan Getz/João Gilberto",
+"album": "Getz/Gilberto",
+"y": 1965,
+"key": "stangetz|getzgilberto",
+"an": "stangetzjoaogilberto"
+},
+{
+"list": "Jazzwise 100",
+"pos": 31,
+"artist": "Pat Metheny",
+"album": "Bright Size Life",
+"y": 1976,
+"key": "patmetheny|brightsizelife",
+"an": "patmetheny"
+},
+{
+"list": "Jazzwise 100",
+"pos": 32,
+"artist": "Jimmy Smith",
+"album": "A New Sound... A New Star...",
+"y": 1956,
+"key": null,
+"an": "jimmysmith"
+},
+{
+"list": "Jazzwise 100",
+"pos": 33,
+"artist": "Jan Garbarek",
+"album": "Afric Pepperbird",
+"y": 1970,
+"key": null,
+"an": "jangarbarek"
+},
+{
+"list": "Jazzwise 100",
+"pos": 34,
+"artist": "Woody Herman",
+"album": "The Thundering Herds",
+"y": 1945,
+"key": null,
+"an": "woodyherman"
+},
+{
+"list": "Jazzwise 100",
+"pos": 35,
+"artist": "Duke Ellington",
+"album": "Ellington at Newport",
+"y": 1956,
+"key": "dukeellington|ellingtonatnewport",
+"an": "dukeellington"
+},
+{
+"list": "Jazzwise 100",
+"pos": 36,
+"artist": "Ella Fitzgerald",
+"album": "Ella Fitzgerald Sings the Cole Porter Songbook",
+"y": 1956,
+"key": "ellafitzgerald|ellafitzgeraldsingsthecoleportersongbook",
+"an": "ellafitzgerald"
+},
+{
+"list": "Jazzwise 100",
+"pos": 37,
+"artist": "Charles Mingus",
+"album": "The Black Saint and the Sinner Lady",
+"y": 1963,
+"key": "charlesmingus|theblacksaintandthesinnerlady",
+"an": "charlesmingus"
+},
+{
+"list": "Jazzwise 100",
+"pos": 38,
+"artist": "Cannonball Adderley",
+"album": "Somethin’ Else",
+"y": 1959,
+"key": "cannonballadderley|somethinelse",
+"an": "cannonballadderley"
+},
+{
+"list": "Jazzwise 100",
+"pos": 39,
+"artist": "The Tony Williams Lifetime",
+"album": "Emergency!",
+"y": 1969,
+"key": "thetonywilliamslifetime|emergency",
+"an": "tonywilliamslifetime"
+},
+{
+"list": "Jazzwise 100",
+"pos": 40,
+"artist": "Billie Holiday",
+"album": "Billie Holiday at JATP",
+"y": 1945,
+"key": null,
+"an": "billieholiday"
+},
+{
+"list": "Jazzwise 100",
+"pos": 41,
+"artist": "Chick Corea",
+"album": "Return to Forever",
+"y": 1971,
+"key": null,
+"an": "chickcorea"
+},
+{
+"list": "Jazzwise 100",
+"pos": 42,
+"artist": "Stan Getz",
+"album": "Focus",
+"y": 1961,
+"key": "stangetz|focus",
+"an": "stangetz"
+},
+{
+"list": "Jazzwise 100",
+"pos": 43,
+"artist": "Miles Davis",
+"album": "Sketches of Spain",
+"y": 1960,
+"key": "milesdavis|sketchesofspain",
+"an": "milesdavis"
+},
+{
+"list": "Jazzwise 100",
+"pos": 44,
+"artist": "George Russell",
+"album": "The Jazz Workshop",
+"y": 1956,
+"key": "georgerussell|jazzworkshop",
+"an": "georgerussell"
+},
+{
+"list": "Jazzwise 100",
+"pos": 45,
+"artist": "John Coltrane",
+"album": "Impressions",
+"y": 1961,
+"key": null,
+"an": "johncoltrane"
+},
+{
+"list": "Jazzwise 100",
+"pos": 46,
+"artist": "Andrew Hill",
+"album": "Point of Departure",
+"y": 1964,
+"key": "andrewhill|pointofdeparture",
+"an": "andrewhill"
+},
+{
+"list": "Jazzwise 100",
+"pos": 47,
+"artist": "Sonny Rollins",
+"album": "The Bridge",
+"y": 1962,
+"key": "sonnyrollins|thebridge",
+"an": "sonnyrollins"
+},
+{
+"list": "Jazzwise 100",
+"pos": 48,
+"artist": "Sun Ra",
+"album": "The Heliocentric Worlds of Sun Ra,  Vol. 1",
+"y": 1965,
+"key": null,
+"an": "sunra"
+},
+{
+"list": "Jazzwise 100",
+"pos": 49,
+"artist": "Dizzy Gillespie",
+"album": "Shaw ’Nuff",
+"y": 1945,
+"key": null,
+"an": "dizzygillespie"
+},
+{
+"list": "Jazzwise 100",
+"pos": 50,
+"artist": "Lennie Tristano",
+"album": "Tristano",
+"y": 1955,
+"key": null,
+"an": "lennietristano"
+},
+{
+"list": "Jazzwise 100",
+"pos": 51,
+"artist": "John Zorn",
+"album": "Naked City",
+"y": 1989,
+"key": null,
+"an": "johnzorn"
+},
+{
+"list": "Jazzwise 100",
+"pos": 52,
+"artist": "John McLaughlin",
+"album": "Extrapolation",
+"y": 1969,
+"key": null,
+"an": "johnmclaughlin"
+},
+{
+"list": "Jazzwise 100",
+"pos": 53,
+"artist": "Pharoah Sanders",
+"album": "Karma",
+"y": 1969,
+"key": "pharoahsanders|karma",
+"an": "pharoahsanders"
+},
+{
+"list": "Jazzwise 100",
+"pos": 54,
+"artist": "Lester Young",
+"album": "Lester Young/Buddy Rich Trio",
+"y": 1946,
+"key": null,
+"an": "lesteryoung"
+},
+{
+"list": "Jazzwise 100",
+"pos": 55,
+"artist": "John Coltrane",
+"album": "Ascension",
+"y": 1965,
+"key": null,
+"an": "johncoltrane"
+},
+{
+"list": "Jazzwise 100",
+"pos": 56,
+"artist": "Art Ensemble of Chicago",
+"album": "A Jackson in Your House",
+"y": 1969,
+"key": null,
+"an": "artensembleofchicago"
+},
+{
+"list": "Jazzwise 100",
+"pos": 57,
+"artist": "Horace Silver",
+"album": "Song for My Father",
+"y": 1963,
+"key": "horacesilver|songformyfather",
+"an": "horacesilver"
+},
+{
+"list": "Jazzwise 100",
+"pos": 58,
+"artist": "Clifford Brown/ Max Roach Quintet",
+"album": "Clifford Brown and Max Roach",
+"y": 1954,
+"key": null,
+"an": "cliffordbrownmaxroachquintet"
+},
+{
+"list": "Jazzwise 100",
+"pos": 59,
+"artist": "Coleman Hawkins",
+"album": "Body and Soul",
+"y": 1939,
+"key": null,
+"an": "colemanhawkins"
+},
+{
+"list": "Jazzwise 100",
+"pos": 60,
+"artist": "Peter Brötzmann Octet",
+"album": "Machine Gun",
+"y": 1969,
+"key": "peterbrotzmann|machinegun",
+"an": "peterbrotzmannoctet"
+},
+{
+"list": "Jazzwise 100",
+"pos": 61,
+"artist": "Miles Davis",
+"album": "Birth of the Cool",
+"y": 1949,
+"key": null,
+"an": "milesdavis"
+},
+{
+"list": "Jazzwise 100",
+"pos": 62,
+"artist": "Count Basie",
+"album": "The Atomic Mr. Basie",
+"y": 1957,
+"key": "countbasie|theatomicmrbasie",
+"an": "countbasie"
+},
+{
+"list": "Jazzwise 100",
+"pos": 63,
+"artist": "Archie Shepp",
+"album": "Four for Trane",
+"y": 1964,
+"key": null,
+"an": "archieshepp"
+},
+{
+"list": "Jazzwise 100",
+"pos": 64,
+"artist": "Brad Mehldau",
+"album": "Art of the Trio Vol. 3",
+"y": 1998,
+"key": null,
+"an": "bradmehldau"
+},
+{
+"list": "Jazzwise 100",
+"pos": 65,
+"artist": "Gerry Mulligan",
+"album": "Gerry Mulligan Quartet",
+"y": 1952,
+"key": "gerrymulligan|gerrymulliganquartet",
+"an": "gerrymulligan"
+},
+{
+"list": "Jazzwise 100",
+"pos": 66,
+"artist": "Gil Evans",
+"album": "The Individualism of Gil Evans",
+"y": 1963,
+"key": null,
+"an": "gilevans"
+},
+{
+"list": "Jazzwise 100",
+"pos": 67,
+"artist": "John Handy",
+"album": "Live at Monterey Jazz Festival",
+"y": 1965,
+"key": null,
+"an": "johnhandy"
+},
+{
+"list": "Jazzwise 100",
+"pos": 68,
+"artist": "Esbjörn Svensson Trio",
+"album": "From Gagarin’s Point of View",
+"y": 1999,
+"key": null,
+"an": "esbjornsvenssontrio"
+},
+{
+"list": "Jazzwise 100",
+"pos": 69,
+"artist": "Stan Tracey",
+"album": "Jazz Suite Inspired by Dylan Thomas’ Under Milk Wood",
+"y": 1965,
+"key": null,
+"an": "stantracey"
+},
+{
+"list": "Jazzwise 100",
+"pos": 70,
+"artist": "Dollar Brand (Abdullah Ibrahim)",
+"album": "African Marketplace",
+"y": 1980,
+"key": "abdullahibrahim|africanmarketplace",
+"an": "dollarbrandabdullahibrahim"
+},
+{
+"list": "Jazzwise 100",
+"pos": 71,
+"artist": "Wayne Shorter",
+"album": "Speak No Evil",
+"y": 1964,
+"key": "wayneshorter|speaknoevil",
+"an": "wayneshorter"
+},
+{
+"list": "Jazzwise 100",
+"pos": 72,
+"artist": "Thelonious Monk",
+"album": "Genius of Modern Music – Vol 1",
+"y": 1947,
+"key": null,
+"an": "loniousmonk"
+},
+{
+"list": "Jazzwise 100",
+"pos": 73,
+"artist": "Roland Kirk",
+"album": "Rip, Rig and Panic",
+"y": 1965,
+"key": null,
+"an": "rahsaanrolandkirk"
+},
+{
+"list": "Jazzwise 100",
+"pos": 74,
+"artist": "Herbie Hancock",
+"album": "The New Standard",
+"y": 1996,
+"key": null,
+"an": "herbiehancock"
+},
+{
+"list": "Jazzwise 100",
+"pos": 75,
+"artist": "Oscar Peterson",
+"album": "Night Train",
+"y": 1962,
+"key": null,
+"an": "oscarpeterson"
+},
+{
+"list": "Jazzwise 100",
+"pos": 76,
+"artist": "Charles Lloyd",
+"album": "Dream Weaver",
+"y": 1965,
+"key": null,
+"an": "charleslloyd"
+},
+{
+"list": "Jazzwise 100",
+"pos": 77,
+"artist": "Art Tatum",
+"album": "The Genius of Art Tatum No. 1",
+"y": 1953,
+"key": null,
+"an": "arttatum"
+},
+{
+"list": "Jazzwise 100",
+"pos": 78,
+"artist": "Betty Carter",
+"album": "The Audience with Betty Carter",
+"y": 1979,
+"key": "bettycarter|theaudiencewithbettycarter",
+"an": "bettycarter"
+},
+{
+"list": "Jazzwise 100",
+"pos": 79,
+"artist": "Oliver Nelson",
+"album": "The Blues and the Abstract Truth",
+"y": 1961,
+"key": null,
+"an": "olivernelson"
+},
+{
+"list": "Jazzwise 100",
+"pos": 80,
+"artist": "John Surman",
+"album": "Tales of the Algonquin",
+"y": 1971,
+"key": null,
+"an": "johnsurman"
+},
+{
+"list": "Jazzwise 100",
+"pos": 81,
+"artist": "Eberhard Weber",
+"album": "The Colours of Chloë",
+"y": 1973,
+"key": null,
+"an": "eberhardweber"
+},
+{
+"list": "Jazzwise 100",
+"pos": 82,
+"artist": "Steve Coleman and the Five Elements",
+"album": "The Tao of Mad Phat: Fringe Zones",
+"y": 1993,
+"key": null,
+"an": "stevecoleman"
+},
+{
+"list": "Jazzwise 100",
+"pos": 83,
+"artist": "Diana Krall",
+"album": "Love Scenes",
+"y": 1997,
+"key": null,
+"an": "dianakrall"
+},
+{
+"list": "Jazzwise 100",
+"pos": 84,
+"artist": "Anthony Braxton",
+"album": "For Alto",
+"y": 1969,
+"key": "anthonybraxton|foralto",
+"an": "anthonybraxton"
+},
+{
+"list": "Jazzwise 100",
+"pos": 85,
+"artist": "Krzysztof Komeda",
+"album": "Astigmatic",
+"y": 1965,
+"key": "krzysztofkomeda|astigmatic",
+"an": "krzysztofkomeda"
+},
+{
+"list": "Jazzwise 100",
+"pos": 86,
+"artist": "Steps Ahead",
+"album": "Steps Ahead",
+"y": 1983,
+"key": null,
+"an": "stepsahead"
+},
+{
+"list": "Jazzwise 100",
+"pos": 87,
+"artist": "Django Reinhardt",
+"album": "Rétrospective 1934–53",
+"y": 1934,
+"key": null,
+"an": "djangoreinhardt"
+},
+{
+"list": "Jazzwise 100",
+"pos": 88,
+"artist": "Joe Harriott-John Mayer Double Quintet",
+"album": "Indo-Jazz Suite",
+"y": 1965,
+"key": null,
+"an": "joeharriottandjohnmayer"
+},
+{
+"list": "Jazzwise 100",
+"pos": 89,
+"artist": "Jackie McLean",
+"album": "Let Freedom Ring",
+"y": 1962,
+"key": null,
+"an": "jackiemclean"
+},
+{
+"list": "Jazzwise 100",
+"pos": 90,
+"artist": "Charlie Haden",
+"album": "Liberation Music Orchestra",
+"y": 1969,
+"key": "charliehaden|liberationmusicorchestra",
+"an": "charliehaden"
+},
+{
+"list": "Jazzwise 100",
+"pos": 91,
+"artist": "Music Improvisation Company",
+"album": "Music Improvisation Company",
+"y": 1970,
+"key": null,
+"an": "musicimprovisationcompany"
+},
+{
+"list": "Jazzwise 100",
+"pos": 92,
+"artist": "Sarah Vaughan",
+"album": "Sarah Vaughan with Clifford Brown",
+"y": 1954,
+"key": "sarahvaughan|sarahvaughanwithcliffordbrown",
+"an": "sarahvaughan"
+},
+{
+"list": "Jazzwise 100",
+"pos": 93,
+"artist": "Jan Johansson",
+"album": "Jazz på svenska",
+"y": 1962,
+"key": "janjohansson|jazzpasvenska",
+"an": "janjohansson"
+},
+{
+"list": "Jazzwise 100",
+"pos": 94,
+"artist": "Cassandra Wilson",
+"album": "Blue Light ’Til Dawn",
+"y": 1993,
+"key": "cassandrawilson|bluelighttildawn",
+"an": "cassandrawilson"
+},
+{
+"list": "Jazzwise 100",
+"pos": 95,
+"artist": "Wynton Marsalis",
+"album": "Black Codes from the Underground",
+"y": 1985,
+"key": null,
+"an": "wyntonmarsalis"
+},
+{
+"list": "Jazzwise 100",
+"pos": 96,
+"artist": "Medeski, Martin & Wood",
+"album": "Combustication",
+"y": 1998,
+"key": null,
+"an": "medeskimartinandwood"
+},
+{
+"list": "Jazzwise 100",
+"pos": 97,
+"artist": "Tomasz Stańko",
+"album": "Soul of Things",
+"y": 2001,
+"key": "tomaszstanko|soulofthings",
+"an": "tomaszstanko"
+},
+{
+"list": "Jazzwise 100",
+"pos": 98,
+"artist": "Courtney Pine",
+"album": "Journey to the Urge Within",
+"y": 1986,
+"key": null,
+"an": "courtneypine"
+},
+{
+"list": "Jazzwise 100",
+"pos": 99,
+"artist": "The Bad Plus",
+"album": "These Are the Vistas",
+"y": 2005,
+"key": null,
+"an": "badplus"
+},
+{
+"list": "Jazzwise 100",
+"pos": 100,
+"artist": "Polar Bear",
+"album": "Held On the Tips of Fingers",
+"y": 2004,
+"key": null,
+"an": "polarbear"
+},
+{
+"list": "MOJO Reggae",
+"pos": 1,
+"artist": "Bob Marley & The Wailers",
+"album": "Catch A Fire",
+"y": 1973,
+"key": "bobmarleyandthewailers|catchafire",
+"an": "bobmarleyandthewailers"
+},
+{
+"list": "MOJO Reggae",
+"pos": 2,
+"artist": "Augustus Pablo",
+"album": "King Tubby Meets Rockers Uptown",
+"y": 1976,
+"key": null,
+"an": "augustuspablo"
+},
+{
+"list": "MOJO Reggae",
+"pos": 3,
+"artist": "Various",
+"album": "The Harder They Come",
+"y": 1972,
+"key": null,
+"an": "various"
+},
+{
+"list": "MOJO Reggae",
+"pos": 4,
+"artist": "Skatalites",
+"album": "Ska Boo-Da-Ba",
+"y": 1965,
+"key": "theskatalites|skaboodaba",
+"an": "skatalites"
+},
+{
+"list": "MOJO Reggae",
+"pos": 5,
+"artist": "The Congos",
+"album": "Heart Of The Congos",
+"y": 1977,
+"key": "thecongos|heartofthecongos",
+"an": "congos"
+},
+{
+"list": "MOJO Reggae",
+"pos": 6,
+"artist": "Toots & The Maytals",
+"album": "Funky Kingston",
+"y": 1973,
+"key": "tootsandthemaytals|funkykingston",
+"an": "tootsandthemaytals"
+},
+{
+"list": "MOJO Reggae",
+"pos": 7,
+"artist": "Upsetters",
+"album": "14 Dub Blackboard Jungle",
+"y": 1973,
+"key": null,
+"an": "upsetters"
+},
+{
+"list": "MOJO Reggae",
+"pos": 8,
+"artist": "Joe Gibbs",
+"album": "African Dub All-Mighty Chapter 3",
+"y": 1977,
+"key": null,
+"an": "joegibbs"
+},
+{
+"list": "MOJO Reggae",
+"pos": 9,
+"artist": "Prince Buster",
+"album": "FABulous Greatest Hits",
+"y": 1968,
+"key": "princebuster|fabulousgreatesthits",
+"an": "princebuster"
+},
+{
+"list": "MOJO Reggae",
+"pos": 10,
+"artist": "Max Romeo & The Upsetters",
+"album": "War Ina Babylon",
+"y": 1976,
+"key": "maxromeo|warinababylon",
+"an": "maxromeoandtheupsetters"
+},
+{
+"list": "MOJO Reggae",
+"pos": 11,
+"artist": "Bob Marley & The Wailers",
+"album": "Exodus",
+"y": 1977,
+"key": "bobmarleyandthewailers|exodus",
+"an": "bobmarleyandthewailers"
+},
+{
+"list": "MOJO Reggae",
+"pos": 12,
+"artist": "Lee Scratch Perry And The Upsetters",
+"album": "Super Ape",
+"y": 1976,
+"key": "leescratchperry|superape",
+"an": "leescratchperryandtheupsetters"
+},
+{
+"list": "MOJO Reggae",
+"pos": 13,
+"artist": "Don Drummond",
+"album": "The Best Of",
+"y": 1969,
+"key": null,
+"an": "dondrummond"
+},
+{
+"list": "MOJO Reggae",
+"pos": 14,
+"artist": "Big Youth",
+"album": "Screaming Target",
+"y": 1972,
+"key": null,
+"an": "bigyouth"
+},
+{
+"list": "MOJO Reggae",
+"pos": 15,
+"artist": "Burning Spear",
+"album": "Marcus Garvey",
+"y": 1975,
+"key": "burningspear|marcusgarvey",
+"an": "burningspear"
+},
+{
+"list": "MOJO Reggae",
+"pos": 16,
+"artist": "Culture",
+"album": "Two Sevens Clash",
+"y": 1977,
+"key": "culture|twosevensclash",
+"an": "culture"
+},
+{
+"list": "MOJO Reggae",
+"pos": 17,
+"artist": "Dr. Alimantado",
+"album": "Best Dressed Chicken In Town",
+"y": 1978,
+"key": null,
+"an": "dralimantado"
+},
+{
+"list": "MOJO Reggae",
+"pos": 18,
+"artist": "U-Roy",
+"album": "Version Galore",
+"y": 1970,
+"key": null,
+"an": "uroy"
+},
+{
+"list": "MOJO Reggae",
+"pos": 19,
+"artist": "Peter Tosh",
+"album": "Legalize It",
+"y": 1976,
+"key": "petertosh|legalizeit",
+"an": "petertosh"
+},
+{
+"list": "MOJO Reggae",
+"pos": 20,
+"artist": "The Bug",
+"album": "London Zoo",
+"y": 2008,
+"key": null,
+"an": "bug"
+},
+{
+"list": "MOJO Reggae",
+"pos": 21,
+"artist": "The Upsetters",
+"album": "Return Of Django",
+"y": 1969,
+"key": null,
+"an": "upsetters"
+},
+{
+"list": "MOJO Reggae",
+"pos": 22,
+"artist": "Gregory Isaacs",
+"album": "Night Nurse",
+"y": 1982,
+"key": "gregoryisaacs|nightnurse",
+"an": "gregoryisaacs"
+},
+{
+"list": "MOJO Reggae",
+"pos": 23,
+"artist": "Mikey Dread",
+"album": "World War III",
+"y": 1980,
+"key": null,
+"an": "mikeydread"
+},
+{
+"list": "MOJO Reggae",
+"pos": 24,
+"artist": "Various",
+"album": "Club Ska",
+"y": 1967,
+"key": null,
+"an": "various"
+},
+{
+"list": "MOJO Reggae",
+"pos": 25,
+"artist": "Marcia Griffiths",
+"album": "Naturally",
+"y": 1978,
+"key": "marciagriffiths|naturally",
+"an": "marciagriffiths"
+},
+{
+"list": "MOJO Reggae",
+"pos": 26,
+"artist": "DILLINGER",
+"album": "CB200",
+"y": 1976,
+"key": null,
+"an": "dillinger"
+},
+{
+"list": "MOJO Reggae",
+"pos": 27,
+"artist": "The Heptones",
+"album": "Cool Rasta",
+"y": 1976,
+"key": null,
+"an": "heptones"
+},
+{
+"list": "MOJO Reggae",
+"pos": 28,
+"artist": "Black Uhuru",
+"album": "Anthem",
+"y": 1983,
+"key": "blackuhuru|anthem",
+"an": "blackuhuru"
+},
+{
+"list": "MOJO Reggae",
+"pos": 29,
+"artist": "Sizzle",
+"album": "Bobo Ashanti",
+"y": 2000,
+"key": null,
+"an": "sizzla"
+},
+{
+"list": "MOJO Reggae",
+"pos": 30,
+"artist": "Luciano",
+"album": "Messenger",
+"y": 1995,
+"key": null,
+"an": "luciano"
+},
+{
+"list": "MOJO Reggae",
+"pos": 31,
+"artist": "Hollie Cook",
+"album": "Twice",
+"y": 2014,
+"key": null,
+"an": "holliecook"
+},
+{
+"list": "MOJO Reggae",
+"pos": 32,
+"artist": "Eek-a-Mouse",
+"album": "Wa-Do-Dem",
+"y": 1981,
+"key": null,
+"an": "eekamouse"
+},
+{
+"list": "MOJO Reggae",
+"pos": 33,
+"artist": "Augustus Pablo",
+"album": "East of the River Nile",
+"y": 1977,
+"key": "augustuspablo|eastoftherivernile",
+"an": "augustuspablo"
+},
+{
+"list": "MOJO Reggae",
+"pos": 34,
+"artist": "The Mighty Diamonds",
+"album": "Right Time",
+"y": 1977,
+"key": null,
+"an": "mightydiamonds"
+},
+{
+"list": "MOJO Reggae",
+"pos": 35,
+"artist": "Roland Alphonso",
+"album": "King Of Sax",
+"y": 1975,
+"key": null,
+"an": "rolandalphonso"
+},
+{
+"list": "MOJO Reggae",
+"pos": 36,
+"artist": "Barrington Levy",
+"album": "Shaolin Temple",
+"y": 1979,
+"key": null,
+"an": "barringtonlevy"
+},
+{
+"list": "MOJO Reggae",
+"pos": 37,
+"artist": "The Maytals",
+"album": "Never Grow Old",
+"y": 1964,
+"key": null,
+"an": "tootsandthemaytals"
+},
+{
+"list": "MOJO Reggae",
+"pos": 38,
+"artist": "Ken Boothe",
+"album": "Mr Rocksteady",
+"y": 1968,
+"key": null,
+"an": "kenboothe"
+},
+{
+"list": "MOJO Reggae",
+"pos": 39,
+"artist": "Steel Pulse",
+"album": "Handsworth Revolution",
+"y": 1978,
+"key": "steelpulse|handsworthrevolution",
+"an": "steelpulse"
+},
+{
+"list": "MOJO Reggae",
+"pos": 40,
+"artist": "Scientist",
+"album": "Scientist Meets The Space Invaders",
+"y": 1981,
+"key": "scientist|scientistmeetsthespaceinvaders",
+"an": "scientist"
+},
+{
+"list": "MOJO Reggae",
+"pos": 41,
+"artist": "John Holt",
+"album": "1,000 Volts Of Holt",
+"y": 1973,
+"key": null,
+"an": "johnholt"
+},
+{
+"list": "MOJO Reggae",
+"pos": 42,
+"artist": "Garnet Silk",
+"album": "It's Growing",
+"y": 1992,
+"key": null,
+"an": "garnetsilk"
+},
+{
+"list": "MOJO Reggae",
+"pos": 43,
+"artist": "Horace Andy",
+"album": "Skylarking",
+"y": 1972,
+"key": null,
+"an": "horaceandy"
+},
+{
+"list": "MOJO Reggae",
+"pos": 44,
+"artist": "Rhythm & Sound w/ Tikiman",
+"album": "Showcase",
+"y": 1998,
+"key": null,
+"an": "rhythmandsound"
+},
+{
+"list": "MOJO Reggae",
+"pos": 45,
+"artist": "Yellowman",
+"album": "Mister Yellowman",
+"y": 1982,
+"key": "yellowman|misteryellowman",
+"an": "yellowman"
+},
+{
+"list": "MOJO Reggae",
+"pos": 46,
+"artist": "Bunny Wailer",
+"album": "Blackheart Man",
+"y": 1976,
+"key": "bunnywailer|blackheartman",
+"an": "bunnywailer"
+},
+{
+"list": "MOJO Reggae",
+"pos": 47,
+"artist": "Herman Chin Loy",
+"album": "Aquarius Rock",
+"y": 2004,
+"key": null,
+"an": "hermanchinloy"
+},
+{
+"list": "MOJO Reggae",
+"pos": 48,
+"artist": "Beenie Man",
+"album": "Art And Life",
+"y": 2000,
+"key": null,
+"an": "beenieman"
+},
+{
+"list": "MOJO Reggae",
+"pos": 49,
+"artist": "The Paragons",
+"album": "On the Beach",
+"y": 1967,
+"key": "theparagons|onthebeach",
+"an": "paragons"
+},
+{
+"list": "MOJO Reggae",
+"pos": 50,
+"artist": "Aswad",
+"album": "New Chapter",
+"y": 1981,
+"key": null,
+"an": "aswad"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 1,
+"artist": "Aphex Twin",
+"album": "Selected Ambient Works 85-92",
+"y": 1992,
+"key": "aphextwin|selectedambientworks8592",
+"an": "aphextwin"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 2,
+"artist": "Boards of Canada",
+"album": "Music Has the Right to Children",
+"y": 1998,
+"key": "boardsofcanada|musichastherighttochildren",
+"an": "boardsofcanada"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 3,
+"artist": "Autechre",
+"album": "Tri Repetae",
+"y": 1995,
+"key": "autechre|trirepetae",
+"an": "autechre"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 4,
+"artist": "Aphex Twin",
+"album": "The Richard D. James Album",
+"y": 1996,
+"key": "aphextwin|richarddjamesalbum",
+"an": "aphextwin"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 5,
+"artist": "Boards of Canada",
+"album": "Geogaddi",
+"y": 2002,
+"key": "boardsofcanada|geogaddi",
+"an": "boardsofcanada"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 6,
+"artist": "Four Tet",
+"album": "Rounds",
+"y": 2003,
+"key": "fourtet|rounds",
+"an": "fourtet"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 7,
+"artist": "Jan Jelinek",
+"album": "Loop-finding-jazz-records",
+"y": 2001,
+"key": null,
+"an": "janjelinek"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 8,
+"artist": "Autechre",
+"album": "LP5",
+"y": 1998,
+"key": null,
+"an": "autechre"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 9,
+"artist": "Squarepusher",
+"album": "Big Loada",
+"y": 1997,
+"key": null,
+"an": "squarepusher"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 10,
+"artist": "Various Artists",
+"album": "Artificial Intelligence",
+"y": 1992,
+"key": null,
+"an": "variousartists"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 11,
+"artist": "Drexciya",
+"album": "Harnessed the Storm",
+"y": 2002,
+"key": "drexciya|harnessedthestorm",
+"an": "drexciya"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 12,
+"artist": "Boards of Canada",
+"album": "In a Beautiful Place Out in the Country EP",
+"y": 2000,
+"key": null,
+"an": "boardsofcanada"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 13,
+"artist": "Aphex Twin",
+"album": "...I Care Because You Do",
+"y": 1995,
+"key": null,
+"an": "aphextwin"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 14,
+"artist": "Flying Lotus",
+"album": "Los Angeles",
+"y": 2008,
+"key": "flyinglotus|losangeles",
+"an": "flyinglotus"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 15,
+"artist": "Prefuse 73",
+"album": "One Word Extinguisher",
+"y": 2003,
+"key": null,
+"an": "prefuse73"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 16,
+"artist": "Autechre",
+"album": "Amber",
+"y": 1994,
+"key": "autechre|amber",
+"an": "autechre"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 17,
+"artist": "Clark",
+"album": "Body Riddle",
+"y": 2006,
+"key": null,
+"an": "clark"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 18,
+"artist": "Mouse on Mars",
+"album": "Autoditacker",
+"y": 1997,
+"key": null,
+"an": "mouseonmars"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 19,
+"artist": "Matmos",
+"album": "A Chance to Cut Is a Chance to Cure",
+"y": 2001,
+"key": null,
+"an": "matmos"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 20,
+"artist": "Urban Tribe",
+"album": "The Collapse of Modern Culture",
+"y": 1998,
+"key": null,
+"an": "urbantribe"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 21,
+"artist": "Various Artists",
+"album": "Clicks + Cuts",
+"y": 2000,
+"key": null,
+"an": "variousartists"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 22,
+"artist": "Two Lone Swordsmen",
+"album": "Stay Down",
+"y": 1999,
+"key": null,
+"an": "twoloneswordsmen"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 23,
+"artist": "Farben",
+"album": "Textstar",
+"y": 2002,
+"key": null,
+"an": "farben"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 24,
+"artist": "Squarepusher",
+"album": "Hard Normal Daddy",
+"y": 1997,
+"key": "squarepusher|hardnormaldaddy",
+"an": "squarepusher"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 25,
+"artist": "Venetian Snares",
+"album": "Rossz Csillag Alatt Született",
+"y": 2005,
+"key": "venetiansnares|rosszcsillagalattszuletett",
+"an": "venetiansnares"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 26,
+"artist": "Polygon Window",
+"album": "Surfing on Sine Waves",
+"y": 1993,
+"key": null,
+"an": "aphextwin"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 27,
+"artist": "µ-Ziq",
+"album": "Lunatic Harness",
+"y": 1997,
+"key": "ziq|lunaticharness",
+"an": "ziq"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 28,
+"artist": "Jim O’Rourke",
+"album": "I’m Happy, and I’m Singing, and a 1, 2, 3, 4",
+"y": 2001,
+"key": null,
+"an": "jimorourke"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 29,
+"artist": "Carl Craig",
+"album": "More Songs About Food and Revolutionary Art",
+"y": 1997,
+"key": "carlcraig|moresongsaboutfoodandrevolutionaryart",
+"an": "carlcraig"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 30,
+"artist": "Seefeel",
+"album": "Succour",
+"y": 1995,
+"key": null,
+"an": "seefeel"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 31,
+"artist": "Mouse on Mars",
+"album": "Glam",
+"y": 1998,
+"key": null,
+"an": "mouseonmars"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 32,
+"artist": "SND",
+"album": "Atavism",
+"y": 2009,
+"key": null,
+"an": "snd"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 33,
+"artist": "Burger/Ink",
+"album": "[Las Vegas]",
+"y": 1996,
+"key": null,
+"an": "burgerink"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 34,
+"artist": "Pole",
+"album": "1",
+"y": 1998,
+"key": "pole|1",
+"an": "pole"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 35,
+"artist": "Jlin",
+"album": "Dark Energy",
+"y": 2015,
+"key": "jlin|darkenergy",
+"an": "jlin"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 36,
+"artist": "Plaid",
+"album": "Not for Threes",
+"y": 1997,
+"key": "plaid|notforthrees",
+"an": "plaid"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 37,
+"artist": "Jon Hopkins",
+"album": "Immunity",
+"y": 2013,
+"key": "jonhopkins|immunity",
+"an": "jonhopkins"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 38,
+"artist": "Pan Sonic",
+"album": "Vakio",
+"y": 1995,
+"key": null,
+"an": "pansonic"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 39,
+"artist": "Leila",
+"album": "Like Weather",
+"y": 1998,
+"key": null,
+"an": "leila"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 40,
+"artist": "Caribou",
+"album": "Start Breaking My Heart",
+"y": 2001,
+"key": null,
+"an": "caribou"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 41,
+"artist": "Anthony Manning",
+"album": "Islets in Pink Polypropylene",
+"y": 1994,
+"key": null,
+"an": "anthonymanning"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 42,
+"artist": "The Black Dog",
+"album": "Spanners",
+"y": 1994,
+"key": "theblackdog|spanners",
+"an": "blackdog"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 43,
+"artist": "Bola",
+"album": "Soup",
+"y": 1998,
+"key": "bola|soup",
+"an": "bola"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 44,
+"artist": "Arovane",
+"album": "Tides",
+"y": 2001,
+"key": null,
+"an": "arovane"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 45,
+"artist": "M:I:5",
+"album": "Maßstab 1:5",
+"y": 1997,
+"key": null,
+"an": "mi5"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 46,
+"artist": "Isolée",
+"album": "Rest",
+"y": 2000,
+"key": "isolee|rest",
+"an": "isolee"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 47,
+"artist": "Mira Calix",
+"album": "One on One",
+"y": 2000,
+"key": "miracalix|oneonone",
+"an": "miracalix"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 48,
+"artist": "Blectum from Blechdom",
+"album": "Haus de Snaus",
+"y": 2001,
+"key": null,
+"an": "blectumfromblechdom"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 49,
+"artist": "Kid606",
+"album": "Down With the Scene",
+"y": 2000,
+"key": null,
+"an": "kid606"
+},
+{
+"list": "Pitchfork IDM",
+"pos": 50,
+"artist": "Jason Forrest",
+"album": "The Unrelenting Songs of the 1979 Post Disco Crash",
+"y": 2004,
+"key": null,
+"an": "jasonforrest"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 1,
+"artist": "Brian Eno",
+"album": "Ambient 1: Music for Airports",
+"y": 1978,
+"key": "brianeno|ambient1musicforairports",
+"an": "brianeno"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 2,
+"artist": "Aphex Twin",
+"album": "Selected Ambient Works Volume II",
+"y": 1994,
+"key": "aphextwin|selectedambientworksvolumeii",
+"an": "aphextwin"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 3,
+"artist": "William Basinski",
+"album": "The Disintegration Loops I-IV",
+"y": 2002,
+"key": null,
+"an": "williambasinski"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 4,
+"artist": "Terry Riley",
+"album": "A Rainbow in Curved Air",
+"y": 1969,
+"key": "terryriley|arainbowincurvedair",
+"an": "terryriley"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 5,
+"artist": "The KLF",
+"album": "Chill Out",
+"y": 1990,
+"key": null,
+"an": "klf"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 6,
+"artist": "Stars of the Lid",
+"album": "The Tired Sounds of Stars of the Lid",
+"y": 2001,
+"key": "starsofthelid|thetiredsoundsofstarsofthelid",
+"an": "starsofthelid"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 7,
+"artist": "Oval",
+"album": "94diskont",
+"y": 1995,
+"key": null,
+"an": "oval"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 8,
+"artist": "Panaiotis / Stuart Dempster / Pauline Oliveros",
+"album": "Deep Listening",
+"y": 1989,
+"key": "paulineoliveros|deeplistening",
+"an": "panaiotisstuartdempsterpaulineoliveros"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 9,
+"artist": "Tim Hecker",
+"album": "Harmony in Ultraviolet",
+"y": 2006,
+"key": "timhecker|harmonyinultraviolet",
+"an": "timhecker"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 10,
+"artist": "Fripp & Eno",
+"album": "Evening Star",
+"y": 1975,
+"key": null,
+"an": "brianeno"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 11,
+"artist": "GAS",
+"album": "Pop",
+"y": 2000,
+"key": "gas|pop",
+"an": "gas"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 12,
+"artist": "Laurie Spiegel",
+"album": "The Expanding Universe",
+"y": 1980,
+"key": "lauriespiegel|theexpandinguniverse",
+"an": "lauriespiegel"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 13,
+"artist": "Brian Eno",
+"album": "Apollo",
+"y": 1983,
+"key": "brianeno|apolloatmospheresandsoundtracks",
+"an": "brianeno"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 14,
+"artist": "The Caretaker",
+"album": "An Empty Bliss Beyond This World",
+"y": 2011,
+"key": "thecaretaker|anemptyblissbeyondthisworld",
+"an": "caretaker"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 15,
+"artist": "Robert Ashley",
+"album": "Automatic Writing",
+"y": 1979,
+"key": null,
+"an": "robertashley"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 16,
+"artist": "Terry Riley",
+"album": "Persian Surgery Dervishes",
+"y": 1972,
+"key": null,
+"an": "terryriley"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 17,
+"artist": "Alice Coltrane",
+"album": "Turiya Sings",
+"y": 1982,
+"key": null,
+"an": "alicecoltrane"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 18,
+"artist": "Stars of the Lid",
+"album": "And Their Refinement of the Decline",
+"y": 2007,
+"key": "starsofthelid|andtheirrefinementofthedecline",
+"an": "starsofthelid"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 19,
+"artist": "The Orb",
+"album": "Orbus Terrarum",
+"y": 1995,
+"key": null,
+"an": "orb"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 20,
+"artist": "Oneohtrix Point Never",
+"album": "Replica",
+"y": 2011,
+"key": "oneohtrixpointnever|replica",
+"an": "oneohtrixpointnever"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 21,
+"artist": "Grouper",
+"album": "A I A : Alien Observer",
+"y": 2011,
+"key": null,
+"an": "grouper"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 22,
+"artist": "Fennesz",
+"album": "Endless Summer",
+"y": 2001,
+"key": "fennesz|endlesssummer",
+"an": "fennesz"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 23,
+"artist": "Keith Fullerton Whitman",
+"album": "Playthroughs",
+"y": 2002,
+"key": null,
+"an": "keithfullertonwhitman"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 24,
+"artist": "Brian Eno",
+"album": "Ambient 4: On Land",
+"y": 1982,
+"key": null,
+"an": "brianeno"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 25,
+"artist": "Folke Rabe",
+"album": "What??",
+"y": 1967,
+"key": null,
+"an": "folkerabe"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 26,
+"artist": "Iasos",
+"album": "Inter-Dimensional Music",
+"y": 1975,
+"key": null,
+"an": "iasos"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 27,
+"artist": "Oneohtrix Point Never",
+"album": "Rifts",
+"y": 2009,
+"key": null,
+"an": "oneohtrixpointnever"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 28,
+"artist": "Pauline Oliveros",
+"album": "Accordion and Voice",
+"y": 1982,
+"key": "paulineoliveros|accordionandvoice",
+"an": "paulineoliveros"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 29,
+"artist": "David Behrman",
+"album": "On the Other Ocean",
+"y": 1977,
+"key": null,
+"an": "davidbehrman"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 30,
+"artist": "Julianna Barwick",
+"album": "The Magic Place",
+"y": 2011,
+"key": null,
+"an": "juliannabarwick"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 31,
+"artist": "Ashra",
+"album": "New Age of Earth",
+"y": 1976,
+"key": null,
+"an": "ashratempel"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 32,
+"artist": "Marian Zazeela / La Monte Young",
+"album": "The Tamburas of Pandit Pran Nath (An Homage)",
+"y": 1999,
+"key": null,
+"an": "lamonteyoung"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 33,
+"artist": "Steve Roach",
+"album": "Structures from Silence",
+"y": 1984,
+"key": null,
+"an": "steveroach"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 34,
+"artist": "Charlemagne Palestine",
+"album": "Four Manifestations on Six Elements",
+"y": 1974,
+"key": null,
+"an": "charlemagnepalestine"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 35,
+"artist": "Laraaji",
+"album": "Ambient 3: Day of Radiance",
+"y": 1980,
+"key": "laraaji|ambient3dayofradiance",
+"an": "laraaji"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 36,
+"artist": "Windy & Carl",
+"album": "Depths",
+"y": 1998,
+"key": null,
+"an": "windyandcarl"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 37,
+"artist": "Tim Hecker",
+"album": "Virgins",
+"y": 2013,
+"key": "timhecker|virgins",
+"an": "timhecker"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 38,
+"artist": "Biosphere",
+"album": "Substrata",
+"y": 1997,
+"key": "biosphere|substrata",
+"an": "biosphere"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 39,
+"artist": "Suzanne Ciani",
+"album": "Buchla Concerts 1975",
+"y": 1975,
+"key": "suzanneciani|buchlaconcerts1975",
+"an": "suzanneciani"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 40,
+"artist": "Max Richter",
+"album": "Sleep",
+"y": 2015,
+"key": "maxrichter|sleep",
+"an": "maxrichter"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 41,
+"artist": "Harold Budd / Brian Eno",
+"album": "The Pearl",
+"y": 1984,
+"key": null,
+"an": "haroldbuddbrianeno"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 42,
+"artist": "Ekkehard Ehlers",
+"album": "Plays",
+"y": 2002,
+"key": null,
+"an": "ekkehardehlers"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 43,
+"artist": "Eluvium",
+"album": "Talk Amongst the Trees",
+"y": 2005,
+"key": null,
+"an": "eluvium"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 44,
+"artist": "Microstoria",
+"album": "snd",
+"y": 1996,
+"key": null,
+"an": "microstoria"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 45,
+"artist": "Huerco S.",
+"album": "For Those of You Who Have Never (And Also Those Who Have)",
+"y": 2016,
+"key": null,
+"an": "huercos"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 46,
+"artist": "Edgar Froese",
+"album": "Epsilon in Malaysian Pale",
+"y": 1975,
+"key": null,
+"an": "edgarfroese"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 47,
+"artist": "Jon Hassell",
+"album": "Vernal Equinox",
+"y": 1977,
+"key": null,
+"an": "jonhassell"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 48,
+"artist": "Ernest Hood",
+"album": "Neighborhoods",
+"y": 1975,
+"key": null,
+"an": "ernesthood"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 49,
+"artist": "Bing & Ruth",
+"album": "Tomorrow Was the Golden Age",
+"y": 2014,
+"key": null,
+"an": "bingandruth"
+},
+{
+"list": "Pitchfork Ambient",
+"pos": 50,
+"artist": "Deathprod",
+"album": "Morals and Dogma",
+"y": 2004,
+"key": null,
+"an": "deathprod"
+},
+{
+"list": "Thump 99",
+"pos": 1,
+"artist": "Daft Punk",
+"album": "Discovery",
+"y": 2001,
+"key": "daftpunk|discovery",
+"an": "daftpunk"
+},
+{
+"list": "Thump 99",
+"pos": 2,
+"artist": "Carl Craig",
+"album": "Landcruising",
+"y": 1995,
+"key": "carlcraig|landcruising",
+"an": "carlcraig"
+},
+{
+"list": "Thump 99",
+"pos": 3,
+"artist": "Madonna",
+"album": "Confessions on a Dance Floor",
+"y": 2005,
+"key": null,
+"an": "madonna"
+},
+{
+"list": "Thump 99",
+"pos": 4,
+"artist": "Fatboy Slim",
+"album": "You’ve Come a Long Way, Baby",
+"y": 1998,
+"key": "fatboyslim|youvecomealongwaybaby",
+"an": "fatboyslim"
+},
+{
+"list": "Thump 99",
+"pos": 5,
+"artist": "Underworld",
+"album": "dubnobasswithmyheadman",
+"y": 1994,
+"key": "underworld|dubnobasswithmyheadman",
+"an": "underworld"
+},
+{
+"list": "Thump 99",
+"pos": 6,
+"artist": "Chemical Brothers",
+"album": "Dig Your Own Hole",
+"y": 1997,
+"key": "thechemicalbrothers|digyourownhole",
+"an": "chemicalbrothers"
+},
+{
+"list": "Thump 99",
+"pos": 7,
+"artist": "Disclosure",
+"album": "Settle",
+"y": 2013,
+"key": "disclosure|settle",
+"an": "disclosure"
+},
+{
+"list": "Thump 99",
+"pos": 8,
+"artist": "Robyn",
+"album": "Body Talk",
+"y": 2010,
+"key": "robyn|bodytalk",
+"an": "robyn"
+},
+{
+"list": "Thump 99",
+"pos": 9,
+"artist": "Basement Jaxx",
+"album": "Rooty",
+"y": 2001,
+"key": null,
+"an": "basementjaxx"
+},
+{
+"list": "Thump 99",
+"pos": 10,
+"artist": "Kylie Minogue",
+"album": "Aphrodite",
+"y": 2010,
+"key": null,
+"an": "kylieminogue"
+},
+{
+"list": "Thump 99",
+"pos": 11,
+"artist": "Depeche Mode",
+"album": "Violator",
+"y": 1990,
+"key": "depechemode|violator",
+"an": "depechemode"
+},
+{
+"list": "Thump 99",
+"pos": 12,
+"artist": "Skrillex",
+"album": "Scary Monsters and Nice Sprites",
+"y": 2010,
+"key": "skrillex|scarymonstersandnicesprites",
+"an": "skrillex"
+},
+{
+"list": "Thump 99",
+"pos": 13,
+"artist": "Michael Jackson",
+"album": "Off the Wall",
+"y": 1979,
+"key": "michaeljackson|offthewall",
+"an": "michaeljackson"
+},
+{
+"list": "Thump 99",
+"pos": 14,
+"artist": "Justice",
+"album": "†",
+"y": 2007,
+"key": "justice|†",
+"an": "justice"
+},
+{
+"list": "Thump 99",
+"pos": 15,
+"artist": "Plastikman",
+"album": "Sheet One",
+"y": 1993,
+"key": "plastikman|sheetone",
+"an": "plastikman"
+},
+{
+"list": "Thump 99",
+"pos": 16,
+"artist": "Donna Summer",
+"album": "Bad Girls",
+"y": 1979,
+"key": "donnasummer|badgirls",
+"an": "donnasummer"
+},
+{
+"list": "Thump 99",
+"pos": 17,
+"artist": "Kraftwerk",
+"album": "Trans-Europe Express",
+"y": 1977,
+"key": "kraftwerk|transeuropeexpress",
+"an": "kraftwerk"
+},
+{
+"list": "Thump 99",
+"pos": 18,
+"artist": "Groove Armada",
+"album": "Soundboy Rock",
+"y": 2007,
+"key": null,
+"an": "groovearmada"
+},
+{
+"list": "Thump 99",
+"pos": 19,
+"artist": "Giorgio Moroder",
+"album": "From Here to Eternity",
+"y": 1977,
+"key": "giorgiomoroder|fromheretoeternity",
+"an": "giorgiomoroder"
+},
+{
+"list": "Thump 99",
+"pos": 20,
+"artist": "Daft Punk",
+"album": "Homework",
+"y": 1997,
+"key": "daftpunk|homework",
+"an": "daftpunk"
+},
+{
+"list": "Thump 99",
+"pos": 21,
+"artist": "Erasure",
+"album": "The Innocents",
+"y": 1988,
+"key": null,
+"an": "erasure"
+},
+{
+"list": "Thump 99",
+"pos": 22,
+"artist": "Moby",
+"album": "Everything is Wrong",
+"y": 1994,
+"key": "moby|everythingiswrong",
+"an": "moby"
+},
+{
+"list": "Thump 99",
+"pos": 23,
+"artist": "Calvin Harris",
+"album": "Ready for the Weekend",
+"y": 2009,
+"key": null,
+"an": "calvinharris"
+},
+{
+"list": "Thump 99",
+"pos": 24,
+"artist": "Kaskade",
+"album": "Strobelite Seduction",
+"y": 2008,
+"key": null,
+"an": "kaskade"
+},
+{
+"list": "Thump 99",
+"pos": 25,
+"artist": "The Prodigy",
+"album": "The Fat of The Land",
+"y": 1997,
+"key": "theprodigy|thefatoftheland",
+"an": "prodigy"
+},
+{
+"list": "Thump 99",
+"pos": 26,
+"artist": "Madonna",
+"album": "Madonna",
+"y": 1983,
+"key": null,
+"an": "madonna"
+},
+{
+"list": "Thump 99",
+"pos": 27,
+"artist": "LCD Soundsystem",
+"album": "LCD Soundsystem",
+"y": 2005,
+"key": "lcdsoundsystem|lcdsoundsystem",
+"an": "lcdsoundsystem"
+},
+{
+"list": "Thump 99",
+"pos": 28,
+"artist": "Tiësto",
+"album": "Just Be",
+"y": 2004,
+"key": "tiesto|justbe",
+"an": "tiesto"
+},
+{
+"list": "Thump 99",
+"pos": 29,
+"artist": "The Chemical Brothers",
+"album": "Come With Us",
+"y": 2002,
+"key": null,
+"an": "chemicalbrothers"
+},
+{
+"list": "Thump 99",
+"pos": 30,
+"artist": "Missy Elliott",
+"album": "Miss E… So Addictive",
+"y": 2001,
+"key": null,
+"an": "missyelliott"
+},
+{
+"list": "Thump 99",
+"pos": 31,
+"artist": "New Order",
+"album": "Power, Corruption & Lies",
+"y": 1983,
+"key": "neworder|powercorruptionandlies",
+"an": "neworder"
+},
+{
+"list": "Thump 99",
+"pos": 32,
+"artist": "Everything But The Girl",
+"album": "Walking Wounded",
+"y": 1996,
+"key": "everythingbutthegirl|walkingwounded",
+"an": "everythingbutthegirl"
+},
+{
+"list": "Thump 99",
+"pos": 33,
+"artist": "Pet Shop Boys",
+"album": "Actually",
+"y": 1987,
+"key": "petshopboys|actually",
+"an": "petshopboys"
+},
+{
+"list": "Thump 99",
+"pos": 34,
+"artist": "Kylie Minogue",
+"album": "Fever",
+"y": 2001,
+"key": "kylieminogue|fever",
+"an": "kylieminogue"
+},
+{
+"list": "Thump 99",
+"pos": 35,
+"artist": "Goldie",
+"album": "Timeless",
+"y": 1995,
+"key": "goldie|timeless",
+"an": "goldie"
+},
+{
+"list": "Thump 99",
+"pos": 36,
+"artist": "Basement Jaxx",
+"album": "Kish Kash",
+"y": 2003,
+"key": null,
+"an": "basementjaxx"
+},
+{
+"list": "Thump 99",
+"pos": 37,
+"artist": "Angélique Kidjo",
+"album": "Logozo",
+"y": 1991,
+"key": "angeliquekidjo|logozo",
+"an": "angeliquekidjo"
+},
+{
+"list": "Thump 99",
+"pos": 38,
+"artist": "M.I.A.",
+"album": "Kala",
+"y": 2007,
+"key": "mia|kala",
+"an": "mia"
+},
+{
+"list": "Thump 99",
+"pos": 39,
+"artist": "Hercules & Love Affair",
+"album": "Hercules & Love Affair",
+"y": 2008,
+"key": null,
+"an": "herculesandloveaffair"
+},
+{
+"list": "Thump 99",
+"pos": 40,
+"artist": "Armin van Buuren",
+"album": "Imagine",
+"y": 2008,
+"key": "arminvanbuuren|imagine",
+"an": "arminvanbuuren"
+},
+{
+"list": "Thump 99",
+"pos": 41,
+"artist": "Deep Dish",
+"album": "George Is On",
+"y": 2005,
+"key": null,
+"an": "deepdish"
+},
+{
+"list": "Thump 99",
+"pos": 42,
+"artist": "Tiga",
+"album": "Sexor",
+"y": 2006,
+"key": "tiga|sexor",
+"an": "tiga"
+},
+{
+"list": "Thump 99",
+"pos": 43,
+"artist": "C+C Music Factory",
+"album": "Gonna Make You Sweat",
+"y": 1990,
+"key": null,
+"an": "ccmusicfactory"
+},
+{
+"list": "Thump 99",
+"pos": 44,
+"artist": "Goldfrapp",
+"album": "Supernature",
+"y": 2005,
+"key": null,
+"an": "goldfrapp"
+},
+{
+"list": "Thump 99",
+"pos": 45,
+"artist": "Skream",
+"album": "Skream!",
+"y": 2006,
+"key": "skream|skream",
+"an": "skream"
+},
+{
+"list": "Thump 99",
+"pos": 46,
+"artist": "Kraftwerk",
+"album": "Computer World",
+"y": 1981,
+"key": null,
+"an": "kraftwerk"
+},
+{
+"list": "Thump 99",
+"pos": 47,
+"artist": "Lady Gaga",
+"album": "The Fame Monster",
+"y": 2009,
+"key": "ladygaga|thefamemonster",
+"an": "ladygaga"
+},
+{
+"list": "Thump 99",
+"pos": 48,
+"artist": "Ricardo Villalobos",
+"album": "Alcachofa",
+"y": 2003,
+"key": "ricardovillalobos|alcachofa",
+"an": "ricardovillalobos"
+},
+{
+"list": "Thump 99",
+"pos": 49,
+"artist": "Cut Chemist",
+"album": "The Audience’s Listening",
+"y": 2006,
+"key": "cutchemist|theaudienceslistening",
+"an": "cutchemist"
+},
+{
+"list": "Thump 99",
+"pos": 50,
+"artist": "Deadmau5",
+"album": "Random Album Title",
+"y": 2008,
+"key": "deadmau5|randomalbumtitle",
+"an": "deadmau5"
+},
+{
+"list": "Thump 99",
+"pos": 51,
+"artist": "Metro Area",
+"album": "Metro Area",
+"y": 2002,
+"key": null,
+"an": "metroarea"
+},
+{
+"list": "Thump 99",
+"pos": 52,
+"artist": "Paul Oakenfold",
+"album": "Bunkka",
+"y": 2002,
+"key": null,
+"an": "pauloakenfold"
+},
+{
+"list": "Thump 99",
+"pos": 53,
+"artist": "Nero",
+"album": "Welcome Reality",
+"y": 2011,
+"key": "nero|welcomereality",
+"an": "nero"
+},
+{
+"list": "Thump 99",
+"pos": 54,
+"artist": "Dizzee Rascal",
+"album": "Tongue n’ Cheek",
+"y": 2009,
+"key": "dizzeerascal|tonguencheek",
+"an": "dizzeerascal"
+},
+{
+"list": "Thump 99",
+"pos": 55,
+"artist": "Björk",
+"album": "Debut",
+"y": 1993,
+"key": "bjork|debut",
+"an": "bjork"
+},
+{
+"list": "Thump 99",
+"pos": 56,
+"artist": "DJ Shadow",
+"album": "Endtroducting…..",
+"y": 1996,
+"key": null,
+"an": "djshadow"
+},
+{
+"list": "Thump 99",
+"pos": 57,
+"artist": "Britney Spears",
+"album": "In The Zone",
+"y": 2003,
+"key": "britneyspears|inthezone",
+"an": "britneyspears"
+},
+{
+"list": "Thump 99",
+"pos": 58,
+"artist": "Swedish House Mafia",
+"album": "Until Now",
+"y": 2012,
+"key": null,
+"an": "swedishhousemafia"
+},
+{
+"list": "Thump 99",
+"pos": 59,
+"artist": "Yelle",
+"album": "Pop-up",
+"y": 2007,
+"key": "yelle|popup",
+"an": "yelle"
+},
+{
+"list": "Thump 99",
+"pos": 60,
+"artist": "Gorillaz",
+"album": "Demon Days",
+"y": 2005,
+"key": null,
+"an": "gorillaz"
+},
+{
+"list": "Thump 99",
+"pos": 61,
+"artist": "Burial",
+"album": "Untrue",
+"y": 2007,
+"key": "burial|untrue",
+"an": "burial"
+},
+{
+"list": "Thump 99",
+"pos": 62,
+"artist": "Cassius",
+"album": "1999",
+"y": 1999,
+"key": "cassius|1999",
+"an": "cassius"
+},
+{
+"list": "Thump 99",
+"pos": 63,
+"artist": "Avalanches",
+"album": "Since I Left You",
+"y": 2000,
+"key": null,
+"an": "avalanches"
+},
+{
+"list": "Thump 99",
+"pos": 64,
+"artist": "Groove Armada",
+"album": "Vertigo",
+"y": 1999,
+"key": null,
+"an": "groovearmada"
+},
+{
+"list": "Thump 99",
+"pos": 65,
+"artist": "ABBA",
+"album": "Arrival",
+"y": 1976,
+"key": "abba|arrival",
+"an": "abba"
+},
+{
+"list": "Thump 99",
+"pos": 66,
+"artist": "LCD Soundsystem",
+"album": "This is Happening",
+"y": 2010,
+"key": "lcdsoundsystem|thisishappening",
+"an": "lcdsoundsystem"
+},
+{
+"list": "Thump 99",
+"pos": 67,
+"artist": "Kid Sister",
+"album": "Ultraviolet",
+"y": 2009,
+"key": null,
+"an": "kidsister"
+},
+{
+"list": "Thump 99",
+"pos": 68,
+"artist": "Moby",
+"album": "Play",
+"y": 1999,
+"key": "moby|play",
+"an": "moby"
+},
+{
+"list": "Thump 99",
+"pos": 69,
+"artist": "The Rapture",
+"album": "Echoes",
+"y": 2003,
+"key": "therapture|echoes",
+"an": "rapture"
+},
+{
+"list": "Thump 99",
+"pos": 70,
+"artist": "David Guetta",
+"album": "Pop Life",
+"y": 2007,
+"key": null,
+"an": "davidguetta"
+},
+{
+"list": "Thump 99",
+"pos": 71,
+"artist": "Orbital",
+"album": "The Middle of Nowhere",
+"y": 1999,
+"key": null,
+"an": "orbital"
+},
+{
+"list": "Thump 99",
+"pos": 72,
+"artist": "Theo Parrish",
+"album": "First Floor",
+"y": 1998,
+"key": "theoparrish|firstfloor",
+"an": "oparrish"
+},
+{
+"list": "Thump 99",
+"pos": 73,
+"artist": "Róisín Murphy",
+"album": "Overpowered",
+"y": 2007,
+"key": null,
+"an": "roisinmurphy"
+},
+{
+"list": "Thump 99",
+"pos": 74,
+"artist": "Manuel Göttsching",
+"album": "E2-E4",
+"y": 1984,
+"key": "manuelgottsching|e2e4",
+"an": "manuelgottsching"
+},
+{
+"list": "Thump 99",
+"pos": 75,
+"artist": "Femi Kuti",
+"album": "Shoki Shoki",
+"y": 1998,
+"key": "femikuti|shokishoki",
+"an": "femikuti"
+},
+{
+"list": "Thump 99",
+"pos": 76,
+"artist": "Gwen Stefani",
+"album": "Love. Angel. Music. Baby.",
+"y": 2004,
+"key": "gwenstefani|loveangelmusicbaby",
+"an": "gwenstefani"
+},
+{
+"list": "Thump 99",
+"pos": 77,
+"artist": "Deee-Lite",
+"album": "World Clique",
+"y": 1990,
+"key": null,
+"an": "deeelite"
+},
+{
+"list": "Thump 99",
+"pos": 78,
+"artist": "Gorgon City",
+"album": "Sirens",
+"y": 2014,
+"key": null,
+"an": "gorgoncity"
+},
+{
+"list": "Thump 99",
+"pos": 79,
+"artist": "Chromeo",
+"album": "Fancy Footwork",
+"y": 2007,
+"key": null,
+"an": "chromeo"
+},
+{
+"list": "Thump 99",
+"pos": 80,
+"artist": "Fatboy Slim",
+"album": "Halfway Between the Gutter and the Stars",
+"y": 2000,
+"key": "fatboyslim|halfwaybetweenthegutterandthestars",
+"an": "fatboyslim"
+},
+{
+"list": "Thump 99",
+"pos": 81,
+"artist": "Akufen",
+"album": "My Way",
+"y": 2002,
+"key": "akufen|myway",
+"an": "akufen"
+},
+{
+"list": "Thump 99",
+"pos": 82,
+"artist": "Hot Chip",
+"album": "Made in the Dark",
+"y": 2008,
+"key": null,
+"an": "hotchip"
+},
+{
+"list": "Thump 99",
+"pos": 83,
+"artist": "Calvin Harris",
+"album": "I Created Disco",
+"y": 2007,
+"key": null,
+"an": "calvinharris"
+},
+{
+"list": "Thump 99",
+"pos": 84,
+"artist": "Classixx",
+"album": "Hanging Gardens",
+"y": 2013,
+"key": null,
+"an": "classixx"
+},
+{
+"list": "Thump 99",
+"pos": 85,
+"artist": "Kyary Pamyu Pamyu",
+"album": "Nanda Collection",
+"y": 2013,
+"key": null,
+"an": "kyarypamyupamyu"
+},
+{
+"list": "Thump 99",
+"pos": 86,
+"artist": "Simian Mobile Disco",
+"album": "Attack, Sustain, Decay, Release",
+"y": 2007,
+"key": null,
+"an": "simianmobiledisco"
+},
+{
+"list": "Thump 99",
+"pos": 87,
+"artist": "The Killers",
+"album": "Hot Fuss",
+"y": 2004,
+"key": "thekillers|hotfuss",
+"an": "killers"
+},
+{
+"list": "Thump 99",
+"pos": 88,
+"artist": "Deadmau5",
+"album": "For Lack of a Better Name",
+"y": 2009,
+"key": "deadmau5|forlackofabettername",
+"an": "deadmau5"
+},
+{
+"list": "Thump 99",
+"pos": 89,
+"artist": "Major Lazer",
+"album": "Guns Don’t Kill People… Lazers Do",
+"y": 2009,
+"key": "majorlazer|gunsdontkillpeoplelazersdo",
+"an": "majorlazer"
+},
+{
+"list": "Thump 99",
+"pos": 90,
+"artist": "Clean Bandit",
+"album": "New Eyes",
+"y": 2014,
+"key": null,
+"an": "cleanbandit"
+},
+{
+"list": "Thump 99",
+"pos": 91,
+"artist": "Drexciya",
+"album": "Neptune’s Lair",
+"y": 1999,
+"key": "drexciya|neptuneslair",
+"an": "drexciya"
+},
+{
+"list": "Thump 99",
+"pos": 92,
+"artist": "Skrillex",
+"album": "Bangarang",
+"y": 2011,
+"key": null,
+"an": "skrillex"
+},
+{
+"list": "Thump 99",
+"pos": 93,
+"artist": "Boys Noize",
+"album": "Oi Oi Oi",
+"y": 2007,
+"key": null,
+"an": "boysnoize"
+},
+{
+"list": "Thump 99",
+"pos": 94,
+"artist": "Colette",
+"album": "When the Music’s Loud",
+"y": 2013,
+"key": null,
+"an": "colette"
+},
+{
+"list": "Thump 99",
+"pos": 95,
+"artist": "The Presets",
+"album": "Apocalypso",
+"y": 2008,
+"key": null,
+"an": "presets"
+},
+{
+"list": "Thump 99",
+"pos": 96,
+"artist": "Ellen Allien & Apparat",
+"album": "Orchestra of Bubbles",
+"y": 2006,
+"key": null,
+"an": "ellenallienandapparat"
+},
+{
+"list": "Thump 99",
+"pos": 97,
+"artist": "Les Rythmes Digitales",
+"album": "Darkdancer",
+"y": 1999,
+"key": null,
+"an": "lesrythmesdigitales"
+},
+{
+"list": "Thump 99",
+"pos": 98,
+"artist": "Fischerspooner",
+"album": "Odyssey",
+"y": 2005,
+"key": null,
+"an": "fischerspooner"
+},
+{
+"list": "Thump 99",
+"pos": 99,
+"artist": "Stromae",
+"album": "Racine Carrée",
+"y": 2013,
+"key": "stromae|racinecarree",
+"an": "stromae"
+},
+{
 "list": "Pitchfork 60s",
 "pos": 1,
 "artist": "The Velvet Underground",
@@ -24477,7 +31290,7 @@
 "album": "The Inflated Tear",
 "y": 1967,
 "key": "rahsaanrolandkirk|theinflatedtear",
-"an": "rolandkirk"
+"an": "rahsaanrolandkirk"
 },
 {
 "list": "Pitchfork 60s",

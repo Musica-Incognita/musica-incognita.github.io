@@ -1,0 +1,284 @@
+# Classements de genre et nationaux, troisième série (2026-12-11) : artistes absents de la base, cités par Rolling
+# Stone Indonesia (150 Album Indonesia Terbaik, 2007), Rolling Stone Brasil (2007), Rolling Stone (50 Best
+# Latin-American Rock Albums, 2023 ; 100 Greatest Country Albums, 2022), Jazzwise (100 Jazz Albums That Shook the
+# World, 2006), MOJO (50 Greatest Reggae Albums, 2023), Pitchfork (50 Best IDM Albums, 2017 ; 50 Best Ambient Albums,
+# 2016) et Thump (99 Greatest Dance Albums, 2015). Albums : ceux des classements. Composition : femmes d'après
+# MusicBrainz, hommes déduits de MusicBrainz au build ; groupes non vérifiés.
+
+# FAMILY Pop
+## Pop & rock indonésiens
+Oslan Husein | ID | | * solo
+Chaseiro | ID | | * groupe
+Franky & Jane | ID | | * groupe
+Candra Darusman | ID | | * solo
+Padi | ID | | * groupe
+Bing Slamet | ID | | * solo
+Eka Sapta | ID | | * groupe
+Abbhama | ID | | * groupe
+Andi Meriem Matalatta | ID | f | * solo
+Utha Likumahuwa | ID | | * solo
+Broery Pesolima | ID | | * solo
+January Christy | ID | f | * solo
+Dian Pramana Poetra | ID | | * solo
+Lemon Tree's Anno '69 | ID | | * groupe
+Discus | ID | | * groupe
+Humania | ID | | * groupe
+Noor Bersaudara | ID | | * groupe
+EdanE | ID | | * groupe
+Kidnap Katrina | ID | | * groupe
+Barong's Band | ID | | * groupe
+Dewa | ID | | * groupe
+Harvey Malaiholo | ID | | * solo
+Sherina | ID | f | * solo
+Rara Ragadi | ID | | * groupe
+Wow! | ID | | * groupe
+Symphony | ID | | * groupe
+Puppen | ID | | * groupe
+Pahama | ID | | * groupe
+Kubik | ID | | * groupe
+The Brandals | ID | | * groupe
+The Adams | ID | | * groupe
+Maliq & D'Essentials | ID | | * groupe
+Peterpan | ID | | * groupe
+Titi Dwijayati | ID | | * solo
+Kahitna | ID | | * groupe
+Reza Artamevia | ID | f | * solo
+Ari Lasso | ID | | * solo
+Getah | ID | | * groupe
+Makara | ID | | * groupe
+Rotor | ID | | * groupe
+Guest Band | ID | | * groupe
+Ernie Djohan | ID | f | * solo
+Waiting Room | ID | | * groupe
+Remi Sylado | ID | | * solo
+Potret | ID | | * groupe
+Power Metal | ID | | * groupe
+Flowers | ID | | * groupe
+Plastik | ID | | * groupe
+Cherry Bombshell | ID | | * groupe
+Elfa's Singers | ID | | * groupe
+Andre Hehanusa | ID | | * solo
+Cokelat | ID | | * groupe
+Endi & Adi | ID | | * groupe
+Imanez | ID | | * solo
+Melly Goeslaw | ID | f | * solo
+Oppie | ID | | * solo
+The Groove | ID | | * groupe
+Tipe-X | ID | | * groupe
+Goodnight Electric | ID | | * groupe
+## Synth-pop
+Erasure | GB | | * groupe
+## Électropop & indietronica
+Róisín Murphy | IE | f | * solo
+Chromeo | CA | | * groupe
+## Pop 2000-2025
+Clean Bandit | GB | | * groupe
+## New age & musiques celtiques
+Iasos | US | | * solo
+
+# FAMILY Moyen-Orient, Maghreb & Asie
+## Dangdut & keroncong
+Pancaran Sinar Petromak | ID | | * groupe
+
+# FAMILY Amérique latine
+## Rock latino (rock en español)
+Los Amigos Invisibles | VE | | * groupe
+No Te Va Gustar | UY | | * groupe
+Banda Nueva | CO | | * groupe
+Traffic Sound | PE | | * groupe
+Puya | PR | | * groupe
+La Revolución de Emiliano Zapata | MX | | * groupe
+Génesis (Colombia) | CO | | * groupe
+## Rock brésilien (Jovem Guarda & BRock)
+Júpiter Maçã | BR | | * solo
+Karnak | BR | | * groupe
+## Funk carioca & pop brésilienne actuelle
+Tribalistas | BR | | * groupe
+## Candombe & musique uruguayenne
+Totem | UY | | * groupe
+
+# FAMILY Country & folk
+## Country classique & honky-tonk
+Randy Travis | US | | * solo
+Gary Stewart | US | | * solo
+George Strait | US | | * solo
+John Anderson | US | | * solo
+Clint Black | US | | * solo
+Patty Loveless | US | f | * solo
+Alan Jackson | US | | * solo
+The Louvin Brothers | US | | * groupe
+Maddox Brothers and Rose | US | | * groupe
+Hank Snow | CA | | * solo
+Ernest Tubb | US | | * solo
+## Outlaw country
+Johnny Paycheck | US | | * solo
+Sammi Smith | US | f | * solo
+## Nashville sound & countrypolitan
+Tom T. Hall | US | | * solo
+Charley Pride | US | | * solo
+Jeannie C. Riley | US | f | * solo
+Linda Martell | US | f | * solo
+Connie Smith | US | f | * solo
+## Country pop & country moderne
+The Judds | US | | * groupe
+Rosanne Cash | US | f | * solo
+Lee Ann Womack | US | f | * solo
+Tanya Tucker | US | f | * solo
+Mary Chapin Carpenter | US | f | * solo
+Vince Gill | US | | * solo
+Brad Paisley | US | | * solo
+Kenny Rogers | US | | * solo
+Keith Urban | AU | | * solo
+Kenny Chesney | US | | * solo
+Brandy Clark | US | f | * solo
+## Bluegrass
+Nitty Gritty Dirt Band | US | | * groupe
+Dierks Bentley | US | | * solo
+## Old-time & musiques des Appalaches
+Jimmie Rodgers | US | | * solo
+## Alt-country & americana
+Iris DeMent | US | f | * solo
+The Highwomen | US | | * groupe
+## Texas country & red dirt
+Terry Allen | US | | * solo
+## Western swing
+Hank Thompson | US | | * solo
+
+# FAMILY Jazz
+## Cool jazz & jazz modal
+Ahmad Jamal | US | | * solo
+Lennie Tristano | US | | * solo
+## Jazz fusion
+John McLaughlin | GB | | * solo
+Steps Ahead | US | | * groupe
+Karimata | ID | | * groupe
+Simak Dialog | ID | | * groupe
+Java Jazz | ID | | * groupe
+## Jazz Nouvelle-Orléans & swing
+Lester Young | US | | * solo
+Coleman Hawkins | US | | * solo
+## Jazz modal & post-bop
+John Handy | US | | * solo
+Charles Lloyd | US | | * solo
+Oliver Nelson | US | | * solo
+## Jazz européen & ECM
+Stan Tracey | GB | | * solo
+John Surman | GB | | * solo
+Eberhard Weber | DE | | * solo
+## Bebop
+Oscar Peterson | CA | | * solo
+## Ragtime & stride
+Art Tatum | US | | * solo
+## Jazz contemporain américain
+Steve Coleman | US | | * solo
+Wynton Marsalis | US | | * solo
+The Bad Plus | US | | * groupe
+## Hard bop
+Jackie McLean | US | | * solo
+Bubi Chen | ID | | * solo
+Jopie Item & Idris Sardi | ID | | * groupe
+## Improvisation libre
+Music Improvisation Company | GB | | * groupe
+## Soul jazz & jazz funk
+Medeski, Martin & Wood | US | | * groupe
+## Nouvelle scène jazz UK
+Courtney Pine | GB | | * solo
+Polar Bear | GB | | * groupe
+
+# FAMILY Reggae & Caraïbes
+## Dub (Jamaïque)
+Joe Gibbs | JM | | * solo
+Mikey Dread | JM | | * solo
+Herman Chin Loy | JM | | * solo
+## Ska & rocksteady
+Don Drummond | JM | | * solo
+Roland Alphonso | JM | | * solo
+Ken Boothe | JM | | * solo
+## Roots reggae
+Big Youth | JM | | * solo
+Dr. Alimantado | JM | | * solo
+U-Roy | JM | | * solo
+Dillinger | JM | | * solo
+The Heptones | JM | | * groupe
+Luciano | JM | | * solo
+The Mighty Diamonds | JM | | * groupe
+Garnet Silk | JM | | * solo
+## Lovers rock
+Hollie Cook | GB | f | * solo
+## Dancehall
+Sizzla | JM | | * solo
+Eek-a-Mouse | JM | | * solo
+Barrington Levy | JM | | * solo
+## Reggae international & rocksteady tardif
+John Holt | JM | | * solo
+## Dub UK & dub stepper
+The Bug | GB | | * solo
+
+# FAMILY Électronique
+## IDM
+Clark | GB | | * solo
+Kid606 | US | | * solo
+Matmos | US | | * groupe
+Two Lone Swordsmen | GB | | * groupe
+Seefeel | GB | | * groupe
+Leila | GB | f | * solo
+Anthony Manning | GB | | * solo
+Arovane | DE | | * solo
+Blectum from Blechdom | US | | * groupe
+## Microhouse & minimal
+Farben | DE | | * solo
+SND | GB | | * groupe
+Burger/Ink | DE | | * groupe
+M:I:5 | DE | | * solo
+## Electro (Detroit & Miami)
+Urban Tribe | US | | * groupe
+## Ambient
+Steve Roach | US | | * solo
+Eluvium | US | | * solo
+## Dark ambient
+Deathprod | NO | | * solo
+## Downtempo & nu jazz
+Groove Armada | GB | | * groupe
+## House progressive & tech house
+Kaskade | US | | * solo
+Deep Dish | US | | * groupe
+## House new-yorkaise & garage house
+C+C Music Factory | US | | * groupe
+Deee-Lite | US | | * groupe
+## Balearic & cosmic disco
+Metro Area | US | | * groupe
+Classixx | US | | * groupe
+## Trance
+Paul Oakenfold | GB | | * solo
+## EDM & electro house
+Kid Sister | US | f | * solo
+## Deep house
+Gorgon City | GB | | * groupe
+Colette | US | f | * solo
+## Nu-disco & électro française (Ed Banger)
+Simian Mobile Disco | GB | | * groupe
+Boys Noize | DE | | * solo
+The Presets | AU | | * groupe
+## Electroclash
+Les Rythmes Digitales | GB | | * solo
+## Plunderphonics & sound collage
+Jason Forrest | US | | * solo
+
+# FAMILY Classique moderne, expérimental & BO
+## Glitch & microsound
+Jan Jelinek | DE | | * solo
+Pan Sonic | FI | | * groupe
+Ekkehard Ehlers | DE | | * solo
+Microstoria | DE | | * groupe
+## Musique contemporaine & avant-garde
+Robert Ashley | US | | * solo
+## Drone & ambient expérimental
+Keith Fullerton Whitman | US | | * solo
+Folke Rabe | SE | | * solo
+Windy & Carl | US | | * groupe
+## Pionniers électroniques & musique concrète
+David Behrman | US | | * solo
+## Field recordings & paysages sonores
+Ernest Hood | US | | * solo
+## Néo-classique & modern classical
+Bing & Ruth | US | | * groupe

@@ -76,7 +76,7 @@ def build_api(db, site_url):
             "composition": COMPOSITION.get(a["g"], a["g"]),
             "musicbrainz": a.get("mbid"),
             "subgenres": [{"id": s, "name": sub_name(s), "api": ref("subgenres", s)} for s in a["subs"]],
-            "albums": [{"title": x["t"], "year": x["y"], "kind": x.get("k"), "musicbrainz": x.get("mb"),
+            "albums": [{"title": x["t"], "year": x.get("y"), "kind": x.get("k"), "musicbrainz": x.get("mb"),
                         "fromCharts": bool(x.get("ch")), "aggregateRank": agg.get((a["id"], x["t"])),
                         "charts": [rank(c) for c in x.get("c", [])]} for x in a["albums"]],
             "related": [dict(art_short(art_by[b]), why=[WHY[w] for w in why if w in WHY]) for b, why in a["sim"] if b in art_by],

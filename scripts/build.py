@@ -71,9 +71,11 @@ def slug(s):
 
 
 def norm(s):
-    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
-    s = s.replace("&", "and")
-    return re.sub(r"[^a-z0-9]+", "", s)
+    """Forme comparable d'un nom ou d'un titre : lettres latines sans accents et chiffres. Un nom sans lettre latine
+    (hangul, chinois, « † », « ( ) ») garde ses caractères : sinon tous deviendraient « » et se confondraient."""
+    a = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower()
+    a = re.sub(r"[^a-z0-9]+", "", a.replace("&", "and"))
+    return a or re.sub(r"[\W_]+", "", unicodedata.normalize("NFKC", s).lower()) or re.sub(r"\s+", "", s)
 
 
 def parse_albums(txt, warn, who):
@@ -262,6 +264,15 @@ CHART_LISTS = {
     "Hammer 10s": ("Metal Hammer, The 50 Best Metal Albums of the 2010s (vote des lecteurs)", "Metal Hammer 2010s"),
     "Ventes": ("Wikipédia, List of best-selling albums (ventes mondiales, ordre de la liste)", "Meilleures ventes"),
     "RS Italia": ("Rolling Stone Italia, I 100 dischi italiani più belli di sempre (2012)", "Rolling Stone Italia"),
+    "RS Indonesia": ("Rolling Stone Indonesia, 150 Album Indonesia Terbaik (2007)", "Rolling Stone Indonesia"),
+    "RS Brasil": ("Rolling Stone Brasil, Os 100 maiores discos da música brasileira (2007)", "Rolling Stone Brasil"),
+    "RS Latin 50": ("Rolling Stone, The 50 Best Latin-American Rock Albums (2023)", "Rolling Stone Latin Rock 50"),
+    "RS Country": ("Rolling Stone, The 100 Greatest Country Albums of All Time (2022)", "Rolling Stone Country 100"),
+    "Jazzwise 100": ("Jazzwise, The 100 Jazz Albums That Shook the World (2006)", "Jazzwise 100"),
+    "MOJO Reggae": ("MOJO, The 50 Greatest Reggae Albums (2023)", "MOJO Reggae 50"),
+    "Pitchfork IDM": ("Pitchfork, The 50 Best IDM Albums of All Time (2017)", "Pitchfork IDM 50"),
+    "Pitchfork Ambient": ("Pitchfork, The 50 Best Ambient Albums of All Time (2016)", "Pitchfork Ambient 50"),
+    "Thump 99": ("Thump (Vice), The 99 Greatest Dance Albums of All Time (2015)", "Thump 99"),
 }
 # anciennes adresses (identifiant renommé ou fiche fusionnée) : la page de la nouvelle adresse y est aussi écrite, et
 # l'application remplace l'adresse (DB.alias). Ajouter une entrée à chaque renommage d'une famille, d'un sous-genre ou
@@ -304,6 +315,16 @@ CHART_URL = {
     "Ventes": "https://en.wikipedia.org/wiki/List_of_best-selling_albums",
     # liste retirée du site de Rolling Stone Italia : page Wikipédia qui la reproduit
     "RS Italia": "https://it.wikipedia.org/wiki/I_100_migliori_album_italiani_secondo_Rolling_Stone",
+    "RS Indonesia": "https://id.wikipedia.org/wiki/150_Album_Indonesia_Terbaik",
+    "RS Brasil": "https://pt.wikipedia.org/wiki/Lista_dos_100_maiores_discos_da_música_brasileira_pela_Rolling_Stone_Brasil",
+    "RS Latin 50": RS + "best-latin-american-rock-albums-1234818717/",
+    "RS Country": RS + "best-country-albums-1234581876/",
+    # jazzwise.com refuse les robots : page Wikipédia qui reproduit la liste (accord de l'utilisateur, 2026-12-10)
+    "Jazzwise 100": "https://de.wikipedia.org/wiki/The_100_Jazz_Albums_That_Shook_the_World",
+    "MOJO Reggae": "https://www.mojo4music.com/articles/the-mojo-list/the-50-greatest-reggae-albums",
+    "Pitchfork IDM": P4K + "10011-the-50-best-idm-albums-of-all-time/",
+    "Pitchfork Ambient": P4K + "9948-the-50-best-ambient-albums-of-all-time/",
+    "Thump 99": "https://www.vice.com/en/article/the-99-greatest-dance-albums-of-all-time",
 }
 assert set(CHART_URL) == set(CHART_LISTS)
 
@@ -410,7 +431,8 @@ def data_date():
 
 
 # classements consacrés à un genre ou à un pays (listes nationales : choix de l'utilisateur, 2026-12-10)
-CHART_WEIGHT = {"RS Metal": .5, "RS Hip-hop": .5, "Hammer 21e": .5, "Hammer 10s": .5, "RS Italia": .5}
+CHART_WEIGHT = {k: .5 for k in ("RS Metal", "RS Hip-hop", "Hammer 21e", "Hammer 10s", "RS Italia", "RS Indonesia",
+                                 "RS Brasil", "RS Latin 50", "RS Country", "Jazzwise 100", "MOJO Reggae", "Pitchfork IDM", "Pitchfork Ambient", "Thump 99")}
 
 
 def title_contains(x, y):
@@ -425,6 +447,14 @@ def title_contains(x, y):
 # Crédits des classements -> nom d'artiste de la base (variantes, collaborations, fautes de frappe des sources)
 CHART_ARTIST_ALIASES = {
     "Consorzio Suonatori Indipendenti": "CSI", "Zucchero Fornaciari": "Zucchero",  # Rolling Stone Italia
+    # listes de genre et nationales (2026-12-11) : crédits d'un artiste déjà dans la base
+    "Roland Kirk": "Rahsaan Roland Kirk", "The Maytals": "Toots & the Maytals", "Marian Zazeela / La Monte Young": "La Monte Young",
+    "Joe Harriott-John Mayer Double Quintet": "Joe Harriott & John Mayer", "Gilberto Gil e Jorge Ben": "Gilberto Gil",
+    "Ashra": "Ash Ra Tempel", "New Rollies": "The Rollies", "Polygon Window": "Aphex Twin", "Fripp & Eno": "Brian Eno",
+    "Rhythm & Sound w/ Tikiman": "Rhythm & Sound", "Sizzle": "Sizzla", "Steve Coleman and the Five Elements": "Steve Coleman",
+    "Ernest Tubb And His Texas Troubadours": "Ernest Tubb",
+    "Génesis": "Génesis (Colombia)",
+    "Guruh Soekarnoputra & Gipsy": "Guruh Gipsy", "Clifford Brown/ Max Roach Quintet": "Clifford Brown & Max Roach",  # groupe colombien (Rolling Stone, rock latino-américain), pas Genesis
     "Ghostface": "Ghostface Killah", "The Mothers of Invention": "Frank Zappa", "The Mothers Of Invention": "Frank Zappa",
     "Captain Beefheart & The Magic Band": "Captain Beefheart & His Magic Band", "Madvillain": "MF DOOM", "Madvillan": "MF DOOM",
     "Paul and Linda McCartney": "Paul McCartney", "Paul & Linda McCartney": "Paul McCartney", "Paul McCartney And Wings": "Paul McCartney",
@@ -454,10 +484,11 @@ CHART_ARTIST_ALIASES = {
     "Sly and the Family Stone": "Sly & the Family Stone", "Simon and Garfunkel": "Simon & Garfunkel",
     "Shirley and Dolly Collins": "Shirley Collins", "‘NSync": "*NSYNC", "Pink": "P!nk",
 }
-ALBUM_ARTIST = {"Various Artists": {"A Christmas Gift for You from Phil Spector": "Phil Spector"}}
+ALBUM_ARTIST = {"Various Artists": {"A Christmas Gift for You from Phil Spector": "Phil Spector"},
+                "John Zorn": {"Naked City": "Naked City"}}  # Jazzwise crédite Zorn, l'album est celui de son groupe
 # crédits qui ne désignent pas un artiste (compilations), en plusieurs langues : listes nationales
 NOT_AN_ARTIST = {"variousartists", "various", "thefaithvoid", "artistivari", "variosartistas", "variosinterpretes",
-                 "artistasvarios"}
+                 "artistasvarios", "kompilasi"}  # « (kompilasi) » : Rolling Stone Indonesia
 
 
 def chart_artist_resolver(artists):
@@ -611,7 +642,8 @@ def aggregate_charts(artists):
     for e in entries:
         if e["artist"] in ALBUM_ARTIST:  # compilation attribuable à un artiste (producteur)
             e = dict(e, artist=ALBUM_ARTIST[e["artist"]].get(e["album"], e["artist"]))
-        if not e["key"] and not aid_of(e) and resolve(e["album"]):  # artiste et album inversés par la source (NME)
+        # artiste et album inversés par la source : NME seulement (ailleurs, un titre peut être le nom d'un autre artiste)
+        if e["list"].startswith("NME") and not e["key"] and not aid_of(e) and resolve(e["album"]):
             e = dict(e, artist=e["album"], album=e["artist"])
         if re.fullmatch(r"[IVX]+", e["album"].strip()):  # titre réduit à un numéro (« IV ») : préfixé par l'artiste
             e = dict(e, album=e["artist"] + " " + e["album"].strip())
@@ -665,7 +697,8 @@ def aggregate_charts(artists):
             tag(hit, tags)
             g.update(t=hit["t"], y=hit.get("y"))
         else:
-            added[aid].append((g["ranks"][0][1], {"t": g["t"], "y": y, "c": tags, "ch": 1}))
+            # année inconnue : champ absent, comme pour les albums des seeds (la base compacte l'omet aussi)
+            added[aid].append((g["ranks"][0][1], {"t": g["t"], **({"y": y} if y else {}), "c": tags, "ch": 1}))
             g["y"] = y
         g.update(a=aid, ar=a["name"])
     for aid, lst in added.items():

@@ -1,8 +1,8 @@
 {
 "site": {
 "subgenres": 494,
-"artists": 5753,
-"albums": 8647,
+"artists": 5956,
+"albums": 8951,
 "countries": 184
 },
 "families": {
@@ -191,7 +191,7 @@
 "edm-electro-house",
 "deconstructed-club"
 ],
-"artists": 381
+"artists": 414
 },
 "drum-bass": {
 "subs": [
@@ -334,7 +334,7 @@
 "jazz-contemporain-americain",
 "nouvelle-scene-jazz-uk"
 ],
-"artists": 260
+"artists": 287
 },
 "blues": {
 "subs": [
@@ -382,7 +382,7 @@
 "indie-folk",
 "chamber-folk"
 ],
-"artists": 271
+"artists": 307
 },
 "pop": {
 "subs": [
@@ -428,7 +428,7 @@
 "pop-rock-thailandais",
 "v-pop-indie-vietnamiens"
 ],
-"artists": 718
+"artists": 782
 },
 "chanson-pop-francophone": {
 "subs": [
@@ -457,7 +457,7 @@
 "kompa-zouk",
 "mizik-rasin-musiques-haitiennes"
 ],
-"artists": 126
+"artists": 146
 },
 "amerique-latine": {
 "subs": [
@@ -490,7 +490,7 @@
 "flamenco-nuevo-flamenco",
 "reggaeton-urbano-latino"
 ],
-"artists": 399
+"artists": 410
 },
 "afrique": {
 "subs": [
@@ -540,7 +540,7 @@
 "chanson-vietnamienne-tan-nhac",
 "hawai-oceanie-autochtone"
 ],
-"artists": 340
+"artists": 341
 },
 "classique-moderne-experimental-bo": {
 "subs": [
@@ -558,7 +558,7 @@
 "musique-de-film",
 "musique-de-jeu-video"
 ],
-"artists": 156
+"artists": 167
 },
 "musiques-d-europe": {
 "subs": [

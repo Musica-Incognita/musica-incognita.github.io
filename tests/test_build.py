@@ -193,6 +193,24 @@ class TestCharts(unittest.TestCase):
                                                e("RS500", 30, "B", "Y"), e("NME 500", 20, "B", "Y")])
         self.assertEqual([g["r"] for g in charts["albums"]], [1, 1])  # ex æquo
 
+    def test_artist_album_swap_only_for_nme(self):
+        # régression : « Hollie Cook – Twice » (MOJO) rattaché au groupe Twice, artiste et album pris pour inversés
+        seeds = ("# FAMILY Rock\n## Hard rock\nTwice | KR | | Fancy (2019)\n"
+                 "Eric B. & Rakim | US | | Paid in Full (1987)\n")
+        e = self.e
+        charts, artists, _ = self.run_charts(seeds, [e("MOJO Reggae", 31, "Hollie Cook", "Twice", 2014),
+                                                     e("NME 500", 185, "Paid in Full", "Eric B & Rakim")])
+        self.assertFalse(any("c" in a for a in artists["twice"]["albums"]))
+        self.assertEqual(artists["eric-b-rakim"]["albums"][0]["c"], ["NME 500 #185"])  # NME inverse bien ses colonnes
+
+    def test_chart_album_without_year(self):
+        # régression : un album classé sans année recevait « y: null », que la base compacte omet (unpack ≠ db.json)
+        charts, artists, _ = self.run_charts("# FAMILY Rock\n## Hard rock\nX | GB | | Y (1970)\n",
+                                             [self.e("RS Latin 50", 36, "X", "Sans date")])
+        added = [x for x in artists["x"]["albums"] if x["t"] == "Sans date"]
+        self.assertEqual(len(added), 1)
+        self.assertNotIn("y", added[0])
+
     def test_same_title_albums_kept_apart(self):
         # Weezer : le Blue Album (1994) est classé, pas le Green Album (2001), même listé en premier
         seeds = "# FAMILY Rock\n## Power pop\nWeezer | US | m | Weezer (Green Album) (2001); Weezer (Blue Album) (1994)\n"
@@ -297,6 +315,17 @@ class TestCompact(unittest.TestCase):
         self.assertEqual(c["artists"][1][0], "autre-id")
         self.assertEqual(c["artists"][1][4], [["A", 2000]])
         self.assertEqual(c["artists"][0][5], [0])
+
+
+class Norm(unittest.TestCase):
+    def test_noms_non_latins_distincts(self):
+        # régression : hangul, chinois et symboles devenaient tous « » et se rattachaient entre eux
+        self.assertEqual(build.norm("Sigur Rós"), "sigurros")
+        self.assertEqual(build.norm("Simon & Garfunkel"), "simonandgarfunkel")
+        keys = [build.norm(x) for x in ("들국화", "羅大佑", "( )", "†", "新しい日の誕生")]
+        self.assertTrue(all(keys), keys)
+        self.assertEqual(len(set(keys)), len(keys))
+        self.assertEqual(build.norm("( )"), build.norm("()"))  # Sigur Rós, écrit des deux façons
 
 
 if __name__ == "__main__":

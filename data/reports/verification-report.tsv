@@ -642,7 +642,29 @@ ALBUM?	Zunou Keisatsu	Zunou Keisatsu 1 (1972)
 ALBUM?	Zvuki Mu	Grubyy zakat (1995)
 ALBUM?	Zvuki Mu	Transnadezhnost (1991)
 ALBUM?	Zülfü Livaneli	Eşkıya dünyaya hükümdar olmaz (1975)
+GENRE	Andi Meriem Matalatta	MB: Female, seed: non-f
 GENRE	Big Freedia	MB: Female, seed: non-f
+GENRE	Brandy Clark	MB: Female, seed: non-f
+GENRE	Colette	MB: Female, seed: non-f
+GENRE	Connie Smith	MB: Female, seed: non-f
+GENRE	Ernie Djohan	MB: Female, seed: non-f
+GENRE	Hollie Cook	MB: Female, seed: non-f
+GENRE	Iris DeMent	MB: Female, seed: non-f
+GENRE	January Christy	MB: Female, seed: non-f
+GENRE	Jeannie C. Riley	MB: Female, seed: non-f
+GENRE	Kid Sister	MB: Female, seed: non-f
+GENRE	Lee Ann Womack	MB: Female, seed: non-f
+GENRE	Leila	MB: Female, seed: non-f
+GENRE	Linda Martell	MB: Female, seed: non-f
+GENRE	Mary Chapin Carpenter	MB: Female, seed: non-f
+GENRE	Melly Goeslaw	MB: Female, seed: non-f
+GENRE	Patty Loveless	MB: Female, seed: non-f
+GENRE	Reza Artamevia	MB: Female, seed: non-f
+GENRE	Rosanne Cash	MB: Female, seed: non-f
+GENRE	Róisín Murphy	MB: Female, seed: non-f
+GENRE	Sammi Smith	MB: Female, seed: non-f
+GENRE	Sherina	MB: Female, seed: non-f
+GENRE	Tanya Tucker	MB: Female, seed: non-f
 GENRE	Verka Serduchka	MB: Female, seed: non-f
 INTROUVABLE	A Winged Victory for the Sullen
 INTROUVABLE	A. E. Bizottság
@@ -666,6 +688,7 @@ INTROUVABLE	Bach Yen
 INTROUVABLE	Baden Powell & Vinícius de Moraes
 INTROUVABLE	Bajofondo
 INTROUVABLE	Balkan Beat Box
+INTROUVABLE	Banda Nueva
 INTROUVABLE	Batushka
 INTROUVABLE	Bebe and Louis Barron
 INTROUVABLE	Benedictine Monks of Santo Domingo de Silos
@@ -703,19 +726,21 @@ INTROUVABLE	DDT
 INTROUVABLE	Dara Puspita
 INTROUVABLE	Darcy James Argue's Secret Society
 INTROUVABLE	Dariush Dolat-Shahi
+INTROUVABLE	David Behrman
+INTROUVABLE	Dian Pramana Poetra
 INTROUVABLE	Dimash Kudaibergen
 INTROUVABLE	Django Reinhardt
 INTROUVABLE	Dolphin
 INTROUVABLE	Dongseonambuk
 INTROUVABLE	Dou Wei
 INTROUVABLE	Duy Khánh
-INTROUVABLE	Ebi
 INTROUVABLE	Eddy Grant
 INTROUVABLE	El Hadj M'Hamed El Anka
 INTROUVABLE	Elina Duni
 INTROUVABLE	Elli Medeiros
 INTROUVABLE	Elvis Crespo
 INTROUVABLE	Elvis Phương
+INTROUVABLE	Endi & Adi
 INTROUVABLE	Eoddeonnal
 INTROUVABLE	Fantastic Plastic Machine
 INTROUVABLE	Fantom-2
@@ -724,6 +749,7 @@ INTROUVABLE	Fawzi Al-Aiedy
 INTROUVABLE	Fereydoun Foroughi
 INTROUVABLE	Final Fantasy
 INTROUVABLE	Fishmans
+INTROUVABLE	Flowers
 INTROUVABLE	Franklin Boukaka
 INTROUVABLE	Freddy Quinn
 INTROUVABLE	Fuerza Regida
@@ -735,8 +761,10 @@ INTROUVABLE	Gnawa Diffusion
 INTROUVABLE	Grace Jones
 INTROUVABLE	Griby
 INTROUVABLE	Guruh Gipsy
+INTROUVABLE	Génesis (Colombia)
 INTROUVABLE	Hailu Mergia & the Walias
 INTROUVABLE	Han Dae-soo
+INTROUVABLE	Hank Snow
 INTROUVABLE	Hans Zimmer
 INTROUVABLE	Hany Shaker
 INTROUVABLE	Happy End
@@ -768,6 +796,7 @@ INTROUVABLE	Jil Jilala
 INTROUVABLE	Joe Harriott & John Mayer
 INTROUVABLE	Johnny Kemp
 INTROUVABLE	Jon Secada
+INTROUVABLE	Jopie Item & Idris Sardi
 INTROUVABLE	José Feliciano
 INTROUVABLE	Jung Tae-chun
 INTROUVABLE	K'naan
@@ -805,6 +834,7 @@ INTROUVABLE	Maalem Mahmoud Gania
 INTROUVABLE	Magma (KR)
 INTROUVABLE	Main Source
 INTROUVABLE	MakSim
+INTROUVABLE	Makara
 INTROUVABLE	Manop Putthan
 INTROUVABLE	Mantra Keruaka
 INTROUVABLE	Maria Arnal & Marcel Bagés
@@ -812,7 +842,6 @@ INTROUVABLE	Mashnin Band
 INTROUVABLE	Max Richter
 INTROUVABLE	Melechesh
 INTROUVABLE	Mi-seon-i
-INTROUVABLE	Michael Smith
 INTROUVABLE	Michel Camilo
 INTROUVABLE	Mikhey i Dzhumandzhi
 INTROUVABLE	Miquel Brown
@@ -828,8 +857,11 @@ INTROUVABLE	New Formosa Band
 INTROUVABLE	Nicomedes Santa Cruz
 INTROUVABLE	Nina Matviienko
 INTROUVABLE	Opetaia Foa'i
+INTROUVABLE	Oppie
 INTROUVABLE	Orville Peck
+INTROUVABLE	Pahama
 INTROUVABLE	Pan Yueh-yun
+INTROUVABLE	Pancaran Sinar Petromak
 INTROUVABLE	Paquito D'Rivera
 INTROUVABLE	Pete Rodríguez
 INTROUVABLE	Petlya Pristrastiya
@@ -842,8 +874,10 @@ INTROUVABLE	Ppippi Band
 INTROUVABLE	Ptitsa Yem
 INTROUVABLE	R. Dean Taylor
 INTROUVABLE	Ramesh
+INTROUVABLE	Rara Ragadi
 INTROUVABLE	Rashed Al-Majed
 INTROUVABLE	Rasmee Isan Soul
+INTROUVABLE	Remi Sylado
 INTROUVABLE	Rev. Gary Davis
 INTROUVABLE	Richard Rodgers & Oscar Hammerstein II
 INTROUVABLE	Rihanna
@@ -857,6 +891,7 @@ INTROUVABLE	Sally Nyolo
 INTROUVABLE	Sanullim
 INTROUVABLE	Scorpion Kings
 INTROUVABLE	Siavash Ghomayshi
+INTROUVABLE	Simak Dialog
 INTROUVABLE	Sinchon Blues
 INTROUVABLE	Skip Spence
 INTROUVABLE	Small Giant
@@ -870,6 +905,7 @@ INTROUVABLE	Strangers (KR)
 INTROUVABLE	Stuk Bambuka v XI chasov
 INTROUVABLE	Suntaraporn
 INTROUVABLE	Suraphol Sombatcharoen
+INTROUVABLE	Symphony
 INTROUVABLE	Talnik
 INTROUVABLE	Tanok na Maidani Kongo
 INTROUVABLE	The Faces
@@ -882,6 +918,7 @@ INTROUVABLE	The VYO
 INTROUVABLE	Thomas Mapfumo
 INTROUVABLE	Thorr's Hammer
 INTROUVABLE	Tina Turner
+INTROUVABLE	Titi Dwijayati
 INTROUVABLE	Tong An-ge
 INTROUVABLE	Toshiko Akiyoshi
 INTROUVABLE	Trent Reznor & Atticus Ross
@@ -899,6 +936,7 @@ INTROUVABLE	Vigen
 INTROUVABLE	Waldemar Bastos
 INTROUVABLE	Warda
 INTROUVABLE	World Soundscape Project
+INTROUVABLE	Wow!
 INTROUVABLE	Yanka Dyagileva
 INTROUVABLE	Yockie Soerjoprajogo
 INTROUVABLE	Zouk Machine
@@ -1408,6 +1446,7 @@ PAYS	Aster Aweke	seed ET / MB US
 PAYS	Chilla	seed CH / MB FR
 PAYS	DJ Paypal	seed US / MB DE
 PAYS	Dopplereffekt	seed DE / MB US
+PAYS	Ebi	seed IR / MB US
 PAYS	Faye Wong	seed CN / MB HK
 PAYS	G.E.M.	seed HK / MB CN
 PAYS	Jocelyne Béroard	seed FR / MB MQ

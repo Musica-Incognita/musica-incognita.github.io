@@ -4,7 +4,7 @@ Document de travail : trouver de nouveaux classements d'albums, pour couvrir les
 familles et les langues que les 17 listes actuelles laissent de côté. Rien n'est encore décidé : chaque piste
 ci-dessous est **à vérifier** (existence, taille, accès), puis l'utilisateur choisit ce qui entre dans le site.
 
-État au 2026-12-10, version 2.5.
+État au 2026-12-10, version 2.5 ; listes retenues intégrées le 2026-12-11 (voir « Listes retenues »).
 
 ## Constat
 
@@ -250,15 +250,42 @@ Après ces décisions, dans l'ordre d'intégration proposé (familles sans badge
 
 1. Rolling Stone Italia, 100 albums italiens (Wikipédia it) : Musiques d'Europe. **Intégrée le 2026-12-11** (`RS Italia`,
    analyseur générique `wp_table()` de `canon.py`) : 99 albums rattachés, le 100e est une compilation (« Artisti vari »).
-2. Kyunghyang Shinmun & Gaseum Network, 100 albums coréens ; 200 albums taïwanais ; Rolling Stone Indonesia, 150 ;
-   Hürriyet, 100 albums turcs (Wikipédia ko, zh, id, tr) : Moyen-Orient & Asie.
-3. Rolling Stone Brasil, 100 albums brésiliens (Wikipédia pt) ; Rolling Stone Argentina, 100 (Wikipédia en) ;
-   Rolling Stone, 50 meilleurs albums de rock latino-américain (rollingstone.com) : Amérique latine.
-4. Jazzwise, 100 albums de jazz (Wikipédia de) : Jazz.
-5. MOJO, 50 meilleurs albums reggae (mojo4music.com) : Reggae & Caraïbes.
-6. Pitchfork, 50 albums d'IDM et 50 albums d'ambient ; Thump, 99 albums dance ; The Wire, 100 disques oubliés
-   (Wikipédia de) : Électronique, Bass music, Classique moderne & expérimental.
-7. Rolling Stone, 100 albums country (rollingstone.com) : scènes de niche de Country & folk.
+2. Moyen-Orient & Asie :
+   - Rolling Stone Indonesia, 150 (Wikipédia id) : **intégrée le 2026-12-11** (`RS Indonesia`), 143 albums rattachés,
+     les 7 autres sont des compilations.
+   - Kyunghyang Shinmun & Gaseum Network, 100 albums coréens (Wikipédia ko) et les deux listes taïwanaises de 100
+     (1975-1993 et 1993-2005, Wikipédia zh) : **reportées**. La base écrit ces artistes et ces titres en
+     romanisation (« Sanullim », « Lo Ta-yu ») et la source en hangul ou en chinois : il faut d'abord une table de
+     correspondance d'environ 300 noms et titres. Appels prêts : `wp_table("ko", …, ("pos", None, None, "artist",
+     "album", "year"))` (ex æquo au 69e rang : décaler le suivant au 70e) ; `wp_table("zh", …, ("pos", "album",
+     "artist", None, "year"), section=…)` avec les sections « 1975-1993台灣流行音樂百張最佳專輯 » et
+     « 1993-2005台灣流行音樂百張最佳專輯 ».
+   - Hürriyet, 100 albums turcs : **écartée**, Wikipédia (tr) n'en donne que les 10 premiers.
+3. Amérique latine :
+   - Rolling Stone Brasil, 100 (Wikipédia pt) : **intégrée** (`RS Brasil`), 98 albums rattachés.
+   - Rolling Stone, 50 meilleurs albums de rock latino-américain (rollingstone.com, 2023) : **intégrée**
+     (`RS Latin 50`), 50 albums. La source ne donne pas les années : elles sont dans `data/chart-years.json`, sauf
+     *La Gran Feria* de Banda Nueva (année introuvable).
+   - Rolling Stone Argentina, 100 : **écartée**, Wikipédia ne donne que les 20 (en) ou 10 (es) premiers.
+4. Jazzwise, 100 albums de jazz (Wikipédia de, 2006) : **intégrée** (`Jazzwise 100`), 99 albums rattachés.
+5. MOJO, 50 meilleurs albums reggae (mojo4music.com) : **intégrée** (`MOJO Reggae`). La page en ligne est la liste de
+   2023 (*Catch a Fire* en tête), pas celle de 2012. 48 albums rattachés, 2 compilations.
+6. Électronique et expérimental :
+   - Pitchfork, 50 albums d'IDM (2017) et 50 albums d'ambient (2016) : **intégrées** (`Pitchfork IDM`,
+     `Pitchfork Ambient`), 47 et 48 albums rattachés.
+   - Thump, 99 albums dance (2015) : **intégrée** (`Thump 99`), 98 albums rattachés.
+   - The Wire, 100 disques oubliés : **écartée**, la liste est alphabétique, sans classement.
+7. Rolling Stone, 100 albums country (2022) : **intégrée** (`RS Country`), 99 albums rattachés.
+
+Toutes pèsent 0,5. Les 203 artistes qu'elles citaient et qui manquaient à la base sont dans
+`data/seeds/31_classements_genre.txt`, rangés dans des sous-genres existants. Les crédits qui désignent un artiste
+déjà présent passent par `CHART_ARTIST_ALIASES` (« Roland Kirk », « The Maytals »…). Les albums non rattachés sont
+des compilations, ou des albums d'artistes qui ont déjà 9 albums sur leur fiche (`MAX_ALBUMS` : Miles Davis, Brian
+Eno, Madonna…). Deux corrections du code sont venues avec ces listes :
+- `norm()` réduisait les noms en hangul ou en chinois à une chaîne vide, qui se rattachait à Sigur Rós « ( ) » ou à
+  Justice « † » ;
+- le rapprochement « artiste et album inversés » (propre à NME) rattachait « Hollie Cook – *Twice* » au groupe
+  Twice. Il est désormais réservé aux listes NME.
 
 Reportées : BBC Music Magazine (rapprochement des enregistrements classiques à étudier), listes de moins de 50
 albums (Rolling Stone EDM, Rolling Stone en Español metal et punk).

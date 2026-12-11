@@ -19,7 +19,7 @@ la page du site. Un changement de format incrémente `version` (`VERSION` dans `
 | `/api/artists/<id>.json` | artiste : `country`, `type` (Person, Group… d'après MusicBrainz), `begin`, `composition` (`male`, `female`, `mixed`, `non-binary`, `unknown` = non vérifiée : voir « Composition » dans `donnees.md`), `musicbrainz` (identifiant), `subgenres`, `albums`, `related` |
 | `/api/charts.json` | `lists` (classements : nom, adresse, nombre d'entrées, `sales` pour une liste de ventes) et `albums` (classement agrégé : `rank`, positions dans chaque liste) |
 
-Album d'un artiste : `title`, `year`, `kind` (`live`, `compil`, `EP`, `single`, `BO` ou `null` pour un album
+Album d'un artiste : `title`, `year` (`null` si inconnue), `kind` (`live`, `compil`, `EP`, `single`, `BO` ou `null` pour un album
 studio), `musicbrainz`, `fromCharts` (ajouté parce que classé), `aggregateRank` (rang dans le classement agrégé),
 `charts` (`list`, `name`, `position`). Artiste proche : `why` = `same-scene` (même sous-genre) et/ou `editorial`.
 

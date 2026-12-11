@@ -209,7 +209,8 @@
 "RS500 #31",
 "Paste 300 #47",
 "NME 500 #79",
-"Apple 100 #25"
+"Apple 100 #25",
+"Jazzwise 100 #1"
 ],
 "beyonce|lemonade": [
 "RS500 #32",
@@ -239,6 +240,7 @@
 "Paste 300 #66",
 "NME 500 #242",
 "Ventes #74",
+"Thump 99 #13",
 "Pitchfork 70s #43"
 ],
 "drdre|thechronic": [
@@ -317,7 +319,8 @@
 ],
 "bobmarleyandthewailers|exodus": [
 "RS500 #48",
-"Apple 100 #46"
+"Apple 100 #46",
+"MOJO Reggae #11"
 ],
 "outkast|aquemini": [
 "RS500 #49",
@@ -415,6 +418,7 @@
 "Paste 300 #35",
 "NME 500 #188",
 "Apple 100 #54",
+"Jazzwise 100 #2",
 "Pitchfork 60s #3"
 ],
 "jayz|reasonabledoubt": [
@@ -517,6 +521,7 @@
 "RS500 #87",
 "Paste 300 #12",
 "NME 500 #323",
+"Jazzwise 100 #9",
 "Pitchfork 70s #18"
 ],
 "davidbowie|hunkydory": [
@@ -575,7 +580,8 @@
 ],
 "lucindawilliams|carwheelsonagravelroad": [
 "RS500 #98",
-"Paste 300 #61"
+"Paste 300 #61",
+"RS Country #6"
 ],
 "theband|musicfrombigpink": [
 "RS500 #100",
@@ -711,6 +717,7 @@
 "raycharles|modernsoundsincountryandwesternmusic": [
 "RS500 #127",
 "Paste 300 #64",
+"RS Country #4",
 "Pitchfork 60s #84"
 ],
 "queen|anightattheopera": [
@@ -727,6 +734,9 @@
 "NME 500 #168",
 "Apple 100 #67",
 "Pitchfork 90s #48"
+],
+"hankwilliams|40greatesthits": [
+"RS500 #132"
 ],
 "jonimitchell|hejira": [
 "RS500 #133",
@@ -751,13 +761,20 @@
 "Paste 300 #17",
 "Pitchfork 70s #17"
 ],
+"adele|21": [
+"RS500 #137",
+"RS 21e #17",
+"Apple 100 #15",
+"Ventes #17"
+],
 "blacksabbath|paranoid": [
 "RS500 #139",
 "Paste 300 #79",
 "RS Metal #1"
 ],
 "bobmarleyandthewailers|catchafire": [
-"RS500 #140"
+"RS500 #140",
+"MOJO Reggae #1"
 ],
 "pixies|doolittle": [
 "RS500 #141",
@@ -812,7 +829,8 @@
 ],
 "johnprine|johnprine": [
 "RS500 #149",
-"Paste 300 #181"
+"Paste 300 #181",
+"RS Country #22"
 ],
 "brucespringsteen|nebraska": [
 "RS500 #150",
@@ -880,6 +898,7 @@
 "RS500 #164",
 "Paste 300 #50",
 "NME 500 #164",
+"RS Country #11",
 "Pitchfork 60s #58"
 ],
 "rem|murmur": [
@@ -890,7 +909,8 @@
 ],
 "depechemode|violator": [
 "RS500 #167",
-"NME 500 #444"
+"NME 500 #444",
+"Thump 99 #11"
 ],
 "steelydan|cantbuyathrill": [
 "RS500 #168"
@@ -1009,6 +1029,7 @@
 "RS 21e #51",
 "Paste 300 #279",
 "Apple 100 #100",
+"Thump 99 #8",
 "Pitchfork 10s #8"
 ],
 "theb52s|theb52s": [
@@ -1119,7 +1140,8 @@
 "NME 500 #241"
 ],
 "thechicks|fly": [
-"RS500 #224"
+"RS500 #224",
+"RS Country #5"
 ],
 "wilco|yankeehotelfoxtrot": [
 "RS500 #225",
@@ -1150,6 +1172,7 @@
 ],
 "johncoltrane|giantsteps": [
 "RS500 #232",
+"Jazzwise 100 #11",
 "Pitchfork 60s #36"
 ],
 "toriamos|littleearthquakes": [
@@ -1166,16 +1189,19 @@
 "Pitchfork 00s #3",
 "Paste 300 #126",
 "NME 500 #76",
-"Apple 100 #23"
+"Apple 100 #23",
+"Thump 99 #1"
 ],
 "willienelson|redheadedstranger": [
 "RS500 #237",
-"Paste 300 #117"
+"Paste 300 #117",
+"RS Country #3"
 ],
 "kraftwerk|transeuropeexpress": [
 "RS500 #238",
 "NME 500 #81",
 "Apple 100 #71",
+"Thump 99 #17",
 "Pitchfork 70s #6"
 ],
 "boogiedownproductions|criminalminded": [
@@ -1244,6 +1270,7 @@
 "herbiehancock|headhunters": [
 "RS500 #254",
 "Paste 300 #130",
+"Jazzwise 100 #17",
 "Pitchfork 70s #68"
 ],
 "tracychapman|tracychapman": [
@@ -1252,7 +1279,8 @@
 ],
 "dollyparton|coatofmanycolors": [
 "RS500 #257",
-"Paste 300 #267"
+"Paste 300 #267",
+"RS Country #1"
 ],
 "janisjoplin|pearl": [
 "RS500 #259"
@@ -1268,6 +1296,7 @@
 "neworder|powercorruptionandlies": [
 "RS500 #262",
 "NME 500 #216",
+"Thump 99 #31",
 "Pitchfork 80s #19"
 ],
 "pinkfloyd|wishyouwerehere": [
@@ -1292,6 +1321,7 @@
 "RS 21e #40",
 "Paste 300 #177",
 "Apple 100 #85",
+"RS Country #30",
 "Pitchfork 10s #23"
 ],
 "maryjblige|whatsthe411": [
@@ -1340,7 +1370,8 @@
 ],
 "donnasummer|badgirls": [
 "RS500 #283",
-"Paste 300 #98"
+"Paste 300 #98",
+"Thump 99 #16"
 ],
 "bigstar|thirdsisterlovers": [
 "RS500 #285",
@@ -1399,7 +1430,8 @@
 ],
 "shaniatwain|comeonover": [
 "RS500 #300",
-"Ventes #7"
+"Ventes #7",
+"RS Country #8"
 ],
 "newyorkdolls|newyorkdolls": [
 "RS500 #301",
@@ -1487,6 +1519,10 @@
 "RS Hip-hop #92",
 "Pitchfork 90s #7"
 ],
+"burnaboy|africangiant": [
+"RS500 #330",
+"RS 21e #120"
+],
 "madonna|likeaprayer": [
 "RS500 #331",
 "Paste 300 #71",
@@ -1501,7 +1537,8 @@
 "RS500 #333"
 ],
 "santana|abraxas": [
-"RS500 #334"
+"RS500 #334",
+"RS Latin 50 #11"
 ],
 "roxymusic|avalon": [
 "RS500 #336",
@@ -1529,7 +1566,8 @@
 "Pitchfork 90s #18"
 ],
 "tootsandthemaytals|funkykingston": [
-"RS500 #344"
+"RS500 #344",
+"MOJO Reggae #6"
 ],
 "arcticmonkeys|am": [
 "RS500 #346",
@@ -1549,7 +1587,8 @@
 "RS500 #348",
 "RS 2000s #64",
 "RS 21e #114",
-"Paste 300 #160"
+"Paste 300 #160",
+"RS Country #52"
 ],
 "mc5|kickoutthejams": [
 "RS500 #349",
@@ -1678,7 +1717,8 @@
 ],
 "charlesmingus|mingusahum": [
 "RS500 #380",
-"NME 500 #303"
+"NME 500 #303",
+"Jazzwise 100 #7"
 ],
 "lynyrdskynyrd|pronouncedlehnerdskinnerd": [
 "RS500 #381"
@@ -1776,6 +1816,12 @@
 "RS500 #404",
 "Pitchfork 80s #149"
 ],
+"magneticfields|69lovesongs": [
+"RS500 #406",
+"Paste 300 #216",
+"NME 500 #210",
+"Pitchfork 90s #37"
+],
 "motorhead|aceofspades": [
 "RS500 #408",
 "Pitchfork 80s #71"
@@ -1802,7 +1848,8 @@
 ],
 "ornettecoleman|theshapeofjazztocome": [
 "RS500 #417",
-"Paste 300 #231"
+"Paste 300 #231",
+"Jazzwise 100 #3"
 ],
 "direstraits|brothersinarms": [
 "RS500 #418",
@@ -1879,6 +1926,7 @@
 "petshopboys|actually": [
 "RS500 #435",
 "NME 500 #491",
+"Thump 99 #33",
 "Pitchfork 80s #126"
 ],
 "2pac|alleyezonme": [
@@ -1895,7 +1943,8 @@
 "RS500 #439"
 ],
 "lorettalynn|coalminersdaughter": [
-"RS500 #440"
+"RS500 #440",
+"RS Country #17"
 ],
 "britneyspears|blackout": [
 "RS500 #441",
@@ -1940,7 +1989,8 @@
 "jasonisbell|southeastern": [
 "RS500 #458",
 "RS 21e #79",
-"Paste 300 #154"
+"Paste 300 #154",
+"RS Country #74"
 ],
 "lorde|melodrama": [
 "RS500 #460",
@@ -1957,6 +2007,7 @@
 ],
 "theflyingburritobrothers|thegildedpalaceofsin": [
 "RS500 #462",
+"RS Country #92",
 "Pitchfork 60s #132"
 ],
 "theisleybrothers|33": [
@@ -2006,6 +2057,7 @@
 ],
 "mirandalambert|theweightofthesewings": [
 "RS500 #480",
+"RS Country #13",
 "Pitchfork 10s #189"
 ],
 "belleandsebastian|ifyourefeelingsinister": [
@@ -2076,7 +2128,8 @@
 "RS 21e #59",
 "Pitchfork 00s #22",
 "NME 500 #184",
-"RS Hip-hop #83"
+"RS Hip-hop #83",
+"Thump 99 #38"
 ],
 "beck|seachange": [
 "RS 2000s #17",
@@ -2121,7 +2174,8 @@
 "thekillers|hotfuss": [
 "RS 2000s #43",
 "RS 21e #42",
-"NME 500 #495"
+"NME 500 #495",
+"Thump 99 #87"
 ],
 "systemofadown|toxicity": [
 "RS 2000s #44",
@@ -2214,7 +2268,7 @@
 "RS 2000s #75",
 "NME 500 #223"
 ],
-"sigurros|": [
+"sigurros|()": [
 "RS 2000s #76",
 "Pitchfork 00s #135"
 ],
@@ -2273,6 +2327,7 @@
 "RS 21e #20",
 "Paste 300 #240",
 "Apple 100 #89",
+"Thump 99 #47",
 "Pitchfork 10s #151"
 ],
 "badbunny|yhlqmdlg": [
@@ -2286,6 +2341,7 @@
 ],
 "sturgillsimpson|metamodernsoundsincountrymusic": [
 "RS 21e #43",
+"RS Country #25",
 "Pitchfork 10s #162"
 ],
 "mirandalambert|platinum": [
@@ -2310,6 +2366,10 @@
 "nickiminaj|pinkfriday": [
 "RS 21e #73",
 "RS Hip-hop #31"
+],
+"adele|25": [
+"RS 21e #77",
+"Ventes #53"
 ],
 "rosalia|motomami": [
 "RS 21e #78"
@@ -2354,10 +2414,12 @@
 "RS 21e #100",
 "Pitchfork 00s #41",
 "Paste 300 #250",
-"Apple 100 #94"
+"Apple 100 #94",
+"Thump 99 #61"
 ],
 "chrisstapleton|traveller": [
-"RS 21e #103"
+"RS 21e #103",
+"RS Country #34"
 ],
 "deftones|whitepony": [
 "RS 21e #107",
@@ -2380,9 +2442,6 @@
 "RS 21e #119",
 "Apple 100 #96"
 ],
-"burnaboy|africangiant": [
-"RS 21e #120"
-],
 "chiefkeef|finallyrich": [
 "RS 21e #124",
 "RS Hip-hop #32",
@@ -2400,6 +2459,7 @@
 ],
 "disclosure|settle": [
 "RS 21e #131",
+"Thump 99 #7",
 "Pitchfork 10s #105"
 ],
 "bts|mapofthesoul7": [
@@ -2416,7 +2476,8 @@
 "RS Hip-hop #54"
 ],
 "juanes|undianormal": [
-"RS 21e #140"
+"RS 21e #140",
+"RS Latin 50 #42"
 ],
 "asake|mrmoneywiththevibe": [
 "RS 21e #142"
@@ -2433,7 +2494,8 @@
 "RS 21e #150"
 ],
 "natalialafourcade|hastalaraiz": [
-"RS 21e #154"
+"RS 21e #154",
+"RS Latin 50 #15"
 ],
 "billieeilish|happierthanever": [
 "RS 21e #155"
@@ -2471,7 +2533,8 @@
 ],
 "fourtet|rounds": [
 "RS 21e #173",
-"Pitchfork 00s #123"
+"Pitchfork 00s #123",
+"Pitchfork IDM #6"
 ],
 "aaliyah|aaliyah": [
 "RS 21e #174"
@@ -2614,13 +2677,15 @@
 "Pitchfork 00s #15"
 ],
 "fennesz|endlesssummer": [
-"Pitchfork 00s #26"
+"Pitchfork 00s #26",
+"Pitchfork Ambient #22"
 ],
 "animalcollective|sungtongs": [
 "Pitchfork 00s #27"
 ],
 "boardsofcanada|geogaddi": [
-"Pitchfork 00s #30"
+"Pitchfork 00s #30",
+"Pitchfork IDM #5"
 ],
 "spoon|gagagagaga": [
 "Pitchfork 00s #35"
@@ -2652,7 +2717,8 @@
 "Pitchfork 00s #56"
 ],
 "therapture|echoes": [
-"Pitchfork 00s #57"
+"Pitchfork 00s #57",
+"Thump 99 #69"
 ],
 "ofmontreal|hissingfaunaareyouthedestroyer": [
 "Pitchfork 00s #63"
@@ -2676,7 +2742,8 @@
 "RS Hip-hop #131"
 ],
 "gas|pop": [
-"Pitchfork 00s #85"
+"Pitchfork 00s #85",
+"Pitchfork Ambient #11"
 ],
 "grizzlybear|yellowhouse": [
 "Pitchfork 00s #95"
@@ -2688,8 +2755,9 @@
 "Pitchfork 00s #105",
 "NME 500 #436"
 ],
-"justice|": [
-"Pitchfork 00s #107"
+"justice|†": [
+"Pitchfork 00s #107",
+"Thump 99 #14"
 ],
 "thenational|boxer": [
 "Pitchfork 00s #110",
@@ -2699,7 +2767,8 @@
 "Pitchfork 00s #112"
 ],
 "lcdsoundsystem|lcdsoundsystem": [
-"Pitchfork 00s #113"
+"Pitchfork 00s #113",
+"Thump 99 #27"
 ],
 "low|thingswelostinthefire": [
 "Pitchfork 00s #117"
@@ -2736,7 +2805,8 @@
 "Pitchfork 00s #157"
 ],
 "ricardovillalobos|alcachofa": [
-"Pitchfork 00s #165"
+"Pitchfork 00s #165",
+"Thump 99 #48"
 ],
 "matthewherbert|bodilyfunctions": [
 "Pitchfork 00s #173"
@@ -2749,7 +2819,8 @@
 ],
 "starsofthelid|thetiredsoundsofstarsofthelid": [
 "Pitchfork 00s #187",
-"Paste 300 #264"
+"Paste 300 #264",
+"Pitchfork Ambient #6"
 ],
 "air|talkiewalkie": [
 "Pitchfork 00s #191"
@@ -2764,7 +2835,9 @@
 "Paste 300 #7"
 ],
 "miltonnascimento|clubedaesquina": [
-"Paste 300 #9"
+"Paste 300 #9",
+"RS Brasil #7",
+"RS Latin 50 #4"
 ],
 "thereplacements|tim": [
 "Paste 300 #41",
@@ -2786,14 +2859,17 @@
 "Pitchfork 80s #67"
 ],
 "novosbaianos|acabouchorare": [
-"Paste 300 #51"
+"Paste 300 #51",
+"RS Brasil #1"
 ],
 "pharoahsanders|karma": [
 "Paste 300 #57",
+"Jazzwise 100 #53",
 "Pitchfork 60s #53"
 ],
 "charlesmingus|theblacksaintandthesinnerlady": [
 "Paste 300 #78",
+"Jazzwise 100 #37",
 "Pitchfork 60s #17"
 ],
 "alicecoltrane|journeyinsatchidananda": [
@@ -2816,7 +2892,8 @@
 "Paste 300 #93"
 ],
 "aphextwin|selectedambientworksvolumeii": [
-"Paste 300 #95"
+"Paste 300 #95",
+"Pitchfork Ambient #2"
 ],
 "death|symbolic": [
 "Paste 300 #97"
@@ -2841,6 +2918,7 @@
 ],
 "ericdolphy|outtolunch": [
 "Paste 300 #141",
+"Jazzwise 100 #12",
 "Pitchfork 60s #15"
 ],
 "boris|pink": [
@@ -2849,13 +2927,15 @@
 "boardsofcanada|musichastherighttochildren": [
 "Paste 300 #148",
 "NME 500 #181",
+"Pitchfork IDM #2",
 "Pitchfork 90s #35"
 ],
 "slowdive|souvlaki": [
 "Paste 300 #152"
 ],
 "waylonjennings|dreamingmydreams": [
-"Paste 300 #158"
+"Paste 300 #158",
+"RS Country #2"
 ],
 "talkingheads|fearofmusic": [
 "Paste 300 #169",
@@ -2922,11 +3002,6 @@
 "NME 500 #211",
 "Pitchfork 80s #64"
 ],
-"magneticfields|69lovesongs": [
-"Paste 300 #216",
-"NME 500 #210",
-"Pitchfork 90s #37"
-],
 "thesupremes|wheredidourlovego": [
 "Paste 300 #221",
 "Pitchfork 60s #22"
@@ -2949,7 +3024,8 @@
 "Pitchfork 60s #49"
 ],
 "georgejones|iamwhatiam": [
-"Paste 300 #253"
+"Paste 300 #253",
+"RS Country #14"
 ],
 "nico|themarbleindex": [
 "Paste 300 #254"
@@ -3007,6 +3083,7 @@
 ],
 "terryriley|arainbowincurvedair": [
 "Paste 300 #297",
+"Pitchfork Ambient #4",
 "Pitchfork 60s #109"
 ],
 "modestmouse|thelonesomecrowdedwest": [
@@ -3027,7 +3104,8 @@
 "NME 500 #44"
 ],
 "bjork|debut": [
-"NME 500 #46"
+"NME 500 #46",
+"Thump 99 #55"
 ],
 "suede|suede": [
 "NME 500 #78"
@@ -3067,7 +3145,8 @@
 "NME 500 #119"
 ],
 "aphextwin|selectedambientworks8592": [
-"NME 500 #121"
+"NME 500 #121",
+"Pitchfork IDM #1"
 ],
 "neworder|technique": [
 "NME 500 #122",
@@ -3167,7 +3246,8 @@
 "NME 500 #238"
 ],
 "theprodigy|thefatoftheland": [
-"NME 500 #249"
+"NME 500 #249",
+"Thump 99 #25"
 ],
 "grimes|visions": [
 "NME 500 #252",
@@ -3231,6 +3311,7 @@
 ],
 "daftpunk|homework": [
 "NME 500 #302",
+"Thump 99 #20",
 "Pitchfork 90s #65"
 ],
 "theorb|uforb": [
@@ -3264,6 +3345,7 @@
 ],
 "lcdsoundsystem|thisishappening": [
 "NME 500 #322",
+"Thump 99 #66",
 "Pitchfork 10s #52"
 ],
 "queensofthestoneage|likeclockwork": [
@@ -3363,7 +3445,8 @@
 "NME 500 #413"
 ],
 "thechemicalbrothers|digyourownhole": [
-"NME 500 #414"
+"NME 500 #414",
+"Thump 99 #6"
 ],
 "chetbaker|chetbakersings": [
 "NME 500 #415"
@@ -3394,7 +3477,8 @@
 "NME 500 #435"
 ],
 "abba|arrival": [
-"NME 500 #441"
+"NME 500 #441",
+"Thump 99 #65"
 ],
 "thebreeders|pod": [
 "NME 500 #463",
@@ -3418,10 +3502,6 @@
 ],
 "belly|star": [
 "NME 500 #499"
-],
-"adele|21": [
-"Apple 100 #15",
-"Ventes #17"
 ],
 "georgemichael|listenwithoutprejudicevol1": [
 "Apple 100 #91"
@@ -3877,9 +3957,6 @@
 "backstreetboys|millennium": [
 "Ventes #52"
 ],
-"adele|25": [
-"Ventes #53"
-],
 "spicegirls|spice": [
 "Ventes #54"
 ],
@@ -4177,11 +4254,945 @@
 "antonellovenditti|sottoilsegnodeipesci": [
 "RS Italia #100"
 ],
-"ninasimone|pastelblues": [
-"Pitchfork 60s #21"
+"chrisye|badaipastiberlalu": [
+"RS Indonesia #1"
+],
+"koesplus|dhegdhegplas": [
+"RS Indonesia #4"
+],
+"slank|suitsuithehe": [
+"RS Indonesia #5"
+],
+"koesbersaudara|tothesocalledtheguilties": [
+"RS Indonesia #6"
+],
+"riendjamain|apiasmara": [
+"RS Indonesia #7"
+],
+"swamiid|swami": [
+"RS Indonesia #8"
+],
+"pasband|4throughthesap": [
+"RS Indonesia #9"
+],
+"harryroesli|kenarok": [
+"RS Indonesia #10"
+],
+"rhomairama|begadang": [
+"RS Indonesia #11"
+],
+"yockiesoerjoprajogo|musiksayaadalahsaya": [
+"RS Indonesia #13"
+],
+"roxx|roxx": [
+"RS Indonesia #15"
+],
+"puresaturday|puresaturday": [
+"RS Indonesia #16"
+],
+"farizrm|sakura": [
+"RS Indonesia #17"
+],
+"orkesgumarang|lagugumarangjangterkenal": [
+"RS Indonesia #18"
+],
+"triobimbo|triobimbo1971": [
+"RS Indonesia #19"
+],
+"darapuspita|jangpertama": [
+"RS Indonesia #20"
+],
+"koesplus|koesplusvolume2": [
+"RS Indonesia #21"
+],
+"naif|naif": [
+"RS Indonesia #22"
+],
+"ebietgade|camelliai": [
+"RS Indonesia #23"
+],
+"vinapanduwinata|citraceria": [
+"RS Indonesia #24"
+],
+"benyaminsueb|sidjampang": [
+"RS Indonesia #25"
+],
+"dewa19|terbaikterbaik": [
+"RS Indonesia #26"
+],
+"iwanfals|sarjanamuda": [
+"RS Indonesia #27"
+],
+"gombloh|kebyarkebyar": [
+"RS Indonesia #28"
+],
+"klaproject|kedua": [
+"RS Indonesia #29"
+],
+"nickyastria|tangantangansetan": [
+"RS Indonesia #31"
+],
+"saifulbahri|semalamdimalaya": [
+"RS Indonesia #32"
+],
+"sheilaon7|sheilaon7": [
+"RS Indonesia #33"
+],
+"harryroesli|philosophygang": [
+"RS Indonesia #34"
+],
+"transs|hotelsanvicente": [
+"RS Indonesia #35"
+],
+"giantstep|giantonthemove": [
+"RS Indonesia #36"
+],
+"soreid|centralismo": [
+"RS Indonesia #40"
+],
+"indralesmana|reborn": [
+"RS Indonesia #41"
+],
+"leokristi|nyanyianfajar": [
+"RS Indonesia #42"
+],
+"godbless|godbless": [
+"RS Indonesia #43"
+],
+"keenannasution|dibatasanganangan": [
+"RS Indonesia #44"
+],
+"gigiid|dunia": [
+"RS Indonesia #46"
+],
+"chrisye|sabdaalam": [
+"RS Indonesia #51"
+],
+"titiekpuspa|doaibu": [
+"RS Indonesia #52"
+],
+"padiid|sesuatuyangtertunda": [
+"RS Indonesia #55"
+],
+"slank|kampungan": [
+"RS Indonesia #56"
+],
+"mocca|mydiary": [
+"RS Indonesia #59"
+],
+"krakatau|krakatau": [
+"RS Indonesia #60"
+],
+"koil|megaloblast": [
+"RS Indonesia #61"
+],
+"kantatatakwa|kantatatakwa": [
+"RS Indonesia #64"
+],
+"netral|netral": [
+"RS Indonesia #65"
+],
+"iwanfals|matadewa": [
+"RS Indonesia #67"
+],
+"godbless|semuthitam": [
+"RS Indonesia #68"
+],
+"naif|titikcerah": [
+"RS Indonesia #72"
+],
+"whiteshoesandthecouplescompany|whiteshoesandthecouplescompany": [
+"RS Indonesia #84"
+],
+"sharkmove|ghedechokras": [
+"RS Indonesia #94"
+],
+"theupstairs|matraman": [
+"RS Indonesia #105"
+],
+"burgerkill|beyondcomaanddespair": [
+"RS Indonesia #113"
+],
+"iwak|kuinginkembali": [
+"RS Indonesia #117"
+],
+"seringai|highoctanerock": [
+"RS Indonesia #122"
+],
+"homicide|thanekrophonedayz": [
+"RS Indonesia #124"
+],
+"shaggydog|kembaliberdansa": [
+"RS Indonesia #137"
+],
+"supermanisdead|kutarockcity": [
+"RS Indonesia #149"
+],
+"chicobuarque|construcao": [
+"RS Brasil #3"
+],
+"joaogilberto|chegadesaudade": [
+"RS Brasil #4"
+],
+"secosandmolhados|secosandmolhados": [
+"RS Brasil #5"
+],
+"jorgeben|atabuadeesmeralda": [
+"RS Brasil #6"
+],
+"cartola|cartola": [
+"RS Brasil #8",
+"RS Brasil #52"
+],
+"osmutantes|osmutantes": [
+"RS Brasil #9",
+"RS Latin 50 #6",
+"Pitchfork 60s #51"
+],
+"caetanoveloso|transa": [
+"RS Brasil #10"
+],
+"elisregina|elisandtom": [
+"RS Brasil #11"
+],
+"raulseixas|krighabandolo": [
+"RS Brasil #12",
+"RS Latin 50 #43"
+],
+"chicoscienceandnacaozumbi|dalamaaocaos": [
+"RS Brasil #13"
+],
+"racionaismcs|sobrevivendonoinferno": [
+"RS Brasil #14"
+],
+"ritalee|frutoproibido": [
+"RS Brasil #16",
+"RS Latin 50 #41"
+],
+"timmaia|racionalvol1": [
+"RS Brasil #17"
+],
+"titas|cabecadinossauro": [
+"RS Brasil #19"
+],
+"galcosta|fatalgalatodovapor": [
+"RS Brasil #20"
+],
+"legiaourbana|dois": [
+"RS Brasil #21"
+],
+"osmutantes|adivinacomediaouandomeiodesligado": [
+"RS Brasil #22"
+],
+"moacirsantos|coisas": [
+"RS Brasil #23"
+],
+"robertocarlos|robertocarlosemritmodeaventura": [
+"RS Brasil #24",
+"RS Latin 50 #19"
+],
+"timmaia|timmaia": [
+"RS Brasil #25",
+"RS Brasil #75"
+],
+"gilbertogil|expresso2222": [
+"RS Brasil #26"
+],
+"ultrajearigor|nosvamosinvadirsuapraia": [
+"RS Brasil #27"
+],
+"robertocarlos|robertocarlos": [
+"RS Brasil #28"
+],
+"badenpowell|osafrosambas": [
+"RS Brasil #29"
+],
+"erasmocarlos|carloserasmo": [
+"RS Brasil #31"
+],
+"luizmelodia|perolanegra": [
+"RS Brasil #32"
+],
+"dorivalcaymmi|caymmieseuviolao": [
+"RS Brasil #33"
+],
+"arnaldobaptista|loki": [
+"RS Brasil #34"
+],
+"tomze|estudandoosamba": [
+"RS Brasil #35"
+],
+"elisregina|falsobrilhante": [
+"RS Brasil #36"
+],
+"caetanoveloso|caetanoveloso": [
+"RS Brasil #37",
+"Pitchfork 60s #79"
+],
+"bandablackrio|mariafumaca": [
+"RS Brasil #38"
+],
+"osparalamasdosucesso|selvagem": [
+"RS Brasil #39",
+"RS Latin 50 #34"
+],
+"legiaourbana|legiaourbana": [
+"RS Brasil #40"
+],
+"chicobuarque|meuscarosamigos": [
+"RS Brasil #41"
+],
+"loshermanos|blocodoeusozinho": [
+"RS Brasil #42"
+],
+"gilbertogil|refazenda": [
+"RS Brasil #43"
+],
+"osmutantes|mutantes": [
+"RS Brasil #44"
+],
+"raimundos|raimundos": [
+"RS Brasil #45"
+],
+"joaogilberto|joaogilberto": [
+"RS Brasil #47"
+],
+"walterfranco|revolver": [
+"RS Brasil #50"
+],
+"arrigobarnabe|claracrocodilo": [
+"RS Brasil #51"
+],
+"raulseixas|novoaeon": [
+"RS Brasil #53"
+],
+"paulinhodaviola|nervosdeaco": [
+"RS Brasil #55"
+],
+"joaogilberto|oamorosorrisoeaflor": [
+"RS Brasil #56"
+],
+"sepultura|roots": [
+"RS Brasil #57"
+],
+"tomjobim|thecomposerofdesafinadoplays": [
+"RS Brasil #58"
+],
+"elizethcardoso|cancaodoamordemais": [
+"RS Brasil #59"
+],
+"jorgeben|forcabruta": [
+"RS Brasil #61"
+],
+"marisamonte|mm": [
+"RS Brasil #62"
+],
+"miltonnascimento|milagredospeixes": [
+"RS Brasil #63"
+],
+"nelsoncavaquinho|nelsoncavaquinho": [
+"RS Brasil #65"
+],
+"caetanoveloso|cinematranscendental": [
+"RS Brasil #66"
+],
+"jorgeben|africabrasil": [
+"RS Brasil #67"
+],
+"loshermanos|ventura": [
+"RS Brasil #68",
+"RS Latin 50 #29"
+],
+"mundolivresa|sambaesquemanoise": [
+"RS Brasil #69"
+],
+"stangetz|getzgilberto": [
+"RS Brasil #70",
+"Jazzwise 100 #30",
+"Pitchfork 60s #103"
+],
+"aracydealmeida|noelrosa": [
+"RS Brasil #71"
+],
+"angelaroro|angelaroro": [
+"RS Brasil #73"
+],
+"titas|oblesqblom": [
+"RS Brasil #74"
+],
+"joaodonato|abaddonato": [
+"RS Brasil #76"
+],
+"dorivalcaymmi|cancoespraieiras": [
+"RS Brasil #77"
+],
+"gilbertogil|gilbertogil": [
+"RS Brasil #78",
+"Pitchfork 60s #99"
+],
+"mariabethania|alibi": [
+"RS Brasil #79"
+],
+"galcosta|galcosta": [
+"RS Brasil #80",
+"Pitchfork 60s #92"
+],
+"ira|psicoacustica": [
+"RS Brasil #81"
+],
+"robertocarlos|oinimitavel": [
+"RS Brasil #82"
+],
+"tomjobim|matitapere": [
+"RS Brasil #83"
+],
+"itamarassumpcao|beleleuleleueu": [
+"RS Brasil #86"
+],
+"marisamonte|verdeanilamarelocorderosaecarvao": [
+"RS Brasil #87"
+],
+"racionaismcs|nadacomoumdiaaposooutrodia": [
+"RS Brasil #88"
+],
+"mundolivresa|carnavalnaobra": [
+"RS Brasil #89"
+],
+"joaodonato|quemequem": [
+"RS Brasil #90"
+],
+"tomjobim|wave": [
+"RS Brasil #92"
+],
+"orappa|ladobladoa": [
+"RS Brasil #93"
+],
+"ira|vivendoenaoaprendendo": [
+"RS Brasil #94"
+],
+"elisregina|elis": [
+"RS Brasil #98"
+],
+"rpm|revolucoesporminuto": [
+"RS Brasil #99"
+],
+"cafetacvba|re": [
+"RS Latin 50 #1"
+],
+"gustavocerati|bocanada": [
+"RS Latin 50 #2"
+],
+"aterciopelados|lapipadelapaz": [
+"RS Latin 50 #3"
+],
+"losfabulososcadillacs|fabulososcalavera": [
+"RS Latin 50 #5"
+],
+"babasonicos|jessico": [
+"RS Latin 50 #7"
+],
+"malditavecindad|elcirco": [
+"RS Latin 50 #8"
+],
+"charlygarcia|clicsmodernos": [
+"RS Latin 50 #9"
+],
+"caifanes|elsilencio": [
+"RS Latin 50 #12"
+],
+"sodastereo|cancionanimal": [
+"RS Latin 50 #16"
+],
+"sumo|llegandolosmonos": [
+"RS Latin 50 #18"
+],
+"moris|treintaminutosdevida": [
+"RS Latin 50 #20"
+],
+"fitopaez|elamordespuesdelamor": [
+"RS Latin 50 #22"
+],
+"molotov|dondejugaranlasninas": [
+"RS Latin 50 #25"
+],
+"eduardomateo|mateosolobienselame": [
+"RS Latin 50 #31"
+],
+"lostres|fome": [
+"RS Latin 50 #32"
+],
+"elgransilencio|chuntarosradiopoder": [
+"RS Latin 50 #37"
+],
+"zoe|memorexcommanderyelcorazonatomicodelavialactea": [
+"RS Latin 50 #40"
+],
+"losbunkers|vidadeperros": [
+"RS Latin 50 #45"
+],
+"losshakers|laconferenciasecretadeltotosbar": [
+"RS Latin 50 #50"
+],
+"taylorswift|fearless": [
+"RS Country #10"
+],
+"patsycline|showcase": [
+"RS Country #15"
+],
+"kriskristofferson|kristofferson": [
+"RS Country #21"
+],
+"thecarterfamily|canthecirclebeunbroken": [
+"RS Country #23"
+],
+"guyclark|oldno1": [
+"RS Country #24"
+],
+"waylonjennings|honkytonkheroes": [
+"RS Country #28"
+],
+"hankwilliams|moanintheblues": [
+"RS Country #29"
+],
+"emmylouharris|piecesofthesky": [
+"RS Country #33"
+],
+"willienelson|stardust": [
+"RS Country #39"
+],
+"garthbrooks|nofences": [
+"RS Country #41"
+],
+"charlierich|behindcloseddoors": [
+"RS Country #45"
+],
+"dollyparton|trio": [
+"RS Country #47"
+],
+"tammywynette|divorce": [
+"RS Country #49",
+"Pitchfork 60s #126"
+],
+"steveearle|guitartown": [
+"RS Country #53"
+],
+"rogermiller|rogerandout": [
+"RS Country #55"
+],
+"rebamcentire|rumorhasit": [
+"RS Country #57"
+],
+"merlehaggard|mamatried": [
+"RS Country #59",
+"Pitchfork 60s #157"
+],
+"bobbiegentry|odetobilliejoe": [
+"RS Country #60"
+],
+"buckowensandhisbuckaroos|carnegiehallconcert": [
+"RS Country #63"
+],
+"flattandscruggs|foggymountainjamboree": [
+"RS Country #65"
+],
+"jerryjeffwalker|vivaterlingua": [
+"RS Country #68"
+],
+"margoprice|midwestfarmersdaughter": [
+"RS Country #81"
+],
+"freddyfender|beforethenextteardropfalls": [
+"RS Country #83"
+],
+"jessicolter|imjessicolter": [
+"RS Country #84"
+],
+"theflatlanders|morealegendthanaband": [
+"RS Country #97"
+],
+"kittywells|countryhitparade": [
+"RS Country #99"
+],
+"billevanstrio|sundayatthevillagevanguard": [
+"Jazzwise 100 #4",
+"Pitchfork 60s #59"
+],
+"sonnyrollins|saxophonecolossus": [
+"Jazzwise 100 #5"
+],
+"theloniousmonk|brilliantcorners": [
+"Jazzwise 100 #6"
+],
+"keithjarrett|thekolnconcert": [
+"Jazzwise 100 #10"
+],
+"mahavishnuorchestra|theinnermountingflame": [
+"Jazzwise 100 #15"
 ],
 "albertayler|spiritualunity": [
+"Jazzwise 100 #16",
 "Pitchfork 60s #30"
+],
+"davebrubeckquartet|timeout": [
+"Jazzwise 100 #18"
+],
+"ornettecoleman|freejazzacollectiveimprovisation": [
+"Jazzwise 100 #19",
+"Pitchfork 60s #106"
+],
+"weatherreport|heavyweather": [
+"Jazzwise 100 #20"
+],
+"franksinatra|songsforswinginlovers": [
+"Jazzwise 100 #23"
+],
+"wesmontgomery|theincrediblejazzguitarofwesmontgomery": [
+"Jazzwise 100 #24"
+],
+"modernjazzquartet|fontessa": [
+"Jazzwise 100 #25"
+],
+"budpowell|thegeniusofbudpowell": [
+"Jazzwise 100 #26"
+],
+"artblakeyandthejazzmessengers|moanin": [
+"Jazzwise 100 #28"
+],
+"herbiehancock|maidenvoyage": [
+"Jazzwise 100 #29",
+"Pitchfork 60s #82"
+],
+"patmetheny|brightsizelife": [
+"Jazzwise 100 #31"
+],
+"dukeellington|ellingtonatnewport": [
+"Jazzwise 100 #35"
+],
+"ellafitzgerald|ellafitzgeraldsingsthecoleportersongbook": [
+"Jazzwise 100 #36"
+],
+"cannonballadderley|somethinelse": [
+"Jazzwise 100 #38"
+],
+"thetonywilliamslifetime|emergency": [
+"Jazzwise 100 #39"
+],
+"stangetz|focus": [
+"Jazzwise 100 #42"
+],
+"milesdavis|sketchesofspain": [
+"Jazzwise 100 #43",
+"Pitchfork 60s #43"
+],
+"georgerussell|jazzworkshop": [
+"Jazzwise 100 #44"
+],
+"andrewhill|pointofdeparture": [
+"Jazzwise 100 #46",
+"Pitchfork 60s #198"
+],
+"sonnyrollins|thebridge": [
+"Jazzwise 100 #47",
+"Pitchfork 60s #165"
+],
+"horacesilver|songformyfather": [
+"Jazzwise 100 #57"
+],
+"peterbrotzmann|machinegun": [
+"Jazzwise 100 #60",
+"Pitchfork 60s #168"
+],
+"countbasie|theatomicmrbasie": [
+"Jazzwise 100 #62"
+],
+"gerrymulligan|gerrymulliganquartet": [
+"Jazzwise 100 #65"
+],
+"abdullahibrahim|africanmarketplace": [
+"Jazzwise 100 #70"
+],
+"wayneshorter|speaknoevil": [
+"Jazzwise 100 #71"
+],
+"bettycarter|theaudiencewithbettycarter": [
+"Jazzwise 100 #78"
+],
+"anthonybraxton|foralto": [
+"Jazzwise 100 #84"
+],
+"krzysztofkomeda|astigmatic": [
+"Jazzwise 100 #85"
+],
+"charliehaden|liberationmusicorchestra": [
+"Jazzwise 100 #90"
+],
+"sarahvaughan|sarahvaughanwithcliffordbrown": [
+"Jazzwise 100 #92"
+],
+"janjohansson|jazzpasvenska": [
+"Jazzwise 100 #93"
+],
+"cassandrawilson|bluelighttildawn": [
+"Jazzwise 100 #94"
+],
+"tomaszstanko|soulofthings": [
+"Jazzwise 100 #97"
+],
+"theskatalites|skaboodaba": [
+"MOJO Reggae #4"
+],
+"thecongos|heartofthecongos": [
+"MOJO Reggae #5",
+"Pitchfork 70s #46"
+],
+"princebuster|fabulousgreatesthits": [
+"MOJO Reggae #9"
+],
+"maxromeo|warinababylon": [
+"MOJO Reggae #10"
+],
+"leescratchperry|superape": [
+"MOJO Reggae #12"
+],
+"burningspear|marcusgarvey": [
+"MOJO Reggae #15"
+],
+"culture|twosevensclash": [
+"MOJO Reggae #16"
+],
+"petertosh|legalizeit": [
+"MOJO Reggae #19"
+],
+"gregoryisaacs|nightnurse": [
+"MOJO Reggae #22"
+],
+"marciagriffiths|naturally": [
+"MOJO Reggae #25"
+],
+"blackuhuru|anthem": [
+"MOJO Reggae #28"
+],
+"augustuspablo|eastoftherivernile": [
+"MOJO Reggae #33"
+],
+"steelpulse|handsworthrevolution": [
+"MOJO Reggae #39"
+],
+"scientist|scientistmeetsthespaceinvaders": [
+"MOJO Reggae #40"
+],
+"yellowman|misteryellowman": [
+"MOJO Reggae #45",
+"Pitchfork 80s #170"
+],
+"bunnywailer|blackheartman": [
+"MOJO Reggae #46"
+],
+"theparagons|onthebeach": [
+"MOJO Reggae #49",
+"Pitchfork 60s #112"
+],
+"autechre|trirepetae": [
+"Pitchfork IDM #3"
+],
+"aphextwin|richarddjamesalbum": [
+"Pitchfork IDM #4",
+"Pitchfork 90s #40"
+],
+"drexciya|harnessedthestorm": [
+"Pitchfork IDM #11"
+],
+"flyinglotus|losangeles": [
+"Pitchfork IDM #14"
+],
+"autechre|amber": [
+"Pitchfork IDM #16"
+],
+"squarepusher|hardnormaldaddy": [
+"Pitchfork IDM #24"
+],
+"venetiansnares|rosszcsillagalattszuletett": [
+"Pitchfork IDM #25"
+],
+"ziq|lunaticharness": [
+"Pitchfork IDM #27"
+],
+"carlcraig|moresongsaboutfoodandrevolutionaryart": [
+"Pitchfork IDM #29"
+],
+"pole|1": [
+"Pitchfork IDM #34"
+],
+"jlin|darkenergy": [
+"Pitchfork IDM #35"
+],
+"plaid|notforthrees": [
+"Pitchfork IDM #36"
+],
+"jonhopkins|immunity": [
+"Pitchfork IDM #37"
+],
+"theblackdog|spanners": [
+"Pitchfork IDM #42"
+],
+"bola|soup": [
+"Pitchfork IDM #43"
+],
+"isolee|rest": [
+"Pitchfork IDM #46"
+],
+"miracalix|oneonone": [
+"Pitchfork IDM #47"
+],
+"brianeno|ambient1musicforairports": [
+"Pitchfork Ambient #1"
+],
+"paulineoliveros|deeplistening": [
+"Pitchfork Ambient #8",
+"Pitchfork 80s #164"
+],
+"timhecker|harmonyinultraviolet": [
+"Pitchfork Ambient #9"
+],
+"lauriespiegel|theexpandinguniverse": [
+"Pitchfork Ambient #12",
+"Pitchfork 80s #106"
+],
+"brianeno|apolloatmospheresandsoundtracks": [
+"Pitchfork Ambient #13",
+"Pitchfork 80s #95"
+],
+"thecaretaker|anemptyblissbeyondthisworld": [
+"Pitchfork Ambient #14"
+],
+"starsofthelid|andtheirrefinementofthedecline": [
+"Pitchfork Ambient #18"
+],
+"oneohtrixpointnever|replica": [
+"Pitchfork Ambient #20",
+"Pitchfork 10s #49"
+],
+"paulineoliveros|accordionandvoice": [
+"Pitchfork Ambient #28"
+],
+"laraaji|ambient3dayofradiance": [
+"Pitchfork Ambient #35"
+],
+"timhecker|virgins": [
+"Pitchfork Ambient #37"
+],
+"biosphere|substrata": [
+"Pitchfork Ambient #38"
+],
+"suzanneciani|buchlaconcerts1975": [
+"Pitchfork Ambient #39"
+],
+"maxrichter|sleep": [
+"Pitchfork Ambient #40"
+],
+"carlcraig|landcruising": [
+"Thump 99 #2"
+],
+"fatboyslim|youvecomealongwaybaby": [
+"Thump 99 #4"
+],
+"underworld|dubnobasswithmyheadman": [
+"Thump 99 #5"
+],
+"skrillex|scarymonstersandnicesprites": [
+"Thump 99 #12"
+],
+"plastikman|sheetone": [
+"Thump 99 #15"
+],
+"giorgiomoroder|fromheretoeternity": [
+"Thump 99 #19",
+"Pitchfork 70s #88"
+],
+"moby|everythingiswrong": [
+"Thump 99 #22"
+],
+"tiesto|justbe": [
+"Thump 99 #28"
+],
+"everythingbutthegirl|walkingwounded": [
+"Thump 99 #32"
+],
+"kylieminogue|fever": [
+"Thump 99 #34"
+],
+"goldie|timeless": [
+"Thump 99 #35"
+],
+"angeliquekidjo|logozo": [
+"Thump 99 #37"
+],
+"arminvanbuuren|imagine": [
+"Thump 99 #40"
+],
+"tiga|sexor": [
+"Thump 99 #42"
+],
+"skream|skream": [
+"Thump 99 #45"
+],
+"cutchemist|theaudienceslistening": [
+"Thump 99 #49"
+],
+"deadmau5|randomalbumtitle": [
+"Thump 99 #50"
+],
+"nero|welcomereality": [
+"Thump 99 #53"
+],
+"dizzeerascal|tonguencheek": [
+"Thump 99 #54"
+],
+"britneyspears|inthezone": [
+"Thump 99 #57"
+],
+"yelle|popup": [
+"Thump 99 #59"
+],
+"cassius|1999": [
+"Thump 99 #62"
+],
+"moby|play": [
+"Thump 99 #68"
+],
+"theoparrish|firstfloor": [
+"Thump 99 #72"
+],
+"manuelgottsching|e2e4": [
+"Thump 99 #74",
+"Pitchfork 80s #80"
+],
+"femikuti|shokishoki": [
+"Thump 99 #75"
+],
+"gwenstefani|loveangelmusicbaby": [
+"Thump 99 #76"
+],
+"fatboyslim|halfwaybetweenthegutterandthestars": [
+"Thump 99 #80"
+],
+"akufen|myway": [
+"Thump 99 #81"
+],
+"deadmau5|forlackofabettername": [
+"Thump 99 #88"
+],
+"majorlazer|gunsdontkillpeoplelazersdo": [
+"Thump 99 #89"
+],
+"drexciya|neptuneslair": [
+"Thump 99 #91"
+],
+"stromae|racinecarree": [
+"Thump 99 #99"
+],
+"ninasimone|pastelblues": [
+"Pitchfork 60s #21"
 ],
 "terryriley|inc": [
 "Pitchfork 60s #41"
@@ -4189,23 +5200,14 @@
 "nico|chelseagirl": [
 "Pitchfork 60s #42"
 ],
-"milesdavis|sketchesofspain": [
-"Pitchfork 60s #43"
-],
 "janebirkin|janebirkinsergegainsbourg": [
 "Pitchfork 60s #44"
-],
-"osmutantes|osmutantes": [
-"Pitchfork 60s #51"
 ],
 "karendalton|itssohardtotellwhosgoingtoloveyouthebest": [
 "Pitchfork 60s #52"
 ],
 "kingcrimson|inthecourtofthecrimsonking": [
 "Pitchfork 60s #56"
-],
-"billevanstrio|sundayatthevillagevanguard": [
-"Pitchfork 60s #59"
 ],
 "gratefuldead|livedead": [
 "Pitchfork 60s #60"
@@ -4234,12 +5236,6 @@
 "silverapples|silverapples": [
 "Pitchfork 60s #77"
 ],
-"caetanoveloso|caetanoveloso": [
-"Pitchfork 60s #79"
-],
-"herbiehancock|maidenvoyage": [
-"Pitchfork 60s #82"
-],
 "tammiterrell|united": [
 "Pitchfork 60s #86"
 ],
@@ -4252,35 +5248,20 @@
 "francoisehardy|touslesgarconsetlesfilles": [
 "Pitchfork 60s #90"
 ],
-"galcosta|galcosta": [
-"Pitchfork 60s #92"
-],
 "vandykeparks|songcycle": [
 "Pitchfork 60s #93"
 ],
 "howlinwolf|howlinwolf": [
 "Pitchfork 60s #96"
 ],
-"gilbertogil|gilbertogil": [
-"Pitchfork 60s #99"
-],
-"stangetz|getzgilberto": [
-"Pitchfork 60s #103"
-],
 "patsycline|sentimentallyyours": [
 "Pitchfork 60s #104"
-],
-"ornettecoleman|freejazzacollectiveimprovisation": [
-"Pitchfork 60s #106"
 ],
 "charlesmingus|mingusmingusmingusmingusmingus": [
 "Pitchfork 60s #108"
 ],
 "tomze|grandeliquidacao": [
 "Pitchfork 60s #111"
-],
-"theparagons|onthebeach": [
-"Pitchfork 60s #112"
 ],
 "thebeachboys|smileysmile": [
 "Pitchfork 60s #118"
@@ -4290,9 +5271,6 @@
 ],
 "desmonddekker|israelites": [
 "Pitchfork 60s #121"
-],
-"tammywynette|divorce": [
-"Pitchfork 60s #126"
 ],
 "themonks|blackmonktime": [
 "Pitchfork 60s #127"
@@ -4327,23 +5305,14 @@
 "ornettecoleman|atthegoldencirclestockholm": [
 "Pitchfork 60s #156"
 ],
-"merlehaggard|mamatried": [
-"Pitchfork 60s #157"
-],
 "raybarretto|acid": [
 "Pitchfork 60s #159"
 ],
 "philochs|iaintmarchinganymore": [
 "Pitchfork 60s #160"
 ],
-"sonnyrollins|thebridge": [
-"Pitchfork 60s #165"
-],
 "thebyrds|thenotoriousbyrdbrothers": [
 "Pitchfork 60s #166"
-],
-"peterbrotzmann|machinegun": [
-"Pitchfork 60s #168"
 ],
 "thesonics|herearethesonics": [
 "Pitchfork 60s #169"
@@ -4384,9 +5353,6 @@
 "ceciltaylor|unitstructures": [
 "Pitchfork 60s #197"
 ],
-"andrewhill|pointofdeparture": [
-"Pitchfork 60s #198"
-],
 "enniomorricone|ilbuonoilbruttoilcattivo": [
 "Pitchfork 60s #200"
 ],
@@ -4395,9 +5361,6 @@
 ],
 "xtc|drumsandwires": [
 "Pitchfork 70s #38"
-],
-"thecongos|heartofthecongos": [
-"Pitchfork 70s #46"
 ],
 "timbuckley|starsailor": [
 "Pitchfork 70s #50"
@@ -4419,9 +5382,6 @@
 ],
 "wire|154": [
 "Pitchfork 70s #85"
-],
-"giorgiomoroder|fromheretoeternity": [
-"Pitchfork 70s #88"
 ],
 "felakuti|zombie": [
 "Pitchfork 70s #90"
@@ -4456,9 +5416,6 @@
 "depechemode|musicforthemasses": [
 "Pitchfork 80s #77"
 ],
-"manuelgottsching|e2e4": [
-"Pitchfork 80s #80"
-],
 "tearsforfears|songsfromthebigchair": [
 "Pitchfork 80s #87"
 ],
@@ -4468,14 +5425,8 @@
 "morbidangel|altarsofmadness": [
 "Pitchfork 80s #94"
 ],
-"brianeno|apolloatmospheresandsoundtracks": [
-"Pitchfork 80s #95"
-],
 "theraincoats|odyshape": [
 "Pitchfork 80s #97"
-],
-"lauriespiegel|theexpandinguniverse": [
-"Pitchfork 80s #106"
 ],
 "youngmarblegiants|colossalyouth": [
 "Pitchfork 80s #108"
@@ -4525,14 +5476,8 @@
 "richardandlindathompson|shootoutthelights": [
 "Pitchfork 80s #161"
 ],
-"paulineoliveros|deeplistening": [
-"Pitchfork 80s #164"
-],
 "aupairs|playingwithadifferentsex": [
 "Pitchfork 80s #167"
-],
-"yellowman|misteryellowman": [
-"Pitchfork 80s #170"
 ],
 "duranduran|rio": [
 "Pitchfork 80s #172"
@@ -4588,9 +5533,6 @@
 "theoliviatremorcontrol|duskatcubistcastle": [
 "Pitchfork 90s #39"
 ],
-"aphextwin|richarddjamesalbum": [
-"Pitchfork 90s #40"
-],
 "yolatengo|painful": [
 "Pitchfork 90s #41"
 ],
@@ -4644,9 +5586,6 @@
 ],
 "theknife|shakingthehabitual": [
 "Pitchfork 10s #46"
-],
-"oneohtrixpointnever|replica": [
-"Pitchfork 10s #49"
 ],
 "djkoze|knockknock": [
 "Pitchfork 10s #51"
