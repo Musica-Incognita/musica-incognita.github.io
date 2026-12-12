@@ -15,15 +15,23 @@ Breaking release: old addresses are no longer redirected.
 - Filter parameters in English (`country`, `comp`, `decade`, `subgenre`, `ranked`).
 - Old links (`#/…`, aliases, `?fem=1`): no more redirects.
 - API version 4: ranking ids in English, vocabulary aligned with the site (`ranking.json`, `source`, `rank`),
-  composition as seed codes (`comp` field).
+  composition as seed codes (`comp` field); links between a band and its members (`band-member`, `same-band`).
 
 **Data**
 - Wikidata fills in artist pages: Wikipedia articles also found by title, composition taken from sex or gender when
   it was missing; 19 people checked by hand.
 - Wikipedia articles in any language when there is none in English, French or Spanish (Korean, Hungarian,
-  Indonesian…): 139 artists without an article, down from 508. Duos: one article for each member.
+  Indonesian…): about 140 artists without an article, down from 508. Duos: one article for each member.
 - “Man” inferred from MusicBrainz only on a certain match.
-- 70 supergroups linked to their members' bands; 10 albums added.
+- Over 240 solo careers of band members added (David Gilmour, Thom Yorke, Ringo Starr, RZA…), and Alice Cooper.
+- 70 supergroups linked to their members' bands; 16 albums added.
+- No more singles: for over 70 artists they are replaced by the album, EP or compilation that contains them, or failing
+  that by another record by the artist.
+- Six duplicate artists merged: MFÖ, Tom Jobim, Júpiter Maçã, Dewa 19, Padi and Indus Creed.
+- 27 bands now listed as mixed, including Linkin Park (since Emily Armstrong joined), Earth, Wind & Fire, Tangerine
+  Dream and The Damned.
+- Touring musicians and very short stints no longer link an artist to a band (Kerry King and Megadeth, Joe Satriani and
+  Deep Purple).
 - Rankings: a single place where lists are matched, a single description per list; Metal Hammer 2010s removed (a
   readers' poll).
 
@@ -31,20 +39,27 @@ Breaking release: old addresses are no longer redirected.
 - Punctuation, spaces, case and accents are optional.
 
 **Artist page**
+- Below the name: links to a solo artist's bands, or to every member of a band who went solo (Pink Floyd: Syd Barrett,
+  Roger Waters, David Gilmour…).
 - General information in a right-hand column, from the banner to the footer, sticky on scroll: 6 rows always
   present and the same height for every artist (Wikipedia, origin, composition, year, genres, family), grey note when
   something is missing.
-- The page no longer scrolls: only the albums and related artists part scrolls, when unfolded.
+- Desktop: the page no longer scrolls; only the albums and related artists part scrolls, when unfolded.
 - “Essential album(s)”: 3 albums shown from 5 up, “Show more” for the rest.
-- “Related artists” and “Same scene” merged, with each artist's flag and genre, folded to 3 rows.
 - Introduction sentence removed; composition on one line (“Male band”, “Female band”).
-- Mobile: banner reduced to the centred name, general information full width.
+- Mobile: banner reduced to the name and the bands or members, centred; general information full width.
 - Artists in several families: colour and breadcrumb of the family or subgenre you came from.
-- The album recommended by the subgenre you came from comes first among the essential albums.
-- Related artists: at least 3 for each of the artist's subgenres, those of the subgenre you came from first.
-- Related artists: the genre shown is the one the two artists share, no longer always the first one.
-- Related artists: when equally related, those of the same era and country first, instead of the same names everywhere
-  (over 1,600 artists were never suggested).
+- The album recommended by the subgenre you came from comes first among the essential albums
+  (51 more picks: Surfer Girl in surf rock, Pretty Hate Machine in industrial rock…).
+
+**Related artists**
+- One list instead of two (“Related artists” and “Same scene”), with each artist's flag and genre, folded to 3 rows.
+- First a solo artist's band, then its other members who went solo (David Gilmour: Pink Floyd, then Roger Waters, Syd
+  Barrett…); for a band, its members who went solo.
+- Then, when equally related, artists of the same era and country, instead of the same names everywhere (over 1,600
+  artists were never suggested).
+- At least 3 for each of the artist's subgenres, those of the subgenre you came from first.
+- The genre shown is the one the two artists share, no longer always the first one.
 
 **Subgenre pages**
 - Same column layout as the artist page; description as the banner subtitle.
@@ -56,6 +71,9 @@ Breaking release: old addresses are no longer redirected.
 - Folded lists: never “Show more” for a single item.
 - No rule under the last visible row of a table or album list.
 - Footer rule across the full width.
+- No more frame around the page title after a search submitted with Enter.
+- Metal: links in bold, to tell them apart from the text.
+- Slightly taller header, slightly thinner footer.
 - Mobile: no more needless scrolling on short pages.
 - 404 page with the site's full header: search, random artist, ranking, map and settings.
 

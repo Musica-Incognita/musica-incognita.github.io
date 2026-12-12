@@ -15,15 +15,24 @@ Version de rupture : les anciennes adresses ne sont plus redirigées.
 - Paramètres des filtres en anglais (`country`, `comp`, `decade`, `subgenre`, `ranked`).
 - Anciens liens (`#/…`, alias, `?fem=1`) : plus de redirection.
 - API version 4 : identifiants de classements en anglais, vocabulaire aligné sur le site (`ranking.json`, `source`,
-  `rank`), composition en codes des seeds (champ `comp`).
+  `rank`), composition en codes des seeds (champ `comp`) ; liens entre un groupe et ses membres (`band-member`,
+  `same-band`).
 
 **Données**
 - Wikidata complète les fiches : articles Wikipédia trouvés aussi par titre, composition déduite du sexe ou genre
   quand elle manquait ; 19 personnes vérifiées à la main.
 - Articles Wikipédia dans toutes les langues quand il n'y en a ni en anglais, ni en français, ni en espagnol (coréen,
-  hongrois, indonésien…) : 139 artistes sans article au lieu de 508. Duos : l'article de chacun.
+  hongrois, indonésien…) : environ 140 artistes sans article au lieu de 508. Duos : l'article de chacun.
 - « Homme » déduit de MusicBrainz seulement sur identification sûre.
-- 70 supergroupes reliés aux groupes de leurs membres ; 10 albums ajoutés.
+- Plus de 240 carrières solo de membres de groupes ajoutées (David Gilmour, Thom Yorke, Ringo Starr, RZA…), et Alice Cooper.
+- 70 supergroupes reliés aux groupes de leurs membres ; 16 albums ajoutés.
+- Plus de singles : remplacés chez plus de 70 artistes par l'album, l'EP ou la compilation qui les contient, ou à défaut
+  par un autre disque de l'artiste.
+- Six artistes en double fusionnés : MFÖ, Tom Jobim, Júpiter Maçã, Dewa 19, Padi et Indus Creed.
+- 27 groupes désormais notés mixtes, dont Linkin Park (depuis l'arrivée d'Emily Armstrong), Earth, Wind & Fire,
+  Tangerine Dream et The Damned.
+- Les musiciens d'une tournée ou d'un passage très court ne sont plus rattachés au groupe (Kerry King et Megadeth, Joe
+  Satriani et Deep Purple).
 - Classements : un seul rattachement des listes, une seule description par liste ; Metal Hammer 2010s retiré (vote
   des lecteurs).
 
@@ -31,20 +40,28 @@ Version de rupture : les anciennes adresses ne sont plus redirigées.
 - Ponctuation, espaces, majuscules et accents facultatifs.
 
 **Fiche artiste**
+- Sous le nom : liens vers les groupes d'un artiste solo, ou vers tous les membres d'un groupe en solo (Pink Floyd :
+  Syd Barrett, Roger Waters, David Gilmour…).
 - Informations générales dans une colonne à droite, du bandeau au pied de page, collante au défilement : 6 lignes
   toujours présentes et de même hauteur pour tous les artistes (Wikipédia, origine, composition, année, genres,
   famille), mention grise quand une information manque.
-- La page ne défile plus : seule la partie albums et artistes proches défile, quand on la déplie.
+- Ordinateur : la page ne défile plus ; seule la partie albums et artistes proches défile, quand on la déplie.
 - « Album(s) incontournable(s) » : 3 albums affichés à partir de 5, « Afficher plus » pour la suite.
-- « Artistes proches » et « Même scène » regroupés, avec drapeau et genre de chaque artiste, repliés sur 3 lignes.
 - Phrase de présentation retirée ; composition en une ligne (« Groupe masculin », « Groupe féminin »).
-- Mobile : bandeau réduit au nom centré, informations générales en pleine largeur.
+- Mobile : bandeau réduit au nom et aux groupes ou membres, centrés ; informations générales en pleine largeur.
 - Artiste de plusieurs familles : couleur et fil d'Ariane de la famille ou du sous-genre d'où l'on vient.
-- Album conseillé par le sous-genre d'où l'on vient en tête des albums incontournables.
-- Artistes proches : au moins 3 par sous-genre de l'artiste, ceux du sous-genre d'où l'on vient en tête.
-- Artistes proches : le genre affiché est celui qui relie les deux artistes, plus toujours le premier.
-- Artistes proches : à parenté égale, ceux de la même époque et du même pays d'abord, au lieu des mêmes noms partout
+- Album conseillé par le sous-genre d'où l'on vient en tête des albums incontournables
+  (51 conseils de plus : Surfer Girl en surf rock, Pretty Hate Machine en rock industriel…).
+
+**Artistes proches**
+- Une seule liste au lieu de deux (« Artistes proches » et « Même scène »), avec le drapeau et le genre de chaque artiste,
+  repliée sur 3 lignes.
+- D'abord le groupe d'un artiste solo, puis les autres membres en solo (David Gilmour : Pink Floyd, puis Roger Waters,
+  Syd Barrett…) ; pour un groupe, ses membres en solo.
+- Ensuite, à parenté égale, les artistes de la même époque et du même pays, au lieu des mêmes noms partout
   (plus de 1 600 artistes n'étaient jamais proposés).
+- Au moins 3 par sous-genre de l'artiste, ceux du sous-genre d'où l'on vient en tête.
+- Le genre affiché est celui qui relie les deux artistes, plus toujours le premier.
 
 **Pages de sous-genre**
 - Même mise en page en colonne que la fiche artiste ; description en sous-titre du bandeau.
@@ -56,6 +73,9 @@ Version de rupture : les anciennes adresses ne sont plus redirigées.
 - Listes repliées : jamais « Afficher plus » pour un seul élément.
 - Pas de trait sous la dernière ligne visible d'un tableau ou d'une liste d'albums.
 - Filet du pied de page sur toute la largeur.
+- Plus de cadre autour du titre de la page après une recherche validée par Entrée.
+- Metal : liens en gras, pour les distinguer du texte.
+- En-tête un peu plus haut, pied de page un peu plus fin.
 - Mobile : plus de défilement inutile sur les pages courtes.
 - Page 404 avec l'en-tête complet du site : recherche, artiste au hasard, classement, carte et paramètres.
 

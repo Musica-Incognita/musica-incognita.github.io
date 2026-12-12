@@ -1,8 +1,8 @@
 {
 "site": {
 "subgenres": 494,
-"artists": 6035,
-"albums": 9023,
+"artists": 6273,
+"albums": 9536,
 "countries": 184
 },
 "families": {
@@ -58,7 +58,7 @@
 "2000s-indie-rock",
 "contemporary-indie-rock"
 ],
-"artists": 567
+"artists": 659
 },
 "punk": {
 "subs": [
@@ -96,7 +96,7 @@
 "midwest-emo",
 "screamo-skramz"
 ],
-"artists": 317
+"artists": 324
 },
 "metal": {
 "subs": [
@@ -141,7 +141,7 @@
 "japanese-metal-kawaii-metal",
 "avant-garde-metal"
 ],
-"artists": 456
+"artists": 485
 },
 "electronic": {
 "subs": [
@@ -191,7 +191,7 @@
 "edm-electro-house",
 "deconstructed-club"
 ],
-"artists": 418
+"artists": 419
 },
 "drum-bass": {
 "subs": [
@@ -260,7 +260,7 @@
 "spanish-latin-rap",
 "japanese-korean-rap"
 ],
-"artists": 402
+"artists": 425
 },
 "french-language-rap": {
 "subs": [
@@ -300,7 +300,7 @@
 "alternative-rnb",
 "soul-revival"
 ],
-"artists": 274
+"artists": 283
 },
 "jazz": {
 "subs": [
@@ -334,7 +334,7 @@
 "contemporary-american-jazz",
 "new-uk-jazz-scene"
 ],
-"artists": 289
+"artists": 293
 },
 "blues": {
 "subs": [
@@ -351,7 +351,7 @@
 "blues-rock",
 "soul-blues"
 ],
-"artists": 96
+"artists": 99
 },
 "country-folk": {
 "subs": [
@@ -382,7 +382,7 @@
 "indie-folk",
 "chamber-folk"
 ],
-"artists": 310
+"artists": 319
 },
 "pop": {
 "subs": [
@@ -428,7 +428,7 @@
 "thai-pop-rock",
 "v-pop-vietnamese-indie"
 ],
-"artists": 791
+"artists": 849
 },
 "french-chanson-pop": {
 "subs": [
@@ -490,7 +490,7 @@
 "flamenco-nuevo-flamenco",
 "reggaeton-urbano-latino"
 ],
-"artists": 412
+"artists": 410
 },
 "africa": {
 "subs": [
@@ -540,7 +540,7 @@
 "vietnamese-song-tan-nhac",
 "hawaii-indigenous-oceania"
 ],
-"artists": 341
+"artists": 339
 },
 "modern-classical-experimental": {
 "subs": [
@@ -558,7 +558,7 @@
 "film-music",
 "video-game-music"
 ],
-"artists": 167
+"artists": 168
 },
 "european-music": {
 "subs": [
@@ -590,7 +590,7 @@
 "norwegian-pop-rock",
 "danish-pop-rock"
 ],
-"artists": 649
+"artists": 655
 },
 "classical-music": {
 "subs": [
