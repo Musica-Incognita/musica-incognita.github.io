@@ -35,7 +35,8 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 | `--mut` | `#62626c` | `#a2a2ae` | Texte secondaire, compteurs, libellés |
 | `--line` | `#e4e4ea` | `#2a2a31` | Filets, bordures de boutons et pastilles |
 | `--line-strong` | `#8e8e98` | `#686874` | Bordure des champs de saisie |
-| `--soft` | `#eaeaef` | `#1c1c21` | Survol dans les menus flottants et des boutons discrets |
+| `--soft` | `#eaeaef` | `#1c1c21` | Survol des boutons discrets |
+| `--menu-on` | `#eaeaef` | `#383842` | Ligne courante ou survolée des menus flottants (recherche, filtres, « Écouter ») |
 | `--box` | `#f4f4f7` | `#18181c` | Fonds discrets : infobox, survol des lignes, pastilles d'artistes, bandeau d'accueil |
 | `--tile` | `#ffffff` | `#2a2a31` | Base des cartes de famille en sombre |
 | `--input` | `#fff` | `#1a1a1f` | Fond des champs et des menus flottants |

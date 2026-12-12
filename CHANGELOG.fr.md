@@ -10,6 +10,9 @@ chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres �
 **Artistes proches**
 - Genre sur une deuxième ligne, sous le nom : pastilles moins larges, plus d'artistes visibles. Liste alignée sur son titre.
 - Plus d'icône « ? » dans une pastille quand la composition de l'artiste n'est pas vérifiée.
+
+**Mode sombre**
+- Ligne courante des listes (recherche, filtres, menu « Écouter ») bien visible.
 - Liste repliée : recalculée à l'arrivée des polices du site (il pouvait manquer un artiste alors qu'il y avait la place).
 
 ## 3.0.x (publiée en continu depuis le 2026-12-12)

@@ -35,7 +35,8 @@ All the values below are CSS variables from the `:root` block of `src/style.css`
 | `--mut` | `#62626c` | `#a2a2ae` | Secondary text, counters, labels |
 | `--line` | `#e4e4ea` | `#2a2a31` | Rules, borders of buttons and pills |
 | `--line-strong` | `#8e8e98` | `#686874` | Border of input fields |
-| `--soft` | `#eaeaef` | `#1c1c21` | Hover in floating menus and on quiet buttons |
+| `--soft` | `#eaeaef` | `#1c1c21` | Hover on quiet buttons |
+| `--menu-on` | `#eaeaef` | `#383842` | Current or hovered row of floating menus (search, filters, “Listen”) |
 | `--box` | `#f4f4f7` | `#18181c` | Quiet backgrounds: infobox, row hover, artist pills, home page band |
 | `--tile` | `#ffffff` | `#2a2a31` | Base of family cards in dark mode |
 | `--input` | `#fff` | `#1a1a1f` | Background of fields and floating menus |

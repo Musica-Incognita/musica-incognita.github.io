@@ -161,7 +161,7 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
 
 ## Menus flottants (`#sugg`, `.ms .dd`)
 - Fond `--input`, bordure `--line`, rayon `--r-md`, ombre `--shadow-pop`, marge intérieure `--s-1`.
-- Options : marge `--s-2`, rayon `--r-sm`, `--t-ui` ; **survol / option active** : fond `--soft`.
+- Options : marge `--s-2`, rayon `--r-sm`, `--t-ui` ; **survol / option active** : fond `--menu-on`.
 - Ouverture par une classe : `.ms.open` pour les listes, `#sugg.open` pour les suggestions.
 - Suggestions de recherche : jusqu'à `--sugg-h` (60 % de la hauteur de l'écran), placées `--s-2` sous le champ.
   Listes déroulantes : jusqu'à `--menu-h` (280 px).
@@ -188,7 +188,7 @@ Variantes :
 - **Menu des services** `#lsmenu.lsmenu` : popover (couche supérieure, jamais coupé par un tableau défilant), sous le
   bouton qui l'ouvre par ancrage CSS (bouton `.anch`, bordure `--fg`), retourné s'il manque de place, centré sans
   ancrage. Fond `--input`, bordure `--line`, `--r-md`, `--shadow-pop` ; un lien par service (Tidal, Spotify, YouTube
-  Music, Apple Music, Amazon Music, Deezer), `--t-ui`, fond `--soft` au survol, service actuel en 600. Choisir un
+  Music, Apple Music, Amazon Music, Deezer), `--t-ui`, fond `--menu-on` au survol, service actuel en 600. Choisir un
   service ouvre sa recherche et le retient pour tous les albums. Fermé par Échap (focus rendu au bouton), un clic
   ailleurs, un second clic sur le bouton ou le focus hors du menu.
 - **Liste en ligne** `ul.inl` : pastilles md sur fond `--box`, texte `--fg`, précision en `<small>` `--mut`

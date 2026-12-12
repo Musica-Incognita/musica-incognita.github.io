@@ -160,7 +160,7 @@ and of menu options and `ol.al` rows (`--item-p`: `--s-1` / `--s-2` by default /
 
 ## Floating menus (`#sugg`, `.ms .dd`)
 - `--input` background, `--line` border, `--r-md` radius, `--shadow-pop` shadow, `--s-1` padding.
-- Options: `--s-2` padding, `--r-sm` radius, `--t-ui`; **hover / active option**: `--soft` background.
+- Options: `--s-2` padding, `--r-sm` radius, `--t-ui`; **hover / active option**: `--menu-on` background.
 - Opened by a class: `.ms.open` for lists, `#sugg.open` for suggestions.
 - Search suggestions: up to `--sugg-h` (60% of the screen height), placed `--s-2` below the field.
   Drop-down lists: up to `--menu-h` (280 px).
@@ -187,7 +187,7 @@ Variants:
 - **Service menu** `#lsmenu.lsmenu`: popover (top layer, never cut off by a scrolling table), under the button that opens
   it through CSS anchoring (`.anch` button, `--fg` border), flipped if there is not enough room, centred without
   anchoring. `--input` background, `--line` border, `--r-md`, `--shadow-pop`; one link per service (Tidal, Spotify,
-  YouTube Music, Apple Music, Amazon Music, Deezer), `--t-ui`, `--soft` background on hover, current service in 600.
+  YouTube Music, Apple Music, Amazon Music, Deezer), `--t-ui`, `--menu-on` background on hover, current service in 600.
   Choosing a service opens its search and remembers it for every album. Closed by Escape (focus returned to the button), a
   click elsewhere, a second click on the button or focus leaving the menu.
 - **Inline list** `ul.inl`: md pills on a `--box` background, `--fg` text, detail in a `--mut` `<small>`

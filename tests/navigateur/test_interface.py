@@ -211,6 +211,32 @@ class Interface(PageTest):
         self.assertAlmostEqual(gauche, droite, delta=1)
         self.assertEqual({round(x["x"]) for x in l if x["y"] != l[0]["y"]} & {round(l[0]["x"])}, {round(l[0]["x"])})
 
+    def test_ligne_courante_des_menus_visible(self):
+        # clair et sombre : la ligne courante se détache du fond du menu, et son texte gris reste lisible (4,5)
+        p = self.page
+        mesure = """e => { const c = document.createElement('canvas').getContext('2d', { willReadFrequently: true });
+          const rgb = s => { c.fillStyle = s; c.fillRect(0, 0, 1, 1); return [...c.getImageData(0, 0, 1, 1).data].slice(0, 3); };
+          const lum = v => v.map(x => (x /= 255) <= .03928 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4).reduce((t, x, i) => t + x * [.2126, .7152, .0722][i], 0);
+          const ratio = (a, b) => { const [m, n] = [lum(rgb(a)), lum(rgb(b))].sort((x, y) => y - x); return (m + .05) / (n + .05); };
+          const menu = getComputedStyle(e.closest('#sugg, .dd')).backgroundColor, ligne = getComputedStyle(e).backgroundColor;
+          const gris = Object.assign(document.createElement('i'), { className: 'meta' }); e.append(gris);
+          const r = [ratio(menu, ligne), ratio(getComputedStyle(gris).color, ligne)]; gris.remove(); return r; }"""
+        for theme in ("light", "dark"):
+            p.emulate_media(color_scheme=theme)
+            self.open("/?lang=fr")
+            p.fill("#q", "rock")
+            p.locator("#sugg a").nth(2).wait_for()
+            p.keyboard.press("ArrowDown")
+            recherche = p.locator("#sugg a.on").evaluate(mesure)
+            p.keyboard.press("Escape")
+            p.locator(".ms input").first.click()
+            option = p.locator(".ms .dd label").nth(2)
+            option.hover()
+            for nom, (fond, texte) in (("recherche", recherche), ("filtres", option.evaluate(mesure))):
+                with self.subTest(theme=theme, liste=nom):
+                    self.assertGreaterEqual(fond, 1.19)
+                    self.assertGreaterEqual(texte, 4.5)
+
     def test_pastille_sans_icone_si_composition_non_verifiee(self):
         # Archive (composition non vérifiée) : pas de « ? » dans la pastille, l'icône des autres artistes reste
         p = self.page
