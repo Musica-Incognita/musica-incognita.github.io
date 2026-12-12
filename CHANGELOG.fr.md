@@ -37,6 +37,7 @@ Version de rupture : les anciennes adresses ne sont plus redirigées.
 - « Artistes proches » et « Même scène » regroupés, avec drapeau et genre de chaque artiste, repliés sur 3 lignes.
 - Phrase de présentation retirée ; composition en une ligne (« Groupe masculin », « Groupe féminin »).
 - Mobile : bandeau réduit au nom centré, informations générales en pleine largeur.
+- Artiste de plusieurs familles : couleur et fil d'Ariane de la famille ou du sous-genre d'où l'on vient.
 
 **Pages de sous-genre**
 - Même mise en page en colonne que la fiche artiste ; description en sous-titre du bandeau.

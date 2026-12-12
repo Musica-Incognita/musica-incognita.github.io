@@ -6,7 +6,9 @@ Les titres ci-dessous donnent la route interne (`#/…`) ; l'adresse visible est
 de page. Si des filtres sont actifs, le bandeau « Filtres actifs » s'affiche en tête de toutes les pages.
 
 La couleur de la page (`--fc`, `--fs`, `--tint`) est celle de la famille concernée : la famille elle-même, celle du
-sous-genre, ou celle du premier sous-genre de l'artiste. L'accueil et le classement utilisent la teinte par défaut (45°).
+sous-genre ou, pour un artiste, celle d'où l'on vient (famille, sous-genre, bloc de la recherche filtrée ou fiche d'un
+autre artiste) s'il en fait partie, sinon celle de son premier sous-genre (`artSub()` ; provenance dans l'entrée
+d'historique, `state.from`, donc gardée au rechargement et par Précédent / Suivant, mais absente d'un lien partagé). L'accueil et le classement utilisent la teinte par défaut (45°).
 
 ## Accueil `#/`
 1. Bandeau d'accueil `.hero` : titre « Écoute ce que tu ne connais pas encore. », introduction, note, quatre chiffres
@@ -51,7 +53,8 @@ sur le nom.
 Capture : [web-sous-genre.png](captures/web-sous-genre.png), [mobile-sous-genre.png](captures/mobile-sous-genre.png).
 
 ## Artiste `#/artist/<artiste>`
-1. Bandeau `.ph` : fil d'Ariane (accueil › famille › sous-genre › artiste), nom (sans sous-titre).
+1. Bandeau `.ph` : fil d'Ariane (accueil › famille › sous-genre › artiste ; famille et sous-genre d'où l'on vient, comme
+   la couleur), nom (sans sous-titre).
 2. Colonne `.pg-info` à droite, du bandeau au pied de page, collée au bord : infobox des informations générales
    (Wikipédia, origine, type, composition, actif depuis / naissance, genres, famille). Sur mobile, au-dessus des albums.
 3. « Albums incontournables » : liste numérotée des albums (1 à 5 selon la discographie et les classements ; tous ceux du classement agrégé, jusqu'à 9).

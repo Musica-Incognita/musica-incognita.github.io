@@ -156,11 +156,31 @@ DB.artists.forEach((a, i) => { a.order = i; a.fam = [...new Set(a.subs.map(s => 
 const toPath = r => { const p = r.replace(/^#/, '') || '/'; return p === '/' ? '/' : p.replace(/\/?$/, '/'); };  // #/artist/x -> /artist/x/
 const toRoute = p => '#' + (p.replace(/index\.html$/, '').replace(/\/+$/, '') || '/');                             // /artist/x/ -> #/artist/x
 const route = () => toRoute(location.pathname);
-// ouvre une route (#/artist/x ou /artist/x/) ; replace : remplace l'entrée d'historique au lieu d'en ajouter une
-function go(r, replace) {
+// provenance d'une fiche artiste (famille ou sous-genre, en route), gardée dans l'entrée d'historique (state.from : suit
+// Précédent / Suivant et le rechargement, pas les liens partagés) : un artiste de plusieurs familles s'affiche dans la
+// couleur et le fil d'Ariane de celle d'où l'on vient
+const fromOf = r => /^#\/(subgenre|family)\//.test(r) ? r : null;
+// sous-genre sous lequel la fiche s'affiche : celui d'où l'on vient, sinon son premier de la même famille, sinon son premier
+function artSub(a) {
+  const [, word, id] = (history.state?.from || '').match(/^#\/(subgenre|family)\/(.+)/) || [];
+  if (word === 'subgenre' && a.subs.includes(id)) return id;
+  const fam = word === 'subgenre' ? S[id]?.family : id;
+  return a.subs.find(x => S[x].family === fam) || a.subs[0];
+}
+// provenance donnée par la page affichée ; d'une fiche à l'autre (artistes proches), le sous-genre de la fiche quittée
+function pageFrom() {
+  const r = route(), a = A[(r.match(/^#\/artist\/(.+)/) || [])[1]];
+  return a ? '#/subgenre/' + artSub(a) : fromOf(r);
+}
+// page ouverte dans un nouvel onglet : provenance lue dans l'adresse de la page d'origine
+if (!history.state && document.referrer.startsWith(location.origin + '/'))
+  history.replaceState({ from: fromOf(toRoute(new URL(document.referrer).pathname)) }, '');
+// ouvre une route (#/artist/x ou /artist/x/) ; replace : remplace l'entrée d'historique au lieu d'en ajouter une ;
+// from : provenance (celle de la page affichée par défaut)
+function go(r, replace, from = pageFrom()) {
   r = r.startsWith('#') ? r : toRoute(r);
   const u = toPath(r) + location.search;
-  if (replace) history.replaceState(null, '', u); else if (location.pathname + location.search !== u) history.pushState(null, '', u);
+  if (replace) history.replaceState({ from }, '', u); else if (location.pathname + location.search !== u) history.pushState({ from }, '', u);
   drawer(false); render(); if (!replace) { window.scrollTo(0, 0); focusPage(); }
 }
 // liens internes écrits #/… dans le code : vrais chemins (copier le lien, nouvel onglet, robots)
@@ -192,7 +212,7 @@ function saveUrl() {
   for (const k in st) { const v = Array.isArray(st[k]) ? st[k].join(',') : st[k]; if (v) u.set(k, v); }
   if (chartPage && route().startsWith('#/ranking')) u.set('page', chartPage + 1);
   // virgules gardées telles quelles (comp=f,fx plutôt que comp=f%2Cfx) : liens partagés lisibles
-  const q = u.toString().replace(/%2C/g, ','); try { history.replaceState(null, '', location.pathname + (q ? '?' + q : '') + location.hash); } catch (e) { /* cadre isolé : l'URL ne peut pas être modifiée */ }
+  const q = u.toString().replace(/%2C/g, ','); try { history.replaceState(history.state, '', location.pathname + (q ? '?' + q : '') + location.hash); } catch (e) { /* cadre isolé : l'URL ne peut pas être modifiée */ }
 }
 function pass(a, ignore) {
   if (st.country.length && ignore !== 'country' && !st.country.includes(a.country)) return false;
@@ -695,7 +715,7 @@ function results() {
   const rest = subs.slice(k).reduce((m, s) => m + bySub[s.id].size, 0);
   return `<h2>${T('common.filtered_search')}</h2><div class="sub-t">${esc(parts.join(' · '))}${st.ranked ? ` <span class="star">${ICO_STAR}</span>` : ''} - ${nArt(list.length)}</div>
    ${list.length ? '' : `<p class="empty">${T('results.none')}</p>`}
-   ${subs.slice(0, k).map(s => `<div class="fres" data-fam="${s.family}"><h3>${sLink(s.id)} <small>· ${esc(F[s.family].name)}</small></h3>
+   ${subs.slice(0, k).map(s => `<div class="fres" data-fam="${s.family}" data-from="#/subgenre/${s.id}"><h3>${sLink(s.id)} <small>· ${esc(F[s.family].name)}</small></h3>
      ${artistTable(s.artists.filter(id => bySub[s.id].has(id)).map(id => A[id]), s.id)}</div>`).join('')}
    ${rest ? `<div class="more"><button class="btn" id="resMore">${T('results.show_more', { n: subs.length - k })}</button></div>` : ''}`;
 }
@@ -762,7 +782,7 @@ function artistPage(id) {
   // artistes proches : liens éditoriaux d'abord, puis même scène ; drapeau et genre de chacun
   const near = sims.filter(x => x.why !== 's');
   const scene = sims.filter(x => x.why === 's');
-  const s0 = S[a.subs[0]];
+  const s0 = S[artSub(a)];
   const fams = a.fam;
   // albums : sélection éditoriale d'abord (« albums incontournables ») ; les albums repris des classements ensuite.
   // Pour un artiste venu des classements seulement, ses 3 albums les mieux classés servent de porte d'entrée.
@@ -854,7 +874,7 @@ function render() {
   if (st.ranked) fl.push(`${T('filters.banner_ranked')} <span class="star">${ICO_STAR}</span>`);
   // recherche filtrée : pas de bandeau, son sous-titre dit déjà les filtres
   const banner = fl.length && h !== '#/' ? `<div class="filt">${T('filters.active')} - ${fl.join(' · ')} · <a href="#" id="clearf">${T('filters.clear')}</a></div>` : '';
-  const fam = kind === 'a' && A[key] ? S[A[key].subs[0]].family : kind === 'g' && S[key] ? S[key].family
+  const fam = kind === 'a' && A[key] ? S[artSub(A[key])].family : kind === 'g' && S[key] ? S[key].family
     : kind === 'f' && F[key] ? key : null;
   setFam($('#main'), fam);
   // titre de l'onglet : nom de la page affichée
@@ -939,7 +959,8 @@ document.addEventListener('click', e => {
   const a = e.target.closest('a[href^="/"]'); if (!a || a.target || a.hasAttribute('download')) return;
   const p = a.getAttribute('href').split('?')[0];
   if (/^\/(assets|docs)\//.test(p) || /\.[a-z0-9]+$/i.test(p)) return;
-  e.preventDefault(); go(p); });
+  // recherche filtrée : la provenance est le sous-genre du bloc
+  e.preventDefault(); go(p, false, a.closest('[data-from]')?.dataset.from); });
 // mobile : tiroir des filtres. Fermé, ses champs sont hors d'atteinte (inert) ; ouvert, c'est le reste de la page
 const mobile = matchMedia('(max-width:800px)');
 function drawer(open, focus) {

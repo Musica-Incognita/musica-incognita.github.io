@@ -39,6 +39,69 @@ class Navigation(PageTest):
         self.assertRegex(self.path(), r"^/artist/the-beatles/")
         expect(self.h2()).to_have_text("The Beatles")
 
+    def test_fiche_artiste_dans_la_famille_d_ou_l_on_vient(self):
+        # Ulver : black metal, avant-garde metal, trip-hop. La fiche garde la couleur et le fil d'Ariane de la page d'origine
+        p, main = self.page, self.page.locator("#main")
+        metal, fil = "metal", p.locator("#main .crumb a")
+        trip = self.js_famille("trip-hop")
+        self.assertNotEqual(trip, metal)
+        ulver = '#main a[href="/artist/ulver/"]'
+
+        def fiche(fam, sub):
+            expect(self.h2()).to_have_text("Ulver")
+            expect(main).to_have_attribute("data-fam", fam)
+            expect(fil.nth(1)).to_have_attribute("href", f"/family/{fam}/")
+            expect(fil.nth(2)).to_have_attribute("href", f"/subgenre/{sub}/")
+
+        # adresse ouverte directement : premier sous-genre
+        self.open("/artist/ulver/?lang=fr")
+        fiche(metal, "black-metal")
+        # depuis un sous-genre, puis rechargement, filtre, Précédent et Suivant
+        self.open("/subgenre/trip-hop/?lang=fr")
+        p.click(ulver)
+        fiche(trip, "trip-hop")
+        p.reload()
+        fiche(trip, "trip-hop")
+        p.go_back()
+        expect(self.h2()).to_have_text("Trip-hop")
+        p.go_forward()
+        fiche(trip, "trip-hop")
+        # l'autre sous-genre du metal, même famille que le premier
+        self.open("/subgenre/avant-garde-metal/?lang=fr")
+        p.click(ulver)
+        fiche(metal, "avant-garde-metal")
+        # depuis la famille (recherche : Ulver n'est pas forcément parmi les artistes clés)
+        self.open(f"/family/{trip}/?lang=fr")
+        self.js("go('#/artist/ulver')")
+        fiche(trip, "trip-hop")
+        # d'une fiche à l'autre : la famille est gardée
+        self.open("/subgenre/trip-hop/?lang=fr")
+        p.click('#main a[href="/artist/portishead/"]')
+        expect(self.h2()).to_have_text("Portishead")
+        self.js("go('#/artist/ulver')")
+        fiche(trip, "trip-hop")
+        # depuis une page sans famille : premier sous-genre
+        self.js("go('#/ranking')")
+        expect(self.h2()).not_to_have_text("Ulver")
+        self.js("go('#/artist/ulver')")
+        fiche(metal, "black-metal")
+        # recherche filtrée : le sous-genre du bloc où l'on clique
+        self.open("/?lang=fr&subgenre=black-metal,trip-hop")
+        p.click('.fres[data-from="#/subgenre/trip-hop"] a[href="/artist/ulver/"]')
+        fiche(trip, "trip-hop")
+
+    def test_nouvel_onglet_garde_la_famille(self):
+        self.open("/subgenre/trip-hop/?lang=fr")
+        with self.ctx.expect_page() as onglet:
+            self.page.click('#main a[href="/artist/ulver/"]', modifiers=["Control"])
+        expect(onglet.value.locator("#main")).to_have_attribute("data-fam", self.js_famille("trip-hop"))
+
+    def js_famille(self, sub):
+        """Famille d'un sous-genre, lue dans la base (page du site ouverte si besoin)."""
+        if not self.page.url.startswith("http"):
+            self.open("/?lang=fr")
+        return self.js(f"S['{sub}'].family")
+
     def test_liens_gris_du_pied_de_page(self):
         p = self.page
         self.open("/?lang=fr")

@@ -37,6 +37,7 @@ Breaking release: old addresses are no longer redirected.
 - “Related artists” and “Same scene” merged, with each artist's flag and genre, folded to 3 rows.
 - Introduction sentence removed; composition on one line (“Male band”, “Female band”).
 - Mobile: banner reduced to the centred name, general information full width.
+- Artists in several families: colour and breadcrumb of the family or subgenre you came from.
 
 **Subgenre pages**
 - Same column layout as the artist page; description as the banner subtitle.
