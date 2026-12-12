@@ -257,7 +257,7 @@ Carach Angren | NL | m | This Is No Fairytale (2015)
 Graveland | PL | m | Thousand Swords (1995)
 Nokturnal Mortum | UA | m | NeChrist (1999)
 Primordial | IE | m | The Gathering Wilderness (2005)
-Negură Bunget | RO | m | Om (2006)
+Negură Bunget | RO | fx | Om (2006)
 
 ## War metal & black/death bestial | war-metal | 1987-2010 | Black et death metal primitifs, chaotiques et saturés, dans le sillage de Blasphemy.
 @Behemoth
@@ -440,7 +440,7 @@ Tomahawk | US | m | Tomahawk (2001); Mit Gas (2003) [groupe] > Faith No More, Th
 ## Nu metal & rap metal | nu-metal-rap-metal | 1994-2003 | Riffs downtuned, groove hip-hop, MTV.
 Korn | US | m | Korn (1994); Follow the Leader (1998); Issues (1999)
 Deftones | US | m | White Pony (2000); Around the Fur (1997); Diamond Eyes (2010)
-Linkin Park | US | m | Hybrid Theory (2000); Meteora (2003)
+Linkin Park | US | fx | Hybrid Theory (2000); Meteora (2003)
 System of a Down | US | m | Toxicity (2001); System of a Down (1998); Mezmerize (2005)
 Slipknot | US | m | Iowa (2001); Slipknot (1999); Vol. 3: (The Subliminal Verses) (2004)
 Rage Against the Machine | US | m | Rage Against the Machine (1992); Evil Empire (1996); The Battle of Los Angeles (1999)
@@ -533,7 +533,7 @@ Turisas | FI | fx | * groupe
 Arkona | RU | fx | Goi, Rode, Goi! (2009); Slovo (2011)
 Skyclad | GB | fx | The Wayward Sons of Mother Earth (1991)
 Korpiklaani | FI | m | Spirit of the Forest (2003)
-Ensiferum | FI | m | Iron (2004)
+Ensiferum | FI | fx | Iron (2004)
 Finntroll | FI | m | Nattfödd (2004)
 Moonsorrow | FI | m | Verisäkeet (2005)
 Eluveitie | CH | fx | Slania (2008)

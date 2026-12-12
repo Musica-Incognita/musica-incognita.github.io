@@ -22,7 +22,7 @@ Burning Flames | AG | m | Dig (1991)
 Lieve Hugo | SR | | King of Kaseko (1974)
 
 ## Ska & rocksteady | ska-rocksteady | 1960-1969 | Les débuts jamaïcains : contretemps de ska, puis le tempo ralenti du rocksteady.
-The Skatalites | JM | m | Ska Authentic (1964); Ska Boo-Da-Ba (1965)
+The Skatalites | JM | fx | Ska Authentic (1964); Ska Boo-Da-Ba (1965)
 Prince Buster | JM | | Fabulous Greatest Hits (1967, compil); I Feel the Spirit (1963)
 Desmond Dekker | JM | | Israelites (1969); This Is Desmond Dekkar (1969)
 Toots & the Maytals | JM | m | Funky Kingston (1973); Monkey Man (1970); Sweet and Dandy (1969)

@@ -20,7 +20,7 @@ Ramones | US | m | Ramones (1976); Rocket to Russia (1977); Leave Home (1977)
 Sex Pistols | GB | m | Never Mind the Bollocks, Here's the Sex Pistols (1977)
 The Clash | GB | m | London Calling (1979); The Clash (1977); Sandinista! (1980)
 Buzzcocks | GB | m | Another Music in a Different Kitchen (1978); Singles Going Steady (1979, compil); Love Bites (1978)
-The Damned | GB | m | Damned Damned Damned (1977); Machine Gun Etiquette (1979)
+The Damned | GB | fx | Damned Damned Damned (1977); Machine Gun Etiquette (1979)
 X | US | fx | Los Angeles (1980); Wild Gift (1981)
 The Slits | GB | f | Cut (1979); Return of the Giant Slits (1981)
 X-Ray Spex | GB | fx | Germfree Adolescents (1978)
@@ -257,7 +257,7 @@ Bloc Party | GB | fx | Silent Alarm (2005)
 The Hives | SE | m | Veni Vidi Vicious (2000); Tyrannosaurus Hives (2004)
 Savages | GB | f | Silence Yourself (2013); Adore Life (2016)
 Art Brut | GB | fx | * groupe
-Babyshambles | GB | m | * groupe
+Babyshambles | GB | fx | * groupe
 Life Without Buildings | GB | fx | * groupe
 Love Is All | SE | fx | * groupe
 The Cribs | GB | m | * groupe

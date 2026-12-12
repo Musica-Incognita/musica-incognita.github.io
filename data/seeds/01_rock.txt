@@ -86,7 +86,7 @@ Colonel Claypool's Bucket of Bernie Brains | US | m | The Big Eyeball in the Sky
 @Creedence Clearwater Revival
 @The Band
 @Los Lobos
-Little Feat | US | m | Dixie Chicken (1973)
+Little Feat | US | fx | Dixie Chicken (1973)
 The Blasters | US | m | The Blasters (1981)
 John Hiatt | US | | Bring the Family (1987)
 
@@ -140,7 +140,7 @@ Hollywood Vampires | US | m | Hollywood Vampires (2015) [groupe] > Aerosmith
 
 ## Glam rock | glam-rock | 1971-1975 | Paillettes, androgynie, refrains taillés pour les stades et le Top of the Pops.
 David Bowie | GB | | The Rise and Fall of Ziggy Stardust and the Spiders from Mars (1972); Hunky Dory (1971); Low (1977)
-T. Rex | GB | m | Electric Warrior (1971); The Slider (1972)
+T. Rex | GB | fx | Electric Warrior (1971); The Slider (1972)
 Roxy Music | GB | m | For Your Pleasure (1973); Roxy Music (1972); Avalon (1982)
 New York Dolls | US | m | New York Dolls (1973); Too Much Too Soon (1974)
 Mott the Hoople | GB | m | All the Young Dudes (1972); Mott (1973)
@@ -166,7 +166,7 @@ Neil Young | CA | | After the Gold Rush (1970); Harvest (1972); Rust Never Sleep
 The Band | CA | m | The Band (1969); Music from Big Pink (1968); The Last Waltz (1978, live)
 Stevie Nicks | US | f | Bella Donna (1981); The Wild Heart (1983)
 Pat Benatar | US | f | In the Heat of the Night (1979); Crimes of Passion (1980)
-Boston | US | m | Boston (1976); Don't Look Back (1978)
+Boston | US | fx | Boston (1976); Don't Look Back (1978)
 Chicago | US | m | Chicago Transit Authority (1969); Chicago (1970); Chicago X (1976)
 
 ## Heartland rock | heartland-rock | 1975-2010 | Le rock des petites villes américaines : refrains fédérateurs, guitares franches et récits ouvriers.
@@ -325,7 +325,7 @@ The Pretenders | GB | fx | Pretenders (1979); Learning to Crawl (1984) [groupe]
 The Police | GB | m | Synchronicity (1983); Reggatta de Blanc (1979); Outlandos d'Amour (1978)
 XTC | GB | m | Drums and Wires (1979); English Settlement (1982); Skylarking (1986)
 Echo & the Bunnymen | GB | m | Ocean Rain (1984); Crocodiles (1980); Heaven Up Here (1981)
-Simple Minds | GB | m | New Gold Dream (81–82–83–84) (1982); Once Upon a Time (1985)
+Simple Minds | GB | fx | New Gold Dream (81–82–83–84) (1982); Once Upon a Time (1985)
 Tom Tom Club | US | fx | Tom Tom Club (1981)
 Prefab Sprout | GB | fx | Steve McQueen (1985); Jordan: The Comeback (1990)
 The Blue Nile | GB | m | Hats (1989); A Walk Across the Rooftops (1984)
@@ -669,7 +669,7 @@ Wednesday | US | fx | Rat Saw God (2023)
 Alt-J | GB | m | * groupe
 Car Seat Headrest | US | m | * groupe
 EMA | US | f | * solo
-Frankie Cosmos | US | f | * solo
+Frankie Cosmos | US | fx | * solo
 Girlpool | US | fx | * groupe
 Haim | US | f | * groupe
 Hop Along | US | fx | * groupe

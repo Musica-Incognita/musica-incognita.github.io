@@ -3,7 +3,7 @@
 # FAMILY Électronique
 
 ## Berlin school & musique planante | berlin-school-cosmic-music | 1972-1985 | Séquenceurs hypnotiques, nappes de Moog : le cosmos synthétique.
-Tangerine Dream | DE | m | Phaedra (1974); Rubycon (1975); Stratosfear (1976)
+Tangerine Dream | DE | fx | Phaedra (1974); Rubycon (1975); Stratosfear (1976)
 Klaus Schulze | DE | | Timewind (1975); Irrlicht (1972); Moondawn (1976)
 Jean-Michel Jarre | FR | | Oxygène (1976); Équinoxe (1978); Zoolook (1984)
 Vangelis | GR | | Blade Runner (1994, BO); Heaven and Hell (1975); Albedo 0.39 (1976)

@@ -127,7 +127,7 @@ Rigo Tovar | MX | m | Rigo es amor (1977)
 @Susana Baca
 @Los Kjarkas
 Nicomedes Santa Cruz | PE | m | Cumanana (1964)
-Los Jaivas | CL | m | Alturas de Machu Picchu (1981)
+Los Jaivas | CL | fx | Alturas de Machu Picchu (1981)
 
 ## Nueva canción & folk latino | nueva-cancion-latin-folk | 1955-2000 | Chant politique et poésie andine : Violeta Parra, Víctor Jara, Mercedes Sosa.
 Mercedes Sosa | AR | f | Mujeres argentinas (1969); Homenaje a Violeta Parra (1971); Cantora 1 (2009)
@@ -386,8 +386,8 @@ Fun People | AR | m | The Art(e) of Romance (1999)
 Catupecu Machu | AR | m | Cuentos decapitados (2000)
 Babasónicos | AR | m | Jessico (2001); Infame (2003)
 Leo García | AR | m | Mar (2001)
-Mimí Maura | AR | f | Raíces de pasión (2001)
-Las Pelotas | AR | m | Esperando el milagro (2003) > Sumo
+Mimí Maura | AR | fx | Raíces de pasión (2001)
+Las Pelotas | AR | fx | Esperando el milagro (2003) > Sumo
 Intoxicados | AR | m | No es sólo rock & roll (2003)
 Flopa-Manza-Minimal | AR | fx | Flopa-Manza-Minimal (2003)
 Miranda! | AR | fx | Sin restricciones (2004)

@@ -235,7 +235,7 @@ Cuong Vu | VN | m | It's Mostly Residual (2005)
 @Miles Davis : Bitches Brew
 @Herbie Hancock : Head Hunters
 Weather Report | US | m | Heavy Weather (1977); Mysterious Traveller (1974); Black Market (1976)
-Mahavishnu Orchestra | US | m | The Inner Mounting Flame (1971); Birds of Fire (1973)
+Mahavishnu Orchestra | US | fx | The Inner Mounting Flame (1971); Birds of Fire (1973)
 Return to Forever | US | fx | Romantic Warrior (1976); Light as a Feather (1973)
 Jaco Pastorius | US | | Jaco Pastorius (1976)
 The Tony Williams Lifetime | US | m | Emergency! (1969)
@@ -295,8 +295,8 @@ Hiroshi Suzuki | JP | m | Cat (1975)
 Ryo Fukui | JP | | Scenery (1976)
 Sadao Watanabe | JP | | California Shower (1978)
 Terumasa Hino | JP | | City Connection (1979)
-Casiopea | JP | m | Mint Jams (1982)
-T-Square | JP | m | Truth (1987)
+Casiopea | JP | fx | Mint Jams (1982)
+T-Square | JP | fx | Truth (1987)
 
 ## Acid jazz | acid-jazz | 1988-2000 | Londres, fin des années 80 : jazz funk, soul et hip-hop pour danser, autour de Gilles Peterson.
 @Guru
@@ -365,6 +365,6 @@ Kokoroko | GB | fx | Could We Be More (2022)
 Alfa Mist | GB | | Antiphon (2017); Structuralism (2019)
 Shabaka | GB | | Perceive Its Beauty, Acknowledge Its Grace (2024)
 Nérija | GB | f | Blume (2019)
-Melt Yourself Down | GB | m | Melt Yourself Down (2013)
+Melt Yourself Down | GB | fx | Melt Yourself Down (2013)
 Courtney Pine | GB | | * solo
 Polar Bear | GB | | * groupe
