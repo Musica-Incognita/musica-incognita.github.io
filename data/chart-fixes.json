@@ -31,7 +31,7 @@
   "Paul McCartney And Wings": "Paul McCartney",
   "Paul McCartney and Wings": "Paul McCartney",
   "Wings": "Paul McCartney",
-  "John Lennon/Plastic Ono Band": "John Lennon",
+  "John Lennon/Plastic Ono Band": "Plastic Ono Band",
   "Rufus, Chaka Khan": "Rufus",
   "Rufus & Chaka Khan": "Rufus",
   "Dixie Chicks": "The Chicks",
@@ -105,6 +105,9 @@
   },
   "John Zorn": {
    "Naked City": "Naked City"
+  },
+  "John Lennon": {
+   "Plastic Ono Band": "Plastic Ono Band"
   }
  },
  "not_an_artist": [

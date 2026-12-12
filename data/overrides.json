@@ -969,5 +969,11 @@
  "wolf-eyes": {
   "not_members": ["andrew-w-k"],
   "note": "Andrew W.K. (1999-2000) : passage court, pas membre durable"
+ },
+ "plastic-ono-band": {
+  "mbid": "84f81b32-8b3a-4914-9cff-017a52f9d16b",
+  "album_mbid": {"Plastic Ono Band": "8be83468-4917-390d-82b6-d890f058cd22"},
+  "not_members": ["eric-clapton", "ringo-starr", "keith-moon", "sean-lennon"],
+  "note": "John Lennon et Yoko Ono seulement ; les autres (Clapton et Starr en 1969-1970, Moon, Sean Lennon) : musiciens d'un disque ou d'un concert. Album : celui de John Lennon, pas celui de Yoko Ono, de même titre et du même jour"
  }
 }

@@ -172,9 +172,10 @@ class IdentifiantImpose(unittest.TestCase):
 
     def test_overrides_lus(self):
         with mock.patch.object(enrich.build, "parse_seeds", return_value=(None, None, {"x": {"id": "x"}, "y": {"id": "y"}}, None)), \
-             mock.patch.object(enrich.build, "load_json", return_value={"x": {"mbid": None}, "y": {"country": "FR"}}):
+             mock.patch.object(enrich.build, "load_json", return_value={"x": {"mbid": None}, "y": {"country": "FR", "album_mbid": {"T": "id"}}}):
             arts = enrich.load_artists()
         self.assertEqual(("pin" in arts["x"], arts["x"].get("pin"), "pin" in arts["y"]), (True, None, False))
+        self.assertEqual(arts["y"]["album_ids"], {"T": "id"})  # album de même titre qu'un autre de l'artiste
 
 
 class RapprochementAlbum(unittest.TestCase):

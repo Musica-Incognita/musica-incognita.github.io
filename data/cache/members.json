@@ -131715,6 +131715,108 @@ null
 ]
 }
 ],
+"plastic-ono-band": [
+{
+"mbid": "4d5447d7-c61c-4120-ba1b-d7f471d385b9",
+"name": "John Lennon",
+"spans": [
+[
+"1969",
+"1974"
+]
+]
+},
+{
+"mbid": "b0b33754-a664-43b7-ba00-be0dc4ec2396",
+"name": "Yoko Ono",
+"spans": [
+[
+"1969",
+null
+]
+]
+},
+{
+"mbid": "618b6900-0618-4f1e-b835-bccb17f84294",
+"name": "Eric Clapton",
+"spans": [
+[
+"1969",
+"1969"
+]
+]
+},
+{
+"mbid": "300c4c73-33ac-4255-9d57-4e32627f5e13",
+"name": "Ringo Starr",
+"spans": [
+[
+"1969",
+"1970"
+]
+]
+},
+{
+"mbid": "eae2acb8-1ee4-476f-923d-36d8fe7b34bf",
+"name": "Alan White",
+"spans": [
+[
+"1969",
+"1971"
+]
+]
+},
+{
+"mbid": "3f114714-880f-46d7-8240-c873b4d3f3b6",
+"name": "Klaus Voormann",
+"spans": [
+[
+"1969",
+"1974"
+]
+]
+},
+{
+"mbid": "03d57156-0370-467c-b09c-7dff8f7a8854",
+"name": "Yuka Honda",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "e64bf907-c90f-4cf1-bd0c-81593b42d4d9",
+"name": "Keith Moon",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "722c6718-0c61-4db2-a8bc-993a8c5d2baf",
+"name": "Sean Ono Lennon",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "20e731f5-f54b-4dac-84d1-c7f5379c990d",
+"name": "Chris Osborne",
+"spans": [
+[
+"",
+""
+]
+]
+}
+],
 "plastics": [
 {
 "mbid": "1268f72d-7715-4e62-a5ed-b8cd067633ee",

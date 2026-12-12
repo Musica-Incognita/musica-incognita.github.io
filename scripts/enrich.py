@@ -89,11 +89,14 @@ def search_name(name):
 
 def load_artists():
     """Artistes des seeds ; « pin » : identifiant MusicBrainz imposé par data/overrides.json (« mbid », None = ne pas
-    identifier), pour corriger un homonyme que choose() ne peut pas départager."""
+    identifier), pour corriger un homonyme que choose() ne peut pas départager ; « album_ids » : identifiants imposés à des
+    albums (« album_mbid »), quand un autre disque de l'artiste porte le même titre."""
     _, _, artists, _ = build.parse_seeds(lambda *_: None)
     for aid, o in build.load_json(build.OVERRIDES, {}).items():
         if aid in artists and "mbid" in o:
             artists[aid]["pin"] = o["mbid"]
+        if aid in artists and "album_mbid" in o:
+            artists[aid]["album_ids"] = o["album_mbid"]
     return artists
 
 
@@ -374,7 +377,8 @@ def stage_export(artists):
         rgs = full.get(c["mbid"], [])
         albums = {}
         for x in a["albums"]:
-            h = match_album(x["t"], rgs, x.get("y"), x.get("k"))
+            want = a.get("album_ids", {}).get(x["t"])
+            h = next((rg for rg in rgs if rg["id"] == want), None) or match_album(x["t"], rgs, x.get("y"), x.get("k"))
             if h:
                 albums[x["t"]] = {"y": h.get("y"), "id": h["id"], "title": h["t"]}
                 if h.get("type") == "Single" and not x.get("k"):  # pas un album : signalé par build.py

@@ -26,6 +26,7 @@ Version de rupture : les anciennes adresses ne sont plus redirigées.
 - « Homme » déduit de MusicBrainz seulement sur identification sûre.
 - Plus de 240 carrières solo de membres de groupes ajoutées (David Gilmour, Thom Yorke, Ringo Starr, RZA…), et Alice Cooper.
 - 70 supergroupes reliés aux groupes de leurs membres ; 16 albums ajoutés.
+- Plastic Ono Band ajouté (John Lennon et Yoko Ono) ; l'album du même nom y est déplacé.
 - Plus de singles : remplacés chez plus de 70 artistes par l'album, l'EP ou la compilation qui les contient, ou à défaut
   par un autre disque de l'artiste.
 - Six artistes en double fusionnés : MFÖ, Tom Jobim, Júpiter Maçã, Dewa 19, Padi et Indus Creed.

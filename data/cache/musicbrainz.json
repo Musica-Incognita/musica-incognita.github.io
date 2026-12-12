@@ -3847,6 +3847,31 @@
 "albums": {},
 "queried": false
 },
+"plastic-ono-band": {
+"mbid": "84f81b32-8b3a-4914-9cff-017a52f9d16b",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1969,
+"albums": {
+"Plastic Ono Band": {
+"y": 1970,
+"id": "8be83468-4917-390d-82b6-d890f058cd22",
+"title": "John Lennon/Plastic Ono Band"
+},
+"Live Peace in Toronto 1969": {
+"y": 1969,
+"id": "0417361e-7976-3fa9-b323-dbb6db79a794",
+"title": "Live Peace in Toronto 1969"
+},
+"Some Time in New York City": {
+"y": 1972,
+"id": "e5153705-e798-343c-aeaf-1777db763dd6",
+"title": "Some Time in New York City"
+}
+},
+"queried": true
+},
 "stolen-babies": {
 "mbid": "9367f0a6-e2ab-41cc-921f-d2bc80dc7944",
 "country": "US",
