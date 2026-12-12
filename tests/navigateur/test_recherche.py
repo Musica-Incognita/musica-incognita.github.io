@@ -19,7 +19,7 @@ class Recherche(PageTest):
         expect(p.locator("#sugg")).to_have_class(re.compile(r"\bopen\b"))
         expect(q).to_have_attribute("aria-expanded", "true")
         expect(q).to_have_attribute("aria-activedescendant", "sugg-0")
-        expect(p.locator("#sugg-0")).to_have_attribute("href", "/g/jungle/")
+        expect(p.locator("#sugg-0")).to_have_attribute("href", "/subgenre/jungle/")
         q.press("ArrowDown")
         expect(q).to_have_attribute("aria-activedescendant", "sugg-1")
         expect(p.locator("#sugg-1")).to_have_attribute("aria-selected", "true")
@@ -27,7 +27,7 @@ class Recherche(PageTest):
         q.press("ArrowUp")
         expect(q).to_have_attribute("aria-activedescendant", "sugg-0")
         q.press("Enter")
-        expect(p).to_have_url(re.compile(r"/g/jungle/\?lang=fr$"))
+        expect(p).to_have_url(re.compile(r"/subgenre/jungle/\?lang=fr$"))
         expect(self.h2()).to_have_text("Jungle")
         expect(q).to_have_value("")
         expect(q).to_have_attribute("aria-expanded", "false")
@@ -37,10 +37,21 @@ class Recherche(PageTest):
         p = self.page
         self.open("/?lang=fr")
         p.fill("#q", "the beatles")
-        p.click('#sugg a[href="/a/the-beatles/"] >> nth=0')
+        p.click('#sugg a[href="/artist/the-beatles/"] >> nth=0')
         expect(self.h2()).to_have_text("The Beatles")
         expect(p.locator("#q")).to_have_value("")
         expect(p.locator("#sugg")).not_to_have_class(re.compile(r"\bopen\b"))
+
+    def test_ponctuation_espaces_et_majuscules_facultatifs(self):
+        # « dr dre » trouve « Dr. Dre » : ni la ponctuation, ni les espaces, ni les majuscules, ni les accents ne comptent
+        p = self.page
+        self.open("/?lang=fr")
+        for saisie, href in (("dr dre", "/artist/dr-dre/"), ("DRDRE", "/artist/dr-dre/"), ("ac dc", "/artist/ac-dc/"),
+                             ("clin d oeil", "/artist/jazz-liberatorz/"), ("motorhead", "/artist/motorhead/"),
+                             ("simon and garfunkel", "/artist/simon-garfunkel/")):
+            with self.subTest(saisie=saisie):
+                p.fill("#q", saisie)
+                expect(p.locator(f'#sugg a[href="{href}"]').first).to_be_visible()
 
     def test_echap_ferme_et_vide(self):
         q = self.page.locator("#q")

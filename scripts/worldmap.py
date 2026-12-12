@@ -11,7 +11,11 @@ d'étiquette de Natural Earth ; chaque pays a la boîte de son territoire princi
 import json
 import math
 import urllib.request
+import sys
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import build  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 SRC = "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_admin_0_countries.geojson"
@@ -70,7 +74,7 @@ def code_of(props):
 def main():
     if not RAW.exists():
         RAW.parent.mkdir(parents=True, exist_ok=True)
-        req = urllib.request.Request(SRC, headers={"User-Agent": "musica-incognita-build"})
+        req = urllib.request.Request(SRC, headers={"User-Agent": build.USER_AGENT})
         RAW.write_bytes(urllib.request.urlopen(req, timeout=60).read())
     feats = json.loads(RAW.read_text(encoding="utf-8"))["features"]
     # échelle : la carte fait WIDTH unités de large ; origine en haut à gauche, après retrait de l'Antarctique

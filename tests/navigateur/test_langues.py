@@ -19,6 +19,16 @@ class Langues(PageTest):
         expect(p.locator("#rank")).to_contain_text("Album ranking")
         self.assertEqual([re.search(r"i18n/(\w+)\.js", u).group(1) for u in vus], ["fr", "en"])
 
+    def test_dates_de_debut_et_de_fin(self):
+        # une seule ligne : naissance (– décès) d'une personne, formation ou période d'activité d'un groupe
+        for lang, mort, vivant, fini, actif in (("fr", "Vie", "Naissance", "Activité", "Formé en"),
+                                                ("en", "Lived", "Born", "Active", "Formed in"),
+                                                ("es", "Vida", "Nacimiento", "Actividad", "Formado en")):
+            for artiste, libelle, valeur in (("david-bowie", mort, "1947 – 2016"), ("bjork", vivant, "1965"),
+                                             ("the-beatles", fini, "1960 – 1970"), ("radiohead", actif, "1991")):
+                self.open(f"/artist/{artiste}/?lang={lang}")
+                expect(self.page.locator(".infobox tr").nth(3)).to_have_text(libelle + valeur)
+
     def test_un_bouton_par_langue(self):
         p = self.page
         self.open("/")
@@ -54,32 +64,40 @@ class Langues(PageTest):
     def test_lien_wikipedia_dans_la_langue_sinon_en_anglais(self):
         p = self.page
         lien = p.locator(".infobox a[hreflang]")
-        self.open("/a/the-beatles/?lang=fr")
+        self.open("/artist/the-beatles/?lang=fr")
         expect(lien).to_have_attribute("href", "https://fr.wikipedia.org/wiki/The_Beatles")
         expect(lien).to_have_text("The Beatles")
         # première ligne de l'encadré, titré « Informations générales » (le nom est déjà le titre de la page)
         expect(p.locator(".infobox caption")).to_have_text("Informations générales")
         expect(p.locator(".infobox tr").first).to_contain_text("Wikipédia")
         # pas d'article en français : l'article anglais, langue signalée
-        self.open("/a/nadja/?lang=fr")
+        self.open("/artist/nadja/?lang=fr")
         expect(lien).to_have_attribute("href", "https://en.wikipedia.org/wiki/Nadja_(band)")
         expect(p.locator(".infobox td:has(a[hreflang]) small")).to_have_text("(anglais)")
         self.choose_lang("en")
         expect(lien).to_have_attribute("href", "https://en.wikipedia.org/wiki/Nadja_(band)")
         expect(p.locator(".infobox td:has(a[hreflang]) small")).to_have_count(0)
         # en anglais, article en français seulement : celui-ci, langue signalée
-        self.open("/a/partyraiser/?lang=en")
+        self.open("/artist/partyraiser/?lang=en")
         expect(lien).to_have_attribute("href", "https://fr.wikipedia.org/wiki/Wesley_van_Swol")
         expect(p.locator(".infobox td:has(a[hreflang]) small")).to_have_text("(French)")
         # en espagnol : article espagnol, sinon anglais
-        self.open("/a/the-beatles/?lang=es")
+        self.open("/artist/the-beatles/?lang=es")
         expect(lien).to_have_attribute("href", "https://es.wikipedia.org/wiki/The_Beatles")
         expect(p.locator(".infobox caption")).to_have_text("Información general")
-        self.open("/a/the-bodysnatchers/?lang=es")
+        self.open("/artist/the-bodysnatchers/?lang=es")
         expect(lien).to_have_attribute("href", "https://en.wikipedia.org/wiki/The_Bodysnatchers_(band)")
         expect(p.locator(".infobox td:has(a[hreflang]) small")).to_have_text("(inglés)")
-        # sans article : pas de ligne
-        self.open("/a/the-faces/?lang=en")
+        # dans aucune langue du site : l'article coréen, langue signalée
+        self.open("/artist/eoddeonnal/?lang=fr")
+        self.assertTrue(lien.get_attribute("href").startswith("https://ko.wikipedia.org/wiki/"))
+        expect(lien).to_have_text("어떤날")
+        expect(p.locator(".infobox td:has(a[hreflang]) small")).to_have_text("(coréen)")
+        # duo sans article commun : celui de chacun
+        self.open("/artist/miss-kittin-the-hacker/?lang=fr")
+        self.assertEqual(lien.all_text_contents(), ["Miss Kittin", "The Hacker"])
+        # sans article : pas de lien
+        self.open("/artist/conqueror/?lang=en")
         expect(lien).to_have_count(0)
 
     def test_langue_du_navigateur_inconnue_langue_par_defaut(self):

@@ -27,6 +27,15 @@ class Mobile(PageTest):
         self.assertTrue(self.inert("#side"))
         self.assertFalse(self.inert("main"))
 
+    def test_page_courte_sans_defilement(self):
+        # en-tête sur deux rangées : une page courte tient dans l'écran, pied de page collé en bas (404, recherche courte)
+        for path in ("/inexistant/", "/?country=AD&lang=fr"):
+            with self.subTest(path=path):
+                self.open(path)
+                self.assertEqual(self.js("document.documentElement.scrollHeight - innerHeight"), 0)
+                bas = self.page.locator("main").evaluate("e => e.getBoundingClientRect().bottom")
+                self.assertAlmostEqual(bas, self.js("innerHeight"), delta=1)
+
     def test_bouton_fermer(self):
         p = self.page
         self.open("/?lang=fr")
@@ -39,9 +48,9 @@ class Mobile(PageTest):
         p = self.page
         self.open("/?lang=fr")
         p.click("#menu")
-        p.click("#foldSex summary")
-        p.check('#fSex input[value="f"]')
-        p.check("#fCanon")
+        p.click("#foldComp summary")
+        p.check('#fComp input[value="f"]')
+        p.check("#fRanked")
         expect(p.locator("#menu .badge")).to_have_text("2")
         expect(p.locator("#menu")).to_have_attribute("aria-label", "Filtres (2)")
 
@@ -49,9 +58,9 @@ class Mobile(PageTest):
         p = self.page
         self.open("/?lang=fr")
         p.click("#menu")
-        p.click("#foldSty summary")
-        p.click('#tree a[href="/f/rock/"]')
-        expect(p).to_have_url(re.compile(r"/f/rock/\?lang=fr$"))
+        p.click("#foldSubgenre summary")
+        p.click('#tree a[href="/family/rock/"]')
+        expect(p).to_have_url(re.compile(r"/family/rock/\?lang=fr$"))
         expect(p.locator("body")).not_to_have_class(re.compile(r"\bnav\b"))
         self.assertTrue(self.inert("#side"))
 

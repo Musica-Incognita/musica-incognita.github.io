@@ -12,7 +12,7 @@ class Ecoute(PageTest):
 
     def test_premier_clic_menu_puis_service_memorise(self):
         p = self.page
-        self.open("/a/the-beatles/?lang=fr")
+        self.open("/artist/the-beatles/?lang=fr")
         ls = p.locator(".ls").first
         # pas encore de service : un seul bouton « Écouter », qui ouvre le menu (Tidal en tête)
         expect(ls.locator("a.lsgo")).to_have_count(0)
@@ -42,7 +42,7 @@ class Ecoute(PageTest):
         expect(p.locator(".ls .lsm")).to_have_count(0)
         self.assertEqual(p.evaluate("localStorage.getItem('mi-listen')"), "deezer")
         # gardé d'une page à l'autre ; le réglage du menu « Paramètres » le montre
-        self.open("/g/shoegaze/?lang=fr")
+        self.open("/subgenre/shoegaze/?lang=fr")
         expect(p.locator(".ls a.lsgo").first).to_have_text("Deezer")
         self.settings()
         expect(p.locator("#listensel")).to_have_value("deezer")
@@ -55,7 +55,7 @@ class Ecoute(PageTest):
 
     def test_menu_au_clavier_et_fermeture(self):
         p = self.page
-        self.open("/a/the-beatles/?lang=fr")
+        self.open("/artist/the-beatles/?lang=fr")
         b = p.locator(".ls .lsm").first
         b.focus()
         p.keyboard.press("Enter")

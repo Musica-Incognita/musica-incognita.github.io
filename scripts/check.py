@@ -6,7 +6,7 @@
 
 1. Contrôles statiques (src/) : tokens du design system inutilisés, variables CSS non déclarées, valeurs écrites en
    dur hors du bloc :root (avec ou sans unité, hors valeurs structurelles admises, voir
-   docs/design-system/fondations.md), attributs style, footer immuable.
+   docs/design-system/foundations.md), attributs style, footer immuable.
 2. Fichiers : le site construit contient tout ce que la page et le manifeste appellent ; une page par adresse
    (artistes, sous-genres, familles…), chacune avec titre, description et image d'aperçu existante.
 3. Pages ouvertes dans Chromium, servies comme sur GitHub Pages (scripts/server.py) : aucune erreur JavaScript ni
@@ -39,23 +39,22 @@ LOCAL_VARS = re.compile(r"--(fc|fs|tint|clip|row-p|item-p|[cpk]-[a-z0-9]+)$")
 ALLOWED = {"0", "1", "-1", "1fr", "100%", "50%", "-50%", "1%", "-105%", "4"}
 ALLOWED_PROPS = {"grid-area", "unicode-range"}
 
-DOM_ROUTES = ["/?lang=fr", "/f/rock/?lang=en", "/g/british-invasion/?lang=fr", "/a/the-beatles/?lang=fr",
-              "/ranking/?lang=en", "/?lang=fr&country=FR&dec=1970", "/a/goldie/?lang=fr&sty=jungle",
+DOM_ROUTES = ["/?lang=fr", "/family/rock/?lang=en", "/subgenre/british-invasion/?lang=fr", "/artist/the-beatles/?lang=fr",
+              "/ranking/?lang=en", "/?lang=fr&country=FR&decade=1970", "/artist/goldie/?lang=fr&subgenre=jungle",
               "/about/?lang=en", "/api/?lang=fr"]
-SHOTS = [("1400,1000", "", "/a/the-beatles/?lang=fr"), ("1400,1000", "", "/?lang=fr"),
-         ("1400,1000", "--force-dark-mode", "/?lang=fr"), ("1400,1000", "--force-dark-mode", "/g/british-invasion/?lang=fr"),
-         ("1400,1000", "", "/ranking/?lang=fr"), ("1400,1000", "", "/f/rock/?lang=fr&country=FR"),
-         ("1400,1000", "", "/about/?lang=en"), ("1400,1000", "", "/api/?lang=en"), ("400,1000", "", "/a/the-beatles/?lang=fr"),
+SHOTS = [("1400,1000", "", "/artist/the-beatles/?lang=fr"), ("1400,1000", "", "/?lang=fr"),
+         ("1400,1000", "--force-dark-mode", "/?lang=fr"), ("1400,1000", "--force-dark-mode", "/subgenre/british-invasion/?lang=fr"),
+         ("1400,1000", "", "/ranking/?lang=fr"), ("1400,1000", "", "/family/rock/?lang=fr&country=FR"),
+         ("1400,1000", "", "/about/?lang=en"), ("1400,1000", "", "/api/?lang=en"), ("400,1000", "", "/artist/the-beatles/?lang=fr"),
          ("400,1000", "--force-dark-mode", "/ranking/?lang=fr")]
 # adresses à risque : paramètres inconnus ou forgés, identifiants absents ou mal encodés. Chaque page doit s'afficher
 # sans erreur JavaScript, et aucune valeur de l'URL ne doit arriver telle quelle dans la page. Une adresse inconnue
-# reçoit 404.html du serveur : les identifiants inconnus passent donc par d'anciens liens en #/…, que l'accueil
-# convertit et que l'application traite (« Page introuvable »).
+# reçoit 404.html du serveur ; un « # » dans l'adresse est ignoré.
 XSS = "<img src=x onerror=document.title='XSS'>"
-ROBUST_ROUTES = ["/?sty=inconnu", "/?sex=q&country=ZZ&canon=x", "/ranking/?dec=1975,abc", f"/?dec={XSS}",
-                 f"/?country={XSS}&sty={XSS}", "/#/a/inconnu", "/#/g/inconnu", "/#/f/inconnu", "/#/a/%E0", "/#/g/%",
-                 "/#/inconnu", "/?lang=en&sty=jungle&dec=1990&sex=f,x#/r", "/#/a/the-beatles", "/f/bass-music-uk/",
-                 "/a/knaan/", "/#/a/constructor", "/#/g/toString", "/#/f/__proto__", "/?sty=constructor&country=toString"]
+ROBUST_ROUTES = ["/?subgenre=inconnu", "/?comp=q&country=ZZ&ranked=x", "/ranking/?decade=1975,abc", f"/?decade={XSS}",
+                 f"/?country={XSS}&subgenre={XSS}", "/artist/inconnu/", "/subgenre/inconnu/", "/family/inconnu/", "/artist/%E0/", "/inconnu/",
+                 "/?lang=en&subgenre=jungle&decade=1990&comp=f,fx", "/#/a/the-beatles", "/artist/constructor/", "/family/__proto__/",
+                 "/?subgenre=constructor&country=toString"]
 CHROME = ["chromium", "--headless=new", "--disable-gpu", "--no-sandbox", "--hide-scrollbars"]
 
 
@@ -67,7 +66,7 @@ def site_dir(base):
 def static_checks():
     s = (ROOT / "src" / "style.css").read_text(encoding="utf-8")
     js = (ROOT / "src" / "app.js").read_text(encoding="utf-8")
-    pages = "".join((ROOT / "src" / f).read_text(encoding="utf-8") for f in ("index.html", "404.html"))
+    pages = (ROOT / "src" / "index.html").read_text(encoding="utf-8")
     i = s.index(":root{")
     root = s[i:s.index("}", i)]
     toks = set(re.findall(r"(--[a-z0-9-]+):", root))
@@ -91,7 +90,7 @@ def static_checks():
         ("variables utilisées mais non déclarées", sorted(v for v in used - toks if not LOCAL_VARS.match(v))),
         ("valeurs écrites en dur hors :root", hard),
         ("attributs style / .style en JS", re.findall(r'style="', js + pages) + re.findall(r"\.style\.", js)),
-        ("pied de page modifié", [] if FOOTER in js and FOOTER in pages else ["« Made with ♥ and Claude Code » introuvable"]),
+        ("pied de page modifié", [] if FOOTER in js else ["« Made with ♥ and Claude Code » introuvable"]),
     ]
     return report("Contrôles statiques", results)
 
@@ -104,7 +103,7 @@ def i18n_checks():
     import build
     langs = build.ui_languages()
     code = (ROOT / "src" / "app.js").read_text(encoding="utf-8")
-    pages = "".join((ROOT / "src" / f).read_text(encoding="utf-8") for f in ("index.html", "404.html"))
+    pages = (ROOT / "src" / "index.html").read_text(encoding="utf-8")
     # clés : chaînes « section.nom » ; appelées = T('…') et pages ; citées = toute chaîne de ce genre (conditions, listes)
     html_keys = set(re.findall(r'data-i18n(?:-[a-z-]+)?="([\w.]+)"', pages))
     called = set(re.findall(r"\bT\('([a-z]+\.\w+)'", code)) | html_keys
@@ -163,11 +162,7 @@ def data_checks():
         no_en += [f"{f.stem}: {l['id']}" for l in db["charts"]["lists"] if l["id"] not in tr["charts"]
                   and re.search(r"\b(des|vote|ventes|lecteurs|siècle|meilleures)\b", l["name"] + " " + l["short"], re.I)]
     print(f"  traductions manquantes (pays, classements) : {', '.join(no_en) or 'aucune'}")
-    pages = {"#/ranking", "#/about", "#/map", "#/api"}  # pages sans identifiant
-    bad = [r for r in db.get("alias", {}).values() if r not in pages and (not re.match(r"#/(a|g|f)/", r)
-           or r.split("/", 3)[2] not in {"a": arts, "g": {s["id"] for s in db["subgenres"]}, "f": {f["id"] for f in db["families"]}}[r[2]])]
-    print(f"  anciennes adresses menant à une page inexistante : {', '.join(bad) or 'aucune'}")
-    return not (miss or empty or absent or no_en or bad)
+    return not (miss or empty or absent or no_en)
 
 
 def unit_tests():
@@ -223,7 +218,7 @@ def unpack_check(site, base):
             x.pop("mb", None); x.pop("v", None)
     for g in db["charts"]["albums"]:
         g.pop("m", None)
-    db["stats"] = {k: v for k, v in db["stats"].items() if k not in ("mb", "verifiedAlbums", "women", "families")}
+    db["stats"] = {k: v for k, v in db["stats"].items() if k not in ("mb", "verifiedAlbums", "withWomen", "families")}
     del db["i18n"]  # traductions des données : servies à part (assets/i18n/<code>.js)
     diff = sorted(k for k in set(db) | set(got) if db.get(k) != got.get(k))
     print(f"  clés différentes : {', '.join(diff) or 'aucune'}")
@@ -270,16 +265,16 @@ def file_checks(site):
     if man.exists():
         missing += [f"manifeste → {u}" for u in re.findall(r'"src": "([^"]+)"', man.read_text(encoding="utf-8"))
                     if not (man.parent / u).exists()]
-    for f in ("favicon.ico", "apple-touch-icon.png", "assets/og.png", "docs/design-system/catalogue.html", "robots.txt",
-              "api/index.json", "api/charts.json"):
+    for f in ("favicon.ico", "apple-touch-icon.png", "assets/og.png", "docs/design-system/catalogue.html", "docs/design-system/catalogue.fr.html", "robots.txt",
+              "api/index.json", "api/ranking.json"):
         if not (site / f).exists():
             missing.append(f)
     results = [("fichiers manquants", missing)]
     db = ROOT / "data" / "db.json"
     if site != ROOT and db.exists():  # pages par adresse (depuis la réorganisation en _site/)
         d = json.loads(db.read_text(encoding="utf-8"))
-        want = {""} | {f"f/{x['id']}" for x in d["families"]} | {f"g/{x['id']}" for x in d["subgenres"]} \
-            | {f"a/{x['id']}" for x in d["artists"]} | {"ranking", "about", "map", "api"}
+        want = {""} | {f"family/{x['id']}" for x in d["families"]} | {f"subgenre/{x['id']}" for x in d["subgenres"]} \
+            | {f"artist/{x['id']}" for x in d["artists"]} | {"ranking", "about", "map", "api"}
         bad = [f"/{w}/ absente" for w in sorted(want) if not (site / w / "index.html").exists()]
         for w in sorted(want):
             f = site / w / "index.html"

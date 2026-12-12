@@ -1,46 +1,51 @@
-# Mise en page sur mobile (800 px ou moins)
+# Mobile layout (800 px or less)
 
-Tout ce qui n'est pas listé ici est identique à l'ordinateur. Règles dans le bloc `@media (max-width:800px)` de
-`src/style.css` : c'est le seul point de rupture. Les éléments propres au mobile (`.mob`, `.drawer-top`, `#ov`) sont
-masqués par défaut et affichés dans ce bloc.
+*English · [Français](mobile.fr.md)*
 
-| Accueil | Tiroir des filtres | Sous-genre | Classement (sombre) |
+Anything not listed here is identical to the desktop. Rules are in the `@media (max-width:800px)` block of
+`src/style.css`: it is the only breakpoint. Mobile-only elements (`.mob`, `.drawer-top`, `#ov`) are hidden by default and
+shown in that block.
+
+| Home page | Filter drawer | Subgenre | Ranking |
 |---|---|---|---|
-| ![](captures/mobile-accueil.png) | ![](captures/mobile-tiroir-filtres.png) | ![](captures/mobile-sous-genre.png) | ![](captures/mobile-classement.png) |
+| ![](screenshots/mobile-home.png) | ![](screenshots/mobile-filter-drawer.png) | ![](screenshots/mobile-subgenre.png) | ![](screenshots/mobile-ranking.png) |
 
-## Tokens modifiés
-- `--control-h` : 44 px (au lieu de 40) ; `--check` : 20 px (au lieu de 16). Cibles tactiles plus grandes.
+## Modified tokens
+- `--control-h`: 44 px (instead of 40); `--check`: 20 px (instead of 16). Larger touch targets.
 
-## En-tête sur deux lignes
+## Two-line header
 ```
 ┌───────────────────────────────────────────────┐
-│ ◉ Musica          ★   🌐   EN|FR   ☾          │
+│ ◉ Musica                        ★   ◍   ⚙     │
 │   Incognita                                   │
-│ ⚟ [ 🔍 Chercher un artiste, un album…  ]  ⚄   │
+│ ⚟ [ 🔍 Search for an artist, album…    ]  ⚄   │
 └───────────────────────────────────────────────┘
 ```
-- Grille de 5 colonnes, hauteur automatique, marges `--s-3`.
-- Ligne 1 : logo + nom du site sur deux lignes (`--t-title-mob` ; sous 360 px, logo seul, nom gardé pour les
-  lecteurs d'écran), « Classement » (★ seule), « Carte » (icône seule), « Paramètres »
-  (roue dentée, menu aligné à droite sous le bouton). Les boutons à icône seule sont ronds (`--control-h` de côté).
-- Ligne 2 : bouton « Filtres » (avec badge du nombre de filtres actifs : pastille `--link`), recherche pleine largeur,
-  « Artiste au hasard » (icône seule).
-- Masqués : le bouton ☰, les libellés de « Classement », « Carte » et « Artiste au hasard », la touche `/`.
-- Champs en `--t-lead` (16 px), pour éviter le zoom automatique d'iOS ; texte d'aide en `--t-ui`.
+- 5-column grid, automatic height, `--s-3` side margins, 15 px at the top and 14 px at the bottom (plus the rule): 130 px in all. The page (`body` as a column) fills the visible screen
+  (`--viewport-h`: `100dvh`) and the content takes the rest: a short page does not scroll.
+- Line 1: logo + site name on two lines (`--t-title-mob`; below 360 px, logo only, name kept for
+  screen readers), “Album ranking” (★ only), “Map” (icon only), “Settings”
+  (cogwheel, menu right-aligned under the button). Icon-only buttons are round (`--control-h` wide).
+- Line 2: “Filters” button (with a badge for the number of active filters: `--link` dot), full-width search,
+  “Random artist” (icon only).
+- Hidden: the ☰ button, the labels of “Album ranking”, “Map” and “Random artist”, the `/` key.
+- Fields in `--t-lead` (16 px), to avoid iOS's automatic zoom; placeholder in `--t-ui`.
 
-## Filtres en tiroir
-- La colonne devient un tiroir fixé à gauche (`--drawer-w` : 330 px ou 86 % de l'écran), fond `--bg`, ombre `--shadow-drawer`,
-  ouvert par le bouton « Filtres » (glissement en `--dur`).
-- Voile `--scrim` derrière ; la page ne défile plus tant que le tiroir est ouvert.
-- En tête du tiroir : « Filtres » et bouton « Fermer ».
-- Lignes plus hautes : cases et sous-genres avec marge `--s-2`, options des listes avec `--s-3`, texte en `--t-body`.
+## Filters in a drawer
+- The column becomes a drawer fixed on the left (`--drawer-w`: 330 px or 86% of the screen), `--bg` background, `--shadow-drawer` shadow,
+  opened by the “Filters” button (slides in `--dur`).
+- `--scrim` behind it; the page no longer scrolls while the drawer is open.
+- At the top of the drawer: “Filters” and a “Close” button.
+- Taller lines: checkboxes and subgenres with `--s-2` padding, list options with `--s-3`, `--t-body` text.
 
-## Contenus
-- `main` sans filet ; contenu pleine largeur.
-- `h3` en `--t-md`.
-- Accueil : une seule colonne de cartes ; chiffres clés plus serrés (`--s-4`).
-- **Infobox** : ne flotte plus, pleine largeur, au-dessus du texte.
-- **Tableaux en fiches** : chaque ligne devient une carte (bordure `--line`, rayon `--r-md`, fond `--box`, marge
-  `--s-3`) ; la ligne d'en-têtes disparaît et chaque valeur est précédée de son libellé (« Origine : … », en `--t-xs`
-  `--mut`). Le numéro et le nom restent sur la même ligne, le nom en `--t-lead`. Au classement, rang et « ex æquo »
-  sont sur une ligne.
+## Content
+- `main` without a rule; full-width content.
+- `h3` in `--t-md`.
+- Artist page: band reduced to the name, centred (breadcrumb hidden); full-width information block against the
+  band, without its “General information” caption (hidden on screen, kept for screen readers).
+- Home page: a single column of cards; key figures closer together (`--s-4`).
+- **Infobox**: no longer floats, full width, above the text.
+- **Tables as cards**: each row becomes a card (`--line` border, `--r-md` radius, `--box` background, `--s-3`
+  padding); the header row disappears and each value is preceded by its label (“Origin: …”, in `--t-xs`
+  `--mut`). The number and the name stay on the same line, the name in `--t-lead`. In the ranking, the rank and joint
+  places are on one line.

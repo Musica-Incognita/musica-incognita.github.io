@@ -1,0 +1,51 @@
+# Mise en page sur ordinateur (plus de 800 px)
+
+*[English](web.md) · Français*
+
+![Accueil sur ordinateur](screenshots/web-home.png)
+
+## Grille générale
+
+```
+┌──────────────────────────────────── en-tête (85 px, collant) ───────────────────────────────────┐
+│ ◉ Musica Incognita      [ 🔍 Chercher un artiste…            / ]  ⚄ Artiste au hasard  ★ Classement  ◍ Carte  ⚙ │
+├──────────────┬──────────────────────────────────────────────────────────────────────────────────┤
+│ Filtres      │ (Filtres actifs)                                                                 │
+│ 260 px       │ ┌ bandeau teinté pleine largeur ─────────────────────────────────────────────┐   │
+│ collant,     │ │ fil d'Ariane / titre / sous-titre                                           │   │
+│ défile       │ └──────────────────────────── filet 4 px couleur de famille ──────────────────┘   │
+│ seul         │ contenu (marges latérales --gutter : 16 à 40 px)          ┌ infobox 300 px ┐      │
+│              │ (fiche artiste : colonne d'informations 380 px collée à droite, du bandeau au pied)   │
+│ fond --page  │ fond --bg, filet gauche --line                            └────────────────┘      │
+└──────────────┴──────────────────────────────────────────────────────────────────────────────────┘
+```
+
+- `.layout` : grille `--side-w` (260 px) + reste. Le bouton ☰ masque la colonne (`body.side-off`), le contenu prend
+  alors toute la largeur ; le choix est mémorisé.
+- La colonne des filtres est collante sous l'en-tête et défile seule (barre de défilement fine) ; son en-tête
+  (« Filtres » et bouton de repli, sans marge haute) reste fixe quand elle défile ; « Réinitialiser les filtres » est
+  séparé du reste par l'espacement seul (pas de filet).
+- `main` : fond `--bg`, filet gauche `--line`, marge basse `--foot-p` (comme au-dessus de la signature du pied de page). Contenu dans `.w` avec des marges `--gutter`.
+  Le filet du pied de page va de la colonne des filtres au bord droit de l'écran (marges `--gutter` intérieures).
+
+## En-tête
+- Une ligne de `--header-h` (85 px), collante, fond `--bg`, filet bas `--line`, marges `0 --s-6`, écart `--s-3`.
+- Ordre : logo + titre (dans la colonne des filtres, alignés à gauche sur son contenu) · recherche (prend toute la place restante) · « Artiste au hasard » · « Classement des albums » ·
+  « Carte » · « Paramètres » (roue dentée : thème et langue). Les boutons ont la largeur de leur texte, avec le même
+  écart `--s-3` entre chacun et avec la recherche.
+- Écran moyen, pour rester sur une ligne : « Carte » et « Artiste au hasard » en icône seule de 801 à 1 250 px, et aussi
+  « Classement des albums » de 801 à 1 000 px (libellé en infobulle).
+- Colonne des filtres : titre « Filtres » et, à droite, bouton pour la replier (flèche vers l'extérieur) ; repliée, elle
+  devient un rail de `--rail-w` qui ne garde que le bouton menu (☰). Ouverture et fermeture animées en JS (largeur,
+  `--dur-side`, `--ease-side` ; aucune animation si l'utilisateur réduit les animations), état mémorisé (`mi-side`).
+- Les éléments propres au mobile (bouton « Filtres », en-tête du tiroir, voile) sont masqués ; le bloc mobile les affiche.
+
+## Contenus
+- **Accueil** : bandeau centré, puis cartes de familles en colonnes de `--col-min` (340 px) minimum (`.cols`, `auto-fit`), écart
+  `--s-4` ; trois colonnes sur un grand écran.
+- **Infobox** : flotte à droite du texte (300 px), le texte et les listes l'entourent.
+- **Tableaux** : vrais tableaux, en-têtes visibles, survol de ligne.
+
+## Points de rupture
+- 800 px : passage à la mise en page mobile (voir [mobile.fr.md](mobile.fr.md)).
+- La largeur des colonnes de l'accueil s'adapte sans point de rupture (`minmax(--col-min, 1fr)`).

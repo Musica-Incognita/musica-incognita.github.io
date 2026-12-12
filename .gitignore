@@ -1,8 +1,8 @@
 __pycache__/
 *.pyc
 /tmp/
-# copies de pages de sites tiers (classements) : retéléchargées par scripts/canon.py
-data/cache/raw/canon/
+# copies de pages de sites tiers (classements) : retéléchargées par scripts/charts.py
+data/cache/raw/charts/
 # fond de carte brut (Natural Earth) : retéléchargé par scripts/worldmap.py
 data/cache/raw/naturalearth/
 .env

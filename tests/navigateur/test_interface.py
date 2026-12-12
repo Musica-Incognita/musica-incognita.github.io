@@ -8,14 +8,14 @@ from commun import PageTest, expect
 class Interface(PageTest):
     def test_langue_du_navigateur_puis_changement_sans_rechargement(self):
         p = self.page
-        self.open("/a/the-beatles/")
+        self.open("/artist/the-beatles/")
         expect(p.locator("html")).to_have_attribute("lang", "fr")
         expect(p.locator("#rank")).to_contain_text("Classement des albums")
         self.mark()
         self.choose_lang("en")
         expect(p.locator("html")).to_have_attribute("lang", "en")
         expect(p.locator("#rank")).to_contain_text("Album ranking")
-        expect(p.locator("#main h3").first).to_have_text("Where to start")
+        expect(p.locator("#main h3").first).to_have_text("Essential albums")
         expect(p.locator("#q")).to_have_attribute("placeholder", re.compile("^Search"))
         self.assertTrue(self.same_page())
         # choix mémorisé
@@ -56,7 +56,7 @@ class Interface(PageTest):
 
     def test_filet_multicolore_recopie(self):
         # --rainbow est calculé par app.js depuis les couleurs des familles et recopié dans le :root de style.css pour la
-        # page 404 (sans app.js) : les deux doivent rester égaux
+        # l'affichage avant app.js et le catalogue : les deux doivent rester égaux
         p = self.page
         self.open("/")
         css = p.evaluate("fetch([...document.styleSheets].find(s => s.href && s.href.includes('app.css')).href).then(r => r.text())")
@@ -66,11 +66,11 @@ class Interface(PageTest):
 
     def test_bandeau_aux_couleurs_de_l_accueil_sauf_familles(self):
         p = self.page
-        for path, fam in (("/ranking/", False), ("/map/", False), ("/about/", False), ("/f/rock/", True),
-                          ("/g/british-invasion/", True), ("/a/the-beatles/", True)):
+        for path, fam in (("/ranking/", False), ("/map/", False), ("/about/", False), ("/family/rock/", True),
+                          ("/subgenre/british-invasion/", True), ("/artist/the-beatles/", True)):
             self.open(path + "?lang=fr")
             self.assertEqual(p.locator(".ph").evaluate("e => e.classList.contains('fam')"), fam, path)
-        p.goto(self.base + "/inexistant/")  # page 404, sans app.js
+        self.open("/inexistant/")
         self.assertEqual(p.locator(".ph").evaluate("e => getComputedStyle(e).borderImageSource.startsWith('linear-gradient')"), True)
 
     def test_menu_parametres(self):
@@ -108,7 +108,7 @@ class Interface(PageTest):
 
     def test_etoile_affiche_les_classements_de_l_album(self):
         p = self.page
-        self.open("/a/the-beatles/?lang=fr")
+        self.open("/artist/the-beatles/?lang=fr")
         etoile, ligne = p.locator("ol.al button.star").first, p.locator("ol.al .al-c").first
         # classements masqués au départ ; noms des classements au survol de l'étoile
         expect(ligne).to_be_hidden()
@@ -124,13 +124,174 @@ class Interface(PageTest):
         etoile.click()
         expect(ligne).to_be_hidden()
 
-    def test_phrase_d_introduction_jamais_masculine_par_defaut(self):
-        # régression : « est un artiste » pour une personne non binaire ou à la composition non vérifiée
+    def test_albums_replies_a_partir_de_cinq(self):
+        # 5 albums ou plus : 3 affichés, « Afficher plus » montre les autres ; 4 ou moins : tous, sans bouton
         p = self.page
-        for path, texte in (("/a/arca/?lang=fr", "est un·e artiste"), ("/a/rrose/?lang=fr", "est un·e artiste"),
-                            ("/a/arca/?lang=es", "es un/a artista"), ("/a/elvis-presley/?lang=fr", "est un artiste")):
-            self.open(path)
-            expect(p.locator("#main p.lead").first).to_contain_text(texte)
+        self.open("/artist/the-beatles/?lang=fr")
+        albums, bouton = p.locator("ol.al > li:visible"), p.locator("#albMore")
+        expect(albums).to_have_count(3)
+        expect(bouton).to_have_text("Afficher plus (5 albums)")
+        bouton.click()
+        expect(albums).to_have_count(8)
+        expect(bouton).to_have_attribute("aria-expanded", "true")
+        expect(bouton).to_have_text("Réduire")
+        bouton.click()
+        expect(albums).to_have_count(3)
+        # pas de trait sous la dernière ligne visible : la 3e repliée, la 8e dépliée
+        traits = lambda: albums.evaluate_all("l => l.map(e => getComputedStyle(e).borderBottomWidth)")
+        self.assertEqual(traits(), ["1px", "1px", "0px"])
+        bouton.click()
+        self.assertEqual(traits()[-2:], ["1px", "0px"])
+        bouton.click()
+        self.open("/artist/pixies/?lang=fr")
+        expect(p.locator("ol.al > li:visible")).to_have_count(4)
+        expect(p.locator("#albMore")).to_have_count(0)
+
+    def test_jamais_afficher_plus_pour_un_seul_artiste(self):
+        # 3 lignes et un seul artiste caché : repliée sur 2 lignes, le reste derrière « Afficher plus »
+        p = self.page
+        self.open("/artist/the-beatles/?country=GB&comp=m&lang=fr")
+        liste, bouton = p.locator("#simList"), p.locator("#simList + button.all")
+        expect(bouton).to_be_visible()
+        expect(bouton).not_to_have_text("Afficher plus (1 artiste)")
+        self.assertEqual(liste.evaluate("u => new Set([...u.children].filter(l => !l.hidden).map(l => l.offsetTop)).size"), 2)
+
+    def test_genres_de_la_famille_replies_sur_trois_lignes(self):
+        # page de sous-genre : les autres genres de la famille en pastilles, repliés sur 3 lignes, dépliables et repliables
+        p = self.page
+        self.open("/subgenre/british-invasion/?lang=fr")
+        expect(p.get_by_role("heading", name="Autres genres de la famille Rock")).to_be_visible()
+        expect(p.get_by_text("Dans la famille")).to_have_count(0)
+        liste, bouton = p.locator("#famList"), p.locator("#famList + button.all")
+        total, visibles = liste.locator("li").count(), liste.locator("li:visible").count()
+        self.assertLessEqual(liste.evaluate("u => new Set([...u.children].filter(l => !l.hidden).map(l => l.offsetTop)).size"), 3)
+        self.assertLess(visibles, total)
+        expect(bouton).to_have_text(f"Afficher plus ({total - visibles} sous-genres)")
+        bouton.click()
+        expect(liste.locator("li:visible")).to_have_count(total)
+        bouton.click()
+        expect(liste.locator("li:visible")).to_have_count(visibles)
+
+    def test_artistes_proches_replies_sur_trois_lignes(self):
+        # liens éditoriaux et même scène dans une seule liste, repliée sur 3 lignes ; « Afficher plus » montre le reste
+        p = self.page
+        self.open("/artist/the-beatles/?lang=fr")
+        liste, bouton = p.locator("#simList"), p.locator("#simList + button.all")
+        lignes = lambda: liste.evaluate("u => new Set([...u.children].filter(l => !l.hidden).map(l => l.offsetTop)).size")
+        total = liste.locator("li").count()
+        visibles = liste.locator("li:visible").count()
+        self.assertLessEqual(lignes(), 3)
+        self.assertLess(visibles, total)
+        expect(bouton).to_have_text(f"Afficher plus ({total - visibles} artistes)")
+        expect(liste.locator("li").first.locator(".flag")).to_have_count(1)
+        bouton.click()
+        expect(liste.locator("li:visible")).to_have_count(total)
+        expect(bouton).to_have_text("Réduire")
+        bouton.click()
+        expect(liste.locator("li:visible")).to_have_count(visibles)
+
+    def test_fiche_artiste_sans_defilement_de_la_page(self):
+        # ordinateur : repliée, la fiche tient dans l'écran ; dépliée, seule la partie albums et artistes proches défile
+        p = self.page
+        self.open("/artist/the-beatles/?lang=fr")
+        page = lambda: self.js("document.documentElement.scrollHeight - innerHeight")
+        zone = lambda: self.js("(m => m.scrollHeight - m.clientHeight)(document.querySelector('.pg-main'))")
+        p.wait_for_function("document.getElementById('dyn').textContent !== ''")
+        self.assertLessEqual(page(), 0)
+        self.assertLessEqual(zone(), 0)
+        titre = lambda: p.locator(".art-s h3").nth(1).bounding_box()["y"]
+        avant = titre()
+        p.locator("#simList + button.all").click()  # les artistes s'affichent dessous, le titre ne remonte pas
+        self.assertEqual(titre(), avant)
+        p.locator("#simList + button.all").click()
+        p.locator("#albMore").click()
+        self.assertLessEqual(page(), 0)
+        self.assertGreater(zone(), 0)
+        p.set_viewport_size({"width": 1280, "height": 720})  # écran bas : l'infobox se resserre, la page ne défile pas
+        p.wait_for_timeout(300)
+        self.assertLessEqual(page(), 0)
+
+    def test_fiche_artiste_filtree_sans_defilement_de_la_page(self):
+        # « Filtres actifs » en tête de la zone qui défile (albums et artistes proches) : pas de défilement global
+        p = self.page
+        self.open("/artist/the-beatles/?country=GB&comp=m&lang=fr")
+        p.wait_for_function("document.getElementById('dyn').textContent !== ''")
+        expect(p.locator("#main .pg-main > .art-s:first-of-type > .filt:first-child")).to_contain_text("Filtres actifs")
+        self.assertLessEqual(self.js("document.documentElement.scrollHeight - innerHeight"), 0)
+
+    def test_pays_le_plus_long_sans_coupure(self):
+        # « República Democrática del Congo », le plus long nom de pays, tient sur les 2 lignes réservées à l'origine
+        self.open("/artist/papa-wemba/?lang=es")
+        self.page.wait_for_function("document.getElementById('dyn').textContent !== ''")
+        v = self.page.locator(".pg-info .infobox tr").nth(1).locator(".v")
+        expect(v).to_contain_text("República Democrática del Congo")
+        self.assertLessEqual(v.evaluate("e => e.scrollHeight - e.clientHeight"), 0)
+
+    def test_informations_generales_identiques_entre_artistes(self):
+        # 6 lignes toujours présentes, de même hauteur quels que soient les champs connus ; absents : mention grise
+        p = self.page
+        hauteurs = lambda: p.locator(".pg-info .infobox tr").evaluate_all("l => l.map(r => Math.round(r.getBoundingClientRect().height))")
+        self.open("/artist/the-beatles/?lang=fr")
+        p.wait_for_function("document.getElementById('dyn').textContent !== ''")
+        beatles = hauteurs()
+        self.assertEqual(len(beatles), 6)
+        self.open("/artist/fief/?lang=fr")  # sans article Wikipédia ni année
+        p.wait_for_function("document.getElementById('dyn').textContent !== ''")
+        self.assertEqual(hauteurs(), beatles)
+        expect(p.locator(".pg-info .infobox .na").first).to_have_text("Pas d’article Wikipédia")
+        self.open("/artist/nick-drake/?lang=fr")  # sans groupe : ligne vide
+        p.wait_for_function("document.getElementById('dyn').textContent !== ''")
+        self.assertEqual(hauteurs(), beatles)
+        self.open("/artist/bruce-springsteen/?lang=fr")  # genres sur 2 lignes : les marges cèdent, pas la hauteur
+        p.wait_for_function("document.getElementById('dyn').textContent !== ''")
+        self.assertEqual(hauteurs(), beatles)
+
+    def test_groupe_ou_membres_en_sous_titre(self):
+        # artiste solo : lien vers son groupe ; groupe : tous ses membres qui ont une fiche ; sinon ligne vide
+        p = self.page
+        bandeau = lambda: p.locator("#main .ph").evaluate("e => e.getBoundingClientRect().height")
+        sous = p.locator("#main .ph > .sub-t")
+        self.open("/artist/david-gilmour/?lang=fr")
+        expect(sous).to_have_text(re.compile(r"^Groupe\s: Pink Floyd$"))
+        hauteur = bandeau()
+        sous.locator("a").click()
+        expect(self.h2()).to_have_text("Pink Floyd")
+        self.assertEqual(bandeau(), hauteur)
+        self.assertEqual(set(sous.locator("a").all_text_contents()),
+                         {"David Gilmour", "Roger Waters", "Syd Barrett", "Nick Mason", "Richard Wright"})
+        self.open("/artist/nick-drake/?lang=fr")
+        expect(sous).to_have_text("")
+        self.assertEqual(bandeau(), hauteur)
+
+    def test_informations_generales_sans_defilement_sur_ecran_bas(self):
+        p = self.page
+        for h in (580, 640, 700, 768):
+            p.set_viewport_size({"width": 1300, "height": h})
+            for a in ("the-beatles", "deep-purple", "david-gilmour", "fief", "bruce-springsteen"):
+                self.open(f"/artist/{a}/?lang=fr")
+                p.wait_for_function("document.getElementById('dyn').textContent !== ''")
+                self.assertLessEqual(self.js("() => document.documentElement.scrollHeight - innerHeight"), 0, (a, h))
+
+    def test_liens_du_metal_en_gras(self):
+        # couleur du metal : gris presque noir, confondu avec le texte ; liens en gras, sauf fil d'Ariane et pied de page
+        poids = """() => [...document.querySelectorAll('#main a:not(.btn)')].filter(a => !a.closest('.crumb, .foot'))
+          .map(a => getComputedStyle(a).fontWeight)"""
+        for u in ("/artist/black-sabbath/", "/subgenre/doom-metal/", "/family/metal/"):
+            self.open(u + "?lang=fr")
+            self.assertEqual(set(self.js(poids)), {"700"}, u)
+        self.open("/artist/the-beatles/?lang=fr")
+        self.assertIn("400", self.js(poids))
+
+    def test_titre_sans_cadre_apres_une_recherche(self):
+        # Entrée dans la recherche : le titre de la fiche reçoit le focus (lecteurs d'écran), sans cadre autour
+        p = self.page
+        self.open("/?lang=fr")
+        p.fill("#q", "portishead")
+        p.wait_for_selector("#sugg a")
+        p.keyboard.press("Enter")
+        expect(self.h2()).to_have_text("Portishead")
+        expect(self.h2()).to_be_focused()
+        self.assertEqual(self.h2().evaluate("h => getComputedStyle(h).outlineStyle"), "none")
 
     def test_pluriel_sans_variables(self):
         # régression : T() sur une clé au pluriel sans { n } levait une TypeError
@@ -141,23 +302,23 @@ class Interface(PageTest):
     def test_albums_les_plus_cites_editeurs_au_survol(self):
         # la liste des éditeurs (18 noms) allongeait l'en-tête : nombre de classements, éditeurs au survol
         p = self.page
-        self.open("/f/jazz/?lang=fr")
+        self.open("/family/jazz/?lang=fr")
         small = p.locator("#main h3", has_text="Albums les plus cités").locator("small")
         expect(small).to_have_text(re.compile(r"^· \d+ classements$"))
         self.assertIn("Jazzwise", small.get_attribute("title"))
 
     def test_au_hasard_sans_les_filtres(self):
         p = self.page
-        self.open("/?lang=fr&sex=f")
+        self.open("/?lang=fr&comp=f")
         self.mark()
         p.click("#rnd")
-        expect(p).to_have_url(re.compile(r"/a/[^/?]+/\?lang=fr$"))
+        expect(p).to_have_url(re.compile(r"/artist/[^/?]+/\?lang=fr$"))
         expect(p.locator("#main .infobox")).to_be_visible()
         self.assertTrue(self.same_page())
 
     def test_titre_du_site_ramene_a_l_accueil_sans_filtres(self):
         p = self.page
-        self.open("/a/the-beatles/?lang=fr&canon=1")
+        self.open("/artist/the-beatles/?lang=fr&ranked=1")
         p.click("#brand")
         expect(p).to_have_url(re.compile(r"/\?lang=fr$"))
         expect(p.locator("#main .hero")).to_be_visible()
@@ -182,7 +343,7 @@ class Interface(PageTest):
     def test_titres_d_onglet(self):
         for path, title in (("/?lang=fr", "Musica Incognita"), ("/ranking/?lang=fr", "Classement des albums - Musica Incognita"),
                             ("/about/?lang=fr", "À propos - Musica Incognita"), ("/api/?lang=en", "API - Musica Incognita"),
-                            ("/f/rock/?lang=en", "Rock - Musica Incognita"), ("/?lang=en&sex=n", "Filtered search - Musica Incognita")):
+                            ("/family/rock/?lang=en", "Rock - Musica Incognita"), ("/?lang=en&comp=nb", "Filtered search - Musica Incognita")):
             with self.subTest(path=path):
                 self.open(path)
                 expect(self.page).to_have_title(title)

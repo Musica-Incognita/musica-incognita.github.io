@@ -1,0 +1,5323 @@
+{
+"a-e-bizottsag": {
+"cc": [
+"HU"
+],
+"human": false,
+"q": "Q429009",
+"sex": [],
+"wiki": {
+"en": "A. E. Bizottság"
+},
+"year": null
+},
+"a-l-lloyd-ewan-maccoll": {
+"cc": [],
+"human": false,
+"q": [
+"Q4472054",
+"Q1192339"
+],
+"sex": [],
+"wiki": [
+{
+"en": "A. L. Lloyd",
+"fr": "Albert Lancaster Lloyd"
+},
+{
+"en": "Ewan MacColl",
+"es": "Ewan MacColl",
+"fr": "Ewan MacColl"
+}
+],
+"year": null
+},
+"a-winged-victory-for-the-sullen": {
+"cc": [],
+"human": false,
+"q": "Q4660666",
+"sex": [],
+"wiki": {
+"en": "A Winged Victory for the Sullen"
+},
+"year": null
+},
+"abed-azrie": {
+"cc": [
+"FR"
+],
+"human": true,
+"q": "Q2821467",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Abed Azrie",
+"fr": "Abed Azrié"
+},
+"year": 1945
+},
+"abu-bakr-salem": {
+"cc": [
+"YE",
+"SA"
+],
+"human": true,
+"q": "Q12177902",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Abu Bakr Salem"
+},
+"year": 1939
+},
+"ace-ventura": {
+"cc": [
+"IL"
+],
+"human": true,
+"q": "Q135932234",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"fr": "Ace Ventura (musicien)"
+},
+"year": 1977
+},
+"afrika-bambaataa-the-soulsonic-force": {
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q384762",
+"sex": [],
+"wiki": {
+"en": "Soulsonic Force",
+"es": "Soulsonic Force",
+"fr": "Soulsonic Force"
+},
+"year": null
+},
+"agatha-christie": {
+"cc": [
+"SU"
+],
+"human": false,
+"q": "Q391042",
+"sex": [],
+"wiki": {
+"en": "Agatha Christie (band)",
+"es": "Agata Kristi",
+"fr": "Agatha Christie (groupe)"
+},
+"year": 1988
+},
+"ahn-chi-hwan": {
+"cc": [
+"KR"
+],
+"human": true,
+"q": "Q12605856",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "An Chi-hwan"
+},
+"year": 1965
+},
+"alcolirykoz": {
+"cc": [
+"CO"
+],
+"human": false,
+"q": "Q132658855",
+"sex": [],
+"wiki": {
+"es": "Alcolirykoz"
+},
+"year": null
+},
+"anggun": {
+"cc": [
+"ID"
+],
+"human": true,
+"q": "Q221310",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Anggun",
+"es": "Anggun",
+"fr": "Anggun"
+},
+"year": 1974
+},
+"ani-lorak": {
+"cc": [
+"RU",
+"UA",
+"SU"
+],
+"human": true,
+"q": "Q237081",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Ani Lorak",
+"es": "Ani Lorak",
+"fr": "Ani Lorak"
+},
+"year": 1978
+},
+"anna-vissi": {
+"cc": [
+"GR",
+"CY"
+],
+"human": true,
+"q": "Q229606",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Anna Vissi",
+"es": "Anna Vissi",
+"fr": "Ánna Víssi"
+},
+"year": 1957
+},
+"annapurna-devi": {
+"cc": [
+"IN"
+],
+"human": true,
+"q": "Q2440940",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Annapurna Devi",
+"fr": "Annapurna Devi"
+},
+"year": 1927
+},
+"anri": {
+"cc": [
+"JP"
+],
+"human": true,
+"q": "Q2761128",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Anri",
+"es": "Anri",
+"fr": "Anri (chanteuse)"
+},
+"year": 1961
+},
+"arkona": {
+"cc": [
+"RU"
+],
+"human": false,
+"q": "Q673758",
+"sex": [],
+"wiki": {
+"en": "Arkona (band)",
+"es": "Arkona",
+"fr": "Arkona (groupe)"
+},
+"year": 2002
+},
+"asaneewasan": {
+"cc": [
+"TH"
+],
+"human": false,
+"q": "Q720878",
+"sex": [],
+"wiki": {
+"en": "Asanee–Wasan"
+},
+"year": null
+},
+"aziza-mustafa-zadeh": {
+"cc": [
+"DE",
+"AZ",
+"SU"
+],
+"human": true,
+"q": "Q234304",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Aziza Mustafa Zadeh",
+"es": "Aziza Mustafa Zadeh",
+"fr": "Aziza Mustafa Zadeh"
+},
+"year": 1969
+},
+"bach-yen": {
+"cc": [
+"VN"
+],
+"human": true,
+"q": "Q25417835",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"vi": "Bạch Yến (ca sĩ)"
+},
+"year": 1942
+},
+"baden-powell-vinicius-de-moraes": {
+"cc": [],
+"human": false,
+"q": [
+"Q464993",
+"Q333856"
+],
+"sex": [],
+"wiki": [
+{
+"en": "Baden Powell (guitarist)",
+"es": "Baden Powell (músico)",
+"fr": "Baden Powell (guitariste)"
+},
+{
+"en": "Vinicius de Moraes",
+"es": "Vinicius de Moraes",
+"fr": "Vinícius de Moraes"
+}
+],
+"year": null
+},
+"bajofondo": {
+"cc": [
+"AR",
+"UY"
+],
+"human": false,
+"q": "Q804177",
+"sex": [],
+"wiki": {
+"en": "Bajofondo",
+"es": "Bajofondo",
+"fr": "Bajofondo"
+},
+"year": 2001
+},
+"balkan-beat-box": {
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q805038",
+"sex": [],
+"wiki": {
+"en": "Balkan Beat Box",
+"es": "Balkan Beat Box",
+"fr": "Balkan Beat Box"
+},
+"year": 2003
+},
+"banda-nueva": {
+"cc": [
+"CO"
+],
+"human": false,
+"q": "Q5962106",
+"sex": [],
+"wiki": {
+"es": "La Banda Nueva"
+},
+"year": 1972
+},
+"batushka": {
+"cc": [
+"PL"
+],
+"human": false,
+"q": "Q25387582",
+"sex": [],
+"wiki": {
+"en": "Batushka",
+"es": "Batushka",
+"fr": "Batushka"
+},
+"year": 2015
+},
+"be-steadwell": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q58009159",
+"sex": [
+"Q124850662"
+],
+"wiki": {
+"en": "Be Steadwell"
+},
+"year": 1987
+},
+"bebe-and-louis-barron": {
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q10319927",
+"sex": [],
+"wiki": {
+"en": "Bebe and Louis Barron",
+"es": "Louis y Bebe Barron",
+"fr": "Bebe et Louis Barron"
+},
+"year": null
+},
+"benny-more": {
+"cc": [
+"CU"
+],
+"human": true,
+"q": "Q560505",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Benny Moré",
+"es": "Benny Moré",
+"fr": "Benny Moré"
+},
+"year": 1916
+},
+"bersarin-quartett": {
+"cc": [
+"DE"
+],
+"human": false,
+"q": "Q10846602",
+"sex": [],
+"wiki": {
+"zh": "Bersarin Quartett"
+},
+"year": null
+},
+"big-ass": {
+"cc": [
+"TH"
+],
+"human": false,
+"q": "Q858455",
+"sex": [],
+"wiki": {
+"en": "Big Ass",
+"es": "Big Ass",
+"fr": "Big Ass"
+},
+"year": 1996
+},
+"big-bang": {
+"cc": [
+"KR"
+],
+"human": false,
+"q": "Q282104",
+"sex": [],
+"wiki": {
+"en": "BigBang (South Korean band)",
+"es": "Big Bang (grupo musical)",
+"fr": "Big Bang (groupe)"
+},
+"year": 2006
+},
+"big-bang-no": {
+"cc": [
+"NO"
+],
+"human": false,
+"q": "Q858375",
+"sex": [],
+"wiki": {
+"en": "Bigbang (Norwegian band)"
+},
+"year": 1992
+},
+"bill-evans-trio": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q208205",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Bill Evans",
+"es": "Bill Evans (pianista)",
+"fr": "Bill Evans (pianiste)"
+},
+"year": 1929
+},
+"bing-ruth": {
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q28148018",
+"sex": [],
+"wiki": {
+"en": "Bing & Ruth"
+},
+"year": null
+},
+"black-panther": {
+"cc": [
+"CN"
+],
+"human": false,
+"q": "Q11179582",
+"sex": [],
+"wiki": {
+"en": "Black Panther (band)",
+"fr": "Hei Bao"
+},
+"year": 1987
+},
+"blacklist-studio": {
+"cc": [
+"TW"
+],
+"human": false,
+"q": "Q703594",
+"sex": [],
+"wiki": {
+"en": "Blacklist Studio"
+},
+"year": null
+},
+"blick-bassy": {
+"cc": [
+"CM"
+],
+"human": true,
+"q": "Q25873680",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Blick Bassy",
+"es": "Blick Bassy",
+"fr": "Blick Bassy"
+},
+"year": 1974
+},
+"blood-orange": {
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q2311177",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Dev Hynes",
+"es": "Dev Hynes",
+"fr": "Devonté Hynes"
+},
+"year": 1985
+},
+"bob-wills-and-his-texas-playboys": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q888326",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Bob Wills",
+"es": "Bob Wills",
+"fr": "Bob Wills"
+},
+"year": 1905
+},
+"boban-markovic-orkestar": {
+"cc": [
+"RS"
+],
+"human": true,
+"q": "Q772645",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Boban Marković",
+"fr": "Boban Marković"
+},
+"year": 1964
+},
+"bobby-chen": {
+"cc": [
+"TW"
+],
+"human": true,
+"q": "Q3641390",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Bobby Chen"
+},
+"year": 1958
+},
+"boombox": {
+"cc": [
+"UA"
+],
+"human": false,
+"q": "Q336301",
+"sex": [],
+"wiki": {
+"en": "BoomBox (Ukrainian band)",
+"es": "Boombox (banda)",
+"fr": "Boombox (groupe ukrainien)"
+},
+"year": 2004
+},
+"bootsy-s-rubber-band": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q452411",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Bootsy Collins",
+"es": "Bootsy Collins",
+"fr": "Bootsy Collins"
+},
+"year": 1951
+},
+"bou": {
+"cc": [],
+"human": true,
+"q": "Q123038448",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Bou (musician)",
+"es": "Bou (músico)"
+},
+"year": 1996
+},
+"brandy": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q690974",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Brandy Norwood",
+"es": "Brandy Norwood",
+"fr": "Brandy Norwood"
+},
+"year": 1979
+},
+"burger-ink": {
+"cc": [],
+"human": false,
+"q": "Q55606164",
+"sex": [],
+"wiki": {
+"en": "Burger/Ink"
+},
+"year": null
+},
+"caballero-jeanjass": {
+"cc": [],
+"human": false,
+"q": [
+"Q30731393",
+"Q20973361"
+],
+"sex": [],
+"wiki": [
+{
+"fr": "Caballero (rappeur)"
+},
+{
+"fr": "JeanJass"
+}
+],
+"year": null
+},
+"captain-beefheart-his-magic-band": {
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q820040",
+"sex": [],
+"wiki": {
+"en": "The Magic Band",
+"es": "The Magic Band"
+},
+"year": 1965
+},
+"caravan-th": {
+"cc": [
+"TH"
+],
+"human": false,
+"q": "Q4405722",
+"sex": [],
+"wiki": {
+"en": "Caravan (Thai band)"
+},
+"year": null
+},
+"carla-patullo": {
+"cc": [],
+"human": true,
+"q": "Q126121861",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Carla Patullo"
+},
+"year": null
+},
+"carmen-maki-oz": {
+"cc": [
+"JP"
+],
+"human": true,
+"q": "Q2939612",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Carmen Maki",
+"es": "Carmen Maki",
+"fr": "Carmen Maki"
+},
+"year": 1951
+},
+"cccp-fedeli-alla-linea": {
+"cc": [
+"IT"
+],
+"human": false,
+"q": "Q2086805",
+"sex": [],
+"wiki": {
+"en": "CCCP - Fedeli alla linea",
+"es": "CCCP - Fedeli alla linea",
+"fr": "CCCP - Fedeli alla linea"
+},
+"year": 1982
+},
+"cecile-mclorin-salvant": {
+"cc": [
+"FR",
+"US"
+],
+"human": true,
+"q": "Q960524",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Cécile McLorin Salvant",
+"es": "Cécile McLorin Salvant",
+"fr": "Cécile McLorin Salvant"
+},
+"year": 1989
+},
+"champion-jack-dupree": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q161805",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Champion Jack Dupree",
+"fr": "Champion Jack Dupree"
+},
+"year": 1909
+},
+"chao-chuan": {
+"cc": [
+"TW"
+],
+"human": true,
+"q": "Q12973025",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Chao Chuan",
+"es": "Zhao Chuan"
+},
+"year": 1961
+},
+"charlotte-adigery-bolis-pupul": {
+"cc": [],
+"human": false,
+"q": [
+"Q70831977",
+"Q52914900"
+],
+"sex": [],
+"wiki": [
+{
+"en": "Charlotte Adigéry",
+"es": "Charlotte Adigéry",
+"fr": "Charlotte Adigéry"
+},
+{
+"en": "Bolis Pupul"
+}
+],
+"year": null
+},
+"charlotte-plank": {
+"cc": [],
+"human": true,
+"q": "Q117975383",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Charlotte Plank"
+},
+"year": null
+},
+"che-linh": {
+"cc": [
+"VN"
+],
+"human": true,
+"q": "Q10748727",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Chế Linh"
+},
+"year": 1942
+},
+"chen-chien-nien": {
+"cc": [
+"TW"
+],
+"human": true,
+"q": "Q20687755",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Chen Chien-nien"
+},
+"year": 1947
+},
+"cheng-chih-hua": {
+"cc": [
+"TW"
+],
+"human": true,
+"q": "Q3247683",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Zheng Zhihua",
+"es": "Zheng Zhi-hua"
+},
+"year": 1961
+},
+"chiu-chiu": {
+"cc": [
+"TW"
+],
+"human": false,
+"q": "Q10869218",
+"sex": [],
+"wiki": {
+"zh": "丘丘合唱團"
+},
+"year": 1981
+},
+"cho-dong-ik": {
+"cc": [
+"KR"
+],
+"human": true,
+"q": "Q12616637",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"ko": "조동익"
+},
+"year": 1960
+},
+"cho-dong-jin": {
+"cc": [
+"KR"
+],
+"human": true,
+"q": "Q12616638",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"it": "Jo Dong-jin",
+"ko": "조동진"
+},
+"year": 1947
+},
+"chuck-brown-the-soul-searchers": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q2967586",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Chuck Brown",
+"fr": "Chuck Brown"
+},
+"year": 1936
+},
+"clavish": {
+"cc": [],
+"human": true,
+"q": "Q116059344",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Clavish"
+},
+"year": 1998
+},
+"clifford-brown-max-roach": {
+"cc": [],
+"human": false,
+"q": [
+"Q354490",
+"Q175899"
+],
+"sex": [],
+"wiki": [
+{
+"en": "Clifford Brown",
+"es": "Clifford Brown",
+"fr": "Clifford Brown"
+},
+{
+"en": "Max Roach",
+"es": "Max Roach",
+"fr": "Max Roach"
+}
+],
+"year": null
+},
+"como-asesinar-a-felipes": {
+"cc": [],
+"human": false,
+"q": "Q91791149",
+"sex": [],
+"wiki": {
+"es": "Cómo asesinar a Felipes"
+},
+"year": null
+},
+"conlon-nancarrow": {
+"cc": [
+"US",
+"MX"
+],
+"human": true,
+"q": "Q703236",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Conlon Nancarrow",
+"es": "Conlon Nancarrow",
+"fr": "Conlon Nancarrow"
+},
+"year": 1912
+},
+"cookie-and-the-cupcakes": {
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q5167093",
+"sex": [],
+"wiki": {
+"en": "Cookie and his Cupcakes"
+},
+"year": null
+},
+"crosses": {
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q4036698",
+"sex": [],
+"wiki": {
+"en": "Crosses (band)",
+"es": "Crosses (banda)",
+"fr": "Crosses (groupe)"
+},
+"year": 2011
+},
+"csi": {
+"cc": [
+"IT"
+],
+"human": false,
+"q": "Q1127596",
+"sex": [],
+"wiki": {
+"en": "Consorzio Suonatori Indipendenti"
+},
+"year": null
+},
+"cuong-vu": {
+"cc": [
+"VN"
+],
+"human": true,
+"q": "Q1144138",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Cuong Vu",
+"fr": "Cuong Vu"
+},
+"year": 1969
+},
+"daf": {
+"cc": [
+"DE"
+],
+"human": false,
+"q": "Q701692",
+"sex": [],
+"wiki": {
+"en": "Deutsch Amerikanische Freundschaft",
+"es": "DAF (banda)",
+"fr": "Deutsch-Amerikanische Freundschaft"
+},
+"year": 1978
+},
+"dara-puspita": {
+"cc": [
+"ID"
+],
+"human": false,
+"q": "Q4261114",
+"sex": [],
+"wiki": {
+"en": "Dara Puspita",
+"es": "Dara Puspita"
+},
+"year": null
+},
+"darcy-james-argue-s-secret-society": {
+"cc": [
+"CA"
+],
+"human": true,
+"q": "Q1165730",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Darcy James Argue"
+},
+"year": 1975
+},
+"dariush": {
+"cc": [
+"IR"
+],
+"human": true,
+"q": "Q981944",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Dariush (singer)",
+"es": "Dariush Eghbali",
+"fr": "Dariush Eghbali"
+},
+"year": 1951
+},
+"dave-wang": {
+"cc": [
+"TW"
+],
+"human": true,
+"q": "Q707895",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Dave Wang",
+"es": "Dave Wong"
+},
+"year": 1962
+},
+"david-behrman": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q3017482",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "David Behrman",
+"fr": "David Behrman"
+},
+"year": 1937
+},
+"ddt": {
+"cc": [
+"SU",
+"RU"
+],
+"human": false,
+"q": "Q949424",
+"sex": [],
+"wiki": {
+"en": "DDT (band)",
+"es": "DDT (banda)",
+"fr": "DDT (groupe)"
+},
+"year": 1980
+},
+"dian-pramana-poetra": {
+"cc": [
+"ID"
+],
+"human": true,
+"q": "Q16174524",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"id": "Dian Pramana Poetra",
+"mad": "Dian Pramana Poetra",
+"pl": "Dian Pramana Poetra"
+},
+"year": 1961
+},
+"dick-dale-his-del-tones": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q346785",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Dick Dale",
+"es": "Dick Dale",
+"fr": "Dick Dale"
+},
+"year": 1937
+},
+"dimash-kudaibergen": {
+"cc": [
+"KZ"
+],
+"human": true,
+"q": "Q25501424",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Dimash Qudaibergen",
+"es": "Dimash Kudaibergen",
+"fr": "Dimash Qudaibergen"
+},
+"year": 1994
+},
+"django-reinhardt": {
+"cc": [
+"FR"
+],
+"human": true,
+"q": "Q44122",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Django Reinhardt",
+"es": "Django Reinhardt",
+"fr": "Django Reinhardt"
+},
+"year": 1910
+},
+"dolphin": {
+"cc": [
+"RU",
+"SU"
+],
+"human": true,
+"q": "Q4157304",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Dolphin (musician)"
+},
+"year": 1971
+},
+"dou-wei": {
+"cc": [
+"CN"
+],
+"human": true,
+"q": "Q64814",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Dou Wei",
+"es": "Dou Wei",
+"fr": "Dou Wei"
+},
+"year": 1969
+},
+"duy-khanh": {
+"cc": [
+"VN"
+],
+"human": true,
+"q": "Q3739520",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Duy Khánh"
+},
+"year": 1936
+},
+"eddy-grant": {
+"cc": [
+"GB",
+"GY"
+],
+"human": true,
+"q": "Q399890",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Eddy Grant",
+"es": "Eddy Grant",
+"fr": "Eddy Grant"
+},
+"year": 1948
+},
+"el-hadj-m-hamed-el-anka": {
+"cc": [
+"FR",
+"DZ"
+],
+"human": true,
+"q": "Q730572",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "El Hadj M'Hamed El Anka",
+"es": "El Hadj M'Hamed El Anka",
+"fr": "Hadj El Anka"
+},
+"year": 1907
+},
+"elemotho": {
+"cc": [
+"NA"
+],
+"human": true,
+"q": "Q1327818",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"es": "Elemotho",
+"fr": "Elemotho"
+},
+"year": 1977
+},
+"elina-duni": {
+"cc": [
+"CH",
+"AL"
+],
+"human": true,
+"q": "Q116769",
+"sex": [
+"Q6581097",
+"Q6581072"
+],
+"wiki": {
+"en": "Elina Duni",
+"fr": "Elina Duni"
+},
+"year": 1981
+},
+"elvis-crespo": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q913111",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Elvis Crespo",
+"es": "Elvis Crespo",
+"fr": "Elvis Crespo"
+},
+"year": 1971
+},
+"eoddeonnal": {
+"cc": [
+"KR"
+],
+"human": false,
+"q": "Q16097487",
+"sex": [],
+"wiki": {
+"ko": "어떤날"
+},
+"year": 1984
+},
+"fantastic-plastic-machine": {
+"cc": [
+"JP"
+],
+"human": true,
+"q": "Q1062941",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Fantastic Plastic Machine (musician)",
+"es": "Fantastic Plastic Machine",
+"fr": "Fantastic Plastic Machine"
+},
+"year": 1966
+},
+"fantom-2": {
+"cc": [],
+"human": false,
+"q": "Q12165253",
+"sex": [],
+"wiki": {
+"uk": "Фантом-2 (гурт)"
+},
+"year": null
+},
+"faramarz-aslani": {
+"cc": [
+"IR"
+],
+"human": true,
+"q": "Q2919357",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Faramarz Aslani",
+"fr": "Faramarz Aslani"
+},
+"year": 1945
+},
+"farben": {
+"cc": [
+"DE"
+],
+"human": true,
+"q": "Q96905",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Jan Jelinek",
+"fr": "Jan Jelinek"
+},
+"year": 1971
+},
+"fereydoun-foroughi": {
+"cc": [
+"IR"
+],
+"human": true,
+"q": "Q5444084",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Fereydoon Foroughi",
+"es": "Fereydoon Forooghi",
+"fr": "Fereydoon Foroughi"
+},
+"year": 1951
+},
+"final-fantasy": {
+"cc": [
+"CA"
+],
+"human": true,
+"q": "Q162045",
+"sex": [
+"Q12964198",
+"Q6581097"
+],
+"wiki": {
+"en": "Owen Pallett",
+"es": "Owen Pallett",
+"fr": "Owen Pallett"
+},
+"year": 1979
+},
+"fire-toolz": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q115803437",
+"sex": [
+"Q27679684",
+"Q48270"
+],
+"wiki": {
+"en": "Angel Marcloid"
+},
+"year": 1984
+},
+"fishmans": {
+"cc": [
+"JP"
+],
+"human": false,
+"q": "Q5455118",
+"sex": [],
+"wiki": {
+"en": "Fishmans",
+"es": "Fishmans",
+"fr": "Fishmans"
+},
+"year": 1987
+},
+"five-fingers": {
+"cc": [
+"KR"
+],
+"human": false,
+"q": "Q12590826",
+"sex": [],
+"wiki": {
+"ko": "다섯 손가락 (음악 그룹)"
+},
+"year": 1980
+},
+"folamour": {
+"cc": [],
+"human": true,
+"q": "Q130668217",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Folamour",
+"fr": "Folamour (musicien)"
+},
+"year": 1990
+},
+"franco-tpok-jazz": {
+"cc": [],
+"human": false,
+"q": "Q3512332",
+"sex": [],
+"wiki": {
+"en": "TPOK Jazz",
+"es": "TP OK Jazz",
+"fr": "TP OK Jazz"
+},
+"year": 1956
+},
+"frankie-lymon-the-teenagers": {
+"cc": [],
+"human": false,
+"q": [
+"Q683420",
+"Q1445090"
+],
+"sex": [],
+"wiki": [
+{
+"en": "Frankie Lymon",
+"es": "Frankie Lymon",
+"fr": "Frankie Lymon"
+},
+{
+"en": "The Teenagers",
+"es": "The Teenagers",
+"fr": "The Teenagers (groupe américain)"
+}
+],
+"year": null
+},
+"franklin-boukaka": {
+"cc": [
+"CG"
+],
+"human": true,
+"q": "Q3082931",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Franklin Boukaka",
+"fr": "Franklin Boukaka"
+},
+"year": 1940
+},
+"freddy-quinn": {
+"cc": [
+"AT"
+],
+"human": true,
+"q": "Q466120",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Freddy Quinn",
+"es": "Freddy Quinn",
+"fr": "Freddy Quinn"
+},
+"year": 1931
+},
+"fuerza-regida": {
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q118466501",
+"sex": [],
+"wiki": {
+"en": "Fuerza Regida",
+"es": "Fuerza Regida"
+},
+"year": 2015
+},
+"ganelin-trio": {
+"cc": [
+"IL",
+"SU"
+],
+"human": true,
+"q": "Q2038724",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Vyacheslav Ganelin"
+},
+"year": 1944
+},
+"gedo": {
+"cc": [
+"JP"
+],
+"human": false,
+"q": "Q11430553",
+"sex": [],
+"wiki": {
+"en": "Gedō (band)"
+},
+"year": 1973
+},
+"gene-vincent-his-blue-caps": {
+"cc": [],
+"human": false,
+"q": [
+"Q82311",
+"Q12376800"
+],
+"sex": [],
+"wiki": [
+{
+"en": "Gene Vincent",
+"es": "Gene Vincent",
+"fr": "Gene Vincent"
+},
+{
+"en": "The Blue Caps"
+}
+],
+"year": null
+},
+"genesis-colombia": {
+"cc": [
+"CO"
+],
+"human": false,
+"q": "Q5532775",
+"sex": [],
+"wiki": {
+"en": "Génesis (band)",
+"es": "Génesis (banda de Colombia)"
+},
+"year": 1972
+},
+"geoffrey-oryema": {
+"cc": [
+"FR",
+"UG"
+],
+"human": true,
+"q": "Q913737",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Geoffrey Oryema",
+"es": "Geoffrey Oryema",
+"fr": "Geoffrey Oryema"
+},
+"year": 1953
+},
+"george-frideric-handel": {
+"cc": [],
+"human": true,
+"q": "Q7302",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "George Frideric Handel",
+"es": "Georg Friedrich Händel",
+"fr": "Georg Friedrich Haendel"
+},
+"year": 1685
+},
+"george-telek": {
+"cc": [
+"PG"
+],
+"human": true,
+"q": "Q978026",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "George Telek"
+},
+"year": 1959
+},
+"geraldo-pino": {
+"cc": [
+"NG"
+],
+"human": true,
+"q": "Q18645820",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Geraldo Pino",
+"fr": "Geraldo Pino"
+},
+"year": 1939
+},
+"ghulam-mohammed": {
+"cc": [
+"IN"
+],
+"human": true,
+"q": "Q5557611",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Ghulam Mohammed (composer)",
+"es": "Ghulam Mohammed"
+},
+"year": 1903
+},
+"gnawa-diffusion": {
+"cc": [
+"FR",
+"DZ"
+],
+"human": false,
+"q": "Q1499801",
+"sex": [],
+"wiki": {
+"en": "Gnawa Diffusion",
+"es": "Gnawa Diffusion",
+"fr": "Gnawa Diffusion"
+},
+"year": 1992
+},
+"gorky": {
+"cc": [
+"BE"
+],
+"human": false,
+"q": "Q577151",
+"sex": [],
+"wiki": {
+"en": "Gorki (band)",
+"fr": "Gorki (groupe)"
+},
+"year": 1989
+},
+"grace-jones": {
+"cc": [
+"FR",
+"US",
+"GB",
+"JM"
+],
+"human": true,
+"q": "Q450429",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Grace Jones",
+"es": "Grace Jones",
+"fr": "Grace Jones"
+},
+"year": 1948
+},
+"griby": {
+"cc": [
+"UA"
+],
+"human": false,
+"q": "Q28835047",
+"sex": [],
+"wiki": {
+"fr": "Griby"
+},
+"year": 2016
+},
+"grindmother": {
+"cc": [
+"CA"
+],
+"human": true,
+"q": "Q24191960",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Grindmother"
+},
+"year": null
+},
+"hailu-mergia-the-walias": {
+"cc": [],
+"human": false,
+"q": [
+"Q54738460",
+"Q7961924"
+],
+"sex": [],
+"wiki": [
+{
+"en": "Hailu Mergia"
+},
+{
+"en": "Walias Band"
+}
+],
+"year": null
+},
+"hallucinogen": {
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q373057",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Hallucinogen (musician)",
+"es": "Hallucinogen",
+"fr": "Hallucinogen"
+},
+"year": 1971
+},
+"han-dae-soo": {
+"cc": [
+"KR"
+],
+"human": true,
+"q": "Q5646586",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Hahn Dae-soo"
+},
+"year": 1948
+},
+"hank-snow": {
+"cc": [
+"US",
+"CA"
+],
+"human": true,
+"q": "Q648366",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Hank Snow",
+"es": "Hank Snow",
+"fr": "Hank Snow"
+},
+"year": 1914
+},
+"hans-zimmer": {
+"cc": [
+"US",
+"DE"
+],
+"human": true,
+"q": "Q76364",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Hans Zimmer",
+"es": "Hans Zimmer",
+"fr": "Hans Zimmer"
+},
+"year": 1957
+},
+"hany-shaker": {
+"cc": [
+"EG"
+],
+"human": true,
+"q": "Q5648176",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Hany Shaker",
+"es": "Hany Shaker"
+},
+"year": 1952
+},
+"happy-end": {
+"cc": [
+"JP"
+],
+"human": false,
+"q": "Q1137427",
+"sex": [],
+"wiki": {
+"en": "Happy End (band)",
+"fr": "Happy End (groupe)"
+},
+"year": 1969
+},
+"harvey-malaiholo": {
+"cc": [
+"ID"
+],
+"human": true,
+"q": "Q5892604",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Harvey Malaiholo",
+"es": "Harvey Malaihollo"
+},
+"year": 1962
+},
+"hassan-hakmoun": {
+"cc": [
+"MA"
+],
+"human": true,
+"q": "Q3128141",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Hassan Hakmoun",
+"es": "Hassan Hakmoun",
+"fr": "Hassan Hakmoun"
+},
+"year": 1963
+},
+"hazel-dickens-alice-gerrard": {
+"cc": [],
+"human": false,
+"q": [
+"Q5687875",
+"Q4725879"
+],
+"sex": [],
+"wiki": [
+{
+"en": "Hazel Dickens",
+"fr": "Hazel Dickens"
+},
+{
+"en": "Alice Gerrard"
+}
+],
+"year": null
+},
+"heaven-hell": {
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q742626",
+"sex": [],
+"wiki": {
+"en": "Heaven & Hell (band)",
+"es": "Heaven & Hell (banda)",
+"fr": "Heaven and Hell (groupe)"
+},
+"year": 2006
+},
+"hedgehog": {
+"cc": [],
+"human": false,
+"q": "Q16239578",
+"sex": [],
+"wiki": {
+"en": "Hedgehog (band)",
+"fr": "Hedgehog (groupe)"
+},
+"year": null
+},
+"hedi-jouini": {
+"cc": [
+"TN"
+],
+"human": true,
+"q": "Q3144587",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Hédi Jouini",
+"fr": "Hédi Jouini"
+},
+"year": 1909
+},
+"herb-alpert-the-tijuana-brass": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q344822",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Herb Alpert",
+"es": "Herb Alpert",
+"fr": "Herb Alpert"
+},
+"year": 1935
+},
+"hibari-misora": {
+"cc": [
+"JP"
+],
+"human": true,
+"q": "Q147811",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Hibari Misora",
+"es": "Hibari Misora",
+"fr": "Hibari Misora"
+},
+"year": 1937
+},
+"hieu-thu-hai": {
+"cc": [
+"VN"
+],
+"human": true,
+"q": "Q118249437",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Hieuthuhai"
+},
+"year": 1999
+},
+"hiroshi-sato": {
+"cc": [
+"JP"
+],
+"human": true,
+"q": "Q11383779",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Hiroshi Sato (musician)",
+"es": "Hiroshi Satō (músico)"
+},
+"year": 1947
+},
+"hiroshi-suzuki": {
+"cc": [],
+"human": true,
+"q": "Q109875300",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Hiroshi Suzuki (trombonist)"
+},
+"year": 1933
+},
+"hiroshi-yoshimura": {
+"cc": [
+"JP"
+],
+"human": true,
+"q": "Q11413264",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Hiroshi Yoshimura",
+"es": "Hiroshi Yoshimura",
+"fr": "Hiroshi Yoshimura"
+},
+"year": 1940
+},
+"hot-club-de-france": {
+"cc": [
+"FR"
+],
+"human": false,
+"q": "Q1421784",
+"sex": [],
+"wiki": {
+"en": "Quintette du Hot Club de France",
+"es": "Quintette du Hot Club de France",
+"fr": "Quintette du Hot Club de France"
+},
+"year": 1934
+},
+"hsu-ching-chun": {
+"cc": [
+"TW"
+],
+"human": true,
+"q": "Q9069494",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"war": "Christine Hsu",
+"zh": "許景淳"
+},
+"year": 1963
+},
+"hsueh-yueh": {
+"cc": [
+"TW"
+],
+"human": true,
+"q": "Q15900722",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"zh": "薛岳 (歌手)"
+},
+"year": 1954
+},
+"huang-shu-chun": {
+"cc": [
+"TW"
+],
+"human": true,
+"q": "Q8968258",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"zh": "黃舒駿"
+},
+"year": 1966
+},
+"hulder": {
+"cc": [
+"BE"
+],
+"human": false,
+"q": "Q130464166",
+"sex": [],
+"wiki": {
+"ja": "Hulder",
+"sv": "Hulder"
+},
+"year": null
+},
+"huong-thanh": {
+"cc": [
+"VN"
+],
+"human": true,
+"q": "Q1439665",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Hương Thanh",
+"fr": "Huong Thanh"
+},
+"year": null
+},
+"husky": {
+"cc": [
+"RU"
+],
+"human": true,
+"q": "Q39382321",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Husky (rapper)",
+"fr": "Husky (rappeur)"
+},
+"year": 1993
+},
+"i": {
+"cc": [
+"NO"
+],
+"human": false,
+"q": "Q1473366",
+"sex": [],
+"wiki": {
+"en": "I (band)",
+"es": "I (banda)",
+"fr": "I (groupe)"
+},
+"year": 2006
+},
+"iannis-xenakis": {
+"cc": [
+"GR",
+"FR"
+],
+"human": true,
+"q": "Q152880",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Iannis Xenakis",
+"es": "Iannis Xenakis",
+"fr": "Iannis Xenakis"
+},
+"year": 1922
+},
+"idris-ackamoor-the-pyramids": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q5989578",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Idris Ackamoor",
+"es": "Idris Ackamoor"
+},
+"year": 1951
+},
+"international-harvester": {
+"cc": [],
+"human": false,
+"q": "Q7849101",
+"sex": [],
+"wiki": {
+"en": "Träd, Gräs & Stenar"
+},
+"year": 1969
+},
+"inu": {
+"cc": [
+"JP"
+],
+"human": false,
+"q": "Q140043472",
+"sex": [],
+"wiki": {
+"en": "INU (band)"
+},
+"year": null
+},
+"iryna-bilyk": {
+"cc": [
+"UA",
+"SU"
+],
+"human": true,
+"q": "Q2662849",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Iryna Bilyk",
+"fr": "Iryna Bilyk"
+},
+"year": 1970
+},
+"isao-suzuki": {
+"cc": [
+"JP"
+],
+"human": true,
+"q": "Q118915",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Isao Suzuki"
+},
+"year": 1933
+},
+"ivy-lab": {
+"cc": [],
+"human": false,
+"q": "Q137590626",
+"sex": [],
+"wiki": {
+"en": "Ivy Lab"
+},
+"year": null
+},
+"jackie-shane": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q20710051",
+"sex": [
+"Q1052281"
+],
+"wiki": {
+"en": "Jackie Shane",
+"fr": "Jackie Shane"
+},
+"year": 1940
+},
+"jacqueline-taieb": {
+"cc": [
+"FR"
+],
+"human": true,
+"q": "Q3157811",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Jacqueline Taïeb",
+"es": "Jacqueline Taïeb",
+"fr": "Jacqueline Taïeb"
+},
+"year": 1948
+},
+"jane-birkin": {
+"cc": [
+"FR",
+"GB"
+],
+"human": true,
+"q": "Q212873",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Jane Birkin",
+"es": "Jane Birkin",
+"fr": "Jane Birkin"
+},
+"year": 1946
+},
+"jang-pil-soon": {
+"cc": [
+"KR"
+],
+"human": true,
+"q": "Q11318276",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Jang Pill Soon"
+},
+"year": 1963
+},
+"jaran-manopetch": {
+"cc": [
+"TH"
+],
+"human": true,
+"q": "Q13014010",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Jaran Manophet"
+},
+"year": 1955
+},
+"jil-jilala": {
+"cc": [
+"MA"
+],
+"human": false,
+"q": "Q3178681",
+"sex": [],
+"wiki": {
+"en": "Jil Jilala",
+"fr": "Jil Jilala"
+},
+"year": null
+},
+"joan-as-police-woman": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q447338",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Joan As Police Woman",
+"es": "Joan As Police Woman",
+"fr": "Joan Wasser"
+},
+"year": 1970
+},
+"joe-cuba-sextet": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q935746",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Joe Cuba",
+"es": "Joe Cuba",
+"fr": "Joe Cuba"
+},
+"year": 1931
+},
+"joe-harriott-john-mayer": {
+"cc": [],
+"human": false,
+"q": [
+"Q764514",
+"Q1785163"
+],
+"sex": [],
+"wiki": [
+{
+"en": "Joe Harriott",
+"fr": "Joe Harriott"
+},
+{
+"en": "John Mayer (composer)",
+"fr": "John Mayer (compositeur)"
+}
+],
+"year": null
+},
+"johnny-kemp": {
+"cc": [
+"BS"
+],
+"human": true,
+"q": "Q3182925",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Johnny Kemp",
+"fr": "Johnny Kemp"
+},
+"year": 1959
+},
+"jon-secada": {
+"cc": [
+"US",
+"CU"
+],
+"human": true,
+"q": "Q946170",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Jon Secada",
+"es": "Jon Secada",
+"fr": "Jon Secada"
+},
+"year": 1961
+},
+"jonathan-lee": {
+"cc": [
+"TW"
+],
+"human": true,
+"q": "Q708686",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Jonathan Lee (musician)",
+"es": "Jonathan Lee"
+},
+"year": 1958
+},
+"jopie-item-idris-sardi": {
+"cc": [],
+"human": false,
+"q": [
+"Q12488070",
+"Q6509386"
+],
+"sex": [],
+"wiki": [
+{
+"id": "Jopie Item",
+"mad": "Jopie Item"
+},
+{
+"en": "Idris Sardi",
+"es": "Idris Sardi"
+}
+],
+"year": null
+},
+"jose-feliciano": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q315784",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "José Feliciano",
+"es": "José Feliciano",
+"fr": "José Feliciano"
+},
+"year": 1945
+},
+"juan-luis-guerra": {
+"cc": [
+"DO"
+],
+"human": true,
+"q": "Q158753",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Juan Luis Guerra",
+"es": "Juan Luis Guerra",
+"fr": "Juan Luis Guerra"
+},
+"year": 1957
+},
+"jung-tae-chun": {
+"cc": [
+"KR"
+],
+"human": true,
+"q": "Q12616106",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"ko": "정태춘"
+},
+"year": 1954
+},
+"junkyard-band": {
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q6313822",
+"sex": [],
+"wiki": {
+"en": "Junk Yard Band"
+},
+"year": 1980
+},
+"k-hand": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q15284080",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Kelli Hand",
+"fr": "Kelli Hand"
+},
+"year": 1964
+},
+"k-naan": {
+"cc": [
+"CA",
+"SO"
+],
+"human": true,
+"q": "Q297693",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "K'naan",
+"es": "K'naan",
+"fr": "K'Naan"
+},
+"year": 1978
+},
+"kan-takagi": {
+"cc": [
+"JP"
+],
+"human": true,
+"q": "Q30921784",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"ja": "高木完"
+},
+"year": 1961
+},
+"kaspiyskiy-gruz": {
+"cc": [
+"AZ"
+],
+"human": false,
+"q": "Q38794052",
+"sex": [],
+"wiki": {
+"fr": "Kaspiïski Grouz"
+},
+"year": 2000
+},
+"kasta": {
+"cc": [
+"RU"
+],
+"human": false,
+"q": "Q2637627",
+"sex": [],
+"wiki": {
+"en": "Kasta"
+},
+"year": 1999
+},
+"katie-melua": {
+"cc": [
+"GB",
+"GE",
+"SU"
+],
+"human": true,
+"q": "Q156322",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Katie Melua",
+"es": "Katie Melua",
+"fr": "Katie Melua"
+},
+"year": 1984
+},
+"khanh-ly": {
+"cc": [
+"VN"
+],
+"human": true,
+"q": "Q1924248",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Khánh Ly",
+"es": "Khanh Ly",
+"fr": "Khánh Ly"
+},
+"year": 1945
+},
+"kim-petras": {
+"cc": [
+"DE"
+],
+"human": true,
+"q": "Q60964",
+"sex": [
+"Q6581072",
+"Q1052281"
+],
+"wiki": {
+"en": "Kim Petras",
+"es": "Kim Petras",
+"fr": "Kim Petras"
+},
+"year": 1992
+},
+"kino": {
+"cc": [
+"SU"
+],
+"human": false,
+"q": "Q650555",
+"sex": [],
+"wiki": {
+"en": "Kino (band)",
+"es": "Kinó",
+"fr": "Kino (groupe)"
+},
+"year": 1981
+},
+"kitaro": {
+"cc": [
+"JP"
+],
+"human": true,
+"q": "Q273652",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Kitarō",
+"es": "Kitarō",
+"fr": "Kitarō"
+},
+"year": 1953
+},
+"kode9-the-spaceape": {
+"cc": [],
+"human": false,
+"q": [
+"Q1394828",
+"Q18249380"
+],
+"sex": [],
+"wiki": [
+{
+"en": "Kode9",
+"es": "Kode9",
+"fr": "Kode9"
+},
+{
+"en": "The Spaceape"
+}
+],
+"year": null
+},
+"koffee": {
+"cc": [
+"JM"
+],
+"human": true,
+"q": "Q60926853",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Original Koffee",
+"es": "Koffee",
+"fr": "Koffee"
+},
+"year": 2000
+},
+"koji-kondo": {
+"cc": [
+"JP"
+],
+"human": true,
+"q": "Q356782",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Koji Kondo",
+"es": "Koji Kondo",
+"fr": "Kōji Kondō"
+},
+"year": 1961
+},
+"kolibri": {
+"cc": [
+"SU",
+"RU"
+],
+"human": false,
+"q": "Q4227888",
+"sex": [],
+"wiki": {
+"en": "Kolibri (band)"
+},
+"year": 1988
+},
+"krasnoznamyonnaya-diviziya-imeni-moyey-babushki": {
+"cc": [
+"RU"
+],
+"human": false,
+"q": "Q30889054",
+"sex": [],
+"wiki": {
+"ru": "Краснознамённая дивизия имени моей бабушки"
+},
+"year": null
+},
+"kubik": {
+"cc": [
+"ID"
+],
+"human": false,
+"q": "Q12492795",
+"sex": [],
+"wiki": {
+"id": "Kubik (grup musik)"
+},
+"year": null
+},
+"kurt-weill": {
+"cc": [
+"US",
+"DE"
+],
+"human": true,
+"q": "Q55004",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Kurt Weill",
+"es": "Kurt Weill",
+"fr": "Kurt Weill"
+},
+"year": 1900
+},
+"la-india": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q441805",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "La India",
+"es": "La India (cantante)",
+"fr": "La India"
+},
+"year": 1969
+},
+"la-pestilencia": {
+"cc": [
+"CO"
+],
+"human": false,
+"q": "Q6464394",
+"sex": [],
+"wiki": {
+"en": "La Pestilencia",
+"es": "La Pestilencia",
+"fr": "La Pestilencia"
+},
+"year": 1986
+},
+"le-thu": {
+"cc": [
+"VN"
+],
+"human": true,
+"q": "Q6711768",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Lệ Thu"
+},
+"year": 1943
+},
+"lee-jung-sun": {
+"cc": [
+"KR"
+],
+"human": true,
+"q": "Q16079942",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"ko": "이정선 (가수)"
+},
+"year": 1950
+},
+"lee-seung-yeol": {
+"cc": [
+"KR"
+],
+"human": true,
+"q": "Q12611915",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"ko": "이승열",
+"zh": "李昇烈 (歌手)"
+},
+"year": 1970
+},
+"lemchaheb": {
+"cc": [
+"MA"
+],
+"human": false,
+"q": "Q3229309",
+"sex": [],
+"wiki": {
+"fr": "Lemchaheb"
+},
+"year": null
+},
+"leonid-fyodorov": {
+"cc": [
+"RU",
+"SU"
+],
+"human": true,
+"q": "Q4493988",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"pl": "Leonid Fiodorow (muzyk)",
+"ru": "Фёдоров, Леонид Валентинович",
+"uk": "Федоров Леонід Валентинович"
+},
+"year": 1963
+},
+"les-mccann-eddie-harris": {
+"cc": [],
+"human": false,
+"q": [
+"Q562912",
+"Q1264273"
+],
+"sex": [],
+"wiki": [
+{
+"en": "Les McCann",
+"es": "Les McCann",
+"fr": "Les McCann"
+},
+{
+"en": "Eddie Harris",
+"es": "Eddie Harris",
+"fr": "Eddie Harris"
+}
+],
+"year": null
+},
+"leukemia": {
+"cc": [],
+"human": false,
+"q": "Q56414730",
+"sex": [],
+"wiki": {
+"hu": "Leukémia (együttes)"
+},
+"year": null
+},
+"li-chien-fu": {
+"cc": [
+"TW"
+],
+"human": true,
+"q": "Q9199223",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"zh": "李建復",
+"zh-yue": "李建復"
+},
+"year": 1959
+},
+"li-shou-chuan": {
+"cc": [
+"TW"
+],
+"human": true,
+"q": "Q11095855",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"zh": "李壽全",
+"zh-yue": "李壽全"
+},
+"year": 1955
+},
+"lil-jon-the-east-side-boyz": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q294449",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Lil Jon",
+"es": "Lil Jon",
+"fr": "Lil Jon"
+},
+"year": 1972
+},
+"linda": {
+"cc": [
+"RU"
+],
+"human": true,
+"q": "Q469929",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Linda (singer)",
+"es": "Linda (cantante)",
+"fr": "Linda (chanteuse)"
+},
+"year": 1973
+},
+"liuk": {
+"cc": [
+"UA"
+],
+"human": false,
+"q": "Q1974048",
+"sex": [],
+"wiki": {
+"en": "Luk (band)"
+},
+"year": 1999
+},
+"los-jockers": {
+"cc": [
+"CL"
+],
+"human": false,
+"q": "Q5979863",
+"sex": [],
+"wiki": {
+"es": "Los Jocker's"
+},
+"year": 1964
+},
+"loud": {
+"cc": [
+"CA"
+],
+"human": true,
+"q": "Q55621318",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Loud (rapper)",
+"fr": "Loud (rappeur)"
+},
+"year": 1988
+},
+"louisa-mark": {
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q1872126",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Louisa Mark",
+"es": "Louisa Mark"
+},
+"year": 1960
+},
+"love-and-peace": {
+"cc": [
+"KR"
+],
+"human": false,
+"q": "Q12599645",
+"sex": [],
+"wiki": {
+"ko": "사랑과 평화"
+},
+"year": 1978
+},
+"lsp": {
+"cc": [
+"BY"
+],
+"human": true,
+"q": "Q18400720",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "LSP (rapper)"
+},
+"year": 1989
+},
+"lubomyr-melnyk": {
+"cc": [
+"CA"
+],
+"human": true,
+"q": "Q6695520",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Lubomyr Melnyk",
+"es": "Lubomyr Melnyk",
+"fr": "Lubomyr Melnyk"
+},
+"year": 1948
+},
+"luca-carboni": {
+"cc": [
+"IT"
+],
+"human": true,
+"q": "Q119422",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Luca Carboni",
+"es": "Luca Carboni",
+"fr": "Luca Carboni"
+},
+"year": 1962
+},
+"luna-ua": {
+"cc": [
+"UA"
+],
+"human": true,
+"q": "Q26776821",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Luna (Ukrainian singer)",
+"fr": "Luna (chanteuse ukrainienne)"
+},
+"year": 1990
+},
+"lura": {
+"cc": [
+"PT"
+],
+"human": true,
+"q": "Q271036",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Lura (singer)",
+"es": "Lura (cantante)",
+"fr": "Lura"
+},
+"year": 1975
+},
+"lyra-pramuk": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q135012897",
+"sex": [
+"Q6581072",
+"Q1052281"
+],
+"wiki": {
+"en": "Alif Hilal"
+},
+"year": 1990
+},
+"macintosh-plus": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q16235124",
+"sex": [
+"Q1052281"
+],
+"wiki": {
+"en": "Ramona Andra Langley",
+"es": "Vektroid",
+"fr": "Vektroid"
+},
+"year": 1992
+},
+"magma-kr": {
+"cc": [
+"KR"
+],
+"human": false,
+"q": "Q12594493",
+"sex": [],
+"wiki": {
+"ko": "마그마 (밴드)"
+},
+"year": null
+},
+"main-source": {
+"cc": [
+"CA"
+],
+"human": false,
+"q": "Q645639",
+"sex": [],
+"wiki": {
+"en": "Main Source",
+"fr": "Main Source"
+},
+"year": 1989
+},
+"maksim": {
+"cc": [
+"RU"
+],
+"human": true,
+"q": "Q127252",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "MakSim",
+"es": "MakSim",
+"fr": "MakSim"
+},
+"year": 1983
+},
+"malawi-mouse-boys": {
+"cc": [],
+"human": false,
+"q": "Q135765414",
+"sex": [],
+"wiki": {
+"en": "Malawi Mouse Boys"
+},
+"year": null
+},
+"mares-of-thrace": {
+"cc": [
+"CA"
+],
+"human": false,
+"q": "Q127699470",
+"sex": [],
+"wiki": {
+"en": "Mares of Thrace (band)"
+},
+"year": null
+},
+"maria-arnal-marcel-bages": {
+"cc": [
+"ES"
+],
+"human": true,
+"q": "Q26883986",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Maria Arnal",
+"es": "Maria Arnal",
+"fr": "Maria Arnal"
+},
+"year": 1987
+},
+"max-richter": {
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q714325",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Max Richter",
+"es": "Max Richter",
+"fr": "Max Richter"
+},
+"year": 1966
+},
+"mck": {
+"cc": [
+"VN"
+],
+"human": true,
+"q": "Q117054242",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"vi": "MCK"
+},
+"year": 1999
+},
+"melechesh": {
+"cc": [
+"IL"
+],
+"human": false,
+"q": "Q204480",
+"sex": [],
+"wiki": {
+"en": "Melechesh",
+"es": "Melechesh",
+"fr": "Melechesh"
+},
+"year": 1993
+},
+"mi-seon-i": {
+"cc": [
+"KR"
+],
+"human": false,
+"q": "Q16097187",
+"sex": [],
+"wiki": {
+"ko": "미선이"
+},
+"year": 1997
+},
+"michael-smith": {
+"cc": [
+"JM"
+],
+"human": true,
+"q": "Q6849470",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Mikey Smith"
+},
+"year": 1954
+},
+"michel-camilo": {
+"cc": [
+"DO"
+],
+"human": true,
+"q": "Q712383",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Michel Camilo",
+"es": "Michel Camilo",
+"fr": "Michel Camilo"
+},
+"year": 1954
+},
+"mikhey-i-dzhumandzhi": {
+"cc": [
+"RU",
+"SU"
+],
+"human": true,
+"q": "Q4741297",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"arz": "ميخى",
+"be": "Міхей (спявак)",
+"be-tarask": "Сяргей Круцікаў",
+"cv": "Михей (мусăкçă)",
+"ka": "მიხეი",
+"kk": "Михей (музыкант)",
+"ru": "Михей (певец)",
+"uk": "Михей (музикант)"
+},
+"year": 1970
+},
+"miley-cyrus": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q4235",
+"sex": [
+"Q18116794"
+],
+"wiki": {
+"en": "Miley Cyrus",
+"es": "Miley Cyrus",
+"fr": "Miley Cyrus"
+},
+"year": 1992
+},
+"mimi-maura": {
+"cc": [
+"US",
+"AR"
+],
+"human": true,
+"q": "Q1919913",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"es": "Mimi Maura",
+"fr": "Mimi Maura"
+},
+"year": 1972
+},
+"miquel-brown": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q435487",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Miquel Brown",
+"fr": "Miquel Brown"
+},
+"year": 1945
+},
+"miss-kittin-the-hacker": {
+"cc": [],
+"human": false,
+"q": [
+"Q235770",
+"Q279213"
+],
+"sex": [],
+"wiki": [
+{
+"en": "Miss Kittin",
+"es": "Miss Kittin",
+"fr": "Miss Kittin"
+},
+{
+"en": "The Hacker",
+"es": "The Hacker",
+"fr": "The Hacker"
+}
+],
+"year": null
+},
+"mk-gee": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q112323444",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Mk.gee",
+"fr": "Mk.gee"
+},
+"year": 1996
+},
+"mohsen-namjoo": {
+"cc": [
+"IR"
+],
+"human": true,
+"q": "Q1397191",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Mohsen Namjoo",
+"es": "Mohsen Namjoo",
+"fr": "Mohsen Namjoo"
+},
+"year": 1976
+},
+"mon-laferte": {
+"cc": [
+"MX",
+"CL"
+],
+"human": true,
+"q": "Q2836528",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Mon Laferte",
+"es": "Mon Laferte",
+"fr": "Mon Laferte"
+},
+"year": 1983
+},
+"monetochka": {
+"cc": [
+"RU"
+],
+"human": true,
+"q": "Q32361743",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Monetochka",
+"fr": "Monetotchka"
+},
+"year": 1998
+},
+"morena-leraba": {
+"cc": [],
+"human": true,
+"q": "Q106687328",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Morena Leraba"
+},
+"year": null
+},
+"mr-fingers": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q1375814",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Larry Heard",
+"es": "Larry Heard",
+"fr": "Larry Heard"
+},
+"year": 1960
+},
+"murahachibu": {
+"cc": [
+"JP"
+],
+"human": false,
+"q": "Q11523036",
+"sex": [],
+"wiki": {
+"ja": "村八分 (バンド)"
+},
+"year": null
+},
+"murasaki": {
+"cc": [],
+"human": false,
+"q": "Q11605677",
+"sex": [],
+"wiki": {
+"ja": "紫 (バンド)"
+},
+"year": null
+},
+"n-e-r-d": {
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q941293",
+"sex": [],
+"wiki": {
+"en": "N.E.R.D.",
+"es": "N.E.R.D",
+"fr": "N.E.R.D"
+},
+"year": null
+},
+"nadah-el-shazly": {
+"cc": [
+"EG"
+],
+"human": true,
+"q": "Q116742240",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Nadah El Shazly"
+},
+"year": null
+},
+"najat-aatabou": {
+"cc": [
+"MA"
+],
+"human": true,
+"q": "Q2631733",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Najat Aatabou",
+"es": "Najat Aatabou",
+"fr": "Najat Aâtabou"
+},
+"year": 1960
+},
+"nazem-al-ghazali": {
+"cc": [
+"IQ"
+],
+"human": true,
+"q": "Q2905312",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Nazem al-Ghazali"
+},
+"year": 1921
+},
+"netral": {
+"cc": [
+"ID"
+],
+"human": false,
+"q": "Q6999908",
+"sex": [],
+"wiki": {
+"en": "NTRL",
+"es": "Netral"
+},
+"year": 1991
+},
+"neurotic": {
+"cc": [],
+"human": false,
+"q": "Q12815498",
+"sex": [],
+"wiki": {
+"hu": "Neurotic"
+},
+"year": null
+},
+"new-formosa-band": {
+"cc": [
+"TW"
+],
+"human": false,
+"q": "Q7007659",
+"sex": [],
+"wiki": {
+"en": "New Formosa Band"
+},
+"year": null
+},
+"ngot": {
+"cc": [
+"VN"
+],
+"human": false,
+"q": "Q54086560",
+"sex": [],
+"wiki": {
+"en": "Ngọt",
+"fr": "Ngọt"
+},
+"year": null
+},
+"ngozi-family": {
+"cc": [
+"ZM"
+],
+"human": true,
+"q": "Q7152720",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Paul Ngozi",
+"fr": "Paul Ngozi"
+},
+"year": 1949
+},
+"nicomedes-santa-cruz": {
+"cc": [
+"PE"
+],
+"human": true,
+"q": "Q3780177",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Nicomedes Santa Cruz",
+"es": "Nicomedes Santa Cruz",
+"fr": "Nicomedes Santa Cruz"
+},
+"year": 1925
+},
+"nina-matviienko": {
+"cc": [
+"UA",
+"SU"
+],
+"human": true,
+"q": "Q2011217",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Nina Matviienko",
+"es": "Nina Matvienko",
+"fr": "Nina Matvienko"
+},
+"year": 1947
+},
+"nol": {
+"cc": [
+"RU",
+"SU"
+],
+"human": false,
+"q": "Q4327165",
+"sex": [],
+"wiki": {
+"fi": "Nol",
+"la": "Nol",
+"ru": "Ноль (группа)"
+},
+"year": null
+},
+"noraereul-chatneun-saramdeul": {
+"cc": [
+"KR"
+],
+"human": false,
+"q": "Q12590329",
+"sex": [],
+"wiki": {
+"ko": "노래를 찾는 사람들"
+},
+"year": null
+},
+"opetaia-foa-i": {
+"cc": [
+"NZ"
+],
+"human": true,
+"q": "Q11885684",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Opetaia Foaʻi"
+},
+"year": 1956
+},
+"oppie": {
+"cc": [
+"ID"
+],
+"human": true,
+"q": "Q12501428",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"id": "Oppie Andaresta",
+"mad": "Oppie Andaresta",
+"ms": "Oppie Andaresta"
+},
+"year": 1973
+},
+"oriental-brothers": {
+"cc": [],
+"human": false,
+"q": "Q123111578",
+"sex": [],
+"wiki": {
+"en": "Oriental Brothers International"
+},
+"year": null
+},
+"origin-unknown": {
+"cc": [
+"GB"
+],
+"human": false,
+"q": "Q65063532",
+"sex": [],
+"wiki": {
+"en": "Origin Unknown"
+},
+"year": null
+},
+"orville-peck": {
+"cc": [
+"ZA"
+],
+"human": true,
+"q": "Q64729746",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Orville Peck",
+"es": "Orville Peck",
+"fr": "Orville Peck"
+},
+"year": 1988
+},
+"pahama": {
+"cc": [],
+"human": false,
+"q": "Q56413723",
+"sex": [],
+"wiki": {
+"id": "Pahama"
+},
+"year": null
+},
+"pan-yueh-yun": {
+"cc": [
+"TW"
+],
+"human": true,
+"q": "Q9320140",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"zh": "潘越雲",
+"zh-min-nan": "Phoaⁿ Oa̍t-hûn",
+"zh-yue": "潘越雲"
+},
+"year": 1957
+},
+"pancaran-sinar-petromak": {
+"cc": [
+"ID"
+],
+"human": false,
+"q": "Q12502442",
+"sex": [],
+"wiki": {
+"id": "Pancaran Sinar Petromak"
+},
+"year": null
+},
+"panic-kr": {
+"cc": [
+"KR"
+],
+"human": false,
+"q": "Q16097844",
+"sex": [],
+"wiki": {
+"ko": "패닉 (음악 그룹)"
+},
+"year": null
+},
+"paradise-bangkok-molam-international-band": {
+"cc": [
+"TH"
+],
+"human": false,
+"q": "Q28408399",
+"sex": [],
+"wiki": {
+"en": "Paradise Bangkok Molam International Band"
+},
+"year": null
+},
+"pedro-lima": {
+"cc": [
+"ST"
+],
+"human": true,
+"q": "Q125960445",
+"sex": [],
+"wiki": {
+"fr": "Pedro Lima (chanteur)"
+},
+"year": 1944
+},
+"pete-rodriguez": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q3376398",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Pete Rodriguez (boogaloo musician)",
+"es": "Pete Rodriguez",
+"fr": "Pete Rodríguez (boogaloo)"
+},
+"year": 1932
+},
+"peterpan": {
+"cc": [
+"ID"
+],
+"human": false,
+"q": "Q1379338",
+"sex": [],
+"wiki": {
+"en": "Noah (band)",
+"es": "Noah (banda)"
+},
+"year": 2012
+},
+"petlya-pristrastiya": {
+"cc": [
+"BY"
+],
+"human": false,
+"q": "Q30894699",
+"sex": [],
+"wiki": {
+"es": "Petlia Pristrastija"
+},
+"year": null
+},
+"petrol-girls": {
+"cc": [
+"GB"
+],
+"human": false,
+"q": "Q55629700",
+"sex": [],
+"wiki": {
+"en": "Petrol Girls",
+"fr": "Petrol Girls"
+},
+"year": null
+},
+"pham-duy": {
+"cc": [
+"VN"
+],
+"human": true,
+"q": "Q475462",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Phạm Duy",
+"es": "Phạm Duy",
+"fr": "Phạm Duy"
+},
+"year": 1921
+},
+"phuong-hoang": {
+"cc": [],
+"human": false,
+"q": "Q97169396",
+"sex": [],
+"wiki": {
+"vi": "Phượng Hoàng (ban nhạc)"
+},
+"year": null
+},
+"pink-lady": {
+"cc": [
+"JP"
+],
+"human": false,
+"q": "Q498416",
+"sex": [],
+"wiki": {
+"en": "Pink Lady (duo)",
+"fr": "Pink Lady (groupe)"
+},
+"year": 1976
+},
+"poet-and-the-village-chief": {
+"cc": [
+"KR"
+],
+"human": false,
+"q": "Q12603979",
+"sex": [],
+"wiki": {
+"ko": "시인과 촌장"
+},
+"year": null
+},
+"polycat": {
+"cc": [],
+"human": false,
+"q": "Q20562004",
+"sex": [],
+"wiki": {
+"th": "โพลีแคต"
+},
+"year": null
+},
+"pongsit-kamphee": {
+"cc": [
+"TH"
+],
+"human": true,
+"q": "Q542838",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Pongsit Kampee"
+},
+"year": 1967
+},
+"power-metal": {
+"cc": [
+"ID"
+],
+"human": false,
+"q": "Q7236370",
+"sex": [],
+"wiki": {
+"id": "Power Metal (grup musik)"
+},
+"year": null
+},
+"ppippi-band": {
+"cc": [
+"KR"
+],
+"human": false,
+"q": "Q16097291",
+"sex": [],
+"wiki": {
+"ko": "삐삐밴드"
+},
+"year": null
+},
+"princess-loko": {
+"cc": [],
+"human": true,
+"q": "Q122479524",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Princess Loko"
+},
+"year": 1979
+},
+"propala-hramota": {
+"cc": [],
+"human": false,
+"q": "Q12144938",
+"sex": [],
+"wiki": {
+"uk": "Пропала грамота (гурт)"
+},
+"year": null
+},
+"puff-daddy-the-family": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q216936",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Sean Combs",
+"es": "Sean Combs",
+"fr": "Sean Combs"
+},
+"year": 1969
+},
+"r-dean-taylor": {
+"cc": [
+"CA"
+],
+"human": true,
+"q": "Q2123849",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "R. Dean Taylor"
+},
+"year": 1939
+},
+"rabit": {
+"cc": [],
+"human": true,
+"q": "Q60734207",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Rabit (musician)"
+},
+"year": null
+},
+"rachel-grimes": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q107296648",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"cs": "Rachel Grimes"
+},
+"year": 1970
+},
+"ramesh": {
+"cc": [
+"IR"
+],
+"human": true,
+"q": "Q5947315",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Ramesh (singer)",
+"fr": "Ramesh (chanteuse)"
+},
+"year": 1946
+},
+"rashed-al-majed": {
+"cc": [
+"SA"
+],
+"human": true,
+"q": "Q4120213",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Rashed Al-Majed"
+},
+"year": 1969
+},
+"rasmee-isan-soul": {
+"cc": [
+"TH"
+],
+"human": true,
+"q": "Q61117734",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"fr": "Rasmee Wayrana"
+},
+"year": 1983
+},
+"red-ants": {
+"cc": [],
+"human": false,
+"q": "Q15938489",
+"sex": [],
+"wiki": {
+"zh": "紅螞蟻合唱團"
+},
+"year": null
+},
+"remarc": {
+"cc": [],
+"human": true,
+"q": "Q10359176",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"pt": "Remarc"
+},
+"year": null
+},
+"remi-sylado": {
+"cc": [
+"ID"
+],
+"human": true,
+"q": "Q12508419",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Remy Sylado",
+"fr": "Remy Sylado"
+},
+"year": 1945
+},
+"rev-gary-davis": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q159098",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Reverend Gary Davis",
+"es": "Reverend Gary Davis",
+"fr": "Reverend Gary Davis"
+},
+"year": 1896
+},
+"richard-rodgers-oscar-hammerstein-ii": {
+"cc": [],
+"human": false,
+"q": "Q1275079",
+"sex": [],
+"wiki": {
+"en": "Rodgers and Hammerstein",
+"es": "Rodgers y Hammerstein",
+"fr": "Rodgers et Hammerstein"
+},
+"year": null
+},
+"rihanna": {
+"cc": [
+"BB"
+],
+"human": true,
+"q": "Q36844",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Rihanna",
+"es": "Rihanna",
+"fr": "Rihanna"
+},
+"year": 1988
+},
+"rosa-luxemburg": {
+"cc": [
+"JP"
+],
+"human": false,
+"q": "Q11350913",
+"sex": [],
+"wiki": {
+"ja": "ローザ・ルクセンブルグ (バンド)"
+},
+"year": null
+},
+"rotor": {
+"cc": [
+"ID"
+],
+"human": false,
+"q": "Q12508947",
+"sex": [],
+"wiki": {
+"en": "Rotor (band)"
+},
+"year": null
+},
+"rufige-kru": {
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q507845",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Goldie",
+"fr": "Goldie"
+},
+"year": 1965
+},
+"rusko": {
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q974298",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Rusko (musician)",
+"es": "Rusko (músico)",
+"fr": "Rusko (musicien)"
+},
+"year": 1985
+},
+"ruslana": {
+"cc": [
+"UA",
+"SU"
+],
+"human": true,
+"q": "Q129119",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Ruslana",
+"es": "Ruslana",
+"fr": "Ruslana"
+},
+"year": 1973
+},
+"s-o-d": {
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q519031",
+"sex": [],
+"wiki": {
+"en": "Stormtroopers of Death",
+"es": "S.O.D. (banda)",
+"fr": "Stormtroopers of Death"
+},
+"year": 1985
+},
+"sabah": {
+"cc": [
+"EG",
+"LB"
+],
+"human": true,
+"q": "Q2600118",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Sabah (singer)",
+"es": "Sabah Fighali",
+"fr": "Sabah (chanteuse)"
+},
+"year": 1927
+},
+"saint-pepsi": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q18158295",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Ryan DeRobertis",
+"es": "Skylar Spence",
+"fr": "Skylar Spence"
+},
+"year": 1993
+},
+"sambasunda": {
+"cc": [
+"ID"
+],
+"human": false,
+"q": "Q7408946",
+"sex": [],
+"wiki": {
+"en": "SambaSunda"
+},
+"year": null
+},
+"sanullim": {
+"cc": [
+"KR"
+],
+"human": false,
+"q": "Q7420747",
+"sex": [],
+"wiki": {
+"en": "Sanulrim",
+"es": "Sanulrim",
+"fr": "Sanulrim"
+},
+"year": 1977
+},
+"scott-walker": {
+"cc": [
+"US",
+"GB"
+],
+"human": true,
+"q": "Q488603",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Scott Walker (singer)",
+"es": "Scott Walker (músico)",
+"fr": "Scott Walker"
+},
+"year": 1943
+},
+"second-moon": {
+"cc": [
+"KR"
+],
+"human": false,
+"q": "Q12593679",
+"sex": [],
+"wiki": {
+"en": "Second Moon"
+},
+"year": 2004
+},
+"sergio-mendes-brasil-66": {
+"cc": [
+"BR"
+],
+"human": true,
+"q": "Q337359",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Sérgio Mendes",
+"es": "Sérgio Mendes",
+"fr": "Sérgio Mendes"
+},
+"year": 1941
+},
+"shadia": {
+"cc": [
+"EG"
+],
+"human": true,
+"q": "Q4165830",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Shadia",
+"es": "Shadia",
+"fr": "Chadia"
+},
+"year": 1931
+},
+"shoukichi-kina-champloose": {
+"cc": [
+"JP"
+],
+"human": true,
+"q": "Q837482",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Shoukichi Kina"
+},
+"year": 1948
+},
+"siavash-ghomayshi": {
+"cc": [
+"IR"
+],
+"human": true,
+"q": "Q7506880",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Siavash Ghomayshi"
+},
+"year": 1945
+},
+"sinchon-blues": {
+"cc": [
+"KR"
+],
+"human": false,
+"q": "Q12604635",
+"sex": [],
+"wiki": {
+"ko": "신촌 블루스",
+"vi": "Nhạc Blues Sinchon"
+},
+"year": 1986
+},
+"skip-spence": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q501429",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Skip Spence",
+"fr": "Skip Spence"
+},
+"year": 1946
+},
+"smoky-mo": {
+"cc": [
+"RU",
+"SU"
+],
+"human": true,
+"q": "Q4424911",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Smoky Mo",
+"fr": "Smoky Mo"
+},
+"year": 1982
+},
+"smv": {
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q403300",
+"sex": [],
+"wiki": {
+"en": "SMV (band)",
+"fr": "SMV"
+},
+"year": 2008
+},
+"sofia-rotaru": {
+"cc": [
+"UA",
+"SU"
+],
+"human": true,
+"q": "Q43137",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Sofia Rotaru",
+"es": "Sofia Rotaru",
+"fr": "Sofia Rotaru"
+},
+"year": 1947
+},
+"songolmae": {
+"cc": [
+"KR"
+],
+"human": false,
+"q": "Q12602821",
+"sex": [],
+"wiki": {
+"en": "Songgolmae"
+},
+"year": null
+},
+"songs-ohia": {
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q142392767",
+"sex": [],
+"wiki": {
+"en": "Songs: Ohia"
+},
+"year": null
+},
+"sonny-terry-brownie-mcghee": {
+"cc": [],
+"human": false,
+"q": [
+"Q781878",
+"Q950313"
+],
+"sex": [],
+"wiki": [
+{
+"en": "Sonny Terry",
+"es": "Sonny Terry",
+"fr": "Sonny Terry"
+},
+{
+"en": "Brownie McGhee",
+"es": "Brownie McGhee",
+"fr": "Brownie McGhee"
+}
+],
+"year": null
+},
+"soulfly": {
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q178642",
+"sex": [],
+"wiki": {
+"en": "Soulfly",
+"es": "Soulfly",
+"fr": "Soulfly"
+},
+"year": 1997
+},
+"southern-all-stars": {
+"cc": [
+"JP"
+],
+"human": false,
+"q": "Q1378545",
+"sex": [],
+"wiki": {
+"en": "Southern All Stars",
+"es": "Southern All Stars",
+"fr": "Southern All Stars"
+},
+"year": 1974
+},
+"spitz": {
+"cc": [
+"JP"
+],
+"human": false,
+"q": "Q1366445",
+"sex": [],
+"wiki": {
+"en": "Spitz (band)",
+"es": "Spitz (banda)",
+"fr": "Spitz (groupe)"
+},
+"year": 1987
+},
+"steinski": {
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q5299721",
+"sex": [],
+"wiki": {
+"en": "Double Dee and Steinski"
+},
+"year": null
+},
+"stella-chang": {
+"cc": [
+"TW"
+],
+"human": true,
+"q": "Q9138839",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Stella Chang"
+},
+"year": 1966
+},
+"stella-chiweshe": {
+"cc": [
+"ZW"
+],
+"human": true,
+"q": "Q276268",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Stella Chiweshe",
+"es": "Stella Chiweshe",
+"fr": "Stella Chiweshe"
+},
+"year": 1946
+},
+"strangers-kr": {
+"cc": [
+"KR"
+],
+"human": false,
+"q": "Q61095617",
+"sex": [],
+"wiki": {
+"ko": "낯선 사람들"
+},
+"year": null
+},
+"stuk-bambuka-v-xi-chasov": {
+"cc": [],
+"human": false,
+"q": "Q4444613",
+"sex": [],
+"wiki": {
+"ru": "Стук Бамбука в XI часов"
+},
+"year": null
+},
+"suntaraporn": {
+"cc": [
+"TH"
+],
+"human": true,
+"q": "Q6668297",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Eua Sunthornsanan"
+},
+"year": 1910
+},
+"suraphol-sombatcharoen": {
+"cc": [
+"TH"
+],
+"human": true,
+"q": "Q4922443",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Suraphol Sombatcharoen",
+"fr": "Suraphol Sombatcharoen"
+},
+"year": 1930
+},
+"symphony": {
+"cc": [
+"ID"
+],
+"human": false,
+"q": "Q12518379",
+"sex": [],
+"wiki": {
+"id": "Symphony"
+},
+"year": null
+},
+"szabo-benedek-es-a-galaxisok": {
+"cc": [
+"HU"
+],
+"human": false,
+"q": "Q25453710",
+"sex": [],
+"wiki": {
+"hu": "Galaxisok"
+},
+"year": 2013
+},
+"talnik": {
+"cc": [
+"RU"
+],
+"human": false,
+"q": "Q99929655",
+"sex": [],
+"wiki": {
+"ru": "Тальник (группа)"
+},
+"year": null
+},
+"tanok-na-maidani-kongo": {
+"cc": [
+"UA"
+],
+"human": false,
+"q": "Q2388470",
+"sex": [],
+"wiki": {
+"en": "TNMK",
+"fr": "TNMK"
+},
+"year": 1996
+},
+"thanh-thuy": {
+"cc": [
+"VN"
+],
+"human": true,
+"q": "Q10824899",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"ko": "타인투이 (1943년)",
+"vi": "Thanh Thúy (ca sĩ, sinh 1943)"
+},
+"year": 1943
+},
+"the-black-eyed-peas": {
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q134541",
+"sex": [],
+"wiki": {
+"en": "Black Eyed Peas",
+"es": "Black Eyed Peas",
+"fr": "Black Eyed Peas"
+},
+"year": 1995
+},
+"the-edwin-hawkins-singers": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q1294669",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Edwin Hawkins",
+"es": "Edwin Hawkins",
+"fr": "Edwin Hawkins"
+},
+"year": 1943
+},
+"the-faces": {
+"cc": [
+"GB"
+],
+"human": false,
+"q": "Q1136388",
+"sex": [],
+"wiki": {
+"en": "Faces (band)",
+"es": "Faces",
+"fr": "Faces (groupe)"
+},
+"year": 1969
+},
+"the-go-go-s": {
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q1533339",
+"sex": [],
+"wiki": {
+"en": "The Go-Go's",
+"es": "The Go-Go's",
+"fr": "The Go-Go's"
+},
+"year": 1978
+},
+"the-jacks": {
+"cc": [
+"JP"
+],
+"human": false,
+"q": "Q6116831",
+"sex": [],
+"wiki": {
+"en": "Jacks (band)"
+},
+"year": 1966
+},
+"the-kills": {
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q959681",
+"sex": [],
+"wiki": {
+"en": "The Kills",
+"es": "The Kills",
+"fr": "The Kills"
+},
+"year": 2000
+},
+"the-monks": {
+"cc": [],
+"human": false,
+"q": "Q702634",
+"sex": [],
+"wiki": {
+"en": "The Monks",
+"es": "The Monks",
+"fr": "The Monks"
+},
+"year": 1964
+},
+"the-pretenders": {
+"cc": [
+"GB"
+],
+"human": false,
+"q": "Q667389",
+"sex": [],
+"wiki": {
+"en": "The Pretenders",
+"es": "The Pretenders",
+"fr": "The Pretenders"
+},
+"year": 1978
+},
+"the-vyo": {
+"cc": [
+"UA"
+],
+"human": false,
+"q": "Q12127698",
+"sex": [],
+"wiki": {
+"ru": "The ВЙО",
+"uk": "The ВЙО"
+},
+"year": 1991
+},
+"thomas-mapfumo": {
+"cc": [
+"ZW"
+],
+"human": true,
+"q": "Q2270225",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Thomas Mapfumo",
+"fr": "Thomas Mapfumo"
+},
+"year": 1945
+},
+"thorr-s-hammer": {
+"cc": [
+"NO",
+"US"
+],
+"human": false,
+"q": "Q4180822",
+"sex": [],
+"wiki": {
+"en": "Thorr's Hammer",
+"es": "Thorr's Hammer"
+},
+"year": 1994
+},
+"titi-dwijayati": {
+"cc": [
+"ID"
+],
+"human": true,
+"q": "Q4251025",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Titi DJ",
+"es": "Titi DJ",
+"fr": "Titi DJ"
+},
+"year": 1966
+},
+"tol": {
+"cc": [
+"UA"
+],
+"human": false,
+"q": "Q4449029",
+"sex": [],
+"wiki": {
+"ru": "ТОЛ (группа)",
+"uk": "ТОЛ"
+},
+"year": 2003
+},
+"tong-an-ge": {
+"cc": [
+"TW"
+],
+"human": true,
+"q": "Q712487",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Angus Tung",
+"es": "Angus Tung"
+},
+"year": 1959
+},
+"toshiko-akiyoshi": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q437117",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Toshiko Akiyoshi",
+"es": "Toshiko Akiyoshi",
+"fr": "Toshiko Akiyoshi"
+},
+"year": 1929
+},
+"trent-reznor-atticus-ross": {
+"cc": [],
+"human": false,
+"q": [
+"Q282722",
+"Q520346"
+],
+"sex": [],
+"wiki": [
+{
+"en": "Trent Reznor",
+"es": "Trent Reznor",
+"fr": "Trent Reznor"
+},
+{
+"en": "Atticus Ross",
+"es": "Atticus Ross",
+"fr": "Atticus Ross"
+}
+],
+"year": null
+},
+"triad-god": {
+"cc": [],
+"human": true,
+"q": "Q136344799",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Triad God"
+},
+"year": null
+},
+"trio-los-panchos": {
+"cc": [
+"MX"
+],
+"human": false,
+"q": "Q1361546",
+"sex": [],
+"wiki": {
+"en": "Los Panchos",
+"es": "Los Panchos",
+"fr": "Los Panchos"
+},
+"year": 1944
+},
+"trypes": {
+"cc": [
+"GR"
+],
+"human": false,
+"q": "Q3107174",
+"sex": [],
+"wiki": {
+"en": "Trypes",
+"es": "Trýpes",
+"fr": "Trypes"
+},
+"year": 1983
+},
+"tsai-chin": {
+"cc": [
+"TW"
+],
+"human": true,
+"q": "Q698735",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Tsai Chin (singer)"
+},
+"year": 1957
+},
+"tsai-lan-chin": {
+"cc": [
+"TW"
+],
+"human": true,
+"q": "Q7849313",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Tsai Lan-chin",
+"es": "Tsai Lan-chin"
+},
+"year": 1964
+},
+"u-i-blue": {
+"cc": [
+"KR"
+],
+"human": false,
+"q": "Q12609890",
+"sex": [],
+"wiki": {
+"ko": "유앤미 블루"
+},
+"year": null
+},
+"ukulele-tw": {
+"cc": [
+"TW"
+],
+"human": false,
+"q": "Q10889461",
+"sex": [],
+"wiki": {
+"en": "Ukulele (Taiwanese band)"
+},
+"year": 1991
+},
+"unnine-ibalgwan": {
+"cc": [
+"KR"
+],
+"human": false,
+"q": "Q626261",
+"sex": [],
+"wiki": {
+"en": "Onnine Ibalgwan"
+},
+"year": 1996
+},
+"v-moto-rock": {
+"cc": [
+"HU"
+],
+"human": false,
+"q": "Q535324",
+"sex": [],
+"wiki": {
+"eo": "V'Moto-Rock",
+"hu": "V’Moto-Rock",
+"pl": "V’Moto-Rock"
+},
+"year": null
+},
+"vasilis-tsitsanis": {
+"cc": [
+"GR"
+],
+"human": true,
+"q": "Q1500297",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Vassilis Tsitsanis",
+"es": "Vasílis Tsitsánis",
+"fr": "Vassílis Tsitsánis"
+},
+"year": 1915
+},
+"venya-d-rkin": {
+"cc": [
+"RU",
+"UA",
+"SU"
+],
+"human": true,
+"q": "Q1959324",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Venya D'rkin",
+"fr": "Venya D'rkin"
+},
+"year": 1970
+},
+"vezha-khmar": {
+"cc": [],
+"human": false,
+"q": "Q12088161",
+"sex": [],
+"wiki": {
+"uk": "Вежа хмар"
+},
+"year": null
+},
+"vigen": {
+"cc": [
+"IR"
+],
+"human": true,
+"q": "Q2916422",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Vigen (entertainer)",
+"es": "Viguen",
+"fr": "Vigen (chanteur)"
+},
+"year": 1929
+},
+"waldemar-bastos": {
+"cc": [
+"AO"
+],
+"human": true,
+"q": "Q2541308",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Waldemar Bastos",
+"es": "Waldemar Bastos",
+"fr": "Waldemar Bastos"
+},
+"year": 1954
+},
+"warda": {
+"cc": [
+"EG",
+"FR",
+"DZ",
+"LB"
+],
+"human": true,
+"q": "Q268615",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Warda Al-Jazairia",
+"es": "Warda Al-Jazairia",
+"fr": "Warda al-Jazairia"
+},
+"year": 1939
+},
+"wawa-tw": {
+"cc": [
+"TW"
+],
+"human": true,
+"q": "Q9358948",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Wawa (Taiwanese singer)"
+},
+"year": 1964
+},
+"wizkid": {
+"cc": [
+"NG"
+],
+"human": true,
+"q": "Q16233663",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Wizkid",
+"es": "Wizkid",
+"fr": "Wizkid"
+},
+"year": 1990
+},
+"world-soundscape-project": {
+"cc": [],
+"human": false,
+"q": "Q8036238",
+"sex": [],
+"wiki": {
+"en": "World Soundscape Project",
+"es": "World Soundscape Project"
+},
+"year": null
+},
+"wow": {
+"cc": [
+"ID"
+],
+"human": false,
+"q": "Q56393451",
+"sex": [],
+"wiki": {
+"id": "Wow! (grup musik)"
+},
+"year": null
+},
+"yanka-dyagileva": {
+"cc": [
+"SU"
+],
+"human": true,
+"q": "Q998702",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Yanka Dyagileva",
+"es": "Yanka Diáguileva",
+"fr": "Yanka Diaguileva"
+},
+"year": 1966
+},
+"yellow-fang": {
+"cc": [],
+"human": false,
+"q": "Q61996224",
+"sex": [],
+"wiki": {
+"en": "Yellow Fang"
+},
+"year": null
+},
+"yockie-soerjoprajogo": {
+"cc": [
+"ID"
+],
+"human": true,
+"q": "Q4263087",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Jockie Soerjoprajogo"
+},
+"year": 1954
+},
+"zouk-machine": {
+"cc": [
+"FR"
+],
+"human": false,
+"q": "Q227046",
+"sex": [],
+"wiki": {
+"en": "Zouk Machine",
+"fr": "Zouk Machine"
+},
+"year": null
+},
+"zul-f": {
+"cc": [
+"BN"
+],
+"human": true,
+"q": "Q8075095",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Zul F"
+},
+"year": 1980
+}
+}

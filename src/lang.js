@@ -1,4 +1,4 @@
-// Choix de la langue, commun aux pages (inséré tel quel par build.py dans index.html et 404.html, après
+// Choix de la langue, commun aux pages (inséré tel quel par build.py dans leur gabarit, src/index.html, après
 // window.MI_BOOT = { langs: { <code>: … }, def: <langue par défaut> }) : ?lang=, sinon le dernier choix (localStorage
 // mi-lang), sinon une langue du navigateur (code complet, puis ses deux premières lettres : pt-BR, puis pt), sinon la
 // langue par défaut. Résultat dans MI_BOOT.lang et l'attribut lang de la page.

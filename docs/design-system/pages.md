@@ -1,118 +1,144 @@
-# Gabarits de pages
+# Page templates
 
-Chaque adresse a sa page HTML (`/a/<artiste>/`…, générée depuis le même gabarit, avec son titre et son aperçu de
-lien), mais l'interface est une seule application : le contenu de `<main>` change selon l'adresse, sans recharger.
-Les titres ci-dessous donnent la route interne (`#/…`) ; l'adresse visible est le chemin correspondant : `/f/rock/`, etc. Chaque page se termine par le pied
-de page. Si des filtres sont actifs, le bandeau « Filtres actifs » s'affiche en tête de toutes les pages.
+*English · [Français](pages.fr.md)*
 
-La couleur de la page (`--fc`, `--fs`, `--tint`) est celle de la famille concernée : la famille elle-même, celle du
-sous-genre, ou celle du premier sous-genre de l'artiste. L'accueil et le classement utilisent la teinte par défaut (45°).
+Every address has its own HTML page (`/artist/<artist>/`…, generated from the same template, with its title and link
+preview), but the interface is a single application: the content of `<main>` changes with the address, without reloading.
+The headings below give the internal route (`#/…`); the visible address is the matching path: `/family/rock/`, etc. Every page ends with the
+footer. If filters are active, the “Active filters” band is shown at the top of every page.
 
-## Accueil `#/`
-1. Bandeau d'accueil `.hero` : titre « Écoute ce que tu ne connais pas encore. », introduction, note, quatre chiffres
-   clés, filet arc-en-ciel.
-2. Mur des familles : trois colonnes fixes de sept cartes `.portal`, chacune dans sa couleur.
+The page colour (`--fc`, `--fs`, `--tint`) is that of the family concerned: the family itself, the subgenre's or, for an
+artist, the one the visitor comes from (family, subgenre, block of the filtered search or another artist's page) if the
+artist belongs to it, otherwise that of their first subgenre (`artSub()`; the origin is stored in the history entry,
+`state.from`, so it is kept on reload and through Back / Forward, but absent from a shared link). The home page and the ranking use the default hue (45°).
 
-Capture : [web-accueil.png](captures/web-accueil.png), [web-accueil-sombre.png](captures/web-accueil-sombre.png),
-[mobile-accueil.png](captures/mobile-accueil.png).
+## Home page `#/`
+1. Home page band `.hero`: title “Listen to what you don't know yet.”, introduction, note, four key figures, rainbow
+   rule.
+2. Wall of families: three fixed columns of seven `.portal` cards, each in its colour.
 
-## Recherche filtrée (accueil avec filtres)
-1. Titre « Recherche filtrée » et résumé des filtres avec le nombre d'artistes.
-2. Pour chaque sous-genre concerné, un bloc `.fres[data-fam]` (liens dans la couleur de sa famille) : `h3`
-   (sous-genre · famille) puis tableau d'artistes.
+Screenshot: [web-home.png](screenshots/web-home.png), [web-home-dark.png](screenshots/web-home-dark.png),
+[mobile-home.png](screenshots/mobile-home.png).
 
-Capture : [web-filtres.png](captures/web-filtres.png).
+## Filtered search (home page with filters)
+1. Title “Filtered search” and summary of the filters with the number of artists.
+2. For each subgenre concerned, a `.fres[data-fam]` block (links in its family's colour): `h3`
+   (subgenre · family) then a table of artists.
 
-## Famille `#/f/<famille>`
-1. Bandeau `.ph` : fil d'Ariane, nom, « N sous-genres · N artistes · N albums » (albums affichés de ses artistes).
-2. Chapeau coupé à deux lignes : liste des sous-genres.
-3. « Artistes clés » : tableau des 25 premiers, colonne Sous-genre, sans colonne de numéro.
-4. « Albums les plus cités par la critique » : liste numérotée de 10 albums (album - artiste, liens d'écoute en fin
-   de ligne), badges de classement visibles sur une deuxième ligne `.al-c`.
-5. « Sous-genres » : tableau (sous-genre, période, description, artistes clés).
+Screenshot: [web-filters.png](screenshots/web-filters.png).
 
-Capture : [web-famille.png](captures/web-famille.png).
+## Family `#/family/<family>`
+1. `.ph` band: breadcrumb, name, “N subgenres · N artists · N albums” (albums shown for its artists).
+2. Lead clipped to two lines: list of subgenres.
+3. “Key artists”: table of the first 25, Subgenre column, no number column.
+4. “Albums most cited by critics”: numbered list of 10 albums (album - artist, listening links at the end of the row),
+   ranking badges visible on a second line `.al-c`.
+5. “Subgenres”: table (subgenre, period, description, key artists).
 
-## Sous-genre `#/g/<sous-genre>`
-1. Bandeau `.ph` : fil d'Ariane, nom (sans sous-titre : la famille est dans le fil d'Ariane).
-2. Infobox : famille, période, origines (3 pays), nombre d'artistes, composition, sous-genres voisins.
-3. Chapeau `p.lead.wide` (toute la largeur disponible) : nom en gras, période, description.
-4. « Discographie de base » (avec « N/M avec les filtres » si besoin) : introduction `.hat` et liste sans numéros
-   (`ol.al.plain`) d'un album par artiste, pour tous les artistes du sous-genre (pas de tableau d'artistes : il
-   répétait ces albums) ; puis `.al-s` : artiste (icône de composition), pays en dessous ;
-   liens d'écoute centrés verticalement.
-5. « Voir aussi » : les autres sous-genres de la famille.
+Screenshot: [web-family.png](screenshots/web-family.png).
 
-Capture : [web-sous-genre.png](captures/web-sous-genre.png), [mobile-sous-genre.png](captures/mobile-sous-genre.png).
+## Subgenre `#/subgenre/<subgenre>`
+1. `.ph` band: breadcrumb, name, description of the subgenre as a subtitle (`.sub-t`).
+2. `.pg-info` column on the right, from the band to the footer, against the edge, as on the artist page: “General
+   information” infobox (family, period, origins (3 countries), number of artists, composition, neighbouring subgenres). On mobile, full
+   width, against the band, above the discography.
+3. “Core discography” (with “N/M with the filters” if needed): `.hat` introduction and unnumbered list
+   (`ol.al.plain`) of one album per artist, for every artist in the subgenre (no table of artists: it would repeat those
+   albums); then `.al-s`: artist (composition icon), country below;
+   listening links centred vertically.
+4. “Other genres in the X family” (link to the family): the family's other subgenres as pills
+   (`ul.inl#famList`), folded to 3 rows with “Show more (n subgenres)” / “Show less” (`foldRows`).
 
-## Artiste `#/a/<artiste>`
-1. Bandeau `.ph` : fil d'Ariane (accueil › famille › sous-genre › artiste), nom (sans sous-titre).
-2. Infobox : informations générales (origine, type, composition, actif depuis / naissance, genres, famille).
-3. Chapeau : « X est un groupe (pays), figure de la scène … ».
-4. « Par où commencer » : liste numérotée des albums (1 à 5 selon la discographie et les classements ; tous ceux du classement agrégé, jusqu'à 9).
-5. « Artistes proches » puis « Même scène » : listes en ligne de pastilles.
+Section headings `h3.sec` aligned with the breadcrumb (`--crumb-shift`), as on the artist page; content aligned with the
+name.
 
-Capture : [web-artiste.png](captures/web-artiste.png), [web-artiste-sombre.png](captures/web-artiste-sombre.png),
-[mobile-artiste.png](captures/mobile-artiste.png).
+Screenshot: [web-subgenre.png](screenshots/web-subgenre.png), [mobile-subgenre.png](screenshots/mobile-subgenre.png).
 
-## Classement agrégé `#/ranking`
-1. Bandeau `.ph` : fil d'Ariane, « Classement agrégé des albums », phrase « Les 1000 albums les plus cités par 17
-   classements » listant les classements utilisés.
-2. Tableau `table.rk` : rang, album (titre, année), artiste (lien dans la couleur de sa famille, `td[data-fam]`), positions dans les classements, liens d'écoute dans une
-   colonne à part en fin de ligne (`td.lk`), positions séparées par des virgules dans une colonne resserrée
-   (`--rk-pos-w`, 30 em) ; toutes les lignes à la hauteur de trois
-   lignes de positions (`--rk-pos-lines`), titre de l'album en `--t-md` ; tableau élargi d'une demi-gouttière de chaque côté (sauf mobile) ; ligne survolée teintée (`--row-hover`, comme tous les `table.wt`).
-3. Pagination `nav.pager`, centrée, au-dessus et au-dessous du tableau : un bouton `.btn.sz-sm` par centaine, étiqueté par
-   centaine (« 1-100 », « 101-200 »… ; avec des filtres, les rangs globaux couverts, « 3-510 »), page courante en `.solid` avec `aria-current="page"` ; page gardée dans
-   l'adresse (`?page=2`), remise à 1 quand les filtres changent. Depuis la barre du bas, retour à celle du haut.
-4. En bas à droite, bouton rond `.btn.ic.totop` « Remonter en haut de la page » (flèche, ombre `--shadow-pop`) : collé au bas
-   de l'écran (`position:sticky`), il apparaît en fondu une fois la page descendue d'un écran ; retour en haut (défilement
-   doux sauf mouvement réduit) et focus sur le titre.
+## Artist `#/artist/<artist>`
+1. `.ph` band: breadcrumb (home › family › subgenre › artist; the family and subgenre the visitor comes from, like the
+   colour), name, bands or solo members as a subtitle (`.sub-t`, empty line if there are none).
+2. `.pg-info` column on the right, from the band to the footer, against the edge: general information infobox
+   (Wikipedia, origin, type, composition, born or lived / formed in or active, genres, family). On mobile, above the albums.
+3. “Essential albums”: numbered list of albums (1 to 5 depending on the discography and the rankings; all those in the aggregate ranking, up to 9).
+   The album highlighted in the subgenre the visitor comes from (`picks`) moves to the top.
+   From 5 albums upwards, only the first 3 are shown, followed by the `.all` button “Show more (n albums)” /
+   “Show less”; with 4 albums or fewer, all of them (the button would reveal only one).
+4. “Related artists”: the band, then its other members, then relatives and spouses (always first), editorial links then the same scene, closest period and country first (those related only through a subgenre other than
+   the one the visitor comes from move to the end), as a list of pills (name, composition, flag,
+   genre in parentheses: the one the visitor comes from if it is shared, otherwise one from the same family, otherwise a shared one
+   (`simSub()`); the artist page opens under that genre), folded to 3 rows (`foldRows()`) with “Show more (n artists)” / “Show less”;
+   never for a single hidden item: the list then folds to 2 rows (a `foldRows()` rule, as for albums).
 
-Aucune note ni explication du calcul sur cette page, par choix éditorial.
+On desktop, the page does not scroll: the albums and related artists part (`.pg-main`) fits between the band and the
+footer (screen height minus the header, `--band-h` and `--foot-h`) and scrolls on its own, with its own bar, when a list
+is unfolded (“Show more”); its bar touches the information column (`--s-6` gap as right padding of the content, as on the
+subgenre page). Sections (`section.art-s`: albums, related artists): the albums take at least the top half of the area (`min-height: 50%`, plus `--s-6` under “Show more” when they fill it: short screen), the
+related artists take the rest, growing only downwards: “Related artists” is in the middle of the area and does not move when its artists are unfolded (the area scrolls); headings without a top margin; “Show more” at `--s-2` from its list, so
+as not to leave a large gap under the last one. `h3.sec` headings aligned with the breadcrumb (`--crumb-shift`), content
+aligned with the artist's name. The album comes before the category: section headings in `--t-lead`, album titles and
+numbers in `--t-lg` (year in `--t-md`); on mobile, albums in `--t-md` (year in `--t-lead`).
 
-Capture : [web-classement.png](captures/web-classement.png), [mobile-classement.png](captures/mobile-classement.png).
+Screenshot: [web-artist.png](screenshots/web-artist.png), [web-artist-dark.png](screenshots/web-artist-dark.png),
+[mobile-artist.png](screenshots/mobile-artist.png).
 
-## Carte du monde `#/map` (`/map/`)
-1. Bandeau `.ph` : fil d'Ariane, « Carte du monde », mode d'emploi (clic, Ctrl + molette ou pincement, glisser, champ « Pays »).
-2. Barre `.map-bar` : « Pays au hasard » (parmi les pays qui ont des artistes avec les autres filtres ; remplace les pays
-   choisis) et zoom (`.map-z` : +, −, monde entier ; + double le zoom, jusqu'à × 32).
-3. Carte `.map-frame` sans fond ni contour (la mer est la page, bords estompés par un masque quand on zoome) : SVG
-   construit une fois par langue depuis `assets/world.js` (chargé à la première visite), zoom et position gardés d'un
-   rendu à l'autre. Pays colorés en sept niveaux selon le nombre d'artistes (`MAP_STEPS` : 1, 5, 10, 25, 50, 100, 500+ ;
-   `--map-1` à `--map-7`, du jaune pâle au turquoise très foncé, l'inverse en sombre), pays choisis `--map-on`,
-   micro-États en points de 5 px. La molette seule fait défiler la page (message bref `.map-hint` « Ctrl + molette pour
-   zoomer »). Survol : contour et bulle (drapeau, nom, nombre d'artistes) près du curseur. Clavier : Tab sur les pays qui
-   ont des artistes (bulle au centre), Entrée ou Espace pour choisir. Un clic gauche
-   ajoute le pays au filtre `country`, un second l'en retire ; un pays ajouté ailleurs (champ « Pays », liste, adresse)
-   est cadré.
-4. Légende `.map-leg` sous la carte (seuil sous chaque case, tranche au survol).
-5. Sans pays choisi : « Pays les plus représentés » (liens `data-pick`) sur deux rangées entières (`data-rows="2"
-   data-fit`, recalculé quand la largeur change). Avec des pays : pour chacun, ses artistes en pastilles sur trois
-   rangées puis « Afficher les N autres » (`data-rows="3"`).
+## Aggregate ranking `#/ranking`
+1. `.ph` band: breadcrumb, “Aggregate album ranking”, sentence “The 1,000 albums most cited by N rankings” listing the
+   rankings used.
+2. `table.rk` table: rank, album (title, year), artist (link in their family's colour, `td[data-fam]`), positions in the rankings, listening links in a
+   separate column at the end of the row (`td.lk`), positions separated by commas in a narrowed column
+   (`--rk-pos-w`, 30 em); every row as high as three
+   lines of positions (`--rk-pos-lines`), album title in `--t-md`; table widened by half a gutter on each side (except on mobile); hovered row tinted (`--row-hover`, like every `table.wt`).
+3. Pagination `nav.pager`, centred, above and below the table: one `.btn.sz-sm` button per hundred, labelled by
+   hundred (“1-100”, “101-200”…; with filters, the overall ranks covered, “3-510”), current page in `.solid` with `aria-current="page"`; the page is kept in
+   the address (`?page=2`) and reset to 1 when the filters change. From the bottom bar, back to the top one.
+4. At the bottom right, round `.btn.ic.totop` button “Back to top” (arrow, `--shadow-pop` shadow): stuck to the bottom
+   of the screen (`position:sticky`), it fades in once the page has been scrolled by one screen; back to the top (smooth
+   scrolling unless reduced motion) and focus on the title.
 
-## À propos `#/about`
-1. Bandeau `.ph` : fil d'Ariane, « À propos » (sans sous-titre). Introduction `.lead.wide`
-   sur toute la largeur.
-2. Paragraphe `p.lead` présentant le projet (chiffres tirés de la base).
-3. Tableaux `table.wt` : sources (MusicBrainz, Wikipédia, gueuleuses.com, liens d'écoute), classements d'albums (lien
-   vers chaque liste, adresse dans `CHART_URL` de `scripts/build.py`), licences.
+No score and no explanation of the calculation on this page, by editorial choice.
 
-Liens vers cette page : pied de page de toutes les pages (`.foot-nav`) et menu « Paramètres ». Numéro de version dans le menu « Paramètres » (« Version x.y.z » : `stats.version`, calculé par `site_version()` dans `build.py` à partir des tags git). Pas
-d'explication du calcul du classement ici non plus.
+Screenshot: [web-ranking.png](screenshots/web-ranking.png), [mobile-ranking.png](screenshots/mobile-ranking.png).
+
+## World map `#/map` (`/map/`)
+1. `.ph` band: breadcrumb, “World map”, instructions (click, Ctrl + scroll or pinch, drag, “Country” field).
+2. `.map-bar` bar: “Random country” (among the countries that have artists with the other filters; replaces the countries
+   chosen) and zoom (`.map-z`: +, −, whole world; + doubles the zoom, up to × 32).
+3. `.map-frame` map with no background or outline (the sea is the page, edges faded by a mask when zoomed in): SVG
+   built once per language from `assets/world.js` (loaded on the first visit), zoom and position kept from one
+   render to the next. Countries coloured in seven levels by number of artists (`MAP_STEPS`: 1, 5, 10, 25, 50, 100, 500+;
+   `--map-1` to `--map-7`, from pale yellow to very dark turquoise, the reverse in dark mode), chosen countries `--map-on`,
+   micro-states as 5 px dots. The wheel alone scrolls the page (brief `.map-hint` message “Ctrl + scroll to
+   zoom”). Hover: outline and bubble (flag, name, number of artists) near the cursor. Keyboard: Tab through the countries that
+   have artists (bubble in the centre), Enter or Space to choose. A left click
+   adds the country to the `country` filter, a second one removes it; a country added elsewhere (“Country” field, list, address)
+   is brought into view.
+4. `.map-leg` legend under the map (threshold under each box, range on hover).
+5. With no country chosen: “Best represented countries” (`data-pick` links) on two full rows (`data-rows="2"
+   data-fit`, recomputed when the width changes). With countries: for each, its artists as pills on three
+   rows, then “Show the other N” (`data-rows="3"`).
+
+## About `#/about`
+1. `.ph` band: breadcrumb, “About” (no subtitle). Full-width `.lead.wide`
+   introduction.
+2. `p.lead` paragraph presenting the project (figures taken from the database).
+3. `table.wt` tables: sources (MusicBrainz, Wikipedia, gueuleuses.com, listening links), album rankings (link
+   to each list, address in `data/chart-lists.json`), licenses.
+
+Links to this page: footer of every page (`.foot-nav`) and “Settings” menu. Version number in the “Settings” menu (“Version x.y.z”: `stats.version`, computed by `site_version()` in `build.py` from the git tags). No
+explanation of the ranking calculation here either.
 
 ## API `#/api` (`/api/`)
-1. Bandeau `.ph` : fil d'Ariane, « API », « Les données du site en JSON, en lecture seule ».
-2. Paragraphe `p.lead` : adresse de base et chiffres tirés de la base.
-3. Tableaux `table.wt` : adresses (liens vers un exemple de chaque fichier, en `code`), champs principaux.
-4. Exemples en blocs `pre.code` (curl, `fetch`), puis règles en liste (GET seulement, CORS, mise à jour, version,
-   licence, lien vers `docs/api.md`).
+1. `.ph` band: breadcrumb, “API”, “The site's data as JSON, read-only”.
+2. `p.lead` paragraph: base address and figures taken from the database.
+3. `table.wt` tables: addresses (links to an example of each file, in `code`), main fields.
+4. Examples in `pre.code` blocks (curl, `fetch`), then rules as a list (GET only, CORS, updates, version,
+   license, link to `docs/api.md`).
 
-La page est servie sur `/api/`, à côté des fichiers JSON (`_site/api/index.html`, écrite par `pages()`). Lien depuis
-le pied de page (`.foot-nav`).
+The page is served on `/api/`, next to the JSON files (`_site/api/index.html`, written by `pages()`). Linked from the
+footer (`.foot-nav`).
 
-## Page introuvable
-- Ancien lien `#/a/…` vers un identifiant absent de la base : message `.empty` « Page introuvable. » et lien de retour à l'accueil.
-- Adresse inexistante sur le serveur : `404.html` de GitHub Pages (source `src/404.html`, écrite dans `_site/` par `build.py`, chemins
-  absolus), avec l'en-tête réduit au titre, un bandeau `.ph` dans la langue choisie (textes de chaque langue inclus par `build.py`), un bouton `.btn.solid` vers l'accueil (textes et bouton
-  centrés) et le même pied de page que le site, collé au bas de l'écran.
+## Page not found
+Id missing from the database or address that does not exist (GitHub Pages' `404.html`, written by `build.py` from the same
+template as the other pages): `notFound()`, `.p404` class on `body`. Full site header (search, random artist,
+ranking, map, settings), without the filter column or, on mobile, its button; thicker `.ph` band (`--s-9` above and below the title), a
+sentence and a `.btn.solid` button to the home page, centred; footer at the bottom of the screen.

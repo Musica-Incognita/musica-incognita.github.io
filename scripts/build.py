@@ -3,7 +3,7 @@
 
 Usage : python3 scripts/build.py (ou python3 scripts/make.py site)
 """
-import datetime, hashlib, html, shutil, subprocess
+import datetime, hashlib, html, shutil, statistics, subprocess
 import json, re, sys, unicodedata
 from pathlib import Path
 from collections import defaultdict
@@ -15,6 +15,9 @@ OVERRIDES = ROOT / "data" / "overrides.json"
 REPORTS = ROOT / "data" / "reports"  # rapports de contrôle (versionnés, non publiés)
 SITE = ROOT / "_site"  # site construit, hors git
 SITE_URL = "https://musica-incognita.github.io"
+# agent des requêtes réseau (charts.py, enrich.py, worldmap.py) : un robot qui se présente comme tel, jamais comme
+# un navigateur ; un site qui le refuse est exclu, sans contournement
+USER_AGENT = f"MusicaIncognita (personal, non-commercial music discovery site; {SITE_URL})"
 # Langues : une par fichier src/i18n/<code>.json (textes de l'interface, par clé ; "_lang" : nom et locale) ; les noms
 # des familles, sous-genres, pays et classements sont dans data/i18n/<code>.json, sauf pour la langue des seeds.
 DEFAULT_LANG = "en"  # langue par défaut : aperçus des liens, textes écrits dans les pages, clés manquantes ailleurs
@@ -60,7 +63,13 @@ COUNTRIES = {
 COUNTRIES.update({"AF": "Afghanistan", "AL": "Albanie", "AD": "Andorre", "AG": "Antigua-et-Barbuda", "AZ": "Azerbaïdjan", "BS": "Bahamas", "BH": "Bahreïn", "BD": "Bangladesh", "BZ": "Belize", "BT": "Bhoutan", "BO": "Bolivie", "BA": "Bosnie-Herzégovine", "BW": "Botswana", "BN": "Brunei", "BG": "Bulgarie", "BF": "Burkina Faso", "BI": "Burundi", "KH": "Cambodge", "CF": "Centrafrique", "TD": "Tchad", "KM": "Comores", "CG": "Congo", "HR": "Croatie", "CY": "Chypre", "DJ": "Djibouti", "DM": "Dominique", "SV": "Salvador", "GQ": "Guinée équatoriale", "ER": "Érythrée", "FJ": "Fidji", "GA": "Gabon", "GE": "Géorgie", "GD": "Grenade", "GT": "Guatemala", "GW": "Guinée-Bissau", "GY": "Guyana", "HN": "Honduras", "ID": "Indonésie", "IQ": "Irak", "JO": "Jordanie", "KZ": "Kazakhstan", "KI": "Kiribati", "KP": "Corée du Nord", "KG": "Kirghizistan", "LA": "Laos", "LV": "Lettonie", "LS": "Lesotho", "LR": "Liberia", "LY": "Libye", "LI": "Liechtenstein", "LT": "Lituanie", "LU": "Luxembourg", "MW": "Malawi", "MY": "Malaisie", "MV": "Maldives", "MT": "Malte", "MH": "Îles Marshall", "MR": "Mauritanie", "MU": "Maurice", "FM": "Micronésie", "MC": "Monaco", "ME": "Monténégro", "MM": "Birmanie", "NA": "Namibie", "NR": "Nauru", "NP": "Népal", "NI": "Nicaragua", "MK": "Macédoine du Nord", "OM": "Oman", "PW": "Palaos", "PG": "Papouasie-Nouvelle-Guinée", "PY": "Paraguay", "PH": "Philippines", "QA": "Qatar", "RO": "Roumanie", "RW": "Rwanda", "KN": "Saint-Christophe-et-Niévès", "LC": "Sainte-Lucie", "VC": "Saint-Vincent-et-les-Grenadines", "WS": "Samoa", "SM": "Saint-Marin", "ST": "Sao Tomé-et-Principe", "SA": "Arabie saoudite", "RS": "Serbie", "SC": "Seychelles", "SG": "Singapour", "SK": "Slovaquie", "SB": "Îles Salomon", "SO": "Somalie", "SS": "Soudan du Sud", "LK": "Sri Lanka", "SD": "Soudan", "SR": "Suriname", "TJ": "Tadjikistan", "TZ": "Tanzanie", "TH": "Thaïlande", "TL": "Timor oriental", "TG": "Togo", "TO": "Tonga", "TM": "Turkménistan", "TV": "Tuvalu", "UG": "Ouganda", "AE": "Émirats arabes unis", "UZ": "Ouzbékistan", "VU": "Vanuatu", "VN": "Viêt Nam", "YE": "Yémen", "ZW": "Zimbabwe", "PS": "Palestine", "VA": "Vatican", "XK": "Kosovo", "GL": "Groenland"})  # autres pays membres de l'ONU, observateurs, Kosovo, Groenland
 
 ALBUM_RE = re.compile(r"^(.*\S)\s*\((\d{4})(?:,\s*([^)]+))?\)\s*$")
-KINDS = {"compil":"compil","live":"live","ep":"EP","EP":"EP","single":"single","bo":"BO","BO":"BO"}
+# natures d'album admises (sans mention : album studio). Jamais de single : l'EP, l'album ou la compilation qui le contient
+KINDS = {"compil":"compil","live":"live","ep":"EP","EP":"EP","bo":"BO","BO":"BO"}
+
+
+# identifiants d'artistes choisis à la main : nom sans lettre latine ni chiffre (slug() n'en tire qu'un identifiant de
+# secours en « a-<hexadécimal> », signalé à la construction), ou adresse déjà publiée à garder (Jim O'Rourke, The La's)
+ARTIST_IDS = {"!!!": "chk-chk-chk", "Jim O'Rourke": "jim-orourke", "The La's": "the-las"}
 
 
 def slug(s):
@@ -88,7 +97,11 @@ def parse_albums(txt, warn, who):
             continue
         a = {"t": m.group(1), "y": int(m.group(2))}
         if m.group(3):
-            a["k"] = KINDS.get(m.group(3).strip(), m.group(3).strip())
+            kind = m.group(3).strip()
+            if kind not in KINDS:
+                warn(f"nature d'album refusée pour {who}: {part!r} (compil, live, EP ou BO ; un single se remplace par "
+                     "l'EP, l'album ou la compilation qui le contient)")
+            a["k"] = KINDS.get(kind, kind)
         if any(norm(x["t"]) == norm(a["t"]) for x in out):  # le titre désigne l'album partout (classements, MusicBrainz, API)
             warn(f"titre en double pour {who}: {a['t']!r} (préciser entre parenthèses : « Weezer (Green Album) »)")
         out.append(a)
@@ -112,29 +125,41 @@ def parse_seeds(warn):
             if not line or (line.startswith("#") and not line.startswith(("# FAMILY", "## "))):
                 continue
             if line.startswith("# FAMILY"):
-                fid = slug(line[8:].strip())
-                fam = next((x for x in families if x["id"] == fid), None)
+                # « # FAMILY Nom | identifiant » (00_familles.txt : identifiant anglais, adresse /family/<identifiant>/) ;
+                # ensuite « # FAMILY Nom » suffit. Sans identifiant, celui-ci est tiré du nom.
+                name, _, fid = (p.strip() for p in line[8:].partition("|"))
+                fam = next((x for x in families if x["name"] == name), None)
                 if not fam:
-                    fam = {"id": fid, "name": line[8:].strip(), "subs": []}
+                    fam = {"id": fid or slug(name), "name": name, "subs": []}
                     families.append(fam)
+                elif fid and fid != fam["id"]:
+                    warn(f"{f.name}:{ln} famille « {name} » : identifiant « {fid} » différent de « {fam['id']} » (ignoré)")
                 sub = None  # un artiste doit suivre un « ## sous-genre » de cette famille
                 continue
             if line.startswith("## "):
                 if fam is None:
                     warn(f"{f.name}:{ln} sous-genre avant tout « # FAMILY » : ligne ignorée")
                     continue
+                # « ## Nom | identifiant | période | description » ; « ## Nom » rouvre un sous-genre de la famille
+                # (ou en crée un, identifiant tiré du nom : tests)
                 parts = [p.strip() for p in line[3:].split("|")]
                 name = parts[0]
                 same = next((x for x in subgenres if x["name"] == name and x["family"] == fam["id"]), None)
                 if same:  # sous-genre déjà défini : on le complète
                     sub = same
                     continue
-                sid = slug(name)
-                if any(s["id"] == sid for s in subgenres):
-                    sid = slug(fam["name"] + " " + name)
+                if len(parts) == 1:
+                    parts.append(slug(name))
+                elif len(parts) != 4 or not parts[1]:
+                    warn(f"{f.name}:{ln} sous-genre « {name} » : il faut « ## Nom | identifiant | période | description »")
+                    parts = [name, slug(name)] + parts[1:3]
+                sid = parts[1]
+                if sid != slug(sid) or any(s["id"] == sid for s in subgenres):
+                    warn(f"{f.name}:{ln} sous-genre « {name} » : identifiant « {sid} » invalide ou déjà pris")
+                    sid = slug(fam["id"] + " " + sid)
                 sub = {"id": sid, "name": name, "family": fam["id"],
-                       "era": parts[1] if len(parts) > 1 else "",
-                       "desc": parts[2] if len(parts) > 2 else "", "artists": []}
+                       "era": parts[2] if len(parts) > 2 else "",
+                       "desc": parts[3] if len(parts) > 3 else "", "artists": []}
                 subgenres.append(sub)
                 fam["subs"].append(sid)
                 continue
@@ -164,7 +189,9 @@ def parse_seeds(warn):
                 kind, rest = {"solo": "Person", "groupe": "Group"}[mk.group(1)], rest[:mk.start()]
             if parts[2].lower() not in ("", "f", "fx", "m", "nb"):
                 warn(f"{f.name}:{ln} composition inconnue « {parts[2]} » pour « {name} » (attendu : vide, f, fx, m ou nb)")
-            aid = slug(name)
+            aid = ARTIST_IDS.get(name) or slug(name)
+            if re.fullmatch(r"a-[0-9a-f]+", aid) and not re.search(r"[A-Za-z0-9]", name):
+                warn(f"{f.name}:{ln} « {name} » : identifiant de secours « {aid} », en choisir un dans ARTIST_IDS")
             if aid in artists:
                 warn(f"{f.name}:{ln} doublon « {name} » (déjà défini) -> traité comme référence")
                 refs.append((sub, name, f.name, ln, "", seq))
@@ -172,7 +199,7 @@ def parse_seeds(warn):
             order += 1
             artists[aid] = {
                 "id": aid, "name": name, "country": parts[1].upper(),
-                "g": parts[2].lower(), "albums": [] if rest.strip().startswith("*") else parse_albums(rest, warn, name),
+                "comp": parts[2].lower(), "albums": [] if rest.strip().startswith("*") else parse_albums(rest, warn, name),
                 **({"type": {"solo": "Person", "groupe": "Group"}[rest.split()[1]]} if re.fullmatch(r"\*\s+(solo|groupe)", rest.strip()) else {}),
                 **({"type": kind, "seedType": kind} if kind else {}),
                 "subs": [sub["id"]], "seedSims": sims, "order": order,
@@ -212,104 +239,34 @@ def load_json(p, default):
     return json.loads(p.read_text(encoding="utf-8")) if p.exists() else default
 
 
-# id interne : (nom complet, libellé court affiché)
-CHART_LISTS = {
-    "RS500": ("Rolling Stone, The 500 Greatest Albums of All Time (2020)", "Rolling Stone 500"),
-    "NME 500": ("NME, The 500 Greatest Albums of All Time (2013)", "NME 500"),
-    "Paste 300": ("Paste, The 300 Greatest Albums of All Time (2024)", "Paste 300"),
-    "Apple 100": ("Apple Music, 100 Best Albums (2024)", "Apple Music 100"),
-    "RS 21e": ("Rolling Stone, The 250 Greatest Albums of the 21st Century So Far (2025)", "Rolling Stone XXIe"),
-    "RS 2000s": ("Rolling Stone, 100 Best Albums of the 2000s (2011)", "Rolling Stone 2000s"),
-    "Pitchfork 60s": ("Pitchfork, The 200 Best Albums of the 1960s (2017)", "Pitchfork 60s"),
-    "Pitchfork 70s": ("Pitchfork, Top 100 Albums of the 1970s (2004)", "Pitchfork 70s"),
-    "Pitchfork 80s": ("Pitchfork, The 200 Best Albums of the 1980s (2018)", "Pitchfork 80s"),
-    "Pitchfork 90s": ("Pitchfork, Top 100 Albums of the 1990s (2003)", "Pitchfork 90s"),
-    "Pitchfork 00s": ("Pitchfork, The Top 200 Albums of the 2000s (2009)", "Pitchfork 2000s"),
-    "Pitchfork 10s": ("Pitchfork, The 200 Best Albums of the 2010s (2019)", "Pitchfork 2010s"),
-    "RS Metal": ("Rolling Stone, The 100 Greatest Metal Albums of All Time (2017)", "Rolling Stone Metal 100"),
-    "RS Hip-hop": ("Rolling Stone, The 200 Greatest Hip-Hop Albums of All Time (2022)", "Rolling Stone Hip-hop 200"),
-    "Hammer 21e": ("Metal Hammer, The 100 Greatest Metal Albums of the 21st Century", "Metal Hammer XXIe"),
-    "Hammer 10s": ("Metal Hammer, The 50 Best Metal Albums of the 2010s (vote des lecteurs)", "Metal Hammer 2010s"),
-    "Ventes": ("Wikipédia, List of best-selling albums (ventes mondiales, ordre de la liste)", "Meilleures ventes"),
-    "RS Italia": ("Rolling Stone Italia, I 100 dischi italiani più belli di sempre (2012)", "Rolling Stone Italia"),
-    "RS Indonesia": ("Rolling Stone Indonesia, 150 Album Indonesia Terbaik (2007)", "Rolling Stone Indonesia"),
-    "RS Brasil": ("Rolling Stone Brasil, Os 100 maiores discos da música brasileira (2007)", "Rolling Stone Brasil"),
-    "RS Latin 50": ("Rolling Stone, The 50 Best Latin-American Rock Albums (2023)", "Rolling Stone Latin Rock 50"),
-    "RS Country": ("Rolling Stone, The 100 Greatest Country Albums of All Time (2022)", "Rolling Stone Country 100"),
-    "Jazzwise 100": ("Jazzwise, The 100 Jazz Albums That Shook the World (2006)", "Jazzwise 100"),
-    "MOJO Reggae": ("MOJO, The 50 Greatest Reggae Albums (2023)", "MOJO Reggae 50"),
-    "Pitchfork IDM": ("Pitchfork, The 50 Best IDM Albums of All Time (2017)", "Pitchfork IDM 50"),
-    "Pitchfork Ambient": ("Pitchfork, The 50 Best Ambient Albums of All Time (2016)", "Pitchfork Ambient 50"),
-    "Thump 99": ("Thump (Vice), The 99 Greatest Dance Albums of All Time (2015)", "Thump 99"),
-}
-# anciennes adresses (identifiant renommé ou fiche fusionnée) : la page de la nouvelle adresse y est aussi écrite, et
-# l'application remplace l'adresse (DB.alias). Ajouter une entrée à chaque renommage d'une famille, d'un sous-genre ou
-# d'un artiste dont des liens ont pu circuler.
-ROUTE_ALIASES = {
-    "#/f/bass-music-uk": "#/f/bass-music",
-    "#/a/knaan": "#/a/k-naan",  # doublon venu des classements, fusionné (2026-12)
-    "#/a/olivia-tremor-control": "#/a/the-olivia-tremor-control",  # idem
-    "#/a/big-brother-the-holding-company": "#/a/big-brother-and-the-holding-company",  # même artiste écrit autrement
-    "#/a/the-magnetic-fields": "#/a/magnetic-fields",  # idem
-    "#/a/the-modern-jazz-quartet": "#/a/modern-jazz-quartet",  # idem
-    "#/g/pop-rave-russes": "#/f/musiques-d-europe",  # sous-genre retiré : t.A.T.u., Little Big, Pussy Riot séparés (2026-12)
-    "#/classements": "#/ranking",  # adresses des pages en anglais, comme /map/ et /api/ (2026-12)
-    "#/a-propos": "#/about",
-}
-SALES_LISTS = {"Ventes"}  # classements de ventes, pas de critique : hors des « albums les plus cités par la critique »
+# classements : une entrée par liste (id, nom complet, libellé court, adresse citée sur la page « À propos », taille
+# attendue, poids s'il n'est pas 1, « sales » pour une liste de ventes, note), dans l'ordre d'affichage. L'analyseur de
+# chaque liste est dans scripts/charts.py (main) ; un nouveau classement a sa traduction dans data/i18n/<code>.json.
+CHARTS = {c["id"]: c for c in load_json(ROOT / "data" / "chart-lists.json", [])}
 
 
-def publishers(lists=CHART_LISTS):
-    """Éditeurs des classements critiques, dans l'ordre de CHART_LISTS (le nom complet commence par l'éditeur)."""
-    return list(dict.fromkeys(name.split(",")[0] for k, (name, _) in lists.items() if k not in SALES_LISTS))
-
-# adresse de chaque classement, citée sur la page « À propos »
-RS, P4K = "https://www.rollingstone.com/music/music-lists/", "https://pitchfork.com/features/lists-and-guides/"
-CHART_URL = {
-    "RS500": RS + "best-albums-of-all-time-1062063/",
-    "NME 500": "https://www.nme.com/photos/the-500-greatest-albums-of-all-time-1",
-    "Paste 300": "https://www.pastemagazine.com/music/greatest-albums/the-300-greatest-albums-of-all-time-2",
-    "Apple 100": "https://100best.music.apple.com/",
-    "RS 21e": RS + "best-albums-21st-century-1235177256/",
-    "RS 2000s": RS + "100-best-albums-of-the-2000s-153375/",
-    "Pitchfork 60s": P4K + "the-200-best-albums-of-the-1960s/",
-    "Pitchfork 70s": P4K + "5932-top-100-albums-of-the-1970s/",
-    "Pitchfork 80s": P4K + "the-200-best-albums-of-the-1980s/",
-    "Pitchfork 90s": P4K + "5923-top-100-albums-of-the-1990s/",
-    "Pitchfork 00s": P4K + "7710-the-top-200-albums-of-the-2000s-20-1/",
-    "Pitchfork 10s": P4K + "the-200-best-albums-of-the-2010s/",
-    "RS Metal": RS + "the-100-greatest-metal-albums-of-all-time-113614/",
-    "RS Hip-hop": RS + "best-hip-hop-albums-1323916/",
-    "Hammer 21e": "https://www.loudersound.com/features/the-100-greatest-metal-albums-of-the-21st-century",
-    "Hammer 10s": "https://www.loudersound.com/features/the-50-best-metal-albums-of-the-2010s",
-    "Ventes": "https://en.wikipedia.org/wiki/List_of_best-selling_albums",
-    # liste retirée du site de Rolling Stone Italia : page Wikipédia qui la reproduit
-    "RS Italia": "https://it.wikipedia.org/wiki/I_100_migliori_album_italiani_secondo_Rolling_Stone",
-    "RS Indonesia": "https://id.wikipedia.org/wiki/150_Album_Indonesia_Terbaik",
-    "RS Brasil": "https://pt.wikipedia.org/wiki/Lista_dos_100_maiores_discos_da_música_brasileira_pela_Rolling_Stone_Brasil",
-    "RS Latin 50": RS + "best-latin-american-rock-albums-1234818717/",
-    "RS Country": RS + "best-country-albums-1234581876/",
-    # jazzwise.com refuse les robots : page Wikipédia qui reproduit la liste (accord de l'utilisateur, 2026-12-10)
-    "Jazzwise 100": "https://de.wikipedia.org/wiki/The_100_Jazz_Albums_That_Shook_the_World",
-    "MOJO Reggae": "https://www.mojo4music.com/articles/the-mojo-list/the-50-greatest-reggae-albums",
-    "Pitchfork IDM": P4K + "10011-the-50-best-idm-albums-of-all-time/",
-    "Pitchfork Ambient": P4K + "9948-the-50-best-ambient-albums-of-all-time/",
-    "Thump 99": "https://www.vice.com/en/article/the-99-greatest-dance-albums-of-all-time",
-}
-assert set(CHART_URL) == set(CHART_LISTS)
+def chart_weight(lid):
+    """Poids d'un classement : 1 (tous genres), 0,5 (genre ou pays : choix de l'utilisateur, 2026-12-10)."""
+    return CHARTS.get(lid, {}).get("weight", 1)
 
 
-def composition(g, m):
+def publishers(lists=None):
+    """Éditeurs des classements critiques (hors ventes), dans l'ordre des listes (le nom complet commence par l'éditeur)."""
+    return list(dict.fromkeys(c["name"].split(",")[0] for c in (lists or CHARTS).values() if not c.get("sales")))
+
+
+def composition(comp, m, sure=True):
     """Composition affichée : celle des seeds si elle est donnée (f, fx, m, nb) ; sinon « m » pour une personne que
-    MusicBrainz dit de genre masculin ; sinon vide = non vérifiée (jamais « homme par défaut »). Un groupe n'est
-    masculin que si les seeds le disent (m), après vérification de tous ses membres."""
-    if g: return g
-    if m.get("type") == "Person" and (m.get("gender") or "").lower() == "male": return "m"
+    MusicBrainz dit de genre masculin, si l'identification est sûre (sure, calculé par merge_mb()) ; sinon vide = non vérifiée (jamais « homme par défaut » :
+    un homonyme mal choisi donnerait son genre). Un groupe n'est masculin que si les seeds le disent (m), après
+    vérification de tous ses membres."""
+    if comp: return comp
+    if sure and m.get("type") == "Person" and (m.get("gender") or "").lower() == "male": return "m"
     return ""
 
 
-def wiki_articles(a, items, warn):
-    """Articles Wikipédia {langue: titre} de l'artiste a, d'après les éléments Wikidata de son MBID (enrich.py wiki).
+def wiki_item(a, items, warn):
+    """Élément Wikidata de l'artiste a parmi ceux de son MBID (enrich.py wiki) : {"wiki": {langue: titre}, "sex", …}.
     Plusieurs éléments (erreur de Wikidata) : celui dont l'année de naissance ou de création est celle de l'artiste à
     deux ans près, s'il est seul ; sinon aucun, et c'est signalé."""
     if len(items) > 1:
@@ -318,21 +275,65 @@ def wiki_articles(a, items, warn):
         if len(items) != 1:
             warn(f"Wikidata : plusieurs éléments pour le MBID de « {a['name']} », aucun retenu (« wiki » dans overrides.json)")
             return None
-    return items[0]["wiki"] if items else None
+    return items[0] if items else None
+
+
+# sexe ou genre (P21) dans Wikidata : homme (dont homme trans), femme (dont femme trans) ; les autres valeurs (non
+# binaire, genderqueer…) sont seulement signalées : « nb » demande une déclaration publique claire, vérifiée à la main
+WD_MALE, WD_FEMALE = {"Q6581097", "Q2449503"}, {"Q6581072", "Q1052281"}
+
+
+def wiki_composition(a, e, warn):
+    """Composition d'une personne non vérifiée d'après son élément Wikidata e (sûrement identifié) : « m » ou « f » si
+    Wikidata la dit humaine et donne un seul sexe ou genre, homme ou femme ; sinon inchangée. Un désaccord avec une
+    composition écrite est signalé."""
+    sex = set(e.get("sex") or [])
+    if not e.get("human") or not sex or a.get("type") not in (None, "Person"):
+        return a["comp"]
+    k = "m" if sex <= WD_MALE else "f" if sex <= WD_FEMALE else None
+    if k is None:  # signalé seulement si la composition est vide : une composition écrite a déjà été choisie à la main
+        if not a["comp"]:
+            warn(f"Wikidata : sexe ou genre « {', '.join(sorted(sex))} » pour « {a['name']} » (non binaire ? à vérifier à la main)")
+        return a["comp"]
+    if a["comp"] in ("m", "f") and a["comp"] != k:
+        warn(f"Wikidata indique {'un homme' if k == 'm' else 'une femme'} pour « {a['name']} » (marqué {a['comp']})")
+    return a["comp"] or k
+
+
+def life_end(a, life, o, warn):
+    """Année de fin (décès ou séparation) de l'artiste, None si elle n'est pas connue : « end » dans overrides.json (o ;
+    null : aucune), sinon celle de MusicBrainz (life : data/cache/life.json, par MBID). Fin avant le début : ignorée.
+    Album studio d'un groupe sorti plus d'un an après sa fin : signalé (homonyme, ou compilation non marquée), sauf si « end » confirme
+    l'année. Pour une personne, un album posthume est courant : rien n'est signalé."""
+    if "end" in o:
+        return o["end"]
+    end = life.get(a.get("mbid"))
+    if end is None:
+        return None
+    if end < a.get("begin", end):
+        warn(f"fin en {end} avant le début en {a['begin']} pour « {a['name']} » (ignorée)")
+        return None
+    last = max((x["y"] for x in a["albums"] if x.get("y") and not x.get("k")), default=end)
+    if a.get("type") != "Person" and last > end + 1:
+        warn(f"« {a['name']} » terminé en {end}, mais un album est de {last} (à vérifier : « end » dans overrides.json)")
+    return end
 
 
 GROUP_TYPES = {"Group", "Orchestra", "Choir"}  # types MusicBrainz compatibles avec « [groupe] »
 
 
-def merge_mb(a, m, disc, warn, checked=None):
+def merge_mb(a, m, disc, warn, checked=None, pinned=False):
     """Ajoute à l'artiste les données MusicBrainz (m : son entrée de data/cache/musicbrainz.json, vide s'il n'est pas
     identifié ; disc : albums studio par MBID). La nature écrite dans les seeds (« [solo] », « [groupe] ») prime sur
     celle de MusicBrainz, et un désaccord est signalé (homonyme probable : voir « mbid » dans overrides.json) ; la
     nature d'une ligne « * solo » ou « * groupe » (ajout depuis un classement) n'est qu'un repli. Un écart d'année
-    déjà examiné (checked : data/year-checks.json, clé « Artiste|Titre », mêmes années seed et MB) n'est plus signalé."""
+    déjà examiné (checked : data/year-checks.json, clé « Artiste|Titre », mêmes années seed et MB) n'est plus signalé.
+    Identification sûre (pour déduire « m » du genre MusicBrainz) : identifiant imposé (pinned : overrides.json), un
+    album des seeds retrouvé, ou, discographie jamais interrogée, le même pays dans les seeds et sur MusicBrainz.
+    Discographie interrogée sans aucun album retrouvé : homonyme possible, composition laissée non vérifiée."""
     seed = a.pop("seedType", None)
     if not m.get("mbid"):
-        return
+        return False
     a["mbid"] = m["mbid"]
     first = min((x["y"] for x in a["albums"] if x.get("y")), default=9999)
     if m.get("begin") and m["begin"] <= first + 1: a["begin"] = m["begin"]  # garde-fou chronologique
@@ -349,14 +350,13 @@ def merge_mb(a, m, disc, warn, checked=None):
     # contrôle croisé genre (personnes uniquement ; MusicBrainz écrit « male », « female », « non-binary »)
     person = a.get("type") == "Person" and m.get("type") == "Person"
     gender = (m.get("gender") or "").lower() if person else ""
-    if gender == "female" and a["g"] in ("", "m"):
-        warn(f"MB indique une femme pour « {a['name']} » (marquée {a['g'] or 'non vérifiée'})")
-    if gender == "male" and a["g"] in ("f", "nb"):
-        warn(f"MB indique un homme pour « {a['name']} » (marquée {a['g']})")
-    if gender == "non-binary" and a["g"] != "nb":
-        warn(f"MB indique une personne non binaire pour « {a['name']} » (marquée {a['g'] or 'non vérifiée'}) : "
+    if gender == "female" and a["comp"] in ("", "m"):
+        warn(f"MB indique une femme pour « {a['name']} » (marquée {a['comp'] or 'non vérifiée'})")
+    if gender == "male" and a["comp"] in ("f", "nb"):
+        warn(f"MB indique un homme pour « {a['name']} » (marquée {a['comp']})")
+    if gender == "non-binary" and a["comp"] != "nb":
+        warn(f"MB indique une personne non binaire pour « {a['name']} » (marquée {a['comp'] or 'non vérifiée'}) : "
              "nb seulement sur déclaration publique claire")
-    a["g"] = composition(a["g"], m if person else dict(m, type=a.get("type")))
     for alb in a["albums"]:
         hit = (m.get("albums") or {}).get(alb["t"])
         if hit:
@@ -366,6 +366,25 @@ def merge_mb(a, m, disc, warn, checked=None):
                     and (seen.get("seed"), seen.get("mb")) != (alb["y"], hit["y"]):
                 warn(f"année différente pour {a['name']} – {alb['t']}: seed {alb['y']} / MB {hit['y']}")
             if hit.get("id"): alb["mb"] = hit["id"]
+    sure = pinned or any(alb.get("v") for alb in a["albums"]) or (not m.get("queried") and m.get("country") == a["country"])
+    a["comp"] = composition(a["comp"], m if person else dict(m, type=a.get("type")), sure)
+    return sure
+
+
+def seed_links(a, byname, warn):
+    """Identifiants des proches écrits après « > » dans les seeds (a["seedSims"] : morceaux séparés par des virgules).
+    Un nom qui contient une virgule (« Emerson, Lake & Palmer ») est recollé : la plus longue suite de morceaux qui
+    forme un nom connu l'emporte. Un nom inconnu est signalé."""
+    p, i, out = a["seedSims"], 0, []
+    while i < len(p):
+        j = next((j for j in range(len(p), i, -1) if norm(", ".join(p[i:j])) in byname), None)
+        if j:
+            out.append(byname[norm(", ".join(p[i:j]))])
+            i = j
+        else:
+            warn(f"proche inconnu « {p[i]} » pour {a['name']}")
+            i += 1
+    return out
 
 
 def version_from_describe(s):
@@ -400,10 +419,6 @@ def data_date():
     return datetime.date.today().isoformat()
 
 
-# classements consacrés à un genre ou à un pays (listes nationales : choix de l'utilisateur, 2026-12-10)
-CHART_WEIGHT = {k: .5 for k in ("RS Metal", "RS Hip-hop", "Hammer 21e", "Hammer 10s", "RS Italia", "RS Indonesia",
-                                 "RS Brasil", "RS Latin 50", "RS Country", "Jazzwise 100", "MOJO Reggae", "Pitchfork IDM", "Pitchfork Ambient", "Thump 99")}
-
 
 def title_contains(x, y):
     """Un titre normalisé contient l'autre, hors simple numérotation (« ledzeppelinii » / « ledzeppeliniii »)."""
@@ -414,51 +429,12 @@ def title_contains(x, y):
     return not re.fullmatch(r"[ivx0-9]+", rest)
 
 
-# Crédits des classements -> nom d'artiste de la base (variantes, collaborations, fautes de frappe des sources)
-CHART_ARTIST_ALIASES = {
-    "Consorzio Suonatori Indipendenti": "CSI", "Zucchero Fornaciari": "Zucchero",  # Rolling Stone Italia
-    # listes de genre et nationales (2026-12-11) : crédits d'un artiste déjà dans la base
-    "Roland Kirk": "Rahsaan Roland Kirk", "The Maytals": "Toots & the Maytals", "Marian Zazeela / La Monte Young": "La Monte Young",
-    "Joe Harriott-John Mayer Double Quintet": "Joe Harriott & John Mayer", "Gilberto Gil e Jorge Ben": "Gilberto Gil",
-    "Ashra": "Ash Ra Tempel", "New Rollies": "The Rollies", "Polygon Window": "Aphex Twin", "Fripp & Eno": "Brian Eno",
-    "Rhythm & Sound w/ Tikiman": "Rhythm & Sound", "Sizzle": "Sizzla", "Steve Coleman and the Five Elements": "Steve Coleman",
-    "Ernest Tubb And His Texas Troubadours": "Ernest Tubb",
-    "Génesis": "Génesis (Colombia)",  # groupe colombien (Rolling Stone, rock latino-américain), pas Genesis
-    "Guruh Soekarnoputra & Gipsy": "Guruh Gipsy", "Clifford Brown/ Max Roach Quintet": "Clifford Brown & Max Roach",
-    "Ghostface": "Ghostface Killah", "The Mothers of Invention": "Frank Zappa", "The Mothers Of Invention": "Frank Zappa",
-    "Captain Beefheart & The Magic Band": "Captain Beefheart & His Magic Band", "Madvillain": "MF DOOM", "Madvillan": "MF DOOM",
-    "Paul and Linda McCartney": "Paul McCartney", "Paul & Linda McCartney": "Paul McCartney", "Paul McCartney And Wings": "Paul McCartney",
-    "Paul McCartney and Wings": "Paul McCartney", "Wings": "Paul McCartney", "John Lennon/Plastic Ono Band": "John Lennon",
-    "Rufus, Chaka Khan": "Rufus", "Rufus & Chaka Khan": "Rufus", "Dixie Chicks": "The Chicks", "Palace Music": "Bonnie “Prince” Billy",
-    "Bonnie ‘Prince’ Billy": "Bonnie “Prince” Billy", "Antony & the Johnsons": "ANOHNI", "Antony and the Johnsons": "ANOHNI",
-    "Nick Cave And The Bad Seeds": "Nick Cave & the Bad Seeds", "Nick Cave & The Bad Seeds": "Nick Cave & the Bad Seeds",
-    "Cam’ron": "Cam'ron", "Dexy’s Midnight Runners": "Dexys Midnight Runners", "Ike and Tina Turner": "Ike & Tina Turner",
-    "Nancy Sinatra and Lee Hazlewood": "Nancy Sinatra", "Lee Hazlewood / Nancy Sinatra": "Nancy Sinatra",
-    "Ornette Coleman Trio": "Ornette Coleman", "The Ornette Coleman Quartet": "Ornette Coleman",
-    "The Cannonball Adderley Quintet": "Cannonball Adderley", "Sun Ra and His Arkestra": "Sun Ra",
-    "King Sunny Adé & His African Beats": "King Sunny Adé", "Link Wray & the Wraymen": "Link Wray", "Bob Dylan and the Band": "Bob Dylan",
-    "Brian Eno / David Byrne": "Brian Eno", "JAY-Z / Kanye West": "Jay-Z", "21 Savage / Metro Boomin": "21 Savage",
-    "21 Savage and Metro Boomin": "21 Savage", "M.I.A. / Diplo": "M.I.A.", "Ella Fitzgerald / Count Basie": "Ella Fitzgerald",
-    "Steve Reich / Richard Maxfield / Pauline Oliveros": "Steve Reich", "La Monte Young / Marian Zazeela": "La Monte Young",
-    "Jean Grae / Quelle Chris": "Jean Grae", "Kool G Rap / DJ Polo": "Kool G Rap", "Wu-Tang Clam": "Wu-Tang Clan", "Genius/GZA": "GZA", "Eazy E": "Eazy-E", "Lamb Of God": "Lamb of God",
-    "Neil Young With Crazy Horse": "Neil Young", "Neil Young & Crazy Horse": "Neil Young", "Neil Young and Crazy Horse": "Neil Young",
-    "Elvis Costello And The Attractions": "Elvis Costello", "Elvis Costello & the Attractions": "Elvis Costello",
-    "Elvis Costello and the Attractions": "Elvis Costello", "Derek and the Dominos": "Eric Clapton",
-    "Stephen Malkmus and the Jicks": "Stephen Malkmus", "Heartbreakers": "Johnny Thunders & the Heartbreakers",
-    "Jimmy Cliff and Various Artists": "Jimmy Cliff", "Phil Spector and Various Artists": "Phil Spector",
-    "Alexander “Skip” Spence": "Skip Spence", "Dismemberment Plan": "The Dismemberment Plan", "Angelo Badalementi": "Angelo Badalamenti",
-    "Missy “Misdemeanor” Elliott": "Missy Elliott", "Joy Divison": "Joy Division", "GZA / Genius": "GZA", "Nilsson": "Harry Nilsson",
-    "Jimi Hendrix": "The Jimi Hendrix Experience", "Too $hort": "Too Short", "Diana Ross and the Supremes": "The Supremes",
-    "Bruce Springsteen and the E Street Band": "Bruce Springsteen", "Tom Petty": "Tom Petty and the Heartbreakers",
-    "Bob Marley": "Bob Marley & the Wailers", "The Wailers": "Bob Marley & the Wailers", "Prince and the Revolution": "Prince",
-    "Sly and the Family Stone": "Sly & the Family Stone", "Simon and Garfunkel": "Simon & Garfunkel",
-    "Shirley and Dolly Collins": "Shirley Collins", "‘NSync": "*NSYNC", "Pink": "P!nk",
-}
-ALBUM_ARTIST = {"Various Artists": {"A Christmas Gift for You from Phil Spector": "Phil Spector"},
-                "John Zorn": {"Naked City": "Naked City"}}  # Jazzwise crédite Zorn, l'album est celui de son groupe
-# crédits qui ne désignent pas un artiste (compilations), en plusieurs langues : listes nationales
-NOT_AN_ARTIST = {"variousartists", "various", "thefaithvoid", "artistivari", "variosartistas", "variosinterpretes",
-                 "artistasvarios", "kompilasi"}  # « (kompilasi) » : Rolling Stone Indonesia
+# corrections des crédits des classements (data/chart-fixes.json : alias d'artistes, albums attribués, compilations)
+_FIX = load_json(ROOT / "data" / "chart-fixes.json", {})
+CHART_ARTIST_ALIASES = _FIX.get("artist_aliases", {})
+ALBUM_ARTIST = _FIX.get("album_artist", {})
+ALBUM_TITLES = _FIX.get("album_titles", {})
+NOT_AN_ARTIST = set(_FIX.get("not_an_artist", []))
 
 
 def chart_artist_resolver(artists):
@@ -502,6 +478,18 @@ def albums_for(disc):
     return 1 if disc <= 3 else 2 if disc <= 6 else 3
 
 
+def single_warnings(artists, mb, warn):
+    """Signale les titres des seeds que MusicBrainz classe comme singles (enrich.py export, champ « single »). Un album
+    classé n'est pas signalé : les listes critiques ne classent que des albums (« Life Is...Too Short », que
+    MusicBrainz écrit « Too $hort »)."""
+    for a in artists.values():
+        known = (mb.get(a["id"]) or {}).get("albums") or {}
+        for alb in a["albums"]:
+            if known.get(alb["t"], {}).get("single") and not alb.get("c"):
+                warn(f"single d'après MusicBrainz pour {a['name']}: {alb['t']!r} (mettre l'EP, l'album ou la compilation "
+                     "qui le contient, ou préciser EP)")
+
+
 def trim_albums(artists, subgenres, charts, limit):
     """Garde au plus `limit` albums par artiste : les mieux classés d'abord (rang du classement agrégé, puis meilleure
     position pondérée dans un classement critique, puis classement des ventes), les albums non classés ensuite.
@@ -523,8 +511,8 @@ def trim_albums(artists, subgenres, charts, limit):
             i, x = ix
             if (a["id"], x["t"]) in agg:
                 return (0, agg[(a["id"], x["t"])], i)
-            crit = [int(c.rsplit("#", 1)[1]) / CHART_WEIGHT.get(c.rsplit(" #", 1)[0], 1)
-                    for c in x.get("c", []) if CHART_WEIGHT.get(c.rsplit(" #", 1)[0], 1)]
+            crit = [int(c.rsplit("#", 1)[1]) / chart_weight(c.rsplit(" #", 1)[0])
+                    for c in x.get("c", []) if chart_weight(c.rsplit(" #", 1)[0])]
             if crit:
                 return (1, min(crit), i)
             if x.get("c"):
@@ -542,13 +530,51 @@ def trim_albums(artists, subgenres, charts, limit):
                     del sub["picks"][a["id"]]
 
 
+def chart_album_finder(artists):
+    """Rapprochement direct d'une entrée de classement avec un album des seeds -> clé « artiste|album » (normalisés) ou
+    None : même artiste (alias, article « The ») et même titre, ou un titre contenu dans l'autre (sauf album éponyme) ;
+    artistes composés (« Simon & Garfunkel ») en dernier recours. aggregate_charts() complète par ses propres règles."""
+    index = {}
+    for a in artists.values():
+        for x in a["albums"]:
+            index.setdefault(norm(a["name"]), {})[norm(x["t"])] = norm(a["name"]) + "|" + norm(x["t"])
+    alias = {norm(a["name"]).removeprefix("the"): norm(a["name"]) for a in artists.values()}
+
+    def find(art, alb):
+        art = CHART_ARTIST_ALIASES.get(art, art)
+        na = norm(art)
+        for cand in (na, na.removeprefix("the"), alias.get(na.removeprefix("the"), "")):
+            if cand in index:
+                albs = index[cand]
+                nb = norm(alb)
+                if nb in albs:
+                    return albs[nb]
+                for k, v in albs.items():
+                    # inclusion d'un titre dans l'autre, sauf album éponyme (« Led Zeppelin » ≠ « Led Zeppelin IV »)
+                    if title_contains(nb, k) and not {nb, k} & {na, "the" + na.removeprefix("the"), cand}:
+                        return v
+        # artistes composés (« Simon & Garfunkel », « Eric B. & Rakim ») ou crédits avec « and »
+        for k, albs in index.items():
+            if len(k) > 5 and (k in na or na in k):
+                nb = norm(alb)
+                if nb in albs:
+                    return albs[nb]
+        return None
+    return find
+
+
 def aggregate_charts(artists):
     """Classement agrégé : chaque position vaut autant de points que son rang (1er = 1 point) ; une place dans le
     top 3 d'un classement compte trois fois dans la moyenne, dans le top 10 deux fois ; on classe par moyenne croissante, puis par nombre de classements décroissant, puis en comparant les positions triées
     (la meilleure d'abord) ; à égalité parfaite, ex aequo (rang partagé, le suivant saute : 1, 2, 2, 4).
     Les albums d'un poids total d'au moins 2 passent d'abord ; les autres suivent, par poids décroissant puis par
     moyenne. Le classement compte AGG_MAX albums au plus, coupé à la dernière centaine complète (moins de 100 : tous)."""
-    entries = load_json(CACHE / "charts.json", [])
+    find = chart_album_finder(artists)
+    plain = lambda t: t.replace("’", "'")  # apostrophe droite, comme dans les seeds
+    entries = [dict(e, artist=plain(e["artist"]), album=ALBUM_TITLES.get(plain(e["album"]), plain(e["album"])))
+               for e in load_json(CACHE / "charts.json", [])]  # entrées de scripts/charts.py : liste, rang, artiste, album, année
+    entries = [dict(e, key=find(e["artist"], e["album"]), an=norm(CHART_ARTIST_ALIASES.get(e["artist"], e["artist"])).removeprefix("the"))
+               for e in entries]
     bykey = defaultdict(list)
     for a in artists.values():
         for i, alb in enumerate(a["albums"]):
@@ -613,7 +639,7 @@ def aggregate_charts(artists):
         if e["artist"] in ALBUM_ARTIST:  # compilation attribuable à un artiste (producteur)
             e = dict(e, artist=ALBUM_ARTIST[e["artist"]].get(e["album"], e["artist"]))
         # artiste et album inversés par la source : NME seulement (ailleurs, un titre peut être le nom d'un autre artiste)
-        if e["list"].startswith("NME") and not e["key"] and not aid_of(e) and resolve(e["album"]):
+        if e["list"] == "nme-500" and not e["key"] and not aid_of(e) and resolve(e["album"]):
             e = dict(e, artist=e["album"], album=e["artist"])
         if re.fullmatch(r"[IVX]+", e["album"].strip()):  # titre réduit à un numéro (« IV ») : préfixé par l'artiste
             e = dict(e, album=e["artist"] + " " + e["album"].strip())
@@ -690,13 +716,13 @@ def aggregate_charts(artists):
     # dans la tête du classement ; les albums de poids moindre suivent (poids décroissant, puis moyenne).
     out = []
     for g in groups.values():
-        crit = [(l, p) for l, p in g["ranks"] if CHART_WEIGHT.get(l, 1)]  # poids 0 : liste exclue du calcul (la liste des ventes compte comme un classement normal)
-        pts = sorted(p / CHART_WEIGHT.get(l, 1) for l, p in crit) or [0]
-        w = sum(CHART_WEIGHT.get(l, 1) for l, _ in crit)
+        crit = [(l, p) for l, p in g["ranks"] if chart_weight(l)]  # poids 0 : liste exclue du calcul (la liste des ventes compte comme un classement normal)
+        pts = sorted(p / chart_weight(l) for l, p in crit) or [0]
+        w = sum(chart_weight(l) for l, _ in crit)
         # une place dans le top 3 d'un classement compte trois fois dans la moyenne, dans le top 10 deux fois
         def mult(p):
             return 3 if p <= 3 else 2 if p <= 10 else 1
-        num = sum(mult(p) * p / CHART_WEIGHT.get(l, 1) for l, p in crit)
+        num = sum(mult(p) * p / chart_weight(l) for l, p in crit)
         den = sum(mult(p) for _, p in crit) or 1
         mean = num / den
         g["m"] = round(mean, 2)
@@ -714,8 +740,8 @@ def aggregate_charts(artists):
     for g in out:
         for k in ("_k", "_w", "tn", "key", "an", "num", "aid", "ys"):
             g.pop(k, None)
-    return {"lists": [{"id": k, "name": v[0], "short": v[1], "u": CHART_URL[k], "n": sum(1 for e in entries if e["list"] == k),
-                       **({"sales": 1} if k in SALES_LISTS else {})} for k, v in CHART_LISTS.items()],
+    return {"lists": [{"id": k, "name": c["name"], "short": c["short"], "u": c["url"], "n": sum(1 for e in entries if e["list"] == k),
+                       **({"sales": 1} if c.get("sales") else {})} for k, c in CHARTS.items()],
             "publishers": publishers(),
             "albums": out}
 
@@ -748,13 +774,13 @@ def pages(db):
                 img=image())]
     for f in db["families"]:
         arts = {x for i in f["subs"] for x in S[i]["artists"]}
-        out.append(dict(route=f"#/f/{f['id']}", title=fam(f["id"]),
+        out.append(dict(route=f"#/family/{f['id']}", title=fam(f["id"]),
                         desc=clip(f"{fam(f['id'])}: {len(f['subs'])} styles and {len(arts)} artists. "
                                   + ", ".join(sub(i) for i in f["subs"]) + "."), img=image(f["id"])))
     for i, s in S.items():
         era = f" · {s['era']}" if s.get("era") else ""
         d = sub_desc(i).rstrip(".")
-        out.append(dict(route=f"#/g/{i}", title=sub(i), img=image(s["family"]),
+        out.append(dict(route=f"#/subgenre/{i}", title=sub(i), img=image(s["family"]),
                         desc=clip(f"{sub(i)} · {fam(s['family'])}{era}. {d + '. ' if d else ''}"
                                   f"{len(s['artists'])} artists: {names(s['artists'], 4)}…", 220)))
     for a in db["artists"]:
@@ -762,7 +788,7 @@ def pages(db):
                                          country(a["country"]) if a.get("country") else ""]))
         albums = ", ".join(f"{x['t']} ({x['y']})" if x.get("y") else x["t"] for x in a["albums"][:3])
         rel = names([x if isinstance(x, str) else x[0] for x in a.get("sim", [])])
-        out.append(dict(route=f"#/a/{a['id']}", title=a["name"], img=image(S[a["subs"][0]]["family"]),
+        out.append(dict(route=f"#/artist/{a['id']}", title=a["name"], img=image(S[a["subs"][0]]["family"]),
                         desc=clip(f"{where}. Start with: {albums}." + (f" Related: {rel}." if rel else ""), 220)))
     out.append(dict(route="#/ranking", title="Album ranking", img=image(),
                     desc=clip(f"The {len(db['charts']['albums']):,} albums most cited by {len(db['charts']['lists'])} published "
@@ -783,14 +809,44 @@ def pages(db):
     return out
 
 
+# langues parlées dans chaque pays, la principale d'abord (domaines de Wikipédia) : article Wikipédia d'un artiste qui n'en a
+# dans aucune langue du site. Seulement les pays dont une langue n'est pas l'anglais, le français ou l'espagnol
+COUNTRY_LANGS = {k: v.split() for k, v in {
+    "AD": "ca", "AL": "sq", "AM": "hy", "AO": "pt", "AT": "de", "AZ": "az", "BA": "bs hr sr", "BD": "bn", "BE": "nl de", "BG": "bg",
+    "BR": "pt", "BY": "be ru", "CH": "de it", "CN": "zh", "CV": "pt", "CY": "el tr", "CZ": "cs", "DE": "de", "DK": "da", "DZ": "ar",
+    "EE": "et", "EG": "ar", "ES": "ca eu gl", "ET": "am", "FI": "fi sv", "FO": "fo da", "GE": "ka", "GL": "kl da", "GR": "el", "GW": "pt",
+    "HK": "zh-yue zh", "HR": "hr", "HU": "hu", "ID": "id jv su", "IE": "ga", "IL": "he", "IN": "hi ta te bn ml", "IQ": "ar ku", "IR": "fa",
+    "IS": "is", "IT": "it", "JO": "ar", "JP": "ja", "KH": "km", "KR": "ko", "KW": "ar", "KZ": "kk ru", "LA": "lo", "LB": "ar", "LT": "lt",
+    "LU": "lb de", "LV": "lv", "LY": "ar", "MA": "ar", "MD": "ro", "ME": "sr", "MK": "mk", "MM": "my", "MN": "mn", "MY": "ms zh",
+    "MZ": "pt", "NL": "nl", "NO": "no nn", "NP": "ne", "PH": "tl", "PK": "ur", "PL": "pl", "PS": "ar", "PT": "pt", "RO": "ro hu", "RS": "sr",
+    "RU": "ru", "SA": "ar", "SD": "ar", "SE": "sv", "SI": "sl", "SK": "sk", "SO": "so", "SY": "ar", "TH": "th", "TN": "ar", "TR": "tr",
+    "TW": "zh", "TZ": "sw", "UA": "uk ru", "UZ": "uz", "VN": "vi", "YE": "ar"}.items()}
+# grandes Wikipédias en alphabet latin, hors langues du site, par nombre de lecteurs (les petites et celles écrites
+# surtout par des robots passent après la langue de l'artiste)
+LATIN_WIKIS = "de pt it nl pl sv cs ca fi no da hu ro tr id hr sk sl et lt vi gl eu ms".split()
+
+
+def wiki_fallback(a, w):
+    """Langue de l'article d'un artiste qui n'en a dans aucune langue du site (w : {langue: titre}) : celle de son pays si elle s'écrit en alphabet
+    latin, sinon une grande langue en alphabet latin, sinon celle de son pays (Hangul, cyrillique…), sinon une autre."""
+    own = COUNTRY_LANGS.get(a.get("country"), [])
+    order = [l for l in own if l in LATIN_WIKIS] + LATIN_WIKIS + own + sorted(w)
+    return next(l for l in order if l in w)
+
+
 def wiki_links(artists, code):
     """Article Wikipédia de chaque artiste pour la langue code, dans l'ordre des artistes de la base (même numéro que
     dans assets/db.js) : titre dans cette langue, sinon ["en", titre] en anglais, sinon dans une autre langue du site
-    (["fr", titre]…) ; 1 à la place du titre quand c'est le nom de l'artiste, 0 sans article."""
-    out = []
+    (["fr", titre]…), sinon dans celle que choisit wiki_fallback() (["ko", titre]…) ; 1 à la place du titre quand c'est le nom de l'artiste, 0 sans article.
+    Duo sans article commun : liste des articles de chacun ([["fr", titre], ["en", titre]])."""
+    out, site = [], sorted(ui_languages())
+    best = lambda a, w: next((l for l in (code, "en", *site) if l in w), None) or (wiki_fallback(a, w) if w else None)
     for a in artists:
         w = a.get("wiki") or {}
-        l = code if code in w else "en" if "en" in w else next(iter(w), None)
+        if isinstance(w, list):
+            out.append([[l, x[l]] for x in w for l in [best(a, x)]])
+            continue
+        l = best(a, w)
         t = 1 if l and w[l] == a["name"] else w.get(l, 0)
         out.append(t if l in (code, None) else [l, t])
     while out and out[-1] == 0:
@@ -803,10 +859,10 @@ def write_site(payload, db):
     - src/static/ copié tel quel (polices, logo, icônes, manifeste, images d'aperçu, favicon) ;
     - assets/app.css, assets/app.js (copies de src/) et assets/db.js (base compacte, window.MI_DB), appelés avec
       ?v=<empreinte> pour que le navigateur et GitHub Pages servent tout de suite la nouvelle version ;
-    - une page par adresse (pages()) : index.html à la racine et <route>/index.html (/a/the-beatles/index.html…),
+    - une page par adresse (pages()) : index.html à la racine et <route>/index.html (/artist/the-beatles/index.html…),
       toutes tirées du gabarit src/index.html (chemins absolus : le site est servi en http, jamais en file://) ;
       robots.txt (pas d'indexation par les moteurs de recherche, voir ROBOTS) ;
-    - 404.html (depuis src/404.html) et le catalogue du design system (docs/design-system/) ;
+    - 404.html (même gabarit) et le catalogue du design system (docs/design-system/) ;
     - l'API statique en lecture seule, api/*.json (scripts/api.py)."""
     src = ROOT / "src"
     if SITE.exists():
@@ -852,7 +908,7 @@ def write_site(payload, db):
         tpl = tpl.replace(mark, val)
     urls, written = [], {}
     for p in pages(db):
-        path = p["route"][1:].strip("/")  # "" pour l'accueil, "a/the-beatles"…
+        path = p["route"][1:].strip("/")  # "" pour l'accueil, "artist/the-beatles"…
         url = f"{SITE_URL}/{path + '/' if path else ''}"
         page = tpl
         for mark, val in (("__TITLE__", p["title"]), ("__OGTITLE__", p["og"]), ("__DESC__", p["desc"]),
@@ -864,24 +920,16 @@ def write_site(payload, db):
         dest.write_text(page, encoding="utf-8")
         urls.append(url)
         written[p["route"]] = page
-    for old, new in db.get("alias", {}).items():  # anciennes adresses : même page que la nouvelle (aperçu compris)
-        assert new in written and old not in written, (old, new)
-        dest = SITE / old[1:].strip("/") / "index.html"
-        dest.parent.mkdir(parents=True, exist_ok=True)
-        dest.write_text(written[new], encoding="utf-8")
     (SITE / "robots.txt").write_text(ROBOTS, encoding="utf-8")
-    # page 404 de GitHub Pages : servie à n'importe quelle profondeur, d'où les chemins absolus
-    # textes dans la langue par défaut, et ceux de chaque langue pour le script de la page (src/lang.js choisit)
-    p404 = (src / "404.html").read_text(encoding="utf-8")
-    keys = set(re.findall(r'data-i18n(?:-aria-label)?="([\w.]+)"', p404))
-    title = lambda c: f"{ui[c]['page.not_found']} - Musica Incognita"
-    boot = {"def": DEFAULT_LANG, "langs": {c: {"name": d["_lang"]["name"]} for c, d in langs.items()},
-            "text": {c: {"title": title(c), **{k: ui[c][k] for k in sorted(keys)}} for c in langs}}
-    p404 = fill_i18n(p404, ui[DEFAULT_LANG])
-    for mark, val in (("/*__CSS__*/", asset("app.css")), ("/*__BOOT__*/", json.dumps(boot, ensure_ascii=False)),
-                      ("/*__LANGJS__*/", lang_js), ("__TITLE__", html.escape(title(DEFAULT_LANG))), ("__LANG__", DEFAULT_LANG)):
-        assert p404.count(mark) == 1, mark
-        p404 = p404.replace(mark, val)
+    # page 404 de GitHub Pages : même gabarit (en-tête complet) ; l'application affiche « Page introuvable » (notFound()),
+    # la classe p404 retire la colonne des filtres dès l'affichage. Ni adresse canonique ni og:url : elle sert partout
+    p404 = re.sub(r'<(?:link rel="canonical"|meta property="og:url")[^>]*>\n', "", tpl)
+    title, (img, alt) = ui[DEFAULT_LANG]["page.not_found"], next(p["img"] for p in pages(db) if p["route"] == "#/")
+    for mark, val in (("__TITLE__", f"{title} - Musica Incognita"), ("__OGTITLE__", title),
+                      ("__DESC__", ui[DEFAULT_LANG]["page.not_found_explain"]), ("__IMAGE__", img), ("__IMAGEALT__", alt)):
+        p404 = p404.replace(mark, html.escape(val, quote=True))
+    assert p404.count("<body>") == 1 and "__URL__" not in p404
+    p404 = p404.replace("<body>", '<body class="p404">')
     (SITE / "404.html").write_text(p404, encoding="utf-8")
     # catalogue du design system, servi sur /docs/design-system/catalogue.html
     sys.path.insert(0, str(ROOT / "scripts"))
@@ -890,13 +938,14 @@ def write_site(payload, db):
     ds.mkdir(parents=True)
     shutil.copy(ROOT / "docs" / "design-system" / "catalogue.css", ds)
     catalogue.write(ds / "catalogue.html", ver["app.css"])
+    catalogue.write(ds / "catalogue.fr.html", ver["app.css"], fr=True)
     import api  # API statique en lecture seule : _site/api/ (scripts/api.py, docs/api.md)
     api.write(SITE / "api", db, SITE_URL)
     return len(urls)
 
 
 # champs d'un artiste et d'un album dans la base compacte, dans cet ordre (unpack() dans src/app.js : mêmes listes)
-ART_KEYS = ("id", "name", "country", "g", "albums", "subs", "sim", "begin", "type")
+ART_KEYS = ("id", "name", "country", "comp", "albums", "subs", "sim", "begin", "end", "type")
 ALB_KEYS = ("t", "y", "c", "k", "ch")
 TYPE_CODE = {"Person": "P", "Group": "G", "Choir": "C", "Orchestra": "O", "Character": "H", "Other": "X"}  # unpack() : TYPES
 
@@ -953,10 +1002,73 @@ def compact(db):
             d["a"] = idx[d["a"]]
             d.pop("ar", None)
         albums.append(d)
-    stats = {k: v for k, v in db["stats"].items() if k not in ("mb", "verifiedAlbums", "women", "families")}
+    stats = {k: v for k, v in db["stats"].items() if k not in ("mb", "verifiedAlbums", "withWomen", "families")}
     out = dict(db, artists=artists, subgenres=subgenres, charts=dict(db["charts"], albums=albums), stats=stats)
     del out["i18n"]
     return out
+
+
+RELATED = 10       # artistes proches d'une fiche
+RELATED_SCENE = 3  # au moins autant pour chacun de ses sous-genres (s'il y en a assez), quitte à dépasser RELATED
+
+ERA_STEP = 5         # écart d'époque compté par pas de 5 ans : en deçà, l'ordre des seeds (les plus connus) départage
+OTHER_COUNTRY = 10   # un autre pays éloigne autant que 10 ans
+UNKNOWN_ERA = 15     # écart supposé quand un des deux n'a pas d'album daté
+
+
+def era(a):
+    """Époque d'un artiste : année médiane de ses albums (None sans album daté)."""
+    years = [x["y"] for x in a["albums"] if x.get("y")]
+    return statistics.median(years) if years else None
+
+
+def distance(a, b):
+    """Éloignement de deux artistes de même parenté (liens, sous-genres communs) : époque, puis pays."""
+    ya, yb = era(a), era(b)
+    gap = UNKNOWN_ERA if ya is None or yb is None else abs(ya - yb)
+    return (gap + (OTHER_COUNTRY if a["country"] != b["country"] else 0)) // ERA_STEP
+
+
+def band_links(artists, members, overrides={}):
+    """Artistes liés par un groupe : {paire triée: code}, « g » pour un groupe et un de ses membres qui a sa fiche, « m » pour
+    deux membres d'un même groupe (members : data/cache/members.json, rapproché par identifiant MusicBrainz).
+    Dans overrides.json, « not_members » : fiches à ne pas compter (musicien d'une tournée, sans album avec le groupe) ;
+    « members » : fiches à ajouter (membre connu de MusicBrainz sous un autre nom : MF DOOM, « Zev Love X » dans KMD)."""
+    bymbid = {a["mbid"]: a["id"] for a in artists.values() if a.get("mbid")}
+    pairs = {}
+    for g in dict.fromkeys([*members, *(g for g, o in overrides.items() if "members" in o)]):
+        if g not in artists: continue
+        o = overrides.get(g, {})
+        ids = [i for i in dict.fromkeys([*(bymbid.get(p["mbid"]) for p in members.get(g, [])), *o.get("members", [])])
+               if i in artists and i != g and i not in o.get("not_members", [])]
+        for i, x in enumerate(ids):
+            pairs[tuple(sorted((g, x)))] = "g"
+            for y in ids[i + 1:]:
+                pairs.setdefault(tuple(sorted((x, y))), "m")
+    return pairs
+
+
+def family_links(artists, family, overrides={}):
+    """Artistes d'une même famille : {paire triée: code}, « p » pour des parents, « c » pour un couple marié (family :
+    data/cache/family.json, d'après Wikidata). Dans overrides.json, « family » ajoute des parents à un artiste,
+    « not_family » retire un parent ou un conjoint (lien lointain, non établi ou faux)."""
+    both = lambda field: {tuple(sorted((a, b))) for a, o in overrides.items() for b in o.get(field, [])}
+    pairs = {tuple(sorted(p[:2])): "c" if p[2] == "spouse" else "p" for p in family}
+    pairs.update(dict.fromkeys(both("family"), "p"))
+    out = both("not_family")
+    return {p: why for p, why in sorted(pairs.items()) if p not in out and p[0] in artists and p[1] in artists}
+
+
+def pick_related(a, ranked, artists, band=0):
+    """Artistes proches gardés, parmi tous ses voisins rangés du plus proche au moins proche : les RELATED premiers (ou
+    les « band » premiers, son groupe, les membres de celui-ci, ses parents et conjoints, et RELATED_SCENE autres), puis de quoi avoir RELATED_SCENE artistes de
+    chacun de ses sous-genres (Ulver : black metal, mais aussi trip-hop)."""
+    kept = ranked[:max(RELATED, band + RELATED_SCENE if band else 0)]
+    for s in a["subs"]:
+        scene = [b for b in ranked if s in artists[b]["subs"]]
+        missing = RELATED_SCENE - sum(b in kept for b in scene)
+        kept += [b for b in scene if b not in kept][:max(0, missing)]
+    return [b for b in ranked if b in kept]
 
 
 def main():
@@ -968,22 +1080,39 @@ def main():
     disc = load_json(CACHE / "raw" / "mb_disc.json", {})  # nombre d'albums studio par MBID (enrich.py mbdisc)
     ov = load_json(OVERRIDES, {})
     year_checks = load_json(ROOT / "data" / "year-checks.json", {})  # écarts d'année déjà examinés
-    wikidata = load_json(CACHE / "wikidata.json", {})  # articles Wikipédia par MBID (enrich.py wiki)
+    life = load_json(CACHE / "life.json", {})  # année de fin par MBID (enrich.py life)
+    wikidata = load_json(CACHE / "wikidata.json", {})  # éléments Wikidata par MBID (enrich.py wiki)
+    site_langs = ui_languages()
+    wikinames = load_json(CACHE / "wikidata-names.json", {})  # par titre d'article, artistes sans élément par MBID
 
     # --- Enrichissement MusicBrainz ------------------------------------------------
     for a in artists.values():
         o = ov.get(a["id"], {})
-        merge_mb(a, mb.get(a["id"]) or {}, disc, warn, year_checks)
+        sure = merge_mb(a, mb.get(a["id"]) or {}, disc, warn, year_checks, pinned=bool(o.get("mbid")))
         if o.get("country"): a["country"] = o["country"]
-        if "g" in o: a["g"] = o["g"]
-        # articles Wikipédia {langue: titre} : ceux de l'élément Wikidata de son MBID ; « wiki » dans overrides.json
-        # les impose ({langue: titre}) ou les retire (null)
-        wiki = o["wiki"] if "wiki" in o else wiki_articles(a, wikidata.get(a.get("mbid") or "", []), warn)
-        if wiki: a["wiki"] = dict(sorted(wiki.items()))
+        # élément Wikidata : celui de son MBID (sûr si l'identification MusicBrainz l'est, ou si Wikidata donne le pays
+        # des seeds), sinon celui trouvé par le titre de l'article (enrich.py : un seul candidat, tout concorde)
+        e = wiki_item(a, wikidata.get(a.get("mbid") or "", []), warn)
+        if a["id"] in wikinames and e and (o.get("q") or not set(e["wiki"]) & set(site_langs)):
+            e = None  # élément imposé, ou article dans une langue du site trouvé par son titre : préféré à un article dans une autre langue
+        if e is not None:
+            sure = sure or a["country"] in (e.get("cc") or [])
+        elif a["id"] in wikinames:
+            e, sure = wikinames[a["id"]], True
+        if e and sure and "comp" not in o:
+            a["comp"] = wiki_composition(a, e, warn)
+        if "comp" in o: a["comp"] = o["comp"]
+        # articles Wikipédia {langue: titre} : ceux de cet élément ; « wiki » dans overrides.json les impose
+        # ({langue: titre}) ou les retire (null)
+        wiki = o["wiki"] if "wiki" in o else (e or {}).get("wiki")
+        # une liste pour un duo sans article commun (« q » : deux éléments)
+        if wiki: a["wiki"] = [dict(sorted(w.items())) for w in wiki] if isinstance(wiki, list) else dict(sorted(wiki.items()))
 
-    # badges des classements : posés par aggregate_charts() à partir de data/cache/charts.json (canon.json ne sert
-    # qu'à enrich.py, pour choisir les artistes à vérifier)
+    # badges des classements : posés par aggregate_charts() à partir de data/cache/charts.json (scripts/charts.py)
     charts = aggregate_charts(artists)
+    single_warnings(artists, mb, warn)
+    for a in artists.values():  # après les classements : leurs albums servent au contrôle
+        a["end"] = life_end(a, life, ov.get(a["id"], {}), warn)
     trim_albums(artists, subgenres, charts, MAX_ALBUMS)
 
     # --- Similarités ----------------------------------------------------------------
@@ -996,10 +1125,12 @@ def main():
         reasons[x][y].add(why); reasons[y][x].add(why)
 
     for a in artists.values():
-        for s in a["seedSims"]:
-            b = byname.get(norm(s))
-            if b: link(a["id"], b, 5, "e")
-            else: warn(f"proche inconnu « {s} » pour {a['name']}")
+        for b in seed_links(a, byname, warn):
+            link(a["id"], b, 5, "e")
+    for (x, y), why in band_links(artists, load_json(CACHE / "members.json", {}), ov).items():
+        link(x, y, 0, why)
+    for (x, y), why in family_links(artists, load_json(CACHE / "family.json", []), ov).items():
+        link(x, y, 0, why)
     for s in subgenres:
         ids = s["artists"]
         for i, x in enumerate(ids):
@@ -1011,15 +1142,17 @@ def main():
 
     for a in artists.values():
         nb = edges[a["id"]]
-        ranked = sorted(nb, key=lambda b: (-nb[b], order(b)))
-        # liens éditoriaux d'abord, puis la scène
-        a["sim"] = [[b, "".join(sorted(reasons[a["id"]][b]))] for b in ranked[:10]]
+        why = reasons[a["id"]]
+        # son groupe (ou ses membres, pour un groupe), les autres membres de son groupe, ses parents, ses conjoints, puis liens éditoriaux et scène :
+        # sous-genres communs, époque et pays, ordre des seeds
+        ranked = sorted(nb, key=lambda b: ("g" not in why[b], "m" not in why[b], "p" not in why[b], "c" not in why[b], -nb[b], distance(a, artists[b]), order(b)))
+        a["sim"] = [[b, "".join(sorted(why[b]))] for b in pick_related(a, ranked, artists, sum(bool(w & {"g", "m", "p", "c"}) for w in why.values()))]
 
     # --- Sortie -------------------------------------------------------------------
     out_artists = []
     for a in sorted(artists.values(), key=lambda a: a["order"]):
-        d = {k: a[k] for k in ("id", "name", "country", "g", "albums", "subs", "sim")}
-        for k in ("begin", "type", "mbid", "wiki"):
+        d = {k: a[k] for k in ("id", "name", "country", "comp", "albums", "subs", "sim")}
+        for k in ("begin", "end", "type", "mbid", "wiki"):
             if a.get(k) is not None: d[k] = a[k]
         out_artists.append(d)
     used = sorted({a["country"] for a in artists.values()})
@@ -1038,11 +1171,10 @@ def main():
                  for code, tr in i18n.items()},
         "families": families, "subgenres": subgenres, "artists": out_artists,
         "countries": {c: COUNTRIES.get(c, c) for c in used},
-        "alias": ROUTE_ALIASES,
         "stats": {
             "artists": len(artists), "subgenres": len(subgenres), "families": len(families),
             "albums": sum(len(a["albums"]) for a in artists.values()),
-            "women": sum(1 for a in artists.values() if a["g"] in ("f", "fx")),
+            "withWomen": sum(1 for a in artists.values() if a["comp"] in ("f", "fx")),
             "countries": len(used),
             "mb": sum(1 for a in artists.values() if a.get("mbid")),
             "verifiedAlbums": sum(1 for a in artists.values() for x in a["albums"] if x.get("v")),
@@ -1055,7 +1187,7 @@ def main():
     (REPORTS / "build-warnings.txt").write_text("\n".join(warnings) + "\n", encoding="utf-8")
     st = db["stats"]
     print(f"{st['artists']} artistes, {st['albums']} albums, {st['subgenres']} sous-genres, "
-          f"{st['families']} familles, {st['countries']} pays, {st['women']} artistes femmes ou groupes avec au moins une femme")
+          f"{st['families']} familles, {st['countries']} pays, {st['withWomen']} artistes femmes ou groupes avec au moins une femme")
     print(f"MusicBrainz: {st['mb']} artistes identifiés, {st['verifiedAlbums']} albums vérifiés")
     print(f"{len(warnings)} avertissements -> data/reports/build-warnings.txt")
     print(f"site -> _site/ ({n_pages} pages ; en local : python3 scripts/make.py serve)")
