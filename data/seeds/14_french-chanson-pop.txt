@@ -40,7 +40,7 @@ Brigitte Bardot | FR | f | Brigitte Bardot Show (1968)
 Chantal Goya | FR | f | Chantal Goya (1966)
 Gillian Hills | GB | f | Zou bisou bisou (1961, EP)
 Stella | FR | f | Si vous connaissez quelqu'un (1965)
-Jane Birkin | GB | f | Jane Birkin/Serge Gainsbourg (1969); Baby Alone in Babylone (1983); Lolita Go Home (1975)
+Jane Birkin | GB | f | Jane Birkin/Serge Gainsbourg (1969); Baby Alone in Babylone (1983); Lolita Go Home (1975) > Serge Gainsbourg
 
 ## Pop & variété française 70s-90s | french-variete | 1970-1999 | La grande variété française : Daho, Mylène, Les Rita Mitsouko, Berger, Souchon.
 Étienne Daho | FR | | Pop Satori (1986); La Notte, la notte (1984); Paris ailleurs (1991)
