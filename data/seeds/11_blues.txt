@@ -27,16 +27,16 @@ Fred McDowell | US | | You Gotta Move (1965); I Do Not Play No Rock 'n' Roll (19
 
 ## Piedmont blues | piedmont-blues | 1928-1991 | Le blues de la côte Est : guitare en fingerpicking, ragtime et chanson, plus léger que celui du Delta.
 @Elizabeth Cotten
-Blind Willie McTell | US | | Statesboro Blues (1928, single)
-Blind Blake | US | | Diddie Wa Diddie (1929, single)
+Blind Willie McTell | US | | The Early Years (1927-1933) (1989, compil)
+Blind Blake | US | | Ragtime Guitar's Foremost Fingerpicker (1987, compil)
 Sonny Terry & Brownie McGhee | US | m | Brownie McGhee and Sonny Terry Sing (1958)
 Rev. Gary Davis | US | m | Harlem Street Singer (1960)
 Etta Baker | US | f | One-Dime Blues (1991)
 
 ## Boogie-woogie & piano blues | boogie-woogie-piano-blues | 1927-1960 | Le piano qui roule à la main gauche : des rent parties de Chicago aux pianistes de Chess.
-Meade Lux Lewis | US | | Honky Tonk Train Blues (1927, single)
-Pinetop Smith | US | | Pinetop's Boogie Woogie (1928, single)
-Albert Ammons | US | | Boogie Woogie Stomp (1936, single)
+Meade Lux Lewis | US | | The Chronological Classics: Meade Lux Lewis 1927-1939 (1993, compil)
+Pinetop Smith | US | | Boogie Woogie Piano: Chicago – New York 1924-1945 (1996, compil)
+Albert Ammons | US | | Boogie Woogie Stomp (1998, compil)
 Champion Jack Dupree | US | m | Blues from the Gutter (1958)
 Memphis Slim | US | | At the Gate of Horn (1959)
 Otis Spann | US | | Otis Spann Is the Blues (1961)
@@ -45,10 +45,10 @@ Otis Spann | US | | Otis Spann Is the Blues (1961)
 Big Mama Thornton
 @Ruth Brown
 @Big Joe Turner
-Louis Jordan | US | | Caldonia (1945, single)
-Roy Brown | US | | Good Rocking Tonight (1947, single)
-Amos Milburn | US | | Chicken Shack Boogie (1948, single)
-Wynonie Harris | US | | Good Rockin' Tonight (1948, single)
+Louis Jordan | US | | No Moe! Louis Jordan: The Greatest Hits (1992, compil)
+Roy Brown | US | | Good Rocking Tonight (1978, compil)
+Amos Milburn | US | | Chicken Shack Boogie (1978, compil)
+Wynonie Harris | US | | Bloodshot Eyes: The Best of Wynonie Harris (1994, compil)
 
 ## Chicago blues | chicago-blues | 1948-1970 | Le blues électrifié du South Side : Chess Records et ses géants.
 Muddy Waters | US | | At Newport 1960 (1960, live); Folk Singer (1964); Hard Again (1977)
@@ -80,7 +80,7 @@ Bobby Rush | US | | Porcupine Meat (2016); Rawer than Raw (2020)
 Fantastic Negrito | US | | The Last Days of Oakland (2016); Please Don't Be Dead (2018); Have You Lost Your Mind Yet? (2020)
 
 ## Swamp blues | swamp-blues | 1958-1969 | Le blues de Baton Rouge : rythmes paresseux, harmonica et écho, autour du producteur Jay Miller.
-Lazy Lester | US | | I'm a Lover Not a Fighter (1958, single)
+Lazy Lester | US | | I'm a Lover Not a Fighter (1994, compil)
 Lightnin' Slim | US | | Rooster Blues (1960)
 Slim Harpo | US | | Raining in My Heart (1961)
 Tony Joe White | US | | Black and White (1969)

@@ -203,14 +203,10 @@ class RapprochementAlbum(unittest.TestCase):
         rgs = [self.rg("sub", "Perdition City: Music to an Interior Film", "Album", 2000)]
         self.assertEqual(enrich.match_album("Perdition City", rgs, 2000)["id"], "sub")
 
-    def test_nature_des_seeds_choisit_ep_ou_single(self):
+    def test_nature_des_seeds_choisit_ep(self):
         rgs = [self.rg("album", "Spaces", "Album", 2010), self.rg("ep", "Spaces", "EP", 2009)]
         self.assertEqual(enrich.match_album("Spaces", rgs, 2009, "EP")["id"], "ep")
         self.assertEqual(enrich.match_album("Spaces", rgs, 2009)["id"], "album")
-        # single de 1948 : à égalité avec l'album, l'année départage (pas de réédition de 2011)
-        rgs = [self.rg("album", "Chicken Shack Boogie", "Album", 1978),
-               self.rg("remaster", "Chicken-Shack Boogie (Digitally Remastered)", "Single", 2011)]
-        self.assertEqual(enrich.match_album("Chicken Shack Boogie", rgs, 1948, "single")["id"], "album")
 
     def test_remix_non_rapproche_par_inclusion(self):
         rgs = [self.rg("remodel", "Thousand Knives (Thundercat remodel)", "Single", 2022)]

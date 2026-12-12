@@ -63,7 +63,8 @@ COUNTRIES = {
 COUNTRIES.update({"AF": "Afghanistan", "AL": "Albanie", "AD": "Andorre", "AG": "Antigua-et-Barbuda", "AZ": "Azerbaïdjan", "BS": "Bahamas", "BH": "Bahreïn", "BD": "Bangladesh", "BZ": "Belize", "BT": "Bhoutan", "BO": "Bolivie", "BA": "Bosnie-Herzégovine", "BW": "Botswana", "BN": "Brunei", "BG": "Bulgarie", "BF": "Burkina Faso", "BI": "Burundi", "KH": "Cambodge", "CF": "Centrafrique", "TD": "Tchad", "KM": "Comores", "CG": "Congo", "HR": "Croatie", "CY": "Chypre", "DJ": "Djibouti", "DM": "Dominique", "SV": "Salvador", "GQ": "Guinée équatoriale", "ER": "Érythrée", "FJ": "Fidji", "GA": "Gabon", "GE": "Géorgie", "GD": "Grenade", "GT": "Guatemala", "GW": "Guinée-Bissau", "GY": "Guyana", "HN": "Honduras", "ID": "Indonésie", "IQ": "Irak", "JO": "Jordanie", "KZ": "Kazakhstan", "KI": "Kiribati", "KP": "Corée du Nord", "KG": "Kirghizistan", "LA": "Laos", "LV": "Lettonie", "LS": "Lesotho", "LR": "Liberia", "LY": "Libye", "LI": "Liechtenstein", "LT": "Lituanie", "LU": "Luxembourg", "MW": "Malawi", "MY": "Malaisie", "MV": "Maldives", "MT": "Malte", "MH": "Îles Marshall", "MR": "Mauritanie", "MU": "Maurice", "FM": "Micronésie", "MC": "Monaco", "ME": "Monténégro", "MM": "Birmanie", "NA": "Namibie", "NR": "Nauru", "NP": "Népal", "NI": "Nicaragua", "MK": "Macédoine du Nord", "OM": "Oman", "PW": "Palaos", "PG": "Papouasie-Nouvelle-Guinée", "PY": "Paraguay", "PH": "Philippines", "QA": "Qatar", "RO": "Roumanie", "RW": "Rwanda", "KN": "Saint-Christophe-et-Niévès", "LC": "Sainte-Lucie", "VC": "Saint-Vincent-et-les-Grenadines", "WS": "Samoa", "SM": "Saint-Marin", "ST": "Sao Tomé-et-Principe", "SA": "Arabie saoudite", "RS": "Serbie", "SC": "Seychelles", "SG": "Singapour", "SK": "Slovaquie", "SB": "Îles Salomon", "SO": "Somalie", "SS": "Soudan du Sud", "LK": "Sri Lanka", "SD": "Soudan", "SR": "Suriname", "TJ": "Tadjikistan", "TZ": "Tanzanie", "TH": "Thaïlande", "TL": "Timor oriental", "TG": "Togo", "TO": "Tonga", "TM": "Turkménistan", "TV": "Tuvalu", "UG": "Ouganda", "AE": "Émirats arabes unis", "UZ": "Ouzbékistan", "VU": "Vanuatu", "VN": "Viêt Nam", "YE": "Yémen", "ZW": "Zimbabwe", "PS": "Palestine", "VA": "Vatican", "XK": "Kosovo", "GL": "Groenland"})  # autres pays membres de l'ONU, observateurs, Kosovo, Groenland
 
 ALBUM_RE = re.compile(r"^(.*\S)\s*\((\d{4})(?:,\s*([^)]+))?\)\s*$")
-KINDS = {"compil":"compil","live":"live","ep":"EP","EP":"EP","single":"single","bo":"BO","BO":"BO"}
+# natures d'album admises (sans mention : album studio). Jamais de single : l'EP, l'album ou la compilation qui le contient
+KINDS = {"compil":"compil","live":"live","ep":"EP","EP":"EP","bo":"BO","BO":"BO"}
 
 
 # identifiants d'artistes choisis à la main, pour un nom sans lettre latine ni chiffre (slug() n'en tire qu'un
@@ -96,7 +97,11 @@ def parse_albums(txt, warn, who):
             continue
         a = {"t": m.group(1), "y": int(m.group(2))}
         if m.group(3):
-            a["k"] = KINDS.get(m.group(3).strip(), m.group(3).strip())
+            kind = m.group(3).strip()
+            if kind not in KINDS:
+                warn(f"nature d'album refusée pour {who}: {part!r} (compil, live, EP ou BO ; un single se remplace par "
+                     "l'EP, l'album ou la compilation qui le contient)")
+            a["k"] = KINDS.get(kind, kind)
         if any(norm(x["t"]) == norm(a["t"]) for x in out):  # le titre désigne l'album partout (classements, MusicBrainz, API)
             warn(f"titre en double pour {who}: {a['t']!r} (préciser entre parenthèses : « Weezer (Green Album) »)")
         out.append(a)
@@ -451,6 +456,18 @@ def albums_for(disc):
     if disc is None:
         return 3
     return 1 if disc <= 3 else 2 if disc <= 6 else 3
+
+
+def single_warnings(artists, mb, warn):
+    """Signale les titres des seeds que MusicBrainz classe comme singles (enrich.py export, champ « single »). Un album
+    classé n'est pas signalé : les listes critiques ne classent que des albums (« Life Is...Too Short », que
+    MusicBrainz écrit « Too $hort »)."""
+    for a in artists.values():
+        known = (mb.get(a["id"]) or {}).get("albums") or {}
+        for alb in a["albums"]:
+            if known.get(alb["t"], {}).get("single") and not alb.get("c"):
+                warn(f"single d'après MusicBrainz pour {a['name']}: {alb['t']!r} (mettre l'EP, l'album ou la compilation "
+                     "qui le contient, ou préciser EP)")
 
 
 def trim_albums(artists, subgenres, charts, limit):
@@ -1055,6 +1072,7 @@ def main():
         ids = s["artists"]
         for i, x in enumerate(ids):
             for y in ids[i + 1:]:
+    single_warnings(artists, mb, warn)
                 link(x, y, 1, "s")
 
     def order(aid):

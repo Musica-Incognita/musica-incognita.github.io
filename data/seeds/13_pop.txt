@@ -226,7 +226,7 @@ Black Box | IT | fx | Dreamland (1990)
 Inna | RO | f | Hot (2009)
 Alexandra Stan | RO | f | Saxobeats (2011)
 O-Zone | MD | m | DiscO-Zone (2004)
-Akcent | RO | m | Kylie (2005)
+Akcent | RO | m | French Kiss with Kylie (2006)
 Aqua | DK | fx | Aquarium (1997)
 Technotronic | BE | fx | Pump Up the Jam (1989)
 
@@ -459,8 +459,8 @@ Kany García | PR | f | Cualquier día (2007)
 ## Kayōkyoku | kayokyoku | 1973-1986 | La variété japonaise d'avant la J-pop : idoles, ballades orchestrées et chanteurs à texte.
 @Seiko Matsuda
 Yōsui Inoue | JP | | Kōri no Sekai (1973)
-Pink Lady | JP | f | Pepper Keibu (1976, single)
-Momoe Yamaguchi | JP | f | Playback Part 2 (1978, single)
+Pink Lady | JP | f | Pepper Keibu (1977)
+Momoe Yamaguchi | JP | f | Dramatic (1978)
 Akina Nakamori | JP | f | Fushigi (1986)
 
 ## Rock japonais (années 60-80) | japanese-rock-60s-80s | 1967-1989 | Group sounds, rock psychédélique et hard, folk-rock et rock de stade : le rock japonais avant les années 90.

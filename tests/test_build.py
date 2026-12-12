@@ -59,6 +59,21 @@ class Outils(unittest.TestCase):
         self.assertEqual(albums[2]["y"], None)
         self.assertEqual(len(w), 1)  # album sans année signalé
 
+    def test_jamais_de_single(self):
+        # « album » : studio, live, EP, compilation ou bande originale ; un single se remplace par le disque qui le contient
+        w = []
+        build.parse_albums("On a Ragga Tip (1992, single)", w.append, "SL2")
+        self.assertEqual(len(w), 1)
+        self.assertIn("refusée", w[0])
+        artists = {"sl2": {"id": "sl2", "name": "SL2", "albums": [{"t": "On a Ragga Tip"}, {"t": "Classé", "c": ["nme #1"]}]}}
+        mb = {"sl2": {"albums": {"On a Ragga Tip": {"single": True}, "Classé": {"single": True}}}}
+        w = []
+        build.single_warnings(artists, mb, w.append)
+        self.assertEqual(len(w), 1)  # un album classé par la critique n'est pas un single
+        for f in sorted((build.ROOT / "data" / "seeds").glob("*.txt")):
+            for n, ligne in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+                self.assertNotRegex(ligne, r"(?i)\(\d{4},\s*single\)", f"{f.name}:{n}")
+
     def test_titre_d_album_en_double_signale(self):
         w = []
         build.parse_albums("Weezer (1994); Pinkerton (1996); Weezer (2001)", w.append, "Weezer")

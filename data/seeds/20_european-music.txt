@@ -190,7 +190,7 @@ Active Member | GR | fx | Sto ftino palti tou thanatou (1997)
 Mode Plagal | GR | m | Mode Plagal II (1998)
 Monika (GR) | GR | f | Exit (2010)
 Despina Vandi | GR | f | Profities (2001)
-Sakis Rouvas | GR | m | Ola kala (1999)
+Sakis Rouvas | GR | m | Ola kala (2002)
 Keep Shelly in Athens | GR | fx | At Home (2013)
 Sigmatropic | GR | | Sixteen Haiku and Other Stories (2003)
 
@@ -201,7 +201,7 @@ Taraf de Haïdouks | RO | m | Taraf de Haïdouks (1991); Honourable Brigands, Ma
 Boban Marković Orkestar | RS | m | Boban i Marko (2003)
 Toše Proeski | MK | | Igri bez granici (2007)
 Rambo Amadeus | ME | | O tugo jesenja (1988)
-Era Istrefi | XK | f | BonBon (2015, single)
+Era Istrefi | XK | f | Bonbon EP (2016, EP)
 Trio Bulgarka | BG | f | The Forest Is Crying (1988)
 Okean Elzy | UA | m | Tam, de nas nema (1998); Yanebibuv (2000)
 Vopli Vidopliassova | UA | m | Muzika (1997)
@@ -487,10 +487,10 @@ Ani Lorak | UA | f | Rozkazhy (2009)
 
 ## Schlager | schlager | 1956-1982 | La chanson populaire allemande : mélodies sentimentales, refrains de fête et rêves d'ailleurs.
 @Helene Fischer
-Freddy Quinn | AT | m | Heimweh (1956, single)
-Udo Jürgens | AT | | Merci, Chérie (1966, single)
+Freddy Quinn | AT | m | Freddy (1958)
+Udo Jürgens | AT | | Portrait in Musik (1966, compil)
 Dschinghis Khan | DE | fx | Dschinghis Khan (1979)
-Nicole | DE | f | Ein bißchen Frieden (1982, single)
+Nicole | DE | f | Ein bißchen Frieden (1982)
 Will Tura | BE | m | Hoop doet leven (1993)
 
 ## Rock & chanson allemands | german-rock-song | 1969-2025 | Liedermacher, Deutschrock, punk et Hamburger Schule : l'autre histoire de la musique chantée en allemand.
@@ -544,7 +544,7 @@ Blaudzun | NL | m | Heavy Flowers (2012)
 Personal Trainer | NL | | Big Love Blanket (2022)
 Typhoon | NL | m | Lobi da basi (2014)
 De Jeugd van Tegenwoordig | NL | m | Parels voor de zwijnen (2005)
-Osdorp Posse | NL | m | Origineel Amsterdams (1992)
+Osdorp Posse | NL | m | Kernramp (2000)
 
 ## Pop & rock belges | belgian-pop-rock | 1978-2025 | La new wave anversoise de TC Matic, la scène indie flamande née autour de dEUS, et la pop belge actuelle.
 dEUS | BE | m | Worst Case Scenario (1994); In a Bar, Under the Sea (1996); The Ideal Crash (1999)

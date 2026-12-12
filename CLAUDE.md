@@ -75,6 +75,9 @@ ne pas oublier :
   pour une personne sûrement identifiée, tous les membres connus pour un groupe ; `composition()` et `merge_mb()` dans `build.py`). Seuls comptent les
   membres officiels et durables (une choriste ou une invitée ne rend pas un groupe mixte) ; un collectif aux membres
   changeants, hommes et femmes selon les albums, est `fx`. On classe l'artiste, pas le personnage (groupe virtuel, drag).
+- Jamais de single : « album » veut dire album studio, live, EP, compilation ou bande originale. Un artiste connu par un
+  single a l'album ou l'EP qui le contient, sinon une compilation de l'artiste ; vérifier la nature sur MusicBrainz
+  (ou Discogs) avant d'ajouter un titre.
 - Tout nouveau sous-genre, famille ou classement a sa traduction dans chaque `data/i18n/<code>.json`.
 - Après une reconstruction, relire `data/reports/build-warnings.txt` (un écart d'année examiné et gardé va dans
   `data/year-checks.json`, une année fausse se corrige dans la seed) et vérifier que

@@ -49,8 +49,7 @@ MusicBrainz ──────┴─ enrich.py ─→ data/cache/*.json, raw/*.j
   nom écrit dans un autre alphabet sur MusicBrainz) se corrige par `"mbid"` dans `data/overrides.json`.
 - Rattachement d'un album (`match_album()`) : titre identique (parenthèses ignorées), sinon titre inclus dans l'autre
   (sous-titre, nom de l'artiste) à 2 ans au plus de l'année de la seed. Un album est préféré à un EP ou un single du
-  même titre ; un EP ou un single n'est à égalité que si la seed le dit (`EP`, `single`), et pour un album de la seed,
-  un single ou un EP à plus d'un an de son année est écarté (morceau-titre, réédition). Remixes et autres versions
+  même titre ; un EP n'est à égalité que si la seed le dit (`EP`), et pour un album de la seed, un single ou un EP à plus d'un an de son année est écarté (morceau-titre, réédition). Remixes et autres versions
   (« remix », « remodel », « edit », « version »…) écartés sauf si la seed les nomme. Un album non rattaché figure dans
   `verification-report.tsv` (`ALBUM?`).
 - Variables : `MB_GAP` (secondes entre deux requêtes MusicBrainz, 1,6 par défaut) ; `MB_SCOPE=tout` pour vérifier
@@ -114,7 +113,12 @@ Champs d'une ligne d'artiste :
 
 - **pays** : code ISO à deux lettres (`GB`, `FR`, `JP`…).
 - **composition** : voir [Conventions](#conventions).
-- **albums** : `Titre (année)` ou `Titre (année, compil|live|EP|single|BO)`, séparés par `;`, dans l'ordre de
+- **jamais de single** : un album est un album studio, un live, un EP, une compilation ou une bande originale. Pour un
+  artiste connu par un single, mettre l'album ou l'EP qui le contient, sinon une compilation de l'artiste ; un titre que
+  MusicBrainz classe comme single est signalé dans `build-warnings.txt`, et un test refuse `single` dans les seeds. À défaut
+  de disque de l'artiste contenant le titre : un autre EP ou album de l'artiste, ou une compilation collective s'il n'en a
+  aucun.
+- **albums** : `Titre (année)` ou `Titre (année, compil|live|EP|BO)`, séparés par `;`, dans l'ordre de
   recommandation. `* solo` ou `* groupe` à la place des albums : artiste ajouté depuis un classement, dont les albums
   viennent des classements. Le titre désigne l'album partout (classements, MusicBrainz, API) : deux albums d'un
   artiste ont des titres distincts, précisés au besoin entre parenthèses, que classements et MusicBrainz ignorent

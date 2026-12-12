@@ -20,7 +20,7 @@ VERSION = 4  # 2 : aliases en chemins de ressources (un sous-genre retiré peut 
 # /subgenre/, /family/ ; charts.json devient ranking.json (lists -> charts) ; albums : fromCharts -> source,
 # aggregateRank -> rank, charts[].list -> chart, kind en mots anglais (compilation, soundtrack)
 LICENSE = "CC BY 4.0, Musica Incognita (LICENSE-DATA.md)"
-KIND = {"compil": "compilation", "BO": "soundtrack"}  # codes des seeds -> mots anglais (live, EP, single : inchangés)
+KIND = {"compil": "compilation", "BO": "soundtrack"}  # codes des seeds -> mots anglais (live, EP : inchangés)
 COMPOSITION = {"": "unknown", "m": "male", "f": "female", "fx": "mixed", "nb": "non-binary"}  # docs/donnees.md, « Composition »
 WHY = {"s": "same-scene", "e": "editorial"}
 

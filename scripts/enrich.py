@@ -182,18 +182,18 @@ def tnorm(t):
     return norm(t)
 
 
-# ordre de préférence des types de release-group ; un EP ou un single n'égale un album que si la seed le dit (« k »)
+# ordre de préférence des types de release-group ; un EP n'égale un album que si la seed le dit (« k ») ; un single ne
+# sert qu'à reconnaître l'artiste : ce n'est pas un album (signalé par build.py)
 RG_TYPE_ORDER = {"Album": 0, None: 1, "EP": 2, "Single": 3}
-SEED_KIND_TYPE = {"EP": "EP", "single": "Single"}
+SEED_KIND_TYPE = {"EP": "EP"}
 # release-group qui désigne une autre version, écarté sauf si la seed la nomme (« Thousand Knives (Thundercat remodel) »)
 DERIVED = re.compile(r"\b(remix(es|ed)?|remodel(led)?|edits?|versions?|mixes|reworks?|rmx)\b", re.I)
 
 
 def match_album(title, rgs, year=None, kind=None):
     """Release-group correspondant au titre ; parmi plusieurs candidats (single ou EP homonymes, rééditions, coffrets),
-    préfère un album (ou, à égalité, un EP ou un single si la seed le dit : `kind`), puis l'année la plus proche de
-    celle de la seed (ou la plus ancienne). Un single de 1948 n'a souvent sur MusicBrainz qu'une réédition tardive : à
-    égalité de type, l'année départage. Pour un album de la seed, un single ou un EP à plus d'un an de son année est
+    préfère un album (ou, à égalité, un EP si la seed le dit : `kind`), puis l'année la plus proche de celle de la seed
+    (ou la plus ancienne). Pour un album de la seed, un single ou un EP à plus d'un an de son année est
     écarté (Trans-Europe Express, 1977 : pas le single de 1999)."""
     n, n2 = norm(title), tnorm(title)
     want = SEED_KIND_TYPE.get(kind)
@@ -377,6 +377,8 @@ def stage_export(artists):
             if h:
                 albums[x["t"]] = {"y": h.get("y"), "id": h["id"], "title": h["t"]}
             elif c["mbid"] in full:  # seulement si la discographie a été interrogée
+                if h.get("type") == "Single" and not x.get("k"):  # pas un album : signalé par build.py
+                    albums[x["t"]]["single"] = True
                 report.append(f"ALBUM?\t{a['name']}\t{x['t']} ({x.get('y')})")
         if not albums and a["albums"] and c["mbid"] in full:
             report.append(f"MATCH-DOUTEUX\t{a['name']}\t{c['name']} [{c.get('country')}] {c.get('dis')}")
