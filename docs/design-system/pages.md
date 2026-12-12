@@ -138,5 +138,5 @@ le pied de page (`.foot-nav`).
 ## Page introuvable
 Identifiant absent de la base ou adresse inexistante (`404.html` de GitHub Pages, écrite par `build.py` depuis le même
 gabarit que les autres pages) : `notFound()`, classe `.p404` du `body`. En-tête complet du site (recherche, artiste au
-hasard, classement, carte, paramètres), sans la colonne des filtres ni, sur mobile, son bouton ; bandeau `.ph`, une
+hasard, classement, carte, paramètres), sans la colonne des filtres ni, sur mobile, son bouton ; bandeau `.ph` plus épais (`--s-9` au-dessus et au-dessous du titre), une
 phrase et un bouton `.btn.solid` vers l'accueil, centrés ; pied de page collé au bas de l'écran.

@@ -207,6 +207,7 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 .p404 :is(aside,#menu){display:none}
 .p404 .layout{grid-template-columns:minmax(0,1fr)}
 .p404 main{border:0}
+.p404 .ph{padding-block:var(--s-9)}  /* bandeau plus épais que sur les autres pages */
 .p404 main>.w{text-align:center}
 .p404 .lead{margin-inline:auto}
 .lsw{display:inline-flex;align-items:stretch;gap:var(--s-0);flex:none;height:var(--c-h,var(--control-h));padding:var(--s-0);border:var(--bw) solid var(--line);border-radius:var(--r-pill);background:var(--bg)}
