@@ -5,7 +5,7 @@
 Changes to Musica Incognita, version by version. The x.y number comes from the latest git tag `vX.Y.0`; the third
 number counts the commits published since that tag (see the site's “Settings” menu).
 
-## Unreleased: 3.0.0 (`v3` branch)
+## 3.0.0 (2026-12-12)
 
 Breaking release: old addresses are no longer redirected.
 

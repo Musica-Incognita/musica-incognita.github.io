@@ -192,7 +192,7 @@ Licenses: `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`, `OFL-Right
 | `--lh-body` | 1.55 | Running text |
 | `--tr-display` | −0.025 em | Page titles |
 | `--tr-title` | −0.015 em | `h3`, site title, family cards, figures |
-| `--tr-caps` | 0.04 em | EN / FR buttons |
+| `--tr-caps` | 0.04 em | EN / ES / FR buttons |
 
 **Text styles**
 

@@ -9,32 +9,32 @@ ranking”). The history of searches and additions is in git.
 ## Coverage by family
 
 Share of the displayed albums that appear in at least one ranking, by family (family = that of the artist's first
-subgenre), as of 2026-12-11 (26 rankings; aggregate ranking: 1,000 albums, 996 of them attached to an artist
+subgenre), as of 2026-12-12 (26 rankings; aggregate ranking: 1,000 albums, 996 of them attached to an artist
 page):
 
 | Family | Artists | Albums | Ranked albums | Share | In the aggregate ranking |
 |---|---|---|---|---|---|
 | French-language rap | 55 | 80 | 0 | 0% | 0 |
 | Classical music | 69 | 98 | 0 | 0% | 0 |
-| Middle East, Maghreb & Asia | 340 | 383 | 5 | 1% | 0 |
-| Drum & bass | 87 | 123 | 3 | 2% | 0 |
-| French chanson & pop | 104 | 191 | 11 | 6% | 7 |
+| Middle East, Maghreb & Asia | 337 | 382 | 5 | 1% | 0 |
+| Drum & bass | 88 | 125 | 3 | 2% | 0 |
+| French chanson & pop | 105 | 192 | 11 | 6% | 7 |
 | Africa | 158 | 218 | 17 | 8% | 5 |
-| European music | 648 | 712 | 84 | 12% | 0 |
-| Blues | 91 | 139 | 21 | 15% | 7 |
+| European music | 654 | 725 | 84 | 12% | 0 |
+| Blues | 97 | 150 | 21 | 14% | 7 |
 | Bass music | 80 | 111 | 21 | 19% | 9 |
-| Modern classical, experimental & soundtracks | 157 | 263 | 54 | 21% | 15 |
-| Latin America | 403 | 580 | 151 | 26% | 23 |
-| Metal | 430 | 671 | 184 | 27% | 28 |
-| Electronic | 399 | 604 | 169 | 28% | 53 |
-| Jazz | 281 | 484 | 144 | 30% | 32 |
-| Soul, R&B & funk | 267 | 474 | 144 | 30% | 83 |
+| Modern classical, experimental & soundtracks | 158 | 266 | 54 | 20% | 15 |
+| Metal | 475 | 753 | 184 | 24% | 28 |
+| Latin America | 403 | 579 | 151 | 26% | 23 |
+| Electronic | 401 | 606 | 169 | 28% | 53 |
+| Jazz | 288 | 503 | 144 | 29% | 32 |
+| Pop | 813 | 1203 | 349 | 29% | 117 |
+| Soul, R&B & funk | 276 | 496 | 144 | 29% | 83 |
 | Reggae & Caribbean | 146 | 205 | 64 | 31% | 10 |
-| Pop | 745 | 1076 | 349 | 32% | 117 |
-| Punk | 305 | 456 | 174 | 38% | 94 |
-| Hip-hop | 394 | 588 | 255 | 43% | 123 |
-| Country & folk | 299 | 490 | 222 | 45% | 90 |
-| Rock | 507 | 989 | 501 | 51% | 300 |
+| Punk | 316 | 471 | 174 | 37% | 94 |
+| Hip-hop | 421 | 643 | 255 | 40% | 123 |
+| Rock | 632 | 1246 | 502 | 40% | 301 |
+| Country & folk | 310 | 510 | 221 | 43% | 89 |
 
 To compute this table again: read `data/db.json` (after `build.py`), count by family the albums that have a
 `c` field (rankings), and the albums of `charts.albums` by their artist's family.
