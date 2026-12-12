@@ -76,8 +76,8 @@ A new grey must be at least 2 away from the existing levels, or reuse one of the
 
 Every family of styles has a hue (oklch angle). On load, the JavaScript (`famVars()`) derives variables from it and
 writes them to a generated style sheet (`<style id="fam-colors">`), as `[data-fam="<family>"]{…}` rules. Setting
-`data-fam` on an element is enough to give it a family's colour: `#main` (current page) and each `.portal` card on the
-home page. The default values (hue 45°, home page and ranking) are declared in the `:root` of `src/style.css`. No `style`
+`data-fam` on an element is enough to give it a family's colour: `#main` (current page), each `.portal` card on the
+home page and each related artist's pill (the family of that artist, not of the page). The default values (hue 45°, home page and ranking) are declared in the `:root` of `src/style.css`. No `style`
 attribute is used.
 
 | Variable | Role |
@@ -207,7 +207,7 @@ Licenses: `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`, `OFL-Right
 | `.crumb` (breadcrumb) | `--t-sm`, `--mut`, links in the same colour |
 | `.meta`, `.empty` | `--mut` |
 | Body | Inter `--t-body` / `--lh-body`, colour `--fg` |
-| Links | `--link` (the family's colour on its pages and for artists in the ranking, slate grey elsewhere), not underlined, except the grey links in text (paragraphs, `td.t` outside any `[data-fam]`: home page, About, API; not the filtered search), permanently underlined with a faded line (`--link-line`) and in medium weight; underlined on hover (offset `--underline-offset`, 3 px) |
+| Links | `--link` (the family's colour on its pages and for artists in the ranking, that of the artist in a related artist's pill, slate grey elsewhere), not underlined, except the grey links in text (paragraphs, `td.t` outside any `[data-fam]`: home page, About, API; not the filtered search), permanently underlined with a faded line (`--link-line`) and in medium weight; underlined on hover (offset `--underline-offset`, 3 px) |
 
 ## Spacing (4 px steps)
 

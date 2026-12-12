@@ -9,6 +9,7 @@ number counts the commits published since that tag (see the site's “Settings�
 
 - Mobile: a related artist whose genre is too long for the screen is cut with “…”, and a very long one-word name wraps: no
   more sideways scrolling.
+- Related artists: each link takes the colour of its own artist's family, no longer that of the page.
 
 ## 3.0.0 (2026-12-12)
 

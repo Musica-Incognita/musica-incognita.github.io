@@ -9,6 +9,7 @@ chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres �
 
 - Mobile : un artiste proche dont le genre est trop long pour l'écran est coupé par « … », et un nom d'un seul mot très
   long passe à la ligne : plus de défilement latéral.
+- Artistes proches : chaque lien prend la couleur de la famille de son artiste, plus celle de la page.
 
 ## 3.0.0 (2026-12-12)
 

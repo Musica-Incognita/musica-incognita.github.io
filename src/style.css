@@ -104,11 +104,11 @@
 body{margin:0;background:var(--page);color:var(--fg);font:var(--t-body)/var(--lh-body) var(--txt);overflow-x:clip}
 a{color:var(--link);text-decoration:none}
 /* pages d'une famille, d'un sous-genre ou d'un artiste, chaque sous-genre de la recherche filtrée (.fres) et l'artiste
-   d'une ligne du classement agrégé : liens dans la couleur de la famille ; ailleurs, --link (gris neutre) */
-main[data-fam],.fres[data-fam],table.rk td[data-fam]{--link:var(--fc)}
+   d'une ligne du classement agrégé ou d'une pastille (artistes proches) : liens dans la couleur de la famille ; ailleurs, --link (gris neutre) */
+main[data-fam],.fres[data-fam],table.rk td[data-fam],ul.inl li[data-fam]{--link:var(--fc)}
 /* metal : sa couleur (gris presque noir) se confond avec le texte ; ses liens sont en gras, sauf les liens gris communs à
-   toutes les pages (fil d'Ariane, pied de page) */
-:is(main,.fres,table.rk td)[data-fam="metal"] a:not(.btn,.crumb *,.foot *){font-weight:var(--fw-bold)}
+   toutes les pages (fil d'Ariane, pied de page) et les pastilles d'une autre famille */
+:is(main,.fres,table.rk td,ul.inl li)[data-fam="metal"] a:not(.btn,.crumb *,.foot *,li[data-fam]:not([data-fam="metal"]) *){font-weight:var(--fw-bold)}
 a:hover{text-decoration:underline;text-underline-offset:var(--underline-offset)}
 /* liens gris dans le texte (accueil, À propos, API) : soulignés en permanence, d'un trait estompé (--link-line) qui
    prend toute la couleur du lien au survol, et en graisse moyenne : le gris seul ne les distingue pas du texte.

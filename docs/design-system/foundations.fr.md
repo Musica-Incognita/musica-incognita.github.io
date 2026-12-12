@@ -77,7 +77,8 @@ côte à côte. Un nouveau gris doit s'écarter d'au moins 2 des paliers existan
 Chaque famille de styles a une teinte (angle oklch). Au chargement, le JavaScript (`famVars()`) en dérive des
 variables et les écrit dans une feuille de style générée (`<style id="fam-colors">`), sous forme de règles
 `[data-fam="<famille>"]{…}`. Il suffit de poser `data-fam` sur un élément pour lui donner la couleur d'une famille :
-`#main` (page courante) et chaque carte `.portal` de l'accueil. Les valeurs par défaut (teinte 45°, accueil et
+`#main` (page courante), chaque carte `.portal` de l'accueil et chaque pastille d'artiste proche (famille de cet artiste,
+pas de la page). Les valeurs par défaut (teinte 45°, accueil et
 classement) sont déclarées dans le `:root` de `src/style.css`. Aucun attribut `style` n'est utilisé.
 
 | Variable | Rôle |
@@ -207,7 +208,7 @@ Licences : `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`, `OFL-Righ
 | `.crumb` (fil d'Ariane) | `--t-sm`, `--mut`, liens de même couleur |
 | `.meta`, `.empty` | `--mut` |
 | Corps | Inter `--t-body` / `--lh-body`, couleur `--fg` |
-| Liens | `--link` (couleur de la famille sur ses pages et pour les artistes du classement, gris ardoise ailleurs), sans soulignement, sauf les liens gris du texte (paragraphes, `td.t` hors de tout `[data-fam]` : accueil, À propos, API ; pas la recherche filtrée), soulignés en permanence d'un trait estompé (`--link-line`) et en graisse moyenne ; soulignés au survol (décalage `--underline-offset`, 3 px) |
+| Liens | `--link` (couleur de la famille sur ses pages et pour les artistes du classement, celle de l'artiste dans la pastille d'un artiste proche, gris ardoise ailleurs), sans soulignement, sauf les liens gris du texte (paragraphes, `td.t` hors de tout `[data-fam]` : accueil, À propos, API ; pas la recherche filtrée), soulignés en permanence d'un trait estompé (`--link-line`) et en graisse moyenne ; soulignés au survol (décalage `--underline-offset`, 3 px) |
 
 ## Espacements (pas de 4 px)
 

@@ -147,6 +147,17 @@ class Navigation(PageTest):
         self.assertIn("(Black metal)", genres()[0])
         self.assertIn("(Trip-hop)", genres()[-1])
 
+    def test_couleur_des_artistes_proches(self):
+        # chaque pastille a la couleur de la famille de son artiste (celle de la page où elle mène), pas de la page affichée
+        self.open("/artist/ulver/?lang=fr")  # metal : trip-hop et autres familles parmi les proches
+        self.page.click("#simList + .all")
+        liens = self.js("""[...document.querySelectorAll('#simList li')].map(li => { const a = li.querySelector('a'), f = S[a.dataset.from.split('/').pop()].family,
+          d = document.body.appendChild(document.createElement('i')); d.dataset.fam = f; d.style.color = 'var(--fc)'; const s = getComputedStyle(a), c = getComputedStyle(d).color; d.remove();
+          return [f, li.dataset.fam, s.color === c, s.fontWeight >= 600]; })""")
+        self.assertGreater(len({f for f, *_ in liens}), 1)
+        for fam, pose, couleur, gras in liens:
+            self.assertEqual((pose, couleur, gras), (fam, True, fam == "metal"))
+
     def test_album_de_la_scene_d_ou_l_on_vient_en_tete(self):
         # Ulver : la page trip-hop recommande Perdition City, premier album de la fiche quand on en vient ; ordre habituel sinon
         p, albums = self.page, lambda: self.page.locator("ol.al li i").all_text_contents()

@@ -273,8 +273,9 @@ class Interface(PageTest):
                 self.assertLessEqual(self.js("() => document.documentElement.scrollHeight - innerHeight"), 0, (a, h))
 
     def test_liens_du_metal_en_gras(self):
-        # couleur du metal : gris presque noir, confondu avec le texte ; liens en gras, sauf fil d'Ariane et pied de page
-        poids = """() => [...document.querySelectorAll('#main a:not(.btn)')].filter(a => !a.closest('.crumb, .foot'))
+        # couleur du metal : gris presque noir, confondu avec le texte ; liens en gras, sauf fil d'Ariane, pied de page
+        # et pastilles d'une autre famille, qui ont sa couleur (test_couleur_des_artistes_proches)
+        poids = """() => [...document.querySelectorAll('#main a:not(.btn)')].filter(a => !a.closest('.crumb, .foot, li[data-fam]:not([data-fam="metal"])'))
           .map(a => getComputedStyle(a).fontWeight)"""
         for u in ("/artist/black-sabbath/", "/subgenre/doom-metal/", "/family/metal/"):
             self.open(u + "?lang=fr")
