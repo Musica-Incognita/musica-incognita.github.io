@@ -60,7 +60,8 @@ Capture : [web-sous-genre.png](captures/web-sous-genre.png), [mobile-sous-genre.
 3. « Albums incontournables » : liste numérotée des albums (1 à 5 selon la discographie et les classements ; tous ceux du classement agrégé, jusqu'à 9).
    À partir de 5 albums, seuls les 3 premiers sont affichés, suivis du bouton `.all` « Afficher plus (n albums) » /
    « Réduire » ; avec 4 albums ou moins, tous (le bouton n'en montrerait qu'un).
-4. « Artistes proches » : liens éditoriaux puis même scène, en une liste de pastilles (nom, composition, drapeau,
+4. « Artistes proches » : liens éditoriaux puis même scène (ceux qui ne sont proches que par un autre sous-genre que
+   celui d'où l'on vient passent à la fin), en une liste de pastilles (nom, composition, drapeau,
    genre entre parenthèses : celui d'où l'on vient s'il est commun, sinon un de la même famille, sinon un commun
    (`simSub()`) ; la fiche s'ouvre sous ce genre), repliée sur 3 lignes (`foldRows()`) avec « Afficher plus (n artistes) » / « Réduire » ;
    jamais pour un seul élément caché : la liste se replie alors sur 2 lignes (règle de `foldRows()`, comme les albums).

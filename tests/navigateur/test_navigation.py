@@ -110,6 +110,18 @@ class Navigation(PageTest):
         self.open("/family/rock/?lang=fr")
         self.assertEqual(p.locator("#main a[data-from]").count(), 0)
 
+    def test_artistes_proches_de_la_scene_d_ou_l_on_vient(self):
+        # Ulver : proches du trip-hop en tête depuis le trip-hop, du black metal sinon
+        p, genres = self.page, lambda: self.page.locator("#simList li small").all_text_contents()
+        self.open("/subgenre/trip-hop/?lang=fr")
+        p.click('#main a[href="/artist/ulver/"]')
+        expect(self.h2()).to_have_text("Ulver")
+        self.assertEqual(["(Trip-hop)" in g for g in genres()[:4]], [True, True, True, False])
+        self.open("/?lang=fr")  # rouvrir la même adresse vaudrait un rechargement : la provenance serait gardée
+        self.open("/artist/ulver/?lang=fr")
+        self.assertIn("(Black metal)", genres()[0])
+        self.assertIn("(Trip-hop)", genres()[-1])
+
     def test_nouvel_onglet_garde_la_famille(self):
         self.open("/subgenre/trip-hop/?lang=fr")
         with self.ctx.expect_page() as onglet:

@@ -790,6 +790,9 @@ function artistPage(id) {
   const near = sims.filter(x => x.why !== 's');
   const scene = sims.filter(x => x.why === 's');
   const s0 = S[artSub(a)];
+  // fiche affichée sous l'un de ses sous-genres : les artistes qui ne sont proches que par un autre passent à la fin
+  const other = x => !x.a.subs.includes(s0.id) && x.a.subs.some(y => a.subs.includes(y));
+  const related = near.concat(scene).sort((x, y) => other(x) - other(y));
   const fams = a.fam;
   // albums : sélection éditoriale d'abord (« albums incontournables ») ; les albums repris des classements ensuite.
   // Pour un artiste venu des classements seulement, ses 3 albums les mieux classés servent de porte d'entrée.
@@ -805,7 +808,7 @@ function artistPage(id) {
   <section class="art-s"><h3 class="sec">${T('artist.essential_albums', { n: a.albums.length })}</h3>
   <ol class="al">${start.concat(more).map(albLi).join('')}</ol>
   ${fold ? `<button class="all" id="albMore" aria-expanded="false">${T('artist.show_more_albums', { n: a.albums.length - 3 })}</button>` : ''}</section>
-  ${sims.length ? `<section class="art-s"><h3 class="sec">${T('artist.related_artists')}</h3>${inl(near.concat(scene).map(x => ({ ...x, s: simSub(a, s0.id, x.a) })).map(x => `${aLink(x.a, x.s)} <small title="${esc(x.why.split('').map(w => WHY()[w]).join(' + '))}"><span title="${esc(country(x.a.country))}">${flagOf(x.a.country)}</span> (${esc(S[x.s].name)})</small>`)).replace('<ul class="inl">', '<ul class="inl" id="simList">')}</section>` : ''}</div>
+  ${sims.length ? `<section class="art-s"><h3 class="sec">${T('artist.related_artists')}</h3>${inl(related.map(x => ({ ...x, s: simSub(a, s0.id, x.a) })).map(x => `${aLink(x.a, x.s)} <small title="${esc(x.why.split('').map(w => WHY()[w]).join(' + '))}"><span title="${esc(country(x.a.country))}">${flagOf(x.a.country)}</span> (${esc(S[x.s].name)})</small>`)).replace('<ul class="inl">', '<ul class="inl" id="simList">')}</section>` : ''}</div>
   <div class="pg-info">
   <div class="pg-box"><table class="infobox"><caption>${T('common.general_information')}</caption>
     ${wikiRow(a)}

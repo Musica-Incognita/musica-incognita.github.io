@@ -940,6 +940,21 @@ def compact(db):
     return out
 
 
+RELATED = 10       # artistes proches d'une fiche
+RELATED_SCENE = 3  # au moins autant pour chacun de ses sous-genres (s'il y en a assez), quitte à dépasser RELATED
+
+
+def pick_related(a, ranked, artists):
+    """Artistes proches gardés, parmi tous ses voisins rangés du plus proche au moins proche : les RELATED premiers, puis de
+    quoi avoir RELATED_SCENE artistes de chacun de ses sous-genres (Ulver : black metal, mais aussi trip-hop)."""
+    kept = ranked[:RELATED]
+    for s in a["subs"]:
+        scene = [b for b in ranked if s in artists[b]["subs"]]
+        missing = RELATED_SCENE - sum(b in kept for b in scene)
+        kept += [b for b in scene if b not in kept][:max(0, missing)]
+    return [b for b in ranked if b in kept]
+
+
 def main():
     warnings = []
     version, commit = site_version()
@@ -1001,7 +1016,7 @@ def main():
         nb = edges[a["id"]]
         ranked = sorted(nb, key=lambda b: (-nb[b], order(b)))
         # liens éditoriaux d'abord, puis la scène
-        a["sim"] = [[b, "".join(sorted(reasons[a["id"]][b]))] for b in ranked[:10]]
+        a["sim"] = [[b, "".join(sorted(reasons[a["id"]][b]))] for b in pick_related(a, ranked, artists)]
 
     # --- Sortie -------------------------------------------------------------------
     out_artists = []

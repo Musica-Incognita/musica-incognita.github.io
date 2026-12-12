@@ -38,6 +38,7 @@ Breaking release: old addresses are no longer redirected.
 - Introduction sentence removed; composition on one line (“Male band”, “Female band”).
 - Mobile: banner reduced to the centred name, general information full width.
 - Artists in several families: colour and breadcrumb of the family or subgenre you came from.
+- Related artists: at least 3 for each of the artist's subgenres, those of the subgenre you came from first.
 - Related artists: the genre shown is the one the two artists share, no longer always the first one.
 
 **Subgenre pages**

@@ -72,6 +72,18 @@ class Outils(unittest.TestCase):
         self.assertEqual([build.albums_for(n) for n in (None, 2, 3, 4, 6, 7)], [3, 1, 1, 2, 2, 3])
 
 
+class ArtistesProches(unittest.TestCase):
+    def test_chaque_sous_genre_est_represente(self):
+        # Ulver : dix voisins de black metal plus proches, quatre de trip-hop ensuite -> trois de trip-hop ajoutés, rang gardé
+        arts = {**{f"bm{i}": {"subs": ["black-metal"]} for i in range(12)}, **{f"th{i}": {"subs": ["trip-hop"]} for i in range(4)}}
+        ulver, ranked = {"subs": ["black-metal", "trip-hop"]}, list(arts)
+        dix = [f"bm{i}" for i in range(10)]
+        self.assertEqual(build.pick_related(ulver, ranked, arts), dix + ["th0", "th1", "th2"])
+        # un seul sous-genre : les dix premiers ; sous-genre trop petit : tous ses artistes
+        self.assertEqual(build.pick_related({"subs": ["black-metal"]}, ranked, arts), dix)
+        self.assertEqual(build.pick_related({"subs": ["black-metal", "dub"]}, ranked, {**arts, "th3": {"subs": ["dub"]}}), dix + ["th3"])
+
+
 class LectureSeeds(unittest.TestCase):
     def test_lecture_de_base(self):
         with Seeds(a=BASE) as ((families, subgenres, artists, _), warnings):
