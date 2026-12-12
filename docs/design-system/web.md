@@ -5,7 +5,7 @@
 ## Grille générale
 
 ```
-┌──────────────────────────────────── en-tête (80 px, collant) ───────────────────────────────────┐
+┌──────────────────────────────────── en-tête (85 px, collant) ───────────────────────────────────┐
 │ ◉ Musica Incognita      [ 🔍 Chercher un artiste…            / ]  ⚄ Artiste au hasard   ★ Classement  EN|FR  ☾ │
 ├──────────────┬──────────────────────────────────────────────────────────────────────────────────┤
 │ Filtres      │ (Filtres actifs)                                                                 │
@@ -23,11 +23,11 @@
 - La colonne des filtres est collante sous l'en-tête et défile seule (barre de défilement fine) ; son en-tête
   (« Filtres » et bouton de repli, sans marge haute) reste fixe quand elle défile ; « Réinitialiser les filtres » est
   séparé du reste par l'espacement seul (pas de filet).
-- `main` : fond `--bg`, filet gauche `--line`, marge basse `--s-5` (comme au-dessus de la signature du pied de page). Contenu dans `.w` avec des marges `--gutter`.
+- `main` : fond `--bg`, filet gauche `--line`, marge basse `--foot-p` (comme au-dessus de la signature du pied de page). Contenu dans `.w` avec des marges `--gutter`.
   Le filet du pied de page va de la colonne des filtres au bord droit de l'écran (marges `--gutter` intérieures).
 
 ## En-tête
-- Une ligne de `--header-h` (80 px), collante, fond `--bg`, filet bas `--line`, marges `0 --s-6`, écart `--s-3`.
+- Une ligne de `--header-h` (85 px), collante, fond `--bg`, filet bas `--line`, marges `0 --s-6`, écart `--s-3`.
 - Ordre : logo + titre (dans la colonne des filtres, alignés à gauche sur son contenu) · recherche (prend toute la place restante) · « Artiste au hasard » · « Classement des albums » ·
   « Carte » · « Paramètres » (roue dentée : thème et langue). Les boutons ont la largeur de leur texte, avec le même
   écart `--s-3` entre chacun et avec la recherche.

@@ -19,7 +19,7 @@ masqués par défaut et affichés dans ce bloc.
 │ ⚟ [ 🔍 Chercher un artiste, un album…  ]  ⚄   │
 └───────────────────────────────────────────────┘
 ```
-- Grille de 5 colonnes, hauteur automatique, marges `--s-3`. La page (`body` en colonne) remplit l'écran visible
+- Grille de 5 colonnes, hauteur automatique, marges `--s-3` sur les côtés, 15 px en haut et 14 px en bas (plus le filet) : 130 px en tout. La page (`body` en colonne) remplit l'écran visible
   (`--viewport-h` : `100dvh`) et le contenu prend le reste : une page courte ne défile pas.
 - Ligne 1 : logo + nom du site sur deux lignes (`--t-title-mob` ; sous 360 px, logo seul, nom gardé pour les
   lecteurs d'écran), « Classement » (★ seule), « Carte » (icône seule), « Paramètres »

@@ -23,7 +23,6 @@
  "album.kind_compil": "recopilatorio",
  "album.kind_ep": "EP",
  "album.kind_live": "en directo",
- "album.kind_single": "sencillo",
  "album.kind_soundtrack": "banda sonora",
  "api.endpoint": "Recurso",
  "api.endpoint_artist": "Un artista: país, tipo, composición, identificador de MusicBrainz, álbumes y clasificaciones, subgéneros, artistas relacionados",
@@ -37,7 +36,7 @@
  "api.field_albums": "<code>title</code>, <code>year</code>, <code>kind</code> (<code>live</code>, <code>compilation</code>, <code>soundtrack</code>, <code>EP</code>…; <code>null</code>: álbum de estudio), <code>musicbrainz</code>, <code>source</code> (<code>editorial</code> o <code>charts</code>: añadido por estar clasificado), <code>rank</code> (puesto en la clasificación agregada), <code>charts</code> (clasificación, posición)",
  "api.field_href": "enlace a otro recurso, relativo a <code>/api/</code>",
  "api.field_name": "nombre; para familias y subgéneros, una clave por idioma: <code>{\"fr\": …, \"en\": …, \"es\": …}</code>",
- "api.field_similar": "artistas relacionados; <code>why</code>: <code>same-scene</code>, <code>editorial</code>",
+ "api.field_similar": "artistas relacionados; <code>why</code>: <code>same-scene</code>, <code>editorial</code>, <code>band-member</code>, <code>same-band</code>",
  "api.field_url": "página de la entrada en el sitio",
  "api.full_documentation": "Documentación completa",
  "api.intro": "Todos los datos de Musica Incognita se publican como archivos JSON en <code>{base}</code>: {subgenres} subgéneros y {artists} artistas, con sus álbumes.",
@@ -49,6 +48,10 @@
  "api.rules": "Reglas",
  "api.subtitle": "Los datos del sitio en JSON, de solo lectura",
  "artist.active_since": "En activo desde",
+ "artist.bands": {
+  "one": "Grupo: {v}",
+  "other": "Grupos: {v}"
+ },
  "artist.born": "Nacimiento",
  "artist.essential_albums": {
   "one": "Álbum imprescindible",
@@ -69,6 +72,7 @@
   "other": "Mostrar más ({n} artistas)"
  },
  "artist.show_rankings": "Mostrar las clasificaciones del álbum",
+ "artist.solo_members": "Miembros en solitario: {v}",
  "artist.wikipedia": "Wikipedia",
  "charts.aggregate_ranking": "Clasificación agregada",
  "charts.matching": {
@@ -210,6 +214,8 @@
  "page.not_found_explain": "Esta dirección no existe, o ya no existe.",
  "page.show_all": "Mostrar todo",
  "related.editorial_link": "vínculo editorial",
+ "related.band_member": "grupo y miembro",
+ "related.same_band": "miembros del mismo grupo",
  "related.same_scene": "misma escena",
  "results.none": "Ningún artista coincide con estos filtros.",
  "results.ranked": "con un álbum clasificado",

@@ -98,7 +98,8 @@ classement) sont déclarées dans le `:root` de `src/style.css`. Aucun attribut 
 - certaines familles utilisent un **ton** fixe plutôt qu'une couleur vive (`TONES`) : noir (metal), marron (hip-hop,
   rap francophone), bordeaux (country & folk), olive (bass music), pétrole (Moyen-Orient), ardoise (classique moderne),
   beige (musique classique : aplat blanc cassé sous texte foncé `--ink`, texte et filets taupe). L'aplat noir s'éclaircit
-  un peu en thème sombre.
+  un peu en thème sombre. Le gris du metal se confondant avec le texte, ses liens sont en gras (`--fw-bold`), sauf ceux
+  du fil d'Ariane et du pied de page.
 
 **Filet arc-en-ciel** (`--rainbow`, calculé par la feuille générée et recopié dans `:root` pour l'affichage avant ce calcul et le catalogue, égalité
 vérifiée par un test d'interface) : dégradé horizontal des couleurs vives des familles (clarté 0,66), rangées par teinte
@@ -212,7 +213,7 @@ Licences : `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`, `OFL-Righ
 |---|---|---|---|---|---|---|---|---|
 | 2 px | 4 px | 8 px | 12 px | 16 px | 20 px | 24 px | 32 px | 48 px |
 
-(`--s-8`, 40 px, retiré : plus utilisé depuis que la marge sous le pied de page est passée à `--s-5`.)
+(`--s-8`, 40 px, retiré : plus utilisé depuis que la marge sous le pied de page est passée à `--s-5`, puis à `--foot-p`.)
 
 Marge latérale du contenu : `--gutter` = `clamp(16px, 3vw, 40px)`. Marge haute du bandeau d'accueil : `--hero-pad` =
 `clamp(--s-6, 3,5 vw, --s-9)`.
@@ -256,12 +257,17 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--icon` | 20 px (`--icon-md`) | 20 px | Icônes des boutons et de la loupe |
 | `--logo-size` | 56 px | 36 px | Logo devant le titre |
 | `--check` | 16 px (`--check-md`) | 20 px (`--check-lg`) | Cases à cocher |
-| `--header-h` | 80 px | (hauteur automatique) | Hauteur de l'en-tête |
+| `--header-h` | 85 px | (hauteur automatique) | Hauteur de l'en-tête |
+| `--foot-p` | 15 px | 15 px | Marge haute et basse du pied de page (`--s-4` moins `--bw`) |
 | `--side-w` | 260 px | (tiroir) | Largeur de la colonne des filtres |
 | `--infobox-w` | 300 px | 100 % | Largeur de l'infobox (sous-genre) |
 | `--info-col-w` | 380 px | 100 % | Colonne des informations générales (fiches artiste et sous-genre) |
 | `--band-h` / `--foot-h` | mesurées | - | Hauteurs du bandeau et du pied de page, écrites par `src/app.js` (feuille `#dyn`) : hauteur du bloc collant `.pg-box` |
 | `--info-unit` | calcul | 0 | Part de hauteur d'une ligne de texte de l'infobox de la fiche artiste (bloc en 10 parts) |
+| `--cap-p` | `--s-4` moins la moitié de `--sub-h`, plus `--cap-more` ; entre `--s-1` et `--s-4` | `--s-4` | Marge haute et basse de la légende de l'infobox |
+| `--sub-h` | mesuré | 0 | Hauteur du sous-titre de la fiche artiste (groupes ou membres ; une ligne au moins) |
+| `--cap-more` | `--s-1` (0 sous 640 px de haut) | 0 | Marge ajoutée en haut et en bas de la légende |
+| `--cap-h` | calcul | calcul | Hauteur de cette légende, retirée du bloc avant le partage |
 | `--v-lines` | 1 | 1 | Lignes de texte réservées par valeur de l'infobox de la fiche artiste (2 sur `tr.l2`) |
 | `--crumb-shift` | `--gutter` / -2 | idem | Retrait du fil d'Ariane à gauche du titre dans les bandeaux de page |
 | `--set-w` | 288 px | 288 px | Menu « Paramètres », même largeur dans toutes les langues (la plus longue, l'espagnol, sur une ligne par réglage) |

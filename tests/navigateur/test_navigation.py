@@ -111,6 +111,25 @@ class Navigation(PageTest):
         self.open("/family/rock/?lang=fr")
         self.assertEqual(p.locator("#main a[data-from]").count(), 0)
 
+    def test_groupe_et_membres_en_tete_des_proches(self):
+        # un groupe mène à ses membres, un membre à son groupe et aux autres membres, avant tous les autres proches
+        p = self.page
+        noms = lambda: p.locator("#simList li a").evaluate_all("l => l.map(x => x.getAttribute('href').split('/')[2])")
+        solos = {"john-lennon", "paul-mccartney", "george-harrison", "ringo-starr"}
+        self.open("/artist/the-beatles/?lang=fr")
+        self.assertEqual(set(noms()[:4]), solos)
+        self.open("/artist/george-harrison/?lang=fr")
+        self.assertEqual(set(noms()[:2]), {"the-beatles", "traveling-wilburys"})
+        self.assertLessEqual(solos - {"george-harrison"}, set(noms()[2:8]))
+        # David Gilmour : Pink Floyd, les quatre autres, puis d'autres artistes de rock progressif
+        self.open("/artist/david-gilmour/?lang=fr")
+        self.assertEqual(noms()[0], "pink-floyd")
+        self.assertEqual(set(noms()[1:5]), {"roger-waters", "syd-barrett", "nick-mason", "richard-wright"})
+        self.assertGreaterEqual(len(noms()), 8)
+        self.open("/artist/george-harrison/?lang=fr")
+        expect(p.locator("#simList li", has=p.locator('a[href="/artist/the-beatles/"]')).locator("small")).to_have_attribute(
+            "title", "groupe et membre")
+
     def test_artistes_proches_de_la_scene_d_ou_l_on_vient(self):
         # Ulver : proches du trip-hop en tête depuis le trip-hop, du black metal sinon
         p, genres = self.page, lambda: self.page.locator("#simList li small").all_text_contents()

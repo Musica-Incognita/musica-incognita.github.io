@@ -23,7 +23,6 @@
  "album.kind_compil": "compilation",
  "album.kind_ep": "EP",
  "album.kind_live": "live",
- "album.kind_single": "single",
  "album.kind_soundtrack": "soundtrack",
  "api.endpoint": "Endpoint",
  "api.endpoint_artist": "An artist: country, type, composition, MusicBrainz identifier, albums and rankings, subgenres, related artists",
@@ -37,7 +36,7 @@
  "api.field_albums": "<code>title</code>, <code>year</code>, <code>kind</code> (<code>live</code>, <code>compilation</code>, <code>soundtrack</code>, <code>EP</code>…; <code>null</code>: studio album), <code>musicbrainz</code>, <code>source</code> (<code>editorial</code> or <code>charts</code>: added because ranked), <code>rank</code> (position in the aggregate ranking), <code>charts</code> (chart, position)",
  "api.field_href": "link to another resource, relative to <code>/api/</code>",
  "api.field_name": "name; for families and subgenres, one key per language: <code>{\"fr\": …, \"en\": …, \"es\": …}</code>",
- "api.field_similar": "related artists; <code>why</code>: <code>same-scene</code>, <code>editorial</code>",
+ "api.field_similar": "related artists; <code>why</code>: <code>same-scene</code>, <code>editorial</code>, <code>band-member</code>, <code>same-band</code>",
  "api.field_url": "page of the entry on the site",
  "api.full_documentation": "Full documentation",
  "api.intro": "All of Musica Incognita’s data is published as JSON files under <code>{base}</code>: {subgenres} subgenres and {artists} artists, with their albums.",
@@ -49,6 +48,10 @@
  "api.rules": "Rules",
  "api.subtitle": "The site’s data as JSON, read-only",
  "artist.active_since": "Active since",
+ "artist.bands": {
+  "one": "Band: {v}",
+  "other": "Bands: {v}"
+ },
  "artist.born": "Born",
  "artist.essential_albums": {
   "one": "Essential album",
@@ -69,6 +72,7 @@
   "other": "Show more ({n} artists)"
  },
  "artist.show_rankings": "Show the album’s rankings",
+ "artist.solo_members": "Solo members: {v}",
  "artist.wikipedia": "Wikipedia",
  "charts.aggregate_ranking": "Aggregate ranking",
  "charts.matching": {
@@ -210,6 +214,8 @@
  "page.not_found_explain": "This address doesn’t exist, or no longer does.",
  "page.show_all": "Show all",
  "related.editorial_link": "editorial link",
+ "related.band_member": "band and member",
+ "related.same_band": "members of the same band",
  "related.same_scene": "same scene",
  "results.none": "No artist matches these filters.",
  "results.ranked": "with a ranked album",

@@ -216,7 +216,10 @@ Variantes :
 - `.fam` (familles, sous-genres, artistes) : fond `--tint` ; le filet est un élément à part, `.ph-line` (créé par
   `render()` après le bandeau), à l'aplat `--fs` de la famille comme la légende de l'infobox, collé sous l'en-tête
   quand on fait défiler (ordinateur, `--z-sticky`).
-- Sans sous-titre (sous-genre, artiste), le nom n'a pas de marge basse : seule la marge intérieure le sépare du filet.
+- Fiche artiste : en sous-titre, liens vers les groupes d'un artiste solo (« Groupe : »), ou vers tous les membres d'un
+  groupe qui ont leur fiche (« Membres en solo : ») ; sans lien, la ligne reste vide : même bandeau pour tous
+  (`bandLine()`). Même distance entre les lettres du nom et celles du sous-titre qu'entre celles-ci et le filet. Centré sur mobile, comme le nom.
+- Sans sous-titre, le nom n'a pas de marge basse : seule la marge intérieure le sépare du filet.
 
 ### Bandeau d'accueil `.hero`
 - Pleine largeur, centré, fond `--box`, filet bas `--bw-accent` en arc-en-ciel (`--rainbow`).
@@ -293,7 +296,8 @@ Variantes :
   une valeur sur 2 lignes réduit l'espace autour d'elle, jamais la hauteur de la ligne (le tableau n'est pas étiré). Valeur absente : mention grise `.na` (« Pas d’article Wikipédia », « Non
   renseigné »). Sur ordinateur, les lignes se partagent la hauteur du bloc en 10 parts (`--info-unit`), sans
   descendre sous leurs lignes de texte : sur un écran bas, l'espace autour du texte disparaît, la page ne défile pas.
-  Mobile : lignes de texte réservées plus `--s-6`.
+  Bandeau avec sous-titre : la légende cède en marges (`--cap-p`) la plus
+  grande part de la hauteur de celui-ci (`--sub-h`). Mobile : lignes de texte réservées plus `--s-6`.
 
 ## Listes d'albums numérotées `ol.al`
 - Une ligne par album, filet bas `--line`, retrait gauche `--s-7`.
@@ -314,7 +318,7 @@ Variantes :
 - **Icône de composition** `.inline-ico` : SVG aligné sur le texte, titre au survol (« Groupe mixte »…).
 - **Drapeau** `.flag` : voir [fondations.md](fondations.md#drapeaux).
 - **Pied de page** `.foot` (`<footer>`, dans `main` après `.w`, qui s'étire : en bas de l'écran sur une page courte) : filet au-dessus,
-  même marge `--s-5` entre le filet et la signature et sous les liens, centré, `--t-xs` `--mut` ; « Made with ♥ and Claude Code »
+  même marge `--foot-p` (15 px) entre le filet et la signature et sous les liens, centré, `--t-xs` `--mut` ; « Made with ♥ and Claude Code »
   (immuable) avec le cœur en `--comp-f`, puis dessous les liens gris `.foot-nav` (À propos, Classement des albums, Carte, API, GitHub ;
   séparés par des barres `--line-strong`, soulignés au survol).
   Ce texte ne change jamais.

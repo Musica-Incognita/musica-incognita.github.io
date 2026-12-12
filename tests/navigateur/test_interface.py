@@ -239,9 +239,59 @@ class Interface(PageTest):
         p.wait_for_function("document.getElementById('dyn').textContent !== ''")
         self.assertEqual(hauteurs(), beatles)
         expect(p.locator(".pg-info .infobox .na").first).to_have_text("Pas d’article Wikipédia")
+        self.open("/artist/nick-drake/?lang=fr")  # sans groupe : ligne vide
+        p.wait_for_function("document.getElementById('dyn').textContent !== ''")
+        self.assertEqual(hauteurs(), beatles)
         self.open("/artist/bruce-springsteen/?lang=fr")  # genres sur 2 lignes : les marges cèdent, pas la hauteur
         p.wait_for_function("document.getElementById('dyn').textContent !== ''")
         self.assertEqual(hauteurs(), beatles)
+
+    def test_groupe_ou_membres_en_sous_titre(self):
+        # artiste solo : lien vers son groupe ; groupe : tous ses membres qui ont une fiche ; sinon ligne vide
+        p = self.page
+        bandeau = lambda: p.locator("#main .ph").evaluate("e => e.getBoundingClientRect().height")
+        sous = p.locator("#main .ph > .sub-t")
+        self.open("/artist/david-gilmour/?lang=fr")
+        expect(sous).to_have_text(re.compile(r"^Groupe\s: Pink Floyd$"))
+        hauteur = bandeau()
+        sous.locator("a").click()
+        expect(self.h2()).to_have_text("Pink Floyd")
+        self.assertEqual(bandeau(), hauteur)
+        self.assertEqual(set(sous.locator("a").all_text_contents()),
+                         {"David Gilmour", "Roger Waters", "Syd Barrett", "Nick Mason", "Richard Wright"})
+        self.open("/artist/nick-drake/?lang=fr")
+        expect(sous).to_have_text("")
+        self.assertEqual(bandeau(), hauteur)
+
+    def test_informations_generales_sans_defilement_sur_ecran_bas(self):
+        p = self.page
+        for h in (580, 640, 700, 768):
+            p.set_viewport_size({"width": 1300, "height": h})
+            for a in ("the-beatles", "deep-purple", "david-gilmour", "fief", "bruce-springsteen"):
+                self.open(f"/artist/{a}/?lang=fr")
+                p.wait_for_function("document.getElementById('dyn').textContent !== ''")
+                self.assertLessEqual(self.js("() => document.documentElement.scrollHeight - innerHeight"), 0, (a, h))
+
+    def test_liens_du_metal_en_gras(self):
+        # couleur du metal : gris presque noir, confondu avec le texte ; liens en gras, sauf fil d'Ariane et pied de page
+        poids = """() => [...document.querySelectorAll('#main a:not(.btn)')].filter(a => !a.closest('.crumb, .foot'))
+          .map(a => getComputedStyle(a).fontWeight)"""
+        for u in ("/artist/black-sabbath/", "/subgenre/doom-metal/", "/family/metal/"):
+            self.open(u + "?lang=fr")
+            self.assertEqual(set(self.js(poids)), {"700"}, u)
+        self.open("/artist/the-beatles/?lang=fr")
+        self.assertIn("400", self.js(poids))
+
+    def test_titre_sans_cadre_apres_une_recherche(self):
+        # Entrée dans la recherche : le titre de la fiche reçoit le focus (lecteurs d'écran), sans cadre autour
+        p = self.page
+        self.open("/?lang=fr")
+        p.fill("#q", "portishead")
+        p.wait_for_selector("#sugg a")
+        p.keyboard.press("Enter")
+        expect(self.h2()).to_have_text("Portishead")
+        expect(self.h2()).to_be_focused()
+        self.assertEqual(self.h2().evaluate("h => getComputedStyle(h).outlineStyle"), "none")
 
     def test_pluriel_sans_variables(self):
         # régression : T() sur une clé au pluriel sans { n } levait une TypeError

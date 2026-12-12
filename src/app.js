@@ -327,7 +327,7 @@ const pickOf = (a, sub) => { const p = a.albums[(S[sub] && S[sub].picks && S[sub
 const star = (x, id) => !x || !x.c ? '' : id
   ? ` <button type="button" class="star" aria-expanded="false" aria-controls="${id}" title="${esc(x.c.map(chartName).join(' · '))}" aria-label="${T('artist.show_rankings')}">${ICO_STAR}</button>`
   : ` <span class="star" title="${esc(x.c.map(chartName).join(' · '))}">${ICO_STAR}</span>`;
-const albumTxt = (x, id) => x ? `<i>${esc(x.t)}</i> (${x.y || '?'})${x.k ? `<span class="tag">${esc(({ compil: T('album.kind_compil'), BO: T('album.kind_soundtrack'), live: T('album.kind_live'), single: T('album.kind_single'), EP: T('album.kind_ep') })[x.k] || x.k)}</span>` : ''}${star(x, id)}` : '';
+const albumTxt = (x, id) => x ? `<i>${esc(x.t)}</i> (${x.y || '?'})${x.k ? `<span class="tag">${esc(({ compil: T('album.kind_compil'), BO: T('album.kind_soundtrack'), live: T('album.kind_live'), EP: T('album.kind_ep') })[x.k] || x.k)}</span>` : ''}${star(x, id)}` : '';
 // liens de recherche (pas de lecture ni d'identifiant de plateforme : la recherche est pré-remplie avec artiste + album)
 // icônes du bouton « Copier » : deux feuilles superposées ; coche après copie ; croix en cas d'échec
 const ICO_SVG = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
@@ -784,16 +784,17 @@ function subPage(id) {
    </table></div>
   </div></div>`;
 }
-const WHY = () => ({ e: T('related.editorial_link'), s: T('related.same_scene') });
+const WHY = () => ({ g: T('related.band_member'), m: T('related.same_band'), e: T('related.editorial_link'), s: T('related.same_scene') });
 function artistPage(id) {
   const a = A[id]; if (!a) return notFound();
   const sims = a.sim.map(([b, why]) => ({ a: A[b], why })).filter(x => pass(x.a));
-  // artistes proches : liens éditoriaux d'abord, puis même scène ; drapeau et genre de chacun
+  // artistes proches : groupe et membres, liens éditoriaux, puis même scène ; drapeau et genre de chacun
   const near = sims.filter(x => x.why !== 's');
   const scene = sims.filter(x => x.why === 's');
   const s0 = S[artSub(a)];
-  // fiche affichée sous l'un de ses sous-genres : les artistes qui ne sont proches que par un autre passent à la fin
-  const other = x => !x.a.subs.includes(s0.id) && x.a.subs.some(y => a.subs.includes(y));
+  // fiche affichée sous l'un de ses sous-genres : les artistes qui ne sont proches que par un autre passent à la fin,
+  // sauf le groupe, puis ses autres membres, toujours en tête
+  const other = x => !/[gm]/.test(x.why) && !x.a.subs.includes(s0.id) && x.a.subs.some(y => a.subs.includes(y));
   const related = near.concat(scene).sort((x, y) => other(x) - other(y));
   const fams = a.fam;
   // albums : sélection éditoriale d'abord (« albums incontournables ») ; les albums repris des classements ensuite.
@@ -806,7 +807,7 @@ function artistPage(id) {
   // album mis en avant dans le sous-genre affiché (picks, choix des seeds) : en tête
   const pick = a.albums[s0.picks?.[a.id]], albs = (ed.length ? ed.concat(chA) : chA).sort((x, y) => (y === pick) - (x === pick));
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › <a href="#/family/${s0.family}">${esc(F[s0.family].name)}</a> › ${sLink(s0.id)} › ${esc(a.name)}</div>
-  <h2>${esc(a.name)}</h2>
+  <h2>${esc(a.name)}</h2>${bandLine(a)}
   <div class="pg"><div class="pg-main">
   <section class="art-s"><h3 class="sec">${T('artist.essential_albums', { n: a.albums.length })}</h3>
   <ol class="al">${albs.map(albLi).join('')}</ol>
@@ -822,6 +823,13 @@ function artistPage(id) {
     ${infoRow(fams.length > 1 ? T('artist.families') : T('common.family'), fams.map(x => `<a href="#/family/${x}">${esc(F[x].name)}</a>`).join(', '), 2, fams.map(x => F[x].name).join(', '))}
    </table></div>
   </div></div>`;
+}
+
+// sous-titre de la fiche : groupe(s) d'un artiste solo, ou tous les membres d'un groupe qui ont leur fiche (liens « g »
+// des artistes proches, sans égard aux filtres) ; sans lien, ligne vide gardée : même bandeau pour tous les artistes
+function bandLine(a) {
+  const l = a.sim.filter(([, why]) => why.includes('g')).map(([b]) => `<a href="#/artist/${b}">${esc(A[b].name)}</a>`);
+  return `<div class="sub-t">${l.length ? T(isGroup(a) ? 'artist.solo_members' : 'artist.bands', { n: l.length, v: l.join(', ') }) : ''}</div>`;
 }
 
 // article Wikipédia (Wikidata, par l'identifiant MusicBrainz ; build.py wiki_links()) : dans la langue choisie, sinon
@@ -845,9 +853,9 @@ const infoRow = (label, html, n, title = '', none = T('artist.not_available')) =
 // colonne d'informations (fiches artiste et sous-genre) : hauteurs du bandeau et du pied de page mesurées, écrites
 // en tokens de :root dans la feuille #dyn (jamais d'attribut style) ; le CSS en tire la hauteur du bloc collant
 const DYN = document.head.appendChild(Object.assign(document.createElement('style'), { id: 'dyn' }));
-const pgSize = new ResizeObserver(() => { const ph = $('#main .ph'), ln = $('#main .ph-line'), ft = $('#main .foot');
+const pgSize = new ResizeObserver(() => { const ph = $('#main .ph'), ln = $('#main .ph-line'), ft = $('#main .foot'), sub = $('.art-s') && $('#main .ph > .sub-t');
   const h = e => e ? e.getBoundingClientRect().height : 0;  // hauteurs exactes (fractions de pixel) : pas de défilement d'un pixel
-  DYN.textContent = ph && ft ? `:root{--band-h:${h(ph) + h(ln)}px;--foot-h:${h(ft) + parseFloat(getComputedStyle($('#main')).paddingBottom)}px}` : ''; });
+  DYN.textContent = ph && ft ? `:root{--band-h:${h(ph) + h(ln)}px;--sub-h:${h(sub)}px;--foot-h:${h(ft) + parseFloat(getComputedStyle($('#main')).paddingBottom)}px}` : ''; });
 
 // liste en ligne repliée sur FOLD_ROWS lignes (une de moins s'il ne restait qu'un élément caché), suivie de « Afficher plus (n) » / « Réduire » ; repliée, elle se
 // recalcule quand sa largeur change (lignes qui tiennent selon la largeur de l'écran)
@@ -862,7 +870,8 @@ function foldRows(ul, label) {
     hide.forEach(l => l.hidden = true); b.hidden = !hide.length; b.textContent = label(hide.length); };
   b.onclick = () => { const o = b.getAttribute('aria-expanded') !== 'true'; b.setAttribute('aria-expanded', o);
     if (o) { [...ul.children].forEach(l => l.hidden = false); b.textContent = T('common.show_less'); } else fit(); };
-  new ResizeObserver(fit).observe(ul);
+  // le premier élément, jamais caché, change de largeur quand la police du site arrive : liste recalculée aussi
+  const ro = new ResizeObserver(fit); ro.observe(ul); if (ul.firstElementChild) ro.observe(ul.firstElementChild);
 }
 
 function render() {
@@ -991,7 +1000,7 @@ drawer(false);
 mobile.addEventListener('change', () => drawer(false));
 $('#menu').onclick = () => drawer(true, true);
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && document.body.classList.contains('nav')) drawer(false, true); });
-// après une navigation : focus sur le titre de la nouvelle page (clavier, lecteur d'écran)
+// après une navigation : focus sur le titre de la nouvelle page (clavier, lecteur d'écran), sans cadre visible (style.css)
 // classement agrégé : bouton « Remonter en haut » en bas à droite, visible une fois descendu d'un écran
 const toTopState = () => { const b = $('#toTop'); if (b) b.classList.toggle('show', window.scrollY > window.innerHeight); };
 window.addEventListener('scroll', toTopState, { passive: true });
