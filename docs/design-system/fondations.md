@@ -100,7 +100,7 @@ classement) sont déclarées dans le `:root` de `src/style.css`. Aucun attribut 
   beige (musique classique : aplat blanc cassé sous texte foncé `--ink`, texte et filets taupe). L'aplat noir s'éclaircit
   un peu en thème sombre.
 
-**Filet arc-en-ciel** (`--rainbow`, calculé par la feuille générée et recopié dans `:root` pour la page 404, égalité
+**Filet arc-en-ciel** (`--rainbow`, calculé par la feuille générée et recopié dans `:root` pour l'affichage avant ce calcul et le catalogue, égalité
 vérifiée par un test d'interface) : dégradé horizontal des couleurs vives des familles (clarté 0,66), rangées par teinte
 à partir du rouge, sous le bandeau d'accueil et les bandeaux de page hors familles, sous-genres et artistes (avec le
 fond `--box`). Les familles à ton n'y figurent pas.

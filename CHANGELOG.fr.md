@@ -52,6 +52,7 @@ Version de rupture : les anciennes adresses ne sont plus redirigées.
 - Listes repliées : jamais « Afficher plus » pour un seul élément.
 - Pas de trait sous la dernière ligne visible d'un tableau ou d'une liste d'albums.
 - Filet du pied de page sur toute la largeur.
+- Page 404 avec l'en-tête complet du site : recherche, artiste au hasard, classement, carte et paramètres.
 
 ## 2.5.x (publiée en continu depuis le 2026-12-10)
 

@@ -128,7 +128,7 @@ const famVars = c => { const { h, tone, light } = typeof c === 'number' ? { h: c
 // couleurs de famille : une feuille de style générée au chargement (règles [data-fam=<famille>]), sans attribut style ;
 // la teinte par défaut (45°) est déclarée dans le :root de src/style.css
 // filet multicolore : les couleurs vives des familles, rangées par teinte à partir du rouge (valeur recopiée dans le :root
-// de src/style.css pour la page 404 : test_filet_multicolore_recopie)
+// de src/style.css, pour l'affichage avant ce script et le catalogue : test_filet_multicolore_recopie)
 (() => { const st = document.createElement('style'); st.id = 'fam-colors';
   st.textContent = ':root{--rainbow:linear-gradient(90deg,' + DB.families.map(f => FAMC[f.id]).filter(c => !c.tone)
     .map(c => c.h).sort((a, b) => ((a - 20 + 360) % 360) - ((b - 20 + 360) % 360)).map(h => vivid(.66, .22, h)).join(',') + ')}\n'
@@ -394,7 +394,9 @@ const chartName = c => { const o = chartOf(c); return o ? o[0].short + ' #' + o[
 const ctag = c => { const o = chartOf(c);
   return `<span class="tag c" title="${esc(o ? o[0].name : c)}">${esc(chartName(c))}</span>`; };
 const inl = items => items.length ? `<ul class="inl">${items.map(x => `<li>${x}</li>`).join('')}</ul>` : '';
-const notFound = () => `<p class="empty">${T('page.not_found_text')} <a href="#/">${T('page.back_to_home')}</a></p>`;
+// page introuvable : identifiant inconnu, ou adresse inexistante (404.html, écrite par build.py depuis le même gabarit que
+// les autres pages) ; render() pose alors la classe p404 : en-tête complet, sans la colonne des filtres
+const notFound = () => `<h2>${T('page.not_found')}</h2><p class="lead">${T('page.not_found_explain')}</p><p><a class="btn solid" href="#/">${T('page.back_to_home')}</a></p>`;
 
 // tableau d'artistes ; col = 'sub' pour afficher le sous-genre au lieu des « aussi » ; num = false sans colonne #
 function artistTable(list, sub, col, num = true) {
@@ -876,15 +878,17 @@ function render() {
   else if (h === '#/api') html = apiPage();
   else if (h === '#/map') html = mapPage();
   else if (h === '#/') html = home();
-  else html = notFound();  // route inconnue (en ligne, une adresse inconnue n'a pas de page : 404.html)
+  else html = notFound();
+  const lost = html === notFound();
+  document.body.classList.toggle('p404', lost);
   const fl = [];
   if (st.subgenre.length) fl.push(T('filters.banner_styles', { v: esc(subgenreTxt()) }));
   if (st.country.length) fl.push(T('filters.banner_countries', { n: st.country.length, v: esc(orList(st.country.map(country))) }));
   if (st.comp.length) fl.push(T('filters.banner_composition', { v: orList(st.comp.map(k => compName(k) + ' ' + `<span class="inline-ico">${ICO[k]}</span>`)) }));
   if (st.decade.length) fl.push(esc(decadeTxt()));
   if (st.ranked) fl.push(`${T('filters.banner_ranked')} <span class="star">${ICO_STAR}</span>`);
-  // recherche filtrée : pas de bandeau, son sous-titre dit déjà les filtres
-  const banner = fl.length && h !== '#/' ? `<div class="filt">${T('filters.active')} - ${fl.join(' · ')} · <a href="#" id="clearf">${T('filters.clear')}</a></div>` : '';
+  // recherche filtrée : pas de bandeau, son sous-titre dit déjà les filtres ; page introuvable : rien à filtrer
+  const banner = fl.length && h !== '#/' && !lost ? `<div class="filt">${T('filters.active')} - ${fl.join(' · ')} · <a href="#" id="clearf">${T('filters.clear')}</a></div>` : '';
   const fam = kind === 'a' && A[key] ? S[artSub(A[key])].family : kind === 'g' && S[key] ? S[key].family
     : kind === 'f' && F[key] ? key : null;
   setFam($('#main'), fam);

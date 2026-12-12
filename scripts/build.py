@@ -792,7 +792,7 @@ def write_site(payload, db):
     - une page par adresse (pages()) : index.html à la racine et <route>/index.html (/artist/the-beatles/index.html…),
       toutes tirées du gabarit src/index.html (chemins absolus : le site est servi en http, jamais en file://) ;
       robots.txt (pas d'indexation par les moteurs de recherche, voir ROBOTS) ;
-    - 404.html (depuis src/404.html) et le catalogue du design system (docs/design-system/) ;
+    - 404.html (même gabarit) et le catalogue du design system (docs/design-system/) ;
     - l'API statique en lecture seule, api/*.json (scripts/api.py)."""
     src = ROOT / "src"
     if SITE.exists():
@@ -851,18 +851,15 @@ def write_site(payload, db):
         urls.append(url)
         written[p["route"]] = page
     (SITE / "robots.txt").write_text(ROBOTS, encoding="utf-8")
-    # page 404 de GitHub Pages : servie à n'importe quelle profondeur, d'où les chemins absolus
-    # textes dans la langue par défaut, et ceux de chaque langue pour le script de la page (src/lang.js choisit)
-    p404 = (src / "404.html").read_text(encoding="utf-8")
-    keys = set(re.findall(r'data-i18n(?:-aria-label)?="([\w.]+)"', p404))
-    title = lambda c: f"{ui[c]['page.not_found']} - Musica Incognita"
-    boot = {"def": DEFAULT_LANG, "langs": {c: {"name": d["_lang"]["name"]} for c, d in langs.items()},
-            "text": {c: {"title": title(c), **{k: ui[c][k] for k in sorted(keys)}} for c in langs}}
-    p404 = fill_i18n(p404, ui[DEFAULT_LANG])
-    for mark, val in (("/*__CSS__*/", asset("app.css")), ("/*__BOOT__*/", json.dumps(boot, ensure_ascii=False)),
-                      ("/*__LANGJS__*/", lang_js), ("__TITLE__", html.escape(title(DEFAULT_LANG))), ("__LANG__", DEFAULT_LANG)):
-        assert p404.count(mark) == 1, mark
-        p404 = p404.replace(mark, val)
+    # page 404 de GitHub Pages : même gabarit (en-tête complet) ; l'application affiche « Page introuvable » (notFound()),
+    # la classe p404 retire la colonne des filtres dès l'affichage. Ni adresse canonique ni og:url : elle sert partout
+    p404 = re.sub(r'<(?:link rel="canonical"|meta property="og:url")[^>]*>\n', "", tpl)
+    title, (img, alt) = ui[DEFAULT_LANG]["page.not_found"], next(p["img"] for p in pages(db) if p["route"] == "#/")
+    for mark, val in (("__TITLE__", f"{title} - Musica Incognita"), ("__OGTITLE__", title),
+                      ("__DESC__", ui[DEFAULT_LANG]["page.not_found_explain"]), ("__IMAGE__", img), ("__IMAGEALT__", alt)):
+        p404 = p404.replace(mark, html.escape(val, quote=True))
+    assert p404.count("<body>") == 1 and "__URL__" not in p404
+    p404 = p404.replace("<body>", '<body class="p404">')
     (SITE / "404.html").write_text(p404, encoding="utf-8")
     # catalogue du design system, servi sur /docs/design-system/catalogue.html
     sys.path.insert(0, str(ROOT / "scripts"))

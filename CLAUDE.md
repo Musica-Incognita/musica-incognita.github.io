@@ -16,8 +16,8 @@ Mettre ces documents à jour avec le code.
   (page légère : `/*__CSS__*/` devient `/assets/app.css?v=<empreinte>`, `/*__BOOT__*/` la configuration du démarrage
   (langues, base et code, chacun avec `?v=<empreinte>`), `/*__LANGJS__*/` le script de choix de la langue `src/lang.js`),
   `assets/app.css`, `assets/app.js` (copies), `assets/db.js` (`window.MI_DB = {…}`), `assets/i18n/<code>.js` (une
-  langue chacun), `404.html` (depuis
-  `src/404.html`, chemins absolus) et le catalogue `docs/design-system/catalogue.html` (`scripts/catalogue.py`).
+  langue chacun), `404.html` (même
+  gabarit ; `notFound()` dans `app.js`, classe `p404` : en-tête complet, sans la colonne des filtres) et le catalogue `docs/design-system/catalogue.html` (`scripts/catalogue.py`).
   `src/index.html` est le gabarit de toutes les pages : `pages()` dans `build.py` écrit une page par adresse
   (accueil, `/family/<famille>/`, `/subgenre/<sous-genre>/`, `/artist/<artiste>/`, `/ranking/`, `/map/`, `/about/`, `/api/` : environ 4 800)
   avec titre, description et image d'aperçu dans la langue par défaut, l'anglais (marqueurs `__TITLE__`, `__OGTITLE__`, `__DESC__`, `__URL__`,
@@ -105,7 +105,7 @@ ne pas oublier :
   `scripts/icons.py` en tire les icônes (dans `src/static/`) : `assets/logo-32/192/512.png` et `favicon.ico`
   (transparents), `apple-touch-icon.png` à la racine et `assets/icon-maskable-512.png` (fond opaque : iOS affiche sinon une simple
   lettre ; jamais de SVG dans le manifeste, iOS ne le lit pas). Liens et manifeste (`assets/site.webmanifest`) dans
-  `src/index.html` et `src/404.html`.
+  `src/index.html`.
 - Partage : balises Open Graph du gabarit `src/index.html`, remplies par page ; images (1200 x 630) générées par
   `scripts/og.py` (après `build.py`) : `src/static/assets/og.png` (générale) et `og/<famille>.png` (une par famille,
   utilisée par ses sous-genres et ses artistes)

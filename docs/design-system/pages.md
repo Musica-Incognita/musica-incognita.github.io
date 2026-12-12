@@ -136,7 +136,7 @@ La page est servie sur `/api/`, à côté des fichiers JSON (`_site/api/index.ht
 le pied de page (`.foot-nav`).
 
 ## Page introuvable
-- Route interne vers un identifiant absent de la base : message `.empty` « Page introuvable. » et lien de retour à l'accueil.
-- Adresse inexistante sur le serveur : `404.html` de GitHub Pages (source `src/404.html`, écrite dans `_site/` par `build.py`, chemins
-  absolus), avec l'en-tête réduit au titre, un bandeau `.ph` dans la langue choisie (textes de chaque langue inclus par `build.py`), un bouton `.btn.solid` vers l'accueil (textes et bouton
-  centrés) et le même pied de page que le site, collé au bas de l'écran.
+Identifiant absent de la base ou adresse inexistante (`404.html` de GitHub Pages, écrite par `build.py` depuis le même
+gabarit que les autres pages) : `notFound()`, classe `.p404` du `body`. En-tête complet du site (recherche, artiste au
+hasard, classement, carte, paramètres), sans la colonne des filtres ni, sur mobile, son bouton ; bandeau `.ph`, une
+phrase et un bouton `.btn.solid` vers l'accueil, centrés ; pied de page collé au bas de l'écran.

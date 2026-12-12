@@ -56,7 +56,7 @@ class Interface(PageTest):
 
     def test_filet_multicolore_recopie(self):
         # --rainbow est calculé par app.js depuis les couleurs des familles et recopié dans le :root de style.css pour la
-        # page 404 (sans app.js) : les deux doivent rester égaux
+        # l'affichage avant app.js et le catalogue : les deux doivent rester égaux
         p = self.page
         self.open("/")
         css = p.evaluate("fetch([...document.styleSheets].find(s => s.href && s.href.includes('app.css')).href).then(r => r.text())")
@@ -70,7 +70,7 @@ class Interface(PageTest):
                           ("/subgenre/british-invasion/", True), ("/artist/the-beatles/", True)):
             self.open(path + "?lang=fr")
             self.assertEqual(p.locator(".ph").evaluate("e => e.classList.contains('fam')"), fam, path)
-        p.goto(self.base + "/inexistant/")  # page 404, sans app.js
+        self.open("/inexistant/")
         self.assertEqual(p.locator(".ph").evaluate("e => getComputedStyle(e).borderImageSource.startsWith('linear-gradient')"), True)
 
     def test_menu_parametres(self):

@@ -16,7 +16,7 @@ dans [LICENSE](../LICENSE) (code) et [LICENSE-DATA.md](../LICENSE-DATA.md) (cont
 à chaque fois et n'est pas versionné.
 
 ```
-_site/index.html, 404.html       pages (gabarits src/index.html et src/404.html)
+_site/index.html, 404.html       pages (gabarit src/index.html)
 _site/a/, g/, f/, ranking/…      une page par adresse, avec titre, description et image d'aperçu en anglais
 _site/robots.txt                 moteurs de recherche exclus (avec <meta name="robots" content="noindex">)
 _site/assets/app.css, app.js     copies de src/style.css et src/app.js

@@ -52,6 +52,7 @@ Breaking release: old addresses are no longer redirected.
 - Folded lists: never “Show more” for a single item.
 - No rule under the last visible row of a table or album list.
 - Footer rule across the full width.
+- 404 page with the site's full header: search, random artist, ranking, map and settings.
 
 ## 2.5.x (published continuously since 2026-12-10)
 

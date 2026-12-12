@@ -24,7 +24,7 @@ données (`DATA_LANG`) sont fixées en tête de `scripts/build.py`.
 - Phrases entières, jamais assemblées par morceaux : l'ordre des mots et les accords changent d'une langue à l'autre
   (`charts.subtitle`, `filters.banner_countries`…). Les listes
   « a, b et c » / « a, b ou c » passent par `andList()` / `orList()` (`Intl.ListFormat`).
-- Textes fixes des pages (`src/index.html`, `src/404.html`) : `data-i18n="clé"` (contenu), `data-i18n-placeholder`,
+- Textes fixes des pages (`src/index.html`) : `data-i18n="clé"` (contenu), `data-i18n-placeholder`,
   `data-i18n-title`, `data-i18n-aria-label`. `build.py` y écrit les textes de la langue par défaut (page lisible avant
   le JavaScript, aperçus de liens) ; `applyLang()` les retraduit.
 - Une clé absente d'une langue est complétée par la langue par défaut dans son fichier construit ; `check.py` signale
@@ -39,7 +39,6 @@ données (`DATA_LANG`) sont fixées en tête de `scripts/build.py`.
   dernier choix (`localStorage` `mi-lang`), sinon une langue du navigateur, sinon la langue par défaut. Il ne charge
   que ce fichier, en parallèle de la base et du code. Une autre langue est chargée au premier clic sur son bouton.
 - Le sélecteur (`#langsw`, contrôle segmenté du menu « Paramètres ») a un bouton par langue, généré depuis la liste des langues.
-- La page 404 n'a pas de JavaScript du site : `build.py` y inclut ses quelques textes dans chaque langue.
 - Les pages construites (titre, description, image d'aperçu) sont dans la langue par défaut : une adresse sert toutes
   les langues.
 

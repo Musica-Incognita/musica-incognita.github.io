@@ -167,7 +167,7 @@ class Navigation(PageTest):
             with self.subTest(route=route):
                 self.open("/?lang=fr")
                 self.js(f"go('{route}')")
-                expect(self.page.locator("#main .empty")).to_contain_text("Page introuvable")
+                expect(self.h2()).to_have_text("Page introuvable")
                 expect(self.page).to_have_title("Page introuvable - Musica Incognita")
 
     def test_anciens_liens_plus_pris_en_charge(self):
@@ -189,25 +189,48 @@ class Navigation(PageTest):
                 expect(self.page.locator("h2")).to_have_text("Page introuvable")
 
     def test_adresse_inexistante_404(self):
-        r = self.page.goto(self.base + "/artist/inconnu/")
+        p = self.page
+        r = self.open("/artist/inconnu/?country=FR")
         self.assertEqual(r.status, 404)
-        # page 404 dans la langue du navigateur (fr-FR), plus dans les deux langues côte à côte
-        expect(self.page).to_have_title(re.compile("^Page introuvable"))
-        expect(self.page.locator("h2")).to_have_text("Page introuvable")
-        expect(self.page.locator("html")).to_have_attribute("lang", "fr")
+        # page 404 dans la langue du navigateur (fr-FR), sans filtres (ni colonne, ni bandeau « Filtres actifs »)
+        expect(p).to_have_title("Page introuvable - Musica Incognita")
+        expect(self.h2()).to_have_text("Page introuvable")
+        expect(p.locator("html")).to_have_attribute("lang", "fr")
+        expect(p.locator("#side")).to_be_hidden()
+        expect(p.locator("#main .filt")).to_have_count(0)
         # même pied de page que le site, collé au bas de l'écran (page courte)
-        liens = lambda: self.page.locator(".foot-nav a").evaluate_all("l => l.map(a => a.textContent)")
-        self.assertEqual(liens(), ["À propos", "Classement des albums", "Carte", "API", "GitHub"])
-        # bouton « Retour à l'accueil » : un bouton, jamais souligné comme un lien de paragraphe
-        bouton = self.page.locator("a.btn", has_text="accueil")
-        self.assertEqual(bouton.evaluate("e => getComputedStyle(e).textDecorationLine"), "none")
-        bas = self.page.locator(".foot").evaluate("e => e.getBoundingClientRect().bottom + parseFloat(getComputedStyle(e.parentNode).paddingBottom)")
+        self.assertEqual(p.locator(".foot-nav a").evaluate_all("l => l.map(a => a.textContent)"),
+                         ["À propos", "Classement des albums", "Carte", "API", "GitHub"])
+        bas = p.locator(".foot").evaluate("e => e.getBoundingClientRect().bottom + parseFloat(getComputedStyle(e.parentNode).paddingBottom)")
         self.assertAlmostEqual(bas, self.viewport["height"], delta=1)
-        self.page.click('a.btn.solid[href="/"]')
-        self.page.wait_for_selector("#main .w")
+        # bouton « Retour à l'accueil » : un bouton, jamais souligné comme un lien de paragraphe
+        bouton = p.locator("a.btn", has_text="accueil")
+        self.assertEqual(bouton.evaluate("e => getComputedStyle(e).textDecorationLine"), "none")
+        self.open("/inexistant/")
+        self.mark()
+        bouton.click()
+        expect(p.locator("#main .hero")).to_be_visible()
         self.assertEqual(self.path(), "/")
-        expect(self.page.locator("#main .hero")).to_be_visible()
-        self.assertEqual(liens(), ["À propos", "Classement des albums", "Carte", "API", "GitHub"])
+        expect(p.locator("#side")).to_be_visible()  # la colonne des filtres revient, sans rechargement
+        self.assertTrue(self.same_page())
+
+    def test_page_404_avec_l_en_tete_complet(self):
+        # recherche, artiste au hasard, classement, carte et paramètres, comme sur les autres pages
+        p = self.page
+        self.open("/a/the-beatles/")
+        for bouton in ("#brand", "#q", "#rnd", "#rank", "#mapbtn", "#settings"):
+            expect(p.locator("header " + bouton)).to_be_visible()
+        self.choose_lang("en")
+        expect(self.h2()).to_have_text("Page not found")
+        p.fill("#q", "the beatles")
+        p.click('#sugg a[href="/artist/the-beatles/"] >> nth=0')
+        expect(self.h2()).to_have_text("The Beatles")
+        expect(p.locator("#side")).to_be_visible()
+        p.go_back()
+        expect(self.h2()).to_have_text("Page not found")
+        expect(p.locator("#side")).to_be_hidden()
+        p.click("#rank")
+        expect(p).to_have_url(re.compile(r"/ranking/$"))
 
 
 if __name__ == "__main__":

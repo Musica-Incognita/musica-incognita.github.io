@@ -66,7 +66,7 @@ def site_dir(base):
 def static_checks():
     s = (ROOT / "src" / "style.css").read_text(encoding="utf-8")
     js = (ROOT / "src" / "app.js").read_text(encoding="utf-8")
-    pages = "".join((ROOT / "src" / f).read_text(encoding="utf-8") for f in ("index.html", "404.html"))
+    pages = (ROOT / "src" / "index.html").read_text(encoding="utf-8")
     i = s.index(":root{")
     root = s[i:s.index("}", i)]
     toks = set(re.findall(r"(--[a-z0-9-]+):", root))
@@ -90,7 +90,7 @@ def static_checks():
         ("variables utilisées mais non déclarées", sorted(v for v in used - toks if not LOCAL_VARS.match(v))),
         ("valeurs écrites en dur hors :root", hard),
         ("attributs style / .style en JS", re.findall(r'style="', js + pages) + re.findall(r"\.style\.", js)),
-        ("pied de page modifié", [] if FOOTER in js and FOOTER in pages else ["« Made with ♥ and Claude Code » introuvable"]),
+        ("pied de page modifié", [] if FOOTER in js else ["« Made with ♥ and Claude Code » introuvable"]),
     ]
     return report("Contrôles statiques", results)
 
@@ -103,7 +103,7 @@ def i18n_checks():
     import build
     langs = build.ui_languages()
     code = (ROOT / "src" / "app.js").read_text(encoding="utf-8")
-    pages = "".join((ROOT / "src" / f).read_text(encoding="utf-8") for f in ("index.html", "404.html"))
+    pages = (ROOT / "src" / "index.html").read_text(encoding="utf-8")
     # clés : chaînes « section.nom » ; appelées = T('…') et pages ; citées = toute chaîne de ce genre (conditions, listes)
     html_keys = set(re.findall(r'data-i18n(?:-[a-z-]+)?="([\w.]+)"', pages))
     called = set(re.findall(r"\bT\('([a-z]+\.\w+)'", code)) | html_keys
