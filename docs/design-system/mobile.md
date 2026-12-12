@@ -42,7 +42,8 @@ shown in that block.
 - `main` without a rule; full-width content.
 - `h3` in `--t-md`.
 - Artist page: band reduced to the name, centred (breadcrumb hidden); full-width information block against the
-  band, without its “General information” caption (hidden on screen, kept for screen readers).
+  band, without its “General information” caption (hidden on screen, kept for screen readers);
+  “Essential albums” and “Related artists” headings centred.
 - Home page: a single column of cards; key figures closer together (`--s-4`).
 - **Infobox**: no longer floats, full width, above the text.
 - **Tables as cards**: each row becomes a card (`--line` border, `--r-md` radius, `--box` background, `--s-3`

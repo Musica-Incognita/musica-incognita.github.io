@@ -590,6 +590,7 @@ ol.al.plain li::before{content:none}
      (gardée pour les lecteurs d'écran) */
   main>div.w:has(.art-s)>.ph .crumb{display:none}
   main>div.w:has(.art-s)>.ph>:is(h2,.sub-t){text-align:center}
+  .art-s>h3{margin-right:var(--crumb-shift);text-align:center}  /* même marge des deux côtés : centré dans l'écran */
   /* nom plus petit, interligne plus petit : un pixel de plus au-dessus, de moins au-dessous */
   .ph:has(>.sub-t):has(~.pg .art-s){padding-bottom:calc(var(--s-3) - var(--bw))}
   .ph:has(~.pg .art-s)>h2{margin-bottom:calc(var(--s-1) + var(--bw))}

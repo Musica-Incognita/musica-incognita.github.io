@@ -11,6 +11,9 @@ number counts the commits published since that tag (see the site's “Settings�
 - Genre on a second line, under the name: narrower pills, more artists visible. List aligned with its heading.
 - No more “?” icon in a pill when the artist's composition is not verified.
 
+**Mobile**
+- Artist page: “Essential albums” and “Related artists” headings centred.
+
 **Dark mode**
 - Current row of the lists (search, filters, “Listen” menu) clearly visible.
 - Folded list: recomputed when the site's fonts arrive (an artist could be missing although there was room).

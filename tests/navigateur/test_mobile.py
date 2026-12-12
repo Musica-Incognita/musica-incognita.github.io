@@ -74,6 +74,14 @@ class Mobile(PageTest):
                 p.wait_for_timeout(100)
                 self.assertEqual(avant, self.js(visibles))
 
+    def test_titres_de_la_fiche_artiste_centres(self):
+        self.open("/artist/bob-dylan/?lang=fr")
+        centres = self.js("""[...document.querySelectorAll('.art-s > h3')].map(e => { const r = document.createRange(); r.selectNodeContents(e);
+          const b = r.getBoundingClientRect(); return (b.left + b.right) / 2 - innerWidth / 2; })""")
+        self.assertEqual(len(centres), 2)
+        for ecart in centres:
+            self.assertAlmostEqual(ecart, 0, delta=1)
+
     def test_titre_d_un_seul_mot_trop_long(self):
         self.page.set_viewport_size({"width": 320, "height": 800})
         self.open("/artist/seeyouspacecowboy/?lang=fr")
