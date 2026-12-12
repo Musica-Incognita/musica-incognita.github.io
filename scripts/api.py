@@ -68,7 +68,7 @@ def build_api(db, site_url):
         out[ref("artists", a["id"])] = {
             "id": a["id"], "name": a["name"], "url": page(f"artist/{a['id']}"),
             "country": country(a["country"]),
-            "type": a.get("type"), "begin": a.get("begin"),
+            "type": a.get("type"), "begin": a.get("begin"), "end": a.get("end"),
             "composition": COMPOSITION.get(a["comp"], a["comp"]),
             "musicbrainz": a.get("mbid"),
             "subgenres": [{"id": s, "name": sub_name(s), "api": ref("subgenres", s)} for s in a["subs"]],

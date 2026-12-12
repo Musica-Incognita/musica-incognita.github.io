@@ -131861,12 +131861,22 @@ null
 ],
 "plastik": [
 {
-"mbid": "0581ee99-3d54-4ac7-8158-7ad9b53bb216",
-"name": "Günter Klinger",
+"mbid": "e43c79e5-d7ee-4963-900b-22e8f92f4243",
+"name": "Ipang Lazuardi",
 "spans": [
 [
-"",
-null
+"1991",
+"1999"
+]
+]
+},
+{
+"mbid": "55e1c86d-8304-4015-a435-043d3fad29cb",
+"name": "Didit Saad",
+"spans": [
+[
+"1991",
+"1999"
 ]
 ]
 }

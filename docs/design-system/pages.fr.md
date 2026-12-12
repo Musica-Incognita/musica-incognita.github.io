@@ -58,7 +58,7 @@ Capture : [web-subgenre.png](screenshots/web-subgenre.png), [mobile-subgenre.png
 1. Bandeau `.ph` : fil d'Ariane (accueil › famille › sous-genre › artiste ; famille et sous-genre d'où l'on vient, comme
    la couleur), nom, groupes ou membres en solo en sous-titre (`.sub-t`, ligne vide s'il n'y en a pas).
 2. Colonne `.pg-info` à droite, du bandeau au pied de page, collée au bord : infobox des informations générales
-   (Wikipédia, origine, type, composition, actif depuis / naissance, genres, famille). Sur mobile, au-dessus des albums.
+   (Wikipédia, origine, type, composition, naissance ou vie / formé en ou activité, genres, famille). Sur mobile, au-dessus des albums.
 3. « Albums incontournables » : liste numérotée des albums (1 à 5 selon la discographie et les classements ; tous ceux du classement agrégé, jusqu'à 9).
    L'album mis en avant dans le sous-genre d'où l'on vient (`picks`) passe en tête.
    À partir de 5 albums, seuls les 3 premiers sont affichés, suivis du bouton `.all` « Afficher plus (n albums) » /

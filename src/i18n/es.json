@@ -48,17 +48,20 @@
  "api.rule_updates": "Se actualiza con el sitio; un cambio de formato incrementa <code>version</code> en <code>index.json</code>.",
  "api.rules": "Reglas",
  "api.subtitle": "Los datos del sitio en JSON, de solo lectura",
- "artist.active_since": "En activo desde",
+ "artist.active_years": "Actividad",
  "artist.bands": {
   "one": "Grupo: {v}",
   "other": "Grupos: {v}"
  },
  "artist.born": "Nacimiento",
+ "artist.born_died": "Vida",
+ "artist.born_or_formed": "Inicio",
  "artist.essential_albums": {
   "one": "Álbum imprescindible",
   "other": "Álbumes imprescindibles"
  },
  "artist.families": "Familias",
+ "artist.formed": "Formado en",
  "artist.genres": "Géneros",
  "artist.hide_rankings": "Ocultar las clasificaciones del álbum",
  "artist.no_wikipedia": "Sin artículo en Wikipedia",

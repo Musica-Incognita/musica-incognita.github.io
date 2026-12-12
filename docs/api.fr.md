@@ -18,7 +18,7 @@ la page du site. Un changement de format incrémente `version` (`VERSION` dans `
 | `/api/index.json` | `version`, `updated`, `license`, `stats` ; listes des familles, sous-genres, artistes (`id`, `name`, `country`, `api`) et pays |
 | `/api/families/<id>.json` | famille : `name`, sous-genres (`era`, nombre d'artistes) |
 | `/api/subgenres/<id>.json` | sous-genre : `name`, `family`, `era`, `description`, `artists` (avec `album` quand un album est mis en avant pour ce sous-genre) |
-| `/api/artists/<id>.json` | artiste : `country`, `type` (Person, Group… d'après MusicBrainz), `begin`, `composition` (`male`, `female`, `mixed`, `non-binary`, `unknown` = non vérifiée : voir « Composition » dans `data.fr.md`), `musicbrainz` (identifiant), `subgenres`, `albums`, `related` |
+| `/api/artists/<id>.json` | artiste : `country`, `type` (Person, Group… d'après MusicBrainz), `begin` (année de naissance ou de formation), `end` (année de décès ou de séparation ; `null` = pas de fin connue, ce qui ne prouve pas que l'artiste est en activité), `composition` (`male`, `female`, `mixed`, `non-binary`, `unknown` = non vérifiée : voir « Composition » dans `data.fr.md`), `musicbrainz` (identifiant), `subgenres`, `albums`, `related` |
 | `/api/ranking.json` | `charts` (classements : nom, adresse, nombre d'entrées, `sales` pour une liste de ventes) et `albums` (classement agrégé de la page `/ranking/` : `rank`, `charts` = position dans chaque classement) |
 
 Album d'un artiste : `title`, `year` (`null` si inconnue), `kind` (`live`, `compilation`, `EP`, `soundtrack` ou
@@ -30,7 +30,7 @@ Une ressource renommée n'a plus de fichier à son ancien chemin.
 
 Version 4 (site 3.0) : identifiants des familles, sous-genres et classements en anglais ; `url` en `/artist/`,
 `/subgenre/`, `/family/` ; `charts.json` devient `ranking.json` (`lists` → `charts`) ; albums : `fromCharts` → `source`,
-`aggregateRank` → `rank`, `list` → `chart`, `kind` en mots anglais ; plus d'`aliases`.
+`aggregateRank` → `rank`, `list` → `chart`, `kind` en mots anglais ; artistes : `end` ajouté ; plus d'`aliases`.
 
 Exemple :
 

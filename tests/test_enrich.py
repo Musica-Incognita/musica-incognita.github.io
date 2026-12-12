@@ -17,6 +17,20 @@ def http_error(code):
     return urllib.error.HTTPError("https://musicbrainz.org/x", code, "err", {}, io.BytesIO())
 
 
+class Fins(unittest.TestCase):
+    """Étape life : dates de fin."""
+
+    def test_des_plus_anciens_aux_plus_recents(self):
+        mb = {"a": {"mbid": "1", "begin": 1990}, "b": {"mbid": "2", "begin": None}, "c": {"mbid": "3", "begin": 1685}, "d": {"mbid": "3", "begin": 1685}}
+        self.assertEqual(enrich.life_order(mb), ["3", "1", "2"])
+
+    def test_annee_de_fin(self):
+        self.assertEqual(enrich.end_year({"life-span": {"end": "1970-04-10", "ended": True}}), 1970)
+        self.assertIsNone(enrich.end_year({"life-span": {"begin": "1991", "ended": None}}))
+        self.assertIsNone(enrich.end_year({"life-span": {"ended": True}}))
+        self.assertIsNone(enrich.end_year({}))
+
+
 class WikidataParTitre(unittest.TestCase):
     """name_match() : élément Wikidata trouvé par le titre exact de l'article (artistes sans élément par leur MBID)."""
     a = {"name": "Trace", "country": "GB", "albums": [{"y": 1997}]}

@@ -1,7 +1,7 @@
 // la base (assets/db.js, window.MI_DB) est compacte (voir compact() dans scripts/build.py) : on rétablit la structure
 // de data/db.json (objets, identifiants)
 const TYPES = { P: 'Person', G: 'Group', C: 'Choir', O: 'Orchestra', H: 'Character', X: 'Other' };
-const ART_KEYS = ['id', 'name', 'country', 'comp', 'albums', 'subs', 'sim', 'begin', 'type'], ALB_KEYS = ['t', 'y', 'c', 'k', 'ch'];
+const ART_KEYS = ['id', 'name', 'country', 'comp', 'albums', 'subs', 'sim', 'begin', 'end', 'type'], ALB_KEYS = ['t', 'y', 'c', 'k', 'ch'];
 // identifiant d'un artiste tiré de son nom : même calcul que slug() dans scripts/build.py
 const slug = s => s.normalize('NFKD').replace(/[^\x00-\x7f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')
   || 'a-' + [...s].map(c => c.codePointAt(0).toString(16)).join('');
@@ -818,7 +818,7 @@ function artistPage(id) {
     ${wikiRow(a)}
     ${infoRow(T('common.origin'), countryF(a.country), 2, country(a.country))}
     ${infoRow(T('common.composition'), `${compSym(a)} ${compTitle(a)}`, 1, compTitle(a))}
-    ${infoRow(a.type === 'Person' ? T('artist.born') : T('artist.active_since'), a.begin, 1)}
+    ${lifeRow(a)}
     ${infoRow(T('artist.genres'), a.subs.map(sLink).join(', '), 2, a.subs.map(x => S[x].name).join(', '))}
     ${infoRow(fams.length > 1 ? T('artist.families') : T('common.family'), fams.map(x => `<a href="#/family/${x}">${esc(F[x].name)}</a>`).join(', '), 2, fams.map(x => F[x].name).join(', '))}
    </table></div>
@@ -847,6 +847,11 @@ function wikiRow(a) {
 // ligne de l'infobox de la fiche artiste : 6 lignes toujours présentes (pas de type : la composition dit groupe ou personne), de même hauteur pour tous les artistes ; valeur
 // sur n lignes réservées (1 : composition, année ; 2 : Wikipédia, origine, genres, famille), coupée au-delà (texte entier en infobulle) ;
 // valeur absente : mention grise
+// naissance et décès d'une personne, formation et séparation d'un groupe : une seule ligne (nature inconnue : libellé neutre)
+const lifeRow = a => {
+  const [start, span] = a.type === 'Person' ? ['artist.born', 'artist.born_died'] : a.type ? ['artist.formed', 'artist.active_years'] : ['artist.born_or_formed', 'artist.active_years'];
+  return infoRow(T(a.end ? span : start), a.end && a.end !== a.begin ? `${a.begin || '?'} – ${a.end}` : a.begin, 1);
+};
 const infoRow = (label, html, n, title = '', none = T('artist.not_available')) =>
   `<tr class="l${n}"><th>${label}</th><td><div class="v"${title ? ` title="${esc(title)}"` : ''}>${html || `<span class="na">${none}</span>`}</div></td></tr>`;
 

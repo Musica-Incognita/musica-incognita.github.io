@@ -291,7 +291,7 @@ Variantes :
   - Mobile : pleine largeur, collé au filet du bandeau, au-dessus du contenu.
   - Tableau en mise en page fixe (colonnes identiques pour tous) : libellé 40 % (`--label-w`), marges `--s-5` aux bords
     et `--s-2` au milieu.
-- Fiche artiste : 6 lignes toujours présentes (Wikipédia, origine, composition, naissance / actif depuis, genres,
+- Fiche artiste : 6 lignes toujours présentes (Wikipédia, origine, composition, naissance ou vie / formé en ou activité, genres,
   famille ; pas de type : la composition dit groupe ou personne), de même hauteur pour tous les artistes : `tr.l1`
   (composition, année) réserve 1 ligne de texte, `tr.l2` (Wikipédia, origine, genres, famille) 2 lignes (`--v-lines`) ; la valeur (`.v`) est coupée au-delà (texte entier en infobulle) et
   centrée verticalement comme le libellé, sans marge haute ni basse fixe :

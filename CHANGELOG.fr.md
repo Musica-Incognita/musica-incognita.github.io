@@ -16,7 +16,8 @@ Version de rupture : les anciennes adresses ne sont plus redirigées.
 - Anciens liens (`#/…`, alias, `?fem=1`) : plus de redirection.
 - API version 4 : identifiants de classements en anglais, vocabulaire aligné sur le site (`ranking.json`, `source`,
   `rank`), composition en toutes lettres ; liens entre un groupe et ses membres (`band-member`,
-  `same-band`), entre parents (`family`) et entre époux (`spouse`).
+  `same-band`), entre parents (`family`) et entre époux (`spouse`) ;
+  année de décès ou de séparation (`end`).
 
 **Données**
 - Wikidata complète les fiches : articles Wikipédia trouvés aussi par titre, composition déduite du sexe ou genre
@@ -51,6 +52,8 @@ Version de rupture : les anciennes adresses ne sont plus redirigées.
 - Informations générales dans une colonne à droite, du bandeau au pied de page, collante au défilement : 6 lignes
   toujours présentes et de même hauteur pour tous les artistes (Wikipédia, origine, composition, année, genres,
   famille), mention grise quand une information manque.
+- Année de décès ou de séparation à côté de celle de naissance ou de formation, sur la même ligne (« Vie : 1947 – 2016 »,
+  « Activité : 1960 – 1970 ») ; sans fin connue, « Formé en » au lieu d'« Actif depuis ».
 - Ordinateur : la page ne défile plus ; seule la partie albums et artistes proches défile, quand on la déplie.
 - « Album(s) incontournable(s) » : 3 albums affichés à partir de 5, « Afficher plus » pour la suite.
 - Phrase de présentation retirée ; composition en une ligne (« Groupe masculin », « Groupe féminin »).

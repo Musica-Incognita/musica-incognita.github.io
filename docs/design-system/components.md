@@ -289,7 +289,7 @@ Variants:
   - Mobile: full width, against the band's rule, above the content.
   - Table with a fixed layout (identical columns for everyone): label 40% (`--label-w`), `--s-5` margins at the edges
     and `--s-2` in the middle.
-- Artist page: 6 rows always present (Wikipedia, origin, composition, born / active since, genres, family; no type: the
+- Artist page: 6 rows always present (Wikipedia, origin, composition, born or lived / formed in or active, genres, family; no type: the
   composition says whether it is a band or a person), the same height for every artist: `tr.l1`
   (composition, year) reserves 1 line of text, `tr.l2` (Wikipedia, origin, genres, family) 2 lines (`--v-lines`); the value (`.v`) is cut off beyond that (full text in a tooltip) and
   centred vertically like the label, with no fixed top or bottom margin:

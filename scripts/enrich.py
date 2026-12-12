@@ -6,6 +6,7 @@
   mbrg    pour les albums non trouvés : liste complète des release groups MusicBrainz
   mbdisc  taille de la discographie (albums studio) -> nombre d'albums affichés par artiste
   export  écrit data/cache/musicbrainz.json pour build.py
+  life    dates de fin (décès, séparation) des artistes identifiés -> data/cache/life.json (après export)
   members membres des groupes (relations MusicBrainz) -> data/cache/members.json (après export)
   wiki    Wikidata (CC0), par identifiant MusicBrainz : article Wikipédia dans chaque langue du site, pays et date
           (naissance ou création) pour le contrôle croisé -> data/cache/wikidata.json (après export)
@@ -16,7 +17,9 @@ ListenBrainz n'est pas utilisé (il demande un jeton personnel), par choix.
 Une réponse définitive (trouvé, ou 404 : rien) est mise en cache ; un échec réseau (coupure, 503 répétés) ne l'est
 jamais : l'entrée sera redemandée au prochain passage.
 
-Usage : python3 scripts/enrich.py [--retry-empty] [étape ...]   (sans étape : toutes)
+Usage : python3 scripts/enrich.py [--retry-empty] [--refresh-life] [étape ...]   (sans étape : toutes)
+  --refresh-life  redemande les dates de fin des artistes qui n'en avaient pas (décès, séparations depuis le dernier
+                  passage) ; à lancer avec l'étape life
   --retry-empty  redemande les recherches et discographies vides du cache (anciens échecs réseau possibles)
 """
 import json, os, sys, time, re, urllib.request, urllib.parse, urllib.error
@@ -443,6 +446,48 @@ def stage_mbdisc(artists):
     print()
 
 
+def life_order(mb):
+    """Identifiants MusicBrainz à interroger pour la date de fin, des débuts les plus anciens (les plus susceptibles d'avoir
+    une fin) aux plus récents, puis sans date de début."""
+    return list(dict.fromkeys(m["mbid"] for m in sorted(mb.values(), key=lambda m: m.get("begin") or 9999) if m.get("mbid")))
+
+
+def end_year(r):
+    """Année de fin (décès ou séparation) d'un artiste de l'API MusicBrainz, None s'il n'est pas marqué terminé ou sans date."""
+    life = r.get("life-span") or {}
+    y = (life.get("end") or "")[:4]
+    return int(y) if life.get("ended") and y.isdigit() else None
+
+
+def stage_life(artists):
+    """Année de fin des artistes identifiés : data/cache/life.json, {mbid: année, ou null : pas de fin connue (en activité,
+    ou inconnue de MusicBrainz)}. Les null ne sont redemandés qu'avec --refresh-life. 100 artistes par requête ; un
+    identifiant absent de la réponse (fiche fusionnée) est lu seul."""
+    path = ROOT / "data" / "cache" / "life.json"
+    life = build.load_json(path, {})
+    mb = json.loads((ROOT / "data" / "cache" / "musicbrainz.json").read_text(encoding="utf-8"))  # écrit par export
+    mb = {k: m for k, m in mb.items() if k in artists}
+    order = life_order(mb)
+    life = {m: life[m] for m in order if m in life}
+    todo = [m for m in order if m not in life]
+    print(f"[life] {len(todo)} artistes à demander")
+    missed = 0
+    for i in range(0, len(todo), 100):
+        part = todo[i:i + 100]
+        try:
+            d = get("https://musicbrainz.org/ws/2/artist?" + urllib.parse.urlencode({"query": f"arid:({' OR '.join(part)})", "fmt": "json", "limit": 100}))
+            found = {r["id"]: r for r in (d or {}).get("artists", [])}
+            for m in part:
+                r = found.get(m) or get(f"https://musicbrainz.org/ws/2/artist/{m}?fmt=json")
+                life[m] = end_year(r or {})
+        except NetworkError:
+            missed += len(part)
+            continue  # redemandés au prochain passage
+        write(path, json.dumps({m: life[m] for m in sorted(life)}, indent=0))
+        print(f"  {min(i + 100, len(todo))}/{len(todo)} : {sum(y is not None for y in life.values())} dates de fin (réessais : {_stats['retry']})", end="\r", flush=True)
+    print(f"\n  échecs réseau : {missed} artistes à redemander (relancer l'étape)" if missed else "")
+
+
 def stage_members(artists):
     """Membres des groupes identifiés (relation « member of band » de MusicBrainz), membres passés compris : pour relier un
     groupe à la carrière solo de ses membres. Cache data/cache/raw/mb_members.json : {mbid du groupe: [membre]}, [] =
@@ -762,7 +807,7 @@ def stage_family(artists):
     print(f"[family] {len(pairs)} liens de parenté, {len({i for p in pairs for i in p[:2]})} artistes")
 
 
-STAGES = {"mb": stage_mb, "mbrg": stage_mbrg, "export": stage_export, "mbdisc": stage_mbdisc, "members": stage_members, "wiki": stage_wiki, "family": stage_family}
+STAGES = {"mb": stage_mb, "mbrg": stage_mbrg, "export": stage_export, "mbdisc": stage_mbdisc, "life": stage_life, "members": stage_members, "wiki": stage_wiki, "family": stage_family}
 
 def retry_empty():
     """Retire du cache les recherches et listes de release groups vides : elles seront redemandées."""
@@ -780,6 +825,10 @@ if __name__ == "__main__":
     if "--retry-empty" in args:
         args.remove("--retry-empty")
         retry_empty()
+    if "--refresh-life" in args:
+        args.remove("--refresh-life")
+        p = ROOT / "data" / "cache" / "life.json"
+        write(p, json.dumps({m: y for m, y in build.load_json(p, {}).items() if y is not None}, indent=0))
     arts = load_artists()
     stages = args or list(STAGES)
     unknown = [s for s in stages if s not in STAGES]

@@ -53,7 +53,7 @@ reference) and in French (`X.fr.md`), this file and the skills included (see “
   label, address, expected size, `weight` at 0.5 for a genre or national list; the best-sellers list
   counts as a normal ranking, the user's choice). Credit corrections: `data/chart-fixes.json`.
 - `scripts/enrich.py`: MusicBrainz (slow: rate limit, many 503s; `MB_GAP`, `MB_SCOPE`). Stages:
-  `mb mbrg export mbdisc members wiki family` (`members`: band members, MusicBrainz relationships, one request per band; `family`: family links, Wikidata, after `wiki`; `wiki`: the artists' Wikipedia articles through Wikidata, after `export`,
+  `mb mbrg export mbdisc life members wiki family` (`life`: year of death or split, `data/cache/life.json`; `members`: band members, MusicBrainz relationships, one request per band; `family`: family links, Wikidata, after `wiki`; `wiki`: the artists' Wikipedia articles through Wikidata, after `export`,
   SPARQL requests by POST; `data/cache/wikidata.json`, then, for artists with no item linked by their MBID,
   search by exact article title: `data/cache/wikidata-names.json`; served by language in `assets/i18n/<code>.js`;
   Wikidata's sex or gender fills in an empty composition: `wiki_composition()` in `build.py`). A network failure raises `NetworkError` and is never cached (only an answer or a

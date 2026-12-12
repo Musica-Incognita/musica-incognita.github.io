@@ -16,7 +16,8 @@ Breaking release: old addresses are no longer redirected.
 - Old links (`#/…`, aliases, `?fem=1`): no more redirects.
 - API version 4: ranking ids in English, vocabulary aligned with the site (`ranking.json`, `source`, `rank`),
   composition in words; links between a band and its members (`band-member`, `same-band`),
-  between relatives (`family`) and between spouses (`spouse`).
+  between relatives (`family`) and between spouses (`spouse`);
+  year of death or split (`end`).
 
 **Data**
 - Wikidata fills in artist pages: Wikipedia articles also found by title, composition taken from sex or gender when
@@ -51,6 +52,8 @@ Breaking release: old addresses are no longer redirected.
 - General information in a right-hand column, from the banner to the footer, sticky on scroll: 6 rows always
   present and the same height for every artist (Wikipedia, origin, composition, year, genres, family), grey note when
   something is missing.
+- Year of death or split next to the year of birth or formation, on the same row (“Lived: 1947 – 2016”, “Active: 1960 – 1970”); without
+  a known end, “Formed in” instead of “Active since”.
 - Desktop: the page no longer scrolls; only the albums and related artists part scrolls, when unfolded.
 - “Essential album(s)”: 3 albums shown from 5 up, “Show more” for the rest.
 - Introduction sentence removed; composition on one line (“Male band”, “Female band”).

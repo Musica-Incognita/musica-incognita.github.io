@@ -19,6 +19,16 @@ class Langues(PageTest):
         expect(p.locator("#rank")).to_contain_text("Album ranking")
         self.assertEqual([re.search(r"i18n/(\w+)\.js", u).group(1) for u in vus], ["fr", "en"])
 
+    def test_dates_de_debut_et_de_fin(self):
+        # une seule ligne : naissance (– décès) d'une personne, formation ou période d'activité d'un groupe
+        for lang, mort, vivant, fini, actif in (("fr", "Vie", "Naissance", "Activité", "Formé en"),
+                                                ("en", "Lived", "Born", "Active", "Formed in"),
+                                                ("es", "Vida", "Nacimiento", "Actividad", "Formado en")):
+            for artiste, libelle, valeur in (("david-bowie", mort, "1947 – 2016"), ("bjork", vivant, "1965"),
+                                             ("the-beatles", fini, "1960 – 1970"), ("radiohead", actif, "1991")):
+                self.open(f"/artist/{artiste}/?lang={lang}")
+                expect(self.page.locator(".infobox tr").nth(3)).to_have_text(libelle + valeur)
+
     def test_un_bouton_par_langue(self):
         p = self.page
         self.open("/")

@@ -145,11 +145,13 @@
  },
  "bob-marley-the-wailers": {
   "family": ["ziggy-marley", "stephen-marley", "damian-marley"],
-  "note": "Bob Marley, père des trois (fiche de groupe : absent de Wikidata comme parent)"
+  "end": 1981,
+  "note": "Bob Marley, père des trois (fiche de groupe : absent de Wikidata comme parent) ; fin confirmée : Legend (1984) est une compilation"
  },
  "bob-wills-and-his-texas-playboys": {
   "q": "Q888326",
-  "note": "article du meneur, Bob Wills : le groupe n'en a pas"
+  "end": 1965,
+  "note": "article du meneur, Bob Wills : le groupe n'en a pas ; fin confirmée : Anthology (1991) est une compilation"
  },
  "boban-markovic-orkestar": {
   "q": "Q772645",
@@ -326,6 +328,10 @@
   "members": ["cho-dong-ik"],
   "note": "membre d'après Wikidata, absent de MusicBrainz"
  },
+ "ernest-hood": {
+  "end": 1991,
+  "note": "décès : d'après Wikidata, absent de MusicBrainz"
+ },
  "fairport-convention": {
   "not_members": ["dan-ar-braz"],
   "note": "Dan Ar Braz (1976) : passage court, aucun album enregistré comme membre du groupe"
@@ -357,6 +363,10 @@
  "five-fingers": {
   "q": "Q12590826",
   "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "flatt-scruggs": {
+  "end": 1969,
+  "note": "séparation : d'après Wikidata, absente de MusicBrainz"
  },
  "fleet-foxes": {
   "members": ["father-john-misty"],
@@ -488,6 +498,10 @@
  "idris-ackamoor-the-pyramids": {
   "q": "Q5989578",
   "note": "article du meneur, Idris Ackamoor : le groupe n'en a pas"
+ },
+ "ike-tina-turner": {
+  "end": 1976,
+  "note": "fin confirmée : Proud Mary (1991) est une compilation"
  },
  "inu": {
   "q": "Q140043472",
@@ -678,6 +692,10 @@
   "q": "Q271036",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
  },
+ "maddox-brothers-and-rose": {
+  "end": 1956,
+  "note": "fin confirmée : le disque de 1961 réunit des titres de 1946-1951"
+ },
  "magma-kr": {
   "q": "Q12594493",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
@@ -813,6 +831,10 @@
   "q": "Q64729746",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
  },
+ "oslan-husein": {
+  "end": 1972,
+  "note": "décès : d'après Wikidata, absent de MusicBrainz"
+ },
  "ozric-tentacles": {
   "not_members": ["steve-hillage"],
   "note": "Steve Hillage (2004) : invité"
@@ -873,8 +895,8 @@
   "note": "John Lennon et Yoko Ono seulement ; les autres (Clapton et Starr en 1969-1970, Moon, Sean Lennon) : musiciens d'un disque ou d'un concert. Album : celui de John Lennon, pas celui de Yoko Ono, de même titre et du même jour"
  },
  "plastik": {
-  "wiki": {"id": "Plastik"},
-  "note": "article sans élément Wikidata"
+  "mbid": "bc7d02ef-ff43-45d1-8750-93211ae220cc",
+  "note": "groupe indonésien, confondu avec un groupe autrichien des années 1980"
  },
  "poet-and-the-village-chief": {
   "q": "Q12603979",
@@ -1048,6 +1070,10 @@
   "not_members": ["glen-campbell"],
   "note": "Glen Campbell (1964-1965) : remplaçant sur scène et musicien de studio, pas membre durable"
  },
+ "the-beatles": {
+  "end": 1970,
+  "note": "fin confirmée : 1 (2000) est une compilation"
+ },
  "the-brandals": {
   "wiki": {"id": "The Brandals"},
   "note": "article sans élément Wikidata"
@@ -1075,6 +1101,10 @@
  "the-klezmatics": {
   "members": ["david-krakauer"],
   "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "the-modern-lovers": {
+  "end": 1974,
+  "note": "fin confirmée : l'album de 1976 a été enregistré avant la séparation"
  },
  "the-pogues": {
   "not_members": ["joe-strummer"],

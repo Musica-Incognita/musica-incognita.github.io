@@ -58,7 +58,7 @@ Screenshot: [web-subgenre.png](screenshots/web-subgenre.png), [mobile-subgenre.p
 1. `.ph` band: breadcrumb (home › family › subgenre › artist; the family and subgenre the visitor comes from, like the
    colour), name, bands or solo members as a subtitle (`.sub-t`, empty line if there are none).
 2. `.pg-info` column on the right, from the band to the footer, against the edge: general information infobox
-   (Wikipedia, origin, type, composition, active since / born, genres, family). On mobile, above the albums.
+   (Wikipedia, origin, type, composition, born or lived / formed in or active, genres, family). On mobile, above the albums.
 3. “Essential albums”: numbered list of albums (1 to 5 depending on the discography and the rankings; all those in the aggregate ranking, up to 9).
    The album highlighted in the subgenre the visitor comes from (`picks`) moves to the top.
    From 5 albums upwards, only the first 3 are shown, followed by the `.all` button “Show more (n albums)” /

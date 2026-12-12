@@ -510,6 +510,31 @@ class Proches(unittest.TestCase):
             self.assertEqual(w, ["proche inconnu « Inconnu » pour Asia"])
 
 
+class Fin(unittest.TestCase):
+    """life_end() : année de décès ou de séparation."""
+
+    def end(self, o={}, year=1970, **a):
+        w = []
+        a = {"name": "X", "mbid": "x", "type": "Group", "begin": 1960, "albums": [], **a}
+        return build.life_end(a, {"x": year}, o, w.append), len(w)
+
+    def test_fin_connue_ou_non(self):
+        self.assertEqual(self.end(), (1970, 0))
+        self.assertEqual(self.end(year=None), (None, 0))
+        self.assertEqual(self.end(mbid=None), (None, 0))
+
+    def test_incoherences(self):
+        self.assertEqual(self.end(begin=1980), (None, 1))  # fin avant le début : ignorée
+        tard = [{"t": "A", "y": 1997}]
+        self.assertEqual(self.end(albums=tard), (1970, 1))
+        self.assertEqual(self.end(albums=[{**tard[0], "k": "compil"}]), (1970, 0))
+        self.assertEqual(self.end(albums=tard, type="Person"), (1970, 0))  # album posthume
+
+    def test_correction(self):
+        self.assertEqual(self.end({"end": 1971}, albums=[{"t": "A", "y": 1997}]), (1971, 0))
+        self.assertEqual(self.end({"end": None}), (None, 0))
+
+
 class FusionMusicBrainz(unittest.TestCase):
     """merge_mb() : données MusicBrainz ajoutées à un artiste des seeds."""
 

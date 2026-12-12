@@ -300,6 +300,25 @@ def wiki_composition(a, e, warn):
     return a["comp"] or k
 
 
+def life_end(a, life, o, warn):
+    """Année de fin (décès ou séparation) de l'artiste, None si elle n'est pas connue : « end » dans overrides.json (o ;
+    null : aucune), sinon celle de MusicBrainz (life : data/cache/life.json, par MBID). Fin avant le début : ignorée.
+    Album studio d'un groupe sorti plus d'un an après sa fin : signalé (homonyme, ou compilation non marquée), sauf si « end » confirme
+    l'année. Pour une personne, un album posthume est courant : rien n'est signalé."""
+    if "end" in o:
+        return o["end"]
+    end = life.get(a.get("mbid"))
+    if end is None:
+        return None
+    if end < a.get("begin", end):
+        warn(f"fin en {end} avant le début en {a['begin']} pour « {a['name']} » (ignorée)")
+        return None
+    last = max((x["y"] for x in a["albums"] if x.get("y") and not x.get("k")), default=end)
+    if a.get("type") != "Person" and last > end + 1:
+        warn(f"« {a['name']} » terminé en {end}, mais un album est de {last} (à vérifier : « end » dans overrides.json)")
+    return end
+
+
 GROUP_TYPES = {"Group", "Orchestra", "Choir"}  # types MusicBrainz compatibles avec « [groupe] »
 
 
@@ -926,7 +945,7 @@ def write_site(payload, db):
 
 
 # champs d'un artiste et d'un album dans la base compacte, dans cet ordre (unpack() dans src/app.js : mêmes listes)
-ART_KEYS = ("id", "name", "country", "comp", "albums", "subs", "sim", "begin", "type")
+ART_KEYS = ("id", "name", "country", "comp", "albums", "subs", "sim", "begin", "end", "type")
 ALB_KEYS = ("t", "y", "c", "k", "ch")
 TYPE_CODE = {"Person": "P", "Group": "G", "Choir": "C", "Orchestra": "O", "Character": "H", "Other": "X"}  # unpack() : TYPES
 
@@ -1061,6 +1080,7 @@ def main():
     disc = load_json(CACHE / "raw" / "mb_disc.json", {})  # nombre d'albums studio par MBID (enrich.py mbdisc)
     ov = load_json(OVERRIDES, {})
     year_checks = load_json(ROOT / "data" / "year-checks.json", {})  # écarts d'année déjà examinés
+    life = load_json(CACHE / "life.json", {})  # année de fin par MBID (enrich.py life)
     wikidata = load_json(CACHE / "wikidata.json", {})  # éléments Wikidata par MBID (enrich.py wiki)
     site_langs = ui_languages()
     wikinames = load_json(CACHE / "wikidata-names.json", {})  # par titre d'article, artistes sans élément par MBID
@@ -1091,6 +1111,8 @@ def main():
     # badges des classements : posés par aggregate_charts() à partir de data/cache/charts.json (scripts/charts.py)
     charts = aggregate_charts(artists)
     single_warnings(artists, mb, warn)
+    for a in artists.values():  # après les classements : leurs albums servent au contrôle
+        a["end"] = life_end(a, life, ov.get(a["id"], {}), warn)
     trim_albums(artists, subgenres, charts, MAX_ALBUMS)
 
     # --- Similarités ----------------------------------------------------------------
@@ -1130,7 +1152,7 @@ def main():
     out_artists = []
     for a in sorted(artists.values(), key=lambda a: a["order"]):
         d = {k: a[k] for k in ("id", "name", "country", "comp", "albums", "subs", "sim")}
-        for k in ("begin", "type", "mbid", "wiki"):
+        for k in ("begin", "end", "type", "mbid", "wiki"):
             if a.get(k) is not None: d[k] = a[k]
         out_artists.append(d)
     used = sorted({a["country"] for a in artists.values()})

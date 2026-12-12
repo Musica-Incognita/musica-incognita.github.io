@@ -46,6 +46,7 @@ class Api(unittest.TestCase):
         a = self.files["artists/the-beatles.json"]
         self.assertEqual(a["url"], "https://example.org/artist/the-beatles/")
         self.assertIn(a["composition"], api.COMPOSITION.values())
+        self.assertEqual((a["begin"], a["end"]), (1960, 1970))
         ranked = [x for x in a["albums"] if x["rank"]]
         self.assertTrue(ranked and all(c.get("chart") and c.get("position") for x in ranked for c in x["charts"]))
         self.assertTrue(all(x["source"] in ("editorial", "charts") for x in a["albums"]))
