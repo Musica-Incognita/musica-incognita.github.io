@@ -99,6 +99,19 @@ class ArtistesProches(unittest.TestCase):
         self.assertEqual(build.pick_related({"subs": ["black-metal", "dub"]}, ranked, {**arts, "th3": {"subs": ["dub"]}}), dix + ["th3"])
 
 
+    def test_groupe_et_membres(self):
+        # John et Paul ont une fiche, pas Stuart : le groupe et chacun d'eux, et eux deux ; groupe sans fiche ignoré
+        arts = {i: {"id": i, "mbid": i[0]} for i in ("beatles", "john", "paul")}
+        people = [{"mbid": m} for m in ("j", "p", "stuart")]
+        self.assertEqual(build.band_links(arts, {"beatles": people, "quarrymen": people}),
+                         {("beatles", "john"): "g", ("beatles", "paul"): "g", ("john", "paul"): "m"})
+        # musicien de tournée écarté à la main : ni lien avec le groupe, ni avec ses membres
+        self.assertEqual(build.band_links(arts, {"beatles": people}, {"beatles": {"not_members": ["paul"]}}),
+                         {("beatles", "john"): "g"})
+        # plus de dix membres : tous gardés, même au-delà de RELATED, et trois autres proches
+        ranked = [f"m{i}" for i in range(16)]
+        self.assertEqual(build.pick_related({"subs": []}, ranked, {}, band=11), ranked[:14])
+
     def test_distance_d_epoque_et_de_pays(self):
         f = lambda cc, *ys: {"country": cc, "albums": [{"y": y} for y in ys]}
         slowdive = f("GB", 1991, 1993)

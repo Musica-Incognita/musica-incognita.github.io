@@ -50,7 +50,7 @@ Mettre ces documents à jour avec le code.
   libellé, adresse, taille attendue, `weight` à 0,5 si liste de genre ou nationale ; la liste des meilleures ventes
   compte comme un classement normal, par choix de l'utilisateur). Corrections des crédits : `data/chart-fixes.json`.
 - `scripts/enrich.py` : MusicBrainz (lent : limite de débit, beaucoup de 503 ; `MB_GAP`, `MB_SCOPE`). Étapes :
-  `mb mbrg export mbdisc wiki` (`wiki` : articles Wikipédia des artistes par Wikidata, après `export`,
+  `mb mbrg export mbdisc members wiki` (`members` : membres des groupes, relations MusicBrainz, une requête par groupe ; `wiki` : articles Wikipédia des artistes par Wikidata, après `export`,
   requêtes SPARQL en POST ; `data/cache/wikidata.json`, puis, pour les artistes sans élément relié par leur MBID,
   recherche par titre exact d'article : `data/cache/wikidata-names.json` ; servis par langue dans `assets/i18n/<code>.js` ;
   le sexe ou genre Wikidata complète une composition vide : `wiki_composition()` dans `build.py`). Un échec réseau lève `NetworkError` et n'est jamais mis en cache (seuls une réponse ou un

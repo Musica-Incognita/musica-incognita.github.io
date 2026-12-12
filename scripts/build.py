@@ -1005,10 +1005,28 @@ def distance(a, b):
     return (gap + (OTHER_COUNTRY if a["country"] != b["country"] else 0)) // ERA_STEP
 
 
-def pick_related(a, ranked, artists):
-    """Artistes proches gardés, parmi tous ses voisins rangés du plus proche au moins proche : les RELATED premiers, puis de
-    quoi avoir RELATED_SCENE artistes de chacun de ses sous-genres (Ulver : black metal, mais aussi trip-hop)."""
-    kept = ranked[:RELATED]
+def band_links(artists, members, overrides={}):
+    """Artistes liés par un groupe : {paire triée: code}, « g » pour un groupe et un de ses membres qui a sa fiche, « m » pour
+    deux membres d'un même groupe (members : data/cache/members.json, rapproché par identifiant MusicBrainz).
+    « not_members » dans overrides.json : fiches à ne pas compter (musicien d'une tournée, sans album avec le groupe)."""
+    bymbid = {a["mbid"]: a["id"] for a in artists.values() if a.get("mbid")}
+    pairs = {}
+    for g, people in members.items():
+        if g not in artists: continue
+        ids = [i for i in dict.fromkeys(bymbid[p["mbid"]] for p in people if p["mbid"] in bymbid)
+               if i != g and i not in overrides.get(g, {}).get("not_members", [])]
+        for i, x in enumerate(ids):
+            pairs[tuple(sorted((g, x)))] = "g"
+            for y in ids[i + 1:]:
+                pairs.setdefault(tuple(sorted((x, y))), "m")
+    return pairs
+
+
+def pick_related(a, ranked, artists, band=0):
+    """Artistes proches gardés, parmi tous ses voisins rangés du plus proche au moins proche : les RELATED premiers (ou
+    les « band » premiers, son groupe et les membres de celui-ci, et RELATED_SCENE autres), puis de quoi avoir RELATED_SCENE artistes de
+    chacun de ses sous-genres (Ulver : black metal, mais aussi trip-hop)."""
+    kept = ranked[:max(RELATED, band + RELATED_SCENE if band else 0)]
     for s in a["subs"]:
         scene = [b for b in ranked if s in artists[b]["subs"]]
         missing = RELATED_SCENE - sum(b in kept for b in scene)
@@ -1054,6 +1072,7 @@ def main():
 
     # badges des classements : posés par aggregate_charts() à partir de data/cache/charts.json (scripts/charts.py)
     charts = aggregate_charts(artists)
+    single_warnings(artists, mb, warn)
     trim_albums(artists, subgenres, charts, MAX_ALBUMS)
 
     # --- Similarités ----------------------------------------------------------------
@@ -1068,11 +1087,12 @@ def main():
     for a in artists.values():
         for b in seed_links(a, byname, warn):
             link(a["id"], b, 5, "e")
+    for (x, y), why in band_links(artists, load_json(CACHE / "members.json", {}), ov).items():
+        link(x, y, 0, why)
     for s in subgenres:
         ids = s["artists"]
         for i, x in enumerate(ids):
             for y in ids[i + 1:]:
-    single_warnings(artists, mb, warn)
                 link(x, y, 1, "s")
 
     def order(aid):
@@ -1080,9 +1100,11 @@ def main():
 
     for a in artists.values():
         nb = edges[a["id"]]
-        # liens éditoriaux d'abord, puis la scène : sous-genres communs, époque et pays, ordre des seeds
-        ranked = sorted(nb, key=lambda b: (-nb[b], distance(a, artists[b]), order(b)))
-        a["sim"] = [[b, "".join(sorted(reasons[a["id"]][b]))] for b in pick_related(a, ranked, artists)]
+        why = reasons[a["id"]]
+        # son groupe (ou ses membres, pour un groupe), les autres membres de son groupe, puis liens éditoriaux et scène :
+        # sous-genres communs, époque et pays, ordre des seeds
+        ranked = sorted(nb, key=lambda b: ("g" not in why[b], "m" not in why[b], -nb[b], distance(a, artists[b]), order(b)))
+        a["sim"] = [[b, "".join(sorted(why[b]))] for b in pick_related(a, ranked, artists, sum(bool(w & {"g", "m"}) for w in why.values()))]
 
     # --- Sortie -------------------------------------------------------------------
     out_artists = []

@@ -24,6 +24,9 @@ King Diamond | DK | m | Abigail (1987); Them (1988)
 Barón Rojo | ES | m | Volumen brutal (1982)
 Obús | ES | m | Prepárate (1981)
 Kraken (CO) | CO | m | Kraken (1987)
+Bruce Dickinson | GB | m | The Chemical Wedding (1998); Accident of Birth (1997); Tattooed Millionaire (1990); Tyranny of Souls (2005)
+Blaze Bayley | GB | m | Silicon Messiah (2000); Promise and Terror (2010)
+Tony Iommi | GB | m | Iommi (2000); Fused (2005)
 
 ## Heavy metal épique & speed metal | epic-heavy-metal-speed-metal | 1982-1990 | Le heavy metal américain et allemand des années 80 : épopées, falsettos, tempos speed et culte underground.
 @Mercyful Fate
@@ -50,6 +53,11 @@ W.A.S.P. | US | m | W.A.S.P. (1984)
 Cinderella | US | m | Night Songs (1986)
 Poison | US | m | Look What the Cat Dragged In (1986)
 Skid Row | US | m | Skid Row (1989)
+David Lee Roth | US | m | Eat 'Em and Smile (1986); Skyscraper (1988)
+Vince Neil | US | m | Exposed (1993); Carved in Stone (1995)
+Lita Ford | US | f | Lita (1988); Dancin' on the Edge (1984); Out for Blood (1983)
+Sebastian Bach | CA | m | Angel Down (2007); Kicking & Screaming (2011)
+Tom Keifer | US | m | The Way Life Goes (2013)
 
 ## Power metal | power-metal | 1985-2005 | Mélodies épiques, chant haut perché, doubles pédales et fantasy.
 Helloween | DE | m | Keeper of the Seven Keys: Part II (1988); Keeper of the Seven Keys: Part I (1987); Walls of Jericho (1985)
@@ -68,6 +76,8 @@ Edguy | DE | m | Theater of Salvation (1999)
 Kamelot | US | m | The Black Halo (2005)
 Battle Beast | FI | fx | Unholy Savior (2015)
 Powerwolf | DE | m | Blessed & Possessed (2015)
+Michael Kiske | DE | m | Instant Clarity (1996); Kiske (2006)
+Timo Tolkki | FI | m | Hymn to Life (2002); Classical Variations and Themes (1994)
 
 ## Shred & metal néo-classique | shred-neoclassical-metal | 1984-2020 | Les virtuoses de la guitare électrique : arpèges balayés, gammes classiques jouées à toute vitesse, rock instrumental et guitar heroes.
 Yngwie Malmsteen | SE | | Rising Force (1984); Trilogy (1986); Odyssey (1988) > Rainbow, Deep Purple
@@ -75,6 +85,12 @@ Joe Satriani | US | | Surfing with the Alien (1987); Flying in a Blue Dream (198
 Steve Vai | US | | Passion and Warfare (1990); Flex-Able (1984); Sex & Religion (1993) > Frank Zappa, Joe Satriani, Van Halen
 Jason Becker | US | | Perpetual Burn (1988); Perspective (1996) > Yngwie Malmsteen, Megadeth
 Orianthi | AU | f | Believe (2009); Heaven in This Hell (2013); O (2020) > Michael Jackson, Steve Vai
+Buckethead | US | m | Colma (1998); Electric Tears (2002); Monsters and Robots (1999)
+John Petrucci | US | m | Suspended Animation (2005); Terminal Velocity (2020)
+Marty Friedman | US | m | Dragon's Kiss (1988); Scenes (1992)
+John 5 | US | m | Vertigo (2004); Songs for Sanity (2005)
+Wolf Hoffmann | DE | m | Classical (1997); Headbangers Symphony (2016)
+Kiko Loureiro | BR | m | No Gravity (2005); Universo Inverso (2006)
 
 ## Thrash metal | thrash-metal | 1983-1991 | Vitesse, riffs palm-muted, Bay Area et Ruhr.
 Metallica | US | m | Master of Puppets (1986); Ride the Lightning (1984); Metallica (1991)
@@ -94,6 +110,7 @@ Pantera | US | m | * groupe
 Power Trip | US | m | Nightmare Logic (2017) [groupe]
 Voivod | CA | m | * groupe
 Nervosa | BR | f | Agony (2016); Perpetual Chaos (2021)
+Kerry King | US | m | From Hell I Rise (2024)
 
 ## Crossover thrash | crossover-thrash | 1984-1990 | Le thrash rencontre le hardcore punk : morceaux courts, skate, mosh et humour.
 @Municipal Waste
@@ -436,6 +453,8 @@ A Perfect Circle | US | fx | Mer de Noms (2000) > Tool, Nine Inch Nails, Marilyn
 Volbeat | DK | m | Guitar Gangsters & Cadillac Blood (2008); Beyond Hell/Above Heaven (2010)
 Scars on Broadway | US | m | Scars on Broadway (2008) [groupe] > System of a Down
 Tomahawk | US | m | Tomahawk (2001); Mit Gas (2003) [groupe] > Faith No More, The Jesus Lizard, Helmet, Melvins, Fantômas
+Serj Tankian | US | m | Elect the Dead (2007); Imperfect Harmonies (2010); Harakiri (2012)
+Tom Morello | US | m | The Atlas Underground (2018)
 
 ## Nu metal & rap metal | nu-metal-rap-metal | 1994-2003 | Riffs downtuned, groove hip-hop, MTV.
 Korn | US | m | Korn (1994); Follow the Leader (1998); Issues (1999)
@@ -460,6 +479,8 @@ Infected Rain | MD | fx | Endorphin (2019); Ecdysis (2022)
 Maximum the Hormone | JP | fx | Buiikikaesu (2007); Yoshū Fukushū (2013); Rokkinpo Goroshi (2005) > System of a Down
 One Day as a Lion | US | m | One Day as a Lion (2008, EP) [groupe] > Rage Against the Machine
 Prophets of Rage | US | m | Prophets of Rage (2017) [groupe] > Rage Against the Machine, Public Enemy, Cypress Hill, Audioslave
+Mike Shinoda | US | m | Post Traumatic (2018)
+Brian Welch | US | m | Save Me from Myself (2008)
 
 ## Metal industriel | industrial-metal | 1988-2000 | Machines, samples et guitares : NIN, Ministry, Rammstein.
 Nine Inch Nails | US | m | The Downward Spiral (1994); Pretty Hate Machine (1989); The Fragile (1999)
@@ -475,6 +496,7 @@ Life of Agony | US | fx | * groupe
 Strapping Young Lad | CA | m | * groupe
 White Zombie | US | fx | * groupe
 Poppy | US | f | I Disagree (2020); Negative Spaces (2024)
+Rob Zombie | US | m | Hellbilly Deluxe (1998); The Sinister Urge (2001); Educated Horses (2006)
 
 ## Neue Deutsche Härte | neue-deutsche-harte | 1995-2010 | Riffs martiaux, synthés industriels et chant grave en allemand, dans le sillage de Rammstein.
 @Rammstein
@@ -501,6 +523,10 @@ Seven Spires | US | fx | Emerald Seas (2020)
 Apocalyptica | FI | m | Plays Metallica by Four Cellos (1996); Cult (2000); Worlds Collide (2007) [groupe] > Metallica, Nightwish
 Delain | NL | fx | Lucidity (2006)
 After Forever | NL | fx | Invisible Circles (2004)
+Tarja | FI | f | My Winter Storm (2007); What Lies Beneath (2010); Colours in the Dark (2013)
+Anette Olzon | SE | f | Shine (2014); Strong (2021)
+Tuomas Holopainen | FI | m | Music Inspired by the Life and Times of Scrooge (2014)
+Liv Kristine | NO | f | Deus ex Machina (1998); Enter My Religion (2006)
 
 ## Metal progressif & djent | progressive-metal-djent | 1989-2020 | Signatures complexes, polyrythmies, virtuosité et ambitions conceptuelles.
 Dream Theater | US | m | Images and Words (1992); Metropolis Pt. 2: Scenes from a Memory (1999); Awake (1994)
@@ -523,6 +549,9 @@ Ayreon | NL | m | Into the Electric Castle (1998); The Human Equation (2004)
 Liquid Tension Experiment | US | m | Liquid Tension Experiment (1998); Liquid Tension Experiment 2 (1999) [groupe] > Dream Theater, King Crimson
 Flying Colors | US | m | Flying Colors (2012) [groupe] > Dream Theater, Deep Purple, Transatlantic
 Whom Gods Destroy | US | m | Insanium (2024) [groupe] > Dream Theater, Guns N' Roses
+James LaBrie | CA | m | Static Impulse (2010); Elements of Persuasion (2005)
+Arjen Anthony Lucassen | NL | m | Lost in the New Real (2012)
+Fredrik Thordendal | SE | m | Sol Niger Within (1997)
 
 ## Viking & folk metal | viking-folk-metal | 1990-… | Mythologies nordiques, instruments traditionnels et chœurs épiques sur une base black ou death.
 @Bathory

@@ -35,6 +35,8 @@ Biz Markie | US |  | * solo
 Brand Nubian | US | m | * groupe
 Main Source | US | m | * groupe
 Marley Marl | US |  | * solo
+Rakim | US | m | The 18th Letter (1997); The Master (1999)
+KRS-One | US | m | Return of the Boom Bap (1993); KRS-One (1995); I Got Next (1997)
 
 ## Jazz rap & Native Tongues | jazz-rap-native-tongues | 1988-2000 | Samples jazz, positivité, humour et afrocentrisme.
 A Tribe Called Quest | US | m | The Low End Theory (1991); Midnight Marauders (1993); People's Instinctive Travels and the Paths of Rhythm (1990)
@@ -49,6 +51,7 @@ Common | US | | Like Water for Chocolate (2000); Resurrection (1994); Be (2005)
 Mos Def | US | | Black on Both Sides (1999)
 Guru | US | | Jazzmatazz, Volume 1 (1993)
 Black Sheep | US | m | * groupe
+Q-Tip | US | m | The Renaissance (2008); Amplified (1999); Kamaal/The Abstract (2009)
 
 ## Rap conscient & politique | conscious-political-rap | 1990-2007 | Le rap qui milite : histoire noire, critique sociale, anti-impérialisme.
 @Black Star
@@ -73,6 +76,7 @@ B.U.G. Mafia | RO | m | De cartier (1998)
 Paraziții | RO | m | Nici o problemă (1997)
 Alyona Alyona | UA | f | Pushka (2019)
 Fresku | NL | m | Wit is ook een kleur (2011)
+Talib Kweli | US | m | Quality (2002); The Beautiful Struggle (2004); Eardrum (2007)
 
 ## Boom bap East Coast 90s | 90s-east-coast-boom-bap | 1992-1999 | New York au sommet : kicks lourds, samples soul, lyricisme de rue.
 Nas | US | | Illmatic (1994); It Was Written (1996); Stillmatic (2001)
@@ -97,6 +101,12 @@ Capone-N-Noreaga | US | m | * groupe
 Gravediggaz | US | m | * groupe
 Jeru the Damaja | US |  | * solo
 Ol’ Dirty Bastard | US |  | * solo
+Method Man | US | m | Tical (1994); Tical 2000: Judgement Day (1998)
+RZA | US | m | Bobby Digital in Stereo (1998); Digital Bullet (2001)
+Masta Killa | US | m | No Said Date (2004); Made in Brooklyn (2006)
+Cappadonna | US | m | The Pillage (1998)
+U-God | US | m | Golden Arms Redemption (1999); Dopium (2009)
+Prodigy (US) | US | m | H.N.I.C. (2000); Return of the Mac (2007); Albert Einstein (2013)
 
 ## Hardcore hip-hop | hardcore-hip-hop | 1993-1998 | Voix rugueuses, beats lourds et agressivité new-yorkaise.
 @DMX
@@ -137,6 +147,9 @@ The D.O.C. | US |  | * groupe
 Above the Law | US | m | * groupe
 Eazy-E | US |  | * solo
 The Jacka | US |  | * solo
+MC Ren | US | m | Shock of the Hour (1993); Ruthless for Life (1998)
+B-Real | US | m | Smoke n Mirrors (2009)
+Bizzy Bone | US | m | Heaven'z Movie (1998); The Gift (2001)
 
 ## Bay Area : mob music & hyphy | bay-area-mob-music-hyphy | 1988-2016 | Le rap d'Oakland et de Vallejo : funk, argot local, indépendance et la folie hyphy des années 2000.
 @Too Short
@@ -155,6 +168,9 @@ Puff Daddy & the Family | US | fx | No Way Out (1997)
 Nelly | US | | Country Grammar (2000)
 The Black Eyed Peas | US | fx | Elephunk (2003)
 Macklemore & Ryan Lewis | US | m | The Heist (2012)
+Will Smith | US | m | Big Willie Style (1997); Willennium (1999)
+Wyclef Jean | US | m | The Carnival (1997); The Ecleftic: 2 Sides II a Book (2000)
+Lisa Lopes | US | f | Supernova (2001)
 
 ## Southern hip-hop | southern-hip-hop | 1990-2008 | Atlanta, Houston, New Orleans : le Sud prend le pouvoir.
 OutKast | US | m | Aquemini (1998); ATLiens (1996); Stankonia (2000)
@@ -171,6 +187,8 @@ Mannie Fresh | US | | The Mind of Mannie Fresh (2004)
 Killer Mike | US |  | * solo
 Big K.R.I.T. | US |  | * solo
 Devin the Dude | US |  | * solo
+Big Boi | US | m | Sir Lucious Left Foot: The Son of Chico Dusty (2010); Vicious Lies and Dangerous Rumors (2012)
+Bun B | US | m | Trill (2005); II Trill (2008)
 
 ## Memphis rap & chopped and screwed | memphis-rap | 1991-2005 | Cassettes lo-fi, basses 808 caverneuses, ambiance horrifique et sirop codéiné.
 Three 6 Mafia | US | fx | Mystic Stylez (1995); Chapter 2: World Domination (1997); When the Smoke Clears: Sixty 6, Sixty 1 (2000)
@@ -183,6 +201,7 @@ Princess Loko | US | f | Da Rest of da Story (2009)
 DJ Paul | US | | Volume 16: For Da Summa (1994)
 Gangsta Boo | US | f | Enquiring Minds (1998)
 Lord Infamous | US | | Lord of Terror (1994)
+Juicy J | US | m | Chronicles of the Juice Man (2002); Stay Trippy (2013)
 
 ## Bounce & dirty south 2000s | bounce-dirty-south | 1998-2010 | New Orleans, Houston, Atlanta : Cash Money, crunk et chopped not slopped.
 @Lil Wayne
@@ -304,6 +323,7 @@ Playboi Carti | US | | Whole Lotta Red (2020); Die Lit (2018)
 Rae Sremmurd | US | m | * groupe
 Rich Gang | US | m | * groupe
 Flo Milli | US | f | * solo
+Offset | US | m | Father of 4 (2019); Set It Off (2023)
 
 ## Drill | drill | 2012-2025 | Chicago puis Londres et Brooklyn : beats sombres et glissants, récits de rue crus.
 Chief Keef | US | | Finally Rich (2012); Back from the Dead (2012)
@@ -496,3 +516,6 @@ Deux | KR | m | Deuxism (1993); Force Deux (1995)
 DJ DOC | KR | m | The Life... DOC Blues (2000)
 DJ Soulscape | KR | m | 180g Beats (2000)
 Garion | KR | m | Garion (2004)
+RM | KR | m | Indigo (2022); Right Place, Wrong Person (2024)
+Agust D | KR | m | D-Day (2023); D-2 (2020); Agust D (2016)
+J-Hope | KR | m | Jack in the Box (2022); Hope World (2018)

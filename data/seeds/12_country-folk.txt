@@ -156,6 +156,7 @@ Kenny Rogers | US | | * solo
 Keith Urban | AU | | * solo
 Kenny Chesney | US | | * solo
 Brandy Clark | US | f | * solo
+Steven Tyler | US | m | We're All Somebody from Somewhere (2016)
 
 ## Alt-country & americana | alt-country-americana | 1973-2025 | La country revisitée par le rock indé et le songwriting : Gram Parsons, No Depression…
 Gram Parsons | US | | Grievous Angel (1974); GP (1973)
@@ -263,6 +264,7 @@ Christy Moore | IE | | Prosperous (1972); Ride On (1984)
 Lankum | IE | fx | False Lankum (2023); The Livelong Day (2019)
 Alan Stivell | FR | | Renaissance de la harpe celtique (1971); À l'Olympia (1972, live)
 Dolores Keane | IE | f | Dolores Keane (1988)
+Sharon Corr | IE | f | Dream of You (2010); The Same Sun (2013)
 
 ## Folk rock | folk-rock | 1965-1972 | Le folk passé à l'électricité : guitares Rickenbacker, harmonies, textes.
 The Byrds | US | m | Mr. Tambourine Man (1965); The Notorious Byrd Brothers (1968); Sweetheart of the Rodeo (1968)
@@ -276,6 +278,9 @@ Crosby, Stills & Nash | US | m | * groupe
 Gene Clark | US |  | * solo
 George Harrison | GB |  | * solo
 Rod Stewart | GB |  | * solo
+Stephen Stills | US | m | Stephen Stills (1970); Stephen Stills 2 (1971)
+David Crosby | US | m | If I Could Only Remember My Name (1971); Croz (2014)
+Richard Thompson | GB | m | Rumor and Sigh (1991); Hand of Kindness (1983); Henry the Human Fly (1972)
 
 ## Folk psychédélique & acid folk | psychedelic-folk-acid-folk | 1967-1972 | Le folk britannique et américain sous influence : instruments du monde, mysticisme et étrangeté.
 @The Incredible String Band
@@ -310,6 +315,9 @@ Rickie Lee Jones | US | f | Rickie Lee Jones (1979); Pirates (1981)
 Janis Ian | US | f | Between the Lines (1975)
 Phoebe Snow | US | f | Phoebe Snow (1974)
 Melanie | US | f | Candles in the Rain (1970)
+Ringo Starr | GB | m | Ringo (1973); Beaucoups of Blues (1970); Goodnight Vienna (1974)
+Dennis Wilson | US | m | Pacific Ocean Blue (1977)
+Graham Nash | GB | m | Songs for Beginners (1971); Wild Tales (1974)
 
 ## Neofolk | neofolk | 1990-2009 | Guitares acoustiques martiales, percussions et imagerie païenne : le folk sombre issu de l'industriel.
 Sol Invictus | GB | fx | Trees in Winter (1990)
@@ -367,6 +375,7 @@ Sarah Jarosz | US | f | Undercurrent (2016); World on the Ground (2020)
 Nina Nastasia | US | f | Dogs (2000); Run to Ruin (2003)
 Rae Spoon | CA | nb | superioryouareinferior (2008); My Prairie Home (2013)
 Monsters of Folk | US | m | Monsters of Folk (2009) [groupe] > Bright Eyes, My Morning Jacket
+Philip Selway | GB | m | Familial (2010); Weatherhouse (2014); Strange Dance (2023)
 
 ## Chamber folk | chamber-folk | 2005-2013 | Le folk intime enrichi de cordes, de harpe et de piano.
 @Joanna Newsom

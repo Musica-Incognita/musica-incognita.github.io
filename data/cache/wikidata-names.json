@@ -206,23 +206,6 @@
 },
 "year": 1927
 },
-"anohni": {
-"cc": [
-"US",
-"GB"
-],
-"human": true,
-"q": "Q1262889",
-"sex": [
-"Q1052281"
-],
-"wiki": {
-"en": "Anohni",
-"es": "Anohni",
-"fr": "Anohni"
-},
-"year": 1971
-},
 "anri": {
 "cc": [
 "JP"
@@ -252,22 +235,6 @@
 "fr": "Arkona (groupe)"
 },
 "year": 2002
-},
-"arturo-sandoval": {
-"cc": [
-"CU"
-],
-"human": true,
-"q": "Q345501",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Arturo Sandoval",
-"es": "Arturo Sandoval",
-"fr": "Arturo Sandoval"
-},
-"year": 1949
 },
 "asaneewasan": {
 "cc": [
@@ -501,22 +468,6 @@
 "fr": "Bill Evans (pianiste)"
 },
 "year": 1929
-},
-"billy-cobham": {
-"cc": [
-"PA"
-],
-"human": true,
-"q": "Q338786",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Billy Cobham",
-"es": "Billy Cobham",
-"fr": "Billy Cobham"
-},
-"year": 1944
 },
 "bing-ruth": {
 "cc": [
@@ -1375,23 +1326,6 @@
 },
 "year": 1981
 },
-"elli-medeiros": {
-"cc": [
-"FR",
-"UY"
-],
-"human": true,
-"q": "Q456596",
-"sex": [
-"Q6581072"
-],
-"wiki": {
-"en": "Elli Medeiros",
-"es": "Elli Medeiros",
-"fr": "Elli Medeiros"
-},
-"year": 1956
-},
 "elvis-crespo": {
 "cc": [
 "US"
@@ -1407,20 +1341,6 @@
 "fr": "Elvis Crespo"
 },
 "year": 1971
-},
-"elvis-phuong": {
-"cc": [
-"VN"
-],
-"human": true,
-"q": "Q10758365",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Elvis Phương"
-},
-"year": 1945
 },
 "eoddeonnal": {
 "cc": [
@@ -2391,23 +2311,6 @@
 },
 "year": 1948
 },
-"jan-hammer": {
-"cc": [
-"US",
-"CZ"
-],
-"human": true,
-"q": "Q366671",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Jan Hammer",
-"es": "Jan Hammer",
-"fr": "Jan Hammer"
-},
-"year": 1948
-},
 "jane-birkin": {
 "cc": [
 "FR",
@@ -2517,22 +2420,6 @@
 }
 ],
 "year": null
-},
-"john-mclaughlin": {
-"cc": [
-"GB"
-],
-"human": true,
-"q": "Q164757",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "John McLaughlin (musician)",
-"es": "John McLaughlin",
-"fr": "John McLaughlin (musicien)"
-},
-"year": 1942
 },
 "johnny-kemp": {
 "cc": [
@@ -3969,22 +3856,6 @@
 },
 "year": null
 },
-"paquito-d-rivera": {
-"cc": [
-"CU"
-],
-"human": true,
-"q": "Q527853",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Paquito D'Rivera",
-"es": "Paquito D'Rivera",
-"fr": "Paquito d'Rivera"
-},
-"year": 1948
-},
 "paradise-bangkok-molam-international-band": {
 "cc": [
 "TH"
@@ -4482,22 +4353,6 @@
 "fr": "Skylar Spence"
 },
 "year": 1993
-},
-"sally-nyolo": {
-"cc": [
-"FR",
-"CM"
-],
-"human": true,
-"q": "Q457447",
-"sex": [
-"Q6581072"
-],
-"wiki": {
-"en": "Sally Nyolo",
-"fr": "Sally Nyolo"
-},
-"year": 1965
 },
 "sambasunda": {
 "cc": [
@@ -5084,23 +4939,6 @@
 "es": "Thorr's Hammer"
 },
 "year": 1994
-},
-"tina-turner": {
-"cc": [
-"US",
-"CH"
-],
-"human": true,
-"q": "Q131814",
-"sex": [
-"Q6581072"
-],
-"wiki": {
-"en": "Tina Turner",
-"es": "Tina Turner",
-"fr": "Tina Turner"
-},
-"year": 1939
 },
 "titi-dwijayati": {
 "cc": [

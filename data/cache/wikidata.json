@@ -917,6 +917,24 @@
 "year": 2015
 }
 ],
+"022589ac-7177-460d-a178-9976cf70e29f": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q15869",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Freddie Mercury",
+"es": "Freddie Mercury",
+"fr": "Freddie Mercury"
+},
+"year": 1946
+}
+],
 "022865bc-84c9-4002-b6c1-d5fc6e12b7d8": [
 {
 "cc": [
@@ -1427,6 +1445,24 @@
 "year": 1971
 }
 ],
+"037b679d-ab3c-4434-a38b-74700ee48890": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q313408",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "AJ McLean",
+"es": "AJ McLean",
+"fr": "A. J. McLean"
+},
+"year": 1978
+}
+],
 "037bb92d-efd5-48d9-b197-3ce699067e3c": [
 {
 "cc": [
@@ -1640,6 +1676,24 @@
 "fr": "Pimp C"
 },
 "year": 1973
+}
+],
+"042c35d3-0756-4804-b2c2-be57a683efa2": [
+{
+"cc": [
+"SE"
+],
+"human": true,
+"q": "Q201908",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Anni-Frid Lyngstad",
+"es": "Anni-Frid Lyngstad",
+"fr": "Anni-Frid Lyngstad"
+},
+"year": 1945
 }
 ],
 "043324ca-100d-48ce-8c7c-fd015afc103b": [
@@ -2680,6 +2734,24 @@
 "year": 1958
 }
 ],
+"070e146f-9c86-4a25-a997-ad989591f295": [
+{
+"cc": [
+"FI"
+],
+"human": true,
+"q": "Q380304",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Timo Tolkki",
+"es": "Timo Tolkki",
+"fr": "Timo Tolkki"
+},
+"year": 1966
+}
+],
 "071607c3-488d-4d9e-8c0e-c5469ddc4ce3": [
 {
 "cc": [
@@ -2693,6 +2765,42 @@
 "fr": "Persefone"
 },
 "year": 2001
+}
+],
+"0719f327-24e8-468e-bed0-44214a55a19c": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q347986",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Steve Jones (musician)",
+"es": "Steve Jones",
+"fr": "Steve Jones (musicien)"
+},
+"year": 1955
+}
+],
+"073a7869-e45b-4343-a776-27a50dcc3c76": [
+{
+"cc": [
+"CU"
+],
+"human": true,
+"q": "Q527853",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Paquito D'Rivera",
+"es": "Paquito D'Rivera",
+"fr": "Paquito d'Rivera"
+},
+"year": 1948
 }
 ],
 "0740f8e3-4b46-45b4-b7ea-a2a179320349": [
@@ -3715,6 +3823,24 @@
 "year": 1945
 }
 ],
+"0a87ad5f-728a-4a0f-b461-5ab84f63cd94": [
+{
+"cc": [
+"CA"
+],
+"human": true,
+"q": "Q254510",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Melissa Auf der Maur",
+"es": "Melissa Auf der Maur",
+"fr": "Melissa Auf der Maur"
+},
+"year": 1972
+}
+],
 "0aa8294b-6332-4b65-b677-e3a1f8591d3b": [
 {
 "cc": [
@@ -3832,6 +3958,24 @@
 "fr": "Sweet Female Attitude"
 },
 "year": null
+}
+],
+"0adae07f-84a9-4168-9523-855c64dd5ae0": [
+{
+"cc": [
+"NO"
+],
+"human": true,
+"q": "Q287329",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Lene Nystrøm",
+"es": "Lene Nystrøm",
+"fr": "Lene Grawford Nystrøm"
+},
+"year": 1973
 }
 ],
 "0af78501-5647-4c18-9a0d-66ac8789e13b": [
@@ -4486,6 +4630,24 @@
 "fr": "The Futureheads"
 },
 "year": 2000
+}
+],
+"0d00b498-512d-4a4d-9234-a4d710f37e6d": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q313849",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Ben Moody",
+"es": "Ben Moody",
+"fr": "Ben Moody"
+},
+"year": 1981
 }
 ],
 "0d06bb57-c3b6-4188-9b73-826c41c3e29e": [
@@ -5219,6 +5381,24 @@
 "year": 2005
 }
 ],
+"0f50beab-d77d-4f0f-ac26-0b87d3e9b11b": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q180861",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Roger Waters",
+"es": "Roger Waters",
+"fr": "Roger Waters"
+},
+"year": 1943
+}
+],
 "0f65ad4e-638a-4ac8-a6d6-34d978e31c95": [
 {
 "cc": [
@@ -5374,6 +5554,24 @@
 "en": "Psí vojáci"
 },
 "year": 1979
+}
+],
+"0fab169b-cd60-42e7-9fcd-d54ec37a9b46": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q449476",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "David Knopfler",
+"es": "David Knopfler",
+"fr": "David Knopfler"
+},
+"year": 1952
 }
 ],
 "0fabbc1d-8d94-4a61-bd1d-1099ad1e4559": [
@@ -6164,6 +6362,24 @@
 "year": 1984
 }
 ],
+"12327d75-47d5-45d9-84c2-3760b9210c17": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q173061",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Syd Barrett",
+"es": "Syd Barrett",
+"fr": "Syd Barrett"
+},
+"year": 1946
+}
+],
 "1239d1bc-cc09-43e0-bcd0-374f60346138": [
 {
 "cc": [
@@ -6328,6 +6544,24 @@
 "en": "The Haunted Youth"
 },
 "year": 2019
+}
+],
+"12fffb1f-39af-4efe-9426-92e05bb651d1": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q216100",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Ian Anderson",
+"es": "Ian Anderson",
+"fr": "Ian Anderson"
+},
+"year": 1947
 }
 ],
 "130c2184-14f2-4180-a216-04b5a333be57": [
@@ -6562,6 +6796,24 @@
 "fr": "Rick Ross"
 },
 "year": 1976
+}
+],
+"13c10976-99f1-4cb4-8fbe-56067e91d865": [
+{
+"cc": [
+"IE"
+],
+"human": true,
+"q": "Q541599",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Dolores O'Riordan",
+"es": "Dolores O'Riordan",
+"fr": "Dolores O'Riordan"
+},
+"year": 1971
 }
 ],
 "13c9c494-09aa-4518-8572-9f41dbdff461": [
@@ -6826,6 +7078,24 @@
 "fr": "Bad Religion"
 },
 "year": 1980
+}
+],
+"14a4bc78-1c2d-4ca7-8d1b-9b58076a2a17": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q192474",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Jeff Beck",
+"es": "Jeff Beck",
+"fr": "Jeff Beck"
+},
+"year": 1944
 }
 ],
 "14a4d006-ff38-4dce-9ce4-73173e40fd57": [
@@ -7993,6 +8263,24 @@
 "year": 1987
 }
 ],
+"186e2b86-4824-4c90-83f0-fe97808caa9a": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q471967",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Peter Sinfield",
+"es": "Peter Sinfield",
+"fr": "Peter Sinfield"
+},
+"year": 1943
+}
+],
 "186edc09-db32-4d4f-ba71-eed418630c83": [
 {
 "cc": [
@@ -8586,6 +8874,24 @@
 "year": 1959
 }
 ],
+"1a60d6dd-9d3e-40fc-a66d-3184f9ee0d61": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q221535",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Eddie Vedder",
+"es": "Eddie Vedder",
+"fr": "Eddie Vedder"
+},
+"year": 1964
+}
+],
 "1a6993eb-fa5b-42e2-a834-2a9539c53be1": [
 {
 "cc": [
@@ -8780,6 +9086,24 @@
 "en": "The Righteous Brothers",
 "es": "The Righteous Brothers",
 "fr": "The Righteous Brothers"
+},
+"year": 1962
+}
+],
+"1ac73985-2cfa-433a-a6f8-379480e87179": [
+{
+"cc": [
+"NO"
+],
+"human": true,
+"q": "Q454075",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Magne Furuholmen",
+"es": "Magne Furuholmen",
+"fr": "Magne Furuholmen"
 },
 "year": 1962
 }
@@ -9487,6 +9811,24 @@
 "year": 2000
 }
 ],
+"1ca7845a-78e8-48e7-8f1b-68ffd2159342": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q310098",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "David Bryan",
+"es": "David Bryan",
+"fr": "David Bryan"
+},
+"year": 1962
+}
+],
 "1cadd654-c6fa-4d22-852f-d18b0cd1ed8c": [
 {
 "cc": [
@@ -9768,6 +10110,24 @@
 "year": 1989
 }
 ],
+"1dce970e-34bc-48b2-ab51-48d87544a4c2": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q178517",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "David Gilmour",
+"es": "David Gilmour",
+"fr": "David Gilmour"
+},
+"year": 1946
+}
+],
 "1de4e373-e597-4087-bf3d-256ec597749e": [
 {
 "cc": [
@@ -9820,6 +10180,24 @@
 "fr": "Étienne Daho"
 },
 "year": 1956
+}
+],
+"1e21cd5d-75e4-4585-9963-2d6c7d54fd79": [
+{
+"cc": [
+"JP"
+],
+"human": true,
+"q": "Q1342823",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Kaela Kimura",
+"es": "Kaela Kimura",
+"fr": "Kaela Kimura"
+},
+"year": 1984
 }
 ],
 "1e43ee23-c94e-4c10-9b8d-5aa21dfd82c5": [
@@ -10000,6 +10378,24 @@
 "year": 2002
 }
 ],
+"1edd8e9a-0deb-4548-a2a3-679af784f6c6": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q313670",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Tommy Bolin",
+"es": "Tommy Bolin",
+"fr": "Tommy Bolin"
+},
+"year": 1951
+}
+],
 "1ee18fb3-18a6-4c7f-8ba0-bc41cdd0462e": [
 {
 "cc": [
@@ -10155,6 +10551,24 @@
 "es": "Paúlos Sidirópoulos"
 },
 "year": 1948
+}
+],
+"1f2345fa-344e-4863-a1d7-3958d57f4301": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q216708",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Liam Gallagher",
+"es": "Liam Gallagher",
+"fr": "Liam Gallagher"
+},
+"year": 1972
 }
 ],
 "1f240905-1a42-4150-8c81-141eb198885d": [
@@ -10450,6 +10864,24 @@
 "year": 1978
 }
 ],
+"1fd8c24b-eaf3-4ee2-9931-b8130099d789": [
+{
+"cc": [
+"FI"
+],
+"human": true,
+"q": "Q484540",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Tarja Turunen",
+"es": "Tarja Turunen",
+"fr": "Tarja Turunen"
+},
+"year": 1977
+}
+],
 "1fd94d42-5e6a-46f2-84bf-9cc0be6c009f": [
 {
 "cc": [
@@ -10531,6 +10963,24 @@
 "en": "King Giddra"
 },
 "year": null
+}
+],
+"2003b32f-7751-4cef-adb0-7dcc946565a0": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q137881",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Peter Criss",
+"es": "Peter Criss",
+"fr": "Peter Criss"
+},
+"year": 1945
 }
 ],
 "2008d65c-31ee-4382-8960-5188523568d5": [
@@ -10663,6 +11113,24 @@
 "fr": "Horace Andy"
 },
 "year": 1951
+}
+],
+"20292c32-1fe2-4e5d-82c8-7e04e6b8cf73": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q969016",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Cappadonna",
+"es": "Cappadonna",
+"fr": "Cappadonna"
+},
+"year": 1969
 }
 ],
 "202936c9-063b-492a-a20e-cc15ce97aaa1": [
@@ -10866,6 +11334,24 @@
 "year": 1911
 }
 ],
+"2093207d-cb69-4789-866b-5ac772c9ebd3": [
+{
+"cc": [
+"NO"
+],
+"human": true,
+"q": "Q319773",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Morten Harket",
+"es": "Morten Harket",
+"fr": "Morten Harket"
+},
+"year": 1959
+}
+],
 "20953548-6d06-4428-99a9-c284bfaa5514": [
 {
 "cc": [
@@ -11057,6 +11543,24 @@
 "es": "Kinky"
 },
 "year": 1998
+}
+],
+"210bf857-3387-4a7e-9301-7eb9c66800d6": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q380988",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Roger Hodgson",
+"es": "Roger Hodgson",
+"fr": "Roger Hodgson"
+},
+"year": 1950
 }
 ],
 "210e5362-c209-4525-8e12-7360376d7239": [
@@ -11781,6 +12285,24 @@
 "year": 1990
 }
 ],
+"23207c32-6743-4982-9f46-e297b2e4eb14": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q19845",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Geri Halliwell",
+"es": "Geri Halliwell",
+"fr": "Geri Halliwell"
+},
+"year": 1972
+}
+],
 "23228f18-01d5-493e-94ce-cfcde82a8db2": [
 {
 "cc": [
@@ -12005,6 +12527,24 @@
 "year": 2003
 }
 ],
+"23c8056b-ee13-4cfc-a772-2f5292e35bb5": [
+{
+"cc": [
+"KR"
+],
+"human": true,
+"q": "Q22338877",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Jung Kook",
+"es": "Jungkook",
+"fr": "Jeon Jungkook"
+},
+"year": 1997
+}
+],
 "23c8fdc8-e593-48df-87f4-df448a85ba43": [
 {
 "cc": [
@@ -12063,6 +12603,25 @@
 "fr": "Nits"
 },
 "year": 1974
+}
+],
+"24202038-7b02-4444-96c2-cf2fc7b81308": [
+{
+"cc": [
+"US",
+"GB"
+],
+"human": true,
+"q": "Q313749",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Jon Anderson",
+"es": "Jon Anderson",
+"fr": "Jon Anderson"
+},
+"year": 1944
 }
 ],
 "244186bf-0cc8-40d9-a671-c39df90b9efd": [
@@ -12161,6 +12720,24 @@
 "year": 1982
 }
 ],
+"24845bf0-2140-4ca2-92bb-de817ac96268": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q1072383",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Nicola Roberts",
+"es": "Nicola Roberts",
+"fr": "Nicola Roberts"
+},
+"year": 1985
+}
+],
 "2485371a-28d9-46a3-b5e9-794e7090ab12": [
 {
 "cc": [
@@ -12209,6 +12786,24 @@
 "fr": "Laraaji"
 },
 "year": 1943
+}
+],
+"24af4c43-a0ad-4d2a-b5a9-448df90ff45e": [
+{
+"cc": [
+"DE"
+],
+"human": true,
+"q": "Q732049",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Wolf Hoffmann",
+"es": "Wolf Hoffmann",
+"fr": "Wolf Hoffmann"
+},
+"year": 1959
 }
 ],
 "24b679c1-fc3d-4300-82e2-fea54e79dc89": [
@@ -12440,6 +13035,24 @@
 "year": 1999
 }
 ],
+"255497f8-26fb-4044-b97e-d4787d5974f6": [
+{
+"cc": [
+"PA"
+],
+"human": true,
+"q": "Q338786",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Billy Cobham",
+"es": "Billy Cobham",
+"fr": "Billy Cobham"
+},
+"year": 1944
+}
+],
 "25607613-aceb-445a-8519-83a2ee0f8402": [
 {
 "cc": [
@@ -12594,6 +13207,24 @@
 "fr": "The Bodysnatchers"
 },
 "year": 1979
+}
+],
+"25b509ef-48ad-461b-a0bc-94cdddb8c919": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q151830",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Melanie C",
+"es": "Melanie Chisholm",
+"fr": "Melanie C"
+},
+"year": 1974
 }
 ],
 "25b75a66-ce83-4db3-b136-395a3c3784c4": [
@@ -12906,6 +13537,24 @@
 "year": 1997
 }
 ],
+"26afaedd-e99c-45b2-b7f9-6c4c2b33d90c": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q713880",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Miles Kane",
+"es": "Miles Kane",
+"fr": "Miles Kane"
+},
+"year": 1986
+}
+],
 "26b513d8-199c-492e-9be7-72c340e40214": [
 {
 "cc": [
@@ -13175,6 +13824,24 @@
 "year": 1948
 }
 ],
+"2792b097-0b1d-4c50-97f6-f7f097f86438": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q364214",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Rakim",
+"es": "Rakim",
+"fr": "Rakim"
+},
+"year": 1968
+}
+],
 "2793d3b1-9210-44b7-93fe-4c4005064e76": [
 {
 "cc": [
@@ -13437,6 +14104,24 @@
 "fr": "Mohammed Rafi"
 },
 "year": 1924
+}
+],
+"283fb96d-1f5c-4b74-9bea-3e4504f07fa3": [
+{
+"cc": [
+"CA"
+],
+"human": true,
+"q": "Q320895",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Geddy Lee",
+"es": "Geddy Lee",
+"fr": "Geddy Lee"
+},
+"year": 1953
 }
 ],
 "2841d983-f8c3-432a-af02-7407a84580a8": [
@@ -13976,6 +14661,24 @@
 "year": 1926
 }
 ],
+"2996c6a2-215d-4f78-aed6-81a130b04816": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q522739",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Prodigy (rapper)",
+"es": "Prodigy (rapero)",
+"fr": "Prodigy (rappeur)"
+},
+"year": 1974
+}
+],
 "29b0a6c7-ab3a-4bf3-a64f-63c8a3548196": [
 {
 "cc": [
@@ -14044,6 +14747,24 @@
 "year": 1991
 }
 ],
+"29c28ac3-27c5-4822-8eb6-0af89a3a7240": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q52447",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "RZA",
+"es": "RZA",
+"fr": "RZA"
+},
+"year": 1969
+}
+],
 "29c5b1fb-5dcc-4499-b225-4ceeeb8a73d1": [
 {
 "cc": [
@@ -14076,6 +14797,24 @@
 "fr": "Kaskade"
 },
 "year": 1971
+}
+],
+"29edaca5-7e7d-4391-b137-ff1c94a4d262": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q733198",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "U-God",
+"es": "U-God",
+"fr": "U-God"
+},
+"year": 1970
 }
 ],
 "29eead4d-3793-4625-8727-c03edbb38b8b": [
@@ -14367,6 +15106,24 @@
 "year": 1960
 }
 ],
+"2ad06109-0a52-4b7b-8b7a-ca7c10baf597": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q312053",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Rick Wakeman",
+"es": "Rick Wakeman",
+"fr": "Rick Wakeman"
+},
+"year": 1949
+}
+],
 "2ad18a65-2298-4902-aae9-fe81c111bb09": [
 {
 "cc": [
@@ -14621,6 +15378,24 @@
 "fr": "Michel Petrucciani"
 },
 "year": 1962
+}
+],
+"2b786fb3-a116-4163-9b65-cf56f03c8a7f": [
+{
+"cc": [
+"KR"
+],
+"human": true,
+"q": "Q233371",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Taeyeon",
+"es": "Taeyeon",
+"fr": "Taeyeon"
+},
+"year": 1989
 }
 ],
 "2b82372f-8c85-4b47-a9fc-36fe4d4df5b4": [
@@ -15006,6 +15781,24 @@
 "year": 2012
 }
 ],
+"2c69465c-0f76-45ce-90a2-1ed0fdacc997": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q4042",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "CeeLo Green",
+"es": "CeeLo Green",
+"fr": "Cee Lo Green"
+},
+"year": 1975
+}
+],
 "2c7d1a89-039f-499f-b354-ebe94512f8af": [
 {
 "cc": [
@@ -15103,6 +15896,24 @@
 "fr": "Jimmy Cliff"
 },
 "year": 1944
+}
+],
+"2cb1105c-5f6d-426f-91a5-7b80f2fc68ff": [
+{
+"cc": [
+"KR"
+],
+"human": true,
+"q": "Q484484",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Jonghyun",
+"es": "Kim Jong-hyun",
+"fr": "Jonghyun"
+},
+"year": 1990
 }
 ],
 "2ccf313f-ec6a-42fc-9de6-e509b806ac45": [
@@ -15324,6 +16135,24 @@
 "year": 2000
 }
 ],
+"2d1d8985-47bc-4244-8cc3-577584e411f6": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q368354",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Richard Ashcroft",
+"es": "Richard Ashcroft",
+"fr": "Richard Ashcroft"
+},
+"year": 1971
+}
+],
 "2d227ed0-0136-49d5-b2e0-97ea1e17bb83": [
 {
 "cc": [
@@ -15425,6 +16254,24 @@
 "year": 1988
 }
 ],
+"2d499150-1c42-4ffb-a90c-1cc635519d33": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q212772",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Cheryl (singer)",
+"es": "Cheryl (cantante)",
+"fr": "Cheryl (chanteuse)"
+},
+"year": 1983
+}
+],
 "2d576cfe-7669-4af0-a66a-86c8362f47c5": [
 {
 "cc": [
@@ -15522,6 +16369,24 @@
 "fr": "Hildegarde de Bingen"
 },
 "year": 1098
+}
+],
+"2dbc4ab5-45b5-450c-a85f-4e3a83204b1c": [
+{
+"cc": [
+"KR"
+],
+"human": true,
+"q": "Q276158",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Kwon Yu-ri",
+"es": "Kwon Yu-ri",
+"fr": "Yuri (artiste coréenne)"
+},
+"year": 1989
 }
 ],
 "2dc67a2d-5914-4064-bf7b-8c8ea77bfab6": [
@@ -15625,6 +16490,24 @@
 "year": 2011
 }
 ],
+"2e229823-0fc2-438b-aacb-5de02bd0b9b7": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q215026",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Debbie Harry",
+"es": "Debbie Harry",
+"fr": "Debbie Harry"
+},
+"year": 1945
+}
+],
 "2e2c5529-f009-4b78-9864-dfe10f9af154": [
 {
 "cc": [
@@ -15670,6 +16553,24 @@
 "en": "S. Balachander"
 },
 "year": 1927
+}
+],
+"2e38e1de-2890-4620-8467-5b0bb4641cb9": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q435665",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Milt Jackson",
+"es": "Milt Jackson",
+"fr": "Milt Jackson"
+},
+"year": 1923
 }
 ],
 "2e3f6c04-5807-4778-b178-fe46416aec18": [
@@ -15915,6 +16816,25 @@
 "year": 2005
 }
 ],
+"2ed8ecda-5bb9-4d9f-8c99-0bf9b85b3624": [
+{
+"cc": [
+"US",
+"GB"
+],
+"human": true,
+"q": "Q357211",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Graham Nash",
+"es": "Graham Nash",
+"fr": "Graham Nash"
+},
+"year": 1942
+}
+],
 "2eef73b4-a222-4669-9f2c-7284b076e9c7": [
 {
 "cc": [
@@ -16012,6 +16932,24 @@
 "fr": "Cardi B"
 },
 "year": 1992
+}
+],
+"2f3f8fb1-e5dc-4548-9601-fada0485e561": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q312387",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Joey Ramone",
+"es": "Joey Ramone",
+"fr": "Joey Ramone"
+},
+"year": 1951
 }
 ],
 "2f4bf325-2bbb-4d5f-8681-b0fef130bff0": [
@@ -16369,6 +17307,24 @@
 "year": null
 }
 ],
+"300c4c73-33ac-4255-9d57-4e32627f5e13": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q2632",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Ringo Starr",
+"es": "Ringo Starr",
+"fr": "Ringo Starr"
+},
+"year": 1940
+}
+],
 "3010655f-9ff2-4753-b4f7-803c4118f450": [
 {
 "cc": [
@@ -16562,6 +17518,24 @@
 "fr": "Beck (chanteur)"
 },
 "year": 1970
+}
+],
+"30aeb57f-bb16-47fa-86ca-79fc57b4d12c": [
+{
+"cc": [
+"TH"
+],
+"human": true,
+"q": "Q26707663",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Lisa (rapper)",
+"es": "Lisa (cantante)",
+"fr": "Lisa (rappeuse)"
+},
+"year": 1997
 }
 ],
 "30af8e71-6a16-4319-a130-fd09707b5be5": [
@@ -16854,6 +17828,24 @@
 "fr": "Kelly Rowland"
 },
 "year": 1981
+}
+],
+"31d2041c-985d-48f7-b6e2-2a70cdf14853": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q222071",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Courtney Love",
+"es": "Courtney Love",
+"fr": "Courtney Love"
+},
+"year": 1964
 }
 ],
 "31e9c35b-2675-4632-8596-f9bd9286f6c8": [
@@ -17667,6 +18659,24 @@
 "year": 1981
 }
 ],
+"33d700ce-064f-44f6-ab9e-60f9eed0fca1": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q319610",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Ace Frehley",
+"es": "Ace Frehley",
+"fr": "Ace Frehley"
+},
+"year": 1951
+}
+],
 "33db34de-5419-4d4c-a45b-3dfd6b7d8a72": [
 {
 "cc": [
@@ -17906,6 +18916,24 @@
 "en": "Garbo (singer)"
 },
 "year": 1958
+}
+],
+"34bfcd5d-a76d-4b31-8022-b5ac04d5801b": [
+{
+"cc": [
+"DE"
+],
+"human": true,
+"q": "Q60519",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Karl Bartos",
+"es": "Karl Bartos",
+"fr": "Karl Bartos"
+},
+"year": 1952
 }
 ],
 "34c63966-445c-4613-afe1-4f0e1e53ae9a": [
@@ -18884,6 +19912,24 @@
 "year": null
 }
 ],
+"372304d0-5e6a-4030-bc2b-09bdb0ee8abb": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q314358",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Jeff Lynne",
+"es": "Jeff Lynne",
+"fr": "Jeff Lynne"
+},
+"year": 1947
+}
+],
 "372e2b1e-9328-4255-8103-0195ab5a96c0": [
 {
 "cc": [
@@ -19010,6 +20056,24 @@
 "fr": "Franco Califano"
 },
 "year": 1938
+}
+],
+"3765dccd-b659-4298-9211-15c3f73b40bf": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q304885",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Chris Squire",
+"es": "Chris Squire",
+"fr": "Chris Squire"
+},
+"year": 1948
 }
 ],
 "3767e5f9-b921-4d90-bf2e-8a90f362d35a": [
@@ -19273,6 +20337,24 @@
 "year": 1978
 }
 ],
+"37c9244e-db94-48f0-8918-e4bcef4ee9db": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q2944958",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Wilko Johnson",
+"es": "Wilko Johnson",
+"fr": "Wilko Johnson"
+},
+"year": 1947
+}
+],
 "37ce71ba-14fe-4057-8d66-47e06c31dfc7": [
 {
 "cc": [
@@ -19503,6 +20585,24 @@
 "year": 1982
 }
 ],
+"384d6827-3b17-43bc-acf6-92e618b8ec83": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q215835",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "John Entwistle",
+"es": "John Entwistle",
+"fr": "John Entwistle"
+},
+"year": 1944
+}
+],
 "385966f0-b912-4755-bad6-4780ebf3f4cd": [
 {
 "cc": [
@@ -19549,6 +20649,24 @@
 "fr": "Orphaned Land"
 },
 "year": 1991
+}
+],
+"3896a59d-3058-4797-94b7-864bc58ccd98": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q311672",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Roger Daltrey",
+"es": "Roger Daltrey",
+"fr": "Roger Daltrey"
+},
+"year": 1944
 }
 ],
 "38a35139-7ef9-44e1-a565-e1018b4a7635": [
@@ -19697,6 +20815,24 @@
 "fr": "Giorgio Moroder"
 },
 "year": 1940
+}
+],
+"38e82a3d-4e11-4e0b-92d5-6b3a3f93f276": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q220889",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Mike Stern",
+"es": "Mike Stern",
+"fr": "Mike Stern"
+},
+"year": 1953
 }
 ],
 "3912016f-25a6-4f2e-a00d-ba54848b71f6": [
@@ -19974,6 +21110,24 @@
 "ko": "두뇌경찰"
 },
 "year": null
+}
+],
+"39b8f29b-2881-471b-9f33-5a23df6388fc": [
+{
+"cc": [
+"SE"
+],
+"human": true,
+"q": "Q486059",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Anette Olzon",
+"es": "Anette Olzon",
+"fr": "Anette Olzon"
+},
+"year": 1971
 }
 ],
 "39c2021c-2df3-49e6-811a-58064ae043fe": [
@@ -20395,6 +21549,24 @@
 "year": 1975
 }
 ],
+"3ae4a23a-80a2-408f-9079-d6571c2525ae": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q295153",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Richie Sambora",
+"es": "Richie Sambora",
+"fr": "Richie Sambora"
+},
+"year": 1959
+}
+],
 "3ae83bbf-7f17-484b-8b8a-b0ce8a609c8b": [
 {
 "cc": [
@@ -20493,6 +21665,24 @@
 "fr": "Eberhard Weber"
 },
 "year": 1940
+}
+],
+"3b14b1a7-2235-4fcf-a718-383beb79e856": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q505072",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Johnny Thunders",
+"es": "Johnny Thunders",
+"fr": "Johnny Thunders"
+},
+"year": 1952
 }
 ],
 "3b1c66fb-98ad-417f-b01e-49baf37f06a3": [
@@ -20647,6 +21837,24 @@
 "year": 1920
 }
 ],
+"3b709eac-a251-4cc8-8259-4b379c4b9331": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q363236",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Scott Weiland",
+"es": "Scott Weiland",
+"fr": "Scott Weiland"
+},
+"year": 1967
+}
+],
 "3b731282-d7f4-41a5-af0a-d0c1c3319802": [
 {
 "cc": [
@@ -20744,6 +21952,24 @@
 "en": "Träd, Gräs & Stenar"
 },
 "year": 1969
+}
+],
+"3b972356-4410-4858-ab9c-6e3c3cf76609": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q163063",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Peter Hammill",
+"es": "Peter Hammill",
+"fr": "Peter Hammill"
+},
+"year": 1948
 }
 ],
 "3bcff06f-675a-451f-9075-99e8657047e8": [
@@ -21066,6 +22292,42 @@
 "fr": "Chyi Chin"
 },
 "year": 1960
+}
+],
+"3cbfd3e3-6d9b-4327-84ba-42cf646c98f9": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q311382",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Billy Corgan",
+"es": "Billy Corgan",
+"fr": "Billy Corgan"
+},
+"year": 1967
+}
+],
+"3ccd2160-2d09-4835-8782-0aa68faa278e": [
+{
+"cc": [
+"CA"
+],
+"human": true,
+"q": "Q348177",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Alex Lifeson",
+"es": "Alex Lifeson",
+"fr": "Alex Lifeson"
+},
+"year": 1953
 }
 ],
 "3cd3882c-00f8-4362-a0c2-ad89ed248533": [
@@ -22559,6 +23821,24 @@
 "year": 2009
 }
 ],
+"4051f6bf-6a59-4d23-bd8b-2fddb1389dc0": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q453611",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Dennis Wilson",
+"es": "Dennis Wilson",
+"fr": "Dennis Wilson"
+},
+"year": 1944
+}
+],
 "405d9ac0-034a-4ae5-98e1-fe4fb65421e4": [
 {
 "cc": [
@@ -22609,6 +23889,25 @@
 "fr": "Faith Hill"
 },
 "year": 1967
+}
+],
+"406fa1ec-0f9f-47ac-b2a3-52eccf987af6": [
+{
+"cc": [
+"IE",
+"GB"
+],
+"human": true,
+"q": "Q552479",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Brendan Perry",
+"es": "Brendan Perry",
+"fr": "Brendan Perry"
+},
+"year": 1959
 }
 ],
 "4072139a-699c-4011-9bcc-baae6f959390": [
@@ -23310,6 +24609,24 @@
 "year": 1945
 }
 ],
+"424b6f2c-9cb8-40f6-9ee0-d03685659a2a": [
+{
+"cc": [
+"FR",
+"CM"
+],
+"human": true,
+"q": "Q457447",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Sally Nyolo",
+"fr": "Sally Nyolo"
+},
+"year": 1965
+}
+],
 "424f2349-f719-46c0-ab39-abbb4364d95f": [
 {
 "cc": [
@@ -23324,6 +24641,24 @@
 "fr": "Atheist"
 },
 "year": 1984
+}
+],
+"42645d41-cb2b-43d9-8996-8ee4b637e7d1": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q233541",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Lisa Lopes",
+"es": "Lisa Lopes",
+"fr": "Lisa Lopes"
+},
+"year": 1971
 }
 ],
 "42710687-0eff-43d8-918b-9b907ed54946": [
@@ -23404,6 +24739,26 @@
 "fr": "Glassjaw"
 },
 "year": 1993
+}
+],
+"42a636a0-dbe4-4d0c-abe2-1590fad9531b": [
+{
+"cc": [
+"IE",
+"US",
+"IT"
+],
+"human": true,
+"q": "Q297552",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Tom Morello",
+"es": "Tom Morello",
+"fr": "Tom Morello"
+},
+"year": 1964
 }
 ],
 "42a8f507-8412-4611-854f-926571049fa0": [
@@ -23939,6 +25294,24 @@
 "year": 1943
 }
 ],
+"43ffac1a-f46a-4bd0-88f9-7715e104a122": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q733802",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Masta Killa",
+"es": "Masta Killa",
+"fr": "Masta Killa"
+},
+"year": 1969
+}
+],
 "440cb8ef-cee3-4711-8408-b1bd6e93f390": [
 {
 "cc": [
@@ -24156,6 +25529,24 @@
 "fr": "Joe Hisaishi"
 },
 "year": 1950
+}
+],
+"44cd4e2e-0a6a-4cd1-a2a7-e23d9f33df78": [
+{
+"cc": [
+"FR"
+],
+"human": true,
+"q": "Q471067",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Jean-Luc Ponty",
+"es": "Jean-Luc Ponty",
+"fr": "Jean-Luc Ponty"
+},
+"year": 1942
 }
 ],
 "44cf61b8-5197-448a-b82b-cef6ee89fac5": [
@@ -25222,6 +26613,25 @@
 "year": 1969
 }
 ],
+"47c8f88b-987a-4b64-9175-2b1b57809727": [
+{
+"cc": [
+"US",
+"GB"
+],
+"human": true,
+"q": "Q73437",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Billy Idol",
+"es": "Billy Idol",
+"fr": "Billy Idol"
+},
+"year": 1955
+}
+],
 "47dc7440-7613-4b36-b5f5-39789e75c150": [
 {
 "cc": [
@@ -25480,6 +26890,24 @@
 "year": 2016
 }
 ],
+"48652da5-f54c-4f65-9c11-0fc05df18075": [
+{
+"cc": [
+"KR"
+],
+"human": true,
+"q": "Q153597",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Taemin",
+"es": "Lee Tae-min",
+"fr": "Lee Tae-min"
+},
+"year": 1993
+}
+],
 "486af4f0-a79b-468f-be73-527cd4caf6ea": [
 {
 "cc": [
@@ -25665,6 +27093,24 @@
 "year": 1994
 }
 ],
+"492e2a0f-ae9a-4015-b140-c6aba1ceb4ab": [
+{
+"cc": [
+"SE"
+],
+"human": true,
+"q": "Q507959",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Fredrik Thordendal",
+"es": "Fredrik Thordendal",
+"fr": "Fredrik Thordendal"
+},
+"year": 1970
+}
+],
 "4939764f-0c93-42ad-bfc0-4f18431933f8": [
 {
 "cc": [
@@ -25768,6 +27214,25 @@
 "fr": "Benjamin Britten"
 },
 "year": 1913
+}
+],
+"49afd610-0265-4ab1-9e13-f0cc98e33e1d": [
+{
+"cc": [
+"US",
+"CZ"
+],
+"human": true,
+"q": "Q366671",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Jan Hammer",
+"es": "Jan Hammer",
+"fr": "Jan Hammer"
+},
+"year": 1948
 }
 ],
 "49b238ef-97ba-4184-8451-903e164ccb48": [
@@ -25984,6 +27449,24 @@
 "fr": "Mary Lou Williams"
 },
 "year": 1910
+}
+],
+"4a138e60-128c-40d8-a789-02e5b4f6ad2d": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q2567490",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Tom Keifer",
+"es": "Tom Keifer",
+"fr": "Tom Keifer"
+},
+"year": 1961
 }
 ],
 "4a1f7fe0-e509-4c4a-9fa1-9cf6c3ca891c": [
@@ -26293,6 +27776,24 @@
 "fr": "One Day as a Lion"
 },
 "year": 2008
+}
+],
+"4ab74d13-d1eb-4895-b874-6da5d8b1aac3": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q842263",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Philip Selway",
+"es": "Phil Selway",
+"fr": "Phil Selway"
+},
+"year": 1967
 }
 ],
 "4ac6c2fd-daad-4c31-b266-017c79d2e9a9": [
@@ -27371,6 +28872,24 @@
 "year": 1987
 }
 ],
+"4de9aada-a5fa-4899-8914-cfcf8dd19066": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q243041",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Siouxsie Sioux",
+"es": "Siouxsie Sioux",
+"fr": "Siouxsie Sioux"
+},
+"year": 1957
+}
+],
 "4e01e834-c872-4c76-87ab-c2304efa5e7e": [
 {
 "cc": [
@@ -27552,6 +29071,24 @@
 "fr": "Şebnem Ferah"
 },
 "year": 1972
+}
+],
+"4e6daf86-a5c9-42ea-9bd2-9482a71c38d4": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q437551",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Eric Carmen",
+"es": "Eric Carmen",
+"fr": "Eric Carmen"
+},
+"year": 1949
 }
 ],
 "4e6ed573-dfcd-4b62-9335-5d1152acd0bf": [
@@ -27858,6 +29395,24 @@
 "year": 1968
 }
 ],
+"4f29ecd7-21a5-4c03-b9ba-d0cfe9488f8c": [
+{
+"cc": [
+"HT"
+],
+"human": true,
+"q": "Q202663",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Wyclef Jean",
+"es": "Wyclef Jean",
+"fr": "Wyclef Jean"
+},
+"year": 1969
+}
+],
 "4f2c4842-f90f-476e-95d3-8e868ae4d745": [
 {
 "cc": [
@@ -28155,6 +29710,24 @@
 "year": 1960
 }
 ],
+"5015d411-eec3-4126-a613-60532e33d5cb": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q229881",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Grace Slick",
+"es": "Grace Slick",
+"fr": "Grace Slick"
+},
+"year": 1939
+}
+],
 "502656b9-9f4e-4d3c-845f-5593b6b5c9e5": [
 {
 "cc": [
@@ -28279,6 +29852,24 @@
 "fr": "Paul Wall"
 },
 "year": 1981
+}
+],
+"50698127-f6f4-4c0c-8010-db98c21100e1": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q190151",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Bruce Dickinson",
+"es": "Bruce Dickinson",
+"fr": "Bruce Dickinson"
+},
+"year": 1958
 }
 ],
 "507cfd17-86bd-4b7a-a1d9-095011489db5": [
@@ -28457,6 +30048,25 @@
 "fr": "Korpiklaani"
 },
 "year": 1993
+}
+],
+"50f10489-c87e-4df3-800f-be1f8d6bda4b": [
+{
+"cc": [
+"US",
+"CA"
+],
+"human": true,
+"q": "Q363490",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Sebastian Bach",
+"es": "Sebastian Bach",
+"fr": "Sebastian Bach"
+},
+"year": 1968
 }
 ],
 "50f2bd7d-3403-46de-a2c7-f20f9aa23c6b": [
@@ -28650,6 +30260,24 @@
 "fr": "Soft Machine"
 },
 "year": 1966
+}
+],
+"519774a4-3b18-4042-b8c0-927845a616c9": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q165467",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Jimmy Page",
+"es": "Jimmy Page",
+"fr": "Jimmy Page"
+},
+"year": 1944
 }
 ],
 "519dd32e-8f30-4380-8826-7aa99169e1bb": [
@@ -29455,6 +31083,24 @@
 "year": 1922
 }
 ],
+"53dc88bd-cdcb-440d-81aa-51a40ef07848": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q204132",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Gerard Way",
+"es": "Gerard Way",
+"fr": "Gerard Way"
+},
+"year": 1977
+}
+],
 "53dd0229-8a42-4bd7-8ffb-29bdec25e9c6": [
 {
 "cc": [
@@ -29873,6 +31519,24 @@
 "year": 1930
 }
 ],
+"556e6577-24b9-49df-944b-242c9c32bf08": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q211976",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "John Petrucci",
+"es": "John Petrucci",
+"fr": "John Petrucci"
+},
+"year": 1967
+}
+],
 "55704c38-224f-4b75-b29f-d43653f8bc9a": [
 {
 "cc": [
@@ -29919,6 +31583,24 @@
 "fr": "No Age"
 },
 "year": 2005
+}
+],
+"558302b1-07ae-4be1-9edb-2a2b1f036313": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q15880",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Roger Taylor (Queen drummer)",
+"es": "Roger Taylor",
+"fr": "Roger Taylor"
+},
+"year": 1949
 }
 ],
 "5588744b-0032-48d2-9ea5-ac74defefcdd": [
@@ -30054,6 +31736,24 @@
 "year": 1972
 }
 ],
+"55d14b87-c718-463e-b4c8-318e1dc5e72f": [
+{
+"cc": [
+"NO"
+],
+"human": true,
+"q": "Q236103",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Liv Kristine",
+"es": "Liv Kristine",
+"fr": "Liv Kristine"
+},
+"year": 1976
+}
+],
 "55e21cfa-4bee-4795-940d-b1ff692fb17c": [
 {
 "cc": [
@@ -30067,6 +31767,24 @@
 "fr": "Girls (groupe)"
 },
 "year": 2007
+}
+],
+"55e6074f-ef78-4ec3-8fff-bd1b8cc8c14a": [
+{
+"cc": [
+"IE"
+],
+"human": true,
+"q": "Q775231",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Niall Horan",
+"es": "Niall Horan",
+"fr": "Niall Horan"
+},
+"year": 1993
 }
 ],
 "560449c4-cdc1-46ef-b759-f64abf73ba61": [
@@ -30134,6 +31852,42 @@
 "fr": "Baloji"
 },
 "year": 1978
+}
+],
+"563abe5e-06b1-430d-99d4-7abf981c6e5a": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q314877",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Patrick Stump",
+"es": "Patrick Stump",
+"fr": "Patrick Stump"
+},
+"year": 1984
+}
+],
+"5642774a-72c0-4099-8da4-7c1ab36378a8": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q354496",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Stephen Stills",
+"es": "Stephen Stills",
+"fr": "Stephen Stills"
+},
+"year": 1945
 }
 ],
 "565a3315-fce5-4d23-9541-2fb1c2d5f10b": [
@@ -30870,6 +32624,24 @@
 "year": 1997
 }
 ],
+"583944a8-d43b-42e9-8e3c-29eb89f53587": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q216700",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Roger Glover",
+"es": "Roger Glover",
+"fr": "Roger Glover"
+},
+"year": 1945
+}
+],
 "584b72a4-45f7-46ce-b440-e9ee579d71c4": [
 {
 "cc": [
@@ -31065,6 +32837,24 @@
 "fr": "Tiga (musicien)"
 },
 "year": 1974
+}
+],
+"58f1e354-ecbc-4fd3-aa25-97eb1d9bd8b9": [
+{
+"cc": [
+"KR"
+],
+"human": true,
+"q": "Q20514446",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "RM (musician)",
+"es": "RM (rapero)",
+"fr": "RM (rappeur)"
+},
+"year": 1994
 }
 ],
 "58f1f095-0347-4eb0-a2cc-d757148271ae": [
@@ -31841,6 +33631,24 @@
 "year": 1966
 }
 ],
+"5ace9b0c-cc21-4d8f-8e08-a70234439f2a": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q150916",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Jon Bon Jovi",
+"es": "Jon Bon Jovi",
+"fr": "Jon Bon Jovi"
+},
+"year": 1962
+}
+],
 "5adcb9d9-5ea2-428d-af46-ef626966e106": [
 {
 "cc": [
@@ -32201,6 +34009,42 @@
 "fr": "Nino Ferrer"
 },
 "year": 1934
+}
+],
+"5b9dc76b-8574-4cb5-9496-ab1bc0d35c29": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q309697",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Brandon Flowers",
+"es": "Brandon Flowers",
+"fr": "Brandon Flowers"
+},
+"year": 1981
+}
+],
+"5bae7081-64ef-4473-825a-38d310deb14c": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q40096",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Will Smith",
+"es": "Will Smith",
+"fr": "Will Smith"
+},
+"year": 1968
 }
 ],
 "5bd152b0-844e-4878-9423-af1a54046613": [
@@ -32803,6 +34647,24 @@
 "year": 1986
 }
 ],
+"5d12875c-a197-43b2-8f29-41dc0ad895c3": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q435306",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Lindsey Buckingham",
+"es": "Lindsey Buckingham",
+"fr": "Lindsey Buckingham"
+},
+"year": 1949
+}
+],
 "5d2e11a9-08cf-4f43-993a-be5dc908e5d6": [
 {
 "cc": [
@@ -33266,6 +35128,25 @@
 "year": null
 }
 ],
+"5e7a7026-dfc5-4aba-8496-95140716f3db": [
+{
+"cc": [
+"US",
+"GB"
+],
+"human": true,
+"q": "Q34166",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Slash (musician)",
+"es": "Slash (músico)",
+"fr": "Slash (guitariste)"
+},
+"year": 1965
+}
+],
 "5e7ccd92-6277-451a-aab9-1efd587c50f3": [
 {
 "cc": [
@@ -33500,6 +35381,24 @@
 "fr": "Microstoria (groupe)"
 },
 "year": null
+}
+],
+"5f46a984-294d-4d41-9055-0ef628c66f40": [
+{
+"cc": [
+"RU"
+],
+"human": true,
+"q": "Q228826",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Lena Katina",
+"es": "Lena Katina",
+"fr": "Lena Katina"
+},
+"year": 1984
 }
 ],
 "5f526374-0e88-4508-a8d6-7f25c16cb2d8": [
@@ -35690,6 +37589,24 @@
 "year": 1919
 }
 ],
+"6545b2a5-bbdd-408d-9169-3d7aeade8093": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q297210",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Kerry King",
+"es": "Kerry King",
+"fr": "Kerry King"
+},
+"year": 1964
+}
+],
 "65482a1b-3e48-4074-83da-dde269faddb1": [
 {
 "cc": [
@@ -35957,6 +37874,24 @@
 "year": 1946
 }
 ],
+"661288a1-6d34-46aa-900b-77d18aa82d21": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q321092",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Mike Rutherford",
+"es": "Mike Rutherford",
+"fr": "Mike Rutherford"
+},
+"year": 1950
+}
+],
 "663f8232-8c46-4851-803f-a91d31593b14": [
 {
 "cc": [
@@ -36155,6 +38090,24 @@
 "fr": "Ecco2k"
 },
 "year": 1994
+}
+],
+"66ac10d4-37cc-4b84-91dd-4863e3dc9a32": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q449658",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "John 5 (guitarist)",
+"es": "John 5",
+"fr": "John 5"
+},
+"year": 1971
 }
 ],
 "66be4dff-b8fd-4bd5-80be-c3ab8adf5206": [
@@ -36468,6 +38421,24 @@
 "fr": "Teddybears"
 },
 "year": 1991
+}
+],
+"678ba12a-e485-44c7-8eaf-25e61a78a61b": [
+{
+"cc": [
+"JP"
+],
+"human": true,
+"q": "Q234099",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Maki Goto",
+"es": "Maki Gotō",
+"fr": "Maki Gotō"
+},
+"year": 1985
 }
 ],
 "678d88b2-87b0-403b-b63d-5da7465aecc3": [
@@ -37757,6 +39728,24 @@
 "year": 1993
 }
 ],
+"6af15841-1d62-495a-8b52-74eb6d603c5f": [
+{
+"cc": [
+"IE"
+],
+"human": true,
+"q": "Q298930",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Phil Lynott",
+"es": "Phil Lynott",
+"fr": "Phil Lynott"
+},
+"year": 1949
+}
+],
 "6afcc957-d742-41c6-ad0b-31b2f1967353": [
 {
 "cc": [
@@ -38174,6 +40163,24 @@
 "year": 1994
 }
 ],
+"6bf692e0-baac-4428-94c3-423d52508cf0": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q192114",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Jon Lord",
+"es": "Jon Lord",
+"fr": "Jon Lord"
+},
+"year": 1941
+}
+],
 "6bf6b3f0-3388-481f-8ae8-4023e1a76d70": [
 {
 "cc": [
@@ -38585,6 +40592,24 @@
 "year": 2001
 }
 ],
+"6d24f102-5c43-453a-8664-4ee092f441cf": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q15873",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Brian May",
+"es": "Brian May",
+"fr": "Brian May"
+},
+"year": 1947
+}
+],
 "6d2865a5-2115-4c83-9146-8a6f9a654d5a": [
 {
 "cc": [
@@ -38596,6 +40621,24 @@
 "wiki": {
 "en": "8Ball & MJG",
 "fr": "8Ball and MJG"
+},
+"year": 1991
+}
+],
+"6d390061-b3cd-4db3-b905-e56b7f5357fd": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q3624971",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Louis Tomlinson",
+"es": "Louis Tomlinson",
+"fr": "Louis Tomlinson"
 },
 "year": 1991
 }
@@ -38768,6 +40811,24 @@
 "year": 1962
 }
 ],
+"6dc918ea-0bb6-4156-a324-0cf078678a06": [
+{
+"cc": [
+"IE"
+],
+"human": true,
+"q": "Q264891",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Andrea Corr",
+"es": "Andrea Corr",
+"fr": "Andrea Corr"
+},
+"year": 1974
+}
+],
 "6dc9bc09-a0c7-40f9-b491-f90845927533": [
 {
 "cc": [
@@ -38917,6 +40978,24 @@
 "year": 1945
 }
 ],
+"6e2fdea5-8960-46ec-8a05-41b7eec3b2a9": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q343075",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Greg Lake",
+"es": "Greg Lake",
+"fr": "Greg Lake"
+},
+"year": 1947
+}
+],
 "6e46f85e-9d9b-4079-87e6-eab785300ad7": [
 {
 "cc": [
@@ -38998,6 +41077,24 @@
 "tr": "Dale Cooper Quartet & the Dictaphones"
 },
 "year": null
+}
+],
+"6e891631-d99c-4768-8bc2-5e5feb42881c": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q316878",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Mike Patton",
+"es": "Mike Patton",
+"fr": "Mike Patton"
+},
+"year": 1968
 }
 ],
 "6e8f82ea-9e6d-4fdd-9b32-32feef13186b": [
@@ -39371,6 +41468,24 @@
 "year": 1983
 }
 ],
+"6f7e36da-79d8-4219-990d-8e9224d04ebc": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q190251",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Richard Wright (musician)",
+"es": "Richard Wright (músico)",
+"fr": "Richard Wright (musicien)"
+},
+"year": 1943
+}
+],
 "6f8257f8-a7f9-40d1-a313-2dd668faac1d": [
 {
 "cc": [
@@ -39648,6 +41763,24 @@
 "fr": "Glenn Gould"
 },
 "year": 1932
+}
+],
+"70047e57-0153-4117-b0fc-a1d2e322e5ef": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q506554",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Donald Fagen",
+"es": "Donald Fagen",
+"fr": "Donald Fagen"
+},
+"year": 1948
 }
 ],
 "7010fbf2-cbfd-4625-b0ef-a7efb9285320": [
@@ -40221,6 +42354,24 @@
 "year": 1957
 }
 ],
+"719db6b1-0d91-458c-8d18-875ec44105bf": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q519273",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "David Sylvian",
+"es": "David Sylvian",
+"fr": "David Sylvian"
+},
+"year": 1958
+}
+],
 "71a3bbfa-ccf2-47ff-9183-29540b50b3f1": [
 {
 "cc": [
@@ -40271,6 +42422,24 @@
 "year": 1977
 }
 ],
+"71b03238-e53d-4e1e-9b3a-6ce1dcdf2894": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q219878",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Emma Bunton",
+"es": "Emma Bunton",
+"fr": "Emma Bunton"
+},
+"year": 1976
+}
+],
 "71b82868-6b15-4c8c-a652-bbf6ff03f7dd": [
 {
 "cc": [
@@ -40286,6 +42455,24 @@
 "fr": "Anne Briggs"
 },
 "year": 1944
+}
+],
+"71bcb5be-394c-4c04-bb38-35982e8a94d3": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q188482",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Robin Gibb",
+"es": "Robin Gibb",
+"fr": "Robin Gibb"
+},
+"year": 1949
 }
 ],
 "71c53622-5e7d-44da-90d3-30ea2c89ad0e": [
@@ -40404,6 +42591,26 @@
 "fr": "The Muffs"
 },
 "year": 1991
+}
+],
+"722c6718-0c61-4db2-a8bc-993a8c5d2baf": [
+{
+"cc": [
+"JP",
+"US",
+"GB"
+],
+"human": true,
+"q": "Q311238",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Sean Lennon",
+"es": "Sean Lennon",
+"fr": "Sean Lennon"
+},
+"year": 1975
 }
 ],
 "72359492-22be-4ed9-aaa0-efa434fb2b01": [
@@ -40530,6 +42737,24 @@
 "fr": "Rip Slyme"
 },
 "year": 1994
+}
+],
+"72c090b6-a68e-4cb9-b330-85278681a714": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q45909",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "John Cale",
+"es": "John Cale",
+"fr": "John Cale"
+},
+"year": 1942
 }
 ],
 "72c536dc-7137-4477-a521-567eeb840fa8": [
@@ -40870,6 +43095,24 @@
 "fr": "Woody Herman"
 },
 "year": 1913
+}
+],
+"73c3f499-60e2-44e1-81dd-7fe2191461fa": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q363019",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Adrian Belew",
+"es": "Adrian Belew",
+"fr": "Adrian Belew"
+},
+"year": 1949
 }
 ],
 "73e52c6a-2be8-4b74-ab38-aa0ce91db93e": [
@@ -42289,6 +44532,24 @@
 "year": 1987
 }
 ],
+"779351de-0da5-4943-928b-495a3c40e8c0": [
+{
+"cc": [
+"KR"
+],
+"human": true,
+"q": "Q26262599",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Jennie (singer)",
+"es": "Jennie",
+"fr": "Kim Jennie"
+},
+"year": 1996
+}
+],
 "779353f3-6401-4cda-a8a2-6fd3ec9bc11b": [
 {
 "cc": [
@@ -42406,6 +44667,24 @@
 "year": 1976
 }
 ],
+"77e112da-5529-44b9-b957-bec3c3105440": [
+{
+"cc": [
+"AU"
+],
+"human": true,
+"q": "Q443007",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Daevid Allen",
+"es": "Daevid Allen",
+"fr": "Daevid Allen"
+},
+"year": 1938
+}
+],
 "77eb63bd-cc38-4044-a23c-c2ff3cfcc610": [
 {
 "cc": [
@@ -42507,6 +44786,24 @@
 "fr": "Booba"
 },
 "year": 1976
+}
+],
+"78692212-af57-402a-a291-3938ca356500": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q310749",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Glenn Hughes (musician)",
+"es": "Glenn Hughes",
+"fr": "Glenn Hughes"
+},
+"year": 1952
 }
 ],
 "78830f6e-5832-443d-9e93-0e308238406e": [
@@ -44034,6 +46331,24 @@
 "year": 2008
 }
 ],
+"7c5b8865-d23c-4abf-884d-c68be0020991": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q554025",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Roland Orzabal",
+"es": "Roland Orzabal",
+"fr": "Roland Orzabal"
+},
+"year": 1961
+}
+],
 "7c5e567c-0f96-4623-a981-fbe67aeaa0c9": [
 {
 "cc": [],
@@ -44429,6 +46744,24 @@
 "year": 1959
 }
 ],
+"7d3f7aed-fb9c-4e80-b198-64cd6ae31cb8": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q194045",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Steven Tyler",
+"es": "Steven Tyler",
+"fr": "Steven Tyler"
+},
+"year": 1948
+}
+],
 "7d461c29-63bd-4fdf-b3f3-1f8d25de1fff": [
 {
 "cc": [
@@ -44492,6 +46825,25 @@
 "fr": "La Mala Rodríguez"
 },
 "year": 1979
+}
+],
+"7d7a5fdd-0d04-4c36-8bee-906feeae239c": [
+{
+"cc": [
+"GB",
+"IS"
+],
+"human": true,
+"q": "Q272069",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Damon Albarn",
+"es": "Damon Albarn",
+"fr": "Damon Albarn"
+},
+"year": 1968
 }
 ],
 "7d81cd10-5586-48ad-99cd-d4ff92124b48": [
@@ -45112,6 +47464,24 @@
 "year": 1983
 }
 ],
+"7ec4a553-73e5-4c0d-a071-a82b83a309e6": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q298726",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "John Zorn",
+"es": "John Zorn",
+"fr": "John Zorn"
+},
+"year": 1953
+}
+],
 "7ef4295f-90a1-432d-85a5-264d4eb6615a": [
 {
 "cc": [
@@ -45188,6 +47558,25 @@
 "fr": "Sinawe"
 },
 "year": 1986
+}
+],
+"7f233cda-eacb-4235-b681-5f7be343a1a2": [
+{
+"cc": [
+"NZ",
+"KR"
+],
+"human": true,
+"q": "Q27655344",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Rosé (singer)",
+"es": "Rosé",
+"fr": "Rosé (chanteuse)"
+},
+"year": 1997
 }
 ],
 "7f2a8098-50e3-451c-8696-c5d9f64f4762": [
@@ -45618,6 +48007,24 @@
 "fr": "Didier Awadi"
 },
 "year": 1969
+}
+],
+"802d37d5-0aaa-492e-b366-99f75e5a196f": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q313992",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "David Lee Roth",
+"es": "David Lee Roth",
+"fr": "David Lee Roth"
+},
+"year": 1954
 }
 ],
 "802d971d-5fb1-4ca1-8e56-69c64122d957": [
@@ -46602,6 +49009,24 @@
 "year": 2003
 }
 ],
+"82ee7141-6b93-42fa-9fbc-faf2fc964870": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q606969",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Scott Stapp",
+"es": "Scott Stapp",
+"fr": "Scott Stapp"
+},
+"year": 1973
+}
+],
 "82f68ef2-d2a6-45c4-b285-cee49279cbfd": [
 {
 "cc": [
@@ -46634,6 +49059,24 @@
 "fr": "Angie Stone"
 },
 "year": 1961
+}
+],
+"83096042-3785-481e-8843-dee69f1aad12": [
+{
+"cc": [
+"KR"
+],
+"human": true,
+"q": "Q18388296",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "V (singer)",
+"es": "V (cantante)",
+"fr": "V (chanteur)"
+},
+"year": 1995
 }
 ],
 "831094a1-8295-459d-bc64-ed25e6cc1192": [
@@ -48779,6 +51222,24 @@
 "year": 1995
 }
 ],
+"898b645e-eed2-490a-8ce2-0e7a4d2d5bc8": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q203185",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Robert Fripp",
+"es": "Robert Fripp",
+"fr": "Robert Fripp"
+},
+"year": 1946
+}
+],
 "89967ce2-3f9a-4dad-b8c8-491bb87b73fe": [
 {
 "cc": [
@@ -49530,6 +51991,25 @@
 "year": 1994
 }
 ],
+"8b26558a-1073-45cf-b9a2-233703654ffb": [
+{
+"cc": [
+"US",
+"GB"
+],
+"human": true,
+"q": "Q115962",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "David Coverdale",
+"es": "David Coverdale",
+"fr": "David Coverdale"
+},
+"year": 1951
+}
+],
 "8b399704-17f4-4001-943b-1d2b848940aa": [
 {
 "cc": [],
@@ -49651,6 +52131,24 @@
 "fr": "Acid Bath"
 },
 "year": 1991
+}
+],
+"8b96b0d8-9c36-42d1-b525-627db897d82f": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q321332",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Tony Banks (musician)",
+"es": "Tony Banks",
+"fr": "Tony Banks (musicien)"
+},
+"year": 1950
 }
 ],
 "8ba628d6-bbc1-4831-8bf1-9f7e51a0576c": [
@@ -50921,6 +53419,24 @@
 "year": null
 }
 ],
+"8ed2e0b3-aa4c-4e13-bec3-dc7393ed4d6b": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q188668",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Thom Yorke",
+"es": "Thom Yorke",
+"fr": "Thom Yorke"
+},
+"year": 1968
+}
+],
 "8ed7d42f-1fae-4461-a41b-47fae9630bba": [
 {
 "cc": [
@@ -51672,6 +54188,25 @@
 "year": 1923
 }
 ],
+"9072df14-b61e-42e2-b4f4-6bbb7fdb5586": [
+{
+"cc": [
+"US",
+"CH"
+],
+"human": true,
+"q": "Q131814",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Tina Turner",
+"es": "Tina Turner",
+"fr": "Tina Turner"
+},
+"year": 1939
+}
+],
 "90744b3e-363a-458e-8da1-e3e392a489c4": [
 {
 "cc": [
@@ -52135,6 +54670,25 @@
 "year": 1969
 }
 ],
+"91b67275-db2c-4fc2-b51f-82978aeb5c41": [
+{
+"cc": [
+"US",
+"GB"
+],
+"human": true,
+"q": "Q1262889",
+"sex": [
+"Q1052281"
+],
+"wiki": {
+"en": "Anohni",
+"es": "Anohni",
+"fr": "Anohni"
+},
+"year": 1971
+}
+],
 "91bd8214-47dc-490a-a6b8-21d5eccdd945": [
 {
 "cc": [
@@ -52347,6 +54901,24 @@
 "year": 1980
 }
 ],
+"92631c53-91ed-48f5-a09d-a104ba69cdc7": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q30612480",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Offset (rapper)",
+"es": "Offset (rapero)",
+"fr": "Offset (rappeur)"
+},
+"year": 1991
+}
+],
 "926f0ada-ab6f-4b80-9ff3-9539d3d39ad4": [
 {
 "cc": [
@@ -52517,6 +55089,24 @@
 "year": 1996
 }
 ],
+"92ed8183-8f22-42b2-af4e-d44137610fa0": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q211094",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Ronnie Wood",
+"es": "Ronnie Wood",
+"fr": "Ronnie Wood"
+},
+"year": 1947
+}
+],
 "931e1d1f-6b2f-4ff8-9f70-aa537210cd46": [
 {
 "cc": [
@@ -52664,6 +55254,24 @@
 "fr": "H.E.R."
 },
 "year": 1997
+}
+],
+"93ae8651-24ee-406c-b927-eb7cd773ae38": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q2756349",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Liam Payne",
+"es": "Liam Payne",
+"fr": "Liam Payne"
+},
+"year": 1993
 }
 ],
 "93c01a5a-412d-4eed-9207-4287e3cbd05f": [
@@ -52889,6 +55497,43 @@
 "year": 1928
 }
 ],
+"948a3efe-8928-485d-ad08-45e3df65247f": [
+{
+"cc": [
+"US",
+"KR"
+],
+"human": true,
+"q": "Q233911",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Jessica Jung",
+"es": "Jessica Jung",
+"fr": "Jessica Jung"
+},
+"year": 1989
+}
+],
+"94a24504-3548-4bde-a89b-273d277d194e": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q313683",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Jack Bruce",
+"es": "Jack Bruce",
+"fr": "Jack Bruce"
+},
+"year": 1943
+}
+],
 "94a50fbd-10a5-4b4c-8df4-97a2e7b4fee2": [
 {
 "cc": [],
@@ -53012,6 +55657,24 @@
 "year": 1987
 }
 ],
+"94dbfe2e-ca48-4e08-a5a8-e1e74136c63d": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q298694",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Method Man",
+"es": "Method Man",
+"fr": "Method Man"
+},
+"year": 1971
+}
+],
 "94f46f90-f220-458d-acd6-5f14c55ab9b2": [
 {
 "cc": [
@@ -53028,6 +55691,24 @@
 "fr": "John Adams (compositeur)"
 },
 "year": 1947
+}
+],
+"94f6def3-dbfe-403b-bb40-d324c8c13fbb": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q311875",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Pete Doherty",
+"es": "Pete Doherty",
+"fr": "Pete Doherty"
+},
+"year": 1979
 }
 ],
 "9516242e-ab62-4e6e-8404-c453668567c2": [
@@ -53454,6 +56135,24 @@
 "year": 1981
 }
 ],
+"960eb93f-e73c-4df8-864d-08a06c2dcc11": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q313559",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Jerry Cantrell",
+"es": "Jerry Cantrell",
+"fr": "Jerry Cantrell"
+},
+"year": 1966
+}
+],
 "961f8f63-e143-4570-9431-166e3b624287": [
 {
 "cc": [
@@ -53632,6 +56331,24 @@
 "year": 1989
 }
 ],
+"96a1182f-e8e6-4df6-a811-82cb67d4565c": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q207197",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Gene Simmons",
+"es": "Gene Simmons",
+"fr": "Gene Simmons"
+},
+"year": 1949
+}
+],
 "96b07e37-6c19-4241-920e-834496b1f263": [
 {
 "cc": [
@@ -53644,6 +56361,25 @@
 "en": "The Ecstasy of Saint Theresa (band)"
 },
 "year": 1990
+}
+],
+"96b1d906-0fda-406d-beb6-19c6758998df": [
+{
+"cc": [
+"US",
+"GB"
+],
+"human": true,
+"q": "Q325412",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Robert Palmer",
+"es": "Robert Palmer",
+"fr": "Robert Palmer (chanteur)"
+},
+"year": 1949
 }
 ],
 "96be6ed7-2a30-4be8-ae8c-d219c806c7f9": [
@@ -53744,6 +56480,24 @@
 "fr": "Andrés Landero"
 },
 "year": 1931
+}
+],
+"9724aa19-fdf9-49d0-9f9d-944e462e2a5c": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q371202",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Big Boi",
+"es": "Big Boi",
+"fr": "Big Boi"
+},
+"year": 1975
 }
 ],
 "9727e632-c228-47f8-a7ae-398df94f00c7": [
@@ -54020,6 +56774,24 @@
 "year": 2017
 }
 ],
+"984f8239-8fe1-4683-9c54-10ffb14439e9": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q347717",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Joe Bonamassa",
+"es": "Joe Bonamassa",
+"fr": "Joe Bonamassa"
+},
+"year": 1977
+}
+],
 "985b05cf-1a57-40dc-8ee7-6596440a6821": [
 {
 "cc": [
@@ -54068,6 +56840,24 @@
 "fr": "Norah Jones"
 },
 "year": 1979
+}
+],
+"985f7e6f-0a7e-4de7-b9ec-a5dac63cb2f7": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q3626950",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Zayn Malik",
+"es": "Zayn Malik",
+"fr": "Zayn Malik"
+},
+"year": 1993
 }
 ],
 "98720123-fcec-47be-9e88-29a310fb2942": [
@@ -54297,6 +57087,24 @@
 "fr": "Moonsorrow"
 },
 "year": 1995
+}
+],
+"98fcdfe5-fa66-46e1-9aa3-4bf27733744f": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q977999",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Nadine Coyle",
+"es": "Nadine Coyle",
+"fr": "Nadine Coyle"
+},
+"year": 1985
 }
 ],
 "98fd0571-0ddb-4ee8-9e1b-19a9a7294554": [
@@ -54862,6 +57670,24 @@
 "year": 1979
 }
 ],
+"9a4f2c10-60d6-4f78-9f8c-c0162424c41f": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q312691",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Steve Howe",
+"es": "Steve Howe",
+"fr": "Steve Howe"
+},
+"year": 1947
+}
+],
 "9a58fda3-f4ed-4080-a3a5-f457aac9fcdd": [
 {
 "cc": [
@@ -54891,6 +57717,24 @@
 "fr": "Bluvertigo"
 },
 "year": 1992
+}
+],
+"9a6f7310-87f0-4fe0-baf1-a58f719b1f3b": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q236005",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Mel B",
+"es": "Mel B",
+"fr": "Mel B"
+},
+"year": 1975
 }
 ],
 "9a709693-b4f8-4da9-8cc1-038c911a61be": [
@@ -55665,6 +58509,42 @@
 "year": 1971
 }
 ],
+"9c889c79-f903-4f0d-8e1c-1d3a78f864d8": [
+{
+"cc": [
+"BR"
+],
+"human": true,
+"q": "Q601977",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Kiko Loureiro",
+"es": "Kiko Loureiro",
+"fr": "Kiko Loureiro"
+},
+"year": 1972
+}
+],
+"9c8b5123-d994-4c0c-85c0-465636ae241e": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q352246",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "B-Real",
+"es": "B-Real",
+"fr": "B-Real"
+},
+"year": 1970
+}
+],
 "9c90ffbf-b137-4dee-bfcc-b8010787840d": [
 {
 "cc": [
@@ -56220,6 +59100,24 @@
 "year": 1960
 }
 ],
+"9e01d7c2-e322-4e24-a0fb-24e986523c01": [
+{
+"cc": [
+"AU"
+],
+"human": true,
+"q": "Q345400",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Phil Rudd",
+"es": "Phil Rudd",
+"fr": "Phil Rudd"
+},
+"year": 1954
+}
+],
 "9e0e2b01-41db-4008-bd8b-988977d6019a": [
 {
 "cc": [
@@ -56751,6 +59649,24 @@
 "year": 1936
 }
 ],
+"9f350d47-fdd0-49e8-a705-6cbddd1d1f17": [
+{
+"cc": [
+"KR"
+],
+"human": true,
+"q": "Q489432",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Luna (South Korean singer)",
+"es": "Luna (cantante)",
+"fr": "Luna (chanteuse sud-coréenne)"
+},
+"year": 1993
+}
+],
 "9f3764c0-c9f4-4e20-b7a8-9993124fb1b2": [
 {
 "cc": [
@@ -57250,6 +60166,24 @@
 "en": "Units (band)"
 },
 "year": null
+}
+],
+"a0920ae6-2968-4f92-ac14-67448452bd18": [
+{
+"cc": [
+"CA"
+],
+"human": true,
+"q": "Q117249",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Robbie Robertson",
+"es": "Robbie Robertson",
+"fr": "Robbie Robertson"
+},
+"year": 1943
 }
 ],
 "a093ceb2-3c31-4105-9596-60114980ba3b": [
@@ -57945,6 +60879,24 @@
 "year": 1954
 }
 ],
+"a2567452-7d11-45a7-98ff-1cbbc8ba0910": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q295542",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Paul Stanley",
+"es": "Paul Stanley",
+"fr": "Paul Stanley (artiste)"
+},
+"year": 1952
+}
+],
 "a2588b38-6532-4186-b0c8-9aff306d56f5": [
 {
 "cc": [
@@ -58470,6 +61422,24 @@
 "fr": "Rudimentary Peni"
 },
 "year": 1980
+}
+],
+"a42d2c52-e224-4903-8c6e-fffb2f682fb7": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q344013",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Brett Anderson",
+"es": "Brett Anderson (Suede)",
+"fr": "Brett Anderson"
+},
+"year": 1967
 }
 ],
 "a431e28b-cc49-48c0-81f5-c9d4dd487023": [
@@ -59574,6 +62544,24 @@
 "year": 1992
 }
 ],
+"a6f5f408-e37e-444a-a0dc-ea41a152dfcf": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q348615",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "MC Ren",
+"es": "MC Ren",
+"fr": "MC Ren"
+},
+"year": 1969
+}
+],
 "a6f8d42d-d3ff-4268-8d39-ee01341733bb": [
 {
 "cc": [
@@ -60032,6 +63020,24 @@
 "year": 1991
 }
 ],
+"a8806b5c-3ee0-4277-94d3-1a5427a7707c": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q185147",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Gary Moore",
+"es": "Gary Moore",
+"fr": "Gary Moore"
+},
+"year": 1952
+}
+],
 "a8b6eecf-1bad-465e-a806-4179c4e436e6": [
 {
 "cc": [
@@ -60188,6 +63194,24 @@
 "fr": "Simply Red"
 },
 "year": 1984
+}
+],
+"a9126556-f555-4920-9617-6e013f8228a7": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q319277",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Mark Lanegan",
+"es": "Mark Lanegan",
+"fr": "Mark Lanegan"
+},
+"year": 1964
 }
 ],
 "a916f0a8-6210-4e05-ada5-e80216a615f4": [
@@ -60409,6 +63433,24 @@
 "en": "Veeze"
 },
 "year": 1995
+}
+],
+"a98c5fe9-9a5c-41ba-b83d-f1c28b49b604": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q1250861",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Karen Carpenter",
+"es": "Karen Carpenter",
+"fr": "Karen Carpenter"
+},
+"year": 1950
 }
 ],
 "a98da524-e565-4d89-b729-17d5a5fe75e0": [
@@ -61652,6 +64694,24 @@
 "year": 1968
 }
 ],
+"ad4ba77a-2382-4367-b687-89d38c58e16d": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q280077",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Kevin Ayers",
+"es": "Kevin Ayers",
+"fr": "Kevin Ayers"
+},
+"year": 1944
+}
+],
 "ad62391d-ab7e-4ac9-9ce8-3704bc6746bb": [
 {
 "cc": [
@@ -62011,6 +65071,24 @@
 "year": 1971
 }
 ],
+"ae4c7a2c-fb0f-4bfd-a9be-c815d00030b8": [
+{
+"cc": [
+"FI"
+],
+"human": true,
+"q": "Q489000",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Tuomas Holopainen",
+"es": "Tuomas Holopainen",
+"fr": "Tuomas Holopainen"
+},
+"year": 1976
+}
+],
 "ae65c507-d9a0-4d42-9a6c-2b1f82158b9f": [
 {
 "cc": [
@@ -62157,6 +65235,24 @@
 "fr": "Lata Mangeshkar"
 },
 "year": 1929
+}
+],
+"aebbb417-0d18-4fec-a2e2-ce9663d1fa7e": [
+{
+"cc": [
+"SE"
+],
+"human": true,
+"q": "Q173144",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Agnetha Fältskog",
+"es": "Agnetha Fältskog",
+"fr": "Agnetha Fältskog"
+},
+"year": 1950
 }
 ],
 "aebcefdb-3faa-426d-9539-114ab4255ab1": [
@@ -62358,6 +65454,24 @@
 "year": 1988
 }
 ],
+"af00f655-402f-4d80-bb83-de525cde7a8d": [
+{
+"cc": [
+"IS"
+],
+"human": true,
+"q": "Q315650",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Jónsi",
+"es": "Jón Þór Birgisson",
+"fr": "Jón Þór Birgisson"
+},
+"year": 1975
+}
+],
 "af030c42-b3fb-4fff-b691-aa8ff97a7719": [
 {
 "cc": [
@@ -62424,6 +65538,24 @@
 "year": 1919
 }
 ],
+"af308783-61fb-492b-9c37-a8cf48f2f064": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q550598",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Bizzy Bone",
+"es": "Bizzy Bone",
+"fr": "Bizzy Bone"
+},
+"year": 1976
+}
+],
 "af37c51c-0790-4a29-b995-456f98a6b8c9": [
 {
 "cc": [
@@ -62469,6 +65601,24 @@
 "zh": "遠藤賢司"
 },
 "year": 1947
+}
+],
+"af4ea2a3-c54d-40b4-8120-a1f0b838ad54": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q310052",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Joe Strummer",
+"es": "Joe Strummer",
+"fr": "Joe Strummer"
+},
+"year": 1952
 }
 ],
 "af5958c6-59b0-4335-a245-ddd46c4a4d9e": [
@@ -62665,6 +65815,24 @@
 "fr": "Rolo Tomassi"
 },
 "year": 2005
+}
+],
+"afac07f5-d4aa-43f4-bad3-6bc2bb474cba": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q357455",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Ray Davies",
+"es": "Ray Davies",
+"fr": "Ray Davies"
+},
+"year": 1944
 }
 ],
 "afb680f2-b6eb-4cd7-a70b-a63b25c763d5": [
@@ -62882,6 +66050,25 @@
 "fr": "Jan and Dean"
 },
 "year": 1958
+}
+],
+"b02e4ca5-312a-4d2e-b087-30db9d5ec579": [
+{
+"cc": [
+"US",
+"GB"
+],
+"human": true,
+"q": "Q296872",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Barry Gibb",
+"es": "Barry Gibb",
+"fr": "Barry Gibb"
+},
+"year": 1946
 }
 ],
 "b0337af1-8d93-4671-b6c9-ba306bf942bf": [
@@ -63872,6 +67059,24 @@
 "year": 1964
 }
 ],
+"b2c2d4fe-8c1e-44ec-8be6-ff500e105a90": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q316454",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Don Henley",
+"es": "Don Henley",
+"fr": "Don Henley"
+},
+"year": 1947
+}
+],
 "b2cc8903-0077-4bef-8454-ac5cef53d126": [
 {
 "cc": [
@@ -63938,6 +67143,24 @@
 "fr": "Cro (rappeur)"
 },
 "year": 1990
+}
+],
+"b2f1149b-171a-4bc5-ac8f-3baf9a566abf": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q257302",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "LeToya Luckett",
+"es": "LeToya Luckett",
+"fr": "LeToya Luckett"
+},
+"year": 1981
 }
 ],
 "b2ff1a6d-9198-4646-b068-8965242d245b": [
@@ -64152,6 +67375,24 @@
 "year": 1967
 }
 ],
+"b3977da4-f899-4328-921b-ecc599a5618a": [
+{
+"cc": [
+"KR"
+],
+"human": true,
+"q": "Q16236223",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "J-Hope",
+"es": "J-Hope",
+"fr": "J-Hope"
+},
+"year": 1994
+}
+],
 "b3998c06-04e6-4b1d-bd2a-d5b83572ae7b": [
 {
 "cc": [
@@ -64254,6 +67495,24 @@
 "fr": "Auction (groupe)"
 },
 "year": 1978
+}
+],
+"b3c94036-6166-41d2-91a2-dc3a0b5fa188": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q42025",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Q-Tip (musician)",
+"es": "Q-Tip",
+"fr": "Q-Tip (rappeur)"
+},
+"year": 1970
 }
 ],
 "b3d0f168-cb34-47c6-8529-fc05d1fce3ee": [
@@ -64367,6 +67626,24 @@
 "fr": "Big Country"
 },
 "year": 1981
+}
+],
+"b4065fe7-a1b0-46d9-ae7f-ae0f80c7975a": [
+{
+"cc": [
+"JP"
+],
+"human": true,
+"q": "Q44315",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Hide (musician)",
+"es": "Hide",
+"fr": "Hide"
+},
+"year": 1964
 }
 ],
 "b409514e-0a3a-4948-8a95-20a0fef03a51": [
@@ -64566,6 +67843,24 @@
 "year": 1960
 }
 ],
+"b4b5b5a7-feff-47d0-9458-83d0d135a692": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q201562",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Hayley Williams",
+"es": "Hayley Williams",
+"fr": "Hayley Williams"
+},
+"year": 1988
+}
+],
 "b4d32cff-f19e-455f-86c4-f347d824ca61": [
 {
 "cc": [
@@ -64656,6 +67951,24 @@
 "es": "Gothic Voices"
 },
 "year": 1981
+}
+],
+"b5179744-f217-4455-9d8b-17b8d4fdeb93": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q265252",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Buckethead",
+"es": "Buckethead",
+"fr": "Buckethead"
+},
+"year": 1969
 }
 ],
 "b51c672b-85e0-48fe-8648-470a2422229f": [
@@ -65035,6 +68348,24 @@
 "fr": "The Stone Roses"
 },
 "year": 1983
+}
+],
+"b5ffc3aa-b868-4b88-905f-d73d51dbe51c": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q128121",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Mick Jagger",
+"es": "Mick Jagger",
+"fr": "Mick Jagger"
+},
+"year": 1943
 }
 ],
 "b60527cc-54f3-4bbe-a01b-dcf34c95ae14": [
@@ -66857,6 +70188,24 @@
 "year": 1980
 }
 ],
+"bb3cbea2-5ad4-4917-bc84-8a1975d40315": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q318755",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Talib Kweli",
+"es": "Talib Kweli",
+"fr": "Talib Kweli"
+},
+"year": 1975
+}
+],
 "bb54817c-6829-4ccc-bc58-030abb85c583": [
 {
 "cc": [
@@ -67517,6 +70866,22 @@
 "year": 1979
 }
 ],
+"bccfcba8-a996-4c8e-a51a-75e61b484b6a": [
+{
+"cc": [
+"VN"
+],
+"human": true,
+"q": "Q10758365",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Elvis Phương"
+},
+"year": 1945
+}
+],
 "bcd6af9f-afa8-43fd-b1be-acbbbb2f7dc7": [
 {
 "cc": [
@@ -67652,6 +71017,24 @@
 "year": 1967
 }
 ],
+"bd268536-b428-4e8f-b358-77b0622b62ff": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q318483",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Steve Lukather",
+"es": "Steve Lukather",
+"fr": "Steve Lukather"
+},
+"year": 1957
+}
+],
 "bd513de0-e42f-425e-ae46-817d7bc5fb1c": [
 {
 "cc": [
@@ -67666,6 +71049,24 @@
 "fr": "Archive (groupe)"
 },
 "year": 1994
+}
+],
+"bd53f9a7-8be9-46b0-bf7d-1deea3cb57bc": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q428223",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Robert Plant",
+"es": "Robert Plant",
+"fr": "Robert Plant"
+},
+"year": 1948
 }
 ],
 "bd74fb1e-9cc5-46d2-ac64-d44c358db201": [
@@ -68256,6 +71657,24 @@
 "year": 1986
 }
 ],
+"bf348cda-3377-4888-82dc-85bba1a2d50a": [
+{
+"cc": [
+"SE"
+],
+"human": true,
+"q": "Q380318",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Quorthon",
+"es": "Quorthon",
+"fr": "Quorthon"
+},
+"year": 1966
+}
+],
 "bf3f2266-33e7-42ae-a1f2-4066ded25dca": [
 {
 "cc": [
@@ -68575,6 +71994,24 @@
 "year": 2000
 }
 ],
+"bfe46b8e-0c14-41c3-9ffe-c7ce3b53d226": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q280657",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Paul Kantner",
+"es": "Paul Kantner",
+"fr": "Paul Kantner"
+},
+"year": 1941
+}
+],
 "bfef61c6-53c0-4a12-9a42-1411111e7402": [
 {
 "cc": [
@@ -68746,6 +72183,24 @@
 "fr": "The Firm (groupe)"
 },
 "year": 1984
+}
+],
+"c0926f5d-098c-4f29-a463-5489b43a273a": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q291077",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Neal Morse",
+"es": "Neal Morse",
+"fr": "Neal Morse"
+},
+"year": 1960
 }
 ],
 "c0a1179b-b14a-4d68-a3c1-1fdab16ed602": [
@@ -69212,6 +72667,24 @@
 "year": 1957
 }
 ],
+"c1f5d7c6-1bce-45f1-bb80-f9c74bb9c740": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q528323",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Bun B",
+"es": "Bun B",
+"fr": "Bun B"
+},
+"year": 1973
+}
+],
 "c1f8e226-75ea-4fe6-83ce-59c122bcbca4": [
 {
 "cc": [
@@ -69299,6 +72772,24 @@
 "year": 1948
 }
 ],
+"c2343600-2cd6-4a7e-a3f6-db5800933d1b": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q313941",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Brian Littrell",
+"es": "Brian Littrell",
+"fr": "Brian Littrell"
+},
+"year": 1975
+}
+],
 "c234fa42-e6a6-443e-937e-2f4b073538a3": [
 {
 "cc": [
@@ -69364,6 +72855,24 @@
 "en": "Night Lovell"
 },
 "year": 1997
+}
+],
+"c262b6bf-be56-4b26-bceb-42d7a27342f3": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q19201",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Mike Shinoda",
+"es": "Mike Shinoda",
+"fr": "Mike Shinoda"
+},
+"year": 1977
 }
 ],
 "c26ba79c-dedc-4eae-b42f-1a68ddc3c104": [
@@ -69820,6 +73329,24 @@
 "year": 1989
 }
 ],
+"c3649208-0ebe-449b-b1d7-4bd6c560f109": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q326538",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "John Fogerty",
+"es": "John Fogerty",
+"fr": "John Fogerty"
+},
+"year": 1945
+}
+],
 "c3694ddc-f7e5-40dd-9fad-90d11a2c50fa": [
 {
 "cc": [
@@ -70120,6 +73647,24 @@
 "year": 1957
 }
 ],
+"c4406045-e640-4cfe-8b88-4732cce314d4": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q371986",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Paul Weller",
+"es": "Paul Weller",
+"fr": "Paul Weller"
+},
+"year": 1958
+}
+],
 "c4442130-e7f2-40aa-bcab-b921cc45a365": [
 {
 "cc": [
@@ -70152,6 +73697,24 @@
 "fr": "Mumford and Sons"
 },
 "year": 2007
+}
+],
+"c45d161f-83ce-4464-ba41-44202e6916d9": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q602779",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Juicy J",
+"es": "Juicy J",
+"fr": "Juicy J"
+},
+"year": 1975
 }
 ],
 "c485632c-b784-4ee9-8ea1-c5fb365681fc": [
@@ -70580,6 +74143,42 @@
 "year": 2005
 }
 ],
+"c5cda118-797f-4124-aef2-f1ada89d3408": [
+{
+"cc": [
+"CU"
+],
+"human": true,
+"q": "Q345501",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Arturo Sandoval",
+"es": "Arturo Sandoval",
+"fr": "Arturo Sandoval"
+},
+"year": 1949
+}
+],
+"c5ce487b-0462-444e-a184-4de0fef7e028": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q350511",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Julian Casablancas",
+"es": "Julian Casablancas",
+"fr": "Julian Casablancas"
+},
+"year": 1978
+}
+],
 "c5e05e09-cae4-47c5-b0b5-6dfcb5e35186": [
 {
 "cc": [
@@ -70927,6 +74526,24 @@
 "fr": "Olivier Messiaen"
 },
 "year": 1908
+}
+],
+"c6f9dc60-8313-4a95-9edc-0b6913bf4159": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q331733",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Brian Welch",
+"es": "Brian Welch",
+"fr": "Brian Welch"
+},
+"year": 1970
 }
 ],
 "c7020c6d-cae9-4db3-92a7-e5c561cbad50": [
@@ -71543,6 +75160,25 @@
 "year": 1995
 }
 ],
+"c86c8f07-8e29-4adf-a8f8-69cd65093291": [
+{
+"cc": [
+"UY",
+"FR"
+],
+"human": true,
+"q": "Q456596",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Elli Medeiros",
+"es": "Elli Medeiros",
+"fr": "Elli Medeiros"
+},
+"year": 1956
+}
+],
 "c88d9941-9965-4188-a498-4c346646c072": [
 {
 "cc": [
@@ -71779,6 +75415,24 @@
 "fr": "The Cranberries"
 },
 "year": 1989
+}
+],
+"c995a379-60b9-404b-bd97-a7e2de0751d3": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q298255",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Rob Zombie",
+"es": "Rob Zombie",
+"fr": "Rob Zombie"
+},
+"year": 1965
 }
 ],
 "c99aa692-67a6-468f-9d97-b6e36c401f6b": [
@@ -72749,6 +76403,24 @@
 "year": 1985
 }
 ],
+"cbf9738d-8f81-4a92-bc64-ede09341652d": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q270935",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Chris Cornell",
+"es": "Chris Cornell",
+"fr": "Chris Cornell"
+},
+"year": 1964
+}
+],
 "cbfb9bcd-c5a0-4d7c-865f-2c641c171e1c": [
 {
 "cc": [
@@ -72970,6 +76642,24 @@
 "year": 1967
 }
 ],
+"cc7d3375-dabd-4091-8884-4638069f5909": [
+{
+"cc": [
+"CA"
+],
+"human": true,
+"q": "Q296039",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "James LaBrie",
+"es": "James LaBrie",
+"fr": "James LaBrie"
+},
+"year": 1963
+}
+],
 "cc7d4686-ea02-45fd-956e-94c1a322558c": [
 {
 "cc": [
@@ -73100,6 +76790,24 @@
 "fr": "George Michael"
 },
 "year": 1963
+}
+],
+"ccbdc2ab-1055-44d5-8417-a6b4898bf91b": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q317784",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Jermaine Jackson",
+"es": "Jermaine Jackson",
+"fr": "Jermaine Jackson"
+},
+"year": 1954
 }
 ],
 "ccbee8fa-1ec4-4e2b-aa95-d6e5fb2ef6de": [
@@ -73307,6 +77015,24 @@
 "year": 1986
 }
 ],
+"cd645207-1664-46af-9953-264e9ae54089": [
+{
+"cc": [
+"AU"
+],
+"human": true,
+"q": "Q40580",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Lisa Gerrard",
+"es": "Lisa Gerrard",
+"fr": "Lisa Gerrard"
+},
+"year": 1961
+}
+],
 "cd689e77-dfdd-4f81-b50c-5e5a3f5e38a4": [
 {
 "cc": [
@@ -73442,6 +77168,24 @@
 "year": 1950
 }
 ],
+"cdcd53c9-f37c-48cc-b7e3-dfe34be22e92": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q468815",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Peter Cetera",
+"es": "Peter Cetera",
+"fr": "Peter Cetera"
+},
+"year": 1944
+}
+],
 "cddcc6db-d909-494a-b98e-37620cb22d3d": [
 {
 "cc": [
@@ -73566,6 +77310,24 @@
 "fr": "Ini Kamoze"
 },
 "year": 1957
+}
+],
+"ce39ec95-5476-4c65-a862-fec96ff851ec": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q362422",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Vince Neil",
+"es": "Vince Neil",
+"fr": "Vince Neil"
+},
+"year": 1961
 }
 ],
 "ce3bc975-a76f-415b-a6cd-1e568c5714dd": [
@@ -73783,6 +77545,24 @@
 "fr": "Abbey Lincoln"
 },
 "year": 1930
+}
+],
+"ce8dbfe4-3ce7-41e9-9bb3-13e35c053318": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q19810",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Victoria Beckham",
+"es": "Victoria Beckham",
+"fr": "Victoria Beckham"
+},
+"year": 1974
 }
 ],
 "ce8ff7ff-b932-43ab-9f55-2ad79516480a": [
@@ -74033,6 +77813,24 @@
 "fr": "Leszek Możdżer"
 },
 "year": 1971
+}
+],
+"cf384395-7989-4d78-8fb1-8e9e1b6a712e": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q1680270",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "James Dean Bradfield",
+"es": "James Dean Bradfield",
+"fr": "James Dean Bradfield"
+},
+"year": 1969
 }
 ],
 "cf3a09cd-6374-4050-8b70-b4de5bafd681": [
@@ -74591,6 +78389,24 @@
 "fr": "Vivian Girls"
 },
 "year": 2007
+}
+],
+"d06f65d2-26e0-4d40-95e5-22592917eb52": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q44855",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Jackie Jackson",
+"es": "Jackie Jackson",
+"fr": "Jackie Jackson"
+},
+"year": 1951
 }
 ],
 "d074287e-1d8b-43f5-a2fd-58201a0b28ba": [
@@ -75308,6 +79124,24 @@
 "fr": "Maxwell (chanteur)"
 },
 "year": 1973
+}
+],
+"d2582c77-6b0f-4b2f-802f-8f3cad1a5fec": [
+{
+"cc": [
+"KR"
+],
+"human": true,
+"q": "Q20947093",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Jimin",
+"es": "Jimin",
+"fr": "Park Ji-min"
+},
+"year": 1995
 }
 ],
 "d25fa5a6-92bf-46a3-8bf7-31149b62eb84": [
@@ -76250,6 +80084,24 @@
 "year": 1961
 }
 ],
+"d4659efb-b8eb-4f03-95e9-f69ce35967a9": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q336640",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "David Byrne",
+"es": "David Byrne",
+"fr": "David Byrne (musicien)"
+},
+"year": 1952
+}
+],
 "d4748ea9-0a87-4480-90ee-3b373e2eea1c": [
 {
 "cc": [
@@ -76380,6 +80232,24 @@
 "fr": "Phuture"
 },
 "year": null
+}
+],
+"d4c94cd6-dd98-48c2-b1d0-6d4620c350d5": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q214466",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Nick Carter",
+"es": "Nick Carter",
+"fr": "Nick Carter (chanteur)"
+},
+"year": 1980
 }
 ],
 "d4d17620-fd97-4574-92a8-a2cb7e72ce42": [
@@ -76544,6 +80414,24 @@
 "fr": "Bullet for My Valentine"
 },
 "year": 1998
+}
+],
+"d547b148-cf1f-421b-9464-ce7411ba44b8": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q488994",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Dave Gahan",
+"es": "Dave Gahan",
+"fr": "Dave Gahan"
+},
+"year": 1962
 }
 ],
 "d5480c73-1990-4cc5-9b06-a3bc0482e9de": [
@@ -77126,6 +81014,24 @@
 "en": "Takako Minekawa"
 },
 "year": 1969
+}
+],
+"d6c37074-0155-46a3-8af2-338a4f625afc": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q192936",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Nick Mason",
+"es": "Nick Mason",
+"fr": "Nick Mason"
+},
+"year": 1944
 }
 ],
 "d6d45dda-2377-4faa-947b-e071efa085c0": [
@@ -77724,6 +81630,24 @@
 "es": "Frank Wilson"
 },
 "year": 1940
+}
+],
+"d8433dee-d1a8-4b40-b27c-40bc53481167": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q320621",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Izzy Stradlin",
+"es": "Izzy Stradlin",
+"fr": "Izzy Stradlin"
+},
+"year": 1962
 }
 ],
 "d846000e-71cf-4eb3-a462-9badab2c3eca": [
@@ -78770,6 +82694,24 @@
 "year": 1983
 }
 ],
+"dbbc47a5-1338-4830-9298-a8d0b11c0a46": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q217280",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Joss Stone",
+"es": "Joss Stone",
+"fr": "Joss Stone"
+},
+"year": 1987
+}
+],
 "dbc5809c-7837-4b6f-961e-340d64fbb41c": [
 {
 "cc": [
@@ -79662,6 +83604,24 @@
 "year": 1987
 }
 ],
+"de4fb068-339a-4fb1-b91a-65a93b8fb3d3": [
+{
+"cc": [
+"DE"
+],
+"human": true,
+"q": "Q310941",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Michael Kiske",
+"es": "Michael Kiske",
+"fr": "Michael Kiske"
+},
+"year": 1968
+}
+],
 "de548477-205e-4802-8908-e71d3ad67be0": [
 {
 "cc": [
@@ -80295,6 +84255,24 @@
 "year": 1969
 }
 ],
+"e08ac443-f1d2-4666-abd1-fa5859592981": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q491583",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Martin Gore",
+"es": "Martin Gore",
+"fr": "Martin L. Gore"
+},
+"year": 1961
+}
+],
 "e08f0176-5de9-4452-8d39-00e5ab2429cc": [
 {
 "cc": [
@@ -80814,6 +84792,24 @@
 "fr": "Kiss (groupe américain)"
 },
 "year": 1973
+}
+],
+"e1fae725-6396-4ea7-a047-03ef4d4502a1": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q175102",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Jordan Rudess",
+"es": "Jordan Rudess",
+"fr": "Jordan Rudess"
+},
+"year": 1956
 }
 ],
 "e204ed91-3684-4561-b29b-d0b53f8459a7": [
@@ -81518,6 +85514,24 @@
 "year": 1942
 }
 ],
+"e42680f7-e439-4666-9c2c-536c2b3c6db3": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q754094",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Rob Thomas (musician)",
+"es": "Rob Thomas",
+"fr": "Rob Thomas (chanteur)"
+},
+"year": 1972
+}
+],
 "e4356a15-5acc-400d-a707-592d66922e28": [
 {
 "cc": [
@@ -81549,6 +85563,24 @@
 "fr": "Butcher Babies"
 },
 "year": 2010
+}
+],
+"e43bc702-b387-44eb-865b-3e4f93461c44": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q297462",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Marty Friedman",
+"es": "Marty Friedman",
+"fr": "Marty Friedman"
+},
+"year": 1962
 }
 ],
 "e43f8c07-2d2e-47fd-8279-dc0e9880882c": [
@@ -81631,6 +85663,24 @@
 "year": 1949
 }
 ],
+"e471b63c-c3b5-4f62-a971-cd0b2273838f": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q486063",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Serj Tankian",
+"es": "Serj Tankian",
+"fr": "Serj Tankian"
+},
+"year": 1967
+}
+],
 "e48cbe61-1bf5-4af4-aca7-70f9f0f74f1c": [
 {
 "cc": [
@@ -81655,6 +85705,24 @@
 "en": "Frankie Cosmos (band)"
 },
 "year": null
+}
+],
+"e49f69da-17d5-4c5c-bac0-dadcb0e588f5": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q185343",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Mark Knopfler",
+"es": "Mark Knopfler",
+"fr": "Mark Knopfler"
+},
+"year": 1949
 }
 ],
 "e49faca1-5796-4c9f-8e3a-f4109b1cf2f2": [
@@ -81769,6 +85837,25 @@
 "fr": "Memphis Slim"
 },
 "year": 1915
+}
+],
+"e4d32f51-bc57-42a4-8165-b80f7a86496d": [
+{
+"cc": [
+"DE",
+"DD"
+],
+"human": true,
+"q": "Q159099",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Nina Hagen",
+"es": "Nina Hagen",
+"fr": "Nina Hagen"
+},
+"year": 1955
 }
 ],
 "e4d7cfe5-0bed-46cf-acad-ab9a4dcb7aa6": [
@@ -82210,6 +86297,24 @@
 "year": 1981
 }
 ],
+"e5fa0175-2e93-4ca7-90c3-33f239381252": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q202733",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Tony Iommi",
+"es": "Tony Iommi",
+"fr": "Tony Iommi"
+},
+"year": 1948
+}
+],
 "e605aaba-e920-456a-9c8a-0836c46d4764": [
 {
 "cc": [
@@ -82278,6 +86383,24 @@
 "year": 1980
 }
 ],
+"e62f6374-7e6f-4492-bb4a-3a1c62366e61": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q453600",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Anthony Phillips",
+"es": "Anthony Phillips",
+"fr": "Anthony Phillips"
+},
+"year": 1951
+}
+],
 "e631bb92-3e2b-43e3-a2cb-b605e2fb53bd": [
 {
 "cc": [
@@ -82342,6 +86465,24 @@
 "year": 1992
 }
 ],
+"e64bf907-c90f-4cf1-bd0c-81593b42d4d9": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q211696",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Keith Moon",
+"es": "Keith Moon",
+"fr": "Keith Moon"
+},
+"year": 1946
+}
+],
 "e659c09d-8ec1-43d8-ab3f-72630b926157": [
 {
 "cc": [
@@ -82403,6 +86544,24 @@
 "fr": "Litfiba"
 },
 "year": 1980
+}
+],
+"e68b06a4-d47f-432e-89d8-db43c48a2726": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q435780",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Sammy Hagar",
+"es": "Sammy Hagar",
+"fr": "Sammy Hagar"
+},
+"year": 1947
 }
 ],
 "e6cb4a73-6253-41c9-9450-f1862d30584e": [
@@ -83383,6 +87542,24 @@
 "fr": "Antipop Consortium"
 },
 "year": null
+}
+],
+"e90f9815-221d-4e10-8675-e75c07988113": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q370560",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "David Crosby",
+"es": "David Crosby",
+"fr": "David Crosby"
+},
+"year": 1941
 }
 ],
 "e919b253-da5b-4aae-a444-6a368376a2d6": [
@@ -84656,6 +88833,24 @@
 "year": 1930
 }
 ],
+"ecfeacaf-0399-470f-8207-d1c646569fd0": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q539955",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Richard Thompson (musician)",
+"es": "Richard Thompson (músico)",
+"fr": "Richard Thompson (musicien)"
+},
+"year": 1949
+}
+],
 "ed241876-0c9e-4af9-b8d6-2dc41d3e438f": [
 {
 "cc": [
@@ -85060,6 +89255,24 @@
 "en": "Teddy Killerz"
 },
 "year": null
+}
+],
+"ee58c59f-8e7f-4430-b8ca-236c4d3745ae": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q332032",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Alice Cooper",
+"es": "Alice Cooper",
+"fr": "Alice Cooper"
+},
+"year": 1948
 }
 ],
 "ee74058b-5335-4dac-a672-a364faaa03d2": [
@@ -85724,6 +89937,24 @@
 "year": 1965
 }
 ],
+"f032428d-9454-4044-a83c-9a34cbfa6244": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q453330",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Mike Love",
+"es": "Mike Love",
+"fr": "Mike Love"
+},
+"year": 1941
+}
+],
 "f035837e-4117-438d-a524-cacf43500e68": [
 {
 "cc": [
@@ -85895,6 +90126,24 @@
 "year": 1949
 }
 ],
+"f09d2950-e3c6-47b2-b21c-2bad2cd3f616": [
+{
+"cc": [
+"KR"
+],
+"human": true,
+"q": "Q21075020",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Suga",
+"es": "Suga",
+"fr": "Suga"
+},
+"year": 1993
+}
+],
 "f0bf4fa0-028e-452f-82d3-7d4375e105dd": [
 {
 "cc": [
@@ -85987,6 +90236,24 @@
 "year": null
 }
 ],
+"f0ed72a3-ae8f-4cf7-b51d-2696a2330230": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q189599",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Keith Richards",
+"es": "Keith Richards",
+"fr": "Keith Richards"
+},
+"year": 1943
+}
+],
 "f0ed9f50-70b9-4406-9374-7d76ae21a04a": [
 {
 "cc": [
@@ -86049,6 +90316,24 @@
 "en": "Ram Trilogy"
 },
 "year": null
+}
+],
+"f1571db1-c672-4a54-a2cf-aaa329f26f0b": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q188980",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "John Frusciante",
+"es": "John Frusciante",
+"fr": "John Frusciante"
+},
+"year": 1970
 }
 ],
 "f15d2f13-6de2-434f-a6dc-ac1ce45d9636": [
@@ -86553,6 +90838,24 @@
 "year": 2006
 }
 ],
+"f20ba447-269a-445a-9347-c1ec8632c455": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q163211",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Lita Ford",
+"es": "Lita Ford",
+"fr": "Lita Ford"
+},
+"year": 1958
+}
+],
 "f22942a1-6f70-4f48-866e-238cb2308fbd": [
 {
 "cc": [
@@ -86602,6 +90905,24 @@
 "fr": "Septicflesh"
 },
 "year": 1990
+}
+],
+"f23feff0-ed20-4e9c-ae45-4ff68a83be70": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q346607",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Dee Dee Ramone",
+"es": "Dee Dee Ramone",
+"fr": "Dee Dee Ramone"
+},
+"year": 1951
 }
 ],
 "f2492c31-54a8-4347-a1fc-f81f72873bbf": [
@@ -86723,6 +91044,24 @@
 "nl": "Porter Ricks"
 },
 "year": null
+}
+],
+"f2da4752-8db0-4e54-8f30-680acaa8e1cf": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q251865",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Duff McKagan",
+"es": "Duff McKagan",
+"fr": "Duff McKagan"
+},
+"year": 1964
 }
 ],
 "f2ddd6e8-ef48-4d65-8940-a755491a5fde": [
@@ -86927,6 +91266,24 @@
 "es": "Totem (banda)"
 },
 "year": 1971
+}
+],
+"f3698376-35b6-4d16-a27d-448c31d454b3": [
+{
+"cc": [
+"NL"
+],
+"human": true,
+"q": "Q455959",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Arjen Lucassen",
+"es": "Arjen Lucassen",
+"fr": "Arjen Anthony Lucassen"
+},
+"year": 1960
 }
 ],
 "f37b3f31-b1f8-4b88-8cb5-b34f709b17d7": [
@@ -87416,6 +91773,24 @@
 "year": 1979
 }
 ],
+"f4eb8346-052d-4a5c-8393-cba3aeadb4d9": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q315811",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Steve Hackett",
+"es": "Steve Hackett",
+"fr": "Steve Hackett"
+},
+"year": 1950
+}
+],
 "f4fdbb4c-e4b7-47a0-b83b-d91bbfcfa387": [
 {
 "cc": [
@@ -87565,6 +91940,24 @@
 "fr": "Rosetta Tharpe"
 },
 "year": 1915
+}
+],
+"f563a1a9-069b-41ed-8b3b-e1b1a6f5b34b": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q448837",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "André 3000",
+"es": "André 3000",
+"fr": "André 3000"
+},
+"year": 1975
 }
 ],
 "f57e14e4-b030-467c-b202-539453f504ec": [
@@ -87880,6 +92273,24 @@
 "fr": "The Dells"
 },
 "year": 1952
+}
+],
+"f68af171-56ab-49cb-a8c2-977738f1860e": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q1046612",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Tom Chaplin",
+"es": "Tom Chaplin",
+"fr": "Tom Chaplin"
+},
+"year": 1979
 }
 ],
 "f68b47aa-a7e0-4e2e-bf6a-f6e23e88fec8": [
@@ -89181,6 +93592,24 @@
 "year": 1471
 }
 ],
+"fa7dae50-95f8-434b-af06-c8cdb3c9471a": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q357476",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Blaze Bayley",
+"es": "Blaze Bayley",
+"fr": "Blaze Bayley"
+},
+"year": 1963
+}
+],
 "fa927f59-d443-418a-b741-e557208aaf09": [
 {
 "cc": [
@@ -89263,6 +93692,24 @@
 "year": 1987
 }
 ],
+"fac0f203-eb89-4d34-a3c5-8e353356d756": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q229153",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Michelle Williams (singer)",
+"es": "Michelle Williams (cantante)",
+"fr": "Michelle Williams (chanteuse)"
+},
+"year": 1979
+}
+],
 "fac3ff34-6ba4-425a-8f01-b181ef4a908a": [
 {
 "cc": [
@@ -89328,6 +93775,24 @@
 "fr": "The Marvelettes"
 },
 "year": 1960
+}
+],
+"facf743e-1231-410d-bdf1-9ba11a6a4f3c": [
+{
+"cc": [
+"JP"
+],
+"human": true,
+"q": "Q11668651",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Masayoshi Takanaka",
+"es": "Masayoshi Takanaka",
+"fr": "Masayoshi Takanaka"
+},
+"year": 1953
 }
 ],
 "fae59483-47cf-4499-aa30-f07c120983dd": [
@@ -89396,6 +93861,24 @@
 "year": 1998
 }
 ],
+"fb147b8f-0144-4418-acaa-90b2d9779840": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q26933",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Pete Townshend",
+"es": "Pete Townshend",
+"fr": "Pete Townshend"
+},
+"year": 1945
+}
+],
 "fb1a9668-ccfc-4177-a0b5-494e613893e0": [
 {
 "cc": [
@@ -89408,6 +93891,24 @@
 "en": "Metro Area"
 },
 "year": null
+}
+],
+"fb56cc34-2ab1-4621-ac18-9bf2895e5f4f": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q335184",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Graham Coxon",
+"es": "Graham Coxon",
+"fr": "Graham Coxon"
+},
+"year": 1969
 }
 ],
 "fb5d53ea-6090-49cd-b8ab-0d200bacf4c3": [
@@ -89598,6 +94099,24 @@
 "year": 2013
 }
 ],
+"fc0a5289-4b77-4246-9c8d-857c8b617f5d": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q4039",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Art Garfunkel",
+"es": "Art Garfunkel",
+"fr": "Art Garfunkel"
+},
+"year": 1941
+}
+],
 "fc0fa262-6197-4c29-8e22-22f0e369856a": [
 {
 "cc": [
@@ -89646,6 +94165,24 @@
 "fr": "Bahamadia"
 },
 "year": 1966
+}
+],
+"fc4568b6-cbe3-4a3d-8409-28510c19e3e2": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q432552",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "KRS-One",
+"es": "KRS-One",
+"fr": "KRS-One"
+},
+"year": 1965
 }
 ],
 "fc4612dc-001e-49f9-b96d-5cbf04f3dd2b": [
@@ -89813,6 +94350,24 @@
 "fr": "Alt-J"
 },
 "year": 2008
+}
+],
+"fcbc2086-5863-4659-b03d-44be704697d2": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q164757",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "John McLaughlin (musician)",
+"es": "John McLaughlin",
+"fr": "John McLaughlin (musicien)"
+},
+"year": 1942
 }
 ],
 "fcc0e623-435b-4a46-b9b3-73823e22e1ec": [
@@ -90489,6 +95044,24 @@
 "year": 1985
 }
 ],
+"fee8e843-e411-487e-91e0-225e249d8d7e": [
+{
+"cc": [
+"IE"
+],
+"human": true,
+"q": "Q235143",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Sharon Corr",
+"es": "Sharon Corr",
+"fr": "Sharon Corr"
+},
+"year": 1970
+}
+],
 "fee950a2-e68c-4e76-b1ae-ff6efdf68b11": [
 {
 "cc": [
@@ -90620,6 +95193,24 @@
 "fr": "The Mamas and the Papas"
 },
 "year": 1965
+}
+],
+"ff2a0e30-aec1-44dd-ae06-dc78877f512d": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q205230",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Ian Gillan",
+"es": "Ian Gillan",
+"fr": "Ian Gillan"
+},
+"year": 1945
 }
 ],
 "ff2f225e-a49e-47ee-866a-d4606c4e3fea": [

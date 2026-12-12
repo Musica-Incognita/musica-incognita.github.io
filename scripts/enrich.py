@@ -6,6 +6,7 @@
   mbrg    pour les albums non trouvés : liste complète des release groups MusicBrainz
   mbdisc  taille de la discographie (albums studio) -> nombre d'albums affichés par artiste
   export  écrit data/cache/musicbrainz.json pour build.py
+  members membres des groupes (relations MusicBrainz) -> data/cache/members.json (après export)
   wiki    Wikidata (CC0), par identifiant MusicBrainz : article Wikipédia dans chaque langue du site, pays et date
           (naissance ou création) pour le contrôle croisé -> data/cache/wikidata.json (après export)
 
@@ -376,9 +377,9 @@ def stage_export(artists):
             h = match_album(x["t"], rgs, x.get("y"), x.get("k"))
             if h:
                 albums[x["t"]] = {"y": h.get("y"), "id": h["id"], "title": h["t"]}
-            elif c["mbid"] in full:  # seulement si la discographie a été interrogée
                 if h.get("type") == "Single" and not x.get("k"):  # pas un album : signalé par build.py
                     albums[x["t"]]["single"] = True
+            elif c["mbid"] in full:  # seulement si la discographie a été interrogée
                 report.append(f"ALBUM?\t{a['name']}\t{x['t']} ({x.get('y')})")
         if not albums and a["albums"] and c["mbid"] in full:
             report.append(f"MATCH-DOUTEUX\t{a['name']}\t{c['name']} [{c.get('country')}] {c.get('dis')}")
@@ -435,6 +436,45 @@ def stage_mbdisc(artists):
             jsave("mb_disc.json", disc); print(f"  {i}/{len(todo)} (réessais : {_stats['retry']})", end="\r", flush=True)
     jsave("mb_disc.json", disc)
     print()
+
+
+def stage_members(artists):
+    """Membres des groupes identifiés (relation « member of band » de MusicBrainz), membres passés compris : pour relier un
+    groupe à la carrière solo de ses membres. Cache data/cache/raw/mb_members.json : {mbid du groupe: [membre]}, [] =
+    aucun ; sortie data/cache/members.json, par identifiant d'artiste. Un membre de tournée ou un invité
+    (attribut « guest » ou « minor ») est écarté. """
+    raw = jload("mb_members.json", {})
+    mb = json.loads((ROOT / "data" / "cache" / "musicbrainz.json").read_text(encoding="utf-8"))  # écrit par export
+    groups = {k: mb[k]["mbid"] for k in artists if mb.get(k, {}).get("mbid") and mb[k].get("type") != "Person"}
+    todo = [m for m in dict.fromkeys(groups.values()) if m not in raw]
+    print(f"[members] {len(todo)} groupes à lire")
+
+    def save():
+        jsave("mb_members.json", raw)
+        out = {k: raw[m] for k, m in groups.items() if raw.get(m)}
+        write(ROOT / "data" / "cache" / "members.json", json.dumps(out, ensure_ascii=False, indent=0, sort_keys=True))
+        return out
+    save()  # membres déjà connus : utilisables par build.py sans attendre la fin
+    for i, m in enumerate(todo):
+        try:
+            d = get(f"https://musicbrainz.org/ws/2/artist/{m}?inc=artist-rels&fmt=json")
+        except NetworkError:
+            continue
+        people = {}
+        for r in (d or {}).get("relations", []):
+            x = r.get("artist") or {}
+            if r.get("type") != "member of band" or r.get("direction") != "backward" or x.get("type") not in (None, "Person"):
+                continue
+            if {"guest", "minor"} & set(r.get("attributes") or []):
+                continue
+            # plusieurs périodes : une seule entrée, de la première arrivée au dernier départ (None : toujours membre)
+            p = people.setdefault(x["id"], {"mbid": x["id"], "name": x["name"], "spans": []})
+            p["spans"].append([(r.get("begin") or "")[:4], (r.get("end") or "")[:4] if r.get("ended") else None])
+        raw[m] = list(people.values())
+        if i % 25 == 0:
+            save(); print(f"  {i}/{len(todo)} (réessais : {_stats['retry']})", end="\r", flush=True)
+    out = save()
+    print(f"\n[members] {len(out)} groupes avec des membres connus, {len({p['mbid'] for l in out.values() for p in l})} personnes")
 
 
 # ordre par défaut : mbdisc après export, dont il lit le résultat (identifiants des artistes ajoutés)
@@ -673,7 +713,7 @@ def wiki_by_title(artists, mb, by_mbid, langs):
     print(f"\n[wiki] {len(out)} artistes reliés par le titre de leur article")
 
 
-STAGES = {"mb": stage_mb, "mbrg": stage_mbrg, "export": stage_export, "mbdisc": stage_mbdisc, "wiki": stage_wiki}
+STAGES = {"mb": stage_mb, "mbrg": stage_mbrg, "export": stage_export, "mbdisc": stage_mbdisc, "members": stage_members, "wiki": stage_wiki}
 
 def retry_empty():
     """Retire du cache les recherches et listes de release groups vides : elles seront redemandées."""

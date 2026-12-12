@@ -59,8 +59,8 @@ Hanson | US | m | Middle of Nowhere (1997)
 Spice Girls | GB | f | Spice (1996)
 
 ## Baroque pop & sunshine pop | baroque-pop-sunshine-pop | 1965-1970 | Pop orchestrale, harmonies vocales, arrangements de cordes et de cuivres.
-The Beach Boys | US | m | Pet Sounds (1966); Smiley Smile (1967); Sunflower (1970)
-Scott Walker | US | | Scott 4 (1969); Scott 3 (1969); Scott 2 (1968)
+The Beach Boys | US | m | Pet Sounds (1966); Smiley Smile (1967); Sunflower (1970); Surfer Girl (1963)
+Scott Walker | US | | Scott 4 (1969); Scott 3 (1969); Scott 2 (1968); Tilt (1995)
 The Left Banke | US | m | Walk Away Renée/Pretty Ballerina (1967)
 Harry Nilsson | US | | Nilsson Schmilsson (1971); Harry (1969); The Point! (1971)
 Van Dyke Parks | US | | Song Cycle (1968)
@@ -93,6 +93,17 @@ Christine McVie | GB | f | Christine McVie (1984)
 Paul Simon | US | | Graceland (1986); Paul Simon (1972); Still Crazy After All These Years (1975)
 Randy Newman | US | | Sail Away (1972); Good Old Boys (1974); 12 Songs (1970)
 Christopher Cross | US | | Christopher Cross (1979); Another Page (1983)
+Donald Fagen | US | m | The Nightfly (1982); Kamakiriad (1993); Morph the Cat (2006)
+Mike Love | US | m | Looking Back with Love (1981); Unleash the Love (2017)
+Karen Carpenter | US | f | Karen Carpenter (1996)
+Jeff Lynne | GB | m | Armchair Theatre (1990); Long Wave (2012)
+Steve Lukather | US | m | Lukather (1989); Candyman (1994); Ever Changing Times (2008)
+Art Garfunkel | US | m | Angel Clare (1973); Breakaway (1975); Fate for Breakfast (1979)
+Barry Gibb | GB | m | Now Voyager (1984); In the Now (2016)
+Robin Gibb | GB | m | Robin's Reign (1970); How Old Are You? (1983); Secret Agent (1984)
+Don Henley | US | m | The End of the Innocence (1989); Building the Perfect Beast (1984); I Can't Stand Still (1982)
+Lindsey Buckingham | US | m | Law and Order (1981); Go Insane (1984); Out of the Cradle (1992); Under the Skin (2006)
+Eric Carmen | US | m | Eric Carmen (1975); Boats Against the Current (1977)
 
 ## Adult contemporary | adult-contemporary | 1975-1996 | La pop adulte des radios : ballades, production soignée et grandes voix.
 @Phil Collins
@@ -104,6 +115,8 @@ k.d. lang | CA | f | Ingénue (1992); Shadowland (1988)
 Cher | US | f | Believe (1998); Gypsys, Tramps & Thieves (1971)
 Bette Midler | US | f | The Divine Miss M (1972)
 The Corrs | IE | fx | Forgiven, Not Forgotten (1995); In Blue (2000)
+Brian Littrell | US | m | Welcome Home (2006)
+Peter Cetera | US | m | Solitude/Solitaire (1986); One More Story (1988)
 
 ## Pop 80s | 80s-pop | 1980-1990 | Les superstars de l'ère MTV.
 @Prince
@@ -128,6 +141,7 @@ Olivia Newton-John | AU | f | Physical (1981)
 Irene Cara | US | f | What a Feelin' (1983)
 Scandal | US | fx | Warrior (1984)
 The Power Station | GB | m | The Power Station (1985) [groupe] > Duran Duran, Chic
+Freddie Mercury | GB | m | Mr. Bad Guy (1985); Barcelona (1988)
 
 ## Synth-pop | synth-pop | 1979-1990 | La pop jouée aux synthés et boîtes à rythmes, de Sheffield à Basildon.
 @Kraftwerk : The Man-Machine
@@ -150,6 +164,10 @@ Hot Chip | GB | m | * groupe
 Junior Boys | CA | m | * groupe
 Molly Nilsson | SE | f | History (2011); Zenith (2015)
 Erasure | GB | | * groupe
+Dave Gahan | GB | m | Paper Monsters (2003); Hourglass (2007)
+Martin Gore | GB | m | Counterfeit² (2003); MG (2015)
+Roland Orzabal | GB | m | Tomcats Screaming Outside (2001)
+Karl Bartos | DE | m | Communication (2003); Off the Record (2013)
 
 ## Sophisti-pop | sophisti-pop | 1982-1989 | La pop britannique en costume : jazz, soul et production léchée, mélancolie élégante.
 Sade
@@ -189,6 +207,9 @@ Jacob Collier | GB | | In My Room (2016); Djesse Vol. 1 (2018); Djesse Vol. 3 (2
 Zola Jesus | US | f | Stridulum II (2010); Conatus (2011)
 The Good, the Bad & the Queen | GB | m | The Good, the Bad & the Queen (2007) [groupe] > Blur, Gorillaz, The Clash, The Verve, Tony Allen
 FFS | GB | m | FFS (2015) [groupe] > Franz Ferdinand, Sparks
+Damon Albarn | GB | m | Everyday Robots (2014); The Nearer the Fountain, More Pure the Stream Flows (2021)
+David Byrne | US | m | Rei Momo (1989); American Utopia (2018); Grown Backwards (2004)
+David Sylvian | GB | m | Secrets of the Beehive (1987); Brilliant Trees (1984); Gone to Earth (1986)
 
 ## New age & musiques celtiques | new-age-celtic-music | 1973-2000 | Nappes, harpes, chœurs éthérés : Enya, Mike Oldfield et le grand public planant.
 @Dead Can Dance : Into the Labyrinth
@@ -207,6 +228,8 @@ Peter Kater | US | | Dancing on Water (2016); Wings (2018)
 White Sun | US | fx | White Sun II (2016); Mystic Mirror (2022)
 Carla Patullo | US | f | So She Howls (2023)
 Iasos | US | | * solo
+David Bryan | US | m | On a Full Moon (1995); Lunar Eclipse (2000)
+Lisa Gerrard | AU | f | The Mirror Pool (1995); The Silver Tree (2006)
 
 ## Eurodance | eurodance | 1990-1999 | Kicks 4/4, refrains chantés par des voix féminines, couplets rappés : les tubes européens des années 90.
 2 Unlimited | NL | fx | Get Ready! (1992); No Limits! (1993)
@@ -229,6 +252,7 @@ O-Zone | MD | m | DiscO-Zone (2004)
 Akcent | RO | m | French Kiss with Kylie (2006)
 Aqua | DK | fx | Aquarium (1997)
 Technotronic | BE | fx | Pump Up the Jam (1989)
+Lene Nystrøm | NO | f | Play with Me (2003)
 
 ## Singer-songwriters pop & rock (80s-2020s) | pop-rock-singer-songwriters | 1980-2025 | Grandes plumes et voix solistes au-delà des scènes indé.
 Joni Mitchell | CA |
@@ -272,6 +296,10 @@ Mary Lambert | US | f | Heart on My Sleeve (2014)
 Indigo Girls | US | f | Indigo Girls (1989); Rites of Passage (1992)
 Traveling Wilburys | US | m | Traveling Wilburys Vol. 1 (1988); Traveling Wilburys Vol. 3 (1990) [groupe] > The Beatles, George Harrison, Bob Dylan, Tom Petty and the Heartbreakers, Roy Orbison
 SuperHeavy | GB | fx | SuperHeavy (2011) [groupe] > The Rolling Stones, Eurythmics, Damian Marley, A. R. Rahman
+David Knopfler | GB | m | Release (1983); Ship of Dreams (2004)
+Rob Thomas | US | m | ...Something to Be (2005); Cradlesong (2009)
+Eddie Vedder | US | m | Ukulele Songs (2011); Earthling (2022)
+Ray Davies | GB | m | Other People's Lives (2006); Working Man's Café (2007)
 
 ## Twee pop & C86 | twee-pop-c86 | 1986-1995 | Guitares claires, voix fragiles et naïveté assumée : l'indie pop des fanzines et des labels Sarah et K.
 @Heavenly
@@ -289,6 +317,7 @@ Talulah Gosh | GB | fx | Backwash (1996, compil)
 @Tindersticks
 The Divine Comedy | GB | m | Casanova (1996)
 Final Fantasy | CA | m | He Poos Clouds (2006)
+Sean Lennon | US | m | Into the Sun (1998); Friendly Fire (2006)
 
 ## Pop expérimentale & indie pop 2000s | experimental-indie-pop | 2002-2015 | Animal Collective, Dirty Projectors, Deerhunter : pop indé aventureuse.
 @Animal Collective
@@ -341,6 +370,8 @@ Tami T | SE | f | High Pitched and Moist (2019)
 Atoms for Peace | GB | m | Amok (2013) [groupe] > Radiohead, Red Hot Chili Peppers, Beck
 Róisín Murphy | IE | f | * solo
 Chromeo | CA | | * groupe
+Thom Yorke | GB | m | The Eraser (2006); ANIMA (2019); Tomorrow's Modern Boxes (2014)
+Nicola Roberts | GB | f | Cinderella's Eyes (2011)
 
 ## Hypnagogic pop | hypnagogic-pop | 1976-2011 | La pop vue à travers une VHS usée : souvenirs de radio FM, synthés flous et lo-fi.
 R. Stevie Moore | US | | Phonography (1976)
@@ -350,7 +381,7 @@ James Ferraro | US | | Far Side Virtual (2011)
 Ford & Lopatin | US | m | Channel Pressure (2011)
 
 ## Bedroom pop | bedroom-pop | 2017-2022 | La pop enregistrée seul dans sa chambre et partagée en ligne : guitares douces, voix proches, mélodies intimes.
-Steve Lacy
+@Steve Lacy : Apollo XXI
 @Clairo
 Mac DeMarco
 Rex Orange County | GB | | Apricot Princess (2017)
@@ -415,6 +446,19 @@ Rina Sawayama | GB | f | Sawayama (2020)
 Jennifer Lopez | US | f | J.Lo (2001); On the 6 (1999)
 LSD | US | fx | Labrinth, Sia & Diplo Present... LSD (2019) [groupe] > Sia, Diplo, Major Lazer
 Clean Bandit | GB | | * groupe
+Cheryl | GB | f | 3 Words (2009); Messy Little Raindrops (2010); A Million Lights (2012)
+Nadine Coyle | IE | f | Insatiable (2010)
+Niall Horan | IE | m | Flicker (2017); Heartbreak Weather (2020); The Show (2023)
+Louis Tomlinson | GB | m | Walls (2020); Faith in the Future (2022)
+Liam Payne | GB | m | LP1 (2019)
+Melanie C | GB | f | Northern Star (1999); Reason (2003); Beautiful Intentions (2005)
+Victoria Beckham | GB | f | Victoria Beckham (2001)
+Geri Halliwell | GB | f | Schizophonic (1999); Scream If You Wanna Go Faster (2001)
+Emma Bunton | GB | f | Free Me (2004); A Girl Like Me (2001); Life in Mono (2006)
+Nick Carter | US | m | Now or Never (2002); I'm Taking Off (2011)
+AJ McLean | US | m | Have It All (2010)
+Andrea Corr | IE | f | Ten Feet High (2007); Lifelines (2011)
+Patrick Stump | US | m | Soul Punk (2011)
 
 ## Hyperpop & PC Music | hyperpop-pc-music | 2014-2025 | Pop numérique exagérée, voix pitchées, maximalisme queer.
 SOPHIE | GB | f | Oil of Every Pearl's Un-Insides (2018); Product (2015, compil); Sophie (2024)
@@ -508,6 +552,7 @@ Junko Ohashi | JP | f | Magical (1984)
 Happy End | JP | m | Kazemachi Roman (1971)
 Yumi Arai | JP | f | Hikōki-gumo (1973)
 Sandii & the Sunsetz | JP | fx | Immigrants (1982)
+Masayoshi Takanaka | JP | m | Seychelles (1976); An Insatiable High (1977); The Rainbow Goblins (1981)
 
 ## Techno-pop japonais | japanese-techno-pop | 1978-1990 | YMO et la scène tokyoïte qui a inventé une électro-pop futuriste.
 Yellow Magic Orchestra | JP | m | Solid State Survivor (1979); BGM (1981); Technodelic (1981)
@@ -546,6 +591,7 @@ Morning Musume | JP | f | Second Morning (1999)
 Perfume | JP | f | GAME (2008)
 Kyary Pamyu Pamyu | JP | f | Pamyu Pamyu Revolution (2012)
 Yoasobi | JP | fx | The Book (2021)
+Maki Goto | JP | f | Makking Gold 1 (2004); 3rd Station (2005)
 
 ## J-rock & indie japonais | j-rock-japanese-indie | 1990-2025 | Rock japonais : de Number Girl à Shiina Ringo.
 Melt-Banana | JP |
@@ -575,6 +621,8 @@ Theatre Brook | JP | m | Talisman (1996)
 Thee Michelle Gun Elephant | JP | m | High Time (1996)
 Tamio Okuda | JP | m | Matatabi (1998)
 Puffy AmiYumi | JP | f | Jet CD (1998) > Tamio Okuda
+hide | JP | m | Hide Your Face (1994); Psyence (1996); Ja, Zoo (1998)
+Kaela Kimura | JP | f | Circle (2006); +1 (2008); Hocus Pocus (2009)
 
 ## Folk & rock coréens | korean-folk-rock | 1968-1999 | Le rock psychédélique de Shin Joong-hyun, le folk contestataire des années 70, le rock et la chanson militante des années 80.
 Kim Min-ki | KR | m | Kim Min-ki (1971)
@@ -659,6 +707,18 @@ Aespa | KR | f | Armageddon (2024); Savage (2021, EP)
 Le Sserafim | KR | f | Easy (2024, EP); Unforgiven (2023)
 Stray Kids | KR | m | Noeasy (2021); 5-Star (2023)
 SuperM | KR | m | Super One (2020) [groupe] > SHINee
+Jennie | KR | f | Ruby (2025)
+Rosé | KR | f | Rosie (2024)
+Lisa | TH | f | Alter Ego (2025)
+Jung Kook | KR | m | Golden (2023)
+V | KR | m | Layover (2023)
+Jimin | KR | m | Face (2023); Muse (2024)
+Jessica | KR | f | With Love, J (2016, EP); Wonderland (2016, EP)
+Taeyeon | KR | f | My Voice (2017); Purpose (2019); INVU (2022)
+Yuri | KR | f | The First Scene (2018, EP)
+Jonghyun | KR | m | She Is (2016); Base (2015, EP)
+Taemin | KR | m | Move (2017); Press It (2016)
+Luna (KR) | KR | f | Free Somebody (2016, EP)
 
 ## Mandopop & cantopop | mandopop-cantopop | 1975-2025 | Les grandes voix de Hong Kong, Taïwan et Chine.
 Teresa Teng | TW | f | Light Exquisite Feeling (1983)

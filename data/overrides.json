@@ -805,5 +805,169 @@
  "maria-arnal-marcel-bages": {
   "q": "Q26883986",
   "note": "article de Maria Arnal : ni le duo ni Marcel Bagés n'en ont"
+ },
+ "lisa": {
+  "mbid": "30aeb57f-bb16-47fa-86ca-79fc57b4d12c",
+  "note": "LISA (BLACKPINK)"
+ },
+ "sean-lennon": {
+  "mbid": "722c6718-0c61-4db2-a8bc-993a8c5d2baf",
+  "note": "homonyme écarté"
+ },
+ "brian-welch": {
+  "mbid": "c6f9dc60-8313-4a95-9edc-0b6913bf4159",
+  "note": "guitariste de Korn ; homonyme écarté"
+ },
+ "prodigy-us": {
+  "mbid": "2996c6a2-215d-4f78-aed6-81a130b04816",
+  "note": "rappeur de Mobb Deep, pas The Prodigy"
+ },
+ "marty-friedman": {
+  "mbid": "e43bc702-b387-44eb-865b-3e4f93461c44",
+  "note": "non trouvé par la recherche"
+ },
+ "barry-gibb": {
+  "mbid": "b02e4ca5-312a-4d2e-b087-30db9d5ec579",
+  "note": "non trouvé par la recherche"
+ },
+ "ray-davies": {
+  "mbid": "afac07f5-d4aa-43f4-bad3-6bc2bb474cba",
+  "note": "chanteur des Kinks ; le chef d'orchestre homonyme (né en 1927) écarté"
+ },
+ "lisa-lopes": {
+  "mbid": "42645d41-cb2b-43d9-8996-8ee4b637e7d1",
+  "note": "Lisa “Left Eye” Lopes (TLC)"
+ },
+ "brendan-perry": {
+  "mbid": "406fa1ec-0f9f-47ac-b2a3-52eccf987af6",
+  "note": "non trouvé par la recherche"
+ },
+ "deep-purple": {
+  "not_members": ["joe-satriani"],
+  "note": "Joe Satriani : remplaçant sur la tournée de 1993-1994, aucun album enregistré avec le groupe"
+ },
+ "megadeth": {
+  "not_members": ["kerry-king"],
+  "note": "Kerry King : quelques concerts à la formation du groupe, aucun album enregistré avec lui ; membre de Slayer"
+ },
+ "tina-turner": {
+  "mbid": "9072df14-b61e-42e2-b4f4-6bbb7fdb5586",
+  "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
+ },
+ "billy-cobham": {
+  "mbid": "255497f8-26fb-4044-b97e-d4787d5974f6",
+  "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
+ },
+ "john-mclaughlin": {
+  "mbid": "fcbc2086-5863-4659-b03d-44be704697d2",
+  "note": "le guitariste, pas l'auteur de chansons britannique homonyme"
+ },
+ "jan-hammer": {
+  "mbid": "49afd610-0265-4ab1-9e13-f0cc98e33e1d",
+  "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
+ },
+ "paquito-d-rivera": {
+  "mbid": "073a7869-e45b-4343-a776-27a50dcc3c76",
+  "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
+ },
+ "arturo-sandoval": {
+  "mbid": "c5cda118-797f-4124-aef2-f1ada89d3408",
+  "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
+ },
+ "sally-nyolo": {
+  "mbid": "424b6f2c-9cb8-40f6-9ee0-d03685659a2a",
+  "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
+ },
+ "anohni": {
+  "mbid": "91b67275-db2c-4fc2-b51f-82978aeb5c41",
+  "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
+ },
+ "elli-medeiros": {
+  "mbid": "c86c8f07-8e29-4adf-a8f8-69cd65093291",
+  "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
+ },
+ "elvis-phuong": {
+  "mbid": "bccfcba8-a996-4c8e-a51a-75e61b484b6a",
+  "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
+ },
+ "blood-sweat-tears": {
+  "not_members": ["joe-henderson", "jaco-pastorius"],
+  "note": "Joe Henderson (1972), Jaco Pastorius (1975-1976) : passages courts, aucun album enregistré comme membres du groupe"
+ },
+ "filter": {
+  "not_members": ["john-5"],
+  "note": "John 5 (2008) : passage court, aucun album enregistré comme membre du groupe"
+ },
+ "nine-inch-nails": {
+  "not_members": ["adrian-belew"],
+  "note": "Adrian Belew (2013) : passage court, aucun album enregistré comme membre du groupe"
+ },
+ "my-chemical-romance": {
+  "not_members": ["clarice-jensen"],
+  "note": "Clarice Jensen (2025) : musicienne de tournée"
+ },
+ "smashing-pumpkins": {
+  "not_members": ["melissa-auf-der-maur"],
+  "note": "Melissa Auf der Maur (1999-2000) : passage court, aucun album enregistré comme membre du groupe"
+ },
+ "limp-bizkit": {
+  "not_members": ["brian-welch"],
+  "note": "Brian Welch (2002-2003) : passage court, aucun album enregistré comme membre du groupe"
+ },
+ "faith-no-more": {
+  "not_members": ["courtney-love"],
+  "note": "Courtney Love (1984) : passage court, aucun album enregistré comme membre du groupe"
+ },
+ "scandal": {
+  "not_members": ["jon-bon-jovi"],
+  "note": "Jon Bon Jovi (1983) : passage court, aucun album enregistré comme membre du groupe"
+ },
+ "neurotic-outsiders": {
+  "not_members": ["billy-idol"],
+  "note": "Billy Idol (1995) : passage court, aucun album enregistré comme membre du groupe"
+ },
+ "nitty-gritty-dirt-band": {
+  "not_members": ["jackson-browne"],
+  "note": "Jackson Browne (1966) : passage court, aucun album enregistré comme membre du groupe"
+ },
+ "the-beach-boys": {
+  "not_members": ["glen-campbell"],
+  "note": "Glen Campbell (1964-1965) : remplaçant sur scène et musicien de studio, pas membre durable"
+ },
+ "the-pogues": {
+  "not_members": ["joe-strummer"],
+  "note": "Joe Strummer (1991-1992) : chanteur de tournée"
+ },
+ "jethro-tull": {
+  "not_members": ["tony-iommi"],
+  "note": "Tony Iommi (1968) : passage court, aucun album enregistré comme membre du groupe"
+ },
+ "asia": {
+  "not_members": ["greg-lake"],
+  "note": "Greg Lake (1983-1984) : remplaçant sur scène, aucun album studio avec le groupe"
+ },
+ "fairport-convention": {
+  "not_members": ["dan-ar-braz"],
+  "note": "Dan Ar Braz (1976) : passage court, aucun album enregistré comme membre du groupe"
+ },
+ "front-line-assembly": {
+  "not_members": ["devin-townsend"],
+  "note": "Devin Townsend (1994-1995) : invité, pas membre durable"
+ },
+ "john-mayall-the-bluesbreakers": {
+  "not_members": ["jack-bruce"],
+  "note": "Jack Bruce (1965) : passage court, pas membre durable"
+ },
+ "soft-machine": {
+  "not_members": ["daevid-allen"],
+  "note": "Daevid Allen (1966-1967) : cofondateur, parti avant le premier album"
+ },
+ "zaiko-langa-langa": {
+  "not_members": ["koffi-olomide"],
+  "note": "Koffi Olomidé (1979) : passage court, pas membre durable"
+ },
+ "wolf-eyes": {
+  "not_members": ["andrew-w-k"],
+  "note": "Andrew W.K. (1999-2000) : passage court, pas membre durable"
  }
 }

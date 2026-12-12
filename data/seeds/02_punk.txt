@@ -37,6 +37,10 @@ Turbonegro | NO | m | * groupe
 The Distillers | US | fx | Sing Sing Death House (2002); Coral Fang (2003)
 Mannequin Pussy | US | fx | Patience (2019); I Got Heaven (2024)
 Against Me! | US | fx | Reinventing Axl Rose (2002); New Wave (2007); Transgender Dysphoria Blues (2014)
+Joey Ramone | US | m | Don't Worry About Me (2002); Ya Know? (2012)
+Dee Dee Ramone | US | m | Zonked! (1997); Standing in the Spotlight (1989)
+Johnny Thunders | US | m | So Alone (1978); Hurt Me (1983)
+Joe Strummer | GB | m | Earthquake Weather (1989)
 
 ## Garage punk | garage-punk | 1990-2010 | Le garage des années 60 rejoué plus fort, plus vite et plus sale, en lo-fi assumé.
 @Jay Reatard
@@ -179,7 +183,7 @@ Angels & Airwaves | US | m | We Don't Need to Whisper (2006) [groupe] > Blink-18
 +44 | US | m | When Your Heart Stops Beating (2006) [groupe] > Blink-182
 
 ## Folk punk & punk celtique | folk-punk-celtic-punk | 1983-2025 | Guitares acoustiques, accordéons, banjos et cornemuses joués avec l'énergie du punk.
-Violent Femmes
+@Violent Femmes : Hallowed Ground
 The Pogues
 @Against Me!
 Dropkick Murphys | US | m | Do or Die (1998); The Gang's All Here (1999)
@@ -233,7 +237,7 @@ Pussy Riot | RU | f | Matriarchy Now (2022) > Bikini Kill, Le Tigre
 ## Post-punk | post-punk | 1978-1984 | L'après-punk anglais : basses en avant, angles, influences dub et funk.
 Joy Division | GB | m | Unknown Pleasures (1979); Closer (1980) > New Order, Interpol
 Gang of Four | GB | fx | Entertainment! (1979); Solid Gold (1981)
-Talking Heads | US | fx | Remain in Light (1980); Fear of Music (1979); Talking Heads: 77 (1977)
+Talking Heads | US | fx | Remain in Light (1980); Fear of Music (1979); Talking Heads: 77 (1977); More Songs About Buildings and Food (1978)
 The Fall | GB | fx | This Nation's Saving Grace (1985); Hex Enduction Hour (1982); Live at the Witch Trials (1979)
 Siouxsie and the Banshees | GB | fx | Juju (1981); The Scream (1978); Kaleidoscope (1980)
 Public Image Ltd. | GB | m | Metal Box (1979); First Issue (1978)
@@ -265,6 +269,7 @@ The Futureheads | GB | m | * groupe
 The Long Blondes | GB | fx | * groupe
 The Walkmen | US | m | * groupe
 These New Puritans | GB | m | * groupe
+Julian Casablancas | US | m | Phrazes for the Young (2009)
 
 ## Post-punk contemporain | contemporary-post-punk | 2015-2025 | La nouvelle vague britannique et irlandaise : spoken word, tension, saxophones.
 IDLES | GB | m | Joy as an Act of Resistance. (2018); Brutalism (2017); Crawler (2021)
@@ -329,6 +334,8 @@ Dead Can Dance | AU | fx | Within the Realm of a Dying Sun (1987); The Serpent's
 Nick Cave & the Bad Seeds | AU | fx | * groupe
 The Ecstasy of Saint Theresa | CZ | fx | Susurrate (1992)
 The Neon Judgement | BE | m | Mafu Cage (1986)
+Siouxsie | GB | f | Mantaray (2007)
+Brendan Perry | GB | m | Ark (2010); Eye of the Hunter (1999)
 
 ## Coldwave & darkwave | coldwave-darkwave | 1980-1990 | Synthés glacés et boîtes à rythmes, en France, Belgique, Allemagne… et son revival.
 Kas Product | FR | fx | Try Out (1982); By Pass (1983)

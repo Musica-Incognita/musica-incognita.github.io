@@ -484,6 +484,7 @@ Monetochka | RU | f | Raskraski dlya vzroslykh (2018)
 Talnik | RU | | SIPS (2020)
 Verka Serduchka | UA | m | Ha-Ra-Sho! (2003)
 Ani Lorak | UA | f | Rozkazhy (2009)
+Lena Katina | RU | f | This Is Who I Am (2014)
 
 ## Schlager | schlager | 1956-1982 | La chanson populaire allemande : mélodies sentimentales, refrains de fête et rêves d'ailleurs.
 @Helene Fischer
@@ -586,6 +587,7 @@ Nena | DE | fx | Nena (1983)
 Falco | AT | | Falco 3 (1985)
 Spliff | DE | m | 85555 (1982) > Nina Hagen Band
 Abwärts | DE | | Amok Koma (1980) > Fehlfarben
+Nina Hagen | DE | f | NunSexMonkRock (1982); Angstlos (1983); In Ekstase (1985)
 
 ## Folk nordique & joik | nordic-folk-joik | 1989-2025 | Chants samis, violons et nyckelharpa, transe païenne : les traditions scandinaves et finnoises réinventées.
 Mari Boine | NO | f | Gula Gula (1989)
@@ -632,6 +634,8 @@ Teddybears | SE | m | Soft Machine (2006)
 Little Dragon | SE | fx | Machine Dreams (2009)
 Anna von Hausswolff | SE | f | Ceremony (2012); Dead Magic (2018)
 The Cardigans | SE | fx | Gran Turismo (1998); First Band on the Moon (1996)
+Frida | SE | f | Something's Going On (1982); Frida ensam (1975); Djupa andetag (1996)
+Agnetha Fältskog | SE | f | Wrap Your Arms Around Me (1983); My Colouring Book (2004)
 
 ## Pop & rock norvégiens | norwegian-pop-rock | 1979-2025 | Punk et rock chantés en norvégien, pop d'auteur et électronique de Bergen et d'Oslo.
 Radka Toneff | NO | f | Fairytales (1982)
@@ -661,6 +665,8 @@ Kari Bremnes | NO | f | Mitt ville hjerte (1987)
 Hellbillies | NO | m | Sylvspente bein (1994)
 Lars Lillo-Stenberg | NO | m | Lars Lillo-Stenberg (2009)
 Lost Girls | NO | f | Menneskekollektivet (2021)
+Morten Harket | NO | m | Wild Seed (1995); Letter from Egypt (2008); Out of My Hands (2012)
+Magne Furuholmen | NO | m | Past Perfect Future Tense (2004); White Xmas Lies (2019)
 
 ## Pop & rock danois | danish-pop-rock | 1968-2025 | Du rock chanté en danois de Gasolin' et Kim Larsen au punk de Sort Sol, à l'indie de Mew et Iceage et à la pop électronique actuelle.
 Gasolin' | DK | m | Gasolin' 3 (1973); Gas 5 (1975)

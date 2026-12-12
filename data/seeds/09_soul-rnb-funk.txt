@@ -25,6 +25,7 @@ The Edwin Hawkins Singers | US | fx | Let Us Go into the House of the Lord (1968
 Marion Williams | US | f | Prayer Changes Things (1976)
 The Soul Stirrers | US | m | The Soul Stirrers Featuring Sam Cooke (1959, compil)
 The Mighty Clouds of Joy | US | m | Live and Direct (1977)
+Michelle Williams | US | f | Heart to Yours (2002); Unexpected (2008)
 
 ## Rhythm & blues de La Nouvelle-Orléans | new-orleans-rhythm-blues | 1949-1975 | Piano boogie, second line et funk naissant : le son du Crescent City.
 @The Meters
@@ -72,6 +73,8 @@ Mary Wells | US | f | Bye Bye Baby I Don't Want to Take a Chance (1961); Two Lov
 Tammi Terrell | US | f | Irresistible (1969); United (1967)
 Gladys Knight & the Pips | US | fx | Imagination (1973); Neither One of Us (1973)
 Syreeta | US | f | Stevie Wonder Presents Syreeta (1974); Syreeta (1972)
+Jermaine Jackson | US | m | Let's Get Serious (1980); Jermaine (1972)
+Jackie Jackson | US | m | Jackie Jackson (1973); Be the One (1989)
 
 ## Chicago soul | chicago-soul | 1961-1975 | La soul de Chicago : harmonies vocales délicates, cuivres soyeux et messages d'espoir, autour de Curtis Mayfield.
 @Minnie Riperton
@@ -115,6 +118,7 @@ The Young Rascals | US | m | Groovin' (1967)
 Average White Band | GB | m | AWB (1974)
 Simply Red | GB | m | Picture Book (1985); Stars (1991)
 Lisa Stansfield | GB | f | Affection (1989)
+Robert Palmer | GB | m | Sneakin' Sally Through the Alley (1974); Riptide (1985); Clues (1980)
 
 ## Philly soul | philly-soul | 1968-1978 | Soul orchestrale de Philadelphie : cordes luxuriantes, prémices du disco.
 The O'Jays | US | m | Back Stabbers (1972); Ship Ahoy (1973)
@@ -304,6 +308,8 @@ Kelly Rowland | US | f | Here I Am (2011); Ms. Kelly (2007)
 Keri Hilson | US | f | In a Perfect World... (2009)
 Cassie | US | f | Cassie (2006)
 Fantasia | US | f | Side Effects of You (2013)
+Melanie B | GB | f | Hot (2000); L.A. State of Mind (2005)
+LeToya | US | f | LeToya (2006); Lady Love (2009)
 
 ## R&B alternatif | alternative-rnb | 2011-2025 | R&B introspectif et atmosphérique : production électronique, vulnérabilité.
 @Sampha
@@ -315,7 +321,7 @@ Solange | US | f | A Seat at the Table (2016); When I Get Home (2019)
 Kelela | US | f | Take Me Apart (2017); Raven (2023)
 Jhené Aiko | US | f | Souled Out (2014); Chilombo (2020)
 H.E.R. | US | f | H.E.R. (2017); Back of My Mind (2021)
-Beyoncé | US | f | Lemonade (2016); Renaissance (2022); Beyoncé (2013)
+Beyoncé | US | f | Lemonade (2016); Renaissance (2022); Beyoncé (2013); 4 (2011)
 Steve Lacy | US | | Gemini Rights (2022); Apollo XXI (2019)
 Daniel Caesar | CA | | Freudian (2017)
 Moses Sumney | US | | Aromanticism (2017); Græ (2020)
@@ -335,6 +341,7 @@ Yuna | MY | f | Nocturnal (2013); Chapters (2016)
 Syd | US | f | Fin (2017)
 Dawn Richard | US | f | Redemption (2016); Blackheart (2015)
 Kelsey Lu | US | f | Blood (2019)
+Zayn | GB | m | Mind of Mine (2016); Nobody Is Listening (2021); Room Under the Stairs (2024)
 
 ## Revival soul | soul-revival | 2005-2025 | La soul des années 60 rejouée sur instruments d'époque, autour du label Daptone et de ses héritiers.
 Amy Winehouse
@@ -345,3 +352,5 @@ Lee Fields | US | | Faithful Man (2012)
 Curtis Harding | US | | Soul Power (2014)
 Leon Bridges | US | | Coming Home (2015)
 Durand Jones & the Indications | US | m | Durand Jones & the Indications (2016)
+Joss Stone | GB | f | The Soul Sessions (2003); Mind Body & Soul (2004); Introducing Joss Stone (2007)
+CeeLo Green | US | m | The Lady Killer (2010); Cee-Lo Green… Is the Soul Machine (2004); Cee-Lo Green and His Perfect Imperfections (2002)
