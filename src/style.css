@@ -547,8 +547,12 @@ ol.al.plain li::before{content:none}
   #q::placeholder{font-size:var(--t-ui)}
   .ms>input{font-size:var(--t-lead)}
   .mob{display:inline-flex}
-  .layout{display:flex;flex-direction:column}
-  .layout>main{flex:1}
+  /* l'en-tête a deux rangées, de hauteur libre : la page remplit l'écran (hauteur visible, barre du navigateur déduite) et le
+     contenu prend le reste, sans calcul depuis --header-h (une page courte défilerait) */
+  :root{--viewport-h:100dvh}
+  body{display:flex;flex-direction:column;min-height:var(--viewport-h)}
+  .layout{display:flex;flex-direction:column;flex:1 0 auto;min-height:0}
+  .layout>main{flex:1 0 auto}
   aside{position:fixed;top:0;left:0;bottom:0;z-index:var(--z-drawer);width:var(--drawer-w);height:auto;padding:var(--s-4) var(--s-5) 0;background:var(--bg);box-shadow:var(--shadow-drawer);font-size:var(--t-body);transform:translateX(-105%);transition:transform var(--dur)}
   body.nav aside{transform:none}
   .side-foot{background:var(--bg)}

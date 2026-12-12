@@ -27,6 +27,15 @@ class Mobile(PageTest):
         self.assertTrue(self.inert("#side"))
         self.assertFalse(self.inert("main"))
 
+    def test_page_courte_sans_defilement(self):
+        # en-tête sur deux rangées : une page courte tient dans l'écran, pied de page collé en bas (404, recherche courte)
+        for path in ("/inexistant/", "/?country=AD&lang=fr"):
+            with self.subTest(path=path):
+                self.open(path)
+                self.assertEqual(self.js("document.documentElement.scrollHeight - innerHeight"), 0)
+                bas = self.page.locator("main").evaluate("e => e.getBoundingClientRect().bottom")
+                self.assertAlmostEqual(bas, self.js("innerHeight"), delta=1)
+
     def test_bouton_fermer(self):
         p = self.page
         self.open("/?lang=fr")
