@@ -42,6 +42,7 @@ python3 scripts/make.py site      # builds the site into _site/
 python3 scripts/make.py serve     # serves it locally like GitHub Pages (http://127.0.0.1:8000/; --open: opens the browser)
 python3 scripts/make.py check     # checks (tests, tokens, files, rendering compared with the last commit)
 python3 scripts/make.py images    # logo, icons, share preview images
+python3 scripts/make.py captures  # documentation screenshots (every major or minor version)
 python3 scripts/make.py data      # rankings and MusicBrainz (long, network)
 ```
 

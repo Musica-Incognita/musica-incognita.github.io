@@ -7,7 +7,7 @@ Mettre ces documents à jour avec le code.
 
 ## Pipeline
 
-- Point d'entrée : `python3 scripts/make.py site | check | serve | images | data | all` enchaîne les scripts dans
+- Point d'entrée : `python3 scripts/make.py site | check | serve | images | captures | data | all` enchaîne les scripts dans
   le bon ordre (classements avant MusicBrainz, logo avant icônes, `og.py` entre deux constructions). Chaque script
   reste utilisable seul.
 - Interface : modifier seulement `src/index.html` (structure), `src/style.css` (style) et `src/app.js` (code).
@@ -124,10 +124,11 @@ ne pas oublier :
   télécharge depuis l'API Google Fonts (CSS2, agent utilisateur générique) et s'ajoute aux `@font-face`.
 - Numéro de version x.y.z dans le menu « Paramètres » (`#setver`), calculé par `site_version()`
   dans `build.py` (`stats.version`) : x.y = dernier tag git `vX.Y.0` (v1.0.0 = passage sur GitHub Pages), z = commits
-  depuis ce tag. Nouvelle fonctionnalité notable : tag annoté `vX.(Y+1).0` sur son commit, poussé (`git push origin <tag>`).
+  depuis ce tag. x ou y n'augmente que par la fusion d'une branche de version dans `main`, avec un tag annoté `vX.Y.0`
+  sur le commit de fusion (voir « Mise en production »).
   Chaque tag a sa section dans `CHANGELOG.md` (anglais) et `CHANGELOG.fr.md` (français) : évolutions visibles, en
   bref ; ce qui est publié depuis le dernier tag va dans la section « x.y.x » ou « Non publié ».
-  À chaque version majeure ou mineure (x ou y change, pas z) : refaire les captures de `docs/design-system/captures/` et
+  À chaque version majeure ou mineure (x ou y change, pas z) : refaire, par `make.py captures`, les captures de `docs/design-system/captures/` et
   `docs/screenshots/home-en.png` (mêmes pages, tailles et thèmes ; liste dans `docs/design-system/README.md`).
 - Icônes de composition en SVG (`ICO`), pas en caractères Unicode (alignement).
 - Drapeaux : emoji de pays dessinés par la police `src/static/assets/fonts/TwemojiCountryFlags.woff2` (Twemoji, CC BY 4.0, crédit
@@ -171,6 +172,22 @@ ne pas oublier :
   `github-musicaincognita` de `~/.ssh/config`), publié sur https://musica-incognita.github.io/ par
   GitHub Actions (`.github/workflows/pages.yml` : `build.py`, `check.py --static`, tests d'interface, publication de `_site/`) à chaque
   push sur `main`. Le site construit n'est pas versionné : committer les sources, puis `git push`. Commits signés Musica-Incognita (adresse noreply GitHub).
+
+### Mise en production
+
+Quand l'utilisateur dit de mettre en prod une version : suivre le skill `mise-en-prod`
+(`.claude/skills/mise-en-prod/SKILL.md`), en entier et dans l'ordre. Sa demande vaut accord pour toutes ces étapes :
+
+1. documentation à jour, en anglais et en français (`README.md` et `README.fr.md`, `docs/`, `CLAUDE.md`) ;
+2. `CHANGELOG.md` et `CHANGELOG.fr.md` : section de la version datée et complète ;
+3. images d'aperçu et captures refaites (`make.py images`, `make.py captures`), puis regardées ;
+4. `check.py` en code 0 ;
+5. fusion dans `main` (`--no-ff`), tag `vX.Y.0` sur le commit de fusion, poussés ensemble ;
+6. site en ligne vérifié (`scripts/verify_live.py` en code 0) ;
+7. alors seulement, branche de version supprimée, en local et sur GitHub.
+
+Hors mise en prod, aucun push sans accord. Avant la fusion, une branche de version reste en X.Y.0 : à chaque push de la
+branche, son tag est déplacé sur son dernier commit. Après la fusion, le tag ne bouge plus.
 
 ## Préférences de l'utilisateur
 

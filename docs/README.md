@@ -7,7 +7,7 @@
 | [design-system/](design-system/) | Interface : fondations (tokens, couleurs de famille, typographie), composants et échelle de tailles, gabarits de pages, web et mobile, constats ; [catalogue en ligne](https://musica-incognita.github.io/docs/design-system/catalogue.html) |
 | [screenshots/](screenshots/) | Captures utilisées par les README |
 
-Les commandes sont réunies dans `scripts/make.py` (`site`, `check`, `serve`, `images`, `data`, `all`) ; les licences
+Les commandes sont réunies dans `scripts/make.py` (`site`, `check`, `serve`, `images`, `captures`, `data`, `all`) ; les licences
 dans [LICENSE](../LICENSE) (code) et [LICENSE-DATA.md](../LICENSE-DATA.md) (contenu éditorial).
 
 ## Construction et publication
@@ -35,3 +35,11 @@ servi comme GitHub Pages et le navigateur s'ouvre (le site ne s'ouvre pas en `fi
 tests d'interface (`tests/navigateur/`, Playwright et son Chromium sans affichage) avec Python 3.12, puis publie
 `_site/` sur GitHub Pages ; un contrôle ou un test en échec bloque la publication. Le job de construction n'a que des droits de lecture ; seul celui
 de publication peut déployer. Les actions sont épinglées par empreinte de commit.
+
+## Mise en production d'une version
+
+Une version majeure ou mineure (`X.Y.0`) naît de la fusion d'une branche de version dans `main`, avec un tag `vX.Y.0` sur
+le commit de fusion. Marche à suivre complète (documentation, journal, captures, contrôles, fusion, vérification en ligne,
+suppression de la branche) : [.claude/skills/mise-en-prod/SKILL.md](../.claude/skills/mise-en-prod/SKILL.md).
+`python3 scripts/verify_live.py` attend la publication, puis vérifie que le site public sert bien la version et le commit
+voulus et que ses pages principales s'affichent sans erreur.

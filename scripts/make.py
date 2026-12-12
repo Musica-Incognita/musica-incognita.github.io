@@ -6,6 +6,7 @@
                                               # (--open : ouvre le navigateur ; ./serve.sh, serve.bat)
     python3 scripts/make.py images            # logo, icônes, images d'aperçu (après un changement de logo,
                                               # de couleurs, de polices ou de chiffres clés)
+    python3 scripts/make.py captures          # captures de la documentation (à chaque version majeure ou mineure)
     python3 scripts/make.py data [étapes]     # classements puis MusicBrainz, puis le site (long, réseau)
     python3 scripts/make.py all               # data, images, check
 
@@ -49,6 +50,11 @@ def images(*_):
         run(s)
 
 
+def captures(*_):
+    run("build.py")
+    run("captures.py")
+
+
 def data(*stages):
     scope = os.environ.get("MB_SCOPE") or "scènes de niche"
     print(f"Mise à jour des données : téléchargement des classements, puis requêtes MusicBrainz et Wikidata "
@@ -87,7 +93,7 @@ def all_(*_):
     check()
 
 
-COMMANDS = {"site": site, "check": check, "serve": serve, "images": images, "data": data, "all": all_}
+COMMANDS = {"site": site, "check": check, "serve": serve, "images": images, "captures": captures, "data": data, "all": all_}
 
 
 def main():

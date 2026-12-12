@@ -47,7 +47,7 @@ Ce dossier décrit le design system du site. Il est né d'un état des lieux (d�
 ## Captures
 
 Refaites à chaque version majeure ou mineure (2.5 → 2.6, 2.x → 3.0), pas à chaque version de build (2.5.1 → 2.5.2),
-sur le site servi en local (`python3 scripts/make.py serve`), en français sauf la capture du README (anglais), sans
+par `python3 scripts/make.py captures` (liste dans `scripts/captures.py`), sur le site servi en local, en français sauf la capture du README (anglais), sans
 défilement :
 
 | Fichier | Adresse | Taille | Thème |
