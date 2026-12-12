@@ -71,7 +71,7 @@ Release history: [changelog](CHANGELOG.md).
 
 - Code: [MIT](LICENSE). Editorial content (selection, descriptions, translations): [CC BY 4.0](LICENSE-DATA.md);
   please credit “Musica Incognita, https://musica-incognita.github.io/”.
-- Data: [MusicBrainz](https://musicbrainz.org/) (CC0), Wikipedia
+- Data: [MusicBrainz](https://musicbrainz.org/) and [Wikidata](https://www.wikidata.org/) (CC0), Natural Earth (public domain), Wikipedia
   (CC BY-SA 4.0), rankings (owned by their publishers, cited for reference); details in [LICENSE-DATA.md](LICENSE-DATA.md).
 - Flags: [Twemoji](https://github.com/twitter/twemoji) (© Twitter, Inc. and contributors, CC BY 4.0). Fonts:
   [Archivo](https://github.com/Omnibus-Type/Archivo), [Inter](https://github.com/rsms/inter) and

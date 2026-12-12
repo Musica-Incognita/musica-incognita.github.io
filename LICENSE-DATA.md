@@ -25,7 +25,9 @@ is licensed under the MIT License, see [LICENSE](LICENSE).
 |---|---|---|
 | Artist and album metadata (countries, dates, identifiers, discographies) | [MusicBrainz](https://musicbrainz.org/) | CC0 1.0 (core data) |
 | Album rankings (positions in published lists) | the publishers listed in [docs/data.md](docs/data.md#sources) (Rolling Stone, Pitchfork, NME, Paste, Apple Music, Metal Hammer, Jazzwise, MOJO, Thump) | cited for reference; the lists belong to their publishers |
+| Wikipedia article links, family links, some compositions and dates | [Wikidata](https://www.wikidata.org/) | CC0 1.0 |
+| World map outlines | [Natural Earth](https://www.naturalearthdata.com/) | public domain |
 | Best-selling albums, categories of non-binary artists | [Wikipedia](https://en.wikipedia.org/) | CC BY-SA 4.0 |
 | Metal and punk bands with female harsh vocalists | [gueuleuses.com](https://gueuleuses.com/) | used as a reference list |
 | Country flags | [Twemoji](https://github.com/twitter/twemoji), © Twitter, Inc. and contributors | CC BY 4.0 |
-| Fonts Archivo and Inter | [Google Fonts](https://fonts.google.com/) | SIL Open Font License 1.1 (`src/static/assets/fonts/`) |
+| Fonts Archivo, Inter and Righteous | [Google Fonts](https://fonts.google.com/) | SIL Open Font License 1.1 (`src/static/assets/fonts/`) |
