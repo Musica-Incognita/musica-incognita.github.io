@@ -24,7 +24,9 @@ Version de rupture : les anciennes adresses ne sont plus redirigées.
 - Articles Wikipédia dans toutes les langues quand il n'y en a ni en anglais, ni en français, ni en espagnol (coréen,
   hongrois, indonésien…) : environ 140 artistes sans article au lieu de 508. Duos : l'article de chacun.
 - « Homme » déduit de MusicBrainz seulement sur identification sûre.
-- Plus de 240 carrières solo de membres de groupes ajoutées (David Gilmour, Thom Yorke, Ringo Starr, RZA…), et Alice Cooper.
+- Plus de 250 carrières solo de membres de groupes ajoutées (David Gilmour, Thom Yorke, Ringo Starr, RZA…), et Alice Cooper.
+- Artistes rattachés à leur groupe même sous un autre nom (MF DOOM et KMD, Frank Black et Pixies, Feist et Broken
+  Social Scene…).
 - 70 supergroupes reliés aux groupes de leurs membres ; 16 albums ajoutés.
 - Plastic Ono Band ajouté (John Lennon et Yoko Ono) ; l'album du même nom y est déplacé.
 - Plus de singles : remplacés chez plus de 70 artistes par l'album, l'EP ou la compilation qui les contient, ou à défaut

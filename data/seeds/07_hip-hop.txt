@@ -20,6 +20,7 @@ Steinski | US |  | * solo
 Public Enemy | US | m | It Takes a Nation of Millions to Hold Us Back (1988); Fear of a Black Planet (1990); Yo! Bum Rush the Show (1987)
 Eric B. & Rakim | US | m | Paid in Full (1987); Follow the Leader (1988); Let the Rhythm Hit 'Em (1990)
 Boogie Down Productions | US | fx | Criminal Minded (1987); By All Means Necessary (1988)
+Kool Moe Dee | US | m | How Ya Like Me Now (1987); Knowledge Is King (1989); Kool Moe Dee (1986)
 Big Daddy Kane | US | | Long Live the Kane (1988); It's a Big Daddy Thing (1989)
 EPMD | US | m | Strictly Business (1988); Business as Usual (1990)
 Slick Rick | GB | | The Great Adventures of Slick Rick (1988)
@@ -207,6 +208,7 @@ Juicy J | US | m | Chronicles of the Juice Man (2002); Stay Trippy (2013)
 @Lil Wayne
 @T.I.
 Juvenile | US | | 400 Degreez (1998)
+Birdman | US | m | Birdman (2002); Fast Money (2005); 5 * Stunna (2007) > Lil Wayne
 Lil Jon & the East Side Boyz | US | m | Kings of Crunk (2002)
 Big Freedia | US | m | Just Be Free (2014)
 Mike Jones | US | | Who Is Mike Jones? (2005)
@@ -304,6 +306,8 @@ Clipse | US | m | * groupe
 Bone Thugs-N-Harmony | US | m | * groupe
 Eve | US | f | * solo
 Post Malone | US | | Stoney (2016); Beerbongs & Bentleys (2018); Hollywood's Bleeding (2019)
+Jadakiss | US | m | Kiss tha Game Goodbye (2001); Kiss of Death (2004); The Last Kiss (2009)
+Styles P | US | m | A Gangster and a Gentleman (2002); Time Is Money (2006) > Jadakiss
 
 ## Trap | trap | 2003-2025 | Atlanta : hi-hats en triolets, 808 saturées, ambiance dark et triomphale.
 Gucci Mane | US | | Trap House (2005); The Return of East Atlanta Santa (2016)

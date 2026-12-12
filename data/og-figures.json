@@ -1,8 +1,8 @@
 {
 "site": {
 "subgenres": 494,
-"artists": 6274,
-"albums": 9537,
+"artists": 6284,
+"albums": 9563,
 "countries": 184
 },
 "families": {
@@ -58,7 +58,7 @@
 "2000s-indie-rock",
 "contemporary-indie-rock"
 ],
-"artists": 660
+"artists": 662
 },
 "punk": {
 "subs": [
@@ -206,7 +206,7 @@
 "jump-up",
 "halftime-minimal-dnb"
 ],
-"artists": 91
+"artists": 92
 },
 "bass-music": {
 "subs": [
@@ -260,7 +260,7 @@
 "spanish-latin-rap",
 "japanese-korean-rap"
 ],
-"artists": 425
+"artists": 429
 },
 "french-language-rap": {
 "subs": [
@@ -334,7 +334,7 @@
 "contemporary-american-jazz",
 "new-uk-jazz-scene"
 ],
-"artists": 293
+"artists": 295
 },
 "blues": {
 "subs": [
@@ -428,7 +428,7 @@
 "thai-pop-rock",
 "v-pop-vietnamese-indie"
 ],
-"artists": 849
+"artists": 850
 },
 "french-chanson-pop": {
 "subs": [

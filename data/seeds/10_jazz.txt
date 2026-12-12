@@ -125,6 +125,7 @@ Jackie McLean | US | | * solo
 Bubi Chen | ID | | * solo
 Jopie Item & Idris Sardi | ID | | * groupe
 Milt Jackson | US | m | Bags & Trane (1961); Plenty, Plenty Soul (1957); Sunflower (1973)
+Curtis Fuller | US | m | Blues-ette (1959); The Opener (1957); Bone & Bari (1958)
 
 ## Jazz brésilien | brazilian-jazz | 1962-1979 | Samba jazz, fusion et improvisation : le jazz du Brésil, de Moacir Santos à Hermeto Pascoal.
 @Flora Purim
@@ -259,6 +260,7 @@ Java Jazz | ID | | * groupe
 Jeff Beck | GB | m | Blow by Blow (1975); Wired (1976); Truth (1968)
 Mike Stern | US | m | Upside Downside (1986); Play (1999); Who Let the Cats Out? (2006)
 Jean-Luc Ponty | FR | m | Enigmatic Ocean (1977); King Kong: Jean-Luc Ponty Plays the Music of Frank Zappa (1970); Imaginary Voyage (1976)
+Al Di Meola | US | m | Elegant Gypsy (1977); Land of the Midnight Sun (1976); Casino (1978)
 
 ## Jazz européen & ECM | european-jazz-ecm | 1970-2025 | Lyrisme nordique, espace et réverbération : le son ECM et ses cousins.
 Keith Jarrett | US | | The Köln Concert (1975, live); My Song (1978); Belonging (1974)

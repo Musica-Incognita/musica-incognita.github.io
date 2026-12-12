@@ -173,6 +173,7 @@ T. Rex | GB | fx | Electric Warrior (1971); The Slider (1972)
 Roxy Music | GB | m | For Your Pleasure (1973); Roxy Music (1972); Avalon (1982)
 New York Dolls | US | m | New York Dolls (1973); Too Much Too Soon (1974)
 Mott the Hoople | GB | m | All the Young Dudes (1972); Mott (1973)
+Mick Ronson | GB | m | Slaughter on 10th Avenue (1974); Play Don't Worry (1975) > David Bowie
 Slade | GB | m | Slayed? (1972); Slade Alive! (1972, live)
 Suzi Quatro | US | f | Suzi Quatro (1973); Quatro (1974)
 Sparks | US | m | Kimono My House (1974); No. 1 in Heaven (1979); Propaganda (1974)
@@ -305,6 +306,7 @@ Hatfield and the North | GB | m | Hatfield and the North (1974); The Rotters' Cl
 Gong | FR | fx | Angel's Egg (1973); You (1974); Flying Teapot (1973)
 Egg | GB | m | The Polite Force (1970)
 National Health | GB | m | Of Queues and Cures (1978)
+Steve Hillage | GB | m | Fish Rising (1975); L (1976); Green (1978)
 Kevin Ayers | GB | m | Joy of a Toy (1969); Whatevershebringswesing (1971); Bananamour (1973)
 Daevid Allen | AU | m | Banana Moon (1971); Good Morning! (1976); Now Is the Happiest Time of Your Life (1977)
 

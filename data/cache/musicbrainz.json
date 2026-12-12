@@ -1827,6 +1827,15 @@
 },
 "queried": true
 },
+"mick-ronson": {
+"mbid": "5a150caa-fe13-4590-a50e-7778ee29b587",
+"country": "GB",
+"gender": "male",
+"type": "Person",
+"begin": 1946,
+"albums": {},
+"queried": false
+},
 "slade": {
 "mbid": "2e700147-56a3-416b-a95d-381ea42f947f",
 "country": "GB",
@@ -3118,6 +3127,31 @@
 "y": 1978,
 "id": "65a44b60-b11a-3511-9c01-c7c7ff2c4158",
 "title": "Of Queues and Cures"
+}
+},
+"queried": true
+},
+"steve-hillage": {
+"mbid": "bb0ae0c0-16eb-43df-9f99-7f351c53354a",
+"country": "GB",
+"gender": "male",
+"type": "Person",
+"begin": 1951,
+"albums": {
+"Fish Rising": {
+"y": 1975,
+"id": "d846da25-5f03-3ba9-a026-bc601ca27270",
+"title": "Fish Rising"
+},
+"L": {
+"y": 1976,
+"id": "ad1bda9f-3401-3520-a444-5a640a79fec5",
+"title": "L"
+},
+"Green": {
+"y": 1978,
+"id": "33092e63-6bb0-3f3c-a7da-8886d0b0fe85",
+"title": "Green"
 }
 },
 "queried": true
@@ -22905,6 +22939,26 @@
 },
 "queried": true
 },
+"dj-fresh": {
+"mbid": "77049387-0580-4a3a-a05f-d12b5d6b5042",
+"country": "GB",
+"gender": "male",
+"type": "Person",
+"begin": 1977,
+"albums": {
+"Kryptonite": {
+"y": 2010,
+"id": "329aad96-1d83-45cc-9704-b457dc7d7869",
+"title": "Kryptonite"
+},
+"Escape from Planet Monday": {
+"y": 2005,
+"id": "cfa025e5-f95a-3b52-b7da-6a81c6ec8b89",
+"title": "Escape from Planet Monday"
+}
+},
+"queried": true
+},
 "dbridge": {
 "mbid": "d3ef570f-e3fd-4665-b854-c5fdfbce2559",
 "country": "GB",
@@ -24244,6 +24298,15 @@
 "gender": null,
 "type": "Group",
 "begin": 1986,
+"albums": {},
+"queried": false
+},
+"kool-moe-dee": {
+"mbid": "94ff7d3c-27e1-4628-9b81-477f911295cd",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1962,
 "albums": {},
 "queried": false
 },
@@ -25790,6 +25853,26 @@
 "albums": {},
 "queried": false
 },
+"birdman": {
+"mbid": "dcf5807c-ef1f-4291-b452-6824080ecac4",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1969,
+"albums": {
+"Birdman": {
+"y": 2002,
+"id": "c1acdf45-c683-3ac1-86ab-89484080d24b",
+"title": "Birdman"
+},
+"Fast Money": {
+"y": 2005,
+"id": "0d3ee480-68c4-384d-ac10-bc71061b6def",
+"title": "Fast Money"
+}
+},
+"queried": true
+},
 "lil-jon-the-east-side-boyz": {
 "mbid": "243c6f61-d83b-4459-bebd-5899df0da111",
 "country": null,
@@ -26679,6 +26762,24 @@
 "gender": "male",
 "type": "Person",
 "begin": 1995,
+"albums": {},
+"queried": false
+},
+"jadakiss": {
+"mbid": "83735edd-f2a3-41d0-a31d-652bc3cadb3e",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1975,
+"albums": {},
+"queried": false
+},
+"styles-p": {
+"mbid": "6c81c5d0-5159-4be8-b774-aa8397ed5a93",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1974,
 "albums": {},
 "queried": false
 },
@@ -33405,6 +33506,15 @@
 "albums": {},
 "queried": false
 },
+"curtis-fuller": {
+"mbid": "006307bc-af41-4da1-aa11-b35a9c6f0316",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1932,
+"albums": {},
+"queried": false
+},
 "tamba-trio": {
 "mbid": "fcfd3f89-c757-4fc6-8209-9ee19e4112a7",
 "country": "BR",
@@ -34566,6 +34676,15 @@
 "gender": "male",
 "type": "Person",
 "begin": 1942,
+"albums": {},
+"queried": false
+},
+"al-di-meola": {
+"mbid": "09c0f334-f9de-4970-b9ee-ef799cd093be",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1954,
 "albums": {},
 "queried": false
 },
@@ -41148,6 +41267,15 @@
 "gender": "male",
 "type": "Person",
 "begin": 1946,
+"albums": {},
+"queried": false
+},
+"terence-trent-d-arby": {
+"mbid": "91f603ca-b126-42a2-9c29-820ca687347c",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1962,
 "albums": {},
 "queried": false
 },
