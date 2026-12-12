@@ -58,6 +58,7 @@ Capture : [web-sous-genre.png](captures/web-sous-genre.png), [mobile-sous-genre.
 2. Colonne `.pg-info` à droite, du bandeau au pied de page, collée au bord : infobox des informations générales
    (Wikipédia, origine, type, composition, actif depuis / naissance, genres, famille). Sur mobile, au-dessus des albums.
 3. « Albums incontournables » : liste numérotée des albums (1 à 5 selon la discographie et les classements ; tous ceux du classement agrégé, jusqu'à 9).
+   L'album mis en avant dans le sous-genre d'où l'on vient (`picks`) passe en tête.
    À partir de 5 albums, seuls les 3 premiers sont affichés, suivis du bouton `.all` « Afficher plus (n albums) » /
    « Réduire » ; avec 4 albums ou moins, tous (le bouton n'en montrerait qu'un).
 4. « Artistes proches » : liens éditoriaux puis même scène (ceux qui ne sont proches que par un autre sous-genre que

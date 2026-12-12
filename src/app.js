@@ -801,12 +801,13 @@ function artistPage(id) {
   const fold = a.albums.length >= 5;
   const albLi = (x, i) => `<li${fold && i >= 3 ? ' data-more hidden' : ''} class="${albumFilter() && !albumOk(x) ? 'dim' : ''}"><span class="al-t">${albumTxt(x, x.c?.length && 'alc-' + i)}</span>${listen(a, x)}${x.c?.length ? `<div class="al-c" id="alc-${i}" hidden>${x.c.map(ctag).join('')}</div>` : ''}</li>`;
   const ed = a.albums.filter(x => !x.ch), chA = a.albums.filter(x => x.ch);
-  const start = ed.length ? ed : chA.slice(0, 3), more = ed.length ? chA : chA.slice(3);
+  // album mis en avant dans le sous-genre affiché (picks, choix des seeds) : en tête
+  const pick = a.albums[s0.picks?.[a.id]], albs = (ed.length ? ed.concat(chA) : chA).sort((x, y) => (y === pick) - (x === pick));
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › <a href="#/family/${s0.family}">${esc(F[s0.family].name)}</a> › ${sLink(s0.id)} › ${esc(a.name)}</div>
   <h2>${esc(a.name)}</h2>
   <div class="pg"><div class="pg-main">
   <section class="art-s"><h3 class="sec">${T('artist.essential_albums', { n: a.albums.length })}</h3>
-  <ol class="al">${start.concat(more).map(albLi).join('')}</ol>
+  <ol class="al">${albs.map(albLi).join('')}</ol>
   ${fold ? `<button class="all" id="albMore" aria-expanded="false">${T('artist.show_more_albums', { n: a.albums.length - 3 })}</button>` : ''}</section>
   ${sims.length ? `<section class="art-s"><h3 class="sec">${T('artist.related_artists')}</h3>${inl(related.map(x => ({ ...x, s: simSub(a, s0.id, x.a) })).map(x => `${aLink(x.a, x.s)} <small title="${esc(x.why.split('').map(w => WHY()[w]).join(' + '))}"><span title="${esc(country(x.a.country))}">${flagOf(x.a.country)}</span> (${esc(S[x.s].name)})</small>`)).replace('<ul class="inl">', '<ul class="inl" id="simList">')}</section>` : ''}</div>
   <div class="pg-info">

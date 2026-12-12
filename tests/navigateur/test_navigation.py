@@ -122,6 +122,17 @@ class Navigation(PageTest):
         self.assertIn("(Black metal)", genres()[0])
         self.assertIn("(Trip-hop)", genres()[-1])
 
+    def test_album_de_la_scene_d_ou_l_on_vient_en_tete(self):
+        # Ulver : la page trip-hop recommande Perdition City, premier album de la fiche quand on en vient ; ordre habituel sinon
+        p, albums = self.page, lambda: self.page.locator("ol.al li i").all_text_contents()
+        self.open("/artist/ulver/?lang=fr")
+        habituel = albums()
+        self.assertNotEqual(habituel[0], "Perdition City")
+        self.open("/subgenre/trip-hop/?lang=fr")
+        p.click('#main a[href="/artist/ulver/"]')
+        expect(self.h2()).to_have_text("Ulver")
+        self.assertEqual(albums(), ["Perdition City"] + [x for x in habituel if x != "Perdition City"])
+
     def test_nouvel_onglet_garde_la_famille(self):
         self.open("/subgenre/trip-hop/?lang=fr")
         with self.ctx.expect_page() as onglet:
