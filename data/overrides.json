@@ -78,6 +78,7 @@
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
  },
  "heaven-hell": {
+  "members": ["tony-iommi"],
   "q": "Q742626",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
  },
@@ -190,6 +191,7 @@
   "note": "élément Wikidata vérifié : nature, année ou homonyme"
  },
  "black-panther": {
+  "members": ["dou-wei"],
   "q": "Q11179582",
   "note": "élément Wikidata vérifié : nature, année ou homonyme"
  },
@@ -302,6 +304,7 @@
   "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
  },
  "a-winged-victory-for-the-sullen": {
+  "members": ["dustin-o-halloran"],
   "q": "Q4660666",
   "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
  },
@@ -310,6 +313,7 @@
   "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
  },
  "afrika-bambaataa-the-soulsonic-force": {
+  "members": ["afrika-bambaataa"],
   "q": "Q384762",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
@@ -318,6 +322,7 @@
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
  "hot-club-de-france": {
+  "members": ["django-reinhardt", "stephane-grappelli"],
   "q": "Q1421784",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
@@ -378,6 +383,7 @@
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
  "u-i-blue": {
+  "members": ["lee-seung-yeol"],
   "q": "Q12609890",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
@@ -398,6 +404,7 @@
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
  "mi-seon-i": {
+  "members": ["lucid-fall"],
   "q": "Q16097187",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
@@ -434,6 +441,7 @@
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
  "chiu-chiu": {
+  "members": ["wawa-tw"],
   "q": "Q10869218",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
@@ -669,6 +677,7 @@
   "note": "article du meneur, Paul Ngozi : le groupe n'en a pas"
  },
  "hailu-mergia-the-walias": {
+  "members": ["hailu-mergia"],
   "q": [
    "Q54738460",
    "Q7961924"
@@ -1141,5 +1150,97 @@
  "mott-the-hoople": {
   "not_members": ["mick-ronson"],
   "note": "Mick Ronson (1974) : passage court, aucun album studio enregistré comme membre du groupe"
+ },
+ "emperor": {
+  "members": ["mortiis"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "gorillaz": {
+  "members": ["damon-albarn"],
+  "note": "créateur du groupe virtuel, absent de ses membres sur MusicBrainz"
+ },
+ "the-faces": {
+  "members": ["rod-stewart", "ronnie-wood"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "the-go-go-s": {
+  "members": ["belinda-carlisle"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "the-postal-service": {
+  "members": ["jenny-lewis"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "dub-syndicate": {
+  "members": ["adrian-sherwood"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "noraereul-chatneun-saramdeul": {
+  "members": ["ahn-chi-hwan"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "bisso-na-bisso": {
+  "members": ["arsenik"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "art-blakey-and-the-jazz-messengers": {
+  "members": ["keith-jarrett"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "breakout": {
+  "members": ["tadeusz-nalepa"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "brown-sugar": {
+  "members": ["caron-wheeler"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "chaseiro": {
+  "members": ["candra-darusman"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "eoddeonnal": {
+  "members": ["cho-dong-ik"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "the-klezmatics": {
+  "members": ["david-krakauer"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "positive-black-soul": {
+  "members": ["didier-awadi"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "happy-end": {
+  "members": ["eiichi-ohtaki", "haruomi-hosono"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "krakatau": {
+  "members": ["indra-lesmana"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "sadistic-mika-band": {
+  "members": ["yukihiro-takahashi", "kaela-kimura"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "ten-city": {
+  "members": ["marshall-jefferson"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "grazhdanskaya-oborona": {
+  "members": ["yanka-dyagileva"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "star-band-de-dakar": {
+  "members": ["youssou-n-dour"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "symphony": {
+  "members": ["fariz-rm"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "billy-bond-y-la-pesada-del-rock-and-roll": {
+  "members": ["david-lebon"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
  }
 }

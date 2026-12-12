@@ -25,8 +25,8 @@ Breaking release: old addresses are no longer redirected.
   Indonesian…): about 140 artists without an article, down from 508. Duos: one article for each member.
 - “Man” inferred from MusicBrainz only on a certain match.
 - Over 250 solo careers of band members added (David Gilmour, Thom Yorke, Ringo Starr, RZA…), and Alice Cooper.
-- Artists linked to their band even under another name (MF DOOM and KMD, Frank Black and Pixies, Feist and Broken
-  Social Scene…).
+- Artists linked to their band even under another name (MF DOOM and KMD, Frank Black and Pixies, Damon Albarn and
+  Gorillaz…).
 - 70 supergroups linked to their members' bands; 16 albums added.
 - Plastic Ono Band added (John Lennon and Yoko Ono); the album of the same name moved there.
 - No more singles: for over 70 artists they are replaced by the album, EP or compilation that contains them, or failing
