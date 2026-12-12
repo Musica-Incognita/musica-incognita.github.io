@@ -108,6 +108,10 @@ class ArtistesProches(unittest.TestCase):
         # musicien de tournée écarté à la main : ni lien avec le groupe, ni avec ses membres
         self.assertEqual(build.band_links(arts, {"beatles": people}, {"beatles": {"not_members": ["paul"]}}),
                          {("beatles", "john"): "g"})
+        # parenté : d'après Wikidata, plus « family », moins « not_family » ; un parent sans fiche est ignoré
+        self.assertEqual(build.family_links(arts, [["john", "paul", "sibling"], ["john", "julian", "parent"]],
+                                            {"beatles": {"family": ["john"]}}), [("beatles", "john"), ("john", "paul")])
+        self.assertEqual(build.family_links(arts, [["john", "paul", "sibling"]], {"paul": {"not_family": ["john"]}}), [])
         # plus de dix membres : tous gardés, même au-delà de RELATED, et trois autres proches
         ranked = [f"m{i}" for i in range(16)]
         self.assertEqual(build.pick_related({"subs": []}, ranked, {}, band=11), ranked[:14])

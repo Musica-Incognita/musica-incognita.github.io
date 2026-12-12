@@ -15,7 +15,8 @@ Breaking release: old addresses are no longer redirected.
 - Filter parameters in English (`country`, `comp`, `decade`, `subgenre`, `ranked`).
 - Old links (`#/…`, aliases, `?fem=1`): no more redirects.
 - API version 4: ranking ids in English, vocabulary aligned with the site (`ranking.json`, `source`, `rank`),
-  composition as seed codes (`comp` field); links between a band and its members (`band-member`, `same-band`).
+  composition as seed codes (`comp` field); links between a band and its members (`band-member`, `same-band`)
+  and between relatives (`family`).
 
 **Data**
 - Wikidata fills in artist pages: Wikipedia articles also found by title, composition taken from sex or gender when
@@ -57,6 +58,7 @@ Breaking release: old addresses are no longer redirected.
 - One list instead of two (“Related artists” and “Same scene”), with each artist's flag and genre, folded to 3 rows.
 - First a solo artist's band, then its other members who went solo (David Gilmour: Pink Floyd, then Roger Waters, Syd
   Barrett…); for a band, its members who went solo.
+- Then relatives, even in another style (John Lennon and Sean Lennon, Ravi Shankar and Norah Jones…).
 - Then, when equally related, artists of the same era and country, instead of the same names everywhere (over 1,600
   artists were never suggested).
 - At least 3 for each of the artist's subgenres, those of the subgenre you came from first.

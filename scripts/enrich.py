@@ -9,6 +9,7 @@
   members membres des groupes (relations MusicBrainz) -> data/cache/members.json (après export)
   wiki    Wikidata (CC0), par identifiant MusicBrainz : article Wikipédia dans chaque langue du site, pays et date
           (naissance ou création) pour le contrôle croisé -> data/cache/wikidata.json (après export)
+  family  liens de parenté entre artistes de la base, d'après Wikidata -> data/cache/family.json (après wiki)
 
 ListenBrainz n'est pas utilisé (il demande un jeton personnel), par choix.
 
@@ -717,7 +718,50 @@ def wiki_by_title(artists, mb, by_mbid, langs):
     print(f"\n[wiki] {len(out)} artistes reliés par le titre de leur article")
 
 
-STAGES = {"mb": stage_mb, "mbrg": stage_mbrg, "export": stage_export, "mbdisc": stage_mbdisc, "members": stage_members, "wiki": stage_wiki}
+FAMILY_SPARQL = """SELECT ?a ?p ?b WHERE { VALUES ?a { %s } VALUES ?p { wdt:P22 wdt:P25 wdt:P40 wdt:P3373 wdt:P1038 } ?a ?p ?b }"""
+FAMILY_KINDS = {"P22": "parent", "P25": "parent", "P40": "child", "P3373": "sibling", "P1038": "relative"}
+
+
+def family_pairs(rows, ids):
+    """Lignes Wikidata (élément, propriété, élément) -> [[artiste, artiste, lien]], triées, une par paire : « parent » (le
+    premier est le parent du second), « sibling » ou « relative ». ids : {élément: identifiants des artistes}."""
+    out = {}
+    for a, p, b in rows:
+        for x in ids.get(a, ()):
+            for y in ids.get(b, ()):
+                if x == y: continue
+                kind = FAMILY_KINDS[p]
+                pair, kind = ((y, x), kind) if kind == "parent" else ((x, y), "parent") if kind == "child" else (tuple(sorted((x, y))), kind)
+                key = tuple(sorted(pair))
+                if key not in out or ["parent", "sibling", "relative"].index(kind) < ["parent", "sibling", "relative"].index(out[key][2]):
+                    out[key] = [*pair, kind]
+    return sorted(out.values())
+
+
+def stage_family(artists):
+    """Liens de parenté entre deux artistes de la base (Wikidata : père, mère, enfant, frères et sœurs, autre parent ; ni
+    conjoints, ni compagnons). Une panne laisse l'ancien fichier intact."""
+    cache = ROOT / "data" / "cache"
+    mb, items, names = (json.loads((cache / f).read_text(encoding="utf-8")) for f in ("musicbrainz.json", "wikidata.json", "wikidata-names.json"))
+    ids = {}
+    for aid in artists:
+        found = [e["q"] for e in items.get(mb.get(aid, {}).get("mbid") or "", [])]
+        q = names.get(aid, {}).get("q") or []
+        for e in found + (q if isinstance(q, list) else [q]):
+            ids.setdefault(e, set()).add(aid)
+    qs, rows = sorted(ids), []
+    for i in range(0, len(qs), 300):
+        d = sparql(FAMILY_SPARQL % " ".join(f"wd:{q}" for q in qs[i:i + 300]))
+        if d is None:
+            print("[family] Wikidata injoignable : liens inchangés")
+            return
+        rows += [tuple(b[k]["value"].rsplit("/", 1)[1] for k in "apb") for b in d["results"]["bindings"]]
+    pairs = family_pairs(rows, ids)
+    write(cache / "family.json", json.dumps(pairs, ensure_ascii=False, indent=0) + "\n")
+    print(f"[family] {len(pairs)} liens de parenté, {len({i for p in pairs for i in p[:2]})} artistes")
+
+
+STAGES = {"mb": stage_mb, "mbrg": stage_mbrg, "export": stage_export, "mbdisc": stage_mbdisc, "members": stage_members, "wiki": stage_wiki, "family": stage_family}
 
 def retry_empty():
     """Retire du cache les recherches et listes de release groups vides : elles seront redemandées."""

@@ -178,6 +178,13 @@ class IdentifiantImpose(unittest.TestCase):
         self.assertEqual(arts["y"]["album_ids"], {"T": "id"})  # album de même titre qu'un autre de l'artiste
 
 
+class Parente(unittest.TestCase):
+    def test_une_ligne_par_paire_le_parent_d_abord(self):
+        rows = [("Q2", "P22", "Q1"), ("Q1", "P40", "Q2"), ("Q2", "P1038", "Q1"), ("Q3", "P3373", "Q2"), ("Q3", "P22", "Q9")]
+        self.assertEqual(enrich.family_pairs(rows, {"Q1": {"john"}, "Q2": {"sean"}, "Q3": {"julian"}}),
+                         [["john", "sean", "parent"], ["julian", "sean", "sibling"]])
+
+
 class RapprochementAlbum(unittest.TestCase):
     @staticmethod
     def rg(id, t, type, y):

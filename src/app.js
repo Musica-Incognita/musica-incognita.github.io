@@ -784,17 +784,17 @@ function subPage(id) {
    </table></div>
   </div></div>`;
 }
-const WHY = () => ({ g: T('related.band_member'), m: T('related.same_band'), e: T('related.editorial_link'), s: T('related.same_scene') });
+const WHY = () => ({ g: T('related.band_member'), m: T('related.same_band'), p: T('related.family'), e: T('related.editorial_link'), s: T('related.same_scene') });
 function artistPage(id) {
   const a = A[id]; if (!a) return notFound();
   const sims = a.sim.map(([b, why]) => ({ a: A[b], why })).filter(x => pass(x.a));
-  // artistes proches : groupe et membres, liens éditoriaux, puis même scène ; drapeau et genre de chacun
+  // artistes proches : groupe et membres, parents, liens éditoriaux, puis même scène ; drapeau et genre de chacun
   const near = sims.filter(x => x.why !== 's');
   const scene = sims.filter(x => x.why === 's');
   const s0 = S[artSub(a)];
   // fiche affichée sous l'un de ses sous-genres : les artistes qui ne sont proches que par un autre passent à la fin,
-  // sauf le groupe, puis ses autres membres, toujours en tête
-  const other = x => !/[gm]/.test(x.why) && !x.a.subs.includes(s0.id) && x.a.subs.some(y => a.subs.includes(y));
+  // sauf le groupe, puis ses autres membres, puis les parents, toujours en tête
+  const other = x => !/[gmp]/.test(x.why) && !x.a.subs.includes(s0.id) && x.a.subs.some(y => a.subs.includes(y));
   const related = near.concat(scene).sort((x, y) => other(x) - other(y));
   const fams = a.fam;
   // albums : sélection éditoriale d'abord (« albums incontournables ») ; les albums repris des classements ensuite.

@@ -975,5 +975,37 @@
   "album_mbid": {"Plastic Ono Band": "8be83468-4917-390d-82b6-d890f058cd22"},
   "not_members": ["eric-clapton", "ringo-starr", "keith-moon", "sean-lennon"],
   "note": "John Lennon et Yoko Ono seulement ; les autres (Clapton et Starr en 1969-1970, Moon, Sean Lennon) : musiciens d'un disque ou d'un concert. Album : celui de John Lennon, pas celui de Yoko Ono, de même titre et du même jour"
+ },
+ "bob-marley-the-wailers": {
+  "family": ["ziggy-marley", "stephen-marley", "damian-marley"],
+  "note": "Bob Marley, père des trois (fiche de groupe : absent de Wikidata comme parent)"
+ },
+ "rza": {
+  "family": ["gza", "ol-dirty-bastard"],
+  "note": "cousins"
+ },
+ "gza": {
+  "family": ["ol-dirty-bastard"],
+  "note": "cousins"
+ },
+ "r-l-burnside": {
+  "family": ["cedric-burnside"],
+  "note": "grand-père de Cedric Burnside"
+ },
+ "b-b-king": {
+  "family": ["bukka-white"],
+  "note": "cousin de la mère de B.B. King"
+ },
+ "toumani-diabate": {
+  "family": ["ballake-sissoko"],
+  "note": "cousins"
+ },
+ "michael-jackson": {
+  "not_family": ["stevie-wonder"],
+  "note": "parenté lointaine avec Stevie Wonder (cousins au troisième degré), sans source généalogique"
+ },
+ "boldy-james": {
+  "not_family": ["snoop-dogg"],
+  "note": "parenté avec Snoop Dogg affirmée par lui seul"
  }
 }

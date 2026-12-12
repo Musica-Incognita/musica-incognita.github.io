@@ -22,7 +22,7 @@ la page du site. Un changement de format incrémente `version` (`VERSION` dans `
 Album d'un artiste : `title`, `year` (`null` si inconnue), `kind` (`live`, `compilation`, `EP`, `soundtrack` ou
 `null` pour un album studio), `musicbrainz`, `source` (`editorial` : choisi pour la fiche ; `charts` : ajouté parce que
 classé), `rank` (rang dans le classement agrégé, ou `null`), `charts` (`chart`, `name`, `position` ; `chart` :
-identifiant du classement, en anglais, sans espace, ex. `rs-500`, `pitchfork-1990s`, `best-sellers`). Artiste proche : `why` = `same-scene` (même sous-genre), `editorial`, `band-member` (un groupe et un de ses membres) et/ou `same-band` (deux membres d'un même groupe).
+identifiant du classement, en anglais, sans espace, ex. `rs-500`, `pitchfork-1990s`, `best-sellers`). Artiste proche : `why` = `same-scene` (même sous-genre), `editorial`, `band-member` (un groupe et un de ses membres), `same-band` (deux membres d'un même groupe) et/ou `family` (lien de parenté).
 
 Une ressource renommée n'a plus de fichier à son ancien chemin.
 

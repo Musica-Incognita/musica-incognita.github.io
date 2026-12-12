@@ -129,6 +129,11 @@ class Navigation(PageTest):
         self.open("/artist/george-harrison/?lang=fr")
         expect(p.locator("#simList li", has=p.locator('a[href="/artist/the-beatles/"]')).locator("small")).to_have_attribute(
             "title", "groupe et membre")
+        # John Lennon : ses deux groupes, leurs autres membres, puis Sean Lennon, avant la scène
+        self.open("/artist/john-lennon/?lang=fr")
+        self.assertEqual(set(noms()[:2]), {"the-beatles", "plastic-ono-band"})
+        self.assertEqual(set(noms()[2:6]), solos - {"john-lennon"} | {"yoko-ono"})
+        self.assertEqual(noms()[6], "sean-lennon")
 
     def test_artistes_proches_de_la_scene_d_ou_l_on_vient(self):
         # Ulver : proches du trip-hop en tête depuis le trip-hop, du black metal sinon
