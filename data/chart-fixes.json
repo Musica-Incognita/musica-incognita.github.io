@@ -2,6 +2,7 @@
  "_doc": "Corrections des crédits des classements, lues par build.py (aggregate_charts). artist_aliases : crédit -> nom d'artiste de la base (variantes, collaborations, fautes de frappe des sources) ; album_artist : crédit -> {album -> artiste} (compilation ou album d'un groupe crédité à une personne) ; not_an_artist : crédits normalisés qui ne désignent pas un artiste (compilations) ; notes : raison d'une entrée.",
  "artist_aliases": {
   "Consorzio Suonatori Indipendenti": "CSI",
+  "Dewa": "Dewa 19",
   "Zucchero Fornaciari": "Zucchero",
   "Roland Kirk": "Rahsaan Roland Kirk",
   "The Maytals": "Toots & the Maytals",

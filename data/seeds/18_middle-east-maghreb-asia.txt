@@ -147,7 +147,7 @@ Googoosh | IR | f | Googoosh (1974, compil)
 Kourosh Yaghmaei | IR | | Back from the Brink (2011, compil)
 Ramesh | IR | f | Hejrat (1976) [solo]
 Sezen Aksu | TR | f | Gülümse (1991); Sen Ağlama (1984)
-Mazhar Fuat Özkan | TR | m | MFÖ (1984)
+@MFÖ
 Tarkan | TR | | Ölürüm Sana (1997); Karma (2001)
 
 ## Pop & rock turcs | turkish-pop-rock | 1975-2025 | La pop d'auteur de Sezen Aksu et MFÖ, le rock turc des années 90-2000 et la scène indépendante d'Istanbul.
@@ -290,8 +290,7 @@ Nazia Hassan | PK | f | Disco Deewane (1981)
 Ilaiyaraaja | IN | m | Solla Solla (2011, compil)
 
 ## Rock & indie d'Asie du Sud | south-asian-rock-indie | 1988-2025 | Rock indien et pakistanais, metal du Kerala et scène indépendante des années 2010.
-Rock Machine | IN | m | Rock 'n' Roll Renegade (1988)
-Indus Creed | IN | m | Indus Creed (1995)
+Indus Creed | IN | m | Rock 'n' Roll Renegade (1988); Indus Creed (1995)
 Parikrama | IN | m | But Is It Rock 'n' Roll? (1997)
 Avial | IN | m | Avial (2008)
 Thaikkudam Bridge | IN | m | Navarasam (2015)

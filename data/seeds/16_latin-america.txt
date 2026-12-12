@@ -186,7 +186,7 @@ Marisa Monte | BR | f | MM (1989); Verde, Anil, Amarelo, Cor-de-Rosa e Carvão (
 ## Bossa nova | bossa-nova | 1958-1968 | Samba ralentie et jazz : murmures, guitare syncopée, harmonies raffinées.
 @Stan Getz
 João Gilberto | BR | | Chega de Saudade (1959); João Gilberto (1973); O Amor, o Sorriso e a Flor (1960)
-Antônio Carlos Jobim | BR | | Wave (1967); Elis & Tom (1974); The Composer of Desafinado, Plays (1963)
+Tom Jobim | BR | m | Wave (1967); Elis & Tom (1974); The Composer of Desafinado, Plays (1963); Matita Perê (1973)
 Astrud Gilberto | BR | f | The Astrud Gilberto Album (1965); Beach Samba (1967)
 Nara Leão | BR | f | Nara (1964); Dez anos depois (1971)
 Baden Powell & Vinícius de Moraes | BR | m | Os Afro-Sambas (1966)
@@ -197,7 +197,6 @@ Wanda Sá | BR | f | Vagamente (1964)
 Sylvia Telles | BR | f | Amor de Gente Moça (1959)
 Eliane Elias | BR | f | Made in Brazil (2015); Mirror Mirror (2021)
 Elizeth Cardoso | BR | f | Canção do Amor Demais (1958)
-Tom Jobim | BR | m | The Composer of Desafinado, Plays (1963); Wave (1967); Matita Perê (1973)
 Baden Powell | BR | m | Os Afro-Sambas (1966)
 João Donato | BR | m | A Bad Donato (1970); Quem É Quem (1973)
 
@@ -213,10 +212,9 @@ Titãs | BR | m | Cabeça Dinossauro (1986); Õ Blésq Blom (1989)
 Os Paralamas do Sucesso | BR | m | Selvagem? (1986)
 Ira! | BR | m | Vivendo e Não Aprendendo (1986); Psicoacústica (1988)
 Raimundos | BR | m | Raimundos (1994)
-Jupiter Apple | BR | m | A Sétima Efervescência (1997)
+Júpiter Maçã | BR | m | A Sétima Efervescência (1997)
 O Rappa | BR | m | Lado B Lado A (1999)
 Los Hermanos | BR | m | Bloco do Eu Sozinho (2001); Ventura (2003)
-Júpiter Maçã | BR | | * solo
 Karnak | BR | | * groupe
 
 ## Tropicália | tropicalia | 1967-1972 | Le Brésil sous dictature mêle rock psyché, bossa et avant-garde.

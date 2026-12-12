@@ -768,13 +768,13 @@ Kla Project | ID | m | Kedua (1990)
 Slank | ID | m | Suit-suit... he-he (1990); Kampungan (1991)
 Roxx | ID | m | Roxx (1992)
 Pas Band | ID | m | 4 Through the Sap (1994)
-Dewa 19 | ID | m | Terbaik terbaik (1995)
+Dewa 19 | ID | m | Terbaik terbaik (1995); Bintang Lima (2000)
 Gigi (ID) | ID | m | Dunia (1995)
 Netral | ID | m | Netral (1995)
 Pure Saturday | ID | m | Pure Saturday (1996)
 Naif | ID | m | Naif (1998); Titik cerah (2003)
 Sheila On 7 | ID | m | Sheila On 7 (1999)
-Padi (ID) | ID | m | Sesuatu yang tertunda (2001)
+Padi | ID | m | Sesuatu yang tertunda (2001); Save My Soul (2003)
 Koil | ID | m | Megaloblast (2001)
 Mocca | ID | fx | My Diary (2003)
 Sore (ID) | ID | m | Centralismo (2005)
@@ -793,7 +793,6 @@ Oslan Husein | ID | | * solo
 Chaseiro | ID | | * groupe
 Franky & Jane | ID | | * groupe
 Candra Darusman | ID | | * solo
-Padi | ID | | * groupe
 Bing Slamet | ID | | * solo
 Eka Sapta | ID | | * groupe
 Abbhama | ID | | * groupe
@@ -809,7 +808,6 @@ Noor Bersaudara | ID | | * groupe
 EdanE | ID | | * groupe
 Kidnap Katrina | ID | | * groupe
 Barong's Band | ID | | * groupe
-Dewa | ID | | * groupe
 Harvey Malaiholo | ID | | * solo
 Sherina | ID | f | * solo
 Rara Ragadi | ID | | * groupe
