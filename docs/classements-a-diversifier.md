@@ -46,14 +46,15 @@ champ `c` (classements), et les albums de `charts.albums` par famille de leur ar
   `wp_table("ko", …, ("pos", None, None, "artist", "album", "year"))` (ex æquo au 69e rang : décaler le suivant au
   70e) ; `wp_table("zh", …, ("pos", "album", "artist", None, "year"), section=…)` avec les sections
   « 1975-1993台灣流行音樂百張最佳專輯 » et « 1993-2005台灣流行音樂百張最佳專輯 ».
-- **Rap francophone** : les « 100 classiques du rap français » de l'Abcdr du Son ne sont présentés que par un article
-  de Slate ; la liste elle-même reste à trouver. Sources à explorer : Booska-P, Les Inrocks, Télérama, Mouv'.
+- **Rap francophone** : aucune liste recevable trouvée (recherches du 2026-12-12 : Abcdr du Son, Booska-P, Mouv', Les
+  Inrocks, Télérama, Rolling Stone France, presse québécoise et belge). Reste le papier : hors-séries, livres de
+  Mehdi Maïzi (*Rap français : une exploration en 100 albums*, non numéroté). Voir « Écartées ».
 - **Chanson & pop francophone** : rien de vérifié. Pistes : archives de Télérama, hors-séries de Rolling Stone France,
   Le Devoir et La Presse (Québec). La liste « Les Inrocks 100 Greatest French Albums (2017) » n'existe que sur
   BestEverAlbums, créée par un utilisateur.
-- **Musique classique** : BBC Music Magazine, *The 50 greatest recordings of all time* (lisible) ; Gramophone,
-  *250 greatest recordings* (délai dépassé une fois, à retenter sans insister). Ces revues classent des
-  enregistrements (une œuvre par un interprète) : le rapprochement avec les fiches de compositeurs est à étudier.
+- **Musique classique** : aucune liste recevable trouvée (2026-12-12). Les revues classent des enregistrements (une
+  œuvre par un interprète), alors que nos fiches sont celles des compositeurs, albums datés de la composition : seule
+  une liste d'**œuvres** classées par des critiques (50 au moins) conviendrait. Voir « Écartées ».
 - **Amérique latine** : Ara (Catalogne), *Los 600 mejores discos latinoamericanos* (1920-2022, lisible) : vérifier
   qu'il s'agit d'un classement numéroté et non d'une sélection par décennie.
 - **Drum & bass** : aucune liste d'albums de média reconnu trouvée (seulement des listes de morceaux ou d'utilisateurs).
@@ -71,6 +72,14 @@ champ `c` (classements), et les albums de `charts.albums` par famille de leur ar
 |---|---|
 | Mixmag, *The 50 most influential dance music albums* (2018) | Refuse l'accès (403) |
 | Fnac L'Éclaireur, *Les 100 meilleurs albums du rap français* | Enseigne, pas un média |
+| Abcdr du Son, *Les 100 classiques du rap français* (2009) | Classe des morceaux, et vote des internautes |
+| *Top 100 des albums rap français* de Yaniss (Le Rap en mieux, 2023) | Choix d'un vidéaste, en vidéo ; l'Abcdr ne fait que le présenter |
+| BBC Music Magazine, *The 50 greatest recordings of all time* (2012) | Enregistrements ; la page de la revue n'en classe plus que 31 |
+| BBC Music Magazine, meilleures symphonies (21) et opéras (20) | Œuvres classées par des chefs et des chanteurs, mais moins de 50 |
+| The Guardian, *The best classical music works of the 21st century* (2019) | 25 œuvres |
+| Ivan Hewett (The Telegraph, repris par Yahoo), *The 100 greatest classical music pieces* (2020) | Rangées par thème, sans classement |
+| Gramophone, *250 greatest recordings* | Refuse l'accès (403) ; enregistrements |
+| Classic FM, *100 Classical Music Recordings You Must Own* | Ordre alphabétique des compositeurs |
 | OkayAfrica, *The 100 Best African Albums* | Vote des lecteurs |
 | Metal Hammer, *The 50 Best Metal Albums of the 2010s* | Vote des lecteurs (retirée en v3) |
 | Hürriyet Kelebek, *Türkiye'nin En İyi 100 Albümü* | Wikipédia (tr) n'en donne que les 10 premiers |
