@@ -31,7 +31,10 @@ Version de rupture : les anciennes adresses ne sont plus redirigées.
 - Plastic Ono Band ajouté (John Lennon et Yoko Ono) ; l'album du même nom y est déplacé.
 - Plus de singles : remplacés chez plus de 70 artistes par l'album, l'EP ou la compilation qui les contient, ou à défaut
   par un autre disque de l'artiste.
-- Six artistes en double fusionnés : MFÖ, Tom Jobim, Júpiter Maçã, Dewa 19, Padi et Indus Creed.
+- Huit artistes en double fusionnés : MFÖ, Tom Jobim, Júpiter Maçã, Dewa 19, Padi, Indus Creed, Mahmoud Guinia et Buck
+  Owens.
+- Artistes ajoutés en version 3 rangés dans leur sous-genre selon leur notoriété, au lieu de la fin de la liste.
+- *Layla and Other Assorted Love Songs* passe d'Eric Clapton à Derek and the Dominos.
 - 27 groupes désormais notés mixtes, dont Linkin Park (depuis l'arrivée d'Emily Armstrong), Earth, Wind & Fire,
   Tangerine Dream et The Damned.
 - Les musiciens d'une tournée ou d'un passage très court ne sont plus rattachés au groupe (Kerry King et Megadeth, Joe

@@ -222,6 +222,32 @@ class LectureSeeds(unittest.TestCase):
             self.assertEqual(sum("directive retirée" in w for w in warnings), 2)
 
 
+class DonneesRangees(unittest.TestCase):
+    """Fichiers de data/ tenus à la main : rien de périmé, rien en vrac."""
+
+    def test_corrections_par_artiste(self):
+        o = json.loads((build.ROOT / "data" / "overrides.json").read_text(encoding="utf-8"),
+                       object_pairs_hook=lambda p: self.assertEqual(len(p), len(dict(p)), "clé en double") or dict(p))
+        ids = set()
+        for f in sorted((build.ROOT / "data" / "seeds").glob("*.txt")):
+            for n, ligne in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+                if ligne[:1] not in ("", "#"):
+                    self.assertNotIn("’", ligne, f"{f.name}:{n} : apostrophe droite")
+                    self.assertEqual(ligne, ligne.rstrip(), f"{f.name}:{n} : espace en fin de ligne")
+                    if "|" in ligne:
+                        nom = ligne.split("|")[0].strip()
+                        ids.add(build.ARTIST_IDS.get(nom) or build.slug(nom))
+        self.assertEqual(list(o), sorted(o))
+        for k, v in o.items():
+            self.assertIn("note", v, k)
+            cites = {k}.union(*(v.get(c, []) for c in ("members", "not_members", "family", "not_family")))
+            self.assertEqual(cites - ids, set(), f"{k} : fiche inconnue")
+
+    def test_corrections_des_classements_utiles(self):
+        credits = {e["artist"].replace("’", "'") for e in build.load_json(build.CACHE / "charts.json", [])}
+        self.assertEqual([k for k in build.CHART_ARTIST_ALIASES if k not in credits], [])
+
+
 class Classements(unittest.TestCase):
     """aggregate_charts() et trim_albums() sur un petit fichier de classements."""
 
@@ -259,6 +285,9 @@ class Classements(unittest.TestCase):
         self.assertIn(("Machine Head", 2), ranked)
         self.assertEqual(ranked[-1], ("A Night at the Opera", 4))  # poids total < 2 : après les albums de poids 2
         self.assertIn("Album absent", [t for t, _ in ranked])  # album hors base : gardé, sans fiche
+        _, b, _ = self.lancer_classements("# FAMILY Rock\n## Pop\nThe Beatles | GB | | Help! (1965)\n",
+                                          [e("rs-500", 1, "The Beatles", "Hard Day’s Night", 1964)])
+        self.assertEqual(b["the-beatles"]["albums"][1]["t"], "A Hard Day's Night")  # apostrophe et titre redressés
         lz = artists["led-zeppelin"]["albums"][0]
         self.assertEqual(sorted(lz["c"]), ["nme-500 #9", "rs-500 #5"])  # badges posés sur la fiche
 

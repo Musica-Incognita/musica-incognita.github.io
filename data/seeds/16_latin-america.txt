@@ -44,7 +44,7 @@ Flaco Jiménez | US | | Ay te dejo en San Antonio (1986)
 Texas Tornados | US | m | Texas Tornados (1990)
 
 ## Musique cubaine (son, mambo, timba) | cuban-music-son-mambo-timba | 1930-2025 | Son montuno, boléro, mambo et la renaissance Buena Vista.
-Buena Vista Social Club | CU | fx | Buena Vista Social Club (1997) > Ry Cooder, Compay Segundo, Ibrahim Ferrer, Omara Portuondo
+Buena Vista Social Club | CU | fx | Buena Vista Social Club (1997)
 Compay Segundo | CU | | Lo mejor de la vida (1998)
 Ibrahim Ferrer | CU | | Buena Vista Social Club Presents Ibrahim Ferrer (1999)
 Omara Portuondo | CU | f | Buena Vista Social Club Presents Omara Portuondo (2000); Magia negra (1959)
@@ -57,10 +57,10 @@ Orquesta Aragón | CU | m | That Cuban Cha Cha Cha (1956)
 Daymé Arocena | CU | f | Cubafonía (2017); Nueva Era (2015)
 Cimafunk | CU | | El Alimento (2021)
 Cachao | CU | | Master Sessions Vol. 1 (1994); Ahora Sí! (2004); The Last Mambo (2011)
-Chucho Valdés | CU | | Live at the Village Vanguard (2000, live); Chucho's Steps (2010) > Irakere
+Chucho Valdés | CU | | Live at the Village Vanguard (2000, live); Chucho's Steps (2010)
 Bebo Valdés | CU | | El Arte del Sabor (2001); Bebo de Cuba (2005)
-Arturo Sandoval | CU | m | Danzón (1994); Hot House (1998) > Irakere
-Paquito D'Rivera | CU | m | Portraits of Cuba (1996); Song for Maura (2013) > Irakere
+Arturo Sandoval | CU | m | Danzón (1994); Hot House (1998)
+Paquito D'Rivera | CU | m | Portraits of Cuba (1996); Song for Maura (2013)
 Arturo O'Farrill | US | | Song for Chico (2008); The Offense of the Drum (2014); Four Questions (2020)
 Afro-Cuban All Stars | CU | | A Toda Cuba le Gusta (1997) [groupe] > Buena Vista Social Club, Ibrahim Ferrer
 
@@ -197,7 +197,7 @@ Wanda Sá | BR | f | Vagamente (1964)
 Sylvia Telles | BR | f | Amor de Gente Moça (1959)
 Eliane Elias | BR | f | Made in Brazil (2015); Mirror Mirror (2021)
 Elizeth Cardoso | BR | f | Canção do Amor Demais (1958)
-Baden Powell | BR | m | Os Afro-Sambas (1966)
+Baden Powell | BR | m | Tristeza on Guitar (1966)
 João Donato | BR | m | A Bad Donato (1970); Quem É Quem (1973)
 
 ## Rock brésilien (Jovem Guarda & BRock) | brazilian-rock | 1965-2005 | Du rock yé-yé de la Jovem Guarda au BRock des années 80 et à l'indie des années 2000.
@@ -328,7 +328,7 @@ Génesis (Colombia) | CO | | * groupe
 
 ## Rock argentin (rock nacional) | argentine-rock-rock-nacional | 1966-2010 | Le rock chanté en espagnol né à Buenos Aires : psychédélisme, blues, progressif, punk et heavy, puis rock de stade et alternatif.
 Los Gatos | AR | m | Los Gatos (1967); Rock de la mujer perdida (1970)
-Almendra | AR | m | Almendra (1969); Almendra II (1970) > Luis Alberto Spinetta
+Almendra | AR | m | Almendra (1969); Almendra II (1970)
 Manal | AR | m | Manal (1970)
 Moris | AR | m | Treinta minutos de vida (1970)
 Vox Dei | AR | m | La Biblia (1971)
@@ -338,14 +338,14 @@ Pedro y Pablo | AR | m | Conesa (1972)
 Aquelarre | AR | m | Aquelarre (1972)
 Arco Iris | AR | fx | Sudamérica o el regreso a la aurora (1972)
 Color Humano | AR | m | Color Humano (1972)
-Pescado Rabioso | AR | m | Pescado 2 (1973) > Luis Alberto Spinetta
+Pescado Rabioso | AR | m | Pescado 2 (1973)
 Tanguito | AR | m | Tango (1973)
 David Lebón | AR | m | David Lebón (1973)
 Litto Nebbia | AR | m | Muerte en la catedral (1973); Melopea (1974)
-Invisible | AR | m | Invisible (1974); El jardín de los presentes (1976) > Luis Alberto Spinetta
+Invisible | AR | m | Invisible (1974); El jardín de los presentes (1976)
 Miguel Abuelo | AR | m | Miguel Abuelo & Nada (1975)
-La Máquina de Hacer Pájaros | AR | m | Películas (1977) > Charly García
-Serú Girán | AR | m | La grasa de las capitales (1979); Bicicleta (1980) > Charly García
+La Máquina de Hacer Pájaros | AR | m | Películas (1977)
+Serú Girán | AR | m | La grasa de las capitales (1979); Bicicleta (1980)
 Virus | AR | m | Wadu-Wadu (1981); Superficies de placer (1987)
 Riff | AR | m | Contenidos (1982)
 Los Abuelos de la Nada | AR | m | Los Abuelos de la Nada (1982); Vasos y besos (1983)
@@ -451,7 +451,7 @@ Buika | ES | f | Niña de fuego (2008)
 Silvia Pérez Cruz | ES | f | 11 de novembre (2012); Granada (2014)
 Rodrigo y Gabriela | MX | fx | Rodrigo y Gabriela (2006); 11:11 (2009); Area 52 (2012) [groupe] > Paco de Lucía
 Veneno | ES | m | Veneno (1977) [groupe]
-Kiko Veneno | ES | m | Échate un cantecito (1992) > Veneno
+Kiko Veneno | ES | m | Échate un cantecito (1992)
 Las Grecas | ES | f | Gipsy Rock (1974)
 Los Chichos | ES | m | Ni más ni menos (1974)
 Rocío Márquez | ES | f | Tercer cielo (2022)
@@ -471,6 +471,6 @@ Rauw Alejandro | PR | | Vice Versa (2021); Saturno (2022)
 Feid | CO | | Mor, No Le Temas a la Oscuridad (2023)
 Villano Antillano | PR | nb | La sustancia X (2022, EP)
 Rosalía | ES | f | Motomami (2022); El mal querer (2018); Los Ángeles (2017)
-Tainy | PR |  | * solo
-Residente | PR | | Residente (2017); Las Letras Ya No Importan (2024) > Calle 13
+Tainy | PR | | * solo
+Residente | PR | | Residente (2017); Las Letras Ya No Importan (2024)
 Becky G | US | f | Esquemas (2022)

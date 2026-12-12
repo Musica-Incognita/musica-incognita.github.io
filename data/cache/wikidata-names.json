@@ -642,26 +642,6 @@
 },
 "year": 1979
 },
-"buck-owens-and-his-buckaroos": {
-"cc": [],
-"human": false,
-"q": [
-"Q712353",
-"Q3986134"
-],
-"sex": [],
-"wiki": [
-{
-"en": "Buck Owens",
-"es": "Buck Owens",
-"fr": "Buck Owens"
-},
-{
-"en": "The Buckaroos"
-}
-],
-"year": null
-},
 "burger-ink": {
 "cc": [],
 "human": false,
@@ -3156,21 +3136,6 @@
 "en": "Alif Hilal"
 },
 "year": 1990
-},
-"maalem-mahmoud-gania": {
-"cc": [
-"MA"
-],
-"human": true,
-"q": "Q3277803",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Mahmoud Guinia",
-"fr": "Mahmoud Guinia"
-},
-"year": 1951
 },
 "macintosh-plus": {
 "cc": [

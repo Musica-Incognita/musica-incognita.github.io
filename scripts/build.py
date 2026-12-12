@@ -67,9 +67,9 @@ ALBUM_RE = re.compile(r"^(.*\S)\s*\((\d{4})(?:,\s*([^)]+))?\)\s*$")
 KINDS = {"compil":"compil","live":"live","ep":"EP","EP":"EP","bo":"BO","BO":"BO"}
 
 
-# identifiants d'artistes choisis à la main, pour un nom sans lettre latine ni chiffre (slug() n'en tire qu'un
-# identifiant de secours en « a-<hexadécimal> », signalé à la construction)
-ARTIST_IDS = {"!!!": "chk-chk-chk"}
+# identifiants d'artistes choisis à la main : nom sans lettre latine ni chiffre (slug() n'en tire qu'un identifiant de
+# secours en « a-<hexadécimal> », signalé à la construction), ou adresse déjà publiée à garder (Jim O'Rourke, The La's)
+ARTIST_IDS = {"!!!": "chk-chk-chk", "Jim O'Rourke": "jim-orourke", "The La's": "the-las"}
 
 
 def slug(s):
@@ -414,6 +414,7 @@ def title_contains(x, y):
 _FIX = load_json(ROOT / "data" / "chart-fixes.json", {})
 CHART_ARTIST_ALIASES = _FIX.get("artist_aliases", {})
 ALBUM_ARTIST = _FIX.get("album_artist", {})
+ALBUM_TITLES = _FIX.get("album_titles", {})
 NOT_AN_ARTIST = set(_FIX.get("not_an_artist", []))
 
 
@@ -550,8 +551,11 @@ def aggregate_charts(artists):
     Les albums d'un poids total d'au moins 2 passent d'abord ; les autres suivent, par poids décroissant puis par
     moyenne. Le classement compte AGG_MAX albums au plus, coupé à la dernière centaine complète (moins de 100 : tous)."""
     find = chart_album_finder(artists)
-    entries = [dict(e, key=find(e["artist"], e["album"]), an=norm(CHART_ARTIST_ALIASES.get(e["artist"], e["artist"])).removeprefix("the"))
+    plain = lambda t: t.replace("’", "'")  # apostrophe droite, comme dans les seeds
+    entries = [dict(e, artist=plain(e["artist"]), album=ALBUM_TITLES.get(plain(e["album"]), plain(e["album"])))
                for e in load_json(CACHE / "charts.json", [])]  # entrées de scripts/charts.py : liste, rang, artiste, album, année
+    entries = [dict(e, key=find(e["artist"], e["album"]), an=norm(CHART_ARTIST_ALIASES.get(e["artist"], e["artist"])).removeprefix("the"))
+               for e in entries]
     bykey = defaultdict(list)
     for a in artists.values():
         for i, alb in enumerate(a["albums"]):

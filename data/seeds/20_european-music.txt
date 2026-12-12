@@ -438,9 +438,9 @@ Kino | RU | m | Chyornyy albom (1990) > Akvarium
 DDT | RU | m | Aktrisa Vesna (1992) [groupe] > Kino
 Agatha Christie | RU | m | Opium (1994); Pozornaya zvezda (1993)
 Bravo | RU | fx | Na perekryostkakh vesny (1996); Moskovskiy bit (1993)
-Boris Grebenshchikov | RU | m | Russkiy albom (1992) > Akvarium
+Boris Grebenshchikov | RU | m | Russkiy albom (1992)
 Egor i Opizdenevshie | RU | fx | Sto let odinochestva (1992) > Grazhdanskaya Oborona
-Yanka Dyagileva | RU | f | Styd i sram (1991) > Grazhdanskaya Oborona
+Yanka Dyagileva | RU | f | Styd i sram (1991)
 Korol i Shut | RU | m | Kamnem po golove (1996)
 Nol | RU | | Pesnya o bezotvetnoy lyubvi k Rodine (1991); Polundra! (1994)
 Zvuki Mu | RU | m | Grubyy zakat (1995); Transnadezhnost (1991)
@@ -448,7 +448,7 @@ Kirpichi | RU | m | Kirpichi tyazhely (1997)
 Tequilajazzz | RU | m | Tsellyuloid (1998); Virus (1997)
 Khimera | RU | | Zudwa (1997)
 Leningrad | RU | fx | Dachniki (2000)
-Leonid Fyodorov | RU | m | Lilovyy den (2003); Tayal (2005) > Auktyon
+Leonid Fyodorov | RU | m | Lilovyy den (2003); Tayal (2005)
 Stuk Bambuka v XI chasov | RU | | Lyogkoye delo kholod (1991)
 Kolibri | RU | f | Bes sakhara (1997)
 Venya D'rkin | RU | m | Kryshkin dom (1996)
@@ -468,7 +468,8 @@ Ivanushki International | RU | m | Konechno on (1996)
 Linda | RU | f | Vorona (1996)
 Boris Moiseev | RU | m | Ditya poroka (1996)
 Mikhey i Dzhumandzhi | UA | | Suka lyubov (1999)
-Zhanna Aguzarova | RU | f | Russkiy albom (2000) > Bravo
+Zhanna Aguzarova | RU | f | Russkiy albom (2000)
+Lena Katina | RU | f | This Is Who I Am (2014)
 Hi-Fi | RU | fx | Pervyy kontakt (2000)
 Diskoteka Avariya | RU | m | Manyaki (2001)
 5'Nizza | UA | m | 5'Nizza (2003)
@@ -484,7 +485,6 @@ Monetochka | RU | f | Raskraski dlya vzroslykh (2018)
 Talnik | RU | | SIPS (2020)
 Verka Serduchka | UA | m | Ha-Ra-Sho! (2003)
 Ani Lorak | UA | f | Rozkazhy (2009)
-Lena Katina | RU | f | This Is Who I Am (2014)
 
 ## Schlager | schlager | 1956-1982 | La chanson populaire allemande : mélodies sentimentales, refrains de fête et rêves d'ailleurs.
 @Helene Fischer
@@ -508,7 +508,7 @@ Wir sind Helden | DE | fx | Die Reklamation (2003)
 Peter Fox | DE | | Stadtaffe (2008)
 Helene Fischer | DE | f | Farbenspiel (2013)
 Blumfeld | DE | m | L'Etat et moi (1994); Old Nobody (1999); Ich-Maschine (1992) > Tocotronic
-Rio Reiser | DE | m | Rio I. (1986) > Ton Steine Scherben
+Rio Reiser | DE | m | Rio I. (1986)
 Gisbert zu Knyphausen | DE | m | Gisbert zu Knyphausen (2008)
 Franz Josef Degenhardt | DE | m | Spiel nicht mit den Schmuddelkindern (1965)
 Heinz Rudolf Kunze | DE | m | Reine Nervensache (1981)
@@ -582,12 +582,12 @@ Sylvie Kreusch | BE | f | Montbray (2021)
 Der Plan | DE | m | Geri Reig (1980)
 Fehlfarben | DE | m | Monarchie und Alltag (1980)
 Ideal | DE | fx | Ideal (1980)
+Nina Hagen | DE | f | NunSexMonkRock (1982); Angstlos (1983); In Ekstase (1985)
 Trio | DE | m | Trio (1981)
 Nena | DE | fx | Nena (1983)
 Falco | AT | | Falco 3 (1985)
 Spliff | DE | m | 85555 (1982) > Nina Hagen Band
 Abwärts | DE | | Amok Koma (1980) > Fehlfarben
-Nina Hagen | DE | f | NunSexMonkRock (1982); Angstlos (1983); In Ekstase (1985)
 
 ## Folk nordique & joik | nordic-folk-joik | 1989-2025 | Chants samis, violons et nyckelharpa, transe païenne : les traditions scandinaves et finnoises réinventées.
 Mari Boine | NO | f | Gula Gula (1989)
@@ -604,7 +604,7 @@ Imperiet | SE | m | Synd (1986)
 Ulf Lundell | SE | m | Kär och galen (1982)
 Cornelis Vreeswijk | SE | m | Poem, ballader och lite blues (1964)
 Hoola Bandoola Band | SE | m | Garanterat individuell (1971)
-Träd, Gräs och Stenar | SE | m | Djungelns lag (1972)
+Träd, Gräs och Stenar | SE | m | Djungelns lag (1972) > International Harvester
 International Harvester | SE | | Sov gott Rose-Marie (1968)
 Bo Hansson | SE | m | Sagan om ringen (1970)
 Kebnekajse | SE | fx | Resa mot okänt land (1971)
@@ -612,6 +612,8 @@ Nationalteatern | SE | fx | Livet är en fest (1974)
 Thåström | SE | m | Skebokvarnsv. 209 (2005)
 Bob Hund | SE | m | Bob hund (1994)
 Broder Daniel | SE | m | Broder Daniel Forever (1998)
+Agnetha Fältskog | SE | f | Wrap Your Arms Around Me (1983); My Colouring Book (2004)
+Frida | SE | f | Something's Going On (1982); Frida ensam (1975); Djupa andetag (1996)
 The Soundtrack of Our Lives | SE | m | Behind the Music (2001)
 Håkan Hellström | SE | m | Känn ingen sorg för mig Göteborg (2000)
 Kent | SE | m | Isola (1997); Vapen & ammunition (2002); Du & jag döden (2005)
@@ -634,8 +636,6 @@ Teddybears | SE | m | Soft Machine (2006)
 Little Dragon | SE | fx | Machine Dreams (2009)
 Anna von Hausswolff | SE | f | Ceremony (2012); Dead Magic (2018)
 The Cardigans | SE | fx | Gran Turismo (1998); First Band on the Moon (1996)
-Frida | SE | f | Something's Going On (1982); Frida ensam (1975); Djupa andetag (1996)
-Agnetha Fältskog | SE | f | Wrap Your Arms Around Me (1983); My Colouring Book (2004)
 
 ## Pop & rock norvégiens | norwegian-pop-rock | 1979-2025 | Punk et rock chantés en norvégien, pop d'auteur et électronique de Bergen et d'Oslo.
 Radka Toneff | NO | f | Fairytales (1982)
@@ -648,6 +648,8 @@ Raga Rockers | NO | m | Maskiner i natt (1984)
 DumDum Boys | NO | m | Splitter pine (1989)
 Jokke & Valentinerne | NO | m | Alt kan repareres (1986)
 Åge Aleksandersen | NO | m | Levva livet (1984)
+Morten Harket | NO | m | Wild Seed (1995); Letter from Egypt (2008); Out of My Hands (2012)
+Magne Furuholmen | NO | m | Past Perfect Future Tense (2004); White Xmas Lies (2019)
 Vazelina Bilopphøggers | NO | m | Hardt mot hardt (1985)
 Big Bang (NO) | NO | | Electric Psalmbook (1999)
 Madrugada | NO | m | Industrial Silence (1999)
@@ -665,8 +667,6 @@ Kari Bremnes | NO | f | Mitt ville hjerte (1987)
 Hellbillies | NO | m | Sylvspente bein (1994)
 Lars Lillo-Stenberg | NO | m | Lars Lillo-Stenberg (2009)
 Lost Girls | NO | f | Menneskekollektivet (2021)
-Morten Harket | NO | m | Wild Seed (1995); Letter from Egypt (2008); Out of My Hands (2012)
-Magne Furuholmen | NO | m | Past Perfect Future Tense (2004); White Xmas Lies (2019)
 
 ## Pop & rock danois | danish-pop-rock | 1968-2025 | Du rock chanté en danois de Gasolin' et Kim Larsen au punk de Sort Sol, à l'indie de Mew et Iceage et à la pop électronique actuelle.
 Gasolin' | DK | m | Gasolin' 3 (1973); Gas 5 (1975)

@@ -1,896 +1,314 @@
 {
- "bravo": {
-  "mbid": "e6f3cd0d-1998-408d-9fd8-c765370af42d",
-  "note": "Браво, groupe de rock'n'roll russe (1983) : absent de la recherche en alphabet latin"
+ "808-state": {
+  "members": ["a-guy-called-gerald"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
  },
- "homicide": {
-  "mbid": "a32ed1f7-ae07-443b-a305-9d7f5ebb5126",
-  "note": "groupe de rap de Bandung (1994), pas le groupe de death metal chilien"
+ "a-l-lloyd-ewan-maccoll": {
+  "q": ["Q4472054", "Q1192339"],
+  "note": "pas d'article commun : celui de chacun"
  },
- "leukemia": {
-  "mbid": null,
-  "note": "groupe hongrois introuvable sur MusicBrainz (homonymes suédois, « Leukémia » sans pays ni date) ; élément Wikidata vérifié : ni pays ni année pour le confirmer",
-  "q": "Q56414730"
+ "a-winged-victory-for-the-sullen": {
+  "q": "Q4660666",
+  "members": ["dustin-o-halloran"],
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
  },
- "syd": {
-  "mbid": "7d3d6c65-e053-4657-8705-0ca61bc012ad",
-  "note": "Syd (ex-Syd tha Kyd, The Internet), pas le batteur Erin Sidney"
- },
- "termites": {
-  "mbid": "0665f150-0a64-4d77-a4eb-255700e28884",
-  "note": "Τερμίτες, groupe grec (1983) : absent de la recherche en alphabet latin"
- },
- "virgo": {
-  "mbid": "b17172bf-041b-4c08-92bd-7ab0d93021be",
-  "note": "Virgo Four, duo house de Chicago, auteur de « Virgo » (1989), pas Marshall Jefferson"
- },
- "bulletproof": {
-  "mbid": null,
-  "note": "productrice de drum & bass britannique ; MusicBrainz n'a que des homonymes (producteur de hard house Paul Chambers, productrice de hardcore néerlandaise…)"
- },
- "nadja": {
-  "mbid": "a0c83cf0-7571-4538-a430-fb04c408d4d2",
-  "note": "duo canadien de drone metal (Aidan Baker, Leah Buckareff), installé à Berlin ; MusicBrainz avait retenu une chanteuse québécoise homonyme"
- },
- "beck-bogert-appice": {
-  "mbid": "f16e80f0-8ee1-4bad-81d0-ff7c2893a250",
-  "note": "supergroupe ; MusicBrainz le dit américain (membres de plusieurs pays), pays des seeds gardé"
- },
- "the-power-station": {
-  "mbid": "9b0534f9-8582-40b9-b34b-17aed3a638f0",
-  "note": "supergroupe ; MusicBrainz le dit américain (membres de plusieurs pays), pays des seeds gardé"
- },
- "nailbomb": {
-  "mbid": "03d46d6b-adf7-4cd7-9b30-7c29063b06b3",
-  "note": "supergroupe ; MusicBrainz le dit américain (membres de plusieurs pays), pays des seeds gardé"
- },
- "atoms-for-peace": {
-  "mbid": "9e299bee-d7e2-49f3-8cd7-d6b28ab204d1",
-  "note": "supergroupe ; MusicBrainz le dit américain (membres de plusieurs pays), pays des seeds gardé"
- },
- "superheavy": {
-  "mbid": "7c891f6b-1abd-4b35-bb48-b163bdbf9c0e",
-  "note": "supergroupe ; MusicBrainz le dit américain (membres de plusieurs pays), pays des seeds gardé"
- },
- "ffs": {
-  "mbid": "6b4fbe0d-c8ea-451c-9fe1-afcb90f5e605",
-  "note": "supergroupe ; MusicBrainz le dit américain (membres de plusieurs pays), pays des seeds gardé"
- },
- "i": {
-  "mbid": null,
-  "note": "supergroupe norvégien (Abbath) : la recherche ne renvoie que des homonymes (I†† …)"
- },
- "smv": {
-  "mbid": null,
-  "note": "Stanley Clarke, Marcus Miller, Victor Wooten : la recherche ne renvoie que des homonymes"
- },
- "crosses": {
-  "mbid": null,
-  "note": "††† (Crosses), Chino Moreno : la recherche ne renvoie que des homonymes"
- },
- "peterpan": {
-  "mbid": null,
-  "note": "groupe indonésien (Ariel) : MusicBrainz ne renvoie qu'une personne homonyme ; élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture",
-  "q": "Q1379338"
- },
- "soulfly": {
-  "q": "Q178642",
-  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
- },
- "heaven-hell": {
-  "members": ["tony-iommi"],
-  "q": "Q742626",
-  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
- },
- "lubomyr-melnyk": {
-  "q": "Q6695520",
-  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
- },
- "main-source": {
-  "q": "Q645639",
-  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
- },
- "r-dean-taylor": {
-  "q": "Q2123849",
-  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
- },
- "johnny-kemp": {
-  "q": "Q3182925",
-  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
- },
- "blood-orange": {
-  "q": "Q2311177",
-  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
- },
- "toshiko-akiyoshi": {
-  "q": "Q437117",
-  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
- },
- "django-reinhardt": {
-  "q": "Q44122",
-  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
- },
- "orville-peck": {
-  "q": "Q64729746",
-  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
- },
- "jose-feliciano": {
-  "q": "Q315784",
-  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
- },
- "la-india": {
-  "q": "Q441805",
-  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
- },
- "geraldo-pino": {
-  "q": "Q18645820",
-  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
- },
- "lura": {
-  "q": "Q271036",
-  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ "abbey-lincoln": {
+  "not_family": ["clifford-brown-max-roach"],
+  "note": "mariée à Max Roach, qui a sa fiche : pas de lien avec le quintette"
  },
  "abed-azrie": {
   "q": "Q2821467",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
  },
- "rashed-al-majed": {
-  "q": "Q4120213",
-  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
- },
- "jacqueline-taieb": {
-  "q": "Q3157811",
-  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
- },
- "balkan-beat-box": {
-  "q": "Q805038",
-  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
- },
- "opetaia-foa-i": {
-  "q": "Q11885684",
-  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
- },
- "max-richter": {
-  "q": "Q714325",
-  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
- },
- "kino": {
-  "q": "Q650555",
-  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ "afrika-bambaataa-the-soulsonic-force": {
+  "q": "Q384762",
+  "members": ["afrika-bambaataa"],
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
  "agatha-christie": {
   "q": "Q391042",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
  },
- "yanka-dyagileva": {
-  "q": "Q998702",
-  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
- },
- "hulder": {
-  "q": "Q130464166",
-  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
- },
- "petlya-pristrastiya": {
-  "q": "Q30894699",
-  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
- },
- "kaspiyskiy-gruz": {
-  "q": "Q38794052",
-  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
- },
- "juan-luis-guerra": {
-  "q": "Q158753",
-  "note": "élément Wikidata vérifié : nature, année ou homonyme"
- },
- "anri": {
-  "q": "Q2761128",
-  "note": "élément Wikidata vérifié : nature, année ou homonyme"
- },
- "five-fingers": {
-  "q": "Q12590826",
-  "note": "élément Wikidata vérifié : nature, année ou homonyme"
- },
- "black-panther": {
-  "members": ["dou-wei"],
-  "q": "Q11179582",
-  "note": "élément Wikidata vérifié : nature, année ou homonyme"
- },
- "big-ass": {
-  "q": "Q858455",
-  "note": "élément Wikidata vérifié : nature, année ou homonyme"
- },
- "gorky": {
-  "q": "Q577151",
-  "note": "élément Wikidata vérifié : nature, année ou homonyme"
- },
- "bersarin-quartett": {
-  "q": "Q10846602",
-  "note": "élément Wikidata vérifié : nature, année ou homonyme"
- },
- "inu": {
-  "q": "Q140043472",
-  "note": "élément Wikidata vérifié : nature, année ou homonyme"
- },
- "big-bang": {
-  "q": "Q282104",
-  "note": "élément Wikidata vérifié : nature, année ou homonyme"
- },
- "boombox": {
-  "q": "Q336301",
-  "note": "élément Wikidata vérifié : nature, année ou homonyme"
- },
- "pink-lady": {
-  "q": "Q498416",
-  "note": "élément Wikidata vérifié : nature, année ou homonyme"
- },
- "pete-rodriguez": {
-  "q": "Q3376398",
-  "note": "élément Wikidata vérifié : nature, année ou homonyme"
- },
- "genesis-colombia": {
-  "q": "Q5532775",
-  "note": "élément Wikidata vérifié : nature, année ou homonyme"
- },
- "franklin-boukaka": {
-  "q": "Q3082931",
-  "note": "élément Wikidata vérifié : nature, année ou homonyme"
- },
- "vigen": {
-  "q": "Q2916422",
-  "note": "élément Wikidata vérifié : nature, année ou homonyme"
- },
- "el-hadj-m-hamed-el-anka": {
-  "q": "Q730572",
-  "note": "élément Wikidata vérifié : nature, année ou homonyme"
- },
- "frankie-lymon-the-teenagers": {
-  "q": [
-   "Q683420",
-   "Q1445090"
-  ],
-  "note": "article du meneur et article du groupe"
- },
- "burger-ink": {
-  "members": ["m-i-5"],
-  "q": "Q55606164",
-  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
- },
- "rabit": {
-  "q": "Q60734207",
-  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
- },
- "remarc": {
-  "q": "Q10359176",
-  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
- },
- "charlotte-plank": {
-  "q": "Q117975383",
-  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
- },
- "ivy-lab": {
-  "q": "Q137590626",
-  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
- },
- "hiroshi-suzuki": {
-  "q": "Q109875300",
-  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
- },
- "carla-patullo": {
-  "q": "Q126121861",
-  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
- },
- "hedgehog": {
-  "q": "Q16239578",
-  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
- },
- "yellow-fang": {
-  "q": "Q61996224",
-  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
- },
- "triad-god": {
-  "q": "Q136344799",
-  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
- },
- "malawi-mouse-boys": {
-  "q": "Q135765414",
-  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
- },
- "morena-leraba": {
-  "q": "Q106687328",
-  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
- },
- "phuong-hoang": {
-  "q": "Q97169396",
-  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
- },
- "a-winged-victory-for-the-sullen": {
-  "members": ["dustin-o-halloran"],
-  "q": "Q4660666",
-  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
- },
- "neurotic": {
-  "q": "Q12815498",
-  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
- },
- "afrika-bambaataa-the-soulsonic-force": {
-  "members": ["afrika-bambaataa"],
-  "q": "Q384762",
+ "ahn-chi-hwan": {
+  "q": "Q12605856",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
  "alcolirykoz": {
   "q": "Q132658855",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
- "hot-club-de-france": {
-  "members": ["django-reinhardt", "stephane-grappelli"],
-  "q": "Q1421784",
+ "anohni": {
+  "mbid": "91b67275-db2c-4fc2-b51f-82978aeb5c41",
+  "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
+ },
+ "anri": {
+  "q": "Q2761128",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "art-blakey-and-the-jazz-messengers": {
+  "members": ["keith-jarrett"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "arturo-sandoval": {
+  "mbid": "c5cda118-797f-4124-aef2-f1ada89d3408",
+  "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
+ },
+ "asia": {
+  "not_members": ["greg-lake"],
+  "note": "Greg Lake (1983-1984) : remplaçant sur scène, aucun album studio avec le groupe"
+ },
+ "atoms-for-peace": {
+  "mbid": "9e299bee-d7e2-49f3-8cd7-d6b28ab204d1",
+  "note": "supergroupe ; MusicBrainz le dit américain (membres de plusieurs pays), pays des seeds gardé"
+ },
+ "auktyon": {
+  "members": ["leonid-fyodorov"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "b-b-king": {
+  "family": ["bukka-white"],
+  "note": "cousin de la mère de B.B. King"
+ },
+ "baden-powell-vinicius-de-moraes": {
+  "q": ["Q464993", "Q333856"],
+  "members": ["baden-powell"],
+  "note": "pas d'article commun : celui de chacun"
+ },
+ "balkan-beat-box": {
+  "q": "Q805038",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "banda-nueva": {
+  "q": "Q5962106",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
- "richard-rodgers-oscar-hammerstein-ii": {
-  "q": "Q1275079",
+ "barry-gibb": {
+  "mbid": "b02e4ca5-312a-4d2e-b087-30db9d5ec579",
+  "note": "non trouvé par la recherche"
+ },
+ "bebe-and-louis-barron": {
+  "q": "Q10319927",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
- "the-jacks": {
-  "q": "Q6116831",
+ "beck-bogert-appice": {
+  "mbid": "f16e80f0-8ee1-4bad-81d0-ff7c2893a250",
+  "note": "supergroupe ; MusicBrainz le dit américain (membres de plusieurs pays), pays des seeds gardé"
+ },
+ "bel-canto": {
+  "members": ["biosphere"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "bersarin-quartett": {
+  "q": "Q10846602",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "big-ass": {
+  "q": "Q858455",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "big-bang": {
+  "q": "Q282104",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "big-bang-no": {
+  "q": "Q858375",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
- "murasaki": {
-  "q": "Q11605677",
+ "bill-evans-trio": {
+  "q": "Q208205",
+  "note": "article du meneur, Bill Evans : le groupe n'en a pas"
+ },
+ "billy-bond-y-la-pesada-del-rock-and-roll": {
+  "members": ["david-lebon"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "billy-cobham": {
+  "mbid": "255497f8-26fb-4044-b97e-d4787d5974f6",
+  "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
+ },
+ "bisso-na-bisso": {
+  "members": ["arsenik"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "black-panther": {
+  "q": "Q11179582",
+  "members": ["dou-wei"],
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "blood-orange": {
+  "q": "Q2311177",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "blood-sweat-tears": {
+  "not_members": ["joe-henderson", "jaco-pastorius"],
+  "note": "Joe Henderson (1972), Jaco Pastorius (1975-1976) : passages courts, aucun album enregistré comme membres du groupe"
+ },
+ "bob-marley-the-wailers": {
+  "family": ["ziggy-marley", "stephen-marley", "damian-marley"],
+  "note": "Bob Marley, père des trois (fiche de groupe : absent de Wikidata comme parent)"
+ },
+ "bob-wills-and-his-texas-playboys": {
+  "q": "Q888326",
+  "note": "article du meneur, Bob Wills : le groupe n'en a pas"
+ },
+ "boban-markovic-orkestar": {
+  "q": "Q772645",
+  "note": "article du meneur, Boban Marković : le groupe n'en a pas"
+ },
+ "boldy-james": {
+  "not_family": ["snoop-dogg"],
+  "note": "parenté avec Snoop Dogg affirmée par lui seul"
+ },
+ "boombox": {
+  "q": "Q336301",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "bootsy-s-rubber-band": {
+  "q": "Q452411",
+  "note": "article du meneur, Bootsy Collins : le groupe n'en a pas"
+ },
+ "bravo": {
+  "mbid": "e6f3cd0d-1998-408d-9fd8-c765370af42d",
+  "note": "Браво, groupe de rock'n'roll russe (1983) : absent de la recherche en alphabet latin"
+ },
+ "breakout": {
+  "members": ["tadeusz-nalepa"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "brendan-perry": {
+  "mbid": "406fa1ec-0f9f-47ac-b2a3-52eccf987af6",
+  "note": "non trouvé par la recherche"
+ },
+ "brian-welch": {
+  "mbid": "c6f9dc60-8313-4a95-9edc-0b6913bf4159",
+  "note": "guitariste de Korn ; homonyme écarté"
+ },
+ "broken-social-scene": {
+  "members": ["feist"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "brown-sugar": {
+  "members": ["caron-wheeler"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "bts": {
+  "members": ["agust-d"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "bulletproof": {
+  "mbid": null,
+  "note": "productrice de drum & bass britannique ; MusicBrainz n'a que des homonymes (producteur de hard house Paul Chambers, productrice de hardcore néerlandaise…)"
+ },
+ "burger-ink": {
+  "q": "Q55606164",
+  "members": ["m-i-5"],
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "caballero-jeanjass": {
+  "q": ["Q30731393", "Q20973361"],
+  "note": "pas d'article commun : celui de chacun"
+ },
+ "caravan-th": {
+  "q": "Q4405722",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
- "rosa-luxemburg": {
-  "q": "Q11350913",
+ "carla-patullo": {
+  "q": "Q126121861",
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "carmen-maki-oz": {
+  "q": "Q2939612",
+  "note": "article du meneur, Carmen Maki : le groupe n'en a pas"
+ },
+ "charlotte-adigery-bolis-pupul": {
+  "q": ["Q70831977", "Q52914900"],
+  "note": "pas d'article commun : celui de chacun"
+ },
+ "charlotte-plank": {
+  "q": "Q117975383",
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "chaseiro": {
+  "members": ["candra-darusman"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "cheng-chih-hua": {
+  "q": "Q3247683",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
- "love-and-peace": {
-  "q": "Q12599645",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ "cherry-bombshell": {
+  "wiki": {"id": "Cherry Bombshell"},
+  "note": "article sans élément Wikidata"
  },
- "jung-tae-chun": {
-  "q": "Q12616106",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "cho-dong-jin": {
-  "q": "Q12616638",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "magma-kr": {
-  "q": "Q12594493",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "lee-jung-sun": {
-  "q": "Q16079942",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "poet-and-the-village-chief": {
-  "q": "Q12603979",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "sinchon-blues": {
-  "q": "Q12604635",
+ "chiu-chiu": {
+  "q": "Q10869218",
+  "members": ["wawa-tw"],
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
  "cho-dong-ik": {
   "q": "Q12616637",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
- "ahn-chi-hwan": {
-  "q": "Q12605856",
+ "cho-dong-jin": {
+  "q": "Q12616638",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "strangers-kr": {
-  "q": "Q61095617",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "u-i-blue": {
-  "members": ["lee-seung-yeol"],
-  "q": "Q12609890",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "ppippi-band": {
-  "q": "Q16097291",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "panic-kr": {
-  "q": "Q16097844",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "unnine-ibalgwan": {
-  "q": "Q626261",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "jang-pil-soon": {
-  "q": "Q11318276",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "mi-seon-i": {
-  "members": ["lucid-fall"],
-  "q": "Q16097187",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "lee-seung-yeol": {
-  "q": "Q12611915",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "tong-an-ge": {
-  "q": "Q712487",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "wawa-tw": {
-  "q": "Q9358948",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "ukulele-tw": {
-  "q": "Q10889461",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "cheng-chih-hua": {
-  "q": "Q3247683",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "pan-yueh-yun": {
-  "q": "Q9320140",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "li-chien-fu": {
-  "q": "Q9199223",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "hsu-ching-chun": {
-  "q": "Q9069494",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "chiu-chiu": {
-  "members": ["wawa-tw"],
-  "q": "Q10869218",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "red-ants": {
-  "q": "Q15938489",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "li-shou-chuan": {
-  "q": "Q11095855",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "hsueh-yueh": {
-  "q": "Q15900722",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "huang-shu-chun": {
-  "q": "Q8968258",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "pahama": {
-  "q": "Q56413723",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "kubik": {
-  "q": "Q12492795",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "pancaran-sinar-petromak": {
-  "q": "Q12502442",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "caravan-th": {
-  "q": "Q4405722",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "jaran-manopetch": {
-  "q": "Q13014010",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "polycat": {
-  "q": "Q20562004",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "rasmee-isan-soul": {
-  "q": "Q61117734",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "trio-los-panchos": {
-  "q": "Q1361546",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "la-pestilencia": {
-  "q": "Q6464394",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "banda-nueva": {
-  "q": "Q5962106",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "mimi-maura": {
-  "q": "Q1919913",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "los-jockers": {
-  "q": "Q5979863",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "como-asesinar-a-felipes": {
-  "q": "Q91791149",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "oriental-brothers": {
-  "q": "Q123111578",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "franco-tpok-jazz": {
-  "q": "Q3512332",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "lemchaheb": {
-  "q": "Q3229309",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "maalem-mahmoud-gania": {
-  "q": "Q3277803",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "fereydoun-foroughi": {
-  "q": "Q5444084",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "bebe-and-louis-barron": {
-  "q": "Q10319927",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "world-soundscape-project": {
-  "q": "Q8036238",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "csi": {
-  "q": "Q1127596",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "fantom-2": {
-  "q": "Q12165253",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "liuk": {
-  "q": "Q1974048",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "propala-hramota": {
-  "q": "Q12144938",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "the-vyo": {
-  "q": "Q12127698",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "vezha-khmar": {
-  "q": "Q12088161",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "luna-ua": {
-  "q": "Q26776821",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "nol": {
-  "q": "Q4327165",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "stuk-bambuka-v-xi-chasov": {
-  "q": "Q4444613",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "krasnoznamyonnaya-diviziya-imeni-moyey-babushki": {
-  "q": "Q30889054",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "big-bang-no": {
-  "q": "Q858375",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "steinski": {
-  "q": "Q5299721",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "michael-smith": {
-  "q": "Q6849470",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "dick-dale-his-del-tones": {
-  "q": "Q346785",
-  "note": "article du meneur, Dick Dale : le groupe n'en a pas"
- },
- "rufige-kru": {
-  "q": "Q507845",
-  "note": "article du meneur, Goldie : le groupe n'en a pas"
- },
- "lil-jon-the-east-side-boyz": {
-  "q": "Q294449",
-  "note": "article du meneur, Lil Jon : le groupe n'en a pas"
- },
- "puff-daddy-the-family": {
-  "q": "Q216936",
-  "note": "article du meneur, Sean Combs : le groupe n'en a pas"
- },
- "the-edwin-hawkins-singers": {
-  "q": "Q1294669",
-  "note": "article du meneur, Edwin Hawkins : le groupe n'en a pas"
- },
- "bootsy-s-rubber-band": {
-  "q": "Q452411",
-  "note": "article du meneur, Bootsy Collins : le groupe n'en a pas"
  },
  "chuck-brown-the-soul-searchers": {
   "q": "Q2967586",
   "note": "article du meneur, Chuck Brown : le groupe n'en a pas"
  },
+ "clifford-brown-max-roach": {
+  "q": ["Q354490", "Q175899"],
+  "note": "pas d'article commun : celui de chacun"
+ },
+ "como-asesinar-a-felipes": {
+  "q": "Q91791149",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "crosses": {
+  "mbid": null,
+  "note": "††† (Crosses), Chino Moreno : la recherche ne renvoie que des homonymes"
+ },
+ "csi": {
+  "q": "Q1127596",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "cybotron": {
+  "members": ["model-500"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
  "darcy-james-argue-s-secret-society": {
   "q": "Q1165730",
-  "note": "article du meneur, Darcy James Argue : le groupe n'en a pas ; composition du groupe non vérifiée (pas celle du meneur)",
-  "comp": ""
- },
- "bill-evans-trio": {
-  "q": "Q208205",
-  "note": "article du meneur, Bill Evans : le groupe n'en a pas"
- },
- "idris-ackamoor-the-pyramids": {
-  "q": "Q5989578",
-  "note": "article du meneur, Idris Ackamoor : le groupe n'en a pas"
- },
- "ganelin-trio": {
-  "q": "Q2038724",
-  "note": "article du meneur, Vyacheslav Ganelin : le groupe n'en a pas"
- },
- "bob-wills-and-his-texas-playboys": {
-  "q": "Q888326",
-  "note": "article du meneur, Bob Wills : le groupe n'en a pas"
- },
- "gene-vincent-his-blue-caps": {
-  "q": [
-   "Q82311",
-   "Q12376800"
-  ],
-  "note": "article du meneur et article du groupe"
- },
- "buck-owens-and-his-buckaroos": {
-  "q": [
-   "Q712353",
-   "Q3986134"
-  ],
-  "note": "article du meneur et article du groupe"
- },
- "herb-alpert-the-tijuana-brass": {
-  "q": "Q344822",
-  "note": "article du meneur, Herb Alpert : le groupe n'en a pas"
- },
- "carmen-maki-oz": {
-  "q": "Q2939612",
-  "note": "article du meneur, Carmen Maki : le groupe n'en a pas"
- },
- "shoukichi-kina-champloose": {
-  "q": "Q837482",
-  "note": "article du meneur, Shoukichi Kina : le groupe n'en a pas"
- },
- "sergio-mendes-brasil-66": {
-  "q": "Q337359",
-  "note": "article du meneur, Sérgio Mendes : le groupe n'en a pas"
- },
- "ngozi-family": {
-  "q": "Q7152720",
-  "note": "article du meneur, Paul Ngozi : le groupe n'en a pas"
- },
- "hailu-mergia-the-walias": {
-  "members": ["hailu-mergia"],
-  "q": [
-   "Q54738460",
-   "Q7961924"
-  ],
-  "note": "article du meneur et article du groupe"
- },
- "boban-markovic-orkestar": {
-  "q": "Q772645",
-  "note": "article du meneur, Boban Marković : le groupe n'en a pas"
- },
- "mikhey-i-dzhumandzhi": {
-  "q": "Q4741297",
-  "note": "article du meneur, Mikheï : le groupe n'en a pas ; composition du groupe non vérifiée (pas celle du meneur)",
-  "comp": ""
- },
- "joe-cuba-sextet": {
-  "q": "Q935746",
-  "note": "article du meneur, Joe Cuba : le groupe n'en a pas"
- },
- "the-brandals": {
-  "wiki": {
-   "id": "The Brandals"
-  },
-  "note": "article sans élément Wikidata"
- },
- "plastik": {
-  "wiki": {
-   "id": "Plastik"
-  },
-  "note": "article sans élément Wikidata"
- },
- "cherry-bombshell": {
-  "wiki": {
-   "id": "Cherry Bombshell"
-  },
-  "note": "article sans élément Wikidata"
- },
- "middlemist-red": {
-  "wiki": {
-   "hu": "Middlemist Red"
-  },
-  "note": "article sans élément Wikidata"
- },
- "miss-kittin-the-hacker": {
-  "q": [
-   "Q235770",
-   "Q279213"
-  ],
-  "note": "pas d'article commun : celui de chacun"
- },
- "kode9-the-spaceape": {
-  "q": [
-   "Q1394828",
-   "Q18249380"
-  ],
-  "note": "pas d'article commun : celui de chacun"
- },
- "caballero-jeanjass": {
-  "q": [
-   "Q30731393",
-   "Q20973361"
-  ],
-  "note": "pas d'article commun : celui de chacun"
- },
- "clifford-brown-max-roach": {
-  "q": [
-   "Q354490",
-   "Q175899"
-  ],
-  "note": "pas d'article commun : celui de chacun"
- },
- "jopie-item-idris-sardi": {
-  "q": [
-   "Q12488070",
-   "Q6509386"
-  ],
-  "note": "pas d'article commun : celui de chacun"
- },
- "les-mccann-eddie-harris": {
-  "q": [
-   "Q562912",
-   "Q1264273"
-  ],
-  "note": "pas d'article commun : celui de chacun"
- },
- "joe-harriott-john-mayer": {
-  "q": [
-   "Q764514",
-   "Q1785163"
-  ],
-  "note": "pas d'article commun : celui de chacun"
- },
- "sonny-terry-brownie-mcghee": {
-  "q": [
-   "Q781878",
-   "Q950313"
-  ],
-  "note": "pas d'article commun : celui de chacun"
- },
- "hazel-dickens-alice-gerrard": {
-  "q": [
-   "Q5687875",
-   "Q4725879"
-  ],
-  "note": "pas d'article commun : celui de chacun"
- },
- "a-l-lloyd-ewan-maccoll": {
-  "q": [
-   "Q4472054",
-   "Q1192339"
-  ],
-  "note": "pas d'article commun : celui de chacun"
- },
- "charlotte-adigery-bolis-pupul": {
-  "q": [
-   "Q70831977",
-   "Q52914900"
-  ],
-  "note": "pas d'article commun : celui de chacun"
- },
- "baden-powell-vinicius-de-moraes": {
-  "q": [
-   "Q464993",
-   "Q333856"
-  ],
-  "note": "pas d'article commun : celui de chacun"
- },
- "trent-reznor-atticus-ross": {
-  "q": [
-   "Q282722",
-   "Q520346"
-  ],
-  "note": "pas d'article commun : celui de chacun"
- },
- "maria-arnal-marcel-bages": {
-  "q": "Q26883986",
-  "note": "article de Maria Arnal : ni le duo ni Marcel Bagés n'en ont"
- },
- "lisa": {
-  "mbid": "30aeb57f-bb16-47fa-86ca-79fc57b4d12c",
-  "note": "LISA (BLACKPINK)"
- },
- "sean-lennon": {
-  "mbid": "722c6718-0c61-4db2-a8bc-993a8c5d2baf",
-  "note": "homonyme écarté"
- },
- "brian-welch": {
-  "mbid": "c6f9dc60-8313-4a95-9edc-0b6913bf4159",
-  "note": "guitariste de Korn ; homonyme écarté"
- },
- "prodigy-us": {
-  "mbid": "2996c6a2-215d-4f78-aed6-81a130b04816",
-  "note": "rappeur de Mobb Deep, pas The Prodigy"
- },
- "marty-friedman": {
-  "mbid": "e43bc702-b387-44eb-865b-3e4f93461c44",
-  "note": "non trouvé par la recherche"
- },
- "barry-gibb": {
-  "mbid": "b02e4ca5-312a-4d2e-b087-30db9d5ec579",
-  "note": "non trouvé par la recherche"
- },
- "ray-davies": {
-  "mbid": "afac07f5-d4aa-43f4-bad3-6bc2bb474cba",
-  "note": "chanteur des Kinks ; le chef d'orchestre homonyme (né en 1927) écarté"
- },
- "lisa-lopes": {
-  "mbid": "42645d41-cb2b-43d9-8996-8ee4b637e7d1",
-  "note": "Lisa “Left Eye” Lopes (TLC)"
- },
- "brendan-perry": {
-  "mbid": "406fa1ec-0f9f-47ac-b2a3-52eccf987af6",
-  "note": "non trouvé par la recherche"
+  "comp": "",
+  "note": "article du meneur, Darcy James Argue : le groupe n'en a pas ; composition du groupe non vérifiée (pas celle du meneur)"
  },
  "deep-purple": {
   "not_members": ["joe-satriani"],
   "note": "Joe Satriani : remplaçant sur la tournée de 1993-1994, aucun album enregistré avec le groupe"
  },
- "megadeth": {
-  "not_members": ["kerry-king"],
-  "note": "Kerry King : quelques concerts à la formation du groupe, aucun album enregistré avec lui ; membre de Slayer"
+ "dick-dale-his-del-tones": {
+  "q": "Q346785",
+  "note": "article du meneur, Dick Dale : le groupe n'en a pas"
  },
- "tina-turner": {
-  "mbid": "9072df14-b61e-42e2-b4f4-6bbb7fdb5586",
-  "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
+ "django-reinhardt": {
+  "q": "Q44122",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
  },
- "billy-cobham": {
-  "mbid": "255497f8-26fb-4044-b97e-d4787d5974f6",
-  "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
+ "drexciya": {
+  "members": ["the-other-people-place"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
  },
- "john-mclaughlin": {
-  "mbid": "fcbc2086-5863-4659-b03d-44be704697d2",
-  "note": "le guitariste, pas l'auteur de chansons britannique homonyme"
+ "dub-syndicate": {
+  "members": ["adrian-sherwood"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
  },
- "jan-hammer": {
-  "mbid": "49afd610-0265-4ab1-9e13-f0cc98e33e1d",
-  "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
+ "eka-sapta": {
+  "members": ["jopie-item-idris-sardi"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
  },
- "paquito-d-rivera": {
-  "mbid": "073a7869-e45b-4343-a776-27a50dcc3c76",
-  "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
- },
- "arturo-sandoval": {
-  "mbid": "c5cda118-797f-4124-aef2-f1ada89d3408",
-  "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
- },
- "sally-nyolo": {
-  "mbid": "424b6f2c-9cb8-40f6-9ee0-d03685659a2a",
-  "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
- },
- "anohni": {
-  "mbid": "91b67275-db2c-4fc2-b51f-82978aeb5c41",
-  "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
+ "el-hadj-m-hamed-el-anka": {
+  "q": "Q730572",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
  },
  "elli-medeiros": {
   "mbid": "c86c8f07-8e29-4adf-a8f8-69cd65093291",
@@ -900,172 +318,45 @@
   "mbid": "bccfcba8-a996-4c8e-a51a-75e61b484b6a",
   "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
  },
- "blood-sweat-tears": {
-  "not_members": ["joe-henderson", "jaco-pastorius"],
-  "note": "Joe Henderson (1972), Jaco Pastorius (1975-1976) : passages courts, aucun album enregistré comme membres du groupe"
+ "emperor": {
+  "members": ["mortiis"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
  },
- "filter": {
-  "not_members": ["john-5"],
-  "note": "John 5 (2008) : passage court, aucun album enregistré comme membre du groupe"
- },
- "nine-inch-nails": {
-  "members": ["trent-reznor-atticus-ross"],
-  "not_members": ["adrian-belew"],
-  "note": "Adrian Belew (2013) : passage court, aucun album enregistré comme membre du groupe"
- },
- "my-chemical-romance": {
-  "not_members": ["clarice-jensen"],
-  "note": "Clarice Jensen (2025) : musicienne de tournée"
- },
- "smashing-pumpkins": {
-  "not_members": ["melissa-auf-der-maur"],
-  "note": "Melissa Auf der Maur (1999-2000) : passage court, aucun album enregistré comme membre du groupe"
- },
- "limp-bizkit": {
-  "not_members": ["brian-welch"],
-  "note": "Brian Welch (2002-2003) : passage court, aucun album enregistré comme membre du groupe"
- },
- "faith-no-more": {
-  "not_members": ["courtney-love"],
-  "note": "Courtney Love (1984) : passage court, aucun album enregistré comme membre du groupe"
- },
- "scandal": {
-  "not_members": ["jon-bon-jovi"],
-  "note": "Jon Bon Jovi (1983) : passage court, aucun album enregistré comme membre du groupe"
- },
- "neurotic-outsiders": {
-  "not_members": ["billy-idol"],
-  "note": "Billy Idol (1995) : passage court, aucun album enregistré comme membre du groupe"
- },
- "nitty-gritty-dirt-band": {
-  "not_members": ["jackson-browne"],
-  "note": "Jackson Browne (1966) : passage court, aucun album enregistré comme membre du groupe"
- },
- "the-beach-boys": {
-  "not_members": ["glen-campbell"],
-  "note": "Glen Campbell (1964-1965) : remplaçant sur scène et musicien de studio, pas membre durable"
- },
- "the-pogues": {
-  "not_members": ["joe-strummer"],
-  "note": "Joe Strummer (1991-1992) : chanteur de tournée"
- },
- "jethro-tull": {
-  "not_members": ["tony-iommi"],
-  "note": "Tony Iommi (1968) : passage court, aucun album enregistré comme membre du groupe"
- },
- "asia": {
-  "not_members": ["greg-lake"],
-  "note": "Greg Lake (1983-1984) : remplaçant sur scène, aucun album studio avec le groupe"
+ "eoddeonnal": {
+  "members": ["cho-dong-ik"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
  },
  "fairport-convention": {
   "not_members": ["dan-ar-braz"],
   "note": "Dan Ar Braz (1976) : passage court, aucun album enregistré comme membre du groupe"
  },
- "front-line-assembly": {
-  "not_members": ["devin-townsend"],
-  "note": "Devin Townsend (1994-1995) : invité, pas membre durable"
+ "faith-no-more": {
+  "not_members": ["courtney-love"],
+  "note": "Courtney Love (1984) : passage court, aucun album enregistré comme membre du groupe"
  },
- "john-mayall-the-bluesbreakers": {
-  "not_members": ["jack-bruce"],
-  "note": "Jack Bruce (1965) : passage court, pas membre durable"
+ "fantom-2": {
+  "q": "Q12165253",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
- "soft-machine": {
-  "not_members": ["daevid-allen"],
-  "note": "Daevid Allen (1966-1967) : cofondateur, parti avant le premier album"
+ "fereydoun-foroughi": {
+  "q": "Q5444084",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
- "zaiko-langa-langa": {
-  "not_members": ["koffi-olomide"],
-  "note": "Koffi Olomidé (1979) : passage court, pas membre durable"
+ "ffs": {
+  "mbid": "6b4fbe0d-c8ea-451c-9fe1-afcb90f5e605",
+  "note": "supergroupe ; MusicBrainz le dit américain (membres de plusieurs pays), pays des seeds gardé"
  },
- "wolf-eyes": {
-  "not_members": ["andrew-w-k"],
-  "note": "Andrew W.K. (1999-2000) : passage court, pas membre durable"
- },
- "plastic-ono-band": {
-  "mbid": "84f81b32-8b3a-4914-9cff-017a52f9d16b",
-  "album_mbid": {"Plastic Ono Band": "8be83468-4917-390d-82b6-d890f058cd22"},
-  "not_members": ["eric-clapton", "ringo-starr", "keith-moon", "sean-lennon"],
-  "note": "John Lennon et Yoko Ono seulement ; les autres (Clapton et Starr en 1969-1970, Moon, Sean Lennon) : musiciens d'un disque ou d'un concert. Album : celui de John Lennon, pas celui de Yoko Ono, de même titre et du même jour"
- },
- "bob-marley-the-wailers": {
-  "family": ["ziggy-marley", "stephen-marley", "damian-marley"],
-  "note": "Bob Marley, père des trois (fiche de groupe : absent de Wikidata comme parent)"
- },
- "rza": {
-  "family": ["gza", "ol-dirty-bastard"],
-  "note": "cousins"
- },
- "gza": {
-  "family": ["ol-dirty-bastard"],
-  "note": "cousins"
- },
- "r-l-burnside": {
-  "family": ["cedric-burnside"],
-  "note": "grand-père de Cedric Burnside"
- },
- "b-b-king": {
-  "family": ["bukka-white"],
-  "note": "cousin de la mère de B.B. King"
- },
- "toumani-diabate": {
-  "family": ["ballake-sissoko"],
-  "note": "cousins"
- },
- "michael-jackson": {
-  "not_family": ["stevie-wonder"],
-  "note": "parenté lointaine avec Stevie Wonder (cousins au troisième degré), sans source généalogique"
- },
- "boldy-james": {
-  "not_family": ["snoop-dogg"],
-  "note": "parenté avec Snoop Dogg affirmée par lui seul"
- },
- "jane-birkin": {
-  "not_family": ["serge-gainsbourg"],
-  "note": "compagne de Serge Gainsbourg, jamais mariée avec lui (Wikidata la dit conjointe)"
- },
- "jennifer-lopez": {
-  "not_family": ["puff-daddy-the-family"],
-  "note": "relation avec Sean Combs (1999-2001), sans mariage"
- },
- "abbey-lincoln": {
-  "not_family": ["clifford-brown-max-roach"],
-  "note": "mariée à Max Roach, qui a sa fiche : pas de lien avec le quintette"
- },
- "808-state": {
-  "members": ["a-guy-called-gerald"],
-  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
- },
- "auktyon": {
-  "members": ["leonid-fyodorov"],
-  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
- },
- "bel-canto": {
-  "members": ["biosphere"],
-  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
- },
- "broken-social-scene": {
-  "members": ["feist"],
-  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
- },
- "bts": {
-  "members": ["agust-d"],
-  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
- },
- "cybotron": {
-  "members": ["model-500"],
-  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
- },
- "drexciya": {
-  "members": ["the-other-people-place"],
-  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
- },
- "eka-sapta": {
-  "members": ["jopie-item-idris-sardi"],
-  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ "filter": {
+  "not_members": ["john-5"],
+  "note": "John 5 (2008) : passage court, aucun album enregistré comme membre du groupe"
  },
  "fischmob": {
   "members": ["dj-koze"],
   "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "five-fingers": {
+  "q": "Q12590826",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
  },
  "fleet-foxes": {
   "members": ["father-john-misty"],
@@ -1079,85 +370,691 @@
   "members": ["chuck-person", "oneohtrix-point-never"],
   "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
  },
+ "franco-tpok-jazz": {
+  "q": "Q3512332",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "frankie-lymon-the-teenagers": {
+  "q": ["Q683420", "Q1445090"],
+  "note": "article du meneur et article du groupe"
+ },
+ "franklin-boukaka": {
+  "q": "Q3082931",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "front-line-assembly": {
+  "not_members": ["devin-townsend"],
+  "note": "Devin Townsend (1994-1995) : invité, pas membre durable"
+ },
  "funkadelic": {
   "members": ["bootsy-s-rubber-band"],
   "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
  },
- "parliament": {
-  "members": ["bootsy-s-rubber-band"],
-  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ "ganelin-trio": {
+  "q": "Q2038724",
+  "note": "article du meneur, Vyacheslav Ganelin : le groupe n'en a pas"
  },
- "the-j-b-s": {
-  "members": ["bootsy-s-rubber-band"],
-  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ "gene-vincent-his-blue-caps": {
+  "q": ["Q82311", "Q12376800"],
+  "note": "article du meneur et article du groupe"
+ },
+ "genesis-colombia": {
+  "q": "Q5532775",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "geraldo-pino": {
+  "q": "Q18645820",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
  },
  "god-bless": {
   "members": ["yockie-soerjoprajogo"],
   "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
  },
- "kantata-takwa": {
-  "members": ["yockie-soerjoprajogo"],
-  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ "gorillaz": {
+  "members": ["damon-albarn"],
+  "note": "créateur du groupe virtuel, absent de ses membres sur MusicBrainz"
  },
- "jefferson-airplane": {
-  "members": ["skip-spence"],
-  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ "gorky": {
+  "q": "Q577151",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
  },
- "kmd": {
-  "members": ["mf-doom"],
-  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ "grazhdanskaya-oborona": {
+  "members": ["yanka-dyagileva"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
  },
- "motorpsycho": {
-  "members": ["deathprod"],
-  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ "gza": {
+  "family": ["ol-dirty-bastard"],
+  "note": "cousins"
  },
- "supersilent": {
-  "members": ["deathprod"],
-  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ "hailu-mergia-the-walias": {
+  "q": ["Q54738460", "Q7961924"],
+  "members": ["hailu-mergia"],
+  "note": "article du meneur et article du groupe"
  },
- "pixies": {
-  "members": ["frank-black"],
-  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ "happy-end": {
+  "members": ["eiichi-ohtaki", "haruomi-hosono"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
  },
- "shpongle": {
-  "members": ["hallucinogen"],
-  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ "hazel-dickens-alice-gerrard": {
+  "q": ["Q5687875", "Q4725879"],
+  "note": "pas d'article commun : celui de chacun"
  },
- "urban-tribe": {
-  "members": ["dj-stingray", "moodymann"],
-  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ "heaven-hell": {
+  "q": "Q742626",
+  "members": ["tony-iommi"],
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
  },
- "mercyful-fate": {
-  "members": ["king-diamond"],
-  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ "hedgehog": {
+  "q": "Q16239578",
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
  },
- "opera-ix": {
-  "members": ["cadaveria"],
-  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ "herb-alpert-the-tijuana-brass": {
+  "q": "Q344822",
+  "note": "article du meneur, Herb Alpert : le groupe n'en a pas"
  },
- "theatre-of-tragedy": {
-  "members": ["liv-kristine"],
-  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ "hiroshi-suzuki": {
+  "q": "Q109875300",
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "homicide": {
+  "mbid": "a32ed1f7-ae07-443b-a305-9d7f5ebb5126",
+  "note": "groupe de rap de Bandung (1994), pas le groupe de death metal chilien"
+ },
+ "hot-club-de-france": {
+  "q": "Q1421784",
+  "members": ["django-reinhardt", "stephane-grappelli"],
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "hsu-ching-chun": {
+  "q": "Q9069494",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "hsueh-yueh": {
+  "q": "Q15900722",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "huang-shu-chun": {
+  "q": "Q8968258",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "hulder": {
+  "q": "Q130464166",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "i": {
+  "mbid": null,
+  "note": "supergroupe norvégien (Abbath) : la recherche ne renvoie que des homonymes (I†† …)"
+ },
+ "idris-ackamoor-the-pyramids": {
+  "q": "Q5989578",
+  "note": "article du meneur, Idris Ackamoor : le groupe n'en a pas"
+ },
+ "inu": {
+  "q": "Q140043472",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
  },
  "inxs": {
   "not_members": ["terence-trent-d-arby"],
   "note": "Terence Trent D'Arby (1999) : chanteur d'un concert, aucun album enregistré avec le groupe"
  },
- "ozric-tentacles": {
-  "not_members": ["steve-hillage"],
-  "note": "Steve Hillage (2004) : invité"
+ "ivy-lab": {
+  "q": "Q137590626",
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "jacqueline-taieb": {
+  "q": "Q3157811",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "jan-hammer": {
+  "mbid": "49afd610-0265-4ab1-9e13-f0cc98e33e1d",
+  "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
+ },
+ "jane-birkin": {
+  "not_family": ["serge-gainsbourg"],
+  "note": "compagne de Serge Gainsbourg, jamais mariée avec lui (Wikidata la dit conjointe)"
+ },
+ "jang-pil-soon": {
+  "q": "Q11318276",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "jaran-manopetch": {
+  "q": "Q13014010",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "jefferson-airplane": {
+  "members": ["skip-spence"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "jennifer-lopez": {
+  "not_family": ["puff-daddy-the-family"],
+  "note": "relation avec Sean Combs (1999-2001), sans mariage"
+ },
+ "jethro-tull": {
+  "not_members": ["tony-iommi"],
+  "note": "Tony Iommi (1968) : passage court, aucun album enregistré comme membre du groupe"
+ },
+ "joe-cuba-sextet": {
+  "q": "Q935746",
+  "note": "article du meneur, Joe Cuba : le groupe n'en a pas"
+ },
+ "joe-harriott-john-mayer": {
+  "q": ["Q764514", "Q1785163"],
+  "note": "pas d'article commun : celui de chacun"
+ },
+ "john-mayall-the-bluesbreakers": {
+  "not_members": ["jack-bruce"],
+  "note": "Jack Bruce (1965) : passage court, pas membre durable"
+ },
+ "john-mclaughlin": {
+  "mbid": "fcbc2086-5863-4659-b03d-44be704697d2",
+  "note": "le guitariste, pas l'auteur de chansons britannique homonyme"
+ },
+ "johnny-kemp": {
+  "q": "Q3182925",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "jopie-item-idris-sardi": {
+  "q": ["Q12488070", "Q6509386"],
+  "note": "pas d'article commun : celui de chacun"
+ },
+ "jose-feliciano": {
+  "q": "Q315784",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "juan-luis-guerra": {
+  "q": "Q158753",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "jung-tae-chun": {
+  "q": "Q12616106",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "kantata-takwa": {
+  "members": ["yockie-soerjoprajogo"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "kaspiyskiy-gruz": {
+  "q": "Q38794052",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "kino": {
+  "q": "Q650555",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "kmd": {
+  "members": ["mf-doom"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "kode9-the-spaceape": {
+  "q": ["Q1394828", "Q18249380"],
+  "note": "pas d'article commun : celui de chacun"
+ },
+ "krakatau": {
+  "members": ["indra-lesmana"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "krasnoznamyonnaya-diviziya-imeni-moyey-babushki": {
+  "q": "Q30889054",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "kubik": {
+  "q": "Q12492795",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "la-india": {
+  "q": "Q441805",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "la-pestilencia": {
+  "q": "Q6464394",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "lee-jung-sun": {
+  "q": "Q16079942",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "lee-seung-yeol": {
+  "q": "Q12611915",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "lemchaheb": {
+  "q": "Q3229309",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "les-mccann-eddie-harris": {
+  "q": ["Q562912", "Q1264273"],
+  "note": "pas d'article commun : celui de chacun"
+ },
+ "leukemia": {
+  "mbid": null,
+  "q": "Q56414730",
+  "note": "groupe hongrois introuvable sur MusicBrainz (homonymes suédois, « Leukémia » sans pays ni date) ; élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "li-chien-fu": {
+  "q": "Q9199223",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "li-shou-chuan": {
+  "q": "Q11095855",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "lil-jon-the-east-side-boyz": {
+  "q": "Q294449",
+  "note": "article du meneur, Lil Jon : le groupe n'en a pas"
+ },
+ "limp-bizkit": {
+  "not_members": ["brian-welch"],
+  "note": "Brian Welch (2002-2003) : passage court, aucun album enregistré comme membre du groupe"
+ },
+ "lisa": {
+  "mbid": "30aeb57f-bb16-47fa-86ca-79fc57b4d12c",
+  "note": "LISA (BLACKPINK)"
+ },
+ "lisa-lopes": {
+  "mbid": "42645d41-cb2b-43d9-8996-8ee4b637e7d1",
+  "note": "Lisa “Left Eye” Lopes (TLC)"
+ },
+ "liuk": {
+  "q": "Q1974048",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "los-jockers": {
+  "q": "Q5979863",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "love-and-peace": {
+  "q": "Q12599645",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "lubomyr-melnyk": {
+  "q": "Q6695520",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "luna-ua": {
+  "q": "Q26776821",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "lura": {
+  "q": "Q271036",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "magma-kr": {
+  "q": "Q12594493",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "main-source": {
+  "q": "Q645639",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "malawi-mouse-boys": {
+  "q": "Q135765414",
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "maria-arnal-marcel-bages": {
+  "q": "Q26883986",
+  "note": "article de Maria Arnal : ni le duo ni Marcel Bagés n'en ont"
+ },
+ "marty-friedman": {
+  "mbid": "e43bc702-b387-44eb-865b-3e4f93461c44",
+  "note": "non trouvé par la recherche"
+ },
+ "max-richter": {
+  "q": "Q714325",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "megadeth": {
+  "not_members": ["kerry-king"],
+  "note": "Kerry King : quelques concerts à la formation du groupe, aucun album enregistré avec lui ; membre de Slayer"
+ },
+ "mercyful-fate": {
+  "members": ["king-diamond"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "mi-seon-i": {
+  "q": "Q16097187",
+  "members": ["lucid-fall"],
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "michael-jackson": {
+  "not_family": ["stevie-wonder"],
+  "note": "parenté lointaine avec Stevie Wonder (cousins au troisième degré), sans source généalogique"
+ },
+ "michael-smith": {
+  "q": "Q6849470",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "middlemist-red": {
+  "wiki": {"hu": "Middlemist Red"},
+  "note": "article sans élément Wikidata"
+ },
+ "mikhey-i-dzhumandzhi": {
+  "q": "Q4741297",
+  "comp": "",
+  "note": "article du meneur, Mikheï : le groupe n'en a pas ; composition du groupe non vérifiée (pas celle du meneur)"
+ },
+ "mimi-maura": {
+  "q": "Q1919913",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "miss-kittin-the-hacker": {
+  "q": ["Q235770", "Q279213"],
+  "note": "pas d'article commun : celui de chacun"
+ },
+ "morena-leraba": {
+  "q": "Q106687328",
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "motorpsycho": {
+  "members": ["deathprod"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
  },
  "mott-the-hoople": {
   "not_members": ["mick-ronson"],
   "note": "Mick Ronson (1974) : passage court, aucun album studio enregistré comme membre du groupe"
  },
- "emperor": {
-  "members": ["mortiis"],
+ "murasaki": {
+  "q": "Q11605677",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "my-chemical-romance": {
+  "not_members": ["clarice-jensen"],
+  "note": "Clarice Jensen (2025) : musicienne de tournée"
+ },
+ "nadja": {
+  "mbid": "a0c83cf0-7571-4538-a430-fb04c408d4d2",
+  "note": "duo canadien de drone metal (Aidan Baker, Leah Buckareff), installé à Berlin ; MusicBrainz avait retenu une chanteuse québécoise homonyme"
+ },
+ "nailbomb": {
+  "mbid": "03d46d6b-adf7-4cd7-9b30-7c29063b06b3",
+  "note": "supergroupe ; MusicBrainz le dit américain (membres de plusieurs pays), pays des seeds gardé"
+ },
+ "neurotic": {
+  "q": "Q12815498",
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "neurotic-outsiders": {
+  "not_members": ["billy-idol"],
+  "note": "Billy Idol (1995) : passage court, aucun album enregistré comme membre du groupe"
+ },
+ "ngozi-family": {
+  "q": "Q7152720",
+  "note": "article du meneur, Paul Ngozi : le groupe n'en a pas"
+ },
+ "nine-inch-nails": {
+  "members": ["trent-reznor-atticus-ross"],
+  "not_members": ["adrian-belew"],
+  "note": "Adrian Belew (2013) : passage court, aucun album enregistré comme membre du groupe"
+ },
+ "nitty-gritty-dirt-band": {
+  "not_members": ["jackson-browne"],
+  "note": "Jackson Browne (1966) : passage court, aucun album enregistré comme membre du groupe"
+ },
+ "nol": {
+  "q": "Q4327165",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "noraereul-chatneun-saramdeul": {
+  "members": ["ahn-chi-hwan"],
   "note": "membre d'après Wikidata, absent de MusicBrainz"
  },
- "gorillaz": {
-  "members": ["damon-albarn"],
-  "note": "créateur du groupe virtuel, absent de ses membres sur MusicBrainz"
+ "opera-ix": {
+  "members": ["cadaveria"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "opetaia-foa-i": {
+  "q": "Q11885684",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "oriental-brothers": {
+  "q": "Q123111578",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "orville-peck": {
+  "q": "Q64729746",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "ozric-tentacles": {
+  "not_members": ["steve-hillage"],
+  "note": "Steve Hillage (2004) : invité"
+ },
+ "pahama": {
+  "q": "Q56413723",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "pan-yueh-yun": {
+  "q": "Q9320140",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "pancaran-sinar-petromak": {
+  "q": "Q12502442",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "panic-kr": {
+  "q": "Q16097844",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "paquito-d-rivera": {
+  "mbid": "073a7869-e45b-4343-a776-27a50dcc3c76",
+  "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
+ },
+ "parliament": {
+  "members": ["bootsy-s-rubber-band"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "pete-rodriguez": {
+  "q": "Q3376398",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "peterpan": {
+  "mbid": null,
+  "q": "Q1379338",
+  "note": "groupe indonésien (Ariel) : MusicBrainz ne renvoie qu'une personne homonyme ; élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "petlya-pristrastiya": {
+  "q": "Q30894699",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "phuong-hoang": {
+  "q": "Q97169396",
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "pink-lady": {
+  "q": "Q498416",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "pixies": {
+  "members": ["frank-black"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "plastic-ono-band": {
+  "mbid": "84f81b32-8b3a-4914-9cff-017a52f9d16b",
+  "not_members": ["eric-clapton", "ringo-starr", "keith-moon", "sean-lennon"],
+  "album_mbid": {"Plastic Ono Band": "8be83468-4917-390d-82b6-d890f058cd22"},
+  "note": "John Lennon et Yoko Ono seulement ; les autres (Clapton et Starr en 1969-1970, Moon, Sean Lennon) : musiciens d'un disque ou d'un concert. Album : celui de John Lennon, pas celui de Yoko Ono, de même titre et du même jour"
+ },
+ "plastik": {
+  "wiki": {"id": "Plastik"},
+  "note": "article sans élément Wikidata"
+ },
+ "poet-and-the-village-chief": {
+  "q": "Q12603979",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "polycat": {
+  "q": "Q20562004",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "positive-black-soul": {
+  "members": ["didier-awadi"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "ppippi-band": {
+  "q": "Q16097291",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "prodigy-us": {
+  "mbid": "2996c6a2-215d-4f78-aed6-81a130b04816",
+  "note": "rappeur de Mobb Deep, pas The Prodigy"
+ },
+ "propala-hramota": {
+  "q": "Q12144938",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "puff-daddy-the-family": {
+  "q": "Q216936",
+  "note": "article du meneur, Sean Combs : le groupe n'en a pas"
+ },
+ "r-dean-taylor": {
+  "q": "Q2123849",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "r-l-burnside": {
+  "family": ["cedric-burnside"],
+  "note": "grand-père de Cedric Burnside"
+ },
+ "rabit": {
+  "q": "Q60734207",
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "rashed-al-majed": {
+  "q": "Q4120213",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "rasmee-isan-soul": {
+  "q": "Q61117734",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "ray-davies": {
+  "mbid": "afac07f5-d4aa-43f4-bad3-6bc2bb474cba",
+  "note": "chanteur des Kinks ; le chef d'orchestre homonyme (né en 1927) écarté"
+ },
+ "red-ants": {
+  "q": "Q15938489",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "remarc": {
+  "q": "Q10359176",
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "richard-rodgers-oscar-hammerstein-ii": {
+  "q": "Q1275079",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "rosa-luxemburg": {
+  "q": "Q11350913",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "rufige-kru": {
+  "q": "Q507845",
+  "note": "article du meneur, Goldie : le groupe n'en a pas"
+ },
+ "rza": {
+  "family": ["gza", "ol-dirty-bastard"],
+  "note": "cousins"
+ },
+ "sadistic-mika-band": {
+  "members": ["yukihiro-takahashi", "kaela-kimura"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "sally-nyolo": {
+  "mbid": "424b6f2c-9cb8-40f6-9ee0-d03685659a2a",
+  "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
+ },
+ "scandal": {
+  "not_members": ["jon-bon-jovi"],
+  "note": "Jon Bon Jovi (1983) : passage court, aucun album enregistré comme membre du groupe"
+ },
+ "sean-lennon": {
+  "mbid": "722c6718-0c61-4db2-a8bc-993a8c5d2baf",
+  "note": "homonyme écarté"
+ },
+ "sergio-mendes-brasil-66": {
+  "q": "Q337359",
+  "note": "article du meneur, Sérgio Mendes : le groupe n'en a pas"
+ },
+ "shoukichi-kina-champloose": {
+  "q": "Q837482",
+  "note": "article du meneur, Shoukichi Kina : le groupe n'en a pas"
+ },
+ "shpongle": {
+  "members": ["hallucinogen"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "sinchon-blues": {
+  "q": "Q12604635",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "smashing-pumpkins": {
+  "not_members": ["melissa-auf-der-maur"],
+  "note": "Melissa Auf der Maur (1999-2000) : passage court, aucun album enregistré comme membre du groupe"
+ },
+ "smv": {
+  "mbid": null,
+  "note": "Stanley Clarke, Marcus Miller, Victor Wooten : la recherche ne renvoie que des homonymes"
+ },
+ "soft-machine": {
+  "not_members": ["daevid-allen"],
+  "note": "Daevid Allen (1966-1967) : cofondateur, parti avant le premier album"
+ },
+ "sonny-terry-brownie-mcghee": {
+  "q": ["Q781878", "Q950313"],
+  "note": "pas d'article commun : celui de chacun"
+ },
+ "soulfly": {
+  "q": "Q178642",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "star-band-de-dakar": {
+  "members": ["youssou-n-dour"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "steinski": {
+  "q": "Q5299721",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "strangers-kr": {
+  "q": "Q61095617",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "stuk-bambuka-v-xi-chasov": {
+  "q": "Q4444613",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "superheavy": {
+  "mbid": "7c891f6b-1abd-4b35-bb48-b163bdbf9c0e",
+  "note": "supergroupe ; MusicBrainz le dit américain (membres de plusieurs pays), pays des seeds gardé"
+ },
+ "supersilent": {
+  "members": ["deathprod"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "syd": {
+  "mbid": "7d3d6c65-e053-4657-8705-0ca61bc012ad",
+  "note": "Syd (ex-Syd tha Kyd, The Internet), pas le batteur Erin Sidney"
+ },
+ "symphony": {
+  "members": ["fariz-rm"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "ten-city": {
+  "members": ["marshall-jefferson"],
+  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "termites": {
+  "mbid": "0665f150-0a64-4d77-a4eb-255700e28884",
+  "note": "Τερμίτες, groupe grec (1983) : absent de la recherche en alphabet latin"
+ },
+ "the-beach-boys": {
+  "not_members": ["glen-campbell"],
+  "note": "Glen Campbell (1964-1965) : remplaçant sur scène et musicien de studio, pas membre durable"
+ },
+ "the-brandals": {
+  "wiki": {"id": "The Brandals"},
+  "note": "article sans élément Wikidata"
+ },
+ "the-edwin-hawkins-singers": {
+  "q": "Q1294669",
+  "note": "article du meneur, Edwin Hawkins : le groupe n'en a pas"
  },
  "the-faces": {
   "members": ["rod-stewart", "ronnie-wood"],
@@ -1167,80 +1064,117 @@
   "members": ["belinda-carlisle"],
   "note": "membre d'après Wikidata, absent de MusicBrainz"
  },
- "the-postal-service": {
-  "members": ["jenny-lewis"],
-  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ "the-j-b-s": {
+  "members": ["bootsy-s-rubber-band"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
  },
- "dub-syndicate": {
-  "members": ["adrian-sherwood"],
-  "note": "membre d'après Wikidata, absent de MusicBrainz"
- },
- "noraereul-chatneun-saramdeul": {
-  "members": ["ahn-chi-hwan"],
-  "note": "membre d'après Wikidata, absent de MusicBrainz"
- },
- "bisso-na-bisso": {
-  "members": ["arsenik"],
-  "note": "membre d'après Wikidata, absent de MusicBrainz"
- },
- "art-blakey-and-the-jazz-messengers": {
-  "members": ["keith-jarrett"],
-  "note": "membre d'après Wikidata, absent de MusicBrainz"
- },
- "breakout": {
-  "members": ["tadeusz-nalepa"],
-  "note": "membre d'après Wikidata, absent de MusicBrainz"
- },
- "brown-sugar": {
-  "members": ["caron-wheeler"],
-  "note": "membre d'après Wikidata, absent de MusicBrainz"
- },
- "chaseiro": {
-  "members": ["candra-darusman"],
-  "note": "membre d'après Wikidata, absent de MusicBrainz"
- },
- "eoddeonnal": {
-  "members": ["cho-dong-ik"],
-  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ "the-jacks": {
+  "q": "Q6116831",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
  "the-klezmatics": {
   "members": ["david-krakauer"],
   "note": "membre d'après Wikidata, absent de MusicBrainz"
  },
- "positive-black-soul": {
-  "members": ["didier-awadi"],
+ "the-pogues": {
+  "not_members": ["joe-strummer"],
+  "note": "Joe Strummer (1991-1992) : chanteur de tournée"
+ },
+ "the-postal-service": {
+  "members": ["jenny-lewis"],
   "note": "membre d'après Wikidata, absent de MusicBrainz"
  },
- "happy-end": {
-  "members": ["eiichi-ohtaki", "haruomi-hosono"],
-  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ "the-power-station": {
+  "mbid": "9b0534f9-8582-40b9-b34b-17aed3a638f0",
+  "note": "supergroupe ; MusicBrainz le dit américain (membres de plusieurs pays), pays des seeds gardé"
  },
- "krakatau": {
-  "members": ["indra-lesmana"],
-  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ "the-vyo": {
+  "q": "Q12127698",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
- "sadistic-mika-band": {
-  "members": ["yukihiro-takahashi", "kaela-kimura"],
-  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ "theatre-of-tragedy": {
+  "members": ["liv-kristine"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
  },
- "ten-city": {
-  "members": ["marshall-jefferson"],
-  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ "tina-turner": {
+  "mbid": "9072df14-b61e-42e2-b4f4-6bbb7fdb5586",
+  "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
  },
- "grazhdanskaya-oborona": {
-  "members": ["yanka-dyagileva"],
-  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ "tong-an-ge": {
+  "q": "Q712487",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
- "star-band-de-dakar": {
-  "members": ["youssou-n-dour"],
-  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ "toshiko-akiyoshi": {
+  "q": "Q437117",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
  },
- "symphony": {
-  "members": ["fariz-rm"],
-  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ "toumani-diabate": {
+  "family": ["ballake-sissoko"],
+  "note": "cousins"
  },
- "billy-bond-y-la-pesada-del-rock-and-roll": {
-  "members": ["david-lebon"],
-  "note": "membre d'après Wikidata, absent de MusicBrainz"
+ "trent-reznor-atticus-ross": {
+  "q": ["Q282722", "Q520346"],
+  "note": "pas d'article commun : celui de chacun"
+ },
+ "triad-god": {
+  "q": "Q136344799",
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "trio-los-panchos": {
+  "q": "Q1361546",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "u-i-blue": {
+  "q": "Q12609890",
+  "members": ["lee-seung-yeol"],
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "ukulele-tw": {
+  "q": "Q10889461",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "unnine-ibalgwan": {
+  "q": "Q626261",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "urban-tribe": {
+  "members": ["dj-stingray", "moodymann"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "vezha-khmar": {
+  "q": "Q12088161",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "vigen": {
+  "q": "Q2916422",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "virgo": {
+  "mbid": "b17172bf-041b-4c08-92bd-7ab0d93021be",
+  "note": "Virgo Four, duo house de Chicago, auteur de « Virgo » (1989), pas Marshall Jefferson"
+ },
+ "wawa-tw": {
+  "q": "Q9358948",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "wolf-eyes": {
+  "not_members": ["andrew-w-k"],
+  "note": "Andrew W.K. (1999-2000) : passage court, pas membre durable"
+ },
+ "world-soundscape-project": {
+  "q": "Q8036238",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "yanka-dyagileva": {
+  "q": "Q998702",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "yellow-fang": {
+  "q": "Q61996224",
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "zaiko-langa-langa": {
+  "not_members": ["koffi-olomide"],
+  "note": "Koffi Olomidé (1979) : passage court, pas membre durable"
  }
 }

@@ -18,6 +18,7 @@ The Five Satins | US | m | The Five Satins Sing (1957)
 @Mahalia Jackson
 @The Staple Singers
 Shirley Caesar | US | f | First Lady (1977); Go (1975)
+Michelle Williams | US | f | Heart to Yours (2002); Unexpected (2008)
 The Clark Sisters | US | f | Is My Living in Vain (1980); You Brought the Sunshine (1981)
 Kirk Franklin | US | | God's Property (1997); The Nu Nation Project (1998)
 Andraé Crouch | US | | Take Me Back (1975)
@@ -25,7 +26,6 @@ The Edwin Hawkins Singers | US | fx | Let Us Go into the House of the Lord (1968
 Marion Williams | US | f | Prayer Changes Things (1976)
 The Soul Stirrers | US | m | The Soul Stirrers Featuring Sam Cooke (1959, compil)
 The Mighty Clouds of Joy | US | m | Live and Direct (1977)
-Michelle Williams | US | f | Heart to Yours (2002); Unexpected (2008)
 
 ## Rhythm & blues de La Nouvelle-Orléans | new-orleans-rhythm-blues | 1949-1975 | Piano boogie, second line et funk naissant : le son du Crescent City.
 @The Meters
@@ -66,6 +66,8 @@ Stevie Wonder | US | | Songs in the Key of Life (1976); Innervisions (1973); Tal
 The Supremes | US | f | Where Did Our Love Go (1964); The Supremes A' Go-Go (1966); I Hear a Symphony (1966)
 The Temptations | US | m | The Temptations Sing Smokey (1965); Cloud Nine (1969); All Directions (1972)
 Smokey Robinson & the Miracles | US | fx | Going to a Go-Go (1965); The Tears of a Clown (1970)
+Jermaine Jackson | US | m | Let's Get Serious (1980); Jermaine (1972)
+Jackie Jackson | US | m | Jackie Jackson (1973); Be the One (1989)
 Four Tops | US | m | Reach Out (1967); Four Tops Second Album (1965)
 Martha and the Vandellas | US | f | Dance Party (1965); Heat Wave (1963)
 The Jackson 5 | US | m | ABC (1970); Diana Ross Presents The Jackson 5 (1969)
@@ -73,8 +75,6 @@ Mary Wells | US | f | Bye Bye Baby I Don't Want to Take a Chance (1961); Two Lov
 Tammi Terrell | US | f | Irresistible (1969); United (1967)
 Gladys Knight & the Pips | US | fx | Imagination (1973); Neither One of Us (1973)
 Syreeta | US | f | Stevie Wonder Presents Syreeta (1974); Syreeta (1972)
-Jermaine Jackson | US | m | Let's Get Serious (1980); Jermaine (1972)
-Jackie Jackson | US | m | Jackie Jackson (1973); Be the One (1989)
 
 ## Chicago soul | chicago-soul | 1961-1975 | La soul de Chicago : harmonies vocales délicates, cuivres soyeux et messages d'espoir, autour de Curtis Mayfield.
 @Minnie Riperton
@@ -277,7 +277,7 @@ Alicia Keys | US | f | Songs in A Minor (2001); The Diary of Alicia Keys (2003)
 Lewis Taylor | GB | | Lewis Taylor (1996)
 Amy Winehouse | GB | f | Back to Black (2006); Frank (2003)
 Sade | GB | fx | Diamond Life (1984); Love Deluxe (1992); Lovers Rock (2000)
-Jamie Lidell | GB |  | * solo
+Jamie Lidell | GB | | * solo
 Jamila Woods | US | f | * solo
 Floetry | GB | f | Floetic (2002)
 Amel Larrieux | US | f | Infinite Possibilities (2000); Morning (2006)
@@ -296,10 +296,11 @@ Ciara | US | f | Goodies (2004)
 Amerie | US | f | Touch (2005)
 Keyshia Cole | US | f | The Way It Is (2005)
 Ne-Yo | US | | In My Own Words (2006); Year of the Gentleman (2008)
+Melanie B | GB | f | Hot (2000); L.A. State of Mind (2005)
 Miguel | US | | Kaleidoscope Dream (2012); Wildheart (2015)
 Ashanti | US | f | Ashanti (2002)
 Blood Orange | US | m | Cupid Deluxe (2013); Freetown Sound (2016); Negro Swan (2018)
-Jeremih | US |  | * solo
+Jeremih | US | | * solo
 John Legend | US | | Get Lifted (2004); Once Again (2006); Bigger Love (2020)
 Chris Brown | US | | Chris Brown (2005); F.A.M.E. (2011); 11:11 (2023)
 Tamia | CA | f | More (2004)
@@ -308,7 +309,6 @@ Kelly Rowland | US | f | Here I Am (2011); Ms. Kelly (2007)
 Keri Hilson | US | f | In a Perfect World... (2009)
 Cassie | US | f | Cassie (2006)
 Fantasia | US | f | Side Effects of You (2013)
-Melanie B | GB | f | Hot (2000); L.A. State of Mind (2005)
 LeToya | US | f | LeToya (2006); Lady Love (2009)
 
 ## R&B alternatif | alternative-rnb | 2011-2025 | R&B introspectif et atmosphérique : production électronique, vulnérabilité.
@@ -322,6 +322,7 @@ Kelela | US | f | Take Me Apart (2017); Raven (2023)
 Jhené Aiko | US | f | Souled Out (2014); Chilombo (2020)
 H.E.R. | US | f | H.E.R. (2017); Back of My Mind (2021)
 Beyoncé | US | f | Lemonade (2016); Renaissance (2022); Beyoncé (2013); 4 (2011)
+Zayn | GB | m | Mind of Mine (2016); Nobody Is Listening (2021); Room Under the Stairs (2024)
 Steve Lacy | US | | Gemini Rights (2022); Apollo XXI (2019)
 Daniel Caesar | CA | | Freudian (2017)
 Moses Sumney | US | | Aromanticism (2017); Græ (2020)
@@ -331,9 +332,9 @@ Sault | GB | fx | Untitled (Black Is) (2020); Untitled (Rise) (2020); 7 (2019)
 Tinashe | US | f | Nightride (2016); 333 (2021)
 Victoria Monét | US | f | Jaguar II (2023)
 Kali Uchis | US | f | Isolation (2018); Sin Miedo (del Amor y Otros Demonios) (2020); Red Moon in Venus (2023)
-Jai Paul | GB |  | * solo
+Jai Paul | GB | | * solo
 Jazmine Sullivan | US | f | * solo
-Khalid | US |  | * solo
+Khalid | US | | * solo
 Tirzah | GB | f | * solo
 Dua Saleh | US | nb | I Should Call Them (2024)
 @Mk.gee
@@ -341,16 +342,15 @@ Yuna | MY | f | Nocturnal (2013); Chapters (2016)
 Syd | US | f | Fin (2017)
 Dawn Richard | US | f | Redemption (2016); Blackheart (2015)
 Kelsey Lu | US | f | Blood (2019)
-Zayn | GB | m | Mind of Mine (2016); Nobody Is Listening (2021); Room Under the Stairs (2024)
 
 ## Revival soul | soul-revival | 2005-2025 | La soul des années 60 rejouée sur instruments d'époque, autour du label Daptone et de ses héritiers.
 Amy Winehouse
 Sharon Jones & the Dap-Kings | US | fx | Naturally (2005); 100 Days, 100 Nights (2007)
 Aloe Blacc | US | | Good Things (2010)
 Charles Bradley | US | | No Time for Dreaming (2011)
+CeeLo Green | US | m | The Lady Killer (2010); Cee-Lo Green… Is the Soul Machine (2004); Cee-Lo Green and His Perfect Imperfections (2002)
+Joss Stone | GB | f | The Soul Sessions (2003); Mind Body & Soul (2004); Introducing Joss Stone (2007)
 Lee Fields | US | | Faithful Man (2012)
 Curtis Harding | US | | Soul Power (2014)
 Leon Bridges | US | | Coming Home (2015)
 Durand Jones & the Indications | US | m | Durand Jones & the Indications (2016)
-Joss Stone | GB | f | The Soul Sessions (2003); Mind Body & Soul (2004); Introducing Joss Stone (2007)
-CeeLo Green | US | m | The Lady Killer (2010); Cee-Lo Green… Is the Soul Machine (2004); Cee-Lo Green and His Perfect Imperfections (2002)

@@ -31,7 +31,10 @@ Breaking release: old addresses are no longer redirected.
 - Plastic Ono Band added (John Lennon and Yoko Ono); the album of the same name moved there.
 - No more singles: for over 70 artists they are replaced by the album, EP or compilation that contains them, or failing
   that by another record by the artist.
-- Six duplicate artists merged: MFÖ, Tom Jobim, Júpiter Maçã, Dewa 19, Padi and Indus Creed.
+- Eight duplicate artists merged: MFÖ, Tom Jobim, Júpiter Maçã, Dewa 19, Padi, Indus Creed, Mahmoud Guinia and Buck
+  Owens.
+- Artists added in version 3 are placed in their subgenre by how well known they are, instead of at the end of the list.
+- *Layla and Other Assorted Love Songs* moves from Eric Clapton to Derek and the Dominos.
 - 27 bands now listed as mixed, including Linkin Park (since Emily Armstrong joined), Earth, Wind & Fire, Tangerine
   Dream and The Damned.
 - Touring musicians and very short stints no longer link an artist to a band (Kerry King and Megadeth, Joe Satriani and

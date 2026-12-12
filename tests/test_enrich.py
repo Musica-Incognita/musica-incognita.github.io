@@ -81,6 +81,13 @@ class Requetes(unittest.TestCase):
         with mock.patch.object(enrich.urllib.request, "urlopen", side_effect=[http_error(503), ok]):
             self.assertEqual(enrich.get("https://musicbrainz.org/x"), {"artists": []})
 
+    def test_reponse_tronquee_redemandee(self):
+        bad, ok = mock.MagicMock(), mock.MagicMock()
+        bad.__enter__.return_value.read.return_value = b'{"artists": ["coup'
+        ok.__enter__.return_value.read.return_value = json.dumps({"artists": []}).encode()
+        with mock.patch.object(enrich.urllib.request, "urlopen", side_effect=[bad, ok]):
+            self.assertEqual(enrich.get("https://musicbrainz.org/x"), {"artists": []})
+
 
 class EtapeMb(unittest.TestCase):
     def test_echec_jamais_en_cache(self):

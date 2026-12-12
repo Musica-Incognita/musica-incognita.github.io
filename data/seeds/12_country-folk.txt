@@ -22,12 +22,12 @@ George Jones | US | | I Am What I Am (1980); The Grand Tour (1974)
 Tammy Wynette | US | f | Stand by Your Man (1969); D-I-V-O-R-C-E (1968)
 Kitty Wells | US | f | Country Hit Parade (1956, compil)
 Dolly Parton | US | f | Coat of Many Colors (1971); Jolene (1974); Trio (1987)
-Buck Owens | US | | I've Got a Tiger by the Tail (1965); Together Again / My Heart Skips a Beat (1964)
+Buck Owens | US | m | I've Got a Tiger by the Tail (1965); Carnegie Hall Concert (1966, live); Together Again / My Heart Skips a Beat (1964)
 Merle Haggard | US | | Mama Tried (1968); Branded Man (1967); Okie from Muskogee (1969, live)
 Lefty Frizzell | US | | Listen to Lefty (1952)
 Bobbie Gentry | US | f | Ode to Billie Joe (1967); The Delta Sweete (1968)
 Lynn Anderson | US | f | Rose Garden (1970)
-Marty Robbins | US |  | * solo
+Marty Robbins | US | | * solo
 Roger Miller | US | | Roger and Out (1964); The Return of Roger Miller (1965)
 Randy Travis | US | | * solo
 Gary Stewart | US | | * solo
@@ -100,7 +100,7 @@ Connie Smith | US | f | * solo
 ## Bakersfield sound | bakersfield-sound | 1956-1986 | La réponse californienne au Nashville léché : Telecaster tranchante, rythmique rock et honky-tonk.
 Merle Haggard
 Jean Shepard | US | f | Songs of a Love Affair (1956)
-Buck Owens and His Buckaroos | US | m | I've Got a Tiger by the Tail (1965); Carnegie Hall Concert (1966, live)
+@Buck Owens : Carnegie Hall Concert
 Wynn Stewart | US | | It's Such a Pretty World Today (1967)
 Dwight Yoakam | US | | Guitars, Cadillacs, Etc., Etc. (1986)
 
@@ -114,8 +114,8 @@ David Allan Coe | US | | Penitentiary Blues (1970)
 Townes Van Zandt | US | | Live at the Old Quarter, Houston, Texas (1977, live); Townes Van Zandt (1969); Our Mother the Mountain (1969)
 Guy Clark | US | | Old No. 1 (1975)
 Bobby Bare | US | | Lullabys, Legends and Lies (1973)
-The Highwaymen | US | m | Highwayman (1985) [groupe] > Johnny Cash, Willie Nelson, Waylon Jennings, Kris Kristofferson
-Mickey Newbury | US |  | * solo
+The Highwaymen | US | m | Highwayman (1985) [groupe]
+Mickey Newbury | US | | * solo
 Johnny Paycheck | US | | * solo
 Sammi Smith | US | f | * solo
 
@@ -139,8 +139,9 @@ Chris Stapleton | US | | Traveller (2015); From A Room: Volume 1 (2017)
 Miranda Lambert | US | f | Platinum (2014); The Weight of These Wings (2016)
 Zach Bryan | US | | American Heartbreak (2022); Zach Bryan (2023)
 Taylor Swift | US | f | Fearless (2008); 1989 (2014); Folklore (2020)
+Steven Tyler | US | m | We're All Somebody from Somewhere (2016)
 Lainey Wilson | US | f | Bell Bottom Country (2022)
-Eric Church | US |  | * solo
+Eric Church | US | | * solo
 Maren Morris | US | f | * solo
 Pistol Annies | US | f | * groupe
 Glen Campbell | US | | Gentle on My Mind (1967); By the Time I Get to Phoenix (1967); Wichita Lineman (1968)
@@ -156,7 +157,6 @@ Kenny Rogers | US | | * solo
 Keith Urban | AU | | * solo
 Kenny Chesney | US | | * solo
 Brandy Clark | US | f | * solo
-Steven Tyler | US | m | We're All Somebody from Somewhere (2016)
 
 ## Alt-country & americana | alt-country-americana | 1973-2025 | La country revisitée par le rock indé et le songwriting : Gram Parsons, No Depression…
 Gram Parsons | US | | Grievous Angel (1974); GP (1973)
@@ -176,17 +176,17 @@ Ryan Adams | US | | Heartbreaker (2000); Gold (2001)
 Whiskeytown | US | fx | Strangers Almanac (1997)
 Mary Gauthier | US | f | Mercy Now (2005)
 Sierra Ferrell | US | f | Long Time Coming (2021); Trail of Flowers (2024)
-Bonnie "Prince" Billy | US |  | * solo
+Bonnie "Prince" Billy | US | | * solo
 Drive-By Truckers | US | fx | * groupe
 Hurray for the Riff Raff | US | nb | * groupe
 Jenny Lewis | US | f | * solo
-MJ Lenderman | US |  | * solo
-Purple Mountains | US |  | * groupe
-Tyler Childers | US |  | * solo
+MJ Lenderman | US | | * solo
+Purple Mountains | US | | * groupe
+Tyler Childers | US | | * solo
 John Butler Trio | AU | m | Sunrise Over Sea (2004); Grand National (2007); April Uprising (2010)
 Steve Earle | US | | Guitar Town (1986); Copperhead Road (1988); Townes (2009)
 Levon Helm | US | | Dirt Farmer (2007); Electric Dirt (2009); Ramble at the Ryman (2011, live)
-Ry Cooder | US | | Paradise and Lunch (1974); Chicken Skin Music (1976); Paris, Texas (1985, BO) > Buena Vista Social Club
+Ry Cooder | US | | Paradise and Lunch (1974); Chicken Skin Music (1976); Paris, Texas (1985, BO)
 Lydia Loveless | US | f | Real (2016); Somewhere Else (2014)
 Iris DeMent | US | f | * solo
 The Highwomen | US | | * groupe
@@ -204,7 +204,7 @@ Buffy Sainte-Marie | CA | f | It's My Way! (1964); Illuminations (1969)
 Dave Van Ronk | US | | Inside Dave Van Ronk (1964)
 Karen Dalton | US | f | In My Own Time (1971); It's So Hard to Tell Who's Going to Love You the Best (1969)
 Elizabeth Cotten | US | f | Folksongs and Instrumentals with Guitar (1958)
-Fred Neil | US |  | * solo
+Fred Neil | US | | * solo
 
 ## Chants de marins | sea-shanties | 1957-2018 | Shanties et ballades de la mer, chantés en chœur pour tirer les cordages.
 A. L. Lloyd & Ewan MacColl | GB | m | Blow Boys Blow (1957)
@@ -247,9 +247,9 @@ The Incredible String Band | GB | fx | The 5000 Spirits or the Layers of the Oni
 Bert Jansch | GB | | Bert Jansch (1965); Rosemary Lane (1971)
 Anne Briggs | GB | f | The Time Has Come (1971)
 June Tabor | GB | f | Airs and Graces (1976); Ashore (2011)
-Billy Bragg | GB |  | * solo
-Donovan | GB |  | * solo
-Roy Harper | GB |  | * solo
+Billy Bragg | GB | | * solo
+Donovan | GB | | * solo
+Roy Harper | GB | | * solo
 
 ## Folk irlandais & celtique | irish-celtic-folk | 1962-2000 | Uilleann pipes, fiddle, ballades : la tradition irlandaise et ses relectures.
 @Enya
@@ -258,28 +258,28 @@ The Chieftains | IE | m | The Chieftains 4 (1973); The Long Black Veil (1995)
 Planxty | IE | m | Planxty (1973); The Well Below the Valley (1973)
 The Dubliners | IE | m | The Dubliners (1964)
 The Pogues | GB | fx | Rum Sodomy & the Lash (1985); If I Should Fall from Grace with God (1988)
+Sharon Corr | IE | f | Dream of You (2010); The Same Sun (2013)
 Altan | IE | fx | Harvest Storm (1992); Island Angel (1993)
 Mary Black | IE | f | No Frontiers (1989)
 Christy Moore | IE | | Prosperous (1972); Ride On (1984)
 Lankum | IE | fx | False Lankum (2023); The Livelong Day (2019)
 Alan Stivell | FR | | Renaissance de la harpe celtique (1971); À l'Olympia (1972, live)
 Dolores Keane | IE | f | Dolores Keane (1988)
-Sharon Corr | IE | f | Dream of You (2010); The Same Sun (2013)
 
 ## Folk rock | folk-rock | 1965-1972 | Le folk passé à l'électricité : guitares Rickenbacker, harmonies, textes.
 The Byrds | US | m | Mr. Tambourine Man (1965); The Notorious Byrd Brothers (1968); Sweetheart of the Rodeo (1968)
 Simon & Garfunkel | US | m | Bridge over Troubled Water (1970); Bookends (1968); Parsley, Sage, Rosemary and Thyme (1966)
 Buffalo Springfield | US | m | Buffalo Springfield Again (1967); Buffalo Springfield (1966)
-Crosby, Stills, Nash & Young | US | m | Déjà Vu (1970); Crosby, Stills & Nash (1969) > The Byrds, Buffalo Springfield, The Hollies, Neil Young
+Crosby, Stills, Nash & Young | US | m | Déjà Vu (1970); Crosby, Stills & Nash (1969) > The Byrds, Buffalo Springfield, The Hollies
 Fairport Convention | GB | fx | Liege & Lief (1969); Unhalfbricking (1969); What We Did on Our Holidays (1969)
 The Turtles | US | m | Happy Together (1967)
 Linda Ronstadt | US | f | Heart Like a Wheel (1974); Simple Dreams (1977); Canciones de mi padre (1987)
 Crosby, Stills & Nash | US | m | * groupe
-Gene Clark | US |  | * solo
-George Harrison | GB |  | * solo
-Rod Stewart | GB |  | * solo
-Stephen Stills | US | m | Stephen Stills (1970); Stephen Stills 2 (1971)
+Gene Clark | US | | * solo
+George Harrison | GB | | * solo
+Rod Stewart | GB | | * solo
 David Crosby | US | m | If I Could Only Remember My Name (1971); Croz (2014)
+Stephen Stills | US | m | Stephen Stills (1970); Stephen Stills 2 (1971)
 Richard Thompson | GB | m | Rumor and Sigh (1991); Hand of Kindness (1983); Henry the Human Fly (1972)
 
 ## Folk psychédélique & acid folk | psychedelic-folk-acid-folk | 1967-1972 | Le folk britannique et américain sous influence : instruments du monde, mysticisme et étrangeté.
@@ -302,23 +302,23 @@ Laura Nyro | US | f | Eli and the Thirteenth Confession (1968); New York Tendabe
 Tim Buckley | US | | Happy Sad (1969); Goodbye and Hello (1967); Starsailor (1970)
 Jackson Browne | US | | Late for the Sky (1974); Running on Empty (1977)
 Carly Simon | US | f | No Secrets (1972); Anticipation (1971)
+Ringo Starr | GB | m | Ringo (1973); Beaucoups of Blues (1970); Goodnight Vienna (1974)
 Judee Sill | US | f | Judee Sill (1971); Heart Food (1973)
 Van Morrison | GB | | Astral Weeks (1968); Moondance (1970); Veedon Fleece (1974)
 Cat Stevens | GB | | Tea for the Tillerman (1970); Teaser and the Firecat (1971)
 Linda Perhacs | US | f | Parallelograms (1970)
 Rodriguez | US | | Cold Fact (1970); Coming from Reality (1971)
+Graham Nash | GB | m | Songs for Beginners (1971); Wild Tales (1974)
 Kate Wolf | US | f | Lines on the Paper (1977)
 Labi Siffre | GB | | Remember My Song (1975)
-John Lennon | GB |  | * solo
+John Lennon | GB | | * solo
 @Plastic Ono Band : Plastic Ono Band
-Paul McCartney | GB |  | * solo
+Paul McCartney | GB | | * solo
+Dennis Wilson | US | m | Pacific Ocean Blue (1977)
 Rickie Lee Jones | US | f | Rickie Lee Jones (1979); Pirates (1981)
 Janis Ian | US | f | Between the Lines (1975)
 Phoebe Snow | US | f | Phoebe Snow (1974)
 Melanie | US | f | Candles in the Rain (1970)
-Ringo Starr | GB | m | Ringo (1973); Beaucoups of Blues (1970); Goodnight Vienna (1974)
-Dennis Wilson | US | m | Pacific Ocean Blue (1977)
-Graham Nash | GB | m | Songs for Beginners (1971); Wild Tales (1974)
 
 ## Neofolk | neofolk | 1990-2009 | Guitares acoustiques martiales, percussions et imagerie païenne : le folk sombre issu de l'industriel.
 Sol Invictus | GB | fx | Trees in Winter (1990)
@@ -357,6 +357,7 @@ Laura Marling | GB | f | Once I Was an Eagle (2013); I Speak Because I Can (2010
 Adrianne Lenker | US | f | Songs (2020); Bright Future (2024)
 Julia Jacklin | AU | f | Crushing (2019); Don't Let the Kids Win (2016)
 Weyes Blood | US | f | Titanic Rising (2019); And in the Darkness, Hearts Aglow (2022)
+Philip Selway | GB | m | Familial (2010); Weatherhouse (2014); Strange Dance (2023)
 José González | SE | | Veneer (2003); In Our Nature (2007)
 Joan Shelley | US | f | Joan Shelley (2017)
 Aldous Harding | NZ | f | Designer (2019); Party (2017)
@@ -364,7 +365,7 @@ Nadia Reid | NZ | f | Preservation (2017)
 Bright Eyes | US | m | I'm Wide Awake, It's Morning (2005); Lifted or The Story Is in the Soil, Keep Your Ear to the Ground (2002)
 Marika Hackman | GB | f | I'm Not Your Man (2017)
 Amen Dunes | US | m | * solo
-Andrew Bird | US |  | * solo
+Andrew Bird | US | | * solo
 Jessica Pratt | US | f | * solo
 Mount Eerie | US | m | * solo
 Okkervil River | US | fx | * groupe
@@ -376,7 +377,6 @@ Sarah Jarosz | US | f | Undercurrent (2016); World on the Ground (2020)
 Nina Nastasia | US | f | Dogs (2000); Run to Ruin (2003)
 Rae Spoon | CA | nb | superioryouareinferior (2008); My Prairie Home (2013)
 Monsters of Folk | US | m | Monsters of Folk (2009) [groupe] > Bright Eyes, My Morning Jacket
-Philip Selway | GB | m | Familial (2010); Weatherhouse (2014); Strange Dance (2023)
 
 ## Chamber folk | chamber-folk | 2005-2013 | Le folk intime enrichi de cordes, de harpe et de piano.
 @Joanna Newsom

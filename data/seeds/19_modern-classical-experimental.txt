@@ -16,7 +16,7 @@ Daphne Oram | GB | f | Oramics (2007, compil)
 Bebe and Louis Barron | US | fx | Forbidden Planet (1956, BO)
 Silver Apples | US | m | Silver Apples (1968); Contact (1969)
 BBC Radiophonic Workshop | GB | fx | * groupe
-Morton Subotnick | US |  | * solo
+Morton Subotnick | US | | * solo
 White Noise | GB | fx | * groupe
 David Behrman | US | | * solo
 
@@ -25,9 +25,9 @@ David Behrman | US | | * solo
 @Meredith Monk
 John Cage | US | | Indeterminacy (1959)
 Iannis Xenakis | GR | m | Persepolis (1972)
+John Zorn | US | m | Spillane (1987); Kristallnacht (1993); Spy vs Spy (1989); The Big Gundown (1986)
 Conlon Nancarrow | MX | m | Studies for Player Piano (1977)
 Robert Ashley | US | | * solo
-John Zorn | US | m | Spillane (1987); Kristallnacht (1993); Spy vs Spy (1989); The Big Gundown (1986)
 
 ## Minimalisme | minimalism | 1964-1990 | Répétition, pulsation et lente transformation : la musique savante américaine qui a influencé la pop et la techno.
 Steve Reich | US | | Music for 18 Musicians (1978); Different Trains (1989); Drumming (1974)
@@ -43,8 +43,8 @@ Charlemagne Palestine | US | | Strumming Music (1974)
 Simeon ten Holt | NL | | Canto Ostinato (1984)
 Wim Mertens | BE | | Struggle for Pleasure (1983); Maximizing the Audience (1984)
 Michael Nyman | GB | | The Piano (1993, BO); The Draughtsman's Contract (1982, BO)
-Harry Partch | US |  | * solo
-Moondog | US |  | * solo
+Harry Partch | US | | * solo
+Moondog | US | | * solo
 
 ## Néo-classique & modern classical | neoclassical-modern-classical | 2000-2025 | Piano, cordes et électronique discrète : Erased Tapes, Deutsche Grammophon nouvelle génération.
 @Wim Mertens
@@ -65,7 +65,7 @@ Rachel Grimes | US | f | The Clearing (2015)
 Caroline Shaw | US | f | Partita for 8 Voices (2016); Orange (2019)
 Agnes Obel | DK | f | Philharmonics (2010); Aventine (2013); Citizen of Glass (2016)
 Hauschka | DE | | The Prepared Piano (2005); Ferndorf (2008)
-Andrea Bocelli | IT |  | Romanza (1997); Sogno (1999)
+Andrea Bocelli | IT | | Romanza (1997); Sogno (1999)
 2Cellos | HR | m | 2Cellos (2011)
 Francesco Tristano | LU | | Not for Piano (2007)
 Berta Rojas | PY | f | Legado (2022)
@@ -189,7 +189,7 @@ Trent Reznor & Atticus Ross | US | m | The Social Network (2010, BO); Gone Girl 
 Ludwig Göransson | SE | | Oppenheimer (2023, BO); Black Panther (2018, BO)
 Germaine Franco | US | f | Coco (2017, BO)
 Laura Karpman | US | f | The Marvels (2023, BO)
-James Horner | US |  | Titanic (1997); Braveheart (1995)
+James Horner | US | | Titanic (1997); Braveheart (1995)
 Henry Mancini | US | | The Music from Peter Gunn (1958, BO); Breakfast at Tiffany's (1961, BO); The Pink Panther (1964, BO)
 
 ## Musique de jeu vidéo | video-game-music | 1995-2018 | Des mélodies 16 bits devenues classiques aux bandes originales orchestrales et électroniques des jeux indépendants.

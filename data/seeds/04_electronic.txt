@@ -21,18 +21,18 @@ Harold Budd | US | | The Pavilion of Dreams (1978); The Plateaux of Mirror (1980
 Global Communication | GB | m | 76:14 (1994)
 Stars of the Lid | US | m | And Their Refinement of the Decline (2007); The Tired Sounds of Stars of the Lid (2001)
 William Basinski | US | | The Disintegration Loops (2002)
+André 3000 | US | m | New Blue Sun (2023)
 Laraaji | US | | Ambient 3: Day of Radiance (1980)
 Biosphere | NO | | Substrata (1997); Patashnik (1994)
 Jon Hassell | US | | Fourth World, Vol. 1: Possible Musics (1980)
 Gigi Masin | IT | | Wind (1986)
-Huerco S. | US |  | * solo
+Huerco S. | US | | * solo
 Julianna Barwick | US | f | * solo
-Nuno Canavarro | PT |  | * solo
+Nuno Canavarro | PT | | * solo
 Joanna Brouk | US | f | Sounds of the Sea (1981)
 Laurel Halo | US | f | Quarantine (2012); Dust (2017); Atlas (2019)
 Steve Roach | US | | * solo
 Eluvium | US | | * solo
-André 3000 | US | m | New Blue Sun (2023)
 
 ## Ambient japonais (kankyō ongaku) | kankyo-ongaku | 1980-1990 | La « musique d'environnement » japonaise des années 80, redécouverte récemment.
 @Haruomi Hosono
@@ -90,8 +90,8 @@ Mr. Oizo | FR | | Analog Worms Attack (1999); Lambs Anger (2008)
 Yuksek | FR | | Away from the Sea (2009)
 Todd Terje | NO | | It's Album Time (2014)
 L'Impératrice | FR | fx | Matahari (2018); Tako Tsubo (2021)
-2 Many DJs | BE | m | * groupe
-Vitalic | FR |  | * solo
+2 Many DJs | BE | m | * groupe > Soulwax
+Vitalic | FR | | * solo
 Simian Mobile Disco | GB | | * groupe
 Boys Noize | DE | | * solo
 The Presets | AU | | * groupe
@@ -171,17 +171,17 @@ Information Society | US | | Information Society (1988)
 Frankie Knuckles | US | | Beyond the Mix (1991)
 Marshall Jefferson | US | m | Move Your Body: The Marshall Jefferson Collection (2000, compil)
 Fingers Inc. | US | m | Another Side (1988)
-Mr. Fingers | US | | Ammnesia (1989); Introduction (1992)
+Mr. Fingers | US | | Ammnesia (1989); Introduction (1992) > Larry Heard
 Phuture | US | m | Acid Tracks (1987, EP)
 Jamie Principle | US | | The Midnight Hour (1992)
 Ten City | US | m | Foundation (1989)
 Robert Owens | US | | Rhythms in Me (1990)
 Ultra Naté | US | f | Blue Notes in the Basement (1991); Situation: Critical (1998)
-Virgo | US |  | * groupe
+Virgo | US | | * groupe
 
 ## Acid house | acid-house | 1987-1992 | Le gargouillis de la TB-303 et l'été de l'amour britannique.
 808 State | GB | m | Ninety (1989); ex:el (1991); Quadrastate (1989)
-A Guy Called Gerald | GB | | Hot Lemonade (1989); Black Secret Technology (1995) > Goldie, 808 State
+A Guy Called Gerald | GB | | Hot Lemonade (1989); Black Secret Technology (1995) > Goldie
 DJ Pierre | US | | Masterpiece (1990)
 Hardfloor | DE | m | TB Resuscitation (1993)
 Armando | US | | One Track Mind (1988)
@@ -197,7 +197,7 @@ CeCe Peniston | US | f | Finally (1992)
 Robin S. | US | f | Show Me Love (1993)
 Barbara Tucker | US | f | Hypnotized (1999)
 Joe Smooth | US | | Promised Land (1989)
-Inner City | US | fx | Paradise (1989); Fire (1990) > Kevin Saunderson
+Inner City | US | fx | Paradise (1989); Fire (1990)
 India | US | f | Dancing on the Fire (1990)
 Basement Jaxx | GB | m | * groupe
 Hercules and Love Affair | US | fx | * groupe
@@ -248,20 +248,20 @@ Magda | US | f | From the Fallen Page (2010)
 Lusine | US | | Serial Hodgepodge (2004)
 Gas | DE | | Pop (2000); Königsforst (1999); Zauberberg (1997)
 Paul Kalkbrenner | DE | | Berlin Calling (2008, BO); Self (2004)
-Luomo | FI |  | * solo
-Michael Mayer | DE |  | * solo
+Luomo | FI | | * solo > Vladislav Delay
+Michael Mayer | DE | | * solo
 The Field | SE | m | * solo
 @Lindstrøm
 Petre Inspirescu | RO | m | Vin ploile (2015)
 Rhadoo | RO | m | Dor (2012)
 Raresh | RO | m | Locus Solus (2016)
-Farben | DE | | * solo
+Farben | DE | | * solo > Jan Jelinek
 SND | GB | | * groupe
 Burger/Ink | DE | | * groupe
 M:I:5 | DE | | * solo
 
 ## Detroit techno | detroit-techno | 1985-1999 | Le futurisme afro-américain de Belleville : la techno originelle.
-Model 500 | US | m | Deep Space (1995); Sonic Sunset (1994, EP) > Cybotron
+Model 500 | US | m | Deep Space (1995); Sonic Sunset (1994, EP)
 Derrick May | US | | Innovator (1996, compil)
 Kevin Saunderson | US | | Faces & Phases (1996, compil)
 Jeff Mills | US | | Waveform Transmission Vol. 1 (1992); Waveform Transmission Vol. 3 (1994); Metropolis (2000)
@@ -378,10 +378,10 @@ The Black Dog | GB | m | Bytes (1993); Spanners (1995)
 Bola | GB | | Soup (1998)
 Telefon Tel Aviv | US | m | Fahrenheit Fair Enough (2001)
 Mira Calix | ZA | f | One on One (2000); Skimskitta (2003)
-Max Tundra | GB |  | * solo
+Max Tundra | GB | | * solo
 Mouse on Mars | DE | m | * groupe
 Oval | DE | m | * groupe
-Skee Mask | DE |  | * solo
+Skee Mask | DE | | * solo
 Fire-Toolz | US | f | Rainbow Bridge (2020); Eternal Home (2021)
 Clark | GB | | * solo
 Kid606 | US | | * solo
@@ -470,7 +470,7 @@ Small Black | US | m | New Chain (2010)
 Tycho | US | | Dive (2011) > Boards of Canada
 
 ## Vaporwave | vaporwave | 2010-2016 | Samples ralentis de muzak et de pop 80s : la mélancolie du capitalisme numérique.
-Macintosh Plus | US | f | Floral Shoppe (2011)
+Macintosh Plus | US | f | Floral Shoppe (2011) > Vektroid
 Vektroid | US | f | Seconds Before (2014)
 Saint Pepsi | US | | Hit Vibes (2013)
 Blank Banshee | CA | | Blank Banshee 0 (2012); Blank Banshee 1 (2013)

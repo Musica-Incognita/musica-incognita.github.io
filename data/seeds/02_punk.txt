@@ -3,7 +3,7 @@
 # FAMILY Punk
 
 ## Proto-punk | proto-punk | 1967-1976 | Les précurseurs bruts et urbains du punk : Detroit, New York, Boston.
-The Velvet Underground | US | fx | The Velvet Underground & Nico (1967); White Light/White Heat (1968); The Velvet Underground (1969) > Lou Reed, Nico, Sonic Youth
+The Velvet Underground | US | fx | The Velvet Underground & Nico (1967); White Light/White Heat (1968); The Velvet Underground (1969) > Sonic Youth
 The Stooges | US | m | Fun House (1970); Raw Power (1973); The Stooges (1969)
 MC5 | US | m | Kick Out the Jams (1969, live); Back in the USA (1970)
 The Modern Lovers | US | m | The Modern Lovers (1976)
@@ -12,7 +12,7 @@ Television | US | m | Marquee Moon (1977); Adventure (1978)
 Patti Smith | US | f | Horses (1975); Easter (1978); Radio Ethiopia (1976)
 Lou Reed | US | | Transformer (1972); Berlin (1973); New York (1989)
 Nico | DE | f | Chelsea Girl (1967); The Marble Index (1968); Desertshore (1970)
-Iggy Pop | US |  | * solo
+Iggy Pop | US | | * solo
 The Fugs | US | m | * groupe
 
 ## Punk rock | punk-rock | 1976-1980 | Trois accords, deux minutes, colère : la déflagration de 1977.
@@ -25,9 +25,13 @@ X | US | fx | Los Angeles (1980); Wild Gift (1981)
 The Slits | GB | f | Cut (1979); Return of the Giant Slits (1981)
 X-Ray Spex | GB | fx | Germfree Adolescents (1978)
 Wire | GB | m | Pink Flag (1977); Chairs Missing (1978); 154 (1979)
+Joe Strummer | GB | m | Earthquake Weather (1989)
+Joey Ramone | US | m | Don't Worry About Me (2002); Ya Know? (2012)
+Dee Dee Ramone | US | m | Zonked! (1997); Standing in the Spotlight (1989)
+Johnny Thunders | US | m | So Alone (1978); Hurt Me (1983)
 Stiff Little Fingers | GB | m | Inflammable Material (1979)
 Germs | US | fx | * groupe
-Jay Reatard | US |  | * solo
+Jay Reatard | US | | * solo
 Johnny Thunders & the Heartbreakers | US | m | * groupe
 Misfits | US | m | * groupe
 The Jam | GB | m | * groupe
@@ -37,10 +41,6 @@ Turbonegro | NO | m | * groupe
 The Distillers | US | fx | Sing Sing Death House (2002); Coral Fang (2003)
 Mannequin Pussy | US | fx | Patience (2019); I Got Heaven (2024)
 Against Me! | US | fx | Reinventing Axl Rose (2002); New Wave (2007); Transgender Dysphoria Blues (2014)
-Joey Ramone | US | m | Don't Worry About Me (2002); Ya Know? (2012)
-Dee Dee Ramone | US | m | Zonked! (1997); Standing in the Spotlight (1989)
-Johnny Thunders | US | m | So Alone (1978); Hurt Me (1983)
-Joe Strummer | GB | m | Earthquake Weather (1989)
 
 ## Garage punk | garage-punk | 1990-2010 | Le garage des années 60 rejoué plus fort, plus vite et plus sale, en lo-fi assumé.
 @Jay Reatard
@@ -258,6 +258,7 @@ The Libertines | GB | m | Up the Bracket (2002); The Libertines (2004)
 Arctic Monkeys | GB | m | Whatever People Say I Am, That's What I'm Not (2006); AM (2013); Favourite Worst Nightmare (2007)
 Franz Ferdinand | GB | m | Franz Ferdinand (2004); You Could Have It So Much Better (2005)
 Bloc Party | GB | fx | Silent Alarm (2005)
+Julian Casablancas | US | m | Phrazes for the Young (2009)
 The Hives | SE | m | Veni Vidi Vicious (2000); Tyrannosaurus Hives (2004)
 Savages | GB | f | Silence Yourself (2013); Adore Life (2016)
 Art Brut | GB | fx | * groupe
@@ -269,7 +270,6 @@ The Futureheads | GB | m | * groupe
 The Long Blondes | GB | fx | * groupe
 The Walkmen | US | m | * groupe
 These New Puritans | GB | m | * groupe
-Julian Casablancas | US | m | Phrazes for the Young (2009)
 
 ## Post-punk contemporain | contemporary-post-punk | 2015-2025 | La nouvelle vague britannique et irlandaise : spoken word, tension, saxophones.
 IDLES | GB | m | Joy as an Act of Resistance. (2018); Brutalism (2017); Crawler (2021)
@@ -284,7 +284,7 @@ Viagra Boys | SE | m | Street Worms (2018); Cave World (2022)
 Molchat Doma | BY | m | Etazhi (2018); Monument (2020)
 Downtown Boys | US | fx | * groupe
 Iceage | DK | m | * groupe
-King Krule | GB |  | * solo
+King Krule | GB | | * solo
 Parquet Courts | US | m | * groupe
 @Lowly
 The Ex | NL | fx | Pokkeherrie (1985)
@@ -327,6 +327,8 @@ The Cure | GB | m | Disintegration (1989); Pornography (1982); Faith (1981) > Si
 The Sisters of Mercy | GB | fx | First and Last and Always (1985); Floodland (1987)
 Christian Death | US | fx | Only Theatre of Pain (1982)
 Fields of the Nephilim | GB | m | The Nephilim (1988); Elizium (1990)
+Siouxsie | GB | f | Mantaray (2007)
+Brendan Perry | GB | m | Ark (2010); Eye of the Hunter (1999)
 Xmal Deutschland | DE | fx | Fetisch (1983); Tocsin (1984)
 The Mission | GB | m | God's Own Medicine (1986)
 Dead Can Dance | AU | fx | Within the Realm of a Dying Sun (1987); The Serpent's Egg (1988); Into the Labyrinth (1993)
@@ -334,8 +336,6 @@ Dead Can Dance | AU | fx | Within the Realm of a Dying Sun (1987); The Serpent's
 Nick Cave & the Bad Seeds | AU | fx | * groupe
 The Ecstasy of Saint Theresa | CZ | fx | Susurrate (1992)
 The Neon Judgement | BE | m | Mafu Cage (1986)
-Siouxsie | GB | f | Mantaray (2007)
-Brendan Perry | GB | m | Ark (2010); Eye of the Hunter (1999)
 
 ## Coldwave & darkwave | coldwave-darkwave | 1980-1990 | Synthés glacés et boîtes à rythmes, en France, Belgique, Allemagne… et son revival.
 Kas Product | FR | fx | Try Out (1982); By Pass (1983)

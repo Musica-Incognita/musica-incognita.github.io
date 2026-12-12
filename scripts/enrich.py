@@ -62,7 +62,7 @@ def get(url, kind="mb", data=None, tries=5, ctype="application/json"):
                 print(f"\n  HTTP {e.code} ignoré : {url[:120]}", flush=True)
                 return None
             raise
-        except (urllib.error.URLError, TimeoutError, ConnectionError):
+        except (urllib.error.URLError, TimeoutError, ConnectionError, json.JSONDecodeError):  # ou réponse tronquée
             time.sleep(3 * (i + 1))
     _stats["failed"] += 1
     raise NetworkError(url)

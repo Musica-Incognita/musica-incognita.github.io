@@ -120,12 +120,12 @@ Sonny Rollins | US | | Saxophone Colossus (1956); Way Out West (1957); The Bridg
 Hank Mobley | US | | Soul Station (1960); Roll Call (1961)
 Charles Mingus | US | | Mingus Ah Um (1959); The Black Saint and the Sinner Lady (1963); Mingus Mingus Mingus Mingus Mingus (1963)
 Jimmy Smith | US | | Back at the Chicken Shack (1963); The Sermon! (1959)
+Milt Jackson | US | m | Bags & Trane (1961); Plenty, Plenty Soul (1957); Sunflower (1973)
 Grant Green | US | | Idle Moments (1965); Green Street (1961)
+Curtis Fuller | US | m | Blues-ette (1959); The Opener (1957); Bone & Bari (1958)
 Jackie McLean | US | | * solo
 Bubi Chen | ID | | * solo
 Jopie Item & Idris Sardi | ID | | * groupe
-Milt Jackson | US | m | Bags & Trane (1961); Plenty, Plenty Soul (1957); Sunflower (1973)
-Curtis Fuller | US | m | Blues-ette (1959); The Opener (1957); Bone & Bari (1958)
 
 ## Jazz brésilien | brazilian-jazz | 1962-1979 | Samba jazz, fusion et improvisation : le jazz du Brésil, de Moacir Santos à Hermeto Pascoal.
 @Flora Purim
@@ -195,7 +195,7 @@ Irène Schweizer | CH | f | Wilde Señoritas (1977)
 Marilyn Crispell | US | f | Nothing Ever Was, Anyway (1997)
 Matana Roberts | US | nb | Coin Coin Chapter One: Gens de couleur libres (2011)
 Patty Waters | US | f | * solo
-Sonny Sharrock | US |  | * solo
+Sonny Sharrock | US | | * solo
 Charlie Haden | US | | Liberation Music Orchestra (1970); Nocturne (2001); Land of the Sun (2004)
 Ganelin Trio | LT | m | Ancora da Capo (1982)
 
@@ -243,9 +243,11 @@ Jaco Pastorius | US | | Jaco Pastorius (1976)
 The Tony Williams Lifetime | US | m | Emergency! (1969)
 Flora Purim | BR | f | Butterfly Dreams (1973); Stories to Tell (1974)
 Billy Cobham | PA | m | Spectrum (1973)
+Jeff Beck | GB | m | Blow by Blow (1975); Wired (1976); Truth (1968)
+Al Di Meola | US | m | Elegant Gypsy (1977); Land of the Midnight Sun (1976); Casino (1978)
 Roy Ayers | US | | Everybody Loves the Sunshine (1976); Vibrations (1976)
 Azymuth | BR | m | Light as a Feather (1979); Águia não come mosca (1977)
-Chick Corea | US | | Now He Sings, Now He Sobs (1968); The Leprechaun (1976); My Spanish Heart (1976) > Return to Forever
+Chick Corea | US | | Now He Sings, Now He Sobs (1968); The Leprechaun (1976); My Spanish Heart (1976)
 Blood, Sweat & Tears | US | m | Child Is Father to the Man (1968); Blood, Sweat & Tears (1968)
 Larry Carlton | US | | Larry Carlton (1978); Sleepwalk (1982)
 John Scofield | US | | A Go Go (1998); Country for Old Men (2016)
@@ -253,14 +255,12 @@ Randy Brecker | US | | Score (1969); Some Skunk Funk (2005, live)
 Marcus Miller | US | | M² (2001) > Jaco Pastorius
 SMV | US | m | Thunder (2008) [groupe] > Marcus Miller, Return to Forever
 John McLaughlin | GB | | * solo
+Jean-Luc Ponty | FR | m | Enigmatic Ocean (1977); King Kong: Jean-Luc Ponty Plays the Music of Frank Zappa (1970); Imaginary Voyage (1976)
+Mike Stern | US | m | Upside Downside (1986); Play (1999); Who Let the Cats Out? (2006)
 Steps Ahead | US | | * groupe
 Karimata | ID | | * groupe
 Simak Dialog | ID | | * groupe
 Java Jazz | ID | | * groupe
-Jeff Beck | GB | m | Blow by Blow (1975); Wired (1976); Truth (1968)
-Mike Stern | US | m | Upside Downside (1986); Play (1999); Who Let the Cats Out? (2006)
-Jean-Luc Ponty | FR | m | Enigmatic Ocean (1977); King Kong: Jean-Luc Ponty Plays the Music of Frank Zappa (1970); Imaginary Voyage (1976)
-Al Di Meola | US | m | Elegant Gypsy (1977); Land of the Midnight Sun (1976); Casino (1978)
 
 ## Jazz européen & ECM | european-jazz-ecm | 1970-2025 | Lyrisme nordique, espace et réverbération : le son ECM et ses cousins.
 Keith Jarrett | US | | The Köln Concert (1975, live); My Song (1978); Belonging (1974)
@@ -319,7 +319,7 @@ Spyro Gyra | US | m | Morning Dance (1979)
 Grover Washington Jr. | US | | Winelight (1980)
 David Sanborn | US | | Hideaway (1980)
 Kenny G | US | | Duotones (1986)
-Fourplay | US | m | Fourplay (1991) > Bob James
+Fourplay | US | m | Fourplay (1991)
 George Benson | US | | Breezin' (1976)
 
 ## Dark jazz | dark-jazz | 2000-2008 | Jazz au ralenti, contrebasse, saxophone et nappes sombres : la bande-son d'un film noir imaginaire.

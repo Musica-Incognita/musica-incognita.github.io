@@ -1,8 +1,8 @@
 {
 "site": {
 "subgenres": 494,
-"artists": 6284,
-"albums": 9563,
+"artists": 6282,
+"albums": 9562,
 "countries": 184
 },
 "families": {
@@ -382,7 +382,7 @@
 "indie-folk",
 "chamber-folk"
 ],
-"artists": 320
+"artists": 319
 },
 "pop": {
 "subs": [
@@ -540,7 +540,7 @@
 "vietnamese-song-tan-nhac",
 "hawaii-indigenous-oceania"
 ],
-"artists": 339
+"artists": 338
 },
 "modern-classical-experimental": {
 "subs": [
