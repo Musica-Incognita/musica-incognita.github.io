@@ -108,6 +108,8 @@ class ArtistesProches(unittest.TestCase):
         # musicien de tournée écarté à la main : ni lien avec le groupe, ni avec ses membres
         self.assertEqual(build.band_links(arts, {"beatles": people}, {"beatles": {"not_members": ["paul"]}}),
                          {("beatles", "john"): "g"})
+        # membre ajouté à la main (deux fiches sur MusicBrainz), même si le groupe n'a pas de membre connu
+        self.assertEqual(build.band_links(arts, {}, {"beatles": {"members": ["paul", "inconnu"]}}), {("beatles", "paul"): "g"})
         # parenté : d'après Wikidata, plus « family », moins « not_family » ; un parent sans fiche est ignoré
         self.assertEqual(build.family_links(arts, [["john", "paul", "sibling"], ["john", "julian", "parent"]],
                                             {"beatles": {"family": ["john"]}}), {("beatles", "john"): "p", ("john", "paul"): "p"})

@@ -249,6 +249,7 @@
   "note": "article du meneur et article du groupe"
  },
  "burger-ink": {
+  "members": ["m-i-5"],
   "q": "Q55606164",
   "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
  },
@@ -899,6 +900,7 @@
   "note": "John 5 (2008) : passage court, aucun album enregistré comme membre du groupe"
  },
  "nine-inch-nails": {
+  "members": ["trent-reznor-atticus-ross"],
   "not_members": ["adrian-belew"],
   "note": "Adrian Belew (2013) : passage court, aucun album enregistré comme membre du groupe"
  },
@@ -1019,5 +1021,125 @@
  "abbey-lincoln": {
   "not_family": ["clifford-brown-max-roach"],
   "note": "mariée à Max Roach, qui a sa fiche : pas de lien avec le quintette"
+ },
+ "808-state": {
+  "members": ["a-guy-called-gerald"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "auktyon": {
+  "members": ["leonid-fyodorov"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "bel-canto": {
+  "members": ["biosphere"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "broken-social-scene": {
+  "members": ["feist"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "bts": {
+  "members": ["agust-d"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "cybotron": {
+  "members": ["model-500"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "drexciya": {
+  "members": ["the-other-people-place"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "eka-sapta": {
+  "members": ["jopie-item-idris-sardi"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "fischmob": {
+  "members": ["dj-koze"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "fleet-foxes": {
+  "members": ["father-john-misty"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "flipper-s-guitar": {
+  "members": ["cornelius"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "ford-lopatin": {
+  "members": ["chuck-person", "oneohtrix-point-never"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "funkadelic": {
+  "members": ["bootsy-s-rubber-band"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "parliament": {
+  "members": ["bootsy-s-rubber-band"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "the-j-b-s": {
+  "members": ["bootsy-s-rubber-band"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "god-bless": {
+  "members": ["yockie-soerjoprajogo"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "kantata-takwa": {
+  "members": ["yockie-soerjoprajogo"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "jefferson-airplane": {
+  "members": ["skip-spence"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "kmd": {
+  "members": ["mf-doom"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "motorpsycho": {
+  "members": ["deathprod"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "supersilent": {
+  "members": ["deathprod"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "pixies": {
+  "members": ["frank-black"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "shpongle": {
+  "members": ["hallucinogen"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "urban-tribe": {
+  "members": ["dj-stingray", "moodymann"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "mercyful-fate": {
+  "members": ["king-diamond"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "opera-ix": {
+  "members": ["cadaveria"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "theatre-of-tragedy": {
+  "members": ["liv-kristine"],
+  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "inxs": {
+  "not_members": ["terence-trent-d-arby"],
+  "note": "Terence Trent D'Arby (1999) : chanteur d'un concert, aucun album enregistré avec le groupe"
+ },
+ "ozric-tentacles": {
+  "not_members": ["steve-hillage"],
+  "note": "Steve Hillage (2004) : invité"
+ },
+ "mott-the-hoople": {
+  "not_members": ["mick-ronson"],
+  "note": "Mick Ronson (1974) : passage court, aucun album studio enregistré comme membre du groupe"
  }
 }

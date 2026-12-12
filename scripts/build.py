@@ -1008,13 +1008,15 @@ def distance(a, b):
 def band_links(artists, members, overrides={}):
     """Artistes liés par un groupe : {paire triée: code}, « g » pour un groupe et un de ses membres qui a sa fiche, « m » pour
     deux membres d'un même groupe (members : data/cache/members.json, rapproché par identifiant MusicBrainz).
-    « not_members » dans overrides.json : fiches à ne pas compter (musicien d'une tournée, sans album avec le groupe)."""
+    Dans overrides.json, « not_members » : fiches à ne pas compter (musicien d'une tournée, sans album avec le groupe) ;
+    « members » : fiches à ajouter (membre connu de MusicBrainz sous un autre nom : MF DOOM, « Zev Love X » dans KMD)."""
     bymbid = {a["mbid"]: a["id"] for a in artists.values() if a.get("mbid")}
     pairs = {}
-    for g, people in members.items():
+    for g in dict.fromkeys([*members, *(g for g, o in overrides.items() if "members" in o)]):
         if g not in artists: continue
-        ids = [i for i in dict.fromkeys(bymbid[p["mbid"]] for p in people if p["mbid"] in bymbid)
-               if i != g and i not in overrides.get(g, {}).get("not_members", [])]
+        o = overrides.get(g, {})
+        ids = [i for i in dict.fromkeys([*(bymbid.get(p["mbid"]) for p in members.get(g, [])), *o.get("members", [])])
+               if i in artists and i != g and i not in o.get("not_members", [])]
         for i, x in enumerate(ids):
             pairs[tuple(sorted((g, x)))] = "g"
             for y in ids[i + 1:]:
