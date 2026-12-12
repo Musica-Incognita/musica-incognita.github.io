@@ -1007,5 +1007,17 @@
  "boldy-james": {
   "not_family": ["snoop-dogg"],
   "note": "parenté avec Snoop Dogg affirmée par lui seul"
+ },
+ "jane-birkin": {
+  "not_family": ["serge-gainsbourg"],
+  "note": "compagne de Serge Gainsbourg, jamais mariée avec lui (Wikidata la dit conjointe)"
+ },
+ "jennifer-lopez": {
+  "not_family": ["puff-daddy-the-family"],
+  "note": "relation avec Sean Combs (1999-2001), sans mariage"
+ },
+ "abbey-lincoln": {
+  "not_family": ["clifford-brown-max-roach"],
+  "note": "mariée à Max Roach, qui a sa fiche : pas de lien avec le quintette"
  }
 }

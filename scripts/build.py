@@ -1023,16 +1023,19 @@ def band_links(artists, members, overrides={}):
 
 
 def family_links(artists, family, overrides={}):
-    """Paires d'artistes parents (family : data/cache/family.json, d'après Wikidata). Dans overrides.json, « family » ajoute
-    des parents à un artiste, « not_family » en retire (lien lointain ou non établi)."""
-    pairs = {tuple(sorted(p[:2])) for p in family}
+    """Artistes d'une même famille : {paire triée: code}, « p » pour des parents, « c » pour un couple marié (family :
+    data/cache/family.json, d'après Wikidata). Dans overrides.json, « family » ajoute des parents à un artiste,
+    « not_family » retire un parent ou un conjoint (lien lointain, non établi ou faux)."""
     both = lambda field: {tuple(sorted((a, b))) for a, o in overrides.items() for b in o.get(field, [])}
-    return sorted(p for p in (pairs | both("family")) - both("not_family") if p[0] in artists and p[1] in artists)
+    pairs = {tuple(sorted(p[:2])): "c" if p[2] == "spouse" else "p" for p in family}
+    pairs.update(dict.fromkeys(both("family"), "p"))
+    out = both("not_family")
+    return {p: why for p, why in sorted(pairs.items()) if p not in out and p[0] in artists and p[1] in artists}
 
 
 def pick_related(a, ranked, artists, band=0):
     """Artistes proches gardés, parmi tous ses voisins rangés du plus proche au moins proche : les RELATED premiers (ou
-    les « band » premiers, son groupe, les membres de celui-ci et ses parents, et RELATED_SCENE autres), puis de quoi avoir RELATED_SCENE artistes de
+    les « band » premiers, son groupe, les membres de celui-ci, ses parents et conjoints, et RELATED_SCENE autres), puis de quoi avoir RELATED_SCENE artistes de
     chacun de ses sous-genres (Ulver : black metal, mais aussi trip-hop)."""
     kept = ranked[:max(RELATED, band + RELATED_SCENE if band else 0)]
     for s in a["subs"]:
@@ -1097,8 +1100,8 @@ def main():
             link(a["id"], b, 5, "e")
     for (x, y), why in band_links(artists, load_json(CACHE / "members.json", {}), ov).items():
         link(x, y, 0, why)
-    for x, y in family_links(artists, load_json(CACHE / "family.json", []), ov):
-        link(x, y, 0, "p")
+    for (x, y), why in family_links(artists, load_json(CACHE / "family.json", []), ov).items():
+        link(x, y, 0, why)
     for s in subgenres:
         ids = s["artists"]
         for i, x in enumerate(ids):
@@ -1111,10 +1114,10 @@ def main():
     for a in artists.values():
         nb = edges[a["id"]]
         why = reasons[a["id"]]
-        # son groupe (ou ses membres, pour un groupe), les autres membres de son groupe, ses parents, puis liens éditoriaux et scène :
+        # son groupe (ou ses membres, pour un groupe), les autres membres de son groupe, ses parents, ses conjoints, puis liens éditoriaux et scène :
         # sous-genres communs, époque et pays, ordre des seeds
-        ranked = sorted(nb, key=lambda b: ("g" not in why[b], "m" not in why[b], "p" not in why[b], -nb[b], distance(a, artists[b]), order(b)))
-        a["sim"] = [[b, "".join(sorted(why[b]))] for b in pick_related(a, ranked, artists, sum(bool(w & {"g", "m", "p"}) for w in why.values()))]
+        ranked = sorted(nb, key=lambda b: ("g" not in why[b], "m" not in why[b], "p" not in why[b], "c" not in why[b], -nb[b], distance(a, artists[b]), order(b)))
+        a["sim"] = [[b, "".join(sorted(why[b]))] for b in pick_related(a, ranked, artists, sum(bool(w & {"g", "m", "p", "c"}) for w in why.values()))]
 
     # --- Sortie -------------------------------------------------------------------
     out_artists = []

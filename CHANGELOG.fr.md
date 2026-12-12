@@ -16,7 +16,7 @@ Version de rupture : les anciennes adresses ne sont plus redirigées.
 - Anciens liens (`#/…`, alias, `?fem=1`) : plus de redirection.
 - API version 4 : identifiants de classements en anglais, vocabulaire aligné sur le site (`ranking.json`, `source`,
   `rank`), composition en codes des seeds (champ `comp`) ; liens entre un groupe et ses membres (`band-member`,
-  `same-band`) et entre parents (`family`).
+  `same-band`), entre parents (`family`) et entre époux (`spouse`).
 
 **Données**
 - Wikidata complète les fiches : articles Wikipédia trouvés aussi par titre, composition déduite du sexe ou genre
@@ -59,7 +59,8 @@ Version de rupture : les anciennes adresses ne sont plus redirigées.
   repliée sur 3 lignes.
 - D'abord le groupe d'un artiste solo, puis les autres membres en solo (David Gilmour : Pink Floyd, puis Roger Waters,
   Syd Barrett…) ; pour un groupe, ses membres en solo.
-- Puis ses parents, même d'un autre style (John Lennon et Sean Lennon, Ravi Shankar et Norah Jones…).
+- Puis ses parents et conjoints, même d'un autre style (John Lennon et Sean Lennon, Ravi Shankar et Norah Jones, Alice
+  et John Coltrane…).
 - Ensuite, à parenté égale, les artistes de la même époque et du même pays, au lieu des mêmes noms partout
   (plus de 1 600 artistes n'étaient jamais proposés).
 - Au moins 3 par sous-genre de l'artiste, ceux du sous-genre d'où l'on vient en tête.

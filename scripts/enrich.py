@@ -718,13 +718,14 @@ def wiki_by_title(artists, mb, by_mbid, langs):
     print(f"\n[wiki] {len(out)} artistes reliés par le titre de leur article")
 
 
-FAMILY_SPARQL = """SELECT ?a ?p ?b WHERE { VALUES ?a { %s } VALUES ?p { wdt:P22 wdt:P25 wdt:P40 wdt:P3373 wdt:P1038 } ?a ?p ?b }"""
-FAMILY_KINDS = {"P22": "parent", "P25": "parent", "P40": "child", "P3373": "sibling", "P1038": "relative"}
+FAMILY_SPARQL = """SELECT ?a ?p ?b WHERE { VALUES ?a { %s } VALUES ?p { wdt:P22 wdt:P25 wdt:P40 wdt:P3373 wdt:P1038 wdt:P26 } ?a ?p ?b }"""
+FAMILY_KINDS = {"P22": "parent", "P25": "parent", "P40": "child", "P3373": "sibling", "P1038": "relative", "P26": "spouse"}
+FAMILY_ORDER = ["parent", "sibling", "relative", "spouse"]  # un seul lien par paire : le premier
 
 
 def family_pairs(rows, ids):
     """Lignes Wikidata (élément, propriété, élément) -> [[artiste, artiste, lien]], triées, une par paire : « parent » (le
-    premier est le parent du second), « sibling » ou « relative ». ids : {élément: identifiants des artistes}."""
+    premier est le parent du second), « sibling », « relative » ou « spouse ». ids : {élément: identifiants des artistes}."""
     out = {}
     for a, p, b in rows:
         for x in ids.get(a, ()):
@@ -733,14 +734,14 @@ def family_pairs(rows, ids):
                 kind = FAMILY_KINDS[p]
                 pair, kind = ((y, x), kind) if kind == "parent" else ((x, y), "parent") if kind == "child" else (tuple(sorted((x, y))), kind)
                 key = tuple(sorted(pair))
-                if key not in out or ["parent", "sibling", "relative"].index(kind) < ["parent", "sibling", "relative"].index(out[key][2]):
+                if key not in out or FAMILY_ORDER.index(kind) < FAMILY_ORDER.index(out[key][2]):
                     out[key] = [*pair, kind]
     return sorted(out.values())
 
 
 def stage_family(artists):
-    """Liens de parenté entre deux artistes de la base (Wikidata : père, mère, enfant, frères et sœurs, autre parent ; ni
-    conjoints, ni compagnons). Une panne laisse l'ancien fichier intact."""
+    """Liens de parenté entre deux artistes de la base (Wikidata : père, mère, enfant, frères et sœurs, autre parent,
+    conjoint ou ancien conjoint ; pas les compagnons). Une panne laisse l'ancien fichier intact."""
     cache = ROOT / "data" / "cache"
     mb, items, names = (json.loads((cache / f).read_text(encoding="utf-8")) for f in ("musicbrainz.json", "wikidata.json", "wikidata-names.json"))
     ids = {}
