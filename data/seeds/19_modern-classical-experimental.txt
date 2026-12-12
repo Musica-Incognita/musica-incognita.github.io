@@ -74,7 +74,7 @@ Zbigniew Preisner | PL | m | La Double Vie de Véronique (1991)
 Bing & Ruth | US | | * groupe
 
 ## Drone & ambient expérimental | drone-experimental-ambient | 1990-2025 | Sons tenus, saturation et immersion : de Sunn O))) aux orgues de Kali Malone.
-@Grouper
+@Grouper : A I A : Alien Observer
 @Éliane Radigue
 @Stars of the Lid
 @William Basinski
@@ -164,11 +164,11 @@ Esquivel | MX | | Other Worlds Other Sounds (1958)
 Perrey and Kingsley | US | m | The In Sound from Way Out! (1966)
 
 ## Musique de film | film-music | 1958-2025 | Les compositeurs dont les bandes originales sont devenues des albums à part entière.
-@Goblin
+@Goblin : Suspiria
 @Wendy Carlos
 @Vangelis
 Ryuichi Sakamoto | JP |
-@Joe Hisaishi
+@Joe Hisaishi : Spirited Away
 @Hildur Guðnadóttir
 Ennio Morricone | IT | | Il buono, il brutto, il cattivo (1966, BO); C'era una volta il West (1968, BO); The Mission (1986, BO)
 John Williams | US | | Star Wars (1977, BO); Jaws (1975, BO); E.T. the Extra-Terrestrial (1982, BO)

@@ -33,7 +33,7 @@ Jonathan Larson | US | | Rent (1996, BO)
 Lin-Manuel Miranda | US | | Hamilton (2015, BO)
 
 ## Girl groups & pop 60s | girl-groups | 1960-1967 | Wall of sound, Brill Building et premiers groupes vocaux féminins.
-@Dusty Springfield
+@Dusty Springfield : A Girl Called Dusty
 @The Supremes
 The Ronettes | US | f | Presenting the Fabulous Ronettes Featuring Veronica (1964)
 The Shangri-Las | US | f | Leader of the Pack (1965)
@@ -107,7 +107,7 @@ The Corrs | IE | fx | Forgiven, Not Forgotten (1995); In Blue (2000)
 
 ## Pop 80s | 80s-pop | 1980-1990 | Les superstars de l'ère MTV.
 @Prince
-@Janet Jackson
+@Janet Jackson : Control
 Michael Jackson | US | | Thriller (1982); Off the Wall (1979); Bad (1987)
 Madonna | US | f | Like a Prayer (1989); True Blue (1986); Ray of Light (1998)
 Whitney Houston | US | f | Whitney Houston (1985); Whitney (1987); The Bodyguard (1992, BO)
@@ -164,8 +164,8 @@ Danny Wilson | GB | m | Meet Danny Wilson (1987)
 ## Art pop | art-pop | 1972-2025 | Pop ambitieuse et expérimentale, de Bowie à Björk : la pop comme œuvre d'art.
 @Scott Walker
 @David Bowie : Low
-@Roxy Music
-@Fiona Apple
+@Roxy Music : Avalon
+@Fiona Apple : Fetch the Bolt Cutters
 Talk Talk | GB |
 Ryuichi Sakamoto | JP |
 @Björk
@@ -191,8 +191,8 @@ The Good, the Bad & the Queen | GB | m | The Good, the Bad & the Queen (2007) [g
 FFS | GB | m | FFS (2015) [groupe] > Franz Ferdinand, Sparks
 
 ## New age & musiques celtiques | new-age-celtic-music | 1973-2000 | Nappes, harpes, chœurs éthérés : Enya, Mike Oldfield et le grand public planant.
-@Dead Can Dance
-@Vangelis
+@Dead Can Dance : Into the Labyrinth
+@Vangelis : Heaven and Hell
 Enya | IE | f | Watermark (1988); Shepherd Moons (1991); The Memory of Trees (1995)
 Mike Oldfield | GB | | Tubular Bells (1973); Ommadawn (1975); Hergest Ridge (1974)
 Clannad | IE | fx | Magical Ring (1983); Macalla (1985)
@@ -329,7 +329,7 @@ Shamir | US | nb | Ratchet (2015); Heterosexuality (2022)
 @Chvrches
 @Hot Chip
 @Junior Boys
-@Ladytron
+@Ladytron : Light & Magic
 Lali Puna | DE | fx | Scary World Theory (2001)
 Passion Pit | US | m | Manners (2009)
 @Oh Land
@@ -361,8 +361,8 @@ girl in red | NO | f | If I Could Make It Go Quiet (2021)
 
 ## Pop 2000-2025 | pop-2000-2025 | 2000-2025 | La pop mainstream contemporaine et ses grandes autrices.
 @Charli XCX
-@Beyoncé
-@Taylor Swift
+@Beyoncé : Renaissance
+@Taylor Swift : 1989
 Rihanna | BB | f | Anti (2016); Good Girl Gone Bad (2007); Loud (2010)
 Lady Gaga | US | f | The Fame Monster (2009, EP); Born This Way (2011); Chromatica (2020)
 Lorde | NZ | f | Melodrama (2017); Pure Heroine (2013); Virgin (2025)
@@ -430,7 +430,7 @@ Black Dresses | CA | f | Wasteisolation (2018); Peaceful as Hell (2020)
 
 ## Pop latine | latin-pop | 1975-2025 | Les superstars de la pop hispanophone, des ballades aux tubes planétaires.
 @Natalia Lafourcade
-@Julieta Venegas
+@Julieta Venegas : Sí
 Shakira | CO | f | Dónde Están los Ladrones? (1998); Laundry Service (2001); Pies Descalzos (1995)
 Selena | US | f | Amor Prohibido (1994); Entre a Mi Mundo (1992)
 Gloria Estefan | US | f | Mi Tierra (1993); Cuts Both Ways (1989)
@@ -491,7 +491,7 @@ Boøwy | JP | m | Just a Hero (1986)
 Char | JP | m | Psyche (1988)
 
 ## City pop | city-pop | 1977-1988 | La pop urbaine et luxueuse du Japon de la bulle : AOR, funk et soirées à Tokyo.
-@Haruomi Hosono
+@Haruomi Hosono : Paraiso
 Tatsuro Yamashita | JP | | For You (1982); Ride on Time (1980); Spacy (1977)
 Mariya Takeuchi | JP | f | Variety (1984); Miss M (1980)
 Taeko Ohnuki | JP | f | Sunshower (1977); Mignonne (1978)

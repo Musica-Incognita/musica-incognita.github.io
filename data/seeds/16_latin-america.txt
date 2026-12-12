@@ -23,7 +23,7 @@ Los Ángeles Negros | CL | m | Y volveré (1970)
 Lucho Gatica | CL | m | 50 canciones inmortales (2002, compil)
 
 ## Ranchera & musique régionale mexicaine | ranchera-regional-mexican | 1940-2025 | Mariachi, ranchera, norteño et corridos : la chanson populaire mexicaine, des charros aux corridos tumbados.
-@Juan Gabriel
+@Juan Gabriel : Juan Gabriel en el Palacio de Bellas Artes
 Vicente Fernández | MX | | Mano a Mano – Tangos a la Manera de Vicente Fernández (2014); Un Azteca en el Azteca, Vol. 1 (2016); A Mis 80's (2020)
 Carín León | MX | | Boca Chueca, Vol. 1 (2024)
 José Alfredo Jiménez | MX | | El rey (1971, single)
@@ -91,7 +91,7 @@ Spanish Harlem Orchestra | US | | Viva La Tradición (2010); Anniversary (2018)
 Africando | SN | | Trovador (1993) [groupe] > Orchestra Baobab, Fania All Stars
 
 ## Bachata & merengue | bachata-merengue | 1989-2011 | Les musiques de la République dominicaine : guitare requinto et romances de la bachata, accordéon et tambora du merengue.
-@Juan Luis Guerra
+@Juan Luis Guerra : Bachata Rosa
 Elvis Crespo | US | m | Suavemente (1998)
 Aventura | US | m | We Broke the Rules (2002); God's Project (2005)
 Prince Royce | US | | Prince Royce (2010)
@@ -286,7 +286,7 @@ Luedji Luna | BR | f | Bom Mesmo É Estar Debaixo d'Água (2020)
 Tribalistas | BR | | * groupe
 
 ## Rock latino (rock en español) | latin-rock-rock-en-espanol | 1970-2010 | Le rock argentin, mexicain et espagnol.
-@Mano Negra
+@Mano Negra : King of Bongo
 Soda Stereo | AR | m | Canción animal (1990); Signos (1986); Nada personal (1985)
 Charly García | AR | | Clics modernos (1983); Yendo de la cama al living (1982); Piano bar (1984)
 Luis Alberto Spinetta | AR | | Artaud (1973); Kamikaze (1982)

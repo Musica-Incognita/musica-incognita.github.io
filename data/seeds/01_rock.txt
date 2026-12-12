@@ -15,7 +15,7 @@ Link Wray | US |  | * solo
 Roy Orbison | US |  | * solo
 
 ## Surf rock | surf-rock | 1960-1966 | Guitares Fender noyées de réverbération, tremolo et batterie galopante : l'instrumental californien et ses héritiers.
-@The Beach Boys
+@The Beach Boys : Surfer Girl
 The Ventures | US | m | Walk, Don't Run (1960)
 Dick Dale & His Del-Tones | US | m | Surfers' Choice (1962)
 The Surfaris | US | m | Wipe Out (1963)
@@ -119,8 +119,8 @@ Halestorm | US | fx | * groupe
 Living Colour | US | m | * groupe
 Scorpions | DE | m | * groupe
 The Darkness | GB | m | * groupe
-@Joe Satriani
-@Steve Vai
+@Joe Satriani : The Extremist
+@Steve Vai : Sex & Religion
 @Golden Earring
 Vandenberg | NL | m | Vandenberg (1982)
 D-A-D | DK | m | No Fuel Left for the Pilgrims (1989)
@@ -149,10 +149,10 @@ Suzi Quatro | US | f | Suzi Quatro (1973); Quatro (1974)
 Sparks | US | m | Kimono My House (1974); No. 1 in Heaven (1979); Propaganda (1974)
 
 ## Art rock | art-rock | 1969-1981 | Le rock qui se rêve en art : concepts, théâtre, arrangements ambitieux, entre glam, prog et avant-garde.
-@Scott Walker
-@Roxy Music
+@Scott Walker : Tilt
+@Roxy Music : Roxy Music
 @Sparks
-@Peter Gabriel
+@Peter Gabriel : Peter Gabriel (III)
 10cc | GB | m | Sheet Music (1974)
 Be-Bop Deluxe | GB | m | Sunburst Finish (1976)
 Japan | GB | m | Tin Drum (1981)
@@ -190,7 +190,7 @@ Nick Lowe | GB | | Jesus of Cool (1978)
 Dave Edmunds | GB | | Repeat When Necessary (1979)
 
 ## Funk rock | funk-rock | 1969-1991 | Guitares rock sur grooves funk : basse slappée, cuivres et énergie.
-@Sly & the Family Stone
+@Sly & the Family Stone : Stand!
 @Red Hot Chili Peppers
 @Faith No More
 @Living Colour
@@ -315,7 +315,7 @@ Sheer Mag | US | fx | * groupe
 The Exploding Hearts | US | m | * groupe
 
 ## New wave | new-wave | 1977-1985 | La pop post-punk : synthés, guitares nerveuses, ironie et coupes de cheveux.
-@Talking Heads
+@Talking Heads : More Songs About Buildings and Food
 @The B-52's
 Blondie | US | fx | Parallel Lines (1978); Eat to the Beat (1979); Blondie (1976)
 Devo | US | m | Q: Are We Not Men? A: We Are Devo! (1978); Freedom of Choice (1980)
@@ -358,8 +358,8 @@ Asia | GB | m | Asia (1982) [groupe] > Yes, King Crimson, Emerson, Lake & Palmer
 Bad English | US | m | Bad English (1989) [groupe] > Journey
 
 ## Piano rock | piano-rock | 1973-2004 | Le piano en tête du groupe : ballades, refrains et lyrisme.
-@Elton John
-@Billy Joel
+@Elton John : Honky Château
+@Billy Joel : Piano Man
 Supertramp | GB | m | Crime of the Century (1974); Breakfast in America (1979)
 Ben Folds Five | US | m | Whatever and Ever Amen (1997)
 Keane | GB | m | Hopes and Fears (2004)
@@ -513,9 +513,9 @@ Audioslave | US | m | Audioslave (2002); Out of Exile (2005) [groupe] > Soundgar
 Army of Anyone | US | m | Army of Anyone (2006) [groupe] > Filter, Stone Temple Pilots, Korn
 
 ## Rock industriel | industrial-rock | 1992-1996 | Guitares, samples et machines : le rock passé au filtre de la musique industrielle.
-@Nine Inch Nails
+@Nine Inch Nails : Pretty Hate Machine
 @Ministry
-@Marilyn Manson
+@Marilyn Manson : Mechanical Animals
 @KMFDM
 Filter | US | m | Short Bus (1995)
 Stabbing Westward | US | m | Wither Blister Burn & Peel (1996)

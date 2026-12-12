@@ -44,8 +44,8 @@ Tchavolo Schmitt | FR | | Alors ? Voilà ! (2000)
 Hot Club de France | FR | m | Quintette du Hot Club de France (1936, compil)
 
 ## Jazz vocal | vocal-jazz | 1935-1975 | Les grandes voix du jazz et du Great American Songbook.
-@Nina Simone
-@Dinah Washington
+@Nina Simone : Pastel Blues
+@Dinah Washington : Dinah Jams
 Billie Holiday | US | f | Lady in Satin (1958); Lady Sings the Blues (1956); Songs for Distingué Lovers (1957)
 Ella Fitzgerald | US | f | Ella Fitzgerald Sings the Cole Porter Song Book (1956); Ella in Berlin: Mack the Knife (1960, live); Ella and Louis (1956)
 Sarah Vaughan | US | f | Sarah Vaughan (1955); Sarah Vaughan with Clifford Brown (1955)
@@ -59,7 +59,7 @@ Peggy Lee | US | f | Black Coffee (1953); Pass Me By (1965)
 Julie London | US | f | Julie Is Her Name (1955)
 Anita O'Day | US | f | Anita O'Day Sings the Winners (1958); This Is Anita (1956)
 Norah Jones | US | f | * solo
-@Tony Bennett
+@Tony Bennett : Perfectly Frank
 @Laufey
 Dianne Reeves | US | f | The Calling (2001); A Little Moonlight (2003); Beautiful Life (2014)
 Al Jarreau | US | | Look to the Rainbow (1977); All Fly Home (1978); Breakin' Away (1981)

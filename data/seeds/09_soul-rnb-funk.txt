@@ -285,7 +285,7 @@ Be Steadwell | US | f | Queer Love Songs (2018)
 Brandy | US |
 @Usher
 @Alicia Keys
-@Beyoncé
+@Beyoncé : 4
 Kelis | US | f | Kaleidoscope (1999); Tasty (2003)
 Janelle Monáe | US | nb | The ArchAndroid (2010); Dirty Computer (2018); The Electric Lady (2013)
 Ciara | US | f | Goodies (2004)
@@ -307,7 +307,7 @@ Fantasia | US | f | Side Effects of You (2013)
 
 ## R&B alternatif | alternative-rnb | 2011-2025 | R&B introspectif et atmosphérique : production électronique, vulnérabilité.
 @Sampha
-@FKA twigs
+@FKA twigs : Magdalene
 Frank Ocean | US | | Blonde (2016); Channel Orange (2012); Nostalgia, Ultra (2011)
 SZA | US | f | Ctrl (2017); SOS (2022)
 The Weeknd | CA | | House of Balloons (2011); After Hours (2020); Starboy (2016)

@@ -14,7 +14,7 @@ Software | DE | m | Digital-Dance (1988)
 Emeralds | US | m | * groupe
 
 ## Ambient | ambient | 1975-2010 | Musique d'ameublement et de paysages : à écouter attentivement ou à oublier.
-@Grouper
+@Grouper : A I A : Alien Observer
 @Suzanne Ciani
 Brian Eno | GB | | Ambient 1: Music for Airports (1978); Apollo: Atmospheres and Soundtracks (1983); Another Green World (1975)
 Harold Budd | US | | The Pavilion of Dreams (1978); The Plateaux of Mirror (1980)
@@ -339,7 +339,7 @@ Headhunterz | NL | | Studio Phantasm (2008)
 Darren Styles | GB | | Skydivin' (2008)
 
 ## Eurobeat & hit factory | eurobeat-the-hit-factory | 1985-1988 | Pop dansante calibrée, synthés et basses sautillantes : la machine à tubes Stock Aitken Waterman et ses voisins.
-@Kylie Minogue
+@Kylie Minogue : Kylie
 Dead or Alive | GB | m | Youthquake (1985)
 Rick Astley | GB | | Whenever You Need Somebody (1987)
 Mel & Kim | GB | f | F.L.M. (1987)
@@ -516,7 +516,7 @@ Zedd | DE | | Clarity (2012)
 Kid Sister | US | f | * solo
 
 ## Deconstructed club | deconstructed-club | 2014-2022 | Club music fragmentée et expérimentale : textures métalliques, rythmes brisés.
-@Arca
+@Arca : Xen
 Lotic | US | f | Power (2018); Water (2021)
 Rabit | US | | Communion (2015)
 Elysia Crampton | US | f | Demon City (2016)
