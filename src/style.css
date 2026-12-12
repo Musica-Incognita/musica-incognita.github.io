@@ -120,7 +120,7 @@ a:hover{text-decoration:underline;text-underline-offset:var(--underline-offset)}
 h2[tabindex="-1"]:focus{outline:none}
 input[type=checkbox]{accent-color:var(--link);width:var(--c-check,var(--check));height:var(--c-check,var(--check));margin:0;flex:none}
 /* ---------- texte ---------- */
-h2{font:var(--fw-black) var(--t-2xl)/var(--lh-tight) var(--disp);letter-spacing:var(--tr-display);margin:0 0 var(--s-2)}
+h2{font:var(--fw-black) var(--t-2xl)/var(--lh-tight) var(--disp);letter-spacing:var(--tr-display);margin:0 0 var(--s-2);overflow-wrap:break-word}  /* nom d'un seul mot plus long que l'écran (SeeYouSpaceCowboy) */
 h3{font:var(--fw-bold) var(--t-lg)/var(--lh-snug) var(--disp);letter-spacing:var(--tr-title);margin:var(--s-7) 0 var(--s-3)}
 h3 small{font:var(--fw-regular) var(--t-ui) var(--txt);letter-spacing:0;color:var(--mut)}
 p.lead{margin:var(--s-3) 0;font-size:var(--t-lead);max-width:var(--text-w)}
@@ -292,7 +292,7 @@ button.pill{font-family:inherit;cursor:pointer}
 @supports not (anchor-name:--ls){.lsmenu{inset:0;margin:auto}}  /* sans ancrage : au centre de l'écran */
 .setrow select{justify-self:end;width:auto}
 ul.inl{display:flex;flex-wrap:wrap;gap:var(--s-2);margin:var(--s-1) 0 var(--s-3);padding:0;list-style:none}
-ul.inl li{background:var(--box);color:var(--fg)}
+ul.inl li{max-width:100%;overflow:hidden;background:var(--box);color:var(--fg);text-overflow:ellipsis}  /* plus long que l'écran : coupé par « … », jamais de défilement latéral */
 ul.inl small{color:var(--mut)}
 .pg-main :is(ul.inl,ol.al):has(+ .all){margin-bottom:0}  /* « Afficher plus » près de la liste qu'il déplie */
 ul.inl li[hidden]{display:none}  /* repliée (« Afficher plus ») : display des pastilles l'emporterait sur [hidden] */

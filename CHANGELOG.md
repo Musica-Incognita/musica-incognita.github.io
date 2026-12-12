@@ -5,6 +5,11 @@
 Changes to Musica Incognita, version by version. The x.y number comes from the latest git tag `vX.Y.0`; the third
 number counts the commits published since that tag (see the site's “Settings” menu).
 
+## 3.0.x (published continuously since 2026-12-12)
+
+- Mobile: a related artist whose genre is too long for the screen is cut with “…”, and a very long one-word name wraps: no
+  more sideways scrolling.
+
 ## 3.0.0 (2026-12-12)
 
 Breaking release: old addresses are no longer redirected.

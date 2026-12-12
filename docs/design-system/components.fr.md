@@ -192,7 +192,7 @@ Variantes :
   service ouvre sa recherche et le retient pour tous les albums. Fermé par Échap (focus rendu au bouton), un clic
   ailleurs, un second clic sur le bouton ou le focus hors du menu.
 - **Liste en ligne** `ul.inl` : pastilles md sur fond `--box`, texte `--fg`, précision en `<small>` `--mut`
-  (artistes proches : drapeau et genre). Repliable sur `FOLD_ROWS` (3) lignes par `foldRows()` (`app.js`) : pastilles
+  (artistes proches : drapeau et genre). Une pastille plus large que l'écran est coupée par « … », jamais de défilement latéral. Repliable sur `FOLD_ROWS` (3) lignes par `foldRows()` (`app.js`) : pastilles
   au-delà masquées (`li[hidden]`), bouton `.all` « Afficher plus (n) » / « Réduire », recalculé quand la largeur change.
 
 ## Colonne des filtres (`aside`)

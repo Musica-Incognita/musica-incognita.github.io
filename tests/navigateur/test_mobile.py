@@ -36,6 +36,26 @@ class Mobile(PageTest):
                 bas = self.page.locator("main").evaluate("e => e.getBoundingClientRect().bottom")
                 self.assertAlmostEqual(bas, self.js("innerHeight"), delta=1)
 
+    def test_pastille_trop_longue_coupee(self):
+        # « Traveling Wilburys (Singer-songwriters pop & rock (80s-2020s)) » : coupée par « … », sans défilement latéral
+        p = self.page
+        for largeur in (320, 390):
+            p.set_viewport_size({"width": largeur, "height": 800})
+            for path in ("/artist/bob-dylan/", "/artist/george-harrison/", "/artist/christine-and-the-queens/"):
+                with self.subTest(path=path, largeur=largeur):
+                    self.open(path + "?lang=fr")
+                    plus = p.locator("#simList + button.all")
+                    if plus.is_visible():
+                        plus.click()
+                    self.assertEqual(self.js("document.documentElement.scrollWidth - innerWidth"), 0)
+                    self.assertGreater(self.js("[...document.querySelectorAll('#simList li')].filter(e => e.scrollWidth > e.clientWidth).length"), 0)
+        self.assertEqual(self.js("getComputedStyle(document.querySelector('#simList li')).textOverflow"), "ellipsis")
+
+    def test_titre_d_un_seul_mot_trop_long(self):
+        self.page.set_viewport_size({"width": 320, "height": 800})
+        self.open("/artist/seeyouspacecowboy/?lang=fr")
+        self.assertEqual(self.js("document.documentElement.scrollWidth - innerWidth"), 0)
+
     def test_bouton_fermer(self):
         p = self.page
         self.open("/?lang=fr")
