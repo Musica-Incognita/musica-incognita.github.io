@@ -43,6 +43,8 @@ Breaking release: old addresses are no longer redirected.
 - The album recommended by the subgenre you came from comes first among the essential albums.
 - Related artists: at least 3 for each of the artist's subgenres, those of the subgenre you came from first.
 - Related artists: the genre shown is the one the two artists share, no longer always the first one.
+- Related artists: when equally related, those of the same era and country first, instead of the same names everywhere
+  (over 1,600 artists were never suggested).
 
 **Subgenre pages**
 - Same column layout as the artist page; description as the banner subtitle.

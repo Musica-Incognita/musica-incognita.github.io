@@ -91,12 +91,13 @@ class Navigation(PageTest):
         fiche(trip, "trip-hop")
 
     def test_genre_annonce_des_artistes_proches(self):
-        # Portishead et Ulver sont proches par le trip-hop : c'est le genre annoncé, pas le premier d'Ulver (black metal),
+        # Massive Attack et Ulver sont proches par le trip-hop : c'est le genre annoncé, pas le premier d'Ulver (black metal),
         # et la fiche s'ouvre sous ce genre
         p = self.page
-        self.open("/artist/portishead/?lang=fr")
+        self.open("/artist/massive-attack/?lang=fr")
         proche = p.locator("#simList li", has=p.locator('a[href="/artist/ulver/"]'))
         expect(proche).to_contain_text("(Trip-hop)")
+        p.click("#simList + .all")  # Ulver est après les trois premières lignes
         proche.locator("a").click()
         expect(self.h2()).to_have_text("Ulver")
         expect(p.locator("#main .crumb a").nth(2)).to_have_attribute("href", "/subgenre/trip-hop/")

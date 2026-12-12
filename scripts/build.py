@@ -3,7 +3,7 @@
 
 Usage : python3 scripts/build.py (ou python3 scripts/make.py site)
 """
-import datetime, hashlib, html, shutil, subprocess
+import datetime, hashlib, html, shutil, statistics, subprocess
 import json, re, sys, unicodedata
 from pathlib import Path
 from collections import defaultdict
@@ -970,6 +970,23 @@ def compact(db):
 RELATED = 10       # artistes proches d'une fiche
 RELATED_SCENE = 3  # au moins autant pour chacun de ses sous-genres (s'il y en a assez), quitte à dépasser RELATED
 
+ERA_STEP = 5         # écart d'époque compté par pas de 5 ans : en deçà, l'ordre des seeds (les plus connus) départage
+OTHER_COUNTRY = 10   # un autre pays éloigne autant que 10 ans
+UNKNOWN_ERA = 15     # écart supposé quand un des deux n'a pas d'album daté
+
+
+def era(a):
+    """Époque d'un artiste : année médiane de ses albums (None sans album daté)."""
+    years = [x["y"] for x in a["albums"] if x.get("y")]
+    return statistics.median(years) if years else None
+
+
+def distance(a, b):
+    """Éloignement de deux artistes de même parenté (liens, sous-genres communs) : époque, puis pays."""
+    ya, yb = era(a), era(b)
+    gap = UNKNOWN_ERA if ya is None or yb is None else abs(ya - yb)
+    return (gap + (OTHER_COUNTRY if a["country"] != b["country"] else 0)) // ERA_STEP
+
 
 def pick_related(a, ranked, artists):
     """Artistes proches gardés, parmi tous ses voisins rangés du plus proche au moins proche : les RELATED premiers, puis de
@@ -1045,8 +1062,8 @@ def main():
 
     for a in artists.values():
         nb = edges[a["id"]]
-        ranked = sorted(nb, key=lambda b: (-nb[b], order(b)))
-        # liens éditoriaux d'abord, puis la scène
+        # liens éditoriaux d'abord, puis la scène : sous-genres communs, époque et pays, ordre des seeds
+        ranked = sorted(nb, key=lambda b: (-nb[b], distance(a, artists[b]), order(b)))
         a["sim"] = [[b, "".join(sorted(reasons[a["id"]][b]))] for b in pick_related(a, ranked, artists)]
 
     # --- Sortie -------------------------------------------------------------------

@@ -84,6 +84,17 @@ class ArtistesProches(unittest.TestCase):
         self.assertEqual(build.pick_related({"subs": ["black-metal", "dub"]}, ranked, {**arts, "th3": {"subs": ["dub"]}}), dix + ["th3"])
 
 
+    def test_distance_d_epoque_et_de_pays(self):
+        f = lambda cc, *ys: {"country": cc, "albums": [{"y": y} for y in ys]}
+        slowdive = f("GB", 1991, 1993)
+        self.assertEqual(build.era(slowdive), 1992)
+        self.assertEqual(build.distance(slowdive, f("GB", 1990)), 0)   # moins de 5 ans : à égalité, l'ordre des seeds départage
+        self.assertEqual(build.distance(slowdive, f("IE", 1991)), 2)   # autre pays : comme 10 ans
+        self.assertEqual(build.distance(slowdive, f("CA", 2017)), 7)
+        self.assertLess(build.distance(slowdive, f("IE", 1991)), build.distance(slowdive, f("GB", 2017)))
+        self.assertEqual(build.distance(slowdive, f("GB")), 3)         # sans album daté : 15 ans supposés
+
+
 class LectureSeeds(unittest.TestCase):
     def test_lecture_de_base(self):
         with Seeds(a=BASE) as ((families, subgenres, artists, _), warnings):

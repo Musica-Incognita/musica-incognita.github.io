@@ -43,6 +43,8 @@ Version de rupture : les anciennes adresses ne sont plus redirigées.
 - Album conseillé par le sous-genre d'où l'on vient en tête des albums incontournables.
 - Artistes proches : au moins 3 par sous-genre de l'artiste, ceux du sous-genre d'où l'on vient en tête.
 - Artistes proches : le genre affiché est celui qui relie les deux artistes, plus toujours le premier.
+- Artistes proches : à parenté égale, ceux de la même époque et du même pays d'abord, au lieu des mêmes noms partout
+  (plus de 1 600 artistes n'étaient jamais proposés).
 
 **Pages de sous-genre**
 - Même mise en page en colonne que la fiche artiste ; description en sous-titre du bandeau.

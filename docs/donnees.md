@@ -209,7 +209,9 @@ depuis 2026-12 (l'historique reste dans git). Vagues successives :
   ne garde que ceux-là. Les albums classés passent en premier.
   Les albums du classement agrégé sont toujours affichés, même au-delà de 5 (jusqu'à 9 pour Bob Dylan depuis le classement à 1 000 albums) : chaque
   ligne du classement mène à une fiche qui cite l'album, et les filtres d'album du classement s'appuient sur la fiche.
-- **Artistes proches** : liens éditoriaux (`> proches`), puis même scène ; 10 par artiste, et au moins 3 de chacun de ses
+- **Artistes proches** : liens éditoriaux (`> proches`), puis même scène, par nombre de sous-genres communs ;
+  à égalité, par éloignement (`distance()`) : écart entre les années médianes de leurs albums, plus 10 ans si le pays
+  diffère, par pas de 5 ans ; puis l'ordre des seeds (les plus connus). 10 par artiste, et au moins 3 de chacun de ses
   sous-genres (`pick_related()`), quitte à dépasser 10.
 - **Ordre des artistes** d'un sous-genre : ordre de ses lignes dans les seeds. Ailleurs (famille, recherche, carte,
   artistes proches à égalité) : ordre de définition dans les seeds, famille par famille.
