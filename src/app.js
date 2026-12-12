@@ -167,6 +167,12 @@ function artSub(a) {
   const fam = word === 'subgenre' ? S[id]?.family : id;
   return a.subs.find(x => S[x].family === fam) || a.subs[0];
 }
+// sous-genre annoncé pour un artiste proche x de la fiche de a, affichée sous s, et sous lequel sa fiche s'ouvrira : s s'il
+// en est, sinon un de la même famille (la couleur est gardée), sinon un sous-genre commun à a et x, sinon son premier
+function simSub(a, s, x) {
+  const pts = y => (y === s ? 4 : 0) + (S[y].family === S[s].family ? 2 : 0) + (a.subs.includes(y) ? 1 : 0);
+  return x.subs.reduce((best, y) => pts(y) > pts(best) ? y : best);
+}
 // provenance donnée par la page affichée ; d'une fiche à l'autre (artistes proches), le sous-genre de la fiche quittée
 function pageFrom() {
   const r = route(), a = A[(r.match(/^#\/artist\/(.+)/) || [])[1]];
@@ -311,7 +317,8 @@ const ICO = (() => { const F = (x, c) => `<g stroke="${c}"><circle cx="${x + 6}"
     u: svg(12, `<g stroke="var(--comp-u)"><path d="M3 5.2a3 3 0 1 1 4.2 2.7C6.4 8.3 6 8.9 6 9.8v1"/><path d="M6 14.2v.1"/></g>`) }; })();
 const compSym = a => `<span class="inline-ico comp-${compOf(a)}" title="${compTitle(a)}">${ICO[compOf(a)]}</span>`;
 const compMark = a => ' ' + compSym(a);
-const aLink = a => `<a href="#/artist/${a.id}">${esc(a.name)}</a>${compMark(a)}`;
+// from : sous-genre d'où l'on ouvrira la fiche (data-from, lu au clic), sinon la page affichée
+const aLink = (a, from) => `<a href="#/artist/${a.id}"${from ? ` data-from="#/subgenre/${from}"` : ''}>${esc(a.name)}</a>${compMark(a)}`;
 const sLink = id => `<a href="#/subgenre/${id}">${esc(S[id].name)}</a>`;
 const pickOf = (a, sub) => { const p = a.albums[(S[sub] && S[sub].picks && S[sub].picks[a.id]) || 0];
   return p && albumFilter() && !albumOk(p) ? (a.albums.find(x => albumOk(x)) || p) : p; };
@@ -741,7 +748,7 @@ function famPage(id) {
    <ol class="al">${albs.slice(0, 10).map(o => `<li><span class="al-t"><i>${esc(o.x.t)}</i>${o.x.y ? ` (${o.x.y})` : ''} - ${aLink(o.a)}</span>${listen(o.a, o.x)}<div class="al-c">${o.x.c.map(ctag).join('')}</div></li>`).join('')}</ol>` : ''}
    <h3>${T('family.subgenres')}</h3>
    <table class="wt tall"><tr><th>${T('common.subgenre')}</th><th>${T('common.period')}</th><th>${T('common.description')}</th><th>${T('family.key_artists')}</th></tr>${f.subs.map(sid => { const s = S[sid]; const ar = s.artists.map(x => A[x]).filter(a => pass(a));
-     return `<tr><td class="t">${sLink(sid)}</td><td class="nowrap">${esc(s.era)}</td><td>${esc(s.desc)}</td><td>${ar.slice(0, 4).map(aLink).join(', ') || '<span class="meta">-</span>'}</td></tr>`; }).join('')}</table>`;
+     return `<tr><td class="t">${sLink(sid)}</td><td class="nowrap">${esc(s.era)}</td><td>${esc(s.desc)}</td><td>${ar.slice(0, 4).map(a => aLink(a)).join(', ') || '<span class="meta">-</span>'}</td></tr>`; }).join('')}</table>`;
 }
 function subPage(id) {
   const s = S[id]; if (!s) return notFound();
@@ -798,7 +805,7 @@ function artistPage(id) {
   <section class="art-s"><h3 class="sec">${T('artist.essential_albums', { n: a.albums.length })}</h3>
   <ol class="al">${start.concat(more).map(albLi).join('')}</ol>
   ${fold ? `<button class="all" id="albMore" aria-expanded="false">${T('artist.show_more_albums', { n: a.albums.length - 3 })}</button>` : ''}</section>
-  ${sims.length ? `<section class="art-s"><h3 class="sec">${T('artist.related_artists')}</h3>${inl(near.concat(scene).map(x => `${aLink(x.a)} <small title="${esc(x.why.split('').map(w => WHY()[w]).join(' + '))}"><span title="${esc(country(x.a.country))}">${flagOf(x.a.country)}</span> (${esc(S[x.a.subs[0]].name)})</small>`)).replace('<ul class="inl">', '<ul class="inl" id="simList">')}</section>` : ''}</div>
+  ${sims.length ? `<section class="art-s"><h3 class="sec">${T('artist.related_artists')}</h3>${inl(near.concat(scene).map(x => ({ ...x, s: simSub(a, s0.id, x.a) })).map(x => `${aLink(x.a, x.s)} <small title="${esc(x.why.split('').map(w => WHY()[w]).join(' + '))}"><span title="${esc(country(x.a.country))}">${flagOf(x.a.country)}</span> (${esc(S[x.s].name)})</small>`)).replace('<ul class="inl">', '<ul class="inl" id="simList">')}</section>` : ''}</div>
   <div class="pg-info">
   <div class="pg-box"><table class="infobox"><caption>${T('common.general_information')}</caption>
     ${wikiRow(a)}
@@ -959,7 +966,7 @@ document.addEventListener('click', e => {
   const a = e.target.closest('a[href^="/"]'); if (!a || a.target || a.hasAttribute('download')) return;
   const p = a.getAttribute('href').split('?')[0];
   if (/^\/(assets|docs)\//.test(p) || /\.[a-z0-9]+$/i.test(p)) return;
-  // recherche filtrée : la provenance est le sous-genre du bloc
+  // recherche filtrée : la provenance est le sous-genre du bloc ; artistes proches : le genre annoncé
   e.preventDefault(); go(p, false, a.closest('[data-from]')?.dataset.from); });
 // mobile : tiroir des filtres. Fermé, ses champs sont hors d'atteinte (inert) ; ouvert, c'est le reste de la page
 const mobile = matchMedia('(max-width:800px)');

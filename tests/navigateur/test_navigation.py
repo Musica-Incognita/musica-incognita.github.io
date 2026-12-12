@@ -90,6 +90,26 @@ class Navigation(PageTest):
         p.click('.fres[data-from="#/subgenre/trip-hop"] a[href="/artist/ulver/"]')
         fiche(trip, "trip-hop")
 
+    def test_genre_annonce_des_artistes_proches(self):
+        # Portishead et Ulver sont proches par le trip-hop : c'est le genre annoncé, pas le premier d'Ulver (black metal),
+        # et la fiche s'ouvre sous ce genre
+        p = self.page
+        self.open("/artist/portishead/?lang=fr")
+        proche = p.locator("#simList li", has=p.locator('a[href="/artist/ulver/"]'))
+        expect(proche).to_contain_text("(Trip-hop)")
+        proche.locator("a").click()
+        expect(self.h2()).to_have_text("Ulver")
+        expect(p.locator("#main .crumb a").nth(2)).to_have_attribute("href", "/subgenre/trip-hop/")
+        # partout : le genre annoncé est celui du fil d'Ariane de la fiche ouverte, et un genre commun s'il y en a un
+        faux = self.js("""() => { const l = []; DB.artists.forEach(a => a.subs.forEach(s => a.sim.forEach(([b, w]) => {
+          const x = A[b], y = simSub(a, s, x), commun = x.subs.filter(z => a.subs.includes(z));
+          if (x.subs.includes(s) ? y !== s : w.includes('s') && !commun.includes(y) && S[y].family !== S[s].family) l.push([a.id, s, b, y]);
+        }))); return l; }""")
+        self.assertEqual(faux, [])
+        # les autres liens d'artistes n'annoncent pas de provenance : celle de la page affichée
+        self.open("/family/rock/?lang=fr")
+        self.assertEqual(p.locator("#main a[data-from]").count(), 0)
+
     def test_nouvel_onglet_garde_la_famille(self):
         self.open("/subgenre/trip-hop/?lang=fr")
         with self.ctx.expect_page() as onglet:
