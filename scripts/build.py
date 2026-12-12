@@ -769,14 +769,44 @@ def pages(db):
     return out
 
 
+# langues parlées dans chaque pays, la principale d'abord (domaines de Wikipédia) : article Wikipédia d'un artiste qui n'en a
+# dans aucune langue du site. Seulement les pays dont une langue n'est pas l'anglais, le français ou l'espagnol
+COUNTRY_LANGS = {k: v.split() for k, v in {
+    "AD": "ca", "AL": "sq", "AM": "hy", "AO": "pt", "AT": "de", "AZ": "az", "BA": "bs hr sr", "BD": "bn", "BE": "nl de", "BG": "bg",
+    "BR": "pt", "BY": "be ru", "CH": "de it", "CN": "zh", "CV": "pt", "CY": "el tr", "CZ": "cs", "DE": "de", "DK": "da", "DZ": "ar",
+    "EE": "et", "EG": "ar", "ES": "ca eu gl", "ET": "am", "FI": "fi sv", "FO": "fo da", "GE": "ka", "GL": "kl da", "GR": "el", "GW": "pt",
+    "HK": "zh-yue zh", "HR": "hr", "HU": "hu", "ID": "id jv su", "IE": "ga", "IL": "he", "IN": "hi ta te bn ml", "IQ": "ar ku", "IR": "fa",
+    "IS": "is", "IT": "it", "JO": "ar", "JP": "ja", "KH": "km", "KR": "ko", "KW": "ar", "KZ": "kk ru", "LA": "lo", "LB": "ar", "LT": "lt",
+    "LU": "lb de", "LV": "lv", "LY": "ar", "MA": "ar", "MD": "ro", "ME": "sr", "MK": "mk", "MM": "my", "MN": "mn", "MY": "ms zh",
+    "MZ": "pt", "NL": "nl", "NO": "no nn", "NP": "ne", "PH": "tl", "PK": "ur", "PL": "pl", "PS": "ar", "PT": "pt", "RO": "ro hu", "RS": "sr",
+    "RU": "ru", "SA": "ar", "SD": "ar", "SE": "sv", "SI": "sl", "SK": "sk", "SO": "so", "SY": "ar", "TH": "th", "TN": "ar", "TR": "tr",
+    "TW": "zh", "TZ": "sw", "UA": "uk ru", "UZ": "uz", "VN": "vi", "YE": "ar"}.items()}
+# grandes Wikipédias en alphabet latin, hors langues du site, par nombre de lecteurs (les petites et celles écrites
+# surtout par des robots passent après la langue de l'artiste)
+LATIN_WIKIS = "de pt it nl pl sv cs ca fi no da hu ro tr id hr sk sl et lt vi gl eu ms".split()
+
+
+def wiki_fallback(a, w):
+    """Langue de l'article d'un artiste qui n'en a dans aucune langue du site (w : {langue: titre}) : celle de son pays si elle s'écrit en alphabet
+    latin, sinon une grande langue en alphabet latin, sinon celle de son pays (Hangul, cyrillique…), sinon une autre."""
+    own = COUNTRY_LANGS.get(a.get("country"), [])
+    order = [l for l in own if l in LATIN_WIKIS] + LATIN_WIKIS + own + sorted(w)
+    return next(l for l in order if l in w)
+
+
 def wiki_links(artists, code):
     """Article Wikipédia de chaque artiste pour la langue code, dans l'ordre des artistes de la base (même numéro que
     dans assets/db.js) : titre dans cette langue, sinon ["en", titre] en anglais, sinon dans une autre langue du site
-    (["fr", titre]…) ; 1 à la place du titre quand c'est le nom de l'artiste, 0 sans article."""
-    out = []
+    (["fr", titre]…), sinon dans celle que choisit wiki_fallback() (["ko", titre]…) ; 1 à la place du titre quand c'est le nom de l'artiste, 0 sans article.
+    Duo sans article commun : liste des articles de chacun ([["fr", titre], ["en", titre]])."""
+    out, site = [], sorted(ui_languages())
+    best = lambda a, w: next((l for l in (code, "en", *site) if l in w), None) or (wiki_fallback(a, w) if w else None)
     for a in artists:
         w = a.get("wiki") or {}
-        l = code if code in w else "en" if "en" in w else next(iter(w), None)
+        if isinstance(w, list):
+            out.append([[l, x[l]] for x in w for l in [best(a, x)]])
+            continue
+        l = best(a, w)
         t = 1 if l and w[l] == a["name"] else w.get(l, 0)
         out.append(t if l in (code, None) else [l, t])
     while out and out[-1] == 0:
@@ -962,6 +992,7 @@ def main():
     ov = load_json(OVERRIDES, {})
     year_checks = load_json(ROOT / "data" / "year-checks.json", {})  # écarts d'année déjà examinés
     wikidata = load_json(CACHE / "wikidata.json", {})  # éléments Wikidata par MBID (enrich.py wiki)
+    site_langs = ui_languages()
     wikinames = load_json(CACHE / "wikidata-names.json", {})  # par titre d'article, artistes sans élément par MBID
 
     # --- Enrichissement MusicBrainz ------------------------------------------------
@@ -972,6 +1003,8 @@ def main():
         # élément Wikidata : celui de son MBID (sûr si l'identification MusicBrainz l'est, ou si Wikidata donne le pays
         # des seeds), sinon celui trouvé par le titre de l'article (enrich.py : un seul candidat, tout concorde)
         e = wiki_item(a, wikidata.get(a.get("mbid") or "", []), warn)
+        if a["id"] in wikinames and e and (o.get("q") or not set(e["wiki"]) & set(site_langs)):
+            e = None  # élément imposé, ou article dans une langue du site trouvé par son titre : préféré à un article dans une autre langue
         if e is not None:
             sure = sure or a["country"] in (e.get("cc") or [])
         elif a["id"] in wikinames:
@@ -982,7 +1015,8 @@ def main():
         # articles Wikipédia {langue: titre} : ceux de cet élément ; « wiki » dans overrides.json les impose
         # ({langue: titre}) ou les retire (null)
         wiki = o["wiki"] if "wiki" in o else (e or {}).get("wiki")
-        if wiki: a["wiki"] = dict(sorted(wiki.items()))
+        # une liste pour un duo sans article commun (« q » : deux éléments)
+        if wiki: a["wiki"] = [dict(sorted(w.items())) for w in wiki] if isinstance(wiki, list) else dict(sorted(wiki.items()))
 
     # badges des classements : posés par aggregate_charts() à partir de data/cache/charts.json (scripts/charts.py)
     charts = aggregate_charts(artists)

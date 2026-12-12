@@ -78,8 +78,16 @@ class Langues(PageTest):
         self.open("/artist/the-bodysnatchers/?lang=es")
         expect(lien).to_have_attribute("href", "https://en.wikipedia.org/wiki/The_Bodysnatchers_(band)")
         expect(p.locator(".infobox td:has(a[hreflang]) small")).to_have_text("(inglés)")
-        # sans article : pas de ligne
-        self.open("/artist/the-faces/?lang=en")
+        # dans aucune langue du site : l'article coréen, langue signalée
+        self.open("/artist/eoddeonnal/?lang=fr")
+        self.assertTrue(lien.get_attribute("href").startswith("https://ko.wikipedia.org/wiki/"))
+        expect(lien).to_have_text("어떤날")
+        expect(p.locator(".infobox td:has(a[hreflang]) small")).to_have_text("(coréen)")
+        # duo sans article commun : celui de chacun
+        self.open("/artist/miss-kittin-the-hacker/?lang=fr")
+        self.assertEqual(lien.all_text_contents(), ["Miss Kittin", "The Hacker"])
+        # sans article : pas de lien
+        self.open("/artist/conqueror/?lang=en")
         expect(lien).to_have_count(0)
 
     def test_langue_du_navigateur_inconnue_langue_par_defaut(self):

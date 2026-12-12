@@ -9,7 +9,8 @@
  },
  "leukemia": {
   "mbid": null,
-  "note": "groupe hongrois introuvable sur MusicBrainz (homonymes suédois, « Leukémia » sans pays ni date)"
+  "note": "groupe hongrois introuvable sur MusicBrainz (homonymes suédois, « Leukémia » sans pays ni date) ; élément Wikidata vérifié : ni pays ni année pour le confirmer",
+  "q": "Q56414730"
  },
  "syd": {
   "mbid": "7d3d6c65-e053-4657-8705-0ca61bc012ad",
@@ -69,6 +70,740 @@
  },
  "peterpan": {
   "mbid": null,
-  "note": "groupe indonésien (Ariel) : MusicBrainz ne renvoie qu'une personne homonyme"
+  "note": "groupe indonésien (Ariel) : MusicBrainz ne renvoie qu'une personne homonyme ; élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture",
+  "q": "Q1379338"
+ },
+ "soulfly": {
+  "q": "Q178642",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "heaven-hell": {
+  "q": "Q742626",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "lubomyr-melnyk": {
+  "q": "Q6695520",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "main-source": {
+  "q": "Q645639",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "r-dean-taylor": {
+  "q": "Q2123849",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "johnny-kemp": {
+  "q": "Q3182925",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "blood-orange": {
+  "q": "Q2311177",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "toshiko-akiyoshi": {
+  "q": "Q437117",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "django-reinhardt": {
+  "q": "Q44122",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "orville-peck": {
+  "q": "Q64729746",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "jose-feliciano": {
+  "q": "Q315784",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "la-india": {
+  "q": "Q441805",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "geraldo-pino": {
+  "q": "Q18645820",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "lura": {
+  "q": "Q271036",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "abed-azrie": {
+  "q": "Q2821467",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "rashed-al-majed": {
+  "q": "Q4120213",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "jacqueline-taieb": {
+  "q": "Q3157811",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "balkan-beat-box": {
+  "q": "Q805038",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "opetaia-foa-i": {
+  "q": "Q11885684",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "max-richter": {
+  "q": "Q714325",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "kino": {
+  "q": "Q650555",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "agatha-christie": {
+  "q": "Q391042",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "yanka-dyagileva": {
+  "q": "Q998702",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "hulder": {
+  "q": "Q130464166",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "petlya-pristrastiya": {
+  "q": "Q30894699",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "kaspiyskiy-gruz": {
+  "q": "Q38794052",
+  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "juan-luis-guerra": {
+  "q": "Q158753",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "anri": {
+  "q": "Q2761128",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "five-fingers": {
+  "q": "Q12590826",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "black-panther": {
+  "q": "Q11179582",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "big-ass": {
+  "q": "Q858455",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "gorky": {
+  "q": "Q577151",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "bersarin-quartett": {
+  "q": "Q10846602",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "inu": {
+  "q": "Q140043472",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "big-bang": {
+  "q": "Q282104",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "boombox": {
+  "q": "Q336301",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "pink-lady": {
+  "q": "Q498416",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "pete-rodriguez": {
+  "q": "Q3376398",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "genesis-colombia": {
+  "q": "Q5532775",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "franklin-boukaka": {
+  "q": "Q3082931",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "vigen": {
+  "q": "Q2916422",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "el-hadj-m-hamed-el-anka": {
+  "q": "Q730572",
+  "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "frankie-lymon-the-teenagers": {
+  "q": [
+   "Q683420",
+   "Q1445090"
+  ],
+  "note": "article du meneur et article du groupe"
+ },
+ "burger-ink": {
+  "q": "Q55606164",
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "rabit": {
+  "q": "Q60734207",
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "remarc": {
+  "q": "Q10359176",
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "charlotte-plank": {
+  "q": "Q117975383",
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "ivy-lab": {
+  "q": "Q137590626",
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "hiroshi-suzuki": {
+  "q": "Q109875300",
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "carla-patullo": {
+  "q": "Q126121861",
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "hedgehog": {
+  "q": "Q16239578",
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "yellow-fang": {
+  "q": "Q61996224",
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "triad-god": {
+  "q": "Q136344799",
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "malawi-mouse-boys": {
+  "q": "Q135765414",
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "morena-leraba": {
+  "q": "Q106687328",
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "phuong-hoang": {
+  "q": "Q97169396",
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "a-winged-victory-for-the-sullen": {
+  "q": "Q4660666",
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "neurotic": {
+  "q": "Q12815498",
+  "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "afrika-bambaataa-the-soulsonic-force": {
+  "q": "Q384762",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "alcolirykoz": {
+  "q": "Q132658855",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "hot-club-de-france": {
+  "q": "Q1421784",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "richard-rodgers-oscar-hammerstein-ii": {
+  "q": "Q1275079",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "the-jacks": {
+  "q": "Q6116831",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "murasaki": {
+  "q": "Q11605677",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "rosa-luxemburg": {
+  "q": "Q11350913",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "love-and-peace": {
+  "q": "Q12599645",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "jung-tae-chun": {
+  "q": "Q12616106",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "cho-dong-jin": {
+  "q": "Q12616638",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "magma-kr": {
+  "q": "Q12594493",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "lee-jung-sun": {
+  "q": "Q16079942",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "poet-and-the-village-chief": {
+  "q": "Q12603979",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "sinchon-blues": {
+  "q": "Q12604635",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "cho-dong-ik": {
+  "q": "Q12616637",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "ahn-chi-hwan": {
+  "q": "Q12605856",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "strangers-kr": {
+  "q": "Q61095617",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "u-i-blue": {
+  "q": "Q12609890",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "ppippi-band": {
+  "q": "Q16097291",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "panic-kr": {
+  "q": "Q16097844",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "unnine-ibalgwan": {
+  "q": "Q626261",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "jang-pil-soon": {
+  "q": "Q11318276",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "mi-seon-i": {
+  "q": "Q16097187",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "lee-seung-yeol": {
+  "q": "Q12611915",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "tong-an-ge": {
+  "q": "Q712487",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "wawa-tw": {
+  "q": "Q9358948",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "ukulele-tw": {
+  "q": "Q10889461",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "cheng-chih-hua": {
+  "q": "Q3247683",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "pan-yueh-yun": {
+  "q": "Q9320140",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "li-chien-fu": {
+  "q": "Q9199223",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "hsu-ching-chun": {
+  "q": "Q9069494",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "chiu-chiu": {
+  "q": "Q10869218",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "red-ants": {
+  "q": "Q15938489",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "li-shou-chuan": {
+  "q": "Q11095855",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "hsueh-yueh": {
+  "q": "Q15900722",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "huang-shu-chun": {
+  "q": "Q8968258",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "pahama": {
+  "q": "Q56413723",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "kubik": {
+  "q": "Q12492795",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "pancaran-sinar-petromak": {
+  "q": "Q12502442",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "caravan-th": {
+  "q": "Q4405722",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "jaran-manopetch": {
+  "q": "Q13014010",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "polycat": {
+  "q": "Q20562004",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "rasmee-isan-soul": {
+  "q": "Q61117734",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "trio-los-panchos": {
+  "q": "Q1361546",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "la-pestilencia": {
+  "q": "Q6464394",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "banda-nueva": {
+  "q": "Q5962106",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "mimi-maura": {
+  "q": "Q1919913",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "los-jockers": {
+  "q": "Q5979863",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "como-asesinar-a-felipes": {
+  "q": "Q91791149",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "oriental-brothers": {
+  "q": "Q123111578",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "franco-tpok-jazz": {
+  "q": "Q3512332",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "lemchaheb": {
+  "q": "Q3229309",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "maalem-mahmoud-gania": {
+  "q": "Q3277803",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "fereydoun-foroughi": {
+  "q": "Q5444084",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "bebe-and-louis-barron": {
+  "q": "Q10319927",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "world-soundscape-project": {
+  "q": "Q8036238",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "csi": {
+  "q": "Q1127596",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "fantom-2": {
+  "q": "Q12165253",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "liuk": {
+  "q": "Q1974048",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "propala-hramota": {
+  "q": "Q12144938",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "the-vyo": {
+  "q": "Q12127698",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "vezha-khmar": {
+  "q": "Q12088161",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "luna-ua": {
+  "q": "Q26776821",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "nol": {
+  "q": "Q4327165",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "stuk-bambuka-v-xi-chasov": {
+  "q": "Q4444613",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "krasnoznamyonnaya-diviziya-imeni-moyey-babushki": {
+  "q": "Q30889054",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "big-bang-no": {
+  "q": "Q858375",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "steinski": {
+  "q": "Q5299721",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "michael-smith": {
+  "q": "Q6849470",
+  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "dick-dale-his-del-tones": {
+  "q": "Q346785",
+  "note": "article du meneur, Dick Dale : le groupe n'en a pas"
+ },
+ "rufige-kru": {
+  "q": "Q507845",
+  "note": "article du meneur, Goldie : le groupe n'en a pas"
+ },
+ "lil-jon-the-east-side-boyz": {
+  "q": "Q294449",
+  "note": "article du meneur, Lil Jon : le groupe n'en a pas"
+ },
+ "puff-daddy-the-family": {
+  "q": "Q216936",
+  "note": "article du meneur, Sean Combs : le groupe n'en a pas"
+ },
+ "the-edwin-hawkins-singers": {
+  "q": "Q1294669",
+  "note": "article du meneur, Edwin Hawkins : le groupe n'en a pas"
+ },
+ "bootsy-s-rubber-band": {
+  "q": "Q452411",
+  "note": "article du meneur, Bootsy Collins : le groupe n'en a pas"
+ },
+ "chuck-brown-the-soul-searchers": {
+  "q": "Q2967586",
+  "note": "article du meneur, Chuck Brown : le groupe n'en a pas"
+ },
+ "darcy-james-argue-s-secret-society": {
+  "q": "Q1165730",
+  "note": "article du meneur, Darcy James Argue : le groupe n'en a pas ; composition du groupe non vérifiée (pas celle du meneur)",
+  "comp": ""
+ },
+ "bill-evans-trio": {
+  "q": "Q208205",
+  "note": "article du meneur, Bill Evans : le groupe n'en a pas"
+ },
+ "idris-ackamoor-the-pyramids": {
+  "q": "Q5989578",
+  "note": "article du meneur, Idris Ackamoor : le groupe n'en a pas"
+ },
+ "ganelin-trio": {
+  "q": "Q2038724",
+  "note": "article du meneur, Vyacheslav Ganelin : le groupe n'en a pas"
+ },
+ "bob-wills-and-his-texas-playboys": {
+  "q": "Q888326",
+  "note": "article du meneur, Bob Wills : le groupe n'en a pas"
+ },
+ "gene-vincent-his-blue-caps": {
+  "q": [
+   "Q82311",
+   "Q12376800"
+  ],
+  "note": "article du meneur et article du groupe"
+ },
+ "buck-owens-and-his-buckaroos": {
+  "q": [
+   "Q712353",
+   "Q3986134"
+  ],
+  "note": "article du meneur et article du groupe"
+ },
+ "herb-alpert-the-tijuana-brass": {
+  "q": "Q344822",
+  "note": "article du meneur, Herb Alpert : le groupe n'en a pas"
+ },
+ "carmen-maki-oz": {
+  "q": "Q2939612",
+  "note": "article du meneur, Carmen Maki : le groupe n'en a pas"
+ },
+ "shoukichi-kina-champloose": {
+  "q": "Q837482",
+  "note": "article du meneur, Shoukichi Kina : le groupe n'en a pas"
+ },
+ "sergio-mendes-brasil-66": {
+  "q": "Q337359",
+  "note": "article du meneur, Sérgio Mendes : le groupe n'en a pas"
+ },
+ "ngozi-family": {
+  "q": "Q7152720",
+  "note": "article du meneur, Paul Ngozi : le groupe n'en a pas"
+ },
+ "hailu-mergia-the-walias": {
+  "q": [
+   "Q54738460",
+   "Q7961924"
+  ],
+  "note": "article du meneur et article du groupe"
+ },
+ "boban-markovic-orkestar": {
+  "q": "Q772645",
+  "note": "article du meneur, Boban Marković : le groupe n'en a pas"
+ },
+ "mikhey-i-dzhumandzhi": {
+  "q": "Q4741297",
+  "note": "article du meneur, Mikheï : le groupe n'en a pas ; composition du groupe non vérifiée (pas celle du meneur)",
+  "comp": ""
+ },
+ "joe-cuba-sextet": {
+  "q": "Q935746",
+  "note": "article du meneur, Joe Cuba : le groupe n'en a pas"
+ },
+ "the-brandals": {
+  "wiki": {
+   "id": "The Brandals"
+  },
+  "note": "article sans élément Wikidata"
+ },
+ "plastik": {
+  "wiki": {
+   "id": "Plastik"
+  },
+  "note": "article sans élément Wikidata"
+ },
+ "cherry-bombshell": {
+  "wiki": {
+   "id": "Cherry Bombshell"
+  },
+  "note": "article sans élément Wikidata"
+ },
+ "middlemist-red": {
+  "wiki": {
+   "hu": "Middlemist Red"
+  },
+  "note": "article sans élément Wikidata"
+ },
+ "miss-kittin-the-hacker": {
+  "q": [
+   "Q235770",
+   "Q279213"
+  ],
+  "note": "pas d'article commun : celui de chacun"
+ },
+ "kode9-the-spaceape": {
+  "q": [
+   "Q1394828",
+   "Q18249380"
+  ],
+  "note": "pas d'article commun : celui de chacun"
+ },
+ "caballero-jeanjass": {
+  "q": [
+   "Q30731393",
+   "Q20973361"
+  ],
+  "note": "pas d'article commun : celui de chacun"
+ },
+ "clifford-brown-max-roach": {
+  "q": [
+   "Q354490",
+   "Q175899"
+  ],
+  "note": "pas d'article commun : celui de chacun"
+ },
+ "jopie-item-idris-sardi": {
+  "q": [
+   "Q12488070",
+   "Q6509386"
+  ],
+  "note": "pas d'article commun : celui de chacun"
+ },
+ "les-mccann-eddie-harris": {
+  "q": [
+   "Q562912",
+   "Q1264273"
+  ],
+  "note": "pas d'article commun : celui de chacun"
+ },
+ "joe-harriott-john-mayer": {
+  "q": [
+   "Q764514",
+   "Q1785163"
+  ],
+  "note": "pas d'article commun : celui de chacun"
+ },
+ "sonny-terry-brownie-mcghee": {
+  "q": [
+   "Q781878",
+   "Q950313"
+  ],
+  "note": "pas d'article commun : celui de chacun"
+ },
+ "hazel-dickens-alice-gerrard": {
+  "q": [
+   "Q5687875",
+   "Q4725879"
+  ],
+  "note": "pas d'article commun : celui de chacun"
+ },
+ "a-l-lloyd-ewan-maccoll": {
+  "q": [
+   "Q4472054",
+   "Q1192339"
+  ],
+  "note": "pas d'article commun : celui de chacun"
+ },
+ "charlotte-adigery-bolis-pupul": {
+  "q": [
+   "Q70831977",
+   "Q52914900"
+  ],
+  "note": "pas d'article commun : celui de chacun"
+ },
+ "baden-powell-vinicius-de-moraes": {
+  "q": [
+   "Q464993",
+   "Q333856"
+  ],
+  "note": "pas d'article commun : celui de chacun"
+ },
+ "trent-reznor-atticus-ross": {
+  "q": [
+   "Q282722",
+   "Q520346"
+  ],
+  "note": "pas d'article commun : celui de chacun"
+ },
+ "maria-arnal-marcel-bages": {
+  "q": "Q26883986",
+  "note": "article de Maria Arnal : ni le duo ni Marcel Bagés n'en ont"
  }
 }

@@ -42,6 +42,17 @@ class WikidataParTitre(unittest.TestCase):
         self.assertIsNone(enrich.name_match(self.a, {"Q1": self.e("Trace", ["GB"], 1970)}, "Group"))  # personne / groupe
         self.assertIsNone(enrich.name_match(self.a, {"Q1": self.e("Trace", ["GB"], 1900)}))  # né 97 ans avant l'album
         self.assertIsNone(enrich.name_match(self.a, {"Q1": self.e("Trace", ["GB"], 1970), "Q4": self.e("Trace", ["GB"], 1975)}))
+        # personne de 7 ans au premier album (le guitariste Hiroshi Suzuki pour le tromboniste) ; groupe de la même année : gardé
+        self.assertIsNone(enrich.name_match(self.a, {"Q1": self.e("Trace", ["GB"], 1990)}))
+        self.assertEqual(enrich.name_match(self.a, {"Q1": self.e("Trace", ["GB"], 1990, False)})[0], "Q1")
+        # naissance connue de MusicBrainz : à deux ans près
+        self.assertEqual(enrich.name_match(self.a, {"Q1": self.e("Trace", ["GB"], 1970)}, begin=1971)[0], "Q1")
+        self.assertIsNone(enrich.name_match(self.a, {"Q1": self.e("Trace", ["GB"], 1970)}, begin=1960))
+
+    def test_article_dans_une_autre_langue(self):
+        # suffixe inconnu (« 밴드 » : groupe) d'une langue hors du site : pas un motif de rejet
+        e = {**self.e("x", ["KR"], 1986, False), "wiki": {"ko": "어떤날 (밴드)"}}
+        self.assertEqual(enrich.name_match({"name": "Eoddeonnal", "country": "KR", "albums": [{"y": 1986}]}, {"Q1": e})[0], "Q1")
 
 
 class Requetes(unittest.TestCase):

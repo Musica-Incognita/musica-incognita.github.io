@@ -319,6 +319,21 @@ class Wikipedia(unittest.TestCase):
         # numéros alignés sur les artistes : un artiste sans article au milieu vaut 0
         self.assertEqual(build.wiki_links(arts[3:4] + arts[:1], "en"), [0, 1])
 
+    def test_autre_langue_que_celles_du_site(self):
+        f = lambda cc, *l: build.wiki_fallback({"country": cc}, {x: "T" for x in l})
+        self.assertEqual(f("KR", "ja", "ko", "ru"), "ko")       # langue du pays plutôt qu'une autre non latine
+        self.assertEqual(f("KR", "ko", "pt"), "pt")             # alphabet latin d'abord
+        self.assertEqual(f("HU", "de", "hu", "pl"), "hu")       # langue du pays en alphabet latin avant tout
+        self.assertEqual(f("ID", "de", "id", "jv"), "id")
+        self.assertEqual(f("US", "ru"), "ru")                   # la seule
+        arts = [{"name": "Eoddeonnal", "country": "KR", "wiki": {"ko": "어떤날"}}, {"name": "X", "country": "KR", "wiki": {"es": "X", "ko": "엑스"}}]
+        self.assertEqual(build.wiki_links(arts, "fr"), [["ko", "어떤날"], ["es", 1]])  # une langue du site reste préférée
+        # duo sans article commun : celui de chacun, langue toujours écrite
+        duo = [{"name": "Miss Kittin & The Hacker", "country": "FR", "wiki": [{"en": "Miss Kittin", "fr": "Miss Kittin"}, {"en": "The Hacker"}]}]
+        self.assertEqual(build.wiki_links(duo, "fr"), [[["fr", "Miss Kittin"], ["en", "The Hacker"]]])
+        # langues de repli et langues des pays : codes sans doublon, aucune langue du site
+        self.assertFalse(set(build.LATIN_WIKIS) & set(build.ui_languages()))
+
     def test_pas_dans_la_base_compacte(self):
         db = json.loads((ROOT / "data" / "db.json").read_text(encoding="utf-8"))
         self.assertTrue(any("wiki" in a for a in db["artists"]))

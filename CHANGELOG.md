@@ -20,6 +20,8 @@ Breaking release: old addresses are no longer redirected.
 **Data**
 - Wikidata fills in artist pages: Wikipedia articles also found by title, composition taken from sex or gender when
   it was missing; 19 people checked by hand.
+- Wikipedia articles in any language when there is none in English, French or Spanish (Korean, Hungarian,
+  Indonesian…): 139 artists without an article, down from 508. Duos: one article for each member.
 - “Man” inferred from MusicBrainz only on a certain match.
 - 70 supergroups linked to their members' bands; 10 albums added.
 - Rankings: a single place where lists are matched, a single description per list; Metal Hammer 2010s removed (a

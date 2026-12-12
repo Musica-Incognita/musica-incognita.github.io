@@ -825,14 +825,16 @@ function artistPage(id) {
 }
 
 // article Wikipédia (Wikidata, par l'identifiant MusicBrainz ; build.py wiki_links()) : dans la langue choisie, sinon
-// en anglais, sinon dans une autre langue du site, signalée après le titre
+// en anglais, sinon dans une autre langue, signalée après le titre ; un duo sans article commun a celui de chacun
 function wikiRow(a) {
   const w = PACK.wiki[DB.artists.indexOf(a)];
   if (!w) return infoRow(T('artist.wikipedia'), '', 2, '', T('artist.no_wikipedia'));
-  const [l, t] = Array.isArray(w) ? w : [LANG, w], title = t === 1 ? a.name : t;
-  const url = `https://${l}.wikipedia.org/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}`;
-  const other = l === LANG ? '' : ` <small>(${esc(new Intl.DisplayNames(LOCALE, { type: 'language' }).of(l))})</small>`;
-  return infoRow(T('artist.wikipedia'), `${ext(url, esc(title)).replace('<a ', `<a hreflang="${l}" lang="${l}" `)}${other}`, 2, title);
+  const arts = (!Array.isArray(w) ? [[LANG, w]] : Array.isArray(w[0]) ? w : [w]).map(([l, t]) => [l, t === 1 ? a.name : t]);
+  const link = ([l, title]) => {
+    const url = `https://${l}.wikipedia.org/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}`;
+    const other = l === LANG ? '' : ` <small>(${esc(new Intl.DisplayNames(LOCALE, { type: 'language' }).of(l))})</small>`;
+    return ext(url, esc(title)).replace('<a ', `<a hreflang="${l}" lang="${l}" `) + other; };
+  return infoRow(T('artist.wikipedia'), arts.map(link).join(', '), 2, arts.map(x => x[1]).join(', '));
 }
 // ligne de l'infobox de la fiche artiste : 6 lignes toujours présentes (pas de type : la composition dit groupe ou personne), de même hauteur pour tous les artistes ; valeur
 // sur n lignes réservées (1 : composition, année ; 2 : Wikipédia, origine, genres, famille), coupée au-delà (texte entier en infobulle) ;

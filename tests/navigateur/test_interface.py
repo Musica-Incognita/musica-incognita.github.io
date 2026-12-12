@@ -235,7 +235,7 @@ class Interface(PageTest):
         p.wait_for_function("document.getElementById('dyn').textContent !== ''")
         beatles = hauteurs()
         self.assertEqual(len(beatles), 6)
-        self.open("/artist/the-faces/?lang=fr")  # sans article Wikipédia ni année
+        self.open("/artist/fief/?lang=fr")  # sans article Wikipédia ni année
         p.wait_for_function("document.getElementById('dyn').textContent !== ''")
         self.assertEqual(hauteurs(), beatles)
         expect(p.locator(".pg-info .infobox .na").first).to_have_text("Pas d’article Wikipédia")

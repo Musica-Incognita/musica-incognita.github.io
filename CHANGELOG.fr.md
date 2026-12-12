@@ -20,6 +20,8 @@ Version de rupture : les anciennes adresses ne sont plus redirigées.
 **Données**
 - Wikidata complète les fiches : articles Wikipédia trouvés aussi par titre, composition déduite du sexe ou genre
   quand elle manquait ; 19 personnes vérifiées à la main.
+- Articles Wikipédia dans toutes les langues quand il n'y en a ni en anglais, ni en français, ni en espagnol (coréen,
+  hongrois, indonésien…) : 139 artistes sans article au lieu de 508. Duos : l'article de chacun.
 - « Homme » déduit de MusicBrainz seulement sur identification sûre.
 - 70 supergroupes reliés aux groupes de leurs membres ; 10 albums ajoutés.
 - Classements : un seul rattachement des listes, une seule description par liste ; Metal Hammer 2010s retiré (vote
