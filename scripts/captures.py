@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
-"""Refait les captures de la documentation : docs/design-system/captures/ et docs/screenshots/ (celle du README anglais).
+"""Refait les captures de la documentation : docs/design-system/screenshots/ et docs/screenshots/ (accueil des deux README).
 
 À lancer à chaque version majeure ou mineure, site construit (python3 scripts/make.py captures le construit d'abord).
 Pages, tailles et thèmes : liste CAPTURES, décrite dans docs/design-system/README.md. Le site est servi en local comme
 sur GitHub Pages (scripts/server.py) et ouvert dans le Chromium de Playwright (tests/navigateur/requirements.txt), en
-français sauf ?lang=. Une erreur JavaScript arrête tout."""
+anglais sauf ?lang=. Une erreur JavaScript arrête tout."""
 import sys
 from pathlib import Path
 
@@ -13,25 +13,26 @@ from server import served  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
-REF = "design-system/captures/"
+REF = "design-system/screenshots/"
 HOME, GENRE, ARTIST, RANKING = "/", "/subgenre/british-invasion/", "/artist/the-beatles/", "/ranking/"
 
 # fichier (sous docs/), adresse, largeur, hauteur, thème, élément à cliquer avant la capture
 CAPTURES = [
-    (REF + "web-accueil.png", HOME, 1400, 1100, "light", None),
-    (REF + "web-accueil-sombre.png", HOME, 1400, 1100, "dark", None),
-    (REF + "web-famille.png", "/family/rock/", 1400, 1100, "light", None),
-    (REF + "web-sous-genre.png", GENRE, 1400, 1100, "light", None),
-    (REF + "web-artiste.png", ARTIST, 1400, 1000, "light", None),
-    (REF + "web-artiste-sombre.png", ARTIST, 1400, 1000, "dark", None),
-    (REF + "web-filtres.png", "/?country=FR&decade=1970", 1400, 1000, "light", None),
-    (REF + "web-classement.png", RANKING, 1400, 1000, "light", None),
-    (REF + "mobile-accueil.png", HOME, 400, 1000, "light", None),
-    (REF + "mobile-sous-genre.png", GENRE, 400, 1000, "light", None),
-    (REF + "mobile-artiste.png", ARTIST, 400, 1000, "light", None),
-    (REF + "mobile-classement.png", RANKING, 400, 1000, "light", None),
-    (REF + "mobile-tiroir-filtres.png", HOME, 400, 1000, "light", "#menu"),
+    (REF + "web-home.png", HOME, 1400, 1100, "light", None),
+    (REF + "web-home-dark.png", HOME, 1400, 1100, "dark", None),
+    (REF + "web-family.png", "/family/rock/", 1400, 1100, "light", None),
+    (REF + "web-subgenre.png", GENRE, 1400, 1100, "light", None),
+    (REF + "web-artist.png", ARTIST, 1400, 1000, "light", None),
+    (REF + "web-artist-dark.png", ARTIST, 1400, 1000, "dark", None),
+    (REF + "web-filters.png", "/?country=FR&decade=1970", 1400, 1000, "light", None),
+    (REF + "web-ranking.png", RANKING, 1400, 1000, "light", None),
+    (REF + "mobile-home.png", HOME, 400, 1000, "light", None),
+    (REF + "mobile-subgenre.png", GENRE, 400, 1000, "light", None),
+    (REF + "mobile-artist.png", ARTIST, 400, 1000, "light", None),
+    (REF + "mobile-ranking.png", RANKING, 400, 1000, "light", None),
+    (REF + "mobile-filter-drawer.png", HOME, 400, 1000, "light", "#menu"),
     ("screenshots/home-en.png", "/?lang=en", 1400, 1100, "light", None),
+    ("screenshots/home-fr.png", "/?lang=fr", 1400, 1100, "light", None),
 ]
 
 
@@ -42,7 +43,7 @@ def main():
     with served(ROOT / "_site") as base, sync_playwright() as pw:
         browser = pw.chromium.launch()
         for name, path, w, h, theme, click in CAPTURES:
-            ctx = browser.new_context(viewport={"width": w, "height": h}, locale="fr-FR", color_scheme=theme,
+            ctx = browser.new_context(viewport={"width": w, "height": h}, locale="en-US", color_scheme=theme,
                                       reduced_motion="reduce")
             page, errors = ctx.new_page(), []
             page.on("pageerror", lambda e: errors.append(str(e)))

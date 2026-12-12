@@ -19,12 +19,12 @@
 /* VOICE everyday : un disquaire indépendant, pour flâner entre les bacs
    IDEA les intercalaires colorés d'un bac à disques : chaque famille a sa couleur, reprise sur ses pages
    PICTURE le mur de familles en couleurs pleines à l'accueil ; pochettes numérotées teintées pour les albums
-   COLOUR blanc / encre presque noire ; couleur de famille (oklch, une teinte par famille) ; bleu électrique pour les liens ; or pour l'étoile
+   COLOUR blanc / encre presque noire ; couleur de famille (oklch, une teinte par famille) ; gris ardoise pour les liens ; or pour l'étoile
    TYPE Archivo 800 (titres) + Inter (texte)
    LAYOUT barre du haut + filtres à gauche ; page en bandeau teinté puis contenu ; mobile : filtres en tiroir, tableaux en fiches
    ÉCHELLES : n'utiliser que les variables ci-dessous (design system décrit dans docs/design-system/) ;
    point de rupture : 800px (mobile).
-   COMPOSANTS (noms stables, voir docs/design-system/composants.md) : bouton, sélecteur de langue, lien-bouton,
+   COMPOSANTS (noms stables, voir docs/design-system/components.md) : bouton, sélecteur de langue, lien-bouton,
    champ de recherche, liste à choix multiples, menu flottant, pastille sm / md, badge de classement, liens d'écoute,
    liste en ligne, arbre des styles, bandeau de page, bandeau d'accueil, bandeau de filtres, carte de famille,
    bloc coupé, tableau, classement, infobox, liste d'albums, pied de page ; génériques : champ (.field), pastille (.pill),

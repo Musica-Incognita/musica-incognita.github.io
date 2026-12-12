@@ -15,7 +15,7 @@ Breaking release: old addresses are no longer redirected.
 - Filter parameters in English (`country`, `comp`, `decade`, `subgenre`, `ranked`).
 - Old links (`#/…`, aliases, `?fem=1`): no more redirects.
 - API version 4: ranking ids in English, vocabulary aligned with the site (`ranking.json`, `source`, `rank`),
-  composition as seed codes (`comp` field); links between a band and its members (`band-member`, `same-band`)
+  composition in words; links between a band and its members (`band-member`, `same-band`),
   between relatives (`family`) and between spouses (`spouse`).
 
 **Data**
@@ -85,6 +85,10 @@ Breaking release: old addresses are no longer redirected.
 - Slightly taller header, slightly thinner footer.
 - Mobile: no more needless scrolling on short pages.
 - 404 page with the site's full header: search, random artist, ranking, map and settings.
+
+**Documentation**
+- English first: every document, rule and procedure now exists in English (`X.md`, the reference) and in French (`X.fr.md`).
+- Component catalogue in English and in French; screenshots in English.
 
 ## 2.5.x (published continuously since 2026-12-10)
 

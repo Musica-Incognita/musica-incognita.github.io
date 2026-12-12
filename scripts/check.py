@@ -6,7 +6,7 @@
 
 1. Contrôles statiques (src/) : tokens du design system inutilisés, variables CSS non déclarées, valeurs écrites en
    dur hors du bloc :root (avec ou sans unité, hors valeurs structurelles admises, voir
-   docs/design-system/fondations.md), attributs style, footer immuable.
+   docs/design-system/foundations.md), attributs style, footer immuable.
 2. Fichiers : le site construit contient tout ce que la page et le manifeste appellent ; une page par adresse
    (artistes, sous-genres, familles…), chacune avec titre, description et image d'aperçu existante.
 3. Pages ouvertes dans Chromium, servies comme sur GitHub Pages (scripts/server.py) : aucune erreur JavaScript ni
@@ -265,7 +265,7 @@ def file_checks(site):
     if man.exists():
         missing += [f"manifeste → {u}" for u in re.findall(r'"src": "([^"]+)"', man.read_text(encoding="utf-8"))
                     if not (man.parent / u).exists()]
-    for f in ("favicon.ico", "apple-touch-icon.png", "assets/og.png", "docs/design-system/catalogue.html", "robots.txt",
+    for f in ("favicon.ico", "apple-touch-icon.png", "assets/og.png", "docs/design-system/catalogue.html", "docs/design-system/catalogue.fr.html", "robots.txt",
               "api/index.json", "api/ranking.json"):
         if not (site / f).exists():
             missing.append(f)

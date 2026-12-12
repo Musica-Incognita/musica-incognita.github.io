@@ -1,7 +1,9 @@
 # Les données de Musica Incognita
 
+*[English](data.md) · Français*
+
 Manuel de maintenance de la base : d'où viennent les données, comment les écrire, comment les vérifier. Pour
-l'interface, voir [design-system/](design-system/) ; pour l'usage du site, le [README](../README.fr.md).
+l'interface, voir [design-system/](design-system/README.fr.md) ; pour l'usage du site, le [README](../README.fr.md).
 
 ## Sommaire
 
@@ -112,13 +114,13 @@ LTJ Bukem
 Champs d'une ligne d'artiste :
 
 - **pays** : code ISO à deux lettres (`GB`, `FR`, `JP`…).
-- **composition** : voir [Conventions](#conventions).
+- **composition** (qui est l'artiste : femme, homme, groupe mixte…) : voir [Conventions](#conventions).
 - **jamais de single** : un album est un album studio, un live, un EP, une compilation ou une bande originale. Pour un
   artiste connu par un single, mettre l'album ou l'EP qui le contient, sinon une compilation de l'artiste ; un titre que
   MusicBrainz classe comme single est signalé dans `build-warnings.txt`, et un test refuse `single` dans les seeds. À défaut
   de disque de l'artiste contenant le titre : un autre EP ou album de l'artiste, ou une compilation collective s'il n'en a
   aucun.
-- **albums** : `Titre (année)` ou `Titre (année, compil|live|EP|BO)`, séparés par `;`, dans l'ordre de
+- **albums** : `Titre (année)` ou `Titre (année, compil|live|EP|BO)` (`BO` : bande originale), séparés par `;`, dans l'ordre de
   recommandation. `* solo` ou `* groupe` à la place des albums : artiste ajouté depuis un classement, dont les albums
   viennent des classements. Le titre désigne l'album partout (classements, MusicBrainz, API) : deux albums d'un
   artiste ont des titres distincts, précisés au besoin entre parenthèses, que classements et MusicBrainz ignorent
@@ -171,7 +173,7 @@ citent par `@Artiste`, dans leur propre famille. Les anciennes directives `# MOV
 - **Artistes ajoutés depuis les classements** : albums `* solo` / `* groupe`, rangés dans des sous-genres existants si
   possible.
 - **Traductions** : tout nouveau sous-genre, famille ou classement a sa traduction dans chaque `data/i18n/<code>.json`
-  (aujourd'hui `en.json` ; langues : `docs/langues.md`).
+  (langues : `docs/languages.fr.md`).
 - **Seeds en français** (noms des sous-genres, descriptions) ; l'anglais vient de `en.json`.
 
 ## Origine des artistes
@@ -248,7 +250,7 @@ Ce calcul est documenté ici seulement : la page du classement n'affiche ni note
 Un album cité par une seule liste de genre ou nationale (poids 0,5) n'entre pas dans les 1 000 albums : les
 albums d'une seule liste généraliste les remplissent déjà. Ces listes donnent surtout des badges sur les fiches.
 
-Couverture par famille et pistes de nouveaux classements : `docs/classements-a-diversifier.md`.
+Couverture par famille et pistes de nouveaux classements : `docs/rankings-wanted.fr.md`.
 
 ## Rapports de contrôle
 
@@ -290,7 +292,7 @@ changent.
 **Changer un sous-genre de famille**
 
 Déplacer son bloc `##` (avec ses lignes) à sa place dans le fichier de l'autre famille. L'adresse du sous-genre ne
-change pas (elle vient de son nom).
+change pas (elle vient de son identifiant).
 
 **Ajouter un classement**
 

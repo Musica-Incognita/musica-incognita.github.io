@@ -1,5 +1,7 @@
 # Fondations
 
+*[English](foundations.md) · Français*
+
 Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/style.css`, sauf mention contraire.
 
 ## Principes (commentaire d'en-tête de `src/style.css`)
@@ -9,7 +11,7 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 | Voix | Au quotidien : un disquaire indépendant, pour flâner entre les bacs |
 | Idée | Les intercalaires colorés d'un bac à disques : chaque famille a sa couleur, reprise sur ses pages |
 | Image | Le mur de familles en couleurs pleines à l'accueil ; pochettes numérotées teintées pour les albums |
-| Couleur | Blanc / encre presque noire ; couleur de famille (oklch, une teinte par famille) ; bleu électrique pour les liens ; or pour ★ |
+| Couleur | Blanc / encre presque noire ; couleur de famille (oklch, une teinte par famille) ; gris ardoise pour les liens ; or pour ★ |
 | Typographie | Archivo 800 (titres) + Inter (texte) ; Righteous pour le seul nom du site |
 | Mise en page | Barre du haut + filtres à gauche ; page en bandeau teinté puis contenu ; mobile : filtres en tiroir, tableaux en fiches |
 
@@ -245,7 +247,7 @@ une bordure multicolore (`--rainbow` sous une bordure transparente) et le halo g
 ## Dimensions
 
 Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les tailles xs à xl des composants (voir
-[composants.md](composants.md#échelle-des-tailles)) ; les tokens par défaut (`--control-h`, `--icon`, `--check`) pointent sur leur cran md.
+[components.fr.md](components.fr.md#échelle-des-tailles)) ; les tokens par défaut (`--control-h`, `--icon`, `--check`) pointent sur leur cran md.
 
 | Token | Ordinateur | Mobile | Usage |
 |---|---|---|---|

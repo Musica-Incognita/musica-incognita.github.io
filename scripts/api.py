@@ -21,7 +21,7 @@ VERSION = 4  # 2 : aliases en chemins de ressources (un sous-genre retiré peut 
 # aggregateRank -> rank, charts[].list -> chart, kind en mots anglais (compilation, soundtrack)
 LICENSE = "CC BY 4.0, Musica Incognita (LICENSE-DATA.md)"
 KIND = {"compil": "compilation", "BO": "soundtrack"}  # codes des seeds -> mots anglais (live, EP : inchangés)
-COMPOSITION = {"": "unknown", "m": "male", "f": "female", "fx": "mixed", "nb": "non-binary"}  # docs/donnees.md, « Composition »
+COMPOSITION = {"": "unknown", "m": "male", "f": "female", "fx": "mixed", "nb": "non-binary"}  # docs/data.md, « Composition »
 WHY = {"s": "same-scene", "e": "editorial", "g": "band-member", "m": "same-band", "p": "family", "c": "spouse"}
 
 
@@ -30,7 +30,7 @@ def build_api(db, site_url):
     # textes traduits : une clé par langue des données (« fr », langue des seeds, puis data/i18n/<code>.json), traduction
     # manquante = texte des seeds
     tr = db["i18n"]
-    multi = lambda src, get: {"fr": src, **{c: get(t) if get(t) is not None else src for c, t in tr.items()}}
+    multi = lambda src, get: {**{c: get(t) if get(t) is not None else src for c, t in tr.items()}, "fr": src}
     fam_by, sub_by, art_by = ({x["id"]: x for x in db[k]} for k in ("families", "subgenres", "artists"))
     lists = {x["id"]: x for x in db["charts"]["lists"]}
     countries = dict(db["countries"]) if not isinstance(db["countries"], dict) else db["countries"]

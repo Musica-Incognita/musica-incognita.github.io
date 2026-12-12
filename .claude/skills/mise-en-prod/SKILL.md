@@ -1,124 +1,127 @@
 ---
 name: mise-en-prod
-description: Mise en production d'une version majeure ou mineure de Musica Incognita (x.Y.0) - documentation, journal des versions, tests, captures, fusion de la branche de version dans main, tag, vérification du site en ligne, suppression de la branche. À utiliser dès que l'utilisateur dit « mets en prod », « mise en prod », « livre », « publie » ou « sors » une version (« mets la v3 en prod »), ou demande de fusionner une branche de version dans main.
+description: Release of a major or minor version of Musica Incognita (x.Y.0) - documentation, changelog, tests, screenshots, merge of the version branch into main, tag, verification of the online site, deletion of the branch. Use it as soon as the user says "mets en prod", "mise en prod", "livre", "publie", "sors", "release" or "ship" a version ("mets la v3 en prod"), or asks to merge a version branch into main.
 ---
 
-# Mise en production d'une version
+# Releasing a version
 
-Argument facultatif : la version ou la branche (`3.0`, `v3`). Sans argument : la branche de version en cours.
+*English · [Français](SKILL.fr.md)*
 
-## Règles
+Optional argument: the version or the branch (`3.0`, `v3`). Without an argument: the current version branch. Talk to the
+user in their language.
 
-- Une version majeure (X) ou mineure (Y) naît **seulement** de la fusion d'une branche de version dans `main`, avec un tag
-  annoté `vX.Y.0` **sur le commit de fusion**. Le troisième chiffre compte seul les commits suivants : jamais de tag pour lui.
-- La demande de mise en prod vaut accord pour toute la suite, sans redemander : commits de préparation, push de la
-  branche, fusion, tag de cette version (déplacé de force si la version n'a jamais été en ligne), push de `main`,
-  suppression de la branche de version, en local et sur GitHub. Pour rien d'autre : ni force-push de `main`, ni autre
-  branche, ni autre tag.
-- L'ordre compte : une étape en échec arrête la suite. La branche n'est supprimée qu'une fois le site vérifié en ligne.
-- S'arrêter et demander si : plusieurs branches ou numéros de version sont possibles ; des changements non committés ne
-  viennent pas de cette session ; un conflit avec `main` demande un choix ; un échec ne se corrige qu'en changeant un
-  comportement voulu ; le tag `vX.Y.0` est déjà dans `main` (version déjà livrée).
-- Ne jamais affaiblir un test ni contourner un contrôle pour livrer.
+## Rules
 
-Suivre les étapes avec une liste de tâches. `B` = branche, `V` = `vX.Y.0`.
+- A major (X) or minor (Y) version comes **only** from merging a version branch into `main`, with an annotated `vX.Y.0`
+  tag **on the merge commit**. The third number counts the following commits by itself: never a tag for it.
+- The request to release counts as agreement for everything that follows, without asking again: preparation commits, push
+  of the branch, merge, tag of this version (moved by force if the version has never been online), push of `main`,
+  deletion of the version branch, locally and on GitHub. For nothing else: no force-push of `main`, no other branch, no
+  other tag.
+- Order matters: a failed step stops what follows. The branch is deleted only once the site has been verified online.
+- Stop and ask if: several branches or version numbers are possible; uncommitted changes do not come from this session; a
+  conflict with `main` requires a choice; a failure can only be fixed by changing an intended behaviour; the `vX.Y.0` tag
+  is already in `main` (version already released).
+- Never weaken a test or get around a check in order to release.
 
-## 1. Point de départ
+Follow the steps with a task list. `B` = branch, `V` = `vX.Y.0`.
+
+## 1. Starting point
 
 ```sh
 git status --short && git branch -a && git fetch origin
-git log --oneline B..origin/main         # commits de main absents de la branche
-git merge-base --is-ancestor V origin/main && echo "déjà livrée"
-grep -n "^## " CHANGELOG.fr.md | head -3  # version annoncée
+git log --oneline B..origin/main         # commits in main missing from the branch
+git merge-base --is-ancestor V origin/main && echo "already released"
+grep -n "^## " CHANGELOG.md | head -3    # version announced
 ```
 
-Si `main` a avancé : `git merge origin/main` dans la branche, avant tout le reste.
+If `main` has moved on: `git merge origin/main` into the branch, before anything else.
 
-## 2. Documentation, en anglais et en français
+## 2. Documentation, in English and in French
 
-Relire les documents face à ce que la version change (`git diff --stat origin/main...B`, section du journal), et corriger :
+English is the reference (`X.md`); every document also exists in French (`X.fr.md`), with the same structure and the same
+content. Read the documents against what the version changes (`git diff --stat origin/main...B`, changelog section), and
+correct **both versions** of each:
 
-- `README.md` (anglais) **et** `README.fr.md` (français) : même contenu dans les deux. Vérifier un par un les chiffres
-  (artistes, sous-genres, familles, pays : `stats` de `data/db.json`), les langues, les adresses, les filtres, les
-  fonctions, les commandes et l'arborescence ;
-- `docs/` (en français) : `README.md`, `donnees.md`, `api.md` (et `VERSION` dans `scripts/api.py` si le format change),
-  `langues.md`, `design-system/` ;
-- `CLAUDE.md` : fichiers, commandes, chiffres, règles ;
-- page « À propos » et page de l'API du site, dans chaque langue de l'interface (`src/i18n/`).
+- `README`: check the figures one by one (artists, subgenres, families, countries: `stats` in `data/db.json`), the
+  languages, the addresses, the filters, the features, the commands and the file tree;
+- `docs/`: `README`, `data`, `api` (and `VERSION` in `scripts/api.py` if the format changes), `languages`,
+  `rankings-wanted`, `design-system/`;
+- `CLAUDE`: files, commands, figures, rules; and this skill if the procedure changes;
+- the site's “About” and API pages, in every language of the interface (`src/i18n/`).
 
-Chercher les restes : anciennes adresses, anciens noms de scripts, options retirées. Ne jamais toucher à la ligne
-« Made with ♥ and Claude Code » du pied de page.
+Look for leftovers: old addresses, old script names, removed options. Never touch the “Made with ♥ and Claude Code” line
+in the footer.
 
-## 3. Journal des versions
+## 3. Changelog
 
-`CHANGELOG.md` (anglais) et `CHANGELOG.fr.md` (français), mêmes entrées dans le même ordre :
+`CHANGELOG.md` (English) and `CHANGELOG.fr.md` (French), same entries in the same order:
 
-- titre « Non publié : X.Y.0 (branche …) » / « Unreleased: X.Y.0 (… branch) » → `## X.Y.0 (AAAA-MM-JJ)`, date du jour ;
-- relire `git log --oneline origin/main..B` : chaque évolution visible y figure, en bref, et rien n'y est annoncé qui ait
-  été retiré depuis ;
-- vérifier les chiffres cités.
+- title “Unreleased: X.Y.0 (… branch)” / « Non publié : X.Y.0 (branche …) » → `## X.Y.0 (YYYY-MM-DD)`, today's date;
+- read `git log --oneline origin/main..B` again: every visible change is there, in brief, and nothing is announced that
+  has since been removed;
+- check the figures quoted.
 
-## 4. Images et captures
+## 4. Images and screenshots
 
 ```sh
-python3 scripts/make.py images     # images d'aperçu : chiffres clés à jour
-python3 scripts/make.py captures   # docs/design-system/captures/ et docs/screenshots/
+python3 scripts/make.py images     # preview images: up-to-date key figures
+python3 scripts/make.py captures   # docs/design-system/screenshots/ and docs/screenshots/
 ```
 
-**Regarder** les captures (outil Read), surtout celles des README : page entière, bonne langue, bon thème, rien de cassé.
-Une page ou une fonction nouvelle mérite sa capture : l'ajouter à `CAPTURES` (`scripts/captures.py`) et au tableau de
-`docs/design-system/README.md`.
+**Look at** the screenshots (Read tool), especially those of the READMEs: whole page, right language, right theme, nothing
+broken. A new page or feature deserves its own screenshot: add it to `CAPTURES` (`scripts/captures.py`) and to the table
+in `docs/design-system/README.md` (and `README.fr.md`).
 
-## 5. Contrôles
+## 5. Checks
 
 ```sh
-python3 scripts/check.py; echo "code $?"   # environ 5 minutes
+python3 scripts/check.py; echo "code $?"   # about 5 minutes
 ```
 
-Continuer seulement si le code de sortie est **0** (l'absence de « FAIL » ne suffit pas). Relire aussi
-`data/reports/build-warnings.txt`. Puis committer la préparation, en français, un commit par sujet, et vérifier que
-`git status --short` est vide.
+Continue only if the exit code is **0** (the absence of “FAIL” is not enough). Also read
+`data/reports/build-warnings.txt`. Then commit the preparation, in French, one commit per subject, and check that
+`git status --short` is empty.
 
-## 6. Fusion, tag, publication
+## 6. Merge, tag, publication
 
 ```sh
 git push origin B
 git switch main && git pull --ff-only origin main
-git merge --no-ff B -m "Version X.Y.0 : <résumé en une ligne>" -m "<liste courte des évolutions, et lignes d'attribution>"
-git diff --stat B                                    # vide : main a exactement le contenu contrôlé
-git tag -f -a V -m "Version X.Y.0 : <même résumé>"   # sur le commit de fusion
+git merge --no-ff B -m "Version X.Y.0 : <one-line summary, in French>" -m "<short list of changes, and attribution lines>"
+git diff --stat B                                    # empty: main has exactly the checked content
+git tag -f -a V -m "Version X.Y.0 : <same summary>"  # on the merge commit
 git describe --tags --long --match 'v[0-9]*'         # vX.Y.0-0-g…
-git push --atomic origin main +refs/tags/V           # ensemble : la construction lit le tag pour afficher la version
+git push --atomic origin main +refs/tags/V           # together: the build reads the tag to display the version
 ```
 
-## 7. Vérification du site en ligne
+## 7. Verifying the online site
 
 ```sh
-python3 scripts/verify_live.py; echo "code $?"   # publication GitHub, version et commit servis, pages, API
+python3 scripts/verify_live.py; echo "code $?"   # GitHub publication, version and commit served, pages, API
 ```
 
-Le lancer en tâche de fond (jusqu'à 15 minutes). Code 0 exigé. Regarder aussi une ou deux pages touchées par la version.
+Run it in the background (up to 15 minutes). Exit code 0 required. Also look at one or two pages changed by the version.
 
-En cas d'échec, garder la branche :
+If it fails, keep the branch:
 
-- publication refusée (l'ancien site reste en ligne) : lire le journal (`gh run view … --log-failed`), corriger sur `B`,
-  refaire l'étape 5, puis l'étape 6 (nouvelle fusion, tag déplacé dessus) ;
-- site en ligne mais cassé : prévenir tout de suite l'utilisateur et proposer soit un correctif, soit le retour en arrière
-  (`git revert -m 1 <fusion>`). Le retour en arrière demande son accord.
+- publication refused (the old site stays online): read the log (`gh run view … --log-failed`), fix it on `B`,
+  do step 5 again, then step 6 (new merge, tag moved onto it);
+- site online but broken: tell the user straight away and suggest either a fix or going back
+  (`git revert -m 1 <merge>`). Going back requires their agreement.
 
-## 8. Suppression de la branche
+## 8. Deleting the branch
 
-Seulement après l'étape 7 réussie :
+Only after step 7 has succeeded:
 
 ```sh
 git merge-base --is-ancestor B origin/main && git branch -d B && git push origin --delete B
 git fetch --prune origin && git branch -a
 ```
 
-`git branch -d`, jamais `-D` : son refus signale un commit non fusionné.
+`git branch -d`, never `-D`: its refusal signals an unmerged commit.
 
-## 9. Compte rendu
+## 9. Report
 
-Mettre à jour la mémoire du projet (branche livrée, tag désormais fixe : ne plus le déplacer). Puis dire à
-l'utilisateur, en quelques lignes : version en ligne et adresse, résultat des contrôles, documents mis à jour, branche
-supprimée, et ce qui a été laissé de côté.
+Update the project memory (branch released, tag now fixed: no longer move it). Then tell the user, in a few lines: version
+online and address, result of the checks, documents updated, branch deleted, and anything left aside.

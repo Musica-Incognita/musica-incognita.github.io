@@ -1,4 +1,4 @@
-# Amérique latine : sous-genres et artistes (format : docs/donnees.md, « Format des seeds »).
+# Amérique latine : sous-genres et artistes (format : docs/data.fr.md, « Format des seeds »).
 
 # FAMILY Amérique latine
 

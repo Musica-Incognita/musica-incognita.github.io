@@ -13,7 +13,7 @@ You may share and adapt it for any purpose, including commercially, provided you
 
 - the selection and classification of styles, subgenres and artists, and the choice of albums
   (`data/seeds/`, `data/chart-years.json`);
-- the descriptions of subgenres and their English translations (`data/i18n/`);
+- the descriptions of subgenres and their translations (`data/i18n/`);
 - the corresponding parts of the generated database (`data/db.json` and `assets/db.js`, built by `scripts/build.py`).
 
 The source code (everything else in this repository, mainly `src/` and `scripts/`, and the site built from it)
@@ -24,7 +24,7 @@ is licensed under the MIT License, see [LICENSE](LICENSE).
 | Material | Source | License |
 |---|---|---|
 | Artist and album metadata (countries, dates, identifiers, discographies) | [MusicBrainz](https://musicbrainz.org/) | CC0 1.0 (core data) |
-| Album rankings (positions in published lists) | the publishers listed in [docs/donnees.md](docs/donnees.md#sources) (Rolling Stone, Pitchfork, NME, Paste, Apple Music, Metal Hammer) | cited for reference; the lists belong to their publishers |
+| Album rankings (positions in published lists) | the publishers listed in [docs/data.md](docs/data.md#sources) (Rolling Stone, Pitchfork, NME, Paste, Apple Music, Metal Hammer, Jazzwise, MOJO, Thump) | cited for reference; the lists belong to their publishers |
 | Best-selling albums, categories of non-binary artists | [Wikipedia](https://en.wikipedia.org/) | CC BY-SA 4.0 |
 | Metal and punk bands with female harsh vocalists | [gueuleuses.com](https://gueuleuses.com/) | used as a reference list |
 | Country flags | [Twemoji](https://github.com/twitter/twemoji), © Twitter, Inc. and contributors | CC BY 4.0 |

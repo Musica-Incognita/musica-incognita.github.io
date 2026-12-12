@@ -505,7 +505,7 @@ function apiPage() {
   <li>${T('api.rule_cors')}</li>
   <li>${T('api.rule_updates')}</li>
   <li>${T('common.license')} ${ext(REPO + '/blob/main/LICENSE-DATA.md', 'CC BY 4.0')} : ${T('api.rule_license')}
-  ${T('api.full_documentation')} : ${ext(REPO + '/blob/main/docs/api.md', 'docs/api.md')}.</li>
+  ${T('api.full_documentation')} : ${ext(REPO + '/blob/main/' + T('api.documentation_file'), T('api.documentation_file'))}.</li>
   </ul>`;
 }
 // cartes de familles : colonnes fixes, déplier une carte ne fait rien changer de colonne. Familles proches ensemble,

@@ -1,7 +1,9 @@
 # Composants
 
+*[English](components.md) · Français*
+
 Inventaire des composants du site, avec leur classe CSS, leur anatomie et leurs états. Les variantes mobiles sont
-décrites dans [mobile.md](mobile.md).
+décrites dans [mobile.fr.md](mobile.fr.md).
 
 ## Noms des composants
 
@@ -45,8 +47,8 @@ tableau donne les sélecteurs CSS correspondants.
 
 Tous les composants dimensionnables partagent une seule échelle de cinq crans, **xs, sm, md, lg, xl**, pour prévoir
 les évolutions sans inventer de nouvelles valeurs. Catalogue visuel de tous les composants, dans toutes les tailles et
-variantes : [catalogue en ligne](https://musica-incognita.github.io/docs/design-system/catalogue.html) (généré par
-`scripts/catalogue.py` lors de `scripts/build.py` ; en local : `_site/docs/design-system/catalogue.html`).
+variantes : [catalogue en ligne](https://musica-incognita.github.io/docs/design-system/catalogue.fr.html) (généré par
+`scripts/catalogue.py` lors de `scripts/build.py` ; en local : `_site/docs/design-system/catalogue.fr.html`).
 
 **Fonctionnement.** Une classe `.sz-*` pose des variables locales que les composants lisent avec repli sur leur taille
 actuelle (`var(--c-h, var(--control-h))`) :
@@ -112,7 +114,7 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
 - **Survol** : bordure `--fg`. **Actif** (`.on`, ex. « Classement des albums » sur sa page) : bordure `--fg`, texte 600.
 - Variante **icône seule** `.btn.ic` : carré de `--control-h` (menu, thème, filtres).
 - Utilisé pour : menu (masquer les filtres), « Classement des albums » (avec l'étoile dorée), « Artiste au hasard », thème, filtres
-  (mobile), « Fermer » (tiroir), « Réinitialiser les filtres » (pleine largeur, dans le pied fixe de la colonne des filtres `.side-foot`, toujours actif), « Afficher les 100 suivants ».
+  (mobile), « Fermer » (tiroir), « Réinitialiser les filtres » (pleine largeur, dans le pied fixe de la colonne des filtres `.side-foot`, toujours actif).
 
 ### Contrôle segmenté `.lsw`
 - Pilule bordée `--line` de hauteur `--control-h` (`.sz-sm` dans le menu « Paramètres »), Inter 600 `--t-sm`,
@@ -236,7 +238,7 @@ Variantes :
   générales. Absent de la recherche filtrée (son sous-titre dit déjà les filtres).
 
 ## Cartes de famille `.portal` (accueil)
-- Couleur donnée par l'attribut `data-fam="<famille>"` (règles générées, voir [fondations.md](fondations.md#couleurs-de-famille)).
+- Couleur donnée par l'attribut `data-fam="<famille>"` (règles générées, voir [foundations.fr.md](foundations.fr.md#couleurs-de-famille)).
 - Rayon `--r-md`, coins coupés ; fond `--tint` en clair, mélange de `--mix-tile` (12 %) de la couleur dans `--tile` en sombre.
 - **Titre** `h4` : bande pleine `--fs`, Archivo 800 `--t-lg` / `--lh-card`, texte `--on-fs` ; nombre de styles à droite (Inter 500 `--t-sm`).
 - **Corps** : sous-genres en liste en ligne sans pastille (`--t-sm`, `--fg`, couleur de la famille au survol), chacun
@@ -316,7 +318,7 @@ Variantes :
 ## Petits éléments
 - **Étoile** `.star` : icône SVG au trait (`ICO_STAR`) en `--gold`, avec la liste des classements au survol.
 - **Icône de composition** `.inline-ico` : SVG aligné sur le texte, titre au survol (« Groupe mixte »…).
-- **Drapeau** `.flag` : voir [fondations.md](fondations.md#drapeaux).
+- **Drapeau** `.flag` : voir [foundations.fr.md](foundations.fr.md#drapeaux).
 - **Pied de page** `.foot` (`<footer>`, dans `main` après `.w`, qui s'étire : en bas de l'écran sur une page courte) : filet au-dessus,
   même marge `--foot-p` (15 px) entre le filet et la signature et sous les liens, centré, `--t-xs` `--mut` ; « Made with ♥ and Claude Code »
   (immuable) avec le cœur en `--comp-f`, puis dessous les liens gris `.foot-nav` (À propos, Classement des albums, Carte, API, GitHub ;

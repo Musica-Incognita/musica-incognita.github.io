@@ -4,15 +4,16 @@
 
 **→ https://musica-incognita.github.io/**
 
-![Accueil de Musica Incognita](docs/design-system/captures/web-accueil.png)
+![Accueil de Musica Incognita](docs/screenshots/home-fr.png)
 
 Un site statique pour **découvrir des styles musicaux** : pour chaque sous-genre précis (jungle, city pop, éthio-jazz,
 coldwave, blackgaze…), les artistes incontournables ; pour chaque artiste, **les albums par lesquels commencer** et des
 **liens vers des artistes et des scènes voisines**.
 
 Ce n'est ni un lecteur ni un catalogue exhaustif : une sélection à parcourir, avec pour chaque album un lien de
-recherche Spotify et Tidal. Environ 4 300 artistes, 457 sous-genres répartis en 21 familles, 184 pays ; interface en
-anglais et en français.
+recherche « Écouter » (Tidal, Spotify, YouTube Music, Apple Music, Amazon Music ou Deezer, choisi une fois et retenu,
+modifiable dans les paramètres). Environ 6 300 artistes, 494 sous-genres répartis en 21 familles, 184 pays ; interface
+en anglais (par défaut), en espagnol et en français.
 
 ## Utilisation
 
@@ -27,8 +28,9 @@ aperçu quand on partage le lien.
 - **Recherche** (touche `/`) : artistes, albums, sous-genres. **Artiste au hasard** : un artiste de toute la base.
 - **Carte du monde** : pays colorés selon le nombre d'artistes ; un clic ajoute un pays au filtre, un second l'en retire.
 - **Fiche artiste** : les albums par lesquels commencer (de 1 à 5 selon la discographie et les albums classés, plus si l'artiste a davantage d'albums au classement agrégé), puis
-  les artistes proches et ceux de la même scène.
-- **Langue** : boutons EN / FR ; au premier passage, celle du navigateur ; `?lang=fr` ou `?lang=en` l'impose.
+  les artistes proches : le groupe et ses membres, la famille, les artistes de la même scène.
+- **Paramètres** (roue dentée) : langue, thème, service d'écoute. Au premier passage, la langue du navigateur, sinon
+  l'anglais ; `?lang=en`, `?lang=es` ou `?lang=fr` l'impose.
 - **À propos** (`/about/`) : sources, lien vers chaque classement, licences, date des données.
 
 ## Développement
@@ -56,13 +58,14 @@ n'est pas versionné.
 ```
 src/                 pages, style (tokens du design system), code ; src/static/ : fichiers copiés tels quels
 data/                seeds (sélection éditoriale), i18n, caches, rapports de contrôle
-scripts/             make (point d'entrée), build, check, enrich, charts, logo, icons, og, catalogue
+scripts/             make (point d'entrée), build, check, enrich, charts, logo, icons, og, worldmap, catalogue,
+                     api, captures, verify_live, server
 tests/               tests unitaires ; tests/navigateur/ : tests d'interface (Playwright)
-docs/                données, design system, captures
+docs/                données, design system, captures ; en anglais (X.md) et en français (X.fr.md)
 ```
 
-Documentation : [format des données et procédures](docs/donnees.md) · [API JSON en lecture seule](docs/api.md) · [design system](docs/design-system/) ·
-[sommaire](docs/README.md).
+Documentation : [format des données et procédures](docs/data.fr.md) · [API JSON en lecture seule](docs/api.fr.md) · [design system](docs/design-system/README.fr.md) ·
+[sommaire](docs/README.fr.md).
 Historique des versions : [journal des versions](CHANGELOG.fr.md).
 
 ## Licences et crédits

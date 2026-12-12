@@ -1,4 +1,4 @@
-# Metal : sous-genres et artistes (format : docs/donnees.md, « Format des seeds »).
+# Metal : sous-genres et artistes (format : docs/data.fr.md, « Format des seeds »).
 
 # FAMILY Metal
 

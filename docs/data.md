@@ -1,0 +1,312 @@
+# The data behind Musica Incognita
+
+*English · [Français](data.fr.md)*
+
+Maintenance manual for the database: where the data comes from, how to write it, how to check it. For the interface,
+see [design-system/](design-system/); for using the site, the [README](../README.md).
+
+## Contents
+
+- [Build chain](#build-chain)
+- [Sources](#sources)
+- [Seed format](#seed-format)
+- [Conventions](#conventions)
+- [Where the artists come from](#where-the-artists-come-from)
+- [Supporting files](#supporting-files)
+- [Display rules](#display-rules)
+- [Aggregate ranking](#aggregate-ranking)
+- [Check reports](#check-reports)
+- [Procedures](#procedures)
+
+## Build chain
+
+```
+data/seeds/*.txt ─┐
+data/i18n/en.json ┤
+rankings ─────────┼─ charts.py ─→ data/cache/charts.json ────────┐
+MusicBrainz ──────┴─ enrich.py ─→ data/cache/*.json, raw/*.json ─┴─ build.py ─→ data/db.json + _site/
+```
+
+| Command | Effect |
+|---|---|
+| `python3 scripts/make.py data [stages]` | `charts.py` (rankings), `build.py`, `enrich.py` (MusicBrainz), then `build.py` again. Long, needs the network |
+| `python3 scripts/make.py site` | `build.py` alone: a few seconds, no network |
+| `python3 scripts/make.py check` | builds and checks (see [Check reports](#check-reports)) |
+
+- `charts.py` only downloads and reads the lists; `build.py` attaches their entries to the artist pages. `enrich.py`
+  reads those attachments in `data/db.json` to choose which artists to check: hence a build before it.
+- `enrich.py` is incremental (cache in `data/cache/raw/`): it can be stopped and started again. Stages: `mb` (artists),
+  `mbrg` (albums), `export`, `mbdisc` (size of discographies, after `export`, whose result it reads). Example: `python3 scripts/make.py data mb mbrg export mbdisc`. Caches are written atomically:
+  stopping in the middle of a write does not corrupt them. A network failure (lost connection, repeated 503s) is never cached:
+  the entry is requested again on the next run. `--retry-empty` also requests again the empty searches already cached
+  (`python3 scripts/enrich.py --retry-empty mb mbrg export mbdisc`). `charts.py` stops without writing anything if a list has fewer than 90%
+  of the expected entries (`size` in `data/chart-lists.json`), unless `--force` is given.
+- Identification (`choose()` in `enrich.py`): among the namesakes found by the search, the one whose discography
+  contains albums from the seed. Otherwise (discography not requested), the one MusicBrainz scores highest among the
+  first three plausible candidates (country of the seed, or unknown), with an 8-point bonus for the seed's country
+  (`COUNTRY_BONUS`): a namesake from the same country does not win against a clear gap. A candidate with no country and
+  no matching album is not kept if a namesake from another country scores higher: the name is ambiguous and the artist is
+  left unidentified (then add `[groupe]` or `[solo]` in the seeds). The choice is recomputed without the network:
+  `python3 scripts/enrich.py export`. A namesake these rules cannot settle (artist missing from the results, name
+  written in another alphabet on MusicBrainz) is fixed with `"mbid"` in `data/overrides.json`.
+- Matching an album (`match_album()`): identical title (parentheses ignored), otherwise one title contained in the other
+  (subtitle, artist's name) within 2 years of the seed's year. An album is preferred to an EP or a single with the same
+  title; an EP only ranks equally if the seed says so (`EP`), and for an album in the seed, a single or an EP more than a year away from its year is rejected (title track, reissue). Remixes and other versions
+  (“remix”, “remodel”, “edit”, “version”…) are rejected unless the seed names them. An unmatched album is listed in
+  `verification-report.tsv` (`ALBUM?`).
+- Variables: `MB_GAP` (seconds between two MusicBrainz requests, 1.6 by default); `MB_SCOPE=tout` to check every
+  discography. By default, only the niche scenes (`RISKY_SUBS` in `enrich.py`) are checked.
+  `MB_SCOPE=tout` takes several hours of requests: run it only on purpose.
+- The ranking pages downloaded by `charts.py` (`data/cache/raw/charts/`) stay out of the repository: they are copies of
+  third-party sites, downloaded again if needed.
+- `data/db.json` (full database) is generated and stays out of the repository; the page receives a compact version of it (`assets/db.js`).
+
+## Sources
+
+| Source | Role |
+|---|---|
+| Editorial selection (`data/seeds/*.txt`) | Families, subgenres, artists, albums to start with, links between artists, country, composition |
+| [MusicBrainz](https://musicbrainz.org) (CC0) | Identification of artists, existence and year of albums, check of country and gender, “Active since” date (bands) or date of birth (solo artists), number of studio albums |
+| Rolling Stone 500 (2020), 2000s (2011), 21st century (2025) | Album positions: ★ badges and aggregate ranking |
+| Pitchfork: 1960s, 70s, 80s, 90s, 2000s, 2010s | Same |
+| NME 500 (2013), Paste 300 (2024), Apple Music 100 (2024) | Same |
+| Rolling Stone Metal 100 (2017) and Hip-hop 200 (2022); Metal Hammer: 21st century (100) | Same, with a reduced weight (genre rankings) |
+| Wikipedia, *List of best-selling albums* | “Best sellers” badge and aggregate ranking (like an all-genre ranking) |
+| [gueuleuses.com](https://gueuleuses.com/) | Metal and punk bands whose female singers use harsh vocals (a selection of the best known) |
+| Wikipedia categories, MusicBrainz | Non-binary artists (code `nb`) |
+| National rankings (2026-12): Rolling Stone Deutschland, Argentina, Brasil, Japan and Italia; El País (top 10); Kyunghyang Shinmun & Gaseum Network (Korea); Afisha Daily (post-Soviet countries) | Finding missing artists in non-English-speaking scenes (sources: [Where the artists come from](#where-the-artists-come-from)). No badge and no place in the aggregate ranking |
+| National rankings, second series (2026-12): 台灣流行音樂200最佳專輯 (Taiwan); Rolling Stone Indonesia; Rolling Stone Chile and Nación Rock; Rolling Stone en Español (Colombia); Hürriyet Kelebek (Turkey); Telex and HVG (Hungary); Lust for Life (Netherlands); Espreso (Ukraine); Mr & Mrs 55 and Film Companion (Bollywood); failing that, BestEverAlbums country rankings, completed by an editorial selection | Same for twenty other languages |
+| Female and non-binary artists (2026-12): DigitalDreamDoor (200 Best Albums by Female Artists); The FADER (150 More Great Albums Made by Women); Autostraddle, WhatCulture and Stacker (queer, trans and non-binary artists); LatFem and Ruidosa; Billboard (50 Best Female Latin Pop Artists) | Artists missing from the database |
+
+Only the artist, title, year and position are taken from the rankings. The source is named on every badge and, with a
+link to every list (`url` in `data/chart-lists.json`), on the site's “About” page.
+ListenBrainz (popularity, similar artists) is not used: it requires a personal token.
+RateYourMusic could not be used: the site blocks all automated access (do not try to get around a block).
+
+## Seed format
+
+One file per family, `data/seeds/NN_<family>.txt` (`01_rock.txt` … `21_classical-music.txt`, named after the id), in the order of the
+families; `00_familles.txt` sets that order (place on the home page, colour) and each family's English id. Files are read in alphabetical order.
+The order of the `##` blocks in a file is the order of the family's subgenres on the site (by lineage and by period); the
+order of the lines in a block is the order of its artists (definitions and `@` references mixed). The seeds are written in
+French. Example:
+
+```
+# FAMILY Drum & bass
+## Jungle | 1992-1997 | Description courte du sous-genre.
+Goldie | GB | | Timeless (1995); Saturnz Return (1998) > Rufige Kru, A Guy Called Gerald
+DJ Rap | GB | f | Learning Curve (1999)
+The Hold Steady | US | | * groupe
+Burial | GB | | Untrue (2007) [solo]
+@A Guy Called Gerald : Black Secret Technology
+LTJ Bukem
+```
+
+| Line | Meaning |
+|---|---|
+| `# FAMILY Name \| id` | Declares a family and its English id (address `/family/<id>/`, colour, preview image), in `00_familles.txt` |
+| `# FAMILY Name` | Opens a family already declared (or creates it, with an id derived from the name) |
+| `## Name \| id \| period \| description` | Opens a subgenre. The id, in English (slug of the English name), makes the address `/subgenre/<id>/` and the translation key; period and description may be left empty. A `## Name` already defined in the same family adds to the existing subgenre |
+| `Artist \| country \| composition \| albums > related` | Defines an artist in the current subgenre |
+| `@Artist` or `Artist` alone | Adds an artist already defined elsewhere to the current subgenre |
+| `@Artist : Album` | Same, naming the album to highlight in this subgenre |
+| `# anything else` | Comment |
+
+Fields of an artist line:
+
+- **country**: two-letter ISO code (`GB`, `FR`, `JP`…).
+- **composition** (who the artist is: woman, man, mixed band…): see [Conventions](#conventions).
+- **never a single**: an album is a studio album, a live album, an EP, a compilation or a soundtrack. For an artist
+  known for a single, use the album or EP that contains it, otherwise a compilation by the artist; a title MusicBrainz
+  classes as a single is reported in `build-warnings.txt`, and a test rejects `single` in the seeds. If no record by the
+  artist contains the track: another EP or album by the artist, or a various-artists compilation if there is none.
+- **albums**: `Title (year)` or `Title (year, compil|live|EP|BO)` (`BO`: soundtrack), separated by `;`, in recommended
+  order. `* solo` or `* groupe` instead of albums: an artist added from a ranking, whose albums come from the rankings.
+  The title identifies the album everywhere (rankings, MusicBrainz, API): two albums by one artist have distinct titles,
+  with a detail in parentheses if needed, which rankings and MusicBrainz ignore (“Weezer (Blue Album) (1994); Weezer
+  (Green Album) (2001)”, “Peter Gabriel (III) (1980)”). A repeated title is reported in `build-warnings.txt`.
+- **Straight apostrophe** (`'`) in names and titles; `build.py` straightens those of the rankings.
+- **`> related`**: related artists, separated by commas (editorial links, shown on the artist page). Do not repeat a link
+  that is found automatically (band and member, family, marriage).
+- **`[groupe]` or `[solo]`** at the end of a line: band or solo artist. It takes precedence over MusicBrainz; a
+  disagreement is reported in `build-warnings.txt` (often a namesake: see `"mbid"` in `data/overrides.json`). The type of
+  a `* solo` or `* groupe` line, guessed when the artist was added from a ranking, is only a fallback when MusicBrainz
+  does not give one.
+
+The id (and the address `/artist/<id>/`) is derived from the name: “The Beatles” → `the-beatles`. A name with no Latin
+letter or digit gets an id chosen in `ARTIST_IDS` (`build.py`: “!!!” → `chk-chk-chk`; also for an address already
+published that must be kept: “The La's” → `the-las`); otherwise `build.py` reports it. An artist defined twice is reported,
+and the second line becomes a plain reference. An artist spelled in two ways (“&” or “and”, article “The”) is also
+reported: keep one line and turn the others into `@Artist` references (the address of the page that disappears is not
+redirected).
+
+An artist is defined once, in their main subgenre (the first on their page); their other subgenres cite them with
+`@Artist`, in their own family. The old `# MOVE` and `# ORDER` directives are gone (2026-12): `build-warnings.txt` reports
+them.
+
+## Conventions
+
+- **Composition** (`comp` field; same codes in the address filter, `comp=f,fx`, with `u` for “not verified”):
+  - `f`: woman, or all-female band;
+  - `fx`: mixed band with at least one woman among its permanent members;
+  - `nb`: non-binary person, only on a clear public statement by the artist; when in doubt, change nothing and
+    report it;
+  - `m`: man, or all-male band, only if verified (for a band: the gender of all its permanent members is
+    known);
+  - empty: composition not verified (“Not verified” filter), never “male by default”. At build time, a person whom
+    MusicBrainz lists as male becomes `m` (`composition()` in `build.py`) if the identification is certain: an album from
+    the seeds found on MusicBrainz, an id set by hand (`overrides.json`), or, when the discography was never requested,
+    the same country in the seeds and on MusicBrainz (since version 3: a discography that was requested without any
+    matching album leaves the artist unverified, as it may be a namesake). A person still unverified gets `m` or `f` from
+    the sex or gender of their Wikidata item (P21: man, woman, including trans), if that item is certain: linked by a
+    certain MusicBrainz id or by the seed's country, or found by the title of its article (see “Sources”). Any other value
+    (non-binary, genderqueer…) is only reported in `build-warnings.txt`. A band stays unverified until the seeds say `m`
+    or `fx`.
+  Only official, lasting members count: a backing singer, a guest or a touring musician does not turn a male band into a
+  mixed one (Pink Floyd is `m`). A collective whose members change often, with men and women depending on the album, is
+  `fx`.
+  A band known to have at least one woman and one man is `fx`. A trans woman is coded `f`, a trans man `m`. The artist is
+  classified, not the character: a virtual band by its real members (Gorillaz), a drag artist by their own gender (Verka
+  Serduchka, Big Freedia).
+- **Artists added from rankings**: `* solo` / `* groupe` albums, placed in existing subgenres where possible.
+- **Translations**: every new subgenre, family or ranking has its translation in each `data/i18n/<code>.json`
+  (languages: `docs/languages.md`).
+- **Seeds in French** (subgenre names, descriptions); the English comes from `en.json`.
+
+## Where the artists come from
+
+The seeds were first written in waves of additions, one file per wave; they have been grouped by family since 2026-12
+(the history is in git). The waves, in order:
+
+- **Initial database**: ten genre files (rock, metal, electronic, drum & bass and UK bass, hip-hop, soul jazz blues, folk country pop, French-language, world, experimental and classical).
+- **Iteration 2**: gaps revealed by comparison with the Rolling Stone 500 and Pitchfork rankings, and big names that had been forgotten.
+- **Critics' rankings**: artists in the rankings but missing from the database, all-genre lists first, then metal and hip-hop (Rolling Stone, Metal Hammer); `*` albums taken from the rankings.
+- **Harsh female vocals, trans artists, sales**: metal and punk bands whose female singers use harsh vocals (gueuleuses.com directory), trans and non-binary artists, artists from the best-selling albums (Wikipedia).
+- **Requested additions**: missing artists reported by the user.
+- **Grammys**: winner of Album of the Year, or at least two best-album Grammys, or two Album of the Year nominations.
+- **Countries**: one artist (the best known internationally) for every country missing from the database.
+- **Missing scenes**: a pass over metal, European music, rap outside France and the United States, then every family; scenes spotted in RateYourMusic's classification (consulted by hand: the site blocks automated access).
+- **Classical music**: from medieval music to 20th-century modernism.
+- **National rankings (2026-12)**: artists missing from the database, found in album rankings published in German, Spanish, Portuguese, Japanese, Korean, Italian and Russian, to reduce the bias of English- and French-language sources. Sources: Rolling Stone Deutschland (Die 50 besten deutschen Alben, 2010), Rolling Stone Argentina (Los 100 mejores discos del rock nacional, 2013), El País (Los 50 mejores discos españoles del último medio siglo, 2025, top 10), Rolling Stone Brasil (Os 100 maiores discos da música brasileira, 2007), Rolling Stone Japan (100 Greatest Japanese Rock Albums, 2007), Kyunghyang Shinmun & Gaseum Network (한국대중음악 100대 명반, 2007), Rolling Stone Italia (I 100 dischi italiani più belli di sempre, 2012), Afisha Daily (100 лучших постсоветских альбомов, 2022). Albums: those of the rankings.
+- **National rankings, second series (2026-12)**: artists missing from the database, found in album rankings in Chinese, Indonesian, Spanish, Arabic, Turkish, Polish, Persian, Thai, Vietnamese, Swedish, Norwegian, Dutch, Flemish, Greek, Ukrainian, Danish, Hindi, Czech, Hungarian and Romanian. Sources: 台灣流行音樂200最佳專輯 (1975-1992, Taiwan), Rolling Stone Indonesia (150 Album Indonesia Terbaik, 2007), Rolling Stone Chile (Los 50 mejores discos chilenos, 2008), Nación Rock (51 mejores discos de rock chileno, 2016), Rolling Stone en Español (50 grandes álbumes colombianos del siglo XXI), Hürriyet Kelebek (Türkiye'nin en iyi 100 albümü), Telex (A 100 legfontosabb magyar lemez, 2026) and HVG (Minden idők legjobb magyar lemezei, 2014), Lust for Life (Holland Troef, 2018), Espreso (30 альбомів України, 2021), Mr & Mrs 55 (Top 30 classic Bollywood soundtracks) and Film Companion (albums of the 2010s); where no national critics' ranking was accessible (Sweden, Norway, Denmark, Belgium, Poland, Czech Republic, Romania, Greece, Mexico, Spain, Egypt, Lebanon, Morocco, Tunisia, Syria, Iraq, Iran, India, Thailand, Vietnam): BestEverAlbums country rankings, completed by an editorial selection of the major artists of those scenes. Albums: those of the rankings when they give one.
+- **Female and non-binary artists (2026-12)**: artists missing from the database, found in rankings devoted to women and to queer, trans and non-binary artists. Sources: DigitalDreamDoor (200 Best Albums by Female Artists, 2025), The FADER (150 More Great Albums Made by Women, 2017), Autostraddle (50 best albums of the 2010s by queer and trans musicians), WhatCulture (10 transgender and non-binary musicians), Stacker (50 best albums by LGBTQ musicians), LatFem and Ruidosa (encuesta de discos de artistas latinoamericanas, 2021), Billboard (50 Best Female Latin Pop Artists of All Time, 2025). No French-language critics' ranking was found. NPR (Turning the Tables) and Rolling Stone (Women Who Rock) refuse automated access: not consulted. Albums: those of the rankings when they give one.
+- **Genre and national rankings, third series (2026-12-11)**: artists missing from the database, cited by Rolling Stone Indonesia (150 Album Indonesia Terbaik, 2007), Rolling Stone Brasil (2007), Rolling Stone (50 Best Latin-American Rock Albums, 2023; 100 Greatest Country Albums, 2022), Jazzwise (100 Jazz Albums That Shook the World, 2006), MOJO (50 Greatest Reggae Albums, 2023), Pitchfork (50 Best IDM Albums, 2017; 50 Best Ambient Albums, 2016) and Thump (99 Greatest Dance Albums, 2015). Albums: those of the rankings. Composition: women from MusicBrainz, men inferred from MusicBrainz at build time; bands not verified.
+- **Solo careers (2026-12-12)**: members of bands in the database who released under their own name at least one studio album with an article in 5 or more Wikipedia languages (Wikidata: P463 / P527, then P175), a search completed with the members known to MusicBrainz (P434). A leader already represented by their band (Jimi Hendrix, Santana, John Mayall…) has no second page.
+- **Supergroups (2026-12-11)**: bands formed by members already known elsewhere, from the list in Wikipedia's (fr) “Supergroupe” article; only those that released at least one studio album, not those brought together for a concert, a tour or a charity project. Each is linked with “>” to the bands and artists of its members present in the database (Chickenfoot: Van Halen, Joe Satriani, Red Hot Chili Peppers); supergroups already present were given the same links. Composition based on the permanent members.
+
+## Supporting files
+
+| File | Content |
+|---|---|
+| `data/i18n/en.json` | English translation of families, subgenres (name and description), countries and ranking names, by id. A subgenre without a translation is shown in French and reported in `build-warnings.txt` |
+| `data/chart-years.json` | Years of ranked albums that the sources do not give (key `Artist\|Title`) |
+| `data/year-checks.json` | Differences between seed and MusicBrainz years already examined (key `Artist\|Title`: `seed`, `mb`, `note`): no longer reported in `build-warnings.txt` as long as those two years do not change |
+| `data/cache/wikidata.json` | Wikipedia articles by MusicBrainz id, in every language of the site (`enrich.py wiki`, Wikidata, CC0): `{mbid: [{"q": item, "wiki": {language: title}, "cc", "year", "sex" (P21), "human"}]}`. Several items (a Wikidata error): `build.py` keeps the one whose year is within two years of the artist's. Link on the artist page: article in the chosen language, otherwise in English, otherwise in another language of the site. An artist without an article in any language of the site keeps those of all other languages (`other_articles()`, cache `data/cache/raw/wikidata_other.json`); `wiki_fallback()` chooses: the country's language (`COUNTRY_LANGS`) if it is written in the Latin alphabet, otherwise a major language in the Latin alphabet (`LATIN_WIKIS`), otherwise the country's language (Korean, Russian…), otherwise another one; the language is shown after the title |
+| `data/cache/members.json` | Past and present members of the identified bands (`enrich.py members`, MusicBrainz “member of band” relationship, without guests): `{band id: [{"mbid", "name", "spans": [[joined, left]]}]}`; `null` as the leaving date: still a member. Cache: `data/cache/raw/mb_members.json` |
+| `data/cache/family.json` | Family links between artists in the database (`enrich.py family`, Wikidata): `[[artist, artist, link]]`, `parent` (the first is the parent of the second), `sibling`, `relative` (cousin, uncle, in-law) or `spouse` (marriage) |
+| `data/cache/wikidata-names.json` | Same thing, by artist id, for artists that no item links through their MBID (Mk.gee…): item found by the exact title of an article in English, French or Spanish (name alone or followed by a musical disambiguation suffix: “(musician)”, “(groupe)”…), only a person with a music profession or a band, kept if it is the only candidate, if its country or year confirms the artist page (country of the seeds, birth at least 12 years before the first album or formation before it), if its type agrees and if none of its articles carries a suffix unrelated to music (`name_match()` in `enrich.py`; search cache: `data/cache/raw/wikidata_titles.json`). Failing that, search by item name (label or alias, also in the languages of the country), with the same checks. Also contains the items set by `q` in `overrides.json` |
+| `data/overrides.json` (optional) | Corrections by artist, in alphabetical order of id: `{"artist-id": {"country": "FR", "comp": "f", "mbid": "…", "wiki": {"fr": "…"}, "q": "Q…", "not_members": ["…"], "members": ["…"], "album_mbid": {"title": "…"}, "family": ["…"], "not_family": ["…"], "note": "…"}}`. `family` and `not_family` add a family link, or remove a family or marriage link (artist ids; one of the two artists is enough). `members` (band): members who have a page but whom MusicBrainz knows under another name (MF DOOM is “Zev Love X” in KMD) or does not list (Damon Albarn in Gorillaz). `album_mbid` sets the MusicBrainz id of an album, by title, when another record by the artist has the same one (the two *Plastic Ono Band* albums of 11 December 1970); read by `enrich.py export`. `not_members` (band): artists whom MusicBrainz counts as members and who are not for us (a tour, no album recorded with the band). `q` sets the Wikidata item, or the list of items for the two halves of a duo with no shared article (“Miss Kittin & The Hacker”: both links are shown) (different country, romanised name, leader of a band without an article…), read by `enrich.py wiki`; `wiki` sets the Wikipedia articles, in any language (`null`: none). `country` and `comp` (composition) take precedence over the seeds; `mbid` sets the MusicBrainz id (`null`: do not identify), read by `enrich.py` (run `enrich.py mb export` again: `mb` fetches an id missing from the search results); `note`: the reason (in French) |
+| `data/chart-lists.json` | Rankings used, in display order: `id`, `name` (full name, publisher before the comma), `short` (label), `url` (“About” page), `size` (size expected by `charts.py`), `weight` (0.5 for a genre or national list; 1 by default), `sales` (sales list), `note` |
+| `data/chart-fixes.json` | Corrections to ranking credits: `album_titles` (title misspelled by a ranking -> exact title), `artist_aliases` (artist names in the rankings that differ from those in the database), `album_artist`, `not_an_artist` (compilation credits), `notes` |
+| `album_artist` (`data/chart-fixes.json`) | Album credited to a name other than its artist's, by album (producer's compilation, a band's album credited to its leader); in addition, only the NME lists have their artist and album columns swapped when the artist is unknown |
+
+## Display rules
+
+- **Albums on an artist page**, according to the size of the discography (studio albums counted on MusicBrainz, `mbdisc`
+  stage): 1 album for 3 studio albums or fewer, 2 for 4 to 6, 3 beyond that or if the discography is unknown.
+  An artist with at least 2 ranked albums shows them (up to 5, `MAX_ALBUMS`); with 3 or more ranked albums, only those are
+  kept. Ranked albums come first.
+  Albums in the aggregate ranking are always shown, even beyond 5 (up to 9 for Bob Dylan since the ranking grew to 1,000 albums): every
+  line of the ranking leads to an artist page that cites the album, and the ranking's album filters rely on that page.
+- **Related artists**: first the artist's band (or, for a band, its members who have a page), then the other members of
+  that band (`band_links()`, from `data/cache/members.json`; all kept, and at least 3 other related artists after them), then their family (`family_links()`, from
+  `data/cache/family.json`: parents, children, siblings, cousins…), their spouses (marriage, even ended; not partners), then editorial links (`> related`),
+  then the same scene, by number of shared subgenres;
+  when equal, by distance (`distance()`): gap between the median years of their albums, plus 10 years if the country
+  differs, in steps of 5 years; then the order of the seeds (best known first). 10 per artist, and at least 3 from each of
+  their subgenres (`pick_related()`), even if that goes beyond 10.
+- **Order of the artists** in a subgenre: the order of its lines in the seeds, the genre's essentials first. An artist
+  added later goes in the right place, not at the end of the block: never in the first third, then by how well known they
+  are (number of Wikimedia pages of their Wikidata item). Elsewhere (family, search, map, related artists when
+  equal): order of definition in the seeds, family by family.
+
+## Aggregate ranking
+
+Every position is worth points (1st = 1 point); the best-placed album has the lowest average. A place in a ranking's
+top 3 counts three times in the average, a place from 4th to 10th twice. Rankings devoted to one genre or one country
+(Rolling Stone Metal, Jazzwise, Rolling Stone Italia…) weigh half as much (`weight` in `data/chart-lists.json`): a
+position there is worth twice the points, and being listed counts for only 0.5. Albums with a total weight of at least 2
+(for example two all-genre rankings) form the top of the ranking: when averages are equal, the greater weight comes first,
+then the best positions; a perfect tie = joint place. Albums with a lower weight follow, by decreasing weight, then by
+average. The ranking stops at 1,000 albums (`AGG_MAX`), or at the last full hundred if there are fewer; the page shows it
+by hundreds. The best-sellers list counts as an all-genre ranking. Filters apply to the ranking.
+
+This calculation is documented here only: the ranking page shows neither score nor explanation, by editorial choice.
+
+An album cited by a single genre or national list (weight 0.5) does not make it into the 1,000 albums: the albums of a
+single all-genre list already fill them. Those lists mostly give badges on artist pages.
+
+Coverage by family and leads for new rankings: `docs/rankings-wanted.md`.
+
+## Check reports
+
+In `data/reports/`, versioned so that changes can be followed from one update to the next:
+
+| File | Written by | Content | Expected |
+|---|---|---|---|
+| `build-warnings.txt` | `build.py` | Years that differ from MusicBrainz, unknown references, duplicates, missing translations | To be read again after every change to the seeds |
+| `charts-artistes-absents.tsv` | `build.py` | Ranking credits that no artist page covers | Empty, apart from compilations |
+| `verification-report.tsv` | `enrich.py` | Albums not found, country or gender that differ according to MusicBrainz | To be examined case by case |
+
+`check.py` (even with `--static`, so on every deployment) also rejects: a ranking album missing from its artist page, an
+artist without an album, a ranking credit without an artist page (apart from compilations), a missing English translation
+of a country or ranking. `python3 scripts/make.py check` also checks the interface and the built site (tokens, files, one
+page per address, rendering compared with the last commit).
+
+## Procedures
+
+**Adding an artist**
+
+1. In the seed file of their family, under the right `## Subgenre`: `Name | country | composition | Album (year); …`.
+2. `python3 scripts/make.py site`, then read `data/reports/build-warnings.txt`.
+3. Optional: `python3 scripts/make.py data mb mbrg export mbdisc` to have MusicBrainz verify them.
+
+**Adding a subgenre**
+
+1. `## Name | id | period | description` in its family's file, in its place among the other blocks, followed by its
+   artists. Id: the English name in lower case, words joined by hyphens (`psychedelic-rock`).
+2. Its translation in `data/i18n/en.json` (`"subgenres": {"id": ["Name", "Description."]}`).
+3. `python3 scripts/make.py site`: `build-warnings.txt` reports a missing translation.
+
+**Renaming an artist, a subgenre or a family**
+
+An artist: the id (and the address) follows the name. A subgenre or family: only the name changes, the English id (and
+the address) stays, unless it is changed too. Since version 3, old addresses are no longer redirected: a link already
+shared leads to the 404 page. Rename sparingly, and release a new major version if many addresses change.
+
+**Moving a subgenre to another family**
+
+Move its `##` block (with its lines) to its place in the other family's file. The subgenre's address does not change (it
+comes from its id).
+
+**Adding a ranking**
+
+Criteria (decided by the user, 2026-12-10):
+
+- **Access**: a public page that can be read without getting around a block (no RateYourMusic, no NPR, no site closed to
+  robots). A Wikipedia page that reproduces the list is accepted when the original site refuses robots; the source cited
+  is still the original publisher.
+- **Source**: a recognised publication or institution, with a numbered ranking (not an unordered selection). No retailer
+  (Fnac…), no readers' poll.
+- **Size**: at least about 50 albums.
+- **Weight**: 1 for an all-genre list, 0.5 for a genre or national list.
+- **No duplicates**: a newer version of the same list replaces the old one.
+- The artists it cites that are missing from the database are added to the seeds: `charts-artistes-absents.tsv` stays
+  empty (apart from compilations).
+
+1. In `charts.py`: a parser that returns `{rank: (artist, album, year)}`, added to `lists` in `main()`. A list in a Wikipedia table is read with `wp_table()` (language, page, columns).
+2. Its entry in `data/chart-lists.json` (name, label, address, size, `weight` at 0.5 for a genre or national ranking). An
+   artist credited differently from the database (“Zucchero Fornaciari”) goes into `artist_aliases` in
+   `data/chart-fixes.json`.
+3. The English name in `data/i18n/en.json` (`charts`) if needed.
+4. `python3 scripts/make.py data`, then read `charts-artistes-absents.tsv`.

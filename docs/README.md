@@ -1,45 +1,52 @@
-# Documentation de Musica Incognita
+# Musica Incognita documentation
 
-| Document | Contenu |
+*English · [Français](README.fr.md)*
+
+Every document exists in English (`name.md`, the reference) and in French (`name.fr.md`), with the same structure: a
+change is made in both (checked by `tests/test_docs.py`).
+
+| Document | Content |
 |---|---|
-| [donnees.md](donnees.md) | Données : chaîne de fabrication, sources, format des seeds, conventions, règles d'affichage, classement agrégé, rapports de contrôle, procédures (ajouter un artiste, un sous-genre, un classement) |
-| [api.md](api.md) | API statique en lecture seule (`/api/*.json`) : adresses et format |
-| [design-system/](design-system/) | Interface : fondations (tokens, couleurs de famille, typographie), composants et échelle de tailles, gabarits de pages, web et mobile, constats ; [catalogue en ligne](https://musica-incognita.github.io/docs/design-system/catalogue.html) |
-| [screenshots/](screenshots/) | Captures utilisées par les README |
+| [data.md](data.md) | Data: build chain, sources, seed format, conventions, display rules, aggregate ranking, check reports, procedures (adding an artist, a subgenre, a ranking) |
+| [api.md](api.md) | Read-only static API (`/api/*.json`): addresses and format |
+| [languages.md](languages.md) | Site languages: files, interface texts, loading, adding a language |
+| [rankings-wanted.md](rankings-wanted.md) | Rankings: coverage by family, leads, rejected lists |
+| [design-system/](design-system/) | Interface: foundations (tokens, family colours, typography), components and size scale, page templates, desktop and mobile, findings; [online catalogue](https://musica-incognita.github.io/docs/design-system/catalogue.html) |
+| [screenshots/](screenshots/) | Screenshots used by the READMEs |
 
-Les commandes sont réunies dans `scripts/make.py` (`site`, `check`, `serve`, `images`, `captures`, `data`, `all`) ; les licences
-dans [LICENSE](../LICENSE) (code) et [LICENSE-DATA.md](../LICENSE-DATA.md) (contenu éditorial).
+The commands are gathered in `scripts/make.py` (`site`, `check`, `serve`, `images`, `captures`, `data`, `all`); the licenses
+are in [LICENSE](../LICENSE) (code) and [LICENSE-DATA.md](../LICENSE-DATA.md) (editorial content).
 
-## Construction et publication
+## Building and publishing
 
-`python3 scripts/build.py` (ou `make.py site`) construit `_site/` à partir de `src/` et `data/` ; le dossier est vidé
-à chaque fois et n'est pas versionné.
+`python3 scripts/build.py` (or `make.py site`) builds `_site/` from `src/` and `data/`; the folder is emptied every time
+and is not versioned.
 
 ```
-_site/index.html, 404.html       pages (gabarit src/index.html)
-_site/a/, g/, f/, ranking/…      une page par adresse, avec titre, description et image d'aperçu en anglais
-_site/robots.txt                 moteurs de recherche exclus (avec <meta name="robots" content="noindex">)
-_site/assets/app.css, app.js     copies de src/style.css et src/app.js
-_site/assets/db.js               données (window.MI_DB, base compacte)
-_site/docs/design-system/        catalogue des composants
-_site/api/                       API statique (JSON, scripts/api.py)
-_site/…                          copie de src/static/ : polices, logo, icônes, manifeste, images d'aperçu, favicon
+_site/index.html, 404.html       pages (template src/index.html)
+_site/artist/, subgenre/, …      one page per address, with title, description and preview image in English
+_site/robots.txt                 search engines excluded (with <meta name="robots" content="noindex">)
+_site/assets/app.css, app.js     copies of src/style.css and src/app.js
+_site/assets/db.js               data (window.MI_DB, compact database)
+_site/docs/design-system/        component catalogue
+_site/api/                       static API (JSON, scripts/api.py)
+_site/…                          copy of src/static/: fonts, logo, icons, manifest, preview images, favicon
 ```
 
-`app.css`, `app.js` et `db.js` sont appelés avec `?v=<empreinte>` : après une mise à jour, les visiteurs ne
-retéléchargent que ce qui a changé. Les autres fichiers (polices, logo, icônes, images d'aperçu) changent rarement et
-n'ont pas d'empreinte. En local : `./serve.sh` (Linux, macOS) ou `serve.bat` (Windows), qui appellent `make.py serve --open` : le site est
-servi comme GitHub Pages et le navigateur s'ouvre (le site ne s'ouvre pas en `file://`).
+`app.css`, `app.js` and `db.js` are requested with `?v=<hash>`: after an update, visitors download again only what has
+changed. The other files (fonts, logo, icons, preview images) rarely change and have no hash. Locally: `./serve.sh`
+(Linux, macOS) or `serve.bat` (Windows), which call `make.py serve --open`: the site is served like GitHub Pages and the
+browser opens (the site cannot be opened with `file://`).
 
-À chaque push sur `main`, GitHub Actions (`.github/workflows/pages.yml`) lance `build.py`, `check.py --static` et les
-tests d'interface (`tests/navigateur/`, Playwright et son Chromium sans affichage) avec Python 3.12, puis publie
-`_site/` sur GitHub Pages ; un contrôle ou un test en échec bloque la publication. Le job de construction n'a que des droits de lecture ; seul celui
-de publication peut déployer. Les actions sont épinglées par empreinte de commit.
+On every push to `main`, GitHub Actions (`.github/workflows/pages.yml`) runs `build.py`, `check.py --static` and the
+interface tests (`tests/navigateur/`, Playwright and its headless Chromium) with Python 3.12, then publishes
+`_site/` to GitHub Pages; a failed check or test blocks publication. The build job has read-only rights; only the
+publishing job can deploy. Actions are pinned by commit hash.
 
-## Mise en production d'une version
+## Releasing a version
 
-Une version majeure ou mineure (`X.Y.0`) naît de la fusion d'une branche de version dans `main`, avec un tag `vX.Y.0` sur
-le commit de fusion. Marche à suivre complète (documentation, journal, captures, contrôles, fusion, vérification en ligne,
-suppression de la branche) : [.claude/skills/mise-en-prod/SKILL.md](../.claude/skills/mise-en-prod/SKILL.md).
-`python3 scripts/verify_live.py` attend la publication, puis vérifie que le site public sert bien la version et le commit
-voulus et que ses pages principales s'affichent sans erreur.
+A major or minor version (`X.Y.0`) comes from merging a version branch into `main`, with a `vX.Y.0` tag on the merge
+commit. Full procedure (documentation, changelog, screenshots, checks, merge, online verification, deletion of the
+branch): [.claude/skills/mise-en-prod/SKILL.md](../.claude/skills/mise-en-prod/SKILL.md).
+`python3 scripts/verify_live.py` waits for the publication, then checks that the public site serves the expected version
+and commit and that its main pages display without errors.

@@ -919,6 +919,7 @@ def write_site(payload, db):
     ds.mkdir(parents=True)
     shutil.copy(ROOT / "docs" / "design-system" / "catalogue.css", ds)
     catalogue.write(ds / "catalogue.html", ver["app.css"])
+    catalogue.write(ds / "catalogue.fr.html", ver["app.css"], fr=True)
     import api  # API statique en lecture seule : _site/api/ (scripts/api.py, docs/api.md)
     api.write(SITE / "api", db, SITE_URL)
     return len(urls)

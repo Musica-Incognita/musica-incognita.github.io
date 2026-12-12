@@ -1,4 +1,4 @@
-# Classique moderne, expérimental & BO : sous-genres et artistes (format : docs/donnees.md, « Format des seeds »).
+# Classique moderne, expérimental & BO : sous-genres et artistes (format : docs/data.fr.md, « Format des seeds »).
 
 # FAMILY Classique moderne, expérimental & BO
 

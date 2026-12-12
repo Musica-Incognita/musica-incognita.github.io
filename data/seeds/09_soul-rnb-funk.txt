@@ -1,4 +1,4 @@
-# Soul, R&B & funk : sous-genres et artistes (format : docs/donnees.md, « Format des seeds »).
+# Soul, R&B & funk : sous-genres et artistes (format : docs/data.fr.md, « Format des seeds »).
 
 # FAMILY Soul, R&B & funk
 

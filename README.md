@@ -11,23 +11,25 @@ blackgaze…), the essential artists; for each artist, **the albums to start wit
 neighbouring scenes**.
 
 It is neither a player nor an exhaustive catalogue: it is a selection to browse, with a “Listen” search link for every
-album (Tidal, Spotify, YouTube Music, Apple Music, Amazon Music or Deezer, chosen once and remembered, changeable in the settings). About 4,300 artists, 457 subgenres in 21 families, 184 countries; the interface is in English,
-Spanish and French.
+album (Tidal, Spotify, YouTube Music, Apple Music, Amazon Music or Deezer, chosen once and remembered, changeable in the settings).
+About 6,300 artists, 494 subgenres in 21 families, 184 countries; the interface is in English (by default), Spanish and
+French.
 
 ## Using the site
 
 Every artist, subgenre and family has its own address (`/artist/the-beatles/`, `/subgenre/jungle/`, `/family/rock/`) and its own
 preview when the link is shared.
 
-- **Filters**: country, line-up (♀ female, ♀♂ mixed, ♂ male, ⚲ non-binary), ranked album ★, album decade, styles.
+- **Filters**: country, composition (♀ female, ♀♂ mixed, ♂ male, ⚲ non-binary), ranked album ★, album decade, styles.
   Several values of one filter combine with OR, different filters with AND; they stay in the address.
 - **Navigation**: style tree on the left (names open the pages, checkboxes filter; a drawer on mobile), families on
   the home page, links on every page, aggregate album ranking (`/ranking/`) in the header.
 - **Search** (`/` key): artists, albums, subgenres. **Random artist**: an artist from the whole database.
 - **World map**: countries coloured by number of artists; a click adds a country to the filter, a second click removes it.
 - **Artist page**: the albums to start with (1 to 5, depending on the discography and ranked albums; more if the artist has more albums in the aggregate ranking), then related
-  artists and artists from the same scene.
-- **Language**: EN / FR buttons; on the first visit, the browser’s language; `?lang=fr` or `?lang=en` forces one.
+  artists: the band and its members, relatives, artists from the same scene.
+- **Settings** (gear): language, theme, listening service. On the first visit, the browser’s language, otherwise English;
+  `?lang=en`, `?lang=es` or `?lang=fr` forces one.
 - **About** (`/about/`): sources, a link to every ranking, licenses, date of the data.
 
 ## Development
@@ -55,12 +57,13 @@ versioned.
 ```
 src/                 pages, style (design tokens), code; src/static/: files copied as is
 data/                seeds (editorial selection), i18n, caches, check reports
-scripts/             make (entry point), build, check, enrich, charts, logo, icons, og, catalogue
+scripts/             make (entry point), build, check, enrich, charts, logo, icons, og, worldmap, catalogue,
+                     api, captures, verify_live, server
 tests/               unit tests; tests/navigateur/: interface tests (Playwright)
-docs/                data, design system, screenshots
+docs/                data, design system, screenshots; in English (X.md) and French (X.fr.md)
 ```
 
-Documentation, in French: [data format and procedures](docs/donnees.md) · [read-only JSON API](docs/api.md) · [design system](docs/design-system/) ·
+Documentation: [data format and procedures](docs/data.md) · [read-only JSON API](docs/api.md) · [design system](docs/design-system/) ·
 [contents](docs/README.md).
 Release history: [changelog](CHANGELOG.md).
 

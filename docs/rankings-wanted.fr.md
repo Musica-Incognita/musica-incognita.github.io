@@ -1,7 +1,9 @@
 # Classements : couverture et pistes
 
+*[English](rankings-wanted.md) · Français*
+
 Document de travail : familles et langues encore peu couvertes par les classements, et listes à examiner. Les règles
-de choix d'une liste (accès, source, taille, poids) et la procédure d'ajout sont dans `docs/donnees.md` (« Ajouter un
+de choix d'une liste (accès, source, taille, poids) et la procédure d'ajout sont dans `docs/data.fr.md` (« Ajouter un
 classement »). L'historique des recherches et des intégrations reste dans git.
 
 ## Couverture par famille

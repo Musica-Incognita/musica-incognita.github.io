@@ -1,7 +1,7 @@
 # Ordre des familles (menu latéral). Leur colonne et leur couleur à l’accueil sont fixées dans src/app.js (FAM_COLS, FAM_COLOR).
 # Une famille absente de cette liste se place après, dans l'ordre où les seeds la rencontrent.
 # « | identifiant » : identifiant anglais de la famille (adresse /f/<identifiant>/, couleur, image d'aperçu).
-# Une famille par fichier (01_rock.txt …) : l'ordre des blocs ## et des lignes y est celui du site (docs/donnees.md).
+# Une famille par fichier (01_rock.txt …) : l'ordre des blocs ## et des lignes y est celui du site (docs/data.fr.md).
 
 # FAMILY Rock | rock
 # FAMILY Punk | punk

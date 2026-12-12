@@ -1,0 +1,344 @@
+# Foundations
+
+*English · [Français](foundations.fr.md)*
+
+All the values below are CSS variables from the `:root` block of `src/style.css`, unless stated otherwise.
+
+## Principles (header comment of `src/style.css`)
+
+| Axis | Statement |
+|---|---|
+| Voice | Everyday: an independent record shop, for browsing through the bins |
+| Idea | The coloured dividers of a record bin: every family has its colour, carried over to its pages |
+| Image | The wall of families in solid colours on the home page; numbered, tinted sleeves for albums |
+| Colour | White / near-black ink; family colour (oklch, one hue per family); slate grey for links; gold for ★ |
+| Typography | Archivo 800 (headings) + Inter (text); Righteous for the site name only |
+| Layout | Top bar + filters on the left; pages open with a tinted band, then the content; mobile: filters in a drawer, tables as cards |
+
+## Themes
+
+- `color-scheme: light dark`: the theme follows the system (“Auto”, the default). The “Settings” menu in the header
+  forces a theme (“Light”, “Dark”: `data-theme="light"` or `"dark"` on `<html>`, remembered in `localStorage`
+  under `mi-theme`; “Auto” removes both).
+- Every neutral colour is written `light-dark(<light>, <dark>)`.
+- A small inline script in the `<head>` applies the remembered theme before the page is displayed, to avoid a flash.
+- Browser bar (mobile): two `<meta name="theme-color">` (light and dark `--bg`) follow the system;
+  a forced theme gives both of them its colour (`paintTheme()`).
+
+## Neutral and semantic colours
+
+| Token | Light | Dark | Use |
+|---|---|---|---|
+| `--bg` | `#ffffff` | `#121214` | Background of the content, the header and buttons |
+| `--page` | `#f4f4f7` | `#0c0c0e` | Page background (filter column) |
+| `--fg` | `#16161a` | `#ececf0` | Main text |
+| `--mut` | `#62626c` | `#a2a2ae` | Secondary text, counters, labels |
+| `--line` | `#e4e4ea` | `#2a2a31` | Rules, borders of buttons and pills |
+| `--line-strong` | `#8e8e98` | `#686874` | Border of input fields |
+| `--soft` | `#eaeaef` | `#1c1c21` | Hover in floating menus and on quiet buttons |
+| `--box` | `#f4f4f7` | `#18181c` | Quiet backgrounds: infobox, row hover, artist pills, home page band |
+| `--tile` | `#ffffff` | `#2a2a31` | Base of family cards in dark mode |
+| `--input` | `#fff` | `#1a1a1f` | Background of fields and floating menus |
+| `--link` | `#4a5068` | `#b4b8c8` | Links (neutral slate grey), keyboard focus, ticked boxes, badge of the Filters button; equals `--fc` on the pages of a family, a subgenre or an artist (`main[data-fam]`), in each subgenre of the filtered search (`.fres[data-fam]`) and for the artist of a row in the aggregate ranking (`table.rk td[data-fam]`) |
+| `--gold` | `#8f6200` | `#f0c050` | Star of ranked albums and text of ranking badges |
+| `--goldbg` | `#fff4d6` | `#3a2e10` | Background of ranking badges and of the “Active filters” band |
+| `--svc-tidal` / `-ink` | `#000000` / `#ffffff` | `#ffffff` / `#000000` | Tidal listening link (background / text) |
+| `--svc-spotify` / `-ink` | `#1ed760` / `#000000` | same | Spotify listening link |
+| `--svc-youtube` / `-ink` | `#ff0033` / `#ffffff` | same | YouTube Music listening link |
+| `--svc-apple` / `-ink` | `#fa2d48` / `#ffffff` | same | Apple Music listening link |
+| `--svc-amazon` / `-ink` | `#34dde6` / `#000000` | same | Amazon Music listening link |
+| `--svc-deezer` / `-ink` | `#a238ff` / `#ffffff` | same | Deezer listening link |
+| `--comp-f` | `#b0279f` | `#f08ae0` | Female icon, heart in the footer |
+| `--comp-m` | `#2f63b0` | `#8cb4f0` | Male icon |
+| `--comp-nb` | `#18866a` | `#6fd6b4` | Non-binary icon |
+| `--comp-u` | `--mut` | `--mut` | Icon for an unverified composition |
+| `--on-fc` | `#ffffff` | (identical) | White text on a dark family fill |
+| `--ink` | `#16161a` | (identical) | Ink text on a light family fill |
+| `--shade` | `#000` | (identical) | Base colour of shadows and of the scrim |
+| `--scrim` | `--shade` at 47% | (identical) | Scrim behind the filter drawer (mobile) |
+| `--logo` | `url(logo.svg)` | `url(logo.svg)` | Logo in front of the site title (the same in both themes) |
+
+Light greys: three clearly distinct levels (perceived difference ΔE OKLab × 100), with no grey in between:
+
+| Level | Tokens | Light value | Difference from the previous level |
+|---|---|---|---|
+| Background | `--bg`, `--input`, `--tile` | `#ffffff` | — |
+| Surface | `--page`, `--box` | `#f4f4f7` | 3.2 |
+| Hover | `--soft` | `#eaeaef` | 3.0 (6.2 on white) |
+| Rule | `--line` | `#e4e4ea` | borders only |
+
+`--page` and `--box` have the same value in light mode (filter column and home page band side by side) but not in dark
+mode, where the page is darker than the content and the quiet backgrounds lighter: two tokens for two roles.
+Before December 2026, `#f7f7fa`, `#f4f4f6` and `#f1f1f5` were only 0.9 apart: three nearly identical greys side by side.
+A new grey must be at least 2 away from the existing levels, or reuse one of them.
+
+## Family colours
+
+Every family of styles has a hue (oklch angle). On load, the JavaScript (`famVars()`) derives variables from it and
+writes them to a generated style sheet (`<style id="fam-colors">`), as `[data-fam="<family>"]{…}` rules. Setting
+`data-fam` on an element is enough to give it a family's colour: `#main` (current page) and each `.portal` card on the
+home page. The default values (hue 45°, home page and ranking) are declared in the `:root` of `src/style.css`. No `style`
+attribute is used.
+
+| Variable | Role |
+|---|---|
+| `--fcl` / `--fcd` | Text and rule colour, light / dark version |
+| `--fsl` / `--fsd` | Fill (solid background) under text, light / dark version |
+| `--tbl` | Base of the background tint in the light theme |
+| `--on-fs` | Colour of the text placed on the fill: `--on-fc` (white) or `--ink` (ink) |
+| `--fc` | `light-dark(--fcl, --fcd)`: card titles, album numbers |
+| `--fs` | `light-dark(--fsl, --fsd)`: band of family cards, caption of the infobox, rule of the family, subgenre and artist bands |
+| `--tint` | Tinted background of the family, subgenre and artist bands (`.ph.fam`): `--mix-tint` (11%) of the colour in `--bg`; dark cards: `--mix-tile` (12%) in `--tile` |
+
+**Computing the vivid colours** (`vivid()`, `solid()`):
+- text and rules: lightness 0.49 in light mode, 0.75 in dark mode, with the highest chroma an sRGB screen can display
+  (capped at 0.21 and 0.18);
+- fill: the most vivid colour possible, either dark under white text (contrast 5:1) or light under ink text (7:1). The
+  light one wins as soon as it reaches 80% of the dark one's chroma, except for blues and purples (240 to 300°). For
+  greens and cyans (120 to 235°), the light fill is limited to a lightness of 0.80 and a chroma of 0.15, to avoid a
+  fluorescent effect. A family can force the light fill (`light: true`, as pop does);
+- some families use a fixed **tone** rather than a vivid colour (`TONES`): black (metal), brown (hip-hop, French-language
+  rap), burgundy (country & folk), olive (bass music), petrol (Middle East), slate (modern classical), beige (classical
+  music: off-white fill under dark `--ink` text, taupe text and rules). The black fill gets slightly lighter in the dark
+  theme. As metal's grey blends in with the text, its links are bold (`--fw-bold`), except those in the breadcrumb and the
+  footer.
+
+**Rainbow rule** (`--rainbow`, computed by the generated style sheet and copied into `:root` for display before that computation and for the catalogue;
+an interface test checks that they are equal): horizontal gradient of the families' vivid colours (lightness 0.66), sorted
+by hue starting from red, under the home page band and the page bands other than families, subgenres and artists (with the
+`--box` background). Families with a tone do not appear in it.
+
+**Arrangement on the home page** (`FAM_COLS`): three fixed columns of seven families, each with its own range:
+1. red to purple: guitars and African-American music;
+2. pink, yellow and brown: pop, electronic and rap;
+3. green to turquoise: music from around the world and classical.
+
+Values read in the rendered page (light theme for the fill):
+
+| Col. | Family | Id | Hue | Type | Light text `--fcl` | Dark text `--fcd` | Fill `--fsl` | Text on the fill |
+|---|---|---|---|---|---|---|---|---|
+| 1 | Rock | `rock` | 25° | vivid | `oklch(0.49 0.193 25)` | `oklch(0.75 0.146 25)` | `oklch(0.57 0.224 25)` | white `--on-fc` |
+| 1 | Metal | `metal` | 0° | “black” tone | `oklch(.30 0 0)` | `oklch(.84 0 0)` | `oklch(.20 0 0)` | white `--on-fc` |
+| 1 | Punk | `punk` | 50° | vivid | `oklch(0.49 0.126 50)` | `oklch(0.75 0.161 50)` | `oklch(0.73 0.177 50)` | ink `--ink` |
+| 1 | Country & folk | `country-folk` | 12° | “wine” tone | `oklch(.45 .15 12)` | `oklch(.76 .11 12)` | `oklch(.42 .14 12)` | white `--on-fc` |
+| 1 | Soul, R&B & funk | `soul-rnb-funk` | 308° | vivid | `oklch(0.49 0.210 308)` | `oklch(0.75 0.163 308)` | `oklch(0.58 0.288 308)` | white `--on-fc` |
+| 1 | Jazz | `jazz` | 280° | vivid | `oklch(0.49 0.210 280)` | `oklch(0.75 0.127 280)` | `oklch(0.49 0.286 280)` | white `--on-fc` |
+| 1 | Blues | `blues` | 264° | vivid | `oklch(0.49 0.210 264)` | `oklch(0.75 0.124 264)` | `oklch(0.49 0.276 264)` | white `--on-fc` |
+| 2 | Pop | `pop` | 352° | vivid, light fill forced | `oklch(0.49 0.197 352)` | `oklch(0.75 0.171 352)` | `oklch(0.74 0.180 352)` | ink `--ink` |
+| 2 | French chanson & pop | `french-chanson-pop` | 328° | vivid | `oklch(0.49 0.210 328)` | `oklch(0.75 0.180 328)` | `oklch(0.75 0.250 328)` | ink `--ink` |
+| 2 | Electronic | `electronic` | 95° | vivid | `oklch(0.49 0.098 95)` | `oklch(0.75 0.149 95)` | `oklch(0.88 0.175 95)` | ink `--ink` |
+| 2 | Drum & bass | `drum-bass` | 112° | vivid | `oklch(0.49 0.105 112)` | `oklch(0.75 0.161 112)` | `oklch(0.9 0.193 112)` | ink `--ink` |
+| 2 | Bass music | `bass-music` | 105° | “olive” tone | `oklch(.45 .09 105)` | `oklch(.80 .10 105)` | `oklch(.45 .09 105)` | white `--on-fc` |
+| 2 | Hip-hop | `hip-hop` | 55° | “brown” tone | `oklch(.44 .09 55)` | `oklch(.76 .08 60)` | `oklch(.45 .095 55)` | white `--on-fc` |
+| 2 | French-language rap | `french-language-rap` | 35° | “brown” tone | `oklch(.44 .09 35)` | `oklch(.76 .08 40)` | `oklch(.45 .095 35)` | white `--on-fc` |
+| 3 | Reggae & Caribbean | `reggae-caribbean` | 190° | vivid | `oklch(0.49 0.082 190)` | `oklch(0.75 0.126 190)` | `oklch(0.8 0.134 190)` | ink `--ink` |
+| 3 | Latin America | `latin-america` | 165° | vivid | `oklch(0.49 0.100 165)` | `oklch(0.75 0.153 165)` | `oklch(0.74 0.150 165)` | ink `--ink` |
+| 3 | Africa | `africa` | 146° | vivid | `oklch(0.49 0.145 146)` | `oklch(0.75 0.180 146)` | `oklch(0.7 0.150 146)` | ink `--ink` |
+| 3 | Middle East, Maghreb & Asia | `middle-east-maghreb-asia` | 195° | “petrol” tone | `oklch(.45 .08 195)` | `oklch(.80 .08 195)` | `oklch(.45 .085 195)` | white `--on-fc` |
+| 3 | European music | `european-music` | 212° | vivid | `oklch(0.49 0.083 212)` | `oklch(0.75 0.127 212)` | `oklch(0.8 0.135 212)` | ink `--ink` |
+| 3 | Modern classical, experimental & soundtracks | `modern-classical-experimental` | 235° | “slate” tone | `oklch(.45 .05 235)` | `oklch(.80 .04 235)` | `oklch(.46 .05 235)` | white `--on-fc` |
+| 3 | Classical music | `classical-music` | 80° | “ivory” tone | `oklch(.50 .045 80)` | `oklch(.88 .035 80)` | `oklch(.93 .03 80)` (dark: `oklch(.88 .035 80)`) | dark `--ink` |
+## Typography
+
+| Token | Value |
+|---|---|
+| `--disp` | `"Archivo", system-ui, sans-serif` (headings, figures) |
+| `--txt` | `"Inter", system-ui, -apple-system, "Segoe UI", sans-serif` (text) |
+| `--brand-font` | `"Righteous", var(--disp)` (site name in the header and preview images; file reduced to the letters of the name) |
+| `--flag` | `"Twemoji Country Flags"` (flags only) |
+| `--mono` | `ui-monospace, "SF Mono", Menlo, Consolas, monospace` (code: system fonts, nothing to download) |
+
+Fonts are self-hosted in `src/static/assets/fonts/` (served from `assets/fonts/`) (no request to Google), declared by the `@font-face` rules at the top of
+`src/style.css`: variable files, one per alphabet (Latin, extended Latin, Vietnamese; plus Cyrillic and Greek for
+Inter), each downloaded only if the page contains a character in its range. The two Latin files are preloaded
+(`<link rel="preload">` in `src/index.html`). Available weights: Archivo 700 to 800; Inter 400 to 700.
+Licenses: `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`, `OFL-Righteous.txt`.
+
+**Weights**
+
+| Token | Value | Main uses |
+|---|---|---|
+| `--fw-regular` | 400 | Running text, cross of selections, subtitles of section headings |
+| `--fw-medium` | 500 | Buttons, search field, ranking badge, infobox headers |
+| `--fw-semibold` | 600 | Group headings, table headers, active button, names in tables, language selector |
+| `--fw-bold` | 700 | `h3` section headings, infobox title, card titles |
+| `--fw-black` | 800 | Site title, page titles, family cards, figures and positions |
+
+**Size scale**
+
+| Token | Value | Main uses |
+|---|---|---|
+| `--t-2xs` | 11 px | xs pills (component scale) |
+| `--t-xs` | 12 px | Counters, sm pills, footer, positions in rankings |
+| `--t-sm` | 13 px | Group headings (filters, table headers, infobox subheadings), breadcrumb, infobox, “Active filters” band, subgenres in cards |
+| `--t-ui` | 14 px | Buttons, menus, md pills, tables, filter column |
+| `--t-body` | 15 px | Running text |
+| `--t-lead` | 16 px | Leads (`p.lead`), search field, album titles, album numbers |
+| `--t-md` | 18 px | Infobox caption, ranks in the ranking; `h3` on mobile |
+| `--t-lg` | 22 px | `h3`, site title, titles of family cards |
+| `--t-xl` | 24 to 36 px (`clamp`, 2.6 vw) | Figures in the home page band |
+| `--t-2xl` | 30 to 46 px (`clamp`, 4.2 vw) | `h2` (page title) |
+| `--t-3xl` | 32 to 56 px (`clamp`, 4.6 vw) | Home page title |
+| `--t-title-mob` | 14 to 18 px (`clamp(--t-ui, 4.4 vw, --t-md)`) | Site title on mobile |
+
+**Line heights and tracking**
+
+| Token | Value | Use |
+|---|---|---|
+| `--lh-none` | 1 | Site title, language buttons, `/` key, composition icons |
+| `--lh-tight` | 1.05 | Page titles |
+| `--lh-card` | 1.1 | Titles of family cards |
+| `--lh-snug` | 1.2 | `h3`, md pills, infobox caption |
+| `--lh-body` | 1.55 | Running text |
+| `--tr-display` | −0.025 em | Page titles |
+| `--tr-title` | −0.015 em | `h3`, site title, family cards, figures |
+| `--tr-caps` | 0.04 em | EN / FR buttons |
+
+**Text styles**
+
+| Element | Style |
+|---|---|
+| `h2` (page title) | Archivo 800, `--t-2xl`, `--lh-tight`, `--tr-display` |
+| `h3` (section) | Archivo 700, `--t-lg`, `--lh-snug`, `--tr-title`, top margin `--s-7`; an optional `<small>` in Inter 400 `--t-ui` `--mut` |
+| Site title | Righteous 400 (`--brand-font`), `--t-brand` (30 px), line height 1, on two lines, vinyl at `--logo-size` (56 px), left-aligned with the content of the filter column (`--s-6` margin); 80 px header |
+| `p.lead` (lead) | `--t-lead`, `--text-w` (72 characters) wide at most |
+| Group heading | Inter 600 `--t-sm`: filter labels (`--fg`), table headers and infobox subheadings (`--mut`) |
+| `.sub-t`, `.hat` (subtitle, introduction of a list) | `--t-ui`, `--mut` |
+| `.crumb` (breadcrumb) | `--t-sm`, `--mut`, links in the same colour |
+| `.meta`, `.empty` | `--mut` |
+| Body | Inter `--t-body` / `--lh-body`, colour `--fg` |
+| Links | `--link` (the family's colour on its pages and for artists in the ranking, slate grey elsewhere), not underlined, except the grey links in text (paragraphs, `td.t` outside any `[data-fam]`: home page, About, API; not the filtered search), permanently underlined with a faded line (`--link-line`) and in medium weight; underlined on hover (offset `--underline-offset`, 3 px) |
+
+## Spacing (4 px steps)
+
+| `--s-0` | `--s-1` | `--s-2` | `--s-3` | `--s-4` | `--s-5` | `--s-6` | `--s-7` | `--s-9` |
+|---|---|---|---|---|---|---|---|---|
+| 2 px | 4 px | 8 px | 12 px | 16 px | 20 px | 24 px | 32 px | 48 px |
+
+(`--s-8`, 40 px, removed: no longer used since the margin under the footer moved to `--s-5`, then to `--foot-p`.)
+
+Side margin of the content: `--gutter` = `clamp(16px, 3vw, 40px)`. Top margin of the home page band: `--hero-pad` =
+`clamp(--s-6, 3.5 vw, --s-9)`.
+
+## Radii, strokes, shadows, focus
+
+| Token | Value | Use |
+|---|---|---|
+| `--r-sm` | 6 px | Menu options, `/` key |
+| `--r-md` | 12 px | Floating menus, family cards, infobox, filter band, mobile cards |
+| `--r-lg` | 16 px | lg and xl `.card` cards (reserved) |
+| `--r-pill` | 999 px | Buttons, fields, pills, language selector |
+| `--bw` | 1 px | Borders and rules |
+| `--bw-strong` | 2 px | Keyboard focus outline |
+| `--bw-accent` | 4 px | Coloured rule under the page and home page bands |
+| `--shadow-pop` | `0 10px 30px`, `--shade` at 13% | Floating menus |
+| `--shadow-drawer` | `2px 0 24px`, `--shade` at 27% | Filter drawer (mobile) |
+| `--ring` | 4 px halo, `--fg` at 8% | Focus of input fields |
+| `--row-hover` | `--fg` at 4% | Background of a hovered album row (`ol.al`) |
+| `--focus-offset` | 2 px | Offset of the focus outline |
+| `--underline-offset` | 3 px | Offset of link underlines |
+| `--link-line` | 45% | Share of the link colour in the permanent underline of grey links in text |
+| `--o-dim` | 0.4 | Opacity of a dimmed element (`.dim`) |
+| `--o-soft` | 0.7 | Opacity of the cross of selections (1 on hover) |
+
+Keyboard focus (`:focus-visible`): `--bw-strong` outline in `--link`, offset by `--focus-offset`. Fields use instead a
+multicoloured border (`--rainbow` under a transparent border) and the grey `--ring` halo.
+
+## Dimensions
+
+The three scales `--ctl-h-*`, `--icon-*` and `--check-*` feed the xs to xl sizes of the components (see
+[components.md](components.md#size-scale)); the default tokens (`--control-h`, `--icon`, `--check`) point to their md step.
+
+| Token | Desktop | Mobile | Use |
+|---|---|---|---|
+| `--ctl-h-xs` … `--ctl-h-xl` | 28 / 32 / 40 / 48 / 56 px | 32 / 36 / 44 / 48 / 56 px | Scale of control heights (buttons, fields, language selector) |
+| `--icon-xs` … `--icon-xl` | 14 / 16 / 20 / 24 / 28 px | same | Icon scale |
+| `--check-xs` … `--check-xl` | 12 / 14 / 16 / 20 / 24 px | same | Checkbox scale |
+| `--control-h` | 40 px (`--ctl-h-md`) | 44 px | Default height of ordinary buttons and fields |
+| `--control-h-lg` | 48 px (`--ctl-h-lg`) | 48 px | Main search field |
+| `--icon` | 20 px (`--icon-md`) | 20 px | Icons of buttons and of the magnifying glass |
+| `--logo-size` | 56 px | 36 px | Logo in front of the title |
+| `--check` | 16 px (`--check-md`) | 20 px (`--check-lg`) | Checkboxes |
+| `--header-h` | 85 px | (automatic height) | Height of the header |
+| `--foot-p` | 15 px | 15 px | Top and bottom margin of the footer (`--s-4` minus `--bw`) |
+| `--side-w` | 260 px | (drawer) | Width of the filter column |
+| `--infobox-w` | 300 px | 100% | Width of the infobox (subgenre) |
+| `--info-col-w` | 380 px | 100% | General information column (artist and subgenre pages) |
+| `--band-h` / `--foot-h` | measured | - | Heights of the band and the footer, written by `src/app.js` (`#dyn` style sheet): height of the sticky `.pg-box` block |
+| `--info-unit` | computed | 0 | Share of height of one line of text in the artist page infobox (block in 10 shares) |
+| `--cap-p` | `--s-4` minus half of `--sub-h`, plus `--cap-more`; between `--s-1` and `--s-4` | `--s-4` | Top and bottom margin of the infobox caption |
+| `--sub-h` | measured | 0 | Height of the artist page subtitle (bands or members; at least one line) |
+| `--cap-more` | `--s-1` (0 below 640 px high) | 0 | Margin added above and below the caption |
+| `--cap-h` | computed | computed | Height of that caption, taken off the block before it is shared out |
+| `--v-lines` | 1 | 1 | Lines of text reserved per value in the artist page infobox (2 on `tr.l2`) |
+| `--crumb-shift` | `--gutter` / -2 | same | Outdent of the breadcrumb to the left of the title in page bands |
+| `--set-w` | 288 px | 288 px | “Settings” menu, same width in every language (the longest, Spanish, fits each setting on one line) |
+| `--rk-pos-w` | 30 em | (cards) | “Positions in the rankings” column of the aggregate ranking |
+| `--rk-pos-lines` | 3 | (cards) | Minimum height of a row in the aggregate ranking, in lines of positions |
+| `--wt-lines` | 2 | (cards) | Minimum height of a row in artist and subgenre tables, in lines of text |
+| `--rk-bleed` | −½ `--gutter` | 0 | How far the aggregate ranking extends into the page margins |
+| `--search-w` | 720 px | (full width) | Maximum width of the search |
+| `--col-min` | 340 px | (one column) | Minimum width of a column of cards on the home page |
+| `--text-w` | 72 ch | 72 ch | Maximum width of a lead |
+| `--label-w` | 40% | 40% | Label column of the infobox |
+| `--menu-h` | 280 px | 280 px | Maximum height of a drop-down list |
+| `--sugg-h` | 60 vh | 60 vh | Maximum height of search suggestions |
+| `--drawer-w` | (unused) | `min(330px, 86vw)` | Width of the filter drawer |
+| `--viewport-h` | 100 vh | 100 vh | Screen height (filter column, layout) |
+| `--chev`, `--chev-gap`, `--chev-bw`, `--chev-rot` | 6 px, 5 px, 1.6 px, 45° | same | Chevron of the style tree: size, margin, stroke, angle (closed: `-45°`, open: `45°`) |
+| `--clip-lines` | 2 | same | Visible lines of a closed `.clip` block |
+| `--inline-ico-size`, `--inline-ico-shift` | 1 em, −0.14 em | same | Composition icon: height and vertical shift |
+| `--star-shift` | −0.22 em | same | Star of ranked albums in text: vertical shift (optically centred on “Title (year)”) |
+| `--dur` | 0.2 s | 0.2 s | Duration of transitions (chevrons, drawer) |
+
+## Stacking (z-index)
+
+| Token | Value | Element |
+|---|---|---|
+| `--z-sticky` | 4 | Family rule stuck under the header (`.ph-line`) |
+| `--z-header` | 5 | Sticky header |
+| `--z-menu` | 10 | Floating menus (suggestions, multiple-choice lists) |
+| `--z-scrim` | 15 | Scrim of the drawer (mobile) |
+| `--z-drawer` | 20 | Filter drawer (mobile) |
+
+## Values allowed as they are
+
+Outside the `:root` block, only these structural values are still written directly (they describe a geometry, not a
+design choice): `0`; `1` (full opacity, `flex:1`, `border-image` slicing); `-1` in a `calc()` that negates a token;
+`100%`, `1fr`, `minmax(0, …)`; centring with `top:50%` + `translateY(-50%)`; `width:1%` (column fitted to its content);
+`-105%` (drawer off screen); grid line numbers (`grid-area`); the four columns of figures in the home page band; the
+`800px` threshold of media queries (a CSS variable cannot be used there); the geometry of SVG icons (`viewBox`,
+`stroke-width`). Everything else goes through a token. The automatic check also looks for unitless numbers (weights,
+z-index, line heights, angles).
+
+
+Transitions are turned off when the system asks for reduced motion (`prefers-reduced-motion`).
+
+## Icons
+
+- **Composition** (`ICO`, inline SVG, 1 em high, 1.7 stroke): female ♀ (`--comp-f`), male ♂ (`--comp-m`), mixed
+  (both side by side), non-binary (circle and line, `--comp-nb`), not verified (question mark, `--comp-u`). Always SVG, never Unicode characters, for
+  alignment.
+- **Buttons**: line SVG (`stroke-width` 2 to 2.4, rounded ends) in `currentColor`: menu, magnifying glass, die
+  (“Random artist”), star (“Album ranking”), cogwheel (“Settings”), filters, copy, tick, cross.
+- **Star** (`ICO_STAR` in `app.js`): line SVG like the other icons, in `--gold` (`.star`), marks ranked albums; in text,
+  size and baseline of the composition icons (`--inline-ico-size`, `--inline-ico-shift`).
+- **Chevron** of the families in the filters: a small angle drawn in CSS (border), which rotates when opened.
+
+## Logo
+
+A charcoal vinyl record with grooves, a colour-wheel label (pink, orange, green, blue, purple), soft reflections and a
+marked light edge. A single logo, legible on a light background as well as on a near-black one (the former dark variant,
+now the only logo). Files, in `src/static/` (copied into the site by `build.py`): `assets/logo.svg` (tab and header, generated by
+`scripts/logo.py`) and its derivatives, generated by `scripts/icons.py`:
+- transparent background: `assets/logo-32.png`, `logo-192.png`, `logo-512.png` (the 512 is used as the GitHub avatar), `favicon.ico`;
+- opaque `#121214` background (the dark theme's): `apple-touch-icon.png` at the root (180 px, record at 86%, iOS home
+  screen, which handles transparency badly) and `assets/icon-maskable-512.png` (record at 72%, within the safe zone of
+  masked Android icons).
+It is displayed at `--logo-size` in front of the title “Musica Incognita”.
+
+## Flags
+
+Country emoji drawn by the Twemoji Country Flags font (`--flag`, Unicode range of flags only), so that they also show on
+Windows and Linux. They come before the country name (`countryF()`), separated by a non-breaking space. CC BY 4.0 license,
+credited in an HTML comment and in the README, never in the footer.

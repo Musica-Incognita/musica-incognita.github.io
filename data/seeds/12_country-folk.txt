@@ -1,4 +1,4 @@
-# Country & folk : sous-genres et artistes (format : docs/donnees.md, « Format des seeds »).
+# Country & folk : sous-genres et artistes (format : docs/data.fr.md, « Format des seeds »).
 
 # FAMILY Country & folk
 

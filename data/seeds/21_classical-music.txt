@@ -1,4 +1,4 @@
-# Musique classique : sous-genres et artistes (format : docs/donnees.md, « Format des seeds »).
+# Musique classique : sous-genres et artistes (format : docs/data.fr.md, « Format des seeds »).
 # Pour les compositeurs, l'« album » est l'œuvre, datée de sa composition ou de sa création (usage de RateYourMusic).
 
 # FAMILY Musique classique

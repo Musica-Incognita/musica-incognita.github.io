@@ -15,7 +15,7 @@ Version de rupture : les anciennes adresses ne sont plus redirigées.
 - Paramètres des filtres en anglais (`country`, `comp`, `decade`, `subgenre`, `ranked`).
 - Anciens liens (`#/…`, alias, `?fem=1`) : plus de redirection.
 - API version 4 : identifiants de classements en anglais, vocabulaire aligné sur le site (`ranking.json`, `source`,
-  `rank`), composition en codes des seeds (champ `comp`) ; liens entre un groupe et ses membres (`band-member`,
+  `rank`), composition en toutes lettres ; liens entre un groupe et ses membres (`band-member`,
   `same-band`), entre parents (`family`) et entre époux (`spouse`).
 
 **Données**
@@ -86,6 +86,11 @@ Version de rupture : les anciennes adresses ne sont plus redirigées.
 - En-tête un peu plus haut, pied de page un peu plus fin.
 - Mobile : plus de défilement inutile sur les pages courtes.
 - Page 404 avec l'en-tête complet du site : recherche, artiste au hasard, classement, carte et paramètres.
+
+**Documentation**
+- Anglais d'abord : chaque document, règle et procédure existe désormais en anglais (`X.md`, la référence) et en français
+  (`X.fr.md`).
+- Catalogue des composants en anglais et en français ; captures en anglais.
 
 ## 2.5.x (publiée en continu depuis le 2026-12-10)
 

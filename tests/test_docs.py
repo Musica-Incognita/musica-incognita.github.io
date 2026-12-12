@@ -1,0 +1,56 @@
+"""Documentation en deux langues : chaque document existe en anglais (X.md, la référence) et en français (X.fr.md), avec la
+même structure, et ses liens mènent à des fichiers et des titres qui existent."""
+import re
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+SINGLE = {"LICENSE-DATA.md"}  # texte de licence : anglais seulement
+DOCS = [p for p in [*ROOT.glob("*.md"), *(ROOT / "docs").rglob("*.md"), *(ROOT / ".claude").rglob("*.md")]]
+
+
+def lines(p):
+    """Lignes du document hors blocs de code."""
+    return re.sub(r"^```.*?^```", "", p.read_text(encoding="utf-8"), flags=re.M | re.S).split("\n")
+
+
+def shape(p):
+    """Structure comparable : niveaux des titres, nombre de lignes de tableau, de puces, d'étapes et de blocs de code."""
+    ls = lines(p)
+    return {"titres": [len(m[1]) for x in ls if (m := re.match(r"(#+) ", x))],
+            "tableaux": sum(x.startswith("|") for x in ls), "puces": sum(bool(re.match(r"\s*- ", x)) for x in ls),
+            "étapes": sum(bool(re.match(r"\s*\d+\. ", x)) for x in ls), "code": p.read_text(encoding="utf-8").count("\n```")}
+
+
+def anchors(p):
+    """Ancres des titres, comme GitHub les calcule."""
+    return {re.sub(r"[^\w\- ]", "", re.sub(r"^#+ ", "", x).lower()).replace(" ", "-") for x in lines(p) if x.startswith("#")}
+
+
+class DeuxLangues(unittest.TestCase):
+    def test_chaque_document_dans_les_deux_langues(self):
+        for p in DOCS:
+            if p.name not in SINGLE:
+                other = p.with_name(p.name.replace(".fr.md", ".md") if p.name.endswith(".fr.md") else p.name[:-3] + ".fr.md")
+                self.assertTrue(other.exists(), f"{other.relative_to(ROOT)} manque")
+                self.assertIn(f"]({other.name})", p.read_text(encoding="utf-8"), f"{p.relative_to(ROOT)} : lien vers l'autre langue")
+
+    def test_meme_structure(self):
+        for p in DOCS:
+            if p.name not in SINGLE and not p.name.endswith(".fr.md"):
+                self.assertEqual(shape(p), shape(p.with_name(p.name[:-3] + ".fr.md")), p.relative_to(ROOT))
+
+    def test_liens(self):
+        for p in DOCS:
+            for target in re.findall(r"\]\(([^)\s]+)\)", "\n".join(lines(p))):
+                if re.match(r"https?:|mailto:", target):
+                    continue
+                name, _, anchor = target.partition("#")
+                dest = p.parent / name if name else p
+                self.assertTrue(dest.exists(), f"{p.relative_to(ROOT)} : {target}")
+                if anchor:
+                    self.assertIn(anchor, anchors(dest), f"{p.relative_to(ROOT)} : {target}")
+
+
+if __name__ == "__main__":
+    unittest.main()

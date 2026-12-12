@@ -1,49 +1,51 @@
-# Mise en page sur ordinateur (plus de 800 px)
+# Desktop layout (more than 800 px)
 
-![Accueil sur ordinateur](captures/web-accueil.png)
+*English · [Français](web.fr.md)*
 
-## Grille générale
+![Home page on desktop](screenshots/web-home.png)
+
+## General grid
 
 ```
-┌──────────────────────────────────── en-tête (85 px, collant) ───────────────────────────────────┐
-│ ◉ Musica Incognita      [ 🔍 Chercher un artiste…            / ]  ⚄ Artiste au hasard   ★ Classement  EN|FR  ☾ │
+┌───────────────────────────────────── header (85 px, sticky) ────────────────────────────────────┐
+│ ◉ Musica Incognita      [ 🔍 Search for an artist…      / ]  ⚄ Random artist  ★ Album ranking  ◍ Map  ⚙ │
 ├──────────────┬──────────────────────────────────────────────────────────────────────────────────┤
-│ Filtres      │ (Filtres actifs)                                                                 │
-│ 260 px       │ ┌ bandeau teinté pleine largeur ─────────────────────────────────────────────┐   │
-│ collant,     │ │ fil d'Ariane / titre / sous-titre                                           │   │
-│ défile       │ └──────────────────────────── filet 4 px couleur de famille ──────────────────┘   │
-│ seul         │ contenu (marges latérales --gutter : 16 à 40 px)          ┌ infobox 300 px ┐      │
-│              │ (fiche artiste : colonne d'informations 380 px collée à droite, du bandeau au pied)   │
-│ fond --page  │ fond --bg, filet gauche --line                            └────────────────┘      │
+│ Filters      │ (Active filters)                                                                 │
+│ 260 px       │ ┌ full-width tinted band ────────────────────────────────────────────────────┐   │
+│ sticky,      │ │ breadcrumb / title / subtitle                                               │   │
+│ scrolls      │ └──────────────────────────── 4 px rule, family colour ───────────────────────┘   │
+│ on its own   │ content (side margins --gutter: 16 to 40 px)              ┌ 300 px infobox ┐      │
+│              │ (artist page: 380 px information column against the right edge, band to footer)   │
+│ bg --page    │ bg --bg, left rule --line                                 └────────────────┘      │
 └──────────────┴──────────────────────────────────────────────────────────────────────────────────┘
 ```
 
-- `.layout` : grille `--side-w` (260 px) + reste. Le bouton ☰ masque la colonne (`body.side-off`), le contenu prend
-  alors toute la largeur ; le choix est mémorisé.
-- La colonne des filtres est collante sous l'en-tête et défile seule (barre de défilement fine) ; son en-tête
-  (« Filtres » et bouton de repli, sans marge haute) reste fixe quand elle défile ; « Réinitialiser les filtres » est
-  séparé du reste par l'espacement seul (pas de filet).
-- `main` : fond `--bg`, filet gauche `--line`, marge basse `--foot-p` (comme au-dessus de la signature du pied de page). Contenu dans `.w` avec des marges `--gutter`.
-  Le filet du pied de page va de la colonne des filtres au bord droit de l'écran (marges `--gutter` intérieures).
+- `.layout`: `--side-w` (260 px) grid + the rest. The ☰ button hides the column (`body.side-off`), and the content then
+  takes the full width; the choice is remembered.
+- The filter column is sticky under the header and scrolls on its own (thin scrollbar); its header
+  (“Filters” and fold button, no top margin) stays fixed when it scrolls; “Reset filters” is separated from the rest by
+  spacing alone (no rule).
+- `main`: `--bg` background, `--line` left rule, `--foot-p` bottom margin (as above the footer's signature). Content in `.w` with `--gutter` margins.
+  The footer's rule runs from the filter column to the right edge of the screen (inner `--gutter` margins).
 
-## En-tête
-- Une ligne de `--header-h` (85 px), collante, fond `--bg`, filet bas `--line`, marges `0 --s-6`, écart `--s-3`.
-- Ordre : logo + titre (dans la colonne des filtres, alignés à gauche sur son contenu) · recherche (prend toute la place restante) · « Artiste au hasard » · « Classement des albums » ·
-  « Carte » · « Paramètres » (roue dentée : thème et langue). Les boutons ont la largeur de leur texte, avec le même
-  écart `--s-3` entre chacun et avec la recherche.
-- Écran moyen, pour rester sur une ligne : « Carte » et « Artiste au hasard » en icône seule de 801 à 1 250 px, et aussi
-  « Classement des albums » de 801 à 1 000 px (libellé en infobulle).
-- Colonne des filtres : titre « Filtres » et, à droite, bouton pour la replier (flèche vers l'extérieur) ; repliée, elle
-  devient un rail de `--rail-w` qui ne garde que le bouton menu (☰). Ouverture et fermeture animées en JS (largeur,
-  `--dur-side`, `--ease-side` ; aucune animation si l'utilisateur réduit les animations), état mémorisé (`mi-side`).
-- Les éléments propres au mobile (bouton « Filtres », en-tête du tiroir, voile) sont masqués ; le bloc mobile les affiche.
+## Header
+- One `--header-h` (85 px) line, sticky, `--bg` background, `--line` bottom rule, `0 --s-6` padding, `--s-3` gap.
+- Order: logo + title (in the filter column, left-aligned with its content) · search (takes all the remaining space) · “Random artist” · “Album ranking” ·
+  “Map” · “Settings” (cogwheel: theme and language). Buttons are as wide as their text, with the same
+  `--s-3` gap between each of them and the search.
+- Medium screen, to stay on one line: “Map” and “Random artist” as icons only from 801 to 1,250 px, and also
+  “Album ranking” from 801 to 1,000 px (label in a tooltip).
+- Filter column: “Filters” title and, on the right, a button to fold it (arrow pointing outwards); once folded, it
+  becomes a `--rail-w` rail that keeps only the menu button (☰). Opening and closing are animated in JS (width,
+  `--dur-side`, `--ease-side`; no animation if the user asks for reduced motion), state remembered (`mi-side`).
+- Mobile-only elements (“Filters” button, drawer header, scrim) are hidden; the mobile block shows them.
 
-## Contenus
-- **Accueil** : bandeau centré, puis cartes de familles en colonnes de `--col-min` (340 px) minimum (`.cols`, `auto-fit`), écart
-  `--s-4` ; trois colonnes sur un grand écran.
-- **Infobox** : flotte à droite du texte (300 px), le texte et les listes l'entourent.
-- **Tableaux** : vrais tableaux, en-têtes visibles, survol de ligne.
+## Content
+- **Home page**: centred band, then family cards in columns of at least `--col-min` (340 px) (`.cols`, `auto-fit`), `--s-4`
+  gap; three columns on a large screen.
+- **Infobox**: floats to the right of the text (300 px), with text and lists flowing around it.
+- **Tables**: real tables, visible headers, row hover.
 
-## Points de rupture
-- 800 px : passage à la mise en page mobile (voir [mobile.md](mobile.md)).
-- La largeur des colonnes de l'accueil s'adapte sans point de rupture (`minmax(--col-min, 1fr)`).
+## Breakpoints
+- 800 px: switch to the mobile layout (see [mobile.md](mobile.md)).
+- The width of the home page columns adapts without a breakpoint (`minmax(--col-min, 1fr)`).

@@ -1,7 +1,12 @@
 # Langues
 
+*[English](languages.md) · Français*
+
 Le site est pensé pour un nombre quelconque de langues ; il en a trois aujourd'hui, l'anglais (langue par défaut),
 l'espagnol et le français (langue des seeds). Ajouter une langue ne demande aucun changement de code : seulement ses fichiers.
+
+Le projet est **« English first »** : l'anglais est la langue par défaut du site, de ses pages et des aperçus de liens, et
+la référence de la documentation, qui existe aussi en entier en français (`nom.md` et `nom.fr.md`).
 
 ## Fichiers
 
@@ -53,4 +58,4 @@ données (`DATA_LANG`) sont fixées en tête de `scripts/build.py`.
    remplacer alors par une liste.
 5. `python3 scripts/enrich.py wiki` : les articles Wikipédia des artistes dans la nouvelle langue (lien de la fiche) ;
    le cache note ses langues, une langue nouvelle fait redemander tous les artistes (quelques minutes).
-6. L'API (`docs/api.md`) ajoute d'elle-même une clé par langue des données à ses textes traduits.
+6. L'API (`docs/api.fr.md`) ajoute d'elle-même une clé par langue des données à ses textes traduits.
