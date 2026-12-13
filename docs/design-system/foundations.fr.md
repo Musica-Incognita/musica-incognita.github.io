@@ -36,7 +36,7 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 | `--line` | `--g-3` | `--g-3` | Filets |
 | `--line-strong` | `--g-6` | `--g-6` | Bordure des champs (contraste d'au moins 3) |
 | `--el` | selon la surface | idem | Fond d'un élément qui doit ressortir : deux niveaux au-dessus de sa surface |
-| `--el-on` | `--g-2` (`--g-3` sur le niveau 1) | `--g-4` (`--g-5` sur le niveau 1) | Fond d'un bouton survolé ou actif |
+| `--el-on` / `--line-on` | `--g-1` (`--g-2` sur le niveau 1) / `--g-6` | `--g-3` / `--g-4` (`--g-4` / `--g-5` sur le niveau 1) | Fond et contour d'un bouton survolé ou actif : un niveau d'écart |
 | `--btn-line` | `--g-5` | aucun | Contour des boutons et des pastilles : blancs et cernés en clair, fond `--el` sans contour en sombre |
 | `--menu` | `--g-0` | `--g-1` | Fond des menus flottants (bordure `--g-4`) |
 | `--box` | `--g-1` | `--g-1` | Surfaces : bloc d'informations, bandeaux d'accueil et de page, cartes, blocs de code |

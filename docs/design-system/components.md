@@ -108,9 +108,9 @@ and of menu options and `ol.al` rows (`--item-p`: `--s-1` / `--s-2` by default /
 ## Buttons
 
 ### Standard button `.btn`
-- Shape: height `--control-h`, padding `0 --s-4`, radius `--r-pill`; light mode: white, `--btn-line` outline; dark mode: `--el` background, no outline; `--fg` outline on hover.
+- Shape: height `--control-h`, padding `0 --s-4`, radius `--r-pill`; light mode: white, `--btn-line` outline; dark mode: `--el` background, no outline.
 - Text in Inter 400 `--t-ui` in `--fg`, icon `--icon` on the left, gap `--s-2`.
-- **Hover**: `--el-on` background and `--fg` border (border only on touch screens). **Active** (`.on`, e.g. “Album ranking” on its page): same, 500 text.
+- **Hover**: `--el-on` background and `--line-on` border, one level away from the button at rest (border only on touch screens). **Active** (`.on`, e.g. “Album ranking” on its page): same, 500 text.
 - **Icon-only** variant `.btn.ic`: a `--control-h` square (menu, theme, filters).
 - Used for: menu (hide the filters), “Album ranking” (with the golden star), “Random artist”, theme, filters
   (mobile), “Close” (drawer), “Reset filters” (full width, in the fixed foot of the filter column `.side-foot`, always active).

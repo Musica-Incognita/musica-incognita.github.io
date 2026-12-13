@@ -90,7 +90,7 @@ class Contrastes(PageTest):
                 self.assertTrue(UN_NIVEAU <= ecart < DEUX_NIVEAUX, ecart)
 
     def test_boutons_survoles(self):
-        # en-tête et colonne des filtres : fond nettement différent au survol, pas seulement le contour ; idem sur sa page (.on)
+        # en-tête et colonne des filtres : le fond change au survol (un niveau), pas seulement le contour ; idem sur sa page (.on)
         for theme in THEMES:
             self.page.emulate_media(color_scheme=theme)
             self.page.set_viewport_size({"width": 1400, "height": 900})
@@ -100,9 +100,9 @@ class Contrastes(PageTest):
                     self.page.mouse.move(700, 600)
                     repos = self.mesure(f"return fond(document.querySelector('{s}'));")
                     self.page.locator(s).first.hover()
-                    self.assertGreaterEqual(self.mesure(f"const e = document.querySelector('{s}'); return Math.min(ratio(fond(e), {repos}), ratio(rgba(getComputedStyle(e).color), fond(e)) / 4.5 * DEUX);"), DEUX_NIVEAUX)
+                    self.assertGreaterEqual(self.mesure(f"const e = document.querySelector('{s}'); return Math.min(ratio(fond(e), {repos}), ratio(rgba(getComputedStyle(e).color), fond(e)) / 4.5 * {UN_NIVEAU});"), UN_NIVEAU)
             self.page.mouse.move(700, 600)
-            self.assertGreaterEqual(self.mesure("return ratio(fond(document.querySelector('#rank')), fond(document.querySelector('#rnd')));"), DEUX_NIVEAUX)
+            self.assertGreaterEqual(self.mesure("return ratio(fond(document.querySelector('#rank')), fond(document.querySelector('#rnd')));"), UN_NIVEAU)
 
     def test_texte_lisible(self):
         # tout le texte affiché : 4,5 au moins avec son fond, 3 s'il est grand (24 px, ou 18,66 px en gras)

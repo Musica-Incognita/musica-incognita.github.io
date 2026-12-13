@@ -36,7 +36,7 @@ All the values below are CSS variables from the `:root` block of `src/style.css`
 | `--line` | `--g-3` | `--g-3` | Rules |
 | `--line-strong` | `--g-6` | `--g-6` | Border of input fields (contrast of at least 3) |
 | `--el` | depends on the surface | same | Background of an element that must stand out: two levels above its surface |
-| `--el-on` | `--g-2` (`--g-3` on level 1) | `--g-4` (`--g-5` on level 1) | Background of a hovered or active button |
+| `--el-on` / `--line-on` | `--g-1` (`--g-2` on level 1) / `--g-6` | `--g-3` / `--g-4` (`--g-4` / `--g-5` on level 1) | Background and outline of a hovered or active button: one level away |
 | `--btn-line` | `--g-5` | none | Outline of buttons and pills: white and outlined in light mode, `--el` fill without an outline in dark mode |
 | `--menu` | `--g-0` | `--g-1` | Background of floating menus (`--g-4` border) |
 | `--box` | `--g-1` | `--g-1` | Surfaces: information block, home page and page bands, cards, code blocks |

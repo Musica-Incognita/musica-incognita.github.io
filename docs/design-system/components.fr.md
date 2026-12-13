@@ -109,9 +109,9 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
 ## Boutons
 
 ### Bouton standard `.btn`
-- Forme : hauteur `--control-h`, marge intérieure `0 --s-4`, rayon `--r-pill` ; en clair : blanc, contour `--btn-line` ; en sombre : fond `--el`, sans contour ; contour `--fg` au survol.
+- Forme : hauteur `--control-h`, marge intérieure `0 --s-4`, rayon `--r-pill` ; en clair : blanc, contour `--btn-line` ; en sombre : fond `--el`, sans contour.
 - Texte Inter 400 `--t-ui` en `--fg`, icône `--icon` à gauche, écart `--s-2`.
-- **Survol** : fond `--el-on` et bordure `--fg` (bordure seule sur écran tactile). **Actif** (`.on`, ex. « Classement des albums » sur sa page) : idem, texte 500.
+- **Survol** : fond `--el-on` et bordure `--line-on`, à un niveau du bouton au repos (bordure seule sur écran tactile). **Actif** (`.on`, ex. « Classement des albums » sur sa page) : idem, texte 500.
 - Variante **icône seule** `.btn.ic` : carré de `--control-h` (menu, thème, filtres).
 - Utilisé pour : menu (masquer les filtres), « Classement des albums » (avec l'étoile dorée), « Artiste au hasard », thème, filtres
   (mobile), « Fermer » (tiroir), « Réinitialiser les filtres » (pleine largeur, dans le pied fixe de la colonne des filtres `.side-foot`, toujours actif).
