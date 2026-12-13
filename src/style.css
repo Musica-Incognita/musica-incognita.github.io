@@ -631,8 +631,17 @@ ol.al.plain li::before{content:none}
   aside{--el:var(--g-2)}
   .side-foot{background:var(--bg)}
   #ov{position:fixed;inset:0;z-index:var(--z-scrim);background:var(--scrim)}
-  body.nav #ov{display:block}
-  body.nav{overflow:hidden}
+  body:is(.nav,.set) #ov{display:block}
+  body:is(.nav,.set){overflow:hidden}
+  /* paramètres : tiroir venu de la droite, comme celui des filtres ; chaque libellé au-dessus de son choix, sur toute la largeur */
+  .setmenu{--el:var(--g-2);--c-h:var(--control-h);position:fixed;top:0;right:0;bottom:0;z-index:var(--z-drawer);display:flex;flex-direction:column;width:var(--drawer-w);padding:var(--s-4) var(--s-5) var(--s-5);overflow:auto;background:var(--bg);border:0;border-radius:0;box-shadow:var(--shadow-drawer);transform:translateX(100%);visibility:hidden;transition:transform var(--dur),visibility var(--dur)}
+  .setmenu.open{display:flex;gap:var(--s-5);align-items:stretch;transform:none;visibility:visible;transition:transform var(--dur)}
+  .setmenu .drawer-top{margin:0}
+  .settitle{display:none}
+  .setrow{display:flex;flex-direction:column;gap:var(--s-2)}
+  .setrow>span{color:var(--fg)}
+  .setrow :is(.lsw,select){--c-h:inherit;--c-fs:var(--t-lead);--c-fs2:var(--t-ui)}  /* 16 px dans la liste : pas de zoom automatique d'iOS */
+  .setfoot{margin-top:auto;font-size:var(--t-ui)}
   .side-head{display:none}
   .drawer-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:var(--s-3)}
   aside label.chk{padding:var(--s-2) 0;font-size:var(--t-body)}
@@ -777,4 +786,4 @@ ol.al.plain li::before{content:none}
 /* très petits écrans : le nom ne tient plus à côté des boutons, seul le logo reste (nom gardé pour les lecteurs d'écran) ;
    carte : « Pays au hasard » resserré, sinon les boutons de zoom sortent de l'écran */
 @media (max-width:360px){.map-bar>.btn{padding-inline:var(--s-2)}header .brand-t{position:absolute;width:var(--bw);height:var(--bw);overflow:hidden;clip-path:inset(50%);white-space:nowrap}}
-@media (prefers-reduced-motion:reduce){aside,.tree summary::before,.fold>summary::after,.btn.totop,header .brand-t{transition:none}}
+@media (prefers-reduced-motion:reduce){aside,.tree summary::before,.fold>summary::after,.btn.totop,header .brand-t,.setmenu,.setmenu.open{transition:none}}

@@ -27,7 +27,7 @@ shown in that block.
   takes the rest; its suggestions use the full width of the screen. While the search has the focus, the site name
   folds away in `--dur` (the logo stays) and the search widens; the reverse on leaving it (no animation if the user asks for reduced motion).
 - Line 2: five icon-only pills of the same width, sharing the whole line, `--s-2` apart: “Filters”
-  (with a badge for the number of active filters: `--link` dot), “Random artist”, “Album ranking”, “Map”, “Settings” (menu right-aligned under the button).
+  (with a badge for the number of active filters: `--link` dot), “Random artist”, “Album ranking”, “Map”, “Settings” (drawer, see below).
 - Hidden: the ☰ button, the labels of “Album ranking”, “Map” and “Random artist”, the `/` key.
 - Fields in `--t-lead` (16 px), to avoid iOS's automatic zoom; placeholder in `--t-ui`.
 
@@ -37,6 +37,13 @@ shown in that block.
 - `--scrim` behind it; the page no longer scrolls while the drawer is open.
 - At the top of the drawer: “Filters” and a “Close” button.
 - Taller lines: checkboxes and subgenres with `--s-2` padding, list options with `--s-3`, `--t-body` text.
+
+## Settings in a drawer
+- Same drawer as the filters, from the right, on the side of its button: `.setmenu` fixed, `--drawer-w`, same shadow, scrim and duration; “Settings”
+  and a “Close” button at the top, the “About” link and the version number at the bottom.
+- Each label above its control, which takes the full width, in `--control-h`.
+- `src/app.js` takes the menu out of the header on this width (it would otherwise stay under the scrim). Closed by “Close”, Escape or the scrim, focus
+  returned to the button; the rest of the page is out of reach (`inert`) while it is open.
 
 ## Content
 - `main` without a rule; full-width content.

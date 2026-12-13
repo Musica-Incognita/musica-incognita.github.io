@@ -263,7 +263,7 @@ class Interface(PageTest):
                 self.assertGreaterEqual(self.js("document.querySelector('.setmenu').getBoundingClientRect().left"), 0)
                 tailles |= {tuple(c) for c in choix}
                 self.assertEqual(self.js("""[...document.querySelectorAll('.setrow .lsw, .setrow .lsw button, .setrow>span')].filter(e => e.scrollWidth > e.clientWidth + 1
-                  || (e.matches('span') && e.getBoundingClientRect().right > e.nextElementSibling.getBoundingClientRect().left)).map(e => e.textContent)"""), [], lang)
+                  || (e.matches('span') && (a => b => a.right > b.left && a.bottom > b.top)(e.getBoundingClientRect())(e.nextElementSibling.getBoundingClientRect()))).map(e => e.textContent)"""), [], lang)
             self.assertEqual(len(tailles), 1, tailles)
             self.assertEqual([len(boutons), all(x[2] for x in boutons)], [1, True], boutons)
 

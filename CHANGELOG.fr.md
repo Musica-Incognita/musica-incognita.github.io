@@ -23,6 +23,7 @@ chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres �
 - Mobile : pendant une recherche, le nom du site s'efface et la recherche s'élargit.
 - Classement : pages toujours sur une ligne, avec des flèches à chaque bout et des centaines qui défilent quand elles ne tiennent pas toutes ; sur mobile, la
   liste des classements n'est plus coupée au milieu d'un nom.
+- Mobile : les paramètres s'ouvrent dans un tiroir venu de la droite, comme les filtres.
 
 ## 3.1.0 (2026-12-13)
 

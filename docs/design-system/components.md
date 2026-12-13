@@ -134,7 +134,7 @@ and of menu options and `ol.al` rows (`--item-p`: `--s-1` / `--s-2` by default /
   Settings: theme, language, listening service (`select.field.sz-sm` list: “Ask each time” or a service). Foot `.setfoot` under a `--line` rule: “About” link and version
   number (`--mut`), `--t-sm`.
 - Stays open after a choice (closed when following “About”); closed by Escape (focus returned to the button), a click or focus elsewhere. With the
-  keyboard, opening it puts the focus on the first active setting.
+  keyboard, opening it puts the focus on the first active setting. On mobile, it is a drawer (see [mobile.md](mobile.md)).
 
 ### “Back to top” `.btn.ic.totop`
 - On every page, at the bottom right: round, arrow, `--shadow-pop` shadow, `--s-1` larger than the other buttons (44 px, 48 on mobile).

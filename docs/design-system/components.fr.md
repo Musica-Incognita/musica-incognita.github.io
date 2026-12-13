@@ -135,7 +135,7 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
   Réglages : thème, langue, service d'écoute (liste `select.field.sz-sm` : « Au choix » ou un service). Pied `.setfoot` sous un filet `--line` : lien « À propos » et numéro
   de version (`--mut`), `--t-sm`.
 - Reste ouvert après un choix (fermé en suivant « À propos ») ; fermé par Échap (focus rendu au bouton), un clic ou le focus ailleurs. Au clavier,
-  l'ouverture met le focus sur le premier réglage actif.
+  l'ouverture met le focus sur le premier réglage actif. Sur mobile, c'est un tiroir (voir [mobile.fr.md](mobile.fr.md)).
 
 ### « Remonter en haut » `.btn.ic.totop`
 - Sur toutes les pages, en bas à droite : rond, flèche, ombre `--shadow-pop`, `--s-1` de plus que les autres boutons (44 px, 48 sur mobile).
