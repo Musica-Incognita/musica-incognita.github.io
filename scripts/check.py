@@ -41,6 +41,8 @@ FOOTER = 'Made with <span class="heart" aria-label="love">♥</span> and Claude 
 
 # variables locales des composants (posées par .sz-*, .dense, .airy, data-fam ou le JS), non déclarées dans :root
 LOCAL_VARS = re.compile(r"--(fc|fs|clip|row-p|item-p|[cpk]-[a-z0-9]+)$")
+# échelle des familles gardée complète, même si un niveau ne sert pas (docs/design-system/foundations.md)
+SPARE = {"--f-1", "--f-3"}
 # valeurs structurelles admises en dur (géométrie, pas un choix de design)
 ALLOWED = {"0", "1", "-1", "1fr", "100%", "50%", "-50%", "1%", "-105%", "4"}
 ALLOWED_PROPS = {"grid-area", "unicode-range"}
@@ -97,7 +99,7 @@ def static_checks():
             hard += [f"{m.group(1).strip()[-30:]} {{{prop}: {x}}}" for x in
                      re.findall(r"(?<![\w#-])-?\d*\.?\d+[a-z%]*|#[0-9a-fA-F]{3,8}\b", v) if x not in ALLOWED]
     results = [
-        ("tokens déclarés mais inutilisés", sorted(toks - used)),
+        ("tokens déclarés mais inutilisés", sorted(toks - used - SPARE)),
         ("variables utilisées mais non déclarées", sorted(v for v in used - toks if not LOCAL_VARS.match(v))),
         ("valeurs écrites en dur hors :root", hard),
         ("attributs style / .style en JS", re.findall(r'style="', js + pages) + re.findall(r"\.style\.", js)),

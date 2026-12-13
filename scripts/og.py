@@ -28,7 +28,7 @@ html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:var(--bg
 .og .figs{display:flex;gap:36px;margin-top:44px;color:var(--mut);font:var(--fw-regular) 22px var(--txt)}
 .og .figs b{display:block;color:var(--fg);font:var(--fw-bold) 40px/var(--lh-none) var(--disp)}
 /* image de famille : fond teinté, nom à la couleur de la famille, filet à l'aplat de la famille */
-.og.fam{background:var(--f-1);border-image:none;border-bottom-color:var(--fs)}
+.og.fam{background:var(--f-2);border-image:none;border-bottom-color:var(--fs)}
 .og.fam .kicker{font:var(--fw-semibold) 28px var(--disp);color:var(--fg)}
 /* nom du site en police du logo (Righteous) */
 .og:not(.fam) h1,.og.fam .kicker{font-family:var(--brand-font);font-weight:var(--fw-regular);letter-spacing:normal}

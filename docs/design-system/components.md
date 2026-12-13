@@ -214,7 +214,7 @@ Variants:
   breadcrumb outdented by half a margin (`--gutter` / 2) to the left of the title, bottom rule `--bw-accent`.
 - By default (ranking, map, about, API, filtered search, 404): like the home page band, `--box` background and
   multicoloured `--rainbow` rule.
-- `.fam` (families, subgenres, artists): `--f-1` background; the rule is a separate element, `.ph-line` (created by
+- `.fam` (families, subgenres, artists): `--f-2` background; the rule is a separate element, `.ph-line` (created by
   `render()` after the band), in the family's `--fs` fill like the infobox caption, stuck under the header when scrolling
   (desktop, `--z-sticky`).
 - Artist page: as a subtitle, links to a solo artist's bands (“Band:”), or to every member of a band who has a page

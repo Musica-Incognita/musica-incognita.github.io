@@ -215,7 +215,7 @@ Variantes :
   d'Ariane en retrait d'une demi-marge (`--gutter` / 2) à gauche du titre, filet bas `--bw-accent`.
 - Par défaut (classement, carte, à propos, API, recherche filtrée, 404) : comme le bandeau d'accueil, fond `--box` et
   filet multicolore `--rainbow`.
-- `.fam` (familles, sous-genres, artistes) : fond `--f-1` ; le filet est un élément à part, `.ph-line` (créé par
+- `.fam` (familles, sous-genres, artistes) : fond `--f-2` ; le filet est un élément à part, `.ph-line` (créé par
   `render()` après le bandeau), à l'aplat `--fs` de la famille comme la légende de l'infobox, collé sous l'en-tête
   quand on fait défiler (ordinateur, `--z-sticky`).
 - Fiche artiste : en sous-titre, liens vers les groupes d'un artiste solo (« Groupe : »), ou vers tous les membres d'un

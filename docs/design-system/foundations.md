@@ -66,8 +66,8 @@ All the values below are CSS variables from the `:root` block of `src/style.css`
 | Level | Grey, light | Grey, dark | Lightness (light / dark) | Family | Use |
 |---|---|---|---|---|---|
 | 0 | `--g-0` `#ffffff` | `#121214` | 1 / 0.18 | — | Content, header, fields |
-| 1 | `--g-1` `#f4f4f7` | `#1c1c20` | 0.968 / 0.228 | `--f-1` | Surfaces: filter column, bands, information block, hovered row |
-| 2 | `--g-2` `#e8e8ee` | `#28282e` | 0.933 / 0.279 | `--f-2` | Elements on level 0, family cards |
+| 1 | `--g-1` `#f4f4f7` | `#1c1c20` | 0.968 / 0.228 | `--f-1` | Surfaces: filter column, neutral bands, information block, hovered row |
+| 2 | `--g-2` `#e8e8ee` | `#28282e` | 0.933 / 0.279 | `--f-2` | Elements on level 0, family cards and bands |
 | 3 | `--g-3` `#dcdce4` | `#34343c` | 0.897 / 0.328 | `--f-3` | Elements on level 1, rules |
 | 4 | `--g-4` `#d0d0da` | `#41414b` | 0.861 / 0.379 | `--f-4` | Elements on level 2, menu borders |
 | 5 | `--g-5` `#aeaeba` | `#5a5a66` | 0.755 / 0.472 | — | Outline of buttons and pills (`--btn-line`, light mode) |
@@ -99,7 +99,7 @@ attribute is used.
 | `--on-fs` | Colour of the text placed on the fill: `--on-fc` (white) or `--ink` (ink) |
 | `--fc` | `light-dark(--fcl, --fcd)`: card titles, album numbers |
 | `--fs` | `light-dark(--fsl, --fsd)`: band of family cards, caption of the infobox, rule of the family, subgenre and artist bands |
-| `--f-1` to `--f-4` | Scale of the family (`famScale()`), at the lightness of greys 1 to 4: band (1), home page card (2), elements placed on them (3, 4). Chroma reduced for tones that are not very colourful |
+| `--f-1` to `--f-4` | Scale of the family (`famScale()`), at the lightness of greys 1 to 4: page band and home page card (2), elements placed on them (4); 1 and 3 spare. Chroma reduced for tones that are not very colourful |
 
 **Computing the vivid colours** (`vivid()`, `solid()`):
 - text and rules: lightness 0.49 in light mode, 0.75 in dark mode, with the highest chroma an sRGB screen can display

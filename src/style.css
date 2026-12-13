@@ -57,7 +57,7 @@
   --on-fc:#ffffff;--ink:#16161a;--shade:#000;--scrim:color-mix(in srgb,var(--shade) 47%,transparent);
   /* couleur de famille : posée par src/app.js (famVars) sur #main et les cartes via data-fam ; valeurs par défaut (teinte 45°) */
   --fcl:oklch(0.49 0.136 45);--fcd:oklch(0.75 0.155 45);--fsl:oklch(0.73 0.171 45);--fsd:oklch(0.73 0.171 45);--on-fs:var(--ink);
-  /* échelle de la famille, mêmes clartés que --g-1 à --g-4 (famScale de src/app.js) : bandeau (1), carte (2), éléments posés dessus (3 et 4) */
+  /* échelle de la famille, mêmes clartés que --g-1 à --g-4 (famScale de src/app.js) : bandeau et carte (2), éléments posés dessus (4) ; 1 et 3, réserve */
   --f-1:light-dark(oklch(.968 .016 45),oklch(.228 .025 45));--f-2:light-dark(oklch(.933 .034 45),oklch(.279 .04 45));
   --f-3:light-dark(oklch(.897 .053 45),oklch(.328 .05 45));--f-4:light-dark(oklch(.861 .073 45),oklch(.379 .06 45));
   /* filet multicolore (accueil, bandeaux de page hors familles, 404) : dégradé des couleurs vives des familles, tel que
@@ -117,7 +117,7 @@
    valeur de :root ; gris 1 (dont les lignes survolées) : gris 3 ; menus flottants : blancs en clair, gris 1 en foncé */
 aside,.ph,.hero,.infobox,.pg-box,.card,pre.code,table.wt tr:hover,ol.al li:hover{--el:var(--g-3);--el-on:light-dark(var(--g-2),var(--g-4));--line-on:light-dark(var(--g-6),var(--g-5));--el-gold:var(--gold-3)}
 #sugg,.ms .dd,.setmenu,.lsmenu{--el:light-dark(var(--g-2),var(--g-3))}
-.ph.fam{--el:var(--f-3)}.portal{--el:var(--f-4)}  /* surfaces de famille : bandeau (1), carte (2) */
+.ph.fam,.portal{--el:var(--f-4)}  /* surfaces de famille (niveau 2) : bandeau, carte */
 body{margin:0;background:var(--page);color:var(--fg);font:var(--fw-regular) var(--t-body)/var(--lh-body) var(--txt);overflow-x:clip}
 a{color:var(--link);text-decoration:none}
 /* pages d'une famille, d'un sous-genre ou d'un artiste, chaque sous-genre de la recherche filtrée (.fres) et l'artiste
@@ -388,7 +388,7 @@ aside label.chk:has(#fRanked){margin-top:var(--s-3)}
 .ph>.sub-t:empty::before{content:"\a0"}  /* sans groupe ni membre : ligne gardée, même bandeau pour tous les artistes */
 /* fil d'Ariane en retrait à gauche du titre : moitié de la marge latérale */
 .ph>.crumb{margin-left:var(--crumb-shift)}
-.ph.fam{margin-bottom:0;background:var(--f-1);border-image:none;border-bottom:0}
+.ph.fam{margin-bottom:0;background:var(--f-2);border-image:none;border-bottom:0}
 /* filet de la famille (familles, sous-genres, artistes), à l'aplat comme la légende de l'infobox : élément à part,
    collé sous l'en-tête quand on fait défiler (ordinateur) */
 .ph-line{height:var(--bw-accent);margin:0 calc(-1 * var(--gutter)) var(--s-6);background:var(--fs)}

@@ -66,8 +66,8 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 | Niveau | Gris clair | Gris sombre | Clarté (clair / sombre) | Famille | Usage |
 |---|---|---|---|---|---|
 | 0 | `--g-0` `#ffffff` | `#121214` | 1 / 0,18 | — | Contenu, en-tête, champs |
-| 1 | `--g-1` `#f4f4f7` | `#1c1c20` | 0,968 / 0,228 | `--f-1` | Surfaces : colonne des filtres, bandeaux, bloc d'informations, ligne survolée |
-| 2 | `--g-2` `#e8e8ee` | `#28282e` | 0,933 / 0,279 | `--f-2` | Éléments sur le niveau 0, cartes de famille |
+| 1 | `--g-1` `#f4f4f7` | `#1c1c20` | 0,968 / 0,228 | `--f-1` | Surfaces : colonne des filtres, bandeaux neutres, bloc d'informations, ligne survolée |
+| 2 | `--g-2` `#e8e8ee` | `#28282e` | 0,933 / 0,279 | `--f-2` | Éléments sur le niveau 0, cartes et bandeaux de famille |
 | 3 | `--g-3` `#dcdce4` | `#34343c` | 0,897 / 0,328 | `--f-3` | Éléments sur le niveau 1, filets |
 | 4 | `--g-4` `#d0d0da` | `#41414b` | 0,861 / 0,379 | `--f-4` | Éléments sur le niveau 2, bordure des menus |
 | 5 | `--g-5` `#aeaeba` | `#5a5a66` | 0,755 / 0,472 | — | Contour des boutons et pastilles (`--btn-line`, en clair) |
@@ -100,7 +100,7 @@ classement) sont déclarées dans le `:root` de `src/style.css`. Aucun attribut 
 | `--on-fs` | Couleur du texte posé sur l'aplat : `--on-fc` (blanc) ou `--ink` (encre) |
 | `--fc` | `light-dark(--fcl, --fcd)` : titres de cartes, numéros d'albums |
 | `--fs` | `light-dark(--fsl, --fsd)` : bandeau des cartes de famille, légende de l'infobox, filet des bandeaux de famille, sous-genre et artiste |
-| `--f-1` à `--f-4` | Échelle de la famille (`famScale()`), à la clarté des gris 1 à 4 : bandeau (1), carte de l'accueil (2), éléments posés dessus (3, 4). Chroma réduite pour les tons peu colorés |
+| `--f-1` à `--f-4` | Échelle de la famille (`famScale()`), à la clarté des gris 1 à 4 : bandeau de page et carte de l'accueil (2), éléments posés dessus (4) ; 1 et 3 en réserve. Chroma réduite pour les tons peu colorés |
 
 **Calcul des couleurs vives** (`vivid()`, `solid()`) :
 - texte et filets : clarté 0,49 en clair, 0,75 en sombre, avec la chroma la plus forte que l'écran sRGB affiche
