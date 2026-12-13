@@ -97,7 +97,7 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
 
 - **Bouton** : `.solid` (fond encre, texte inversé), `.quiet` (sans bordure, fond `--el` au survol), `.accent`
   (fond `--link`), `.fam` (aplat `--fs` de la famille, texte `--on-fs`) ; `:disabled` à `--o-dim`.
-- **Pastille** `.pill` : neutre (fond `--el`, texte `--mut`), `.soft` (texte `--fg`, comme `ul.inl li`), `.solid`
+- **Pastille** `.pill` : neutre (même fond et même contour que les boutons, texte `--mut`), `.soft` (texte `--fg`, comme `ul.inl li`), `.solid`
   (encre, comme `.ms .sel > span`), `.gold` (comme le badge `.tag.c`), `.fam` (fond `--f-2`, texte `--fc`). En `<a>`
   ou `<button>`, elle s'inverse au survol comme les liens d'écoute.
 - **Champ** `.field` : même dessin que le champ des listes à choix multiples ; `.search` reprend la recherche
@@ -191,7 +191,7 @@ Variantes :
   Music, Apple Music, Amazon Music, Deezer), `--t-ui`, fond `--el` au survol, service actuel en 600. Choisir un
   service ouvre sa recherche et le retient pour tous les albums. Fermé par Échap (focus rendu au bouton), un clic
   ailleurs, un second clic sur le bouton ou le focus hors du menu.
-- **Liste en ligne** `ul.inl` : pastilles md sur fond `--el`, texte `--fg`, précision en `<small>` `--mut`
+- **Liste en ligne** `ul.inl` : pastilles md, même fond et même contour que les boutons, texte `--fg`, précision en `<small>` `--mut`
   (artistes proches : genre, sur une deuxième ligne). Artistes proches (`#simList`) : pastilles à leur largeur naturelle, espacement fixe `--s-2`, alignées à gauche ; pas d'icône quand la composition n'est pas vérifiée ; liste alignée sur son titre, même marge à droite. Une pastille plus large que l'écran est coupée par « … », jamais de défilement latéral. Repliable sur `FOLD_ROWS` (3) lignes par `foldRows()` (`app.js`) : pastilles
   au-delà masquées (`li[hidden]`), bouton `.all` « Afficher plus (n) » / « Réduire », recalculé quand la largeur change.
 

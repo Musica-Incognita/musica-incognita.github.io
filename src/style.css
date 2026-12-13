@@ -39,7 +39,7 @@
   --g-0:light-dark(#ffffff,#121214);--g-1:light-dark(#f4f4f7,#1c1c20);--g-2:light-dark(#e8e8ee,#28282e);--g-3:light-dark(#dcdce4,#34343c);--g-4:light-dark(#d0d0da,#41414b);
   /* rôles : contenu et champs, page et surfaces (colonne, bandeaux, informations), filets, menus flottants */
   --bg:var(--g-0);--page:var(--g-1);--box:var(--g-1);--line:var(--g-3);--input:var(--g-0);--menu:light-dark(var(--g-0),var(--g-1));
-  --el:var(--g-2);--btn-line:light-dark(#aeaeba,transparent);  /* contour des boutons : en clair, blancs et cernés ; en sombre, fond --el sans contour */
+  --el:var(--g-2);--btn-line:light-dark(#aeaeba,transparent);  /* contour des boutons et pastilles : en clair, blancs et cernés ; en sombre, fond --el sans contour */
   --fg:light-dark(#16161a,#ececf0);--mut:light-dark(#575761,#b2b2be);--line-strong:light-dark(#82828c,#767683);
   --link:light-dark(#4a5068,#b4b8c8);
   /* or des classements : icône, texte, et l'échelle des fonds (même clarté que les gris de même niveau) ; --el-gold suit --el */
@@ -273,6 +273,8 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 .pill,.tag,.ls a,.ls button,ul.inl li,.ms .sel>span{display:inline-block;padding:var(--p-py,var(--s-0)) var(--p-px,var(--s-2));border:var(--bw) solid transparent;border-radius:var(--r-pill);background:var(--el);color:var(--mut);font-size:var(--p-fs,var(--t-xs));line-height:var(--p-lh,var(--lh-body));white-space:nowrap}
 /* pastilles md par défaut (spécificité nulle : une classe .sz-* les redimensionne) */
 :where(ul.inl,.ms .sel){--p-py:var(--s-1);--p-px:var(--s-3);--p-fs:var(--t-ui);--p-lh:var(--lh-snug)}
+/* comme les boutons : en clair, blanches et cernées ; les étiquettes (.tag) gardent un fond --el */
+.pill:not(.solid,.fam,.gold),.ls a,.ls button,ul.inl li{border-color:var(--btn-line);background:light-dark(var(--g-0),var(--el))}
 /* variantes : douce (texte encre), pleine (encre), or (classement), famille (teinte de la famille) */
 .pill.soft{color:var(--fg)}
 .pill.solid{border-color:var(--fg);background:var(--fg);color:var(--bg)}
@@ -280,7 +282,6 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 .tag{margin:var(--s-0) 0 0 var(--s-1)}
 .tag.c,.pill.gold{background:var(--el-gold);color:var(--gold-ink);font-weight:var(--fw-medium)}
 .ls{margin-left:var(--s-2);white-space:nowrap}
-.ls a,.ls button{border-color:var(--btn-line);background:light-dark(var(--g-0),var(--el))}  /* boutons, pas étiquettes */
 .ls a{margin-right:var(--s-1)}
 .ls button{font-family:inherit;cursor:pointer;vertical-align:bottom}
 .ls button svg{display:block;width:calc(var(--t-xs) * var(--lh-body));height:calc(var(--t-xs) * var(--lh-body));padding:var(--s-0)}

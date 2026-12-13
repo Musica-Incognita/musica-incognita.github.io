@@ -29,7 +29,7 @@ chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres �
 
 **Contrastes**
 - Boutons, pastilles, badges et lignes en surbrillance ressortent partout de leur fond, en clair et en sombre (en clair :
-  boutons blancs avec un contour).
+  boutons et pastilles blancs avec un contour).
 - Échelles de couleur pour les gris, l'or et chaque famille de styles, aux mêmes niveaux ; texte secondaire plus lisible.
 
 **Mode sombre**

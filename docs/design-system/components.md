@@ -96,7 +96,7 @@ and of menu options and `ol.al` rows (`--item-p`: `--s-1` / `--s-2` by default /
 
 - **Button**: `.solid` (ink background, inverted text), `.quiet` (no border, `--el` background on hover), `.accent`
   (`--link` background), `.fam` (the family's `--fs` fill, `--on-fs` text); `:disabled` at `--o-dim`.
-- **Pill** `.pill`: neutral (`--el` background, `--mut` text), `.soft` (`--fg` text, like `ul.inl li`), `.solid`
+- **Pill** `.pill`: neutral (same background and outline as buttons, `--mut` text), `.soft` (`--fg` text, like `ul.inl li`), `.solid`
   (ink, like `.ms .sel > span`), `.gold` (like the `.tag.c` badge), `.fam` (`--f-2` background, `--fc` text). As an `<a>`
   or `<button>`, it inverts on hover like the listening links.
 - **Field** `.field`: same design as the field of multiple-choice lists; `.search` reproduces the main search
@@ -190,7 +190,7 @@ Variants:
   YouTube Music, Apple Music, Amazon Music, Deezer), `--t-ui`, `--el` background on hover, current service in 600.
   Choosing a service opens its search and remembers it for every album. Closed by Escape (focus returned to the button), a
   click elsewhere, a second click on the button or focus leaving the menu.
-- **Inline list** `ul.inl`: md pills on an `--el` background, `--fg` text, detail in a `--mut` `<small>`
+- **Inline list** `ul.inl`: md pills, with the same background and outline as buttons, `--fg` text, detail in a `--mut` `<small>`
   (related artists: genre, on a second line). Related artists (`#simList`): pills at their natural width, fixed `--s-2` spacing, left-aligned; no icon when the composition is not verified; the list is aligned with its heading, with the same margin on the right. A pill wider than the screen is cut with “…”, never any sideways scrolling. Can be folded to `FOLD_ROWS` (3) rows by `foldRows()` (`app.js`): further pills
   hidden (`li[hidden]`), `.all` button “Show more (n)” / “Show less”, recomputed when the width changes.
 
