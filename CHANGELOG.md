@@ -10,6 +10,10 @@ number counts the commits published since that tag (see the site's “Settings�
 - Mobile, in English: no more stray “:” above “Listen”, nor “Rank:” and “Album:” labels, in tables shown as cards.
 - “Back to top” button on every page, slightly larger, shown after half a screen.
 - “Settings” menu: theme, language and listening service choices of the same width, in every language; the selected pill always keeps the same size.
+- Mobile: the band of an artist, a subgenre, a family or a filtered search stays at the top when scrolling; on the home
+  page, so do the title and the key figures; on the ranking and the map, the title.
+- Ranking: page buttons all of the same size, longest rankings listed first; on mobile, subtitle on 4 lines.
+- Map: no more sideways scrolling on very small phones.
 
 ## 3.1.0 (2026-12-13)
 

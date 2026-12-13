@@ -45,7 +45,14 @@ masqués par défaut et affichés dans ce bloc.
   bandeau, sans sa légende « Informations générales » (masquée à l'écran, gardée pour les lecteurs d'écran) ;
   titres « Albums incontournables » et « Artistes proches » centrés. Artiste sans groupe ni membre à afficher : nom centré
   en hauteur dans le bandeau, qui garde la même hauteur.
-- Accueil : une seule colonne de cartes ; chiffres clés plus serrés (`--s-4`).
+- Famille, sous-genre, artiste et recherche filtrée : le bandeau entier (`.ph.stay`, avec son filet) reste collé sous l'en-tête au défilement, sans aucun mouvement.
+- Accueil : une seule colonne de cartes ; chiffres clés plus serrés (`--s-4`). Au défilement, le titre ne bouge pas, l'introduction glisse dessous, puis les chiffres clés se collent sous le titre ; les deux restent visibles au-dessus des cartes.
+- Bandeaux collés : pas sur un écran de moins de 480 px de haut (téléphone couché), qu'ils rempliraient.
+- Classement et carte du monde : comme l'accueil, le fil d'Ariane et le titre ne bougent pas, le sous-titre glisse dessous, puis le filet
+  multicolore (`.ph-line.rainbow`) se colle sous le titre (`.ph.roll`, `.ph-t`).
+- Classement : sous-titre sur quatre lignes, la présentation sur une (`.intro`, `--intro-fs`), puis `--list-lines` (3) lignes de classements, les
+  plus longs d'abord, coupées par « … » (ils sont tous sur la page « À propos ») ; boutons de page quatre par rangée (`--pg-gap`).
+- Recherche filtrée : sous-titre (liste des filtres) coupé à `--cut-lines` (5) lignes, avec « … » ; les filtres sont dans le tiroir.
 - **Infobox** : ne flotte plus, pleine largeur, au-dessus du texte.
 - **Tableaux en fiches** : chaque ligne devient une carte (bordure `--line`, rayon `--r-md`, fond `--box`, marge
   `--s-3`) ; la ligne d'en-têtes disparaît et chaque valeur est précédée de son libellé (« Origine : … », en `--t-xs`

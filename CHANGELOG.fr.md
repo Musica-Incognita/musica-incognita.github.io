@@ -12,6 +12,11 @@ chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres �
 - Bouton « Remonter en haut » sur toutes les pages, un peu plus grand, affiché après un demi-écran.
 - Menu « Paramètres » : choix du thème, de la langue et de l'écoute de la même largeur, dans toutes les langues ; la
   pastille choisie garde toujours la même taille.
+- Mobile : le bandeau d'un artiste, d'un sous-genre, d'une famille ou d'une recherche filtrée reste en haut de l'écran au
+  défilement ; sur l'accueil, le titre et les chiffres clés aussi ; sur le classement et la carte, le titre.
+- Classement : boutons de page tous de la même taille, plus longs classements cités d'abord ; sur mobile, sous-titre sur
+  4 lignes.
+- Carte : plus de défilement latéral sur les très petits téléphones.
 
 ## 3.1.0 (2026-12-13)
 

@@ -87,7 +87,7 @@
  "charts.pages": "Pages du classement",
  "charts.positions": "Positions dans les classements",
  "charts.rank": "Rang",
- "charts.subtitle": "Les {n} albums les plus cités par {k} classements : {lists}",
+ "charts.subtitle": "Les {n} albums les plus cités par {k} classements :",
  "charts.tied": "ex æquo",
  "charts.title": "Classement agrégé des albums",
  "common.about": "À propos",

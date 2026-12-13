@@ -279,6 +279,12 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--infobox-w` | 300 px | 100 % | Largeur de l'infobox (sous-genre) |
 | `--info-col-w` | 380 px | 100 % | Colonne des informations générales (fiches artiste et sous-genre) |
 | `--band-h` / `--foot-h` | mesurées | - | Hauteurs du bandeau et du pied de page, écrites par `src/app.js` (feuille `#dyn`) : hauteur du bloc collant `.pg-box` |
+| `--top-h` / `--title-h` | - | mesurées | Hauteurs de l'en-tête et du titre (accueil, classement, carte), écrites par `src/app.js` (`#dyn`) : position des bandeaux collés |
+| `--cut-lines` | - | 5 | Lignes affichées du sous-titre de la recherche filtrée |
+| `--list-lines` | - | 3 | Lignes de classements affichées dans le sous-titre du classement |
+| `--intro-fs` | - | 14 px au plus | Taille de la première ligne de ce sous-titre : tient sur une ligne dans toutes les langues |
+| `--pg-w` | 82 px | 82 px | Largeur des boutons de page du classement, celle du plus large (« 901-1000 ») |
+| `--pg-gap` | - | 4 à 8 px | Écart entre ces boutons, quatre par rangée |
 | `--name-pad` | ≈ 27px | - | Mobile, fiche artiste sans groupe ni membre à afficher : marge au-dessus et au-dessous du nom (place de la ligne vide partagée) |
 | `--info-unit` | calcul | 0 | Part de hauteur d'une ligne de texte de l'infobox de la fiche artiste (bloc en 10 parts) |
 | `--cap-p` | `--s-4` moins la moitié de `--sub-h`, plus `--cap-more` ; entre `--s-1` et `--s-4` | `--s-4` | Marge haute et basse de la légende de l'infobox |

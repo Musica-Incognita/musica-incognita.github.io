@@ -88,6 +88,84 @@ class Mobile(PageTest):
                 if une_ligne:
                     self.assertAlmostEqual(hauteur, avec_groupe, delta=.5)
 
+    def test_bandeaux_colles(self):
+        # artiste, sous-genre, famille, recherche filtrée : le bandeau reste sous l'en-tête, sans bouger d'un pixel ; accueil : le titre de
+        # même, puis les chiffres juste dessous ; rien ne passe entre eux ni par-dessus ; téléphone couché : rien ne reste collé
+        bords = """(s => { const r = e => document.querySelector(e).getBoundingClientRect(); return [r(s).top, r(s).bottom, r('header').bottom]; })"""
+        mouvement = """(s => { const e = document.querySelector(s), y = []; for (let i = 0; i <= 60; i += 1.5) { scrollTo(0, i); y.push(e.getBoundingClientRect().top); }
+          scrollTo(0, 0); return Math.max(...y) - Math.min(...y); })"""
+        for w, h, colle in ((390, 660, True), (320, 560, True), (700, 390, False)):
+            self.page.set_viewport_size({"width": w, "height": h})
+            for u in ("/artist/the-beatles/?", "/artist/bjork/?", "/subgenre/70s-soul/?", "/family/jazz/?", "/?country=BE&"):
+                with self.subTest(page=u, largeur=w):
+                    self.open(f"{u}lang=fr")
+                    if colle:
+                        self.assertEqual(self.js(mouvement + "('#main .ph')"), 0)
+                    self.js("scrollTo(0, 400)")
+                    self.page.wait_for_timeout(100)
+                    haut, bas, entete = self.js(bords + "('#main .ph')")
+                    if colle:
+                        self.assertAlmostEqual(haut, entete, delta=.1)
+                        self.assertTrue(self.js(f"[0.1, .5, .9].every(x => document.elementFromPoint(innerWidth * x, {bas - 8}).closest('.ph'))"))
+                    else:
+                        self.assertLess(bas, entete)
+            for lang in ("en", "es", "fr"):
+                with self.subTest(accueil=lang, largeur=w):
+                    self.open(f"/?lang={lang}")
+                    if colle:
+                        self.assertEqual(self.js(mouvement + "('.hero h2')"), 0)
+                    repos = self.js("document.querySelector('.hero .figs').getBoundingClientRect().top")
+                    for y in (repos, 2500):
+                        self.js(f"scrollTo(0, {y})")
+                        self.page.wait_for_timeout(100)
+                        (t, tb, entete), (f, fb, _) = self.js(bords + "('.hero h2')"), self.js(bords + "('.hero .figs')")
+                        if not colle:
+                            self.assertLess(fb, entete + h) if y == repos else self.assertLess(fb, entete)
+                            continue
+                        self.assertAlmostEqual(t, entete, delta=.1)
+                        self.assertAlmostEqual(f, tb - 1, delta=.6)
+                        self.assertLess(fb, h * .6)
+                        # texte du titre entier sous l'en-tête
+                        self.assertGreaterEqual(self.js("(() => { const r = document.createRange(); r.selectNodeContents(document.querySelector('.hero h2')); return r.getBoundingClientRect().top; })()"), entete)
+                        self.assertTrue(self.js(f"[{tb - 4}, {f + 4}, {fb - 6}].every(y => [.05, .5, .95].every(x => document.elementFromPoint(innerWidth * x, y).closest('.hero')))"))
+            self.assertEqual(self.js("document.documentElement.scrollWidth - innerWidth"), 0)
+
+    def test_titre_colle_classement_et_carte(self):
+        # le titre ne bouge pas, le sous-titre disparaît dessous, le filet se colle sous le titre ; ordinateur : bandeau d'un seul bloc
+        p = self.page
+        for w in (390, 320):
+            p.set_viewport_size({"width": w, "height": 660})
+            for u in ("/ranking/?lang=fr", "/map/?lang=fr", "/map/?lang=en", "/map/?lang=es"):
+                with self.subTest(page=u, largeur=w):
+                    self.open(u)
+                    self.assertEqual(self.js("""(() => { const e = document.querySelector('.ph-t'), y = []; for (let i = 0; i <= 60; i += 1.5) { scrollTo(0, i); y.push(e.getBoundingClientRect().top); }
+                      return Math.max(...y) - Math.min(...y); })()"""), 0)
+                    self.js("scrollTo(0, 300)")
+                    p.wait_for_timeout(100)
+                    entete, t, tb, s, f = self.js("""(() => { const r = e => document.querySelector(e).getBoundingClientRect();
+                      return [r('header').bottom, r('.ph-t').top, r('.ph-t').bottom, r('.ph .sub-t').bottom, r('.ph-line').top]; })()""")
+                    self.assertAlmostEqual(t, entete, delta=.1)
+                    self.assertLess(s, tb)
+                    self.assertAlmostEqual(f, tb - 1, delta=.6)
+                    self.assertEqual(self.js("document.documentElement.scrollWidth - innerWidth"), 0)
+        p.set_viewport_size({"width": 1280, "height": 800})
+        expect(p.locator(".ph-line")).to_be_hidden()
+
+    def test_sous_titre_et_pages_du_classement(self):
+        # une ligne de présentation, trois de classements (les plus longs d'abord) ; boutons de page tous de la même taille, quatre par rangée
+        for w in (390, 375, 360, 320):
+            self.page.set_viewport_size({"width": w, "height": 800})
+            for lang in ("en", "es", "fr"):
+                with self.subTest(langue=lang, largeur=w):
+                    self.open(f"/ranking/?lang={lang}")
+                    intro, deborde, listes, coupe, tailles, rangees, place = self.js("""(() => { const i = document.querySelector('.ph .intro'), l = document.querySelector('.ph .lists'), b = [...document.querySelector('.pager').children];
+                      const r = document.createRange(), lignes = e => e.clientHeight / parseFloat(getComputedStyle(e).lineHeight), t = b.map(e => e.getBoundingClientRect()); r.selectNodeContents(i);
+                      return [lignes(i), r.getBoundingClientRect().right > i.getBoundingClientRect().right, lignes(l), l.scrollHeight > l.clientHeight, new Set(t.map(x => x.width + ' ' + x.height)).size,
+                        new Set(t.map(x => x.top)).size, b.every(e => e.scrollWidth <= e.clientWidth)]; })()""")
+                    self.assertEqual([round(intro), deborde, round(listes), coupe, tailles, place], [1, False, 3, True, 1, True])
+                    self.assertEqual(rangees, 3 if w >= 360 else 4)
+                    self.assertTrue(self.js("document.querySelector('.ph .lists').textContent").startswith("Rolling Stone 500, NME 500, Paste 300, "))
+
     def test_titres_de_la_fiche_artiste_centres(self):
         self.open("/artist/bob-dylan/?lang=fr")
         centres = self.js("""[...document.querySelectorAll('.art-s > h3')].map(e => { const r = document.createRange(); r.selectNodeContents(e);

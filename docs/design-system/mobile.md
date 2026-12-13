@@ -45,7 +45,14 @@ shown in that block.
   band, without its “General information” caption (hidden on screen, kept for screen readers);
   “Essential albums” and “Related artists” headings centred. Artist with no band or member to show: name centred vertically
   in the band, which keeps the same height.
-- Home page: a single column of cards; key figures closer together (`--s-4`).
+- Family, subgenre, artist and filtered search: the whole band (`.ph.stay`, with its rule) stays stuck under the header when scrolling, without moving at all.
+- Home page: a single column of cards; key figures closer together (`--s-4`). When scrolling, the title does not move, the introduction slides beneath it, then the key figures stick under the title; both stay visible above the cards.
+- Stuck bands: not on a screen less than 480 px high (phone held sideways), which they would fill.
+- Ranking and world map: like the home page, breadcrumb and title do not move, the subtitle slides beneath them, then the rainbow rule
+  (`.ph-line.rainbow`) sticks under the title (`.ph.roll`, `.ph-t`).
+- Ranking: subtitle on four lines, the introduction on one (`.intro`, `--intro-fs`), then `--list-lines` (3) lines of rankings, the longest
+  first, cut with “…” (all of them are on the About page); page buttons four to a row (`--pg-gap`).
+- Filtered search: subtitle (list of filters) cut to `--cut-lines` (5) lines, with “…”; the filters are in the drawer.
 - **Infobox**: no longer floats, full width, above the text.
 - **Tables as cards**: each row becomes a card (`--line` border, `--r-md` radius, `--box` background, `--s-3`
   padding); the header row disappears and each value is preceded by its label (“Origin: …”, in `--t-xs`

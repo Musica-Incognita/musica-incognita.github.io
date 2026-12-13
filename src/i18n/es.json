@@ -87,7 +87,7 @@
  "charts.pages": "Páginas de la clasificación",
  "charts.positions": "Posiciones en las clasificaciones",
  "charts.rank": "Puesto",
- "charts.subtitle": "Los {n} álbumes más citados por {k} clasificaciones: {lists}",
+ "charts.subtitle": "Los {n} álbumes más citados por {k} clasificaciones:",
  "charts.tied": "empate",
  "charts.title": "Clasificación agregada de álbumes",
  "common.about": "Acerca de",

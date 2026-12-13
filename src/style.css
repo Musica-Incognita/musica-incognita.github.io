@@ -92,7 +92,7 @@
      en-tête, bandeau, pied) moins la légende, en 10 parts (2 lignes à 1 ligne, 4 à 2 lignes ; la hauteur d'une case
      compte son filet). Sous-titre du bandeau (--sub-h, groupes ou membres) : la légende cède en marges (moins --cap-more)
      presque toute sa hauteur, les lignes gardent la même hauteur pour tous */
-  --info-unit:calc((var(--viewport-h) - var(--header-h) - var(--band-h) - var(--foot-h) - var(--cap-h)) / 10);--sub-h:0px;--cap-more:var(--s-1);--cap-p:clamp(var(--s-1),var(--s-4) - var(--sub-h) / 2 + var(--cap-more),var(--s-4));--cap-h:calc(2 * var(--cap-p) + var(--t-lg) * var(--lh-snug));--name-pad:calc((var(--s-4) + var(--s-1) + var(--t-ui) * var(--lh-body) + var(--s-3)) / 2);--band-h:0px;--foot-h:0px;--crumb-shift:calc(var(--gutter) / -2);--alb-p:calc(var(--gutter) + var(--crumb-shift));--set-w:306px;--set-ctl-w:193px;--rk-pos-w:30em;--rk-pos-lines:3;--wt-lines:2;--gutter:clamp(16px,3vw,40px);
+  --info-unit:calc((var(--viewport-h) - var(--header-h) - var(--band-h) - var(--foot-h) - var(--cap-h)) / 10);--sub-h:0px;--cap-more:var(--s-1);--cap-p:clamp(var(--s-1),var(--s-4) - var(--sub-h) / 2 + var(--cap-more),var(--s-4));--cap-h:calc(2 * var(--cap-p) + var(--t-lg) * var(--lh-snug));--name-pad:calc((var(--s-4) + var(--s-1) + var(--t-ui) * var(--lh-body) + var(--s-3)) / 2);--band-h:0px;--top-h:0px;--title-h:0px;--cut-lines:5;--list-lines:3;--pg-w:82px;--pg-gap:clamp(var(--s-1),(100vw - 2 * var(--gutter) + 2 * var(--s-2) - 4 * var(--pg-w) - var(--bw)) / 3,var(--s-2));--intro-fs:min(var(--t-ui),(100vw - 2 * var(--gutter)) / 26.2);--foot-h:0px;--crumb-shift:calc(var(--gutter) / -2);--alb-p:calc(var(--gutter) + var(--crumb-shift));--set-w:306px;--set-ctl-w:193px;--rk-pos-w:30em;--rk-pos-lines:3;--wt-lines:2;--gutter:clamp(16px,3vw,40px);
   --search-w:720px;--col-min:340px;--text-w:72ch;--label-w:40%;--menu-h:280px;--sugg-h:60vh;--drawer-w:min(330px,86vw);
   --hero-pad:clamp(var(--s-6),3.5vw,var(--s-9));--chev:6px;--chev-gap:5px;--chev-bw:1.6px;--chev-rot:45deg;--clip-lines:2;--inline-ico-shift:-.14em;--star-shift:-.22em;--inline-ico-size:1em;--viewport-h:100vh;
   --dur:.2s;--dur-side:.3s;--ease-side:cubic-bezier(.2,.7,.2,1);
@@ -248,6 +248,7 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 .btn.totop.show{opacity:1;visibility:visible}
 /* pagination du classement agrégé : une page par centaine, centrée au-dessus et au-dessous du tableau */
 .pager{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--s-2);margin:var(--s-3) 0 var(--s-4)}
+.pager .btn{min-width:var(--pg-w);padding-inline:0}  /* toutes de la taille de la plus large, « 901-1000 » */
 /* ---------- menus flottants : suggestions de recherche et listes déroulantes ---------- */
 #sugg,.ms .dd,.setmenu{position:absolute;left:0;right:0;z-index:var(--z-menu);display:none;padding:var(--s-1);overflow:auto;background:var(--menu);border:var(--bw) solid var(--g-4);border-radius:var(--r-md);box-shadow:var(--shadow-pop)}
 #sugg{top:calc(100% + var(--s-2));max-height:var(--sugg-h)}
@@ -390,11 +391,12 @@ aside label.chk:has(#fRanked){margin-top:var(--s-3)}
 .ph:has(~.pg .art-s)>h2{margin-bottom:var(--s-1)}
 .ph>.sub-t:empty::before{content:"\a0"}  /* sans groupe ni membre : ligne gardée, même bandeau pour tous les artistes */
 /* fil d'Ariane en retrait à gauche du titre : moitié de la marge latérale */
-.ph>.crumb{margin-left:var(--crumb-shift)}
+.ph .crumb{margin-left:var(--crumb-shift)}
 .ph.fam{margin-bottom:0;background:var(--f-2);border-image:none;border-bottom:0}
 /* filet de la famille (familles, sous-genres, artistes), à l'aplat comme la légende de l'infobox : élément à part,
    collé sous l'en-tête quand on fait défiler (ordinateur) */
 .ph-line{height:var(--bw-accent);margin:0 calc(-1 * var(--gutter)) var(--s-6);background:var(--fs)}
+.ph-line.rainbow{display:none;background:var(--rainbow)}  /* classement, carte : mobile seulement, où il se colle sous le titre */
 .hero{display:flex;flex-direction:column;align-items:stretch;gap:var(--s-5);padding-block:var(--hero-pad) var(--s-6);margin-bottom:var(--s-6);background:var(--box);border-image:var(--rainbow) 1;text-align:center}
 /* accueil : textes un cran plus gras qu'ailleurs */
 .hero h2{max-width:none;margin:0;font-size:var(--t-3xl);font-weight:var(--fw-black);text-wrap:balance}
@@ -628,6 +630,13 @@ ol.al.plain li::before{content:none}
      (gardée pour les lecteurs d'écran) */
   main>div.w:has(.art-s)>.ph .crumb{display:none}
   main>div.w:has(.art-s)>.ph>:is(h2,.sub-t){text-align:center}
+  .ph>.sub-t.cut{display:-webkit-box;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:var(--cut-lines)}  /* recherche filtrée : longue liste coupée par « … » */
+  /* classement : une ligne de présentation, puis trois de classements, les plus longs d'abord, coupées par « … » */
+  .ph .intro{display:block;font-size:var(--intro-fs);white-space:nowrap}  /* tient sur une ligne dans toutes les langues */
+  .ph .lists{display:-webkit-box;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:var(--list-lines)}
+  .ph .match{display:block}
+  .ph .match .sep{display:none}
+  .pager{gap:var(--s-2) var(--pg-gap);margin-inline:calc(-1 * var(--s-2))}  /* quatre par rangée */
   .art-s>h3{margin-right:var(--crumb-shift);text-align:center}  /* même marge des deux côtés : centré dans l'écran */
   /* nom plus petit, interligne plus petit : un pixel de plus au-dessus, de moins au-dessous */
   .ph:has(>.sub-t):has(~.pg .art-s){padding-bottom:calc(var(--s-3) - var(--bw))}
@@ -661,6 +670,26 @@ ol.al.plain li::before{content:none}
   .tbl{margin-inline:0}  /* mobile : cartes dans la largeur de la page */
   table.rk td.p{width:auto}
   table.rk td.p{height:auto}
+}
+/* mobile : bandeaux collés sous l'en-tête quand la page défile (--top-h, --title-h : mesurés par src/app.js). Ils sont
+   collés là où ils se trouvent déjà en haut de page : aucun mouvement au début du défilement. Pas sur un écran très bas (téléphone couché) : ils le rempliraient */
+@media (max-width:800px) and (min-height:480px){
+  /* famille, sous-genre, artiste (leur filet dans le même élément) et recherche filtrée */
+  .ph.stay{position:sticky;top:var(--top-h);z-index:var(--z-sticky)}
+  .ph.fam.stay{border-bottom:var(--bw-accent) solid var(--fs)}
+  .ph.stay~.ph-line{height:0}
+  /* classement, carte : titre collé, sous-titre qui glisse dessous, filet qui vient se coller sous le titre (comme l'accueil) */
+  .ph.roll{display:contents}
+  .ph-t{position:sticky;top:var(--top-h);z-index:var(--z-sticky);margin:0 calc(-1 * var(--gutter));padding:var(--s-4) var(--gutter) var(--s-2);background:var(--box)}
+  .ph-t>h2{margin:0}
+  .ph.roll>.sub-t{margin:0 calc(-1 * var(--gutter));padding:0 var(--gutter) var(--s-4);background:var(--box)}
+  .ph-line.rainbow{display:block;position:sticky;top:calc(var(--top-h) + var(--title-h) - var(--bw));z-index:var(--z-sticky)}
+  /* accueil : le titre se colle, le texte passe dessous, puis les chiffres se collent sous le titre ; les deux restent au-dessus
+     des cartes. Sans boîte, .hero laisse ses éléments se coller sur toute la page : chacun porte sa part du bandeau */
+  .hero{display:contents}
+  .hero>*{margin:0 calc(-1 * var(--gutter));padding:var(--s-3) var(--gutter);background:var(--box);text-align:center}
+  .hero>h2{position:sticky;top:var(--top-h);z-index:var(--z-sticky);margin:0 calc(-1 * var(--gutter));padding-block:var(--s-4) var(--s-2)}
+  .hero>.figs{position:sticky;top:calc(var(--top-h) + var(--title-h) - var(--bw));z-index:var(--z-sticky);width:auto;margin-bottom:var(--s-6);padding-block:var(--s-2) var(--s-3);border-bottom:var(--bw-accent) solid var(--fc);border-image:var(--rainbow) 1}
 }
 /* écran moyen : « Carte » et « Artiste au hasard » en icône seule (libellé en infobulle), puis aussi « Classement »
    sous 1 000 px, pour garder la barre sur une ligne */
@@ -728,6 +757,7 @@ ol.al.plain li::before{content:none}
 }
 @media (min-width:801px) and (max-width:1250px){#mapbtn span,#rnd span{display:none}#mapbtn,#rnd{padding:0 var(--s-3)}}
 @media (min-width:801px) and (max-width:1000px){#rank span:not(.star){display:none}#rank{padding:0 var(--s-3)}}
-/* très petits écrans : le nom ne tient plus à côté des boutons, seul le logo reste (nom gardé pour les lecteurs d'écran) */
-@media (max-width:360px){header .brand-t{position:absolute;width:var(--bw);height:var(--bw);overflow:hidden;clip-path:inset(50%);white-space:nowrap}}
+/* très petits écrans : le nom ne tient plus à côté des boutons, seul le logo reste (nom gardé pour les lecteurs d'écran) ;
+   carte : « Pays au hasard » resserré, sinon les boutons de zoom sortent de l'écran */
+@media (max-width:360px){.map-bar>.btn{padding-inline:var(--s-2)}header .brand-t{position:absolute;width:var(--bw);height:var(--bw);overflow:hidden;clip-path:inset(50%);white-space:nowrap}}
 @media (prefers-reduced-motion:reduce){aside,.tree summary::before,.fold>summary::after,.btn.totop{transition:none}}
