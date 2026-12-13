@@ -128,7 +128,9 @@ and of menu options and `ol.al` rows (`--item-p`: `--s-1` / `--s-2` by default /
 - Floating menu `.setmenu` under the button, right-aligned, fixed width `--set-w` in every language (labels on one
   line), `--s-3` padding: “Settings” title `.settitle` (Archivo 600
   `--t-md`, centred over the full width, `--line` rule below), then a two-column grid, one
-  `.setrow` line per setting (label in Inter 500 `--t-sm` in `--mut`, segmented control `.lsw.sz-sm` aligned right).
+  `.setrow` line per setting (label in Inter 500 `--t-sm` in `--mut`, segmented control `.lsw.sz-sm` on the right).
+  All the controls have the same width (`--set-ctl-w`) and height in every language, and so do the buttons of the segmented controls (a third each,
+  sized for the longest text, “Sombre”): the selected pill never changes size.
   Settings: theme, language, listening service (`select.field.sz-sm` list: “Ask each time” or a service). Foot `.setfoot` under a `--line` rule: “About” link and version
   number (`--mut`), `--t-sm`.
 - Stays open after a choice (closed when following “About”); closed by Escape (focus returned to the button), a click or focus elsewhere. With the

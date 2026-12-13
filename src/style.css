@@ -92,7 +92,7 @@
      en-tête, bandeau, pied) moins la légende, en 10 parts (2 lignes à 1 ligne, 4 à 2 lignes ; la hauteur d'une case
      compte son filet). Sous-titre du bandeau (--sub-h, groupes ou membres) : la légende cède en marges (moins --cap-more)
      presque toute sa hauteur, les lignes gardent la même hauteur pour tous */
-  --info-unit:calc((var(--viewport-h) - var(--header-h) - var(--band-h) - var(--foot-h) - var(--cap-h)) / 10);--sub-h:0px;--cap-more:var(--s-1);--cap-p:clamp(var(--s-1),var(--s-4) - var(--sub-h) / 2 + var(--cap-more),var(--s-4));--cap-h:calc(2 * var(--cap-p) + var(--t-lg) * var(--lh-snug));--name-pad:calc((var(--s-4) + var(--s-1) + var(--t-ui) * var(--lh-body) + var(--s-3)) / 2);--band-h:0px;--foot-h:0px;--crumb-shift:calc(var(--gutter) / -2);--alb-p:calc(var(--gutter) + var(--crumb-shift));--set-w:288px;--rk-pos-w:30em;--rk-pos-lines:3;--wt-lines:2;--gutter:clamp(16px,3vw,40px);
+  --info-unit:calc((var(--viewport-h) - var(--header-h) - var(--band-h) - var(--foot-h) - var(--cap-h)) / 10);--sub-h:0px;--cap-more:var(--s-1);--cap-p:clamp(var(--s-1),var(--s-4) - var(--sub-h) / 2 + var(--cap-more),var(--s-4));--cap-h:calc(2 * var(--cap-p) + var(--t-lg) * var(--lh-snug));--name-pad:calc((var(--s-4) + var(--s-1) + var(--t-ui) * var(--lh-body) + var(--s-3)) / 2);--band-h:0px;--foot-h:0px;--crumb-shift:calc(var(--gutter) / -2);--alb-p:calc(var(--gutter) + var(--crumb-shift));--set-w:306px;--set-ctl-w:193px;--rk-pos-w:30em;--rk-pos-lines:3;--wt-lines:2;--gutter:clamp(16px,3vw,40px);
   --search-w:720px;--col-min:340px;--text-w:72ch;--label-w:40%;--menu-h:280px;--sugg-h:60vh;--drawer-w:min(330px,86vw);
   --hero-pad:clamp(var(--s-6),3.5vw,var(--s-9));--chev:6px;--chev-gap:5px;--chev-bw:1.6px;--chev-rot:45deg;--clip-lines:2;--inline-ico-shift:-.14em;--star-shift:-.22em;--inline-ico-size:1em;--viewport-h:100vh;
   --dur:.2s;--dur-side:.3s;--ease-side:cubic-bezier(.2,.7,.2,1);
@@ -259,12 +259,15 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 #settings[aria-expanded=true]{border-color:var(--fg)}
 /* même largeur dans toutes les langues : la plus large (espagnol) tient chaque réglage sur une ligne */
 .setmenu{top:calc(100% + var(--s-2));left:auto;width:var(--set-w);padding:var(--s-3);overflow:visible}
-.setmenu.open{display:grid;grid-template-columns:1fr auto;gap:var(--s-3) var(--s-4);align-items:center}
+.setmenu.open{display:grid;grid-template-columns:1fr var(--set-ctl-w);gap:var(--s-3) var(--s-2);align-items:center}
 /* titre du menu, centré sur toute la largeur, séparé des réglages par un filet (comme le pied du menu) */
 .settitle{grid-column:1/-1;padding-bottom:var(--s-3);border-bottom:var(--bw) solid var(--line);text-align:center;font:var(--fw-semibold) var(--t-md)/var(--lh-tight) var(--disp);letter-spacing:var(--tr-title)}
 .setrow{display:contents}
 .setrow>span{white-space:nowrap;color:var(--mut);font:var(--fw-medium) var(--t-sm)/var(--lh-none) var(--txt)}
-.setrow .lsw{justify-self:end}
+/* choix : même largeur et même hauteur pour tous, dans toutes les langues ; leurs boutons aussi : un tiers
+   chacun, assez pour le texte le plus long (« Sombre »), la pastille choisie garde donc sa taille */
+.setrow :is(.lsw,select){width:100%}
+.setrow .lsw button{flex:1 1 0;min-width:0;padding-inline:var(--s-1)}
 /* pied du menu : « À propos » et numéro de version, sous un filet */
 .setfoot{grid-column:1/-1;display:flex;justify-content:space-between;gap:var(--s-4);padding-top:var(--s-3);border-top:var(--bw) solid var(--line);font-size:var(--t-sm)}
 .setfoot span{color:var(--mut)}
@@ -311,7 +314,6 @@ button.pill{font-family:inherit;font-weight:inherit;cursor:pointer}
 .lsmenu a:hover,.lsmenu a:focus-visible{background:var(--el);text-decoration:none}
 .lsmenu a.on{font-weight:var(--fw-medium)}
 @supports not (anchor-name:--ls){.lsmenu{inset:0;margin:auto}}  /* sans ancrage : au centre de l'écran */
-.setrow select{justify-self:end;width:auto}
 ul.inl{display:flex;flex-wrap:wrap;gap:var(--s-2);margin:var(--s-1) 0 var(--s-3);padding:0;list-style:none}
 ul.inl li{max-width:100%;overflow:hidden;color:var(--fg);text-overflow:ellipsis}  /* plus long que l'écran : coupé par « … », jamais de défilement latéral */
 ul.inl small{color:var(--mut)}

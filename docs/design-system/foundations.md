@@ -286,7 +286,8 @@ The three scales `--ctl-h-*`, `--icon-*` and `--check-*` feed the xs to xl sizes
 | `--v-lines` | 1 | 1 | Lines of text reserved per value in the artist page infobox (2 on `tr.l2`) |
 | `--crumb-shift` | `--gutter` / -2 | same | Outdent of the breadcrumb to the left of the title in page bands |
 | `--alb-p` | ½ `--gutter` | `--gutter` | Side padding of full-width lists: `ol.al` lists, `.tall` and `.rk` tables (not on mobile) |
-| `--set-w` | 288 px | 288 px | “Settings” menu, same width in every language (the longest, Spanish, fits each setting on one line) |
+| `--set-w` | 306 px | 306 px | “Settings” menu, same width in every language (the longest, Spanish, fits each setting on one line) |
+| `--set-ctl-w` | 193 px | 193 px | Controls of the “Settings” menu (theme, language, listening service): same width in every language |
 | `--rk-pos-w` | 30 em | (cards) | “Positions in the rankings” column of the aggregate ranking |
 | `--rk-pos-lines` | 3 | (cards) | Minimum height of a row in the aggregate ranking, in lines of positions |
 | `--wt-lines` | 2 | (cards) | Minimum height of a row in artist and subgenre tables, in lines of text |

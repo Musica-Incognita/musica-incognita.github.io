@@ -129,7 +129,9 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
 - Menu flottant `.setmenu` sous le bouton, aligné à droite, largeur fixe `--set-w` dans toutes les langues (libellés
   sur une ligne), marges `--s-3` : titre « Paramètres » `.settitle` (Archivo 600
   `--t-md`, centré sur toute la largeur, filet `--line` dessous), puis grille de deux colonnes, une ligne
-  `.setrow` par réglage (libellé Inter 500 `--t-sm` en `--mut`, contrôle segmenté `.lsw.sz-sm` aligné à droite).
+  `.setrow` par réglage (libellé Inter 500 `--t-sm` en `--mut`, contrôle segmenté `.lsw.sz-sm` à droite).
+  Tous les choix ont la même largeur (`--set-ctl-w`) et la même hauteur, dans toutes les langues, et les boutons des contrôles segmentés aussi (un tiers chacun,
+  selon le texte le plus long, « Sombre ») : la pastille choisie ne change jamais de taille.
   Réglages : thème, langue, service d'écoute (liste `select.field.sz-sm` : « Au choix » ou un service). Pied `.setfoot` sous un filet `--line` : lien « À propos » et numéro
   de version (`--mut`), `--t-sm`.
 - Reste ouvert après un choix (fermé en suivant « À propos ») ; fermé par Échap (focus rendu au bouton), un clic ou le focus ailleurs. Au clavier,

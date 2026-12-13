@@ -216,6 +216,27 @@ class Interface(PageTest):
         self.assertAlmostEqual(gauche, droite, delta=1)
         self.assertEqual({round(x["x"]) for x in l if x["y"] != l[0]["y"]} & {round(l[0]["x"])}, {round(l[0]["x"])})
 
+    def test_choix_des_parametres_de_meme_taille(self):
+        # thème, langue, écoute : mêmes largeur, hauteur et alignement dans toutes les langues ; aucun texte coupé ni chevauché ;
+        # tous les boutons (donc la pastille choisie) de la même taille, avec au moins 4 px autour du texte le plus long ; menu dans l'écran
+        for largeur in (1280, 390, 320):
+            self.page.set_viewport_size({"width": largeur, "height": 800})
+            tailles, boutons = set(), set()
+            for lang in ("en", "es", "fr"):
+                self.open(f"/?lang={lang}")
+                self.page.click("#settings")
+                choix = self.js("[...document.querySelectorAll('.setrow>:is(.lsw,select)')].map(e => { const r = e.getBoundingClientRect(); return [r.width, r.height, r.x].map(Math.round); })")
+                self.assertEqual(len(choix), 3)
+                b = self.js("""[...document.querySelectorAll('.setrow .lsw button')].map(e => { const r = document.createRange(), c = e.getBoundingClientRect();
+                  r.selectNodeContents(e); return [c.width.toFixed(1), c.height.toFixed(1), (c.width - r.getBoundingClientRect().width) / 2 >= 4]; })""")
+                boutons |= {tuple(x) for x in b}
+                self.assertGreaterEqual(self.js("document.querySelector('.setmenu').getBoundingClientRect().left"), 0)
+                tailles |= {tuple(c) for c in choix}
+                self.assertEqual(self.js("""[...document.querySelectorAll('.setrow .lsw, .setrow .lsw button, .setrow>span')].filter(e => e.scrollWidth > e.clientWidth + 1
+                  || (e.matches('span') && e.getBoundingClientRect().right > e.nextElementSibling.getBoundingClientRect().left)).map(e => e.textContent)"""), [], lang)
+            self.assertEqual(len(tailles), 1, tailles)
+            self.assertEqual([len(boutons), all(x[2] for x in boutons)], [1, True], boutons)
+
     def test_remonter_en_haut(self):
         # toutes les pages, ordinateur et mobile : caché en haut, visible après un demi-écran ; ramène en haut, focus sur le titre ;
         # à la fin de la page, il ne couvre ni le contenu ni les liens du pied de page
