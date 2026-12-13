@@ -404,8 +404,9 @@ const inl = (items, fams) => items.length ? `<ul class="inl">${items.map((x, i) 
 // les autres pages) ; render() pose alors la classe p404 : en-tête complet, sans la colonne des filtres
 const notFound = () => `<h2>${T('page.not_found')}</h2><p class="lead">${T('page.not_found_explain')}</p><p><a class="btn solid" href="#/">${T('page.back_to_home')}</a></p>`;
 
-// tableau d'artistes ; col = 'sub' pour afficher le sous-genre au lieu des « aussi » ; num = false sans colonne # ; wide = true d'un bord à l'autre de la page
-function artistTable(list, sub, col, num = true, wide = false) {
+// tableau d'artistes ; col = 'sub' pour afficher le sous-genre au lieu des « aussi » ; num = false sans colonne # ; wide = true d'un bord à l'autre de la page ;
+// max : lignes affichées, les suivantes repliées (data-more)
+function artistTable(list, sub, col, num = true, wide = false, max = Infinity) {
   if (!list.length) return `<p class="empty">${T('table.none')}</p>`;
   // libellés des colonnes posés ici (cellules en fiches sur mobile) plutôt que par render() : tableaux volumineux
   const hd = ['#', T('common.artist'), T('common.origin'), T('table.album_to_start'), col === 'sub' ? T('common.subgenre') : T('table.also_in')];
@@ -413,7 +414,7 @@ function artistTable(list, sub, col, num = true, wide = false) {
   return `<table class="wt tall${wide ? ' wide' : ''}"><tr>${hd.slice(num ? 0 : 1).map(h => `<th>${h}</th>`).join('')}<th class="lk"></th></tr>` +
     list.map((a, i) => { const s = col === 'sub' ? sub(a) : sub;
       const other = col === 'sub' ? sLink(s) : a.subs.filter(x => x !== s).slice(0, 2).map(sLink).join(', ');
-      return `<tr>${num ? `<td class="n"${l(0)}>${i + 1}</td>` : ''}<td class="t"${l(1)}>${aLink(a)}</td><td${l(2)}>${countryF(a.country)}</td><td${l(3)}>${albumTxt(pickOf(a, s))}</td><td${l(4)}>${other}</td><td class="lk">${listen(a, pickOf(a, s))}</td></tr>`; }).join('') + '</table>';
+      return `<tr${i >= max ? ' data-more hidden' : ''}>${num ? `<td class="n"${l(0)}>${i + 1}</td>` : ''}<td class="t"${l(1)}>${aLink(a)}</td><td${l(2)}>${countryF(a.country)}</td><td${l(3)}>${albumTxt(pickOf(a, s))}</td><td${l(4)}>${other}</td><td class="lk">${listen(a, pickOf(a, s))}</td></tr>`; }).join('') + '</table>';
 }
 // ---------- classement agrégé ----------
 const CHART_PAGE = 100;  // albums par page du classement agrégé
@@ -734,6 +735,7 @@ function results() {
      ${artistTable(s.artists.filter(id => bySub[s.id].has(id)).map(id => A[id]), s.id)}</div>`).join('')}
    ${rest ? `<div class="more"><button class="btn" id="resMore">${T('results.show_more', { n: subs.length - k })}</button></div>` : ''}`;
 }
+const FAM_TOP = 10;  // artistes clés affichés d'abord, les autres derrière « Afficher tout »
 function famPage(id) {
   const f = F[id]; if (!f) return notFound();
   const pos = {};
@@ -751,7 +753,8 @@ function famPage(id) {
    <div class="sub-t">${T('common.n_subgenres', { n: f.subs.length })} · ${nArt(Object.keys(pos).length)} · ${T('common.n_albums', { n: Object.keys(pos).reduce((n, x) => n + A[x].albums.length, 0) })}</div>
    <div class="clip"><p class="lead">${T('family.subgenres_list', { list: f.subs.map(sLink).join(' · ') })}</p></div>
    <h3 class="sec">${T('family.key_artists')} <small>· ${T('family.all_subgenres')}</small></h3>
-   ${artistTable(top, a => pos[a.id].sid, 'sub', false, true)}
+   ${artistTable(top, a => pos[a.id].sid, 'sub', false, true, FAM_TOP)}
+   ${top.length > FAM_TOP ? `<button class="all" id="famMore" aria-expanded="false">${T('page.show_all')}</button>` : ''}
    ${albs.length ? `<h3 class="sec">${T('family.most_cited_albums')} <small title="${esc(DB.charts.publishers.join(', '))}">· ${T('family.n_rankings', { n: DB.charts.lists.filter(l => !l.sales).length })}</small></h3>
    <ol class="al">${albs.slice(0, 10).map(o => `<li><span class="al-t"><i>${esc(o.x.t)}</i>${o.x.y ? ` (${o.x.y})` : ''} - ${aLink(o.a)}</span>${listen(o.a, o.x)}<div class="al-c">${o.x.c.map(ctag).join('')}</div></li>`).join('')}</ol>` : ''}
    <h3 class="sec">${T('family.subgenres')}</h3>
@@ -947,6 +950,11 @@ function render() {
   if (w.querySelector('.pg')) ['.ph', '.foot'].forEach(x => pgSize.observe($('#main ' + x)));
   const sl = $('#simList'); if (sl) foldRows(sl, n => T('artist.show_more_artists', { n }));
   const famL = $('#famList'); if (famL) foldRows(famL, n => T('subgenre.show_more_subgenres', { n }));
+  const fm = $('#famMore');  // artistes clés repliés d'une famille
+  if (fm) fm.onclick = () => { const o = fm.getAttribute('aria-expanded') !== 'true';
+    w.querySelectorAll('tr[data-more]').forEach(r => r.hidden = !o); fm.setAttribute('aria-expanded', o);
+    fm.textContent = o ? T('common.show_less') : T('page.show_all');
+    if (!o) fm.scrollIntoView({ block: 'center' }); };  // replié : le bouton reste sous les yeux
   const am = $('#albMore');  // albums repliés de la fiche artiste
   if (am) am.onclick = () => { const o = am.getAttribute('aria-expanded') !== 'true';
     w.querySelectorAll('ol.al li[data-more]').forEach(li => li.hidden = !o); am.setAttribute('aria-expanded', o);

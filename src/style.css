@@ -483,7 +483,8 @@ h3.sec{margin-left:var(--crumb-shift)}
 /* fiche artiste : l'album recommandé prime sur le nom de la catégorie (titre de section petit, album grand) */
 .art-s>h3{font-size:var(--t-lead)}
 .art-s ol.al li{font-size:var(--t-md)}
-#albMore{margin-left:calc(var(--alb-p) - var(--gutter))}
+#albMore,#famMore{margin-left:calc(var(--alb-p) - var(--gutter))}
+.tbl:has(+ .all)>table{margin-bottom:0}  /* bouton près du tableau qu'il déplie */
 .art-s .al-t{font-weight:var(--fw-light)}  /* année ; le titre a sa graisse */
 .art-s ol.al i,.art-s ol.al li::before{font-size:var(--t-lg)}
 .art-s ol.al i{font-weight:var(--fw-semibold)}
@@ -632,6 +633,7 @@ ol.al.plain li::before{content:none}
   table.wt tr:first-child{display:none}
   table.wt tr{--el:var(--g-3);--el-gold:var(--gold-3)}
   table.wt tr{display:block;margin-bottom:var(--s-2);padding:var(--s-3);border:var(--bw) solid var(--line);border-radius:var(--r-md);background:var(--box)}
+  table.wt tr[hidden]{display:none}  /* ligne repliée : l'affichage en carte l'emporterait sur [hidden] */
   table.wt tr:hover td{background:none}
   table.wt td{display:block;width:auto;padding:var(--s-0) 0;border:0;white-space:normal!important}
   table.wt.tall td{height:auto}

@@ -211,6 +211,23 @@ class Interface(PageTest):
         self.assertAlmostEqual(gauche, droite, delta=1)
         self.assertEqual({round(x["x"]) for x in l if x["y"] != l[0]["y"]} & {round(l[0]["x"])}, {round(l[0]["x"])})
 
+    def test_artistes_cles_replies(self):
+        # page d'une famille : 10 artistes clés, « Afficher tout » montre les autres ; aussi en cartes sur mobile
+        p = self.page
+        for largeur in (1400, 390):
+            p.set_viewport_size({"width": largeur, "height": 900})
+            self.open("/family/jazz/?lang=fr")
+            lignes, bouton = p.locator("#main .tbl").first.locator("tr:has(td):visible"), p.locator("#famMore")
+            expect(lignes).to_have_count(10)
+            expect(bouton).to_have_text("Afficher tout")
+            bouton.click()
+            expect(lignes).to_have_count(25)
+            expect(bouton).to_have_text("Réduire")
+            expect(bouton).to_have_attribute("aria-expanded", "true")
+            bouton.click()
+            expect(lignes).to_have_count(10)
+            expect(bouton).to_be_in_viewport()
+
     def test_albums_sur_toute_la_largeur(self):
         # fiche artiste : lignes d'un bord à l'autre de la zone, contenu en retrait égal des deux côtés
         for largeur, retrait in ((1400, 20), (390, 16)):
