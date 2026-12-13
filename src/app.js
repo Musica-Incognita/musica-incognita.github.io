@@ -954,8 +954,8 @@ function render() {
   if (h === '#/map') mountMap();
   rowsObs.disconnect(); w.querySelectorAll('[data-rows]').forEach(c => rowsObs.observe(c));  // premier appel immédiat : rowsClip
   fillSelects(); tree(); saveUrl(); fixLinks($('#main')); fixLinks($('#tree'));
-  $('#rank').classList.toggle('on', h.startsWith('#/ranking'));
-  $('#mapbtn').classList.toggle('on', h === '#/map');
+  // page en cours : annoncée aux lecteurs d'écran, sans mise en valeur à l'écran
+  for (const [b, on] of [['#rank', h.startsWith('#/ranking')], ['#mapbtn', h === '#/map']]) if (on) $(b).setAttribute('aria-current', 'page'); else $(b).removeAttribute('aria-current');
   // libellés des colonnes, affichés devant chaque cellule quand les tableaux passent en fiches (mobile)
   document.querySelectorAll('#main table.wt').forEach(t => { if (t.rows[1]?.cells[0]?.dataset.l !== undefined) return; const hd = [...t.rows[0].cells].map(c => c.textContent);
     [...t.rows].slice(1).forEach(r => [...r.cells].forEach((c, i) => c.dataset.l = hd[i] || '')); });

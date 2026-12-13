@@ -12,7 +12,7 @@ gives the matching CSS selectors.
 
 | Component | Selectors |
 |---|---|
-| Button | `.btn`, `.btn.ic` (icon only), `.btn.on` (active); variants `.solid`, `.quiet`, `.accent`, `.fam` |
+| Button | `.btn`, `.btn.ic` (icon only); variants `.solid`, `.quiet`, `.accent`, `.fam` |
 | Segmented control (theme, language) | `.lsw` |
 | “Settings” menu | `.setw`, `#settings`, `.setmenu` (open: `.open`), `.setrow` |
 | Link button | `.all` |
@@ -110,7 +110,7 @@ and of menu options and `ol.al` rows (`--item-p`: `--s-1` / `--s-2` by default /
 ### Standard button `.btn`
 - Shape: height `--control-h`, padding `0 --s-4`, radius `--r-pill`; light mode: white, `--btn-line` outline; dark mode: `--el` background, no outline.
 - Text in Inter 400 `--t-ui` in `--fg`, icon `--icon` on the left, gap `--s-2`.
-- **Hover**: `--el-on` background and `--line-on` border, one level away from the button at rest (border only on touch screens). **Active** (`.on`, e.g. “Album ranking” on its page): same, 500 text.
+- **Hover**: `--el-on` background and `--line-on` border, one level away from the button at rest (border only on touch screens). No highlight for the current page (“Album ranking”, “Map”): `aria-current` only.
 - **Icon-only** variant `.btn.ic`: a `--control-h` square (menu, theme, filters).
 - Used for: menu (hide the filters), “Album ranking” (with the golden star), “Random artist”, theme, filters
   (mobile), “Close” (drawer), “Reset filters” (full width, in the fixed foot of the filter column `.side-foot`, always active).

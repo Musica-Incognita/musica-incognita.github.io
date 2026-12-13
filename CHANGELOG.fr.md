@@ -40,7 +40,8 @@ chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres �
 **Contrastes**
 - Boutons, pastilles, badges et lignes en surbrillance ressortent partout de leur fond, en clair et en sombre (en clair :
   boutons et pastilles blancs avec un contour).
-- Un bouton survolé ou actif change de couleur, plus seulement de contour.
+- Un bouton survolé change de couleur, plus seulement de contour. « Classement des albums » et « Carte » ne sont plus mis
+  en valeur sur leur propre page.
 - Échelles de couleur pour les gris, l'or et chaque famille de styles, aux mêmes niveaux ; texte secondaire plus lisible.
 
 **Mode sombre**

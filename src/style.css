@@ -41,7 +41,7 @@
   --g-5:light-dark(#aeaeba,#5a5a66);--g-6:light-dark(#82828c,#767683);--g-7:light-dark(#575761,#b2b2be);
   /* rôles : contenu et champs, page et surfaces (colonne, bandeaux, informations), filets, menus flottants */
   --bg:var(--g-0);--page:var(--g-1);--box:var(--g-1);--line:var(--g-3);--input:var(--g-0);--menu:light-dark(var(--g-0),var(--g-1));
-  --el:var(--g-2);--el-on:light-dark(var(--g-1),var(--g-3));--line-on:light-dark(var(--g-6),var(--g-4));  /* bouton survolé ou actif, fond et contour : un seul niveau d'écart (en clair, fond un niveau au-dessus de la surface) */
+  --el:var(--g-2);--el-on:light-dark(var(--g-1),var(--g-3));--line-on:light-dark(var(--g-6),var(--g-4));  /* bouton survolé, fond et contour : un seul niveau d'écart (en clair, fond un niveau au-dessus de la surface) */
   --btn-line:light-dark(var(--g-5),transparent);  /* contour des boutons et pastilles : en clair, blancs et cernés ; en sombre, fond --el sans contour */
   --fg:light-dark(#16161a,#ececf0);--mut:var(--g-7);--line-strong:var(--g-6);
   --link:light-dark(#4a5068,#b4b8c8);
@@ -212,8 +212,7 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 #q:focus,.search>input:focus,.ms>input:focus,.field:focus{border-color:transparent;background:linear-gradient(var(--input),var(--input)) padding-box,var(--rainbow) border-box;box-shadow:var(--ring);outline:0}
 /* ---------- boutons ---------- */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--c-gap,var(--s-2));flex:none;height:var(--c-h,var(--control-h));padding:0 var(--c-px,var(--s-4));border:var(--bw) solid var(--btn-line);border-radius:var(--r-pill);background:light-dark(var(--g-0),var(--el));color:var(--fg);font:var(--fw-regular) var(--c-fs,var(--t-ui)) var(--txt);white-space:nowrap;cursor:pointer}
-.btn:hover,.btn.on{border-color:var(--line-on);text-decoration:none}
-.btn.on{background:var(--el-on);font-weight:var(--fw-medium)}
+.btn:hover{border-color:var(--line-on);text-decoration:none}
 @media (hover:hover){.btn:hover:not(:disabled,.solid,.quiet,.accent,.fam){background:var(--el-on)}}  /* écran tactile : pas de fond qui reste après un appui */
 .btn svg{width:var(--c-icon,var(--icon));height:var(--c-icon,var(--icon));flex:none}
 .btn.ic{width:var(--c-h,var(--control-h));padding:0}

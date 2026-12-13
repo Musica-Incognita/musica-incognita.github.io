@@ -38,7 +38,7 @@ number counts the commits published since that tag (see the site's “Settings�
 
 **Contrast**
 - Buttons, pills, badges and highlighted rows stand out from their background everywhere, in light and dark mode (light mode: white buttons and pills with an outline).
-- Hovered or active buttons change colour, not only their outline.
+- Hovered buttons change colour, not only their outline. The “Album ranking” and “Map” buttons are no longer highlighted on their own page.
 - Colour scales for greys, gold and each family of styles, all with the same levels; secondary text more readable.
 
 **Dark mode**

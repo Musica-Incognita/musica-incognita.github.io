@@ -36,7 +36,7 @@ All the values below are CSS variables from the `:root` block of `src/style.css`
 | `--line` | `--g-3` | `--g-3` | Rules |
 | `--line-strong` | `--g-6` | `--g-6` | Border of input fields (contrast of at least 3) |
 | `--el` | depends on the surface | same | Background of an element that must stand out: two levels above its surface |
-| `--el-on` / `--line-on` | `--g-1` (`--g-2` on level 1) / `--g-6` | `--g-3` / `--g-4` (`--g-4` / `--g-5` on level 1) | Background and outline of a hovered or active button: one level away |
+| `--el-on` / `--line-on` | `--g-1` (`--g-2` on level 1) / `--g-6` | `--g-3` / `--g-4` (`--g-4` / `--g-5` on level 1) | Background and outline of a hovered button: one level away |
 | `--btn-line` | `--g-5` | none | Outline of buttons and pills: white and outlined in light mode, `--el` fill without an outline in dark mode |
 | `--menu` | `--g-0` | `--g-1` | Background of floating menus (`--g-4` border) |
 | `--box` | `--g-1` | `--g-1` | Surfaces: information block, home page and page bands, cards, code blocks |
@@ -171,7 +171,7 @@ Licenses: `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`, `OFL-Right
 |---|---|---|
 | `--fw-light` | 300 | Breadcrumb, and text of 16 px or more only: introductions (`p.lead`, home page), album years on the artist page |
 | `--fw-regular` | 400 | Running text (`body`), all small text, site name (Righteous, a single weight), buttons, search field, ranking badge, infobox headers |
-| `--fw-medium` | 500 | Group headings, table headers, active button, names in tables, language selector |
+| `--fw-medium` | 500 | Group headings, table headers, names in tables, language selector |
 | `--fw-semibold` | 600 | `h3` section headings, infobox title, card titles |
 | `--fw-bold` | 700 | Page titles, family cards, figures and positions |
 
