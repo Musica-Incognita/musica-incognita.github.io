@@ -222,6 +222,20 @@ class Interface(PageTest):
             self.assertLessEqual(max(abs(g - l), abs(d - r)), 1, largeur)
             self.assertEqual([round(n), round(e)], [retrait, retrait], largeur)
             self.assertLessEqual(self.js("document.documentElement.scrollWidth - innerWidth"), 0)
+            # discographie de base d'un sous-genre : même chose ; classement : jusqu'au bord de la page (cartes sur mobile)
+            self.open("/subgenre/trip-hop/?lang=fr")
+            g, d, l, r, t, e = self.js("""(() => { const b = s => document.querySelector(s).getBoundingClientRect(), x = innerWidth > 800, li = b('ol.al li');
+              return [x ? b('aside').right : 0, x ? b('.infobox').left : innerWidth, li.left, li.right, b('ol.al li .al-t').left - li.left, li.right - b('ol.al li .ls').right]; })()""")
+            self.assertLessEqual(max(abs(g - l), abs(d - r)), 1, largeur)
+            self.assertEqual([round(t), round(e)], [retrait, retrait], largeur)
+            self.assertLessEqual(self.js("document.documentElement.scrollWidth - innerWidth"), 0)
+            if largeur > 800:
+                self.open("/ranking/?lang=fr")
+                g, d, e = self.js("""(() => { const b = s => document.querySelector(s).getBoundingClientRect(), r = b('table.rk tr:nth-child(2)');
+                  return [r.left - b('aside').right, document.documentElement.clientWidth - r.right, r.right - b('table.rk tr:nth-child(2) .ls').right]; })()""")
+                self.assertLessEqual(max(abs(g), abs(d)), 1)
+                self.assertGreaterEqual(round(e), retrait)
+                self.assertLessEqual(self.js("document.documentElement.scrollWidth - innerWidth"), 0)
 
     def test_graisses(self):
         # petits textes à 400 ou plus, sauf le fil d'ariane ; <b> à 600, nom du site à 400

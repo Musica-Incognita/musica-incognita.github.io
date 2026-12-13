@@ -87,7 +87,7 @@ Screenshot: [web-artist.png](screenshots/web-artist.png), [web-artist-dark.png](
 2. `table.rk` table: rank, album (title, year), artist (link in their family's colour, `td[data-fam]`), positions in the rankings, listening links in a
    separate column at the end of the row (`td.lk`), positions separated by commas in a narrowed column
    (`--rk-pos-w`, 30 em); every row as high as three
-   lines of positions (`--rk-pos-lines`), album title in `--t-md`; table widened by half a gutter on each side (except on mobile); hovered row tinted (`--g-1`, like every `table.wt`).
+   lines of positions (`--rk-pos-lines`), album title in `--t-md`; table across the full width of the page, content `--alb-p` from the edges (except on mobile); hovered row tinted (`--g-1`, like every `table.wt`).
 3. Pagination `nav.pager`, centred, above and below the table: one `.btn.sz-sm` button per hundred, labelled by
    hundred (“1-100”, “101-200”…; with filters, the overall ranks covered, “3-510”), current page in `.solid` with `aria-current="page"`; the page is kept in
    the address (`?page=2`) and reset to 1 when the filters change. From the bottom bar, back to the top one.

@@ -17,8 +17,8 @@ number counts the commits published since that tag (see the site's â€œSettingsâ€
 **Search**
 - Artists, subgenres and families only: albums, which have no page, are no longer suggested.
 
-**Artist page**
-- Essential albums across the full width of their area.
+**Album lists**
+- Essential albums of an artist, core discography of a subgenre and album ranking across the full width, up to the edges when a row is hovered.
 
 **Header**
 - Search field and buttons of the same height.

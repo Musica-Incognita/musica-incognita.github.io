@@ -304,8 +304,8 @@ Variantes :
 ## Listes d'albums numérotées `ol.al`
 - Une ligne par album, filet bas `--line`, retrait gauche `--s-7`.
 - Numéro en Archivo 700 `--t-lead`, couleur de la famille `--fc`, aligné à droite sur `--s-5`.
-- Fiche artiste : la liste prend toute la largeur de sa zone, jusqu'à la colonne des filtres et à l'infobox (les bords de l'écran sur mobile) ; filets et fond de
-  survol vont jusqu'aux bords, le contenu garde `--alb-p` de chaque côté, le numéro aligné sur le titre de la section (à gauche).
+- Fiches artiste et sous-genre : la liste prend toute la largeur de sa zone, jusqu'à la colonne des filtres et à l'infobox (les bords de l'écran sur mobile) ; filets et fond de
+  survol vont jusqu'aux bords, le contenu garde `--alb-p` de chaque côté, aligné sur le titre de la section (numéros à gauche).
 - Ligne en grille : album (`.al-t` : titre, année, artiste…) à gauche, liens d'écoute en fin de ligne, centrés
   verticalement sur l'album et sa ligne de classements, comme le numéro (zones `grid-template-areas`, `align-self:center` ; sur mobile, sur la ligne de l'album, classements
   sur toute la largeur) ; fond
@@ -313,7 +313,7 @@ Variantes :
 - Titre en `--t-lead` 500 (italique annulé ; sur la fiche artiste, `--t-lg` 600), année, ★, liens d'écoute ; sur la fiche artiste, badges de classement
   sur une deuxième ligne `.al-c` (flex, écart `--s-1`), masquée au départ : l'étoile est un bouton `button.star`
   (`aria-expanded`, `aria-controls`) qui l'affiche ou la masque ; étoile pleine au survol et quand la ligne est visible.
-- Variante `.plain` (discographie de base d'un sous-genre) : sans numéros (retrait `--s-2`) ;
+- Variante `.plain` (discographie de base d'un sous-genre) : sans numéros ;
   sous l'album, `.al-s` (`--t-ui` `--mut`) : artiste (icône de composition), puis pays sur la ligne suivante.
 - Album hors filtres de décennie : ligne atténuée `.dim` (opacité `--o-dim`).
 

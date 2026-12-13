@@ -286,12 +286,12 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--cap-h` | calcul | calcul | Hauteur de cette légende, retirée du bloc avant le partage |
 | `--v-lines` | 1 | 1 | Lignes de texte réservées par valeur de l'infobox de la fiche artiste (2 sur `tr.l2`) |
 | `--crumb-shift` | `--gutter` / -2 | idem | Retrait du fil d'Ariane à gauche du titre dans les bandeaux de page |
-| `--alb-p` | ½ `--gutter` | `--gutter` | Marge intérieure de la liste d'albums de la fiche artiste |
+| `--alb-p` | ½ `--gutter` | `--gutter` | Marge intérieure des listes en pleine largeur : albums des fiches artiste et sous-genre, classement agrégé (pas sur mobile) |
 | `--set-w` | 288 px | 288 px | Menu « Paramètres », même largeur dans toutes les langues (la plus longue, l'espagnol, sur une ligne par réglage) |
 | `--rk-pos-w` | 30 em | (cartes) | Colonne « Positions dans les classements » du classement agrégé |
 | `--rk-pos-lines` | 3 | (cartes) | Hauteur minimale d'une ligne du classement agrégé, en lignes de positions |
 | `--wt-lines` | 2 | (cartes) | Hauteur minimale d'une ligne des tableaux d'artistes et de sous-genres, en lignes de texte |
-| `--rk-bleed` | −½ `--gutter` | 0 | Débord du classement agrégé dans les marges de la page |
+| `--rk-bleed` | −`--gutter` | 0 | Débord du classement agrégé dans les marges de la page |
 | `--search-w` | 720 px | (pleine largeur) | Largeur maximale de la recherche |
 | `--col-min` | 340 px | (une colonne) | Largeur minimale d'une colonne de cartes à l'accueil |
 | `--text-w` | 72 ch | 72 ch | Largeur maximale d'un chapeau |

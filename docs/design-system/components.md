@@ -302,8 +302,8 @@ Variants:
 ## Numbered album lists `ol.al`
 - One row per album, `--line` bottom rule, `--s-7` left indent.
 - Number in Archivo 700 `--t-lead`, the family's `--fc` colour, right-aligned on `--s-5`.
-- Artist page: the list takes the full width of its area, up to the filter column and the infobox (the edges of the screen on mobile); rules and hover
-  background go to the edges, the content keeps `--alb-p` on each side, the number aligned with the section heading (left-aligned).
+- Artist and subgenre pages: the list takes the full width of its area, up to the filter column and the infobox (the edges of the screen on mobile); rules and hover
+  background go to the edges, the content keeps `--alb-p` on each side, aligned with the section heading (numbers left-aligned).
 - Grid row: album (`.al-t`: title, year, artist…) on the left, listening links at the end of the row, centred vertically
   on the album and its line of rankings, like the number (`grid-template-areas` areas, `align-self:center`; on mobile, on the album's line, with the rankings
   across the full width);
@@ -311,7 +311,7 @@ Variants:
 - Title in `--t-lead` 500 (italics cancelled; on the artist page, `--t-lg` 600), year, ★, listening links; on the artist page, ranking badges on a second
   line `.al-c` (flex, `--s-1` gap), hidden at first: the star is a `button.star`
   (`aria-expanded`, `aria-controls`) that shows or hides it; solid star on hover and when the line is visible.
-- `.plain` variant (core discography of a subgenre): no numbers (`--s-2` indent);
+- `.plain` variant (core discography of a subgenre): no numbers;
   under the album, `.al-s` (`--t-ui` `--mut`): artist (composition icon), then country on the next line.
 - Album outside the decade filters: dimmed row `.dim` (`--o-dim` opacity).
 

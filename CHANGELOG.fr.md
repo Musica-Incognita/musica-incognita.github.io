@@ -17,8 +17,9 @@ chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres �
 **Recherche**
 - Artistes, sous-genres et familles seulement : les albums, qui n'ont pas de page, ne sont plus proposés.
 
-**Fiche artiste**
-- Albums incontournables sur toute la largeur de leur zone.
+**Listes d'albums**
+- Albums incontournables d'un artiste, discographie de base d'un sous-genre et classement des albums sur toute la largeur,
+  jusqu'aux bords au survol d'une ligne.
 
 **En-tête**
 - Recherche et boutons de la même hauteur.
