@@ -166,6 +166,20 @@ class Mobile(PageTest):
                     self.assertEqual(rangees, 3 if w >= 360 else 4)
                     self.assertTrue(self.js("document.querySelector('.ph .lists').textContent").startswith("Rolling Stone 500, NME 500, Paste 300, "))
 
+    def test_liens_du_pied_de_page_sur_une_ligne(self):
+        for lang in ("en", "es", "fr"):
+            for w in (1280, 430, 402, 393, 375, 360, 320):
+                with self.subTest(langue=lang, largeur=w):
+                    self.page.set_viewport_size({"width": w, "height": 700})
+                    self.open(f"/about/?lang={lang}")
+                    hauts, ecarts, deborde = self.js("""(() => { const n = document.querySelector('.foot-nav'), r = [...n.querySelectorAll('a')].map(a => a.getBoundingClientRect()), b = n.getBoundingClientRect();
+                      return [new Set(r.map(x => Math.round(x.top))).size, r.slice(1).map((x, i) => x.left - r[i].right), r[0].left < b.left - .5 || r.at(-1).right > b.right + .5 || document.documentElement.scrollWidth > innerWidth]; })()""")
+                    self.assertEqual((hauts, deborde), (1, False))
+                    self.assertAlmostEqual(min(ecarts), max(ecarts), delta=.1)
+                    self.assertGreater(min(ecarts), 5)
+                    if w == 1280:
+                        self.assertAlmostEqual(ecarts[0], 28, delta=.5)
+
     def test_titres_de_la_fiche_artiste_centres(self):
         self.open("/artist/bob-dylan/?lang=fr")
         centres = self.js("""[...document.querySelectorAll('.art-s > h3')].map(e => { const r = document.createRange(); r.selectNodeContents(e);

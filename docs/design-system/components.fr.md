@@ -334,7 +334,8 @@ Variantes :
 - **Pied de page** `.foot` (`<footer>`, dans `main` après `.w`, qui s'étire : en bas de l'écran sur une page courte) : filet au-dessus,
   même marge `--foot-p` (15 px) entre le filet et la signature et sous les liens, centré, `--t-xs` `--mut` ; « Made with ♥ and Claude Code »
   (immuable) avec le cœur en `--comp-f`, puis dessous les liens gris `.foot-nav` (À propos, Classement des albums, Carte, API, GitHub ;
-  séparés par des barres `--line-strong`, soulignés au survol).
+  séparés par des barres `--line-strong`, soulignés au survol), toujours sur une ligne : l'espace autour des barres (`--s-3` de chaque
+  côté) se réduit selon le besoin sur un écran étroit.
   Ce texte ne change jamais.
 - **Code** `code` : `--mono` `--t-sm`, fond `--el`, rayon `--r-sm`, marge `0 --s-1`. **Bloc de code** `pre.code` :
   encadré `--line`, rayon `--r-md`, fond `--box`, marges `--s-3` / `--s-4`, défilement horizontal (page API).

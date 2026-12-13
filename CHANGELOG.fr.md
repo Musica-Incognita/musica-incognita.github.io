@@ -19,6 +19,7 @@ chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres �
 - Carte : plus de défilement latéral sur les très petits téléphones.
 - En-tête : sur un écran moyen, les boutons perdent tous leur texte en même temps ; étoile de « Classement des albums » de la
   couleur des autres icônes. Sur mobile, logo et recherche sur la première ligne, cinq boutons de même largeur sur la deuxième.
+- Pied de page : liens toujours sur une ligne, plus rapprochés quand l'écran est étroit.
 
 ## 3.1.0 (2026-12-13)
 

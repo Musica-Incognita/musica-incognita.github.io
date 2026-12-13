@@ -283,6 +283,8 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--cut-lines` | - | 5 | Lignes affichées du sous-titre de la recherche filtrée |
 | `--list-lines` | - | 3 | Lignes de classements affichées dans le sous-titre du classement |
 | `--intro-fs` | - | 14 px au plus | Taille de la première ligne de ce sous-titre : tient sur une ligne dans toutes les langues |
+| `--foot-sep` | 28 px | 28 px au plus | Largeur d'un « \| » entre deux liens du pied de page, espace compris ; se réduit quand la ligne est trop longue |
+| `--foot-fs` | - | 12 px au plus | Taille des liens du pied de page : plus petite seulement sous 350 px environ, pour rester sur une ligne |
 | `--pg-w` | 82 px | 82 px | Largeur des boutons de page du classement, celle du plus large (« 901-1000 ») |
 | `--pg-gap` | - | 4 à 8 px | Écart entre ces boutons, quatre par rangée |
 | `--name-pad` | ≈ 27px | - | Mobile, fiche artiste sans groupe ni membre à afficher : marge au-dessus et au-dessous du nom (place de la ligne vide partagée) |

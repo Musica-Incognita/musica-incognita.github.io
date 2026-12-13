@@ -16,6 +16,7 @@ number counts the commits published since that tag (see the site's “Settings�
 - Map: no more sideways scrolling on very small phones.
 - Header: on a medium screen, the buttons all lose their text together; star of “Album ranking” in the colour of the other
   icons. On mobile, logo and search on the first line, five buttons of the same width on the second.
+- Footer: links always on one line, closer together when the screen is narrow.
 
 ## 3.1.0 (2026-12-13)
 

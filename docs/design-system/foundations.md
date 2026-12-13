@@ -281,6 +281,8 @@ The three scales `--ctl-h-*`, `--icon-*` and `--check-*` feed the xs to xl sizes
 | `--cut-lines` | - | 5 | Lines shown of the subtitle of the filtered search |
 | `--list-lines` | - | 3 | Lines of rankings shown in the subtitle of the ranking |
 | `--intro-fs` | - | 14 px at most | Text size of the first line of that subtitle: fits on one line in every language |
+| `--foot-sep` | 28 px | 28 px at most | Width of a “\|” between two footer links, space included; shrinks when the line is too long |
+| `--foot-fs` | - | 12 px at most | Text size of the footer links: smaller only below about 350 px, to stay on one line |
 | `--pg-w` | 82 px | 82 px | Width of the page buttons of the ranking, that of the widest (“901-1000”) |
 | `--pg-gap` | - | 4 to 8 px | Gap between those buttons, four to a row |
 | `--name-pad` | ≈ 27px | - | Mobile, artist page with no band or member to show: margin above and below the name (the empty line shared out) |

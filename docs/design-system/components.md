@@ -332,7 +332,8 @@ Variants:
 - **Footer** `.foot` (`<footer>`, in `main` after `.w`, which stretches: at the bottom of the screen on a short page): rule above,
   same `--foot-p` margin (15 px) between the rule and the signature and under the links, centred, `--t-xs` `--mut`; “Made with ♥ and Claude Code”
   (unchangeable) with the heart in `--comp-f`, then below it the grey `.foot-nav` links (About, Album ranking, Map, API, GitHub;
-  separated by `--line-strong` bars, underlined on hover).
+  separated by `--line-strong` bars, underlined on hover), always on one line: the space around the bars (`--s-3` on each side) shrinks
+  as needed on a narrow screen.
   This text never changes.
 - **Code** `code`: `--mono` `--t-sm`, `--el` background, `--r-sm` radius, `0 --s-1` padding. **Code block** `pre.code`:
   `--line` border, `--r-md` radius, `--box` background, `--s-3` / `--s-4` padding, horizontal scrolling (API page).
