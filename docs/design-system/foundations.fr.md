@@ -164,18 +164,19 @@ Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 Polices auto-hébergées dans `src/static/assets/fonts/` (servies sur `assets/fonts/`) (aucune requête vers Google), déclarées par les `@font-face` en tête de
 `src/style.css` : fichiers variables, un par alphabet (latin, latin étendu, vietnamien ; plus cyrillique et grec pour
 Inter), chacun téléchargé seulement si la page contient un caractère de sa plage. Les deux fichiers latins sont
-préchargés (`<link rel="preload">` dans `src/index.html`). Graisses disponibles : Archivo 600 à 700 ; Inter 300 à 600 (les fichiers vont de 100 à 900).
+préchargés (`<link rel="preload">` dans `src/index.html`). Graisses disponibles : Archivo 600 à 800 ; Inter 300 à 600 (les fichiers vont de 100 à 900).
 Licences : `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`, `OFL-Righteous.txt`.
 
 **Graisses**
 
 | Token | Valeur | Usages principaux |
 |---|---|---|
-| `--fw-light` | 300 | Fil d'ariane, et textes de 16 px ou plus seulement : introductions (`p.lead`, accueil), années des albums sur la fiche artiste |
+| `--fw-light` | 300 | Fil d'ariane, et textes de 16 px ou plus seulement : introductions (`p.lead`), années des albums sur la fiche artiste |
 | `--fw-regular` | 400 | Texte courant (`body`), tous les petits textes, nom du site (Righteous, une seule graisse), boutons, champ de recherche, badge de classement, en-têtes de l'infobox |
 | `--fw-medium` | 500 | Titres de groupe, en-têtes de tableau, noms dans les tableaux, sélecteur de langue |
 | `--fw-semibold` | 600 | Titres de section `h3`, titre de l'infobox, titre des cartes |
-| `--fw-bold` | 700 | Titres de page, cartes de famille, chiffres et positions |
+| `--fw-bold` | 700 | Titres de page, cartes de famille, positions |
+| `--fw-black` | 800 | Bandeau d'accueil seulement : titre et chiffres clés |
 
 **Échelle des tailles**
 

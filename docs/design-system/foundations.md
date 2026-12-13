@@ -162,18 +162,19 @@ Values read in the rendered page (light theme for the fill):
 Fonts are self-hosted in `src/static/assets/fonts/` (served from `assets/fonts/`) (no request to Google), declared by the `@font-face` rules at the top of
 `src/style.css`: variable files, one per alphabet (Latin, extended Latin, Vietnamese; plus Cyrillic and Greek for
 Inter), each downloaded only if the page contains a character in its range. The two Latin files are preloaded
-(`<link rel="preload">` in `src/index.html`). Available weights: Archivo 600 to 700; Inter 300 to 600 (the files go from 100 to 900).
+(`<link rel="preload">` in `src/index.html`). Available weights: Archivo 600 to 800; Inter 300 to 600 (the files go from 100 to 900).
 Licenses: `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`, `OFL-Righteous.txt`.
 
 **Weights**
 
 | Token | Value | Main uses |
 |---|---|---|
-| `--fw-light` | 300 | Breadcrumb, and text of 16 px or more only: introductions (`p.lead`, home page), album years on the artist page |
+| `--fw-light` | 300 | Breadcrumb, and text of 16 px or more only: introductions (`p.lead`), album years on the artist page |
 | `--fw-regular` | 400 | Running text (`body`), all small text, site name (Righteous, a single weight), buttons, search field, ranking badge, infobox headers |
 | `--fw-medium` | 500 | Group headings, table headers, names in tables, language selector |
 | `--fw-semibold` | 600 | `h3` section headings, infobox title, card titles |
-| `--fw-bold` | 700 | Page titles, family cards, figures and positions |
+| `--fw-bold` | 700 | Page titles, family cards, positions |
+| `--fw-black` | 800 | Home page band only: title and key figures |
 
 **Size scale**
 

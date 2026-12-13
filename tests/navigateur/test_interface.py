@@ -277,10 +277,11 @@ class Interface(PageTest):
                 self.assertLessEqual(self.js("document.documentElement.scrollWidth - innerWidth"), 0)
 
     def test_graisses(self):
-        # petits textes à 400 ou plus, sauf le fil d'ariane ; <b> à 600, nom du site à 400
+        # petits textes à 400 ou plus, sauf le fil d'ariane ; <b> à 600, nom du site à 400 ; bandeau d'accueil plus gras (800, 400, 600, lien 500)
         self.open("/?lang=fr")
         poids = lambda s: self.js(f"getComputedStyle(document.querySelector('{s}')).fontWeight")
-        self.assertEqual([poids("body"), poids(".brand-t"), poids("h2")], ["400", "400", "700"])
+        self.assertEqual([poids("body"), poids(".brand-t")], ["400", "400"])
+        self.assertEqual([poids(s) for s in (".hero h2", ".hero p", ".hero .note b", ".hero .note a", ".hero .figs b", ".portal h4")], ["800", "400", "600", "500", "800", "700"])
         self.page.fill("#q", "rock")
         self.page.wait_for_selector("#sugg b")
         self.assertEqual(poids("#sugg b"), "600")

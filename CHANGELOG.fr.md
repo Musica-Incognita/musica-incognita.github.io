@@ -37,7 +37,8 @@ chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres �
 - Boutons, champs et pastilles un peu moins arrondis.
 
 **Graisse du texte**
-- Boutons, liens et titres un cran plus fins (400, 500, 600 et 700), sauf les titres d'albums de la fiche artiste (600) ; introductions et fil d'ariane à 300. Le texte courant reste à 400.
+- Boutons, liens et titres un cran plus fins (400, 500, 600 et 700), sauf les titres d'albums de la fiche artiste (600)
+  et le bandeau d'accueil (inchangé) ; introductions et fil d'ariane à 300. Le texte courant reste à 400.
 
 **Liens**
 - Liens dans la couleur d'une famille en graisse medium pour toutes les familles (seul le metal avait des liens en gras).

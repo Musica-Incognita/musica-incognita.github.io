@@ -226,7 +226,7 @@ Variantes :
 ### Bandeau d'accueil `.hero`
 - Pleine largeur, centré, fond `--box`, filet bas `--bw-accent` en arc-en-ciel (`--rainbow`).
 - Titre `--t-3xl`, texte d'introduction `--t-lead` `--mut`, note en `--t-body` avec un début en gras.
-- Chiffres clés `.figs` : grille de 4 colonnes (styles, artistes, albums, pays), nombre en Archivo 700 `--t-xl`,
+- Chiffres clés `.figs` : grille de 4 colonnes (styles, artistes, albums, pays), nombre en Archivo 800 `--t-xl`,
   libellé `--t-sm` `--mut`.
 
 ### Bandeau « Filtres actifs » `.filt`

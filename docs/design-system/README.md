@@ -28,7 +28,7 @@ inconsistencies found were then fixed (see [findings.md](findings.md)) and the d
   coloured dividers of a record bin, and that colour is carried over to all its pages.
 - **Colours**: white background and near-black ink; one colour per family, in oklch; neutral slate grey for links (the
   family's colour on its pages); gold for ranked albums (★). Light and dark themes through `light-dark()`.
-- **Typography**: Archivo (600, 700) for headings, Inter for text, both hosted with the site (`src/static/assets/fonts/`, SIL OFL 1.1 license).
+- **Typography**: Archivo (600, 700, 800) for headings, Inter for text, both hosted with the site (`src/static/assets/fonts/`, SIL OFL 1.1 license).
 - **Layout**: top bar, filter column on the left, content on the right; every page opens with a band
   tinted in its family's colour. On mobile, filters move into a drawer and tables become cards.
 - **Building rule**: no hard-coded value and no `style` attribute in the code, only the tokens of `:root`.

@@ -225,7 +225,7 @@ Variants:
 ### Home page band `.hero`
 - Full width, centred, `--box` background, rainbow bottom rule `--bw-accent` (`--rainbow`).
 - Title in `--t-3xl`, introduction in `--t-lead` `--mut`, note in `--t-body` starting in bold.
-- Key figures `.figs`: 4-column grid (styles, artists, albums, countries), number in Archivo 700 `--t-xl`,
+- Key figures `.figs`: 4-column grid (styles, artists, albums, countries), number in Archivo 800 `--t-xl`,
   label in `--t-sm` `--mut`.
 
 ### “Active filters” band `.filt`
