@@ -21,7 +21,7 @@ masqués par défaut et affichés dans ce bloc.
 │ (  ⚟  )  (  ⚄  )  (  ★  )  (  ◍  )  (  ⚙  )   │
 └───────────────────────────────────────────────┘
 ```
-- Rangée qui passe à la ligne (`flex-wrap`), hauteur automatique, marges `--s-3` sur les côtés, 15 px en haut et 14 px en bas (plus le filet) : 130 px en tout. La page (`body` en colonne) remplit l'écran visible
+- Rangée qui passe à la ligne (`flex-wrap`), hauteur automatique, marges `--s-3` sur les côtés, même espace (`--head-p`, 15 px) au-dessus, entre et au-dessous des deux lignes, filet compris : 133 px en tout. La page (`body` en colonne) remplit l'écran visible
   (`--viewport-h` : `100dvh`) et le contenu prend le reste : une page courte ne défile pas.
 - Ligne 1 : logo + nom du site sur deux lignes (`--t-title-mob` ; sous 360 px, logo seul, nom gardé pour les lecteurs d'écran), puis la
   recherche, qui prend le reste ; ses suggestions occupent toute la largeur de l'écran. Tant que la recherche a le focus,

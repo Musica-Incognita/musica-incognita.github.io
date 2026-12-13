@@ -311,7 +311,9 @@ class Interface(PageTest):
                     for e in ecarts:
                         self.assertAlmostEqual(e, 8, delta=.1)
                     self.assertEqual([round(b[0][0]), round(b[-1][1])], [12, w - 12])
-                    self.assertGreaterEqual(b[0][2], r[3])  # sous la recherche
+                    # même espace au-dessus de la recherche, entre les deux lignes et sous les pastilles
+                    bas = self.js("document.querySelector('header').getBoundingClientRect().bottom")
+                    self.assertEqual([round(x, 1) for x in (r[2], b[0][2] - r[3], bas - b[0][3])], [15, 15, 15])
                     self.assertGreaterEqual(r[0], logo[1])
                     self.assertLess(logo[2], r[3])
         self.assertEqual(self.js("getComputedStyle(document.querySelector('#rank .star')).color"), self.js("getComputedStyle(document.querySelector('#mapbtn')).color"))

@@ -270,6 +270,7 @@ The three scales `--ctl-h-*`, `--icon-*` and `--check-*` feed the xs to xl sizes
 | `--control-h-head` | 44 px | 44 px | Search field and buttons of the header: same height |
 | `--icon` | 20 px (`--icon-md`) | 20 px | Icons of buttons and of the magnifying glass |
 | `--logo-size` | 56 px | 36 px | Logo in front of the title |
+| `--head-p` | - | 15 px | Space above, between and below the two lines of the header (rule included) |
 | `--brand-w` | - | 4.75 em | Width of the site name, just above its real width: starting point of its folding when the search is in use |
 | `--check` | 16 px (`--check-md`) | 20 px (`--check-lg`) | Checkboxes |
 | `--header-h` | 85 px | (automatic height) | Height of the header |

@@ -5,6 +5,10 @@
 Évolutions de Musica Incognita, version par version. Le numéro x.y vient du dernier tag git `vX.Y.0` ; le troisième
 chiffre compte les commits publiés depuis ce tag (voir les paramètres du site).
 
+## 3.2.x (publiée en continu depuis le 2026-12-13)
+
+- Mobile : même espace au-dessus, entre et au-dessous des deux lignes de l'en-tête.
+
 ## 3.2.0 (2026-12-13)
 
 **Paramètres**

@@ -21,7 +21,7 @@ shown in that block.
 │ (  ⚟  )  (  ⚄  )  (  ★  )  (  ◍  )  (  ⚙  )   │
 └───────────────────────────────────────────────┘
 ```
-- Wrapping row (`flex-wrap`), automatic height, `--s-3` side margins, 15 px at the top and 14 px at the bottom (plus the rule): 130 px in all. The page (`body` as a column) fills the visible screen
+- Wrapping row (`flex-wrap`), automatic height, `--s-3` side margins, same space (`--head-p`, 15 px) above, between and below the two lines, rule included: 133 px in all. The page (`body` as a column) fills the visible screen
   (`--viewport-h`: `100dvh`) and the content takes the rest: a short page does not scroll.
 - Line 1: logo + site name on two lines (`--t-title-mob`; below 360 px, logo only, name kept for screen readers), then the search, which
   takes the rest; its suggestions use the full width of the screen. While the search has the focus, the site name
