@@ -6,6 +6,7 @@ Every address has its own HTML page (`/artist/<artist>/`…, generated from the 
 preview), but the interface is a single application: the content of `<main>` changes with the address, without reloading.
 The headings below give the internal route (`#/…`); the visible address is the matching path: `/family/rock/`, etc. Every page ends with the
 footer. If filters are active, the “Active filters” band is shown at the top of every page.
+Every page also has the “Back to top” button (see [components.md](components.md#buttons)).
 
 The page colour (`--fc`, `--fs`, `--f-1` to `--f-4`) is that of the family concerned: the family itself, the subgenre's or, for an
 artist, the one the visitor comes from (family, subgenre, block of the filtered search or another artist's page) if the
@@ -92,9 +93,6 @@ Screenshot: [web-artist.png](screenshots/web-artist.png), [web-artist-dark.png](
 3. Pagination `nav.pager`, centred, above and below the table: one `.btn.sz-sm` button per hundred, labelled by
    hundred (“1-100”, “101-200”…; with filters, the overall ranks covered, “3-510”), current page in `.solid` with `aria-current="page"`; the page is kept in
    the address (`?page=2`) and reset to 1 when the filters change. From the bottom bar, back to the top one.
-4. At the bottom right, round `.btn.ic.totop` button “Back to top” (arrow, `--shadow-pop` shadow): stuck to the bottom
-   of the screen (`position:sticky`), it fades in once the page has been scrolled by one screen; back to the top (smooth
-   scrolling unless reduced motion) and focus on the title.
 
 No score and no explanation of the calculation on this page, by editorial choice.
 

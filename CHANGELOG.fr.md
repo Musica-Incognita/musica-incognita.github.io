@@ -9,6 +9,7 @@ chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres �
 
 - Mobile, en anglais : plus de « : » isolé au-dessus de « Listen », ni de libellés « Rank: » et « Album: », dans les
   tableaux affichés en cartes.
+- Bouton « Remonter en haut » sur toutes les pages, un peu plus grand, affiché après un demi-écran.
 
 ## 3.1.0 (2026-12-13)
 

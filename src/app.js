@@ -446,8 +446,7 @@ function chartsPage() {
   <h2>${T('charts.title')}</h2><div class="sub-t">${T('charts.subtitle', { n: C.albums.length, k: C.lists.length, lists: C.lists.map(l => `<span title="${esc(l.name)}">${esc(l.short)}</span>`).join(', ') })}${anyFilter() ? ` · ${T('charts.matching', { n: list.length })}` : ''}</div>
   ${pager}
   ${list.length ? `<table class="wt rk"><tr><th class="r">${T('charts.rank')}</th><th>${T('common.album')}</th><th>${T('common.artist')}</th><th>${T('charts.positions')}</th><th class="lk"></th></tr>${rows}</table>` : `<p class="empty">${T('charts.none')}</p>`}
-  ${pager}
-  <button class="btn ic totop" id="toTop" type="button" title="${T('charts.back_to_top')}" aria-label="${T('charts.back_to_top')}">${ICO_UP}</button>`;
+  ${pager}`;
 }
 // ---------- à propos : sources, licences ----------
 const REPO = 'https://github.com/Musica-Incognita/musica-incognita.github.io';
@@ -931,7 +930,9 @@ function render() {
   const footL = [['#/about', T('common.about')], ['#/ranking', T('common.album_ranking')], ['#/map', T('common.map')], ['#/api', 'API']]
     .map(([u, t]) => `<a href="${u}">${t}</a>`).concat(ext(REPO, 'GitHub'));
   // pied hors de .w : main est une colonne dont .w s'étire, le pied reste en bas d'une page courte
-  $('#main').innerHTML = '<div class="w">' + banner + html + `</div><footer class="foot"><div>Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div>
+  $('#main').innerHTML = '<div class="w">' + banner + html + `</div>
+  <button class="btn ic totop" id="toTop" type="button" title="${T('page.back_to_top')}" aria-label="${T('page.back_to_top')}">${ICO_UP}</button>
+  <footer class="foot"><div>Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div>
   <nav class="foot-nav" aria-label="${T('page.footer')}">${footL.join('<span aria-hidden="true">|</span>')}</nav></footer>`;
   // en-tête de page (fil d'Ariane, titre, sous-titre) dans un bandeau teinté ; tableaux dans un cadre défilant
   const w = $('#main .w'), h2 = w.querySelector(':scope>h2');
@@ -976,14 +977,14 @@ function render() {
   const rm = $('#resMore'); if (rm) rm.onclick = () => { const y = window.scrollY; resultLimit += 300; render(); window.scrollTo(0, y); };
   // changement de page du classement : la page reste en place depuis la barre du haut ; depuis celle du bas, retour
   // à la barre du haut (sous l'en-tête fixe), pour lire la nouvelle page depuis son début
-  const tt = $('#toTop'); if (tt) { toTopState(); tt.onclick = () => {
-    window.scrollTo({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); focusPage(); }; }
   document.querySelectorAll('.pager [data-page]').forEach(b => b.onclick = () => {
     const bottom = b.closest('.pager') !== $('.pager'), y = window.scrollY;
     chartPage = +b.dataset.page; render();
     if (!bottom) { window.scrollTo(0, y); return; }
     const top = $('.pager'); window.scrollTo(0, top.getBoundingClientRect().top + window.scrollY - $('header').offsetHeight - top.offsetHeight);
   });
+  toTopState(); $('#toTop').onclick = () => { const behavior = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
+    scrollers().forEach(e => e.scrollTo({ top: 0, behavior })); focusPage(); };
   const c = $('#clearf'); if (c) c.onclick = e => { e.preventDefault(); $('#reset').click(); };
 }
 function onFilter() {
@@ -1023,9 +1024,11 @@ mobile.addEventListener('change', () => drawer(false));
 $('#menu').onclick = () => drawer(true, true);
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && document.body.classList.contains('nav')) drawer(false, true); });
 // après une navigation : focus sur le titre de la nouvelle page (clavier, lecteur d'écran), sans cadre visible (style.css)
-// classement agrégé : bouton « Remonter en haut » en bas à droite, visible une fois descendu d'un écran
-const toTopState = () => { const b = $('#toTop'); if (b) b.classList.toggle('show', window.scrollY > window.innerHeight); };
-window.addEventListener('scroll', toTopState, { passive: true });
+// bouton « Remonter en haut » en bas à droite de chaque page, visible une fois descendu d'un demi-écran. Défile : la page ou,
+// sur la fiche artiste d'un ordinateur, sa partie centrale (capture : le défilement d'un élément ne remonte pas au document)
+const scrollers = () => [document.documentElement, $('.pg-main')].filter(Boolean);
+const toTopState = () => { const b = $('#toTop'); if (b) b.classList.toggle('show', scrollers().some(e => e.scrollTop > window.innerHeight / 2)); };
+document.addEventListener('scroll', toTopState, { passive: true, capture: true });
 function focusPage() { const h = $('#main h2'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); } }
 // ordinateur : colonne des filtres repliable (menu burger), état mémorisé
 function sideState(off) { document.body.classList.toggle('side-off', off); const b = $('#burger'); b.setAttribute('aria-expanded', !off);

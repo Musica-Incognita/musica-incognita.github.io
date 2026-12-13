@@ -134,6 +134,12 @@ and of menu options and `ol.al` rows (`--item-p`: `--s-1` / `--s-2` by default /
 - Stays open after a choice (closed when following “About”); closed by Escape (focus returned to the button), a click or focus elsewhere. With the
   keyboard, opening it puts the focus on the first active setting.
 
+### “Back to top” `.btn.ic.totop`
+- On every page, at the bottom right: round, arrow, `--shadow-pop` shadow, `--s-1` larger than the other buttons (44 px, 48 on mobile).
+- Stuck to the bottom of the screen (`position:sticky`), it fades in once the page has been scrolled by half a screen, then rests
+  in the margin above the footer without taking up any room. On the artist page on desktop, it follows the central part, which scrolls on its own.
+- Back to the top (smooth scrolling unless reduced motion) and focus on the title.
+
 ### Link button `.all`
 - Text only, Inter 500 `--t-sm`, `--link` colour, underlined on hover.
 - “Show all” / “Show less” under a block clipped to two lines (`.clip`).

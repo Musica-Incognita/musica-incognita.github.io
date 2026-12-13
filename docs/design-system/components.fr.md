@@ -135,6 +135,12 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
 - Reste ouvert après un choix (fermé en suivant « À propos ») ; fermé par Échap (focus rendu au bouton), un clic ou le focus ailleurs. Au clavier,
   l'ouverture met le focus sur le premier réglage actif.
 
+### « Remonter en haut » `.btn.ic.totop`
+- Sur toutes les pages, en bas à droite : rond, flèche, ombre `--shadow-pop`, `--s-1` de plus que les autres boutons (44 px, 48 sur mobile).
+- Collé au bas de l'écran (`position:sticky`), il apparaît en fondu une fois la page descendue d'un demi-écran, puis se pose
+  dans la marge au-dessus du pied de page, sans occuper de place. Fiche artiste sur ordinateur : il suit la partie centrale, qui défile seule.
+- Retour en haut (défilement doux sauf mouvement réduit) et focus sur le titre.
+
 ### Lien-bouton `.all`
 - Texte seul, Inter 500 `--t-sm`, couleur `--link`, souligné au survol.
 - « Afficher tout » / « Réduire » sous un bloc coupé à deux lignes (`.clip`).

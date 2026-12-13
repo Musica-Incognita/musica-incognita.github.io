@@ -6,6 +6,7 @@ Chaque adresse a sa page HTML (`/artist/<artiste>/`…, générée depuis le mê
 lien), mais l'interface est une seule application : le contenu de `<main>` change selon l'adresse, sans recharger.
 Les titres ci-dessous donnent la route interne (`#/…`) ; l'adresse visible est le chemin correspondant : `/family/rock/`, etc. Chaque page se termine par le pied
 de page. Si des filtres sont actifs, le bandeau « Filtres actifs » s'affiche en tête de toutes les pages.
+Chaque page a aussi le bouton « Remonter en haut » (voir [components.fr.md](components.fr.md#boutons)).
 
 La couleur de la page (`--fc`, `--fs`, `--f-1` à `--f-4`) est celle de la famille concernée : la famille elle-même, celle du
 sous-genre ou, pour un artiste, celle d'où l'on vient (famille, sous-genre, bloc de la recherche filtrée ou fiche d'un
@@ -92,9 +93,6 @@ Capture : [web-artist.png](screenshots/web-artist.png), [web-artist-dark.png](sc
 3. Pagination `nav.pager`, centrée, au-dessus et au-dessous du tableau : un bouton `.btn.sz-sm` par centaine, étiqueté par
    centaine (« 1-100 », « 101-200 »… ; avec des filtres, les rangs globaux couverts, « 3-510 »), page courante en `.solid` avec `aria-current="page"` ; page gardée dans
    l'adresse (`?page=2`), remise à 1 quand les filtres changent. Depuis la barre du bas, retour à celle du haut.
-4. En bas à droite, bouton rond `.btn.ic.totop` « Remonter en haut de la page » (flèche, ombre `--shadow-pop`) : collé au bas
-   de l'écran (`position:sticky`), il apparaît en fondu une fois la page descendue d'un écran ; retour en haut (défilement
-   doux sauf mouvement réduit) et focus sur le titre.
 
 Aucune note ni explication du calcul sur cette page, par choix éditorial.
 

@@ -241,9 +241,10 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 .all{margin:var(--s-2) 0 0;padding:0;border:0;background:none;font:var(--fw-medium) var(--t-sm) var(--txt);color:var(--link);cursor:pointer}
 .all:hover{text-decoration:underline;text-underline-offset:var(--underline-offset)}
 .more{display:flex;gap:var(--s-3);align-items:center;margin:var(--s-3) 0 var(--s-5)}
-/* classement agrégé : « Remonter en haut », en bas à droite de la page (collé au bas de l'écran tant que la page
-   continue, posé sous le tableau à la fin), visible une fois descendu d'un écran (classe .show, src/app.js) */
-.btn.totop{position:sticky;bottom:var(--s-5);display:flex;margin:var(--s-3) 0 0 auto;box-shadow:var(--shadow-pop);opacity:0;visibility:hidden;transition:opacity var(--dur),visibility var(--dur)}
+/* « Remonter en haut », en bas à droite de chaque page, un peu plus grand que les autres boutons : collé au bas de l'écran tant
+   que la page continue, posé à la fin dans la marge du pied de page (marge négative : il n'occupe aucune place) ; visible
+   une fois descendu d'un demi-écran (classe .show, src/app.js) */
+.btn.totop{--c-h:calc(var(--control-h) + var(--s-1));--c-icon:calc(var(--icon) + var(--s-0));position:sticky;bottom:var(--s-5);display:flex;margin:0 var(--gutter) calc(-1 * var(--c-h)) auto;border-radius:var(--c-h);box-shadow:var(--shadow-pop);opacity:0;visibility:hidden;transition:opacity var(--dur),visibility var(--dur)}
 .btn.totop.show{opacity:1;visibility:visible}
 /* pagination du classement agrégé : une page par centaine, centrée au-dessus et au-dessous du tableau */
 .pager{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--s-2);margin:var(--s-3) 0 var(--s-4)}
@@ -709,6 +710,7 @@ ol.al.plain li::before{content:none}
   .pg-box{position:sticky;top:calc(var(--header-h) + var(--bw-accent));min-height:calc(var(--viewport-h) - var(--header-h) - var(--band-h) - var(--foot-h));border-left:var(--bw) solid var(--line)}
   /* pied collé à la colonne : son filet recouvre le trait gris du bloc et va jusqu'au bord droit, signature centrée */
   main:has(.pg)>.foot{margin-top:calc(-1 * var(--bw))}
+  main:has(.pg)>.totop{margin-block:calc(-1 * (var(--c-h) + var(--s-5))) var(--s-5)}  /* pied sans marge : au-dessus de lui */
   /* en-tête « Filtres » et bouton de repli remontés et fixes quand les filtres défilent (fond pour masquer ce qui passe dessous) */
   aside{padding-top:0}
   .side-head{position:sticky;top:0;z-index:var(--z-sticky);display:flex;flex:none;align-items:center;justify-content:space-between;margin:0 calc(-1 * var(--s-3)) var(--s-1) 0;padding:var(--s-1) 0 var(--s-2);background:var(--page)}

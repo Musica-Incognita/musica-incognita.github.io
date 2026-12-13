@@ -216,6 +216,36 @@ class Interface(PageTest):
         self.assertAlmostEqual(gauche, droite, delta=1)
         self.assertEqual({round(x["x"]) for x in l if x["y"] != l[0]["y"]} & {round(l[0]["x"])}, {round(l[0]["x"])})
 
+    def test_remonter_en_haut(self):
+        # toutes les pages, ordinateur et mobile : caché en haut, visible après un demi-écran ; ramène en haut, focus sur le titre ;
+        # à la fin de la page, il ne couvre ni le contenu ni les liens du pied de page
+        p = self.page
+        for taille in ({"width": 1280, "height": 600}, {"width": 390, "height": 600}):
+            p.set_viewport_size(taille)
+            for u in ("/", "/family/jazz/", "/subgenre/trip-hop/", "/artist/the-beatles/", "/ranking/", "/map/", "/about/", "/api/", "/?country=BE"):
+                with self.subTest(page=u, largeur=taille["width"]):
+                    self.open(f"{u}{'&' if '?' in u else '?'}lang=fr")
+                    bouton = p.locator("#toTop")
+                    expect(bouton).to_be_hidden()
+                    if u.startswith("/artist") and taille["width"] > 800:  # seule la partie centrale défile, une fois les listes dépliées
+                        p.click("#albMore")
+                        self.js("document.querySelector('.pg-main').scrollTo(0, 9999)")
+                        if self.js("document.querySelector('.pg-main').scrollTop <= innerHeight / 2"):
+                            continue
+                    else:
+                        self.js("scrollTo(0, innerHeight / 2 - 10)")
+                        expect(bouton).to_be_hidden()
+                        self.js("scrollTo(0, document.documentElement.scrollHeight)")
+                    expect(bouton).to_be_visible()
+                    expect(bouton).to_have_attribute("aria-label", "Remonter en haut de la page")
+                    self.assertEqual(self.js("""(() => { const b = document.querySelector('#toTop').getBoundingClientRect();
+                      return [...document.querySelectorAll('.foot a, .foot div, .pg-main a, .pg-main button, .w>.tbl a, .w>.tbl button, .pager button')].filter(e => { const r = e.getBoundingClientRect();
+                        return r.width && r.left < b.right && r.right > b.left && r.top < b.bottom && r.bottom > b.top; }).map(e => e.textContent); })()"""), [])
+                    bouton.click()
+                    p.wait_for_function("Math.max(scrollY, document.querySelector('.pg-main')?.scrollTop || 0) === 0")
+                    expect(p.locator("#main h2").first).to_be_focused()
+                    expect(bouton).to_be_hidden()
+
     def test_pastille_entiere_cliquable(self):
         # un clic au bord de la pastille, loin du lien, ouvre la page ; fiche artiste, sous-genre et carte
         p = self.page

@@ -83,7 +83,6 @@
   "one": "{n} matches the filters",
   "other": "{n} match the filters"
  },
- "charts.back_to_top": "Back to top",
  "charts.none": "No album matches the filters.",
  "charts.pages": "Ranking pages",
  "charts.positions": "Positions in the rankings",
@@ -213,6 +212,7 @@
  "map.zoom_in": "Zoom in",
  "map.zoom_out": "Zoom out",
  "page.back_to_home": "Back to home",
+ "page.back_to_top": "Back to top",
  "page.footer": "Footer",
  "page.not_found": "Page not found",
  "page.not_found_explain": "This address doesn’t exist, or no longer does.",

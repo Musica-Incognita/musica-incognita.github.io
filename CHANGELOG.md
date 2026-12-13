@@ -8,6 +8,7 @@ number counts the commits published since that tag (see the site's “Settings�
 ## 3.1.x (published continuously since 2026-12-13)
 
 - Mobile, in English: no more stray “:” above “Listen”, nor “Rank:” and “Album:” labels, in tables shown as cards.
+- “Back to top” button on every page, slightly larger, shown after half a screen.
 
 ## 3.1.0 (2026-12-13)
 

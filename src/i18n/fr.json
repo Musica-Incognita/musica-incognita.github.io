@@ -83,7 +83,6 @@
   "one": "{n} correspond aux filtres",
   "other": "{n} correspondent aux filtres"
  },
- "charts.back_to_top": "Remonter en haut de la page",
  "charts.none": "Aucun album ne correspond aux filtres.",
  "charts.pages": "Pages du classement",
  "charts.positions": "Positions dans les classements",
@@ -213,6 +212,7 @@
  "map.zoom_in": "Zoomer",
  "map.zoom_out": "Dézoomer",
  "page.back_to_home": "Retour à l’accueil",
+ "page.back_to_top": "Remonter en haut de la page",
  "page.footer": "Pied de page",
  "page.not_found": "Page introuvable",
  "page.not_found_explain": "Cette adresse n’existe pas, ou plus.",
