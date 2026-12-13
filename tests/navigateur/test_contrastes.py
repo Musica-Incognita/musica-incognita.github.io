@@ -7,6 +7,7 @@ from commun import PageTest
 
 # deux niveaux d'écart : 1,22 au moins entre gris, 1,18 entre une couleur et un gris de même niveau (à peine plus claire ou foncée)
 DEUX_NIVEAUX = 1.18
+CONTOUR = 1.9  # boutons en clair : blancs, détachés par leur contour
 THEMES = ("light", "dark")
 PAGES = ("/", "/family/rock/", "/family/classical/", "/subgenre/trip-hop/", "/artist/the-beatles/", "/artist/black-sabbath/", "/artist/portishead/",
          "/ranking/", "/map/?country=BE", "/about/", "/api/", "/?country=BE&comp=f", "/introuvable/")
@@ -21,6 +22,8 @@ OUTILS = """
   const ratio = (a, b) => { const [m, n] = [lumi(a), lumi(b)].sort((x, y) => y - x); return (m + .05) / (n + .05); };
   // fond réel d'un élément : les fonds transparents laissent voir celui du parent
   const fond = e => e ? sur(rgba(getComputedStyle(e).backgroundColor), fond(e.parentElement)) : [255, 255, 255, 1];
+  // élément qui ressort : fond deux niveaux au-dessus, ou contour assez marqué (boutons en clair)
+  const ressort = (e, p) => { const f = fond(p), s = getComputedStyle(e), b = rgba(s.borderTopColor); return ratio(fond(e), f) >= DEUX || parseFloat(s.borderTopWidth) > 0 && ratio(sur(b, f), f) >= CERNE; };
   const visible = e => e.checkVisibility({ opacityProperty: true, visibilityProperty: true }) && e.getBoundingClientRect().width > 1;
   const nom = e => e.tagName.toLowerCase() + (e.id ? '#' + e.id : '') + (e.classList.length ? '.' + [...e.classList].join('.') : '') + ' « ' + e.textContent.trim().slice(0, 25) + ' »';
 """
@@ -38,7 +41,7 @@ class Contrastes(PageTest):
                     yield f"{a} {theme} {largeur} px"
 
     def mesure(self, corps):
-        return self.js("(() => {" + OUTILS + corps + "})()")
+        return self.js(f"(() => {{ const DEUX = {DEUX_NIVEAUX}, CERNE = {CONTOUR};" + OUTILS + corps + "})()")
 
     def test_echelles(self):
         # gris, or et chaque famille : deux niveaux toujours distincts, et même clarté pour un même niveau ; texte lisible
@@ -67,9 +70,9 @@ class Contrastes(PageTest):
         # boutons, pastilles, étiquettes, contrôles segmentés, compteurs, touches et code : jamais ton sur ton avec leur fond
         for ou in self.pages():
             with self.subTest(page=ou):
-                self.assertEqual(self.mesure(f"""
+                self.assertEqual(self.mesure("""
                   const els = [...document.querySelectorAll('.btn:not(.quiet), .pill, .tag, .ls a, .ls button, ul.inl li, .ms .sel > span, .lsw, .fold-n:not(:empty), kbd, code, .filt')];
-                  return els.filter(e => visible(e) && !e.closest('.portal, pre')).map(e => [nom(e), +ratio(fond(e), fond(e.parentElement)).toFixed(2)]).filter(x => x[1] < {DEUX_NIVEAUX}).slice(0, 8);"""), [])
+                  return els.filter(e => visible(e) && !e.closest('.portal, pre')).filter(e => !ressort(e, e.parentElement)).map(nom).slice(0, 8);"""), [])
 
     def test_lignes_survolees(self):
         # ligne survolée : deux niveaux au-dessus de la page, et ses boutons deux niveaux au-dessus d'elle
@@ -77,10 +80,10 @@ class Contrastes(PageTest):
             ligne = self.page.locator("#main ol.al li, #main table.wt tr:has(td)").first
             ligne.hover()
             with self.subTest(page=ou):
-                self.assertEqual(self.mesure(f"""
+                self.assertEqual(self.mesure("""
                   const l = document.querySelector('#main :is(ol.al li, table.wt tr:has(td)):hover'), c = l.matches('tr') ? l.querySelector('td') : l;
                   return [[c, l.parentElement], ...[...l.querySelectorAll('.ls a, .ls button, .tag')].filter(visible).map(e => [e, e.parentElement])]
-                    .map(([e, p]) => [nom(e), +ratio(fond(e), fond(p)).toFixed(2)]).filter(x => x[1] < {DEUX_NIVEAUX});"""), [])
+                    .filter(([e, p]) => !ressort(e, p)).map(([e]) => nom(e));"""), [])
 
     def test_texte_lisible(self):
         # tout le texte affiché : 4,5 au moins avec son fond, 3 s'il est grand (24 px, ou 18,66 px en gras)
@@ -109,7 +112,7 @@ class Contrastes(PageTest):
             self.open("/artist/portishead/?lang=fr")
             self.page.locator("#settings").click()
             with self.subTest(theme=theme):
-                self.assertGreaterEqual(self.mesure("const e = document.querySelector('.setmenu .lsw'); return ratio(fond(e), fond(e.parentElement));"), DEUX_NIVEAUX)
+                self.assertTrue(self.mesure("const e = document.querySelector('.setmenu .lsw'); return ressort(e, e.parentElement);"))
             self.page.keyboard.press("Escape")
             self.page.locator(".ls .lsm").first.click()
             self.page.locator(".lsmenu a").nth(1).hover()

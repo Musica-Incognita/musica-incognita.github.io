@@ -25,7 +25,8 @@ chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres �
 - Fiche artiste : nom centré en hauteur dans son bandeau quand il n'y a ni groupe ni membre à afficher dessous.
 
 **Contrastes**
-- Boutons, pastilles, badges et lignes en surbrillance ressortent partout de leur fond, en clair et en sombre.
+- Boutons, pastilles, badges et lignes en surbrillance ressortent partout de leur fond, en clair et en sombre (en clair :
+  boutons blancs avec un contour).
 - Échelles de couleur pour les gris, l'or et chaque famille de styles, aux mêmes niveaux ; texte secondaire plus lisible.
 
 **Mode sombre**

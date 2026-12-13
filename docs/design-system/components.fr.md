@@ -109,7 +109,7 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
 ## Boutons
 
 ### Bouton standard `.btn`
-- Forme : hauteur `--control-h`, marge intérieure `0 --s-4`, bordure transparente (`--fg` au survol), rayon `--r-pill`, fond `--el` (deux niveaux au-dessus de la surface).
+- Forme : hauteur `--control-h`, marge intérieure `0 --s-4`, rayon `--r-pill` ; en clair : blanc, contour `--btn-line` ; en sombre : fond `--el`, sans contour ; contour `--fg` au survol.
 - Texte Inter 500 `--t-ui` en `--fg`, icône `--icon` à gauche, écart `--s-2`.
 - **Survol** : bordure `--fg`. **Actif** (`.on`, ex. « Classement des albums » sur sa page) : bordure `--fg`, texte 600.
 - Variante **icône seule** `.btn.ic` : carré de `--control-h` (menu, thème, filtres).
@@ -117,7 +117,7 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
   (mobile), « Fermer » (tiroir), « Réinitialiser les filtres » (pleine largeur, dans le pied fixe de la colonne des filtres `.side-foot`, toujours actif).
 
 ### Contrôle segmenté `.lsw`
-- Fond `--el`, hauteur `--control-h` (`.sz-sm` dans le menu « Paramètres »), Inter 600 `--t-sm`,
+- Même fond et même contour que les boutons, hauteur `--control-h` (`.sz-sm` dans le menu « Paramètres »), Inter 600 `--t-sm`,
   approche 0,04 em. Thème (`#themesw` : « Auto », « Clair », « Sombre ») ; langue (`#langsw` : un bouton par langue,
   code en capitales « EN », « FR », nom de la langue au survol, généré par `app.js` depuis la liste des langues ;
   au-delà de cinq ou six langues, à remplacer par une liste dans le menu).

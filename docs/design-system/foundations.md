@@ -36,6 +36,7 @@ All the values below are CSS variables from the `:root` block of `src/style.css`
 | `--line` | `--g-3` | `--g-3` | Rules |
 | `--line-strong` | `#82828c` | `#767683` | Border of input fields (contrast of at least 3) |
 | `--el` | depends on the surface | same | Background of an element that must stand out: two levels above its surface |
+| `--btn-line` | `#aeaeba` | none | Outline of buttons: white and outlined in light mode, `--el` fill without an outline in dark mode |
 | `--menu` | `--g-0` | `--g-1` | Background of floating menus (`--g-4` border) |
 | `--box` | `--g-1` | `--g-1` | Surfaces: information block, home page and page bands, cards, code blocks |
 | `--input` | `--g-0` | `--g-0` | Background of fields |
@@ -71,7 +72,8 @@ All the values below are CSS variables from the `:root` block of `src/style.css`
 
 **Two-level rule.** An element that must stand out (button, pill, badge, segmented control, counter, highlighted row) is
 always two levels above its background: grey 2 on white, grey 3 on grey 1, grey 4 on a hovered row. One level is only for
-large surfaces. Components never choose their grey: they use `--el`, which each surface declares (“surfaces” block of
+large surfaces. **Buttons** (`.btn`, `.lsw`, listening links) follow it in dark mode; in light mode, they are white with a
+`--btn-line` outline (contrast of at least 1.9 with the surface), which sets them apart from grey pills and labels. Components never choose their grey: they use `--el`, which each surface declares (“surfaces” block of
 `src/style.css`). A new surface declares its `--el`, and `--el-gold` if it holds ranking badges.
 
 Two levels are at least 1.18 apart in contrast, `--fg`, `--mut` and `--link` keep at least 4.5 on every level, family text (`--fc`) on levels

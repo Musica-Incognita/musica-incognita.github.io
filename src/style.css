@@ -39,7 +39,7 @@
   --g-0:light-dark(#ffffff,#121214);--g-1:light-dark(#f4f4f7,#1c1c20);--g-2:light-dark(#e8e8ee,#28282e);--g-3:light-dark(#dcdce4,#34343c);--g-4:light-dark(#d0d0da,#41414b);
   /* rôles : contenu et champs, page et surfaces (colonne, bandeaux, informations), filets, menus flottants */
   --bg:var(--g-0);--page:var(--g-1);--box:var(--g-1);--line:var(--g-3);--input:var(--g-0);--menu:light-dark(var(--g-0),var(--g-1));
-  --el:var(--g-2);
+  --el:var(--g-2);--btn-line:light-dark(#aeaeba,transparent);  /* contour des boutons : en clair, blancs et cernés ; en sombre, fond --el sans contour */
   --fg:light-dark(#16161a,#ececf0);--mut:light-dark(#575761,#b2b2be);--line-strong:light-dark(#82828c,#767683);
   --link:light-dark(#4a5068,#b4b8c8);
   /* or des classements : icône, texte, et l'échelle des fonds (même clarté que les gris de même niveau) ; --el-gold suit --el */
@@ -207,7 +207,7 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
    fond du champ par-dessus jusqu'à la bordure : compatible avec les coins arrondis) et halo gris */
 #q:focus,.search>input:focus,.ms>input:focus,.field:focus{border-color:transparent;background:linear-gradient(var(--input),var(--input)) padding-box,var(--rainbow) border-box;box-shadow:var(--ring);outline:0}
 /* ---------- boutons ---------- */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--c-gap,var(--s-2));flex:none;height:var(--c-h,var(--control-h));padding:0 var(--c-px,var(--s-4));border:var(--bw) solid transparent;border-radius:var(--r-pill);background:var(--el);color:var(--fg);font:var(--fw-medium) var(--c-fs,var(--t-ui)) var(--txt);white-space:nowrap;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--c-gap,var(--s-2));flex:none;height:var(--c-h,var(--control-h));padding:0 var(--c-px,var(--s-4));border:var(--bw) solid var(--btn-line);border-radius:var(--r-pill);background:light-dark(var(--g-0),var(--el));color:var(--fg);font:var(--fw-medium) var(--c-fs,var(--t-ui)) var(--txt);white-space:nowrap;cursor:pointer}
 .btn:hover,.btn.on{border-color:var(--fg);text-decoration:none}
 .btn.on{font-weight:var(--fw-semibold)}
 .btn svg{width:var(--c-icon,var(--icon));height:var(--c-icon,var(--icon));flex:none}
@@ -220,7 +220,7 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 .btn.fam{border-color:transparent;background:var(--fs);color:var(--on-fs)}
 .btn.accent:hover,.btn.fam:hover{border-color:var(--fg)}
 .btn:disabled{opacity:var(--o-dim);cursor:default}
-.btn:disabled:hover{border-color:transparent}
+.btn:disabled:hover{border-color:var(--btn-line)}
 #reset{width:100%}
 /* page introuvable (classe .p404 du body : notFound() de src/app.js, 404.html) : en-tête complet, sans la colonne des filtres
    ni son bouton sur mobile ; textes et bouton centrés */
@@ -230,7 +230,7 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 .p404 .ph{padding-block:var(--s-9)}  /* bandeau plus épais que sur les autres pages */
 .p404 main>.w{text-align:center}
 .p404 .lead{margin-inline:auto}
-.lsw{display:inline-flex;align-items:stretch;gap:var(--s-0);flex:none;height:var(--c-h,var(--control-h));padding:var(--s-0);border:var(--bw) solid transparent;border-radius:var(--r-pill);background:var(--el)}
+.lsw{display:inline-flex;align-items:stretch;gap:var(--s-0);flex:none;height:var(--c-h,var(--control-h));padding:var(--s-0);border:var(--bw) solid var(--btn-line);border-radius:var(--r-pill);background:light-dark(var(--g-0),var(--el))}
 .lsw button{padding:0 var(--c-px2,var(--s-3));border-radius:calc(var(--r-pill) - var(--s-0));border:0;background:none;color:var(--mut);font:var(--fw-semibold) var(--c-fs2,var(--t-sm))/var(--lh-none) var(--txt);letter-spacing:var(--tr-caps);cursor:pointer}
 .lsw button:hover{color:var(--fg)}
 .lsw button.on{background:var(--fg);color:var(--bg)}
@@ -279,6 +279,7 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 .tag{margin:var(--s-0) 0 0 var(--s-1)}
 .tag.c,.pill.gold{background:var(--el-gold);color:var(--gold-ink);font-weight:var(--fw-medium)}
 .ls{margin-left:var(--s-2);white-space:nowrap}
+.ls a,.ls button{border-color:var(--btn-line);background:light-dark(var(--g-0),var(--el))}  /* boutons, pas étiquettes */
 .ls a{margin-right:var(--s-1)}
 .ls button{font-family:inherit;cursor:pointer;vertical-align:bottom}
 .ls button svg{display:block;width:calc(var(--t-xs) * var(--lh-body));height:calc(var(--t-xs) * var(--lh-body));padding:var(--s-0)}
