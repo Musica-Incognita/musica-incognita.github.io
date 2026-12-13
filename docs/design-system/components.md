@@ -14,12 +14,12 @@ gives the matching CSS selectors.
 |---|---|
 | Button | `.btn`, `.btn.ic` (icon only); variants `.solid`, `.quiet`, `.accent`, `.fam` |
 | Segmented control (theme, language) | `.lsw` |
-| “Settings” menu | `.setw`, `#settings`, `.setmenu` (open: `.open`), `.setrow` |
+| “Settings” drawer | `#settings`, `.setmenu` (open: `.open`), `.drawer-top`, `.setrow`, `.setfoot` |
 | Link button | `.all` |
 | Search field | `.searchwrap`, `#q`; generic `.search > input` |
 | Field | `.field` (generic, same design as `.ms > input`) |
 | Multiple-choice list | `.ms`, `.ms > input`, `.ms .sel` |
-| Floating menu | `#sugg`, `.ms .dd`, `.setmenu` (open: `.open`) |
+| Floating menu | `#sugg`, `.ms .dd` (open: `.open`) |
 | sm pill | `.tag`, `.ls a`, `.ls button` |
 | md pill | `ul.inl li`, `.ms .sel > span` |
 | Generic pill | `.pill`; variants `.soft`, `.solid`, `.gold`, `.fam` |
@@ -122,19 +122,17 @@ and of menu options and `ol.al` rows (`--item-p`: `--s-1` / `--s-2` by default /
   be replaced by a list in the menu).
 - Active button: `--fg` background, `--bg` text (solid pill). Inactive: `--mut`, `--fg` on hover.
 
-### “Settings” menu `.setw`
-- Round icon-only button `#settings` (cogwheel, `.btn.ic`), last in the header; `--fg` border when the menu is open
+### “Settings” drawer `.setmenu`
+- Round icon-only button `#settings` (cogwheel, `.btn.ic`), last in the header; `--fg` border when the drawer is open
   (`aria-expanded`).
-- Floating menu `.setmenu` under the button, right-aligned, fixed width `--set-w` in every language (labels on one
-  line), `--s-3` padding: “Settings” title `.settitle` (Archivo 600
-  `--t-md`, centred over the full width, `--line` rule below), then a two-column grid, one
-  `.setrow` line per setting (label in Inter 500 `--t-sm` in `--mut`, segmented control `.lsw.sz-sm` on the right).
-  All the controls have the same width (`--set-ctl-w`) and height in every language, and so do the buttons of the segmented controls (a third each,
-  sized for the longest text, “Sombre”): the selected pill never changes size.
-  Settings: theme, language, listening service (`select.field.sz-sm` list: “Ask each time” or a service), home page band (expanded or collapsed: two halves). Foot `.setfoot` under a `--line` rule: “About” link and version
-  number (`--mut`), `--t-sm`.
-- Stays open after a choice (closed when following “About”); closed by Escape (focus returned to the button), a click or focus elsewhere. With the
-  keyboard, opening it puts the focus on the first active setting. On mobile, it is a drawer (see [mobile.md](mobile.md)).
+- Same drawer on every screen, from the right, on the side of its button: fixed, as wide as the filter column (`--side-w`, 260 px), `--bg` background, `--shadow-drawer` shadow, slides in
+  `--dur`, `--scrim` behind it. Same model as the filter drawer on mobile; room for future settings.
+- At the top, `.drawer-top`: “Settings” and a “Close” button. Then one `.setrow` per setting: label in Inter 500 `--t-sm` above its control, which
+  takes the full width, in `--control-h`: theme, language (segmented controls `.lsw`), listening service (`select.field` list: “Ask each time” or a
+  service), home page band (expanded or collapsed). The buttons of a segmented control share its width equally: the selected pill never changes size.
+- At the bottom, `.setfoot` under a `--line` rule: “About” link and version number (`--mut`), `--t-ui`.
+- Stays open after a choice (closed when following “About”); closed by “Close”, Escape or the scrim, focus returned to the button. While it is open, the
+  rest of the page is out of reach (`inert`); the focus goes to “Close”. Outside the header in the HTML (it would otherwise stay under the scrim).
 
 ### “Back to top” `.btn.ic.totop`
 - On every page, at the bottom right: round, arrow, `--shadow-pop` shadow, `--s-1` larger than the other buttons (44 px, 48 on mobile).

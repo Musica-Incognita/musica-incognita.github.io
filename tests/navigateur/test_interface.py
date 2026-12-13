@@ -105,7 +105,7 @@ class Interface(PageTest):
                 expect(texte).to_be_hidden()
                 expect(p.locator(".figs")).to_be_focused()
                 # paramètres
-                self.choose_lang("en")
+                self.choose_lang("en", fermer=False)
                 expect(texte).to_be_hidden()
                 p.click('#herosw [data-v="on"]')
                 expect(texte).to_be_visible()
@@ -152,16 +152,16 @@ class Interface(PageTest):
         expect(p.locator("#set-title")).to_have_text("Paramètres")
         expect(menu).to_have_attribute("aria-labelledby", "set-title")
         # un choix ne le ferme pas (plusieurs réglages à la suite) ; Échap le ferme et rend la main au bouton
-        self.choose_lang("en")
+        self.choose_lang("en", fermer=False)
         expect(menu).to_be_visible()
         expect(btn).to_have_attribute("aria-label", "Settings")
         p.keyboard.press("Escape")
         expect(menu).to_be_hidden()
         expect(btn).to_be_focused()
         expect(btn).to_have_attribute("aria-expanded", "false")
-        # un clic ailleurs le ferme
+        # un clic sur le voile le ferme
         btn.click()
-        p.click("#main h1, #main h2")
+        p.mouse.click(300, 500)
         expect(menu).to_be_hidden()
         # numéro de version, et « À propos » qui ferme le menu en changeant de page
         btn.click()
@@ -169,9 +169,11 @@ class Interface(PageTest):
         p.click("#setmenu a")
         expect(p).to_have_url(re.compile(r"/about/"))
         expect(menu).to_be_hidden()
-        # au clavier : Entrée l'ouvre et met le focus sur le réglage actif
+        # au clavier : Entrée l'ouvre et met le focus sur « Fermer », puis Tab sur les réglages
         btn.focus()
         p.keyboard.press("Enter")
+        expect(p.locator("#setclose")).to_be_focused()
+        p.keyboard.press("Tab")
         expect(p.locator('#themesw button[data-t="auto"]')).to_be_focused()
 
     def test_etoile_affiche_les_classements_de_l_album(self):
@@ -294,7 +296,7 @@ class Interface(PageTest):
                     self.open(f"/?lang={lang}")
                     textes = self.js("['#rnd', '#rank', '#mapbtn'].map(s => [...document.querySelectorAll(s + ' span:not(.star)')].some(e => e.offsetWidth > 0))")
                     self.assertEqual(textes, [w > 1250] * 3)
-                    self.assertEqual(self.js("[document.documentElement.scrollWidth - innerWidth, new Set([...document.querySelectorAll('header>:is(.btn,.searchwrap,.setw)')].filter(e => e.offsetWidth).map(e => Math.round(e.getBoundingClientRect().top))).size]"), [0, 1])
+                    self.assertEqual(self.js("[document.documentElement.scrollWidth - innerWidth, new Set([...document.querySelectorAll('header>:is(.btn,.searchwrap)')].filter(e => e.offsetWidth).map(e => Math.round(e.getBoundingClientRect().top))).size]"), [0, 1])
             for w in (800, 390, 360, 320):
                 with self.subTest(langue=lang, largeur=w):
                     p.set_viewport_size({"width": w, "height": 800})
@@ -446,7 +448,7 @@ class Interface(PageTest):
         for largeur in (1400, 390):
             self.page.set_viewport_size({"width": largeur, "height": 900})
             self.open("/?lang=fr")
-            h = self.js("[...document.querySelectorAll('header #q, header .btn')].filter(e => e.offsetWidth && !e.closest('.setmenu')).map(e => e.offsetHeight)")
+            h = self.js("[...document.querySelectorAll('header #q, header .btn')].filter(e => e.offsetWidth).map(e => e.offsetHeight)")
             self.assertGreater(len(h), 4)
             self.assertEqual(set(h), {44}, largeur)
 

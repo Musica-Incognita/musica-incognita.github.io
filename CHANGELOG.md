@@ -20,7 +20,7 @@ number counts the commits published since that tag (see the site's â€œSettingsâ€
 - Mobile: when the search is in use, the site name folds away and the search widens.
 - Ranking: pages always on one line, with arrows at each end and hundreds that scroll when they do not all fit; on mobile, the list of rankings
   is never cut in the middle of a name.
-- Mobile: the settings open in a drawer from the right, like the filters.
+- The settings open in a drawer from the right, on every screen, like the filters on mobile.
 - Home page: band collapsible to its key figures, with a triangle or in the settings (choice remembered); on mobile, only
   the key figures stay at the top when scrolling.
 

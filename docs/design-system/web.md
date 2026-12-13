@@ -39,7 +39,7 @@
 - Filter column: “Filters” title and, on the right, a button to fold it (arrow pointing outwards); once folded, it
   becomes a `--rail-w` rail that keeps only the menu button (☰). Opening and closing are animated in JS (width,
   `--dur-side`, `--ease-side`; no animation if the user asks for reduced motion), state remembered (`mi-side`).
-- Mobile-only elements (“Filters” button, drawer header, scrim) are hidden; the mobile block shows them.
+- Mobile-only elements (“Filters” button, header of the filter drawer) are hidden; the mobile block shows them.
 
 ## Content
 - **Home page**: centred band, then family cards in columns of at least `--col-min` (340 px) (`.cols`, `auto-fit`), `--s-4`

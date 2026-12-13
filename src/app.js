@@ -1135,26 +1135,20 @@ $('#langsw').addEventListener('click', e => { const l = e.target.closest('button
 // menu « Paramètres » (roue dentée de l'en-tête) : thème et langue, puis « À propos » et numéro de version ; reste ouvert après un choix (plusieurs réglages à
 // la suite), fermé par Échap (focus rendu au bouton), un clic ou le focus ailleurs
 const setBtn = $('#settings'), setMenu = $('#setmenu');
-const setBox = setBtn.parentNode, inSet = e => setBox.contains(e) || setMenu.contains(e);
-// ordinateur : menu sous la roue dentée. Mobile : tiroir venu de la droite, comme celui des filtres (même voile, reste de la page hors
-// d'atteinte) ; sorti de l'en-tête, sinon il passerait sous le voile
+// tiroir venu de la droite, comme celui des filtres sur mobile : voile, reste de la page hors d'atteinte (inert)
 function settingsOpen(on, focus) {
   if (on === setMenu.classList.contains('open')) return;
-  setMenu.classList.toggle('open', on); setBtn.setAttribute('aria-expanded', on);
-  document.body.classList.toggle('set', on && mobile.matches);
-  document.querySelectorAll('header, main, footer').forEach(x => x.inert = on && mobile.matches);
-  if (on && mobile.matches) $('#setclose').focus(); else if (on && focus) setMenu.querySelector('.lsw button.on')?.focus();
-  if (!on && focus) setBtn.focus();
+  setMenu.classList.toggle('open', on); setBtn.setAttribute('aria-expanded', on); document.body.classList.toggle('set', on);
+  document.querySelectorAll('header, .layout').forEach(x => x.inert = on);
+  if (on) $('#setclose').focus(); else if (focus) setBtn.focus();
 }
-const placeSet = () => { settingsOpen(false); (mobile.matches ? document.body : setBox).append(setMenu); };
-placeSet(); mobile.addEventListener('change', placeSet);
-setBtn.addEventListener('click', e => settingsOpen(!setMenu.classList.contains('open'), e.detail === 0));
+setBtn.onclick = () => settingsOpen(true);
 $('#setclose').onclick = () => settingsOpen(false, true);
-[setBox, setMenu].forEach(x => x.addEventListener('keydown', e => { if (e.key === 'Escape' && setMenu.classList.contains('open')) { e.stopPropagation(); settingsOpen(false, true); } }));
-document.addEventListener('click', e => { if (e.target.isConnected && !inSet(e.target)) settingsOpen(false, mobile.matches); });  // mobile : le voile
+$('#ov').addEventListener('click', () => settingsOpen(false, true));
+document.addEventListener('keydown', e => { if (e.key === 'Escape') settingsOpen(false, true); });
 window.addEventListener('popstate', () => settingsOpen(false));
+mobile.addEventListener('change', () => settingsOpen(false));
 setMenu.addEventListener('click', e => { if (e.target.closest('a')) settingsOpen(false); });  // « À propos » : la page change
-document.addEventListener('focusin', e => { if (!inSet(e.target)) settingsOpen(false); });
 // thème : automatique (suit le système), clair ou sombre ; le choix est mémorisé (mi-theme, absent = automatique)
 const darkMq = matchMedia('(prefers-color-scheme: dark)');
 const curTheme = () => document.documentElement.dataset.theme || (darkMq.matches ? 'dark' : 'light');

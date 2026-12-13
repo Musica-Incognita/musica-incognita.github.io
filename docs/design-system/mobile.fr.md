@@ -3,7 +3,7 @@
 *[English](mobile.md) · Français*
 
 Tout ce qui n'est pas listé ici est identique à l'ordinateur. Règles dans le bloc `@media (max-width:800px)` de
-`src/style.css` : c'est le seul point de rupture. Les éléments propres au mobile (`.mob`, `.drawer-top`, `#ov`) sont
+`src/style.css` : c'est le seul point de rupture. Les éléments propres au mobile (`.mob`, `aside .drawer-top`) sont
 masqués par défaut et affichés dans ce bloc.
 
 | Accueil | Tiroir des filtres | Sous-genre | Classement |
@@ -27,7 +27,7 @@ masqués par défaut et affichés dans ce bloc.
   recherche, qui prend le reste ; ses suggestions occupent toute la largeur de l'écran. Tant que la recherche a le focus,
   le nom du site se replie en `--dur` (le logo reste) et la recherche s'élargit ; l'inverse en la quittant (sans animation si l'utilisateur réduit les animations).
 - Ligne 2 : cinq pastilles à icône seule de même largeur, qui se partagent toute la ligne, à `--s-2` l'une de l'autre : « Filtres »
-  (avec badge du nombre de filtres actifs : pastille `--link`), « Artiste au hasard », « Classement », « Carte », « Paramètres » (tiroir, voir plus bas).
+  (avec badge du nombre de filtres actifs : pastille `--link`), « Artiste au hasard », « Classement », « Carte », « Paramètres » (même tiroir que sur ordinateur).
 - Masqués : le bouton ☰, les libellés de « Classement », « Carte » et « Artiste au hasard », la touche `/`.
 - Champs en `--t-lead` (16 px), pour éviter le zoom automatique d'iOS ; texte d'aide en `--t-ui`.
 
@@ -37,13 +37,6 @@ masqués par défaut et affichés dans ce bloc.
 - Voile `--scrim` derrière ; la page ne défile plus tant que le tiroir est ouvert.
 - En tête du tiroir : « Filtres » et bouton « Fermer ».
 - Lignes plus hautes : cases et sous-genres avec marge `--s-2`, options des listes avec `--s-3`, texte en `--t-body`.
-
-## Paramètres en tiroir
-- Même tiroir que les filtres, venu de la droite, du côté de son bouton : `.setmenu` fixe, `--drawer-w`, mêmes ombre, voile et durée ; « Paramètres »
-  et un bouton « Fermer » en haut, le lien « À propos » et le numéro de version en bas.
-- Chaque libellé au-dessus de son choix, qui prend toute la largeur, en `--control-h`.
-- `src/app.js` sort le menu de l'en-tête à cette largeur (il resterait sinon sous le voile). Fermé par « Fermer », Échap ou le voile, focus
-  rendu au bouton ; le reste de la page est hors d'atteinte (`inert`) tant qu'il est ouvert.
 
 ## Contenus
 - `main` sans filet ; contenu pleine largeur.

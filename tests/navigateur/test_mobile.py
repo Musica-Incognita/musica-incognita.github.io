@@ -28,46 +28,43 @@ class Mobile(PageTest):
         self.assertFalse(self.inert("main"))
 
     def test_parametres_en_tiroir(self):
-        # même tiroir que les filtres, venu de la droite ; le reste de la page hors d'atteinte ; fermé par Fermer, Échap, le voile ou « À propos »
+        # tous les écrans : tiroir venu de la droite ; le reste de la page hors d'atteinte ; fermé par Fermer, Échap, le voile ou « À propos »
         p, menu, btn, fermer = self.page, self.page.locator("#setmenu"), self.page.locator("#settings"), self.page.locator("#setclose")
-        for w in (800, 390, 320):
+        for w in (1600, 801, 800, 390, 320):
             with self.subTest(largeur=w):
                 p.set_viewport_size({"width": w, "height": 700})
                 self.open("/ranking/?lang=fr")
                 expect(menu).to_be_hidden()
                 self.assertEqual(self.js("document.documentElement.scrollWidth - innerWidth"), 0)
-                p.click("#menu")
-                p.wait_for_timeout(350)
-                filtres = self.js("document.querySelector('#side').getBoundingClientRect().width")
-                p.keyboard.press("Escape")
                 btn.click()
                 expect(menu).to_be_visible()
                 expect(fermer).to_be_focused()
                 p.wait_for_timeout(350)
-                self.assertEqual(self.js("(() => { const r = document.querySelector('#setmenu').getBoundingClientRect(); return [r.top, innerWidth - r.right, innerHeight - r.bottom, r.width]; })()"), [0, 0, 0, filtres])
-                self.assertEqual([self.inert("header"), self.inert("main"), self.inert("#side")], [True] * 3)
+                self.assertEqual(self.js("(() => { const r = document.querySelector('#setmenu').getBoundingClientRect(); return [r.top, innerWidth - r.right, innerHeight - r.bottom, r.width]; })()"), [0, 0, 0, 260])  # large comme la colonne des filtres
+                self.assertEqual([self.inert("header"), self.inert(".layout")], [True] * 2)
                 self.assertFalse(self.inert("#setmenu"))
                 fermer.click()
                 expect(menu).to_be_hidden()
                 expect(btn).to_be_focused()
-                self.assertEqual([self.inert("header"), self.inert("main")], [False] * 2)
+                self.assertEqual([self.inert("header"), self.inert(".layout"), self.inert("main")], [False] * 3)
+                self.assertEqual(self.inert("#side"), w <= 800)  # tiroir des filtres fermé
         btn.click()
-        self.choose_lang("en")  # un choix ne le ferme pas
+        self.choose_lang("en", fermer=False)  # un choix ne le ferme pas
         expect(menu).to_be_visible()
-        self.assertTrue(self.inert("main"))
+        self.assertTrue(self.inert(".layout"))
         p.keyboard.press("Escape")
         expect(menu).to_be_hidden()
         expect(btn).to_be_focused()
         btn.click()
         p.mouse.click(10, 400)  # le voile
         expect(menu).to_be_hidden()
-        self.assertFalse(self.inert("main"))
+        self.assertFalse(self.inert(".layout"))
         btn.click()
         p.click("#setmenu a")
         expect(p).to_have_url(re.compile(r"/about/"))
         expect(menu).to_be_hidden()
-        self.assertFalse(self.inert("main"))
-        # le tiroir des filtres marche toujours, et l'écran agrandi retrouve le menu sous son bouton
+        self.assertFalse(self.inert(".layout"))
+        # le tiroir des filtres marche toujours ; un changement de mise en page ferme celui des paramètres
         p.click("#menu")
         p.click("#foldComp summary")
         self.assertTrue(self.inert("main"))
@@ -75,11 +72,7 @@ class Mobile(PageTest):
         btn.click()
         p.set_viewport_size({"width": 1280, "height": 700})
         expect(menu).to_be_hidden()
-        self.assertFalse(self.inert("main"))
-        btn.click()
-        expect(menu).to_be_visible()
-        self.assertTrue(self.js("document.querySelector('.setw').contains(document.querySelector('#setmenu'))"))
-        self.assertFalse(self.inert("main"))
+        self.assertFalse(self.inert(".layout"))
 
     def test_page_courte_sans_defilement(self):
         # en-tête sur deux rangées : une page courte tient dans l'écran, pied de page collé en bas (404, recherche courte)
