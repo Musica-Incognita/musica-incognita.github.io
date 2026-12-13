@@ -5,6 +5,11 @@
 Évolutions de Musica Incognita, version par version. Le numéro x.y vient du dernier tag git `vX.Y.0` ; le troisième
 chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres » du site).
 
+## 3.1.x (publiée en continu depuis le 2026-12-13)
+
+- Mobile, en anglais : plus de « : » isolé au-dessus de « Listen », ni de libellés « Rank: » et « Album: », dans les
+  tableaux affichés en cartes.
+
 ## 3.1.0 (2026-12-13)
 
 **Artistes proches**

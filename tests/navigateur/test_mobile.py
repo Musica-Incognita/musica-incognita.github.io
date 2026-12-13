@@ -101,6 +101,17 @@ class Mobile(PageTest):
         self.open("/artist/seeyouspacecowboy/?lang=fr")
         self.assertEqual(self.js("document.documentElement.scrollWidth - innerWidth"), 0)
 
+    def test_cartes_sans_libelle_en_trop(self):
+        # tableaux en cartes : rang, nom et liens d'écoute sans libellé, dans toutes les langues ; les autres cases en ont un
+        for lang, fin in (("en", ': "'), ("es", ' : "'), ("fr", ' : "')):
+            for u in ("/ranking/", "/family/jazz/", "/?country=BE"):
+                self.open(f"{u}{'&' if '?' in u else '?'}lang={lang}")
+                vus = self.js("""[...document.querySelectorAll('table.wt td')].filter(e => e.offsetParent && e.matches('.n,.t,.r,.lk'))
+                  .map(e => getComputedStyle(e, '::before').content).filter(c => c !== 'none')""")
+                with self.subTest(lang=lang, page=u):
+                    self.assertEqual(vus, [])
+                    self.assertTrue(self.js("getComputedStyle(document.querySelector('table.wt td:not(.n,.t,.r,.lk)'), '::before').content").endswith(fin))
+
     def test_bouton_fermer(self):
         p = self.page
         self.open("/?lang=fr")

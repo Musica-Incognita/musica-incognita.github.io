@@ -648,7 +648,7 @@ ol.al.plain li::before{content:none}
   table.wt.tall td{height:auto}
   table.wt td:empty{display:none}
   table.wt td::before{content:attr(data-l) " : ";color:var(--mut);font-size:var(--t-xs)}
-  :root:lang(en) table.wt td::before{content:attr(data-l) ": "}
+  :where(:root:lang(en)) table.wt td::before{content:attr(data-l) ": "}  /* :where : ne doit pas l'emporter sur content:none, plus bas */
   table.wt td.n,table.wt td.t,table.rk td.r{display:inline;width:auto}
   table.wt td.n{margin-right:var(--s-2)}
   table.wt td.n::before,table.wt td.t::before,table.rk td.r::before,table.wt td.lk::before{content:none}
