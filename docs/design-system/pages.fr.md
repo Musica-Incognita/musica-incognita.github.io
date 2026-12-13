@@ -31,7 +31,7 @@ Capture : [web-filters.png](screenshots/web-filters.png).
 1. Bandeau `.ph` : fil d'Ariane, nom, « N sous-genres · N artistes · N albums » (albums affichés de ses artistes).
 2. Chapeau coupé à deux lignes : liste des sous-genres, alignée sur les titres de section, même marge à droite.
 3. « Artistes clés » : tableau des 25 premiers, colonne Sous-genre, sans colonne de numéro ; 10 affichés, les autres derrière
-   le bouton `.all` « Afficher tout » / « Réduire » (`#famMore`). Comme la liste et le tableau suivants, sur toute la largeur de la page (`table.wt.wide`).
+   le bouton `.all` « Afficher tout » / « Réduire » (`#famMore`). Comme la liste et le tableau suivants, sur toute la largeur de la page.
 4. « Albums les plus cités par la critique » : liste numérotée de 10 albums (album - artiste, liens d'écoute en fin
    de ligne), badges de classement visibles sur une deuxième ligne `.al-c`.
 5. « Sous-genres » : tableau (sous-genre, période, description, artistes clés).

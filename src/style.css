@@ -441,7 +441,7 @@ table.rk td.p{width:var(--rk-pos-w);font-size:var(--t-xs);color:var(--mut)}
 table.rk td.p{height:calc(var(--rk-pos-lines) * var(--t-xs) * var(--lh-body) + var(--row-p,var(--s-3)) + var(--row-p,var(--s-3)))}  /* hauteur d'une cellule = minimum, marges comprises */
 table.rk td.t{font-size:var(--t-md)}
 /* tableau élargi dans les marges de la page, d'un bord à l'autre */
-.tbl:has(>table.wide){margin-inline:calc(-1 * var(--gutter))}
+.tbl{margin-inline:calc(-1 * var(--gutter))}
 table.rk td{vertical-align:middle}
 /* colonne des liens d'écoute, en fin de ligne (classement agrégé, tableaux d'artistes) */
 table.wt td.lk{width:1%;white-space:nowrap;text-align:right}
@@ -647,7 +647,7 @@ ol.al.plain li::before{content:none}
   table.wt td.lk{text-align:left;padding-top:var(--s-2)}
   table.wt td.t{font-size:var(--t-lead)}
   table.rk .eq{display:inline;margin-right:var(--s-2)}
-  .tbl:has(>table.wide){margin-inline:0}  /* mobile : cartes dans la largeur de la page */
+  .tbl{margin-inline:0}  /* mobile : cartes dans la largeur de la page */
   table.rk td.p{width:auto}
   table.rk td.p{height:auto}
 }
@@ -676,9 +676,11 @@ ol.al.plain li::before{content:none}
      liste des albums, que le défilement couperait sinon */
   .pg-main:has(>.art-s){display:flex;flex-direction:column;margin-left:calc(-1 * var(--gutter));padding:var(--s-6) var(--s-6) var(--s-5) var(--gutter);min-height:0;overflow-y:auto}
   .pg-main ol.al{margin-right:calc(-1 * var(--s-6))}
-  /* tableaux larges (classement, famille) : lignes d'un bord à l'autre, contenu en retrait */
-  table.wide :is(th,td):first-child{padding-left:var(--alb-p)}
-  table.wide :is(th,td):last-child{padding-right:var(--alb-p)}
+  /* tableaux : lignes d'un bord à l'autre ; contenu aligné sur le texte (« À propos », API) ou sur les titres de section */
+  table.wt :is(th,td):first-child{padding-left:var(--gutter)}
+  table.wt :is(th,td):last-child{padding-right:var(--gutter)}
+  table:is(.tall,.rk) :is(th,td):first-child{padding-left:var(--alb-p)}
+  table:is(.tall,.rk) :is(th,td):last-child{padding-right:var(--alb-p)}
   /* les albums gardent au moins la moitié haute (plus --s-6 sous « Afficher plus » quand ils la remplissent : le bouton
      reste plus près des albums que du titre suivant) ; les artistes proches prennent le reste et ne grandissent que
      vers le bas : « Artistes proches » est au milieu de la zone et ne bouge pas quand on déplie ses artistes */

@@ -404,17 +404,17 @@ const inl = (items, fams) => items.length ? `<ul class="inl">${items.map((x, i) 
 // les autres pages) ; render() pose alors la classe p404 : en-tête complet, sans la colonne des filtres
 const notFound = () => `<h2>${T('page.not_found')}</h2><p class="lead">${T('page.not_found_explain')}</p><p><a class="btn solid" href="#/">${T('page.back_to_home')}</a></p>`;
 
-// tableau d'artistes ; col = 'sub' pour afficher le sous-genre au lieu des « aussi » ; num = false sans colonne # ; wide = true d'un bord à l'autre de la page ;
+// tableau d'artistes ; col = 'sub' pour afficher le sous-genre au lieu des « aussi » ; num = false sans colonne # ;
 // max : lignes affichées, les suivantes repliées (data-more)
-function artistTable(list, sub, col, num = true, wide = false, max = Infinity) {
+function artistTable(list, sub, col, num = true, max = Infinity) {
   if (!list.length) return `<p class="empty">${T('table.none')}</p>`;
   // libellés des colonnes posés ici (cellules en fiches sur mobile) plutôt que par render() : tableaux volumineux
   const hd = ['#', T('common.artist'), T('common.origin'), T('table.album_to_start'), col === 'sub' ? T('common.subgenre') : T('table.also_in')];
   const l = i => ` data-l="${esc(hd[i])}"`;
-  return `<table class="wt tall${wide ? ' wide' : ''}"><tr>${hd.slice(num ? 0 : 1).map(h => `<th>${h}</th>`).join('')}<th class="lk"></th></tr>` +
+  return `<table class="wt tall"><tr>${hd.slice(num ? 0 : 1).map(h => `<th>${h}</th>`).join('')}<th class="lk"></th></tr>` +
     list.map((a, i) => { const s = col === 'sub' ? sub(a) : sub;
       const other = col === 'sub' ? sLink(s) : a.subs.filter(x => x !== s).slice(0, 2).map(sLink).join(', ');
-      return `<tr${i >= max ? ' data-more hidden' : ''}>${num ? `<td class="n"${l(0)}>${i + 1}</td>` : ''}<td class="t"${l(1)}>${aLink(a)}</td><td${wide ? ' class="nowrap"' : ''}${l(2)}>${countryF(a.country)}</td><td${l(3)}>${albumTxt(pickOf(a, s))}</td><td${l(4)}>${other}</td><td class="lk">${listen(a, pickOf(a, s))}</td></tr>`; }).join('') + '</table>';
+      return `<tr${i >= max ? ' data-more hidden' : ''}>${num ? `<td class="n"${l(0)}>${i + 1}</td>` : ''}<td class="t"${l(1)}>${aLink(a)}</td><td class="nowrap"${l(2)}>${countryF(a.country)}</td><td${l(3)}>${albumTxt(pickOf(a, s))}</td><td${l(4)}>${other}</td><td class="lk">${listen(a, pickOf(a, s))}</td></tr>`; }).join('') + '</table>';
 }
 // ---------- classement agrégé ----------
 const CHART_PAGE = 100;  // albums par page du classement agrégé
@@ -443,7 +443,7 @@ function chartsPage() {
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › ${T('charts.aggregate_ranking')}</div>
   <h2>${T('charts.title')}</h2><div class="sub-t">${T('charts.subtitle', { n: C.albums.length, k: C.lists.length, lists: C.lists.map(l => `<span title="${esc(l.name)}">${esc(l.short)}</span>`).join(', ') })}${anyFilter() ? ` · ${T('charts.matching', { n: list.length })}` : ''}</div>
   ${pager}
-  ${list.length ? `<table class="wt rk wide"><tr><th class="r">${T('charts.rank')}</th><th>${T('common.album')}</th><th>${T('common.artist')}</th><th>${T('charts.positions')}</th><th class="lk"></th></tr>${rows}</table>` : `<p class="empty">${T('charts.none')}</p>`}
+  ${list.length ? `<table class="wt rk"><tr><th class="r">${T('charts.rank')}</th><th>${T('common.album')}</th><th>${T('common.artist')}</th><th>${T('charts.positions')}</th><th class="lk"></th></tr>${rows}</table>` : `<p class="empty">${T('charts.none')}</p>`}
   ${pager}
   <button class="btn ic totop" id="toTop" type="button" title="${T('charts.back_to_top')}" aria-label="${T('charts.back_to_top')}">${ICO_UP}</button>`;
 }
@@ -731,7 +731,7 @@ function results() {
   const rest = subs.slice(k).reduce((m, s) => m + bySub[s.id].size, 0);
   return `<h2>${T('common.filtered_search')}</h2><div class="sub-t">${esc(parts.join(' · '))}${st.ranked ? ` <span class="star">${ICO_STAR}</span>` : ''} - ${nArt(list.length)}</div>
    ${list.length ? '' : `<p class="empty">${T('results.none')}</p>`}
-   ${subs.slice(0, k).map(s => `<div class="fres" data-fam="${s.family}" data-from="#/subgenre/${s.id}"><h3>${sLink(s.id)} <small>· ${esc(F[s.family].name)}</small></h3>
+   ${subs.slice(0, k).map(s => `<div class="fres" data-fam="${s.family}" data-from="#/subgenre/${s.id}"><h3 class="sec">${sLink(s.id)} <small>· ${esc(F[s.family].name)}</small></h3>
      ${artistTable(s.artists.filter(id => bySub[s.id].has(id)).map(id => A[id]), s.id)}</div>`).join('')}
    ${rest ? `<div class="more"><button class="btn" id="resMore">${T('results.show_more', { n: subs.length - k })}</button></div>` : ''}`;
 }
@@ -753,12 +753,12 @@ function famPage(id) {
    <div class="sub-t">${T('common.n_subgenres', { n: f.subs.length })} · ${nArt(Object.keys(pos).length)} · ${T('common.n_albums', { n: Object.keys(pos).reduce((n, x) => n + A[x].albums.length, 0) })}</div>
    <div class="clip"><p class="lead">${T('family.subgenres_list', { list: f.subs.map(sLink).join(' · ') })}</p></div>
    <h3 class="sec">${T('family.key_artists')} <small>· ${T('family.all_subgenres')}</small></h3>
-   ${artistTable(top, a => pos[a.id].sid, 'sub', false, true, FAM_TOP)}
+   ${artistTable(top, a => pos[a.id].sid, 'sub', false, FAM_TOP)}
    ${top.length > FAM_TOP ? `<button class="all" id="famMore" aria-expanded="false">${T('page.show_all')}</button>` : ''}
    ${albs.length ? `<h3 class="sec">${T('family.most_cited_albums')} <small title="${esc(DB.charts.publishers.join(', '))}">· ${T('family.n_rankings', { n: DB.charts.lists.filter(l => !l.sales).length })}</small></h3>
    <ol class="al">${albs.slice(0, 10).map(o => `<li><span class="al-t"><i>${esc(o.x.t)}</i>${o.x.y ? ` (${o.x.y})` : ''} - ${aLink(o.a)}</span>${listen(o.a, o.x)}<div class="al-c">${o.x.c.map(ctag).join('')}</div></li>`).join('')}</ol>` : ''}
    <h3 class="sec">${T('family.subgenres')}</h3>
-   <table class="wt tall wide"><tr><th>${T('common.subgenre')}</th><th>${T('common.period')}</th><th>${T('common.description')}</th><th>${T('family.key_artists')}</th></tr>${f.subs.map(sid => { const s = S[sid]; const ar = s.artists.map(x => A[x]).filter(a => pass(a));
+   <table class="wt tall"><tr><th>${T('common.subgenre')}</th><th>${T('common.period')}</th><th>${T('common.description')}</th><th>${T('family.key_artists')}</th></tr>${f.subs.map(sid => { const s = S[sid]; const ar = s.artists.map(x => A[x]).filter(a => pass(a));
      return `<tr><td class="t">${sLink(sid)}</td><td class="nowrap">${esc(s.era)}</td><td>${esc(s.desc)}</td><td>${ar.slice(0, 4).map(a => aLink(a)).join(', ') || '<span class="meta">-</span>'}</td></tr>`; }).join('')}</table>`;
 }
 function subPage(id) {

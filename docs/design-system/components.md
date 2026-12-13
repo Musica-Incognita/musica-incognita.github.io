@@ -251,6 +251,8 @@ Variants:
 
 ### Artist or subgenre table `table.wt`
 - Full width, `--t-ui`, wrapped in `.tbl` (horizontal scrolling if needed).
+- Across the full width of the page (edges of the filter column and of the window; cards on mobile): rules and hover background go to the edges, the content keeps
+  `--alb-p` on each side (`.tall`, `.rk`), or `--gutter` on the text pages (About, API), aligned with the text.
 - Headers: Inter 500 `--t-sm` `--mut`, `--line` bottom rule.
 - Cells: `--s-3` padding, `--line` bottom rule, aligned to the top; `.tall` artist and subgenre tables:
   minimum height of `--wt-lines` (2) lines of text, content centred vertically (not on mobile); **row hover**: `--g-1` background, its labels in `--g-3`.

@@ -17,9 +17,8 @@ chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres �
 **Recherche**
 - Artistes, sous-genres et familles seulement : les albums, qui n'ont pas de page, ne sont plus proposés.
 
-**Listes d'albums**
-- Albums incontournables d'un artiste, discographie de base d'un sous-genre, tableaux d'une famille et classement des
-  albums sur toute la largeur, jusqu'aux bords au survol d'une ligne.
+**Listes et tableaux**
+- Toutes les listes d'albums et tous les tableaux sur toute la largeur, jusqu'aux bords au survol d'une ligne.
 
 **Page d'un sous-genre**
 - Pastilles des « Autres genres » alignées sur leur titre et sur toute la largeur disponible.

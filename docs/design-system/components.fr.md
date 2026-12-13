@@ -253,6 +253,8 @@ Variantes :
 
 ### Tableau d'artistes ou de sous-genres `table.wt`
 - Pleine largeur, `--t-ui`, enveloppé dans `.tbl` (défilement horizontal si besoin).
+- Sur toute la largeur de la page (bords de la colonne des filtres et de la fenêtre ; cartes sur mobile) : filets et fond de survol vont jusqu'aux bords, le contenu garde
+  `--alb-p` de chaque côté (`.tall`, `.rk`), ou `--gutter` sur les pages de texte (À propos, API), aligné sur le texte.
 - En-têtes : Inter 500 `--t-sm` `--mut`, filet bas `--line`.
 - Cellules : marge `--s-3`, filet bas `--line`, alignées en haut ; tableaux d'artistes et de sous-genres `.tall` :
   hauteur minimale de `--wt-lines` (2) lignes de texte, contenu centré verticalement (pas sur mobile) ; **survol de ligne** : fond `--g-1`, ses étiquettes en `--g-3`.
