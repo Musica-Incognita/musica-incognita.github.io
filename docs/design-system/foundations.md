@@ -32,18 +32,18 @@ All the values below are CSS variables from the `:root` block of `src/style.css`
 | `--bg` | `--g-0` | `--g-0` | Background of the content and the header |
 | `--page` | `--g-1` | `--g-1` | Page background (filter column) |
 | `--fg` | `#16161a` | `#ececf0` | Main text |
-| `--mut` | `#575761` | `#b2b2be` | Secondary text, counters, labels (readable up to level 4) |
+| `--mut` | `--g-7` | `--g-7` | Secondary text, counters, labels (readable up to level 4) |
 | `--line` | `--g-3` | `--g-3` | Rules |
-| `--line-strong` | `#82828c` | `#767683` | Border of input fields (contrast of at least 3) |
+| `--line-strong` | `--g-6` | `--g-6` | Border of input fields (contrast of at least 3) |
 | `--el` | depends on the surface | same | Background of an element that must stand out: two levels above its surface |
-| `--btn-line` | `#aeaeba` | none | Outline of buttons and pills: white and outlined in light mode, `--el` fill without an outline in dark mode |
+| `--btn-line` | `--g-5` | none | Outline of buttons and pills: white and outlined in light mode, `--el` fill without an outline in dark mode |
 | `--menu` | `--g-0` | `--g-1` | Background of floating menus (`--g-4` border) |
 | `--box` | `--g-1` | `--g-1` | Surfaces: information block, home page and page bands, cards, code blocks |
 | `--input` | `--g-0` | `--g-0` | Background of fields |
 | `--link` | `#4a5068` | `#b4b8c8` | Links (neutral slate grey), keyboard focus, ticked boxes, badge of the Filters button; equals `--fc` on the pages of a family, a subgenre or an artist (`main[data-fam]`), in each subgenre of the filtered search (`.fres[data-fam]`) and for the artist of a row in the aggregate ranking (`table.rk td[data-fam]`) |
 | `--gold` | `#8f6200` | `#f0c050` | Star of ranked albums |
 | `--gold-ink` | `#704c00` | `#f0c050` | Text of ranking badges |
-| `--gold-2` to `--gold-4` / `--el-gold` | gold at the lightness of greys 2 to 4 | same | Background of ranking badges (`--el-gold`, follows `--el`) and of the “Active filters” band (`--gold-2`) |
+| `--gold-2`, `--gold-3` / `--el-gold` | gold at the lightness of greys 2 and 3 | same | Background of ranking badges (`--el-gold`, follows `--el`) and of the “Active filters” band (`--gold-2`) |
 | `--svc-tidal` / `-ink` | `#000000` / `#ffffff` | `#ffffff` / `#000000` | Tidal listening link (background / text) |
 | `--svc-spotify` / `-ink` | `#1ed760` / `#000000` | same | Spotify listening link |
 | `--svc-youtube` / `-ink` | `#ff0033` / `#ffffff` | same | YouTube Music listening link |
@@ -60,19 +60,22 @@ All the values below are CSS variables from the `:root` block of `src/style.css`
 | `--scrim` | `--shade` at 47% | (identical) | Scrim behind the filter drawer (mobile) |
 | `--logo` | `url(logo.svg)` | `url(logo.svg)` | Logo in front of the site title (the same in both themes) |
 
-**Scales.** Greys, gold and each family share the same five levels, at the same lightness; only the hue changes:
+**Scales.** Greys, gold and each family share the same background levels (0 to 4), at the same lightness; only the hue changes. Greys go on to 7, with wider steps, for outlines and text:
 
 | Level | Grey, light | Grey, dark | Lightness (light / dark) | Family | Use |
 |---|---|---|---|---|---|
 | 0 | `--g-0` `#ffffff` | `#121214` | 1 / 0.18 | — | Content, header, fields |
-| 1 | `--g-1` `#f4f4f7` | `#1c1c20` | 0.968 / 0.228 | `--f-1` | Surfaces: filter column, bands, information block |
-| 2 | `--g-2` `#e8e8ee` | `#28282e` | 0.933 / 0.279 | `--f-2` | Elements on level 0, hovered row, family cards |
+| 1 | `--g-1` `#f4f4f7` | `#1c1c20` | 0.968 / 0.228 | `--f-1` | Surfaces: filter column, bands, information block, hovered row |
+| 2 | `--g-2` `#e8e8ee` | `#28282e` | 0.933 / 0.279 | `--f-2` | Elements on level 0, family cards |
 | 3 | `--g-3` `#dcdce4` | `#34343c` | 0.897 / 0.328 | `--f-3` | Elements on level 1, rules |
 | 4 | `--g-4` `#d0d0da` | `#41414b` | 0.861 / 0.379 | `--f-4` | Elements on level 2, menu borders |
+| 5 | `--g-5` `#aeaeba` | `#5a5a66` | 0.755 / 0.472 | — | Outline of buttons and pills (`--btn-line`, light mode) |
+| 6 | `--g-6` `#82828c` | `#767683` | 0.61 / 0.57 | — | Outline of fields (`--line-strong`) |
+| 7 | `--g-7` `#575761` | `#b2b2be` | 0.46 / 0.767 | — | Secondary text (`--mut`) |
 
-**Two-level rule.** An element that must stand out (button, pill, badge, segmented control, counter, highlighted row) is
-always two levels above its background: grey 2 on white, grey 3 on grey 1, grey 4 on a hovered row. One level is only for
-large surfaces. **Buttons and pills** (`.btn`, `.lsw`, listening links, `.pill`, `ul.inl li`) follow it in dark mode; in light mode, they are white with a
+**Two-level rule.** A small element that must stand out (button, pill, badge, segmented control, counter, chosen row of a menu) is
+always two levels above its background: grey 2 on white, grey 3 on grey 1. Large surfaces (hovered row of a table or list,
+band, column) are only one level above: on a wide area, two would look heavy. **Buttons and pills** (`.btn`, `.lsw`, listening links, `.pill`, `ul.inl li`) follow it in dark mode; in light mode, they are white with a
 `--btn-line` outline (contrast of at least 1.9 with the surface), which sets them apart from grey labels (`.tag`). Components never choose their grey: they use `--el`, which each surface declares (“surfaces” block of
 `src/style.css`). A new surface declares its `--el`, and `--el-gold` if it holds ranking badges.
 

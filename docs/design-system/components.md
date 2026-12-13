@@ -253,7 +253,7 @@ Variants:
 - Full width, `--t-ui`, wrapped in `.tbl` (horizontal scrolling if needed).
 - Headers: Inter 500 `--t-sm` `--mut`, `--line` bottom rule.
 - Cells: `--s-3` padding, `--line` bottom rule, aligned to the top; `.tall` artist and subgenre tables:
-  minimum height of `--wt-lines` (2) lines of text, content centred vertically (not on mobile); **row hover**: `--g-2` background, its buttons in `--g-4`.
+  minimum height of `--wt-lines` (2) lines of text, content centred vertically (not on mobile); **row hover**: `--g-1` background, its labels in `--g-3`.
 - Rule shared by `table.wt` tables and `ol.al` lists: no rule above the first row, hence none below the last **visible**
   row (rows folded by “Show more”: `[hidden]`); selector
   `:not([hidden]):not(:has(~ …:not([hidden])))`.
@@ -307,7 +307,7 @@ Variants:
 - Grid row: album (`.al-t`: title, year, artist…) on the left, listening links at the end of the row, centred vertically
   on the album and its line of rankings, like the number (`grid-template-areas` areas, `align-self:center`; on mobile, on the album's line, with the rankings
   across the full width);
-  `--g-2` background on hover, its buttons in `--g-4`.
+  `--g-1` background on hover.
 - Title in `--t-lead` 500 (italics cancelled; on the artist page, `--t-lg` 600), year, ★, listening links; on the artist page, ranking badges on a second
   line `.al-c` (flex, `--s-1` gap), hidden at first: the star is a `button.star`
   (`aria-expanded`, `aria-controls`) that shows or hides it; solid star on hover and when the line is visible.

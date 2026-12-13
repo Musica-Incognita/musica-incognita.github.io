@@ -1,5 +1,5 @@
-"""Contrastes, en clair et en sombre : échelles de couleur (gris, or, familles), règle des deux niveaux (un élément qui doit
-ressortir est deux niveaux au-dessus de son fond), texte lisible (WCAG AA : 4,5, ou 3 en grand), contour des champs (3)."""
+"""Contrastes, en clair et en sombre : échelles de couleur (gris, or, familles), règle des deux niveaux (un petit élément qui
+doit ressortir est deux niveaux au-dessus de son fond, une ligne survolée un seul), texte lisible (WCAG AA : 4,5, ou 3 en grand), contour des champs (3)."""
 import os
 import unittest
 
@@ -7,6 +7,7 @@ from commun import PageTest
 
 # deux niveaux d'écart : 1,22 au moins entre gris, 1,18 entre une couleur et un gris de même niveau (à peine plus claire ou foncée)
 DEUX_NIVEAUX = 1.18
+UN_NIVEAU = 1.08  # grandes surfaces (ligne survolée) : visible, sans peser
 CONTOUR = 1.9  # boutons en clair : blancs, détachés par leur contour
 THEMES = ("light", "dark")
 PAGES = ("/", "/family/rock/", "/family/classical/", "/subgenre/trip-hop/", "/artist/the-beatles/", "/artist/black-sabbath/", "/artist/portishead/",
@@ -52,7 +53,7 @@ class Contrastes(PageTest):
               const lire = (nom, fam) => { const e = document.body.appendChild(document.createElement('i')); if (fam) e.dataset.fam = fam;
                 e.style.color = `var(${nom})`; const c = rgba(getComputedStyle(e).color); e.remove(); return c; };
               const gris = [0, 1, 2, 3, 4].map(i => lire('--g-' + i)), ech = { gris }, texte = [];
-              ech.or = [gris[0], null, 2, 3, 4].map(i => typeof i === 'number' ? lire('--gold-' + i) : i);
+              ech.or = [gris[0], null, 2, 3].map(i => typeof i === 'number' ? lire('--gold-' + i) : i);
               DB.families.forEach(f => ech[f.id] = [gris[0], 1, 2, 3, 4].map(i => typeof i === 'number' ? lire('--f-' + i, f.id) : i));
               const ecarts = Object.entries(ech).flatMap(([n, e]) => e.slice(0, 3).map((c, i) => c && e[i + 2] && [n + ' ' + i + '-' + (i + 2), ratio(c, e[i + 2])]).filter(Boolean));
               const niveaux = Object.entries(ech).flatMap(([n, e]) => e.map((c, i) => c && [n + ' ' + i, ratio(c, gris[i])]).filter(Boolean));
@@ -75,15 +76,18 @@ class Contrastes(PageTest):
                   return els.filter(e => visible(e) && !e.closest('.portal, pre')).filter(e => !ressort(e, e.parentElement)).map(nom).slice(0, 8);"""), [])
 
     def test_lignes_survolees(self):
-        # ligne survolée : deux niveaux au-dessus de la page, et ses boutons deux niveaux au-dessus d'elle
+        # ligne survolée : un niveau au-dessus de la page (grande surface), ses boutons et étiquettes deux niveaux au-dessus d'elle
         for ou in self.pages(("/ranking/", "/artist/portishead/", "/family/rock/"), (1400,)):
             ligne = self.page.locator("#main ol.al li, #main table.wt tr:has(td)").first
             ligne.hover()
             with self.subTest(page=ou):
                 self.assertEqual(self.mesure("""
-                  const l = document.querySelector('#main :is(ol.al li, table.wt tr:has(td)):hover'), c = l.matches('tr') ? l.querySelector('td') : l;
-                  return [[c, l.parentElement], ...[...l.querySelectorAll('.ls a, .ls button, .tag')].filter(visible).map(e => [e, e.parentElement])]
-                    .filter(([e, p]) => !ressort(e, p)).map(([e]) => nom(e));"""), [])
+                  const l = document.querySelector('#main :is(ol.al li, table.wt tr:has(td)):hover');
+                  return [...l.querySelectorAll('.ls a, .ls button, .tag')].filter(visible).filter(e => !ressort(e, e.parentElement)).map(nom);"""), [])
+                ecart = self.mesure("""
+                  const l = document.querySelector('#main :is(ol.al li, table.wt tr:has(td)):hover');
+                  return ratio(fond(l.matches('tr') ? l.querySelector('td') : l), fond(l.parentElement));""")
+                self.assertTrue(UN_NIVEAU <= ecart < DEUX_NIVEAUX, ecart)
 
     def test_texte_lisible(self):
         # tout le texte affiché : 4,5 au moins avec son fond, 3 s'il est grand (24 px, ou 18,66 px en gras)

@@ -32,18 +32,18 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 | `--bg` | `--g-0` | `--g-0` | Fond du contenu et de l'en-tête |
 | `--page` | `--g-1` | `--g-1` | Fond de page (colonne des filtres) |
 | `--fg` | `#16161a` | `#ececf0` | Texte principal |
-| `--mut` | `#575761` | `#b2b2be` | Texte secondaire, compteurs, libellés (lisible jusqu'au niveau 4) |
+| `--mut` | `--g-7` | `--g-7` | Texte secondaire, compteurs, libellés (lisible jusqu'au niveau 4) |
 | `--line` | `--g-3` | `--g-3` | Filets |
-| `--line-strong` | `#82828c` | `#767683` | Bordure des champs (contraste d'au moins 3) |
+| `--line-strong` | `--g-6` | `--g-6` | Bordure des champs (contraste d'au moins 3) |
 | `--el` | selon la surface | idem | Fond d'un élément qui doit ressortir : deux niveaux au-dessus de sa surface |
-| `--btn-line` | `#aeaeba` | aucun | Contour des boutons et des pastilles : blancs et cernés en clair, fond `--el` sans contour en sombre |
+| `--btn-line` | `--g-5` | aucun | Contour des boutons et des pastilles : blancs et cernés en clair, fond `--el` sans contour en sombre |
 | `--menu` | `--g-0` | `--g-1` | Fond des menus flottants (bordure `--g-4`) |
 | `--box` | `--g-1` | `--g-1` | Surfaces : bloc d'informations, bandeaux d'accueil et de page, cartes, blocs de code |
 | `--input` | `--g-0` | `--g-0` | Fond des champs |
 | `--link` | `#4a5068` | `#b4b8c8` | Liens (gris ardoise neutre), focus clavier, cases cochées, badge du bouton Filtres ; vaut `--fc` sur les pages d'une famille, d'un sous-genre ou d'un artiste (`main[data-fam]`), dans chaque sous-genre de la recherche filtrée (`.fres[data-fam]`) et pour l'artiste d'une ligne du classement agrégé (`table.rk td[data-fam]`) |
 | `--gold` | `#8f6200` | `#f0c050` | Étoile des albums classés |
 | `--gold-ink` | `#704c00` | `#f0c050` | Texte des badges de classement |
-| `--gold-2` à `--gold-4` / `--el-gold` | or à la clarté des gris 2 à 4 | idem | Fond des badges de classement (`--el-gold`, suit `--el`) et du bandeau « Filtres actifs » (`--gold-2`) |
+| `--gold-2`, `--gold-3` / `--el-gold` | or à la clarté des gris 2 et 3 | idem | Fond des badges de classement (`--el-gold`, suit `--el`) et du bandeau « Filtres actifs » (`--gold-2`) |
 | `--svc-tidal` / `-ink` | `#000000` / `#ffffff` | `#ffffff` / `#000000` | Lien d'écoute Tidal (fond / texte) |
 | `--svc-spotify` / `-ink` | `#1ed760` / `#000000` | idem | Lien d'écoute Spotify |
 | `--svc-youtube` / `-ink` | `#ff0033` / `#ffffff` | idem | Lien d'écoute YouTube Music |
@@ -60,19 +60,22 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 | `--scrim` | `--shade` à 47 % | (identique) | Voile derrière le tiroir des filtres (mobile) |
 | `--logo` | `url(logo.svg)` | `url(logo.svg)` | Logo devant le titre du site (le même dans les deux thèmes) |
 
-**Échelles.** Les gris, l'or et chaque famille ont les mêmes cinq niveaux, à la même clarté ; seule la teinte change :
+**Échelles.** Les gris, l'or et chaque famille ont les mêmes niveaux de fond (0 à 4), à la même clarté ; seule la teinte change. Les gris continuent jusqu'à 7, avec des écarts plus grands, pour les contours et le texte :
 
 | Niveau | Gris clair | Gris sombre | Clarté (clair / sombre) | Famille | Usage |
 |---|---|---|---|---|---|
 | 0 | `--g-0` `#ffffff` | `#121214` | 1 / 0,18 | — | Contenu, en-tête, champs |
-| 1 | `--g-1` `#f4f4f7` | `#1c1c20` | 0,968 / 0,228 | `--f-1` | Surfaces : colonne des filtres, bandeaux, bloc d'informations |
-| 2 | `--g-2` `#e8e8ee` | `#28282e` | 0,933 / 0,279 | `--f-2` | Éléments sur le niveau 0, ligne survolée, cartes de famille |
+| 1 | `--g-1` `#f4f4f7` | `#1c1c20` | 0,968 / 0,228 | `--f-1` | Surfaces : colonne des filtres, bandeaux, bloc d'informations, ligne survolée |
+| 2 | `--g-2` `#e8e8ee` | `#28282e` | 0,933 / 0,279 | `--f-2` | Éléments sur le niveau 0, cartes de famille |
 | 3 | `--g-3` `#dcdce4` | `#34343c` | 0,897 / 0,328 | `--f-3` | Éléments sur le niveau 1, filets |
 | 4 | `--g-4` `#d0d0da` | `#41414b` | 0,861 / 0,379 | `--f-4` | Éléments sur le niveau 2, bordure des menus |
+| 5 | `--g-5` `#aeaeba` | `#5a5a66` | 0,755 / 0,472 | — | Contour des boutons et pastilles (`--btn-line`, en clair) |
+| 6 | `--g-6` `#82828c` | `#767683` | 0,61 / 0,57 | — | Contour des champs (`--line-strong`) |
+| 7 | `--g-7` `#575761` | `#b2b2be` | 0,46 / 0,767 | — | Texte secondaire (`--mut`) |
 
-**Règle des deux niveaux.** Un élément qui doit ressortir (bouton, pastille, badge, contrôle segmenté, compteur, ligne en
-surbrillance) est toujours deux niveaux au-dessus de son fond : gris 2 sur blanc, gris 3 sur gris 1, gris 4 sur une ligne
-survolée. Un seul niveau est réservé aux grandes surfaces. Les **boutons et pastilles** (`.btn`, `.lsw`, liens d'écoute, `.pill`, `ul.inl li`) la suivent en sombre ; en clair, ils sont blancs avec un
+**Règle des deux niveaux.** Un petit élément qui doit ressortir (bouton, pastille, badge, contrôle segmenté, compteur, ligne
+choisie d'un menu) est toujours deux niveaux au-dessus de son fond : gris 2 sur blanc, gris 3 sur gris 1. Les grandes surfaces (ligne survolée d'un
+tableau ou d'une liste, bandeau, colonne) n'ont qu'un niveau d'écart : sur une grande largeur, deux paraîtraient lourds. Les **boutons et pastilles** (`.btn`, `.lsw`, liens d'écoute, `.pill`, `ul.inl li`) la suivent en sombre ; en clair, ils sont blancs avec un
 contour `--btn-line` (contraste d'au moins 1,9 avec la surface), ce qui les distingue des étiquettes grises (`.tag`). Les composants ne choisissent jamais leur gris : ils prennent
 `--el`, que chaque surface déclare (bloc « surfaces » de `src/style.css`). Une nouvelle surface déclare son `--el`, et `--el-gold` si elle porte des badges de classement.
 

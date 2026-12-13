@@ -34,17 +34,19 @@
    DENSITÉ : .dense et .airy resserrent ou aèrent tableaux, menus et listes. */
 :root{color-scheme:light dark;
   /* couleurs */
-  /* échelle de gris, du fond (0) vers l'encre ; un élément qui doit ressortir (bouton, pastille, ligne en surbrillance…)
-     est toujours deux niveaux au-dessus de son fond : --el, déclaré par chaque surface (voir « surfaces » plus bas) */
+  /* échelle de gris, du fond (0) vers l'encre : 0 à 4, les fonds ; 5, contour des boutons ; 6, contour des champs ; 7, texte
+     secondaire. Un petit élément qui doit ressortir (bouton, pastille, ligne choisie d'un menu…) est deux niveaux au-dessus de
+     son fond : --el, déclaré par chaque surface (voir « surfaces » plus bas) ; une grande surface (ligne survolée), un seul */
   --g-0:light-dark(#ffffff,#121214);--g-1:light-dark(#f4f4f7,#1c1c20);--g-2:light-dark(#e8e8ee,#28282e);--g-3:light-dark(#dcdce4,#34343c);--g-4:light-dark(#d0d0da,#41414b);
+  --g-5:light-dark(#aeaeba,#5a5a66);--g-6:light-dark(#82828c,#767683);--g-7:light-dark(#575761,#b2b2be);
   /* rôles : contenu et champs, page et surfaces (colonne, bandeaux, informations), filets, menus flottants */
   --bg:var(--g-0);--page:var(--g-1);--box:var(--g-1);--line:var(--g-3);--input:var(--g-0);--menu:light-dark(var(--g-0),var(--g-1));
-  --el:var(--g-2);--btn-line:light-dark(#aeaeba,transparent);  /* contour des boutons et pastilles : en clair, blancs et cernés ; en sombre, fond --el sans contour */
-  --fg:light-dark(#16161a,#ececf0);--mut:light-dark(#575761,#b2b2be);--line-strong:light-dark(#82828c,#767683);
+  --el:var(--g-2);--btn-line:light-dark(var(--g-5),transparent);  /* contour des boutons et pastilles : en clair, blancs et cernés ; en sombre, fond --el sans contour */
+  --fg:light-dark(#16161a,#ececf0);--mut:var(--g-7);--line-strong:var(--g-6);
   --link:light-dark(#4a5068,#b4b8c8);
   /* or des classements : icône, texte, et l'échelle des fonds (même clarté que les gris de même niveau) ; --el-gold suit --el */
   --gold:light-dark(#8f6200,#f0c050);--gold-ink:light-dark(#704c00,#f0c050);
-  --gold-2:light-dark(oklch(.933 .075 88),oklch(.279 .045 88));--gold-3:light-dark(oklch(.897 .1 88),oklch(.328 .055 88));--gold-4:light-dark(oklch(.861 .12 88),oklch(.379 .065 88));--el-gold:var(--gold-2);
+  --gold-2:light-dark(oklch(.933 .075 88),oklch(.279 .045 88));--gold-3:light-dark(oklch(.897 .1 88),oklch(.328 .055 88));--el-gold:var(--gold-2);
   /* couleurs des services d'écoute, relevées sur leurs icônes et pages officielles (2026) ; texte lisible dessus.
      Tidal : noir, blanc en mode sombre (logo noir et blanc) */
   --svc-tidal:light-dark(#000000,#ffffff);--svc-tidal-ink:light-dark(#ffffff,#000000);--svc-spotify:#1ed760;--svc-spotify-ink:#000000;
@@ -111,10 +113,9 @@
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box}
 /* surfaces : couleur des éléments posés dessus (--el), deux niveaux de gris plus haut que leur fond. Fond blanc (0) : gris 2,
-   valeur de :root ; gris 1 : gris 3 ; ligne survolée (gris 2) : gris 4 ; menus flottants : blancs en clair, gris 1 en foncé */
-aside,.ph,.hero,.infobox,.pg-box,.card,pre.code{--el:var(--g-3);--el-gold:var(--gold-3)}
+   valeur de :root ; gris 1 (dont les lignes survolées) : gris 3 ; menus flottants : blancs en clair, gris 1 en foncé */
+aside,.ph,.hero,.infobox,.pg-box,.card,pre.code,table.wt tr:hover,ol.al li:hover{--el:var(--g-3);--el-gold:var(--gold-3)}
 #sugg,.ms .dd,.setmenu,.lsmenu{--el:light-dark(var(--g-2),var(--g-3))}
-table.wt tr:hover,ol.al li:hover{--el:var(--g-4);--el-gold:var(--gold-4)}
 .ph.fam{--el:var(--f-3)}.portal{--el:var(--f-4)}  /* surfaces de famille : bandeau (1), carte (2) */
 body{margin:0;background:var(--page);color:var(--fg);font:var(--fw-regular) var(--t-body)/var(--lh-body) var(--txt);overflow-x:clip}
 a{color:var(--link);text-decoration:none}
@@ -421,7 +422,7 @@ pre.code code{padding:0;background:none}
 table.wt{width:100%;margin:var(--s-2) 0 var(--s-4);border-collapse:collapse;font-size:var(--t-ui)}
 table.wt th{padding:var(--s-2) var(--row-p,var(--s-3));border-bottom:var(--bw) solid var(--line);font:var(--fw-medium) var(--t-sm) var(--txt);color:var(--mut);text-align:left}
 table.wt td{padding:var(--row-p,var(--s-3));border-bottom:var(--bw) solid var(--line);text-align:left;vertical-align:top}
-table.wt tr:hover td{background:var(--g-2)}
+table.wt tr:hover td{background:var(--g-1)}
 /* tableaux et listes à filets entre les lignes : aucun trait au-dessus de la première, donc aucun sous la dernière
    ligne visible (lignes repliées par « Afficher plus » : [hidden]) */
 table.wt tr:not([hidden]):not(:has(~ tr:not([hidden])))>td,ol.al li:not([hidden]):not(:has(~ li:not([hidden]))){border-bottom:0}
@@ -499,7 +500,7 @@ ol.al li{position:relative;display:grid;grid-template-columns:1fr auto;column-ga
 ol.al li::before{content:counter(al);position:absolute;left:0;top:var(--item-p,var(--s-2));width:var(--s-5);text-align:right;font:var(--fw-bold) var(--t-lead)/var(--lh-body) var(--disp);color:var(--fc);font-variant-numeric:tabular-nums}
 ol.al i{font-size:var(--t-lead);font-weight:var(--fw-medium);font-style:normal}
 /* album (.al-t) à gauche, liens d'écoute en fin de ligne ; album survolé en surbrillance */
-ol.al li:hover{background:var(--g-2)}
+ol.al li:hover{background:var(--g-1)}
 ol.al .ls{margin-left:0}
 ol.al li[hidden]{display:none}  /* albums repliés (« Afficher plus ») : la grille de li l'emporterait sur [hidden] */
 /* liens d'écoute centrés verticalement sur l'album et ses classements */
@@ -630,7 +631,7 @@ ol.al.plain li::before{content:none}
   .cols{grid-template-columns:minmax(0,1fr)}
   table.wt,table.wt tbody{display:block}
   table.wt tr:first-child{display:none}
-  table.wt tr,table.wt tr:hover{--el:var(--g-3);--el-gold:var(--gold-3)}
+  table.wt tr{--el:var(--g-3);--el-gold:var(--gold-3)}
   table.wt tr{display:block;margin-bottom:var(--s-2);padding:var(--s-3);border:var(--bw) solid var(--line);border-radius:var(--r-md);background:var(--box)}
   table.wt tr:hover td{background:none}
   table.wt td{display:block;width:auto;padding:var(--s-0) 0;border:0;white-space:normal!important}
