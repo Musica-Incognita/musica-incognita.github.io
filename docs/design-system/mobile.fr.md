@@ -16,18 +16,17 @@ masqués par défaut et affichés dans ce bloc.
 ## En-tête sur deux lignes
 ```
 ┌───────────────────────────────────────────────┐
-│ ◉ Musica                        ★   ◍   ⚙     │
+│ ◉ Musica    [ 🔍 Chercher un artiste…       ]  │
 │   Incognita                                   │
-│ ⚟ [ 🔍 Chercher un artiste…            ]  ⚄   │
+│ (  ⚟  )  (  ⚄  )  (  ★  )  (  ◍  )  (  ⚙  )   │
 └───────────────────────────────────────────────┘
 ```
-- Grille de 5 colonnes, hauteur automatique, marges `--s-3` sur les côtés, 15 px en haut et 14 px en bas (plus le filet) : 130 px en tout. La page (`body` en colonne) remplit l'écran visible
+- Rangée qui passe à la ligne (`flex-wrap`), hauteur automatique, marges `--s-3` sur les côtés, 15 px en haut et 14 px en bas (plus le filet) : 130 px en tout. La page (`body` en colonne) remplit l'écran visible
   (`--viewport-h` : `100dvh`) et le contenu prend le reste : une page courte ne défile pas.
-- Ligne 1 : logo + nom du site sur deux lignes (`--t-title-mob` ; sous 360 px, logo seul, nom gardé pour les
-  lecteurs d'écran), « Classement » (★ seule), « Carte » (icône seule), « Paramètres »
-  (roue dentée, menu aligné à droite sous le bouton). Les boutons à icône seule sont ronds (`--control-h` de côté).
-- Ligne 2 : bouton « Filtres » (avec badge du nombre de filtres actifs : pastille `--link`), recherche pleine largeur,
-  « Artiste au hasard » (icône seule).
+- Ligne 1 : logo + nom du site sur deux lignes (`--t-title-mob` ; sous 360 px, logo seul, nom gardé pour les lecteurs d'écran), puis la
+  recherche, qui prend le reste ; ses suggestions occupent toute la largeur de l'écran.
+- Ligne 2 : cinq pastilles à icône seule de même largeur, qui se partagent toute la ligne, à `--s-2` l'une de l'autre : « Filtres »
+  (avec badge du nombre de filtres actifs : pastille `--link`), « Artiste au hasard », « Classement », « Carte », « Paramètres » (menu aligné à droite sous le bouton).
 - Masqués : le bouton ☰, les libellés de « Classement », « Carte » et « Artiste au hasard », la touche `/`.
 - Champs en `--t-lead` (16 px), pour éviter le zoom automatique d'iOS ; texte d'aide en `--t-ui`.
 

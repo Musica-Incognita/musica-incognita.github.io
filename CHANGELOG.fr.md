@@ -17,6 +17,8 @@ chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres �
 - Classement : boutons de page tous de la même taille, plus longs classements cités d'abord ; sur mobile, sous-titre sur
   4 lignes.
 - Carte : plus de défilement latéral sur les très petits téléphones.
+- En-tête : sur un écran moyen, les boutons perdent tous leur texte en même temps ; étoile de « Classement des albums » de la
+  couleur des autres icônes. Sur mobile, logo et recherche sur la première ligne, cinq boutons de même largeur sur la deuxième.
 
 ## 3.1.0 (2026-12-13)
 

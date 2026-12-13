@@ -113,7 +113,7 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
 - Texte Inter 400 `--t-ui` en `--fg`, icône `--icon` à gauche, écart `--s-2`.
 - **Survol** : fond `--el-on` et bordure `--line-on`, à un niveau du bouton au repos (bordure seule sur écran tactile). Pas de mise en valeur de la page en cours (« Classement des albums », « Carte ») : `aria-current` seulement.
 - Variante **icône seule** `.btn.ic` : carré de `--control-h` (menu, thème, filtres).
-- Utilisé pour : menu (masquer les filtres), « Classement des albums » (avec l'étoile dorée), « Artiste au hasard », thème, filtres
+- Utilisé pour : menu (masquer les filtres), « Classement des albums » (étoile de la couleur du texte), « Artiste au hasard », thème, filtres
   (mobile), « Fermer » (tiroir), « Réinitialiser les filtres » (pleine largeur, dans le pied fixe de la colonne des filtres `.side-foot`, toujours actif).
 
 ### Contrôle segmenté `.lsw`

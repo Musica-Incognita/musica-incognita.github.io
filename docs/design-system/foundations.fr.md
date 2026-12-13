@@ -305,6 +305,7 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--label-w` | 40 % | 40 % | Colonne des libellés de l'infobox |
 | `--menu-h` | 280 px | 280 px | Hauteur maximale d'une liste déroulante |
 | `--sugg-h` | 60 vh | 60 vh | Hauteur maximale des suggestions de recherche |
+| `--sugg-w` | - | écran moins `--s-3` de chaque côté | Largeur des suggestions de recherche |
 | `--drawer-w` | (inutilisé) | `min(330px, 86vw)` | Largeur du tiroir des filtres |
 | `--viewport-h` | 100 vh | 100 vh | Hauteur de l'écran (colonne des filtres, mise en page) |
 | `--chev`, `--chev-gap`, `--chev-bw`, `--chev-rot` | 6 px, 5 px, 1,6 px, 45° | idem | Chevron de l'arbre des styles : taille, marge, trait, angle (fermé : `-45°`, ouvert : `45°`) |

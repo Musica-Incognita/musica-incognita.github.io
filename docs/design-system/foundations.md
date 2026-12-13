@@ -303,6 +303,7 @@ The three scales `--ctl-h-*`, `--icon-*` and `--check-*` feed the xs to xl sizes
 | `--label-w` | 40% | 40% | Label column of the infobox |
 | `--menu-h` | 280 px | 280 px | Maximum height of a drop-down list |
 | `--sugg-h` | 60 vh | 60 vh | Maximum height of search suggestions |
+| `--sugg-w` | - | screen minus `--s-3` on each side | Width of the search suggestions |
 | `--drawer-w` | (unused) | `min(330px, 86vw)` | Width of the filter drawer |
 | `--viewport-h` | 100 vh | 100 vh | Screen height (filter column, layout) |
 | `--chev`, `--chev-gap`, `--chev-bw`, `--chev-rot` | 6 px, 5 px, 1.6 px, 45° | same | Chevron of the style tree: size, margin, stroke, angle (closed: `-45°`, open: `45°`) |

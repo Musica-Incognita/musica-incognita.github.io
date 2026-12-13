@@ -112,7 +112,7 @@ and of menu options and `ol.al` rows (`--item-p`: `--s-1` / `--s-2` by default /
 - Text in Inter 400 `--t-ui` in `--fg`, icon `--icon` on the left, gap `--s-2`.
 - **Hover**: `--el-on` background and `--line-on` border, one level away from the button at rest (border only on touch screens). No highlight for the current page (“Album ranking”, “Map”): `aria-current` only.
 - **Icon-only** variant `.btn.ic`: a `--control-h` square (menu, theme, filters).
-- Used for: menu (hide the filters), “Album ranking” (with the golden star), “Random artist”, theme, filters
+- Used for: menu (hide the filters), “Album ranking” (star in the text colour), “Random artist”, theme, filters
   (mobile), “Close” (drawer), “Reset filters” (full width, in the fixed foot of the filter column `.side-foot`, always active).
 
 ### Segmented control `.lsw`

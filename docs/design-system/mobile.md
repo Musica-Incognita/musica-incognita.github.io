@@ -16,18 +16,17 @@ shown in that block.
 ## Two-line header
 ```
 ┌───────────────────────────────────────────────┐
-│ ◉ Musica                        ★   ◍   ⚙     │
+│ ◉ Musica    [ 🔍 Search for an artist…      ]  │
 │   Incognita                                   │
-│ ⚟ [ 🔍 Search for an artist…           ]  ⚄   │
+│ (  ⚟  )  (  ⚄  )  (  ★  )  (  ◍  )  (  ⚙  )   │
 └───────────────────────────────────────────────┘
 ```
-- 5-column grid, automatic height, `--s-3` side margins, 15 px at the top and 14 px at the bottom (plus the rule): 130 px in all. The page (`body` as a column) fills the visible screen
+- Wrapping row (`flex-wrap`), automatic height, `--s-3` side margins, 15 px at the top and 14 px at the bottom (plus the rule): 130 px in all. The page (`body` as a column) fills the visible screen
   (`--viewport-h`: `100dvh`) and the content takes the rest: a short page does not scroll.
-- Line 1: logo + site name on two lines (`--t-title-mob`; below 360 px, logo only, name kept for
-  screen readers), “Album ranking” (★ only), “Map” (icon only), “Settings”
-  (cogwheel, menu right-aligned under the button). Icon-only buttons are round (`--control-h` wide).
-- Line 2: “Filters” button (with a badge for the number of active filters: `--link` dot), full-width search,
-  “Random artist” (icon only).
+- Line 1: logo + site name on two lines (`--t-title-mob`; below 360 px, logo only, name kept for screen readers), then the search, which
+  takes the rest; its suggestions use the full width of the screen.
+- Line 2: five icon-only pills of the same width, sharing the whole line, `--s-2` apart: “Filters”
+  (with a badge for the number of active filters: `--link` dot), “Random artist”, “Album ranking”, “Map”, “Settings” (menu right-aligned under the button).
 - Hidden: the ☰ button, the labels of “Album ranking”, “Map” and “Random artist”, the `/` key.
 - Fields in `--t-lead` (16 px), to avoid iOS's automatic zoom; placeholder in `--t-ui`.
 

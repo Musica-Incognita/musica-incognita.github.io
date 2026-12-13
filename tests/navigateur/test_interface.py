@@ -216,6 +216,36 @@ class Interface(PageTest):
         self.assertAlmostEqual(gauche, droite, delta=1)
         self.assertEqual({round(x["x"]) for x in l if x["y"] != l[0]["y"]} & {round(l[0]["x"])}, {round(l[0]["x"])})
 
+    def test_boutons_de_l_en_tete(self):
+        # ordinateur : les trois boutons ont tous leur texte ou aucun ; mobile : logo et recherche, puis cinq pastilles de même largeur, à 8 px l'une de l'autre
+        p = self.page
+        for lang in ("en", "es", "fr"):
+            for w in (1600, 1251, 1250, 1100, 1000, 801):
+                with self.subTest(langue=lang, largeur=w):
+                    p.set_viewport_size({"width": w, "height": 800})
+                    self.open(f"/?lang={lang}")
+                    textes = self.js("['#rnd', '#rank', '#mapbtn'].map(s => [...document.querySelectorAll(s + ' span:not(.star)')].some(e => e.offsetWidth > 0))")
+                    self.assertEqual(textes, [w > 1250] * 3)
+                    self.assertEqual(self.js("[document.documentElement.scrollWidth - innerWidth, new Set([...document.querySelectorAll('header>:is(.btn,.searchwrap,.setw)')].filter(e => e.offsetWidth).map(e => Math.round(e.getBoundingClientRect().top))).size]"), [0, 1])
+            for w in (800, 390, 360, 320):
+                with self.subTest(langue=lang, largeur=w):
+                    p.set_viewport_size({"width": w, "height": 800})
+                    self.open(f"/?lang={lang}")
+                    b, r, logo, deborde = self.js("""(() => { const r = e => { const x = document.querySelector(e).getBoundingClientRect(); return [x.left, x.right, x.top, x.bottom, x.width, x.height]; };
+                      return [['#menu', '#rnd', '#rank', '#mapbtn', '#settings'].map(r), r('#q'), r('#brand'), document.documentElement.scrollWidth - innerWidth]; })()""")
+                    self.assertEqual(deborde, 0)
+                    self.assertEqual({(round(x[2]), round(x[5])) for x in b}, {(round(b[0][2]), 44)})
+                    self.assertAlmostEqual(min(x[4] for x in b), max(x[4] for x in b), delta=.1)
+                    self.assertGreaterEqual(b[0][4], 44)
+                    ecarts = [y[0] - x[1] for x, y in zip(b, b[1:])]
+                    for e in ecarts:
+                        self.assertAlmostEqual(e, 8, delta=.1)
+                    self.assertEqual([round(b[0][0]), round(b[-1][1])], [12, w - 12])
+                    self.assertGreaterEqual(b[0][2], r[3])  # sous la recherche
+                    self.assertGreaterEqual(r[0], logo[1])
+                    self.assertLess(logo[2], r[3])
+        self.assertEqual(self.js("getComputedStyle(document.querySelector('#rank .star')).color"), self.js("getComputedStyle(document.querySelector('#mapbtn')).color"))
+
     def test_choix_des_parametres_de_meme_taille(self):
         # thème, langue, écoute : mêmes largeur, hauteur et alignement dans toutes les langues ; aucun texte coupé ni chevauché ;
         # tous les boutons (donc la pastille choisie) de la même taille, avec au moins 4 px autour du texte le plus long ; menu dans l'écran

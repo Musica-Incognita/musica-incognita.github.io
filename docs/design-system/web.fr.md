@@ -33,8 +33,9 @@
 - Ordre : logo + titre (dans la colonne des filtres, alignés à gauche sur son contenu) · recherche (prend toute la place restante) · « Artiste au hasard » · « Classement des albums » ·
   « Carte » · « Paramètres » (roue dentée : thème et langue). Les boutons ont la largeur de leur texte, avec le même
   écart `--s-3` entre chacun et avec la recherche.
-- Écran moyen, pour rester sur une ligne : « Carte » et « Artiste au hasard » en icône seule de 801 à 1 250 px, et aussi
-  « Classement des albums » de 801 à 1 000 px (libellé en infobulle).
+- Écran moyen, pour rester sur une ligne : de 801 à 1 250 px, « Artiste au hasard », « Classement des albums » et « Carte »
+  deviennent ensemble des boutons ronds à icône seule (libellé en infobulle) : tous les boutons ont leur texte, ou aucun.
+- L'étoile de « Classement des albums » a la couleur des autres icônes (dorée partout ailleurs).
 - Colonne des filtres : titre « Filtres » et, à droite, bouton pour la replier (flèche vers l'extérieur) ; repliée, elle
   devient un rail de `--rail-w` qui ne garde que le bouton menu (☰). Ouverture et fermeture animées en JS (largeur,
   `--dur-side`, `--ease-side` ; aucune animation si l'utilisateur réduit les animations), état mémorisé (`mi-side`).

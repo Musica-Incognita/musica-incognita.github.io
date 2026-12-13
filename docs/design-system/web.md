@@ -33,8 +33,9 @@
 - Order: logo + title (in the filter column, left-aligned with its content) · search (takes all the remaining space) · “Random artist” · “Album ranking” ·
   “Map” · “Settings” (cogwheel: theme and language). Buttons are as wide as their text, with the same
   `--s-3` gap between each of them and the search.
-- Medium screen, to stay on one line: “Map” and “Random artist” as icons only from 801 to 1,250 px, and also
-  “Album ranking” from 801 to 1,000 px (label in a tooltip).
+- Medium screen, to stay on one line: from 801 to 1,250 px, “Random artist”, “Album ranking” and “Map” all become round
+  icon-only buttons together (label in a tooltip): either every button has its text, or none.
+- The star of “Album ranking” has the colour of the other icons (gold everywhere else).
 - Filter column: “Filters” title and, on the right, a button to fold it (arrow pointing outwards); once folded, it
   becomes a `--rail-w` rail that keeps only the menu button (☰). Opening and closing are animated in JS (width,
   `--dur-side`, `--ease-side`; no animation if the user asks for reduced motion), state remembered (`mi-side`).
