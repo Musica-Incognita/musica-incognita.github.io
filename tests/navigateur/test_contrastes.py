@@ -1,5 +1,6 @@
 """Contrastes, en clair et en sombre : échelles de couleur (gris, or, familles), règle des deux niveaux (un élément qui doit
 ressortir est deux niveaux au-dessus de son fond), texte lisible (WCAG AA : 4,5, ou 3 en grand), contour des champs (3)."""
+import os
 import unittest
 
 from commun import PageTest
@@ -9,6 +10,8 @@ DEUX_NIVEAUX = 1.18
 THEMES = ("light", "dark")
 PAGES = ("/", "/family/rock/", "/family/classical/", "/subgenre/trip-hop/", "/artist/the-beatles/", "/artist/black-sabbath/", "/artist/portishead/",
          "/ranking/", "/map/?country=BE", "/about/", "/api/", "/?country=BE&comp=f", "/introuvable/")
+if os.environ.get("MI_FAST"):  # check.py --fast
+    PAGES = ("/", "/artist/portishead/", "/ranking/")
 
 OUTILS = """
   const toile = document.createElement('canvas').getContext('2d', { willReadFrequently: true });

@@ -161,7 +161,10 @@ ne pas oublier :
   `pip install --user --break-system-packages -r tests/navigateur/requirements.txt` (Python protégé de Linux Mint),
   puis `python3 -m playwright install --only-shell chromium`. Un bug d'interaction corrigé dans `app.js` y reçoit un
   test, qui doit échouer sans le correctif.
-- Après chaque changement : `python3 scripts/check.py` (reconstruit le site ; tests unitaires et d'interface ; contrôles statiques des tokens, valeurs en
+- Deux niveaux de vérification, toujours en code 0 (règle de l'utilisateur) : **`python3 scripts/check.py --fast`** (environ 1 minute ; quelques pages, tests
+  d'interface essentiels, plus ceux liés au changement avec `--tests <nom>…`) avant chaque petit commit local itératif ; **`python3 scripts/check.py`**, complet (environ
+  4 minutes), sur le commit exact à pousser, **avant tout push vers GitHub**, et pour chaque mise en prod.
+- La vérification complète (reconstruit le site ; tests unitaires et d'interface ; contrôles statiques des tokens, valeurs en
   dur, attributs `style`, pied de page ; traductions de l'interface ; fichiers appelés par les pages ; DOM et captures comparés pixel à pixel à
   `--ref` = HEAD par défaut, au pixel près, couleurs changées citées ; erreurs JavaScript et adresses à risque ;
   `unpack()` comparé à `data/db.json` dans Chromium ; pages servies comme sur GitHub Pages). Tout

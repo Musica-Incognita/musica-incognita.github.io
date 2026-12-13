@@ -76,7 +76,7 @@ Une page ou une fonction nouvelle mérite sa capture : l'ajouter à `CAPTURES` (
 ## 5. Contrôles
 
 ```sh
-python3 scripts/check.py; echo "code $?"   # environ 5 minutes
+python3 scripts/check.py; echo "code $?"   # vérification complète, jamais --fast ; environ 4 minutes
 ```
 
 Continuer seulement si le code de sortie est **0** (l'absence de « FAIL » ne suffit pas). Relire aussi

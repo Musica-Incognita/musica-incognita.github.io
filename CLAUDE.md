@@ -160,7 +160,10 @@ where the artists come from, supporting files, procedures). Rules not to forget:
   `pip install --user --break-system-packages -r tests/navigateur/requirements.txt` (Linux Mint's protected Python),
   then `python3 -m playwright install --only-shell chromium`. An interaction bug fixed in `app.js` gets a
   test there, which must fail without the fix.
-- After every change: `python3 scripts/check.py` (rebuilds the site; unit and interface tests; static checks of tokens, hard-coded
+- Two levels of checking, always with exit code 0 (the user's rule): **`python3 scripts/check.py --fast`** (about 1 minute; a few pages, essential
+  interface tests, plus those related to the change with `--tests <name>…`) before each small, iterative local commit; **`python3 scripts/check.py`**, complete (about
+  4 minutes), on the exact commit to be pushed, **before any push to GitHub**, and for every release.
+- The complete check (rebuilds the site; unit and interface tests; static checks of tokens, hard-coded
   values, `style` attributes, footer; interface translations; files requested by the pages; DOM and screenshots compared pixel by pixel with
   `--ref` = HEAD by default, to the pixel, changed colours listed; JavaScript errors and risky addresses;
   `unpack()` compared with `data/db.json` in Chromium; pages served as on GitHub Pages). Any
