@@ -28,7 +28,7 @@ Ce dossier décrit le design system du site. Il est né d'un état des lieux (d�
   intercalaires colorés d'un bac à disques, et cette couleur est reprise sur toutes ses pages.
 - **Couleurs** : fond blanc et encre presque noire ; une couleur par famille, en oklch ; gris ardoise neutre pour les liens
   (couleur de la famille sur ses pages) ; or pour les albums classés (★). Thème clair et sombre par `light-dark()`.
-- **Typographie** : Archivo (700, 800) pour les titres, Inter pour le texte, toutes deux hébergées avec le site (`src/static/assets/fonts/`, licence SIL OFL 1.1).
+- **Typographie** : Archivo (600, 700) pour les titres, Inter pour le texte, toutes deux hébergées avec le site (`src/static/assets/fonts/`, licence SIL OFL 1.1).
 - **Mise en page** : barre du haut, colonne de filtres à gauche, contenu à droite ; chaque page s'ouvre sur un bandeau
   teinté de la couleur de sa famille. Sur mobile, les filtres passent dans un tiroir et les tableaux deviennent des fiches.
 - **Règle de fabrication** : pas de valeur en dur ni d'attribut `style` dans le code, seulement les tokens du `:root`.

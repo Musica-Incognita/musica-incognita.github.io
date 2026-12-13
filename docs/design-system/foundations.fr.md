@@ -12,7 +12,7 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 | Idée | Les intercalaires colorés d'un bac à disques : chaque famille a sa couleur, reprise sur ses pages |
 | Image | Le mur de familles en couleurs pleines à l'accueil ; pochettes numérotées teintées pour les albums |
 | Couleur | Blanc / encre presque noire ; couleur de famille (oklch, une teinte par famille) ; gris ardoise pour les liens ; or pour ★ |
-| Typographie | Archivo 800 (titres) + Inter (texte) ; Righteous pour le seul nom du site |
+| Typographie | Archivo 700 (titres) + Inter (texte) ; Righteous pour le seul nom du site |
 | Mise en page | Barre du haut + filtres à gauche ; page en bandeau teinté puis contenu ; mobile : filtres en tiroir, tableaux en fiches |
 
 ## Thèmes
@@ -109,7 +109,7 @@ classement) sont déclarées dans le `:root` de `src/style.css`. Aucun attribut 
   rap francophone), bordeaux (country & folk), olive (bass music), pétrole (Moyen-Orient), ardoise (classique moderne),
   beige (musique classique : aplat blanc cassé sous texte foncé `--ink`, texte et filets taupe). L'aplat noir s'éclaircit
   un peu en thème sombre ;
-- les liens dans la couleur d'une famille sont en semi-gras (`--fw-semibold`), quelle que soit la famille, sauf ceux du fil
+- les liens dans la couleur d'une famille sont en graisse medium (`--fw-medium`), quelle que soit la famille, sauf ceux du fil
   d'Ariane et du pied de page.
 
 **Filet arc-en-ciel** (`--rainbow`, calculé par la feuille générée et recopié dans `:root` pour l'affichage avant ce calcul et le catalogue, égalité
@@ -160,18 +160,18 @@ Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 Polices auto-hébergées dans `src/static/assets/fonts/` (servies sur `assets/fonts/`) (aucune requête vers Google), déclarées par les `@font-face` en tête de
 `src/style.css` : fichiers variables, un par alphabet (latin, latin étendu, vietnamien ; plus cyrillique et grec pour
 Inter), chacun téléchargé seulement si la page contient un caractère de sa plage. Les deux fichiers latins sont
-préchargés (`<link rel="preload">` dans `src/index.html`). Graisses disponibles : Archivo 700 à 800 ; Inter 400 à 700.
+préchargés (`<link rel="preload">` dans `src/index.html`). Graisses disponibles : Archivo 600 à 700 ; Inter 300 à 600 (les fichiers vont de 100 à 900).
 Licences : `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`, `OFL-Righteous.txt`.
 
 **Graisses**
 
 | Token | Valeur | Usages principaux |
 |---|---|---|
-| `--fw-regular` | 400 | Texte courant, croix des sélections, sous-titres de titres de section |
-| `--fw-medium` | 500 | Boutons, champ de recherche, badge de classement, en-têtes de l'infobox |
-| `--fw-semibold` | 600 | Titres de groupe, en-têtes de tableau, bouton actif, noms dans les tableaux, sélecteur de langue |
-| `--fw-bold` | 700 | Titres de section `h3`, titre de l'infobox, titre des cartes |
-| `--fw-black` | 800 | Titre du site, titres de page, cartes de famille, chiffres et positions |
+| `--fw-light` | 300 | Fil d'ariane, et textes de 16 px ou plus seulement : introductions (`p.lead`, accueil), années des albums sur la fiche artiste |
+| `--fw-regular` | 400 | Texte courant (`body`), tous les petits textes, nom du site (Righteous, une seule graisse), boutons, champ de recherche, badge de classement, en-têtes de l'infobox |
+| `--fw-medium` | 500 | Titres de groupe, en-têtes de tableau, bouton actif, noms dans les tableaux, sélecteur de langue |
+| `--fw-semibold` | 600 | Titres de section `h3`, titre de l'infobox, titre des cartes |
+| `--fw-bold` | 700 | Titres de page, cartes de famille, chiffres et positions |
 
 **Échelle des tailles**
 
@@ -207,11 +207,11 @@ Licences : `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`, `OFL-Righ
 
 | Élément | Style |
 |---|---|
-| `h2` (titre de page) | Archivo 800, `--t-2xl`, `--lh-tight`, `--tr-display` |
-| `h3` (section) | Archivo 700, `--t-lg`, `--lh-snug`, `--tr-title`, marge haute `--s-7` ; un `<small>` éventuel en Inter 400 `--t-ui` `--mut` |
+| `h2` (titre de page) | Archivo 700, `--t-2xl`, `--lh-tight`, `--tr-display` |
+| `h3` (section) | Archivo 600, `--t-lg`, `--lh-snug`, `--tr-title`, marge haute `--s-7` ; un `<small>` éventuel en Inter 400 `--t-ui` `--mut` |
 | Titre du site | Righteous 400 (`--brand-font`), `--t-brand` (30 px), interligne 1, sur deux lignes, vinyle `--logo-size` (56 px), aligné à gauche sur le contenu de la colonne des filtres (marge `--s-6`) ; en-tête de 80 px |
 | `p.lead` (chapeau) | `--t-lead`, `--text-w` (72 caractères) de large au plus |
-| Titre de groupe | Inter 600 `--t-sm` : libellés des filtres (`--fg`), en-têtes de tableau et sous-titres d'infobox (`--mut`) |
+| Titre de groupe | Inter 500 `--t-sm` : libellés des filtres (`--fg`), en-têtes de tableau et sous-titres d'infobox (`--mut`) |
 | `.sub-t`, `.hat` (sous-titre, introduction de liste) | `--t-ui`, `--mut` |
 | `.crumb` (fil d'Ariane) | `--t-sm`, `--mut`, liens de même couleur |
 | `.meta`, `.empty` | `--mut` |

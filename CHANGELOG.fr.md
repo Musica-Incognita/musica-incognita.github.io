@@ -20,8 +20,11 @@ chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres �
 **Arrondis**
 - Boutons, champs et pastilles un peu moins arrondis.
 
+**Graisse du texte**
+- Boutons, liens et titres un cran plus fins (400, 500, 600 et 700) ; introductions et fil d'ariane à 300. Le texte courant reste à 400.
+
 **Liens**
-- Liens dans la couleur d'une famille en semi-gras pour toutes les familles (seul le metal avait des liens en gras).
+- Liens dans la couleur d'une famille en graisse medium pour toutes les familles (seul le metal avait des liens en gras).
 
 **Mobile**
 - Fiche artiste : titres « Albums incontournables » et « Artistes proches » centrés.

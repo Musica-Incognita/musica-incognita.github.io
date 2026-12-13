@@ -155,7 +155,7 @@ class Navigation(PageTest):
         self.page.click("#simList + .all")
         liens = self.js("""[...document.querySelectorAll('#simList li')].map(li => { const a = li.querySelector('a'), f = S[a.dataset.from.split('/').pop()].family,
           d = document.body.appendChild(document.createElement('i')); d.dataset.fam = f; d.style.color = 'var(--fc)'; const s = getComputedStyle(a), c = getComputedStyle(d).color; d.remove();
-          return [f, li.dataset.fam, s.color === c, s.fontWeight >= 600]; })""")
+          return [f, li.dataset.fam, s.color === c, s.fontWeight >= 500]; })""")
         self.assertGreater(len({f for f, *_ in liens}), 1)
         for fam, pose, couleur, gras in liens:
             self.assertEqual((pose, couleur, gras), (fam, True, True))

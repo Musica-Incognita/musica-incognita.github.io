@@ -12,7 +12,7 @@ All the values below are CSS variables from the `:root` block of `src/style.css`
 | Idea | The coloured dividers of a record bin: every family has its colour, carried over to its pages |
 | Image | The wall of families in solid colours on the home page; numbered, tinted sleeves for albums |
 | Colour | White / near-black ink; family colour (oklch, one hue per family); slate grey for links; gold for ★ |
-| Typography | Archivo 800 (headings) + Inter (text); Righteous for the site name only |
+| Typography | Archivo 700 (headings) + Inter (text); Righteous for the site name only |
 | Layout | Top bar + filters on the left; pages open with a tinted band, then the content; mobile: filters in a drawer, tables as cards |
 
 ## Themes
@@ -108,7 +108,7 @@ attribute is used.
   rap), burgundy (country & folk), olive (bass music), petrol (Middle East), slate (modern classical), beige (classical
   music: off-white fill under dark `--ink` text, taupe text and rules). The black fill gets slightly lighter in the dark
   theme;
-- links in a family's colour are semibold (`--fw-semibold`), whatever the family, except those in the breadcrumb and the footer.
+- links in a family's colour are in medium weight (`--fw-medium`), whatever the family, except those in the breadcrumb and the footer.
 
 **Rainbow rule** (`--rainbow`, computed by the generated style sheet and copied into `:root` for display before that computation and for the catalogue;
 an interface test checks that they are equal): horizontal gradient of the families' vivid colours (lightness 0.66), sorted
@@ -158,18 +158,18 @@ Values read in the rendered page (light theme for the fill):
 Fonts are self-hosted in `src/static/assets/fonts/` (served from `assets/fonts/`) (no request to Google), declared by the `@font-face` rules at the top of
 `src/style.css`: variable files, one per alphabet (Latin, extended Latin, Vietnamese; plus Cyrillic and Greek for
 Inter), each downloaded only if the page contains a character in its range. The two Latin files are preloaded
-(`<link rel="preload">` in `src/index.html`). Available weights: Archivo 700 to 800; Inter 400 to 700.
+(`<link rel="preload">` in `src/index.html`). Available weights: Archivo 600 to 700; Inter 300 to 600 (the files go from 100 to 900).
 Licenses: `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`, `OFL-Righteous.txt`.
 
 **Weights**
 
 | Token | Value | Main uses |
 |---|---|---|
-| `--fw-regular` | 400 | Running text, cross of selections, subtitles of section headings |
-| `--fw-medium` | 500 | Buttons, search field, ranking badge, infobox headers |
-| `--fw-semibold` | 600 | Group headings, table headers, active button, names in tables, language selector |
-| `--fw-bold` | 700 | `h3` section headings, infobox title, card titles |
-| `--fw-black` | 800 | Site title, page titles, family cards, figures and positions |
+| `--fw-light` | 300 | Breadcrumb, and text of 16 px or more only: introductions (`p.lead`, home page), album years on the artist page |
+| `--fw-regular` | 400 | Running text (`body`), all small text, site name (Righteous, a single weight), buttons, search field, ranking badge, infobox headers |
+| `--fw-medium` | 500 | Group headings, table headers, active button, names in tables, language selector |
+| `--fw-semibold` | 600 | `h3` section headings, infobox title, card titles |
+| `--fw-bold` | 700 | Page titles, family cards, figures and positions |
 
 **Size scale**
 
@@ -205,11 +205,11 @@ Licenses: `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`, `OFL-Right
 
 | Element | Style |
 |---|---|
-| `h2` (page title) | Archivo 800, `--t-2xl`, `--lh-tight`, `--tr-display` |
-| `h3` (section) | Archivo 700, `--t-lg`, `--lh-snug`, `--tr-title`, top margin `--s-7`; an optional `<small>` in Inter 400 `--t-ui` `--mut` |
+| `h2` (page title) | Archivo 700, `--t-2xl`, `--lh-tight`, `--tr-display` |
+| `h3` (section) | Archivo 600, `--t-lg`, `--lh-snug`, `--tr-title`, top margin `--s-7`; an optional `<small>` in Inter 400 `--t-ui` `--mut` |
 | Site title | Righteous 400 (`--brand-font`), `--t-brand` (30 px), line height 1, on two lines, vinyl at `--logo-size` (56 px), left-aligned with the content of the filter column (`--s-6` margin); 80 px header |
 | `p.lead` (lead) | `--t-lead`, `--text-w` (72 characters) wide at most |
-| Group heading | Inter 600 `--t-sm`: filter labels (`--fg`), table headers and infobox subheadings (`--mut`) |
+| Group heading | Inter 500 `--t-sm`: filter labels (`--fg`), table headers and infobox subheadings (`--mut`) |
 | `.sub-t`, `.hat` (subtitle, introduction of a list) | `--t-ui`, `--mut` |
 | `.crumb` (breadcrumb) | `--t-sm`, `--mut`, links in the same colour |
 | `.meta`, `.empty` | `--mut` |

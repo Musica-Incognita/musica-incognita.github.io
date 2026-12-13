@@ -9,7 +9,7 @@ keeps a record of each finding and of what was done.
 | # | Finding | Status | What was done |
 |---|---|---|---|
 | 1 | Logo hard to see in the dark theme (black record on a near-black background) | Fixed | Charcoal record and a more marked edge; first a dark variant, then a single logo for both themes (the user's choice) |
-| 2 | Group headings in two sizes (filters in `--t-sm`, table headers and infobox subheadings in `--t-xs`) | Fixed | All in Inter 600 `--t-sm`; only the colour changes (`--fg` in the filters, `--mut` elsewhere) |
+| 2 | Group headings in two sizes (filters in `--t-sm`, table headers and infobox subheadings in `--t-xs`) | Fixed | All in Inter 500 `--t-sm`; only the colour changes (`--fg` in the filters, `--mut` elsewhere) |
 | 3 | Light (ink text) and dark (white text) family fills mixed on the home page wall | Kept, intended | Each fill is the most vivid colour that keeps a contrast of 5:1 (white text) or 7:1 (ink text). Forcing everything dark would dull pop, punk, electronic and the green families, whose colours were chosen one by one. The rule is documented in [foundations.md](foundations.md#family-colours) |
 | 4 | Unused tokens `--h` and `--s-10` | Fixed | Removed |
 | 5 | Variables set by JavaScript missing from `:root` | Fixed | `--fcl`, `--fcd`, `--fsl`, `--fsd`, `--on-fs` (default hue 45°) and `--rainbow` are declared in `:root`, with a comment |

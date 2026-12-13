@@ -110,14 +110,14 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
 
 ### Bouton standard `.btn`
 - Forme : hauteur `--control-h`, marge intérieure `0 --s-4`, rayon `--r-pill` ; en clair : blanc, contour `--btn-line` ; en sombre : fond `--el`, sans contour ; contour `--fg` au survol.
-- Texte Inter 500 `--t-ui` en `--fg`, icône `--icon` à gauche, écart `--s-2`.
-- **Survol** : bordure `--fg`. **Actif** (`.on`, ex. « Classement des albums » sur sa page) : bordure `--fg`, texte 600.
+- Texte Inter 400 `--t-ui` en `--fg`, icône `--icon` à gauche, écart `--s-2`.
+- **Survol** : bordure `--fg`. **Actif** (`.on`, ex. « Classement des albums » sur sa page) : bordure `--fg`, texte 500.
 - Variante **icône seule** `.btn.ic` : carré de `--control-h` (menu, thème, filtres).
 - Utilisé pour : menu (masquer les filtres), « Classement des albums » (avec l'étoile dorée), « Artiste au hasard », thème, filtres
   (mobile), « Fermer » (tiroir), « Réinitialiser les filtres » (pleine largeur, dans le pied fixe de la colonne des filtres `.side-foot`, toujours actif).
 
 ### Contrôle segmenté `.lsw`
-- Même fond et même contour que les boutons, hauteur `--control-h` (`.sz-sm` dans le menu « Paramètres »), Inter 600 `--t-sm`,
+- Même fond et même contour que les boutons, hauteur `--control-h` (`.sz-sm` dans le menu « Paramètres »), Inter 500 `--t-sm`,
   approche 0,04 em. Thème (`#themesw` : « Auto », « Clair », « Sombre ») ; langue (`#langsw` : un bouton par langue,
   code en capitales « EN », « FR », nom de la langue au survol, généré par `app.js` depuis la liste des langues ;
   au-delà de cinq ou six langues, à remplacer par une liste dans le menu).
@@ -127,22 +127,22 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
 - Bouton rond à icône seule `#settings` (roue dentée, `.btn.ic`), dernier de l'en-tête ; bordure `--fg` quand le menu est
   ouvert (`aria-expanded`).
 - Menu flottant `.setmenu` sous le bouton, aligné à droite, largeur fixe `--set-w` dans toutes les langues (libellés
-  sur une ligne), marges `--s-3` : titre « Paramètres » `.settitle` (Archivo 700
+  sur une ligne), marges `--s-3` : titre « Paramètres » `.settitle` (Archivo 600
   `--t-md`, centré sur toute la largeur, filet `--line` dessous), puis grille de deux colonnes, une ligne
-  `.setrow` par réglage (libellé Inter 600 `--t-sm` en `--mut`, contrôle segmenté `.lsw.sz-sm` aligné à droite).
+  `.setrow` par réglage (libellé Inter 500 `--t-sm` en `--mut`, contrôle segmenté `.lsw.sz-sm` aligné à droite).
   Réglages : thème, langue, service d'écoute (liste `select.field.sz-sm` : « Au choix » ou un service). Pied `.setfoot` sous un filet `--line` : lien « À propos » et numéro
   de version (`--mut`), `--t-sm`.
 - Reste ouvert après un choix (fermé en suivant « À propos ») ; fermé par Échap (focus rendu au bouton), un clic ou le focus ailleurs. Au clavier,
   l'ouverture met le focus sur le premier réglage actif.
 
 ### Lien-bouton `.all`
-- Texte seul, Inter 600 `--t-sm`, couleur `--link`, souligné au survol.
+- Texte seul, Inter 500 `--t-sm`, couleur `--link`, souligné au survol.
 - « Afficher tout » / « Réduire » sous un bloc coupé à deux lignes (`.clip`).
 
 ## Champs
 
 ### Recherche principale `#q` (dans `.searchwrap`)
-- Pilule de `--control-h-head`, même hauteur que les boutons voisins, toute la place libre de l'en-tête (`.search` ailleurs : jusqu'à `--search-w`, 720 px), bordure `--line-strong`, fond `--input`, Inter 500 `--t-lead`.
+- Pilule de `--control-h-head`, même hauteur que les boutons voisins, toute la place libre de l'en-tête (`.search` ailleurs : jusqu'à `--search-w`, 720 px), bordure `--line-strong`, fond `--input`, Inter 400 `--t-lead`.
 - Loupe à gauche (`--icon`, `--mut`) ; indication de raccourci `/` à droite (petite touche bordée, `--t-xs`), masquée
   au focus.
 - **Focus** : bordure multicolore (dégradé `--rainbow` de l'accueil) et halo gris `--ring`.
@@ -177,7 +177,7 @@ Deux tailles, toutes en pilule :
 
 Variantes :
 - **Étiquette** `.tag` : précision sur un album (« compilation », « BO »).
-- **Badge de classement** `.tag.c` : sans bordure, fond `--el-gold`, texte `--gold-ink` 500, ex. « Rolling Stone 500 #5 » ;
+- **Badge de classement** `.tag.c` : sans bordure, fond `--el-gold`, texte `--gold-ink` 400, ex. « Rolling Stone 500 #5 » ;
   nom complet du classement au survol.
 - **Liens d'écoute** `.ls` : sans service choisi, un bouton `.lsm` « ▶ Écouter » qui ouvre le menu des services ;
   service choisi (mémorisé, `mi-listen`) : lien `.lsgo` « ▶ Tidal » (recherche artiste + album), seul : on change de
@@ -196,7 +196,7 @@ Variantes :
   au-delà masquées (`li[hidden]`), bouton `.all` « Afficher plus (n) » / « Réduire », recalculé quand la largeur change.
 
 ## Colonne des filtres (`aside`)
-- Titres de groupe (« Pays », « Composition », « Décennie de l'album », « Styles ») : Inter 600 `--t-sm`, `--fg`
+- Titres de groupe (« Pays », « Composition », « Décennie de l'album », « Styles ») : Inter 500 `--t-sm`, `--fg`
   (même taille que les en-têtes de tableau et les sous-titres d'infobox).
 - « Composition » et « Styles » sont repliables (`details.fold`), repliés par défaut pour garder « Réinitialiser » à
   portée : chevron à droite du titre, nombre de choix actifs dans une pastille (`.fold-n`) visible même replié.
@@ -226,7 +226,7 @@ Variantes :
 ### Bandeau d'accueil `.hero`
 - Pleine largeur, centré, fond `--box`, filet bas `--bw-accent` en arc-en-ciel (`--rainbow`).
 - Titre `--t-3xl`, texte d'introduction `--t-lead` `--mut`, note en `--t-body` avec un début en gras.
-- Chiffres clés `.figs` : grille de 4 colonnes (styles, artistes, albums, pays), nombre en Archivo 800 `--t-xl`,
+- Chiffres clés `.figs` : grille de 4 colonnes (styles, artistes, albums, pays), nombre en Archivo 700 `--t-xl`,
   libellé `--t-sm` `--mut`.
 
 ### Bandeau « Filtres actifs » `.filt`
@@ -240,7 +240,7 @@ Variantes :
 ## Cartes de famille `.portal` (accueil)
 - Couleur donnée par l'attribut `data-fam="<famille>"` (règles générées, voir [foundations.fr.md](foundations.fr.md#couleurs-de-famille)).
 - Rayon `--r-md`, coins coupés ; fond `--f-2` (deux niveaux au-dessus de la page).
-- **Titre** `h4` : bande pleine `--fs`, Archivo 800 `--t-lg` / `--lh-card`, texte `--on-fs` ; nombre de styles à droite (Inter 500 `--t-sm`).
+- **Titre** `h4` : bande pleine `--fs`, Archivo 700 `--t-lg` / `--lh-card`, texte `--on-fs` ; nombre de styles à droite (Inter 400 `--t-sm`).
 - **Corps** : sous-genres en liste en ligne sans pastille (`--t-sm`, `--fg`, couleur de la famille au survol), chacun
   suivi de son nombre d'artistes en `<small>`.
 - Coupé à deux lignes (`.clip`) avec « Afficher tout » ; la carte s'agrandit sans changer de colonne.
@@ -253,28 +253,28 @@ Variantes :
 
 ### Tableau d'artistes ou de sous-genres `table.wt`
 - Pleine largeur, `--t-ui`, enveloppé dans `.tbl` (défilement horizontal si besoin).
-- En-têtes : Inter 600 `--t-sm` `--mut`, filet bas `--line`.
+- En-têtes : Inter 500 `--t-sm` `--mut`, filet bas `--line`.
 - Cellules : marge `--s-3`, filet bas `--line`, alignées en haut ; tableaux d'artistes et de sous-genres `.tall` :
   hauteur minimale de `--wt-lines` (2) lignes de texte, contenu centré verticalement (pas sur mobile) ; **survol de ligne** : fond `--g-2`, ses boutons en `--g-4`.
 - Règle commune aux tableaux `table.wt` et aux listes `ol.al` : aucun filet au-dessus de la première ligne, donc aucun
   sous la dernière ligne **visible** (lignes repliées par « Afficher plus » : `[hidden]`) ; sélecteur
   `:not([hidden]):not(:has(~ …:not([hidden])))`.
-- Colonnes spéciales : numéro `.n` (étroit, `--mut`, aligné à droite, chiffres tabulaires) ; nom `.t` (600).
+- Colonnes spéciales : numéro `.n` (étroit, `--mut`, aligné à droite, chiffres tabulaires) ; nom `.t` (500).
 - Colonnes du tableau d'artistes : # (seulement dans les résultats filtrés ; absent des « Artistes clés » d'une famille), Artiste (avec icône de composition), Origine (drapeau + pays), Album pour
   commencer (titre en italique gras, année, ★), Aussi dans / Sous-genre, puis liens d'écoute dans une colonne sans
   titre en fin de ligne (`td.lk`, alignée à droite ; sous la fiche sur mobile).
 
 ### Classement `table.rk` (en plus de `.wt`)
-- Rang `.r` en Archivo 800 `--t-md`, colonne centrée (titre compris) ; « ex æquo » `.eq` en dessous, `--t-xs` `--mut`.
+- Rang `.r` en Archivo 700 `--t-md`, colonne centrée (titre compris) ; « ex æquo » `.eq` en dessous, `--t-xs` `--mut`.
 - Positions dans les classements `.p` en `--t-xs` `--mut`, séparées par « · ».
 - Cellules centrées verticalement.
 
 ## Infobox `.infobox`
 - Encadré flottant à droite, `--infobox-w`, bordure `--line`, rayon `--r-md`, fond `--box`, `--t-sm`.
-- Légende : bande pleine `--fs`, texte `--on-fs`, Archivo 700 `--t-md` (nom du sous-genre ; « Informations générales » sur
+- Légende : bande pleine `--fs`, texte `--on-fs`, Archivo 600 `--t-md` (nom du sous-genre ; « Informations générales » sur
   la fiche artiste, dont le nom est déjà le titre de la page).
-- Lignes : libellé (`--label-w`, 40 %, `--mut`, 500) et valeur, séparées par des filets `--line`.
-- Sous-titres de section `.hd` (« Sous-genres voisins ») : `--t-sm` 600 `--mut`, dans la même case (`td[colspan]`) que leur contenu.
+- Lignes : libellé (`--label-w`, 40 %, `--mut`, 400) et valeur, séparées par des filets `--line`.
+- Sous-titres de section `.hd` (« Sous-genres voisins ») : `--t-sm` 500 `--mut`, dans la même case (`td[colspan]`) que leur contenu.
 - Contenu (fiche artiste) : article Wikipédia (en premier, s'il existe), origine (drapeau), type, composition (icône),
   date, genres, famille.
 - Fiches artiste et sous-genre (`.pg`) : l'infobox « Informations générales » est dans un bloc `.pg-box` à fond
@@ -303,12 +303,12 @@ Variantes :
 
 ## Listes d'albums numérotées `ol.al`
 - Une ligne par album, filet bas `--line`, retrait gauche `--s-7`.
-- Numéro en Archivo 800 `--t-lead`, couleur de la famille `--fc`, aligné à droite sur `--s-5`.
+- Numéro en Archivo 700 `--t-lead`, couleur de la famille `--fc`, aligné à droite sur `--s-5`.
 - Ligne en grille : album (`.al-t` : titre, année, artiste…) à gauche, liens d'écoute en fin de ligne, centrés
   verticalement sur l'album et sa ligne de classements, comme le numéro (zones `grid-template-areas`, `align-self:center` ; sur mobile, sur la ligne de l'album, classements
   sur toute la largeur) ; fond
   `--g-2` au survol, ses boutons en `--g-4`.
-- Titre en `--t-lead` 600 (italique annulé), année, ★, liens d'écoute ; sur la fiche artiste, badges de classement
+- Titre en `--t-lead` 500 (italique annulé), année, ★, liens d'écoute ; sur la fiche artiste, badges de classement
   sur une deuxième ligne `.al-c` (flex, écart `--s-1`), masquée au départ : l'étoile est un bouton `button.star`
   (`aria-expanded`, `aria-controls`) qui l'affiche ou la masque ; étoile pleine au survol et quand la ligne est visible.
 - Variante `.plain` (discographie de base d'un sous-genre) : sans numéros (retrait `--s-2`) ;

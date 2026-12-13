@@ -211,6 +211,21 @@ class Interface(PageTest):
         self.assertAlmostEqual(gauche, droite, delta=1)
         self.assertEqual({round(x["x"]) for x in l if x["y"] != l[0]["y"]} & {round(l[0]["x"])}, {round(l[0]["x"])})
 
+    def test_graisses(self):
+        # petits textes à 400 ou plus, sauf le fil d'ariane ; <b> à 600, nom du site à 400
+        self.open("/?lang=fr")
+        poids = lambda s: self.js(f"getComputedStyle(document.querySelector('{s}')).fontWeight")
+        self.assertEqual([poids("body"), poids(".brand-t"), poids("h2")], ["400", "400", "700"])
+        self.page.fill("#q", "rock")
+        self.page.wait_for_selector("#sugg b")
+        self.assertEqual(poids("#sugg b"), "600")
+        for u in ("/", "/artist/the-beatles/", "/subgenre/trip-hop/?country=GB", "/ranking/", "/map/?country=BE"):
+            self.open(u)
+            fins = self.js("""[...document.querySelectorAll('body *')].filter(e => [...e.childNodes].some(n => n.nodeType === 3 && n.data.trim())
+                && getComputedStyle(e).fontWeight < 400 && parseFloat(getComputedStyle(e).fontSize) < 16 && !e.closest('.crumb, script, style')).map(e => e.outerHTML.slice(0, 80)).slice(0, 5)""")
+            self.assertEqual(fins, [], u)
+        self.assertEqual(poids(".crumb"), "300")
+
     def test_en_tete_une_seule_hauteur(self):
         # recherche et boutons de l'en-tête : même hauteur, sur ordinateur et mobile
         for largeur in (1400, 390):
@@ -339,15 +354,15 @@ class Interface(PageTest):
                 p.wait_for_function("document.getElementById('dyn').textContent !== ''")
                 self.assertLessEqual(self.js("() => document.documentElement.scrollHeight - innerHeight"), 0, (a, h))
 
-    def test_liens_des_familles_en_semi_gras(self):
-        # liens dans la couleur d'une famille en semi-gras, pastilles et informations générales comprises ; pas le fil d'Ariane
+    def test_liens_des_familles_en_medium(self):
+        # liens dans la couleur d'une famille en graisse medium, pastilles et informations générales comprises ; pas le fil d'Ariane
         # ni le pied de page
         poids = """() => [...document.querySelectorAll('#main a:not(.btn)')].filter(a => !a.closest('.crumb, .foot'))
           .map(a => getComputedStyle(a).fontWeight)"""
         for u in ("/artist/black-sabbath/", "/subgenre/doom-metal/", "/family/metal/", "/artist/the-beatles/", "/subgenre/trip-hop/", "/family/jazz/"):
             self.open(u + "?lang=fr")
-            self.assertEqual(set(self.js(poids)), {"600"}, u)
-        self.assertNotIn("600", self.js("[...document.querySelectorAll('#main :is(.crumb, .foot) a')].map(a => getComputedStyle(a).fontWeight)"))
+            self.assertEqual(set(self.js(poids)), {"500"}, u)
+        self.assertNotIn("500", self.js("[...document.querySelectorAll('#main :is(.crumb, .foot) a')].map(a => getComputedStyle(a).fontWeight)"))
 
     def test_titre_sans_cadre_apres_une_recherche(self):
         # Entrée dans la recherche : le titre de la fiche reçoit le focus (lecteurs d'écran), sans cadre autour
