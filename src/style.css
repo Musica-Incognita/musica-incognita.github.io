@@ -83,7 +83,7 @@
   --ctl-h-xs:28px;--ctl-h-sm:32px;--ctl-h-md:40px;--ctl-h-lg:48px;--ctl-h-xl:56px;
   --icon-xs:14px;--icon-sm:16px;--icon-md:20px;--icon-lg:24px;--icon-xl:28px;
   --check-xs:12px;--check-sm:14px;--check-md:16px;--check-lg:20px;--check-xl:24px;
-  --control-h:var(--ctl-h-md);--control-h-lg:var(--ctl-h-lg);--icon:var(--icon-md);--logo-size:56px;--t-brand:30px;--check:var(--check-md);
+  --control-h:var(--ctl-h-md);--control-h-lg:var(--ctl-h-lg);--control-h-head:44px;--icon:var(--icon-md);--logo-size:56px;--t-brand:30px;--check:var(--check-md);
   --header-h:85px;--foot-p:calc(var(--s-4) - var(--bw));--side-w:260px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--info-col-w:380px;--v-lines:1;
   /* infobox de la fiche artiste (ordinateur) : part de hauteur d'une ligne de texte réservée : bloc (écran moins
      en-tête, bandeau, pied) moins la légende, en 10 parts (2 lignes à 1 ligne, 4 à 2 lignes ; la hauteur d'une case
@@ -187,6 +187,7 @@ button.star:hover svg,button.star[aria-expanded=true] svg{fill:currentColor}
 header{position:sticky;top:0;z-index:var(--z-header);display:flex;gap:var(--s-3);align-items:center;height:var(--header-h);padding:0 var(--s-6);background:var(--bg);border-bottom:var(--bw) solid var(--line)}
 /* logo et nom centrés sur la colonne des filtres (même largeur, marge de l'en-tête annulée) : la recherche commence
    juste après son bord */
+header{--c-h:var(--control-h-head)}  /* recherche et boutons de l'en-tête : même hauteur */
 header h1{flex:none;display:flex;width:var(--side-w);margin:0 calc(-1 * var(--s-3)) 0 calc(-1 * var(--s-6));padding:0 var(--s-6);font:var(--fw-regular) var(--t-brand)/var(--lh-none) var(--brand-font);letter-spacing:normal;white-space:nowrap}
 header h1 a{color:var(--fg)}
 header h1 a:hover{text-decoration:none}

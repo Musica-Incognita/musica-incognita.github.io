@@ -263,6 +263,7 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--icon-xs` … `--icon-xl` | 14 / 16 / 20 / 24 / 28 px | idem | Échelle des icônes |
 | `--check-xs` … `--check-xl` | 12 / 14 / 16 / 20 / 24 px | idem | Échelle des cases à cocher |
 | `--control-h` | 40 px (`--ctl-h-md`) | 44 px | Hauteur par défaut des boutons et champs ordinaires |
+| `--control-h-head` | 44 px | 44 px | Recherche et boutons de l'en-tête : même hauteur |
 | `--control-h-lg` | 48 px (`--ctl-h-lg`) | 48 px | Champ de recherche principal |
 | `--icon` | 20 px (`--icon-md`) | 20 px | Icônes des boutons et de la loupe |
 | `--logo-size` | 56 px | 36 px | Logo devant le titre |

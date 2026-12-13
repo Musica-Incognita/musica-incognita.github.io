@@ -141,7 +141,7 @@ and of menu options and `ol.al` rows (`--item-p`: `--s-1` / `--s-2` by default /
 ## Fields
 
 ### Main search `#q` (inside `.searchwrap`)
-- `--control-h-lg` pill, all the free space in the header (`.search` elsewhere: up to `--search-w`, 720 px), `--line-strong` border, `--input` background, Inter 500 `--t-lead`.
+- `--control-h-head` pill, same height as the buttons next to it, all the free space in the header (`.search` elsewhere: up to `--search-w`, 720 px), `--line-strong` border, `--input` background, Inter 500 `--t-lead`.
 - Magnifying glass on the left (`--icon`, `--mut`); `/` shortcut hint on the right (small bordered key, `--t-xs`), hidden
   on focus.
 - **Focus**: multicoloured border (the home page's `--rainbow` gradient) and grey `--ring` halo.

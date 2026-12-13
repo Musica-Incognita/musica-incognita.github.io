@@ -211,6 +211,15 @@ class Interface(PageTest):
         self.assertAlmostEqual(gauche, droite, delta=1)
         self.assertEqual({round(x["x"]) for x in l if x["y"] != l[0]["y"]} & {round(l[0]["x"])}, {round(l[0]["x"])})
 
+    def test_en_tete_une_seule_hauteur(self):
+        # recherche et boutons de l'en-tête : même hauteur, sur ordinateur et mobile
+        for largeur in (1400, 390):
+            self.page.set_viewport_size({"width": largeur, "height": 900})
+            self.open("/?lang=fr")
+            h = self.js("[...document.querySelectorAll('header #q, header .btn')].filter(e => e.offsetWidth && !e.closest('.setmenu')).map(e => e.offsetHeight)")
+            self.assertGreater(len(h), 4)
+            self.assertEqual(set(h), {44}, largeur)
+
     def test_ligne_courante_des_menus_visible(self):
         # clair et sombre : la ligne courante se détache du fond du menu, et son texte gris reste lisible (4,5)
         p = self.page

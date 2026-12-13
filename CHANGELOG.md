@@ -14,6 +14,9 @@ number counts the commits published since that tag (see the site's “Settings�
 **Data**
 - Charlotte de Witte: her first album, “Charlotte de Witte” (2025), instead of an EP.
 
+**Header**
+- Search field and buttons of the same height.
+
 **Rounded corners**
 - Buttons, fields and pills slightly less rounded.
 

@@ -261,7 +261,8 @@ The three scales `--ctl-h-*`, `--icon-*` and `--check-*` feed the xs to xl sizes
 | `--icon-xs` … `--icon-xl` | 14 / 16 / 20 / 24 / 28 px | same | Icon scale |
 | `--check-xs` … `--check-xl` | 12 / 14 / 16 / 20 / 24 px | same | Checkbox scale |
 | `--control-h` | 40 px (`--ctl-h-md`) | 44 px | Default height of ordinary buttons and fields |
-| `--control-h-lg` | 48 px (`--ctl-h-lg`) | 48 px | Main search field |
+| `--control-h-lg` | 48 px (`--ctl-h-lg`) | 48 px | Search field outside the header |
+| `--control-h-head` | 44 px | 44 px | Search field and buttons of the header: same height |
 | `--icon` | 20 px (`--icon-md`) | 20 px | Icons of buttons and of the magnifying glass |
 | `--logo-size` | 56 px | 36 px | Logo in front of the title |
 | `--check` | 16 px (`--check-md`) | 20 px (`--check-lg`) | Checkboxes |
