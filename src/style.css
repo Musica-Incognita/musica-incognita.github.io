@@ -294,6 +294,10 @@ button.pill{font-family:inherit;cursor:pointer}
 ul.inl{display:flex;flex-wrap:wrap;gap:var(--s-2);margin:var(--s-1) 0 var(--s-3);padding:0;list-style:none}
 ul.inl li{max-width:100%;overflow:hidden;background:var(--box);color:var(--fg);text-overflow:ellipsis}  /* plus long que l'écran : coupé par « … », jamais de défilement latéral */
 ul.inl small{color:var(--mut)}
+ul.inl .comp-u{display:none}  /* pastille : pas d'icône si la composition n'est pas vérifiée */
+#simList{--p-px:var(--s-4)}  /* deux lignes : le texte ne touche pas l'arrondi */
+#simList,#simList+.all{margin-inline:var(--crumb-shift)}  /* alignée sur le titre, même marge à droite */
+#simList small{display:block;overflow:hidden;text-overflow:ellipsis}  /* genre sur une deuxième ligne */
 .pg-main :is(ul.inl,ol.al):has(+ .all){margin-bottom:0}  /* « Afficher plus » près de la liste qu'il déplie */
 ul.inl li[hidden]{display:none}  /* repliée (« Afficher plus ») : display des pastilles l'emporterait sur [hidden] */
 .ms .sel>span{padding-right:var(--s-1);border-color:var(--fg);background:var(--fg);color:var(--bg)}
@@ -641,6 +645,7 @@ ol.al.plain li::before{content:none}
      reste plus près des albums que du titre suivant) ; les artistes proches prennent le reste et ne grandissent que
      vers le bas : « Artistes proches » est au milieu de la zone et ne bouge pas quand on déplie ses artistes */
   .art-s:first-child{flex:none;min-height:50%;padding-bottom:var(--s-6)}
+  #simList{margin-right:calc(-1 * var(--s-6) - var(--crumb-shift))}  /* marge droite de la zone (--s-6) ramenée à celle de gauche */
   .art-s+.art-s{flex:1 0 auto}
   /* écran bas : marges réduites de la hauteur du sous-titre, pour ne pas faire défiler la zone */
   @media (max-height:700px){

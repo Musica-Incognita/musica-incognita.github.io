@@ -150,6 +150,7 @@ class Interface(PageTest):
     def test_jamais_afficher_plus_pour_un_seul_artiste(self):
         # 3 lignes et un seul artiste caché : repliée sur 2 lignes, le reste derrière « Afficher plus »
         p = self.page
+        p.set_viewport_size({"width": 1150, "height": 900})  # 2 colonnes, 7 artistes : le dernier serait seul sur la 4e ligne
         self.open("/artist/the-beatles/?country=GB&comp=m&lang=fr")
         liste, bouton = p.locator("#simList"), p.locator("#simList + button.all")
         expect(bouton).to_be_visible()
@@ -175,6 +176,7 @@ class Interface(PageTest):
     def test_artistes_proches_replies_sur_trois_lignes(self):
         # liens éditoriaux et même scène dans une seule liste, repliée sur 3 lignes ; « Afficher plus » montre le reste
         p = self.page
+        self.page.set_viewport_size({"width": 1280, "height": 900})  # assez étroit pour que la liste soit repliée
         self.open("/artist/the-beatles/?lang=fr")
         liste, bouton = p.locator("#simList"), p.locator("#simList + button.all")
         lignes = lambda: liste.evaluate("u => new Set([...u.children].filter(l => !l.hidden).map(l => l.offsetTop)).size")
@@ -190,9 +192,39 @@ class Interface(PageTest):
         bouton.click()
         expect(liste.locator("li:visible")).to_have_count(visibles)
 
+    def test_artistes_proches_sur_deux_lignes(self):
+        # pastilles à leur largeur, genre sous le nom, rien de coupé ; espacement fixe, lignes alignées à gauche sur le titre ;
+        # même marge à gauche et à droite de la liste
+        p = self.page
+        p.set_viewport_size({"width": 1280, "height": 900})
+        self.open("/artist/bob-dylan/?lang=fr")
+        p.locator("#simList + button.all").click()
+        self.js("document.fonts.ready.then(() => new Promise(r => setTimeout(r, 100)))")
+        l = self.js("""[...document.querySelectorAll('#simList li')].map(e => { const r = e.getBoundingClientRect(), g = e.querySelector('small').getBoundingClientRect(),
+          a = e.querySelector('a').getBoundingClientRect(); return { x: r.left, d: r.right, y: r.top, dessous: g.top >= a.bottom - 4, gauche: Math.abs(g.left - a.left) < 1,
+          coupe: [e, e.querySelector('small')].some(x => x.scrollWidth > x.clientWidth) }; })""")
+        self.assertTrue(all(x["dessous"] and x["gauche"] and not x["coupe"] for x in l))
+        self.assertEqual({round(b["x"] - a["d"]) for a, b in zip(l, l[1:]) if a["y"] == b["y"]}, {8})
+        gauche, droite, titre = self.js("""(() => { const r = e => e.getBoundingClientRect(), u = document.querySelector('#simList'), z = document.querySelector('#main .ph');
+          return [r(u).left - r(z).left, r(document.querySelector('.pg-main')).right - r(u).right, r(u.previousElementSibling).left - r(z).left]; })()""")
+        self.assertAlmostEqual(gauche, titre, delta=1)
+        self.assertAlmostEqual(gauche, droite, delta=1)
+        self.assertEqual({round(x["x"]) for x in l if x["y"] != l[0]["y"]} & {round(l[0]["x"])}, {round(l[0]["x"])})
+
+    def test_pastille_sans_icone_si_composition_non_verifiee(self):
+        # Archive (composition non vérifiée) : pas de « ? » dans la pastille, l'icône des autres artistes reste
+        p = self.page
+        self.open("/artist/portishead/?lang=fr")
+        self.assertEqual(self.js("compOf(A['archive'])"), "u")
+        pastille = lambda i: p.locator("#simList li", has=p.locator(f'a[href="/artist/{i}/"]')).locator(".inline-ico:visible")
+        expect(p.locator('#simList a[href="/artist/archive/"]')).to_be_visible()
+        expect(pastille("archive")).to_have_count(0)
+        expect(pastille("radiohead")).to_have_count(1)
+
     def test_fiche_artiste_sans_defilement_de_la_page(self):
         # ordinateur : repliée, la fiche tient dans l'écran ; dépliée, seule la partie albums et artistes proches défile
         p = self.page
+        self.page.set_viewport_size({"width": 1280, "height": 900})  # assez étroit pour que la liste soit repliée
         self.open("/artist/the-beatles/?lang=fr")
         page = lambda: self.js("document.documentElement.scrollHeight - innerHeight")
         zone = lambda: self.js("(m => m.scrollHeight - m.clientHeight)(document.querySelector('.pg-main'))")

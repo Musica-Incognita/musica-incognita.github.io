@@ -813,7 +813,7 @@ function artistPage(id) {
   <section class="art-s"><h3 class="sec">${T('artist.essential_albums', { n: a.albums.length })}</h3>
   <ol class="al">${albs.map(albLi).join('')}</ol>
   ${fold ? `<button class="all" id="albMore" aria-expanded="false">${T('artist.show_more_albums', { n: a.albums.length - 3 })}</button>` : ''}</section>
-  ${sims.length ? `<section class="art-s"><h3 class="sec">${T('artist.related_artists')}</h3>${inl(related.map(x => ({ ...x, s: simSub(a, s0.id, x.a) })).map(x => `${aLink(x.a, x.s)} <small title="${esc(x.why.split('').map(w => WHY()[w]).join(' + '))}"><span title="${esc(country(x.a.country))}">${flagOf(x.a.country)}</span> (${esc(S[x.s].name)})</small>`), related.map(x => S[simSub(a, s0.id, x.a)].family)).replace('<ul class="inl">', '<ul class="inl" id="simList">')}</section>` : ''}</div>
+  ${sims.length ? `<section class="art-s"><h3 class="sec">${T('artist.related_artists')}</h3>${inl(related.map(x => ({ ...x, s: simSub(a, s0.id, x.a) })).map(x => `${aLink(x.a, x.s)} <span title="${esc(country(x.a.country))}">${flagOf(x.a.country)}</span><small title="${esc(x.why.split('').map(w => WHY()[w]).join(' + '))}">${esc(S[x.s].name)}</small>`), related.map(x => S[simSub(a, s0.id, x.a)].family)).replace('<ul class="inl">', '<ul class="inl" id="simList">')}</section>` : ''}</div>
   <div class="pg-info">
   <div class="pg-box"><table class="infobox"><caption>${T('common.general_information')}</caption>
     ${wikiRow(a)}
@@ -876,8 +876,8 @@ function foldRows(ul, label) {
     hide.forEach(l => l.hidden = true); b.hidden = !hide.length; b.textContent = label(hide.length); };
   b.onclick = () => { const o = b.getAttribute('aria-expanded') !== 'true'; b.setAttribute('aria-expanded', o);
     if (o) { [...ul.children].forEach(l => l.hidden = false); b.textContent = T('common.show_less'); } else fit(); };
-  // le premier élément, jamais caché, change de largeur quand la police du site arrive : liste recalculée aussi
-  const ro = new ResizeObserver(fit); ro.observe(ul); if (ul.firstElementChild) ro.observe(ul.firstElementChild);
+  new ResizeObserver(fit).observe(ul);
+  fit(); document.fonts.ready.then(fit);  // les polices du site (texte, drapeaux) changent la largeur des éléments : recalcul à leur arrivée
 }
 
 function render() {

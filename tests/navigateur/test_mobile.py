@@ -37,7 +37,8 @@ class Mobile(PageTest):
                 self.assertAlmostEqual(bas, self.js("innerHeight"), delta=1)
 
     def test_pastille_trop_longue_coupee(self):
-        # « Traveling Wilburys (Singer-songwriters pop & rock (80s-2020s)) » : coupée par « … », sans défilement latéral
+        # « Traveling Wilburys », « Singer-songwriters pop & rock (80s-2020s) » : jamais de défilement latéral ; un nom ou un
+        # genre plus long que l'écran est coupé par « … »
         p = self.page
         for largeur in (320, 390):
             p.set_viewport_size({"width": largeur, "height": 800})
@@ -48,8 +49,30 @@ class Mobile(PageTest):
                     if plus.is_visible():
                         plus.click()
                     self.assertEqual(self.js("document.documentElement.scrollWidth - innerWidth"), 0)
-                    self.assertGreater(self.js("[...document.querySelectorAll('#simList li')].filter(e => e.scrollWidth > e.clientWidth).length"), 0)
-        self.assertEqual(self.js("getComputedStyle(document.querySelector('#simList li')).textOverflow"), "ellipsis")
+                    for sel in ("a", "small"):
+                        self.js(f"document.querySelector('#simList li {sel}').textContent = 'Très long '.repeat(12)")
+                        p.set_viewport_size({"width": largeur + 1, "height": 800})  # la liste se mesure de nouveau
+                        p.wait_for_timeout(100)
+                        self.assertEqual(self.js("document.documentElement.scrollWidth - innerWidth"), 0)
+                        p.set_viewport_size({"width": largeur, "height": 800})
+        self.assertEqual(self.js("['li', 'small'].map(s => getComputedStyle(document.querySelector('#simList ' + s)).textOverflow)"), ["ellipsis"] * 2)
+
+    def test_repli_recalcule_a_l_arrivee_des_polices(self):
+        # polices en retard : pastilles d'abord mesurées avec une autre police ; le repli doit être refait avec la bonne
+        p = self.page
+        p.route("**/*.woff2", lambda r: (p.wait_for_timeout(400), r.continue_()))
+        visibles = "[...document.querySelectorAll('#simList li')].filter(e => !e.hidden).length"
+        for largeur in (375, 390, 430):
+            with self.subTest(largeur=largeur):
+                p.set_viewport_size({"width": largeur, "height": 844})
+                self.open("/artist/bob-dylan/?lang=fr")
+                self.js("document.fonts.ready.then(() => new Promise(r => setTimeout(r, 100)))")
+                avant = self.js(visibles)
+                p.set_viewport_size({"width": largeur + 200, "height": 844})  # aller-retour : repli recalculé, polices chargées
+                p.wait_for_timeout(100)
+                p.set_viewport_size({"width": largeur, "height": 844})
+                p.wait_for_timeout(100)
+                self.assertEqual(avant, self.js(visibles))
 
     def test_titre_d_un_seul_mot_trop_long(self):
         self.page.set_viewport_size({"width": 320, "height": 800})

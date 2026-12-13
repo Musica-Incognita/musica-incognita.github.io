@@ -5,6 +5,13 @@
 Changes to Musica Incognita, version by version. The x.y number comes from the latest git tag `vX.Y.0`; the third
 number counts the commits published since that tag (see the site's “Settings” menu).
 
+## Unreleased: 3.1.0 (`v3.1` branch)
+
+**Related artists**
+- Genre on a second line, under the name: narrower pills, more artists visible. List aligned with its heading.
+- No more “?” icon in a pill when the artist's composition is not verified.
+- Folded list: recomputed when the site's fonts arrive (an artist could be missing although there was room).
+
 ## 3.0.x (published continuously since 2026-12-12)
 
 - Mobile: a related artist whose genre is too long for the screen is cut with “…”, and a very long one-word name wraps: no
