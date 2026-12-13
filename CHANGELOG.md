@@ -11,6 +11,9 @@ number counts the commits published since that tag (see the site's “Settings�
 - Genre on a second line, under the name: narrower pills, more artists visible. List aligned with its heading.
 - No more “?” icon in a pill when the artist's composition is not verified.
 
+**Data**
+- Charlotte de Witte: her first album, “Charlotte de Witte” (2025), instead of an EP.
+
 **Links**
 - Links in a family's colour are bold in every family, no longer only in metal.
 

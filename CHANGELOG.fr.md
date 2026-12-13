@@ -11,6 +11,9 @@ chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres �
 - Genre sur une deuxième ligne, sous le nom : pastilles moins larges, plus d'artistes visibles. Liste alignée sur son titre.
 - Plus d'icône « ? » dans une pastille quand la composition de l'artiste n'est pas vérifiée.
 
+**Données**
+- Charlotte de Witte : son premier album, « Charlotte de Witte » (2025), à la place d'un EP.
+
 **Liens**
 - Liens dans la couleur d'une famille en gras pour toutes les familles, plus seulement le metal.
 
