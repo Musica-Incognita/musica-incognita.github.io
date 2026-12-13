@@ -73,6 +73,74 @@ class Interface(PageTest):
         self.open("/inexistant/")
         self.assertEqual(p.locator(".ph").evaluate("e => getComputedStyle(e).borderImageSource.startsWith('linear-gradient')"), True)
 
+    def test_bandeau_d_accueil_replie(self):
+        # triangle : replie sur les chiffres ou déplie ; choix mémorisé, le même que dans les paramètres
+        p = self.page
+        for taille in ({"width": 1280, "height": 800}, {"width": 390, "height": 660}):
+            with self.subTest(**taille):
+                p.set_viewport_size(taille)
+                self.open("/?lang=fr")
+                tgl, texte, chiffres = p.locator("#heroTgl"), p.locator("#heroT"), p.locator(".figs b").first
+                regle = lambda: self.js("document.querySelector('#herosw .on').dataset.v")
+                expect(texte).to_be_visible()
+                expect(tgl).to_have_attribute("aria-expanded", "true")
+                expect(tgl).to_have_attribute("aria-label", "Masquer la présentation")
+                self.assertEqual(regle(), "on")
+                haut = self.js("document.querySelector('.cols').getBoundingClientRect().top")
+                tgl.click()
+                expect(texte).to_be_hidden()
+                expect(chiffres).to_be_in_viewport()
+                expect(tgl).to_have_attribute("aria-expanded", "false")
+                expect(tgl).to_have_attribute("aria-label", "Afficher la présentation")
+                self.assertLess(self.js("document.querySelector('.cols').getBoundingClientRect().top"), haut - 150)
+                self.assertEqual(regle(), "off")
+                # gardé au rechargement, au changement de langue et au retour sur l'accueil
+                p.reload()
+                expect(chiffres).to_be_visible()
+                expect(texte).to_be_hidden()
+                p.click("#rank")
+                expect(p).to_have_url(re.compile("/ranking/"))
+                p.click("#brand")
+                expect(chiffres).to_be_visible()
+                expect(texte).to_be_hidden()
+                expect(p.locator(".figs")).to_be_focused()
+                # paramètres
+                self.choose_lang("en", fermer=False)
+                expect(texte).to_be_hidden()
+                p.click('#herosw [data-v="on"]')
+                expect(texte).to_be_visible()
+                expect(tgl).to_have_attribute("aria-expanded", "true")
+                p.keyboard.press("Escape")
+                self.assertIsNone(self.js("localStorage.getItem('mi-hero')"))
+        # triangle en haut à droite du bandeau, sans toucher le titre ni les chiffres, déplié comme replié
+        for lang in ("en", "es", "fr"):
+            for w in (1280, 800, 390, 320):
+                p.set_viewport_size({"width": w, "height": 660})
+                self.open(f"/?lang={lang}")
+                for replie in (False, True):
+                    with self.subTest(langue=lang, largeur=w, replie=replie):
+                        if replie:
+                            self.js("document.querySelector('#herosw [data-v=off]').click()")
+                            p.wait_for_function("document.querySelector('#heroT').hidden")
+                        droite, haut, touche = self.js("""(() => { const r = e => e.getBoundingClientRect(), t = r(document.querySelector('#heroTgl svg')), g = document.createRange();
+                          return [innerWidth - r(document.querySelector('#heroTgl')).right, r(document.querySelector('#heroTgl')).top - r(document.querySelector('header')).bottom,
+                            [...document.querySelectorAll('.hero h2, .figs b')].some(e => { g.selectNodeContents(e); return [...g.getClientRects()].some(x => x.right > t.left && x.left < t.right && x.bottom > t.top && x.top < t.bottom); })]; })()""")
+                        self.assertEqual([round(droite), round(haut), touche], [4, 4, False])
+                self.js("localStorage.removeItem('mi-hero')")
+        p.set_viewport_size({"width": 390, "height": 660})
+        self.open("/?lang=fr")
+        # mobile, en descendant : seuls les chiffres restent ; le triangle ramène en haut, déplié
+        self.js("scrollTo(0, 1500)")
+        expect(tgl).to_have_attribute("aria-expanded", "false")
+        self.assertEqual(regle(), "on")
+        tgl.click()
+        p.wait_for_function("scrollY === 0")
+        expect(texte).to_be_visible()
+        expect(tgl).to_have_attribute("aria-expanded", "true")
+        # sans animation si l'utilisateur les réduit
+        p.emulate_media(reduced_motion="reduce")
+        self.assertTrue(self.js("(() => { document.querySelector('#heroTgl').click(); return document.querySelector('#heroT').hidden; })()"))
+
     def test_menu_parametres(self):
         p, menu, btn = self.page, self.page.locator("#setmenu"), self.page.locator("#settings")
         self.open("/?lang=fr")
@@ -84,16 +152,16 @@ class Interface(PageTest):
         expect(p.locator("#set-title")).to_have_text("Paramètres")
         expect(menu).to_have_attribute("aria-labelledby", "set-title")
         # un choix ne le ferme pas (plusieurs réglages à la suite) ; Échap le ferme et rend la main au bouton
-        self.choose_lang("en")
+        self.choose_lang("en", fermer=False)
         expect(menu).to_be_visible()
         expect(btn).to_have_attribute("aria-label", "Settings")
         p.keyboard.press("Escape")
         expect(menu).to_be_hidden()
         expect(btn).to_be_focused()
         expect(btn).to_have_attribute("aria-expanded", "false")
-        # un clic ailleurs le ferme
+        # un clic sur le voile le ferme
         btn.click()
-        p.click("#main h1, #main h2")
+        p.mouse.click(300, 500)
         expect(menu).to_be_hidden()
         # numéro de version, et « À propos » qui ferme le menu en changeant de page
         btn.click()
@@ -101,9 +169,11 @@ class Interface(PageTest):
         p.click("#setmenu a")
         expect(p).to_have_url(re.compile(r"/about/"))
         expect(menu).to_be_hidden()
-        # au clavier : Entrée l'ouvre et met le focus sur le réglage actif
+        # au clavier : Entrée l'ouvre et met le focus sur « Fermer », puis Tab sur les réglages
         btn.focus()
         p.keyboard.press("Enter")
+        expect(p.locator("#setclose")).to_be_focused()
+        p.keyboard.press("Tab")
         expect(p.locator('#themesw button[data-t="auto"]')).to_be_focused()
 
     def test_etoile_affiche_les_classements_de_l_album(self):
@@ -226,7 +296,7 @@ class Interface(PageTest):
                     self.open(f"/?lang={lang}")
                     textes = self.js("['#rnd', '#rank', '#mapbtn'].map(s => [...document.querySelectorAll(s + ' span:not(.star)')].some(e => e.offsetWidth > 0))")
                     self.assertEqual(textes, [w > 1250] * 3)
-                    self.assertEqual(self.js("[document.documentElement.scrollWidth - innerWidth, new Set([...document.querySelectorAll('header>:is(.btn,.searchwrap,.setw)')].filter(e => e.offsetWidth).map(e => Math.round(e.getBoundingClientRect().top))).size]"), [0, 1])
+                    self.assertEqual(self.js("[document.documentElement.scrollWidth - innerWidth, new Set([...document.querySelectorAll('header>:is(.btn,.searchwrap)')].filter(e => e.offsetWidth).map(e => Math.round(e.getBoundingClientRect().top))).size]"), [0, 1])
             for w in (800, 390, 360, 320):
                 with self.subTest(langue=lang, largeur=w):
                     p.set_viewport_size({"width": w, "height": 800})
@@ -255,17 +325,17 @@ class Interface(PageTest):
             for lang in ("en", "es", "fr"):
                 self.open(f"/?lang={lang}")
                 self.page.click("#settings")
-                choix = self.js("[...document.querySelectorAll('.setrow>:is(.lsw,select)')].map(e => { const r = e.getBoundingClientRect(); return [r.width, r.height, r.x].map(Math.round); })")
-                self.assertEqual(len(choix), 3)
+                choix = self.js("[...document.querySelectorAll('.setrow>:is(.lsw,select)')].map(e => { const r = e.getBoundingClientRect(); return [r.width, r.height, r.x - e.closest('.setmenu').getBoundingClientRect().x].map(Math.round); })")
+                self.assertEqual(len(choix), 4)
                 b = self.js("""[...document.querySelectorAll('.setrow .lsw button')].map(e => { const r = document.createRange(), c = e.getBoundingClientRect();
-                  r.selectNodeContents(e); return [c.width.toFixed(1), c.height.toFixed(1), (c.width - r.getBoundingClientRect().width) / 2 >= 4]; })""")
+                  r.selectNodeContents(e); return [c.width.toFixed(1), c.height.toFixed(1), (c.width - r.getBoundingClientRect().width) / 2 >= 4, e.parentElement.children.length]; })""")
                 boutons |= {tuple(x) for x in b}
                 self.assertGreaterEqual(self.js("document.querySelector('.setmenu').getBoundingClientRect().left"), 0)
                 tailles |= {tuple(c) for c in choix}
                 self.assertEqual(self.js("""[...document.querySelectorAll('.setrow .lsw, .setrow .lsw button, .setrow>span')].filter(e => e.scrollWidth > e.clientWidth + 1
-                  || (e.matches('span') && e.getBoundingClientRect().right > e.nextElementSibling.getBoundingClientRect().left)).map(e => e.textContent)"""), [], lang)
+                  || (e.matches('span') && (a => b => a.right > b.left && a.bottom > b.top)(e.getBoundingClientRect())(e.nextElementSibling.getBoundingClientRect()))).map(e => e.textContent)"""), [], lang)
             self.assertEqual(len(tailles), 1, tailles)
-            self.assertEqual([len(boutons), all(x[2] for x in boutons)], [1, True], boutons)
+            self.assertEqual([sorted(x[3] for x in boutons), all(x[2] for x in boutons)], [[2, 3], True], boutons)  # tiers ; moitiés (accueil)
 
     def test_remonter_en_haut(self):
         # toutes les pages, ordinateur et mobile : caché en haut, visible après un demi-écran ; ramène en haut, focus sur le titre ;
@@ -378,7 +448,7 @@ class Interface(PageTest):
         for largeur in (1400, 390):
             self.page.set_viewport_size({"width": largeur, "height": 900})
             self.open("/?lang=fr")
-            h = self.js("[...document.querySelectorAll('header #q, header .btn')].filter(e => e.offsetWidth && !e.closest('.setmenu')).map(e => e.offsetHeight)")
+            h = self.js("[...document.querySelectorAll('header #q, header .btn')].filter(e => e.offsetWidth).map(e => e.offsetHeight)")
             self.assertGreater(len(h), 4)
             self.assertEqual(set(h), {44}, largeur)
 

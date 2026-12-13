@@ -30,7 +30,7 @@ inconsistencies found were then fixed (see [findings.md](findings.md)) and the d
   family's colour on its pages); gold for ranked albums (★). Light and dark themes through `light-dark()`.
 - **Typography**: Archivo (600, 700, 800) for headings, Inter for text, both hosted with the site (`src/static/assets/fonts/`, SIL OFL 1.1 license).
 - **Layout**: top bar, filter column on the left, content on the right; every page opens with a band
-  tinted in its family's colour. On mobile, filters move into a drawer and tables become cards.
+  tinted in its family's colour. Settings open in a drawer on the right. On mobile, filters move into a drawer and tables become cards.
 - **Building rule**: no hard-coded value and no `style` attribute in the code, only the tokens of `:root`.
   Family colours go through the `data-fam` attribute and a generated style sheet.
 
@@ -62,4 +62,6 @@ home page, without scrolling:
 | `web-ranking.png` | `/ranking/` | 1400 × 1000 | light |
 | `mobile-home.png`, `mobile-subgenre.png`, `mobile-artist.png`, `mobile-ranking.png` | same pages | 400 × 1000 | light |
 | `mobile-filter-drawer.png` | `/`, Filters button open | 400 × 1000 | light |
+| `mobile-home-collapsed.png` | `/`, band collapsed | 400 × 1000 | light |
+| `web-settings.png` | `/`, “Settings” drawer open | 1400 × 1000 | light |
 | `docs/screenshots/home-en.png`, `home-fr.png` (the two READMEs) | `/?lang=en`, `/?lang=fr` | 1400 × 1100 | light |

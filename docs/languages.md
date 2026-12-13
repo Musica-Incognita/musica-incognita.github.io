@@ -43,7 +43,7 @@ The language code is the file name (`de`, `es`, `pt-br`…). The default languag
 - The pages' start-up script (`src/lang.js`, inserted by `build.py`) chooses the language: `?lang=`, otherwise the
   last choice (`localStorage` `mi-lang`), otherwise a language of the browser, otherwise the default language. It loads
   only that file, in parallel with the database and the code. Another language is loaded on the first click on its button.
-- The selector (`#langsw`, a segmented control in the “Settings” menu) has one button per language, generated from the list of languages.
+- The selector (`#langsw`, a segmented control in the “Settings” drawer) has one button per language, generated from the list of languages.
 - The built pages (title, description, preview image) are in the default language: one address serves every
   language.
 
@@ -54,7 +54,7 @@ The language code is the file name (`de`, `es`, `pt-br`…). The default languag
 2. `data/i18n/<code>.json`: same structure as `data/i18n/en.json` (families, subgenres, countries, rankings).
 3. `python3 scripts/check.py`: complete translations (“Traductions de l'interface” section, and missing data
    translations), then a visual check with `?lang=<code>`.
-4. Beyond five or six languages, the button selector will no longer fit in the “Settings” menu: replace it with a list
+4. Beyond five or six languages, the button selector will no longer fit in the “Settings” drawer: replace it with a list
    then.
 5. `python3 scripts/enrich.py wiki`: the artists' Wikipedia articles in the new language (link on the artist page);
    the cache records its languages, and a new language causes every artist to be requested again (a few minutes).

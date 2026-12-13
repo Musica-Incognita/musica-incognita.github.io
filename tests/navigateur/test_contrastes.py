@@ -73,7 +73,9 @@ class Contrastes(PageTest):
             with self.subTest(page=ou):
                 self.assertEqual(self.mesure("""
                   const els = [...document.querySelectorAll('.btn:not(.quiet), .pill, .tag, .ls a, .ls button, ul.inl li, .ms .sel > span, .lsw, .fold-n:not(:empty), kbd, code, .filt')];
-                  return els.filter(e => visible(e) && !e.closest('.portal, pre')).filter(e => !ressort(e, e.parentElement)).map(nom).slice(0, 8);"""), [])
+                  // bande étroite des pages du classement : centaines voisines en boutons discrets, comme .quiet
+                  const discret = e => innerWidth <= 800 && e.matches('.pg-strip .btn:not(.solid)');
+                  return els.filter(e => visible(e) && !discret(e) && !e.closest('.portal, pre')).filter(e => !ressort(e, e.parentElement)).map(nom).slice(0, 8);"""), [])
 
     def test_lignes_survolees(self):
         # ligne survolée : un niveau au-dessus de la page (grande surface), ses boutons et étiquettes deux niveaux au-dessus d'elle

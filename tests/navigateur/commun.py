@@ -59,15 +59,18 @@ class PageTest(unittest.TestCase):
         return r
 
     def settings(self):
-        """Ouvre le menu « Paramètres » (roue dentée de l'en-tête) s'il est fermé."""
+        """Ouvre le tiroir « Paramètres » (roue dentée de l'en-tête) s'il est fermé."""
         if self.page.get_attribute("#settings", "aria-expanded") != "true":
             self.page.click("#settings")
         expect(self.page.locator("#setmenu")).to_be_visible()
 
-    def choose_lang(self, code):
-        """Choisit une langue dans le menu « Paramètres »."""
+    def choose_lang(self, code, fermer=True):
+        """Choisit une langue dans le tiroir « Paramètres », puis le ferme (ouvert, il met la page hors d'atteinte)."""
         self.settings()
         self.page.click(f'#langsw button[data-l="{code}"]')
+        if fermer:
+            self.page.keyboard.press("Escape")
+            expect(self.page.locator("#setmenu")).to_be_hidden()
 
     def mark(self):
         """Pose une marque dans la page : elle disparaît si la page est rechargée (voir same_page())."""

@@ -17,7 +17,7 @@ All the values below are CSS variables from the `:root` block of `src/style.css`
 
 ## Themes
 
-- `color-scheme: light dark`: the theme follows the system (“Auto”, the default). The “Settings” menu in the header
+- `color-scheme: light dark`: the theme follows the system (“Auto”, the default). The “Settings” drawer in the header
   forces a theme (“Light”, “Dark”: `data-theme="light"` or `"dark"` on `<html>`, remembered in `localStorage`
   under `mi-theme`; “Auto” removes both).
 - Every neutral colour is written `light-dark(<light>, <dark>)`.
@@ -58,7 +58,7 @@ All the values below are CSS variables from the `:root` block of `src/style.css`
 | `--on-fc` | `#ffffff` | (identical) | White text on a dark family fill |
 | `--ink` | `#16161a` | (identical) | Ink text on a light family fill |
 | `--shade` | `#000` | (identical) | Base colour of shadows and of the scrim |
-| `--scrim` | `--shade` at 47% | (identical) | Scrim behind the filter drawer (mobile) |
+| `--scrim` | `--shade` at 47% | (identical) | Scrim behind the drawers: settings, filters (mobile) |
 | `--logo` | `url(logo.svg)` | `url(logo.svg)` | Logo in front of the site title (the same in both themes) |
 
 **Scales.** Greys, gold and each family share the same background levels (0 to 4), at the same lightness; only the hue changes. Greys go on to 7, with wider steps, for outlines and text:
@@ -244,7 +244,7 @@ Side margin of the content: `--gutter` = `clamp(16px, 3vw, 40px)`. Top margin of
 | `--bw-strong` | 2 px | Keyboard focus outline |
 | `--bw-accent` | 4 px | Coloured rule under the page and home page bands |
 | `--shadow-pop` | `0 10px 30px`, `--shade` at 13% | Floating menus |
-| `--shadow-drawer` | `2px 0 24px`, `--shade` at 27% | Filter drawer (mobile) |
+| `--shadow-drawer` | `2px 0 24px`, `--shade` at 27% | Drawers: settings, filters (mobile) |
 | `--ring` | 4 px halo, `--fg` at 8% | Focus of input fields |
 | `--focus-offset` | 2 px | Offset of the focus outline |
 | `--underline-offset` | 3 px | Offset of link underlines |
@@ -278,14 +278,15 @@ The three scales `--ctl-h-*`, `--icon-*` and `--check-*` feed the xs to xl sizes
 | `--infobox-w` | 300 px | 100% | Width of the infobox (subgenre) |
 | `--info-col-w` | 380 px | 100% | General information column (artist and subgenre pages) |
 | `--band-h` / `--foot-h` | measured | - | Heights of the band and the footer, written by `src/app.js` (`#dyn` style sheet): height of the sticky `.pg-box` block |
-| `--top-h` / `--title-h` | - | measured | Heights of the header and of the title (home page, ranking, map), written by `src/app.js` (`#dyn`): position of the stuck bands |
+| `--top-h` / `--title-h` | - | measured | Heights of the header and of the title (ranking, map), written by `src/app.js` (`#dyn`): position of the stuck bands |
 | `--cut-lines` | - | 5 | Lines shown of the subtitle of the filtered search |
 | `--list-lines` | - | 3 | Lines of rankings shown in the subtitle of the ranking |
 | `--intro-fs` | - | 14 px at most | Text size of the first line of that subtitle: fits on one line in every language |
 | `--foot-sep` | 28 px | 28 px at most | Width of a “\|” between two footer links, space included; shrinks when the line is too long |
 | `--foot-fs` | - | 12 px at most | Text size of the footer links: smaller only below about 350 px, to stay on one line |
 | `--pg-w` | 82 px | 82 px | Width of the page buttons of the ranking, that of the widest (“901-1000”) |
-| `--pg-gap` | - | 4 to 8 px | Gap between those buttons, four to a row |
+| `--pg-min-w` | 60 px | 60 px | Smallest width of a hundred in the scrolling strip of the ranking pages |
+| `--pg-third` | a third | a third | Width of a hundred in that strip, between `--pg-min-w` and `--pg-w`: three at a time on a phone |
 | `--name-pad` | ≈ 27px | - | Mobile, artist page with no band or member to show: margin above and below the name (the empty line shared out) |
 | `--info-unit` | computed | 0 | Share of height of one line of text in the artist page infobox (block in 10 shares) |
 | `--cap-p` | `--s-4` minus half of `--sub-h`, plus `--cap-more`; between `--s-1` and `--s-4` | `--s-4` | Top and bottom margin of the infobox caption |
@@ -295,8 +296,6 @@ The three scales `--ctl-h-*`, `--icon-*` and `--check-*` feed the xs to xl sizes
 | `--v-lines` | 1 | 1 | Lines of text reserved per value in the artist page infobox (2 on `tr.l2`) |
 | `--crumb-shift` | `--gutter` / -2 | same | Outdent of the breadcrumb to the left of the title in page bands |
 | `--alb-p` | ½ `--gutter` | `--gutter` | Side padding of full-width lists: `ol.al` lists, `.tall` and `.rk` tables (not on mobile) |
-| `--set-w` | 306 px | 306 px | “Settings” menu, same width in every language (the longest, Spanish, fits each setting on one line) |
-| `--set-ctl-w` | 193 px | 193 px | Controls of the “Settings” menu (theme, language, listening service): same width in every language |
 | `--rk-pos-w` | 30 em | (cards) | “Positions in the rankings” column of the aggregate ranking |
 | `--rk-pos-lines` | 3 | (cards) | Minimum height of a row in the aggregate ranking, in lines of positions |
 | `--wt-lines` | 2 | (cards) | Minimum height of a row in artist and subgenre tables, in lines of text |
@@ -313,7 +312,7 @@ The three scales `--ctl-h-*`, `--icon-*` and `--check-*` feed the xs to xl sizes
 | `--clip-lines` | 2 | same | Visible lines of a closed `.clip` block |
 | `--inline-ico-size`, `--inline-ico-shift` | 1 em, −0.14 em | same | Composition icon: height and vertical shift |
 | `--star-shift` | −0.22 em | same | Star of ranked albums in text: vertical shift (optically centred on “Title (year)”) |
-| `--dur` | 0.2 s | 0.2 s | Duration of transitions (chevrons, drawer) |
+| `--dur` | 0.2 s | 0.2 s | Duration of transitions (chevrons, drawers) |
 
 ## Stacking (z-index)
 
@@ -322,8 +321,8 @@ The three scales `--ctl-h-*`, `--icon-*` and `--check-*` feed the xs to xl sizes
 | `--z-sticky` | 4 | Family rule stuck under the header (`.ph-line`) |
 | `--z-header` | 5 | Sticky header |
 | `--z-menu` | 10 | Floating menus (suggestions, multiple-choice lists) |
-| `--z-scrim` | 15 | Scrim of the drawer (mobile) |
-| `--z-drawer` | 20 | Filter drawer (mobile) |
+| `--z-scrim` | 15 | Scrim of the drawers |
+| `--z-drawer` | 20 | Drawers: settings, filters (mobile) |
 
 ## Values allowed as they are
 

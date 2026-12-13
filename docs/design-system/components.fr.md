@@ -14,12 +14,12 @@ tableau donne les sélecteurs CSS correspondants.
 |---|---|
 | Bouton | `.btn`, `.btn.ic` (icône seule) ; variantes `.solid`, `.quiet`, `.accent`, `.fam` |
 | Contrôle segmenté (thème, langue) | `.lsw` |
-| Menu « Paramètres » | `.setw`, `#settings`, `.setmenu` (ouvert : `.open`), `.setrow` |
+| Tiroir « Paramètres » | `#settings`, `.setmenu` (ouvert : `.open`), `.drawer-top`, `.setrow`, `.setfoot` |
 | Lien-bouton | `.all` |
 | Champ de recherche | `.searchwrap`, `#q` ; générique `.search > input` |
 | Champ | `.field` (générique, même dessin que `.ms > input`) |
 | Liste à choix multiples | `.ms`, `.ms > input`, `.ms .sel` |
-| Menu flottant | `#sugg`, `.ms .dd`, `.setmenu` (ouvert : `.open`) |
+| Menu flottant | `#sugg`, `.ms .dd` (ouvert : `.open`) |
 | Pastille sm | `.tag`, `.ls a`, `.ls button` |
 | Pastille md | `ul.inl li`, `.ms .sel > span` |
 | Pastille générique | `.pill` ; variantes `.soft`, `.solid`, `.gold`, `.fam` |
@@ -117,25 +117,25 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
   (mobile), « Fermer » (tiroir), « Réinitialiser les filtres » (pleine largeur, dans le pied fixe de la colonne des filtres `.side-foot`, toujours actif).
 
 ### Contrôle segmenté `.lsw`
-- Même fond et même contour que les boutons, hauteur `--control-h` (`.sz-sm` dans le menu « Paramètres »), Inter 500 `--t-sm`,
+- Même fond et même contour que les boutons, hauteur `--control-h` (`.sz-sm` dans le tiroir « Paramètres »), Inter 500 `--t-sm`,
   approche 0,04 em. Thème (`#themesw` : « Auto », « Clair », « Sombre ») ; langue (`#langsw` : un bouton par langue,
   code en capitales « EN », « FR », nom de la langue au survol, généré par `app.js` depuis la liste des langues ;
   au-delà de cinq ou six langues, à remplacer par une liste dans le menu).
 - Bouton actif : fond `--fg`, texte `--bg` (pilule pleine). Inactif : `--mut`, `--fg` au survol.
 
-### Menu « Paramètres » `.setw`
-- Bouton rond à icône seule `#settings` (roue dentée, `.btn.ic`), dernier de l'en-tête ; bordure `--fg` quand le menu est
+### Tiroir « Paramètres » `.setmenu`
+- Bouton rond à icône seule `#settings` (roue dentée, `.btn.ic`), dernier de l'en-tête ; bordure `--fg` quand le tiroir est
   ouvert (`aria-expanded`).
-- Menu flottant `.setmenu` sous le bouton, aligné à droite, largeur fixe `--set-w` dans toutes les langues (libellés
-  sur une ligne), marges `--s-3` : titre « Paramètres » `.settitle` (Archivo 600
-  `--t-md`, centré sur toute la largeur, filet `--line` dessous), puis grille de deux colonnes, une ligne
-  `.setrow` par réglage (libellé Inter 500 `--t-sm` en `--mut`, contrôle segmenté `.lsw.sz-sm` à droite).
-  Tous les choix ont la même largeur (`--set-ctl-w`) et la même hauteur, dans toutes les langues, et les boutons des contrôles segmentés aussi (un tiers chacun,
-  selon le texte le plus long, « Sombre ») : la pastille choisie ne change jamais de taille.
-  Réglages : thème, langue, service d'écoute (liste `select.field.sz-sm` : « Au choix » ou un service). Pied `.setfoot` sous un filet `--line` : lien « À propos » et numéro
-  de version (`--mut`), `--t-sm`.
-- Reste ouvert après un choix (fermé en suivant « À propos ») ; fermé par Échap (focus rendu au bouton), un clic ou le focus ailleurs. Au clavier,
-  l'ouverture met le focus sur le premier réglage actif.
+- Même tiroir sur tous les écrans, venu de la droite, du côté de son bouton : fixe, large comme la colonne des filtres (`--side-w`, 260 px), fond `--bg`, ombre `--shadow-drawer`, glissement en
+  `--dur`, voile `--scrim` derrière. Même modèle que le tiroir des filtres sur mobile ; de la place pour de futurs réglages.
+- En haut, `.drawer-top` : « Paramètres » et un bouton « Fermer ». Puis un `.setrow` par réglage : libellé Inter 500 `--t-sm` au-dessus de son choix, qui
+  prend toute la largeur, en `--control-h` : thème, langue (contrôles segmentés `.lsw`), service d'écoute (liste `select.field` : « Au choix » ou un
+  service), bandeau d'accueil (déplié ou replié). Les boutons d'un contrôle segmenté se partagent sa largeur à parts égales : la pastille choisie ne change jamais de taille.
+- En bas, `.setfoot` sous un filet `--line` : lien « À propos » et numéro de version (`--mut`), `--t-ui`.
+- Reste ouvert après un choix (fermé en suivant « À propos ») ; fermé par « Fermer », Échap ou le voile, focus rendu au bouton. Tant qu'il est ouvert, le
+  reste de la page est hors d'atteinte (`inert`) ; le focus va sur « Fermer ». Hors de l'en-tête dans le HTML (il resterait sinon sous le voile).
+
+Capture : [web-settings.png](screenshots/web-settings.png).
 
 ### « Remonter en haut » `.btn.ic.totop`
 - Sur toutes les pages, en bas à droite : rond, flèche, ombre `--shadow-pop`, `--s-1` de plus que les autres boutons (44 px, 48 sur mobile).
@@ -189,7 +189,7 @@ Variantes :
   nom complet du classement au survol.
 - **Liens d'écoute** `.ls` : sans service choisi, un bouton `.lsm` « ▶ Écouter » qui ouvre le menu des services ;
   service choisi (mémorisé, `mi-listen`) : lien `.lsgo` « ▶ Tidal » (recherche artiste + album), seul : on change de
-  service dans le menu « Paramètres ». Lien aux couleurs du service (`--svc-<service>`, texte `--svc-<service>-ink`)
+  service dans le tiroir « Paramètres ». Lien aux couleurs du service (`--svc-<service>`, texte `--svc-<service>-ink`)
   au survol seulement ; pastille habituelle sinon. Puis bouton « Copier » (icône deux feuilles). Icône au trait `--t-xs` centrée
   verticalement sur le texte (`inline-flex`). **Survol** :
   pastille pleine `--fg`. Après copie : coche et bordure `--fg` (`.ok`) pendant 1,5 s, ou croix en cas d'échec.
@@ -236,6 +236,9 @@ Variantes :
 - Titre `--t-3xl`, texte d'introduction `--t-lead` `--mut`, note en `--t-body` avec un début en gras.
 - Chiffres clés `.figs` : grille de 4 colonnes (styles, artistes, albums, pays), nombre en Archivo 800 `--t-xl`,
   libellé `--t-sm` `--mut`.
+- Deux versions : dépliée (tout) ou repliée (chiffres clés seulement : `#heroT` masqué). On passe de l'une à l'autre par le triangle `#heroTgl` (`.btn.ic.quiet`
+  en `--mut`, sans fond ni contour, en haut à droite du bandeau ; vers le haut : replier, vers le bas : déplier), hauteur animée en `--dur-side`, ou dans le menu
+  « Paramètres » (« Accueil »). Choix mémorisé (`localStorage` `mi-hero`, `off` s'il est replié). La page remonte en haut, où est le bandeau.
 
 ### Bandeau « Filtres actifs » `.filt`
 - Fond `--gold-2`, rayon `--r-md`, `--t-sm` ; liste des filtres séparés par « · » et lien « effacer ».

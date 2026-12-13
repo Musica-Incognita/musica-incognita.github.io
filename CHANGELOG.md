@@ -3,9 +3,25 @@
 *English · [Français](CHANGELOG.fr.md)*
 
 Changes to Musica Incognita, version by version. The x.y number comes from the latest git tag `vX.Y.0`; the third
-number counts the commits published since that tag (see the site's “Settings” menu).
+number counts the commits published since that tag (see the site's settings).
 
-## 3.1.x (published continuously since 2026-12-13)
+## 3.2.0 (2026-12-13)
+
+**Settings**
+- New drawer from the right on every screen, instead of the small menu: each setting under its title, across the full width, “About” and
+  the version number at the bottom. Closed by “Close”, Escape or a click beside it.
+- New setting: home page band, expanded or collapsed.
+
+**Home page**
+- Band collapsible to its key figures, with the small triangle at the top right or in the settings; choice remembered.
+- On mobile, only the key figures stay at the top when scrolling; the triangle goes back to the whole band.
+
+**Aggregate ranking**
+- Pages always on one line: when the hundreds do not all fit, “first”, “previous”, “next” and “last” arrows at each end, and hundreds that scroll between them.
+- On mobile, the list of rankings is never cut in the middle of a name, and changing page from the bottom no longer hides the page buttons
+  under the title.
+
+## 3.1.1 to 3.1.7 (2026-12-13)
 
 - Mobile, in English: no more stray “:” above “Listen”, nor “Rank:” and “Album:” labels, in tables shown as cards.
 - “Back to top” button on every page, slightly larger, shown after half a screen.

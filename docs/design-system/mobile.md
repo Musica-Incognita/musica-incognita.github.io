@@ -3,7 +3,7 @@
 *English · [Français](mobile.fr.md)*
 
 Anything not listed here is identical to the desktop. Rules are in the `@media (max-width:800px)` block of
-`src/style.css`: it is the only breakpoint. Mobile-only elements (`.mob`, `.drawer-top`, `#ov`) are hidden by default and
+`src/style.css`: it is the only breakpoint. Mobile-only elements (`.mob`, `aside .drawer-top`) are hidden by default and
 shown in that block.
 
 | Home page | Filter drawer | Subgenre | Ranking |
@@ -27,7 +27,7 @@ shown in that block.
   takes the rest; its suggestions use the full width of the screen. While the search has the focus, the site name
   folds away in `--dur` (the logo stays) and the search widens; the reverse on leaving it (no animation if the user asks for reduced motion).
 - Line 2: five icon-only pills of the same width, sharing the whole line, `--s-2` apart: “Filters”
-  (with a badge for the number of active filters: `--link` dot), “Random artist”, “Album ranking”, “Map”, “Settings” (menu right-aligned under the button).
+  (with a badge for the number of active filters: `--link` dot), “Random artist”, “Album ranking”, “Map”, “Settings” (same drawer as on desktop).
 - Hidden: the ☰ button, the labels of “Album ranking”, “Map” and “Random artist”, the `/` key.
 - Fields in `--t-lead` (16 px), to avoid iOS's automatic zoom; placeholder in `--t-ui`.
 
@@ -46,12 +46,12 @@ shown in that block.
   “Essential albums” and “Related artists” headings centred. Artist with no band or member to show: name centred vertically
   in the band, which keeps the same height.
 - Family, subgenre, artist and filtered search: the whole band (`.ph.stay`, with its rule) stays stuck under the header when scrolling, without moving at all.
-- Home page: a single column of cards; key figures closer together (`--s-4`). When scrolling, the title does not move, the introduction slides beneath it, then the key figures stick under the title; both stay visible above the cards.
+- Home page: a single column of cards; key figures closer together (`--s-4`). When scrolling, the band goes from expanded to collapsed: title and introduction leave the screen, only the key figures stick under the header, above the cards. The triangle then points down: it goes back to the top, expanded.
 - Stuck bands: not on a screen less than 480 px high (phone held sideways), which they would fill.
-- Ranking and world map: like the home page, breadcrumb and title do not move, the subtitle slides beneath them, then the rainbow rule
+- Ranking and world map: breadcrumb and title do not move, the subtitle slides beneath them, then the rainbow rule
   (`.ph-line.rainbow`) sticks under the title (`.ph.roll`, `.ph-t`).
 - Ranking: subtitle on four lines, the introduction on one (`.intro`, `--intro-fs`), then `--list-lines` (3) lines of rankings, the longest
-  first, cut with “…” (all of them are on the About page); page buttons four to a row (`--pg-gap`).
+  first, cut with “…” after the last name that fits in full (`listsClip()`; all of them are on the About page); pages on one line: “first” and “previous” arrows on the left edge, “next” and “last” on the right edge, and between them the hundreds, three at a time, scrolling with a finger.
 - Filtered search: subtitle (list of filters) cut to `--cut-lines` (5) lines, with “…”; the filters are in the drawer.
 - **Infobox**: no longer floats, full width, above the text.
 - **Tables as cards**: each row becomes a card (`--line` border, `--r-md` radius, `--box` background, `--s-3`

@@ -84,6 +84,10 @@
   "other": "{n} match the filters"
  },
  "charts.none": "No album matches the filters.",
+ "charts.page_first": "First page",
+ "charts.page_previous": "Previous page",
+ "charts.page_next": "Next page",
+ "charts.page_last": "Last page",
  "charts.pages": "Ranking pages",
  "charts.positions": "Positions in the rankings",
  "charts.rank": "Rank",
@@ -172,6 +176,8 @@
  "header.search_label": "Search",
  "header.search_placeholder": "Search for an artist or subgenre…",
  "header.version": "Version {v}",
+ "home.collapse": "Hide the introduction",
+ "home.expand": "Show the introduction",
  "home.fig_albums": {
   "one": "album",
   "other": "albums"
@@ -231,6 +237,10 @@
  },
  "search.family": "family",
  "search.subgenre": "subgenre",
+ "settings.home": "Home page",
+ "settings.home_title": "Band at the top of the home page",
+ "settings.home_expanded": "Expanded",
+ "settings.home_collapsed": "Collapsed",
  "settings.listen": "Listen on",
  "settings.theme": "Theme",
  "settings.title": "Settings",

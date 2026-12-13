@@ -27,6 +27,53 @@ class Mobile(PageTest):
         self.assertTrue(self.inert("#side"))
         self.assertFalse(self.inert("main"))
 
+    def test_parametres_en_tiroir(self):
+        # tous les écrans : tiroir venu de la droite ; le reste de la page hors d'atteinte ; fermé par Fermer, Échap, le voile ou « À propos »
+        p, menu, btn, fermer = self.page, self.page.locator("#setmenu"), self.page.locator("#settings"), self.page.locator("#setclose")
+        for w in (1600, 801, 800, 390, 320):
+            with self.subTest(largeur=w):
+                p.set_viewport_size({"width": w, "height": 700})
+                self.open("/ranking/?lang=fr")
+                expect(menu).to_be_hidden()
+                self.assertEqual(self.js("document.documentElement.scrollWidth - innerWidth"), 0)
+                btn.click()
+                expect(menu).to_be_visible()
+                expect(fermer).to_be_focused()
+                p.wait_for_timeout(350)
+                self.assertEqual(self.js("(() => { const r = document.querySelector('#setmenu').getBoundingClientRect(); return [r.top, innerWidth - r.right, innerHeight - r.bottom, r.width]; })()"), [0, 0, 0, 260])  # large comme la colonne des filtres
+                self.assertEqual([self.inert("header"), self.inert(".layout")], [True] * 2)
+                self.assertFalse(self.inert("#setmenu"))
+                fermer.click()
+                expect(menu).to_be_hidden()
+                expect(btn).to_be_focused()
+                self.assertEqual([self.inert("header"), self.inert(".layout"), self.inert("main")], [False] * 3)
+                self.assertEqual(self.inert("#side"), w <= 800)  # tiroir des filtres fermé
+        btn.click()
+        self.choose_lang("en", fermer=False)  # un choix ne le ferme pas
+        expect(menu).to_be_visible()
+        self.assertTrue(self.inert(".layout"))
+        p.keyboard.press("Escape")
+        expect(menu).to_be_hidden()
+        expect(btn).to_be_focused()
+        btn.click()
+        p.mouse.click(10, 400)  # le voile
+        expect(menu).to_be_hidden()
+        self.assertFalse(self.inert(".layout"))
+        btn.click()
+        p.click("#setmenu a")
+        expect(p).to_have_url(re.compile(r"/about/"))
+        expect(menu).to_be_hidden()
+        self.assertFalse(self.inert(".layout"))
+        # le tiroir des filtres marche toujours ; un changement de mise en page ferme celui des paramètres
+        p.click("#menu")
+        p.click("#foldComp summary")
+        self.assertTrue(self.inert("main"))
+        p.keyboard.press("Escape")
+        btn.click()
+        p.set_viewport_size({"width": 1280, "height": 700})
+        expect(menu).to_be_hidden()
+        self.assertFalse(self.inert(".layout"))
+
     def test_page_courte_sans_defilement(self):
         # en-tête sur deux rangées : une page courte tient dans l'écran, pied de page collé en bas (404, recherche courte)
         for path in ("/inexistant/", "/?country=AD&lang=fr"):
@@ -89,8 +136,8 @@ class Mobile(PageTest):
                     self.assertAlmostEqual(hauteur, avec_groupe, delta=.5)
 
     def test_bandeaux_colles(self):
-        # artiste, sous-genre, famille, recherche filtrée : le bandeau reste sous l'en-tête, sans bouger d'un pixel ; accueil : le titre de
-        # même, puis les chiffres juste dessous ; rien ne passe entre eux ni par-dessus ; téléphone couché : rien ne reste collé
+        # artiste, sous-genre, famille, recherche filtrée : le bandeau reste sous l'en-tête, sans bouger d'un pixel ; accueil : seuls les
+        # chiffres restent, déplié comme replié ; rien ne passe par-dessus ; téléphone couché : rien ne reste collé
         bords = """(s => { const r = e => document.querySelector(e).getBoundingClientRect(); return [r(s).top, r(s).bottom, r('header').bottom]; })"""
         mouvement = """(s => { const e = document.querySelector(s), y = []; for (let i = 0; i <= 60; i += 1.5) { scrollTo(0, i); y.push(e.getBoundingClientRect().top); }
           scrollTo(0, 0); return Math.max(...y) - Math.min(...y); })"""
@@ -112,22 +159,24 @@ class Mobile(PageTest):
             for lang in ("en", "es", "fr"):
                 with self.subTest(accueil=lang, largeur=w):
                     self.open(f"/?lang={lang}")
-                    if colle:
-                        self.assertEqual(self.js(mouvement + "('.hero h2')"), 0)
-                    repos = self.js("document.querySelector('.hero .figs').getBoundingClientRect().top")
-                    for y in (repos, 2500):
+                    for y in (600, 2500):
                         self.js(f"scrollTo(0, {y})")
                         self.page.wait_for_timeout(100)
-                        (t, tb, entete), (f, fb, _) = self.js(bords + "('.hero h2')"), self.js(bords + "('.hero .figs')")
+                        (_, tb, entete), (f, fb, _) = self.js(bords + "('.hero h2')"), self.js(bords + "('.hero .figs')")
+                        self.assertLess(tb, entete)  # le titre défile avec le texte
                         if not colle:
-                            self.assertLess(fb, entete + h) if y == repos else self.assertLess(fb, entete)
+                            self.assertLess(fb, entete)
                             continue
-                        self.assertAlmostEqual(t, entete, delta=.1)
-                        self.assertAlmostEqual(f, tb - 1, delta=.6)
-                        self.assertLess(fb, h * .6)
-                        # texte du titre entier sous l'en-tête
-                        self.assertGreaterEqual(self.js("(() => { const r = document.createRange(); r.selectNodeContents(document.querySelector('.hero h2')); return r.getBoundingClientRect().top; })()"), entete)
-                        self.assertTrue(self.js(f"[{tb - 4}, {f + 4}, {fb - 6}].every(y => [.05, .5, .95].every(x => document.elementFromPoint(innerWidth * x, y).closest('.hero')))"))
+                        self.assertAlmostEqual(f, entete, delta=.1)
+                        self.assertLess(fb - f, 90)
+                        self.assertTrue(self.js(f"[{f + 4}, {fb - 6}].every(y => [.05, .5, .95].every(x => document.elementFromPoint(innerWidth * x, y).closest('.figs')))"))
+                    if colle:  # replié : les chiffres ne bougent pas du tout
+                        self.js("scrollTo(0, 0)")
+                        self.page.click("#heroTgl")
+                        self.page.wait_for_function("document.querySelector('#heroT').hidden")
+                        self.assertEqual(self.js(mouvement + "('.hero .figs')"), 0)
+                        self.page.click("#heroTgl")
+                        self.page.wait_for_function("!document.querySelector('#heroT').classList.contains('anim')")
             self.assertEqual(self.js("document.documentElement.scrollWidth - innerWidth"), 0)
 
     def test_titre_colle_classement_et_carte(self):
@@ -151,20 +200,73 @@ class Mobile(PageTest):
         p.set_viewport_size({"width": 1280, "height": 800})
         expect(p.locator(".ph-line")).to_be_hidden()
 
-    def test_sous_titre_et_pages_du_classement(self):
-        # une ligne de présentation, trois de classements (les plus longs d'abord) ; boutons de page tous de la même taille, quatre par rangée
-        for w in (390, 375, 360, 320):
+    def test_sous_titre_du_classement(self):
+        # une ligne de présentation, trois de classements (les plus longs d'abord), coupées après un nom complet
+        for w in (430, 390, 375, 360, 320):
             self.page.set_viewport_size({"width": w, "height": 800})
             for lang in ("en", "es", "fr"):
                 with self.subTest(langue=lang, largeur=w):
                     self.open(f"/ranking/?lang={lang}")
-                    intro, deborde, listes, coupe, tailles, rangees, place = self.js("""(() => { const i = document.querySelector('.ph .intro'), l = document.querySelector('.ph .lists'), b = [...document.querySelector('.pager').children];
-                      const r = document.createRange(), lignes = e => e.clientHeight / parseFloat(getComputedStyle(e).lineHeight), t = b.map(e => e.getBoundingClientRect()); r.selectNodeContents(i);
-                      return [lignes(i), r.getBoundingClientRect().right > i.getBoundingClientRect().right, lignes(l), l.scrollHeight > l.clientHeight, new Set(t.map(x => x.width + ' ' + x.height)).size,
-                        new Set(t.map(x => x.top)).size, b.every(e => e.scrollWidth <= e.clientWidth)]; })()""")
-                    self.assertEqual([round(intro), deborde, round(listes), coupe, tailles, place], [1, False, 3, True, 1, True])
-                    self.assertEqual(rangees, 3 if w >= 360 else 4)
+                    self.page.evaluate("document.fonts.ready.then(() => 0)")
+                    intro, deborde, listes, coupe, vus, suite = self.js("""(() => { const i = document.querySelector('.ph .intro'), l = document.querySelector('.ph .lists');
+                      const r = document.createRange(), lignes = e => e.clientHeight / parseFloat(getComputedStyle(e).lineHeight); r.selectNodeContents(i);
+                      return [lignes(i), r.getBoundingClientRect().right > i.getBoundingClientRect().right, lignes(l), l.scrollHeight > l.clientHeight + 1,
+                        [...l.children].map(e => !e.hidden), getComputedStyle(l, '::after').content]; })()""")
+                    self.assertEqual([round(intro), deborde, round(listes), coupe, suite], [1, False, 3, False, '"…"'])
+                    self.assertGreater(vus.count(True), 5)
+                    self.assertEqual(vus, sorted(vus, reverse=True))  # seuls les derniers sont masqués
                     self.assertTrue(self.js("document.querySelector('.ph .lists').textContent").startswith("Rolling Stone 500, NME 500, Paste 300, "))
+        self.page.set_viewport_size({"width": 1280, "height": 800})  # écran agrandi : la liste revient en entier
+        self.page.wait_for_function("![...document.querySelectorAll('.ph .lists>span')].some(e => e.hidden)")
+
+    def test_pages_du_classement_sur_une_ligne(self):
+        # toutes les centaines, ou deux flèches à chaque bout et les centaines qui défilent entre elles, celle en cours au milieu
+        p = self.page
+        mesure = """(() => { const n = document.querySelector('.pager'), s = n.querySelector('.pg-strip'), r = e => e.getBoundingClientRect(), vu = [...n.querySelectorAll('.btn')].filter(e => e.offsetWidth);
+          const f = [...n.querySelectorAll('.nav')].filter(e => e.offsetWidth).map(r), c = r(s.querySelector('[aria-current]')), b = r(s);
+          return { lignes: new Set(vu.map(e => Math.round(r(e).top))).size, coupe: vu.some(e => e.scrollWidth > e.clientWidth), fleches: f.length, defile: s.scrollWidth > s.clientWidth,
+            bords: f.length ? [f[0].left, innerWidth - f[3].right] : [], visibles: b.width / c.width, centre: (c.left + c.right - b.left - b.right) / 2, page: document.documentElement.scrollWidth - innerWidth }; })()"""
+        for lang in ("en", "es", "fr"):
+            for w in (1600, 1280, 1000, 801, 800, 390, 375, 360, 320):
+                with self.subTest(langue=lang, largeur=w):
+                    p.set_viewport_size({"width": w, "height": 800})
+                    self.open(f"/ranking/?lang={lang}&page=5")
+                    m = self.js(mesure)
+                    self.assertEqual((m["lignes"], m["coupe"], m["page"]), (1, False, 0))
+                    self.assertEqual((m["fleches"], m["defile"]), (0, False) if w >= 1280 else (4, True))
+                    if w < 1280:
+                        self.assertAlmostEqual(m["centre"], 0, delta=1.5)
+                    if w <= 390:
+                        self.assertEqual([round(x) for x in m["bords"]], [8, 8])
+                        self.assertGreater(m["visibles"], 2.3)
+        p.set_viewport_size({"width": 390, "height": 700})
+        self.open("/ranking/?lang=fr")
+        haut, bas = p.locator(".pager").first, p.locator(".pager").last
+        bouton = lambda barre, nom: barre.get_by_role("button", name=nom)
+        expect(bouton(haut, "Première page")).to_be_disabled()
+        expect(bouton(haut, "Page précédente")).to_be_disabled()
+        # du haut : la page reste en place ; du bas : retour à la barre du haut, sous le titre collé
+        bouton(haut, "Page suivante").click()
+        expect(p).to_have_url(re.compile(r"page=2$"))
+        expect(bouton(haut, "Page suivante")).to_be_focused()
+        bouton(bas, "Page suivante").click()
+        expect(haut.locator('[aria-current="page"]')).to_have_text("201-300")
+        ecart = self.js("document.querySelector('.pager .solid').getBoundingClientRect().top - document.querySelector('.ph-line').getBoundingClientRect().bottom")
+        self.assertTrue(0 <= ecart <= 20, ecart)
+        bouton(haut, "Page précédente").click()
+        expect(p).to_have_url(re.compile(r"page=2$"))
+        bouton(haut, "Dernière page").click()
+        expect(p).to_have_url(re.compile(r"page=10$"))
+        expect(bouton(haut, "Dernière page")).to_be_disabled()
+        expect(bouton(haut, "Page suivante")).to_be_disabled()
+        # faire défiler les centaines ne change pas de page ; en toucher une, si
+        p.wait_for_timeout(600)
+        self.js("document.querySelector('.pg-strip').scrollLeft = 0")
+        expect(p).to_have_url(re.compile(r"page=10$"))
+        bouton(haut, "101-200").click()
+        expect(p).to_have_url(re.compile(r"page=2$"))
+        p.wait_for_timeout(600)
+        self.assertAlmostEqual(self.js(mesure)["centre"], 0, delta=1.5)  # après le glissement
 
     def test_recherche_elargie_au_focus(self):
         # le nom du site se replie progressivement, le logo reste, la recherche prend la place ; l'inverse en la quittant

@@ -418,6 +418,7 @@ function artistTable(list, sub, col, num = true, max = Infinity) {
       const other = col === 'sub' ? sLink(s) : a.subs.filter(x => x !== s).slice(0, 2).map(sLink).join(', ');
       return `<tr${i >= max ? ' data-more hidden' : ''}>${num ? `<td class="n"${l(0)}>${i + 1}</td>` : ''}<td class="t"${l(1)}>${aLink(a)}</td><td class="nowrap"${l(2)}>${countryF(a.country)}</td><td${l(3)}>${albumTxt(pickOf(a, s))}</td><td${l(4)}>${other}</td><td class="lk">${listen(a, pickOf(a, s))}</td></tr>`; }).join('') + '</table>';
 }
+const ic = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;  // icône au trait (zoom de la carte, pages du classement)
 // ---------- classement agrégé ----------
 const CHART_PAGE = 100;  // albums par page du classement agrégé
 function chartsPage() {
@@ -431,11 +432,14 @@ function chartsPage() {
   const pages = Math.ceil(list.length / CHART_PAGE);
   chartPage = Math.min(chartPage, Math.max(0, pages - 1));
   const from = chartPage * CHART_PAGE;
+  // manque de place pour toutes les centaines sur une ligne : le CSS montre « première, précédente » et « suivante, dernière » à chaque
+  // bout, et les centaines défilent entre les deux
+  const step = (d, to, label, d1) => `<button class="btn ic sz-sm nav" type="button" data-step="${d}" data-page="${to}" aria-label="${label}" title="${label}"${to === chartPage || to < 0 || to >= pages ? ' disabled' : ''}>${ic(`<path d="${d1}"/>`)}</button>`;
   // une page par centaine : « 101-200 » sans filtre ; avec des filtres, les rangs globaux qu'elle couvre (« 3-510 »)
-  const pager = pages > 1 ? `<nav class="pager" aria-label="${T('charts.pages')}">${Array.from({ length: pages }, (_, i) => {
+  const pager = pages > 1 ? `<nav class="pager" aria-label="${T('charts.pages')}">${step('first', 0, T('charts.page_first'), 'M12 6l-6 6 6 6M19 6l-6 6 6 6')}${step('previous', chartPage - 1, T('charts.page_previous'), 'M15 6l-6 6 6 6')}<div class="pg-strip">${Array.from({ length: pages }, (_, i) => {
     const last = Math.min(list.length, (i + 1) * CHART_PAGE);
     const r = anyFilter() ? `${list[i * CHART_PAGE].r}-${list[last - 1].r}` : `${i * CHART_PAGE + 1}-${last}`;
-    return `<button class="btn sz-sm${i === chartPage ? ' solid' : ''}" type="button" data-page="${i}"${i === chartPage ? ' aria-current="page"' : ''}>${r}</button>`; }).join('')}</nav>` : '';
+    return `<button class="btn sz-sm${i === chartPage ? ' solid' : ''}" type="button" data-page="${i}"${i === chartPage ? ' aria-current="page"' : ''}>${r}</button>`; }).join('')}</div>${step('next', chartPage + 1, T('charts.page_next'), 'M9 6l6 6-6 6')}${step('last', pages - 1, T('charts.page_last'), 'M5 6l6 6-6 6M12 6l6 6-6 6')}</nav>` : '';
   const rows = list.slice(from, from + CHART_PAGE).map(g => { const a = g.a && A[g.a];
     return `<tr><td class="r">${g.r}${cnt[g.r] > 1 ? ` <span class="eq">${T('charts.tied')}</span>` : ''}</td>
       <td class="t"><i>${esc(g.t)}</i>${g.y ? ` (${g.y})` : ''}</td>
@@ -444,7 +448,7 @@ function chartsPage() {
       <td class="lk">${listen(a || { name: g.ar }, { t: g.t })}</td></tr>`; }).join('');
   const big = [...C.lists].sort((x, y) => y.n - x.n);  // les plus longs d'abord : sur mobile, la suite est coupée
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › ${T('charts.aggregate_ranking')}</div>
-  <h2>${T('charts.title')}</h2><div class="sub-t"><span class="intro">${T('charts.subtitle', { n: C.albums.length, k: C.lists.length })}</span> <span class="lists">${big.map(l => `<span title="${esc(l.name)}">${esc(l.short)}</span>`).join(', ')}</span>${anyFilter() ? `<span class="match"><span class="sep"> · </span>${T('charts.matching', { n: list.length })}</span>` : ''}</div>
+  <h2>${T('charts.title')}</h2><div class="sub-t"><span class="intro">${T('charts.subtitle', { n: C.albums.length, k: C.lists.length })}</span> <span class="lists">${big.map((l, i) => `<span>${i ? ', ' : ''}<span title="${esc(l.name)}">${esc(l.short)}</span></span>`).join('')}</span>${anyFilter() ? `<span class="match"><span class="sep"> · </span>${T('charts.matching', { n: list.length })}</span>` : ''}</div>
   ${pager}
   ${list.length ? `<table class="wt rk"><tr><th class="r">${T('charts.rank')}</th><th>${T('common.album')}</th><th>${T('common.artist')}</th><th>${T('charts.positions')}</th><th class="lk"></th></tr>${rows}</table>` : `<p class="empty">${T('charts.none')}</p>`}
   ${pager}`;
@@ -568,6 +572,22 @@ function rowsClip(c) {
 }
 const rowsW = new WeakMap(), rowsObs = new ResizeObserver(es => es.forEach(({ target: c, contentRect: r }) => {
   if (rowsW.get(c) !== r.width) { rowsW.set(c, r.width); rowsClip(c); } }));  // largeur seule : masquer change la hauteur
+// sous-titre du classement : sur mobile, trois lignes au plus (line-clamp) ; les noms qui n'y tiennent pas en entier sont masqués et
+// « … » (classe cut) suit le dernier nom complet
+function listsClip() {
+  const c = $('.ph .lists'); if (!c) return;
+  const it = [...c.children], over = () => c.scrollHeight > c.clientHeight + 1;
+  it.forEach(x => x.hidden = false); c.classList.remove('cut');
+  for (let i = it.length - 1; i > 0 && over(); i--) { it[i].hidden = true; c.classList.add('cut'); }
+}
+// centaine en cours au milieu de la bande qui défile ; from : position de départ, pour un glissement depuis la page précédente
+function stripAt(from) {
+  document.querySelectorAll('.pg-strip').forEach(s => { const c = s.querySelector('[aria-current]'), left = c.offsetLeft - s.offsetLeft - (s.clientWidth - c.offsetWidth) / 2;
+    if (from === undefined || matchMedia('(prefers-reduced-motion: reduce)').matches) { s.scrollLeft = left; return; }
+    s.scrollLeft = from; s.scrollTo({ left, behavior: 'smooth' }); });
+}
+const listsObs = new ResizeObserver(() => { listsClip(); stripAt(); });  // observe l'en-tête : la liste elle-même change de hauteur quand on la coupe
+document.fonts.addEventListener('loadingdone', listsClip);
 // pays ajouté au filtre ou retiré ; sans artiste (avec les autres filtres) : rien à filtrer
 function mapPick(c, fromMap) {
   if (!mapCnt[c] && !st.country.includes(c)) return;
@@ -608,7 +628,7 @@ function mountMap() {
   mapRetip();  // pays survolé qui vient d'être choisi ou retiré : texte de la bulle à jour
 }
 function buildMap() {
-  const W = window.MI_WORLD, el = document.createElement('div'), ic = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+  const W = window.MI_WORLD, el = document.createElement('div');
   const last = MAP_STEPS.length - 1;
   const range = i => i === last ? num(MAP_STEPS[i]) + '+' : MAP_STEPS[i + 1] - 1 === MAP_STEPS[i] ? num(MAP_STEPS[i]) : `${num(MAP_STEPS[i])}–${num(MAP_STEPS[i + 1] - 1)}`;
   el.className = 'mapw';
@@ -704,13 +724,42 @@ function buildMap() {
 const famCols = () => { const F = Object.fromEntries(DB.families.map(f => [f.id, f])), placed = new Set(FAM_COLS.flat());
   const cols = FAM_COLS.map(c => c.filter(id => F[id]).map(id => F[id]));
   cols[cols.length - 1].push(...DB.families.filter(f => !placed.has(f.id))); return cols; };
+// bandeau d'accueil : déplié (tout) ou replié (chiffres seulement) ; choix mémorisé (mi-hero, absent = déplié), par le triangle du
+// bandeau ou dans les paramètres. Mobile : en descendant, seuls les chiffres restent sous l'en-tête, comme s'il était replié
+let heroOn = store.get('mi-hero') !== 'off';
+function heroState() {
+  const b = $('#heroTgl'); if (!b) return;
+  const stuck = getComputedStyle($('.figs')).position === 'sticky' && $('#heroT').getBoundingClientRect().bottom <= $('header').getBoundingClientRect().bottom + 1;
+  const open = heroOn && !stuck, box = open ? $('#heroT') : $('.figs'); b.setAttribute('aria-expanded', open);
+  // en haut à droite de ce qui est visible : le texte, sinon les chiffres (changer de place fait perdre le focus : rendu)
+  if (b.parentNode !== box) { const f = document.activeElement === b; box.prepend(b); if (f) b.focus({ preventScroll: true }); }
+  b.title = open ? T('home.collapse') : T('home.expand'); b.setAttribute('aria-label', b.title);
+}
+const paintHero = () => document.querySelectorAll('#herosw button').forEach(b => { const on = (b.dataset.v === 'on') === heroOn;
+  b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+function heroShow(on) {
+  heroOn = on; if (on) store.del('mi-hero'); else store.set('mi-hero', 'off');
+  paintHero();
+  const t = $('#heroT'); if (!t) return;
+  t.getAnimations().forEach(x => x.cancel());
+  const end = () => { t.classList.remove('anim'); t.hidden = !heroOn; heroState(); }, opt = slideOpt();
+  if (!opt || t.hidden === !on) { end(); return; }
+  t.hidden = false; t.classList.add('anim'); heroState();
+  const c = getComputedStyle(t), f = [{ height: 0, paddingTop: 0, paddingBottom: 0, opacity: 0 }, { height: c.height, paddingTop: c.paddingTop, paddingBottom: c.paddingBottom, opacity: 1 }];
+  t.animate(on ? f : f.reverse(), opt).finished.then(end, () => {});
+}
+function heroClick() {
+  const open = $('#heroTgl').getAttribute('aria-expanded') === 'true';
+  if (open === heroOn) heroShow(!open);  // sinon : déplié, mais le texte est plus haut que l'écran
+  if (window.scrollY) window.scrollTo({ top: 0, behavior: slideOpt() ? 'smooth' : 'auto' });  // le bandeau est en haut de la page
+}
 function home() {
   if (anyFilter()) return results();
   const s = DB.stats;
-  return `<section class="hero"><h2>${T('home.tagline')}</h2>
+  return `<section class="hero"><div class="hero-t" id="heroT"${heroOn ? '' : ' hidden'}><h2>${T('home.tagline')}</h2>
   <div><p>${T('home.intro')}</p>
-  <p class="note">${T('home.note')}</p></div>
-  <div class="figs">${[[s.subgenres, 'home.fig_styles'], [s.artists, 'home.fig_artists'], [s.albums, 'home.fig_albums'], [s.countries, 'home.fig_countries']].map(([n, k]) => `<div><b>${num(n)}</b>${T(k, { n })}</div>`).join('')}</div></section>
+  <p class="note">${T('home.note')}</p></div></div>
+  <div class="figs" tabindex="-1">${[[s.subgenres, 'home.fig_styles'], [s.artists, 'home.fig_artists'], [s.albums, 'home.fig_albums'], [s.countries, 'home.fig_countries']].map(([n, k]) => `<div><b>${num(n)}</b>${T(k, { n })}</div>`).join('')}<button class="btn ic sz-xs quiet" id="heroTgl" type="button" aria-controls="heroT"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 7l8 10H4z"/></svg></button></div></section>
   <div class="cols">${famCols().map(col => `<div class="col">${col.map(f => `<div class="portal" data-fam="${f.id}"><h4><a href="#/family/${f.id}">${esc(f.name)}<span>${T('common.n_styles', { n: f.subs.length })}</span></a></h4>
     <div class="clip">${inl(f.subs.map(id => `${sLink(id)} <small>${S[id].artists.length}</small>`))}</div></div>`).join('')}</div>`).join('')}</div>`;
 }
@@ -869,11 +918,11 @@ const infoRow = (label, html, n, title = '', none = T('artist.not_available')) =
 
 // colonne d'informations (fiches artiste et sous-genre) : hauteurs du bandeau et du pied de page mesurées, écrites
 // en tokens de :root dans la feuille #dyn (jamais d'attribut style) ; le CSS en tire la hauteur du bloc collant.
-// Mobile : hauteurs de l'en-tête et du titre (accueil, classement, carte), sous lesquels des bandeaux restent collés
+// Mobile : hauteurs de l'en-tête et du titre (classement, carte), sous lesquels des bandeaux restent collés
 const DYN = document.head.appendChild(Object.assign(document.createElement('style'), { id: 'dyn' }));
 const pgSize = new ResizeObserver(() => { const ph = $('#main .ph'), ln = $('#main .ph-line'), ft = $('#main .foot'), sub = $('.art-s') && $('#main .ph > .sub-t');
   const h = e => e ? e.getBoundingClientRect().height : 0;  // hauteurs exactes (fractions de pixel) : pas de défilement d'un pixel
-  DYN.textContent = `:root{--top-h:${h($('header'))}px;--title-h:${h($('.hero h2, .ph-t'))}px` + ($('#main .pg') && ph && ft
+  DYN.textContent = `:root{--top-h:${h($('header'))}px;--title-h:${h($('.ph-t'))}px` + ($('#main .pg') && ph && ft
     ? `;--band-h:${h(ph) + h(ln)}px;--sub-h:${h(sub)}px;--foot-h:${h(ft) + parseFloat(getComputedStyle($('#main')).paddingBottom)}px}` : '}'); });
 
 // liste en ligne repliée sur FOLD_ROWS lignes (une de moins s'il ne restait qu'un élément caché), suivie de « Afficher plus (n) » / « Réduire » ; repliée, elle se
@@ -958,7 +1007,8 @@ function render() {
     const b = document.createElement('button'); b.className = 'all'; b.textContent = T('page.show_all');
     b.onclick = () => { const o = c.classList.toggle('open'); b.textContent = o ? T('common.show_less') : T('page.show_all'); }; c.after(b); });
   pgSize.disconnect(); DYN.textContent = '';
-  pgSize.observe($('header')); const tl = $('.hero h2, .ph-t'); if (tl) pgSize.observe(tl);
+  pgSize.observe($('header')); const tl = $('.ph-t'); if (tl) pgSize.observe(tl);
+  const ht = $('#heroTgl'); if (ht) { ht.onclick = heroClick; heroState(); }
   if (w.querySelector('.pg')) ['.ph', '.foot'].forEach(x => pgSize.observe($('#main ' + x)));
   const sl = $('#simList'); if (sl) foldRows(sl, n => T('artist.show_more_artists', { n }));
   const famL = $('#famList'); if (famL) foldRows(famL, n => T('subgenre.show_more_subgenres', { n }));
@@ -972,6 +1022,7 @@ function render() {
     w.querySelectorAll('ol.al li[data-more]').forEach(li => li.hidden = !o); am.setAttribute('aria-expanded', o);
     am.textContent = o ? T('common.show_less') : T('artist.show_more_albums', { n: A[key].albums.length - 3 }); };
   if (h === '#/map') mountMap();
+  listsObs.disconnect(); if ($('.ph .lists')) { listsClip(); stripAt(); listsObs.observe($('header')); }
   rowsObs.disconnect(); w.querySelectorAll('[data-rows]').forEach(c => rowsObs.observe(c));  // premier appel immédiat : rowsClip
   fillSelects(); tree(); saveUrl(); fixLinks($('#main')); fixLinks($('#tree'));
   // page en cours : annoncée aux lecteurs d'écran, sans mise en valeur à l'écran
@@ -986,10 +1037,15 @@ function render() {
   // changement de page du classement : la page reste en place depuis la barre du haut ; depuis celle du bas, retour
   // à la barre du haut (sous l'en-tête fixe), pour lire la nouvelle page depuis son début
   document.querySelectorAll('.pager [data-page]').forEach(b => b.onclick = () => {
-    const bottom = b.closest('.pager') !== $('.pager'), y = window.scrollY;
-    chartPage = +b.dataset.page; render();
+    const bar = b.closest('.pager'), bottom = bar !== $('.pager'), y = window.scrollY, d = b.dataset.step, x = bar.querySelector('.pg-strip').scrollLeft;
+    chartPage = +b.dataset.page; render(); stripAt(x);
+    const top = $('.pager');
+    // le focus du clavier reste sur la flèche (la centaine en cours s'il n'y a plus de page de ce côté)
+    if (d) ($(`.pager [data-step="${d}"]:enabled`) || top.querySelector('[aria-current]')).focus({ preventScroll: true });
     if (!bottom) { window.scrollTo(0, y); return; }
-    const top = $('.pager'); window.scrollTo(0, top.getBoundingClientRect().top + window.scrollY - $('header').offsetHeight - top.offsetHeight);
+    // mobile : le titre et son filet restent collés sous l'en-tête
+    const t = $('.ph.roll>.ph-t'), stuck = t && getComputedStyle(t).position === 'sticky' ? t.offsetHeight + $('.ph-line').offsetHeight : 0;
+    window.scrollTo(0, top.getBoundingClientRect().top + window.scrollY - $('header').offsetHeight - (stuck || top.offsetHeight) - (stuck && parseFloat(getComputedStyle(top).marginTop)));
   });
   toTopState(); $('#toTop').onclick = () => { const behavior = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
     scrollers().forEach(e => e.scrollTo({ top: 0, behavior })); focusPage(); };
@@ -1036,9 +1092,15 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape' && document.b
 // sur la fiche artiste d'un ordinateur, sa partie centrale (capture : le défilement d'un élément ne remonte pas au document)
 const scrollers = () => [document.documentElement, $('.pg-main')].filter(Boolean);
 const toTopState = () => { const b = $('#toTop'); if (b) b.classList.toggle('show', scrollers().some(e => e.scrollTop > window.innerHeight / 2)); };
-document.addEventListener('scroll', toTopState, { passive: true, capture: true });
-function focusPage() { const h = $('#main h2'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); } }
+document.addEventListener('scroll', () => { toTopState(); heroState(); }, { passive: true, capture: true });
+function focusPage() { const h = heroOn || !$('#heroT') ? $('#main h2') : $('.figs'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); } }
 // ordinateur : colonne des filtres repliable (menu burger), état mémorisé
+// durée et courbe des ouvertures animées en JS ; null : l'utilisateur réduit les animations
+function slideOpt() {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return null;
+  const css = getComputedStyle(document.documentElement);
+  return { duration: parseFloat(css.getPropertyValue('--dur-side')) * 1000, easing: css.getPropertyValue('--ease-side').trim() };
+}
 function sideState(off) { document.body.classList.toggle('side-off', off); const b = $('#burger'); b.setAttribute('aria-expanded', !off);
   b.dataset.i18nTitle = off ? 'side.show_filters' : 'side.hide_filters'; b.title = T(b.dataset.i18nTitle); }
 sideState(store.get('mi-side') === 'off');
@@ -1048,9 +1110,8 @@ $('#burger').onclick = () => {
   const a = $('#side'), off = !document.body.classList.contains('side-off'), w0 = a.getBoundingClientRect().width;
   a.getAnimations().forEach(x => x.cancel());
   sideState(off); store.set('mi-side', off ? 'off' : 'on');
-  const w1 = a.getBoundingClientRect().width, css = getComputedStyle(document.documentElement);
-  if (w0 === w1 || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  const opt = { duration: parseFloat(css.getPropertyValue('--dur-side')) * 1000, easing: css.getPropertyValue('--ease-side').trim() };
+  const w1 = a.getBoundingClientRect().width, opt = slideOpt();
+  if (w0 === w1 || !opt) return;
   a.classList.add('anim');
   a.animate([{ width: `${w0}px` }, { width: `${w1}px` }], opt).finished.then(() => a.classList.remove('anim'), () => {});
   if (!off) a.querySelectorAll('.side-main,.side-foot').forEach(x => x.animate([{ opacity: 0 }, { opacity: 1 }], opt));
@@ -1074,16 +1135,20 @@ $('#langsw').addEventListener('click', e => { const l = e.target.closest('button
 // menu « Paramètres » (roue dentée de l'en-tête) : thème et langue, puis « À propos » et numéro de version ; reste ouvert après un choix (plusieurs réglages à
 // la suite), fermé par Échap (focus rendu au bouton), un clic ou le focus ailleurs
 const setBtn = $('#settings'), setMenu = $('#setmenu');
+// tiroir venu de la droite, comme celui des filtres sur mobile : voile, reste de la page hors d'atteinte (inert)
 function settingsOpen(on, focus) {
-  setMenu.classList.toggle('open', on); setBtn.setAttribute('aria-expanded', on);
-  if (on && focus) setMenu.querySelector('button.on')?.focus();
-  if (!on && focus) setBtn.focus();
+  if (on === setMenu.classList.contains('open')) return;
+  setMenu.classList.toggle('open', on); setBtn.setAttribute('aria-expanded', on); document.body.classList.toggle('set', on);
+  document.querySelectorAll('header, .layout').forEach(x => x.inert = on);
+  if (on) $('#setclose').focus(); else if (focus) setBtn.focus();
 }
-setBtn.addEventListener('click', e => settingsOpen(!setMenu.classList.contains('open'), e.detail === 0));
-setMenu.parentNode.addEventListener('keydown', e => { if (e.key === 'Escape' && setMenu.classList.contains('open')) { e.stopPropagation(); settingsOpen(false, true); } });
-document.addEventListener('click', e => { if (e.target.isConnected && !setMenu.parentNode.contains(e.target)) settingsOpen(false); });
+setBtn.onclick = () => settingsOpen(true);
+$('#setclose').onclick = () => settingsOpen(false, true);
+$('#ov').addEventListener('click', () => settingsOpen(false, true));
+document.addEventListener('keydown', e => { if (e.key === 'Escape') settingsOpen(false, true); });
+window.addEventListener('popstate', () => settingsOpen(false));
+mobile.addEventListener('change', () => settingsOpen(false));
 setMenu.addEventListener('click', e => { if (e.target.closest('a')) settingsOpen(false); });  // « À propos » : la page change
-document.addEventListener('focusin', e => { if (!setMenu.parentNode.contains(e.target)) settingsOpen(false); });
 // thème : automatique (suit le système), clair ou sombre ; le choix est mémorisé (mi-theme, absent = automatique)
 const darkMq = matchMedia('(prefers-color-scheme: dark)');
 const curTheme = () => document.documentElement.dataset.theme || (darkMq.matches ? 'dark' : 'light');
@@ -1103,6 +1168,8 @@ $('#themesw').addEventListener('click', e => { const t = e.target.closest('butto
   paintTheme(); });
 darkMq.addEventListener('change', paintTheme);
 paintTheme();
+$('#herosw').addEventListener('click', e => { const v = e.target.closest('button[data-v]')?.dataset.v; if (v && (v === 'on') !== heroOn) heroShow(v === 'on'); });
+paintHero();
 let sel = 0;
 $('#q').addEventListener('input', e => {
   const q = searchKey(e.target.value);

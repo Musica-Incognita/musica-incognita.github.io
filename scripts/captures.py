@@ -31,6 +31,8 @@ CAPTURES = [
     (REF + "mobile-artist.png", ARTIST, 400, 1000, "light", None),
     (REF + "mobile-ranking.png", RANKING, 400, 1000, "light", None),
     (REF + "mobile-filter-drawer.png", HOME, 400, 1000, "light", "#menu"),
+    (REF + "mobile-home-collapsed.png", HOME, 400, 1000, "light", "#heroTgl"),
+    (REF + "web-settings.png", HOME, 1400, 1000, "light", "#settings"),
     ("screenshots/home-en.png", "/?lang=en", 1400, 1100, "light", None),
     ("screenshots/home-fr.png", "/?lang=fr", 1400, 1100, "light", None),
 ]

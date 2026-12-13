@@ -39,7 +39,7 @@
 - Colonne des filtres : titre « Filtres » et, à droite, bouton pour la replier (flèche vers l'extérieur) ; repliée, elle
   devient un rail de `--rail-w` qui ne garde que le bouton menu (☰). Ouverture et fermeture animées en JS (largeur,
   `--dur-side`, `--ease-side` ; aucune animation si l'utilisateur réduit les animations), état mémorisé (`mi-side`).
-- Les éléments propres au mobile (bouton « Filtres », en-tête du tiroir, voile) sont masqués ; le bloc mobile les affiche.
+- Les éléments propres au mobile (bouton « Filtres », en-tête du tiroir des filtres) sont masqués ; le bloc mobile les affiche.
 
 ## Contenus
 - **Accueil** : bandeau centré, puis cartes de familles en colonnes de `--col-min` (340 px) minimum (`.cols`, `auto-fit`), écart

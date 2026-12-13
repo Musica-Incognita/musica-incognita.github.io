@@ -101,7 +101,7 @@ ne pas oublier :
   texte et les filets, `--fs` pour les aplats sous texte blanc, `--f-1` à `--f-4` pour les fonds.
 - Échelles de couleur : gris `--g-0` à `--g-7` (0 à 4 : fonds ; 5 : contour des boutons ; 6 : contour des champs ; 7 : texte secondaire), familles `--f-1` à `--f-4`, or `--gold-2` et `--gold-3`, même clarté pour un même niveau. Un petit élément qui doit ressortir (bouton, pastille, étiquette…) est toujours **deux niveaux** au-dessus de son fond, une grande surface (ligne survolée) **un seul**, en clair et en sombre : utiliser `--el`, déclaré par chaque surface, jamais un gris choisi à la main ; en clair, les boutons et pastilles sont blancs avec un contour `--btn-line` (`docs/design-system/foundations.fr.md` ; vérifié par `test_contrastes.py`).
 - Design system : décrit dans `docs/design-system/` (fondations, composants, pages, web, mobile, constats,
-  captures) : le mettre à jour après un changement de style. Couleurs de famille : attribut `data-fam` (feuille générée). Seules valeurs mesurées : `--band-h`, `--sub-h`, `--foot-h`, `--top-h` et `--title-h` (hauteurs du bandeau, de son sous-titre, du pied de page, de l'en-tête et du titre de l'accueil, du classement et de la carte, écrites en tokens de `:root` dans la feuille `#dyn` par `src/app.js`). Les tokens sont les variables CSS du bloc `:root` de `src/style.css`. Aucune valeur en dur ni
+  captures) : le mettre à jour après un changement de style. Couleurs de famille : attribut `data-fam` (feuille générée). Seules valeurs mesurées : `--band-h`, `--sub-h`, `--foot-h`, `--top-h` et `--title-h` (hauteurs du bandeau, de son sous-titre, du pied de page, de l'en-tête et du titre du classement et de la carte, écrites en tokens de `:root` dans la feuille `#dyn` par `src/app.js`). Les tokens sont les variables CSS du bloc `:root` de `src/style.css`. Aucune valeur en dur ni
   attribut `style` : échelles `--s-*` (pas de 4px), `--t-*`, `--r-sm/md/lg/pill`, `--ctl-h-*`, `--icon-*`, `--check-*`,
   graisses `--fw-*`, empilement `--z-*` (valeurs admises en dur : `docs/design-system/foundations.fr.md`).
   Réutiliser les composants (`.btn`, `.pill`, `.field`, `.card`, `.icon`, menus flottants) avec les modificateurs de
@@ -126,7 +126,7 @@ ne pas oublier :
   de « Musica Incognita » : à retélécharger avec `text=` si le nom change) (`src/static/assets/fonts/*.woff2`, `@font-face` en tête de `src/style.css`,
   licence OFL) : pas de Google Fonts ni d'autre requête vers un tiers. Une graisse ou un alphabet en plus se
   télécharge depuis l'API Google Fonts (CSS2, agent utilisateur générique) et s'ajoute aux `@font-face`.
-- Numéro de version x.y.z dans le menu « Paramètres » (`#setver`), calculé par `site_version()`
+- Numéro de version x.y.z dans le tiroir « Paramètres » (`#setver`), calculé par `site_version()`
   dans `build.py` (`stats.version`) : x.y = dernier tag git `vX.Y.0` (v1.0.0 = passage sur GitHub Pages), z = commits
   depuis ce tag. x ou y n'augmente que par la fusion d'une branche de version dans `main`, avec un tag annoté `vX.Y.0`
   sur le commit de fusion (voir « Mise en production »).

@@ -17,7 +17,7 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 
 ## Thèmes
 
-- `color-scheme: light dark` : le thème suit le système (« Auto », par défaut). Le menu « Paramètres » de l'en-tête
+- `color-scheme: light dark` : le thème suit le système (« Auto », par défaut). Le tiroir « Paramètres » de l'en-tête
   force un thème (« Clair », « Sombre » : `data-theme="light"` ou `"dark"` sur `<html>`, mémorisé dans `localStorage`
   sous `mi-theme` ; « Auto » retire les deux).
 - Chaque couleur neutre est écrite `light-dark(<clair>, <sombre>)`.
@@ -58,7 +58,7 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 | `--on-fc` | `#ffffff` | (identique) | Texte blanc sur aplat de famille foncé |
 | `--ink` | `#16161a` | (identique) | Texte encre sur aplat de famille clair |
 | `--shade` | `#000` | (identique) | Couleur de base des ombres et du voile |
-| `--scrim` | `--shade` à 47 % | (identique) | Voile derrière le tiroir des filtres (mobile) |
+| `--scrim` | `--shade` à 47 % | (identique) | Voile derrière les tiroirs : paramètres, filtres (mobile) |
 | `--logo` | `url(logo.svg)` | `url(logo.svg)` | Logo devant le titre du site (le même dans les deux thèmes) |
 
 **Échelles.** Les gris, l'or et chaque famille ont les mêmes niveaux de fond (0 à 4), à la même clarté ; seule la teinte change. Les gris continuent jusqu'à 7, avec des écarts plus grands, pour les contours et le texte :
@@ -246,7 +246,7 @@ Marge latérale du contenu : `--gutter` = `clamp(16px, 3vw, 40px)`. Marge haute 
 | `--bw-strong` | 2 px | Contour de focus clavier |
 | `--bw-accent` | 4 px | Filet de couleur sous les bandeaux de page et d'accueil |
 | `--shadow-pop` | `0 10px 30px`, `--shade` à 13 % | Menus flottants |
-| `--shadow-drawer` | `2px 0 24px`, `--shade` à 27 % | Tiroir des filtres (mobile) |
+| `--shadow-drawer` | `2px 0 24px`, `--shade` à 27 % | Tiroirs : paramètres, filtres (mobile) |
 | `--ring` | halo de 4 px, `--fg` à 8 % | Focus des champs de saisie |
 | `--focus-offset` | 2 px | Décalage du contour de focus |
 | `--underline-offset` | 3 px | Décalage du soulignement des liens |
@@ -280,14 +280,15 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--infobox-w` | 300 px | 100 % | Largeur de l'infobox (sous-genre) |
 | `--info-col-w` | 380 px | 100 % | Colonne des informations générales (fiches artiste et sous-genre) |
 | `--band-h` / `--foot-h` | mesurées | - | Hauteurs du bandeau et du pied de page, écrites par `src/app.js` (feuille `#dyn`) : hauteur du bloc collant `.pg-box` |
-| `--top-h` / `--title-h` | - | mesurées | Hauteurs de l'en-tête et du titre (accueil, classement, carte), écrites par `src/app.js` (`#dyn`) : position des bandeaux collés |
+| `--top-h` / `--title-h` | - | mesurées | Hauteurs de l'en-tête et du titre (classement, carte), écrites par `src/app.js` (`#dyn`) : position des bandeaux collés |
 | `--cut-lines` | - | 5 | Lignes affichées du sous-titre de la recherche filtrée |
 | `--list-lines` | - | 3 | Lignes de classements affichées dans le sous-titre du classement |
 | `--intro-fs` | - | 14 px au plus | Taille de la première ligne de ce sous-titre : tient sur une ligne dans toutes les langues |
 | `--foot-sep` | 28 px | 28 px au plus | Largeur d'un « \| » entre deux liens du pied de page, espace compris ; se réduit quand la ligne est trop longue |
 | `--foot-fs` | - | 12 px au plus | Taille des liens du pied de page : plus petite seulement sous 350 px environ, pour rester sur une ligne |
 | `--pg-w` | 82 px | 82 px | Largeur des boutons de page du classement, celle du plus large (« 901-1000 ») |
-| `--pg-gap` | - | 4 à 8 px | Écart entre ces boutons, quatre par rangée |
+| `--pg-min-w` | 60 px | 60 px | Plus petite largeur d'une centaine dans la bande défilante des pages du classement |
+| `--pg-third` | un tiers | un tiers | Largeur d'une centaine dans cette bande, entre `--pg-min-w` et `--pg-w` : trois à la fois sur un téléphone |
 | `--name-pad` | ≈ 27px | - | Mobile, fiche artiste sans groupe ni membre à afficher : marge au-dessus et au-dessous du nom (place de la ligne vide partagée) |
 | `--info-unit` | calcul | 0 | Part de hauteur d'une ligne de texte de l'infobox de la fiche artiste (bloc en 10 parts) |
 | `--cap-p` | `--s-4` moins la moitié de `--sub-h`, plus `--cap-more` ; entre `--s-1` et `--s-4` | `--s-4` | Marge haute et basse de la légende de l'infobox |
@@ -297,8 +298,6 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--v-lines` | 1 | 1 | Lignes de texte réservées par valeur de l'infobox de la fiche artiste (2 sur `tr.l2`) |
 | `--crumb-shift` | `--gutter` / -2 | idem | Retrait du fil d'Ariane à gauche du titre dans les bandeaux de page |
 | `--alb-p` | ½ `--gutter` | `--gutter` | Marge intérieure des listes en pleine largeur : listes `ol.al`, tableaux `.tall` et `.rk` (pas sur mobile) |
-| `--set-w` | 306 px | 306 px | Menu « Paramètres », même largeur dans toutes les langues (la plus longue, l'espagnol, sur une ligne par réglage) |
-| `--set-ctl-w` | 193 px | 193 px | Choix du menu « Paramètres » (thème, langue, écoute) : même largeur dans toutes les langues |
 | `--rk-pos-w` | 30 em | (cartes) | Colonne « Positions dans les classements » du classement agrégé |
 | `--rk-pos-lines` | 3 | (cartes) | Hauteur minimale d'une ligne du classement agrégé, en lignes de positions |
 | `--wt-lines` | 2 | (cartes) | Hauteur minimale d'une ligne des tableaux d'artistes et de sous-genres, en lignes de texte |
@@ -315,7 +314,7 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--clip-lines` | 2 | idem | Lignes visibles d'un bloc coupé `.clip` fermé |
 | `--inline-ico-size`, `--inline-ico-shift` | 1 em, −0,14 em | idem | Icône de composition : hauteur et décalage vertical |
 | `--star-shift` | −0,22 em | idem | Étoile des albums classés dans le texte : décalage vertical (centrée à l'œil sur « Titre (année) ») |
-| `--dur` | 0,2 s | 0,2 s | Durée des transitions (chevrons, tiroir) |
+| `--dur` | 0,2 s | 0,2 s | Durée des transitions (chevrons, tiroirs) |
 
 ## Empilement (z-index)
 
@@ -324,8 +323,8 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--z-sticky` | 4 | Filet de famille collé sous l'en-tête (`.ph-line`) |
 | `--z-header` | 5 | En-tête collant |
 | `--z-menu` | 10 | Menus flottants (suggestions, listes à choix multiples) |
-| `--z-scrim` | 15 | Voile du tiroir (mobile) |
-| `--z-drawer` | 20 | Tiroir des filtres (mobile) |
+| `--z-scrim` | 15 | Voile des tiroirs |
+| `--z-drawer` | 20 | Tiroirs : paramètres, filtres (mobile) |
 
 ## Valeurs admises en dur
 

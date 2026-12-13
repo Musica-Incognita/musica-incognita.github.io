@@ -15,11 +15,11 @@ d'historique, `state.from`, donc gardée au rechargement et par Précédent / Su
 
 ## Accueil `#/`
 1. Bandeau d'accueil `.hero` : titre « Écoute ce que tu ne connais pas encore. », introduction, note, quatre chiffres
-   clés, filet arc-en-ciel.
+   clés, filet arc-en-ciel ; peut être replié sur les chiffres.
 2. Mur des familles : trois colonnes fixes de sept cartes `.portal`, chacune dans sa couleur.
 
 Capture : [web-home.png](screenshots/web-home.png), [web-home-dark.png](screenshots/web-home-dark.png),
-[mobile-home.png](screenshots/mobile-home.png).
+[mobile-home.png](screenshots/mobile-home.png), [mobile-home-collapsed.png](screenshots/mobile-home-collapsed.png).
 
 ## Recherche filtrée (accueil avec filtres)
 1. Titre « Recherche filtrée » et résumé des filtres avec le nombre d'artistes.
@@ -92,7 +92,9 @@ Capture : [web-artist.png](screenshots/web-artist.png), [web-artist-dark.png](sc
    lignes de positions (`--rk-pos-lines`), titre de l'album en `--t-md` ; tableau sur toute la largeur de la page, contenu à `--alb-p` des bords (sauf mobile) ; ligne survolée teintée (`--g-1`, comme tous les `table.wt`).
 3. Pagination `nav.pager`, centrée, au-dessus et au-dessous du tableau : un bouton `.btn.sz-sm` par centaine, tous de la même largeur (`--pg-w`), étiqueté par
    centaine (« 1-100 », « 101-200 »… ; avec des filtres, les rangs globaux couverts, « 3-510 »), page courante en `.solid` avec `aria-current="page"` ; page gardée dans
-   l'adresse (`?page=2`), remise à 1 quand les filtres changent. Depuis la barre du bas, retour à celle du haut.
+   l'adresse (`?page=2`), remise à 1 quand les filtres changent. Depuis la barre du bas, retour à celle du haut. Toujours sur une ligne : quand les dix centaines n'y tiennent
+   pas (moins de 892 px, requête de conteneur), deux flèches apparaissent à chaque bout (`.nav` : première et
+   précédente, suivante et dernière ; désactivées s'il n'y a pas de page de ce côté) et les centaines défilent entre elles (`.pg-strip`), celle en cours au milieu (`stripAt()`), les autres sans contour ni fond, comme `.quiet`.
 
 Aucune note ni explication du calcul sur cette page, par choix éditorial.
 
@@ -123,7 +125,7 @@ Capture : [web-ranking.png](screenshots/web-ranking.png), [mobile-ranking.png](s
 3. Tableaux `table.wt` : sources (MusicBrainz, Wikipédia, gueuleuses.com, liens d'écoute), classements d'albums (lien
    vers chaque liste, adresse dans `data/chart-lists.json`), licences.
 
-Liens vers cette page : pied de page de toutes les pages (`.foot-nav`) et menu « Paramètres ». Numéro de version dans le menu « Paramètres » (« Version x.y.z » : `stats.version`, calculé par `site_version()` dans `build.py` à partir des tags git). Pas
+Liens vers cette page : pied de page de toutes les pages (`.foot-nav`) et tiroir « Paramètres ». Numéro de version dans le tiroir « Paramètres » (« Version x.y.z » : `stats.version`, calculé par `site_version()` dans `build.py` à partir des tags git). Pas
 d'explication du calcul du classement ici non plus.
 
 ## API `#/api` (`/api/`)

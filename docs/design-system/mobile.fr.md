@@ -3,7 +3,7 @@
 *[English](mobile.md) · Français*
 
 Tout ce qui n'est pas listé ici est identique à l'ordinateur. Règles dans le bloc `@media (max-width:800px)` de
-`src/style.css` : c'est le seul point de rupture. Les éléments propres au mobile (`.mob`, `.drawer-top`, `#ov`) sont
+`src/style.css` : c'est le seul point de rupture. Les éléments propres au mobile (`.mob`, `aside .drawer-top`) sont
 masqués par défaut et affichés dans ce bloc.
 
 | Accueil | Tiroir des filtres | Sous-genre | Classement |
@@ -27,7 +27,7 @@ masqués par défaut et affichés dans ce bloc.
   recherche, qui prend le reste ; ses suggestions occupent toute la largeur de l'écran. Tant que la recherche a le focus,
   le nom du site se replie en `--dur` (le logo reste) et la recherche s'élargit ; l'inverse en la quittant (sans animation si l'utilisateur réduit les animations).
 - Ligne 2 : cinq pastilles à icône seule de même largeur, qui se partagent toute la ligne, à `--s-2` l'une de l'autre : « Filtres »
-  (avec badge du nombre de filtres actifs : pastille `--link`), « Artiste au hasard », « Classement », « Carte », « Paramètres » (menu aligné à droite sous le bouton).
+  (avec badge du nombre de filtres actifs : pastille `--link`), « Artiste au hasard », « Classement », « Carte », « Paramètres » (même tiroir que sur ordinateur).
 - Masqués : le bouton ☰, les libellés de « Classement », « Carte » et « Artiste au hasard », la touche `/`.
 - Champs en `--t-lead` (16 px), pour éviter le zoom automatique d'iOS ; texte d'aide en `--t-ui`.
 
@@ -46,12 +46,14 @@ masqués par défaut et affichés dans ce bloc.
   titres « Albums incontournables » et « Artistes proches » centrés. Artiste sans groupe ni membre à afficher : nom centré
   en hauteur dans le bandeau, qui garde la même hauteur.
 - Famille, sous-genre, artiste et recherche filtrée : le bandeau entier (`.ph.stay`, avec son filet) reste collé sous l'en-tête au défilement, sans aucun mouvement.
-- Accueil : une seule colonne de cartes ; chiffres clés plus serrés (`--s-4`). Au défilement, le titre ne bouge pas, l'introduction glisse dessous, puis les chiffres clés se collent sous le titre ; les deux restent visibles au-dessus des cartes.
+- Accueil : une seule colonne de cartes ; chiffres clés plus serrés (`--s-4`). Au défilement, le bandeau passe de déplié à replié : titre et introduction sortent de l'écran, seuls les chiffres clés se collent sous l'en-tête, au-dessus des cartes. Le triangle pointe alors vers le bas : il ramène en haut, bandeau déplié.
 - Bandeaux collés : pas sur un écran de moins de 480 px de haut (téléphone couché), qu'ils rempliraient.
-- Classement et carte du monde : comme l'accueil, le fil d'Ariane et le titre ne bougent pas, le sous-titre glisse dessous, puis le filet
+- Classement et carte du monde : le fil d'Ariane et le titre ne bougent pas, le sous-titre glisse dessous, puis le filet
   multicolore (`.ph-line.rainbow`) se colle sous le titre (`.ph.roll`, `.ph-t`).
 - Classement : sous-titre sur quatre lignes, la présentation sur une (`.intro`, `--intro-fs`), puis `--list-lines` (3) lignes de classements, les
-  plus longs d'abord, coupées par « … » (ils sont tous sur la page « À propos ») ; boutons de page quatre par rangée (`--pg-gap`).
+  plus longs d'abord, coupées par « … » après le dernier nom qui tient en entier (`listsClip()` ; ils sont tous sur la page « À propos ») ; pages sur une ligne :
+  flèches « première » et « précédente » au bord gauche, « suivante » et « dernière » au bord droit, et entre elles les centaines, trois à la
+  fois, qui défilent au doigt.
 - Recherche filtrée : sous-titre (liste des filtres) coupé à `--cut-lines` (5) lignes, avec « … » ; les filtres sont dans le tiroir.
 - **Infobox** : ne flotte plus, pleine largeur, au-dessus du texte.
 - **Tableaux en fiches** : chaque ligne devient une carte (bordure `--line`, rayon `--r-md`, fond `--box`, marge
