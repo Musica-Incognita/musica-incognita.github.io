@@ -230,6 +230,11 @@ class Interface(PageTest):
             self.assertEqual([round(t), round(e)], [retrait, retrait], largeur)
             self.assertLessEqual(self.js("document.documentElement.scrollWidth - innerWidth"), 0)
             if largeur > 800:
+                self.open("/family/jazz/?lang=fr")
+                ecarts = self.js("""[...document.querySelectorAll('#main .tbl, #main ol.al')].map(x => { const r = x.getBoundingClientRect();
+                  return [r.left - document.querySelector('aside').getBoundingClientRect().right, document.documentElement.clientWidth - r.right].map(Math.round); })""")
+                self.assertEqual(len(ecarts), 3)
+                self.assertLessEqual(max(abs(v) for e in ecarts for v in e), 1, ecarts)
                 self.open("/ranking/?lang=fr")
                 g, d, e = self.js("""(() => { const b = s => document.querySelector(s).getBoundingClientRect(), r = b('table.rk tr:nth-child(2)');
                   return [r.left - b('aside').right, document.documentElement.clientWidth - r.right, r.right - b('table.rk tr:nth-child(2) .ls').right]; })()""")

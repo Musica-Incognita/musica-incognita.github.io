@@ -300,9 +300,9 @@ Variants:
   Mobile: reserved lines of text plus `--s-6`.
 
 ## Numbered album lists `ol.al`
-- One row per album, `--line` bottom rule, `--s-7` left indent.
-- Number in Archivo 700 `--t-lead`, the family's `--fc` colour, right-aligned on `--s-5`.
-- Artist and subgenre pages: the list takes the full width of its area, up to the filter column and the infobox (the edges of the screen on mobile); rules and hover
+- One row per album, `--line` bottom rule.
+- Number in Archivo 700 `--t-lead`, the family's `--fc` colour, on `--s-5`.
+- The list takes the full width of its area, up to the filter column and the infobox (the edges of the screen on mobile); rules and hover
   background go to the edges, the content keeps `--alb-p` on each side, aligned with the section heading (numbers left-aligned).
 - Grid row: album (`.al-t`: title, year, artist…) on the left, listening links at the end of the row, centred vertically
   on the album and its line of rankings, like the number (`grid-template-areas` areas, `align-self:center`; on mobile, on the album's line, with the rankings

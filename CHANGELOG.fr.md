@@ -18,8 +18,8 @@ chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres �
 - Artistes, sous-genres et familles seulement : les albums, qui n'ont pas de page, ne sont plus proposés.
 
 **Listes d'albums**
-- Albums incontournables d'un artiste, discographie de base d'un sous-genre et classement des albums sur toute la largeur,
-  jusqu'aux bords au survol d'une ligne.
+- Albums incontournables d'un artiste, discographie de base d'un sous-genre, tableaux d'une famille et classement des
+  albums sur toute la largeur, jusqu'aux bords au survol d'une ligne.
 
 **En-tête**
 - Recherche et boutons de la même hauteur.

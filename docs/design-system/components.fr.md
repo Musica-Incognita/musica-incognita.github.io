@@ -302,9 +302,9 @@ Variantes :
   grande part de la hauteur de celui-ci (`--sub-h`). Mobile : lignes de texte réservées plus `--s-6`.
 
 ## Listes d'albums numérotées `ol.al`
-- Une ligne par album, filet bas `--line`, retrait gauche `--s-7`.
-- Numéro en Archivo 700 `--t-lead`, couleur de la famille `--fc`, aligné à droite sur `--s-5`.
-- Fiches artiste et sous-genre : la liste prend toute la largeur de sa zone, jusqu'à la colonne des filtres et à l'infobox (les bords de l'écran sur mobile) ; filets et fond de
+- Une ligne par album, filet bas `--line`.
+- Numéro en Archivo 700 `--t-lead`, couleur de la famille `--fc`, sur `--s-5`.
+- La liste prend toute la largeur de sa zone, jusqu'à la colonne des filtres et à l'infobox (les bords de l'écran sur mobile) ; filets et fond de
   survol vont jusqu'aux bords, le contenu garde `--alb-p` de chaque côté, aligné sur le titre de la section (numéros à gauche).
 - Ligne en grille : album (`.al-t` : titre, année, artiste…) à gauche, liens d'écoute en fin de ligne, centrés
   verticalement sur l'album et sa ligne de classements, comme le numéro (zones `grid-template-areas`, `align-self:center` ; sur mobile, sur la ligne de l'album, classements

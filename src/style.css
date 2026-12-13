@@ -92,7 +92,7 @@
      en-tête, bandeau, pied) moins la légende, en 10 parts (2 lignes à 1 ligne, 4 à 2 lignes ; la hauteur d'une case
      compte son filet). Sous-titre du bandeau (--sub-h, groupes ou membres) : la légende cède en marges (moins --cap-more)
      presque toute sa hauteur, les lignes gardent la même hauteur pour tous */
-  --info-unit:calc((var(--viewport-h) - var(--header-h) - var(--band-h) - var(--foot-h) - var(--cap-h)) / 10);--sub-h:0px;--cap-more:var(--s-1);--cap-p:clamp(var(--s-1),var(--s-4) - var(--sub-h) / 2 + var(--cap-more),var(--s-4));--cap-h:calc(2 * var(--cap-p) + var(--t-lg) * var(--lh-snug));--name-pad:calc((var(--s-4) + var(--s-1) + var(--t-ui) * var(--lh-body) + var(--s-3)) / 2);--band-h:0px;--foot-h:0px;--crumb-shift:calc(var(--gutter) / -2);--alb-p:calc(var(--gutter) + var(--crumb-shift));--set-w:288px;--rk-pos-w:30em;--rk-pos-lines:3;--wt-lines:2;--rk-bleed:calc(-1 * var(--gutter));--gutter:clamp(16px,3vw,40px);
+  --info-unit:calc((var(--viewport-h) - var(--header-h) - var(--band-h) - var(--foot-h) - var(--cap-h)) / 10);--sub-h:0px;--cap-more:var(--s-1);--cap-p:clamp(var(--s-1),var(--s-4) - var(--sub-h) / 2 + var(--cap-more),var(--s-4));--cap-h:calc(2 * var(--cap-p) + var(--t-lg) * var(--lh-snug));--name-pad:calc((var(--s-4) + var(--s-1) + var(--t-ui) * var(--lh-body) + var(--s-3)) / 2);--band-h:0px;--foot-h:0px;--crumb-shift:calc(var(--gutter) / -2);--alb-p:calc(var(--gutter) + var(--crumb-shift));--set-w:288px;--rk-pos-w:30em;--rk-pos-lines:3;--wt-lines:2;--gutter:clamp(16px,3vw,40px);
   --search-w:720px;--col-min:340px;--text-w:72ch;--label-w:40%;--menu-h:280px;--sugg-h:60vh;--drawer-w:min(330px,86vw);
   --hero-pad:clamp(var(--s-6),3.5vw,var(--s-9));--chev:6px;--chev-gap:5px;--chev-bw:1.6px;--chev-rot:45deg;--clip-lines:2;--inline-ico-shift:-.14em;--star-shift:-.22em;--inline-ico-size:1em;--viewport-h:100vh;
   --dur:.2s;--dur-side:.3s;--ease-side:cubic-bezier(.2,.7,.2,1);
@@ -441,7 +441,7 @@ table.rk td.p{width:var(--rk-pos-w);font-size:var(--t-xs);color:var(--mut)}
 table.rk td.p{height:calc(var(--rk-pos-lines) * var(--t-xs) * var(--lh-body) + var(--row-p,var(--s-3)) + var(--row-p,var(--s-3)))}  /* hauteur d'une cellule = minimum, marges comprises */
 table.rk td.t{font-size:var(--t-md)}
 /* tableau élargi dans les marges de la page, d'un bord à l'autre */
-.tbl:has(>table.rk){margin-inline:var(--rk-bleed)}
+.tbl:has(>table.wide){margin-inline:calc(-1 * var(--gutter))}
 table.rk td{vertical-align:middle}
 /* colonne des liens d'écoute, en fin de ligne (classement agrégé, tableaux d'artistes) */
 table.wt td.lk{width:1%;white-space:nowrap;text-align:right}
@@ -484,9 +484,6 @@ h3.sec{margin-left:var(--crumb-shift)}
 /* fiche artiste : l'album recommandé prime sur le nom de la catégorie (titre de section petit, album grand) */
 .art-s>h3{font-size:var(--t-lead)}
 .art-s ol.al li{font-size:var(--t-md)}
-.pg-main ol.al{margin-inline:calc(-1 * var(--gutter))}  /* toute la largeur de la zone ; le contenu garde --alb-p de chaque côté */
-.art-s ol.al li{padding-inline:calc(var(--alb-p) + var(--s-7)) var(--alb-p)}
-.art-s ol.al li::before{left:var(--alb-p);justify-content:flex-start;text-align:left}  /* numéro aligné sur le titre de la section */
 #albMore{margin-left:calc(var(--alb-p) - var(--gutter))}
 .art-s .al-t{font-weight:var(--fw-light)}  /* année ; le titre a sa graisse */
 .art-s ol.al i,.art-s ol.al li::before{font-size:var(--t-lg)}
@@ -497,9 +494,10 @@ h3.sec{margin-left:var(--crumb-shift)}
 .card>.card-b{padding:var(--k-py,var(--s-3)) var(--k-px,var(--s-4))}
 .card.plain>.card-h{background:none;color:var(--fg)}
 /* ---------- listes d'albums numérotées ---------- */
-ol.al{margin:var(--s-2) 0 var(--s-3);padding:0;list-style:none;counter-reset:al;overflow:hidden}
-ol.al li{position:relative;display:grid;grid-template-columns:1fr auto;column-gap:var(--s-3);align-items:baseline;padding:var(--item-p,var(--s-2)) var(--s-2) var(--item-p,var(--s-2)) var(--s-7);border-bottom:var(--bw) solid var(--line);counter-increment:al}
-ol.al li::before{content:counter(al);position:absolute;left:0;top:var(--item-p,var(--s-2));width:var(--s-5);text-align:right;font:var(--fw-bold) var(--t-lead)/var(--lh-body) var(--disp);color:var(--fc);font-variant-numeric:tabular-nums}
+/* toute la largeur de la zone ; le contenu garde --alb-p de chaque côté, numéros alignés sur le titre de la section */
+ol.al{margin:var(--s-2) calc(-1 * var(--gutter)) var(--s-3);padding:0;list-style:none;counter-reset:al;overflow:hidden}
+ol.al li{position:relative;display:grid;grid-template-columns:1fr auto;column-gap:var(--s-3);align-items:baseline;padding:var(--item-p,var(--s-2)) var(--alb-p) var(--item-p,var(--s-2)) calc(var(--alb-p) + var(--s-7));border-bottom:var(--bw) solid var(--line);counter-increment:al}
+ol.al li::before{content:counter(al);position:absolute;left:var(--alb-p);top:var(--item-p,var(--s-2));width:var(--s-5);font:var(--fw-bold) var(--t-lead)/var(--lh-body) var(--disp);color:var(--fc);font-variant-numeric:tabular-nums}
 ol.al i{font-size:var(--t-lead);font-weight:var(--fw-medium);font-style:normal}
 /* album (.al-t) à gauche, liens d'écoute en fin de ligne ; album survolé en surbrillance */
 ol.al li:hover{background:var(--g-1)}
@@ -511,7 +509,7 @@ ol.al li:has(>.al-c:not([hidden]),>.al-s)>.al-t{grid-area:t}
 ol.al li:has(>.al-c:not([hidden]),>.al-s)>:is(.al-c,.al-s){grid-area:c}
 ol.al li:has(>.al-c:not([hidden]),>.al-s)>.ls{grid-area:ls;align-self:center}
 /* numéro centré verticalement lui aussi (sur toute la hauteur de la ligne, marges comprises) */
-ol.al li:has(>.al-c:not([hidden]),>.al-s)::before{top:0;bottom:0;display:flex;align-items:center;justify-content:flex-end}
+ol.al li:has(>.al-c:not([hidden]),>.al-s)::before{top:0;bottom:0;display:flex;align-items:center}
 /* fiche artiste : badges de classement sur leur propre ligne, sous l'album et son lien d'écoute */
 .al-c{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:var(--s-1);margin-top:var(--s-1)}
 .al-c .tag{margin:0}
@@ -647,7 +645,7 @@ ol.al.plain li::before{content:none}
   table.wt td.lk{text-align:left;padding-top:var(--s-2)}
   table.wt td.t{font-size:var(--t-lead)}
   table.rk .eq{display:inline;margin-right:var(--s-2)}
-  .tbl:has(>table.rk){margin-inline:0}  /* mobile : cartes dans la largeur de la page */
+  .tbl:has(>table.wide){margin-inline:0}  /* mobile : cartes dans la largeur de la page */
   table.rk td.p{width:auto}
   table.rk td.p{height:auto}
 }
@@ -676,9 +674,9 @@ ol.al.plain li::before{content:none}
      liste des albums, que le défilement couperait sinon */
   .pg-main:has(>.art-s){display:flex;flex-direction:column;margin-left:calc(-1 * var(--gutter));padding:var(--s-6) var(--s-6) var(--s-5) var(--gutter);min-height:0;overflow-y:auto}
   .pg-main ol.al{margin-right:calc(-1 * var(--s-6))}
-  /* classement agrégé : lignes d'un bord à l'autre, contenu en retrait */
-  table.rk :is(th,td):first-child{padding-left:var(--alb-p)}
-  table.rk :is(th,td):last-child{padding-right:var(--alb-p)}
+  /* tableaux larges (classement, famille) : lignes d'un bord à l'autre, contenu en retrait */
+  table.wide :is(th,td):first-child{padding-left:var(--alb-p)}
+  table.wide :is(th,td):last-child{padding-right:var(--alb-p)}
   /* les albums gardent au moins la moitié haute (plus --s-6 sous « Afficher plus » quand ils la remplissent : le bouton
      reste plus près des albums que du titre suivant) ; les artistes proches prennent le reste et ne grandissent que
      vers le bas : « Artistes proches » est au milieu de la zone et ne bouge pas quand on déplie ses artistes */

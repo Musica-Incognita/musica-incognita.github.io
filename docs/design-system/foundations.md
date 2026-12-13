@@ -284,12 +284,11 @@ The three scales `--ctl-h-*`, `--icon-*` and `--check-*` feed the xs to xl sizes
 | `--cap-h` | computed | computed | Height of that caption, taken off the block before it is shared out |
 | `--v-lines` | 1 | 1 | Lines of text reserved per value in the artist page infobox (2 on `tr.l2`) |
 | `--crumb-shift` | `--gutter` / -2 | same | Outdent of the breadcrumb to the left of the title in page bands |
-| `--alb-p` | ½ `--gutter` | `--gutter` | Side padding of full-width lists: albums on the artist and subgenre pages, aggregate ranking (not on mobile) |
+| `--alb-p` | ½ `--gutter` | `--gutter` | Side padding of full-width lists: `ol.al` lists, `table.wt.wide` (not on mobile) |
 | `--set-w` | 288 px | 288 px | “Settings” menu, same width in every language (the longest, Spanish, fits each setting on one line) |
 | `--rk-pos-w` | 30 em | (cards) | “Positions in the rankings” column of the aggregate ranking |
 | `--rk-pos-lines` | 3 | (cards) | Minimum height of a row in the aggregate ranking, in lines of positions |
 | `--wt-lines` | 2 | (cards) | Minimum height of a row in artist and subgenre tables, in lines of text |
-| `--rk-bleed` | −`--gutter` | 0 | How far the aggregate ranking extends into the page margins |
 | `--search-w` | 720 px | (full width) | Maximum width of the search |
 | `--col-min` | 340 px | (one column) | Minimum width of a column of cards on the home page |
 | `--text-w` | 72 ch | 72 ch | Maximum width of a lead |

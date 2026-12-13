@@ -18,7 +18,7 @@ number counts the commits published since that tag (see the site's â€œSettingsâ€
 - Artists, subgenres and families only: albums, which have no page, are no longer suggested.
 
 **Album lists**
-- Essential albums of an artist, core discography of a subgenre and album ranking across the full width, up to the edges when a row is hovered.
+- Essential albums of an artist, core discography of a subgenre, tables of a family and album ranking across the full width, up to the edges when a row is hovered.
 
 **Header**
 - Search field and buttons of the same height.
