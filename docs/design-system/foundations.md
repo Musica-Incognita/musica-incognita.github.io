@@ -234,7 +234,7 @@ Side margin of the content: `--gutter` = `clamp(16px, 3vw, 40px)`. Top margin of
 | `--r-sm` | 6 px | Menu options, `/` key |
 | `--r-md` | 12 px | Floating menus, family cards, infobox, filter band, mobile cards |
 | `--r-lg` | 16 px | lg and xl `.card` cards (reserved) |
-| `--r-pill` | 18 px | Buttons, fields, pills, language selector (its segments: `--s-0` less, to stay parallel) |
+| `--r-pill` | 20 px | Buttons, fields, pills, language selector (its segments: `--s-0` less, to stay parallel) |
 | `--bw` | 1 px | Borders and rules |
 | `--bw-strong` | 2 px | Keyboard focus outline |
 | `--bw-accent` | 4 px | Coloured rule under the page and home page bands |
