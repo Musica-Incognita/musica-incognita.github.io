@@ -172,6 +172,11 @@ class Interface(PageTest):
         expect(liste.locator("li:visible")).to_have_count(total)
         bouton.click()
         expect(liste.locator("li:visible")).to_have_count(visibles)
+        # alignées sur leur titre, même marge à droite jusqu'à la colonne d'informations
+        g, d, titre = self.js("""(() => { const r = s => document.querySelector(s).getBoundingClientRect(), u = r('#famList');
+          return [u.left - r('aside').right, r('.infobox').left - u.right, u.left - document.querySelector('#famList').previousElementSibling.getBoundingClientRect().left]; })()""")
+        self.assertLessEqual(abs(g - d), 1)
+        self.assertLessEqual(abs(titre), 1)
 
     def test_artistes_proches_replies_sur_trois_lignes(self):
         # liens éditoriaux et même scène dans une seule liste, repliée sur 3 lignes ; « Afficher plus » montre le reste

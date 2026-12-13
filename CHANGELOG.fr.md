@@ -21,6 +21,9 @@ chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres �
 - Albums incontournables d'un artiste, discographie de base d'un sous-genre, tableaux d'une famille et classement des
   albums sur toute la largeur, jusqu'aux bords au survol d'une ligne.
 
+**Page d'un sous-genre**
+- Pastilles des « Autres genres » alignées sur leur titre et sur toute la largeur disponible.
+
 **Page d'une famille**
 - 10 premiers artistes clés, les autres derrière « Afficher tout ».
 

@@ -192,7 +192,7 @@ Variantes :
   service ouvre sa recherche et le retient pour tous les albums. Fermé par Échap (focus rendu au bouton), un clic
   ailleurs, un second clic sur le bouton ou le focus hors du menu.
 - **Liste en ligne** `ul.inl` : pastilles md, même fond et même contour que les boutons, texte `--fg`, précision en `<small>` `--mut`
-  (artistes proches : genre, sur une deuxième ligne). Artistes proches (`#simList`) : pastilles à leur largeur naturelle, espacement fixe `--s-2`, alignées à gauche ; pas d'icône quand la composition n'est pas vérifiée ; liste alignée sur son titre, même marge à droite. Une pastille plus large que l'écran est coupée par « … », jamais de défilement latéral. Repliable sur `FOLD_ROWS` (3) lignes par `foldRows()` (`app.js`) : pastilles
+  (artistes proches : genre, sur une deuxième ligne). Artistes proches (`#simList`) et autres genres de la famille (`#famList`) : pastilles à leur largeur naturelle, espacement fixe `--s-2`, alignées à gauche ; pas d'icône quand la composition n'est pas vérifiée ; liste alignée sur son titre, même marge à droite. Une pastille plus large que l'écran est coupée par « … », jamais de défilement latéral. Repliable sur `FOLD_ROWS` (3) lignes par `foldRows()` (`app.js`) : pastilles
   au-delà masquées (`li[hidden]`), bouton `.all` « Afficher plus (n) » / « Réduire », recalculé quand la largeur change.
 
 ## Colonne des filtres (`aside`)

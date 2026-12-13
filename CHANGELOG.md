@@ -20,6 +20,9 @@ number counts the commits published since that tag (see the site's “Settings�
 **Album lists**
 - Essential albums of an artist, core discography of a subgenre, tables of a family and album ranking across the full width, up to the edges when a row is hovered.
 
+**Subgenre page**
+- “Other genres” pills aligned with their heading and using all the available width.
+
 **Family page**
 - First 10 key artists, the others behind “Show all”.
 
