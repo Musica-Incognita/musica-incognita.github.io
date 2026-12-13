@@ -50,7 +50,7 @@ def body(I, fr):
     H.append('<h3>' + L('Fields', 'Champs') + ' <small>· .field, .search</small></h3>')
     for z in S:
         H.append(row(f'.field.sz-{z}', f'<input class="field sz-{z}" placeholder="{L("Search for a country…", "Rechercher un pays…")}">'))
-    H.append(row(L('.search (lg by default)', '.search (lg par défaut)'), f'<div class="search">{I["mag"]}<input placeholder="{L("Search for an artist, album or subgenre…", "Chercher un artiste, un album, un sous-genre…")}"></div>'))
+    H.append(row(L('.search (lg by default)', '.search (lg par défaut)'), f'<div class="search">{I["mag"]}<input placeholder="{L("Search for an artist or subgenre…", "Chercher un artiste, un sous-genre…")}"></div>'))
     H.append(row('.search.sz-sm', f'<div class="search sz-sm">{I["mag"]}<input placeholder="{L("Search…", "Chercher…")}"></div>'))
     H.append(L('<h3>Checkboxes</h3>', '<h3>Cases à cocher</h3>'))
     H.append(row(L('Sizes', 'Tailles'), ''.join(f'<label class="chk sz-{z} row"><input type="checkbox" checked> {z}</label>' for z in S)))

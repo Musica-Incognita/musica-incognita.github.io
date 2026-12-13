@@ -171,7 +171,7 @@
  "header.random_artist": "Artiste au hasard",
  "header.random_title": "Un artiste au hasard dans toute la base",
  "header.search_label": "Recherche",
- "header.search_placeholder": "Chercher un artiste, un album, un sous-genre…",
+ "header.search_placeholder": "Chercher un artiste, un sous-genre…",
  "header.version": "Version {v}",
  "home.fig_albums": {
   "one": "album",
@@ -229,7 +229,6 @@
   "one": "Afficher la suite ({n} sous-genre)",
   "other": "Afficher la suite ({n} sous-genres)"
  },
- "search.album_by": "album de {artist}",
  "search.family": "famille",
  "search.subgenre": "sous-genre",
  "settings.listen": "Écoute",

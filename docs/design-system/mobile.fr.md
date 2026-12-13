@@ -18,7 +18,7 @@ masqués par défaut et affichés dans ce bloc.
 ┌───────────────────────────────────────────────┐
 │ ◉ Musica                        ★   ◍   ⚙     │
 │   Incognita                                   │
-│ ⚟ [ 🔍 Chercher un artiste, un album…  ]  ⚄   │
+│ ⚟ [ 🔍 Chercher un artiste…            ]  ⚄   │
 └───────────────────────────────────────────────┘
 ```
 - Grille de 5 colonnes, hauteur automatique, marges `--s-3` sur les côtés, 15 px en haut et 14 px en bas (plus le filet) : 130 px en tout. La page (`body` en colonne) remplit l'écran visible

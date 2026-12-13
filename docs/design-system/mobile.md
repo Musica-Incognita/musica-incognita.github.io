@@ -18,7 +18,7 @@ shown in that block.
 ┌───────────────────────────────────────────────┐
 │ ◉ Musica                        ★   ◍   ⚙     │
 │   Incognita                                   │
-│ ⚟ [ 🔍 Search for an artist, album…    ]  ⚄   │
+│ ⚟ [ 🔍 Search for an artist…           ]  ⚄   │
 └───────────────────────────────────────────────┘
 ```
 - 5-column grid, automatic height, `--s-3` side margins, 15 px at the top and 14 px at the bottom (plus the rule): 130 px in all. The page (`body` as a column) fills the visible screen

@@ -171,7 +171,7 @@
  "header.random_artist": "Random artist",
  "header.random_title": "A random artist from the whole database",
  "header.search_label": "Search",
- "header.search_placeholder": "Search for an artist, album or subgenre…",
+ "header.search_placeholder": "Search for an artist or subgenre…",
  "header.version": "Version {v}",
  "home.fig_albums": {
   "one": "album",
@@ -229,7 +229,6 @@
   "one": "Show more ({n} subgenre)",
   "other": "Show more ({n} subgenres)"
  },
- "search.album_by": "album by {artist}",
  "search.family": "family",
  "search.subgenre": "subgenre",
  "settings.listen": "Listen on",

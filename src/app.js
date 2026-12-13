@@ -1036,10 +1036,10 @@ $('#burger').onclick = () => {
 $('#close').onclick = $('#ov').onclick = () => drawer(false, true);
 
 // ---------- recherche ----------
+// ce qui a une page : artistes, sous-genres, familles (pas les albums)
 const IDX = [];
 function buildIdx() { IDX.length = 0;
-DB.artists.forEach(a => { IDX.push({ k: searchKey(a.name), h: '#/artist/' + a.id, l: `${esc(a.name)} <span class="meta">· ${esc(S[a.subs[0]].name)}</span>` });
-  a.albums.forEach(x => IDX.push({ k: searchKey(x.t), h: '#/artist/' + a.id, l: `${esc(x.t)} <span class="meta">· ${T('search.album_by', { artist: esc(a.name) })}</span>`, w: 1 })); });
+DB.artists.forEach(a => IDX.push({ k: searchKey(a.name), h: '#/artist/' + a.id, l: `${esc(a.name)} <span class="meta">· ${esc(S[a.subs[0]].name)}</span>` }));
 DB.subgenres.forEach(s => IDX.push({ k: searchKey(s.name), h: '#/subgenre/' + s.id, l: `<b>${esc(s.name)}</b> <span class="meta">· ${T('search.subgenre')} (${esc(F[s.family].name)})</span>`, w: -1 }));
 DB.families.forEach(f => IDX.push({ k: searchKey(f.name), h: '#/family/' + f.id, l: `<b>${esc(f.name)}</b> <span class="meta">· ${T('search.family')}</span>`, w: -2 })); }
 buildIdx();

@@ -14,6 +14,9 @@ number counts the commits published since that tag (see the site's “Settings�
 **Data**
 - Charlotte de Witte: her first album, “Charlotte de Witte” (2025), instead of an EP.
 
+**Search**
+- Artists, subgenres and families only: albums, which have no page, are no longer suggested.
+
 **Artist page**
 - Essential albums across the full width of their area.
 
