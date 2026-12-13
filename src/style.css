@@ -121,8 +121,8 @@ a{color:var(--link);text-decoration:none}
 /* pages d'une famille, d'un sous-genre ou d'un artiste, chaque sous-genre de la recherche filtrée (.fres) et l'artiste
    d'une ligne du classement agrégé ou d'une pastille (artistes proches) : liens dans la couleur de la famille ; ailleurs, --link (gris neutre) */
 main[data-fam],.fres[data-fam],table.rk td[data-fam],ul.inl li[data-fam]{--link:var(--fc)}
-/* ces liens sont en gras, sauf les liens gris communs à toutes les pages (fil d'Ariane, pied de page) */
-:is(main,.fres,table.rk td,ul.inl li)[data-fam] a:not(.btn,.crumb *,.foot *){font-weight:var(--fw-bold)}
+/* ces liens sont en semi-gras, sauf les liens gris communs à toutes les pages (fil d'Ariane, pied de page) */
+:is(main,.fres,table.rk td,ul.inl li)[data-fam] a:not(.btn,.crumb *,.foot *){font-weight:var(--fw-semibold)}
 a:hover{text-decoration:underline;text-underline-offset:var(--underline-offset)}
 /* liens gris dans le texte (accueil, À propos, API) : soulignés en permanence, d'un trait estompé (--link-line) qui
    prend toute la couleur du lien au survol, et en graisse moyenne : le gris seul ne les distingue pas du texte.

@@ -18,7 +18,7 @@ number counts the commits published since that tag (see the site's “Settings�
 - Buttons, fields and pills slightly less rounded.
 
 **Links**
-- Links in a family's colour are bold in every family, no longer only in metal.
+- Links in a family's colour are semibold in every family (metal alone had bold links).
 
 **Mobile**
 - Artist page: “Essential albums” and “Related artists” headings centred.

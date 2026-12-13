@@ -18,7 +18,7 @@ chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres �
 - Boutons, champs et pastilles un peu moins arrondis.
 
 **Liens**
-- Liens dans la couleur d'une famille en gras pour toutes les familles, plus seulement le metal.
+- Liens dans la couleur d'une famille en semi-gras pour toutes les familles (seul le metal avait des liens en gras).
 
 **Mobile**
 - Fiche artiste : titres « Albums incontournables » et « Artistes proches » centrés.

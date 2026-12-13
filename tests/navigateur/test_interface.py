@@ -330,15 +330,15 @@ class Interface(PageTest):
                 p.wait_for_function("document.getElementById('dyn').textContent !== ''")
                 self.assertLessEqual(self.js("() => document.documentElement.scrollHeight - innerHeight"), 0, (a, h))
 
-    def test_liens_des_familles_en_gras(self):
-        # liens dans la couleur d'une famille en gras, pastilles et informations générales comprises ; pas le fil d'Ariane
+    def test_liens_des_familles_en_semi_gras(self):
+        # liens dans la couleur d'une famille en semi-gras, pastilles et informations générales comprises ; pas le fil d'Ariane
         # ni le pied de page
         poids = """() => [...document.querySelectorAll('#main a:not(.btn)')].filter(a => !a.closest('.crumb, .foot'))
           .map(a => getComputedStyle(a).fontWeight)"""
         for u in ("/artist/black-sabbath/", "/subgenre/doom-metal/", "/family/metal/", "/artist/the-beatles/", "/subgenre/trip-hop/", "/family/jazz/"):
             self.open(u + "?lang=fr")
-            self.assertEqual(set(self.js(poids)), {"700"}, u)
-        self.assertNotIn("700", self.js("[...document.querySelectorAll('#main :is(.crumb, .foot) a')].map(a => getComputedStyle(a).fontWeight)"))
+            self.assertEqual(set(self.js(poids)), {"600"}, u)
+        self.assertNotIn("600", self.js("[...document.querySelectorAll('#main :is(.crumb, .foot) a')].map(a => getComputedStyle(a).fontWeight)"))
 
     def test_titre_sans_cadre_apres_une_recherche(self):
         # Entrée dans la recherche : le titre de la fiche reçoit le focus (lecteurs d'écran), sans cadre autour

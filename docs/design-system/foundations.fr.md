@@ -107,7 +107,7 @@ classement) sont déclarées dans le `:root` de `src/style.css`. Aucun attribut 
   rap francophone), bordeaux (country & folk), olive (bass music), pétrole (Moyen-Orient), ardoise (classique moderne),
   beige (musique classique : aplat blanc cassé sous texte foncé `--ink`, texte et filets taupe). L'aplat noir s'éclaircit
   un peu en thème sombre ;
-- les liens dans la couleur d'une famille sont en gras (`--fw-bold`), quelle que soit la famille, sauf ceux du fil
+- les liens dans la couleur d'une famille sont en semi-gras (`--fw-semibold`), quelle que soit la famille, sauf ceux du fil
   d'Ariane et du pied de page.
 
 **Filet arc-en-ciel** (`--rainbow`, calculé par la feuille générée et recopié dans `:root` pour l'affichage avant ce calcul et le catalogue, égalité
