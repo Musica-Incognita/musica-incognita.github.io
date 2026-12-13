@@ -314,6 +314,12 @@ button.pill{font-family:inherit;font-weight:inherit;cursor:pointer}
 ul.inl{display:flex;flex-wrap:wrap;gap:var(--s-2);margin:var(--s-1) 0 var(--s-3);padding:0;list-style:none}
 ul.inl li{max-width:100%;overflow:hidden;color:var(--fg);text-overflow:ellipsis}  /* plus long que l'écran : coupé par « … », jamais de défilement latéral */
 ul.inl small{color:var(--mut)}
+/* pastille : un bouton ; son lien la couvre tout entière, un niveau d'écart au survol, comme .btn */
+ul.inl:not(.portal *) li{position:relative}
+ul.inl:not(.portal *) a::after{content:"";position:absolute;inset:0}
+ul.inl:not(.portal *) a:is(:hover,:focus-visible){outline:none;text-decoration:none}
+ul.inl:not(.portal *) li:has(a:focus-visible){outline:var(--bw-strong) solid var(--link);outline-offset:var(--focus-offset)}
+@media (hover:hover){ul.inl:not(.portal *) li:hover{border-color:var(--line-on);background:var(--el-on)}}
 ul.inl .comp-u{display:none}  /* pastille : pas d'icône si la composition n'est pas vérifiée */
 #simList{--p-px:var(--s-4)}  /* deux lignes : le texte ne touche pas l'arrondi */
 #simList,#famList,:is(#simList,#famList)+.all{margin-inline:var(--crumb-shift)}  /* alignée sur le titre, même marge à droite */

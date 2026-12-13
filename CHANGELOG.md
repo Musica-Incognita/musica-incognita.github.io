@@ -23,6 +23,9 @@ number counts the commits published since that tag (see the site's “Settings�
 **Subgenre page**
 - “Other genres” pills aligned with their heading and using all the available width.
 
+**Pills**
+- The whole pill is clickable and highlighted on hover, like a button (related artists, other genres, map).
+
 **Family page**
 - First 10 key artists, the others behind “Show all”.
 - List of subgenres: narrower side margins, aligned with the headings.

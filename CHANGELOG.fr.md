@@ -23,6 +23,9 @@ chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres �
 **Page d'un sous-genre**
 - Pastilles des « Autres genres » alignées sur leur titre et sur toute la largeur disponible.
 
+**Pastilles**
+- Toute la pastille est cliquable et mise en valeur au survol, comme un bouton (artistes proches, autres genres, carte).
+
 **Page d'une famille**
 - 10 premiers artistes clés, les autres derrière « Afficher tout ».
 - Liste des sous-genres : marges de côté réduites, alignée sur les titres.

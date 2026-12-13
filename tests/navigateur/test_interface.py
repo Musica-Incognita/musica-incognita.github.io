@@ -216,6 +216,16 @@ class Interface(PageTest):
         self.assertAlmostEqual(gauche, droite, delta=1)
         self.assertEqual({round(x["x"]) for x in l if x["y"] != l[0]["y"]} & {round(l[0]["x"])}, {round(l[0]["x"])})
 
+    def test_pastille_entiere_cliquable(self):
+        # un clic au bord de la pastille, loin du lien, ouvre la page ; fiche artiste, sous-genre et carte
+        p = self.page
+        for u, pastille in (("/artist/portishead/", "#simList li"), ("/subgenre/trip-hop/", "#famList li"), ("/map/?country=BE", "#main ul.inl li")):
+            self.open(u)
+            li = p.locator(pastille).first
+            href, b = li.locator("a").get_attribute("href"), li.bounding_box()
+            li.click(position={"x": b["width"] - 6, "y": b["height"] / 2})
+            p.wait_for_url(lambda x: href.split("?")[0] in x)
+
     def test_artistes_cles_replies(self):
         # page d'une famille : 10 artistes clés, « Afficher tout » montre les autres ; aussi en cartes sur mobile
         p = self.page

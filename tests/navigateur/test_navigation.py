@@ -128,8 +128,8 @@ class Navigation(PageTest):
         self.assertEqual(set(noms()[1:5]), {"roger-waters", "syd-barrett", "nick-mason", "richard-wright"})
         self.assertGreaterEqual(len(noms()), 8)
         self.open("/artist/george-harrison/?lang=fr")
-        expect(p.locator("#simList li", has=p.locator('a[href="/artist/the-beatles/"]')).locator("small")).to_have_attribute(
-            "title", "groupe et membre")
+        expect(p.locator("#simList li", has=p.locator('a[href="/artist/the-beatles/"]'))).to_have_attribute(
+            "title", re.compile("Royaume-Uni · groupe et membre$"))
         # John Lennon : ses deux groupes, leurs autres membres, puis Sean Lennon, avant la scène
         self.open("/artist/john-lennon/?lang=fr")
         self.assertEqual(set(noms()[:2]), {"the-beatles", "plastic-ono-band"})

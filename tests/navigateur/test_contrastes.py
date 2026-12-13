@@ -105,6 +105,20 @@ class Contrastes(PageTest):
             self.assertEqual(self.mesure("return ratio(fond(document.querySelector('#rank')), fond(document.querySelector('#rnd')));"), 1)
             self.assertEqual(self.js("document.querySelector('#rank').getAttribute('aria-current')"), "page")
 
+    def test_pastilles_survolees(self):
+        # le fond change au survol de la pastille (pas seulement du lien) ; nom et genre lisibles dans la couleur de chaque famille
+        for theme in THEMES:
+            self.page.emulate_media(color_scheme=theme)
+            self.page.set_viewport_size({"width": 1400, "height": 900})
+            self.open("/artist/portishead/?lang=fr")
+            p = self.page.locator("#simList li").first
+            repos = self.mesure("return fond(document.querySelector('#simList li'));")
+            p.hover(position={"x": 4, "y": 20})
+            with self.subTest(theme=theme):
+                self.assertGreaterEqual(self.mesure(f"return ratio(fond(document.querySelector('#simList li')), {repos});"), UN_NIVEAU)
+                self.assertEqual(self.mesure("""const li = document.querySelector('#simList li'), f = fond(li);
+                  return DB.families.filter(x => { li.dataset.fam = x.id; return [li.querySelector('a'), li.querySelector('small')].some(e => ratio(rgba(getComputedStyle(e).color), f) < 4.5); }).map(x => x.id);"""), [])
+
     def test_texte_lisible(self):
         # tout le texte affiché : 4,5 au moins avec son fond, 3 s'il est grand (24 px, ou 18,66 px en gras)
         for ou in self.pages():

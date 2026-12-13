@@ -320,6 +320,7 @@ const ICO = (() => { const F = (x, c) => `<g stroke="${c}"><circle cx="${x + 6}"
   return { f: svg(12, F(0, 'var(--comp-f)')), m: svg(14, M(0, 'var(--comp-m)')), fx: svg(29, F(0, 'var(--comp-f)') + M(14.5, 'var(--comp-m)')),
     nb: svg(12, `<g stroke="var(--comp-nb)"><circle cx="6" cy="6" r="4"/><path d="M6 10v5.2"/></g>`),
     u: svg(12, `<g stroke="var(--comp-u)"><path d="M3 5.2a3 3 0 1 1 4.2 2.7C6.4 8.3 6 8.9 6 9.8v1"/><path d="M6 14.2v.1"/></g>`) }; })();
+const compTip = a => compOf(a) === 'u' ? '' : compTitle(a);  // rien si la composition n'est pas vérifiée
 const compSym = a => `<span class="inline-ico comp-${compOf(a)}" title="${compTitle(a)}">${ICO[compOf(a)]}</span>`;
 const compMark = a => ' ' + compSym(a);
 // from : sous-genre d'où l'on ouvrira la fiche (data-from, lu au clic), sinon la page affichée
@@ -398,8 +399,9 @@ const chartOf = c => { const m = c.match(/^(.*) #(\d+)$/), l = m && DB.charts.li
 const chartName = c => { const o = chartOf(c); return o ? o[0].short + ' #' + o[1] : c; };
 const ctag = c => { const o = chartOf(c);
   return `<span class="tag c" title="${esc(o ? o[0].name : c)}">${esc(chartName(c))}</span>`; };
-// fams : famille de chaque pastille (ses liens en prennent la couleur), sinon celle de la page
-const inl = (items, fams) => items.length ? `<ul class="inl">${items.map((x, i) => `<li${fams ? ` data-fam="${fams[i]}"` : ''}>${x}</li>`).join('')}</ul>` : '';
+// pastilles ; fams : famille de chacune (ses liens en prennent la couleur), sinon celle de la page ; tips : infobulle de
+// chacune (son lien couvre toute la pastille : les infobulles de ses éléments ne s'afficheraient pas)
+const inl = (items, fams, tips) => items.length ? `<ul class="inl">${items.map((x, i) => `<li${fams ? ` data-fam="${fams[i]}"` : ''}${tips ? ` title="${esc(tips[i])}"` : ''}>${x}</li>`).join('')}</ul>` : '';
 // page introuvable : identifiant inconnu, ou adresse inexistante (404.html, écrite par build.py depuis le même gabarit que
 // les autres pages) ; render() pose alors la classe p404 : en-tête complet, sans la colonne des filtres
 const notFound = () => `<h2>${T('page.not_found')}</h2><p class="lead">${T('page.not_found_explain')}</p><p><a class="btn solid" href="#/">${T('page.back_to_home')}</a></p>`;
@@ -544,7 +546,7 @@ function mapPage() {
   <div id="mapbox"><p class="empty">${T('map.loading')}</p></div>
   ${st.country.length ? st.country.map(c => { const l = list(c);
     return `<h3>${countryF(c)} <small>· ${nArt(l.length)}</small></h3>${l.length
-      ? `<div data-rows="3">${inl(l.map(a => `${aLink(a)} <small>${esc(S[a.subs[0]].name)}</small>`))}</div>`
+      ? `<div data-rows="3">${inl(l.map(a => `${aLink(a)} <small>${esc(S[a.subs[0]].name)}</small>`), null, l.map(compTip))}</div>`
       : `<p class="empty">${T('map.none')}</p>`}`; }).join('')
   : `<h3>${T('map.top_countries')}</h3>
   <div data-rows="2" data-fit>${inl(top.map(c => `<a href="#" data-pick="${c}">${countryF(c)}</a> <small>${cnt[c]}</small>`))}</div>`}`;
@@ -821,7 +823,8 @@ function artistPage(id) {
   <section class="art-s"><h3 class="sec">${T('artist.essential_albums', { n: a.albums.length })}</h3>
   <ol class="al">${albs.map(albLi).join('')}</ol>
   ${fold ? `<button class="all" id="albMore" aria-expanded="false">${T('artist.show_more_albums', { n: a.albums.length - 3 })}</button>` : ''}</section>
-  ${sims.length ? `<section class="art-s"><h3 class="sec">${T('artist.related_artists')}</h3>${inl(related.map(x => ({ ...x, s: simSub(a, s0.id, x.a) })).map(x => `${aLink(x.a, x.s)} <span title="${esc(country(x.a.country))}">${flagOf(x.a.country)}</span><small title="${esc(x.why.split('').map(w => WHY()[w]).join(' + '))}">${esc(S[x.s].name)}</small>`), related.map(x => S[simSub(a, s0.id, x.a)].family)).replace('<ul class="inl">', '<ul class="inl" id="simList">')}</section>` : ''}</div>
+  ${sims.length ? `<section class="art-s"><h3 class="sec">${T('artist.related_artists')}</h3>${inl(related.map(x => ({ ...x, s: simSub(a, s0.id, x.a) })).map(x => `${aLink(x.a, x.s)} <span>${flagOf(x.a.country)}</span><small>${esc(S[x.s].name)}</small>`), related.map(x => S[simSub(a, s0.id, x.a)].family),
+    related.map(x => [compTip(x.a), country(x.a.country), x.why.split('').map(w => WHY()[w]).join(' + ')].filter(Boolean).join(' · '))).replace('<ul class="inl">', '<ul class="inl" id="simList">')}</section>` : ''}</div>
   <div class="pg-info">
   <div class="pg-box"><table class="infobox"><caption>${T('common.general_information')}</caption>
     ${wikiRow(a)}
