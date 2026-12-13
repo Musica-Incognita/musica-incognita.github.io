@@ -13,6 +13,7 @@ number counts the commits published since that tag (see the site's “Settings�
 
 **Mobile**
 - Artist page: “Essential albums” and “Related artists” headings centred.
+- Artist page: name centred vertically in its band when there is no band or member to show below it.
 
 **Dark mode**
 - Current row of the lists (search, filters, “Listen” menu) clearly visible.

@@ -267,6 +267,7 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--infobox-w` | 300 px | 100 % | Largeur de l'infobox (sous-genre) |
 | `--info-col-w` | 380 px | 100 % | Colonne des informations générales (fiches artiste et sous-genre) |
 | `--band-h` / `--foot-h` | mesurées | - | Hauteurs du bandeau et du pied de page, écrites par `src/app.js` (feuille `#dyn`) : hauteur du bloc collant `.pg-box` |
+| `--name-pad` | ≈ 27px | - | Mobile, fiche artiste sans groupe ni membre à afficher : marge au-dessus et au-dessous du nom (place de la ligne vide partagée) |
 | `--info-unit` | calcul | 0 | Part de hauteur d'une ligne de texte de l'infobox de la fiche artiste (bloc en 10 parts) |
 | `--cap-p` | `--s-4` moins la moitié de `--sub-h`, plus `--cap-more` ; entre `--s-1` et `--s-4` | `--s-4` | Marge haute et basse de la légende de l'infobox |
 | `--sub-h` | mesuré | 0 | Hauteur du sous-titre de la fiche artiste (groupes ou membres ; une ligne au moins) |

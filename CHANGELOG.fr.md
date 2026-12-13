@@ -13,6 +13,7 @@ chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres �
 
 **Mobile**
 - Fiche artiste : titres « Albums incontournables » et « Artistes proches » centrés.
+- Fiche artiste : nom centré en hauteur dans son bandeau quand il n'y a ni groupe ni membre à afficher dessous.
 
 **Mode sombre**
 - Ligne courante des listes (recherche, filtres, menu « Écouter ») bien visible.

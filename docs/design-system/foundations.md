@@ -266,6 +266,7 @@ The three scales `--ctl-h-*`, `--icon-*` and `--check-*` feed the xs to xl sizes
 | `--infobox-w` | 300 px | 100% | Width of the infobox (subgenre) |
 | `--info-col-w` | 380 px | 100% | General information column (artist and subgenre pages) |
 | `--band-h` / `--foot-h` | measured | - | Heights of the band and the footer, written by `src/app.js` (`#dyn` style sheet): height of the sticky `.pg-box` block |
+| `--name-pad` | ≈ 27px | - | Mobile, artist page with no band or member to show: margin above and below the name (the empty line shared out) |
 | `--info-unit` | computed | 0 | Share of height of one line of text in the artist page infobox (block in 10 shares) |
 | `--cap-p` | `--s-4` minus half of `--sub-h`, plus `--cap-more`; between `--s-1` and `--s-4` | `--s-4` | Top and bottom margin of the infobox caption |
 | `--sub-h` | measured | 0 | Height of the artist page subtitle (bands or members; at least one line) |

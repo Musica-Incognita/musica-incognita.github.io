@@ -74,6 +74,20 @@ class Mobile(PageTest):
                 p.wait_for_timeout(100)
                 self.assertEqual(avant, self.js(visibles))
 
+    def test_nom_centre_dans_le_bandeau(self):
+        # sans groupe ni membre : même marge au-dessus et au-dessous du nom (une ou deux lignes) ; même bandeau qu'avec un groupe
+        mesure = """(() => { const r = e => e.getBoundingClientRect(), b = document.querySelector('#main .ph'), h = r(b.querySelector('h2')), s = getComputedStyle(b);
+          const haut = r(b).top + parseFloat(s.borderTopWidth), bas = r(b).bottom - parseFloat(s.borderBottomWidth); return [h.top - haut, bas - h.bottom, bas - haut]; })()"""
+        self.open("/artist/bob-dylan/?lang=fr")  # « Groupe : Traveling Wilburys »
+        avec_groupe = self.js(mesure)[2]
+        for a, une_ligne in (("bjork", True), ("christine-and-the-queens", False)):
+            with self.subTest(artiste=a):
+                self.open(f"/artist/{a}/?lang=fr")
+                dessus, dessous, hauteur = self.js(mesure)
+                self.assertAlmostEqual(dessus, dessous, delta=.5)
+                if une_ligne:
+                    self.assertAlmostEqual(hauteur, avec_groupe, delta=.5)
+
     def test_titres_de_la_fiche_artiste_centres(self):
         self.open("/artist/bob-dylan/?lang=fr")
         centres = self.js("""[...document.querySelectorAll('.art-s > h3')].map(e => { const r = document.createRange(); r.selectNodeContents(e);
