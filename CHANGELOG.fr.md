@@ -20,6 +20,7 @@ chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres �
 - En-tête : sur un écran moyen, les boutons perdent tous leur texte en même temps ; étoile de « Classement des albums » de la
   couleur des autres icônes. Sur mobile, logo et recherche sur la première ligne, cinq boutons de même largeur sur la deuxième.
 - Pied de page : liens toujours sur une ligne, plus rapprochés quand l'écran est étroit.
+- Mobile : pendant une recherche, le nom du site s'efface et la recherche s'élargit.
 
 ## 3.1.0 (2026-12-13)
 

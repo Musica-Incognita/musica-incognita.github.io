@@ -24,7 +24,8 @@ masqués par défaut et affichés dans ce bloc.
 - Rangée qui passe à la ligne (`flex-wrap`), hauteur automatique, marges `--s-3` sur les côtés, 15 px en haut et 14 px en bas (plus le filet) : 130 px en tout. La page (`body` en colonne) remplit l'écran visible
   (`--viewport-h` : `100dvh`) et le contenu prend le reste : une page courte ne défile pas.
 - Ligne 1 : logo + nom du site sur deux lignes (`--t-title-mob` ; sous 360 px, logo seul, nom gardé pour les lecteurs d'écran), puis la
-  recherche, qui prend le reste ; ses suggestions occupent toute la largeur de l'écran.
+  recherche, qui prend le reste ; ses suggestions occupent toute la largeur de l'écran. Tant que la recherche a le focus,
+  le nom du site se replie en `--dur` (le logo reste) et la recherche s'élargit ; l'inverse en la quittant (sans animation si l'utilisateur réduit les animations).
 - Ligne 2 : cinq pastilles à icône seule de même largeur, qui se partagent toute la ligne, à `--s-2` l'une de l'autre : « Filtres »
   (avec badge du nombre de filtres actifs : pastille `--link`), « Artiste au hasard », « Classement », « Carte », « Paramètres » (menu aligné à droite sous le bouton).
 - Masqués : le bouton ☰, les libellés de « Classement », « Carte » et « Artiste au hasard », la touche `/`.

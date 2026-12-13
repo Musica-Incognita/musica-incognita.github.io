@@ -24,7 +24,8 @@ shown in that block.
 - Wrapping row (`flex-wrap`), automatic height, `--s-3` side margins, 15 px at the top and 14 px at the bottom (plus the rule): 130 px in all. The page (`body` as a column) fills the visible screen
   (`--viewport-h`: `100dvh`) and the content takes the rest: a short page does not scroll.
 - Line 1: logo + site name on two lines (`--t-title-mob`; below 360 px, logo only, name kept for screen readers), then the search, which
-  takes the rest; its suggestions use the full width of the screen.
+  takes the rest; its suggestions use the full width of the screen. While the search has the focus, the site name
+  folds away in `--dur` (the logo stays) and the search widens; the reverse on leaving it (no animation if the user asks for reduced motion).
 - Line 2: five icon-only pills of the same width, sharing the whole line, `--s-2` apart: “Filters”
   (with a badge for the number of active filters: `--link` dot), “Random artist”, “Album ranking”, “Map”, “Settings” (menu right-aligned under the button).
 - Hidden: the ☰ button, the labels of “Album ranking”, “Map” and “Random artist”, the `/` key.

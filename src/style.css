@@ -86,7 +86,7 @@
   --ctl-h-xs:28px;--ctl-h-sm:32px;--ctl-h-md:40px;--ctl-h-lg:48px;--ctl-h-xl:56px;
   --icon-xs:14px;--icon-sm:16px;--icon-md:20px;--icon-lg:24px;--icon-xl:28px;
   --check-xs:12px;--check-sm:14px;--check-md:16px;--check-lg:20px;--check-xl:24px;
-  --control-h:var(--ctl-h-md);--control-h-lg:var(--ctl-h-lg);--control-h-head:44px;--icon:var(--icon-md);--logo-size:56px;--t-brand:30px;--check:var(--check-md);
+  --control-h:var(--ctl-h-md);--control-h-lg:var(--ctl-h-lg);--control-h-head:44px;--icon:var(--icon-md);--logo-size:56px;--t-brand:30px;--brand-w:4.75em;--check:var(--check-md);
   --header-h:85px;--foot-p:calc(var(--s-4) - var(--bw));--side-w:260px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--info-col-w:380px;--v-lines:1;
   /* infobox de la fiche artiste (ordinateur) : part de hauteur d'une ligne de texte réservée : bloc (écran moins
      en-tête, bandeau, pied) moins la légende, en 10 parts (2 lignes à 1 ligne, 4 à 2 lignes ; la hauteur d'une case
@@ -592,6 +592,10 @@ ol.al.plain li::before{content:none}
   header::before{content:"";flex:none;width:100%;height:var(--s-2)}
   header h1{order:-1;display:block;width:auto;margin:0;padding:0;font-size:var(--t-title-mob)}
   .searchwrap{order:-1;flex:1 1 0;min-width:0;margin:0 0 0 var(--s-1)}
+  /* recherche en cours : le nom du site se replie en fondu, le logo reste, la recherche prend la place (largeur de départ
+     fixe, --brand-w : une largeur automatique ne s'anime pas) */
+  header .brand-t{max-width:var(--brand-w);overflow-x:clip;transition:max-width var(--dur),margin var(--dur),opacity var(--dur)}
+  header:has(#q:focus) .brand-t{max-width:0;margin-left:calc(-1 * var(--s-2));opacity:0}
   #rnd span,#rank span:not(.star),#mapbtn span,.searchwrap kbd,#burger{display:none}
   header>:is(.btn,.setw){flex:1 1 var(--control-h);min-width:0;padding:0}  /* base non nulle : sinon la bordure s'ajoute à la largeur */
   #settings{width:100%}
@@ -759,4 +763,4 @@ ol.al.plain li::before{content:none}
 /* très petits écrans : le nom ne tient plus à côté des boutons, seul le logo reste (nom gardé pour les lecteurs d'écran) ;
    carte : « Pays au hasard » resserré, sinon les boutons de zoom sortent de l'écran */
 @media (max-width:360px){.map-bar>.btn{padding-inline:var(--s-2)}header .brand-t{position:absolute;width:var(--bw);height:var(--bw);overflow:hidden;clip-path:inset(50%);white-space:nowrap}}
-@media (prefers-reduced-motion:reduce){aside,.tree summary::before,.fold>summary::after,.btn.totop{transition:none}}
+@media (prefers-reduced-motion:reduce){aside,.tree summary::before,.fold>summary::after,.btn.totop,header .brand-t{transition:none}}

@@ -166,6 +166,30 @@ class Mobile(PageTest):
                     self.assertEqual(rangees, 3 if w >= 360 else 4)
                     self.assertTrue(self.js("document.querySelector('.ph .lists').textContent").startswith("Rolling Stone 500, NME 500, Paste 300, "))
 
+    def test_recherche_elargie_au_focus(self):
+        # le nom du site se replie progressivement, le logo reste, la recherche prend la place ; l'inverse en la quittant
+        mesure = """(() => { const r = s => document.querySelector(s).getBoundingClientRect(), q = r('#q');
+          return [r('header .brand-t').width, q.left, q.right, r('header').height, r('#menu').top, r('#brand').left, document.documentElement.scrollWidth - innerWidth]; })()"""
+        for w in (800, 430, 390, 361, 320):
+            with self.subTest(largeur=w):
+                self.page.set_viewport_size({"width": w, "height": 700})
+                self.open("/?lang=fr")
+                avant = self.js(mesure)
+                # largeurs successives du champ, image par image, pendant l'ouverture
+                pas = self.js("""new Promise(ok => { const q = document.querySelector('#q'), l = [], t = performance.now(); q.focus();
+                  (function f() { l.push(q.getBoundingClientRect().left); performance.now() - t < 500 ? requestAnimationFrame(f) : ok(l); })(); })""")
+                ouvert = self.js(mesure)
+                self.assertEqual(ouvert[2:], avant[2:])  # bord droit, hauteur de l'en-tête, boutons et logo immobiles
+                self.assertAlmostEqual(ouvert[1], 60, delta=.5)  # 12 de marge, logo 36, écart 12
+                if w > 360:
+                    self.assertEqual(ouvert[0], 0)
+                    self.assertGreater(avant[1] - ouvert[1], 70)
+                    self.assertGreater(len({round(x) for x in pas}), 3)  # progressif
+                    self.assertEqual(pas, sorted(pas, reverse=True))
+                self.js("document.querySelector('#q').blur()")
+                self.page.wait_for_timeout(400)
+                self.assertEqual(self.js(mesure), avant)
+
     def test_liens_du_pied_de_page_sur_une_ligne(self):
         for lang in ("en", "es", "fr"):
             for w in (1280, 430, 402, 393, 375, 360, 320):

@@ -272,6 +272,7 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--control-h-lg` | 48 px (`--ctl-h-lg`) | 48 px | Champ de recherche principal |
 | `--icon` | 20 px (`--icon-md`) | 20 px | Icônes des boutons et de la loupe |
 | `--logo-size` | 56 px | 36 px | Logo devant le titre |
+| `--brand-w` | - | 4,75 em | Largeur du nom du site, juste au-dessus de sa largeur réelle : départ de son repli quand la recherche est utilisée |
 | `--check` | 16 px (`--check-md`) | 20 px (`--check-lg`) | Cases à cocher |
 | `--header-h` | 85 px | (hauteur automatique) | Hauteur de l'en-tête |
 | `--foot-p` | 15 px | 15 px | Marge haute et basse du pied de page (`--s-4` moins `--bw`) |
