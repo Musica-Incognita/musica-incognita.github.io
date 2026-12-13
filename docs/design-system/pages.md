@@ -29,7 +29,7 @@ Screenshot: [web-filters.png](screenshots/web-filters.png).
 
 ## Family `#/family/<family>`
 1. `.ph` band: breadcrumb, name, “N subgenres · N artists · N albums” (albums shown for its artists).
-2. Lead clipped to two lines: list of subgenres.
+2. Lead clipped to two lines: list of subgenres, aligned with the section headings, same margin on the right.
 3. “Key artists”: table of the first 25, Subgenre column, no number column; 10 shown, the others behind the `.all` button
    “Show all” / “Show less” (`#famMore`). Like the list and the table below, across the full width of the page (`table.wt.wide`).
 4. “Albums most cited by critics”: numbered list of 10 albums (album - artist, listening links at the end of the row),

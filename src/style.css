@@ -415,6 +415,7 @@ aside label.chk:has(#fRanked){margin-top:var(--s-3)}
 .clip{max-height:var(--clip,calc(var(--clip-lines) * var(--lh-body) * var(--t-lead)));overflow:hidden}
 .clip.open,.clip.fits{max-height:none}
 .clip p.lead{margin:0;max-width:none}
+.clip:has(>p.lead),.clip:has(>p.lead)+.all{margin-inline:var(--crumb-shift)}  /* alignée sur les titres de section */
 .portal .clip{--clip:calc(var(--s-3) + 2 * var(--lh-body) * var(--t-sm) + var(--s-1));margin:0}
 /* ---------- tableaux ---------- */
 code{padding:0 var(--s-1);border-radius:var(--r-sm);background:var(--el);font:var(--t-sm)/var(--lh-body) var(--mono)}

@@ -26,6 +26,7 @@ chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres �
 
 **Page d'une famille**
 - 10 premiers artistes clés, les autres derrière « Afficher tout ».
+- Liste des sous-genres : marges de côté réduites, alignée sur les titres.
 
 **En-tête**
 - Recherche et boutons de la même hauteur.

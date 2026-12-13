@@ -25,6 +25,7 @@ number counts the commits published since that tag (see the site's “Settings�
 
 **Family page**
 - First 10 key artists, the others behind “Show all”.
+- List of subgenres: narrower side margins, aligned with the headings.
 
 **Header**
 - Search field and buttons of the same height.
