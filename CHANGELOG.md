@@ -5,11 +5,12 @@
 Changes to Musica Incognita, version by version. The x.y number comes from the latest git tag `vX.Y.0`; the third
 number counts the commits published since that tag (see the site's “Settings” menu).
 
-## Unreleased: 3.1.0 (`v3.1` branch)
+## 3.1.0 (2026-12-13)
 
 **Related artists**
 - Genre on a second line, under the name: narrower pills, more artists visible. List aligned with its heading.
 - No more “?” icon in a pill when the artist's composition is not verified.
+- Folded list: recomputed when the site's fonts arrive (an artist could be missing although there was room).
 
 **Data**
 - Charlotte de Witte: her first album, “Charlotte de Witte” (2025), instead of an EP.
@@ -49,11 +50,11 @@ number counts the commits published since that tag (see the site's “Settings�
 **Contrast**
 - Buttons, pills, badges and highlighted rows stand out from their background everywhere, in light and dark mode (light mode: white buttons and pills with an outline).
 - Hovered buttons change colour, not only their outline. The “Album ranking” and “Map” buttons are no longer highlighted on their own page.
+- Bands of the family, subgenre and artist pages more colourful, the same colour as the family's card on the home page.
 - Colour scales for greys, gold and each family of styles, all with the same levels; secondary text more readable.
 
 **Dark mode**
 - Current row of the lists (search, filters, “Listen” menu) clearly visible.
-- Folded list: recomputed when the site's fonts arrive (an artist could be missing although there was room).
 
 ## 3.0.x (published continuously since 2026-12-12)
 

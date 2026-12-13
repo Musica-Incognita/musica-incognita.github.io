@@ -77,7 +77,7 @@ Sur mobile, les crans xs, sm et md des contrôles gagnent 4 px pour rester touch
 | Composant | Cran par défaut |
 |---|---|
 | `.btn`, `.lsw`, `.ms > input`, `.field` | md |
-| `#q`, `.search > input` | lg (hauteur), texte `--t-lead` |
+| `#q`, `.search > input` | `--control-h-head` dans l'en-tête, lg ailleurs ; texte `--t-lead` |
 | Pastilles `.tag`, `.ls a`, `.pill` | sm |
 | Pastilles `ul.inl li`, `.ms .sel > span` | md (posé par `:where(ul.inl, .ms .sel)`, de spécificité nulle : une classe `.sz-*` sur la liste l'emporte) |
 | Cases à cocher | md (lg sur mobile) |
@@ -268,7 +268,7 @@ Variantes :
 
 ### Classement `table.rk` (en plus de `.wt`)
 - Rang `.r` en Archivo 700 `--t-md`, colonne centrée (titre compris) ; « ex æquo » `.eq` en dessous, `--t-xs` `--mut`.
-- Positions dans les classements `.p` en `--t-xs` `--mut`, séparées par « · ».
+- Positions dans les classements `.p` en `--t-xs` `--mut`, séparées par des virgules.
 - Cellules centrées verticalement.
 
 ## Infobox `.infobox`

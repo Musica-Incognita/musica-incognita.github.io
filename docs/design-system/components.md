@@ -77,7 +77,7 @@ On mobile, the xs, sm and md steps of controls gain 4 px so that they stay easy 
 | Component | Default step |
 |---|---|
 | `.btn`, `.lsw`, `.ms > input`, `.field` | md |
-| `#q`, `.search > input` | lg (height), text `--t-lead` |
+| `#q`, `.search > input` | `--control-h-head` in the header, lg elsewhere; text `--t-lead` |
 | Pills `.tag`, `.ls a`, `.pill` | sm |
 | Pills `ul.inl li`, `.ms .sel > span` | md (set by `:where(ul.inl, .ms .sel)`, with zero specificity: a `.sz-*` class on the list wins) |
 | Checkboxes | md (lg on mobile) |
@@ -266,7 +266,7 @@ Variants:
 
 ### Ranking `table.rk` (in addition to `.wt`)
 - Rank `.r` in Archivo 700 `--t-md`, centred column (header included); joint places `.eq` below, `--t-xs` `--mut`.
-- Positions in the rankings `.p` in `--t-xs` `--mut`, separated by “·”.
+- Positions in the rankings `.p` in `--t-xs` `--mut`, separated by commas.
 - Cells centred vertically.
 
 ## Infobox `.infobox`

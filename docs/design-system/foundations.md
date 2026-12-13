@@ -219,7 +219,7 @@ Licenses: `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`, `OFL-Right
 | `.crumb` (breadcrumb) | `--t-sm`, `--mut`, links in the same colour |
 | `.meta`, `.empty` | `--mut` |
 | Body | Inter `--t-body` / `--lh-body`, colour `--fg` |
-| Links | `--link` (the family's colour on its pages and for artists in the ranking, that of the artist in a related artist's pill, slate grey elsewhere), not underlined, except the grey links in text (paragraphs, `td.t` outside any `[data-fam]`: home page, About, API; not the filtered search), permanently underlined with a faded line (`--link-line`) and in medium weight; underlined on hover (offset `--underline-offset`, 3 px) |
+| Links | `--link` (the family's colour on its pages and for artists in the ranking, that of the artist in a related artist's pill, slate grey elsewhere), not underlined, except the grey links in text (paragraphs, `td.t` outside any `[data-fam]`: home page, About, API; not the filtered search), permanently underlined with a faded line (`--link-line`), in the weight of the text (500 in the home page note); underlined on hover (offset `--underline-offset`, 3 px) |
 
 ## Spacing (4 px steps)
 

@@ -66,7 +66,7 @@ Screenshot: [web-subgenre.png](screenshots/web-subgenre.png), [mobile-subgenre.p
    “Show less”; with 4 albums or fewer, all of them (the button would reveal only one).
 4. “Related artists”: the band, then its other members, then relatives and spouses (always first), editorial links then the same scene, closest period and country first (those related only through a subgenre other than
    the one the visitor comes from move to the end), as a list of pills (name, composition, flag,
-   genre in parentheses: the one the visitor comes from if it is shared, otherwise one from the same family, otherwise a shared one
+   genre on a second line: the one the visitor comes from if it is shared, otherwise one from the same family, otherwise a shared one
    (`simSub()`); the artist page opens under that genre), folded to 3 rows (`foldRows()`) with “Show more (n artists)” / “Show less”;
    never for a single hidden item: the list then folds to 2 rows (a `foldRows()` rule, as for albums).
 

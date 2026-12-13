@@ -5,11 +5,12 @@
 Évolutions de Musica Incognita, version par version. Le numéro x.y vient du dernier tag git `vX.Y.0` ; le troisième
 chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres » du site).
 
-## Non publié : 3.1.0 (branche `v3.1`)
+## 3.1.0 (2026-12-13)
 
 **Artistes proches**
 - Genre sur une deuxième ligne, sous le nom : pastilles moins larges, plus d'artistes visibles. Liste alignée sur son titre.
 - Plus d'icône « ? » dans une pastille quand la composition de l'artiste n'est pas vérifiée.
+- Liste repliée : recalculée à l'arrivée des polices du site (il pouvait manquer un artiste alors qu'il y avait la place).
 
 **Données**
 - Charlotte de Witte : son premier album, « Charlotte de Witte » (2025), à la place d'un EP.
@@ -52,11 +53,12 @@ chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres �
   boutons et pastilles blancs avec un contour).
 - Un bouton survolé change de couleur, plus seulement de contour. « Classement des albums » et « Carte » ne sont plus mis
   en valeur sur leur propre page.
+- Bandeaux des pages de famille, de sous-genre et d'artiste plus colorés, de la même couleur que la carte de la famille
+  sur l'accueil.
 - Échelles de couleur pour les gris, l'or et chaque famille de styles, aux mêmes niveaux ; texte secondaire plus lisible.
 
 **Mode sombre**
 - Ligne courante des listes (recherche, filtres, menu « Écouter ») bien visible.
-- Liste repliée : recalculée à l'arrivée des polices du site (il pouvait manquer un artiste alors qu'il y avait la place).
 
 ## 3.0.x (publiée en continu depuis le 2026-12-12)
 
