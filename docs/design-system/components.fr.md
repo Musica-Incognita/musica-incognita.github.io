@@ -109,7 +109,7 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
 ## Boutons
 
 ### Bouton standard `.btn`
-- Pilule : hauteur `--control-h`, marge intérieure `0 --s-4`, bordure `--bw` `--line`, rayon `--r-pill`, fond `--bg`.
+- Forme : hauteur `--control-h`, marge intérieure `0 --s-4`, bordure `--bw` `--line`, rayon `--r-pill`, fond `--bg`.
 - Texte Inter 500 `--t-ui` en `--fg`, icône `--icon` à gauche, écart `--s-2`.
 - **Survol** : bordure `--fg`. **Actif** (`.on`, ex. « Classement des albums » sur sa page) : bordure `--fg`, texte 600.
 - Variante **icône seule** `.btn.ic` : carré de `--control-h` (menu, thème, filtres).

@@ -230,7 +230,7 @@ Marge latérale du contenu : `--gutter` = `clamp(16px, 3vw, 40px)`. Marge haute 
 | `--r-sm` | 6 px | Options des menus, touche `/` |
 | `--r-md` | 12 px | Menus flottants, cartes de famille, infobox, bandeau des filtres, fiches mobiles |
 | `--r-lg` | 16 px | Cartes `.card` lg et xl (réserve) |
-| `--r-pill` | 999 px | Boutons, champs, pastilles, sélecteur de langue |
+| `--r-pill` | 18 px | Boutons, champs, pastilles, sélecteur de langue (ses segments : `--s-0` de moins, pour rester parallèles) |
 | `--bw` | 1 px | Bordures et filets |
 | `--bw-strong` | 2 px | Contour de focus clavier |
 | `--bw-accent` | 4 px | Filet de couleur sous les bandeaux de page et d'accueil |

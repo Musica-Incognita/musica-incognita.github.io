@@ -14,6 +14,9 @@ chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres �
 **Données**
 - Charlotte de Witte : son premier album, « Charlotte de Witte » (2025), à la place d'un EP.
 
+**Arrondis**
+- Boutons, champs et pastilles un peu moins arrondis.
+
 **Liens**
 - Liens dans la couleur d'une famille en gras pour toutes les familles, plus seulement le metal.
 

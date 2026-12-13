@@ -108,7 +108,7 @@ and of menu options and `ol.al` rows (`--item-p`: `--s-1` / `--s-2` by default /
 ## Buttons
 
 ### Standard button `.btn`
-- Pill shape: height `--control-h`, padding `0 --s-4`, border `--bw` `--line`, radius `--r-pill`, background `--bg`.
+- Shape: height `--control-h`, padding `0 --s-4`, border `--bw` `--line`, radius `--r-pill`, background `--bg`.
 - Text in Inter 500 `--t-ui` in `--fg`, icon `--icon` on the left, gap `--s-2`.
 - **Hover**: `--fg` border. **Active** (`.on`, e.g. “Album ranking” on its page): `--fg` border, 600 text.
 - **Icon-only** variant `.btn.ic`: a `--control-h` square (menu, theme, filters).
