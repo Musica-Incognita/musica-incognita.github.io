@@ -7,7 +7,7 @@ lien), mais l'interface est une seule application : le contenu de `<main>` chang
 Les titres ci-dessous donnent la route interne (`#/…`) ; l'adresse visible est le chemin correspondant : `/family/rock/`, etc. Chaque page se termine par le pied
 de page. Si des filtres sont actifs, le bandeau « Filtres actifs » s'affiche en tête de toutes les pages.
 
-La couleur de la page (`--fc`, `--fs`, `--tint`) est celle de la famille concernée : la famille elle-même, celle du
+La couleur de la page (`--fc`, `--fs`, `--f-1` à `--f-4`) est celle de la famille concernée : la famille elle-même, celle du
 sous-genre ou, pour un artiste, celle d'où l'on vient (famille, sous-genre, bloc de la recherche filtrée ou fiche d'un
 autre artiste) s'il en fait partie, sinon celle de son premier sous-genre (`artSub()` ; provenance dans l'entrée
 d'historique, `state.from`, donc gardée au rechargement et par Précédent / Suivant, mais absente d'un lien partagé). L'accueil et le classement utilisent la teinte par défaut (45°).
@@ -29,8 +29,9 @@ Capture : [web-filters.png](screenshots/web-filters.png).
 
 ## Famille `#/family/<famille>`
 1. Bandeau `.ph` : fil d'Ariane, nom, « N sous-genres · N artistes · N albums » (albums affichés de ses artistes).
-2. Chapeau coupé à deux lignes : liste des sous-genres.
-3. « Artistes clés » : tableau des 25 premiers, colonne Sous-genre, sans colonne de numéro.
+2. Chapeau coupé à deux lignes : liste des sous-genres, alignée sur les titres de section, même marge à droite.
+3. « Artistes clés » : tableau des 25 premiers, colonne Sous-genre, sans colonne de numéro ; 10 affichés, les autres derrière
+   le bouton `.all` « Afficher tout » / « Réduire » (`#famMore`). Comme la liste et le tableau suivants, sur toute la largeur de la page.
 4. « Albums les plus cités par la critique » : liste numérotée de 10 albums (album - artiste, liens d'écoute en fin
    de ligne), badges de classement visibles sur une deuxième ligne `.al-c`.
 5. « Sous-genres » : tableau (sous-genre, période, description, artistes clés).
@@ -65,7 +66,7 @@ Capture : [web-subgenre.png](screenshots/web-subgenre.png), [mobile-subgenre.png
    « Réduire » ; avec 4 albums ou moins, tous (le bouton n'en montrerait qu'un).
 4. « Artistes proches » : le groupe, puis ses autres membres, puis les parents et conjoints (toujours en tête), liens éditoriaux puis même scène, époque et pays les plus proches d'abord (ceux qui ne sont proches que par un autre sous-genre que
    celui d'où l'on vient passent à la fin), en une liste de pastilles (nom, composition, drapeau,
-   genre entre parenthèses : celui d'où l'on vient s'il est commun, sinon un de la même famille, sinon un commun
+   genre sur une deuxième ligne : celui d'où l'on vient s'il est commun, sinon un de la même famille, sinon un commun
    (`simSub()`) ; la fiche s'ouvre sous ce genre), repliée sur 3 lignes (`foldRows()`) avec « Afficher plus (n artistes) » / « Réduire » ;
    jamais pour un seul élément caché : la liste se replie alors sur 2 lignes (règle de `foldRows()`, comme les albums).
 
@@ -87,7 +88,7 @@ Capture : [web-artist.png](screenshots/web-artist.png), [web-artist-dark.png](sc
 2. Tableau `table.rk` : rang, album (titre, année), artiste (lien dans la couleur de sa famille, `td[data-fam]`), positions dans les classements, liens d'écoute dans une
    colonne à part en fin de ligne (`td.lk`), positions séparées par des virgules dans une colonne resserrée
    (`--rk-pos-w`, 30 em) ; toutes les lignes à la hauteur de trois
-   lignes de positions (`--rk-pos-lines`), titre de l'album en `--t-md` ; tableau élargi d'une demi-gouttière de chaque côté (sauf mobile) ; ligne survolée teintée (`--row-hover`, comme tous les `table.wt`).
+   lignes de positions (`--rk-pos-lines`), titre de l'album en `--t-md` ; tableau sur toute la largeur de la page, contenu à `--alb-p` des bords (sauf mobile) ; ligne survolée teintée (`--g-1`, comme tous les `table.wt`).
 3. Pagination `nav.pager`, centrée, au-dessus et au-dessous du tableau : un bouton `.btn.sz-sm` par centaine, étiqueté par
    centaine (« 1-100 », « 101-200 »… ; avec des filtres, les rangs globaux couverts, « 3-510 »), page courante en `.solid` avec `aria-current="page"` ; page gardée dans
    l'adresse (`?page=2`), remise à 1 quand les filtres changent. Depuis la barre du bas, retour à celle du haut.

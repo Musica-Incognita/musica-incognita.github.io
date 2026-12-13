@@ -18,7 +18,7 @@ masqués par défaut et affichés dans ce bloc.
 ┌───────────────────────────────────────────────┐
 │ ◉ Musica                        ★   ◍   ⚙     │
 │   Incognita                                   │
-│ ⚟ [ 🔍 Chercher un artiste, un album…  ]  ⚄   │
+│ ⚟ [ 🔍 Chercher un artiste…            ]  ⚄   │
 └───────────────────────────────────────────────┘
 ```
 - Grille de 5 colonnes, hauteur automatique, marges `--s-3` sur les côtés, 15 px en haut et 14 px en bas (plus le filet) : 130 px en tout. La page (`body` en colonne) remplit l'écran visible
@@ -42,7 +42,9 @@ masqués par défaut et affichés dans ce bloc.
 - `main` sans filet ; contenu pleine largeur.
 - `h3` en `--t-md`.
 - Fiche artiste : bandeau réduit au nom, centré (fil d'Ariane masqué) ; bloc des informations pleine largeur collé au
-  bandeau, sans sa légende « Informations générales » (masquée à l'écran, gardée pour les lecteurs d'écran).
+  bandeau, sans sa légende « Informations générales » (masquée à l'écran, gardée pour les lecteurs d'écran) ;
+  titres « Albums incontournables » et « Artistes proches » centrés. Artiste sans groupe ni membre à afficher : nom centré
+  en hauteur dans le bandeau, qui garde la même hauteur.
 - Accueil : une seule colonne de cartes ; chiffres clés plus serrés (`--s-4`).
 - **Infobox** : ne flotte plus, pleine largeur, au-dessus du texte.
 - **Tableaux en fiches** : chaque ligne devient une carte (bordure `--line`, rayon `--r-md`, fond `--box`, marge

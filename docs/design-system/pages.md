@@ -7,7 +7,7 @@ preview), but the interface is a single application: the content of `<main>` cha
 The headings below give the internal route (`#/…`); the visible address is the matching path: `/family/rock/`, etc. Every page ends with the
 footer. If filters are active, the “Active filters” band is shown at the top of every page.
 
-The page colour (`--fc`, `--fs`, `--tint`) is that of the family concerned: the family itself, the subgenre's or, for an
+The page colour (`--fc`, `--fs`, `--f-1` to `--f-4`) is that of the family concerned: the family itself, the subgenre's or, for an
 artist, the one the visitor comes from (family, subgenre, block of the filtered search or another artist's page) if the
 artist belongs to it, otherwise that of their first subgenre (`artSub()`; the origin is stored in the history entry,
 `state.from`, so it is kept on reload and through Back / Forward, but absent from a shared link). The home page and the ranking use the default hue (45°).
@@ -29,8 +29,9 @@ Screenshot: [web-filters.png](screenshots/web-filters.png).
 
 ## Family `#/family/<family>`
 1. `.ph` band: breadcrumb, name, “N subgenres · N artists · N albums” (albums shown for its artists).
-2. Lead clipped to two lines: list of subgenres.
-3. “Key artists”: table of the first 25, Subgenre column, no number column.
+2. Lead clipped to two lines: list of subgenres, aligned with the section headings, same margin on the right.
+3. “Key artists”: table of the first 25, Subgenre column, no number column; 10 shown, the others behind the `.all` button
+   “Show all” / “Show less” (`#famMore`). Like the list and the table below, across the full width of the page.
 4. “Albums most cited by critics”: numbered list of 10 albums (album - artist, listening links at the end of the row),
    ranking badges visible on a second line `.al-c`.
 5. “Subgenres”: table (subgenre, period, description, key artists).
@@ -65,7 +66,7 @@ Screenshot: [web-subgenre.png](screenshots/web-subgenre.png), [mobile-subgenre.p
    “Show less”; with 4 albums or fewer, all of them (the button would reveal only one).
 4. “Related artists”: the band, then its other members, then relatives and spouses (always first), editorial links then the same scene, closest period and country first (those related only through a subgenre other than
    the one the visitor comes from move to the end), as a list of pills (name, composition, flag,
-   genre in parentheses: the one the visitor comes from if it is shared, otherwise one from the same family, otherwise a shared one
+   genre on a second line: the one the visitor comes from if it is shared, otherwise one from the same family, otherwise a shared one
    (`simSub()`); the artist page opens under that genre), folded to 3 rows (`foldRows()`) with “Show more (n artists)” / “Show less”;
    never for a single hidden item: the list then folds to 2 rows (a `foldRows()` rule, as for albums).
 
@@ -87,7 +88,7 @@ Screenshot: [web-artist.png](screenshots/web-artist.png), [web-artist-dark.png](
 2. `table.rk` table: rank, album (title, year), artist (link in their family's colour, `td[data-fam]`), positions in the rankings, listening links in a
    separate column at the end of the row (`td.lk`), positions separated by commas in a narrowed column
    (`--rk-pos-w`, 30 em); every row as high as three
-   lines of positions (`--rk-pos-lines`), album title in `--t-md`; table widened by half a gutter on each side (except on mobile); hovered row tinted (`--row-hover`, like every `table.wt`).
+   lines of positions (`--rk-pos-lines`), album title in `--t-md`; table across the full width of the page, content `--alb-p` from the edges (except on mobile); hovered row tinted (`--g-1`, like every `table.wt`).
 3. Pagination `nav.pager`, centred, above and below the table: one `.btn.sz-sm` button per hundred, labelled by
    hundred (“1-100”, “101-200”…; with filters, the overall ranks covered, “3-510”), current page in `.solid` with `aria-current="page"`; the page is kept in
    the address (`?page=2`) and reset to 1 when the filters change. From the bottom bar, back to the top one.

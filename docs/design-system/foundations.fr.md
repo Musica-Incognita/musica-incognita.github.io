@@ -12,7 +12,7 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 | Idée | Les intercalaires colorés d'un bac à disques : chaque famille a sa couleur, reprise sur ses pages |
 | Image | Le mur de familles en couleurs pleines à l'accueil ; pochettes numérotées teintées pour les albums |
 | Couleur | Blanc / encre presque noire ; couleur de famille (oklch, une teinte par famille) ; gris ardoise pour les liens ; or pour ★ |
-| Typographie | Archivo 800 (titres) + Inter (texte) ; Righteous pour le seul nom du site |
+| Typographie | Archivo 700 (titres) + Inter (texte) ; Righteous pour le seul nom du site |
 | Mise en page | Barre du haut + filtres à gauche ; page en bandeau teinté puis contenu ; mobile : filtres en tiroir, tableaux en fiches |
 
 ## Thèmes
@@ -29,19 +29,22 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 
 | Token | Clair | Sombre | Usage |
 |---|---|---|---|
-| `--bg` | `#ffffff` | `#121214` | Fond du contenu, de l'en-tête, des boutons |
-| `--page` | `#f4f4f7` | `#0c0c0e` | Fond de la page (colonne des filtres) |
+| `--bg` | `--g-0` | `--g-0` | Fond du contenu et de l'en-tête |
+| `--page` | `--g-1` | `--g-1` | Fond de page (colonne des filtres) |
 | `--fg` | `#16161a` | `#ececf0` | Texte principal |
-| `--mut` | `#62626c` | `#a2a2ae` | Texte secondaire, compteurs, libellés |
-| `--line` | `#e4e4ea` | `#2a2a31` | Filets, bordures de boutons et pastilles |
-| `--line-strong` | `#8e8e98` | `#686874` | Bordure des champs de saisie |
-| `--soft` | `#eaeaef` | `#1c1c21` | Survol dans les menus flottants et des boutons discrets |
-| `--box` | `#f4f4f7` | `#18181c` | Fonds discrets : infobox, survol des lignes, pastilles d'artistes, bandeau d'accueil |
-| `--tile` | `#ffffff` | `#2a2a31` | Base des cartes de famille en sombre |
-| `--input` | `#fff` | `#1a1a1f` | Fond des champs et des menus flottants |
+| `--mut` | `--g-7` | `--g-7` | Texte secondaire, compteurs, libellés (lisible jusqu'au niveau 4) |
+| `--line` | `--g-3` | `--g-3` | Filets |
+| `--line-strong` | `--g-6` | `--g-6` | Bordure des champs (contraste d'au moins 3) |
+| `--el` | selon la surface | idem | Fond d'un élément qui doit ressortir : deux niveaux au-dessus de sa surface |
+| `--el-on` / `--line-on` | `--g-1` (`--g-2` sur le niveau 1) / `--g-6` | `--g-3` / `--g-4` (`--g-4` / `--g-5` sur le niveau 1) | Fond et contour d'un bouton survolé : un niveau d'écart |
+| `--btn-line` | `--g-5` | aucun | Contour des boutons et des pastilles : blancs et cernés en clair, fond `--el` sans contour en sombre |
+| `--menu` | `--g-0` | `--g-1` | Fond des menus flottants (bordure `--g-4`) |
+| `--box` | `--g-1` | `--g-1` | Surfaces : bloc d'informations, bandeaux d'accueil et de page, cartes, blocs de code |
+| `--input` | `--g-0` | `--g-0` | Fond des champs |
 | `--link` | `#4a5068` | `#b4b8c8` | Liens (gris ardoise neutre), focus clavier, cases cochées, badge du bouton Filtres ; vaut `--fc` sur les pages d'une famille, d'un sous-genre ou d'un artiste (`main[data-fam]`), dans chaque sous-genre de la recherche filtrée (`.fres[data-fam]`) et pour l'artiste d'une ligne du classement agrégé (`table.rk td[data-fam]`) |
-| `--gold` | `#8f6200` | `#f0c050` | Étoile des albums classés et texte des badges de classement |
-| `--goldbg` | `#fff4d6` | `#3a2e10` | Fond des badges de classement et du bandeau « Filtres actifs » |
+| `--gold` | `#8f6200` | `#f0c050` | Étoile des albums classés |
+| `--gold-ink` | `#704c00` | `#f0c050` | Texte des badges de classement |
+| `--gold-2`, `--gold-3` / `--el-gold` | or à la clarté des gris 2 et 3 | idem | Fond des badges de classement (`--el-gold`, suit `--el`) et du bandeau « Filtres actifs » (`--gold-2`) |
 | `--svc-tidal` / `-ink` | `#000000` / `#ffffff` | `#ffffff` / `#000000` | Lien d'écoute Tidal (fond / texte) |
 | `--svc-spotify` / `-ink` | `#1ed760` / `#000000` | idem | Lien d'écoute Spotify |
 | `--svc-youtube` / `-ink` | `#ff0033` / `#ffffff` | idem | Lien d'écoute YouTube Music |
@@ -58,19 +61,28 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 | `--scrim` | `--shade` à 47 % | (identique) | Voile derrière le tiroir des filtres (mobile) |
 | `--logo` | `url(logo.svg)` | `url(logo.svg)` | Logo devant le titre du site (le même dans les deux thèmes) |
 
-Gris clairs : trois paliers nettement distincts (écart perçu ΔE OKLab × 100), pas de gris intermédiaire :
+**Échelles.** Les gris, l'or et chaque famille ont les mêmes niveaux de fond (0 à 4), à la même clarté ; seule la teinte change. Les gris continuent jusqu'à 7, avec des écarts plus grands, pour les contours et le texte :
 
-| Palier | Tokens | Valeur claire | Écart avec le palier précédent |
-|---|---|---|---|
-| Fond | `--bg`, `--input`, `--tile` | `#ffffff` | — |
-| Surface | `--page`, `--box` | `#f4f4f7` | 3,2 |
-| Survol | `--soft` | `#eaeaef` | 3,0 (6,2 sur blanc) |
-| Filet | `--line` | `#e4e4ea` | bordures seulement |
+| Niveau | Gris clair | Gris sombre | Clarté (clair / sombre) | Famille | Usage |
+|---|---|---|---|---|---|
+| 0 | `--g-0` `#ffffff` | `#121214` | 1 / 0,18 | — | Contenu, en-tête, champs |
+| 1 | `--g-1` `#f4f4f7` | `#1c1c20` | 0,968 / 0,228 | `--f-1` | Surfaces : colonne des filtres, bandeaux neutres, bloc d'informations, ligne survolée |
+| 2 | `--g-2` `#e8e8ee` | `#28282e` | 0,933 / 0,279 | `--f-2` | Éléments sur le niveau 0, cartes et bandeaux de famille |
+| 3 | `--g-3` `#dcdce4` | `#34343c` | 0,897 / 0,328 | `--f-3` | Éléments sur le niveau 1, filets |
+| 4 | `--g-4` `#d0d0da` | `#41414b` | 0,861 / 0,379 | `--f-4` | Éléments sur le niveau 2, bordure des menus |
+| 5 | `--g-5` `#aeaeba` | `#5a5a66` | 0,755 / 0,472 | — | Contour des boutons et pastilles (`--btn-line`, en clair) |
+| 6 | `--g-6` `#82828c` | `#767683` | 0,61 / 0,57 | — | Contour des champs (`--line-strong`) |
+| 7 | `--g-7` `#575761` | `#b2b2be` | 0,46 / 0,767 | — | Texte secondaire (`--mut`) |
 
-`--page` et `--box` ont la même valeur en clair (colonne des filtres et bandeau d'accueil côte à côte) mais pas en
-sombre, où la page est plus foncée que le contenu et les fonds discrets plus clairs : deux tokens pour deux rôles.
-Avant décembre 2026, `#f7f7fa`, `#f4f4f6` et `#f1f1f5` n'étaient séparés que de 0,9 : trois gris presque identiques
-côte à côte. Un nouveau gris doit s'écarter d'au moins 2 des paliers existants, ou réutiliser l'un d'eux.
+**Règle des deux niveaux.** Un petit élément qui doit ressortir (bouton, pastille, badge, contrôle segmenté, compteur, ligne
+choisie d'un menu) est toujours deux niveaux au-dessus de son fond : gris 2 sur blanc, gris 3 sur gris 1. Les grandes surfaces (ligne survolée d'un
+tableau ou d'une liste, bandeau, colonne) n'ont qu'un niveau d'écart : sur une grande largeur, deux paraîtraient lourds. Les **boutons et pastilles** (`.btn`, `.lsw`, liens d'écoute, `.pill`, `ul.inl li`) la suivent en sombre ; en clair, ils sont blancs avec un
+contour `--btn-line` (contraste d'au moins 1,9 avec la surface), ce qui les distingue des étiquettes grises (`.tag`). Les composants ne choisissent jamais leur gris : ils prennent
+`--el`, que chaque surface déclare (bloc « surfaces » de `src/style.css`). Une nouvelle surface déclare son `--el`, et `--el-gold` si elle porte des badges de classement.
+
+Deux niveaux ont au moins 1,18 de contraste entre eux ; `--fg`, `--mut` et `--link` gardent au moins 4,5 sur tous les niveaux, le texte de
+famille (`--fc`) sur les niveaux 0 à 2. `tests/navigateur/test_contrastes.py` le vérifie sur chaque sorte de page, dans les deux thèmes, sur
+ordinateur et mobile : échelles, éléments sur leur fond, lignes survolées, menus, tout le texte affiché (WCAG AA), contour des champs.
 
 ## Couleurs de famille
 
@@ -85,11 +97,10 @@ classement) sont déclarées dans le `:root` de `src/style.css`. Aucun attribut 
 |---|---|
 | `--fcl` / `--fcd` | Couleur de texte et de filet, version claire / sombre |
 | `--fsl` / `--fsd` | Aplat (fond plein) sous texte, version claire / sombre |
-| `--tbl` | Base de la teinte de fond en thème clair |
 | `--on-fs` | Couleur du texte posé sur l'aplat : `--on-fc` (blanc) ou `--ink` (encre) |
 | `--fc` | `light-dark(--fcl, --fcd)` : titres de cartes, numéros d'albums |
 | `--fs` | `light-dark(--fsl, --fsd)` : bandeau des cartes de famille, légende de l'infobox, filet des bandeaux de famille, sous-genre et artiste |
-| `--tint` | Fond teinté des bandeaux de famille, sous-genre et artiste (`.ph.fam`) : `--mix-tint` (11 %) de la couleur dans `--bg` ; cartes en sombre : `--mix-tile` (12 %) dans `--tile` |
+| `--f-1` à `--f-4` | Échelle de la famille (`famScale()`), à la clarté des gris 1 à 4 : bandeau de page et carte de l'accueil (2), éléments posés dessus (4) ; 1 et 3 en réserve. Chroma réduite pour les tons peu colorés |
 
 **Calcul des couleurs vives** (`vivid()`, `solid()`) :
 - texte et filets : clarté 0,49 en clair, 0,75 en sombre, avec la chroma la plus forte que l'écran sRGB affiche
@@ -101,8 +112,9 @@ classement) sont déclarées dans le `:root` de `src/style.css`. Aucun attribut 
 - certaines familles utilisent un **ton** fixe plutôt qu'une couleur vive (`TONES`) : noir (metal), marron (hip-hop,
   rap francophone), bordeaux (country & folk), olive (bass music), pétrole (Moyen-Orient), ardoise (classique moderne),
   beige (musique classique : aplat blanc cassé sous texte foncé `--ink`, texte et filets taupe). L'aplat noir s'éclaircit
-  un peu en thème sombre. Le gris du metal se confondant avec le texte, ses liens sont en gras (`--fw-bold`), sauf ceux
-  du fil d'Ariane et du pied de page.
+  un peu en thème sombre ;
+- les liens dans la couleur d'une famille sont en graisse medium (`--fw-medium`), quelle que soit la famille, sauf ceux du fil
+  d'Ariane et du pied de page.
 
 **Filet arc-en-ciel** (`--rainbow`, calculé par la feuille générée et recopié dans `:root` pour l'affichage avant ce calcul et le catalogue, égalité
 vérifiée par un test d'interface) : dégradé horizontal des couleurs vives des familles (clarté 0,66), rangées par teinte
@@ -152,18 +164,19 @@ Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 Polices auto-hébergées dans `src/static/assets/fonts/` (servies sur `assets/fonts/`) (aucune requête vers Google), déclarées par les `@font-face` en tête de
 `src/style.css` : fichiers variables, un par alphabet (latin, latin étendu, vietnamien ; plus cyrillique et grec pour
 Inter), chacun téléchargé seulement si la page contient un caractère de sa plage. Les deux fichiers latins sont
-préchargés (`<link rel="preload">` dans `src/index.html`). Graisses disponibles : Archivo 700 à 800 ; Inter 400 à 700.
+préchargés (`<link rel="preload">` dans `src/index.html`). Graisses disponibles : Archivo 600 à 800 ; Inter 300 à 600 (les fichiers vont de 100 à 900).
 Licences : `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`, `OFL-Righteous.txt`.
 
 **Graisses**
 
 | Token | Valeur | Usages principaux |
 |---|---|---|
-| `--fw-regular` | 400 | Texte courant, croix des sélections, sous-titres de titres de section |
-| `--fw-medium` | 500 | Boutons, champ de recherche, badge de classement, en-têtes de l'infobox |
-| `--fw-semibold` | 600 | Titres de groupe, en-têtes de tableau, bouton actif, noms dans les tableaux, sélecteur de langue |
-| `--fw-bold` | 700 | Titres de section `h3`, titre de l'infobox, titre des cartes |
-| `--fw-black` | 800 | Titre du site, titres de page, cartes de famille, chiffres et positions |
+| `--fw-light` | 300 | Fil d'ariane, et textes de 16 px ou plus seulement : introductions (`p.lead`), années des albums sur la fiche artiste |
+| `--fw-regular` | 400 | Texte courant (`body`), tous les petits textes, nom du site (Righteous, une seule graisse), boutons, champ de recherche, badge de classement, en-têtes de l'infobox |
+| `--fw-medium` | 500 | Titres de groupe, en-têtes de tableau, noms dans les tableaux, sélecteur de langue |
+| `--fw-semibold` | 600 | Titres de section `h3`, titre de l'infobox, titre des cartes |
+| `--fw-bold` | 700 | Titres de page, cartes de famille, positions |
+| `--fw-black` | 800 | Bandeau d'accueil seulement : titre et chiffres clés |
 
 **Échelle des tailles**
 
@@ -199,16 +212,16 @@ Licences : `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`, `OFL-Righ
 
 | Élément | Style |
 |---|---|
-| `h2` (titre de page) | Archivo 800, `--t-2xl`, `--lh-tight`, `--tr-display` |
-| `h3` (section) | Archivo 700, `--t-lg`, `--lh-snug`, `--tr-title`, marge haute `--s-7` ; un `<small>` éventuel en Inter 400 `--t-ui` `--mut` |
+| `h2` (titre de page) | Archivo 700, `--t-2xl`, `--lh-tight`, `--tr-display` |
+| `h3` (section) | Archivo 600, `--t-lg`, `--lh-snug`, `--tr-title`, marge haute `--s-7` ; un `<small>` éventuel en Inter 400 `--t-ui` `--mut` |
 | Titre du site | Righteous 400 (`--brand-font`), `--t-brand` (30 px), interligne 1, sur deux lignes, vinyle `--logo-size` (56 px), aligné à gauche sur le contenu de la colonne des filtres (marge `--s-6`) ; en-tête de 80 px |
 | `p.lead` (chapeau) | `--t-lead`, `--text-w` (72 caractères) de large au plus |
-| Titre de groupe | Inter 600 `--t-sm` : libellés des filtres (`--fg`), en-têtes de tableau et sous-titres d'infobox (`--mut`) |
+| Titre de groupe | Inter 500 `--t-sm` : libellés des filtres (`--fg`), en-têtes de tableau et sous-titres d'infobox (`--mut`) |
 | `.sub-t`, `.hat` (sous-titre, introduction de liste) | `--t-ui`, `--mut` |
 | `.crumb` (fil d'Ariane) | `--t-sm`, `--mut`, liens de même couleur |
 | `.meta`, `.empty` | `--mut` |
 | Corps | Inter `--t-body` / `--lh-body`, couleur `--fg` |
-| Liens | `--link` (couleur de la famille sur ses pages et pour les artistes du classement, celle de l'artiste dans la pastille d'un artiste proche, gris ardoise ailleurs), sans soulignement, sauf les liens gris du texte (paragraphes, `td.t` hors de tout `[data-fam]` : accueil, À propos, API ; pas la recherche filtrée), soulignés en permanence d'un trait estompé (`--link-line`) et en graisse moyenne ; soulignés au survol (décalage `--underline-offset`, 3 px) |
+| Liens | `--link` (couleur de la famille sur ses pages et pour les artistes du classement, celle de l'artiste dans la pastille d'un artiste proche, gris ardoise ailleurs), sans soulignement, sauf les liens gris du texte (paragraphes, `td.t` hors de tout `[data-fam]` : accueil, À propos, API ; pas la recherche filtrée), soulignés en permanence d'un trait estompé (`--link-line`), dans la graisse du texte (500 dans la note de l'accueil) ; soulignés au survol (décalage `--underline-offset`, 3 px) |
 
 ## Espacements (pas de 4 px)
 
@@ -228,14 +241,13 @@ Marge latérale du contenu : `--gutter` = `clamp(16px, 3vw, 40px)`. Marge haute 
 | `--r-sm` | 6 px | Options des menus, touche `/` |
 | `--r-md` | 12 px | Menus flottants, cartes de famille, infobox, bandeau des filtres, fiches mobiles |
 | `--r-lg` | 16 px | Cartes `.card` lg et xl (réserve) |
-| `--r-pill` | 999 px | Boutons, champs, pastilles, sélecteur de langue |
+| `--r-pill` | 20 px | Boutons, champs, pastilles, sélecteur de langue (ses segments : `--s-0` de moins, pour rester parallèles) |
 | `--bw` | 1 px | Bordures et filets |
 | `--bw-strong` | 2 px | Contour de focus clavier |
 | `--bw-accent` | 4 px | Filet de couleur sous les bandeaux de page et d'accueil |
 | `--shadow-pop` | `0 10px 30px`, `--shade` à 13 % | Menus flottants |
 | `--shadow-drawer` | `2px 0 24px`, `--shade` à 27 % | Tiroir des filtres (mobile) |
 | `--ring` | halo de 4 px, `--fg` à 8 % | Focus des champs de saisie |
-| `--row-hover` | `--fg` à 4 % | Fond d'une ligne d'album survolée (`ol.al`) |
 | `--focus-offset` | 2 px | Décalage du contour de focus |
 | `--underline-offset` | 3 px | Décalage du soulignement des liens |
 | `--link-line` | 45 % | Part de la couleur du lien dans le soulignement permanent des liens gris du texte |
@@ -256,6 +268,7 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--icon-xs` … `--icon-xl` | 14 / 16 / 20 / 24 / 28 px | idem | Échelle des icônes |
 | `--check-xs` … `--check-xl` | 12 / 14 / 16 / 20 / 24 px | idem | Échelle des cases à cocher |
 | `--control-h` | 40 px (`--ctl-h-md`) | 44 px | Hauteur par défaut des boutons et champs ordinaires |
+| `--control-h-head` | 44 px | 44 px | Recherche et boutons de l'en-tête : même hauteur |
 | `--control-h-lg` | 48 px (`--ctl-h-lg`) | 48 px | Champ de recherche principal |
 | `--icon` | 20 px (`--icon-md`) | 20 px | Icônes des boutons et de la loupe |
 | `--logo-size` | 56 px | 36 px | Logo devant le titre |
@@ -266,6 +279,7 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--infobox-w` | 300 px | 100 % | Largeur de l'infobox (sous-genre) |
 | `--info-col-w` | 380 px | 100 % | Colonne des informations générales (fiches artiste et sous-genre) |
 | `--band-h` / `--foot-h` | mesurées | - | Hauteurs du bandeau et du pied de page, écrites par `src/app.js` (feuille `#dyn`) : hauteur du bloc collant `.pg-box` |
+| `--name-pad` | ≈ 27px | - | Mobile, fiche artiste sans groupe ni membre à afficher : marge au-dessus et au-dessous du nom (place de la ligne vide partagée) |
 | `--info-unit` | calcul | 0 | Part de hauteur d'une ligne de texte de l'infobox de la fiche artiste (bloc en 10 parts) |
 | `--cap-p` | `--s-4` moins la moitié de `--sub-h`, plus `--cap-more` ; entre `--s-1` et `--s-4` | `--s-4` | Marge haute et basse de la légende de l'infobox |
 | `--sub-h` | mesuré | 0 | Hauteur du sous-titre de la fiche artiste (groupes ou membres ; une ligne au moins) |
@@ -273,11 +287,11 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--cap-h` | calcul | calcul | Hauteur de cette légende, retirée du bloc avant le partage |
 | `--v-lines` | 1 | 1 | Lignes de texte réservées par valeur de l'infobox de la fiche artiste (2 sur `tr.l2`) |
 | `--crumb-shift` | `--gutter` / -2 | idem | Retrait du fil d'Ariane à gauche du titre dans les bandeaux de page |
+| `--alb-p` | ½ `--gutter` | `--gutter` | Marge intérieure des listes en pleine largeur : listes `ol.al`, tableaux `.tall` et `.rk` (pas sur mobile) |
 | `--set-w` | 288 px | 288 px | Menu « Paramètres », même largeur dans toutes les langues (la plus longue, l'espagnol, sur une ligne par réglage) |
 | `--rk-pos-w` | 30 em | (cartes) | Colonne « Positions dans les classements » du classement agrégé |
 | `--rk-pos-lines` | 3 | (cartes) | Hauteur minimale d'une ligne du classement agrégé, en lignes de positions |
 | `--wt-lines` | 2 | (cartes) | Hauteur minimale d'une ligne des tableaux d'artistes et de sous-genres, en lignes de texte |
-| `--rk-bleed` | −½ `--gutter` | 0 | Débord du classement agrégé dans les marges de la page |
 | `--search-w` | 720 px | (pleine largeur) | Largeur maximale de la recherche |
 | `--col-min` | 340 px | (une colonne) | Largeur minimale d'une colonne de cartes à l'accueil |
 | `--text-w` | 72 ch | 72 ch | Largeur maximale d'un chapeau |

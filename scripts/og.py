@@ -22,18 +22,18 @@ html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:var(--bg
   border-bottom:14px solid transparent;border-image:linear-gradient(90deg,oklch(.66 .22 0),oklch(.72 .19 60),oklch(.72 .17 140),
   oklch(.66 .17 240),oklch(.62 .2 300)) 1}
 .og img{width:380px;height:380px}
-.og h1{margin:0;font:var(--fw-black) 76px/var(--lh-tight) var(--disp);letter-spacing:var(--tr-display);color:var(--fg)}
-.og p{margin:22px 0 0;font:var(--fw-medium) 34px/var(--lh-snug) var(--txt);color:var(--fg)}
+.og h1{margin:0;font:var(--fw-bold) 76px/var(--lh-tight) var(--disp);letter-spacing:var(--tr-display);color:var(--fg)}
+.og p{margin:22px 0 0;font:var(--fw-regular) 34px/var(--lh-snug) var(--txt);color:var(--fg)}
 .og p.fr{margin-top:8px;font-size:26px;color:var(--mut)}
-.og .figs{display:flex;gap:36px;margin-top:44px;color:var(--mut);font:var(--fw-medium) 22px var(--txt)}
-.og .figs b{display:block;color:var(--fg);font:var(--fw-black) 40px/var(--lh-none) var(--disp)}
+.og .figs{display:flex;gap:36px;margin-top:44px;color:var(--mut);font:var(--fw-regular) 22px var(--txt)}
+.og .figs b{display:block;color:var(--fg);font:var(--fw-bold) 40px/var(--lh-none) var(--disp)}
 /* image de famille : fond teinté, nom à la couleur de la famille, filet à l'aplat de la famille */
-.og.fam{background:var(--tint);border-image:none;border-bottom-color:var(--fs)}
-.og.fam .kicker{font:var(--fw-bold) 28px var(--disp);color:var(--fg)}
+.og.fam{background:var(--f-2);border-image:none;border-bottom-color:var(--fs)}
+.og.fam .kicker{font:var(--fw-semibold) 28px var(--disp);color:var(--fg)}
 /* nom du site en police du logo (Righteous) */
 .og:not(.fam) h1,.og.fam .kicker{font-family:var(--brand-font);font-weight:var(--fw-regular);letter-spacing:normal}
 .og.fam h1{margin-top:10px;color:var(--fc);font-size:72px}
-.og.fam .subs{margin-top:22px;font:var(--fw-medium) 24px/var(--lh-body) var(--txt);color:var(--mut);
+.og.fam .subs{margin-top:22px;font:var(--fw-regular) 24px/var(--lh-body) var(--txt);color:var(--mut);
   display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
 """
 

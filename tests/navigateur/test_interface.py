@@ -150,6 +150,7 @@ class Interface(PageTest):
     def test_jamais_afficher_plus_pour_un_seul_artiste(self):
         # 3 lignes et un seul artiste caché : repliée sur 2 lignes, le reste derrière « Afficher plus »
         p = self.page
+        p.set_viewport_size({"width": 1150, "height": 900})  # 2 colonnes, 7 artistes : le dernier serait seul sur la 4e ligne
         self.open("/artist/the-beatles/?country=GB&comp=m&lang=fr")
         liste, bouton = p.locator("#simList"), p.locator("#simList + button.all")
         expect(bouton).to_be_visible()
@@ -171,10 +172,16 @@ class Interface(PageTest):
         expect(liste.locator("li:visible")).to_have_count(total)
         bouton.click()
         expect(liste.locator("li:visible")).to_have_count(visibles)
+        # alignées sur leur titre, même marge à droite jusqu'à la colonne d'informations
+        g, d, titre = self.js("""(() => { const r = s => document.querySelector(s).getBoundingClientRect(), u = r('#famList');
+          return [u.left - r('aside').right, r('.infobox').left - u.right, u.left - document.querySelector('#famList').previousElementSibling.getBoundingClientRect().left]; })()""")
+        self.assertLessEqual(abs(g - d), 1)
+        self.assertLessEqual(abs(titre), 1)
 
     def test_artistes_proches_replies_sur_trois_lignes(self):
         # liens éditoriaux et même scène dans une seule liste, repliée sur 3 lignes ; « Afficher plus » montre le reste
         p = self.page
+        self.page.set_viewport_size({"width": 1280, "height": 900})  # assez étroit pour que la liste soit repliée
         self.open("/artist/the-beatles/?lang=fr")
         liste, bouton = p.locator("#simList"), p.locator("#simList + button.all")
         lignes = lambda: liste.evaluate("u => new Set([...u.children].filter(l => !l.hidden).map(l => l.offsetTop)).size")
@@ -190,9 +197,150 @@ class Interface(PageTest):
         bouton.click()
         expect(liste.locator("li:visible")).to_have_count(visibles)
 
+    def test_artistes_proches_sur_deux_lignes(self):
+        # pastilles à leur largeur, genre sous le nom, rien de coupé ; espacement fixe, lignes alignées à gauche sur le titre ;
+        # même marge à gauche et à droite de la liste
+        p = self.page
+        p.set_viewport_size({"width": 1280, "height": 900})
+        self.open("/artist/bob-dylan/?lang=fr")
+        p.locator("#simList + button.all").click()
+        self.js("document.fonts.ready.then(() => new Promise(r => setTimeout(r, 100)))")
+        l = self.js("""[...document.querySelectorAll('#simList li')].map(e => { const r = e.getBoundingClientRect(), g = e.querySelector('small').getBoundingClientRect(),
+          a = e.querySelector('a').getBoundingClientRect(); return { x: r.left, d: r.right, y: r.top, dessous: g.top >= a.bottom - 4, gauche: Math.abs(g.left - a.left) < 1,
+          coupe: [e, e.querySelector('small')].some(x => x.scrollWidth > x.clientWidth) }; })""")
+        self.assertTrue(all(x["dessous"] and x["gauche"] and not x["coupe"] for x in l))
+        self.assertEqual({round(b["x"] - a["d"]) for a, b in zip(l, l[1:]) if a["y"] == b["y"]}, {8})
+        gauche, droite, titre = self.js("""(() => { const r = e => e.getBoundingClientRect(), u = document.querySelector('#simList'), z = document.querySelector('#main .ph');
+          return [r(u).left - r(z).left, r(document.querySelector('.pg-main')).right - r(u).right, r(u.previousElementSibling).left - r(z).left]; })()""")
+        self.assertAlmostEqual(gauche, titre, delta=1)
+        self.assertAlmostEqual(gauche, droite, delta=1)
+        self.assertEqual({round(x["x"]) for x in l if x["y"] != l[0]["y"]} & {round(l[0]["x"])}, {round(l[0]["x"])})
+
+    def test_pastille_entiere_cliquable(self):
+        # un clic au bord de la pastille, loin du lien, ouvre la page ; fiche artiste, sous-genre et carte
+        p = self.page
+        for u, pastille in (("/artist/portishead/", "#simList li"), ("/subgenre/trip-hop/", "#famList li"), ("/map/?country=BE", "#main ul.inl li")):
+            self.open(u)
+            li = p.locator(pastille).first
+            href, b = li.locator("a").get_attribute("href"), li.bounding_box()
+            li.click(position={"x": b["width"] - 6, "y": b["height"] / 2})
+            p.wait_for_url(lambda x: href.split("?")[0] in x)
+
+    def test_artistes_cles_replies(self):
+        # page d'une famille : 10 artistes clés, « Afficher tout » montre les autres ; aussi en cartes sur mobile
+        p = self.page
+        for largeur in (1400, 390):
+            p.set_viewport_size({"width": largeur, "height": 900})
+            self.open("/family/jazz/?lang=fr")
+            lignes, bouton = p.locator("#main .tbl").first.locator("tr:has(td):visible"), p.locator("#famMore")
+            expect(lignes).to_have_count(10)
+            expect(bouton).to_have_text("Afficher tout")
+            bouton.click()
+            expect(lignes).to_have_count(25)
+            expect(bouton).to_have_text("Réduire")
+            expect(bouton).to_have_attribute("aria-expanded", "true")
+            bouton.click()
+            expect(lignes).to_have_count(10)
+            expect(bouton).to_be_in_viewport()
+
+    def test_albums_sur_toute_la_largeur(self):
+        # fiche artiste : lignes d'un bord à l'autre de la zone, contenu en retrait égal des deux côtés
+        for largeur, retrait in ((1400, 20), (390, 16)):
+            self.page.set_viewport_size({"width": largeur, "height": 900})
+            self.open("/artist/bob-dylan/?lang=fr")
+            g, d, l, r, n, e = self.js("""(() => { const b = s => document.querySelector(s).getBoundingClientRect(), x = innerWidth > 800;
+              const li = b('.art-s ol.al li'), s = getComputedStyle(document.querySelector('.art-s ol.al li'), '::before');
+              return [x ? b('aside').right : 0, x ? b('.infobox').left : innerWidth, li.left, li.right, parseFloat(s.left), li.right - b('.art-s ol.al li .ls').right]; })()""")
+            self.assertLessEqual(max(abs(g - l), abs(d - r)), 1, largeur)
+            self.assertEqual([round(n), round(e)], [retrait, retrait], largeur)
+            self.assertLessEqual(self.js("document.documentElement.scrollWidth - innerWidth"), 0)
+            # discographie de base d'un sous-genre : même chose ; classement : jusqu'au bord de la page (cartes sur mobile)
+            self.open("/subgenre/trip-hop/?lang=fr")
+            g, d, l, r, t, e = self.js("""(() => { const b = s => document.querySelector(s).getBoundingClientRect(), x = innerWidth > 800, li = b('ol.al li');
+              return [x ? b('aside').right : 0, x ? b('.infobox').left : innerWidth, li.left, li.right, b('ol.al li .al-t').left - li.left, li.right - b('ol.al li .ls').right]; })()""")
+            self.assertLessEqual(max(abs(g - l), abs(d - r)), 1, largeur)
+            self.assertEqual([round(t), round(e)], [retrait, retrait], largeur)
+            self.assertLessEqual(self.js("document.documentElement.scrollWidth - innerWidth"), 0)
+            if largeur > 800:
+                for u, n in (("/family/jazz/?lang=fr", 3), ("/about/?lang=fr", 3), ("/api/?lang=fr", 2), ("/?lang=fr&country=BE&decade=1990", None)):
+                    self.open(u)
+                    ecarts = self.js("""[...document.querySelectorAll('#main .tbl, #main ol.al')].map(x => { const r = x.getBoundingClientRect();
+                  return [r.left - document.querySelector('aside').getBoundingClientRect().right, document.documentElement.clientWidth - r.right].map(Math.round); })""")
+                    self.assertEqual(len(ecarts), n or len(ecarts), u)
+                    self.assertLessEqual(max(abs(v) for e in ecarts for v in e), 1, u)
+                    self.assertLessEqual(self.js("document.documentElement.scrollWidth - innerWidth"), 0, u)
+                self.open("/ranking/?lang=fr")
+                g, d, e = self.js("""(() => { const b = s => document.querySelector(s).getBoundingClientRect(), r = b('table.rk tr:nth-child(2)');
+                  return [r.left - b('aside').right, document.documentElement.clientWidth - r.right, r.right - b('table.rk tr:nth-child(2) .ls').right]; })()""")
+                self.assertLessEqual(max(abs(g), abs(d)), 1)
+                self.assertGreaterEqual(round(e), retrait)
+                self.assertLessEqual(self.js("document.documentElement.scrollWidth - innerWidth"), 0)
+
+    def test_graisses(self):
+        # petits textes à 400 ou plus, sauf le fil d'ariane ; <b> à 600, nom du site à 400 ; bandeau d'accueil plus gras (800, 400, 600, lien 500)
+        self.open("/?lang=fr")
+        poids = lambda s: self.js(f"getComputedStyle(document.querySelector('{s}')).fontWeight")
+        self.assertEqual([poids("body"), poids(".brand-t")], ["400", "400"])
+        self.assertEqual([poids(s) for s in (".hero h2", ".hero p", ".hero .note b", ".hero .note a", ".hero .figs b", ".portal h4")], ["800", "400", "600", "500", "800", "700"])
+        self.page.fill("#q", "rock")
+        self.page.wait_for_selector("#sugg b")
+        self.assertEqual(poids("#sugg b"), "600")
+        for u in ("/", "/artist/the-beatles/", "/subgenre/trip-hop/?country=GB", "/ranking/", "/map/?country=BE"):
+            self.open(u)
+            fins = self.js("""[...document.querySelectorAll('body *')].filter(e => [...e.childNodes].some(n => n.nodeType === 3 && n.data.trim())
+                && getComputedStyle(e).fontWeight < 400 && parseFloat(getComputedStyle(e).fontSize) < 16 && !e.closest('.crumb, script, style')).map(e => e.outerHTML.slice(0, 80)).slice(0, 5)""")
+            self.assertEqual(fins, [], u)
+        self.assertEqual(poids(".crumb"), "300")
+
+    def test_en_tete_une_seule_hauteur(self):
+        # recherche et boutons de l'en-tête : même hauteur, sur ordinateur et mobile
+        for largeur in (1400, 390):
+            self.page.set_viewport_size({"width": largeur, "height": 900})
+            self.open("/?lang=fr")
+            h = self.js("[...document.querySelectorAll('header #q, header .btn')].filter(e => e.offsetWidth && !e.closest('.setmenu')).map(e => e.offsetHeight)")
+            self.assertGreater(len(h), 4)
+            self.assertEqual(set(h), {44}, largeur)
+
+    def test_ligne_courante_des_menus_visible(self):
+        # clair et sombre : la ligne courante se détache du fond du menu, et son texte gris reste lisible (4,5)
+        p = self.page
+        mesure = """e => { const c = document.createElement('canvas').getContext('2d', { willReadFrequently: true });
+          const rgb = s => { c.fillStyle = s; c.fillRect(0, 0, 1, 1); return [...c.getImageData(0, 0, 1, 1).data].slice(0, 3); };
+          const lum = v => v.map(x => (x /= 255) <= .03928 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4).reduce((t, x, i) => t + x * [.2126, .7152, .0722][i], 0);
+          const ratio = (a, b) => { const [m, n] = [lum(rgb(a)), lum(rgb(b))].sort((x, y) => y - x); return (m + .05) / (n + .05); };
+          const menu = getComputedStyle(e.closest('#sugg, .dd')).backgroundColor, ligne = getComputedStyle(e).backgroundColor;
+          const gris = Object.assign(document.createElement('i'), { className: 'meta' }); e.append(gris);
+          const r = [ratio(menu, ligne), ratio(getComputedStyle(gris).color, ligne)]; gris.remove(); return r; }"""
+        for theme in ("light", "dark"):
+            p.emulate_media(color_scheme=theme)
+            self.open("/?lang=fr")
+            p.fill("#q", "rock")
+            p.locator("#sugg a").nth(2).wait_for()
+            p.keyboard.press("ArrowDown")
+            recherche = p.locator("#sugg a.on").evaluate(mesure)
+            p.keyboard.press("Escape")
+            p.locator(".ms input").first.click()
+            option = p.locator(".ms .dd label").nth(2)
+            option.hover()
+            for nom, (fond, texte) in (("recherche", recherche), ("filtres", option.evaluate(mesure))):
+                with self.subTest(theme=theme, liste=nom):
+                    self.assertGreaterEqual(fond, 1.19)
+                    self.assertGreaterEqual(texte, 4.5)
+
+    def test_pastille_sans_icone_si_composition_non_verifiee(self):
+        # Archive (composition non vérifiée) : pas de « ? » dans la pastille, l'icône des autres artistes reste
+        p = self.page
+        self.open("/artist/portishead/?lang=fr")
+        self.assertEqual(self.js("compOf(A['archive'])"), "u")
+        pastille = lambda i: p.locator("#simList li", has=p.locator(f'a[href="/artist/{i}/"]')).locator(".inline-ico:visible")
+        expect(p.locator('#simList a[href="/artist/archive/"]')).to_be_visible()
+        expect(pastille("archive")).to_have_count(0)
+        expect(pastille("radiohead")).to_have_count(1)
+
     def test_fiche_artiste_sans_defilement_de_la_page(self):
         # ordinateur : repliée, la fiche tient dans l'écran ; dépliée, seule la partie albums et artistes proches défile
         p = self.page
+        self.page.set_viewport_size({"width": 1280, "height": 900})  # assez étroit pour que la liste soit repliée
         self.open("/artist/the-beatles/?lang=fr")
         page = lambda: self.js("document.documentElement.scrollHeight - innerHeight")
         zone = lambda: self.js("(m => m.scrollHeight - m.clientHeight)(document.querySelector('.pg-main'))")
@@ -272,16 +420,15 @@ class Interface(PageTest):
                 p.wait_for_function("document.getElementById('dyn').textContent !== ''")
                 self.assertLessEqual(self.js("() => document.documentElement.scrollHeight - innerHeight"), 0, (a, h))
 
-    def test_liens_du_metal_en_gras(self):
-        # couleur du metal : gris presque noir, confondu avec le texte ; liens en gras, sauf fil d'Ariane, pied de page
-        # et pastilles d'une autre famille, qui ont sa couleur (test_couleur_des_artistes_proches)
-        poids = """() => [...document.querySelectorAll('#main a:not(.btn)')].filter(a => !a.closest('.crumb, .foot, li[data-fam]:not([data-fam="metal"])'))
+    def test_liens_des_familles_en_medium(self):
+        # liens dans la couleur d'une famille en graisse medium, pastilles et informations générales comprises ; pas le fil d'Ariane
+        # ni le pied de page
+        poids = """() => [...document.querySelectorAll('#main a:not(.btn)')].filter(a => !a.closest('.crumb, .foot'))
           .map(a => getComputedStyle(a).fontWeight)"""
-        for u in ("/artist/black-sabbath/", "/subgenre/doom-metal/", "/family/metal/"):
+        for u in ("/artist/black-sabbath/", "/subgenre/doom-metal/", "/family/metal/", "/artist/the-beatles/", "/subgenre/trip-hop/", "/family/jazz/"):
             self.open(u + "?lang=fr")
-            self.assertEqual(set(self.js(poids)), {"700"}, u)
-        self.open("/artist/the-beatles/?lang=fr")
-        self.assertIn("400", self.js(poids))
+            self.assertEqual(set(self.js(poids)), {"500"}, u)
+        self.assertNotIn("500", self.js("[...document.querySelectorAll('#main :is(.crumb, .foot) a')].map(a => getComputedStyle(a).fontWeight)"))
 
     def test_titre_sans_cadre_apres_une_recherche(self):
         # Entrée dans la recherche : le titre de la fiche reçoit le focus (lecteurs d'écran), sans cadre autour

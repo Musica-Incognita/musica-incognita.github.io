@@ -18,7 +18,7 @@ shown in that block.
 ┌───────────────────────────────────────────────┐
 │ ◉ Musica                        ★   ◍   ⚙     │
 │   Incognita                                   │
-│ ⚟ [ 🔍 Search for an artist, album…    ]  ⚄   │
+│ ⚟ [ 🔍 Search for an artist…           ]  ⚄   │
 └───────────────────────────────────────────────┘
 ```
 - 5-column grid, automatic height, `--s-3` side margins, 15 px at the top and 14 px at the bottom (plus the rule): 130 px in all. The page (`body` as a column) fills the visible screen
@@ -42,7 +42,9 @@ shown in that block.
 - `main` without a rule; full-width content.
 - `h3` in `--t-md`.
 - Artist page: band reduced to the name, centred (breadcrumb hidden); full-width information block against the
-  band, without its “General information” caption (hidden on screen, kept for screen readers).
+  band, without its “General information” caption (hidden on screen, kept for screen readers);
+  “Essential albums” and “Related artists” headings centred. Artist with no band or member to show: name centred vertically
+  in the band, which keeps the same height.
 - Home page: a single column of cards; key figures closer together (`--s-4`).
 - **Infobox**: no longer floats, full width, above the text.
 - **Tables as cards**: each row becomes a card (`--line` border, `--r-md` radius, `--box` background, `--s-3`

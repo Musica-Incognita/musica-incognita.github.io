@@ -5,6 +5,61 @@
 Évolutions de Musica Incognita, version par version. Le numéro x.y vient du dernier tag git `vX.Y.0` ; le troisième
 chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres » du site).
 
+## 3.1.0 (2026-12-13)
+
+**Artistes proches**
+- Genre sur une deuxième ligne, sous le nom : pastilles moins larges, plus d'artistes visibles. Liste alignée sur son titre.
+- Plus d'icône « ? » dans une pastille quand la composition de l'artiste n'est pas vérifiée.
+- Liste repliée : recalculée à l'arrivée des polices du site (il pouvait manquer un artiste alors qu'il y avait la place).
+
+**Données**
+- Charlotte de Witte : son premier album, « Charlotte de Witte » (2025), à la place d'un EP.
+
+**Recherche**
+- Artistes, sous-genres et familles seulement : les albums, qui n'ont pas de page, ne sont plus proposés.
+
+**Listes et tableaux**
+- Toutes les listes d'albums et tous les tableaux sur toute la largeur, jusqu'aux bords au survol d'une ligne.
+
+**Page d'un sous-genre**
+- Pastilles des « Autres genres » alignées sur leur titre et sur toute la largeur disponible.
+
+**Pastilles**
+- Toute la pastille est cliquable et mise en valeur au survol, comme un bouton (artistes proches, autres genres, carte).
+
+**Page d'une famille**
+- 10 premiers artistes clés, les autres derrière « Afficher tout ».
+- Liste des sous-genres : marges de côté réduites, alignée sur les titres.
+
+**En-tête**
+- Recherche et boutons de la même hauteur.
+
+**Arrondis**
+- Boutons, champs et pastilles un peu moins arrondis.
+
+**Graisse du texte**
+- Boutons, liens et titres un cran plus fins (400, 500, 600 et 700), sauf les titres d'albums de la fiche artiste (600)
+  et le bandeau d'accueil (inchangé) ; introductions et fil d'ariane à 300. Le texte courant reste à 400.
+
+**Liens**
+- Liens dans la couleur d'une famille en graisse medium pour toutes les familles (seul le metal avait des liens en gras).
+
+**Mobile**
+- Fiche artiste : titres « Albums incontournables » et « Artistes proches » centrés.
+- Fiche artiste : nom centré en hauteur dans son bandeau quand il n'y a ni groupe ni membre à afficher dessous.
+
+**Contrastes**
+- Boutons, pastilles, badges et lignes en surbrillance ressortent partout de leur fond, en clair et en sombre (en clair :
+  boutons et pastilles blancs avec un contour).
+- Un bouton survolé change de couleur, plus seulement de contour. « Classement des albums » et « Carte » ne sont plus mis
+  en valeur sur leur propre page.
+- Bandeaux des pages de famille, de sous-genre et d'artiste plus colorés, de la même couleur que la carte de la famille
+  sur l'accueil.
+- Échelles de couleur pour les gris, l'or et chaque famille de styles, aux mêmes niveaux ; texte secondaire plus lisible.
+
+**Mode sombre**
+- Ligne courante des listes (recherche, filtres, menu « Écouter ») bien visible.
+
 ## 3.0.x (publiée en continu depuis le 2026-12-12)
 
 - Mobile : un artiste proche dont le genre est trop long pour l'écran est coupé par « … », et un nom d'un seul mot très

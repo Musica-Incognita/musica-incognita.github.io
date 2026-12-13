@@ -1,6 +1,9 @@
-"""Vérifications du site : à lancer après chaque changement, avant de committer.
+"""Vérifications du site : à lancer avant de committer. Deux modes : complet (par défaut), obligatoire avant tout push et
+toute mise en prod ; minimal (--fast), pour les petits commits locaux faits en série.
 
-    python3 scripts/check.py              # contrôles statiques + fichiers + comparaison avec HEAD
+    python3 scripts/check.py              # complet : contrôles statiques + fichiers + tous les tests + comparaison avec HEAD
+    python3 scripts/check.py --fast       # minimal : sans comparaison, quelques adresses et tests d'interface essentiels
+    python3 scripts/check.py --fast --tests mobile carte  # minimal, plus des tests choisis (fichier test_<nom>.py ou partie du nom d'un test)
     python3 scripts/check.py --ref a1b2c3 # comparaison avec un autre commit
     python3 scripts/check.py --static     # contrôles statiques et fichiers seulement (sans Chromium ni Pillow)
 
@@ -11,7 +14,7 @@
    (artistes, sous-genres, familles…), chacune avec titre, description et image d'aperçu existante.
 3. Pages ouvertes dans Chromium, servies comme sur GitHub Pages (scripts/server.py) : aucune erreur JavaScript ni
    valeur de l'URL injectée, sur les pages de référence et des adresses à risque ; liens internes en vrais chemins.
-   Tests d'interface (tests/navigateur/, Playwright) : clics, clavier, historique, filtres, recherche, mobile.
+   Tests d'interface (tests/navigateur/, Playwright), en parallèle : clics, clavier, historique, filtres, recherche, mobile.
 4. Comparaison avec un commit de référence (construit dans un git worktree temporaire, servi de même) : DOM de
    plusieurs pages (scripts et attributs techniques retirés) et captures d'écran (ordinateur, mobile, clair, sombre)
    comparées pixel à pixel. Un écart n'est pas forcément une erreur : il doit correspondre au changement voulu.
@@ -19,8 +22,11 @@
 Le site courant est reconstruit au préalable (scripts/build.py). Code de sortie 1 si un contrôle statique ou de
 fichiers échoue ; les écarts de rendu sont seulement affichés."""
 import argparse
+import ast
 import json
+import os
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 import re
 import shutil
 import subprocess
@@ -34,7 +40,9 @@ from server import served  # noqa: E402
 FOOTER = 'Made with <span class="heart" aria-label="love">♥</span> and Claude Code'
 
 # variables locales des composants (posées par .sz-*, .dense, .airy, data-fam ou le JS), non déclarées dans :root
-LOCAL_VARS = re.compile(r"--(fc|fs|tint|clip|row-p|item-p|[cpk]-[a-z0-9]+)$")
+LOCAL_VARS = re.compile(r"--(fc|fs|clip|row-p|item-p|[cpk]-[a-z0-9]+)$")
+# échelle des familles gardée complète, même si un niveau ne sert pas (docs/design-system/foundations.md)
+SPARE = {"--f-1", "--f-3"}
 # valeurs structurelles admises en dur (géométrie, pas un choix de design)
 ALLOWED = {"0", "1", "-1", "1fr", "100%", "50%", "-50%", "1%", "-105%", "4"}
 ALLOWED_PROPS = {"grid-area", "unicode-range"}
@@ -55,6 +63,11 @@ ROBUST_ROUTES = ["/?subgenre=inconnu", "/?comp=q&country=ZZ&ranked=x", "/ranking
                  f"/?country={XSS}&subgenre={XSS}", "/artist/inconnu/", "/subgenre/inconnu/", "/family/inconnu/", "/artist/%E0/", "/inconnu/",
                  "/?lang=en&subgenre=jungle&decade=1990&comp=f,fx", "/#/a/the-beatles", "/artist/constructor/", "/family/__proto__/",
                  "/?subgenre=constructor&country=toString"]
+FAST_ROUTES = ["/?lang=fr", "/artist/the-beatles/?lang=fr", "/ranking/?lang=en", "/?lang=fr&country=FR&decade=1970", f"/?decade={XSS}", "/inconnu/"]
+# --fast : tests d'interface essentiels (début du nom) ; test_contrastes.py se limite alors à quelques pages (MI_FAST)
+FAST_TESTS = ["test_contrastes.", "test_mobile.", "test_interface.Interface.test_fiche_artiste_sans_defilement",
+              "test_interface.Interface.test_liens_des_familles", "test_interface.Interface.test_artistes_proches"]
+JOBS = min(4, os.cpu_count() or 1)  # navigateurs lancés en même temps
 CHROME = ["chromium", "--headless=new", "--disable-gpu", "--no-sandbox", "--hide-scrollbars"]
 
 
@@ -86,7 +99,7 @@ def static_checks():
             hard += [f"{m.group(1).strip()[-30:]} {{{prop}: {x}}}" for x in
                      re.findall(r"(?<![\w#-])-?\d*\.?\d+[a-z%]*|#[0-9a-fA-F]{3,8}\b", v) if x not in ALLOWED]
     results = [
-        ("tokens déclarés mais inutilisés", sorted(toks - used)),
+        ("tokens déclarés mais inutilisés", sorted(toks - used - SPARE)),
         ("variables utilisées mais non déclarées", sorted(v for v in used - toks if not LOCAL_VARS.match(v))),
         ("valeurs écrites en dur hors :root", hard),
         ("attributs style / .style en JS", re.findall(r'style="', js + pages) + re.findall(r"\.style\.", js)),
@@ -171,7 +184,17 @@ def unit_tests():
     return run_tests("Tests unitaires (tests/)", "tests")
 
 
-def interface_tests():
+def interface_ids():
+    """Tests de tests/navigateur/ (module.Classe.test), lus sans les importer."""
+    out = []
+    for f in sorted((ROOT / "tests" / "navigateur").glob("test_*.py")):
+        for c in ast.parse(f.read_text(encoding="utf-8")).body:
+            if isinstance(c, ast.ClassDef):
+                out += [f"{f.stem}.{c.name}.{m.name}" for m in c.body if isinstance(m, ast.FunctionDef) and m.name.startswith("test")]
+    return out
+
+
+def interface_tests(fast=False, extra=()):
     """Tests d'interface (tests/navigateur/, Playwright) : le site servi comme GitHub Pages, piloté au clavier et à la
     souris (navigation, historique, filtres, recherche, langue, thème, tiroir mobile). Aussi lancés par GitHub Actions
     avant chaque publication."""
@@ -181,7 +204,29 @@ def interface_tests():
         print("== Tests d'interface (tests/navigateur/)\n  Playwright absent : pip install --user -r tests/navigateur/requirements.txt,"
               " puis python3 -m playwright install --only-shell chromium")
         return False
-    return run_tests("Tests d'interface (tests/navigateur/, Playwright)", "tests/navigateur")
+    ids = interface_ids()
+    for x in extra:
+        if not any(i.startswith(f"test_{x}.") or x in i for i in ids):
+            sys.exit(f"--tests {x} : aucun test de ce nom dans tests/navigateur/")
+    if fast:
+        ids = [i for i in ids if i.startswith(tuple(FAST_TESTS)) or any(i.startswith(f"test_{x}.") or x in i for x in extra)]
+    print(f"== Tests d'interface (tests/navigateur/, Playwright, {JOBS} à la fois)")
+    # lots de quelques tests, chacun dans son processus (son serveur et son navigateur) ; les plus longs seuls et d'abord
+    long = [i for i in ids if i.startswith("test_contrastes.")]
+    rest = [i for i in ids if i not in long]
+    lots = [[i] for i in long] + [rest[k:k + 5] for k in range(0, len(rest), 5)]
+    env = {**os.environ, **({"MI_FAST": "1"} if fast else {})}
+    run = lambda lot: subprocess.run([sys.executable, "-m", "unittest", *lot], cwd=ROOT / "tests" / "navigateur", capture_output=True, text=True, env=env)
+    with ThreadPoolExecutor(JOBS) as pool:
+        res = list(pool.map(run, lots))
+    ran = sum(int(m.group(1)) for r in res for m in re.finditer(r"^Ran (\d+) test", r.stderr, re.M))
+    ok = ran == len(ids) and not any(r.returncode for r in res)
+    print(f"  {ran} tests sur {len(ids)} ; {'OK' if ok else 'FAILED'}")
+    for r in res:
+        for l in r.stderr.splitlines():
+            if r.returncode and l.startswith(("FAIL:", "ERROR:", "AssertionError", "playwright._impl")):
+                print("  " + l[:400])
+    return ok
 
 
 def run_tests(title, start):
@@ -312,14 +357,16 @@ def dom(base, route):
     return strip_dom(out.stdout)
 
 
-def js_errors(base):
+def js_errors(base, routes):
     """Erreurs JavaScript (console « Uncaught ») et page vide ou injectée, sur toutes les routes de référence et les
     adresses à risque ; liens internes restés en #/… (fixLinks() les écrit en vrais chemins)."""
     print("== Erreurs JavaScript et adresses à risque")
     bad = 0
-    for r in DOM_ROUTES + ROBUST_ROUTES:
-        out = subprocess.run(CHROME + ["--enable-logging=stderr", "--v=0", "--virtual-time-budget=5000", "--dump-dom",
-                                       base + r], capture_output=True, text=True)
+    load = lambda r: subprocess.run(CHROME + ["--enable-logging=stderr", "--v=0", "--virtual-time-budget=5000", "--dump-dom",
+                                              base + r], capture_output=True, text=True)
+    with ThreadPoolExecutor(JOBS) as pool:
+        outs = list(pool.map(load, routes))
+    for r, out in zip(routes, outs):
         errs = [m.group(1) for m in re.finditer(r'CONSOLE[^\]]*\] "(Uncaught[^"]*)"', out.stderr)]
         if 'class="w"' not in out.stdout:
             errs.append("page vide")
@@ -330,7 +377,7 @@ def js_errors(base):
         if errs:
             bad += 1
             print(f"  {r} : {' ; '.join(errs)}")
-    print(f"  {'aucune' if not bad else f'{bad} adresse(s) en erreur'} ({len(DOM_ROUTES + ROBUST_ROUTES)} adresses)")
+    print(f"  {'aucune' if not bad else f'{bad} adresse(s) en erreur'} ({len(routes)} adresses)")
     return not bad
 
 
@@ -372,26 +419,38 @@ def compare_sites(ref, old, new, tmp):
     """old, new : adresses des sites servis (référence et site courant)."""
     print(f"== DOM comparé à {ref}")
     same = 0
-    for r in DOM_ROUTES:
-        if dom(old, r) == dom(new, r):
+    with ThreadPoolExecutor(JOBS) as pool:
+        doms = list(pool.map(lambda r: (dom(old, r), dom(new, r)), DOM_ROUTES))
+    for r, (a, b) in zip(DOM_ROUTES, doms):
+        if a == b:
             same += 1
         else:
             print(f"  différent : {r}")
     print(f"  identiques : {same} / {len(DOM_ROUTES)}")
     print(f"== Captures comparées à {ref}")
-    for size, flags, route in SHOTS:
-        a, b = Path(tmp) / "a.png", Path(tmp) / "b.png"
+
+    def both(k):
+        size, flags, route = SHOTS[k]
+        a, b = Path(tmp) / f"a{k}.png", Path(tmp) / f"b{k}.png"
         shot(old, size, flags, route, a)
         shot(new, size, flags, route, b)
-        print(f"  {size:9} {flags or 'clair':17} {route:34} {diff_shots(a, b)}")
+        return f"  {size:9} {flags or 'clair':17} {route:34} {diff_shots(a, b)}"
+    with ThreadPoolExecutor(JOBS) as pool:
+        print("\n".join(pool.map(both, range(len(SHOTS)))))
 
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--ref", default="HEAD", help="commit de référence pour la comparaison (HEAD par défaut)")
+    ap.add_argument("--fast", action="store_true", help="vérification minimale, pour un petit commit local (jamais avant un push)")
+    ap.add_argument("--tests", nargs="+", default=[], metavar="NOM", help="avec --fast : tests d'interface en plus (fichier test_<nom>.py ou partie du nom)")
     ap.add_argument("--static", action="store_true", help="contrôles statiques et fichiers seulement")
     ap.add_argument("--no-build", action="store_true", help="ne pas reconstruire le site (déjà construit, ex. en CI)")
     args = ap.parse_args()
+    if args.tests and not args.fast:
+        ap.error("--tests va avec --fast (le mode complet lance déjà tous les tests)")
+    if args.fast and args.static:
+        ap.error("--fast ou --static, pas les deux")
     if not args.no_build:
         b = subprocess.run([sys.executable, "scripts/build.py"], cwd=ROOT, capture_output=True, text=True)
         if b.returncode:
@@ -406,10 +465,13 @@ def main():
         if not shutil.which("chromium"):
             sys.exit("chromium introuvable : comparaison impossible (utiliser --static)")
         with served(site_dir(ROOT)) as base:
-            ok &= js_errors(base)
+            ok &= js_errors(base, FAST_ROUTES if args.fast else DOM_ROUTES + ROBUST_ROUTES)
             ok &= unpack_check(site_dir(ROOT), base)
-        ok &= interface_tests()
-        compare(args.ref)
+        ok &= interface_tests(args.fast, args.tests)
+        if args.fast:
+            print("== Vérification minimale (--fast) : suffit pour un petit commit local, pas pour un push (check.py sans option)")
+        else:
+            compare(args.ref)
     sys.exit(0 if ok else 1)
 
 

@@ -42,7 +42,7 @@ class Langues(PageTest):
         html = self.page.request.get(self.base + "/").text()
         self.assertIn('<html lang="en">', html)
         self.assertRegex(html, r'id="reset" data-i18n="filters.reset">Reset filters</button>')
-        self.assertIn('placeholder="Search for an artist, album or subgenre…"', html)
+        self.assertIn('placeholder="Search for an artist or subgenre…"', html)
         self.open("/")
         expect(self.page.locator("#reset")).to_have_text("Réinitialiser les filtres")
 

@@ -97,7 +97,8 @@ where the artists come from, supporting files, procedures). Rules not to forget:
   load and on every Back / Forward; `?lang=` stays there if it was present (`saveUrl()`). Composition: seed codes everywhere (`f`, `fx`, `m`, `nb`, `u` = not verified;
   `comp` field), as words in the API.
 - One fixed colour per family (`FAM_COLOR`: oklch hue, or black/brown/burgundy/olive/petrol/slate/beige tone, one range per home page column) carried over to its pages; dark mode through `light-dark()`. `--fc` for
-  text and rules, `--fs` for fills under white text, `--tint` for backgrounds.
+  text and rules, `--fs` for fills under white text, `--f-1` to `--f-4` for backgrounds.
+- Colour scales: greys `--g-0` to `--g-7` (0 to 4: backgrounds; 5: button outline; 6: field outline; 7: secondary text), families `--f-1` to `--f-4`, gold `--gold-2` and `--gold-3`, same lightness at the same level. A small element that must stand out (button, pill, label…) is always **two levels** above its background, a large surface (hovered row) only **one**, in light and dark mode: use `--el`, declared by each surface, never a grey chosen by hand; buttons and pills in light mode are white with a `--btn-line` outline (`docs/design-system/foundations.md`; checked by `test_contrastes.py`).
 - Design system: described in `docs/design-system/` (foundations, components, pages, web, mobile, findings,
   screenshots): update it after a change of style. Family colours: `data-fam` attribute (generated style sheet). Only measured values: `--band-h` and `--foot-h` (heights of the band and the footer, written as `:root` tokens in the `#dyn` style sheet by `src/app.js`). Tokens are the CSS variables of the `:root` block of `src/style.css`. No hard-coded value and no
   `style` attribute: scales `--s-*` (4px steps), `--t-*`, `--r-sm/md/lg/pill`, `--ctl-h-*`, `--icon-*`, `--check-*`,
@@ -152,14 +153,17 @@ where the artists come from, supporting files, procedures). Rules not to forget:
   gets a test there.
 - Interface tests: `tests/navigateur/` (Playwright, `unittest`; shared tools in `commun.py`: site served by
   `scripts/server.py`, fresh page for each test, failure on any JavaScript error). Navigation and history, old links leading to 404,
-  filters, multiple-choice lists, search (ARIA), languages (loading, plurals), theme, “Listen” button, mobile drawer, filter column, world map. No `__init__.py`:
+  filters, multiple-choice lists, search (ARIA), languages (loading, plurals), theme, “Listen” button, mobile drawer, filter column, world map, contrast (light and dark). No `__init__.py`:
   unit test discovery does not go into it. Run by `check.py` and by GitHub Actions before every
   publication (a failure blocks publication), or on their own: `python3 -m unittest discover -s tests/navigateur` (site
   built beforehand). Version pinned in `tests/navigateur/requirements.txt`; local installation:
   `pip install --user --break-system-packages -r tests/navigateur/requirements.txt` (Linux Mint's protected Python),
   then `python3 -m playwright install --only-shell chromium`. An interaction bug fixed in `app.js` gets a
   test there, which must fail without the fix.
-- After every change: `python3 scripts/check.py` (rebuilds the site; unit and interface tests; static checks of tokens, hard-coded
+- Two levels of checking, always with exit code 0 (the user's rule): **`python3 scripts/check.py --fast`** (about 1 minute; a few pages, essential
+  interface tests, plus those related to the change with `--tests <name>…`) before each small, iterative local commit; **`python3 scripts/check.py`**, complete (about
+  4 minutes), on the exact commit to be pushed, **before any push to GitHub**, and for every release.
+- The complete check (rebuilds the site; unit and interface tests; static checks of tokens, hard-coded
   values, `style` attributes, footer; interface translations; files requested by the pages; DOM and screenshots compared pixel by pixel with
   `--ref` = HEAD by default, to the pixel, changed colours listed; JavaScript errors and risky addresses;
   `unpack()` compared with `data/db.json` in Chromium; pages served as on GitHub Pages). Any

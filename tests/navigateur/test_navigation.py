@@ -94,9 +94,10 @@ class Navigation(PageTest):
         # Massive Attack et Ulver sont proches par le trip-hop : c'est le genre annoncé, pas le premier d'Ulver (black metal),
         # et la fiche s'ouvre sous ce genre
         p = self.page
+        self.page.set_viewport_size({"width": 1100, "height": 900})  # assez étroit pour que la liste soit repliée
         self.open("/artist/massive-attack/?lang=fr")
         proche = p.locator("#simList li", has=p.locator('a[href="/artist/ulver/"]'))
-        expect(proche).to_contain_text("(Trip-hop)")
+        expect(proche.locator("small")).to_have_text("Trip-hop")
         p.click("#simList + .all")  # Ulver est après les trois premières lignes
         proche.locator("a").click()
         expect(self.h2()).to_have_text("Ulver")
@@ -127,8 +128,8 @@ class Navigation(PageTest):
         self.assertEqual(set(noms()[1:5]), {"roger-waters", "syd-barrett", "nick-mason", "richard-wright"})
         self.assertGreaterEqual(len(noms()), 8)
         self.open("/artist/george-harrison/?lang=fr")
-        expect(p.locator("#simList li", has=p.locator('a[href="/artist/the-beatles/"]')).locator("small")).to_have_attribute(
-            "title", "groupe et membre")
+        expect(p.locator("#simList li", has=p.locator('a[href="/artist/the-beatles/"]'))).to_have_attribute(
+            "title", re.compile("Royaume-Uni · groupe et membre$"))
         # John Lennon : ses deux groupes, leurs autres membres, puis Sean Lennon, avant la scène
         self.open("/artist/john-lennon/?lang=fr")
         self.assertEqual(set(noms()[:2]), {"the-beatles", "plastic-ono-band"})
@@ -141,22 +142,23 @@ class Navigation(PageTest):
         self.open("/subgenre/trip-hop/?lang=fr")
         p.click('#main a[href="/artist/ulver/"]')
         expect(self.h2()).to_have_text("Ulver")
-        self.assertEqual(["(Trip-hop)" in g for g in genres()[:4]], [True, True, True, False])
+        self.assertEqual([g == "Trip-hop" for g in genres()[:4]], [True, True, True, False])
         self.open("/?lang=fr")  # rouvrir la même adresse vaudrait un rechargement : la provenance serait gardée
         self.open("/artist/ulver/?lang=fr")
-        self.assertIn("(Black metal)", genres()[0])
-        self.assertIn("(Trip-hop)", genres()[-1])
+        self.assertEqual("Black metal", genres()[0])
+        self.assertEqual("Trip-hop", genres()[-1])
 
     def test_couleur_des_artistes_proches(self):
         # chaque pastille a la couleur de la famille de son artiste (celle de la page où elle mène), pas de la page affichée
+        self.page.set_viewport_size({"width": 1280, "height": 900})  # assez étroit pour que la liste soit repliée
         self.open("/artist/ulver/?lang=fr")  # metal : trip-hop et autres familles parmi les proches
         self.page.click("#simList + .all")
         liens = self.js("""[...document.querySelectorAll('#simList li')].map(li => { const a = li.querySelector('a'), f = S[a.dataset.from.split('/').pop()].family,
           d = document.body.appendChild(document.createElement('i')); d.dataset.fam = f; d.style.color = 'var(--fc)'; const s = getComputedStyle(a), c = getComputedStyle(d).color; d.remove();
-          return [f, li.dataset.fam, s.color === c, s.fontWeight >= 600]; })""")
+          return [f, li.dataset.fam, s.color === c, s.fontWeight >= 500]; })""")
         self.assertGreater(len({f for f, *_ in liens}), 1)
         for fam, pose, couleur, gras in liens:
-            self.assertEqual((pose, couleur, gras), (fam, True, fam == "metal"))
+            self.assertEqual((pose, couleur, gras), (fam, True, True))
 
     def test_album_de_la_scene_d_ou_l_on_vient_en_tete(self):
         # Ulver : la page trip-hop recommande Perdition City, premier album de la fiche quand on en vient ; ordre habituel sinon

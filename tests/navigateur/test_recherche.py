@@ -47,11 +47,20 @@ class Recherche(PageTest):
         p = self.page
         self.open("/?lang=fr")
         for saisie, href in (("dr dre", "/artist/dr-dre/"), ("DRDRE", "/artist/dr-dre/"), ("ac dc", "/artist/ac-dc/"),
-                             ("clin d oeil", "/artist/jazz-liberatorz/"), ("motorhead", "/artist/motorhead/"),
+                             ("coeur de pirate", "/artist/cur-de-pirate/"), ("motorhead", "/artist/motorhead/"),
                              ("simon and garfunkel", "/artist/simon-garfunkel/")):
             with self.subTest(saisie=saisie):
                 p.fill("#q", saisie)
                 expect(p.locator(f'#sugg a[href="{href}"]').first).to_be_visible()
+
+    def test_pas_d_albums(self):
+        # un album n'a pas de page : ni titre d'album seul, ni album à côté d'un artiste
+        p = self.page
+        self.open("/?lang=fr")
+        p.fill("#q", "abbey road")
+        expect(p.locator("#sugg")).to_contain_text("Aucun résultat")
+        p.fill("#q", "portishead")
+        expect(p.locator("#sugg a")).to_have_count(1)
 
     def test_echap_ferme_et_vide(self):
         q = self.page.locator("#q")

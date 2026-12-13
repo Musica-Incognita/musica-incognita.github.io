@@ -12,7 +12,7 @@ All the values below are CSS variables from the `:root` block of `src/style.css`
 | Idea | The coloured dividers of a record bin: every family has its colour, carried over to its pages |
 | Image | The wall of families in solid colours on the home page; numbered, tinted sleeves for albums |
 | Colour | White / near-black ink; family colour (oklch, one hue per family); slate grey for links; gold for ★ |
-| Typography | Archivo 800 (headings) + Inter (text); Righteous for the site name only |
+| Typography | Archivo 700 (headings) + Inter (text); Righteous for the site name only |
 | Layout | Top bar + filters on the left; pages open with a tinted band, then the content; mobile: filters in a drawer, tables as cards |
 
 ## Themes
@@ -29,19 +29,22 @@ All the values below are CSS variables from the `:root` block of `src/style.css`
 
 | Token | Light | Dark | Use |
 |---|---|---|---|
-| `--bg` | `#ffffff` | `#121214` | Background of the content, the header and buttons |
-| `--page` | `#f4f4f7` | `#0c0c0e` | Page background (filter column) |
+| `--bg` | `--g-0` | `--g-0` | Background of the content and the header |
+| `--page` | `--g-1` | `--g-1` | Page background (filter column) |
 | `--fg` | `#16161a` | `#ececf0` | Main text |
-| `--mut` | `#62626c` | `#a2a2ae` | Secondary text, counters, labels |
-| `--line` | `#e4e4ea` | `#2a2a31` | Rules, borders of buttons and pills |
-| `--line-strong` | `#8e8e98` | `#686874` | Border of input fields |
-| `--soft` | `#eaeaef` | `#1c1c21` | Hover in floating menus and on quiet buttons |
-| `--box` | `#f4f4f7` | `#18181c` | Quiet backgrounds: infobox, row hover, artist pills, home page band |
-| `--tile` | `#ffffff` | `#2a2a31` | Base of family cards in dark mode |
-| `--input` | `#fff` | `#1a1a1f` | Background of fields and floating menus |
+| `--mut` | `--g-7` | `--g-7` | Secondary text, counters, labels (readable up to level 4) |
+| `--line` | `--g-3` | `--g-3` | Rules |
+| `--line-strong` | `--g-6` | `--g-6` | Border of input fields (contrast of at least 3) |
+| `--el` | depends on the surface | same | Background of an element that must stand out: two levels above its surface |
+| `--el-on` / `--line-on` | `--g-1` (`--g-2` on level 1) / `--g-6` | `--g-3` / `--g-4` (`--g-4` / `--g-5` on level 1) | Background and outline of a hovered button: one level away |
+| `--btn-line` | `--g-5` | none | Outline of buttons and pills: white and outlined in light mode, `--el` fill without an outline in dark mode |
+| `--menu` | `--g-0` | `--g-1` | Background of floating menus (`--g-4` border) |
+| `--box` | `--g-1` | `--g-1` | Surfaces: information block, home page and page bands, cards, code blocks |
+| `--input` | `--g-0` | `--g-0` | Background of fields |
 | `--link` | `#4a5068` | `#b4b8c8` | Links (neutral slate grey), keyboard focus, ticked boxes, badge of the Filters button; equals `--fc` on the pages of a family, a subgenre or an artist (`main[data-fam]`), in each subgenre of the filtered search (`.fres[data-fam]`) and for the artist of a row in the aggregate ranking (`table.rk td[data-fam]`) |
-| `--gold` | `#8f6200` | `#f0c050` | Star of ranked albums and text of ranking badges |
-| `--goldbg` | `#fff4d6` | `#3a2e10` | Background of ranking badges and of the “Active filters” band |
+| `--gold` | `#8f6200` | `#f0c050` | Star of ranked albums |
+| `--gold-ink` | `#704c00` | `#f0c050` | Text of ranking badges |
+| `--gold-2`, `--gold-3` / `--el-gold` | gold at the lightness of greys 2 and 3 | same | Background of ranking badges (`--el-gold`, follows `--el`) and of the “Active filters” band (`--gold-2`) |
 | `--svc-tidal` / `-ink` | `#000000` / `#ffffff` | `#ffffff` / `#000000` | Tidal listening link (background / text) |
 | `--svc-spotify` / `-ink` | `#1ed760` / `#000000` | same | Spotify listening link |
 | `--svc-youtube` / `-ink` | `#ff0033` / `#ffffff` | same | YouTube Music listening link |
@@ -58,19 +61,28 @@ All the values below are CSS variables from the `:root` block of `src/style.css`
 | `--scrim` | `--shade` at 47% | (identical) | Scrim behind the filter drawer (mobile) |
 | `--logo` | `url(logo.svg)` | `url(logo.svg)` | Logo in front of the site title (the same in both themes) |
 
-Light greys: three clearly distinct levels (perceived difference ΔE OKLab × 100), with no grey in between:
+**Scales.** Greys, gold and each family share the same background levels (0 to 4), at the same lightness; only the hue changes. Greys go on to 7, with wider steps, for outlines and text:
 
-| Level | Tokens | Light value | Difference from the previous level |
-|---|---|---|---|
-| Background | `--bg`, `--input`, `--tile` | `#ffffff` | — |
-| Surface | `--page`, `--box` | `#f4f4f7` | 3.2 |
-| Hover | `--soft` | `#eaeaef` | 3.0 (6.2 on white) |
-| Rule | `--line` | `#e4e4ea` | borders only |
+| Level | Grey, light | Grey, dark | Lightness (light / dark) | Family | Use |
+|---|---|---|---|---|---|
+| 0 | `--g-0` `#ffffff` | `#121214` | 1 / 0.18 | — | Content, header, fields |
+| 1 | `--g-1` `#f4f4f7` | `#1c1c20` | 0.968 / 0.228 | `--f-1` | Surfaces: filter column, neutral bands, information block, hovered row |
+| 2 | `--g-2` `#e8e8ee` | `#28282e` | 0.933 / 0.279 | `--f-2` | Elements on level 0, family cards and bands |
+| 3 | `--g-3` `#dcdce4` | `#34343c` | 0.897 / 0.328 | `--f-3` | Elements on level 1, rules |
+| 4 | `--g-4` `#d0d0da` | `#41414b` | 0.861 / 0.379 | `--f-4` | Elements on level 2, menu borders |
+| 5 | `--g-5` `#aeaeba` | `#5a5a66` | 0.755 / 0.472 | — | Outline of buttons and pills (`--btn-line`, light mode) |
+| 6 | `--g-6` `#82828c` | `#767683` | 0.61 / 0.57 | — | Outline of fields (`--line-strong`) |
+| 7 | `--g-7` `#575761` | `#b2b2be` | 0.46 / 0.767 | — | Secondary text (`--mut`) |
 
-`--page` and `--box` have the same value in light mode (filter column and home page band side by side) but not in dark
-mode, where the page is darker than the content and the quiet backgrounds lighter: two tokens for two roles.
-Before December 2026, `#f7f7fa`, `#f4f4f6` and `#f1f1f5` were only 0.9 apart: three nearly identical greys side by side.
-A new grey must be at least 2 away from the existing levels, or reuse one of them.
+**Two-level rule.** A small element that must stand out (button, pill, badge, segmented control, counter, chosen row of a menu) is
+always two levels above its background: grey 2 on white, grey 3 on grey 1. Large surfaces (hovered row of a table or list,
+band, column) are only one level above: on a wide area, two would look heavy. **Buttons and pills** (`.btn`, `.lsw`, listening links, `.pill`, `ul.inl li`) follow it in dark mode; in light mode, they are white with a
+`--btn-line` outline (contrast of at least 1.9 with the surface), which sets them apart from grey labels (`.tag`). Components never choose their grey: they use `--el`, which each surface declares (“surfaces” block of
+`src/style.css`). A new surface declares its `--el`, and `--el-gold` if it holds ranking badges.
+
+Two levels are at least 1.18 apart in contrast, `--fg`, `--mut` and `--link` keep at least 4.5 on every level, family text (`--fc`) on levels
+0 to 2. `tests/navigateur/test_contrastes.py` checks it on every kind of page, in both themes, on desktop and mobile:
+scales, elements against their background, hovered rows, menus, all the displayed text (WCAG AA), outline of the fields.
 
 ## Family colours
 
@@ -84,11 +96,10 @@ attribute is used.
 |---|---|
 | `--fcl` / `--fcd` | Text and rule colour, light / dark version |
 | `--fsl` / `--fsd` | Fill (solid background) under text, light / dark version |
-| `--tbl` | Base of the background tint in the light theme |
 | `--on-fs` | Colour of the text placed on the fill: `--on-fc` (white) or `--ink` (ink) |
 | `--fc` | `light-dark(--fcl, --fcd)`: card titles, album numbers |
 | `--fs` | `light-dark(--fsl, --fsd)`: band of family cards, caption of the infobox, rule of the family, subgenre and artist bands |
-| `--tint` | Tinted background of the family, subgenre and artist bands (`.ph.fam`): `--mix-tint` (11%) of the colour in `--bg`; dark cards: `--mix-tile` (12%) in `--tile` |
+| `--f-1` to `--f-4` | Scale of the family (`famScale()`), at the lightness of greys 1 to 4: page band and home page card (2), elements placed on them (4); 1 and 3 spare. Chroma reduced for tones that are not very colourful |
 
 **Computing the vivid colours** (`vivid()`, `solid()`):
 - text and rules: lightness 0.49 in light mode, 0.75 in dark mode, with the highest chroma an sRGB screen can display
@@ -100,8 +111,8 @@ attribute is used.
 - some families use a fixed **tone** rather than a vivid colour (`TONES`): black (metal), brown (hip-hop, French-language
   rap), burgundy (country & folk), olive (bass music), petrol (Middle East), slate (modern classical), beige (classical
   music: off-white fill under dark `--ink` text, taupe text and rules). The black fill gets slightly lighter in the dark
-  theme. As metal's grey blends in with the text, its links are bold (`--fw-bold`), except those in the breadcrumb and the
-  footer.
+  theme;
+- links in a family's colour are in medium weight (`--fw-medium`), whatever the family, except those in the breadcrumb and the footer.
 
 **Rainbow rule** (`--rainbow`, computed by the generated style sheet and copied into `:root` for display before that computation and for the catalogue;
 an interface test checks that they are equal): horizontal gradient of the families' vivid colours (lightness 0.66), sorted
@@ -151,18 +162,19 @@ Values read in the rendered page (light theme for the fill):
 Fonts are self-hosted in `src/static/assets/fonts/` (served from `assets/fonts/`) (no request to Google), declared by the `@font-face` rules at the top of
 `src/style.css`: variable files, one per alphabet (Latin, extended Latin, Vietnamese; plus Cyrillic and Greek for
 Inter), each downloaded only if the page contains a character in its range. The two Latin files are preloaded
-(`<link rel="preload">` in `src/index.html`). Available weights: Archivo 700 to 800; Inter 400 to 700.
+(`<link rel="preload">` in `src/index.html`). Available weights: Archivo 600 to 800; Inter 300 to 600 (the files go from 100 to 900).
 Licenses: `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`, `OFL-Righteous.txt`.
 
 **Weights**
 
 | Token | Value | Main uses |
 |---|---|---|
-| `--fw-regular` | 400 | Running text, cross of selections, subtitles of section headings |
-| `--fw-medium` | 500 | Buttons, search field, ranking badge, infobox headers |
-| `--fw-semibold` | 600 | Group headings, table headers, active button, names in tables, language selector |
-| `--fw-bold` | 700 | `h3` section headings, infobox title, card titles |
-| `--fw-black` | 800 | Site title, page titles, family cards, figures and positions |
+| `--fw-light` | 300 | Breadcrumb, and text of 16 px or more only: introductions (`p.lead`), album years on the artist page |
+| `--fw-regular` | 400 | Running text (`body`), all small text, site name (Righteous, a single weight), buttons, search field, ranking badge, infobox headers |
+| `--fw-medium` | 500 | Group headings, table headers, names in tables, language selector |
+| `--fw-semibold` | 600 | `h3` section headings, infobox title, card titles |
+| `--fw-bold` | 700 | Page titles, family cards, positions |
+| `--fw-black` | 800 | Home page band only: title and key figures |
 
 **Size scale**
 
@@ -198,16 +210,16 @@ Licenses: `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`, `OFL-Right
 
 | Element | Style |
 |---|---|
-| `h2` (page title) | Archivo 800, `--t-2xl`, `--lh-tight`, `--tr-display` |
-| `h3` (section) | Archivo 700, `--t-lg`, `--lh-snug`, `--tr-title`, top margin `--s-7`; an optional `<small>` in Inter 400 `--t-ui` `--mut` |
+| `h2` (page title) | Archivo 700, `--t-2xl`, `--lh-tight`, `--tr-display` |
+| `h3` (section) | Archivo 600, `--t-lg`, `--lh-snug`, `--tr-title`, top margin `--s-7`; an optional `<small>` in Inter 400 `--t-ui` `--mut` |
 | Site title | Righteous 400 (`--brand-font`), `--t-brand` (30 px), line height 1, on two lines, vinyl at `--logo-size` (56 px), left-aligned with the content of the filter column (`--s-6` margin); 80 px header |
 | `p.lead` (lead) | `--t-lead`, `--text-w` (72 characters) wide at most |
-| Group heading | Inter 600 `--t-sm`: filter labels (`--fg`), table headers and infobox subheadings (`--mut`) |
+| Group heading | Inter 500 `--t-sm`: filter labels (`--fg`), table headers and infobox subheadings (`--mut`) |
 | `.sub-t`, `.hat` (subtitle, introduction of a list) | `--t-ui`, `--mut` |
 | `.crumb` (breadcrumb) | `--t-sm`, `--mut`, links in the same colour |
 | `.meta`, `.empty` | `--mut` |
 | Body | Inter `--t-body` / `--lh-body`, colour `--fg` |
-| Links | `--link` (the family's colour on its pages and for artists in the ranking, that of the artist in a related artist's pill, slate grey elsewhere), not underlined, except the grey links in text (paragraphs, `td.t` outside any `[data-fam]`: home page, About, API; not the filtered search), permanently underlined with a faded line (`--link-line`) and in medium weight; underlined on hover (offset `--underline-offset`, 3 px) |
+| Links | `--link` (the family's colour on its pages and for artists in the ranking, that of the artist in a related artist's pill, slate grey elsewhere), not underlined, except the grey links in text (paragraphs, `td.t` outside any `[data-fam]`: home page, About, API; not the filtered search), permanently underlined with a faded line (`--link-line`), in the weight of the text (500 in the home page note); underlined on hover (offset `--underline-offset`, 3 px) |
 
 ## Spacing (4 px steps)
 
@@ -227,14 +239,13 @@ Side margin of the content: `--gutter` = `clamp(16px, 3vw, 40px)`. Top margin of
 | `--r-sm` | 6 px | Menu options, `/` key |
 | `--r-md` | 12 px | Floating menus, family cards, infobox, filter band, mobile cards |
 | `--r-lg` | 16 px | lg and xl `.card` cards (reserved) |
-| `--r-pill` | 999 px | Buttons, fields, pills, language selector |
+| `--r-pill` | 20 px | Buttons, fields, pills, language selector (its segments: `--s-0` less, to stay parallel) |
 | `--bw` | 1 px | Borders and rules |
 | `--bw-strong` | 2 px | Keyboard focus outline |
 | `--bw-accent` | 4 px | Coloured rule under the page and home page bands |
 | `--shadow-pop` | `0 10px 30px`, `--shade` at 13% | Floating menus |
 | `--shadow-drawer` | `2px 0 24px`, `--shade` at 27% | Filter drawer (mobile) |
 | `--ring` | 4 px halo, `--fg` at 8% | Focus of input fields |
-| `--row-hover` | `--fg` at 4% | Background of a hovered album row (`ol.al`) |
 | `--focus-offset` | 2 px | Offset of the focus outline |
 | `--underline-offset` | 3 px | Offset of link underlines |
 | `--link-line` | 45% | Share of the link colour in the permanent underline of grey links in text |
@@ -255,7 +266,8 @@ The three scales `--ctl-h-*`, `--icon-*` and `--check-*` feed the xs to xl sizes
 | `--icon-xs` … `--icon-xl` | 14 / 16 / 20 / 24 / 28 px | same | Icon scale |
 | `--check-xs` … `--check-xl` | 12 / 14 / 16 / 20 / 24 px | same | Checkbox scale |
 | `--control-h` | 40 px (`--ctl-h-md`) | 44 px | Default height of ordinary buttons and fields |
-| `--control-h-lg` | 48 px (`--ctl-h-lg`) | 48 px | Main search field |
+| `--control-h-lg` | 48 px (`--ctl-h-lg`) | 48 px | Search field outside the header |
+| `--control-h-head` | 44 px | 44 px | Search field and buttons of the header: same height |
 | `--icon` | 20 px (`--icon-md`) | 20 px | Icons of buttons and of the magnifying glass |
 | `--logo-size` | 56 px | 36 px | Logo in front of the title |
 | `--check` | 16 px (`--check-md`) | 20 px (`--check-lg`) | Checkboxes |
@@ -265,6 +277,7 @@ The three scales `--ctl-h-*`, `--icon-*` and `--check-*` feed the xs to xl sizes
 | `--infobox-w` | 300 px | 100% | Width of the infobox (subgenre) |
 | `--info-col-w` | 380 px | 100% | General information column (artist and subgenre pages) |
 | `--band-h` / `--foot-h` | measured | - | Heights of the band and the footer, written by `src/app.js` (`#dyn` style sheet): height of the sticky `.pg-box` block |
+| `--name-pad` | ≈ 27px | - | Mobile, artist page with no band or member to show: margin above and below the name (the empty line shared out) |
 | `--info-unit` | computed | 0 | Share of height of one line of text in the artist page infobox (block in 10 shares) |
 | `--cap-p` | `--s-4` minus half of `--sub-h`, plus `--cap-more`; between `--s-1` and `--s-4` | `--s-4` | Top and bottom margin of the infobox caption |
 | `--sub-h` | measured | 0 | Height of the artist page subtitle (bands or members; at least one line) |
@@ -272,11 +285,11 @@ The three scales `--ctl-h-*`, `--icon-*` and `--check-*` feed the xs to xl sizes
 | `--cap-h` | computed | computed | Height of that caption, taken off the block before it is shared out |
 | `--v-lines` | 1 | 1 | Lines of text reserved per value in the artist page infobox (2 on `tr.l2`) |
 | `--crumb-shift` | `--gutter` / -2 | same | Outdent of the breadcrumb to the left of the title in page bands |
+| `--alb-p` | ½ `--gutter` | `--gutter` | Side padding of full-width lists: `ol.al` lists, `.tall` and `.rk` tables (not on mobile) |
 | `--set-w` | 288 px | 288 px | “Settings” menu, same width in every language (the longest, Spanish, fits each setting on one line) |
 | `--rk-pos-w` | 30 em | (cards) | “Positions in the rankings” column of the aggregate ranking |
 | `--rk-pos-lines` | 3 | (cards) | Minimum height of a row in the aggregate ranking, in lines of positions |
 | `--wt-lines` | 2 | (cards) | Minimum height of a row in artist and subgenre tables, in lines of text |
-| `--rk-bleed` | −½ `--gutter` | 0 | How far the aggregate ranking extends into the page margins |
 | `--search-w` | 720 px | (full width) | Maximum width of the search |
 | `--col-min` | 340 px | (one column) | Minimum width of a column of cards on the home page |
 | `--text-w` | 72 ch | 72 ch | Maximum width of a lead |

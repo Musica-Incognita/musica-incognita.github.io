@@ -98,7 +98,8 @@ ne pas oublier :
   chargement et à chaque Précédent / Suivant ; `?lang=` y reste s'il était présent (`saveUrl()`). Composition : codes des seeds partout (`f`, `fx`, `m`, `nb`, `u` = non vérifiée ;
   champ `comp`), en mots dans l'API.
 - Une couleur fixe par famille (`FAM_COLOR` : teinte oklch, ou ton noir/marron/bordeaux/olive/pétrole/ardoise/beige, gamme par colonne de l’accueil) reprise sur ses pages ; mode sombre via `light-dark()`. `--fc` pour le
-  texte et les filets, `--fs` pour les aplats sous texte blanc, `--tint` pour les fonds.
+  texte et les filets, `--fs` pour les aplats sous texte blanc, `--f-1` à `--f-4` pour les fonds.
+- Échelles de couleur : gris `--g-0` à `--g-7` (0 à 4 : fonds ; 5 : contour des boutons ; 6 : contour des champs ; 7 : texte secondaire), familles `--f-1` à `--f-4`, or `--gold-2` et `--gold-3`, même clarté pour un même niveau. Un petit élément qui doit ressortir (bouton, pastille, étiquette…) est toujours **deux niveaux** au-dessus de son fond, une grande surface (ligne survolée) **un seul**, en clair et en sombre : utiliser `--el`, déclaré par chaque surface, jamais un gris choisi à la main ; en clair, les boutons et pastilles sont blancs avec un contour `--btn-line` (`docs/design-system/foundations.fr.md` ; vérifié par `test_contrastes.py`).
 - Design system : décrit dans `docs/design-system/` (fondations, composants, pages, web, mobile, constats,
   captures) : le mettre à jour après un changement de style. Couleurs de famille : attribut `data-fam` (feuille générée). Seules valeurs mesurées : `--band-h` et `--foot-h` (hauteurs du bandeau et du pied de page, écrites en tokens de `:root` dans la feuille `#dyn` par `src/app.js`). Les tokens sont les variables CSS du bloc `:root` de `src/style.css`. Aucune valeur en dur ni
   attribut `style` : échelles `--s-*` (pas de 4px), `--t-*`, `--r-sm/md/lg/pill`, `--ctl-h-*`, `--icon-*`, `--check-*`,
@@ -153,14 +154,17 @@ ne pas oublier :
   reçoit un test.
 - Tests d'interface : `tests/navigateur/` (Playwright, `unittest` ; outils communs dans `commun.py` : site servi par
   `scripts/server.py`, page neuve par test, échec sur toute erreur JavaScript). Navigation et historique, anciens liens en 404,
-  filtres, listes à choix multiples, recherche (ARIA), langues (chargement, pluriels), thème, bouton « Écouter », tiroir mobile, colonne des filtres, carte du monde. Pas de `__init__.py` : la
+  filtres, listes à choix multiples, recherche (ARIA), langues (chargement, pluriels), thème, bouton « Écouter », tiroir mobile, colonne des filtres, carte du monde, contrastes (clair et sombre). Pas de `__init__.py` : la
   découverte des tests unitaires ne les parcourt pas. Lancés par `check.py` et par GitHub Actions avant chaque
   publication (un échec bloque la publication), ou seuls : `python3 -m unittest discover -s tests/navigateur` (site
   construit au préalable). Version épinglée dans `tests/navigateur/requirements.txt` ; installation locale :
   `pip install --user --break-system-packages -r tests/navigateur/requirements.txt` (Python protégé de Linux Mint),
   puis `python3 -m playwright install --only-shell chromium`. Un bug d'interaction corrigé dans `app.js` y reçoit un
   test, qui doit échouer sans le correctif.
-- Après chaque changement : `python3 scripts/check.py` (reconstruit le site ; tests unitaires et d'interface ; contrôles statiques des tokens, valeurs en
+- Deux niveaux de vérification, toujours en code 0 (règle de l'utilisateur) : **`python3 scripts/check.py --fast`** (environ 1 minute ; quelques pages, tests
+  d'interface essentiels, plus ceux liés au changement avec `--tests <nom>…`) avant chaque petit commit local itératif ; **`python3 scripts/check.py`**, complet (environ
+  4 minutes), sur le commit exact à pousser, **avant tout push vers GitHub**, et pour chaque mise en prod.
+- La vérification complète (reconstruit le site ; tests unitaires et d'interface ; contrôles statiques des tokens, valeurs en
   dur, attributs `style`, pied de page ; traductions de l'interface ; fichiers appelés par les pages ; DOM et captures comparés pixel à pixel à
   `--ref` = HEAD par défaut, au pixel près, couleurs changées citées ; erreurs JavaScript et adresses à risque ;
   `unpack()` comparé à `data/db.json` dans Chromium ; pages servies comme sur GitHub Pages). Tout

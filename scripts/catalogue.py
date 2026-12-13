@@ -50,7 +50,7 @@ def body(I, fr):
     H.append('<h3>' + L('Fields', 'Champs') + ' <small>· .field, .search</small></h3>')
     for z in S:
         H.append(row(f'.field.sz-{z}', f'<input class="field sz-{z}" placeholder="{L("Search for a country…", "Rechercher un pays…")}">'))
-    H.append(row(L('.search (lg by default)', '.search (lg par défaut)'), f'<div class="search">{I["mag"]}<input placeholder="{L("Search for an artist, album or subgenre…", "Chercher un artiste, un album, un sous-genre…")}"></div>'))
+    H.append(row(L('.search (lg by default)', '.search (lg par défaut)'), f'<div class="search">{I["mag"]}<input placeholder="{L("Search for an artist or subgenre…", "Chercher un artiste, un sous-genre…")}"></div>'))
     H.append(row('.search.sz-sm', f'<div class="search sz-sm">{I["mag"]}<input placeholder="{L("Search…", "Chercher…")}"></div>'))
     H.append(L('<h3>Checkboxes</h3>', '<h3>Cases à cocher</h3>'))
     H.append(row(L('Sizes', 'Tailles'), ''.join(f'<label class="chk sz-{z} row"><input type="checkbox" checked> {z}</label>' for z in S)))
@@ -72,7 +72,7 @@ def body(I, fr):
     H.append(L('<h3>Typography</h3>', '<h3>Typographie</h3>') + ''.join(f'<div class="row"><span class="lab"><code>--t-{t}</code></span><span class="t-{t}">{L('Listen to what you don’t know yet', 'Écoute ce que tu ne connais pas encore')}</span></div>'
                                               for t in ('xs', 'sm', 'ui', 'body', 'lead', 'md', 'lg', 'xl', '2xl', '3xl')))
     H.append(L('<h3>Colours</h3>', '<h3>Couleurs</h3>') + ''.join(f'<div class="row"><span class="lab"><code>--{t}</code></span><span class="sw {t}"></span></div>'
-                                           for t in ('bg', 'page', 'fg', 'mut', 'line', 'line-strong', 'soft', 'box', 'link', 'gold', 'goldbg', 'f-f', 'f-m', 'f-n', 'fs', 'tint')))
+                                           for t in ('g-0', 'g-1', 'g-2', 'g-3', 'g-4', 'g-5', 'g-6', 'g-7', 'fg', 'link', 'gold', 'gold-2', 'gold-3', 'f-f', 'f-m', 'f-n', 'fs', 'f-1', 'f-2', 'f-3', 'f-4')))
     return ''.join(H)
 
 
