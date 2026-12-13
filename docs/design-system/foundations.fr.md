@@ -102,8 +102,9 @@ classement) sont déclarées dans le `:root` de `src/style.css`. Aucun attribut 
 - certaines familles utilisent un **ton** fixe plutôt qu'une couleur vive (`TONES`) : noir (metal), marron (hip-hop,
   rap francophone), bordeaux (country & folk), olive (bass music), pétrole (Moyen-Orient), ardoise (classique moderne),
   beige (musique classique : aplat blanc cassé sous texte foncé `--ink`, texte et filets taupe). L'aplat noir s'éclaircit
-  un peu en thème sombre. Le gris du metal se confondant avec le texte, ses liens sont en gras (`--fw-bold`), sauf ceux
-  du fil d'Ariane et du pied de page.
+  un peu en thème sombre ;
+- les liens dans la couleur d'une famille sont en gras (`--fw-bold`), quelle que soit la famille, sauf ceux du fil
+  d'Ariane et du pied de page.
 
 **Filet arc-en-ciel** (`--rainbow`, calculé par la feuille générée et recopié dans `:root` pour l'affichage avant ce calcul et le catalogue, égalité
 vérifiée par un test d'interface) : dégradé horizontal des couleurs vives des familles (clarté 0,66), rangées par teinte

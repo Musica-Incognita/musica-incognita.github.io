@@ -101,8 +101,8 @@ attribute is used.
 - some families use a fixed **tone** rather than a vivid colour (`TONES`): black (metal), brown (hip-hop, French-language
   rap), burgundy (country & folk), olive (bass music), petrol (Middle East), slate (modern classical), beige (classical
   music: off-white fill under dark `--ink` text, taupe text and rules). The black fill gets slightly lighter in the dark
-  theme. As metal's grey blends in with the text, its links are bold (`--fw-bold`), except those in the breadcrumb and the
-  footer.
+  theme;
+- links in a family's colour are bold (`--fw-bold`), whatever the family, except those in the breadcrumb and the footer.
 
 **Rainbow rule** (`--rainbow`, computed by the generated style sheet and copied into `:root` for display before that computation and for the catalogue;
 an interface test checks that they are equal): horizontal gradient of the families' vivid colours (lightness 0.66), sorted

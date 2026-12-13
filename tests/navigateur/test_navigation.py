@@ -158,7 +158,7 @@ class Navigation(PageTest):
           return [f, li.dataset.fam, s.color === c, s.fontWeight >= 600]; })""")
         self.assertGreater(len({f for f, *_ in liens}), 1)
         for fam, pose, couleur, gras in liens:
-            self.assertEqual((pose, couleur, gras), (fam, True, fam == "metal"))
+            self.assertEqual((pose, couleur, gras), (fam, True, True))
 
     def test_album_de_la_scene_d_ou_l_on_vient_en_tete(self):
         # Ulver : la page trip-hop recommande Perdition City, premier album de la fiche quand on en vient ; ordre habituel sinon

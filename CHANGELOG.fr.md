@@ -11,6 +11,9 @@ chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres �
 - Genre sur une deuxième ligne, sous le nom : pastilles moins larges, plus d'artistes visibles. Liste alignée sur son titre.
 - Plus d'icône « ? » dans une pastille quand la composition de l'artiste n'est pas vérifiée.
 
+**Liens**
+- Liens dans la couleur d'une famille en gras pour toutes les familles, plus seulement le metal.
+
 **Mobile**
 - Fiche artiste : titres « Albums incontournables » et « Artistes proches » centrés.
 - Fiche artiste : nom centré en hauteur dans son bandeau quand il n'y a ni groupe ni membre à afficher dessous.

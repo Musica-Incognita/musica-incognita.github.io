@@ -11,6 +11,9 @@ number counts the commits published since that tag (see the site's “Settings�
 - Genre on a second line, under the name: narrower pills, more artists visible. List aligned with its heading.
 - No more “?” icon in a pill when the artist's composition is not verified.
 
+**Links**
+- Links in a family's colour are bold in every family, no longer only in metal.
+
 **Mobile**
 - Artist page: “Essential albums” and “Related artists” headings centred.
 - Artist page: name centred vertically in its band when there is no band or member to show below it.
