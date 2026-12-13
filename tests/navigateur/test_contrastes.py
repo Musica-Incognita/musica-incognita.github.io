@@ -89,6 +89,21 @@ class Contrastes(PageTest):
                   return ratio(fond(l.matches('tr') ? l.querySelector('td') : l), fond(l.parentElement));""")
                 self.assertTrue(UN_NIVEAU <= ecart < DEUX_NIVEAUX, ecart)
 
+    def test_boutons_survoles(self):
+        # en-tête et colonne des filtres : fond nettement différent au survol, pas seulement le contour ; idem sur sa page (.on)
+        for theme in THEMES:
+            self.page.emulate_media(color_scheme=theme)
+            self.page.set_viewport_size({"width": 1400, "height": 900})
+            self.open("/ranking/?lang=fr")
+            for s in ("#rnd", "#mapbtn", "#settings", "#burger", "aside .side-foot .btn"):
+                with self.subTest(theme=theme, bouton=s):
+                    self.page.mouse.move(700, 600)
+                    repos = self.mesure(f"return fond(document.querySelector('{s}'));")
+                    self.page.locator(s).first.hover()
+                    self.assertGreaterEqual(self.mesure(f"const e = document.querySelector('{s}'); return Math.min(ratio(fond(e), {repos}), ratio(rgba(getComputedStyle(e).color), fond(e)) / 4.5 * DEUX);"), DEUX_NIVEAUX)
+            self.page.mouse.move(700, 600)
+            self.assertGreaterEqual(self.mesure("return ratio(fond(document.querySelector('#rank')), fond(document.querySelector('#rnd')));"), DEUX_NIVEAUX)
+
     def test_texte_lisible(self):
         # tout le texte affiché : 4,5 au moins avec son fond, 3 s'il est grand (24 px, ou 18,66 px en gras)
         for ou in self.pages():
