@@ -53,9 +53,9 @@ masqués par défaut et affichés dans ce bloc.
   titres « Albums incontournables » et « Artistes proches » centrés. Artiste sans groupe ni membre à afficher : nom centré
   en hauteur dans le bandeau, qui garde la même hauteur.
 - Famille, sous-genre, artiste et recherche filtrée : le bandeau entier (`.ph.stay`, avec son filet) reste collé sous l'en-tête au défilement, sans aucun mouvement.
-- Accueil : une seule colonne de cartes ; chiffres clés plus serrés (`--s-4`). Au défilement, le titre ne bouge pas, l'introduction glisse dessous, puis les chiffres clés se collent sous le titre ; les deux restent visibles au-dessus des cartes.
+- Accueil : une seule colonne de cartes ; chiffres clés plus serrés (`--s-4`). Au défilement, le bandeau passe de déplié à replié : titre et introduction sortent de l'écran, seuls les chiffres clés se collent sous l'en-tête, au-dessus des cartes. Le triangle pointe alors vers le bas : il ramène en haut, bandeau déplié.
 - Bandeaux collés : pas sur un écran de moins de 480 px de haut (téléphone couché), qu'ils rempliraient.
-- Classement et carte du monde : comme l'accueil, le fil d'Ariane et le titre ne bougent pas, le sous-titre glisse dessous, puis le filet
+- Classement et carte du monde : le fil d'Ariane et le titre ne bougent pas, le sous-titre glisse dessous, puis le filet
   multicolore (`.ph-line.rainbow`) se colle sous le titre (`.ph.roll`, `.ph-t`).
 - Classement : sous-titre sur quatre lignes, la présentation sur une (`.intro`, `--intro-fs`), puis `--list-lines` (3) lignes de classements, les
   plus longs d'abord, coupées par « … » après le dernier nom qui tient en entier (`listsClip()` ; ils sont tous sur la page « À propos ») ; pages sur une ligne :

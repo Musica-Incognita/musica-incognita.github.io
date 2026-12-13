@@ -724,13 +724,42 @@ function buildMap() {
 const famCols = () => { const F = Object.fromEntries(DB.families.map(f => [f.id, f])), placed = new Set(FAM_COLS.flat());
   const cols = FAM_COLS.map(c => c.filter(id => F[id]).map(id => F[id]));
   cols[cols.length - 1].push(...DB.families.filter(f => !placed.has(f.id))); return cols; };
+// bandeau d'accueil : déplié (tout) ou replié (chiffres seulement) ; choix mémorisé (mi-hero, absent = déplié), par le triangle du
+// bandeau ou dans les paramètres. Mobile : en descendant, seuls les chiffres restent sous l'en-tête, comme s'il était replié
+let heroOn = store.get('mi-hero') !== 'off';
+function heroState() {
+  const b = $('#heroTgl'); if (!b) return;
+  const stuck = getComputedStyle($('.figs')).position === 'sticky' && $('#heroT').getBoundingClientRect().bottom <= $('header').getBoundingClientRect().bottom + 1;
+  const open = heroOn && !stuck, box = open ? $('#heroT') : $('.figs'); b.setAttribute('aria-expanded', open);
+  // en haut à droite de ce qui est visible : le texte, sinon les chiffres (changer de place fait perdre le focus : rendu)
+  if (b.parentNode !== box) { const f = document.activeElement === b; box.prepend(b); if (f) b.focus({ preventScroll: true }); }
+  b.title = open ? T('home.collapse') : T('home.expand'); b.setAttribute('aria-label', b.title);
+}
+const paintHero = () => document.querySelectorAll('#herosw button').forEach(b => { const on = (b.dataset.v === 'on') === heroOn;
+  b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
+function heroShow(on) {
+  heroOn = on; if (on) store.del('mi-hero'); else store.set('mi-hero', 'off');
+  paintHero();
+  const t = $('#heroT'); if (!t) return;
+  t.getAnimations().forEach(x => x.cancel());
+  const end = () => { t.classList.remove('anim'); t.hidden = !heroOn; heroState(); }, opt = slideOpt();
+  if (!opt || t.hidden === !on) { end(); return; }
+  t.hidden = false; t.classList.add('anim'); heroState();
+  const c = getComputedStyle(t), f = [{ height: 0, paddingTop: 0, paddingBottom: 0, opacity: 0 }, { height: c.height, paddingTop: c.paddingTop, paddingBottom: c.paddingBottom, opacity: 1 }];
+  t.animate(on ? f : f.reverse(), opt).finished.then(end, () => {});
+}
+function heroClick() {
+  const open = $('#heroTgl').getAttribute('aria-expanded') === 'true';
+  if (open === heroOn) heroShow(!open);  // sinon : déplié, mais le texte est plus haut que l'écran
+  if (window.scrollY) window.scrollTo({ top: 0, behavior: slideOpt() ? 'smooth' : 'auto' });  // le bandeau est en haut de la page
+}
 function home() {
   if (anyFilter()) return results();
   const s = DB.stats;
-  return `<section class="hero"><h2>${T('home.tagline')}</h2>
+  return `<section class="hero"><div class="hero-t" id="heroT"${heroOn ? '' : ' hidden'}><h2>${T('home.tagline')}</h2>
   <div><p>${T('home.intro')}</p>
-  <p class="note">${T('home.note')}</p></div>
-  <div class="figs">${[[s.subgenres, 'home.fig_styles'], [s.artists, 'home.fig_artists'], [s.albums, 'home.fig_albums'], [s.countries, 'home.fig_countries']].map(([n, k]) => `<div><b>${num(n)}</b>${T(k, { n })}</div>`).join('')}</div></section>
+  <p class="note">${T('home.note')}</p></div></div>
+  <div class="figs" tabindex="-1">${[[s.subgenres, 'home.fig_styles'], [s.artists, 'home.fig_artists'], [s.albums, 'home.fig_albums'], [s.countries, 'home.fig_countries']].map(([n, k]) => `<div><b>${num(n)}</b>${T(k, { n })}</div>`).join('')}<button class="btn ic sz-xs quiet" id="heroTgl" type="button" aria-controls="heroT"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 7l8 10H4z"/></svg></button></div></section>
   <div class="cols">${famCols().map(col => `<div class="col">${col.map(f => `<div class="portal" data-fam="${f.id}"><h4><a href="#/family/${f.id}">${esc(f.name)}<span>${T('common.n_styles', { n: f.subs.length })}</span></a></h4>
     <div class="clip">${inl(f.subs.map(id => `${sLink(id)} <small>${S[id].artists.length}</small>`))}</div></div>`).join('')}</div>`).join('')}</div>`;
 }
@@ -889,11 +918,11 @@ const infoRow = (label, html, n, title = '', none = T('artist.not_available')) =
 
 // colonne d'informations (fiches artiste et sous-genre) : hauteurs du bandeau et du pied de page mesurées, écrites
 // en tokens de :root dans la feuille #dyn (jamais d'attribut style) ; le CSS en tire la hauteur du bloc collant.
-// Mobile : hauteurs de l'en-tête et du titre (accueil, classement, carte), sous lesquels des bandeaux restent collés
+// Mobile : hauteurs de l'en-tête et du titre (classement, carte), sous lesquels des bandeaux restent collés
 const DYN = document.head.appendChild(Object.assign(document.createElement('style'), { id: 'dyn' }));
 const pgSize = new ResizeObserver(() => { const ph = $('#main .ph'), ln = $('#main .ph-line'), ft = $('#main .foot'), sub = $('.art-s') && $('#main .ph > .sub-t');
   const h = e => e ? e.getBoundingClientRect().height : 0;  // hauteurs exactes (fractions de pixel) : pas de défilement d'un pixel
-  DYN.textContent = `:root{--top-h:${h($('header'))}px;--title-h:${h($('.hero h2, .ph-t'))}px` + ($('#main .pg') && ph && ft
+  DYN.textContent = `:root{--top-h:${h($('header'))}px;--title-h:${h($('.ph-t'))}px` + ($('#main .pg') && ph && ft
     ? `;--band-h:${h(ph) + h(ln)}px;--sub-h:${h(sub)}px;--foot-h:${h(ft) + parseFloat(getComputedStyle($('#main')).paddingBottom)}px}` : '}'); });
 
 // liste en ligne repliée sur FOLD_ROWS lignes (une de moins s'il ne restait qu'un élément caché), suivie de « Afficher plus (n) » / « Réduire » ; repliée, elle se
@@ -978,7 +1007,8 @@ function render() {
     const b = document.createElement('button'); b.className = 'all'; b.textContent = T('page.show_all');
     b.onclick = () => { const o = c.classList.toggle('open'); b.textContent = o ? T('common.show_less') : T('page.show_all'); }; c.after(b); });
   pgSize.disconnect(); DYN.textContent = '';
-  pgSize.observe($('header')); const tl = $('.hero h2, .ph-t'); if (tl) pgSize.observe(tl);
+  pgSize.observe($('header')); const tl = $('.ph-t'); if (tl) pgSize.observe(tl);
+  const ht = $('#heroTgl'); if (ht) { ht.onclick = heroClick; heroState(); }
   if (w.querySelector('.pg')) ['.ph', '.foot'].forEach(x => pgSize.observe($('#main ' + x)));
   const sl = $('#simList'); if (sl) foldRows(sl, n => T('artist.show_more_artists', { n }));
   const famL = $('#famList'); if (famL) foldRows(famL, n => T('subgenre.show_more_subgenres', { n }));
@@ -1062,9 +1092,15 @@ document.addEventListener('keydown', e => { if (e.key === 'Escape' && document.b
 // sur la fiche artiste d'un ordinateur, sa partie centrale (capture : le défilement d'un élément ne remonte pas au document)
 const scrollers = () => [document.documentElement, $('.pg-main')].filter(Boolean);
 const toTopState = () => { const b = $('#toTop'); if (b) b.classList.toggle('show', scrollers().some(e => e.scrollTop > window.innerHeight / 2)); };
-document.addEventListener('scroll', toTopState, { passive: true, capture: true });
-function focusPage() { const h = $('#main h2'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); } }
+document.addEventListener('scroll', () => { toTopState(); heroState(); }, { passive: true, capture: true });
+function focusPage() { const h = heroOn || !$('#heroT') ? $('#main h2') : $('.figs'); if (h) { h.setAttribute('tabindex', '-1'); h.focus({ preventScroll: true }); } }
 // ordinateur : colonne des filtres repliable (menu burger), état mémorisé
+// durée et courbe des ouvertures animées en JS ; null : l'utilisateur réduit les animations
+function slideOpt() {
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return null;
+  const css = getComputedStyle(document.documentElement);
+  return { duration: parseFloat(css.getPropertyValue('--dur-side')) * 1000, easing: css.getPropertyValue('--ease-side').trim() };
+}
 function sideState(off) { document.body.classList.toggle('side-off', off); const b = $('#burger'); b.setAttribute('aria-expanded', !off);
   b.dataset.i18nTitle = off ? 'side.show_filters' : 'side.hide_filters'; b.title = T(b.dataset.i18nTitle); }
 sideState(store.get('mi-side') === 'off');
@@ -1074,9 +1110,8 @@ $('#burger').onclick = () => {
   const a = $('#side'), off = !document.body.classList.contains('side-off'), w0 = a.getBoundingClientRect().width;
   a.getAnimations().forEach(x => x.cancel());
   sideState(off); store.set('mi-side', off ? 'off' : 'on');
-  const w1 = a.getBoundingClientRect().width, css = getComputedStyle(document.documentElement);
-  if (w0 === w1 || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  const opt = { duration: parseFloat(css.getPropertyValue('--dur-side')) * 1000, easing: css.getPropertyValue('--ease-side').trim() };
+  const w1 = a.getBoundingClientRect().width, opt = slideOpt();
+  if (w0 === w1 || !opt) return;
   a.classList.add('anim');
   a.animate([{ width: `${w0}px` }, { width: `${w1}px` }], opt).finished.then(() => a.classList.remove('anim'), () => {});
   if (!off) a.querySelectorAll('.side-main,.side-foot').forEach(x => x.animate([{ opacity: 0 }, { opacity: 1 }], opt));
@@ -1139,6 +1174,8 @@ $('#themesw').addEventListener('click', e => { const t = e.target.closest('butto
   paintTheme(); });
 darkMq.addEventListener('change', paintTheme);
 paintTheme();
+$('#herosw').addEventListener('click', e => { const v = e.target.closest('button[data-v]')?.dataset.v; if (v && (v === 'on') !== heroOn) heroShow(v === 'on'); });
+paintHero();
 let sel = 0;
 $('#q').addEventListener('input', e => {
   const q = searchKey(e.target.value);

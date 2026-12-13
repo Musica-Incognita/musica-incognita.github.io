@@ -21,6 +21,8 @@ number counts the commits published since that tag (see the site's â€œSettingsâ€
 - Ranking: pages always on one line, with arrows at each end and hundreds that scroll when they do not all fit; on mobile, the list of rankings
   is never cut in the middle of a name.
 - Mobile: the settings open in a drawer from the right, like the filters.
+- Home page: band collapsible to its key figures, with a triangle or in the settings (choice remembered); on mobile, only
+  the key figures stay at the top when scrolling.
 
 ## 3.1.0 (2026-12-13)
 

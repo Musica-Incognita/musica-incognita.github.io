@@ -176,6 +176,8 @@
  "header.search_label": "Búsqueda",
  "header.search_placeholder": "Buscar un artista, un subgénero…",
  "header.version": "Versión {v}",
+ "home.collapse": "Ocultar la presentación",
+ "home.expand": "Mostrar la presentación",
  "home.fig_albums": {
   "one": "álbum",
   "other": "álbumes"
@@ -235,6 +237,10 @@
  },
  "search.family": "familia",
  "search.subgenre": "subgénero",
+ "settings.home": "Inicio",
+ "settings.home_title": "Banda de la página de inicio",
+ "settings.home_expanded": "Desplegado",
+ "settings.home_collapsed": "Plegado",
  "settings.listen": "Escuchar en",
  "settings.theme": "Tema",
  "settings.title": "Ajustes",

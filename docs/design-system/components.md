@@ -131,7 +131,7 @@ and of menu options and `ol.al` rows (`--item-p`: `--s-1` / `--s-2` by default /
   `.setrow` line per setting (label in Inter 500 `--t-sm` in `--mut`, segmented control `.lsw.sz-sm` on the right).
   All the controls have the same width (`--set-ctl-w`) and height in every language, and so do the buttons of the segmented controls (a third each,
   sized for the longest text, “Sombre”): the selected pill never changes size.
-  Settings: theme, language, listening service (`select.field.sz-sm` list: “Ask each time” or a service). Foot `.setfoot` under a `--line` rule: “About” link and version
+  Settings: theme, language, listening service (`select.field.sz-sm` list: “Ask each time” or a service), home page band (expanded or collapsed: two halves). Foot `.setfoot` under a `--line` rule: “About” link and version
   number (`--mut`), `--t-sm`.
 - Stays open after a choice (closed when following “About”); closed by Escape (focus returned to the button), a click or focus elsewhere. With the
   keyboard, opening it puts the focus on the first active setting. On mobile, it is a drawer (see [mobile.md](mobile.md)).
@@ -235,6 +235,9 @@ Variants:
 - Title in `--t-3xl`, introduction in `--t-lead` `--mut`, note in `--t-body` starting in bold.
 - Key figures `.figs`: 4-column grid (styles, artists, albums, countries), number in Archivo 800 `--t-xl`,
   label in `--t-sm` `--mut`.
+- Two versions: expanded (everything) or collapsed (key figures only: `#heroT` hidden). Switched with the triangle `#heroTgl` (`.btn.ic.quiet`
+  in `--mut`, without background or border, at the top right of the band; pointing up: collapse, down: expand), height animated in `--dur-side`, or in the “Settings” menu
+  (“Home page”). Choice remembered (`localStorage` `mi-hero`, `off` when collapsed). The page goes back to the top, where the band is.
 
 ### “Active filters” band `.filt`
 - `--gold-2` background, `--r-md` radius, `--t-sm`; list of filters separated by “·” and a “clear” link.

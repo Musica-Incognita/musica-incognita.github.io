@@ -143,8 +143,8 @@ class Mobile(PageTest):
                     self.assertAlmostEqual(hauteur, avec_groupe, delta=.5)
 
     def test_bandeaux_colles(self):
-        # artiste, sous-genre, famille, recherche filtrée : le bandeau reste sous l'en-tête, sans bouger d'un pixel ; accueil : le titre de
-        # même, puis les chiffres juste dessous ; rien ne passe entre eux ni par-dessus ; téléphone couché : rien ne reste collé
+        # artiste, sous-genre, famille, recherche filtrée : le bandeau reste sous l'en-tête, sans bouger d'un pixel ; accueil : seuls les
+        # chiffres restent, déplié comme replié ; rien ne passe par-dessus ; téléphone couché : rien ne reste collé
         bords = """(s => { const r = e => document.querySelector(e).getBoundingClientRect(); return [r(s).top, r(s).bottom, r('header').bottom]; })"""
         mouvement = """(s => { const e = document.querySelector(s), y = []; for (let i = 0; i <= 60; i += 1.5) { scrollTo(0, i); y.push(e.getBoundingClientRect().top); }
           scrollTo(0, 0); return Math.max(...y) - Math.min(...y); })"""
@@ -166,22 +166,24 @@ class Mobile(PageTest):
             for lang in ("en", "es", "fr"):
                 with self.subTest(accueil=lang, largeur=w):
                     self.open(f"/?lang={lang}")
-                    if colle:
-                        self.assertEqual(self.js(mouvement + "('.hero h2')"), 0)
-                    repos = self.js("document.querySelector('.hero .figs').getBoundingClientRect().top")
-                    for y in (repos, 2500):
+                    for y in (600, 2500):
                         self.js(f"scrollTo(0, {y})")
                         self.page.wait_for_timeout(100)
-                        (t, tb, entete), (f, fb, _) = self.js(bords + "('.hero h2')"), self.js(bords + "('.hero .figs')")
+                        (_, tb, entete), (f, fb, _) = self.js(bords + "('.hero h2')"), self.js(bords + "('.hero .figs')")
+                        self.assertLess(tb, entete)  # le titre défile avec le texte
                         if not colle:
-                            self.assertLess(fb, entete + h) if y == repos else self.assertLess(fb, entete)
+                            self.assertLess(fb, entete)
                             continue
-                        self.assertAlmostEqual(t, entete, delta=.1)
-                        self.assertAlmostEqual(f, tb - 1, delta=.6)
-                        self.assertLess(fb, h * .6)
-                        # texte du titre entier sous l'en-tête
-                        self.assertGreaterEqual(self.js("(() => { const r = document.createRange(); r.selectNodeContents(document.querySelector('.hero h2')); return r.getBoundingClientRect().top; })()"), entete)
-                        self.assertTrue(self.js(f"[{tb - 4}, {f + 4}, {fb - 6}].every(y => [.05, .5, .95].every(x => document.elementFromPoint(innerWidth * x, y).closest('.hero')))"))
+                        self.assertAlmostEqual(f, entete, delta=.1)
+                        self.assertLess(fb - f, 90)
+                        self.assertTrue(self.js(f"[{f + 4}, {fb - 6}].every(y => [.05, .5, .95].every(x => document.elementFromPoint(innerWidth * x, y).closest('.figs')))"))
+                    if colle:  # replié : les chiffres ne bougent pas du tout
+                        self.js("scrollTo(0, 0)")
+                        self.page.click("#heroTgl")
+                        self.page.wait_for_function("document.querySelector('#heroT').hidden")
+                        self.assertEqual(self.js(mouvement + "('.hero .figs')"), 0)
+                        self.page.click("#heroTgl")
+                        self.page.wait_for_function("!document.querySelector('#heroT').classList.contains('anim')")
             self.assertEqual(self.js("document.documentElement.scrollWidth - innerWidth"), 0)
 
     def test_titre_colle_classement_et_carte(self):

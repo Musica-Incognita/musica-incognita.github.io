@@ -278,7 +278,7 @@ The three scales `--ctl-h-*`, `--icon-*` and `--check-*` feed the xs to xl sizes
 | `--infobox-w` | 300 px | 100% | Width of the infobox (subgenre) |
 | `--info-col-w` | 380 px | 100% | General information column (artist and subgenre pages) |
 | `--band-h` / `--foot-h` | measured | - | Heights of the band and the footer, written by `src/app.js` (`#dyn` style sheet): height of the sticky `.pg-box` block |
-| `--top-h` / `--title-h` | - | measured | Heights of the header and of the title (home page, ranking, map), written by `src/app.js` (`#dyn`): position of the stuck bands |
+| `--top-h` / `--title-h` | - | measured | Heights of the header and of the title (ranking, map), written by `src/app.js` (`#dyn`): position of the stuck bands |
 | `--cut-lines` | - | 5 | Lines shown of the subtitle of the filtered search |
 | `--list-lines` | - | 3 | Lines of rankings shown in the subtitle of the ranking |
 | `--intro-fs` | - | 14 px at most | Text size of the first line of that subtitle: fits on one line in every language |

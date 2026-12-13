@@ -24,6 +24,8 @@ chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres �
 - Classement : pages toujours sur une ligne, avec des flèches à chaque bout et des centaines qui défilent quand elles ne tiennent pas toutes ; sur mobile, la
   liste des classements n'est plus coupée au milieu d'un nom.
 - Mobile : les paramètres s'ouvrent dans un tiroir venu de la droite, comme les filtres.
+- Accueil : bandeau repliable sur ses chiffres, par un triangle ou dans les paramètres (choix mémorisé) ; sur mobile, seuls
+  les chiffres restent en haut au défilement.
 
 ## 3.1.0 (2026-12-13)
 

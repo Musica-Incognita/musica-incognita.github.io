@@ -15,7 +15,7 @@ artist belongs to it, otherwise that of their first subgenre (`artSub()`; the or
 
 ## Home page `#/`
 1. Home page band `.hero`: title “Listen to what you don't know yet.”, introduction, note, four key figures, rainbow
-   rule.
+   rule; can be collapsed to the key figures.
 2. Wall of families: three fixed columns of seven `.portal` cards, each in its colour.
 
 Screenshot: [web-home.png](screenshots/web-home.png), [web-home-dark.png](screenshots/web-home-dark.png),

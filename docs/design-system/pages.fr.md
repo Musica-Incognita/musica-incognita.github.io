@@ -15,7 +15,7 @@ d'historique, `state.from`, donc gardée au rechargement et par Précédent / Su
 
 ## Accueil `#/`
 1. Bandeau d'accueil `.hero` : titre « Écoute ce que tu ne connais pas encore. », introduction, note, quatre chiffres
-   clés, filet arc-en-ciel.
+   clés, filet arc-en-ciel ; peut être replié sur les chiffres.
 2. Mur des familles : trois colonnes fixes de sept cartes `.portal`, chacune dans sa couleur.
 
 Capture : [web-home.png](screenshots/web-home.png), [web-home-dark.png](screenshots/web-home-dark.png),

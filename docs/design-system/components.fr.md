@@ -132,7 +132,7 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
   `.setrow` par réglage (libellé Inter 500 `--t-sm` en `--mut`, contrôle segmenté `.lsw.sz-sm` à droite).
   Tous les choix ont la même largeur (`--set-ctl-w`) et la même hauteur, dans toutes les langues, et les boutons des contrôles segmentés aussi (un tiers chacun,
   selon le texte le plus long, « Sombre ») : la pastille choisie ne change jamais de taille.
-  Réglages : thème, langue, service d'écoute (liste `select.field.sz-sm` : « Au choix » ou un service). Pied `.setfoot` sous un filet `--line` : lien « À propos » et numéro
+  Réglages : thème, langue, service d'écoute (liste `select.field.sz-sm` : « Au choix » ou un service), bandeau d'accueil (déplié ou replié : deux moitiés). Pied `.setfoot` sous un filet `--line` : lien « À propos » et numéro
   de version (`--mut`), `--t-sm`.
 - Reste ouvert après un choix (fermé en suivant « À propos ») ; fermé par Échap (focus rendu au bouton), un clic ou le focus ailleurs. Au clavier,
   l'ouverture met le focus sur le premier réglage actif. Sur mobile, c'est un tiroir (voir [mobile.fr.md](mobile.fr.md)).
@@ -236,6 +236,9 @@ Variantes :
 - Titre `--t-3xl`, texte d'introduction `--t-lead` `--mut`, note en `--t-body` avec un début en gras.
 - Chiffres clés `.figs` : grille de 4 colonnes (styles, artistes, albums, pays), nombre en Archivo 800 `--t-xl`,
   libellé `--t-sm` `--mut`.
+- Deux versions : dépliée (tout) ou repliée (chiffres clés seulement : `#heroT` masqué). On passe de l'une à l'autre par le triangle `#heroTgl` (`.btn.ic.quiet`
+  en `--mut`, sans fond ni contour, en haut à droite du bandeau ; vers le haut : replier, vers le bas : déplier), hauteur animée en `--dur-side`, ou dans le menu
+  « Paramètres » (« Accueil »). Choix mémorisé (`localStorage` `mi-hero`, `off` s'il est replié). La page remonte en haut, où est le bandeau.
 
 ### Bandeau « Filtres actifs » `.filt`
 - Fond `--gold-2`, rayon `--r-md`, `--t-sm` ; liste des filtres séparés par « · » et lien « effacer ».
