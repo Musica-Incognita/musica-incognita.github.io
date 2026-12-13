@@ -51,7 +51,7 @@ shown in that block.
 - Ranking and world map: like the home page, breadcrumb and title do not move, the subtitle slides beneath them, then the rainbow rule
   (`.ph-line.rainbow`) sticks under the title (`.ph.roll`, `.ph-t`).
 - Ranking: subtitle on four lines, the introduction on one (`.intro`, `--intro-fs`), then `--list-lines` (3) lines of rankings, the longest
-  first, cut with “…” (all of them are on the About page); page buttons four to a row (`--pg-gap`).
+  first, cut with “…” after the last name that fits in full (`listsClip()`; all of them are on the About page); pages on one line: “first” and “previous” arrows on the left edge, “next” and “last” on the right edge, and between them the hundreds, three at a time, scrolling with a finger.
 - Filtered search: subtitle (list of filters) cut to `--cut-lines` (5) lines, with “…”; the filters are in the drawer.
 - **Infobox**: no longer floats, full width, above the text.
 - **Tables as cards**: each row becomes a card (`--line` border, `--r-md` radius, `--box` background, `--s-3`

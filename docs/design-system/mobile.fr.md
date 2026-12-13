@@ -51,7 +51,9 @@ masqués par défaut et affichés dans ce bloc.
 - Classement et carte du monde : comme l'accueil, le fil d'Ariane et le titre ne bougent pas, le sous-titre glisse dessous, puis le filet
   multicolore (`.ph-line.rainbow`) se colle sous le titre (`.ph.roll`, `.ph-t`).
 - Classement : sous-titre sur quatre lignes, la présentation sur une (`.intro`, `--intro-fs`), puis `--list-lines` (3) lignes de classements, les
-  plus longs d'abord, coupées par « … » (ils sont tous sur la page « À propos ») ; boutons de page quatre par rangée (`--pg-gap`).
+  plus longs d'abord, coupées par « … » après le dernier nom qui tient en entier (`listsClip()` ; ils sont tous sur la page « À propos ») ; pages sur une ligne :
+  flèches « première » et « précédente » au bord gauche, « suivante » et « dernière » au bord droit, et entre elles les centaines, trois à la
+  fois, qui défilent au doigt.
 - Recherche filtrée : sous-titre (liste des filtres) coupé à `--cut-lines` (5) lignes, avec « … » ; les filtres sont dans le tiroir.
 - **Infobox** : ne flotte plus, pleine largeur, au-dessus du texte.
 - **Tableaux en fiches** : chaque ligne devient une carte (bordure `--line`, rayon `--r-md`, fond `--box`, marge

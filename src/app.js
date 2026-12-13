@@ -418,6 +418,7 @@ function artistTable(list, sub, col, num = true, max = Infinity) {
       const other = col === 'sub' ? sLink(s) : a.subs.filter(x => x !== s).slice(0, 2).map(sLink).join(', ');
       return `<tr${i >= max ? ' data-more hidden' : ''}>${num ? `<td class="n"${l(0)}>${i + 1}</td>` : ''}<td class="t"${l(1)}>${aLink(a)}</td><td class="nowrap"${l(2)}>${countryF(a.country)}</td><td${l(3)}>${albumTxt(pickOf(a, s))}</td><td${l(4)}>${other}</td><td class="lk">${listen(a, pickOf(a, s))}</td></tr>`; }).join('') + '</table>';
 }
+const ic = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;  // icône au trait (zoom de la carte, pages du classement)
 // ---------- classement agrégé ----------
 const CHART_PAGE = 100;  // albums par page du classement agrégé
 function chartsPage() {
@@ -431,11 +432,14 @@ function chartsPage() {
   const pages = Math.ceil(list.length / CHART_PAGE);
   chartPage = Math.min(chartPage, Math.max(0, pages - 1));
   const from = chartPage * CHART_PAGE;
+  // manque de place pour toutes les centaines sur une ligne : le CSS montre « première, précédente » et « suivante, dernière » à chaque
+  // bout, et les centaines défilent entre les deux
+  const step = (d, to, label, d1) => `<button class="btn ic sz-sm nav" type="button" data-step="${d}" data-page="${to}" aria-label="${label}" title="${label}"${to === chartPage || to < 0 || to >= pages ? ' disabled' : ''}>${ic(`<path d="${d1}"/>`)}</button>`;
   // une page par centaine : « 101-200 » sans filtre ; avec des filtres, les rangs globaux qu'elle couvre (« 3-510 »)
-  const pager = pages > 1 ? `<nav class="pager" aria-label="${T('charts.pages')}">${Array.from({ length: pages }, (_, i) => {
+  const pager = pages > 1 ? `<nav class="pager" aria-label="${T('charts.pages')}">${step('first', 0, T('charts.page_first'), 'M12 6l-6 6 6 6M19 6l-6 6 6 6')}${step('previous', chartPage - 1, T('charts.page_previous'), 'M15 6l-6 6 6 6')}<div class="pg-strip">${Array.from({ length: pages }, (_, i) => {
     const last = Math.min(list.length, (i + 1) * CHART_PAGE);
     const r = anyFilter() ? `${list[i * CHART_PAGE].r}-${list[last - 1].r}` : `${i * CHART_PAGE + 1}-${last}`;
-    return `<button class="btn sz-sm${i === chartPage ? ' solid' : ''}" type="button" data-page="${i}"${i === chartPage ? ' aria-current="page"' : ''}>${r}</button>`; }).join('')}</nav>` : '';
+    return `<button class="btn sz-sm${i === chartPage ? ' solid' : ''}" type="button" data-page="${i}"${i === chartPage ? ' aria-current="page"' : ''}>${r}</button>`; }).join('')}</div>${step('next', chartPage + 1, T('charts.page_next'), 'M9 6l6 6-6 6')}${step('last', pages - 1, T('charts.page_last'), 'M5 6l6 6-6 6M12 6l6 6-6 6')}</nav>` : '';
   const rows = list.slice(from, from + CHART_PAGE).map(g => { const a = g.a && A[g.a];
     return `<tr><td class="r">${g.r}${cnt[g.r] > 1 ? ` <span class="eq">${T('charts.tied')}</span>` : ''}</td>
       <td class="t"><i>${esc(g.t)}</i>${g.y ? ` (${g.y})` : ''}</td>
@@ -444,7 +448,7 @@ function chartsPage() {
       <td class="lk">${listen(a || { name: g.ar }, { t: g.t })}</td></tr>`; }).join('');
   const big = [...C.lists].sort((x, y) => y.n - x.n);  // les plus longs d'abord : sur mobile, la suite est coupée
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › ${T('charts.aggregate_ranking')}</div>
-  <h2>${T('charts.title')}</h2><div class="sub-t"><span class="intro">${T('charts.subtitle', { n: C.albums.length, k: C.lists.length })}</span> <span class="lists">${big.map(l => `<span title="${esc(l.name)}">${esc(l.short)}</span>`).join(', ')}</span>${anyFilter() ? `<span class="match"><span class="sep"> · </span>${T('charts.matching', { n: list.length })}</span>` : ''}</div>
+  <h2>${T('charts.title')}</h2><div class="sub-t"><span class="intro">${T('charts.subtitle', { n: C.albums.length, k: C.lists.length })}</span> <span class="lists">${big.map((l, i) => `<span>${i ? ', ' : ''}<span title="${esc(l.name)}">${esc(l.short)}</span></span>`).join('')}</span>${anyFilter() ? `<span class="match"><span class="sep"> · </span>${T('charts.matching', { n: list.length })}</span>` : ''}</div>
   ${pager}
   ${list.length ? `<table class="wt rk"><tr><th class="r">${T('charts.rank')}</th><th>${T('common.album')}</th><th>${T('common.artist')}</th><th>${T('charts.positions')}</th><th class="lk"></th></tr>${rows}</table>` : `<p class="empty">${T('charts.none')}</p>`}
   ${pager}`;
@@ -568,6 +572,22 @@ function rowsClip(c) {
 }
 const rowsW = new WeakMap(), rowsObs = new ResizeObserver(es => es.forEach(({ target: c, contentRect: r }) => {
   if (rowsW.get(c) !== r.width) { rowsW.set(c, r.width); rowsClip(c); } }));  // largeur seule : masquer change la hauteur
+// sous-titre du classement : sur mobile, trois lignes au plus (line-clamp) ; les noms qui n'y tiennent pas en entier sont masqués et
+// « … » (classe cut) suit le dernier nom complet
+function listsClip() {
+  const c = $('.ph .lists'); if (!c) return;
+  const it = [...c.children], over = () => c.scrollHeight > c.clientHeight + 1;
+  it.forEach(x => x.hidden = false); c.classList.remove('cut');
+  for (let i = it.length - 1; i > 0 && over(); i--) { it[i].hidden = true; c.classList.add('cut'); }
+}
+// centaine en cours au milieu de la bande qui défile ; from : position de départ, pour un glissement depuis la page précédente
+function stripAt(from) {
+  document.querySelectorAll('.pg-strip').forEach(s => { const c = s.querySelector('[aria-current]'), left = c.offsetLeft - s.offsetLeft - (s.clientWidth - c.offsetWidth) / 2;
+    if (from === undefined || matchMedia('(prefers-reduced-motion: reduce)').matches) { s.scrollLeft = left; return; }
+    s.scrollLeft = from; s.scrollTo({ left, behavior: 'smooth' }); });
+}
+const listsObs = new ResizeObserver(() => { listsClip(); stripAt(); });  // observe l'en-tête : la liste elle-même change de hauteur quand on la coupe
+document.fonts.addEventListener('loadingdone', listsClip);
 // pays ajouté au filtre ou retiré ; sans artiste (avec les autres filtres) : rien à filtrer
 function mapPick(c, fromMap) {
   if (!mapCnt[c] && !st.country.includes(c)) return;
@@ -608,7 +628,7 @@ function mountMap() {
   mapRetip();  // pays survolé qui vient d'être choisi ou retiré : texte de la bulle à jour
 }
 function buildMap() {
-  const W = window.MI_WORLD, el = document.createElement('div'), ic = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;
+  const W = window.MI_WORLD, el = document.createElement('div');
   const last = MAP_STEPS.length - 1;
   const range = i => i === last ? num(MAP_STEPS[i]) + '+' : MAP_STEPS[i + 1] - 1 === MAP_STEPS[i] ? num(MAP_STEPS[i]) : `${num(MAP_STEPS[i])}–${num(MAP_STEPS[i + 1] - 1)}`;
   el.className = 'mapw';
@@ -972,6 +992,7 @@ function render() {
     w.querySelectorAll('ol.al li[data-more]').forEach(li => li.hidden = !o); am.setAttribute('aria-expanded', o);
     am.textContent = o ? T('common.show_less') : T('artist.show_more_albums', { n: A[key].albums.length - 3 }); };
   if (h === '#/map') mountMap();
+  listsObs.disconnect(); if ($('.ph .lists')) { listsClip(); stripAt(); listsObs.observe($('header')); }
   rowsObs.disconnect(); w.querySelectorAll('[data-rows]').forEach(c => rowsObs.observe(c));  // premier appel immédiat : rowsClip
   fillSelects(); tree(); saveUrl(); fixLinks($('#main')); fixLinks($('#tree'));
   // page en cours : annoncée aux lecteurs d'écran, sans mise en valeur à l'écran
@@ -986,10 +1007,15 @@ function render() {
   // changement de page du classement : la page reste en place depuis la barre du haut ; depuis celle du bas, retour
   // à la barre du haut (sous l'en-tête fixe), pour lire la nouvelle page depuis son début
   document.querySelectorAll('.pager [data-page]').forEach(b => b.onclick = () => {
-    const bottom = b.closest('.pager') !== $('.pager'), y = window.scrollY;
-    chartPage = +b.dataset.page; render();
+    const bar = b.closest('.pager'), bottom = bar !== $('.pager'), y = window.scrollY, d = b.dataset.step, x = bar.querySelector('.pg-strip').scrollLeft;
+    chartPage = +b.dataset.page; render(); stripAt(x);
+    const top = $('.pager');
+    // le focus du clavier reste sur la flèche (la centaine en cours s'il n'y a plus de page de ce côté)
+    if (d) ($(`.pager [data-step="${d}"]:enabled`) || top.querySelector('[aria-current]')).focus({ preventScroll: true });
     if (!bottom) { window.scrollTo(0, y); return; }
-    const top = $('.pager'); window.scrollTo(0, top.getBoundingClientRect().top + window.scrollY - $('header').offsetHeight - top.offsetHeight);
+    // mobile : le titre et son filet restent collés sous l'en-tête
+    const t = $('.ph.roll>.ph-t'), stuck = t && getComputedStyle(t).position === 'sticky' ? t.offsetHeight + $('.ph-line').offsetHeight : 0;
+    window.scrollTo(0, top.getBoundingClientRect().top + window.scrollY - $('header').offsetHeight - (stuck || top.offsetHeight) - (stuck && parseFloat(getComputedStyle(top).marginTop)));
   });
   toTopState(); $('#toTop').onclick = () => { const behavior = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
     scrollers().forEach(e => e.scrollTo({ top: 0, behavior })); focusPage(); };

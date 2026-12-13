@@ -92,7 +92,9 @@ Capture : [web-artist.png](screenshots/web-artist.png), [web-artist-dark.png](sc
    lignes de positions (`--rk-pos-lines`), titre de l'album en `--t-md` ; tableau sur toute la largeur de la page, contenu à `--alb-p` des bords (sauf mobile) ; ligne survolée teintée (`--g-1`, comme tous les `table.wt`).
 3. Pagination `nav.pager`, centrée, au-dessus et au-dessous du tableau : un bouton `.btn.sz-sm` par centaine, tous de la même largeur (`--pg-w`), étiqueté par
    centaine (« 1-100 », « 101-200 »… ; avec des filtres, les rangs globaux couverts, « 3-510 »), page courante en `.solid` avec `aria-current="page"` ; page gardée dans
-   l'adresse (`?page=2`), remise à 1 quand les filtres changent. Depuis la barre du bas, retour à celle du haut.
+   l'adresse (`?page=2`), remise à 1 quand les filtres changent. Depuis la barre du bas, retour à celle du haut. Toujours sur une ligne : quand les dix centaines n'y tiennent
+   pas (moins de 892 px, requête de conteneur), deux flèches apparaissent à chaque bout (`.nav` : première et
+   précédente, suivante et dernière ; désactivées s'il n'y a pas de page de ce côté) et les centaines défilent entre elles (`.pg-strip`), celle en cours au milieu (`stripAt()`), les autres sans contour ni fond, comme `.quiet`.
 
 Aucune note ni explication du calcul sur cette page, par choix éditorial.
 

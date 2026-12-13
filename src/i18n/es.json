@@ -84,6 +84,10 @@
   "other": "{n} coinciden con los filtros"
  },
  "charts.none": "Ningún álbum coincide con los filtros.",
+ "charts.page_first": "Primera página",
+ "charts.page_previous": "Página anterior",
+ "charts.page_next": "Página siguiente",
+ "charts.page_last": "Última página",
  "charts.pages": "Páginas de la clasificación",
  "charts.positions": "Posiciones en las clasificaciones",
  "charts.rank": "Puesto",

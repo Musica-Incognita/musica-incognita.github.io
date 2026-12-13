@@ -287,7 +287,8 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--foot-sep` | 28 px | 28 px au plus | Largeur d'un « \| » entre deux liens du pied de page, espace compris ; se réduit quand la ligne est trop longue |
 | `--foot-fs` | - | 12 px au plus | Taille des liens du pied de page : plus petite seulement sous 350 px environ, pour rester sur une ligne |
 | `--pg-w` | 82 px | 82 px | Largeur des boutons de page du classement, celle du plus large (« 901-1000 ») |
-| `--pg-gap` | - | 4 à 8 px | Écart entre ces boutons, quatre par rangée |
+| `--pg-min-w` | 60 px | 60 px | Plus petite largeur d'une centaine dans la bande défilante des pages du classement |
+| `--pg-third` | un tiers | un tiers | Largeur d'une centaine dans cette bande, entre `--pg-min-w` et `--pg-w` : trois à la fois sur un téléphone |
 | `--name-pad` | ≈ 27px | - | Mobile, fiche artiste sans groupe ni membre à afficher : marge au-dessus et au-dessous du nom (place de la ligne vide partagée) |
 | `--info-unit` | calcul | 0 | Part de hauteur d'une ligne de texte de l'infobox de la fiche artiste (bloc en 10 parts) |
 | `--cap-p` | `--s-4` moins la moitié de `--sub-h`, plus `--cap-more` ; entre `--s-1` et `--s-4` | `--s-4` | Marge haute et basse de la légende de l'infobox |

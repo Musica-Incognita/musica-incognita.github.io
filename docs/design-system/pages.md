@@ -92,7 +92,9 @@ Screenshot: [web-artist.png](screenshots/web-artist.png), [web-artist-dark.png](
    lines of positions (`--rk-pos-lines`), album title in `--t-md`; table across the full width of the page, content `--alb-p` from the edges (except on mobile); hovered row tinted (`--g-1`, like every `table.wt`).
 3. Pagination `nav.pager`, centred, above and below the table: one `.btn.sz-sm` button per hundred, all of the same width (`--pg-w`), labelled by
    hundred (“1-100”, “101-200”…; with filters, the overall ranks covered, “3-510”), current page in `.solid` with `aria-current="page"`; the page is kept in
-   the address (`?page=2`) and reset to 1 when the filters change. From the bottom bar, back to the top one.
+   the address (`?page=2`) and reset to 1 when the filters change. From the bottom bar, back to the top one. Always on one line: when the ten hundreds do not fit
+   (less than 892 px, container query), two arrows appear at each end (`.nav`: first and previous, next and
+   last; disabled when there is no such page) and the hundreds scroll between them (`.pg-strip`), the current one in the middle (`stripAt()`), the others without border or background, like `.quiet`.
 
 No score and no explanation of the calculation on this page, by editorial choice.
 
