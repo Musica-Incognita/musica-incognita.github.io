@@ -24,6 +24,10 @@ number counts the commits published since that tag (see the site's “Settings�
 - Artist page: “Essential albums” and “Related artists” headings centred.
 - Artist page: name centred vertically in its band when there is no band or member to show below it.
 
+**Contrast**
+- Buttons, pills, badges and highlighted rows stand out from their background everywhere, in light and dark mode.
+- Colour scales for greys, gold and each family of styles, all with the same levels; secondary text more readable.
+
 **Dark mode**
 - Current row of the lists (search, filters, “Listen” menu) clearly visible.
 - Folded list: recomputed when the site's fonts arrive (an artist could be missing although there was room).

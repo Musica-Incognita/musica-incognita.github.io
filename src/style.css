@@ -34,9 +34,17 @@
    DENSITÉ : .dense et .airy resserrent ou aèrent tableaux, menus et listes. */
 :root{color-scheme:light dark;
   /* couleurs */
-  --bg:light-dark(#ffffff,#121214);--page:light-dark(#f4f4f7,#0c0c0e);--fg:light-dark(#16161a,#ececf0);--mut:light-dark(#62626c,#a2a2ae);
-  --line:light-dark(#e4e4ea,#2a2a31);--line-strong:light-dark(#8e8e98,#686874);--soft:light-dark(#eaeaef,#1c1c21);--menu-on:light-dark(#eaeaef,#383842);--box:light-dark(#f4f4f7,#18181c);--tile:light-dark(#ffffff,#2a2a31);--input:light-dark(#fff,#1a1a1f);
-  --link:light-dark(#4a5068,#b4b8c8);--gold:light-dark(#8f6200,#f0c050);--goldbg:light-dark(#fff4d6,#3a2e10);
+  /* échelle de gris, du fond (0) vers l'encre ; un élément qui doit ressortir (bouton, pastille, ligne en surbrillance…)
+     est toujours deux niveaux au-dessus de son fond : --el, déclaré par chaque surface (voir « surfaces » plus bas) */
+  --g-0:light-dark(#ffffff,#121214);--g-1:light-dark(#f4f4f7,#1c1c20);--g-2:light-dark(#e8e8ee,#28282e);--g-3:light-dark(#dcdce4,#34343c);--g-4:light-dark(#d0d0da,#41414b);
+  /* rôles : contenu et champs, page et surfaces (colonne, bandeaux, informations), filets, menus flottants */
+  --bg:var(--g-0);--page:var(--g-1);--box:var(--g-1);--line:var(--g-3);--input:var(--g-0);--menu:light-dark(var(--g-0),var(--g-1));
+  --el:var(--g-2);
+  --fg:light-dark(#16161a,#ececf0);--mut:light-dark(#575761,#b2b2be);--line-strong:light-dark(#82828c,#767683);
+  --link:light-dark(#4a5068,#b4b8c8);
+  /* or des classements : icône, texte, et l'échelle des fonds (même clarté que les gris de même niveau) ; --el-gold suit --el */
+  --gold:light-dark(#8f6200,#f0c050);--gold-ink:light-dark(#704c00,#f0c050);
+  --gold-2:light-dark(oklch(.933 .075 88),oklch(.279 .045 88));--gold-3:light-dark(oklch(.897 .1 88),oklch(.328 .055 88));--gold-4:light-dark(oklch(.861 .12 88),oklch(.379 .065 88));--el-gold:var(--gold-2);
   /* couleurs des services d'écoute, relevées sur leurs icônes et pages officielles (2026) ; texte lisible dessus.
      Tidal : noir, blanc en mode sombre (logo noir et blanc) */
   --svc-tidal:light-dark(#000000,#ffffff);--svc-tidal-ink:light-dark(#ffffff,#000000);--svc-spotify:#1ed760;--svc-spotify-ink:#000000;
@@ -45,8 +53,10 @@
   --comp-f:light-dark(#b0279f,#f08ae0);--comp-m:light-dark(#2f63b0,#8cb4f0);--comp-nb:light-dark(#18866a,#6fd6b4);--comp-u:var(--mut);
   --on-fc:#ffffff;--ink:#16161a;--shade:#000;--scrim:color-mix(in srgb,var(--shade) 47%,transparent);
   /* couleur de famille : posée par src/app.js (famVars) sur #main et les cartes via data-fam ; valeurs par défaut (teinte 45°) */
-  --fcl:oklch(0.49 0.136 45);--fcd:oklch(0.75 0.155 45);--fsl:oklch(0.73 0.171 45);--fsd:oklch(0.73 0.171 45);--tbl:oklch(0.73 0.171 45);--on-fs:var(--ink);
-  --mix-tint:11%;--mix-tile:12%;
+  --fcl:oklch(0.49 0.136 45);--fcd:oklch(0.75 0.155 45);--fsl:oklch(0.73 0.171 45);--fsd:oklch(0.73 0.171 45);--on-fs:var(--ink);
+  /* échelle de la famille, mêmes clartés que --g-1 à --g-4 (famScale de src/app.js) : bandeau (1), carte (2), éléments posés dessus (3 et 4) */
+  --f-1:light-dark(oklch(.968 .016 45),oklch(.228 .025 45));--f-2:light-dark(oklch(.933 .034 45),oklch(.279 .04 45));
+  --f-3:light-dark(oklch(.897 .053 45),oklch(.328 .05 45));--f-4:light-dark(oklch(.861 .073 45),oklch(.379 .06 45));
   /* filet multicolore (accueil, bandeaux de page hors familles, 404) : dégradé des couleurs vives des familles, tel que
      src/app.js le calcule depuis FAM_COLOR (recopié ici pour l'affichage avant app.js et le catalogue ; un test d'interface vérifie l'égalité) */
   --rainbow:linear-gradient(90deg,oklch(0.66 0.220 25),oklch(0.66 0.169 50),oklch(0.66 0.131 95),oklch(0.66 0.142 112),oklch(0.66 0.196 146),oklch(0.66 0.135 165),oklch(0.66 0.111 190),oklch(0.66 0.112 212),oklch(0.66 0.175 264),oklch(0.66 0.179 280),oklch(0.66 0.220 308),oklch(0.66 0.220 328),oklch(0.66 0.220 352));
@@ -68,7 +78,6 @@
   /* opacités */
   --o-dim:.4;--o-soft:.7;
   --ring:0 0 0 4px color-mix(in oklch,var(--fg) 8%,transparent);
-  --row-hover:color-mix(in oklch,var(--fg) 4%,transparent);
   /* dimensions */
   /* échelle des tailles de composants (xs à xl) : hauteur des contrôles, icônes, cases */
   --ctl-h-xs:28px;--ctl-h-sm:32px;--ctl-h-md:40px;--ctl-h-lg:48px;--ctl-h-xl:56px;
@@ -87,7 +96,7 @@
   /* carte du monde (#/map) : mer, pays sans artiste, sept niveaux selon le nombre d'artistes (seuils de src/app.js :
      1, 5, 10, 25, 50, 100, 500+), du jaune pâle au turquoise très foncé par un vert-turquoise vif (l'inverse en mode nuit) ;
      pays choisis en rouge orangé, hors de la gamme ; contour du pays survolé */
-  --map-0:var(--soft);--map-edge:var(--bg);--map-lv:var(--map-0);
+  --map-0:var(--g-2);--map-edge:var(--bg);--map-lv:var(--map-0);
   --map-lo:light-dark(oklch(0.96 0.07 105),oklch(0.33 0.05 195));--map-mid:light-dark(oklch(0.72 0.12 165),oklch(0.63 0.11 165));
   --map-hi:light-dark(oklch(0.31 0.065 195),oklch(0.93 0.15 105));
   --map-1:var(--map-lo);--map-2:color-mix(in oklch,var(--map-mid) 33%,var(--map-lo));--map-3:color-mix(in oklch,var(--map-mid) 67%,var(--map-lo));
@@ -97,10 +106,16 @@
   --map-h:72vh;--map-hint-bg:color-mix(in srgb,var(--bg) 55%,transparent);--map-ratio:9/4;--map-fade:var(--s-6);--map-swatch-w:var(--s-7);--map-swatch-h:var(--s-3);
   /* empilement : en-tête < menus flottants < voile mobile < tiroir des filtres */
   --z-sticky:4;--z-header:5;--z-menu:10;--z-scrim:15;--z-drawer:20}
-/* couleur de famille : --fc pour le texte et les filets (lisible sur bg et --tint), --fs pour les aplats sous texte blanc */
-:root,main,.portal,[data-fam]{--fc:light-dark(var(--fcl),var(--fcd));--fs:light-dark(var(--fsl),var(--fsd));--tint:color-mix(in oklch,light-dark(var(--tbl),var(--fcd)) var(--mix-tint),var(--bg))}
+/* couleur de famille : --fc pour le texte et les filets (lisible sur les niveaux 0 à 2), --fs pour les aplats sous texte blanc */
+:root,main,.portal,[data-fam]{--fc:light-dark(var(--fcl),var(--fcd));--fs:light-dark(var(--fsl),var(--fsd))}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box}
+/* surfaces : couleur des éléments posés dessus (--el), deux niveaux de gris plus haut que leur fond. Fond blanc (0) : gris 2,
+   valeur de :root ; gris 1 : gris 3 ; ligne survolée (gris 2) : gris 4 ; menus flottants : blancs en clair, gris 1 en foncé */
+aside,.ph,.hero,.infobox,.pg-box,.card,pre.code{--el:var(--g-3);--el-gold:var(--gold-3)}
+#sugg,.ms .dd,.setmenu,.lsmenu{--el:light-dark(var(--g-2),var(--g-3))}
+table.wt tr:hover,ol.al li:hover{--el:var(--g-4);--el-gold:var(--gold-4)}
+.ph.fam{--el:var(--f-3)}.portal{--el:var(--f-4)}  /* surfaces de famille : bandeau (1), carte (2) */
 body{margin:0;background:var(--page);color:var(--fg);font:var(--t-body)/var(--lh-body) var(--txt);overflow-x:clip}
 a{color:var(--link);text-decoration:none}
 /* pages d'une famille, d'un sous-genre ou d'un artiste, chaque sous-genre de la recherche filtrée (.fres) et l'artiste
@@ -186,13 +201,13 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 .searchwrap .mag,.search .mag{position:absolute;left:var(--s-4);top:50%;transform:translateY(-50%);width:var(--c-icon,var(--icon));height:var(--c-icon,var(--icon));color:var(--mut);pointer-events:none}
 #q,.search>input{width:100%;height:var(--c-h,var(--control-h-lg));padding:0 var(--s-9);border:var(--bw) solid var(--line-strong);border-radius:var(--r-pill);background:var(--input);color:inherit;font:var(--fw-medium) var(--c-fs,var(--t-lead)) var(--txt)}
 #q::placeholder,.search>input::placeholder{color:var(--mut)}
-.searchwrap kbd{position:absolute;right:var(--s-4);top:50%;transform:translateY(-50%);padding:var(--s-1) var(--s-2);border:var(--bw) solid var(--line);border-radius:var(--r-sm);font:var(--fw-semibold) var(--t-xs)/var(--lh-none) var(--txt);color:var(--mut);pointer-events:none}
+.searchwrap kbd{position:absolute;right:var(--s-4);top:50%;transform:translateY(-50%);padding:var(--s-1) var(--s-2);border-radius:var(--r-sm);background:var(--el);font:var(--fw-semibold) var(--t-xs)/var(--lh-none) var(--txt);color:var(--mut);pointer-events:none}
 #q:focus~kbd{display:none}
 /* champs : un seul état de focus, bordure multicolore (le dégradé de l'accueil peint sous une bordure transparente, le
    fond du champ par-dessus jusqu'à la bordure : compatible avec les coins arrondis) et halo gris */
 #q:focus,.search>input:focus,.ms>input:focus,.field:focus{border-color:transparent;background:linear-gradient(var(--input),var(--input)) padding-box,var(--rainbow) border-box;box-shadow:var(--ring);outline:0}
 /* ---------- boutons ---------- */
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--c-gap,var(--s-2));flex:none;height:var(--c-h,var(--control-h));padding:0 var(--c-px,var(--s-4));border:var(--bw) solid var(--line);border-radius:var(--r-pill);background:var(--bg);color:var(--fg);font:var(--fw-medium) var(--c-fs,var(--t-ui)) var(--txt);white-space:nowrap;cursor:pointer}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--c-gap,var(--s-2));flex:none;height:var(--c-h,var(--control-h));padding:0 var(--c-px,var(--s-4));border:var(--bw) solid transparent;border-radius:var(--r-pill);background:var(--el);color:var(--fg);font:var(--fw-medium) var(--c-fs,var(--t-ui)) var(--txt);white-space:nowrap;cursor:pointer}
 .btn:hover,.btn.on{border-color:var(--fg);text-decoration:none}
 .btn.on{font-weight:var(--fw-semibold)}
 .btn svg{width:var(--c-icon,var(--icon));height:var(--c-icon,var(--icon));flex:none}
@@ -200,12 +215,12 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 /* variantes : plein (encre), discret (sans bordure), accent (bleu des liens), famille (aplat de la famille) */
 .btn.solid{border-color:var(--fg);background:var(--fg);color:var(--bg)}
 .btn.quiet{border-color:transparent;background:none}
-.btn.quiet:hover{border-color:transparent;background:var(--soft)}
+.btn.quiet:hover{border-color:transparent;background:var(--el)}
 .btn.accent{border-color:var(--link);background:var(--link);color:var(--bg)}
 .btn.fam{border-color:transparent;background:var(--fs);color:var(--on-fs)}
 .btn.accent:hover,.btn.fam:hover{border-color:var(--fg)}
 .btn:disabled{opacity:var(--o-dim);cursor:default}
-.btn:disabled:hover{border-color:var(--line)}
+.btn:disabled:hover{border-color:transparent}
 #reset{width:100%}
 /* page introuvable (classe .p404 du body : notFound() de src/app.js, 404.html) : en-tête complet, sans la colonne des filtres
    ni son bouton sur mobile ; textes et bouton centrés */
@@ -215,7 +230,7 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 .p404 .ph{padding-block:var(--s-9)}  /* bandeau plus épais que sur les autres pages */
 .p404 main>.w{text-align:center}
 .p404 .lead{margin-inline:auto}
-.lsw{display:inline-flex;align-items:stretch;gap:var(--s-0);flex:none;height:var(--c-h,var(--control-h));padding:var(--s-0);border:var(--bw) solid var(--line);border-radius:var(--r-pill);background:var(--bg)}
+.lsw{display:inline-flex;align-items:stretch;gap:var(--s-0);flex:none;height:var(--c-h,var(--control-h));padding:var(--s-0);border:var(--bw) solid transparent;border-radius:var(--r-pill);background:var(--el)}
 .lsw button{padding:0 var(--c-px2,var(--s-3));border-radius:calc(var(--r-pill) - var(--s-0));border:0;background:none;color:var(--mut);font:var(--fw-semibold) var(--c-fs2,var(--t-sm))/var(--lh-none) var(--txt);letter-spacing:var(--tr-caps);cursor:pointer}
 .lsw button:hover{color:var(--fg)}
 .lsw button.on{background:var(--fg);color:var(--bg)}
@@ -229,7 +244,7 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 /* pagination du classement agrégé : une page par centaine, centrée au-dessus et au-dessous du tableau */
 .pager{display:flex;flex-wrap:wrap;justify-content:center;gap:var(--s-2);margin:var(--s-3) 0 var(--s-4)}
 /* ---------- menus flottants : suggestions de recherche et listes déroulantes ---------- */
-#sugg,.ms .dd,.setmenu{position:absolute;left:0;right:0;z-index:var(--z-menu);display:none;padding:var(--s-1);overflow:auto;background:var(--input);border:var(--bw) solid var(--line);border-radius:var(--r-md);box-shadow:var(--shadow-pop)}
+#sugg,.ms .dd,.setmenu{position:absolute;left:0;right:0;z-index:var(--z-menu);display:none;padding:var(--s-1);overflow:auto;background:var(--menu);border:var(--bw) solid var(--g-4);border-radius:var(--r-md);box-shadow:var(--shadow-pop)}
 #sugg{top:calc(100% + var(--s-2));max-height:var(--sugg-h)}
 #sugg.open{display:block}
 .ms .dd{top:calc(var(--c-h,var(--control-h)) + var(--s-1));max-height:var(--menu-h)}
@@ -252,17 +267,17 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 #sugg a{display:block}
 .ms .dd label{display:flex;gap:var(--s-2);align-items:center;margin:0;cursor:pointer}
 .ms .dd .none{color:var(--mut)}
-#sugg a.on,#sugg a:hover,.ms .dd label:hover{background:var(--menu-on);text-decoration:none}
+#sugg a.on,#sugg a:hover,.ms .dd label:hover{background:var(--el);text-decoration:none}
 /* ---------- pastilles : sm (étiquettes, liens d'écoute), md (artistes, sélections) ---------- */
-.pill,.tag,.ls a,.ls button,ul.inl li,.ms .sel>span{display:inline-block;padding:var(--p-py,var(--s-0)) var(--p-px,var(--s-2));border:var(--bw) solid var(--line);border-radius:var(--r-pill);background:var(--bg);color:var(--mut);font-size:var(--p-fs,var(--t-xs));line-height:var(--p-lh,var(--lh-body));white-space:nowrap}
+.pill,.tag,.ls a,.ls button,ul.inl li,.ms .sel>span{display:inline-block;padding:var(--p-py,var(--s-0)) var(--p-px,var(--s-2));border:var(--bw) solid transparent;border-radius:var(--r-pill);background:var(--el);color:var(--mut);font-size:var(--p-fs,var(--t-xs));line-height:var(--p-lh,var(--lh-body));white-space:nowrap}
 /* pastilles md par défaut (spécificité nulle : une classe .sz-* les redimensionne) */
 :where(ul.inl,.ms .sel){--p-py:var(--s-1);--p-px:var(--s-3);--p-fs:var(--t-ui);--p-lh:var(--lh-snug)}
-/* variantes : douce (fond --box), pleine (encre), or (classement), famille (teinte de la famille) */
-.pill.soft{background:var(--box);color:var(--fg)}
+/* variantes : douce (texte encre), pleine (encre), or (classement), famille (teinte de la famille) */
+.pill.soft{color:var(--fg)}
 .pill.solid{border-color:var(--fg);background:var(--fg);color:var(--bg)}
-.pill.fam{border-color:transparent;background:var(--tint);color:var(--fc)}
+.pill.fam{background:var(--f-2);color:var(--fc)}
 .tag{margin:var(--s-0) 0 0 var(--s-1)}
-.tag.c,.pill.gold{border-color:transparent;background:var(--goldbg);color:var(--gold);font-weight:var(--fw-medium)}
+.tag.c,.pill.gold{background:var(--el-gold);color:var(--gold-ink);font-weight:var(--fw-medium)}
 .ls{margin-left:var(--s-2);white-space:nowrap}
 .ls a{margin-right:var(--s-1)}
 .ls button{font-family:inherit;cursor:pointer;vertical-align:bottom}
@@ -283,15 +298,15 @@ button.pill{font-family:inherit;cursor:pointer}
 .ls a.lsgo[data-s=deezer]:hover{border-color:var(--svc-deezer);background:var(--svc-deezer);color:var(--svc-deezer-ink)}
 .ls .lsm.anch{anchor-name:--ls;border-color:var(--fg)}  /* bouton du menu ouvert */
 /* menu des services d'écoute : popover sous son bouton (ancrage CSS ; retourné s'il manque de place) */
-.lsmenu{position-anchor:--ls;inset:auto;top:anchor(bottom);left:anchor(left);position-try-fallbacks:flip-block,flip-inline;margin:var(--s-1) 0 0;padding:var(--s-1);background:var(--input);color:var(--fg);border:var(--bw) solid var(--line);border-radius:var(--r-md);box-shadow:var(--shadow-pop)}
+.lsmenu{position-anchor:--ls;inset:auto;top:anchor(bottom);left:anchor(left);position-try-fallbacks:flip-block,flip-inline;margin:var(--s-1) 0 0;padding:var(--s-1);background:var(--menu);color:var(--fg);border:var(--bw) solid var(--g-4);border-radius:var(--r-md);box-shadow:var(--shadow-pop)}
 .lsmenu:popover-open{display:flex;flex-direction:column}
 .lsmenu a{padding:var(--item-p,var(--s-2));border-radius:var(--r-sm);color:var(--fg);font-size:var(--t-ui)}
-.lsmenu a:hover,.lsmenu a:focus-visible{background:var(--menu-on);text-decoration:none}
+.lsmenu a:hover,.lsmenu a:focus-visible{background:var(--el);text-decoration:none}
 .lsmenu a.on{font-weight:var(--fw-semibold)}
 @supports not (anchor-name:--ls){.lsmenu{inset:0;margin:auto}}  /* sans ancrage : au centre de l'écran */
 .setrow select{justify-self:end;width:auto}
 ul.inl{display:flex;flex-wrap:wrap;gap:var(--s-2);margin:var(--s-1) 0 var(--s-3);padding:0;list-style:none}
-ul.inl li{max-width:100%;overflow:hidden;background:var(--box);color:var(--fg);text-overflow:ellipsis}  /* plus long que l'écran : coupé par « … », jamais de défilement latéral */
+ul.inl li{max-width:100%;overflow:hidden;color:var(--fg);text-overflow:ellipsis}  /* plus long que l'écran : coupé par « … », jamais de défilement latéral */
 ul.inl small{color:var(--mut)}
 ul.inl .comp-u{display:none}  /* pastille : pas d'icône si la composition n'est pas vérifiée */
 #simList{--p-px:var(--s-4)}  /* deux lignes : le texte ne touche pas l'arrondi */
@@ -337,7 +352,7 @@ aside label.chk:has(#fRanked){margin-top:var(--s-3)}
 .fold>summary{display:flex;align-items:center;gap:var(--s-2);margin:var(--s-5) 0 var(--s-2);font:var(--fw-semibold) var(--t-sm) var(--txt);color:var(--fg);list-style:none;cursor:pointer}
 .fold>summary::-webkit-details-marker{display:none}
 .fold-n{margin-left:auto;font-variant-numeric:tabular-nums}
-.fold-n:not(:empty){padding:0 var(--s-2);border-radius:var(--r-pill);background:var(--soft);font-size:var(--t-xs)}
+.fold-n:not(:empty){padding:0 var(--s-2);border-radius:var(--r-pill);background:var(--el);font-size:var(--t-xs)}
 .fold>summary::after{content:"";flex:none;width:var(--chev);height:var(--chev);margin:0 var(--chev-gap);border:solid var(--mut);border-width:0 var(--chev-bw) var(--chev-bw) 0;transform:rotate(calc(-1 * var(--chev-rot)));transition:transform var(--dur)}
 .fold[open]>summary::after{transform:rotate(var(--chev-rot))}
 .tree summary::before{content:"";flex:none;width:var(--chev);height:var(--chev);margin:0 var(--chev-gap);border:solid var(--mut);border-width:0 var(--chev-bw) var(--chev-bw) 0;transform:rotate(calc(-1 * var(--chev-rot)));transition:transform var(--dur)}
@@ -361,7 +376,7 @@ aside label.chk:has(#fRanked){margin-top:var(--s-3)}
 .ph>.sub-t:empty::before{content:"\a0"}  /* sans groupe ni membre : ligne gardée, même bandeau pour tous les artistes */
 /* fil d'Ariane en retrait à gauche du titre : moitié de la marge latérale */
 .ph>.crumb{margin-left:var(--crumb-shift)}
-.ph.fam{margin-bottom:0;background:var(--tint);border-image:none;border-bottom:0}
+.ph.fam{margin-bottom:0;background:var(--f-1);border-image:none;border-bottom:0}
 /* filet de la famille (familles, sous-genres, artistes), à l'aplat comme la légende de l'infobox : élément à part,
    collé sous l'en-tête quand on fait défiler (ordinateur) */
 .ph-line{height:var(--bw-accent);margin:0 calc(-1 * var(--gutter)) var(--s-6);background:var(--fs)}
@@ -373,14 +388,14 @@ aside label.chk:has(#fRanked){margin-top:var(--s-3)}
 .hero .figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s-6);width:100%}
 .hero .figs div{font-size:var(--t-sm);color:var(--mut)}
 .hero .figs b{display:block;margin-bottom:var(--s-1);color:var(--fg);font:var(--fw-black) var(--t-xl)/var(--lh-none) var(--disp);letter-spacing:var(--tr-title);white-space:nowrap}
-.filt{margin:var(--s-4) 0 0;padding:var(--s-2) var(--s-4);border-radius:var(--r-md);background:var(--goldbg);color:var(--fg);font-size:var(--t-sm)}
+.filt{margin:var(--s-4) 0 0;padding:var(--s-2) var(--s-4);border-radius:var(--r-md);background:var(--gold-2);color:var(--fg);font-size:var(--t-sm)}
 .filt+.ph,.filt+.hero{margin-top:var(--s-4)}
 /* filtres actifs juste sous le bandeau, alignés sur les titres de section ; fiches (mobile) : sous les informations */
 :is(.ph,.ph-line)+.filt{margin:calc(-1 * var(--s-2)) 0 var(--s-5) var(--crumb-shift)}
 .pg>.filt{margin:0 0 var(--s-4)}
 .art-s>.filt{margin:0 0 var(--s-5) var(--crumb-shift)}  /* fiche artiste : en tête des albums, défile avec eux */
 /* ---------- cartes de famille (accueil) ---------- */
-.portal{overflow:hidden;border-radius:var(--r-md);background:light-dark(var(--tint),color-mix(in oklch,var(--fcd) var(--mix-tile),var(--tile)));break-inside:avoid}
+.portal{overflow:hidden;border-radius:var(--r-md);background:var(--f-2);break-inside:avoid}
 .portal h4{margin:0;padding:var(--s-4);background:var(--fs);font:var(--fw-black) var(--t-lg)/var(--lh-card) var(--disp);letter-spacing:var(--tr-title)}
 .portal h4 a{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s-2);color:var(--on-fs)}
 .portal h4 span{font:var(--fw-medium) var(--t-sm) var(--txt);white-space:nowrap}
@@ -396,13 +411,13 @@ aside label.chk:has(#fRanked){margin-top:var(--s-3)}
 .clip p.lead{margin:0;max-width:none}
 .portal .clip{--clip:calc(var(--s-3) + 2 * var(--lh-body) * var(--t-sm) + var(--s-1));margin:0}
 /* ---------- tableaux ---------- */
-code{padding:0 var(--s-1);border-radius:var(--r-sm);background:var(--box);font:var(--t-sm)/var(--lh-body) var(--mono)}
+code{padding:0 var(--s-1);border-radius:var(--r-sm);background:var(--el);font:var(--t-sm)/var(--lh-body) var(--mono)}
 pre.code{margin:var(--s-2) 0 var(--s-4);padding:var(--s-3) var(--s-4);overflow-x:auto;border:var(--bw) solid var(--line);border-radius:var(--r-md);background:var(--box)}
 pre.code code{padding:0;background:none}
 table.wt{width:100%;margin:var(--s-2) 0 var(--s-4);border-collapse:collapse;font-size:var(--t-ui)}
 table.wt th{padding:var(--s-2) var(--row-p,var(--s-3));border-bottom:var(--bw) solid var(--line);font:var(--fw-semibold) var(--t-sm) var(--txt);color:var(--mut);text-align:left}
 table.wt td{padding:var(--row-p,var(--s-3));border-bottom:var(--bw) solid var(--line);text-align:left;vertical-align:top}
-table.wt tr:hover td{background:var(--row-hover)}
+table.wt tr:hover td{background:var(--g-2)}
 /* tableaux et listes à filets entre les lignes : aucun trait au-dessus de la première, donc aucun sous la dernière
    ligne visible (lignes repliées par « Afficher plus » : [hidden]) */
 table.wt tr:not([hidden]):not(:has(~ tr:not([hidden])))>td,ol.al li:not([hidden]):not(:has(~ li:not([hidden]))){border-bottom:0}
@@ -473,8 +488,8 @@ ol.al{margin:var(--s-2) 0 var(--s-3);padding:0;list-style:none;counter-reset:al;
 ol.al li{position:relative;display:grid;grid-template-columns:1fr auto;column-gap:var(--s-3);align-items:baseline;padding:var(--item-p,var(--s-2)) var(--s-2) var(--item-p,var(--s-2)) var(--s-7);border-bottom:var(--bw) solid var(--line);counter-increment:al}
 ol.al li::before{content:counter(al);position:absolute;left:0;top:var(--item-p,var(--s-2));width:var(--s-5);text-align:right;font:var(--fw-black) var(--t-lead)/var(--lh-body) var(--disp);color:var(--fc);font-variant-numeric:tabular-nums}
 ol.al i{font-size:var(--t-lead);font-weight:var(--fw-semibold);font-style:normal}
-/* album (.al-t) à gauche, liens d'écoute en fin de ligne ; teinte légère sur l'album survolé */
-ol.al li:hover{background:var(--row-hover)}
+/* album (.al-t) à gauche, liens d'écoute en fin de ligne ; album survolé en surbrillance */
+ol.al li:hover{background:var(--g-2)}
 ol.al .ls{margin-left:0}
 ol.al li[hidden]{display:none}  /* albums repliés (« Afficher plus ») : la grille de li l'emporterait sur [hidden] */
 /* liens d'écoute centrés verticalement sur l'album et ses classements */
@@ -570,6 +585,7 @@ ol.al.plain li::before{content:none}
   .layout>main{flex:1 0 auto}
   aside{position:fixed;top:0;left:0;bottom:0;z-index:var(--z-drawer);width:var(--drawer-w);height:auto;padding:var(--s-4) var(--s-5) 0;background:var(--bg);box-shadow:var(--shadow-drawer);font-size:var(--t-body);transform:translateX(-105%);transition:transform var(--dur)}
   body.nav aside{transform:none}
+  aside{--el:var(--g-2)}
   .side-foot{background:var(--bg)}
   #ov{position:fixed;inset:0;z-index:var(--z-scrim);background:var(--scrim)}
   body.nav #ov{display:block}
@@ -604,6 +620,7 @@ ol.al.plain li::before{content:none}
   .cols{grid-template-columns:minmax(0,1fr)}
   table.wt,table.wt tbody{display:block}
   table.wt tr:first-child{display:none}
+  table.wt tr,table.wt tr:hover{--el:var(--g-3);--el-gold:var(--gold-3)}
   table.wt tr{display:block;margin-bottom:var(--s-2);padding:var(--s-3);border:var(--bw) solid var(--line);border-radius:var(--r-md);background:var(--box)}
   table.wt tr:hover td{background:none}
   table.wt td{display:block;width:auto;padding:var(--s-0) 0;border:0;white-space:normal!important}

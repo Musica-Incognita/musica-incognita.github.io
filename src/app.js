@@ -121,10 +121,15 @@ const TONES = { black: h => ({ fcl: 'oklch(.30 0 0)', fcd: 'oklch(.84 0 0)', fsl
   ivory: h => ({ fcl: `oklch(.50 .045 ${h})`, fcd: `oklch(.88 .035 ${h})`, fsl: `oklch(.93 .03 ${h})`, fsd: `oklch(.88 .035 ${h})`, ink: true }),
   petrol: h => ({ fcl: `oklch(.45 .08 ${h})`, fcd: `oklch(.80 .08 ${h})`, fsl: `oklch(.45 .085 ${h})`, fsd: `oklch(.45 .085 ${h})` }),
   brown: h => ({ fcl: `oklch(.44 .09 ${h})`, fcd: `oklch(.76 .08 ${h + 5})`, fsl: `oklch(.45 .095 ${h})`, fsd: `oklch(.45 .095 ${h})` }) };
+// échelle de la famille (--f-1 à --f-4) : même clarté que les gris --g-1 à --g-4 de src/style.css, teintée ; la règle des deux
+// niveaux (un élément, deux niveaux au-dessus de son fond) vaut donc entre gris et couleurs. Tons peu colorés : teinte réduite d'autant
+const SCALE = [[.968, .022, .228, .025], [.933, .045, .279, .04], [.897, .07, .328, .05], [.861, .095, .379, .06]];
+const famScale = (h, k = 1) => { const c = (l, t) => `oklch(${l} ${Math.min(t * k, cMax(l, h)).toFixed(3)} ${h})`;
+  return SCALE.map(([l, t, ld, td], i) => `--f-${i + 1}:light-dark(${c(l, t)},${c(ld, td)})`).join(';'); };
 const famVars = c => { const { h, tone, light } = typeof c === 'number' ? { h: c } : c;
-  if (tone) { const t = TONES[tone](h); return `--fcl:${t.fcl};--fcd:${t.fcd};--fsl:${t.fsl};--fsd:${t.fsd};--tbl:${t.fsl};--on-fs:${t.ink ? 'var(--ink)' : 'var(--on-fc)'}`; }
+  if (tone) { const t = TONES[tone](h); return `--fcl:${t.fcl};--fcd:${t.fcd};--fsl:${t.fsl};--fsd:${t.fsd};--on-fs:${t.ink ? 'var(--ink)' : 'var(--on-fc)'};${famScale(h, Math.min(1, t.fcl.split(' ')[1] / .12))}`; }
   const fcl = vivid(.49, .21, h), so = solid(h, light);
-  return `--fcl:${fcl};--fcd:${vivid(.75, .18, h)};--fsl:${so.css};--fsd:${so.css};--tbl:${so.css};--on-fs:${so.ink ? 'var(--ink)' : 'var(--on-fc)'}`; };
+  return `--fcl:${fcl};--fcd:${vivid(.75, .18, h)};--fsl:${so.css};--fsd:${so.css};--on-fs:${so.ink ? 'var(--ink)' : 'var(--on-fc)'};${famScale(h)}`; };
 // couleurs de famille : une feuille de style générée au chargement (règles [data-fam=<famille>]), sans attribut style ;
 // la teinte par défaut (45°) est déclarée dans le :root de src/style.css
 // filet multicolore : les couleurs vives des familles, rangées par teinte à partir du rouge (valeur recopiée dans le :root

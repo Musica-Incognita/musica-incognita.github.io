@@ -24,6 +24,10 @@ chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres �
 - Fiche artiste : titres « Albums incontournables » et « Artistes proches » centrés.
 - Fiche artiste : nom centré en hauteur dans son bandeau quand il n'y a ni groupe ni membre à afficher dessous.
 
+**Contrastes**
+- Boutons, pastilles, badges et lignes en surbrillance ressortent partout de leur fond, en clair et en sombre.
+- Échelles de couleur pour les gris, l'or et chaque famille de styles, aux mêmes niveaux ; texte secondaire plus lisible.
+
 **Mode sombre**
 - Ligne courante des listes (recherche, filtres, menu « Écouter ») bien visible.
 - Liste repliée : recalculée à l'arrivée des polices du site (il pouvait manquer un artiste alors qu'il y avait la place).

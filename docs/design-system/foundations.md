@@ -29,20 +29,20 @@ All the values below are CSS variables from the `:root` block of `src/style.css`
 
 | Token | Light | Dark | Use |
 |---|---|---|---|
-| `--bg` | `#ffffff` | `#121214` | Background of the content, the header and buttons |
-| `--page` | `#f4f4f7` | `#0c0c0e` | Page background (filter column) |
+| `--bg` | `--g-0` | `--g-0` | Background of the content and the header |
+| `--page` | `--g-1` | `--g-1` | Page background (filter column) |
 | `--fg` | `#16161a` | `#ececf0` | Main text |
-| `--mut` | `#62626c` | `#a2a2ae` | Secondary text, counters, labels |
-| `--line` | `#e4e4ea` | `#2a2a31` | Rules, borders of buttons and pills |
-| `--line-strong` | `#8e8e98` | `#686874` | Border of input fields |
-| `--soft` | `#eaeaef` | `#1c1c21` | Hover on quiet buttons |
-| `--menu-on` | `#eaeaef` | `#383842` | Current or hovered row of floating menus (search, filters, “Listen”) |
-| `--box` | `#f4f4f7` | `#18181c` | Quiet backgrounds: infobox, row hover, artist pills, home page band |
-| `--tile` | `#ffffff` | `#2a2a31` | Base of family cards in dark mode |
-| `--input` | `#fff` | `#1a1a1f` | Background of fields and floating menus |
+| `--mut` | `#575761` | `#b2b2be` | Secondary text, counters, labels (readable up to level 4) |
+| `--line` | `--g-3` | `--g-3` | Rules |
+| `--line-strong` | `#82828c` | `#767683` | Border of input fields (contrast of at least 3) |
+| `--el` | depends on the surface | same | Background of an element that must stand out: two levels above its surface |
+| `--menu` | `--g-0` | `--g-1` | Background of floating menus (`--g-4` border) |
+| `--box` | `--g-1` | `--g-1` | Surfaces: information block, home page and page bands, cards, code blocks |
+| `--input` | `--g-0` | `--g-0` | Background of fields |
 | `--link` | `#4a5068` | `#b4b8c8` | Links (neutral slate grey), keyboard focus, ticked boxes, badge of the Filters button; equals `--fc` on the pages of a family, a subgenre or an artist (`main[data-fam]`), in each subgenre of the filtered search (`.fres[data-fam]`) and for the artist of a row in the aggregate ranking (`table.rk td[data-fam]`) |
-| `--gold` | `#8f6200` | `#f0c050` | Star of ranked albums and text of ranking badges |
-| `--goldbg` | `#fff4d6` | `#3a2e10` | Background of ranking badges and of the “Active filters” band |
+| `--gold` | `#8f6200` | `#f0c050` | Star of ranked albums |
+| `--gold-ink` | `#704c00` | `#f0c050` | Text of ranking badges |
+| `--gold-2` to `--gold-4` / `--el-gold` | gold at the lightness of greys 2 to 4 | same | Background of ranking badges (`--el-gold`, follows `--el`) and of the “Active filters” band (`--gold-2`) |
 | `--svc-tidal` / `-ink` | `#000000` / `#ffffff` | `#ffffff` / `#000000` | Tidal listening link (background / text) |
 | `--svc-spotify` / `-ink` | `#1ed760` / `#000000` | same | Spotify listening link |
 | `--svc-youtube` / `-ink` | `#ff0033` / `#ffffff` | same | YouTube Music listening link |
@@ -59,19 +59,24 @@ All the values below are CSS variables from the `:root` block of `src/style.css`
 | `--scrim` | `--shade` at 47% | (identical) | Scrim behind the filter drawer (mobile) |
 | `--logo` | `url(logo.svg)` | `url(logo.svg)` | Logo in front of the site title (the same in both themes) |
 
-Light greys: three clearly distinct levels (perceived difference ΔE OKLab × 100), with no grey in between:
+**Scales.** Greys, gold and each family share the same five levels, at the same lightness; only the hue changes:
 
-| Level | Tokens | Light value | Difference from the previous level |
-|---|---|---|---|
-| Background | `--bg`, `--input`, `--tile` | `#ffffff` | — |
-| Surface | `--page`, `--box` | `#f4f4f7` | 3.2 |
-| Hover | `--soft` | `#eaeaef` | 3.0 (6.2 on white) |
-| Rule | `--line` | `#e4e4ea` | borders only |
+| Level | Grey, light | Grey, dark | Lightness (light / dark) | Family | Use |
+|---|---|---|---|---|---|
+| 0 | `--g-0` `#ffffff` | `#121214` | 1 / 0.18 | — | Content, header, fields |
+| 1 | `--g-1` `#f4f4f7` | `#1c1c20` | 0.968 / 0.228 | `--f-1` | Surfaces: filter column, bands, information block |
+| 2 | `--g-2` `#e8e8ee` | `#28282e` | 0.933 / 0.279 | `--f-2` | Elements on level 0, hovered row, family cards |
+| 3 | `--g-3` `#dcdce4` | `#34343c` | 0.897 / 0.328 | `--f-3` | Elements on level 1, rules |
+| 4 | `--g-4` `#d0d0da` | `#41414b` | 0.861 / 0.379 | `--f-4` | Elements on level 2, menu borders |
 
-`--page` and `--box` have the same value in light mode (filter column and home page band side by side) but not in dark
-mode, where the page is darker than the content and the quiet backgrounds lighter: two tokens for two roles.
-Before December 2026, `#f7f7fa`, `#f4f4f6` and `#f1f1f5` were only 0.9 apart: three nearly identical greys side by side.
-A new grey must be at least 2 away from the existing levels, or reuse one of them.
+**Two-level rule.** An element that must stand out (button, pill, badge, segmented control, counter, highlighted row) is
+always two levels above its background: grey 2 on white, grey 3 on grey 1, grey 4 on a hovered row. One level is only for
+large surfaces. Components never choose their grey: they use `--el`, which each surface declares (“surfaces” block of
+`src/style.css`). A new surface declares its `--el`, and `--el-gold` if it holds ranking badges.
+
+Two levels are at least 1.18 apart in contrast, `--fg`, `--mut` and `--link` keep at least 4.5 on every level, family text (`--fc`) on levels
+0 to 2. `tests/navigateur/test_contrastes.py` checks it on every kind of page, in both themes, on desktop and mobile:
+scales, elements against their background, hovered rows, menus, all the displayed text (WCAG AA), outline of the fields.
 
 ## Family colours
 
@@ -85,11 +90,10 @@ attribute is used.
 |---|---|
 | `--fcl` / `--fcd` | Text and rule colour, light / dark version |
 | `--fsl` / `--fsd` | Fill (solid background) under text, light / dark version |
-| `--tbl` | Base of the background tint in the light theme |
 | `--on-fs` | Colour of the text placed on the fill: `--on-fc` (white) or `--ink` (ink) |
 | `--fc` | `light-dark(--fcl, --fcd)`: card titles, album numbers |
 | `--fs` | `light-dark(--fsl, --fsd)`: band of family cards, caption of the infobox, rule of the family, subgenre and artist bands |
-| `--tint` | Tinted background of the family, subgenre and artist bands (`.ph.fam`): `--mix-tint` (11%) of the colour in `--bg`; dark cards: `--mix-tile` (12%) in `--tile` |
+| `--f-1` to `--f-4` | Scale of the family (`famScale()`), at the lightness of greys 1 to 4: band (1), home page card (2), elements placed on them (3, 4). Chroma reduced for tones that are not very colourful |
 
 **Computing the vivid colours** (`vivid()`, `solid()`):
 - text and rules: lightness 0.49 in light mode, 0.75 in dark mode, with the highest chroma an sRGB screen can display
@@ -235,7 +239,6 @@ Side margin of the content: `--gutter` = `clamp(16px, 3vw, 40px)`. Top margin of
 | `--shadow-pop` | `0 10px 30px`, `--shade` at 13% | Floating menus |
 | `--shadow-drawer` | `2px 0 24px`, `--shade` at 27% | Filter drawer (mobile) |
 | `--ring` | 4 px halo, `--fg` at 8% | Focus of input fields |
-| `--row-hover` | `--fg` at 4% | Background of a hovered album row (`ol.al`) |
 | `--focus-offset` | 2 px | Offset of the focus outline |
 | `--underline-offset` | 3 px | Offset of link underlines |
 | `--link-line` | 45% | Share of the link colour in the permanent underline of grey links in text |

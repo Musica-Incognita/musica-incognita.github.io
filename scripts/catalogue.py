@@ -72,7 +72,7 @@ def body(I, fr):
     H.append(L('<h3>Typography</h3>', '<h3>Typographie</h3>') + ''.join(f'<div class="row"><span class="lab"><code>--t-{t}</code></span><span class="t-{t}">{L('Listen to what you don’t know yet', 'Écoute ce que tu ne connais pas encore')}</span></div>'
                                               for t in ('xs', 'sm', 'ui', 'body', 'lead', 'md', 'lg', 'xl', '2xl', '3xl')))
     H.append(L('<h3>Colours</h3>', '<h3>Couleurs</h3>') + ''.join(f'<div class="row"><span class="lab"><code>--{t}</code></span><span class="sw {t}"></span></div>'
-                                           for t in ('bg', 'page', 'fg', 'mut', 'line', 'line-strong', 'soft', 'box', 'link', 'gold', 'goldbg', 'f-f', 'f-m', 'f-n', 'fs', 'tint')))
+                                           for t in ('g-0', 'g-1', 'g-2', 'g-3', 'g-4', 'fg', 'mut', 'line-strong', 'link', 'gold', 'gold-2', 'gold-3', 'gold-4', 'f-f', 'f-m', 'f-n', 'fs', 'f-1', 'f-2', 'f-3', 'f-4')))
     return ''.join(H)
 
 

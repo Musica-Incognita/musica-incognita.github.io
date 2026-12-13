@@ -7,7 +7,7 @@ lien), mais l'interface est une seule application : le contenu de `<main>` chang
 Les titres ci-dessous donnent la route interne (`#/…`) ; l'adresse visible est le chemin correspondant : `/family/rock/`, etc. Chaque page se termine par le pied
 de page. Si des filtres sont actifs, le bandeau « Filtres actifs » s'affiche en tête de toutes les pages.
 
-La couleur de la page (`--fc`, `--fs`, `--tint`) est celle de la famille concernée : la famille elle-même, celle du
+La couleur de la page (`--fc`, `--fs`, `--f-1` à `--f-4`) est celle de la famille concernée : la famille elle-même, celle du
 sous-genre ou, pour un artiste, celle d'où l'on vient (famille, sous-genre, bloc de la recherche filtrée ou fiche d'un
 autre artiste) s'il en fait partie, sinon celle de son premier sous-genre (`artSub()` ; provenance dans l'entrée
 d'historique, `state.from`, donc gardée au rechargement et par Précédent / Suivant, mais absente d'un lien partagé). L'accueil et le classement utilisent la teinte par défaut (45°).
@@ -87,7 +87,7 @@ Capture : [web-artist.png](screenshots/web-artist.png), [web-artist-dark.png](sc
 2. Tableau `table.rk` : rang, album (titre, année), artiste (lien dans la couleur de sa famille, `td[data-fam]`), positions dans les classements, liens d'écoute dans une
    colonne à part en fin de ligne (`td.lk`), positions séparées par des virgules dans une colonne resserrée
    (`--rk-pos-w`, 30 em) ; toutes les lignes à la hauteur de trois
-   lignes de positions (`--rk-pos-lines`), titre de l'album en `--t-md` ; tableau élargi d'une demi-gouttière de chaque côté (sauf mobile) ; ligne survolée teintée (`--row-hover`, comme tous les `table.wt`).
+   lignes de positions (`--rk-pos-lines`), titre de l'album en `--t-md` ; tableau élargi d'une demi-gouttière de chaque côté (sauf mobile) ; ligne survolée teintée (`--g-2`, comme tous les `table.wt`).
 3. Pagination `nav.pager`, centrée, au-dessus et au-dessous du tableau : un bouton `.btn.sz-sm` par centaine, étiqueté par
    centaine (« 1-100 », « 101-200 »… ; avec des filtres, les rangs globaux couverts, « 3-510 »), page courante en `.solid` avec `aria-current="page"` ; page gardée dans
    l'adresse (`?page=2`), remise à 1 quand les filtres changent. Depuis la barre du bas, retour à celle du haut.

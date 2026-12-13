@@ -7,7 +7,7 @@ preview), but the interface is a single application: the content of `<main>` cha
 The headings below give the internal route (`#/…`); the visible address is the matching path: `/family/rock/`, etc. Every page ends with the
 footer. If filters are active, the “Active filters” band is shown at the top of every page.
 
-The page colour (`--fc`, `--fs`, `--tint`) is that of the family concerned: the family itself, the subgenre's or, for an
+The page colour (`--fc`, `--fs`, `--f-1` to `--f-4`) is that of the family concerned: the family itself, the subgenre's or, for an
 artist, the one the visitor comes from (family, subgenre, block of the filtered search or another artist's page) if the
 artist belongs to it, otherwise that of their first subgenre (`artSub()`; the origin is stored in the history entry,
 `state.from`, so it is kept on reload and through Back / Forward, but absent from a shared link). The home page and the ranking use the default hue (45°).
@@ -87,7 +87,7 @@ Screenshot: [web-artist.png](screenshots/web-artist.png), [web-artist-dark.png](
 2. `table.rk` table: rank, album (title, year), artist (link in their family's colour, `td[data-fam]`), positions in the rankings, listening links in a
    separate column at the end of the row (`td.lk`), positions separated by commas in a narrowed column
    (`--rk-pos-w`, 30 em); every row as high as three
-   lines of positions (`--rk-pos-lines`), album title in `--t-md`; table widened by half a gutter on each side (except on mobile); hovered row tinted (`--row-hover`, like every `table.wt`).
+   lines of positions (`--rk-pos-lines`), album title in `--t-md`; table widened by half a gutter on each side (except on mobile); hovered row tinted (`--g-2`, like every `table.wt`).
 3. Pagination `nav.pager`, centred, above and below the table: one `.btn.sz-sm` button per hundred, labelled by
    hundred (“1-100”, “101-200”…; with filters, the overall ranks covered, “3-510”), current page in `.solid` with `aria-current="page"`; the page is kept in
    the address (`?page=2`) and reset to 1 when the filters change. From the bottom bar, back to the top one.

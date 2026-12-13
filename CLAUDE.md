@@ -97,7 +97,8 @@ where the artists come from, supporting files, procedures). Rules not to forget:
   load and on every Back / Forward; `?lang=` stays there if it was present (`saveUrl()`). Composition: seed codes everywhere (`f`, `fx`, `m`, `nb`, `u` = not verified;
   `comp` field), as words in the API.
 - One fixed colour per family (`FAM_COLOR`: oklch hue, or black/brown/burgundy/olive/petrol/slate/beige tone, one range per home page column) carried over to its pages; dark mode through `light-dark()`. `--fc` for
-  text and rules, `--fs` for fills under white text, `--tint` for backgrounds.
+  text and rules, `--fs` for fills under white text, `--f-1` to `--f-4` for backgrounds.
+- Colour scales: greys `--g-0` to `--g-4`, families `--f-1` to `--f-4`, gold `--gold-2` to `--gold-4`, same lightness at the same level. An element that must stand out (button, pill, highlighted row…) is always **two levels** above its background, in light and dark mode: use `--el`, declared by each surface, never a grey chosen by hand (`docs/design-system/foundations.md`; checked by `test_contrastes.py`).
 - Design system: described in `docs/design-system/` (foundations, components, pages, web, mobile, findings,
   screenshots): update it after a change of style. Family colours: `data-fam` attribute (generated style sheet). Only measured values: `--band-h` and `--foot-h` (heights of the band and the footer, written as `:root` tokens in the `#dyn` style sheet by `src/app.js`). Tokens are the CSS variables of the `:root` block of `src/style.css`. No hard-coded value and no
   `style` attribute: scales `--s-*` (4px steps), `--t-*`, `--r-sm/md/lg/pill`, `--ctl-h-*`, `--icon-*`, `--check-*`,
@@ -152,7 +153,7 @@ where the artists come from, supporting files, procedures). Rules not to forget:
   gets a test there.
 - Interface tests: `tests/navigateur/` (Playwright, `unittest`; shared tools in `commun.py`: site served by
   `scripts/server.py`, fresh page for each test, failure on any JavaScript error). Navigation and history, old links leading to 404,
-  filters, multiple-choice lists, search (ARIA), languages (loading, plurals), theme, “Listen” button, mobile drawer, filter column, world map. No `__init__.py`:
+  filters, multiple-choice lists, search (ARIA), languages (loading, plurals), theme, “Listen” button, mobile drawer, filter column, world map, contrast (light and dark). No `__init__.py`:
   unit test discovery does not go into it. Run by `check.py` and by GitHub Actions before every
   publication (a failure blocks publication), or on their own: `python3 -m unittest discover -s tests/navigateur` (site
   built beforehand). Version pinned in `tests/navigateur/requirements.txt`; local installation:

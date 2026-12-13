@@ -98,7 +98,8 @@ ne pas oublier :
   chargement et à chaque Précédent / Suivant ; `?lang=` y reste s'il était présent (`saveUrl()`). Composition : codes des seeds partout (`f`, `fx`, `m`, `nb`, `u` = non vérifiée ;
   champ `comp`), en mots dans l'API.
 - Une couleur fixe par famille (`FAM_COLOR` : teinte oklch, ou ton noir/marron/bordeaux/olive/pétrole/ardoise/beige, gamme par colonne de l’accueil) reprise sur ses pages ; mode sombre via `light-dark()`. `--fc` pour le
-  texte et les filets, `--fs` pour les aplats sous texte blanc, `--tint` pour les fonds.
+  texte et les filets, `--fs` pour les aplats sous texte blanc, `--f-1` à `--f-4` pour les fonds.
+- Échelles de couleur : gris `--g-0` à `--g-4`, familles `--f-1` à `--f-4`, or `--gold-2` à `--gold-4`, même clarté pour un même niveau. Un élément qui doit ressortir (bouton, pastille, ligne en surbrillance…) est toujours **deux niveaux** au-dessus de son fond, en clair et en sombre : utiliser `--el`, déclaré par chaque surface, jamais un gris choisi à la main (`docs/design-system/foundations.fr.md` ; vérifié par `test_contrastes.py`).
 - Design system : décrit dans `docs/design-system/` (fondations, composants, pages, web, mobile, constats,
   captures) : le mettre à jour après un changement de style. Couleurs de famille : attribut `data-fam` (feuille générée). Seules valeurs mesurées : `--band-h` et `--foot-h` (hauteurs du bandeau et du pied de page, écrites en tokens de `:root` dans la feuille `#dyn` par `src/app.js`). Les tokens sont les variables CSS du bloc `:root` de `src/style.css`. Aucune valeur en dur ni
   attribut `style` : échelles `--s-*` (pas de 4px), `--t-*`, `--r-sm/md/lg/pill`, `--ctl-h-*`, `--icon-*`, `--check-*`,
@@ -153,7 +154,7 @@ ne pas oublier :
   reçoit un test.
 - Tests d'interface : `tests/navigateur/` (Playwright, `unittest` ; outils communs dans `commun.py` : site servi par
   `scripts/server.py`, page neuve par test, échec sur toute erreur JavaScript). Navigation et historique, anciens liens en 404,
-  filtres, listes à choix multiples, recherche (ARIA), langues (chargement, pluriels), thème, bouton « Écouter », tiroir mobile, colonne des filtres, carte du monde. Pas de `__init__.py` : la
+  filtres, listes à choix multiples, recherche (ARIA), langues (chargement, pluriels), thème, bouton « Écouter », tiroir mobile, colonne des filtres, carte du monde, contrastes (clair et sombre). Pas de `__init__.py` : la
   découverte des tests unitaires ne les parcourt pas. Lancés par `check.py` et par GitHub Actions avant chaque
   publication (un échec bloque la publication), ou seuls : `python3 -m unittest discover -s tests/navigateur` (site
   construit au préalable). Version épinglée dans `tests/navigateur/requirements.txt` ; installation locale :

@@ -29,20 +29,20 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 
 | Token | Clair | Sombre | Usage |
 |---|---|---|---|
-| `--bg` | `#ffffff` | `#121214` | Fond du contenu, de l'en-tête, des boutons |
-| `--page` | `#f4f4f7` | `#0c0c0e` | Fond de la page (colonne des filtres) |
+| `--bg` | `--g-0` | `--g-0` | Fond du contenu et de l'en-tête |
+| `--page` | `--g-1` | `--g-1` | Fond de page (colonne des filtres) |
 | `--fg` | `#16161a` | `#ececf0` | Texte principal |
-| `--mut` | `#62626c` | `#a2a2ae` | Texte secondaire, compteurs, libellés |
-| `--line` | `#e4e4ea` | `#2a2a31` | Filets, bordures de boutons et pastilles |
-| `--line-strong` | `#8e8e98` | `#686874` | Bordure des champs de saisie |
-| `--soft` | `#eaeaef` | `#1c1c21` | Survol des boutons discrets |
-| `--menu-on` | `#eaeaef` | `#383842` | Ligne courante ou survolée des menus flottants (recherche, filtres, « Écouter ») |
-| `--box` | `#f4f4f7` | `#18181c` | Fonds discrets : infobox, survol des lignes, pastilles d'artistes, bandeau d'accueil |
-| `--tile` | `#ffffff` | `#2a2a31` | Base des cartes de famille en sombre |
-| `--input` | `#fff` | `#1a1a1f` | Fond des champs et des menus flottants |
+| `--mut` | `#575761` | `#b2b2be` | Texte secondaire, compteurs, libellés (lisible jusqu'au niveau 4) |
+| `--line` | `--g-3` | `--g-3` | Filets |
+| `--line-strong` | `#82828c` | `#767683` | Bordure des champs (contraste d'au moins 3) |
+| `--el` | selon la surface | idem | Fond d'un élément qui doit ressortir : deux niveaux au-dessus de sa surface |
+| `--menu` | `--g-0` | `--g-1` | Fond des menus flottants (bordure `--g-4`) |
+| `--box` | `--g-1` | `--g-1` | Surfaces : bloc d'informations, bandeaux d'accueil et de page, cartes, blocs de code |
+| `--input` | `--g-0` | `--g-0` | Fond des champs |
 | `--link` | `#4a5068` | `#b4b8c8` | Liens (gris ardoise neutre), focus clavier, cases cochées, badge du bouton Filtres ; vaut `--fc` sur les pages d'une famille, d'un sous-genre ou d'un artiste (`main[data-fam]`), dans chaque sous-genre de la recherche filtrée (`.fres[data-fam]`) et pour l'artiste d'une ligne du classement agrégé (`table.rk td[data-fam]`) |
-| `--gold` | `#8f6200` | `#f0c050` | Étoile des albums classés et texte des badges de classement |
-| `--goldbg` | `#fff4d6` | `#3a2e10` | Fond des badges de classement et du bandeau « Filtres actifs » |
+| `--gold` | `#8f6200` | `#f0c050` | Étoile des albums classés |
+| `--gold-ink` | `#704c00` | `#f0c050` | Texte des badges de classement |
+| `--gold-2` à `--gold-4` / `--el-gold` | or à la clarté des gris 2 à 4 | idem | Fond des badges de classement (`--el-gold`, suit `--el`) et du bandeau « Filtres actifs » (`--gold-2`) |
 | `--svc-tidal` / `-ink` | `#000000` / `#ffffff` | `#ffffff` / `#000000` | Lien d'écoute Tidal (fond / texte) |
 | `--svc-spotify` / `-ink` | `#1ed760` / `#000000` | idem | Lien d'écoute Spotify |
 | `--svc-youtube` / `-ink` | `#ff0033` / `#ffffff` | idem | Lien d'écoute YouTube Music |
@@ -59,19 +59,24 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 | `--scrim` | `--shade` à 47 % | (identique) | Voile derrière le tiroir des filtres (mobile) |
 | `--logo` | `url(logo.svg)` | `url(logo.svg)` | Logo devant le titre du site (le même dans les deux thèmes) |
 
-Gris clairs : trois paliers nettement distincts (écart perçu ΔE OKLab × 100), pas de gris intermédiaire :
+**Échelles.** Les gris, l'or et chaque famille ont les mêmes cinq niveaux, à la même clarté ; seule la teinte change :
 
-| Palier | Tokens | Valeur claire | Écart avec le palier précédent |
-|---|---|---|---|
-| Fond | `--bg`, `--input`, `--tile` | `#ffffff` | — |
-| Surface | `--page`, `--box` | `#f4f4f7` | 3,2 |
-| Survol | `--soft` | `#eaeaef` | 3,0 (6,2 sur blanc) |
-| Filet | `--line` | `#e4e4ea` | bordures seulement |
+| Niveau | Gris clair | Gris sombre | Clarté (clair / sombre) | Famille | Usage |
+|---|---|---|---|---|---|
+| 0 | `--g-0` `#ffffff` | `#121214` | 1 / 0,18 | — | Contenu, en-tête, champs |
+| 1 | `--g-1` `#f4f4f7` | `#1c1c20` | 0,968 / 0,228 | `--f-1` | Surfaces : colonne des filtres, bandeaux, bloc d'informations |
+| 2 | `--g-2` `#e8e8ee` | `#28282e` | 0,933 / 0,279 | `--f-2` | Éléments sur le niveau 0, ligne survolée, cartes de famille |
+| 3 | `--g-3` `#dcdce4` | `#34343c` | 0,897 / 0,328 | `--f-3` | Éléments sur le niveau 1, filets |
+| 4 | `--g-4` `#d0d0da` | `#41414b` | 0,861 / 0,379 | `--f-4` | Éléments sur le niveau 2, bordure des menus |
 
-`--page` et `--box` ont la même valeur en clair (colonne des filtres et bandeau d'accueil côte à côte) mais pas en
-sombre, où la page est plus foncée que le contenu et les fonds discrets plus clairs : deux tokens pour deux rôles.
-Avant décembre 2026, `#f7f7fa`, `#f4f4f6` et `#f1f1f5` n'étaient séparés que de 0,9 : trois gris presque identiques
-côte à côte. Un nouveau gris doit s'écarter d'au moins 2 des paliers existants, ou réutiliser l'un d'eux.
+**Règle des deux niveaux.** Un élément qui doit ressortir (bouton, pastille, badge, contrôle segmenté, compteur, ligne en
+surbrillance) est toujours deux niveaux au-dessus de son fond : gris 2 sur blanc, gris 3 sur gris 1, gris 4 sur une ligne
+survolée. Un seul niveau est réservé aux grandes surfaces. Les composants ne choisissent jamais leur gris : ils prennent
+`--el`, que chaque surface déclare (bloc « surfaces » de `src/style.css`). Une nouvelle surface déclare son `--el`, et `--el-gold` si elle porte des badges de classement.
+
+Deux niveaux ont au moins 1,18 de contraste entre eux ; `--fg`, `--mut` et `--link` gardent au moins 4,5 sur tous les niveaux, le texte de
+famille (`--fc`) sur les niveaux 0 à 2. `tests/navigateur/test_contrastes.py` le vérifie sur chaque sorte de page, dans les deux thèmes, sur
+ordinateur et mobile : échelles, éléments sur leur fond, lignes survolées, menus, tout le texte affiché (WCAG AA), contour des champs.
 
 ## Couleurs de famille
 
@@ -86,11 +91,10 @@ classement) sont déclarées dans le `:root` de `src/style.css`. Aucun attribut 
 |---|---|
 | `--fcl` / `--fcd` | Couleur de texte et de filet, version claire / sombre |
 | `--fsl` / `--fsd` | Aplat (fond plein) sous texte, version claire / sombre |
-| `--tbl` | Base de la teinte de fond en thème clair |
 | `--on-fs` | Couleur du texte posé sur l'aplat : `--on-fc` (blanc) ou `--ink` (encre) |
 | `--fc` | `light-dark(--fcl, --fcd)` : titres de cartes, numéros d'albums |
 | `--fs` | `light-dark(--fsl, --fsd)` : bandeau des cartes de famille, légende de l'infobox, filet des bandeaux de famille, sous-genre et artiste |
-| `--tint` | Fond teinté des bandeaux de famille, sous-genre et artiste (`.ph.fam`) : `--mix-tint` (11 %) de la couleur dans `--bg` ; cartes en sombre : `--mix-tile` (12 %) dans `--tile` |
+| `--f-1` à `--f-4` | Échelle de la famille (`famScale()`), à la clarté des gris 1 à 4 : bandeau (1), carte de l'accueil (2), éléments posés dessus (3, 4). Chroma réduite pour les tons peu colorés |
 
 **Calcul des couleurs vives** (`vivid()`, `solid()`) :
 - texte et filets : clarté 0,49 en clair, 0,75 en sombre, avec la chroma la plus forte que l'écran sRGB affiche
@@ -237,7 +241,6 @@ Marge latérale du contenu : `--gutter` = `clamp(16px, 3vw, 40px)`. Marge haute 
 | `--shadow-pop` | `0 10px 30px`, `--shade` à 13 % | Menus flottants |
 | `--shadow-drawer` | `2px 0 24px`, `--shade` à 27 % | Tiroir des filtres (mobile) |
 | `--ring` | halo de 4 px, `--fg` à 8 % | Focus des champs de saisie |
-| `--row-hover` | `--fg` à 4 % | Fond d'une ligne d'album survolée (`ol.al`) |
 | `--focus-offset` | 2 px | Décalage du contour de focus |
 | `--underline-offset` | 3 px | Décalage du soulignement des liens |
 | `--link-line` | 45 % | Part de la couleur du lien dans le soulignement permanent des liens gris du texte |
