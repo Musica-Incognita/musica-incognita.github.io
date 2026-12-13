@@ -282,6 +282,7 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--cap-h` | calcul | calcul | Hauteur de cette légende, retirée du bloc avant le partage |
 | `--v-lines` | 1 | 1 | Lignes de texte réservées par valeur de l'infobox de la fiche artiste (2 sur `tr.l2`) |
 | `--crumb-shift` | `--gutter` / -2 | idem | Retrait du fil d'Ariane à gauche du titre dans les bandeaux de page |
+| `--alb-p` | ½ `--gutter` | `--gutter` | Marge intérieure de la liste d'albums de la fiche artiste |
 | `--set-w` | 288 px | 288 px | Menu « Paramètres », même largeur dans toutes les langues (la plus longue, l'espagnol, sur une ligne par réglage) |
 | `--rk-pos-w` | 30 em | (cartes) | Colonne « Positions dans les classements » du classement agrégé |
 | `--rk-pos-lines` | 3 | (cartes) | Hauteur minimale d'une ligne du classement agrégé, en lignes de positions |

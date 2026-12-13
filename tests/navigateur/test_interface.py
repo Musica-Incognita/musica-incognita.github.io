@@ -211,6 +211,18 @@ class Interface(PageTest):
         self.assertAlmostEqual(gauche, droite, delta=1)
         self.assertEqual({round(x["x"]) for x in l if x["y"] != l[0]["y"]} & {round(l[0]["x"])}, {round(l[0]["x"])})
 
+    def test_albums_sur_toute_la_largeur(self):
+        # fiche artiste : lignes d'un bord à l'autre de la zone, contenu en retrait égal des deux côtés
+        for largeur, retrait in ((1400, 20), (390, 16)):
+            self.page.set_viewport_size({"width": largeur, "height": 900})
+            self.open("/artist/bob-dylan/?lang=fr")
+            g, d, l, r, n, e = self.js("""(() => { const b = s => document.querySelector(s).getBoundingClientRect(), x = innerWidth > 800;
+              const li = b('.art-s ol.al li'), s = getComputedStyle(document.querySelector('.art-s ol.al li'), '::before');
+              return [x ? b('aside').right : 0, x ? b('.infobox').left : innerWidth, li.left, li.right, parseFloat(s.left), li.right - b('.art-s ol.al li .ls').right]; })()""")
+            self.assertLessEqual(max(abs(g - l), abs(d - r)), 1, largeur)
+            self.assertEqual([round(n), round(e)], [retrait, retrait], largeur)
+            self.assertLessEqual(self.js("document.documentElement.scrollWidth - innerWidth"), 0)
+
     def test_graisses(self):
         # petits textes à 400 ou plus, sauf le fil d'ariane ; <b> à 600, nom du site à 400
         self.open("/?lang=fr")

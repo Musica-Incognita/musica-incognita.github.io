@@ -304,6 +304,8 @@ Variantes :
 ## Listes d'albums numérotées `ol.al`
 - Une ligne par album, filet bas `--line`, retrait gauche `--s-7`.
 - Numéro en Archivo 700 `--t-lead`, couleur de la famille `--fc`, aligné à droite sur `--s-5`.
+- Fiche artiste : la liste prend toute la largeur de sa zone, jusqu'à la colonne des filtres et à l'infobox (les bords de l'écran sur mobile) ; filets et fond de
+  survol vont jusqu'aux bords, le contenu garde `--alb-p` de chaque côté, le numéro aligné sur le titre de la section (à gauche).
 - Ligne en grille : album (`.al-t` : titre, année, artiste…) à gauche, liens d'écoute en fin de ligne, centrés
   verticalement sur l'album et sa ligne de classements, comme le numéro (zones `grid-template-areas`, `align-self:center` ; sur mobile, sur la ligne de l'album, classements
   sur toute la largeur) ; fond
