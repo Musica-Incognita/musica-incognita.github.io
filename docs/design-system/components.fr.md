@@ -310,7 +310,7 @@ Variantes :
   verticalement sur l'album et sa ligne de classements, comme le numéro (zones `grid-template-areas`, `align-self:center` ; sur mobile, sur la ligne de l'album, classements
   sur toute la largeur) ; fond
   `--g-2` au survol, ses boutons en `--g-4`.
-- Titre en `--t-lead` 500 (italique annulé), année, ★, liens d'écoute ; sur la fiche artiste, badges de classement
+- Titre en `--t-lead` 500 (italique annulé ; sur la fiche artiste, `--t-lg` 600), année, ★, liens d'écoute ; sur la fiche artiste, badges de classement
   sur une deuxième ligne `.al-c` (flex, écart `--s-1`), masquée au départ : l'étoile est un bouton `button.star`
   (`aria-expanded`, `aria-controls`) qui l'affiche ou la masque ; étoile pleine au survol et quand la ligne est visible.
 - Variante `.plain` (discographie de base d'un sous-genre) : sans numéros (retrait `--s-2`) ;

@@ -308,7 +308,7 @@ Variants:
   on the album and its line of rankings, like the number (`grid-template-areas` areas, `align-self:center`; on mobile, on the album's line, with the rankings
   across the full width);
   `--g-2` background on hover, its buttons in `--g-4`.
-- Title in `--t-lead` 500 (italics cancelled), year, ★, listening links; on the artist page, ranking badges on a second
+- Title in `--t-lead` 500 (italics cancelled; on the artist page, `--t-lg` 600), year, ★, listening links; on the artist page, ranking badges on a second
   line `.al-c` (flex, `--s-1` gap), hidden at first: the star is a `button.star`
   (`aria-expanded`, `aria-controls`) that shows or hides it; solid star on hover and when the line is visible.
 - `.plain` variant (core discography of a subgenre): no numbers (`--s-2` indent);

@@ -487,6 +487,7 @@ h3.sec{margin-left:var(--crumb-shift)}
 #albMore{margin-left:calc(var(--alb-p) - var(--gutter))}
 .art-s .al-t{font-weight:var(--fw-light)}  /* année ; le titre a sa graisse */
 .art-s ol.al i,.art-s ol.al li::before{font-size:var(--t-lg)}
+.art-s ol.al i{font-weight:var(--fw-semibold)}
 /* ---------- carte générique : bande de titre à l'aplat de la famille, corps sur fond --box (modèle de l'infobox) ---------- */
 .card{overflow:hidden;border:var(--bw) solid var(--line);border-radius:var(--k-r,var(--r-md));background:var(--box)}
 .card>.card-h{margin:0;padding:var(--k-py,var(--s-3)) var(--k-px,var(--s-4));background:var(--fs);color:var(--on-fs);font:var(--fw-semibold) var(--k-fs,var(--t-md))/var(--lh-snug) var(--disp);letter-spacing:var(--tr-title)}

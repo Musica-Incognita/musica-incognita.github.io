@@ -24,7 +24,7 @@ number counts the commits published since that tag (see the site's â€œSettingsâ€
 - Buttons, fields and pills slightly less rounded.
 
 **Text weight**
-- Buttons, links and headings one step lighter (400, 500, 600 and 700); introductions and breadcrumb at 300. Running text stays at 400.
+- Buttons, links and headings one step lighter (400, 500, 600 and 700), except album titles on the artist page (600); introductions and breadcrumb at 300. Running text stays at 400.
 
 **Links**
 - Links in a family's colour are in medium weight in every family (metal alone had bold links).
