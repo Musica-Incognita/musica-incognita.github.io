@@ -125,7 +125,7 @@ where the artists come from, supporting files, procedures). Rules not to forget:
   of “Musica Incognita”: download again with `text=` if the name changes) (`src/static/assets/fonts/*.woff2`, `@font-face` at the top of `src/style.css`,
   OFL license): no Google Fonts and no other request to a third party. An extra weight or alphabet is
   downloaded from the Google Fonts API (CSS2, generic user agent) and added to the `@font-face` rules.
-- Version number x.y.z in the “Settings” menu (`#setver`), computed by `site_version()`
+- Version number x.y.z in the “Settings” drawer (`#setver`), computed by `site_version()`
   in `build.py` (`stats.version`): x.y = last git tag `vX.Y.0` (v1.0.0 = move to GitHub Pages), z = commits
   since that tag. x or y only increases by merging a version branch into `main`, with an annotated `vX.Y.0` tag
   on the merge commit (see “Releasing”).

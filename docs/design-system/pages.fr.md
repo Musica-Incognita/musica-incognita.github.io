@@ -19,7 +19,7 @@ d'historique, `state.from`, donc gardée au rechargement et par Précédent / Su
 2. Mur des familles : trois colonnes fixes de sept cartes `.portal`, chacune dans sa couleur.
 
 Capture : [web-home.png](screenshots/web-home.png), [web-home-dark.png](screenshots/web-home-dark.png),
-[mobile-home.png](screenshots/mobile-home.png).
+[mobile-home.png](screenshots/mobile-home.png), [mobile-home-collapsed.png](screenshots/mobile-home-collapsed.png).
 
 ## Recherche filtrée (accueil avec filtres)
 1. Titre « Recherche filtrée » et résumé des filtres avec le nombre d'artistes.
@@ -125,7 +125,7 @@ Capture : [web-ranking.png](screenshots/web-ranking.png), [mobile-ranking.png](s
 3. Tableaux `table.wt` : sources (MusicBrainz, Wikipédia, gueuleuses.com, liens d'écoute), classements d'albums (lien
    vers chaque liste, adresse dans `data/chart-lists.json`), licences.
 
-Liens vers cette page : pied de page de toutes les pages (`.foot-nav`) et menu « Paramètres ». Numéro de version dans le menu « Paramètres » (« Version x.y.z » : `stats.version`, calculé par `site_version()` dans `build.py` à partir des tags git). Pas
+Liens vers cette page : pied de page de toutes les pages (`.foot-nav`) et tiroir « Paramètres ». Numéro de version dans le tiroir « Paramètres » (« Version x.y.z » : `stats.version`, calculé par `site_version()` dans `build.py` à partir des tags git). Pas
 d'explication du calcul du classement ici non plus.
 
 ## API `#/api` (`/api/`)

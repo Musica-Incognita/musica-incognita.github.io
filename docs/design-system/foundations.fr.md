@@ -17,7 +17,7 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 
 ## Thèmes
 
-- `color-scheme: light dark` : le thème suit le système (« Auto », par défaut). Le menu « Paramètres » de l'en-tête
+- `color-scheme: light dark` : le thème suit le système (« Auto », par défaut). Le tiroir « Paramètres » de l'en-tête
   force un thème (« Clair », « Sombre » : `data-theme="light"` ou `"dark"` sur `<html>`, mémorisé dans `localStorage`
   sous `mi-theme` ; « Auto » retire les deux).
 - Chaque couleur neutre est écrite `light-dark(<clair>, <sombre>)`.

@@ -19,7 +19,7 @@ artist belongs to it, otherwise that of their first subgenre (`artSub()`; the or
 2. Wall of families: three fixed columns of seven `.portal` cards, each in its colour.
 
 Screenshot: [web-home.png](screenshots/web-home.png), [web-home-dark.png](screenshots/web-home-dark.png),
-[mobile-home.png](screenshots/mobile-home.png).
+[mobile-home.png](screenshots/mobile-home.png), [mobile-home-collapsed.png](screenshots/mobile-home-collapsed.png).
 
 ## Filtered search (home page with filters)
 1. Title “Filtered search” and summary of the filters with the number of artists.
@@ -125,7 +125,7 @@ Screenshot: [web-ranking.png](screenshots/web-ranking.png), [mobile-ranking.png]
 3. `table.wt` tables: sources (MusicBrainz, Wikipedia, gueuleuses.com, listening links), album rankings (link
    to each list, address in `data/chart-lists.json`), licenses.
 
-Links to this page: footer of every page (`.foot-nav`) and “Settings” menu. Version number in the “Settings” menu (“Version x.y.z”: `stats.version`, computed by `site_version()` in `build.py` from the git tags). No
+Links to this page: footer of every page (`.foot-nav`) and “Settings” drawer. Version number in the “Settings” drawer (“Version x.y.z”: `stats.version`, computed by `site_version()` in `build.py` from the git tags). No
 explanation of the ranking calculation here either.
 
 ## API `#/api` (`/api/`)

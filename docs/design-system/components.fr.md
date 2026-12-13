@@ -117,7 +117,7 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
   (mobile), « Fermer » (tiroir), « Réinitialiser les filtres » (pleine largeur, dans le pied fixe de la colonne des filtres `.side-foot`, toujours actif).
 
 ### Contrôle segmenté `.lsw`
-- Même fond et même contour que les boutons, hauteur `--control-h` (`.sz-sm` dans le menu « Paramètres »), Inter 500 `--t-sm`,
+- Même fond et même contour que les boutons, hauteur `--control-h` (`.sz-sm` dans le tiroir « Paramètres »), Inter 500 `--t-sm`,
   approche 0,04 em. Thème (`#themesw` : « Auto », « Clair », « Sombre ») ; langue (`#langsw` : un bouton par langue,
   code en capitales « EN », « FR », nom de la langue au survol, généré par `app.js` depuis la liste des langues ;
   au-delà de cinq ou six langues, à remplacer par une liste dans le menu).
@@ -134,6 +134,8 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
 - En bas, `.setfoot` sous un filet `--line` : lien « À propos » et numéro de version (`--mut`), `--t-ui`.
 - Reste ouvert après un choix (fermé en suivant « À propos ») ; fermé par « Fermer », Échap ou le voile, focus rendu au bouton. Tant qu'il est ouvert, le
   reste de la page est hors d'atteinte (`inert`) ; le focus va sur « Fermer ». Hors de l'en-tête dans le HTML (il resterait sinon sous le voile).
+
+Capture : [web-settings.png](screenshots/web-settings.png).
 
 ### « Remonter en haut » `.btn.ic.totop`
 - Sur toutes les pages, en bas à droite : rond, flèche, ombre `--shadow-pop`, `--s-1` de plus que les autres boutons (44 px, 48 sur mobile).
@@ -187,7 +189,7 @@ Variantes :
   nom complet du classement au survol.
 - **Liens d'écoute** `.ls` : sans service choisi, un bouton `.lsm` « ▶ Écouter » qui ouvre le menu des services ;
   service choisi (mémorisé, `mi-listen`) : lien `.lsgo` « ▶ Tidal » (recherche artiste + album), seul : on change de
-  service dans le menu « Paramètres ». Lien aux couleurs du service (`--svc-<service>`, texte `--svc-<service>-ink`)
+  service dans le tiroir « Paramètres ». Lien aux couleurs du service (`--svc-<service>`, texte `--svc-<service>-ink`)
   au survol seulement ; pastille habituelle sinon. Puis bouton « Copier » (icône deux feuilles). Icône au trait `--t-xs` centrée
   verticalement sur le texte (`inline-flex`). **Survol** :
   pastille pleine `--fg`. Après copie : coche et bordure `--fg` (`.ok`) pendant 1,5 s, ou croix en cas d'échec.

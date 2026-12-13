@@ -126,7 +126,7 @@ ne pas oublier :
   de « Musica Incognita » : à retélécharger avec `text=` si le nom change) (`src/static/assets/fonts/*.woff2`, `@font-face` en tête de `src/style.css`,
   licence OFL) : pas de Google Fonts ni d'autre requête vers un tiers. Une graisse ou un alphabet en plus se
   télécharge depuis l'API Google Fonts (CSS2, agent utilisateur générique) et s'ajoute aux `@font-face`.
-- Numéro de version x.y.z dans le menu « Paramètres » (`#setver`), calculé par `site_version()`
+- Numéro de version x.y.z dans le tiroir « Paramètres » (`#setver`), calculé par `site_version()`
   dans `build.py` (`stats.version`) : x.y = dernier tag git `vX.Y.0` (v1.0.0 = passage sur GitHub Pages), z = commits
   depuis ce tag. x ou y n'augmente que par la fusion d'une branche de version dans `main`, avec un tag annoté `vX.Y.0`
   sur le commit de fusion (voir « Mise en production »).

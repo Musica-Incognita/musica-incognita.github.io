@@ -30,7 +30,7 @@ Ce dossier décrit le design system du site. Il est né d'un état des lieux (d�
   (couleur de la famille sur ses pages) ; or pour les albums classés (★). Thème clair et sombre par `light-dark()`.
 - **Typographie** : Archivo (600, 700, 800) pour les titres, Inter pour le texte, toutes deux hébergées avec le site (`src/static/assets/fonts/`, licence SIL OFL 1.1).
 - **Mise en page** : barre du haut, colonne de filtres à gauche, contenu à droite ; chaque page s'ouvre sur un bandeau
-  teinté de la couleur de sa famille. Sur mobile, les filtres passent dans un tiroir et les tableaux deviennent des fiches.
+  teinté de la couleur de sa famille. Les paramètres s'ouvrent dans un tiroir à droite. Sur mobile, les filtres passent dans un tiroir et les tableaux deviennent des fiches.
 - **Règle de fabrication** : pas de valeur en dur ni d'attribut `style` dans le code, seulement les tokens du `:root`.
   Les couleurs de famille passent par l'attribut `data-fam` et une feuille de style générée.
 
@@ -62,4 +62,6 @@ défilement :
 | `web-ranking.png` | `/ranking/` | 1400 × 1000 | clair |
 | `mobile-home.png`, `mobile-subgenre.png`, `mobile-artist.png`, `mobile-ranking.png` | mêmes pages | 400 × 1000 | clair |
 | `mobile-filter-drawer.png` | `/`, bouton Filtres ouvert | 400 × 1000 | clair |
+| `mobile-home-collapsed.png` | `/`, bandeau replié | 400 × 1000 | clair |
+| `web-settings.png` | `/`, tiroir « Paramètres » ouvert | 1400 × 1000 | clair |
 | `docs/screenshots/home-en.png`, `home-fr.png` (les deux README) | `/?lang=en`, `/?lang=fr` | 1400 × 1100 | clair |

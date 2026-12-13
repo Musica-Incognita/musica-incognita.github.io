@@ -17,7 +17,7 @@ All the values below are CSS variables from the `:root` block of `src/style.css`
 
 ## Themes
 
-- `color-scheme: light dark`: the theme follows the system (“Auto”, the default). The “Settings” menu in the header
+- `color-scheme: light dark`: the theme follows the system (“Auto”, the default). The “Settings” drawer in the header
   forces a theme (“Light”, “Dark”: `data-theme="light"` or `"dark"` on `<html>`, remembered in `localStorage`
   under `mi-theme`; “Auto” removes both).
 - Every neutral colour is written `light-dark(<light>, <dark>)`.

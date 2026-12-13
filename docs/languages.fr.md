@@ -43,7 +43,7 @@ données (`DATA_LANG`) sont fixées en tête de `scripts/build.py`.
 - Le script de démarrage des pages (`src/lang.js`, inséré par `build.py`) choisit la langue : `?lang=`, sinon le
   dernier choix (`localStorage` `mi-lang`), sinon une langue du navigateur, sinon la langue par défaut. Il ne charge
   que ce fichier, en parallèle de la base et du code. Une autre langue est chargée au premier clic sur son bouton.
-- Le sélecteur (`#langsw`, contrôle segmenté du menu « Paramètres ») a un bouton par langue, généré depuis la liste des langues.
+- Le sélecteur (`#langsw`, contrôle segmenté du tiroir « Paramètres ») a un bouton par langue, généré depuis la liste des langues.
 - Les pages construites (titre, description, image d'aperçu) sont dans la langue par défaut : une adresse sert toutes
   les langues.
 
@@ -54,7 +54,7 @@ données (`DATA_LANG`) sont fixées en tête de `scripts/build.py`.
 2. `data/i18n/<code>.json` : même structure que `data/i18n/en.json` (familles, sous-genres, pays, classements).
 3. `python3 scripts/check.py` : traductions complètes (« Traductions de l'interface », « traductions manquantes »
    des données), puis vérification visuelle avec `?lang=<code>`.
-4. Au-delà de cinq ou six langues, le sélecteur en boutons ne tiendra plus dans le menu « Paramètres » : le
+4. Au-delà de cinq ou six langues, le sélecteur en boutons ne tiendra plus dans le tiroir « Paramètres » : le
    remplacer alors par une liste.
 5. `python3 scripts/enrich.py wiki` : les articles Wikipédia des artistes dans la nouvelle langue (lien de la fiche) ;
    le cache note ses langues, une langue nouvelle fait redemander tous les artistes (quelques minutes).

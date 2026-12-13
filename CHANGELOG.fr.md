@@ -3,9 +3,25 @@
 *[English](CHANGELOG.md) · Français*
 
 Évolutions de Musica Incognita, version par version. Le numéro x.y vient du dernier tag git `vX.Y.0` ; le troisième
-chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres » du site).
+chiffre compte les commits publiés depuis ce tag (voir les paramètres du site).
 
-## 3.1.x (publiée en continu depuis le 2026-12-13)
+## 3.2.0 (2026-12-13)
+
+**Paramètres**
+- Nouveau tiroir venu de la droite sur tous les écrans, à la place du petit menu : chaque réglage sous son titre, sur toute la largeur, « À propos » et
+  le numéro de version en bas. Fermé par « Fermer », Échap ou un clic à côté.
+- Nouveau réglage : bandeau d'accueil, déplié ou replié.
+
+**Accueil**
+- Bandeau repliable sur ses chiffres clés, par le petit triangle en haut à droite ou dans les paramètres ; choix mémorisé.
+- Sur mobile, seuls les chiffres clés restent en haut au défilement ; le triangle ramène au bandeau entier.
+
+**Classement agrégé**
+- Pages toujours sur une ligne : quand les centaines ne tiennent pas toutes, flèches « première », « précédente », « suivante » et « dernière » à chaque bout, et centaines qui défilent entre elles.
+- Sur mobile, la liste des classements n'est plus coupée au milieu d'un nom, et changer de page depuis le bas ne cache plus les boutons de page
+  sous le titre.
+
+## 3.1.1 à 3.1.7 (2026-12-13)
 
 - Mobile, en anglais : plus de « : » isolé au-dessus de « Listen », ni de libellés « Rank: » et « Album: », dans les
   tableaux affichés en cartes.
@@ -21,11 +37,6 @@ chiffre compte les commits publiés depuis ce tag (voir le menu « Paramètres �
   couleur des autres icônes. Sur mobile, logo et recherche sur la première ligne, cinq boutons de même largeur sur la deuxième.
 - Pied de page : liens toujours sur une ligne, plus rapprochés quand l'écran est étroit.
 - Mobile : pendant une recherche, le nom du site s'efface et la recherche s'élargit.
-- Classement : pages toujours sur une ligne, avec des flèches à chaque bout et des centaines qui défilent quand elles ne tiennent pas toutes ; sur mobile, la
-  liste des classements n'est plus coupée au milieu d'un nom.
-- Les paramètres s'ouvrent dans un tiroir venu de la droite, sur tous les écrans, comme les filtres sur mobile.
-- Accueil : bandeau repliable sur ses chiffres, par un triangle ou dans les paramètres (choix mémorisé) ; sur mobile, seuls
-  les chiffres restent en haut au défilement.
 
 ## 3.1.0 (2026-12-13)
 
