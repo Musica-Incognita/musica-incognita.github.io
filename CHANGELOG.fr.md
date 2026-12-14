@@ -18,6 +18,7 @@ Recherche filtrée refaite, et sous-genres ramenés à leurs artistes majeurs.
 - « Singer-songwriters pop & rock (80s-2020s) » découpé en trois périodes : 80s, 90s et 2000-2025 ; Jeff Buckley et Elliott Smith rejoignent les 90s, quatre artistes mineurs retirés.
 - Rock argentin : réduit de 67 à 21 artistes majeurs (classés 20e ou mieux par Rolling Stone Argentina, ou cités pour au moins deux albums).
 - Hard rock découpé en trois périodes (70s, 80s-90s, 2000-2025), rock progressif en classique, européen et moderne ; 32 carrières solo et supergroupes retirés ; Page & Plant, Uriah Heep, Whitesnake, Gentle Giant, Marillion et Porcupine Tree ajoutés.
+- Rock & pop polonais réduit de 43 à 22 artistes, pop & rock danois de 43 à 21, d'après des listes critiques nationales et le canon culturel danois.
 
 ## 3.2.x (publiée en continu depuis le 2026-12-13)
 
