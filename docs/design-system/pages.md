@@ -23,15 +23,26 @@ Screenshot: [web-home.png](screenshots/web-home.png), [web-home-dark.png](screen
 
 ## Filtered search (home page with filters)
 1. Title “Filtered search” and summary of the filters with the number of artists.
-2. For each subgenre concerned, a `.fres[data-fam]` block (links in its family's colour): `h3`
-   (subgenre · family) then a table of artists.
+2. For each family concerned, a `details.ffam[data-fam]`, unfolded by default: full-width band (`summary`) in the family's solid
+   colour (`--fs`, `--on-fs` text) with its name (`h3`), its number of artists for these filters and a chevron; a click
+   on the band folds the whole family.
+3. Inside, for each subgenre, a `details.fres[data-fam]` block (links in its family's colour), of which only the first
+   in each family is unfolded by default (both when there are only two): same band, thinner, in the family's light tint (`--f-2`), with its name (`h4`, link to its page) and its
+   number of artists, then a table of artists, without numbers. From 5 artists upwards, only the first 3 (`RES_TOP`) are
+   shown, followed by the `.all` button “Show more (n artists)” / “Show less”; with 4 or fewer, all of them (same rule as
+   the albums of an artist). What has been folded or unfolded stays so when coming back from a page, until a filter changes.
+   Families go from the one with the most matching artists to the one with the fewest, then their subgenres likewise.
+   An artist appears only once per family, in the first of their subgenres on the page; with a style filter, only the
+   ticked subgenres have a block. Every table has the same column widths (`--res-art-w`, `--res-orig-w`, `--res-lk-w`; the album
+   takes the rest).
+4. Whole families up to about 300 artists (`RES_STEP`; 3 or 4 counted per subgenre), then the centred button “Show more (n subgenres)” (`#resMore`).
 
 Screenshot: [web-filters.png](screenshots/web-filters.png).
 
 ## Family `#/family/<family>`
 1. `.ph` band: breadcrumb, name, “N subgenres · N artists · N albums” (albums shown for its artists).
 2. Lead clipped to two lines: list of subgenres, aligned with the section headings, same margin on the right.
-3. “Key artists”: table of the first 25, Subgenre column, no number column; 10 shown, the others behind the `.all` button
+3. “Key artists”: table of the first 25, Subgenre column; 10 shown, the others behind the `.all` button
    “Show all” / “Show less” (`#famMore`). Like the list and the table below, across the full width of the page.
 4. “Albums most cited by critics”: numbered list of 10 albums (album - artist, listening links at the end of the row),
    ranking badges visible on a second line `.al-c`.

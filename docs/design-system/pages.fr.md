@@ -23,15 +23,26 @@ Capture : [web-home.png](screenshots/web-home.png), [web-home-dark.png](screensh
 
 ## Recherche filtrée (accueil avec filtres)
 1. Titre « Recherche filtrée » et résumé des filtres avec le nombre d'artistes.
-2. Pour chaque sous-genre concerné, un bloc `.fres[data-fam]` (liens dans la couleur de sa famille) : `h3`
-   (sous-genre · famille) puis tableau d'artistes.
+2. Pour chaque famille concernée, un `details.ffam[data-fam]`, déplié par défaut : bandeau (`summary`) sur toute la largeur, à
+   l'aplat de la famille (`--fs`, texte `--on-fs`), avec son nom (`h3`), son nombre d'artistes pour ces filtres et un
+   chevron ; un clic sur le bandeau replie toute la famille.
+3. Dedans, pour chaque sous-genre, un bloc `details.fres[data-fam]` (liens dans la couleur de sa famille), dont seul le premier
+   de chaque famille est déplié par défaut (les deux s'il n'y en a que deux) : même bandeau, plus fin, à la teinte claire de la famille (`--f-2`), avec son nom (`h4`, lien vers sa
+   page) et son nombre d'artistes, puis tableau d'artistes, sans numéros. À partir de 5 artistes, seuls les 3 premiers (`RES_TOP`)
+   sont affichés, suivis du bouton `.all` « Afficher plus (n artistes) » / « Réduire » ; jusqu'à 4, tous (même règle que
+   les albums d'un artiste). Ce qui a été replié ou déplié le reste au retour d'une fiche, jusqu'au prochain changement de filtre.
+   Les familles vont de celle qui a le plus d'artistes trouvés à celle qui en a le moins, puis leurs sous-genres de même.
+   Un artiste n'apparaît qu'une fois par famille, dans le premier de ses sous-genres sur la page ; avec un filtre de
+   styles, seuls les sous-genres cochés ont un bloc. Tous les tableaux ont les mêmes largeurs de colonnes (`--res-art-w`,
+   `--res-orig-w`, `--res-lk-w` ; l'album prend le reste).
+4. Familles entières jusqu'à environ 300 artistes (`RES_STEP` ; 3 ou 4 comptés par sous-genre), puis bouton centré « Afficher la suite (n sous-genres) » (`#resMore`).
 
 Capture : [web-filters.png](screenshots/web-filters.png).
 
 ## Famille `#/family/<famille>`
 1. Bandeau `.ph` : fil d'Ariane, nom, « N sous-genres · N artistes · N albums » (albums affichés de ses artistes).
 2. Chapeau coupé à deux lignes : liste des sous-genres, alignée sur les titres de section, même marge à droite.
-3. « Artistes clés » : tableau des 25 premiers, colonne Sous-genre, sans colonne de numéro ; 10 affichés, les autres derrière
+3. « Artistes clés » : tableau des 25 premiers, colonne Sous-genre ; 10 affichés, les autres derrière
    le bouton `.all` « Afficher tout » / « Réduire » (`#famMore`). Comme la liste et le tableau suivants, sur toute la largeur de la page.
 4. « Albums les plus cités par la critique » : liste numérotée de 10 albums (album - artiste, liens d'écoute en fin
    de ligne), badges de classement visibles sur une deuxième ligne `.al-c`.

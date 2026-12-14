@@ -407,17 +407,16 @@ const inl = (items, fams, tips) => items.length ? `<ul class="inl">${items.map((
 // les autres pages) ; render() pose alors la classe p404 : en-tête complet, sans la colonne des filtres
 const notFound = () => `<h2>${T('page.not_found')}</h2><p class="lead">${T('page.not_found_explain')}</p><p><a class="btn solid" href="#/">${T('page.back_to_home')}</a></p>`;
 
-// tableau d'artistes ; col = 'sub' pour afficher le sous-genre au lieu des « aussi » ; num = false sans colonne # ;
-// max : lignes affichées, les suivantes repliées (data-more)
-function artistTable(list, sub, col, num = true, max = Infinity) {
+// tableau d'artistes ; sub : sous-genre du tableau, ou fonction qui donne celui de chaque artiste (colonne Sous-genre en
+// plus) ; max : lignes affichées, les suivantes repliées (data-more)
+function artistTable(list, sub, max = Infinity) {
   if (!list.length) return `<p class="empty">${T('table.none')}</p>`;
   // libellés des colonnes posés ici (cellules en fiches sur mobile) plutôt que par render() : tableaux volumineux
-  const hd = ['#', T('common.artist'), T('common.origin'), T('table.album_to_start'), col === 'sub' ? T('common.subgenre') : T('table.also_in')];
+  const hd = [T('common.artist'), T('common.origin'), T('table.album_to_start'), T('common.subgenre')], col = typeof sub === 'function';
   const l = i => ` data-l="${esc(hd[i])}"`;
-  return `<table class="wt tall"><tr>${hd.slice(num ? 0 : 1).map(h => `<th>${h}</th>`).join('')}<th class="lk"></th></tr>` +
-    list.map((a, i) => { const s = col === 'sub' ? sub(a) : sub;
-      const other = col === 'sub' ? sLink(s) : a.subs.filter(x => x !== s).slice(0, 2).map(sLink).join(', ');
-      return `<tr${i >= max ? ' data-more hidden' : ''}>${num ? `<td class="n"${l(0)}>${i + 1}</td>` : ''}<td class="t"${l(1)}>${aLink(a)}</td><td class="nowrap"${l(2)}>${countryF(a.country)}</td><td${l(3)}>${albumTxt(pickOf(a, s))}</td><td${l(4)}>${other}</td><td class="lk">${listen(a, pickOf(a, s))}</td></tr>`; }).join('') + '</table>';
+  return `<table class="wt tall"><tr>${hd.slice(0, col ? 4 : 3).map(h => `<th>${h}</th>`).join('')}<th class="lk"></th></tr>` +
+    list.map((a, i) => { const s = col ? sub(a) : sub;
+      return `<tr${i >= max ? ' data-more hidden' : ''}><td class="t"${l(0)}>${aLink(a)}</td><td class="nowrap"${l(1)}>${countryF(a.country)}</td><td${l(2)}>${albumTxt(pickOf(a, s))}</td>${col ? `<td${l(3)}>${sLink(s)}</td>` : ''}<td class="lk">${listen(a, pickOf(a, s))}</td></tr>`; }).join('') + '</table>';
 }
 const ic = p => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${p}</svg>`;  // icône au trait (zoom de la carte, pages du classement)
 // ---------- classement agrégé ----------
@@ -768,9 +767,17 @@ function home() {
   <div class="fams"><div class="cols">${famCols().map(half => `<div class="half">${half.map(col => `<div class="col">${col.map(f => `<div class="portal" data-fam="${f.id}"><h4><a href="#/family/${f.id}">${esc(f.name)}<span>${T('common.n_styles', { n: f.subs.length })}</span></a></h4>
     <div class="clip">${inl(f.subs.map(id => `${sLink(id)} <small>${S[id].artists.length}</small>`))}</div></div>`).join('')}</div>`).join('')}</div>`).join('')}</div></div>`;
 }
-let resultLimit = 300;  // artistes affichés par la recherche filtrée avant « Afficher la suite »
-// un filtre change la liste : « Afficher la suite » repart du début (recherche filtrée et classement agrégé)
-const resetLimits = () => { resultLimit = 300; chartPage = 0; };
+const RES_STEP = 300;  // artistes affichés par la recherche filtrée avant « Afficher la suite », et ajoutés à chaque clic
+let resultLimit = RES_STEP;
+const RES_TOP = 3;  // artistes affichés par sous-genre de la recherche filtrée, les autres derrière « Afficher plus »
+const resOpen = new Set();  // sous-genres dont tous les artistes sont affichés : le restent après « Afficher la suite » ou au retour d'une fiche
+// bandeaux repliables : au départ, familles dépliées et, dans chacune, le premier sous-genre seulement (les deux s'il n'y en a
+// que deux) ; resFlip : adresses de ceux que l'on a changés, gardées de même
+const resFlip = new Set();
+const resBand = (cls, data, key, def, head, n, body) => `<details class="${cls}" ${data} data-key="${key}" data-def="${def}"${def !== resFlip.has(key) ? ' open' : ''}><summary>${head}<span>${nArt(n)}</span></summary>${body}</details>`;
+// un filtre change la liste : « Afficher la suite » repart du début (recherche filtrée et classement agrégé), sous-genres
+// et familles comme au départ
+const resetLimits = () => { resultLimit = RES_STEP; chartPage = 0; resOpen.clear(); resFlip.clear(); };
 function results() {
   const list = DB.artists.filter(a => pass(a));
   const parts = [];
@@ -779,17 +786,30 @@ function results() {
   if (st.country.length) parts.push(orList(st.country.map(country)));
   if (st.decade.length) parts.push(decadeTxt());
   if (st.ranked) parts.push(T('results.ranked'));  // suivi de l'étoile (HTML) dans le sous-titre
-  const bySub = {};
-  list.forEach(a => a.subs.forEach(s => (bySub[s] = bySub[s] || new Set()).add(a.id)));
-  // sous-genres affichés jusqu'à environ resultLimit artistes, puis bouton pour la suite : un filtre large reste rapide
-  const subs = DB.subgenres.filter(s => bySub[s.id]); let n = 0, k = 0;
-  while (k < subs.length && n < resultLimit) n += bySub[subs[k++].id].size;
-  const rest = subs.slice(k).reduce((m, s) => m + bySub[s.id].size, 0);
+  // familles de la plus représentée à la moins représentée, puis leurs sous-genres (ceux que le filtre garde) de même ; un
+  // artiste n'apparaît qu'une fois par famille, dans le premier de ses sous-genres : chaque tour prend le sous-genre qui a le
+  // plus d'artistes pas encore placés, les nombres affichés vont donc en décroissant (à égalité, ordre du site)
+  const ok = new Set(list.map(a => a.id)), fams = new Map();
+  DB.subgenres.forEach(s => { if (st.subgenre.length && !st.subgenre.includes(s.id)) return;
+    const ids = s.artists.filter(id => ok.has(id)); if (!ids.length) return;
+    if (!fams.has(s.family)) fams.set(s.family, []); fams.get(s.family).push({ s, ids }); });
+  const groups = [...fams].map(([f, left]) => { const subs = [];
+    while (left.length) { const top = left.reduce((m, b) => b.ids.length > m.ids.length ? b : m), put = new Set(top.ids); subs.push(top);
+      left = left.filter(b => b !== top).map(b => ({ s: b.s, ids: b.ids.filter(id => !put.has(id)) })).filter(b => b.ids.length); }
+    return { f, subs, n: subs.reduce((n, b) => n + b.ids.length, 0) }; }).sort((x, y) => y.n - x.n);
+  // même règle que les albums d'une fiche : 3 artistes à partir de 5, tous jusqu'à 4 (le bouton n'en montrerait qu'un)
+  const folds = b => b.ids.length > RES_TOP + 1, shown = b => folds(b) ? RES_TOP : b.ids.length;
+  // familles entières jusqu'à environ resultLimit artistes affichés, puis bouton pour la suite : un filtre large reste rapide
+  let n = 0, k = 0;
+  while (k < groups.length && n < resultLimit) n += groups[k++].subs.reduce((m, b) => m + shown(b), 0);
+  const rest = groups.slice(k).reduce((m, g) => m + g.subs.length, 0);
   return `<h2>${T('common.filtered_search')}</h2><div class="sub-t cut">${esc(parts.join(' · '))}${st.ranked ? ` <span class="star">${ICO_STAR}</span>` : ''} - ${nArt(list.length)}</div>
    ${list.length ? '' : `<p class="empty">${T('results.none')}</p>`}
-   ${subs.slice(0, k).map(s => `<div class="fres" data-fam="${s.family}" data-from="#/subgenre/${s.id}"><h3 class="sec">${sLink(s.id)} <small>· ${esc(F[s.family].name)}</small></h3>
-     ${artistTable(s.artists.filter(id => bySub[s.id].has(id)).map(id => A[id]), s.id)}</div>`).join('')}
-   ${rest ? `<div class="more"><button class="btn" id="resMore">${T('results.show_more', { n: subs.length - k })}</button></div>` : ''}`;
+   ${groups.slice(0, k).map(g => resBand('ffam', `data-fam="${g.f}"`, '#/family/' + g.f, true, `<h3>${esc(F[g.f].name)}</h3>`, g.n, g.subs.map((b, i) => {
+     const id = b.s.id, u = '#/subgenre/' + id, more = b.ids.length - RES_TOP, open = resOpen.has(id);
+     return resBand('fres', `data-fam="${g.f}" data-from="${u}"`, u, !i || g.subs.length < 3, `<h4>${sLink(id)}</h4>`, b.ids.length, artistTable(b.ids.map(x => A[x]), id, folds(b) && !open ? RES_TOP : Infinity)
+       + (folds(b) ? `<button class="all" data-sub="${id}" data-n="${more}" aria-expanded="${open}">${open ? T('common.show_less') : T('artist.show_more_artists', { n: more })}</button>` : '')); }).join(''))).join('')}
+   ${rest ? `<div class="more"><button class="btn" id="resMore" data-n="${n}">${T('results.show_more', { n: rest })}</button></div>` : ''}`;
 }
 const FAM_TOP = 10;  // artistes clés affichés d'abord, les autres derrière « Afficher tout »
 function famPage(id) {
@@ -809,7 +829,7 @@ function famPage(id) {
    <div class="sub-t">${T('common.n_subgenres', { n: f.subs.length })} · ${nArt(Object.keys(pos).length)} · ${T('common.n_albums', { n: Object.keys(pos).reduce((n, x) => n + A[x].albums.length, 0) })}</div>
    <div class="clip"><p class="lead">${T('family.subgenres_list', { list: f.subs.map(sLink).join(' · ') })}</p></div>
    <h3 class="sec">${T('family.key_artists')} <small>· ${T('family.all_subgenres')}</small></h3>
-   ${artistTable(top, a => pos[a.id].sid, 'sub', false, FAM_TOP)}
+   ${artistTable(top, a => pos[a.id].sid, FAM_TOP)}
    ${top.length > FAM_TOP ? `<button class="all" id="famMore" aria-expanded="false">${T('page.show_all')}</button>` : ''}
    ${albs.length ? `<h3 class="sec">${T('family.most_cited_albums')} <small title="${esc(DB.charts.publishers.join(', '))}">· ${T('family.n_rankings', { n: DB.charts.lists.filter(l => !l.sales).length })}</small></h3>
    <ol class="al">${albs.slice(0, 10).map(o => `<li><span class="al-t"><i>${esc(o.x.t)}</i>${o.x.y ? ` (${o.x.y})` : ''} - ${aLink(o.a)}</span>${listen(o.a, o.x)}<div class="al-c">${o.x.c.map(ctag).join('')}</div></li>`).join('')}</ol>` : ''}
@@ -1022,6 +1042,12 @@ function render() {
     w.querySelectorAll('tr[data-more]').forEach(r => r.hidden = !o); fm.setAttribute('aria-expanded', o);
     fm.textContent = o ? T('common.show_less') : T('page.show_all');
     if (!o) fm.scrollIntoView({ block: 'center' }); };  // replié : le bouton reste sous les yeux
+  w.querySelectorAll('details[data-key]').forEach(d => d.ontoggle = () => resFlip[d.open === (d.dataset.def === 'true') ? 'delete' : 'add'](d.dataset.key));
+  w.querySelectorAll('.fres>.all').forEach(b => b.onclick = () => {  // artistes repliés d'un sous-genre de la recherche filtrée
+    const o = b.getAttribute('aria-expanded') !== 'true'; resOpen[o ? 'add' : 'delete'](b.dataset.sub);
+    [...b.parentNode.querySelectorAll('tr')].slice(1 + RES_TOP).forEach(r => r.hidden = !o); b.setAttribute('aria-expanded', o);
+    b.textContent = o ? T('common.show_less') : T('artist.show_more_artists', { n: +b.dataset.n });
+    if (!o) b.scrollIntoView({ block: 'center' }); });  // replié : le bouton reste sous les yeux
   const am = $('#albMore');  // albums repliés de la fiche artiste
   if (am) am.onclick = () => { const o = am.getAttribute('aria-expanded') !== 'true';
     w.querySelectorAll('ol.al li[data-more]').forEach(li => li.hidden = !o); am.setAttribute('aria-expanded', o);
@@ -1038,7 +1064,7 @@ function render() {
   const nf = st.country.length + st.decade.length + st.comp.length + st.subgenre.length + (st.ranked ? 1 : 0);
   $('#menu .badge').textContent = nf || '';
   $('#menu').setAttribute('aria-label', T('common.filters') + (nf ? ` (${nf})` : ''));
-  const rm = $('#resMore'); if (rm) rm.onclick = () => { const y = window.scrollY; resultLimit += 300; render(); window.scrollTo(0, y); };
+  const rm = $('#resMore'); if (rm) rm.onclick = () => { const y = window.scrollY; resultLimit = +rm.dataset.n + RES_STEP; render(); window.scrollTo(0, y); };
   // changement de page du classement : la page reste en place depuis la barre du haut ; depuis celle du bas, retour
   // à la barre du haut (sous l'en-tête fixe), pour lire la nouvelle page depuis son début
   document.querySelectorAll('.pager [data-page]').forEach(b => b.onclick = () => {

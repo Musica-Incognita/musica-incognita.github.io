@@ -98,7 +98,7 @@ attribute is used.
 | `--fsl` / `--fsd` | Fill (solid background) under text, light / dark version |
 | `--on-fs` | Colour of the text placed on the fill: `--on-fc` (white) or `--ink` (ink) |
 | `--fc` | `light-dark(--fcl, --fcd)`: card titles, album numbers |
-| `--fs` | `light-dark(--fsl, --fsd)`: band of family cards, caption of the infobox, rule of the family, subgenre and artist bands |
+| `--fs` | `light-dark(--fsl, --fsd)`: band of family cards and of the families in the filtered search, caption of the infobox, rule of the family, subgenre and artist bands |
 | `--f-1` to `--f-4` | Scale of the family (`famScale()`), at the lightness of greys 1 to 4: page band and home page card (2), elements placed on them (4); 1 and 3 spare. Chroma reduced for tones that are not very colourful |
 
 **Computing the vivid colours** (`vivid()`, `solid()`):
@@ -302,6 +302,7 @@ The three scales `--ctl-h-*`, `--icon-*` and `--check-*` feed the xs to xl sizes
 | `--crumb-shift` | `--gutter` / -2 | same | Outdent of the breadcrumb to the left of the title in page bands |
 | `--alb-p` | ½ `--gutter` | `--gutter` | Side padding of full-width lists: `ol.al` lists, `.tall` and `.rk` tables (not on mobile) |
 | `--rk-pos-w` | 30 em | (cards) | “Positions in the rankings” column of the aggregate ranking |
+| `--res-art-w`, `--res-orig-w`, `--res-lk-w` | 26%, 15% of the window (124 px at least), 160 to 192 px | (cards) | Artist, Origin and listening columns, the same in every table of the filtered search |
 | `--rk-pos-lines` | 3 | (cards) | Minimum height of a row in the aggregate ranking, in lines of positions |
 | `--wt-lines` | 2 | (cards) | Minimum height of a row in artist and subgenre tables, in lines of text |
 | `--search-w` | 720 px | (full width) | Maximum width of the search |

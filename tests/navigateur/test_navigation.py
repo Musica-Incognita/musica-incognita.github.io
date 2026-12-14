@@ -87,6 +87,7 @@ class Navigation(PageTest):
         fiche(metal, "black-metal")
         # recherche filtrée : le sous-genre du bloc où l'on clique
         self.open("/?lang=fr&subgenre=black-metal,trip-hop")
+        p.click('.fres[data-from="#/subgenre/trip-hop"] > .all')  # Ulver n'est pas dans les trois premiers
         p.click('.fres[data-from="#/subgenre/trip-hop"] a[href="/artist/ulver/"]')
         fiche(trip, "trip-hop")
 

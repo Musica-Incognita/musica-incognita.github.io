@@ -273,9 +273,9 @@ Variants:
 - Rule shared by `table.wt` tables and `ol.al` lists: no rule above the first row, hence none below the last **visible**
   row (rows folded by “Show more”: `[hidden]`); selector
   `:not([hidden]):not(:has(~ …:not([hidden])))`.
-- Special columns: number `.n` (narrow, `--mut`, right-aligned, tabular figures); name `.t` (500).
-- Columns of the artist table: # (only in filtered results; absent from a family's “Key artists”), Artist (with composition icon), Origin (flag + country), Album to
-  start with (title in bold italics, year, ★), Also in / Subgenre, then listening links in an untitled column at the end
+- Special column: name `.t` (500).
+- Columns of the artist table: Artist (with composition icon), Origin (flag + country), Album to
+  start with (title in bold italics, year, ★), Subgenre (only in a family's “Key artists”), then listening links in an untitled column at the end
   of the row (`td.lk`, right-aligned; under the card on mobile).
 
 ### Ranking `table.rk` (in addition to `.wt`)

@@ -275,9 +275,9 @@ Variantes :
 - Règle commune aux tableaux `table.wt` et aux listes `ol.al` : aucun filet au-dessus de la première ligne, donc aucun
   sous la dernière ligne **visible** (lignes repliées par « Afficher plus » : `[hidden]`) ; sélecteur
   `:not([hidden]):not(:has(~ …:not([hidden])))`.
-- Colonnes spéciales : numéro `.n` (étroit, `--mut`, aligné à droite, chiffres tabulaires) ; nom `.t` (500).
-- Colonnes du tableau d'artistes : # (seulement dans les résultats filtrés ; absent des « Artistes clés » d'une famille), Artiste (avec icône de composition), Origine (drapeau + pays), Album pour
-  commencer (titre en italique gras, année, ★), Aussi dans / Sous-genre, puis liens d'écoute dans une colonne sans
+- Colonne spéciale : nom `.t` (500).
+- Colonnes du tableau d'artistes : Artiste (avec icône de composition), Origine (drapeau + pays), Album pour
+  commencer (titre en italique gras, année, ★), Sous-genre (seulement dans les « Artistes clés » d'une famille), puis liens d'écoute dans une colonne sans
   titre en fin de ligne (`td.lk`, alignée à droite ; sous la fiche sur mobile).
 
 ### Classement `table.rk` (en plus de `.wt`)
