@@ -125,7 +125,7 @@ and of menu options and `ol.al` rows (`--item-p`: `--s-1` / `--s-2` by default /
 ### “Settings” drawer `.setmenu`
 - Round icon-only button `#settings` (cogwheel, `.btn.ic`), last in the header; `--fg` border when the drawer is open
   (`aria-expanded`).
-- Same drawer on every screen, from the right, on the side of its button: fixed, as wide as the filter column (`--side-w`, 260 px), `--bg` background, `--shadow-drawer` shadow, slides in
+- Same drawer on every screen, from the right, on the side of its button: fixed, as wide as the filter column (`--side-w`, 280 px), `--bg` background, `--shadow-drawer` shadow, slides in
   `--dur`, `--scrim` behind it. Same model as the filter drawer on mobile; room for future settings.
 - At the top, `.drawer-top`: “Settings” and a “Close” button. Then one `.setrow` per setting: label in Inter 500 `--t-sm` above its control, which
   takes the full width, in `--control-h`: theme, language (segmented controls `.lsw`), listening service (`select.field` list: “Ask each time” or a
@@ -160,7 +160,8 @@ Screenshot: [web-settings.png](screenshots/web-settings.png).
 - When opened (`.ms.open`), floating menu `.dd` at most `--menu-h` (280 px) high: options = checkbox + label (with a flag
   for countries) + right-aligned counter.
 - Selections shown below as **solid pills** (`.sel > span`: `--fg` background, `--bg` text, `×` cross at
-  `--o-soft` opacity, opaque on hover).
+  `--o-soft` opacity, opaque on hover). Never wider than the column: a name that is too long ends with “…”, the cross stays
+  visible and the full name shows on hover.
 
 ### Checkboxes
 - Native, `--check` wide, accent colour `--link`.

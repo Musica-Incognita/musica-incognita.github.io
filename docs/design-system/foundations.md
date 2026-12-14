@@ -279,7 +279,7 @@ The three scales `--ctl-h-*`, `--icon-*` and `--check-*` feed the xs to xl sizes
 | `--check` | 16 px (`--check-md`) | 20 px (`--check-lg`) | Checkboxes |
 | `--header-h` | 85 px | (automatic height) | Height of the header |
 | `--foot-p` | 15 px | 15 px | Top and bottom margin of the footer (`--s-4` minus `--bw`) |
-| `--side-w` | 260 px | (drawer) | Width of the filter column |
+| `--side-w` | 280 px | (drawer) | Width of the filter column |
 | `--infobox-w` | 300 px | 100% | Width of the infobox (subgenre) |
 | `--info-col-w` | 380 px | 100% | General information column (artist and subgenre pages) |
 | `--band-h` / `--foot-h` | measured | - | Heights of the band and the footer, written by `src/app.js` (`#dyn` style sheet): height of the sticky `.pg-box` block |

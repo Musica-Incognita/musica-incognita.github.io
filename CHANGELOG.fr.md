@@ -19,6 +19,8 @@ chiffre compte les commits publiés depuis ce tag (voir les paramètres du site)
 - Carte : un niveau de zoom de moins (× 16 au plus) ; le bouton « Carte » de l'en-tête remet toujours le monde entier.
 - Musique classique : en-tête et filet d'un beige plus soutenu, bien distincts du fond (thème clair).
 - Recherche filtrée : chaque famille sous un bandeau à sa couleur, avec son nombre d'artistes, qui la replie ; dedans, chaque sous-genre sous un bandeau plus clair, seul le premier déplié (les deux s'il n'y en a que deux) ; familles, puis leurs sous-genres, des plus représentés aux moins représentés ; plus de numéro devant les artistes ni de colonne « Aussi dans » ; 3 artistes affichés par sous-genre à partir de 5, « Afficher plus » pour la suite ; chaque artiste une seule fois par famille ; avec un filtre de styles, seulement les sous-genres cochés ; mêmes largeurs de colonnes dans tous les tableaux.
+- Filtres et paramètres : colonne et tiroir un peu plus larges (280 px au lieu de 260) ; logo et nom du site centrés sur la colonne.
+- Filtres : un nom de pays trop long pour la colonne finit par « … » (nom complet au survol), et sa croix reste visible.
 
 ## 3.2.0 (2026-12-13)
 

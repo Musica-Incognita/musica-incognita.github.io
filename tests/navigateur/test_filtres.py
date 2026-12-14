@@ -242,6 +242,23 @@ class Filtres(PageTest):
         expect(p).to_have_url(re.compile(r"/\?lang=fr$"))
         expect(p.locator("#msCountry .sel")).to_have_text("")
 
+    def test_nom_de_pays_trop_long_coupe(self):
+        # pastille jamais plus large que la colonne : « … » à la fin du nom, complet au survol, croix visible et utilisable
+        p = self.page
+        nom = "Saint-Vincent-et-les-Grenadines"
+        self.open("/?lang=fr&country=VC,FR")
+        long, court = p.locator("#msCountry .sel > span").first, p.locator("#msCountry .sel > span").last
+        expect(long).to_have_attribute("title", nom)
+        coupe = "e => e.firstElementChild.scrollWidth > e.firstElementChild.clientWidth"
+        self.assertTrue(long.evaluate(coupe))
+        self.assertFalse(court.evaluate(coupe))
+        bord = lambda e: e.bounding_box()["x"] + e.bounding_box()["width"]
+        colonne = bord(p.locator("#fCountry"))
+        self.assertLessEqual(bord(long), colonne + 1)
+        self.assertLess(bord(long.locator("b")), bord(long))
+        long.locator("b").click()
+        expect(p).to_have_url(re.compile(r"[?&]country=FR$"))
+
     def test_entree_sur_la_liste_fermee_ne_coche_rien(self):
         # régression : Entrée sur la liste fermée (Échap) cochait le premier pays trouvé par l'ancienne saisie
         p = self.page

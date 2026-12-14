@@ -11,7 +11,7 @@
 │ ◉ Musica Incognita      [ 🔍 Search for an artist…      / ]  ⚄ Random artist  ★ Album ranking  ◍ Map  ⚙ │
 ├──────────────┬──────────────────────────────────────────────────────────────────────────────────┤
 │ Filters      │ (Active filters)                                                                 │
-│ 260 px       │ ┌ full-width tinted band ────────────────────────────────────────────────────┐   │
+│ 280 px       │ ┌ full-width tinted band ────────────────────────────────────────────────────┐   │
 │ sticky,      │ │ breadcrumb / title / subtitle                                               │   │
 │ scrolls      │ └──────────────────────────── 4 px rule, family colour ───────────────────────┘   │
 │ on its own   │ content (side margins --gutter: 16 to 40 px)              ┌ 300 px infobox ┐      │
@@ -20,7 +20,7 @@
 └──────────────┴──────────────────────────────────────────────────────────────────────────────────┘
 ```
 
-- `.layout`: `--side-w` (260 px) grid + the rest. The ☰ button hides the column (`body.side-off`), and the content then
+- `.layout`: `--side-w` (280 px) grid + the rest. The ☰ button hides the column (`body.side-off`), and the content then
   takes the full width; the choice is remembered.
 - The filter column is sticky under the header and scrolls on its own (thin scrollbar); its header
   (“Filters” and fold button, no top margin) stays fixed when it scrolls; “Reset filters” is separated from the rest by
@@ -30,7 +30,7 @@
 
 ## Header
 - One `--header-h` (85 px) line, sticky, `--bg` background, `--line` bottom rule, `0 --s-6` padding, `--s-3` gap.
-- Order: logo + title (in the filter column, left-aligned with its content) · search (takes all the remaining space) · “Random artist” · “Album ranking” ·
+- Order: logo + title (centred over the open filter column; they do not move when it is folded) · search (takes all the remaining space) · “Random artist” · “Album ranking” ·
   “Map” · “Settings” (cogwheel: theme and language). Buttons are as wide as their text, with the same
   `--s-3` gap between each of them and the search.
 - Medium screen, to stay on one line: from 801 to 1,250 px, “Random artist”, “Album ranking” and “Map” all become round
@@ -42,11 +42,11 @@
 - Mobile-only elements (“Filters” button, header of the filter drawer) are hidden; the mobile block shows them.
 
 ## Content
-- **Home page**: centred band, then family cards in one, two or three columns of at least 340 px (`.cols`), `--s-4`
+- **Home page**: centred band, then family cards in one, two or three columns of at least 330 px (`.cols`), `--s-4`
   gap; on two columns, the middle one is shared between the other two (see `FAM_COLS` in [foundations.md](foundations.md)).
 - **Infobox**: floats to the right of the text (300 px), with text and lists flowing around it.
 - **Tables**: real tables, visible headers, row hover.
 
 ## Breakpoints
 - 800 px: switch to the mobile layout (see [mobile.md](mobile.md)).
-- Home page columns: depending on the width of the content, not of the screen (container `.fams`): two from 696 px, three from 1052 px.
+- Home page columns: depending on the width of the content, not of the screen (container `.fams`): two from 676 px, three from 1022 px.

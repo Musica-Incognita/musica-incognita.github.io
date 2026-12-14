@@ -281,7 +281,7 @@ function multi(sel, key, values, counts, label, pre = () => '') {
   const q = norm(inp.value.trim());
   const shown = values.filter(v => !q || norm(label(v)).split(/[\s'’-]+/).some(w => w.startsWith(q)) || norm(label(v)).startsWith(q));
   dd.innerHTML = shown.map(v => `<label><input type="checkbox" data-v="${esc(v)}" ${st[key].includes(v) ? 'checked' : ''}> ${pre(v) ? pre(v) + '\u00a0' : ''}${esc(label(v))}<span>${counts[v] || 0}</span></label>`).join('') || `<div class="none">${T('common.no_results')}</div>`;
-  box.querySelector('.sel').innerHTML = st[key].map(v => `<span>${pre(v) ? pre(v) + '\u00a0' : ''}${esc(label(v))}<b data-v="${esc(v)}" title="${T('filters.remove')}">×</b></span>`).join('');
+  box.querySelector('.sel').innerHTML = st[key].map(v => `<span title="${esc(label(v))}"><span>${pre(v) ? pre(v) + '\u00a0' : ''}${esc(label(v))}</span><b data-v="${esc(v)}" title="${T('filters.remove')}">×</b></span>`).join('');
   if (box.dataset.init) return;
   box.dataset.init = 1;
   // render() reconstruit la liste : la case cochée au clavier retrouve le focus, la liste reste ouverte

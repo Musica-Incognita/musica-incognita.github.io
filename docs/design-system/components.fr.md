@@ -126,7 +126,7 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
 ### Tiroir « Paramètres » `.setmenu`
 - Bouton rond à icône seule `#settings` (roue dentée, `.btn.ic`), dernier de l'en-tête ; bordure `--fg` quand le tiroir est
   ouvert (`aria-expanded`).
-- Même tiroir sur tous les écrans, venu de la droite, du côté de son bouton : fixe, large comme la colonne des filtres (`--side-w`, 260 px), fond `--bg`, ombre `--shadow-drawer`, glissement en
+- Même tiroir sur tous les écrans, venu de la droite, du côté de son bouton : fixe, large comme la colonne des filtres (`--side-w`, 280 px), fond `--bg`, ombre `--shadow-drawer`, glissement en
   `--dur`, voile `--scrim` derrière. Même modèle que le tiroir des filtres sur mobile ; de la place pour de futurs réglages.
 - En haut, `.drawer-top` : « Paramètres » et un bouton « Fermer ». Puis un `.setrow` par réglage : libellé Inter 500 `--t-sm` au-dessus de son choix, qui
   prend toute la largeur, en `--control-h` : thème, langue (contrôles segmentés `.lsw`), service d'écoute (liste `select.field` : « Au choix » ou un
@@ -161,7 +161,8 @@ Capture : [web-settings.png](screenshots/web-settings.png).
 - À l'ouverture (`.ms.open`), menu flottant `.dd` de `--menu-h` (280 px) de haut au plus : options = case + libellé (avec drapeau
   pour les pays) + compteur aligné à droite.
 - Sélections affichées dessous en **pastilles pleines** (`.sel > span` : fond `--fg`, texte `--bg`, croix `×` à
-  `--o-soft` d'opacité, opaque au survol).
+  `--o-soft` d'opacité, opaque au survol). Jamais plus larges que la colonne : un nom trop long finit par « … », la croix reste
+  visible et le nom complet s'affiche au survol.
 
 ### Cases à cocher
 - Natives, `--check` de côté, couleur d'accent `--link`.

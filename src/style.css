@@ -87,7 +87,7 @@
   --icon-xs:14px;--icon-sm:16px;--icon-md:20px;--icon-lg:24px;--icon-xl:28px;
   --check-xs:12px;--check-sm:14px;--check-md:16px;--check-lg:20px;--check-xl:24px;
   --control-h:var(--ctl-h-md);--control-h-lg:var(--ctl-h-lg);--control-h-head:44px;--icon:var(--icon-md);--logo-size:56px;--t-brand:30px;--brand-w:4.75em;--head-p:15px;--check:var(--check-md);
-  --header-h:85px;--foot-p:calc(var(--s-4) - var(--bw));--side-w:260px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--info-col-w:380px;--v-lines:1;
+  --header-h:85px;--foot-p:calc(var(--s-4) - var(--bw));--side-w:280px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--info-col-w:380px;--v-lines:1;
   /* infobox de la fiche artiste (ordinateur) : part de hauteur d'une ligne de texte réservée : bloc (écran moins
      en-tête, bandeau, pied) moins la légende, en 10 parts (2 lignes à 1 ligne, 4 à 2 lignes ; la hauteur d'une case
      compte son filet). Sous-titre du bandeau (--sub-h, groupes ou membres) : la légende cède en marges (moins --cap-more)
@@ -193,7 +193,7 @@ header{position:sticky;top:0;z-index:var(--z-header);display:flex;gap:var(--s-3)
 /* logo et nom centrés sur la colonne des filtres (même largeur, marge de l'en-tête annulée) : la recherche commence
    juste après son bord */
 header{--c-h:var(--control-h-head)}  /* recherche et boutons de l'en-tête : même hauteur */
-header h1{flex:none;display:flex;width:var(--side-w);margin:0 calc(-1 * var(--s-3)) 0 calc(-1 * var(--s-6));padding:0 var(--s-6);font:var(--fw-regular) var(--t-brand)/var(--lh-none) var(--brand-font);letter-spacing:normal;white-space:nowrap}
+header h1{flex:none;display:flex;justify-content:center;width:var(--side-w);margin:0 calc(-1 * var(--s-3)) 0 calc(-1 * var(--s-6));padding:0 var(--s-6);font:var(--fw-regular) var(--t-brand)/var(--lh-none) var(--brand-font);letter-spacing:normal;white-space:nowrap}
 header h1 a{color:var(--fg)}
 header h1 a:hover{text-decoration:none}
 header h1 a{display:inline-flex;align-items:center;gap:var(--s-2)}
@@ -349,8 +349,9 @@ ul.inl .comp-u{display:none}  /* pastille : pas d'icône si la composition n'est
 #simList small{display:block;overflow:hidden;text-overflow:ellipsis}  /* genre sur une deuxième ligne */
 .pg-main :is(ul.inl,ol.al):has(+ .all){margin-bottom:0}  /* « Afficher plus » près de la liste qu'il déplie */
 ul.inl li[hidden]{display:none}  /* repliée (« Afficher plus ») : display des pastilles l'emporterait sur [hidden] */
-.ms .sel>span{padding-right:var(--s-1);border-color:var(--fg);background:var(--fg);color:var(--bg)}
-.ms .sel b{margin-left:var(--s-1);padding:0 var(--s-1);font-weight:var(--fw-regular);opacity:var(--o-soft);cursor:pointer}
+.ms .sel>span{display:inline-flex;align-items:baseline;max-width:100%;padding-right:var(--s-1);border-color:var(--fg);background:var(--fg);color:var(--bg)}
+.ms .sel>span>span{min-width:0;overflow:hidden;text-overflow:ellipsis}  /* nom trop long : « … », croix toujours visible */
+.ms .sel b{flex:none;margin-left:var(--s-1);padding:0 var(--s-1);font-weight:var(--fw-regular);opacity:var(--o-soft);cursor:pointer}
 .ms .sel b:hover{opacity:1}
 /* ---------- mise en page ---------- */
 /* 1re colonne : largeur de la colonne des filtres (ouverte ou repliée en rail), suivie pendant l'animation */
@@ -361,15 +362,15 @@ main>div.w{flex:1;padding:0 var(--gutter)}
 /* même marge sous le pied (padding de main) qu'entre son filet et la signature (--foot-p) */
 main>.foot{margin-inline:0;padding-inline:var(--gutter)}  /* filet sur toute la largeur de la page, à droite des filtres */
 .tbl{overflow-x:auto}
-/* accueil : cartes de familles en une, deux ou trois colonnes d'au moins 340 px (avec les écarts --s-4 : 696 et 1052 px). Quatre groupes
+/* accueil : cartes de familles en une, deux ou trois colonnes d'au moins 330 px (avec les écarts --s-4 : 676 et 1022 px). Quatre groupes
    (.col) en deux moitiés (.half) : sur deux colonnes, une moitié par colonne ; sur trois, les deux groupes du milieu l'un sous l'autre */
 .fams{container-type:inline-size}
 .cols{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--s-4);align-items:start}
 :is(.half,.col){display:flex;flex-direction:column;gap:var(--s-4);min-width:0}
-@container (min-width:696px){
+@container (min-width:676px){
   .cols{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
 }
-@container (min-width:1052px){
+@container (min-width:1022px){
   .cols{grid-template:auto 1fr / minmax(0,1fr) minmax(0,1fr) minmax(0,1fr)}
   .half{display:contents}
   .half:first-child>.col:first-child{grid-area:1 / 1 / 3 / 2}

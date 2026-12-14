@@ -60,7 +60,7 @@ class Mobile(PageTest):
                 expect(menu).to_be_visible()
                 expect(fermer).to_be_focused()
                 p.wait_for_timeout(350)
-                self.assertEqual(self.js("(() => { const r = document.querySelector('#setmenu').getBoundingClientRect(); return [r.top, innerWidth - r.right, innerHeight - r.bottom, r.width]; })()"), [0, 0, 0, 260])  # large comme la colonne des filtres
+                self.assertEqual(self.js("(() => { const r = document.querySelector('#setmenu').getBoundingClientRect(); return [r.top, innerWidth - r.right, innerHeight - r.bottom, r.width]; })()"), [0, 0, 0, 280])  # large comme la colonne des filtres
                 self.assertEqual([self.inert("header"), self.inert(".layout")], [True] * 2)
                 self.assertFalse(self.inert("#setmenu"))
                 fermer.click()

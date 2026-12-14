@@ -281,7 +281,7 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--check` | 16 px (`--check-md`) | 20 px (`--check-lg`) | Cases à cocher |
 | `--header-h` | 85 px | (hauteur automatique) | Hauteur de l'en-tête |
 | `--foot-p` | 15 px | 15 px | Marge haute et basse du pied de page (`--s-4` moins `--bw`) |
-| `--side-w` | 260 px | (tiroir) | Largeur de la colonne des filtres |
+| `--side-w` | 280 px | (tiroir) | Largeur de la colonne des filtres |
 | `--infobox-w` | 300 px | 100 % | Largeur de l'infobox (sous-genre) |
 | `--info-col-w` | 380 px | 100 % | Colonne des informations générales (fiches artiste et sous-genre) |
 | `--band-h` / `--foot-h` | mesurées | - | Hauteurs du bandeau et du pied de page, écrites par `src/app.js` (feuille `#dyn`) : hauteur du bloc collant `.pg-box` |
