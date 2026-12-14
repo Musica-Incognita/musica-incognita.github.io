@@ -1,5 +1,6 @@
 """Recherche de l'en-tête : suggestions, clavier, souris, accessibilité (combobox ARIA)."""
 import re
+import unicodedata
 import unittest
 
 from commun import PageTest, expect
@@ -52,6 +53,39 @@ class Recherche(PageTest):
             with self.subTest(saisie=saisie):
                 p.fill("#q", saisie)
                 expect(p.locator(f'#sugg a[href="{href}"]').first).to_be_visible()
+
+    def test_familles_puis_sous_genres_puis_artistes(self):
+        # trois groupes titrés, toujours dans cet ordre ; dans un groupe, les noms qui commencent par la saisie d'abord
+        p = self.page
+        self.open("/?lang=fr")
+        groupes = lambda: self.js("""[...document.querySelectorAll('#sugg [role=group]')].map(g => [g.querySelector('.gt').textContent,
+            [...g.querySelectorAll('a')].map(a => a.getAttribute('href').split('/')[1]), [...g.querySelectorAll('a')].map(a => a.firstChild.textContent.trim())])""")
+        p.fill("#q", "mat")
+        (t1, k1, n1), (t2, k2, n2) = groupes()
+        self.assertEqual([t1, t2], ["Sous-genres", "Artistes"])
+        self.assertEqual((set(k1), set(k2)), ({"subgenre"}, {"artist"}))
+        self.assertEqual(n1[0], "Math rock")
+        self.assertTrue(any("mathcore" in n for n in n1), n1)
+        debut = [unicodedata.normalize("NFD", n).encode("ascii", "ignore").lower().startswith(b"mat") for n in n2]  # « Máté Péter »
+        self.assertEqual(debut, sorted(debut, reverse=True))
+        # beaucoup de familles et de sous-genres : des places restent aux artistes, 12 lignes en tout
+        p.fill("#q", "rock")
+        g = groupes()
+        self.assertEqual([x[0] for x in g], ["Familles", "Sous-genres", "Artistes"])
+        self.assertEqual(sum(len(x[1]) for x in g), 12)
+        self.assertGreaterEqual(len(g[2][1]), 5)
+
+    def test_nom_exact_choisi_d_avance(self):
+        # « Can » : des sous-genres contiennent « can » et passent devant, mais Entrée ouvre l'artiste
+        p, q = self.page, self.page.locator("#q")
+        self.open("/?lang=fr")
+        q.fill("can")
+        expect(p.locator("#sugg a").first).to_have_attribute("href", re.compile("^/(family|subgenre)/"))
+        expect(p.locator("#sugg a.on")).to_have_attribute("href", "/artist/can/")
+        self.assertTrue(self.js("""(() => { const b = document.querySelector('#sugg').getBoundingClientRect(), a = document.querySelector('#sugg a.on').getBoundingClientRect();
+            return a.top >= b.top && a.bottom <= b.bottom; })()"""))
+        q.press("Enter")
+        expect(self.h2()).to_have_text("Can")
 
     def test_pas_d_albums(self):
         # un album n'a pas de page : ni titre d'album seul, ni album à côté d'un artiste

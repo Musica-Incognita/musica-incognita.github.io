@@ -235,8 +235,8 @@
   "one": "Show more ({n} subgenre)",
   "other": "Show more ({n} subgenres)"
  },
- "search.family": "family",
- "search.subgenre": "subgenre",
+ "search.families": "Families",
+ "search.subgenres": "Subgenres",
  "settings.home": "Home page",
  "settings.home_title": "Band at the top of the home page",
  "settings.home_expanded": "Expanded",

@@ -1121,12 +1121,17 @@ $('#burger').onclick = () => {
 $('#close').onclick = $('#ov').onclick = () => drawer(false, true);
 
 // ---------- recherche ----------
-// ce qui a une page : artistes, sous-genres, familles (pas les albums)
-const IDX = [];
-function buildIdx() { IDX.length = 0;
-DB.artists.forEach(a => IDX.push({ k: searchKey(a.name), h: '#/artist/' + a.id, l: `${esc(a.name)} <span class="meta">· ${esc(S[a.subs[0]].name)}</span>` }));
-DB.subgenres.forEach(s => IDX.push({ k: searchKey(s.name), h: '#/subgenre/' + s.id, l: `<b>${esc(s.name)}</b> <span class="meta">· ${T('search.subgenre')} (${esc(F[s.family].name)})</span>`, w: -1 }));
-DB.families.forEach(f => IDX.push({ k: searchKey(f.name), h: '#/family/' + f.id, l: `<b>${esc(f.name)}</b> <span class="meta">· ${T('search.family')}</span>`, w: -2 })); }
+// ce qui a une page (pas les albums), en trois groupes toujours dans cet ordre : familles, sous-genres, artistes.
+// min : places gardées à un groupe quand les précédents ont beaucoup de résultats
+const SUGG_MAX = 12;
+let IDX = [];
+function buildIdx() {
+  const row = (kind, x, name, meta) => ({ k: searchKey(x.name), h: `#/${kind}/${x.id}`, l: name + (meta ? ` <span class="meta">· ${esc(meta)}</span>` : '') });
+  IDX = [
+    { id: 'family', title: T('search.families'), min: 0, rows: DB.families.map(f => row('family', f, `<b>${esc(f.name)}</b>`)) },
+    { id: 'subgenre', title: T('search.subgenres'), min: 4, rows: DB.subgenres.map(s => row('subgenre', s, `<b>${esc(s.name)}</b>`, F[s.family].name)) },
+    { id: 'artist', title: T('common.artists'), min: 5, rows: DB.artists.map(a => row('artist', a, esc(a.name), S[a.subs[0]].name)) }];
+}
 buildIdx();
 // changement de langue : pas de rechargement, la page est recalculée
 // changement de langue : son fichier chargé (une fois), puis la page retraduite sans rechargement
@@ -1176,19 +1181,34 @@ let sel = 0;
 $('#q').addEventListener('input', e => {
   const q = searchKey(e.target.value);
   if (q.length < 2) { closeSugg(); return; }
-  const r = IDX.map(x => ({ x, i: x.k.indexOf(q) })).filter(o => o.i >= 0)
-    .sort((a, b) => (a.i === 0 ? 0 : 1) - (b.i === 0 ? 0 : 1) || (a.x.w || 0) - (b.x.w || 0) || a.x.k.length - b.x.k.length).slice(0, 12);
-  sel = 0;
-  $('#sugg').innerHTML = r.map((o, i) => `<a href="${o.x.h}" id="sugg-${i}" role="option" aria-selected="${!i}" class="${i ? '' : 'on'}">${o.x.l}</a>`).join('') || `<a class="meta">${T('common.no_results')}</a>`;
+  // dans un groupe : les noms qui commencent par la saisie d'abord, puis les plus courts
+  const groups = IDX.map(g => ({ ...g, rows: g.rows.filter(x => x.k.includes(q))
+    .sort((a, b) => !a.k.startsWith(q) - !b.k.startsWith(q) || a.k.length - b.k.length) }));
+  let left = SUGG_MAX;
+  groups.forEach((g, i) => { const kept = groups.slice(i + 1).reduce((n, x) => n + Math.min(x.rows.length, x.min), 0);
+    g.rows = g.rows.slice(0, left - kept); left -= g.rows.length; });
+  let n = 0;
+  const all = groups.flatMap(g => g.rows);
+  $('#sugg').innerHTML = groups.filter(g => g.rows.length).map(g => `<div role="group" class="sg-${g.id}" aria-labelledby="sugg-t-${g.id}"><div class="gt" id="sugg-t-${g.id}">${g.title}</div>${
+    g.rows.map(x => `<a href="${x.h}" id="sugg-${n++}" role="option">${x.l}</a>`).join('')}</div>`).join('') || `<a class="meta">${T('common.no_results')}</a>`;
   fixLinks($('#sugg')); $('#sugg').classList.add('open'); $('#q').setAttribute('aria-expanded', 'true');
-  if (r.length) $('#q').setAttribute('aria-activedescendant', 'sugg-0'); else $('#q').removeAttribute('aria-activedescendant');
+  // Entrée ouvre le nom exact s'il existe (« Can » : l'artiste, pas un sous-genre qui contient « can »), sinon le premier
+  if (all.length) pickSugg(Math.max(0, all.findIndex(x => x.k === q))); else $('#q').removeAttribute('aria-activedescendant');
 });
+const suggItems = () => [...$('#sugg').querySelectorAll('a[href]')];
+// suggestion courante, gardée visible dans la liste (tout en haut pour la première : le titre de son groupe se voit)
+function pickSugg(i) {
+  sel = i;
+  suggItems().forEach((x, j) => { x.classList.toggle('on', j === i); x.setAttribute('aria-selected', j === i); });
+  const box = $('#sugg'), x = $('#sugg-' + i);
+  $('#q').setAttribute('aria-activedescendant', x.id);
+  box.scrollTop = i ? Math.min(x.offsetTop, Math.max(box.scrollTop, x.offsetTop + x.offsetHeight - box.clientHeight)) : 0;
+}
 $('#q').addEventListener('keydown', e => {
   if (e.key === 'Escape') return close();
   // liste fermée (moins de 2 caractères, clic ailleurs) : ni flèches ni Entrée sur des suggestions périmées
-  const items = $('#sugg').classList.contains('open') ? [...$('#sugg').querySelectorAll('a[href]')] : [];
-  if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && items.length) { e.preventDefault(); sel = (sel + (e.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length;
-    items.forEach((x, i) => { x.classList.toggle('on', i === sel); x.setAttribute('aria-selected', i === sel); }); $('#q').setAttribute('aria-activedescendant', items[sel].id); }
+  const items = $('#sugg').classList.contains('open') ? suggItems() : [];
+  if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && items.length) { e.preventDefault(); pickSugg((sel + (e.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length); }
   if (e.key === 'Enter' && items[sel]) { go(items[sel].getAttribute('href')); close(); }
 });
 function closeSugg() { $('#sugg').classList.remove('open'); $('#sugg').innerHTML = ''; $('#q').setAttribute('aria-expanded', 'false'); $('#q').removeAttribute('aria-activedescendant'); }

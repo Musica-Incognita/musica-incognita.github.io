@@ -170,7 +170,10 @@ Screenshot: [web-settings.png](screenshots/web-settings.png).
 - `--menu` background, `--g-4` border, `--r-md` radius, `--shadow-pop` shadow, `--s-1` padding.
 - Options: `--s-2` padding, `--r-sm` radius, `--t-ui`; **hover / active option**: `--el` background.
 - Opened by a class: `.ms.open` for lists, `#sugg.open` for suggestions.
-- Search suggestions: up to `--sugg-h` (60% of the screen height), placed `--s-2` below the field.
+- Search suggestions: up to `--sugg-h` (60% of the screen height), placed `--s-2` below the field. 12 lines at most, in three
+  groups always in this order: families, subgenres, artists, each under its title (`.gt`: `--t-xs`, `--mut`) and separated by a
+  `--line` rule; places are kept for the next groups. Three weights: 800, 600 and 400. In a group: names that start with
+  the text first, then the shortest. The exact name, if there is one, is selected in advance (Enter opens it).
   Drop-down lists: up to `--menu-h` (280 px).
 
 ## Pills

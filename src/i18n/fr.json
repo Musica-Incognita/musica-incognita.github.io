@@ -235,8 +235,8 @@
   "one": "Afficher la suite ({n} sous-genre)",
   "other": "Afficher la suite ({n} sous-genres)"
  },
- "search.family": "famille",
- "search.subgenre": "sous-genre",
+ "search.families": "Familles",
+ "search.subgenres": "Sous-genres",
  "settings.home": "Accueil",
  "settings.home_title": "Bandeau de la page d’accueil",
  "settings.home_expanded": "Déplié",

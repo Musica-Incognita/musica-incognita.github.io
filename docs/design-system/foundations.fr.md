@@ -167,7 +167,7 @@ Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 Polices auto-hébergées dans `src/static/assets/fonts/` (servies sur `assets/fonts/`) (aucune requête vers Google), déclarées par les `@font-face` en tête de
 `src/style.css` : fichiers variables, un par alphabet (latin, latin étendu, vietnamien ; plus cyrillique et grec pour
 Inter), chacun téléchargé seulement si la page contient un caractère de sa plage. Les deux fichiers latins sont
-préchargés (`<link rel="preload">` dans `src/index.html`). Graisses disponibles : Archivo 600 à 800 ; Inter 300 à 600 (les fichiers vont de 100 à 900).
+préchargés (`<link rel="preload">` dans `src/index.html`). Graisses disponibles : Archivo 600 à 800 ; Inter 300 à 800 (les fichiers vont de 100 à 900).
 Licences : `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`, `OFL-Righteous.txt`.
 
 **Graisses**
@@ -179,7 +179,7 @@ Licences : `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`, `OFL-Righ
 | `--fw-medium` | 500 | Titres de groupe, en-têtes de tableau, noms dans les tableaux, sélecteur de langue |
 | `--fw-semibold` | 600 | Titres de section `h3`, titre de l'infobox, titre des cartes |
 | `--fw-bold` | 700 | Titres de page, cartes de famille, positions |
-| `--fw-black` | 800 | Bandeau d'accueil seulement : titre et chiffres clés |
+| `--fw-black` | 800 | Bandeau d'accueil (titre et chiffres clés) et familles dans les suggestions de recherche |
 
 **Échelle des tailles**
 

@@ -14,6 +14,7 @@ chiffre compte les commits publiés depuis ce tag (voir les paramètres du site)
 - Accueil : sur deux colonnes, familles réparties en 11 et 10 au lieu de 14 et 7 ; dans la colonne du milieu, le rap vient maintenant juste après la pop, avant l'électronique.
 - Artistes : Jean-Louis Aubert, Louis Bertignac et Corine Marienneau ajoutés, reliés à Téléphone ; Mass Hysteria passe du rock français au metal ; Johnny Hallyday d'abord en rock français, puis en yéyé, avec ses albums les plus vendus ; son fils David Hallyday ajouté ; -M- (Matthieu Chedid) ajouté, avec son groupe malien Lamomali ; Florent Pagny ajouté ; « D'eux » affiché sur la fiche de Céline Dion.
 - Nouveau sous-genre électronique : Électro balkanique & balkancore, avec 13 artistes de Bulgarie, de Serbie, de Grèce, d'Albanie, de Macédoine du Nord, de Roumanie, de Bosnie, de Slovénie et d'ailleurs (Goro, Marina Satti, Shantel…).
+- Recherche : résultats toujours en trois groupes titrés, familles, puis sous-genres, puis artistes, avec une graisse différente pour chacun.
 
 ## 3.2.0 (2026-12-13)
 

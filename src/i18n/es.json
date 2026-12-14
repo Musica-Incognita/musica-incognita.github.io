@@ -235,8 +235,8 @@
   "one": "Mostrar más ({n} subgénero)",
   "other": "Mostrar más ({n} subgéneros)"
  },
- "search.family": "familia",
- "search.subgenre": "subgénero",
+ "search.families": "Familias",
+ "search.subgenres": "Subgéneros",
  "settings.home": "Inicio",
  "settings.home_title": "Banda de la página de inicio",
  "settings.home_expanded": "Desplegado",
