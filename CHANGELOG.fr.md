@@ -17,6 +17,7 @@ chiffre compte les commits publiés depuis ce tag (voir les paramètres du site)
 - Recherche : résultats toujours en trois groupes titrés, familles, puis sous-genres, puis artistes, avec une graisse différente pour chacun.
 - Accueil : après le punk viennent le blues, le jazz, la soul, R&B & funk, puis la country & folk. Le jazz prend une couleur plus foncée, à mi-chemin entre le bleu du blues et le violet de la soul.
 - Carte : un niveau de zoom de moins (× 16 au plus) ; le bouton « Carte » de l'en-tête remet toujours le monde entier.
+- Musique classique : en-tête et filet d'un beige plus soutenu, bien distincts du fond (thème clair).
 
 ## 3.2.0 (2026-12-13)
 

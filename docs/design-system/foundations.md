@@ -111,7 +111,7 @@ attribute is used.
   or its lightness, text and fill alike (`l`, as jazz does: 0.42, darker, halfway between blues and soul);
 - some families use a fixed **tone** rather than a vivid colour (`TONES`): black (metal), brown (hip-hop, French-language
   rap), burgundy (country & folk), olive (bass music), petrol (Middle East), slate (modern classical), beige (classical
-  music: off-white fill under dark `--ink` text, taupe text and rules). The black fill gets slightly lighter in the dark
+  music: beige fill under dark `--ink` text, taupe text and rules). The black fill gets slightly lighter in the dark
   theme;
 - links in a family's colour are in medium weight (`--fw-medium`), whatever the family, except those in the breadcrumb and the footer.
 
@@ -152,7 +152,7 @@ Values read in the rendered page (light theme for the fill):
 | 3 | Middle East, Maghreb & Asia | `middle-east-maghreb-asia` | 195° | “petrol” tone | `oklch(.45 .08 195)` | `oklch(.80 .08 195)` | `oklch(.45 .085 195)` | white `--on-fc` |
 | 3 | European music | `european-music` | 212° | vivid | `oklch(0.49 0.083 212)` | `oklch(0.75 0.127 212)` | `oklch(0.8 0.135 212)` | ink `--ink` |
 | 3 | Modern classical, experimental & soundtracks | `modern-classical-experimental` | 235° | “slate” tone | `oklch(.45 .05 235)` | `oklch(.80 .04 235)` | `oklch(.46 .05 235)` | white `--on-fc` |
-| 3 | Classical music | `classical-music` | 80° | “ivory” tone | `oklch(.50 .045 80)` | `oklch(.88 .035 80)` | `oklch(.93 .03 80)` (dark: `oklch(.88 .035 80)`) | dark `--ink` |
+| 3 | Classical music | `classical-music` | 80° | “ivory” tone | `oklch(.50 .045 80)` | `oklch(.88 .035 80)` | `oklch(.84 .06 80)` (dark: `oklch(.88 .035 80)`) | dark `--ink` |
 ## Typography
 
 | Token | Value |

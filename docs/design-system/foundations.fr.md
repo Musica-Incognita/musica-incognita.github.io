@@ -112,7 +112,7 @@ classement) sont déclarées dans le `:root` de `src/style.css`. Aucun attribut 
   ou sa clarté, pour le texte et l'aplat (`l`, cas du jazz : 0,42, plus foncé, à mi-chemin du blues et de la soul) ;
 - certaines familles utilisent un **ton** fixe plutôt qu'une couleur vive (`TONES`) : noir (metal), marron (hip-hop,
   rap francophone), bordeaux (country & folk), olive (bass music), pétrole (Moyen-Orient), ardoise (classique moderne),
-  beige (musique classique : aplat blanc cassé sous texte foncé `--ink`, texte et filets taupe). L'aplat noir s'éclaircit
+  beige (musique classique : aplat beige sous texte foncé `--ink`, texte et filets taupe). L'aplat noir s'éclaircit
   un peu en thème sombre ;
 - les liens dans la couleur d'une famille sont en graisse medium (`--fw-medium`), quelle que soit la famille, sauf ceux du fil
   d'Ariane et du pied de page.
@@ -154,7 +154,7 @@ Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 | 3 | Moyen-Orient, Maghreb & Asie | `middle-east-maghreb-asia` | 195° | ton « petrol » | `oklch(.45 .08 195)` | `oklch(.80 .08 195)` | `oklch(.45 .085 195)` | blanc `--on-fc` |
 | 3 | Musiques d'Europe | `european-music` | 212° | vive | `oklch(0.49 0.083 212)` | `oklch(0.75 0.127 212)` | `oklch(0.8 0.135 212)` | encre `--ink` |
 | 3 | Classique moderne, expérimental & BO | `modern-classical-experimental` | 235° | ton « slate » | `oklch(.45 .05 235)` | `oklch(.80 .04 235)` | `oklch(.46 .05 235)` | blanc `--on-fc` |
-| 3 | Musique classique | `classical-music` | 80° | ton « ivory » | `oklch(.50 .045 80)` | `oklch(.88 .035 80)` | `oklch(.93 .03 80)` (sombre : `oklch(.88 .035 80)`) | foncé `--ink` |
+| 3 | Musique classique | `classical-music` | 80° | ton « ivory » | `oklch(.50 .045 80)` | `oklch(.88 .035 80)` | `oklch(.84 .06 80)` (sombre : `oklch(.88 .035 80)`) | foncé `--ink` |
 ## Typographie
 
 | Token | Valeur |

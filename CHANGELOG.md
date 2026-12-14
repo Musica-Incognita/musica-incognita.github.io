@@ -17,6 +17,7 @@ number counts the commits published since that tag (see the site's settings).
 - Search: results always in three titled groups, families, then subgenres, then artists, with a different weight for each.
 - Home page: after punk come blues, jazz, soul, R&B & funk, then country & folk. Jazz takes a darker colour, halfway between the blue of blues and the purple of soul.
 - Map: one zoom level less (× 16 at most); the “Map” button in the header always goes back to the whole world.
+- Classical music: header and rule in a stronger beige, clearly distinct from the background (light theme).
 
 ## 3.2.0 (2026-12-13)
 
