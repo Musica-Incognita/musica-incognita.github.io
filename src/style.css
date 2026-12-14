@@ -701,7 +701,7 @@ ol.al.plain li::before{content:none}
 /* mobile : bandeaux collés sous l'en-tête quand la page défile (--top-h, --title-h : mesurés par src/app.js). Ils sont
    collés là où ils se trouvent déjà en haut de page : aucun mouvement au début du défilement. Pas sur un écran très bas (téléphone couché) : ils le rempliraient */
 @media (max-width:800px) and (min-height:480px){
-  /* famille, sous-genre, artiste (leur filet dans le même élément) et recherche filtrée */
+  /* famille, sous-genre, artiste (leur filet dans le même élément), recherche filtrée, « À propos » et API */
   .ph.stay{position:sticky;top:var(--top-h);z-index:var(--z-sticky)}
   .ph.fam.stay{border-bottom:var(--bw-accent) solid var(--fs)}
   .ph.stay~.ph-line{height:0}

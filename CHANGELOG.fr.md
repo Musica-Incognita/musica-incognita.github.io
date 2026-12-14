@@ -8,6 +8,7 @@ chiffre compte les commits publiés depuis ce tag (voir les paramètres du site)
 ## 3.2.x (publiée en continu depuis le 2026-12-13)
 
 - Mobile : même espace au-dessus, entre et au-dessous des deux lignes de l'en-tête.
+- Mobile : le bandeau des pages « À propos » et API reste en haut au défilement, comme les autres.
 
 ## 3.2.0 (2026-12-13)
 

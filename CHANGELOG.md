@@ -8,6 +8,7 @@ number counts the commits published since that tag (see the site's settings).
 ## 3.2.x (published continuously since 2026-12-13)
 
 - Mobile: same space above, between and below the two lines of the header.
+- Mobile: the band of the About and API pages stays at the top when scrolling, like the others.
 
 ## 3.2.0 (2026-12-13)
 

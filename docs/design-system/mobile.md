@@ -45,7 +45,7 @@ shown in that block.
   band, without its “General information” caption (hidden on screen, kept for screen readers);
   “Essential albums” and “Related artists” headings centred. Artist with no band or member to show: name centred vertically
   in the band, which keeps the same height.
-- Family, subgenre, artist and filtered search: the whole band (`.ph.stay`, with its rule) stays stuck under the header when scrolling, without moving at all.
+- Family, subgenre, artist, filtered search, About and API: the whole band (`.ph.stay`, with its rule) stays stuck under the header when scrolling, without moving at all.
 - Home page: a single column of cards; key figures closer together (`--s-4`). When scrolling, the band goes from expanded to collapsed: title and introduction leave the screen, only the key figures stick under the header, above the cards. The triangle then points down: it goes back to the top, expanded.
 - Stuck bands: not on a screen less than 480 px high (phone held sideways), which they would fill.
 - Ranking and world map: breadcrumb and title do not move, the subtitle slides beneath them, then the rainbow rule

@@ -45,7 +45,7 @@ masqués par défaut et affichés dans ce bloc.
   bandeau, sans sa légende « Informations générales » (masquée à l'écran, gardée pour les lecteurs d'écran) ;
   titres « Albums incontournables » et « Artistes proches » centrés. Artiste sans groupe ni membre à afficher : nom centré
   en hauteur dans le bandeau, qui garde la même hauteur.
-- Famille, sous-genre, artiste et recherche filtrée : le bandeau entier (`.ph.stay`, avec son filet) reste collé sous l'en-tête au défilement, sans aucun mouvement.
+- Famille, sous-genre, artiste, recherche filtrée, « À propos » et API : le bandeau entier (`.ph.stay`, avec son filet) reste collé sous l'en-tête au défilement, sans aucun mouvement.
 - Accueil : une seule colonne de cartes ; chiffres clés plus serrés (`--s-4`). Au défilement, le bandeau passe de déplié à replié : titre et introduction sortent de l'écran, seuls les chiffres clés se collent sous l'en-tête, au-dessus des cartes. Le triangle pointe alors vers le bas : il ramène en haut, bandeau déplié.
 - Bandeaux collés : pas sur un écran de moins de 480 px de haut (téléphone couché), qu'ils rempliraient.
 - Classement et carte du monde : le fil d'Ariane et le titre ne bougent pas, le sous-titre glisse dessous, puis le filet

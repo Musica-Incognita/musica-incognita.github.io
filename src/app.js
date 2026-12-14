@@ -988,9 +988,9 @@ function render() {
   <nav class="foot-nav" aria-label="${T('page.footer')}">${footL.join('<span aria-hidden="true">|</span>')}</nav></footer>`;
   // en-tête de page (fil d'Ariane, titre, sous-titre) dans un bandeau teinté ; tableaux dans un cadre défilant
   const w = $('#main .w'), h2 = w.querySelector(':scope>h2');
-  // bandeau aux couleurs de l'accueil, sauf familles, sous-genres et artistes : couleur de leur famille (.fam) ; sur ces pages et
-  // la recherche filtrée, il reste collé sous l'en-tête sur mobile (.stay)
-  if (h2) { const ph = document.createElement('div'); ph.className = fam ? 'ph fam stay' : h === '#/' ? 'ph stay' : 'ph'; const cr = w.querySelector(':scope>.crumb'), su = h2.nextElementSibling;
+  // bandeau aux couleurs de l'accueil, sauf familles, sous-genres et artistes : couleur de leur famille (.fam) ; sur ces pages,
+  // la recherche filtrée, « À propos » et l'API, il reste collé sous l'en-tête sur mobile (.stay)
+  if (h2) { const ph = document.createElement('div'); ph.className = fam ? 'ph fam stay' : ['#/', '#/about', '#/api'].includes(h) ? 'ph stay' : 'ph'; const cr = w.querySelector(':scope>.crumb'), su = h2.nextElementSibling;
     h2.before(ph); [cr, h2, su && su.classList.contains('sub-t') ? su : null].filter(Boolean).forEach(e => ph.append(e));
     if (fam) ph.after(Object.assign(document.createElement('div'), { className: 'ph-line' }));
     // classement et carte : sur mobile, le titre reste en haut, le sous-titre défile dessous, puis le filet se colle sous le titre

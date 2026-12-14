@@ -136,14 +136,14 @@ class Mobile(PageTest):
                     self.assertAlmostEqual(hauteur, avec_groupe, delta=.5)
 
     def test_bandeaux_colles(self):
-        # artiste, sous-genre, famille, recherche filtrée : le bandeau reste sous l'en-tête, sans bouger d'un pixel ; accueil : seuls les
+        # artiste, sous-genre, famille, recherche filtrée, « À propos », API : le bandeau reste sous l'en-tête, sans bouger d'un pixel ; accueil : seuls les
         # chiffres restent, déplié comme replié ; rien ne passe par-dessus ; téléphone couché : rien ne reste collé
         bords = """(s => { const r = e => document.querySelector(e).getBoundingClientRect(); return [r(s).top, r(s).bottom, r('header').bottom]; })"""
         mouvement = """(s => { const e = document.querySelector(s), y = []; for (let i = 0; i <= 60; i += 1.5) { scrollTo(0, i); y.push(e.getBoundingClientRect().top); }
           scrollTo(0, 0); return Math.max(...y) - Math.min(...y); })"""
         for w, h, colle in ((390, 660, True), (320, 560, True), (700, 390, False)):
             self.page.set_viewport_size({"width": w, "height": h})
-            for u in ("/artist/the-beatles/?", "/artist/bjork/?", "/subgenre/70s-soul/?", "/family/jazz/?", "/?country=BE&"):
+            for u in ("/artist/the-beatles/?", "/artist/bjork/?", "/subgenre/70s-soul/?", "/family/jazz/?", "/?country=BE&", "/about/?", "/api/?"):
                 with self.subTest(page=u, largeur=w):
                     self.open(f"{u}lang=fr")
                     if colle:
