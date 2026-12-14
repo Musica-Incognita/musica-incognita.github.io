@@ -1,8 +1,8 @@
 {
 "site": {
-"subgenres": 498,
-"artists": 6156,
-"albums": 9453,
+"subgenres": 500,
+"artists": 6152,
+"albums": 9447,
 "countries": 184
 },
 "families": {
@@ -58,7 +58,7 @@
 "2000s-indie-rock",
 "contemporary-indie-rock"
 ],
-"artists": 662
+"artists": 660
 },
 "punk": {
 "subs": [
@@ -383,7 +383,7 @@
 "indie-folk",
 "chamber-folk"
 ],
-"artists": 319
+"artists": 322
 },
 "pop": {
 "subs": [
@@ -403,9 +403,11 @@
 "new-age-celtic-music",
 "90s-pop",
 "eurodance",
-"pop-rock-singer-songwriters",
+"80s-singer-songwriters",
+"90s-singer-songwriters",
 "twee-pop-c86",
 "chamber-pop",
+"2000s-2020s-singer-songwriters",
 "experimental-indie-pop",
 "electropop-indietronica",
 "hypnagogic-pop",
@@ -432,7 +434,7 @@
 "thai-pop-rock",
 "v-pop-vietnamese-indie"
 ],
-"artists": 753
+"artists": 747
 },
 "french-chanson-pop": {
 "subs": [

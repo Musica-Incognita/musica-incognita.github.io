@@ -269,52 +269,33 @@ Akcent | RO | m | French Kiss with Kylie (2006)
 Aqua | DK | fx | Aquarium (1997)
 Technotronic | BE | fx | Pump Up the Jam (1989)
 
-## Singer-songwriters pop & rock (80s-2020s) | pop-rock-singer-songwriters | 1980-2025 | Grandes plumes et voix solistes au-delà des scènes indé.
-Joni Mitchell | CA |
-Kate Bush | GB |
-Tracy Chapman | US | f | Tracy Chapman (1988); Crossroads (1989); New Beginning (1995)
-Sheryl Crow | US | f | Tuesday Night Music Club (1993); Sheryl Crow (1996)
+## Singer-songwriters 80s | 80s-singer-songwriters | 1980-1989 | De Kate Bush à Tracy Chapman : fortes personnalités, chansons d'auteur et premiers disques solo.
+@Kate Bush : Hounds of Love
 Tom Waits | US | | Rain Dogs (1985); Swordfishtrombones (1983); Mule Variations (1999)
-John Prine | US | | John Prine (1971); The Tree of Forgiveness (2018)
+Tracy Chapman | US | f | Tracy Chapman (1988); Crossroads (1989); New Beginning (1995)
 Suzanne Vega | US | f | Solitude Standing (1987); Suzanne Vega (1985)
-Lana Del Rey | US | f | Norman Fucking Rockwell! (2019); Born to Die (2012); Ultraviolence (2014)
-Beck | US | | Odelay (1996); Sea Change (2002); Mellow Gold (1994)
-Neneh Cherry | SE | f | Raw Like Sushi (1989); Blank Project (2014)
-Father John Misty | US | | I Love You, Honeybear (2015); Pure Comedy (2017)
-Bill Callahan | US | | Apocalypse (2011); Dream River (2013)
-Tracy Thorn | GB | f | A Distant Shore (1982); Record (2018)
-Everything but the Girl | GB | fx | Amplified Heart (1994); Walking Wounded (1996); Fuse (2023)
-Magnetic Fields | US | fx | 69 Love Songs (1999); Holiday (1994)
-Eddie Vedder | US | m | Ukulele Songs (2011); Earthling (2022)
-Rufus Wainwright | CA | | Want One (2003); Rufus Wainwright (1998)
-Kathleen Edwards | CA | f | Failer (2003)
-Joan Armatrading | GB | f | Joan Armatrading (1976); Me Myself I (1980)
-Joan As Police Woman | US | f | Real Life (2006)
-Lucy Dacus | US | f | Historian (2018); Forever Is a Feeling (2025)
-John Mayer | US | | * solo
-Marianne Faithfull | GB | f | * solo
-Jack White | US | | Blunderbuss (2012); Lazaretto (2014); No Name (2024)
 Sting | GB | m | The Dream of the Blue Turtles (1985); ...Nothing Like the Sun (1987); Ten Summoner's Tales (1993)
+Neneh Cherry | SE | f | Raw Like Sushi (1989); Blank Project (2014)
 Steve Winwood | GB | | Arc of a Diver (1980); Back in the High Life (1986); Roll with It (1988)
-Katie Melua | GE | f | Call Off the Search (2003); Piece by Piece (2005)
-Sarah McLachlan | CA | f | Fumbling Towards Ecstasy (1993); Surfacing (1997)
-Jewel | US | f | Pieces of You (1995)
-Paula Cole | US | f | This Fire (1996)
-Shawn Colvin | US | f | A Few Small Repairs (1996); Steady On (1989)
-Natalie Merchant | US | f | Tigerlily (1995)
-KT Tunstall | GB | f | Eye to the Telescope (2004)
-Vanessa Carlton | US | f | Be Not Nobody (2002); Harmonium (2004)
-Michelle Branch | US | f | The Spirit Room (2001)
-Dido | GB | f | No Angel (1999); Life for Rent (2003)
-Alannah Myles | CA | f | Alannah Myles (1989)
-Eva Cassidy | US | f | Songbird (1998); Live at Blues Alley (1996)
-Rob Thomas | US | m | ...Something to Be (2005); Cradlesong (2009)
-Ray Davies | GB | m | Other People's Lives (2006); Working Man's Café (2007)
-David Knopfler | GB | m | Release (1983); Ship of Dreams (2004)
-Mary Lambert | US | f | Heart on My Sleeve (2014)
+Tracy Thorn | GB | f | A Distant Shore (1982); Record (2018)
 Indigo Girls | US | f | Indigo Girls (1989); Rites of Passage (1992)
 Traveling Wilburys | US | m | Traveling Wilburys Vol. 1 (1988); Traveling Wilburys Vol. 3 (1990) [groupe] > The Beatles, Tom Petty and the Heartbreakers
-SuperHeavy | GB | fx | SuperHeavy (2011) [groupe] > The Rolling Stones, Eurythmics
+Alannah Myles | CA | f | Alannah Myles (1989)
+
+## Singer-songwriters 90s | 90s-singer-songwriters | 1990-1999 | Jeff Buckley, Beck, Sheryl Crow : guitares, confidences et plumes singulières des années 90.
+Jeff Buckley | US | | Grace (1994); Sketches for My Sweetheart the Drunk (1998)
+Elliott Smith | US | | Either/Or (1997); XO (1998); Elliott Smith (1995)
+Beck | US | | Odelay (1996); Sea Change (2002); Mellow Gold (1994)
+Sheryl Crow | US | f | Tuesday Night Music Club (1993); Sheryl Crow (1996)
+Magnetic Fields | US | fx | 69 Love Songs (1999); Holiday (1994)
+Sarah McLachlan | CA | f | Fumbling Towards Ecstasy (1993); Surfacing (1997)
+Everything but the Girl | GB | fx | Amplified Heart (1994); Walking Wounded (1996); Fuse (2023)
+Jewel | US | f | Pieces of You (1995)
+Natalie Merchant | US | f | Tigerlily (1995)
+Dido | GB | f | No Angel (1999); Life for Rent (2003)
+Shawn Colvin | US | f | A Few Small Repairs (1996); Steady On (1989)
+Paula Cole | US | f | This Fire (1996)
+Eva Cassidy | US | f | Songbird (1998); Live at Blues Alley (1996)
 
 ## Twee pop & C86 | twee-pop-c86 | 1986-1995 | Guitares claires, voix fragiles et naïveté assumée : l'indie pop des fanzines et des labels Sarah et K.
 @Heavenly
@@ -333,6 +314,23 @@ Sean Lennon | US | m | Into the Sun (1998); Friendly Fire (2006)
 @Tindersticks
 The Divine Comedy | GB | m | Casanova (1996)
 Final Fantasy | CA | m | He Poos Clouds (2006)
+
+## Singer-songwriters 2000-2025 | 2000s-2020s-singer-songwriters | 2000-2025 | De Rufus Wainwright à Lana Del Rey : les grandes plumes solo du XXIe siècle.
+Lana Del Rey | US | f | Norman Fucking Rockwell! (2019); Born to Die (2012); Ultraviolence (2014)
+Father John Misty | US | | I Love You, Honeybear (2015); Pure Comedy (2017)
+Bill Callahan | US | | Apocalypse (2011); Dream River (2013)
+Rufus Wainwright | CA | | Want One (2003); Rufus Wainwright (1998)
+John Mayer | US | | * solo
+Jack White | US | | Blunderbuss (2012); Lazaretto (2014); No Name (2024)
+Lucy Dacus | US | f | Historian (2018); Forever Is a Feeling (2025)
+Joan As Police Woman | US | f | Real Life (2006)
+KT Tunstall | GB | f | Eye to the Telescope (2004)
+Katie Melua | GE | f | Call Off the Search (2003); Piece by Piece (2005)
+Kathleen Edwards | CA | f | Failer (2003)
+Eddie Vedder | US | m | Ukulele Songs (2011); Earthling (2022)
+Ray Davies | GB | m | Other People's Lives (2006); Working Man's Café (2007)
+Vanessa Carlton | US | f | Be Not Nobody (2002); Harmonium (2004)
+Michelle Branch | US | f | The Spirit Room (2001)
 
 ## Pop expérimentale & indie pop 2000s | experimental-indie-pop | 2002-2015 | Animal Collective, Dirty Projectors, Deerhunter : pop indé aventureuse.
 @Animal Collective

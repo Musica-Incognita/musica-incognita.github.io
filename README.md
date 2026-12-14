@@ -12,7 +12,7 @@ neighbouring scenes**.
 
 It is neither a player nor an exhaustive catalogue: it is a selection to browse, with a “Listen” search link for every
 album (Tidal, Spotify, YouTube Music, Apple Music, Amazon Music or Deezer, chosen once and remembered, changeable in the settings).
-About 6,150 artists, 498 subgenres in 21 families, 184 countries; the interface is in English (by default), Spanish and
+About 6,150 artists, 500 subgenres in 21 families, 184 countries; the interface is in English (by default), Spanish and
 French.
 
 ## Using the site
