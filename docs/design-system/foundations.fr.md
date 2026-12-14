@@ -123,8 +123,11 @@ fond `--box`). Les familles à ton n'y figurent pas.
 
 **Organisation à l'accueil** (`FAM_COLS`) : trois colonnes fixes de sept familles, chacune dans une gamme :
 1. rouge vers violet : guitares et musiques afro-américaines ;
-2. rose, jaune et marron : pop, électronique et rap ;
+2. rose, marron et jaune : pop et rap, puis électronique ;
 3. vert vers turquoise : musiques du monde et classique.
+
+Sur deux colonnes, celle du milieu est coupée après le rap francophone : la pop et le rap finissent la première colonne
+(11 familles), l'électronique commence la seconde (10).
 
 Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 
@@ -139,11 +142,11 @@ Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 | 1 | Blues | `blues` | 264° | vive | `oklch(0.49 0.210 264)` | `oklch(0.75 0.124 264)` | `oklch(0.49 0.276 264)` | blanc `--on-fc` |
 | 2 | Pop | `pop` | 352° | vive, aplat clair imposé | `oklch(0.49 0.197 352)` | `oklch(0.75 0.171 352)` | `oklch(0.74 0.180 352)` | encre `--ink` |
 | 2 | Chanson & pop francophone | `french-chanson-pop` | 328° | vive | `oklch(0.49 0.210 328)` | `oklch(0.75 0.180 328)` | `oklch(0.75 0.250 328)` | encre `--ink` |
+| 2 | Hip-hop | `hip-hop` | 55° | ton « brown » | `oklch(.44 .09 55)` | `oklch(.76 .08 60)` | `oklch(.45 .095 55)` | blanc `--on-fc` |
+| 2 | Rap francophone | `french-language-rap` | 35° | ton « brown » | `oklch(.44 .09 35)` | `oklch(.76 .08 40)` | `oklch(.45 .095 35)` | blanc `--on-fc` |
 | 2 | Électronique | `electronic` | 95° | vive | `oklch(0.49 0.098 95)` | `oklch(0.75 0.149 95)` | `oklch(0.88 0.175 95)` | encre `--ink` |
 | 2 | Drum & bass | `drum-bass` | 112° | vive | `oklch(0.49 0.105 112)` | `oklch(0.75 0.161 112)` | `oklch(0.9 0.193 112)` | encre `--ink` |
 | 2 | Bass music | `bass-music` | 105° | ton « olive » | `oklch(.45 .09 105)` | `oklch(.80 .10 105)` | `oklch(.45 .09 105)` | blanc `--on-fc` |
-| 2 | Hip-hop | `hip-hop` | 55° | ton « brown » | `oklch(.44 .09 55)` | `oklch(.76 .08 60)` | `oklch(.45 .095 55)` | blanc `--on-fc` |
-| 2 | Rap francophone | `french-language-rap` | 35° | ton « brown » | `oklch(.44 .09 35)` | `oklch(.76 .08 40)` | `oklch(.45 .095 35)` | blanc `--on-fc` |
 | 3 | Reggae & Caraïbes | `reggae-caribbean` | 190° | vive | `oklch(0.49 0.082 190)` | `oklch(0.75 0.126 190)` | `oklch(0.8 0.134 190)` | encre `--ink` |
 | 3 | Amérique latine | `latin-america` | 165° | vive | `oklch(0.49 0.100 165)` | `oklch(0.75 0.153 165)` | `oklch(0.74 0.150 165)` | encre `--ink` |
 | 3 | Afrique | `africa` | 146° | vive | `oklch(0.49 0.145 146)` | `oklch(0.75 0.180 146)` | `oklch(0.7 0.150 146)` | encre `--ink` |
@@ -303,7 +306,6 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--rk-pos-lines` | 3 | (cartes) | Hauteur minimale d'une ligne du classement agrégé, en lignes de positions |
 | `--wt-lines` | 2 | (cartes) | Hauteur minimale d'une ligne des tableaux d'artistes et de sous-genres, en lignes de texte |
 | `--search-w` | 720 px | (pleine largeur) | Largeur maximale de la recherche |
-| `--col-min` | 340 px | (une colonne) | Largeur minimale d'une colonne de cartes à l'accueil |
 | `--text-w` | 72 ch | 72 ch | Largeur maximale d'un chapeau |
 | `--label-w` | 40 % | 40 % | Colonne des libellés de l'infobox |
 | `--menu-h` | 280 px | 280 px | Hauteur maximale d'une liste déroulante |
@@ -333,8 +335,8 @@ Hors du bloc `:root`, seules ces valeurs structurelles restent écrites telles q
 pas un choix de design) : `0` ; `1` (opacité pleine, `flex:1`, découpe de `border-image`) ; `-1` dans un `calc()` qui
 inverse un token ; `100%`, `1fr`, `minmax(0, …)` ; le centrage `top:50%` + `translateY(-50%)` ; `width:1%` (colonne
 ajustée à son contenu) ; `-105%` (tiroir hors écran) ; les numéros de lignes de grille (`grid-area`) ; les quatre
-colonnes de chiffres du bandeau d'accueil ; le seuil `800px` des media queries (une variable CSS n'y est pas
-utilisable) ; la géométrie des icônes SVG (`viewBox`, `stroke-width`). Tout le reste passe par un token. Le contrôle
+colonnes de chiffres du bandeau d'accueil ; le seuil `800px` des media queries et ceux des container queries (une
+variable CSS n'y est pas utilisable) ; la géométrie des icônes SVG (`viewBox`, `stroke-width`). Tout le reste passe par un token. Le contrôle
 automatique cherche aussi les nombres sans unité (graisses, z-index, interlignes, angles).
 
 

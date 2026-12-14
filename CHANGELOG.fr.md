@@ -11,6 +11,7 @@ chiffre compte les commits publiés depuis ce tag (voir les paramètres du site)
 - Mobile : le bandeau des pages « À propos » et API reste en haut au défilement, comme les autres.
 - Mobile : plus d'ombre grise au bord gauche de l'écran ; pas de fil d'Ariane sur les familles et les sous-genres, comme sur les artistes.
 - Classement, sur ordinateur avec Firefox : tous les classements sont de nouveau cités sous le titre, pas seulement le premier.
+- Accueil : sur deux colonnes, familles réparties en 11 et 10 au lieu de 14 et 7 ; dans la colonne du milieu, le rap vient maintenant juste après la pop, avant l'électronique.
 
 ## 3.2.0 (2026-12-13)
 

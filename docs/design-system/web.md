@@ -42,11 +42,11 @@
 - Mobile-only elements (“Filters” button, header of the filter drawer) are hidden; the mobile block shows them.
 
 ## Content
-- **Home page**: centred band, then family cards in columns of at least `--col-min` (340 px) (`.cols`, `auto-fit`), `--s-4`
-  gap; three columns on a large screen.
+- **Home page**: centred band, then family cards in one, two or three columns of at least 340 px (`.cols`), `--s-4`
+  gap; on two columns, the middle one is shared between the other two (see `FAM_COLS` in [foundations.md](foundations.md)).
 - **Infobox**: floats to the right of the text (300 px), with text and lists flowing around it.
 - **Tables**: real tables, visible headers, row hover.
 
 ## Breakpoints
 - 800 px: switch to the mobile layout (see [mobile.md](mobile.md)).
-- The width of the home page columns adapts without a breakpoint (`minmax(--col-min, 1fr)`).
+- Home page columns: depending on the width of the content, not of the screen (container `.fams`): two from 696 px, three from 1052 px.

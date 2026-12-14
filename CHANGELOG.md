@@ -11,6 +11,7 @@ number counts the commits published since that tag (see the site's settings).
 - Mobile: the band of the About and API pages stays at the top when scrolling, like the others.
 - Mobile: no more grey shadow on the left edge of the screen; no breadcrumb on family and subgenre pages, as on artist pages.
 - Ranking, on desktop with Firefox: every ranking is listed under the title again, not just the first one.
+- Home page: on two columns, families split 11 and 10 instead of 14 and 7; in the middle column, rap now comes right after pop, before electronic.
 
 ## 3.2.0 (2026-12-13)
 

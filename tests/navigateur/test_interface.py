@@ -625,6 +625,24 @@ class Interface(PageTest):
         expect(p.locator("#main .hero")).to_be_visible()
         expect(p).to_have_title("Musica Incognita")
 
+    def test_colonnes_de_l_accueil(self):
+        # trois colonnes de 7 familles ; deux : 11 et 10, coupées après le rap francophone ; une seule : même ordre ; toujours le même écart
+        a = ["rock", "metal", "punk", "country-folk", "soul-rnb-funk", "jazz", "blues"]
+        b, c = ["pop", "french-chanson-pop", "hip-hop", "french-language-rap"], ["electronic", "drum-bass", "bass-music"]
+        d = ["reggae-caribbean", "latin-america", "africa", "middle-east-maghreb-asia", "european-music", "modern-classical-experimental", "classical-music"]
+        for w, attendu in ((1920, [a, b + c, d]), (1400, [a, b + c, d]), (1300, [a + b, c + d]), (1050, [a + b, c + d]), (900, [a + b + c + d]), (390, [a + b + c + d])):
+            for lang in ("en", "fr"):
+                with self.subTest(largeur=w, langue=lang):
+                    self.page.set_viewport_size({"width": w, "height": 900})
+                    self.open(f"/?lang={lang}")
+                    cols = {}
+                    for x, haut, bas, f in self.js("""[...document.querySelectorAll('.portal')].map(e => { const r = e.getBoundingClientRect();
+                        return [Math.round(r.left), r.top, r.bottom, e.dataset.fam]; })"""):
+                        cols.setdefault(x, []).append((haut, bas, f))
+                    self.assertEqual([[f for _, _, f in cols[x]] for x in sorted(cols)], attendu)
+                    self.assertEqual({round(n[0] - p[1]) for l in cols.values() for p, n in zip(l, l[1:])}, {16})
+                    self.assertEqual(len({round(l[0][0]) for l in cols.values()}), 1)  # alignées en haut
+
     def test_colonne_repliable_et_memorisee(self):
         p, burger = self.page, self.page.locator("#burger")
         self.open("/?lang=fr")

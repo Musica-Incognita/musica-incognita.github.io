@@ -523,9 +523,10 @@ function apiPage() {
 }
 // cartes de familles : colonnes fixes, déplier une carte ne fait rien changer de colonne. Familles proches ensemble,
 // les plus grandes en tête, chaque famille satellite juste sous sa grande famille : guitares et musiques afro-américaines,
-// puis pop, électronique et rap, puis musiques du monde. Une famille absente de la table va dans la dernière colonne.
+// puis pop, rap et électronique, puis musiques du monde. La colonne du milieu est en deux groupes : sur trois colonnes, l'un sous
+// l'autre ; sur deux, pop et rap finissent la première, l'électronique commence la seconde. Une famille absente de la table va à la fin.
 const FAM_COLS = [['rock', 'metal', 'punk', 'country-folk', 'soul-rnb-funk', 'jazz', 'blues'],
-  ['pop', 'french-chanson-pop', 'electronic', 'drum-bass', 'bass-music', 'hip-hop', 'french-language-rap'],
+  ['pop', 'french-chanson-pop', 'hip-hop', 'french-language-rap'], ['electronic', 'drum-bass', 'bass-music'],
   ['reggae-caribbean', 'latin-america', 'africa', 'middle-east-maghreb-asia', 'european-music', 'modern-classical-experimental', 'classical-music']];
 // ---------- carte du monde (#/map) ----------
 // Fond : assets/world.js (scripts/worldmap.py : Natural Earth, projection Equal Earth), chargé à la première visite.
@@ -724,7 +725,7 @@ function buildMap() {
 }
 const famCols = () => { const F = Object.fromEntries(DB.families.map(f => [f.id, f])), placed = new Set(FAM_COLS.flat());
   const cols = FAM_COLS.map(c => c.filter(id => F[id]).map(id => F[id]));
-  cols[cols.length - 1].push(...DB.families.filter(f => !placed.has(f.id))); return cols; };
+  cols[cols.length - 1].push(...DB.families.filter(f => !placed.has(f.id))); return [cols.slice(0, 2), cols.slice(2)]; };  // deux moitiés
 // bandeau d'accueil : déplié (tout) ou replié (chiffres seulement) ; choix mémorisé (mi-hero, absent = déplié), par le triangle du
 // bandeau ou dans les paramètres. Mobile : en descendant, seuls les chiffres restent sous l'en-tête, comme s'il était replié
 let heroOn = store.get('mi-hero') !== 'off';
@@ -761,8 +762,8 @@ function home() {
   <div><p>${T('home.intro')}</p>
   <p class="note">${T('home.note')}</p></div></div>
   <div class="figs" tabindex="-1">${[[s.subgenres, 'home.fig_styles'], [s.artists, 'home.fig_artists'], [s.albums, 'home.fig_albums'], [s.countries, 'home.fig_countries']].map(([n, k]) => `<div><b>${num(n)}</b>${T(k, { n })}</div>`).join('')}<button class="btn ic sz-xs quiet" id="heroTgl" type="button" aria-controls="heroT"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 7l8 10H4z"/></svg></button></div></section>
-  <div class="cols">${famCols().map(col => `<div class="col">${col.map(f => `<div class="portal" data-fam="${f.id}"><h4><a href="#/family/${f.id}">${esc(f.name)}<span>${T('common.n_styles', { n: f.subs.length })}</span></a></h4>
-    <div class="clip">${inl(f.subs.map(id => `${sLink(id)} <small>${S[id].artists.length}</small>`))}</div></div>`).join('')}</div>`).join('')}</div>`;
+  <div class="fams"><div class="cols">${famCols().map(half => `<div class="half">${half.map(col => `<div class="col">${col.map(f => `<div class="portal" data-fam="${f.id}"><h4><a href="#/family/${f.id}">${esc(f.name)}<span>${T('common.n_styles', { n: f.subs.length })}</span></a></h4>
+    <div class="clip">${inl(f.subs.map(id => `${sLink(id)} <small>${S[id].artists.length}</small>`))}</div></div>`).join('')}</div>`).join('')}</div>`).join('')}</div></div>`;
 }
 let resultLimit = 300;  // artistes affichés par la recherche filtrée avant « Afficher la suite »
 // un filtre change la liste : « Afficher la suite » repart du début (recherche filtrée et classement agrégé)

@@ -121,8 +121,11 @@ by hue starting from red, under the home page band and the page bands other than
 
 **Arrangement on the home page** (`FAM_COLS`): three fixed columns of seven families, each with its own range:
 1. red to purple: guitars and African-American music;
-2. pink, yellow and brown: pop, electronic and rap;
+2. pink, brown and yellow: pop and rap, then electronic;
 3. green to turquoise: music from around the world and classical.
+
+On two columns, the middle one is split after French-language rap: pop and rap end the first column (11 families), electronic
+starts the second (10).
 
 Values read in the rendered page (light theme for the fill):
 
@@ -137,11 +140,11 @@ Values read in the rendered page (light theme for the fill):
 | 1 | Blues | `blues` | 264° | vivid | `oklch(0.49 0.210 264)` | `oklch(0.75 0.124 264)` | `oklch(0.49 0.276 264)` | white `--on-fc` |
 | 2 | Pop | `pop` | 352° | vivid, light fill forced | `oklch(0.49 0.197 352)` | `oklch(0.75 0.171 352)` | `oklch(0.74 0.180 352)` | ink `--ink` |
 | 2 | French chanson & pop | `french-chanson-pop` | 328° | vivid | `oklch(0.49 0.210 328)` | `oklch(0.75 0.180 328)` | `oklch(0.75 0.250 328)` | ink `--ink` |
+| 2 | Hip-hop | `hip-hop` | 55° | “brown” tone | `oklch(.44 .09 55)` | `oklch(.76 .08 60)` | `oklch(.45 .095 55)` | white `--on-fc` |
+| 2 | French-language rap | `french-language-rap` | 35° | “brown” tone | `oklch(.44 .09 35)` | `oklch(.76 .08 40)` | `oklch(.45 .095 35)` | white `--on-fc` |
 | 2 | Electronic | `electronic` | 95° | vivid | `oklch(0.49 0.098 95)` | `oklch(0.75 0.149 95)` | `oklch(0.88 0.175 95)` | ink `--ink` |
 | 2 | Drum & bass | `drum-bass` | 112° | vivid | `oklch(0.49 0.105 112)` | `oklch(0.75 0.161 112)` | `oklch(0.9 0.193 112)` | ink `--ink` |
 | 2 | Bass music | `bass-music` | 105° | “olive” tone | `oklch(.45 .09 105)` | `oklch(.80 .10 105)` | `oklch(.45 .09 105)` | white `--on-fc` |
-| 2 | Hip-hop | `hip-hop` | 55° | “brown” tone | `oklch(.44 .09 55)` | `oklch(.76 .08 60)` | `oklch(.45 .095 55)` | white `--on-fc` |
-| 2 | French-language rap | `french-language-rap` | 35° | “brown” tone | `oklch(.44 .09 35)` | `oklch(.76 .08 40)` | `oklch(.45 .095 35)` | white `--on-fc` |
 | 3 | Reggae & Caribbean | `reggae-caribbean` | 190° | vivid | `oklch(0.49 0.082 190)` | `oklch(0.75 0.126 190)` | `oklch(0.8 0.134 190)` | ink `--ink` |
 | 3 | Latin America | `latin-america` | 165° | vivid | `oklch(0.49 0.100 165)` | `oklch(0.75 0.153 165)` | `oklch(0.74 0.150 165)` | ink `--ink` |
 | 3 | Africa | `africa` | 146° | vivid | `oklch(0.49 0.145 146)` | `oklch(0.75 0.180 146)` | `oklch(0.7 0.150 146)` | ink `--ink` |
@@ -301,7 +304,6 @@ The three scales `--ctl-h-*`, `--icon-*` and `--check-*` feed the xs to xl sizes
 | `--rk-pos-lines` | 3 | (cards) | Minimum height of a row in the aggregate ranking, in lines of positions |
 | `--wt-lines` | 2 | (cards) | Minimum height of a row in artist and subgenre tables, in lines of text |
 | `--search-w` | 720 px | (full width) | Maximum width of the search |
-| `--col-min` | 340 px | (one column) | Minimum width of a column of cards on the home page |
 | `--text-w` | 72 ch | 72 ch | Maximum width of a lead |
 | `--label-w` | 40% | 40% | Label column of the infobox |
 | `--menu-h` | 280 px | 280 px | Maximum height of a drop-down list |
@@ -331,7 +333,7 @@ Outside the `:root` block, only these structural values are still written direct
 design choice): `0`; `1` (full opacity, `flex:1`, `border-image` slicing); `-1` in a `calc()` that negates a token;
 `100%`, `1fr`, `minmax(0, …)`; centring with `top:50%` + `translateY(-50%)`; `width:1%` (column fitted to its content);
 `-105%` (drawer off screen); grid line numbers (`grid-area`); the four columns of figures in the home page band; the
-`800px` threshold of media queries (a CSS variable cannot be used there); the geometry of SVG icons (`viewBox`,
+`800px` threshold of media queries and those of container queries (a CSS variable cannot be used there); the geometry of SVG icons (`viewBox`,
 `stroke-width`). Everything else goes through a token. The automatic check also looks for unitless numbers (weights,
 z-index, line heights, angles).
 

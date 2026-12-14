@@ -42,11 +42,11 @@
 - Les éléments propres au mobile (bouton « Filtres », en-tête du tiroir des filtres) sont masqués ; le bloc mobile les affiche.
 
 ## Contenus
-- **Accueil** : bandeau centré, puis cartes de familles en colonnes de `--col-min` (340 px) minimum (`.cols`, `auto-fit`), écart
-  `--s-4` ; trois colonnes sur un grand écran.
+- **Accueil** : bandeau centré, puis cartes de familles en une, deux ou trois colonnes d'au moins 340 px (`.cols`), écart
+  `--s-4` ; sur deux colonnes, celle du milieu est partagée entre les deux autres (voir `FAM_COLS` dans [foundations.fr.md](foundations.fr.md)).
 - **Infobox** : flotte à droite du texte (300 px), le texte et les listes l'entourent.
 - **Tableaux** : vrais tableaux, en-têtes visibles, survol de ligne.
 
 ## Points de rupture
 - 800 px : passage à la mise en page mobile (voir [mobile.fr.md](mobile.fr.md)).
-- La largeur des colonnes de l'accueil s'adapte sans point de rupture (`minmax(--col-min, 1fr)`).
+- Colonnes de l'accueil : selon la largeur du contenu, pas de l'écran (conteneur `.fams`) : deux à partir de 696 px, trois à partir de 1052 px.
