@@ -148,7 +148,7 @@ where the artists come from, supporting files, procedures). Rules not to forget:
   Every new text or subgenre must have its translation in each language (`check.py` verifies it). Test with
   `--accept-lang=fr-FR`, `es-ES` and `en-US`.
 - Unit tests: `tests/` (reading of the seeds, aggregate ranking, albums shown, compact database, API, cache of
-  `enrich.py`, tidy data, documentation in two languages), run
+  `enrich.py`, tidy data, Chromium launches, documentation in two languages), run
   by `check.py` (also in CI) or on their own: `python3 -m unittest discover -s tests`. A bug fixed in `build.py`
   gets a test there.
 - Interface tests: `tests/navigateur/` (Playwright, `unittest`; shared tools in `commun.py`: site served by
@@ -169,8 +169,9 @@ where the artists come from, supporting files, procedures). Rules not to forget:
   `unpack()` compared with `data/db.json` in Chromium; pages served as on GitHub Pages). Any
   difference in rendering must match the intended change. `--static` without Chromium; `--no-build` if the site is already built.
 - Check visually with headless Chromium, the site being served (`python3 scripts/make.py serve`, in the background):
-  `chromium --headless=new --disable-gpu --no-sandbox --hide-scrollbars --virtual-time-budget=4000 --window-size=1400,900 --screenshot=out.png "http://127.0.0.1:8000/artist/the-beatles/"`
-  (width 400 for mobile, `--force-dark-mode` for the dark theme).
+  `python3 scripts/chrome.py --virtual-time-budget=4000 --window-size=1400,900 --screenshot=out.png "http://127.0.0.1:8000/artist/the-beatles/"`
+  (width 400 for mobile, `--force-dark-mode` for the dark theme). Never launch `chromium --headless` directly: each launch
+  leaves a 2 MB profile in `~/.cache/chromium-headless` (51 GB in ten days); `chrome.run()` in `scripts/chrome.py` deletes its own.
 
 ## Publishing
 

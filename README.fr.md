@@ -60,7 +60,7 @@ n'est pas versionné.
 src/                 pages, style (tokens du design system), code ; src/static/ : fichiers copiés tels quels
 data/                seeds (sélection éditoriale), i18n, caches, rapports de contrôle
 scripts/             make (point d'entrée), build, check, enrich, charts, logo, icons, og, worldmap, catalogue,
-                     api, captures, verify_live, server
+                     api, captures, verify_live, server, chrome
 tests/               tests unitaires ; tests/navigateur/ : tests d'interface (Playwright)
 docs/                données, design system, captures ; en anglais (X.md) et en français (X.fr.md)
 ```
