@@ -239,6 +239,24 @@ class Mobile(PageTest):
         self.page.set_viewport_size({"width": 1280, "height": 800})  # écran agrandi : la liste revient en entier
         self.page.wait_for_function("![...document.querySelectorAll('.ph .lists>span')].some(e => e.hidden)")
 
+    def test_sous_titre_du_classement_entier_sur_ordinateur(self):
+        # tous les classements cités, y compris dans Firefox, qui donne un scrollHeight aux éléments dans le fil du texte (imité ici)
+        self.page.add_init_script("""(() => { const d = Object.getOwnPropertyDescriptor(Element.prototype, 'scrollHeight');
+          Object.defineProperty(Element.prototype, 'scrollHeight', { configurable: true, get() {
+            return getComputedStyle(this).display === 'inline' ? Math.round(this.getBoundingClientRect().height) : d.get.call(this); } }); })()""")
+        masques = "[...document.querySelectorAll('.ph .lists > span')].map(e => e.hidden)"
+        for w in (1400, 801):
+            with self.subTest(largeur=w):
+                self.page.set_viewport_size({"width": w, "height": 900})
+                self.open("/ranking/?lang=fr")
+                vus = self.js(masques)
+                self.assertGreater(len(vus), 20)
+                self.assertFalse(any(vus))
+        self.page.set_viewport_size({"width": 390, "height": 800})  # fenêtre rétrécie puis élargie : coupée, puis de nouveau entière
+        self.page.wait_for_function(f"{masques}.some(x => x)")
+        self.page.set_viewport_size({"width": 1400, "height": 900})
+        self.page.wait_for_function(f"!{masques}.some(x => x)")
+
     def test_pages_du_classement_sur_une_ligne(self):
         # toutes les centaines, ou deux flèches à chaque bout et les centaines qui défilent entre elles, celle en cours au milieu
         p = self.page

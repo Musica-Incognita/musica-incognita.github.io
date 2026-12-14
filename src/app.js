@@ -573,10 +573,11 @@ function rowsClip(c) {
 const rowsW = new WeakMap(), rowsObs = new ResizeObserver(es => es.forEach(({ target: c, contentRect: r }) => {
   if (rowsW.get(c) !== r.width) { rowsW.set(c, r.width); rowsClip(c); } }));  // largeur seule : masquer change la hauteur
 // sous-titre du classement : sur mobile, trois lignes au plus (line-clamp) ; les noms qui n'y tiennent pas en entier sont masqués et
-// « … » (classe cut) suit le dernier nom complet
+// « … » (classe cut) suit le dernier nom complet. Sur ordinateur, la liste est dans le fil du texte (clientHeight : 0) : rien à couper ;
+// Firefox lui donne quand même un scrollHeight, Chromium non
 function listsClip() {
   const c = $('.ph .lists'); if (!c) return;
-  const it = [...c.children], over = () => c.scrollHeight > c.clientHeight + 1;
+  const it = [...c.children], over = () => c.clientHeight && c.scrollHeight > c.clientHeight + 1;
   it.forEach(x => x.hidden = false); c.classList.remove('cut');
   for (let i = it.length - 1; i > 0 && over(); i--) { it[i].hidden = true; c.classList.add('cut'); }
 }
