@@ -531,13 +531,15 @@ const FAM_COLS = [['rock', 'metal', 'punk', 'blues', 'jazz', 'soul-rnb-funk', 'c
   ['reggae-caribbean', 'latin-america', 'africa', 'middle-east-maghreb-asia', 'european-music', 'modern-classical-experimental', 'classical-music']];
 // ---------- carte du monde (#/map) ----------
 // Fond : assets/world.js (scripts/worldmap.py : Natural Earth, projection Equal Earth), chargé à la première visite.
-// La carte est construite une fois (par langue), puis replacée dans chaque rendu : le zoom et la position restent.
+// La carte est construite une fois (par langue), puis replacée dans chaque rendu : le zoom et la position restent,
+// sauf quand on y vient par un lien « Carte » (en-tête, pied de page) : elle repart du monde entier (mapReset).
 // Un clic sur un pays l'ajoute au filtre des pays (st.country), un second clic l'en retire ; un pays ajouté par le
 // champ « Pays » de la colonne des filtres est cadré par la carte (micro-États compris).
 let mapW = null, mapLang = '', mapLoading = false, mapPrev = null, mapClicked = false, mapCnt = {}, mapApply, mapZoomTo, mapRetip, mapObs;
 // police chargée après coup (drapeaux) : la bulle affichée est remesurée (un seul écouteur, pour la carte en cours)
 document.fonts.addEventListener('loadingdone', () => { if (mapW?.isConnected) mapRetip(); });
-const mapV = { cx: null, cy: null, k: 1 };  // centre (unités du fond) et zoom (1 : le monde entier)
+const mapV = { cx: null, cy: null, k: 1 }, MAP_ZOOM = 16;  // centre (unités du fond ; null : celui du monde), zoom (1 : le monde entier) et zoom maximal (quatre clics sur +)
+const mapReset = () => { Object.assign(mapV, { cx: null, cy: null, k: 1 }); mapPrev = [...st.country]; };  // pays déjà choisis : pas de cadrage non plus
 // niveaux de couleur : seuils ronds, à peu près logarithmiques (1-4, 5-9, 10-24, 25-49, 50-99, 100-499, 500 et plus) ;
 // le palier à 25 partage la tranche la plus peuplée (31 pays de 10 à 49 artistes, en décembre 2026)
 const MAP_STEPS = [1, 5, 10, 25, 50, 100, 500];
@@ -641,26 +643,26 @@ function buildMap() {
 </div>
    <div class="map-leg"><b>${T('common.artists')}</b>${MAP_STEPS.map((x, i) => `<span class="l${i + 1}" title="${range(i)}"><i></i><small>${num(x)}${i === last ? '+' : ''}</small></span>`).join('')}</div>`;
   const svg = el.querySelector('svg.map'), tip = svg.querySelector('.tip'), [tFlag, tName] = tip.querySelectorAll('tspan');
-  if (mapV.cx === null) Object.assign(mapV, { cx: W.w / 2, cy: W.h / 2, k: 1 });
   const size = () => { const r = svg.getBoundingClientRect(); return [r.width || 1, r.height || 1]; };
   // unités du fond par pixel : au zoom 1, le monde entier avec une marge (hors du fondu des bords)
   const base = () => { const [w, h] = size(); return Math.max(W.w / w, W.h / h) * 1.06; }, unit = () => base() / mapV.k;
   mapApply = () => { const [w, h] = size(), u = unit();
+    if (mapV.cx === null) Object.assign(mapV, { cx: W.w / 2, cy: W.h / 2 });
     mapV.cx = Math.min(W.w, Math.max(0, mapV.cx)); mapV.cy = Math.min(W.h, Math.max(0, mapV.cy));
     svg.setAttribute('viewBox', `${mapV.cx - w * u / 2} ${mapV.cy - h * u / 2} ${w * u} ${h * u}`);
     svg.querySelectorAll('circle').forEach(d => d.setAttribute('r', 5 * u)); };  // points des micro-États : 5 px à tout zoom
   // zoom de facteur f autour d'un point de l'écran (px, py), qui reste sous le curseur
   const zoomAt = (px, py, f) => { const [w, h] = size(), u = unit(), wx = mapV.cx + (px - w / 2) * u, wy = mapV.cy + (py - h / 2) * u;
-    mapV.k = Math.min(32, Math.max(1, mapV.k * f)); const u2 = unit();  // zoom × 32 au plus : cinq clics sur +
+    mapV.k = Math.min(MAP_ZOOM, Math.max(1, mapV.k * f)); const u2 = unit();
     mapV.cx = wx - (px - w / 2) * u2; mapV.cy = wy - (py - h / 2) * u2; mapApply(); };
   // cadrage sur des pays : territoire principal (boîte calculée par worldmap.py), marge autour
   mapZoomTo = codes => { const b = codes.map(c => W.box[c]).filter(Boolean); if (!b.length) return;
     const x0 = Math.min(...b.map(r => r[0])), y0 = Math.min(...b.map(r => r[1])), x1 = Math.max(...b.map(r => r[0] + r[2])), y1 = Math.max(...b.map(r => r[1] + r[3]));
     const [w, h] = size(), b0 = base();
-    mapV.k = Math.min(24, Math.max(1, Math.min(w * b0 / ((x1 - x0) * 1.8 || 1), h * b0 / ((y1 - y0) * 1.8 || 1))));
+    mapV.k = Math.min(MAP_ZOOM, Math.max(1, Math.min(w * b0 / ((x1 - x0) * 1.8 || 1), h * b0 / ((y1 - y0) * 1.8 || 1))));
     mapV.cx = (x0 + x1) / 2; mapV.cy = (y0 + y1) / 2; mapApply(); };
   el.querySelectorAll('[data-z]').forEach(b => b.onclick = () => { const f = +b.dataset.z, [w, h] = size();
-    if (f) zoomAt(w / 2, h / 2, f); else { Object.assign(mapV, { cx: W.w / 2, cy: W.h / 2, k: 1 }); mapApply(); } });
+    if (f) zoomAt(w / 2, h / 2, f); else { mapReset(); mapApply(); } });
   // molette : la page défile ; Ctrl ou Cmd + molette (et le pincement du pavé tactile, qui arrive ainsi) zoome
   const hint = el.querySelector('.map-hint'); let hintT;
   svg.addEventListener('wheel', e => {
@@ -1076,6 +1078,7 @@ document.addEventListener('click', e => {
   const p = a.getAttribute('href').split('?')[0];
   if (/^\/(assets|docs)\//.test(p) || /\.[a-z0-9]+$/i.test(p)) return;
   // recherche filtrée : la provenance est le sous-genre du bloc ; artistes proches : le genre annoncé
+  if (toRoute(p) === '#/map') mapReset();
   e.preventDefault(); go(p, false, a.closest('[data-from]')?.dataset.from); });
 // mobile : tiroir des filtres. Fermé, ses champs sont hors d'atteinte (inert) ; ouvert, c'est le reste de la page
 const mobile = matchMedia('(max-width:800px)');

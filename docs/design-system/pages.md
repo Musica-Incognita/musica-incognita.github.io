@@ -103,10 +103,10 @@ Screenshot: [web-ranking.png](screenshots/web-ranking.png), [mobile-ranking.png]
 ## World map `#/map` (`/map/`)
 1. `.ph` band: breadcrumb, “World map”, instructions (click, Ctrl + scroll or pinch, drag, “Country” field).
 2. `.map-bar` bar: “Random country” (among the countries that have artists with the other filters; replaces the countries
-   chosen) and zoom (`.map-z`: +, −, whole world; + doubles the zoom, up to × 32).
+   chosen) and zoom (`.map-z`: +, −, whole world; + doubles the zoom, up to × 16, i.e. four clicks).
 3. `.map-frame` map with no background or outline (the sea is the page, edges faded by a mask when zoomed in): SVG
    built once per language from `assets/world.js` (loaded on the first visit), zoom and position kept from one
-   render to the next. Countries coloured in seven levels by number of artists (`MAP_STEPS`: 1, 5, 10, 25, 50, 100, 500+;
+   render to the next; the “Map” button in the header (and the footer link) resets it to the whole world, without framing the countries already chosen. Countries coloured in seven levels by number of artists (`MAP_STEPS`: 1, 5, 10, 25, 50, 100, 500+;
    `--map-1` to `--map-7`, from pale yellow to very dark turquoise, the reverse in dark mode), chosen countries `--map-on`,
    micro-states as 5 px dots. The wheel alone scrolls the page (brief `.map-hint` message “Ctrl + scroll to
    zoom”). Hover: outline and bubble (flag, name, number of artists) near the cursor. Keyboard: Tab through the countries that

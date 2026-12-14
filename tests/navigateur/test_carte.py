@@ -80,16 +80,41 @@ class Carte(PageTest):
         p.keyboard.up("Control")
         self.assertLess(self.vb_width(), monde)
 
-    def test_zoom_plafonne_a_cinq_clics(self):
-        # chaque clic sur + double le zoom, jusqu'à × 32 : le sixième ne change plus rien
+    def test_zoom_plafonne_a_quatre_clics(self):
+        # chaque clic sur + double le zoom, jusqu'à × 16 : le cinquième ne change plus rien
         p = self.page
         self.open_map()
         plus, largeurs = p.locator('.map-z [data-z="2"]'), [self.vb_width()]
-        for _ in range(6):
+        for _ in range(5):
             plus.click()
             largeurs.append(self.vb_width())
-        self.assertAlmostEqual(largeurs[0] / largeurs[5], 32, delta=0.5)
-        self.assertAlmostEqual(largeurs[6], largeurs[5], delta=0.01)
+        self.assertAlmostEqual(largeurs[0] / largeurs[4], 16, delta=0.25)
+        self.assertAlmostEqual(largeurs[5], largeurs[4], delta=0.01)
+
+    def test_bouton_carte_remet_le_monde_entier(self):
+        p, plus = self.page, self.page.locator('.map-z [data-z="2"]')
+        self.open_map()
+        monde = p.get_attribute(".map", "viewBox")
+        # depuis la carte même, puis en revenant d'une autre page ; un pays choisi reste choisi, sans être cadré
+        for ailleurs in (False, True):
+            with self.subTest(ailleurs=ailleurs):
+                p.locator('.map path[data-c="BR"]').click()
+                plus.click()
+                self.assertNotEqual(p.get_attribute(".map", "viewBox"), monde)
+                if ailleurs:
+                    p.click("#rank")
+                    expect(p.locator(".map")).to_have_count(0)
+                p.click("#mapbtn")
+                expect(p.locator(".map")).to_have_attribute("viewBox", monde)
+                expect(p.locator('.map path[data-c="BR"]')).to_have_class(re.compile(r"\bon\b"))
+                p.locator('.map path[data-c="BR"]').click()
+        # le bouton « précédent » du navigateur, lui, garde la vue
+        plus.click()
+        vue = p.get_attribute(".map", "viewBox")
+        p.click("#rank")
+        expect(p.locator(".map")).to_have_count(0)
+        p.go_back()
+        expect(p.locator(".map")).to_have_attribute("viewBox", vue)
 
     def test_clic_droit_ne_choisit_pas(self):
         # régression : un clic droit (ou du milieu) sur un pays l'ajoutait au filtre

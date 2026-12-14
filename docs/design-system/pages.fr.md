@@ -103,10 +103,10 @@ Capture : [web-ranking.png](screenshots/web-ranking.png), [mobile-ranking.png](s
 ## Carte du monde `#/map` (`/map/`)
 1. Bandeau `.ph` : fil d'Ariane, « Carte du monde », mode d'emploi (clic, Ctrl + molette ou pincement, glisser, champ « Pays »).
 2. Barre `.map-bar` : « Pays au hasard » (parmi les pays qui ont des artistes avec les autres filtres ; remplace les pays
-   choisis) et zoom (`.map-z` : +, −, monde entier ; + double le zoom, jusqu'à × 32).
+   choisis) et zoom (`.map-z` : +, −, monde entier ; + double le zoom, jusqu'à × 16, soit quatre clics).
 3. Carte `.map-frame` sans fond ni contour (la mer est la page, bords estompés par un masque quand on zoome) : SVG
    construit une fois par langue depuis `assets/world.js` (chargé à la première visite), zoom et position gardés d'un
-   rendu à l'autre. Pays colorés en sept niveaux selon le nombre d'artistes (`MAP_STEPS` : 1, 5, 10, 25, 50, 100, 500+ ;
+   rendu à l'autre ; le bouton « Carte » de l'en-tête (et le lien du pied de page) remet le monde entier, sans cadrer les pays déjà choisis. Pays colorés en sept niveaux selon le nombre d'artistes (`MAP_STEPS` : 1, 5, 10, 25, 50, 100, 500+ ;
    `--map-1` à `--map-7`, du jaune pâle au turquoise très foncé, l'inverse en sombre), pays choisis `--map-on`,
    micro-États en points de 5 px. La molette seule fait défiler la page (message bref `.map-hint` « Ctrl + molette pour
    zoomer »). Survol : contour et bulle (drapeau, nom, nombre d'artistes) près du curseur. Clavier : Tab sur les pays qui

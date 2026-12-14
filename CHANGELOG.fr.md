@@ -16,6 +16,7 @@ chiffre compte les commits publiés depuis ce tag (voir les paramètres du site)
 - Nouveau sous-genre électronique : Électro balkanique & balkancore, avec 13 artistes de Bulgarie, de Serbie, de Grèce, d'Albanie, de Macédoine du Nord, de Roumanie, de Bosnie, de Slovénie et d'ailleurs (Goro, Marina Satti, Shantel…).
 - Recherche : résultats toujours en trois groupes titrés, familles, puis sous-genres, puis artistes, avec une graisse différente pour chacun.
 - Accueil : après le punk viennent le blues, le jazz, la soul, R&B & funk, puis la country & folk. Le jazz prend une couleur plus foncée, à mi-chemin entre le bleu du blues et le violet de la soul.
+- Carte : un niveau de zoom de moins (× 16 au plus) ; le bouton « Carte » de l'en-tête remet toujours le monde entier.
 
 ## 3.2.0 (2026-12-13)
 
