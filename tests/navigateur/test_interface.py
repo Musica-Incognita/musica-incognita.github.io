@@ -627,7 +627,7 @@ class Interface(PageTest):
 
     def test_colonnes_de_l_accueil(self):
         # trois colonnes de 7 familles ; deux : 11 et 10, coupées après le rap francophone ; une seule : même ordre ; toujours le même écart
-        a = ["rock", "metal", "punk", "country-folk", "soul-rnb-funk", "jazz", "blues"]
+        a = ["rock", "metal", "punk", "blues", "jazz", "soul-rnb-funk", "country-folk"]
         b, c = ["pop", "french-chanson-pop", "hip-hop", "french-language-rap"], ["electronic", "drum-bass", "bass-music"]
         d = ["reggae-caribbean", "latin-america", "africa", "middle-east-maghreb-asia", "european-music", "modern-classical-experimental", "classical-music"]
         for w, attendu in ((1920, [a, b + c, d]), (1400, [a, b + c, d]), (1300, [a + b, c + d]), (1050, [a + b, c + d]), (900, [a + b + c + d]), (390, [a + b + c + d])):

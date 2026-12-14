@@ -81,15 +81,16 @@ applyLang();
 const loadLang = l => window.MI_I18N[l] ? Promise.resolve() : new Promise((ok, ko) => {
   const e = document.createElement('script'); e.src = BOOT.langs[l].src; e.onload = ok; e.onerror = ko; document.head.append(e); });
 // une couleur par famille (intercalaires du bac à disques), reprise sur ses pages, pensée colonne par colonne :
-// 1re colonne, du rouge au violet : rock rouge, punk orange, metal noir, country & folk bordeaux, soul/funk violet,
-//   jazz indigo, blues bleu ;
+// 1re colonne, du rouge au violet : rock rouge, metal noir, punk orange, blues bleu, jazz indigo foncé (à mi-chemin du blues et de
+//   la soul), soul/funk violet, country & folk bordeaux ;
 // 2e colonne, rose, jaune et marron : pop rose, chanson francophone magenta, électronique jaune, drum & bass jaune-vert,
 //   bass music olive, hip-hop marron, rap francophone marron roux ;
 // 3e colonne, du vert au turquoise : Afrique vert, Amérique latine émeraude, reggae turquoise, Europe bleu canard,
 //   Moyen-Orient & Asie pétrole, classique moderne ardoise, musique classique blanc cassé (beige).
-// tone : ton calculé (noir, marron, bordeaux, olive, pétrole, ardoise, beige) au lieu d'une couleur vive ; light : aplat clair imposé.
+// tone : ton calculé (noir, marron, bordeaux, olive, pétrole, ardoise, beige) au lieu d'une couleur vive ; light : aplat clair imposé ;
+// l : clarté imposée (texte clair et aplat).
 const FAM_COLOR = { rock: { h: 25 }, punk: { h: 50 }, metal: { h: 0, tone: 'black' }, 'country-folk': { h: 12, tone: 'wine' },
-  'soul-rnb-funk': { h: 308 }, jazz: { h: 280 }, blues: { h: 264 },
+  'soul-rnb-funk': { h: 308 }, jazz: { h: 286, l: .42 }, blues: { h: 264 },
   pop: { h: 352, light: true }, 'french-chanson-pop': { h: 328 }, electronic: { h: 95 }, 'drum-bass': { h: 112 },
   'bass-music': { h: 105, tone: 'olive' }, 'hip-hop': { h: 55, tone: 'brown' }, 'french-language-rap': { h: 35, tone: 'brown' },
   africa: { h: 146 }, 'latin-america': { h: 165 }, 'reggae-caribbean': { h: 190 }, 'european-music': { h: 212 },
@@ -126,9 +127,9 @@ const TONES = { black: h => ({ fcl: 'oklch(.30 0 0)', fcd: 'oklch(.84 0 0)', fsl
 const SCALE = [[.968, .022, .228, .025], [.933, .045, .279, .04], [.897, .07, .328, .05], [.861, .095, .379, .06]];
 const famScale = (h, k = 1) => { const c = (l, t) => `oklch(${l} ${Math.min(t * k, cMax(l, h)).toFixed(3)} ${h})`;
   return SCALE.map(([l, t, ld, td], i) => `--f-${i + 1}:light-dark(${c(l, t)},${c(ld, td)})`).join(';'); };
-const famVars = c => { const { h, tone, light } = typeof c === 'number' ? { h: c } : c;
+const famVars = c => { const { h, tone, light, l } = typeof c === 'number' ? { h: c } : c;
   if (tone) { const t = TONES[tone](h); return `--fcl:${t.fcl};--fcd:${t.fcd};--fsl:${t.fsl};--fsd:${t.fsd};--on-fs:${t.ink ? 'var(--ink)' : 'var(--on-fc)'};${famScale(h, Math.min(1, t.fcl.split(' ')[1] / .12))}`; }
-  const fcl = vivid(.49, .21, h), so = solid(h, light);
+  const fcl = vivid(l || .49, .21, h), so = l ? { css: vivid(l, 1, h) } : solid(h, light);
   return `--fcl:${fcl};--fcd:${vivid(.75, .18, h)};--fsl:${so.css};--fsd:${so.css};--on-fs:${so.ink ? 'var(--ink)' : 'var(--on-fc)'};${famScale(h)}`; };
 // couleurs de famille : une feuille de style générée au chargement (règles [data-fam=<famille>]), sans attribut style ;
 // la teinte par défaut (45°) est déclarée dans le :root de src/style.css
@@ -525,7 +526,7 @@ function apiPage() {
 // les plus grandes en tête, chaque famille satellite juste sous sa grande famille : guitares et musiques afro-américaines,
 // puis pop, rap et électronique, puis musiques du monde. La colonne du milieu est en deux groupes : sur trois colonnes, l'un sous
 // l'autre ; sur deux, pop et rap finissent la première, l'électronique commence la seconde. Une famille absente de la table va à la fin.
-const FAM_COLS = [['rock', 'metal', 'punk', 'country-folk', 'soul-rnb-funk', 'jazz', 'blues'],
+const FAM_COLS = [['rock', 'metal', 'punk', 'blues', 'jazz', 'soul-rnb-funk', 'country-folk'],
   ['pop', 'french-chanson-pop', 'hip-hop', 'french-language-rap'], ['electronic', 'drum-bass', 'bass-music'],
   ['reggae-caribbean', 'latin-america', 'africa', 'middle-east-maghreb-asia', 'european-music', 'modern-classical-experimental', 'classical-music']];
 // ---------- carte du monde (#/map) ----------

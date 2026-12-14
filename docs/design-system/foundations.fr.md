@@ -108,7 +108,8 @@ classement) sont déclarées dans le `:root` de `src/style.css`. Aucun attribut 
 - aplat : la couleur la plus vive possible, soit foncée sous texte blanc (contraste 5:1), soit claire sous texte encre
   (7:1). La claire l'emporte dès qu'elle atteint 80 % de la chroma de la foncée, sauf pour les bleus et violets
   (240 à 300°). Pour les verts et cyans (120 à 235°), l'aplat clair est limité à une clarté de 0,80 et une chroma de
-  0,15, pour éviter un effet fluo. Une famille peut imposer l'aplat clair (`light: true`, cas de la pop) ;
+  0,15, pour éviter un effet fluo. Une famille peut imposer l'aplat clair (`light: true`, cas de la pop)
+  ou sa clarté, pour le texte et l'aplat (`l`, cas du jazz : 0,42, plus foncé, à mi-chemin du blues et de la soul) ;
 - certaines familles utilisent un **ton** fixe plutôt qu'une couleur vive (`TONES`) : noir (metal), marron (hip-hop,
   rap francophone), bordeaux (country & folk), olive (bass music), pétrole (Moyen-Orient), ardoise (classique moderne),
   beige (musique classique : aplat blanc cassé sous texte foncé `--ink`, texte et filets taupe). L'aplat noir s'éclaircit
@@ -122,7 +123,7 @@ vérifiée par un test d'interface) : dégradé horizontal des couleurs vives de
 fond `--box`). Les familles à ton n'y figurent pas.
 
 **Organisation à l'accueil** (`FAM_COLS`) : trois colonnes fixes de sept familles, chacune dans une gamme :
-1. rouge vers violet : guitares et musiques afro-américaines ;
+1. rouge vers violet, puis bordeaux : guitares et musiques afro-américaines ;
 2. rose, marron et jaune : pop et rap, puis électronique ;
 3. vert vers turquoise : musiques du monde et classique.
 
@@ -136,10 +137,10 @@ Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 | 1 | Rock | `rock` | 25° | vive | `oklch(0.49 0.193 25)` | `oklch(0.75 0.146 25)` | `oklch(0.57 0.224 25)` | blanc `--on-fc` |
 | 1 | Metal | `metal` | 0° | ton « black » | `oklch(.30 0 0)` | `oklch(.84 0 0)` | `oklch(.20 0 0)` | blanc `--on-fc` |
 | 1 | Punk | `punk` | 50° | vive | `oklch(0.49 0.126 50)` | `oklch(0.75 0.161 50)` | `oklch(0.73 0.177 50)` | encre `--ink` |
-| 1 | Country & folk | `country-folk` | 12° | ton « wine » | `oklch(.45 .15 12)` | `oklch(.76 .11 12)` | `oklch(.42 .14 12)` | blanc `--on-fc` |
-| 1 | Soul, R&B & funk | `soul-rnb-funk` | 308° | vive | `oklch(0.49 0.210 308)` | `oklch(0.75 0.163 308)` | `oklch(0.58 0.288 308)` | blanc `--on-fc` |
-| 1 | Jazz | `jazz` | 280° | vive | `oklch(0.49 0.210 280)` | `oklch(0.75 0.127 280)` | `oklch(0.49 0.286 280)` | blanc `--on-fc` |
 | 1 | Blues | `blues` | 264° | vive | `oklch(0.49 0.210 264)` | `oklch(0.75 0.124 264)` | `oklch(0.49 0.276 264)` | blanc `--on-fc` |
+| 1 | Jazz | `jazz` | 286° | vive, clarté imposée | `oklch(0.42 0.210 286)` | `oklch(0.75 0.131 286)` | `oklch(0.42 0.236 286)` | blanc `--on-fc` |
+| 1 | Soul, R&B & funk | `soul-rnb-funk` | 308° | vive | `oklch(0.49 0.210 308)` | `oklch(0.75 0.163 308)` | `oklch(0.58 0.288 308)` | blanc `--on-fc` |
+| 1 | Country & folk | `country-folk` | 12° | ton « wine » | `oklch(.45 .15 12)` | `oklch(.76 .11 12)` | `oklch(.42 .14 12)` | blanc `--on-fc` |
 | 2 | Pop | `pop` | 352° | vive, aplat clair imposé | `oklch(0.49 0.197 352)` | `oklch(0.75 0.171 352)` | `oklch(0.74 0.180 352)` | encre `--ink` |
 | 2 | Chanson & pop francophone | `french-chanson-pop` | 328° | vive | `oklch(0.49 0.210 328)` | `oklch(0.75 0.180 328)` | `oklch(0.75 0.250 328)` | encre `--ink` |
 | 2 | Hip-hop | `hip-hop` | 55° | ton « brown » | `oklch(.44 .09 55)` | `oklch(.76 .08 60)` | `oklch(.45 .095 55)` | blanc `--on-fc` |

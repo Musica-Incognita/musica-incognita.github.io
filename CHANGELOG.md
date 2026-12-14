@@ -15,6 +15,7 @@ number counts the commits published since that tag (see the site's settings).
 - Artists: Jean-Louis Aubert, Louis Bertignac and Corine Marienneau added, linked to Téléphone; Mass Hysteria moved from French rock to metal; Johnny Hallyday listed in French rock first, then in yé-yé, with his best-selling albums; his son David Hallyday added; -M- (Matthieu Chedid) added, with his Malian band Lamomali; Florent Pagny added; *D'eux* shown on Céline Dion's page.
 - New electronic subgenre: Balkan electronic & balkancore, with 13 artists from Bulgaria, Serbia, Greece, Albania, North Macedonia, Romania, Bosnia, Slovenia and the diaspora (Goro, Marina Satti, Shantel…).
 - Search: results always in three titled groups, families, then subgenres, then artists, with a different weight for each.
+- Home page: after punk come blues, jazz, soul, R&B & funk, then country & folk. Jazz takes a darker colour, halfway between the blue of blues and the purple of soul.
 
 ## 3.2.0 (2026-12-13)
 

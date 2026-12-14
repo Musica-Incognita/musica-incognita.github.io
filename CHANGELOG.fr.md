@@ -15,6 +15,7 @@ chiffre compte les commits publiés depuis ce tag (voir les paramètres du site)
 - Artistes : Jean-Louis Aubert, Louis Bertignac et Corine Marienneau ajoutés, reliés à Téléphone ; Mass Hysteria passe du rock français au metal ; Johnny Hallyday d'abord en rock français, puis en yéyé, avec ses albums les plus vendus ; son fils David Hallyday ajouté ; -M- (Matthieu Chedid) ajouté, avec son groupe malien Lamomali ; Florent Pagny ajouté ; « D'eux » affiché sur la fiche de Céline Dion.
 - Nouveau sous-genre électronique : Électro balkanique & balkancore, avec 13 artistes de Bulgarie, de Serbie, de Grèce, d'Albanie, de Macédoine du Nord, de Roumanie, de Bosnie, de Slovénie et d'ailleurs (Goro, Marina Satti, Shantel…).
 - Recherche : résultats toujours en trois groupes titrés, familles, puis sous-genres, puis artistes, avec une graisse différente pour chacun.
+- Accueil : après le punk viennent le blues, le jazz, la soul, R&B & funk, puis la country & folk. Le jazz prend une couleur plus foncée, à mi-chemin entre le bleu du blues et le violet de la soul.
 
 ## 3.2.0 (2026-12-13)
 
