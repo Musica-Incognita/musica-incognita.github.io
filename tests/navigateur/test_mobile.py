@@ -27,6 +27,26 @@ class Mobile(PageTest):
         self.assertTrue(self.inert("#side"))
         self.assertFalse(self.inert("main"))
 
+    def test_tiroir_ferme_sans_ombre(self):
+        # tiroir des filtres fermé : rien ne dépasse au bord gauche, même pas son ombre ; visible dès l'ouverture
+        side = self.page.locator("#side")
+        self.open("/?lang=fr")
+        expect(side).to_be_hidden()
+        self.page.click("#menu")
+        expect(side).to_be_visible()
+        self.page.click("#close")
+        expect(side).to_be_hidden()
+
+    def test_fil_d_ariane_masque(self):
+        # famille, sous-genre, artiste : pas de fil d'Ariane sur mobile ; gardé ailleurs et sur ordinateur
+        for u, masque in (("/family/rock/", True), ("/subgenre/british-invasion/", True), ("/artist/the-beatles/", True), ("/ranking/", False), ("/about/", False)):
+            with self.subTest(page=u):
+                self.page.set_viewport_size({"width": 390, "height": 800})
+                self.open(u + "?lang=fr")
+                expect(self.page.locator("#main .crumb")).to_be_visible(visible=not masque)
+                self.page.set_viewport_size({"width": 1280, "height": 800})
+                expect(self.page.locator("#main .crumb")).to_be_visible()
+
     def test_parametres_en_tiroir(self):
         # tous les écrans : tiroir venu de la droite ; le reste de la page hors d'atteinte ; fermé par Fermer, Échap, le voile ou « À propos »
         p, menu, btn, fermer = self.page, self.page.locator("#setmenu"), self.page.locator("#settings"), self.page.locator("#setclose")

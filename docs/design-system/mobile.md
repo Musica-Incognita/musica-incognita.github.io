@@ -32,7 +32,7 @@ shown in that block.
 - Fields in `--t-lead` (16 px), to avoid iOS's automatic zoom; placeholder in `--t-ui`.
 
 ## Filters in a drawer
-- The column becomes a drawer fixed on the left (`--drawer-w`: 330 px or 86% of the screen), `--bg` background, `--shadow-drawer` shadow,
+- The column becomes a drawer fixed on the left (`--drawer-w`: 330 px or 86% of the screen), `--bg` background, `--shadow-drawer` shadow, hidden when closed (shadow included),
   opened by the “Filters” button (slides in `--dur`).
 - `--scrim` behind it; the page no longer scrolls while the drawer is open.
 - At the top of the drawer: “Filters” and a “Close” button.
@@ -41,10 +41,11 @@ shown in that block.
 ## Content
 - `main` without a rule; full-width content.
 - `h3` in `--t-md`.
-- Artist page: band reduced to the name, centred (breadcrumb hidden); full-width information block against the
+- Artist page: band reduced to the name, centred; full-width information block against the
   band, without its “General information” caption (hidden on screen, kept for screen readers);
   “Essential albums” and “Related artists” headings centred. Artist with no band or member to show: name centred vertically
   in the band, which keeps the same height.
+- Family, subgenre and artist: no breadcrumb, for a lower band; the family and the subgenre stay within reach in the information block.
 - Family, subgenre, artist, filtered search, About and API: the whole band (`.ph.stay`, with its rule) stays stuck under the header when scrolling, without moving at all.
 - Home page: a single column of cards; key figures closer together (`--s-4`). When scrolling, the band goes from expanded to collapsed: title and introduction leave the screen, only the key figures stick under the header, above the cards. The triangle then points down: it goes back to the top, expanded.
 - Stuck bands: not on a screen less than 480 px high (phone held sideways), which they would fill.

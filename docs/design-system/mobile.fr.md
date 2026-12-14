@@ -32,7 +32,7 @@ masqués par défaut et affichés dans ce bloc.
 - Champs en `--t-lead` (16 px), pour éviter le zoom automatique d'iOS ; texte d'aide en `--t-ui`.
 
 ## Filtres en tiroir
-- La colonne devient un tiroir fixé à gauche (`--drawer-w` : 330 px ou 86 % de l'écran), fond `--bg`, ombre `--shadow-drawer`,
+- La colonne devient un tiroir fixé à gauche (`--drawer-w` : 330 px ou 86 % de l'écran), fond `--bg`, ombre `--shadow-drawer`, invisible une fois fermé (ombre comprise),
   ouvert par le bouton « Filtres » (glissement en `--dur`).
 - Voile `--scrim` derrière ; la page ne défile plus tant que le tiroir est ouvert.
 - En tête du tiroir : « Filtres » et bouton « Fermer ».
@@ -41,10 +41,11 @@ masqués par défaut et affichés dans ce bloc.
 ## Contenus
 - `main` sans filet ; contenu pleine largeur.
 - `h3` en `--t-md`.
-- Fiche artiste : bandeau réduit au nom, centré (fil d'Ariane masqué) ; bloc des informations pleine largeur collé au
+- Fiche artiste : bandeau réduit au nom, centré ; bloc des informations pleine largeur collé au
   bandeau, sans sa légende « Informations générales » (masquée à l'écran, gardée pour les lecteurs d'écran) ;
   titres « Albums incontournables » et « Artistes proches » centrés. Artiste sans groupe ni membre à afficher : nom centré
   en hauteur dans le bandeau, qui garde la même hauteur.
+- Famille, sous-genre et artiste : pas de fil d'Ariane, pour un bandeau moins haut ; la famille et le sous-genre restent accessibles dans le bloc des informations.
 - Famille, sous-genre, artiste, recherche filtrée, « À propos » et API : le bandeau entier (`.ph.stay`, avec son filet) reste collé sous l'en-tête au défilement, sans aucun mouvement.
 - Accueil : une seule colonne de cartes ; chiffres clés plus serrés (`--s-4`). Au défilement, le bandeau passe de déplié à replié : titre et introduction sortent de l'écran, seuls les chiffres clés se collent sous l'en-tête, au-dessus des cartes. Le triangle pointe alors vers le bas : il ramène en haut, bandeau déplié.
 - Bandeaux collés : pas sur un écran de moins de 480 px de haut (téléphone couché), qu'ils rempliraient.

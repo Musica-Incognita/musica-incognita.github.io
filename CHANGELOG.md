@@ -9,6 +9,7 @@ number counts the commits published since that tag (see the site's settings).
 
 - Mobile: same space above, between and below the two lines of the header.
 - Mobile: the band of the About and API pages stays at the top when scrolling, like the others.
+- Mobile: no more grey shadow on the left edge of the screen; no breadcrumb on family and subgenre pages, as on artist pages.
 
 ## 3.2.0 (2026-12-13)
 

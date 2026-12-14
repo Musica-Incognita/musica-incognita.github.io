@@ -9,6 +9,7 @@ chiffre compte les commits publiés depuis ce tag (voir les paramètres du site)
 
 - Mobile : même espace au-dessus, entre et au-dessous des deux lignes de l'en-tête.
 - Mobile : le bandeau des pages « À propos » et API reste en haut au défilement, comme les autres.
+- Mobile : plus d'ombre grise au bord gauche de l'écran ; pas de fil d'Ariane sur les familles et les sous-genres, comme sur les artistes.
 
 ## 3.2.0 (2026-12-13)
 
