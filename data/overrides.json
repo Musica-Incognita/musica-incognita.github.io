@@ -118,10 +118,6 @@
   "q": "Q208205",
   "note": "article du meneur, Bill Evans : le groupe n'en a pas"
  },
- "billy-bond-y-la-pesada-del-rock-and-roll": {
-  "members": ["david-lebon"],
-  "note": "membre d'après Wikidata, absent de MusicBrainz"
- },
  "billy-cobham": {
   "mbid": "255497f8-26fb-4044-b97e-d4787d5974f6",
   "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
@@ -732,10 +728,6 @@
   "q": "Q4741297",
   "comp": "",
   "note": "article du meneur, Mikheï : le groupe n'en a pas ; composition du groupe non vérifiée (pas celle du meneur)"
- },
- "mimi-maura": {
-  "q": "Q1919913",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
  "miss-kittin-the-hacker": {
   "q": ["Q235770", "Q279213"],

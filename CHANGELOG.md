@@ -16,6 +16,7 @@ Filtered search redone, and subgenres brought back to their major artists.
 - Hungarian rock & pop: reduced from 68 to 20 major artists (those in HVG's Top 30 Hungarian albums).
 - “Pop 2000-2025” split by decade: 90s, 2000s, 2010s and 2020s pop; 13 minor solo careers of band members removed.
 - “Pop & rock singer-songwriters (80s-2020s)” split into three periods: 80s, 90s and 2000-2025; Jeff Buckley and Elliott Smith join the 90s, four minor artists removed.
+- Argentine rock: reduced from 67 to 21 major artists (ranked 20th or better by Rolling Stone Argentina, or cited for at least two albums).
 
 ## 3.2.x (published continuously since 2026-12-13)
 

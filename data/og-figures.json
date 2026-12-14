@@ -1,8 +1,8 @@
 {
 "site": {
 "subgenres": 500,
-"artists": 6152,
-"albums": 9447,
+"artists": 6106,
+"albums": 9401,
 "countries": 184
 },
 "families": {
@@ -496,7 +496,7 @@
 "flamenco-nuevo-flamenco",
 "reggaeton-urbano-latino"
 ],
-"artists": 410
+"artists": 364
 },
 "africa": {
 "subs": [
