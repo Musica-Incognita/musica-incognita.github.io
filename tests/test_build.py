@@ -307,6 +307,23 @@ class Classements(unittest.TestCase):
         self.assertEqual([x["t"] for x in artists["bubi-chen"]["albums"]], ["Kedamaian", "Fabulous 5"])
         self.assertEqual(next(l["n"] for l in charts["lists"] if l["id"] == "rs-indonesia"), 6)  # taille de la liste entière
 
+    def test_liste_limitee_a_plusieurs_pays(self):
+        # rs-latin-rock : 25e ou mieux ; une fiche d'un des pays de la liste garde son album, un homonyme d'ailleurs non
+        e = self.e
+        seeds = "# FAMILY Pop\n## Pop\nZoé | MX | m | Zoé (2001)\nPorter | GB | m | Night (1990)\n"
+        entries = [e("rs-latin-rock", 25, "Dernier", "A"), e("rs-latin-rock", 26, "Trop loin", "B"),
+                   e("rs-latin-rock", 40, "Zoé", "Memo Rex"), e("rs-latin-rock", 41, "Porter", "Atemahawke")]
+        _, artists, _ = self.lancer_classements(seeds, entries)
+        absents = {l.split("\t")[0] for l in (self.tmp / "charts-artistes-absents.tsv").read_text(encoding="utf-8").splitlines()}
+        self.assertEqual(absents, {"Dernier"})
+        self.assertEqual([x["t"] for x in artists["zoe"]["albums"]], ["Zoé", "Memo Rex"])
+        self.assertEqual([x["t"] for x in artists["porter"]["albums"]], ["Night"])
+
+    def test_sous_genre_trop_gros(self):
+        # règle depuis la 3.3.0 : moins de 40 artistes par sous-genre (check.py échoue sinon)
+        subs = [{"name": "Juste", "artists": ["x"] * 39}, {"name": "Trop", "artists": ["x"] * 40}]
+        self.assertEqual(build.crowded(subs), ["Trop (40)"])
+
     def test_albums_legers_a_la_suite_coupes_a_la_centaine(self):
         e = self.e
         # 249 albums cités une fois (positions 1 à 249) et un album cité deux fois, loin : 250 albums, 200 gardés
@@ -337,7 +354,7 @@ class Classements(unittest.TestCase):
 
     def test_album_classe_sans_annee(self):
         # régression : un album classé sans année recevait « y: null », que la base compacte omet (unpack ≠ db.json)
-        charts, artists, _ = self.lancer_classements("# FAMILY Rock\n## Hard rock\nX | GB | | Y (1970)\n",
+        charts, artists, _ = self.lancer_classements("# FAMILY Rock\n## Hard rock\nX | MX | | Y (1970)\n",
                                              [self.e("rs-latin-rock", 36, "X", "Sans date")])
         added = [x for x in artists["x"]["albums"] if x["t"] == "Sans date"]
         self.assertEqual(len(added), 1)

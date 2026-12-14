@@ -80,6 +80,9 @@ where the artists come from, supporting files, procedures). Rules not to forget:
 - Never a single: “album” means studio album, live album, EP, compilation or soundtrack. An artist known for a
   single gets the album or EP that contains it, otherwise a compilation by the artist; check the type on MusicBrainz
   (or Discogs) before adding a title.
+- Every subgenre MUST have fewer than 40 artists (the user's rule, since 3.3.0; `SUB_LIMIT` in `build.py`, `check.py` fails
+  otherwise): limit what is taken from a ranking or list (`keep_top`, `keep_albums` in `data/chart-lists.json`), or split a
+  subgenre that grows too big. Never raise the limit.
 - Every new subgenre, family or ranking has its translation in each `data/i18n/<code>.json`.
 - After a rebuild, read `data/reports/build-warnings.txt` (a difference in years that has been examined and kept goes into
   `data/year-checks.json`, a wrong year is fixed in the seed) and check that

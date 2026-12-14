@@ -1,7 +1,9 @@
 {
  "_doc": "Corrections des crédits des classements, lues par build.py (aggregate_charts). album_titles : titre d'un classement -> titre exact ; artist_aliases : crédit -> nom d'artiste de la base (variantes, collaborations, fautes de frappe des sources) ; album_artist : crédit -> {album -> artiste} (compilation ou album d'un groupe crédité à une personne) ; not_an_artist : crédits normalisés qui ne désignent pas un artiste (compilations) ; notes : raison d'une entrée.",
  "album_titles": {
-  "Hard Day's Night": "A Hard Day's Night"
+  "Hard Day's Night": "A Hard Day's Night",
+  "St. Cloud": "Saint Cloud",
+  "Vol. 1": "Mon Laferte, Vol. 1"
  },
  "artist_aliases": {
   "Consorzio Suonatori Indipendenti": "CSI",

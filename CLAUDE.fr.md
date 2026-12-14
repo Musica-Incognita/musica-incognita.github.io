@@ -81,6 +81,9 @@ ne pas oublier :
 - Jamais de single : « album » veut dire album studio, live, EP, compilation ou bande originale. Un artiste connu par un
   single a l'album ou l'EP qui le contient, sinon une compilation de l'artiste ; vérifier la nature sur MusicBrainz
   (ou Discogs) avant d'ajouter un titre.
+- Chaque sous-genre DOIT avoir moins de 40 artistes (règle de l'utilisateur, depuis la 3.3.0 ; `SUB_LIMIT` dans `build.py`,
+  `check.py` échoue sinon) : limiter ce qui est repris d'un classement ou d'une liste (`keep_top`, `keep_albums` dans
+  `data/chart-lists.json`), ou découper un sous-genre qui devient trop gros. Ne jamais relever la limite.
 - Tout nouveau sous-genre, famille ou classement a sa traduction dans chaque `data/i18n/<code>.json`.
 - Après une reconstruction, relire `data/reports/build-warnings.txt` (un écart d'année examiné et gardé va dans
   `data/year-checks.json`, une année fausse se corrige dans la seed) et vérifier que

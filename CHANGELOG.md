@@ -19,6 +19,10 @@ Filtered search redone, and subgenres brought back to their major artists.
 - Argentine rock: reduced from 67 to 21 major artists (ranked 20th or better by Rolling Stone Argentina, or cited for at least two albums).
 - Hard rock split into three periods (70s, 80s-90s, 2000-2025), progressive rock into classic, European and modern; 32 solo careers and supergroups removed; Page & Plant, Uriah Heep, Whitesnake, Gentle Giant, Marillion and Porcupine Tree added.
 - Polish rock & pop reduced from 43 to 22 artists, Danish pop & rock from 43 to 21, based on national critics' lists and the Danish cultural canon.
+- “Contemporary indie rock” split into “Indie singer-songwriters 2010-2025” and “Indie rock bands 2010-2025”; four artists removed.
+- Latin rock: reduced from 41 to 23 major artists (ranked 25th or better by Rolling Stone, plus ten essential names).
+- New rule: every subgenre has fewer than 40 artists, verified before every publication.
+- Waxahatchee's *Saint Cloud* and Mon Laferte's *Vol. 1* no longer appear twice.
 
 ## 3.2.x (published continuously since 2026-12-13)
 

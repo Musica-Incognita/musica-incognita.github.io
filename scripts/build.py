@@ -469,11 +469,12 @@ def chart_artist_resolver(artists):
 def major_entries(entries, artists, resolve, find):
     """Entrées gardées : toutes, sauf pour une liste nationale longue (« keep_top », « keep_albums » et « country » de
     data/chart-lists.json), où seuls les artistes classés « keep_top » ou mieux, ou cités pour « keep_albums » albums,
-    doivent avoir une fiche. Les autres entrées ne comptent que si l'artiste a déjà la sienne, dans le pays de la liste, ou
+    doivent avoir une fiche. Les autres entrées ne comptent que si l'artiste a déjà la sienne, dans le ou les pays de la liste, ou
     l'album (nom crédité autrement : « Benyamin S. ») : sinon un homonyme recevrait leurs albums (Gigi, d'Indonésie ou d'Éthiopie)."""
     def local(e):
         aid = resolve(e["artist"])
-        return aid if aid and artists[aid]["country"] == CHARTS[e["list"]]["country"] else None
+        pays = CHARTS[e["list"]]["country"]
+        return aid if aid and artists[aid]["country"] in ([pays] if isinstance(pays, str) else pays) else None
     ranks = defaultdict(list)
     for e in entries:
         if CHARTS.get(e["list"], {}).get("keep_top"):
@@ -486,6 +487,14 @@ def major_entries(entries, artists, resolve, find):
         r = ranks[e["list"], norm(e["artist"])]
         return min(r) <= c["keep_top"] or len(r) >= c["keep_albums"]
     return [e for e in entries if keep(e)]
+
+
+SUB_LIMIT = 40  # un sous-genre a toujours moins de 40 artistes (règle depuis la 3.3.0, vérifiée par check.py)
+
+
+def crowded(subgenres):
+    """Sous-genres trop gros (SUB_LIMIT artistes ou plus) : à réduire aux artistes majeurs ou à découper."""
+    return [f"{s['name']} ({len(s['artists'])})" for s in subgenres if len(s["artists"]) >= SUB_LIMIT]
 
 
 MAX_ALBUMS = 5  # albums affichés par artiste au plus (cas des artistes à plusieurs albums classés)

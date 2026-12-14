@@ -170,6 +170,11 @@ citent par `@Artiste`, dans leur propre famille. Les anciennes directives `# MOV
   Un groupe dont on sait qu'il compte au moins une femme et un homme est `fx`. Une femme trans est codée `f`, un
   homme trans `m`. On classe l'artiste, pas le personnage : un groupe virtuel selon ses membres réels
   (Gorillaz), une artiste de drag selon son propre genre (Verka Serduchka, Big Freedia).
+- **Moins de 40 artistes par sous-genre** (règle de l'utilisateur, depuis la version 3.3.0) : le site vise la découverte,
+  pas l'exhaustivité. Un sous-genre qui atteint 40 artistes est soit réduit à ses artistes majeurs (en limitant ce qui est
+  repris d'un classement ou d'une liste : `keep_top`, `keep_albums`), soit découpé (par période, par scène, par style). La
+  limite est `SUB_LIMIT` dans `build.py` ; `check.py` échoue si un sous-genre l'atteint. Un artiste cité avec `@` compte
+  dans chacun de ses sous-genres.
 - **Artistes ajoutés depuis les classements** : albums `* solo` / `* groupe`, rangés dans des sous-genres existants si
   possible.
 - **Traductions** : tout nouveau sous-genre, famille ou classement a sa traduction dans chaque `data/i18n/<code>.json`
@@ -197,6 +202,8 @@ depuis 2026-12 (l'historique reste dans git). Vagues successives :
 - **Longues listes nationales (2026-12-14)** : le site vise une dizaine d'artistes par sous-genre, pas l'exhaustivité. Pour Rolling Stone Indonesia (150 albums), seuls les artistes classés 20e ou mieux, ou cités pour au moins 2 albums, doivent avoir une fiche (`keep_top`, `keep_albums`) : 85 artistes de « Pop & rock indonésiens » retirés, 25 gardés. Les autres entrées ne comptent que pour un artiste du pays (`country`) qui a déjà sa fiche : un homonyme ne reçoit pas leurs albums (`major_entries()` dans `build.py`).
 - **Pop par décennie (2026-12-14)** : « Pop 2000-2025 » (68 artistes) découpée en Pop 90s, 2000s, 2010s et 2020s. Un artiste n'y a qu'une décennie, celle de l'album mis en avant ; seuls les artistes pop majeurs en ont plusieurs, avec un autre album à chaque fois (`@Artiste : Album`). « Pop 90s » reprend des artistes déjà présents dans d'autres sous-genres. 13 carrières solo mineures de membres de groupes retirées.
 - **Singer-songwriters par période (2026-12-14)** : « Singer-songwriters pop & rock (80s-2020s) » (45 artistes) découpé en 80s, 90s et 2000-2025, un seul sous-genre par artiste, selon l'album mis en avant. John Prine, Joan Armatrading et Marianne Faithfull passent dans « Singer-songwriters 70s » ; Jeff Buckley et Elliott Smith quittent « Auteures-compositrices rock (90s) », réservé aux femmes, pour les 90s ; David Knopfler, SuperHeavy, Rob Thomas et Mary Lambert retirés.
+- **Indie rock contemporain (2026-12-14)** : « Indie rock contemporain » (43 artistes) découpé en « Singer-songwriters indé 2010-2025 » (23) et « Groupes indie rock 2010-2025 » (16). Gerard Way, Miles Kane, Mal Devisa et Aye Nako, cités par aucun classement, retirés.
+- **Rock latino (2026-12-14)** : réduit de 41 à 23 artistes. Gardés : les 13 classés 25e ou mieux par Rolling Stone (The 50 Best Latin-American Rock Albums, 2023), liste consacrée au genre, plus Manu Chao, Mano Negra, Luis Alberto Spinetta, Maná, Héroes del Silencio, Extremoduro, El Tri, Mon Laferte, Zoé et The Warning par choix éditorial. De cette liste, seuls les artistes classés 25e ou mieux, ou cités pour au moins 2 albums, doivent désormais avoir une fiche (`keep_top`, `keep_albums`) ; les autres gardent leur badge s'ils en ont déjà une.
 - **Rock & pop polonais (2026-12-14)** : réduit de 43 à 22 artistes. Gardés : 17 des 22 cités par Porcys (Najlepsze polskie płyty XX wieku, 100 albums classés par sa rédaction, 2014), plus Breakout et Budka Suflera (Magazyn Perkusista, 100 polskich płyt), Armia et Lao Che (1er et 2e de la liste de Teraz Rock, 2021) et Brodka, pour les années d'après 2000. Cinq artistes cités par Porcys ont été retirés par choix éditorial : Obywatel G.C. (son leader est représenté par Republika), Księżyc, Justyna Steczkowska, Varius Manx et T.Love. Les listes servent seulement à cette sélection, pas au classement agrégé.
 - **Pop & rock danois (2026-12-14)** : réduit de 43 à 21 artistes. Gardés : les 9 du Kulturkanon (musique populaire, ministère danois de la Culture, 2006) et les 8 présents dans les 25 premières places de Soundvenue (Århundredets 50 mest banebrydende danske album, 2025), plus Burnin Red Ivanhoe, Sort Sol, Kashmir et Lukas Graham par choix éditorial. Oh Land et Lowly gardent leur page grâce à leur autre sous-genre. Les listes servent seulement à cette sélection, pas au classement agrégé.
 - **Hard rock et rock progressif (2026-12-14)** : « Hard rock » (55 artistes) découpé en 70s, 80s-90s et 2000-2025, « Rock progressif » (53) en classique, européen (hors Royaume-Uni) et moderne, selon l'album mis en avant. 26 carrières solo et 6 supergroupes retirés : leurs musiciens restent représentés par leurs groupes. Page & Plant remplace Jimmy Page ; Uriah Heep, Whitesnake, Gentle Giant, Marillion et Porcupine Tree ajoutés. Joe Satriani et Steve Vai restent dans « Shred & metal néo-classique » seulement.
@@ -272,8 +279,8 @@ Dans `data/reports/`, versionnés pour suivre leur évolution d'une mise à jour
 | `verification-report.tsv` | `enrich.py` | Albums introuvables, pays ou genre divergents d'après MusicBrainz | À examiner au cas par cas |
 
 `check.py` (même en `--static`, donc à chaque déploiement) refuse aussi : un album du classement absent de sa fiche, un
-artiste sans album, un crédit de classement sans fiche (hors compilations), une traduction anglaise de pays ou de
-classement manquante. `python3 scripts/make.py check` vérifie en plus l'interface et le site construit (tokens, fichiers, une page par
+artiste sans album, un sous-genre de 40 artistes ou plus, un crédit de classement sans fiche (hors compilations), une
+traduction anglaise de pays ou de classement manquante. `python3 scripts/make.py check` vérifie en plus l'interface et le site construit (tokens, fichiers, une page par
 adresse, rendu comparé au dernier commit).
 
 ## Procédures

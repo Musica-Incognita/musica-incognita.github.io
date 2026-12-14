@@ -163,6 +163,9 @@ def data_checks():
     print(f"  albums du classement agrégé absents de leur fiche : {', '.join(miss) or 'aucun'}")
     empty = [a["id"] for a in db["artists"] if not a["albums"]]
     print(f"  artistes sans album : {', '.join(empty) or 'aucun'}")
+    from build import SUB_LIMIT, crowded
+    big = crowded(db["subgenres"])
+    print(f"  sous-genres de {SUB_LIMIT} artistes ou plus : {', '.join(big) or 'aucun'}")
     # crédits de classement qu'aucune fiche n'accueille : le rapport doit rester vide, hors compilations
     absent = [l.split("\t")[0] for l in (ROOT / "data" / "reports" / "charts-artistes-absents.tsv").read_text(encoding="utf-8").splitlines()
               if l.strip() and not re.search(r"various|compil|soundtrack|bande originale", l, re.I)]
@@ -175,7 +178,7 @@ def data_checks():
         no_en += [f"{f.stem}: {l['id']}" for l in db["charts"]["lists"] if l["id"] not in tr["charts"]
                   and re.search(r"\b(des|vote|ventes|lecteurs|siècle|meilleures)\b", l["name"] + " " + l["short"], re.I)]
     print(f"  traductions manquantes (pays, classements) : {', '.join(no_en) or 'aucune'}")
-    return not (miss or empty or absent or no_en)
+    return not (miss or empty or big or absent or no_en)
 
 
 def unit_tests():

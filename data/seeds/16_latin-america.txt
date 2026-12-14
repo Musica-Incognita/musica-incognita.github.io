@@ -296,7 +296,6 @@ Héroes del Silencio | ES | m | Senderos de traición (1990); Avalancha (1995)
 Los Prisioneros | CL | m | La voz de los '80 (1984); Pateando piedras (1986)
 Julieta Venegas | MX | f | Aquí (1997); Sí (2003)
 Mon Laferte | CL | f | Mon Laferte, Vol. 1 (2015); La trenza (2017)
-Sui Generis | AR | m | Pequeñas anécdotas sobre las instituciones (1974); Vida (1972)
 Gustavo Cerati | AR | | Bocanada (1999); Fuerza natural (2009)
 Zoé | MX | m | Memo Rex Commander y el Corazón Atómico de la Vía Láctea (2006)
 Fito Páez | AR | | El amor después del amor (1992)
@@ -306,25 +305,8 @@ Extremoduro | ES | m | Agila (1996)
 Maldita Vecindad | MX | m | El circo (1991)
 El Tri | MX | m | Simplemente (1984)
 Molotov | MX | m | ¿Dónde jugarán las niñas? (1997)
-Santa Sabina | MX | fx | Símbolos (1994); Mar adentro en la sangre (2000)
-La Barranca | MX | m | El fuego de la noche (1996)
-Porter | MX | m | Atemahawke (2007)
-Plastilina Mosh | MX | m | Aquamosh (1998)
-Kinky | MX | m | Kinky (2002)
-El Gran Silencio | MX | m | Chuntaros Radio Poder (2001)
-Zurdok | MX | m | Hombre sintetizador (1999)
 The Warning | MX | f | Queen of the Murder Scene (2018)
-La Pestilencia | CO | m | Balística (2001)
-Ultrágeno | CO | m | Código fuente (2002)
-Doctor Krápula | CO | m | Corazón bombea (2011)
-Diamante Eléctrico | CO | m | B (2015)
 Los Amigos Invisibles | VE | | * groupe
-No Te Va Gustar | UY | | * groupe
-Banda Nueva | CO | | * groupe
-Traffic Sound | PE | | * groupe
-Puya | PR | | * groupe
-La Revolución de Emiliano Zapata | MX | | * groupe
-Génesis (Colombia) | CO | | * groupe
 
 ## Rock argentin (rock nacional) | argentine-rock-rock-nacional | 1966-2010 | Le rock chanté en espagnol né à Buenos Aires : psychédélisme, blues, progressif, new wave et punk, puis rock alternatif.
 Los Gatos | AR | m | Los Gatos (1967); Rock de la mujer perdida (1970)

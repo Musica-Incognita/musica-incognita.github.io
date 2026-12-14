@@ -720,47 +720,45 @@ Wolf Parade | CA | m | * groupe
 Cage the Elephant | US | m | Melophobia (2013); Tell Me I'm Pretty (2015); Social Cues (2019)
 Tegan and Sara | CA | f | The Con (2007); Heartthrob (2013)
 
-## Indie rock contemporain | contemporary-indie-rock | 2013-2025 | La génération des autrices-compositrices qui domine le rock indé actuel.
-Big Thief | US | fx | Capacity (2017); U.F.O.F. (2019); Dragon New Warm Mountain I Believe in You (2022)
+## Singer-songwriters indé 2010-2025 | 2010s-2020s-indie-singer-songwriters | 2010-2025 | De Mitski à Phoebe Bridgers et Kurt Vile : les plumes solo du rock indé, entre confidences et guitares.
 Mitski | US | f | Be the Cowboy (2018); Puberty 2 (2016); The Land Is Inhospitable and So Are We (2023)
 Phoebe Bridgers | US | f | Punisher (2020); Stranger in the Alps (2017)
 boygenius | US | f | The Record (2023); boygenius (2018, EP)
+St. Vincent | US | f | Strange Mercy (2011); St. Vincent (2014); Masseduction (2017)
+Angel Olsen | US | f | Burn Your Fire for No Witness (2014); My Woman (2016); All Mirrors (2019)
+Courtney Barnett | AU | f | Sometimes I Sit and Think, and Sometimes I Just Sit (2015); Tell Me How You Really Feel (2018)
+Waxahatchee | US | f | Saint Cloud (2020); Out in the Storm (2017); Tigers Blood (2024)
 Japanese Breakfast | US | f | Jubilee (2021); Soft Sounds from Another Planet (2017); Psychopomp (2016)
 Snail Mail | US | f | Lush (2018); Valentine (2021)
-Waxahatchee | US | f | Saint Cloud (2020); Out in the Storm (2017); Tigers Blood (2024)
-Courtney Barnett | AU | f | Sometimes I Sit and Think, and Sometimes I Just Sit (2015); Tell Me How You Really Feel (2018)
-Soccer Mommy | US | f | Clean (2018); Color Theory (2020)
-Angel Olsen | US | f | Burn Your Fire for No Witness (2014); My Woman (2016); All Mirrors (2019)
 Sharon Van Etten | US | f | Are We There (2014); Remind Me Tomorrow (2019); Tramp (2012)
-St. Vincent | US | f | Strange Mercy (2011); St. Vincent (2014); Masseduction (2017)
+Soccer Mommy | US | f | Clean (2018); Color Theory (2020)
 Julien Baker | US | f | Sprained Ankle (2015); Turn Out the Lights (2017)
-Wednesday | US | fx | Rat Saw God (2023)
 (Sandy) Alex G | US | | * solo
 Hayley Williams | US | f | Petals for Armor (2020); Flowers for Vases / Descansos (2021); Ego Death at a Bachelorette Party (2025)
-Gerard Way | US | m | Hesitant Alien (2014)
-Alt-J | GB | m | * groupe
-Miles Kane | GB | m | Colour of the Trap (2011); Don't Forget Who You Are (2013); Coup de Grace (2018)
-Car Seat Headrest | US | m | * groupe
-EMA | US | f | * solo
-Frankie Cosmos | US | fx | * solo
-Girlpool | US | fx | * groupe
-Haim | US | f | * groupe
-Hop Along | US | fx | * groupe
-Japandroids | CA | m | * groupe
-Jay Som | US | f | * solo
 Kurt Vile | US | | * solo
 Mac DeMarco | CA | | * solo
-The War on Drugs | US | m | * groupe
-Titus Andronicus | US | m | * groupe
-Wild Beasts | GB | m | * groupe
-Wu Lyf | GB | m | * groupe
+EMA | US | f | * solo
+Frankie Cosmos | US | fx | * solo
+Jay Som | US | f | * solo
 Ezra Furman | US | f | Perpetual Motion People (2015); Transangelic Exodus (2018); All of Us Flames (2022)
 Tash Sultana | AU | nb | Flow State (2018); Terra Firma (2021)
 G Flip | AU | nb | About Us (2019); Drummer (2023)
 Mk.gee | US | | Two Star & the Dream Police (2024); A Museum of Contradiction (2020) > Bon Iver
-Nanook | GL | m | Seqinitta Qinngorlugu (2009)
-Bully | US | fx | Feels Like (2015)
-Swearin' | US | fx | * groupe
-Mal Devisa | US | f | Kiid (2016)
-Aye Nako | US | fx | The Blackest Eye (2015); Silver Haze (2017)
+
+## Groupes indie rock 2010-2025 | 2010s-2020s-indie-rock-bands | 2009-2025 | Big Thief, The War on Drugs, Alt-J : les groupes qui font vivre le rock indé depuis les années 2010.
+Big Thief | US | fx | Capacity (2017); U.F.O.F. (2019); Dragon New Warm Mountain I Believe in You (2022)
+The War on Drugs | US | m | * groupe
+Alt-J | GB | m | * groupe
+Haim | US | f | * groupe
+Car Seat Headrest | US | m | * groupe
+Wednesday | US | fx | Rat Saw God (2023)
+Japandroids | CA | m | * groupe
+Titus Andronicus | US | m | * groupe
+Wild Beasts | GB | m | * groupe
+Wu Lyf | GB | m | * groupe
 Royal Blood | GB | m | Royal Blood (2014)
+Hop Along | US | fx | * groupe
+Girlpool | US | fx | * groupe
+Swearin' | US | fx | * groupe
+Bully | US | fx | Feels Like (2015)
+Nanook | GL | m | Seqinitta Qinngorlugu (2009)

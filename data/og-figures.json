@@ -1,8 +1,8 @@
 {
 "site": {
-"subgenres": 504,
-"artists": 6039,
-"albums": 9322,
+"subgenres": 505,
+"artists": 6017,
+"albums": 9293,
 "countries": 184
 },
 "families": {
@@ -60,9 +60,10 @@
 "neo-psychedelia",
 "garage-rock-revival",
 "2000s-indie-rock",
-"contemporary-indie-rock"
+"2010s-2020s-indie-singer-songwriters",
+"2010s-2020s-indie-rock-bands"
 ],
-"artists": 632
+"artists": 628
 },
 "punk": {
 "subs": [
@@ -500,7 +501,7 @@
 "flamenco-nuevo-flamenco",
 "reggaeton-urbano-latino"
 ],
-"artists": 364
+"artists": 346
 },
 "africa": {
 "subs": [

@@ -19,6 +19,10 @@ Recherche filtrée refaite, et sous-genres ramenés à leurs artistes majeurs.
 - Rock argentin : réduit de 67 à 21 artistes majeurs (classés 20e ou mieux par Rolling Stone Argentina, ou cités pour au moins deux albums).
 - Hard rock découpé en trois périodes (70s, 80s-90s, 2000-2025), rock progressif en classique, européen et moderne ; 32 carrières solo et supergroupes retirés ; Page & Plant, Uriah Heep, Whitesnake, Gentle Giant, Marillion et Porcupine Tree ajoutés.
 - Rock & pop polonais réduit de 43 à 22 artistes, pop & rock danois de 43 à 21, d'après des listes critiques nationales et le canon culturel danois.
+- « Indie rock contemporain » découpé en « Singer-songwriters indé 2010-2025 » et « Groupes indie rock 2010-2025 » ; quatre artistes retirés.
+- Rock latino : réduit de 41 à 23 artistes majeurs (classés 25e ou mieux par Rolling Stone, plus dix incontournables).
+- Nouvelle règle : chaque sous-genre a moins de 40 artistes, vérifié avant chaque publication.
+- *Saint Cloud* de Waxahatchee et *Vol. 1* de Mon Laferte n'apparaissent plus en double.
 
 ## 3.2.x (publiée en continu depuis le 2026-12-13)
 
