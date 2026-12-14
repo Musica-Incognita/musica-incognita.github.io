@@ -5,13 +5,14 @@
 Évolutions de Musica Incognita, version par version. Le numéro x.y vient du dernier tag git `vX.Y.0` ; le troisième
 chiffre compte les commits publiés depuis ce tag (voir les paramètres du site).
 
-## Non publié : 3.3.0 (branche `v3.3`)
+## 3.3.0 (2026-12-14)
 
 Recherche filtrée refaite, et sous-genres ramenés à leurs artistes majeurs.
 
 - Recherche filtrée : chaque famille sous un bandeau à sa couleur, avec son nombre d'artistes, qui la replie ; dedans, chaque sous-genre sous un bandeau plus clair, seul le premier déplié (les deux s'il n'y en a que deux) ; familles, puis leurs sous-genres, des plus représentés aux moins représentés ; plus de numéro devant les artistes ni de colonne « Aussi dans » ; 3 artistes affichés par sous-genre à partir de 5, « Afficher plus » pour la suite ; chaque artiste une seule fois par famille ; avec un filtre de styles, seulement les sous-genres cochés ; mêmes largeurs de colonnes dans tous les tableaux.
 - Filtres et paramètres : colonne et tiroir un peu plus larges (280 px au lieu de 260) ; logo et nom du site centrés sur la colonne.
 - Filtres : un nom de pays trop long pour la colonne finit par « … » (nom complet au survol), et sa croix reste visible.
+- Nouvelle règle : chaque sous-genre a moins de 40 artistes, vérifié avant chaque publication.
 - Pop & rock indonésiens : 85 artistes moins majeurs retirés, 25 gardés (classés 20e ou mieux par Rolling Stone Indonesia, ou cités pour au moins deux albums, plus trois hors classement).
 - Rock & pop hongrois : réduit de 68 à 20 artistes majeurs (ceux du Top 30 des albums hongrois de HVG).
 - « Pop 2000-2025 » découpée par décennie : Pop 90s, 2000s, 2010s et 2020s ; 13 carrières solo mineures de membres de groupes retirées.
@@ -21,7 +22,6 @@ Recherche filtrée refaite, et sous-genres ramenés à leurs artistes majeurs.
 - Rock & pop polonais réduit de 43 à 22 artistes, pop & rock danois de 43 à 21, d'après des listes critiques nationales et le canon culturel danois.
 - « Indie rock contemporain » découpé en « Singer-songwriters indé 2010-2025 » et « Groupes indie rock 2010-2025 » ; quatre artistes retirés.
 - Rock latino : réduit de 41 à 23 artistes majeurs (classés 25e ou mieux par Rolling Stone, plus dix incontournables).
-- Nouvelle règle : chaque sous-genre a moins de 40 artistes, vérifié avant chaque publication.
 - *Saint Cloud* de Waxahatchee et *Vol. 1* de Mon Laferte n'apparaissent plus en double.
 
 ## 3.2.x (publiée en continu depuis le 2026-12-13)

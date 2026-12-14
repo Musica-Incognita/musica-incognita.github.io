@@ -22,7 +22,7 @@ référence) et en français (`X.fr.md`), ce fichier et les skills compris (voir
   langue chacun), `404.html` (même
   gabarit ; `notFound()` dans `app.js`, classe `p404` : en-tête complet, sans la colonne des filtres) et le catalogue `docs/design-system/catalogue.html` (`scripts/catalogue.py`).
   `src/index.html` est le gabarit de toutes les pages : `pages()` dans `build.py` écrit une page par adresse
-  (accueil, `/family/<famille>/`, `/subgenre/<sous-genre>/`, `/artist/<artiste>/`, `/ranking/`, `/map/`, `/about/`, `/api/` : environ 6 800)
+  (accueil, `/family/<famille>/`, `/subgenre/<sous-genre>/`, `/artist/<artiste>/`, `/ranking/`, `/map/`, `/about/`, `/api/` : environ 6 550)
   avec titre, description et image d'aperçu dans la langue par défaut, l'anglais (marqueurs `__TITLE__`, `__OGTITLE__`, `__DESC__`, `__URL__`,
   `__IMAGE__`, `__IMAGEALT__` ; chemins absolus partout), plus `robots.txt`.
   Pas d'indexation par les moteurs de recherche (choix de l'utilisateur) : `robots.txt` exclut leurs robots

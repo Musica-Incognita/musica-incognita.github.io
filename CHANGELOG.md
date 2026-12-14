@@ -5,13 +5,14 @@
 Changes to Musica Incognita, version by version. The x.y number comes from the latest git tag `vX.Y.0`; the third
 number counts the commits published since that tag (see the site's settings).
 
-## Unreleased: 3.3.0 (`v3.3` branch)
+## 3.3.0 (2026-12-14)
 
 Filtered search redone, and subgenres brought back to their major artists.
 
 - Filtered search: each family under a band in its colour, with its number of artists, which folds it; inside, each subgenre under a lighter band, only the first one unfolded (both when there are only two); families, then their subgenres, from the most to the least represented; no more numbers before the artists nor “Also in” column; 3 artists shown per subgenre from 5 up, “Show more” for the rest; each artist only once per family; with a style filter, only the ticked subgenres; same column widths in every table.
 - Filters and settings: column and drawer slightly wider (280 px instead of 260); logo and site name centred over the column.
 - Filters: a country name too long for the column ends with “…” (full name on hover), and its cross stays visible.
+- New rule: every subgenre has fewer than 40 artists, verified before every publication.
 - Indonesian pop & rock: 85 lesser artists removed, 25 kept (ranked 20th or better by Rolling Stone Indonesia, or cited for at least two albums, plus three outside the ranking).
 - Hungarian rock & pop: reduced from 68 to 20 major artists (those in HVG's Top 30 Hungarian albums).
 - “Pop 2000-2025” split by decade: 90s, 2000s, 2010s and 2020s pop; 13 minor solo careers of band members removed.
@@ -21,7 +22,6 @@ Filtered search redone, and subgenres brought back to their major artists.
 - Polish rock & pop reduced from 43 to 22 artists, Danish pop & rock from 43 to 21, based on national critics' lists and the Danish cultural canon.
 - “Contemporary indie rock” split into “Indie singer-songwriters 2010-2025” and “Indie rock bands 2010-2025”; four artists removed.
 - Latin rock: reduced from 41 to 23 major artists (ranked 25th or better by Rolling Stone, plus ten essential names).
-- New rule: every subgenre has fewer than 40 artists, verified before every publication.
 - Waxahatchee's *Saint Cloud* and Mon Laferte's *Vol. 1* no longer appear twice.
 
 ## 3.2.x (published continuously since 2026-12-13)
