@@ -5,6 +5,18 @@
 Évolutions de Musica Incognita, version par version. Le numéro x.y vient du dernier tag git `vX.Y.0` ; le troisième
 chiffre compte les commits publiés depuis ce tag (voir les paramètres du site).
 
+## Non publié : 3.3.0 (branche `v3.3`)
+
+Recherche filtrée refaite, et sous-genres ramenés à leurs artistes majeurs.
+
+- Recherche filtrée : chaque famille sous un bandeau à sa couleur, avec son nombre d'artistes, qui la replie ; dedans, chaque sous-genre sous un bandeau plus clair, seul le premier déplié (les deux s'il n'y en a que deux) ; familles, puis leurs sous-genres, des plus représentés aux moins représentés ; plus de numéro devant les artistes ni de colonne « Aussi dans » ; 3 artistes affichés par sous-genre à partir de 5, « Afficher plus » pour la suite ; chaque artiste une seule fois par famille ; avec un filtre de styles, seulement les sous-genres cochés ; mêmes largeurs de colonnes dans tous les tableaux.
+- Filtres et paramètres : colonne et tiroir un peu plus larges (280 px au lieu de 260) ; logo et nom du site centrés sur la colonne.
+- Filtres : un nom de pays trop long pour la colonne finit par « … » (nom complet au survol), et sa croix reste visible.
+- Pop & rock indonésiens : 85 artistes moins majeurs retirés, 25 gardés (classés 20e ou mieux par Rolling Stone Indonesia, ou cités pour au moins deux albums, plus trois hors classement).
+- Rock & pop hongrois : réduit de 68 à 20 artistes majeurs (ceux du Top 30 des albums hongrois de HVG).
+- « Pop 2000-2025 » découpée par décennie : Pop 90s, 2000s, 2010s et 2020s ; 13 carrières solo mineures de membres de groupes retirées.
+- « Singer-songwriters pop & rock (80s-2020s) » découpé en trois périodes : 80s, 90s et 2000-2025 ; Jeff Buckley et Elliott Smith rejoignent les 90s, quatre artistes mineurs retirés.
+
 ## 3.2.x (publiée en continu depuis le 2026-12-13)
 
 - Mobile : même espace au-dessus, entre et au-dessous des deux lignes de l'en-tête.
@@ -18,13 +30,6 @@ chiffre compte les commits publiés depuis ce tag (voir les paramètres du site)
 - Accueil : après le punk viennent le blues, le jazz, la soul, R&B & funk, puis la country & folk. Le jazz prend une couleur plus foncée, à mi-chemin entre le bleu du blues et le violet de la soul.
 - Carte : un niveau de zoom de moins (× 16 au plus) ; le bouton « Carte » de l'en-tête remet toujours le monde entier.
 - Musique classique : en-tête et filet d'un beige plus soutenu, bien distincts du fond (thème clair).
-- Recherche filtrée : chaque famille sous un bandeau à sa couleur, avec son nombre d'artistes, qui la replie ; dedans, chaque sous-genre sous un bandeau plus clair, seul le premier déplié (les deux s'il n'y en a que deux) ; familles, puis leurs sous-genres, des plus représentés aux moins représentés ; plus de numéro devant les artistes ni de colonne « Aussi dans » ; 3 artistes affichés par sous-genre à partir de 5, « Afficher plus » pour la suite ; chaque artiste une seule fois par famille ; avec un filtre de styles, seulement les sous-genres cochés ; mêmes largeurs de colonnes dans tous les tableaux.
-- Filtres et paramètres : colonne et tiroir un peu plus larges (280 px au lieu de 260) ; logo et nom du site centrés sur la colonne.
-- Filtres : un nom de pays trop long pour la colonne finit par « … » (nom complet au survol), et sa croix reste visible.
-- Pop & rock indonésiens : 85 artistes moins majeurs retirés, 25 gardés (classés 20e ou mieux par Rolling Stone Indonesia, ou cités pour au moins deux albums, plus trois hors classement).
-- Rock & pop hongrois : réduit de 68 à 20 artistes majeurs (ceux du Top 30 des albums hongrois de HVG).
-- « Pop 2000-2025 » découpée par décennie : Pop 90s, 2000s, 2010s et 2020s ; 13 carrières solo mineures de membres de groupes retirées.
-- « Singer-songwriters pop & rock (80s-2020s) » découpé en trois périodes : 80s, 90s et 2000-2025 ; Jeff Buckley et Elliott Smith rejoignent les 90s, quatre artistes mineurs retirés.
 
 ## 3.2.0 (2026-12-13)
 

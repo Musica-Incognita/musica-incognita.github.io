@@ -5,6 +5,18 @@
 Changes to Musica Incognita, version by version. The x.y number comes from the latest git tag `vX.Y.0`; the third
 number counts the commits published since that tag (see the site's settings).
 
+## Unreleased: 3.3.0 (`v3.3` branch)
+
+Filtered search redone, and subgenres brought back to their major artists.
+
+- Filtered search: each family under a band in its colour, with its number of artists, which folds it; inside, each subgenre under a lighter band, only the first one unfolded (both when there are only two); families, then their subgenres, from the most to the least represented; no more numbers before the artists nor “Also in” column; 3 artists shown per subgenre from 5 up, “Show more” for the rest; each artist only once per family; with a style filter, only the ticked subgenres; same column widths in every table.
+- Filters and settings: column and drawer slightly wider (280 px instead of 260); logo and site name centred over the column.
+- Filters: a country name too long for the column ends with “…” (full name on hover), and its cross stays visible.
+- Indonesian pop & rock: 85 lesser artists removed, 25 kept (ranked 20th or better by Rolling Stone Indonesia, or cited for at least two albums, plus three outside the ranking).
+- Hungarian rock & pop: reduced from 68 to 20 major artists (those in HVG's Top 30 Hungarian albums).
+- “Pop 2000-2025” split by decade: 90s, 2000s, 2010s and 2020s pop; 13 minor solo careers of band members removed.
+- “Pop & rock singer-songwriters (80s-2020s)” split into three periods: 80s, 90s and 2000-2025; Jeff Buckley and Elliott Smith join the 90s, four minor artists removed.
+
 ## 3.2.x (published continuously since 2026-12-13)
 
 - Mobile: same space above, between and below the two lines of the header.
@@ -18,13 +30,6 @@ number counts the commits published since that tag (see the site's settings).
 - Home page: after punk come blues, jazz, soul, R&B & funk, then country & folk. Jazz takes a darker colour, halfway between the blue of blues and the purple of soul.
 - Map: one zoom level less (× 16 at most); the “Map” button in the header always goes back to the whole world.
 - Classical music: header and rule in a stronger beige, clearly distinct from the background (light theme).
-- Filtered search: each family under a band in its colour, with its number of artists, which folds it; inside, each subgenre under a lighter band, only the first one unfolded (both when there are only two); families, then their subgenres, from the most to the least represented; no more numbers before the artists nor “Also in” column; 3 artists shown per subgenre from 5 up, “Show more” for the rest; each artist only once per family; with a style filter, only the ticked subgenres; same column widths in every table.
-- Filters and settings: column and drawer slightly wider (280 px instead of 260); logo and site name centred over the column.
-- Filters: a country name too long for the column ends with “…” (full name on hover), and its cross stays visible.
-- Indonesian pop & rock: 85 lesser artists removed, 25 kept (ranked 20th or better by Rolling Stone Indonesia, or cited for at least two albums, plus three outside the ranking).
-- Hungarian rock & pop: reduced from 68 to 20 major artists (those in HVG's Top 30 Hungarian albums).
-- “Pop 2000-2025” split by decade: 90s, 2000s, 2010s and 2020s pop; 13 minor solo careers of band members removed.
-- “Pop & rock singer-songwriters (80s-2020s)” split into three periods: 80s, 90s and 2000-2025; Jeff Buckley and Elliott Smith join the 90s, four minor artists removed.
 
 ## 3.2.0 (2026-12-13)
 
