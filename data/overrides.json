@@ -234,17 +234,9 @@
   "q": "Q117975383",
   "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
  },
- "chaseiro": {
-  "members": ["candra-darusman"],
-  "note": "membre d'après Wikidata, absent de MusicBrainz"
- },
  "cheng-chih-hua": {
   "q": "Q3247683",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "cherry-bombshell": {
-  "wiki": {"id": "Cherry Bombshell"},
-  "note": "article sans élément Wikidata"
  },
  "chiu-chiu": {
   "q": "Q10869218",
@@ -307,10 +299,6 @@
  "dub-syndicate": {
   "members": ["adrian-sherwood"],
   "note": "membre d'après Wikidata, absent de MusicBrainz"
- },
- "eka-sapta": {
-  "members": ["jopie-item-idris-sardi"],
-  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
  },
  "el-hadj-m-hamed-el-anka": {
   "q": "Q730572",
@@ -474,10 +462,6 @@
   "q": "Q109875300",
   "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
  },
- "homicide": {
-  "mbid": "a32ed1f7-ae07-443b-a305-9d7f5ebb5126",
-  "note": "groupe de rap de Bandung (1994), pas le groupe de death metal chilien"
- },
  "hot-club-de-france": {
   "q": "Q1421784",
   "members": ["django-reinhardt", "stephane-grappelli"],
@@ -591,10 +575,6 @@
   "q": "Q12616106",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
- "kantata-takwa": {
-  "members": ["yockie-soerjoprajogo"],
-  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
- },
  "karpov-not-kasparov": {
   "mbid": "1e387fa5-cf37-4402-941c-4d61d2999eb1",
   "note": "« K not K » sur MusicBrainz"
@@ -615,16 +595,8 @@
   "q": ["Q1394828", "Q18249380"],
   "note": "pas d'article commun : celui de chacun"
  },
- "krakatau": {
-  "members": ["indra-lesmana"],
-  "note": "membre d'après Wikidata, absent de MusicBrainz"
- },
  "krasnoznamyonnaya-diviziya-imeni-moyey-babushki": {
   "q": "Q30889054",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "kubik": {
-  "q": "Q12492795",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
  "la-india": {
@@ -851,17 +823,9 @@
   "q": "Q64729746",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
  },
- "oslan-husein": {
-  "end": 1972,
-  "note": "décès : d'après Wikidata, absent de MusicBrainz"
- },
  "ozric-tentacles": {
   "not_members": ["steve-hillage"],
   "note": "Steve Hillage (2004) : invité"
- },
- "pahama": {
-  "q": "Q56413723",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
  "pan-yueh-yun": {
   "q": "Q9320140",
@@ -887,11 +851,6 @@
   "q": "Q3376398",
   "note": "élément Wikidata vérifié : nature, année ou homonyme"
  },
- "peterpan": {
-  "mbid": null,
-  "q": "Q1379338",
-  "note": "groupe indonésien (Ariel) : MusicBrainz ne renvoie qu'une personne homonyme ; élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
  "petlya-pristrastiya": {
   "q": "Q30894699",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
@@ -913,10 +872,6 @@
   "not_members": ["eric-clapton", "ringo-starr", "keith-moon", "sean-lennon"],
   "album_mbid": {"Plastic Ono Band": "8be83468-4917-390d-82b6-d890f058cd22"},
   "note": "John Lennon et Yoko Ono seulement ; les autres (Clapton et Starr en 1969-1970, Moon, Sean Lennon) : musiciens d'un disque ou d'un concert. Album : celui de John Lennon, pas celui de Yoko Ono, de même titre et du même jour"
- },
- "plastik": {
-  "mbid": "bc7d02ef-ff43-45d1-8750-93211ae220cc",
-  "note": "groupe indonésien, confondu avec un groupe autrichien des années 1980"
  },
  "poet-and-the-village-chief": {
   "q": "Q12603979",
@@ -1074,10 +1029,6 @@
   "mbid": "7d3d6c65-e053-4657-8705-0ca61bc012ad",
   "note": "Syd (ex-Syd tha Kyd, The Internet), pas le batteur Erin Sidney"
  },
- "symphony": {
-  "members": ["fariz-rm"],
-  "note": "membre d'après Wikidata, absent de MusicBrainz"
- },
  "ten-city": {
   "members": ["marshall-jefferson"],
   "note": "membre d'après Wikidata, absent de MusicBrainz"
@@ -1093,10 +1044,6 @@
  "the-beatles": {
   "end": 1970,
   "note": "fin confirmée : 1 (2000) est une compilation"
- },
- "the-brandals": {
-  "wiki": {"id": "The Brandals"},
-  "note": "article sans élément Wikidata"
  },
  "the-edwin-hawkins-singers": {
   "q": "Q1294669",

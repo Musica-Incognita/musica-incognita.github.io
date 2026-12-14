@@ -291,6 +291,22 @@ class Classements(unittest.TestCase):
         lz = artists["led-zeppelin"]["albums"][0]
         self.assertEqual(sorted(lz["c"]), ["nme-500 #9", "rs-500 #5"])  # badges posés sur la fiche
 
+    def test_liste_nationale_limitee_aux_artistes_majeurs(self):
+        # rs-indonesia : fiche exigée pour un artiste classé 20e ou mieux, ou cité pour 2 albums ; les autres sont ignorés, sans
+        # donner leur album à un homonyme d'un autre pays, sauf s'ils ont déjà leur fiche
+        e = self.e
+        seeds = "# FAMILY Pop\n## Pop\nGigi | ET | f | Gigi (2001)\nBubi Chen | ID | m | Kedamaian (1990)\n"
+        entries = [e("rs-indonesia", 20, "Vingtième", "A"), e("rs-indonesia", 21, "Vingt et unième", "B"),
+                   e("rs-indonesia", 30, "Deux fois", "C"), e("rs-indonesia", 90, "Deux fois", "D"),
+                   e("rs-indonesia", 46, "Gigi", "Dunia"), e("rs-indonesia", 63, "Bubi Chen", "Fabulous 5"),
+                   e("rs-500", 400, "Loin", "E")]
+        charts, artists, _ = self.lancer_classements(seeds, entries)
+        absents = {l.split("\t")[0] for l in (self.tmp / "charts-artistes-absents.tsv").read_text(encoding="utf-8").splitlines()}
+        self.assertEqual(absents, {"Vingtième", "Deux fois", "Loin"})
+        self.assertEqual([x["t"] for x in artists["gigi"]["albums"]], ["Gigi"])
+        self.assertEqual([x["t"] for x in artists["bubi-chen"]["albums"]], ["Kedamaian", "Fabulous 5"])
+        self.assertEqual(next(l["n"] for l in charts["lists"] if l["id"] == "rs-indonesia"), 6)  # taille de la liste entière
+
     def test_albums_legers_a_la_suite_coupes_a_la_centaine(self):
         e = self.e
         # 249 albums cités une fois (positions 1 à 249) et un album cité deux fois, loin : 250 albums, 200 gardés
@@ -373,6 +389,7 @@ class Tables(unittest.TestCase):
         for k, c in build.CHARTS.items():  # chaque liste : nom, libellé, adresse, taille ; poids 1 ou 0,5
             self.assertLessEqual({"id", "name", "short", "url", "size"}, set(c), k)
             self.assertIn(c.get("weight", 1), (1, .5), k)
+            self.assertIn(len({"country", "keep_top", "keep_albums"} & set(c)), (0, 3), k)  # tout ou rien
         self.assertLessEqual(set(build.CHART_ARTIST_ALIASES.values()) & set(build.CHART_ARTIST_ALIASES), set())  # pas de chaîne
         self.assertNotIn("Wikipédia", build.publishers())
 

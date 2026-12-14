@@ -21,6 +21,7 @@ number counts the commits published since that tag (see the site's settings).
 - Filtered search: each family under a band in its colour, with its number of artists, which folds it; inside, each subgenre under a lighter band, only the first one unfolded (both when there are only two); families, then their subgenres, from the most to the least represented; no more numbers before the artists nor “Also in” column; 3 artists shown per subgenre from 5 up, “Show more” for the rest; each artist only once per family; with a style filter, only the ticked subgenres; same column widths in every table.
 - Filters and settings: column and drawer slightly wider (280 px instead of 260); logo and site name centred over the column.
 - Filters: a country name too long for the column ends with “…” (full name on hover), and its cross stays visible.
+- Indonesian pop & rock: 85 lesser artists removed, 25 kept (ranked 20th or better by Rolling Stone Indonesia, or cited for at least two albums, plus three outside the ranking).
 
 ## 3.2.0 (2026-12-13)
 

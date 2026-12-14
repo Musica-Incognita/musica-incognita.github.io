@@ -802,111 +802,26 @@ Koes Plus | ID | m | Dheg Dheg Plas (1969); Koes Plus Volume 2 (1970)
 Dara Puspita | ID | f | Jang pertama (1965)
 The Rollies | ID | m | The Rollies (1972)
 Trio Bimbo | ID | m | Trio Bimbo 1971 (1971)
-Titiek Puspa | ID | f | Doa ibu (1964)
 Guruh Gipsy | ID | m | Guruh Gipsy (1976)
 Chrisye | ID | m | Badai pasti berlalu (1977); Sabda alam (1978)
 Yockie Soerjoprajogo | ID | m | Musik saya adalah saya (1979)
 Harry Roesli | ID | m | Philosophy Gang (1973); Ken Arok (1977)
 God Bless | ID | m | God Bless (1976); Semut hitam (1988)
-Giant Step | ID | m | Giant on the Move! (1977)
-Shark Move | ID | | Ghede Chokra's (1973)
-Keenan Nasution | ID | m | Di batas angan angan (1978)
-Duo Kribo | ID | m | Duo Kribo (1978)
-Leo Kristi | ID | m | Nyanyian fajar (1976)
-Ebiet G. Ade | ID | m | Camellia I (1979)
-Gombloh | ID | m | Kebyar kebyar (1979)
 Rien Djamain | ID | f | Api asmara (1975)
 Fariz RM | ID | m | Sakura (1980)
-Transs | ID | m | Hotel San Vicente (1981)
-Vina Panduwinata | ID | f | Citra ceria (1984)
 Iwan Fals | ID | m | Sarjana muda (1981); Mata dewa (1989)
-Nicky Astria | ID | f | Tangan tangan setan (1985)
-Krakatau | ID | fx | Krakatau (1987)
 Indra Lesmana | ID | m | Reborn (2000)
 Swami (ID) | ID | m | Swami (1989)
-Kantata Takwa | ID | m | Kantata Takwa (1990)
-Kla Project | ID | m | Kedua (1990)
 Slank | ID | m | Suit-suit... he-he (1990); Kampungan (1991)
 Roxx | ID | m | Roxx (1992)
 Pas Band | ID | m | 4 Through the Sap (1994)
 Dewa 19 | ID | m | Terbaik terbaik (1995); Bintang Lima (2000)
-Gigi (ID) | ID | m | Dunia (1995)
-Netral | ID | m | Netral (1995)
 Pure Saturday | ID | m | Pure Saturday (1996)
 Naif | ID | m | Naif (1998); Titik cerah (2003)
-Sheila On 7 | ID | m | Sheila On 7 (1999)
 Padi | ID | m | Sesuatu yang tertunda (2001); Save My Soul (2003)
-Koil | ID | m | Megaloblast (2001)
-Mocca | ID | fx | My Diary (2003)
-Sore (ID) | ID | m | Centralismo (2005)
-White Shoes & The Couples Company | ID | fx | White Shoes & The Couples Company (2005)
-The Upstairs | ID | m | Matraman (2004)
-Superman Is Dead | ID | m | Kuta Rock City (2003)
-Seringai | ID | m | High Octane Rock (2004)
-Burgerkill | ID | m | Beyond Coma and Despair (2006)
-Homicide | ID | m | Tha Nekrophone Dayz (2006)
-Shaggydog | ID | m | Kembali berdansa (2006)
-Iwa K | ID | m | Ku ingin kembali (1993)
 Efek Rumah Kaca | ID | m | Efek Rumah Kaca (2007); Sinestesia (2015)
 The Trees & the Wild | ID | fx | Zaman, zaman (2016)
 Anggun | ID | f | Mimpi (1989)
-Oslan Husein | ID | | * solo
-Chaseiro | ID | | * groupe
-Franky & Jane | ID | | * groupe
-Candra Darusman | ID | | * solo
-Bing Slamet | ID | | * solo
-Eka Sapta | ID | | * groupe
-Abbhama | ID | | * groupe
-Andi Meriem Matalatta | ID | f | * solo
-Utha Likumahuwa | ID | | * solo
-Broery Pesolima | ID | | * solo
-January Christy | ID | f | * solo
-Dian Pramana Poetra | ID | m | * solo
-Lemon Tree's Anno '69 | ID | | * groupe
-Discus | ID | | * groupe
-Humania | ID | | * groupe
-Noor Bersaudara | ID | | * groupe
-EdanE | ID | | * groupe
-Kidnap Katrina | ID | | * groupe
-Barong's Band | ID | | * groupe
-Harvey Malaiholo | ID | | * solo
-Sherina | ID | f | * solo
-Rara Ragadi | ID | | * groupe
-Wow! | ID | | * groupe
-Symphony | ID | | * groupe
-Puppen | ID | | * groupe
-Pahama | ID | | * groupe
-Kubik | ID | | * groupe
-The Brandals | ID | | * groupe
-The Adams | ID | | * groupe
-Maliq & D'Essentials | ID | | * groupe
-Peterpan | ID | m | * groupe
-Titi Dwijayati | ID | f | * solo
-Kahitna | ID | | * groupe
-Reza Artamevia | ID | f | * solo
-Ari Lasso | ID | | * solo
-Getah | ID | | * groupe
-Makara | ID | | * groupe
-Rotor | ID | | * groupe
-Guest Band | ID | | * groupe
-Ernie Djohan | ID | f | * solo
-Waiting Room | ID | | * groupe
-Remi Sylado | ID | m | * solo
-Potret | ID | | * groupe
-Power Metal | ID | | * groupe
-Flowers | ID | | * groupe
-Plastik | ID | | * groupe
-Cherry Bombshell | ID | | * groupe
-Elfa's Singers | ID | | * groupe
-Andre Hehanusa | ID | | * solo
-Cokelat | ID | | * groupe
-Endi & Adi | ID | | * groupe
-Imanez | ID | | * solo
-Melly Goeslaw | ID | f | * solo
-Oppie | ID | f | * solo
-The Groove | ID | | * groupe
-Tipe-X | ID | | * groupe
-Goodnight Electric | ID | | * groupe
 
 ## Pop & rock thaïlandais | thai-pop-rock | 1978-2025 | La chanson engagée (phleng phuea chiwit) de Caravan et Carabao, la pop de Bird Thongchai et le rock et l'indie de Bangkok.
 Caravan (TH) | TH | m | Khon kap kwai (1975); Thailand: Songs for Life (1978) [groupe]

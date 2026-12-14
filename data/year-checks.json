@@ -345,11 +345,6 @@
   "mb": 2006,
   "note": "MusicBrainz n'a que des rééditions"
  },
- "Giant Step|Giant on the Move!": {
-  "seed": 1977,
-  "mb": 1976,
-  "note": "un an d'écart (promo, autre pays, date à cheval)"
- },
  "Gilles Vigneault|Les Gens de mon pays": {
   "seed": 1965,
   "mb": 1971,
@@ -639,11 +634,6 @@
   "seed": 1982,
   "mb": 1989,
   "note": "MusicBrainz n'a que des rééditions"
- },
- "Mocca|My Diary": {
-  "seed": 2003,
-  "mb": 2002,
-  "note": "un an d'écart (promo, autre pays, date à cheval)"
  },
  "Muhlis Akarsu|Âşık olan durmaz ağlar": {
   "seed": 1998,

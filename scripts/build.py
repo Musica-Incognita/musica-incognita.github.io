@@ -6,7 +6,7 @@ Usage : python3 scripts/build.py (ou python3 scripts/make.py site)
 import datetime, hashlib, html, shutil, statistics, subprocess
 import json, re, sys, unicodedata
 from pathlib import Path
-from collections import defaultdict
+from collections import Counter, defaultdict
 
 ROOT = Path(__file__).resolve().parent.parent
 SEEDS = ROOT / "data" / "seeds"
@@ -466,6 +466,28 @@ def chart_artist_resolver(artists):
     return resolve
 
 
+def major_entries(entries, artists, resolve, find):
+    """Entrées gardées : toutes, sauf pour une liste nationale longue (« keep_top », « keep_albums » et « country » de
+    data/chart-lists.json), où seuls les artistes classés « keep_top » ou mieux, ou cités pour « keep_albums » albums,
+    doivent avoir une fiche. Les autres entrées ne comptent que si l'artiste a déjà la sienne, dans le pays de la liste, ou
+    l'album (nom crédité autrement : « Benyamin S. ») : sinon un homonyme recevrait leurs albums (Gigi, d'Indonésie ou d'Éthiopie)."""
+    def local(e):
+        aid = resolve(e["artist"])
+        return aid if aid and artists[aid]["country"] == CHARTS[e["list"]]["country"] else None
+    ranks = defaultdict(list)
+    for e in entries:
+        if CHARTS.get(e["list"], {}).get("keep_top"):
+            ranks[e["list"], local(e) or norm(e["artist"])].append(e["pos"])
+
+    def keep(e):
+        c = CHARTS.get(e["list"], {})
+        if not c.get("keep_top") or local(e) or find(e["artist"], e["album"]):
+            return True
+        r = ranks[e["list"], norm(e["artist"])]
+        return min(r) <= c["keep_top"] or len(r) >= c["keep_albums"]
+    return [e for e in entries if keep(e)]
+
+
 MAX_ALBUMS = 5  # albums affichés par artiste au plus (cas des artistes à plusieurs albums classés)
 AGG_MAX = 1000  # taille du classement agrégé : 1 000 albums au plus, coupé à la dernière centaine complète
 
@@ -576,10 +598,12 @@ def aggregate_charts(artists):
     (la meilleure d'abord) ; à égalité parfaite, ex aequo (rang partagé, le suivant saute : 1, 2, 2, 4).
     Les albums d'un poids total d'au moins 2 passent d'abord ; les autres suivent, par poids décroissant puis par
     moyenne. Le classement compte AGG_MAX albums au plus, coupé à la dernière centaine complète (moins de 100 : tous)."""
-    find = chart_album_finder(artists)
+    find, resolve = chart_album_finder(artists), chart_artist_resolver(artists)
     plain = lambda t: t.replace("’", "'")  # apostrophe droite, comme dans les seeds
     entries = [dict(e, artist=plain(e["artist"]), album=ALBUM_TITLES.get(plain(e["album"]), plain(e["album"])))
                for e in load_json(CACHE / "charts.json", [])]  # entrées de scripts/charts.py : liste, rang, artiste, album, année
+    sizes = Counter(e["list"] for e in entries)
+    entries = major_entries(entries, artists, resolve, find)
     entries = [dict(e, key=find(e["artist"], e["album"]), an=norm(CHART_ARTIST_ALIASES.get(e["artist"], e["artist"])).removeprefix("the"))
                for e in entries]
     bykey = defaultdict(list)
@@ -627,7 +651,6 @@ def aggregate_charts(artists):
                     return True
         return False
 
-    resolve = chart_artist_resolver(artists)
     rcache = {}
 
     def aid_of(e):
@@ -747,7 +770,7 @@ def aggregate_charts(artists):
     for g in out:
         for k in ("_k", "_w", "tn", "key", "an", "num", "aid", "ys"):
             g.pop(k, None)
-    return {"lists": [{"id": k, "name": c["name"], "short": c["short"], "u": c["url"], "n": sum(1 for e in entries if e["list"] == k),
+    return {"lists": [{"id": k, "name": c["name"], "short": c["short"], "u": c["url"], "n": sizes[k],
                        **({"sales": 1} if c.get("sales") else {})} for k, c in CHARTS.items()],
             "publishers": publishers(),
             "albums": out}
