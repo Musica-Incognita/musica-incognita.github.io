@@ -23,6 +23,7 @@ number counts the commits published since that tag (see the site's settings).
 - Filters: a country name too long for the column ends with “…” (full name on hover), and its cross stays visible.
 - Indonesian pop & rock: 85 lesser artists removed, 25 kept (ranked 20th or better by Rolling Stone Indonesia, or cited for at least two albums, plus three outside the ranking).
 - Hungarian rock & pop: reduced from 68 to 20 major artists (those in HVG's Top 30 Hungarian albums).
+- “Pop 2000-2025” split by decade: 90s, 2000s, 2010s and 2020s pop; 13 minor solo careers of band members removed.
 
 ## 3.2.0 (2026-12-13)
 

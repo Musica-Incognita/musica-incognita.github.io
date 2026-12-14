@@ -1,8 +1,8 @@
 {
 "site": {
-"subgenres": 495,
-"artists": 6169,
-"albums": 9478,
+"subgenres": 498,
+"artists": 6156,
+"albums": 9453,
 "countries": 184
 },
 "families": {
@@ -401,6 +401,7 @@
 "sophisti-pop",
 "art-pop",
 "new-age-celtic-music",
+"90s-pop",
 "eurodance",
 "pop-rock-singer-songwriters",
 "twee-pop-c86",
@@ -409,7 +410,9 @@
 "electropop-indietronica",
 "hypnagogic-pop",
 "bedroom-pop",
-"pop-2000-2025",
+"2000s-pop",
+"2010s-pop",
+"2020s-pop",
 "hyperpop-pc-music",
 "latin-pop",
 "kayokyoku",
@@ -429,7 +432,7 @@
 "thai-pop-rock",
 "v-pop-vietnamese-indie"
 ],
-"artists": 765
+"artists": 753
 },
 "french-chanson-pop": {
 "subs": [
