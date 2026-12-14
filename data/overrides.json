@@ -623,11 +623,6 @@
   "q": ["Q562912", "Q1264273"],
   "note": "pas d'article commun : celui de chacun"
  },
- "leukemia": {
-  "mbid": null,
-  "q": "Q56414730",
-  "note": "groupe hongrois introuvable sur MusicBrainz (homonymes suédois, « Leukémia » sans pays ni date) ; élément Wikidata vérifié : ni pays ni année pour le confirmer"
- },
  "li-chien-fu": {
   "q": "Q9199223",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
@@ -732,10 +727,6 @@
  "michael-smith": {
   "q": "Q6849470",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "middlemist-red": {
-  "wiki": {"hu": "Middlemist Red"},
-  "note": "article sans élément Wikidata"
  },
  "mikhey-i-dzhumandzhi": {
   "q": "Q4741297",

@@ -22,6 +22,7 @@ chiffre compte les commits publiés depuis ce tag (voir les paramètres du site)
 - Filtres et paramètres : colonne et tiroir un peu plus larges (280 px au lieu de 260) ; logo et nom du site centrés sur la colonne.
 - Filtres : un nom de pays trop long pour la colonne finit par « … » (nom complet au survol), et sa croix reste visible.
 - Pop & rock indonésiens : 85 artistes moins majeurs retirés, 25 gardés (classés 20e ou mieux par Rolling Stone Indonesia, ou cités pour au moins deux albums, plus trois hors classement).
+- Rock & pop hongrois : réduit de 68 à 20 artistes majeurs (ceux du Top 30 des albums hongrois de HVG).
 
 ## 3.2.0 (2026-12-13)
 

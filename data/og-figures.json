@@ -1,8 +1,8 @@
 {
 "site": {
 "subgenres": 495,
-"artists": 6216,
-"albums": 9525,
+"artists": 6169,
+"albums": 9478,
 "countries": 184
 },
 "families": {
@@ -591,7 +591,7 @@
 "norwegian-pop-rock",
 "danish-pop-rock"
 ],
-"artists": 658
+"artists": 610
 },
 "classical-music": {
 "subs": [

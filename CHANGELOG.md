@@ -22,6 +22,7 @@ number counts the commits published since that tag (see the site's settings).
 - Filters and settings: column and drawer slightly wider (280 px instead of 260); logo and site name centred over the column.
 - Filters: a country name too long for the column ends with “…” (full name on hover), and its cross stays visible.
 - Indonesian pop & rock: 85 lesser artists removed, 25 kept (ranked 20th or better by Rolling Stone Indonesia, or cited for at least two albums, plus three outside the ranking).
+- Hungarian rock & pop: reduced from 68 to 20 major artists (those in HVG's Top 30 Hungarian albums).
 
 ## 3.2.0 (2026-12-13)
 

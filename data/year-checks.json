@@ -490,11 +490,6 @@
   "mb": 1997,
   "note": "un an d'écart (promo, autre pays, date à cheval)"
  },
- "Kontroll Csoport|1983": {
-  "seed": 1983,
-  "mb": 1992,
-  "note": "MusicBrainz n'a que des rééditions"
- },
  "Koriass|Rue des Saules": {
   "seed": 2014,
   "mb": 2013,
@@ -640,11 +635,6 @@
   "mb": 1999,
   "note": "un an d'écart (promo, autre pays, date à cheval)"
  },
- "Máté Péter|Egy darabot a szívemből": {
-  "seed": 1989,
-  "mb": 1994,
-  "note": "MusicBrainz n'a que des rééditions"
- },
  "Mňága a Žďorp|Made in Valmez": {
   "seed": 1990,
   "mb": 1991,
@@ -699,11 +689,6 @@
   "seed": 2021,
   "mb": 2020,
   "note": "un an d'écart (promo, autre pays, date à cheval)"
- },
- "Piramis|Piramis": {
-  "seed": 1977,
-  "mb": 1980,
-  "note": "MusicBrainz n'a que des rééditions"
  },
  "Positive Black Soul|Salaam": {
   "seed": 1996,
@@ -795,11 +780,6 @@
   "mb": 1972,
   "note": "un an d'écart (promo, autre pays, date à cheval)"
  },
- "Solaris|Marsbéli krónikák": {
-  "seed": 1984,
-  "mb": 1983,
-  "note": "un an d'écart (promo, autre pays, date à cheval)"
- },
  "Soulwax|Much Against Everyone's Advice": {
   "seed": 1998,
   "mb": 1999,
@@ -884,11 +864,6 @@
   "seed": 1989,
   "mb": 1988,
   "note": "un an d'écart (promo, autre pays, date à cheval)"
- },
- "Trabant (HU)|Trabant": {
-  "seed": 1984,
-  "mb": 2024,
-  "note": "MusicBrainz n'a que des rééditions"
  },
  "Tshala Muana|Mutuashi": {
   "seed": 1988,
@@ -978,11 +953,6 @@
  "The Asteroids Galaxy Tour|Fruit": {
   "seed": 2009,
   "mb": 2008,
-  "note": "un an d'écart (promo, autre pays, date à cheval)"
- },
- "Žagar|Local Broadcast": {
-  "seed": 2001,
-  "mb": 2002,
   "note": "un an d'écart (promo, autre pays, date à cheval)"
  },
  "Träd, Gräs och Stenar|Djungelns lag": {
