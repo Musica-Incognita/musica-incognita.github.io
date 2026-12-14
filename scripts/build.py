@@ -490,12 +490,13 @@ def single_warnings(artists, mb, warn):
                      "qui le contient, ou préciser EP)")
 
 
-def trim_albums(artists, subgenres, charts, limit):
+def trim_albums(artists, subgenres, charts, limit, keep_also={}, warn=print):
     """Garde au plus `limit` albums par artiste : les mieux classés d'abord (rang du classement agrégé, puis meilleure
     position pondérée dans un classement critique, puis classement des ventes), les albums non classés ensuite.
     L'ordre d'affichage d'origine est conservé ; les albums « porte d'entrée » des sous-genres sont réindexés.
     Les albums du classement agrégé sont toujours gardés, même au-delà de `limit` (9 au plus, Bob Dylan) : la page du
-    classement filtre ses albums d'après la fiche, et chaque ligne du classement mène à une fiche qui le cite."""
+    classement filtre ses albums d'après la fiche, et chaque ligne du classement mène à une fiche qui le cite.
+    keep_also : {artiste: titres} toujours gardés, en plus des autres (« albums_kept » dans overrides.json)."""
     agg = {(g.get("a"), g["t"]): g["r"] for g in charts["albums"]}
     for a in artists.values():
         ranked = [i for i, x in enumerate(a["albums"]) if x.get("c")]
@@ -504,11 +505,17 @@ def trim_albums(artists, subgenres, charts, limit):
         else:  # sinon, selon la taille de la discographie (l'album classé éventuel passe en premier)
             n = albums_for(a.get("disc"))
         n = max(n, sum((a["id"], x["t"]) in agg for x in a["albums"]))
+        forced = keep_also.get(a["id"], [])
+        for t in set(forced) - {x["t"] for x in a["albums"]}:
+            warn(f"album à garder inconnu pour {a['name']}: {t!r} (« albums_kept » dans overrides.json)")
+        n += sum(x["t"] in forced and not x.get("c") for x in a["albums"])
         if len(a["albums"]) <= n:
             continue
 
         def score(ix):
             i, x = ix
+            if x["t"] in forced:
+                return (-1, 0, i)
             if (a["id"], x["t"]) in agg:
                 return (0, agg[(a["id"], x["t"])], i)
             crit = [int(c.rsplit("#", 1)[1]) / chart_weight(c.rsplit(" #", 1)[0])
@@ -1113,7 +1120,7 @@ def main():
     single_warnings(artists, mb, warn)
     for a in artists.values():  # après les classements : leurs albums servent au contrôle
         a["end"] = life_end(a, life, ov.get(a["id"], {}), warn)
-    trim_albums(artists, subgenres, charts, MAX_ALBUMS)
+    trim_albums(artists, subgenres, charts, MAX_ALBUMS, {i: o["albums_kept"] for i, o in ov.items() if "albums_kept" in o}, warn)
 
     # --- Similarités ----------------------------------------------------------------
     edges = defaultdict(lambda: defaultdict(float))

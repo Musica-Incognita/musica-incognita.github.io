@@ -401,6 +401,11 @@
 ],
 [
 "johnny-hallyday",
+"david-hallyday",
+"parent"
+],
+[
+"johnny-hallyday",
 "sylvie-vartan",
 "spouse"
 ],
@@ -518,6 +523,11 @@
 "stevie-wonder",
 "syreeta",
 "spouse"
+],
+[
+"sylvie-vartan",
+"david-hallyday",
+"parent"
 ],
 [
 "tim-buckley",

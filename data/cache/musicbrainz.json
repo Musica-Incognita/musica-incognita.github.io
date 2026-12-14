@@ -16075,6 +16075,15 @@
 "albums": {},
 "queried": false
 },
+"mass-hysteria": {
+"mbid": "38a35139-7ef9-44e1-a565-e1018b4a7635",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1993,
+"albums": {},
+"queried": false
+},
 "eths": {
 "mbid": "5e45d432-32e5-49ec-a2d0-690501811a92",
 "country": "FR",
@@ -21761,6 +21770,103 @@
 }
 },
 "queried": true
+},
+"shantel": {
+"mbid": "fc79b760-fc4a-4efa-b0e5-f0387d7cd25f",
+"country": "DE",
+"gender": "male",
+"type": "Person",
+"begin": 1968,
+"albums": {},
+"queried": false
+},
+"goro": {
+"mbid": "b85a13b6-58ff-4f31-80dc-c367a7aec9df",
+"country": null,
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"marina-satti": {
+"mbid": "f5919ac7-69b3-4cde-a885-599e10b2fad4",
+"country": "GR",
+"gender": "female",
+"type": "Person",
+"begin": 1986,
+"albums": {
+"POP TOO": {
+"y": 2025,
+"id": "87d158b7-c60a-43fa-bbf1-69e6ceb56582",
+"title": "POP TOO"
+},
+"YENNA": {
+"y": 2022,
+"id": "cacf8e7d-38a3-4c12-bae8-5c4377ae6949",
+"title": "Yenna"
+},
+"P.O.P.": {
+"y": 2024,
+"id": "7cd9b4f0-d898-451f-b27f-5db9b1e6b3b8",
+"title": "P.O.P."
+}
+},
+"queried": true
+},
+"kiril-dzajkovski": {
+"mbid": "87d4efc5-c4a8-422b-9f8c-ea94c2eb4d0f",
+"country": "MK",
+"gender": "male",
+"type": "Person",
+"begin": 1965,
+"albums": {},
+"queried": false
+},
+"shkodra-elektronike": {
+"mbid": "550e40ef-8359-44da-a725-130570d13e84",
+"country": "AL",
+"gender": null,
+"type": "Group",
+"begin": 2019,
+"albums": {},
+"queried": false
+},
+"kottarashky": {
+"mbid": "772359e9-3307-43ac-86fe-c2f0ddd80486",
+"country": "BG",
+"gender": "male",
+"type": "Person",
+"begin": 1979,
+"albums": {},
+"queried": false
+},
+"shazalakazoo": {
+"mbid": "6228d780-663a-4626-a645-57a5c9aab2f6",
+"country": "RS",
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"lenhart-tapes": {
+"mbid": "07f474cc-68de-4c67-b7b7-eae0ff47f77b",
+"country": "RS",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"karpov-not-kasparov": {
+"mbid": "1e387fa5-cf37-4402-941c-4d61d2999eb1",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {},
+"queried": false
 },
 "shut-up-and-dance": {
 "mbid": "d864306e-afd8-4fc5-8939-eb477bfd89e7",
@@ -48662,15 +48768,6 @@
 "albums": {},
 "queried": false
 },
-"johnny-hallyday": {
-"mbid": "323ed974-8bf6-4f54-9525-b774a659f805",
-"country": "FR",
-"gender": "male",
-"type": "Person",
-"begin": 1943,
-"albums": {},
-"queried": false
-},
 "sheila": {
 "mbid": "4188bdf2-7c26-45b4-9b4e-c2cb9d26e38d",
 "country": "FR",
@@ -48797,6 +48894,15 @@
 "albums": {},
 "queried": false
 },
+"florent-pagny": {
+"mbid": "b5a9e7a0-04fe-42ae-965a-4c857ab22978",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1961,
+"albums": {},
+"queried": false
+},
 "william-sheller": {
 "mbid": "ecd76a79-59a4-4f29-8ddd-302b14100d1e",
 "country": "FR",
@@ -48830,6 +48936,15 @@
 "gender": "female",
 "type": "Person",
 "begin": 1962,
+"albums": {},
+"queried": false
+},
+"david-hallyday": {
+"mbid": "f55ae83a-3412-4aa6-8ced-8633ab40665c",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1966,
 "albums": {},
 "queried": false
 },
@@ -48914,6 +49029,33 @@
 "albums": {},
 "queried": false
 },
+"johnny-hallyday": {
+"mbid": "323ed974-8bf6-4f54-9525-b774a659f805",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1943,
+"albums": {},
+"queried": false
+},
+"jean-louis-aubert": {
+"mbid": "f8e2ddaf-f556-4e1f-8ab2-f111bc6410ee",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1955,
+"albums": {},
+"queried": false
+},
+"m-matthieu-chedid": {
+"mbid": "99513c45-6c2d-4a6b-a089-074360591f01",
+"country": "FR",
+"gender": "Male",
+"type": "Person",
+"begin": 1971,
+"albums": {},
+"queried": false
+},
 "louise-attaque": {
 "mbid": "04d25080-32e2-49a2-b638-c9ca4f3e12bd",
 "country": "FR",
@@ -48950,12 +49092,12 @@
 "albums": {},
 "queried": false
 },
-"mass-hysteria": {
-"mbid": "38a35139-7ef9-44e1-a565-e1018b4a7635",
+"louis-bertignac": {
+"mbid": "e1e12165-2f0b-4e2b-b2af-3a7014856a48",
 "country": "FR",
-"gender": null,
-"type": "Group",
-"begin": 1993,
+"gender": "male",
+"type": "Person",
+"begin": 1954,
 "albums": {},
 "queried": false
 },
@@ -48992,6 +49134,15 @@
 "gender": null,
 "type": "Group",
 "begin": 1999,
+"albums": {},
+"queried": false
+},
+"corine-marienneau": {
+"mbid": "2b48b84f-8e15-43c1-ae0a-8f7872cffc53",
+"country": "FR",
+"gender": "female",
+"type": "Person",
+"begin": 1952,
 "albums": {},
 "queried": false
 },
@@ -56527,6 +56678,26 @@
 "y": 1987,
 "id": "9a6906b4-ecaf-39c7-bbd4-db287a47b940",
 "title": "Akwaba Beach"
+}
+},
+"queried": true
+},
+"lamomali": {
+"mbid": "0bcdda16-a947-4b64-b48e-b2be4b13fd99",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 2016,
+"albums": {
+"Lamomali": {
+"y": 2017,
+"id": "b6b14190-dd42-4c2b-b45e-4b0e9d7aa91c",
+"title": "Lamomali"
+},
+"Lamomali Totem": {
+"y": 2025,
+"id": "9434aa45-f576-47ed-b118-0b464d6631d0",
+"title": "Lamomali Totem"
 }
 },
 "queried": true
@@ -66148,6 +66319,24 @@
 "gender": "female",
 "type": "Person",
 "begin": 1994,
+"albums": {},
+"queried": false
+},
+"dubioza-kolektiv": {
+"mbid": "8ba46d6a-ed97-4e05-b946-85a8ef93e688",
+"country": "BA",
+"gender": null,
+"type": "Group",
+"begin": 2003,
+"albums": {},
+"queried": false
+},
+"magnifico": {
+"mbid": "85af933d-6de6-4d2a-aa1e-ba58b6d670d9",
+"country": "SI",
+"gender": "male",
+"type": "Person",
+"begin": 1965,
 "albums": {},
 "queried": false
 },

@@ -353,6 +353,18 @@ class Classements(unittest.TestCase):
         build.trim_albums(artists, subgenres, charts, build.MAX_ALBUMS)
         self.assertEqual([a["t"] for a in artists["x"]["albums"]], ["A"])  # petite discographie : 1 album
 
+    def test_album_garde_malgre_les_albums_classes(self):
+        seeds = "# FAMILY Pop\n## Pop\nCéline | CA | f | D'eux (1995); B (1996); C (1997)\n"
+        e = self.e
+        entries = [e("best-sellers", i, "Céline", t) for i, t in enumerate("BCE", 1)]
+        for keep, titles in (({}, ["B", "C", "E"]), ({"celine": ["D'eux"]}, ["D'eux", "B", "C", "E"])):
+            charts, artists, subgenres = self.lancer_classements(seeds, entries)
+            build.trim_albums(artists, subgenres, charts, build.MAX_ALBUMS, keep)
+            self.assertEqual([a["t"] for a in artists["celine"]["albums"]], titles)
+        warned = []
+        build.trim_albums(artists, subgenres, charts, build.MAX_ALBUMS, {"celine": ["Absent"]}, warned.append)
+        self.assertEqual(len(warned), 1)
+
 
 class Tables(unittest.TestCase):
     def test_tables_des_classements_coherentes(self):

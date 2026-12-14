@@ -475,6 +475,7 @@ Papa Roach | US | m | * groupe
 Brian Welch | US | m | Save Me from Myself (2008)
 Kittie | CA | f | Spit (2000); Oracle (2001)
 Otep | US | fx | Sevas Tra (2002); The Ascension (2007)
+Mass Hysteria | FR | m | Contraddiction (1999)
 Eths | FR | fx | Soma (2004); Tératologie (2008)
 Flyleaf | US | fx | Flyleaf (2005)
 Infected Rain | MD | fx | Endorphin (2019); Ecdysis (2022)
@@ -491,6 +492,7 @@ Marilyn Manson | US | m | Antichrist Superstar (1996); Mechanical Animals (1998)
 Rob Zombie | US | m | Hellbilly Deluxe (1998); The Sinister Urge (2001); Educated Horses (2006)
 Fear Factory | US | m | Demanufacture (1995)
 KMFDM | DE | fx | Nihil (1995); Angst (1993)
+@Mass Hysteria
 Author & Punisher | US | | Krüller (2022); Beastland (2018)
 3Teeth | US | m | Metawar (2019) [groupe]
 Life of Agony | US | fx | * groupe

@@ -4385,6 +4385,22 @@
 "year": 1989
 }
 ],
+"0bcdda16-a947-4b64-b48e-b2be4b13fd99": [
+{
+"cc": [
+"FR",
+"ML"
+],
+"human": false,
+"q": "Q30728239",
+"sex": [],
+"wiki": {
+"en": "Lamomali",
+"fr": "Lamomali"
+},
+"year": null
+}
+],
 "0be8eb1c-a6a2-4a43-9585-bcf63e4d9bb7": [
 {
 "cc": [
@@ -15311,6 +15327,22 @@
 "fr": "Lord Kitchener (calypso)"
 },
 "year": 1922
+}
+],
+"2b48b84f-8e15-43c1-ae0a-8f7872cffc53": [
+{
+"cc": [
+"FR"
+],
+"human": true,
+"q": "Q2997291",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"fr": "Corine Marienneau"
+},
+"year": 1952
 }
 ],
 "2b4d4837-37d1-4a1b-b670-324d9a094112": [
@@ -31441,6 +31473,22 @@
 "year": 1966
 }
 ],
+"550e40ef-8359-44da-a725-130570d13e84": [
+{
+"cc": [
+"AL"
+],
+"human": false,
+"q": "Q131540322",
+"sex": [],
+"wiki": {
+"en": "Shkodra Elektronike",
+"es": "Shkodra Elektronike",
+"fr": "Shkodra Elektronike"
+},
+"year": 2019
+}
+],
 "550fbe01-42e9-4006-bcd0-6a1854dceb8f": [
 {
 "cc": [
@@ -44439,6 +44487,22 @@
 "year": 1898
 }
 ],
+"772359e9-3307-43ac-86fe-c2f0ddd80486": [
+{
+"cc": [
+"BG"
+],
+"human": true,
+"q": "Q6434304",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Kottarashky"
+},
+"year": 1979
+}
+],
 "772a0eb3-fe31-4a08-b583-690296f44900": [
 {
 "cc": [
@@ -50071,6 +50135,23 @@
 "year": 2009
 }
 ],
+"85af933d-6de6-4d2a-aa1e-ba58b6d670d9": [
+{
+"cc": [
+"SI"
+],
+"human": true,
+"q": "Q963905",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Magnifico (musician)",
+"fr": "Robert Pešut Magnifico"
+},
+"year": 1965
+}
+],
 "85c1ff8e-b819-416d-9b73-5be468f7211a": [
 {
 "cc": [
@@ -50832,6 +50913,23 @@
 "en": "Björk",
 "es": "Björk",
 "fr": "Björk"
+},
+"year": 1965
+}
+],
+"87d4efc5-c4a8-422b-9f8c-ea94c2eb4d0f": [
+{
+"cc": [
+"MK"
+],
+"human": true,
+"q": "Q3407829",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Kiril Džajkovski",
+"fr": "Kiril Džajkovski"
 },
 "year": 1965
 }
@@ -52272,6 +52370,22 @@
 "fr": "Tony Banks (musicien)"
 },
 "year": 1950
+}
+],
+"8ba46d6a-ed97-4e05-b946-85a8ef93e688": [
+{
+"cc": [
+"BA"
+],
+"human": false,
+"q": "Q1263054",
+"sex": [],
+"wiki": {
+"en": "Dubioza kolektiv",
+"es": "Dubioza kolektiv",
+"fr": "Dubioza kolektiv"
+},
+"year": null
 }
 ],
 "8ba628d6-bbc1-4831-8bf1-9f7e51a0576c": [
@@ -57448,6 +57562,24 @@
 "fr": "Miki Matsubara"
 },
 "year": 1959
+}
+],
+"99513c45-6c2d-4a6b-a089-074360591f01": [
+{
+"cc": [
+"FR"
+],
+"human": true,
+"q": "Q2365459",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Matthieu Chedid",
+"es": "Matthieu Chédid",
+"fr": "Matthieu Chedid"
+},
+"year": 1971
 }
 ],
 "995b4f7c-01a8-4fef-a748-bdb915e0a43d": [
@@ -68372,6 +68504,24 @@
 "fr": "Telex (groupe)"
 },
 "year": 1978
+}
+],
+"b5a9e7a0-04fe-42ae-965a-4c857ab22978": [
+{
+"cc": [
+"FR"
+],
+"human": true,
+"q": "Q1429449",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Florent Pagny",
+"es": "Florent Pagny",
+"fr": "Florent Pagny"
+},
+"year": 1961
 }
 ],
 "b5aa7895-c9c1-4350-9f2b-b55ff085609c": [
@@ -84959,6 +85109,23 @@
 "year": 1886
 }
 ],
+"e1e12165-2f0b-4e2b-b2af-3a7014856a48": [
+{
+"cc": [
+"FR"
+],
+"human": true,
+"q": "Q3261244",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Louis Bertignac",
+"fr": "Louis Bertignac"
+},
+"year": 1954
+}
+],
 "e1f0dc8e-66b6-4fca-a866-d014bd8512e8": [
 {
 "cc": [
@@ -92102,6 +92269,24 @@
 "year": 1954
 }
 ],
+"f55ae83a-3412-4aa6-8ced-8633ab40665c": [
+{
+"cc": [
+"FR",
+"MC"
+],
+"human": true,
+"q": "Q722660",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "David Hallyday",
+"fr": "David Hallyday"
+},
+"year": 1966
+}
+],
 "f55cc026-59e9-4bbd-80ce-4dd951c840bb": [
 {
 "cc": [
@@ -92217,6 +92402,24 @@
 "fr": "Extremoduro"
 },
 "year": 1987
+}
+],
+"f5919ac7-69b3-4cde-a885-599e10b2fad4": [
+{
+"cc": [
+"GR"
+],
+"human": true,
+"q": "Q12880738",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Marina Satti",
+"es": "Marina Satti",
+"fr": "Marína Sátti"
+},
+"year": 1986
 }
 ],
 "f597eafc-4dc5-4bc4-a019-a5035a3c8502": [
@@ -93212,6 +93415,23 @@
 "fr": "Ange (groupe)"
 },
 "year": 1970
+}
+],
+"f8e2ddaf-f556-4e1f-8ab2-f111bc6410ee": [
+{
+"cc": [
+"FR"
+],
+"human": true,
+"q": "Q737578",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Jean-Louis Aubert",
+"fr": "Jean-Louis Aubert"
+},
+"year": 1955
 }
 ],
 "f8e4ba40-6acb-4b48-8998-60ce82ce33bb": [
@@ -94529,6 +94749,24 @@
 "fr": "Flying Lotus"
 },
 "year": 1983
+}
+],
+"fc79b760-fc4a-4efa-b0e5-f0387d7cd25f": [
+{
+"cc": [
+"DE"
+],
+"human": true,
+"q": "Q60998",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Shantel",
+"es": "Shantel",
+"fr": "Shantel"
+},
+"year": 1968
 }
 ],
 "fc7bbf00-fbaa-4736-986b-b3ac0266ca9b": [

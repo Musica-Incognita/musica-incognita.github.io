@@ -51623,6 +51623,78 @@ null
 ]
 }
 ],
+"dubioza-kolektiv": [
+{
+"mbid": "30049243-ac3e-4c73-a457-cc5fad206b44",
+"name": "Armin Bušatlić",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "e3dd4f71-e2cf-4724-874d-6e246b3cbb50",
+"name": "Almir Hasanbegović",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "4e510893-948e-4124-b678-37c79b5e425a",
+"name": "Brano Jakubović",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "a45dfe8a-9aa8-4f00-b814-cab8058eaf31",
+"name": "Vedran Mujagić",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "7405b0db-d5f7-4801-b309-3c7e73eacb37",
+"name": "Senad Šuta",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "64aed304-533f-42d9-89ca-d432e57c4d1a",
+"name": "Adis Zvekić",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "fd69ff3b-50b4-4764-99d0-646a4f4895f3",
+"name": "Orhan Maslo",
+"spans": [
+[
+"",
+""
+]
+]
+}
+],
 "ducks-deluxe": [
 {
 "mbid": "e2ee95c0-3377-44a5-b062-d8f71d132476",
@@ -94227,6 +94299,58 @@ null
 [
 "2019",
 null
+]
+]
+}
+],
+"lamomali": [
+{
+"mbid": "bb7d2645-461d-4f87-b3d5-2b7b0d6af113",
+"name": "Balla Diabaté",
+"spans": [
+[
+"2024",
+null
+]
+]
+},
+{
+"mbid": "279a62ed-0b0e-4d2d-834d-7abe276434a5",
+"name": "Sidiki Diabaté",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "6f5064bb-7dbb-4a44-bac5-04c467394817",
+"name": "Fatoumata Diawara",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "99513c45-6c2d-4a6b-a089-074360591f01",
+"name": "‐M‐",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "b96ba7e7-d882-409a-9825-ed3d6dbb437d",
+"name": "Toumani Diabaté",
+"spans": [
+[
+"",
+""
 ]
 ]
 }
@@ -148221,6 +148345,28 @@ null
 [
 "2022",
 "2023"
+]
+]
+}
+],
+"shkodra-elektronike": [
+{
+"mbid": "e429e8f3-354a-484c-b154-b71c3753b6ba",
+"name": "Beatriçe Gjergji",
+"spans": [
+[
+"2019",
+null
+]
+]
+},
+{
+"mbid": "781664ff-203e-4d20-a3c9-5821e7dd1d66",
+"name": "Kolë Laca",
+"spans": [
+[
+"2019",
+null
 ]
 ]
 }
