@@ -10,9 +10,9 @@ A static website for **discovering music styles**: for each precise subgenre (ju
 blackgaze…), the essential artists; for each artist, **the albums to start with** and **links to related artists and
 neighbouring scenes**.
 
-It is neither a player nor an exhaustive catalogue: it is a selection to browse, with a “Listen” search link for every
+It is neither a player nor an exhaustive catalogue: it is a selection to browse (fewer than 40 artists per subgenre), with a “Listen” search link for every
 album (Tidal, Spotify, YouTube Music, Apple Music, Amazon Music or Deezer, chosen once and remembered, changeable in the settings).
-About 6,300 artists, 495 subgenres in 21 families, 184 countries; the interface is in English (by default), Spanish and
+About 6,000 artists, 505 subgenres in 21 families, 184 countries; the interface is in English (by default), Spanish and
 French.
 
 ## Using the site
@@ -22,6 +22,7 @@ preview when the link is shared.
 
 - **Filters**: country, composition (♀ female, ♀♂ mixed, ♂ male, ⚲ non-binary), ranked album ★, album decade, styles.
   Several values of one filter combine with OR, different filters with AND; they stay in the address.
+  Results are grouped by family, then by subgenre, the most represented first, in bands that fold and unfold.
 - **Navigation**: style tree on the left (names open the pages, checkboxes filter; a drawer on mobile), families on
   the home page, links on every page, aggregate album ranking (`/ranking/`) in the header.
 - **Search** (`/` key): artists, subgenres, families. **Random artist**: an artist from the whole database.
@@ -59,7 +60,7 @@ versioned.
 src/                 pages, style (design tokens), code; src/static/: files copied as is
 data/                seeds (editorial selection), i18n, caches, check reports
 scripts/             make (entry point), build, check, enrich, charts, logo, icons, og, worldmap, catalogue,
-                     api, captures, verify_live, server
+                     api, captures, verify_live, server, chrome
 tests/               unit tests; tests/navigateur/: interface tests (Playwright)
 docs/                data, design system, screenshots; in English (X.md) and French (X.fr.md)
 ```

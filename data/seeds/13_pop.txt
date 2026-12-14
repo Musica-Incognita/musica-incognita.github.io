@@ -121,7 +121,7 @@ Peter Cetera | US | m | Solitude/Solitaire (1986); One More Story (1988)
 ## Pop 80s | 80s-pop | 1980-1990 | Les superstars de l'ère MTV.
 @Prince
 @Janet Jackson : Control
-Michael Jackson | US | | Thriller (1982); Off the Wall (1979); Bad (1987)
+Michael Jackson | US | | Thriller (1982); Off the Wall (1979); Bad (1987); Dangerous (1991)
 Madonna | US | f | Like a Prayer (1989); True Blue (1986); Ray of Light (1998)
 Whitney Houston | US | f | Whitney Houston (1985); Whitney (1987); The Bodyguard (1992, BO)
 Cyndi Lauper | US | f | She's So Unusual (1983); True Colors (1986)
@@ -130,8 +130,7 @@ Wham! | GB | m | Make It Big (1984)
 Freddie Mercury | GB | m | Mr. Bad Guy (1985); Barcelona (1988)
 a-ha | NO | m | Hunting High and Low (1985)
 Tina Turner | US | f | Private Dancer (1984)
-Annie Lennox | GB | f | Diva (1992)
-Kylie Minogue | AU | f | Fever (2001); Kylie (1988); Light Years (2000)
+@Kylie Minogue : Kylie
 Belinda Carlisle | US | f | Heaven on Earth (1987)
 Phil Collins | GB | | No Jacket Required (1985); Face Value (1981)
 Deulgukhwa | KR | m | * groupe
@@ -232,6 +231,21 @@ White Sun | US | fx | White Sun II (2016); Mystic Mirror (2022)
 Carla Patullo | US | f | So She Howls (2023)
 Iasos | US | | * solo
 
+## Pop 90s | 90s-pop | 1990-1999 | Grandes voix, reines de la pop, girl groups et boys bands : la pop de la décennie du CD.
+@Madonna : Ray of Light
+@Michael Jackson : Dangerous
+@Mariah Carey : Daydream
+@Céline Dion : Falling into You
+@Whitney Houston : The Bodyguard
+@Britney Spears : ...Baby One More Time
+@Spice Girls
+Backstreet Boys | US | m | Backstreet's Back (1997); Millennium (1999)
+@Janet Jackson : The Velvet Rope
+@Cher : Believe
+Annie Lennox | GB | f | Diva (1992)
+@The Corrs
+@Hanson
+
 ## Eurodance | eurodance | 1990-1999 | Kicks 4/4, refrains chantés par des voix féminines, couplets rappés : les tubes européens des années 90.
 2 Unlimited | NL | fx | Get Ready! (1992); No Limits! (1993)
 Haddaway | DE | | The Album (1993)
@@ -255,52 +269,33 @@ Akcent | RO | m | French Kiss with Kylie (2006)
 Aqua | DK | fx | Aquarium (1997)
 Technotronic | BE | fx | Pump Up the Jam (1989)
 
-## Singer-songwriters pop & rock (80s-2020s) | pop-rock-singer-songwriters | 1980-2025 | Grandes plumes et voix solistes au-delà des scènes indé.
-Joni Mitchell | CA |
-Kate Bush | GB |
-Tracy Chapman | US | f | Tracy Chapman (1988); Crossroads (1989); New Beginning (1995)
-Sheryl Crow | US | f | Tuesday Night Music Club (1993); Sheryl Crow (1996)
+## Singer-songwriters 80s | 80s-singer-songwriters | 1980-1989 | De Kate Bush à Tracy Chapman : fortes personnalités, chansons d'auteur et premiers disques solo.
+@Kate Bush : Hounds of Love
 Tom Waits | US | | Rain Dogs (1985); Swordfishtrombones (1983); Mule Variations (1999)
-John Prine | US | | John Prine (1971); The Tree of Forgiveness (2018)
+Tracy Chapman | US | f | Tracy Chapman (1988); Crossroads (1989); New Beginning (1995)
 Suzanne Vega | US | f | Solitude Standing (1987); Suzanne Vega (1985)
-Lana Del Rey | US | f | Norman Fucking Rockwell! (2019); Born to Die (2012); Ultraviolence (2014)
-Beck | US | | Odelay (1996); Sea Change (2002); Mellow Gold (1994)
-Neneh Cherry | SE | f | Raw Like Sushi (1989); Blank Project (2014)
-Father John Misty | US | | I Love You, Honeybear (2015); Pure Comedy (2017)
-Bill Callahan | US | | Apocalypse (2011); Dream River (2013)
-Tracy Thorn | GB | f | A Distant Shore (1982); Record (2018)
-Everything but the Girl | GB | fx | Amplified Heart (1994); Walking Wounded (1996); Fuse (2023)
-Magnetic Fields | US | fx | 69 Love Songs (1999); Holiday (1994)
-Eddie Vedder | US | m | Ukulele Songs (2011); Earthling (2022)
-Rufus Wainwright | CA | | Want One (2003); Rufus Wainwright (1998)
-Kathleen Edwards | CA | f | Failer (2003)
-Joan Armatrading | GB | f | Joan Armatrading (1976); Me Myself I (1980)
-Joan As Police Woman | US | f | Real Life (2006)
-Lucy Dacus | US | f | Historian (2018); Forever Is a Feeling (2025)
-John Mayer | US | | * solo
-Marianne Faithfull | GB | f | * solo
-Jack White | US | | Blunderbuss (2012); Lazaretto (2014); No Name (2024)
 Sting | GB | m | The Dream of the Blue Turtles (1985); ...Nothing Like the Sun (1987); Ten Summoner's Tales (1993)
+Neneh Cherry | SE | f | Raw Like Sushi (1989); Blank Project (2014)
 Steve Winwood | GB | | Arc of a Diver (1980); Back in the High Life (1986); Roll with It (1988)
-Katie Melua | GE | f | Call Off the Search (2003); Piece by Piece (2005)
-Sarah McLachlan | CA | f | Fumbling Towards Ecstasy (1993); Surfacing (1997)
-Jewel | US | f | Pieces of You (1995)
-Paula Cole | US | f | This Fire (1996)
-Shawn Colvin | US | f | A Few Small Repairs (1996); Steady On (1989)
-Natalie Merchant | US | f | Tigerlily (1995)
-KT Tunstall | GB | f | Eye to the Telescope (2004)
-Vanessa Carlton | US | f | Be Not Nobody (2002); Harmonium (2004)
-Michelle Branch | US | f | The Spirit Room (2001)
-Dido | GB | f | No Angel (1999); Life for Rent (2003)
-Alannah Myles | CA | f | Alannah Myles (1989)
-Eva Cassidy | US | f | Songbird (1998); Live at Blues Alley (1996)
-Rob Thomas | US | m | ...Something to Be (2005); Cradlesong (2009)
-Ray Davies | GB | m | Other People's Lives (2006); Working Man's Café (2007)
-David Knopfler | GB | m | Release (1983); Ship of Dreams (2004)
-Mary Lambert | US | f | Heart on My Sleeve (2014)
+Tracy Thorn | GB | f | A Distant Shore (1982); Record (2018)
 Indigo Girls | US | f | Indigo Girls (1989); Rites of Passage (1992)
 Traveling Wilburys | US | m | Traveling Wilburys Vol. 1 (1988); Traveling Wilburys Vol. 3 (1990) [groupe] > The Beatles, Tom Petty and the Heartbreakers
-SuperHeavy | GB | fx | SuperHeavy (2011) [groupe] > The Rolling Stones, Eurythmics
+Alannah Myles | CA | f | Alannah Myles (1989)
+
+## Singer-songwriters 90s | 90s-singer-songwriters | 1990-1999 | Jeff Buckley, Beck, Sheryl Crow : guitares, confidences et plumes singulières des années 90.
+Jeff Buckley | US | | Grace (1994); Sketches for My Sweetheart the Drunk (1998)
+Elliott Smith | US | | Either/Or (1997); XO (1998); Elliott Smith (1995)
+Beck | US | | Odelay (1996); Sea Change (2002); Mellow Gold (1994)
+Sheryl Crow | US | f | Tuesday Night Music Club (1993); Sheryl Crow (1996)
+Magnetic Fields | US | fx | 69 Love Songs (1999); Holiday (1994)
+Sarah McLachlan | CA | f | Fumbling Towards Ecstasy (1993); Surfacing (1997)
+Everything but the Girl | GB | fx | Amplified Heart (1994); Walking Wounded (1996); Fuse (2023)
+Jewel | US | f | Pieces of You (1995)
+Natalie Merchant | US | f | Tigerlily (1995)
+Dido | GB | f | No Angel (1999); Life for Rent (2003)
+Shawn Colvin | US | f | A Few Small Repairs (1996); Steady On (1989)
+Paula Cole | US | f | This Fire (1996)
+Eva Cassidy | US | f | Songbird (1998); Live at Blues Alley (1996)
 
 ## Twee pop & C86 | twee-pop-c86 | 1986-1995 | Guitares claires, voix fragiles et naïveté assumée : l'indie pop des fanzines et des labels Sarah et K.
 @Heavenly
@@ -319,6 +314,23 @@ Sean Lennon | US | m | Into the Sun (1998); Friendly Fire (2006)
 @Tindersticks
 The Divine Comedy | GB | m | Casanova (1996)
 Final Fantasy | CA | m | He Poos Clouds (2006)
+
+## Singer-songwriters 2000-2025 | 2000s-2020s-singer-songwriters | 2000-2025 | De Rufus Wainwright à Lana Del Rey : les grandes plumes solo du XXIe siècle.
+Lana Del Rey | US | f | Norman Fucking Rockwell! (2019); Born to Die (2012); Ultraviolence (2014)
+Father John Misty | US | | I Love You, Honeybear (2015); Pure Comedy (2017)
+Bill Callahan | US | | Apocalypse (2011); Dream River (2013)
+Rufus Wainwright | CA | | Want One (2003); Rufus Wainwright (1998)
+John Mayer | US | | * solo
+Jack White | US | | Blunderbuss (2012); Lazaretto (2014); No Name (2024)
+Lucy Dacus | US | f | Historian (2018); Forever Is a Feeling (2025)
+Joan As Police Woman | US | f | Real Life (2006)
+KT Tunstall | GB | f | Eye to the Telescope (2004)
+Katie Melua | GE | f | Call Off the Search (2003); Piece by Piece (2005)
+Kathleen Edwards | CA | f | Failer (2003)
+Eddie Vedder | US | m | Ukulele Songs (2011); Earthling (2022)
+Ray Davies | GB | m | Other People's Lives (2006); Working Man's Café (2007)
+Vanessa Carlton | US | f | Be Not Nobody (2002); Harmonium (2004)
+Michelle Branch | US | f | The Spirit Room (2001)
 
 ## Pop expérimentale & indie pop 2000s | experimental-indie-pop | 2002-2015 | Animal Collective, Dirty Projectors, Deerhunter : pop indé aventureuse.
 @Animal Collective
@@ -364,7 +376,7 @@ Thom Yorke | GB | m | The Eraser (2006); ANIMA (2019); Tomorrow's Modern Boxes (
 Nicola Roberts | GB | f | Cinderella's Eyes (2011)
 Lali Puna | DE | fx | Scary World Theory (2001)
 Passion Pit | US | m | Manners (2009)
-@Oh Land
+Oh Land | DK | f | Oh Land (2011)
 @ONUKA
 Charlotte Adigery & Bolis Pupul | BE | fx | Topical Dancer (2022)
 Shura | GB | f | Nothing's Real (2016)
@@ -391,75 +403,71 @@ beabadoobee | GB | f | Fake It Flowers (2020)
 Boy Pablo | NO | m | Wachito Rico (2020)
 girl in red | NO | f | If I Could Make It Go Quiet (2021)
 
-## Pop 2000-2025 | pop-2000-2025 | 2000-2025 | La pop mainstream contemporaine et ses grandes autrices.
-@Charli XCX
-@Beyoncé : Renaissance
-@Taylor Swift : 1989
-Rihanna | BB | f | Anti (2016); Good Girl Gone Bad (2007); Loud (2010)
-Lady Gaga | US | f | The Fame Monster (2009, EP); Born This Way (2011); Chromatica (2020)
-Lorde | NZ | f | Melodrama (2017); Pure Heroine (2013); Virgin (2025)
-Billie Eilish | US | f | When We All Fall Asleep, Where Do We Go? (2019); Happier Than Ever (2021); Hit Me Hard and Soft (2024)
-Carly Rae Jepsen | CA | f | Emotion (2015); Dedicated (2019)
-Dua Lipa | GB | f | Future Nostalgia (2020); Dua Lipa (2017)
-Ariana Grande | US | f | Thank U, Next (2019); Sweetener (2018); Eternal Sunshine (2024)
+## Pop 2000s | 2000s-pop | 2000-2009 | De Britney Spears à Lady Gaga : pop de club, R&B et producteurs vedettes.
 Britney Spears | US | f | Blackout (2007); ...Baby One More Time (1999); In the Zone (2003)
-Adele | GB | f | 21 (2011); 25 (2015); 30 (2021)
-Olivia Rodrigo | US | f | Sour (2021); Guts (2023)
-Chappell Roan | US | f | The Rise and Fall of a Midwest Princess (2023)
-Sabrina Carpenter | US | f | Short n' Sweet (2024); Emails I Can't Send (2022)
-Harry Styles | GB | | Fine Line (2019); Harry's House (2022)
+Lady Gaga | US | f | The Fame Monster (2009, EP); Born This Way (2011); Chromatica (2020)
 Justin Timberlake | US | | FutureSex/LoveSounds (2006); Justified (2002)
+@Rihanna : Good Girl Gone Bad
+Kylie Minogue | AU | f | Fever (2001); Kylie (1988); Light Years (2000)
 Christina Aguilera | US | f | Stripped (2002); Back to Basics (2006)
-Katy Perry | US | f | Teenage Dream (2010)
-Sia | AU | f | 1000 Forms of Fear (2014)
-Troye Sivan | AU | | Bloom (2018); Something to Give Each Other (2023)
-Clairo | US | f | Charm (2024); Immunity (2019); Sling (2021)
+P!nk | US | f | * solo
+Gwen Stefani | US | f | Love. Angel. Music. Baby. (2004)
+Kelly Clarkson | US | f | Breakaway (2004); Stronger (2011)
 *NSYNC | US | m | * groupe
-Victoria Beckham | GB | f | Victoria Beckham (2001)
-Liam Payne | GB | m | LP1 (2019)
-Louis Tomlinson | GB | m | Walls (2020); Faith in the Future (2022)
+Jennifer Lopez | US | f | J.Lo (2001); On the 6 (1999)
+Girls Aloud | GB | f | Tangled Up (2007); Chemistry (2005)
+t.A.T.u. | RU | f | 200 Po Vstrechnoy (2001); 200 km/h in the Wrong Lane (2002); Dangerous and Moving (2005)
+Gnarls Barkley | US | m | * groupe
 Annie | NO | f | * solo
 Ashlee Simpson | US | f | * solo
-Gnarls Barkley | US | m | * groupe
-Halsey | US | f | * solo
-Marina | GB | f | * solo
-Miley Cyrus | US | f | * solo
-One Direction | GB | m | * groupe
-P!nk | US | f | * solo
-Sky Ferreira | US | f | * solo
-The 1975 | GB | m | * groupe
-Lil Nas X | US | | * solo
-Sam Smith | GB | nb | In the Lonely Hour (2014); The Thrill of It All (2017); Gloria (2023)
-Kim Petras | DE | f | Clarity (2019); Feed the Beast (2023)
-Backstreet Boys | US | m | Backstreet's Back (1997); Millennium (1999)
-King Princess | US | f | Cheap Queen (2019); Hold On Baby (2022); Girl Violence (2025)
-t.A.T.u. | RU | f | 200 Po Vstrechnoy (2001); 200 km/h in the Wrong Lane (2002); Dangerous and Moving (2005)
-Bruno Mars | US | | Doo-Wops & Hooligans (2010); Unorthodox Jukebox (2012); 24K Magic (2016)
-Justin Bieber | CA | | Purpose (2015); Justice (2021); Swag (2025)
-Lizzo | US | f | Cuz I Love You (2019); Special (2022)
-Kelly Clarkson | US | f | Breakaway (2004); Stronger (2011)
-Cheryl | GB | f | 3 Words (2009); Messy Little Raindrops (2010); A Million Lights (2012)
-Niall Horan | IE | m | Flicker (2017); Heartbreak Weather (2020); The Show (2023)
-Geri Halliwell | GB | f | Schizophonic (1999); Scream If You Wanna Go Faster (2001)
-Emma Bunton | GB | f | Free Me (2004); A Girl Like Me (2001); Life in Mono (2006)
-Melanie C | GB | f | Northern Star (1999); Reason (2003); Beautiful Intentions (2005)
-Nick Carter | US | m | Now or Never (2002); I'm Taking Off (2011)
 Anna Vissi | CY | f | Kravgi (2000)
-Ira Losco | MT | f | No Sinner No Saint (2018)
 Prāta Vētra | LV | m | Among the Suns (2000); Online (2001)
 Bathiya & Santhush | LK | m | Ethnic Lady (2000)
+
+## Pop 2010s | 2010s-pop | 2010-2019 | Rihanna, Adele, Taylor Swift, Lorde : la pop à l'ère du streaming et ses grandes autrices.
+Rihanna | BB | f | Anti (2016); Good Girl Gone Bad (2007); Loud (2010)
+@Beyoncé : Lemonade
+Adele | GB | f | 21 (2011); 25 (2015); 30 (2021)
+@Taylor Swift : 1989
+@Lady Gaga : Born This Way
+Lorde | NZ | f | Melodrama (2017); Pure Heroine (2013); Virgin (2025)
+Billie Eilish | US | f | When We All Fall Asleep, Where Do We Go? (2019); Happier Than Ever (2021); Hit Me Hard and Soft (2024)
+Ariana Grande | US | f | Thank U, Next (2019); Sweetener (2018); Eternal Sunshine (2024)
+Katy Perry | US | f | Teenage Dream (2010)
+Bruno Mars | US | | Doo-Wops & Hooligans (2010); Unorthodox Jukebox (2012); 24K Magic (2016)
+Justin Bieber | CA | | Purpose (2015); Justice (2021); Swag (2025)
+Carly Rae Jepsen | CA | f | Emotion (2015); Dedicated (2019)
+Sia | AU | f | 1000 Forms of Fear (2014)
+Sam Smith | GB | nb | In the Lonely Hour (2014); The Thrill of It All (2017); Gloria (2023)
+One Direction | GB | m | * groupe
+The 1975 | GB | m | * groupe
+Miley Cyrus | US | f | * solo
+Troye Sivan | AU | | Bloom (2018); Something to Give Each Other (2023)
 Kesha | US | f | Animal (2010); Rainbow (2017)
-Gwen Stefani | US | f | Love. Angel. Music. Baby. (2004)
-Girls Aloud | GB | f | Tangled Up (2007); Chemistry (2005)
-Hayley Kiyoko | US | f | Expectations (2018)
-Rina Sawayama | GB | f | Sawayama (2020)
-Jennifer Lopez | US | f | J.Lo (2001); On the 6 (1999)
-LSD | US | fx | Labrinth, Sia & Diplo Present... LSD (2019) [groupe] > Major Lazer
+Sky Ferreira | US | f | * solo
+Marina | GB | f | * solo
+Lizzo | US | f | Cuz I Love You (2019); Special (2022)
 Clean Bandit | GB | | * groupe
-AJ McLean | US | m | Have It All (2010)
-Andrea Corr | IE | f | Ten Feet High (2007); Lifelines (2011)
-Patrick Stump | US | m | Soul Punk (2011)
-Nadine Coyle | IE | f | Insatiable (2010)
+Kim Petras | DE | f | Clarity (2019); Feed the Beast (2023)
+King Princess | US | f | Cheap Queen (2019); Hold On Baby (2022); Girl Violence (2025)
+Hayley Kiyoko | US | f | Expectations (2018)
+LSD | US | fx | Labrinth, Sia & Diplo Present... LSD (2019) [groupe] > Major Lazer
+Ira Losco | MT | f | No Sinner No Saint (2018)
+
+## Pop 2020s | 2020s-pop | 2020-2025 | Dua Lipa, Olivia Rodrigo, Charli XCX : retour du disco, confessions et pop de club.
+@Taylor Swift : Folklore
+@Charli XCX
+@Beyoncé : Renaissance
+@Billie Eilish : Happier Than Ever
+Dua Lipa | GB | f | Future Nostalgia (2020); Dua Lipa (2017)
+Olivia Rodrigo | US | f | Sour (2021); Guts (2023)
+Sabrina Carpenter | US | f | Short n' Sweet (2024); Emails I Can't Send (2022)
+Chappell Roan | US | f | The Rise and Fall of a Midwest Princess (2023)
+Harry Styles | GB | | Harry's House (2022); Fine Line (2019)
+Clairo | US | f | Charm (2024); Immunity (2019); Sling (2021)
+Halsey | US | f | * solo
+Lil Nas X | US | | * solo
+Rina Sawayama | GB | f | Sawayama (2020)
 
 ## Hyperpop & PC Music | hyperpop-pc-music | 2014-2025 | Pop numérique exagérée, voix pitchées, maximalisme queer.
 SOPHIE | GB | f | Oil of Every Pearl's Un-Insides (2018); Product (2015, compil); Sophie (2024)
@@ -802,111 +810,26 @@ Koes Plus | ID | m | Dheg Dheg Plas (1969); Koes Plus Volume 2 (1970)
 Dara Puspita | ID | f | Jang pertama (1965)
 The Rollies | ID | m | The Rollies (1972)
 Trio Bimbo | ID | m | Trio Bimbo 1971 (1971)
-Titiek Puspa | ID | f | Doa ibu (1964)
 Guruh Gipsy | ID | m | Guruh Gipsy (1976)
 Chrisye | ID | m | Badai pasti berlalu (1977); Sabda alam (1978)
 Yockie Soerjoprajogo | ID | m | Musik saya adalah saya (1979)
 Harry Roesli | ID | m | Philosophy Gang (1973); Ken Arok (1977)
 God Bless | ID | m | God Bless (1976); Semut hitam (1988)
-Giant Step | ID | m | Giant on the Move! (1977)
-Shark Move | ID | | Ghede Chokra's (1973)
-Keenan Nasution | ID | m | Di batas angan angan (1978)
-Duo Kribo | ID | m | Duo Kribo (1978)
-Leo Kristi | ID | m | Nyanyian fajar (1976)
-Ebiet G. Ade | ID | m | Camellia I (1979)
-Gombloh | ID | m | Kebyar kebyar (1979)
 Rien Djamain | ID | f | Api asmara (1975)
 Fariz RM | ID | m | Sakura (1980)
-Transs | ID | m | Hotel San Vicente (1981)
-Vina Panduwinata | ID | f | Citra ceria (1984)
 Iwan Fals | ID | m | Sarjana muda (1981); Mata dewa (1989)
-Nicky Astria | ID | f | Tangan tangan setan (1985)
-Krakatau | ID | fx | Krakatau (1987)
 Indra Lesmana | ID | m | Reborn (2000)
 Swami (ID) | ID | m | Swami (1989)
-Kantata Takwa | ID | m | Kantata Takwa (1990)
-Kla Project | ID | m | Kedua (1990)
 Slank | ID | m | Suit-suit... he-he (1990); Kampungan (1991)
 Roxx | ID | m | Roxx (1992)
 Pas Band | ID | m | 4 Through the Sap (1994)
 Dewa 19 | ID | m | Terbaik terbaik (1995); Bintang Lima (2000)
-Gigi (ID) | ID | m | Dunia (1995)
-Netral | ID | m | Netral (1995)
 Pure Saturday | ID | m | Pure Saturday (1996)
 Naif | ID | m | Naif (1998); Titik cerah (2003)
-Sheila On 7 | ID | m | Sheila On 7 (1999)
 Padi | ID | m | Sesuatu yang tertunda (2001); Save My Soul (2003)
-Koil | ID | m | Megaloblast (2001)
-Mocca | ID | fx | My Diary (2003)
-Sore (ID) | ID | m | Centralismo (2005)
-White Shoes & The Couples Company | ID | fx | White Shoes & The Couples Company (2005)
-The Upstairs | ID | m | Matraman (2004)
-Superman Is Dead | ID | m | Kuta Rock City (2003)
-Seringai | ID | m | High Octane Rock (2004)
-Burgerkill | ID | m | Beyond Coma and Despair (2006)
-Homicide | ID | m | Tha Nekrophone Dayz (2006)
-Shaggydog | ID | m | Kembali berdansa (2006)
-Iwa K | ID | m | Ku ingin kembali (1993)
 Efek Rumah Kaca | ID | m | Efek Rumah Kaca (2007); Sinestesia (2015)
 The Trees & the Wild | ID | fx | Zaman, zaman (2016)
 Anggun | ID | f | Mimpi (1989)
-Oslan Husein | ID | | * solo
-Chaseiro | ID | | * groupe
-Franky & Jane | ID | | * groupe
-Candra Darusman | ID | | * solo
-Bing Slamet | ID | | * solo
-Eka Sapta | ID | | * groupe
-Abbhama | ID | | * groupe
-Andi Meriem Matalatta | ID | f | * solo
-Utha Likumahuwa | ID | | * solo
-Broery Pesolima | ID | | * solo
-January Christy | ID | f | * solo
-Dian Pramana Poetra | ID | m | * solo
-Lemon Tree's Anno '69 | ID | | * groupe
-Discus | ID | | * groupe
-Humania | ID | | * groupe
-Noor Bersaudara | ID | | * groupe
-EdanE | ID | | * groupe
-Kidnap Katrina | ID | | * groupe
-Barong's Band | ID | | * groupe
-Harvey Malaiholo | ID | | * solo
-Sherina | ID | f | * solo
-Rara Ragadi | ID | | * groupe
-Wow! | ID | | * groupe
-Symphony | ID | | * groupe
-Puppen | ID | | * groupe
-Pahama | ID | | * groupe
-Kubik | ID | | * groupe
-The Brandals | ID | | * groupe
-The Adams | ID | | * groupe
-Maliq & D'Essentials | ID | | * groupe
-Peterpan | ID | m | * groupe
-Titi Dwijayati | ID | f | * solo
-Kahitna | ID | | * groupe
-Reza Artamevia | ID | f | * solo
-Ari Lasso | ID | | * solo
-Getah | ID | | * groupe
-Makara | ID | | * groupe
-Rotor | ID | | * groupe
-Guest Band | ID | | * groupe
-Ernie Djohan | ID | f | * solo
-Waiting Room | ID | | * groupe
-Remi Sylado | ID | m | * solo
-Potret | ID | | * groupe
-Power Metal | ID | | * groupe
-Flowers | ID | | * groupe
-Plastik | ID | | * groupe
-Cherry Bombshell | ID | | * groupe
-Elfa's Singers | ID | | * groupe
-Andre Hehanusa | ID | | * solo
-Cokelat | ID | | * groupe
-Endi & Adi | ID | | * groupe
-Imanez | ID | | * solo
-Melly Goeslaw | ID | f | * solo
-Oppie | ID | f | * solo
-The Groove | ID | | * groupe
-Tipe-X | ID | | * groupe
-Goodnight Electric | ID | | * groupe
 
 ## Pop & rock thaïlandais | thai-pop-rock | 1978-2025 | La chanson engagée (phleng phuea chiwit) de Caravan et Carabao, la pop de Bird Thongchai et le rock et l'indie de Bangkok.
 Caravan (TH) | TH | m | Khon kap kwai (1975); Thailand: Songs for Life (1978) [groupe]

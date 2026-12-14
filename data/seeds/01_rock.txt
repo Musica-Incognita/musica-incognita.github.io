@@ -110,61 +110,51 @@ The Charlie Daniels Band | US | m | Fire on the Mountain (1974)
 Outlaws | US | m | Outlaws (1975)
 Molly Hatchet | US | m | Flirtin' with Disaster (1979)
 
-## Hard rock | hard-rock | 1968-1990 | Riffs massifs, volume, virtuosité : le pont entre blues rock et heavy metal.
+## Hard rock 70s | 70s-hard-rock | 1968-1979 | Riffs massifs, volume, virtuosité : le pont entre blues rock et heavy metal.
 Led Zeppelin | GB | m | Led Zeppelin IV (1971); Physical Graffiti (1975); Led Zeppelin II (1969)
 Deep Purple | GB | m | Machine Head (1972); In Rock (1970); Made in Japan (1972, live)
-AC/DC | AU | m | Back in Black (1980); Highway to Hell (1979); Let There Be Rock (1977)
 Aerosmith | US | m | Toys in the Attic (1975); Rocks (1976); Pump (1989)
-Van Halen | US | m | Van Halen (1978); 1984 (1984)
-Guns N' Roses | US | m | Appetite for Destruction (1987); Use Your Illusion I (1991); Use Your Illusion II (1991)
 Queen | GB | m | A Night at the Opera (1975); Sheer Heart Attack (1974); News of the World (1977)
+Van Halen | US | m | Van Halen (1978); 1984 (1984)
 Thin Lizzy | IE | m | Jailbreak (1976); Live and Dangerous (1978, live); Black Rose: A Rock Legend (1979)
-Heart | US | fx | Dreamboat Annie (1975); Little Queen (1977); Heart (1985)
-Joan Jett & the Blackhearts | US | fx | I Love Rock 'n' Roll (1981); Bad Reputation (1980)
-The Runaways | US | f | The Runaways (1976); Queens of Noise (1977)
-Andrew W.K. | US | | * solo
 Kiss | US | m | * groupe
-Airbourne | AU | m | * groupe
-Halestorm | US | fx | * groupe
-Living Colour | US | m | * groupe
-Scorpions | DE | m | * groupe
-The Darkness | GB | m | * groupe
-@Joe Satriani : The Extremist
-Brian May | GB | m | Back to the Light (1992); Another World (1998)
 Alice Cooper | US | m | Billion Dollar Babies (1973); Welcome to My Nightmare (1975); Killer (1971); School's Out (1972)
-Jimmy Page | GB | m | Outrider (1988)
-Slash | US | m | Slash (2010); Orgy of the Damned (2024)
-David Coverdale | GB | m | White Snake (1977); Northwinds (1978); Into the Light (2000)
-Ian Gillan | GB | m | Naked Thunder (1990); Gillan's Inn (2006)
-Gene Simmons | US | m | Gene Simmons (1978); Asshole (2004)
-@Steve Vai : Sex & Religion
-Duff McKagan | US | m | Believe in Me (1993); Tenderness (2019)
-Paul Stanley | US | m | Paul Stanley (1978); Live to Win (2006)
-John Entwistle | GB | m | Smash Your Head Against the Wall (1971); Whistle Rymes (1972)
-Ace Frehley | US | m | Ace Frehley (1978); Trouble Walkin' (1989); Anomaly (2009)
-Phil Lynott | IE | m | Solo in Soho (1980); The Philip Lynott Album (1982)
-Glenn Hughes | GB | m | Play Me Out (1977); Soul Mover (2005); Resonate (2016)
-Phil Rudd | AU | m | Head Job (2014)
-Tommy Bolin | US | m | Teaser (1975); Private Eyes (1976)
+Heart | US | fx | Dreamboat Annie (1975); Little Queen (1977); Heart (1985)
+The Runaways | US | f | The Runaways (1976); Queens of Noise (1977)
+Uriah Heep | GB | m | Demons and Wizards (1972); Look at Yourself (1971); The Magician's Birthday (1972) [groupe]
+Bad Company | GB | m | Bad Company (1974); Straight Shooter (1975) [groupe] > Free, Mott the Hoople, King Crimson
 @Golden Earring
-Steve Jones | GB | m | Mercy (1987); Fire and Gasoline (1989)
-Peter Criss | US | m | Peter Criss (1978); Out of Control (1980)
-Sammy Hagar | US | m | Standing Hampton (1981); Nine on a Ten Scale (1976)
-Quorthon | SE | m | Album (1994); Purity of Essence (1997)
-Vandenberg | NL | m | Vandenberg (1982)
-D-A-D | DK | m | No Fuel Left for the Pilgrims (1989)
-Dizzy Mizz Lizzy | DK | m | Dizzy Mizz Lizzy (1994)
-Pretty Maids | DK | m | Future World (1987)
-Divinyls | AU | fx | Desperate (1983); Divinyls (1991)
 Beck, Bogert & Appice | GB | m | Beck, Bogert & Appice (1973) [groupe] > The Yardbirds
 West, Bruce & Laing | US | m | Why Dontcha (1972) [groupe] > Cream
-Bad Company | GB | m | Bad Company (1974); Straight Shooter (1975) [groupe] > Free, Mott the Hoople, King Crimson
-The Firm | GB | m | The Firm (1985) [groupe] > Led Zeppelin, Bad Company, Free
-Neurotic Outsiders | US | m | Neurotic Outsiders (1996) [groupe] > Guns N' Roses, Duran Duran, Sex Pistols
+Ace Frehley | US | m | Ace Frehley (1978); Trouble Walkin' (1989); Anomaly (2009)
+
+## Hard rock 80s-90s | 80s-90s-hard-rock | 1980-1999 | D'AC/DC à Guns N' Roses : refrains de stade, guitares affûtées et grosse production.
+AC/DC | AU | m | Back in Black (1980); Highway to Hell (1979); Let There Be Rock (1977)
+Guns N' Roses | US | m | Appetite for Destruction (1987); Use Your Illusion I (1991); Use Your Illusion II (1991)
+Scorpions | DE | m | * groupe
+Whitesnake | GB | | Whitesnake (1987); Slide It In (1984); Ready an' Willing (1980) [groupe] > Deep Purple
+Joan Jett & the Blackhearts | US | fx | I Love Rock 'n' Roll (1981); Bad Reputation (1980)
+Living Colour | US | m | * groupe
+Page & Plant | GB | m | No Quarter: Jimmy Page and Robert Plant Unledded (1994, live); Walking into Clarksdale (1998) [groupe] > Led Zeppelin
+Phil Lynott | IE | m | Solo in Soho (1980); The Philip Lynott Album (1982)
+Brian May | GB | m | Back to the Light (1992); Another World (1998)
+Ian Gillan | GB | m | Naked Thunder (1990); Gillan's Inn (2006)
+Sammy Hagar | US | m | Standing Hampton (1981); Nine on a Ten Scale (1976)
+D-A-D | DK | m | No Fuel Left for the Pilgrims (1989)
+Pretty Maids | DK | m | Future World (1987)
+Vandenberg | NL | m | Vandenberg (1982)
+Dizzy Mizz Lizzy | DK | m | Dizzy Mizz Lizzy (1994)
+Divinyls | AU | fx | Desperate (1983); Divinyls (1991)
+
+## Hard rock 2000-2025 | 2000s-2020s-hard-rock | 2000-2025 | Le retour du gros riff : nouveaux groupes fidèles aux années 70 et supergroupes de vétérans.
+The Darkness | GB | m | * groupe
 Velvet Revolver | US | m | Contraband (2004) [groupe] > Guns N' Roses, Stone Temple Pilots
-Chickenfoot | US | m | Chickenfoot (2009) [groupe] > Van Halen, Red Hot Chili Peppers
+Airbourne | AU | m | * groupe
+Slash | US | m | Slash (2010); Orgy of the Damned (2024)
+Halestorm | US | fx | * groupe
+Andrew W.K. | US | | * solo
 Black Country Communion | US | m | Black Country Communion (2010); 2 (2011) [groupe] > Deep Purple, Led Zeppelin, Dream Theater
-The Winery Dogs | US | m | The Winery Dogs (2013) [groupe] > Dream Theater, Poison, Flying Colors
+Chickenfoot | US | m | Chickenfoot (2009) [groupe] > Van Halen, Red Hot Chili Peppers
 Hollywood Vampires | US | m | Hollywood Vampires (2015) [groupe] > Aerosmith
 
 ## Glam rock | glam-rock | 1971-1975 | Paillettes, androgynie, refrains taillés pour les stades et le Top of the Pops.
@@ -243,7 +233,7 @@ Colosseum | GB | fx | Valentyne Suite (1969)
 Nucleus | GB | m | Elastic Rock (1970)
 Brand X | GB | m | Unorthodox Behaviour (1976)
 
-## Rock progressif | progressive-rock | 1969-1977 | Morceaux-fleuves, influences classiques et jazz, virtuosité et concept-albums.
+## Rock progressif classique | classic-progressive-rock | 1967-1981 | Morceaux-fleuves, influences classiques et jazz, virtuosité et concept-albums.
 King Crimson | GB | m | In the Court of the Crimson King (1969); Red (1974); Larks' Tongues in Aspic (1973)
 Yes | GB | m | Close to the Edge (1972); Fragile (1971); The Yes Album (1971)
 Genesis | GB | m | Selling England by the Pound (1973); Foxtrot (1972); The Lamb Lies Down on Broadway (1974)
@@ -251,52 +241,28 @@ Jethro Tull | GB | m | Aqualung (1971); Thick as a Brick (1972)
 Emerson, Lake & Palmer | GB | m | Brain Salad Surgery (1973); Tarkus (1971) > King Crimson
 Rush | CA | m | Moving Pictures (1981); 2112 (1976); Hemispheres (1978)
 Camel | GB | m | Mirage (1974); Moonmadness (1976)
-Renaissance | GB | fx | Ashes Are Burning (1973); Turn of the Cards (1974); Scheherazade and Other Stories (1975)
+Gentle Giant | GB | m | Octopus (1972); The Power and the Glory (1974); Acquiring the Taste (1971) [groupe]
 Van der Graaf Generator | GB | m | Pawn Hearts (1971); H to He, Who Am the Only One (1970)
-@Univers Zero
-Omega | HU | m | 10000 lépés (1969)
-Focus (NL) | NL | m | Moving Waves (1971); Focus 3 (1972); Hamburger Concerto (1974)
-Earth and Fire | NL | fx | Song of the Marching Children (1971)
-Alquin | NL | m | The Mountain Queen (1973); Nobody Can Wait Forever (1975)
-Supersister | NL | m | Present from Nancy (1970)
-Ekseption | NL | m | Ekseption (1969)
-Änglagård | SE | fx | Hybris (1992)
-Riverside | PL | m | Second Life Syndrome (2005); Anno Domini High Definition (2009)
-Roger Waters | GB | m | Amused to Death (1992); The Pros and Cons of Hitch Hiking (1984); Radio K.A.O.S. (1987)
-David Gilmour | GB | m | On an Island (2006); David Gilmour (1978); About Face (1984); Luck and Strange (2024)
-Jon Lord | GB | m | Sarabande (1976); Gemini Suite (1971); Pictured Within (1998)
-Richard Wright | GB | m | Broken China (1996); Wet Dream (1978)
-Nick Mason | GB | m | Nick Mason's Fictitious Sports (1981); Profiles (1985)
-Robert Fripp | GB | m | Exposure (1979); God Save the Queen/Under Heavy Manners (1980); Let the Power Fall (1981)
-Ian Anderson | GB | m | Thick as a Brick 2 (2012); Walk into Light (1983); The Secret Language of Birds (2000)
-Roger Glover | GB | m | The Butterfly Ball and the Grasshopper's Feast (1974); Elements (1978)
-Greg Lake | GB | m | Greg Lake (1981); Manoeuvres (1983)
-Rick Wakeman | GB | m | The Six Wives of Henry VIII (1973); Journey to the Centre of the Earth (1974, live); The Myths and Legends of King Arthur and the Knights of the Round Table (1975)
-Jordan Rudess | US | m | Feeding the Wheel (2001); Rhythm of Time (2004)
-Jon Anderson | GB | m | Olias of Sunhillow (1976); Song of Seven (1980)
-Steve Hackett | GB | m | Voyage of the Acolyte (1975); Spectral Mornings (1979); Please Don't Touch! (1978)
-Geddy Lee | CA | m | My Favourite Headache (2000)
-Steve Howe | GB | m | Beginnings (1975); The Steve Howe Album (1979); Turbulence (1991)
-Mike Rutherford | GB | m | Smallcreep's Day (1980); Acting Very Strange (1982)
-Tony Banks | GB | m | A Curious Feeling (1979); The Fugitive (1983)
-Peter Hammill | GB | m | The Silent Corner and the Empty Stage (1974); In Camera (1974); Nadir's Big Chance (1975)
-Alex Lifeson | CA | m | Victor (1996)
-Chris Squire | GB | m | Fish Out of Water (1975)
-Pete Sinfield | GB | m | Still (1973)
-Roger Hodgson | GB | m | In the Eye of the Storm (1984); Open the Door (2000)
-Anthony Phillips | GB | m | The Geese & the Ghost (1977); Wise After the Event (1978)
-Neal Morse | US | m | Testimony (2003); One (2004)
-Lunatic Soul | PL | m | Walking on a Flashlight Beam (2014)
-Collage | PL | m | Moonshine (1994)
-Nemrud | TR | | Ritual (2013)
-Abraxas | CZ | m | Box (1982)
-Karfagen | UA | | Spektra (2016)
+Renaissance | GB | fx | Ashes Are Burning (1973); Turn of the Cards (1974); Scheherazade and Other Stories (1975)
 The Nice | GB | m | The Thoughts of Emerlist Davjack (1967); Ars Longa Vita Brevis (1968) [groupe] > Emerson, Lake & Palmer
 UK | GB | m | U.K. (1978) [groupe] > King Crimson, Roxy Music, Yes, Soft Machine
-Emerson, Lake & Powell | GB | m | Emerson, Lake & Powell (1986) [groupe] > Emerson, Lake & Palmer, Rainbow, The Nice
-GTR | GB | m | GTR (1986) [groupe] > Genesis, Yes, Asia
-Anderson Bruford Wakeman Howe | GB | m | Anderson Bruford Wakeman Howe (1989) [groupe] > Yes, King Crimson
-Transatlantic | US | m | SMPT:e (2000); The Whirlwind (2009) [groupe] > Dream Theater
+Rick Wakeman | GB | m | The Six Wives of Henry VIII (1973); Journey to the Centre of the Earth (1974, live); The Myths and Legends of King Arthur and the Knights of the Round Table (1975)
+Steve Hackett | GB | m | Voyage of the Acolyte (1975); Spectral Mornings (1979); Please Don't Touch! (1978)
+Peter Hammill | GB | m | The Silent Corner and the Empty Stage (1974); In Camera (1974); Nadir's Big Chance (1975)
+Robert Fripp | GB | m | Exposure (1979); God Save the Queen/Under Heavy Manners (1980); Let the Power Fall (1981)
+Jon Anderson | GB | m | Olias of Sunhillow (1976); Song of Seven (1980)
+Greg Lake | GB | m | Greg Lake (1981); Manoeuvres (1983)
+Jon Lord | GB | m | Sarabande (1976); Gemini Suite (1971); Pictured Within (1998)
+
+## Rock progressif européen | european-progressive-rock | 1969-1982 | Le progressif du continent, surtout néerlandais : flûte, orgue et classiques revisités, de Focus à Omega.
+Focus (NL) | NL | m | Moving Waves (1971); Focus 3 (1972); Hamburger Concerto (1974)
+Earth and Fire | NL | fx | Song of the Marching Children (1971)
+Ekseption | NL | m | Ekseption (1969)
+Supersister | NL | m | Present from Nancy (1970)
+Alquin | NL | m | The Mountain Queen (1973); Nobody Can Wait Forever (1975)
+Omega | HU | m | 10000 lépés (1969)
+@Univers Zero
+Abraxas | CZ | m | Box (1982)
 
 ## Canterbury scene | canterbury-scene | 1968-1978 | Prog jazzy, humour britannique, mélodies sinueuses autour de Canterbury.
 Soft Machine | GB | m | Third (1970); Volume Two (1969)
@@ -326,6 +292,20 @@ Heldon | FR | m | Stand By (1979); Un rêve sans conséquence spéciale (1976)
 Univers Zéro | BE | | Heresie (1979); Ceux du dehors (1981)
 Art Zoyd | FR | fx | Symphonie pour le jour où brûleront les cités (1976); Musique pour l'Odyssée (1979)
 Zao | FR | m | Z = 7L (1973)
+
+## Rock progressif moderne | modern-progressive-rock | 1983-2025 | Du néo-progressif de Marillion à Porcupine Tree et Riverside : le genre après son âge d'or.
+Marillion | GB | m | Misplaced Childhood (1985); Clutching at Straws (1987); Brave (1994) [groupe]
+Porcupine Tree | GB | m | In Absentia (2002); Fear of a Blank Planet (2007); Deadwing (2005) [groupe]
+Riverside | PL | m | Second Life Syndrome (2005); Anno Domini High Definition (2009)
+Änglagård | SE | fx | Hybris (1992)
+Transatlantic | US | m | SMPT:e (2000); The Whirlwind (2009) [groupe] > Dream Theater
+Roger Waters | GB | m | Amused to Death (1992); The Pros and Cons of Hitch Hiking (1984); Radio K.A.O.S. (1987)
+David Gilmour | GB | m | On an Island (2006); David Gilmour (1978); About Face (1984); Luck and Strange (2024)
+Ian Anderson | GB | m | Thick as a Brick 2 (2012); Walk into Light (1983); The Secret Language of Birds (2000)
+Collage | PL | m | Moonshine (1994)
+Lunatic Soul | PL | m | Walking on a Flashlight Beam (2014)
+Karfagen | UA | | Spektra (2016)
+Nemrud | TR | | Ritual (2013)
 
 ## Krautrock | krautrock | 1969-1977 | Rock expérimental allemand : motorik, répétition, électronique et transe.
 Can | DE | m | Tago Mago (1971); Ege Bamyasi (1972); Future Days (1973)
@@ -561,8 +541,6 @@ Alanis Morissette | CA | f | Jagged Little Pill (1995); Supposed Former Infatuat
 Sinéad O'Connor | IE | f | I Do Not Want What I Haven't Got (1990); The Lion and the Cobra (1987)
 Ani DiFranco | US | f | Dilate (1996); Little Plastic Castle (1998)
 Aimee Mann | US | f | Bachelor No. 2 (2000); Magnolia (1999, BO); I'm with Stupid (1995)
-Jeff Buckley | US | | Grace (1994); Sketches for My Sweetheart the Drunk (1998)
-Elliott Smith | US | | Either/Or (1997); XO (1998); Elliott Smith (1995)
 
 ## Grunge | grunge | 1988-1996 | Le son de Seattle : distorsion boueuse, mélancolie, héritage punk et Sabbath.
 @Hole
@@ -742,47 +720,45 @@ Wolf Parade | CA | m | * groupe
 Cage the Elephant | US | m | Melophobia (2013); Tell Me I'm Pretty (2015); Social Cues (2019)
 Tegan and Sara | CA | f | The Con (2007); Heartthrob (2013)
 
-## Indie rock contemporain | contemporary-indie-rock | 2013-2025 | La génération des autrices-compositrices qui domine le rock indé actuel.
-Big Thief | US | fx | Capacity (2017); U.F.O.F. (2019); Dragon New Warm Mountain I Believe in You (2022)
+## Singer-songwriters indé 2010-2025 | 2010s-2020s-indie-singer-songwriters | 2010-2025 | De Mitski à Phoebe Bridgers et Kurt Vile : les plumes solo du rock indé, entre confidences et guitares.
 Mitski | US | f | Be the Cowboy (2018); Puberty 2 (2016); The Land Is Inhospitable and So Are We (2023)
 Phoebe Bridgers | US | f | Punisher (2020); Stranger in the Alps (2017)
 boygenius | US | f | The Record (2023); boygenius (2018, EP)
+St. Vincent | US | f | Strange Mercy (2011); St. Vincent (2014); Masseduction (2017)
+Angel Olsen | US | f | Burn Your Fire for No Witness (2014); My Woman (2016); All Mirrors (2019)
+Courtney Barnett | AU | f | Sometimes I Sit and Think, and Sometimes I Just Sit (2015); Tell Me How You Really Feel (2018)
+Waxahatchee | US | f | Saint Cloud (2020); Out in the Storm (2017); Tigers Blood (2024)
 Japanese Breakfast | US | f | Jubilee (2021); Soft Sounds from Another Planet (2017); Psychopomp (2016)
 Snail Mail | US | f | Lush (2018); Valentine (2021)
-Waxahatchee | US | f | Saint Cloud (2020); Out in the Storm (2017); Tigers Blood (2024)
-Courtney Barnett | AU | f | Sometimes I Sit and Think, and Sometimes I Just Sit (2015); Tell Me How You Really Feel (2018)
-Soccer Mommy | US | f | Clean (2018); Color Theory (2020)
-Angel Olsen | US | f | Burn Your Fire for No Witness (2014); My Woman (2016); All Mirrors (2019)
 Sharon Van Etten | US | f | Are We There (2014); Remind Me Tomorrow (2019); Tramp (2012)
-St. Vincent | US | f | Strange Mercy (2011); St. Vincent (2014); Masseduction (2017)
+Soccer Mommy | US | f | Clean (2018); Color Theory (2020)
 Julien Baker | US | f | Sprained Ankle (2015); Turn Out the Lights (2017)
-Wednesday | US | fx | Rat Saw God (2023)
 (Sandy) Alex G | US | | * solo
 Hayley Williams | US | f | Petals for Armor (2020); Flowers for Vases / Descansos (2021); Ego Death at a Bachelorette Party (2025)
-Gerard Way | US | m | Hesitant Alien (2014)
-Alt-J | GB | m | * groupe
-Miles Kane | GB | m | Colour of the Trap (2011); Don't Forget Who You Are (2013); Coup de Grace (2018)
-Car Seat Headrest | US | m | * groupe
-EMA | US | f | * solo
-Frankie Cosmos | US | fx | * solo
-Girlpool | US | fx | * groupe
-Haim | US | f | * groupe
-Hop Along | US | fx | * groupe
-Japandroids | CA | m | * groupe
-Jay Som | US | f | * solo
 Kurt Vile | US | | * solo
 Mac DeMarco | CA | | * solo
-The War on Drugs | US | m | * groupe
-Titus Andronicus | US | m | * groupe
-Wild Beasts | GB | m | * groupe
-Wu Lyf | GB | m | * groupe
+EMA | US | f | * solo
+Frankie Cosmos | US | fx | * solo
+Jay Som | US | f | * solo
 Ezra Furman | US | f | Perpetual Motion People (2015); Transangelic Exodus (2018); All of Us Flames (2022)
 Tash Sultana | AU | nb | Flow State (2018); Terra Firma (2021)
 G Flip | AU | nb | About Us (2019); Drummer (2023)
 Mk.gee | US | | Two Star & the Dream Police (2024); A Museum of Contradiction (2020) > Bon Iver
-Nanook | GL | m | Seqinitta Qinngorlugu (2009)
-Bully | US | fx | Feels Like (2015)
-Swearin' | US | fx | * groupe
-Mal Devisa | US | f | Kiid (2016)
-Aye Nako | US | fx | The Blackest Eye (2015); Silver Haze (2017)
+
+## Groupes indie rock 2010-2025 | 2010s-2020s-indie-rock-bands | 2009-2025 | Big Thief, The War on Drugs, Alt-J : les groupes qui font vivre le rock indé depuis les années 2010.
+Big Thief | US | fx | Capacity (2017); U.F.O.F. (2019); Dragon New Warm Mountain I Believe in You (2022)
+The War on Drugs | US | m | * groupe
+Alt-J | GB | m | * groupe
+Haim | US | f | * groupe
+Car Seat Headrest | US | m | * groupe
+Wednesday | US | fx | Rat Saw God (2023)
+Japandroids | CA | m | * groupe
+Titus Andronicus | US | m | * groupe
+Wild Beasts | GB | m | * groupe
+Wu Lyf | GB | m | * groupe
 Royal Blood | GB | m | Royal Blood (2014)
+Hop Along | US | fx | * groupe
+Girlpool | US | fx | * groupe
+Swearin' | US | fx | * groupe
+Bully | US | fx | Feels Like (2015)
+Nanook | GL | m | Seqinitta Qinngorlugu (2009)

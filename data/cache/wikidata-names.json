@@ -1131,22 +1131,6 @@
 },
 "year": 1980
 },
-"dian-pramana-poetra": {
-"cc": [
-"ID"
-],
-"human": true,
-"q": "Q16174524",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"id": "Dian Pramana Poetra",
-"mad": "Dian Pramana Poetra",
-"pl": "Dian Pramana Poetra"
-},
-"year": 1961
-},
 "dick-dale-his-del-tones": {
 "cc": [
 "US"
@@ -1872,21 +1856,6 @@
 "fr": "Happy End (groupe)"
 },
 "year": 1969
-},
-"harvey-malaiholo": {
-"cc": [
-"ID"
-],
-"human": true,
-"q": "Q5892604",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Harvey Malaiholo",
-"es": "Harvey Malaihollo"
-},
-"year": 1962
 },
 "hassan-hakmoun": {
 "cc": [
@@ -2754,18 +2723,6 @@
 },
 "year": null
 },
-"kubik": {
-"cc": [
-"ID"
-],
-"human": false,
-"q": "Q12492795",
-"sex": [],
-"wiki": {
-"id": "Kubik (grup musik)"
-},
-"year": null
-},
 "kurt-weill": {
 "cc": [
 "US",
@@ -2905,16 +2862,6 @@
 "fr": "Eddie Harris"
 }
 ],
-"year": null
-},
-"leukemia": {
-"cc": [],
-"human": false,
-"q": "Q56414730",
-"sex": [],
-"wiki": {
-"hu": "Leukémia (együttes)"
-},
 "year": null
 },
 "li-chien-fu": {
@@ -3356,22 +3303,6 @@
 },
 "year": 1992
 },
-"mimi-maura": {
-"cc": [
-"US",
-"AR"
-],
-"human": true,
-"q": "Q1919913",
-"sex": [
-"Q6581072"
-],
-"wiki": {
-"es": "Mimi Maura",
-"fr": "Mimi Maura"
-},
-"year": 1972
-},
 "miquel-brown": {
 "cc": [
 "US"
@@ -3580,19 +3511,6 @@
 },
 "year": 1921
 },
-"netral": {
-"cc": [
-"ID"
-],
-"human": false,
-"q": "Q6999908",
-"sex": [],
-"wiki": {
-"en": "NTRL",
-"es": "Netral"
-},
-"year": 1991
-},
 "neurotic": {
 "cc": [],
 "human": false,
@@ -3717,22 +3635,6 @@
 },
 "year": 1956
 },
-"oppie": {
-"cc": [
-"ID"
-],
-"human": true,
-"q": "Q12501428",
-"sex": [
-"Q6581072"
-],
-"wiki": {
-"id": "Oppie Andaresta",
-"mad": "Oppie Andaresta",
-"ms": "Oppie Andaresta"
-},
-"year": 1973
-},
 "oriental-brothers": {
 "cc": [],
 "human": false,
@@ -3770,16 +3672,6 @@
 "fr": "Orville Peck"
 },
 "year": 1988
-},
-"pahama": {
-"cc": [],
-"human": false,
-"q": "Q56413723",
-"sex": [],
-"wiki": {
-"id": "Pahama"
-},
-"year": null
 },
 "pan-yueh-yun": {
 "cc": [
@@ -3860,19 +3752,6 @@
 "fr": "Pete Rodríguez (boogaloo)"
 },
 "year": 1932
-},
-"peterpan": {
-"cc": [
-"ID"
-],
-"human": false,
-"q": "Q1379338",
-"sex": [],
-"wiki": {
-"en": "Noah (band)",
-"es": "Noah (banda)"
-},
-"year": 2012
 },
 "petlya-pristrastiya": {
 "cc": [
@@ -3973,18 +3852,6 @@
 "en": "Pongsit Kampee"
 },
 "year": 1967
-},
-"power-metal": {
-"cc": [
-"ID"
-],
-"human": false,
-"q": "Q7236370",
-"sex": [],
-"wiki": {
-"id": "Power Metal (grup musik)"
-},
-"year": null
 },
 "ppippi-band": {
 "cc": [
@@ -4141,21 +4008,6 @@
 },
 "year": null
 },
-"remi-sylado": {
-"cc": [
-"ID"
-],
-"human": true,
-"q": "Q12508419",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Remy Sylado",
-"fr": "Remy Sylado"
-},
-"year": 1945
-},
 "rev-gary-davis": {
 "cc": [
 "US"
@@ -4209,18 +4061,6 @@
 "sex": [],
 "wiki": {
 "ja": "ローザ・ルクセンブルグ (バンド)"
-},
-"year": null
-},
-"rotor": {
-"cc": [
-"ID"
-],
-"human": false,
-"q": "Q12508947",
-"sex": [],
-"wiki": {
-"en": "Rotor (band)"
 },
 "year": null
 },
@@ -4689,30 +4529,6 @@
 },
 "year": 1930
 },
-"symphony": {
-"cc": [
-"ID"
-],
-"human": false,
-"q": "Q12518379",
-"sex": [],
-"wiki": {
-"id": "Symphony"
-},
-"year": null
-},
-"szabo-benedek-es-a-galaxisok": {
-"cc": [
-"HU"
-],
-"human": false,
-"q": "Q25453710",
-"sex": [],
-"wiki": {
-"hu": "Galaxisok"
-},
-"year": 2013
-},
 "talnik": {
 "cc": [
 "RU"
@@ -4905,22 +4721,6 @@
 },
 "year": 1994
 },
-"titi-dwijayati": {
-"cc": [
-"ID"
-],
-"human": true,
-"q": "Q4251025",
-"sex": [
-"Q6581072"
-],
-"wiki": {
-"en": "Titi DJ",
-"es": "Titi DJ",
-"fr": "Titi DJ"
-},
-"year": 1966
-},
 "tol": {
 "cc": [
 "UA"
@@ -5092,20 +4892,6 @@
 },
 "year": 1996
 },
-"v-moto-rock": {
-"cc": [
-"HU"
-],
-"human": false,
-"q": "Q535324",
-"sex": [],
-"wiki": {
-"eo": "V'Moto-Rock",
-"hu": "V’Moto-Rock",
-"pl": "V’Moto-Rock"
-},
-"year": null
-},
 "vasilis-tsitsanis": {
 "cc": [
 "GR"
@@ -5238,18 +5024,6 @@
 "wiki": {
 "en": "World Soundscape Project",
 "es": "World Soundscape Project"
-},
-"year": null
-},
-"wow": {
-"cc": [
-"ID"
-],
-"human": false,
-"q": "Q56393451",
-"sex": [],
-"wiki": {
-"id": "Wow! (grup musik)"
 },
 "year": null
 },

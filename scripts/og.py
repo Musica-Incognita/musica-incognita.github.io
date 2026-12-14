@@ -8,9 +8,10 @@ changement du logo, des polices, des couleurs ou des chiffres clés : python3 sc
 puis build.py de nouveau pour les copier dans _site/."""
 import json
 import re
-import subprocess
 import sys
 from pathlib import Path
+
+import chrome
 
 ROOT = Path(__file__).resolve().parent.parent
 W, H = 1200, 630
@@ -45,9 +46,8 @@ def shoot(html, out, base):
     tmp = ROOT / "_site" / "assets" / "_og.html"
     tmp.write_text(html, encoding="utf-8")
     try:
-        subprocess.run(["chromium", "--headless=new", "--disable-gpu", "--no-sandbox", "--hide-scrollbars",
-                        "--virtual-time-budget=4000", f"--window-size={W},{H}", f"--screenshot={out}",
-                        f"{base}/assets/{tmp.name}"], check=True, capture_output=True)
+        chrome.run("--virtual-time-budget=4000", f"--window-size={W},{H}", f"--screenshot={out}",
+                   f"{base}/assets/{tmp.name}", check=True, capture_output=True)
     finally:
         tmp.unlink()
     Image.open(out).convert("RGB").save(out, optimize=True)  # pas de transparence : fichier plus léger
@@ -62,8 +62,7 @@ def page(body, extra_css=""):
 
 def fam_colors(base):
     """Feuille <style id="fam-colors"> générée par src/app.js, lue dans la page d'accueil rendue (site servi en local)."""
-    dom = subprocess.run(["chromium", "--headless=new", "--disable-gpu", "--no-sandbox", "--virtual-time-budget=4000",
-                          "--dump-dom", base + "/"], capture_output=True, text=True).stdout
+    dom = chrome.run("--virtual-time-budget=4000", "--dump-dom", base + "/", capture_output=True, text=True).stdout
     m = re.search(r'<style id="fam-colors">(.*?)</style>', dom, re.S)
     if not m:
         raise SystemExit("couleurs de famille introuvables dans la page rendue")

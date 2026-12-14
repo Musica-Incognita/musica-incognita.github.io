@@ -22,7 +22,7 @@ reference) and in French (`X.fr.md`), this file and the skills included (see “
   language each), `404.html` (same
   template; `notFound()` in `app.js`, class `p404`: full header, without the filter column) and the catalogue `docs/design-system/catalogue.html` (`scripts/catalogue.py`).
   `src/index.html` is the template of every page: `pages()` in `build.py` writes one page per address
-  (home page, `/family/<family>/`, `/subgenre/<subgenre>/`, `/artist/<artist>/`, `/ranking/`, `/map/`, `/about/`, `/api/`: about 6,800)
+  (home page, `/family/<family>/`, `/subgenre/<subgenre>/`, `/artist/<artist>/`, `/ranking/`, `/map/`, `/about/`, `/api/`: about 6,550)
   with title, description and preview image in the default language, English (markers `__TITLE__`, `__OGTITLE__`, `__DESC__`, `__URL__`,
   `__IMAGE__`, `__IMAGEALT__`; absolute paths everywhere), plus `robots.txt`.
   No indexing by search engines (the user's choice): `robots.txt` excludes their robots
@@ -80,6 +80,9 @@ where the artists come from, supporting files, procedures). Rules not to forget:
 - Never a single: “album” means studio album, live album, EP, compilation or soundtrack. An artist known for a
   single gets the album or EP that contains it, otherwise a compilation by the artist; check the type on MusicBrainz
   (or Discogs) before adding a title.
+- Every subgenre MUST have fewer than 40 artists (the user's rule, since 3.3.0; `SUB_LIMIT` in `build.py`, `check.py` fails
+  otherwise): limit what is taken from a ranking or list (`keep_top`, `keep_albums` in `data/chart-lists.json`), or split a
+  subgenre that grows too big. Never raise the limit.
 - Every new subgenre, family or ranking has its translation in each `data/i18n/<code>.json`.
 - After a rebuild, read `data/reports/build-warnings.txt` (a difference in years that has been examined and kept goes into
   `data/year-checks.json`, a wrong year is fixed in the seed) and check that
@@ -148,7 +151,7 @@ where the artists come from, supporting files, procedures). Rules not to forget:
   Every new text or subgenre must have its translation in each language (`check.py` verifies it). Test with
   `--accept-lang=fr-FR`, `es-ES` and `en-US`.
 - Unit tests: `tests/` (reading of the seeds, aggregate ranking, albums shown, compact database, API, cache of
-  `enrich.py`, tidy data, documentation in two languages), run
+  `enrich.py`, tidy data, Chromium launches, documentation in two languages), run
   by `check.py` (also in CI) or on their own: `python3 -m unittest discover -s tests`. A bug fixed in `build.py`
   gets a test there.
 - Interface tests: `tests/navigateur/` (Playwright, `unittest`; shared tools in `commun.py`: site served by
@@ -169,8 +172,9 @@ where the artists come from, supporting files, procedures). Rules not to forget:
   `unpack()` compared with `data/db.json` in Chromium; pages served as on GitHub Pages). Any
   difference in rendering must match the intended change. `--static` without Chromium; `--no-build` if the site is already built.
 - Check visually with headless Chromium, the site being served (`python3 scripts/make.py serve`, in the background):
-  `chromium --headless=new --disable-gpu --no-sandbox --hide-scrollbars --virtual-time-budget=4000 --window-size=1400,900 --screenshot=out.png "http://127.0.0.1:8000/artist/the-beatles/"`
-  (width 400 for mobile, `--force-dark-mode` for the dark theme).
+  `python3 scripts/chrome.py --virtual-time-budget=4000 --window-size=1400,900 --screenshot=out.png "http://127.0.0.1:8000/artist/the-beatles/"`
+  (width 400 for mobile, `--force-dark-mode` for the dark theme). Never launch `chromium --headless` directly: each launch
+  leaves a 2 MB profile in `~/.cache/chromium-headless` (51 GB in ten days); `chrome.run()` in `scripts/chrome.py` deletes its own.
 
 ## Publishing
 

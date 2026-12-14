@@ -11,7 +11,7 @@
 │ ◉ Musica Incognita      [ 🔍 Chercher un artiste…            / ]  ⚄ Artiste au hasard  ★ Classement  ◍ Carte  ⚙ │
 ├──────────────┬──────────────────────────────────────────────────────────────────────────────────┤
 │ Filtres      │ (Filtres actifs)                                                                 │
-│ 260 px       │ ┌ bandeau teinté pleine largeur ─────────────────────────────────────────────┐   │
+│ 280 px       │ ┌ bandeau teinté pleine largeur ─────────────────────────────────────────────┐   │
 │ collant,     │ │ fil d'Ariane / titre / sous-titre                                           │   │
 │ défile       │ └──────────────────────────── filet 4 px couleur de famille ──────────────────┘   │
 │ seul         │ contenu (marges latérales --gutter : 16 à 40 px)          ┌ infobox 300 px ┐      │
@@ -20,7 +20,7 @@
 └──────────────┴──────────────────────────────────────────────────────────────────────────────────┘
 ```
 
-- `.layout` : grille `--side-w` (260 px) + reste. Le bouton ☰ masque la colonne (`body.side-off`), le contenu prend
+- `.layout` : grille `--side-w` (280 px) + reste. Le bouton ☰ masque la colonne (`body.side-off`), le contenu prend
   alors toute la largeur ; le choix est mémorisé.
 - La colonne des filtres est collante sous l'en-tête et défile seule (barre de défilement fine) ; son en-tête
   (« Filtres » et bouton de repli, sans marge haute) reste fixe quand elle défile ; « Réinitialiser les filtres » est
@@ -30,7 +30,7 @@
 
 ## En-tête
 - Une ligne de `--header-h` (85 px), collante, fond `--bg`, filet bas `--line`, marges `0 --s-6`, écart `--s-3`.
-- Ordre : logo + titre (dans la colonne des filtres, alignés à gauche sur son contenu) · recherche (prend toute la place restante) · « Artiste au hasard » · « Classement des albums » ·
+- Ordre : logo + titre (centrés sur la colonne des filtres ouverte ; ils ne bougent pas quand elle est repliée) · recherche (prend toute la place restante) · « Artiste au hasard » · « Classement des albums » ·
   « Carte » · « Paramètres » (roue dentée : thème et langue). Les boutons ont la largeur de leur texte, avec le même
   écart `--s-3` entre chacun et avec la recherche.
 - Écran moyen, pour rester sur une ligne : de 801 à 1 250 px, « Artiste au hasard », « Classement des albums » et « Carte »
@@ -42,11 +42,11 @@
 - Les éléments propres au mobile (bouton « Filtres », en-tête du tiroir des filtres) sont masqués ; le bloc mobile les affiche.
 
 ## Contenus
-- **Accueil** : bandeau centré, puis cartes de familles en une, deux ou trois colonnes d'au moins 340 px (`.cols`), écart
+- **Accueil** : bandeau centré, puis cartes de familles en une, deux ou trois colonnes d'au moins 330 px (`.cols`), écart
   `--s-4` ; sur deux colonnes, celle du milieu est partagée entre les deux autres (voir `FAM_COLS` dans [foundations.fr.md](foundations.fr.md)).
 - **Infobox** : flotte à droite du texte (300 px), le texte et les listes l'entourent.
 - **Tableaux** : vrais tableaux, en-têtes visibles, survol de ligne.
 
 ## Points de rupture
 - 800 px : passage à la mise en page mobile (voir [mobile.fr.md](mobile.fr.md)).
-- Colonnes de l'accueil : selon la largeur du contenu, pas de l'écran (conteneur `.fams`) : deux à partir de 696 px, trois à partir de 1052 px.
+- Colonnes de l'accueil : selon la largeur du contenu, pas de l'écran (conteneur `.fams`) : deux à partir de 676 px, trois à partir de 1022 px.

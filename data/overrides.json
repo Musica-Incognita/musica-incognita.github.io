@@ -78,10 +78,6 @@
   "q": "Q805038",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
  },
- "banda-nueva": {
-  "q": "Q5962106",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
  "barry-gibb": {
   "mbid": "b02e4ca5-312a-4d2e-b087-30db9d5ec579",
   "note": "non trouvé par la recherche"
@@ -117,10 +113,6 @@
  "bill-evans-trio": {
   "q": "Q208205",
   "note": "article du meneur, Bill Evans : le groupe n'en a pas"
- },
- "billy-bond-y-la-pesada-del-rock-and-roll": {
-  "members": ["david-lebon"],
-  "note": "membre d'après Wikidata, absent de MusicBrainz"
  },
  "billy-cobham": {
   "mbid": "255497f8-26fb-4044-b97e-d4787d5974f6",
@@ -172,10 +164,6 @@
  "bravo": {
   "mbid": "e6f3cd0d-1998-408d-9fd8-c765370af42d",
   "note": "Браво, groupe de rock'n'roll russe (1983) : absent de la recherche en alphabet latin"
- },
- "breakout": {
-  "members": ["tadeusz-nalepa"],
-  "note": "membre d'après Wikidata, absent de MusicBrainz"
  },
  "brendan-perry": {
   "mbid": "406fa1ec-0f9f-47ac-b2a3-52eccf987af6",
@@ -234,17 +222,9 @@
   "q": "Q117975383",
   "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
  },
- "chaseiro": {
-  "members": ["candra-darusman"],
-  "note": "membre d'après Wikidata, absent de MusicBrainz"
- },
  "cheng-chih-hua": {
   "q": "Q3247683",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "cherry-bombshell": {
-  "wiki": {"id": "Cherry Bombshell"},
-  "note": "article sans élément Wikidata"
  },
  "chiu-chiu": {
   "q": "Q10869218",
@@ -307,10 +287,6 @@
  "dub-syndicate": {
   "members": ["adrian-sherwood"],
   "note": "membre d'après Wikidata, absent de MusicBrainz"
- },
- "eka-sapta": {
-  "members": ["jopie-item-idris-sardi"],
-  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
  },
  "el-hadj-m-hamed-el-anka": {
   "q": "Q730572",
@@ -412,10 +388,6 @@
   "q": ["Q82311", "Q12376800"],
   "note": "article du meneur et article du groupe"
  },
- "genesis-colombia": {
-  "q": "Q5532775",
-  "note": "élément Wikidata vérifié : nature, année ou homonyme"
- },
  "geraldo-pino": {
   "q": "Q18645820",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
@@ -473,10 +445,6 @@
  "hiroshi-suzuki": {
   "q": "Q109875300",
   "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
- },
- "homicide": {
-  "mbid": "a32ed1f7-ae07-443b-a305-9d7f5ebb5126",
-  "note": "groupe de rap de Bandung (1994), pas le groupe de death metal chilien"
  },
  "hot-club-de-france": {
   "q": "Q1421784",
@@ -591,10 +559,6 @@
   "q": "Q12616106",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
- "kantata-takwa": {
-  "members": ["yockie-soerjoprajogo"],
-  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
- },
  "karpov-not-kasparov": {
   "mbid": "1e387fa5-cf37-4402-941c-4d61d2999eb1",
   "note": "« K not K » sur MusicBrainz"
@@ -615,25 +579,13 @@
   "q": ["Q1394828", "Q18249380"],
   "note": "pas d'article commun : celui de chacun"
  },
- "krakatau": {
-  "members": ["indra-lesmana"],
-  "note": "membre d'après Wikidata, absent de MusicBrainz"
- },
  "krasnoznamyonnaya-diviziya-imeni-moyey-babushki": {
   "q": "Q30889054",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "kubik": {
-  "q": "Q12492795",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
  "la-india": {
   "q": "Q441805",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
- },
- "la-pestilencia": {
-  "q": "Q6464394",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
  "lee-jung-sun": {
   "q": "Q16079942",
@@ -650,11 +602,6 @@
  "les-mccann-eddie-harris": {
   "q": ["Q562912", "Q1264273"],
   "note": "pas d'article commun : celui de chacun"
- },
- "leukemia": {
-  "mbid": null,
-  "q": "Q56414730",
-  "note": "groupe hongrois introuvable sur MusicBrainz (homonymes suédois, « Leukémia » sans pays ni date) ; élément Wikidata vérifié : ni pays ni année pour le confirmer"
  },
  "li-chien-fu": {
   "q": "Q9199223",
@@ -761,18 +708,10 @@
   "q": "Q6849470",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
- "middlemist-red": {
-  "wiki": {"hu": "Middlemist Red"},
-  "note": "article sans élément Wikidata"
- },
  "mikhey-i-dzhumandzhi": {
   "q": "Q4741297",
   "comp": "",
   "note": "article du meneur, Mikheï : le groupe n'en a pas ; composition du groupe non vérifiée (pas celle du meneur)"
- },
- "mimi-maura": {
-  "q": "Q1919913",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
  "miss-kittin-the-hacker": {
   "q": ["Q235770", "Q279213"],
@@ -809,10 +748,6 @@
  "neurotic": {
   "q": "Q12815498",
   "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
- },
- "neurotic-outsiders": {
-  "not_members": ["billy-idol"],
-  "note": "Billy Idol (1995) : passage court, aucun album enregistré comme membre du groupe"
  },
  "ngozi-family": {
   "q": "Q7152720",
@@ -851,17 +786,9 @@
   "q": "Q64729746",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
  },
- "oslan-husein": {
-  "end": 1972,
-  "note": "décès : d'après Wikidata, absent de MusicBrainz"
- },
  "ozric-tentacles": {
   "not_members": ["steve-hillage"],
   "note": "Steve Hillage (2004) : invité"
- },
- "pahama": {
-  "q": "Q56413723",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
  "pan-yueh-yun": {
   "q": "Q9320140",
@@ -887,11 +814,6 @@
   "q": "Q3376398",
   "note": "élément Wikidata vérifié : nature, année ou homonyme"
  },
- "peterpan": {
-  "mbid": null,
-  "q": "Q1379338",
-  "note": "groupe indonésien (Ariel) : MusicBrainz ne renvoie qu'une personne homonyme ; élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
  "petlya-pristrastiya": {
   "q": "Q30894699",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
@@ -913,10 +835,6 @@
   "not_members": ["eric-clapton", "ringo-starr", "keith-moon", "sean-lennon"],
   "album_mbid": {"Plastic Ono Band": "8be83468-4917-390d-82b6-d890f058cd22"},
   "note": "John Lennon et Yoko Ono seulement ; les autres (Clapton et Starr en 1969-1970, Moon, Sean Lennon) : musiciens d'un disque ou d'un concert. Album : celui de John Lennon, pas celui de Yoko Ono, de même titre et du même jour"
- },
- "plastik": {
-  "mbid": "bc7d02ef-ff43-45d1-8750-93211ae220cc",
-  "note": "groupe indonésien, confondu avec un groupe autrichien des années 1980"
  },
  "poet-and-the-village-chief": {
   "q": "Q12603979",
@@ -1062,10 +980,6 @@
   "q": "Q4444613",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
- "superheavy": {
-  "mbid": "7c891f6b-1abd-4b35-bb48-b163bdbf9c0e",
-  "note": "supergroupe ; MusicBrainz le dit américain (membres de plusieurs pays), pays des seeds gardé"
- },
  "supersilent": {
   "members": ["deathprod"],
   "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
@@ -1073,10 +987,6 @@
  "syd": {
   "mbid": "7d3d6c65-e053-4657-8705-0ca61bc012ad",
   "note": "Syd (ex-Syd tha Kyd, The Internet), pas le batteur Erin Sidney"
- },
- "symphony": {
-  "members": ["fariz-rm"],
-  "note": "membre d'après Wikidata, absent de MusicBrainz"
  },
  "ten-city": {
   "members": ["marshall-jefferson"],
@@ -1093,10 +1003,6 @@
  "the-beatles": {
   "end": 1970,
   "note": "fin confirmée : 1 (2000) est une compilation"
- },
- "the-brandals": {
-  "wiki": {"id": "The Brandals"},
-  "note": "article sans élément Wikidata"
  },
  "the-edwin-hawkins-singers": {
   "q": "Q1294669",

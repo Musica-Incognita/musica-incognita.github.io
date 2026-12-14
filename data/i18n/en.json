@@ -52,9 +52,17 @@
    "Blues rock",
    "Chicago blues played loud by British and American guitar heroes."
   ],
-  "hard-rock": [
-   "Hard rock",
+  "70s-hard-rock": [
+   "70s hard rock",
    "Massive riffs, volume, virtuosity: the bridge between blues rock and heavy metal."
+  ],
+  "80s-90s-hard-rock": [
+   "80s-90s hard rock",
+   "From AC/DC to Guns N' Roses: stadium choruses, sharp guitars and big production."
+  ],
+  "2000s-2020s-hard-rock": [
+   "Hard rock 2000-2025",
+   "The return of the big riff: new bands faithful to the 70s and veterans' supergroups."
   ],
   "glam-rock": [
    "Glam rock",
@@ -64,9 +72,17 @@
    "American classic rock",
    "Heartland rock, AOR and American songwriting of the seventies."
   ],
-  "progressive-rock": [
-   "Progressive rock",
+  "classic-progressive-rock": [
+   "Classic progressive rock",
    "Epic-length tracks, classical and jazz influences, virtuosity and concept albums."
+  ],
+  "european-progressive-rock": [
+   "European progressive rock",
+   "Progressive rock from the continent, mostly Dutch: flute, organ and reworked classics, from Focus to Omega."
+  ],
+  "modern-progressive-rock": [
+   "Modern progressive rock",
+   "From Marillion's neo-prog to Porcupine Tree and Riverside: the genre after its golden age."
   ],
   "canterbury-scene": [
    "Canterbury scene",
@@ -196,9 +212,13 @@
    "2000s indie rock",
    "Pitchfork's golden age: brass bands, choirs and lyricism."
   ],
-  "contemporary-indie-rock": [
-   "Contemporary indie rock",
-   "The generation of women songwriters who lead today's indie rock."
+  "2010s-2020s-indie-singer-songwriters": [
+   "Indie singer-songwriters 2010-2025",
+   "From Mitski to Phoebe Bridgers and Kurt Vile: indie rock's solo songwriters, between confession and guitars."
+  ],
+  "2010s-2020s-indie-rock-bands": [
+   "Indie rock bands 2010-2025",
+   "Big Thief, The War on Drugs, Alt-J: the bands that have kept indie rock alive since the 2010s."
   ],
   "neo-psychedelia": [
    "Neo-psychedelia",
@@ -732,9 +752,21 @@
    "Experimental pop & 2000s indie pop",
    "Animal Collective, Dirty Projectors, Deerhunter: adventurous indie pop."
   ],
-  "pop-2000-2025": [
-   "Pop 2000-2025",
-   "Contemporary mainstream pop and its great women songwriters."
+  "90s-pop": [
+   "90s pop",
+   "Big voices, queens of pop, girl groups and boy bands: the pop of the CD decade."
+  ],
+  "2000s-pop": [
+   "2000s pop",
+   "From Britney Spears to Lady Gaga: club pop, R&B and star producers."
+  ],
+  "2010s-pop": [
+   "2010s pop",
+   "Rihanna, Adele, Taylor Swift, Lorde: pop in the streaming era and its great women songwriters."
+  ],
+  "2020s-pop": [
+   "2020s pop",
+   "Dua Lipa, Olivia Rodrigo, Charli XCX: the return of disco, confessions and club pop."
   ],
   "k-pop": [
    "K-pop",
@@ -980,9 +1012,17 @@
    "New age & Celtic music",
    "Pads, harps, ethereal choirs: Enya, Mike Oldfield and mainstream ambient."
   ],
-  "pop-rock-singer-songwriters": [
-   "Pop & rock singer-songwriters (80s-2020s)",
-   "Great writers and solo voices beyond the indie scenes."
+  "80s-singer-songwriters": [
+   "80s singer-songwriters",
+   "From Kate Bush to Tracy Chapman: strong personalities, crafted songs and first solo records."
+  ],
+  "90s-singer-songwriters": [
+   "90s singer-songwriters",
+   "Jeff Buckley, Beck, Sheryl Crow: guitars, confessions and singular writers of the 90s."
+  ],
+  "2000s-2020s-singer-songwriters": [
+   "Singer-songwriters 2000-2025",
+   "From Rufus Wainwright to Lana Del Rey: the great solo writers of the 21st century."
   ],
   "new-orleans-rhythm-blues": [
    "New Orleans rhythm & blues",
@@ -1890,7 +1930,7 @@
   ],
   "argentine-rock-rock-nacional": [
    "Argentine rock (rock nacional)",
-   "Rock sung in Spanish, born in Buenos Aires: psychedelia, blues, progressive, punk and heavy, then stadium and alternative rock."
+   "Rock sung in Spanish, born in Buenos Aires: psychedelia, blues, progressive, new wave and punk, then alternative rock."
   ],
   "brazilian-rock": [
    "Brazilian rock (Jovem Guarda & BRock)",
@@ -1914,7 +1954,7 @@
   ],
   "danish-pop-rock": [
    "Danish pop & rock",
-   "From the Danish-language rock of Gasolin' and Kim Larsen to Sort Sol's punk, the indie of Mew and Iceage and today's electronic pop."
+   "From the Danish-language rock of Gasolin' and Kim Larsen to Sort Sol's punk, the indie of Mew and The Raveonettes and today's electronic pop."
   ],
   "polish-rock-pop": [
    "Polish rock & pop",

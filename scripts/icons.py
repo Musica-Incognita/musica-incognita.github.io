@@ -7,11 +7,12 @@
 - favicon.ico (racine, 16/32/48 px) : pour les navigateurs et outils qui le demandent sans lire la page.
 
 Rendu du SVG par Chromium headless (fond transparent), réductions par Pillow : python3 scripts/icons.py"""
-import subprocess
 import tempfile
 from pathlib import Path
 
 from PIL import Image
+
+import chrome
 
 ROOT = Path(__file__).resolve().parent.parent
 STATIC = ROOT / "src" / "static"
@@ -24,9 +25,8 @@ def render():
         page, png = Path(d) / "logo.html", Path(d) / "logo.png"
         page.write_text(f'<html><body style="margin:0;background:transparent"><img src="{(STATIC / "assets" / "logo.svg").as_uri()}" '
                         f'width="{N}" height="{N}" style="display:block"></body></html>', encoding="utf-8")
-        subprocess.run(["chromium", "--headless=new", "--disable-gpu", "--no-sandbox", "--hide-scrollbars",
-                        "--default-background-color=00000000", f"--window-size={N},{N}", f"--screenshot={png}",
-                        "--allow-file-access-from-files", page.as_uri()], check=True, capture_output=True)
+        chrome.run("--default-background-color=00000000", f"--window-size={N},{N}", f"--screenshot={png}",
+                   "--allow-file-access-from-files", page.as_uri(), check=True, capture_output=True)
         return Image.open(png).convert("RGBA")
 
 

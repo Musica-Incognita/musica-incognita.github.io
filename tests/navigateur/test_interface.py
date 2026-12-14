@@ -559,7 +559,7 @@ class Interface(PageTest):
         expect(self.h2()).to_have_text("Pink Floyd")
         self.assertEqual(bandeau(), hauteur)
         self.assertEqual(set(sous.locator("a").all_text_contents()),
-                         {"David Gilmour", "Roger Waters", "Syd Barrett", "Nick Mason", "Richard Wright"})
+                         {"David Gilmour", "Roger Waters", "Syd Barrett"})
         self.open("/artist/nick-drake/?lang=fr")
         expect(sous).to_have_text("")
         self.assertEqual(bandeau(), hauteur)
@@ -642,6 +642,19 @@ class Interface(PageTest):
                     self.assertEqual([[f for _, _, f in cols[x]] for x in sorted(cols)], attendu)
                     self.assertEqual({round(n[0] - p[1]) for l in cols.values() for p, n in zip(l, l[1:])}, {16})
                     self.assertEqual(len({round(l[0][0]) for l in cols.values()}), 1)  # alignées en haut
+
+    def test_logo_centre_sur_la_colonne_des_filtres(self):
+        # logo et nom du site au milieu de la colonne ouverte ; ils ne bougent pas quand on la replie
+        p = self.page
+        for largeur in (1400, 820):
+            p.set_viewport_size({"width": largeur, "height": 900})
+            self.open("/?lang=fr")
+            logo, colonne = p.locator("#brand").bounding_box(), p.locator("#side").bounding_box()
+            self.assertAlmostEqual(logo["x"] + logo["width"] / 2, colonne["x"] + colonne["width"] / 2, delta=1)
+            p.click("#burger")
+            expect(p.locator("body")).to_have_class(re.compile(r"\bside-off\b"))
+            self.assertEqual(p.locator("#brand").bounding_box(), logo)
+            p.click("#burger")
 
     def test_colonne_repliable_et_memorisee(self):
         p, burger = self.page, self.page.locator("#burger")

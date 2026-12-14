@@ -66,8 +66,8 @@ def body(I, fr):
         + '<div class="card plain">' + L('<p class="card-h">Card without a fill · .plain</p><div class="card-b">Title on the background of the card.</div>',
                                          '<p class="card-h">Carte sans aplat · .plain</p><div class="card-b">Titre sur le fond de la carte.</div>') + '</div></div>')
     H.append('<h3>' + L('Density', 'Densité') + ' <small>· .dense, .airy</small></h3><div class="grid">' + ''.join(
-        f'<div class="stack"><code>{c or L("(default)", "(par défaut)")}</code><div class="tbl {c}"><table class="wt"><tr><th>#</th><th>{L("Artist", "Artiste")}</th><th>{L("Origin", "Origine")}</th></tr>'
-        f'<tr><td class="n">1</td><td class="t">Can</td><td data-l="{L("Origin", "Origine")}">{L("Germany", "Allemagne")}</td></tr><tr><td class="n">2</td><td class="t">Neu!</td><td data-l="{L("Origin", "Origine")}">{L("Germany", "Allemagne")}</td></tr></table></div></div>'
+        f'<div class="stack"><code>{c or L("(default)", "(par défaut)")}</code><div class="tbl {c}"><table class="wt"><tr><th>{L("Artist", "Artiste")}</th><th>{L("Origin", "Origine")}</th></tr>'
+        f'<tr><td class="t">Can</td><td data-l="{L("Origin", "Origine")}">{L("Germany", "Allemagne")}</td></tr><tr><td class="t">Neu!</td><td data-l="{L("Origin", "Origine")}">{L("Germany", "Allemagne")}</td></tr></table></div></div>'
         for c in ('dense', '', 'airy')) + '</div>')
     H.append(L('<h3>Typography</h3>', '<h3>Typographie</h3>') + ''.join(f'<div class="row"><span class="lab"><code>--t-{t}</code></span><span class="t-{t}">{L('Listen to what you don’t know yet', 'Écoute ce que tu ne connais pas encore')}</span></div>'
                                               for t in ('xs', 'sm', 'ui', 'body', 'lead', 'md', 'lg', 'xl', '2xl', '3xl')))

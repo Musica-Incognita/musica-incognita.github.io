@@ -1,4 +1,5 @@
 """Filtres : adresse tenue à jour, rechargement, Précédent / Suivant, listes à choix multiples, limites d'affichage."""
+import itertools
 import re
 import unittest
 
@@ -51,6 +52,147 @@ class Filtres(PageTest):
         expect(p.locator('#fComp input[value="f"]')).to_be_checked()
         expect(self.h2()).to_have_text("Recherche filtrée")
 
+    def test_artistes_replies_par_sous_genre(self):
+        # recherche filtrée : pas de numéros ; 5 artistes ou plus dans un sous-genre : 3 affichés, « Afficher plus » montre les
+        # autres ; 4 ou moins : tous, sans bouton ; aussi en cartes sur mobile
+        p = self.page
+        bloc = lambda s: p.locator(f'.fres[data-from="#/subgenre/{s}"]')
+        lignes = lambda s: bloc(s).locator("tr:has(td):visible")
+        for largeur in (1400, 390):
+            p.set_viewport_size({"width": largeur, "height": 900})
+            self.open("/?lang=fr&country=FR")
+            # au départ, seul le premier sous-genre de chaque famille est déplié, les deux s'il n'y en a que deux
+            for fam in p.locator(".ffam").all():
+                ouverts = fam.locator(".fres").evaluate_all("l => l.map(e => e.open)")
+                self.assertEqual(ouverts, [i == 0 or len(ouverts) < 3 for i in range(len(ouverts))])
+            expect(lignes("synthwave")).to_have_count(0)
+            expect(bloc("synthwave").locator("summary span")).to_have_text("4 artistes")
+            bloc("synthwave").locator("summary span").click()
+            expect(bloc("synthwave").locator("tr").nth(1).locator("td").first).to_have_text("Kavinsky")
+            expect(lignes("synthwave")).to_have_count(4)
+            expect(bloc("synthwave").locator(".all")).to_have_count(0)
+            bouton = bloc("gypsy-jazz").locator(".all")
+            expect(lignes("gypsy-jazz")).to_have_count(3)
+            expect(bouton).to_have_text("Afficher plus (2 artistes)")
+            bouton.click()
+            expect(lignes("gypsy-jazz")).to_have_count(5)
+            expect(bouton).to_have_text("Réduire")
+            expect(bouton).to_have_attribute("aria-expanded", "true")
+            # les autres sous-genres restent repliés ; au retour d'une fiche, celui-ci est toujours déplié
+            expect(lignes("zeuhl-french-prog")).to_have_count(3)
+            bloc("gypsy-jazz").locator('a[href^="/artist/hot-club-de-france/"]').click()
+            expect(p).to_have_url(re.compile(r"/artist/hot-club-de-france/"))
+            p.go_back()
+            expect(lignes("gypsy-jazz")).to_have_count(5)
+            bouton.click()
+            expect(lignes("gypsy-jazz")).to_have_count(3)
+            expect(bouton).to_have_text("Afficher plus (2 artistes)")
+            expect(bouton).to_be_in_viewport()
+            # un changement de filtre remet tout comme au départ
+            bouton.click()
+            self.js("document.querySelector('#fRanked').click()")
+            self.js("document.querySelector('#fRanked').click()")
+            expect(lignes("gypsy-jazz")).to_have_count(3)
+            expect(lignes("synthwave")).to_have_count(0)
+        # le nom d'un sous-genre ouvre sa page
+        self.open("/?lang=fr&subgenre=trip-hop")
+        bloc("trip-hop").locator("h4 a").click()
+        expect(self.h2()).to_have_text("Trip-hop")
+
+    def test_sous_genres_les_plus_representes_d_abord(self):
+        # Jamaïque : le reggae d'abord, ses sous-genres du plus au moins représenté, le disco (un seul artiste) à la fin
+        p = self.page
+        self.open("/?lang=fr&country=JM")
+        blocs = p.locator("#main .fres").evaluate_all(
+            "l => l.map(e => [e.dataset.fam, e.dataset.from.replace('#/subgenre/', ''), e.querySelectorAll('td.t').length])")
+        self.assertEqual([b[1] for b in blocs[:2]] + [blocs[-1][1]], ["roots-reggae", "dancehall", "disco"])
+        # familles d'un seul tenant, par nombre d'artistes ; dans chacune, nombres décroissants
+        for pays in ("JM", "FR"):
+            self.open("/?lang=fr&country=" + pays)
+            blocs = p.locator("#main .fres").evaluate_all("l => l.map(e => [e.dataset.fam, e.querySelectorAll('td.t').length])")
+            fams = [(f, [n for _, n in g]) for f, g in itertools.groupby(blocs, key=lambda b: b[0])]
+            self.assertEqual(len(fams), len({f for f, _ in fams}))
+            totaux = [sum(n) for _, n in fams]
+            self.assertEqual(totaux, sorted(totaux, reverse=True))
+            for f, n in fams:
+                self.assertEqual(n, sorted(n, reverse=True), f)
+
+    def test_familles_repliables(self):
+        # bandeau de la famille : toute la largeur de la page, nombre d'artistes du filtre ; un clic replie la famille, gardée
+        # repliée au retour d'une fiche, dépliée quand un filtre change
+        p = self.page
+        for largeur in (1400, 390):
+            p.set_viewport_size({"width": largeur, "height": 900})
+            self.open("/?lang=fr&country=JM")
+            reggae = p.locator('.ffam[data-fam="reggae-caribbean"]')
+            bandeau, blocs = reggae.locator("> summary"), reggae.locator(".fres")
+            expect(bandeau.locator("h3")).to_have_text("Reggae & Caraïbes")
+            n = len(set(reggae.locator("td.t a").evaluate_all("l => l.map(a => a.getAttribute('href'))")))
+            expect(bandeau.locator("span")).to_have_text(f"{n} artistes")
+            bords = self.js("['.ffam summary', '#main'].map(s => { const r = document.querySelector(s).getBoundingClientRect(); return [r.right, r.width]; })")
+            self.assertAlmostEqual(bords[0][0], bords[1][0], delta=1)
+            self.assertAlmostEqual(bords[0][1], bords[1][1], delta=1)
+            bandeau.click()
+            expect(blocs.first).to_be_hidden()
+            p.click('.fres[data-from="#/subgenre/disco"] td.t a')
+            expect(self.h2()).not_to_have_text("Recherche filtrée")
+            p.go_back()
+            expect(self.h2()).to_have_text("Recherche filtrée")
+            expect(blocs.first).to_be_hidden()
+            bandeau.press("Enter")
+            expect(blocs.first).to_be_visible()
+            bandeau.click()
+            self.js("document.querySelector('#fRanked').click()")
+            expect(blocs.first).to_be_visible()
+
+    def test_memes_colonnes_dans_tous_les_tableaux(self):
+        # largeurs de colonnes identiques d'un sous-genre et d'une famille à l'autre, sans rien qui dépasse
+        # (YouTube Music : le plus long des noms de service sur le bouton d'écoute)
+        for langue, largeur, service in (("fr", 1400, ""), ("es", 1400, "youtube"), ("es", 820, "youtube")):
+            self.page.set_viewport_size({"width": largeur, "height": 900})
+            self.open(f"/?lang={langue}&comp=f,nb")
+            self.js(f"localStorage.setItem('mi-listen', '{service}')")
+            self.page.reload()
+            largeurs, depasse = self.js("""(() => { document.querySelectorAll('.fres').forEach(d => d.open = true);
+              document.querySelectorAll('.fres tr[hidden]').forEach(r => r.hidden = false);
+              return [[...new Set([...document.querySelectorAll('.fres table')].map(t => [...t.rows[0].cells].map(c => Math.round(c.getBoundingClientRect().width)).join()))],
+                [...document.querySelectorAll('.fres td')].filter(c => c.scrollWidth > c.clientWidth + 1).map(c => c.textContent)]; })()""")
+            self.assertEqual(len(largeurs), 1, largeurs[:3])
+            self.assertEqual(depasse, [])
+        # mobile, en cartes : bouton de copie à côté du bouton d'écoute, pas dessous
+        self.page.set_viewport_size({"width": 390, "height": 900})
+        hauts = self.js("[...document.querySelector('.fres td.lk .ls').children].map(e => Math.round(e.getBoundingClientRect().top))")
+        self.assertAlmostEqual(hauts[0], hauts[1], delta=2)
+
+    def test_afficher_la_suite_ajoute_des_familles(self):
+        # bouton centré ; chaque clic ajoute au moins une famille entière, même après une très grande famille
+        p = self.page
+        self.open("/?lang=fr&comp=m")
+        fams, suite = p.locator(".ffam"), p.locator("#resMore")
+        b, m = suite.bounding_box(), p.locator("#main").bounding_box()
+        self.assertAlmostEqual(b["x"] + b["width"] / 2, m["x"] + m["width"] / 2, delta=2)
+        for _ in range(2):
+            n = fams.count()
+            suite.click()
+            self.assertGreater(fams.count(), n)
+
+    def test_artiste_une_seule_fois_par_famille(self):
+        # dans une même famille, l'artiste n'est que dans le premier de ses sous-genres affichés ; avec un filtre de styles,
+        # seuls les sous-genres cochés comptent
+        p = self.page
+        blocs = lambda a: p.locator(".fres", has=p.locator(f'td.t a[href^="/artist/{a}/"]')).evaluate_all(
+            "l => l.map(e => e.dataset.from.replace('#/subgenre/', ''))")
+        for adresse, artiste, attendu in (
+                ("country=FR", "mass-hysteria", ["nu-metal-rap-metal"]),
+                ("subgenre=nu-metal-rap-metal,industrial-metal", "mass-hysteria", ["nu-metal-rap-metal"]),
+                ("subgenre=industrial-metal", "mass-hysteria", ["industrial-metal"]),
+                ("country=NO", "ulver", ["black-metal", "trip-hop"]),
+                ("country=NO&subgenre=avant-garde-metal,trip-hop", "ulver", ["avant-garde-metal", "trip-hop"])):
+            with self.subTest(adresse=adresse, artiste=artiste):
+                self.open("/?lang=fr&" + adresse)
+                self.assertEqual(blocs(artiste), attendu)
+        expect(p.locator("#main .fres")).to_have_count(2)  # aucun bloc pour les sous-genres non cochés
+
     def test_sections_repliees_par_defaut_avec_le_nombre_de_choix(self):
         p = self.page
         self.open("/?lang=fr&comp=f,fx&subgenre=surf-rock")
@@ -99,6 +241,23 @@ class Filtres(PageTest):
         p.click('#msCountry .sel b[data-v="FR"]')
         expect(p).to_have_url(re.compile(r"/\?lang=fr$"))
         expect(p.locator("#msCountry .sel")).to_have_text("")
+
+    def test_nom_de_pays_trop_long_coupe(self):
+        # pastille jamais plus large que la colonne : « … » à la fin du nom, complet au survol, croix visible et utilisable
+        p = self.page
+        nom = "Saint-Vincent-et-les-Grenadines"
+        self.open("/?lang=fr&country=VC,FR")
+        long, court = p.locator("#msCountry .sel > span").first, p.locator("#msCountry .sel > span").last
+        expect(long).to_have_attribute("title", nom)
+        coupe = "e => e.firstElementChild.scrollWidth > e.firstElementChild.clientWidth"
+        self.assertTrue(long.evaluate(coupe))
+        self.assertFalse(court.evaluate(coupe))
+        bord = lambda e: e.bounding_box()["x"] + e.bounding_box()["width"]
+        colonne = bord(p.locator("#fCountry"))
+        self.assertLessEqual(bord(long), colonne + 1)
+        self.assertLess(bord(long.locator("b")), bord(long))
+        long.locator("b").click()
+        expect(p).to_have_url(re.compile(r"[?&]country=FR$"))
 
     def test_entree_sur_la_liste_fermee_ne_coche_rien(self):
         # régression : Entrée sur la liste fermée (Échap) cochait le premier pays trouvé par l'ancienne saisie

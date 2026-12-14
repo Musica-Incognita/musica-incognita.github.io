@@ -1,8 +1,8 @@
 {
 "site": {
-"subgenres": 495,
-"artists": 6301,
-"albums": 9610,
+"subgenres": 505,
+"artists": 6017,
+"albums": 9293,
 "countries": 184
 },
 "families": {
@@ -17,7 +17,9 @@
 "jam-bands",
 "roots-rock",
 "southern-rock",
-"hard-rock",
+"70s-hard-rock",
+"80s-90s-hard-rock",
+"2000s-2020s-hard-rock",
 "glam-rock",
 "art-rock",
 "american-classic-rock",
@@ -25,10 +27,12 @@
 "pub-rock",
 "funk-rock",
 "jazz-rock",
-"progressive-rock",
+"classic-progressive-rock",
+"european-progressive-rock",
 "canterbury-scene",
 "italian-progressive-rock",
 "zeuhl-french-prog",
+"modern-progressive-rock",
 "krautrock",
 "space-rock",
 "experimental-rock-avant-rock",
@@ -56,9 +60,10 @@
 "neo-psychedelia",
 "garage-rock-revival",
 "2000s-indie-rock",
-"contemporary-indie-rock"
+"2010s-2020s-indie-singer-songwriters",
+"2010s-2020s-indie-rock-bands"
 ],
-"artists": 662
+"artists": 628
 },
 "punk": {
 "subs": [
@@ -383,7 +388,7 @@
 "indie-folk",
 "chamber-folk"
 ],
-"artists": 319
+"artists": 322
 },
 "pop": {
 "subs": [
@@ -401,15 +406,20 @@
 "sophisti-pop",
 "art-pop",
 "new-age-celtic-music",
+"90s-pop",
 "eurodance",
-"pop-rock-singer-songwriters",
+"80s-singer-songwriters",
+"90s-singer-songwriters",
 "twee-pop-c86",
 "chamber-pop",
+"2000s-2020s-singer-songwriters",
 "experimental-indie-pop",
 "electropop-indietronica",
 "hypnagogic-pop",
 "bedroom-pop",
-"pop-2000-2025",
+"2000s-pop",
+"2010s-pop",
+"2020s-pop",
 "hyperpop-pc-music",
 "latin-pop",
 "kayokyoku",
@@ -429,7 +439,7 @@
 "thai-pop-rock",
 "v-pop-vietnamese-indie"
 ],
-"artists": 850
+"artists": 747
 },
 "french-chanson-pop": {
 "subs": [
@@ -491,7 +501,7 @@
 "flamenco-nuevo-flamenco",
 "reggaeton-urbano-latino"
 ],
-"artists": 410
+"artists": 346
 },
 "africa": {
 "subs": [
@@ -591,7 +601,7 @@
 "norwegian-pop-rock",
 "danish-pop-rock"
 ],
-"artists": 658
+"artists": 567
 },
 "classical-music": {
 "subs": [

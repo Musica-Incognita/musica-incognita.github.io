@@ -99,7 +99,7 @@ classement) sont déclarées dans le `:root` de `src/style.css`. Aucun attribut 
 | `--fsl` / `--fsd` | Aplat (fond plein) sous texte, version claire / sombre |
 | `--on-fs` | Couleur du texte posé sur l'aplat : `--on-fc` (blanc) ou `--ink` (encre) |
 | `--fc` | `light-dark(--fcl, --fcd)` : titres de cartes, numéros d'albums |
-| `--fs` | `light-dark(--fsl, --fsd)` : bandeau des cartes de famille, légende de l'infobox, filet des bandeaux de famille, sous-genre et artiste |
+| `--fs` | `light-dark(--fsl, --fsd)` : bandeau des cartes de famille et des familles de la recherche filtrée, légende de l'infobox, filet des bandeaux de famille, sous-genre et artiste |
 | `--f-1` à `--f-4` | Échelle de la famille (`famScale()`), à la clarté des gris 1 à 4 : bandeau de page et carte de l'accueil (2), éléments posés dessus (4) ; 1 et 3 en réserve. Chroma réduite pour les tons peu colorés |
 
 **Calcul des couleurs vives** (`vivid()`, `solid()`) :
@@ -281,7 +281,7 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--check` | 16 px (`--check-md`) | 20 px (`--check-lg`) | Cases à cocher |
 | `--header-h` | 85 px | (hauteur automatique) | Hauteur de l'en-tête |
 | `--foot-p` | 15 px | 15 px | Marge haute et basse du pied de page (`--s-4` moins `--bw`) |
-| `--side-w` | 260 px | (tiroir) | Largeur de la colonne des filtres |
+| `--side-w` | 280 px | (tiroir) | Largeur de la colonne des filtres |
 | `--infobox-w` | 300 px | 100 % | Largeur de l'infobox (sous-genre) |
 | `--info-col-w` | 380 px | 100 % | Colonne des informations générales (fiches artiste et sous-genre) |
 | `--band-h` / `--foot-h` | mesurées | - | Hauteurs du bandeau et du pied de page, écrites par `src/app.js` (feuille `#dyn`) : hauteur du bloc collant `.pg-box` |
@@ -304,6 +304,7 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--crumb-shift` | `--gutter` / -2 | idem | Retrait du fil d'Ariane à gauche du titre dans les bandeaux de page |
 | `--alb-p` | ½ `--gutter` | `--gutter` | Marge intérieure des listes en pleine largeur : listes `ol.al`, tableaux `.tall` et `.rk` (pas sur mobile) |
 | `--rk-pos-w` | 30 em | (cartes) | Colonne « Positions dans les classements » du classement agrégé |
+| `--res-art-w`, `--res-orig-w`, `--res-lk-w` | 26 %, 15 % de la fenêtre (124 px au moins), 160 à 192 px | (cartes) | Colonnes Artiste, Origine et écoute, les mêmes dans tous les tableaux de la recherche filtrée |
 | `--rk-pos-lines` | 3 | (cartes) | Hauteur minimale d'une ligne du classement agrégé, en lignes de positions |
 | `--wt-lines` | 2 | (cartes) | Hauteur minimale d'une ligne des tableaux d'artistes et de sous-genres, en lignes de texte |
 | `--search-w` | 720 px | (pleine largeur) | Largeur maximale de la recherche |

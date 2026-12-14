@@ -66,7 +66,7 @@ class Recherche(PageTest):
         self.assertEqual((set(k1), set(k2)), ({"subgenre"}, {"artist"}))
         self.assertEqual(n1[0], "Math rock")
         self.assertTrue(any("mathcore" in n for n in n1), n1)
-        debut = [unicodedata.normalize("NFD", n).encode("ascii", "ignore").lower().startswith(b"mat") for n in n2]  # « Máté Péter »
+        debut = [unicodedata.normalize("NFD", n).encode("ascii", "ignore").lower().startswith(b"mat") for n in n2]  # accents ignorés
         self.assertEqual(debut, sorted(debut, reverse=True))
         # beaucoup de familles et de sous-genres : des places restent aux artistes, 12 lignes en tout
         p.fill("#q", "rock")

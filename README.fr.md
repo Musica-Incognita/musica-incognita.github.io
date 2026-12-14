@@ -10,9 +10,9 @@ Un site statique pour **découvrir des styles musicaux** : pour chaque sous-genr
 coldwave, blackgaze…), les artistes incontournables ; pour chaque artiste, **les albums par lesquels commencer** et des
 **liens vers des artistes et des scènes voisines**.
 
-Ce n'est ni un lecteur ni un catalogue exhaustif : une sélection à parcourir, avec pour chaque album un lien de
+Ce n'est ni un lecteur ni un catalogue exhaustif : une sélection à parcourir (moins de 40 artistes par sous-genre), avec pour chaque album un lien de
 recherche « Écouter » (Tidal, Spotify, YouTube Music, Apple Music, Amazon Music ou Deezer, choisi une fois et retenu,
-modifiable dans les paramètres). Environ 6 300 artistes, 495 sous-genres répartis en 21 familles, 184 pays ; interface
+modifiable dans les paramètres). Environ 6 000 artistes, 505 sous-genres répartis en 21 familles, 184 pays ; interface
 en anglais (par défaut), en espagnol et en français.
 
 ## Utilisation
@@ -22,7 +22,8 @@ aperçu quand on partage le lien.
 
 - **Filtres** : pays, composition (♀ féminin, ♀♂ mixte, ♂ masculin, ⚲ non binaire), album classé ★, décennie de
   l'album, styles. Plusieurs valeurs d'un filtre se combinent en OU, les filtres entre eux en ET ; ils restent dans
-  l'adresse.
+  l'adresse. Les résultats sont groupés par famille, puis par sous-genre, les plus représentés d'abord, en bandeaux qui se
+  replient et se déplient.
 - **Navigation** : arbre des styles à gauche (les noms ouvrent les pages, les cases filtrent ; tiroir sur mobile),
   familles de l'accueil, liens de chaque page, classement agrégé (`/ranking/`) dans l'en-tête.
 - **Recherche** (touche `/`) : artistes, sous-genres, familles. **Artiste au hasard** : un artiste de toute la base.
@@ -60,7 +61,7 @@ n'est pas versionné.
 src/                 pages, style (tokens du design system), code ; src/static/ : fichiers copiés tels quels
 data/                seeds (sélection éditoriale), i18n, caches, rapports de contrôle
 scripts/             make (point d'entrée), build, check, enrich, charts, logo, icons, og, worldmap, catalogue,
-                     api, captures, verify_live, server
+                     api, captures, verify_live, server, chrome
 tests/               tests unitaires ; tests/navigateur/ : tests d'interface (Playwright)
 docs/                données, design system, captures ; en anglais (X.md) et en français (X.fr.md)
 ```

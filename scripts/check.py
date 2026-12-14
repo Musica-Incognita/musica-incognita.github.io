@@ -36,6 +36,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
+import chrome  # noqa: E402
 from server import served  # noqa: E402
 FOOTER = 'Made with <span class="heart" aria-label="love">♥</span> and Claude Code'
 
@@ -68,7 +69,6 @@ FAST_ROUTES = ["/?lang=fr", "/artist/the-beatles/?lang=fr", "/ranking/?lang=en",
 FAST_TESTS = ["test_contrastes.", "test_mobile.", "test_interface.Interface.test_fiche_artiste_sans_defilement",
               "test_interface.Interface.test_liens_des_familles", "test_interface.Interface.test_artistes_proches"]
 JOBS = min(4, os.cpu_count() or 1)  # navigateurs lancés en même temps
-CHROME = ["chromium", "--headless=new", "--disable-gpu", "--no-sandbox", "--hide-scrollbars"]
 
 
 def site_dir(base):
@@ -163,6 +163,9 @@ def data_checks():
     print(f"  albums du classement agrégé absents de leur fiche : {', '.join(miss) or 'aucun'}")
     empty = [a["id"] for a in db["artists"] if not a["albums"]]
     print(f"  artistes sans album : {', '.join(empty) or 'aucun'}")
+    from build import SUB_LIMIT, crowded
+    big = crowded(db["subgenres"])
+    print(f"  sous-genres de {SUB_LIMIT} artistes ou plus : {', '.join(big) or 'aucun'}")
     # crédits de classement qu'aucune fiche n'accueille : le rapport doit rester vide, hors compilations
     absent = [l.split("\t")[0] for l in (ROOT / "data" / "reports" / "charts-artistes-absents.tsv").read_text(encoding="utf-8").splitlines()
               if l.strip() and not re.search(r"various|compil|soundtrack|bande originale", l, re.I)]
@@ -175,7 +178,7 @@ def data_checks():
         no_en += [f"{f.stem}: {l['id']}" for l in db["charts"]["lists"] if l["id"] not in tr["charts"]
                   and re.search(r"\b(des|vote|ventes|lecteurs|siècle|meilleures)\b", l["name"] + " " + l["short"], re.I)]
     print(f"  traductions manquantes (pays, classements) : {', '.join(no_en) or 'aucune'}")
-    return not (miss or empty or absent or no_en)
+    return not (miss or empty or big or absent or no_en)
 
 
 def unit_tests():
@@ -251,7 +254,7 @@ def unpack_check(site, base):
     page.write_text(f'<!DOCTYPE html><meta charset="utf-8"><body><script src="assets/{db_js.name}"></script><script>{src}\n'
                     "document.body.textContent = JSON.stringify(unpack(window.MI_DB));</script>", encoding="utf-8")
     try:
-        out = subprocess.run(CHROME + ["--virtual-time-budget=5000", "--dump-dom", f"{base}/{page.name}"], capture_output=True, text=True).stdout
+        out = chrome.run("--virtual-time-budget=5000", "--dump-dom", f"{base}/{page.name}", capture_output=True, text=True).stdout
     finally:
         page.unlink()
     got = json.loads(H.unescape(re.search(r"<body>(.*)</body>", out, re.S).group(1)))
@@ -353,7 +356,7 @@ def strip_dom(html):
 
 
 def dom(base, route):
-    out = subprocess.run(CHROME + ["--virtual-time-budget=5000", "--dump-dom", base + route], capture_output=True, text=True)
+    out = chrome.run("--virtual-time-budget=5000", "--dump-dom", base + route, capture_output=True, text=True)
     return strip_dom(out.stdout)
 
 
@@ -362,8 +365,8 @@ def js_errors(base, routes):
     adresses à risque ; liens internes restés en #/… (fixLinks() les écrit en vrais chemins)."""
     print("== Erreurs JavaScript et adresses à risque")
     bad = 0
-    load = lambda r: subprocess.run(CHROME + ["--enable-logging=stderr", "--v=0", "--virtual-time-budget=5000", "--dump-dom",
-                                              base + r], capture_output=True, text=True)
+    load = lambda r: chrome.run("--enable-logging=stderr", "--v=0", "--virtual-time-budget=5000", "--dump-dom", base + r,
+                                capture_output=True, text=True)
     with ThreadPoolExecutor(JOBS) as pool:
         outs = list(pool.map(load, routes))
     for r, out in zip(routes, outs):
@@ -382,8 +385,8 @@ def js_errors(base, routes):
 
 
 def shot(base, size, flags, route, png):
-    subprocess.run(CHROME + ["--virtual-time-budget=6000", f"--window-size={size}", *flags.split(),
-                             f"--screenshot={png}", base + route], capture_output=True)
+    chrome.run("--virtual-time-budget=6000", f"--window-size={size}", *flags.split(), f"--screenshot={png}", base + route,
+               capture_output=True)
 
 
 def diff_shots(a, b):

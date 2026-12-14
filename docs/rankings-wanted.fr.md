@@ -9,7 +9,7 @@ classement »). L'historique des recherches et des intégrations reste dans git.
 ## Couverture par famille
 
 Part des albums affichés qui figurent dans au moins un classement, par famille (famille = celle du premier
-sous-genre de l'artiste), au 2026-12-12 (26 classements ; classement agrégé : 1 000 albums, dont 996 rattachés à une
+sous-genre de l'artiste), au 2026-12-14 (26 classements ; classement agrégé : 1 000 albums, dont 996 rattachés à une
 fiche) :
 
 | Famille | Artistes | Albums | Albums classés | Part | Dans le classement agrégé |
@@ -18,23 +18,23 @@ fiche) :
 | Musique classique | 69 | 98 | 0 | 0 % | 0 |
 | Moyen-Orient, Maghreb & Asie | 337 | 382 | 5 | 1 % | 0 |
 | Drum & bass | 88 | 125 | 3 | 2 % | 0 |
-| Chanson & pop francophone | 105 | 192 | 11 | 6 % | 7 |
-| Afrique | 158 | 218 | 17 | 8 % | 5 |
-| Musiques d'Europe | 654 | 725 | 84 | 12 % | 0 |
+| Chanson & pop francophone | 110 | 208 | 11 | 5 % | 7 |
+| Afrique | 159 | 219 | 17 | 8 % | 5 |
+| Musiques d'Europe | 565 | 640 | 84 | 13 % | 0 |
 | Blues | 97 | 150 | 21 | 14 % | 7 |
 | Bass music | 80 | 111 | 21 | 19 % | 9 |
 | Classique moderne, expérimental & BO | 158 | 266 | 54 | 20 % | 15 |
-| Metal | 475 | 753 | 184 | 24 % | 28 |
-| Amérique latine | 403 | 579 | 151 | 26 % | 23 |
-| Électronique | 401 | 606 | 169 | 28 % | 53 |
+| Metal | 477 | 755 | 184 | 24 % | 28 |
+| Pop | 711 | 1087 | 266 | 24 % | 120 |
+| Électronique | 411 | 630 | 169 | 27 % | 53 |
+| Amérique latine | 339 | 511 | 142 | 28 % | 23 |
 | Jazz | 288 | 503 | 144 | 29 % | 32 |
-| Pop | 813 | 1203 | 349 | 29 % | 117 |
 | Soul, R&B & funk | 276 | 496 | 144 | 29 % | 83 |
 | Reggae & Caraïbes | 146 | 205 | 64 | 31 % | 10 |
-| Punk | 316 | 471 | 174 | 37 % | 94 |
+| Punk | 317 | 472 | 174 | 37 % | 94 |
 | Hip-hop | 421 | 643 | 255 | 40 % | 123 |
-| Rock | 632 | 1246 | 502 | 40 % | 301 |
-| Country & folk | 310 | 510 | 221 | 43 % | 89 |
+| Rock | 600 | 1197 | 498 | 42 % | 297 |
+| Country & folk | 313 | 515 | 223 | 43 % | 90 |
 
 Pour recalculer ce tableau : lire `data/db.json` (après `build.py`), compter par famille les albums qui ont un
 champ `c` (classements), et les albums de `charts.albums` par famille de leur artiste.

@@ -52,9 +52,17 @@
    "Blues rock",
    "El blues de Chicago a todo volumen en manos de guitar heroes británicos y estadounidenses."
   ],
-  "hard-rock": [
-   "Hard rock",
+  "70s-hard-rock": [
+   "Hard rock de los 70",
    "Riffs masivos, volumen, virtuosismo: el puente entre el blues rock y el heavy metal."
+  ],
+  "80s-90s-hard-rock": [
+   "Hard rock de los 80 y 90",
+   "De AC/DC a Guns N' Roses: estribillos de estadio, guitarras afiladas y gran producción."
+  ],
+  "2000s-2020s-hard-rock": [
+   "Hard rock 2000-2025",
+   "El regreso del gran riff: nuevos grupos fieles a los 70 y supergrupos de veteranos."
   ],
   "glam-rock": [
    "Glam rock",
@@ -64,9 +72,17 @@
    "Classic rock estadounidense",
    "Heartland rock, AOR y canción estadounidense de los setenta."
   ],
-  "progressive-rock": [
-   "Rock progresivo",
+  "classic-progressive-rock": [
+   "Rock progresivo clásico",
    "Temas de duración épica, influencias clásicas y de jazz, virtuosismo y álbumes conceptuales."
+  ],
+  "european-progressive-rock": [
+   "Rock progresivo europeo",
+   "El progresivo del continente, sobre todo neerlandés: flauta, órgano y clásicos revisitados, de Focus a Omega."
+  ],
+  "modern-progressive-rock": [
+   "Rock progresivo moderno",
+   "Del neoprogresivo de Marillion a Porcupine Tree y Riverside: el género después de su edad de oro."
   ],
   "canterbury-scene": [
    "Escena de Canterbury",
@@ -196,9 +212,13 @@
    "Indie rock de los 2000",
    "La edad de oro de Pitchfork: fanfarrias, coros y lirismo."
   ],
-  "contemporary-indie-rock": [
-   "Indie rock contemporáneo",
-   "La generación de cantautoras que hoy lidera el indie rock."
+  "2010s-2020s-indie-singer-songwriters": [
+   "Cantautores indie 2010-2025",
+   "De Mitski a Phoebe Bridgers y Kurt Vile: las plumas solistas del rock indie, entre confidencias y guitarras."
+  ],
+  "2010s-2020s-indie-rock-bands": [
+   "Bandas de indie rock 2010-2025",
+   "Big Thief, The War on Drugs, Alt-J: las bandas que mantienen vivo el rock indie desde los años 2010."
   ],
   "neo-psychedelia": [
    "Neopsicodelia",
@@ -732,9 +752,21 @@
    "Pop experimental e indie pop de los 2000",
    "Animal Collective, Dirty Projectors, Deerhunter: un indie pop aventurero."
   ],
-  "pop-2000-2025": [
-   "Pop 2000-2025",
-   "El pop mainstream contemporáneo y sus grandes compositoras."
+  "90s-pop": [
+   "Pop de los 90",
+   "Grandes voces, reinas del pop, girl groups y boy bands: el pop de la década del CD."
+  ],
+  "2000s-pop": [
+   "Pop de los 2000",
+   "De Britney Spears a Lady Gaga: pop de club, R&B y productores estrella."
+  ],
+  "2010s-pop": [
+   "Pop de los 2010",
+   "Rihanna, Adele, Taylor Swift, Lorde: el pop en la era del streaming y sus grandes compositoras."
+  ],
+  "2020s-pop": [
+   "Pop de los 2020",
+   "Dua Lipa, Olivia Rodrigo, Charli XCX: regreso del disco, confesiones y pop de club."
   ],
   "k-pop": [
    "K-pop",
@@ -980,9 +1012,17 @@
    "New age y música celta",
    "Colchones, arpas, coros etéreos: Enya, Mike Oldfield y el ambient para el gran público."
   ],
-  "pop-rock-singer-songwriters": [
-   "Cantautores pop y rock (80-2020)",
-   "Grandes autores y voces solistas más allá de las escenas indie."
+  "80s-singer-songwriters": [
+   "Cantautores de los 80",
+   "De Kate Bush a Tracy Chapman: personalidades fuertes, canciones de autor y primeros discos en solitario."
+  ],
+  "90s-singer-songwriters": [
+   "Cantautores de los 90",
+   "Jeff Buckley, Beck, Sheryl Crow: guitarras, confidencias y plumas singulares de los 90."
+  ],
+  "2000s-2020s-singer-songwriters": [
+   "Cantautores 2000-2025",
+   "De Rufus Wainwright a Lana Del Rey: las grandes plumas en solitario del siglo XXI."
   ],
   "new-orleans-rhythm-blues": [
    "Rhythm & blues de Nueva Orleans",
@@ -1890,7 +1930,7 @@
   ],
   "argentine-rock-rock-nacional": [
    "Rock argentino (rock nacional)",
-   "El rock cantado en español nacido en Buenos Aires: psicodelia, blues, progresivo, punk y heavy, luego rock de estadio y alternativo."
+   "El rock cantado en español nacido en Buenos Aires: psicodelia, blues, progresivo, new wave y punk, luego rock alternativo."
   ],
   "brazilian-rock": [
    "Rock brasileño (Jovem Guarda y BRock)",
@@ -1914,7 +1954,7 @@
   ],
   "danish-pop-rock": [
    "Pop y rock daneses",
-   "Del rock en danés de Gasolin' y Kim Larsen al punk de Sort Sol, el indie de Mew e Iceage y el pop electrónico actual."
+   "Del rock en danés de Gasolin' y Kim Larsen al punk de Sort Sol, el indie de Mew y The Raveonettes y el pop electrónico actual."
   ],
   "polish-rock-pop": [
    "Rock y pop polacos",
