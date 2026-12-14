@@ -123,10 +123,10 @@ class Navigation(PageTest):
         self.open("/artist/george-harrison/?lang=fr")
         self.assertEqual(set(noms()[:2]), {"the-beatles", "traveling-wilburys"})
         self.assertLessEqual(solos - {"george-harrison"}, set(noms()[2:8]))
-        # David Gilmour : Pink Floyd, les quatre autres, puis d'autres artistes de rock progressif
+        # David Gilmour : Pink Floyd, les autres membres qui ont une fiche, puis d'autres artistes de rock progressif
         self.open("/artist/david-gilmour/?lang=fr")
         self.assertEqual(noms()[0], "pink-floyd")
-        self.assertEqual(set(noms()[1:5]), {"roger-waters", "syd-barrett", "nick-mason", "richard-wright"})
+        self.assertEqual(set(noms()[1:3]), {"roger-waters", "syd-barrett"})
         self.assertGreaterEqual(len(noms()), 8)
         self.open("/artist/george-harrison/?lang=fr")
         expect(p.locator("#simList li", has=p.locator('a[href="/artist/the-beatles/"]'))).to_have_attribute(

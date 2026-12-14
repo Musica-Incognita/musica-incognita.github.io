@@ -1,8 +1,8 @@
 {
 "site": {
-"subgenres": 500,
-"artists": 6106,
-"albums": 9401,
+"subgenres": 504,
+"artists": 6080,
+"albums": 9363,
 "countries": 184
 },
 "families": {
@@ -17,7 +17,9 @@
 "jam-bands",
 "roots-rock",
 "southern-rock",
-"hard-rock",
+"70s-hard-rock",
+"80s-90s-hard-rock",
+"2000s-2020s-hard-rock",
 "glam-rock",
 "art-rock",
 "american-classic-rock",
@@ -25,10 +27,12 @@
 "pub-rock",
 "funk-rock",
 "jazz-rock",
-"progressive-rock",
+"classic-progressive-rock",
+"european-progressive-rock",
 "canterbury-scene",
 "italian-progressive-rock",
 "zeuhl-french-prog",
+"modern-progressive-rock",
 "krautrock",
 "space-rock",
 "experimental-rock-avant-rock",
@@ -58,7 +62,7 @@
 "2000s-indie-rock",
 "contemporary-indie-rock"
 ],
-"artists": 660
+"artists": 632
 },
 "punk": {
 "subs": [

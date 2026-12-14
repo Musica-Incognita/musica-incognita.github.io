@@ -52,9 +52,17 @@
    "Blues rock",
    "Chicago blues played loud by British and American guitar heroes."
   ],
-  "hard-rock": [
-   "Hard rock",
+  "70s-hard-rock": [
+   "70s hard rock",
    "Massive riffs, volume, virtuosity: the bridge between blues rock and heavy metal."
+  ],
+  "80s-90s-hard-rock": [
+   "80s-90s hard rock",
+   "From AC/DC to Guns N' Roses: stadium choruses, sharp guitars and big production."
+  ],
+  "2000s-2020s-hard-rock": [
+   "Hard rock 2000-2025",
+   "The return of the big riff: new bands faithful to the 70s and veterans' supergroups."
   ],
   "glam-rock": [
    "Glam rock",
@@ -64,9 +72,17 @@
    "American classic rock",
    "Heartland rock, AOR and American songwriting of the seventies."
   ],
-  "progressive-rock": [
-   "Progressive rock",
+  "classic-progressive-rock": [
+   "Classic progressive rock",
    "Epic-length tracks, classical and jazz influences, virtuosity and concept albums."
+  ],
+  "european-progressive-rock": [
+   "European progressive rock",
+   "Progressive rock from the continent, mostly Dutch: flute, organ and reworked classics, from Focus to Omega."
+  ],
+  "modern-progressive-rock": [
+   "Modern progressive rock",
+   "From Marillion's neo-prog to Porcupine Tree and Riverside: the genre after its golden age."
   ],
   "canterbury-scene": [
    "Canterbury scene",

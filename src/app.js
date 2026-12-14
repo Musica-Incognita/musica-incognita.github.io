@@ -489,7 +489,7 @@ function apiPage() {
   const ends = [
     ['index.json', T('api.endpoint_index')],
     ['families/rock.json', T('api.endpoint_family'), '/api/families/<id>.json'],
-    ['subgenres/hard-rock.json', T('api.endpoint_subgenre'), '/api/subgenres/<id>.json'],
+    ['subgenres/70s-hard-rock.json', T('api.endpoint_subgenre'), '/api/subgenres/<id>.json'],
     ['artists/the-beatles.json', T('api.endpoint_artist'), '/api/artists/<id>.json'],
     ['ranking.json', T('api.endpoint_ranking')]];
   const fields = [

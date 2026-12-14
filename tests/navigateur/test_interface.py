@@ -559,7 +559,7 @@ class Interface(PageTest):
         expect(self.h2()).to_have_text("Pink Floyd")
         self.assertEqual(bandeau(), hauteur)
         self.assertEqual(set(sous.locator("a").all_text_contents()),
-                         {"David Gilmour", "Roger Waters", "Syd Barrett", "Nick Mason", "Richard Wright"})
+                         {"David Gilmour", "Roger Waters", "Syd Barrett"})
         self.open("/artist/nick-drake/?lang=fr")
         expect(sous).to_have_text("")
         self.assertEqual(bandeau(), hauteur)
