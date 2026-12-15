@@ -11,6 +11,7 @@ Fewer artists, better chosen: every subgenre now has fewer than 30.
 
 - Ukrainian rock & pop reduced from 38 to 25 artists, Russian & Soviet rock from 31 to 20, Swedish pop & rock from 37 to 24, Dutch pop & rock from 30 to 22; Okean Elzy is now listed with the Ukrainian artists, Jan Johansson, Lars Gullin and Monica Zetterlund with jazz.
 - Italian rock reduced from 36 to 25 artists, Italian song from 31 to 23, based on Rolling Stone Italia's ranking.
+- Turkish pop & rock reduced from 37 to 24 artists, Chilean rock from 31 to 22.
 
 ## 3.3.0 (2026-12-14)
 

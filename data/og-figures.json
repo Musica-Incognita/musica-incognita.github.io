@@ -1,8 +1,8 @@
 {
 "site": {
 "subgenres": 505,
-"artists": 5956,
-"albums": 9230,
+"artists": 5934,
+"albums": 9208,
 "countries": 184
 },
 "families": {
@@ -501,7 +501,7 @@
 "flamenco-nuevo-flamenco",
 "reggaeton-urbano-latino"
 ],
-"artists": 346
+"artists": 337
 },
 "africa": {
 "subs": [
@@ -551,7 +551,7 @@
 "vietnamese-song-tan-nhac",
 "hawaii-indigenous-oceania"
 ],
-"artists": 338
+"artists": 325
 },
 "modern-classical-experimental": {
 "subs": [

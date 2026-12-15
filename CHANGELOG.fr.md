@@ -11,6 +11,7 @@ Moins d'artistes, mieux choisis : chaque sous-genre en a désormais moins de 30.
 
 - Rock & pop ukrainiens réduit de 38 à 25 artistes, rock russe & soviétique de 31 à 20, pop & rock suédois de 37 à 24, pop & rock néerlandais de 30 à 22 ; Okean Elzy est désormais avec les artistes ukrainiens, Jan Johansson, Lars Gullin et Monica Zetterlund avec le jazz.
 - Rock italien réduit de 36 à 25 artistes, chanson italienne de 31 à 23, d'après le classement de Rolling Stone Italia.
+- Pop & rock turcs réduits de 37 à 24 artistes, rock chilien de 31 à 22.
 
 ## 3.3.0 (2026-12-14)
 
