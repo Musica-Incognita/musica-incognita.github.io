@@ -312,10 +312,6 @@
   "q": "Q5444084",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
- "ffs": {
-  "mbid": "6b4fbe0d-c8ea-451c-9fe1-afcb90f5e605",
-  "note": "supergroupe ; MusicBrainz le dit américain (membres de plusieurs pays), pays des seeds gardé"
- },
  "filter": {
   "not_members": ["john-5"],
   "note": "John 5 (2008) : passage court, aucun album enregistré comme membre du groupe"

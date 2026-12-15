@@ -14,6 +14,7 @@ Fewer artists, better chosen: every subgenre now has fewer than 30.
 - Turkish pop & rock reduced from 37 to 24 artists, Chilean rock from 31 to 22.
 - Seven new subgenres, from splits: Korean rock & blues and Korean indie rock (Hongdae), next to Korean folk and Korean pop & ballads; 2000s British indie rock, next to its North American counterpart; Cantopop, next to Mandopop; Raï, next to Chaâbi, Kabyle & Maghreb music; Mathcore, next to Metalcore; 2000s Scandinavian indie pop. 13 artists removed.
 - The six renamed subgenres change address; the old ones lead to the 404 page.
+- Alt-country & americana, indie folk, art pop and alternative R&B: nine artists cited by no ranking removed, mostly solo careers and supergroups.
 
 ## 3.3.0 (2026-12-14)
 

@@ -173,7 +173,6 @@ Margo Price | US | f | Midwest Farmer's Daughter (2016)
 Orville Peck | CA | m | Pony (2019)
 Brandi Carlile | US | f | By the Way, I Forgive You (2018); The Story (2007)
 Ryan Adams | US | | Heartbreaker (2000); Gold (2001)
-Whiskeytown | US | fx | Strangers Almanac (1997)
 Mary Gauthier | US | f | Mercy Now (2005)
 Sierra Ferrell | US | f | Long Time Coming (2021); Trail of Flowers (2024)
 Bonnie "Prince" Billy | US | | * solo
@@ -183,11 +182,8 @@ Jenny Lewis | US | f | * solo
 MJ Lenderman | US | | * solo
 Purple Mountains | US | | * groupe
 Tyler Childers | US | | * solo
-John Butler Trio | AU | m | Sunrise Over Sea (2004); Grand National (2007); April Uprising (2010)
 Steve Earle | US | | Guitar Town (1986); Copperhead Road (1988); Townes (2009)
-Levon Helm | US | | Dirt Farmer (2007); Electric Dirt (2009); Ramble at the Ryman (2011, live)
 Ry Cooder | US | | Paradise and Lunch (1974); Chicken Skin Music (1976); Paris, Texas (1985, BO)
-Lydia Loveless | US | f | Real (2016); Somewhere Else (2014)
 Iris DeMent | US | f | * solo
 The Highwomen | US | | * groupe
 
@@ -360,7 +356,6 @@ Laura Marling | GB | f | Once I Was an Eagle (2013); I Speak Because I Can (2010
 Adrianne Lenker | US | f | Songs (2020); Bright Future (2024)
 Julia Jacklin | AU | f | Crushing (2019); Don't Let the Kids Win (2016)
 Weyes Blood | US | f | Titanic Rising (2019); And in the Darkness, Hearts Aglow (2022)
-Philip Selway | GB | m | Familial (2010); Weatherhouse (2014); Strange Dance (2023)
 José González | SE | | Veneer (2003); In Our Nature (2007)
 Joan Shelley | US | f | Joan Shelley (2017)
 Aldous Harding | NZ | f | Designer (2019); Party (2017)
@@ -379,7 +374,6 @@ Mumford & Sons | GB | m | Sigh No More (2009); Babel (2012); Wilder Mind (2015)
 Sarah Jarosz | US | f | Undercurrent (2016); World on the Ground (2020)
 Nina Nastasia | US | f | Dogs (2000); Run to Ruin (2003)
 Rae Spoon | CA | nb | superioryouareinferior (2008); My Prairie Home (2013)
-Monsters of Folk | US | m | Monsters of Folk (2009) [groupe] > Bright Eyes, My Morning Jacket
 
 ## Chamber folk | chamber-folk | 2005-2013 | Le folk intime enrichi de cordes, de harpe et de piano.
 @Joanna Newsom

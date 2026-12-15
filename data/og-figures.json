@@ -1,8 +1,8 @@
 {
 "site": {
 "subgenres": 512,
-"artists": 5921,
-"albums": 9193,
+"artists": 5912,
+"albums": 9175,
 "countries": 184
 },
 "families": {
@@ -308,7 +308,7 @@
 "alternative-rnb",
 "soul-revival"
 ],
-"artists": 283
+"artists": 282
 },
 "jazz": {
 "subs": [
@@ -390,7 +390,7 @@
 "indie-folk",
 "chamber-folk"
 ],
-"artists": 322
+"artists": 316
 },
 "pop": {
 "subs": [
@@ -445,7 +445,7 @@
 "thai-pop-rock",
 "v-pop-vietnamese-indie"
 ],
-"artists": 736
+"artists": 734
 },
 "french-chanson-pop": {
 "subs": [

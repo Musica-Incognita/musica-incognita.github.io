@@ -14,6 +14,7 @@ Moins d'artistes, mieux choisis : chaque sous-genre en a désormais moins de 30.
 - Pop & rock turcs réduits de 37 à 24 artistes, rock chilien de 31 à 22.
 - Sept nouveaux sous-genres, issus de découpages : Rock & blues coréens et Rock indé coréen (Hongdae), à côté de Folk coréen et de Pop & ballades coréennes ; Indie rock britannique 2000s, à côté de son pendant nord-américain ; Cantopop, à côté de Mandopop ; Raï, à côté de Chaâbi, kabyle & musiques du Maghreb ; Mathcore, à côté de Metalcore ; Indie pop scandinave 2000s. 13 artistes retirés.
 - Les six sous-genres renommés changent d'adresse ; les anciennes mènent à la page 404.
+- Alt-country & americana, indie folk, art pop et R&B alternatif : neuf artistes cités par aucun classement retirés, surtout des carrières solo et des supergroupes.
 
 ## 3.3.0 (2026-12-14)
 
