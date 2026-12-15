@@ -81,21 +81,21 @@ applyLang();
 const loadLang = l => window.MI_I18N[l] ? Promise.resolve() : new Promise((ok, ko) => {
   const e = document.createElement('script'); e.src = BOOT.langs[l].src; e.onload = ok; e.onerror = ko; document.head.append(e); });
 // une couleur par famille (intercalaires du bac à disques), reprise sur ses pages, pensée colonne par colonne :
-// 1re colonne, du rouge à l'indigo : rock rouge, hard rock & heavy metal sang de bœuf (entre le
+// 1re colonne, du rouge à l'indigo : rock rouge, hard rock & heavy metal bordeaux (entre le
 //   rouge et le noir), metal noir, punk orange, blues bleu, jazz indigo foncé (à mi-chemin du blues et de
 //   la soul), country & folk bleu jean ;
 // 2e colonne, rose, violet, marron et jaune : pop rose, chanson francophone magenta, soul & funk violet, électronique jaune, drum & bass jaune-vert,
 //   bass music olive, Hip-Hop, Rap, R&B marron ;
 // 3e colonne, du vert au turquoise : Afrique vert, Amérique latine émeraude, reggae turquoise, Europe bleu canard,
-//   Moyen-Orient & Asie pétrole, classique moderne ardoise, musique classique beige.
-// tone : ton calculé (noir, sang de bœuf, marron, bleu jean, olive, pétrole, ardoise, beige) au lieu d'une couleur vive ; light : aplat clair imposé ;
+//   Moyen-Orient & Asie pétrole, classique moderne gris, musique classique beige.
+// tone : ton calculé (noir, bordeaux, marron, bleu jean, olive, pétrole, gris, beige) au lieu d'une couleur vive ; light : aplat clair imposé ;
 // l : clarté imposée (texte clair et aplat).
-const FAM_COLOR = { rock: { h: 25 }, 'hard-rock-heavy-metal': { h: 25, tone: 'oxblood' }, metal: { h: 0, tone: 'black' }, punk: { h: 50 }, 'country-folk': { h: 250, tone: 'denim' },
+const FAM_COLOR = { rock: { h: 25 }, 'hard-rock-heavy-metal': { h: 20, tone: 'burgundy' }, metal: { h: 0, tone: 'black' }, punk: { h: 50 }, 'country-folk': { h: 250, tone: 'denim' },
   'soul-funk': { h: 308 }, jazz: { h: 286, l: .42 }, blues: { h: 264 },
   pop: { h: 352, light: true }, 'french-chanson-pop': { h: 328 }, electronic: { h: 95 }, 'drum-bass': { h: 112 },
   'bass-music': { h: 105, tone: 'olive' }, 'hip-hop-rap-rnb': { h: 55, tone: 'brown' },
   africa: { h: 146 }, 'latin-america': { h: 165 }, 'reggae-caribbean': { h: 190 }, 'european-music': { h: 212 },
-  'middle-east-maghreb-asia': { h: 195, tone: 'petrol' }, 'modern-classical-experimental': { h: 235, tone: 'slate' },
+  'middle-east-maghreb-asia': { h: 195, tone: 'petrol' }, 'modern-classical-experimental': { h: 0, tone: 'grey' },
   'classical-music': { h: 80, tone: 'ivory' } };
 const FAMC = Object.fromEntries(DB.families.map((f, i) => [f.id, FAM_COLOR[f.id] || { h: (i * 137) % 360 }]));
 // chroma la plus forte que l'écran sRGB peut afficher pour cette clarté et cette teinte (couleurs vives sans écrêtage)
@@ -115,10 +115,10 @@ const bestSolid = (h, l0, l1, ok, cap = 1) => { let best = null; for (let l = l0
 const solid = (h, preferLight) => { const green = h >= 120 && h <= 235, dark = bestSolid(h, .40, .60, y => 1.05 / (y + .05) >= 5), light = green ? bestSolid(h, .66, .80, y => (y + .05) / .0587 >= 7, .15) : bestSolid(h, .66, .90, y => (y + .05) / .0587 >= 7);
   const useLight = light && (preferLight || ((!dark || light.c >= .8 * dark.c) && !(h >= 240 && h <= 300)));
   const p = useLight ? light : dark; return { css: `oklch(${p.l} ${p.c.toFixed(3)} ${h})`, ink: useLight }; };
-// tons : noir (metal), sang de bœuf (hard rock & heavy metal : fonds à demi teintés, k), marron (Hip-Hop, Rap, R&B), bleu jean (country), olive (bass music), pétrole (Moyen-Orient), ardoise (classique moderne), beige (musique classique : aplat beige sous texte foncé, assez soutenu en clair pour se détacher du fond --f-2, texte et filets taupe) ; l'aplat noir s'éclaircit un peu en thème sombre pour rester visible
+// tons : noir (metal), bordeaux (hard rock & heavy metal : fonds un peu moins teintés, k), marron (Hip-Hop, Rap, R&B), bleu jean (country), olive (bass music), pétrole (Moyen-Orient), gris (classique moderne), beige (musique classique : aplat beige sous texte foncé, assez soutenu en clair pour se détacher du fond --f-2, texte et filets taupe) ; l'aplat noir s'éclaircit un peu en thème sombre pour rester visible
 const TONES = { black: h => ({ fcl: 'oklch(.30 0 0)', fcd: 'oklch(.84 0 0)', fsl: 'oklch(.20 0 0)', fsd: 'oklch(.34 0 0)' }),
-  oxblood: h => ({ fcl: `oklch(.37 .125 ${h})`, fcd: `oklch(.74 .10 ${h})`, fsl: `oklch(.32 .11 ${h})`, fsd: `oklch(.37 .12 ${h})`, k: .5 }),
-  slate: h => ({ fcl: `oklch(.45 .05 ${h})`, fcd: `oklch(.80 .04 ${h})`, fsl: `oklch(.46 .05 ${h})`, fsd: `oklch(.46 .05 ${h})` }),
+  burgundy: h => ({ fcl: `oklch(.42 .155 ${h})`, fcd: `oklch(.75 .12 ${h})`, fsl: `oklch(.39 .148 ${h})`, fsd: `oklch(.41 .15 ${h})`, k: .75 }),
+  grey: h => ({ fcl: 'oklch(.47 0 0)', fcd: 'oklch(.77 0 0)', fsl: 'oklch(.53 0 0)', fsd: 'oklch(.53 0 0)' }),
   denim: h => ({ fcl: `oklch(.46 .10 ${h})`, fcd: `oklch(.77 .09 ${h})`, fsl: `oklch(.53 .105 ${h})`, fsd: `oklch(.53 .105 ${h})` }),
   olive: h => ({ fcl: `oklch(.45 .09 ${h})`, fcd: `oklch(.80 .10 ${h})`, fsl: `oklch(.45 .09 ${h})`, fsd: `oklch(.45 .09 ${h})` }),
   ivory: h => ({ fcl: `oklch(.50 .045 ${h})`, fcd: `oklch(.88 .035 ${h})`, fsl: `oklch(.84 .06 ${h})`, fsd: `oklch(.88 .035 ${h})`, ink: true }),

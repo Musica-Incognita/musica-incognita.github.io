@@ -109,7 +109,7 @@ attribute is used.
   greens and cyans (120 to 235°), the light fill is limited to a lightness of 0.80 and a chroma of 0.15, to avoid a
   fluorescent effect. A family can force the light fill (`light: true`, as pop does)
   or its lightness, text and fill alike (`l`, as jazz does: 0.42, darker, halfway between blues and soul);
-- some families use a fixed **tone** rather than a vivid colour (`TONES`): black (metal), oxblood (hard rock & heavy metal, between the red of rock and the black of metal; half-tinted backgrounds), brown (Hip-Hop, Rap, R&B), denim blue (country & folk), olive (bass music), petrol (Middle East), slate (modern classical), beige (classical
+- some families use a fixed **tone** rather than a vivid colour (`TONES`): black (metal), burgundy (hard rock & heavy metal, between the red of rock and the black of metal; slightly less tinted backgrounds), brown (Hip-Hop, Rap, R&B), denim blue (country & folk), olive (bass music), petrol (Middle East), grey (modern classical, lighter than the black of metal), beige (classical
   music: beige fill under dark `--ink` text, taupe text and rules). The black fill gets slightly lighter in the dark
   theme;
 - links in a family's colour are in medium weight (`--fw-medium`), whatever the family, except those in the breadcrumb and the footer.
@@ -132,7 +132,7 @@ Values read in the rendered page (light theme for the fill):
 | Col. | Family | Id | Hue | Type | Light text `--fcl` | Dark text `--fcd` | Fill `--fsl` | Text on the fill |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Rock | `rock` | 25° | vivid | `oklch(0.49 0.193 25)` | `oklch(0.75 0.146 25)` | `oklch(0.57 0.224 25)` | white `--on-fc` |
-| 1 | Hard rock & Heavy metal | `hard-rock-heavy-metal` | 25° | “oxblood” tone | `oklch(.37 .125 25)` | `oklch(.74 .10 25)` | `oklch(.32 .11 25)` | white `--on-fc` |
+| 1 | Hard rock & Heavy metal | `hard-rock-heavy-metal` | 20° | “burgundy” tone | `oklch(.42 .155 20)` | `oklch(.75 .12 20)` | `oklch(.39 .148 20)` | white `--on-fc` |
 | 1 | Metal | `metal` | 0° | “black” tone | `oklch(.30 0 0)` | `oklch(.84 0 0)` | `oklch(.20 0 0)` | white `--on-fc` |
 | 1 | Punk | `punk` | 50° | vivid | `oklch(0.49 0.126 50)` | `oklch(0.75 0.161 50)` | `oklch(0.73 0.177 50)` | ink `--ink` |
 | 1 | Blues | `blues` | 264° | vivid | `oklch(0.49 0.210 264)` | `oklch(0.75 0.124 264)` | `oklch(0.49 0.276 264)` | white `--on-fc` |
@@ -150,7 +150,7 @@ Values read in the rendered page (light theme for the fill):
 | 3 | Africa | `africa` | 146° | vivid | `oklch(0.49 0.145 146)` | `oklch(0.75 0.180 146)` | `oklch(0.7 0.150 146)` | ink `--ink` |
 | 3 | Middle East, Maghreb & Asia | `middle-east-maghreb-asia` | 195° | “petrol” tone | `oklch(.45 .08 195)` | `oklch(.80 .08 195)` | `oklch(.45 .085 195)` | white `--on-fc` |
 | 3 | European music | `european-music` | 212° | vivid | `oklch(0.49 0.083 212)` | `oklch(0.75 0.127 212)` | `oklch(0.8 0.135 212)` | ink `--ink` |
-| 3 | Modern classical, Experimental & Soundtracks | `modern-classical-experimental` | 235° | “slate” tone | `oklch(.45 .05 235)` | `oklch(.80 .04 235)` | `oklch(.46 .05 235)` | white `--on-fc` |
+| 3 | Modern classical, Experimental & Soundtracks | `modern-classical-experimental` | 0° | “grey” tone | `oklch(.47 0 0)` | `oklch(.77 0 0)` | `oklch(.53 0 0)` | white `--on-fc` |
 | 3 | Classical music | `classical-music` | 80° | “ivory” tone | `oklch(.50 .045 80)` | `oklch(.88 .035 80)` | `oklch(.84 .06 80)` (dark: `oklch(.88 .035 80)`) | dark `--ink` |
 ## Typography
 
