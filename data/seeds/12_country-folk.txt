@@ -1,6 +1,6 @@
-# Country & folk : sous-genres et artistes (format : docs/data.fr.md, « Format des seeds »).
+# Country & Folk : sous-genres et artistes (format : docs/data.fr.md, « Format des seeds »).
 
-# FAMILY Country & folk
+# FAMILY Country & Folk
 
 ## Old-time & musiques des Appalaches | old-time-appalachian-music | 1928-2025 | Violons, banjos et ballades des montagnes : la musique rurale d'avant la country et son revival.
 @Hazel Dickens & Alice Gerrard

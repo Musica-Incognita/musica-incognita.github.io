@@ -1,6 +1,6 @@
-# Chanson & pop francophone : sous-genres et artistes (format : docs/data.fr.md, « Format des seeds »).
+# Chanson & Pop francophone : sous-genres et artistes (format : docs/data.fr.md, « Format des seeds »).
 
-# FAMILY Chanson & pop francophone
+# FAMILY Chanson & Pop francophone
 
 ## Chanson réaliste & music-hall | chanson-realiste-music-hall | 1930-1960 | Les voix gouailleuses et tragiques du Paris d'avant et d'après-guerre.
 Édith Piaf | FR | f | La Vie en rose (1950, compil); Récital 1961 à l'Olympia (1961, live); Chansons parisiennes (1950, compil)

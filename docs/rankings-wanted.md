@@ -17,24 +17,24 @@ page):
 | Classical music | 69 | 98 | 0 | 0% | 0 |
 | Middle East, Maghreb & Asia | 324 | 369 | 5 | 1% | 0 |
 | Drum & bass | 88 | 125 | 3 | 2% | 0 |
-| French chanson & pop | 110 | 208 | 11 | 5% | 7 |
+| French chanson & Pop | 110 | 208 | 11 | 5% | 7 |
 | Africa | 159 | 219 | 17 | 8% | 5 |
 | European music | 501 | 574 | 64 | 11% | 0 |
 | Blues | 97 | 150 | 21 | 14% | 7 |
 | Bass music | 80 | 111 | 21 | 19% | 9 |
-| Modern classical, experimental & soundtracks | 158 | 266 | 54 | 20% | 15 |
+| Modern classical, Experimental & Soundtracks | 158 | 266 | 54 | 20% | 15 |
 | Pop | 707 | 1093 | 266 | 24% | 120 |
 | Metal | 374 | 579 | 141 | 24% | 19 |
-| Hard rock & heavy metal | 144 | 259 | 65 | 25% | 19 |
+| Hard rock & Heavy metal | 144 | 259 | 65 | 25% | 19 |
 | Electronic | 411 | 630 | 169 | 27% | 53 |
 | Latin America | 330 | 502 | 142 | 28% | 23 |
 | Jazz | 291 | 506 | 145 | 29% | 32 |
-| Soul & funk | 201 | 367 | 106 | 29% | 60 |
+| Soul & Funk | 201 | 367 | 106 | 29% | 60 |
 | Reggae & Caribbean | 146 | 205 | 64 | 31% | 10 |
 | Hip-Hop, Rap, R&B | 550 | 849 | 293 | 35% | 146 |
 | Punk | 317 | 472 | 174 | 37% | 94 |
 | Rock | 558 | 1113 | 476 | 43% | 287 |
-| Country & folk | 307 | 502 | 223 | 44% | 90 |
+| Country & Folk | 307 | 502 | 223 | 44% | 90 |
 
 To compute this table again: read `data/db.json` (after `build.py`), count by family the albums that have a
 `c` field (rankings), and the albums of `charts.albums` by their artist's family.
@@ -51,7 +51,7 @@ To compute this table again: read `data/db.json` (after `build.py`), count by fa
 - **French-language rap**: no acceptable list found (searches of 2026-12-12: Abcdr du Son, Booska-P, Mouv', Les
   Inrocks, Télérama, Rolling Stone France, Quebec and Belgian press). That leaves print: special issues, books by
   Mehdi Maïzi (*Rap français : une exploration en 100 albums*, not numbered). See “Rejected”.
-- **French chanson & pop**: nothing verified. Leads: Télérama archives, special issues of Rolling Stone France,
+- **French chanson & Pop**: nothing verified. Leads: Télérama archives, special issues of Rolling Stone France,
   Le Devoir and La Presse (Quebec). The list “Les Inrocks 100 Greatest French Albums (2017)” exists only on
   BestEverAlbums, created by a user.
 - **Classical music**: no acceptable list found (2026-12-12). Magazines rank recordings (a work by a performer), whereas

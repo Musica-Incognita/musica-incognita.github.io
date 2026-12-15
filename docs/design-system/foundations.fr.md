@@ -134,15 +134,15 @@ Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 | Col. | Famille | Identifiant | Teinte | Type | Texte clair `--fcl` | Texte sombre `--fcd` | Aplat `--fsl` | Texte sur l'aplat |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Rock | `rock` | 25° | vive | `oklch(0.49 0.193 25)` | `oklch(0.75 0.146 25)` | `oklch(0.57 0.224 25)` | blanc `--on-fc` |
-| 1 | Hard rock & heavy metal | `hard-rock-heavy-metal` | 25° | ton « oxblood » | `oklch(.37 .125 25)` | `oklch(.74 .10 25)` | `oklch(.32 .11 25)` | blanc `--on-fc` |
+| 1 | Hard rock & Heavy metal | `hard-rock-heavy-metal` | 25° | ton « oxblood » | `oklch(.37 .125 25)` | `oklch(.74 .10 25)` | `oklch(.32 .11 25)` | blanc `--on-fc` |
 | 1 | Metal | `metal` | 0° | ton « black » | `oklch(.30 0 0)` | `oklch(.84 0 0)` | `oklch(.20 0 0)` | blanc `--on-fc` |
 | 1 | Punk | `punk` | 50° | vive | `oklch(0.49 0.126 50)` | `oklch(0.75 0.161 50)` | `oklch(0.73 0.177 50)` | encre `--ink` |
 | 1 | Blues | `blues` | 264° | vive | `oklch(0.49 0.210 264)` | `oklch(0.75 0.124 264)` | `oklch(0.49 0.276 264)` | blanc `--on-fc` |
 | 1 | Jazz | `jazz` | 286° | vive, clarté imposée | `oklch(0.42 0.210 286)` | `oklch(0.75 0.131 286)` | `oklch(0.42 0.236 286)` | blanc `--on-fc` |
-| 1 | Country & folk | `country-folk` | 250° | ton « denim » | `oklch(.46 .10 250)` | `oklch(.77 .09 250)` | `oklch(.53 .105 250)` | blanc `--on-fc` |
+| 1 | Country & Folk | `country-folk` | 250° | ton « denim » | `oklch(.46 .10 250)` | `oklch(.77 .09 250)` | `oklch(.53 .105 250)` | blanc `--on-fc` |
 | 2 | Pop | `pop` | 352° | vive, aplat clair imposé | `oklch(0.49 0.197 352)` | `oklch(0.75 0.171 352)` | `oklch(0.74 0.180 352)` | encre `--ink` |
-| 2 | Chanson & pop francophone | `french-chanson-pop` | 328° | vive | `oklch(0.49 0.210 328)` | `oklch(0.75 0.180 328)` | `oklch(0.75 0.250 328)` | encre `--ink` |
-| 2 | Soul & funk | `soul-funk` | 308° | vive | `oklch(0.49 0.210 308)` | `oklch(0.75 0.163 308)` | `oklch(0.58 0.288 308)` | blanc `--on-fc` |
+| 2 | Chanson & Pop francophone | `french-chanson-pop` | 328° | vive | `oklch(0.49 0.210 328)` | `oklch(0.75 0.180 328)` | `oklch(0.75 0.250 328)` | encre `--ink` |
+| 2 | Soul & Funk | `soul-funk` | 308° | vive | `oklch(0.49 0.210 308)` | `oklch(0.75 0.163 308)` | `oklch(0.58 0.288 308)` | blanc `--on-fc` |
 | 2 | Hip-Hop, Rap, R&B | `hip-hop-rap-rnb` | 55° | ton « brown » | `oklch(.44 .09 55)` | `oklch(.76 .08 60)` | `oklch(.45 .095 55)` | blanc `--on-fc` |
 | 2 | Électronique | `electronic` | 95° | vive | `oklch(0.49 0.098 95)` | `oklch(0.75 0.149 95)` | `oklch(0.88 0.175 95)` | encre `--ink` |
 | 2 | Drum & bass | `drum-bass` | 112° | vive | `oklch(0.49 0.105 112)` | `oklch(0.75 0.161 112)` | `oklch(0.9 0.193 112)` | encre `--ink` |
@@ -152,7 +152,7 @@ Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 | 3 | Afrique | `africa` | 146° | vive | `oklch(0.49 0.145 146)` | `oklch(0.75 0.180 146)` | `oklch(0.7 0.150 146)` | encre `--ink` |
 | 3 | Moyen-Orient, Maghreb & Asie | `middle-east-maghreb-asia` | 195° | ton « petrol » | `oklch(.45 .08 195)` | `oklch(.80 .08 195)` | `oklch(.45 .085 195)` | blanc `--on-fc` |
 | 3 | Musiques d'Europe | `european-music` | 212° | vive | `oklch(0.49 0.083 212)` | `oklch(0.75 0.127 212)` | `oklch(0.8 0.135 212)` | encre `--ink` |
-| 3 | Classique moderne, expérimental & BO | `modern-classical-experimental` | 235° | ton « slate » | `oklch(.45 .05 235)` | `oklch(.80 .04 235)` | `oklch(.46 .05 235)` | blanc `--on-fc` |
+| 3 | Classique moderne, Expérimental & BO | `modern-classical-experimental` | 235° | ton « slate » | `oklch(.45 .05 235)` | `oklch(.80 .04 235)` | `oklch(.46 .05 235)` | blanc `--on-fc` |
 | 3 | Musique classique | `classical-music` | 80° | ton « ivory » | `oklch(.50 .045 80)` | `oklch(.88 .035 80)` | `oklch(.84 .06 80)` (sombre : `oklch(.88 .035 80)`) | foncé `--ink` |
 ## Typographie
 

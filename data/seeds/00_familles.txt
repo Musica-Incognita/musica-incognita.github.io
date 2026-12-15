@@ -4,23 +4,23 @@
 # Une famille par fichier (01_rock.txt …) : l'ordre des blocs ## et des lignes y est celui du site (docs/data.fr.md).
 
 # FAMILY Rock | rock
-# FAMILY Hard rock & heavy metal | hard-rock-heavy-metal
+# FAMILY Hard rock & Heavy metal | hard-rock-heavy-metal
 # FAMILY Metal | metal
 # FAMILY Punk | punk
 # FAMILY Électronique | electronic
 # FAMILY Drum & bass | drum-bass
 # FAMILY Bass music | bass-music
 # FAMILY Hip-Hop, Rap, R&B | hip-hop-rap-rnb
-# FAMILY Soul & funk | soul-funk
+# FAMILY Soul & Funk | soul-funk
 # FAMILY Jazz | jazz
 # FAMILY Blues | blues
-# FAMILY Country & folk | country-folk
+# FAMILY Country & Folk | country-folk
 # FAMILY Pop | pop
-# FAMILY Chanson & pop francophone | french-chanson-pop
+# FAMILY Chanson & Pop francophone | french-chanson-pop
 # FAMILY Reggae & Caraïbes | reggae-caribbean
 # FAMILY Amérique latine | latin-america
 # FAMILY Afrique | africa
 # FAMILY Moyen-Orient, Maghreb & Asie | middle-east-maghreb-asia
-# FAMILY Classique moderne, expérimental & BO | modern-classical-experimental
+# FAMILY Classique moderne, Expérimental & BO | modern-classical-experimental
 # FAMILY Musiques d'Europe | european-music
 # FAMILY Musique classique | classical-music

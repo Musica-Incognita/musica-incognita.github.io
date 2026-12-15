@@ -1,6 +1,6 @@
-# Soul & funk : sous-genres et artistes (format : docs/data.fr.md, « Format des seeds »).
+# Soul & Funk : sous-genres et artistes (format : docs/data.fr.md, « Format des seeds »).
 
-# FAMILY Soul & funk
+# FAMILY Soul & Funk
 
 ## Doo-wop | doo-wop | 1951-1963 | Harmonies vocales a cappella des coins de rue, de New York à Los Angeles.
 The Platters | US | fx | The Platters (1956)

@@ -1,6 +1,6 @@
-# Hard rock & heavy metal : sous-genres et artistes (format : docs/data.fr.md, « Format des seeds »).
+# Hard rock & Heavy metal : sous-genres et artistes (format : docs/data.fr.md, « Format des seeds »).
 
-# FAMILY Hard rock & heavy metal
+# FAMILY Hard rock & Heavy metal
 
 ## Hard rock 70s | 70s-hard-rock | 1968-1979 | Riffs massifs, volume, virtuosité : le pont entre blues rock et heavy metal.
 Led Zeppelin | GB | m | Led Zeppelin IV (1971); Physical Graffiti (1975); Led Zeppelin II (1969)
