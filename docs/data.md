@@ -168,8 +168,8 @@ them.
   A band known to have at least one woman and one man is `fx`. A trans woman is coded `f`, a trans man `m`. The artist is
   classified, not the character: a virtual band by its real members (Gorillaz), a drag artist by their own gender (Verka
   Serduchka, Big Freedia).
-- **Fewer than 40 artists per subgenre** (the user's rule, since version 3.3.0): the site aims for discovery, not for
-  completeness. A subgenre that reaches 40 artists is either reduced to its major artists (by limiting what is taken from
+- **Fewer than 30 artists per subgenre** (the user's rule, since version 3.4.0; 40 in 3.3.0): the site aims for discovery, not for
+  completeness. A subgenre that reaches 30 artists is either reduced to its major artists (by limiting what is taken from
   a ranking or a list: `keep_top`, `keep_albums`), or split (by period, by scene, by style). The limit is `SUB_LIMIT` in
   `build.py`; `check.py` fails if a subgenre reaches it. An artist cited with `@` counts in each of their subgenres.
 - **Artists added from rankings**: `* solo` / `* groupe` albums, placed in existing subgenres where possible.
@@ -279,7 +279,7 @@ In `data/reports/`, versioned so that changes can be followed from one update to
 | `verification-report.tsv` | `enrich.py` | Albums not found, country or gender that differ according to MusicBrainz | To be examined case by case |
 
 `check.py` (even with `--static`, so on every deployment) also rejects: a ranking album missing from its artist page, an
-artist without an album, a subgenre of 40 artists or more, a ranking credit without an artist page (apart from
+artist without an album, a subgenre of 30 artists or more, a ranking credit without an artist page (apart from
 compilations), a missing English translation of a country or ranking. `python3 scripts/make.py check` also checks the interface and the built site (tokens, files, one
 page per address, rendering compared with the last commit).
 

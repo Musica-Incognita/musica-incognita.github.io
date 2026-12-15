@@ -10,7 +10,7 @@ A static website for **discovering music styles**: for each precise subgenre (ju
 blackgaze…), the essential artists; for each artist, **the albums to start with** and **links to related artists and
 neighbouring scenes**.
 
-It is neither a player nor an exhaustive catalogue: it is a selection to browse (fewer than 40 artists per subgenre), with a “Listen” search link for every
+It is neither a player nor an exhaustive catalogue: it is a selection to browse (fewer than 30 artists per subgenre), with a “Listen” search link for every
 album (Tidal, Spotify, YouTube Music, Apple Music, Amazon Music or Deezer, chosen once and remembered, changeable in the settings).
 About 5,900 artists, 512 subgenres in 21 families, 184 countries; the interface is in English (by default), Spanish and
 French.

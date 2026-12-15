@@ -22,7 +22,7 @@ reference) and in French (`X.fr.md`), this file and the skills included (see “
   language each), `404.html` (same
   template; `notFound()` in `app.js`, class `p404`: full header, without the filter column) and the catalogue `docs/design-system/catalogue.html` (`scripts/catalogue.py`).
   `src/index.html` is the template of every page: `pages()` in `build.py` writes one page per address
-  (home page, `/family/<family>/`, `/subgenre/<subgenre>/`, `/artist/<artist>/`, `/ranking/`, `/map/`, `/about/`, `/api/`: about 6,550)
+  (home page, `/family/<family>/`, `/subgenre/<subgenre>/`, `/artist/<artist>/`, `/ranking/`, `/map/`, `/about/`, `/api/`: about 6,450)
   with title, description and preview image in the default language, English (markers `__TITLE__`, `__OGTITLE__`, `__DESC__`, `__URL__`,
   `__IMAGE__`, `__IMAGEALT__`; absolute paths everywhere), plus `robots.txt`.
   No indexing by search engines (the user's choice): `robots.txt` excludes their robots
@@ -80,7 +80,7 @@ where the artists come from, supporting files, procedures). Rules not to forget:
 - Never a single: “album” means studio album, live album, EP, compilation or soundtrack. An artist known for a
   single gets the album or EP that contains it, otherwise a compilation by the artist; check the type on MusicBrainz
   (or Discogs) before adding a title.
-- Every subgenre MUST have fewer than 40 artists (the user's rule, since 3.3.0; `SUB_LIMIT` in `build.py`, `check.py` fails
+- Every subgenre MUST have fewer than 30 artists (the user's rule, since 3.4.0; `SUB_LIMIT` in `build.py`, `check.py` fails
   otherwise): limit what is taken from a ranking or list (`keep_top`, `keep_albums` in `data/chart-lists.json`), or split a
   subgenre that grows too big. Never raise the limit.
 - Every new subgenre, family or ranking has its translation in each `data/i18n/<code>.json`.

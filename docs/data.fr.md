@@ -170,8 +170,8 @@ citent par `@Artiste`, dans leur propre famille. Les anciennes directives `# MOV
   Un groupe dont on sait qu'il compte au moins une femme et un homme est `fx`. Une femme trans est codée `f`, un
   homme trans `m`. On classe l'artiste, pas le personnage : un groupe virtuel selon ses membres réels
   (Gorillaz), une artiste de drag selon son propre genre (Verka Serduchka, Big Freedia).
-- **Moins de 40 artistes par sous-genre** (règle de l'utilisateur, depuis la version 3.3.0) : le site vise la découverte,
-  pas l'exhaustivité. Un sous-genre qui atteint 40 artistes est soit réduit à ses artistes majeurs (en limitant ce qui est
+- **Moins de 30 artistes par sous-genre** (règle de l'utilisateur, depuis la version 3.4.0 ; 40 dans la 3.3.0) : le site vise la découverte,
+  pas l'exhaustivité. Un sous-genre qui atteint 30 artistes est soit réduit à ses artistes majeurs (en limitant ce qui est
   repris d'un classement ou d'une liste : `keep_top`, `keep_albums`), soit découpé (par période, par scène, par style). La
   limite est `SUB_LIMIT` dans `build.py` ; `check.py` échoue si un sous-genre l'atteint. Un artiste cité avec `@` compte
   dans chacun de ses sous-genres.
@@ -284,7 +284,7 @@ Dans `data/reports/`, versionnés pour suivre leur évolution d'une mise à jour
 | `verification-report.tsv` | `enrich.py` | Albums introuvables, pays ou genre divergents d'après MusicBrainz | À examiner au cas par cas |
 
 `check.py` (même en `--static`, donc à chaque déploiement) refuse aussi : un album du classement absent de sa fiche, un
-artiste sans album, un sous-genre de 40 artistes ou plus, un crédit de classement sans fiche (hors compilations), une
+artiste sans album, un sous-genre de 30 artistes ou plus, un crédit de classement sans fiche (hors compilations), une
 traduction anglaise de pays ou de classement manquante. `python3 scripts/make.py check` vérifie en plus l'interface et le site construit (tokens, fichiers, une page par
 adresse, rendu comparé au dernier commit).
 
