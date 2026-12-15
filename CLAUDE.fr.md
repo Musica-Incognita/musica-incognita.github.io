@@ -22,7 +22,7 @@ référence) et en français (`X.fr.md`), ce fichier et les skills compris (voir
   langue chacun), `404.html` (même
   gabarit ; `notFound()` dans `app.js`, classe `p404` : en-tête complet, sans la colonne des filtres) et le catalogue `docs/design-system/catalogue.html` (`scripts/catalogue.py`).
   `src/index.html` est le gabarit de toutes les pages : `pages()` dans `build.py` écrit une page par adresse
-  (accueil, `/family/<famille>/`, `/subgenre/<sous-genre>/`, `/artist/<artiste>/`, `/ranking/`, `/map/`, `/about/`, `/api/` : environ 6 550)
+  (accueil, `/family/<famille>/`, `/subgenre/<sous-genre>/`, `/artist/<artiste>/`, `/ranking/`, `/map/`, `/about/`, `/api/` : environ 6 450)
   avec titre, description et image d'aperçu dans la langue par défaut, l'anglais (marqueurs `__TITLE__`, `__OGTITLE__`, `__DESC__`, `__URL__`,
   `__IMAGE__`, `__IMAGEALT__` ; chemins absolus partout), plus `robots.txt`.
   Pas d'indexation par les moteurs de recherche (choix de l'utilisateur) : `robots.txt` exclut leurs robots
@@ -81,9 +81,12 @@ ne pas oublier :
 - Jamais de single : « album » veut dire album studio, live, EP, compilation ou bande originale. Un artiste connu par un
   single a l'album ou l'EP qui le contient, sinon une compilation de l'artiste ; vérifier la nature sur MusicBrainz
   (ou Discogs) avant d'ajouter un titre.
-- Chaque sous-genre DOIT avoir moins de 40 artistes (règle de l'utilisateur, depuis la 3.3.0 ; `SUB_LIMIT` dans `build.py`,
+- Chaque sous-genre DOIT avoir moins de 30 artistes (règle de l'utilisateur, depuis la 3.4.0 ; `SUB_LIMIT` dans `build.py`,
   `check.py` échoue sinon) : limiter ce qui est repris d'un classement ou d'une liste (`keep_top`, `keep_albums` dans
   `data/chart-lists.json`), ou découper un sous-genre qui devient trop gros. Ne jamais relever la limite.
+- Ajouter ou retirer un artiste : se poser les cinq questions de `docs/data.fr.md` (« Conventions » : place et apport,
+  importance, notoriété, liens, intérêt pour la découverte) sur la base actuelle. Dans le doute, ne pas ajouter ; ne retirer
+  que s'il faut de la place.
 - Tout nouveau sous-genre, famille ou classement a sa traduction dans chaque `data/i18n/<code>.json`.
 - Après une reconstruction, relire `data/reports/build-warnings.txt` (un écart d'année examiné et gardé va dans
   `data/year-checks.json`, une année fausse se corrige dans la seed) et vérifier que
@@ -100,7 +103,7 @@ ne pas oublier :
   Filtres dans la query string (`country`, `comp`, `decade`, `subgenre`, `ranked` : noms anglais, mêmes clés que `st` ; version 3), relus par `readFilters()` au
   chargement et à chaque Précédent / Suivant ; `?lang=` y reste s'il était présent (`saveUrl()`). Composition : codes des seeds partout (`f`, `fx`, `m`, `nb`, `u` = non vérifiée ;
   champ `comp`), en mots dans l'API.
-- Une couleur fixe par famille (`FAM_COLOR` : teinte oklch, ou ton noir/marron/bordeaux/olive/pétrole/ardoise/beige, gamme par colonne de l’accueil) reprise sur ses pages ; mode sombre via `light-dark()`. `--fc` pour le
+- Une couleur fixe par famille (`FAM_COLOR` : teinte oklch, ou ton noir/bordeaux/marron/bleu jean/olive/pétrole/gris/beige, gamme par colonne de l’accueil) reprise sur ses pages ; mode sombre via `light-dark()`. `--fc` pour le
   texte et les filets, `--fs` pour les aplats sous texte blanc, `--f-1` à `--f-4` pour les fonds.
 - Échelles de couleur : gris `--g-0` à `--g-7` (0 à 4 : fonds ; 5 : contour des boutons ; 6 : contour des champs ; 7 : texte secondaire), familles `--f-1` à `--f-4`, or `--gold-2` et `--gold-3`, même clarté pour un même niveau. Un petit élément qui doit ressortir (bouton, pastille, étiquette…) est toujours **deux niveaux** au-dessus de son fond, une grande surface (ligne survolée) **un seul**, en clair et en sombre : utiliser `--el`, déclaré par chaque surface, jamais un gris choisi à la main ; en clair, les boutons et pastilles sont blancs avec un contour `--btn-line` (`docs/design-system/foundations.fr.md` ; vérifié par `test_contrastes.py`).
 - Design system : décrit dans `docs/design-system/` (fondations, composants, pages, web, mobile, constats,

@@ -320,9 +320,9 @@ class Classements(unittest.TestCase):
         self.assertEqual([x["t"] for x in artists["porter"]["albums"]], ["Night"])
 
     def test_sous_genre_trop_gros(self):
-        # règle depuis la 3.3.0 : moins de 40 artistes par sous-genre (check.py échoue sinon)
-        subs = [{"name": "Juste", "artists": ["x"] * 39}, {"name": "Trop", "artists": ["x"] * 40}]
-        self.assertEqual(build.crowded(subs), ["Trop (40)"])
+        # règle depuis la 3.4.0 : moins de 30 artistes par sous-genre (check.py échoue sinon)
+        subs = [{"name": "Juste", "artists": ["x"] * 29}, {"name": "Trop", "artists": ["x"] * 30}]
+        self.assertEqual(build.crowded(subs), ["Trop (30)"])
 
     def test_albums_legers_a_la_suite_coupes_a_la_centaine(self):
         e = self.e

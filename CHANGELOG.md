@@ -5,6 +5,28 @@
 Changes to Musica Incognita, version by version. The x.y number comes from the latest git tag `vX.Y.0`; the third
 number counts the commits published since that tag (see the site's settings).
 
+## 3.4.0 (2026-12-15)
+
+Fewer artists, better chosen: every subgenre now has fewer than 30. Families rearranged, around hard rock and hip-hop.
+
+- Ukrainian rock & pop reduced from 38 to 25 artists, Russian & Soviet rock from 31 to 20, Swedish pop & rock from 37 to 24, Dutch pop & rock from 30 to 22; Okean Elzy is now listed with the Ukrainian artists, Jan Johansson, Lars Gullin and Monica Zetterlund with jazz.
+- Italian rock reduced from 36 to 25 artists, Italian song from 31 to 23, based on Rolling Stone Italia's ranking.
+- Turkish pop & rock reduced from 37 to 24 artists, Chilean rock from 31 to 22.
+- Seven new subgenres, from splits: Korean rock & blues and Korean indie rock (Hongdae), next to Korean folk and Korean pop & ballads; 2000s British indie rock, next to its North American counterpart; Cantopop, next to Mandopop; Raï, next to Chaâbi, Kabyle & Maghreb music; Mathcore, next to Metalcore; 2000s Scandinavian indie pop. 13 artists removed.
+- The six renamed subgenres change address; the old ones lead to the 404 page.
+- Alt-country & americana, indie folk, art pop and alternative R&B: nine artists cited by no ranking removed, mostly solo careers and supergroups.
+- Pop: Robbie Williams, Take That, Savage Garden, Natalie Imbruglia, Nelly Furtado, Lily Allen, Ed Sheeran, RAYE and Tate McRae added.
+- Sleep Token added to progressive metal & djent.
+- Subgenre pages: the core discography shows the first 10 albums, then “Show more”; albums can be sorted by recommendation (as before), from the oldest or from the newest.
+- Home page: family cards show three lines of subgenres instead of two before “Show all”.
+- Home page: in each family card, subgenres go from the most to the fewest artists, then in alphabetical order.
+- New family, “Hard rock & Heavy metal”, between Rock and Metal, in burgundy: the three periods of hard rock, heavy metal & NWOBHM, epic heavy & speed metal, glam metal, power metal, shred & neoclassical, doom, stoner & desert rock. Their addresses do not change.
+- Hip-hop and French-language rap become one family, “Hip-Hop, Rap, R&B”, joined by new jack swing and the three R&B subgenres; “Soul, R&B & funk” becomes “Soul & Funk”. These families change address, their subgenres do not.
+- Home page: Soul & Funk moves to the middle column, just above Hip-Hop, Rap, R&B.
+- Country & Folk turns denim blue: its burgundy was too close to that of Hard rock & Heavy metal.
+- Modern classical, Experimental & Soundtracks turns grey, away from the denim blue of Country & Folk.
+- Family names: a capital letter for each style (“Country & Folk”, “French chanson & Pop”…).
+
 ## 3.3.0 (2026-12-14)
 
 Filtered search redone, and subgenres brought back to their major artists.

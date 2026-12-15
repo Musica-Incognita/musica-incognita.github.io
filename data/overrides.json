@@ -29,10 +29,6 @@
   "q": "Q391042",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
  },
- "ahn-chi-hwan": {
-  "q": "Q12605856",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
  "alcolirykoz": {
   "q": "Q132658855",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
@@ -60,10 +56,6 @@
  "atoms-for-peace": {
   "mbid": "9e299bee-d7e2-49f3-8cd7-d6b28ab204d1",
   "note": "supergroupe ; MusicBrainz le dit américain (membres de plusieurs pays), pays des seeds gardé"
- },
- "auktyon": {
-  "members": ["leonid-fyodorov"],
-  "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
  },
  "b-b-king": {
   "family": ["bukka-white"],
@@ -247,10 +239,6 @@
   "q": ["Q354490", "Q175899"],
   "note": "pas d'article commun : celui de chacun"
  },
- "como-asesinar-a-felipes": {
-  "q": "Q91791149",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
  "crosses": {
   "mbid": null,
   "note": "††† (Crosses), Chino Moreno : la recherche ne renvoie que des homonymes"
@@ -320,17 +308,9 @@
   "not_members": ["courtney-love"],
   "note": "Courtney Love (1984) : passage court, aucun album enregistré comme membre du groupe"
  },
- "fantom-2": {
-  "q": "Q12165253",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
  "fereydoun-foroughi": {
   "q": "Q5444084",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "ffs": {
-  "mbid": "6b4fbe0d-c8ea-451c-9fe1-afcb90f5e605",
-  "note": "supergroupe ; MusicBrainz le dit américain (membres de plusieurs pays), pays des seeds gardé"
  },
  "filter": {
   "not_members": ["john-5"],
@@ -579,21 +559,9 @@
   "q": ["Q1394828", "Q18249380"],
   "note": "pas d'article commun : celui de chacun"
  },
- "krasnoznamyonnaya-diviziya-imeni-moyey-babushki": {
-  "q": "Q30889054",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
  "la-india": {
   "q": "Q441805",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
- },
- "lee-jung-sun": {
-  "q": "Q16079942",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "lee-seung-yeol": {
-  "q": "Q12611915",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
  "lemchaheb": {
   "q": "Q3229309",
@@ -627,14 +595,6 @@
   "mbid": "42645d41-cb2b-43d9-8996-8ee4b637e7d1",
   "note": "Lisa “Left Eye” Lopes (TLC)"
  },
- "liuk": {
-  "q": "Q1974048",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "los-jockers": {
-  "q": "Q5979863",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
  "love-and-peace": {
   "q": "Q12599645",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
@@ -642,10 +602,6 @@
  "lubomyr-melnyk": {
   "q": "Q6695520",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
- },
- "luna-ua": {
-  "q": "Q26776821",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
  "lura": {
   "q": "Q271036",
@@ -766,10 +722,6 @@
   "q": "Q4327165",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
- "noraereul-chatneun-saramdeul": {
-  "members": ["ahn-chi-hwan"],
-  "note": "membre d'après Wikidata, absent de MusicBrainz"
- },
  "opera-ix": {
   "members": ["cadaveria"],
   "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
@@ -814,10 +766,6 @@
   "q": "Q3376398",
   "note": "élément Wikidata vérifié : nature, année ou homonyme"
  },
- "petlya-pristrastiya": {
-  "q": "Q30894699",
-  "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
- },
  "phuong-hoang": {
   "q": "Q97169396",
   "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
@@ -855,10 +803,6 @@
  "prodigy-us": {
   "mbid": "2996c6a2-215d-4f78-aed6-81a130b04816",
   "note": "rappeur de Mobb Deep, pas The Prodigy"
- },
- "propala-hramota": {
-  "q": "Q12144938",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
  "puff-daddy-the-family": {
   "q": "Q216936",
@@ -976,10 +920,6 @@
   "q": "Q61095617",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
- "stuk-bambuka-v-xi-chasov": {
-  "q": "Q4444613",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
  "supersilent": {
   "members": ["deathprod"],
   "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
@@ -1044,10 +984,6 @@
   "mbid": "9b0534f9-8582-40b9-b34b-17aed3a638f0",
   "note": "supergroupe ; MusicBrainz le dit américain (membres de plusieurs pays), pays des seeds gardé"
  },
- "the-vyo": {
-  "q": "Q12127698",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
  "theatre-of-tragedy": {
   "members": ["liv-kristine"],
   "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
@@ -1082,7 +1018,6 @@
  },
  "u-i-blue": {
   "q": "Q12609890",
-  "members": ["lee-seung-yeol"],
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
  "ukulele-tw": {
@@ -1096,10 +1031,6 @@
  "urban-tribe": {
   "members": ["dj-stingray", "moodymann"],
   "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
- },
- "vezha-khmar": {
-  "q": "Q12088161",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
  "vigen": {
   "q": "Q2916422",

@@ -2,96 +2,6 @@
 
 # FAMILY Metal
 
-## Heavy metal & NWOBHM | heavy-metal-nwobhm | 1970-1985 | Les fondateurs et la New Wave of British Heavy Metal : riffs, cuir et twin guitars.
-Black Sabbath | GB | m | Paranoid (1970); Master of Reality (1971); Black Sabbath (1970)
-Judas Priest | GB | m | British Steel (1980); Screaming for Vengeance (1982); Painkiller (1990)
-Iron Maiden | GB | m | The Number of the Beast (1982); Powerslave (1984); Piece of Mind (1983)
-Motörhead | GB | m | Ace of Spades (1980); Overkill (1979); No Sleep 'til Hammersmith (1981, live)
-Dio | US | m | Holy Diver (1983); The Last in Line (1984)
-Rainbow | GB | m | Rising (1976); Long Live Rock 'n' Roll (1978)
-Saxon | GB | m | Wheels of Steel (1980); Strong Arm of the Law (1980)
-Girlschool | GB | f | Demolition (1980); Hit and Run (1981)
-Bruce Dickinson | GB | m | The Chemical Wedding (1998); Accident of Birth (1997); Tattooed Millionaire (1990); Tyranny of Souls (2005)
-Tony Iommi | GB | m | Iommi (2000); Fused (2005)
-Mercyful Fate | DK | m | Melissa (1983); Don't Break the Oath (1984)
-Blaze Bayley | GB | m | Silicon Messiah (2000); Promise and Terror (2010)
-Doro | DE | f | Force Majeure (1989); Doro (1990)
-Warlock | DE | fx | Triumph and Agony (1987)
-Danzig | US | m | * groupe
-Diamond Head | GB | m | * groupe
-Ghost | SE | m | * groupe
-Heaven & Hell | GB | m | * groupe
-Ozzy Osbourne | GB | | * solo
-Beatrice | HU | m | '78-'88 (1988)
-King Diamond | DK | m | Abigail (1987); Them (1988)
-Barón Rojo | ES | m | Volumen brutal (1982)
-Obús | ES | m | Prepárate (1981)
-Kraken (CO) | CO | m | Kraken (1987)
-
-## Heavy metal épique & speed metal | epic-heavy-metal-speed-metal | 1982-1990 | Le heavy metal américain et allemand des années 80 : épopées, falsettos, tempos speed et culte underground.
-@Mercyful Fate
-@Manowar
-Manilla Road | US | m | Crystal Logic (1983)
-Cirith Ungol | US | m | King of the Dead (1984)
-Omen | US | m | Battle Cry (1984)
-Fates Warning | US | m | Awaken the Guardian (1986)
-Riot | US | m | Thundersteel (1988)
-Exciter | CA | m | Heavy Metal Maniac (1983)
-Agent Steel | US | m | Skeptics Apocalypse (1985)
-Accept | DE | m | Restless and Wild (1982); Balls to the Wall (1983)
-Running Wild | DE | m | Under Jolly Roger (1987); Port Royal (1988)
-
-## Glam metal | glam-metal | 1981-1991 | Le hard rock maquillé de Los Angeles : laque, riffs accrocheurs, refrains de stade et power ballads.
-@Bon Jovi
-Def Leppard | GB | m | * groupe
-Mötley Crüe | US | m | * groupe
-Steel Panther | US | m | * groupe
-Twisted Sister | US | m | * groupe
-Quiet Riot | US | m | Metal Health (1983)
-David Lee Roth | US | m | Eat 'Em and Smile (1986); Skyscraper (1988)
-Ratt | US | m | Out of the Cellar (1984)
-W.A.S.P. | US | m | W.A.S.P. (1984)
-Cinderella | US | m | Night Songs (1986)
-Poison | US | m | Look What the Cat Dragged In (1986)
-Skid Row | US | m | Skid Row (1989)
-Lita Ford | US | f | Lita (1988); Dancin' on the Edge (1984); Out for Blood (1983)
-Sebastian Bach | CA | m | Angel Down (2007); Kicking & Screaming (2011)
-Vince Neil | US | m | Exposed (1993); Carved in Stone (1995)
-Tom Keifer | US | m | The Way Life Goes (2013)
-
-## Power metal | power-metal | 1985-2005 | Mélodies épiques, chant haut perché, doubles pédales et fantasy.
-Helloween | DE | m | Keeper of the Seven Keys: Part II (1988); Keeper of the Seven Keys: Part I (1987); Walls of Jericho (1985)
-Blind Guardian | DE | m | Nightfall in Middle-Earth (1998); Imaginations from the Other Side (1995); Somewhere Far Beyond (1992)
-Stratovarius | FI | m | Visions (1997); Episode (1996)
-Sonata Arctica | FI | m | Ecliptica (1999)
-Gamma Ray | DE | m | Land of the Free (1995)
-Sabaton | SE | m | The Art of War (2008); Carolus Rex (2012)
-Rhapsody | IT | m | Symphony of Enchanted Lands (1998)
-Dragonforce | GB | fx | * groupe
-Manowar | US | m | * groupe
-Angra | BR | m | Angels Cry (1993)
-HammerFall | SE | m | Glory to the Brave (1997)
-Iced Earth | US | m | Something Wicked This Way Comes (1998)
-Edguy | DE | m | Theater of Salvation (1999)
-Kamelot | US | m | The Black Halo (2005)
-Battle Beast | FI | fx | Unholy Savior (2015)
-Powerwolf | DE | m | Blessed & Possessed (2015)
-Michael Kiske | DE | m | Instant Clarity (1996); Kiske (2006)
-Timo Tolkki | FI | m | Hymn to Life (2002); Classical Variations and Themes (1994)
-
-## Shred & metal néo-classique | shred-neoclassical-metal | 1984-2020 | Les virtuoses de la guitare électrique : arpèges balayés, gammes classiques jouées à toute vitesse, rock instrumental et guitar heroes.
-Yngwie Malmsteen | SE | | Rising Force (1984); Trilogy (1986); Odyssey (1988) > Rainbow, Deep Purple
-Joe Satriani | US | | Surfing with the Alien (1987); Flying in a Blue Dream (1989); The Extremist (1992) > Steve Vai
-Steve Vai | US | | Passion and Warfare (1990); Flex-Able (1984); Sex & Religion (1993) > Frank Zappa, Joe Satriani, Van Halen
-Jason Becker | US | | Perpetual Burn (1988); Perspective (1996) > Yngwie Malmsteen, Megadeth
-John Petrucci | US | m | Suspended Animation (2005); Terminal Velocity (2020)
-Marty Friedman | US | m | Dragon's Kiss (1988); Scenes (1992)
-Buckethead | US | m | Colma (1998); Electric Tears (2002); Monsters and Robots (1999)
-Orianthi | AU | f | Believe (2009); Heaven in This Hell (2013); O (2020) > Michael Jackson, Steve Vai
-Kiko Loureiro | BR | m | No Gravity (2005); Universo Inverso (2006)
-Wolf Hoffmann | DE | m | Classical (1997); Headbangers Symphony (2016)
-John 5 | US | m | Vertigo (2004); Songs for Sanity (2005)
-
 ## Thrash metal | thrash-metal | 1983-1991 | Vitesse, riffs palm-muted, Bay Area et Ruhr.
 Metallica | US | m | Master of Puppets (1986); Ride the Lightning (1984); Metallica (1991)
 Slayer | US | m | Reign in Blood (1986); South of Heaven (1988); Seasons in the Abyss (1990)
@@ -211,8 +121,8 @@ Fuck the Facts | CA | fx | Disgorge Mexico (2008)
 Grindmother | CA | fx | Age of Enslavement (2016)
 
 ## Deathcore | deathcore | 2003-2025 | Death metal et metalcore : breakdowns écrasants, growls et cris suraigus.
-@Suicide Silence
-@Despised Icon
+Suicide Silence | US | m | * groupe
+Despised Icon | CA | fx | Consumed by Your Poison (2002); The Ills of Modern Man (2007)
 Job for a Cowboy | US | m | Genesis (2007)
 Carnifex | US | m | Dead in My Arms (2007)
 Whitechapel | US | m | This Is Exile (2008)
@@ -323,38 +233,6 @@ Erang | FR | m | Tome I (2012)
 Old Tower | NL | | The Old King of Witches (2017)
 Fief | US | | I (2016)
 
-## Doom metal | doom-metal | 1984-2015 | Lenteur, lourdeur, désespoir : l'héritage direct de Black Sabbath.
-Candlemass | SE | m | Epicus Doomicus Metallicus (1986); Nightfall (1987)
-Saint Vitus | US | m | Born Too Late (1986)
-Pentagram | US | m | Relentless (1985); Day of Reckoning (1987)
-Trouble | US | m | Psalm 9 (1984)
-Electric Wizard | GB | fx | Dopethrone (2000); Come My Fanatics.... (1997); Witchcult Today (2007)
-Cathedral | GB | m | Forest of Equilibrium (1991)
-My Dying Bride | GB | fx | Turn Loose the Swans (1993); The Angel and the Dark River (1995)
-Windhand | US | fx | Soma (2013); Grief's Infernal Flower (2015)
-Pallbearer | US | m | Sorrow and Extinction (2012); Foundations of Burden (2014)
-Sleep | US | m | Dopesmoker (2003); Sleep's Holy Mountain (1992); The Sciences (2018)
-Jex Thoth | US | fx | Jex Thoth (2008)
-Messa | IT | fx | Close (2022); Feast for Water (2018)
-Thorr's Hammer | NO | fx | Dommedagsnatt (1996)
-YOB | US | m | Clearing the Path to Ascend (2014); The Great Cessation (2009); Our Raw Heart (2018) > Neurosis, Sleep
-
-## Stoner rock & desert rock | stoner-rock-desert-rock | 1990-2005 | Riffs fuzz pachydermiques, désert californien, groove psychédélique.
-Kyuss | US | m | Blues for the Red Sun (1992); Welcome to Sky Valley (1994)
-Queens of the Stone Age | US | m | Songs for the Deaf (2002); Rated R (2000); ...Like Clockwork (2013)
-Fu Manchu | US | m | The Action Is Go (1997); In Search Of... (1996)
-Monster Magnet | US | m | Dopes to Infinity (1995); Spine of God (1991)
-Clutch | US | m | Blast Tyrant (2004); Clutch (1995)
-Acid King | US | fx | Busse Woods (1999)
-Truckfighters | SE | m | Gravity X (2005)
-@Sleep
-High on Fire | US | m | * groupe
-Orange Goblin | GB | m | * groupe
-Stoned Jesus | UA | m | Seven Thunders Roar (2012); Harvest (2015)
-Naxatras | GR | m | Naxatras (2015)
-Villagers of Ioannina City | GR | m | Age of Aquarius (2019)
-Them Crooked Vultures | US | m | Them Crooked Vultures (2009) > Queens of the Stone Age, Foo Fighters, Led Zeppelin, Nirvana, Kyuss
-
 ## Sludge metal | sludge-metal | 1987-2012 | Doom + hardcore : lent, boueux, hurlé. Louisiane, Géorgie.
 Melvins | US | fx | Houdini (1993); Bullhead (1991); Stoner Witch (1994)
 Eyehategod | US | m | Take as Needed for Pain (1993); Dopesick (1996)
@@ -408,10 +286,7 @@ Obscure Sphinx | PL | fx | Void Mother (2013)
 Svalbard | GB | fx | When I Die, Will I Get Better? (2020)
 Palms | US | m | Palms (2013) [groupe] > Isis, Deftones
 
-## Metalcore & mathcore | metalcore-mathcore | 1997-2010 | Hardcore et metal fusionnés : breakdowns, chaos rythmique.
-Converge | US | m | Jane Doe (2001); You Fail Me (2004); Axe to Fall (2009)
-The Dillinger Escape Plan | US | m | Calculating Infinity (1999); Miss Machine (2004); Ire Works (2007)
-Botch | US | m | We Are the Romans (1999)
+## Metalcore | metalcore | 1997-2025 | Hardcore et metal fusionnés : riffs tranchants, breakdowns et refrains mélodiques.
 Killswitch Engage | US | m | Alive or Just Breathing (2002); The End of Heartache (2004)
 Poison the Well | US | m | Tear from the Red (2002)
 Every Time I Die | US | m | Hot Damn! (2003); Low Teens (2016)
@@ -428,19 +303,22 @@ Hatebreed | US | m | * groupe
 Marmozets | GB | fx | * groupe
 Of Mice & Men | US | m | * groupe
 Parkway Drive | AU | m | * groupe
-Suicide Silence | US | m | * groupe
 Trivium | US | m | * groupe
 While She Sleeps | GB | m | * groupe
 Butcher Babies | US | fx | Goliath (2013); Take It Like a Man (2015)
-iwrestledabearonce | US | fx | It's All Happening (2009); Late for Nothing (2013)
-Rolo Tomassi | GB | fx | Time Will Die and Love Will Bury It (2018); Where Myth Becomes Memory (2022)
-Pupil Slicer | GB | fx | Mirrors (2021); Blossom (2023)
-SeeYouSpaceCowboy | US | fx | The Correlation Between Entrance and Exit Wounds (2019)
 Walls of Jericho | US | fx | With Devils Amongst Us All (2006)
-Despised Icon | CA | fx | Consumed by Your Poison (2002); The Ills of Modern Man (2007)
 PassCode | JP | f | Zenith (2017)
 Knocked Loose | US | m | Laugh Tracks (2016); A Different Shade of Blue (2019); You Won't Go Before You're Supposed To (2024)
 Landmvrks | FR | m | Fantasy (2018); Lost in the Waves (2021); The Darkest Place I've Ever Been (2023)
+
+## Mathcore | mathcore | 1999-2025 | Le hardcore rendu imprévisible : mesures impaires, dissonances et chaos virtuose, de Converge à Pupil Slicer.
+Converge | US | m | Jane Doe (2001); You Fail Me (2004); Axe to Fall (2009)
+The Dillinger Escape Plan | US | m | Calculating Infinity (1999); Miss Machine (2004); Ire Works (2007)
+Botch | US | m | We Are the Romans (1999)
+Rolo Tomassi | GB | fx | Time Will Die and Love Will Bury It (2018); Where Myth Becomes Memory (2022)
+iwrestledabearonce | US | fx | It's All Happening (2009); Late for Nothing (2013)
+SeeYouSpaceCowboy | US | fx | The Correlation Between Entrance and Exit Wounds (2019)
+Pupil Slicer | GB | fx | Mirrors (2021); Blossom (2023)
 
 ## Metal alternatif | alternative-metal | 1988-2005 | Le metal hors des codes : grooves funk, structures étranges et noirceur, entre Faith No More, Helmet et Tool.
 Tool
@@ -530,7 +408,7 @@ Delain | NL | fx | Lucidity (2006)
 After Forever | NL | fx | Invisible Circles (2004)
 Liv Kristine | NO | f | Deus ex Machina (1998); Enter My Religion (2006)
 
-## Metal progressif & djent | progressive-metal-djent | 1989-2020 | Signatures complexes, polyrythmies, virtuosité et ambitions conceptuelles.
+## Metal progressif & djent | progressive-metal-djent | 1989-2025 | Signatures complexes, polyrythmies, virtuosité et ambitions conceptuelles.
 Dream Theater | US | m | Images and Words (1992); Metropolis Pt. 2: Scenes from a Memory (1999); Awake (1994)
 Tool | US | m | Lateralus (2001); Ænima (1996); 10,000 Days (2006)
 Opeth | SE | m | Blackwater Park (2001); Still Life (1999); Ghost Reveries (2005)
@@ -539,6 +417,7 @@ Gojira | FR | m | From Mars to Sirius (2005); The Way of All Flesh (2008); Magma
 Cynic | US | m | Focus (1993)
 Between the Buried and Me | US | m | Colors (2007); Alaska (2005)
 Periphery | US | m | Periphery (2010); Periphery II: This Time It's Personal (2012)
+Sleep Token | GB | | Take Me Back to Eden (2023); Even in Arcadia (2025); Sundowning (2019) [groupe]
 James LaBrie | CA | m | Static Impulse (2010); Elements of Persuasion (2005)
 Arjen Anthony Lucassen | NL | m | Lost in the New Real (2012)
 Animals as Leaders | US | m | Animals as Leaders (2009); The Joy of Motion (2014)

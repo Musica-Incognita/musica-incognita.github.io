@@ -9,32 +9,32 @@ classement »). L'historique des recherches et des intégrations reste dans git.
 ## Couverture par famille
 
 Part des albums affichés qui figurent dans au moins un classement, par famille (famille = celle du premier
-sous-genre de l'artiste), au 2026-12-14 (26 classements ; classement agrégé : 1 000 albums, dont 996 rattachés à une
+sous-genre de l'artiste), au 2026-12-15 (26 classements ; classement agrégé : 1 000 albums, dont 996 rattachés à une
 fiche) :
 
 | Famille | Artistes | Albums | Albums classés | Part | Dans le classement agrégé |
 |---|---|---|---|---|---|
-| Rap francophone | 55 | 80 | 0 | 0 % | 0 |
 | Musique classique | 69 | 98 | 0 | 0 % | 0 |
-| Moyen-Orient, Maghreb & Asie | 337 | 382 | 5 | 1 % | 0 |
+| Moyen-Orient, Maghreb & Asie | 324 | 369 | 5 | 1 % | 0 |
 | Drum & bass | 88 | 125 | 3 | 2 % | 0 |
-| Chanson & pop francophone | 110 | 208 | 11 | 5 % | 7 |
+| Chanson & Pop francophone | 110 | 208 | 11 | 5 % | 7 |
 | Afrique | 159 | 219 | 17 | 8 % | 5 |
-| Musiques d'Europe | 565 | 640 | 84 | 13 % | 0 |
+| Musiques d'Europe | 501 | 574 | 64 | 11 % | 0 |
 | Blues | 97 | 150 | 21 | 14 % | 7 |
 | Bass music | 80 | 111 | 21 | 19 % | 9 |
-| Classique moderne, expérimental & BO | 158 | 266 | 54 | 20 % | 15 |
-| Metal | 477 | 755 | 184 | 24 % | 28 |
-| Pop | 711 | 1087 | 266 | 24 % | 120 |
+| Classique moderne, Expérimental & BO | 158 | 266 | 54 | 20 % | 15 |
+| Pop | 707 | 1093 | 266 | 24 % | 120 |
+| Metal | 374 | 579 | 141 | 24 % | 19 |
+| Hard rock & Heavy metal | 144 | 259 | 65 | 25 % | 19 |
 | Électronique | 411 | 630 | 169 | 27 % | 53 |
-| Amérique latine | 339 | 511 | 142 | 28 % | 23 |
-| Jazz | 288 | 503 | 144 | 29 % | 32 |
-| Soul, R&B & funk | 276 | 496 | 144 | 29 % | 83 |
+| Amérique latine | 330 | 502 | 142 | 28 % | 23 |
+| Jazz | 291 | 506 | 145 | 29 % | 32 |
+| Soul & Funk | 201 | 367 | 106 | 29 % | 60 |
 | Reggae & Caraïbes | 146 | 205 | 64 | 31 % | 10 |
+| Hip-Hop, Rap, R&B | 550 | 849 | 293 | 35 % | 146 |
 | Punk | 317 | 472 | 174 | 37 % | 94 |
-| Hip-hop | 421 | 643 | 255 | 40 % | 123 |
-| Rock | 600 | 1197 | 498 | 42 % | 297 |
-| Country & folk | 313 | 515 | 223 | 43 % | 90 |
+| Rock | 558 | 1113 | 476 | 43 % | 287 |
+| Country & Folk | 307 | 502 | 223 | 44 % | 90 |
 
 Pour recalculer ce tableau : lire `data/db.json` (après `build.py`), compter par famille les albums qui ont un
 champ `c` (classements), et les albums de `charts.albums` par famille de leur artiste.
@@ -51,7 +51,7 @@ champ `c` (classements), et les albums de `charts.albums` par famille de leur ar
 - **Rap francophone** : aucune liste recevable trouvée (recherches du 2026-12-12 : Abcdr du Son, Booska-P, Mouv', Les
   Inrocks, Télérama, Rolling Stone France, presse québécoise et belge). Reste le papier : hors-séries, livres de
   Mehdi Maïzi (*Rap français : une exploration en 100 albums*, non numéroté). Voir « Écartées ».
-- **Chanson & pop francophone** : rien de vérifié. Pistes : archives de Télérama, hors-séries de Rolling Stone France,
+- **Chanson & Pop francophone** : rien de vérifié. Pistes : archives de Télérama, hors-séries de Rolling Stone France,
   Le Devoir et La Presse (Québec). La liste « Les Inrocks 100 Greatest French Albums (2017) » n'existe que sur
   BestEverAlbums, créée par un utilisateur.
 - **Musique classique** : aucune liste recevable trouvée (2026-12-12). Les revues classent des enregistrements (une

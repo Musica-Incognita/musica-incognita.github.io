@@ -87,7 +87,7 @@ RateYourMusic n'a pas pu être utilisé : le site bloque tout accès automatisé
 
 Un fichier par famille, `data/seeds/NN_<famille>.txt` (`01_rock.txt` … `21_classical-music.txt`, nommés d'après l'identifiant), dans l'ordre des
 familles ; `00_familles.txt` fixe cet ordre (place à l'accueil, couleur) et l'identifiant anglais de chaque famille. Les fichiers sont lus dans l'ordre alphabétique.
-L'ordre des blocs `##` d'un fichier est celui des sous-genres de la famille sur le site (par filiation et par époque),
+L'ordre des blocs `##` d'un fichier est celui des sous-genres de la famille sur le site (par filiation et par époque ; dans les tuiles de l'accueil, par nombre d'artistes),
 l'ordre des lignes d'un bloc celui de ses artistes (définitions et références `@` mêlées). Exemple :
 
 ```
@@ -170,11 +170,18 @@ citent par `@Artiste`, dans leur propre famille. Les anciennes directives `# MOV
   Un groupe dont on sait qu'il compte au moins une femme et un homme est `fx`. Une femme trans est codée `f`, un
   homme trans `m`. On classe l'artiste, pas le personnage : un groupe virtuel selon ses membres réels
   (Gorillaz), une artiste de drag selon son propre genre (Verka Serduchka, Big Freedia).
-- **Moins de 40 artistes par sous-genre** (règle de l'utilisateur, depuis la version 3.3.0) : le site vise la découverte,
-  pas l'exhaustivité. Un sous-genre qui atteint 40 artistes est soit réduit à ses artistes majeurs (en limitant ce qui est
+- **Moins de 30 artistes par sous-genre** (règle de l'utilisateur, depuis la version 3.4.0 ; 40 dans la 3.3.0) : le site vise la découverte,
+  pas l'exhaustivité. Un sous-genre qui atteint 30 artistes est soit réduit à ses artistes majeurs (en limitant ce qui est
   repris d'un classement ou d'une liste : `keep_top`, `keep_albums`), soit découpé (par période, par scène, par style). La
   limite est `SUB_LIMIT` dans `build.py` ; `check.py` échoue si un sous-genre l'atteint. Un artiste cité avec `@` compte
   dans chacun de ses sous-genres.
+- **Ajouter ou retirer un artiste** : cinq questions, sur la base telle qu'elle est ce jour-là. Dans le doute : ne pas
+  ajouter, et ne retirer que s'il faut de la place.
+  1. Le sous-genre a-t-il de la place, et l'artiste lui apporte-t-il quelque chose qui manque (pays, époque, style, femmes) ?
+  2. Quelle est son importance dans la scène (place dans les classements, rôle fondateur) ?
+  3. Quelle est sa notoriété (nombre de langues Wikipédia de son élément Wikidata) ?
+  4. Est-il lié à des artistes déjà présents (groupe, membres, famille), ou déjà représenté par son groupe ?
+  5. Est-ce que ça vaut le coup pour qui découvre la scène ?
 - **Artistes ajoutés depuis les classements** : albums `* solo` / `* groupe`, rangés dans des sous-genres existants si
   possible.
 - **Traductions** : tout nouveau sous-genre, famille ou classement a sa traduction dans chaque `data/i18n/<code>.json`
@@ -199,6 +206,16 @@ depuis 2026-12 (l'historique reste dans git). Vagues successives :
 - **Classements nationaux, seconde série (2026-12)** : artistes absents de la base, relevés dans des classements d'albums en chinois, indonésien, espagnol, arabe, turc, polonais, persan, thaï, vietnamien, suédois, norvégien, néerlandais, flamand, grec, ukrainien, danois, hindi, tchèque, hongrois et roumain. Sources : 台灣流行音樂200最佳專輯 (1975-1992, Taïwan), Rolling Stone Indonesia (150 Album Indonesia Terbaik, 2007), Rolling Stone Chile (Los 50 mejores discos chilenos, 2008), Nación Rock (51 mejores discos de rock chileno, 2016), Rolling Stone en Español (50 grandes álbumes colombianos del siglo XXI), Hürriyet Kelebek (Türkiye'nin en iyi 100 albümü), Telex (A 100 legfontosabb magyar lemez, 2026) et HVG (Minden idők legjobb magyar lemezei, 2014), Lust for Life (Holland Troef, 2018), Espreso (30 альбомів України, 2021), Mr & Mrs 55 (Top 30 classic Bollywood soundtracks) et Film Companion (albums de la décennie 2010) ; à défaut de classement critique national accessible (Suède, Norvège, Danemark, Belgique, Pologne, République tchèque, Roumanie, Grèce, Mexique, Espagne, Égypte, Liban, Maroc, Tunisie, Syrie, Irak, Iran, Inde, Thaïlande, Viêt Nam) : classements par pays de BestEverAlbums, complétés par une sélection éditoriale des artistes majeurs de ces scènes. Albums : ceux des classements quand ils en donnent un.
 - **Artistes femmes et non binaires (2026-12)** : artistes absentes de la base, relevées dans des classements consacrés aux femmes et aux artistes queer, trans et non binaires. Sources : DigitalDreamDoor (200 Best Albums by Female Artists, 2025), The FADER (150 More Great Albums Made by Women, 2017), Autostraddle (50 best albums of the 2010s by queer and trans musicians), WhatCulture (10 transgender and non-binary musicians), Stacker (50 best albums by LGBTQ musicians), LatFem et Ruidosa (encuesta de discos de artistas latinoamericanas, 2021), Billboard (50 Best Female Latin Pop Artists of All Time, 2025). Aucun classement critique en français n'a été trouvé. NPR (Turning the Tables) et Rolling Stone (Women Who Rock) refusent l'accès automatisé : non consultés. Albums : ceux des classements quand ils en donnent un.
 - **Classements de genre et nationaux, troisième série (2026-12-11)** : artistes absents de la base, cités par Rolling Stone Indonesia (150 Album Indonesia Terbaik, 2007), Rolling Stone Brasil (2007), Rolling Stone (50 Best Latin-American Rock Albums, 2023 ; 100 Greatest Country Albums, 2022), Jazzwise (100 Jazz Albums That Shook the World, 2006), MOJO (50 Greatest Reggae Albums, 2023), Pitchfork (50 Best IDM Albums, 2017 ; 50 Best Ambient Albums, 2016) et Thump (99 Greatest Dance Albums, 2015). Albums : ceux des classements. Composition : femmes d'après MusicBrainz, hommes déduits de MusicBrainz au build ; groupes non vérifiés.
+- **Scènes européennes (2026-12-15)** : moins de 30 artistes par sous-genre, à partir de la 3.4.0 ; chaque retrait a été jugé sur la place dans les classements, le rôle dans la scène, le nombre de langues Wikipédia et les liens avec les autres artistes. Rock & pop ukrainiens, de 38 à 25 artistes : la liste d'Espreso (30 альбомів України, 2021) n'a pas de rang, d'où un choix éditorial ; Okean Elzy y arrive depuis « Rock russe & soviétique ». Rock russe & soviétique, de 31 à 20 : carrières solo de leaders représentés par leur groupe (Boris Grebenshchikov, Leonid Fyodorov, Egor i Opizdenevshie) et groupes les moins connus retirés. Pop & rock suédois, de 37 à 24, choix éditorial : aucun classement critique national accessible ; Lars Gullin et Jan Johansson passent dans « Jazz européen & ECM », Monica Zetterlund dans « Jazz vocal ». Pop & rock néerlandais, de 30 à 22, choix éditorial.
+- **Rock et chanson d'Italie (2026-12-15)** : rock italien réduit de 36 à 25 artistes, chanson italienne de 31 à 23. Gardés : ceux classés 50e ou mieux par Rolling Stone Italia (I 100 dischi italiani più belli di sempre, 2012), plus Marlene Kuntz, Gianna Nannini, Litfiba, Skiantos et Krisma pour le rock, Paolo Conte, Gino Paoli, Mina, Enzo Jannacci, Antonello Venditti, Mia Martini, Piero Ciampi et la Nuova Compagnia di Canto Popolare pour la chanson, par choix éditorial. De cette liste, seuls les artistes classés 50e ou mieux, ou cités pour au moins 2 albums, doivent désormais avoir une fiche (`keep_top`, `keep_albums`) ; les autres gardent leur badge s'ils en ont déjà une.
+- **Pop & rock turcs, rock chilien (2026-12-15)** : Turquie réduite de 37 à 24 artistes, avec les mêmes critères ; de la liste du jury publiée par Hürriyet (100 albums, 2017), seules les 10 premières places sont connues, d'où un choix éditorial pour le reste (Nur Yoldaş, 10e, est gardée). Chili réduit de 31 à 22 : les 19 artistes de ce sous-genre cités par Rolling Stone Chile (Los 50 mejores discos chilenos, 2008), plus Chancho en Piedra, Javiera Mena et Camila Moreno par choix éditorial. Les listes ne servent qu'à ce choix, pas au classement agrégé.
+- **Découpages de la 3.4.0 (2026-12-15)** : aucun artiste cité par un classement ne part. La Corée, 62 artistes en deux sous-genres, devient « Folk coréen » (12), « Rock & blues coréens » (15), « Pop & ballades coréennes (avant la K-pop) » (12) et « Rock indé coréen (Hongdae) » (12) ; 11 artistes retirés, classés 75e ou plus loin avec un seul album dans la liste de Kyunghyang Shinmun & Gaseum Network (2007), ou déjà représentés par leur groupe ; Lee So-ra gardée par choix éditorial. « Indie rock 2000s » devient « Indie rock nord-américain 2000s » (26) et « Indie rock britannique 2000s » (6) ; Brandon Flowers et Peter Doherty, représentés par leurs groupes, retirés. « Mandopop & cantopop » devient « Mandopop » (24) et « Cantopop » (9, Faye Wong est dans les deux) ; Cui Jian reste dans « Rock chinois ». « Raï & musiques maghrébines » devient « Raï » (10) et « Chaâbi, kabyle & musiques du Maghreb » (21) ; Hamid El Kasri et Hasna El Becharia passent dans « Gnawa ». « Metalcore & mathcore » devient « Metalcore » (23) et « Mathcore » (7) ; Suicide Silence et Despised Icon restent en « Deathcore » seulement. « Indie pop scandinave 2000s » (8) sort de « Pop expérimentale & indie pop 2000s » (22). Six sous-genres ont changé de nom et d'adresse.
+- **Genres internationaux allégés (2026-12-15)** : seulement des artistes cités par aucun classement, surtout des carrières solo et des supergroupes dont les musiciens restent représentés par leurs groupes. Alt-country & americana : John Butler Trio, Levon Helm, Lydia Loveless et Whiskeytown retirés (27 restent). Indie folk : Philip Selway et Monsters of Folk (28). Art pop : FFS et The Good, the Bad & the Queen (28). R&B alternatif : Zayn (29).
+- **Artistes pop ajoutés (2026-12-15)** : neuf artistes majeurs absents depuis le découpage par décennie, à la demande de l'utilisateur : Robbie Williams, Take That, Savage Garden et Natalie Imbruglia (90s), Nelly Furtado et Lily Allen (2000s), Ed Sheeran (2010s), RAYE et Tate McRae (2020s). Aucun n'est cité par un classement du site. « Pop 2010s » est désormais à 29 artistes.
+- **Sleep Token (2026-12-15)** : ajouté à « Metal progressif & djent » par choix éditorial de l'utilisateur ; cité par aucun classement du site. Ses membres sont masqués et anonymes : composition laissée non vérifiée.
+- **Hard rock & Heavy metal, une famille à part (2026-12-15)** : ce qui descend directement du hard rock des années 70 (hard rock, heavy metal, glam, power, shred, doom, stoner). Le thrash et tout ce qui en vient, le sludge, le death-doom et les hybrides (nu metal, metalcore, progressif…) restent dans Metal, qui garde son nom : « metal extrême » serait faux pour un tiers.
+- **Hip-Hop, Rap, R&B, une seule famille (2026-12-15)** : aucune limite à tracer entre hip-hop et rap, ni par époque ou par pays. Ordre de ses sous-genres : hip-hop américain, rap francophone, rap des autres pays, puis R&B à partir du new jack swing. La neo-soul et tout ce qui précède restent dans Soul & Funk.
+- **Noms de familles** : quand un nom réunit plusieurs styles, chacun prend une majuscule, dans chaque langue (« Country & Folk », « Hard rock & Heavy metal ») ; « Drum & bass » est un seul style. Les noms de sous-genres ne gardent la majuscule qu'au premier mot.
 - **Longues listes nationales (2026-12-14)** : le site vise une dizaine d'artistes par sous-genre, pas l'exhaustivité. Pour Rolling Stone Indonesia (150 albums), seuls les artistes classés 20e ou mieux, ou cités pour au moins 2 albums, doivent avoir une fiche (`keep_top`, `keep_albums`) : 85 artistes de « Pop & rock indonésiens » retirés, 25 gardés. Les autres entrées ne comptent que pour un artiste du pays (`country`) qui a déjà sa fiche : un homonyme ne reçoit pas leurs albums (`major_entries()` dans `build.py`).
 - **Pop par décennie (2026-12-14)** : « Pop 2000-2025 » (68 artistes) découpée en Pop 90s, 2000s, 2010s et 2020s. Un artiste n'y a qu'une décennie, celle de l'album mis en avant ; seuls les artistes pop majeurs en ont plusieurs, avec un autre album à chaque fois (`@Artiste : Album`). « Pop 90s » reprend des artistes déjà présents dans d'autres sous-genres. 13 carrières solo mineures de membres de groupes retirées.
 - **Singer-songwriters par période (2026-12-14)** : « Singer-songwriters pop & rock (80s-2020s) » (45 artistes) découpé en 80s, 90s et 2000-2025, un seul sous-genre par artiste, selon l'album mis en avant. John Prine, Joan Armatrading et Marianne Faithfull passent dans « Singer-songwriters 70s » ; Jeff Buckley et Elliott Smith quittent « Auteures-compositrices rock (90s) », réservé aux femmes, pour les 90s ; David Knopfler, SuperHeavy, Rob Thomas et Mary Lambert retirés.
@@ -279,7 +296,7 @@ Dans `data/reports/`, versionnés pour suivre leur évolution d'une mise à jour
 | `verification-report.tsv` | `enrich.py` | Albums introuvables, pays ou genre divergents d'après MusicBrainz | À examiner au cas par cas |
 
 `check.py` (même en `--static`, donc à chaque déploiement) refuse aussi : un album du classement absent de sa fiche, un
-artiste sans album, un sous-genre de 40 artistes ou plus, un crédit de classement sans fiche (hors compilations), une
+artiste sans album, un sous-genre de 30 artistes ou plus, un crédit de classement sans fiche (hors compilations), une
 traduction anglaise de pays ou de classement manquante. `python3 scripts/make.py check` vérifie en plus l'interface et le site construit (tokens, fichiers, une page par
 adresse, rendu comparé au dernier commit).
 
@@ -287,9 +304,25 @@ adresse, rendu comparé au dernier commit).
 
 **Ajouter un artiste**
 
-1. Dans le fichier de seeds de sa famille, sous le bon `## Sous-genre` : `Nom | pays | composition | Album (année); …`.
-2. `python3 scripts/make.py site`, puis relire `data/reports/build-warnings.txt`.
-3. Facultatif : `python3 scripts/make.py data mb mbrg export mbdisc` pour le faire vérifier par MusicBrainz.
+1. Se poser les cinq questions d'« Ajouter ou retirer un artiste » ([Conventions](#conventions)) ; un sous-genre déjà à 29
+   artistes demande d'abord un retrait.
+2. Dans le fichier de seeds de sa famille, sous le bon `## Sous-genre` : `Nom | pays | composition | Album (année); …`.
+3. `python3 scripts/make.py site`, puis relire `data/reports/build-warnings.txt`.
+4. Facultatif : `python3 scripts/make.py data mb mbrg export mbdisc` pour le faire vérifier par MusicBrainz.
+
+**Retirer un artiste**
+
+1. Se poser les cinq mêmes questions. Ne jamais retirer un artiste cité par un classement généraliste ou de genre (champ
+   `c` de ses albums dans `data/db.json`) : `charts-artistes-absents.tsv` doit rester vide. Exception : une longue liste
+   nationale limitée par `keep_top`, `keep_albums` et `country` dans `data/chart-lists.json`.
+2. Supprimer sa ligne dans les seeds. S'il est cité ailleurs par `@Artiste`, y déplacer plutôt sa définition complète ;
+   supprimer aussi son nom après le `>` d'autres artistes.
+3. `data/overrides.json` : supprimer son bloc et son identifiant dans `members`, `not_members`, `family` et `not_family`.
+   `data/year-checks.json` : supprimer ses entrées `Artiste|Album`.
+4. Chercher son nom dans `data/chart-fixes.json`, `tests/`, `docs/`, `scripts/`, `src/` et dans les descriptions du
+   sous-genre (seeds et `data/i18n/`).
+5. `python3 scripts/make.py images`, puis comparer avec la base d'avant : nombre d'artistes attendu, même classement
+   agrégé, `git diff data/reports`.
 
 **Ajouter un sous-genre**
 

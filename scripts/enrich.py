@@ -265,12 +265,12 @@ techstep neurofunk liquid-funk jump-up halftime-minimal-dnb uk-garage-2-step gri
 uk-funky-bassline global-bass-music memphis-rap instrumental-hip-hop drill
 cloud-rap-emo-rap contemporary-alternative-rap bounce-dirty-south 90s-french-rap french-rap
 classic-womens-blues hill-country-blues freak-folk-new-weird-america american-primitive
-new-uk-jazz-scene spiritual-jazz european-jazz-ecm city-pop shibuya-kei j-rock-japanese-indie mandopop-cantopop
+new-uk-jazz-scene spiritual-jazz european-jazz-ecm city-pop shibuya-kei j-rock-japanese-indie mandopop cantopop
 k-pop quebec-chanson uk-dub-steppers lovers-rock dancehall calypso-soca kompa-zouk
 funk-carioca cumbia-chicha nueva-cancion-latin-folk highlife-juju
 amapiano south-african-music mande-malian-music
 senegalese-music-mbalax-more congolese-rumba-soukous tuareg-desert-blues ethiopian-music-ethio-jazz
-rai-north-african-music tarab-classical-arabic-music anatolian-iranian-psych indian-filmi-music
+maghreb-music rai tarab-classical-arabic-music anatolian-iranian-psych indian-filmi-music
 indian-classical-qawwali drone-experimental-ambient noise-power-electronics
 greek-music nordic-folk-joik klezmer
 french-regional-music russian-soviet-rock movida-spanish-song belgian-rap quebec-rap
@@ -292,8 +292,8 @@ sea-shanties north-american-indigenous-music third-stream dark-jazz chamber-jazz
 indo-jazz-world-jazz free-improvisation swamp-pop street-soul-brit-soul gnawa persian-ottoman-art-music
 music-of-china-korea hawaii-indigenous-oceania candombe-uruguayan-music schlager field-recordings-soundscapes
 hi-nrg freestyle hardstyle-happy-hardcore great-performers-recordings
-italian-rock italian-pop-musica-leggera russian-post-soviet-pop japanese-rock-60s-80s korean-folk-rock
-early-korean-pop russian-language-rap argentine-rock-rock-nacional brazilian-rock
+italian-rock italian-pop-musica-leggera russian-post-soviet-pop japanese-rock-60s-80s korean-folk korean-rock
+korean-pop-ballads korean-indie-rock russian-language-rap argentine-rock-rock-nacional brazilian-rock
 dutch-pop-rock-nederpop belgian-pop-rock swedish-pop-rock norwegian-pop-rock danish-pop-rock polish-rock-pop
 czech-rock-song hungarian-rock-pop romanian-rock-pop ukrainian-rock-pop greek-rock-pop spanish-rock-indie
 chilean-rock turkish-pop-rock arabesk anatolian-folk-turku persian-pop arab-alternative-scene south-asian-rock-indie

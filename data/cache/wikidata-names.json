@@ -114,20 +114,6 @@
 },
 "year": 1988
 },
-"ahn-chi-hwan": {
-"cc": [
-"KR"
-],
-"human": true,
-"q": "Q12605856",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "An Chi-hwan"
-},
-"year": 1965
-},
 "alcolirykoz": {
 "cc": [
 "CO"
@@ -330,18 +316,6 @@
 "fr": "Balkan Beat Box"
 },
 "year": 2003
-},
-"banda-nueva": {
-"cc": [
-"CO"
-],
-"human": false,
-"q": "Q5962106",
-"sex": [],
-"wiki": {
-"es": "La Banda Nueva"
-},
-"year": 1972
 },
 "batushka": {
 "cc": [
@@ -949,16 +923,6 @@
 ],
 "year": null
 },
-"como-asesinar-a-felipes": {
-"cc": [],
-"human": false,
-"q": "Q91791149",
-"sex": [],
-"wiki": {
-"es": "Cómo asesinar a Felipes"
-},
-"year": null
-},
 "conlon-nancarrow": {
 "cc": [
 "US",
@@ -1334,16 +1298,6 @@
 },
 "year": 1966
 },
-"fantom-2": {
-"cc": [],
-"human": false,
-"q": "Q12165253",
-"sex": [],
-"wiki": {
-"uk": "Фантом-2 (гурт)"
-},
-"year": null
-},
 "faramarz-aslani": {
 "cc": [
 "IR"
@@ -1585,19 +1539,6 @@
 }
 ],
 "year": null
-},
-"genesis-colombia": {
-"cc": [
-"CO"
-],
-"human": false,
-"q": "Q5532775",
-"sex": [],
-"wiki": {
-"en": "Génesis (band)",
-"es": "Génesis (banda de Colombia)"
-},
-"year": 1972
 },
 "geoffrey-oryema": {
 "cc": [
@@ -2167,16 +2108,6 @@
 },
 "year": 1951
 },
-"international-harvester": {
-"cc": [],
-"human": false,
-"q": "Q7849101",
-"sex": [],
-"wiki": {
-"en": "Träd, Gräs & Stenar"
-},
-"year": 1969
-},
 "inu": {
 "cc": [
 "JP"
@@ -2711,18 +2642,6 @@
 },
 "year": 1988
 },
-"krasnoznamyonnaya-diviziya-imeni-moyey-babushki": {
-"cc": [
-"RU"
-],
-"human": false,
-"q": "Q30889054",
-"sex": [],
-"wiki": {
-"ru": "Краснознамённая дивизия имени моей бабушки"
-},
-"year": null
-},
 "kurt-weill": {
 "cc": [
 "US",
@@ -2756,20 +2675,6 @@
 },
 "year": 1969
 },
-"la-pestilencia": {
-"cc": [
-"CO"
-],
-"human": false,
-"q": "Q6464394",
-"sex": [],
-"wiki": {
-"en": "La Pestilencia",
-"es": "La Pestilencia",
-"fr": "La Pestilencia"
-},
-"year": 1986
-},
 "le-thu": {
 "cc": [
 "VN"
@@ -2784,35 +2689,6 @@
 },
 "year": 1943
 },
-"lee-jung-sun": {
-"cc": [
-"KR"
-],
-"human": true,
-"q": "Q16079942",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"ko": "이정선 (가수)"
-},
-"year": 1950
-},
-"lee-seung-yeol": {
-"cc": [
-"KR"
-],
-"human": true,
-"q": "Q12611915",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"ko": "이승열",
-"zh": "李昇烈 (歌手)"
-},
-"year": 1970
-},
 "lemchaheb": {
 "cc": [
 "MA"
@@ -2824,23 +2700,6 @@
 "fr": "Lemchaheb"
 },
 "year": null
-},
-"leonid-fyodorov": {
-"cc": [
-"RU",
-"SU"
-],
-"human": true,
-"q": "Q4493988",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"pl": "Leonid Fiodorow (muzyk)",
-"ru": "Фёдоров, Леонид Валентинович",
-"uk": "Федоров Леонід Валентинович"
-},
-"year": 1963
 },
 "les-mccann-eddie-harris": {
 "cc": [],
@@ -2926,30 +2785,6 @@
 },
 "year": 1973
 },
-"liuk": {
-"cc": [
-"UA"
-],
-"human": false,
-"q": "Q1974048",
-"sex": [],
-"wiki": {
-"en": "Luk (band)"
-},
-"year": 1999
-},
-"los-jockers": {
-"cc": [
-"CL"
-],
-"human": false,
-"q": "Q5979863",
-"sex": [],
-"wiki": {
-"es": "Los Jocker's"
-},
-"year": 1964
-},
 "loud": {
 "cc": [
 "CA"
@@ -3021,37 +2856,6 @@
 "fr": "Lubomyr Melnyk"
 },
 "year": 1948
-},
-"luca-carboni": {
-"cc": [
-"IT"
-],
-"human": true,
-"q": "Q119422",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Luca Carboni",
-"es": "Luca Carboni",
-"fr": "Luca Carboni"
-},
-"year": 1962
-},
-"luna-ua": {
-"cc": [
-"UA"
-],
-"human": true,
-"q": "Q26776821",
-"sex": [
-"Q6581072"
-],
-"wiki": {
-"en": "Luna (Ukrainian singer)",
-"fr": "Luna (chanteuse ukrainienne)"
-},
-"year": 1990
 },
 "lura": {
 "cc": [
@@ -3753,18 +3557,6 @@
 },
 "year": 1932
 },
-"petlya-pristrastiya": {
-"cc": [
-"BY"
-],
-"human": false,
-"q": "Q30894699",
-"sex": [],
-"wiki": {
-"es": "Petlia Pristrastija"
-},
-"year": null
-},
 "petrol-girls": {
 "cc": [
 "GB"
@@ -3876,16 +3668,6 @@
 "en": "Princess Loko"
 },
 "year": 1979
-},
-"propala-hramota": {
-"cc": [],
-"human": false,
-"q": "Q12144938",
-"sex": [],
-"wiki": {
-"uk": "Пропала грамота (гурт)"
-},
-"year": null
 },
 "puff-daddy-the-family": {
 "cc": [
@@ -4202,18 +3984,6 @@
 },
 "year": 1943
 },
-"second-moon": {
-"cc": [
-"KR"
-],
-"human": false,
-"q": "Q12593679",
-"sex": [],
-"wiki": {
-"en": "Second Moon"
-},
-"year": 2004
-},
 "sergio-mendes-brasil-66": {
 "cc": [
 "BR"
@@ -4490,16 +4260,6 @@
 },
 "year": null
 },
-"stuk-bambuka-v-xi-chasov": {
-"cc": [],
-"human": false,
-"q": "Q4444613",
-"sex": [],
-"wiki": {
-"ru": "Стук Бамбука в XI часов"
-},
-"year": null
-},
 "suntaraporn": {
 "cc": [
 "TH"
@@ -4679,19 +4439,6 @@
 },
 "year": 1978
 },
-"the-vyo": {
-"cc": [
-"UA"
-],
-"human": false,
-"q": "Q12127698",
-"sex": [],
-"wiki": {
-"ru": "The ВЙО",
-"uk": "The ВЙО"
-},
-"year": 1991
-},
 "thomas-mapfumo": {
 "cc": [
 "ZW"
@@ -4720,19 +4467,6 @@
 "es": "Thorr's Hammer"
 },
 "year": 1994
-},
-"tol": {
-"cc": [
-"UA"
-],
-"human": false,
-"q": "Q4449029",
-"sex": [],
-"wiki": {
-"ru": "ТОЛ (группа)",
-"uk": "ТОЛ"
-},
-"year": 2003
 },
 "tong-an-ge": {
 "cc": [
@@ -4924,16 +4658,6 @@
 "fr": "Venya D'rkin"
 },
 "year": 1970
-},
-"vezha-khmar": {
-"cc": [],
-"human": false,
-"q": "Q12088161",
-"sex": [],
-"wiki": {
-"uk": "Вежа хмар"
-},
-"year": null
 },
 "vigen": {
 "cc": [

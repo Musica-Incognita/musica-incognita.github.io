@@ -10,9 +10,9 @@ A static website for **discovering music styles**: for each precise subgenre (ju
 blackgaze…), the essential artists; for each artist, **the albums to start with** and **links to related artists and
 neighbouring scenes**.
 
-It is neither a player nor an exhaustive catalogue: it is a selection to browse (fewer than 40 artists per subgenre), with a “Listen” search link for every
+It is neither a player nor an exhaustive catalogue: it is a selection to browse (fewer than 30 artists per subgenre), with a “Listen” search link for every
 album (Tidal, Spotify, YouTube Music, Apple Music, Amazon Music or Deezer, chosen once and remembered, changeable in the settings).
-About 6,000 artists, 505 subgenres in 21 families, 184 countries; the interface is in English (by default), Spanish and
+About 5,900 artists, 512 subgenres in 21 families, 184 countries; the interface is in English (by default), Spanish and
 French.
 
 ## Using the site
@@ -27,6 +27,8 @@ preview when the link is shared.
   the home page, links on every page, aggregate album ranking (`/ranking/`) in the header.
 - **Search** (`/` key): artists, subgenres, families. **Random artist**: an artist from the whole database.
 - **World map**: countries coloured by number of artists; a click adds a country to the filter, a second click removes it.
+- **Subgenre page**: one album per artist to get into the scene, the first 10 then “Show more”; sorted by recommendation, or
+  from the oldest or the newest.
 - **Artist page**: the albums to start with (1 to 5, depending on the discography and ranked albums; more if the artist has more albums in the aggregate ranking), then related
   artists: the band and its members, relatives, artists from the same scene.
 - **Home page**: its band folds down to the key figures (triangle at the top right, or in the settings).

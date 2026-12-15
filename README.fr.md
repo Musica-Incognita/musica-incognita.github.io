@@ -10,9 +10,9 @@ Un site statique pour **découvrir des styles musicaux** : pour chaque sous-genr
 coldwave, blackgaze…), les artistes incontournables ; pour chaque artiste, **les albums par lesquels commencer** et des
 **liens vers des artistes et des scènes voisines**.
 
-Ce n'est ni un lecteur ni un catalogue exhaustif : une sélection à parcourir (moins de 40 artistes par sous-genre), avec pour chaque album un lien de
+Ce n'est ni un lecteur ni un catalogue exhaustif : une sélection à parcourir (moins de 30 artistes par sous-genre), avec pour chaque album un lien de
 recherche « Écouter » (Tidal, Spotify, YouTube Music, Apple Music, Amazon Music ou Deezer, choisi une fois et retenu,
-modifiable dans les paramètres). Environ 6 000 artistes, 505 sous-genres répartis en 21 familles, 184 pays ; interface
+modifiable dans les paramètres). Environ 5 900 artistes, 512 sous-genres répartis en 21 familles, 184 pays ; interface
 en anglais (par défaut), en espagnol et en français.
 
 ## Utilisation
@@ -28,6 +28,8 @@ aperçu quand on partage le lien.
   familles de l'accueil, liens de chaque page, classement agrégé (`/ranking/`) dans l'en-tête.
 - **Recherche** (touche `/`) : artistes, sous-genres, familles. **Artiste au hasard** : un artiste de toute la base.
 - **Carte du monde** : pays colorés selon le nombre d'artistes ; un clic ajoute un pays au filtre, un second l'en retire.
+- **Page de sous-genre** : un album par artiste pour entrer dans la scène, les 10 premiers puis « Afficher plus » ; tri par
+  recommandation, du plus ancien ou du plus récent.
 - **Fiche artiste** : les albums par lesquels commencer (de 1 à 5 selon la discographie et les albums classés, plus si l'artiste a davantage d'albums au classement agrégé), puis
   les artistes proches : le groupe et ses membres, la famille, les artistes de la même scène.
 - **Accueil** : son bandeau se replie sur les chiffres clés (triangle en haut à droite, ou dans les paramètres).

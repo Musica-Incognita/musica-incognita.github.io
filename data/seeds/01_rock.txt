@@ -110,53 +110,6 @@ The Charlie Daniels Band | US | m | Fire on the Mountain (1974)
 Outlaws | US | m | Outlaws (1975)
 Molly Hatchet | US | m | Flirtin' with Disaster (1979)
 
-## Hard rock 70s | 70s-hard-rock | 1968-1979 | Riffs massifs, volume, virtuosité : le pont entre blues rock et heavy metal.
-Led Zeppelin | GB | m | Led Zeppelin IV (1971); Physical Graffiti (1975); Led Zeppelin II (1969)
-Deep Purple | GB | m | Machine Head (1972); In Rock (1970); Made in Japan (1972, live)
-Aerosmith | US | m | Toys in the Attic (1975); Rocks (1976); Pump (1989)
-Queen | GB | m | A Night at the Opera (1975); Sheer Heart Attack (1974); News of the World (1977)
-Van Halen | US | m | Van Halen (1978); 1984 (1984)
-Thin Lizzy | IE | m | Jailbreak (1976); Live and Dangerous (1978, live); Black Rose: A Rock Legend (1979)
-Kiss | US | m | * groupe
-Alice Cooper | US | m | Billion Dollar Babies (1973); Welcome to My Nightmare (1975); Killer (1971); School's Out (1972)
-Heart | US | fx | Dreamboat Annie (1975); Little Queen (1977); Heart (1985)
-The Runaways | US | f | The Runaways (1976); Queens of Noise (1977)
-Uriah Heep | GB | m | Demons and Wizards (1972); Look at Yourself (1971); The Magician's Birthday (1972) [groupe]
-Bad Company | GB | m | Bad Company (1974); Straight Shooter (1975) [groupe] > Free, Mott the Hoople, King Crimson
-@Golden Earring
-Beck, Bogert & Appice | GB | m | Beck, Bogert & Appice (1973) [groupe] > The Yardbirds
-West, Bruce & Laing | US | m | Why Dontcha (1972) [groupe] > Cream
-Ace Frehley | US | m | Ace Frehley (1978); Trouble Walkin' (1989); Anomaly (2009)
-
-## Hard rock 80s-90s | 80s-90s-hard-rock | 1980-1999 | D'AC/DC à Guns N' Roses : refrains de stade, guitares affûtées et grosse production.
-AC/DC | AU | m | Back in Black (1980); Highway to Hell (1979); Let There Be Rock (1977)
-Guns N' Roses | US | m | Appetite for Destruction (1987); Use Your Illusion I (1991); Use Your Illusion II (1991)
-Scorpions | DE | m | * groupe
-Whitesnake | GB | | Whitesnake (1987); Slide It In (1984); Ready an' Willing (1980) [groupe] > Deep Purple
-Joan Jett & the Blackhearts | US | fx | I Love Rock 'n' Roll (1981); Bad Reputation (1980)
-Living Colour | US | m | * groupe
-Page & Plant | GB | m | No Quarter: Jimmy Page and Robert Plant Unledded (1994, live); Walking into Clarksdale (1998) [groupe] > Led Zeppelin
-Phil Lynott | IE | m | Solo in Soho (1980); The Philip Lynott Album (1982)
-Brian May | GB | m | Back to the Light (1992); Another World (1998)
-Ian Gillan | GB | m | Naked Thunder (1990); Gillan's Inn (2006)
-Sammy Hagar | US | m | Standing Hampton (1981); Nine on a Ten Scale (1976)
-D-A-D | DK | m | No Fuel Left for the Pilgrims (1989)
-Pretty Maids | DK | m | Future World (1987)
-Vandenberg | NL | m | Vandenberg (1982)
-Dizzy Mizz Lizzy | DK | m | Dizzy Mizz Lizzy (1994)
-Divinyls | AU | fx | Desperate (1983); Divinyls (1991)
-
-## Hard rock 2000-2025 | 2000s-2020s-hard-rock | 2000-2025 | Le retour du gros riff : nouveaux groupes fidèles aux années 70 et supergroupes de vétérans.
-The Darkness | GB | m | * groupe
-Velvet Revolver | US | m | Contraband (2004) [groupe] > Guns N' Roses, Stone Temple Pilots
-Airbourne | AU | m | * groupe
-Slash | US | m | Slash (2010); Orgy of the Damned (2024)
-Halestorm | US | fx | * groupe
-Andrew W.K. | US | | * solo
-Black Country Communion | US | m | Black Country Communion (2010); 2 (2011) [groupe] > Deep Purple, Led Zeppelin, Dream Theater
-Chickenfoot | US | m | Chickenfoot (2009) [groupe] > Van Halen, Red Hot Chili Peppers
-Hollywood Vampires | US | m | Hollywood Vampires (2015) [groupe] > Aerosmith
-
 ## Glam rock | glam-rock | 1971-1975 | Paillettes, androgynie, refrains taillés pour les stades et le Top of the Pops.
 David Bowie | GB | | The Rise and Fall of Ziggy Stardust and the Spiders from Mars (1972); Hunky Dory (1971); Low (1977)
 T. Rex | GB | fx | Electric Warrior (1971); The Slider (1972)
@@ -683,7 +636,7 @@ Black Lips | US | m | Good Bad Not Evil (2007)
 The Dead Weather | US | fx | Sea of Cowards (2010) > The Kills, The White Stripes
 The Raconteurs | US | m | Broken Boy Soldiers (2006); Consolers of the Lonely (2008) [groupe] > The White Stripes, The Dead Weather
 
-## Indie rock 2000s | 2000s-indie-rock | 2000-2012 | L'âge d'or de Pitchfork : fanfares, choeurs et lyrisme.
+## Indie rock nord-américain 2000s | 2000s-north-american-indie-rock | 2000-2012 | L'âge d'or de Pitchfork : fanfares, chœurs et lyrisme.
 Arcade Fire | CA | fx | Funeral (2004); Neon Bible (2007); The Suburbs (2010)
 The National | US | m | Boxer (2007); High Violet (2010); Alligator (2005)
 Wilco | US | m | Yankee Hotel Foxtrot (2002); A Ghost Is Born (2004); Being There (1996)
@@ -696,29 +649,28 @@ Vampire Weekend | US | m | Vampire Weekend (2008); Modern Vampires of the City (
 The New Pornographers | CA | fx | Mass Romantic (2000); Twin Cinema (2005)
 Feist | CA | f | The Reminder (2007); Let It Die (2004); Metals (2011)
 Band of Horses | US | m | * groupe
-Brandon Flowers | US | m | Flamingo (2010); The Desired Effect (2015)
-Peter Doherty | GB | m | Grace/Wastelands (2009); Hamburg Demonstrations (2016)
 Black Rebel Motorcycle Club | US | fx | * groupe
-Clinic | GB | m | * groupe
 Constantines | CA | m | * groupe
 Destroyer | CA | m | * solo
-Doves | GB | m | * groupe
 Girls | US | m | * groupe
-Glasvegas | GB | fx | * groupe
-Klaxons | GB | m | * groupe
 Les Savy Fav | US | m | * groupe
 My Morning Jacket | US | m | * groupe
-Mystery Jets | GB | m | * groupe
 Rilo Kiley | US | fx | * groupe
 Stephen Malkmus | US | | * solo
 Ted Leo and the Pharmacists | US | fx | * groupe
-The Coral | GB | m | * groupe
 The Hold Steady | US | m | * groupe
 The Thermals | US | fx | * groupe
 The Wrens | US | m | * groupe
 Wolf Parade | CA | m | * groupe
-Cage the Elephant | US | m | Melophobia (2013); Tell Me I'm Pretty (2015); Social Cues (2019)
 Tegan and Sara | CA | f | The Con (2007); Heartthrob (2013)
+
+## Indie rock britannique 2000s | 2000s-british-indie-rock | 2000-2010 | Doves, The Coral, Klaxons : mélancolie de Manchester, psychédélisme des bords de la Mersey et fièvre nu rave.
+Doves | GB | m | * groupe
+The Coral | GB | m | * groupe
+Klaxons | GB | m | * groupe
+Clinic | GB | m | * groupe
+Glasvegas | GB | fx | * groupe
+Mystery Jets | GB | m | * groupe
 
 ## Singer-songwriters indé 2010-2025 | 2010s-2020s-indie-singer-songwriters | 2010-2025 | De Mitski à Phoebe Bridgers et Kurt Vile : les plumes solo du rock indé, entre confidences et guitares.
 Mitski | US | f | Be the Cowboy (2018); Puberty 2 (2016); The Land Is Inhospitable and So Are We (2023)
@@ -752,6 +704,7 @@ Alt-J | GB | m | * groupe
 Haim | US | f | * groupe
 Car Seat Headrest | US | m | * groupe
 Wednesday | US | fx | Rat Saw God (2023)
+Cage the Elephant | US | m | Melophobia (2013); Tell Me I'm Pretty (2015); Social Cues (2019)
 Japandroids | CA | m | * groupe
 Titus Andronicus | US | m | * groupe
 Wild Beasts | GB | m | * groupe

@@ -1,4 +1,5 @@
 """En-tête et colonne : menu « Paramètres » (langue, thème), au hasard, retour à l'accueil, colonne repliable, titres d'onglet."""
+import json
 import re
 import unittest
 
@@ -216,6 +217,81 @@ class Interface(PageTest):
         self.open("/artist/pixies/?lang=fr")
         expect(p.locator("ol.al > li:visible")).to_have_count(4)
         expect(p.locator("#albMore")).to_have_count(0)
+
+    def test_discographie_de_base_repliee_et_triee(self):
+        # page de sous-genre : 10 albums, « Afficher plus » montre les autres ; tri recommandé, par date croissante ou décroissante
+        p = self.page
+        self.open("/subgenre/shoegaze/?lang=fr")
+        tous, albums, bouton = p.locator("#discList > li"), p.locator("#discList > li:visible"), p.locator("#discMore")
+        tri = lambda v: p.locator(f'#discSort [data-v="{v}"]')
+        noms = lambda: p.locator("#discList > li .al-s a").all_text_contents()
+        annees = lambda: [int(y) for y in tous.evaluate_all("l => l.map(e => e.dataset.y)")]
+        total = tous.count()
+        self.assertGreater(total, 11)
+        expect(albums).to_have_count(10)
+        expect(bouton).to_have_text(f"Afficher plus ({total - 10} albums)")
+        expect(tri("rec")).to_have_attribute("aria-pressed", "true")
+        recommandes = noms()
+        self.assertEqual(recommandes, self.js("S['shoegaze'].artists.map(x => A[x].name)"))
+        tri("old").click()
+        self.assertEqual(annees(), sorted(annees()))
+        expect(tri("old")).to_have_attribute("aria-pressed", "true")
+        expect(tri("rec")).to_have_attribute("aria-pressed", "false")
+        expect(albums).to_have_count(10)  # toujours repliée : les 10 plus anciens
+        self.assertEqual([i for i, v in enumerate(tous.evaluate_all("l => l.map(e => !e.hidden)")) if v], list(range(10)))
+        tri("new").click()
+        self.assertEqual(annees(), sorted(annees(), reverse=True))
+        bouton.click()
+        expect(albums).to_have_count(total)
+        expect(bouton).to_have_text("Réduire")
+        # tri et liste dépliée gardés au retour d'une fiche
+        p.locator("#discList > li .al-s a").last.click()
+        expect(p.locator("#albMore, .art-s").first).to_be_visible()
+        p.go_back()
+        expect(albums).to_have_count(total)
+        expect(tri("new")).to_have_attribute("aria-pressed", "true")
+        tri("rec").click()
+        self.assertEqual(noms(), recommandes)
+        bouton.click()
+        expect(albums).to_have_count(10)
+
+    def test_discographie_de_base_courte_sans_bouton(self):
+        # jamais « Afficher plus » pour un seul album caché : 11 albums ou moins, tous affichés
+        p = self.page
+        for sub in self.js_sous_genres(lambda n: n in (10, 11)):
+            self.open(f"/subgenre/{sub}/?lang=fr")
+            expect(p.locator("#discList > li[hidden]")).to_have_count(0)
+            expect(p.locator("#discMore")).to_have_count(0)
+
+    def js_sous_genres(self, garde):
+        """Un sous-genre pour chaque nombre d'artistes accepté par « garde »."""
+        self.open("/?lang=fr")
+        tailles = self.js("Object.values(S).map(s => [s.id, s.artists.length])")
+        return {n: s for s, n in tailles if garde(n)}.values()
+
+    def test_tuiles_de_l_accueil_triees_par_nombre_d_artistes(self):
+        # du plus au moins fourni ; à égalité, par ordre alphabétique dans la langue affichée
+        for lang in ("fr", "en"):
+            self.open(f"/?lang={lang}")
+            tuiles = self.js("""[...document.querySelectorAll('.portal')].map(t => [...t.querySelectorAll('.clip li')].map(l => [+l.querySelector('small').textContent, l.querySelector('a').textContent]))""")
+            self.assertEqual(len(tuiles), 21)
+            for t in tuiles:
+                self.assertEqual(t, self.js(f"({json.dumps(t)}).sort((x, y) => y[0] - x[0] || x[1].localeCompare(y[1], '{lang}'))"))
+        self.assertEqual(len({n for t in tuiles for n, _ in t}) > 5, True)
+
+    def test_tuiles_de_l_accueil_sur_trois_lignes(self):
+        # trois lignes entières visibles avant « Afficher tout » ; pas de bouton quand tout tient ; ordinateur et mobile
+        p = self.page
+        for largeur in (1400, 390):
+            p.set_viewport_size({"width": largeur, "height": 900})
+            self.open("/?lang=fr")
+            p.evaluate("document.fonts.ready.then(() => 1)")
+            for fam, lignes, entieres, coupees, bouton in self.js("""[...document.querySelectorAll('.portal')].map(t => {
+                  const c = t.querySelector('.clip'), bas = c.getBoundingClientRect().bottom, li = [...c.querySelectorAll('li')],
+                    tops = [...new Set(li.map(l => l.offsetTop))].sort((x, y) => x - y), l = tops.map(y => li.find(e => e.offsetTop === y).querySelector('a').getBoundingClientRect());
+                  return [t.dataset.fam, tops.length, l.filter(r => r.bottom <= bas + 1).length, l.filter(r => r.top < bas - 1 && r.bottom > bas + 1).length, !!t.querySelector('.all')]; })"""):
+                with self.subTest(famille=fam, largeur=largeur):
+                    self.assertEqual((entieres, coupees, bouton), (min(lignes, 3), 0, lignes > 3))
 
     def test_jamais_afficher_plus_pour_un_seul_artiste(self):
         # 3 lignes et un seul artiste caché : repliée sur 2 lignes, le reste derrière « Afficher plus »
@@ -626,9 +702,9 @@ class Interface(PageTest):
         expect(p).to_have_title("Musica Incognita")
 
     def test_colonnes_de_l_accueil(self):
-        # trois colonnes de 7 familles ; deux : 11 et 10, coupées après le rap francophone ; une seule : même ordre ; toujours le même écart
-        a = ["rock", "metal", "punk", "blues", "jazz", "soul-rnb-funk", "country-folk"]
-        b, c = ["pop", "french-chanson-pop", "hip-hop", "french-language-rap"], ["electronic", "drum-bass", "bass-music"]
+        # trois colonnes de 7 familles ; deux : 11 et 10, coupées après le hip-hop ; une seule : même ordre ; toujours le même écart
+        a = ["rock", "hard-rock-heavy-metal", "metal", "punk", "blues", "jazz", "country-folk"]
+        b, c = ["pop", "french-chanson-pop", "soul-funk", "hip-hop-rap-rnb"], ["electronic", "drum-bass", "bass-music"]
         d = ["reggae-caribbean", "latin-america", "africa", "middle-east-maghreb-asia", "european-music", "modern-classical-experimental", "classical-music"]
         for w, attendu in ((1920, [a, b + c, d]), (1400, [a, b + c, d]), (1300, [a + b, c + d]), (1050, [a + b, c + d]), (900, [a + b + c + d]), (390, [a + b + c + d])):
             for lang in ("en", "fr"):

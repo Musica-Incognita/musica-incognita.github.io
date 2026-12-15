@@ -13,7 +13,7 @@ tableau donne les sélecteurs CSS correspondants.
 | Composant | Sélecteurs |
 |---|---|
 | Bouton | `.btn`, `.btn.ic` (icône seule) ; variantes `.solid`, `.quiet`, `.accent`, `.fam` |
-| Contrôle segmenté (thème, langue) | `.lsw` |
+| Contrôle segmenté (thème, langue, tri) | `.lsw` |
 | Tiroir « Paramètres » | `#settings`, `.setmenu` (ouvert : `.open`), `.drawer-top`, `.setrow`, `.setfoot` |
 | Lien-bouton | `.all` |
 | Champ de recherche | `.searchwrap`, `#q` ; générique `.search > input` |
@@ -120,7 +120,7 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
 - Même fond et même contour que les boutons, hauteur `--control-h` (`.sz-sm` dans le tiroir « Paramètres »), Inter 500 `--t-sm`,
   approche 0,04 em. Thème (`#themesw` : « Auto », « Clair », « Sombre ») ; langue (`#langsw` : un bouton par langue,
   code en capitales « EN », « FR », nom de la langue au survol, généré par `app.js` depuis la liste des langues ;
-  au-delà de cinq ou six langues, à remplacer par une liste dans le menu).
+  au-delà de cinq ou six langues, à remplacer par une liste dans le menu). Tri des albums d'un sous-genre (`#discSort`, `.sz-sm`).
 - Bouton actif : fond `--fg`, texte `--bg` (pilule pleine). Inactif : `--mut`, `--fg` au survol.
 
 ### Tiroir « Paramètres » `.setmenu`
@@ -145,7 +145,7 @@ Capture : [web-settings.png](screenshots/web-settings.png).
 
 ### Lien-bouton `.all`
 - Texte seul, Inter 500 `--t-sm`, couleur `--link`, souligné au survol.
-- « Afficher tout » / « Réduire » sous un bloc coupé à deux lignes (`.clip`).
+- « Afficher tout » / « Réduire » sous un bloc coupé (`.clip`) : trois lignes dans une tuile de famille, deux ailleurs.
 
 ## Champs
 
@@ -257,11 +257,11 @@ Variantes :
 - Rayon `--r-md`, coins coupés ; fond `--f-2` (deux niveaux au-dessus de la page).
 - **Titre** `h4` : bande pleine `--fs`, Archivo 700 `--t-lg` / `--lh-card`, texte `--on-fs` ; nombre de styles à droite (Inter 400 `--t-sm`).
 - **Corps** : sous-genres en liste en ligne sans pastille (`--t-sm`, `--fg`, couleur de la famille au survol), chacun
-  suivi de son nombre d'artistes en `<small>`.
-- Coupé à deux lignes (`.clip`) avec « Afficher tout » ; la carte s'agrandit sans changer de colonne.
+  suivi de son nombre d'artistes en `<small>`, du plus au moins fourni, puis par ordre alphabétique (`bySize()`).
+- Coupé à trois lignes (`.clip`, `--tile-lines`) avec « Afficher tout » ; la carte s'agrandit sans changer de colonne.
 
 ## Bloc coupé `.clip`
-- Hauteur limitée à deux lignes (`--clip`), contenu masqué au-delà ; `.open` ou `.fits` (contenu court) l'enlève.
+- Hauteur limitée à deux lignes, trois dans une tuile de famille (`--clip-lines`, `--clip`), contenu masqué au-delà ; `.open` ou `.fits` (contenu court) l'enlève.
 - Le bouton `.all` « Afficher tout » / « Réduire » est ajouté seulement si le contenu dépasse. Dans une carte, il prend la couleur de la famille `--fc`.
 
 ## Tableaux

@@ -1,8 +1,8 @@
 {
 "site": {
-"subgenres": 505,
-"artists": 6017,
-"albums": 9293,
+"subgenres": 512,
+"artists": 5922,
+"albums": 9197,
 "countries": 184
 },
 "families": {
@@ -17,9 +17,6 @@
 "jam-bands",
 "roots-rock",
 "southern-rock",
-"70s-hard-rock",
-"80s-90s-hard-rock",
-"2000s-2020s-hard-rock",
 "glam-rock",
 "art-rock",
 "american-classic-rock",
@@ -59,11 +56,66 @@
 "math-rock",
 "neo-psychedelia",
 "garage-rock-revival",
-"2000s-indie-rock",
+"2000s-north-american-indie-rock",
+"2000s-british-indie-rock",
 "2010s-2020s-indie-singer-songwriters",
 "2010s-2020s-indie-rock-bands"
 ],
-"artists": 628
+"artists": 587
+},
+"hard-rock-heavy-metal": {
+"subs": [
+"70s-hard-rock",
+"heavy-metal-nwobhm",
+"80s-90s-hard-rock",
+"glam-metal",
+"epic-heavy-metal-speed-metal",
+"power-metal",
+"shred-neoclassical-metal",
+"doom-metal",
+"stoner-rock-desert-rock",
+"2000s-2020s-hard-rock"
+],
+"artists": 146
+},
+"metal": {
+"subs": [
+"thrash-metal",
+"crossover-thrash",
+"brazilian-metal",
+"groove-metal",
+"death-metal",
+"melodic-death-metal",
+"technical-brutal-death-metal",
+"grindcore",
+"deathcore",
+"black-metal",
+"melodic-black-metal",
+"symphonic-black-metal",
+"pagan-black-metal",
+"war-metal",
+"atmospheric-black-metal",
+"depressive-black-metal-dsbm",
+"blackgaze-post-black-metal",
+"dungeon-synth",
+"sludge-metal",
+"death-doom-funeral-doom",
+"drone-metal",
+"post-metal",
+"metalcore",
+"mathcore",
+"alternative-metal",
+"nu-metal-rap-metal",
+"industrial-metal",
+"neue-deutsche-harte",
+"symphonic-gothic-metal",
+"progressive-metal-djent",
+"viking-folk-metal",
+"oriental-world-folk-metal",
+"japanese-metal-kawaii-metal",
+"avant-garde-metal"
+],
+"artists": 383
 },
 "punk": {
 "subs": [
@@ -102,51 +154,6 @@
 "screamo-skramz"
 ],
 "artists": 324
-},
-"metal": {
-"subs": [
-"heavy-metal-nwobhm",
-"epic-heavy-metal-speed-metal",
-"glam-metal",
-"power-metal",
-"shred-neoclassical-metal",
-"thrash-metal",
-"crossover-thrash",
-"brazilian-metal",
-"groove-metal",
-"death-metal",
-"melodic-death-metal",
-"technical-brutal-death-metal",
-"grindcore",
-"deathcore",
-"black-metal",
-"melodic-black-metal",
-"symphonic-black-metal",
-"pagan-black-metal",
-"war-metal",
-"atmospheric-black-metal",
-"depressive-black-metal-dsbm",
-"blackgaze-post-black-metal",
-"dungeon-synth",
-"doom-metal",
-"stoner-rock-desert-rock",
-"sludge-metal",
-"death-doom-funeral-doom",
-"drone-metal",
-"post-metal",
-"metalcore-mathcore",
-"alternative-metal",
-"nu-metal-rap-metal",
-"industrial-metal",
-"neue-deutsche-harte",
-"symphonic-gothic-metal",
-"progressive-metal-djent",
-"viking-folk-metal",
-"oriental-world-folk-metal",
-"japanese-metal-kawaii-metal",
-"avant-garde-metal"
-],
-"artists": 486
 },
 "electronic": {
 "subs": [
@@ -228,7 +235,7 @@
 ],
 "artists": 85
 },
-"hip-hop": {
+"hip-hop-rap-rnb": {
 "subs": [
 "old-school-hip-hop",
 "golden-age-hip-hop",
@@ -259,26 +266,25 @@
 "2010s-hip-hop",
 "boom-bap-revival-griselda-co",
 "contemporary-alternative-rap",
+"90s-french-rap",
+"french-rap",
+"belgian-rap",
+"quebec-rap",
+"french-speaking-african-rap",
 "uk-hip-hop-road-rap",
 "german-rap",
 "italian-rap",
 "russian-language-rap",
 "spanish-latin-rap",
-"japanese-korean-rap"
+"japanese-korean-rap",
+"new-jack-swing",
+"90s-rnb",
+"2000s-rnb",
+"alternative-rnb"
 ],
-"artists": 429
+"artists": 562
 },
-"french-language-rap": {
-"subs": [
-"90s-french-rap",
-"french-rap",
-"belgian-rap",
-"quebec-rap",
-"french-speaking-african-rap"
-],
-"artists": 55
-},
-"soul-rnb-funk": {
+"soul-funk": {
 "subs": [
 "doo-wop",
 "gospel",
@@ -299,14 +305,10 @@
 "quiet-storm-boogie",
 "minneapolis-sound",
 "street-soul-brit-soul",
-"new-jack-swing",
-"90s-rnb",
 "neo-soul",
-"2000s-rnb",
-"alternative-rnb",
 "soul-revival"
 ],
-"artists": 283
+"artists": 205
 },
 "jazz": {
 "subs": [
@@ -340,7 +342,7 @@
 "contemporary-american-jazz",
 "new-uk-jazz-scene"
 ],
-"artists": 295
+"artists": 298
 },
 "blues": {
 "subs": [
@@ -388,7 +390,7 @@
 "indie-folk",
 "chamber-folk"
 ],
-"artists": 322
+"artists": 316
 },
 "pop": {
 "subs": [
@@ -414,6 +416,7 @@
 "chamber-pop",
 "2000s-2020s-singer-songwriters",
 "experimental-indie-pop",
+"2000s-scandinavian-indie-pop",
 "electropop-indietronica",
 "hypnagogic-pop",
 "bedroom-pop",
@@ -429,17 +432,20 @@
 "shibuya-kei",
 "j-pop-idols",
 "j-rock-japanese-indie",
-"korean-folk-rock",
-"early-korean-pop",
+"korean-folk",
+"korean-rock",
+"korean-pop-ballads",
+"korean-indie-rock",
 "k-pop",
-"mandopop-cantopop",
+"mandopop",
+"cantopop",
 "taiwanese-campus-folk",
 "chinese-rock",
 "indonesian-pop-rock",
 "thai-pop-rock",
 "v-pop-vietnamese-indie"
 ],
-"artists": 747
+"artists": 743
 },
 "french-chanson-pop": {
 "subs": [
@@ -501,7 +507,7 @@
 "flamenco-nuevo-flamenco",
 "reggaeton-urbano-latino"
 ],
-"artists": 346
+"artists": 337
 },
 "africa": {
 "subs": [
@@ -526,7 +532,8 @@
 },
 "middle-east-maghreb-asia": {
 "subs": [
-"rai-north-african-music",
+"maghreb-music",
+"rai",
 "gnawa",
 "tarab-classical-arabic-music",
 "khaleeji-arabic-pop",
@@ -551,7 +558,7 @@
 "vietnamese-song-tan-nhac",
 "hawaii-indigenous-oceania"
 ],
-"artists": 338
+"artists": 325
 },
 "modern-classical-experimental": {
 "subs": [
@@ -601,7 +608,7 @@
 "norwegian-pop-rock",
 "danish-pop-rock"
 ],
-"artists": 567
+"artists": 503
 },
 "classical-music": {
 "subs": [

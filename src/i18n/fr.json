@@ -269,6 +269,10 @@
   "one": "Afficher plus ({n} sous-genre)",
   "other": "Afficher plus ({n} sous-genres)"
  },
+ "subgenre.sort_albums": "Trier les albums",
+ "subgenre.sort_newest": "Plus récents",
+ "subgenre.sort_oldest": "Plus anciens",
+ "subgenre.sort_recommended": "Recommandés",
  "table.album_to_start": "Album pour commencer",
  "table.none": "Aucun artiste ne correspond aux filtres.",
  "theme.auto": "Auto",

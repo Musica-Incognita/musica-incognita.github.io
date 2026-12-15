@@ -58,6 +58,7 @@ class Navigation(PageTest):
         fiche(metal, "black-metal")
         # depuis un sous-genre, puis rechargement, filtre, Précédent et Suivant
         self.open("/subgenre/trip-hop/?lang=fr")
+        self.page.click("#discMore")  # Ulver, 13e, est replié
         p.click(ulver)
         fiche(trip, "trip-hop")
         p.reload()
@@ -141,6 +142,7 @@ class Navigation(PageTest):
         # Ulver : proches du trip-hop en tête depuis le trip-hop, du black metal sinon
         p, genres = self.page, lambda: self.page.locator("#simList li small").all_text_contents()
         self.open("/subgenre/trip-hop/?lang=fr")
+        p.click("#discMore")  # Ulver, 13e, est replié
         p.click('#main a[href="/artist/ulver/"]')
         expect(self.h2()).to_have_text("Ulver")
         self.assertEqual([g == "Trip-hop" for g in genres()[:4]], [True, True, True, False])
@@ -168,12 +170,14 @@ class Navigation(PageTest):
         habituel = albums()
         self.assertNotEqual(habituel[0], "Perdition City")
         self.open("/subgenre/trip-hop/?lang=fr")
+        p.click("#discMore")  # Ulver, 13e, est replié
         p.click('#main a[href="/artist/ulver/"]')
         expect(self.h2()).to_have_text("Ulver")
         self.assertEqual(albums(), ["Perdition City"] + [x for x in habituel if x != "Perdition City"])
 
     def test_nouvel_onglet_garde_la_famille(self):
         self.open("/subgenre/trip-hop/?lang=fr")
+        self.page.click("#discMore")  # Ulver, 13e, est replié
         with self.ctx.expect_page() as onglet:
             self.page.click('#main a[href="/artist/ulver/"]', modifiers=["Control"])
         expect(onglet.value.locator("#main")).to_have_attribute("data-fam", self.js_famille("trip-hop"))

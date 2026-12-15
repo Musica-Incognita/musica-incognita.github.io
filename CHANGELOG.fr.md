@@ -5,6 +5,28 @@
 Évolutions de Musica Incognita, version par version. Le numéro x.y vient du dernier tag git `vX.Y.0` ; le troisième
 chiffre compte les commits publiés depuis ce tag (voir les paramètres du site).
 
+## 3.4.0 (2026-12-15)
+
+Moins d'artistes, mieux choisis : chaque sous-genre en a désormais moins de 30. Familles réorganisées, autour du hard rock et du hip-hop.
+
+- Rock & pop ukrainiens réduit de 38 à 25 artistes, rock russe & soviétique de 31 à 20, pop & rock suédois de 37 à 24, pop & rock néerlandais de 30 à 22 ; Okean Elzy est désormais avec les artistes ukrainiens, Jan Johansson, Lars Gullin et Monica Zetterlund avec le jazz.
+- Rock italien réduit de 36 à 25 artistes, chanson italienne de 31 à 23, d'après le classement de Rolling Stone Italia.
+- Pop & rock turcs réduits de 37 à 24 artistes, rock chilien de 31 à 22.
+- Sept nouveaux sous-genres, issus de découpages : Rock & blues coréens et Rock indé coréen (Hongdae), à côté de Folk coréen et de Pop & ballades coréennes ; Indie rock britannique 2000s, à côté de son pendant nord-américain ; Cantopop, à côté de Mandopop ; Raï, à côté de Chaâbi, kabyle & musiques du Maghreb ; Mathcore, à côté de Metalcore ; Indie pop scandinave 2000s. 13 artistes retirés.
+- Les six sous-genres renommés changent d'adresse ; les anciennes mènent à la page 404.
+- Alt-country & americana, indie folk, art pop et R&B alternatif : neuf artistes cités par aucun classement retirés, surtout des carrières solo et des supergroupes.
+- Pop : Robbie Williams, Take That, Savage Garden, Natalie Imbruglia, Nelly Furtado, Lily Allen, Ed Sheeran, RAYE et Tate McRae ajoutés.
+- Sleep Token ajouté au metal progressif & djent.
+- Pages de sous-genre : la discographie de base affiche les 10 premiers albums, puis « Afficher plus » ; tri au choix par albums recommandés (comme avant), du plus ancien ou du plus récent.
+- Accueil : les tuiles des familles montrent trois lignes de sous-genres au lieu de deux avant « Afficher tout ».
+- Accueil : dans la tuile de chaque famille, les sous-genres vont du plus au moins fourni en artistes, puis par ordre alphabétique.
+- Nouvelle famille, « Hard rock & Heavy metal », entre Rock et Metal, en bordeaux : les trois périodes du hard rock, heavy metal & NWOBHM, heavy metal épique & speed metal, glam metal, power metal, shred & néo-classique, doom, stoner & desert rock. Leurs adresses ne changent pas.
+- Hip-hop et Rap francophone ne font plus qu'une famille, « Hip-Hop, Rap, R&B », avec le new jack swing et les trois sous-genres de R&B ; « Soul, R&B & funk » devient « Soul & Funk ». Ces familles changent d'adresse, pas leurs sous-genres.
+- Accueil : Soul & Funk passe dans la colonne du milieu, juste au-dessus de Hip-Hop, Rap, R&B.
+- Country & Folk passe au bleu jean : son bordeaux était trop proche de celui de Hard rock & Heavy metal.
+- Classique moderne, Expérimental & BO passe au gris, pour s'écarter du bleu jean de Country & Folk.
+- Noms de familles : une majuscule à chaque style (« Country & Folk », « Chanson & Pop francophone »…).
+
 ## 3.3.0 (2026-12-14)
 
 Recherche filtrée refaite, et sous-genres ramenés à leurs artistes majeurs.

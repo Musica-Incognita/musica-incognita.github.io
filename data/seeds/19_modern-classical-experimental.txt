@@ -1,6 +1,6 @@
-# Classique moderne, expérimental & BO : sous-genres et artistes (format : docs/data.fr.md, « Format des seeds »).
+# Classique moderne, Expérimental & BO : sous-genres et artistes (format : docs/data.fr.md, « Format des seeds »).
 
-# FAMILY Classique moderne, expérimental & BO
+# FAMILY Classique moderne, Expérimental & BO
 
 ## Pionniers électroniques & musique concrète | electronic-pioneers | 1948-1985 | Bandes magnétiques, oscillateurs, premiers synthés : les inventeurs (et inventrices) du son électronique.
 Delia Derbyshire | GB | f | Electrosonic (1972); White Noise – An Electric Storm (1969)
