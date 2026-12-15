@@ -21,6 +21,8 @@ Fewer artists, better chosen: every subgenre now has fewer than 30.
 - Home page: family cards show three lines of subgenres instead of two before “Show all”.
 - Home page: in each family card, subgenres go from the most to the fewest artists, then in alphabetical order.
 - New family, “Hard rock & heavy metal”, between Rock and Metal, in a dark red: the three periods of hard rock, heavy metal & NWOBHM, epic heavy & speed metal, glam metal, power metal, shred & neoclassical, doom, stoner & desert rock. Their addresses do not change.
+- Hip-hop and French-language rap become one family, “Hip-Hop, Rap, R&B”, joined by new jack swing and the three R&B subgenres; “Soul, R&B & funk” becomes “Soul & funk”. These families change address, their subgenres do not.
+- Home page: Soul & funk moves to the middle column, just above Hip-Hop, Rap, R&B.
 
 ## 3.3.0 (2026-12-14)
 

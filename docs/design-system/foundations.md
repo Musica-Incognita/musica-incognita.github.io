@@ -109,8 +109,7 @@ attribute is used.
   greens and cyans (120 to 235°), the light fill is limited to a lightness of 0.80 and a chroma of 0.15, to avoid a
   fluorescent effect. A family can force the light fill (`light: true`, as pop does)
   or its lightness, text and fill alike (`l`, as jazz does: 0.42, darker, halfway between blues and soul);
-- some families use a fixed **tone** rather than a vivid colour (`TONES`): black (metal), oxblood (hard rock & heavy metal, between the red of rock and the black of metal; half-tinted backgrounds), brown (hip-hop, French-language
-  rap), burgundy (country & folk), olive (bass music), petrol (Middle East), slate (modern classical), beige (classical
+- some families use a fixed **tone** rather than a vivid colour (`TONES`): black (metal), oxblood (hard rock & heavy metal, between the red of rock and the black of metal; half-tinted backgrounds), brown (Hip-Hop, Rap, R&B), burgundy (country & folk), olive (bass music), petrol (Middle East), slate (modern classical), beige (classical
   music: beige fill under dark `--ink` text, taupe text and rules). The black fill gets slightly lighter in the dark
   theme;
 - links in a family's colour are in medium weight (`--fw-medium`), whatever the family, except those in the breadcrumb and the footer.
@@ -120,12 +119,12 @@ an interface test checks that they are equal): horizontal gradient of the famili
 by hue starting from red, under the home page band and the page bands other than families, subgenres and artists (with the
 `--box` background). Families with a tone do not appear in it.
 
-**Arrangement on the home page** (`FAM_COLS`): three fixed columns (8, 7 and 7 families), each with its own range:
-1. red to purple, then burgundy: guitars and African-American music;
-2. pink, brown and yellow: pop and rap, then electronic;
+**Arrangement on the home page** (`FAM_COLS`): three fixed columns of seven families, each with its own range:
+1. red to indigo, then burgundy: guitars, blues, jazz and country;
+2. pink, purple, brown and yellow: pop, soul and rap, then electronic;
 3. green to turquoise: music from around the world and classical.
 
-On two columns, the middle one is split after French-language rap: pop and rap end the first column (12 families), electronic
+On two columns, the middle one is split after Hip-Hop, Rap, R&B: pop, soul and rap end the first column (11 families), electronic
 starts the second (10).
 
 Values read in the rendered page (light theme for the fill):
@@ -138,12 +137,11 @@ Values read in the rendered page (light theme for the fill):
 | 1 | Punk | `punk` | 50° | vivid | `oklch(0.49 0.126 50)` | `oklch(0.75 0.161 50)` | `oklch(0.73 0.177 50)` | ink `--ink` |
 | 1 | Blues | `blues` | 264° | vivid | `oklch(0.49 0.210 264)` | `oklch(0.75 0.124 264)` | `oklch(0.49 0.276 264)` | white `--on-fc` |
 | 1 | Jazz | `jazz` | 286° | vivid, fixed lightness | `oklch(0.42 0.210 286)` | `oklch(0.75 0.131 286)` | `oklch(0.42 0.236 286)` | white `--on-fc` |
-| 1 | Soul, R&B & funk | `soul-rnb-funk` | 308° | vivid | `oklch(0.49 0.210 308)` | `oklch(0.75 0.163 308)` | `oklch(0.58 0.288 308)` | white `--on-fc` |
 | 1 | Country & folk | `country-folk` | 12° | “wine” tone | `oklch(.45 .15 12)` | `oklch(.76 .11 12)` | `oklch(.42 .14 12)` | white `--on-fc` |
 | 2 | Pop | `pop` | 352° | vivid, light fill forced | `oklch(0.49 0.197 352)` | `oklch(0.75 0.171 352)` | `oklch(0.74 0.180 352)` | ink `--ink` |
 | 2 | French chanson & pop | `french-chanson-pop` | 328° | vivid | `oklch(0.49 0.210 328)` | `oklch(0.75 0.180 328)` | `oklch(0.75 0.250 328)` | ink `--ink` |
-| 2 | Hip-hop | `hip-hop` | 55° | “brown” tone | `oklch(.44 .09 55)` | `oklch(.76 .08 60)` | `oklch(.45 .095 55)` | white `--on-fc` |
-| 2 | French-language rap | `french-language-rap` | 35° | “brown” tone | `oklch(.44 .09 35)` | `oklch(.76 .08 40)` | `oklch(.45 .095 35)` | white `--on-fc` |
+| 2 | Soul & funk | `soul-funk` | 308° | vivid | `oklch(0.49 0.210 308)` | `oklch(0.75 0.163 308)` | `oklch(0.58 0.288 308)` | white `--on-fc` |
+| 2 | Hip-Hop, Rap, R&B | `hip-hop-rap-rnb` | 55° | “brown” tone | `oklch(.44 .09 55)` | `oklch(.76 .08 60)` | `oklch(.45 .095 55)` | white `--on-fc` |
 | 2 | Electronic | `electronic` | 95° | vivid | `oklch(0.49 0.098 95)` | `oklch(0.75 0.149 95)` | `oklch(0.88 0.175 95)` | ink `--ink` |
 | 2 | Drum & bass | `drum-bass` | 112° | vivid | `oklch(0.49 0.105 112)` | `oklch(0.75 0.161 112)` | `oklch(0.9 0.193 112)` | ink `--ink` |
 | 2 | Bass music | `bass-music` | 105° | “olive” tone | `oklch(.45 .09 105)` | `oklch(.80 .10 105)` | `oklch(.45 .09 105)` | white `--on-fc` |

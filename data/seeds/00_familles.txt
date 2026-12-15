@@ -10,9 +10,8 @@
 # FAMILY Électronique | electronic
 # FAMILY Drum & bass | drum-bass
 # FAMILY Bass music | bass-music
-# FAMILY Hip-hop | hip-hop
-# FAMILY Rap francophone | french-language-rap
-# FAMILY Soul, R&B & funk | soul-rnb-funk
+# FAMILY Hip-Hop, Rap, R&B | hip-hop-rap-rnb
+# FAMILY Soul & funk | soul-funk
 # FAMILY Jazz | jazz
 # FAMILY Blues | blues
 # FAMILY Country & folk | country-folk

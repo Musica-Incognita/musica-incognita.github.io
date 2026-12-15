@@ -1,6 +1,6 @@
-# Soul, R&B & funk : sous-genres et artistes (format : docs/data.fr.md, « Format des seeds »).
+# Soul & funk : sous-genres et artistes (format : docs/data.fr.md, « Format des seeds »).
 
-# FAMILY Soul, R&B & funk
+# FAMILY Soul & funk
 
 ## Doo-wop | doo-wop | 1951-1963 | Harmonies vocales a cappella des coins de rue, de New York à Los Angeles.
 The Platters | US | fx | The Platters (1956)
@@ -231,38 +231,6 @@ Caron Wheeler | GB | f | UK Blak (1990)
 Omar | GB | | There's Nothing Like This (1990)
 Young Disciples | GB | fx | Road to Freedom (1991)
 
-## New jack swing | new-jack-swing | 1987-1994 | Swing hip-hop, boîtes à rythmes et R&B : Teddy Riley invente un son.
-Bobby Brown | US | | Don't Be Cruel (1988)
-Guy | US | m | Guy (1988); The Future (1990)
-Bell Biv DeVoe | US | m | Poison (1990)
-Keith Sweat | US | | Make It Last Forever (1987)
-Janet Jackson | US | f | Rhythm Nation 1814 (1989); Control (1986); janet. (1993); The Velvet Rope (1997)
-Blackstreet | US | m | Another Level (1996)
-Johnny Kemp | US | m | Secrets of Flying (1988)
-Karyn White | US | f | Karyn White (1988)
-Jody Watley | US | f | Jody Watley (1987); Larger Than Life (1989)
-Al B. Sure! | US | | In Effect Mode (1988)
-
-## R&B 90s | 90s-rnb | 1991-2001 | L'âge d'or du R&B contemporain : girl groups, divas hip-hop soul.
-Mary J. Blige | US | f | My Life (1994); What's the 411? (1992); Share My World (1997)
-TLC | US | f | CrazySexyCool (1994); FanMail (1999); Ooooooohhh... On the TLC Tip (1992)
-Aaliyah | US | f | One in a Million (1996); Aaliyah (2001); Age Ain't Nothing but a Number (1994)
-Brandy | US | f | Never Say Never (1998); Brandy (1994)
-Destiny's Child | US | f | The Writing's on the Wall (1999); Survivor (2001)
-SWV | US | f | It's About Time (1992)
-En Vogue | US | f | Funky Divas (1992); Born to Sing (1990)
-Toni Braxton | US | f | Toni Braxton (1993); Secrets (1996)
-Boyz II Men | US | m | Cooleyhighharmony (1991); II (1994)
-Monica | US | f | The Boy Is Mine (1998); Miss Thang (1995)
-Jodeci | US | m | Forever My Lady (1991); Diary of a Mad Band (1993)
-Xscape | US | f | Hummin' Comin' at 'Cha (1993)
-Ginuwine | US | | Ginuwine...the Bachelor (1996)
-Usher | US | | Confessions (2004); My Way (1997)
-702 | US | f | 702 (1999)
-Blaque | US | f | Blaque (1999)
-Faith Evans | US | f | Faith (1995); Keep the Faith (1998)
-Kelly Price | US | f | Soul of a Woman (1998)
-
 ## Neo-soul | neo-soul | 1995-2005 | Retour aux racines soul et jazz, grooves organiques, Soulquarians.
 @Lauryn Hill
 D'Angelo | US | | Voodoo (2000); Brown Sugar (1995); Black Messiah (2014)
@@ -284,63 +252,6 @@ Amel Larrieux | US | f | Infinite Possibilities (2000); Morning (2006)
 Corinne Bailey Rae | GB | f | Corinne Bailey Rae (2006); The Sea (2010)
 Meshell Ndegeocello | US | f | Plantation Lullabies (1993); Bitter (1999)
 Be Steadwell | US | f | Queer Love Songs (2018)
-
-## R&B 2000s | 2000s-rnb | 2000-2012 | Le R&B des années 2000 : Timbaland, Neptunes, divas et crooners.
-Brandy | US |
-@Usher
-@Alicia Keys
-@Beyoncé : 4
-Kelis | US | f | Kaleidoscope (1999); Tasty (2003)
-Janelle Monáe | US | nb | The ArchAndroid (2010); Dirty Computer (2018); The Electric Lady (2013)
-Ciara | US | f | Goodies (2004)
-Amerie | US | f | Touch (2005)
-Keyshia Cole | US | f | The Way It Is (2005)
-Ne-Yo | US | | In My Own Words (2006); Year of the Gentleman (2008)
-Melanie B | GB | f | Hot (2000); L.A. State of Mind (2005)
-Miguel | US | | Kaleidoscope Dream (2012); Wildheart (2015)
-Ashanti | US | f | Ashanti (2002)
-Blood Orange | US | m | Cupid Deluxe (2013); Freetown Sound (2016); Negro Swan (2018)
-Jeremih | US | | * solo
-John Legend | US | | Get Lifted (2004); Once Again (2006); Bigger Love (2020)
-Chris Brown | US | | Chris Brown (2005); F.A.M.E. (2011); 11:11 (2023)
-Tamia | CA | f | More (2004)
-Tweet | US | f | Southern Hummingbird (2002)
-Kelly Rowland | US | f | Here I Am (2011); Ms. Kelly (2007)
-Keri Hilson | US | f | In a Perfect World... (2009)
-Cassie | US | f | Cassie (2006)
-Fantasia | US | f | Side Effects of You (2013)
-LeToya | US | f | LeToya (2006); Lady Love (2009)
-
-## R&B alternatif | alternative-rnb | 2011-2025 | R&B introspectif et atmosphérique : production électronique, vulnérabilité.
-@Sampha
-@FKA twigs : Magdalene
-Frank Ocean | US | | Blonde (2016); Channel Orange (2012); Nostalgia, Ultra (2011)
-SZA | US | f | Ctrl (2017); SOS (2022)
-The Weeknd | CA | | House of Balloons (2011); After Hours (2020); Starboy (2016)
-Solange | US | f | A Seat at the Table (2016); When I Get Home (2019)
-Kelela | US | f | Take Me Apart (2017); Raven (2023)
-Jhené Aiko | US | f | Souled Out (2014); Chilombo (2020)
-H.E.R. | US | f | H.E.R. (2017); Back of My Mind (2021)
-Beyoncé | US | f | Lemonade (2016); Renaissance (2022); Beyoncé (2013); 4 (2011)
-Steve Lacy | US | | Gemini Rights (2022); Apollo XXI (2019)
-Daniel Caesar | CA | | Freudian (2017)
-Moses Sumney | US | | Aromanticism (2017); Græ (2020)
-Sevdaliza | NL | f | ISON (2017)
-Cleo Sol | GB | f | Mother (2021); Rose in the Dark (2020)
-Sault | GB | fx | Untitled (Black Is) (2020); Untitled (Rise) (2020); 7 (2019)
-Tinashe | US | f | Nightride (2016); 333 (2021)
-Victoria Monét | US | f | Jaguar II (2023)
-Kali Uchis | US | f | Isolation (2018); Sin Miedo (del Amor y Otros Demonios) (2020); Red Moon in Venus (2023)
-Jai Paul | GB | | * solo
-Jazmine Sullivan | US | f | * solo
-Khalid | US | | * solo
-Tirzah | GB | f | * solo
-Dua Saleh | US | nb | I Should Call Them (2024)
-@Mk.gee
-Yuna | MY | f | Nocturnal (2013); Chapters (2016)
-Syd | US | f | Fin (2017)
-Dawn Richard | US | f | Redemption (2016); Blackheart (2015)
-Kelsey Lu | US | f | Blood (2019)
 
 ## Revival soul | soul-revival | 2005-2025 | La soul des années 60 rejouée sur instruments d'époque, autour du label Daptone et de ses héritiers.
 Amy Winehouse

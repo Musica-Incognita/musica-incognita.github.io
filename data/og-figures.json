@@ -235,7 +235,7 @@
 ],
 "artists": 85
 },
-"hip-hop": {
+"hip-hop-rap-rnb": {
 "subs": [
 "old-school-hip-hop",
 "golden-age-hip-hop",
@@ -266,26 +266,25 @@
 "2010s-hip-hop",
 "boom-bap-revival-griselda-co",
 "contemporary-alternative-rap",
+"90s-french-rap",
+"french-rap",
+"belgian-rap",
+"quebec-rap",
+"french-speaking-african-rap",
 "uk-hip-hop-road-rap",
 "german-rap",
 "italian-rap",
 "russian-language-rap",
 "spanish-latin-rap",
-"japanese-korean-rap"
+"japanese-korean-rap",
+"new-jack-swing",
+"90s-rnb",
+"2000s-rnb",
+"alternative-rnb"
 ],
-"artists": 429
+"artists": 562
 },
-"french-language-rap": {
-"subs": [
-"90s-french-rap",
-"french-rap",
-"belgian-rap",
-"quebec-rap",
-"french-speaking-african-rap"
-],
-"artists": 55
-},
-"soul-rnb-funk": {
+"soul-funk": {
 "subs": [
 "doo-wop",
 "gospel",
@@ -306,14 +305,10 @@
 "quiet-storm-boogie",
 "minneapolis-sound",
 "street-soul-brit-soul",
-"new-jack-swing",
-"90s-rnb",
 "neo-soul",
-"2000s-rnb",
-"alternative-rnb",
 "soul-revival"
 ],
-"artists": 282
+"artists": 205
 },
 "jazz": {
 "subs": [

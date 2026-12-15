@@ -14,7 +14,6 @@ fiche) :
 
 | Famille | Artistes | Albums | Albums classés | Part | Dans le classement agrégé |
 |---|---|---|---|---|---|
-| Rap francophone | 55 | 80 | 0 | 0 % | 0 |
 | Musique classique | 69 | 98 | 0 | 0 % | 0 |
 | Moyen-Orient, Maghreb & Asie | 324 | 369 | 5 | 1 % | 0 |
 | Drum & bass | 88 | 125 | 3 | 2 % | 0 |
@@ -30,10 +29,10 @@ fiche) :
 | Électronique | 411 | 630 | 169 | 27 % | 53 |
 | Amérique latine | 330 | 502 | 142 | 28 % | 23 |
 | Jazz | 291 | 506 | 145 | 29 % | 32 |
-| Soul, R&B & funk | 275 | 493 | 144 | 29 % | 83 |
+| Soul & funk | 201 | 367 | 106 | 29 % | 60 |
 | Reggae & Caraïbes | 146 | 205 | 64 | 31 % | 10 |
+| Hip-Hop, Rap, R&B | 550 | 849 | 293 | 35 % | 146 |
 | Punk | 317 | 472 | 174 | 37 % | 94 |
-| Hip-hop | 421 | 643 | 255 | 40 % | 123 |
 | Rock | 558 | 1113 | 476 | 43 % | 287 |
 | Country & folk | 307 | 502 | 223 | 44 % | 90 |
 

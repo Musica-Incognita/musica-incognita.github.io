@@ -14,7 +14,6 @@ page):
 
 | Family | Artists | Albums | Ranked albums | Share | In the aggregate ranking |
 |---|---|---|---|---|---|
-| French-language rap | 55 | 80 | 0 | 0% | 0 |
 | Classical music | 69 | 98 | 0 | 0% | 0 |
 | Middle East, Maghreb & Asia | 324 | 369 | 5 | 1% | 0 |
 | Drum & bass | 88 | 125 | 3 | 2% | 0 |
@@ -30,10 +29,10 @@ page):
 | Electronic | 411 | 630 | 169 | 27% | 53 |
 | Latin America | 330 | 502 | 142 | 28% | 23 |
 | Jazz | 291 | 506 | 145 | 29% | 32 |
-| Soul, R&B & funk | 275 | 493 | 144 | 29% | 83 |
+| Soul & funk | 201 | 367 | 106 | 29% | 60 |
 | Reggae & Caribbean | 146 | 205 | 64 | 31% | 10 |
+| Hip-Hop, Rap, R&B | 550 | 849 | 293 | 35% | 146 |
 | Punk | 317 | 472 | 174 | 37% | 94 |
-| Hip-hop | 421 | 643 | 255 | 40% | 123 |
 | Rock | 558 | 1113 | 476 | 43% | 287 |
 | Country & folk | 307 | 502 | 223 | 44% | 90 |
 
