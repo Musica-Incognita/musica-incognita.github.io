@@ -5,9 +5,9 @@
 Évolutions de Musica Incognita, version par version. Le numéro x.y vient du dernier tag git `vX.Y.0` ; le troisième
 chiffre compte les commits publiés depuis ce tag (voir les paramètres du site).
 
-## Non publié : 3.4.0 (branche `v3.4`)
+## 3.4.0 (2026-12-15)
 
-Moins d'artistes, mieux choisis : chaque sous-genre en a désormais moins de 30.
+Moins d'artistes, mieux choisis : chaque sous-genre en a désormais moins de 30. Familles réorganisées, autour du hard rock et du hip-hop.
 
 - Rock & pop ukrainiens réduit de 38 à 25 artistes, rock russe & soviétique de 31 à 20, pop & rock suédois de 37 à 24, pop & rock néerlandais de 30 à 22 ; Okean Elzy est désormais avec les artistes ukrainiens, Jan Johansson, Lars Gullin et Monica Zetterlund avec le jazz.
 - Rock italien réduit de 36 à 25 artistes, chanson italienne de 31 à 23, d'après le classement de Rolling Stone Italia.
@@ -24,8 +24,8 @@ Moins d'artistes, mieux choisis : chaque sous-genre en a désormais moins de 30.
 - Hip-hop et Rap francophone ne font plus qu'une famille, « Hip-Hop, Rap, R&B », avec le new jack swing et les trois sous-genres de R&B ; « Soul, R&B & funk » devient « Soul & Funk ». Ces familles changent d'adresse, pas leurs sous-genres.
 - Accueil : Soul & Funk passe dans la colonne du milieu, juste au-dessus de Hip-Hop, Rap, R&B.
 - Country & Folk passe au bleu jean : son bordeaux était trop proche de celui de Hard rock & Heavy metal.
-- Noms de familles : une majuscule à chaque style (« Country & Folk », « Chanson & Pop francophone »…).
 - Classique moderne, Expérimental & BO passe au gris, pour s'écarter du bleu jean de Country & Folk.
+- Noms de familles : une majuscule à chaque style (« Country & Folk », « Chanson & Pop francophone »…).
 
 ## 3.3.0 (2026-12-14)
 
