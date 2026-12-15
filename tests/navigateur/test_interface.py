@@ -1,4 +1,5 @@
 """En-tête et colonne : menu « Paramètres » (langue, thème), au hasard, retour à l'accueil, colonne repliable, titres d'onglet."""
+import json
 import re
 import unittest
 
@@ -267,6 +268,30 @@ class Interface(PageTest):
         self.open("/?lang=fr")
         tailles = self.js("Object.values(S).map(s => [s.id, s.artists.length])")
         return {n: s for s, n in tailles if garde(n)}.values()
+
+    def test_tuiles_de_l_accueil_triees_par_nombre_d_artistes(self):
+        # du plus au moins fourni ; à égalité, par ordre alphabétique dans la langue affichée
+        for lang in ("fr", "en"):
+            self.open(f"/?lang={lang}")
+            tuiles = self.js("""[...document.querySelectorAll('.portal')].map(t => [...t.querySelectorAll('.clip li')].map(l => [+l.querySelector('small').textContent, l.querySelector('a').textContent]))""")
+            self.assertEqual(len(tuiles), 21)
+            for t in tuiles:
+                self.assertEqual(t, self.js(f"({json.dumps(t)}).sort((x, y) => y[0] - x[0] || x[1].localeCompare(y[1], '{lang}'))"))
+        self.assertEqual(len({n for t in tuiles for n, _ in t}) > 5, True)
+
+    def test_tuiles_de_l_accueil_sur_trois_lignes(self):
+        # trois lignes entières visibles avant « Afficher tout » ; pas de bouton quand tout tient ; ordinateur et mobile
+        p = self.page
+        for largeur in (1400, 390):
+            p.set_viewport_size({"width": largeur, "height": 900})
+            self.open("/?lang=fr")
+            p.evaluate("document.fonts.ready.then(() => 1)")
+            for fam, lignes, entieres, coupees, bouton in self.js("""[...document.querySelectorAll('.portal')].map(t => {
+                  const c = t.querySelector('.clip'), bas = c.getBoundingClientRect().bottom, li = [...c.querySelectorAll('li')],
+                    tops = [...new Set(li.map(l => l.offsetTop))].sort((x, y) => x - y), l = tops.map(y => li.find(e => e.offsetTop === y).querySelector('a').getBoundingClientRect());
+                  return [t.dataset.fam, tops.length, l.filter(r => r.bottom <= bas + 1).length, l.filter(r => r.top < bas - 1 && r.bottom > bas + 1).length, !!t.querySelector('.all')]; })"""):
+                with self.subTest(famille=fam, largeur=largeur):
+                    self.assertEqual((entieres, coupees, bouton), (min(lignes, 3), 0, lignes > 3))
 
     def test_jamais_afficher_plus_pour_un_seul_artiste(self):
         # 3 lignes et un seul artiste caché : repliée sur 2 lignes, le reste derrière « Afficher plus »

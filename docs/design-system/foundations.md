@@ -315,6 +315,7 @@ The three scales `--ctl-h-*`, `--icon-*` and `--check-*` feed the xs to xl sizes
 | `--viewport-h` | 100 vh | 100 vh | Screen height (filter column, layout) |
 | `--chev`, `--chev-gap`, `--chev-bw`, `--chev-rot` | 6 px, 5 px, 1.6 px, 45° | same | Chevron of the style tree: size, margin, stroke, angle (closed: `-45°`, open: `45°`) |
 | `--clip-lines` | 2 | same | Visible lines of a closed `.clip` block |
+| `--tile-lines` | 3 | same | The same, in a family card on the home page |
 | `--inline-ico-size`, `--inline-ico-shift` | 1 em, −0.14 em | same | Composition icon: height and vertical shift |
 | `--star-shift` | −0.22 em | same | Star of ranked albums in text: vertical shift (optically centred on “Title (year)”) |
 | `--dur` | 0.2 s | 0.2 s | Duration of transitions (chevrons, drawers) |

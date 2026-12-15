@@ -87,7 +87,7 @@ RateYourMusic n'a pas pu être utilisé : le site bloque tout accès automatisé
 
 Un fichier par famille, `data/seeds/NN_<famille>.txt` (`01_rock.txt` … `21_classical-music.txt`, nommés d'après l'identifiant), dans l'ordre des
 familles ; `00_familles.txt` fixe cet ordre (place à l'accueil, couleur) et l'identifiant anglais de chaque famille. Les fichiers sont lus dans l'ordre alphabétique.
-L'ordre des blocs `##` d'un fichier est celui des sous-genres de la famille sur le site (par filiation et par époque),
+L'ordre des blocs `##` d'un fichier est celui des sous-genres de la famille sur le site (par filiation et par époque ; dans les tuiles de l'accueil, par nombre d'artistes),
 l'ordre des lignes d'un bloc celui de ses artistes (définitions et références `@` mêlées). Exemple :
 
 ```

@@ -87,7 +87,7 @@ RateYourMusic could not be used: the site blocks all automated access (do not tr
 
 One file per family, `data/seeds/NN_<family>.txt` (`01_rock.txt` … `21_classical-music.txt`, named after the id), in the order of the
 families; `00_familles.txt` sets that order (place on the home page, colour) and each family's English id. Files are read in alphabetical order.
-The order of the `##` blocks in a file is the order of the family's subgenres on the site (by lineage and by period); the
+The order of the `##` blocks in a file is the order of the family's subgenres on the site (by lineage and by period; on the home page cards, by number of artists); the
 order of the lines in a block is the order of its artists (definitions and `@` references mixed). The seeds are written in
 French. Example:
 

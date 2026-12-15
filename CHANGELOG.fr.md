@@ -18,6 +18,8 @@ Moins d'artistes, mieux choisis : chaque sous-genre en a désormais moins de 30.
 - Pop : Robbie Williams, Take That, Savage Garden, Natalie Imbruglia, Nelly Furtado, Lily Allen, Ed Sheeran, RAYE et Tate McRae ajoutés.
 - Sleep Token ajouté au metal progressif & djent.
 - Pages de sous-genre : la discographie de base affiche les 10 premiers albums, puis « Afficher plus » ; tri au choix par albums recommandés (comme avant), du plus ancien ou du plus récent.
+- Accueil : les tuiles des familles montrent trois lignes de sous-genres au lieu de deux avant « Afficher tout ».
+- Accueil : dans la tuile de chaque famille, les sous-genres vont du plus au moins fourni en artistes, puis par ordre alphabétique.
 
 ## 3.3.0 (2026-12-14)
 
