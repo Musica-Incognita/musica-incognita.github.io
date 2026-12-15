@@ -16270,6 +16270,15 @@
 "albums": {},
 "queried": false
 },
+"sleep-token": {
+"mbid": "775ad383-ac2d-479a-af9d-b561442cb749",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 2016,
+"albums": {},
+"queried": false
+},
 "james-labrie": {
 "mbid": "cc7d3375-dabd-4091-8884-4638069f5909",
 "country": null,

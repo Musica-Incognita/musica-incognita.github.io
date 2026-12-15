@@ -16,6 +16,7 @@ Moins d'artistes, mieux choisis : chaque sous-genre en a désormais moins de 30.
 - Les six sous-genres renommés changent d'adresse ; les anciennes mènent à la page 404.
 - Alt-country & americana, indie folk, art pop et R&B alternatif : neuf artistes cités par aucun classement retirés, surtout des carrières solo et des supergroupes.
 - Pop : Robbie Williams, Take That, Savage Garden, Natalie Imbruglia, Nelly Furtado, Lily Allen, Ed Sheeran, RAYE et Tate McRae ajoutés.
+- Sleep Token ajouté au metal progressif & djent.
 
 ## 3.3.0 (2026-12-14)
 

@@ -1,8 +1,8 @@
 {
 "site": {
 "subgenres": 512,
-"artists": 5921,
-"albums": 9194,
+"artists": 5922,
+"albums": 9197,
 "countries": 184
 },
 "families": {
@@ -148,7 +148,7 @@
 "japanese-metal-kawaii-metal",
 "avant-garde-metal"
 ],
-"artists": 486
+"artists": 487
 },
 "electronic": {
 "subs": [
