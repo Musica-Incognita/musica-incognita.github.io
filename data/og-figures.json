@@ -1,8 +1,8 @@
 {
 "site": {
 "subgenres": 512,
-"artists": 5912,
-"albums": 9175,
+"artists": 5921,
+"albums": 9194,
 "countries": 184
 },
 "families": {
@@ -445,7 +445,7 @@
 "thai-pop-rock",
 "v-pop-vietnamese-indie"
 ],
-"artists": 734
+"artists": 743
 },
 "french-chanson-pop": {
 "subs": [

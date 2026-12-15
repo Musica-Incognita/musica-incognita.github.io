@@ -15,6 +15,7 @@ Fewer artists, better chosen: every subgenre now has fewer than 30.
 - Seven new subgenres, from splits: Korean rock & blues and Korean indie rock (Hongdae), next to Korean folk and Korean pop & ballads; 2000s British indie rock, next to its North American counterpart; Cantopop, next to Mandopop; Raï, next to Chaâbi, Kabyle & Maghreb music; Mathcore, next to Metalcore; 2000s Scandinavian indie pop. 13 artists removed.
 - The six renamed subgenres change address; the old ones lead to the 404 page.
 - Alt-country & americana, indie folk, art pop and alternative R&B: nine artists cited by no ranking removed, mostly solo careers and supergroups.
+- Pop: Robbie Williams, Take That, Savage Garden, Natalie Imbruglia, Nelly Furtado, Lily Allen, Ed Sheeran, RAYE and Tate McRae added.
 
 ## 3.3.0 (2026-12-14)
 

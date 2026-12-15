@@ -238,9 +238,13 @@ Iasos | US | | * solo
 @Britney Spears : ...Baby One More Time
 @Spice Girls
 Backstreet Boys | US | m | Backstreet's Back (1997); Millennium (1999)
+Robbie Williams | GB | m | Life Thru a Lens (1997); I've Been Expecting You (1998); Sing When You're Winning (2000)
+Take That | GB | m | Everything Changes (1993); Nobody Else (1995); Beautiful World (2006)
 @Janet Jackson : The Velvet Rope
 @Cher : Believe
 Annie Lennox | GB | f | Diva (1992)
+Natalie Imbruglia | AU | f | Left of the Middle (1997)
+Savage Garden | AU | m | Savage Garden (1997); Affirmation (1999)
 @The Corrs
 @Hanson
 
@@ -413,8 +417,10 @@ Christina Aguilera | US | f | Stripped (2002); Back to Basics (2006)
 P!nk | US | f | * solo
 Gwen Stefani | US | f | Love. Angel. Music. Baby. (2004)
 Kelly Clarkson | US | f | Breakaway (2004); Stronger (2011)
+Nelly Furtado | CA | f | Loose (2006); Whoa, Nelly! (2000)
 *NSYNC | US | m | * groupe
 Jennifer Lopez | US | f | J.Lo (2001); On the 6 (1999)
+Lily Allen | GB | f | Alright, Still (2006); It's Not Me, It's You (2009)
 Girls Aloud | GB | f | Tangled Up (2007); Chemistry (2005)
 t.A.T.u. | RU | f | 200 Po Vstrechnoy (2001); 200 km/h in the Wrong Lane (2002); Dangerous and Moving (2005)
 Gnarls Barkley | US | m | * groupe
@@ -436,6 +442,7 @@ Ariana Grande | US | f | Thank U, Next (2019); Sweetener (2018); Eternal Sunshin
 Katy Perry | US | f | Teenage Dream (2010)
 Bruno Mars | US | | Doo-Wops & Hooligans (2010); Unorthodox Jukebox (2012); 24K Magic (2016)
 Justin Bieber | CA | | Purpose (2015); Justice (2021); Swag (2025)
+Ed Sheeran | GB | m | ÷ (2017); + (2011); × (2014)
 Carly Rae Jepsen | CA | f | Emotion (2015); Dedicated (2019)
 Sia | AU | f | 1000 Forms of Fear (2014)
 Sam Smith | GB | nb | In the Lonely Hour (2014); The Thrill of It All (2017); Gloria (2023)
@@ -464,8 +471,10 @@ Olivia Rodrigo | US | f | Sour (2021); Guts (2023)
 Sabrina Carpenter | US | f | Short n' Sweet (2024); Emails I Can't Send (2022)
 Chappell Roan | US | f | The Rise and Fall of a Midwest Princess (2023)
 Harry Styles | GB | | Harry's House (2022); Fine Line (2019)
+RAYE | GB | f | My 21st Century Blues (2023)
 Clairo | US | f | Charm (2024); Immunity (2019); Sling (2021)
 Halsey | US | f | * solo
+Tate McRae | CA | f | So Close to What (2025); Think Later (2023)
 Lil Nas X | US | | * solo
 Rina Sawayama | GB | f | Sawayama (2020)
 
