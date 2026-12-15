@@ -109,7 +109,7 @@ attribute is used.
   greens and cyans (120 to 235°), the light fill is limited to a lightness of 0.80 and a chroma of 0.15, to avoid a
   fluorescent effect. A family can force the light fill (`light: true`, as pop does)
   or its lightness, text and fill alike (`l`, as jazz does: 0.42, darker, halfway between blues and soul);
-- some families use a fixed **tone** rather than a vivid colour (`TONES`): black (metal), brown (hip-hop, French-language
+- some families use a fixed **tone** rather than a vivid colour (`TONES`): black (metal), oxblood (hard rock & heavy metal, between the red of rock and the black of metal; half-tinted backgrounds), brown (hip-hop, French-language
   rap), burgundy (country & folk), olive (bass music), petrol (Middle East), slate (modern classical), beige (classical
   music: beige fill under dark `--ink` text, taupe text and rules). The black fill gets slightly lighter in the dark
   theme;
@@ -120,12 +120,12 @@ an interface test checks that they are equal): horizontal gradient of the famili
 by hue starting from red, under the home page band and the page bands other than families, subgenres and artists (with the
 `--box` background). Families with a tone do not appear in it.
 
-**Arrangement on the home page** (`FAM_COLS`): three fixed columns of seven families, each with its own range:
+**Arrangement on the home page** (`FAM_COLS`): three fixed columns (8, 7 and 7 families), each with its own range:
 1. red to purple, then burgundy: guitars and African-American music;
 2. pink, brown and yellow: pop and rap, then electronic;
 3. green to turquoise: music from around the world and classical.
 
-On two columns, the middle one is split after French-language rap: pop and rap end the first column (11 families), electronic
+On two columns, the middle one is split after French-language rap: pop and rap end the first column (12 families), electronic
 starts the second (10).
 
 Values read in the rendered page (light theme for the fill):
@@ -133,6 +133,7 @@ Values read in the rendered page (light theme for the fill):
 | Col. | Family | Id | Hue | Type | Light text `--fcl` | Dark text `--fcd` | Fill `--fsl` | Text on the fill |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Rock | `rock` | 25° | vivid | `oklch(0.49 0.193 25)` | `oklch(0.75 0.146 25)` | `oklch(0.57 0.224 25)` | white `--on-fc` |
+| 1 | Hard rock & heavy metal | `hard-rock-heavy-metal` | 25° | “oxblood” tone | `oklch(.37 .125 25)` | `oklch(.74 .10 25)` | `oklch(.32 .11 25)` | white `--on-fc` |
 | 1 | Metal | `metal` | 0° | “black” tone | `oklch(.30 0 0)` | `oklch(.84 0 0)` | `oklch(.20 0 0)` | white `--on-fc` |
 | 1 | Punk | `punk` | 50° | vivid | `oklch(0.49 0.126 50)` | `oklch(0.75 0.161 50)` | `oklch(0.73 0.177 50)` | ink `--ink` |
 | 1 | Blues | `blues` | 264° | vivid | `oklch(0.49 0.210 264)` | `oklch(0.75 0.124 264)` | `oklch(0.49 0.276 264)` | white `--on-fc` |

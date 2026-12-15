@@ -103,7 +103,7 @@ ne pas oublier :
   Filtres dans la query string (`country`, `comp`, `decade`, `subgenre`, `ranked` : noms anglais, mêmes clés que `st` ; version 3), relus par `readFilters()` au
   chargement et à chaque Précédent / Suivant ; `?lang=` y reste s'il était présent (`saveUrl()`). Composition : codes des seeds partout (`f`, `fx`, `m`, `nb`, `u` = non vérifiée ;
   champ `comp`), en mots dans l'API.
-- Une couleur fixe par famille (`FAM_COLOR` : teinte oklch, ou ton noir/marron/bordeaux/olive/pétrole/ardoise/beige, gamme par colonne de l’accueil) reprise sur ses pages ; mode sombre via `light-dark()`. `--fc` pour le
+- Une couleur fixe par famille (`FAM_COLOR` : teinte oklch, ou ton noir/sang de bœuf/marron/bordeaux/olive/pétrole/ardoise/beige, gamme par colonne de l’accueil) reprise sur ses pages ; mode sombre via `light-dark()`. `--fc` pour le
   texte et les filets, `--fs` pour les aplats sous texte blanc, `--f-1` à `--f-4` pour les fonds.
 - Échelles de couleur : gris `--g-0` à `--g-7` (0 à 4 : fonds ; 5 : contour des boutons ; 6 : contour des champs ; 7 : texte secondaire), familles `--f-1` à `--f-4`, or `--gold-2` et `--gold-3`, même clarté pour un même niveau. Un petit élément qui doit ressortir (bouton, pastille, étiquette…) est toujours **deux niveaux** au-dessus de son fond, une grande surface (ligne survolée) **un seul**, en clair et en sombre : utiliser `--el`, déclaré par chaque surface, jamais un gris choisi à la main ; en clair, les boutons et pastilles sont blancs avec un contour `--btn-line` (`docs/design-system/foundations.fr.md` ; vérifié par `test_contrastes.py`).
 - Design system : décrit dans `docs/design-system/` (fondations, composants, pages, web, mobile, constats,

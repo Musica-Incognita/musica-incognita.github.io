@@ -2,6 +2,7 @@
  "_note": "English translations of family and subgenre names and descriptions (ids from data/db.json). Missing entries fall back to French.",
  "families": {
   "rock": "Rock",
+  "hard-rock-heavy-metal": "Hard rock & heavy metal",
   "metal": "Metal",
   "electronic": "Electronic",
   "drum-bass": "Drum & bass",

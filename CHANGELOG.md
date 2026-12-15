@@ -20,6 +20,7 @@ Fewer artists, better chosen: every subgenre now has fewer than 30.
 - Subgenre pages: the core discography shows the first 10 albums, then “Show more”; albums can be sorted by recommendation (as before), from the oldest or from the newest.
 - Home page: family cards show three lines of subgenres instead of two before “Show all”.
 - Home page: in each family card, subgenres go from the most to the fewest artists, then in alphabetical order.
+- New family, “Hard rock & heavy metal”, between Rock and Metal, in a dark red: the three periods of hard rock, heavy metal & NWOBHM, epic heavy & speed metal, glam metal, power metal, shred & neoclassical, doom, stoner & desert rock. Their addresses do not change.
 
 ## 3.3.0 (2026-12-14)
 

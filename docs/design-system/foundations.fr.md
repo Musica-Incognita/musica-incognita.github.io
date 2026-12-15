@@ -110,7 +110,7 @@ classement) sont déclarées dans le `:root` de `src/style.css`. Aucun attribut 
   (240 à 300°). Pour les verts et cyans (120 à 235°), l'aplat clair est limité à une clarté de 0,80 et une chroma de
   0,15, pour éviter un effet fluo. Une famille peut imposer l'aplat clair (`light: true`, cas de la pop)
   ou sa clarté, pour le texte et l'aplat (`l`, cas du jazz : 0,42, plus foncé, à mi-chemin du blues et de la soul) ;
-- certaines familles utilisent un **ton** fixe plutôt qu'une couleur vive (`TONES`) : noir (metal), marron (hip-hop,
+- certaines familles utilisent un **ton** fixe plutôt qu'une couleur vive (`TONES`) : noir (metal), sang de bœuf (hard rock & heavy metal, entre le rouge du rock et le noir du metal ; fonds à demi teintés), marron (hip-hop,
   rap francophone), bordeaux (country & folk), olive (bass music), pétrole (Moyen-Orient), ardoise (classique moderne),
   beige (musique classique : aplat beige sous texte foncé `--ink`, texte et filets taupe). L'aplat noir s'éclaircit
   un peu en thème sombre ;
@@ -122,19 +122,20 @@ vérifiée par un test d'interface) : dégradé horizontal des couleurs vives de
 à partir du rouge, sous le bandeau d'accueil et les bandeaux de page hors familles, sous-genres et artistes (avec le
 fond `--box`). Les familles à ton n'y figurent pas.
 
-**Organisation à l'accueil** (`FAM_COLS`) : trois colonnes fixes de sept familles, chacune dans une gamme :
+**Organisation à l'accueil** (`FAM_COLS`) : trois colonnes fixes (8, 7 et 7 familles), chacune dans une gamme :
 1. rouge vers violet, puis bordeaux : guitares et musiques afro-américaines ;
 2. rose, marron et jaune : pop et rap, puis électronique ;
 3. vert vers turquoise : musiques du monde et classique.
 
 Sur deux colonnes, celle du milieu est coupée après le rap francophone : la pop et le rap finissent la première colonne
-(11 familles), l'électronique commence la seconde (10).
+(12 familles), l'électronique commence la seconde (10).
 
 Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 
 | Col. | Famille | Identifiant | Teinte | Type | Texte clair `--fcl` | Texte sombre `--fcd` | Aplat `--fsl` | Texte sur l'aplat |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Rock | `rock` | 25° | vive | `oklch(0.49 0.193 25)` | `oklch(0.75 0.146 25)` | `oklch(0.57 0.224 25)` | blanc `--on-fc` |
+| 1 | Hard rock & heavy metal | `hard-rock-heavy-metal` | 25° | ton « oxblood » | `oklch(.37 .125 25)` | `oklch(.74 .10 25)` | `oklch(.32 .11 25)` | blanc `--on-fc` |
 | 1 | Metal | `metal` | 0° | ton « black » | `oklch(.30 0 0)` | `oklch(.84 0 0)` | `oklch(.20 0 0)` | blanc `--on-fc` |
 | 1 | Punk | `punk` | 50° | vive | `oklch(0.49 0.126 50)` | `oklch(0.75 0.161 50)` | `oklch(0.73 0.177 50)` | encre `--ink` |
 | 1 | Blues | `blues` | 264° | vive | `oklch(0.49 0.210 264)` | `oklch(0.75 0.124 264)` | `oklch(0.49 0.276 264)` | blanc `--on-fc` |

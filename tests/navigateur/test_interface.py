@@ -274,7 +274,7 @@ class Interface(PageTest):
         for lang in ("fr", "en"):
             self.open(f"/?lang={lang}")
             tuiles = self.js("""[...document.querySelectorAll('.portal')].map(t => [...t.querySelectorAll('.clip li')].map(l => [+l.querySelector('small').textContent, l.querySelector('a').textContent]))""")
-            self.assertEqual(len(tuiles), 21)
+            self.assertEqual(len(tuiles), 22)
             for t in tuiles:
                 self.assertEqual(t, self.js(f"({json.dumps(t)}).sort((x, y) => y[0] - x[0] || x[1].localeCompare(y[1], '{lang}'))"))
         self.assertEqual(len({n for t in tuiles for n, _ in t}) > 5, True)
@@ -702,8 +702,8 @@ class Interface(PageTest):
         expect(p).to_have_title("Musica Incognita")
 
     def test_colonnes_de_l_accueil(self):
-        # trois colonnes de 7 familles ; deux : 11 et 10, coupées après le rap francophone ; une seule : même ordre ; toujours le même écart
-        a = ["rock", "metal", "punk", "blues", "jazz", "soul-rnb-funk", "country-folk"]
+        # trois colonnes de 8, 7 et 7 familles ; deux : 12 et 10, coupées après le rap francophone ; une seule : même ordre ; toujours le même écart
+        a = ["rock", "hard-rock-heavy-metal", "metal", "punk", "blues", "jazz", "soul-rnb-funk", "country-folk"]
         b, c = ["pop", "french-chanson-pop", "hip-hop", "french-language-rap"], ["electronic", "drum-bass", "bass-music"]
         d = ["reggae-caribbean", "latin-america", "africa", "middle-east-maghreb-asia", "european-music", "modern-classical-experimental", "classical-music"]
         for w, attendu in ((1920, [a, b + c, d]), (1400, [a, b + c, d]), (1300, [a + b, c + d]), (1050, [a + b, c + d]), (900, [a + b + c + d]), (390, [a + b + c + d])):

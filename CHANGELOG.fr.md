@@ -20,6 +20,7 @@ Moins d'artistes, mieux choisis : chaque sous-genre en a désormais moins de 30.
 - Pages de sous-genre : la discographie de base affiche les 10 premiers albums, puis « Afficher plus » ; tri au choix par albums recommandés (comme avant), du plus ancien ou du plus récent.
 - Accueil : les tuiles des familles montrent trois lignes de sous-genres au lieu de deux avant « Afficher tout ».
 - Accueil : dans la tuile de chaque famille, les sous-genres vont du plus au moins fourni en artistes, puis par ordre alphabétique.
+- Nouvelle famille, « Hard rock & heavy metal », entre Rock et Metal, dans un rouge sombre : les trois périodes du hard rock, heavy metal & NWOBHM, heavy metal épique & speed metal, glam metal, power metal, shred & néo-classique, doom, stoner & desert rock. Leurs adresses ne changent pas.
 
 ## 3.3.0 (2026-12-14)
 
