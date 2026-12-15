@@ -1,8 +1,8 @@
 {
 "site": {
 "subgenres": 505,
-"artists": 6017,
-"albums": 9293,
+"artists": 5956,
+"albums": 9230,
 "countries": 184
 },
 "families": {
@@ -340,7 +340,7 @@
 "contemporary-american-jazz",
 "new-uk-jazz-scene"
 ],
-"artists": 295
+"artists": 298
 },
 "blues": {
 "subs": [
@@ -601,7 +601,7 @@
 "norwegian-pop-rock",
 "danish-pop-rock"
 ],
-"artists": 567
+"artists": 503
 },
 "classical-music": {
 "subs": [

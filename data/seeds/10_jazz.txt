@@ -58,6 +58,7 @@ Carmen McRae | US | f | Carmen Sings Monk (1990)
 Peggy Lee | US | f | Black Coffee (1953); Pass Me By (1965)
 Julie London | US | f | Julie Is Her Name (1955)
 Anita O'Day | US | f | Anita O'Day Sings the Winners (1958); This Is Anita (1956)
+Monica Zetterlund | SE | f | Waltz for Debby (1964)
 Norah Jones | US | f | * solo
 @Tony Bennett : Perfectly Frank
 @Laufey
@@ -262,7 +263,7 @@ Karimata | ID | | * groupe
 Simak Dialog | ID | | * groupe
 Java Jazz | ID | | * groupe
 
-## Jazz européen & ECM | european-jazz-ecm | 1970-2025 | Lyrisme nordique, espace et réverbération : le son ECM et ses cousins.
+## Jazz européen & ECM | european-jazz-ecm | 1955-2025 | Lyrisme nordique, espace et réverbération : le son ECM et ses cousins.
 Keith Jarrett | US | | The Köln Concert (1975, live); My Song (1978); Belonging (1974)
 Jan Garbarek | NO | | Officium (1994); Dis (1977); Witchi-Tai-To (1974)
 Pat Metheny | US | | Bright Size Life (1976); Pat Metheny Group (1978); Still Life (Talking) (1987)
@@ -274,11 +275,13 @@ Anouar Brahem | TN | | Le Pas du chat noir (2002); Thimar (1998)
 Michel Petrucciani | FR | | Music (1989); Michel Plays Petrucciani (1988)
 Avishai Cohen | IL | | Seven Seas (2011); Gently Disturbed (2008)
 Tigran Hamasyan | AM | | Mockroot (2015); Shadow Theater (2013)
+Jan Johansson | SE | m | Jazz på svenska (1964)
 Dave Holland | GB | | Conference of the Birds (1973); What Goes Around (2002); Overtime (2005)
 Elina Duni | AL | f | Dallëndyshe (2015); Partir (2018)
 Aziza Mustafa Zadeh | AZ | f | Aziza Mustafa Zadeh (1991)
 Toots Thielemans | BE | m | Only Trust Your Heart (1988)
 Miroslav Vitouš | CZ | m | Infinite Search (1970)
+Lars Gullin | SE | m | Danny's Dream (1955)
 Jan Hammer | CZ | m | The First Seven Days (1975)
 Stan Tracey | GB | | * solo
 John Surman | GB | | * solo

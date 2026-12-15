@@ -5,6 +5,13 @@
 Changes to Musica Incognita, version by version. The x.y number comes from the latest git tag `vX.Y.0`; the third
 number counts the commits published since that tag (see the site's settings).
 
+## Unreleased: 3.4.0 (`v3.4` branch)
+
+Fewer artists, better chosen: every subgenre now has fewer than 30.
+
+- Ukrainian rock & pop reduced from 38 to 25 artists, Russian & Soviet rock from 31 to 20, Swedish pop & rock from 37 to 24, Dutch pop & rock from 30 to 22; Okean Elzy is now listed with the Ukrainian artists, Jan Johansson, Lars Gullin and Monica Zetterlund with jazz.
+- Italian rock reduced from 36 to 25 artists, Italian song from 31 to 23, based on Rolling Stone Italia's ranking.
+
 ## 3.3.0 (2026-12-14)
 
 Filtered search redone, and subgenres brought back to their major artists.
