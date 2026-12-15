@@ -83,6 +83,8 @@ where the artists come from, supporting files, procedures). Rules not to forget:
 - Every subgenre MUST have fewer than 30 artists (the user's rule, since 3.4.0; `SUB_LIMIT` in `build.py`, `check.py` fails
   otherwise): limit what is taken from a ranking or list (`keep_top`, `keep_albums` in `data/chart-lists.json`), or split a
   subgenre that grows too big. Never raise the limit.
+- Adding or removing an artist: ask the five questions of `docs/data.md` (“Conventions”: room and contribution, importance,
+  renown, links, worth for discovery) on the current database. When in doubt, do not add; remove only if room is needed.
 - Every new subgenre, family or ranking has its translation in each `data/i18n/<code>.json`.
 - After a rebuild, read `data/reports/build-warnings.txt` (a difference in years that has been examined and kept goes into
   `data/year-checks.json`, a wrong year is fixed in the seed) and check that

@@ -175,6 +175,13 @@ citent par `@Artiste`, dans leur propre famille. Les anciennes directives `# MOV
   repris d'un classement ou d'une liste : `keep_top`, `keep_albums`), soit découpé (par période, par scène, par style). La
   limite est `SUB_LIMIT` dans `build.py` ; `check.py` échoue si un sous-genre l'atteint. Un artiste cité avec `@` compte
   dans chacun de ses sous-genres.
+- **Ajouter ou retirer un artiste** : cinq questions, sur la base telle qu'elle est ce jour-là. Dans le doute : ne pas
+  ajouter, et ne retirer que s'il faut de la place.
+  1. Le sous-genre a-t-il de la place, et l'artiste lui apporte-t-il quelque chose qui manque (pays, époque, style, femmes) ?
+  2. Quelle est son importance dans la scène (place dans les classements, rôle fondateur) ?
+  3. Quelle est sa notoriété (nombre de langues Wikipédia de son élément Wikidata) ?
+  4. Est-il lié à des artistes déjà présents (groupe, membres, famille), ou déjà représenté par son groupe ?
+  5. Est-ce que ça vaut le coup pour qui découvre la scène ?
 - **Artistes ajoutés depuis les classements** : albums `* solo` / `* groupe`, rangés dans des sous-genres existants si
   possible.
 - **Traductions** : tout nouveau sous-genre, famille ou classement a sa traduction dans chaque `data/i18n/<code>.json`
@@ -292,9 +299,25 @@ adresse, rendu comparé au dernier commit).
 
 **Ajouter un artiste**
 
-1. Dans le fichier de seeds de sa famille, sous le bon `## Sous-genre` : `Nom | pays | composition | Album (année); …`.
-2. `python3 scripts/make.py site`, puis relire `data/reports/build-warnings.txt`.
-3. Facultatif : `python3 scripts/make.py data mb mbrg export mbdisc` pour le faire vérifier par MusicBrainz.
+1. Se poser les cinq questions d'« Ajouter ou retirer un artiste » ([Conventions](#conventions)) ; un sous-genre déjà à 29
+   artistes demande d'abord un retrait.
+2. Dans le fichier de seeds de sa famille, sous le bon `## Sous-genre` : `Nom | pays | composition | Album (année); …`.
+3. `python3 scripts/make.py site`, puis relire `data/reports/build-warnings.txt`.
+4. Facultatif : `python3 scripts/make.py data mb mbrg export mbdisc` pour le faire vérifier par MusicBrainz.
+
+**Retirer un artiste**
+
+1. Se poser les cinq mêmes questions. Ne jamais retirer un artiste cité par un classement généraliste ou de genre (champ
+   `c` de ses albums dans `data/db.json`) : `charts-artistes-absents.tsv` doit rester vide. Exception : une longue liste
+   nationale limitée par `keep_top`, `keep_albums` et `country` dans `data/chart-lists.json`.
+2. Supprimer sa ligne dans les seeds. S'il est cité ailleurs par `@Artiste`, y déplacer plutôt sa définition complète ;
+   supprimer aussi son nom après le `>` d'autres artistes.
+3. `data/overrides.json` : supprimer son bloc et son identifiant dans `members`, `not_members`, `family` et `not_family`.
+   `data/year-checks.json` : supprimer ses entrées `Artiste|Album`.
+4. Chercher son nom dans `data/chart-fixes.json`, `tests/`, `docs/`, `scripts/`, `src/` et dans les descriptions du
+   sous-genre (seeds et `data/i18n/`).
+5. `python3 scripts/make.py images`, puis comparer avec la base d'avant : nombre d'artistes attendu, même classement
+   agrégé, `git diff data/reports`.
 
 **Ajouter un sous-genre**
 

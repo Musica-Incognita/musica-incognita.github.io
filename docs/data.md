@@ -172,6 +172,13 @@ them.
   completeness. A subgenre that reaches 30 artists is either reduced to its major artists (by limiting what is taken from
   a ranking or a list: `keep_top`, `keep_albums`), or split (by period, by scene, by style). The limit is `SUB_LIMIT` in
   `build.py`; `check.py` fails if a subgenre reaches it. An artist cited with `@` counts in each of their subgenres.
+- **Adding or removing an artist**: five questions, on the database as it is that day. When in doubt: do not add, and
+  remove only if room is needed.
+  1. Does the subgenre have room, and does the artist bring something it lacks (country, period, style, women)?
+  2. How important are they to the scene (place in the rankings, founding role)?
+  3. How well known are they (number of Wikipedia languages of their Wikidata item)?
+  4. Are they linked to artists already present (band, members, family), or already represented by their band?
+  5. Is it worth it for someone discovering the scene?
 - **Artists added from rankings**: `* solo` / `* groupe` albums, placed in existing subgenres where possible.
 - **Translations**: every new subgenre, family or ranking has its translation in each `data/i18n/<code>.json`
   (languages: `docs/languages.md`).
@@ -287,9 +294,25 @@ page per address, rendering compared with the last commit).
 
 **Adding an artist**
 
-1. In the seed file of their family, under the right `## Subgenre`: `Name | country | composition | Album (year); …`.
-2. `python3 scripts/make.py site`, then read `data/reports/build-warnings.txt`.
-3. Optional: `python3 scripts/make.py data mb mbrg export mbdisc` to have MusicBrainz verify them.
+1. Ask the five questions of “Adding or removing an artist” ([Conventions](#conventions)); a subgenre already at 29
+   artists needs a removal first.
+2. In the seed file of their family, under the right `## Subgenre`: `Name | country | composition | Album (year); …`.
+3. `python3 scripts/make.py site`, then read `data/reports/build-warnings.txt`.
+4. Optional: `python3 scripts/make.py data mb mbrg export mbdisc` to have MusicBrainz verify them.
+
+**Removing an artist**
+
+1. Ask the same five questions. Never remove an artist cited by an all-genre or genre ranking (`c` field of their albums
+   in `data/db.json`): `charts-artistes-absents.tsv` must stay empty. Exception: a long national list limited by
+   `keep_top`, `keep_albums` and `country` in `data/chart-lists.json`.
+2. Delete their line in the seeds. If they are cited elsewhere with `@Artist`, move the full definition there instead; also
+   delete their name after the `>` of other artists.
+3. `data/overrides.json`: delete their block and their id in `members`, `not_members`, `family` and `not_family`.
+   `data/year-checks.json`: delete their `Artist|Album` entries.
+4. Search for their name in `data/chart-fixes.json`, `tests/`, `docs/`, `scripts/`, `src/` and in the descriptions of the
+   subgenre (seeds and `data/i18n/`).
+5. `python3 scripts/make.py images`, then compare with the previous database: expected number of artists, same aggregate
+   ranking, `git diff data/reports`.
 
 **Adding a subgenre**
 
