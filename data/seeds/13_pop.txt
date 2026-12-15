@@ -342,17 +342,10 @@ Of Montreal | US | fx | Hissing Fauna, Are You the Destroyer? (2007)
 MGMT | US | m | Oracular Spectacular (2007); Congratulations (2010)
 Beirut | US | m | Gulag Orkestar (2006); The Flying Club Cup (2007)
 Blonde Redhead | US | fx | Misery Is a Butterfly (2004); 23 (2007)
-The Knife | SE | fx | Silent Shout (2006); Deep Cuts (2003); Shaking the Habitual (2013)
-Fever Ray | SE | nb | Fever Ray (2009); Plunge (2017)
-Lykke Li | SE | f | Youth Novels (2008); Wounded Rhymes (2011)
-Robyn | SE | f | Robyn (2005); Body Talk (2010); Honey (2018)
-Air France | SE | m | * groupe
 Broadcast | GB | fx | * groupe
-Erlend Øye | NO | | * solo
 Girl Talk | US | | * solo
 Gorillaz | GB | m | * groupe
 Helado Negro | US | | * solo
-Jens Lekman | SE | | * solo
 Metronomy | GB | fx | * groupe
 Sleigh Bells | US | fx | * groupe
 The Avalanches | AU | m | * groupe
@@ -361,8 +354,17 @@ The Fiery Furnaces | US | fx | * groupe
 The Go! Team | GB | fx | * groupe
 The Notwist | DE | m | * groupe
 The Postal Service | US | m | * groupe
-The Tough Alliance | SE | m | * groupe
 Shamir | US | nb | Ratchet (2015); Heterosexuality (2022)
+
+## Indie pop scandinave 2000s | 2000s-scandinavian-indie-pop | 2003-2018 | The Knife, Robyn, Jens Lekman : synthés glacés, refrains mélancoliques et douceur de Göteborg et de Bergen.
+The Knife | SE | fx | Silent Shout (2006); Deep Cuts (2003); Shaking the Habitual (2013)
+Robyn | SE | f | Robyn (2005); Body Talk (2010); Honey (2018)
+Fever Ray | SE | nb | Fever Ray (2009); Plunge (2017)
+Lykke Li | SE | f | Youth Novels (2008); Wounded Rhymes (2011)
+Jens Lekman | SE | | * solo
+Erlend Øye | NO | | * solo
+The Tough Alliance | SE | m | * groupe
+Air France | SE | m | * groupe
 
 ## Électropop & indietronica | electropop-indietronica | 2001-2013 | La pop indépendante passée aux synthés et aux machines : mélodies douces, beats électroniques.
 @The Knife
@@ -633,71 +635,64 @@ Thee Michelle Gun Elephant | JP | m | High Time (1996)
 Tamio Okuda | JP | m | Matatabi (1998)
 Puffy AmiYumi | JP | f | Jet CD (1998) > Tamio Okuda
 
-## Folk & rock coréens | korean-folk-rock | 1968-1999 | Le rock psychédélique de Shin Joong-hyun, le folk contestataire des années 70, le rock et la chanson militante des années 80.
+## Folk coréen | korean-folk | 1971-2002 | Le folk contestataire de Kim Min-ki et Yang Hee-eun, puis la chanson militante et le folk intimiste des années 80-90.
 Kim Min-ki | KR | m | Kim Min-ki (1971)
 Yang Hee-eun | KR | f | Yang Hee-eun Goun Norae Moeum (1971); 1991 (1991) > Kim Min-ki
 Han Dae-soo | KR | m | Meolgo Meon Gil (1974); Muhandae (1989)
-Sanullim | KR | m | Sanullim 1 (1977); Sanullim 2 (1978); Sanullim 3 (1978)
-Love and Peace | KR | m | Handongan Tteumhaesseotji (1978)
 Jung Tae-chun | KR | m | Siinui Maeul (1978); Ah, Daehanminguk (1990)
 Cho Dong-jin | KR | m | Cho Dong-jin (1979)
+Noraereul Chatneun Saramdeul | KR | fx | Noraereul Chatneun Saramdeul 1 (1984); Noraereul Chatneun Saramdeul 2 (1989)
+Eoddeonnal | KR | m | 1960. 1965 (1986); Eoddeonnal II (1989)
+Poet and the Village Chief | KR | | Pureun Dot (1986); Sup (1988)
+Dongmulwon | KR | m | Dongmulwon (1988); Dubeonjjae Noraemoeum (1988)
+Kim Kwang-seok | KR | m | Dasi Bureugi 1 (1993); Dasi Bureugi 2 (1995); Kim Kwang-seok Fourth (1994)
+Cho Dong-ik | KR | m | Donggyeong (1994)
+Kim Doo-soo | KR | m | Jayuhon (2002)
+
+## Rock & blues coréens | korean-rock | 1977-1995 | Du psychédélisme de Sanullim au heavy metal de Sinawe et Boohwal, au blues de Sinchon Blues et au rock de N.EX.T.
+Sanullim | KR | m | Sanullim 1 (1977); Sanullim 2 (1978); Sanullim 3 (1978)
+Love and Peace | KR | m | Handongan Tteumhaesseotji (1978)
 Small Giant | KR | | Jageungeoin 2 (1981)
 Magma (KR) | KR | | Magma (1981) [groupe]
 Songolmae | KR | m | Songolmae (1982)
 Kim Soo-chul | KR | m | Kim Soo-chul 1 (1983)
-Noraereul Chatneun Saramdeul | KR | fx | Noraereul Chatneun Saramdeul 1 (1984); Noraereul Chatneun Saramdeul 2 (1989)
-Lee Jung-sun | KR | m | 30dae (1985)
 Boohwal | KR | m | Rock Will Never Die (1986); Remember (1987)
 Sinawe | KR | m | Heavy Metal Sinawe (1986); Down and Up (1987)
-Eoddeonnal | KR | m | 1960. 1965 (1986); Eoddeonnal II (1989)
-Poet and the Village Chief | KR | | Pureun Dot (1986); Sup (1988)
 Kim Hyun-sik | KR | m | Kim Hyun-sik III (1986)
 Jeon In-kwon | KR | m | 1979-1987 Chueok Deulgukhwa (1987); Jeon In-kwon (1988)
 Han Young-ae | KR | f | Barabonda (1988)
 Sinchon Blues | KR | fx | Sinchon Blues (1988); Sinchon Blues II (1989) > Han Young-ae
-Dongmulwon | KR | m | Dongmulwon (1988); Dubeonjjae Noraemoeum (1988)
 Spring Summer Fall Winter | KR | m | Spring Summer Fall Winter (1988); Spring Summer Fall Winter 2 (1989)
-Dongseonambuk | KR | | Aju Oraedoen Gieokgwaui Jou (1988)
-Light and Salt | KR | m | Light and Salt Vol. 1 (1990)
 Kang San-ae | KR | m | Kang San-ae Vol. 0 (1992); Naneun Sachungi (1994)
-Kim Kwang-seok | KR | m | Dasi Bureugi 1 (1993); Dasi Bureugi 2 (1995); Kim Kwang-seok Fourth (1994)
-Cho Dong-ik | KR | m | Donggyeong (1994)
 N.EX.T | KR | m | The Return of N.EX.T Part 1: The Being (1994)
-Ahn Chi-hwan | KR | m | Ahn Chi-hwan 4 (1995)
-Crash (KR) | KR | m | Endless Supply of Pain (1994)
 
-## Pop & indie coréens (avant la K-pop) | early-korean-pop | 1980-2010 | Ballades et pop d'auteur des années 80, puis rock indépendant et pop de Hongdae.
+## Pop & ballades coréennes (avant la K-pop) | korean-pop-ballads | 1980-2005 | Les ballades et la pop d'auteur de Cho Yong-pil, Yoo Jae-ha et Lee Moon-sae, puis l'héritage soul et jazz des années 90-2000.
 Cho Yong-pil | KR | m | Cho Yong-pil 1 (1980); Cho Yong-pil 7 (1985)
 Five Fingers | KR | | Five Fingers I (1985)
 Yoo Jae-ha | KR | m | Sarang-hagi Ttaemune (1987)
 Lee Moon-sae | KR | m | Lee Moon-sae 4 (1987); Lee Moon-sae 5 (1988)
 Kim Hyun-chul | KR | m | Kim Hyun-chul Vol. 1 (1989)
-H2O (KR) | KR | m | Oneul Naneun (1993)
 Strangers (KR) | KR | fx | Natseon Saramdeul (1993) [groupe]
-U&I Blue | KR | m | Nothing's Good Enough (1994); Cry... Our Wanna Be Nation! (1996)
 Lee Sang-eun | KR | f | Gongmudohaga (1995); Oeropgo Utgin Gage (1997)
-Ppippi Band | KR | fx | Munhwa Hyeongmyeong (1995)
 Panic (KR) | KR | m | Panic (1995); Mit (1996)
+Jang Pil-soon | KR | f | Naui Woeroumi Neol Bureul Ttae (1997); Soony 6 (2002)
+Roller Coaster | KR | fx | Ilsangdabansa (1999)
+Asoto Union | KR | m | Sound Renovates a Structure (2003)
+Lee So-ra | KR | f | Nunsseopdal (2005)
+
+## Rock indé coréen (Hongdae) | korean-indie-rock | 1993-2005 | Le rock indépendant né dans les clubs du quartier de Hongdae, à Séoul : Deli Spice, No Brain, Huckleberry Finn.
+H2O (KR) | KR | m | Oneul Naneun (1993)
+U&I Blue | KR | m | Nothing's Good Enough (1994); Cry... Our Wanna Be Nation! (1996)
+Ppippi Band | KR | fx | Munhwa Hyeongmyeong (1995)
 Unnine Ibalgwan | KR | | Bidulgineun Haneurui Jwi (1996); Huildam (1999)
 Noizegarden | KR | m | Noizegarden (1996)
 Deli Spice | KR | m | Deli Spice (1997)
-Jang Pil-soon | KR | f | Naui Woeroumi Neol Bureul Ttae (1997); Soony 6 (2002)
 Huckleberry Finn | KR | fx | 18-irui Suyoil (1998); Ollaengpioui Byeol (2004)
 Mi-seon-i | KR | | Drifting (1998)
-Roller Coaster | KR | fx | Ilsangdabansa (1999)
 Lucid Fall | KR | m | Lucid Fall (2000)
 No Brain | KR | m | Cheongnyeon Pokdo Maengjingga (2000)
-Brown Eyes | KR | m | Brown Eyes (2001)
-Kim Doo-soo | KR | m | Jayuhon (2002)
-Asoto Union | KR | m | Sound Renovates a Structure (2003)
-Lee Seung-yeol | KR | m | Inal, Ittae, Ijeumeume (2003)
-Lee Jang-hyuk | KR | m | Lee Jang-hyuk Vol. 1 (2004)
 Mot | KR | | Non-Linear (2004)
 My Aunt Mary | KR | m | Just Pop (2004)
-Clazziquai | KR | fx | Instant Pig (2004)
-Lee So-ra | KR | f | Nunsseopdal (2005)
-W & Whale | KR | fx | Where the Story Ends (2005)
-Second Moon | KR | | Second Moon (2005)
 
 ## K-pop | k-pop | 1992-2025 | La pop sud-coréenne : idoles, chorégraphies et production maximaliste.
 Seo Taiji and Boys | KR | m | Seo Taiji and Boys (1992); Seo Taiji and Boys II (1993)
@@ -729,17 +724,11 @@ Taemin | KR | m | Move (2017); Press It (2016)
 SuperM | KR | m | Super One (2020) [groupe] > SHINee
 Luna (KR) | KR | f | Free Somebody (2016, EP)
 
-## Mandopop & cantopop | mandopop-cantopop | 1975-2025 | Les grandes voix de Hong Kong, Taïwan et Chine.
+## Mandopop | mandopop | 1975-2025 | Les grandes voix de la pop en mandarin, de Taïwan à la Chine et à Singapour : Teresa Teng, Faye Wong, Jay Chou.
 Teresa Teng | TW | f | Light Exquisite Feeling (1983)
 Faye Wong | CN | f | Restless (1994); Faye Wong (1997)
-Anita Mui | HK | f | Bad Girl (1985)
-Leslie Cheung | HK | | Leslie (1984)
 Jay Chou | TW | | Fantasy (2001); Jay (2000); Common Jasmin Orange (2004)
-Sandy Lam | HK | f | Wildflower (1991)
-Cui Jian | CN | | Rock 'n' Roll on the New Long March (1989)
 Wu Bai | TW | m | Love Songs (1996)
-Joey Yung | HK | f | Show Up! (2004)
-G.E.M. | HK | f | Xposed (2012)
 Stefanie Sun | SG | f | Yan Zi (2000)
 Sodagreen | TW | fx | Sodagreen (2005)
 Jonathan Lee | TW | m | Shengming zhong de jingling (1986)
@@ -760,8 +749,16 @@ Wawa (TW) | TW | f | Siji (1992)
 Ukulele (TW) | TW | | Rencuo (1991)
 Cheng Chih-hua | TW | m | Laoyao de gushi (1988)
 Joanna Wang | TW | f | Hotel La Rut (2024)
+
+## Cantopop | cantopop | 1974-2025 | La pop en cantonais de Hong Kong : Sam Hui, Anita Mui, Leslie Cheung, Beyond et leurs héritiers.
 Sam Hui | HK | m | Games Gamblers Play (1974)
+Anita Mui | HK | f | Bad Girl (1985)
+Leslie Cheung | HK | | Leslie (1984)
 Beyond | HK | m | Secret Police (1988); Continue the Revolution (1991)
+Sandy Lam | HK | f | Wildflower (1991)
+@Faye Wong
+Joey Yung | HK | f | Show Up! (2004)
+G.E.M. | HK | f | Xposed (2012)
 My Little Airport | HK | fx | The OK Thing to Do on Sunday Afternoon Is to Toddle in the Zoo (2004)
 
 ## Folk & pop taïwanais (campus folk) | taiwanese-campus-folk | 1975-1995 | Le « folk de campus » des années 70, puis la chanson d'auteur et le rock de Taïwan sous et après la loi martiale.
@@ -789,7 +786,7 @@ New Formosa Band | TW | m | Xin baodao kangle dui (1992)
 Chen Chien-nien | TW | m | Haiyang (1999)
 
 ## Rock chinois | chinese-rock | 1986-2025 | Le rock de Pékin né avec Cui Jian, la vague des années 90 (Tang Dynasty, Dou Wei, Zhang Chu), le punk et l'indie des années 2000-2020.
-@Cui Jian
+Cui Jian | CN | | Rock 'n' Roll on the New Long March (1989)
 Tang Dynasty | CN | m | A Dream Return to Tang Dynasty (1992)
 Black Panther | CN | m | Black Panther (1991)
 Dou Wei | CN | m | Hei meng (1994)

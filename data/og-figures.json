@@ -1,8 +1,8 @@
 {
 "site": {
-"subgenres": 505,
-"artists": 5934,
-"albums": 9208,
+"subgenres": 512,
+"artists": 5921,
+"albums": 9193,
 "countries": 184
 },
 "families": {
@@ -59,11 +59,12 @@
 "math-rock",
 "neo-psychedelia",
 "garage-rock-revival",
-"2000s-indie-rock",
+"2000s-north-american-indie-rock",
+"2000s-british-indie-rock",
 "2010s-2020s-indie-singer-songwriters",
 "2010s-2020s-indie-rock-bands"
 ],
-"artists": 628
+"artists": 626
 },
 "punk": {
 "subs": [
@@ -134,7 +135,8 @@
 "death-doom-funeral-doom",
 "drone-metal",
 "post-metal",
-"metalcore-mathcore",
+"metalcore",
+"mathcore",
 "alternative-metal",
 "nu-metal-rap-metal",
 "industrial-metal",
@@ -414,6 +416,7 @@
 "chamber-pop",
 "2000s-2020s-singer-songwriters",
 "experimental-indie-pop",
+"2000s-scandinavian-indie-pop",
 "electropop-indietronica",
 "hypnagogic-pop",
 "bedroom-pop",
@@ -429,17 +432,20 @@
 "shibuya-kei",
 "j-pop-idols",
 "j-rock-japanese-indie",
-"korean-folk-rock",
-"early-korean-pop",
+"korean-folk",
+"korean-rock",
+"korean-pop-ballads",
+"korean-indie-rock",
 "k-pop",
-"mandopop-cantopop",
+"mandopop",
+"cantopop",
 "taiwanese-campus-folk",
 "chinese-rock",
 "indonesian-pop-rock",
 "thai-pop-rock",
 "v-pop-vietnamese-indie"
 ],
-"artists": 747
+"artists": 736
 },
 "french-chanson-pop": {
 "subs": [
@@ -526,7 +532,8 @@
 },
 "middle-east-maghreb-asia": {
 "subs": [
-"rai-north-african-music",
+"maghreb-music",
+"rai",
 "gnawa",
 "tarab-classical-arabic-music",
 "khaleeji-arabic-pop",

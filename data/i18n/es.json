@@ -208,9 +208,13 @@
    "Lo-fi e indie rock de los 90",
    "Grabaciones caseras, actitud slacker, melodías torcidas."
   ],
-  "2000s-indie-rock": [
-   "Indie rock de los 2000",
+  "2000s-north-american-indie-rock": [
+   "Indie rock norteamericano de los 2000",
    "La edad de oro de Pitchfork: fanfarrias, coros y lirismo."
+  ],
+  "2000s-british-indie-rock": [
+   "Indie rock británico de los 2000",
+   "Doves, The Coral, Klaxons: melancolía de Mánchester, psicodelia de Merseyside y fiebre nu rave."
   ],
   "2010s-2020s-indie-singer-songwriters": [
    "Cantautores indie 2010-2025",
@@ -276,9 +280,13 @@
    "Post-metal",
    "Metal atmosférico y progresivo, crescendos post-rock y peso sludge."
   ],
-  "metalcore-mathcore": [
-   "Metalcore y mathcore",
-   "Hardcore y metal fusionados: breakdowns, caos rítmico."
+  "metalcore": [
+   "Metalcore",
+   "Hardcore y metal fusionados: riffs afilados, breakdowns y estribillos melódicos."
+  ],
+  "mathcore": [
+   "Mathcore",
+   "El hardcore vuelto imprevisible: compases irregulares, disonancias y caos virtuoso, de Converge a Pupil Slicer."
   ],
   "nu-metal-rap-metal": [
    "Nu metal y rap metal",
@@ -752,6 +760,10 @@
    "Pop experimental e indie pop de los 2000",
    "Animal Collective, Dirty Projectors, Deerhunter: un indie pop aventurero."
   ],
+  "2000s-scandinavian-indie-pop": [
+   "Indie pop escandinavo de los 2000",
+   "The Knife, Robyn, Jens Lekman: sintetizadores gélidos, estribillos melancólicos y la dulzura de Gotemburgo y Bergen."
+  ],
   "90s-pop": [
    "Pop de los 90",
    "Grandes voces, reinas del pop, girl groups y boy bands: el pop de la década del CD."
@@ -784,9 +796,13 @@
    "J-rock e indie japonés",
    "El rock japonés: de Number Girl a Shiina Ringo."
   ],
-  "mandopop-cantopop": [
-   "Mandopop y cantopop",
-   "Las grandes voces de Hong Kong, Taiwán y China."
+  "mandopop": [
+   "Mandopop",
+   "Las grandes voces del pop en mandarín, de Taiwán a China y Singapur: Teresa Teng, Faye Wong, Jay Chou."
+  ],
+  "cantopop": [
+   "Cantopop",
+   "El pop en cantonés de Hong Kong: Sam Hui, Anita Mui, Leslie Cheung, Beyond y sus herederos."
   ],
   "chanson-realiste-music-hall": [
    "Chanson réaliste y music hall",
@@ -940,9 +956,13 @@
    "Música etíope y etiojazz",
    "La edad de oro de Adís Abeba: escalas pentatónicas, metales, groove (la serie Éthiopiques)."
   ],
-  "rai-north-african-music": [
-   "Raï y música magrebí",
-   "Orán y sus chebs, el chaâbi, el gnawa y la nueva escena magrebí."
+  "maghreb-music": [
+   "Chaâbi, canción cabilia y música del Magreb",
+   "El chaâbi de Argel, la canción cabilia de Idir y Lounès Matoub, el Marruecos de Nass El Ghiwane y la nueva escena magrebí."
+  ],
+  "rai": [
+   "Raï",
+   "Nacido en Orán: de Cheikha Rimitti y Bellemou Messaoud a los chebs de los 80 y 90 y el raï rock de Rachid Taha."
   ],
   "tarab-classical-arabic-music": [
    "Tarab y música árabe clásica",
@@ -1916,13 +1936,21 @@
    "Rock japonés (años 60-80)",
    "Group sounds, rock psicodélico y hard rock, folk rock y rock de estadio: el rock japonés antes de los 90."
   ],
-  "korean-folk-rock": [
-   "Folk y rock coreanos",
-   "El rock psicodélico de Shin Joong-hyun, el folk protesta de los 70 y el rock y las canciones militantes de los 80."
+  "korean-folk": [
+   "Folk coreano",
+   "El folk protesta de Kim Min-ki y Yang Hee-eun, luego las canciones militantes y el folk intimista de los 80 y 90."
   ],
-  "early-korean-pop": [
-   "Pop e indie coreanos (antes del K-pop)",
-   "Baladas y pop de autor de los 80, luego el rock independiente y el pop de Hongdae."
+  "korean-rock": [
+   "Rock y blues coreanos",
+   "De la psicodelia de Sanullim al heavy metal de Sinawe y Boohwal, el blues de Sinchon Blues y el rock de N.EX.T."
+  ],
+  "korean-pop-ballads": [
+   "Pop y baladas coreanas (antes del K-pop)",
+   "Las baladas y el pop de autor de Cho Yong-pil, Yoo Jae-ha y Lee Moon-sae, luego sus herederos soul y jazz de los 90 y 2000."
+  ],
+  "korean-indie-rock": [
+   "Rock indie coreano (Hongdae)",
+   "El rock independiente nacido en los clubes del barrio de Hongdae, en Seúl: Deli Spice, No Brain, Huckleberry Finn."
   ],
   "russian-language-rap": [
    "Rap en ruso",

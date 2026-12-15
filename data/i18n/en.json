@@ -208,9 +208,13 @@
    "Lo-fi & 90s indie rock",
    "Home recordings, slacker attitude, crooked melodies."
   ],
-  "2000s-indie-rock": [
-   "2000s indie rock",
+  "2000s-north-american-indie-rock": [
+   "2000s North American indie rock",
    "Pitchfork's golden age: brass bands, choirs and lyricism."
+  ],
+  "2000s-british-indie-rock": [
+   "2000s British indie rock",
+   "Doves, The Coral, Klaxons: Manchester melancholy, Merseyside psychedelia and nu rave fever."
   ],
   "2010s-2020s-indie-singer-songwriters": [
    "Indie singer-songwriters 2010-2025",
@@ -276,9 +280,13 @@
    "Post-metal",
    "Atmospheric, progressive metal, post-rock crescendos and sludge weight."
   ],
-  "metalcore-mathcore": [
-   "Metalcore & mathcore",
-   "Hardcore and metal fused: breakdowns, rhythmic chaos."
+  "metalcore": [
+   "Metalcore",
+   "Hardcore and metal fused: sharp riffs, breakdowns and melodic choruses."
+  ],
+  "mathcore": [
+   "Mathcore",
+   "Hardcore made unpredictable: odd time signatures, dissonance and virtuoso chaos, from Converge to Pupil Slicer."
   ],
   "nu-metal-rap-metal": [
    "Nu metal & rap metal",
@@ -752,6 +760,10 @@
    "Experimental pop & 2000s indie pop",
    "Animal Collective, Dirty Projectors, Deerhunter: adventurous indie pop."
   ],
+  "2000s-scandinavian-indie-pop": [
+   "2000s Scandinavian indie pop",
+   "The Knife, Robyn, Jens Lekman: icy synths, melancholy choruses and the gentle pop of Gothenburg and Bergen."
+  ],
   "90s-pop": [
    "90s pop",
    "Big voices, queens of pop, girl groups and boy bands: the pop of the CD decade."
@@ -784,9 +796,13 @@
    "J-rock & Japanese indie",
    "Japanese rock: from Number Girl to Shiina Ringo."
   ],
-  "mandopop-cantopop": [
-   "Mandopop & cantopop",
-   "The great voices of Hong Kong, Taiwan and China."
+  "mandopop": [
+   "Mandopop",
+   "The great voices of Mandarin pop, from Taiwan to China and Singapore: Teresa Teng, Faye Wong, Jay Chou."
+  ],
+  "cantopop": [
+   "Cantopop",
+   "Hong Kong's Cantonese-language pop: Sam Hui, Anita Mui, Leslie Cheung, Beyond and their heirs."
   ],
   "chanson-realiste-music-hall": [
    "Chanson réaliste & music hall",
@@ -940,9 +956,13 @@
    "Ethiopian music & Ethio-jazz",
    "Addis Ababa's golden age: pentatonic scales, horns, groove (the Éthiopiques series)."
   ],
-  "rai-north-african-music": [
-   "Raï & North African music",
-   "Oran and its chebs, chaâbi, gnawa and the new North African scene."
+  "maghreb-music": [
+   "Chaâbi, Kabyle & Maghreb music",
+   "Algiers chaâbi, the Kabyle songs of Idir and Lounès Matoub, the Morocco of Nass El Ghiwane and the new North African scene."
+  ],
+  "rai": [
+   "Raï",
+   "Born in Oran: from Cheikha Rimitti and Bellemou Messaoud to the chebs of the 80s and 90s and Rachid Taha's raï rock."
   ],
   "tarab-classical-arabic-music": [
    "Tarab & classical Arabic music",
@@ -1916,13 +1936,21 @@
    "Japanese rock (1960s-80s)",
    "Group sounds, psychedelic and hard rock, folk rock and arena rock: Japanese rock before the 1990s."
   ],
-  "korean-folk-rock": [
-   "Korean folk & rock",
-   "Shin Joong-hyun's psychedelic rock, the protest folk of the 70s, and the rock and activist songs of the 80s."
+  "korean-folk": [
+   "Korean folk",
+   "The protest folk of Kim Min-ki and Yang Hee-eun, then the activist songs and intimate folk of the 80s and 90s."
   ],
-  "early-korean-pop": [
-   "Korean pop & indie (before K-pop)",
-   "Ballads and singer-songwriter pop of the 80s, then independent rock and Hongdae pop."
+  "korean-rock": [
+   "Korean rock & blues",
+   "From Sanullim's psychedelia to the heavy metal of Sinawe and Boohwal, the blues of Sinchon Blues and the rock of N.EX.T."
+  ],
+  "korean-pop-ballads": [
+   "Korean pop & ballads (before K-pop)",
+   "The ballads and songwriter pop of Cho Yong-pil, Yoo Jae-ha and Lee Moon-sae, then their soul and jazz heirs of the 90s and 2000s."
+  ],
+  "korean-indie-rock": [
+   "Korean indie rock (Hongdae)",
+   "The independent rock born in the clubs of Seoul's Hongdae district: Deli Spice, No Brain, Huckleberry Finn."
   ],
   "russian-language-rap": [
    "Russian-language rap",

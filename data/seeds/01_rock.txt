@@ -683,7 +683,7 @@ Black Lips | US | m | Good Bad Not Evil (2007)
 The Dead Weather | US | fx | Sea of Cowards (2010) > The Kills, The White Stripes
 The Raconteurs | US | m | Broken Boy Soldiers (2006); Consolers of the Lonely (2008) [groupe] > The White Stripes, The Dead Weather
 
-## Indie rock 2000s | 2000s-indie-rock | 2000-2012 | L'âge d'or de Pitchfork : fanfares, choeurs et lyrisme.
+## Indie rock nord-américain 2000s | 2000s-north-american-indie-rock | 2000-2012 | L'âge d'or de Pitchfork : fanfares, chœurs et lyrisme.
 Arcade Fire | CA | fx | Funeral (2004); Neon Bible (2007); The Suburbs (2010)
 The National | US | m | Boxer (2007); High Violet (2010); Alligator (2005)
 Wilco | US | m | Yankee Hotel Foxtrot (2002); A Ghost Is Born (2004); Being There (1996)
@@ -696,29 +696,28 @@ Vampire Weekend | US | m | Vampire Weekend (2008); Modern Vampires of the City (
 The New Pornographers | CA | fx | Mass Romantic (2000); Twin Cinema (2005)
 Feist | CA | f | The Reminder (2007); Let It Die (2004); Metals (2011)
 Band of Horses | US | m | * groupe
-Brandon Flowers | US | m | Flamingo (2010); The Desired Effect (2015)
-Peter Doherty | GB | m | Grace/Wastelands (2009); Hamburg Demonstrations (2016)
 Black Rebel Motorcycle Club | US | fx | * groupe
-Clinic | GB | m | * groupe
 Constantines | CA | m | * groupe
 Destroyer | CA | m | * solo
-Doves | GB | m | * groupe
 Girls | US | m | * groupe
-Glasvegas | GB | fx | * groupe
-Klaxons | GB | m | * groupe
 Les Savy Fav | US | m | * groupe
 My Morning Jacket | US | m | * groupe
-Mystery Jets | GB | m | * groupe
 Rilo Kiley | US | fx | * groupe
 Stephen Malkmus | US | | * solo
 Ted Leo and the Pharmacists | US | fx | * groupe
-The Coral | GB | m | * groupe
 The Hold Steady | US | m | * groupe
 The Thermals | US | fx | * groupe
 The Wrens | US | m | * groupe
 Wolf Parade | CA | m | * groupe
-Cage the Elephant | US | m | Melophobia (2013); Tell Me I'm Pretty (2015); Social Cues (2019)
 Tegan and Sara | CA | f | The Con (2007); Heartthrob (2013)
+
+## Indie rock britannique 2000s | 2000s-british-indie-rock | 2000-2010 | Doves, The Coral, Klaxons : mélancolie de Manchester, psychédélisme des bords de la Mersey et fièvre nu rave.
+Doves | GB | m | * groupe
+The Coral | GB | m | * groupe
+Klaxons | GB | m | * groupe
+Clinic | GB | m | * groupe
+Glasvegas | GB | fx | * groupe
+Mystery Jets | GB | m | * groupe
 
 ## Singer-songwriters indé 2010-2025 | 2010s-2020s-indie-singer-songwriters | 2010-2025 | De Mitski à Phoebe Bridgers et Kurt Vile : les plumes solo du rock indé, entre confidences et guitares.
 Mitski | US | f | Be the Cowboy (2018); Puberty 2 (2016); The Land Is Inhospitable and So Are We (2023)
@@ -752,6 +751,7 @@ Alt-J | GB | m | * groupe
 Haim | US | f | * groupe
 Car Seat Headrest | US | m | * groupe
 Wednesday | US | fx | Rat Saw God (2023)
+Cage the Elephant | US | m | Melophobia (2013); Tell Me I'm Pretty (2015); Social Cues (2019)
 Japandroids | CA | m | * groupe
 Titus Andronicus | US | m | * groupe
 Wild Beasts | GB | m | * groupe

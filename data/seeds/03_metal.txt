@@ -211,8 +211,8 @@ Fuck the Facts | CA | fx | Disgorge Mexico (2008)
 Grindmother | CA | fx | Age of Enslavement (2016)
 
 ## Deathcore | deathcore | 2003-2025 | Death metal et metalcore : breakdowns écrasants, growls et cris suraigus.
-@Suicide Silence
-@Despised Icon
+Suicide Silence | US | m | * groupe
+Despised Icon | CA | fx | Consumed by Your Poison (2002); The Ills of Modern Man (2007)
 Job for a Cowboy | US | m | Genesis (2007)
 Carnifex | US | m | Dead in My Arms (2007)
 Whitechapel | US | m | This Is Exile (2008)
@@ -408,10 +408,7 @@ Obscure Sphinx | PL | fx | Void Mother (2013)
 Svalbard | GB | fx | When I Die, Will I Get Better? (2020)
 Palms | US | m | Palms (2013) [groupe] > Isis, Deftones
 
-## Metalcore & mathcore | metalcore-mathcore | 1997-2010 | Hardcore et metal fusionnés : breakdowns, chaos rythmique.
-Converge | US | m | Jane Doe (2001); You Fail Me (2004); Axe to Fall (2009)
-The Dillinger Escape Plan | US | m | Calculating Infinity (1999); Miss Machine (2004); Ire Works (2007)
-Botch | US | m | We Are the Romans (1999)
+## Metalcore | metalcore | 1997-2025 | Hardcore et metal fusionnés : riffs tranchants, breakdowns et refrains mélodiques.
 Killswitch Engage | US | m | Alive or Just Breathing (2002); The End of Heartache (2004)
 Poison the Well | US | m | Tear from the Red (2002)
 Every Time I Die | US | m | Hot Damn! (2003); Low Teens (2016)
@@ -428,19 +425,22 @@ Hatebreed | US | m | * groupe
 Marmozets | GB | fx | * groupe
 Of Mice & Men | US | m | * groupe
 Parkway Drive | AU | m | * groupe
-Suicide Silence | US | m | * groupe
 Trivium | US | m | * groupe
 While She Sleeps | GB | m | * groupe
 Butcher Babies | US | fx | Goliath (2013); Take It Like a Man (2015)
-iwrestledabearonce | US | fx | It's All Happening (2009); Late for Nothing (2013)
-Rolo Tomassi | GB | fx | Time Will Die and Love Will Bury It (2018); Where Myth Becomes Memory (2022)
-Pupil Slicer | GB | fx | Mirrors (2021); Blossom (2023)
-SeeYouSpaceCowboy | US | fx | The Correlation Between Entrance and Exit Wounds (2019)
 Walls of Jericho | US | fx | With Devils Amongst Us All (2006)
-Despised Icon | CA | fx | Consumed by Your Poison (2002); The Ills of Modern Man (2007)
 PassCode | JP | f | Zenith (2017)
 Knocked Loose | US | m | Laugh Tracks (2016); A Different Shade of Blue (2019); You Won't Go Before You're Supposed To (2024)
 Landmvrks | FR | m | Fantasy (2018); Lost in the Waves (2021); The Darkest Place I've Ever Been (2023)
+
+## Mathcore | mathcore | 1999-2025 | Le hardcore rendu imprévisible : mesures impaires, dissonances et chaos virtuose, de Converge à Pupil Slicer.
+Converge | US | m | Jane Doe (2001); You Fail Me (2004); Axe to Fall (2009)
+The Dillinger Escape Plan | US | m | Calculating Infinity (1999); Miss Machine (2004); Ire Works (2007)
+Botch | US | m | We Are the Romans (1999)
+Rolo Tomassi | GB | fx | Time Will Die and Love Will Bury It (2018); Where Myth Becomes Memory (2022)
+iwrestledabearonce | US | fx | It's All Happening (2009); Late for Nothing (2013)
+SeeYouSpaceCowboy | US | fx | The Correlation Between Entrance and Exit Wounds (2019)
+Pupil Slicer | GB | fx | Mirrors (2021); Blossom (2023)
 
 ## Metal alternatif | alternative-metal | 1988-2005 | Le metal hors des codes : grooves funk, structures étranges et noirceur, entre Faith No More, Helmet et Tool.
 Tool

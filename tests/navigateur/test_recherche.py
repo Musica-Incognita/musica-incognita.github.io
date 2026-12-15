@@ -60,14 +60,14 @@ class Recherche(PageTest):
         self.open("/?lang=fr")
         groupes = lambda: self.js("""[...document.querySelectorAll('#sugg [role=group]')].map(g => [g.querySelector('.gt').textContent,
             [...g.querySelectorAll('a')].map(a => a.getAttribute('href').split('/')[1]), [...g.querySelectorAll('a')].map(a => a.firstChild.textContent.trim())])""")
-        p.fill("#q", "mat")
+        p.fill("#q", "gar")
         (t1, k1, n1), (t2, k2, n2) = groupes()
         self.assertEqual([t1, t2], ["Sous-genres", "Artistes"])
         self.assertEqual((set(k1), set(k2)), ({"subgenre"}, {"artist"}))
-        self.assertEqual(n1[0], "Math rock")
-        self.assertTrue(any("mathcore" in n for n in n1), n1)
-        debut = [unicodedata.normalize("NFD", n).encode("ascii", "ignore").lower().startswith(b"mat") for n in n2]  # accents ignorés
-        self.assertEqual(debut, sorted(debut, reverse=True))
+        commence = lambda noms: [unicodedata.normalize("NFD", n).encode("ascii", "ignore").lower().startswith(b"gar") for n in noms]  # accents ignorés
+        for noms in (n1, n2):
+            self.assertEqual(commence(noms), sorted(commence(noms), reverse=True), noms)
+        self.assertEqual(set(commence(n1)), {True, False}, n1)  # « Garage punk » d'abord, puis « UK garage & 2-step »
         # beaucoup de familles et de sous-genres : des places restent aux artistes, 12 lignes en tout
         p.fill("#q", "rock")
         g = groupes()

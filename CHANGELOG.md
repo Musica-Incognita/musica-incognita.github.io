@@ -12,6 +12,8 @@ Fewer artists, better chosen: every subgenre now has fewer than 30.
 - Ukrainian rock & pop reduced from 38 to 25 artists, Russian & Soviet rock from 31 to 20, Swedish pop & rock from 37 to 24, Dutch pop & rock from 30 to 22; Okean Elzy is now listed with the Ukrainian artists, Jan Johansson, Lars Gullin and Monica Zetterlund with jazz.
 - Italian rock reduced from 36 to 25 artists, Italian song from 31 to 23, based on Rolling Stone Italia's ranking.
 - Turkish pop & rock reduced from 37 to 24 artists, Chilean rock from 31 to 22.
+- Seven new subgenres, from splits: Korean rock & blues and Korean indie rock (Hongdae), next to Korean folk and Korean pop & ballads; 2000s British indie rock, next to its North American counterpart; Cantopop, next to Mandopop; Raï, next to Chaâbi, Kabyle & Maghreb music; Mathcore, next to Metalcore; 2000s Scandinavian indie pop. 13 artists removed.
+- The six renamed subgenres change address; the old ones lead to the 404 page.
 
 ## 3.3.0 (2026-12-14)
 

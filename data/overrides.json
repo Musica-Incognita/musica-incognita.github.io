@@ -29,10 +29,6 @@
   "q": "Q391042",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
  },
- "ahn-chi-hwan": {
-  "q": "Q12605856",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
  "alcolirykoz": {
   "q": "Q132658855",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
@@ -571,14 +567,6 @@
   "q": "Q441805",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
  },
- "lee-jung-sun": {
-  "q": "Q16079942",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "lee-seung-yeol": {
-  "q": "Q12611915",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
  "lemchaheb": {
   "q": "Q3229309",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
@@ -737,10 +725,6 @@
  "nol": {
   "q": "Q4327165",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
- },
- "noraereul-chatneun-saramdeul": {
-  "members": ["ahn-chi-hwan"],
-  "note": "membre d'après Wikidata, absent de MusicBrainz"
  },
  "opera-ix": {
   "members": ["cadaveria"],
@@ -1038,7 +1022,6 @@
  },
  "u-i-blue": {
   "q": "Q12609890",
-  "members": ["lee-seung-yeol"],
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
  "ukulele-tw": {
