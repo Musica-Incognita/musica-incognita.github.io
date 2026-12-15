@@ -217,6 +217,57 @@ class Interface(PageTest):
         expect(p.locator("ol.al > li:visible")).to_have_count(4)
         expect(p.locator("#albMore")).to_have_count(0)
 
+    def test_discographie_de_base_repliee_et_triee(self):
+        # page de sous-genre : 10 albums, « Afficher plus » montre les autres ; tri recommandé, par date croissante ou décroissante
+        p = self.page
+        self.open("/subgenre/shoegaze/?lang=fr")
+        tous, albums, bouton = p.locator("#discList > li"), p.locator("#discList > li:visible"), p.locator("#discMore")
+        tri = lambda v: p.locator(f'#discSort [data-v="{v}"]')
+        noms = lambda: p.locator("#discList > li .al-s a").all_text_contents()
+        annees = lambda: [int(y) for y in tous.evaluate_all("l => l.map(e => e.dataset.y)")]
+        total = tous.count()
+        self.assertGreater(total, 11)
+        expect(albums).to_have_count(10)
+        expect(bouton).to_have_text(f"Afficher plus ({total - 10} albums)")
+        expect(tri("rec")).to_have_attribute("aria-pressed", "true")
+        recommandes = noms()
+        self.assertEqual(recommandes, self.js("S['shoegaze'].artists.map(x => A[x].name)"))
+        tri("old").click()
+        self.assertEqual(annees(), sorted(annees()))
+        expect(tri("old")).to_have_attribute("aria-pressed", "true")
+        expect(tri("rec")).to_have_attribute("aria-pressed", "false")
+        expect(albums).to_have_count(10)  # toujours repliée : les 10 plus anciens
+        self.assertEqual([i for i, v in enumerate(tous.evaluate_all("l => l.map(e => !e.hidden)")) if v], list(range(10)))
+        tri("new").click()
+        self.assertEqual(annees(), sorted(annees(), reverse=True))
+        bouton.click()
+        expect(albums).to_have_count(total)
+        expect(bouton).to_have_text("Réduire")
+        # tri et liste dépliée gardés au retour d'une fiche
+        p.locator("#discList > li .al-s a").last.click()
+        expect(p.locator("#albMore, .art-s").first).to_be_visible()
+        p.go_back()
+        expect(albums).to_have_count(total)
+        expect(tri("new")).to_have_attribute("aria-pressed", "true")
+        tri("rec").click()
+        self.assertEqual(noms(), recommandes)
+        bouton.click()
+        expect(albums).to_have_count(10)
+
+    def test_discographie_de_base_courte_sans_bouton(self):
+        # jamais « Afficher plus » pour un seul album caché : 11 albums ou moins, tous affichés
+        p = self.page
+        for sub in self.js_sous_genres(lambda n: n in (10, 11)):
+            self.open(f"/subgenre/{sub}/?lang=fr")
+            expect(p.locator("#discList > li[hidden]")).to_have_count(0)
+            expect(p.locator("#discMore")).to_have_count(0)
+
+    def js_sous_genres(self, garde):
+        """Un sous-genre pour chaque nombre d'artistes accepté par « garde »."""
+        self.open("/?lang=fr")
+        tailles = self.js("Object.values(S).map(s => [s.id, s.artists.length])")
+        return {n: s for s, n in tailles if garde(n)}.values()
+
     def test_jamais_afficher_plus_pour_un_seul_artiste(self):
         # 3 lignes et un seul artiste caché : repliée sur 2 lignes, le reste derrière « Afficher plus »
         p = self.page

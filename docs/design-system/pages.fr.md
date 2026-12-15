@@ -58,7 +58,11 @@ Capture : [web-family.png](screenshots/web-family.png).
 3. « Discographie de base » (avec « N/M avec les filtres » si besoin) : introduction `.hat` et liste sans numéros
    (`ol.al.plain`) d'un album par artiste, pour tous les artistes du sous-genre (pas de tableau d'artistes : il
    répétait ces albums) ; puis `.al-s` : artiste (icône de composition), pays en dessous ;
-   liens d'écoute centrés verticalement.
+   liens d'écoute centrés verticalement. En face de l'introduction (`.disc-h` ; en dessous sur mobile), le tri `#discSort`
+   (`.lsw.sz-sm`) : « Recommandés » (ordre des seeds, par défaut), « Plus anciens », « Plus récents » (année de l'album
+   affiché ; à année égale, ordre recommandé ; sans année : à la fin). Seuls les 10 premiers sont affichés (`DISC_TOP`),
+   suivis du bouton `.all` « Afficher plus (n albums) » / « Réduire » (`#discMore`) ; jusqu'à 11, tous (jamais de bouton pour
+   un seul album). Le tri est gardé d'un sous-genre à l'autre, et la liste dépliée au retour d'une fiche (`discList()`).
 4. « Autres genres de la famille X » (lien vers la famille) : les autres sous-genres de la famille en pastilles
    (`ul.inl#famList`), repliées sur 3 lignes avec « Afficher plus (n sous-genres) » / « Réduire » (`foldRows`).
 

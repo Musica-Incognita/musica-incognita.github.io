@@ -28,6 +28,8 @@ aperçu quand on partage le lien.
   familles de l'accueil, liens de chaque page, classement agrégé (`/ranking/`) dans l'en-tête.
 - **Recherche** (touche `/`) : artistes, sous-genres, familles. **Artiste au hasard** : un artiste de toute la base.
 - **Carte du monde** : pays colorés selon le nombre d'artistes ; un clic ajoute un pays au filtre, un second l'en retire.
+- **Page de sous-genre** : un album par artiste pour entrer dans la scène, les 10 premiers puis « Afficher plus » ; tri par
+  recommandation, du plus ancien ou du plus récent.
 - **Fiche artiste** : les albums par lesquels commencer (de 1 à 5 selon la discographie et les albums classés, plus si l'artiste a davantage d'albums au classement agrégé), puis
   les artistes proches : le groupe et ses membres, la famille, les artistes de la même scène.
 - **Accueil** : son bandeau se replie sur les chiffres clés (triangle en haut à droite, ou dans les paramètres).

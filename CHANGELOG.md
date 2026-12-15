@@ -17,6 +17,7 @@ Fewer artists, better chosen: every subgenre now has fewer than 30.
 - Alt-country & americana, indie folk, art pop and alternative R&B: nine artists cited by no ranking removed, mostly solo careers and supergroups.
 - Pop: Robbie Williams, Take That, Savage Garden, Natalie Imbruglia, Nelly Furtado, Lily Allen, Ed Sheeran, RAYE and Tate McRae added.
 - Sleep Token added to progressive metal & djent.
+- Subgenre pages: the core discography shows the first 10 albums, then “Show more”; albums can be sorted by recommendation (as before), from the oldest or from the newest.
 
 ## 3.3.0 (2026-12-14)
 

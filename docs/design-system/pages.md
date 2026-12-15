@@ -58,7 +58,11 @@ Screenshot: [web-family.png](screenshots/web-family.png).
 3. “Core discography” (with “N/M with the filters” if needed): `.hat` introduction and unnumbered list
    (`ol.al.plain`) of one album per artist, for every artist in the subgenre (no table of artists: it would repeat those
    albums); then `.al-s`: artist (composition icon), country below;
-   listening links centred vertically.
+   listening links centred vertically. Opposite the introduction (`.disc-h`; below it on mobile), the sort order `#discSort`
+   (`.lsw.sz-sm`): “Recommended” (order of the seeds, the default), “Oldest”, “Newest” (year of the album shown; at the same
+   year, recommended order; no year: at the end). Only the first 10 are shown (`DISC_TOP`), followed by the `.all` button
+   “Show more (n albums)” / “Show less” (`#discMore`); up to 11, all of them (never a button for a single album). The sort
+   order is kept from one subgenre to the next, and the unfolded list when coming back from an artist page (`discList()`).
 4. “Other genres in the X family” (link to the family): the family's other subgenres as pills
    (`ul.inl#famList`), folded to 3 rows with “Show more (n subgenres)” / “Show less” (`foldRows`).
 

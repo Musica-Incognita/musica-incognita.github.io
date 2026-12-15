@@ -144,6 +144,9 @@ p.lead{margin:var(--s-3) 0;font-size:var(--t-lead);font-weight:var(--fw-light);m
 p.lead.wide{max-width:none}  /* toute la largeur (page « À propos ») */
 .sub-t,.hat{margin:0;font-size:var(--t-ui);color:var(--mut)}
 .hat{margin:0 0 var(--s-3) calc(var(--alb-p) - var(--gutter))}  /* alignée sur la liste qu'elle présente */
+/* discographie de base : introduction à gauche, tri à droite, alignés sur le texte et les liens d'écoute de la liste */
+.disc-h{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s-2) var(--s-4);margin:0 calc(var(--alb-p) - var(--gutter)) var(--s-3)}
+.disc-h>.hat{margin:0}
 .crumb{margin-bottom:var(--s-3);font-size:var(--t-sm);font-weight:var(--fw-light);color:var(--mut)}
 .crumb a{color:inherit}
 .crumb a:hover{color:var(--fg)}
@@ -567,7 +570,7 @@ h3.sec{margin-left:var(--crumb-shift)}
 /* fiche artiste : l'album recommandé prime sur le nom de la catégorie (titre de section petit, album grand) */
 .art-s>h3{font-size:var(--t-lead)}
 .art-s ol.al li{font-size:var(--t-md)}
-#albMore,#famMore,.fres>.all{margin-left:calc(var(--alb-p) - var(--gutter))}
+#albMore,#famMore,#discMore,.fres>.all{margin-left:calc(var(--alb-p) - var(--gutter))}
 .tbl:has(+ .all)>table{margin-bottom:0}  /* bouton près du tableau qu'il déplie */
 .art-s .al-t{font-weight:var(--fw-light)}  /* année ; le titre a sa graisse */
 .art-s ol.al i,.art-s ol.al li::before{font-size:var(--t-lg)}
@@ -783,6 +786,7 @@ ol.al.plain li::before{content:none}
      liste des albums, que le défilement couperait sinon */
   .pg-main:has(>.art-s){display:flex;flex-direction:column;margin-left:calc(-1 * var(--gutter));padding:var(--s-6) var(--s-6) var(--s-5) var(--gutter);min-height:0;overflow-y:auto}
   .pg-main ol.al{margin-right:calc(-1 * var(--s-6))}
+  .disc-h{margin-right:calc(var(--alb-p) - var(--s-6))}
   /* tableaux : lignes d'un bord à l'autre ; contenu aligné sur le texte (« À propos », API) ou sur les titres de section */
   table.wt :is(th,td):first-child{padding-left:var(--gutter)}
   table.wt :is(th,td):last-child{padding-right:var(--gutter)}

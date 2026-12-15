@@ -770,7 +770,7 @@ function home() {
 const RES_STEP = 300;  // artistes affichés par la recherche filtrée avant « Afficher la suite », et ajoutés à chaque clic
 let resultLimit = RES_STEP;
 const RES_TOP = 3;  // artistes affichés par sous-genre de la recherche filtrée, les autres derrière « Afficher plus »
-const resOpen = new Set();  // sous-genres dont tous les artistes sont affichés : le restent après « Afficher la suite » ou au retour d'une fiche
+const resOpen = new Set();  // sous-genres dont tous les artistes (« disc/… » : tous les albums de leur page) sont affichés : le restent après « Afficher la suite » ou au retour d'une fiche
 // bandeaux repliables : au départ, familles dépliées et, dans chacune, le premier sous-genre seulement (les deux s'il n'y en a
 // que deux) ; resFlip : adresses de ceux que l'on a changés, gardées de même
 const resFlip = new Set();
@@ -837,6 +837,26 @@ function famPage(id) {
    <table class="wt tall"><tr><th>${T('common.subgenre')}</th><th>${T('common.period')}</th><th>${T('common.description')}</th><th>${T('family.key_artists')}</th></tr>${f.subs.map(sid => { const s = S[sid]; const ar = s.artists.map(x => A[x]).filter(a => pass(a));
      return `<tr><td class="t">${sLink(sid)}</td><td class="nowrap">${esc(s.era)}</td><td>${esc(s.desc)}</td><td>${ar.slice(0, 4).map(a => aLink(a)).join(', ') || '<span class="meta">-</span>'}</td></tr>`; }).join('')}</table>`;
 }
+// discographie de base d'un sous-genre : les 10 premiers albums, puis « Afficher plus » (jamais pour un seul album caché,
+// comme sur la fiche artiste) ; tri au choix : recommandés (ordre des seeds), du plus ancien au plus récent ou l'inverse,
+// gardé d'un sous-genre à l'autre pendant la visite
+const DISC_TOP = 10;
+let discSort = 'rec';
+function discList(id) {
+  const ol = $('#discList'), more = $('#discMore'), sort = $('#discSort'), key = 'disc/' + id; if (!ol) return;
+  const rec = [...ol.children], year = li => +li.dataset.y;
+  const paint = () => {
+    const way = discSort === 'old' ? 1 : -1, open = !more || resOpen.has(key);
+    // à année égale, ordre recommandé ; sans année : à la fin, dans les deux sens
+    const rows = discSort === 'rec' ? rec : [...rec].sort((a, b) => !year(a) - !year(b) || way * (year(a) - year(b)));
+    rows.forEach((li, i) => li.hidden = !open && i >= DISC_TOP); ol.append(...rows);
+    if (more) { more.setAttribute('aria-expanded', open); more.textContent = open ? T('common.show_less') : T('artist.show_more_albums', { n: rec.length - DISC_TOP }); }
+    sort?.querySelectorAll('button').forEach(b => { const on = b.dataset.v === discSort; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); }); };
+  if (sort) sort.onclick = e => { const v = e.target.closest('button')?.dataset.v; if (v) { discSort = v; paint(); } };
+  if (more) more.onclick = () => { const o = !resOpen.has(key); resOpen[o ? 'add' : 'delete'](key); paint();
+    if (!o) more.scrollIntoView({ block: 'center' }); };  // replié : le bouton reste sous les yeux
+  paint();
+}
 function subPage(id) {
   const s = S[id]; if (!s) return notFound();
   const f = F[s.family];
@@ -853,9 +873,10 @@ function subPage(id) {
   <h2>${esc(s.name)}</h2><div class="sub-t">${esc(s.desc)}</div>
   <div class="pg"><div class="pg-main">
   <h3 class="sec">${T('subgenre.core_discography')}${shown.length !== ar.length ? ` <small>· ${T('subgenre.shown_with_filters', { shown: shown.length, total: ar.length })}</small>` : ''}</h3>
-  <p class="hat">${T('subgenre.core_discography_note')}</p>
-  ${shown.length ? `<ol class="al plain">${shown.filter(a => a.albums[0]).map(a => { const x = pickOf(a, id);
-    return `<li><span class="al-t">${albumTxt(x)}</span>${listen(a, x)}<div class="al-s"><div>${aLink(a)}</div><div>${countryF(a.country)}</div></div></li>`; }).join('')}</ol>` : `<p class="empty">${T('table.none')}</p>`}
+  <div class="disc-h"><p class="hat">${T('subgenre.core_discography_note')}</p>${shown.length > 1 ? `<div class="lsw sz-sm" id="discSort" role="group" aria-label="${T('subgenre.sort_albums')}">
+    ${[['rec', T('subgenre.sort_recommended')], ['old', T('subgenre.sort_oldest')], ['new', T('subgenre.sort_newest')]].map(([v, n]) => `<button type="button" data-v="${v}">${n}</button>`).join('')}</div>` : ''}</div>
+  ${shown.length ? `<ol class="al plain" id="discList">${shown.filter(a => a.albums[0]).map(a => { const x = pickOf(a, id);
+    return `<li data-y="${x.y || ''}"><span class="al-t">${albumTxt(x)}</span>${listen(a, x)}<div class="al-s"><div>${aLink(a)}</div><div>${countryF(a.country)}</div></div></li>`; }).join('')}</ol>${shown.length > DISC_TOP + 1 ? '<button class="all" id="discMore"></button>' : ''}` : `<p class="empty">${T('table.none')}</p>`}
   <h3 class="sec">${T('subgenre.other_in_family', { family: `<a href="#/family/${f.id}">${esc(f.name)}</a>` })}</h3>
   ${inl(f.subs.filter(x => x !== id).map(sLink)).replace('<ul ', '<ul id="famList" ')}</div>
   <div class="pg-info">
@@ -1037,6 +1058,7 @@ function render() {
   if (w.querySelector('.pg')) ['.ph', '.foot'].forEach(x => pgSize.observe($('#main ' + x)));
   const sl = $('#simList'); if (sl) foldRows(sl, n => T('artist.show_more_artists', { n }));
   const famL = $('#famList'); if (famL) foldRows(famL, n => T('subgenre.show_more_subgenres', { n }));
+  if (kind === 'g') discList(key);
   const fm = $('#famMore');  // artistes clés repliés d'une famille
   if (fm) fm.onclick = () => { const o = fm.getAttribute('aria-expanded') !== 'true';
     w.querySelectorAll('tr[data-more]').forEach(r => r.hidden = !o); fm.setAttribute('aria-expanded', o);
