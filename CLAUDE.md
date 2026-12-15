@@ -101,7 +101,7 @@ where the artists come from, supporting files, procedures). Rules not to forget:
   Filters in the query string (`country`, `comp`, `decade`, `subgenre`, `ranked`: English names, same keys as `st`; version 3), read again by `readFilters()` on
   load and on every Back / Forward; `?lang=` stays there if it was present (`saveUrl()`). Composition: seed codes everywhere (`f`, `fx`, `m`, `nb`, `u` = not verified;
   `comp` field), as words in the API.
-- One fixed colour per family (`FAM_COLOR`: oklch hue, or black/oxblood/brown/burgundy/olive/petrol/slate/beige tone, one range per home page column) carried over to its pages; dark mode through `light-dark()`. `--fc` for
+- One fixed colour per family (`FAM_COLOR`: oklch hue, or black/oxblood/brown/denim/olive/petrol/slate/beige tone, one range per home page column) carried over to its pages; dark mode through `light-dark()`. `--fc` for
   text and rules, `--fs` for fills under white text, `--f-1` to `--f-4` for backgrounds.
 - Colour scales: greys `--g-0` to `--g-7` (0 to 4: backgrounds; 5: button outline; 6: field outline; 7: secondary text), families `--f-1` to `--f-4`, gold `--gold-2` and `--gold-3`, same lightness at the same level. A small element that must stand out (button, pill, label…) is always **two levels** above its background, a large surface (hovered row) only **one**, in light and dark mode: use `--el`, declared by each surface, never a grey chosen by hand; buttons and pills in light mode are white with a `--btn-line` outline (`docs/design-system/foundations.md`; checked by `test_contrastes.py`).
 - Design system: described in `docs/design-system/` (foundations, components, pages, web, mobile, findings,

@@ -23,6 +23,7 @@ Moins d'artistes, mieux choisis : chaque sous-genre en a désormais moins de 30.
 - Nouvelle famille, « Hard rock & heavy metal », entre Rock et Metal, dans un rouge sombre : les trois périodes du hard rock, heavy metal & NWOBHM, heavy metal épique & speed metal, glam metal, power metal, shred & néo-classique, doom, stoner & desert rock. Leurs adresses ne changent pas.
 - Hip-hop et Rap francophone ne font plus qu'une famille, « Hip-Hop, Rap, R&B », avec le new jack swing et les trois sous-genres de R&B ; « Soul, R&B & funk » devient « Soul & funk ». Ces familles changent d'adresse, pas leurs sous-genres.
 - Accueil : Soul & funk passe dans la colonne du milieu, juste au-dessus de Hip-Hop, Rap, R&B.
+- Country & folk passe au bleu jean : son bordeaux était trop proche du rouge sombre de Hard rock & heavy metal.
 
 ## 3.3.0 (2026-12-14)
 
