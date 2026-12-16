@@ -542,17 +542,9 @@
    "Japanese ambient (kankyō ongaku)",
    "Japan's 1980s 'environmental music', recently rediscovered."
   ],
-  "dark-ambient": [
-   "Dark ambient",
-   "Cavernous drones, rumbles and silences: ambient turned towards shadow, ritual and the abyss."
-  ],
   "italo-disco": [
    "Italo disco",
    "Italian synth disco: vocoders, naive melodies and arpeggiators."
-  ],
-  "hi-nrg": [
-   "Hi-NRG",
-   "Sped-up disco, octave basslines and synths: the music of early-80s gay clubs."
   ],
   "balearic-cosmic-disco": [
    "Balearic & cosmic disco",
@@ -646,10 +638,6 @@
    "Hard dance (hardstyle & happy hardcore)",
    "Distorted kicks, euphoric melodies and fast tempos: the hard dance music of the Netherlands, Germany and the UK."
   ],
-  "eurobeat-the-hit-factory": [
-   "Eurobeat & the hit factory",
-   "Tailored dance-pop, synths and bouncing basslines: the Stock Aitken Waterman hit machine and its neighbours."
-  ],
   "big-beat": [
    "Big beat",
    "Massive breakbeats, rock and rave samples, stadium hits."
@@ -673,10 +661,6 @@
   "chiptune-bitpop": [
    "Chiptune & bitpop",
    "Console and Game Boy sound chips turned into instruments: 8-bit melodies, pop and punk."
-  ],
-  "plunderphonics-sound-collage": [
-   "Plunderphonics & sound collage",
-   "Music made of music: samples, collages and détournement, from Oswald's manifesto to mash-ups."
   ],
   "hauntology": [
    "Hauntology",
@@ -709,10 +693,6 @@
   "deconstructed-club": [
    "Deconstructed club",
    "Fragmented, experimental club music: metallic textures, broken rhythms."
-  ],
-  "balkan-electronic-balkancore": [
-   "Balkan electronic & balkancore",
-   "Chalga, turbo-folk, manele and brass bands taken to the club: from the Bucovina Club nights of the 2000s to the balkancore of Sofia and Belgrade."
   ],
   "breakbeat-hardcore-uk-rave": [
    "Breakbeat hardcore & UK rave",
@@ -777,6 +757,10 @@
   "post-dubstep-future-garage": [
    "Post-dubstep & future garage",
    "Dubstep turned introspective: chopped soul vocals, silences, emotion."
+  ],
+  "wonky-glitch-hop": [
+   "Wonky & glitch hop",
+   "Lopsided beats, gooey synths and chopped rhythms: instrumental hip-hop gone electronic."
   ],
   "uk-funky-bassline": [
    "UK funky & bassline",
@@ -857,10 +841,6 @@
   "instrumental-hip-hop": [
    "Instrumental hip-hop & beat scene",
    "Producers as auteurs: loops, MPCs, off-kilter swing, lo-fi."
-  ],
-  "wonky-glitch-hop": [
-   "Wonky & glitch hop",
-   "Lopsided beats, gooey synths and chopped rhythms: instrumental hip-hop gone electronic."
   ],
   "lo-fi-hip-hop-chillhop": [
    "Lo-fi hip-hop & chillhop",
@@ -1041,6 +1021,10 @@
   "disco": [
    "Disco",
    "The groove of New York and Munich: strings, open hi-hats, four-on-the-floor."
+  ],
+  "hi-nrg": [
+   "Hi-NRG",
+   "Sped-up disco, octave basslines and synths: the music of early-80s gay clubs."
   ],
   "quiet-storm-boogie": [
    "Quiet storm & boogie",
@@ -1377,6 +1361,10 @@
   "80s-pop": [
    "80s pop",
    "The superstars of the MTV era."
+  ],
+  "eurobeat-the-hit-factory": [
+   "Eurobeat & the hit factory",
+   "Tailored dance-pop, synths and bouncing basslines: the Stock Aitken Waterman hit machine and its neighbours."
   ],
   "synth-pop": [
    "Synth-pop",
@@ -2134,6 +2122,10 @@
    "Ex-Yugoslav rock & pop",
    "Sarajevo's rock, the new wave of Zagreb and Belgrade, then the scenes of the countries born out of Yugoslavia."
   ],
+  "balkan-electronic-balkancore": [
+   "Balkan electronic & balkancore",
+   "Chalga, turbo-folk, manele and brass bands taken to the club: from the Bucovina Club nights of the 2000s to the balkancore of Sofia and Belgrade."
+  ],
   "rebetiko-laiko": [
    "Rebetiko & laiko",
    "The bouzouki blues of Greek ports, from the hashish dens of Piraeus to the great popular voices of the 50s to 70s."
@@ -2234,6 +2226,10 @@
    "Electronic pioneers & musique concrète",
    "Magnetic tape, oscillators, early synths: the inventors of electronic sound."
   ],
+  "plunderphonics-sound-collage": [
+   "Plunderphonics & sound collage",
+   "Music made of music: samples, collages and détournement, from Oswald's manifesto to mash-ups."
+  ],
   "contemporary-avant-garde": [
    "Contemporary & avant-garde music",
    "Postwar art music: chance, sound masses, player piano and deep listening."
@@ -2249,6 +2245,10 @@
   "drone-experimental-ambient": [
    "Drone & experimental ambient",
    "Sustained tones, saturation and immersion: from Sunn O))) to Kali Malone's organs."
+  ],
+  "dark-ambient": [
+   "Dark ambient",
+   "Cavernous drones, rumbles and silences: ambient turned towards shadow, ritual and the abyss."
   ],
   "field-recordings-soundscapes": [
    "Field recordings & soundscapes",

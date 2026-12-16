@@ -86,6 +86,8 @@ ne pas oublier :
 - Chaque sous-genre DOIT avoir 29 artistes au plus : un plafond, pas une cible (règle de l'utilisateur, depuis la 3.4.0 ; `SUB_LIMIT` dans `build.py`,
   `check.py` échoue sinon) : limiter ce qui est repris d'un classement ou d'une liste (`keep_top`, `keep_albums` dans
   `data/chart-lists.json`), ou découper un sous-genre qui devient trop gros. Ne jamais relever la limite.
+- Chaque famille DOIT avoir 49 sous-genres au plus (règle de l'utilisateur, depuis la 3.5.0 ; `FAM_LIMIT` dans `build.py`, `check.py` échoue sinon) :
+  déplacer des sous-genres vers une famille voisine, ou la couper en deux. Ne jamais relever la limite.
 - Ajouter ou retirer un artiste : se poser les cinq questions de `docs/data.fr.md` (« Conventions » : place et apport,
   importance, notoriété, liens, intérêt pour la découverte) sur la base actuelle. Dans le doute, ne pas ajouter ; ne retirer
   que s'il faut de la place.

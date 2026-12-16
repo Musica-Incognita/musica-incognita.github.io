@@ -43,16 +43,6 @@ Yoshio Ojima | JP | | Une Collection des Chainons I (1988)
 Inoyama Land | JP | m | Danzindan-Pojidon (1983)
 Joe Hisaishi | JP | | Information (1982); Spirited Away (2001, BO); My Neighbor Totoro (1988, BO)
 
-## Dark ambient | dark-ambient | 1990-2005 | Nappes caverneuses, grondements et silences : l'ambient tourné vers l'ombre, le rituel et l'abîme.
-@Lustmord
-Thomas Köner | DE | | Permafrost (1993)
-Raison d'être | SE | m | In Sadness, Silence and Solitude (1997)
-Sleep Research Facility | GB | | Nostromo (2001)
-Atrium Carceri | SE | | Cellblock (2003)
-Kammarheit | SE | | The Starwheel (2005)
-Lubomyr Melnyk | UA | m | Corollaries (2013)
-Deathprod | NO | | * solo
-
 ## Italo disco | italo-disco | 1979-1988 | Disco synthétique italienne : vocodeurs, mélodies naïves et arpeggiators.
 Gazebo | IT | | Gazebo (1983)
 Klein + M.B.O. | IT | | First (1982)
@@ -63,14 +53,6 @@ Kano (italo disco) | IT | m | Kano (1980)
 Valerie Dore | IT | f | The Legend (1986)
 Den Harrow | IT | m | Overpower (1985)
 Sabrina | IT | f | Sabrina (1987)
-
-## Hi-NRG | hi-nrg | 1978-1985 | Disco accélérée, basses octaviées et synthés : la musique des clubs gays du début des années 80.
-@Sylvester
-@Patrick Cowley
-@Bronski Beat
-Miquel Brown | US | f | Manpower (1983)
-Hazell Dean | GB | f | Heart First (1984)
-Evelyn Thomas | US | f | High Energy (1984)
 
 ## Balearic & cosmic disco | balearic-cosmic-disco | 1986-2025 | La disco ralentie et rêveuse d'Ibiza et de Norvège : guitares, synthés planants et couchers de soleil.
 Todd Terje
@@ -339,13 +321,6 @@ Showtek | NL | m | Today Is Tomorrow (2007)
 Headhunterz | NL | | Studio Phantasm (2008)
 Darren Styles | GB | | Skydivin' (2008)
 
-## Eurobeat & hit factory | eurobeat-the-hit-factory | 1985-1988 | Pop dansante calibrée, synthés et basses sautillantes : la machine à tubes Stock Aitken Waterman et ses voisins.
-@Kylie Minogue : Kylie
-Dead or Alive | GB | m | Youthquake (1985)
-Rick Astley | GB | | Whenever You Need Somebody (1987)
-Mel & Kim | GB | f | F.L.M. (1987)
-Bananarama | GB | f | Wow! (1987)
-
 ## Big beat | big-beat | 1995-2000 | Breakbeats massifs, samples rock et rave, tubes de stade.
 The Chemical Brothers | GB | m | Dig Your Own Hole (1997); Exit Planet Dust (1995); Surrender (1999)
 Fatboy Slim | GB | | You've Come a Long Way, Baby (1998); Better Living Through Chemistry (1996); Halfway Between the Gutter and the Stars (2000)
@@ -435,14 +410,6 @@ Anamanaguchi | US | m | Dawn Metropolis (2009); Endless Fantasy (2013)
 Disasterpeace | US | | Fez (2012, BO)
 Chipzel | GB | f | Spectra (2013)
 
-## Plunderphonics & sound collage | plunderphonics-sound-collage | 1987-2010 | La musique faite de musiques : échantillons, collages et détournements, du manifeste d'Oswald aux mash-ups.
-@Girl Talk
-@The Avalanches
-@The Books
-Negativland | US | m | Escape from Noise (1987)
-John Oswald | CA | | Plunderphonic (1989)
-Jason Forrest | US | | * solo
-
 ## Hauntology | hauntology | 2001-2016 | Souvenirs déformés de la télévision éducative, des bibliothèques sonores et des bals d'antan : la nostalgie qui hante.
 @Boards of Canada
 The Caretaker | GB | | Selected Memories from the Haunted Ballroom (1999); An Empty Bliss Beyond This World (2011)
@@ -526,18 +493,3 @@ Amnesia Scanner | FI | m | Another Life (2018)
 Yves Tumor | US | nb | Safe in the Hands of Love (2018); Heaven to a Tortured Mind (2020)
 Holly Herndon | US | f | Platform (2015); Proto (2019); Movement (2012)
 Lyra Pramuk | US | f | Fountain (2020)
-
-## Électro balkanique & balkancore | balkan-electronic-balkancore | 1999-2026 | Chalga, turbo-folk, manele et fanfares passés au club : des soirées Bucovina Club des années 2000 au balkancore de Sofia et Belgrade.
-Shantel | DE | m | Disko Partizani (2007); Planet Paprika (2009); Viva Diaspora (2015) > Fanfare Ciocărlia, Balkan Beat Box
-Goro | BG | m | Balkan Prince Chronicles, Vol. 2 (2025, EP); Balkan Prince Chronicles, Vol. 1 (2024, EP); Balkan Prince Chronicles 3 (2026, EP) > GenBrah
-Marina Satti | GR | f | POP TOO (2025); YENNA (2022); P.O.P. (2024, EP)
-@Balkan Beat Box
-Kiril Džajkovski | MK | m | Homebound (1999); Religion & Sex (2001); Balcancan (2005, BO)
-Shkodra Elektronike | AL | fx | shndrit! (2025, EP); Live @ Uzina (2022, EP)
-Kottarashky | BG | m | Opa Hey!! (2009); Cats, Dogs and Ghosts (2016)
-ShazaLaKazoo | RS | | Karton City Boom (2011); Speaking Balkanian (2010); Chorba (2024)
-@Dubioza Kolektiv : Wild Wild East
-@Magnifico
-GenBrah | BG | | Balkancore Arsenal (2026, EP); Balkanstyle (2026, EP) [solo]
-Lenhart Tapes | RS | m | Dens (2023); Duets (2021)
-Karpov not Kasparov | RO | | Soundtrack for a Game of Chess (2015); Elisabeta (2020) [groupe]

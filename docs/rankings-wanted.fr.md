@@ -14,7 +14,7 @@ fiche) :
 
 | Famille | Artistes | Albums | Albums classés | Part | Dans le classement agrégé |
 |---|---|---|---|---|---|
-| Europe de l'Est & Balkans | 243 | 275 | 0 | 0 % | 0 |
+| Europe de l'Est & Balkans | 253 | 299 | 0 | 0 % | 0 |
 | Musique classique | 69 | 98 | 0 | 0 % | 0 |
 | Moyen-Orient, Maghreb & Asie | 332 | 378 | 5 | 1 % | 0 |
 | Drum & bass | 88 | 125 | 3 | 2 % | 0 |
@@ -23,17 +23,17 @@ fiche) :
 | Pop asiatique | 341 | 454 | 56 | 12 % | 3 |
 | Blues | 97 | 150 | 21 | 14 % | 7 |
 | Europe de l'Ouest & du Nord | 308 | 357 | 65 | 18 % | 0 |
-| Bass music | 80 | 111 | 21 | 19 % | 9 |
-| Classique moderne, Expérimental & BO | 158 | 266 | 54 | 20 % | 15 |
+| Bass music | 85 | 117 | 22 | 19 % | 9 |
+| Classique moderne, Expérimental & BO | 168 | 276 | 56 | 20 % | 15 |
 | Metal | 376 | 581 | 141 | 24 % | 19 |
 | Hard rock, Heavy metal & Grunge | 169 | 304 | 75 | 25 % | 24 |
-| Électronique | 412 | 631 | 169 | 27 % | 53 |
 | Amérique latine | 335 | 508 | 142 | 28 % | 23 |
+| Électronique | 385 | 590 | 167 | 28 % | 53 |
 | Jazz | 293 | 508 | 145 | 29 % | 32 |
-| Soul & Funk | 201 | 367 | 106 | 29 % | 60 |
+| Soul & Funk | 204 | 370 | 106 | 29 % | 60 |
 | Reggae & Caraïbes | 146 | 205 | 64 | 31 % | 10 |
-| Pop | 395 | 689 | 224 | 33 % | 127 |
-| Hip-Hop, Rap, R&B | 577 | 877 | 293 | 33 % | 146 |
+| Pop | 399 | 693 | 224 | 32 % | 127 |
+| Hip-Hop, Rap, R&B | 572 | 871 | 292 | 34 % | 146 |
 | Punk | 341 | 520 | 200 | 38 % | 106 |
 | Rock | 491 | 985 | 426 | 43 % | 260 |
 | Country & Folk | 312 | 507 | 223 | 44 % | 90 |

@@ -157,9 +157,7 @@
 "berlin-school-cosmic-music",
 "ambient",
 "kankyo-ongaku",
-"dark-ambient",
 "italo-disco",
-"hi-nrg",
 "balearic-cosmic-disco",
 "nu-disco-french-electro",
 "french-touch",
@@ -183,14 +181,12 @@
 "goa-psytrance",
 "gabber-hardcore",
 "hardstyle-happy-hardcore",
-"eurobeat-the-hit-factory",
 "big-beat",
 "90s-uk-electronica-rave",
 "idm",
 "trip-hop",
 "downtempo-nu-jazz",
 "chiptune-bitpop",
-"plunderphonics-sound-collage",
 "hauntology",
 "synthwave",
 "chillwave",
@@ -198,10 +194,9 @@
 "witch-house",
 "2010s-melodic-electronic",
 "edm-electro-house",
-"deconstructed-club",
-"balkan-electronic-balkancore"
+"deconstructed-club"
 ],
-"artists": 433
+"artists": 395
 },
 "drum-bass": {
 "subs": [
@@ -226,11 +221,12 @@
 "brostep-american-dubstep",
 "future-bass",
 "post-dubstep-future-garage",
+"wonky-glitch-hop",
 "uk-funky-bassline",
 "footwork-juke",
 "global-bass-music"
 ],
-"artists": 85
+"artists": 90
 },
 "hip-hop-rap-rnb": {
 "subs": [
@@ -251,7 +247,6 @@
 "crunk-snap",
 "alternative-underground-hip-hop",
 "instrumental-hip-hop",
-"wonky-glitch-hop",
 "lo-fi-hip-hop-chillhop",
 "mainstream-hip-hop",
 "trap",
@@ -282,7 +277,7 @@
 "2000s-rnb",
 "alternative-rnb"
 ],
-"artists": 588
+"artists": 582
 },
 "soul-funk": {
 "subs": [
@@ -302,13 +297,14 @@
 "p-funk",
 "go-go",
 "disco",
+"hi-nrg",
 "quiet-storm-boogie",
 "minneapolis-sound",
 "street-soul-brit-soul",
 "neo-soul",
 "soul-revival"
 ],
-"artists": 205
+"artists": 209
 },
 "jazz": {
 "subs": [
@@ -406,6 +402,7 @@
 "piano-rock",
 "adult-contemporary",
 "80s-pop",
+"eurobeat-the-hit-factory",
 "synth-pop",
 "sophisti-pop",
 "art-pop",
@@ -429,7 +426,7 @@
 "hyperpop-pc-music",
 "latin-pop"
 ],
-"artists": 429
+"artists": 433
 },
 "asian-pop": {
 "subs": [
@@ -635,6 +632,7 @@
 "balkan-brass-romani-music",
 "eastern-european-traditions",
 "ex-yugoslav-rock-pop",
+"balkan-electronic-balkancore",
 "rebetiko-laiko",
 "entekhno",
 "greek-rock",
@@ -660,15 +658,17 @@
 "90s-2000s-russian-pop",
 "russian-indie-electronic"
 ],
-"artists": 245
+"artists": 255
 },
 "modern-classical-experimental": {
 "subs": [
 "electronic-pioneers",
+"plunderphonics-sound-collage",
 "contemporary-avant-garde",
 "minimalism",
 "neoclassical-modern-classical",
 "drone-experimental-ambient",
+"dark-ambient",
 "field-recordings-soundscapes",
 "industrial-music",
 "noise-power-electronics",
@@ -678,7 +678,7 @@
 "film-music",
 "video-game-music"
 ],
-"artists": 168
+"artists": 181
 },
 "classical-music": {
 "subs": [
