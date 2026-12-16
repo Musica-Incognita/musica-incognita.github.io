@@ -2,7 +2,7 @@
  "_note": "English translations of family and subgenre names and descriptions (ids from data/db.json). Missing entries fall back to French.",
  "families": {
   "rock": "Rock",
-  "hard-rock-heavy-metal": "Hard rock & Heavy metal",
+  "hard-rock-heavy-metal-grunge": "Hard rock, Heavy metal & Grunge",
   "metal": "Metal",
   "punk": "Punk",
   "electronic": "Electronic",
@@ -130,21 +130,9 @@
    "Power pop",
    "Beatles melodies, crunchy guitars, perfect choruses."
   ],
-  "new-wave": [
-   "New wave",
-   "Post-punk pop: synths, nervy guitars, irony and haircuts."
-  ],
   "stadium-rock": [
    "Stadium rock (80s-2000s)",
    "The huge bands that filled stadiums all over the world."
-  ],
-  "piano-rock": [
-   "Piano rock",
-   "The piano leads the band: ballads, choruses and lyricism."
-  ],
-  "celtic-rock": [
-   "Celtic rock",
-   "Bagpipes, fiddles and traditional Irish and Scottish melodies on a rock foundation."
   ],
   "80s-alternative-rock": [
    "American alternative rock (80s)",
@@ -173,22 +161,6 @@
   "90s-alternative-rock": [
    "90s alternative rock",
    "The MTV and Lollapalooza years, female voices and distorted guitars."
-  ],
-  "90s-women-singer-songwriters": [
-   "Women singer-songwriters in rock (90s)",
-   "The great female voices of 90s rock and indie pop."
-  ],
-  "grunge": [
-   "Grunge",
-   "The Seattle sound: muddy distortion, melancholy, a punk and Sabbath heritage."
-  ],
-  "post-grunge": [
-   "Post-grunge",
-   "Grunge softened for radio: heavy guitars, anthemic choruses."
-  ],
-  "industrial-rock": [
-   "Industrial rock",
-   "Guitars, samples and machines: rock filtered through industrial music."
   ],
   "britpop": [
    "Britpop",
@@ -269,6 +241,14 @@
   "stoner-rock-desert-rock": [
    "Stoner rock & desert rock",
    "Elephantine fuzz riffs, the California desert, psychedelic groove."
+  ],
+  "grunge": [
+   "Grunge",
+   "The Seattle sound: muddy distortion, melancholy, a punk and Sabbath heritage."
+  ],
+  "post-grunge": [
+   "Post-grunge",
+   "Grunge softened for radio: heavy guitars, anthemic choruses."
   ],
   "2000s-2020s-hard-rock": [
    "Hard rock 2000-2025",
@@ -381,6 +361,10 @@
   "industrial-metal": [
    "Industrial metal",
    "Machines, samples and guitars: NIN, Ministry, Rammstein."
+  ],
+  "industrial-rock": [
+   "Industrial rock",
+   "Guitars, samples and machines: rock filtered through industrial music."
   ],
   "neue-deutsche-harte": [
    "Neue Deutsche Härte",
@@ -497,6 +481,10 @@
   "post-punk": [
    "Post-punk",
    "English after-punk: bass up front, sharp angles, dub and funk influences."
+  ],
+  "new-wave": [
+   "New wave",
+   "Post-punk pop: synths, nervy guitars, irony and haircuts."
   ],
   "post-punk-revival": [
    "Post-punk revival",
@@ -1310,6 +1298,10 @@
    "Irish & Celtic folk",
    "Uilleann pipes, fiddle, ballads: the Irish tradition and its reinterpretations."
   ],
+  "celtic-rock": [
+   "Celtic rock",
+   "Bagpipes, fiddles and traditional Irish and Scottish melodies on a rock foundation."
+  ],
   "folk-rock": [
    "Folk rock",
    "Folk gone electric: Rickenbacker guitars, harmonies, lyrics."
@@ -1374,6 +1366,10 @@
    "Soft rock & yacht rock",
    "Polished songwriting, luxurious production, California and American FM radio."
   ],
+  "piano-rock": [
+   "Piano rock",
+   "The piano leads the band: ballads, choruses and lyricism."
+  ],
   "adult-contemporary": [
    "Adult contemporary",
    "Grown-up radio pop: ballads, polished production and big voices."
@@ -1413,6 +1409,10 @@
   "90s-singer-songwriters": [
    "90s singer-songwriters",
    "Jeff Buckley, Beck, Sheryl Crow: guitars, confessions and singular writers of the 90s."
+  ],
+  "90s-women-singer-songwriters": [
+   "Women singer-songwriters in rock (90s)",
+   "The great female voices of 90s rock and indie pop."
   ],
   "twee-pop-c86": [
    "Twee pop & C86",

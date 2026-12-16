@@ -14,29 +14,29 @@ fiche) :
 
 | Famille | Artistes | Albums | Albums classés | Part | Dans le classement agrégé |
 |---|---|---|---|---|---|
-| Europe de l'Est & Balkans | 208 | 234 | 0 | 0 % | 0 |
+| Europe de l'Est & Balkans | 243 | 275 | 0 | 0 % | 0 |
 | Musique classique | 69 | 98 | 0 | 0 % | 0 |
-| Moyen-Orient, Maghreb & Asie | 323 | 368 | 5 | 1 % | 0 |
+| Moyen-Orient, Maghreb & Asie | 332 | 378 | 5 | 1 % | 0 |
 | Drum & bass | 88 | 125 | 3 | 2 % | 0 |
-| Chanson & Pop francophone | 108 | 204 | 11 | 5 % | 7 |
+| Chanson & Pop francophone | 113 | 209 | 11 | 5 % | 7 |
 | Afrique | 159 | 219 | 17 | 8 % | 5 |
-| Pop asiatique | 319 | 428 | 56 | 13 % | 3 |
+| Pop asiatique | 341 | 454 | 56 | 12 % | 3 |
 | Blues | 97 | 150 | 21 | 14 % | 7 |
+| Europe de l'Ouest & du Nord | 308 | 357 | 65 | 18 % | 0 |
 | Bass music | 80 | 111 | 21 | 19 % | 9 |
 | Classique moderne, Expérimental & BO | 158 | 266 | 54 | 20 % | 15 |
-| Europe de l'Ouest & du Nord | 269 | 311 | 64 | 21 % | 0 |
-| Metal | 374 | 579 | 141 | 24 % | 19 |
-| Hard rock & Heavy metal | 144 | 259 | 65 | 25 % | 19 |
+| Metal | 376 | 581 | 141 | 24 % | 19 |
+| Hard rock, Heavy metal & Grunge | 169 | 304 | 75 | 25 % | 24 |
 | Électronique | 412 | 631 | 169 | 27 % | 53 |
-| Amérique latine | 330 | 502 | 142 | 28 % | 23 |
+| Amérique latine | 335 | 508 | 142 | 28 % | 23 |
 | Jazz | 293 | 508 | 145 | 29 % | 32 |
 | Soul & Funk | 201 | 367 | 106 | 29 % | 60 |
 | Reggae & Caraïbes | 146 | 205 | 64 | 31 % | 10 |
-| Pop | 383 | 660 | 210 | 32 % | 117 |
-| Hip-Hop, Rap, R&B | 566 | 865 | 293 | 34 % | 146 |
-| Punk | 318 | 473 | 174 | 37 % | 94 |
-| Rock | 558 | 1113 | 476 | 43 % | 287 |
-| Country & Folk | 307 | 502 | 223 | 44 % | 90 |
+| Pop | 395 | 689 | 224 | 33 % | 127 |
+| Hip-Hop, Rap, R&B | 577 | 877 | 293 | 33 % | 146 |
+| Punk | 341 | 520 | 200 | 38 % | 106 |
+| Rock | 491 | 985 | 426 | 43 % | 260 |
+| Country & Folk | 312 | 507 | 223 | 44 % | 90 |
 
 Pour recalculer ce tableau : lire `data/db.json` (après `build.py`), compter par famille les albums qui ont un
 champ `c` (classements), et les albums de `charts.albums` par famille de leur artiste.

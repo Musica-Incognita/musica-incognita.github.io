@@ -1,8 +1,8 @@
 {
 "site": {
 "subgenres": 572,
-"artists": 5910,
-"albums": 9178,
+"artists": 6036,
+"albums": 9324,
 "countries": 184
 },
 "families": {
@@ -34,10 +34,7 @@
 "space-rock",
 "experimental-rock-avant-rock",
 "power-pop",
-"new-wave",
 "stadium-rock",
-"piano-rock",
-"celtic-rock",
 "80s-alternative-rock",
 "jangle-pop-indie-pop",
 "noise-pop",
@@ -45,10 +42,6 @@
 "dream-pop",
 "madchester-baggy",
 "90s-alternative-rock",
-"90s-women-singer-songwriters",
-"grunge",
-"post-grunge",
-"industrial-rock",
 "britpop",
 "slowcore-sadcore",
 "lo-fi-indie-rock",
@@ -61,9 +54,9 @@
 "2010s-2020s-indie-singer-songwriters",
 "2010s-2020s-indie-rock-bands"
 ],
-"artists": 587
+"artists": 512
 },
-"hard-rock-heavy-metal": {
+"hard-rock-heavy-metal-grunge": {
 "subs": [
 "70s-hard-rock",
 "heavy-metal-nwobhm",
@@ -74,9 +67,11 @@
 "shred-neoclassical-metal",
 "doom-metal",
 "stoner-rock-desert-rock",
+"grunge",
+"post-grunge",
 "2000s-2020s-hard-rock"
 ],
-"artists": 146
+"artists": 174
 },
 "metal": {
 "subs": [
@@ -107,6 +102,7 @@
 "alternative-metal",
 "nu-metal-rap-metal",
 "industrial-metal",
+"industrial-rock",
 "neue-deutsche-harte",
 "symphonic-gothic-metal",
 "progressive-metal-djent",
@@ -115,7 +111,7 @@
 "japanese-metal-kawaii-metal",
 "avant-garde-metal"
 ],
-"artists": 383
+"artists": 385
 },
 "punk": {
 "subs": [
@@ -141,6 +137,7 @@
 "queercore",
 "riot-grrrl",
 "post-punk",
+"new-wave",
 "post-punk-revival",
 "contemporary-post-punk",
 "no-wave",
@@ -153,7 +150,7 @@
 "midwest-emo",
 "screamo-skramz"
 ],
-"artists": 325
+"artists": 348
 },
 "electronic": {
 "subs": [
@@ -285,7 +282,7 @@
 "2000s-rnb",
 "alternative-rnb"
 ],
-"artists": 577
+"artists": 588
 },
 "soul-funk": {
 "subs": [
@@ -384,6 +381,7 @@
 "american-primitive",
 "british-folk",
 "irish-celtic-folk",
+"celtic-rock",
 "folk-rock",
 "psychedelic-folk-acid-folk",
 "70s-singer-songwriters",
@@ -393,7 +391,7 @@
 "indie-folk",
 "chamber-folk"
 ],
-"artists": 316
+"artists": 321
 },
 "pop": {
 "subs": [
@@ -405,6 +403,7 @@
 "baroque-pop-sunshine-pop",
 "psychedelic-pop",
 "soft-rock-yacht-rock",
+"piano-rock",
 "adult-contemporary",
 "80s-pop",
 "synth-pop",
@@ -415,6 +414,7 @@
 "eurodance",
 "80s-singer-songwriters",
 "90s-singer-songwriters",
+"90s-women-singer-songwriters",
 "twee-pop-c86",
 "chamber-pop",
 "2000s-2020s-singer-songwriters",
@@ -429,7 +429,7 @@
 "hyperpop-pc-music",
 "latin-pop"
 ],
-"artists": 418
+"artists": 429
 },
 "asian-pop": {
 "subs": [
@@ -464,7 +464,7 @@
 "v-pop",
 "vietnamese-rock-indie"
 ],
-"artists": 323
+"artists": 345
 },
 "french-chanson-pop": {
 "subs": [
@@ -478,7 +478,7 @@
 "french-language-pop-since-2010",
 "quebec-chanson"
 ],
-"artists": 111
+"artists": 116
 },
 "reggae-caribbean": {
 "subs": [
@@ -531,7 +531,7 @@
 "flamenco-nuevo-flamenco",
 "reggaeton-urbano-latino"
 ],
-"artists": 337
+"artists": 342
 },
 "africa": {
 "subs": [
@@ -589,7 +589,7 @@
 "vietnamese-song-tan-nhac",
 "hawaii-indigenous-oceania"
 ],
-"artists": 324
+"artists": 333
 },
 "western-northern-europe": {
 "subs": [
@@ -627,7 +627,7 @@
 "70s-80s-danish-rock",
 "danish-indie-pop"
 ],
-"artists": 271
+"artists": 311
 },
 "eastern-europe-balkans": {
 "subs": [
@@ -660,7 +660,7 @@
 "90s-2000s-russian-pop",
 "russian-indie-electronic"
 ],
-"artists": 210
+"artists": 245
 },
 "modern-classical-experimental": {
 "subs": [

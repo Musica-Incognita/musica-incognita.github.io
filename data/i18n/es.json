@@ -2,7 +2,7 @@
  "_note": "Traducciones al español de los nombres y descripciones de familias y subgéneros (ids de data/db.json). Las entradas que faltan se toman del inglés y después del francés.",
  "families": {
   "rock": "Rock",
-  "hard-rock-heavy-metal": "Hard rock y Heavy metal",
+  "hard-rock-heavy-metal-grunge": "Hard rock, Heavy metal y Grunge",
   "metal": "Metal",
   "punk": "Punk",
   "electronic": "Electrónica",
@@ -130,21 +130,9 @@
    "Power pop",
    "Melodías a lo Beatles, guitarras crujientes, estribillos perfectos."
   ],
-  "new-wave": [
-   "New wave",
-   "Pop post-punk: sintetizadores, guitarras nerviosas, ironía y peinados."
-  ],
   "stadium-rock": [
    "Rock de estadio (80-2000)",
    "Los grupos enormes que llenaron estadios en todo el mundo."
-  ],
-  "piano-rock": [
-   "Piano rock",
-   "El piano lleva al grupo: baladas, estribillos y lirismo."
-  ],
-  "celtic-rock": [
-   "Rock celta",
-   "Gaitas, violines y melodías tradicionales irlandesas y escocesas sobre una base rock."
   ],
   "80s-alternative-rock": [
    "Rock alternativo estadounidense (años 80)",
@@ -173,22 +161,6 @@
   "90s-alternative-rock": [
    "Rock alternativo de los 90",
    "Los años de MTV y Lollapalooza, voces femeninas y guitarras distorsionadas."
-  ],
-  "90s-women-singer-songwriters": [
-   "Cantautoras de rock (años 90)",
-   "Las grandes voces femeninas del rock y el pop independiente de los noventa."
-  ],
-  "grunge": [
-   "Grunge",
-   "El sonido de Seattle: distorsión fangosa, melancolía, herencia punk y de Sabbath."
-  ],
-  "post-grunge": [
-   "Post-grunge",
-   "El grunge suavizado para la radio: guitarras pesadas, estribillos de himno."
-  ],
-  "industrial-rock": [
-   "Rock industrial",
-   "Guitarras, samples y máquinas: el rock pasado por el filtro de la música industrial."
   ],
   "britpop": [
    "Britpop",
@@ -269,6 +241,14 @@
   "stoner-rock-desert-rock": [
    "Stoner rock y desert rock",
    "Riffs de fuzz elefantiásicos, el desierto californiano, groove psicodélico."
+  ],
+  "grunge": [
+   "Grunge",
+   "El sonido de Seattle: distorsión fangosa, melancolía, herencia punk y de Sabbath."
+  ],
+  "post-grunge": [
+   "Post-grunge",
+   "El grunge suavizado para la radio: guitarras pesadas, estribillos de himno."
   ],
   "2000s-2020s-hard-rock": [
    "Hard rock 2000-2025",
@@ -381,6 +361,10 @@
   "industrial-metal": [
    "Metal industrial",
    "Máquinas, samples y guitarras: NIN, Ministry, Rammstein."
+  ],
+  "industrial-rock": [
+   "Rock industrial",
+   "Guitarras, samples y máquinas: el rock pasado por el filtro de la música industrial."
   ],
   "neue-deutsche-harte": [
    "Neue Deutsche Härte",
@@ -497,6 +481,10 @@
   "post-punk": [
    "Post-punk",
    "El después del punk inglés: bajo en primer plano, aristas cortantes, influencias del dub y el funk."
+  ],
+  "new-wave": [
+   "New wave",
+   "Pop post-punk: sintetizadores, guitarras nerviosas, ironía y peinados."
   ],
   "post-punk-revival": [
    "Revival post-punk",
@@ -1310,6 +1298,10 @@
    "Folk irlandés y celta",
    "Uilleann pipes, violín, baladas: la tradición irlandesa y sus relecturas."
   ],
+  "celtic-rock": [
+   "Rock celta",
+   "Gaitas, violines y melodías tradicionales irlandesas y escocesas sobre una base rock."
+  ],
   "folk-rock": [
    "Folk rock",
    "El folk se electrifica: guitarras Rickenbacker, armonías, letras."
@@ -1374,6 +1366,10 @@
    "Soft rock y yacht rock",
    "Canciones pulidas, producción lujosa, California y la radio FM estadounidense."
   ],
+  "piano-rock": [
+   "Piano rock",
+   "El piano lleva al grupo: baladas, estribillos y lirismo."
+  ],
   "adult-contemporary": [
    "Adult contemporary",
    "Pop de radio para adultos: baladas, producción pulida y grandes voces."
@@ -1413,6 +1409,10 @@
   "90s-singer-songwriters": [
    "Cantautores de los 90",
    "Jeff Buckley, Beck, Sheryl Crow: guitarras, confidencias y plumas singulares de los 90."
+  ],
+  "90s-women-singer-songwriters": [
+   "Cantautoras de rock (años 90)",
+   "Las grandes voces femeninas del rock y el pop independiente de los noventa."
   ],
   "twee-pop-c86": [
    "Twee pop y C86",

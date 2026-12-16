@@ -110,7 +110,7 @@ classement) sont déclarées dans le `:root` de `src/style.css`. Aucun attribut 
   (240 à 300°). Pour les verts et cyans (120 à 235°), l'aplat clair est limité à une clarté de 0,80 et une chroma de
   0,15, pour éviter un effet fluo. Une famille peut imposer l'aplat clair (`light: true`, comme la pop et la pop asiatique)
   ou sa clarté, pour le texte et l'aplat (`l`, cas du jazz : 0,42, plus foncé, à mi-chemin du blues et de la soul) ;
-- certaines familles utilisent un **ton** fixe plutôt qu'une couleur vive (`TONES`) : noir (metal), bordeaux (hard rock & heavy metal, entre le rouge du rock et le noir du metal ; fonds un peu moins teintés), marron (Hip-Hop, Rap, R&B), bleu jean (country & folk), olive (bass music), pétrole (Moyen-Orient), gris (classique moderne, plus clair que le noir du metal),
+- certaines familles utilisent un **ton** fixe plutôt qu'une couleur vive (`TONES`) : noir (metal), bordeaux (hard rock, heavy metal & grunge, entre le rouge du rock et le noir du metal ; fonds un peu moins teintés), marron (Hip-Hop, Rap, R&B), bleu jean (country & folk), olive (bass music), pétrole (Moyen-Orient), gris (classique moderne, plus clair que le noir du metal),
   beige (musique classique : aplat beige sous texte foncé `--ink`, texte et filets taupe). L'aplat noir s'éclaircit
   un peu en thème sombre ;
 - les liens dans la couleur d'une famille sont en graisse medium (`--fw-medium`), quelle que soit la famille, sauf ceux du fil
@@ -134,7 +134,7 @@ Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 | Col. | Famille | Identifiant | Teinte | Type | Texte clair `--fcl` | Texte sombre `--fcd` | Aplat `--fsl` | Texte sur l'aplat |
 |---|---|---|---|---|---|---|---|---|
 | 1 | Rock | `rock` | 25° | vive | `oklch(0.49 0.193 25)` | `oklch(0.75 0.146 25)` | `oklch(0.57 0.224 25)` | blanc `--on-fc` |
-| 1 | Hard rock & Heavy metal | `hard-rock-heavy-metal` | 20° | ton « burgundy » | `oklch(.42 .155 20)` | `oklch(.75 .12 20)` | `oklch(.39 .148 20)` | blanc `--on-fc` |
+| 1 | Hard rock, Heavy metal & Grunge | `hard-rock-heavy-metal-grunge` | 20° | ton « burgundy » | `oklch(.42 .155 20)` | `oklch(.75 .12 20)` | `oklch(.39 .148 20)` | blanc `--on-fc` |
 | 1 | Metal | `metal` | 0° | ton « black » | `oklch(.30 0 0)` | `oklch(.84 0 0)` | `oklch(.20 0 0)` | blanc `--on-fc` |
 | 1 | Punk | `punk` | 50° | vive | `oklch(0.49 0.126 50)` | `oklch(0.75 0.161 50)` | `oklch(0.73 0.177 50)` | encre `--ink` |
 | 1 | Blues | `blues` | 264° | vive | `oklch(0.49 0.210 264)` | `oklch(0.75 0.124 264)` | `oklch(0.49 0.276 264)` | blanc `--on-fc` |

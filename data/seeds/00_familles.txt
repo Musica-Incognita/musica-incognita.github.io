@@ -4,7 +4,7 @@
 # Une famille par fichier (01_rock.txt …) : l'ordre des blocs ## et des lignes y est celui du site (docs/data.fr.md).
 
 # FAMILY Rock | rock
-# FAMILY Hard rock & Heavy metal | hard-rock-heavy-metal
+# FAMILY Hard rock, Heavy metal & Grunge | hard-rock-heavy-metal-grunge
 # FAMILY Metal | metal
 # FAMILY Punk | punk
 # FAMILY Électronique | electronic

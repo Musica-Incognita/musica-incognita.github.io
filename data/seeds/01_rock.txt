@@ -313,33 +313,6 @@ Fountains of Wayne | US | m | * groupe
 Sheer Mag | US | fx | * groupe
 The Exploding Hearts | US | m | * groupe
 
-## New wave | new-wave | 1977-1985 | La pop post-punk : synthés, guitares nerveuses, ironie et coupes de cheveux.
-@Talking Heads : More Songs About Buildings and Food
-@The B-52's
-Blondie | US | fx | Parallel Lines (1978); Eat to the Beat (1979); Blondie (1976)
-Devo | US | m | Q: Are We Not Men? A: We Are Devo! (1978); Freedom of Choice (1980)
-The Cars | US | m | The Cars (1978); Candy-O (1979)
-Elvis Costello | GB | | This Year's Model (1978); My Aim Is True (1977); Imperial Bedroom (1982)
-The Pretenders | GB | fx | Pretenders (1979); Learning to Crawl (1984) [groupe]
-The Police | GB | m | Synchronicity (1983); Reggatta de Blanc (1979); Outlandos d'Amour (1978)
-XTC | GB | m | Drums and Wires (1979); English Settlement (1982); Skylarking (1986)
-Debbie Harry | US | f | KooKoo (1981); Rockbird (1986); Debravation (1993)
-Billy Idol | GB | m | Rebel Yell (1983); Billy Idol (1982); Whiplash Smile (1986)
-Echo & the Bunnymen | GB | m | Ocean Rain (1984); Crocodiles (1980); Heaven Up Here (1981)
-Simple Minds | GB | fx | New Gold Dream (81–82–83–84) (1982); Once Upon a Time (1985)
-Tom Tom Club | US | fx | Tom Tom Club (1981)
-Prefab Sprout | GB | fx | Steve McQueen (1985); Jordan: The Comeback (1990)
-The Blue Nile | GB | m | Hats (1989); A Walk Across the Rooftops (1984)
-Lene Lovich | US | f | Stateless (1978)
-Nina Hagen Band | DE | fx | Nina Hagen Band (1978); Unbehagen (1979)
-ABC | GB | m | * groupe
-Dexys Midnight Runners | GB | fx | * groupe
-Ian Dury | GB | | * solo
-Joe Jackson | GB | | * solo
-Malcolm McLaren | GB | | * solo
-Scritti Politti | GB | m | * groupe
-The Motels | US | fx | All Four One (1982); Careful (1980)
-
 ## Rock de stade (80s-2000s) | stadium-rock | 1980-2010 | Les très grands groupes qui ont rempli les stades du monde entier.
 @Queen
 @Bruce Springsteen
@@ -360,22 +333,6 @@ Journey | US | m | Escape (1981); Frontiers (1983) > Santana
 Meat Loaf | US | | Bat Out of Hell (1977)
 Asia | GB | m | Asia (1982) [groupe] > Yes, King Crimson, Emerson, Lake & Palmer, UK
 Bad English | US | m | Bad English (1989) [groupe] > Journey
-
-## Piano rock | piano-rock | 1973-2004 | Le piano en tête du groupe : ballades, refrains et lyrisme.
-@Elton John : Honky Château
-@Billy Joel : Piano Man
-Supertramp | GB | m | Crime of the Century (1974); Breakfast in America (1979)
-Ben Folds Five | US | m | Whatever and Ever Amen (1997)
-Keane | GB | m | Hopes and Fears (2004)
-Tom Chaplin | GB | m | The Wave (2016); Midpoint (2022)
-
-## Rock celtique | celtic-rock | 1973-1994 | Cornemuses, violons et mélodies traditionnelles d'Irlande et d'Écosse sur une base rock.
-@Alan Stivell
-Horslips | IE | m | The Táin (1973)
-Big Country | GB | m | The Crossing (1983)
-Runrig | GB | m | The Cutter and the Clan (1987)
-The Waterboys | GB | | Fisherman's Blues (1988)
-Wolfstone | GB | m | Year of the Dog (1994)
 
 ## Rock alternatif américain (80s) | 80s-alternative-rock | 1981-1991 | College radio, labels indés, guitares carillonnantes ou bruitistes.
 R.E.M. | US | m | Murmur (1983); Automatic for the People (1992); Document (1987)
@@ -484,56 +441,6 @@ Lemonheads | US | fx | * groupe
 Sugar | US | m | * groupe
 Hootie & the Blowfish | US | m | Cracked Rear View (1994)
 Zwan | US | fx | Mary Star of the Sea (2003) [groupe] > Slint, A Perfect Circle, Tortoise
-
-## Auteures-compositrices rock (90s) | 90s-women-singer-songwriters | 1990-2000 | Les grandes voix féminines du rock et de la pop indé des années 90.
-PJ Harvey | GB | f | Rid of Me (1993); To Bring You My Love (1995); Stories from the City, Stories from the Sea (2000)
-Tori Amos | US | f | Little Earthquakes (1992); Under the Pink (1994); Boys for Pele (1996)
-Fiona Apple | US | f | When the Pawn... (1999); Tidal (1996); Fetch the Bolt Cutters (2020)
-Liz Phair | US | f | Exile in Guyville (1993); Whip-Smart (1994)
-Alanis Morissette | CA | f | Jagged Little Pill (1995); Supposed Former Infatuation Junkie (1998)
-Sinéad O'Connor | IE | f | I Do Not Want What I Haven't Got (1990); The Lion and the Cobra (1987)
-Ani DiFranco | US | f | Dilate (1996); Little Plastic Castle (1998)
-Aimee Mann | US | f | Bachelor No. 2 (2000); Magnolia (1999, BO); I'm with Stupid (1995)
-
-## Grunge | grunge | 1988-1996 | Le son de Seattle : distorsion boueuse, mélancolie, héritage punk et Sabbath.
-@Hole
-@L7
-Nirvana | US | m | Nevermind (1991); In Utero (1993); MTV Unplugged in New York (1994, live) > Pixies, Melvins, Hole
-Pearl Jam | US | m | Ten (1991); Vs. (1993); Vitalogy (1994)
-Soundgarden | US | m | Superunknown (1994); Badmotorfinger (1991)
-Courtney Love | US | f | America's Sweetheart (2004)
-Alice in Chains | US | m | Dirt (1992); Facelift (1990); Jar of Flies (1994, EP)
-Chris Cornell | US | m | Euphoria Morning (1999); Higher Truth (2015); Carry On (2007)
-Jerry Cantrell | US | m | Degradation Trip (2002); Boggy Depot (1998); Brighten (2021)
-Mudhoney | US | m | Superfuzz Bigmuff (1988, EP); Every Good Boy Deserves Fudge (1991)
-Screaming Trees | US | m | Sweet Oblivion (1992); Dust (1996)
-Stone Temple Pilots | US | m | Core (1992); Purple (1994)
-Temple of the Dog | US | m | Temple of the Dog (1991) [groupe] > Soundgarden, Pearl Jam
-Mad Season | US | m | Above (1995) [groupe] > Alice in Chains, Pearl Jam, Screaming Trees
-3rd Secret | US | fx | 3rd Secret (2022) [groupe] > Soundgarden, Nirvana, Pearl Jam
-
-## Post-grunge | post-grunge | 1993-2001 | Le grunge adouci pour les radios : guitares lourdes, refrains fédérateurs.
-@Live
-Candlebox | US | m | Candlebox (1993)
-Bush | GB | m | Sixteen Stone (1994)
-Silverchair | AU | m | Frogstomp (1995)
-Collective Soul | US | m | Collective Soul (1995)
-Matchbox Twenty | US | m | Yourself or Someone Like You (1996)
-Creed | US | m | Human Clay (1999)
-Nickelback | CA | m | Silver Side Up (2001)
-Audioslave | US | m | Audioslave (2002); Out of Exile (2005) [groupe] > Soundgarden, Rage Against the Machine, Temple of the Dog
-Ben Moody | US | m | All for This (2009)
-Scott Weiland | US | m | 12 Bar Blues (1998); "Happy" in Galoshes (2008)
-Scott Stapp | US | m | The Great Divide (2005); Proof of Life (2013)
-Army of Anyone | US | m | Army of Anyone (2006) [groupe] > Filter, Stone Temple Pilots, Korn
-
-## Rock industriel | industrial-rock | 1992-1996 | Guitares, samples et machines : le rock passé au filtre de la musique industrielle.
-@Nine Inch Nails : Pretty Hate Machine
-@Ministry
-@Marilyn Manson : Mechanical Animals
-@KMFDM
-Filter | US | m | Short Bus (1995)
-Stabbing Westward | US | m | Wither Blister Burn & Peel (1996)
 
 ## Britpop | britpop | 1993-1998 | Le rock anglais fier de ses racines sixties, Blur contre Oasis.
 Oasis | GB | m | (What's the Story) Morning Glory? (1995); Definitely Maybe (1994); Be Here Now (1997)

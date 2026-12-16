@@ -250,6 +250,33 @@ Delta 5 | GB | fx | See the Whirl (1981)
 Swell Maps | GB | m | * groupe
 The Durutti Column | GB | m | * groupe
 
+## New wave | new-wave | 1977-1985 | La pop post-punk : synthés, guitares nerveuses, ironie et coupes de cheveux.
+@Talking Heads : More Songs About Buildings and Food
+@The B-52's
+Blondie | US | fx | Parallel Lines (1978); Eat to the Beat (1979); Blondie (1976)
+Devo | US | m | Q: Are We Not Men? A: We Are Devo! (1978); Freedom of Choice (1980)
+The Cars | US | m | The Cars (1978); Candy-O (1979)
+Elvis Costello | GB | | This Year's Model (1978); My Aim Is True (1977); Imperial Bedroom (1982)
+The Pretenders | GB | fx | Pretenders (1979); Learning to Crawl (1984) [groupe]
+The Police | GB | m | Synchronicity (1983); Reggatta de Blanc (1979); Outlandos d'Amour (1978)
+XTC | GB | m | Drums and Wires (1979); English Settlement (1982); Skylarking (1986)
+Debbie Harry | US | f | KooKoo (1981); Rockbird (1986); Debravation (1993)
+Billy Idol | GB | m | Rebel Yell (1983); Billy Idol (1982); Whiplash Smile (1986)
+Echo & the Bunnymen | GB | m | Ocean Rain (1984); Crocodiles (1980); Heaven Up Here (1981)
+Simple Minds | GB | fx | New Gold Dream (81–82–83–84) (1982); Once Upon a Time (1985)
+Tom Tom Club | US | fx | Tom Tom Club (1981)
+Prefab Sprout | GB | fx | Steve McQueen (1985); Jordan: The Comeback (1990)
+The Blue Nile | GB | m | Hats (1989); A Walk Across the Rooftops (1984)
+Lene Lovich | US | f | Stateless (1978)
+Nina Hagen Band | DE | fx | Nina Hagen Band (1978); Unbehagen (1979)
+ABC | GB | m | * groupe
+Dexys Midnight Runners | GB | fx | * groupe
+Ian Dury | GB | | * solo
+Joe Jackson | GB | | * solo
+Malcolm McLaren | GB | | * solo
+Scritti Politti | GB | m | * groupe
+The Motels | US | fx | All Four One (1982); Careful (1980)
+
 ## Post-punk revival | post-punk-revival | 2001-2010 | Le retour des guitares nerveuses et des basses rondes au début du millénaire.
 The Strokes | US | m | Is This It (2001); Room on Fire (2003)
 Interpol | US | m | Turn On the Bright Lights (2002); Antics (2004)

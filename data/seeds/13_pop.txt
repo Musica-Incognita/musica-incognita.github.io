@@ -105,6 +105,14 @@ Steve Lukather | US | m | Lukather (1989); Candyman (1994); Ever Changing Times 
 Mike Love | US | m | Looking Back with Love (1981); Unleash the Love (2017)
 Donald Fagen | US | m | The Nightfly (1982); Kamakiriad (1993); Morph the Cat (2006)
 
+## Piano rock | piano-rock | 1973-2004 | Le piano en tête du groupe : ballades, refrains et lyrisme.
+@Elton John : Honky Château
+@Billy Joel : Piano Man
+Supertramp | GB | m | Crime of the Century (1974); Breakfast in America (1979)
+Ben Folds Five | US | m | Whatever and Ever Amen (1997)
+Keane | GB | m | Hopes and Fears (2004)
+Tom Chaplin | GB | m | The Wave (2016); Midpoint (2022)
+
 ## Adult contemporary | adult-contemporary | 1975-1996 | La pop adulte des radios : ballades, production soignée et grandes voix.
 @Phil Collins
 @Celine Dion : Falling into You
@@ -298,6 +306,16 @@ Dido | GB | f | No Angel (1999); Life for Rent (2003)
 Shawn Colvin | US | f | A Few Small Repairs (1996); Steady On (1989)
 Paula Cole | US | f | This Fire (1996)
 Eva Cassidy | US | f | Songbird (1998); Live at Blues Alley (1996)
+
+## Auteures-compositrices rock (90s) | 90s-women-singer-songwriters | 1990-2000 | Les grandes voix féminines du rock et de la pop indé des années 90.
+PJ Harvey | GB | f | Rid of Me (1993); To Bring You My Love (1995); Stories from the City, Stories from the Sea (2000)
+Tori Amos | US | f | Little Earthquakes (1992); Under the Pink (1994); Boys for Pele (1996)
+Fiona Apple | US | f | When the Pawn... (1999); Tidal (1996); Fetch the Bolt Cutters (2020)
+Liz Phair | US | f | Exile in Guyville (1993); Whip-Smart (1994)
+Alanis Morissette | CA | f | Jagged Little Pill (1995); Supposed Former Infatuation Junkie (1998)
+Sinéad O'Connor | IE | f | I Do Not Want What I Haven't Got (1990); The Lion and the Cobra (1987)
+Ani DiFranco | US | f | Dilate (1996); Little Plastic Castle (1998)
+Aimee Mann | US | f | Bachelor No. 2 (2000); Magnolia (1999, BO); I'm with Stupid (1995)
 
 ## Twee pop & C86 | twee-pop-c86 | 1986-1995 | Guitares claires, voix fragiles et naïveté assumée : l'indie pop des fanzines et des labels Sarah et K.
 @Heavenly

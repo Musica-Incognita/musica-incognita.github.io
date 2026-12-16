@@ -378,6 +378,14 @@ Strapping Young Lad | CA | m | * groupe
 White Zombie | US | fx | * groupe
 Poppy | US | f | I Disagree (2020); Negative Spaces (2024)
 
+## Rock industriel | industrial-rock | 1992-1996 | Guitares, samples et machines : le rock passé au filtre de la musique industrielle.
+@Nine Inch Nails : Pretty Hate Machine
+@Ministry
+@Marilyn Manson : Mechanical Animals
+@KMFDM
+Filter | US | m | Short Bus (1995)
+Stabbing Westward | US | m | Wither Blister Burn & Peel (1996)
+
 ## Neue Deutsche Härte | neue-deutsche-harte | 1995-2010 | Riffs martiaux, synthés industriels et chant grave en allemand, dans le sillage de Rammstein.
 @Rammstein
 @Die Krupps : II – The Final Option

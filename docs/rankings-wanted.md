@@ -14,29 +14,29 @@ page):
 
 | Family | Artists | Albums | Ranked albums | Share | In the aggregate ranking |
 |---|---|---|---|---|---|
-| Eastern Europe & Balkans | 208 | 234 | 0 | 0% | 0 |
+| Eastern Europe & Balkans | 243 | 275 | 0 | 0% | 0 |
 | Classical music | 69 | 98 | 0 | 0% | 0 |
-| Middle East, Maghreb & Asia | 323 | 368 | 5 | 1% | 0 |
+| Middle East, Maghreb & Asia | 332 | 378 | 5 | 1% | 0 |
 | Drum & bass | 88 | 125 | 3 | 2% | 0 |
-| French chanson & Pop | 108 | 204 | 11 | 5% | 7 |
+| French chanson & Pop | 113 | 209 | 11 | 5% | 7 |
 | Africa | 159 | 219 | 17 | 8% | 5 |
-| Asian pop | 319 | 428 | 56 | 13% | 3 |
+| Asian pop | 341 | 454 | 56 | 12% | 3 |
 | Blues | 97 | 150 | 21 | 14% | 7 |
+| Western & Northern Europe | 308 | 357 | 65 | 18% | 0 |
 | Bass music | 80 | 111 | 21 | 19% | 9 |
 | Modern classical, Experimental & Soundtracks | 158 | 266 | 54 | 20% | 15 |
-| Western & Northern Europe | 269 | 311 | 64 | 21% | 0 |
-| Metal | 374 | 579 | 141 | 24% | 19 |
-| Hard rock & Heavy metal | 144 | 259 | 65 | 25% | 19 |
+| Metal | 376 | 581 | 141 | 24% | 19 |
+| Hard rock, Heavy metal & Grunge | 169 | 304 | 75 | 25% | 24 |
 | Electronic | 412 | 631 | 169 | 27% | 53 |
-| Latin America | 330 | 502 | 142 | 28% | 23 |
+| Latin America | 335 | 508 | 142 | 28% | 23 |
 | Jazz | 293 | 508 | 145 | 29% | 32 |
 | Soul & Funk | 201 | 367 | 106 | 29% | 60 |
 | Reggae & Caribbean | 146 | 205 | 64 | 31% | 10 |
-| Pop | 383 | 660 | 210 | 32% | 117 |
-| Hip-Hop, Rap, R&B | 566 | 865 | 293 | 34% | 146 |
-| Punk | 318 | 473 | 174 | 37% | 94 |
-| Rock | 558 | 1113 | 476 | 43% | 287 |
-| Country & Folk | 307 | 502 | 223 | 44% | 90 |
+| Pop | 395 | 689 | 224 | 33% | 127 |
+| Hip-Hop, Rap, R&B | 577 | 877 | 293 | 33% | 146 |
+| Punk | 341 | 520 | 200 | 38% | 106 |
+| Rock | 491 | 985 | 426 | 43% | 260 |
+| Country & Folk | 312 | 507 | 223 | 44% | 90 |
 
 To compute this table again: read `data/db.json` (after `build.py`), count by family the albums that have a
 `c` field (rankings), and the albums of `charts.albums` by their artist's family.

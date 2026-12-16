@@ -708,7 +708,7 @@ class Interface(PageTest):
 
     def test_colonnes_de_l_accueil(self):
         # trois colonnes de 7, 8 et 8 familles ; deux : 12 et 11, coupées après le hip-hop ; une seule : même ordre ; toujours le même écart
-        a = ["rock", "hard-rock-heavy-metal", "metal", "punk", "blues", "jazz", "country-folk"]
+        a = ["rock", "hard-rock-heavy-metal-grunge", "metal", "punk", "blues", "jazz", "country-folk"]
         b, c = ["pop", "asian-pop", "french-chanson-pop", "soul-funk", "hip-hop-rap-rnb"], ["electronic", "drum-bass", "bass-music"]
         d = ["reggae-caribbean", "latin-america", "africa", "middle-east-maghreb-asia", "western-northern-europe", "eastern-europe-balkans", "modern-classical-experimental", "classical-music"]
         for w, attendu in ((1920, [a, b + c, d]), (1400, [a, b + c, d]), (1300, [a + b, c + d]), (1050, [a + b, c + d]), (900, [a + b + c + d]), (390, [a + b + c + d])):

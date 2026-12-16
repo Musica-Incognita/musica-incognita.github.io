@@ -1,6 +1,6 @@
-# Hard rock & Heavy metal : sous-genres et artistes (format : docs/data.fr.md, « Format des seeds »).
+# Hard rock, Heavy metal & Grunge : sous-genres et artistes (format : docs/data.fr.md, « Format des seeds »).
 
-# FAMILY Hard rock & Heavy metal
+# FAMILY Hard rock, Heavy metal & Grunge
 
 ## Hard rock 70s | 70s-hard-rock | 1968-1979 | Riffs massifs, volume, virtuosité : le pont entre blues rock et heavy metal.
 Led Zeppelin | GB | m | Led Zeppelin IV (1971); Physical Graffiti (1975); Led Zeppelin II (1969)
@@ -159,6 +159,38 @@ Stoned Jesus | UA | m | Seven Thunders Roar (2012); Harvest (2015)
 Naxatras | GR | m | Naxatras (2015)
 Villagers of Ioannina City | GR | m | Age of Aquarius (2019)
 Them Crooked Vultures | US | m | Them Crooked Vultures (2009) > Queens of the Stone Age, Foo Fighters, Led Zeppelin, Nirvana, Kyuss
+
+## Grunge | grunge | 1988-1996 | Le son de Seattle : distorsion boueuse, mélancolie, héritage punk et Sabbath.
+@Hole
+@L7
+Nirvana | US | m | Nevermind (1991); In Utero (1993); MTV Unplugged in New York (1994, live) > Pixies, Melvins, Hole
+Pearl Jam | US | m | Ten (1991); Vs. (1993); Vitalogy (1994)
+Soundgarden | US | m | Superunknown (1994); Badmotorfinger (1991)
+Courtney Love | US | f | America's Sweetheart (2004)
+Alice in Chains | US | m | Dirt (1992); Facelift (1990); Jar of Flies (1994, EP)
+Chris Cornell | US | m | Euphoria Morning (1999); Higher Truth (2015); Carry On (2007)
+Jerry Cantrell | US | m | Degradation Trip (2002); Boggy Depot (1998); Brighten (2021)
+Mudhoney | US | m | Superfuzz Bigmuff (1988, EP); Every Good Boy Deserves Fudge (1991)
+Screaming Trees | US | m | Sweet Oblivion (1992); Dust (1996)
+Stone Temple Pilots | US | m | Core (1992); Purple (1994)
+Temple of the Dog | US | m | Temple of the Dog (1991) [groupe] > Soundgarden, Pearl Jam
+Mad Season | US | m | Above (1995) [groupe] > Alice in Chains, Pearl Jam, Screaming Trees
+3rd Secret | US | fx | 3rd Secret (2022) [groupe] > Soundgarden, Nirvana, Pearl Jam
+
+## Post-grunge | post-grunge | 1993-2001 | Le grunge adouci pour les radios : guitares lourdes, refrains fédérateurs.
+@Live
+Candlebox | US | m | Candlebox (1993)
+Bush | GB | m | Sixteen Stone (1994)
+Silverchair | AU | m | Frogstomp (1995)
+Collective Soul | US | m | Collective Soul (1995)
+Matchbox Twenty | US | m | Yourself or Someone Like You (1996)
+Creed | US | m | Human Clay (1999)
+Nickelback | CA | m | Silver Side Up (2001)
+Audioslave | US | m | Audioslave (2002); Out of Exile (2005) [groupe] > Soundgarden, Rage Against the Machine, Temple of the Dog
+Ben Moody | US | m | All for This (2009)
+Scott Weiland | US | m | 12 Bar Blues (1998); "Happy" in Galoshes (2008)
+Scott Stapp | US | m | The Great Divide (2005); Proof of Life (2013)
+Army of Anyone | US | m | Army of Anyone (2006) [groupe] > Filter, Stone Temple Pilots, Korn
 
 ## Hard rock 2000-2025 | 2000s-2020s-hard-rock | 2000-2025 | Le retour du gros riff : nouveaux groupes fidèles aux années 70 et supergroupes de vétérans.
 The Darkness | GB | m | * groupe
