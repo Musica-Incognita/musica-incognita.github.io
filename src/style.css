@@ -84,7 +84,7 @@
   /* dimensions */
   /* échelle des tailles de composants (xs à xl) : hauteur des contrôles, icônes, cases */
   --ctl-h-xs:28px;--ctl-h-sm:32px;--ctl-h-md:40px;--ctl-h-lg:48px;--ctl-h-xl:56px;
-  --icon-xs:14px;--icon-sm:16px;--icon-md:20px;--icon-lg:24px;--icon-xl:28px;
+  --icon-xs:14px;--icon-sm:16px;--icon-md:20px;--icon-lg:24px;--icon-xl:28px;--tile-ico:36px;
   --check-xs:12px;--check-sm:14px;--check-md:16px;--check-lg:20px;--check-xl:24px;
   --control-h:var(--ctl-h-md);--control-h-lg:var(--ctl-h-lg);--control-h-head:44px;--icon:var(--icon-md);--logo-size:56px;--t-brand:30px;--brand-w:4.75em;--head-p:15px;--check:var(--check-md);
   --header-h:85px;--foot-p:calc(var(--s-4) - var(--bw));--side-w:280px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--info-col-w:380px;--v-lines:1;
@@ -470,8 +470,10 @@ aside label.chk:has(#fRanked){margin-top:var(--s-3)}
 /* ---------- cartes de famille (accueil) ---------- */
 .portal{overflow:hidden;border-radius:var(--r-md);background:var(--f-2);break-inside:avoid}
 .portal h4{margin:0;padding:var(--s-4);background:var(--fs);font:var(--fw-bold) var(--t-lg)/var(--lh-card) var(--disp);letter-spacing:var(--tr-title)}
-.portal h4 a{display:block;color:var(--on-fs)}
-.portal h4 span{display:block;margin-top:var(--s-1);font:var(--fw-regular) var(--t-sm)/var(--lh-body) var(--txt);letter-spacing:normal}
+/* icône de la famille à gauche, sur la hauteur du nom et des chiffres */
+.portal h4 a{display:grid;grid-template:"ico nom" "ico nb" / var(--tile-ico) minmax(0,1fr);column-gap:var(--s-3);color:var(--on-fs)}
+.portal h4 svg{grid-area:ico;align-self:center;width:100%}
+.portal h4 span{grid-area:nb;margin-top:var(--s-1);font:var(--fw-regular) var(--t-sm)/var(--lh-body) var(--txt);letter-spacing:normal}
 .portal ul.inl{margin:0;padding:var(--s-3) var(--s-4) var(--s-1);gap:var(--s-1) var(--s-3);line-height:var(--lh-body)}
 .portal .clip.fits ul.inl{padding-bottom:var(--s-4)}
 .portal ul.inl li{padding:0;border:0;background:none;font-size:var(--t-sm);line-height:inherit}

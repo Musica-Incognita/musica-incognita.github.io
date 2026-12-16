@@ -31,3 +31,4 @@ is licensed under the MIT License, see [LICENSE](LICENSE).
 | Metal and punk bands with female harsh vocalists | [gueuleuses.com](https://gueuleuses.com/) | used as a reference list |
 | Country flags | [Twemoji](https://github.com/twitter/twemoji), © Twitter, Inc. and contributors | CC BY 4.0 |
 | Fonts Archivo, Inter and Righteous | [Google Fonts](https://fonts.google.com/) | SIL Open Font License 1.1 (`src/static/assets/fonts/`) |
+| Treble clef of the “Classical music” icon | outline from the font [Bravura](https://github.com/steinbergmedia/bravura), © Steinberg Media Technologies GmbH | SIL Open Font License 1.1 |

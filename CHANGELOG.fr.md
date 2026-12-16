@@ -7,6 +7,7 @@ chiffre compte les commits publiés depuis ce tag (voir les paramètres du site)
 
 ## 3.5.x (publiée en continu depuis le 2026-12-16)
 
+- Accueil : chaque famille a son icône dans le titre de sa tuile (guitare, cornes du metal, boombox, saxophone, boule à facettes, djembé…).
 - Recherche : tous les résultats sont affichés, dans une liste qui défile, au lieu des 12 premiers (« tri » ne montrait pas Tri Yann).
 - Recherche : un clic ou une flèche juste après la saisie choisit toujours le bon résultat, la saisie reste fluide sur un téléphone lent, Tab sort de la liste, et cliquer un titre de groupe n'efface plus la saisie.
 - Clavier et lecteurs d'écran : revenir en arrière avec les paramètres ouverts place le curseur sur le titre de la page.

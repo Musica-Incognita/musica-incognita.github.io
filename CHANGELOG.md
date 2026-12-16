@@ -7,6 +7,7 @@ number counts the commits published since that tag (see the site's settings).
 
 ## 3.5.x (published continuously since 2026-12-16)
 
+- Home page: each family has its icon in the title of its card (guitar, metal horns, boombox, saxophone, disco ball, djembe…).
 - Search: every result is listed, in a list that scrolls, instead of the first 12 (“tri” did not show Tri Yann).
 - Search: a click or an arrow key right after typing always picks the right result, typing stays smooth on slow phones, Tab leaves the list, and clicking a group title no longer clears the text.
 - Keyboard and screen readers: going back with the settings open places the focus on the title of the page.

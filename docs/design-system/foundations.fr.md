@@ -271,6 +271,7 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 |---|---|---|---|
 | `--ctl-h-xs` … `--ctl-h-xl` | 28 / 32 / 40 / 48 / 56 px | 32 / 36 / 44 / 48 / 56 px | Échelle des hauteurs de contrôle (boutons, champs, sélecteur de langue) |
 | `--icon-xs` … `--icon-xl` | 14 / 16 / 20 / 24 / 28 px | idem | Échelle des icônes |
+| `--tile-ico` | 36px | idem | Icône de la famille dans le titre d'une carte de l'accueil |
 | `--check-xs` … `--check-xl` | 12 / 14 / 16 / 20 / 24 px | idem | Échelle des cases à cocher |
 | `--control-h` | 40 px (`--ctl-h-md`) | 44 px | Hauteur par défaut des boutons et champs ordinaires |
 | `--control-h-head` | 44 px | 44 px | Recherche et boutons de l'en-tête : même hauteur |

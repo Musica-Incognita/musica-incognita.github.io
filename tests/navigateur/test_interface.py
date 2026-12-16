@@ -284,6 +284,16 @@ class Interface(PageTest):
                 self.assertEqual(t, self.js(f"({json.dumps(t)}).sort((x, y) => y[0] - x[0] || x[1].localeCompare(y[1], '{lang}'))"))
         self.assertEqual(len({n for t in tuiles for n, _ in t}) > 5, True)
 
+    def test_icone_de_chaque_famille(self):
+        # une icône par tuile, différente d'une famille à l'autre, à gauche du nom sans le recouvrir ; ordinateur et mobile
+        for largeur in (1400, 360):
+            self.page.set_viewport_size({"width": largeur, "height": 900})
+            self.open("/")
+            icones = self.js("""[...document.querySelectorAll('.portal h4 a')].map(a => { const i = a.querySelector('svg'), t = a.querySelector('span').getBoundingClientRect(), r = i.getBoundingClientRect();
+                return [i.innerHTML, r.width > 0 && r.right < t.left && a.scrollWidth <= a.clientWidth]; })""")
+            self.assertEqual(len({d for d, _ in icones}), self.js("DB.families.length"))
+            self.assertTrue(all(ok for _, ok in icones))
+
     def test_tuiles_de_l_accueil_sur_trois_lignes(self):
         # trois lignes entières visibles avant « Afficher tout » ; pas de bouton quand tout tient ; ordinateur et mobile
         p = self.page

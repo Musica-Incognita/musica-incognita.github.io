@@ -269,6 +269,7 @@ The three scales `--ctl-h-*`, `--icon-*` and `--check-*` feed the xs to xl sizes
 |---|---|---|---|
 | `--ctl-h-xs` … `--ctl-h-xl` | 28 / 32 / 40 / 48 / 56 px | 32 / 36 / 44 / 48 / 56 px | Scale of control heights (buttons, fields, language selector) |
 | `--icon-xs` … `--icon-xl` | 14 / 16 / 20 / 24 / 28 px | same | Icon scale |
+| `--tile-ico` | 36px | same | Family icon in the title of a home page card |
 | `--check-xs` … `--check-xl` | 12 / 14 / 16 / 20 / 24 px | same | Checkbox scale |
 | `--control-h` | 40 px (`--ctl-h-md`) | 44 px | Default height of ordinary buttons and fields |
 | `--control-h-lg` | 48 px (`--ctl-h-lg`) | 48 px | Search field outside the header |

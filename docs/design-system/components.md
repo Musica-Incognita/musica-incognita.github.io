@@ -255,6 +255,7 @@ Variants:
 - Colour given by the `data-fam="<family>"` attribute (generated rules, see [foundations.md](foundations.md#family-colours)).
 - `--r-md` radius, clipped corners; `--f-2` background (two levels above the page).
 - **Title** `h4`: solid `--fs` strip, Archivo 700 `--t-lg` / `--lh-card`, `--on-fs` text; below it, number of subgenres and number of artists separated by a hyphen (Inter 400 `--t-sm`), the same as in the band of the family page.
+- **Icon** to the left of the title: one instrument, object or sign per family (`FAM_ICO` in `src/app.js`), line drawing, `--on-fs` colour, `--tile-ico` wide, centred on the height of the title; decorative (`aria-hidden`). A new family gets its own.
 - **Body**: subgenres as an inline list without pills (`--t-sm`, `--fg`, the family's colour on hover), each followed by
   its number of artists in a `<small>`, from the most to the fewest artists, then in alphabetical order (`bySize()`).
 - Clipped to three lines (`.clip`, `--tile-lines`) with “Show all”; the card grows without changing column.
