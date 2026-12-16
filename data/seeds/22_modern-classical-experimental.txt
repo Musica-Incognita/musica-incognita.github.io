@@ -60,6 +60,7 @@ Max Richter | DE | m | The Blue Notebooks (2004); Sleep (2015); Memoryhouse (200
 Jóhann Jóhannsson | IS | | Orphée (2016); Fordlândia (2008); IBM 1401, a User's Manual (2006)
 Nils Frahm | DE | | Spaces (2013, live); Felt (2011); All Melody (2018)
 Ólafur Arnalds | IS | | ...And They Have Escaped the Weight of Darkness (2010); re:member (2018)
+Lubomyr Melnyk | UA | m | Corollaries (2013)
 Hildur Guðnadóttir | IS | f | Saman (2014); Chernobyl (2019, BO); Joker (2019, BO)
 Ludovico Einaudi | IT | | I Giorni (2001); Divenire (2006); Nightbook (2009)
 Anna Meredith | GB | f | Varmints (2016); Fibs (2019)
@@ -114,7 +115,6 @@ Raison d'être | SE | m | In Sadness, Silence and Solitude (1997)
 Sleep Research Facility | GB | | Nostromo (2001)
 Atrium Carceri | SE | | Cellblock (2003)
 Kammarheit | SE | | The Starwheel (2005)
-Lubomyr Melnyk | UA | m | Corollaries (2013)
 Deathprod | NO | | * solo
 
 ## Field recordings & paysages sonores | field-recordings-soundscapes | 1970-2010 | Le son du monde enregistré et composé : forêts, villes, rivières et vie sous l'eau.
