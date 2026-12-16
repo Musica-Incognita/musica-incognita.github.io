@@ -2,29 +2,6 @@
 
 # FAMILY Moyen-Orient, Maghreb & Asie
 
-## Chaâbi, kabyle & musiques du Maghreb | maghreb-music | 1950-2025 | Le chaâbi d'Alger, la chanson kabyle d'Idir et de Lounès Matoub, le Maroc de Nass El Ghiwane et la nouvelle scène nord-africaine.
-Idir | DZ | m | A Vava Inouva (1976)
-Souad Massi | DZ | f | Raoui (2001); Deb (2003)
-Nass El Ghiwane | MA | m | Nass El Ghiwane (1973)
-Dahmane El Harrachi | DZ | | Ya Rayah (2020, compil)
-Lounès Matoub | DZ | m | Lettre ouverte aux... (1998)
-El Hadj M'Hamed El Anka | DZ | m | Le Grand Maître du chaâbi (1992, compil)
-Acid Arab | FR | m | Musique de France (2016)
-Ahmed Fakroun | LY | | Mots d'Amour (1983)
-Jil Jilala | MA | fx | Jil Jilala (1974)
-Lemchaheb | MA | | Lemchaheb (1976)
-Abdelhadi Belkhayat | MA | m | Al Qamar Al Ahmar (1970, compil)
-Najat Aatabou | MA | f | Nouveau 92 (1992)
-Aisha Kandisha's Jarring Effects | MA | | El Buya (1990)
-Abdou El Omari | MA | m | Nuits d'été (1976)
-Hindi Zahra | MA | f | Handmade (2010)
-Fnaire | MA | m | Yed el Henna (2007)
-Don Bigg | MA | m | Mgharba Tal Mout (2006)
-Lounis Aït Menguellet | DZ | m | Asefru (1989)
-Takfarinas | DZ | m | Yal (1993)
-Hedi Jouini | TN | m | Lamouni elli gharou menni (1960, compil)
-Saliha | TN | f | Saliha (1950, compil)
-
 ## Raï | rai | 1960-2010 | Né à Oran : de Cheikha Rimitti et Bellemou Messaoud aux chebs des années 80-90, jusqu'au raï rock de Rachid Taha.
 Khaled | DZ | | Khaled (1992); Sahra (1996); Kenza (1999)
 Cheikha Rimitti | DZ | f | Sidi Mansour (1994); N'ta Goudami (2005)
@@ -48,6 +25,29 @@ Majid Bekkas | MA | m | African Gnaoua Blues (2002)
 Master Musicians of Jajouka | MA | m | Brian Jones Presents the Pipes of Pan at Joujouka (1971)
 Oum | MA | f | Soul of Morocco (2013); Daba (2019)
 Guedra Guedra | MA | m | Vexillology (2021)
+
+## Ghiwane & musiques marocaines | ghiwane-moroccan-music | 1970-2025 | Les chants collectifs de Nass El Ghiwane et de ses frères d'armes, la chanson marocaine et ses croisements rock, pop et rap.
+Nass El Ghiwane | MA | m | Nass El Ghiwane (1973)
+Jil Jilala | MA | fx | Jil Jilala (1974)
+Lemchaheb | MA | | Lemchaheb (1976)
+Abdelhadi Belkhayat | MA | m | Al Qamar Al Ahmar (1970, compil)
+Najat Aatabou | MA | f | Nouveau 92 (1992)
+Aisha Kandisha's Jarring Effects | MA | | El Buya (1990)
+Abdou El Omari | MA | m | Nuits d'été (1976)
+Hindi Zahra | MA | f | Handmade (2010)
+Fnaire | MA | m | Yed el Henna (2007)
+Don Bigg | MA | m | Mgharba Tal Mout (2006)
+
+## Chaâbi, chanson kabyle & tunisienne | chaabi-kabyle-tunisian-song | 1930-2015 | Le chaâbi de la Casbah d'Alger, les poètes de Kabylie et les grandes voix de Tunis.
+Idir | DZ | m | A Vava Inouva (1976)
+Souad Massi | DZ | f | Raoui (2001); Deb (2003)
+Dahmane El Harrachi | DZ | | Ya Rayah (2020, compil)
+Lounès Matoub | DZ | m | Lettre ouverte aux... (1998)
+El Hadj M'Hamed El Anka | DZ | m | Le Grand Maître du chaâbi (1992, compil)
+Lounis Aït Menguellet | DZ | m | Asefru (1989)
+Takfarinas | DZ | m | Yal (1993)
+Hedi Jouini | TN | m | Lamouni elli gharou menni (1960, compil)
+Saliha | TN | f | Saliha (1950, compil)
 
 ## Tarab & musique arabe classique | tarab-classical-arabic-music | 1930-1980 | Les grandes voix de l'âge d'or égyptien et libanais.
 Oum Kalthoum | EG | f | Enta Omri (1964, live); Al Atlal (1966, live); Alf Leila wa Leila (1969, live)
@@ -93,18 +93,24 @@ George Wassouf | SY | m | Kalam El Nas (1992)
 Ilham al-Madfai | IQ | m | Ilham al-Madfai (1999)
 Saad Lamjarred | MA | m | Lm3allem (2015, compil)
 
-## Scène alternative arabe | arab-alternative-scene | 1975-2025 | Rock, électronique et chanson indépendante du Caire, de Beyrouth et de Tunis, et mahraganat égyptien.
+## Chanson & rock égyptiens | egyptian-song-rock | 1970-2025 | La satire de Sheikh Imam, la pop nubienne de Mohamed Mounir et les groupes portés par la place Tahrir.
 Sheikh Imam | EG | m | Sheikh Imam (1976)
 Mohamed Mounir | EG | m | Shababeek (1981)
-Ahmed Adaweya | EG | m | Al Sah Al Dah Ambo (1974)
 Cairokee | EG | m | Matloob Zaeem (2011)
 Wust El Balad | EG | m | Wust El Balad (2003)
 Massar Egbari | EG | m | Nefsy Ab'a Ma'ak (2012)
+
+## Mahraganat & nouvelle scène du Caire | mahraganat-cairo-scene | 1972-2025 | Du shaabi d'Adaweya au mahraganat des rues et à l'électronique radicale : le son du Caire.
+Ahmed Adaweya | EG | m | Al Sah Al Dah Ambo (1974)
 Islam Chipsy | EG | m | Kahraba (2015)
 Sadat & Alaa 50 | EG | m | The Best of Sadat & Alaa Fifty Cent (2013)
 Maurice Louca | EG | m | Benhayyi al-Baghbaghan (2014); Elephantine (2019)
 Nadah El Shazly | EG | f | Ahwar (2017)
 Zuli | EG | | Terminal (2018)
+
+## Scène alternative du Levant & du Maghreb | levant-maghreb-alternative | 1966-2025 | Indie de Beyrouth, dabke électronique de Syrie, transe et rock de Tunis et Casablanca.
+Acid Arab | FR | m | Musique de France (2016)
+Ahmed Fakroun | LY | | Mots d'Amour (1983)
 Mashrou' Leila | LB | m | Raasuk (2013)
 Soapkills | LB | fx | Bater (2001)
 Yasmine Hamdan | LB | f | Ya Nass (2013)
@@ -134,6 +140,7 @@ Müzeyyen Senar | TR | f | Birlikte elli yıl (2006)
 Münir Nurettin Selçuk | TR | m | İstanbul konseri (2012)
 Shahram Nazeri | IR | m | Gol-e sad barg (1984)
 Kamkars | IR | fx | Nightingale with a Broken Wing (1997)
+Zeki Müren | TR | m | Zirvedeki şarkılar (1989)
 
 ## Pop & psyché anatolienne et iranienne | anatolian-iranian-psych | 1965-1980 | Saz électrique, orgues fuzz et voix légendaires de Turquie et d'Iran pré-révolution.
 Erkin Koray | TR | | Elektronik Türküler (1974); Erkin Koray (1973)
@@ -151,31 +158,36 @@ Sezen Aksu | TR | f | Gülümse (1991); Sen Ağlama (1984)
 @MFÖ
 Tarkan | TR | | Ölürüm Sana (1997); Karma (2001)
 
-## Pop & rock turcs | turkish-pop-rock | 1975-2025 | La pop d'auteur de Sezen Aksu et MFÖ, le rock turc des années 90-2000 et la scène indépendante d'Istanbul.
+## Pop turque | turkish-pop | 1975-2010 | Les grandes voix d'Istanbul, des concours de la chanson des années 70 au boom de la pop des années 90.
 MFÖ | TR | m | Ele güne karşı yapayalnız (1984); Peki peki anladık (1985)
-Bülent Ortaçgil | TR | m | Benimle oynar mısın (1974)
-Fikret Kızılok | TR | m | Zaman zaman (1983); Yana yana (1994)
 Levent Yüksel | TR | m | Med cezir (1993)
-Mor ve Ötesi | TR | m | Dünya yalan söylüyor (2004)
-Şebnem Ferah | TR | f | Kadın (1996)
 Nur Yoldaş | TR | f | Sultan-ı Yegâh (1981)
 Sertab Erener | TR | f | Lâ'l (1994)
 Nükhet Duru | TR | f | Bir nefes gibi (1976)
-Duman | TR | m | Eski köprünün altında (1999); Belki alışman lazım (2002)
-Teoman | TR | m | Teoman (1996)
 Kayahan | TR | m | Benim şarkılarım (1988)
 Nilüfer | TR | f | Geceler (1987)
 Nazan Öncel | TR | f | Göç (1995); Demir leblebi (1999)
 Hande Yener | TR | f | Sen yoluna… ben yoluma… (2002)
-Zeki Müren | TR | m | Zirvedeki şarkılar (1989)
-Ceza | TR | m | Rapstar (2004)
-Yeni Türkü | TR | fx | Vira vira (1990)
+
+## Rock & alternatif turcs | turkish-rock-alternative | 1990-2025 | Le rock d'Istanbul, de Şebnem Ferah et Duman à la darkwave de She Past Away et au psychédélisme de Baba Zula.
+Mor ve Ötesi | TR | m | Dünya yalan söylüyor (2004)
+Şebnem Ferah | TR | f | Kadın (1996)
+Duman | TR | m | Eski köprünün altında (1999); Belki alışman lazım (2002)
+Teoman | TR | m | Teoman (1996)
 maNga | TR | m | maNga (2004)
 Mezarkabul | TR | m | Bir (2002)
+Kâzım Koyuncu | TR | m | Hayde (2004)
 Baba Zula | TR | fx | 34 Oto Sanayi (2014)
 She Past Away | TR | m | Belirdi gece (2012)
 Gaye Su Akyol | TR | f | Hologram İmparatorluğu (2016)
-Kâzım Koyuncu | TR | m | Hayde (2004)
+
+## Chanson d'auteur turque (özgün) | turkish-singer-songwriters-ozgun | 1974-2015 | La chanson engagée et poétique de Turquie : Livaneli, Ahmet Kaya, Bülent Ortaçgil et leurs héritiers.
+Bülent Ortaçgil | TR | m | Benimle oynar mısın (1974)
+Fikret Kızılok | TR | m | Zaman zaman (1983); Yana yana (1994)
+Yeni Türkü | TR | fx | Vira vira (1990)
+@Zülfü Livaneli
+@Ahmet Kaya
+@Grup Yorum
 
 ## Arabesk | arabesk | 1968-2005 | La chanson populaire urbaine turque, entre musique arabe, makam et orchestres à cordes.
 Orhan Gencebay | TR | m | Batsın bu dünya (1975)
@@ -246,36 +258,40 @@ Sundaram Balachander | IN | m | Marvellous Melakarta Melodies Vol. 1 (1970)
 Mehdi Hassan | PK | m | Ghazals (1978, compil)
 Noor Jehan | PK | f | Noor Jehan (1960, compil)
 
-## Musique filmi indienne | indian-filmi-music | 1950-2010 | Les chansons de Bollywood et leurs compositeurs, voix de playback légendaires.
-R.D. Burman | IN | | Sholay (1975, BO); Hare Rama Hare Krishna (1971, BO)
-Asha Bhosle | IN | f | You've Stolen My Heart (2005); Dum Maro Dum (1971, BO)
+## Filmi : l'âge d'or (50s-60s) | golden-age-filmi | 1949-1970 | Les compositeurs et les voix de l'âge d'or de Bombay : Naushad, S. D. Burman, Lata Mangeshkar, Mohammed Rafi.
 Lata Mangeshkar | IN | f | Pakeezah (1972, BO); Mughal-e-Azam (1960, BO)
 Kishore Kumar | IN | | Aradhana (1969, BO)
 Mohammed Rafi | IN | | Pyaasa (1957, BO)
-A. R. Rahman | IN | | Roja (1992, BO); Dil Se.. (1998, BO); Bombay (1995, BO)
 S. D. Burman | IN | | Guide (1965, BO)
 Shankar–Jaikishan | IN | m | Jazz Raga (1968)
-Charanjit Singh | IN | | Synthesizing: Ten Ragas to a Disco Beat (1982)
-Runa Laila | BD | f | Superuna (1982)
 Naushad | IN | m | Mughal-e-Azam (1960); Baiju Bawra (1952)
 Ghulam Mohammed | IN | m | Pakeezah (1972)
 Hemant Kumar | IN | m | Nagin (1954)
 C. Ramchandra | IN | m | Anarkali (1953)
 Roshan | IN | m | Taj Mahal (1963)
 Jaidev | IN | m | Hum Dono (1961)
-Laxmikant–Pyarelal | IN | m | Bobby (1973)
 Salil Chowdhury | IN | m | Madhumati (1958); Anand (1971)
 Khayyam | IN | m | Kabhi Kabhie (1976); Umrao Jaan (1981)
 O. P. Nayyar | IN | m | Aar Paar (1954); Kashmir Ki Kali (1964)
 Madan Mohan | IN | m | Woh Kaun Thi? (1964)
+
+## Filmi 70s-80s & disco de Bollywood | 70s-80s-filmi-bollywood-disco | 1970-1989 | Funk psychédélique de R.D. Burman, disco de Bappi Lahiri et Nazia Hassan, orchestres d'Ilaiyaraaja dans le Sud.
+R.D. Burman | IN | | Sholay (1975, BO); Hare Rama Hare Krishna (1971, BO)
+Asha Bhosle | IN | f | You've Stolen My Heart (2005); Dum Maro Dum (1971, BO)
+Laxmikant–Pyarelal | IN | m | Bobby (1973)
+Charanjit Singh | IN | | Synthesizing: Ten Ragas to a Disco Beat (1982)
+Runa Laila | BD | f | Superuna (1982)
+Bappi Lahiri | IN | m | Disco Dancer (1982)
+Nazia Hassan | PK | f | Disco Deewane (1981)
+Ilaiyaraaja | IN | m | Solla Solla (2011, compil)
+
+## Bollywood depuis 1990 | bollywood-since-1990 | 1990-2025 | A. R. Rahman et les compositeurs qui ont renouvelé la musique des films indiens.
+A. R. Rahman | IN | | Roja (1992, BO); Dil Se.. (1998, BO); Bombay (1995, BO)
 Amit Trivedi | IN | m | Udaan (2010); Bombay Velvet (2015)
 Ram Sampath | IN | m | Delhi Belly (2011)
 Sneha Khanwalkar | IN | f | Gangs of Wasseypur (2012)
 Pritam | IN | m | Barfi! (2012)
 Shankar–Ehsaan–Loy | IN | m | Dil Chahta Hai (2001); Mirzya (2016)
-Bappi Lahiri | IN | m | Disco Dancer (1982)
-Nazia Hassan | PK | f | Disco Deewane (1981)
-Ilaiyaraaja | IN | m | Solla Solla (2011, compil)
 
 ## Rock & indie d'Asie du Sud | south-asian-rock-indie | 1988-2025 | Rock indien et pakistanais, metal du Kerala et scène indépendante des années 2010.
 Indus Creed | IN | m | Rock 'n' Roll Renegade (1988); Indus Creed (1995)

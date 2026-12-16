@@ -61,30 +61,44 @@ David Hallyday | FR | m | Un paradis / Un enfer (1999); J'ai quelque chose à vo
 Desireless | FR | f | François (1989)
 Patricia Kaas | FR | f | Mademoiselle chante... (1988); Je te dis vous (1993)
 
-## Rock français | french-rock | 1977-2010 | Téléphone, Noir Désir, Bashung, Indochine : le rock chanté en français.
+## Rock français | french-rock | 1977-2015 | Le rock chanté en français, de Téléphone et Trust à Noir Désir, Bashung et Louise Attaque.
 Téléphone | FR | fx | Dure limite (1982); Crache ton venin (1979); Un autre monde (1984)
 Noir Désir | FR | m | 666.667 Club (1996); Tostaky (1992); Des visages des figures (2001)
 Alain Bashung | FR | | Fantaisie militaire (1998); Osez Joséphine (1991); Bleu pétrole (2008)
 Indochine | FR | m | 3 (1985); Paradize (2002); Le Péril jaune (1983)
 Trust | FR | m | Répression (1980); Trust (1979)
-Les Thugs | FR | m | As Happy as Possible (1993); Strike (1996)
-Bérurier Noir | FR | | Concerto pour détraqués (1985); Abracadaboum ! (1987)
 Johnny Hallyday | FR | | Sang pour sang (1999); Mon pays c'est l'amour (2018); Salut les copains (1961)
-Jean-Louis Aubert | FR | m | Bleu blanc vert (1989); Idéal standard (2005); Roc éclair (2010)
 -M- (Matthieu Chedid) | FR | m | Je dis aime (1999); Qui de nous deux (2003); Le Baptême (1998)
 Louise Attaque | FR | m | Louise Attaque (1997); Comme on a dit (2000)
+Dionysos | FR | fx | Western sous la neige (2002); La Mécanique du cœur (2007)
+Superbus | FR | fx | Aéromusical (2002); Pop'n'Gum (2004); Wow (2006)
+Elli Medeiros | UY | f | Elli (1987)
+Daniel Darc | FR | | Crèvecœur (2004)
+Jean-Louis Aubert | FR | m | Bleu blanc vert (1989); Idéal standard (2005); Roc éclair (2010)
+
+## Rock alternatif français (80s-90s) | 80s-90s-french-alternative-rock | 1983-1995 | La scène « alterno » et ses labels indépendants : punk, accordéon, rock festif et squats parisiens.
+Bérurier Noir | FR | | Concerto pour détraqués (1985); Abracadaboum ! (1987)
+Les Thugs | FR | m | As Happy as Possible (1993); Strike (1996)
 Mano Negra | FR | m | Puta's Fever (1989); King of Bongo (1991)
 Les Négresses Vertes | FR | fx | Mlah (1988)
-Dionysos | FR | fx | Western sous la neige (2002); La Mécanique du cœur (2007)
-Louis Bertignac | FR | m | Longtemps (2005); Elle et Louis (1993); 96 (1996)
-Elli Medeiros | UY | f | Elli (1987)
 Les Wampas | FR | m | Les Wampas vous aiment (1990)
-Daniel Darc | FR | | Crèvecœur (2004)
-Superbus | FR | fx | Aéromusical (2002); Pop'n'Gum (2004); Wow (2006)
-Corine Marienneau | FR | f | Corine (2002)
 Los Carayos | FR | m | Hot Chicken Wings (1986) [groupe] > Mano Negra, Les Wampas
 
-## Nouvelle chanson & pop francophone 2000-2025 | new-chanson | 2000-2025 | Stromae, Christine and the Queens, Angèle : la pop francophone qui s'exporte.
+## Nouvelle chanson française | new-chanson | 1992-2025 | Les auteurs qui ont renouvelé la chanson, de Dominique A et Camille à Feu! Chatterton et Zaho de Sagazan.
+Camille | FR | f | Le Fil (2005); Music Hole (2008); Ilo Veyou (2011)
+Benjamin Biolay | FR | | La Superbe (2009); Grand Prix (2020)
+Dominique A | FR | | La Fossette (1992); Auguri (2001); La Musique (2009)
+@-M- (Matthieu Chedid) : Qui de nous deux
+Charlotte Gainsbourg | FR | f | 5:55 (2006); IRM (2009); Rest (2017)
+Philippe Katerine | FR | | Robots après tout (2005); Les Créatures (1999)
+Bertrand Belin | FR | | Parcs (2013); Persona (2019)
+Feu! Chatterton | FR | m | Ici le jour (a tout enseveli) (2015); Palais d'argile (2021)
+Pomme | FR | f | Les Failles (2019); Consolation (2022)
+Barbara Pravi | FR | f | On n'enferme pas les oiseaux (2021)
+Zaho de Sagazan | FR | f | La Symphonie des éclairs (2023)
+Gaël Faye | FR | | Pili Pili sur un croissant au beurre (2013)
+
+## Pop francophone depuis 2010 | french-language-pop-since-2010 | 2007-2025 | Synthés, R&B et refrains en français : Stromae, Christine and the Queens, Angèle, Clara Luciani, Aya Nakamura.
 @Melody's Echo Chamber : Bon voyage
 @L'Impératrice
 @Aya Nakamura
@@ -93,26 +107,14 @@ Christine and the Queens | FR | | Chaleur humaine (2014); Chris (2018); Paranoï
 Angèle | BE | f | Brol (2018); Nonante-Cinq (2021)
 Clara Luciani | FR | f | Sainte-Victoire (2018); Cœur (2021)
 Juliette Armanet | FR | f | Petite amie (2017); Brûler le feu (2021)
-Camille | FR | f | Le Fil (2005); Music Hole (2008); Ilo Veyou (2011)
-Pomme | FR | f | Les Failles (2019); Consolation (2022)
-Zaho de Sagazan | FR | f | La Symphonie des éclairs (2023)
 Jeanne Added | FR | f | Be Sensational (2015); Radiate (2018)
-Feu! Chatterton | FR | m | Ici le jour (a tout enseveli) (2015); Palais d'argile (2021)
 Eddy de Pretto | FR | | Cure (2018)
-Benjamin Biolay | FR | | La Superbe (2009); Grand Prix (2020)
-Dominique A | FR | | La Fossette (1992); Auguri (2001); La Musique (2009)
-@-M- (Matthieu Chedid) : Qui de nous deux
 Vianney | FR | | Idées blanches (2014)
 Yelle | FR | fx | Pop Up (2007); Safari Disco Club (2011)
-Charlotte Gainsbourg | FR | f | 5:55 (2006); IRM (2009); Rest (2017)
 Fishbach | FR | f | À ta merci (2017)
-Gaël Faye | FR | | Pili Pili sur un croissant au beurre (2013)
-Bertrand Belin | FR | | Parcs (2013); Persona (2019)
 Lomepal | FR | | Jeannine (2018); Flip (2017)
 Aloïse Sauvage | FR | f | Dévorantes (2020)
 Hoshi | FR | f | Il suffit d'y croire (2018)
-Barbara Pravi | FR | f | On n'enferme pas les oiseaux (2021)
-Philippe Katerine | FR | | Robots après tout (2005); Les Créatures (1999)
 
 ## Chanson québécoise | quebec-chanson | 1960-2025 | Félix Leclerc, Charlebois, Beau Dommage… et la pop québécoise actuelle.
 Félix Leclerc | CA | | L'Alouette en colère (1972)

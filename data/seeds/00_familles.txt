@@ -16,11 +16,13 @@
 # FAMILY Blues | blues
 # FAMILY Country & Folk | country-folk
 # FAMILY Pop | pop
+# FAMILY Pop asiatique | asian-pop
 # FAMILY Chanson & Pop francophone | french-chanson-pop
 # FAMILY Reggae & Caraïbes | reggae-caribbean
 # FAMILY Amérique latine | latin-america
 # FAMILY Afrique | africa
 # FAMILY Moyen-Orient, Maghreb & Asie | middle-east-maghreb-asia
+# FAMILY Europe de l'Ouest & du Nord | western-northern-europe
+# FAMILY Europe de l'Est & Balkans | eastern-europe-balkans
 # FAMILY Classique moderne, Expérimental & BO | modern-classical-experimental
-# FAMILY Musiques d'Europe | european-music
 # FAMILY Musique classique | classical-music

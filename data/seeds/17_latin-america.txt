@@ -308,7 +308,7 @@ Molotov | MX | m | ¿Dónde jugarán las niñas? (1997)
 The Warning | MX | f | Queen of the Murder Scene (2018)
 Los Amigos Invisibles | VE | | * groupe
 
-## Rock argentin (rock nacional) | argentine-rock-rock-nacional | 1966-2010 | Le rock chanté en espagnol né à Buenos Aires : psychédélisme, blues, progressif, new wave et punk, puis rock alternatif.
+## Rock argentin 60s-70s | 60s-70s-argentine-rock | 1967-1982 | La naissance du rock nacional : le beat de Los Gatos, le blues de Manal, les groupes de Spinetta et de Charly García.
 Los Gatos | AR | m | Los Gatos (1967); Rock de la mujer perdida (1970)
 Almendra | AR | m | Almendra (1969); Almendra II (1970)
 Manal | AR | m | Manal (1970)
@@ -319,6 +319,8 @@ Pescado Rabioso | AR | m | Pescado 2 (1973)
 Litto Nebbia | AR | m | Muerte en la catedral (1973); Melopea (1974)
 Invisible | AR | m | Invisible (1974); El jardín de los presentes (1976)
 Serú Girán | AR | m | La grasa de las capitales (1979); Bicicleta (1980)
+
+## Rock argentin depuis 1980 | argentine-rock-since-1980 | 1981-2025 | De la new wave de Virus et Sumo aux foules des Redondos, jusqu'à l'indie d'El Mató a un Policía Motorizado.
 Virus | AR | m | Wadu-Wadu (1981); Superficies de placer (1987)
 Los Abuelos de la Nada | AR | m | Los Abuelos de la Nada (1982); Vasos y besos (1983)
 Los Twist | AR | fx | La dicha en movimiento (1983)
@@ -331,18 +333,19 @@ Andrés Calamaro | AR | m | Alta suciedad (1997); Honestidad brutal (1999)
 Babasónicos | AR | m | Jessico (2001); Infame (2003)
 El Mató a un Policía Motorizado | AR | m | Un millón de euros (2006)
 
-## Rock chilien | chilean-rock | 1964-2025 | De la nueva ola et du psychédélisme de Los Jaivas et Aguaturbia au rock des années 80-90 et à la scène indépendante de Santiago.
-@Los Prisioneros
-Los Tres | CL | m | Los Tres (1991); La espada & la pared (1995); Fome (1997)
-La Ley | CL | m | Doble opuesto (1991); Invisible (1995)
-Lucybell | CL | m | Peces (1995); Viajar (1996)
-Los Bunkers | CL | m | La culpa (2003); Vida de perros (2005)
+## Rock chilien 60s-70s | 60s-70s-chilean-rock | 1966-1975 | Beat, psychédélisme et fusion avec le folklore, avant et juste après le coup d'État de 1973.
 Aguaturbia | CL | fx | Aguaturbia (1969)
 Congreso | CL | m | Terra incógnita (1975); Para los arqueólogos del futuro (1989)
 Los Vidrios Quebrados | CL | m | Fictions (1967)
 Los Mac's | CL | m | Kaleidoscope Men (1967)
 Blops | CL | m | Blops (1970)
 Congregación | CL | m | Viene... (1972)
+
+## Rock chilien 80s-90s | 80s-90s-chilean-rock | 1984-2000 | Los Prisioneros contre la dictature, puis l'explosion du rock et du funk du retour à la démocratie.
+@Los Prisioneros
+Los Tres | CL | m | Los Tres (1991); La espada & la pared (1995); Fome (1997)
+La Ley | CL | m | Doble opuesto (1991); Invisible (1995)
+Lucybell | CL | m | Peces (1995); Viajar (1996)
 Supersordo | CL | m | Supersórdido (1992)
 Electrodomésticos | CL | fx | ¡Viva Chile! (1986); Carrera de éxitos (1987)
 Emociones Clandestinas | CL | m | Abajo en la costanera (1987)
@@ -351,6 +354,9 @@ Fiskales Ad-Hok | CL | m | Traga (1995); Fiesta (1998)
 Chancho en Piedra | CL | m | Peor es mascar lauchas (1995); Ríndanse terrícolas (1998)
 Pánico (CL) | CL | fx | Pornostar (1995)
 Joe Vasconcellos | CL | m | Toque (1995); Vivo (1999)
+
+## Indie pop chilien | chilean-indie-pop | 2001-2025 | Synthés, guitares et chansons : la pop indépendante de Santiago, de Javiera Mena à Gepe et Alex Anwandter.
+Los Bunkers | CL | m | La culpa (2003); Vida de perros (2005)
 Gepe | CL | m | Gepinto (2005)
 Javiera Mena | CL | f | Esquemas juveniles (2006)
 Camila Moreno | CL | f | Panal (2012)

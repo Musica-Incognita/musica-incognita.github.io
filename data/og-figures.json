@@ -1,8 +1,8 @@
 {
 "site": {
-"subgenres": 512,
-"artists": 5922,
-"albums": 9197,
+"subgenres": 572,
+"artists": 5910,
+"albums": 9178,
 "countries": 184
 },
 "families": {
@@ -153,7 +153,7 @@
 "midwest-emo",
 "screamo-skramz"
 ],
-"artists": 324
+"artists": 325
 },
 "electronic": {
 "subs": [
@@ -204,7 +204,7 @@
 "deconstructed-club",
 "balkan-electronic-balkancore"
 ],
-"artists": 432
+"artists": 433
 },
 "drum-bass": {
 "subs": [
@@ -273,16 +273,19 @@
 "french-speaking-african-rap",
 "uk-hip-hop-road-rap",
 "german-rap",
+"dutch-scandinavian-rap",
+"eastern-european-balkan-rap",
 "italian-rap",
 "russian-language-rap",
 "spanish-latin-rap",
 "japanese-korean-rap",
+"vietnamese-rap",
 "new-jack-swing",
 "90s-rnb",
 "2000s-rnb",
 "alternative-rnb"
 ],
-"artists": 562
+"artists": 577
 },
 "soul-funk": {
 "subs": [
@@ -342,7 +345,7 @@
 "contemporary-american-jazz",
 "new-uk-jazz-scene"
 ],
-"artists": 298
+"artists": 300
 },
 "blues": {
 "subs": [
@@ -424,28 +427,44 @@
 "2010s-pop",
 "2020s-pop",
 "hyperpop-pc-music",
-"latin-pop",
+"latin-pop"
+],
+"artists": 418
+},
+"asian-pop": {
+"subs": [
 "kayokyoku",
-"japanese-rock-60s-80s",
+"japanese-folk",
+"60s-70s-japanese-new-rock",
+"1975-1988-japanese-rock",
 "city-pop",
 "japanese-techno-pop",
-"shibuya-kei",
 "j-pop-idols",
-"j-rock-japanese-indie",
+"shibuya-kei",
+"90s-2000s-j-rock",
+"japanese-indie",
+"japanese-noise-underground",
 "korean-folk",
 "korean-rock",
 "korean-pop-ballads",
 "korean-indie-rock",
 "k-pop",
-"mandopop",
-"cantopop",
 "taiwanese-campus-folk",
+"80s-taiwanese-rock-pop",
+"80s-90s-mandopop",
+"new-taiwanese-song",
+"mandopop-since-1994",
+"cantopop",
 "chinese-rock",
-"indonesian-pop-rock",
-"thai-pop-rock",
-"v-pop-vietnamese-indie"
+"60s-80s-indonesian-pop-rock",
+"indonesian-rock-indie-since-1980",
+"thai-song-songs-for-life",
+"80s-2000s-thai-pop-rock",
+"thai-indie",
+"v-pop",
+"vietnamese-rock-indie"
 ],
-"artists": 743
+"artists": 323
 },
 "french-chanson-pop": {
 "subs": [
@@ -454,10 +473,12 @@
 "ye-ye",
 "french-variete",
 "french-rock",
+"80s-90s-french-alternative-rock",
 "new-chanson",
+"french-language-pop-since-2010",
 "quebec-chanson"
 ],
-"artists": 113
+"artists": 111
 },
 "reggae-caribbean": {
 "subs": [
@@ -501,8 +522,11 @@
 "sertanejo",
 "funk-carioca",
 "latin-rock-rock-en-espanol",
-"argentine-rock-rock-nacional",
-"chilean-rock",
+"60s-70s-argentine-rock",
+"argentine-rock-since-1980",
+"60s-70s-chilean-rock",
+"80s-90s-chilean-rock",
+"chilean-indie-pop",
 "latin-chicano-rock",
 "flamenco-nuevo-flamenco",
 "reggaeton-urbano-latino"
@@ -532,22 +556,29 @@
 },
 "middle-east-maghreb-asia": {
 "subs": [
-"maghreb-music",
 "rai",
 "gnawa",
+"ghiwane-moroccan-music",
+"chaabi-kabyle-tunisian-song",
 "tarab-classical-arabic-music",
 "khaleeji-arabic-pop",
-"arab-alternative-scene",
+"egyptian-song-rock",
+"mahraganat-cairo-scene",
+"levant-maghreb-alternative",
 "israeli-music",
 "persian-ottoman-art-music",
 "anatolian-iranian-psych",
-"turkish-pop-rock",
+"turkish-pop",
+"turkish-rock-alternative",
+"turkish-singer-songwriters-ozgun",
 "arabesk",
 "anatolian-folk-turku",
 "persian-pop",
 "central-asia-caucasus-himalaya",
 "indian-classical-qawwali",
-"indian-filmi-music",
+"golden-age-filmi",
+"70s-80s-filmi-bollywood-disco",
+"bollywood-since-1990",
 "south-asian-rock-indie",
 "bhangra-asian-underground",
 "music-of-china-korea",
@@ -558,7 +589,78 @@
 "vietnamese-song-tan-nhac",
 "hawaii-indigenous-oceania"
 ],
-"artists": 325
+"artists": 324
+},
+"western-northern-europe": {
+"subs": [
+"french-regional-music",
+"fado",
+"movida-spanish-song",
+"60s-90s-spanish-rock",
+"spanish-indie",
+"60s-cantautori-genoa-milan",
+"70s-80s-cantautori",
+"neapolitan-scene",
+"60s-80s-italian-pop",
+"italian-pop-since-1989",
+"italian-mainstream-rock",
+"italian-new-wave-punk",
+"italian-alternative-indie",
+"schlager",
+"liedermacher",
+"deutschrock",
+"neue-deutsche-welle",
+"hamburger-schule-german-indie",
+"nederbeat",
+"kleinkunst",
+"nederpop-dutch-rock",
+"80s-90s-belgian-rock-pop",
+"belgian-indie-rock",
+"contemporary-belgian-pop",
+"nordic-folk-joik",
+"scandinavian-visa",
+"swedish-progg",
+"swedish-language-rock",
+"swedish-indie-alternative",
+"norwegian-language-rock",
+"norwegian-indie-alternative",
+"70s-80s-danish-rock",
+"danish-indie-pop"
+],
+"artists": 271
+},
+"eastern-europe-balkans": {
+"subs": [
+"klezmer",
+"balkan-brass-romani-music",
+"eastern-european-traditions",
+"ex-yugoslav-rock-pop",
+"rebetiko-laiko",
+"entekhno",
+"greek-rock",
+"greek-pop-indie",
+"70s-80s-romanian-rock",
+"romanian-folk",
+"romanian-moldovan-alternative",
+"60s-80s-hungarian-beat-rock",
+"hungarian-underground-alternative",
+"czech-song-folk",
+"czechoslovak-big-beat-prog",
+"czech-underground-alternative",
+"czech-rock-pop-since-1990",
+"polish-big-beat-prog",
+"80s-polish-rock",
+"polish-rock-pop-since-1990",
+"ukrainian-folk-neofolk",
+"ukrainian-rock",
+"ukrainian-pop",
+"russian-bards-chanson",
+"80s-soviet-rock",
+"russian-rock-since-1990",
+"90s-2000s-russian-pop",
+"russian-indie-electronic"
+],
+"artists": 210
 },
 "modern-classical-experimental": {
 "subs": [
@@ -577,38 +679,6 @@
 "video-game-music"
 ],
 "artists": 168
-},
-"european-music": {
-"subs": [
-"fado",
-"movida-spanish-song",
-"spanish-rock-indie",
-"french-regional-music",
-"cantautori-canzone",
-"italian-pop-musica-leggera",
-"italian-rock",
-"greek-music",
-"greek-rock-pop",
-"balkans-eastern-europe",
-"hungarian-rock-pop",
-"czech-rock-song",
-"polish-rock-pop",
-"romanian-rock-pop",
-"ukrainian-rock-pop",
-"klezmer",
-"russian-soviet-rock",
-"russian-post-soviet-pop",
-"schlager",
-"german-rock-song",
-"dutch-pop-rock-nederpop",
-"belgian-pop-rock",
-"neue-deutsche-welle",
-"nordic-folk-joik",
-"swedish-pop-rock",
-"norwegian-pop-rock",
-"danish-pop-rock"
-],
-"artists": 503
 },
 "classical-music": {
 "subs": [

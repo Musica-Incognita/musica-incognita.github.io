@@ -10,6 +10,9 @@ chiffre compte les commits publiés depuis ce tag (voir les paramètres du site)
 Plus de sous-genres, plus petits : large plutôt que profond.
 
 - Documentation : l'objectif est de 10 à 15 artistes par sous-genre ; 29 est un plafond, pas une cible.
+- 35 sous-genres fourre-tout, souvent « pop & rock de <pays> », deviennent 95 scènes : Belgique, Pays-Bas, Norvège, Suède, Danemark, Allemagne, Espagne, Italie, Grèce, République tchèque, Pologne, Hongrie, Roumanie, Ukraine, Russie, Balkans, Turquie, monde arabe, Inde, Japon, Taïwan, Indonésie, Thaïlande, Vietnam, Chili, Argentine et France.
+- Les adresses des 35 sous-genres découpés mènent à la page 404, sauf « Campus folk taïwanais », « Rock français » et « Nouvelle chanson française », qui gardent la leur. 12 artistes retirés.
+- Les musiques d'Europe forment deux familles : « Europe de l'Ouest & du Nord » et « Europe de l'Est & Balkans ». Nouvelle famille « Pop asiatique », sortie de Pop : K-pop, J-pop, mandopop, V-pop… 23 familles en tout.
 
 ## 3.4.0 (2026-12-15)
 

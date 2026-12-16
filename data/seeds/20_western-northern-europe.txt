@@ -1,0 +1,340 @@
+# Europe de l'Ouest & du Nord : sous-genres et artistes (format : docs/data.fr.md, « Format des seeds »).
+
+# FAMILY Europe de l'Ouest & du Nord
+
+## Musiques bretonnes & régionales de France | french-regional-music | 1971-2025 | Harpe celtique, fest-noz, gwerz et chant occitan : les langues et musiques des régions.
+@Alan Stivell
+Tri Yann | FR | m | Tri Yann an Naoned (1972)
+Malicorne | FR | fx | Almanach (1976)
+Massilia Sound System | FR | m | Parla Patois (1992)
+Dan Ar Braz | FR | | Héritage des Celtes (1994)
+Denez Prigent | FR | | Irvi (2000)
+Nolwenn Leroy | FR | f | Bretonne (2010)
+
+## Fado | fado | 1930-2025 | Le chant de Lisbonne et de Coimbra : guitare portugaise, voix nue et saudade.
+Amália Rodrigues | PT | f | Busto (1962); Com Que Voz (1970)
+Carlos Paredes | PT | | Guitarra Portuguesa (1967)
+Carlos do Carmo | PT | | Um Homem na Cidade (1977)
+Madredeus | PT | fx | Os Dias da MadreDeus (1987); O Espírito da Paz (1994)
+Dulce Pontes | PT | f | Lágrimas (1993)
+Mísia | PT | f | Garras dos Sentidos (1998)
+Mariza | PT | f | Fado em Mim (2001); Transparente (2005)
+Cristina Branco | PT | f | Ulisses (2005)
+Ana Moura | PT | f | Para Além da Saudade (2007)
+Camané | PT | | Do Amor e dos Dias (2010)
+
+## Movida & chanson espagnole | movida-spanish-song | 1971-2025 | Cantautores de la transition, explosion pop de la Movida madrilène et indie espagnol.
+Joan Manuel Serrat | ES | | Mediterráneo (1971)
+Alaska y Dinarama | ES | fx | Deseo carnal (1984)
+Mecano | ES | fx | Entre el cielo y el suelo (1986); Descanso dominical (1988)
+Radio Futura | ES | m | La canción de Juan Perro (1987)
+Los Planetas | ES | fx | Una semana en el motor de un autobús (1998)
+Joaquín Sabina | ES | | 19 días y 500 noches (1999)
+Christina Rosenvinge | ES | f | Tu labio superior (2008)
+Sisa | ES | | Qualsevol nit pot sortir el sol (1975)
+Manel | ES | m | 10 milles per veure una bona armadura (2011)
+Nacha Pop | ES | m | Buena disposición (1980)
+Golpes Bajos | ES | m | A santa compaña (1984)
+Parálisis Permanente | ES | fx | El acto (1982)
+Los Secretos | ES | m | Algo prestado (2015)
+Lluís Llach | ES | m | Viatge a Itaca (1975)
+Maria Arnal & Marcel Bagés | ES | fx | 45 cerebros y 1 corazón (2017); Clamor (2021)
+
+## Rock espagnol 60s-90s | 60s-90s-spanish-rock | 1964-2002 | Pop des années 60, rock andalou, rock urbain de Madrid et de Barcelone, punk basque et galicien.
+Los Brincos | ES | m | Los Brincos (1964)
+Los Bravos | ES | m | Black Is Black (1966)
+Triana | ES | m | El patio (1975)
+Medina Azahara | ES | m | Medina Azahara (1979)
+Burning | ES | m | Bebiendo gasolina (1978)
+Loquillo | ES | m | La mafia del baile (1985)
+Siniestro Total | ES | m | ¿Cuándo se come aquí? (1982)
+Kortatu | ES | m | Kortatu (1985)
+El Último de la Fila | ES | m | Enemigos de lo ajeno (1986)
+Enrique Bunbury | ES | m | Pequeño (1999); Hellville de Luxe (2008)
+Amaral | ES | fx | Estrella de mar (2002); Hacia lo salvaje (2011)
+
+## Indie espagnol | spanish-indie | 1993-2025 | L'indépendance à l'espagnole, de la pop fragile de Family à Vetusta Morla, Hinds et Carolina Durante.
+Family (ES) | ES | m | Un soplo en el corazón (1993)
+Dover (ES) | ES | fx | Devil Came to Me (1997)
+Nacho Vegas | ES | m | Desaparezca aquí (2005)
+Vetusta Morla | ES | m | Un día en el mundo (2008)
+Love of Lesbian | ES | m | 1999 (2009)
+La Casa Azul | ES | m | La polinesia meridional (2011)
+La Bien Querida | ES | f | Brujería (2019)
+Los Punsetes | ES | fx | Viva (2017)
+Supersubmarina | ES | m | Electroviral (2010)
+Hinds | ES | f | I Don't Run (2018)
+Carolina Durante | ES | m | Carolina Durante (2019)
+Toundra | ES | m | Vortex (2018)
+
+## Cantautori des années 60 (Gênes & Milan) | 60s-cantautori-genoa-milan | 1960-1990 | La première génération des auteurs-compositeurs italiens : l'école de Gênes, le cabaret de Milan et leurs proches, de Tenco à Paolo Conte.
+Luigi Tenco | IT | | Luigi Tenco (1962)
+Fabrizio De André | IT | | La buona novella (1970); Non al denaro non all'amore né al cielo (1971); Crêuza de mä (1984)
+Gino Paoli | IT | m | Gino Paoli allo Studio A (1965) > Luigi Tenco
+Piero Ciampi | IT | m | Io e te abbiamo perso la bussola (1973)
+Giorgio Gaber | IT | m | Far finta di essere sani (1973)
+Enzo Jannacci | IT | m | Quelli che... (1975)
+Ivano Fossati | IT | m | Panama e dintorni (1981)
+Paolo Conte | IT | | Paris milonga (1981)
+
+## Cantautori 70s-80s | 70s-80s-cantautori | 1972-2006 | L'âge d'or de la chanson d'auteur italienne, de Bologne à Rome : engagement, poésie et audaces d'arrangement.
+Francesco Guccini | IT | | Radici (1972)
+Lucio Battisti | IT | | Il mio canto libero (1972); Anima latina (1974)
+Lucio Dalla | IT | | Lucio Dalla (1979)
+Franco Battiato | IT | | Fetus (1972); La voce del padrone (1981)
+Rino Gaetano | IT | m | Mio fratello è figlio unico (1976)
+Francesco De Gregori | IT | m | Rimmel (1975) > Fabrizio De André
+Eugenio Finardi | IT | m | Sugo (1976)
+Antonello Venditti | IT | m | Sotto il segno dei pesci (1978)
+Vinicio Capossela | IT | m | Ovunque proteggi (2006)
+Sergio Caputo | IT | m | Un sabato italiano (1983)
+
+## Scène napolitaine | neapolitan-scene | 1955-2025 | Naples et sa langue : canzone classique, swing de Carosone, jazz-funk de Napoli Centrale et blues de Pino Daniele.
+Pino Daniele | IT | | Nero a metà (1980)
+Edoardo Bennato | IT | m | I buoni e i cattivi (1974)
+Nuova Compagnia di Canto Popolare | IT | fx | La gatta Cenerentola (1976)
+@Almamegretta
+
+## Variété italienne 60s-80s | 60s-80s-italian-pop | 1960-1986 | Les grandes voix de la musica leggera, de Mina et Celentano à Matia Bazar.
+Mina | IT | f | Studio Uno 66 (1966)
+Mia Martini | IT | f | Il giorno dopo (1973)
+Adriano Celentano | IT | m | Adriano Celentano con Giulio Libano e la sua orchestra (1960)
+Gianni Morandi | IT | m | Gianni Morandi (1963)
+Patty Pravo | IT | f | Patty Pravo (1968)
+Ornella Vanoni | IT | f | La voglia la pazzia l'incoscienza l'allegria (1976)
+Pooh | IT | m | Parsifal (1973)
+Renato Zero | IT | m | Zerofobia (1977)
+Squallor | IT | m | Pompa (1977)
+Umberto Tozzi | IT | m | Gloria (1979)
+Loredana Bertè | IT | f | Traslocando (1982)
+Matia Bazar | IT | fx | Tango (1983)
+
+## Pop italienne depuis 1989 | italian-pop-since-1989 | 1989-2025 | La pop italienne qui remplit les stades et traverse les frontières : Zucchero, Laura Pausini, Jovanotti, Tiziano Ferro.
+Zucchero | IT | m | Oro incenso & birra (1989)
+883 | IT | m | Hanno ucciso l'Uomo Ragno (1992)
+Jovanotti | IT | m | Lorenzo 1994 (1994)
+Elisa | IT | f | Pipes & Flowers (1997)
+Negramaro | IT | m | Mentre tutto scorre (2005)
+Cesare Cremonini | IT | m | Maggese (2005)
+Tiziano Ferro | IT | m | Nessuno è solo (2006)
+Laura Pausini | IT | f | Laura Pausini (1993); La mia risposta (1998)
+
+## Rock italien grand public | italian-mainstream-rock | 1972-2005 | Le rock des stades et des grands refrains, de Vasco Rossi à Gianna Nannini, et l'humour virtuose d'Elio e le Storie Tese.
+Vasco Rossi | IT | m | Bollicine (1983)
+Ligabue | IT | m | Buon compleanno Elvis (1995) > Vasco Rossi
+Gianna Nannini | IT | f | Latin Lover (1982)
+Carmen Consoli | IT | f | Confusa e felice (1997)
+Elio e le Storie Tese | IT | m | Elio Samaga Hukapan Kariyana Turu (1989)
+
+## New wave & punk italiens | italian-new-wave-punk | 1977-1997 | Bologne, Florence et l'Émilie : rock demenziale, new wave sombre et punk « filosoviétique ».
+Litfiba | IT | m | 17 re (1986)
+CCCP Fedeli alla linea | IT | fx | 1964-1985 Affinità-divergenze fra il compagno Togliatti e noi del conseguimento della maggiore età (1986) > CSI
+CSI | IT | fx | Linea gotica (1996) > CCCP Fedeli alla linea
+Diaframma | IT | m | Siberia (1984) > Litfiba
+Gaznevada | IT | m | Sick Soundtrack (1979)
+Skiantos | IT | m | Kinotto (1979)
+Krisma | IT | fx | Chinese Restaurant (1977)
+Faust'o | IT | m | Suicidio (1978)
+
+## Rock alternatif & indie italiens | italian-alternative-indie | 1990-2015 | Le rock indépendant chanté en italien, d'Afterhours et Marlene Kuntz à Verdena et Baustelle.
+Afterhours | IT | m | Non è per sempre (1999)
+Marlene Kuntz | IT | m | Il vile (1996) > Afterhours
+Verdena | IT | fx | Wow (2011)
+Massimo Volume | IT | fx | Stanze (1993)
+Il Teatro degli Orrori | IT | m | A sangue freddo (2009)
+Subsonica | IT | m | Microchip emozionale (1999)
+Linea 77 | IT | m | Horror vacui (2008)
+Baustelle | IT | fx | La malavita (2005)
+Offlaga Disco Pax | IT | m | Socialismo tascabile (2005)
+Le Luci della Centrale Elettrica | IT | m | Canzoni da spiaggia deturpata (2008)
+Tre Allegri Ragazzi Morti | IT | m | La testa indipendente (2001)
+Casino Royale | IT | | Sempre più vicini (1995)
+
+## Schlager | schlager | 1956-1982 | La chanson populaire allemande : mélodies sentimentales, refrains de fête et rêves d'ailleurs.
+Helene Fischer | DE | f | Farbenspiel (2013)
+Freddy Quinn | AT | m | Freddy (1958)
+Udo Jürgens | AT | | Portrait in Musik (1966, compil)
+Dschinghis Khan | DE | fx | Dschinghis Khan (1979)
+Nicole | DE | f | Ein bißchen Frieden (1982)
+Will Tura | BE | m | Hoop doet leven (1993)
+
+## Liedermacher | liedermacher | 1965-2010 | Les auteurs-compositeurs de langue allemande : satire, politique et poésie à la guitare, des deux côtés du Mur.
+Wolf Biermann | DE | | Chausseestraße 131 (1969)
+Reinhard Mey | DE | | Mein achtel Lorbeerblatt (1972)
+Franz Josef Degenhardt | DE | m | Spiel nicht mit den Schmuddelkindern (1965)
+Gisbert zu Knyphausen | DE | m | Gisbert zu Knyphausen (2008)
+
+## Deutschrock | deutschrock | 1971-2010 | Le rock chanté en allemand, des brûlots de Ton Steine Scherben au stade avec Grönemeyer, Die Toten Hosen et Die Ärzte.
+Ton Steine Scherben | DE | fx | Keine Macht für Niemand (1972)
+Rio Reiser | DE | m | Rio I. (1986)
+Udo Lindenberg | DE | | Andrea Doria (1973)
+Herbert Grönemeyer | DE | | 4630 Bochum (1984)
+Heinz Rudolf Kunze | DE | m | Reine Nervensache (1981)
+Die Toten Hosen | DE | m | Ein kleines bisschen Horrorschau (1988)
+Die Ärzte | DE | m | Die Bestie in Menschengestalt (1993)
+Peter Fox | DE | | Stadtaffe (2008)
+Beatsteaks | DE | m | Smack Smash (2004) > Die Ärzte
+
+## Neue Deutsche Welle | neue-deutsche-welle | 1979-1985 | La new wave allemande : punk, synthés et chansons en allemand, de l'underground de Düsseldorf aux hit-parades.
+Der Plan | DE | m | Geri Reig (1980)
+Fehlfarben | DE | m | Monarchie und Alltag (1980)
+Ideal | DE | fx | Ideal (1980)
+Nina Hagen | DE | f | NunSexMonkRock (1982); Angstlos (1983); In Ekstase (1985)
+Trio | DE | m | Trio (1981)
+Nena | DE | fx | Nena (1983)
+Falco | AT | | Falco 3 (1985)
+Spliff | DE | m | 85555 (1982) > Nina Hagen Band
+Abwärts | DE | | Amok Koma (1980) > Fehlfarben
+
+## Hamburger Schule & indie allemand | hamburger-schule-german-indie | 1991-2010 | L'indie rock intellectuel de Hambourg, de Blumfeld à Tocotronic, et ses héritiers dans toute l'Allemagne.
+Tocotronic | DE | m | Digital ist besser (1995)
+Blumfeld | DE | m | L'Etat et moi (1994); Old Nobody (1999); Ich-Maschine (1992) > Tocotronic
+Element of Crime | DE | m | Damals hinterm Mond (1991)
+Flowerpornoes | DE | | ...red' nicht von Straßen, nicht von Zügen (1994) > Blumfeld
+Wir sind Helden | DE | fx | Die Reklamation (2003)
+
+## Nederbeat | nederbeat | 1964-1971 | Le beat néerlandais des années 60, de La Haye à Amsterdam : garage, rhythm and blues et premiers tubes mondiaux.
+Golden Earring | NL | m | Moontan (1973); Eight Miles High (1969)
+Shocking Blue | NL | fx | At Home (1969)
+The Outsiders | NL | m | CQ (1968)
+Q65 | NL | m | Revolution (1966)
+Cuby + Blizzards | NL | m | Groeten uit Grollo (1967); Desolation (1966)
+
+## Kleinkunst (chanson néerlandaise & flamande) | kleinkunst | 1960-2005 | La chanson à texte des cabarets d'Amsterdam et des folksingers flamands : humour, poésie et mélancolie en néerlandais.
+Boudewijn de Groot | NL | m | Voor de overlevenden (1966); Hoe sterk is de eenzame fietser (1973)
+Ramses Shaffy | NL | m | Sammy (1968)
+Liesbeth List | NL | f | Liesbeth List (1967)
+Herman van Veen | NL | m | Ich hab' ein zärtliches Gefühl (1973)
+Spinvis | NL | m | Spinvis (2002); Dagen van gras, dagen van stro (2005)
+Wannes Van de Velde | BE | m | Ik heb ne wagen nodig (1972)
+
+## Nederpop & rock néerlandais | nederpop-dutch-rock | 1978-2025 | La pop en néerlandais de Doe Maar et De Dijk, l'art pop des Nits, puis le rock alternatif des Pays-Bas.
+Herman Brood & His Wild Romance | NL | fx | Shpritsz (1978)
+Doe Maar | NL | m | 4us (1983)
+De Dijk | NL | m | Niemand in de stad (1988)
+The Nits | NL | fx | Omsk (1983); In the Dutch Mountains (1987)
+Urban Dance Squad | NL | m | Mental Floss for the Globe (1989)
+Anouk | NL | f | Together Alone (1997)
+Johan (NL) | NL | m | Pergola (2001)
+De Staat | NL | m | Wait for Evolution (2009)
+Eefje de Visser | NL | f | Bitterzoet (2020)
+
+## Rock & pop belges 80s-90s | 80s-90s-belgian-rock-pop | 1977-1995 | La new wave anversoise de TC Matic et d'Arno, le rock en néerlandais de Raymond van het Groenewoud et De Kreuners, la pop de Vaya Con Dios.
+TC Matic | BE | m | TC Matic (1981)
+Arno | BE | m | Arno (1986); Ratata (1990)
+The Scabs | BE | m | Royalty in Exile (1987)
+De Kreuners | BE | m | Er staat een paard in de gang (1981)
+Gorky | BE | m | Gorky (1992)
+Clouseau | BE | m | Hoezo? (1989)
+Raymond van het Groenewoud | BE | m | Nooit meer drinken (1977)
+Vaya Con Dios | BE | fx | Night Owls (1990)
+
+## Indie rock belge | belgian-indie-rock | 1992-2025 | La scène née autour de dEUS à Anvers : guitares tordues, collages et groove, d'Evil Superstars à Balthazar.
+dEUS | BE | m | Worst Case Scenario (1994); In a Bar, Under the Sea (1996); The Ideal Crash (1999)
+Soulwax | BE | fx | Much Against Everyone's Advice (1998); Nite Versions (2005)
+Evil Superstars | BE | m | Boogie-Children-R-Us (1998)
+Dead Man Ray | BE | m | Berchem (1998)
+Millionaire | BE | m | Outside the Simian Flock (2001)
+K's Choice | BE | fx | Cocoon Crash (1998)
+Triggerfinger | BE | m | All This Dancin' Around (2010)
+Absynthe Minded | BE | m | Absynthe Minded (2009)
+Balthazar | BE | fx | Rats (2012); Thin Walls (2015); Fever (2019)
+The Haunted Youth | BE | fx | Dawn of the Freak (2022)
+
+## Pop belge actuelle | contemporary-belgian-pop | 1993-2025 | Voix singulières et électro-pop venues de Flandre et de Bruxelles : Selah Sue, Tamino, Oscar and the Wolf, Zap Mama.
+Tamino | BE | m | Amir (2018); Every Dawn's a Mountain (2025)
+Selah Sue | BE | f | Selah Sue (2011)
+Oscar and the Wolf | BE | m | Entity (2014)
+Sylvie Kreusch | BE | f | Montbray (2021)
+Ozark Henry | BE | m | Birthmarks (2001)
+Vive la Fête | BE | fx | République populaire (2001)
+Zap Mama | BE | f | Adventures in Afropea 1 (1993)
+
+## Folk nordique & joik | nordic-folk-joik | 1989-2025 | Chants samis, violons et nyckelharpa, transe païenne : les traditions scandinaves et finnoises réinventées.
+Mari Boine | NO | f | Gula Gula (1989)
+Hedningarna | SE | fx | Kaksi! (1992)
+Värttinä | FI | fx | Seleniko (1992)
+Garmarna | SE | fx | Guds spelemän (1996)
+Sinikka Langeland | NO | f | Starflowers (2007)
+Wardruna | NO | fx | Runaljod – gap var Ginnunga (2009)
+Heilung | DK | fx | Ofnir (2015)
+
+## Visa (chanson scandinave) | scandinavian-visa | 1950-1995 | La chanson poétique suédoise et norvégienne : une voix, une guitare et des textes, d'Evert Taube à Kari Bremnes.
+Cornelis Vreeswijk | SE | m | Poem, ballader och lite blues (1964)
+Ole Paus | NO | m | Blues for Pyttsan (1973)
+Lillebjørn Nilsen | NO | m | Portrett (1973)
+Kari Bremnes | NO | f | Mitt ville hjerte (1987)
+Knutsen & Ludvigsen | NO | m | Juba juba (1983)
+
+## Progg suédois | swedish-progg | 1967-1980 | Le mouvement musical alternatif de la Suède des années 70 : rock engagé, folk électrifié et psychédélisme, loin des grandes maisons de disques.
+Hoola Bandoola Band | SE | m | Garanterat individuell (1971)
+Träd, Gräs och Stenar | SE | m | Djungelns lag (1972)
+Bo Hansson | SE | m | Sagan om ringen (1970)
+
+## Rock chanté en suédois | swedish-language-rock | 1978-2010 | Du punk d'Ebba Grön au rock de Kent et de Håkan Hellström : la Suède qui chante dans sa langue.
+Ebba Grön | SE | m | We're Only in It for the Drugs (1979); Kärlek & uppror (1980)
+Imperiet | SE | m | Synd (1986)
+Thåström | SE | m | Skebokvarnsv. 209 (2005)
+Ulf Lundell | SE | m | Kär och galen (1982)
+Bob Hund | SE | m | Bob hund (1994)
+Kent | SE | m | Isola (1997); Vapen & ammunition (2002); Du & jag döden (2005)
+Håkan Hellström | SE | m | Känn ingen sorg för mig Göteborg (2000)
+
+## Indie & alternatif suédois | swedish-indie-alternative | 1991-2025 | Pop rétro, garage, psychédélisme et voix solitaires : la Suède qui s'exporte, des Cardigans à Anna von Hausswolff.
+The Cardigans | SE | fx | Gran Turismo (1998); First Band on the Moon (1996)
+The Soundtrack of Our Lives | SE | m | Behind the Music (2001)
+The Hellacopters | SE | m | Supershitty to the Max! (1996)
+Mando Diao | SE | m | Bring 'Em In (2002)
+Peter Bjorn and John | SE | m | Writer's Block (2006)
+The Tallest Man on Earth | SE | m | Shallow Grave (2008); The Wild Hunt (2010)
+The Radio Dept. | SE | fx | Lesser Matters (2003); Clinging to a Scheme (2010)
+Dungen | SE | m | Ta det lugnt (2004)
+Stina Nordenstam | SE | f | And She Closed Her Eyes (1994)
+Little Dragon | SE | fx | Machine Dreams (2009)
+Anna von Hausswolff | SE | f | Ceremony (2012); Dead Magic (2018)
+
+## Rock chanté en norvégien | norwegian-language-rock | 1979-2000 | Le punk et la new wave d'Oslo vers 1980, les quatre grands groupes du rock en norvégien des années 80 et le rock des régions.
+deLillos | NO | m | Suser avgårde (1986)
+Raga Rockers | NO | m | Maskiner i natt (1984)
+DumDum Boys | NO | m | Splitter pine (1989)
+Jokke & Valentinerne | NO | m | Alt kan repareres (1986)
+Kjøtt | NO | m | Kjøtt (1979)
+De Press | NO | m | Block to Block (1981)
+The Aller Værste! | NO | | Materiell tretthet (1980)
+Åge Aleksandersen | NO | m | Levva livet (1984)
+Vazelina Bilopphøggers | NO | m | Hardt mot hardt (1985)
+Hellbillies | NO | m | Sylvspente bein (1994)
+
+## Indie & alternatif norvégien | norwegian-indie-alternative | 1990-2025 | Rock sombre, psychédélisme au long cours et pop d'auteur de Bergen, Oslo et Trondheim, de Motorpsycho à Susanne Sundfør.
+Madrugada | NO | m | Industrial Silence (1999)
+Motorpsycho | NO | m | Timothy's Monster (1994)
+Kaizers Orchestra | NO | m | Ompa til du dør (2001)
+Bel Canto | NO | fx | Shimmering, Warm & Bright (1992)
+Susanne Sundfør | NO | f | The Silicone Veil (2012); Ten Love Songs (2015)
+Sondre Lerche | NO | m | Faces Down (2001)
+Datarock | NO | m | Datarock Datarock (2005)
+Lost Girls | NO | f | Menneskekollektivet (2021)
+
+## Rock danois 70s-80s | 70s-80s-danish-rock | 1968-1990 | Le rock chanté en danois de Gasolin' et Kim Larsen, l'humour de Shu-bi-dua, puis la new wave de Kliché et Sort Sol.
+Gasolin' | DK | m | Gasolin' 3 (1973); Gas 5 (1975)
+Kim Larsen | DK | m | Værsgo (1973); Midt om natten (1983)
+TV-2 | DK | m | Fantastiske toyota (1981)
+Gnags | DK | m | Det er det (1976)
+Shu-bi-dua | DK | m | Shu-bi-dua 2 (1975)
+Savage Rose | DK | fx | Refugee (1971)
+Burnin Red Ivanhoe | DK | m | M 144 (1969)
+Sort Sol | DK | fx | Everything That Rises Must Converge (1987)
+Kliché | DK | m | Supertanker (1980)
+C.V. Jørgensen | DK | m | Tidens tegn (1980); Sjælland (1994)
+Anne Linnet | DK | f | Barndommens gade (1986)
+
+## Indie & pop danoises | danish-indie-pop | 1997-2025 | Rock onirique, guitares saturées et électro-pop de Copenhague, de Mew et des Raveonettes à MØ et ML Buch.
+Mew | DK | m | Frengers (2003); And the Glass Handed Kites (2005)
+Kashmir | DK | m | The Good Life (1999); Zitilites (2003)
+Trentemøller | DK | m | The Last Resort (2006)
+The Raveonettes | DK | fx | Pretty in Black (2005); In and Out of Control (2009)
+Under Byen | DK | fx | Det er mig der holder træerne sammen (2002)
+MØ | DK | f | No Mythologies to Follow (2014)
+Medina (DK) | DK | f | Velkommen til Medina (2009)
+Lukas Graham | DK | m | Lukas Graham (2015)
+ML Buch | DK | f | Skinned (2021); Suntub (2023)

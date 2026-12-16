@@ -1,0 +1,269 @@
+# Europe de l'Est & Balkans : sous-genres et artistes (format : docs/data.fr.md, « Format des seeds »).
+
+# FAMILY Europe de l'Est & Balkans
+
+## Klezmer & musiques juives d'Europe | klezmer | 1920-2025 | La musique des mariages juifs d'Europe de l'Est, sa renaissance new-yorkaise et ses relectures punk ou électroniques.
+Naftule Brandwein | US | | King of the Klezmer Clarinet (1997, compil)
+The Klezmatics | US | fx | Rhythm + Jews (1990); Wonder Wheel (2006)
+Brave Old World | US | m | Beyond the Pale (1993)
+David Krakauer | US | | Klezmer Madness! (1995)
+Kroke | PL | m | Ten Pieces to Save the World (2003)
+Socalled | CA | | Ghettoblaster (2007)
+Daniel Kahn & the Painted Bird | DE | m | Partisans & Parasites (2009)
+
+## Fanfares & musique tzigane des Balkans | balkan-brass-romani-music | 1970-2025 | Cuivres lancés à toute allure, violons et voix rroms, des mariages de Roumanie et de Serbie aux scènes du monde entier.
+Taraf de Haïdouks | RO | m | Taraf de Haïdouks (1991); Honourable Brigands, Magic Horses and Evil Eye (1994)
+Fanfare Ciocărlia | RO | m | Gili Garabdi (2005)
+Fanfare Savale | RO | | Speed Brass of the Gypsies (2004)
+Mahala Rai Banda | RO | | Mahala Rai Banda (2004)
+Boban Marković Orkestar | RS | m | Boban i Marko (2003)
+Goran Bregović | BA | | Time of the Gypsies (1989, BO); Underground (1995, BO)
+
+## Traditions d'Europe de l'Est | eastern-european-traditions | 1950-2010 | Polyphonies bulgares, violons de Transylvanie, doïnas roumaines et flûte de Pan : les traditions paysannes et leurs grands interprètes.
+Le Mystère des Voix Bulgares | BG | f | Le Mystère des Voix Bulgares (1975); Le Mystère des Voix Bulgares, Volume 2 (1988)
+Trio Bulgarka | BG | f | The Forest Is Crying (1988)
+Muzsikás | HU | fx | Nem arról hajnallik, amerről hajnallott (1986)
+Márta Sebestyén | HU | f | Kismet (1996)
+Maria Tănase | RO | f | Cântece și jocuri românești (1958)
+Gheorghe Zamfir | RO | m | Flûte de Pan et orgue (1970)
+
+## Rock & pop d'ex-Yougoslavie | ex-yugoslav-rock-pop | 1973-2025 | Le rock de Sarajevo, la new wave de Zagreb et Belgrade, puis les scènes des pays nés de la Yougoslavie.
+Toše Proeski | MK | | Igri bez granici (2007)
+Rambo Amadeus | ME | | O tugo jesenja (1988)
+Dubioza Kolektiv | BA | | Apsurdistan (2013); Wild Wild East (2011); 5 do 12 (2010)
+Magnifico | SI | m | Export Import (2003); Grande Finale (2007); Charlatan de Balkan (2016)
+Era Istrefi | XK | f | Bonbon EP (2016, EP)
+
+## Rébétiko & laïko | rebetiko-laiko | 1930-1985 | Le blues des ports grecs au bouzouki, des fumeries du Pirée aux grandes voix populaires des années 50-70.
+Markos Vamvakaris | GR | | Bouzouki Pioneer 1932-1940 (1998, compil)
+Stelios Kazantzidis | GR | m | Stin ypogeia mou ti zoi (1975)
+Vasilis Tsitsanis | GR | m | Tsitsanis (1983, compil)
+Roza Eskenazi | GR | f | Rembetissa (1996, compil)
+Glykeria | GR | f | Me ti Glykeria (1983)
+
+## Éntekhno (chanson d'art grecque) | entekhno | 1960-2010 | La poésie grecque mise en musique par Theodorakis et Hadjidakis, et les voix qui l'ont portée.
+Mikis Theodorakis | GR | | Axion Esti (1964)
+Manos Hadjidakis | GR | | To Chamogelo tis Tzokontas (1965)
+Dionysis Savvopoulos | GR | | To Fortigo (1966)
+Nikos Xylouris | GR | | Rizitika (1971)
+Haris Alexiou | GR | f | Ta Tragoudia tis Haroulas (1979)
+Savina Yannatou | GR | f | Songs of an Other (2008)
+Maria Farantouri | GR | f | 19 songs by Mikis Theodorakis (1971)
+Nana Mouskouri | GR | f | Nana Mouskouri (1962)
+Eleftheria Arvanitaki | GR | f | Meno ektos (1996)
+Eleni Karaindrou | GR | f | Music for Films (1991)
+Giannis Markopoulos | GR | m | Ithageneia (1976)
+Stavros Xarchakos | GR | m | To megalo mas tsirko (1973)
+
+## Rock grec | greek-rock | 1970-2010 | Le rock chanté en grec, de Pavlos Sidiropoulos à Trypes et Xylina Spathia, entre blues, post-punk et musiques balkaniques.
+Locomondo | GR | m | Rebel Rebel (2009)
+Pavlos Sidiropoulos | GR | m | Flou (1979)
+Fatme | GR | m | Fatme (1983)
+Termites | GR | m | Termites (1983)
+Trypes | GR | m | Trypes (1985)
+Xylina Spathia | GR | m | Ta Ksylina Spathia (1993)
+Nikos Papazoglou | GR | m | Haratsi (1984)
+Vassilis Papakonstantinou | GR | m | Vassilis Papakonstantinou (1980)
+Socrates Drank the Conium | GR | m | Taste of Conium (1973)
+Mode Plagal | GR | m | Mode Plagal II (1998)
+
+## Pop & indie grecques | greek-pop-indie | 1992-2025 | De la pop des clubs d'Athènes à l'électronique et à l'indie, jusqu'à la pop traditionnelle de Marina Satti.
+Monika (GR) | GR | f | Exit (2010)
+Despina Vandi | GR | f | Profities (2001)
+Sakis Rouvas | GR | m | Ola kala (2002)
+@Marina Satti : YENNA
+Keep Shelly in Athens | GR | fx | At Home (2013)
+Sigmatropic | GR | | Sixteen Haiku and Other Stories (2003)
+
+## Rock roumain 70s-80s | 70s-80s-romanian-rock | 1972-1995 | Le folk-rock mythologique de Phoenix, le progressif de Sfinx et le hard rock des années Ceaușescu.
+Phoenix (RO) | RO | m | Cantafabule (1975)
+Sfinx | RO | m | Zalmoxe (1978)
+Celelalte Cuvinte | RO | m | Celelalte Cuvinte (1987)
+Iris (RO) | RO | m | Iris I (1987)
+Holograf | RO | m | Holograf (1983)
+Compact (RO) | RO | m | Compact B (1988)
+Timpuri Noi | RO | m | Timpuri Noi (1993)
+Dida Drăgan | RO | f | Dida (1984)
+
+## Folk roumain | romanian-folk | 1973-2005 | Les chanteurs à la guitare nés autour du Cenaclul Flacăra et des théâtres : poésie mise en musique, ironie et nostalgie.
+Ada Milea | RO | f | Republica Mioritică România (2001)
+Alexandru Andrieș | RO | m | Interzis (1990)
+Nicu Alifantis | RO | m | Șanson (1990)
+Florian Pittiș | RO | m | Pittiș cântă Bob Dylan (2004)
+Mircea Vintilă | RO | m | Mircea Vintilă (1982)
+
+## Rock alternatif roumain & moldave | romanian-moldovan-alternative | 1996-2020 | De Bucarest et Cluj à Chișinău : rock alternatif, stoner et punk folklorique de Zdob și Zdub.
+Zdob și Zdub | MD | m | Hardcore moldovenesc (1997)
+Vama Veche | RO | m | Vama Veche (1997)
+Alternosfera | MD | m | Visătorul (2007)
+Luna Amară | RO | m | Asfalt (2004)
+The :Egocentrics | RO | | Love Fear Choices and Astronauts (2010)
+The Kryptonite Sparks | RO | fx | The Kryptonite Sparks (2013)
+
+## Beat & rock hongrois 60s-80s | 60s-80s-hungarian-beat-rock | 1965-1989 | Le beat d'Illés, le groove de Locomotiv GT, le rock'n'roll de Hungaria et les chansons de Cseh Tamás.
+Illés | HU | m | Add a kezed (1972); Illések és pofonok (1969)
+Syrius | HU | | Az ördög álarcosbálja (1971)
+Bergendy | HU | m | Hétfő (1973)
+Locomotiv GT | HU | m | Bummm! (1973); Loksi (1980)
+Edda Művek | HU | m | Edda Művek (1980)
+Hungaria | HU | fx | Hotel Menthol (1981)
+Katona Klári | HU | f | Titkaim (1981)
+Hobo Blues Band | HU | m | Vadászat (1984)
+Bikini | HU | m | Hova lett… (1983); XX. századi híradó (1984)
+KFT | HU | m | Bál az operában (1984)
+Cseh Tamás | HU | m | Levél nővéremnek (1977)
+
+## Underground & alternatif hongrois | hungarian-underground-alternative | 1980-2010 | L'avant-garde de Budapest dans les années 80, punk chamanique et art brut, puis le rock alternatif de Quimby et Kispál és a Borz.
+A. E. Bizottság | HU | fx | Kalandra fel!! (1983)
+Európa Kiadó | HU | fx | Popzene (1987)
+Neurotic | HU | m | Budapesti látnok (1987)
+Vágtázó Halottkémek | HU | m | A halál móresre tanítása (1988)
+Kispál és a Borz | HU | m | Naphoz holddal (1991); Föld, kaland, ilyesmi (1992)
+Quimby | HU | m | Ékszerelmére (1999)
+Hiperkarma | HU | fx | Hiperkarma (2000); Amondó (2003)
+Yonderboi | HU | m | Shallow and Profound (2000)
+
+## Chanson & folk tchèques | czech-song-folk | 1966-2005 | Chansons contestataires de Karel Kryl et Marta Kubišová, théâtre chanté et folksingers de Prague à Ostrava.
+Karel Kryl | CZ | m | Bratříčku, zavírej vrátka (1969); Rakovina (1969)
+Marta Kubišová | CZ | f | Songy a balady (1969)
+Hana Hegerová | CZ | f | Recital (1966)
+Jaromír Nohavica | CZ | m | Darmoděj (1988)
+
+## Big beat & progressif tchécoslovaques | czechoslovak-big-beat-prog | 1966-1989 | Le rock tchèque et slovaque d'avant 1989 : beat, blues et longs développements progressifs sous la censure.
+Olympic (CZ) | CZ | m | Želva (1968)
+Blue Effect | CZ | m | Meditace (1970); Nová syntéza (1971)
+Flamengo | CZ | fx | Kuře v hodinkách (1972)
+Progres 2 | CZ | fx | Mozek (1984)
+Michal Prokop | CZ | m | Kolej Yesterday (1984)
+
+## Underground & alternatif tchèques | czech-underground-alternative | 1978-2000 | Des concerts interdits de DG 307 et des Plastic People au rock en opposition et au punk d'après 1989.
+DG 307 | CZ | fx | Tisíce let (1979)
+Psí vojáci | CZ | m | Nechte zpívat Mišíka (1992)
+Pražský výběr | CZ | m | Straka v hrsti (1988)
+Už jsme doma | CZ | m | Uprostřed slov (1990)
+Iva Bittová | CZ | f | Bílé inferno (1997)
+Visací zámek | CZ | m | Visací zámek (1990)
+Mňága a Žďorp | CZ | m | Made in Valmez (1990); Chceš mě? Chci tě! (1999)
+@The Plastic People of the Universe
+
+## Rock & pop tchèques depuis 1990 | czech-rock-pop-since-1990 | 1990-2025 | Les groupes qui remplissent les salles tchèques depuis la révolution de velours, de Lucie et Kabát à Tata Bojs.
+Lucie (CZ) | CZ | m | In the Sky (1994)
+Daniel Landa | CZ | m | Valčík (1993)
+Kabát | CZ | m | Colorado (1994)
+Tata Bojs | CZ | m | Futuretro (2000); Biorytmy (2002)
+Vypsaná fixa | CZ | m | Bestiálně šťastní (2003)
+Chinaski | CZ | m | Rockfield (2014)
+Lenka Dusilová | CZ | f | Mezi světy (2005)
+Dan Bárta | CZ | m | Illustratosphere (1999)
+Monkey Business | CZ | fx | Why Be in When You Could Be Out (2001)
+
+## Big beat & progressif polonais | polish-big-beat-prog | 1965-1980 | La Pologne des années 60-70 : beat, poésie chantée, blues et rock progressif, autour de Czesław Niemen.
+Czesław Niemen | PL | m | Enigmatic (1970)
+Ewa Demarczyk | PL | f | Ewa Demarczyk śpiewa piosenki Zygmunta Koniecznego (1967)
+Marek Grechuta | PL | m | Korowód (1971)
+Skaldowie | PL | m | Krywań, Krywań (1972)
+Czerwone Gitary | PL | m | To właśnie my (1966)
+Breakout | PL | fx | Blues (1971)
+SBB | PL | m | Pamięć (1976)
+Budka Suflera | PL | m | Cień wielkiej góry (1975)
+
+## Rock polonais des années 80 | 80s-polish-rock | 1980-1991 | La grande vague du rock polonais, née sous la loi martiale : Maanam, Republika, le post-punk de Siekiera, Kult.
+Maanam | PL | fx | Maanam (1981); Nocny patrol (1983)
+Republika | PL | m | Nowe sytuacje (1983)
+Perfect | PL | m | UNU (1982)
+Lady Pank | PL | m | Lady Pank (1983)
+Siekiera | PL | m | Nowa Aleksandria (1986)
+Klaus Mitffoch | PL | m | Klaus Mitffoch (1985)
+Kult | PL | m | Spokojnie (1988)
+Armia (PL) | PL | m | Legenda (1991)
+Voo Voo | PL | m | Voo Voo (1986)
+
+## Rock & pop polonais depuis 1990 | polish-rock-pop-since-1990 | 1990-2025 | Le rock alternatif de Hey et Myslovitz, puis la pop d'auteur de Brodka et Dawid Podsiadło.
+Hey (PL) | PL | fx | Fire (1993); Ho! (1994)
+Edyta Bartosiewicz | PL | f | Sen (1994)
+Myslovitz | PL | m | Miłość w czasach popkultury (1999)
+Lao Che | PL | m | Powstanie Warszawskie (2005)
+Brodka | PL | f | Granda (2010)
+
+## Folk & néo-folk ukrainiens | ukrainian-folk-neofolk | 1975-2025 | Les voix traditionnelles et leurs réinventions : polyphonies de DakhaBrakha, électro-folk d'ONUKA et de Go_A.
+DakhaBrakha | UA | fx | Light (2010)
+Go_A | UA | fx | Idy na zvuk (2021)
+ONUKA | UA | f | Onuka (2014)
+Svitlana Nianio | UA | f | Kytytsi (1999)
+Haydamaky | UA | m | Ukraine Calling (2008)
+Odyn v Kanoe | UA | fx | Odyn v kanoe (2016)
+Vivienne Mort | UA | fx | Teatr Pipino (2013)
+Nina Matviienko | UA | f | Ukrainski narodni pisni (1975)
+Kvitka Cisyk | US | f | Kvitka: Songs of Ukraine (1980)
+
+## Rock ukrainien | ukrainian-rock | 1988-2025 | Du rock de Lviv à la fin de l'URSS aux stades d'Okean Elzy : la guitare électrique en ukrainien.
+Vopli Vidopliassova | UA | m | Muzika (1997)
+Braty Hadiukiny | UA | m | My – khloptsi z Bandershtadtu (1991)
+Mertvyi Piven | UA | m | Eto (1992)
+Plach Yeremii | UA | m | Dveri, kotri naspravdi ye (1993)
+Komu Vnyz | UA | m | In Kastus (1996)
+Skryabin | UA | m | Khrobak (1999)
+Okean Elzy | UA | m | Tam, de nas nema (1998); Yanebibuv (2000)
+Zhadan i Sobaky | UA | m | Madonna (2019)
+Boombox | UA | m | Family Biznes (2006) [groupe]
+The Hardkiss | UA | fx | Stones and Honey (2014)
+
+## Pop ukrainienne | ukrainian-pop | 1974-2025 | De Sofia Rotaru à Jamala : variété soviétique, Eurovision et pop électronique de Kyiv.
+Iryna Bilyk | UA | f | Nova (1995)
+Sofia Rotaru | UA | f | Sofia Rotaru (1974)
+Jamala | UA | f | Podykh (2015)
+Ruslana | UA | f | Wild Dances (2004)
+Kazka | UA | fx | Karma (2018)
+Ivan Dorn | UA | m | Co'n'Dorn (2012); Randorn (2014)
+Monatik | UA | m | Zvuchit (2016)
+Verka Serduchka | UA | m | Ha-Ra-Sho! (2003)
+Ani Lorak | UA | f | Rozkazhy (2009)
+Griby | UA | m | Dom na kolyosakh, Ch. 1 (2016)
+
+## Bardes & chanson russes | russian-bards-chanson | 1960-2000 | Les poètes à la guitare qui circulaient sur bandes magnétiques, de Vysotsky à Okudzhava, et la chanson des bas-fonds.
+Venya D'rkin | RU | m | Kryshkin dom (1996)
+Mikhail Krug | RU | m | Zhigan-limon (1994)
+
+## Rock soviétique des années 80 | 80s-soviet-rock | 1980-1992 | Le rock des appartements de Léningrad, le punk sibérien et les groupes de la perestroïka : Kino, Akvarium, Grazhdanskaya Oborona.
+Akvarium | RU | m | Radio Africa (1983)
+Nautilus Pompilius | RU | m | Razluka (1986)
+Grazhdanskaya Oborona | RU | fx | Russkoe pole eksperimentov (1989)
+Auktyon | RU | m | Ptitsa (1993)
+Kino | RU | m | Chyornyy albom (1990) > Akvarium
+DDT | RU | m | Aktrisa Vesna (1992) [groupe] > Kino
+Bravo | RU | fx | Na perekryostkakh vesny (1996); Moskovskiy bit (1993)
+Yanka Dyagileva | RU | f | Styd i sram (1991)
+Nol | RU | | Pesnya o bezotvetnoy lyubvi k Rodine (1991); Polundra! (1994)
+Zvuki Mu | RU | m | Grubyy zakat (1995); Transnadezhnost (1991)
+
+## Rock russe depuis 1990 | russian-rock-since-1990 | 1990-2010 | Le rock de l'après-URSS : Zemfira, Mumiy Troll, le punk de contes de Korol i Shut et la gouaille de Leningrad.
+Mumiy Troll | RU | m | Morskaya (1997)
+Zemfira | RU | f | Zemfira (1999)
+Agatha Christie | RU | m | Opium (1994); Pozornaya zvezda (1993)
+Korol i Shut | RU | m | Kamnem po golove (1996)
+Tequilajazzz | RU | m | Tsellyuloid (1998); Virus (1997)
+Leningrad | RU | fx | Dachniki (2000)
+Kolibri | RU | f | Bes sakhara (1997)
+Splean | RU | m | Granatovyy albom (1998)
+Nike Borzov | RU | m | Zanoza (2002); Supermen (2000)
+
+## Pop russe 90s-2000s | 90s-2000s-russian-pop | 1990-2008 | La variété, la dance et les vidéoclips de la Russie des années 90, puis la pop de MakSim.
+Natalia Vetlitskaya | RU | f | Posmotri v glaza (1994)
+Leonid Agutin | RU | m | Bosonogiy malchik (1994)
+Ivanushki International | RU | m | Konechno on (1996)
+Linda | RU | f | Vorona (1996)
+Boris Moiseev | RU | m | Ditya poroka (1996)
+Mikhey i Dzhumandzhi | UA | | Suka lyubov (1999)
+Zhanna Aguzarova | RU | f | Russkiy albom (2000)
+Hi-Fi | RU | fx | Pervyy kontakt (2000)
+Diskoteka Avariya | RU | m | Manyaki (2001)
+MakSim | RU | f | Trudnyy vozrast (2007)
+
+## Nouvelle scène indé & électro russe | russian-indie-electronic | 2003-2022 | Reggae acoustique, electro-pop et techno rêveuse : la scène indépendante russophone des années 2000-2010.
+5'Nizza | UA | m | 5'Nizza (2003)
+Samoe Bolshoe Prostoe Chislo | RU | fx | Samoe Bolshoe Prostoe Chislo (2007)
+NRKTK | RU | | Planeta lyubov (2009)
+Pompeya | RU | m | Tropical (2011)
+Ishome | RU | f | Confession (2013)
+Monetochka | RU | f | Raskraski dlya vzroslykh (2018)
+Talnik | RU | | SIPS (2020)

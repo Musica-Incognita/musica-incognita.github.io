@@ -9,30 +9,32 @@ ranking”). The history of searches and additions is in git.
 ## Coverage by family
 
 Share of the displayed albums that appear in at least one ranking, by family (family = that of the artist's first
-subgenre), as of 2026-12-15 (26 rankings; aggregate ranking: 1,000 albums, 996 of them attached to an artist
+subgenre), as of 2026-12-16 (26 rankings; aggregate ranking: 1,000 albums, 996 of them attached to an artist
 page):
 
 | Family | Artists | Albums | Ranked albums | Share | In the aggregate ranking |
 |---|---|---|---|---|---|
+| Eastern Europe & Balkans | 208 | 234 | 0 | 0% | 0 |
 | Classical music | 69 | 98 | 0 | 0% | 0 |
-| Middle East, Maghreb & Asia | 324 | 369 | 5 | 1% | 0 |
+| Middle East, Maghreb & Asia | 323 | 368 | 5 | 1% | 0 |
 | Drum & bass | 88 | 125 | 3 | 2% | 0 |
-| French chanson & Pop | 110 | 208 | 11 | 5% | 7 |
+| French chanson & Pop | 108 | 204 | 11 | 5% | 7 |
 | Africa | 159 | 219 | 17 | 8% | 5 |
-| European music | 501 | 574 | 64 | 11% | 0 |
+| Asian pop | 319 | 428 | 56 | 13% | 3 |
 | Blues | 97 | 150 | 21 | 14% | 7 |
 | Bass music | 80 | 111 | 21 | 19% | 9 |
 | Modern classical, Experimental & Soundtracks | 158 | 266 | 54 | 20% | 15 |
-| Pop | 707 | 1093 | 266 | 24% | 120 |
+| Western & Northern Europe | 269 | 311 | 64 | 21% | 0 |
 | Metal | 374 | 579 | 141 | 24% | 19 |
 | Hard rock & Heavy metal | 144 | 259 | 65 | 25% | 19 |
-| Electronic | 411 | 630 | 169 | 27% | 53 |
+| Electronic | 412 | 631 | 169 | 27% | 53 |
 | Latin America | 330 | 502 | 142 | 28% | 23 |
-| Jazz | 291 | 506 | 145 | 29% | 32 |
+| Jazz | 293 | 508 | 145 | 29% | 32 |
 | Soul & Funk | 201 | 367 | 106 | 29% | 60 |
 | Reggae & Caribbean | 146 | 205 | 64 | 31% | 10 |
-| Hip-Hop, Rap, R&B | 550 | 849 | 293 | 35% | 146 |
-| Punk | 317 | 472 | 174 | 37% | 94 |
+| Pop | 383 | 660 | 210 | 32% | 117 |
+| Hip-Hop, Rap, R&B | 566 | 865 | 293 | 34% | 146 |
+| Punk | 318 | 473 | 174 | 37% | 94 |
 | Rock | 558 | 1113 | 476 | 43% | 287 |
 | Country & Folk | 307 | 502 | 223 | 44% | 90 |
 
@@ -41,7 +43,7 @@ To compute this table again: read `data/db.json` (after `build.py`), count by fa
 
 ## Open leads
 
-- **Korea and Taiwan** (Middle East, Maghreb & Asia): Kyunghyang Shinmun & Gaseum Network, *한국대중음악 100대
+- **Korea and Taiwan** (Asian pop): Kyunghyang Shinmun & Gaseum Network, *한국대중음악 100대
   명반* (2007, Wikipedia ko); *台灣流行音樂百張最佳專輯* 1975-1993 and 1993-2005 (Wikipedia zh). Postponed: the database
   writes these artists and titles in romanised form (“Sanullim”, “Lo Ta-yu”), the source in hangul or Chinese;
   a table of about 300 matching names and titles is needed first. Calls ready to use:

@@ -524,6 +524,22 @@ Absolute Beginner | DE | m | Bambule (1998)
 Fischmob | DE | m | Männer können seine Gefühle nicht zeigen (1995); Power (1998)
 Eins Zwo | DE | m | Gefährliches Halbwissen (1999)
 
+## Rap néerlandais & scandinave | dutch-scandinavian-rap | 1989-2025 | Le « nederhop » d'Osdorp Posse et d'Opgezwolle, et les scènes de Stockholm, d'Oslo et de Copenhague.
+Osdorp Posse | NL | m | Kernramp (2000)
+De Jeugd van Tegenwoordig | NL | m | Parels voor de zwijnen (2005)
+Typhoon | NL | m | Lobi da basi (2014)
+Suspekt | DK | m | Prima Nocte (2007)
+
+## Rap d'Europe de l'Est & des Balkans | eastern-european-balkan-rap | 1995-2025 | De Prague à Athènes et Istanbul : rap politique, humour et folklore samplé.
+Ceza | TR | m | Rapstar (2004)
+Imiskoumbria | GR | m | Ola ta lefta ena kerato (1999)
+Active Member | GR | fx | Sto ftino palti tou thanatou (1997)
+Bëlga | HU | | Majd megszokod (2001)
+Prago Union | CZ | m | Metronom (2010)
+Subcarpați | RO | | Underground Folclor (2010)
+Tanok na Maidani Kongo | UA | m | Zroby meni hip-hop (1998)
+Kalush | UA | m | Yo-Yo (2021)
+
 ## Rap italien | italian-rap | 1993-2025 | Des posse underground de Milan et Bologne à la trap italienne qui domine les classements.
 Frankie hi-nrg mc | IT | | Verba manent (1993)
 Sangue Misto | IT | m | SxM (1994)
@@ -591,6 +607,12 @@ Deux | KR | m | Deuxism (1993); Force Deux (1995)
 DJ DOC | KR | m | The Life... DOC Blues (2000)
 DJ Soulscape | KR | m | 180g Beats (2000)
 Garion | KR | m | Garion (2004)
+
+## Rap vietnamien | vietnamese-rap | 2010-2025 | De Suboi, pionnière de Saïgon, à la génération qui domine la pop du pays.
+Đen Vâu | VN | m | Show của Đen (2019)
+Suboi | VN | f | Walk (2010)
+Hiếu Thứ Hai | VN | m | Ai cũng phải bắt đầu từ đâu đó (2023)
+MCK | VN | m | 99% (2023)
 
 ## New jack swing | new-jack-swing | 1987-1994 | Swing hip-hop, boîtes à rythmes et R&B : Teddy Riley invente un son.
 Bobby Brown | US | | Don't Be Cruel (1988)

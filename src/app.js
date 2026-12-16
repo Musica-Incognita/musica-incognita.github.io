@@ -84,17 +84,18 @@ const loadLang = l => window.MI_I18N[l] ? Promise.resolve() : new Promise((ok, k
 // 1re colonne, du rouge à l'indigo : rock rouge, hard rock & heavy metal bordeaux (entre le
 //   rouge et le noir), metal noir, punk orange, blues bleu, jazz indigo foncé (à mi-chemin du blues et de
 //   la soul), country & folk bleu jean ;
-// 2e colonne, rose, violet, marron et jaune : pop rose, chanson francophone magenta, soul & funk violet, électronique jaune, drum & bass jaune-vert,
+// 2e colonne, rose, violet, marron et jaune : pop rose, pop asiatique rose corail, chanson francophone magenta, soul & funk violet, électronique jaune, drum & bass jaune-vert,
 //   bass music olive, Hip-Hop, Rap, R&B marron ;
-// 3e colonne, du vert au turquoise : Afrique vert, Amérique latine émeraude, reggae turquoise, Europe bleu canard,
+// 3e colonne, du vert au bleu azur : Afrique vert, Amérique latine émeraude, reggae turquoise, Europe de l'Ouest & du Nord bleu canard,
+//   Europe de l'Est & Balkans bleu azur,
 //   Moyen-Orient & Asie pétrole, classique moderne gris, musique classique beige.
 // tone : ton calculé (noir, bordeaux, marron, bleu jean, olive, pétrole, gris, beige) au lieu d'une couleur vive ; light : aplat clair imposé ;
 // l : clarté imposée (texte clair et aplat).
 const FAM_COLOR = { rock: { h: 25 }, 'hard-rock-heavy-metal': { h: 20, tone: 'burgundy' }, metal: { h: 0, tone: 'black' }, punk: { h: 50 }, 'country-folk': { h: 250, tone: 'denim' },
   'soul-funk': { h: 308 }, jazz: { h: 286, l: .42 }, blues: { h: 264 },
-  pop: { h: 352, light: true }, 'french-chanson-pop': { h: 328 }, electronic: { h: 95 }, 'drum-bass': { h: 112 },
+  pop: { h: 352, light: true }, 'asian-pop': { h: 12, light: true }, 'french-chanson-pop': { h: 328 }, electronic: { h: 95 }, 'drum-bass': { h: 112 },
   'bass-music': { h: 105, tone: 'olive' }, 'hip-hop-rap-rnb': { h: 55, tone: 'brown' },
-  africa: { h: 146 }, 'latin-america': { h: 165 }, 'reggae-caribbean': { h: 190 }, 'european-music': { h: 212 },
+  africa: { h: 146 }, 'latin-america': { h: 165 }, 'reggae-caribbean': { h: 190 }, 'western-northern-europe': { h: 212 }, 'eastern-europe-balkans': { h: 234 },
   'middle-east-maghreb-asia': { h: 195, tone: 'petrol' }, 'modern-classical-experimental': { h: 0, tone: 'grey' },
   'classical-music': { h: 80, tone: 'ivory' } };
 const FAMC = Object.fromEntries(DB.families.map((f, i) => [f.id, FAM_COLOR[f.id] || { h: (i * 137) % 360 }]));
@@ -528,8 +529,8 @@ function apiPage() {
 // puis pop, soul, rap et électronique, puis musiques du monde. La colonne du milieu est en deux groupes : sur trois colonnes, l'un sous
 // l'autre ; sur deux, pop, soul et rap finissent la première, l'électronique commence la seconde. Une famille absente de la table va à la fin.
 const FAM_COLS = [['rock', 'hard-rock-heavy-metal', 'metal', 'punk', 'blues', 'jazz', 'country-folk'],
-  ['pop', 'french-chanson-pop', 'soul-funk', 'hip-hop-rap-rnb'], ['electronic', 'drum-bass', 'bass-music'],
-  ['reggae-caribbean', 'latin-america', 'africa', 'middle-east-maghreb-asia', 'european-music', 'modern-classical-experimental', 'classical-music']];
+  ['pop', 'asian-pop', 'french-chanson-pop', 'soul-funk', 'hip-hop-rap-rnb'], ['electronic', 'drum-bass', 'bass-music'],
+  ['reggae-caribbean', 'latin-america', 'africa', 'middle-east-maghreb-asia', 'western-northern-europe', 'eastern-europe-balkans', 'modern-classical-experimental', 'classical-music']];
 // ---------- carte du monde (#/map) ----------
 // Fond : assets/world.js (scripts/worldmap.py : Natural Earth, projection Equal Earth), chargé à la première visite.
 // La carte est construite une fois (par langue), puis replacée dans chaque rendu : le zoom et la position restent,

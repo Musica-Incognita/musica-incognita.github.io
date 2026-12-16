@@ -9,30 +9,32 @@ classement »). L'historique des recherches et des intégrations reste dans git.
 ## Couverture par famille
 
 Part des albums affichés qui figurent dans au moins un classement, par famille (famille = celle du premier
-sous-genre de l'artiste), au 2026-12-15 (26 classements ; classement agrégé : 1 000 albums, dont 996 rattachés à une
+sous-genre de l'artiste), au 2026-12-16 (26 classements ; classement agrégé : 1 000 albums, dont 996 rattachés à une
 fiche) :
 
 | Famille | Artistes | Albums | Albums classés | Part | Dans le classement agrégé |
 |---|---|---|---|---|---|
+| Europe de l'Est & Balkans | 208 | 234 | 0 | 0 % | 0 |
 | Musique classique | 69 | 98 | 0 | 0 % | 0 |
-| Moyen-Orient, Maghreb & Asie | 324 | 369 | 5 | 1 % | 0 |
+| Moyen-Orient, Maghreb & Asie | 323 | 368 | 5 | 1 % | 0 |
 | Drum & bass | 88 | 125 | 3 | 2 % | 0 |
-| Chanson & Pop francophone | 110 | 208 | 11 | 5 % | 7 |
+| Chanson & Pop francophone | 108 | 204 | 11 | 5 % | 7 |
 | Afrique | 159 | 219 | 17 | 8 % | 5 |
-| Musiques d'Europe | 501 | 574 | 64 | 11 % | 0 |
+| Pop asiatique | 319 | 428 | 56 | 13 % | 3 |
 | Blues | 97 | 150 | 21 | 14 % | 7 |
 | Bass music | 80 | 111 | 21 | 19 % | 9 |
 | Classique moderne, Expérimental & BO | 158 | 266 | 54 | 20 % | 15 |
-| Pop | 707 | 1093 | 266 | 24 % | 120 |
+| Europe de l'Ouest & du Nord | 269 | 311 | 64 | 21 % | 0 |
 | Metal | 374 | 579 | 141 | 24 % | 19 |
 | Hard rock & Heavy metal | 144 | 259 | 65 | 25 % | 19 |
-| Électronique | 411 | 630 | 169 | 27 % | 53 |
+| Électronique | 412 | 631 | 169 | 27 % | 53 |
 | Amérique latine | 330 | 502 | 142 | 28 % | 23 |
-| Jazz | 291 | 506 | 145 | 29 % | 32 |
+| Jazz | 293 | 508 | 145 | 29 % | 32 |
 | Soul & Funk | 201 | 367 | 106 | 29 % | 60 |
 | Reggae & Caraïbes | 146 | 205 | 64 | 31 % | 10 |
-| Hip-Hop, Rap, R&B | 550 | 849 | 293 | 35 % | 146 |
-| Punk | 317 | 472 | 174 | 37 % | 94 |
+| Pop | 383 | 660 | 210 | 32 % | 117 |
+| Hip-Hop, Rap, R&B | 566 | 865 | 293 | 34 % | 146 |
+| Punk | 318 | 473 | 174 | 37 % | 94 |
 | Rock | 558 | 1113 | 476 | 43 % | 287 |
 | Country & Folk | 307 | 502 | 223 | 44 % | 90 |
 
@@ -41,7 +43,7 @@ champ `c` (classements), et les albums de `charts.albums` par famille de leur ar
 
 ## Pistes ouvertes
 
-- **Corée et Taïwan** (Moyen-Orient, Maghreb & Asie) : Kyunghyang Shinmun & Gaseum Network, *한국대중음악 100대
+- **Corée et Taïwan** (Pop asiatique) : Kyunghyang Shinmun & Gaseum Network, *한국대중음악 100대
   명반* (2007, Wikipédia ko) ; *台灣流行音樂百張最佳專輯* 1975-1993 et 1993-2005 (Wikipédia zh). Reportées : la base
   écrit ces artistes et ces titres en romanisation (« Sanullim », « Lo Ta-yu »), la source en hangul ou en chinois ;
   il faut d'abord une table de correspondance d'environ 300 noms et titres. Appels prêts :

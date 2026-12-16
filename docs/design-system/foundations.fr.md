@@ -108,7 +108,7 @@ classement) sont déclarées dans le `:root` de `src/style.css`. Aucun attribut 
 - aplat : la couleur la plus vive possible, soit foncée sous texte blanc (contraste 5:1), soit claire sous texte encre
   (7:1). La claire l'emporte dès qu'elle atteint 80 % de la chroma de la foncée, sauf pour les bleus et violets
   (240 à 300°). Pour les verts et cyans (120 à 235°), l'aplat clair est limité à une clarté de 0,80 et une chroma de
-  0,15, pour éviter un effet fluo. Une famille peut imposer l'aplat clair (`light: true`, cas de la pop)
+  0,15, pour éviter un effet fluo. Une famille peut imposer l'aplat clair (`light: true`, comme la pop et la pop asiatique)
   ou sa clarté, pour le texte et l'aplat (`l`, cas du jazz : 0,42, plus foncé, à mi-chemin du blues et de la soul) ;
 - certaines familles utilisent un **ton** fixe plutôt qu'une couleur vive (`TONES`) : noir (metal), bordeaux (hard rock & heavy metal, entre le rouge du rock et le noir du metal ; fonds un peu moins teintés), marron (Hip-Hop, Rap, R&B), bleu jean (country & folk), olive (bass music), pétrole (Moyen-Orient), gris (classique moderne, plus clair que le noir du metal),
   beige (musique classique : aplat beige sous texte foncé `--ink`, texte et filets taupe). L'aplat noir s'éclaircit
@@ -121,13 +121,13 @@ vérifiée par un test d'interface) : dégradé horizontal des couleurs vives de
 à partir du rouge, sous le bandeau d'accueil et les bandeaux de page hors familles, sous-genres et artistes (avec le
 fond `--box`). Les familles à ton n'y figurent pas.
 
-**Organisation à l'accueil** (`FAM_COLS`) : trois colonnes fixes de sept familles, chacune dans une gamme :
+**Organisation à l'accueil** (`FAM_COLS`) : trois colonnes fixes de sept, huit et huit familles, chacune dans une gamme :
 1. rouge vers indigo, puis bleu jean : guitares, blues, jazz et country ;
-2. rose, violet, marron et jaune : pop, soul et rap, puis électronique ;
-3. vert vers turquoise : musiques du monde et classique.
+2. rose, rose corail, violet, marron et jaune : pop, pop asiatique, soul et rap, puis électronique ;
+3. vert vers turquoise et bleu azur : musiques du monde et classique.
 
 Sur deux colonnes, celle du milieu est coupée après Hip-Hop, Rap, R&B : la pop, la soul et le rap finissent la première colonne
-(11 familles), l'électronique commence la seconde (10).
+(12 familles), l'électronique commence la seconde (11).
 
 Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 
@@ -141,6 +141,7 @@ Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 | 1 | Jazz | `jazz` | 286° | vive, clarté imposée | `oklch(0.42 0.210 286)` | `oklch(0.75 0.131 286)` | `oklch(0.42 0.236 286)` | blanc `--on-fc` |
 | 1 | Country & Folk | `country-folk` | 250° | ton « denim » | `oklch(.46 .10 250)` | `oklch(.77 .09 250)` | `oklch(.53 .105 250)` | blanc `--on-fc` |
 | 2 | Pop | `pop` | 352° | vive, aplat clair imposé | `oklch(0.49 0.197 352)` | `oklch(0.75 0.171 352)` | `oklch(0.74 0.180 352)` | encre `--ink` |
+| 2 | Pop asiatique | `asian-pop` | 12° | vive, aplat clair imposé | `oklch(0.49 0.190 12)` | `oklch(0.75 0.149 12)` | `oklch(0.74 0.157 12)` | encre `--ink` |
 | 2 | Chanson & Pop francophone | `french-chanson-pop` | 328° | vive | `oklch(0.49 0.210 328)` | `oklch(0.75 0.180 328)` | `oklch(0.75 0.250 328)` | encre `--ink` |
 | 2 | Soul & Funk | `soul-funk` | 308° | vive | `oklch(0.49 0.210 308)` | `oklch(0.75 0.163 308)` | `oklch(0.58 0.288 308)` | blanc `--on-fc` |
 | 2 | Hip-Hop, Rap, R&B | `hip-hop-rap-rnb` | 55° | ton « brown » | `oklch(.44 .09 55)` | `oklch(.76 .08 60)` | `oklch(.45 .095 55)` | blanc `--on-fc` |
@@ -151,7 +152,8 @@ Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 | 3 | Amérique latine | `latin-america` | 165° | vive | `oklch(0.49 0.100 165)` | `oklch(0.75 0.153 165)` | `oklch(0.74 0.150 165)` | encre `--ink` |
 | 3 | Afrique | `africa` | 146° | vive | `oklch(0.49 0.145 146)` | `oklch(0.75 0.180 146)` | `oklch(0.7 0.150 146)` | encre `--ink` |
 | 3 | Moyen-Orient, Maghreb & Asie | `middle-east-maghreb-asia` | 195° | ton « petrol » | `oklch(.45 .08 195)` | `oklch(.80 .08 195)` | `oklch(.45 .085 195)` | blanc `--on-fc` |
-| 3 | Musiques d'Europe | `european-music` | 212° | vive | `oklch(0.49 0.083 212)` | `oklch(0.75 0.127 212)` | `oklch(0.8 0.135 212)` | encre `--ink` |
+| 3 | Europe de l'Ouest & du Nord | `western-northern-europe` | 212° | vive | `oklch(0.49 0.083 212)` | `oklch(0.75 0.127 212)` | `oklch(0.8 0.135 212)` | encre `--ink` |
+| 3 | Europe de l'Est & Balkans | `eastern-europe-balkans` | 234° | vive | `oklch(0.49 0.099 234)` | `oklch(0.75 0.148 234)` | `oklch(0.74 0.150 234)` | encre `--ink` |
 | 3 | Classique moderne, Expérimental & BO | `modern-classical-experimental` | 0° | ton « grey » | `oklch(.47 0 0)` | `oklch(.77 0 0)` | `oklch(.53 0 0)` | blanc `--on-fc` |
 | 3 | Musique classique | `classical-music` | 80° | ton « ivory » | `oklch(.50 .045 80)` | `oklch(.88 .035 80)` | `oklch(.84 .06 80)` (sombre : `oklch(.88 .035 80)`) | foncé `--ink` |
 ## Typographie
