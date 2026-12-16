@@ -324,6 +324,11 @@ class Classements(unittest.TestCase):
         subs = [{"name": "Juste", "artists": ["x"] * 29}, {"name": "Trop", "artists": ["x"] * 30}]
         self.assertEqual(build.crowded(subs), ["Trop (30)"])
 
+    def test_familles_de_moins_de_50_sous_genres(self):
+        # 49 sous-genres au plus par famille : 50 ne passe pas
+        fams = [{"name": n, "subs": ["x"] * k} for n, k in (("Juste", 49), ("Trop", 50))]
+        self.assertEqual(build.crowded_families(fams), ["Trop (50)"])
+
     def test_albums_legers_a_la_suite_coupes_a_la_centaine(self):
         e = self.e
         # 249 albums cités une fois (positions 1 à 249) et un album cité deux fois, loin : 250 albums, 200 gardés

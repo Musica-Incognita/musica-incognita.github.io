@@ -85,7 +85,7 @@ RateYourMusic could not be used: the site blocks all automated access (do not tr
 
 ## Seed format
 
-One file per family, `data/seeds/NN_<family>.txt` (`01_rock.txt` … `21_classical-music.txt`, named after the id), in the order of the
+One file per family, `data/seeds/NN_<family>.txt` (`01_rock.txt` … `23_classical-music.txt`, named after the id), in the order of the
 families; `00_familles.txt` sets that order (place on the home page, colour) and each family's English id. Files are read in alphabetical order.
 The order of the `##` blocks in a file is the order of the family's subgenres on the site (by lineage and by period; on the home page cards, by number of artists); the
 order of the lines in a block is the order of its artists (definitions and `@` references mixed). The seeds are written in
@@ -168,13 +168,19 @@ them.
   A band known to have at least one woman and one man is `fx`. A trans woman is coded `f`, a trans man `m`. The artist is
   classified, not the character: a virtual band by its real members (Gorillaz), a drag artist by their own gender (Verka
   Serduchka, Big Freedia).
-- **Fewer than 30 artists per subgenre** (the user's rule, since version 3.4.0; 40 in 3.3.0): the site aims for discovery, not for
-  completeness. A subgenre that reaches 30 artists is either reduced to its major artists (by limiting what is taken from
+- **Broad rather than deep**: the site exists to discover subgenres. It covers as many subgenres and countries as
+  possible, without going very deep into each one: **10 to 15 artists** per subgenre is the right size, with 2 or 3 albums
+  each. 20 to 25 can be justified for a major genre, but must stay the exception; a small scene with 5 good artists
+  deserves its subgenre. A name such as “Pop & rock of <country>” is a country, not a style: as soon as it grows, look for
+  the real scenes in it (period, movement, language, style) and split it, rather than cutting artists.
+- **29 artists at most per subgenre** (the user's rule, since version 3.4.0): a ceiling, not a target. A subgenre that reaches 30 artists is either reduced to its major artists (by limiting what is taken from
   a ranking or a list: `keep_top`, `keep_albums`), or split (by period, by scene, by style). The limit is `SUB_LIMIT` in
   `build.py`; `check.py` fails if a subgenre reaches it. An artist cited with `@` counts in each of their subgenres.
+- **49 subgenres at most per family** (the user's rule, since version 3.5.0; `FAM_LIMIT` in `build.py`, checked by `check.py`): a
+  family that reaches 50 gives subgenres to a neighbouring family, preferably a smaller one where some of their artists already are, or is split.
 - **Adding or removing an artist**: five questions, on the database as it is that day. When in doubt: do not add, and
   remove only if room is needed.
-  1. Does the subgenre have room, and does the artist bring something it lacks (country, period, style, women)?
+  1. Does the subgenre have room (beyond 15 artists, a good reason is needed), and does the artist bring something it lacks (country, period, style, women)?
   2. How important are they to the scene (place in the rankings, founding role)?
   3. How well known are they (number of Wikipedia languages of their Wikidata item)?
   4. Are they linked to artists already present (band, members, family), or already represented by their band?
@@ -211,7 +217,12 @@ The seeds were first written in waves of additions, one file per wave; they have
 - **Sleep Token (2026-12-15)**: added to “Progressive metal & djent” by the user's editorial choice; cited by no ranking of the site. Its members are masked and anonymous: composition left unverified.
 - **Hard rock & Heavy metal, a family of its own (2026-12-15)**: what descends directly from 1970s hard rock (hard rock, heavy metal, glam, power, shred, doom, stoner). Thrash and everything that comes from it, sludge, death-doom and the hybrids (nu metal, metalcore, progressive…) stay in Metal, which keeps its name: “extreme metal” would be wrong for a third of it.
 - **Hip-Hop, Rap, R&B, a single family (2026-12-15)**: no boundary to draw between hip-hop and rap, nor by period or country. Order of its subgenres: American hip-hop, French-language rap, rap from other countries, then R&B from new jack swing on. Neo-soul and everything before it stay in Soul & Funk.
-- **Family names**: when a name brings several styles together, each one takes a capital letter, in every language (“Country & Folk”, “Hard rock & Heavy metal”); “Drum & bass” is a single style. Subgenre names keep a capital on the first word only.
+- **Splits for 3.5.0 (2026-12-16)**: 35 catch-all subgenres, most of them “pop & rock of <country>”, become 95 scenes, by period and by style (Norway: “Norwegian-language rock” and “Norwegian indie & alternative”); some scenes cross borders (visa in Sweden and Norway, kleinkunst in the Netherlands and Flanders, rap from Eastern Europe). Artists better placed elsewhere moved: Jaga Jazzist to “Downtempo & nu jazz”, Radka Toneff and Supersilent to “European jazz & ECM”, Zeki Müren to Persian & Ottoman art music, Shonen Knife to “Japanese punk”. 12 artists cited by no ranking removed, mostly solo careers of musicians represented by their band; Jean-Louis Aubert kept at the user's request.
+- **Western & Northern Europe, Eastern Europe & Balkans, Asian pop (2026-12-16)**: European music, 61 subgenres after the splits, is cut in two; Greece goes with the Balkans, klezmer with Eastern Europe. Asian pop gathers the pop, rock and indie of East and South-East Asia (K-pop, J-pop, Mandopop, V-pop…), taken out of Pop; traditional music and older song (enka, dangdut, luk thung) stay in Middle East, Maghreb & Asia.
+- **Small scenes completed (2026-12-16)**: 126 artists added to 31 subgenres, most of them born from the splits, to bring them towards ten artists (Swedish progg from 3 to 10, Japanese folk from 3 to 11, ex-Yugoslav rock & pop from 5 to 12); chosen for their role in the scene, not from a ranking. Identity, albums and years checked on MusicBrainz; titles in other scripts are romanised and often not matched there. The Matadors (Czechoslovakia) and Liberato, not found on MusicBrainz, were not added.
+- **Rock relieved of seven subgenres (2026-12-16)**: grunge and post-grunge, heirs to 1970s hard rock as much as to punk, join “Hard rock, Heavy metal & Grunge” (formerly “Hard rock & Heavy metal”); new wave goes to Punk after post-punk, industrial rock to Metal, Celtic rock to Country & Folk, piano rock and 1990s women singer-songwriters to Pop, where the other singer-songwriters already were. Jazz-rock, 60s garage rock, power pop, funk rock and zeuhl stay in Rock. Splitting Rock in two (alternative and indie apart) was considered and not retained.
+- **Electronic and Hip-Hop, Rap, R&B relieved of six subgenres (2026-12-16)**: wonky & glitch hop goes to Bass music, Balkan electronic to Eastern Europe & Balkans, dark ambient and plunderphonics to Modern classical, Experimental & Soundtracks, hi-NRG to Soul & Funk after disco, eurobeat to Pop. R&B and national rap scenes stay with rap. Twee pop & C86 stays in Pop, at the user's request.
+- **Family names**: when a name brings several styles together, each one takes a capital letter, in every language (“Country & Folk”, “Hard rock, Heavy metal & Grunge”); “Drum & bass” is a single style. Subgenre names keep a capital on the first word only.
 - **Long national lists (2026-12-14)**: the site aims for about ten artists per subgenre, not for completeness. For Rolling Stone Indonesia (150 albums), only artists ranked 20th or better, or cited for at least 2 albums, must have a page (`keep_top`, `keep_albums`): 85 artists removed from “Indonesian pop & rock”, 25 kept. The other entries only count for an artist of that country (`country`) who already has a page: a namesake does not receive their albums (`major_entries()` in `build.py`).
 - **Pop by decade (2026-12-14)**: “Pop 2000-2025” (68 artists) split into 90s, 2000s, 2010s and 2020s pop. An artist gets a single decade, that of the featured album; only major pop artists get several, with a different album each time (`@Artist : Album`). “90s pop” draws on artists already present in other subgenres. 13 minor solo careers of band members removed.
 - **Singer-songwriters by period (2026-12-14)**: “Pop & rock singer-songwriters (80s-2020s)” (45 artists) split into 80s, 90s and 2000-2025, a single subgenre per artist, based on the featured album. John Prine, Joan Armatrading and Marianne Faithfull move to “70s singer-songwriters”; Jeff Buckley and Elliott Smith leave “Women singer-songwriters in rock (90s)”, reserved for women, for the 90s; David Knopfler, SuperHeavy, Rob Thomas and Mary Lambert removed.
@@ -291,7 +302,7 @@ In `data/reports/`, versioned so that changes can be followed from one update to
 | `verification-report.tsv` | `enrich.py` | Albums not found, country or gender that differ according to MusicBrainz | To be examined case by case |
 
 `check.py` (even with `--static`, so on every deployment) also rejects: a ranking album missing from its artist page, an
-artist without an album, a subgenre of 30 artists or more, a ranking credit without an artist page (apart from
+artist without an album, a subgenre of 30 artists or more, a family of 50 subgenres or more, a ranking credit without an artist page (apart from
 compilations), a missing English translation of a country or ranking. `python3 scripts/make.py check` also checks the interface and the built site (tokens, files, one
 page per address, rendering compared with the last commit).
 

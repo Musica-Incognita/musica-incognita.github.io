@@ -120,7 +120,7 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
 - Même fond et même contour que les boutons, hauteur `--control-h` (`.sz-sm` dans le tiroir « Paramètres »), Inter 500 `--t-sm`,
   approche 0,04 em. Thème (`#themesw` : « Auto », « Clair », « Sombre ») ; langue (`#langsw` : un bouton par langue,
   code en capitales « EN », « FR », nom de la langue au survol, généré par `app.js` depuis la liste des langues ;
-  au-delà de cinq ou six langues, à remplacer par une liste dans le menu). Tri des albums d'un sous-genre (`#discSort`, `.sz-sm`).
+  au-delà de cinq ou six langues, à remplacer par une liste dans le menu). Tri des albums d'un sous-genre (`#discSort`, `.sz-sm`) et des cartes de famille (`#homeSort`, `.sz-sm`).
 - Bouton actif : fond `--fg`, texte `--bg` (pilule pleine). Inactif : `--mut`, `--fg` au survol.
 
 ### Tiroir « Paramètres » `.setmenu`
@@ -255,7 +255,7 @@ Variantes :
 ## Cartes de famille `.portal` (accueil)
 - Couleur donnée par l'attribut `data-fam="<famille>"` (règles générées, voir [foundations.fr.md](foundations.fr.md#couleurs-de-famille)).
 - Rayon `--r-md`, coins coupés ; fond `--f-2` (deux niveaux au-dessus de la page).
-- **Titre** `h4` : bande pleine `--fs`, Archivo 700 `--t-lg` / `--lh-card`, texte `--on-fs` ; nombre de styles à droite (Inter 400 `--t-sm`).
+- **Titre** `h4` : bande pleine `--fs`, Archivo 700 `--t-lg` / `--lh-card`, texte `--on-fs` ; dessous, nombre de sous-genres et nombre d'artistes séparés par un tiret (Inter 400 `--t-sm`), les mêmes que dans le bandeau de la page de la famille.
 - **Corps** : sous-genres en liste en ligne sans pastille (`--t-sm`, `--fg`, couleur de la famille au survol), chacun
   suivi de son nombre d'artistes en `<small>`, du plus au moins fourni, puis par ordre alphabétique (`bySize()`).
 - Coupé à trois lignes (`.clip`, `--tile-lines`) avec « Afficher tout » ; la carte s'agrandit sans changer de colonne.

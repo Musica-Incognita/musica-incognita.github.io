@@ -20,6 +20,7 @@ HOME, GENRE, ARTIST, RANKING = "/", "/subgenre/british-invasion/", "/artist/the-
 CAPTURES = [
     (REF + "web-home.png", HOME, 1400, 1100, "light", None),
     (REF + "web-home-dark.png", HOME, 1400, 1100, "dark", None),
+    (REF + "web-home-by-artists.png", HOME, 1400, 1100, "light", "#homeSort [data-v=artists]"),
     (REF + "web-family.png", "/family/rock/", 1400, 1100, "light", None),
     (REF + "web-subgenre.png", GENRE, 1400, 1100, "light", None),
     (REF + "web-artist.png", ARTIST, 1400, 1000, "light", None),

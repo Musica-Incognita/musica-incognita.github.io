@@ -33,6 +33,10 @@
   "q": "Q132658855",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
+ "alexander-galich": {
+  "mbid": "39cf32bd-e869-4baa-a225-3b1d21215aec",
+  "note": "non trouvé par la recherche (autre écriture ou ancien pays sur MusicBrainz)"
+ },
  "anohni": {
   "mbid": "91b67275-db2c-4fc2-b51f-82978aeb5c41",
   "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
@@ -40,6 +44,10 @@
  "anri": {
   "q": "Q2761128",
   "note": "élément Wikidata vérifié : nature, année ou homonyme"
+ },
+ "arkady-severny": {
+  "mbid": "1e60378a-c8c7-43a3-93b0-aad73a26d0e4",
+  "note": "non trouvé par la recherche (autre écriture ou ancien pays sur MusicBrainz)"
  },
  "art-blakey-and-the-jazz-messengers": {
   "members": ["keith-jarrett"],
@@ -98,9 +106,9 @@
   "q": "Q282104",
   "note": "élément Wikidata vérifié : nature, année ou homonyme"
  },
- "big-bang-no": {
-  "q": "Q858375",
-  "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ "bijelo-dugme": {
+  "mbid": "759ed502-d127-4ca0-902f-465efb9e104b",
+  "note": "non trouvé par la recherche (autre écriture ou ancien pays sur MusicBrainz)"
  },
  "bill-evans-trio": {
   "q": "Q208205",
@@ -256,6 +264,10 @@
   "comp": "",
   "note": "article du meneur, Darcy James Argue : le groupe n'en a pas ; composition du groupe non vérifiée (pas celle du meneur)"
  },
+ "david-tao": {
+  "mbid": "38fe7fb3-2bde-4672-8016-2ba6f7d1808f",
+  "note": "non trouvé par la recherche (autre écriture ou ancien pays sur MusicBrainz)"
+ },
  "deep-purple": {
   "not_members": ["joe-satriani"],
   "note": "Joe Satriani : remplaçant sur la tournée de 1993-1994, aucun album enregistré avec le groupe"
@@ -372,6 +384,10 @@
   "q": "Q18645820",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
  },
+ "gerhard-gundermann": {
+  "mbid": "4fd3d905-8324-40b0-bc25-d8a666d67793",
+  "note": "non trouvé par la recherche (autre écriture ou ancien pays sur MusicBrainz)"
+ },
  "god-bless": {
   "members": ["yockie-soerjoprajogo"],
   "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
@@ -450,6 +466,10 @@
  "i": {
   "mbid": null,
   "note": "supergroupe norvégien (Abbath) : la recherche ne renvoie que des homonymes (I†† …)"
+ },
+ "idoli": {
+  "mbid": "898b3a0b-4b34-4918-9722-d650e2d57d56",
+  "note": "non trouvé par la recherche (autre écriture ou ancien pays sur MusicBrainz)"
  },
  "idris-ackamoor-the-pyramids": {
   "q": "Q5989578",
@@ -563,6 +583,10 @@
   "q": "Q441805",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
  },
+ "labor-exchange-band": {
+  "mbid": "5a24e49a-433f-4ba4-a999-c0a6ac1768f4",
+  "note": "non trouvé par la recherche (autre écriture ou ancien pays sur MusicBrainz)"
+ },
  "lemchaheb": {
   "q": "Q3229309",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
@@ -643,6 +667,10 @@
   "q": "Q714325",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
  },
+ "mayday": {
+  "mbid": "e73ed332-bbde-4d69-87a9-250627ae0e29",
+  "note": "groupe taïwanais 五月天, non trouvé par la recherche (homonymes)"
+ },
  "megadeth": {
   "not_members": ["kerry-king"],
   "note": "Kerry King : quelques concerts à la formation du groupe, aucun album enregistré avec lui ; membre de Slayer"
@@ -721,6 +749,10 @@
  "nol": {
   "q": "Q4327165",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "novella-matveyeva": {
+  "mbid": "5ade49dd-519c-43ac-b11b-ba4f3ec6819c",
+  "note": "non trouvé par la recherche (autre écriture ou ancien pays sur MusicBrainz)"
  },
  "opera-ix": {
   "members": ["cadaveria"],
@@ -863,6 +895,10 @@
  "sally-nyolo": {
   "mbid": "424b6f2c-9cb8-40f6-9ee0-d03685659a2a",
   "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
+ },
+ "sarlo-akrobata": {
+  "mbid": "8617dcb3-1f9a-4c58-98f6-bac9724ba40f",
+  "note": "non trouvé par la recherche (autre écriture ou ancien pays sur MusicBrainz)"
  },
  "scandal": {
   "not_members": ["jon-bon-jovi"],
@@ -1040,6 +1076,10 @@
   "mbid": "b17172bf-041b-4c08-92bd-7ab0d93021be",
   "note": "Virgo Four, duo house de Chicago, auteur de « Virgo » (1989), pas Marshall Jefferson"
  },
+ "vladimir-vysotsky": {
+  "mbid": "ebe42a0b-6a6f-4eb6-b436-5c0f351d96f3",
+  "note": "non trouvé par la recherche (autre écriture ou ancien pays sur MusicBrainz)"
+ },
  "wawa-tw": {
   "q": "Q9358948",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
@@ -1059,6 +1099,10 @@
  "yellow-fang": {
   "q": "Q61996224",
   "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
+ },
+ "yuri-vizbor": {
+  "mbid": "b7d22e94-cdff-4139-bda9-2dceae4f0ffc",
+  "note": "non trouvé par la recherche (autre écriture ou ancien pays sur MusicBrainz)"
  },
  "zaiko-langa-langa": {
   "not_members": ["koffi-olomide"],

@@ -489,12 +489,20 @@ def major_entries(entries, artists, resolve, find):
     return [e for e in entries if keep(e)]
 
 
-SUB_LIMIT = 30  # un sous-genre a toujours moins de 30 artistes (règle depuis la 3.4.0, vérifiée par check.py)
+SUB_LIMIT = 30  # 29 artistes au plus par sous-genre (règle depuis la 3.4.0, vérifiée par check.py) : un plafond, la bonne taille est de 10 à 15
 
 
 def crowded(subgenres):
     """Sous-genres trop gros (SUB_LIMIT artistes ou plus) : à réduire aux artistes majeurs ou à découper."""
     return [f"{s['name']} ({len(s['artists'])})" for s in subgenres if len(s["artists"]) >= SUB_LIMIT]
+
+
+FAM_LIMIT = 50  # 49 sous-genres au plus par famille (règle depuis la 3.5.0, vérifiée par check.py)
+
+
+def crowded_families(families):
+    """Familles trop grosses (FAM_LIMIT sous-genres ou plus) : déplacer des sous-genres vers une famille voisine, ou la couper."""
+    return [f"{f['name']} ({len(f['subs'])})" for f in families if len(f["subs"]) >= FAM_LIMIT]
 
 
 MAX_ALBUMS = 5  # albums affichés par artiste au plus (cas des artistes à plusieurs albums classés)

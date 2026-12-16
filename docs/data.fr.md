@@ -85,7 +85,7 @@ RateYourMusic n'a pas pu être utilisé : le site bloque tout accès automatisé
 
 ## Format des seeds
 
-Un fichier par famille, `data/seeds/NN_<famille>.txt` (`01_rock.txt` … `21_classical-music.txt`, nommés d'après l'identifiant), dans l'ordre des
+Un fichier par famille, `data/seeds/NN_<famille>.txt` (`01_rock.txt` … `23_classical-music.txt`, nommés d'après l'identifiant), dans l'ordre des
 familles ; `00_familles.txt` fixe cet ordre (place à l'accueil, couleur) et l'identifiant anglais de chaque famille. Les fichiers sont lus dans l'ordre alphabétique.
 L'ordre des blocs `##` d'un fichier est celui des sous-genres de la famille sur le site (par filiation et par époque ; dans les tuiles de l'accueil, par nombre d'artistes),
 l'ordre des lignes d'un bloc celui de ses artistes (définitions et références `@` mêlées). Exemple :
@@ -170,14 +170,20 @@ citent par `@Artiste`, dans leur propre famille. Les anciennes directives `# MOV
   Un groupe dont on sait qu'il compte au moins une femme et un homme est `fx`. Une femme trans est codée `f`, un
   homme trans `m`. On classe l'artiste, pas le personnage : un groupe virtuel selon ses membres réels
   (Gorillaz), une artiste de drag selon son propre genre (Verka Serduchka, Big Freedia).
-- **Moins de 30 artistes par sous-genre** (règle de l'utilisateur, depuis la version 3.4.0 ; 40 dans la 3.3.0) : le site vise la découverte,
-  pas l'exhaustivité. Un sous-genre qui atteint 30 artistes est soit réduit à ses artistes majeurs (en limitant ce qui est
+- **Large plutôt que profond** : le site sert à découvrir des sous-genres. Il couvre le plus possible de sous-genres et de
+  pays, sans aller très loin dans chacun : **10 à 15 artistes** par sous-genre, c'est la bonne taille, avec 2 ou 3 albums
+  chacun. 20 à 25 peuvent se justifier pour un genre majeur, mais doivent rester l'exception ; une petite scène de 5 bons
+  artistes mérite son sous-genre. Un nom comme « Pop & rock <pays> » désigne un pays, pas un style : dès qu'il grossit, y
+  chercher les vraies scènes (époque, mouvement, langue, style) et le découper, plutôt que de couper dans les artistes.
+- **29 artistes au plus par sous-genre** (règle de l'utilisateur, depuis la version 3.4.0) : un plafond, pas une cible. Un sous-genre qui atteint 30 artistes est soit réduit à ses artistes majeurs (en limitant ce qui est
   repris d'un classement ou d'une liste : `keep_top`, `keep_albums`), soit découpé (par période, par scène, par style). La
   limite est `SUB_LIMIT` dans `build.py` ; `check.py` échoue si un sous-genre l'atteint. Un artiste cité avec `@` compte
   dans chacun de ses sous-genres.
+- **49 sous-genres au plus par famille** (règle de l'utilisateur, depuis la version 3.5.0 ; `FAM_LIMIT` dans `build.py`, vérifié par `check.py`) :
+  une famille qui en atteint 50 cède des sous-genres à une famille voisine, de préférence plus petite et où sont déjà certains de leurs artistes, ou se coupe en deux.
 - **Ajouter ou retirer un artiste** : cinq questions, sur la base telle qu'elle est ce jour-là. Dans le doute : ne pas
   ajouter, et ne retirer que s'il faut de la place.
-  1. Le sous-genre a-t-il de la place, et l'artiste lui apporte-t-il quelque chose qui manque (pays, époque, style, femmes) ?
+  1. Le sous-genre a-t-il de la place (au-delà de 15 artistes, il faut une bonne raison), et l'artiste lui apporte-t-il quelque chose qui manque (pays, époque, style, femmes) ?
   2. Quelle est son importance dans la scène (place dans les classements, rôle fondateur) ?
   3. Quelle est sa notoriété (nombre de langues Wikipédia de son élément Wikidata) ?
   4. Est-il lié à des artistes déjà présents (groupe, membres, famille), ou déjà représenté par son groupe ?
@@ -215,7 +221,12 @@ depuis 2026-12 (l'historique reste dans git). Vagues successives :
 - **Sleep Token (2026-12-15)** : ajouté à « Metal progressif & djent » par choix éditorial de l'utilisateur ; cité par aucun classement du site. Ses membres sont masqués et anonymes : composition laissée non vérifiée.
 - **Hard rock & Heavy metal, une famille à part (2026-12-15)** : ce qui descend directement du hard rock des années 70 (hard rock, heavy metal, glam, power, shred, doom, stoner). Le thrash et tout ce qui en vient, le sludge, le death-doom et les hybrides (nu metal, metalcore, progressif…) restent dans Metal, qui garde son nom : « metal extrême » serait faux pour un tiers.
 - **Hip-Hop, Rap, R&B, une seule famille (2026-12-15)** : aucune limite à tracer entre hip-hop et rap, ni par époque ou par pays. Ordre de ses sous-genres : hip-hop américain, rap francophone, rap des autres pays, puis R&B à partir du new jack swing. La neo-soul et tout ce qui précède restent dans Soul & Funk.
-- **Noms de familles** : quand un nom réunit plusieurs styles, chacun prend une majuscule, dans chaque langue (« Country & Folk », « Hard rock & Heavy metal ») ; « Drum & bass » est un seul style. Les noms de sous-genres ne gardent la majuscule qu'au premier mot.
+- **Découpages de la 3.5.0 (2026-12-16)** : 35 sous-genres fourre-tout, pour la plupart « pop & rock de <pays> », deviennent 95 scènes, par période et par style (Norvège : « Rock chanté en norvégien » et « Indie & alternatif norvégien ») ; certaines scènes passent les frontières (visa en Suède et en Norvège, kleinkunst aux Pays-Bas et en Flandre, rap d'Europe de l'Est). Des artistes mieux à leur place ailleurs ont été déplacés : Jaga Jazzist dans « Downtempo & nu jazz », Radka Toneff et Supersilent dans « Jazz européen & ECM », Zeki Müren dans les musiques savantes persane & ottomane, Shonen Knife dans « Punk japonais ». 12 artistes cités par aucun classement retirés, surtout des carrières solo de musiciens représentés par leur groupe ; Jean-Louis Aubert gardé à la demande de l'utilisateur.
+- **Europe de l'Ouest & du Nord, Europe de l'Est & Balkans, Pop asiatique (2026-12-16)** : les musiques d'Europe, 61 sous-genres après les découpages, sont coupées en deux ; la Grèce va avec les Balkans, le klezmer avec l'Europe de l'Est. Pop asiatique réunit la pop, le rock et l'indie d'Asie de l'Est et du Sud-Est (K-pop, J-pop, mandopop, V-pop…), sortis de Pop ; les musiques traditionnelles et la chanson plus ancienne (enka, dangdut, luk thung) restent dans Moyen-Orient, Maghreb & Asie.
+- **Petites scènes complétées (2026-12-16)** : 126 artistes ajoutés à 31 sous-genres, pour la plupart nés des découpages, pour les rapprocher de la dizaine (progg suédois de 3 à 10, folk japonais de 3 à 11, rock & pop d'ex-Yougoslavie de 5 à 12) ; choisis pour leur rôle dans la scène, pas d'après un classement. Identité, albums et années vérifiés sur MusicBrainz ; les titres d'autres écritures sont en caractères latins et souvent non rapprochés. The Matadors (Tchécoslovaquie) et Liberato, introuvables sur MusicBrainz, n'ont pas été ajoutés.
+- **Rock allégé de sept sous-genres (2026-12-16)** : grunge et post-grunge, héritiers du hard rock des années 70 autant que du punk, rejoignent « Hard rock, Heavy metal & Grunge » (avant, « Hard rock & Heavy metal ») ; la new wave va dans Punk après le post-punk, le rock industriel dans Metal, le rock celtique dans Country & Folk, le piano rock et les auteures-compositrices des années 90 dans Pop, où étaient déjà les autres singer-songwriters. Jazz-rock, garage rock 60s, power pop, funk rock et zeuhl restent dans Rock. Couper Rock en deux (alternatif et indie à part) a été envisagé, sans suite.
+- **Électronique et Hip-Hop, Rap, R&B allégés de six sous-genres (2026-12-16)** : wonky & glitch hop va dans Bass music, l'électro balkanique dans Europe de l'Est & Balkans, dark ambient et plunderphonics dans Classique moderne, Expérimental & BO, la hi-NRG dans Soul & Funk après le disco, l'eurobeat dans Pop. Le R&B et les raps nationaux restent avec le rap. Twee pop & C86 reste dans Pop, à la demande de l'utilisateur.
+- **Noms de familles** : quand un nom réunit plusieurs styles, chacun prend une majuscule, dans chaque langue (« Country & Folk », « Hard rock, Heavy metal & Grunge ») ; « Drum & bass » est un seul style. Les noms de sous-genres ne gardent la majuscule qu'au premier mot.
 - **Longues listes nationales (2026-12-14)** : le site vise une dizaine d'artistes par sous-genre, pas l'exhaustivité. Pour Rolling Stone Indonesia (150 albums), seuls les artistes classés 20e ou mieux, ou cités pour au moins 2 albums, doivent avoir une fiche (`keep_top`, `keep_albums`) : 85 artistes de « Pop & rock indonésiens » retirés, 25 gardés. Les autres entrées ne comptent que pour un artiste du pays (`country`) qui a déjà sa fiche : un homonyme ne reçoit pas leurs albums (`major_entries()` dans `build.py`).
 - **Pop par décennie (2026-12-14)** : « Pop 2000-2025 » (68 artistes) découpée en Pop 90s, 2000s, 2010s et 2020s. Un artiste n'y a qu'une décennie, celle de l'album mis en avant ; seuls les artistes pop majeurs en ont plusieurs, avec un autre album à chaque fois (`@Artiste : Album`). « Pop 90s » reprend des artistes déjà présents dans d'autres sous-genres. 13 carrières solo mineures de membres de groupes retirées.
 - **Singer-songwriters par période (2026-12-14)** : « Singer-songwriters pop & rock (80s-2020s) » (45 artistes) découpé en 80s, 90s et 2000-2025, un seul sous-genre par artiste, selon l'album mis en avant. John Prine, Joan Armatrading et Marianne Faithfull passent dans « Singer-songwriters 70s » ; Jeff Buckley et Elliott Smith quittent « Auteures-compositrices rock (90s) », réservé aux femmes, pour les 90s ; David Knopfler, SuperHeavy, Rob Thomas et Mary Lambert retirés.
@@ -296,7 +307,7 @@ Dans `data/reports/`, versionnés pour suivre leur évolution d'une mise à jour
 | `verification-report.tsv` | `enrich.py` | Albums introuvables, pays ou genre divergents d'après MusicBrainz | À examiner au cas par cas |
 
 `check.py` (même en `--static`, donc à chaque déploiement) refuse aussi : un album du classement absent de sa fiche, un
-artiste sans album, un sous-genre de 30 artistes ou plus, un crédit de classement sans fiche (hors compilations), une
+artiste sans album, un sous-genre de 30 artistes ou plus, une famille de 50 sous-genres ou plus, un crédit de classement sans fiche (hors compilations), une
 traduction anglaise de pays ou de classement manquante. `python3 scripts/make.py check` vérifie en plus l'interface et le site construit (tokens, fichiers, une page par
 adresse, rendu comparé au dernier commit).
 

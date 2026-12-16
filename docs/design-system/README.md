@@ -55,6 +55,7 @@ home page, without scrolling:
 | File | Address | Size | Theme |
 |---|---|---|---|
 | `web-home.png`, `web-home-dark.png` | `/` | 1400 × 1100 | light, dark |
+| `web-home-by-artists.png` | `/`, sorted by number of artists | 1400 × 1100 | light |
 | `web-family.png` | `/family/rock/` | 1400 × 1100 | light |
 | `web-subgenre.png` | `/subgenre/british-invasion/` | 1400 × 1100 | light |
 | `web-artist.png`, `web-artist-dark.png` | `/artist/the-beatles/` | 1400 × 1000 | light, dark |

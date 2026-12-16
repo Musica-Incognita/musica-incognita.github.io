@@ -22,7 +22,7 @@ référence) et en français (`X.fr.md`), ce fichier et les skills compris (voir
   langue chacun), `404.html` (même
   gabarit ; `notFound()` dans `app.js`, classe `p404` : en-tête complet, sans la colonne des filtres) et le catalogue `docs/design-system/catalogue.html` (`scripts/catalogue.py`).
   `src/index.html` est le gabarit de toutes les pages : `pages()` dans `build.py` écrit une page par adresse
-  (accueil, `/family/<famille>/`, `/subgenre/<sous-genre>/`, `/artist/<artiste>/`, `/ranking/`, `/map/`, `/about/`, `/api/` : environ 6 450)
+  (accueil, `/family/<famille>/`, `/subgenre/<sous-genre>/`, `/artist/<artiste>/`, `/ranking/`, `/map/`, `/about/`, `/api/` : environ 6 650)
   avec titre, description et image d'aperçu dans la langue par défaut, l'anglais (marqueurs `__TITLE__`, `__OGTITLE__`, `__DESC__`, `__URL__`,
   `__IMAGE__`, `__IMAGEALT__` ; chemins absolus partout), plus `robots.txt`.
   Pas d'indexation par les moteurs de recherche (choix de l'utilisateur) : `robots.txt` exclut leurs robots
@@ -81,9 +81,13 @@ ne pas oublier :
 - Jamais de single : « album » veut dire album studio, live, EP, compilation ou bande originale. Un artiste connu par un
   single a l'album ou l'EP qui le contient, sinon une compilation de l'artiste ; vérifier la nature sur MusicBrainz
   (ou Discogs) avant d'ajouter un titre.
-- Chaque sous-genre DOIT avoir moins de 30 artistes (règle de l'utilisateur, depuis la 3.4.0 ; `SUB_LIMIT` dans `build.py`,
+- Large plutôt que profond (intention de l'utilisateur) : le plus possible de sous-genres et de pays, 10 à 15 artistes dans
+  chacun ; 20 à 25 reste l'exception. Un fourre-tout par pays (« Pop & rock <pays> ») se découpe en vraies scènes.
+- Chaque sous-genre DOIT avoir 29 artistes au plus : un plafond, pas une cible (règle de l'utilisateur, depuis la 3.4.0 ; `SUB_LIMIT` dans `build.py`,
   `check.py` échoue sinon) : limiter ce qui est repris d'un classement ou d'une liste (`keep_top`, `keep_albums` dans
   `data/chart-lists.json`), ou découper un sous-genre qui devient trop gros. Ne jamais relever la limite.
+- Chaque famille DOIT avoir 49 sous-genres au plus (règle de l'utilisateur, depuis la 3.5.0 ; `FAM_LIMIT` dans `build.py`, `check.py` échoue sinon) :
+  déplacer des sous-genres vers une famille voisine, ou la couper en deux. Ne jamais relever la limite.
 - Ajouter ou retirer un artiste : se poser les cinq questions de `docs/data.fr.md` (« Conventions » : place et apport,
   importance, notoriété, liens, intérêt pour la découverte) sur la base actuelle. Dans le doute, ne pas ajouter ; ne retirer
   que s'il faut de la place.

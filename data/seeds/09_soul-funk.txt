@@ -192,6 +192,14 @@ Diana Ross | US | f | Diana (1980); The Boss (1979)
 Patrick Cowley | US | | Menergy (1981); Mind Warp (1982)
 Loleatta Holloway | US | f | Loleatta (1976); Queen of the Night (1978)
 
+## Hi-NRG | hi-nrg | 1978-1985 | Disco accélérée, basses octaviées et synthés : la musique des clubs gays du début des années 80.
+@Sylvester
+@Patrick Cowley
+@Bronski Beat
+Miquel Brown | US | f | Manpower (1983)
+Hazell Dean | GB | f | Heart First (1984)
+Evelyn Thomas | US | f | High Energy (1984)
+
 ## Quiet storm & boogie | quiet-storm-boogie | 1975-1992 | R&B adulte et velouté, puis le groove synthétique post-disco.
 @Sade
 @Whitney Houston

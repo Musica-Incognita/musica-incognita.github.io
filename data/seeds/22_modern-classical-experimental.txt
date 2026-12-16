@@ -20,6 +20,14 @@ Morton Subotnick | US | | * solo
 White Noise | GB | fx | * groupe
 David Behrman | US | | * solo
 
+## Plunderphonics & sound collage | plunderphonics-sound-collage | 1987-2010 | La musique faite de musiques : échantillons, collages et détournements, du manifeste d'Oswald aux mash-ups.
+@Girl Talk
+@The Avalanches
+@The Books
+Negativland | US | m | Escape from Noise (1987)
+John Oswald | CA | | Plunderphonic (1989)
+Jason Forrest | US | | * solo
+
 ## Musique contemporaine & avant-garde | contemporary-avant-garde | 1959-1989 | La musique savante de l'après-guerre : hasard, masses sonores, piano mécanique et écoute profonde.
 @Pauline Oliveros
 @Meredith Monk
@@ -52,6 +60,7 @@ Max Richter | DE | m | The Blue Notebooks (2004); Sleep (2015); Memoryhouse (200
 Jóhann Jóhannsson | IS | | Orphée (2016); Fordlândia (2008); IBM 1401, a User's Manual (2006)
 Nils Frahm | DE | | Spaces (2013, live); Felt (2011); All Melody (2018)
 Ólafur Arnalds | IS | | ...And They Have Escaped the Weight of Darkness (2010); re:member (2018)
+Lubomyr Melnyk | UA | m | Corollaries (2013)
 Hildur Guðnadóttir | IS | f | Saman (2014); Chernobyl (2019, BO); Joker (2019, BO)
 Ludovico Einaudi | IT | | I Giorni (2001); Divenire (2006); Nightbook (2009)
 Anna Meredith | GB | f | Varmints (2016); Fibs (2019)
@@ -98,6 +107,15 @@ Lucrecia Dalt | CO | f | ¡Ay! (2022); Anticlines (2018)
 Keith Fullerton Whitman | US | | * solo
 Folke Rabe | SE | | * solo
 Windy & Carl | US | | * groupe
+
+## Dark ambient | dark-ambient | 1990-2005 | Nappes caverneuses, grondements et silences : l'ambient tourné vers l'ombre, le rituel et l'abîme.
+@Lustmord
+Thomas Köner | DE | | Permafrost (1993)
+Raison d'être | SE | m | In Sadness, Silence and Solitude (1997)
+Sleep Research Facility | GB | | Nostromo (2001)
+Atrium Carceri | SE | | Cellblock (2003)
+Kammarheit | SE | | The Starwheel (2005)
+Deathprod | NO | | * solo
 
 ## Field recordings & paysages sonores | field-recordings-soundscapes | 1970-2010 | Le son du monde enregistré et composé : forêts, villes, rivières et vie sous l'eau.
 Luc Ferrari | FR | | Presque rien n° 1 (1970)

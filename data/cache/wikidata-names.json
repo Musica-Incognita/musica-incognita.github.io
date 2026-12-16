@@ -415,18 +415,6 @@
 },
 "year": 2006
 },
-"big-bang-no": {
-"cc": [
-"NO"
-],
-"human": false,
-"q": "Q858375",
-"sex": [],
-"wiki": {
-"en": "Bigbang (Norwegian band)"
-},
-"year": 1992
-},
 "bill-evans-trio": {
 "cc": [
 "US"
@@ -1281,6 +1269,20 @@
 "ko": "어떤날"
 },
 "year": 1984
+},
+"fakuta": {
+"cc": [
+"CL"
+],
+"human": true,
+"q": "Q133806652",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Fakuta"
+},
+"year": 1982
 },
 "fantastic-plastic-machine": {
 "cc": [
@@ -2827,6 +2829,18 @@
 },
 "year": 1978
 },
+"low-g": {
+"cc": [],
+"human": true,
+"q": "Q140277259",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Low G"
+},
+"year": 1997
+},
 "lsp": {
 "cc": [
 "BY"
@@ -3424,6 +3438,22 @@
 "ko": "노래를 찾는 사람들"
 },
 "year": null
+},
+"novella-matveyeva": {
+"cc": [
+"RU",
+"SU"
+],
+"human": true,
+"q": "Q842449",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Novella Matveyeva",
+"es": "Novella Matvéyeva"
+},
+"year": 1934
 },
 "opetaia-foa-i": {
 "cc": [

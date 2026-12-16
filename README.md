@@ -10,9 +10,9 @@ A static website for **discovering music styles**: for each precise subgenre (ju
 blackgaze…), the essential artists; for each artist, **the albums to start with** and **links to related artists and
 neighbouring scenes**.
 
-It is neither a player nor an exhaustive catalogue: it is a selection to browse (fewer than 30 artists per subgenre), with a “Listen” search link for every
+It is neither a player nor an exhaustive catalogue: it is a selection to browse, broad rather than deep (many subgenres and countries, usually 10 to 15 artists in each, never more than 29), with a “Listen” search link for every
 album (Tidal, Spotify, YouTube Music, Apple Music, Amazon Music or Deezer, chosen once and remembered, changeable in the settings).
-About 5,900 artists, 512 subgenres in 21 families, 184 countries; the interface is in English (by default), Spanish and
+About 6,000 artists, 572 subgenres in 23 families, 184 countries; the interface is in English (by default), Spanish and
 French.
 
 ## Using the site
@@ -31,7 +31,8 @@ preview when the link is shared.
   from the oldest or the newest.
 - **Artist page**: the albums to start with (1 to 5, depending on the discography and ranked albums; more if the artist has more albums in the aggregate ranking), then related
   artists: the band and its members, relatives, artists from the same scene.
-- **Home page**: its band folds down to the key figures (triangle at the top right, or in the settings).
+- **Home page**: its band folds down to the key figures (triangle at the top right, or in the settings). Family cards are arranged by
+  kinship or sorted by number of artists.
 - **Settings** (gear): drawer with the theme, language, listening service and home page band, all remembered. On the first visit, the browser’s language, otherwise English;
   `?lang=en`, `?lang=es` or `?lang=fr` forces one.
 - **About** (`/about/`): sources, a link to every ranking, licenses, date of the data.

@@ -81,20 +81,21 @@ applyLang();
 const loadLang = l => window.MI_I18N[l] ? Promise.resolve() : new Promise((ok, ko) => {
   const e = document.createElement('script'); e.src = BOOT.langs[l].src; e.onload = ok; e.onerror = ko; document.head.append(e); });
 // une couleur par famille (intercalaires du bac à disques), reprise sur ses pages, pensée colonne par colonne :
-// 1re colonne, du rouge à l'indigo : rock rouge, hard rock & heavy metal bordeaux (entre le
+// 1re colonne, du rouge à l'indigo : rock rouge, hard rock, heavy metal & grunge bordeaux (entre le
 //   rouge et le noir), metal noir, punk orange, blues bleu, jazz indigo foncé (à mi-chemin du blues et de
 //   la soul), country & folk bleu jean ;
-// 2e colonne, rose, violet, marron et jaune : pop rose, chanson francophone magenta, soul & funk violet, électronique jaune, drum & bass jaune-vert,
-//   bass music olive, Hip-Hop, Rap, R&B marron ;
-// 3e colonne, du vert au turquoise : Afrique vert, Amérique latine émeraude, reggae turquoise, Europe bleu canard,
+// 2e colonne, marron, rose, violet et jaune : Hip-Hop, Rap, R&B marron, pop rose, pop asiatique rose corail, chanson francophone magenta, soul & funk violet, électronique jaune, drum & bass jaune-vert,
+//   bass music olive ;
+// 3e colonne, du vert au bleu azur : Afrique vert, Amérique latine émeraude, reggae turquoise, Europe de l'Ouest & du Nord bleu canard,
+//   Europe de l'Est & Balkans bleu azur,
 //   Moyen-Orient & Asie pétrole, classique moderne gris, musique classique beige.
 // tone : ton calculé (noir, bordeaux, marron, bleu jean, olive, pétrole, gris, beige) au lieu d'une couleur vive ; light : aplat clair imposé ;
 // l : clarté imposée (texte clair et aplat).
-const FAM_COLOR = { rock: { h: 25 }, 'hard-rock-heavy-metal': { h: 20, tone: 'burgundy' }, metal: { h: 0, tone: 'black' }, punk: { h: 50 }, 'country-folk': { h: 250, tone: 'denim' },
+const FAM_COLOR = { rock: { h: 25 }, 'hard-rock-heavy-metal-grunge': { h: 20, tone: 'burgundy' }, metal: { h: 0, tone: 'black' }, punk: { h: 50 }, 'country-folk': { h: 250, tone: 'denim' },
   'soul-funk': { h: 308 }, jazz: { h: 286, l: .42 }, blues: { h: 264 },
-  pop: { h: 352, light: true }, 'french-chanson-pop': { h: 328 }, electronic: { h: 95 }, 'drum-bass': { h: 112 },
+  pop: { h: 352, light: true }, 'asian-pop': { h: 12, light: true }, 'french-chanson-pop': { h: 328 }, electronic: { h: 95 }, 'drum-bass': { h: 112 },
   'bass-music': { h: 105, tone: 'olive' }, 'hip-hop-rap-rnb': { h: 55, tone: 'brown' },
-  africa: { h: 146 }, 'latin-america': { h: 165 }, 'reggae-caribbean': { h: 190 }, 'european-music': { h: 212 },
+  africa: { h: 146 }, 'latin-america': { h: 165 }, 'reggae-caribbean': { h: 190 }, 'western-northern-europe': { h: 212 }, 'eastern-europe-balkans': { h: 234 },
   'middle-east-maghreb-asia': { h: 195, tone: 'petrol' }, 'modern-classical-experimental': { h: 0, tone: 'grey' },
   'classical-music': { h: 80, tone: 'ivory' } };
 const FAMC = Object.fromEntries(DB.families.map((f, i) => [f.id, FAM_COLOR[f.id] || { h: (i * 137) % 360 }]));
@@ -115,7 +116,7 @@ const bestSolid = (h, l0, l1, ok, cap = 1) => { let best = null; for (let l = l0
 const solid = (h, preferLight) => { const green = h >= 120 && h <= 235, dark = bestSolid(h, .40, .60, y => 1.05 / (y + .05) >= 5), light = green ? bestSolid(h, .66, .80, y => (y + .05) / .0587 >= 7, .15) : bestSolid(h, .66, .90, y => (y + .05) / .0587 >= 7);
   const useLight = light && (preferLight || ((!dark || light.c >= .8 * dark.c) && !(h >= 240 && h <= 300)));
   const p = useLight ? light : dark; return { css: `oklch(${p.l} ${p.c.toFixed(3)} ${h})`, ink: useLight }; };
-// tons : noir (metal), bordeaux (hard rock & heavy metal : fonds un peu moins teintés, k), marron (Hip-Hop, Rap, R&B), bleu jean (country), olive (bass music), pétrole (Moyen-Orient), gris (classique moderne), beige (musique classique : aplat beige sous texte foncé, assez soutenu en clair pour se détacher du fond --f-2, texte et filets taupe) ; l'aplat noir s'éclaircit un peu en thème sombre pour rester visible
+// tons : noir (metal), bordeaux (hard rock, heavy metal & grunge : fonds un peu moins teintés, k), marron (Hip-Hop, Rap, R&B), bleu jean (country), olive (bass music), pétrole (Moyen-Orient), gris (classique moderne), beige (musique classique : aplat beige sous texte foncé, assez soutenu en clair pour se détacher du fond --f-2, texte et filets taupe) ; l'aplat noir s'éclaircit un peu en thème sombre pour rester visible
 const TONES = { black: h => ({ fcl: 'oklch(.30 0 0)', fcd: 'oklch(.84 0 0)', fsl: 'oklch(.20 0 0)', fsd: 'oklch(.34 0 0)' }),
   burgundy: h => ({ fcl: `oklch(.42 .155 ${h})`, fcd: `oklch(.75 .12 ${h})`, fsl: `oklch(.39 .148 ${h})`, fsd: `oklch(.41 .15 ${h})`, k: .75 }),
   grey: h => ({ fcl: 'oklch(.47 0 0)', fcd: 'oklch(.77 0 0)', fsl: 'oklch(.53 0 0)', fsd: 'oklch(.53 0 0)' }),
@@ -525,11 +526,11 @@ function apiPage() {
 }
 // cartes de familles : colonnes fixes, déplier une carte ne fait rien changer de colonne. Familles proches ensemble,
 // les plus grandes en tête, chaque famille satellite juste sous sa grande famille : guitares, blues, jazz et country,
-// puis pop, soul, rap et électronique, puis musiques du monde. La colonne du milieu est en deux groupes : sur trois colonnes, l'un sous
-// l'autre ; sur deux, pop, soul et rap finissent la première, l'électronique commence la seconde. Une famille absente de la table va à la fin.
-const FAM_COLS = [['rock', 'hard-rock-heavy-metal', 'metal', 'punk', 'blues', 'jazz', 'country-folk'],
-  ['pop', 'french-chanson-pop', 'soul-funk', 'hip-hop-rap-rnb'], ['electronic', 'drum-bass', 'bass-music'],
-  ['reggae-caribbean', 'latin-america', 'africa', 'middle-east-maghreb-asia', 'european-music', 'modern-classical-experimental', 'classical-music']];
+// puis rap, pop, soul et électronique, puis musiques du monde. La colonne du milieu est en deux groupes : sur trois colonnes, l'un sous
+// l'autre ; sur deux, rap, pop et soul finissent la première, l'électronique commence la seconde. Une famille absente de la table va à la fin.
+const FAM_COLS = [['rock', 'hard-rock-heavy-metal-grunge', 'metal', 'punk', 'blues', 'jazz', 'country-folk'],
+  ['hip-hop-rap-rnb', 'pop', 'asian-pop', 'french-chanson-pop', 'soul-funk'], ['electronic', 'drum-bass', 'bass-music'],
+  ['reggae-caribbean', 'latin-america', 'africa', 'middle-east-maghreb-asia', 'western-northern-europe', 'eastern-europe-balkans', 'modern-classical-experimental', 'classical-music']];
 // ---------- carte du monde (#/map) ----------
 // Fond : assets/world.js (scripts/worldmap.py : Natural Earth, projection Equal Earth), chargé à la première visite.
 // La carte est construite une fois (par langue), puis replacée dans chaque rendu : le zoom et la position restent,
@@ -761,14 +762,32 @@ function heroClick() {
 }
 // sous-genres d'une tuile : du plus au moins fourni en artistes, par ordre alphabétique (langue affichée) à égalité
 const bySize = ids => [...ids].sort((x, y) => S[y].artists.length - S[x].artists.length || S[x].name.localeCompare(S[y].name, LANG));
+const famSize = f => new Set(f.subs.flatMap(id => S[id].artists)).size;  // artistes de la famille, chacun compté une fois
+// tri des tuiles : par famille (colonnes fixes, FAM_COLS), ou de la plus à la moins fournie en artistes, alors
+// ligne par ligne (.flat) ; à égalité, le nombre de sous-genres tranche, puis l'ordre alphabétique. Les cartes sont déplacées, pas refaites : celles dépliées le restent.
+// Gardé pendant la visite
+let homeSort = 'family';
+function homeTiles() {
+  const cols = $('.cols'), sort = $('#homeSort'); if (!sort) return;
+  const tiles = [...cols.querySelectorAll('.portal')].map(el => ({ el, col: el.parentNode, f: F[el.dataset.fam] }));
+  const paint = () => {
+    const flat = homeSort === 'artists'; cols.classList.toggle('flat', flat);
+    if (flat) cols.append(...[...tiles].sort((a, b) => famSize(b.f) - famSize(a.f) || b.f.subs.length - a.f.subs.length || a.f.name.localeCompare(b.f.name, LANG)).map(t => t.el));
+    else tiles.forEach(t => t.col.append(t.el));
+    sort.querySelectorAll('button').forEach(b => { const on = b.dataset.v === homeSort; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); }); };
+  sort.onclick = e => { const v = e.target.closest('button')?.dataset.v; if (v) { homeSort = v; paint(); } };
+  paint();
+}
 function home() {
   if (anyFilter()) return results();
   const s = DB.stats;
   return `<section class="hero"><div class="hero-t" id="heroT"${heroOn ? '' : ' hidden'}><h2>${T('home.tagline')}</h2>
   <div><p>${T('home.intro')}</p>
   <p class="note">${T('home.note')}</p></div></div>
-  <div class="figs" tabindex="-1">${[[s.subgenres, 'home.fig_styles'], [s.artists, 'home.fig_artists'], [s.albums, 'home.fig_albums'], [s.countries, 'home.fig_countries']].map(([n, k]) => `<div><b>${num(n)}</b>${T(k, { n })}</div>`).join('')}<button class="btn ic sz-xs quiet" id="heroTgl" type="button" aria-controls="heroT"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 7l8 10H4z"/></svg></button></div></section>
-  <div class="fams"><div class="cols">${famCols().map(half => `<div class="half">${half.map(col => `<div class="col">${col.map(f => `<div class="portal" data-fam="${f.id}"><h4><a href="#/family/${f.id}">${esc(f.name)}<span>${T('common.n_styles', { n: f.subs.length })}</span></a></h4>
+  <div class="figs" tabindex="-1">${[[s.subgenres, 'home.fig_subgenres'], [s.artists, 'home.fig_artists'], [s.albums, 'home.fig_albums'], [s.countries, 'home.fig_countries']].map(([n, k]) => `<div><b>${num(n)}</b>${T(k, { n })}</div>`).join('')}<button class="btn ic sz-xs quiet" id="heroTgl" type="button" aria-controls="heroT"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 7l8 10H4z"/></svg></button></div></section>
+  <div class="fams"><div class="fams-h"><span class="hat" aria-hidden="true">${T('home.sort_by')}</span><div class="lsw sz-sm" id="homeSort" role="group" aria-label="${T('home.sort')}">
+    ${[['family', T('home.sort_family'), T('home.sort_family_hint')], ['artists', T('home.sort_artists'), T('home.sort_artists_hint')]]
+      .map(([v, n, t]) => `<button type="button" data-v="${v}" title="${t}">${n}</button>`).join('')}</div></div><div class="cols">${famCols().map(half => `<div class="half">${half.map(col => `<div class="col">${col.map(f => `<div class="portal" data-fam="${f.id}"><h4><a href="#/family/${f.id}">${esc(f.name)}<span>${T('common.n_subgenres', { n: f.subs.length })} - ${nArt(famSize(f))}</span></a></h4>
     <div class="clip">${inl(bySize(f.subs).map(id => `${sLink(id)} <small>${S[id].artists.length}</small>`))}</div></div>`).join('')}</div>`).join('')}</div>`).join('')}</div></div>`;
 }
 const RES_STEP = 300;  // artistes affichés par la recherche filtrée avant « Afficher la suite », et ajoutés à chaque clic
@@ -1059,6 +1078,7 @@ function render() {
   pgSize.disconnect(); DYN.textContent = '';
   pgSize.observe($('header')); const tl = $('.ph-t'); if (tl) pgSize.observe(tl);
   const ht = $('#heroTgl'); if (ht) { ht.onclick = heroClick; heroState(); }
+  homeTiles();
   if (w.querySelector('.pg')) ['.ph', '.foot'].forEach(x => pgSize.observe($('#main ' + x)));
   const sl = $('#simList'); if (sl) foldRows(sl, n => T('artist.show_more_artists', { n }));
   const famL = $('#famList'); if (famL) foldRows(famL, n => T('subgenre.show_more_subgenres', { n }));

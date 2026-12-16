@@ -2,8 +2,9 @@
  "_note": "English translations of family and subgenre names and descriptions (ids from data/db.json). Missing entries fall back to French.",
  "families": {
   "rock": "Rock",
-  "hard-rock-heavy-metal": "Hard rock & Heavy metal",
+  "hard-rock-heavy-metal-grunge": "Hard rock, Heavy metal & Grunge",
   "metal": "Metal",
+  "punk": "Punk",
   "electronic": "Electronic",
   "drum-bass": "Drum & bass",
   "bass-music": "Bass music",
@@ -13,20 +14,25 @@
   "blues": "Blues",
   "country-folk": "Country & Folk",
   "pop": "Pop",
+  "asian-pop": "Asian pop",
   "french-chanson-pop": "French chanson & Pop",
   "reggae-caribbean": "Reggae & Caribbean",
   "latin-america": "Latin America",
   "africa": "Africa",
   "middle-east-maghreb-asia": "Middle East, Maghreb & Asia",
+  "western-northern-europe": "Western & Northern Europe",
+  "eastern-europe-balkans": "Eastern Europe & Balkans",
   "modern-classical-experimental": "Modern classical, Experimental & Soundtracks",
-  "european-music": "European music",
-  "punk": "Punk",
   "classical-music": "Classical music"
  },
  "subgenres": {
   "rock-n-roll": [
    "Rock 'n' roll",
    "The foundations: electrified rhythm & blues, boogie guitar, teenage energy."
+  ],
+  "surf-rock": [
+   "Surf rock",
+   "Fender guitars drenched in reverb, tremolo and galloping drums: Californian instrumentals and their heirs."
   ],
   "british-invasion": [
    "British Invasion",
@@ -40,37 +46,49 @@
    "Psychedelic rock",
    "Saturated sounds, effects, long improvisations, counterculture."
   ],
-  "baroque-pop-sunshine-pop": [
-   "Baroque pop & sunshine pop",
-   "Orchestral pop, vocal harmonies, string and brass arrangements."
+  "acid-rock-raga-rock": [
+   "Acid rock & raga rock",
+   "Fuzzed guitars, long jams and sitar: psychedelia at its heaviest and most Eastern."
   ],
-  "folk-rock": [
-   "Folk rock",
-   "Folk gone electric: Rickenbacker guitars, harmonies, lyrics."
+  "jam-bands": [
+   "Jam bands",
+   "Live bands that improvise for hours: rock, bluegrass, funk and jazz mixed, with a devoted following."
   ],
-  "blues-rock": [
-   "Blues rock",
-   "Chicago blues played loud by British and American guitar heroes."
+  "roots-rock": [
+   "Roots rock",
+   "Back to American roots: country, blues, rock 'n' roll and soul played without artifice."
   ],
-  "70s-hard-rock": [
-   "70s hard rock",
-   "Massive riffs, volume, virtuosity: the bridge between blues rock and heavy metal."
-  ],
-  "80s-90s-hard-rock": [
-   "80s-90s hard rock",
-   "From AC/DC to Guns N' Roses: stadium choruses, sharp guitars and big production."
-  ],
-  "2000s-2020s-hard-rock": [
-   "Hard rock 2000-2025",
-   "The return of the big riff: new bands faithful to the 70s and veterans' supergroups."
+  "southern-rock": [
+   "Southern rock",
+   "Rock from the American South: twin guitars, boogie, country and blues, long solos on stage."
   ],
   "glam-rock": [
    "Glam rock",
    "Glitter, androgyny, choruses built for stadiums and Top of the Pops."
   ],
+  "art-rock": [
+   "Art rock",
+   "Rock that dreams of being art: concepts, theatre, ambitious arrangements, between glam, prog and the avant-garde."
+  ],
   "american-classic-rock": [
    "American classic rock",
    "Heartland rock, AOR and American songwriting of the seventies."
+  ],
+  "heartland-rock": [
+   "Heartland rock",
+   "Rock of small-town America: rallying choruses, straightforward guitars and working-class stories."
+  ],
+  "pub-rock": [
+   "Pub rock",
+   "The rock of London pubs: back to rhythm & blues, no-frills gigs, a prelude to punk."
+  ],
+  "funk-rock": [
+   "Funk rock",
+   "Rock guitars over funk grooves: slap bass, horns and energy."
+  ],
+  "jazz-rock": [
+   "Jazz-rock",
+   "Horns, improvisation and a rock rhythm section: the meeting of two worlds in the late 60s."
   ],
   "classic-progressive-rock": [
    "Classic progressive rock",
@@ -79,10 +97,6 @@
   "european-progressive-rock": [
    "European progressive rock",
    "Progressive rock from the continent, mostly Dutch: flute, organ and reworked classics, from Focus to Omega."
-  ],
-  "modern-progressive-rock": [
-   "Modern progressive rock",
-   "From Marillion's neo-prog to Porcupine Tree and Riverside: the genre after its golden age."
   ],
   "canterbury-scene": [
    "Canterbury scene",
@@ -96,97 +110,41 @@
    "Zeuhl & French prog",
    "Magma and its heirs: hypnotic rhythms, martial choirs, an invented language."
   ],
+  "modern-progressive-rock": [
+   "Modern progressive rock",
+   "From Marillion's neo-prog to Porcupine Tree and Riverside: the genre after its golden age."
+  ],
   "krautrock": [
    "Krautrock",
    "German experimental rock: motorik, repetition, electronics and trance."
   ],
-  "proto-punk": [
-   "Proto-punk",
-   "The raw, urban forerunners of punk: Detroit, New York, Boston."
+  "space-rock": [
+   "Space rock",
+   "Hypnotic riffs, synth drones and cosmic effects: rock that takes off, from Hawkwind to Spiritualized."
   ],
   "experimental-rock-avant-rock": [
    "Experimental rock & avant-rock",
    "Radical writing, collages, dissonance and absurd humour."
   ],
-  "punk-rock": [
-   "Punk rock",
-   "Three chords, two minutes, anger: the explosion of 1977."
-  ],
-  "hardcore-punk": [
-   "Hardcore punk",
-   "Sped-up punk, DIY, the American scene of SST and Dischord."
-  ],
-  "californian-punk-skate-punk": [
-   "Californian punk & skate punk",
-   "Fast melodic punk, Epitaph & Fat Wreck."
-  ],
-  "pop-punk-emo-pop": [
-   "Pop punk & emo pop",
-   "Punk with choruses, teenage angst, MTV."
-  ],
   "power-pop": [
    "Power pop",
    "Beatles melodies, crunchy guitars, perfect choruses."
   ],
-  "2-tone-ska-revival": [
-   "2 Tone & ska revival",
-   "Jamaican ska plus punk energy, anti-racism, Coventry and Birmingham."
-  ],
-  "ska-punk": [
-   "Ska punk",
-   "Third-wave ska, horns and punk guitars."
-  ],
-  "post-punk": [
-   "Post-punk",
-   "English after-punk: bass up front, sharp angles, dub and funk influences."
-  ],
-  "post-punk-revival": [
-   "Post-punk revival",
-   "The return of nervy guitars and round bass lines at the turn of the millennium."
-  ],
-  "contemporary-post-punk": [
-   "Contemporary post-punk",
-   "The new British and Irish wave: spoken word, tension, saxophones."
-  ],
-  "gothic-rock": [
-   "Gothic rock",
-   "Dark post-punk: reverb, heavy bass, romantic and funereal imagery."
-  ],
-  "coldwave-darkwave": [
-   "Coldwave & darkwave",
-   "Icy synths and drum machines in France, Belgium, Germany… and their revival."
+  "stadium-rock": [
+   "Stadium rock (80s-2000s)",
+   "The huge bands that filled stadiums all over the world."
   ],
   "80s-alternative-rock": [
    "American alternative rock (80s)",
    "College radio, indie labels, chiming or noisy guitars."
   ],
-  "90s-alternative-rock": [
-   "90s alternative rock",
-   "The MTV and Lollapalooza years, female voices and distorted guitars."
-  ],
-  "90s-women-singer-songwriters": [
-   "Women singer-songwriters in rock (90s)",
-   "The great female voices of 90s rock and indie pop."
-  ],
-  "riot-grrrl": [
-   "Riot grrrl",
-   "Feminist punk from Olympia and Washington DC, zines and political anger."
-  ],
-  "grunge": [
-   "Grunge",
-   "The Seattle sound: muddy distortion, melancholy, a punk and Sabbath heritage."
-  ],
-  "britpop": [
-   "Britpop",
-   "English rock proud of its sixties roots, Blur versus Oasis."
-  ],
-  "madchester-baggy": [
-   "Madchester & baggy",
-   "Indie guitars and house rhythms, the Haçienda and ecstasy."
-  ],
   "jangle-pop-indie-pop": [
    "Jangle pop & indie pop",
    "Clean guitars, literate melancholy, C86 and Sarah Records."
+  ],
+  "noise-pop": [
+   "Noise pop",
+   "Pop melodies drowned in feedback and distortion."
   ],
   "shoegaze": [
    "Shoegaze",
@@ -196,17 +154,41 @@
    "Dream pop",
    "Ethereal pop, endless reverb, heavenly voices."
   ],
+  "madchester-baggy": [
+   "Madchester & baggy",
+   "Indie guitars and house rhythms, the Haçienda and ecstasy."
+  ],
+  "90s-alternative-rock": [
+   "90s alternative rock",
+   "The MTV and Lollapalooza years, female voices and distorted guitars."
+  ],
+  "britpop": [
+   "Britpop",
+   "English rock proud of its sixties roots, Blur versus Oasis."
+  ],
   "slowcore-sadcore": [
    "Slowcore & sadcore",
    "Slow tempos, sparseness, beautiful sadness."
   ],
-  "noise-rock": [
-   "Noise rock",
-   "Aggressive, dissonant rock: feedback, pounding rhythms."
-  ],
   "lo-fi-indie-rock": [
    "Lo-fi & 90s indie rock",
    "Home recordings, slacker attitude, crooked melodies."
+  ],
+  "post-rock": [
+   "Post-rock",
+   "Rock instruments in the service of textures, crescendos and moods, often without vocals."
+  ],
+  "math-rock": [
+   "Math rock",
+   "Complex time signatures, tapped guitars, surgical precision."
+  ],
+  "neo-psychedelia": [
+   "Neo-psychedelia",
+   "Psychedelia reinvented: space rock, fuzz, floating synths."
+  ],
+  "garage-rock-revival": [
+   "Garage rock revival (2000s)",
+   "The return of dirty guitars and short choruses in the early 2000s, from Stockholm to Nashville."
   ],
   "2000s-north-american-indie-rock": [
    "2000s North American indie rock",
@@ -224,57 +206,137 @@
    "Indie rock bands 2010-2025",
    "Big Thief, The War on Drugs, Alt-J: the bands that have kept indie rock alive since the 2010s."
   ],
-  "neo-psychedelia": [
-   "Neo-psychedelia",
-   "Psychedelia reinvented: space rock, fuzz, floating synths."
-  ],
-  "stoner-rock-desert-rock": [
-   "Stoner rock & desert rock",
-   "Elephantine fuzz riffs, the California desert, psychedelic groove."
-  ],
-  "midwest-emo": [
-   "Emo (Midwest & 90s)",
-   "Emotional post-hardcore, arpeggiated guitars, screams and confessions."
-  ],
-  "post-hardcore": [
-   "Post-hardcore",
-   "Deconstructed hardcore: dynamics, dissonance, commitment."
-  ],
-  "post-rock": [
-   "Post-rock",
-   "Rock instruments in the service of textures, crescendos and moods, often without vocals."
-  ],
-  "math-rock": [
-   "Math rock",
-   "Complex time signatures, tapped guitars, surgical precision."
+  "70s-hard-rock": [
+   "70s hard rock",
+   "Massive riffs, volume, virtuosity: the bridge between blues rock and heavy metal."
   ],
   "heavy-metal-nwobhm": [
    "Heavy metal & NWOBHM",
    "The founders and the New Wave of British Heavy Metal: riffs, leather and twin guitars."
   ],
-  "thrash-metal": [
-   "Thrash metal",
-   "Speed, palm-muted riffs, the Bay Area and the Ruhr."
+  "80s-90s-hard-rock": [
+   "80s-90s hard rock",
+   "From AC/DC to Guns N' Roses: stadium choruses, sharp guitars and big production."
   ],
-  "death-metal": [
-   "Death metal",
-   "Growls, blast beats, chromatic riffs: Florida, Sweden, England."
+  "glam-metal": [
+   "Glam metal",
+   "The made-up hard rock of Los Angeles: hairspray, catchy riffs, stadium choruses and power ballads."
   ],
-  "black-metal": [
-   "Black metal",
-   "Tremolo picking, icy production, corpse paint: from Bathory to Norway."
+  "epic-heavy-metal-speed-metal": [
+   "Epic heavy metal & speed metal",
+   "1980s American and German heavy metal: sagas, falsettos, speed tempos and underground cult."
   ],
-  "blackgaze-post-black-metal": [
-   "Blackgaze & post-black metal",
-   "Black metal crossed with shoegaze and post-rock."
+  "power-metal": [
+   "Power metal",
+   "Epic melodies, high-pitched vocals, double bass drums and fantasy."
+  ],
+  "shred-neoclassical-metal": [
+   "Shred & neoclassical metal",
+   "The virtuosos of the electric guitar: sweep-picked arpeggios, classical scales played at breakneck speed, instrumental rock and guitar heroes."
   ],
   "doom-metal": [
    "Doom metal",
    "Slowness, heaviness, despair: the direct legacy of Black Sabbath."
   ],
+  "stoner-rock-desert-rock": [
+   "Stoner rock & desert rock",
+   "Elephantine fuzz riffs, the California desert, psychedelic groove."
+  ],
+  "grunge": [
+   "Grunge",
+   "The Seattle sound: muddy distortion, melancholy, a punk and Sabbath heritage."
+  ],
+  "post-grunge": [
+   "Post-grunge",
+   "Grunge softened for radio: heavy guitars, anthemic choruses."
+  ],
+  "2000s-2020s-hard-rock": [
+   "Hard rock 2000-2025",
+   "The return of the big riff: new bands faithful to the 70s and veterans' supergroups."
+  ],
+  "thrash-metal": [
+   "Thrash metal",
+   "Speed, palm-muted riffs, the Bay Area and the Ruhr."
+  ],
+  "crossover-thrash": [
+   "Crossover thrash",
+   "Thrash meets hardcore punk: short songs, skating, moshing and humour."
+  ],
+  "brazilian-metal": [
+   "Brazilian metal",
+   "Belo Horizonte and São Paulo: primitive, savage thrash and death that inspired black metal."
+  ],
+  "groove-metal": [
+   "Groove metal",
+   "Thrash slowed down to syncopated riffs and barked vocals: Texas, Louisiana, Brazil."
+  ],
+  "death-metal": [
+   "Death metal",
+   "Growls, blast beats, chromatic riffs: Florida, Sweden, England."
+  ],
+  "melodic-death-metal": [
+   "Melodic death metal",
+   "Death metal from Gothenburg and Finland: Iron Maiden-style harmonised riffs over growled vocals."
+  ],
+  "technical-brutal-death-metal": [
+   "Technical & brutal death metal",
+   "Virtuosity, labyrinthine structures, slams and dissonance: death metal pushed to the extreme."
+  ],
+  "grindcore": [
+   "Grindcore",
+   "The shortest, fastest, most brutal: blast beats and 30-second songs."
+  ],
+  "deathcore": [
+   "Deathcore",
+   "Death metal and metalcore: crushing breakdowns, growls and piercing shrieks."
+  ],
+  "black-metal": [
+   "Black metal",
+   "Tremolo picking, icy production, corpse paint: from Bathory to Norway."
+  ],
+  "melodic-black-metal": [
+   "Melodic black metal",
+   "Swedish black metal: razor-sharp guitar melodies, cold and epic atmosphere."
+  ],
+  "symphonic-black-metal": [
+   "Symphonic black metal",
+   "Black metal in widescreen: orchestral keyboards, choirs and grandiosity."
+  ],
+  "pagan-black-metal": [
+   "Pagan black metal",
+   "Black metal from Eastern Europe and the isles: forests, ancestors and pagan mythologies."
+  ],
+  "war-metal": [
+   "War metal & bestial black/death",
+   "Primitive, chaotic, saturated black and death metal in the wake of Blasphemy."
+  ],
+  "atmospheric-black-metal": [
+   "Atmospheric black metal",
+   "Keyboard layers, long hypnotic pieces, forests and landscapes: contemplative black metal."
+  ],
+  "depressive-black-metal-dsbm": [
+   "Depressive black metal (DSBM)",
+   "Slow tempos, repetitive guitars, despairing screams: the darkest side of black metal."
+  ],
+  "blackgaze-post-black-metal": [
+   "Blackgaze & post-black metal",
+   "Black metal crossed with shoegaze and post-rock."
+  ],
+  "dungeon-synth": [
+   "Dungeon synth",
+   "Born on the fringes of Norwegian black metal: lo-fi keyboards, atmospheres of dungeons, forests and medieval fantasy."
+  ],
   "sludge-metal": [
    "Sludge metal",
    "Doom plus hardcore: slow, muddy, screamed. Louisiana, Georgia."
+  ],
+  "death-doom-funeral-doom": [
+   "Death-doom & funeral doom",
+   "Doom slowed to a standstill, cavernous growls and funereal melancholy."
+  ],
+  "drone-metal": [
+   "Drone metal",
+   "Riffs held forever, extreme volume, little or no drums: metal reduced to vibration."
   ],
   "post-metal": [
    "Post-metal",
@@ -288,6 +350,10 @@
    "Mathcore",
    "Hardcore made unpredictable: odd time signatures, dissonance and virtuoso chaos, from Converge to Pupil Slicer."
   ],
+  "alternative-metal": [
+   "Alternative metal",
+   "Metal outside the codes: funk grooves, odd structures and darkness, between Faith No More, Helmet and Tool."
+  ],
   "nu-metal-rap-metal": [
    "Nu metal & rap metal",
    "Downtuned riffs, hip-hop groove, MTV."
@@ -296,9 +362,13 @@
    "Industrial metal",
    "Machines, samples and guitars: NIN, Ministry, Rammstein."
   ],
-  "power-metal": [
-   "Power metal",
-   "Epic melodies, high-pitched vocals, double bass drums and fantasy."
+  "industrial-rock": [
+   "Industrial rock",
+   "Guitars, samples and machines: rock filtered through industrial music."
+  ],
+  "neue-deutsche-harte": [
+   "Neue Deutsche Härte",
+   "Martial riffs, industrial synths and deep German vocals, in Rammstein's wake."
   ],
   "symphonic-gothic-metal": [
    "Symphonic & gothic metal",
@@ -308,53 +378,177 @@
    "Progressive metal & djent",
    "Complex time signatures, polyrhythms, virtuosity and conceptual ambition."
   ],
-  "grindcore": [
-   "Grindcore",
-   "The shortest, fastest, most brutal: blast beats and 30-second songs."
+  "viking-folk-metal": [
+   "Viking & folk metal",
+   "Norse mythology, traditional instruments and epic choirs over a black or death metal base."
   ],
-  "electronic-pioneers": [
-   "Electronic pioneers & musique concrète",
-   "Magnetic tape, oscillators, early synths: the inventors of electronic sound."
+  "oriental-world-folk-metal": [
+   "Oriental metal & world folk metal",
+   "Middle Eastern scales, traditional instruments and local languages: from the Middle East to Mongolia and Aotearoa."
+  ],
+  "japanese-metal-kawaii-metal": [
+   "Japanese metal & kawaii metal",
+   "From Loudness's heavy metal to visual kei, then the idol-metal fusion."
+  ],
+  "avant-garde-metal": [
+   "Avant-garde metal",
+   "Metal unhinged: cabaret, electronics, jazz, opera and collage."
+  ],
+  "proto-punk": [
+   "Proto-punk",
+   "The raw, urban forerunners of punk: Detroit, New York, Boston."
+  ],
+  "punk-rock": [
+   "Punk rock",
+   "Three chords, two minutes, anger: the explosion of 1977."
+  ],
+  "garage-punk": [
+   "Garage punk",
+   "60s garage played louder, faster and dirtier, proudly lo-fi."
+  ],
+  "oi-street-punk": [
+   "Oi! & street punk",
+   "The punk of the British working class: terrace chants, direct tempos, streets and pubs."
+  ],
+  "anarcho-punk": [
+   "Anarcho-punk",
+   "Punk as a political movement: pacifism, DIY, collage sleeves and independent labels."
+  ],
+  "2-tone-ska-revival": [
+   "2 Tone & ska revival",
+   "Jamaican ska plus punk energy, anti-racism, Coventry and Birmingham."
+  ],
+  "ska-punk": [
+   "Ska punk",
+   "Third-wave ska, horns and punk guitars."
+  ],
+  "hardcore-punk": [
+   "Hardcore punk",
+   "Sped-up punk, DIY, the American scene of SST and Dischord."
+  ],
+  "new-york-hardcore-youth-crew": [
+   "New York hardcore & youth crew",
+   "New York hardcore: beatdowns, gang vocals, straight edge and positivity."
+  ],
+  "crust-dbeat": [
+   "Crust & d-beat",
+   "Hardcore blackened by metal: Discharge's d-beat, greasy guitars and apocalyptic visions."
+  ],
+  "powerviolence": [
+   "Powerviolence",
+   "Hardcore pushed to the limit: thirty-second songs, blast beats and crushing slowdowns."
+  ],
+  "japanese-punk": [
+   "Japanese punk",
+   "From radical Tokyo hardcore to popular melodic punk: The Stalin, Gauze, The Blue Hearts."
+  ],
+  "californian-punk-skate-punk": [
+   "Californian punk & skate punk",
+   "Fast melodic punk, Epitaph & Fat Wreck."
+  ],
+  "melodic-hardcore": [
+   "Melodic hardcore",
+   "Hardcore speed with melodies and sing-along choruses."
+  ],
+  "pop-punk-emo-pop": [
+   "Pop punk & emo pop",
+   "Punk with choruses, teenage angst, MTV."
+  ],
+  "folk-punk-celtic-punk": [
+   "Folk punk & Celtic punk",
+   "Acoustic guitars, accordions, banjos and bagpipes played with punk energy."
+  ],
+  "cowpunk": [
+   "Cowpunk",
+   "Punk from Los Angeles and the South rediscovering country, rockabilly and blues."
+  ],
+  "psychobilly": [
+   "Psychobilly",
+   "Rockabilly and punk under the moon: slapped double bass, quiffs, horror films and speed."
+  ],
+  "horror-punk-deathrock": [
+   "Horror punk & deathrock",
+   "B-movie punk and goth rock: make-up, graveyards, catchy choruses and cavernous bass."
+  ],
+  "queercore": [
+   "Queercore",
+   "Punk from gay, lesbian and queer scenes: humour, provocation and protest."
+  ],
+  "riot-grrrl": [
+   "Riot grrrl",
+   "Feminist punk from Olympia and Washington DC, zines and political anger."
+  ],
+  "post-punk": [
+   "Post-punk",
+   "English after-punk: bass up front, sharp angles, dub and funk influences."
+  ],
+  "new-wave": [
+   "New wave",
+   "Post-punk pop: synths, nervy guitars, irony and haircuts."
+  ],
+  "post-punk-revival": [
+   "Post-punk revival",
+   "The return of nervy guitars and round bass lines at the turn of the millennium."
+  ],
+  "contemporary-post-punk": [
+   "Contemporary post-punk",
+   "The new British and Irish wave: spoken word, tension, saxophones."
+  ],
+  "no-wave": [
+   "No wave",
+   "Late-70s New York: noise, dissonance, dislocated funk and a refusal of every rock rule."
+  ],
+  "noise-rock": [
+   "Noise rock",
+   "Aggressive, dissonant rock: feedback, pounding rhythms."
+  ],
+  "synth-punk": [
+   "Synth punk",
+   "Punk energy played on synths: drum machines, shrill keyboards and rage."
+  ],
+  "gothic-rock": [
+   "Gothic rock",
+   "Dark post-punk: reverb, heavy bass, romantic and funereal imagery."
+  ],
+  "coldwave-darkwave": [
+   "Coldwave & darkwave",
+   "Icy synths and drum machines in France, Belgium, Germany… and their revival."
+  ],
+  "dance-punk-disco-punk": [
+   "Dance-punk & disco-punk",
+   "Funk bass, cowbell and punk guitars: from New York no wave to DFA."
+  ],
+  "post-hardcore": [
+   "Post-hardcore",
+   "Deconstructed hardcore: dynamics, dissonance, commitment."
+  ],
+  "midwest-emo": [
+   "Emo (Midwest & 90s)",
+   "Emotional post-hardcore, arpeggiated guitars, screams and confessions."
+  ],
+  "screamo-skramz": [
+   "Screamo & skramz",
+   "Emotional hardcore pushed to screaming: short songs, breakdowns, despair."
   ],
   "berlin-school-cosmic-music": [
    "Berlin School & cosmic music",
    "Hypnotic sequencers, Moog pads: the synthetic cosmos."
   ],
-  "synth-pop": [
-   "Synth-pop",
-   "Pop played on synths and drum machines, from Sheffield to Basildon."
+  "ambient": [
+   "Ambient",
+   "Furniture music and soundscapes: as ignorable as it is interesting."
   ],
-  "japanese-techno-pop": [
-   "Japanese techno-pop",
-   "YMO and the Tokyo scene that invented a futuristic electro-pop."
-  ],
-  "industrial-music": [
-   "Industrial music",
-   "Noise, provocation, machines and tapes: Throbbing Gristle and its heirs."
-  ],
-  "ebm-electro-industrial": [
-   "EBM & electro-industrial",
-   "Electronic Body Music: martial sequences, barked vocals, a dark dancefloor."
-  ],
-  "synthwave": [
-   "Synthwave",
-   "Eighties nostalgia: action-movie synths, neon and VHS."
-  ],
-  "vaporwave": [
-   "Vaporwave",
-   "Slowed-down samples of muzak and 80s pop: the melancholy of digital capitalism."
-  ],
-  "chillwave": [
-   "Chillwave",
-   "Washed-out synths, summer nostalgia, lo-fi production."
-  ],
-  "disco": [
-   "Disco",
-   "The groove of New York and Munich: strings, open hi-hats, four-on-the-floor."
+  "kankyo-ongaku": [
+   "Japanese ambient (kankyō ongaku)",
+   "Japan's 1980s 'environmental music', recently rediscovered."
   ],
   "italo-disco": [
    "Italo disco",
    "Italian synth disco: vocoders, naive melodies and arpeggiators."
+  ],
+  "balearic-cosmic-disco": [
+   "Balearic & cosmic disco",
+   "Slowed, dreamy disco from Ibiza and Norway: guitars, floating synths and sunsets."
   ],
   "nu-disco-french-electro": [
    "Nu-disco & French electro (Ed Banger)",
@@ -363,6 +557,30 @@
   "french-touch": [
    "French touch",
    "French filter house: disco samples, compressors, Paris and Versailles."
+  ],
+  "electroclash": [
+   "Electroclash",
+   "80s synths, cold voices, irony and trashy glamour: the electro-pop of New York, Munich and Berlin clubs."
+  ],
+  "minimal-synth": [
+   "Minimal synth",
+   "Cheap synths, drum machines and cold voices: the home-made cold wave of early-80s cassettes."
+  ],
+  "ebm-electro-industrial": [
+   "EBM & electro-industrial",
+   "Electronic Body Music: martial sequences, barked vocals, a dark dancefloor."
+  ],
+  "aggrotech-electro-industrial": [
+   "Aggrotech & electro-industrial",
+   "EBM made more aggressive: distorted vocals, martial rhythms, dark pads."
+  ],
+  "electro-detroit-miami": [
+   "Electro (Detroit & Miami)",
+   "The TR-808 and robotic funk: from Planet Rock to Drexciya."
+  ],
+  "freestyle": [
+   "Freestyle",
+   "Latin electro-pop from New York and Miami: electro drum machines, synths and romantic choruses."
   ],
   "chicago-house": [
    "Chicago house",
@@ -380,6 +598,14 @@
    "Deep house",
    "Introspective house: jazz chords, warm bass, unhurried tempo."
   ],
+  "progressive-house-tech-house": [
+   "Progressive house & tech house",
+   "Slow builds, pads and hypnotic grooves: the house of long sets, from Sasha to Eric Prydz."
+  ],
+  "lo-fi-house-outsider-house": [
+   "Lo-fi house & outsider house",
+   "Dusty, saturated house that sounds taped, between melancholy and nostalgia."
+  ],
   "microhouse-minimal": [
    "Microhouse & minimal",
    "House and techno stripped to the bone, clicks and textures: Cologne, Berlin, Montreal."
@@ -387,10 +613,6 @@
   "detroit-techno": [
    "Detroit techno",
    "The Afrofuturism of the Belleville Three: the original techno."
-  ],
-  "electro-detroit-miami": [
-   "Electro (Detroit & Miami)",
-   "The TR-808 and robotic funk: from Planet Rock to Drexciya."
   ],
   "european-techno": [
    "European techno (Berlin, warehouse, hard)",
@@ -412,9 +634,9 @@
    "Gabber & hardcore",
    "Distorted kicks at 180 BPM: the extreme techno of Rotterdam."
   ],
-  "breakbeat-hardcore-uk-rave": [
-   "Breakbeat hardcore & UK rave",
-   "Sped-up breakbeats, rave pianos, rough samples: the direct ancestor of jungle."
+  "hardstyle-happy-hardcore": [
+   "Hard dance (hardstyle & happy hardcore)",
+   "Distorted kicks, euphoric melodies and fast tempos: the hard dance music of the Netherlands, Germany and the UK."
   ],
   "big-beat": [
    "Big beat",
@@ -428,18 +650,6 @@
    "IDM",
    "Intelligent Dance Music: techno for headphones, cerebral structures and abstract melodies."
   ],
-  "breakcore": [
-   "Breakcore",
-   "Shredded breakbeats at high speed, extreme collages, black humour."
-  ],
-  "ambient": [
-   "Ambient",
-   "Furniture music and soundscapes: as ignorable as it is interesting."
-  ],
-  "kankyo-ongaku": [
-   "Japanese ambient (kankyō ongaku)",
-   "Japan's 1980s 'environmental music', recently rediscovered."
-  ],
   "trip-hop": [
    "Trip-hop",
    "The Bristol sound: slowed-down hip-hop, dub bass, soul vocals and cinematic melancholy."
@@ -447,6 +657,30 @@
   "downtempo-nu-jazz": [
    "Downtempo & nu jazz",
    "Muted electronics, jazz and bossa samples, cocktails and sofas."
+  ],
+  "chiptune-bitpop": [
+   "Chiptune & bitpop",
+   "Console and Game Boy sound chips turned into instruments: 8-bit melodies, pop and punk."
+  ],
+  "hauntology": [
+   "Hauntology",
+   "Warped memories of educational TV, sound libraries and old ballrooms: nostalgia that haunts."
+  ],
+  "synthwave": [
+   "Synthwave",
+   "Eighties nostalgia: action-movie synths, neon and VHS."
+  ],
+  "chillwave": [
+   "Chillwave",
+   "Washed-out synths, summer nostalgia, lo-fi production."
+  ],
+  "vaporwave": [
+   "Vaporwave",
+   "Slowed-down samples of muzak and 80s pop: the melancholy of digital capitalism."
+  ],
+  "witch-house": [
+   "Witch house",
+   "Slowed chopped-and-screwed bass, spectral synths, drowned vocals and occult aesthetics."
   ],
   "2010s-melodic-electronic": [
    "2010s melodic electronic",
@@ -456,21 +690,13 @@
    "EDM & electro house",
    "Dance music for giant festivals: drops, supersaws, Las Vegas and Tomorrowland."
   ],
-  "hyperpop-pc-music": [
-   "Hyperpop & PC Music",
-   "Exaggerated digital pop, pitched vocals, queer maximalism."
-  ],
-  "balkan-electronic-balkancore": [
-   "Balkan electronic & balkancore",
-   "Chalga, turbo-folk, manele and brass bands taken to the club: from the Bucovina Club nights of the 2000s to the balkancore of Sofia and Belgrade."
-  ],
   "deconstructed-club": [
    "Deconstructed club",
    "Fragmented, experimental club music: metallic textures, broken rhythms."
   ],
-  "footwork-juke": [
-   "Footwork & juke",
-   "The Chicago sound at 160 BPM: dizzying syncopation, dance battles."
+  "breakbeat-hardcore-uk-rave": [
+   "Breakbeat hardcore & UK rave",
+   "Sped-up breakbeats, rave pianos, rough samples: the direct ancestor of jungle."
   ],
   "jungle": [
    "Jungle",
@@ -483,6 +709,14 @@
   "techstep": [
    "Techstep",
    "D&b turns hard: distorted 'reese' bass, dystopian and sci-fi mood."
+  ],
+  "drill-n-bass": [
+   "Drill 'n' bass",
+   "Jungle breakbeats cut with a scalpel by IDM musicians: speed, chaos and melody."
+  ],
+  "breakcore": [
+   "Breakcore",
+   "Shredded breakbeats at high speed, extreme collages, black humour."
   ],
   "neurofunk": [
    "Neurofunk",
@@ -516,13 +750,29 @@
    "Brostep & American dubstep",
    "Stadium dubstep: aggressive wobbles, metallic drops."
   ],
+  "future-bass": [
+   "Future bass",
+   "Modulated synth chords, chopped vocals and swollen bass: the melodic electronic music of the 2010s."
+  ],
   "post-dubstep-future-garage": [
    "Post-dubstep & future garage",
    "Dubstep turned introspective: chopped soul vocals, silences, emotion."
   ],
+  "wonky-glitch-hop": [
+   "Wonky & glitch hop",
+   "Lopsided beats, gooey synths and chopped rhythms: instrumental hip-hop gone electronic."
+  ],
   "uk-funky-bassline": [
    "UK funky & bassline",
    "Afro-house percussion and distorted bass: the clubs of Sheffield and London."
+  ],
+  "footwork-juke": [
+   "Footwork & juke",
+   "The Chicago sound at 160 BPM: dizzying syncopation, dance battles."
+  ],
+  "global-bass-music": [
+   "Global bass music",
+   "Hybrid club music: baile funk, kuduro, digital cumbia, gqom, sounds of the Global South."
   ],
   "old-school-hip-hop": [
    "Old school hip-hop",
@@ -536,13 +786,37 @@
    "Jazz rap & Native Tongues",
    "Jazz samples, positivity, humour and Afrocentrism."
   ],
+  "conscious-political-rap": [
+   "Conscious & political rap",
+   "Rap as activism: Black history, social critique, anti-imperialism."
+  ],
   "90s-east-coast-boom-bap": [
    "90s East Coast boom bap",
    "New York at its peak: heavy kicks, soul samples, street lyricism."
   ],
+  "hardcore-hip-hop": [
+   "Hardcore hip-hop",
+   "Rough voices, heavy beats and New York aggression."
+  ],
+  "horrorcore": [
+   "Horrorcore",
+   "Rap that borrows from horror films: gory violence, occultism and black humour."
+  ],
+  "turntablism": [
+   "Turntablism",
+   "The turntables as an instrument: scratching, collage and DJ virtuosity."
+  ],
   "gangsta-rap-g-funk": [
    "West Coast gangsta rap & G-funk",
    "Compton and Long Beach: funk synths, round bass, street stories."
+  ],
+  "bay-area-mob-music-hyphy": [
+   "Bay Area: mob music & hyphy",
+   "Rap from Oakland and Vallejo: funk, local slang, independence and the hyphy craze of the 2000s."
+  ],
+  "pop-rap": [
+   "Pop rap",
+   "Rap tailored for radio: sung hooks, familiar samples, party."
   ],
   "southern-hip-hop": [
    "Southern hip-hop",
@@ -552,6 +826,14 @@
    "Memphis rap & chopped and screwed",
    "Lo-fi tapes, cavernous 808s, horror atmosphere and codeine syrup."
   ],
+  "bounce-dirty-south": [
+   "Bounce & 2000s dirty south",
+   "New Orleans, Houston, Atlanta: Cash Money, crunk and chopped not slopped."
+  ],
+  "crunk-snap": [
+   "Crunk & snap",
+   "Party rap from Atlanta and Memphis: rallying shouts, shrill synths, finger snaps."
+  ],
   "alternative-underground-hip-hop": [
    "Alternative & underground hip-hop",
    "Indie labels (Rawkus, Def Jux, Stones Throw): abstraction, density, strange beats."
@@ -559,6 +841,14 @@
   "instrumental-hip-hop": [
    "Instrumental hip-hop & beat scene",
    "Producers as auteurs: loops, MPCs, off-kilter swing, lo-fi."
+  ],
+  "lo-fi-hip-hop-chillhop": [
+   "Lo-fi hip-hop & chillhop",
+   "Dusty jazz loops, lazy drums and vinyl crackle: instrumental hip-hop to study to."
+  ],
+  "mainstream-hip-hop": [
+   "Mainstream hip-hop 2000-2020",
+   "The big names who ruled the charts and redefined rap."
   ],
   "trap": [
    "Trap",
@@ -568,13 +858,29 @@
    "Drill",
    "Chicago, then London and Brooklyn: dark, sliding beats, raw street stories."
   ],
+  "detroit-trap-street-rap": [
+   "Detroit trap & street rap",
+   "Hookless flows, rapid delivery and dark humour: Detroit street rap."
+  ],
   "cloud-rap-emo-rap": [
    "Cloud rap & emo rap",
    "Ethereal, depressive rap: hazy pads, autotune, SoundCloud."
   ],
-  "mainstream-hip-hop": [
-   "Mainstream hip-hop 2000-2020",
-   "The big names who ruled the charts and redefined rap."
+  "trap-metal": [
+   "Trap metal",
+   "Screamed trap over distorted guitars and bass: rap meets metal."
+  ],
+  "rage-plugg": [
+   "Rage & plugg",
+   "Blown-out synths, huge bass and processed voices: post-Whole Lotta Red trap and its plugg melodies."
+  ],
+  "2010s-hip-hop": [
+   "2010s West Coast & East Coast hip-hop",
+   "The post-Kanye generation: realism, introspection and adventurous beats."
+  ],
+  "boom-bap-revival-griselda-co": [
+   "Boom bap revival (Griselda & co)",
+   "Dusty drumless samples, cold flows and street luxury: New York boom bap reborn via Buffalo."
   ],
   "contemporary-alternative-rap": [
    "Contemporary alternative rap",
@@ -588,17 +894,109 @@
    "French rap 2000-2025",
    "Booba, PNL and the rest: rap became France's number one music."
   ],
+  "belgian-rap": [
+   "Belgian rap",
+   "Brussels and Liège: from Starflam to the Damso, Hamza and Roméo Elvis generation, now a stronghold of French-language rap."
+  ],
+  "quebec-rap": [
+   "Quebec rap",
+   "Montreal rap in French, Creole and English: from Loco Locass's committed rap to Dead Obies' franglais."
+  ],
+  "french-speaking-african-rap": [
+   "French-speaking African rap",
+   "Dakar, Ouagadougou, Brazzaville: committed rap in French and national languages, often a political voice."
+  ],
+  "uk-hip-hop-road-rap": [
+   "UK hip-hop & road rap",
+   "British rap beyond grime: London pioneers, conscious rap and street-level road rap."
+  ],
+  "german-rap": [
+   "German rap",
+   "From the hip-hop of Heidelberg and Hamburg to Berlin gangsta rap and the headliners of the 2010s."
+  ],
+  "dutch-scandinavian-rap": [
+   "Dutch & Scandinavian rap",
+   "The “nederhop” of Osdorp Posse and Opgezwolle, and the scenes of Stockholm, Oslo and Copenhagen."
+  ],
+  "eastern-european-balkan-rap": [
+   "Eastern European & Balkan rap",
+   "From Prague to Athens and Istanbul: political rap, humour and sampled folk music."
+  ],
+  "italian-rap": [
+   "Italian rap",
+   "From the underground posses of Milan and Bologna to the Italian trap that rules the charts."
+  ],
+  "russian-language-rap": [
+   "Russian-language rap",
+   "Russian-language rap, from the first Moscow wave to the 2010s scene."
+  ],
+  "spanish-latin-rap": [
+   "Spanish & Latin rap",
+   "Madrid, Zaragoza, Santiago, Caracas, Buenos Aires: Spanish-language rap, from boom bap to Argentine trap."
+  ],
+  "japanese-korean-rap": [
+   "Japanese & Korean rap",
+   "Hip-hop from Tokyo and Seoul: 90s pioneers, conscious rap and today's scenes."
+  ],
+  "vietnamese-rap": [
+   "Vietnamese rap",
+   "From Saigon pioneer Suboi to the generation that dominates the country's pop."
+  ],
+  "new-jack-swing": [
+   "New jack swing",
+   "Hip-hop swing, drum machines and R&B: Teddy Riley invents a sound."
+  ],
+  "90s-rnb": [
+   "90s R&B",
+   "The golden age of contemporary R&B: girl groups, hip-hop soul divas."
+  ],
+  "2000s-rnb": [
+   "2000s R&B",
+   "The R&B of the 2000s: Timbaland, the Neptunes, divas and crooners."
+  ],
+  "alternative-rnb": [
+   "Alternative R&B",
+   "Introspective, atmospheric R&B: electronic production, vulnerability."
+  ],
+  "doo-wop": [
+   "Doo-wop",
+   "Street-corner a cappella harmonies, from New York to Los Angeles."
+  ],
+  "gospel": [
+   "Gospel",
+   "African American church singing, the matrix of soul."
+  ],
+  "new-orleans-rhythm-blues": [
+   "New Orleans rhythm & blues",
+   "Boogie piano, second line and nascent funk: the sound of the Crescent City."
+  ],
+  "swamp-pop": [
+   "Swamp pop",
+   "The rhythm & blues of Louisiana's Cajuns and Creoles: slow ballads, triplet piano and saxophones."
+  ],
   "early-soul": [
    "Early soul",
    "Gospel plus rhythm & blues: the birth of soul."
+  ],
+  "motown": [
+   "Motown",
+   "'The Sound of Young America': Detroit's hit machine."
+  ],
+  "chicago-soul": [
+   "Chicago soul",
+   "Chicago soul: delicate vocal harmonies, silky horns and messages of hope, around Curtis Mayfield."
   ],
   "southern-soul": [
    "Southern soul (Stax, Muscle Shoals)",
    "Soul from the South: tight horns, legendary rhythm sections, burning voices."
   ],
-  "motown": [
-   "Motown",
-   "'The Sound of Young America': Detroit's hit machine."
+  "northern-soul": [
+   "Northern soul",
+   "Rare, fast, danceable American soul 45s, worshipped in the clubs of the North of England."
+  ],
+  "blue-eyed-soul": [
+   "Blue-eyed soul",
+   "Soul sung by white artists, from the Righteous Brothers to Simply Red."
   ],
   "philly-soul": [
    "Philly soul",
@@ -612,29 +1010,53 @@
    "Funk",
    "Groove on the one: slapped bass, rhythm guitars, horns."
   ],
+  "p-funk": [
+   "P-funk",
+   "George Clinton's galaxy: cosmic funk, rubbery bass, humour and extraterrestrial mythology."
+  ],
+  "go-go": [
+   "Go-go",
+   "Washington D.C. funk: non-stop percussion, call and response with the crowd, shows without a break."
+  ],
+  "disco": [
+   "Disco",
+   "The groove of New York and Munich: strings, open hi-hats, four-on-the-floor."
+  ],
+  "hi-nrg": [
+   "Hi-NRG",
+   "Sped-up disco, octave basslines and synths: the music of early-80s gay clubs."
+  ],
+  "quiet-storm-boogie": [
+   "Quiet storm & boogie",
+   "Smooth adult R&B, then synthetic post-disco groove."
+  ],
   "minneapolis-sound": [
    "Minneapolis sound & 80s funk",
    "Synthetic funk, drum machines and the Linn Drum: Prince and his empire."
   ],
-  "new-jack-swing": [
-   "New jack swing",
-   "Hip-hop swing, drum machines and R&B: Teddy Riley invents a sound."
-  ],
-  "90s-rnb": [
-   "90s R&B",
-   "The golden age of contemporary R&B: girl groups, hip-hop soul divas."
+  "street-soul-brit-soul": [
+   "Street soul & Brit soul",
+   "British soul of the 80s and 90s: R&B, sound systems and jazz, from Loose Ends to Soul II Soul."
   ],
   "neo-soul": [
    "Neo-soul",
    "Back to soul and jazz roots, organic grooves, the Soulquarians."
   ],
-  "alternative-rnb": [
-   "Alternative R&B",
-   "Introspective, atmospheric R&B: electronic production, vulnerability."
+  "soul-revival": [
+   "Soul revival",
+   "60s soul replayed on vintage gear, around the Daptone label and its heirs."
+  ],
+  "ragtime-stride": [
+   "Ragtime & stride",
+   "The piano before jazz and its heirs: syncopated rags, a leaping left hand."
   ],
   "new-orleans-jazz-swing": [
    "New Orleans jazz & swing",
    "From the Hot Five to the big bands: jazz as popular music."
+  ],
+  "big-band": [
+   "Big band",
+   "The big orchestras: horn sections and sophisticated arrangements, from swing at Carnegie Hall to today's orchestras."
   ],
   "gypsy-jazz": [
    "Gypsy jazz",
@@ -648,17 +1070,33 @@
    "Bebop",
    "Breakneck tempos, complex harmony: jazz becomes an improviser's art."
   ],
-  "hard-bop": [
-   "Hard bop",
-   "Bebop plus blues and gospel: the Blue Note sound."
+  "latin-jazz-afro-cuban-jazz": [
+   "Latin jazz & Afro-Cuban jazz",
+   "Jazz on the Cuban clave: congas, piano montunos and improvisation."
   ],
   "cool-jazz-modal-jazz": [
    "Cool jazz & modal jazz",
    "Restraint, space, modes rather than chords: Kind of Blue and its galaxy."
   ],
+  "third-stream": [
+   "Third stream",
+   "Jazz meets art music: orchestral writing, counterpoint and improvisation."
+  ],
+  "hard-bop": [
+   "Hard bop",
+   "Bebop plus blues and gospel: the Blue Note sound."
+  ],
+  "brazilian-jazz": [
+   "Brazilian jazz",
+   "Samba jazz, fusion and improvisation: Brazil's jazz, from Moacir Santos to Hermeto Pascoal."
+  ],
   "modal-jazz-post-bop": [
    "Modal jazz & post-bop",
    "Coltrane, Shorter, Hancock: harmonic freedom and intensity."
+  ],
+  "soul-jazz-jazz-funk": [
+   "Soul jazz & jazz funk",
+   "Hammond organ, funky grooves and horns: jazz you can dance to."
   ],
   "spiritual-jazz": [
    "Spiritual jazz",
@@ -668,6 +1106,22 @@
    "Free jazz",
    "No more chord changes, screams, collective energy: the free revolution."
   ],
+  "aacm-avant-garde-jazz": [
+   "AACM & avant-garde jazz",
+   "Chicago's AACM musicians and their heirs: composition, silence, little instruments and large forms."
+  ],
+  "free-improvisation": [
+   "Free improvisation",
+   "Improvisation with no theme or idiom, born in London: listening, texture and total freedom."
+  ],
+  "chamber-jazz": [
+   "Chamber jazz",
+   "Jazz in small, acoustic, written settings: restraint, timbre and dialogue."
+  ],
+  "indo-jazz-world-jazz": [
+   "Indo jazz & world jazz",
+   "Jazz in dialogue with Indian ragas, the Arabic oud and music from elsewhere."
+  ],
   "jazz-fusion": [
    "Jazz fusion",
    "Electric jazz: rock, funk and synths."
@@ -676,21 +1130,57 @@
    "European jazz & ECM",
    "Nordic lyricism, space and reverb: the ECM sound and its cousins."
   ],
-  "new-uk-jazz-scene": [
-   "New UK jazz scene",
-   "London: jazz fed by grime, Afrobeat, dub and broken beat."
+  "polish-jazz": [
+   "Polish jazz",
+   "The Polish school, from Komeda and his film scores to Tomasz Stańko and his heirs."
+  ],
+  "japanese-jazz": [
+   "Japanese jazz",
+   "Tokyo jazz, long obscure then rediscovered: hard bop, piano trios and fusion."
+  ],
+  "acid-jazz": [
+   "Acid jazz",
+   "Late-80s London: jazz funk, soul and hip-hop for dancing, around Gilles Peterson."
+  ],
+  "smooth-jazz": [
+   "Smooth jazz",
+   "Soft, polished instrumental jazz for FM radio: silky saxophone, light groove."
+  ],
+  "dark-jazz": [
+   "Dark jazz",
+   "Slow-motion jazz, double bass, saxophone and dark pads: the soundtrack of an imaginary film noir."
+  ],
+  "electro-swing": [
+   "Electro swing",
+   "1930s swing over house and hip-hop beats."
   ],
   "contemporary-american-jazz": [
    "Contemporary American jazz",
    "Today's jazz: hip-hop, R&B, composition and virtuosity."
   ],
-  "delta-blues": [
-   "Delta blues",
-   "Slide guitar and a lone voice: the rural blues of Mississippi."
+  "new-uk-jazz-scene": [
+   "New UK jazz scene",
+   "London: jazz fed by grime, Afrobeat, dub and broken beat."
   ],
   "classic-womens-blues": [
    "Classic women's blues",
    "The blues queens: vaudeville, cabarets and the first stars of Black recording."
+  ],
+  "delta-blues": [
+   "Delta blues",
+   "Slide guitar and a lone voice: the rural blues of Mississippi."
+  ],
+  "piedmont-blues": [
+   "Piedmont blues",
+   "East Coast blues: fingerpicked guitar, ragtime and song, lighter than the Delta."
+  ],
+  "boogie-woogie-piano-blues": [
+   "Boogie-woogie & piano blues",
+   "Piano rolling in the left hand: from Chicago rent parties to the Chess pianists."
+  ],
+  "jump-blues": [
+   "Jump blues",
+   "The blues of postwar small bands: shouting saxophones, boogie and humour, ancestor of rock 'n' roll."
   ],
   "chicago-blues": [
    "Chicago blues",
@@ -700,21 +1190,65 @@
    "Electric blues (Texas, Memphis, West Coast)",
    "B.B. King, T-Bone Walker and the kings of blues guitar."
   ],
+  "swamp-blues": [
+   "Swamp blues",
+   "Baton Rouge blues: lazy rhythms, harmonica and echo, around producer Jay Miller."
+  ],
   "hill-country-blues": [
    "Hill country blues",
    "The hypnotic blues of north Mississippi: trance, one chord, Fat Possum."
+  ],
+  "british-blues-boom": [
+   "British blues boom",
+   "Young Brits who discovered Chicago blues and played it louder: the breeding ground of hard rock."
+  ],
+  "blues-rock": [
+   "Blues rock",
+   "Chicago blues played loud by British and American guitar heroes."
+  ],
+  "soul-blues": [
+   "Soul blues & contemporary blues",
+   "Blues tinged with Southern soul, then the new generation: today's guitarists and singers."
+  ],
+  "old-time-appalachian-music": [
+   "Old-time & Appalachian music",
+   "Fiddles, banjos and mountain ballads: the rural music before country, and its revival."
   ],
   "classic-country-honky-tonk": [
    "Classic country & honky-tonk",
    "Steel guitar, fiddle and broken hearts: Nashville and the juke joints."
   ],
-  "outlaw-country": [
-   "Outlaw country",
-   "Rebel country from Austin against the Nashville sound."
+  "western-swing": [
+   "Western swing",
+   "Country that swings: fiddles, steel guitar and horns for Texas dance halls."
   ],
   "bluegrass": [
    "Bluegrass",
    "Three-finger banjo, mandolin, Appalachian 'high lonesome' harmonies."
+  ],
+  "cajun-zydeco": [
+   "Cajun & zydeco",
+   "French-speaking Louisiana: accordion, fiddle, rubboard, waltzes and two-steps."
+  ],
+  "rockabilly": [
+   "Rockabilly",
+   "White Southern rock 'n' roll: slapped double bass, Sun Records echo, sped-up country."
+  ],
+  "nashville-sound-countrypolitan": [
+   "Nashville sound & countrypolitan",
+   "Country from the Nashville studios: strings, hushed choirs and velvet voices to win over pop."
+  ],
+  "bakersfield-sound": [
+   "Bakersfield sound",
+   "California's answer to polished Nashville: biting Telecaster, rock rhythm and honky-tonk."
+  ],
+  "outlaw-country": [
+   "Outlaw country",
+   "Rebel country from Austin against the Nashville sound."
+  ],
+  "texas-country-red-dirt": [
+   "Texas country & red dirt",
+   "Texas songwriters and Oklahoma country rock: roads, bars and stories."
   ],
   "country-pop-modern-country": [
    "Country pop & modern country",
@@ -728,13 +1262,49 @@
    "American folk revival",
    "Protest songs, acoustic guitars and Greenwich Village."
   ],
+  "sea-shanties": [
+   "Sea shanties",
+   "Shanties and sea ballads, sung in chorus to haul the ropes."
+  ],
+  "north-american-indigenous-music": [
+   "Indigenous music of North America",
+   "Songs, flutes and protest of the First Nations: from Buffy Sainte-Marie's folk to electric powwow."
+  ],
+  "american-primitive": [
+   "Fingerstyle & American primitive",
+   "Solo acoustic guitar, open tunings and dreamy blues: John Fahey and his heirs."
+  ],
   "british-folk": [
    "British folk",
    "Traditional ballads, open tunings and English-style folk rock."
   ],
+  "irish-celtic-folk": [
+   "Irish & Celtic folk",
+   "Uilleann pipes, fiddle, ballads: the Irish tradition and its reinterpretations."
+  ],
+  "celtic-rock": [
+   "Celtic rock",
+   "Bagpipes, fiddles and traditional Irish and Scottish melodies on a rock foundation."
+  ],
+  "folk-rock": [
+   "Folk rock",
+   "Folk gone electric: Rickenbacker guitars, harmonies, lyrics."
+  ],
+  "psychedelic-folk-acid-folk": [
+   "Psychedelic folk & acid folk",
+   "British and American folk under the influence: world instruments, mysticism and strangeness."
+  ],
   "70s-singer-songwriters": [
    "70s singer-songwriters",
    "Introspection on guitar or piano: Laurel Canyon and beyond."
+  ],
+  "neofolk": [
+   "Neofolk",
+   "Martial acoustic guitars, percussion and pagan imagery: dark folk born from industrial music."
+  ],
+  "anti-folk": [
+   "Anti-folk",
+   "Scruffy, funny New York folk, born in reaction to the seriousness of singer-songwriters."
   ],
   "freak-folk-new-weird-america": [
    "Freak folk & new weird America",
@@ -744,17 +1314,105 @@
    "Indie folk",
    "Intimate folk, harmonies and isolated cabins."
   ],
+  "chamber-folk": [
+   "Chamber folk",
+   "Intimate folk enriched with strings, harp and piano."
+  ],
+  "traditional-pop-crooners": [
+   "Traditional pop & crooners",
+   "Great voices, orchestras and the Great American Songbook: from Judy Garland and Tony Bennett to Michael Bublé and Laufey."
+  ],
+  "easy-listening-lounge": [
+   "Easy listening, lounge & library music",
+   "Hushed orchestras, velvet horns, cocktail bossa and stock music for television."
+  ],
+  "musicals-cabaret": [
+   "Musicals & cabaret",
+   "From Brecht and Weill to Broadway and the West End: songs written for the stage."
+  ],
   "girl-groups": [
    "Girl groups & 60s pop",
    "Wall of Sound, the Brill Building and the first female vocal groups."
+  ],
+  "bubblegum-teen-pop": [
+   "Bubblegum & teen pop",
+   "Pop tailored for teenagers, from the studios of 1968 to the boy bands of 2000."
+  ],
+  "baroque-pop-sunshine-pop": [
+   "Baroque pop & sunshine pop",
+   "Orchestral pop, vocal harmonies, string and brass arrangements."
+  ],
+  "psychedelic-pop": [
+   "Psychedelic pop",
+   "Pop melodies, studio effects and colourful daydreams, from the 60s to their heirs."
+  ],
+  "soft-rock-yacht-rock": [
+   "Soft rock & yacht rock",
+   "Polished songwriting, luxurious production, California and American FM radio."
+  ],
+  "piano-rock": [
+   "Piano rock",
+   "The piano leads the band: ballads, choruses and lyricism."
+  ],
+  "adult-contemporary": [
+   "Adult contemporary",
+   "Grown-up radio pop: ballads, polished production and big voices."
   ],
   "80s-pop": [
    "80s pop",
    "The superstars of the MTV era."
   ],
+  "eurobeat-the-hit-factory": [
+   "Eurobeat & the hit factory",
+   "Tailored dance-pop, synths and bouncing basslines: the Stock Aitken Waterman hit machine and its neighbours."
+  ],
+  "synth-pop": [
+   "Synth-pop",
+   "Pop played on synths and drum machines, from Sheffield to Basildon."
+  ],
+  "sophisti-pop": [
+   "Sophisti-pop",
+   "British pop in a suit: jazz, soul and polished production, elegant melancholy."
+  ],
   "art-pop": [
    "Art pop",
    "Ambitious, experimental pop from Bowie to Björk: pop as a work of art."
+  ],
+  "new-age-celtic-music": [
+   "New age & Celtic music",
+   "Pads, harps, ethereal choirs: Enya, Mike Oldfield and mainstream ambient."
+  ],
+  "90s-pop": [
+   "90s pop",
+   "Big voices, queens of pop, girl groups and boy bands: the pop of the CD decade."
+  ],
+  "eurodance": [
+   "Eurodance",
+   "Four-on-the-floor kicks, choruses sung by women, rapped verses: the European hits of the 90s."
+  ],
+  "80s-singer-songwriters": [
+   "80s singer-songwriters",
+   "From Kate Bush to Tracy Chapman: strong personalities, crafted songs and first solo records."
+  ],
+  "90s-singer-songwriters": [
+   "90s singer-songwriters",
+   "Jeff Buckley, Beck, Sheryl Crow: guitars, confessions and singular writers of the 90s."
+  ],
+  "90s-women-singer-songwriters": [
+   "Women singer-songwriters in rock (90s)",
+   "The great female voices of 90s rock and indie pop."
+  ],
+  "twee-pop-c86": [
+   "Twee pop & C86",
+   "Jangling guitars, fragile voices and proud naivety: the indie pop of fanzines and the Sarah and K labels."
+  ],
+  "chamber-pop": [
+   "Chamber pop",
+   "Pop with a chamber orchestra: strings, horns, harpsichord and careful melodies."
+  ],
+  "2000s-2020s-singer-songwriters": [
+   "Singer-songwriters 2000-2025",
+   "From Rufus Wainwright to Lana Del Rey: the great solo writers of the 21st century."
   ],
   "experimental-indie-pop": [
    "Experimental pop & 2000s indie pop",
@@ -764,9 +1422,17 @@
    "2000s Scandinavian indie pop",
    "The Knife, Robyn, Jens Lekman: icy synths, melancholy choruses and the gentle pop of Gothenburg and Bergen."
   ],
-  "90s-pop": [
-   "90s pop",
-   "Big voices, queens of pop, girl groups and boy bands: the pop of the CD decade."
+  "electropop-indietronica": [
+   "Electropop & indietronica",
+   "Indie pop gone to synths and machines: soft melodies, electronic beats."
+  ],
+  "hypnagogic-pop": [
+   "Hypnagogic pop",
+   "Pop seen through a worn VHS tape: memories of FM radio, blurry synths and lo-fi."
+  ],
+  "bedroom-pop": [
+   "Bedroom pop",
+   "Pop recorded alone in a bedroom and shared online: soft guitars, close voices, intimate melodies."
   ],
   "2000s-pop": [
    "2000s pop",
@@ -780,29 +1446,133 @@
    "2020s pop",
    "Dua Lipa, Olivia Rodrigo, Charli XCX: the return of disco, confessions and club pop."
   ],
-  "k-pop": [
-   "K-pop",
-   "South Korean pop: idols, choreography and maximalist production."
+  "hyperpop-pc-music": [
+   "Hyperpop & PC Music",
+   "Exaggerated digital pop, pitched vocals, queer maximalism."
+  ],
+  "latin-pop": [
+   "Latin pop",
+   "The superstars of Spanish-language pop, from ballads to global hits."
+  ],
+  "kayokyoku": [
+   "Kayōkyoku",
+   "Japanese popular song before J-pop: idols, orchestrated ballads and singer-songwriters."
+  ],
+  "japanese-folk": [
+   "Japanese folk",
+   "The protest and intimate folk of Japan after 1968, from Okabayashi to Kazuki Tomokawa and Maki Asakawa."
+  ],
+  "60s-70s-japanese-new-rock": [
+   "60s-70s Japanese new rock",
+   "Japan's “new rock” and underground: psychedelia, hard rock and prog, from The Jacks to Flower Travellin' Band."
+  ],
+  "1975-1988-japanese-rock": [
+   "1975-1988 Japanese rock",
+   "The rock 'n' roll of Carol, the stadium rock of Boøwy and Rebecca, the soul rock of RC Succession: the rock of bubble-era Japan."
   ],
   "city-pop": [
    "City pop",
    "The urban, luxurious pop of bubble-era Japan: AOR, funk and Tokyo nights."
   ],
+  "japanese-techno-pop": [
+   "Japanese techno-pop",
+   "YMO and the Tokyo scene that invented a futuristic electro-pop."
+  ],
+  "j-pop-idols": [
+   "J-pop & idols",
+   "Mainstream Japanese pop: 80s idols, 90s R&B divas, electro-pop and internet pop."
+  ],
   "shibuya-kei": [
    "Shibuya-kei",
    "Cosmopolitan Tokyo pop: samples, bossa, yé-yé, easy listening and cut-up."
   ],
-  "j-rock-japanese-indie": [
-   "J-rock & Japanese indie",
-   "Japanese rock: from Number Girl to Shiina Ringo."
+  "90s-2000s-j-rock": [
+   "90s-2000s J-rock",
+   "The big names of Japanese rock, from the visual kei of X Japan to the garage of Thee Michelle Gun Elephant and Shiina Ringo."
   ],
-  "mandopop": [
-   "Mandopop",
-   "The great voices of Mandarin pop, from Taiwan to China and Singapore: Teresa Teng, Faye Wong, Jay Chou."
+  "japanese-indie": [
+   "Japanese indie",
+   "The dreamy dub of Fishmans, the nervous guitars of Number Girl, math rock and psychedelia: Japan's other rock."
+  ],
+  "japanese-noise-underground": [
+   "Japanese noise & underground",
+   "Japan at its most extreme: the wall of sound of Merzbow, the trance of Boredoms, the psychedelia of Acid Mothers Temple."
+  ],
+  "korean-folk": [
+   "Korean folk",
+   "The protest folk of Kim Min-ki and Yang Hee-eun, then the activist songs and intimate folk of the 80s and 90s."
+  ],
+  "korean-rock": [
+   "Korean rock & blues",
+   "From Sanullim's psychedelia to the heavy metal of Sinawe and Boohwal, the blues of Sinchon Blues and the rock of N.EX.T."
+  ],
+  "korean-pop-ballads": [
+   "Korean pop & ballads (before K-pop)",
+   "The ballads and songwriter pop of Cho Yong-pil, Yoo Jae-ha and Lee Moon-sae, then their soul and jazz heirs of the 90s and 2000s."
+  ],
+  "korean-indie-rock": [
+   "Korean indie rock (Hongdae)",
+   "The independent rock born in the clubs of Seoul's Hongdae district: Deli Spice, No Brain, Huckleberry Finn."
+  ],
+  "k-pop": [
+   "K-pop",
+   "South Korean pop: idols, choreography and maximalist production."
+  ],
+  "taiwanese-campus-folk": [
+   "Taiwanese campus folk",
+   "The “campus folk” of Taipei's students in the late 70s, and the clear voices that carried it on."
+  ],
+  "80s-taiwanese-rock-pop": [
+   "80s Taiwanese rock & pop",
+   "Lo Ta-yu and the rock songwriting of the last years of martial law: social criticism, guitars and rugged ballads."
+  ],
+  "80s-90s-mandopop": [
+   "80s-90s Mandopop",
+   "The golden age of Mandarin ballads, produced in Taipei: Teresa Teng, Jonathan Lee, Wakin Chau, Tsai Chin."
+  ],
+  "new-taiwanese-song": [
+   "New Taiwanese song",
+   "After martial law, pop music reclaims the island's languages: Hokkien, Hakka and committed rock."
+  ],
+  "mandopop-since-1994": [
+   "Mandopop since 1994",
+   "Faye Wong, Jay Chou and their successors: R&B, rock and singer-songwriter pop across the Chinese-speaking world."
   ],
   "cantopop": [
    "Cantopop",
    "Hong Kong's Cantonese-language pop: Sam Hui, Anita Mui, Leslie Cheung, Beyond and their heirs."
+  ],
+  "chinese-rock": [
+   "Chinese rock",
+   "Beijing rock born with Cui Jian, the 90s wave (Tang Dynasty, Dou Wei, Zhang Chu), punk and indie of the 2000s-2020s."
+  ],
+  "60s-80s-indonesian-pop-rock": [
+   "60s-80s Indonesian pop & rock",
+   "The beat of Koes Bersaudara and Dara Puspita, the rock of God Bless, the refined pop of Chrisye and Fariz RM."
+  ],
+  "indonesian-rock-indie-since-1980": [
+   "Indonesian rock & indie since 1980",
+   "The social songs of Iwan Fals, the rock of Slank and Dewa 19, then the indie of Jakarta and Bandung."
+  ],
+  "thai-song-songs-for-life": [
+   "Thai song & songs for life",
+   "The ballroom orchestras of Suntaraporn, then the “songs for life” (phleng phuea chiwit) of Caravan and Carabao, born of the student struggles."
+  ],
+  "80s-2000s-thai-pop-rock": [
+   "80s-2000s Thai pop & rock",
+   "The pop of Bird Thongchai and Asanee–Wasan, the alternative revolution of Modern Dog, the rock of Bodyslam."
+  ],
+  "thai-indie": [
+   "Thai indie",
+   "Bangkok's independent pop: the retro synths of Polycat, the softness of Phum Viphurit and the guitars of Yellow Fang."
+  ],
+  "v-pop": [
+   "V-pop",
+   "Vietnamese pop since Đổi Mới: the four divas, the ballads of Mỹ Tâm and the pop of Hoàng Thùy Linh."
+  ],
+  "vietnamese-rock-indie": [
+   "Vietnamese rock & indie",
+   "Hanoi rock with Bức Tường, the indie pop of Ngọt and the experiments of Rắn Cạp Đuôi."
   ],
   "chanson-realiste-music-hall": [
    "Chanson réaliste & music hall",
@@ -822,15 +1592,31 @@
   ],
   "french-rock": [
    "French rock",
-   "Téléphone, Noir Désir, Bashung, Indochine: rock sung in French."
+   "Rock sung in French, from Téléphone and Trust to Noir Désir, Bashung and Louise Attaque."
+  ],
+  "80s-90s-french-alternative-rock": [
+   "80s-90s French alternative rock",
+   "The “alterno” scene and its independent labels: punk, accordion, raucous party rock and Paris squats."
   ],
   "new-chanson": [
-   "New chanson & French-language pop 2000-2025",
-   "Stromae, Christine and the Queens, Angèle: French-language pop that travels."
+   "French new chanson",
+   "The songwriters who renewed chanson, from Dominique A and Camille to Feu! Chatterton and Zaho de Sagazan."
+  ],
+  "french-language-pop-since-2010": [
+   "French-language pop since 2010",
+   "Synths, R&B and choruses in French: Stromae, Christine and the Queens, Angèle, Clara Luciani, Aya Nakamura."
   ],
   "quebec-chanson": [
    "Quebec chanson",
    "Félix Leclerc, Charlebois, Beau Dommage… and today's Quebec pop."
+  ],
+  "mento": [
+   "Mento",
+   "Jamaican folk before ska: banjo, guitar, rhumba box and bawdy lyrics."
+  ],
+  "calypso-soca": [
+   "Calypso & soca",
+   "The sounds of Trinidad: satirical calypso, then carnival soca."
   ],
   "ska-rocksteady": [
    "Ska & rocksteady",
@@ -844,29 +1630,97 @@
    "Dub (Jamaica)",
    "The remix as an art: echoes, reverbs, bass and drums laid bare by sound engineers."
   ],
+  "lovers-rock": [
+   "Lovers rock",
+   "Romantic reggae from South London, carried by women singers."
+  ],
   "uk-dub-steppers": [
    "UK dub & steppers",
    "Dub from British and French sound systems: steppers, digital, On-U Sound."
   ],
-  "lovers-rock": [
-   "Lovers rock",
-   "Romantic reggae from South London, carried by women singers."
+  "dub-poetry": [
+   "Dub poetry",
+   "Poetry spoken over reggae rhythms: anger, politics and diaspora, between Kingston and London."
+  ],
+  "international-reggae": [
+   "International reggae & late rocksteady",
+   "The stars who took reggae beyond Jamaica."
   ],
   "dancehall": [
    "Dancehall",
    "Deejays over digital riddims, slackness and sound-system energy."
   ],
-  "calypso-soca": [
-   "Calypso & soca",
-   "The sounds of Trinidad: satirical calypso, then carnival soca."
-  ],
   "kompa-zouk": [
    "Kompa & zouk",
    "Haiti and the French Antilles: konpa direk and Kassav's zouk."
   ],
+  "mizik-rasin-haitian-music": [
+   "Mizik rasin & Haitian music",
+   "Electrified Haitian vodou: rara drums, ritual chants and rock, carried by political protest."
+  ],
+  "tango": [
+   "Tango",
+   "Milonga, bandoneon and Buenos Aires melancholy, through nuevo tango and electro-tango."
+  ],
+  "bolero": [
+   "Bolero",
+   "The Latin American love song: guitar trios, velvet voices, from Mexico City to Havana."
+  ],
+  "ranchera-regional-mexican": [
+   "Ranchera & regional Mexican music",
+   "Mariachi, ranchera, norteño and corridos: Mexico's popular song, from the charros to corridos tumbados."
+  ],
+  "tejano-tex-mex": [
+   "Tejano & Tex-Mex",
+   "The music of Texas Mexicans: conjunto accordion, polkas, cumbias and ballads."
+  ],
+  "cuban-music-son-mambo-timba": [
+   "Cuban music (son, mambo, timba)",
+   "Son montuno, bolero, mambo and the Buena Vista revival."
+  ],
+  "boogaloo-latin-soul": [
+   "Boogaloo & Latin soul",
+   "The sound of New York Puerto Ricans: mambo, soul and rhythm & blues, sung in English and Spanish."
+  ],
+  "salsa": [
+   "Salsa",
+   "New York, Puerto Rico, Cuba: the sound of the Fania All-Stars."
+  ],
+  "bachata-merengue": [
+   "Bachata & merengue",
+   "The music of the Dominican Republic: requinto guitar and romance in bachata, accordion and tambora in merengue."
+  ],
+  "cumbia-chicha": [
+   "Cumbia & chicha",
+   "The Colombian rhythm that conquered the continent, down to Peru's psychedelic chicha."
+  ],
+  "andean-afro-peruvian-music": [
+   "Andean & Afro-Peruvian music",
+   "Andean flutes, charango and zampoña; cajón and festejo from Peru's Black coast."
+  ],
+  "nueva-cancion-latin-folk": [
+   "Nueva canción & Latin folk",
+   "Political song and Andean poetry: Violeta Parra, Víctor Jara, Mercedes Sosa."
+  ],
+  "candombe-uruguayan-music": [
+   "Candombe & Uruguayan music",
+   "The Afro-Uruguayan drums of Montevideo and the rock and song they fed."
+  ],
+  "choro": [
+   "Choro",
+   "Rio's instrumental music: virtuosity, mandolin, flute and cavaquinho, ancestor of samba."
+  ],
+  "samba": [
+   "Samba",
+   "Brazil's rhythmic heart: samba schools, partido alto, roda."
+  ],
   "bossa-nova": [
    "Bossa nova",
    "Slowed-down samba and jazz: whispers, syncopated guitar, refined harmony."
+  ],
+  "brazilian-rock": [
+   "Brazilian rock (Jovem Guarda & BRock)",
+   "From the yé-yé rock of the Jovem Guarda to 80s BRock and 2000s indie."
   ],
   "tropicalia": [
    "Tropicália",
@@ -876,65 +1730,73 @@
    "70s MPB",
    "Brazilian singer-songwriter music: Clube da Esquina, Chico, Milton."
   ],
-  "samba": [
-   "Samba",
-   "Brazil's rhythmic heart: samba schools, partido alto, roda."
+  "forro-baiao-mangue-beat": [
+   "Forró, baião & mangue beat",
+   "Brazil's Northeast: accordion, zabumba and triangle, up to Recife's mangue beat mixing in rock and hip-hop."
+  ],
+  "axe-samba-reggae": [
+   "Axé & samba-reggae",
+   "Salvador da Bahia's carnival: Afro blocos, giant drums and trio elétrico pop."
+  ],
+  "sertanejo": [
+   "Sertanejo",
+   "Brazilian country: brother duos, ten-string guitars, romance, now the country's most-played music."
   ],
   "funk-carioca": [
    "Funk carioca & current Brazilian pop",
    "Baile funk from Rio's favelas, tamborzão and global Brazilian pop."
   ],
-  "salsa": [
-   "Salsa",
-   "New York, Puerto Rico, Cuba: the sound of the Fania All-Stars."
-  ],
-  "cuban-music-son-mambo-timba": [
-   "Cuban music (son, mambo, timba)",
-   "Son montuno, bolero, mambo and the Buena Vista revival."
-  ],
-  "cumbia-chicha": [
-   "Cumbia & chicha",
-   "The Colombian rhythm that conquered the continent, down to Peru's psychedelic chicha."
-  ],
-  "reggaeton-urbano-latino": [
-   "Reggaeton & urbano latino",
-   "Puerto Rican dembow turned into the world's most-streamed pop."
-  ],
-  "nueva-cancion-latin-folk": [
-   "Nueva canción & Latin folk",
-   "Political song and Andean poetry: Violeta Parra, Víctor Jara, Mercedes Sosa."
-  ],
   "latin-rock-rock-en-espanol": [
    "Latin rock (rock en español)",
    "Argentine, Mexican and Spanish rock."
   ],
-  "tango": [
-   "Tango",
-   "Milonga, bandoneon and Buenos Aires melancholy, through nuevo tango and electro-tango."
+  "60s-70s-argentine-rock": [
+   "60s-70s Argentine rock",
+   "The birth of rock nacional: the beat of Los Gatos, the blues of Manal, the bands of Spinetta and Charly García."
+  ],
+  "argentine-rock-since-1980": [
+   "Argentine rock since 1980",
+   "From the new wave of Virus and Sumo to the huge crowds of Los Redondos, up to the indie of El Mató a un Policía Motorizado."
+  ],
+  "60s-70s-chilean-rock": [
+   "60s-70s Chilean rock",
+   "Beat, psychedelia and fusion with folk music, before and just after the 1973 coup."
+  ],
+  "80s-90s-chilean-rock": [
+   "80s-90s Chilean rock",
+   "Los Prisioneros against the dictatorship, then the explosion of rock and funk with the return to democracy."
+  ],
+  "chilean-indie-pop": [
+   "Chilean indie pop",
+   "Synths, guitars and songs: Santiago's independent pop, from Javiera Mena to Gepe and Alex Anwandter."
+  ],
+  "latin-chicano-rock": [
+   "Latin & Chicano rock",
+   "Rock and Latin rhythms from the US West Coast."
   ],
   "flamenco-nuevo-flamenco": [
    "Flamenco & nuevo flamenco",
    "Cante jondo, virtuoso guitar and modern fusions."
   ],
-  "afrobeat": [
-   "Afrobeat",
-   "Fela Kuti fuses highlife, funk and jazz: epic grooves and political charge."
+  "reggaeton-urbano-latino": [
+   "Reggaeton & urbano latino",
+   "Puerto Rican dembow turned into the world's most-streamed pop."
   ],
   "highlife-juju": [
    "Highlife & jùjú",
    "Joyful guitars and horns from Ghana, Yoruba polyrhythms from Nigeria."
   ],
+  "afrobeat": [
+   "Afrobeat",
+   "Fela Kuti fuses highlife, funk and jazz: epic grooves and political charge."
+  ],
   "afrobeats": [
    "Afrobeats",
    "Nigerian and Ghanaian pop turned global phenomenon."
   ],
-  "amapiano": [
-   "Amapiano & current South African music",
-   "Log drums, deep house pads, gqom: the club music of Johannesburg and Durban."
-  ],
-  "south-african-music": [
-   "South African music (mbaqanga, jazz, pop)",
-   "Township jazz, mbaqanga and legendary voices."
+  "zamrock-afro-rock": [
+   "Zamrock & 70s Afro-rock",
+   "Psychedelic rock from Zambia and Nigeria: fuzz, wah-wah and African rhythms."
   ],
   "mande-malian-music": [
    "Mande & Malian music",
@@ -944,41 +1806,433 @@
    "Senegalese music (mbalax & more)",
    "Sabar, Cuban guitars and griot voices: Dakar."
   ],
+  "tuareg-desert-blues": [
+   "Tuareg & desert blues",
+   "Hypnotic Saharan guitars: the 'assouf' of the Kel Tamasheq."
+  ],
   "congolese-rumba-soukous": [
    "Congolese rumba & soukous",
    "Crystalline guitars and Congolese dances: the music that made Africa dance."
   ],
-  "tuareg-desert-blues": [
-   "Tuareg & desert blues",
-   "Hypnotic Saharan guitars: the 'assouf' of the Kel Tamasheq."
+  "makossa-central-africa": [
+   "Makossa & Central Africa",
+   "Cameroonian makossa and bikutsi, Gabonese song: the heart of the continent, from Douala to Libreville."
+  ],
+  "lusophone-african-music": [
+   "Lusophone African music",
+   "Angolan semba, Cape Verdean morna, Mozambican marrabenta, Bissau-Guinean gumbé: Africa singing in Portuguese and Creole."
   ],
   "ethiopian-music-ethio-jazz": [
    "Ethiopian music & Ethio-jazz",
    "Addis Ababa's golden age: pentatonic scales, horns, groove (the Éthiopiques series)."
   ],
-  "maghreb-music": [
-   "Chaâbi, Kabyle & Maghreb music",
-   "Algiers chaâbi, the Kabyle songs of Idir and Lounès Matoub, the Morocco of Nass El Ghiwane and the new North African scene."
+  "east-southern-africa": [
+   "East & Southern Africa, Indian Ocean",
+   "Benga, taarab, chimurenga, valiha and Horn of Africa grooves: from Kenya to Zimbabwe, from Djibouti to Madagascar."
+  ],
+  "chimurenga-jit": [
+   "Chimurenga & jit",
+   "Zimbabwe's music: guitars imitating the mbira, liberation songs and jit dance."
+  ],
+  "south-african-music": [
+   "South African music (mbaqanga, jazz, pop)",
+   "Township jazz, mbaqanga and legendary voices."
+  ],
+  "kwaito-gqom-afro-house": [
+   "Kwaito, gqom & Afro house",
+   "House from Johannesburg and Durban: post-apartheid township kwaito, dark minimal gqom, Afro house."
+  ],
+  "amapiano": [
+   "Amapiano & current South African music",
+   "Log drums, deep house pads, gqom: the club music of Johannesburg and Durban."
   ],
   "rai": [
    "Raï",
    "Born in Oran: from Cheikha Rimitti and Bellemou Messaoud to the chebs of the 80s and 90s and Rachid Taha's raï rock."
   ],
+  "gnawa": [
+   "Gnawa",
+   "The ritual music of descendants of West African slaves in Morocco: guembri, qraqeb castanets and trance."
+  ],
+  "ghiwane-moroccan-music": [
+   "Ghiwane & Moroccan music",
+   "The collective songs of Nass El Ghiwane and their fellow bands, Moroccan song and its crossovers with rock, pop and rap."
+  ],
+  "chaabi-kabyle-tunisian-song": [
+   "Chaâbi, Kabyle & Tunisian song",
+   "The chaâbi of the Casbah of Algiers, the poets of Kabylia and the great voices of Tunis."
+  ],
   "tarab-classical-arabic-music": [
    "Tarab & classical Arabic music",
    "The great voices of the Egyptian and Lebanese golden age."
+  ],
+  "khaleeji-arabic-pop": [
+   "Khaleeji & Arabic pop",
+   "Gulf song (khaleeji), oud and orchestras, then Levantine pop and indie: from Jeddah to Doha, from Aden to Amman."
+  ],
+  "egyptian-song-rock": [
+   "Egyptian song & rock",
+   "The satire of Sheikh Imam, the Nubian pop of Mohamed Mounir and the bands carried by Tahrir Square."
+  ],
+  "mahraganat-cairo-scene": [
+   "Mahraganat & new Cairo scene",
+   "From the shaabi of Adaweya to street mahraganat and radical electronics: the sound of Cairo."
+  ],
+  "levant-maghreb-alternative": [
+   "Levant & Maghreb alternative scene",
+   "Beirut indie, Syrian electronic dabke, trance and rock from Tunis and Casablanca."
+  ],
+  "israeli-music": [
+   "Israeli music",
+   "From 70s Tel Aviv rock to Ofra Haza's Yemenite songs and today's fusions."
+  ],
+  "persian-ottoman-art-music": [
+   "Persian & Ottoman art music",
+   "Persian radif, setar, kamancheh and Ottoman makam: the great classical traditions of Iran and Istanbul."
   ],
   "anatolian-iranian-psych": [
    "Anatolian & Iranian pop and psych",
    "Electric saz, fuzz organs and legendary voices from Turkey and pre-revolution Iran."
   ],
-  "indian-filmi-music": [
-   "Indian filmi music",
-   "Bollywood songs and their composers, legendary playback singers."
+  "turkish-pop": [
+   "Turkish pop",
+   "The great voices of Istanbul, from the song contests of the 70s to the pop boom of the 90s."
+  ],
+  "turkish-rock-alternative": [
+   "Turkish rock & alternative",
+   "Istanbul rock, from Şebnem Ferah and Duman to the darkwave of She Past Away and the psychedelia of Baba Zula."
+  ],
+  "turkish-singer-songwriters-ozgun": [
+   "Turkish singer-songwriters (özgün)",
+   "Turkey's committed and poetic song: Livaneli, Ahmet Kaya, Bülent Ortaçgil and their heirs."
+  ],
+  "arabesk": [
+   "Arabesk",
+   "Turkish urban popular song, between Arabic music, makam and string orchestras."
+  ],
+  "anatolian-folk-turku": [
+   "Anatolian folk (türkü)",
+   "Bağlama, aşıks and protest song: Anatolian folk from Ruhi Su to Neşet Ertaş and Kardeş Türküler."
+  ],
+  "persian-pop": [
+   "Persian pop",
+   "Iranian pop before 1979, the exile scene in Los Angeles, and Tehran's independent music and rap."
+  ],
+  "central-asia-caucasus-himalaya": [
+   "Central Asia, Caucasus & Himalaya",
+   "Uzbek song, mugham, Nepalese Buddhist chant: music of the Silk Road and the mountains."
   ],
   "indian-classical-qawwali": [
    "Indian classical music & qawwali",
    "Hindustani and Carnatic ragas, the Sufi trance of qawwali."
+  ],
+  "golden-age-filmi": [
+   "Golden age filmi (50s-60s)",
+   "The composers and voices of Bombay's golden age: Naushad, S. D. Burman, Lata Mangeshkar, Mohammed Rafi."
+  ],
+  "70s-80s-filmi-bollywood-disco": [
+   "70s-80s filmi & Bollywood disco",
+   "The psychedelic funk of R.D. Burman, the disco of Bappi Lahiri and Nazia Hassan, the orchestras of Ilaiyaraaja in the South."
+  ],
+  "bollywood-since-1990": [
+   "Bollywood since 1990",
+   "A. R. Rahman and the composers who renewed Indian film music."
+  ],
+  "south-asian-rock-indie": [
+   "South Asian rock & indie",
+   "Indian and Pakistani rock, Kerala metal and the independent scene of the 2010s."
+  ],
+  "bhangra-asian-underground": [
+   "Bhangra & Asian underground",
+   "Britain's South Asian diaspora: Punjabi bhangra, tablas and drum & bass, dub and rock."
+  ],
+  "music-of-china-korea": [
+   "Music of China & Korea",
+   "Gayageum, pansori and Beijing rock: classical traditions and modern readings."
+  ],
+  "enka-traditional-japanese": [
+   "Enka & traditional Japanese music",
+   "The sentimental Japanese ballad, vibrato and nostalgia, and the shakuhachi of Zen monks."
+  ],
+  "southeast-asia-pacific": [
+   "Southeast Asia & Pacific",
+   "Thai rock, Pinoy rock, V-pop and Papua New Guinean music: from Bangkok to Port Moresby."
+  ],
+  "dangdut-keroncong": [
+   "Dangdut & keroncong",
+   "Javanese keroncong, then dangdut, Indonesian popular music blending orkes melayu, Indian film music and rock."
+  ],
+  "luk-thung-mor-lam": [
+   "Luk thung & mor lam",
+   "Songs of the Thai countryside and the khaen trance of Isan, from Suraphol Sombatcharoen to Pumpuang Duangjan."
+  ],
+  "vietnamese-song-tan-nhac": [
+   "Vietnamese song (tân nhạc)",
+   "Tân nhạc, nhạc vàng and Saigon song: Trịnh Công Sơn, Phạm Duy, Khánh Ly, and the soul and rock of 60s-70s Saigon."
+  ],
+  "hawaii-indigenous-oceania": [
+   "Hawaii & Indigenous Oceania",
+   "Slack-key guitar, ukulele and Aboriginal songs: the music of the Pacific."
+  ],
+  "french-regional-music": [
+   "Breton & regional music of France",
+   "Celtic harp, fest-noz, gwerz and Occitan song: the languages and music of France's regions."
+  ],
+  "fado": [
+   "Fado",
+   "The song of Lisbon and Coimbra: Portuguese guitar, bare voice and saudade."
+  ],
+  "movida-spanish-song": [
+   "Movida & Spanish song",
+   "Singer-songwriters of the transition, the pop explosion of the Madrid Movida and Spanish indie."
+  ],
+  "60s-90s-spanish-rock": [
+   "60s-90s Spanish rock",
+   "60s pop, Andalusian rock, urban rock from Madrid and Barcelona, Basque and Galician punk."
+  ],
+  "spanish-indie": [
+   "Spanish indie",
+   "Independence the Spanish way, from the fragile pop of Family to Vetusta Morla, Hinds and Carolina Durante."
+  ],
+  "60s-cantautori-genoa-milan": [
+   "60s cantautori (Genoa & Milan)",
+   "The first generation of Italian singer-songwriters: the Genoa school, Milan's cabaret and their kin, from Tenco to Paolo Conte."
+  ],
+  "70s-80s-cantautori": [
+   "70s-80s cantautori",
+   "The golden age of Italian singer-songwriters, from Bologna to Rome: commitment, poetry and bold arrangements."
+  ],
+  "neapolitan-scene": [
+   "Neapolitan scene",
+   "Naples and its language: classic canzone, Carosone's swing, the jazz-funk of Napoli Centrale and Pino Daniele's blues."
+  ],
+  "60s-80s-italian-pop": [
+   "60s-80s Italian pop",
+   "The great voices of musica leggera, from Mina and Celentano to Matia Bazar."
+  ],
+  "italian-pop-since-1989": [
+   "Italian pop since 1989",
+   "Italian pop that fills stadiums and crosses borders: Zucchero, Laura Pausini, Jovanotti, Tiziano Ferro."
+  ],
+  "italian-mainstream-rock": [
+   "Italian mainstream rock",
+   "Stadium rock and big choruses, from Vasco Rossi to Gianna Nannini, and the virtuoso humour of Elio e le Storie Tese."
+  ],
+  "italian-new-wave-punk": [
+   "Italian new wave & punk",
+   "Bologna, Florence and Emilia: rock demenziale, dark new wave and “pro-Soviet” punk."
+  ],
+  "italian-alternative-indie": [
+   "Italian alternative & indie",
+   "Independent rock sung in Italian, from Afterhours and Marlene Kuntz to Verdena and Baustelle."
+  ],
+  "schlager": [
+   "Schlager",
+   "German popular song: sentimental melodies, party choruses and dreams of elsewhere."
+  ],
+  "liedermacher": [
+   "Liedermacher",
+   "German-language singer-songwriters: satire, politics and poetry on guitar, on both sides of the Wall."
+  ],
+  "deutschrock": [
+   "Deutschrock",
+   "Rock sung in German, from the firebrands Ton Steine Scherben to the stadiums of Grönemeyer, Die Toten Hosen and Die Ärzte."
+  ],
+  "neue-deutsche-welle": [
+   "Neue Deutsche Welle",
+   "German new wave: punk, synths and songs in German, from the Düsseldorf underground to the charts."
+  ],
+  "hamburger-schule-german-indie": [
+   "Hamburger Schule & German indie",
+   "The intellectual indie rock of Hamburg, from Blumfeld to Tocotronic, and its heirs across Germany."
+  ],
+  "nederbeat": [
+   "Nederbeat",
+   "Dutch beat music of the 60s, from The Hague to Amsterdam: garage, rhythm and blues and the first worldwide hits."
+  ],
+  "kleinkunst": [
+   "Kleinkunst (Dutch & Flemish chanson)",
+   "Literate songs from Amsterdam's cabarets and Flemish folk singers: humour, poetry and melancholy in Dutch."
+  ],
+  "nederpop-dutch-rock": [
+   "Nederpop & Dutch rock",
+   "The Dutch-language pop of Doe Maar and De Dijk, the art pop of The Nits, then alternative rock from the Netherlands."
+  ],
+  "80s-90s-belgian-rock-pop": [
+   "80s-90s Belgian rock & pop",
+   "The Antwerp new wave of TC Matic and Arno, the Dutch-language rock of Raymond van het Groenewoud and De Kreuners, the pop of Vaya Con Dios."
+  ],
+  "belgian-indie-rock": [
+   "Belgian indie rock",
+   "The scene that grew around dEUS in Antwerp: twisted guitars, collage and groove, from Evil Superstars to Balthazar."
+  ],
+  "contemporary-belgian-pop": [
+   "Contemporary Belgian pop",
+   "Distinctive voices and electropop from Flanders and Brussels: Selah Sue, Tamino, Oscar and the Wolf, Zap Mama."
+  ],
+  "nordic-folk-joik": [
+   "Nordic folk & joik",
+   "Sámi chant, fiddles and nyckelharpa, pagan trance: Scandinavian and Finnish traditions reinvented."
+  ],
+  "scandinavian-visa": [
+   "Visa (Scandinavian song)",
+   "Swedish and Norwegian poetic song: a voice, a guitar and fine lyrics, from Evert Taube to Kari Bremnes."
+  ],
+  "swedish-progg": [
+   "Swedish progg",
+   "The alternative music movement of 70s Sweden: political rock, electrified folk and psychedelia, away from the major labels."
+  ],
+  "swedish-language-rock": [
+   "Swedish-language rock",
+   "From the punk of Ebba Grön to the rock of Kent and Håkan Hellström: Sweden singing in its own language."
+  ],
+  "swedish-indie-alternative": [
+   "Swedish indie & alternative",
+   "Retro pop, garage, psychedelia and solitary voices: Sweden's musical exports, from The Cardigans to Anna von Hausswolff."
+  ],
+  "norwegian-language-rock": [
+   "Norwegian-language rock",
+   "Oslo's punk and new wave around 1980, the four big bands of 80s rock in Norwegian, and regional rock."
+  ],
+  "norwegian-indie-alternative": [
+   "Norwegian indie & alternative",
+   "Dark rock, long-running psychedelia and singular pop from Bergen, Oslo and Trondheim, from Motorpsycho to Susanne Sundfør."
+  ],
+  "70s-80s-danish-rock": [
+   "70s-80s Danish rock",
+   "The Danish-language rock of Gasolin' and Kim Larsen, the humour of Shu-bi-dua, then the new wave of Kliché and Sort Sol."
+  ],
+  "danish-indie-pop": [
+   "Danish indie & pop",
+   "Dreamy rock, distorted guitars and electropop from Copenhagen, from Mew and The Raveonettes to MØ and ML Buch."
+  ],
+  "klezmer": [
+   "Klezmer & Jewish music of Europe",
+   "The wedding music of Eastern European Jews, its New York revival and its punk or electronic reworkings."
+  ],
+  "balkan-brass-romani-music": [
+   "Balkan brass & Romani music",
+   "Brass at breakneck speed, Roma fiddles and voices, from Romanian and Serbian weddings to stages worldwide."
+  ],
+  "eastern-european-traditions": [
+   "Eastern European traditions",
+   "Bulgarian polyphony, Transylvanian fiddles, Romanian doinas and pan pipes: rural traditions and their great performers."
+  ],
+  "ex-yugoslav-rock-pop": [
+   "Ex-Yugoslav rock & pop",
+   "Sarajevo's rock, the new wave of Zagreb and Belgrade, then the scenes of the countries born out of Yugoslavia."
+  ],
+  "balkan-electronic-balkancore": [
+   "Balkan electronic & balkancore",
+   "Chalga, turbo-folk, manele and brass bands taken to the club: from the Bucovina Club nights of the 2000s to the balkancore of Sofia and Belgrade."
+  ],
+  "rebetiko-laiko": [
+   "Rebetiko & laiko",
+   "The bouzouki blues of Greek ports, from the hashish dens of Piraeus to the great popular voices of the 50s to 70s."
+  ],
+  "entekhno": [
+   "Entekhno (Greek art song)",
+   "Greek poetry set to music by Theodorakis and Hadjidakis, and the voices that carried it."
+  ],
+  "greek-rock": [
+   "Greek rock",
+   "Rock sung in Greek, from Pavlos Sidiropoulos to Trypes and Xylina Spathia, between blues, post-punk and Balkan music."
+  ],
+  "greek-pop-indie": [
+   "Greek pop & indie",
+   "From Athens club pop to electronic music and indie, up to the folk-infused pop of Marina Satti."
+  ],
+  "70s-80s-romanian-rock": [
+   "70s-80s Romanian rock",
+   "The mythological folk rock of Phoenix, the prog of Sfinx and the hard rock of the Ceaușescu years."
+  ],
+  "romanian-folk": [
+   "Romanian folk",
+   "Guitar-playing singers who emerged around the Cenaclul Flacăra and the theatres: poems set to music, irony and nostalgia."
+  ],
+  "romanian-moldovan-alternative": [
+   "Romanian & Moldovan alternative",
+   "From Bucharest and Cluj to Chișinău: alternative rock, stoner and the folkloric punk of Zdob și Zdub."
+  ],
+  "60s-80s-hungarian-beat-rock": [
+   "60s-80s Hungarian beat & rock",
+   "The beat of Illés, the groove of Locomotiv GT, the rock 'n' roll of Hungaria and the songs of Cseh Tamás."
+  ],
+  "hungarian-underground-alternative": [
+   "Hungarian underground & alternative",
+   "Budapest's 80s avant-garde, shamanic punk and art brut, then the alternative rock of Quimby and Kispál és a Borz."
+  ],
+  "czech-song-folk": [
+   "Czech song & folk",
+   "Protest songs by Karel Kryl and Marta Kubišová, sung theatre and folk singers from Prague to Ostrava."
+  ],
+  "czechoslovak-big-beat-prog": [
+   "Czechoslovak big beat & prog",
+   "Czech and Slovak rock before 1989: beat, blues and long progressive pieces under censorship."
+  ],
+  "czech-underground-alternative": [
+   "Czech underground & alternative",
+   "From the banned concerts of DG 307 and the Plastic People to rock in opposition and punk after 1989."
+  ],
+  "czech-rock-pop-since-1990": [
+   "Czech rock & pop since 1990",
+   "The bands filling Czech venues since the Velvet Revolution, from Lucie and Kabát to Tata Bojs."
+  ],
+  "polish-big-beat-prog": [
+   "Polish big beat & prog",
+   "Poland in the 60s and 70s: beat, sung poetry, blues and progressive rock, around Czesław Niemen."
+  ],
+  "80s-polish-rock": [
+   "80s Polish rock",
+   "The great wave of Polish rock, born under martial law: Maanam, Republika, the post-punk of Siekiera, Kult."
+  ],
+  "polish-rock-pop-since-1990": [
+   "Polish rock & pop since 1990",
+   "The alternative rock of Hey and Myslovitz, then the artful pop of Brodka and Dawid Podsiadło."
+  ],
+  "ukrainian-folk-neofolk": [
+   "Ukrainian folk & neo-folk",
+   "Traditional voices and their reinventions: the polyphony of DakhaBrakha, the electro-folk of ONUKA and Go_A."
+  ],
+  "ukrainian-rock": [
+   "Ukrainian rock",
+   "From Lviv's rock at the end of the USSR to the stadiums of Okean Elzy: electric guitars in Ukrainian."
+  ],
+  "ukrainian-pop": [
+   "Ukrainian pop",
+   "From Sofia Rotaru to Jamala: Soviet-era pop, Eurovision and electronic pop from Kyiv."
+  ],
+  "russian-bards-chanson": [
+   "Russian bards & chanson",
+   "Poets with guitars whose songs circulated on home-made tapes, from Vysotsky to Okudzhava, and the songs of the underworld."
+  ],
+  "80s-soviet-rock": [
+   "80s Soviet rock",
+   "Leningrad's apartment concerts, Siberian punk and the bands of perestroika: Kino, Akvarium, Grazhdanskaya Oborona."
+  ],
+  "russian-rock-since-1990": [
+   "Russian rock since 1990",
+   "Rock after the USSR: Zemfira, Mumiy Troll, the fairy-tale punk of Korol i Shut and the swagger of Leningrad."
+  ],
+  "90s-2000s-russian-pop": [
+   "90s-2000s Russian pop",
+   "The pop, dance and music videos of 90s Russia, then the pop of MakSim."
+  ],
+  "russian-indie-electronic": [
+   "Russian indie & electronic",
+   "Acoustic reggae, electropop and dreamy techno: the Russian-language independent scene of the 2000s and 2010s."
+  ],
+  "electronic-pioneers": [
+   "Electronic pioneers & musique concrète",
+   "Magnetic tape, oscillators, early synths: the inventors of electronic sound."
+  ],
+  "plunderphonics-sound-collage": [
+   "Plunderphonics & sound collage",
+   "Music made of music: samples, collages and détournement, from Oswald's manifesto to mash-ups."
+  ],
+  "contemporary-avant-garde": [
+   "Contemporary & avant-garde music",
+   "Postwar art music: chance, sound masses, player piano and deep listening."
   ],
   "minimalism": [
    "Minimalism",
@@ -992,625 +2246,41 @@
    "Drone & experimental ambient",
    "Sustained tones, saturation and immersion: from Sunn O))) to Kali Malone's organs."
   ],
+  "dark-ambient": [
+   "Dark ambient",
+   "Cavernous drones, rumbles and silences: ambient turned towards shadow, ritual and the abyss."
+  ],
+  "field-recordings-soundscapes": [
+   "Field recordings & soundscapes",
+   "The sound of the world recorded and composed: forests, cities, rivers and underwater life."
+  ],
+  "industrial-music": [
+   "Industrial music",
+   "Noise, provocation, machines and tapes: Throbbing Gristle and its heirs."
+  ],
   "noise-power-electronics": [
    "Noise & power electronics",
    "Sound as raw matter: feedback, harsh noise and Japanoise."
-  ],
-  "film-music": [
-   "Film music",
-   "Composers whose soundtracks became albums in their own right."
-  ],
-  "new-wave": [
-   "New wave",
-   "Post-punk pop: synths, nervy guitars, irony and haircuts."
-  ],
-  "dance-punk-disco-punk": [
-   "Dance-punk & disco-punk",
-   "Funk bass, cowbell and punk guitars: from New York no wave to DFA."
-  ],
-  "soft-rock-yacht-rock": [
-   "Soft rock & yacht rock",
-   "Polished songwriting, luxurious production, California and American FM radio."
-  ],
-  "stadium-rock": [
-   "Stadium rock (80s-2000s)",
-   "The huge bands that filled stadiums all over the world."
-  ],
-  "latin-chicano-rock": [
-   "Latin & Chicano rock",
-   "Rock and Latin rhythms from the US West Coast."
-  ],
-  "eurodance": [
-   "Eurodance",
-   "Four-on-the-floor kicks, choruses sung by women, rapped verses: the European hits of the 90s."
-  ],
-  "latin-pop": [
-   "Latin pop",
-   "The superstars of Spanish-language pop, from ballads to global hits."
-  ],
-  "new-age-celtic-music": [
-   "New age & Celtic music",
-   "Pads, harps, ethereal choirs: Enya, Mike Oldfield and mainstream ambient."
-  ],
-  "80s-singer-songwriters": [
-   "80s singer-songwriters",
-   "From Kate Bush to Tracy Chapman: strong personalities, crafted songs and first solo records."
-  ],
-  "90s-singer-songwriters": [
-   "90s singer-songwriters",
-   "Jeff Buckley, Beck, Sheryl Crow: guitars, confessions and singular writers of the 90s."
-  ],
-  "2000s-2020s-singer-songwriters": [
-   "Singer-songwriters 2000-2025",
-   "From Rufus Wainwright to Lana Del Rey: the great solo writers of the 21st century."
-  ],
-  "new-orleans-rhythm-blues": [
-   "New Orleans rhythm & blues",
-   "Boogie piano, second line and nascent funk: the sound of the Crescent City."
-  ],
-  "doo-wop": [
-   "Doo-wop",
-   "Street-corner a cappella harmonies, from New York to Los Angeles."
-  ],
-  "gospel": [
-   "Gospel",
-   "African American church singing, the matrix of soul."
-  ],
-  "quiet-storm-boogie": [
-   "Quiet storm & boogie",
-   "Smooth adult R&B, then synthetic post-disco groove."
-  ],
-  "2000s-rnb": [
-   "2000s R&B",
-   "The R&B of the 2000s: Timbaland, the Neptunes, divas and crooners."
-  ],
-  "bounce-dirty-south": [
-   "Bounce & 2000s dirty south",
-   "New Orleans, Houston, Atlanta: Cash Money, crunk and chopped not slopped."
-  ],
-  "2010s-hip-hop": [
-   "2010s West Coast & East Coast hip-hop",
-   "The post-Kanye generation: realism, introspection and adventurous beats."
-  ],
-  "international-reggae": [
-   "International reggae & late rocksteady",
-   "The stars who took reggae beyond Jamaica."
-  ],
-  "irish-celtic-folk": [
-   "Irish & Celtic folk",
-   "Uilleann pipes, fiddle, ballads: the Irish tradition and its reinterpretations."
-  ],
-  "american-primitive": [
-   "Fingerstyle & American primitive",
-   "Solo acoustic guitar, open tunings and dreamy blues: John Fahey and his heirs."
-  ],
-  "global-bass-music": [
-   "Global bass music",
-   "Hybrid club music: baile funk, kuduro, digital cumbia, gqom, sounds of the Global South."
-  ],
-  "soul-jazz-jazz-funk": [
-   "Soul jazz & jazz funk",
-   "Hammond organ, funky grooves and horns: jazz you can dance to."
-  ],
-  "melodic-death-metal": [
-   "Melodic death metal",
-   "Death metal from Gothenburg and Finland: Iron Maiden-style harmonised riffs over growled vocals."
-  ],
-  "glam-metal": [
-   "Glam metal",
-   "The made-up hard rock of Los Angeles: hairspray, catchy riffs, stadium choruses and power ballads."
-  ],
-  "viking-folk-metal": [
-   "Viking & folk metal",
-   "Norse mythology, traditional instruments and epic choirs over a black or death metal base."
-  ],
-  "traditional-pop-crooners": [
-   "Traditional pop & crooners",
-   "Great voices, orchestras and the Great American Songbook: from Judy Garland and Tony Bennett to Michael Bublé and Laufey."
-  ],
-  "ranchera-regional-mexican": [
-   "Ranchera & regional Mexican music",
-   "Mariachi, ranchera, norteño and corridos: Mexico's popular song, from the charros to corridos tumbados."
-  ],
-  "lusophone-african-music": [
-   "Lusophone African music",
-   "Angolan semba, Cape Verdean morna, Mozambican marrabenta, Bissau-Guinean gumbé: Africa singing in Portuguese and Creole."
-  ],
-  "makossa-central-africa": [
-   "Makossa & Central Africa",
-   "Cameroonian makossa and bikutsi, Gabonese song: the heart of the continent, from Douala to Libreville."
-  ],
-  "east-southern-africa": [
-   "East & Southern Africa, Indian Ocean",
-   "Benga, taarab, chimurenga, valiha and Horn of Africa grooves: from Kenya to Zimbabwe, from Djibouti to Madagascar."
-  ],
-  "central-asia-caucasus-himalaya": [
-   "Central Asia, Caucasus & Himalaya",
-   "Uzbek song, mugham, Nepalese Buddhist chant: music of the Silk Road and the mountains."
-  ],
-  "southeast-asia-pacific": [
-   "Southeast Asia & Pacific",
-   "Thai rock, Pinoy rock, V-pop and Papua New Guinean music: from Bangkok to Port Moresby."
-  ],
-  "balkans-eastern-europe": [
-   "Balkans & Eastern Europe",
-   "Gypsy brass bands, Bulgarian polyphony, Romanian fiddles: the popular music of the Balkans and the Carpathians."
-  ],
-  "khaleeji-arabic-pop": [
-   "Khaleeji & Arabic pop",
-   "Gulf song (khaleeji), oud and orchestras, then Levantine pop and indie: from Jeddah to Doha, from Aden to Amman."
-  ],
-  "sacred-music-polyphony": [
-   "Sacred music & polyphony",
-   "Renaissance polyphony and liturgical choirs, from Palestrina to the present day."
-  ],
-  "epic-heavy-metal-speed-metal": [
-   "Epic heavy metal & speed metal",
-   "1980s American and German heavy metal: sagas, falsettos, speed tempos and underground cult."
-  ],
-  "crossover-thrash": [
-   "Crossover thrash",
-   "Thrash meets hardcore punk: short songs, skating, moshing and humour."
-  ],
-  "groove-metal": [
-   "Groove metal",
-   "Thrash slowed down to syncopated riffs and barked vocals: Texas, Louisiana, Brazil."
-  ],
-  "technical-brutal-death-metal": [
-   "Technical & brutal death metal",
-   "Virtuosity, labyrinthine structures, slams and dissonance: death metal pushed to the extreme."
-  ],
-  "deathcore": [
-   "Deathcore",
-   "Death metal and metalcore: crushing breakdowns, growls and piercing shrieks."
-  ],
-  "war-metal": [
-   "War metal & bestial black/death",
-   "Primitive, chaotic, saturated black and death metal in the wake of Blasphemy."
-  ],
-  "atmospheric-black-metal": [
-   "Atmospheric black metal",
-   "Keyboard layers, long hypnotic pieces, forests and landscapes: contemplative black metal."
-  ],
-  "depressive-black-metal-dsbm": [
-   "Depressive black metal (DSBM)",
-   "Slow tempos, repetitive guitars, despairing screams: the darkest side of black metal."
-  ],
-  "death-doom-funeral-doom": [
-   "Death-doom & funeral doom",
-   "Doom slowed to a standstill, cavernous growls and funereal melancholy."
-  ],
-  "drone-metal": [
-   "Drone metal",
-   "Riffs held forever, extreme volume, little or no drums: metal reduced to vibration."
-  ],
-  "avant-garde-metal": [
-   "Avant-garde metal",
-   "Metal unhinged: cabaret, electronics, jazz, opera and collage."
-  ],
-  "oriental-world-folk-metal": [
-   "Oriental metal & world folk metal",
-   "Middle Eastern scales, traditional instruments and local languages: from the Middle East to Mongolia and Aotearoa."
-  ],
-  "japanese-metal-kawaii-metal": [
-   "Japanese metal & kawaii metal",
-   "From Loudness's heavy metal to visual kei, then the idol-metal fusion."
-  ],
-  "neue-deutsche-harte": [
-   "Neue Deutsche Härte",
-   "Martial riffs, industrial synths and deep German vocals, in Rammstein's wake."
-  ],
-  "fado": [
-   "Fado",
-   "The song of Lisbon and Coimbra: Portuguese guitar, bare voice and saudade."
-  ],
-  "greek-music": [
-   "Greek music (rebetiko, laiko, entechno)",
-   "The blues of the Greek ports on bouzouki, then the art songs of the great composers and taverna pop."
-  ],
-  "cantautori-canzone": [
-   "Italian song (cantautori & canzone)",
-   "Italian singer-songwriters and Neapolitan song: poetry, commitment and sweeping melodies."
-  ],
-  "neue-deutsche-welle": [
-   "Neue Deutsche Welle",
-   "German new wave: punk, synths and songs in German, from the Düsseldorf underground to the charts."
-  ],
-  "german-rock-song": [
-   "German rock & song",
-   "Liedermacher, Deutschrock, punk and the Hamburger Schule: the other story of music sung in German."
-  ],
-  "nordic-folk-joik": [
-   "Nordic folk & joik",
-   "Sámi chant, fiddles and nyckelharpa, pagan trance: Scandinavian and Finnish traditions reinvented."
-  ],
-  "klezmer": [
-   "Klezmer & Jewish music of Europe",
-   "The wedding music of Eastern European Jews, its New York revival and its punk or electronic reworkings."
-  ],
-  "french-regional-music": [
-   "Breton & regional music of France",
-   "Celtic harp, fest-noz, gwerz and Occitan song: the languages and music of France's regions."
-  ],
-  "russian-soviet-rock": [
-   "Russian & Soviet rock",
-   "Leningrad apartment rock, Siberian punk and the big bands of perestroika."
-  ],
-  "movida-spanish-song": [
-   "Movida & Spanish song",
-   "Singer-songwriters of the transition, the pop explosion of the Madrid Movida and Spanish indie."
-  ],
-  "belgian-rap": [
-   "Belgian rap",
-   "Brussels and Liège: from Starflam to the Damso, Hamza and Roméo Elvis generation, now a stronghold of French-language rap."
-  ],
-  "quebec-rap": [
-   "Quebec rap",
-   "Montreal rap in French, Creole and English: from Loco Locass's committed rap to Dead Obies' franglais."
-  ],
-  "french-speaking-african-rap": [
-   "French-speaking African rap",
-   "Dakar, Ouagadougou, Brazzaville: committed rap in French and national languages, often a political voice."
-  ],
-  "german-rap": [
-   "German rap",
-   "From the hip-hop of Heidelberg and Hamburg to Berlin gangsta rap and the headliners of the 2010s."
-  ],
-  "italian-rap": [
-   "Italian rap",
-   "From the underground posses of Milan and Bologna to the Italian trap that rules the charts."
-  ],
-  "japanese-korean-rap": [
-   "Japanese & Korean rap",
-   "Hip-hop from Tokyo and Seoul: 90s pioneers, conscious rap and today's scenes."
-  ],
-  "spanish-latin-rap": [
-   "Spanish & Latin rap",
-   "Madrid, Zaragoza, Santiago, Caracas, Buenos Aires: Spanish-language rap, from boom bap to Argentine trap."
-  ],
-  "uk-hip-hop-road-rap": [
-   "UK hip-hop & road rap",
-   "British rap beyond grime: London pioneers, conscious rap and street-level road rap."
-  ],
-  "horrorcore": [
-   "Horrorcore",
-   "Rap that borrows from horror films: gory violence, occultism and black humour."
-  ],
-  "bay-area-mob-music-hyphy": [
-   "Bay Area: mob music & hyphy",
-   "Rap from Oakland and Vallejo: funk, local slang, independence and the hyphy craze of the 2000s."
-  ],
-  "rage-plugg": [
-   "Rage & plugg",
-   "Blown-out synths, huge bass and processed voices: post-Whole Lotta Red trap and its plugg melodies."
-  ],
-  "boom-bap-revival-griselda-co": [
-   "Boom bap revival (Griselda & co)",
-   "Dusty drumless samples, cold flows and street luxury: New York boom bap reborn via Buffalo."
-  ],
-  "surf-rock": [
-   "Surf rock",
-   "Fender guitars drenched in reverb, tremolo and galloping drums: Californian instrumentals and their heirs."
-  ],
-  "southern-rock": [
-   "Southern rock",
-   "Rock from the American South: twin guitars, boogie, country and blues, long solos on stage."
-  ],
-  "heartland-rock": [
-   "Heartland rock",
-   "Rock of small-town America: rallying choruses, straightforward guitars and working-class stories."
-  ],
-  "space-rock": [
-   "Space rock",
-   "Hypnotic riffs, synth drones and cosmic effects: rock that takes off, from Hawkwind to Spiritualized."
-  ],
-  "garage-rock-revival": [
-   "Garage rock revival (2000s)",
-   "The return of dirty guitars and short choruses in the early 2000s, from Stockholm to Nashville."
-  ],
-  "jam-bands": [
-   "Jam bands",
-   "Live bands that improvise for hours: rock, bluegrass, funk and jazz mixed, with a devoted following."
-  ],
-  "oi-street-punk": [
-   "Oi! & street punk",
-   "The punk of the British working class: terrace chants, direct tempos, streets and pubs."
-  ],
-  "anarcho-punk": [
-   "Anarcho-punk",
-   "Punk as a political movement: pacifism, DIY, collage sleeves and independent labels."
-  ],
-  "crust-dbeat": [
-   "Crust & d-beat",
-   "Hardcore blackened by metal: Discharge's d-beat, greasy guitars and apocalyptic visions."
-  ],
-  "horror-punk-deathrock": [
-   "Horror punk & deathrock",
-   "B-movie punk and goth rock: make-up, graveyards, catchy choruses and cavernous bass."
-  ],
-  "no-wave": [
-   "No wave",
-   "Late-70s New York: noise, dissonance, dislocated funk and a refusal of every rock rule."
-  ],
-  "folk-punk-celtic-punk": [
-   "Folk punk & Celtic punk",
-   "Acoustic guitars, accordions, banjos and bagpipes played with punk energy."
-  ],
-  "garage-punk": [
-   "Garage punk",
-   "60s garage played louder, faster and dirtier, proudly lo-fi."
-  ],
-  "powerviolence": [
-   "Powerviolence",
-   "Hardcore pushed to the limit: thirty-second songs, blast beats and crushing slowdowns."
-  ],
-  "japanese-punk": [
-   "Japanese punk",
-   "From radical Tokyo hardcore to popular melodic punk: The Stalin, Gauze, The Blue Hearts."
-  ],
-  "psychobilly": [
-   "Psychobilly",
-   "Rockabilly and punk under the moon: slapped double bass, quiffs, horror films and speed."
-  ],
-  "alternative-metal": [
-   "Alternative metal",
-   "Metal outside the codes: funk grooves, odd structures and darkness, between Faith No More, Helmet and Tool."
-  ],
-  "symphonic-black-metal": [
-   "Symphonic black metal",
-   "Black metal in widescreen: orchestral keyboards, choirs and grandiosity."
-  ],
-  "brazilian-metal": [
-   "Brazilian metal",
-   "Belo Horizonte and São Paulo: primitive, savage thrash and death that inspired black metal."
-  ],
-  "dungeon-synth": [
-   "Dungeon synth",
-   "Born on the fringes of Norwegian black metal: lo-fi keyboards, atmospheres of dungeons, forests and medieval fantasy."
-  ],
-  "electroclash": [
-   "Electroclash",
-   "80s synths, cold voices, irony and trashy glamour: the electro-pop of New York, Munich and Berlin clubs."
-  ],
-  "witch-house": [
-   "Witch house",
-   "Slowed chopped-and-screwed bass, spectral synths, drowned vocals and occult aesthetics."
-  ],
-  "progressive-house-tech-house": [
-   "Progressive house & tech house",
-   "Slow builds, pads and hypnotic grooves: the house of long sets, from Sasha to Eric Prydz."
-  ],
-  "balearic-cosmic-disco": [
-   "Balearic & cosmic disco",
-   "Slowed, dreamy disco from Ibiza and Norway: guitars, floating synths and sunsets."
-  ],
-  "lo-fi-house-outsider-house": [
-   "Lo-fi house & outsider house",
-   "Dusty, saturated house that sounds taped, between melancholy and nostalgia."
-  ],
-  "northern-soul": [
-   "Northern soul",
-   "Rare, fast, danceable American soul 45s, worshipped in the clubs of the North of England."
-  ],
-  "chicago-soul": [
-   "Chicago soul",
-   "Chicago soul: delicate vocal harmonies, silky horns and messages of hope, around Curtis Mayfield."
-  ],
-  "blue-eyed-soul": [
-   "Blue-eyed soul",
-   "Soul sung by white artists, from the Righteous Brothers to Simply Red."
-  ],
-  "go-go": [
-   "Go-go",
-   "Washington D.C. funk: non-stop percussion, call and response with the crowd, shows without a break."
-  ],
-  "p-funk": [
-   "P-funk",
-   "George Clinton's galaxy: cosmic funk, rubbery bass, humour and extraterrestrial mythology."
-  ],
-  "soul-revival": [
-   "Soul revival",
-   "60s soul replayed on vintage gear, around the Daptone label and its heirs."
-  ],
-  "big-band": [
-   "Big band",
-   "The big orchestras: horn sections and sophisticated arrangements, from swing at Carnegie Hall to today's orchestras."
-  ],
-  "latin-jazz-afro-cuban-jazz": [
-   "Latin jazz & Afro-Cuban jazz",
-   "Jazz on the Cuban clave: congas, piano montunos and improvisation."
-  ],
-  "brazilian-jazz": [
-   "Brazilian jazz",
-   "Samba jazz, fusion and improvisation: Brazil's jazz, from Moacir Santos to Hermeto Pascoal."
-  ],
-  "aacm-avant-garde-jazz": [
-   "AACM & avant-garde jazz",
-   "Chicago's AACM musicians and their heirs: composition, silence, little instruments and large forms."
-  ],
-  "acid-jazz": [
-   "Acid jazz",
-   "Late-80s London: jazz funk, soul and hip-hop for dancing, around Gilles Peterson."
-  ],
-  "smooth-jazz": [
-   "Smooth jazz",
-   "Soft, polished instrumental jazz for FM radio: silky saxophone, light groove."
-  ],
-  "japanese-jazz": [
-   "Japanese jazz",
-   "Tokyo jazz, long obscure then rediscovered: hard bop, piano trios and fusion."
-  ],
-  "polish-jazz": [
-   "Polish jazz",
-   "The Polish school, from Komeda and his film scores to Tomasz Stańko and his heirs."
-  ],
-  "electro-swing": [
-   "Electro swing",
-   "1930s swing over house and hip-hop beats."
-  ],
-  "jump-blues": [
-   "Jump blues",
-   "The blues of postwar small bands: shouting saxophones, boogie and humour, ancestor of rock 'n' roll."
-  ],
-  "piedmont-blues": [
-   "Piedmont blues",
-   "East Coast blues: fingerpicked guitar, ragtime and song, lighter than the Delta."
-  ],
-  "british-blues-boom": [
-   "British blues boom",
-   "Young Brits who discovered Chicago blues and played it louder: the breeding ground of hard rock."
-  ],
-  "soul-blues": [
-   "Soul blues & contemporary blues",
-   "Blues tinged with Southern soul, then the new generation: today's guitarists and singers."
-  ],
-  "boogie-woogie-piano-blues": [
-   "Boogie-woogie & piano blues",
-   "Piano rolling in the left hand: from Chicago rent parties to the Chess pianists."
-  ],
-  "swamp-blues": [
-   "Swamp blues",
-   "Baton Rouge blues: lazy rhythms, harmonica and echo, around producer Jay Miller."
-  ],
-  "rockabilly": [
-   "Rockabilly",
-   "White Southern rock 'n' roll: slapped double bass, Sun Records echo, sped-up country."
-  ],
-  "western-swing": [
-   "Western swing",
-   "Country that swings: fiddles, steel guitar and horns for Texas dance halls."
-  ],
-  "bakersfield-sound": [
-   "Bakersfield sound",
-   "California's answer to polished Nashville: biting Telecaster, rock rhythm and honky-tonk."
-  ],
-  "nashville-sound-countrypolitan": [
-   "Nashville sound & countrypolitan",
-   "Country from the Nashville studios: strings, hushed choirs and velvet voices to win over pop."
-  ],
-  "old-time-appalachian-music": [
-   "Old-time & Appalachian music",
-   "Fiddles, banjos and mountain ballads: the rural music before country, and its revival."
-  ],
-  "texas-country-red-dirt": [
-   "Texas country & red dirt",
-   "Texas songwriters and Oklahoma country rock: roads, bars and stories."
-  ],
-  "cajun-zydeco": [
-   "Cajun & zydeco",
-   "French-speaking Louisiana: accordion, fiddle, rubboard, waltzes and two-steps."
-  ],
-  "neofolk": [
-   "Neofolk",
-   "Martial acoustic guitars, percussion and pagan imagery: dark folk born from industrial music."
-  ],
-  "anti-folk": [
-   "Anti-folk",
-   "Scruffy, funny New York folk, born in reaction to the seriousness of singer-songwriters."
-  ],
-  "j-pop-idols": [
-   "J-pop & idols",
-   "Mainstream Japanese pop: 80s idols, 90s R&B divas, electro-pop and internet pop."
-  ],
-  "sophisti-pop": [
-   "Sophisti-pop",
-   "British pop in a suit: jazz, soul and polished production, elegant melancholy."
-  ],
-  "bubblegum-teen-pop": [
-   "Bubblegum & teen pop",
-   "Pop tailored for teenagers, from the studios of 1968 to the boy bands of 2000."
-  ],
-  "bedroom-pop": [
-   "Bedroom pop",
-   "Pop recorded alone in a bedroom and shared online: soft guitars, close voices, intimate melodies."
-  ],
-  "mento": [
-   "Mento",
-   "Jamaican folk before ska: banjo, guitar, rhumba box and bawdy lyrics."
-  ],
-  "dub-poetry": [
-   "Dub poetry",
-   "Poetry spoken over reggae rhythms: anger, politics and diaspora, between Kingston and London."
-  ],
-  "mizik-rasin-haitian-music": [
-   "Mizik rasin & Haitian music",
-   "Electrified Haitian vodou: rara drums, ritual chants and rock, carried by political protest."
-  ],
-  "bachata-merengue": [
-   "Bachata & merengue",
-   "The music of the Dominican Republic: requinto guitar and romance in bachata, accordion and tambora in merengue."
-  ],
-  "forro-baiao-mangue-beat": [
-   "Forró, baião & mangue beat",
-   "Brazil's Northeast: accordion, zabumba and triangle, up to Recife's mangue beat mixing in rock and hip-hop."
-  ],
-  "axe-samba-reggae": [
-   "Axé & samba-reggae",
-   "Salvador da Bahia's carnival: Afro blocos, giant drums and trio elétrico pop."
-  ],
-  "choro": [
-   "Choro",
-   "Rio's instrumental music: virtuosity, mandolin, flute and cavaquinho, ancestor of samba."
-  ],
-  "sertanejo": [
-   "Sertanejo",
-   "Brazilian country: brother duos, ten-string guitars, romance, now the country's most-played music."
-  ],
-  "boogaloo-latin-soul": [
-   "Boogaloo & Latin soul",
-   "The sound of New York Puerto Ricans: mambo, soul and rhythm & blues, sung in English and Spanish."
-  ],
-  "bolero": [
-   "Bolero",
-   "The Latin American love song: guitar trios, velvet voices, from Mexico City to Havana."
-  ],
-  "andean-afro-peruvian-music": [
-   "Andean & Afro-Peruvian music",
-   "Andean flutes, charango and zampoña; cajón and festejo from Peru's Black coast."
-  ],
-  "tejano-tex-mex": [
-   "Tejano & Tex-Mex",
-   "The music of Texas Mexicans: conjunto accordion, polkas, cumbias and ballads."
-  ],
-  "kwaito-gqom-afro-house": [
-   "Kwaito, gqom & Afro house",
-   "House from Johannesburg and Durban: post-apartheid township kwaito, dark minimal gqom, Afro house."
-  ],
-  "chimurenga-jit": [
-   "Chimurenga & jit",
-   "Zimbabwe's music: guitars imitating the mbira, liberation songs and jit dance."
-  ],
-  "zamrock-afro-rock": [
-   "Zamrock & 70s Afro-rock",
-   "Psychedelic rock from Zambia and Nigeria: fuzz, wah-wah and African rhythms."
-  ],
-  "israeli-music": [
-   "Israeli music",
-   "From 70s Tel Aviv rock to Ofra Haza's Yemenite songs and today's fusions."
-  ],
-  "bhangra-asian-underground": [
-   "Bhangra & Asian underground",
-   "Britain's South Asian diaspora: Punjabi bhangra, tablas and drum & bass, dub and rock."
-  ],
-  "enka-traditional-japanese": [
-   "Enka & traditional Japanese music",
-   "The sentimental Japanese ballad, vibrato and nostalgia, and the shakuhachi of Zen monks."
   ],
   "glitch-microsound": [
    "Glitch & microsound",
    "Digital errors as material: clicks, skipping CDs, sine waves and electronic minimalism."
   ],
-  "video-game-music": [
-   "Video game music",
-   "From 16-bit melodies turned classics to the orchestral and electronic scores of indie games."
+  "sacred-music-polyphony": [
+   "Sacred music & polyphony",
+   "Renaissance polyphony and liturgical choirs, from Palestrina to the present day."
   ],
   "exotica-space-age-pop": [
    "Exotica & space age pop",
    "1950s dreams of faraway islands and outer space: percussion, birdcalls, stereo orchestras."
   ],
-  "contemporary-avant-garde": [
-   "Contemporary & avant-garde music",
-   "Postwar art music: chance, sound masses, player piano and deep listening."
+  "film-music": [
+   "Film music",
+   "Composers whose soundtracks became albums in their own right."
+  ],
+  "video-game-music": [
+   "Video game music",
+   "From 16-bit melodies turned classics to the orchestral and electronic scores of indie games."
   ],
   "medieval-renaissance-music": [
    "Medieval & Renaissance music",
@@ -1643,434 +2313,6 @@
   "great-performers-recordings": [
    "Great performers & recordings",
    "Landmark records: one performer, one reading, one reference."
-  ],
-  "dark-ambient": [
-   "Dark ambient",
-   "Cavernous drones, rumbles and silences: ambient turned towards shadow, ritual and the abyss."
-  ],
-  "chiptune-bitpop": [
-   "Chiptune & bitpop",
-   "Console and Game Boy sound chips turned into instruments: 8-bit melodies, pop and punk."
-  ],
-  "hauntology": [
-   "Hauntology",
-   "Warped memories of educational TV, sound libraries and old ballrooms: nostalgia that haunts."
-  ],
-  "plunderphonics-sound-collage": [
-   "Plunderphonics & sound collage",
-   "Music made of music: samples, collages and détournement, from Oswald's manifesto to mash-ups."
-  ],
-  "hi-nrg": [
-   "Hi-NRG",
-   "Sped-up disco, octave basslines and synths: the music of early-80s gay clubs."
-  ],
-  "freestyle": [
-   "Freestyle",
-   "Latin electro-pop from New York and Miami: electro drum machines, synths and romantic choruses."
-  ],
-  "eurobeat-the-hit-factory": [
-   "Eurobeat & the hit factory",
-   "Tailored dance-pop, synths and bouncing basslines: the Stock Aitken Waterman hit machine and its neighbours."
-  ],
-  "hardstyle-happy-hardcore": [
-   "Hard dance (hardstyle & happy hardcore)",
-   "Distorted kicks, euphoric melodies and fast tempos: the hard dance music of the Netherlands, Germany and the UK."
-  ],
-  "minimal-synth": [
-   "Minimal synth",
-   "Cheap synths, drum machines and cold voices: the home-made cold wave of early-80s cassettes."
-  ],
-  "aggrotech-electro-industrial": [
-   "Aggrotech & electro-industrial",
-   "EBM made more aggressive: distorted vocals, martial rhythms, dark pads."
-  ],
-  "future-bass": [
-   "Future bass",
-   "Modulated synth chords, chopped vocals and swollen bass: the melodic electronic music of the 2010s."
-  ],
-  "drill-n-bass": [
-   "Drill 'n' bass",
-   "Jungle breakbeats cut with a scalpel by IDM musicians: speed, chaos and melody."
-  ],
-  "crunk-snap": [
-   "Crunk & snap",
-   "Party rap from Atlanta and Memphis: rallying shouts, shrill synths, finger snaps."
-  ],
-  "turntablism": [
-   "Turntablism",
-   "The turntables as an instrument: scratching, collage and DJ virtuosity."
-  ],
-  "conscious-political-rap": [
-   "Conscious & political rap",
-   "Rap as activism: Black history, social critique, anti-imperialism."
-  ],
-  "hardcore-hip-hop": [
-   "Hardcore hip-hop",
-   "Rough voices, heavy beats and New York aggression."
-  ],
-  "lo-fi-hip-hop-chillhop": [
-   "Lo-fi hip-hop & chillhop",
-   "Dusty jazz loops, lazy drums and vinyl crackle: instrumental hip-hop to study to."
-  ],
-  "pop-rap": [
-   "Pop rap",
-   "Rap tailored for radio: sung hooks, familiar samples, party."
-  ],
-  "wonky-glitch-hop": [
-   "Wonky & glitch hop",
-   "Lopsided beats, gooey synths and chopped rhythms: instrumental hip-hop gone electronic."
-  ],
-  "trap-metal": [
-   "Trap metal",
-   "Screamed trap over distorted guitars and bass: rap meets metal."
-  ],
-  "detroit-trap-street-rap": [
-   "Detroit trap & street rap",
-   "Hookless flows, rapid delivery and dark humour: Detroit street rap."
-  ],
-  "pub-rock": [
-   "Pub rock",
-   "The rock of London pubs: back to rhythm & blues, no-frills gigs, a prelude to punk."
-  ],
-  "roots-rock": [
-   "Roots rock",
-   "Back to American roots: country, blues, rock 'n' roll and soul played without artifice."
-  ],
-  "funk-rock": [
-   "Funk rock",
-   "Rock guitars over funk grooves: slap bass, horns and energy."
-  ],
-  "jazz-rock": [
-   "Jazz-rock",
-   "Horns, improvisation and a rock rhythm section: the meeting of two worlds in the late 60s."
-  ],
-  "acid-rock-raga-rock": [
-   "Acid rock & raga rock",
-   "Fuzzed guitars, long jams and sitar: psychedelia at its heaviest and most Eastern."
-  ],
-  "industrial-rock": [
-   "Industrial rock",
-   "Guitars, samples and machines: rock filtered through industrial music."
-  ],
-  "post-grunge": [
-   "Post-grunge",
-   "Grunge softened for radio: heavy guitars, anthemic choruses."
-  ],
-  "noise-pop": [
-   "Noise pop",
-   "Pop melodies drowned in feedback and distortion."
-  ],
-  "celtic-rock": [
-   "Celtic rock",
-   "Bagpipes, fiddles and traditional Irish and Scottish melodies on a rock foundation."
-  ],
-  "piano-rock": [
-   "Piano rock",
-   "The piano leads the band: ballads, choruses and lyricism."
-  ],
-  "art-rock": [
-   "Art rock",
-   "Rock that dreams of being art: concepts, theatre, ambitious arrangements, between glam, prog and the avant-garde."
-  ],
-  "screamo-skramz": [
-   "Screamo & skramz",
-   "Emotional hardcore pushed to screaming: short songs, breakdowns, despair."
-  ],
-  "new-york-hardcore-youth-crew": [
-   "New York hardcore & youth crew",
-   "New York hardcore: beatdowns, gang vocals, straight edge and positivity."
-  ],
-  "melodic-hardcore": [
-   "Melodic hardcore",
-   "Hardcore speed with melodies and sing-along choruses."
-  ],
-  "cowpunk": [
-   "Cowpunk",
-   "Punk from Los Angeles and the South rediscovering country, rockabilly and blues."
-  ],
-  "queercore": [
-   "Queercore",
-   "Punk from gay, lesbian and queer scenes: humour, provocation and protest."
-  ],
-  "synth-punk": [
-   "Synth punk",
-   "Punk energy played on synths: drum machines, shrill keyboards and rage."
-  ],
-  "melodic-black-metal": [
-   "Melodic black metal",
-   "Swedish black metal: razor-sharp guitar melodies, cold and epic atmosphere."
-  ],
-  "pagan-black-metal": [
-   "Pagan black metal",
-   "Black metal from Eastern Europe and the isles: forests, ancestors and pagan mythologies."
-  ],
-  "chamber-pop": [
-   "Chamber pop",
-   "Pop with a chamber orchestra: strings, horns, harpsichord and careful melodies."
-  ],
-  "twee-pop-c86": [
-   "Twee pop & C86",
-   "Jangling guitars, fragile voices and proud naivety: the indie pop of fanzines and the Sarah and K labels."
-  ],
-  "electropop-indietronica": [
-   "Electropop & indietronica",
-   "Indie pop gone to synths and machines: soft melodies, electronic beats."
-  ],
-  "psychedelic-pop": [
-   "Psychedelic pop",
-   "Pop melodies, studio effects and colourful daydreams, from the 60s to their heirs."
-  ],
-  "kayokyoku": [
-   "Kayōkyoku",
-   "Japanese popular song before J-pop: idols, orchestrated ballads and singer-songwriters."
-  ],
-  "hypnagogic-pop": [
-   "Hypnagogic pop",
-   "Pop seen through a worn VHS tape: memories of FM radio, blurry synths and lo-fi."
-  ],
-  "adult-contemporary": [
-   "Adult contemporary",
-   "Grown-up radio pop: ballads, polished production and big voices."
-  ],
-  "easy-listening-lounge": [
-   "Easy listening, lounge & library music",
-   "Hushed orchestras, velvet horns, cocktail bossa and stock music for television."
-  ],
-  "musicals-cabaret": [
-   "Musicals & cabaret",
-   "From Brecht and Weill to Broadway and the West End: songs written for the stage."
-  ],
-  "psychedelic-folk-acid-folk": [
-   "Psychedelic folk & acid folk",
-   "British and American folk under the influence: world instruments, mysticism and strangeness."
-  ],
-  "chamber-folk": [
-   "Chamber folk",
-   "Intimate folk enriched with strings, harp and piano."
-  ],
-  "sea-shanties": [
-   "Sea shanties",
-   "Shanties and sea ballads, sung in chorus to haul the ropes."
-  ],
-  "north-american-indigenous-music": [
-   "Indigenous music of North America",
-   "Songs, flutes and protest of the First Nations: from Buffy Sainte-Marie's folk to electric powwow."
-  ],
-  "third-stream": [
-   "Third stream",
-   "Jazz meets art music: orchestral writing, counterpoint and improvisation."
-  ],
-  "dark-jazz": [
-   "Dark jazz",
-   "Slow-motion jazz, double bass, saxophone and dark pads: the soundtrack of an imaginary film noir."
-  ],
-  "chamber-jazz": [
-   "Chamber jazz",
-   "Jazz in small, acoustic, written settings: restraint, timbre and dialogue."
-  ],
-  "ragtime-stride": [
-   "Ragtime & stride",
-   "The piano before jazz and its heirs: syncopated rags, a leaping left hand."
-  ],
-  "indo-jazz-world-jazz": [
-   "Indo jazz & world jazz",
-   "Jazz in dialogue with Indian ragas, the Arabic oud and music from elsewhere."
-  ],
-  "free-improvisation": [
-   "Free improvisation",
-   "Improvisation with no theme or idiom, born in London: listening, texture and total freedom."
-  ],
-  "swamp-pop": [
-   "Swamp pop",
-   "The rhythm & blues of Louisiana's Cajuns and Creoles: slow ballads, triplet piano and saxophones."
-  ],
-  "street-soul-brit-soul": [
-   "Street soul & Brit soul",
-   "British soul of the 80s and 90s: R&B, sound systems and jazz, from Loose Ends to Soul II Soul."
-  ],
-  "gnawa": [
-   "Gnawa",
-   "The ritual music of descendants of West African slaves in Morocco: guembri, qraqeb castanets and trance."
-  ],
-  "persian-ottoman-art-music": [
-   "Persian & Ottoman art music",
-   "Persian radif, setar, kamancheh and Ottoman makam: the great classical traditions of Iran and Istanbul."
-  ],
-  "music-of-china-korea": [
-   "Music of China & Korea",
-   "Gayageum, pansori and Beijing rock: classical traditions and modern readings."
-  ],
-  "hawaii-indigenous-oceania": [
-   "Hawaii & Indigenous Oceania",
-   "Slack-key guitar, ukulele and Aboriginal songs: the music of the Pacific."
-  ],
-  "candombe-uruguayan-music": [
-   "Candombe & Uruguayan music",
-   "The Afro-Uruguayan drums of Montevideo and the rock and song they fed."
-  ],
-  "schlager": [
-   "Schlager",
-   "German popular song: sentimental melodies, party choruses and dreams of elsewhere."
-  ],
-  "field-recordings-soundscapes": [
-   "Field recordings & soundscapes",
-   "The sound of the world recorded and composed: forests, cities, rivers and underwater life."
-  ],
-  "shred-neoclassical-metal": [
-   "Shred & neoclassical metal",
-   "The virtuosos of the electric guitar: sweep-picked arpeggios, classical scales played at breakneck speed, instrumental rock and guitar heroes."
-  ],
-  "italian-rock": [
-   "Italian rock",
-   "Stadium rock, new wave, Emilian punk and indie: rock sung in Italian."
-  ],
-  "italian-pop-musica-leggera": [
-   "Italian pop (musica leggera)",
-   "The voices and hits of Italian popular song, from Celentano to Tiziano Ferro."
-  ],
-  "russian-post-soviet-pop": [
-   "Russian & post-Soviet pop",
-   "Pop, dance and song from the post-Soviet world, from 90s variety to the new independent scene."
-  ],
-  "japanese-rock-60s-80s": [
-   "Japanese rock (1960s-80s)",
-   "Group sounds, psychedelic and hard rock, folk rock and arena rock: Japanese rock before the 1990s."
-  ],
-  "korean-folk": [
-   "Korean folk",
-   "The protest folk of Kim Min-ki and Yang Hee-eun, then the activist songs and intimate folk of the 80s and 90s."
-  ],
-  "korean-rock": [
-   "Korean rock & blues",
-   "From Sanullim's psychedelia to the heavy metal of Sinawe and Boohwal, the blues of Sinchon Blues and the rock of N.EX.T."
-  ],
-  "korean-pop-ballads": [
-   "Korean pop & ballads (before K-pop)",
-   "The ballads and songwriter pop of Cho Yong-pil, Yoo Jae-ha and Lee Moon-sae, then their soul and jazz heirs of the 90s and 2000s."
-  ],
-  "korean-indie-rock": [
-   "Korean indie rock (Hongdae)",
-   "The independent rock born in the clubs of Seoul's Hongdae district: Deli Spice, No Brain, Huckleberry Finn."
-  ],
-  "russian-language-rap": [
-   "Russian-language rap",
-   "Russian-language rap, from the first Moscow wave to the 2010s scene."
-  ],
-  "argentine-rock-rock-nacional": [
-   "Argentine rock (rock nacional)",
-   "Rock sung in Spanish, born in Buenos Aires: psychedelia, blues, progressive, new wave and punk, then alternative rock."
-  ],
-  "brazilian-rock": [
-   "Brazilian rock (Jovem Guarda & BRock)",
-   "From the yé-yé rock of the Jovem Guarda to 80s BRock and 2000s indie."
-  ],
-  "dutch-pop-rock-nederpop": [
-   "Dutch pop & rock (Nederpop)",
-   "Beat, hard rock and prog in the 60s and 70s, Dutch-language Nederpop, then indie and rap from the Netherlands."
-  ],
-  "belgian-pop-rock": [
-   "Belgian pop & rock",
-   "TC Matic's Antwerp new wave, the Flemish indie scene that grew around dEUS, and today's Belgian pop."
-  ],
-  "swedish-pop-rock": [
-   "Swedish pop & rock",
-   "From the political progg of the 70s to Ebba Grön's punk, Kent's Swedish-language rock and Gothenburg's indie pop."
-  ],
-  "norwegian-pop-rock": [
-   "Norwegian pop & rock",
-   "Punk and rock sung in Norwegian, songwriter pop and electronic music from Bergen and Oslo."
-  ],
-  "danish-pop-rock": [
-   "Danish pop & rock",
-   "From the Danish-language rock of Gasolin' and Kim Larsen to Sort Sol's punk, the indie of Mew and The Raveonettes and today's electronic pop."
-  ],
-  "polish-rock-pop": [
-   "Polish rock & pop",
-   "60s big beat, prog, the 80s rock wave (Republika, Maanam, Perfect) and the alternative scene."
-  ],
-  "czech-rock-song": [
-   "Czech rock & song",
-   "Big beat, Karel Kryl's protest songs, the 70s underground, then rock and indie from the Czech Republic."
-  ],
-  "hungarian-rock-pop": [
-   "Hungarian rock & pop",
-   "60s-70s beat and prog (Illés, LGT), 80s new wave, underground and punk, then Hungarian indie and rap."
-  ],
-  "romanian-rock-pop": [
-   "Romanian rock & pop",
-   "70s folk rock and prog (Phoenix, Sfinx), hard rock, alternative rock and Romanian pop."
-  ],
-  "ukrainian-rock-pop": [
-   "Ukrainian rock & pop",
-   "From perestroika and independence-era rock to neo-folk, electronic music and Ukrainian pop of the 2010s and 2020s."
-  ],
-  "greek-rock-pop": [
-   "Greek rock & pop",
-   "Rock sung in Greek, from Pavlos Sidiropoulos to Trypes and Xylina Spathia, and Greek pop."
-  ],
-  "spanish-rock-indie": [
-   "Spanish rock & indie",
-   "60s pop, Andalusian rock, heavy metal, Basque punk and rock urbano, then Spanish indie from the 90s to today."
-  ],
-  "chilean-rock": [
-   "Chilean rock",
-   "From the nueva ola and the psychedelia of Los Jaivas and Aguaturbia to 80s-90s rock and Santiago's independent scene."
-  ],
-  "turkish-pop-rock": [
-   "Turkish pop & rock",
-   "The songwriter pop of Sezen Aksu and MFÖ, Turkish rock of the 90s and 2000s and Istanbul's independent scene."
-  ],
-  "arabesk": [
-   "Arabesk",
-   "Turkish urban popular song, between Arabic music, makam and string orchestras."
-  ],
-  "anatolian-folk-turku": [
-   "Anatolian folk (türkü)",
-   "Bağlama, aşıks and protest song: Anatolian folk from Ruhi Su to Neşet Ertaş and Kardeş Türküler."
-  ],
-  "persian-pop": [
-   "Persian pop",
-   "Iranian pop before 1979, the exile scene in Los Angeles, and Tehran's independent music and rap."
-  ],
-  "arab-alternative-scene": [
-   "Arab alternative scene",
-   "Rock, electronic music and independent song from Cairo, Beirut and Tunis, and Egyptian mahraganat."
-  ],
-  "south-asian-rock-indie": [
-   "South Asian rock & indie",
-   "Indian and Pakistani rock, Kerala metal and the independent scene of the 2010s."
-  ],
-  "dangdut-keroncong": [
-   "Dangdut & keroncong",
-   "Javanese keroncong, then dangdut, Indonesian popular music blending orkes melayu, Indian film music and rock."
-  ],
-  "luk-thung-mor-lam": [
-   "Luk thung & mor lam",
-   "Songs of the Thai countryside and the khaen trance of Isan, from Suraphol Sombatcharoen to Pumpuang Duangjan."
-  ],
-  "vietnamese-song-tan-nhac": [
-   "Vietnamese song (tân nhạc)",
-   "Tân nhạc, nhạc vàng and Saigon song: Trịnh Công Sơn, Phạm Duy, Khánh Ly, and the soul and rock of 60s-70s Saigon."
-  ],
-  "taiwanese-campus-folk": [
-   "Taiwanese folk & pop (campus folk)",
-   "The 70s campus folk movement, then songwriter pop and rock in Taiwan under and after martial law."
-  ],
-  "chinese-rock": [
-   "Chinese rock",
-   "Beijing rock born with Cui Jian, the 90s wave (Tang Dynasty, Dou Wei, Zhang Chu), punk and indie of the 2000s-2020s."
-  ],
-  "indonesian-pop-rock": [
-   "Indonesian pop & rock",
-   "Koes Bersaudara's beat, 70s rock and prog, the pop of Chrisye and Fariz RM, then Indonesian rock, indie and metal."
-  ],
-  "thai-pop-rock": [
-   "Thai pop & rock",
-   "Songs for life (phleng phuea chiwit) by Caravan and Carabao, Bird Thongchai's pop, and Bangkok rock and indie."
-  ],
-  "v-pop-vietnamese-indie": [
-   "V-pop & Vietnamese indie",
-   "Vietnamese pop since Đổi Mới: singers of the 90s-2000s, Hanoi rock, indie and rap of the 2010s generation."
   ]
  },
  "countries": {

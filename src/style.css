@@ -62,7 +62,7 @@
   --f-3:light-dark(oklch(.897 .053 45),oklch(.328 .05 45));--f-4:light-dark(oklch(.861 .073 45),oklch(.379 .06 45));
   /* filet multicolore (accueil, bandeaux de page hors familles, 404) : dégradé des couleurs vives des familles, tel que
      src/app.js le calcule depuis FAM_COLOR (recopié ici pour l'affichage avant app.js et le catalogue ; un test d'interface vérifie l'égalité) */
-  --rainbow:linear-gradient(90deg,oklch(0.66 0.220 25),oklch(0.66 0.169 50),oklch(0.66 0.131 95),oklch(0.66 0.142 112),oklch(0.66 0.196 146),oklch(0.66 0.135 165),oklch(0.66 0.111 190),oklch(0.66 0.112 212),oklch(0.66 0.175 264),oklch(0.66 0.184 286),oklch(0.66 0.220 308),oklch(0.66 0.220 328),oklch(0.66 0.220 352));
+  --rainbow:linear-gradient(90deg,oklch(0.66 0.220 25),oklch(0.66 0.169 50),oklch(0.66 0.131 95),oklch(0.66 0.142 112),oklch(0.66 0.196 146),oklch(0.66 0.135 165),oklch(0.66 0.111 190),oklch(0.66 0.112 212),oklch(0.66 0.134 234),oklch(0.66 0.175 264),oklch(0.66 0.184 286),oklch(0.66 0.220 308),oklch(0.66 0.220 328),oklch(0.66 0.220 352),oklch(0.66 0.220 12));
   --logo:url(logo.svg);  /* assets/logo.svg, généré par scripts/logo.py ; chemin relatif à assets/app.css */
   /* polices et texte */
   --disp:"MI Esperluette","Archivo",system-ui,sans-serif;--brand-font:"Righteous",var(--disp);--flag:"Twemoji Country Flags";--txt:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
@@ -368,6 +368,8 @@ main>.foot{margin-inline:0;padding-inline:var(--gutter)}  /* filet sur toute la 
 /* accueil : cartes de familles en une, deux ou trois colonnes d'au moins 330 px (avec les écarts --s-4 : 676 et 1022 px). Quatre groupes
    (.col) en deux moitiés (.half) : sur deux colonnes, une moitié par colonne ; sur trois, les deux groupes du milieu l'un sous l'autre */
 .fams{container-type:inline-size}
+.fams-h{display:flex;align-items:center;justify-content:flex-end;gap:var(--s-3);margin-bottom:var(--s-4)}
+.fams-h>.hat{margin:0}
 .cols{display:grid;grid-template-columns:minmax(0,1fr);gap:var(--s-4);align-items:start}
 :is(.half,.col){display:flex;flex-direction:column;gap:var(--s-4);min-width:0}
 @container (min-width:676px){
@@ -381,6 +383,9 @@ main>.foot{margin-inline:0;padding-inline:var(--gutter)}  /* filet sur toute la 
   .half:last-child>.col:first-child{grid-area:2 / 2}
   .half:last-child>.col:last-child{grid-area:1 / 3 / 3 / 4}
 }
+/* triées par nombre d'artistes : cartes directement dans la grille, ligne par ligne */
+.cols.flat{grid-template-rows:none}
+.cols.flat>.half{display:none}
 .mob,aside .drawer-top{display:none}
 /* ---------- colonne des filtres ---------- */
 aside{position:sticky;top:var(--header-h);width:var(--side-w);height:calc(var(--viewport-h) - var(--header-h));overflow:auto;display:flex;flex-direction:column;padding:var(--s-5) var(--s-6) 0;font-size:var(--t-ui);scrollbar-width:thin}
@@ -454,7 +459,7 @@ aside label.chk:has(#fRanked){margin-top:var(--s-3)}
 .hero p.note b{color:var(--fg);font-weight:var(--fw-semibold)}
 .hero p.note a{font-weight:var(--fw-medium)}
 .hero .figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s-6);width:100%}
-.hero .figs div{font-size:var(--t-sm);color:var(--mut)}
+.hero .figs div{font-size:var(--t-sm);color:var(--mut);white-space:nowrap}
 .hero .figs b{display:block;margin-bottom:var(--s-1);color:var(--fg);font:var(--fw-black) var(--t-xl)/var(--lh-none) var(--disp);letter-spacing:var(--tr-title);white-space:nowrap}
 .filt{margin:var(--s-4) 0 0;padding:var(--s-2) var(--s-4);border-radius:var(--r-md);background:var(--gold-2);color:var(--fg);font-size:var(--t-sm)}
 .filt+.ph,.filt+.hero{margin-top:var(--s-4)}
@@ -465,8 +470,8 @@ aside label.chk:has(#fRanked){margin-top:var(--s-3)}
 /* ---------- cartes de famille (accueil) ---------- */
 .portal{overflow:hidden;border-radius:var(--r-md);background:var(--f-2);break-inside:avoid}
 .portal h4{margin:0;padding:var(--s-4);background:var(--fs);font:var(--fw-bold) var(--t-lg)/var(--lh-card) var(--disp);letter-spacing:var(--tr-title)}
-.portal h4 a{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s-2);color:var(--on-fs)}
-.portal h4 span{font:var(--fw-regular) var(--t-sm) var(--txt);white-space:nowrap}
+.portal h4 a{display:block;color:var(--on-fs)}
+.portal h4 span{display:block;margin-top:var(--s-1);font:var(--fw-regular) var(--t-sm)/var(--lh-body) var(--txt);letter-spacing:normal}
 .portal ul.inl{margin:0;padding:var(--s-3) var(--s-4) var(--s-1);gap:var(--s-1) var(--s-3);line-height:var(--lh-body)}
 .portal .clip.fits ul.inl{padding-bottom:var(--s-4)}
 .portal ul.inl li{padding:0;border:0;background:none;font-size:var(--t-sm);line-height:inherit}
@@ -695,7 +700,7 @@ ol.al.plain li::before{content:none}
   .tree summary{padding:var(--s-2) 0}
   .tree label.s{padding-block:var(--s-2)}
   main{border:0}
-  .hero .figs{gap:var(--s-4)}
+  .hero .figs{grid-template-columns:repeat(4,auto);gap:var(--s-2)}
   h3{font-size:var(--t-md)}
   .infobox{float:none;width:100%;margin:0 0 var(--s-4)}
   .ph.fam .crumb{display:none}  /* famille, sous-genre, artiste : bandeau collé moins haut */
@@ -761,7 +766,7 @@ ol.al.plain li::before{content:none}
   .hero{display:contents}
   .hero>*{margin:0 calc(-1 * var(--gutter));padding:var(--s-4) var(--gutter) var(--s-2);background:var(--box);text-align:center}
   .hero>.hero-t{position:relative}
-  .hero>.figs{position:sticky;top:var(--top-h);z-index:var(--z-sticky);width:auto;margin-bottom:var(--s-6);padding-block:var(--s-3);border-bottom:var(--bw-accent) solid var(--fc);border-image:var(--rainbow) 1}
+  .hero>.figs{position:sticky;top:var(--top-h);z-index:var(--z-sticky);width:auto;margin-bottom:var(--s-6);padding-block:var(--s-3);padding-right:var(--s-6);border-bottom:var(--bw-accent) solid var(--fc);border-image:var(--rainbow) 1}
 }
 /* ordinateur : bouton de la colonne des filtres en haut à droite (flèche vers l'extérieur : replier) ; repliée, la
    colonne devient un rail qui ne garde que ce bouton (menu : déplier). Largeur animée par src/app.js */

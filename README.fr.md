@@ -10,9 +10,9 @@ Un site statique pour **découvrir des styles musicaux** : pour chaque sous-genr
 coldwave, blackgaze…), les artistes incontournables ; pour chaque artiste, **les albums par lesquels commencer** et des
 **liens vers des artistes et des scènes voisines**.
 
-Ce n'est ni un lecteur ni un catalogue exhaustif : une sélection à parcourir (moins de 30 artistes par sous-genre), avec pour chaque album un lien de
+Ce n'est ni un lecteur ni un catalogue exhaustif : une sélection à parcourir, large plutôt que profonde (beaucoup de sous-genres et de pays, en général 10 à 15 artistes dans chacun, jamais plus de 29), avec pour chaque album un lien de
 recherche « Écouter » (Tidal, Spotify, YouTube Music, Apple Music, Amazon Music ou Deezer, choisi une fois et retenu,
-modifiable dans les paramètres). Environ 5 900 artistes, 512 sous-genres répartis en 21 familles, 184 pays ; interface
+modifiable dans les paramètres). Environ 6 000 artistes, 572 sous-genres répartis en 23 familles, 184 pays ; interface
 en anglais (par défaut), en espagnol et en français.
 
 ## Utilisation
@@ -32,7 +32,8 @@ aperçu quand on partage le lien.
   recommandation, du plus ancien ou du plus récent.
 - **Fiche artiste** : les albums par lesquels commencer (de 1 à 5 selon la discographie et les albums classés, plus si l'artiste a davantage d'albums au classement agrégé), puis
   les artistes proches : le groupe et ses membres, la famille, les artistes de la même scène.
-- **Accueil** : son bandeau se replie sur les chiffres clés (triangle en haut à droite, ou dans les paramètres).
+- **Accueil** : son bandeau se replie sur les chiffres clés (triangle en haut à droite, ou dans les paramètres). Les tuiles des familles sont
+  rangées par parenté ou triées par nombre d'artistes.
 - **Paramètres** (roue dentée) : tiroir avec le thème, la langue, le service d'écoute et le bandeau d'accueil, tous mémorisés. Au premier passage, la langue du navigateur, sinon
   l'anglais ; `?lang=en`, `?lang=es` ou `?lang=fr` l'impose.
 - **À propos** (`/about/`) : sources, lien vers chaque classement, licences, date des données.

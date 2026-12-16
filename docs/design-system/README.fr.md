@@ -55,6 +55,7 @@ défilement :
 | Fichier | Adresse | Taille | Thème |
 |---|---|---|---|
 | `web-home.png`, `web-home-dark.png` | `/` | 1400 × 1100 | clair, sombre |
+| `web-home-by-artists.png` | `/`, trié par nombre d'artistes | 1400 × 1100 | clair |
 | `web-family.png` | `/family/rock/` | 1400 × 1100 | clair |
 | `web-subgenre.png` | `/subgenre/british-invasion/` | 1400 × 1100 | clair |
 | `web-artist.png`, `web-artist-dark.png` | `/artist/the-beatles/` | 1400 × 1000 | clair, sombre |

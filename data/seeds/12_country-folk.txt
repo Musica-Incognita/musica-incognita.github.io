@@ -262,6 +262,14 @@ Lankum | IE | fx | False Lankum (2023); The Livelong Day (2019)
 Alan Stivell | FR | | Renaissance de la harpe celtique (1971); À l'Olympia (1972, live)
 Dolores Keane | IE | f | Dolores Keane (1988)
 
+## Rock celtique | celtic-rock | 1973-1994 | Cornemuses, violons et mélodies traditionnelles d'Irlande et d'Écosse sur une base rock.
+@Alan Stivell
+Horslips | IE | m | The Táin (1973)
+Big Country | GB | m | The Crossing (1983)
+Runrig | GB | m | The Cutter and the Clan (1987)
+The Waterboys | GB | | Fisherman's Blues (1988)
+Wolfstone | GB | m | Year of the Dog (1994)
+
 ## Folk rock | folk-rock | 1965-1972 | Le folk passé à l'électricité : guitares Rickenbacker, harmonies, textes.
 The Byrds | US | m | Mr. Tambourine Man (1965); The Notorious Byrd Brothers (1968); Sweetheart of the Rodeo (1968)
 Simon & Garfunkel | US | m | Bridge over Troubled Water (1970); Bookends (1968); Parsley, Sage, Rosemary and Thyme (1966)

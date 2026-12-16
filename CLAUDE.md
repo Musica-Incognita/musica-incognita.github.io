@@ -22,7 +22,7 @@ reference) and in French (`X.fr.md`), this file and the skills included (see “
   language each), `404.html` (same
   template; `notFound()` in `app.js`, class `p404`: full header, without the filter column) and the catalogue `docs/design-system/catalogue.html` (`scripts/catalogue.py`).
   `src/index.html` is the template of every page: `pages()` in `build.py` writes one page per address
-  (home page, `/family/<family>/`, `/subgenre/<subgenre>/`, `/artist/<artist>/`, `/ranking/`, `/map/`, `/about/`, `/api/`: about 6,450)
+  (home page, `/family/<family>/`, `/subgenre/<subgenre>/`, `/artist/<artist>/`, `/ranking/`, `/map/`, `/about/`, `/api/`: about 6,650)
   with title, description and preview image in the default language, English (markers `__TITLE__`, `__OGTITLE__`, `__DESC__`, `__URL__`,
   `__IMAGE__`, `__IMAGEALT__`; absolute paths everywhere), plus `robots.txt`.
   No indexing by search engines (the user's choice): `robots.txt` excludes their robots
@@ -80,9 +80,13 @@ where the artists come from, supporting files, procedures). Rules not to forget:
 - Never a single: “album” means studio album, live album, EP, compilation or soundtrack. An artist known for a
   single gets the album or EP that contains it, otherwise a compilation by the artist; check the type on MusicBrainz
   (or Discogs) before adding a title.
-- Every subgenre MUST have fewer than 30 artists (the user's rule, since 3.4.0; `SUB_LIMIT` in `build.py`, `check.py` fails
+- Broad rather than deep (the user's aim): as many subgenres and countries as possible, 10 to 15 artists in each; 20 to 25
+  stays the exception. A catch-all by country (“Pop & rock of <country>”) is split into its real scenes.
+- Every subgenre MUST have at most 29 artists: a ceiling, not a target (the user's rule, since 3.4.0; `SUB_LIMIT` in `build.py`, `check.py` fails
   otherwise): limit what is taken from a ranking or list (`keep_top`, `keep_albums` in `data/chart-lists.json`), or split a
   subgenre that grows too big. Never raise the limit.
+- Every family MUST have at most 49 subgenres (the user's rule, since 3.5.0; `FAM_LIMIT` in `build.py`, `check.py` fails otherwise): move subgenres to a
+  neighbouring family, or split it. Never raise the limit.
 - Adding or removing an artist: ask the five questions of `docs/data.md` (“Conventions”: room and contribution, importance,
   renown, links, worth for discovery) on the current database. When in doubt, do not add; remove only if room is needed.
 - Every new subgenre, family or ranking has its translation in each `data/i18n/<code>.json`.
