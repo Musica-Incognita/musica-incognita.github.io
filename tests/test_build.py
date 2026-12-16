@@ -1,0 +1,96 @@
+"""Lecture des seeds et construction : python3 -m unittest discover -s tests"""
+import sys
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(ROOT / "scripts"))
+import build  # noqa: E402
+import titles  # noqa: E402
+
+COMP = build.parse_composers("Wolfgang Amadeus Mozart | AT | m | 1756 | 1791\nSteve Reich | US | m | 1936 |")
+HEAD = "# FAMILY Chœur & sacré | choral-sacred\n## Messes | masses | classical | Texte.\n"
+WORK = "Wolfgang Amadeus Mozart | Requiem | K. 626 | 1791 | 50 | +\n"
+
+
+def parse(text):
+    return build.parse_seeds([("x.txt", HEAD + text)], COMP)
+
+
+class Seeds(unittest.TestCase):
+    def test_oeuvre_complete(self):
+        fams, subs, works = parse(WORK + "- Karl Böhm, Wiener Philharmoniker | Deutsche Grammophon | 1971\n- Charles Mackerras | Linn | 2003 | period, version: Levin\n~ Levin (1991) | Texte.\n")
+        self.assertEqual((fams[0]["id"], subs[0]["era"], works[0]["start"], works[0]["min"]), ("choral-sacred", "classical", 1, 50))
+        self.assertEqual(works[0]["recs"][0], {"p": ["Karl Böhm", "Wiener Philharmoniker"], "l": "Deutsche Grammophon", "y": 1971})
+        self.assertEqual((works[0]["recs"][1]["period"], works[0]["recs"][1]["v"]), (1, "Levin"))
+
+    def test_lieu_garde_dans_le_nom(self):
+        r = build.parse_recording("- David Willcocks, Choir of King's College, Cambridge, London Symphony Orchestra | Argo | 1962", "x")
+        self.assertEqual(r["p"], ["David Willcocks", "Choir of King's College, Cambridge", "London Symphony Orchestra"])
+
+    def test_erreurs_signalees_avec_la_ligne(self):
+        for text, why in (("Inconnu | Titre | | 1800 | 10 |\n", "absent"), (WORK, "aucun enregistrement"), (WORK + "- Böhm | DG\n", "enregistrement mal écrit"),
+                          (WORK + "- Böhm | DG | 1971 | stéréo\n", "option inconnue"), (WORK + "- Böhm | DG | 1971 | version: Maunder\n~ Levin (1991) | T.\n", "non décrite"),
+                          ("Wolfgang Amadeus Mozart | Requiem | K. 626 | vers 1791 | 50 |\n", "œuvre mal écrite")):
+            with self.assertRaisesRegex(build.SeedError, r"x\.txt:\d+ .*" + why):
+                parse(text)
+
+    def test_dates_approximatives(self):
+        c = build.parse_composers("Josquin des Prez | FR | m | c1450 | 1521")["Josquin des Prez"]
+        self.assertEqual((c["born"], c["bca"], c["died"], "dca" in c), (1450, 1, 1521, False))
+        w = parse("Wolfgang Amadeus Mozart | Requiem | | c1791 | 50 |\n- Böhm | DG | 1971\n")[2][0]
+        self.assertEqual((w["y"], w["ca"]), (1791, 1))
+
+    def test_limite_par_compositeur(self):
+        one = {"composer": "steve-reich"}
+        self.assertEqual(build.check_composers([one] * 10, COMP), [])
+        self.assertEqual(build.check_composers([one] * 12, COMP), ["Steve Reich (12)"])
+        with self.assertRaisesRegex(build.SeedError, "plus de 12"):
+            build.check_composers([one] * 13, COMP)
+
+    def test_titres_generiques(self):
+        for fr, en, es in (("Symphonie n° 9 « Du Nouveau Monde »", "Symphony No. 9 “From the New World”", "Sinfonía n.º 9 «Del Nuevo Mundo»"),
+                           ("Concerto pour piano en ut dièse mineur", "Piano Concerto in C-sharp minor", "Concierto para piano en do sostenido menor"),
+                           ("Messe en si mineur", "Mass in B minor", "Misa en si menor"), ("Symphonie fantastique", None, None), ("Symphonie n° 1 « Inconnue »", None, None)):
+            self.assertEqual((titles.translate(fr, "en"), titles.translate(fr, "es")), (en, es))
+
+    def test_noms_courts(self):
+        c = [{"name": n} for n in ("Joseph Haydn", "Michael Haydn", "Franz Liszt", "Ruth Crawford Seeger")]
+        build.short_names(c)
+        self.assertEqual([x["short"] for x in c], ["Joseph Haydn", "Michael Haydn", "Liszt", "Crawford Seeger"])
+
+    def test_identifiants(self):
+        self.assertEqual([build.slug(s) for s in ("Antonín Dvořák", "L'Orfeo", "Œuvre n° 1")], ["antonin-dvorak", "l-orfeo", "oeuvre-n-1"])
+
+
+class Base(unittest.TestCase):
+    """La vraie base : construite sans erreur, traduite, cohérente."""
+    @classmethod
+    def setUpClass(cls):
+        cls.db, cls.i18n = build.build_db()
+        seeds = build.ROOT / "data/seeds"
+        files = [(p.name, p.read_text("utf-8")) for p in sorted(seeds.glob("0[1-9]_*.txt"))]
+        cls.keys = {w["key"] for w in build.parse_seeds(files, build.parse_composers((seeds / "00_composers.txt").read_text("utf-8")))[2]}
+
+    def test_traductions_sans_reste(self):
+        ids = {w["id"] for w in self.db["works"]}
+        for c in ("en", "es"):
+            self.assertLessEqual(set(self.i18n[c]["works"]), ids)
+            raw = build.load_i18n()[0][c]
+            self.assertLessEqual(set(raw["works"]), self.keys, "titre traduit absent des seeds")
+
+    def test_dates_possibles(self):
+        comp = {c["id"]: c for c in self.db["composers"]}
+        for w in self.db["works"]:
+            c = comp[w["composer"]]
+            self.assertTrue(c["born"] + 10 < w["y"] <= (c["died"] or 2100), w["id"])
+            for r in w["recs"]:
+                self.assertTrue(max(w["y"], 1900) <= r["y"] <= 2026, w["id"])
+
+    def test_une_oeuvre_pour_commencer_par_sous_genre(self):
+        for s in self.db["repertoires"]:
+            self.assertTrue(any(w["start"] for w in self.db["works"] if w["sub"] == s["id"]), s["id"])
+
+
+if __name__ == "__main__":
+    unittest.main()

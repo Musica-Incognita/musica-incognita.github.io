@@ -1,0 +1,225 @@
+# Compositeurs et compositrices : Nom | pays | composition (f, m) | naissance | mort | autres noms (recherche) ; « c1450 » : date approximative
+Kassia | GR | f | c805 | c865 | Cassienne, Kassiani
+Hildegard von Bingen | DE | f | 1098 | 1179 | Hildegarde de Bingen
+Bernart de Ventadorn | FR | m | c1130 | c1195 | Bernard de Ventadour
+Comtessa de Dia | FR | f | c1140 | c1212 | Beatritz de Dia, Comtesse de Die
+Raimbaut de Vaqueiras | FR | m | c1150 | c1207
+Walther von der Vogelweide | DE | m | c1170 | c1230
+Alfonso X | ES | m | 1221 | 1284 | Alphonse le Sage, Alfonso el Sabio
+Adam de la Halle | FR | m | c1240 | c1288
+Guillaume Dufay | BE | m | c1397 | 1474 | Du Fay
+Gilles Binchois | BE | m | c1400 | 1460
+Johannes Ockeghem | BE | m | c1410 | 1497
+Josquin des Prez | FR | m | c1450 | 1521 | Josquin Desprez
+Jacob Obrecht | BE | m | c1457 | 1505
+Clément Janequin | FR | m | c1485 | 1558
+Cristóbal de Morales | ES | m | c1500 | 1553
+Jacques Arcadelt | BE | m | c1507 | 1568
+Cipriano de Rore | BE | m | c1515 | 1565
+Giovanni Pierluigi da Palestrina | IT | m | c1525 | 1594
+Francisco Guerrero | ES | m | 1528 | 1599
+Orlande de Lassus | BE | m | c1532 | 1594 | Roland de Lassus, Orlando di Lasso
+Luzzasco Luzzaschi | IT | m | c1545 | 1607
+Tomás Luis de Victoria | ES | m | c1548 | 1611
+Luca Marenzio | IT | m | c1553 | 1599
+Jan Pieterszoon Sweelinck | NL | m | 1562 | 1621
+Manuel Cardoso | PT | m | 1566 | 1650
+Carlo Gesualdo | IT | m | 1566 | 1613
+Claudio Monteverdi | IT | m | 1567 | 1643
+Tobias Hume | GB | m | c1569 | 1645
+Gregorio Allegri | IT | m | 1582 | 1652
+Girolamo Frescobaldi | IT | m | 1583 | 1643
+Heinrich Schütz | DE | m | 1585 | 1672
+Francesca Caccini | IT | f | 1587 | c1641
+Stefano Landi | IT | m | 1587 | 1639
+Francesco Cavalli | IT | m | 1602 | 1676
+Giacomo Carissimi | IT | m | 1605 | 1674
+Johann Jakob Froberger | DE | m | 1616 | 1667
+Giovanni Antonio Pandolfi Mealli | IT | m | c1624 | c1687
+Louis Couperin | FR | m | c1626 | 1661
+Jean-Henri d'Anglebert | FR | m | 1629 | 1691
+Jean-Baptiste Lully | FR | m | 1632 | 1687 | Giovanni Battista Lulli
+Dieterich Buxtehude | DK | m | c1637 | 1707
+Alessandro Stradella | IT | m | 1643 | 1682
+Monsieur de Sainte-Colombe | FR | m | c1640 | c1700
+Marc-Antoine Charpentier | FR | m | 1643 | 1704
+Heinrich Ignaz Franz Biber | AT | m | 1644 | 1704
+John Blow | GB | m | 1649 | 1708
+Arcangelo Corelli | IT | m | 1653 | 1713
+Marin Marais | FR | m | 1656 | 1728
+Johann Paul von Westhoff | DE | m | 1656 | 1705
+Henry Purcell | GB | m | 1659 | 1695
+Alessandro Scarlatti | IT | m | 1660 | 1725
+Élisabeth Jacquet de La Guerre | FR | f | 1665 | 1729
+Jean-Féry Rebel | FR | m | 1666 | 1747
+François Couperin | FR | m | 1668 | 1733
+John Eccles | GB | m | 1668 | 1735
+Antonio Caldara | IT | m | c1670 | 1736
+Tomaso Albinoni | IT | m | 1671 | 1751
+Antoine Forqueray | FR | m | 1672 | 1745
+Nicolas de Grigny | FR | m | 1672 | 1703
+Alessandro Marcello | IT | m | 1673 | 1747
+Antonio Vivaldi | IT | m | 1678 | 1741
+Georg Philipp Telemann | DE | m | 1681 | 1767
+Jean-Philippe Rameau | FR | m | 1683 | 1764
+Johann David Heinichen | DE | m | 1683 | 1729
+George Frideric Handel | DE | m | 1685 | 1759 | Haendel, Händel
+Johann Sebastian Bach | DE | m | 1685 | 1750 | JS Bach
+Domenico Scarlatti | IT | m | 1685 | 1757
+Nicola Porpora | IT | m | 1686 | 1768
+Leonardo Vinci | IT | m | c1690 | 1730
+Giuseppe Tartini | IT | m | 1692 | 1770
+Pietro Locatelli | IT | m | 1695 | 1764
+Jean-Marie Leclair | FR | m | 1697 | 1764
+Pancrace Royer | FR | m | 1703 | 1755 | Joseph-Nicolas-Pancrace Royer
+Carlos Seixas | PT | m | 1704 | 1742
+Baldassare Galuppi | IT | m | 1706 | 1785
+Charles Avison | GB | m | 1709 | 1770
+Giovanni Battista Pergolesi | IT | m | 1710 | 1736 | Pergolèse
+Jean-Jacques Rousseau | CH | m | 1712 | 1778
+Carl Philipp Emanuel Bach | DE | m | 1714 | 1788 | CPE Bach
+Carl Friedrich Abel | DE | m | 1723 | 1787
+Antonio Soler | ES | m | 1729 | 1783 | Padre Soler
+Joseph Haydn | AT | m | 1732 | 1809
+Michael Haydn | AT | m | 1737 | 1806
+Johann Baptist Vanhal | CZ | m | 1739 | 1813 | Jan Křtitel Vaňhal
+Carl Ditters von Dittersdorf | AT | m | 1739 | 1799
+Giovanni Paisiello | IT | m | 1740 | 1816
+André Grétry | BE | m | 1741 | 1813 | André-Ernest-Modeste Grétry
+Maddalena Laura Lombardini Sirmen | IT | f | 1745 | 1818
+Joseph Bologne de Saint-George | FR | m | 1745 | 1799 | Chevalier de Saint-George
+Domenico Cimarosa | IT | m | 1749 | 1801
+Muzio Clementi | IT | m | 1752 | 1832
+Vicente Martín y Soler | ES | m | 1754 | 1806
+Wolfgang Amadeus Mozart | AT | m | 1756 | 1791
+Luigi Cherubini | IT | m | 1760 | 1842
+Jan Ladislav Dussek | CZ | m | 1760 | 1812 | Dusík
+Étienne-Nicolas Méhul | FR | m | 1763 | 1817
+Ludwig van Beethoven | DE | m | 1770 | 1827
+Johann Nepomuk Hummel | AT | m | 1778 | 1837
+Niccolò Paganini | IT | m | 1782 | 1840
+John Field | IE | m | 1782 | 1837
+Gioachino Rossini | IT | m | 1792 | 1868
+Franz Berwald | SE | m | 1796 | 1868
+Franz Schubert | AT | m | 1797 | 1828
+Gaetano Donizetti | IT | m | 1797 | 1848
+Vincenzo Bellini | IT | m | 1801 | 1835
+Hector Berlioz | FR | m | 1803 | 1869
+Adolphe Adam | FR | m | 1803 | 1856
+Louise Farrenc | FR | f | 1804 | 1875
+Fanny Mendelssohn | DE | f | 1805 | 1847 | Fanny Hensel
+Juan Crisóstomo de Arriaga | ES | m | 1806 | 1826
+Felix Mendelssohn | DE | m | 1809 | 1847
+Frédéric Chopin | PL | m | 1810 | 1849
+Robert Schumann | DE | m | 1810 | 1856
+Franz Liszt | HU | m | 1811 | 1886 | Ferenc Liszt
+Charles-Valentin Alkan | FR | m | 1813 | 1888
+Richard Wagner | DE | m | 1813 | 1883
+Giuseppe Verdi | IT | m | 1813 | 1901
+Charles Gounod | FR | m | 1818 | 1893
+Clara Schumann | DE | f | 1819 | 1896 | Clara Wieck
+Jacques Offenbach | FR | m | 1819 | 1880
+Pauline Viardot | FR | f | 1821 | 1910 | Pauline García
+César Franck | BE | m | 1822 | 1890
+Anton Bruckner | AT | m | 1824 | 1896
+Bedřich Smetana | CZ | m | 1824 | 1884
+Johannes Brahms | DE | m | 1833 | 1897
+Alexander Borodin | RU | m | 1833 | 1887 | Borodine
+Amilcare Ponchielli | IT | m | 1834 | 1886
+Camille Saint-Saëns | FR | m | 1835 | 1921
+Léo Delibes | FR | m | 1836 | 1891
+Mily Balakirev | RU | m | 1837 | 1910 | Balakirew
+Max Bruch | DE | m | 1838 | 1920
+Georges Bizet | FR | m | 1838 | 1875
+Modest Mussorgsky | RU | m | 1839 | 1881 | Moussorgski
+Pyotr Ilyich Tchaikovsky | RU | m | 1840 | 1893 | Tchaïkovski, Chaikovski
+Johan Svendsen | NO | m | 1840 | 1911
+Antonín Dvořák | CZ | m | 1841 | 1904
+Arrigo Boito | IT | m | 1842 | 1918
+Jules Massenet | FR | m | 1842 | 1912
+Edvard Grieg | NO | m | 1843 | 1907
+Gabriel Fauré | FR | m | 1845 | 1924
+Augusta Holmès | FR | f | 1847 | 1903
+Henri Duparc | FR | m | 1848 | 1933
+Vincent d'Indy | FR | m | 1851 | 1931
+Leoš Janáček | CZ | m | 1854 | 1928
+Ernest Chausson | FR | m | 1855 | 1899
+Ruggero Leoncavallo | IT | m | 1857 | 1919
+Edward Elgar | GB | m | 1857 | 1934
+Cécile Chaminade | FR | f | 1857 | 1944
+Giacomo Puccini | IT | m | 1858 | 1924
+Hugo Wolf | AT | m | 1860 | 1903
+Gustav Mahler | AT | m | 1860 | 1911
+Claude Debussy | FR | m | 1862 | 1918
+Pietro Mascagni | IT | m | 1863 | 1945
+Richard Strauss | DE | m | 1864 | 1949
+Jean Sibelius | FI | m | 1865 | 1957
+Carl Nielsen | DK | m | 1865 | 1931
+Alexander Glazunov | RU | m | 1865 | 1936 | Glazounov
+Paul Dukas | FR | m | 1865 | 1935
+Vasily Kalinnikov | RU | m | 1866 | 1901
+Erik Satie | FR | m | 1866 | 1925
+Umberto Giordano | IT | m | 1867 | 1948
+Amy Beach | US | f | 1867 | 1944
+Hans Pfitzner | DE | m | 1869 | 1949
+Leopold Godowsky | PL | m | 1870 | 1938
+Alexander Scriabin | RU | m | 1872 | 1915 | Scriabine
+Ralph Vaughan Williams | GB | m | 1872 | 1958
+Déodat de Séverac | FR | m | 1872 | 1921
+Sergei Rachmaninov | RU | m | 1873 | 1943 | Rachmaninoff
+Reynaldo Hahn | FR | m | 1874 | 1947
+Arnold Schoenberg | AT | m | 1874 | 1951 | Schönberg
+Maurice Ravel | FR | m | 1875 | 1937
+Samuel Coleridge-Taylor | GB | m | 1875 | 1912
+Manuel de Falla | ES | m | 1876 | 1946
+Franz Schreker | AT | m | 1878 | 1934
+Ottorino Respighi | IT | m | 1879 | 1936
+Nikolai Medtner | RU | m | 1880 | 1951
+Béla Bartók | HU | m | 1881 | 1945
+Karol Szymanowski | PL | m | 1882 | 1937
+Zoltán Kodály | HU | m | 1882 | 1967
+Igor Stravinsky | RU | m | 1882 | 1971 | Stravinski
+Manuel Ponce | MX | m | 1882 | 1948
+Anton Webern | AT | m | 1883 | 1945
+Alban Berg | AT | m | 1885 | 1935
+Agustín Barrios | PY | m | 1885 | 1944 | Barrios Mangoré
+Heitor Villa-Lobos | BR | m | 1887 | 1959
+Frank Martin | CH | m | 1890 | 1974
+Sergei Prokofiev | RU | m | 1891 | 1953
+Lili Boulanger | FR | f | 1893 | 1918
+Carl Orff | DE | m | 1895 | 1982
+Erich Wolfgang Korngold | AT | m | 1897 | 1957
+George Gershwin | US | m | 1898 | 1937
+Ruth Crawford Seeger | US | f | 1901 | 1953
+William Walton | GB | m | 1902 | 1983
+Giacinto Scelsi | IT | m | 1905 | 1988
+Dmitri Shostakovich | RU | m | 1906 | 1975 | Chostakovitch
+Olivier Messiaen | FR | m | 1908 | 1992
+Elliott Carter | US | m | 1908 | 2012
+Grażyna Bacewicz | PL | f | 1909 | 1969
+Allan Pettersson | SE | m | 1911 | 1980
+Witold Lutosławski | PL | m | 1913 | 1994
+Benjamin Britten | GB | m | 1913 | 1976
+Henri Dutilleux | FR | m | 1916 | 2013
+Leonard Bernstein | US | m | 1918 | 1990
+Mieczysław Weinberg | PL | m | 1919 | 1996 | Vainberg
+Galina Ustvolskaya | RU | f | 1919 | 2006 | Oustvolskaïa
+Iannis Xenakis | GR | m | 1922 | 2001
+György Ligeti | HU | m | 1923 | 2006
+Luigi Nono | IT | m | 1924 | 1990
+Pierre Boulez | FR | m | 1925 | 2016
+Einojuhani Rautavaara | FI | m | 1928 | 2016
+Karlheinz Stockhausen | DE | m | 1928 | 2007
+George Crumb | US | m | 1929 | 2022
+Sofia Gubaidulina | RU | f | 1931 | 2025 | Goubaïdoulina
+Krzysztof Penderecki | PL | m | 1933 | 2020
+Henryk Górecki | PL | m | 1933 | 2010
+Arvo Pärt | EE | m | 1935 |
+Terry Riley | US | m | 1935 |
+Steve Reich | US | m | 1936 |
+Philip Glass | US | m | 1937 |
+Frederic Rzewski | US | m | 1938 | 2021
+Louis Andriessen | NL | m | 1939 | 2021
+Julius Eastman | US | m | 1940 | 1990
+Meredith Monk | US | f | 1942 |
+John Adams | US | m | 1947 |
