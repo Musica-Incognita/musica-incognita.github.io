@@ -117,10 +117,6 @@
   "one": "{n} artista",
   "other": "{n} artistas"
  },
- "common.n_styles": {
-  "one": "{n} estilo",
-  "other": "{n} estilos"
- },
  "common.n_subgenres": {
   "one": "{n} subgénero",
   "other": "{n} subgéneros"
@@ -190,9 +186,9 @@
   "one": "país",
   "other": "países"
  },
- "home.fig_styles": {
-  "one": "estilo",
-  "other": "estilos"
+ "home.fig_subgenres": {
+  "one": "subgénero",
+  "other": "subgéneros"
  },
  "home.intro": "Una base de datos para adentrarse en estilos y artistas nuevos para ti: para cada subgénero, lo esencial y el álbum por el que empezar, y después artistas relacionados y escenas vecinas.",
  "home.note": "<b>Una selección, no un catálogo:</b> la base no es exhaustiva. Los grandes clásicos están en la <a href=\"#/ranking\">clasificación agregada de álbumes</a>.",

@@ -117,10 +117,6 @@
   "one": "{n} artist",
   "other": "{n} artists"
  },
- "common.n_styles": {
-  "one": "{n} style",
-  "other": "{n} styles"
- },
  "common.n_subgenres": {
   "one": "{n} subgenre",
   "other": "{n} subgenres"
@@ -190,9 +186,9 @@
   "one": "country",
   "other": "countries"
  },
- "home.fig_styles": {
-  "one": "style",
-  "other": "styles"
+ "home.fig_subgenres": {
+  "one": "subgenre",
+  "other": "subgenres"
  },
  "home.intro": "A database to get to grips with styles and artists that are new to you: for each subgenre, the essentials and the album to start with, then related artists and neighbouring scenes.",
  "home.note": "<b>A selection, not a catalogue:</b> the database is not exhaustive. The great classics are in the <a href=\"#/ranking\">aggregate album ranking</a>.",

@@ -253,7 +253,7 @@ Variants:
 ## Family cards `.portal` (home page)
 - Colour given by the `data-fam="<family>"` attribute (generated rules, see [foundations.md](foundations.md#family-colours)).
 - `--r-md` radius, clipped corners; `--f-2` background (two levels above the page).
-- **Title** `h4`: solid `--fs` strip, Archivo 700 `--t-lg` / `--lh-card`, `--on-fs` text; number of styles on the right (Inter 400 `--t-sm`).
+- **Title** `h4`: solid `--fs` strip, Archivo 700 `--t-lg` / `--lh-card`, `--on-fs` text; below it, number of subgenres and number of artists separated by a hyphen (Inter 400 `--t-sm`), the same as in the band of the family page.
 - **Body**: subgenres as an inline list without pills (`--t-sm`, `--fg`, the family's colour on hover), each followed by
   its number of artists in a `<small>`, from the most to the fewest artists, then in alphabetical order (`bySize()`).
 - Clipped to three lines (`.clip`, `--tile-lines`) with “Show all”; the card grows without changing column.

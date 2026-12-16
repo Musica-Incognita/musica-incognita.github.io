@@ -454,7 +454,7 @@ aside label.chk:has(#fRanked){margin-top:var(--s-3)}
 .hero p.note b{color:var(--fg);font-weight:var(--fw-semibold)}
 .hero p.note a{font-weight:var(--fw-medium)}
 .hero .figs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:var(--s-6);width:100%}
-.hero .figs div{font-size:var(--t-sm);color:var(--mut)}
+.hero .figs div{font-size:var(--t-sm);color:var(--mut);white-space:nowrap}
 .hero .figs b{display:block;margin-bottom:var(--s-1);color:var(--fg);font:var(--fw-black) var(--t-xl)/var(--lh-none) var(--disp);letter-spacing:var(--tr-title);white-space:nowrap}
 .filt{margin:var(--s-4) 0 0;padding:var(--s-2) var(--s-4);border-radius:var(--r-md);background:var(--gold-2);color:var(--fg);font-size:var(--t-sm)}
 .filt+.ph,.filt+.hero{margin-top:var(--s-4)}
@@ -465,8 +465,8 @@ aside label.chk:has(#fRanked){margin-top:var(--s-3)}
 /* ---------- cartes de famille (accueil) ---------- */
 .portal{overflow:hidden;border-radius:var(--r-md);background:var(--f-2);break-inside:avoid}
 .portal h4{margin:0;padding:var(--s-4);background:var(--fs);font:var(--fw-bold) var(--t-lg)/var(--lh-card) var(--disp);letter-spacing:var(--tr-title)}
-.portal h4 a{display:flex;justify-content:space-between;align-items:baseline;gap:var(--s-2);color:var(--on-fs)}
-.portal h4 span{font:var(--fw-regular) var(--t-sm) var(--txt);white-space:nowrap}
+.portal h4 a{display:block;color:var(--on-fs)}
+.portal h4 span{display:block;margin-top:var(--s-1);font:var(--fw-regular) var(--t-sm)/var(--lh-body) var(--txt);letter-spacing:normal}
 .portal ul.inl{margin:0;padding:var(--s-3) var(--s-4) var(--s-1);gap:var(--s-1) var(--s-3);line-height:var(--lh-body)}
 .portal .clip.fits ul.inl{padding-bottom:var(--s-4)}
 .portal ul.inl li{padding:0;border:0;background:none;font-size:var(--t-sm);line-height:inherit}
@@ -695,7 +695,7 @@ ol.al.plain li::before{content:none}
   .tree summary{padding:var(--s-2) 0}
   .tree label.s{padding-block:var(--s-2)}
   main{border:0}
-  .hero .figs{gap:var(--s-4)}
+  .hero .figs{grid-template-columns:repeat(4,auto);gap:var(--s-2)}
   h3{font-size:var(--t-md)}
   .infobox{float:none;width:100%;margin:0 0 var(--s-4)}
   .ph.fam .crumb{display:none}  /* famille, sous-genre, artiste : bandeau collé moins haut */
@@ -761,7 +761,7 @@ ol.al.plain li::before{content:none}
   .hero{display:contents}
   .hero>*{margin:0 calc(-1 * var(--gutter));padding:var(--s-4) var(--gutter) var(--s-2);background:var(--box);text-align:center}
   .hero>.hero-t{position:relative}
-  .hero>.figs{position:sticky;top:var(--top-h);z-index:var(--z-sticky);width:auto;margin-bottom:var(--s-6);padding-block:var(--s-3);border-bottom:var(--bw-accent) solid var(--fc);border-image:var(--rainbow) 1}
+  .hero>.figs{position:sticky;top:var(--top-h);z-index:var(--z-sticky);width:auto;margin-bottom:var(--s-6);padding-block:var(--s-3);padding-right:var(--s-6);border-bottom:var(--bw-accent) solid var(--fc);border-image:var(--rainbow) 1}
 }
 /* ordinateur : bouton de la colonne des filtres en haut à droite (flèche vers l'extérieur : replier) ; repliée, la
    colonne devient un rail qui ne garde que ce bouton (menu : déplier). Largeur animée par src/app.js */

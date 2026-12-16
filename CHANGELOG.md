@@ -13,6 +13,7 @@ More subgenres, smaller ones: broad rather than deep.
 - 35 catch-all subgenres, often “pop & rock of <country>”, become 95 scenes: Belgium, the Netherlands, Norway, Sweden, Denmark, Germany, Spain, Italy, Greece, the Czech Republic, Poland, Hungary, Romania, Ukraine, Russia, the Balkans, Turkey, the Arab world, India, Japan, Taiwan, Indonesia, Thailand, Vietnam, Chile, Argentina and France.
 - The addresses of the 35 subgenres that were split lead to the 404 page, except “Taiwanese campus folk”, “French rock” and “French new chanson”, which keep theirs. 12 artists removed.
 - European music is split into two families: “Western & Northern Europe” and “Eastern Europe & Balkans”. New family “Asian pop”, taken out of Pop: K-pop, J-pop, Mandopop, V-pop… 23 families in all.
+- Home page: each family card gives its number of subgenres (no longer “styles”) and its number of artists, under its name.
 
 ## 3.4.0 (2026-12-15)
 

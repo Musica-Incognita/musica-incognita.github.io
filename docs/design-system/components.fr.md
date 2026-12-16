@@ -255,7 +255,7 @@ Variantes :
 ## Cartes de famille `.portal` (accueil)
 - Couleur donnée par l'attribut `data-fam="<famille>"` (règles générées, voir [foundations.fr.md](foundations.fr.md#couleurs-de-famille)).
 - Rayon `--r-md`, coins coupés ; fond `--f-2` (deux niveaux au-dessus de la page).
-- **Titre** `h4` : bande pleine `--fs`, Archivo 700 `--t-lg` / `--lh-card`, texte `--on-fs` ; nombre de styles à droite (Inter 400 `--t-sm`).
+- **Titre** `h4` : bande pleine `--fs`, Archivo 700 `--t-lg` / `--lh-card`, texte `--on-fs` ; dessous, nombre de sous-genres et nombre d'artistes séparés par un tiret (Inter 400 `--t-sm`), les mêmes que dans le bandeau de la page de la famille.
 - **Corps** : sous-genres en liste en ligne sans pastille (`--t-sm`, `--fg`, couleur de la famille au survol), chacun
   suivi de son nombre d'artistes en `<small>`, du plus au moins fourni, puis par ordre alphabétique (`bySize()`).
 - Coupé à trois lignes (`.clip`, `--tile-lines`) avec « Afficher tout » ; la carte s'agrandit sans changer de colonne.

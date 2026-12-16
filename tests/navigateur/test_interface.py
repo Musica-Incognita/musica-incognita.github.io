@@ -275,6 +275,11 @@ class Interface(PageTest):
             self.open(f"/?lang={lang}")
             tuiles = self.js("""[...document.querySelectorAll('.portal')].map(t => [...t.querySelectorAll('.clip li')].map(l => [+l.querySelector('small').textContent, l.querySelector('a').textContent]))""")
             self.assertEqual(len(tuiles), 23)
+            # sous le nom : sous-genres et artistes (chacun compté une fois), comme dans le bandeau de la page de la famille
+            textes = self.js("[...document.querySelectorAll('.portal h4 span')].map(e => e.textContent)")
+            attendus = self.js("[...document.querySelectorAll('.portal')].map(t => { const f = DB.families.find(x => x.id === t.dataset.fam); return [f.subs.length, new Set(f.subs.flatMap(id => S[id].artists)).size]; })")
+            self.assertEqual([[int(n) for n in re.findall(r"\d+", t)] for t in textes], attendus)
+            self.assertIn({"en": "subgenres", "es": "subgéneros", "fr": "sous-genres"}[lang], textes[0])
             for t in tuiles:
                 self.assertEqual(t, self.js(f"({json.dumps(t)}).sort((x, y) => y[0] - x[0] || x[1].localeCompare(y[1], '{lang}'))"))
         self.assertEqual(len({n for t in tuiles for n, _ in t}) > 5, True)

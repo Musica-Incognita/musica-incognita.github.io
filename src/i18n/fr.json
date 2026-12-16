@@ -117,10 +117,6 @@
   "one": "{n} artiste",
   "other": "{n} artistes"
  },
- "common.n_styles": {
-  "one": "{n} style",
-  "other": "{n} styles"
- },
  "common.n_subgenres": {
   "one": "{n} sous-genre",
   "other": "{n} sous-genres"
@@ -190,9 +186,9 @@
   "one": "pays",
   "other": "pays"
  },
- "home.fig_styles": {
-  "one": "style",
-  "other": "styles"
+ "home.fig_subgenres": {
+  "one": "sous-genre",
+  "other": "sous-genres"
  },
  "home.intro": "Une base de données pour appréhender des styles et des artistes nouveaux pour toi : pour chaque sous‑genre, les incontournables et l’album par lequel commencer, puis des artistes proches et des scènes voisines.",
  "home.note": "<b>Une sélection, pas un catalogue :</b> la base n’est pas exhaustive. Les grands classiques sont dans le <a href=\"#/ranking\">classement agrégé des albums</a>.",
