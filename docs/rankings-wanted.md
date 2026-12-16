@@ -16,7 +16,7 @@ page):
 |---|---|---|---|---|---|
 | Eastern Europe & Balkans | 253 | 299 | 0 | 0% | 0 |
 | Classical music | 69 | 98 | 0 | 0% | 0 |
-| Middle East, Maghreb & Asia | 332 | 378 | 5 | 1% | 0 |
+| Middle East, Maghreb & Asia | 332 | 377 | 5 | 1% | 0 |
 | Drum & bass | 88 | 125 | 3 | 2% | 0 |
 | French chanson & Pop | 113 | 209 | 11 | 5% | 7 |
 | Africa | 159 | 219 | 17 | 8% | 5 |

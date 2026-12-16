@@ -90,10 +90,17 @@ Vinicio Capossela | IT | m | Ovunque proteggi (2006)
 Sergio Caputo | IT | m | Un sabato italiano (1983)
 
 ## Scène napolitaine | neapolitan-scene | 1955-2025 | Naples et sa langue : canzone classique, swing de Carosone, jazz-funk de Napoli Centrale et blues de Pino Daniele.
+Roberto Murolo | IT | m | Roberto Murolo e la sua chitarra (1955)
+Renato Carosone | IT | m | L'incredibile Renato Carosone (1954)
 Pino Daniele | IT | | Nero a metà (1980)
 Edoardo Bennato | IT | m | I buoni e i cattivi (1974)
 Nuova Compagnia di Canto Popolare | IT | fx | La gatta Cenerentola (1976)
 @Almamegretta
+Napoli Centrale | IT | | Napoli Centrale (1975); Mattanza (1976) > Pino Daniele
+Teresa De Sio | IT | f | Teresa De Sio (1982)
+Enzo Avitabile | IT | m | Salvamm 'o munno (2004)
+@99 Posse
+Nu Genea | IT | m | Nuova Napoli (2018); Bar Mediterraneo (2022)
 
 ## Variété italienne 60s-80s | 60s-80s-italian-pop | 1960-1986 | Les grandes voix de la musica leggera, de Mina et Celentano à Matia Bazar.
 Mina | IT | f | Studio Uno 66 (1966)
@@ -125,6 +132,10 @@ Ligabue | IT | m | Buon compleanno Elvis (1995) > Vasco Rossi
 Gianna Nannini | IT | f | Latin Lover (1982)
 Carmen Consoli | IT | f | Confusa e felice (1997)
 Elio e le Storie Tese | IT | m | Elio Samaga Hukapan Kariyana Turu (1989)
+Nomadi | IT | | Un giorno insieme (1973)
+Timoria | IT | | Viaggio senza vento (1993)
+Negrita | IT | | XXX (1997)
+Irene Grandi | IT | f | In vacanza da una vita (1995)
 
 ## New wave & punk italiens | italian-new-wave-punk | 1977-1997 | Bologne, Florence et l'Émilie : rock demenziale, new wave sombre et punk « filosoviétique ».
 Litfiba | IT | m | 17 re (1986)
@@ -163,6 +174,11 @@ Wolf Biermann | DE | | Chausseestraße 131 (1969)
 Reinhard Mey | DE | | Mein achtel Lorbeerblatt (1972)
 Franz Josef Degenhardt | DE | m | Spiel nicht mit den Schmuddelkindern (1965)
 Gisbert zu Knyphausen | DE | m | Gisbert zu Knyphausen (2008)
+Hannes Wader | DE | m | 7 Lieder (1972)
+Konstantin Wecker | DE | m | Genug ist nicht genug (1977)
+Ludwig Hirsch | AT | m | Dunkelgraue Lieder (1978)
+Bettina Wegner | DE | f | Wenn meine Lieder nicht mehr stimmen (1980)
+Gerhard Gundermann | DE | m | Einsame Spitze (1992)
 
 ## Deutschrock | deutschrock | 1971-2010 | Le rock chanté en allemand, des brûlots de Ton Steine Scherben au stade avec Grönemeyer, Die Toten Hosen et Die Ärzte.
 Ton Steine Scherben | DE | fx | Keine Macht für Niemand (1972)
@@ -192,6 +208,12 @@ Blumfeld | DE | m | L'Etat et moi (1994); Old Nobody (1999); Ich-Maschine (1992)
 Element of Crime | DE | m | Damals hinterm Mond (1991)
 Flowerpornoes | DE | | ...red' nicht von Straßen, nicht von Zügen (1994) > Blumfeld
 Wir sind Helden | DE | fx | Die Reklamation (2003)
+Die Goldenen Zitronen | DE | | Das bißchen Totschlag (1994)
+Die Braut haut ins Auge | DE | f | Die Braut haut ins Auge (1994)
+Die Sterne | DE | | Posen (1996)
+Kettcar | DE | m | Du und wieviel von deinen Freunden (2002)
+Tomte | DE | | Hinter all diesen Fenstern (2003)
+Kante | DE | | Zweilicht (2001)
 
 ## Nederbeat | nederbeat | 1964-1971 | Le beat néerlandais des années 60, de La Haye à Amsterdam : garage, rhythm and blues et premiers tubes mondiaux.
 Golden Earring | NL | m | Moontan (1973); Eight Miles High (1969)
@@ -199,6 +221,9 @@ Shocking Blue | NL | fx | At Home (1969)
 The Outsiders | NL | m | CQ (1968)
 Q65 | NL | m | Revolution (1966)
 Cuby + Blizzards | NL | m | Groeten uit Grollo (1967); Desolation (1966)
+The Motions | NL | m | Introduction to the Motions (1965)
+Les Baroques | NL | m | Les Baroques (1966)
+Tee Set | NL | | Ma belle amie (1970)
 
 ## Kleinkunst (chanson néerlandaise & flamande) | kleinkunst | 1960-2005 | La chanson à texte des cabarets d'Amsterdam et des folksingers flamands : humour, poésie et mélancolie en néerlandais.
 Boudewijn de Groot | NL | m | Voor de overlevenden (1966); Hoe sterk is de eenzame fietser (1973)
@@ -207,6 +232,9 @@ Liesbeth List | NL | f | Liesbeth List (1967)
 Herman van Veen | NL | m | Ich hab' ein zärtliches Gefühl (1973)
 Spinvis | NL | m | Spinvis (2002); Dagen van gras, dagen van stro (2005)
 Wannes Van de Velde | BE | m | Ik heb ne wagen nodig (1972)
+Wim Sonneveld | NL | m | Sonneveld (1972)
+Zjef Vanuytsel | BE | m | De zotte morgen (1970)
+Jan De Wilde | BE | m | Vogelenzang 5 (1972)
 
 ## Nederpop & rock néerlandais | nederpop-dutch-rock | 1978-2025 | La pop en néerlandais de Doe Maar et De Dijk, l'art pop des Nits, puis le rock alternatif des Pays-Bas.
 Herman Brood & His Wild Romance | NL | fx | Shpritsz (1978)
@@ -260,16 +288,28 @@ Wardruna | NO | fx | Runaljod – gap var Ginnunga (2009)
 Heilung | DK | fx | Ofnir (2015)
 
 ## Visa (chanson scandinave) | scandinavian-visa | 1950-1995 | La chanson poétique suédoise et norvégienne : une voix, une guitare et des textes, d'Evert Taube à Kari Bremnes.
+Evert Taube | SE | m | Evert Taubes bästa 1937-1965 (1999, compil)
 Cornelis Vreeswijk | SE | m | Poem, ballader och lite blues (1964)
 Ole Paus | NO | m | Blues for Pyttsan (1973)
 Lillebjørn Nilsen | NO | m | Portrett (1973)
 Kari Bremnes | NO | f | Mitt ville hjerte (1987)
 Knutsen & Ludvigsen | NO | m | Juba juba (1983)
+Fred Åkerström | SE | m | Två tungor (1973); Glimmande nymf (1975)
+Barbro Hörberg | SE | f | Gamla älskade barn (1974)
+Alf Prøysen | NO | m | Graset er grønt for æille (1982, compil)
+Åse Kleveland | NO | f | Vær velkommen (1973)
 
 ## Progg suédois | swedish-progg | 1967-1980 | Le mouvement musical alternatif de la Suède des années 70 : rock engagé, folk électrifié et psychédélisme, loin des grandes maisons de disques.
 Hoola Bandoola Band | SE | m | Garanterat individuell (1971)
 Träd, Gräs och Stenar | SE | m | Djungelns lag (1972)
 Bo Hansson | SE | m | Sagan om ringen (1970)
+Nationalteatern | SE | fx | Livet är en fest (1974)
+Kebnekajse | SE | | Kebnekaise II (1973); Ljus från Afrika (1976)
+Samla Mammas Manna | SE | | Måltid (1973); Klossa Knapitatet (1974)
+Blå Tåget | SE | | Glassfabriken (1971); Brustna hjärtans hotell (1972)
+Turid | SE | f | Vittras visor (1971)
+Hansson & Karlsson | SE | m | Monument (1967) > Bo Hansson
+Röda Bönor | SE | f | Röda bönor (1976)
 
 ## Rock chanté en suédois | swedish-language-rock | 1978-2010 | Du punk d'Ebba Grön au rock de Kent et de Håkan Hellström : la Suède qui chante dans sa langue.
 Ebba Grön | SE | m | We're Only in It for the Drugs (1979); Kärlek & uppror (1980)

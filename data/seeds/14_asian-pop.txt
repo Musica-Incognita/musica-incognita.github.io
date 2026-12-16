@@ -13,6 +13,14 @@ Akina Nakamori | JP | f | Fushigi (1986)
 Kenji Endo | JP | m | Manzoku Dekiru Kana (1971)
 Shigeru Izumiya | JP | m | '80 no Ballad (1978)
 @Happy End
+Nobuyasu Okabayashi | JP | m | Watashi o danzai seyo (1969); Miru mae ni tobe (1970) > Happy End
+Maki Asakawa | JP | f | Asakawa Maki no sekai (1970)
+Wataru Takada | JP | m | Goaisatsu (1971)
+Takuro Yoshida | JP | m | Genki desu (1972)
+Sachiko Kanenobu | JP | f | Misora (1972)
+Morio Agata | JP | m | Otome no roman (1972)
+Kazuki Tomokawa | JP | m | Yatto ichimaime (1975); Nikusei (1976)
+Hako Yamasaki | JP | f | Tobimasu (1975)
 
 ## New rock japonais (60s-70s) | 60s-70s-japanese-new-rock | 1967-1978 | Le « new rock » et l'underground japonais : psychédélisme, hard et progressif, des Jacks à Flower Travellin' Band.
 The Jacks | JP | m | Jacks no Sekai (1968)
@@ -133,6 +141,12 @@ Boredoms | JP | fx | Super æ (1998); Vision Creation Newsun (1999)
 Boris | JP | fx | Pink (2005); Akuma no Uta (2003)
 Merzbow | JP | m | Pulse Demon (1996); Venereology (1994)
 @Fushitsusha
+Les Rallizes Dénudés | JP | | '77 Live (1991, live)
+High Rise | JP | | High Rise II (1986)
+Ruins | JP | | Hyderomastgroningem (1995)
+Ground Zero | JP | | Consume Red (1997)
+Acid Mothers Temple | JP | fx | New Geocentric World of Acid Mothers Temple (2001)
+OOIOO | JP | f | Gold & Green (2000); Taiga (2006) > Boredoms
 
 ## Folk coréen | korean-folk | 1971-2002 | Le folk contestataire de Kim Min-ki et Yang Hee-eun, puis la chanson militante et le folk intimiste des années 80-90.
 Kim Min-ki | KR | m | Kim Min-ki (1971)
@@ -270,6 +284,9 @@ Lim Giong | TW | m | Xiang qian zou (1990)
 Blacklist Studio | TW | m | Zhua kuang ge (1989)
 Chen Ming-chang | TW | m | Xiawu de yi chu xi (1990)
 New Formosa Band | TW | m | Xin baodao kangle dui (1992)
+Labor Exchange Band | TW | | Juhua yexing jun (2001)
+Panai | TW | f | Ni wawa (2000)
+Fire EX. | TW | m | Zaijian! Qingchun (2013)
 
 ## Mandopop depuis 1994 | mandopop-since-1994 | 1994-2025 | Faye Wong, Jay Chou et leurs successeurs : R&B, rock et pop d'auteur dans tout le monde sinophone.
 Faye Wong | CN | f | Restless (1994); Faye Wong (1997)
@@ -278,6 +295,11 @@ Wu Bai | TW | m | Love Songs (1996)
 Stefanie Sun | SG | f | Yan Zi (2000)
 Sodagreen | TW | fx | Sodagreen (2005)
 Joanna Wang | TW | f | Hotel La Rut (2024)
+A-Mei | TW | f | Jiemei (1996)
+David Tao | TW | m | David Tao (1997)
+Mayday | TW | m | Aiqing wansui (2000); Hou qingchunqi de shi (2008)
+Cheer Chen | TW | f | Huali de maoxian (2005)
+Jolin Tsai | TW | f | Wuniang (2006)
 
 ## Cantopop | cantopop | 1974-2025 | La pop en cantonais de Hong Kong : Sam Hui, Anita Mui, Leslie Cheung, Beyond et leurs héritiers.
 Sam Hui | HK | m | Games Gamblers Play (1974)

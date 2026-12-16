@@ -18,6 +18,8 @@ Fanfare Savale | RO | | Speed Brass of the Gypsies (2004)
 Mahala Rai Banda | RO | | Mahala Rai Banda (2004)
 Boban Marković Orkestar | RS | m | Boban i Marko (2003)
 Goran Bregović | BA | | Time of the Gypsies (1989, BO); Underground (1995, BO)
+Esma Redžepova | MK | f | Songs of a Macedonian Gypsy (1994)
+Šaban Bajramović | RS | m | A Gypsy Legend (2001)
 
 ## Traditions d'Europe de l'Est | eastern-european-traditions | 1950-2010 | Polyphonies bulgares, violons de Transylvanie, doïnas roumaines et flûte de Pan : les traditions paysannes et leurs grands interprètes.
 Le Mystère des Voix Bulgares | BG | f | Le Mystère des Voix Bulgares (1975); Le Mystère des Voix Bulgares, Volume 2 (1988)
@@ -26,6 +28,7 @@ Muzsikás | HU | fx | Nem arról hajnallik, amerről hajnallott (1986)
 Márta Sebestyén | HU | f | Kismet (1996)
 Maria Tănase | RO | f | Cântece și jocuri românești (1958)
 Gheorghe Zamfir | RO | m | Flûte de Pan et orgue (1970)
+Ivo Papasov | BG | m | Fairground (2003)
 
 ## Rock & pop d'ex-Yougoslavie | ex-yugoslav-rock-pop | 1973-2025 | Le rock de Sarajevo, la new wave de Zagreb et Belgrade, puis les scènes des pays nés de la Yougoslavie.
 Toše Proeski | MK | | Igri bez granici (2007)
@@ -33,6 +36,13 @@ Rambo Amadeus | ME | | O tugo jesenja (1988)
 Dubioza Kolektiv | BA | | Apsurdistan (2013); Wild Wild East (2011); 5 do 12 (2010)
 Magnifico | SI | m | Export Import (2003); Grande Finale (2007); Charlatan de Balkan (2016)
 Era Istrefi | XK | f | Bonbon EP (2016, EP)
+Josipa Lisac | HR | f | Dnevnik jedne ljubavi (1973)
+Bijelo Dugme | BA | m | Kad bi' bio bijelo dugme (1974) > Goran Bregović
+Azra | HR | m | Sunčana strana ulice (1981)
+Šarlo Akrobata | RS | m | Bistriji ili tuplji čovek biva kad... (1981)
+Idoli | RS | m | Odbrana i poslednji dani (1982)
+Haustor | HR | | Treći svijet (1984)
+Ekatarina Velika | RS | fx | S' vetrom uz lice (1986); Ljubav (1987) > Šarlo Akrobata
 
 ## Électro balkanique & balkancore | balkan-electronic-balkancore | 1999-2026 | Chalga, turbo-folk, manele et fanfares passés au club : des soirées Bucovina Club des années 2000 au balkancore de Sofia et Belgrade.
 Shantel | DE | m | Disko Partizani (2007); Planet Paprika (2009); Viva Diaspora (2015) > Fanfare Ciocărlia, Balkan Beat Box
@@ -55,6 +65,9 @@ Stelios Kazantzidis | GR | m | Stin ypogeia mou ti zoi (1975)
 Vasilis Tsitsanis | GR | m | Tsitsanis (1983, compil)
 Roza Eskenazi | GR | f | Rembetissa (1996, compil)
 Glykeria | GR | f | Me ti Glykeria (1983)
+Sotiria Bellou | GR | f | Ta rebetika tis Sotirias Bellou (1966)
+Grigoris Bithikotsis | GR | m | Episimi agapimeni (1969)
+George Dalaras | GR | m | 50 chronia rebetiko tragoudi (1975)
 
 ## Éntekhno (chanson d'art grecque) | entekhno | 1960-2010 | La poésie grecque mise en musique par Theodorakis et Hadjidakis, et les voix qui l'ont portée.
 Mikis Theodorakis | GR | | Axion Esti (1964)
@@ -89,6 +102,7 @@ Sakis Rouvas | GR | m | Ola kala (2002)
 @Marina Satti : YENNA
 Keep Shelly in Athens | GR | fx | At Home (2013)
 Sigmatropic | GR | | Sixteen Haiku and Other Stories (2003)
+Stereo Nova | GR | | Diskolata (1993); Asyrmatos kosmos (1994)
 
 ## Rock roumain 70s-80s | 70s-80s-romanian-rock | 1972-1995 | Le folk-rock mythologique de Phoenix, le progressif de Sfinx et le hard rock des années Ceaușescu.
 Phoenix (RO) | RO | m | Cantafabule (1975)
@@ -106,6 +120,9 @@ Alexandru Andrieș | RO | m | Interzis (1990)
 Nicu Alifantis | RO | m | Șanson (1990)
 Florian Pittiș | RO | m | Pittiș cântă Bob Dylan (2004)
 Mircea Vintilă | RO | m | Mircea Vintilă (1982)
+Tudor Gheorghe | RO | m | Viața lumii (1973)
+Valeriu Sterian | RO | m | Veac XX (1982)
+Doru Stănculescu | RO | m | De-alaltăieri și până ieri, vol. I (1998)
 
 ## Rock alternatif roumain & moldave | romanian-moldovan-alternative | 1996-2020 | De Bucarest et Cluj à Chișinău : rock alternatif, stoner et punk folklorique de Zdob și Zdub.
 Zdob și Zdub | MD | m | Hardcore moldovenesc (1997)
@@ -114,6 +131,7 @@ Alternosfera | MD | m | Visătorul (2007)
 Luna Amară | RO | m | Asfalt (2004)
 The :Egocentrics | RO | | Love Fear Choices and Astronauts (2010)
 The Kryptonite Sparks | RO | fx | The Kryptonite Sparks (2013)
+Robin and the Backstabbers | RO | | Bacovia Overdrive, Vol. 1 Stalingrad (2012)
 
 ## Beat & rock hongrois 60s-80s | 60s-80s-hungarian-beat-rock | 1965-1989 | Le beat d'Illés, le groove de Locomotiv GT, le rock'n'roll de Hungaria et les chansons de Cseh Tamás.
 Illés | HU | m | Add a kezed (1972); Illések és pofonok (1969)
@@ -143,6 +161,9 @@ Karel Kryl | CZ | m | Bratříčku, zavírej vrátka (1969); Rakovina (1969)
 Marta Kubišová | CZ | f | Songy a balady (1969)
 Hana Hegerová | CZ | f | Recital (1966)
 Jaromír Nohavica | CZ | m | Darmoděj (1988)
+Spirituál kvintet | CZ | fx | Saužení lásky (1981)
+Zuzana Navarová | CZ | f | Skleněná vrba (1999); Barvy všecky (2001)
+Karel Plíhal | CZ | m | Králíci, ptáci a hvězdy (1996)
 
 ## Big beat & progressif tchécoslovaques | czechoslovak-big-beat-prog | 1966-1989 | Le rock tchèque et slovaque d'avant 1989 : beat, blues et longs développements progressifs sous la censure.
 Olympic (CZ) | CZ | m | Želva (1968)
@@ -150,6 +171,9 @@ Blue Effect | CZ | m | Meditace (1970); Nová syntéza (1971)
 Flamengo | CZ | fx | Kuře v hodinkách (1972)
 Progres 2 | CZ | fx | Mozek (1984)
 Michal Prokop | CZ | m | Kolej Yesterday (1984)
+Collegium Musicum | SK | m | Konvergencie (1971)
+Prúdy | SK | | Zvoňte zvonky (1969) > Collegium Musicum
+Jazz Q | CZ | | Pozorovatelna (1973); Elegie (1977)
 
 ## Underground & alternatif tchèques | czech-underground-alternative | 1978-2000 | Des concerts interdits de DG 307 et des Plastic People au rock en opposition et au punk d'après 1989.
 DG 307 | CZ | fx | Tisíce let (1979)
@@ -199,6 +223,10 @@ Edyta Bartosiewicz | PL | f | Sen (1994)
 Myslovitz | PL | m | Miłość w czasach popkultury (1999)
 Lao Che | PL | m | Powstanie Warszawskie (2005)
 Brodka | PL | f | Granda (2010)
+Pidżama Porno | PL | | Styropian (1998)
+Kayah | PL | f | Kamień (1995); Kayah i Bregović (1999) > Goran Bregović
+Mela Koteluk | PL | f | Spadochron (2012)
+Dawid Podsiadło | PL | m | Małomiasteczkowy (2018)
 
 ## Folk & néo-folk ukrainiens | ukrainian-folk-neofolk | 1975-2025 | Les voix traditionnelles et leurs réinventions : polyphonies de DakhaBrakha, électro-folk d'ONUKA et de Go_A.
 DakhaBrakha | UA | fx | Light (2010)
@@ -236,6 +264,13 @@ Ani Lorak | UA | f | Rozkazhy (2009)
 Griby | UA | m | Dom na kolyosakh, Ch. 1 (2016)
 
 ## Bardes & chanson russes | russian-bards-chanson | 1960-2000 | Les poètes à la guitare qui circulaient sur bandes magnétiques, de Vysotsky à Okudzhava, et la chanson des bas-fonds.
+Vladimir Vysotsky | RU | m | La Corde raide (1977); Le Vol arrêté (1981)
+Bulat Okudzhava | RU | m | Boulat Okoudjava (1972)
+Alexander Galich | RU | m | Oblaka plyvut v Abakan (1998)
+Yuri Vizbor | RU | m | Voleybol na Sretenke (1997)
+Novella Matveyeva | RU | f | Kakoy bolshoy veter (1997)
+Zhanna Bichevskaya | RU | f | Poyot Zhanna Bichevskaya (1974)
+Arkady Severny | RU | m | Fartovyy yad (1974)
 Venya D'rkin | RU | m | Kryshkin dom (1996)
 Mikhail Krug | RU | m | Zhigan-limon (1994)
 

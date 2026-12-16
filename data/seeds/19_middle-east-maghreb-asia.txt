@@ -99,6 +99,10 @@ Mohamed Mounir | EG | m | Shababeek (1981)
 Cairokee | EG | m | Matloob Zaeem (2011)
 Wust El Balad | EG | m | Wust El Balad (2003)
 Massar Egbari | EG | m | Nefsy Ab'a Ma'ak (2012)
+Al Massrieen | EG | fx | Horreya (1979)
+Maryam Saleh | EG | f | Mesh Baghanny (2012)
+Dina El Wedidi | EG | f | Turning Back (2014)
+Youssra El Hawary | EG | f | No'oum Nasyeen (2017)
 
 ## Mahraganat & nouvelle scène du Caire | mahraganat-cairo-scene | 1972-2025 | Du shaabi d'Adaweya au mahraganat des rues et à l'électronique radicale : le son du Caire.
 Ahmed Adaweya | EG | m | Al Sah Al Dah Ambo (1974)
@@ -107,6 +111,7 @@ Sadat & Alaa 50 | EG | m | The Best of Sadat & Alaa Fifty Cent (2013)
 Maurice Louca | EG | m | Benhayyi al-Baghbaghan (2014); Elephantine (2019)
 Nadah El Shazly | EG | f | Ahwar (2017)
 Zuli | EG | | Terminal (2018)
+3Phaz | EG | | Three Phase (2020) [solo]
 
 ## Scène alternative du Levant & du Maghreb | levant-maghreb-alternative | 1966-2025 | Indie de Beyrouth, dabke électronique de Syrie, transe et rock de Tunis et Casablanca.
 Acid Arab | FR | m | Musique de France (2016)
@@ -188,6 +193,8 @@ Yeni Türkü | TR | fx | Vira vira (1990)
 @Zülfü Livaneli
 @Ahmet Kaya
 @Grup Yorum
+Ezginin Günlüğü | TR | fx | Seni Düşünmek (1985)
+Birsen Tezer | TR | f | Cihan (2009)
 
 ## Arabesk | arabesk | 1968-2005 | La chanson populaire urbaine turque, entre musique arabe, makam et orchestres à cordes.
 Orhan Gencebay | TR | m | Batsın bu dünya (1975)
@@ -292,6 +299,8 @@ Ram Sampath | IN | m | Delhi Belly (2011)
 Sneha Khanwalkar | IN | f | Gangs of Wasseypur (2012)
 Pritam | IN | m | Barfi! (2012)
 Shankar–Ehsaan–Loy | IN | m | Dil Chahta Hai (2001); Mirzya (2016)
+Jatin–Lalit | IN | m | Dilwale Dulhania Le Jayenge (1995, BO)
+Vishal Bhardwaj | IN | m | Maqbool (2003, BO); Omkara (2006, BO)
 
 ## Rock & indie d'Asie du Sud | south-asian-rock-indie | 1988-2025 | Rock indien et pakistanais, metal du Kerala et scène indépendante des années 2010.
 Indus Creed | IN | m | Rock 'n' Roll Renegade (1988); Indus Creed (1995)

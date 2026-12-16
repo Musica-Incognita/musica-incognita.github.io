@@ -2885,6 +2885,306 @@ null
 ]
 }
 ],
+"acid-mothers-temple": [
+{
+"mbid": "9a2e9808-861e-4c7e-811e-9cc3f4b8ec79",
+"name": "須原敬三",
+"spans": [
+[
+"1995",
+"1998"
+]
+]
+},
+{
+"mbid": "5bf1360d-f6b2-4b20-bc43-95bffd340c00",
+"name": "Koizumi Hajime",
+"spans": [
+[
+"1995",
+"2001"
+],
+[
+"2002",
+"2005"
+]
+]
+},
+{
+"mbid": "d61f5642-c91c-4c38-9050-e3cd00a40fa2",
+"name": "Cotton Casino",
+"spans": [
+[
+"1995",
+"2004"
+],
+[
+"2012",
+"2012"
+]
+]
+},
+{
+"mbid": "fb35b5fb-5b78-4345-84f2-f0d6f122a089",
+"name": "東洋之",
+"spans": [
+[
+"1995",
+null
+]
+]
+},
+{
+"mbid": "6cd7b10b-4e0c-462e-a43f-753b48b55a03",
+"name": "河端一",
+"spans": [
+[
+"1995",
+null
+]
+]
+},
+{
+"mbid": "3284f035-85ea-45ce-be39-9e808d4d1b65",
+"name": "津山篤",
+"spans": [
+[
+"1999",
+"2015"
+]
+]
+},
+{
+"mbid": "6b53b082-09b0-4d37-9de1-568307a486d1",
+"name": "一楽儀光",
+"spans": [
+[
+"2001",
+"2001"
+]
+]
+},
+{
+"mbid": "1b10dca8-0110-4980-b243-ffcc0c51bad2",
+"name": "Magic Aum Gigi",
+"spans": [
+[
+"2002",
+"2002"
+]
+]
+},
+{
+"mbid": "35cff9aa-650d-4147-964d-7d6844d492d3",
+"name": "Kitagawa Hao",
+"spans": [
+[
+"2007",
+"2007"
+],
+[
+"2007",
+"2007"
+]
+]
+},
+{
+"mbid": "eed16f9f-587c-459e-a0f3-2dc5d33bf4e0",
+"name": "田畑満",
+"spans": [
+[
+"2012",
+"2017"
+]
+]
+},
+{
+"mbid": "a832a9a6-c123-4f46-9386-27467168a906",
+"name": "Nani Satoshima",
+"spans": [
+[
+"2014",
+null
+]
+]
+},
+{
+"mbid": "152b92d6-7cf8-47de-ae5a-0ab24e6c6678",
+"name": "S/T",
+"spans": [
+[
+"2016",
+null
+]
+]
+},
+{
+"mbid": "7b3d2eb3-3fd2-45f1-a5e3-96cf27de35e9",
+"name": "Jyonson Tsu",
+"spans": [
+[
+"2018",
+null
+],
+[
+"2018",
+null
+]
+]
+},
+{
+"mbid": "b83f0cb5-62ca-46dd-a065-a1f27f674d21",
+"name": "Haco",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "3a317450-a9ce-4d8f-9526-8bb555cff347",
+"name": "Maruichi",
+"spans": [
+[
+"",
+null
+],
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "0286de9c-a003-44f9-86f7-672d9d26d0fe",
+"name": "小埜涼子",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "7451f558-c7ec-4b22-a36d-3d1e2fda965f",
+"name": "Ayano",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "1ce5d25d-76c4-48c3-a0eb-b2d950987c2c",
+"name": "Father Moo",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "8c0ec8c4-54e3-4ccb-98f9-e24f5fd42025",
+"name": "安田久士",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "1939ccdd-4a00-4991-97e4-c87e98bc8b54",
+"name": "Ishida Yoko",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "23359439-beb7-41b7-8d78-a76dad12a86a",
+"name": "真野一彦",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "0a05e1ad-5a42-485b-9963-2414316d8d75",
+"name": "Ozawa Ryo",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "dc53bb76-33b7-425f-b105-02fa7c9926bd",
+"name": "Suzuki Chisen",
+"spans": [
+[
+"",
+""
+],
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "adbda08b-69c3-4a78-8d53-eb87be7f1b81",
+"name": "Takahashi Atsuki",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "d74245a1-8edb-4f70-a8d3-302d4a6772cf",
+"name": "夘木英治",
+"spans": [
+[
+"",
+""
+],
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "8efd15b7-4783-44f8-89b0-fe1c7e2e0bc9",
+"name": "Johan Wellens",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "3c4f68a0-36df-40cb-b8ff-29fd0f325312",
+"name": "Wolf",
+"spans": [
+[
+"",
+""
+]
+]
+}
+],
 "active-member": [
 {
 "mbid": "bb1a0b97-cfc9-4c25-bbc6-978330c9c115",
@@ -11037,6 +11337,18 @@ null
 ]
 }
 ],
+"ases-falsos": [
+{
+"mbid": "211092b4-2e9e-48d7-879d-ac6a5980d588",
+"name": "Cristóbal Briceño",
+"spans": [
+[
+"2011",
+null
+]
+]
+}
+],
 "ash": [
 {
 "mbid": "ce2d1f5b-7b5b-4c6f-bb1e-5fb029f99c8c",
@@ -13563,6 +13875,38 @@ null
 {
 "mbid": "6bea669e-0578-45ef-8db5-58093337cccc",
 "name": "Ben Mathot",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
+"azra": [
+{
+"mbid": "1807a2a1-a971-4f66-bfa9-6788ec9f5add",
+"name": "Mišo Hrnjak",
+"spans": [
+[
+"1979",
+"1982"
+]
+]
+},
+{
+"mbid": "3d0bbb01-6a0b-4913-8220-c3bdf7965a17",
+"name": "Jurislav Stublić Jura",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "36cdb3cd-4840-4108-b311-a01b134ac2e5",
+"name": "Branimir Štulić",
 "spans": [
 [
 "",
@@ -18561,6 +18905,88 @@ null
 ]
 }
 ],
+"bijelo-dugme": [
+{
+"mbid": "250d240d-9f8c-4b3d-b57c-b5059bc18400",
+"name": "Željko Bebek",
+"spans": [
+[
+"1974",
+"1984"
+]
+]
+},
+{
+"mbid": "883ece23-2779-4091-b527-62eb07ee79d4",
+"name": "Goran Bregović",
+"spans": [
+[
+"1974",
+""
+]
+]
+},
+{
+"mbid": "2503d55e-5a46-460e-b2a3-47905263ad80",
+"name": "Ipe Ivandić",
+"spans": [
+[
+"1974",
+""
+]
+]
+},
+{
+"mbid": "10720876-b95f-42a1-8174-e7abcb723a41",
+"name": "Vlado Pravdić",
+"spans": [
+[
+"1974",
+""
+]
+]
+},
+{
+"mbid": "e4801407-eb39-401d-97e3-6716296bd0ec",
+"name": "Laza Ristovski",
+"spans": [
+[
+"1976",
+"1978"
+]
+]
+},
+{
+"mbid": "640038b9-3940-4508-b62e-9cee198684fe",
+"name": "Milić Vukašinović",
+"spans": [
+[
+"1976",
+"1977"
+]
+]
+},
+{
+"mbid": "1bcb62fc-c33a-430f-8d0c-17cb8f18a0cd",
+"name": "Mladen Vojičić",
+"spans": [
+[
+"1984",
+"1985"
+]
+]
+},
+{
+"mbid": "20bd7647-2495-4dd9-b0b3-469790e1bd9b",
+"name": "Alen Islamović",
+"spans": [
+[
+"1986",
+"1989"
+]
+]
+}
+],
 "bikini": [
 {
 "mbid": "b6168fad-298b-4f4c-8c46-49eb59ab77c2",
@@ -18992,6 +19418,58 @@ null
 "spans": [
 [
 "1997",
+null
+]
+]
+}
+],
+"bla-taget": [
+{
+"mbid": "49b89c1a-e4a5-4f75-80a1-bf5a4b8ced91",
+"name": "Mats G Bengtsson",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "c228f157-bde3-4303-a9b2-91f50ccfac93",
+"name": "Tore Berger",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "0b8e56e8-6554-4538-ad7c-ad5120994dfb",
+"name": "Carl Johan De Geer",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "ec2bedb1-695a-4603-95bf-96ef2333bf85",
+"name": "Leif Nylén",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "ec82a74d-7bde-47b5-af6e-20374b694c6e",
+"name": "Torkel Rasmusson",
+"spans": [
+[
+"",
 null
 ]
 ]
@@ -35281,6 +35759,78 @@ null
 ]
 }
 ],
+"collegium-musicum": [
+{
+"mbid": "ff65e3cb-50a5-4269-b41c-92ae5dceedf5",
+"name": "František Griglák",
+"spans": [
+[
+"1971",
+null
+]
+]
+},
+{
+"mbid": "5d53464d-3226-46b5-8618-d96ad193bf64",
+"name": "Pavol Hammel",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "b20f3207-b86f-42ef-be6d-2d70efe2efd0",
+"name": "Peter Peteraj",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "3a85011a-194f-4ecc-947b-abcda434132b",
+"name": "Pavel Váně",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "d245736f-5e97-41f8-b2c8-3fbbfa5f9180",
+"name": "Marián Varga",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "992e00c3-0606-4303-8f0c-a78d72eb3430",
+"name": "Jozef Farkaš",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "3ad92487-0cda-4a5e-8b41-04a14f00dd62",
+"name": "Rastislav Vacho",
+"spans": [
+[
+"",
+""
+]
+]
+}
+],
 "colonel-claypool-s-bucket-of-bernie-brains": [
 {
 "mbid": "b5179744-f217-4455-9d8b-17b8d4fdeb93",
@@ -43049,6 +43599,18 @@ null
 ]
 }
 ],
+"denver": [
+{
+"mbid": "82a75451-a06a-4eb3-8e14-0f29da155bcb",
+"name": "Mariana Montenegro",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "depeche-mode": [
 {
 "mbid": "6ef12fc1-40f4-41ea-ac52-f487840255bd",
@@ -45169,6 +45731,58 @@ null
 ]
 }
 ],
+"die-braut-haut-ins-auge": [
+{
+"mbid": "93035456-9ea9-442d-a025-26ef845264e1",
+"name": "Barbara Hass",
+"spans": [
+[
+"1990",
+"1995"
+]
+]
+},
+{
+"mbid": "4c061a65-11bd-4fc0-978e-ab25086217a5",
+"name": "Katja Böhm",
+"spans": [
+[
+"1990",
+"2000"
+]
+]
+},
+{
+"mbid": "a45e8a3a-c1b9-4ebd-aad9-8fd4608493aa",
+"name": "Karen Dennig",
+"spans": [
+[
+"1990",
+"2000"
+]
+]
+},
+{
+"mbid": "38e58428-2fb5-4f63-8ad9-aed6cbd9f9ea",
+"name": "Peta Devlin",
+"spans": [
+[
+"1990",
+"2000"
+]
+]
+},
+{
+"mbid": "aec439db-c34e-4844-9175-59d6d26fd834",
+"name": "Bernadette La Hengst",
+"spans": [
+[
+"1990",
+"2000"
+]
+]
+}
+],
 "die-fantastischen-vier": [
 {
 "mbid": "8a379e05-bb71-472f-aa34-e77dffc4741a",
@@ -45213,6 +45827,132 @@ null
 {
 "mbid": "0c0ff6da-b4eb-4edb-ba38-1c76ae189650",
 "name": "Thomas D",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
+"die-goldenen-zitronen": [
+{
+"mbid": "df9ed547-6a56-49d6-8eaa-69784f99f177",
+"name": "Ale Sexfeind",
+"spans": [
+[
+"1984",
+"1990"
+]
+]
+},
+{
+"mbid": "1073caf9-98bf-46c7-a8bc-7456045b2e04",
+"name": "Aldo Moro",
+"spans": [
+[
+"1984",
+"1991"
+]
+]
+},
+{
+"mbid": "d79de20d-989c-4feb-b233-e7aa08ffed72",
+"name": "Ted Gaier",
+"spans": [
+[
+"1984",
+null
+],
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "6bcc8330-a802-4f5b-b735-6a21400c8e23",
+"name": "Schorsch Kamerun",
+"spans": [
+[
+"1984",
+null
+]
+]
+},
+{
+"mbid": "7060a35b-aae9-4457-81df-bdb133968531",
+"name": "Rodrigo González",
+"spans": [
+[
+"1986",
+"1988"
+]
+]
+},
+{
+"mbid": "cb9109af-52b3-41e3-bd04-fd77f3d40de5",
+"name": "Psycho 1",
+"spans": [
+[
+"1989",
+"1995"
+]
+]
+},
+{
+"mbid": "230502cd-136d-4a2c-9ec0-18352d796805",
+"name": "Enno Palucca",
+"spans": [
+[
+"1991",
+null
+]
+]
+},
+{
+"mbid": "491dfbd2-5515-4a68-b9e7-c344ad07c753",
+"name": "Thomas Wenzel",
+"spans": [
+[
+"1992",
+null
+]
+]
+},
+{
+"mbid": "6780ddd6-1ba2-4534-a96b-1c6419d37f49",
+"name": "Hans Platzgumer",
+"spans": [
+[
+"1995",
+"2000"
+]
+]
+},
+{
+"mbid": "d6d1a6a6-8fb5-4be1-93e6-65023b314eca",
+"name": "Mense Reents",
+"spans": [
+[
+"2000",
+null
+]
+]
+},
+{
+"mbid": "6c64b767-81ba-45a7-a80c-b42df84d0e90",
+"name": "Stephan Rath",
+"spans": [
+[
+"2001",
+null
+]
+]
+},
+{
+"mbid": "372813a9-cc62-4251-8f26-fd324e437f88",
+"name": "Thomas Sehl",
 "spans": [
 [
 "",
@@ -45357,6 +46097,58 @@ null
 [
 "",
 ""
+]
+]
+}
+],
+"die-sterne": [
+{
+"mbid": "b4bf9124-1888-4653-9863-4c7369647ec5",
+"name": "Frank Will",
+"spans": [
+[
+"1992",
+"2000"
+]
+]
+},
+{
+"mbid": "ca81a920-47b0-41a3-a560-c4294a4d9dd8",
+"name": "Christoph Leich",
+"spans": [
+[
+"1992",
+null
+]
+]
+},
+{
+"mbid": "7bb70309-bab5-448a-b727-c6b276ebe5c8",
+"name": "Frank Spilker",
+"spans": [
+[
+"1992",
+null
+]
+]
+},
+{
+"mbid": "491dfbd2-5515-4a68-b9e7-c344ad07c753",
+"name": "Thomas Wenzel",
+"spans": [
+[
+"1992",
+null
+]
+]
+},
+{
+"mbid": "0a6aac07-401c-4df3-a418-c03215bbd496",
+"name": "Richard von der Schulenburg",
+"spans": [
+[
+"2000",
+"2009"
 ]
 ]
 }
@@ -52025,6 +52817,58 @@ null
 ]
 }
 ],
+"ekatarina-velika": [
+{
+"mbid": "275e2f59-ae63-42d9-8a9d-180268adb16d",
+"name": "Milan Mladenović",
+"spans": [
+[
+"1984",
+"1994"
+]
+]
+},
+{
+"mbid": "999ee43c-eb06-4817-b15b-99c0e1cc9dd5",
+"name": "Margita Stefanović",
+"spans": [
+[
+"1984",
+"1994"
+]
+]
+},
+{
+"mbid": "7d17f280-1d27-4430-9be4-5ffc660e9d67",
+"name": "Bojan Pečar",
+"spans": [
+[
+"1984",
+""
+]
+]
+},
+{
+"mbid": "f5762a15-2ebb-4120-a7e2-202bc54e859d",
+"name": "Srđan Todorović",
+"spans": [
+[
+"1987",
+"1990"
+]
+]
+},
+{
+"mbid": "c66f348f-3691-45b1-bb65-dbe79e8b357d",
+"name": "Ivan Fece - Firči",
+"spans": [
+[
+"",
+""
+]
+]
+}
+],
 "ekseption": [
 {
 "mbid": "569e6d88-1238-4afa-9ded-c36c3483aebb",
@@ -56099,6 +56943,88 @@ null
 ]
 }
 ],
+"ezginin-gunlugu": [
+{
+"mbid": "acb626e1-4963-4681-89db-021bd973b716",
+"name": "Nadir Göktürk",
+"spans": [
+[
+"1982",
+null
+]
+]
+},
+{
+"mbid": "38a7bfc3-3f55-4df4-a616-b2de8444a15e",
+"name": "Erkan Gürer",
+"spans": [
+[
+"1994",
+null
+]
+]
+},
+{
+"mbid": "770d6365-8282-4457-8d5d-be62185fe72b",
+"name": "Feyza Eren",
+"spans": [
+[
+"1996",
+"2000"
+]
+]
+},
+{
+"mbid": "8d450ce6-af87-4174-9a90-c6515ded1ae7",
+"name": "Eylem Atmaca",
+"spans": [
+[
+"2002",
+null
+]
+]
+},
+{
+"mbid": "b6fe822a-a913-428c-b0bc-6613dc23dec4",
+"name": "Cafer İşleyen",
+"spans": [
+[
+"2007",
+null
+]
+]
+},
+{
+"mbid": "92f1121c-c5b0-42ea-b44c-74db4e684e04",
+"name": "Cem Gezginti",
+"spans": [
+[
+"2008",
+null
+]
+]
+},
+{
+"mbid": "a453ee8d-f8e1-468d-9abb-877f81246bf1",
+"name": "Murat Kurt",
+"spans": [
+[
+"2010",
+null
+]
+]
+},
+{
+"mbid": "0b7fc04c-9dd7-4c02-a52c-5251decf32e0",
+"name": "Emin İgüs",
+"spans": [
+[
+"",
+""
+]
+]
+}
+],
 "ezra-collective": [
 {
 "mbid": "942d0f7a-20e0-4c3b-9c4d-40f7a478962e",
@@ -58586,6 +59512,58 @@ null
 "spans": [
 [
 "2014",
+null
+]
+]
+}
+],
+"fire-ex": [
+{
+"mbid": "986045a5-e4a5-4d11-b056-2f088b4985bd",
+"name": "陳敬元",
+"spans": [
+[
+"2000",
+null
+]
+]
+},
+{
+"mbid": "325aa8e3-b1af-4c2a-b709-194f7a7fd627",
+"name": "楊大正",
+"spans": [
+[
+"2000",
+null
+]
+]
+},
+{
+"mbid": "21c2ba34-1071-459a-9c3b-00ad965c4807",
+"name": "鄭宇辰",
+"spans": [
+[
+"2004",
+null
+]
+]
+},
+{
+"mbid": "097d3979-c043-490e-8917-2cc63d764e1e",
+"name": "呉迪",
+"spans": [
+[
+"2012",
+"2019"
+]
+]
+},
+{
+"mbid": "b9c074db-04cf-42a6-bbe3-6c5c2d71354f",
+"name": "柯光",
+"spans": [
+[
+"2019",
 null
 ]
 ]
@@ -67739,6 +68717,98 @@ null
 ]
 }
 ],
+"ground-zero": [
+{
+"mbid": "faf66a9d-12a6-414b-8f26-35ec04bd23d5",
+"name": "大友良英",
+"spans": [
+[
+"1990",
+"1998"
+]
+]
+},
+{
+"mbid": "704a39dd-f35e-4be0-a2c2-07a7e311c7e2",
+"name": "ナスノミツル",
+"spans": [
+[
+"1994",
+"1998"
+]
+]
+},
+{
+"mbid": "b20b9aec-b1ed-4800-a68b-d347b6f5b8f9",
+"name": "内橋和久",
+"spans": [
+[
+"1994",
+"1998"
+]
+]
+},
+{
+"mbid": "54430d8f-6e49-4898-9951-f2c973bfad52",
+"name": "芳垣安洋",
+"spans": [
+[
+"1994",
+"1998"
+]
+]
+},
+{
+"mbid": "f0813e86-e97a-4d00-8296-c69c36862b60",
+"name": "Sachiko M",
+"spans": [
+[
+"1995",
+"1998"
+]
+]
+},
+{
+"mbid": "a3641c86-0fa3-4946-b3d0-5f41c50f1bdc",
+"name": "田中悠美子",
+"spans": [
+[
+"1996",
+"1997"
+]
+]
+},
+{
+"mbid": "6269d7ef-6d86-412e-8060-cd3ea086d58b",
+"name": "Kato Hideki",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "4b1fbfac-7773-433e-a923-4861503d66f8",
+"name": "菊地成孔",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "097a6079-5c6e-4c83-8e85-12d45b3442d8",
+"name": "記本一儀",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "groundhogs": [
 {
 "mbid": "f4e5ddee-e583-430b-8a1c-97d722e500e2",
@@ -69611,6 +70681,28 @@ null
 ]
 }
 ],
+"hansson-karlsson": [
+{
+"mbid": "096574e4-637e-421b-bb6b-fdd175b00196",
+"name": "Jan Carlsson",
+"spans": [
+[
+"1967",
+"1969"
+]
+]
+},
+{
+"mbid": "d49d73a0-384e-40c7-9b89-89c98f07d674",
+"name": "Bo Hansson",
+"spans": [
+[
+"1967",
+"1969"
+]
+]
+}
+],
 "happy-mondays": [
 {
 "mbid": "2fbc1566-4df2-4f54-99aa-d98a43a6c600",
@@ -70108,6 +71200,18 @@ null
 "spans": [
 [
 "2005",
+null
+]
+]
+}
+],
+"haustor": [
+{
+"mbid": "60091eff-cb84-4530-b9d9-b184aa5b4875",
+"name": "Darko Rundek",
+"spans": [
+[
+"",
 null
 ]
 ]
@@ -72382,6 +73486,58 @@ null
 "spans": [
 [
 "2005",
+null
+]
+]
+}
+],
+"high-rise": [
+{
+"mbid": "253bf177-50b0-4650-94e2-335c056edf9a",
+"name": "南条麻人",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "2d6ef15b-c2c2-44b0-813c-513fb9a973a0",
+"name": "成田宗弘",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "7ddad3b0-793b-437e-aac7-3c5aabbd062d",
+"name": "志村浩二",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "d661cf3a-acb9-4289-aa7c-6c6e91b6b6b0",
+"name": "高橋幾郎",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "e89c4b5e-0cd4-4421-9b45-07162c564936",
+"name": "氏家悠路",
+"spans": [
+[
+"",
 null
 ]
 ]
@@ -75077,6 +76233,52 @@ null
 [
 "",
 null
+]
+]
+}
+],
+"idoli": [
+{
+"mbid": "c4ad50d9-31ed-45b3-a8c7-bbf864be2cc3",
+"name": "Vlada Divljan",
+"spans": [
+[
+"1980",
+"1984"
+],
+[
+"1980",
+"1984"
+]
+]
+},
+{
+"mbid": "30b90048-df02-4547-a634-e057ab2a2815",
+"name": "Kokan Popović",
+"spans": [
+[
+"1981",
+"1984"
+]
+]
+},
+{
+"mbid": "dc8bac8f-d3ff-49d6-a8a3-654952d2f55f",
+"name": "Branko Isaković",
+"spans": [
+[
+"1982",
+"1984"
+]
+]
+},
+{
+"mbid": "0fbdd4b3-62a3-4947-8ac0-867a7fcbe8ae",
+"name": "Ivan Piko Stančić",
+"spans": [
+[
+"",
+""
 ]
 ]
 }
@@ -79919,6 +81121,28 @@ null
 ]
 }
 ],
+"jatinlalit": [
+{
+"mbid": "cf2cb657-663d-4582-a594-1d83c84e9bc0",
+"name": "Jatin Pandit",
+"spans": [
+[
+"1991",
+"2006"
+]
+]
+},
+{
+"mbid": "57f14e31-44fa-408f-b065-6e567454ce39",
+"name": "Lalit Pandit",
+"spans": [
+[
+"1991",
+"2006"
+]
+]
+}
+],
 "jawbox": [
 {
 "mbid": "d2502278-bf42-445b-98a2-9249af4c8a0a",
@@ -80025,6 +81249,48 @@ null
 [
 "",
 null
+]
+]
+}
+],
+"jazz-q": [
+{
+"mbid": "b506fa84-c0a9-4e20-bc67-04f814a5be69",
+"name": "Jiří Stivín",
+"spans": [
+[
+"1964",
+"1970"
+]
+]
+},
+{
+"mbid": "4b7370e5-9013-4a53-857c-842f008e0ffa",
+"name": "Martin Kratochvíl",
+"spans": [
+[
+"1964",
+null
+]
+]
+},
+{
+"mbid": "b2989dc5-554f-4e50-b3c5-f44835007586",
+"name": "Zdeněk Fišer",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "64cbaf32-1a9f-4c6b-8c68-79f25c68ad18",
+"name": "Oskar Petr",
+"spans": [
+[
+"",
+""
 ]
 ]
 }
@@ -83127,6 +84393,98 @@ null
 ]
 }
 ],
+"kante": [
+{
+"mbid": "4d2fe3b5-3682-476e-bc64-26825dc15ee5",
+"name": "Jens Vogt",
+"spans": [
+[
+"1995",
+"1997"
+]
+]
+},
+{
+"mbid": "4c536901-94d4-43d9-8384-7a441cf0d5ed",
+"name": "Andreas Krane",
+"spans": [
+[
+"1995",
+"2004"
+]
+]
+},
+{
+"mbid": "b1067a8b-13a1-4f11-9bf4-aa89b7931681",
+"name": "Peter Thiessen",
+"spans": [
+[
+"1995",
+null
+],
+[
+"1995",
+null
+]
+]
+},
+{
+"mbid": "ec63d7f8-d156-439e-8372-344fd6cc345b",
+"name": "Sebastian Vogel",
+"spans": [
+[
+"1995",
+null
+],
+[
+"1995",
+null
+]
+]
+},
+{
+"mbid": "e6aafb4a-74dc-4efa-9d05-c1e220b48816",
+"name": "Felix Müller",
+"spans": [
+[
+"1997",
+null
+],
+[
+"1997",
+null
+]
+]
+},
+{
+"mbid": "6abbd0a8-1942-4957-9bc8-9ba718d7f3ec",
+"name": "Thomas Leboeg",
+"spans": [
+[
+"2000",
+"2015"
+],
+[
+"2000",
+"2015"
+],
+[
+"2000",
+"2015"
+]
+]
+},
+{
+"mbid": "bff6ff57-e2c5-4da3-b5ce-50d7b7c606f6",
+"name": "Florian Dürrmann",
+"spans": [
+[
+"2004",
+null
+]
+]
+}
+],
 "karfagen": [
 {
 "mbid": "421aac1e-ab1b-4c0e-8f5d-242b1607d9a2",
@@ -83150,6 +84508,28 @@ null
 ],
 [
 "2006",
+null
+]
+]
+}
+],
+"karpe": [
+{
+"mbid": "8ce38c28-3247-46e4-967a-006ac98b0a9d",
+"name": "Magdi Omar Ytreeide Abdelmaguid",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "c218ae9a-eeea-4976-a74d-a38797ed0185",
+"name": "Chirag Rashmikant Patel",
+"spans": [
+[
+"",
 null
 ]
 ]
@@ -83819,6 +85199,92 @@ null
 ]
 }
 ],
+"kebnekajse": [
+{
+"mbid": "10e65f02-9096-4f4b-b8f6-d7bf9e54e993",
+"name": "Pelle Ekman",
+"spans": [
+[
+"1971",
+"1977"
+],
+[
+"2001",
+"2024"
+]
+]
+},
+{
+"mbid": "83bcb5f2-3a1d-418e-b9b1-32eb27967d07",
+"name": "Ingemar Böcker",
+"spans": [
+[
+"2001",
+null
+]
+]
+},
+{
+"mbid": "f54144ff-9ecd-4c5c-87ef-4b89cb3fd0a0",
+"name": "Mats Glenngård",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "d143839d-35e3-440c-8079-c34ed10f8b5f",
+"name": "Kenny Håkansson",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "3d5ea53d-8cd9-4dc0-87fd-4b13649b00dd",
+"name": "Bengt \"Bella\" Linnarsson",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "8d1ff842-c40a-4075-96e2-1fdb22ce4beb",
+"name": "Thomas Netzler",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "30e19e40-0b3f-403d-bca3-61e308a135b2",
+"name": "Hassan Bah",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "09ff226c-156b-4146-90ae-475aeee1782a",
+"name": "Rolf Scherrer",
+"spans": [
+[
+"",
+""
+]
+]
+}
+],
 "keep-shelly-in-athens": [
 {
 "mbid": "23658ff7-cb4f-40e1-a737-b7652e5ada0f",
@@ -84007,6 +85473,68 @@ null
 {
 "mbid": "f3889792-3fa4-443b-87f2-be0407ba2119",
 "name": "José Miguel Carmona",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
+"kettcar": [
+{
+"mbid": "a137d7b3-7ac4-402b-b71f-4a1ebfccee3f",
+"name": "Christian Hake",
+"spans": [
+[
+"2010",
+null
+]
+]
+},
+{
+"mbid": "81835500-ab02-4c88-91d8-5802137833db",
+"name": "Reimer Bustorff",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "08c5150b-d59c-47cd-8295-0245012d0a54",
+"name": "Erik Langer",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "86e9644b-fd61-4a66-91d3-53fd25637b15",
+"name": "Frank Tirado Rosales",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "acb836e2-eea2-47bf-91ab-adb17caf654c",
+"name": "Lars Wiebusch",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "1e704c16-60ff-4709-8804-6e38c1a6fc16",
+"name": "Marcus Wiebusch",
 "spans": [
 [
 "",
@@ -88497,6 +90025,18 @@ null
 ]
 }
 ],
+"labor-exchange-band": [
+{
+"mbid": "a6802fa4-84e0-48cc-8b16-d501a4ffae83",
+"name": "林生祥",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "lacuna-coil": [
 {
 "mbid": "f0489739-6088-47a0-9885-dcb0aeeee813",
@@ -90649,6 +92189,102 @@ null
 ]
 }
 ],
+"les-baroques": [
+{
+"mbid": "ea20ea40-59f2-47d0-aff9-76361b868514",
+"name": "Michel van Dijk",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "50f5a154-306e-4585-8c94-05fd978d21cf",
+"name": "Hans van Emden",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "7d945e6e-1d65-4218-8b8b-09a4ef49c041",
+"name": "Ferdi Karmelk",
+"spans": [
+[
+"",
+null
+],
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "aa0b7d94-107f-49b0-9f96-9b2703021175",
+"name": "René Krijnen",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "06cd674d-4366-4bb8-854f-03d55f1133d8",
+"name": "Frank Muyser",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "95b4a2a4-0e5e-4e59-87b5-d2d2b56a9450",
+"name": "Robin Muyser",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "5041b1f3-d287-4d70-99e0-b00c6a6b501c",
+"name": "Gary O'Shannon",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "78156e47-4475-4444-b52f-c36cc4f0f902",
+"name": "Gerard Schoenaker",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "f37a5321-519c-4297-af3c-2ce0ea6520ab",
+"name": "Bart Terlaak",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "les-colocs": [
 {
 "mbid": "2392ea07-7cc0-4437-a95a-298addc18a58",
@@ -90973,6 +92609,28 @@ null
 ]
 }
 ],
+"les-garcons-bouchers": [
+{
+"mbid": "c662c45a-5f50-4d44-abbc-5db964a70963",
+"name": "Pierrot Sapu",
+"spans": [
+[
+"1989",
+"1997"
+]
+]
+},
+{
+"mbid": "26d1a031-6792-4d2f-bb57-bbd64471f526",
+"name": "François Hadji-Lazaro",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "les-negresses-vertes": [
 {
 "mbid": "c5dd19a8-e98b-4111-9fec-ccee5cb51a59",
@@ -91111,6 +92769,192 @@ null
 [
 "",
 ""
+]
+]
+}
+],
+"les-rallizes-denudes": [
+{
+"mbid": "eaf9267d-eb38-43d2-a702-47d6c17e5e09",
+"name": "若林盛亮",
+"spans": [
+[
+"1967",
+"1967"
+]
+]
+},
+{
+"mbid": "49d2c440-3f38-4af5-a4a8-2283217c6ad3",
+"name": "中村武志",
+"spans": [
+[
+"1967",
+null
+]
+]
+},
+{
+"mbid": "392b9f49-9dc7-4213-9e5d-1226dba5731e",
+"name": "水谷孝",
+"spans": [
+[
+"1976",
+"1996"
+],
+[
+"1976",
+"1996"
+]
+]
+},
+{
+"mbid": "e38ad5cf-2dbc-471c-baef-c6db02328907",
+"name": "藤井アキラ",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "2f94ebf4-6892-45ba-910f-f841e3041ffe",
+"name": "石井勝彦",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "d495d4d8-3cc9-478f-9172-6f6d1976ef11",
+"name": "加藤隆史",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "13efcad3-bbd5-4c18-b10b-e889e4a73736",
+"name": "久保田麻琴",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "17cbdf97-5c7a-49fc-8465-c9d7cef48d86",
+"name": "久下惠生",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "a08b8117-b2fb-4795-b258-7f7dd283825e",
+"name": "牧野忠央",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "caff2329-3fd8-4182-9c81-940bd010cfca",
+"name": "松本務",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "10fa393f-8cc2-44a7-854b-b39035ea3eb3",
+"name": "長田幹夫",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "f28e226f-7031-4dd8-b818-dae1e9f81562",
+"name": "Hiroshi Nar",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "9a487a66-1fda-4ee5-b390-7fc03dfb2b6f",
+"name": "野間幸道",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "34842a48-078d-4258-974c-d9be3233bc7a",
+"name": "大岩勝",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "dee61054-c901-4688-a0ba-cad282ec190c",
+"name": "正田俊一郎",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "6a4932c0-a930-4a09-9dcb-f84818a29f39",
+"name": "多田孝司",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "d22e1d2c-b0a6-4784-b080-bd5ce2c07aee",
+"name": "高橋廣行",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "996d1ff4-63e9-4da4-94a7-14e1f18e0004",
+"name": "高橋ヨーカイ",
+"spans": [
+[
+"",
+null
 ]
 ]
 }
@@ -96873,6 +98717,58 @@ null
 ]
 }
 ],
+"lucrate-milk": [
+{
+"mbid": "edf77120-d6df-4456-9edf-e7cf54fd2710",
+"name": "LauL",
+"spans": [
+[
+"1981",
+"1983"
+]
+]
+},
+{
+"mbid": "258cb3a8-315e-4a2f-a08a-9f05af9ed05f",
+"name": "Masto",
+"spans": [
+[
+"1981",
+"1984"
+]
+]
+},
+{
+"mbid": "3de43342-996c-4d9d-8557-6c2a453e3f6a",
+"name": "Nina Childress",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "33be3290-bc07-41ce-b98f-a06bbb0be94f",
+"name": "Gaboni",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "1b916053-6f06-47b4-8055-89c6e9327302",
+"name": "Helno",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "lucybell": [
 {
 "mbid": "455d81fb-7a8b-4830-969b-2ffec6237d53",
@@ -97001,6 +98897,58 @@ null
 [
 "",
 null
+]
+]
+}
+],
+"ludwig-von-88": [
+{
+"mbid": "49fac858-9314-4240-bc1d-e263c7df63fd",
+"name": "Karim Berrouka",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "aab38b93-ac58-4c84-bf55-a38d37036dd3",
+"name": "Charlu",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "d5b6f9d8-ea60-4c37-9d8e-69cb1dfee18e",
+"name": "Bruno Garcia",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "ea193788-e256-4a13-b30d-9c36da46385c",
+"name": "Fabrice Barthelon",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "607b4d6f-f4cc-4d08-abfa-7cb3f73bbe11",
+"name": "Olivier Felingstone",
+"spans": [
+[
+"",
+""
 ]
 ]
 }
@@ -99473,6 +101421,38 @@ null
 [
 "",
 ""
+]
+]
+}
+],
+"malk-de-koijn": [
+{
+"mbid": "64f63cfd-367c-4c94-bd57-bd159281c1fc",
+"name": "Blæs Bukki",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "5c429d95-fe2c-4f98-80bf-49a8e15c289c",
+"name": "Geolo G.",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "fe5905b4-deb7-4f72-8356-0a252ca59ebf",
+"name": "Tue Track",
+"spans": [
+[
+"",
+null
 ]
 ]
 }
@@ -102016,6 +103996,58 @@ null
 "spans": [
 [
 "2000",
+null
+]
+]
+}
+],
+"mayday": [
+{
+"mbid": "b1afd58b-578e-4480-86e0-91d238d8375c",
+"name": "阿信",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "56352656-37f2-4ecc-bcb8-6a2df5e492a2",
+"name": "瑪莎",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "0682efc4-1ecb-4eef-a99e-d5bcbb70ba2a",
+"name": "冠佑",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "43923cbf-4211-4c63-a2e2-34d50e1dd3ed",
+"name": "怪獸",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "925edd02-732f-4729-87ba-39adb4fc790d",
+"name": "石頭",
+"spans": [
+[
+"",
 null
 ]
 ]
@@ -110477,6 +112509,18 @@ null
 ]
 }
 ],
+"napoli-centrale": [
+{
+"mbid": "2bee106e-d964-4cce-9195-261c2c62f7aa",
+"name": "James Senese",
+"spans": [
+[
+"",
+""
+]
+]
+}
+],
 "nasum": [
 {
 "mbid": "54d166a9-7096-4902-b6b5-2f91befd67a5",
@@ -110731,6 +112775,138 @@ null
 [
 "1983",
 "1983"
+]
+]
+}
+],
+"nationalteatern": [
+{
+"mbid": "17feebec-a700-4d8d-888c-388d6d55dcdb",
+"name": "Ulf Dageby",
+"spans": [
+[
+"1971",
+"1982"
+]
+]
+},
+{
+"mbid": "bb5ee247-642f-45ab-888a-2e2d40da5543",
+"name": "Totta Näslund",
+"spans": [
+[
+"1976",
+"1980"
+]
+]
+},
+{
+"mbid": "ac68b179-dd81-4c53-9678-ffd789f853da",
+"name": "Björnligan",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "2d229f67-9dfd-4d93-ba6a-8ecd12390fd1",
+"name": "Lasse Brandeby",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "44b55c0a-e9fb-454b-9e77-99f2b9b33264",
+"name": "Lars-Eric Brossner",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "6b892506-b592-49dd-a369-729aba77b329",
+"name": "Kurt Bünz",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "47d89f7e-2e0b-4239-9fc8-c2204f6c8184",
+"name": "Anders Melander",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "bbd4706c-2103-4152-84e0-ffc4bf3b1d4f",
+"name": "Håkan Nyberg",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "f13986bc-477f-48f3-bd2a-a7ab2deb5e39",
+"name": "Med Reventberg",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "918b07f1-53ea-43e1-b9e5-e8a3a3451a6d",
+"name": "Peter Wahlqvist",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "f15e5e51-b06d-4c22-883a-5d481e10d0d9",
+"name": "Bengt Blomgren",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "a6524138-3f26-47ab-b2bd-dfce172fd122",
+"name": "Nikke Ström",
+"spans": [
+[
+"",
+""
+]
+]
+},
+{
+"mbid": "79a8f55b-4043-4a5d-87b5-dc8bd72a3cea",
+"name": "Hans Wiktorsson",
+"spans": [
+[
+"",
+""
 ]
 ]
 }
@@ -111256,6 +113432,18 @@ null
 "spans": [
 [
 "2000",
+null
+]
+]
+}
+],
+"negrita": [
+{
+"mbid": "2ed77ec6-a54c-42a0-9261-07b34e6100bb",
+"name": "Paolo Bruni",
+"spans": [
+[
+"",
 null
 ]
 ]
@@ -114687,6 +116875,88 @@ null
 ]
 }
 ],
+"nomadi": [
+{
+"mbid": "1b8d7c4b-2232-4464-bc3f-b21185d08ee2",
+"name": "Chris Dennis",
+"spans": [
+[
+"1974",
+"1990"
+]
+]
+},
+{
+"mbid": "3c9186a4-5ea2-418e-b244-bce5aab4505b",
+"name": "Elisa Minari",
+"spans": [
+[
+"1992",
+"1998"
+]
+]
+},
+{
+"mbid": "f55781c9-7f9d-48a3-978a-abbdda02cf94",
+"name": "Francesco Gualerzi",
+"spans": [
+[
+"1993",
+"1997"
+]
+]
+},
+{
+"mbid": "7b1f05c4-114c-4b50-841f-f1503b3a294f",
+"name": "Danilo Sacco",
+"spans": [
+[
+"1993",
+"2011"
+]
+]
+},
+{
+"mbid": "ed755f3b-8d38-48ad-8740-149fba034840",
+"name": "Augusto Daolio",
+"spans": [
+[
+"",
+"1992"
+]
+]
+},
+{
+"mbid": "7e08f26a-7178-484b-8a79-9775325da555",
+"name": "Beppe Carletti",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "aab5e79f-7c13-44e2-9090-fd1fe83efa19",
+"name": "Paolo Lancellotti",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "4b461063-b796-4dc3-a76c-de0efe7ca6db",
+"name": "Umbi Maggi",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "nortec-collective": [
 {
 "mbid": "cb57932e-c57d-4b1e-b8b2-c34dbf2c302a",
@@ -114763,48 +117033,6 @@ null
 {
 "mbid": "9cfa6a66-d2e6-46fe-b055-d91b397d3977",
 "name": "Luther Dickinson",
-"spans": [
-[
-"",
-null
-]
-]
-}
-],
-"novastar": [
-{
-"mbid": "55a56c24-821b-4e77-b951-6eebe7097ee5",
-"name": "Lars Van Bambost",
-"spans": [
-[
-"2000",
-"2002"
-]
-]
-},
-{
-"mbid": "88462a7b-bdf2-4e0d-a480-6bc78909d41e",
-"name": "Rodrigo Fuentealba",
-"spans": [
-[
-"2000",
-"2005"
-]
-]
-},
-{
-"mbid": "44d5eff6-443f-4541-9ea3-c88c754534d0",
-"name": "Karel De Backer",
-"spans": [
-[
-"",
-"2005"
-]
-]
-},
-{
-"mbid": "364f2e89-b735-4050-aae2-012b68b166dd",
-"name": "Joost Zweegers",
 "spans": [
 [
 "",
@@ -114970,6 +117198,28 @@ null
 ],
 [
 "2023",
+null
+]
+]
+}
+],
+"nu-genea": [
+{
+"mbid": "6d14fb6f-991d-4019-9eee-8284d379d730",
+"name": "Lucio Aquilina",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "268cbb7f-00ea-416e-9fd8-2d8577a0e507",
+"name": "Massimo di Lena",
+"spans": [
+[
+"",
 null
 ]
 ]
@@ -117231,6 +119481,78 @@ null
 ]
 }
 ],
+"ooioo": [
+{
+"mbid": "8d288639-5e23-4dec-9c44-65c6d3b7dca6",
+"name": "Maki",
+"spans": [
+[
+"1995",
+"2001"
+]
+]
+},
+{
+"mbid": "436b3f48-3c15-4a11-956e-7e1a8e3c25b6",
+"name": "Yoshiko",
+"spans": [
+[
+"1995",
+"2003"
+]
+]
+},
+{
+"mbid": "7b1758fa-6be8-4b2f-a722-fff8c65560a7",
+"name": "Kayan",
+"spans": [
+[
+"2000",
+null
+]
+]
+},
+{
+"mbid": "85c6957e-b764-45a4-80a4-9ff211f54afc",
+"name": "mishina",
+"spans": [
+[
+"2016",
+null
+]
+]
+},
+{
+"mbid": "5db8b926-d4fb-4793-92db-f4c4e3c26723",
+"name": "Aya",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "fa119f2e-f1a1-4f3a-bd12-900d43ba7ce3",
+"name": "YoshimiO",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "a8fff618-0058-4a37-a560-0780cb0d71d8",
+"name": "Ai",
+"spans": [
+[
+"",
+""
+]
+]
+}
+],
 "oomph": [
 {
 "mbid": "9bd85672-ea04-46b2-97d4-4118b52dd434",
@@ -117612,6 +119934,38 @@ null
 "spans": [
 [
 "2022",
+null
+]
+]
+}
+],
+"opgezwolle": [
+{
+"mbid": "0cbe51e4-d816-41a0-bcf7-ce3a17e62cb1",
+"name": "Delic",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "93df7c51-2df7-4609-af93-07fef777c0da",
+"name": "Rico",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "932949ff-7a6f-47a6-abae-c1f195b85fa7",
+"name": "Sticks",
+"spans": [
+[
+"",
 null
 ]
 ]
@@ -120973,6 +123327,98 @@ null
 ]
 }
 ],
+"parabellum": [
+{
+"mbid": "eb7dde91-ef36-4d5a-8134-594a06599923",
+"name": "Sven \"Lava\" Polhammer",
+"spans": [
+[
+"1986",
+""
+]
+]
+},
+{
+"mbid": "e2ad5b45-d047-4b04-bd93-f24b014d1e87",
+"name": "Roland Chamarat",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "b148c980-c264-4628-a160-bb520865bd19",
+"name": "Roger Fritsch",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "08c8fa2f-2a1f-4365-8cbf-9022960d0061",
+"name": "Géant Vert",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "b35bbe5c-fd28-4415-bc11-2ae9be4ef22b",
+"name": "Patrick Lemarchand",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "c8a600ce-7ec0-4835-8d6f-60a7ad050d42",
+"name": "Loran",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "830c6213-932a-4954-aaaf-8bdfbba41634",
+"name": "Xavier Mésa",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "b714b626-9fda-48bf-a242-c350dc432d66",
+"name": "Olivier Meyrand",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "23914093-6a37-40a5-9a32-5b915f7e1bdb",
+"name": "Stéphane Zena",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "paradise-bangkok-molam-international-band": [
 {
 "mbid": "52c6e06e-47b7-4e5b-af91-3073872257e5",
@@ -124167,6 +126613,18 @@ null
 ]
 }
 ],
+"pidzama-porno": [
+{
+"mbid": "7f993f06-63dd-45d8-841b-8370a33b2dc6",
+"name": "Grabaż",
+"spans": [
+[
+"1987",
+null
+]
+]
+}
+],
 "pierce-the-veil": [
 {
 "mbid": "7ecc2f3a-1ec7-498a-a482-adfe14babef4",
@@ -124298,6 +126756,18 @@ null
 ],
 [
 "2023",
+null
+]
+]
+}
+],
+"pigalle": [
+{
+"mbid": "26d1a031-6792-4d2f-bb57-bbd64471f526",
+"name": "François Hadji-Lazaro",
+"spans": [
+[
+"",
 null
 ]
 ]
@@ -127127,6 +129597,168 @@ null
 {
 "mbid": "b48aebac-8c3e-48aa-b5e6-2b38f30f5f78",
 "name": "Brad Wilk",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
+"prudy": [
+{
+"mbid": "337f6bbd-5c88-4bbe-b50f-2fb01e2df74c",
+"name": "Peter Petro",
+"spans": [
+[
+"1967",
+"1968"
+]
+]
+},
+{
+"mbid": "d245736f-5e97-41f8-b2c8-3fbbfa5f9180",
+"name": "Marián Varga",
+"spans": [
+[
+"1967",
+"1969"
+]
+]
+},
+{
+"mbid": "85b50bf8-18c7-4446-935c-998526d94bd8",
+"name": "Ľubomír Dolinský",
+"spans": [
+[
+"1968",
+"1968"
+]
+]
+},
+{
+"mbid": "b598edb6-57b1-46ec-a91c-80bafff47ea9",
+"name": "Fedor Frešo",
+"spans": [
+[
+"1968",
+"1969"
+]
+]
+},
+{
+"mbid": "b6874fe3-4a98-4e55-b90a-c60e4c62e8c3",
+"name": "Vladimír Mallý",
+"spans": [
+[
+"1968",
+"1969"
+]
+]
+},
+{
+"mbid": "70acc0c7-d5f4-4db5-af68-3f41544fa2eb",
+"name": "Peter Barica",
+"spans": [
+[
+"1970",
+"1970"
+]
+]
+},
+{
+"mbid": "7406d677-4406-4215-bc5d-e68f813b0c6a",
+"name": "Milan Cacaný",
+"spans": [
+[
+"1970",
+"1970"
+]
+]
+},
+{
+"mbid": "ff65e3cb-50a5-4269-b41c-92ae5dceedf5",
+"name": "František Griglák",
+"spans": [
+[
+"1970",
+"1971"
+]
+]
+},
+{
+"mbid": "c8a482c0-0acf-464f-975d-947be2858776",
+"name": "Anton Kuruc",
+"spans": [
+[
+"1970",
+"1971"
+]
+]
+},
+{
+"mbid": "ccacf1e7-7b8e-48a4-9289-759f48d3c53c",
+"name": "Alexander Fillo",
+"spans": [
+[
+"1970",
+null
+]
+]
+},
+{
+"mbid": "94efff96-c616-4506-9ff3-ad9f2ba86781",
+"name": "Ľubomír Palai",
+"spans": [
+[
+"1971",
+null
+]
+]
+},
+{
+"mbid": "4eb8f224-fe01-407f-84f1-d1e31275d276",
+"name": "Laco Lučenič",
+"spans": [
+[
+"1974",
+null
+]
+]
+},
+{
+"mbid": "2f8c2fe5-f2c4-4b41-a2de-80226bf58d64",
+"name": "František Machats",
+"spans": [
+[
+"",
+"1967"
+]
+]
+},
+{
+"mbid": "04d17266-c0d2-421e-b5be-dc899eb6e87d",
+"name": "Vladimír Kaššay",
+"spans": [
+[
+"",
+"1968"
+]
+]
+},
+{
+"mbid": "57cb6097-1a74-4ad1-b1a2-6dcd0e3d9c55",
+"name": "Peter Saller",
+"spans": [
+[
+"",
+"1969"
+]
+]
+},
+{
+"mbid": "5d53464d-3226-46b5-8618-d96ad193bf64",
+"name": "Pavol Hammel",
 "spans": [
 [
 "",
@@ -134521,6 +137153,58 @@ null
 ]
 }
 ],
+"ruins": [
+{
+"mbid": "fbbae25a-7f8a-4179-802d-33c2cac9b6ad",
+"name": "河本英樹",
+"spans": [
+[
+"1985",
+"1987"
+]
+]
+},
+{
+"mbid": "7a82840d-beb5-4819-aed3-6b732332b461",
+"name": "吉田達也",
+"spans": [
+[
+"1985",
+null
+]
+]
+},
+{
+"mbid": "097a6079-5c6e-4c83-8e85-12d45b3442d8",
+"name": "記本一儀",
+"spans": [
+[
+"1987",
+"1992"
+]
+]
+},
+{
+"mbid": "fab1e819-f9b0-43ed-b903-37e8a3a33c98",
+"name": "増田隆一",
+"spans": [
+[
+"1992",
+"1998"
+]
+]
+},
+{
+"mbid": "cd0be89d-59df-4eef-aab1-7ea151d6d4e1",
+"name": "佐々木恒",
+"spans": [
+[
+"1998",
+"2003"
+]
+]
+}
+],
 "run-d-m-c": [
 {
 "mbid": "e8741f34-a001-4252-8fb3-b16f16f98457",
@@ -136005,6 +138689,52 @@ null
 ]
 }
 ],
+"samla-mammas-manna": [
+{
+"mbid": "352fc08d-c231-47cb-8bd1-d24b891c70c7",
+"name": "Hasse Bruniusson",
+"spans": [
+[
+"1970",
+"1980"
+],
+[
+"1990",
+"1999"
+]
+]
+},
+{
+"mbid": "7a82840d-beb5-4819-aed3-6b732332b461",
+"name": "吉田達也",
+"spans": [
+[
+"2002",
+null
+]
+]
+},
+{
+"mbid": "fedd1eac-24c8-4e9f-84c0-ca508c5b924f",
+"name": "Coste Apetrea",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "fcce8834-14e8-4898-bb09-289d0e6b9118",
+"name": "Lars Hollmer",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "samoe-bolshoe-prostoe-chislo": [
 {
 "mbid": "82046fe5-8fe5-4798-af47-e2d2152a64bb",
@@ -137075,6 +139805,28 @@ null
 ]
 }
 ],
+"sarlo-akrobata": [
+{
+"mbid": "4bc78078-07a4-426b-a636-79d9e2dec073",
+"name": "Dušan Kojić",
+"spans": [
+[
+"1980",
+"1981"
+]
+]
+},
+{
+"mbid": "275e2f59-ae63-42d9-8a9d-180268adb16d",
+"name": "Milan Mladenović",
+"spans": [
+[
+"1980",
+"1981"
+]
+]
+}
+],
 "satyricon": [
 {
 "mbid": "d08a5a37-39ab-44ef-8a9f-2c2d8a574d98",
@@ -137764,108 +140516,6 @@ null
 "spans": [
 [
 "",
-null
-]
-]
-}
-],
-"school-is-cool": [
-{
-"mbid": "3d43a04e-a508-40f4-9d7b-ccb741f932f2",
-"name": "Michael Van Ostade",
-"spans": [
-[
-"2009",
-"2010"
-]
-]
-},
-{
-"mbid": "9cb95926-db1c-4e58-bced-65b9f021eeb9",
-"name": "Nele Paelinck",
-"spans": [
-[
-"2009",
-"2012"
-]
-]
-},
-{
-"mbid": "04809451-7c8a-41d7-bf19-df58aaeee7f7",
-"name": "Andrew Van Ostade",
-"spans": [
-[
-"2009",
-"2014"
-]
-]
-},
-{
-"mbid": "66f1af7f-1fff-4cc2-b49f-ed9be5f51fa3",
-"name": "Matthias Dillen",
-"spans": [
-[
-"2009",
-null
-]
-]
-},
-{
-"mbid": "e49e373d-0188-489f-807a-087263778fa1",
-"name": "Johannes Genard",
-"spans": [
-[
-"2009",
-null
-]
-]
-},
-{
-"mbid": "a35fb59b-c200-416e-ab06-360b50a4b54e",
-"name": "Toon Van Baelen",
-"spans": [
-[
-"2010",
-null
-]
-]
-},
-{
-"mbid": "01fca325-e365-4232-b26b-cb797ab6c83e",
-"name": "Justine Bourgeus",
-"spans": [
-[
-"2013",
-"2017"
-]
-]
-},
-{
-"mbid": "345af507-5858-46d1-9823-be7627f02cc6",
-"name": "Hanne Torfs",
-"spans": [
-[
-"2013",
-null
-]
-]
-},
-{
-"mbid": "ba1b27e2-3fb5-4078-a375-371ce9da1a79",
-"name": "Dieter Beerten",
-"spans": [
-[
-"2014",
-null
-]
-]
-},
-{
-"mbid": "3b85fd87-dbce-4aec-9716-5cfd03b48600",
-"name": "Michaël Lamiroy",
-"spans": [
-[
-"2018",
 null
 ]
 ]
@@ -148207,6 +150857,58 @@ null
 ]
 }
 ],
+"spiritual-kvintet": [
+{
+"mbid": "7c79d4d0-fdba-4e39-b6b1-6947892aa7c2",
+"name": "Dušan Vančura",
+"spans": [
+[
+"1969",
+null
+]
+]
+},
+{
+"mbid": "f0df65e9-6ca1-4dae-9821-41966fe69d0c",
+"name": "Jan Nedvěd",
+"spans": [
+[
+"1974",
+"1987"
+]
+]
+},
+{
+"mbid": "42b08782-c4d2-4a54-8ebd-49a780d9fab6",
+"name": "František Nedvěd",
+"spans": [
+[
+"1974",
+"1992"
+]
+]
+},
+{
+"mbid": "ad80c2c0-8c95-45a3-8f63-f854856c294f",
+"name": "Zdenka Tichotová",
+"spans": [
+[
+"1974",
+null
+]
+]
+},
+{
+"mbid": "4eefdd2a-e533-4b67-8fa5-69fc6341c463",
+"name": "Jiří Tichota",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "spiritualized": [
 {
 "mbid": "75cdedd6-3cce-429e-a274-df110d6f4180",
@@ -149575,6 +152277,68 @@ null
 [
 "",
 null
+]
+]
+}
+],
+"stereo-nova": [
+{
+"mbid": "3c6c892a-79c9-435f-97c4-78962ee2e6aa",
+"name": "Coti",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "196ccf98-2ed7-43f3-9aa2-4d08510ed13c",
+"name": "Mikael Delta",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "559b658d-4fb4-4aaf-8734-36ccdd9b5484",
+"name": "Μιχάλης Διαμαντόπουλος",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "c80912d9-2cbe-4ec0-b39d-0f895792d73e",
+"name": "Antonis Palaskas",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "3c32c4f7-1cef-4f25-ada3-723ff232efaf",
+"name": "Κωνσταντίνος Βήτα",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "690a000e-632a-4ec8-8da3-59ef0fb0eaa4",
+"name": "Αντώνης Παλάσκας",
+"spans": [
+[
+"",
+""
 ]
 ]
 }
@@ -155555,6 +158319,68 @@ null
 {
 "mbid": "cd4afa13-a44b-474e-a512-31651f2b0af9",
 "name": "Anton Mashevsky",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
+"tee-set": [
+{
+"mbid": "31ea1a05-9730-49d5-a07f-f891cb07d2f8",
+"name": "Herman van Boeyen",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "5b71d3f8-2bd0-4aa1-940e-cb484a161031",
+"name": "Polle Eduard",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "ea1dc8d1-a5ef-4b9e-a3a4-e986e3201b4c",
+"name": "Hans van Eijck",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "221c479f-a432-4803-9de2-721a70abc395",
+"name": "Ray Fenwick",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "86dbc8e2-fef6-4880-a41a-80f020bf49b4",
+"name": "Ferry Lever",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "8c8a8a61-250b-4579-8fff-a99e0f123792",
+"name": "Peter Tetteroo",
 "spans": [
 [
 "",
@@ -171235,6 +174061,108 @@ null
 ]
 }
 ],
+"the-motions": [
+{
+"mbid": "a8e9957b-09ae-4ec9-aeb2-a4fff78a034a",
+"name": "Robbie van Leeuwen",
+"spans": [
+[
+"1964",
+"1967"
+]
+]
+},
+{
+"mbid": "c479aca1-a240-4e25-8a56-5ccab6433e20",
+"name": "Henk Smitskamp",
+"spans": [
+[
+"1964",
+"1967"
+]
+]
+},
+{
+"mbid": "39a5aeef-7a66-45d0-8774-c9bf4bd8b47c",
+"name": "Sieb Warner",
+"spans": [
+[
+"1964",
+"1969"
+]
+]
+},
+{
+"mbid": "43be92f2-20c1-4884-ad23-f814a0596a23",
+"name": "Gerard Romeyn",
+"spans": [
+[
+"1967",
+"1968"
+]
+]
+},
+{
+"mbid": "58b5472c-05b5-4314-9d2f-bdb073d2bb1f",
+"name": "Leo Bennink",
+"spans": [
+[
+"1967",
+"1970"
+]
+]
+},
+{
+"mbid": "357aecf5-ee02-4bba-be2e-8097bb373795",
+"name": "Jan Vennik",
+"spans": [
+[
+"1968",
+"1968"
+]
+]
+},
+{
+"mbid": "7a82361e-5479-4114-b1de-a7ddfbc629b2",
+"name": "Bobby Green",
+"spans": [
+[
+"1968",
+"1970"
+]
+]
+},
+{
+"mbid": "6cb2553f-486b-44bf-a89b-cee4efbf4a2a",
+"name": "Paul van Melzen",
+"spans": [
+[
+"1968",
+"1970"
+]
+]
+},
+{
+"mbid": "36db0ca1-44fa-444e-809c-cad498b2bc7c",
+"name": "Han Cooperville",
+"spans": [
+[
+"1969",
+"1970"
+]
+]
+},
+{
+"mbid": "98ae7892-d3ea-4677-9978-afcff3724d67",
+"name": "Rudy Bennett",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "the-mountain-goats": [
 {
 "mbid": "dbd4a850-1276-4aac-8d29-b43e6a186b6b",
@@ -181971,6 +184899,38 @@ null
 ]
 }
 ],
+"timoria": [
+{
+"mbid": "88f4944e-9552-4610-b9bf-e991c55ef4a9",
+"name": "Sasha Torrisi",
+"spans": [
+[
+"1998",
+"2002"
+]
+]
+},
+{
+"mbid": "5af7630a-a7d9-4fe5-9a56-64336f2481ac",
+"name": "Francesco Renga",
+"spans": [
+[
+"",
+"1998"
+]
+]
+},
+{
+"mbid": "4cf8c1f6-9b80-4367-b79a-62f8b5703582",
+"name": "Omar Pedrini",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "timpuri-noi": [
 {
 "mbid": "79928249-cc91-4344-8a4b-97712f4889ba",
@@ -183245,6 +186205,88 @@ null
 [
 "1966",
 "1968"
+]
+]
+}
+],
+"tomte": [
+{
+"mbid": "aae85c35-a910-44d8-9005-7cfae58e90fc",
+"name": "Max Schröder",
+"spans": [
+[
+"2005",
+null
+]
+]
+},
+{
+"mbid": "64bf43e2-8112-4ad8-9c60-9b025f6fb4d0",
+"name": "Simon Frontzek",
+"spans": [
+[
+"2008",
+null
+]
+]
+},
+{
+"mbid": "d5f7b7a8-4270-4795-8936-0e943ccce84d",
+"name": "Nikolai Potthoff",
+"spans": [
+[
+"2008",
+null
+]
+]
+},
+{
+"mbid": "3a7dc91d-9a94-4e61-84aa-49ed7139f4ef",
+"name": "Christian Stemmann",
+"spans": [
+[
+"",
+"2001"
+]
+]
+},
+{
+"mbid": "ead3a1f8-df09-4d7f-9753-e5fc65071a1f",
+"name": "Dennis Becker",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "17464ded-65b7-4cac-b44c-31535e2ebbe2",
+"name": "Timo Bodenstein",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "1f0d9a2e-b34f-4dd5-aece-dc7190503208",
+"name": "Oliver Koch",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "585729f5-e22e-402f-a87b-4b86b126cd77",
+"name": "Thees Uhlmann",
+"spans": [
+[
+"",
+null
 ]
 ]
 }
