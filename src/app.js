@@ -84,8 +84,8 @@ const loadLang = l => window.MI_I18N[l] ? Promise.resolve() : new Promise((ok, k
 // 1re colonne, du rouge à l'indigo : rock rouge, hard rock, heavy metal & grunge bordeaux (entre le
 //   rouge et le noir), metal noir, punk orange, blues bleu, jazz indigo foncé (à mi-chemin du blues et de
 //   la soul), country & folk bleu jean ;
-// 2e colonne, rose, violet, marron et jaune : pop rose, pop asiatique rose corail, chanson francophone magenta, soul & funk violet, électronique jaune, drum & bass jaune-vert,
-//   bass music olive, Hip-Hop, Rap, R&B marron ;
+// 2e colonne, marron, rose, violet et jaune : Hip-Hop, Rap, R&B marron, pop rose, pop asiatique rose corail, chanson francophone magenta, soul & funk violet, électronique jaune, drum & bass jaune-vert,
+//   bass music olive ;
 // 3e colonne, du vert au bleu azur : Afrique vert, Amérique latine émeraude, reggae turquoise, Europe de l'Ouest & du Nord bleu canard,
 //   Europe de l'Est & Balkans bleu azur,
 //   Moyen-Orient & Asie pétrole, classique moderne gris, musique classique beige.
@@ -526,10 +526,10 @@ function apiPage() {
 }
 // cartes de familles : colonnes fixes, déplier une carte ne fait rien changer de colonne. Familles proches ensemble,
 // les plus grandes en tête, chaque famille satellite juste sous sa grande famille : guitares, blues, jazz et country,
-// puis pop, soul, rap et électronique, puis musiques du monde. La colonne du milieu est en deux groupes : sur trois colonnes, l'un sous
-// l'autre ; sur deux, pop, soul et rap finissent la première, l'électronique commence la seconde. Une famille absente de la table va à la fin.
+// puis rap, pop, soul et électronique, puis musiques du monde. La colonne du milieu est en deux groupes : sur trois colonnes, l'un sous
+// l'autre ; sur deux, rap, pop et soul finissent la première, l'électronique commence la seconde. Une famille absente de la table va à la fin.
 const FAM_COLS = [['rock', 'hard-rock-heavy-metal-grunge', 'metal', 'punk', 'blues', 'jazz', 'country-folk'],
-  ['pop', 'asian-pop', 'french-chanson-pop', 'soul-funk', 'hip-hop-rap-rnb'], ['electronic', 'drum-bass', 'bass-music'],
+  ['hip-hop-rap-rnb', 'pop', 'asian-pop', 'french-chanson-pop', 'soul-funk'], ['electronic', 'drum-bass', 'bass-music'],
   ['reggae-caribbean', 'latin-america', 'africa', 'middle-east-maghreb-asia', 'western-northern-europe', 'eastern-europe-balkans', 'modern-classical-experimental', 'classical-music']];
 // ---------- carte du monde (#/map) ----------
 // Fond : assets/world.js (scripts/worldmap.py : Natural Earth, projection Equal Earth), chargé à la première visite.

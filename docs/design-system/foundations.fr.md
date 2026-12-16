@@ -123,10 +123,10 @@ fond `--box`). Les familles à ton n'y figurent pas.
 
 **Organisation à l'accueil** (`FAM_COLS`) : trois colonnes fixes de sept, huit et huit familles, chacune dans une gamme :
 1. rouge vers indigo, puis bleu jean : guitares, blues, jazz et country ;
-2. rose, rose corail, violet, marron et jaune : pop, pop asiatique, soul et rap, puis électronique ;
+2. marron, rose, rose corail, violet et jaune : rap (la plus grande famille, en tête), pop, pop asiatique, soul, puis électronique ;
 3. vert vers turquoise et bleu azur : musiques du monde et classique.
 
-Sur deux colonnes, celle du milieu est coupée après Hip-Hop, Rap, R&B : la pop, la soul et le rap finissent la première colonne
+Sur deux colonnes, celle du milieu est coupée après Soul & Funk : le rap, la pop et la soul finissent la première colonne
 (12 familles), l'électronique commence la seconde (11).
 
 Valeurs lues dans la page rendue (thème clair pour l'aplat) :
@@ -140,11 +140,11 @@ Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 | 1 | Blues | `blues` | 264° | vive | `oklch(0.49 0.210 264)` | `oklch(0.75 0.124 264)` | `oklch(0.49 0.276 264)` | blanc `--on-fc` |
 | 1 | Jazz | `jazz` | 286° | vive, clarté imposée | `oklch(0.42 0.210 286)` | `oklch(0.75 0.131 286)` | `oklch(0.42 0.236 286)` | blanc `--on-fc` |
 | 1 | Country & Folk | `country-folk` | 250° | ton « denim » | `oklch(.46 .10 250)` | `oklch(.77 .09 250)` | `oklch(.53 .105 250)` | blanc `--on-fc` |
+| 2 | Hip-Hop, Rap, R&B | `hip-hop-rap-rnb` | 55° | ton « brown » | `oklch(.44 .09 55)` | `oklch(.76 .08 60)` | `oklch(.45 .095 55)` | blanc `--on-fc` |
 | 2 | Pop | `pop` | 352° | vive, aplat clair imposé | `oklch(0.49 0.197 352)` | `oklch(0.75 0.171 352)` | `oklch(0.74 0.180 352)` | encre `--ink` |
 | 2 | Pop asiatique | `asian-pop` | 12° | vive, aplat clair imposé | `oklch(0.49 0.190 12)` | `oklch(0.75 0.149 12)` | `oklch(0.74 0.157 12)` | encre `--ink` |
 | 2 | Chanson & Pop francophone | `french-chanson-pop` | 328° | vive | `oklch(0.49 0.210 328)` | `oklch(0.75 0.180 328)` | `oklch(0.75 0.250 328)` | encre `--ink` |
 | 2 | Soul & Funk | `soul-funk` | 308° | vive | `oklch(0.49 0.210 308)` | `oklch(0.75 0.163 308)` | `oklch(0.58 0.288 308)` | blanc `--on-fc` |
-| 2 | Hip-Hop, Rap, R&B | `hip-hop-rap-rnb` | 55° | ton « brown » | `oklch(.44 .09 55)` | `oklch(.76 .08 60)` | `oklch(.45 .095 55)` | blanc `--on-fc` |
 | 2 | Électronique | `electronic` | 95° | vive | `oklch(0.49 0.098 95)` | `oklch(0.75 0.149 95)` | `oklch(0.88 0.175 95)` | encre `--ink` |
 | 2 | Drum & bass | `drum-bass` | 112° | vive | `oklch(0.49 0.105 112)` | `oklch(0.75 0.161 112)` | `oklch(0.9 0.193 112)` | encre `--ink` |
 | 2 | Bass music | `bass-music` | 105° | ton « olive » | `oklch(.45 .09 105)` | `oklch(.80 .10 105)` | `oklch(.45 .09 105)` | blanc `--on-fc` |

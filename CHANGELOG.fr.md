@@ -17,6 +17,7 @@ Plus de sous-genres, plus petits : large plutôt que profond.
 - Rock passe de 52 à 45 sous-genres : grunge et post-grunge rejoignent « Hard rock & Heavy metal », renommée « Hard rock, Heavy metal & Grunge » (nouvelle adresse) ; la new wave passe dans Punk, le rock industriel dans Metal, le rock celtique dans Country & Folk, le piano rock et les auteures-compositrices des années 90 dans Pop. Les adresses de ces sous-genres ne changent pas.
 - Électronique passe de 46 à 41 sous-genres et Hip-Hop, Rap, R&B de 47 à 46 : wonky & glitch hop passe dans Bass music, l'électro balkanique dans Europe de l'Est & Balkans, dark ambient et plunderphonics dans Classique moderne, Expérimental & BO, la hi-NRG dans Soul & Funk, l'eurobeat dans Pop. Leurs adresses ne changent pas.
 - Chaque famille a désormais moins de 50 sous-genres.
+- Accueil : Hip-Hop, Rap, R&B, désormais la plus grande famille, passe en tête de la colonne du milieu, au-dessus de Pop.
 - Accueil : la tuile de chaque famille donne son nombre de sous-genres (et non plus de « styles ») et son nombre d'artistes, sous son nom.
 
 ## 3.4.0 (2026-12-15)
