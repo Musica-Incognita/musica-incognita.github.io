@@ -17,6 +17,8 @@ d'historique, `state.from`, donc gardée au rechargement et par Précédent / Su
 1. Bandeau d'accueil `.hero` : titre « Écoute ce que tu ne connais pas encore. », introduction, note, quatre chiffres
    clés, filet arc-en-ciel ; peut être replié sur les chiffres.
 2. Mur des familles : trois colonnes de sept, huit et huit cartes `.portal`, chacune dans sa couleur ; deux colonnes de 12 et 11 sur un écran moins large.
+   Au-dessus, à droite (`.fams-h`), « Trier par » (`#homeSort`) : « Famille » (ces colonnes fixes) ou « Artistes », du plus au moins fourni ; à égalité,
+   le nombre de sous-genres tranche, puis l'ordre alphabétique. Triées par nombre, les cartes se placent ligne par ligne (`.cols.flat`) : les trois premières sur la première ligne. Le tri est gardé pendant la visite et les cartes dépliées le restent (`homeTiles()`).
 
 Capture : [web-home.png](screenshots/web-home.png), [web-home-dark.png](screenshots/web-home-dark.png),
 [mobile-home.png](screenshots/mobile-home.png), [mobile-home-collapsed.png](screenshots/mobile-home-collapsed.png).

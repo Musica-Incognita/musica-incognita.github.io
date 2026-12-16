@@ -18,6 +18,7 @@ More subgenres, smaller ones: broad rather than deep.
 - Electronic goes from 46 to 41 subgenres and Hip-Hop, Rap, R&B from 47 to 46: wonky & glitch hop moves to Bass music, Balkan electronic to Eastern Europe & Balkans, dark ambient and plunderphonics to Modern classical, Experimental & Soundtracks, hi-NRG to Soul & Funk, eurobeat to Pop. Their addresses do not change.
 - Every family now has fewer than 50 subgenres.
 - Home page: Hip-Hop, Rap, R&B, now the largest family, moves to the top of the middle column, above Pop.
+- Home page: family cards can be sorted by number of artists, row by row; the arrangement by family stays the default.
 - Home page: each family card gives its number of subgenres (no longer “styles”) and its number of artists, under its name.
 
 ## 3.4.0 (2026-12-15)

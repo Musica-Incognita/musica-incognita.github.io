@@ -17,6 +17,8 @@ artist belongs to it, otherwise that of their first subgenre (`artSub()`; the or
 1. Home page band `.hero`: title “Listen to what you don't know yet.”, introduction, note, four key figures, rainbow
    rule; can be collapsed to the key figures.
 2. Wall of families: three columns of seven, eight and eight `.portal` cards, each in its colour; two columns of 12 and 11 on a narrower screen.
+   Above it, on the right (`.fams-h`), “Sort by” (`#homeSort`): “Family” (these fixed columns) or “Artists”, from the most to the fewest; on a tie,
+   the number of subgenres decides, then alphabetical order. Sorted by number, the cards are placed row by row (`.cols.flat`): first, second and third on the first row. The sort order is kept during the visit and unfolded cards stay so (`homeTiles()`).
 
 Screenshot: [web-home.png](screenshots/web-home.png), [web-home-dark.png](screenshots/web-home-dark.png),
 [mobile-home.png](screenshots/mobile-home.png), [mobile-home-collapsed.png](screenshots/mobile-home-collapsed.png).

@@ -18,6 +18,7 @@ Plus de sous-genres, plus petits : large plutôt que profond.
 - Électronique passe de 46 à 41 sous-genres et Hip-Hop, Rap, R&B de 47 à 46 : wonky & glitch hop passe dans Bass music, l'électro balkanique dans Europe de l'Est & Balkans, dark ambient et plunderphonics dans Classique moderne, Expérimental & BO, la hi-NRG dans Soul & Funk, l'eurobeat dans Pop. Leurs adresses ne changent pas.
 - Chaque famille a désormais moins de 50 sous-genres.
 - Accueil : Hip-Hop, Rap, R&B, désormais la plus grande famille, passe en tête de la colonne du milieu, au-dessus de Pop.
+- Accueil : les tuiles des familles peuvent être triées par nombre d'artistes, ligne par ligne ; le rangement par famille reste celui d'origine.
 - Accueil : la tuile de chaque famille donne son nombre de sous-genres (et non plus de « styles ») et son nombre d'artistes, sous son nom.
 
 ## 3.4.0 (2026-12-15)

@@ -762,6 +762,22 @@ function heroClick() {
 }
 // sous-genres d'une tuile : du plus au moins fourni en artistes, par ordre alphabétique (langue affichée) à égalité
 const bySize = ids => [...ids].sort((x, y) => S[y].artists.length - S[x].artists.length || S[x].name.localeCompare(S[y].name, LANG));
+const famSize = f => new Set(f.subs.flatMap(id => S[id].artists)).size;  // artistes de la famille, chacun compté une fois
+// tri des tuiles : par famille (colonnes fixes, FAM_COLS), ou de la plus à la moins fournie en artistes, alors
+// ligne par ligne (.flat) ; à égalité, le nombre de sous-genres tranche, puis l'ordre alphabétique. Les cartes sont déplacées, pas refaites : celles dépliées le restent.
+// Gardé pendant la visite
+let homeSort = 'family';
+function homeTiles() {
+  const cols = $('.cols'), sort = $('#homeSort'); if (!sort) return;
+  const tiles = [...cols.querySelectorAll('.portal')].map(el => ({ el, col: el.parentNode, f: F[el.dataset.fam] }));
+  const paint = () => {
+    const flat = homeSort === 'artists'; cols.classList.toggle('flat', flat);
+    if (flat) cols.append(...[...tiles].sort((a, b) => famSize(b.f) - famSize(a.f) || b.f.subs.length - a.f.subs.length || a.f.name.localeCompare(b.f.name, LANG)).map(t => t.el));
+    else tiles.forEach(t => t.col.append(t.el));
+    sort.querySelectorAll('button').forEach(b => { const on = b.dataset.v === homeSort; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); }); };
+  sort.onclick = e => { const v = e.target.closest('button')?.dataset.v; if (v) { homeSort = v; paint(); } };
+  paint();
+}
 function home() {
   if (anyFilter()) return results();
   const s = DB.stats;
@@ -769,7 +785,9 @@ function home() {
   <div><p>${T('home.intro')}</p>
   <p class="note">${T('home.note')}</p></div></div>
   <div class="figs" tabindex="-1">${[[s.subgenres, 'home.fig_subgenres'], [s.artists, 'home.fig_artists'], [s.albums, 'home.fig_albums'], [s.countries, 'home.fig_countries']].map(([n, k]) => `<div><b>${num(n)}</b>${T(k, { n })}</div>`).join('')}<button class="btn ic sz-xs quiet" id="heroTgl" type="button" aria-controls="heroT"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 7l8 10H4z"/></svg></button></div></section>
-  <div class="fams"><div class="cols">${famCols().map(half => `<div class="half">${half.map(col => `<div class="col">${col.map(f => `<div class="portal" data-fam="${f.id}"><h4><a href="#/family/${f.id}">${esc(f.name)}<span>${T('common.n_subgenres', { n: f.subs.length })} - ${nArt(new Set(f.subs.flatMap(id => S[id].artists)).size)}</span></a></h4>
+  <div class="fams"><div class="fams-h"><span class="hat" aria-hidden="true">${T('home.sort_by')}</span><div class="lsw sz-sm" id="homeSort" role="group" aria-label="${T('home.sort')}">
+    ${[['family', T('home.sort_family'), T('home.sort_family_hint')], ['artists', T('home.sort_artists'), T('home.sort_artists_hint')]]
+      .map(([v, n, t]) => `<button type="button" data-v="${v}" title="${t}">${n}</button>`).join('')}</div></div><div class="cols">${famCols().map(half => `<div class="half">${half.map(col => `<div class="col">${col.map(f => `<div class="portal" data-fam="${f.id}"><h4><a href="#/family/${f.id}">${esc(f.name)}<span>${T('common.n_subgenres', { n: f.subs.length })} - ${nArt(famSize(f))}</span></a></h4>
     <div class="clip">${inl(bySize(f.subs).map(id => `${sLink(id)} <small>${S[id].artists.length}</small>`))}</div></div>`).join('')}</div>`).join('')}</div>`).join('')}</div></div>`;
 }
 const RES_STEP = 300;  // artistes affichés par la recherche filtrée avant « Afficher la suite », et ajoutés à chaque clic
@@ -1060,6 +1078,7 @@ function render() {
   pgSize.disconnect(); DYN.textContent = '';
   pgSize.observe($('header')); const tl = $('.ph-t'); if (tl) pgSize.observe(tl);
   const ht = $('#heroTgl'); if (ht) { ht.onclick = heroClick; heroState(); }
+  homeTiles();
   if (w.querySelector('.pg')) ['.ph', '.foot'].forEach(x => pgSize.observe($('#main ' + x)));
   const sl = $('#simList'); if (sl) foldRows(sl, n => T('artist.show_more_artists', { n }));
   const famL = $('#famList'); if (famL) foldRows(famL, n => T('subgenre.show_more_subgenres', { n }));

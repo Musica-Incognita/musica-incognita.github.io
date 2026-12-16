@@ -724,6 +724,40 @@ class Interface(PageTest):
                     self.assertEqual({round(n[0] - p[1]) for l in cols.values() for p, n in zip(l, l[1:])}, {16})
                     self.assertEqual(len({round(l[0][0]) for l in cols.values()}), 1)  # alignées en haut
 
+    def test_tri_des_tuiles_de_l_accueil(self):
+        # par famille (colonnes fixes) ; par artistes : du plus au moins fourni, ligne par ligne ; à égalité, le nombre de sous-genres tranche, puis l'ordre alphabétique
+        p = self.page
+        ordre = "[...document.querySelectorAll('.cols .portal')].map(e => e.dataset.fam)"
+        # tuiles lues ligne par ligne : celles d'une ligne ont le même haut, puis de gauche à droite
+        lues = "[...document.querySelectorAll('.cols .portal')].map(e => [e.dataset.fam, e.getBoundingClientRect()]).sort((a, b) => a[1].top - b[1].top || a[1].left - b[1].left).map(x => x[0])"
+        attendu = """DB.families.map(f => [new Set(f.subs.flatMap(id => S[id].artists)).size, f.subs.length, f.name, f.id])
+            .sort((a, b) => b[0] - a[0] || b[1] - a[1] || a[2].localeCompare(b[2], LANG)).map(x => x[3])"""
+        tri = lambda v: p.locator(f'#homeSort [data-v="{v}"]')
+        for w, colonnes in ((1400, 3), (1050, 2), (390, 1)):
+            for lang in ("fr", "en"):
+                with self.subTest(largeur=w, langue=lang):
+                    p.set_viewport_size({"width": w, "height": 900})
+                    self.open(f"/?lang={lang}")
+                    expect(tri("family")).to_have_attribute("aria-pressed", "true")
+                    famille = self.js(ordre)
+                    tri("artists").click()
+                    expect(tri("artists")).to_have_attribute("aria-pressed", "true")
+                    expect(tri("family")).to_have_attribute("aria-pressed", "false")
+                    self.assertEqual(self.js(lues), self.js(attendu))
+                    self.assertEqual(self.js("new Set([...document.querySelectorAll('.portal')].map(e => Math.round(e.getBoundingClientRect().left))).size"), colonnes)
+                    self.assertLessEqual(self.js("document.documentElement.scrollWidth"), w)
+                    tri("family").click()
+                    self.assertEqual(self.js(ordre), famille)
+        # tuile dépliée : elle le reste quand on change de tri ; tri gardé au retour d'une famille
+        p.locator(".portal[data-fam=rock] .all").click()
+        tri("artists").click()
+        expect(p.locator(".portal[data-fam=rock] .clip")).to_have_class(re.compile(r"\bopen\b"))
+        p.click(".portal[data-fam=rock] h4 a")
+        expect(p.locator("#homeSort")).to_have_count(0)
+        p.go_back()
+        expect(tri("artists")).to_have_attribute("aria-pressed", "true")
+        self.assertEqual(self.js(ordre), self.js(attendu))
+
     def test_logo_centre_sur_la_colonne_des_filtres(self):
         # logo et nom du site au milieu de la colonne ouverte ; ils ne bougent pas quand on la replie
         p = self.page

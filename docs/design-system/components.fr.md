@@ -120,7 +120,7 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
 - Même fond et même contour que les boutons, hauteur `--control-h` (`.sz-sm` dans le tiroir « Paramètres »), Inter 500 `--t-sm`,
   approche 0,04 em. Thème (`#themesw` : « Auto », « Clair », « Sombre ») ; langue (`#langsw` : un bouton par langue,
   code en capitales « EN », « FR », nom de la langue au survol, généré par `app.js` depuis la liste des langues ;
-  au-delà de cinq ou six langues, à remplacer par une liste dans le menu). Tri des albums d'un sous-genre (`#discSort`, `.sz-sm`).
+  au-delà de cinq ou six langues, à remplacer par une liste dans le menu). Tri des albums d'un sous-genre (`#discSort`, `.sz-sm`) et des cartes de famille (`#homeSort`, `.sz-sm`).
 - Bouton actif : fond `--fg`, texte `--bg` (pilule pleine). Inactif : `--mut`, `--fg` au survol.
 
 ### Tiroir « Paramètres » `.setmenu`
