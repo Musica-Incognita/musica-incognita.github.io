@@ -32,7 +32,8 @@ aperçu quand on partage le lien.
   recommandation, du plus ancien ou du plus récent.
 - **Fiche artiste** : les albums par lesquels commencer (de 1 à 5 selon la discographie et les albums classés, plus si l'artiste a davantage d'albums au classement agrégé), puis
   les artistes proches : le groupe et ses membres, la famille, les artistes de la même scène.
-- **Accueil** : son bandeau se replie sur les chiffres clés (triangle en haut à droite, ou dans les paramètres).
+- **Accueil** : son bandeau se replie sur les chiffres clés (triangle en haut à droite, ou dans les paramètres). Les tuiles des familles sont
+  rangées par parenté ou triées par nombre d'artistes.
 - **Paramètres** (roue dentée) : tiroir avec le thème, la langue, le service d'écoute et le bandeau d'accueil, tous mémorisés. Au premier passage, la langue du navigateur, sinon
   l'anglais ; `?lang=en`, `?lang=es` ou `?lang=fr` l'impose.
 - **À propos** (`/about/`) : sources, lien vers chaque classement, licences, date des données.

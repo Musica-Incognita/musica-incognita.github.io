@@ -20,7 +20,7 @@ artist belongs to it, otherwise that of their first subgenre (`artSub()`; the or
    Above it, on the right (`.fams-h`), “Sort by” (`#homeSort`): “Family” (these fixed columns) or “Artists”, from the most to the fewest; on a tie,
    the number of subgenres decides, then alphabetical order. Sorted by number, the cards are placed row by row (`.cols.flat`): first, second and third on the first row. The sort order is kept during the visit and unfolded cards stay so (`homeTiles()`).
 
-Screenshot: [web-home.png](screenshots/web-home.png), [web-home-dark.png](screenshots/web-home-dark.png),
+Screenshot: [web-home.png](screenshots/web-home.png), [web-home-dark.png](screenshots/web-home-dark.png), [web-home-by-artists.png](screenshots/web-home-by-artists.png),
 [mobile-home.png](screenshots/mobile-home.png), [mobile-home-collapsed.png](screenshots/mobile-home-collapsed.png).
 
 ## Filtered search (home page with filters)

@@ -302,7 +302,7 @@ In `data/reports/`, versioned so that changes can be followed from one update to
 | `verification-report.tsv` | `enrich.py` | Albums not found, country or gender that differ according to MusicBrainz | To be examined case by case |
 
 `check.py` (even with `--static`, so on every deployment) also rejects: a ranking album missing from its artist page, an
-artist without an album, a subgenre of 30 artists or more, a ranking credit without an artist page (apart from
+artist without an album, a subgenre of 30 artists or more, a family of 50 subgenres or more, a ranking credit without an artist page (apart from
 compilations), a missing English translation of a country or ranking. `python3 scripts/make.py check` also checks the interface and the built site (tokens, files, one
 page per address, rendering compared with the last commit).
 

@@ -31,7 +31,8 @@ preview when the link is shared.
   from the oldest or the newest.
 - **Artist page**: the albums to start with (1 to 5, depending on the discography and ranked albums; more if the artist has more albums in the aggregate ranking), then related
   artists: the band and its members, relatives, artists from the same scene.
-- **Home page**: its band folds down to the key figures (triangle at the top right, or in the settings).
+- **Home page**: its band folds down to the key figures (triangle at the top right, or in the settings). Family cards are arranged by
+  kinship or sorted by number of artists.
 - **Settings** (gear): drawer with the theme, language, listening service and home page band, all remembered. On the first visit, the browser’s language, otherwise English;
   `?lang=en`, `?lang=es` or `?lang=fr` forces one.
 - **About** (`/about/`): sources, a link to every ranking, licenses, date of the data.

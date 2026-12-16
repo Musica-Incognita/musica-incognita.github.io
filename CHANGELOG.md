@@ -5,7 +5,7 @@
 Changes to Musica Incognita, version by version. The x.y number comes from the latest git tag `vX.Y.0`; the third
 number counts the commits published since that tag (see the site's settings).
 
-## Unreleased: 3.5.0 (`v3.5` branch)
+## 3.5.0 (2026-12-16)
 
 More subgenres, smaller ones: broad rather than deep.
 
@@ -13,6 +13,7 @@ More subgenres, smaller ones: broad rather than deep.
 - 35 catch-all subgenres, often “pop & rock of <country>”, become 95 scenes: Belgium, the Netherlands, Norway, Sweden, Denmark, Germany, Spain, Italy, Greece, the Czech Republic, Poland, Hungary, Romania, Ukraine, Russia, the Balkans, Turkey, the Arab world, India, Japan, Taiwan, Indonesia, Thailand, Vietnam, Chile, Argentina and France.
 - The addresses of the 35 subgenres that were split lead to the 404 page, except “Taiwanese campus folk”, “French rock” and “French new chanson”, which keep theirs. 12 artists removed.
 - 126 artists added to the smaller scenes: Evert Taube, Vladimir Vysotsky, Bijelo Dugme, Maki Asakawa, Les Rallizes Dénudés, Konstantin Wecker, Sotiria Bellou, Alex Anwandter, Pigalle, Mayday…
+- Lubomyr Melnyk moves from dark ambient to neoclassical & modern classical.
 - European music is split into two families: “Western & Northern Europe” and “Eastern Europe & Balkans”. New family “Asian pop”, taken out of Pop: K-pop, J-pop, Mandopop, V-pop… 23 families in all.
 - Rock goes from 52 to 45 subgenres: grunge and post-grunge join “Hard rock & Heavy metal”, renamed “Hard rock, Heavy metal & Grunge” (new address); new wave moves to Punk, industrial rock to Metal, Celtic rock to Country & Folk, piano rock and 90s women singer-songwriters to Pop. The addresses of these subgenres do not change.
 - Electronic goes from 46 to 41 subgenres and Hip-Hop, Rap, R&B from 47 to 46: wonky & glitch hop moves to Bass music, Balkan electronic to Eastern Europe & Balkans, dark ambient and plunderphonics to Modern classical, Experimental & Soundtracks, hi-NRG to Soul & Funk, eurobeat to Pop. Their addresses do not change.

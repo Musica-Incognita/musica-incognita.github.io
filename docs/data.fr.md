@@ -307,7 +307,7 @@ Dans `data/reports/`, versionnés pour suivre leur évolution d'une mise à jour
 | `verification-report.tsv` | `enrich.py` | Albums introuvables, pays ou genre divergents d'après MusicBrainz | À examiner au cas par cas |
 
 `check.py` (même en `--static`, donc à chaque déploiement) refuse aussi : un album du classement absent de sa fiche, un
-artiste sans album, un sous-genre de 30 artistes ou plus, un crédit de classement sans fiche (hors compilations), une
+artiste sans album, un sous-genre de 30 artistes ou plus, une famille de 50 sous-genres ou plus, un crédit de classement sans fiche (hors compilations), une
 traduction anglaise de pays ou de classement manquante. `python3 scripts/make.py check` vérifie en plus l'interface et le site construit (tokens, fichiers, une page par
 adresse, rendu comparé au dernier commit).
 
