@@ -172,9 +172,9 @@ Capture : [web-settings.png](screenshots/web-settings.png).
 - Fond `--menu`, bordure `--g-4`, rayon `--r-md`, ombre `--shadow-pop`, marge intérieure `--s-1`.
 - Options : marge `--s-2`, rayon `--r-sm`, `--t-ui` ; **survol / option active** : fond `--el`.
 - Ouverture par une classe : `.ms.open` pour les listes, `#sugg.open` pour les suggestions.
-- Suggestions de recherche : jusqu'à `--sugg-h` (60 % de la hauteur de l'écran), placées `--s-2` sous le champ. 12 lignes au plus,
-  en trois groupes toujours dans cet ordre : familles, sous-genres, artistes, chacun sous son titre (`.gt` : `--t-xs`, `--mut`) et séparés
-  d'un filet `--line` ; des places sont gardées aux groupes suivants. Trois graisses : 800, 600 et 400. Dans un groupe : les noms
+- Suggestions de recherche : jusqu'à `--sugg-h` (60 % de la hauteur de l'écran), placées `--s-2` sous le champ, avec défilement au-delà : tous les résultats y sont, jamais tronqués.
+  Trois groupes toujours dans cet ordre : familles, sous-genres, artistes, chacun sous son titre (`.gt` : `--t-xs`, `--mut`) et séparés
+  d'un filet `--line`. Trois graisses : 800, 600 et 400. Dans un groupe : les noms
   qui commencent par la saisie d'abord, puis les plus courts. Le nom exact, s'il existe, est choisi d'avance (Entrée l'ouvre).
   Listes déroulantes : jusqu'à `--menu-h` (280 px).
 

@@ -68,12 +68,29 @@ class Recherche(PageTest):
         for noms in (n1, n2):
             self.assertEqual(commence(noms), sorted(commence(noms), reverse=True), noms)
         self.assertEqual(set(commence(n1)), {True, False}, n1)  # « Garage punk » d'abord, puis « UK garage & 2-step »
-        # beaucoup de familles et de sous-genres : des places restent aux artistes, 12 lignes en tout
         p.fill("#q", "rock")
-        g = groupes()
-        self.assertEqual([x[0] for x in g], ["Familles", "Sous-genres", "Artistes"])
-        self.assertEqual(sum(len(x[1]) for x in g), 12)
-        self.assertGreaterEqual(len(g[2][1]), 5)
+        self.assertEqual([x[0] for x in groupes()], ["Familles", "Sous-genres", "Artistes"])
+
+    def test_tous_les_resultats(self):
+        # régression (3.5.0) : la liste s'arrêtait à 12 lignes, « tri » ne montrait pas « Tri Yann » ; elle défile, et rien n'est tronqué
+        p, q = self.page, self.page.locator("#q")
+        for largeur in (1400, 390):
+            p.set_viewport_size({"width": largeur, "height": 800})
+            self.open("/?lang=fr")
+            for saisie in ("tri", "rock", "an"):
+                with self.subTest(largeur=largeur, saisie=saisie):
+                    q.fill(saisie)
+                    attendu = self.js(f"[DB.families, DB.subgenres, DB.artists].map(l => l.filter(x => searchKey(x.name).includes('{saisie}')).length).filter(n => n)")
+                    expect(p.locator("#sugg a")).to_have_count(sum(attendu))  # au-delà de 100, la suite arrive quand la frappe s'arrête
+                    self.assertEqual(self.js("[...document.querySelectorAll('#sugg [role=group]')].map(g => g.querySelectorAll('a').length)"), attendu)
+                    self.assertTrue(self.js("(s => s.scrollHeight > s.clientHeight && s.getBoundingClientRect().bottom <= innerHeight)(document.querySelector('#sugg'))"))
+            # au clavier : flèche haut depuis le premier résultat, le dernier est choisi et visible
+            q.press("ArrowUp")
+            self.assertTrue(self.js("""(() => { const b = document.querySelector('#sugg').getBoundingClientRect(), l = [...document.querySelectorAll('#sugg a')].pop(), a = l.getBoundingClientRect();
+                return l.classList.contains('on') && a.top >= b.top && a.bottom <= b.bottom; })()"""))
+            q.fill("tri")
+            p.click('#sugg a[href="/artist/tri-yann/"]')
+            expect(self.h2()).to_have_text("Tri Yann")
 
     def test_nom_exact_choisi_d_avance(self):
         # « Can » : des sous-genres contiennent « can » et passent devant, mais Entrée ouvre l'artiste

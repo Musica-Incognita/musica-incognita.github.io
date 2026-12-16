@@ -270,7 +270,7 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 }
 /* ---------- menus flottants : suggestions de recherche et listes déroulantes ---------- */
 #sugg,.ms .dd{position:absolute;left:0;right:0;z-index:var(--z-menu);display:none;padding:var(--s-1);overflow:auto;background:var(--menu);border:var(--bw) solid var(--g-4);border-radius:var(--r-md);box-shadow:var(--shadow-pop)}
-#sugg{top:calc(100% + var(--s-2));max-height:var(--sugg-h)}
+#sugg{top:calc(100% + var(--s-2));max-height:var(--sugg-h);overscroll-behavior:contain}
 #sugg.open{display:block}
 .ms .dd{top:calc(var(--c-h,var(--control-h)) + var(--s-1));max-height:var(--menu-h)}
 .ms.open .dd{display:block}

@@ -1197,16 +1197,14 @@ $('#burger').onclick = () => {
 $('#close').onclick = $('#ov').onclick = () => drawer(false, true);
 
 // ---------- recherche ----------
-// ce qui a une page (pas les albums), en trois groupes toujours dans cet ordre : familles, sous-genres, artistes.
-// min : places gardées à un groupe quand les précédents ont beaucoup de résultats
-const SUGG_MAX = 12;
+// ce qui a une page (pas les albums), en trois groupes toujours dans cet ordre : familles, sous-genres, artistes
 let IDX = [];
 function buildIdx() {
   const row = (kind, x, name, meta) => ({ k: searchKey(x.name), h: `#/${kind}/${x.id}`, l: name + (meta ? ` <span class="meta">· ${esc(meta)}</span>` : '') });
   IDX = [
-    { id: 'family', title: T('search.families'), min: 0, rows: DB.families.map(f => row('family', f, `<b>${esc(f.name)}</b>`)) },
-    { id: 'subgenre', title: T('search.subgenres'), min: 4, rows: DB.subgenres.map(s => row('subgenre', s, `<b>${esc(s.name)}</b>`, F[s.family].name)) },
-    { id: 'artist', title: T('common.artists'), min: 5, rows: DB.artists.map(a => row('artist', a, esc(a.name), S[a.subs[0]].name)) }];
+    { id: 'family', title: T('search.families'), rows: DB.families.map(f => row('family', f, `<b>${esc(f.name)}</b>`)) },
+    { id: 'subgenre', title: T('search.subgenres'), rows: DB.subgenres.map(s => row('subgenre', s, `<b>${esc(s.name)}</b>`, F[s.family].name)) },
+    { id: 'artist', title: T('common.artists'), rows: DB.artists.map(a => row('artist', a, esc(a.name), S[a.subs[0]].name)) }];
 }
 buildIdx();
 // changement de langue : pas de rechargement, la page est recalculée
@@ -1253,23 +1251,24 @@ darkMq.addEventListener('change', paintTheme);
 paintTheme();
 $('#herosw').addEventListener('click', e => { const v = e.target.closest('button[data-v]')?.dataset.v; if (v && (v === 'on') !== heroOn) heroShow(v === 'on'); });
 paintHero();
-let sel = 0;
+let sel = 0, suggRest = 0;
+// tous les résultats sont affichés (la liste défile) : au-delà de SUGG_FIRST, la suite arrive dès que la frappe s'arrête, sinon
+// deux lettres (plus de 1 000 résultats) ralentiraient la saisie sur un téléphone
+const SUGG_FIRST = 100;
 $('#q').addEventListener('input', e => {
-  const q = searchKey(e.target.value);
+  const q = searchKey(e.target.value); clearTimeout(suggRest);
   if (q.length < 2) { closeSugg(); return; }
   // dans un groupe : les noms qui commencent par la saisie d'abord, puis les plus courts
   const groups = IDX.map(g => ({ ...g, rows: g.rows.filter(x => x.k.includes(q))
     .sort((a, b) => !a.k.startsWith(q) - !b.k.startsWith(q) || a.k.length - b.k.length) }));
-  let left = SUGG_MAX;
-  groups.forEach((g, i) => { const kept = groups.slice(i + 1).reduce((n, x) => n + Math.min(x.rows.length, x.min), 0);
-    g.rows = g.rows.slice(0, left - kept); left -= g.rows.length; });
-  let n = 0;
-  const all = groups.flatMap(g => g.rows);
-  $('#sugg').innerHTML = groups.filter(g => g.rows.length).map(g => `<div role="group" class="sg-${g.id}" aria-labelledby="sugg-t-${g.id}"><div class="gt" id="sugg-t-${g.id}">${g.title}</div>${
-    g.rows.map(x => `<a href="${x.h}" id="sugg-${n++}" role="option">${x.l}</a>`).join('')}</div>`).join('') || `<a class="meta">${T('common.no_results')}</a>`;
-  fixLinks($('#sugg')); $('#sugg').classList.add('open'); $('#q').setAttribute('aria-expanded', 'true');
+  const all = groups.flatMap(g => g.rows), exact = Math.max(0, all.findIndex(x => x.k === q)), box = $('#sugg');
+  const paint = max => { let n = 0; box.innerHTML = groups.map(g => ({ ...g, rows: g.rows.slice(0, Math.max(0, max - n)), from: (n += g.rows.length) - g.rows.length })).filter(g => g.rows.length).map(g => `<div role="group" class="sg-${g.id}" aria-labelledby="sugg-t-${g.id}"><div class="gt" id="sugg-t-${g.id}">${g.title}</div>${
+    g.rows.map((x, i) => `<a href="${x.h}" id="sugg-${g.from + i}" role="option">${x.l}</a>`).join('')}</div>`).join('') || `<a class="meta">${T('common.no_results')}</a>`; fixLinks(box); };
+  const first = Math.max(SUGG_FIRST, exact + 1);
+  paint(first); box.classList.add('open'); $('#q').setAttribute('aria-expanded', 'true');
   // Entrée ouvre le nom exact s'il existe (« Can » : l'artiste, pas un sous-genre qui contient « can »), sinon le premier
-  if (all.length) pickSugg(Math.max(0, all.findIndex(x => x.k === q))); else $('#q').removeAttribute('aria-activedescendant');
+  if (all.length) pickSugg(exact); else $('#q').removeAttribute('aria-activedescendant');
+  if (all.length > first) suggRest = setTimeout(() => { const y = box.scrollTop; paint(Infinity); pickSugg(sel); box.scrollTop = y; }, 200);
 });
 const suggItems = () => [...$('#sugg').querySelectorAll('a[href]')];
 // suggestion courante, gardée visible dans la liste (tout en haut pour la première : le titre de son groupe se voit)
@@ -1287,7 +1286,7 @@ $('#q').addEventListener('keydown', e => {
   if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && items.length) { e.preventDefault(); pickSugg((sel + (e.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length); }
   if (e.key === 'Enter' && items[sel]) { go(items[sel].getAttribute('href')); close(); }
 });
-function closeSugg() { $('#sugg').classList.remove('open'); $('#sugg').innerHTML = ''; $('#q').setAttribute('aria-expanded', 'false'); $('#q').removeAttribute('aria-activedescendant'); }
+function closeSugg() { clearTimeout(suggRest); $('#sugg').classList.remove('open'); $('#sugg').innerHTML = ''; $('#q').setAttribute('aria-expanded', 'false'); $('#q').removeAttribute('aria-activedescendant'); }
 function close() { closeSugg(); $('#q').value = ''; $('#q').blur(); }
 $('#sugg').addEventListener('click', () => setTimeout(close, 0));
 // clic ailleurs : liste fermée (aria-expanded, aria-activedescendant compris), la saisie reste
