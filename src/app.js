@@ -1142,7 +1142,8 @@ $('#reset').onclick = () => { resetFilters(); render(); };
 $('#rnd').onclick = () => { resetFilters();
   const l = DB.artists, h = '#/artist/' + l[Math.floor(Math.random() * l.length)].id;
   go(h); };
-window.addEventListener('popstate', () => { drawer(false); readFilters(); render(); focusPage(); });
+// tiroirs fermés d'abord : la page qu'ils rendent inerte ne pourrait pas recevoir le focus
+window.addEventListener('popstate', () => { drawer(false); settingsOpen(false); readFilters(); render(); focusPage(); });
 // un clic sur un lien interne change de page sans recharger (clic du milieu, Ctrl, Cmd : comportement normal)
 document.addEventListener('click', e => {
   if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
@@ -1227,7 +1228,6 @@ setBtn.onclick = () => settingsOpen(true);
 $('#setclose').onclick = () => settingsOpen(false, true);
 $('#ov').addEventListener('click', () => settingsOpen(false, true));
 document.addEventListener('keydown', e => { if (e.key === 'Escape') settingsOpen(false, true); });
-window.addEventListener('popstate', () => settingsOpen(false));
 mobile.addEventListener('change', () => settingsOpen(false));
 setMenu.addEventListener('click', e => { if (e.target.closest('a')) settingsOpen(false); });  // « À propos » : la page change
 // thème : automatique (suit le système), clair ou sombre ; le choix est mémorisé (mi-theme, absent = automatique)
@@ -1251,24 +1251,38 @@ darkMq.addEventListener('change', paintTheme);
 paintTheme();
 $('#herosw').addEventListener('click', e => { const v = e.target.closest('button[data-v]')?.dataset.v; if (v && (v === 'on') !== heroOn) heroShow(v === 'on'); });
 paintHero();
-let sel = 0, suggRest = 0;
-// tous les résultats sont affichés (la liste défile) : au-delà de SUGG_FIRST, la suite arrive dès que la frappe s'arrête, sinon
-// deux lettres (plus de 1 000 résultats) ralentiraient la saisie sur un téléphone
-const SUGG_FIRST = 100;
+let sel = 0, suggTodo = [], suggN = 0, suggTimer = 0;
+// tous les résultats sont affichés (la liste défile), par paquets ajoutés à la suite, sans redessiner ceux déjà là (un clic en cours
+// resterait sans effet) : le premier tout de suite, les autres dès que la frappe s'arrête ; plus de 1 000 d'un coup (deux lettres)
+// bloqueraient la saisie sur un téléphone
+const SUGG_STEP = 100, SUGG_WAIT = 200;
+function suggAdd(max) {
+  const box = $('#sugg'), rows = suggTodo.splice(0, max);
+  IDX.forEach(g => {
+    const l = rows.filter(x => x.g === g.id); if (!l.length) return;
+    if (!box.querySelector('.sg-' + g.id)) box.insertAdjacentHTML('beforeend', `<div role="group" class="sg-${g.id}" aria-labelledby="sugg-t-${g.id}"><div class="gt" id="sugg-t-${g.id}">${g.title}</div></div>`);
+    // tabindex -1 : on parcourt la liste aux flèches, Tab en sort
+    box.querySelector('.sg-' + g.id).insertAdjacentHTML('beforeend', l.map(x => `<a href="${x.h}" id="sugg-${suggN++}" role="option" tabindex="-1" aria-selected="false">${x.l}</a>`).join(''));
+  });
+  fixLinks(box);
+}
+function suggLater(wait) {
+  clearTimeout(suggTimer);
+  if (suggTodo.length) suggTimer = setTimeout(() => { suggAdd(SUGG_STEP); suggLater(0); }, wait);
+}
 $('#q').addEventListener('input', e => {
-  const q = searchKey(e.target.value); clearTimeout(suggRest);
+  const q = searchKey(e.target.value);
   if (q.length < 2) { closeSugg(); return; }
   // dans un groupe : les noms qui commencent par la saisie d'abord, puis les plus courts
-  const groups = IDX.map(g => ({ ...g, rows: g.rows.filter(x => x.k.includes(q))
-    .sort((a, b) => !a.k.startsWith(q) - !b.k.startsWith(q) || a.k.length - b.k.length) }));
-  const all = groups.flatMap(g => g.rows), exact = Math.max(0, all.findIndex(x => x.k === q)), box = $('#sugg');
-  const paint = max => { let n = 0; box.innerHTML = groups.map(g => ({ ...g, rows: g.rows.slice(0, Math.max(0, max - n)), from: (n += g.rows.length) - g.rows.length })).filter(g => g.rows.length).map(g => `<div role="group" class="sg-${g.id}" aria-labelledby="sugg-t-${g.id}"><div class="gt" id="sugg-t-${g.id}">${g.title}</div>${
-    g.rows.map((x, i) => `<a href="${x.h}" id="sugg-${g.from + i}" role="option">${x.l}</a>`).join('')}</div>`).join('') || `<a class="meta">${T('common.no_results')}</a>`; fixLinks(box); };
-  const first = Math.max(SUGG_FIRST, exact + 1);
-  paint(first); box.classList.add('open'); $('#q').setAttribute('aria-expanded', 'true');
+  suggTodo = IDX.flatMap(g => g.rows.filter(x => x.k.includes(q))
+    .sort((a, b) => !a.k.startsWith(q) - !b.k.startsWith(q) || a.k.length - b.k.length).map(x => ({ ...x, g: g.id })));
+  suggN = 0;
   // Entrée ouvre le nom exact s'il existe (« Can » : l'artiste, pas un sous-genre qui contient « can »), sinon le premier
-  if (all.length) pickSugg(exact); else $('#q').removeAttribute('aria-activedescendant');
-  if (all.length > first) suggRest = setTimeout(() => { const y = box.scrollTop; paint(Infinity); pickSugg(sel); box.scrollTop = y; }, 200);
+  const found = suggTodo.length, exact = Math.max(0, suggTodo.findIndex(x => x.k === q));
+  $('#sugg').innerHTML = found ? '' : `<a class="meta">${T('common.no_results')}</a>`;
+  suggAdd(Math.max(SUGG_STEP, exact + 1)); suggLater(SUGG_WAIT);
+  $('#sugg').classList.add('open'); $('#q').setAttribute('aria-expanded', 'true');
+  if (found) pickSugg(exact); else $('#q').removeAttribute('aria-activedescendant');
 });
 const suggItems = () => [...$('#sugg').querySelectorAll('a[href]')];
 // suggestion courante, gardée visible dans la liste (tout en haut pour la première : le titre de son groupe se voit)
@@ -1282,13 +1296,21 @@ function pickSugg(i) {
 $('#q').addEventListener('keydown', e => {
   if (e.key === 'Escape') return close();
   // liste fermée (moins de 2 caractères, clic ailleurs) : ni flèches ni Entrée sur des suggestions périmées
-  const items = $('#sugg').classList.contains('open') ? suggItems() : [];
-  if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && items.length) { e.preventDefault(); pickSugg((sel + (e.key === 'ArrowDown' ? 1 : -1) + items.length) % items.length); }
+  let items = $('#sugg').classList.contains('open') ? suggItems() : [];
+  if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && items.length) { e.preventDefault();
+    const to = sel + (e.key === 'ArrowDown' ? 1 : -1);
+    // au-delà d'un bout de la liste : d'abord la compléter, pour passer au vrai dernier résultat
+    if (suggTodo.length && !items[to]) { suggAdd(Infinity); items = suggItems(); }
+    pickSugg((to + items.length) % items.length); }
   if (e.key === 'Enter' && items[sel]) { go(items[sel].getAttribute('href')); close(); }
 });
-function closeSugg() { clearTimeout(suggRest); $('#sugg').classList.remove('open'); $('#sugg').innerHTML = ''; $('#q').setAttribute('aria-expanded', 'false'); $('#q').removeAttribute('aria-activedescendant'); }
+function closeSugg() { clearTimeout(suggTimer); suggTodo = []; $('#sugg').classList.remove('open'); $('#sugg').innerHTML = ''; $('#q').setAttribute('aria-expanded', 'false'); $('#q').removeAttribute('aria-activedescendant'); }
 function close() { closeSugg(); $('#q').value = ''; $('#q').blur(); }
-$('#sugg').addEventListener('click', () => setTimeout(close, 0));
+// choisir un résultat ferme la liste ; un titre de groupe, non. Le curseur reste dans le champ (Échap et flèches y agissent)
+$('#sugg').addEventListener('click', e => { if (e.target.closest('a[href]')) setTimeout(close, 0); });
+$('#sugg').addEventListener('mousedown', e => { if (e.target.closest('a, .gt')) e.preventDefault(); });
+// Tab (ou tout passage à un autre élément) : liste fermée, la saisie reste
+$('.searchwrap').addEventListener('focusout', e => { if (e.relatedTarget && !e.relatedTarget.closest('.searchwrap')) closeSugg(); });
 // clic ailleurs : liste fermée (aria-expanded, aria-activedescendant compris), la saisie reste
 document.addEventListener('click', e => { if (!e.target.closest('.searchwrap')) closeSugg(); });
 // « / » : aller à la recherche, sauf en tapant dans un champ

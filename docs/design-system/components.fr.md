@@ -173,6 +173,7 @@ Capture : [web-settings.png](screenshots/web-settings.png).
 - Options : marge `--s-2`, rayon `--r-sm`, `--t-ui` ; **survol / option active** : fond `--el`.
 - Ouverture par une classe : `.ms.open` pour les listes, `#sugg.open` pour les suggestions.
 - Suggestions de recherche : jusqu'à `--sugg-h` (60 % de la hauteur de l'écran), placées `--s-2` sous le champ, avec défilement au-delà : tous les résultats y sont, jamais tronqués.
+  Les 100 premiers arrivent tout de suite, la suite par paquets de 100 ajoutés dessous quand la frappe s'arrête (`SUGG_STEP`, `SUGG_WAIT`). Les flèches parcourent la liste, Tab en sort et la ferme ; un clic sur un titre ne fait rien.
   Trois groupes toujours dans cet ordre : familles, sous-genres, artistes, chacun sous son titre (`.gt` : `--t-xs`, `--mut`) et séparés
   d'un filet `--line`. Trois graisses : 800, 600 et 400. Dans un groupe : les noms
   qui commencent par la saisie d'abord, puis les plus courts. Le nom exact, s'il existe, est choisi d'avance (Entrée l'ouvre).

@@ -171,7 +171,8 @@ Screenshot: [web-settings.png](screenshots/web-settings.png).
 - `--menu` background, `--g-4` border, `--r-md` radius, `--shadow-pop` shadow, `--s-1` padding.
 - Options: `--s-2` padding, `--r-sm` radius, `--t-ui`; **hover / active option**: `--el` background.
 - Opened by a class: `.ms.open` for lists, `#sugg.open` for suggestions.
-- Search suggestions: up to `--sugg-h` (60% of the screen height), placed `--s-2` below the field, scrolling beyond that: every result is there, never cut off. Three
+- Search suggestions: up to `--sugg-h` (60% of the screen height), placed `--s-2` below the field, scrolling beyond that: every result is there, never cut off.
+  The first 100 come at once, the rest in batches of 100 added below when typing pauses (`SUGG_STEP`, `SUGG_WAIT`). Arrows move through the list, Tab leaves it and closes it; a click on a title does nothing. Three
   groups always in this order: families, subgenres, artists, each under its title (`.gt`: `--t-xs`, `--mut`) and separated by a
   `--line` rule. Three weights: 800, 600 and 400. In a group: names that start with
   the text first, then the shortest. The exact name, if there is one, is selected in advance (Enter opens it).

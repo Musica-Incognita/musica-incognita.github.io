@@ -6,6 +6,18 @@ from commun import PageTest, expect
 
 
 class Navigation(PageTest):
+    def test_precedent_avec_les_parametres_ouverts(self):
+        # régression : la page rendue encore inerte par le tiroir ne recevait pas le focus, tombé sur <body>
+        p = self.page
+        self.open("/ranking/?lang=fr")
+        p.click("#brand")
+        expect(p.locator(".portal").first).to_be_visible()
+        p.click("#settings")
+        expect(p.locator("#setclose")).to_be_focused()
+        p.go_back()
+        expect(p.locator("#main h2").first).to_be_focused()
+        expect(p.locator("#setmenu")).not_to_have_class(re.compile(r"\bopen\b"))
+
     def test_liens_internes_sans_rechargement_et_historique(self):
         p = self.page
         self.open("/?lang=fr")

@@ -92,6 +92,70 @@ class Recherche(PageTest):
             p.click('#sugg a[href="/artist/tri-yann/"]')
             expect(self.h2()).to_have_text("Tri Yann")
 
+    def test_clic_pendant_l_arrivee_de_la_suite(self):
+        # régression (3.5.1) : la liste redessinée entre l'appui et le relâchement de la souris, le clic n'ouvrait rien
+        p = self.page
+        self.open("/?lang=fr")
+        p.fill("#q", "an")
+        lien = p.locator("#sugg-3")
+        href = lien.get_attribute("href")
+        lien.hover()
+        p.mouse.down()
+        expect(p.locator("#sugg a")).to_have_count(self.js("IDX.flatMap(g => g.rows).filter(x => x.k.includes('an')).length"))
+        p.mouse.up()
+        expect(p).to_have_url(re.compile(re.escape(href)))
+
+    def test_fleche_avant_la_fin_de_la_liste(self):
+        # régression (3.5.1) : flèche haut juste après la saisie, le 100e résultat était choisi au lieu du dernier
+        p, q = self.page, self.page.locator("#q")
+        self.open("/?lang=fr")
+        total = self.js("IDX.flatMap(g => g.rows).filter(x => x.k.includes('an')).length")
+        touche = "k => document.querySelector('#q').dispatchEvent(new KeyboardEvent('keydown', { key: k, bubbles: true, cancelable: true }))"
+        saisie = "document.querySelector('#q').value = 'an'; document.querySelector('#q').dispatchEvent(new Event('input', { bubbles: true }));"
+        # saisie et flèche dans le même appel : aucun paquet n'a eu le temps d'arriver
+        self.assertEqual(p.evaluate(f"() => {{ {saisie} const n = document.querySelectorAll('#sugg a').length; ({touche})('ArrowUp'); return n; }}"), 100)
+        expect(q).to_have_attribute("aria-activedescendant", f"sugg-{total - 1}")
+        p.evaluate(f"() => {{ {saisie} for (let i = 0; i < 100; i++) ({touche})('ArrowDown'); }}")
+        expect(q).to_have_attribute("aria-activedescendant", "sugg-100")
+        expect(p.locator("#sugg a.on")).to_have_count(1)
+
+    def test_suite_ajoutee_par_petits_paquets(self):
+        # régression (3.5.1) : plus de 1 000 lignes d'un coup bloquaient la saisie ; jamais plus de 100 à la fois, sans toucher aux premières
+        p = self.page
+        self.open("/?lang=fr")
+        p.evaluate("""() => { window.paquets = []; new MutationObserver(l => window.paquets.push(l.flatMap(m => [...m.addedNodes]).reduce((n, e) =>
+            n + (e.nodeType !== 1 ? 0 : e.matches('a') ? 1 : 0), 0))).observe(document.querySelector('#sugg'), { childList: true, subtree: true }); }""")
+        p.fill("#q", "an")
+        p.evaluate("window.premier = document.querySelector('#sugg-0')")
+        expect(p.locator("#sugg a")).to_have_count(self.js("IDX.flatMap(g => g.rows).filter(x => x.k.includes('an')).length"))
+        paquets = self.js("window.paquets")
+        self.assertGreater(len(paquets), 10)
+        self.assertLessEqual(max(paquets), 100)
+        self.assertTrue(self.js("window.premier.isConnected"))
+
+    def test_tab_sort_de_la_liste(self):
+        # régression : Tab passait par chaque résultat, et la liste restait ouverte
+        p, q = self.page, self.page.locator("#q")
+        self.open("/?lang=fr")
+        q.fill("rock")
+        expect(p.locator("#sugg")).to_have_class(re.compile(r"\bopen\b"))
+        q.press("Tab")
+        self.assertFalse(self.js("!!document.activeElement.closest('.searchwrap')"))
+        expect(p.locator("#sugg")).not_to_have_class(re.compile(r"\bopen\b"))
+        expect(q).to_have_attribute("aria-expanded", "false")
+        expect(q).to_have_value("rock")
+
+    def test_clic_sur_un_titre_de_groupe(self):
+        # régression : cliquer « Artistes » fermait la liste et effaçait la saisie
+        p, q = self.page, self.page.locator("#q")
+        self.open("/?lang=fr")
+        q.fill("gar")
+        p.locator("#sugg .gt").last.click()
+        p.wait_for_timeout(100)
+        expect(q).to_have_value("gar")
+        expect(q).to_be_focused()
+        expect(p.locator("#sugg")).to_have_class(re.compile(r"\bopen\b"))
+
     def test_nom_exact_choisi_d_avance(self):
         # « Can » : des sous-genres contiennent « can » et passent devant, mais Entrée ouvre l'artiste
         p, q = self.page, self.page.locator("#q")
