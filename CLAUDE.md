@@ -80,7 +80,9 @@ where the artists come from, supporting files, procedures). Rules not to forget:
 - Never a single: “album” means studio album, live album, EP, compilation or soundtrack. An artist known for a
   single gets the album or EP that contains it, otherwise a compilation by the artist; check the type on MusicBrainz
   (or Discogs) before adding a title.
-- Every subgenre MUST have fewer than 30 artists (the user's rule, since 3.4.0; `SUB_LIMIT` in `build.py`, `check.py` fails
+- Broad rather than deep (the user's aim): as many subgenres and countries as possible, 10 to 15 artists in each; 20 to 25
+  stays the exception. A catch-all by country (“Pop & rock of <country>”) is split into its real scenes.
+- Every subgenre MUST have at most 29 artists: a ceiling, not a target (the user's rule, since 3.4.0; `SUB_LIMIT` in `build.py`, `check.py` fails
   otherwise): limit what is taken from a ranking or list (`keep_top`, `keep_albums` in `data/chart-lists.json`), or split a
   subgenre that grows too big. Never raise the limit.
 - Adding or removing an artist: ask the five questions of `docs/data.md` (“Conventions”: room and contribution, importance,

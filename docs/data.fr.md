@@ -170,14 +170,18 @@ citent par `@Artiste`, dans leur propre famille. Les anciennes directives `# MOV
   Un groupe dont on sait qu'il compte au moins une femme et un homme est `fx`. Une femme trans est codée `f`, un
   homme trans `m`. On classe l'artiste, pas le personnage : un groupe virtuel selon ses membres réels
   (Gorillaz), une artiste de drag selon son propre genre (Verka Serduchka, Big Freedia).
-- **Moins de 30 artistes par sous-genre** (règle de l'utilisateur, depuis la version 3.4.0 ; 40 dans la 3.3.0) : le site vise la découverte,
-  pas l'exhaustivité. Un sous-genre qui atteint 30 artistes est soit réduit à ses artistes majeurs (en limitant ce qui est
+- **Large plutôt que profond** : le site sert à découvrir des sous-genres. Il couvre le plus possible de sous-genres et de
+  pays, sans aller très loin dans chacun : **10 à 15 artistes** par sous-genre, c'est la bonne taille, avec 2 ou 3 albums
+  chacun. 20 à 25 peuvent se justifier pour un genre majeur, mais doivent rester l'exception ; une petite scène de 5 bons
+  artistes mérite son sous-genre. Un nom comme « Pop & rock <pays> » désigne un pays, pas un style : dès qu'il grossit, y
+  chercher les vraies scènes (époque, mouvement, langue, style) et le découper, plutôt que de couper dans les artistes.
+- **29 artistes au plus par sous-genre** (règle de l'utilisateur, depuis la version 3.4.0) : un plafond, pas une cible. Un sous-genre qui atteint 30 artistes est soit réduit à ses artistes majeurs (en limitant ce qui est
   repris d'un classement ou d'une liste : `keep_top`, `keep_albums`), soit découpé (par période, par scène, par style). La
   limite est `SUB_LIMIT` dans `build.py` ; `check.py` échoue si un sous-genre l'atteint. Un artiste cité avec `@` compte
   dans chacun de ses sous-genres.
 - **Ajouter ou retirer un artiste** : cinq questions, sur la base telle qu'elle est ce jour-là. Dans le doute : ne pas
   ajouter, et ne retirer que s'il faut de la place.
-  1. Le sous-genre a-t-il de la place, et l'artiste lui apporte-t-il quelque chose qui manque (pays, époque, style, femmes) ?
+  1. Le sous-genre a-t-il de la place (au-delà de 15 artistes, il faut une bonne raison), et l'artiste lui apporte-t-il quelque chose qui manque (pays, époque, style, femmes) ?
   2. Quelle est son importance dans la scène (place dans les classements, rôle fondateur) ?
   3. Quelle est sa notoriété (nombre de langues Wikipédia de son élément Wikidata) ?
   4. Est-il lié à des artistes déjà présents (groupe, membres, famille), ou déjà représenté par son groupe ?

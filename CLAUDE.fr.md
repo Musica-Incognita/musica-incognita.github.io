@@ -81,7 +81,9 @@ ne pas oublier :
 - Jamais de single : « album » veut dire album studio, live, EP, compilation ou bande originale. Un artiste connu par un
   single a l'album ou l'EP qui le contient, sinon une compilation de l'artiste ; vérifier la nature sur MusicBrainz
   (ou Discogs) avant d'ajouter un titre.
-- Chaque sous-genre DOIT avoir moins de 30 artistes (règle de l'utilisateur, depuis la 3.4.0 ; `SUB_LIMIT` dans `build.py`,
+- Large plutôt que profond (intention de l'utilisateur) : le plus possible de sous-genres et de pays, 10 à 15 artistes dans
+  chacun ; 20 à 25 reste l'exception. Un fourre-tout par pays (« Pop & rock <pays> ») se découpe en vraies scènes.
+- Chaque sous-genre DOIT avoir 29 artistes au plus : un plafond, pas une cible (règle de l'utilisateur, depuis la 3.4.0 ; `SUB_LIMIT` dans `build.py`,
   `check.py` échoue sinon) : limiter ce qui est repris d'un classement ou d'une liste (`keep_top`, `keep_albums` dans
   `data/chart-lists.json`), ou découper un sous-genre qui devient trop gros. Ne jamais relever la limite.
 - Ajouter ou retirer un artiste : se poser les cinq questions de `docs/data.fr.md` (« Conventions » : place et apport,

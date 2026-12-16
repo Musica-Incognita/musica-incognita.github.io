@@ -10,7 +10,7 @@ Un site statique pour **découvrir des styles musicaux** : pour chaque sous-genr
 coldwave, blackgaze…), les artistes incontournables ; pour chaque artiste, **les albums par lesquels commencer** et des
 **liens vers des artistes et des scènes voisines**.
 
-Ce n'est ni un lecteur ni un catalogue exhaustif : une sélection à parcourir (moins de 30 artistes par sous-genre), avec pour chaque album un lien de
+Ce n'est ni un lecteur ni un catalogue exhaustif : une sélection à parcourir, large plutôt que profonde (beaucoup de sous-genres et de pays, en général 10 à 15 artistes dans chacun, jamais plus de 29), avec pour chaque album un lien de
 recherche « Écouter » (Tidal, Spotify, YouTube Music, Apple Music, Amazon Music ou Deezer, choisi une fois et retenu,
 modifiable dans les paramètres). Environ 5 900 artistes, 512 sous-genres répartis en 21 familles, 184 pays ; interface
 en anglais (par défaut), en espagnol et en français.

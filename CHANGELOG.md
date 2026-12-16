@@ -5,6 +5,12 @@
 Changes to Musica Incognita, version by version. The x.y number comes from the latest git tag `vX.Y.0`; the third
 number counts the commits published since that tag (see the site's settings).
 
+## Unreleased: 3.5.0 (`v3.5` branch)
+
+More subgenres, smaller ones: broad rather than deep.
+
+- Documentation: the aim is 10 to 15 artists per subgenre; 29 is a ceiling, not a target.
+
 ## 3.4.0 (2026-12-15)
 
 Fewer artists, better chosen: every subgenre now has fewer than 30. Families rearranged, around hard rock and hip-hop.

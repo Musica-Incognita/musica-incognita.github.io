@@ -489,7 +489,7 @@ def major_entries(entries, artists, resolve, find):
     return [e for e in entries if keep(e)]
 
 
-SUB_LIMIT = 30  # un sous-genre a toujours moins de 30 artistes (règle depuis la 3.4.0, vérifiée par check.py)
+SUB_LIMIT = 30  # 29 artistes au plus par sous-genre (règle depuis la 3.4.0, vérifiée par check.py) : un plafond, la bonne taille est de 10 à 15
 
 
 def crowded(subgenres):

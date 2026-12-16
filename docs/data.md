@@ -168,13 +168,17 @@ them.
   A band known to have at least one woman and one man is `fx`. A trans woman is coded `f`, a trans man `m`. The artist is
   classified, not the character: a virtual band by its real members (Gorillaz), a drag artist by their own gender (Verka
   Serduchka, Big Freedia).
-- **Fewer than 30 artists per subgenre** (the user's rule, since version 3.4.0; 40 in 3.3.0): the site aims for discovery, not for
-  completeness. A subgenre that reaches 30 artists is either reduced to its major artists (by limiting what is taken from
+- **Broad rather than deep**: the site exists to discover subgenres. It covers as many subgenres and countries as
+  possible, without going very deep into each one: **10 to 15 artists** per subgenre is the right size, with 2 or 3 albums
+  each. 20 to 25 can be justified for a major genre, but must stay the exception; a small scene with 5 good artists
+  deserves its subgenre. A name such as “Pop & rock of <country>” is a country, not a style: as soon as it grows, look for
+  the real scenes in it (period, movement, language, style) and split it, rather than cutting artists.
+- **29 artists at most per subgenre** (the user's rule, since version 3.4.0): a ceiling, not a target. A subgenre that reaches 30 artists is either reduced to its major artists (by limiting what is taken from
   a ranking or a list: `keep_top`, `keep_albums`), or split (by period, by scene, by style). The limit is `SUB_LIMIT` in
   `build.py`; `check.py` fails if a subgenre reaches it. An artist cited with `@` counts in each of their subgenres.
 - **Adding or removing an artist**: five questions, on the database as it is that day. When in doubt: do not add, and
   remove only if room is needed.
-  1. Does the subgenre have room, and does the artist bring something it lacks (country, period, style, women)?
+  1. Does the subgenre have room (beyond 15 artists, a good reason is needed), and does the artist bring something it lacks (country, period, style, women)?
   2. How important are they to the scene (place in the rankings, founding role)?
   3. How well known are they (number of Wikipedia languages of their Wikidata item)?
   4. Are they linked to artists already present (band, members, family), or already represented by their band?
