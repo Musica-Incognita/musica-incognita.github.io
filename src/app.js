@@ -146,9 +146,10 @@ const famVars = c => { const { h, tone, light, l } = typeof c === 'number' ? { h
 const setFam = (el, id) => { if (id) el.dataset.fam = id; else delete el.dataset.fam; };
 const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 // clé de la recherche globale : sans accents, majuscules, espaces ni ponctuation (« dr dre » trouve « Dr. Dre »,
-// « ac dc » « AC/DC », « clin d oeil » « Clin d'Œil ») ; « & » vaut « and » ; lettres de tous les alphabets gardées
+// « ac dc » « AC/DC », « clin d oeil » « Clin d'Œil ») ; « & » vaut « and » ; lettres de tous les alphabets gardées ;
+// rien que de la ponctuation (« !!! ») : gardée telle quelle
 const searchKey = s => norm(s).replace(/œ/g, 'oe').replace(/æ/g, 'ae').replace(/ß/g, 'ss').replace(/&/g, 'and')
-  .replace(/[^\p{L}\p{N}]/gu, '');
+  .replace(/[^\p{L}\p{N}]/gu, '') || norm(s).replace(/\s/g, '');
 const flag = c => c && c.length === 2 && /^[A-Z]{2}$/.test(c) && c !== 'XW' ? String.fromCodePoint(...[...c].map(x => 127397 + x.charCodeAt(0))) : '';
 const country = c => PACK.data.countries[c] || DB.countries[c] || c;
 // drapeaux : emoji dessinés par la police intégrée « Twemoji Country Flags » (variable --flag), pour qu'ils s'affichent
@@ -194,7 +195,9 @@ if (!history.state && document.referrer.startsWith(location.origin + '/'))
 // from : provenance (celle de la page affichée par défaut)
 function go(r, replace, from = pageFrom()) {
   r = r.startsWith('#') ? r : toRoute(r);
-  const u = toPath(r) + location.search;
+  // le classement s'ouvre à sa première page ; Précédent et Suivant rendent la page quittée (readFilters)
+  chartPage = 0;
+  const u = toPath(r) + location.search.replace(/([?&])page=[^&]*&?/, '$1').replace(/[?&]$/, '');
   if (replace) history.replaceState({ from }, '', u); else if (location.pathname + location.search !== u) history.pushState({ from }, '', u);
   drawer(false); render(); if (!replace) { window.scrollTo(0, 0); focusPage(); }
 }
@@ -249,8 +252,8 @@ const subgenreTxt = () => { const fams = DB.families.filter(f => f.subs.every(x 
   const rest = st.subgenre.filter(x => !fams.some(f => f.subs.includes(x)));
   return orList(fams.map(f => f.name).concat(rest.map(x => S[x].name))); };
 function tree() {
-  const cur = route().match(/^#\/g\/(.+)/)?.[1];
-  const curFam = cur ? S[cur]?.family : (route().match(/^#\/f\/(.+)/)?.[1]);
+  const cur = route().match(/^#\/subgenre\/(.+)/)?.[1];
+  const curFam = cur ? S[cur]?.family : (route().match(/^#\/family\/(.+)/)?.[1]);
   const open = new Set([...document.querySelectorAll('#tree details[open]')].map(d => d.dataset.f));
   const ok = DB.artists.filter(a => pass(a, 'subgenre'));
   $('#tree').innerHTML = DB.families.map(f => {
@@ -913,7 +916,7 @@ function subPage(id) {
    </table></div>
   </div></div>`;
 }
-const WHY = () => ({ g: T('related.band_member'), m: T('related.same_band'), p: T('related.family'), c: T('related.spouse'), e: T('related.editorial_link'), s: T('related.same_scene') });
+const WHY = () => ({ g: T('related.band_member'), b: T('related.band_member'), m: T('related.same_band'), p: T('related.family'), c: T('related.spouse'), e: T('related.editorial_link'), s: T('related.same_scene') });
 function artistPage(id) {
   const a = A[id]; if (!a) return notFound();
   const sims = a.sim.map(([b, why]) => ({ a: A[b], why })).filter(x => pass(x.a));
@@ -958,10 +961,15 @@ function artistPage(id) {
 // sous-titre de la fiche : groupe(s) d'un artiste solo, ou tous les membres d'un groupe qui ont leur fiche (liens « g »
 // des artistes proches, sans égard aux filtres) ; sans lien, ligne vide gardée : même bandeau pour tous les artistes
 function bandLine(a) {
-  const l = a.sim.filter(([, why]) => why.includes('g')).map(([b]) => `<a href="#/artist/${b}">${esc(A[b].name)}</a>`);
-  return `<div class="sub-t">${l.length ? T(isGroup(a) ? 'artist.solo_members' : 'artist.bands', { n: l.length, v: l.join(', ') }) : ''}</div>`;
+  // b : l'autre artiste est son groupe ; g : c'est un de ses membres. Le type de MusicBrainz ne suffit pas : King Diamond y est un groupe
+  const part = (code, key) => { const l = a.sim.filter(([, why]) => why.includes(code)).map(([b]) => `<a href="#/artist/${b}">${esc(A[b].name)}</a>`);
+    return l.length ? T(key, { n: l.length, v: l.join(', ') }) : ''; };
+  return `<div class="sub-t">${[part('b', 'artist.bands'), part('g', 'artist.solo_members')].filter(Boolean).join(' · ')}</div>`;
 }
 
+// sous-domaines de Wikipédia qui ne sont pas des codes de langue valides (cantonais…) ; un autre inconnu s'affiche tel quel
+const WIKI_TAGS = { 'zh-yue': 'yue', 'zh-min-nan': 'nan', 'zh-classical': 'lzh', 'bat-smg': 'sgs', 'fiu-vro': 'vro', 'roa-rup': 'rup' };
+const wikiLang = l => { try { return new Intl.DisplayNames(LOCALE, { type: 'language' }).of(WIKI_TAGS[l] || l); } catch (e) { return l; } };
 // article Wikipédia (Wikidata, par l'identifiant MusicBrainz ; build.py wiki_links()) : dans la langue choisie, sinon
 // en anglais, sinon dans une autre langue, signalée après le titre ; un duo sans article commun a celui de chacun
 function wikiRow(a) {
@@ -970,8 +978,8 @@ function wikiRow(a) {
   const arts = (!Array.isArray(w) ? [[LANG, w]] : Array.isArray(w[0]) ? w : [w]).map(([l, t]) => [l, t === 1 ? a.name : t]);
   const link = ([l, title]) => {
     const url = `https://${l}.wikipedia.org/wiki/${encodeURIComponent(title.replace(/ /g, '_'))}`;
-    const other = l === LANG ? '' : ` <small>(${esc(new Intl.DisplayNames(LOCALE, { type: 'language' }).of(l))})</small>`;
-    return ext(url, esc(title)).replace('<a ', `<a hreflang="${l}" lang="${l}" `) + other; };
+    const other = l === LANG ? '' : ` <small>(${esc(wikiLang(l))})</small>`;
+    return ext(url, esc(title)).replace('<a ', `<a hreflang="${WIKI_TAGS[l] || l}" lang="${WIKI_TAGS[l] || l}" `) + other; };
   return infoRow(T('artist.wikipedia'), arts.map(link).join(', '), 2, arts.map(x => x[1]).join(', '));
 }
 // ligne de l'infobox de la fiche artiste : 6 lignes toujours présentes (pas de type : la composition dit groupe ou personne), de même hauteur pour tous les artistes ; valeur
@@ -1272,9 +1280,11 @@ function suggLater(wait) {
 }
 $('#q').addEventListener('input', e => {
   const q = searchKey(e.target.value);
-  if (q.length < 2) { closeSugg(); return; }
+  // une seule lettre : le nom exact seulement (« X »), sinon rien
+  const hit = q.length > 1 ? x => x.k.includes(q) : x => x.k === q;
+  if (!q || (q.length < 2 && !IDX.some(g => g.rows.some(hit)))) { closeSugg(); return; }
   // dans un groupe : les noms qui commencent par la saisie d'abord, puis les plus courts
-  suggTodo = IDX.flatMap(g => g.rows.filter(x => x.k.includes(q))
+  suggTodo = IDX.flatMap(g => g.rows.filter(hit)
     .sort((a, b) => !a.k.startsWith(q) - !b.k.startsWith(q) || a.k.length - b.k.length).map(x => ({ ...x, g: g.id })));
   suggN = 0;
   // Entrée ouvre le nom exact s'il existe (« Can » : l'artiste, pas un sous-genre qui contient « can »), sinon le premier

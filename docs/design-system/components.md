@@ -230,8 +230,8 @@ Variants:
 - `.fam` (families, subgenres, artists): `--f-2` background; the rule is a separate element, `.ph-line` (created by
   `render()` after the band), in the family's `--fs` fill like the infobox caption, stuck under the header when scrolling
   (desktop, `--z-sticky`).
-- Artist page: as a subtitle, links to a solo artist's bands (“Band:”), or to every member of a band who has a page
-  (“Solo members:”); without a link, the line stays empty: the same band for everyone
+- Artist page: as a subtitle, links to an artist's bands (“Band:”), or to every member of a band who has a page
+  (“Solo members:”), according to the direction of the link (`g`: member, `b`: band), not to the artist's type; without a link, the line stays empty: the same band for everyone
   (`bandLine()`). Same distance between the letters of the name and those of the subtitle as between the latter and the rule. Centred on mobile, like the name.
 - Without a subtitle, the name has no bottom margin: only the padding separates it from the rule.
 

@@ -54,7 +54,7 @@ python3 scripts/make.py captures  # captures de la documentation (à chaque vers
 python3 scripts/make.py data      # classements et MusicBrainz (long, réseau)
 ```
 
-Python 3 seul pour les données et le site ; Chromium et Pillow pour les images et les vérifications ; Playwright pour
+Python 3.10 ou plus récent, seul, pour les données et le site ; Chromium et Pillow pour les images et les vérifications ; Playwright pour
 les tests d'interface (`tests/navigateur/` : navigation, filtres, recherche, mobile ; `pip install -r tests/navigateur/requirements.txt`,
 puis `python3 -m playwright install --only-shell chromium`). À chaque push sur `main`, GitHub Actions construit le site,
 lance les vérifications et les tests d'interface, et ne le publie sur GitHub Pages que s'ils passent ; le site construit

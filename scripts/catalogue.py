@@ -7,6 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SIZES = ["xs", "sm", "md", "lg", "xl"]
+STAR = '<span class="star"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2l2.7 5.5 6.1.9-4.4 4.3 1 6.1L12 17.1 6.6 20l1-6.1-4.4-4.3 6.1-.9z"/></svg></span> '
 
 
 def icons():
@@ -57,7 +58,7 @@ def body(I, fr):
     H.append('<h3>' + L('Pills', 'Pastilles') + ' <small>· .pill</small></h3>')
     for v, lab in [('', L('Neutral', 'Neutre')), ('soft', L('Soft', 'Douce') + ' · .soft'), ('solid', L('Solid', 'Pleine') + ' · .solid'),
                    ('gold', L('Gold', 'Or') + ' · .gold'), ('fam', L('Family', 'Famille') + ' · .fam')]:
-        H.append(row(lab, ''.join(f'<span class="pill {v} sz-{z}">{'<span class="star"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2l2.7 5.5 6.1.9-4.4 4.3 1 6.1L12 17.1 6.6 20l1-6.1-4.4-4.3 6.1-.9z"/></svg></span> ' if v == "gold" else ""}{L("Pill", "Pastille")} {z}</span>' for z in S)))
+        H.append(row(lab, ''.join(f'<span class="pill {v} sz-{z}">{STAR if v == "gold" else ""}{L("Pill", "Pastille")} {z}</span>' for z in S)))
     H.append(row(L('Link (inverted on hover)', 'Lien (inversé au survol)'), ''.join(f'<a class="pill sz-{z}" href="#">Spotify</a>' for z in S)))
     H.append('<h3>' + L('Icons', 'Icônes') + ' <small>· .icon</small></h3>')
     H.append(row(L('Sizes', 'Tailles'), ''.join(I["menu"].replace('<svg ', f'<svg class="icon sz-{z}" ', 1) for z in S)))
@@ -69,7 +70,7 @@ def body(I, fr):
         f'<div class="stack"><code>{c or L("(default)", "(par défaut)")}</code><div class="tbl {c}"><table class="wt"><tr><th>{L("Artist", "Artiste")}</th><th>{L("Origin", "Origine")}</th></tr>'
         f'<tr><td class="t">Can</td><td data-l="{L("Origin", "Origine")}">{L("Germany", "Allemagne")}</td></tr><tr><td class="t">Neu!</td><td data-l="{L("Origin", "Origine")}">{L("Germany", "Allemagne")}</td></tr></table></div></div>'
         for c in ('dense', '', 'airy')) + '</div>')
-    H.append(L('<h3>Typography</h3>', '<h3>Typographie</h3>') + ''.join(f'<div class="row"><span class="lab"><code>--t-{t}</code></span><span class="t-{t}">{L('Listen to what you don’t know yet', 'Écoute ce que tu ne connais pas encore')}</span></div>'
+    H.append(L('<h3>Typography</h3>', '<h3>Typographie</h3>') + ''.join(f'<div class="row"><span class="lab"><code>--t-{t}</code></span><span class="t-{t}">{L("Listen to what you don’t know yet", "Écoute ce que tu ne connais pas encore")}</span></div>'
                                               for t in ('xs', 'sm', 'ui', 'body', 'lead', 'md', 'lg', 'xl', '2xl', '3xl')))
     H.append(L('<h3>Colours</h3>', '<h3>Couleurs</h3>') + ''.join(f'<div class="row"><span class="lab"><code>--{t}</code></span><span class="sw {t}"></span></div>'
                                            for t in ('g-0', 'g-1', 'g-2', 'g-3', 'g-4', 'g-5', 'g-6', 'g-7', 'fg', 'link', 'gold', 'gold-2', 'gold-3', 'f-f', 'f-m', 'f-n', 'fs', 'f-1', 'f-2', 'f-3', 'f-4')))

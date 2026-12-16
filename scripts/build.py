@@ -891,7 +891,7 @@ def wiki_links(artists, code):
     for a in artists:
         w = a.get("wiki") or {}
         if isinstance(w, list):
-            out.append([[l, x[l]] for x in w for l in [best(a, x)]])
+            out.append([[l, x[l]] for x in w if x for l in [best(a, x)]] or 0)  # un des deux peut n'avoir aucun article
             continue
         l = best(a, w)
         t = 1 if l and w[l] == a["name"] else w.get(l, 0)
@@ -1077,21 +1077,21 @@ def distance(a, b):
 
 
 def band_links(artists, members, overrides={}):
-    """Artistes liés par un groupe : {paire triée: code}, « g » pour un groupe et un de ses membres qui a sa fiche, « m » pour
-    deux membres d'un même groupe (members : data/cache/members.json, rapproché par identifiant MusicBrainz).
+    """Artistes liés par un groupe : {paire: code}, « g » pour (groupe, un de ses membres qui a sa fiche), dans ce sens, « m » pour
+    deux membres d'un même groupe (paire triée) (members : data/cache/members.json, rapproché par identifiant MusicBrainz).
     Dans overrides.json, « not_members » : fiches à ne pas compter (musicien d'une tournée, sans album avec le groupe) ;
     « members » : fiches à ajouter (membre connu de MusicBrainz sous un autre nom : MF DOOM, « Zev Love X » dans KMD)."""
     bymbid = {a["mbid"]: a["id"] for a in artists.values() if a.get("mbid")}
-    pairs = {}
+    pairs, same = {}, set()
     for g in dict.fromkeys([*members, *(g for g, o in overrides.items() if "members" in o)]):
         if g not in artists: continue
         o = overrides.get(g, {})
         ids = [i for i in dict.fromkeys([*(bymbid.get(p["mbid"]) for p in members.get(g, [])), *o.get("members", [])])
                if i in artists and i != g and i not in o.get("not_members", [])]
         for i, x in enumerate(ids):
-            pairs[tuple(sorted((g, x)))] = "g"
-            for y in ids[i + 1:]:
-                pairs.setdefault(tuple(sorted((x, y))), "m")
+            pairs[g, x] = "g"
+            same.update(tuple(sorted((x, y))) for y in ids[i + 1:])
+    pairs.update({p: "m" for p in sorted(same) if p not in pairs and p[::-1] not in pairs})
     return pairs
 
 
@@ -1166,16 +1166,16 @@ def main():
     edges = defaultdict(lambda: defaultdict(float))
     reasons = defaultdict(lambda: defaultdict(set))
 
-    def link(x, y, w, why):
+    def link(x, y, w, why, back=None):  # back : raison vue de y, si elle diffère
         if x == y: return
         edges[x][y] += w; edges[y][x] += w
-        reasons[x][y].add(why); reasons[y][x].add(why)
+        reasons[x][y].add(why); reasons[y][x].add(back or why)
 
     for a in artists.values():
         for b in seed_links(a, byname, warn):
             link(a["id"], b, 5, "e")
     for (x, y), why in band_links(artists, load_json(CACHE / "members.json", {}), ov).items():
-        link(x, y, 0, why)
+        link(x, y, 0, why, "b" if why == "g" else None)  # g : y est un membre de x ; b : x est le groupe de y
     for (x, y), why in family_links(artists, load_json(CACHE / "family.json", []), ov).items():
         link(x, y, 0, why)
     for s in subgenres:
@@ -1192,8 +1192,8 @@ def main():
         why = reasons[a["id"]]
         # son groupe (ou ses membres, pour un groupe), les autres membres de son groupe, ses parents, ses conjoints, puis liens éditoriaux et scène :
         # sous-genres communs, époque et pays, ordre des seeds
-        ranked = sorted(nb, key=lambda b: ("g" not in why[b], "m" not in why[b], "p" not in why[b], "c" not in why[b], -nb[b], distance(a, artists[b]), order(b)))
-        a["sim"] = [[b, "".join(sorted(why[b]))] for b in pick_related(a, ranked, artists, sum(bool(w & {"g", "m", "p", "c"}) for w in why.values()))]
+        ranked = sorted(nb, key=lambda b: (not why[b] & {"g", "b"}, "m" not in why[b], "p" not in why[b], "c" not in why[b], -nb[b], distance(a, artists[b]), order(b)))
+        a["sim"] = [[b, "".join(sorted(why[b]))] for b in pick_related(a, ranked, artists, sum(bool(w & {"g", "b", "m", "p", "c"}) for w in why.values()))]
 
     # --- Sortie -------------------------------------------------------------------
     out_artists = []

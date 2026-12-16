@@ -231,8 +231,8 @@ Variantes :
 - `.fam` (familles, sous-genres, artistes) : fond `--f-2` ; le filet est un élément à part, `.ph-line` (créé par
   `render()` après le bandeau), à l'aplat `--fs` de la famille comme la légende de l'infobox, collé sous l'en-tête
   quand on fait défiler (ordinateur, `--z-sticky`).
-- Fiche artiste : en sous-titre, liens vers les groupes d'un artiste solo (« Groupe : »), ou vers tous les membres d'un
-  groupe qui ont leur fiche (« Membres en solo : ») ; sans lien, la ligne reste vide : même bandeau pour tous
+- Fiche artiste : en sous-titre, liens vers les groupes d'un artiste (« Groupe : »), ou vers tous les membres d'un
+  groupe qui ont leur fiche (« Membres en solo : »), selon le sens du lien (`g` : membre, `b` : groupe) et non le type de l'artiste ; sans lien, la ligne reste vide : même bandeau pour tous
   (`bandLine()`). Même distance entre les lettres du nom et celles du sous-titre qu'entre celles-ci et le filet. Centré sur mobile, comme le nom.
 - Sans sous-titre, le nom n'a pas de marge basse : seule la marge intérieure le sépare du filet.
 

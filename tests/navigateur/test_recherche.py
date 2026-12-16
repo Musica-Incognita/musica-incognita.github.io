@@ -156,6 +156,18 @@ class Recherche(PageTest):
         expect(q).to_be_focused()
         expect(p.locator("#sugg")).to_have_class(re.compile(r"\bopen\b"))
 
+    def test_noms_de_ponctuation_ou_d_une_lettre(self):
+        # régression : « !!! », sans lettre, était introuvable ; une seule lettre ne montre que le nom exact (« X »)
+        p, q = self.page, self.page.locator("#q")
+        self.open("/?lang=fr")
+        for saisie, noms in (("!!!", ["!!!"]), ("x", ["X"]), ("V", ["V"])):
+            with self.subTest(saisie=saisie):
+                q.fill(saisie)
+                self.assertEqual(self.js("[...document.querySelectorAll('#sugg a')].map(a => a.firstChild.textContent.trim())"), noms)
+        q.fill("!!!")
+        q.press("Enter")
+        expect(self.h2()).to_have_text("!!!")
+
     def test_nom_exact_choisi_d_avance(self):
         # « Can » : des sous-genres contiennent « can » et passent devant, mais Entrée ouvre l'artiste
         p, q = self.page, self.page.locator("#q")

@@ -105,6 +105,11 @@ class ArtistesProches(unittest.TestCase):
         people = [{"mbid": m} for m in ("j", "p", "stuart")]
         self.assertEqual(build.band_links(arts, {"beatles": people, "quarrymen": people}),
                          {("beatles", "john"): "g", ("beatles", "paul"): "g", ("john", "paul"): "m"})
+        # sens du lien : toujours (groupe, membre), même quand le membre vient avant dans l'alphabet
+        self.assertEqual(build.band_links(arts, {"paul": [{"mbid": "j"}]}), {("paul", "john"): "g"})
+        # membres de deux groupes, dont l'un est membre de l'autre : groupe et membre l'emporte
+        self.assertEqual(build.band_links(arts, {"beatles": people, "paul": [{"mbid": "j"}]}),
+                         {("beatles", "john"): "g", ("beatles", "paul"): "g", ("paul", "john"): "g"})
         # musicien de tournée écarté à la main : ni lien avec le groupe, ni avec ses membres
         self.assertEqual(build.band_links(arts, {"beatles": people}, {"beatles": {"not_members": ["paul"]}}),
                          {("beatles", "john"): "g"})
@@ -457,6 +462,11 @@ class Wikipedia(unittest.TestCase):
         # duo sans article commun : celui de chacun, langue toujours écrite
         duo = [{"name": "Miss Kittin & The Hacker", "country": "FR", "wiki": [{"en": "Miss Kittin", "fr": "Miss Kittin"}, {"en": "The Hacker"}]}]
         self.assertEqual(build.wiki_links(duo, "fr"), [[["fr", "Miss Kittin"], ["en", "The Hacker"]]])
+        # régression : un des deux, ou les deux, sans aucun article (KeyError: None)
+        duo[0]["wiki"] = [{"en": "Miss Kittin"}, {}]
+        self.assertEqual(build.wiki_links(duo, "fr"), [[["en", "Miss Kittin"]]])
+        duo[0]["wiki"] = [{}, {}]
+        self.assertEqual(build.wiki_links(duo + arts[:1], "fr"), [0, ["ko", "어떤날"]])
         # langues de repli et langues des pays : codes sans doublon, aucune langue du site
         self.assertFalse(set(build.LATIN_WIKIS) & set(build.ui_languages()))
 

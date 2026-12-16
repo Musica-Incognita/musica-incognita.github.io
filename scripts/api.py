@@ -22,7 +22,7 @@ VERSION = 4  # 2 : aliases en chemins de ressources (un sous-genre retiré peut 
 LICENSE = "CC BY 4.0, Musica Incognita (LICENSE-DATA.md)"
 KIND = {"compil": "compilation", "BO": "soundtrack"}  # codes des seeds -> mots anglais (live, EP : inchangés)
 COMPOSITION = {"": "unknown", "m": "male", "f": "female", "fx": "mixed", "nb": "non-binary"}  # docs/data.md, « Composition »
-WHY = {"s": "same-scene", "e": "editorial", "g": "band-member", "m": "same-band", "p": "family", "c": "spouse"}
+WHY = {"s": "same-scene", "e": "editorial", "g": "band-member", "b": "band-member", "m": "same-band", "p": "family", "c": "spouse"}
 
 
 def build_api(db, site_url):

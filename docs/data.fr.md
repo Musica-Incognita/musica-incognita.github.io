@@ -38,7 +38,7 @@ MusicBrainz ──────┴─ enrich.py ─→ data/cache/*.json, raw/*.j
 - `enrich.py` est incrémental (cache dans `data/cache/raw/`) : on peut l'arrêter et le relancer. Étapes : `mb` (artistes),
   `mbrg` (albums), `export`, `mbdisc` (taille des discographies, après `export` dont il lit le résultat), `life` (dates de fin, après `export` ; les artistes les plus anciens d'abord ; `--refresh-life life` redemande ceux qui n'ont pas de fin). Exemple : `python3 scripts/make.py data mb mbrg export mbdisc`. Les caches sont écrits de façon atomique :
   un arrêt en cours d'écriture ne les corrompt pas. Un échec réseau (coupure, 503 répétés) n'est jamais mis en cache :
-  l'entrée est redemandée au passage suivant. `--retry-empty` redemande aussi les recherches vides déjà en cache
+  l'entrée est redemandée au passage suivant. `--retry-empty` redemande aussi les recherches et les listes de membres vides déjà en cache
   (`python3 scripts/enrich.py --retry-empty mb mbrg export mbdisc`). `charts.py` s'arrête sans rien écrire si une liste a moins de 90 %
   des entrées attendues (`size` dans `data/chart-lists.json`), sauf avec `--force`.
 - Identification (`choose()` dans `enrich.py`) : parmi les homonymes trouvés par la recherche, celui dont la

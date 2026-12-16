@@ -59,9 +59,11 @@ def get(url, kind="mb", data=None, tries=5, ctype="application/json"):
             if e.code in (429, 500, 502, 503, 504):
                 _stats["retry"] += 1
                 time.sleep(2 + i); continue
-            if e.code in (401, 403) and i < 2:
-                time.sleep(5); continue
-            if e.code in (400, 401, 403, 404):  # réponse définitive : rien à trouver
+            if e.code in (401, 403):  # refus, souvent passager : jamais « rien trouvé », rien n'est mis en cache
+                if i < 2:
+                    time.sleep(5); continue
+                break
+            if e.code in (400, 404):  # réponse définitive : rien à trouver
                 print(f"\n  HTTP {e.code} ignoré : {url[:120]}", flush=True)
                 return None
             raise
@@ -821,8 +823,8 @@ def stage_family(artists):
 STAGES = {"mb": stage_mb, "mbrg": stage_mbrg, "export": stage_export, "mbdisc": stage_mbdisc, "life": stage_life, "members": stage_members, "wiki": stage_wiki, "family": stage_family}
 
 def retry_empty():
-    """Retire du cache les recherches et listes de release groups vides : elles seront redemandées."""
-    for name in ("mb_candidates.json", "mb_rgs.json"):
+    """Retire du cache les recherches, listes de release groups et listes de membres vides : elles seront redemandées."""
+    for name in ("mb_candidates.json", "mb_rgs.json", "mb_members.json"):
         d = jload(name, {})
         empty = [k for k, v in d.items() if v == []]
         for k in empty:

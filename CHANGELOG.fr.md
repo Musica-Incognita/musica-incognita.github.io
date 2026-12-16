@@ -10,6 +10,11 @@ chiffre compte les commits publiés depuis ce tag (voir les paramètres du site)
 - Recherche : tous les résultats sont affichés, dans une liste qui défile, au lieu des 12 premiers (« tri » ne montrait pas Tri Yann).
 - Recherche : un clic ou une flèche juste après la saisie choisit toujours le bon résultat, la saisie reste fluide sur un téléphone lent, Tab sort de la liste, et cliquer un titre de groupe n'efface plus la saisie.
 - Clavier et lecteurs d'écran : revenir en arrière avec les paramètres ouverts place le curseur sur le titre de la page.
+- Fiches : « Groupe » et « Membres en solo » étaient inversés sur 16 fiches (King Diamond, The Faces, Happy End…).
+- Colonne des filtres : l'arbre des styles montre à nouveau le sous-genre en cours, en gras, et déplie sa famille.
+- Recherche : « !!! » et les noms d'une lettre (X, V, I) se trouvent.
+- Le lien « Classement des albums » ouvre le classement à sa première page, et non plus à la dernière consultée.
+- Site en local : Python 3.10 suffit (il fallait la 3.12, sans que ce soit écrit).
 
 ## 3.5.0 (2026-12-16)
 

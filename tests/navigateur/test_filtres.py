@@ -217,6 +217,30 @@ class Filtres(PageTest):
         expect(p).to_have_url(re.compile(r"/\?lang=fr$"))
         expect(p.locator("#reset")).to_be_enabled()
 
+    def test_arbre_situe_la_page(self):
+        # régression : l'arbre cherchait les adresses d'avant la version 3 ; sous-genre en cours en gras, sa famille dépliée
+        p = self.page
+        for url, famille, sub in (("/subgenre/jungle/", "drum-bass", "jungle"), ("/family/rock/", "rock", None), ("/ranking/", None, None)):
+            with self.subTest(url=url):
+                self.open(url + "?lang=fr")
+                self.assertEqual(self.js("[...document.querySelectorAll('#tree details[open]')].map(d => d.dataset.f)"), [famille] if famille else [])
+                self.assertEqual(self.js("[...document.querySelectorAll('#tree label.cur input')].map(i => i.dataset.sub)"), [sub] if sub else [])
+
+    def test_lien_du_classement_au_debut(self):
+        # régression : le lien de l'en-tête rouvrait la dernière page consultée ; Précédent, lui, la rend
+        p, page = self.page, self.page.locator('.pager >> nth=0').locator('[aria-current="page"]')
+        self.open("/ranking/?lang=fr&page=7")
+        expect(page).to_have_text("601-700")
+        p.locator("#main table.rk td a").first.click()
+        expect(p).to_have_url(re.compile(r"/artist/[^?]+/\?lang=fr$"))
+        p.click("#rank")
+        expect(p).to_have_url(re.compile(r"/ranking/\?lang=fr$"))
+        expect(page).to_have_text("1-100")
+        p.go_back()
+        p.go_back()
+        expect(p).to_have_url(re.compile(r"/ranking/\?lang=fr&page=7$"))
+        expect(page).to_have_text("601-700")
+
     def test_famille_cochee_dans_l_arbre(self):
         p = self.page
         self.open("/?lang=fr")

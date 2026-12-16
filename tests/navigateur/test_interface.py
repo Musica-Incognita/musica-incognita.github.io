@@ -758,6 +758,22 @@ class Interface(PageTest):
         expect(tri("artists")).to_have_attribute("aria-pressed", "true")
         self.assertEqual(self.js(ordre), self.js(attendu))
 
+    def test_groupe_ou_membres_en_sous_titre(self):
+        # régression : le sens venait du type de MusicBrainz (King Diamond y est un groupe, The Faces non)
+        for a, texte in (("king-diamond", "Groupe : Mercyful Fate"), ("the-faces", "Membres en solo : Ronnie Wood, Rod Stewart"),
+                         ("the-beatles", "Membres en solo : George Harrison, John Lennon, Ringo Starr, Paul McCartney"), ("ronnie-wood", "The Faces")):
+            with self.subTest(artiste=a):
+                self.open(f"/artist/{a}/?lang=fr")
+                expect(self.page.locator(".ph .sub-t")).to_contain_text(texte)
+
+    def test_langues_de_wikipedia_hors_norme(self):
+        # régression : un code refusé par Intl (zh-yue) empêchait d'afficher la fiche
+        self.open("/?lang=fr")
+        self.assertEqual(self.js("['zh-yue', 'ko', 'x!'].map(wikiLang)"), ["cantonais", "coréen", "x!"])
+        self.js("PACK.wiki[DB.artists.indexOf(A['the-beatles'])] = ['zh-yue', '披頭四'], go('#/artist/the-beatles')")
+        lien = self.page.locator('.infobox a[hreflang="yue"]')
+        expect(lien).to_have_attribute("href", re.compile(r"^https://zh-yue\.wikipedia\.org/wiki/"))
+
     def test_logo_centre_sur_la_colonne_des_filtres(self):
         # logo et nom du site au milieu de la colonne ouverte ; ils ne bougent pas quand on la replie
         p = self.page

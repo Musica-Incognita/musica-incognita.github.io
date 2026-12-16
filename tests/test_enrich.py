@@ -89,6 +89,13 @@ class Requetes(unittest.TestCase):
         with mock.patch.object(enrich.urllib.request, "urlopen", side_effect=http_error(404)):
             self.assertIsNone(enrich.get("https://musicbrainz.org/x"))
 
+    def test_refus_passager_jamais_pris_pour_une_reponse(self):
+        # régression : un 401 ou un 403 répété valait « rien trouvé », et les étapes le mettaient en cache pour de bon
+        for code in (401, 403):
+            with self.subTest(code=code), mock.patch.object(enrich.urllib.request, "urlopen", side_effect=http_error(code)):
+                with self.assertRaises(enrich.NetworkError):
+                    enrich.get("https://musicbrainz.org/x")
+
     def test_nouvel_essai_puis_succes(self):
         ok = mock.MagicMock()
         ok.__enter__.return_value.read.return_value = json.dumps({"artists": []}).encode()

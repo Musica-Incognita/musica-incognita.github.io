@@ -10,6 +10,11 @@ number counts the commits published since that tag (see the site's settings).
 - Search: every result is listed, in a list that scrolls, instead of the first 12 (“tri” did not show Tri Yann).
 - Search: a click or an arrow key right after typing always picks the right result, typing stays smooth on slow phones, Tab leaves the list, and clicking a group title no longer clears the text.
 - Keyboard and screen readers: going back with the settings open places the focus on the title of the page.
+- Artist pages: “Band” and “Solo members” were the wrong way round on 16 pages (King Diamond, The Faces, Happy End…).
+- Filter column: the style tree again shows the current subgenre in bold and unfolds its family.
+- Search: “!!!” and one-letter names (X, V, I) can be found.
+- The “Album ranking” link opens the ranking at its first page, no longer at the last one viewed.
+- Running the site locally: Python 3.10 is enough (3.12 was needed without saying so).
 
 ## 3.5.0 (2026-12-16)
 
