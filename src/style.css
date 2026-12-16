@@ -62,7 +62,7 @@
   --f-3:light-dark(oklch(.897 .053 45),oklch(.328 .05 45));--f-4:light-dark(oklch(.861 .073 45),oklch(.379 .06 45));
   /* filet multicolore (accueil, bandeaux de page hors familles, 404) : dégradé des couleurs vives des familles, tel que
      src/app.js le calcule depuis FAM_COLOR (recopié ici pour l'affichage avant app.js et le catalogue ; un test d'interface vérifie l'égalité) */
-  --rainbow:linear-gradient(90deg,oklch(0.66 0.220 25),oklch(0.66 0.169 50),oklch(0.66 0.131 95),oklch(0.66 0.142 112),oklch(0.66 0.196 146),oklch(0.66 0.135 165),oklch(0.66 0.111 190),oklch(0.66 0.112 212),oklch(0.66 0.175 264),oklch(0.66 0.184 286),oklch(0.66 0.220 308),oklch(0.66 0.220 328),oklch(0.66 0.220 352));
+  --rainbow:linear-gradient(90deg,oklch(0.66 0.220 25),oklch(0.66 0.169 50),oklch(0.66 0.131 95),oklch(0.66 0.142 112),oklch(0.66 0.196 146),oklch(0.66 0.135 165),oklch(0.66 0.111 190),oklch(0.66 0.112 212),oklch(0.66 0.134 234),oklch(0.66 0.175 264),oklch(0.66 0.184 286),oklch(0.66 0.220 308),oklch(0.66 0.220 328),oklch(0.66 0.220 352),oklch(0.66 0.220 12));
   --logo:url(logo.svg);  /* assets/logo.svg, généré par scripts/logo.py ; chemin relatif à assets/app.css */
   /* polices et texte */
   --disp:"MI Esperluette","Archivo",system-ui,sans-serif;--brand-font:"Righteous",var(--disp);--flag:"Twemoji Country Flags";--txt:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
