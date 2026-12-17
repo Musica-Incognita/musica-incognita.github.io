@@ -1,0 +1,180 @@
+# Plan des répertoires, validé dans ses grandes lignes le 2026-12-16 (pas lu par build.py).
+# Une ligne : [*] nom | époque | exemples de compositeurs et compositrices (indicatifs). « ✓ » : rempli (première vague, 2026-12-16).
+# Époques : M Moyen Âge (500-1400), R Renaissance (1400-1600), B baroque (1600-1750), C classique (1750-1820),
+#           O romantique (1800-1910), D moderne (1900-1945), T contemporain (depuis 1945)
+# Critère (choix de l'utilisateur) : une œuvre écrite par quelqu'un et jouée ou enregistrée par d'autres a sa place ici ;
+# une musique dont l'album est l'œuvre (musique concrète, pièces sur bande, drones) reste sur le site principal.
+
+== Orchestre
+✓ Suites & ouvertures baroques | B | Bach, Telemann, Handel, Rebel
+✓ Symphonie classique viennoise | C | Joseph Haydn, Mozart, Michael Haydn, Dittersdorf
+Symphonie classique en Europe | C | C. P. E. Bach, Stamitz, Boccherini, Saint-George, Kraus
+✓ Symphonie au tournant de 1800 | C | Beethoven, Méhul, Clementi
+✓ Symphonie romantique germanique | O | Schubert, Mendelssohn, Schumann, Brahms, Bruckner
+✓ Symphonie romantique française | O | Berlioz, Farrenc, Bizet, Saint-Saëns, Franck
+✓ Symphonie romantique russe | O | Tchaikovsky, Borodin, Balakirev, Kalinnikov
+✓ Symphonie romantique tchèque & nordique | O | Dvořák, Berwald, Gade, Svendsen
+✓ Poème symphonique | O | Liszt, Smetana, Richard Strauss, Dukas
+Ouvertures & suites romantiques | O | Mendelssohn, Rimsky-Korsakov, Grieg, Glinka
+✓ Symphonie postromantique | O | Mahler, Scriabin, Elgar, Rachmaninov
+Valse viennoise & musique légère | O | Johann Strauss, Josef Strauss, Lanner, Waldteufel
+✓ Orchestre impressionniste | D | Debussy, Ravel, Lili Boulanger, Respighi
+Symphonie moderne nordique | D | Sibelius, Nielsen, Langgaard, Madetoja
+Symphonie soviétique | D | Shostakovich, Prokofiev, Myaskovsky
+Orchestre britannique | D | Vaughan Williams, Holst, Bax, Walton
+Orchestre américain | D | Ives, Copland, Florence Price, Barber
+Seconde école de Vienne : orchestre | D | Schoenberg, Berg, Webern
+Orchestre & folklore d'Europe centrale | D | Bartók, Kodály, Janáček, Enescu
+Orchestre ibérique & latino-américain | D | Falla, Turina, Villa-Lobos, Revueltas, Chávez
+✓ Symphonie depuis 1945 | T | Górecki, Pettersson, Schnittke, Henze, Weinberg
+✓ Masses & textures sonores | T | Ligeti, Xenakis, Penderecki, Lutosławski
+Orchestre spectral | T | Grisey, Murail, Haas, Saariaho
+Orchestre minimaliste | T | John Adams, Glass, Pärt
+Orchestre d'Asie de l'Est | T | Takemitsu, Isang Yun, Tan Dun, Unsuk Chin, Hosokawa
+Orchestre du XXIe siècle | T | Thorvaldsdottir, Abrahamsen, Adès, Neuwirth
+
+== Ballet & scène
+Danse & ballet baroques | B | Lully, Rameau, Rebel
+✓ Ballet romantique | O | Adam, Delibes, Tchaikovsky, Glazunov
+Musique de scène | O | Mendelssohn, Grieg, Bizet, Fauré
+✓ Ballets russes | D | Stravinsky, Ravel, Satie, Falla
+Ballet moderne | D | Bartók, Prokofiev, Copland, Milhaud
+
+== Concerto
+✓ Concerto baroque italien | B | Vivaldi, Corelli, Torelli, Albinoni, Locatelli
+✓ Concerto baroque allemand & anglais | B | Bach, Handel, Telemann, Avison
+✓ Concerto pour piano classique | C | Mozart, Haydn, Beethoven, Hummel
+Concerto classique : cordes & vents | C | Mozart, Haydn, Saint-George, Carl Stamitz
+✓ Concerto pour piano romantique | O | Chopin, Schumann, Clara Schumann, Liszt, Brahms, Grieg
+✓ Concerto pour violon romantique | O | Mendelssohn, Bruch, Brahms, Tchaikovsky, Sibelius
+Concerto pour violoncelle romantique | O | Schumann, Saint-Saëns, Lalo, Dvořák
+✓ Concerto pour piano moderne | D | Rachmaninov, Ravel, Prokofiev, Bartók, Gershwin
+Concerto pour violon moderne | D | Berg, Stravinsky, Szymanowski, Barber
+Concerto moderne : alto, violoncelle & guitare | D | Elgar, Walton, Hindemith, Rodrigo
+Concerto pour cordes depuis 1945 | T | Dutilleux, Gubaidulina, Ligeti, Shostakovich, Unsuk Chin
+Concerto pour piano & autres depuis 1945 | T | Ligeti, Lutosławski, Carter, Takemitsu
+
+== Musique de chambre
+Consort & danses de la Renaissance | R | Holborne, Dowland, Byrd, Gibbons
+✓ Sonate & sonate en trio baroques | B | Corelli, Biber, Jacquet de La Guerre, Leclair, Buxtehude
+✓ Quatuor à cordes classique | C | Haydn, Mozart, Boccherini, Beethoven
+Quintettes & divertissements classiques | C | Mozart, Boccherini, Beethoven
+Musique pour vents classique | C | Mozart, Krommer, Reicha, Danzi
+✓ Quatuor à cordes autour de 1820 | O | Beethoven, Schubert, Arriaga
+Quatuor à cordes romantique | O | Mendelssohn, Fanny Mendelssohn, Smetana, Borodin, Dvořák
+✓ Trio avec piano romantique | O | Schubert, Mendelssohn, Clara Schumann, Smetana, Dvořák
+Quatuor & quintette avec piano | O | Schumann, Farrenc, Brahms, Franck, Dvořák
+Sonate à deux romantique | O | Brahms, Franck, Grieg, Fauré
+Sextuors & octuors romantiques | O | Mendelssohn, Brahms, Schubert, Spohr
+✓ Quatuor à cordes moderne | D | Ravel, Bartók, Janáček, Berg, Crawford Seeger
+Musique de chambre française moderne | D | Debussy, Ravel, Fauré, Poulenc, Tailleferre
+Ensembles & formes nouvelles | D | Schoenberg, Stravinsky, Webern, Hindemith, Messiaen
+Musique de chambre soviétique | D | Shostakovich, Prokofiev, Weinberg
+✓ Quatuor à cordes depuis 1945 | T | Ligeti, Shostakovich, Dutilleux, Crumb, Carter, Reich
+Ensemble contemporain | T | Boulez, Grisey, Romitelli, Czernowin
+✓ Minimalisme & musique répétitive | T | Riley, Reich, Glass, Eastman
+Percussions | T | Xenakis, Reich, Cage, Grisey
+Instruments & électronique | T | Nono, Boulez, Harvey, Saariaho
+Hasard & école de New York | T | Cage, Feldman, Wolff, Brown
+
+== Piano & clavier
+Virginal & clavier de la Renaissance | R | Byrd, Bull, Gibbons, Cabezón
+✓ Clavecin français | B | François Couperin, Rameau, Jacquet de La Guerre, D'Anglebert
+✓ Clavecin allemand & italien | B | Bach, Frescobaldi, Froberger, Handel
+✓ Sonates ibériques & Scarlatti | B | Domenico Scarlatti, Soler, Seixas
+✓ Orgue baroque | B | Bach, Buxtehude, Grigny, Pachelbel
+✓ Sonate pour clavier classique | C | Haydn, Mozart, C. P. E. Bach, Clementi
+✓ Piano de Beethoven & de son temps | C | Beethoven, Dussek, Hummel
+✓ Piano romantique germanique | O | Schubert, Schumann, Mendelssohn, Fanny Mendelssohn, Brahms
+✓ Chopin, nocturnes & danses | O | Chopin, Field, Maria Szymanowska
+✓ Piano virtuose | O | Liszt, Alkan, Thalberg
+✓ Piano russe | O | Mussorgsky, Balakirev, Scriabin, Rachmaninov, Medtner
+✓ Piano nordique & tchèque | O | Grieg, Smetana, Janáček, Sibelius
+Piano français fin de siècle | O | Fauré, Chabrier, Franck, Chaminade
+Orgue romantique & symphonique | O | Franck, Widor, Vierne, Reger
+✓ Piano impressionniste | D | Debussy, Ravel, Satie, Séverac
+Piano espagnol & latino-américain | D | Albéniz, Granados, Mompou, Villa-Lobos
+Piano moderne | D | Prokofiev, Bartók, Schoenberg, Ives
+Orgue depuis 1900 | D | Messiaen, Alain, Duruflé, Tournemire
+✓ Piano d'avant-garde | T | Boulez, Stockhausen, Ligeti, Ustvolskaya
+Piano préparé, minimal & contemplatif | T | Cage, Feldman, Glass, Rzewski
+
+== Instruments seuls
+Luth & vihuela de la Renaissance | R | Francesco da Milano, Dowland, Milán, Narváez
+Luth, théorbe & guitare baroques | B | Weiss, Kapsberger, Visée, Sanz
+✓ Viole de gambe | B | Marais, Sainte-Colombe, Forqueray, Hume
+✓ Violon, violoncelle & flûte seuls baroques | B | Bach, Telemann, Biber
+Guitare classique & romantique | O | Sor, Giuliani, Mertz, Tárrega
+Violon seul & virtuosité | O | Paganini, Ernst, Wieniawski
+Harpe | O | Parish Alvars, Spohr, Renié, Fauré
+Cordes seules modernes | D | Ysaÿe, Kodály, Bartók, Hindemith
+✓ Guitare du XXe siècle | D | Barrios, Villa-Lobos, Ponce, Rodrigo
+Solos contemporains | T | Berio, Takemitsu, Sciarrino, Saariaho
+
+== Opéra
+✓ Naissance de l'opéra & Venise | B | Monteverdi, Cavalli, Francesca Caccini, Landi
+✓ Tragédie lyrique & opéra-ballet | B | Lully, Charpentier, Jacquet de La Guerre, Rameau
+✓ Opera seria | B | Handel, Vivaldi, Vinci, Porpora
+✓ Opéra baroque anglais | B | Purcell, Blow, Pepusch
+✓ Opéra-comique & opera buffa | C | Pergolesi, Grétry, Paisiello, Cimarosa
+Réforme de Gluck & tragédie | C | Gluck, Salieri, Cherubini
+✓ Mozart & singspiel | C | Mozart, Haydn, Beethoven
+✓ Bel canto | O | Rossini, Bellini, Donizetti
+✓ Verdi & l'opéra italien | O | Verdi, Boito, Ponchielli
+Opéra romantique allemand | O | Weber, Marschner, Lortzing, Humperdinck
+✓ Wagner & le drame musical | O | Wagner, Cornelius, Pfitzner
+Grand opéra français | O | Meyerbeer, Halévy, Auber, Berlioz
+✓ Opéra lyrique français | O | Gounod, Bizet, Massenet, Offenbach
+Opéra russe | O | Glinka, Mussorgsky, Tchaikovsky, Rimsky-Korsakov
+Opéra tchèque, polonais & hongrois | O | Smetana, Dvořák, Moniuszko, Erkel
+Opérette | O | Offenbach, Johann Strauss, Sullivan, Lehár
+Zarzuela | O | Barbieri, Chapí, Bretón, Chueca
+✓ Puccini & le vérisme | O | Puccini, Mascagni, Leoncavallo, Giordano
+✓ Strauss, Berg & l'expressionnisme | D | Richard Strauss, Berg, Schreker, Korngold
+Opéra français moderne | D | Debussy, Dukas, Ravel, Milhaud
+Opéra moderne d'Europe de l'Est | D | Janáček, Bartók, Shostakovich, Prokofiev
+Théâtre musical de l'entre-deux-guerres | D | Weill, Krenek, Gershwin
+Opéra en anglais depuis 1945 | T | Britten, Menotti, Tippett, Barber
+Opéra d'avant-garde | T | Ligeti, Zimmermann, Nono, Henze
+✓ Opéra minimaliste | T | Glass, John Adams, Meredith Monk
+Opéra du XXIe siècle | T | Saariaho, Benjamin, Adès, Neuwirth
+
+== Voix & mélodie
+✓ Troubadours, trouvères & Minnesang | M | Bernart de Ventadorn, Comtessa de Dia, Adam de la Halle
+Ars nova & ars subtilior | M | Machaut, Landini, Ciconia, Solage
+✓ Chanson de la Renaissance | R | Dufay, Binchois, Josquin, Janequin
+✓ Madrigal | R | Monteverdi, Gesualdo, Marenzio, Casulana
+Chanson au luth | R | Dowland, Campion, Danyel
+Air & cantate de chambre baroques | B | Strozzi, Lambert, Alessandro Scarlatti, Clérambault
+✓ Lied romantique | O | Schubert, Schumann, Clara Schumann, Brahms, Wolf
+Lied avec orchestre & lied tardif | O | Mahler, Wagner, Richard Strauss, Alma Mahler
+✓ Mélodie française | O | Berlioz, Duparc, Fauré, Viardot, Chausson
+Mélodie russe | O | Glinka, Mussorgsky, Tchaikovsky, Rachmaninov
+Mélodie nordique | O | Grieg, Sibelius, Stenhammar, Backer Grøndahl
+Mélodie française moderne | D | Ravel, Poulenc, Lili Boulanger, Messiaen
+Chant espagnol & latino-américain | D | Falla, Granados, Guastavino, Villa-Lobos
+Mélodie de langue anglaise | D | Vaughan Williams, Rebecca Clarke, Britten, Barber
+Voix contemporaine | T | Berio, Crumb, Kurtág, Aperghis
+
+== Chœur & sacré
+✓ Plain-chant & Hildegarde | M | Hildegard von Bingen, Kassia, chant grégorien
+Polyphonie médiévale | M | Léonin, Pérotin, Machaut
+✓ Polyphonie franco-flamande | R | Ockeghem, Josquin, Obrecht, Lassus
+✓ Polyphonie romaine & ibérique | R | Palestrina, Victoria, Morales, Guerrero
+Polyphonie anglaise | R | Tallis, Byrd, Taverner, Sheppard
+Venise & les chœurs multiples | B | Giovanni Gabrieli, Monteverdi, Schütz
+✓ Cantate & passion allemandes | B | Bach, Schütz, Buxtehude, Telemann
+✓ Oratorio baroque | B | Handel, Carissimi, Alessandro Scarlatti
+Grand motet & sacré français | B | Charpentier, Lalande, Couperin, Mondonville
+Musique sacrée baroque italienne | B | Vivaldi, Pergolesi, Cozzolani, Leonarda
+Baroque des Amériques | B | Gutiérrez de Padilla, Araujo, Zipoli
+✓ Messes & requiems classiques | C | Mozart, Haydn, Beethoven, Cherubini
+Oratorio classique | C | Haydn, C. P. E. Bach, Beethoven
+✓ Requiem romantique | O | Berlioz, Verdi, Brahms, Fauré, Dvořák
+Messe romantique | O | Schubert, Rossini, Gounod, Bruckner
+Oratorio & chœur romantiques | O | Mendelssohn, Liszt, Elgar
+Liturgie orthodoxe | O | Bortniansky, Tchaikovsky, Rachmaninov, Chesnokov
+✓ Chœur & orchestre modernes | D | Stravinsky, Janáček, Orff, Poulenc, Lili Boulanger
+✓ Sacré contemporain | T | Britten, Ligeti, Penderecki, Gubaidulina
+Chœur nordique & balte | T | Pärt, Tormis, Vasks, Rautavaara
+Chœur anglo-américain | T | Tavener, Lauridsen, MacMillan, Caroline Shaw

@@ -1,0 +1,527 @@
+"""Interface (Playwright), site servi sous /classical/ comme en ligne : python3 -m unittest discover -s tests/navigateur"""
+import re
+import sys
+import unittest
+from pathlib import Path
+
+from playwright.sync_api import expect, sync_playwright
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(ROOT / "scripts"))
+from server import served  # noqa: E402
+
+REQ = "/work/wolfgang-amadeus-mozart-requiem-in-d-minor/"
+
+
+class Base(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        cls._srv = served({"/classical": ROOT / "_site"})
+        cls.base = cls._srv.__enter__() + "/classical"
+        cls.pw = sync_playwright().start()
+        cls.browser = cls.pw.chromium.launch()
+
+    @classmethod
+    def tearDownClass(cls):
+        cls.browser.close()
+        cls.pw.stop()
+        cls._srv.__exit__(None, None, None)
+
+    def open(self, path="/", width=1300, **kw):
+        ctx = self.browser.new_context(viewport={"width": width, "height": 900}, **{"locale": "fr-FR", **kw})
+        self.addCleanup(ctx.close)
+        p = ctx.new_page()
+        errors = []
+        p.on("pageerror", lambda e: errors.append(str(e)))
+        self.addCleanup(lambda: self.assertEqual(errors, []))
+        self.status = p.goto(self.base + path).status
+        p.wait_for_selector(".foot")
+        return p
+
+
+class App(Base):
+    def test_navigation_et_historique(self):
+        p = self.open()
+        p.click(".tile a:text('Messes & requiems classiques')")
+        p.click(".wl a:text('Requiem en ré mineur')")
+        expect(p).to_have_url(self.base + REQ)
+        expect(p).to_have_title("Requiem en ré mineur, Wolfgang Amadeus Mozart - Musica Incognita Classique")
+        p.click(".rec a:text('John Eliot Gardiner')")
+        expect(p.locator(".ph h2")).to_have_text("John Eliot Gardiner")
+        p.go_back()
+        expect(p.locator(".ph h2")).to_have_text("Requiem en ré mineur")
+        p.reload()
+        expect(p.locator(".rec li")).to_have_count(3)
+
+    def test_chaque_page_de_la_base_s_affiche(self):
+        p = self.open()
+        n = p.evaluate("""() => { let n = 0; for (const [k, l] of [['family', DB.families], ['repertoire', DB.repertoires], ['work', DB.works], ['composer', DB.composers], ['performer', DB.performers]])
+            for (const x of l) { history.replaceState(null, '', toPath(`#/${k}/${x.id}`)); render(); if (/undefined|NaN|\\[object/.test(document.querySelector('#main').innerHTML) || !document.querySelector('.ph h2').textContent) throw Error(k + ' ' + x.id); n++; } return n; }""")
+        self.assertGreater(n, 250)
+
+    def test_liens_internes_servis(self):
+        for path in ("/", REQ, "/composers/", "/api/"):
+            p = self.open(path)
+            for u in set(p.eval_on_selector_all("main a[href^='/classical/']", "l => l.map(a => a.href)")):
+                self.assertEqual(p.request.get(u).status, 200, u)
+
+    def test_adresse_inconnue(self):
+        for path in ("/work/constructor/", "/rien/"):
+            p = self.open(path)
+            self.assertEqual(self.status, 404)
+            expect(p.locator(".ph h2")).to_have_text("Page introuvable")
+            expect(p.locator("#side")).to_be_hidden()
+            p.click(".w .btn")
+            expect(p.locator(".tile")).to_have_count(9)
+            expect(p.locator("#side")).to_be_visible()
+
+    def test_recherche(self):
+        p = self.open()
+        for saisie, attendu in (("k626", "Requiem en ré mineur"), ("mozart requiem", "Requiem en ré mineur"), ("dvorak", "Antonín Dvořák"), ("haendel", "George Frideric Handel"), ("kronos", "Kronos Quartet"), ("saintsaens", "Camille Saint-Saëns"), ("k 626", "Requiem en ré mineur")):
+            p.fill("#q", saisie)
+            expect(p.locator("#sugg a.on")).to_contain_text(attendu)
+        p.fill("#q", "d. 960")
+        p.press("#q", "Enter")
+        expect(p.locator(".ph h2")).to_have_text("Sonate pour piano n° 21")
+        # groupes toujours dans le même ordre, séparés ; le nom exact est choisi d'avance
+        p.fill("#q", "concerto")
+        self.assertEqual(p.locator("#sugg .gt").all_text_contents()[:2], ["Formations", "Répertoires"])
+        self.assertEqual(p.evaluate("['families', 'repertoires'].map(g => getComputedStyle(document.querySelector(`#sugg .sg-${g} b`)).fontWeight)"), ["800", "600"])
+        expect(p.locator("#sugg a.on")).to_have_text("Concerto")
+        p.fill("#q", "johann sebastian bach")
+        expect(p.locator("#sugg a.on")).to_contain_text("1685-1750")
+        p.press("#q", "Escape")
+        expect(p.locator("#q")).not_to_be_focused()
+        p.fill("#q", "zzzz")
+        expect(p.locator("#sugg")).to_have_text("Aucun résultat")
+
+    def test_filtres(self):
+        p = self.open()
+        p.check("#f-women")
+        noms = p.locator(".wl .d b").all_text_contents()
+        self.assertEqual(set(noms), set(p.evaluate("DB.composers.filter(c => c.comp === 'f').map(c => c.name)")))
+        p.click("#f-era")
+        p.click("#dd-era [data-v=romantic]")
+        expect(p).to_have_url(re.compile(r"\?era=romantic&women=1$"))
+        n = p.locator(".wl li").count()
+        self.assertLess(n, len(noms))
+        p.locator(".wl a").first.click()  # les filtres suivent d'une page à l'autre
+        expect(p.locator(".badge")).to_have_text("2")
+        p.go_back()
+        expect(p.locator(".wl li")).to_have_count(n)
+        expect(p.locator("#f-women")).to_be_checked()
+        p.click("#reset")
+        expect(p.locator(".tile")).to_have_count(9)
+
+    def test_filtre_pays(self):
+        p = self.open()
+        p.click("#f-country")
+        expect(p.locator("#dd-country label")).to_have_count(p.evaluate("new Set(DB.composers.map(c => c.country)).size"))
+        p.click("#dd-country label:has-text('France')")
+        n = p.locator(".wl li").count()
+        p.fill("#f-country", "tche")  # liste restée ouverte : la saisie réduit, Entrée coche
+        p.press("#f-country", "Enter")
+        expect(p).to_have_url(re.compile(r"\?country=FR,CZ$"))
+        self.assertGreater(p.locator(".wl li").count(), n)
+        expect(p.locator("#ms-country .sel > span")).to_have_count(2)
+        p.press("#f-country", "Escape")
+        expect(p.locator("#dd-country")).to_be_hidden()
+        p.click("#ms-country .sel button[data-v=CZ]")
+        expect(p.locator(".wl li")).to_have_count(n)
+        self.assertEqual(p.evaluate("DB.works.filter(w => C[w.composer].country === 'FR').length"), n)
+        p.go_back()  # affiner n'a créé qu'une étape
+        expect(p.locator(".tile")).to_have_count(9)
+        expect(p.locator("#ms-country .sel > span")).to_have_count(0)
+
+    def test_filtre_epoque(self):
+        p = self.open()
+        p.click("#f-era")
+        self.assertEqual(p.locator("#dd-era label > span:first-of-type").all_text_contents(), ["Moyen Âge (500-1400)", "Renaissance (1400-1600)", "Baroque (1600-1750)", "Classique (1750-1820)", "Romantique (1800-1910)", "Moderne (1900-1945)", "Contemporain (depuis 1945)"])
+        p.click("#dd-era [data-v=baroque]")
+        p.click("#dd-era [data-v=modern]")
+        expect(p).to_have_url(re.compile(r"\?era=baroque,modern$"))
+        self.assertEqual(p.locator("#ms-era .sel > span").all_inner_texts(), ["Baroque\n×", "Moderne\n×"])
+        self.assertEqual(p.locator(".wl li").count(), p.evaluate("DB.works.filter(w => ['baroque', 'modern'].includes(S[w.sub].era)).length"))
+        p.click("#f-country")  # une seule liste ouverte à la fois
+        expect(p.locator("#dd-era")).to_be_hidden()
+        p.reload()
+        expect(p.locator("#ms-era .sel > span")).to_have_count(2)
+
+    def test_bandeau_repliable(self):
+        p = self.open()
+        b = p.get_by_role("button", name="Masquer la présentation")
+        b.click()
+        expect(p.locator(".hero h2")).to_be_hidden()
+        expect(p.locator(".figs")).to_be_visible()
+        expect(p.locator("#herosw [data-v=off]")).to_have_attribute("aria-pressed", "true")
+        p.reload()
+        p.get_by_role("button", name="Afficher la présentation").click()
+        expect(p.locator(".hero h2")).to_be_visible()
+        self.assertIsNone(p.evaluate("localStorage.getItem('mi-hero')"))
+
+    def test_colonne_des_parametres(self):
+        for width in (1300, 360):
+            p = self.open(width=width)
+            p.click("#settings")
+            expect(p.locator("#setclose")).to_be_focused()
+            p.click("#herosw [data-v=off]")
+            p.keyboard.press("Escape")
+            expect(p.locator("#setmenu")).to_be_hidden()
+            expect(p.locator("#settings")).to_be_focused()
+            expect(p.locator(".hero h2")).to_be_hidden()
+            p.reload()
+            expect(p.locator(".hero h2")).to_be_hidden()
+            p.click("#settings")
+            expect(p.locator("#setver")).to_have_text(re.compile(r"^Version \d+\.\d+\.\d+$"))
+            p.click(".setfoot a")
+            expect(p.locator(".ph h2")).to_have_text("À propos")
+            expect(p.locator("#setmenu")).to_be_hidden()
+            self.assertFalse(p.evaluate("document.querySelector('header').inert"))
+
+    def test_langues_et_theme(self):
+        p = self.open(REQ, locale="en-GB")
+        expect(p.locator(".ph h2")).to_have_text("Requiem in D minor")
+        expect(p.locator(".lab")).to_have_text("Classical")
+        p.click("#settings")
+        p.click("#langsw [data-v=es]")
+        expect(p.locator(".ph h2")).to_have_text("Réquiem en re menor")
+        p.click("#themesw [data-v=dark]")
+        p.reload()
+        self.assertEqual(p.evaluate("[document.documentElement.lang, document.documentElement.dataset.theme]"), ["es", "dark"])
+
+    def test_ecoute(self):
+        p = self.open(REQ)
+        p.click(".rec li:first-child .ls")
+        a = p.locator("#lsmenu a", has_text="Deezer")
+        self.assertTrue(a.get_attribute("href").startswith("https://www.deezer.com/search/Mozart%20Requiem"))
+        p.evaluate("document.querySelector('#lsmenu a[data-s=deezer]').removeAttribute('href')")
+        a.click()
+        expect(p.locator(".rec .acts a").first).to_have_text("Deezer")
+
+    def test_ordre_des_tuiles(self):
+        p = self.open()
+        noms = "[...document.querySelectorAll('.tile h3')].map(h => h.firstChild.textContent.trim())"
+        # effectif par défaut : toutes les formations y sont classées
+        self.assertEqual(p.evaluate("DB.families.filter(f => !BY_SIZE.includes(f.id)).length"), 0)
+        n = p.evaluate(noms)
+        self.assertEqual((n[0], n[-1]), ("Opéra", "Instruments seuls"))
+        p.click("#homesort")
+        expect(p.locator("#homesort")).to_have_text("Par œuvres")
+        expect(p.locator("#homesort")).to_have_attribute("title", "Changer l’ordre : Par effectif")
+        expect(p.locator("#homesort")).to_be_focused()
+        c = p.evaluate("[...document.querySelectorAll('.tile > div small')].map(e => +e.textContent.match(/(\\d+) œuvres?$/)[1])")
+        self.assertEqual(c, sorted(c, reverse=True))
+        p.click("#homeby [data-v=era]")
+        self.assertEqual(p.evaluate(noms)[0], "Moyen Âge")
+        p.click("#homesort")
+        self.assertEqual(p.evaluate(noms)[::6], ["Contemporain", "Moyen Âge"])
+        h = p.evaluate("[...document.querySelectorAll('.tiles > div')].map(c => c.offsetHeight)")
+        self.assertLess(max(h) / min(h), 1.35, h)
+        p.locator(".tile li a").first.click()
+        p.go_back()  # rangement et ordre gardés au retour
+        self.assertEqual(p.evaluate(noms)[0], "Contemporain")
+        p.click("#homeby [data-v=family]")
+        expect(p.locator("#homesort")).to_have_text("Par œuvres")
+
+    def test_onglets_de_l_accueil(self):
+        for lang in ("fr-FR", "en-GB", "es-ES"):
+            for width in (1400, 390, 360):
+                p = self.open(locale=lang, width=width)
+                boite = "(() => { const r = document.querySelector('.tabs').getBoundingClientRect(); return [r.left, r.width, r.height]; })()"
+                avant = p.evaluate(boite)
+                for clic in ("#homesort", "#homeby [data-v=era]", "#homesort"):
+                    p.click(clic)
+                    self.assertEqual(p.evaluate(boite), avant, (lang, width))
+                    self.assertTrue(p.evaluate("document.querySelector('#homeby').getBoundingClientRect().right + 6 <= document.querySelector('#homesort').getBoundingClientRect().left"), (lang, width))
+                    self.assertEqual(p.evaluate("document.documentElement.scrollWidth - innerWidth"), 0, (lang, width))
+
+    def test_lien_wikipedia(self):
+        for lang, url, titre in (("fr-FR", "https://fr.wikipedia.org/wiki/John_Adams_(compositeur)", "John Adams (compositeur)"), ("en-GB", "https://en.wikipedia.org/wiki/John_Adams_(composer)", "John Adams (composer)")):
+            p = self.open("/composer/john-adams/", locale=lang)
+            a = p.locator(".info a[href*='wikipedia.org']")
+            expect(a).to_have_attribute("href", url)
+            expect(a).to_have_text(titre)
+            expect(a).to_have_attribute("target", "_blank")
+        p = self.open("/composer/johann-paul-von-westhoff/", locale="es-ES")  # pas d'article en espagnol
+        expect(p.locator(".info dd").first).to_contain_text("(inglés)")
+        self.assertEqual(p.evaluate("DB.composers.filter(c => !c.wiki.en).map(c => c.name)"), [])
+
+    def test_tri_des_compositeurs(self):
+        p = self.open("/composers/")
+        noms = "[...document.querySelectorAll('.cl li:not([hidden]) a')].map(a => a.textContent.trim())"
+        epoques = "[...document.querySelectorAll('.w h3')].map(h => h.textContent)"
+        self.assertEqual(p.evaluate(noms)[0], "Kassia")
+        # le bloc insécable (dernier mot et icône) garde l'aspect du nom
+        self.assertTrue(p.evaluate("[...document.querySelectorAll('.cl .nb')].every(n => ['color', 'fontSize', 'fontWeight'].every(k => getComputedStyle(n)[k] === getComputedStyle(n.parentElement)[k]))"))
+        e = p.evaluate(epoques)
+        p.click("#peoplesort")
+        expect(p.locator("#peoplesort")).to_have_text("Plus récents d’abord")
+        expect(p.locator("#peoplesort")).to_be_focused()
+        self.assertEqual(p.evaluate(epoques), e[::-1])
+        n = p.evaluate("[...document.querySelector('.cl').querySelectorAll('li a')].map(a => DB.composers.find(c => c.name === a.textContent.trim()).born)")
+        self.assertEqual(n, sorted(n, reverse=True))
+        p.locator(".cl a").first.click()
+        p.go_back()
+        self.assertEqual(p.evaluate(epoques), e[::-1])
+
+    def test_rangement_par_epoque(self):
+        p = self.open()
+        p.click("#homeby [data-v=era]")
+        self.assertEqual(p.locator(".tile .yrs").all_text_contents()[2:4], ["(1600-1750)", "(1750-1820)"])
+        expect(p.locator(".tile .yrs").last).to_have_text("(depuis 1945)")
+        cols = "[...document.querySelectorAll('.tiles > div')].map(c => [...c.querySelectorAll('h3')].map(h => h.firstChild.textContent.trim()))"
+        # 7 tuiles : des colonnes de 2, 2 et 3, jamais une tuile seule, dans l'ordre et de hauteurs proches
+        got = p.evaluate(cols)
+        self.assertEqual(sum(got, []), ["Moyen Âge", "Renaissance", "Baroque", "Classique", "Romantique", "Moderne", "Contemporain"])
+        self.assertEqual(sorted(len(c) for c in got), [2, 2, 3])
+        h = p.evaluate("[...document.querySelectorAll('.tiles > div')].map(c => c.offsetHeight)")
+        self.assertLess(max(h) / min(h), 1.25, h)
+        expect(p.locator(".tile > div > svg")).to_have_count(7)
+        p.set_viewport_size({"width": 1000, "height": 900})
+        expect(p.locator(".tiles > div")).to_have_count(2)
+        self.assertEqual(sorted(len(c) for c in p.evaluate(cols)), [3, 4])
+        p.click("#homeby [data-v=family]")
+        expect(p.locator(".tile > div > svg")).to_have_count(9)
+
+    def test_filtre_sur_la_page_en_cours(self):
+        p = self.open("/repertoire/romantic-piano-trio/")
+        total = p.locator(".wl li").count()
+        p.check("#f-women")  # la page reste, sa liste se réduit
+        expect(p).to_have_url(re.compile(r"/repertoire/romantic-piano-trio/\?women=1$"))
+        self.assertEqual(p.locator(".wl .d b").all_text_contents(), ["Clara Schumann", "Fanny Mendelssohn"])
+        expect(p.locator(".ph .by")).to_have_text(f"2/{total} avec les filtres")
+        p.click(".crumb a:text('Musique de chambre')")
+        expect(p).to_have_url(re.compile(r"/family/chamber-music/\?women=1$"))
+        self.assertLessEqual(set(p.locator(".wl .d b").all_text_contents()), set(p.evaluate("DB.composers.filter(c => c.comp === 'f').map(c => c.name)")))
+        p.click(".brand a")  # le nom du site réinitialise
+        expect(p.locator(".tile")).to_have_count(9)
+
+    def test_afficher_plus(self):
+        p = self.open()
+        b = p.locator(".tile .all").first
+        expect(p.locator(".tile").first.locator("li:visible")).to_have_count(6)
+        self.assertRegex(b.text_content(), r"^Afficher plus \(\d+ répertoires\)$")
+        b.click()
+        expect(b).to_have_text("Réduire")
+        n = p.locator(".tile").first.locator("li:visible").count()
+        self.assertEqual(n, p.evaluate("F.opera.subs.length"))
+        p.locator(".tile").first.locator("li a").last.click()
+        p.go_back()  # la liste dépliée le reste au retour
+        expect(p.locator(".tile").first.locator("li:visible")).to_have_count(n)
+        # jamais « Afficher plus » pour un seul élément
+        self.assertFalse(p.evaluate("[...document.querySelectorAll('.all[aria-expanded=false]')].some(b => b.previousElementSibling.querySelectorAll(':scope > [hidden]').length < 2)"))
+
+    def test_colonnes_alignees(self):
+        for lang in ("fr-FR", "en-GB", "es-ES"):
+            p = self.open("/family/opera/", locale=lang)
+            x = p.evaluate("[...document.querySelectorAll('.wl .tag.start')].filter(e => e.offsetParent).map(e => Math.round(e.getBoundingClientRect().left))")
+            self.assertEqual(len(set(x)), 1)
+            self.assertTrue(p.evaluate("[...document.querySelectorAll('.wl .st')].every(e => e.scrollWidth <= e.clientWidth)"), lang)
+            # dernière ligne visible sans trait
+            self.assertEqual(p.evaluate("[...new Set([...document.querySelectorAll('.wl')].map(u => getComputedStyle([...u.children].filter(l => !l.hidden).at(-1)).borderBottomWidth))]"), ["0px"])
+
+    def test_date_approximative(self):
+        p = self.open("/composer/josquin-des-prez/")
+        expect(p.locator(".info")).to_contain_text("v. 1450 - 1521")
+
+    def test_entete_comme_le_site_principal(self):
+        p = self.open()
+        box = p.evaluate("(() => { const r = s => document.querySelector(s).getBoundingClientRect(); const b = r('.brand a'); return [r('header').height, r('#q').height, r('#rnd').height, (b.left + b.right) / 2, r('#q').left]; })()")
+        self.assertEqual(box[:3], [85, 44, 44])
+        self.assertAlmostEqual(box[3], 140, delta=1.5)  # logo et nom centrés sur la colonne des filtres
+        self.assertEqual(box[4], 292)
+        p.set_viewport_size({"width": 1240, "height": 900})  # écran moyen : tous les boutons perdent leur texte
+        self.assertEqual(p.evaluate("[...document.querySelectorAll('header > .btn')].filter(b => b.offsetWidth).map(b => b.offsetWidth)"), [44] * 4)
+        p.keyboard.press("/")
+        expect(p.locator("#q")).to_be_focused()
+        expect(p.locator(".search kbd")).to_be_hidden()
+
+    def test_colonne_des_filtres_repliable(self):
+        p = self.open()
+        p.click("#burger")
+        expect(p.locator(".side-main")).to_be_hidden()
+        p.wait_for_function("document.querySelector('#side').offsetWidth === 68")
+        p.reload()
+        expect(p.locator("#burger")).to_have_attribute("aria-expanded", "false")
+        p.get_by_role("button", name="Afficher les filtres").click()
+        expect(p.locator("#reset")).to_be_visible()
+
+    def test_pied_de_page(self):
+        for width in (1300, 360):
+            p = self.open("/rien/", width=width)  # page courte
+            expect(p.locator(".foot > div")).to_have_text("Made with ♥ and Claude Code")
+            self.assertEqual(p.locator(".foot-nav a").all_text_contents(), ["À propos", "Compositeurs", "Carte", "API", "GitHub", "Musica Incognita"])
+            self.assertEqual(p.locator(".foot-nav a").nth(4).get_attribute("href"), "https://github.com/Musica-Incognita/musica-incognita-classical")
+            self.assertEqual(p.evaluate("new Set([...document.querySelectorAll('.foot-nav a')].map(a => a.offsetTop)).size"), 1)
+            self.assertEqual(p.evaluate("Math.round(document.querySelector('.foot').getBoundingClientRect().bottom)"), 900)  # en bas d'une page courte
+            self.assertEqual(p.evaluate("document.documentElement.scrollWidth - innerWidth"), 0)
+
+    def test_filtres_actifs_et_recherche_groupee(self):
+        p = self.open(REQ + "?era=classical")
+        expect(p.locator(".body > .filt")).to_contain_text("Filtres actifs - Classique")
+        p.click("#clearf")
+        expect(p.locator(".filt")).to_have_count(0)
+        expect(p).to_have_url(self.base + REQ)
+        p = self.open("/?country=FR")
+        expect(p.locator(".filt")).to_have_count(0)
+        expect(p.locator(".ph .by")).to_contain_text("France - ")
+        n = [int(t.split()[0]) for t in p.locator(".ffam > summary > span").all_text_contents()]
+        self.assertEqual(n, sorted(n, reverse=True))
+        self.assertEqual(sum(n), p.evaluate("DB.works.filter(w => C[w.composer].country === 'FR').length"))
+        second = p.locator(".ffam").first.locator(".fres").nth(1)
+        expect(second.locator(".wl")).to_be_hidden()
+        second.locator("summary > span").click()
+        second.locator(".wl a").first.click()
+        p.go_back()
+        expect(p.locator(".ffam").first.locator(".fres").nth(1).locator(".wl")).to_be_visible()
+
+    def test_remonter_en_haut(self):
+        for width in (1300, 390):
+            p = self.open(width=width)
+            expect(p.locator("#totop")).to_be_hidden()
+            p.evaluate("scrollTo(0, 1500)")
+            p.click("#totop")
+            p.wait_for_function("scrollY === 0")
+            expect(p.locator("#totop")).to_be_hidden()
+
+    def test_copier(self):
+        p = self.open(REQ)
+        p.context.grant_permissions(["clipboard-read", "clipboard-write"])
+        p.locator(".rec [data-copy]").first.click()
+        expect(p.locator(".rec [data-copy]").first).to_have_attribute("title", "Copié")
+        self.assertEqual(p.evaluate("navigator.clipboard.readText()"), "Mozart Requiem in d minor John Eliot Gardiner")
+
+    def test_menu_ecouter_comme_le_site_principal(self):
+        p = self.open(REQ)
+        b, menu = p.locator(".rec .ls").first, p.locator("#lsmenu")
+        b.click()
+        expect(b).to_have_attribute("aria-expanded", "true")
+        b.click()  # second clic : fermé, pas rouvert
+        expect(menu).to_be_hidden()
+        expect(b).to_have_attribute("aria-expanded", "false")
+        b.focus()
+        p.keyboard.press("Enter")
+        expect(p.locator("#lsmenu a").first).to_be_focused()
+        p.keyboard.press("Escape")
+        expect(menu).to_be_hidden()
+        expect(b).to_be_focused()
+
+    def test_ecouter_dans_les_listes(self):
+        for width in (1400, 390):
+            p = self.open("/family/opera/", width=width)
+            self.assertEqual(p.locator(".wl .ls").count(), p.locator(".wl li").count())
+            expect(p.locator(".wl .ls").first).to_have_accessible_name("Écouter")
+            p.locator(".wl .ls").first.click()  # ouvre le menu, pas la page de l'œuvre
+            expect(p.locator("#lsmenu")).to_be_visible()
+            p.locator("#lsmenu a").first.focus()
+            p.keyboard.press("Escape")
+            p.locator(".wl li").first.click(position={"x": 60, "y": 40})  # le reste de la ligne mène à l'œuvre
+            expect(p).to_have_url(re.compile("/work/"))
+
+    def test_arbre_des_repertoires(self):
+        p = self.open("/repertoire/romantic-piano-trio/")
+        expect(p.locator("#fold-rep")).not_to_have_attribute("open", "")  # sections repliées au départ
+        p.click("#fold-rep > summary")
+        expect(p.locator("#tree details[open]")).to_have_count(1)
+        expect(p.locator("#tree .cur")).to_contain_text("Trio avec piano romantique")
+        p = self.open()
+        p.click("#fold-rep > summary")
+        p.click("#tree [data-family=opera]")
+        expect(p).to_have_url(re.compile(r"\?repertoire=[a-z0-9,-]+$"))
+        expect(p.locator(".ph .by")).to_contain_text("Opéra - ")
+        expect(p.locator(".ffam")).to_have_count(1)
+        expect(p.locator("#tree [data-family=opera]")).to_be_focused()
+        n = p.evaluate("F.opera.subs.length")
+        expect(p.locator("#fold-rep .fold-n")).to_have_text(str(n))
+        p.locator("#tree details[data-f=opera] > summary .cnt").click()
+        p.locator("#tree details[data-f=opera] [data-sub]").first.click()
+        self.assertTrue(p.evaluate("document.querySelector('#tree [data-family=opera]').indeterminate"))
+        p.reload()
+        expect(p.locator("#fold-rep .fold-n")).to_have_text(str(n - 1))
+        expect(p.locator("#reset")).to_be_enabled()
+
+    def test_pastilles_sur_trois_lignes(self):
+        for width in (1400, 390):
+            p = self.open("/composer/clara-schumann/", width=width)
+            rows = "new Set([...document.querySelectorAll('.pills li')].filter(l => !l.hidden).map(l => l.offsetTop)).size"
+            self.assertLessEqual(p.evaluate(rows), 3)
+            if p.locator(".pills + .all").count():
+                self.assertGreater(p.evaluate("document.querySelectorAll('.pills [hidden]').length"), 1)
+                p.click(".pills + .all")
+                self.assertEqual(p.evaluate("document.querySelectorAll('.pills [hidden]').length"), 0)
+
+    def test_carte_du_monde(self):
+        p = self.open()
+        p.click("#mapbtn")
+        expect(p).to_have_url(self.base + "/map/")
+        expect(p.locator("#mapbtn")).to_have_attribute("aria-current", "page")
+        p.wait_for_selector(".map [data-c=FR]")
+        self.assertEqual(p.evaluate("[...document.querySelectorAll('.map .l6')].map(e => e.dataset.c).sort()"), ["DE", "FR", "IT"])  # dernier niveau : 20 et plus
+        p.locator(".map [data-c=FR]").focus()
+        expect(p.locator(".map .tip")).to_contain_text("France · 49 compositeurs")
+        p.keyboard.press("Enter")
+        expect(p).to_have_url(re.compile(r"/map/\?country=FR$"))
+        expect(p.locator("#ms-country .sel > span")).to_have_count(1)
+        expect(p.locator(".w h3").first).to_contain_text("France")
+        p.keyboard.press("Enter")
+        expect(p.locator("#ms-country .sel > span")).to_have_count(0)
+        p.click("[data-pick=IT]")
+        expect(p.locator(".map .on")).to_have_count(1)
+        p.click("[data-rnd-country]")
+        self.assertNotIn("country=IT", p.url)
+
+    def test_precedent_rend_le_focus_au_titre(self):
+        p = self.open()
+        p.click(".tile h3 a")
+        expect(p.locator(".ph h2")).to_be_focused()
+        p.click(".jump a")
+        p.go_back()
+        expect(p.locator(".ph h2")).to_be_focused()
+
+    def test_theme_et_barre_du_navigateur(self):
+        p = self.open()
+        c = "[...document.querySelectorAll('meta[name=theme-color]')].map(m => m.content)"
+        clair, sombre = p.evaluate(c)
+        p.click("#settings")
+        p.click("#themesw [data-v=dark]")
+        self.assertEqual(p.evaluate(c), [sombre, sombre])
+        p.click("#themesw [data-v=auto]")
+        self.assertEqual(p.evaluate(c), [clair, sombre])
+
+    def test_page_api(self):
+        p = self.open("/api/")
+        self.assertEqual(self.status, 200)
+        for u in p.eval_on_selector_all(".wt a", "l => l.map(a => a.href)"):
+            self.assertIn("id" if "index" not in u else "version", p.request.get(u).json(), u)
+        p.click(".wt a")  # un fichier JSON s'ouvre, sans passer par l'application
+        expect(p).to_have_url(self.base + "/api/index.json")
+
+    def test_mobile_bandeaux_colles(self):
+        p = self.open("/repertoire/romantic-piano-trio/", width=390)
+        self.assertLess(*p.evaluate("['.info', '.wl'].map(s => document.querySelector(s).getBoundingClientRect().top)"))  # informations au-dessus des œuvres
+        p.evaluate("scrollTo(0, 600)")
+        self.assertEqual(*p.evaluate("[document.querySelector('header').getBoundingClientRect().bottom, document.querySelector('.ph').getBoundingClientRect().top]"))
+        p = self.open("/", width=390)
+        p.evaluate("scrollTo(0, 900)")
+        expect(p.locator("#hero-tgl")).to_have_attribute("aria-expanded", "false")
+        self.assertEqual(*p.evaluate("[document.querySelector('header').getBoundingClientRect().bottom, document.querySelector('.figs-w').getBoundingClientRect().top]"))
+        p.click("#hero-tgl")
+        p.wait_for_function("scrollY === 0")
+        expect(p.locator("#hero-tgl")).to_have_attribute("aria-expanded", "true")
+        self.assertIsNone(p.evaluate("localStorage.getItem('mi-hero')"))
+        p.focus("#q")  # recherche : elle prend la place du nom
+        p.wait_for_function("document.querySelector('.search').offsetWidth > 300")
+
+    def test_mobile(self):
+        p = self.open("/", width=360)
+        self.assertEqual(p.evaluate("document.documentElement.scrollWidth - innerWidth"), 0)
+        p.click("#menu")
+        p.check("#f-start")
+        p.click("#sideclose")
+        expect(p.locator("#side")).to_be_hidden()
+        expect(p.locator(".badge")).to_have_text("1")
+        self.assertGreater(p.locator(".wl li").count(), 6)
+
+
+if __name__ == "__main__":
+    unittest.main()
