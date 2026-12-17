@@ -24,13 +24,13 @@ def main():
                 g.close()
             for n in (32, 192, 512):
                 shot(f"logo-{n}.png", n, n, "transparent", f'<img src="logo.svg" width="{n}" height="{n}">')
-            shot("apple-touch-icon.png", 180, 180, "#fffdf8", '<img src="logo.svg" width="155">')  # fond opaque : iOS
+            shot("../apple-touch-icon.png", 180, 180, "#fffdf8", '<img src="logo.svg" width="155">')  # fond opaque : iOS
             shot("icon-maskable-512.png", 512, 512, "#fffdf8", '<img src="logo.svg" width="368">')  # disque dans la zone sûre : Android
             shot("og.png", 1200, 630, "#f8f1e4", OG)
         finally:
             tmp.unlink(missing_ok=True)
             b.close()
-    print("src/static/assets/ : logo-32/192/512.png, apple-touch-icon.png, icon-maskable-512.png, og.png")
+    print("src/static/ : apple-touch-icon.png ; assets/ : logo-32/192/512.png, icon-maskable-512.png, og.png")
 
 
 if __name__ == "__main__":

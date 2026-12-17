@@ -2,7 +2,6 @@
 Lancé par scripts/build.py, qui construit les deux sites et donne le numéro de version ; seul, il ne refait que /classical/.
 Rapide, sans réseau. Une erreur dans les données arrête la construction avec le fichier et la ligne."""
 import hashlib
-import html
 import json
 import re
 import shutil
@@ -11,7 +10,9 @@ import unicodedata
 from collections import Counter
 from pathlib import Path
 
+sys.path.append(str(Path(__file__).resolve().parents[2] / "scripts"))  # à la fin : build et api restent ceux du site classique
 import api
+import common  # scripts/common.py : gabarit et style communs aux deux sites
 import titles
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -23,6 +24,7 @@ ERAS = ["medieval", "renaissance", "baroque", "classical", "romantic", "modern",
 WORK_LIMIT = 29  # œuvres par répertoire : un plafond, pas une cible (une dizaine), comme sur le site principal
 COMPOSER_AIM, COMPOSER_LIMIT = 10, 12  # œuvres par compositeur ou compositrice sur tout le site : environ 10 (signalé au-delà), jamais plus de 12
 LANGS = {"en": "English", "es": "Español", "fr": "Français"}  # en : langue par défaut
+OG_IMAGE = (f"{SITE_URL}/assets/og.png", "Musica Incognita Classical")
 
 
 class SeedError(Exception):
@@ -272,15 +274,23 @@ def js(v):
     return json.dumps(v, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
 
 
+def ui_texts(code, own):
+    """Textes de l'interface : ceux du site principal (src/i18n/), complétés ou remplacés par ceux du site classique (classical/src/i18n/)."""
+    main = json.loads((MAIN / "i18n" / f"{code}.json").read_text("utf-8"))
+    return {**{k: v for k, v in main.items() if k != "_lang"}, **own}
+
+
 def write_site(db, i18n, version):
     shutil.rmtree(SITE, ignore_errors=True)
     shutil.copytree(ROOT / "src/static", SITE)
     assets = SITE / "assets"
     (assets / "i18n").mkdir()
-    out = {"app.css": (ROOT / "src/style.css").read_text("utf-8"), "app.js": (ROOT / "src/app.js").read_text("utf-8"), "db.js": f"window.MI_DB={js(db)};"}
-    ui = {c: json.loads((ROOT / "src/i18n" / f"{c}.json").read_text("utf-8")) for c in LANGS}
+    # style commun, puis celui des pages, encore propre à ce site
+    out = {"app.css": common.style(True) + (ROOT / "src/style.css").read_text("utf-8"), "app.js": (ROOT / "src/app.js").read_text("utf-8"), "db.js": f"window.MI_DB={js(db)};"}
+    own = {c: json.loads((ROOT / "src/i18n" / f"{c}.json").read_text("utf-8")) for c in LANGS}
+    ui = {c: ui_texts(c, own[c]) for c in LANGS}
     for c in LANGS:
-        if diff := set(ui["en"]) ^ set(ui[c]):
+        if diff := set(own["en"]) ^ set(own[c]):
             raise SeedError(f"src/i18n/{c}.json : clés en trop ou manquantes : {', '.join(sorted(diff))}")
         out[f"i18n/{c}.js"] = f"(window.MI_I18N??={{}}).{c}={js({'ui': ui[c], 'data': i18n[c]})};"
     ver = {}
@@ -290,17 +300,16 @@ def write_site(db, i18n, version):
     boot = {"base": BASE, "version": version, "def": "en", "db": ver["db.js"], "app": ver["app.js"],
             "world": f"/assets/world.js?v={hashlib.sha1((MAIN / 'static/assets/world.js').read_bytes()).hexdigest()[:8]}",  # même adresse que le site principal : un seul téléchargement
             "langs": {c: {"name": n, "src": ver[f"i18n/{c}.js"]} for c, n in LANGS.items()}}
-    page = ((ROOT / "src/index.html").read_text("utf-8").replace("/*__CSS__*/", ver["app.css"]).replace("/*__BOOT__*/", js(boot))
-            .replace("/*__LANGJS__*/", (MAIN / "lang.js").read_text("utf-8")).replace("__BASE__", BASE).replace("__SITE__", SITE_URL))
+    tpl = common.template(True, ui["en"], "en", {c: ui[c]["locale"] for c in LANGS}, ver["app.css"], boot)
     n = 0
-    for path, title, desc in [*pages(db, i18n["en"]), ("404.html", "Page not found", "")]:
+    for path, title, desc in pages(db, i18n["en"]):
         full = (title + " - " if title else "") + "Musica Incognita Classical"
-        text = (page.replace("__TITLE__", html.escape(full)).replace("__DESC__", html.escape(desc))
-                .replace("__URL__", f"{SITE_URL}/{path + '/' if path else ''}"))
-        f = SITE / path if path == "404.html" else SITE / path / "index.html"
+        f = SITE / path / "index.html"
         f.parent.mkdir(parents=True, exist_ok=True)
-        f.write_text(text, "utf-8")
+        f.write_text(common.fill_page(tpl, full, full, desc, f"{SITE_URL}/{path + '/' if path else ''}", OG_IMAGE), "utf-8")
         n += 1
+    title = ui["en"]["page.not_found"]
+    (SITE / "404.html").write_text(common.fill_404(tpl, f"{title} - Musica Incognita Classical", title, ui["en"]["page.not_found_explain"], OG_IMAGE), "utf-8")
     api.write(SITE / "api", db, i18n, SITE_URL)
     return n
 

@@ -20,8 +20,9 @@ http://127.0.0.1:8000/classical/. Thème, langue et service d'écoute sont commu
 
 ## Interface
 
-Mêmes règles d'affichage que le site principal (son système de design : [docs/design-system/](../docs/design-system/README.fr.md)), aux couleurs de ce site. Une règle qui change là-bas est à
-reporter ici. Différences voulues : un filet uni, de la couleur de la formation ou bordeaux, remplace le filet multicolore, le dégradé des champs va du bordeaux au beige, les œuvres restent en lignes (pas en fiches) sur mobile.
+Mêmes règles d'affichage que le site principal (son système de design : [docs/design-system/](../docs/design-system/README.fr.md)), aux couleurs de ce site. Le gabarit des pages,
+l'en-tête, la colonne des filtres, les paramètres, les boutons et les champs sont ceux du site principal (`src/index.html`, `src/style.css`, variables sous `:root.classical`) ; les pages
+elles-mêmes ont encore leur propre style (`src/style.css` d'ici) : une règle qui change sur le site principal est à reporter. Différences voulues : un filet uni, de la couleur de la formation ou bordeaux, remplace le filet multicolore, le dégradé des champs va du bordeaux au beige, les œuvres restent en lignes (pas en fiches) sur mobile.
 
 Aussi différents, à cause des données : pas de classement des albums (la liste des compositeurs en tient lieu dans l'en-tête), filtres par époque, durée et répertoire, bouton « Écouter » réduit à
 son icône dans les listes étroites. La carte du monde (`/map/`) reprend le code du site principal. Son fond (`world.js`), le choix de la langue (`lang.js`) et les polices, sauf Pinyon Script, sont les fichiers du site principal (`src/` à la racine).

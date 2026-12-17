@@ -25,7 +25,7 @@ while (w.nextNode()) { const e = w.currentNode.parentElement;
   if (k < (t >= 24 || t >= 18.66 && s.fontWeight >= 700 ? 3 : 4.5)) r.set(nom(e).split(' «')[0] + ' ' + k.toFixed(2), nom(e)); }
 return [...r].slice(0, 8);""", "texte illisible"),
     ("""
-return [...document.querySelectorAll('.btn:not(#hero-tgl), .tag, .pills li, .ms .sel > span, .sw, .fold-n:not(:empty), kbd, code, .filt')].filter(e => visible(e) && !e.closest('pre'))
+return [...document.querySelectorAll('.btn:not(#hero-tgl), .tag, .pills li, .ms .sel > span, .lsw, .fold-n:not(:empty), kbd, code, .filt')].filter(e => visible(e) && !e.closest('pre'))
   .filter(e => !ressort(e, e.parentElement)).map(nom).slice(0, 8);""", "ton sur ton"),
     ("""
 return [...document.querySelectorAll('#q, .ms > input')].filter(visible).map(e => [nom(e), ratio(rgba(getComputedStyle(e).borderTopColor), fond(e.parentElement))]).filter(x => x[1] < 3);""", "contour des champs"),

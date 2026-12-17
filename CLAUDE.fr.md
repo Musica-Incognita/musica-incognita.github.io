@@ -36,9 +36,13 @@ référence) et en français (`X.fr.md`), ce fichier et les skills compris (voir
   à la racine font de même et ouvrent le navigateur (`serve --open`). Scripts classiques,
   base intégrée à `assets/db.js`.
 - Site de musique classique : `classical/` (depuis la version 4 ; `classical/README.fr.md`), servi sous `/classical/`. `scripts/build.py` construit toujours
-  les deux sites, avec un seul numéro de version ; `check.py` teste les deux. Il a encore ses propres `src/`, `data/`, `scripts/` et `tests/` : à
-  fusionner peu à peu en une seule application, où un booléen `isClassical` choisit le style et les quelques différences (choix de l'utilisateur).
-  D'ici là, une correction qui concerne les deux sites se fait dans les deux. GitHub Pages ne sert que la `404.html` de la racine : sous `/classical/`, elle affiche celle du site classique.
+  les deux sites, avec un seul numéro de version ; `check.py` teste les deux. Ils fusionnent peu à peu en une seule application, où un
+  booléen `isClassical` choisit le style et les quelques différences (choix de l'utilisateur). Déjà communs : le gabarit des pages (`src/index.html`) et
+  l'en-tête, la colonne des filtres, les paramètres, les boutons et les champs de `src/style.css`, par `scripts/common.py` (`is_classical`) :
+  `<html class="classical">` redéfinit les variables (`:root.classical`), et un passage propre à un seul site est balisé
+  `<!--[main]-->…<!--[/main]-->` ou `<!--[classical]-->…` (`/*[main]*/…/*[/main]*/` en CSS). Textes de l'interface : ceux du site principal
+  (`src/i18n/`), complétés ou remplacés par `classical/src/i18n/`. Encore séparés : le code (`classical/src/app.js`), le style des pages
+  (`classical/src/style.css`), `data/`, `scripts/` et `tests/` ; une correction qui y concerne les deux sites se fait dans les deux. GitHub Pages ne sert que la `404.html` de la racine : sous `/classical/`, elle affiche celle du site classique.
 - Carte du monde (`#/map`, `mapPage()` / `buildMap()` dans `src/app.js`) : fond `src/static/assets/world.js`
   (`window.MI_WORLD`, versionné) écrit par `scripts/worldmap.py` depuis Natural Earth 50m (domaine public, cache
   `data/cache/raw/naturalearth/` hors git), projection Equal Earth, Antarctique retiré, micro-États en points. À relancer
@@ -151,7 +155,7 @@ ne pas oublier :
 - Icônes de composition en SVG (`ICO`), pas en caractères Unicode (alignement).
 - Drapeaux : emoji de pays dessinés par la police `src/static/assets/fonts/TwemojiCountryFlags.woff2` (Twemoji, CC BY 4.0, crédit
   dans un commentaire HTML et le README, pas dans le pied de page), chargée par le `@font-face` de `src/style.css`
-  (`url(fonts/…)`, relatif à `assets/app.css`). `countryF(c)` renvoie
+  (`url(/assets/fonts/…)`, les mêmes pour les deux sites). `countryF(c)` renvoie
   le HTML drapeau + nom.
 - Langues (détail et ajout d'une langue : `docs/languages.fr.md`) : tout texte d'interface passe par `T('clé')` ou
   `T('clé', { variables })`, textes dans `src/i18n/<code>.json` (une langue par fichier, pluriels CLDR, phrases entières,

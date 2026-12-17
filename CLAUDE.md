@@ -36,9 +36,13 @@ reference) and in French (`X.fr.md`), this file and the skills included (see “
   at the root do the same and open the browser (`serve --open`). Classic scripts,
   database built into `assets/db.js`.
 - Classical music site: `classical/` (since version 4; `classical/README.md`), served under `/classical/`. `scripts/build.py` always builds
-  both sites, with one version number; `check.py` tests both. It still has its own `src/`, `data/`, `scripts/` and `tests/`: they are to be
-  merged step by step into a single application, where an `isClassical` boolean picks the style and the few differences (the user's choice).
-  Until then, a fix that concerns both sites is made in both. GitHub Pages serves only the root `404.html`: under `/classical/`, it displays the classical site's.
+  both sites, with one version number; `check.py` tests both. They are being merged step by step into a single application, where an
+  `isClassical` boolean picks the style and the few differences (the user's choice). Already shared: the page template (`src/index.html`) and the
+  header, filter column, settings, buttons and fields of `src/style.css`, through `scripts/common.py` (`is_classical`): `<html class="classical">`
+  redefines the variables (`:root.classical`), and a passage for one site only is tagged `<!--[main]-->…<!--[/main]-->` or
+  `<!--[classical]-->…` (`/*[main]*/…/*[/main]*/` in CSS). Interface texts: the main site's (`src/i18n/`), completed or replaced by
+  `classical/src/i18n/`. Still separate: the code (`classical/src/app.js`), the style of the pages (`classical/src/style.css`), `data/`,
+  `scripts/` and `tests/`; a fix there that concerns both sites is made in both. GitHub Pages serves only the root `404.html`: under `/classical/`, it displays the classical site's.
 - World map (`#/map`, `mapPage()` / `buildMap()` in `src/app.js`): background `src/static/assets/world.js`
   (`window.MI_WORLD`, versioned) written by `scripts/worldmap.py` from Natural Earth 50m (public domain, cache
   `data/cache/raw/naturalearth/` not in git), Equal Earth projection, Antarctica removed, micro-states as dots. To be run again
@@ -149,7 +153,7 @@ where the artists come from, supporting files, procedures). Rules not to forget:
 - Composition icons as SVG (`ICO`), not as Unicode characters (alignment).
 - Flags: country emoji drawn by the font `src/static/assets/fonts/TwemojiCountryFlags.woff2` (Twemoji, CC BY 4.0, credited
   in an HTML comment and the README, not in the footer), loaded by the `@font-face` in `src/style.css`
-  (`url(fonts/…)`, relative to `assets/app.css`). `countryF(c)` returns
+  (`url(/assets/fonts/…)`, the same for both sites). `countryF(c)` returns
   the HTML flag + name.
 - Languages (details and adding a language: `docs/languages.md`): every interface text goes through `T('key')` or
   `T('key', { variables })`, texts in `src/i18n/<code>.json` (one language per file, CLDR plurals, whole sentences,

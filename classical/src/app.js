@@ -35,14 +35,15 @@ function applyLang() {
   DB.repertoires.forEach(s => { [s.name, s.desc] = D.repertoires[s.id] || s.src; });
   DB.works.forEach(w => { w.title = D.works[w.id] || w.src; w.versions.forEach((v, i) => { v[1] = D.versions[w.vsrc[i]] || w.vsrc[i]; }); });
   document.documentElement.lang = LANG;
-  $$('[data-t]').forEach(e => { e.textContent = T(e.dataset.t); });
-  [['title', 'tTitle'], ['aria-label', 'tAriaLabel'], ['placeholder', 'tPlaceholder']].forEach(([a, d]) => $$(`[data-t-${a}]`).forEach(e => e.setAttribute(a, T(e.dataset[d]))));
-  $('#listensel').innerHTML = `<option value="">${T('listen_ask')}</option>` + SERVICES.map(([id, n]) => `<option value="${id}">${n}</option>`).join('');
+  $$('[data-i18n]').forEach(e => { e.textContent = T(e.dataset.i18n); });
+  [['title', 'i18nTitle'], ['aria-label', 'i18nAriaLabel'], ['placeholder', 'i18nPlaceholder']].forEach(([a, d]) => $$(`[data-i18n-${a}]`).forEach(e => e.setAttribute(a, T(e.dataset[d]))));
+  $('#listensel').innerHTML = `<option value="">${T('listen.ask')}</option>` + SERVICES.map(([id, n]) => `<option value="${id}">${n}</option>`).join('');
   $('#listensel').value = service()?.[0] || '';
-  $('#setver').textContent = T('site_version', { v: BOOT.version });
+  $('#setver').textContent = T('header.version', { v: BOOT.version });
   press('#langsw', LANG); paintFilters(); buildIdx();
 }
-const press = (box, v) => $$(box + ' button').forEach(b => b.setAttribute('aria-pressed', b.dataset.v === v));
+// choix en cours d'un groupe de boutons : valeur en data-v, data-t (thème) ou data-l (langue)
+const press = (box, v) => $$(box + ' button').forEach(b => { const on = (b.dataset.v ?? b.dataset.t ?? b.dataset.l) === v; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
 const loadLang = l => window.MI_I18N[l] ? Promise.resolve() : new Promise((ok, ko) => {
   const e = document.createElement('script'); e.src = BOOT.langs[l].src; e.onload = ok; e.onerror = ko; document.head.append(e); });
 
@@ -93,7 +94,7 @@ const COPY = svg('<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 1
 function listen(w, r) {
   const t = w.id.slice(w.composer.length + 1).replace(/-/g, ' ').replace(/^./, c => c.toUpperCase()), q = encodeURIComponent(`${C[w.composer].short} ${t} ${P[r.p[0]].name}`), s = service();
   return `<span class="lsn" data-w="${w.id}" data-r="${w.recs.indexOf(r)}">` + (s ? `<a class="btn sm" target="_blank" rel="noopener" href="${s[2]}${q}" title="${esc(T('listen_on', { s: s[1] }))}">${PLAY}<span>${s[1]}</span></a>`
-    : `<button class="btn sm ls" type="button" data-q="${q}" aria-haspopup="menu" aria-expanded="false" aria-controls="lsmenu">${PLAY}<span>${T('listen')}</span></button>`)
+    : `<button class="btn sm ls" type="button" data-q="${q}" aria-haspopup="menu" aria-expanded="false" aria-controls="lsmenu">${PLAY}<span>${T('listen.listen')}</span></button>`)
     + `<button class="btn sm ic" type="button" data-copy="${esc(decodeURIComponent(q))}" title="${T('copy')}" aria-label="${T('copy')}">${COPY}</button></span>`;
 }
 document.addEventListener('click', async e => { const b = e.target.closest('[data-copy]'); if (!b) return;
@@ -101,7 +102,7 @@ document.addEventListener('click', async e => { const b = e.target.closest('[dat
   try { await navigator.clipboard.writeText(b.dataset.copy); } catch (x) {  // presse-papiers bloqué : ancienne commande du navigateur
     const t = Object.assign(document.createElement('textarea'), { value: b.dataset.copy, readOnly: true, className: 'offscreen' });
     document.body.append(t); t.select(); try { ok = document.execCommand('copy'); } catch (y) { ok = false; } t.remove(); b.focus(); }
-  b.innerHTML = ok ? OK : FAIL; b.title = T(ok ? 'copied' : 'copy_failed');
+  b.innerHTML = ok ? OK : FAIL; b.title = T(ok ? 'listen.copied' : 'copy_failed');
   clearTimeout(b.t); b.t = setTimeout(() => { b.innerHTML = COPY; b.title = T('copy'); }, 1500); });
 // liens d'écoute de la page et réglage redessinés après un changement de service, sans refaire la page
 const paintListen = () => { $$('.lsn').forEach(e => { const w = W[e.dataset.w]; e.outerHTML = listen(w, w.recs[e.dataset.r]); }); $('#listensel').value = service()?.[0] || ''; };
@@ -169,12 +170,12 @@ const moreText = (what, n) => T('more', { what: T('n.' + what, { n }) });
 function fold(cls, id, what, items, top) {
   const key = route() + '|' + id, cut = items.length > top + 1, open = opened.has(key);
   return `<ul${cls ? ` class="${cls}"` : ''}>${items.map((x, i) => cut && !open && i >= top ? x.replace('<li', '<li hidden') : x).join('')}</ul>`
-    + (cut ? `<button class="all" type="button" data-fold="${esc(key)}" data-what="${what}" data-top="${top}" aria-expanded="${open}">${open ? T('less') : moreText(what, items.length - top)}</button>` : '');
+    + (cut ? `<button class="all" type="button" data-fold="${esc(key)}" data-what="${what}" data-top="${top}" aria-expanded="${open}">${open ? T('common.show_less') : moreText(what, items.length - top)}</button>` : '');
 }
 document.addEventListener('click', e => { const b = e.target.closest('[data-fold]'); if (!b) return;
   const li = [...b.previousElementSibling.children], top = +b.dataset.top, open = b.getAttribute('aria-expanded') !== 'true';
   opened[open ? 'add' : 'delete'](b.dataset.fold); li.forEach((x, i) => { x.hidden = !open && i >= top; });
-  b.setAttribute('aria-expanded', open); b.textContent = open ? T('less') : moreText(b.dataset.what, li.length - top);
+  b.setAttribute('aria-expanded', open); b.textContent = open ? T('common.show_less') : moreText(b.dataset.what, li.length - top);
   if (!open) b.scrollIntoView({ block: 'nearest' }); });
 // pastilles repliées sur n lignes entières, recalculées quand la largeur ou les polices changent ; what vide : le reste est masqué, sans bouton
 const pillRows = (id, what, items, n = 3) => `<ul class="pills" data-rows="${n}" data-what="${what}" data-key="${esc(route() + '|' + id)}">${items.join('')}</ul>`;
@@ -190,20 +191,20 @@ function fitPills(ul) {
   if (!hide.length) { b?.remove(); return; }
   if (!b) { b = Object.assign(document.createElement('button'), { className: 'all', type: 'button' }); ul.after(b);
     b.onclick = () => { opened[opened.has(key) ? 'delete' : 'add'](key); fitPills(ul); if (!opened.has(key)) b.scrollIntoView({ block: 'nearest' }); }; }
-  b.setAttribute('aria-expanded', open); b.textContent = open ? T('less') : moreText(what, hide.length);
+  b.setAttribute('aria-expanded', open); b.textContent = open ? T('common.show_less') : moreText(what, hide.length);
 }
 document.fonts.addEventListener('loadingdone', () => $$('.pills[data-rows]').forEach(fitPills));
 const rows = (l, { id = 'l', top = TOP.page, ...o } = {}) => fold('wl', id, 'works', l.map(w => row(w, o)), top);
 // nombre d'œuvres d'une page : « 12 œuvres », ou « 3/12 avec les filtres »
-const count = (l, all, what = 'n.works') => l.length === all.length ? T(what, { n: all.length }) : T('shown', { shown: l.length, total: all.length });
+const count = (l, all, what = 'n.works') => l.length === all.length ? T(what, { n: all.length }) : T('subgenre.shown_with_filters', { shown: l.length, total: all.length });
 const none = () => `<p class="lead">${T('no_match')}</p>`;
 // bandeau de page, souligné d'un filet de la couleur de la formation, bordeaux sur les autres pages (élément à part, collé sous l'en-tête)
 // roll : sur mobile, seul le titre reste en haut, le sous-titre défile dessous (carte)
-const head = ({ fam, crumb = [], title, by = '', sub = '', roll = false }) => `<div class="ph${roll ? ' roll' : ''}"${fam ? ` data-fam="${fam}"` : ''}><div class="ph-t"><nav class="crumb"><a href="#/">${T('home')}</a>${crumb.map(c => ' › ' + c).join('')}</nav>
+const head = ({ fam, crumb = [], title, by = '', sub = '', roll = false }) => `<div class="ph${roll ? ' roll' : ''}"${fam ? ` data-fam="${fam}"` : ''}><div class="ph-t"><nav class="crumb"><a href="#/">${T('common.home')}</a>${crumb.map(c => ' › ' + c).join('')}</nav>
   <h2>${title}</h2></div>${by ? `<div class="by">${by}</div>` : ''}${sub ? `<p class="sub">${sub}</p>` : ''}</div><div class="ph-line"${fam ? ` data-fam="${fam}"` : ''}></div>`;
 // contenu et colonne d'informations à droite (au-dessus du contenu sur mobile) ; rows : [libellé, valeur], les valeurs vides sont omises
 const withInfo = (fam, body, rows) => `<div class="cols"${fam ? ` data-fam="${fam}"` : ''}><div class="body">${body}</div>
-  <div class="info"><div><h3>${T('info')}</h3><dl>${rows.filter(x => x[1]).map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl></div></div></div>`;
+  <div class="info"><div><h3>${T('common.general_information')}</h3><dl>${rows.filter(x => x[1]).map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl></div></div></div>`;
 // pays des œuvres, du plus au moins représenté (trois au plus)
 function origins(l) { const n = {}; l.forEach(w => { const c = C[w.composer].country; n[c] = (n[c] || 0) + 1; });
   return Object.keys(n).sort((a, b) => n[b] - n[a]).slice(0, 3).map(c => `${flag(c)} ${esc(country(c))}`).join('<br>'); }
@@ -214,7 +215,7 @@ const uniq = l => [...new Set(l)];
 const heroOn = () => store.get('mi-hero') !== 'off';
 function paintHero() {
   const b = $('#hero-tgl'); press('#herosw', heroOn() ? 'on' : 'off'); if (!b) return;
-  $('.hero').classList.toggle('off', !heroOn()); const on = heroOn() && !heroGone(); b.setAttribute('aria-expanded', on); b.title = T(on ? 'hero.hide' : 'hero.show'); b.setAttribute('aria-label', b.title);
+  $('.hero').classList.toggle('off', !heroOn()); const on = heroOn() && !heroGone(); b.setAttribute('aria-expanded', on); b.title = T(on ? 'home.collapse' : 'home.expand'); b.setAttribute('aria-label', b.title);
 }
 // mobile : au défilement, seuls les chiffres restent collés sous l'en-tête ; le triangle ramène alors en haut
 const mobile = matchMedia('(max-width:800px)');
@@ -256,7 +257,7 @@ function home() {
   // une douzaine d'œuvres pour commencer, prises dans des répertoires différents : la première marquée « + » dans les seeds
   const all = DB.repertoires.map(s => worksOf(s).find(w => w.start)).filter(Boolean), first = all.filter((_, i) => i % Math.ceil(all.length / 12) === 0);
   return { html: `<section class="hero${heroOn() ? '' : ' off'}">
-    <div class="hero-t" id="hero-t"><div><h2>${T('tagline')}</h2><p>${T('intro')}</p><p class="note">${T('note')}</p></div></div>
+    <div class="hero-t" id="hero-t"><div><h2>${T('home.tagline')}</h2><p>${T('intro')}</p><p class="note">${T('note')}</p></div></div>
     <div class="figs-w"><button class="btn" id="hero-tgl" type="button" aria-controls="hero-t"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 7l8 10H4z"/></svg></button>
     <dl class="figs">${figs.map(([n, k]) => `<div><dt>${T('fig.' + k, { n })}</dt><dd>${n.toLocaleString(LOCALE)}</dd></div>`).join('')}</dl></div></section>
     <div class="ph-line"></div>
@@ -281,7 +282,7 @@ const band = (cls, id, open, title, n, html) => `<details class="${cls}" data-ba
 $('#main').addEventListener('toggle', e => { const id = e.target.dataset.band; if (id) bands.set(id, e.target.open); }, true);
 function results() {
   const l = DB.works.filter(w => pass(w)), by = k => (a, b) => k(b).length - k(a).length, inSub = s => l.filter(w => w.sub === s.id), inFam = f => l.filter(w => S[w.sub].family === f.id);
-  return { title: T('results'), html: head({ title: T('results'), by: `${filterNames().join(' · ')} - ${T('n.works', { n: l.length })}` }) + `<div class="w">${DB.families.filter(f => inFam(f).length).sort(by(inFam)).map(f => {
+  return { title: T('common.filtered_search'), html: head({ title: T('common.filtered_search'), by: `${filterNames().join(' · ')} - ${T('n.works', { n: l.length })}` }) + `<div class="w">${DB.families.filter(f => inFam(f).length).sort(by(inFam)).map(f => {
     const subs = f.subs.map(x => S[x]).filter(s => inSub(s).length).sort(by(inSub));
     return band('ffam', f.id, true, `<h3>${sup(f.name)}</h3>`, inFam(f).length, subs.map((s, i) => band('fres', s.id, !i || subs.length === 2, `<h4>${link('repertoire', s, sup(s.name))}</h4>`, inSub(s).length,
       rows(inSub(s), { id: s.id, top: TOP.result }))).join('')); }).join('') || none()}</div>` };
@@ -296,7 +297,7 @@ function repertoire(s) {
   const f = F[s.family], all = worksOf(s), l = all.filter(w => pass(w)), others = f.subs.filter(x => x !== s.id).map(x => S[x]), same = DB.repertoires.filter(x => x.era === s.era && x.family !== s.family);
   return { title: s.name, html: head({ fam: f.id, crumb: [link('family', f, sup(f.name)), sup(s.name)], title: sup(s.name), by: anyFilter() ? count(l, all) : '', sub: esc(s.desc) })
     + withInfo(f.id, `<h3>${T('works')}</h3>${l.length ? rows(l) : none()}${others.length ? `<h3>${T('other_reps')} ${link('family', f, sup(f.name))}</h3>${subPills('fam', others)}` : ''}${same.length ? `<h3>${T('same_era')}</h3>${subPills('era', same)}` : ''}`,
-      [[T('family'), link('family', f, sup(f.name))], [T('era'), `${sup(T('era.' + s.era))} (${eraYears(s.era)})`], [T('origins'), origins(all)], [T('works'), all.length],
+      [[T('family'), link('family', f, sup(f.name))], [T('era'), `${sup(T('era.' + s.era))} (${eraYears(s.era)})`], [T('subgenre.origins'), origins(all)], [T('works'), all.length],
         [T('composers'), uniq(all.map(w => w.composer)).length], [T('fig.recordings', { n: 2 }).replace(/^./, c => c.toUpperCase()), all.reduce((n, w) => n + w.recs.length, 0)]]) };
 }
 // œuvres voisines : du même compositeur, puis du même répertoire, les plus proches dans le temps
@@ -331,7 +332,7 @@ function composer(c) {
   const all = DB.works.filter(w => w.composer === c.id).sort((a, b) => a.y - b.y), l = all.filter(w => pass(w)), near = peers(c);
   return { title: c.name, html: head({ crumb: [`<a href="#/composers">${T('composers')}</a>`, esc(c.name)], title: esc(c.name), by: anyFilter() ? count(l, all) : '' })
     + withInfo('', `<h3>${T('works')}</h3>${l.length ? rows(l, { who: false }) : none()}${near.length ? `<h3>${T('near_composers')}</h3>${composerPills('near', near)}` : ''}`,
-      [[T('wikipedia'), wikiLink(c)], [T('origin'), `${flag(c.country)} ${esc(country(c.country))}`], [T('composition'), COMP[c.comp] ? `${compIco(c)} ${T('comp.' + c.comp)}` : ''], [T(c.died ? 'life' : 'birth'), c.died ? life(c) : yr(c.born, c.bca)], [T('era'), sup(T('era.' + eraOf(c)))], [T('works'), all.length],
+      [[T('artist.wikipedia'), wikiLink(c)], [T('common.origin'), `${flag(c.country)} ${esc(country(c.country))}`], [T('common.composition'), COMP[c.comp] ? `${compIco(c)} ${T('comp.' + c.comp)}` : ''], [T(c.died ? 'life' : 'birth'), c.died ? life(c) : yr(c.born, c.bca)], [T('era'), sup(T('era.' + eraOf(c)))], [T('works'), all.length],
         [T('repertoires'), uniq(all.map(w => w.sub)).map(x => link('repertoire', S[x], sup(S[x].name))).join(' · ')]]) };
 }
 function performer(p) {
@@ -353,10 +354,10 @@ const table = (heads, l) => `<div class="tbl"><table class="wt"><tr>${heads.map(
 function about() {
   const src = [[ext('https://www.wikipedia.org/', 'Wikipedia'), T('about.use_wikipedia'), 'CC BY-SA 4.0'], [ext('https://www.wikidata.org/', 'Wikidata'), T('about.use_wikidata'), 'CC0'], [ext('https://musicbrainz.org/', 'MusicBrainz'), T('about.use_musicbrainz'), 'CC0'],
     [ext('https://www.naturalearthdata.com/', 'Natural Earth'), T('about.use_map'), T('about.public_domain')], [SERVICES.map(s => s[1]).join(', '), T('about.use_streaming'), '-']];
-  const lic = [[ext(REPO + '/blob/main/LICENSE', T('about.code')), 'MIT'], [ext(REPO + '/blob/main/LICENSE-DATA.md', T('about.editorial')), 'CC BY 4.0'],
+  const lic = [[ext(REPO + '/blob/main/LICENSE', T('about.site_code')), 'MIT'], [ext(REPO + '/blob/main/LICENSE-DATA.md', T('about.editorial')), 'CC BY 4.0'],
     [ext('https://github.com/twitter/twemoji', T('about.flags')), 'CC BY 4.0'], [T('about.fonts'), 'SIL OFL 1.1']];
-  return { title: T('about'), html: head({ crumb: [T('about')], title: T('about') }) + `<div class="w prose"><p class="lead">${T('about.1')}</p><p>${T('about.2')}</p><p>${T('about.3')}</p>
-    <h3>${T('about.sources')}</h3>${table([T('about.source'), T('about.used_for'), T('about.licence')], src)}<h3>${T('about.licences')}</h3>${table([T('api.content'), T('about.licence')], lic)}</div>` };
+  return { title: T('common.about'), html: head({ crumb: [T('common.about')], title: T('common.about') }) + `<div class="w prose"><p class="lead">${T('about.1')}</p><p>${T('about.2')}</p><p>${T('about.3')}</p>
+    <h3>${T('about.sources')}</h3>${table([T('about.source'), T('about.used_for'), T('about.licence')], src)}<h3>${T('about.licences')}</h3>${table([T('common.content'), T('about.licence')], lic)}</div>` };
 }
 // présentation de l'API statique (scripts/api.py), servie sur /api/ à côté de ses fichiers
 function api() {
@@ -364,13 +365,13 @@ function api() {
   const ends = [['index.json', 'index.json', 'index'], ['families/<id>.json', `families/${S[w.sub].family}.json`, 'family'], ['repertoires/<id>.json', `repertoires/${w.sub}.json`, 'repertoire'],
     ['works/<id>.json', `works/${w.id}.json`, 'work'], ['composers/<id>.json', `composers/${w.composer}.json`, 'composer'], ['performers/<id>.json', `performers/${w.recs[0].p[0]}.json`, 'performer']];
   return { title: 'API', html: head({ crumb: ['API'], title: 'API', sub: T('api.subtitle') }) + `<div class="w prose"><p class="lead">${T('api.intro', { base: code(base), works: DB.works.length, composers: DB.composers.length })}</p>
-    <h3>${T('api.endpoints')}</h3>${table([T('api.endpoint'), T('api.content')], ends.map(([p, u, k]) => [`<a href="${BOOT.base}/api/${u}">${code('/api/' + p)}</a>`, T('api.' + k)]))}
-    <h3>${T('api.fields')}</h3>${table([T('api.field'), T('api.description')], ['name', 'url', 'api', 'approximate', 'recordings', 'versions'].map(k => [code(k), T('api.f_' + k)]))}
+    <h3>${T('api.endpoints')}</h3>${table([T('api.endpoint'), T('common.content')], ends.map(([p, u, k]) => [`<a href="${BOOT.base}/api/${u}">${code('/api/' + p)}</a>`, T('api.' + k)]))}
+    <h3>${T('api.main_fields')}</h3>${table([T('api.field'), T('common.description')], ['name', 'url', 'api', 'approximate', 'recordings', 'versions'].map(k => [code(k), T('api.f_' + k)]))}
     <h3>${T('api.examples')}</h3><pre class="code"><code>curl ${esc(base)}works/${w.id}.json</code></pre>
     <pre class="code"><code>${esc(`const r = await fetch('${base}works/${w.id}.json');\nconst work = await r.json();\nconsole.log(work.recordings.map(x => x.performers[0].name));`)}</code></pre>
-    <h3>${T('api.rules')}</h3><ul>${['get', 'cors', 'updates', 'license'].map(k => `<li>${T('api.rule_' + k)}</li>`).join('')}<li>${ext(REPO + '/blob/main/classical/' + T('api.doc_file'), T('api.doc'))}</li></ul></div>` };
+    <h3>${T('api.rules')}</h3><ul>${['get', 'cors', 'updates', 'license'].map(k => `<li>${T('api.rule_' + k)}</li>`).join('')}<li>${ext(REPO + '/blob/main/classical/' + T('api.documentation_file'), T('api.full_documentation'))}</li></ul></div>` };
 }
-const notFound = () => ({ lost: true, title: T('not_found'), html: head({ title: T('not_found') }) + `<div class="w"><p>${T('not_found_text')}</p><a class="btn solid" href="#/">${T('back_home')}</a></div>` });
+const notFound = () => ({ lost: true, title: T('page.not_found'), html: head({ title: T('page.not_found') }) + `<div class="w"><p>${T('not_found_text')}</p><a class="btn solid" href="#/">${T('back_home')}</a></div>` });
 
 // ---------- carte du monde (#/map) ---------- (même carte et même code que le site principal, aux couleurs de ce site)
 // fond : assets/world.js (Natural Earth, projection Equal Earth ; copié du site principal, où scripts/worldmap.py l'écrit), chargé à la première visite.
@@ -385,7 +386,7 @@ const inCountry = skip => { const ok = new Set(DB.works.filter(w => pass(w, skip
 const mapCounts = () => { const n = {}; inCountry('country').forEach(c => { n[c.country] = (n[c.country] || 0) + 1; }); return n; };
 function mapPage() {
   const cnt = mapCounts(), top = Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a]), l = inCountry();
-  return { title: T('world_map'), html: head({ crumb: [T('map')], title: T('world_map'), sub: T('map.help'), roll: true }) + `<div class="w"><div id="mapbox"><p class="lead">${T('map.loading')}</p></div>
+  return { title: T('common.world_map'), html: head({ crumb: [T('common.map')], title: T('common.world_map'), sub: T('map.help'), roll: true }) + `<div class="w"><div id="mapbox"><p class="lead">${T('map.loading')}</p></div>
     ${st.country.length ? st.country.map(c => { const x = l.filter(y => y.country === c);
       return `<h3>${flag(c)} ${esc(country(c))} <small>· ${nArt(x.length)}</small></h3>${x.length ? composerPills('map' + c, x) : `<p class="lead">${T('map.none')}</p>`}`; }).join('')
     : `<h3>${T('map.top_countries')}</h3>${pillRows('top', '', top.map(c => `<li><a href="#" data-pick="${c}">${flag(c)} ${esc(country(c))}</a> <small>${cnt[c]}</small></li>`), 2)}`}</div>` };
@@ -432,7 +433,7 @@ function buildMap() {
   el.className = 'mapw';
   const rnd = `<button type="button" class="btn" data-rnd-country title="${T('map.random_country_title')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><circle cx="8.5" cy="8.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.3" fill="currentColor" stroke="none"/></svg>${T('map.random_country')}</button>`;
   el.innerHTML = `<div class="map-bar">${rnd}<div class="map-z"><button type="button" class="btn ic" data-z="2" aria-label="${T('map.zoom_in')}" title="${T('map.zoom_in')}">${svg('<path d="M12 6v12M6 12h12"/>')}</button><button type="button" class="btn ic" data-z=".5" aria-label="${T('map.zoom_out')}" title="${T('map.zoom_out')}">${svg('<path d="M6 12h12"/>')}</button><button type="button" class="btn ic" data-z="0" aria-label="${T('map.whole_world')}" title="${T('map.whole_world')}">${svg('<circle cx="12" cy="12" r="7.5"/><path d="M4.5 12h15M12 4.5c3.2 3.6 3.2 11.4 0 15M12 4.5c-3.2 3.6-3.2 11.4 0 15"/>')}</button></div></div>
-   <div class="map-frame"><svg class="map" role="group" aria-label="${T('world_map')}"><path class="land" d="${W.land}"/>${Object.entries(W.p).map(([c, d]) => `<path data-c="${c}" d="${d}"/>`).join('')}${Object.entries(W.dots).map(([c, [x, y]]) => `<circle data-c="${c}" cx="${x}" cy="${y}"/>`).join('')}<g class="tip"><rect/><text><tspan class="flag"></tspan><tspan></tspan></text></g></svg><p class="map-hint" aria-hidden="true">${T('map.wheel_hint')}</p>
+   <div class="map-frame"><svg class="map" role="group" aria-label="${T('common.world_map')}"><path class="land" d="${W.land}"/>${Object.entries(W.p).map(([c, d]) => `<path data-c="${c}" d="${d}"/>`).join('')}${Object.entries(W.dots).map(([c, [x, y]]) => `<circle data-c="${c}" cx="${x}" cy="${y}"/>`).join('')}<g class="tip"><rect/><text><tspan class="flag"></tspan><tspan></tspan></text></g></svg><p class="map-hint" aria-hidden="true">${T('map.wheel_hint')}</p>
 </div>
    <div class="map-leg"><b>${T('composers')}</b>${MAP_STEPS.map((x, i) => `<span class="l${i + 1}" title="${range(i)}"><i></i><small>${num(x)}${i === last ? '+' : ''}</small></span>`).join('')}</div>`;
   const map = el.querySelector('svg.map'), tip = map.querySelector('.tip'), [tFlag, tName] = tip.querySelectorAll('tspan');
@@ -525,13 +526,13 @@ function render() {
   const r = !kind ? home() : kind === 'composers' && !id ? composers() : kind === 'about' && !id ? about() : kind === 'api' && !id ? api() : kind === 'map' && !id ? mapPage() : page && id in page[0] ? page[1](page[0][id]) : notFound();
   document.title = (r.title ? r.title + ' - ' : '') + 'Musica Incognita ' + T('label');
   const m = $('#main');
-  const foot = [['#/about', T('about')], ['#/composers', T('composers')], ['#/map', T('map')], ['#/api', 'API'], [REPO, 'GitHub', ' target="_blank" rel="noopener"']];
+  const foot = [['#/about', T('common.about')], ['#/composers', T('composers')], ['#/map', T('common.map')], ['#/api', 'API'], [REPO, 'GitHub', ' target="_blank" rel="noopener"']];
   document.body.classList.toggle('p404', !!r.lost);
   m.innerHTML = r.html + `<button class="btn ic" id="totop" type="button" title="${T('to_top')}" aria-label="${T('to_top')}">${UP}</button>
     <footer class="foot"><div>Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div>
-    <nav class="foot-nav" aria-label="${T('footer')}">${foot.map(([u, t, a = '']) => `<a href="${u}"${a}>${t}</a>`).join('<span aria-hidden="true">|</span>')}</nav></footer>`;
+    <nav class="foot-nav" aria-label="${T('page.footer')}">${foot.map(([u, t, a = '']) => `<a href="${u}"${a}>${t}</a>`).join('<span aria-hidden="true">|</span>')}</nav></footer>`;
   // filtres actifs, en tête du contenu ; la recherche filtrée les dit déjà dans son sous-titre
-  if (kind && !r.lost && anyFilter()) ($('.body') || $('.w')).insertAdjacentHTML('afterbegin', `<div class="filt">${T('active')} - ${filterNames().join(' · ')} · <button type="button" id="clearf">${T('clear')}</button></div>`);
+  if (kind && !r.lost && anyFilter()) ($('.body') || $('.w')).insertAdjacentHTML('afterbegin', `<div class="filt">${T('filters.active')} - ${filterNames().join(' · ')} · <button type="button" id="clearf">${T('filters.clear')}</button></div>`);
   fixLinks(m); onScroll(); pillObs.disconnect(); $$('.pills[data-rows]', m).forEach(u => pillObs.observe(u)); if (kind === 'map' && !r.lost) mountMap();
   // page en cours : annoncée aux lecteurs d'écran, sans mise en valeur
   for (const [b, k] of [['#people', 'composers'], ['#mapbtn', 'map']]) if (kind === k && !r.lost) $(b).setAttribute('aria-current', 'page'); else $(b).removeAttribute('aria-current'); paintSort(); paintHero();
@@ -548,9 +549,9 @@ $('#main').addEventListener('click', e => { if (e.target.closest('#hero-tgl')) {
 // ---------- filtres ----------
 function paintFilters() {
   multis.forEach(m => m.paint());
-  $$('[name=len]').forEach(i => { i.checked = st.len.includes(i.value); }); $('#f-start').checked = !!st.start; $('#f-women').checked = !!st.women;
-  const n = Object.values(st).reduce((k, v) => k + v.length, 0), b = $('.badge'); b.hidden = !n; b.textContent = n; $('#menu').setAttribute('aria-label', T('filters') + (n ? ` (${n})` : ''));
-  $('#fold-len .fold-n').textContent = st.len.length || ''; $('#fold-rep .fold-n').textContent = st.repertoire.length || ''; paintTree(); 
+  $$('#fLen input').forEach(i => { i.checked = st.len.includes(i.value); }); $('#fStart').checked = !!st.start; $('#fWomen').checked = !!st.women;
+  const n = Object.values(st).reduce((k, v) => k + v.length, 0), b = $('.badge'); b.textContent = n || ''; $('#menu').setAttribute('aria-label', T('common.filters') + (n ? ` (${n})` : ''));
+  $('#foldLen .fold-n').textContent = st.len.length || ''; $('#foldRepertoire .fold-n').textContent = st.repertoire.length || ''; paintTree(); 
   const cnt = (c, skip, ok) => { const k = DB.works.filter(w => pass(w, skip) && ok(w)).length, e = $(`[data-c=${c}]`); e.textContent = k; e.parentNode.classList.toggle('dim', !k); };
   for (const k in LEN) cnt(k, 'len', LEN[k]); cnt('start', 'start', w => w.start); cnt('women', 'women', w => C[w.composer].comp === 'f');
 }
@@ -574,19 +575,19 @@ function setFilters(change) {
   history[was ? 'replaceState' : 'pushState'](null, '', location.pathname + query(true)); paintFilters(); render(); if (route() === '/') scrollTo(0, 0);
 }
 $('#side').addEventListener('change', e => { if (e.target.closest('.ms, .tree')) return;
-  setFilters(() => { st.len = $$('[name=len]:checked').map(i => i.value); st.start = $('#f-start').checked ? '1' : ''; st.women = $('#f-women').checked ? '1' : ''; }); });
+  setFilters(() => { st.len = $$('#fLen input:checked').map(i => i.value); st.start = $('#fStart').checked ? '1' : ''; st.women = $('#fWomen').checked ? '1' : ''; }); });
 const clearFilters = () => { Object.assign(st, { country: [], era: [], len: [], repertoire: [], start: '', women: '' }); multis.forEach(m => m.clear()); };
 $('#reset').onclick = () => setFilters(clearFilters);
 // liste à choix multiples avec recherche et nombre d'œuvres, comme sur le site principal (pays, époques).
 // values() : choix dans l'ordre ; of(w) : choix d'une œuvre ; html(v) : libellé ; chip(v) : libellé de la pastille ; text(v) : texte cherché
 function multi(key, { values, of, text, html, chip = html }) {
-  const box = $('#ms-' + key), inp = $('input', box), list = $('.dd', box), sel = $('.sel', box);
+  const box = $('#ms' + key[0].toUpperCase() + key.slice(1)), inp = $('input', box), list = $('.dd', box), sel = $('.sel', box);
   const open = on => { box.classList.toggle('open', on); inp.setAttribute('aria-expanded', on); };
   function paint() {
     const n = {}; DB.works.filter(w => pass(w, key)).forEach(w => { n[of(w)] = (n[of(w)] || 0) + 1; });
     const v = norm(inp.value), l = values().filter(x => (' ' + norm(text(x))).includes(' ' + v));
-    list.innerHTML = l.map(x => `<label><input type="checkbox" data-v="${x}"${st[key].includes(x) ? ' checked' : ''}><span>${html(x)}</span><span class="cnt">${n[x] || 0}</span></label>`).join('') || `<p>${T('no_results')}</p>`;
-    sel.innerHTML = st[key].map(x => `<span title="${esc(text(x))}"><span>${chip(x)}</span><button type="button" data-v="${x}" title="${T('f.remove')}" aria-label="${T('f.remove')} : ${esc(text(x))}">×</button></span>`).join('');
+    list.innerHTML = l.map(x => `<label><input type="checkbox" data-v="${x}"${st[key].includes(x) ? ' checked' : ''}><span>${html(x)}</span><span class="cnt">${n[x] || 0}</span></label>`).join('') || `<div class="none">${T('common.no_results')}</div>`;
+    sel.innerHTML = st[key].map(x => `<span title="${esc(text(x))}"><span>${chip(x)}</span><button type="button" data-v="${x}" title="${T('filters.remove')}" aria-label="${T('filters.remove')} : ${esc(text(x))}">×</button></span>`).join('');
   }
   // la liste est redessinée à chaque choix : le focus du clavier revient sur la même case
   function toggle(x) {
@@ -610,15 +611,15 @@ function multi(key, { values, of, text, html, chip = html }) {
 const multis = [
   multi('country', { values: () => uniq(DB.composers.map(c => c.country)).sort((a, b) => country(a).localeCompare(country(b), LOCALE)), of: w => C[w.composer].country, text: country, html: c => `${flag(c)} ${esc(country(c))}` }),
   multi('era', { values: () => ERAS, of: w => S[w.sub].era, text: e => `${T('era.' + e)} ${eraYears(e)}`, html: e => `${sup(T('era.' + e))} <small>(${eraYears(e)})</small>`, chip: e => sup(T('era.' + e)) })];
-function side(on) { const was = document.body.classList.contains('side'); document.body.classList.toggle('side', on); $('#menu').setAttribute('aria-expanded', on); $('header').inert = $('#main').inert = on; if (on) $('#sideclose').focus(); else if (was) $('#menu').focus(); }
+function side(on) { const was = document.body.classList.contains('nav'); document.body.classList.toggle('nav', on); $('#menu').setAttribute('aria-expanded', on); $('header').inert = $('#main').inert = on; if (on) $('#close').focus(); else if (was) $('#menu').focus(); }
 // ordinateur : colonne repliée en un rail qui ne garde que son bouton ; choix mémorisé, partagé avec le site principal (mi-side)
 function rail(off) { document.body.classList.toggle('side-off', off); const b = $('#burger'); b.setAttribute('aria-expanded', !off);
-  b.title = T(off ? 'side.show' : 'side.hide'); b.setAttribute('aria-label', b.title); }
+  b.dataset.i18nTitle = off ? 'side.show_filters' : 'side.hide_filters'; b.title = T(b.dataset.i18nTitle); }
 $('#burger').onclick = () => { const off = !document.body.classList.contains('side-off'); rail(off); store.set('mi-side', off ? 'off' : 'on'); };
-$('#menu').onclick = () => side(true); $('#sideclose').onclick = () => side(false);
+$('#menu').onclick = () => side(true); $('#close').onclick = () => side(false);
 matchMedia('(max-width:800px)').addEventListener('change', () => side(false));
 // au hasard et nom du site : filtres réinitialisés, comme sur le site principal
-$('.brand a').addEventListener('click', clearFilters);
+$('#brand').addEventListener('click', clearFilters);
 $('#rnd').onclick = () => { clearFilters(); const l = DB.works.filter(w => route() !== '/work/' + w.id); go('#/work/' + l[Math.floor(Math.random() * l.length)].id); };
 
 // ---------- recherche ----------
@@ -627,7 +628,7 @@ const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().repla
 let IDX = [], sel = 0;
 function buildIdx() {
   const item = (kind, x, name, meta, more = '', bold = false) => { const k = norm(`${name} ${more}`), l = sup(name); // s : la suite du nom sans espaces à partir de chaque mot (« saintsaens », « k626 », « d960 »)
-    const p = k.split(' '); return { h: toPath(`#/${kind}/${x.id}`), k, s: p.map((_, i) => p.slice(i).join('')), n: norm(name), l: `${bold ? `<b>${l}</b>` : l}${meta ? ` <small>· ${meta}</small>` : ''}` }; };
+    const p = k.split(' '); return { h: toPath(`#/${kind}/${x.id}`), k, s: p.map((_, i) => p.slice(i).join('')), n: norm(name), l: `${bold ? `<b>${l}</b>` : l}${meta ? ` <span class="meta">· ${meta}</span>` : ''}` }; };
   // toujours dans cet ordre, du plus large au plus précis, comme sur le site principal (familles, sous-genres, artistes)
   IDX = [['families', DB.families.map(f => item('family', f, f.name, '', '', true))],
     ['repertoires', DB.repertoires.map(s => item('repertoire', s, s.name, sup(F[s.family].name), '', true))],
@@ -635,7 +636,7 @@ function buildIdx() {
     ['works', DB.works.map(w => item('work', w, w.title, esc(C[w.composer].name) + (w.cat ? ', ' + cat(w) : ''), `${w.cat} ${C[w.composer].name} ${C[w.composer].alias} ${w.src} ${w.y}`))],
     ['performers', DB.performers.map(p => item('performer', p, p.name, ''))]];
 }
-const box = $('#sugg'), q = $('#q'), opts = () => $$('a', box);
+const box = $('#sugg'), q = $('#q'), opts = () => $$('a[href]', box);
 function closeSugg() { box.classList.remove('open'); box.innerHTML = ''; q.setAttribute('aria-expanded', 'false'); q.removeAttribute('aria-activedescendant'); }
 function pick(i) { const l = opts(); sel = (i + l.length) % l.length; l.forEach((a, j) => { a.classList.toggle('on', j === sel); a.setAttribute('aria-selected', j === sel); });
   q.setAttribute('aria-activedescendant', l[sel].id); l[sel].scrollIntoView({ block: 'nearest' }); if (!sel) box.scrollTop = 0; }
@@ -644,18 +645,18 @@ q.addEventListener('input', () => { const v = norm(q.value), t = v.split(' '), t
   // dans un groupe : les noms qui commencent par la saisie d'abord, puis les plus courts (œuvres : ordre de la base). Entrée ouvre le nom exact s'il existe, sinon le premier
   let exact = -1;
   let n = 0; box.innerHTML = IDX.map(([g, l]) => { const r = l.filter(hit).sort((a, b) => !a.n.startsWith(v) - !b.n.startsWith(v) || (g === 'works' ? 0 : a.n.length - b.n.length));
-    return r.length ? `<div role="group" class="sg-${g}" aria-labelledby="g-${g}"><div class="gt" id="g-${g}">${T(g)}</div>${r.map(x => { if (exact < 0 && x.n === v) exact = n; return `<a role="option" tabindex="-1" id="o-${n++}" href="${x.h}">${x.l}</a>`; }).join('')}</div>` : ''; }).join('') || `<p>${T('no_results')}</p>`;
+    return r.length ? `<div role="group" class="sg-${g}" aria-labelledby="g-${g}"><div class="gt" id="g-${g}">${T(g)}</div>${r.map(x => { if (exact < 0 && x.n === v) exact = n; return `<a role="option" tabindex="-1" id="o-${n++}" href="${x.h}">${x.l}</a>`; }).join('')}</div>` : ''; }).join('') || `<a class="meta">${T('common.no_results')}</a>`;
   box.classList.add('open'); q.setAttribute('aria-expanded', 'true'); if (n) pick(Math.max(0, exact)); else q.removeAttribute('aria-activedescendant'); });
 q.addEventListener('keydown', e => { const l = opts();
   if (e.key === 'Escape') { closeSugg(); q.value = ''; q.blur(); }
   else if ((e.key === 'ArrowDown' || e.key === 'ArrowUp') && l.length) { e.preventDefault(); pick(sel + (e.key === 'ArrowDown' ? 1 : -1)); }
   else if (e.key === 'Enter' && l.length) l[sel].click(); });
 box.addEventListener('mousedown', e => e.preventDefault());  // le curseur reste dans le champ
-box.addEventListener('click', e => { if (e.target.closest('a')) { closeSugg(); q.value = ''; q.blur(); } });
+box.addEventListener('click', e => { if (e.target.closest('a[href]')) { closeSugg(); q.value = ''; q.blur(); } });
 q.addEventListener('blur', closeSugg);
 document.addEventListener('keydown', e => {
   if (e.key === '/' && !e.target.closest('input,select')) { e.preventDefault(); q.focus(); }
-  if (e.key === 'Escape') { if (document.body.classList.contains('side')) side(false); settings(false, true); } });
+  if (e.key === 'Escape') { if (document.body.classList.contains('nav')) side(false); settings(false, true); } });
 
 // ---------- paramètres ---------- (partagés avec le site principal : mi-theme, mi-lang, mi-listen, mi-hero)
 // colonne venue de la droite, sous un voile ; le reste de la page est hors d'atteinte (inert) tant qu'elle est ouverte
@@ -671,16 +672,16 @@ $('#ov').onclick = () => { side(false); settings(false, true); };
 // bandeau d'accueil replié, par son triangle ou dans les paramètres : il ne reste que les chiffres
 function setHero(on) { if (on) store.del('mi-hero'); else store.set('mi-hero', 'off'); paintHero(); }
 $('#herosw').onclick = e => { const v = e.target.closest('button')?.dataset.v; if (v) setHero(v === 'on'); };
-$('#langsw').innerHTML = Object.entries(BOOT.langs).map(([c, l]) => `<button type="button" data-v="${c}" lang="${c}" title="${esc(l.name)}">${c.toUpperCase()}</button>`).join('');
-$('#langsw').onclick = e => { const l = e.target.closest('button')?.dataset.v; if (!l || l === LANG) return;
-  loadLang(l).then(() => { LANG = l; store.set('mi-lang', l); applyLang(); rail(document.body.classList.contains('side-off')); if (new URLSearchParams(location.search).has('lang')) history.replaceState(null, '', location.pathname + query(anyFilter())); render(); }, () => { /* hors ligne : la langue reste */ }); };
+$('#langsw').innerHTML = Object.entries(BOOT.langs).map(([c, l]) => `<button type="button" data-l="${c}" lang="${c}" title="${esc(l.name)}">${c.toUpperCase()}</button>`).join('');
+$('#langsw').onclick = e => { const l = e.target.closest('button')?.dataset.l; if (!l || l === LANG) return;
+  loadLang(l).then(() => { LANG = l; store.set('mi-lang', l); applyLang(); if (new URLSearchParams(location.search).has('lang')) history.replaceState(null, '', location.pathname + query(anyFilter())); render(); }, () => { /* hors ligne : la langue reste */ }); };
 function paintTheme() {
   const t = document.documentElement.dataset.theme || 'auto', m = $$('meta[name="theme-color"]'); press('#themesw', t);
   m.forEach(x => { x.dataset.c ??= x.content; }); m.forEach((x, i) => { x.content = m[t === 'light' ? 0 : t === 'dark' ? 1 : i].dataset.c; });
 }
-$('#themesw').onclick = e => { const v = e.target.closest('button')?.dataset.v; if (!v) return;
+$('#themesw').onclick = e => { const v = e.target.closest('button')?.dataset.t; if (!v) return;
   if (v === 'auto') { delete document.documentElement.dataset.theme; store.del('mi-theme'); } else { document.documentElement.dataset.theme = v; store.set('mi-theme', v); }
   paintTheme(); };
 $('#listensel').onchange = e => { e.target.value ? store.set('mi-listen', e.target.value) : store.del('mi-listen'); paintListen(); };
-new ResizeObserver(() => document.documentElement.style.setProperty('--top-h', $('header').offsetHeight + 'px')).observe($('header'));
+new ResizeObserver(() => document.documentElement.style.setProperty('--top-h', $('header').getBoundingClientRect().height + 'px')).observe($('header'));
 readFilters(); applyLang(); rail(store.get('mi-side') === 'off'); paintTheme(); fixLinks(document); render();

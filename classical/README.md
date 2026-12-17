@@ -20,8 +20,9 @@ http://127.0.0.1:8000/classical/. Theme, language and streaming service are shar
 
 ## Interface
 
-Same display rules as the main site (its design system: [docs/design-system/](../docs/design-system/README.md)), in this site's colours. A rule that changes there must be carried
-over here. Intended differences: a plain rule, in the colour of the ensemble or burgundy, replaces the multicoloured one, the gradient of the fields goes from burgundy to beige, works stay as rows (not cards) on mobile.
+Same display rules as the main site (its design system: [docs/design-system/](../docs/design-system/README.md)), in this site's colours. The page template, the
+header, the filter column, the settings, the buttons and the fields are the main site's (`src/index.html`, `src/style.css`, variables under `:root.classical`); the pages themselves still have
+their own style (`src/style.css` here): a rule that changes on the main site must be carried over. Intended differences: a plain rule, in the colour of the ensemble or burgundy, replaces the multicoloured one, the gradient of the fields goes from burgundy to beige, works stay as rows (not cards) on mobile.
 
 Also different, because of the data: no album ranking (the list of composers takes its place in the header), filters by period, length and repertoire, “Listen” button reduced to its icon in
 narrow lists. The world map (`/map/`) reuses the main site's code. Its background (`world.js`), the language selection (`lang.js`) and the fonts, except Pinyon Script, are the main site's files (`src/` at the root).

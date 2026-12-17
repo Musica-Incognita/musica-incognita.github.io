@@ -8,6 +8,8 @@ import json, re, sys, unicodedata
 from pathlib import Path
 from collections import Counter, defaultdict
 
+import common
+
 ROOT = Path(__file__).resolve().parent.parent
 SEEDS = ROOT / "data" / "seeds"
 CACHE = ROOT / "data" / "cache"
@@ -921,7 +923,7 @@ def write_site(payload, db):
     app_js = (src / "app.js").read_text(encoding="utf-8")
     assert app_js.count("/*__WORLDJS__*/") == 1
     files = {
-        "app.css": (src / "style.css").read_text(encoding="utf-8"),
+        "app.css": common.style(False),
         "app.js": app_js.replace("/*__WORLDJS__*/", f"/assets/world.js?v={world}"),
         "db.js": "window.MI_DB = " + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\n",
     }
@@ -942,41 +944,22 @@ def write_site(payload, db):
         (out / name).write_text(text, encoding="utf-8")
         ver[name] = hashlib.sha1(text.encode("utf-8")).hexdigest()[:8]
     asset = lambda name: f"/assets/{name}?v={ver[name]}"
-    lang_js = (src / "lang.js").read_text(encoding="utf-8").strip()
     boot = {"def": DEFAULT_LANG, "langs": {c: {"name": d["_lang"]["name"], "src": asset(f"i18n/{c}.js")} for c, d in langs.items()},
             "db": asset("db.js"), "app": asset("app.js")}
-    tpl = fill_i18n((src / "index.html").read_text(encoding="utf-8"), ui[DEFAULT_LANG])
-    locale_og = lambda c: langs[c]["_lang"]["locale"].replace("-", "_")
-    og_locales = "\n".join([f'<meta property="og:locale" content="{locale_og(DEFAULT_LANG)}">']
-                           + [f'<meta property="og:locale:alternate" content="{locale_og(c)}">' for c in langs if c != DEFAULT_LANG])
-    for mark, val in (("/*__CSS__*/", asset("app.css")), ("/*__BOOT__*/", json.dumps(boot, ensure_ascii=False)),
-                      ("/*__LANGJS__*/", lang_js), ("__OGLOCALES__", og_locales), ("__LANG__", DEFAULT_LANG)):
-        assert tpl.count(mark) == 1, mark
-        tpl = tpl.replace(mark, val)
+    tpl = common.template(False, ui[DEFAULT_LANG], DEFAULT_LANG, {c: d["_lang"]["locale"] for c, d in langs.items()}, asset("app.css"), boot)
     urls, written = [], {}
     for p in pages(db):
         path = p["route"][1:].strip("/")  # "" pour l'accueil, "artist/the-beatles"…
         url = f"{SITE_URL}/{path + '/' if path else ''}"
-        page = tpl
-        for mark, val in (("__TITLE__", p["title"]), ("__OGTITLE__", p["og"]), ("__DESC__", p["desc"]),
-                          ("__URL__", url), ("__IMAGE__", p["img"][0]), ("__IMAGEALT__", p["img"][1])):
-            page = page.replace(mark, html.escape(val, quote=True))
-        assert not re.search(r"__(TITLE|OGTITLE|DESC|URL|IMAGE|IMAGEALT)__", page), p["route"]
+        page = common.fill_page(tpl, p["title"], p["og"], p["desc"], url, p["img"])
         dest = SITE / path / "index.html"
         dest.parent.mkdir(parents=True, exist_ok=True)
         dest.write_text(page, encoding="utf-8")
         urls.append(url)
         written[p["route"]] = page
     (SITE / "robots.txt").write_text(ROBOTS, encoding="utf-8")
-    # page 404 de GitHub Pages : même gabarit (en-tête complet) ; l'application affiche « Page introuvable » (notFound()),
-    # la classe p404 retire la colonne des filtres dès l'affichage. Ni adresse canonique ni og:url : elle sert partout
-    p404 = re.sub(r'<(?:link rel="canonical"|meta property="og:url")[^>]*>\n', "", tpl)
-    title, (img, alt) = ui[DEFAULT_LANG]["page.not_found"], next(p["img"] for p in pages(db) if p["route"] == "#/")
-    for mark, val in (("__TITLE__", f"{title} - Musica Incognita"), ("__OGTITLE__", title),
-                      ("__DESC__", ui[DEFAULT_LANG]["page.not_found_explain"]), ("__IMAGE__", img), ("__IMAGEALT__", alt)):
-        p404 = p404.replace(mark, html.escape(val, quote=True))
-    assert p404.count("<body>") == 1 and "__URL__" not in p404
-    p404 = p404.replace("<body>", '<body class="p404">')
+    title, img = ui[DEFAULT_LANG]["page.not_found"], next(p["img"] for p in pages(db) if p["route"] == "#/")
+    p404 = common.fill_404(tpl, f"{title} - Musica Incognita", title, ui[DEFAULT_LANG]["page.not_found_explain"], img)
     # GitHub Pages n'a qu'une page 404, celle de la racine : sous /classical/, elle écrit à sa place celle du site classique ;
     # <plaintext> neutralise la suite de la page (ni ses scripts, ni ses styles ne sont lus). Provisoire, jusqu'au gabarit commun
     assert p404.count("<head>\n") == 1
@@ -1001,14 +984,6 @@ def write_site(payload, db):
 ART_KEYS = ("id", "name", "country", "comp", "albums", "subs", "sim", "begin", "end", "type")
 ALB_KEYS = ("t", "y", "c", "k", "ch")
 TYPE_CODE = {"Person": "P", "Group": "G", "Choir": "C", "Orchestra": "O", "Character": "H", "Other": "X"}  # unpack() : TYPES
-
-
-def fill_i18n(page, ui):
-    """Textes fixes d'une page écrits dans une langue (celle par défaut) : contenu des éléments data-i18n="clé" et
-    attributs data-i18n-placeholder / -title / -aria-label="clé" ; la page s'affiche ainsi traduite avant le JavaScript."""
-    page = re.sub(r'(data-i18n="([\w.]+)"[^>]*>)[^<]*', lambda m: m.group(1) + html.escape(ui[m.group(2)], quote=False), page)
-    return re.sub(r'data-i18n-(placeholder|title|aria-label)="([\w.]+)"',
-                  lambda m: f'{m.group(0)} {m.group(1)}="{html.escape(ui[m.group(2)], quote=True)}"', page)
 
 
 def compact(db):

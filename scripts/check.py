@@ -125,8 +125,9 @@ def i18n_checks():
     sys.path.insert(0, str(ROOT / "scripts"))
     import build
     langs = build.ui_languages()
+    import common
     code = (ROOT / "src" / "app.js").read_text(encoding="utf-8")
-    pages = (ROOT / "src" / "index.html").read_text(encoding="utf-8")
+    pages = common.pick((ROOT / "src" / "index.html").read_text(encoding="utf-8"), False)  # site classique : classical/tests/
     # clés : chaînes « section.nom » ; appelées = T('…') et pages ; citées = toute chaîne de ce genre (conditions, listes)
     html_keys = set(re.findall(r'data-i18n(?:-[a-z-]+)?="([\w.]+)"', pages))
     called = set(re.findall(r"\bT\('([a-z]+\.\w+)'", code)) | html_keys

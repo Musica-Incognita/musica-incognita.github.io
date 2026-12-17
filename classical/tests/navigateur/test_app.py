@@ -97,11 +97,11 @@ class App(Base):
 
     def test_filtres(self):
         p = self.open()
-        p.check("#f-women")
+        p.check("#fWomen")
         noms = p.locator(".wl .d b").all_text_contents()
         self.assertEqual(set(noms), set(p.evaluate("DB.composers.filter(c => c.comp === 'f').map(c => c.name)")))
-        p.click("#f-era")
-        p.click("#dd-era [data-v=romantic]")
+        p.click("#fEra")
+        p.click("#msEra .dd [data-v=romantic]")
         expect(p).to_have_url(re.compile(r"\?era=romantic&women=1$"))
         n = p.locator(".wl li").count()
         self.assertLess(n, len(noms))
@@ -109,43 +109,43 @@ class App(Base):
         expect(p.locator(".badge")).to_have_text("2")
         p.go_back()
         expect(p.locator(".wl li")).to_have_count(n)
-        expect(p.locator("#f-women")).to_be_checked()
+        expect(p.locator("#fWomen")).to_be_checked()
         p.click("#reset")
         expect(p.locator(".tile")).to_have_count(9)
 
     def test_filtre_pays(self):
         p = self.open()
-        p.click("#f-country")
-        expect(p.locator("#dd-country label")).to_have_count(p.evaluate("new Set(DB.composers.map(c => c.country)).size"))
-        p.click("#dd-country label:has-text('France')")
+        p.click("#fCountry")
+        expect(p.locator("#msCountry .dd label")).to_have_count(p.evaluate("new Set(DB.composers.map(c => c.country)).size"))
+        p.click("#msCountry .dd label:has-text('France')")
         n = p.locator(".wl li").count()
-        p.fill("#f-country", "tche")  # liste restée ouverte : la saisie réduit, Entrée coche
-        p.press("#f-country", "Enter")
+        p.fill("#fCountry", "tche")  # liste restée ouverte : la saisie réduit, Entrée coche
+        p.press("#fCountry", "Enter")
         expect(p).to_have_url(re.compile(r"\?country=FR,CZ$"))
         self.assertGreater(p.locator(".wl li").count(), n)
-        expect(p.locator("#ms-country .sel > span")).to_have_count(2)
-        p.press("#f-country", "Escape")
-        expect(p.locator("#dd-country")).to_be_hidden()
-        p.click("#ms-country .sel button[data-v=CZ]")
+        expect(p.locator("#msCountry .sel > span")).to_have_count(2)
+        p.press("#fCountry", "Escape")
+        expect(p.locator("#msCountry .dd")).to_be_hidden()
+        p.click("#msCountry .sel button[data-v=CZ]")
         expect(p.locator(".wl li")).to_have_count(n)
         self.assertEqual(p.evaluate("DB.works.filter(w => C[w.composer].country === 'FR').length"), n)
         p.go_back()  # affiner n'a créé qu'une étape
         expect(p.locator(".tile")).to_have_count(9)
-        expect(p.locator("#ms-country .sel > span")).to_have_count(0)
+        expect(p.locator("#msCountry .sel > span")).to_have_count(0)
 
     def test_filtre_epoque(self):
         p = self.open()
-        p.click("#f-era")
-        self.assertEqual(p.locator("#dd-era label > span:first-of-type").all_text_contents(), ["Moyen Âge (500-1400)", "Renaissance (1400-1600)", "Baroque (1600-1750)", "Classique (1750-1820)", "Romantique (1800-1910)", "Moderne (1900-1945)", "Contemporain (depuis 1945)"])
-        p.click("#dd-era [data-v=baroque]")
-        p.click("#dd-era [data-v=modern]")
+        p.click("#fEra")
+        self.assertEqual(p.locator("#msEra .dd label > span:first-of-type").all_text_contents(), ["Moyen Âge (500-1400)", "Renaissance (1400-1600)", "Baroque (1600-1750)", "Classique (1750-1820)", "Romantique (1800-1910)", "Moderne (1900-1945)", "Contemporain (depuis 1945)"])
+        p.click("#msEra .dd [data-v=baroque]")
+        p.click("#msEra .dd [data-v=modern]")
         expect(p).to_have_url(re.compile(r"\?era=baroque,modern$"))
-        self.assertEqual(p.locator("#ms-era .sel > span").all_inner_texts(), ["Baroque\n×", "Moderne\n×"])
+        self.assertEqual(p.locator("#msEra .sel > span").all_inner_texts(), ["Baroque\n×", "Moderne\n×"])
         self.assertEqual(p.locator(".wl li").count(), p.evaluate("DB.works.filter(w => ['baroque', 'modern'].includes(S[w.sub].era)).length"))
-        p.click("#f-country")  # une seule liste ouverte à la fois
-        expect(p.locator("#dd-era")).to_be_hidden()
+        p.click("#fCountry")  # une seule liste ouverte à la fois
+        expect(p.locator("#msEra .dd")).to_be_hidden()
         p.reload()
-        expect(p.locator("#ms-era .sel > span")).to_have_count(2)
+        expect(p.locator("#msEra .sel > span")).to_have_count(2)
 
     def test_bandeau_repliable(self):
         p = self.open()
@@ -183,9 +183,9 @@ class App(Base):
         expect(p.locator(".ph h2")).to_have_text("Requiem in D minor")
         expect(p.locator(".lab")).to_have_text("Classical")
         p.click("#settings")
-        p.click("#langsw [data-v=es]")
+        p.click("#langsw [data-l=es]")
         expect(p.locator(".ph h2")).to_have_text("Réquiem en re menor")
-        p.click("#themesw [data-v=dark]")
+        p.click("#themesw [data-t=dark]")
         p.reload()
         self.assertEqual(p.evaluate("[document.documentElement.lang, document.documentElement.dataset.theme]"), ["es", "dark"])
 
@@ -286,14 +286,14 @@ class App(Base):
     def test_filtre_sur_la_page_en_cours(self):
         p = self.open("/repertoire/romantic-piano-trio/")
         total = p.locator(".wl li").count()
-        p.check("#f-women")  # la page reste, sa liste se réduit
+        p.check("#fWomen")  # la page reste, sa liste se réduit
         expect(p).to_have_url(re.compile(r"/repertoire/romantic-piano-trio/\?women=1$"))
         self.assertEqual(p.locator(".wl .d b").all_text_contents(), ["Clara Schumann", "Fanny Mendelssohn"])
         expect(p.locator(".ph .by")).to_have_text(f"2/{total} avec les filtres")
         p.click(".crumb a:text('Musique de chambre')")
         expect(p).to_have_url(re.compile(r"/family/chamber-music/\?women=1$"))
         self.assertLessEqual(set(p.locator(".wl .d b").all_text_contents()), set(p.evaluate("DB.composers.filter(c => c.comp === 'f').map(c => c.name)")))
-        p.click(".brand a")  # le nom du site réinitialise
+        p.click("#brand")  # le nom du site réinitialise
         expect(p.locator(".tile")).to_have_count(9)
 
     def test_afficher_plus(self):
@@ -326,7 +326,7 @@ class App(Base):
 
     def test_entete_comme_le_site_principal(self):
         p = self.open()
-        box = p.evaluate("(() => { const r = s => document.querySelector(s).getBoundingClientRect(); const b = r('.brand a'); return [r('header').height, r('#q').height, r('#rnd').height, (b.left + b.right) / 2, r('#q').left]; })()")
+        box = p.evaluate("(() => { const r = s => document.querySelector(s).getBoundingClientRect(); const b = r('#brand'); return [r('header').height, r('#q').height, r('#rnd').height, (b.left + b.right) / 2, r('#q').left]; })()")
         self.assertEqual(box[:3], [85, 44, 44])
         self.assertAlmostEqual(box[3], 140, delta=1.5)  # logo et nom centrés sur la colonne des filtres
         self.assertEqual(box[4], 292)
@@ -334,13 +334,13 @@ class App(Base):
         self.assertEqual(p.evaluate("[...document.querySelectorAll('header > .btn')].filter(b => b.offsetWidth).map(b => b.offsetWidth)"), [44] * 4)
         p.keyboard.press("/")
         expect(p.locator("#q")).to_be_focused()
-        expect(p.locator(".search kbd")).to_be_hidden()
+        expect(p.locator(".searchwrap kbd")).to_be_hidden()
 
     def test_colonne_des_filtres_repliable(self):
         p = self.open()
         p.click("#burger")
         expect(p.locator(".side-main")).to_be_hidden()
-        p.wait_for_function("document.querySelector('#side').offsetWidth === 68")
+        p.wait_for_function("document.querySelector('#side').offsetWidth === 64")
         p.reload()
         expect(p.locator("#burger")).to_have_attribute("aria-expanded", "false")
         p.get_by_role("button", name="Afficher les filtres").click()
@@ -420,24 +420,24 @@ class App(Base):
 
     def test_arbre_des_repertoires(self):
         p = self.open("/repertoire/romantic-piano-trio/")
-        expect(p.locator("#fold-rep")).not_to_have_attribute("open", "")  # sections repliées au départ
-        p.click("#fold-rep > summary")
+        expect(p.locator("#foldRepertoire")).not_to_have_attribute("open", "")  # sections repliées au départ
+        p.click("#foldRepertoire > summary")
         expect(p.locator("#tree details[open]")).to_have_count(1)
         expect(p.locator("#tree .cur")).to_contain_text("Trio avec piano romantique")
         p = self.open()
-        p.click("#fold-rep > summary")
+        p.click("#foldRepertoire > summary")
         p.click("#tree [data-family=opera]")
         expect(p).to_have_url(re.compile(r"\?repertoire=[a-z0-9,-]+$"))
         expect(p.locator(".ph .by")).to_contain_text("Opéra - ")
         expect(p.locator(".ffam")).to_have_count(1)
         expect(p.locator("#tree [data-family=opera]")).to_be_focused()
         n = p.evaluate("F.opera.subs.length")
-        expect(p.locator("#fold-rep .fold-n")).to_have_text(str(n))
+        expect(p.locator("#foldRepertoire .fold-n")).to_have_text(str(n))
         p.locator("#tree details[data-f=opera] > summary .cnt").click()
         p.locator("#tree details[data-f=opera] [data-sub]").first.click()
         self.assertTrue(p.evaluate("document.querySelector('#tree [data-family=opera]').indeterminate"))
         p.reload()
-        expect(p.locator("#fold-rep .fold-n")).to_have_text(str(n - 1))
+        expect(p.locator("#foldRepertoire .fold-n")).to_have_text(str(n - 1))
         expect(p.locator("#reset")).to_be_enabled()
 
     def test_pastilles_sur_trois_lignes(self):
@@ -461,10 +461,10 @@ class App(Base):
         expect(p.locator(".map .tip")).to_contain_text("France · 49 compositeurs")
         p.keyboard.press("Enter")
         expect(p).to_have_url(re.compile(r"/map/\?country=FR$"))
-        expect(p.locator("#ms-country .sel > span")).to_have_count(1)
+        expect(p.locator("#msCountry .sel > span")).to_have_count(1)
         expect(p.locator(".w h3").first).to_contain_text("France")
         p.keyboard.press("Enter")
-        expect(p.locator("#ms-country .sel > span")).to_have_count(0)
+        expect(p.locator("#msCountry .sel > span")).to_have_count(0)
         p.click("[data-pick=IT]")
         expect(p.locator(".map .on")).to_have_count(1)
         p.click("[data-rnd-country]")
@@ -483,9 +483,9 @@ class App(Base):
         c = "[...document.querySelectorAll('meta[name=theme-color]')].map(m => m.content)"
         clair, sombre = p.evaluate(c)
         p.click("#settings")
-        p.click("#themesw [data-v=dark]")
+        p.click("#themesw [data-t=dark]")
         self.assertEqual(p.evaluate(c), [sombre, sombre])
-        p.click("#themesw [data-v=auto]")
+        p.click("#themesw [data-t=auto]")
         self.assertEqual(p.evaluate(c), [clair, sombre])
 
     def test_page_api(self):
@@ -510,14 +510,26 @@ class App(Base):
         expect(p.locator("#hero-tgl")).to_have_attribute("aria-expanded", "true")
         self.assertIsNone(p.evaluate("localStorage.getItem('mi-hero')"))
         p.focus("#q")  # recherche : elle prend la place du nom
-        p.wait_for_function("document.querySelector('.search').offsetWidth > 300")
+        p.wait_for_function("document.querySelector('.searchwrap').offsetWidth > 300")
+
+    def test_tiroirs_mobiles_toute_la_hauteur(self):
+        p = self.open("/", width=400)
+        haut = lambda s: p.evaluate("s => { const r = document.querySelector(s).getBoundingClientRect(); return [r.top, r.bottom - innerHeight]; }", s)
+        for bouton, tiroir, fermer in (("#menu", "#side", "#close"), ("#settings", "#setmenu", "#setclose")):
+            p.click(bouton)
+            expect(p.locator(tiroir)).to_be_visible()
+            self.assertEqual(haut(tiroir), [0, 0], tiroir)
+            p.click(fermer)
+            expect(p.locator(tiroir)).to_be_hidden()
+        p.click("#menu")  # « Réinitialiser » : en bas de l'écran, même si les filtres n'occupent pas toute la hauteur
+        self.assertEqual(haut(".side-foot")[1], 0)
 
     def test_mobile(self):
         p = self.open("/", width=360)
         self.assertEqual(p.evaluate("document.documentElement.scrollWidth - innerWidth"), 0)
         p.click("#menu")
-        p.check("#f-start")
-        p.click("#sideclose")
+        p.check("#fStart")
+        p.click("#close")
         expect(p.locator("#side")).to_be_hidden()
         expect(p.locator(".badge")).to_have_text("1")
         self.assertGreater(p.locator(".wl li").count(), 6)
