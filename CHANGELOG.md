@@ -5,6 +5,10 @@
 Changes to Musica Incognita, version by version. The x.y number comes from the latest git tag `vX.Y.0`; the third
 number counts the commits published since that tag (see the site's settings).
 
+## Unreleased: 4.0.0 (v4 branch)
+
+- The classical music site joins Musica Incognita, under `/classical/`: composers, works and recommended recordings, by ensemble and period. One version number for both sites.
+
 ## 3.5.x (published continuously since 2026-12-16)
 
 - Home page: each family has its icon in the title of its card (guitar, metal horns, boombox, saxophone, disco ball, djembe…).

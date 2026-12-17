@@ -35,6 +35,10 @@ reference) and in French (`X.fr.md`), this file and the skills included (see “
   For the user, `./serve.sh` (Linux, macOS) and `serve.bat` (Windows, CRLF line endings through `.gitattributes`)
   at the root do the same and open the browser (`serve --open`). Classic scripts,
   database built into `assets/db.js`.
+- Classical music site: `classical/` (since version 4; `classical/README.md`), served under `/classical/`. `scripts/build.py` always builds
+  both sites, with one version number; `check.py` tests both. It still has its own `src/`, `data/`, `scripts/` and `tests/`: they are to be
+  merged step by step into a single application, where an `isClassical` boolean picks the style and the few differences (the user's choice).
+  Until then, a fix that concerns both sites is made in both. GitHub Pages serves only the root `404.html`: under `/classical/`, it displays the classical site's.
 - World map (`#/map`, `mapPage()` / `buildMap()` in `src/app.js`): background `src/static/assets/world.js`
   (`window.MI_WORLD`, versioned) written by `scripts/worldmap.py` from Natural Earth 50m (public domain, cache
   `data/cache/raw/naturalearth/` not in git), Equal Earth projection, Antarctica removed, micro-states as dots. To be run again

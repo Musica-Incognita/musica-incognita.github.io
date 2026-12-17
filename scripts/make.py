@@ -1,6 +1,6 @@
 """Point d'entrée unique : enchaîne les scripts dans le bon ordre.
 
-    python3 scripts/make.py site              # construit le site (_site/)
+    python3 scripts/make.py site              # construit les deux sites (_site/, _site/classical/)
     python3 scripts/make.py check [--ref X]   # construit et vérifie (comparaison avec le dernier commit ou X)
     python3 scripts/make.py serve [port]      # construit et sert _site/ en local comme GitHub Pages (8000)
                                               # (--open : ouvre le navigateur ; ./serve.sh, serve.bat)
@@ -77,7 +77,7 @@ def serve(*args):
     except OSError as e:
         sys.exit(f"✗ port {port} indisponible ({e.strerror}) : préciser un autre port, ex. serve 8080")
     url = f"http://127.0.0.1:{port}/"
-    print(f"Site local : {url}  (Ctrl+C pour arrêter)", flush=True)
+    print(f"Site local : {url}  (Ctrl+C pour arrêter)\nSite classique : {url}classical/", flush=True)
     if "--open" in args:
         import webbrowser
         webbrowser.open(url)

@@ -6,7 +6,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SINGLE = {"LICENSE-DATA.md"}  # texte de licence : anglais seulement
-DOCS = [p for p in [*ROOT.glob("*.md"), *(ROOT / "docs").rglob("*.md"), *(ROOT / ".claude").rglob("*.md")]]
+DOCS = [p for p in [*ROOT.glob("*.md"), *(ROOT / "docs").rglob("*.md"), *(ROOT / ".claude").rglob("*.md"), *(ROOT / "classical").glob("*.md"), *(ROOT / "classical" / "docs").rglob("*.md")]]
 
 
 def lines(p):

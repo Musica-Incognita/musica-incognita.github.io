@@ -5,6 +5,10 @@
 Évolutions de Musica Incognita, version par version. Le numéro x.y vient du dernier tag git `vX.Y.0` ; le troisième
 chiffre compte les commits publiés depuis ce tag (voir les paramètres du site).
 
+## Non publié : 4.0.0 (branche v4)
+
+- Le site de musique classique rejoint Musica Incognita, sous `/classical/` : compositeurs, œuvres et enregistrements recommandés, par formation et par époque. Un seul numéro de version pour les deux sites.
+
 ## 3.5.x (publiée en continu depuis le 2026-12-16)
 
 - Accueil : chaque famille a son icône dans le titre de sa tuile (guitare, cornes du metal, boombox, saxophone, boule à facettes, djembé…).

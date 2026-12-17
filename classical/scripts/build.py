@@ -1,10 +1,12 @@
-"""Construit le site dans _site/ à partir des seeds (data/seeds/), des traductions (data/i18n/, src/i18n/) et de src/.
+"""Construit le site classique dans _site/classical/ à partir des seeds (data/seeds/), des traductions (data/i18n/, src/i18n/) et de src/.
+Lancé par scripts/build.py, qui construit les deux sites et donne le numéro de version ; seul, il ne refait que /classical/.
 Rapide, sans réseau. Une erreur dans les données arrête la construction avec le fichier et la ligne."""
 import hashlib
 import html
 import json
 import re
 import shutil
+import sys
 import unicodedata
 from collections import Counter
 from pathlib import Path
@@ -13,11 +15,10 @@ import api
 import titles
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = ROOT / "_site"
-BASE = "/classical"  # chemin du site sous musica-incognita.github.io (pas le nom du dépôt : à publier par le site principal)
+BASE = "/classical"  # chemin du site sous musica-incognita.github.io
+SITE = ROOT.parent / "_site" / "classical"
 SITE_URL = "https://musica-incognita.github.io" + BASE
 ERAS = ["medieval", "renaissance", "baroque", "classical", "romantic", "modern", "contemporary"]
-VERSION = "0.1.0"  # provisoire : viendra des tags git quand le dépôt existera
 WORK_LIMIT = 29  # œuvres par répertoire : un plafond, pas une cible (une dizaine), comme sur le site principal
 COMPOSER_AIM, COMPOSER_LIMIT = 10, 12  # œuvres par compositeur ou compositrice sur tout le site : environ 10 (signalé au-delà), jamais plus de 12
 LANGS = {"en": "English", "es": "Español", "fr": "Français"}  # en : langue par défaut
@@ -270,7 +271,7 @@ def js(v):
     return json.dumps(v, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
 
 
-def write_site(db, i18n):
+def write_site(db, i18n, version):
     shutil.rmtree(SITE, ignore_errors=True)
     shutil.copytree(ROOT / "src/static", SITE)
     assets = SITE / "assets"
@@ -285,7 +286,7 @@ def write_site(db, i18n):
     for name, text in out.items():
         (assets / name).write_text(text, "utf-8")
         ver[name] = f"{BASE}/assets/{name}?v={hashlib.sha256(text.encode()).hexdigest()[:10]}"
-    boot = {"base": BASE, "version": VERSION, "def": "en", "db": ver["db.js"], "app": ver["app.js"],
+    boot = {"base": BASE, "version": version, "def": "en", "db": ver["db.js"], "app": ver["app.js"],
             "world": f"{BASE}/assets/world.js?v={hashlib.sha256((assets / 'world.js').read_bytes()).hexdigest()[:10]}",
             "langs": {c: {"name": n, "src": ver[f"i18n/{c}.js"]} for c, n in LANGS.items()}}
     page = ((ROOT / "src/index.html").read_text("utf-8").replace("/*__CSS__*/", ver["app.css"]).replace("/*__BOOT__*/", js(boot))
@@ -306,10 +307,10 @@ def write_site(db, i18n):
 def main():
     db, i18n = build_db()
     (ROOT / "data/db.json").write_text(json.dumps(db, ensure_ascii=False, indent=1), "utf-8")
-    n = write_site(db, i18n)
+    n = write_site(db, i18n, sys.argv[1] if len(sys.argv) > 1 else "dev")
     print(f"{len(db['families'])} formations, {len(db['repertoires'])} répertoires, {len(db['works'])} œuvres, "
           f"{sum(len(w['recs']) for w in db['works'])} enregistrements, {len(db['composers'])} compositeurs, {len(db['performers'])} interprètes")
-    print(f"site -> _site/ ({n} pages ; en local : ./serve.sh)")
+    print(f"site classique -> _site/classical/ ({n} pages)")
 
 
 if __name__ == "__main__":

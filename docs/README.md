@@ -30,6 +30,7 @@ _site/assets/app.css, app.js     copies of src/style.css and src/app.js
 _site/assets/db.js               data (window.MI_DB, compact database)
 _site/docs/design-system/        component catalogue
 _site/api/                       static API (JSON, scripts/api.py)
+_site/classical/                 classical music site (classical/scripts/build.py, run by build.py)
 _site/…                          copy of src/static/: fonts, logo, icons, manifest, preview images, favicon
 ```
 

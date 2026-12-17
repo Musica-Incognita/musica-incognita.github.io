@@ -1,6 +1,6 @@
 // Musica Incognita · Classique : application d'une page. Les routes s'écrivent « #/work/<id> » dans le code ; l'adresse
 // visible est un vrai chemin sous BOOT.base (/classical/work/<id>/), avec une page HTML par adresse (scripts/build.py).
-const REPO = 'https://github.com/Musica-Incognita/musica-incognita-classical';
+const REPO = 'https://github.com/Musica-Incognita/musica-incognita.github.io';
 const BOOT = window.MI_BOOT, DB = window.MI_DB;
 const $ = (s, r = document) => r.querySelector(s), $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -368,7 +368,7 @@ function api() {
     <h3>${T('api.fields')}</h3>${table([T('api.field'), T('api.description')], ['name', 'url', 'api', 'approximate', 'recordings', 'versions'].map(k => [code(k), T('api.f_' + k)]))}
     <h3>${T('api.examples')}</h3><pre class="code"><code>curl ${esc(base)}works/${w.id}.json</code></pre>
     <pre class="code"><code>${esc(`const r = await fetch('${base}works/${w.id}.json');\nconst work = await r.json();\nconsole.log(work.recordings.map(x => x.performers[0].name));`)}</code></pre>
-    <h3>${T('api.rules')}</h3><ul>${['get', 'cors', 'updates', 'license'].map(k => `<li>${T('api.rule_' + k)}</li>`).join('')}<li>${ext(REPO + '/blob/main/' + T('api.doc_file'), T('api.doc'))}</li></ul></div>` };
+    <h3>${T('api.rules')}</h3><ul>${['get', 'cors', 'updates', 'license'].map(k => `<li>${T('api.rule_' + k)}</li>`).join('')}<li>${ext(REPO + '/blob/main/classical/' + T('api.doc_file'), T('api.doc'))}</li></ul></div>` };
 }
 const notFound = () => ({ lost: true, title: T('not_found'), html: head({ title: T('not_found') }) + `<div class="w"><p>${T('not_found_text')}</p><a class="btn solid" href="#/">${T('back_home')}</a></div>` });
 
@@ -525,7 +525,7 @@ function render() {
   const r = !kind ? home() : kind === 'composers' && !id ? composers() : kind === 'about' && !id ? about() : kind === 'api' && !id ? api() : kind === 'map' && !id ? mapPage() : page && id in page[0] ? page[1](page[0][id]) : notFound();
   document.title = (r.title ? r.title + ' - ' : '') + 'Musica Incognita ' + T('label');
   const m = $('#main');
-  const foot = [['#/about', T('about')], ['#/composers', T('composers')], ['#/map', T('map')], ['#/api', 'API'], [REPO, 'GitHub', ' target="_blank" rel="noopener"'], ['/', T('main_site'), ' target="_self"']];
+  const foot = [['#/about', T('about')], ['#/composers', T('composers')], ['#/map', T('map')], ['#/api', 'API'], [REPO, 'GitHub', ' target="_blank" rel="noopener"']];
   document.body.classList.toggle('p404', !!r.lost);
   m.innerHTML = r.html + `<button class="btn ic" id="totop" type="button" title="${T('to_top')}" aria-label="${T('to_top')}">${UP}</button>
     <footer class="foot"><div>Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div>

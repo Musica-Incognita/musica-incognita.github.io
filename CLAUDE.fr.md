@@ -35,6 +35,10 @@ référence) et en français (`X.fr.md`), ce fichier et les skills compris (voir
   Pour l'utilisateur, `./serve.sh` (Linux, macOS) et `serve.bat` (Windows, fins de ligne CRLF via `.gitattributes`)
   à la racine font de même et ouvrent le navigateur (`serve --open`). Scripts classiques,
   base intégrée à `assets/db.js`.
+- Site de musique classique : `classical/` (depuis la version 4 ; `classical/README.fr.md`), servi sous `/classical/`. `scripts/build.py` construit toujours
+  les deux sites, avec un seul numéro de version ; `check.py` teste les deux. Il a encore ses propres `src/`, `data/`, `scripts/` et `tests/` : à
+  fusionner peu à peu en une seule application, où un booléen `isClassical` choisit le style et les quelques différences (choix de l'utilisateur).
+  D'ici là, une correction qui concerne les deux sites se fait dans les deux. GitHub Pages ne sert que la `404.html` de la racine : sous `/classical/`, elle affiche celle du site classique.
 - Carte du monde (`#/map`, `mapPage()` / `buildMap()` dans `src/app.js`) : fond `src/static/assets/world.js`
   (`window.MI_WORLD`, versionné) écrit par `scripts/worldmap.py` depuis Natural Earth 50m (domaine public, cache
   `data/cache/raw/naturalearth/` hors git), projection Equal Earth, Antarctique retiré, micro-États en points. À relancer

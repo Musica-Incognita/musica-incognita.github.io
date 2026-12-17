@@ -977,6 +977,12 @@ def write_site(payload, db):
         p404 = p404.replace(mark, html.escape(val, quote=True))
     assert p404.count("<body>") == 1 and "__URL__" not in p404
     p404 = p404.replace("<body>", '<body class="p404">')
+    # GitHub Pages n'a qu'une page 404, celle de la racine : sous /classical/, elle écrit à sa place celle du site classique ;
+    # <plaintext> neutralise la suite de la page (ni ses scripts, ni ses styles ne sont lus). Provisoire, jusqu'au gabarit commun
+    assert p404.count("<head>\n") == 1
+    p404 = p404.replace("<head>\n", "<head>\n<script>if (location.pathname.startsWith('/classical/')) { const x = new XMLHttpRequest();"
+                        " x.open('GET', '/classical/404.html', false); x.send(); document.write(x.responseText + '<plaintext hidden>');"
+                        " addEventListener('DOMContentLoaded', () => document.querySelector('plaintext').remove()); }</script>\n")
     (SITE / "404.html").write_text(p404, encoding="utf-8")
     # catalogue du design system, servi sur /docs/design-system/catalogue.html
     sys.path.insert(0, str(ROOT / "scripts"))
@@ -1237,7 +1243,10 @@ def main():
           f"{st['families']} familles, {st['countries']} pays, {st['withWomen']} artistes femmes ou groupes avec au moins une femme")
     print(f"MusicBrainz: {st['mb']} artistes identifiés, {st['verifiedAlbums']} albums vérifiés")
     print(f"{len(warnings)} avertissements -> data/reports/build-warnings.txt")
-    print(f"site -> _site/ ({n_pages} pages ; en local : python3 scripts/make.py serve)")
+    print(f"site -> _site/ ({n_pages} pages ; en local : python3 scripts/make.py serve)", flush=True)
+    # site classique (classical/), dans le même _site/ et avec le même numéro de version : toujours reconstruit avec le site principal
+    if code := subprocess.run([sys.executable, str(ROOT / "classical" / "scripts" / "build.py"), version or "?"]).returncode:
+        sys.exit(code)
 
 
 if __name__ == "__main__":

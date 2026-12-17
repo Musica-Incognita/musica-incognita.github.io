@@ -4,7 +4,7 @@
 
 Presentation page on the site: `/classical/api/` (`api()` in `src/app.js`).
 
-The site publishes its data as JSON under `https://musica-incognita.github.io/classical/api/` (planned address, the site is not online yet). These are files
+The site publishes its data as JSON under `https://musica-incognita.github.io/classical/api/`. These are files
 written on every build by `scripts/api.py` (called by `build.py`): GET requests only, no parameters, no authentication. GitHub Pages answers with
 `Access-Control-Allow-Origin: *` and a 10-minute cache. Data licence: CC BY 4.0, Musica Incognita.
 

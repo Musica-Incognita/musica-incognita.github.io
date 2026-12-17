@@ -20,7 +20,9 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).parent))
 import build  # noqa: E402
 
-PAGES = ["/", "/family/rock/", "/subgenre/british-invasion/", "/artist/the-beatles/", "/ranking/", "/map/", "/about/", "/api/"]
+PAGES = ["/", "/family/rock/", "/subgenre/british-invasion/", "/artist/the-beatles/", "/ranking/", "/map/", "/about/", "/api/",
+         "/classical/", "/classical/work/wolfgang-amadeus-mozart-requiem-in-d-minor/", "/classical/composers/", "/classical/map/"]
+MISSING = ["/adresse-inconnue/", "/classical/adresse-inconnue/"]  # code 404, page « introuvable » du bon site
 RUN_TRIES, LIVE_TRIES, PAUSE = 20, 40, 15  # essais, secondes entre deux essais
 
 
@@ -75,10 +77,10 @@ def check_pages(site, version):
     bad = []
     with sync_playwright() as pw:
         browser = pw.chromium.launch()
-        for path in PAGES + ["/adresse-inconnue/"]:
+        for path in PAGES + MISSING:
             page, errors = browser.new_page(), []
             page.on("pageerror", lambda e: errors.append(str(e)))
-            want, status, shown = 404 if path == "/adresse-inconnue/" else 200, None, ""
+            want, status, shown = 404 if path in MISSING else 200, None, ""
             try:
                 status = page.goto(site + path, wait_until="load", timeout=60000).status
                 page.wait_for_selector("#main > *", timeout=15000)

@@ -2,25 +2,25 @@
 
 *English · [Français](README.fr.md)*
 
-Sister site of [Musica Incognita](https://musica-incognita.github.io/) for classical music: composer → work → recommended
-recordings. Static site, no framework, in English, Spanish and French. Not published yet; planned address:
-`https://musica-incognita.github.io/classical/` (GitHub repository `musica-incognita-classical`; GitHub Pages would use the repository name as the address: for `/classical/`, the main site's publication will have to include this one).
+The classical part of [Musica Incognita](https://musica-incognita.github.io/), served under `/classical/`: composer → work → recommended
+recordings. Static site, no framework, in English, Spanish and French. Since version 4 it lives in this folder of the main repository: one
+build, one version number, one publication. Its code is still separate; it will be shared with the main site step by step.
 
 ## Running it
 
-`./serve.sh` builds the site and opens http://127.0.0.1:8001/classical/ (`./serve.sh 8090` for another port). If
-`../musica-incognita` is built, the main site is served at the root, as online: theme, language and streaming service are shared.
+From the root of the repository, as for the main site ([README](../README.md#development)): `./serve.sh`, then
+http://127.0.0.1:8000/classical/. Theme, language and streaming service are shared by both sites.
 
-| Command | Effect |
+| Command (from the root) | Effect |
 |---|---|
-| `python3 scripts/make.py site` | builds `_site/` (no network) |
-| `python3 scripts/make.py check` | builds, then runs the unit and interface tests |
-| `python3 scripts/make.py serve [port] [--open]` | builds and serves |
-| `python3 scripts/images.py` | makes the icons and the link preview image again (after a change of the logo or the fonts) |
+| `python3 scripts/make.py site` | builds both sites (`_site/`, `_site/classical/`) |
+| `python3 scripts/make.py check` | builds and checks both sites |
+| `python3 classical/scripts/build.py` | builds only `_site/classical/` again (version shown: “dev”) |
+| `python3 classical/scripts/images.py` | makes the icons and the link preview image again (after a change of the logo or the fonts) |
 
 ## Interface
 
-Same display rules as the main site (its design system: `docs/design-system/` in `musica-incognita`), in this site's colours. A rule that changes there must be carried
+Same display rules as the main site (its design system: [docs/design-system/](../docs/design-system/README.md)), in this site's colours. A rule that changes there must be carried
 over here. Intended differences: a plain rule, in the colour of the ensemble or burgundy, replaces the multicoloured one, the gradient of the fields goes from burgundy to beige, works stay as rows (not cards) on mobile.
 
 Also different, because of the data: no album ranking (the list of composers takes its place in the header), filters by period, length and repertoire, “Listen” button reduced to its icon in
@@ -62,6 +62,6 @@ Wolfgang Amadeus Mozart | Requiem en ré mineur | K. 626 | 1791 | 50 | +
 
 ## Licences
 
-Code: MIT (`LICENSE`). Editorial content: CC BY 4.0. Fonts Archivo, Inter, Righteous and Pinyon Script, and the treble clef of the
+Code: MIT ([LICENSE](../LICENSE)). Editorial content: CC BY 4.0. Fonts Archivo, Inter, Righteous and Pinyon Script, and the treble clef of the
 logo (from Bravura): SIL OFL 1.1. Flags: Twemoji, CC BY 4.0.
-Editorial content: `LICENSE-DATA.md`. Map background: Natural Earth, public domain.
+Details: [LICENSE-DATA.md](../LICENSE-DATA.md). Map background: Natural Earth, public domain.

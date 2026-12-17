@@ -1,4 +1,4 @@
-"""Interface (Playwright), site servi sous /classical/ comme en ligne : python3 -m unittest discover -s tests/navigateur"""
+"""Interface du site classique (Playwright), servi sous /classical/ comme en ligne : python3 -m unittest discover -s classical/tests/navigateur"""
 import re
 import sys
 import unittest
@@ -6,7 +6,7 @@ from pathlib import Path
 
 from playwright.sync_api import expect, sync_playwright
 
-ROOT = Path(__file__).resolve().parents[2]
+ROOT = Path(__file__).resolve().parents[3]
 sys.path.insert(0, str(ROOT / "scripts"))
 from server import served  # noqa: E402
 
@@ -16,7 +16,7 @@ REQ = "/work/wolfgang-amadeus-mozart-requiem-in-d-minor/"
 class Base(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls._srv = served({"/classical": ROOT / "_site"})
+        cls._srv = served(ROOT / "_site")
         cls.base = cls._srv.__enter__() + "/classical"
         cls.pw = sync_playwright().start()
         cls.browser = cls.pw.chromium.launch()
@@ -350,8 +350,8 @@ class App(Base):
         for width in (1300, 360):
             p = self.open("/rien/", width=width)  # page courte
             expect(p.locator(".foot > div")).to_have_text("Made with ♥ and Claude Code")
-            self.assertEqual(p.locator(".foot-nav a").all_text_contents(), ["À propos", "Compositeurs", "Carte", "API", "GitHub", "Musica Incognita"])
-            self.assertEqual(p.locator(".foot-nav a").nth(4).get_attribute("href"), "https://github.com/Musica-Incognita/musica-incognita-classical")
+            self.assertEqual(p.locator(".foot-nav a").all_text_contents(), ["À propos", "Compositeurs", "Carte", "API", "GitHub"])
+            self.assertEqual(p.locator(".foot-nav a").nth(4).get_attribute("href"), "https://github.com/Musica-Incognita/musica-incognita.github.io")
             self.assertEqual(p.evaluate("new Set([...document.querySelectorAll('.foot-nav a')].map(a => a.offsetTop)).size"), 1)
             self.assertEqual(p.evaluate("Math.round(document.querySelector('.foot').getBoundingClientRect().bottom)"), 900)  # en bas d'une page courte
             self.assertEqual(p.evaluate("document.documentElement.scrollWidth - innerWidth"), 0)

@@ -64,10 +64,20 @@ ROBUST_ROUTES = ["/?subgenre=inconnu", "/?comp=q&country=ZZ&ranked=x", "/ranking
                  f"/?country={XSS}&subgenre={XSS}", "/artist/inconnu/", "/subgenre/inconnu/", "/family/inconnu/", "/artist/%E0/", "/inconnu/",
                  "/?lang=en&subgenre=jungle&decade=1990&comp=f,fx", "/#/a/the-beatles", "/artist/constructor/", "/family/__proto__/",
                  "/?subgenre=constructor&country=toString"]
-FAST_ROUTES = ["/?lang=fr", "/artist/the-beatles/?lang=fr", "/ranking/?lang=en", "/?lang=fr&country=FR&decade=1970", f"/?decade={XSS}", "/inconnu/"]
+# site classique (classical/, servi sous /classical/)
+CLASSICAL_ROUTES = ["/classical/?lang=fr", "/classical/family/opera/?lang=en", "/classical/repertoire/romantic-piano-trio/?lang=fr",
+                    "/classical/work/wolfgang-amadeus-mozart-requiem-in-d-minor/?lang=fr", "/classical/composer/clara-schumann/?lang=en",
+                    "/classical/composers/?lang=fr", "/classical/?lang=fr&country=FR", "/classical/about/?lang=en", "/classical/api/?lang=fr"]
+CLASSICAL_ROBUST = [f"/classical/?era={XSS}&country={XSS}", "/classical/work/constructor/", "/classical/inconnu/"]
+CLASSICAL_SHOTS = [(size, flags, r) for size, flags in (("1400,1000", ""), ("1400,1000", "--force-dark-mode"), ("400,1000", ""))
+                   for r in (CLASSICAL_ROUTES[0], CLASSICAL_ROUTES[2], CLASSICAL_ROUTES[3], CLASSICAL_ROUTES[5])]
+FAST_ROUTES = ["/?lang=fr", "/artist/the-beatles/?lang=fr", "/ranking/?lang=en", "/?lang=fr&country=FR&decade=1970", f"/?decade={XSS}", "/inconnu/",
+               *CLASSICAL_ROUTES[:1], *CLASSICAL_ROUTES[3:4], *CLASSICAL_ROBUST[2:]]
 # --fast : tests d'interface essentiels (début du nom) ; test_contrastes.py se limite alors à quelques pages (MI_FAST)
 FAST_TESTS = ["test_contrastes.", "test_mobile.", "test_interface.Interface.test_fiche_artiste_sans_defilement",
-              "test_interface.Interface.test_liens_des_familles", "test_interface.Interface.test_artistes_proches"]
+              "test_interface.Interface.test_liens_des_familles", "test_interface.Interface.test_artistes_proches",
+              "test_app.App.test_navigation_et_historique", "test_app.App.test_chaque_page_de_la_base_s_affiche", "test_app.App.test_adresse_inconnue"]
+BROWSER_TESTS = [ROOT / "tests" / "navigateur", ROOT / "classical" / "tests" / "navigateur"]
 JOBS = min(4, os.cpu_count() or 1)  # navigateurs lancés en même temps
 
 
@@ -185,16 +195,16 @@ def data_checks():
 def unit_tests():
     """Tests unitaires (tests/) : lecture des seeds, classement agrégé, albums affichés, base compacte,
     cache de enrich.py (sans réseau)."""
-    return run_tests("Tests unitaires (tests/)", "tests")
+    return run_tests("Tests unitaires (tests/)", "tests") & run_tests("Tests unitaires du site classique (classical/tests/)", "classical/tests")
 
 
 def interface_ids():
-    """Tests de tests/navigateur/ (module.Classe.test), lus sans les importer."""
+    """Tests d'interface des deux sites, [(dossier, module.Classe.test)], lus sans les importer."""
     out = []
-    for f in sorted((ROOT / "tests" / "navigateur").glob("test_*.py")):
+    for d, f in ((d, f) for d in BROWSER_TESTS for f in sorted(d.glob("test_*.py"))):
         for c in ast.parse(f.read_text(encoding="utf-8")).body:
             if isinstance(c, ast.ClassDef):
-                out += [f"{f.stem}.{c.name}.{m.name}" for m in c.body if isinstance(m, ast.FunctionDef) and m.name.startswith("test")]
+                out += [(d, f"{f.stem}.{c.name}.{m.name}") for m in c.body if isinstance(m, ast.FunctionDef) and m.name.startswith("test")]
     return out
 
 
@@ -210,17 +220,17 @@ def interface_tests(fast=False, extra=()):
         return False
     ids = interface_ids()
     for x in extra:
-        if not any(i.startswith(f"test_{x}.") or x in i for i in ids):
-            sys.exit(f"--tests {x} : aucun test de ce nom dans tests/navigateur/")
+        if not any(i.startswith(f"test_{x}.") or x in i for _, i in ids):
+            sys.exit(f"--tests {x} : aucun test de ce nom dans tests/navigateur/ ni classical/tests/navigateur/")
     if fast:
-        ids = [i for i in ids if i.startswith(tuple(FAST_TESTS)) or any(i.startswith(f"test_{x}.") or x in i for x in extra)]
-    print(f"== Tests d'interface (tests/navigateur/, Playwright, {JOBS} à la fois)")
+        ids = [(d, i) for d, i in ids if i.startswith(tuple(FAST_TESTS)) or any(i.startswith(f"test_{x}.") or x in i for x in extra)]
+    print(f"== Tests d'interface des deux sites (Playwright, {JOBS} à la fois)")
     # lots de quelques tests, chacun dans son processus (son serveur et son navigateur) ; les plus longs seuls et d'abord
-    long = [i for i in ids if i.startswith("test_contrastes.")]
-    rest = [i for i in ids if i not in long]
-    lots = [[i] for i in long] + [rest[k:k + 5] for k in range(0, len(rest), 5)]
+    long = [(d, [i]) for d, i in ids if i.startswith("test_contrastes.")]
+    rest = {d: [i for x, i in ids if x == d and not i.startswith("test_contrastes.")] for d in BROWSER_TESTS}
+    lots = long + [(d, l[k:k + 5]) for d, l in rest.items() for k in range(0, len(l), 5)]
     env = {**os.environ, **({"MI_FAST": "1"} if fast else {})}
-    run = lambda lot: subprocess.run([sys.executable, "-m", "unittest", *lot], cwd=ROOT / "tests" / "navigateur", capture_output=True, text=True, env=env)
+    run = lambda lot: subprocess.run([sys.executable, "-m", "unittest", *lot[1]], cwd=lot[0], capture_output=True, text=True, env=env)
     with ThreadPoolExecutor(JOBS) as pool:
         res = list(pool.map(run, lots))
     ran = sum(int(m.group(1)) for r in res for m in re.finditer(r"^Ran (\d+) test", r.stderr, re.M))
@@ -293,29 +303,27 @@ def og_checks(strict):
 def file_checks(site):
     """Tout fichier local appelé par les pages, la feuille de style ou le manifeste doit exister dans le site."""
     missing = []
-    for page in ("index.html", "404.html"):
+    for page in ("index.html", "404.html", "classical/index.html", "classical/404.html"):
         p = site / page
         if not p.exists():
             missing.append(page)
             continue
         text = p.read_text(encoding="utf-8")
         # fichiers chargés par le script de démarrage (MI_BOOT : langues, base, code), puis attributs
-        refs = re.findall(r'"(?:src|db|app)": "([^"#?]+)', text) + re.findall(r'(?:href|src|content)="([^"#?]+)', text)
+        refs = re.findall(r'"(?:src|db|app|world)": ?"([^"#?]+)', text) + re.findall(r'(?:href|src|content)="([^"#?]+)', text)
         for ref in refs:
             if ref.startswith(("http", "data:", "mailto:")) or " " in ref or "." not in ref.split("/")[-1]:
                 continue
             if not (site / ref.lstrip("/")).exists():
                 missing.append(f"{page} → {ref}")
-    css = site / "assets" / "app.css"
-    if css.exists():
-        missing += [f"app.css → {u}" for u in re.findall(r"url\(([^)\"']+)\)", css.read_text(encoding="utf-8"))
+    for css in (site / "assets" / "app.css", site / "classical" / "assets" / "app.css"):
+        missing += [f"{css.relative_to(site)} → {u}" for u in re.findall(r"url\(([^)\"']+)\)", css.read_text(encoding="utf-8"))
                     if not (css.parent / u).exists()]
-    man = site / "assets" / "site.webmanifest"
-    if man.exists():
-        missing += [f"manifeste → {u}" for u in re.findall(r'"src": "([^"]+)"', man.read_text(encoding="utf-8"))
+    for man in (site / "assets" / "site.webmanifest", site / "classical" / "assets" / "site.webmanifest"):
+        missing += [f"{man.relative_to(site)} → {u}" for u in re.findall(r'"src": "([^"]+)"', man.read_text(encoding="utf-8"))
                     if not (man.parent / u).exists()]
     for f in ("favicon.ico", "apple-touch-icon.png", "assets/og.png", "docs/design-system/catalogue.html", "docs/design-system/catalogue.fr.html", "robots.txt",
-              "api/index.json", "api/ranking.json"):
+              "api/index.json", "api/ranking.json", "classical/api/index.json"):
         if not (site / f).exists():
             missing.append(f)
     results = [("fichiers manquants", missing)]
@@ -372,7 +380,7 @@ def js_errors(base, routes):
         outs = list(pool.map(load, routes))
     for r, out in zip(routes, outs):
         errs = [m.group(1) for m in re.finditer(r'CONSOLE[^\]]*\] "(Uncaught[^"]*)"', out.stderr)]
-        if 'class="w"' not in out.stdout:
+        if FOOTER not in out.stdout:  # pied de page, écrit par app.js sur chaque page des deux sites
             errs.append("page vide")
         if "onerror=" in out.stdout or "<title>XSS" in out.stdout:
             errs.append("valeur de l'URL injectée dans la page")
@@ -413,34 +421,35 @@ def compare(ref):
         subprocess.run(["git", "worktree", "add", "-q", "--detach", str(wt), ref], cwd=ROOT, check=True)
         try:
             subprocess.run([sys.executable, "scripts/build.py"], cwd=wt, check=True, capture_output=True)
+            both = (wt / "classical").exists()  # absent des commits d'avant la version 4
             with served(site_dir(wt)) as old, served(site_dir(ROOT)) as new:
-                compare_sites(ref, old, new, tmp)
+                compare_sites(ref, old, new, tmp, DOM_ROUTES + CLASSICAL_ROUTES * both, SHOTS + CLASSICAL_SHOTS * both)
         finally:
             subprocess.run(["git", "worktree", "remove", "--force", str(wt)], cwd=ROOT)
 
 
-def compare_sites(ref, old, new, tmp):
-    """old, new : adresses des sites servis (référence et site courant)."""
+def compare_sites(ref, old, new, tmp, routes, shots):
+    """old, new : adresses des sites servis (référence et site courant) ; routes, shots : pages et captures comparées."""
     print(f"== DOM comparé à {ref}")
     same = 0
     with ThreadPoolExecutor(JOBS) as pool:
-        doms = list(pool.map(lambda r: (dom(old, r), dom(new, r)), DOM_ROUTES))
-    for r, (a, b) in zip(DOM_ROUTES, doms):
+        doms = list(pool.map(lambda r: (dom(old, r), dom(new, r)), routes))
+    for r, (a, b) in zip(routes, doms):
         if a == b:
             same += 1
         else:
             print(f"  différent : {r}")
-    print(f"  identiques : {same} / {len(DOM_ROUTES)}")
+    print(f"  identiques : {same} / {len(routes)}")
     print(f"== Captures comparées à {ref}")
 
     def both(k):
-        size, flags, route = SHOTS[k]
+        size, flags, route = shots[k]
         a, b = Path(tmp) / f"a{k}.png", Path(tmp) / f"b{k}.png"
         shot(old, size, flags, route, a)
         shot(new, size, flags, route, b)
-        return f"  {size:9} {flags or 'clair':17} {route:34} {diff_shots(a, b)}"
+        return f"  {size:9} {flags or 'clair':17} {route:66} {diff_shots(a, b)}"
     with ThreadPoolExecutor(JOBS) as pool:
-        print("\n".join(pool.map(both, range(len(SHOTS)))))
+        print("\n".join(pool.map(both, range(len(shots)))))
 
 
 def main():
@@ -469,7 +478,7 @@ def main():
         if not shutil.which("chromium"):
             sys.exit("chromium introuvable : comparaison impossible (utiliser --static)")
         with served(site_dir(ROOT)) as base:
-            ok &= js_errors(base, FAST_ROUTES if args.fast else DOM_ROUTES + ROBUST_ROUTES)
+            ok &= js_errors(base, FAST_ROUTES if args.fast else DOM_ROUTES + ROBUST_ROUTES + CLASSICAL_ROUTES + CLASSICAL_ROBUST)
             ok &= unpack_check(site_dir(ROOT), base)
         ok &= interface_tests(args.fast, args.tests)
         if args.fast:

@@ -2,25 +2,25 @@
 
 *[English](README.md) · Français*
 
-Site voisin de [Musica Incognita](https://musica-incognita.github.io/) pour la musique classique : compositeur → œuvre →
-enregistrements recommandés. Site statique, sans framework, en anglais, espagnol et français. Pas encore publié ; adresse
-prévue : `https://musica-incognita.github.io/classical/` (dépôt GitHub `musica-incognita-classical` ; GitHub Pages donnerait au site l'adresse du nom du dépôt : pour `/classical/`, c'est la publication du site principal qui devra l'inclure).
+La partie classique de [Musica Incognita](https://musica-incognita.github.io/), servie sous `/classical/` : compositeur → œuvre →
+enregistrements recommandés. Site statique, sans framework, en anglais, espagnol et français. Depuis la version 4, elle vit dans ce dossier du
+dépôt principal : un seul build, un seul numéro de version, une seule publication. Son code est encore à part ; il sera partagé peu à peu avec le site principal.
 
 ## Lancer le site
 
-`./serve.sh` construit le site et ouvre http://127.0.0.1:8001/classical/ (`./serve.sh 8090` pour un autre port). Si
-`../musica-incognita` est construit, le site principal est servi à la racine, comme en ligne : thème, langue et service d'écoute sont partagés.
+Depuis la racine du dépôt, comme pour le site principal ([README](../README.fr.md#développement)) : `./serve.sh`, puis
+http://127.0.0.1:8000/classical/. Thème, langue et service d'écoute sont communs aux deux sites.
 
-| Commande | Effet |
+| Commande (depuis la racine) | Effet |
 |---|---|
-| `python3 scripts/make.py site` | construit `_site/` (sans réseau) |
-| `python3 scripts/make.py check` | construit, puis lance les tests unitaires et d'interface |
-| `python3 scripts/make.py serve [port] [--open]` | construit et sert |
-| `python3 scripts/images.py` | refait les icônes et l'image d'aperçu des liens (après un changement du logo ou des polices) |
+| `python3 scripts/make.py site` | construit les deux sites (`_site/`, `_site/classical/`) |
+| `python3 scripts/make.py check` | construit et vérifie les deux sites |
+| `python3 classical/scripts/build.py` | ne refait que `_site/classical/` (version affichée : « dev ») |
+| `python3 classical/scripts/images.py` | refait les icônes et l'image d'aperçu des liens (après un changement du logo ou des polices) |
 
 ## Interface
 
-Mêmes règles d'affichage que le site principal (son système de design : `docs/design-system/` de `musica-incognita`), aux couleurs de ce site. Une règle qui change là-bas est à
+Mêmes règles d'affichage que le site principal (son système de design : [docs/design-system/](../docs/design-system/README.fr.md)), aux couleurs de ce site. Une règle qui change là-bas est à
 reporter ici. Différences voulues : un filet uni, de la couleur de la formation ou bordeaux, remplace le filet multicolore, le dégradé des champs va du bordeaux au beige, les œuvres restent en lignes (pas en fiches) sur mobile.
 
 Aussi différents, à cause des données : pas de classement des albums (la liste des compositeurs en tient lieu dans l'en-tête), filtres par époque, durée et répertoire, bouton « Écouter » réduit à
@@ -62,6 +62,6 @@ Wolfgang Amadeus Mozart | Requiem en ré mineur | K. 626 | 1791 | 50 | +
 
 ## Licences
 
-Code : MIT (`LICENSE`). Contenu éditorial : CC BY 4.0. Polices Archivo, Inter, Righteous et Pinyon Script, et clé de sol du logo
+Code : MIT ([LICENSE](../LICENSE)). Contenu éditorial : CC BY 4.0. Polices Archivo, Inter, Righteous et Pinyon Script, et clé de sol du logo
 (tirée de Bravura) : SIL OFL 1.1. Drapeaux : Twemoji, CC BY 4.0.
-Contenu éditorial : `LICENSE-DATA.md`. Fond de carte : Natural Earth, domaine public.
+Détails : [LICENSE-DATA.md](../LICENSE-DATA.md). Fond de carte : Natural Earth, domaine public.

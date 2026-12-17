@@ -66,8 +66,11 @@ data/                seeds (sélection éditoriale), i18n, caches, rapports de c
 scripts/             make (point d'entrée), build, check, enrich, charts, logo, icons, og, worldmap, catalogue,
                      api, captures, verify_live, server, chrome
 tests/               tests unitaires ; tests/navigateur/ : tests d'interface (Playwright)
+classical/           site de musique classique, servi sous /classical/ (avec ses propres src/, data/, scripts/, tests/ pour l'instant)
 docs/                données, design system, captures ; en anglais (X.md) et en français (X.fr.md)
 ```
+
+Le site de musique classique ([classical/](classical/README.fr.md)) est construit, vérifié et publié avec le site principal.
 
 Documentation : [format des données et procédures](docs/data.fr.md) · [API JSON en lecture seule](docs/api.fr.md) · [design system](docs/design-system/README.fr.md) ·
 [sommaire](docs/README.fr.md).
