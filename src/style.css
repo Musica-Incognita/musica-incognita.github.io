@@ -50,6 +50,8 @@
   /* états : choix en cours et boutons pleins ; cases cochées et compteur du bouton des filtres ; bordure d'un champ au focus */
   --solid:var(--fg);--on-solid:var(--bg);--accent:var(--link);--on-accent:var(--bg);--focus-line:var(--rainbow);
   --script:"Pinyon Script",cursive;--t-script:27px;  /* étiquette manuscrite du site classique */
+  /* listes du site classique : œuvres (« Pour commencer », enregistrement, durée ; page d'un interprète : enregistrement seul), compositeurs */
+  --wl-start:132px;--wl-rec:23%;--wl-min:58px;--wl-one:32%;--cl-w:340px;--sup-size:.68em;
   /* or des classements : icône, texte, et l'échelle des fonds (même clarté que les gris de même niveau) ; --el-gold suit --el */
   --gold:light-dark(#8f6200,#f0c050);--gold-ink:light-dark(#704c00,#f0c050);
   --gold-2:light-dark(oklch(.933 .075 88),oklch(.279 .045 88));--gold-3:light-dark(oklch(.897 .1 88),oklch(.328 .055 88));--el-gold:var(--gold-2);
@@ -129,40 +131,55 @@
   --link:light-dark(oklch(.39 .135 18),oklch(.78 .095 22));
   --solid:light-dark(oklch(.36 .125 18),oklch(.43 .125 18));--on-solid:#fffaf0;--accent:var(--solid);--on-accent:var(--on-solid);
   --focus-line:linear-gradient(90deg,light-dark(oklch(.48 .16 18),oklch(.72 .13 20)),light-dark(oklch(.58 .12 45),oklch(.78 .10 55)),light-dark(oklch(.70 .11 80),oklch(.84 .09 85)));
-  --logo-size:64px;--t-brand:24px}
+  --logo-size:64px;--t-brand:24px;
+  /* filet uni, de la couleur de la formation ou bordeaux ; surfaces des formations : les gris réchauffés de même niveau */
+  --rainbow:linear-gradient(var(--solid),var(--solid));--fs:var(--solid);--on-fs:var(--on-solid);--fc:var(--link);
+  --f-1:var(--g-1);--f-2:var(--g-2);--f-3:var(--g-3);--f-4:var(--g-4);--comp-f:var(--link);--comp-m:var(--mut);
+  --gold-2:light-dark(oklch(.925 .05 84),oklch(.31 .04 75));--gold-3:light-dark(oklch(.875 .065 82),oklch(.38 .05 75));--gold-ink:var(--fg);
+  /* carte : du beige au bordeaux (l'inverse en sombre), pays choisis en vert ; six niveaux, le premier déjà un cran au-dessus de --map-lo */
+  --map-lo:light-dark(oklch(.88 .06 78),oklch(.37 .045 45));--map-mid:light-dark(oklch(.64 .125 38),oklch(.58 .115 35));--map-hi:light-dark(oklch(.30 .11 18),oklch(.90 .06 80));
+  --map-1:color-mix(in oklch,var(--map-mid) 33%,var(--map-lo));--map-2:color-mix(in oklch,var(--map-mid) 67%,var(--map-lo));--map-3:var(--map-mid);
+  --map-4:color-mix(in oklch,var(--map-hi) 33%,var(--map-mid));--map-5:color-mix(in oklch,var(--map-hi) 67%,var(--map-mid));--map-6:var(--map-hi);
+  --map-on:light-dark(oklch(.50 .10 155),oklch(.74 .12 155))}
+/*[classical]*/
+/* les formations et les époques, entre bordeaux, marron et beige : --fs aplat, --on-fs texte sur l'aplat */
+[data-fam]{--on-fs:var(--on-solid)}
+:is([data-fam=orchestra],[data-fam=baroque]){--fs:light-dark(oklch(.33 .105 18),oklch(.36 .105 18))}
+[data-fam=ballet-stage]{--fs:light-dark(oklch(.52 .10 38),oklch(.48 .09 38))}
+[data-fam=solo-instruments]{--fs:light-dark(oklch(.36 .05 50),oklch(.40 .05 50))}
+[data-fam=concerto]{--fs:light-dark(oklch(.44 .115 30),oklch(.44 .105 30))}
+:is([data-fam=chamber-music],[data-fam=classical]){--fs:light-dark(oklch(.45 .080 52),oklch(.45 .075 52))}
+:is([data-fam=keyboard],[data-fam=modern],[data-fam=medieval]){--fs:light-dark(oklch(.27 .022 45),oklch(.35 .022 45))}
+:is([data-fam=opera],[data-fam=romantic]){--fs:light-dark(oklch(.41 .148 20),oklch(.42 .138 20))}
+:is([data-fam=song],[data-fam=renaissance]){--fs:light-dark(oklch(.84 .06 80),oklch(.86 .045 80));--on-fs:var(--ink)}
+:is([data-fam=choral-sacred],[data-fam=contemporary]){--fs:light-dark(oklch(.50 .045 75),oklch(.47 .042 75))}
+/*[/classical]*/
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box}
 /* surfaces : couleur des éléments posés dessus (--el), deux niveaux de gris plus haut que leur fond. Fond blanc (0) : gris 2,
    valeur de :root ; gris 1 (dont les lignes survolées) : gris 3 ; menus flottants : blancs en clair, gris 1 en foncé */
 aside,.ph,.hero,.infobox,.pg-box,.card,pre.code,table.wt tr:hover,ol.al li:hover{--el:var(--g-3);--el-on:light-dark(var(--g-2),var(--g-4));--line-on:light-dark(var(--g-6),var(--g-5));--el-gold:var(--gold-3)}
 #sugg,.ms .dd,.lsmenu{--el:light-dark(var(--g-2),var(--g-3))}
-/*[main]*/
 .ph.fam,.portal{--el:var(--f-4)}  /* surfaces de famille (niveau 2) : bandeau, carte */
-/*[/main]*/
 body{margin:0;background:var(--page);color:var(--fg);font:var(--fw-regular) var(--t-body)/var(--lh-body) var(--txt);overflow-x:clip}
 a{color:var(--link);text-decoration:none}
-/*[main]*/
 /* pages d'une famille, d'un sous-genre ou d'un artiste, chaque sous-genre de la recherche filtrée (.fres) et l'artiste
    d'une ligne du classement agrégé ou d'une pastille (artistes proches) : liens dans la couleur de la famille ; ailleurs, --link (gris neutre) */
 main[data-fam],.fres[data-fam],table.rk td[data-fam],ul.inl li[data-fam]{--link:var(--fc)}
 /* ces liens sont en graisse medium, sauf les liens gris communs à toutes les pages (fil d'Ariane, pied de page) */
 :is(main,.fres,table.rk td,ul.inl li)[data-fam] a:not(.btn,.crumb *,.foot *){font-weight:var(--fw-medium)}
-/*[/main]*/
 a:hover{text-decoration:underline;text-underline-offset:var(--underline-offset)}
-/*[main]*/
 /* liens gris dans le texte (accueil, À propos, API) : soulignés en permanence, d'un trait estompé (--link-line) qui
    prend toute la couleur du lien au survol : le gris seul ne les distingue pas du texte.
    Les liens dans la couleur d'une famille (sous un [data-fam] : pages de famille, recherche filtrée) n'en ont pas besoin */
 :is(p,td.t) a:not(.btn,[data-fam] *){font-weight:var(--fw-regular);text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor var(--link-line),transparent);text-decoration-thickness:var(--bw);text-underline-offset:var(--underline-offset)}
 :is(p,td.t) a:not(.btn,[data-fam] *):hover{text-decoration-color:currentColor}
-/*[/main]*/
 :focus-visible{outline:var(--bw-strong) solid var(--link);outline-offset:var(--focus-offset)}
 /* titre de page : reçoit le focus après une navigation, mais ne s'active pas : pas de cadre */
 h2[tabindex="-1"]:focus{outline:none}
 input[type=checkbox]{accent-color:var(--accent);width:var(--c-check,var(--check));height:var(--c-check,var(--check));margin:0;flex:none}
 /* ---------- texte ---------- */
 b{font-weight:var(--fw-semibold)}  /* sinon « bolder » : 700 sur un texte à 400, 400 seulement à 300 */
-/*[main]*/
 h2{font:var(--fw-bold) var(--t-2xl)/var(--lh-tight) var(--disp);letter-spacing:var(--tr-display);margin:0 0 var(--s-2);overflow-wrap:break-word}  /* nom d'un seul mot plus long que l'écran (SeeYouSpaceCowboy) */
 h3{font:var(--fw-semibold) var(--t-lg)/var(--lh-snug) var(--disp);letter-spacing:var(--tr-title);margin:var(--s-7) 0 var(--s-3)}
 h3 small{font:var(--fw-regular) var(--t-ui) var(--txt);letter-spacing:0;color:var(--mut)}
@@ -176,9 +193,7 @@ p.lead.wide{max-width:none}  /* toute la largeur (page « À propos ») */
 .crumb{margin-bottom:var(--s-3);font-size:var(--t-sm);font-weight:var(--fw-light);color:var(--mut)}
 .crumb a{color:inherit}
 .crumb a:hover{color:var(--fg)}
-/*[/main]*/
 .meta,.empty{color:var(--mut)}
-/*[main]*/
 .empty{padding:var(--s-4) 0}
 .foot{clear:both;display:flex;flex-direction:column;gap:var(--s-3);align-items:center;margin-top:var(--s-9);padding-top:var(--foot-p);border-top:var(--bw) solid var(--line);font-size:var(--t-xs);color:var(--mut);text-align:center}
 /* liens gris du pied de page (pages annexes), séparés par des barres */
@@ -187,9 +202,7 @@ p.lead.wide{max-width:none}  /* toute la largeur (page « À propos ») */
 .foot-nav span{flex:0 1 var(--foot-sep);min-width:min-content;color:var(--line-strong)}
 .foot-nav a{flex:none;color:var(--mut)}
 .foot-nav a:hover{color:var(--fg);text-decoration:underline}
-/*[/main]*/
 .flag{font-family:var(--flag);font-style:normal}
-/*[main]*/
 .foot .heart{color:var(--comp-f)}
 .star{color:var(--gold)}
 #rank .star{color:inherit}  /* en-tête : de la couleur des autres icônes (blanche en sombre, noire en clair) */
@@ -199,7 +212,6 @@ button.star:hover svg,button.star[aria-expanded=true] svg{fill:currentColor}
 /* étoile au trait dans le texte : taille et ligne de base des icônes de composition (.inline-ico) */
 /* étoile dans le texte : centrée à l'œil sur « Titre (année) », parenthèses comprises (un peu plus bas que les capitales) */
 .star svg{display:inline-block;width:var(--inline-ico-size);height:var(--inline-ico-size);vertical-align:var(--star-shift)}
-/*[/main]*/
 .nowrap{white-space:nowrap}
 .dim{opacity:var(--o-dim)}
 /* ---------- échelle des tailles : variables lues par les composants (--c-* contrôles, --p-* pastilles, --k-* cartes) ---------- */
@@ -270,16 +282,13 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 .p404 :is(aside,#menu){display:none}
 .p404 .layout{grid-template-columns:minmax(0,1fr)}
 .p404 main{border:0}
-/*[main]*/
 .p404 .ph{padding-block:var(--s-9)}  /* bandeau plus épais que sur les autres pages */
 .p404 main>.w{text-align:center}
 .p404 .lead{margin-inline:auto}
-/*[/main]*/
 .lsw{display:inline-flex;align-items:stretch;gap:var(--s-0);flex:none;height:var(--c-h,var(--control-h));padding:var(--s-0);border:var(--bw) solid var(--btn-line);border-radius:var(--r-pill);background:light-dark(var(--g-0),var(--el))}
 .lsw button{padding:0 var(--c-px2,var(--s-3));border-radius:calc(var(--r-pill) - var(--s-0));border:0;background:none;color:var(--mut);font:var(--fw-medium) var(--c-fs2,var(--t-sm))/var(--lh-none) var(--txt);letter-spacing:var(--tr-caps);cursor:pointer}
 .lsw button:hover{color:var(--fg)}
 .lsw button.on{background:var(--solid);color:var(--on-solid)}
-/*[main]*/
 .all{margin:var(--s-2) 0 0;padding:0;border:0;background:none;font:var(--fw-medium) var(--t-sm) var(--txt);color:var(--link);cursor:pointer}
 .all:hover{text-decoration:underline;text-underline-offset:var(--underline-offset)}
 .more{display:flex;justify-content:center;margin:var(--s-6) 0 var(--s-5)}
@@ -304,7 +313,6 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
   .pg-strip .btn:first-child{margin-left:auto}
   .pg-strip .btn:last-child{margin-right:auto}
 }
-/*[/main]*/
 /* ---------- menus flottants : suggestions de recherche et listes déroulantes ---------- */
 #sugg,.ms .dd{position:absolute;left:0;right:0;z-index:var(--z-menu);display:none;padding:var(--s-1);overflow:auto;background:var(--menu);border:var(--bw) solid var(--g-4);border-radius:var(--r-md);box-shadow:var(--shadow-pop)}
 #sugg{top:calc(100% + var(--s-2));max-height:var(--sugg-h);overscroll-behavior:contain}
@@ -340,10 +348,9 @@ body:is(.nav,.set) #ov{display:block}
 /*[/classical]*/
 #sugg a.on,#sugg a:hover,.ms .dd label:hover{background:var(--el);text-decoration:none}
 /* ---------- pastilles : sm (étiquettes, liens d'écoute), md (artistes, sélections) ---------- */
-.pill,/*[main]*/.tag,.ls a,.ls button,ul.inl li,/*[/main]*/.ms .sel>span{display:inline-block;padding:var(--p-py,var(--s-0)) var(--p-px,var(--s-2));border:var(--bw) solid transparent;border-radius:var(--r-pill);background:var(--el);color:var(--mut);font-size:var(--p-fs,var(--t-xs));line-height:var(--p-lh,var(--lh-body));white-space:nowrap}
+.pill,.tag,.ls a,.ls button,ul.inl li,.ms .sel>span{display:inline-block;padding:var(--p-py,var(--s-0)) var(--p-px,var(--s-2));border:var(--bw) solid transparent;border-radius:var(--r-pill);background:var(--el);color:var(--mut);font-size:var(--p-fs,var(--t-xs));line-height:var(--p-lh,var(--lh-body));white-space:nowrap}
 /* pastilles md par défaut (spécificité nulle : une classe .sz-* les redimensionne) */
 :where(ul.inl,.ms .sel){--p-py:var(--s-1);--p-px:var(--s-3);--p-fs:var(--t-ui);--p-lh:var(--lh-snug)}
-/*[main]*/
 /* comme les boutons : en clair, blanches et cernées ; les étiquettes (.tag) gardent un fond --el */
 .pill:not(.solid,.fam,.gold),.ls a,.ls button,ul.inl li{border-color:var(--btn-line);background:light-dark(var(--g-0),var(--el))}
 /* variantes : douce (texte encre), pleine (encre), or (classement), famille (teinte de la famille) */
@@ -388,12 +395,11 @@ ul.inl:not(.portal *) a:is(:hover,:focus-visible){outline:none;text-decoration:n
 ul.inl:not(.portal *) li:has(a:focus-visible){outline:var(--bw-strong) solid var(--link);outline-offset:var(--focus-offset)}
 @media (hover:hover){ul.inl:not(.portal *) li:hover{border-color:var(--line-on);background:var(--el-on)}}
 ul.inl .comp-u{display:none}  /* pastille : pas d'icône si la composition n'est pas vérifiée */
-#simList{--p-px:var(--s-4)}  /* deux lignes : le texte ne touche pas l'arrondi */
-#simList,#famList,:is(#simList,#famList)+.all{margin-inline:var(--crumb-shift)}  /* alignée sur le titre, même marge à droite */
-#simList small{display:block;overflow:hidden;text-overflow:ellipsis}  /* genre sur une deuxième ligne */
-.pg-main :is(ul.inl,ol.al):has(+ .all){margin-bottom:0}  /* « Afficher plus » près de la liste qu'il déplie */
+:is(#simList,ul.inl.duo){--p-px:var(--s-4)}  /* deux lignes : le texte ne touche pas l'arrondi */
+#simList,#famList,ul.inl.duo,:is(#simList,#famList,ul.inl.duo)+.all{margin-inline:var(--crumb-shift)}  /* alignée sur le titre, même marge à droite */
+:is(#simList,.duo) small{display:block;overflow:hidden;text-overflow:ellipsis}  /* genre sur une deuxième ligne */
+:is(.pg-main :is(ul.inl,ol.al),ul.wl):has(+ .all){margin-bottom:0}  /* « Afficher plus » près de la liste qu'il déplie */
 ul.inl li[hidden]{display:none}  /* repliée (« Afficher plus ») : display des pastilles l'emporterait sur [hidden] */
-/*[/main]*/
 .ms .sel>span{display:inline-flex;align-items:baseline;max-width:100%;padding-right:var(--s-1);border-color:var(--solid);background:var(--solid);color:var(--on-solid)}
 .ms .sel>span>span{min-width:0;overflow:hidden;text-overflow:ellipsis}  /* nom trop long : « … », croix toujours visible */
 .ms .sel :is(b,button){flex:none;margin-left:var(--s-1);padding:0 var(--s-1);border:0;background:none;color:inherit;font:inherit;font-weight:var(--fw-regular);opacity:var(--o-soft);cursor:pointer}
@@ -402,7 +408,6 @@ ul.inl li[hidden]{display:none}  /* repliée (« Afficher plus ») : display des
 /* 1re colonne : largeur de la colonne des filtres (ouverte ou repliée en rail), suivie pendant l'animation */
 .layout{display:grid;grid-template-columns:auto minmax(0,1fr);min-height:calc(var(--viewport-h) - var(--header-h))}
 main{display:flex;flex-direction:column;min-width:0;padding:0 0 var(--foot-p);background:var(--bg);border-left:var(--bw) solid var(--line)}
-/*[main]*/
 /* contenu étiré : le pied de page (hors de .w) reste en bas d'une page courte */
 main>div.w{flex:1;padding:0 var(--gutter)}
 /* même marge sous le pied (padding de main) qu'entre son filet et la signature (--foot-p) */
@@ -429,7 +434,6 @@ main>.foot{margin-inline:0;padding-inline:var(--gutter)}  /* filet sur toute la 
 /* triées par nombre d'artistes : cartes directement dans la grille, ligne par ligne */
 .cols.flat{grid-template-rows:none}
 .cols.flat>.half{display:none}
-/*[/main]*/
 .mob,aside .drawer-top{display:none}
 /* ---------- colonne des filtres ---------- */
 aside{position:sticky;top:var(--header-h);width:var(--side-w);height:calc(var(--viewport-h) - var(--header-h));overflow:auto;display:flex;flex-direction:column;padding:var(--s-5) var(--s-6) 0;font-size:var(--t-ui);scrollbar-width:thin}
@@ -464,7 +468,6 @@ aside label.chk:has(#fRanked),.chks{margin-top:var(--s-3)}
 .tree label.s a{flex:1;color:inherit}
 .tree label.s a:hover{color:var(--fg);text-decoration:none}
 .tree label.s:has(input:checked) a,.tree label.s.cur a{color:var(--fg);font-weight:var(--fw-medium)}
-/*[main]*/
 /* ---------- bandeaux pleine largeur : en-tête de page et accueil ---------- */
 .ph,.hero{margin:0 calc(-1 * var(--gutter)) var(--s-6);padding:var(--s-6) var(--gutter);border-bottom:var(--bw-accent) solid var(--fc)}
 /* bandeau de page : par défaut fond de l'accueil et filet multicolore ; familles, sous-genres et artistes (.fam) : teinte
@@ -622,7 +625,7 @@ h3.sec{margin-left:var(--crumb-shift)}
 /* fiche artiste : l'album recommandé prime sur le nom de la catégorie (titre de section petit, album grand) */
 .art-s>h3{font-size:var(--t-lead)}
 .art-s ol.al li{font-size:var(--t-md)}
-#albMore,#famMore,#discMore,.fres>.all{margin-left:calc(var(--alb-p) - var(--gutter))}
+#albMore,#famMore,#discMore,.fres>.all,.wl+.all{margin-left:calc(var(--alb-p) - var(--gutter))}
 .tbl:has(+ .all)>table{margin-bottom:0}  /* bouton près du tableau qu'il déplie */
 .art-s .al-t{font-weight:var(--fw-light)}  /* année ; le titre a sa graisse */
 .art-s ol.al i,.art-s ol.al li::before{font-size:var(--t-lg)}
@@ -701,17 +704,100 @@ ol.al.plain li::before{content:none}
 .map-leg span{display:flex;flex-direction:column;gap:var(--s-0);align-items:flex-start;width:var(--map-swatch-w);font-variant-numeric:tabular-nums}
 .map-leg i{width:100%;height:var(--map-swatch-h);border-radius:var(--s-0);background:var(--map-lv)}
 .map-leg small{font-size:inherit;white-space:nowrap}
-/*[/main]*/
+/*[classical]*/
+/* ---------- site classique : composants qui n'existent que là ---------- */
+sup{font-size:var(--sup-size);line-height:0}
+/* accueil : rangement (formations ou époques) en onglets, ordre en lien discret à droite : un clic pour l'autre ordre */
+.tabs{display:flex;align-items:flex-end;justify-content:space-between;gap:var(--s-4);margin-bottom:var(--s-4);border-bottom:var(--bw) solid var(--line)}
+#homeby{display:flex;gap:var(--s-6)}
+#homeby button{margin-bottom:calc(-1 * var(--bw));padding:var(--s-1) 0 var(--s-2);border:0;border-bottom:calc(var(--bw-strong) + var(--bw)) solid transparent;background:none;color:var(--mut);font:var(--fw-bold) var(--t-lg)/var(--lh-snug) var(--disp);letter-spacing:var(--tr-title);cursor:pointer}
+#homeby button:hover{color:var(--fg)}
+#homeby button.on{border-color:var(--solid);color:var(--fg)}
+.ord{display:inline-flex;gap:var(--s-1);align-items:center;height:var(--ctl-h-sm);padding:0;border:0;background:none;color:var(--link);font:var(--fw-medium) var(--t-ui) var(--txt);white-space:nowrap;cursor:pointer}
+.ord i{font-style:normal}
+.ord svg{flex:none;width:var(--icon-sm);height:var(--icon-sm)}
+.ord:hover>span{text-decoration:underline;text-underline-offset:var(--underline-offset)}
+.ord.solo{float:right}  /* page des compositeurs : à droite du premier titre */
+.tiles{display:flex;gap:var(--s-4);align-items:flex-start}
+.tiles>.col{flex:1}
+.portal h4 a:not([href]):hover{text-decoration:none}  /* époque : pas de page */
+.portal .yrs{font:var(--fw-regular) var(--t-body)/var(--lh-card) var(--txt);letter-spacing:normal;white-space:nowrap;font-variant-numeric:tabular-nums}
+.portal h4 b{font:inherit}
+/* répertoires d'une carte : nom et nombre d'œuvres, compositeurs dessous */
+.reps{display:grid;gap:var(--s-2);margin:0;padding:var(--s-3) var(--s-4) var(--s-4);list-style:none}
+.reps:has(+.all){padding-bottom:var(--s-2)}
+.reps a{font-weight:var(--fw-semibold)}
+.reps small{color:var(--mut);font-size:var(--t-xs)}
+.reps p{margin:0;color:var(--mut);font-size:var(--t-sm)}
+.reps li[hidden]{display:none}
+.ph .by{font-size:var(--t-md)}  /* compositeur d'une œuvre */
+.ph .by b a{font-weight:var(--fw-semibold)}
+.nb{white-space:nowrap}
+/* listes d'œuvres, en lignes sur tous les écrans ; toute la ligne mène à la fiche. Colonnes fixes, les mêmes pour toutes les lignes :
+   œuvre, « Pour commencer », enregistrement, durée, écoute */
+.wl{container-type:inline-size;margin:var(--s-2) calc(-1 * var(--gutter)) var(--s-3);padding:0;list-style:none}
+.wl li{position:relative;display:grid;grid-template-columns:minmax(0,1fr) var(--wl-start) var(--wl-rec) var(--wl-min) auto;gap:var(--s-0) var(--s-4);align-items:center;padding:var(--s-3) var(--alb-p);border-bottom:var(--bw) solid var(--line)}
+.wl.one li{grid-template-columns:minmax(0,1fr) var(--wl-one)}
+.wl li:hover{background:var(--g-1)}
+.wl li[hidden]{display:none}
+.wl .t{font-size:var(--t-lead)}
+.wl .t a{font-weight:var(--fw-medium)}
+.wl .t a::after{content:"";position:absolute;inset:0}
+.wl .d{color:var(--mut);font-size:var(--t-sm)}
+.wl .d b{color:var(--fg);font-weight:var(--fw-medium)}
+.wl .m{display:contents}
+.wl .m>span{color:var(--mut);font-size:var(--t-sm);font-variant-numeric:tabular-nums}
+.wl .min{text-align:right;white-space:nowrap}
+.wl .ls{position:relative;z-index:1;margin-left:0}
+/* pas de trait sous la dernière ligne visible */
+:is(.wl,.vers)>:not([hidden]):not(:has(~ :not([hidden]))){border-bottom:0}
+/* liste étroite : l'écoute en icône seule (nom gardé pour les lecteurs d'écran), la copie reste sur la page de l'œuvre ; plus
+   étroite, l'enregistrement et la durée passent sous l'œuvre */
+@container (max-width:940px){
+  .wl .ls [data-copy]{display:none}
+  .wl .ls :is(.lsgo,.lsm){position:relative;margin-right:0}
+  .wl .ls :is(.lsgo,.lsm) span{position:absolute;width:var(--bw);height:var(--bw);overflow:hidden;clip-path:inset(50%)}
+}
+@container (max-width:680px){
+  .wl li,.wl.one li{grid-template-columns:minmax(0,1fr) auto}
+  .wl .m{grid-area:2 / 1;display:flex;flex-wrap:wrap;gap:var(--s-1) var(--s-3);align-items:center}
+  .wl .ls{grid-area:1 / 2 / 3}
+  .wl .st{order:1}
+  .wl .st:empty{display:none}
+}
+/* enregistrements d'une œuvre (ol.al) : interprète, puis les autres et l'éditeur */
+.al-s .tag{margin:0 var(--s-1) 0 0}
+.tag.start{margin:0;background:var(--gold-3);color:var(--gold-ink)}
+/* versions d'une œuvre : auteur, année, ce qui la distingue */
+.vers{display:grid;grid-template-columns:auto auto minmax(0,1fr);margin:var(--s-2) calc(-1 * var(--gutter)) var(--s-3);font-size:var(--t-ui)}
+.vers>div{display:grid;grid-template-columns:subgrid;grid-column:1/-1;gap:var(--s-4);padding:var(--s-2) var(--alb-p);border-bottom:var(--bw) solid var(--line)}
+.vers em{font-style:normal}
+.vers span{color:var(--mut);font-variant-numeric:tabular-nums}
+/* compositeurs d'une époque, en colonnes */
+.cl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,var(--cl-w)),1fr));column-gap:var(--s-9);margin:0;padding:0;overflow:clip;list-style:none}
+.cl li{display:flex;justify-content:space-between;gap:var(--s-3);margin-top:calc(-1 * var(--bw));padding:var(--s-2) 0;border-top:var(--bw) solid var(--line)}
+.cl li[hidden]{display:none}
+.cl li a{font-weight:var(--fw-medium)}
+.cl li>span{color:var(--mut);font-size:var(--t-sm);white-space:nowrap}
+@media (max-width:800px){
+  .vers{grid-template-columns:auto minmax(0,1fr)}
+  .vers>div{gap:var(--s-0) var(--s-3)}
+  .vers em{grid-column:1/-1}
+  .tabs{gap:var(--s-2)}
+  #homeby{gap:var(--s-4)}
+  #homeby button{font-size:var(--t-md)}
+  .tabs .ord{font-size:var(--t-sm)}
+  .tabs .ord i{display:none}
+}
+/*[/classical]*/
 /* ---------- mobile : en-tête sur deux lignes, filtres en tiroir, tableaux en fiches ---------- */
 @media (max-width:800px){
   :root{--ctl-h-xs:32px;--ctl-h-sm:36px;--ctl-h-md:44px;--check:var(--check-lg);--map-ratio:3/2;--logo-size:36px;--alb-p:var(--gutter)}
   :root.classical{--logo-size:44px;--t-script:22px}
-  /*[main]*/
   /* listes d'albums : liens d'écoute sur la ligne de l'album, classements sur toute la largeur */
   ol.al li:has(>.al-c:not([hidden]),>.al-s){grid-template-areas:"t ls" "c c"}
   ol.al li:has(>.al-c:not([hidden]),>.al-s)>.ls{align-self:baseline}
   ol.al li:has(>.al-c:not([hidden]),>.al-s)::before{top:var(--item-p,var(--s-2));bottom:auto;display:block}
-  /*[/main]*/
   /* deux lignes : marque et recherche ; puis cinq pastilles de même largeur (filtres, hasard, classement, carte, paramètres), qui se
      partagent la ligne, à --s-2 l'une de l'autre. ::before, vide et large comme l'en-tête, fait le passage à la ligne */
   header{flex-wrap:wrap;gap:0 var(--s-2);height:auto;padding:var(--head-p) var(--s-3) calc(var(--head-p) - var(--bw))}
@@ -752,7 +838,6 @@ ol.al.plain li::before{content:none}
   .tree summary{padding:var(--s-2) 0}
   .tree label.s{padding-block:var(--s-2)}
   main{border:0}
-  /*[main]*/
   .hero .figs{grid-template-columns:repeat(4,auto);gap:var(--s-2)}
   h3{font-size:var(--t-md)}
   .infobox{float:none;width:100%;margin:0 0 var(--s-4)}
@@ -800,9 +885,7 @@ ol.al.plain li::before{content:none}
   .tbl{margin-inline:0}  /* mobile : cartes dans la largeur de la page */
   table.rk td.p{width:auto}
   table.rk td.p{height:auto}
-  /*[/main]*/
 }
-/*[main]*/
 /* mobile : bandeaux collés sous l'en-tête quand la page défile (--top-h, --title-h : mesurés par src/app.js). Ils sont
    collés là où ils se trouvent déjà en haut de page : aucun mouvement au début du défilement. Pas sur un écran très bas (téléphone couché) : ils le rempliraient */
 @media (max-width:800px) and (min-height:480px){
@@ -823,11 +906,9 @@ ol.al.plain li::before{content:none}
   .hero>.hero-t{position:relative}
   .hero>.figs{position:sticky;top:var(--top-h);z-index:var(--z-sticky);width:auto;margin-bottom:var(--s-6);padding-block:var(--s-3);padding-right:var(--s-6);border-bottom:var(--bw-accent) solid var(--fc);border-image:var(--rainbow) 1}
 }
-/*[/main]*/
 /* ordinateur : bouton de la colonne des filtres en haut à droite (flèche vers l'extérieur : replier) ; repliée, la
    colonne devient un rail qui ne garde que ce bouton (menu : déplier). Largeur animée par src/app.js */
 @media (min-width:801px){
-  /*[main]*/
   /* fiches artiste et sous-genre : contenu à gauche, colonne d'informations à droite du bandeau au pied de page */
   main>div.w:has(>.pg){display:flex;flex-direction:column}
   .pg{flex:1;display:grid;grid-template-columns:minmax(0,1fr) var(--info-col-w);grid-template-rows:auto 1fr;margin:calc(-1 * var(--s-6)) calc(-1 * var(--gutter)) 0 0}
@@ -847,7 +928,7 @@ ol.al.plain li::before{content:none}
      page et défile seule (barre à elle) quand on déplie une liste ; élargie à gauche jusqu'à la colonne des filtres, pour la
      liste des albums, que le défilement couperait sinon */
   .pg-main:has(>.art-s){display:flex;flex-direction:column;margin-left:calc(-1 * var(--gutter));padding:var(--s-6) var(--s-6) var(--s-5) var(--gutter);min-height:0;overflow-y:auto}
-  .pg-main ol.al{margin-right:calc(-1 * var(--s-6))}
+  .pg-main :is(ol.al,ul.wl,.vers){margin-right:calc(-1 * var(--s-6))}
   .disc-h{margin-right:calc(var(--alb-p) - var(--s-6))}
   /* tableaux : lignes d'un bord à l'autre ; contenu aligné sur le texte (« À propos », API) ou sur les titres de section */
   table.wt :is(th,td):first-child{padding-left:var(--gutter)}
@@ -858,7 +939,7 @@ ol.al.plain li::before{content:none}
      reste plus près des albums que du titre suivant) ; les artistes proches prennent le reste et ne grandissent que
      vers le bas : « Artistes proches » est au milieu de la zone et ne bouge pas quand on déplie ses artistes */
   .art-s:first-child{flex:none;min-height:50%;padding-bottom:var(--s-6)}
-  #simList,#famList{margin-right:calc(-1 * var(--s-6) - var(--crumb-shift))}  /* marge droite de la zone (--s-6) ramenée à celle de gauche */
+  #simList,#famList,.pg-main .duo{margin-right:calc(-1 * var(--s-6) - var(--crumb-shift))}  /* marge droite de la zone (--s-6) ramenée à celle de gauche */
   .art-s+.art-s{flex:1 0 auto}
   /* écran bas : marges réduites de la hauteur du sous-titre, pour ne pas faire défiler la zone */
   @media (max-height:700px){
@@ -875,7 +956,6 @@ ol.al.plain li::before{content:none}
   /* pied collé à la colonne : son filet recouvre le trait gris du bloc et va jusqu'au bord droit, signature centrée */
   main:has(.pg)>.foot{margin-top:calc(-1 * var(--bw))}
   main:has(.pg)>.totop{margin-block:calc(-1 * (var(--c-h) + var(--s-5))) var(--s-5)}  /* pied sans marge : au-dessus de lui */
-  /*[/main]*/
   /* en-tête « Filtres » et bouton de repli remontés et fixes quand les filtres défilent (fond pour masquer ce qui passe dessous) */
   aside{padding-top:0}
   .side-head{position:sticky;top:0;z-index:var(--z-sticky);display:flex;flex:none;align-items:center;justify-content:space-between;margin:0 calc(-1 * var(--s-3)) var(--s-1) 0;padding:var(--s-1) 0 var(--s-2);background:var(--page)}

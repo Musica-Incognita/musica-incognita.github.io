@@ -42,16 +42,16 @@ class Base(unittest.TestCase):
 class App(Base):
     def test_navigation_et_historique(self):
         p = self.open()
-        p.click(".tile a:text('Messes & requiems classiques')")
+        p.click(".portal a:text('Messes & requiems classiques')")
         p.click(".wl a:text('Requiem en ré mineur')")
         expect(p).to_have_url(self.base + REQ)
         expect(p).to_have_title("Requiem en ré mineur, Wolfgang Amadeus Mozart - Musica Incognita Classique")
-        p.click(".rec a:text('John Eliot Gardiner')")
+        p.click("ol.al a:text('John Eliot Gardiner')")
         expect(p.locator(".ph h2")).to_have_text("John Eliot Gardiner")
         p.go_back()
         expect(p.locator(".ph h2")).to_have_text("Requiem en ré mineur")
         p.reload()
-        expect(p.locator(".rec li")).to_have_count(3)
+        expect(p.locator("ol.al li")).to_have_count(3)
 
     def test_chaque_page_de_la_base_s_affiche(self):
         p = self.open()
@@ -72,7 +72,7 @@ class App(Base):
             expect(p.locator(".ph h2")).to_have_text("Page introuvable")
             expect(p.locator("#side")).to_be_hidden()
             p.click(".w .btn")
-            expect(p.locator(".tile")).to_have_count(9)
+            expect(p.locator(".portal")).to_have_count(9)
             expect(p.locator("#side")).to_be_visible()
 
     def test_recherche(self):
@@ -111,7 +111,7 @@ class App(Base):
         expect(p.locator(".wl li")).to_have_count(n)
         expect(p.locator("#fWomen")).to_be_checked()
         p.click("#reset")
-        expect(p.locator(".tile")).to_have_count(9)
+        expect(p.locator(".portal")).to_have_count(9)
 
     def test_filtre_pays(self):
         p = self.open()
@@ -130,7 +130,7 @@ class App(Base):
         expect(p.locator(".wl li")).to_have_count(n)
         self.assertEqual(p.evaluate("DB.works.filter(w => C[w.composer].country === 'FR').length"), n)
         p.go_back()  # affiner n'a créé qu'une étape
-        expect(p.locator(".tile")).to_have_count(9)
+        expect(p.locator(".portal")).to_have_count(9)
         expect(p.locator("#msCountry .sel > span")).to_have_count(0)
 
     def test_filtre_epoque(self):
@@ -191,16 +191,16 @@ class App(Base):
 
     def test_ecoute(self):
         p = self.open(REQ)
-        p.click(".rec li:first-child .ls")
+        p.click("ol.al li:first-child .lsm")
         a = p.locator("#lsmenu a", has_text="Deezer")
         self.assertTrue(a.get_attribute("href").startswith("https://www.deezer.com/search/Mozart%20Requiem"))
         p.evaluate("document.querySelector('#lsmenu a[data-s=deezer]').removeAttribute('href')")
         a.click()
-        expect(p.locator(".rec .acts a").first).to_have_text("Deezer")
+        expect(p.locator("ol.al .ls a").first).to_have_text("Deezer")
 
     def test_ordre_des_tuiles(self):
         p = self.open()
-        noms = "[...document.querySelectorAll('.tile h3')].map(h => h.firstChild.textContent.trim())"
+        noms = "[...document.querySelectorAll('.portal h4 b')].map(h => h.firstChild.textContent.trim())"
         # effectif par défaut : toutes les formations y sont classées
         self.assertEqual(p.evaluate("DB.families.filter(f => !BY_SIZE.includes(f.id)).length"), 0)
         n = p.evaluate(noms)
@@ -209,15 +209,15 @@ class App(Base):
         expect(p.locator("#homesort")).to_have_text("Par œuvres")
         expect(p.locator("#homesort")).to_have_attribute("title", "Changer l’ordre : Par effectif")
         expect(p.locator("#homesort")).to_be_focused()
-        c = p.evaluate("[...document.querySelectorAll('.tile > div small')].map(e => +e.textContent.match(/(\\d+) œuvres?$/)[1])")
+        c = p.evaluate("[...document.querySelectorAll('.portal h4 span')].map(e => +e.textContent.match(/(\\d+) œuvres?$/)[1])")
         self.assertEqual(c, sorted(c, reverse=True))
         p.click("#homeby [data-v=era]")
         self.assertEqual(p.evaluate(noms)[0], "Moyen Âge")
         p.click("#homesort")
         self.assertEqual(p.evaluate(noms)[::6], ["Contemporain", "Moyen Âge"])
-        h = p.evaluate("[...document.querySelectorAll('.tiles > div')].map(c => c.offsetHeight)")
+        h = p.evaluate("[...document.querySelectorAll('.tiles > .col')].map(c => c.offsetHeight)")
         self.assertLess(max(h) / min(h), 1.35, h)
-        p.locator(".tile li a").first.click()
+        p.locator(".portal li a").first.click()
         p.go_back()  # rangement et ordre gardés au retour
         self.assertEqual(p.evaluate(noms)[0], "Contemporain")
         p.click("#homeby [data-v=family]")
@@ -238,12 +238,12 @@ class App(Base):
     def test_lien_wikipedia(self):
         for lang, url, titre in (("fr-FR", "https://fr.wikipedia.org/wiki/John_Adams_(compositeur)", "John Adams (compositeur)"), ("en-GB", "https://en.wikipedia.org/wiki/John_Adams_(composer)", "John Adams (composer)")):
             p = self.open("/composer/john-adams/", locale=lang)
-            a = p.locator(".info a[href*='wikipedia.org']")
+            a = p.locator(".infobox a[href*='wikipedia.org']")
             expect(a).to_have_attribute("href", url)
             expect(a).to_have_text(titre)
             expect(a).to_have_attribute("target", "_blank")
         p = self.open("/composer/johann-paul-von-westhoff/", locale="es-ES")  # pas d'article en espagnol
-        expect(p.locator(".info dd").first).to_contain_text("(inglés)")
+        expect(p.locator(".infobox td").first).to_contain_text("(inglés)")
         self.assertEqual(p.evaluate("DB.composers.filter(c => !c.wiki.en).map(c => c.name)"), [])
 
     def test_tri_des_compositeurs(self):
@@ -267,21 +267,21 @@ class App(Base):
     def test_rangement_par_epoque(self):
         p = self.open()
         p.click("#homeby [data-v=era]")
-        self.assertEqual(p.locator(".tile .yrs").all_text_contents()[2:4], ["(1600-1750)", "(1750-1820)"])
-        expect(p.locator(".tile .yrs").last).to_have_text("(depuis 1945)")
-        cols = "[...document.querySelectorAll('.tiles > div')].map(c => [...c.querySelectorAll('h3')].map(h => h.firstChild.textContent.trim()))"
+        self.assertEqual(p.locator(".portal .yrs").all_text_contents()[2:4], ["(1600-1750)", "(1750-1820)"])
+        expect(p.locator(".portal .yrs").last).to_have_text("(depuis 1945)")
+        cols = "[...document.querySelectorAll('.tiles > .col')].map(c => [...c.querySelectorAll('h4 b')].map(h => h.firstChild.textContent.trim()))"
         # 7 tuiles : des colonnes de 2, 2 et 3, jamais une tuile seule, dans l'ordre et de hauteurs proches
         got = p.evaluate(cols)
         self.assertEqual(sum(got, []), ["Moyen Âge", "Renaissance", "Baroque", "Classique", "Romantique", "Moderne", "Contemporain"])
         self.assertEqual(sorted(len(c) for c in got), [2, 2, 3])
-        h = p.evaluate("[...document.querySelectorAll('.tiles > div')].map(c => c.offsetHeight)")
+        h = p.evaluate("[...document.querySelectorAll('.tiles > .col')].map(c => c.offsetHeight)")
         self.assertLess(max(h) / min(h), 1.25, h)
-        expect(p.locator(".tile > div > svg")).to_have_count(7)
+        expect(p.locator(".portal h4 svg")).to_have_count(7)
         p.set_viewport_size({"width": 1000, "height": 900})
-        expect(p.locator(".tiles > div")).to_have_count(2)
+        expect(p.locator(".tiles > .col")).to_have_count(2)
         self.assertEqual(sorted(len(c) for c in p.evaluate(cols)), [3, 4])
         p.click("#homeby [data-v=family]")
-        expect(p.locator(".tile > div > svg")).to_have_count(9)
+        expect(p.locator(".portal h4 svg")).to_have_count(9)
 
     def test_filtre_sur_la_page_en_cours(self):
         p = self.open("/repertoire/romantic-piano-trio/")
@@ -289,25 +289,25 @@ class App(Base):
         p.check("#fWomen")  # la page reste, sa liste se réduit
         expect(p).to_have_url(re.compile(r"/repertoire/romantic-piano-trio/\?women=1$"))
         self.assertEqual(p.locator(".wl .d b").all_text_contents(), ["Clara Schumann", "Fanny Mendelssohn"])
-        expect(p.locator(".ph .by")).to_have_text(f"2/{total} avec les filtres")
+        expect(p.locator("h3.sec small").first).to_have_text(f"· 2/{total} avec les filtres")
         p.click(".crumb a:text('Musique de chambre')")
         expect(p).to_have_url(re.compile(r"/family/chamber-music/\?women=1$"))
         self.assertLessEqual(set(p.locator(".wl .d b").all_text_contents()), set(p.evaluate("DB.composers.filter(c => c.comp === 'f').map(c => c.name)")))
         p.click("#brand")  # le nom du site réinitialise
-        expect(p.locator(".tile")).to_have_count(9)
+        expect(p.locator(".portal")).to_have_count(9)
 
     def test_afficher_plus(self):
         p = self.open()
-        b = p.locator(".tile .all").first
-        expect(p.locator(".tile").first.locator("li:visible")).to_have_count(6)
+        b = p.locator(".portal .all").first
+        expect(p.locator(".portal").first.locator("li:visible")).to_have_count(6)
         self.assertRegex(b.text_content(), r"^Afficher plus \(\d+ répertoires\)$")
         b.click()
         expect(b).to_have_text("Réduire")
-        n = p.locator(".tile").first.locator("li:visible").count()
+        n = p.locator(".portal").first.locator("li:visible").count()
         self.assertEqual(n, p.evaluate("F.opera.subs.length"))
-        p.locator(".tile").first.locator("li a").last.click()
+        p.locator(".portal").first.locator("li a").last.click()
         p.go_back()  # la liste dépliée le reste au retour
-        expect(p.locator(".tile").first.locator("li:visible")).to_have_count(n)
+        expect(p.locator(".portal").first.locator("li:visible")).to_have_count(n)
         # jamais « Afficher plus » pour un seul élément
         self.assertFalse(p.evaluate("[...document.querySelectorAll('.all[aria-expanded=false]')].some(b => b.previousElementSibling.querySelectorAll(':scope > [hidden]').length < 2)"))
 
@@ -322,7 +322,7 @@ class App(Base):
 
     def test_date_approximative(self):
         p = self.open("/composer/josquin-des-prez/")
-        expect(p.locator(".info")).to_contain_text("v. 1450 - 1521")
+        expect(p.locator(".infobox")).to_contain_text("v. 1450 - 1521")
 
     def test_entete_comme_le_site_principal(self):
         p = self.open()
@@ -353,18 +353,18 @@ class App(Base):
             self.assertEqual(p.locator(".foot-nav a").all_text_contents(), ["À propos", "Compositeurs", "Carte", "API", "GitHub"])
             self.assertEqual(p.locator(".foot-nav a").nth(4).get_attribute("href"), "https://github.com/Musica-Incognita/musica-incognita.github.io")
             self.assertEqual(p.evaluate("new Set([...document.querySelectorAll('.foot-nav a')].map(a => a.offsetTop)).size"), 1)
-            self.assertEqual(p.evaluate("Math.round(document.querySelector('.foot').getBoundingClientRect().bottom)"), 900)  # en bas d'une page courte
+            self.assertEqual(p.evaluate("Math.round(document.querySelector('.foot').getBoundingClientRect().bottom + parseFloat(getComputedStyle(document.querySelector('main')).paddingBottom))"), 900)  # en bas d'une page courte, à la marge près
             self.assertEqual(p.evaluate("document.documentElement.scrollWidth - innerWidth"), 0)
 
     def test_filtres_actifs_et_recherche_groupee(self):
         p = self.open(REQ + "?era=classical")
-        expect(p.locator(".body > .filt")).to_contain_text("Filtres actifs - Classique")
+        expect(p.locator(".pg > .filt")).to_contain_text("Filtres actifs - Classique")
         p.click("#clearf")
         expect(p.locator(".filt")).to_have_count(0)
         expect(p).to_have_url(self.base + REQ)
         p = self.open("/?country=FR")
         expect(p.locator(".filt")).to_have_count(0)
-        expect(p.locator(".ph .by")).to_contain_text("France - ")
+        expect(p.locator(".ph .sub-t")).to_contain_text("France - ")
         n = [int(t.split()[0]) for t in p.locator(".ffam > summary > span").all_text_contents()]
         self.assertEqual(n, sorted(n, reverse=True))
         self.assertEqual(sum(n), p.evaluate("DB.works.filter(w => C[w.composer].country === 'FR').length"))
@@ -378,22 +378,22 @@ class App(Base):
     def test_remonter_en_haut(self):
         for width in (1300, 390):
             p = self.open(width=width)
-            expect(p.locator("#totop")).to_be_hidden()
+            expect(p.locator("#toTop")).to_be_hidden()
             p.evaluate("scrollTo(0, 1500)")
-            p.click("#totop")
+            p.click("#toTop")
             p.wait_for_function("scrollY === 0")
-            expect(p.locator("#totop")).to_be_hidden()
+            expect(p.locator("#toTop")).to_be_hidden()
 
     def test_copier(self):
         p = self.open(REQ)
         p.context.grant_permissions(["clipboard-read", "clipboard-write"])
-        p.locator(".rec [data-copy]").first.click()
-        expect(p.locator(".rec [data-copy]").first).to_have_attribute("title", "Copié")
+        p.locator("ol.al [data-copy]").first.click()
+        expect(p.locator("ol.al [data-copy]").first).to_have_attribute("title", "Copié")
         self.assertEqual(p.evaluate("navigator.clipboard.readText()"), "Mozart Requiem in d minor John Eliot Gardiner")
 
     def test_menu_ecouter_comme_le_site_principal(self):
         p = self.open(REQ)
-        b, menu = p.locator(".rec .ls").first, p.locator("#lsmenu")
+        b, menu = p.locator("ol.al .lsm").first, p.locator("#lsmenu")
         b.click()
         expect(b).to_have_attribute("aria-expanded", "true")
         b.click()  # second clic : fermé, pas rouvert
@@ -409,9 +409,9 @@ class App(Base):
     def test_ecouter_dans_les_listes(self):
         for width in (1400, 390):
             p = self.open("/family/opera/", width=width)
-            self.assertEqual(p.locator(".wl .ls").count(), p.locator(".wl li").count())
-            expect(p.locator(".wl .ls").first).to_have_accessible_name("Écouter")
-            p.locator(".wl .ls").first.click()  # ouvre le menu, pas la page de l'œuvre
+            self.assertEqual(p.locator(".wl .lsm").count(), p.locator(".wl li").count())
+            expect(p.locator(".wl .lsm").first).to_have_accessible_name("Écouter")
+            p.locator(".wl .lsm").first.click()  # ouvre le menu, pas la page de l'œuvre
             expect(p.locator("#lsmenu")).to_be_visible()
             p.locator("#lsmenu a").first.focus()
             p.keyboard.press("Escape")
@@ -428,7 +428,7 @@ class App(Base):
         p.click("#foldRepertoire > summary")
         p.click("#tree [data-family=opera]")
         expect(p).to_have_url(re.compile(r"\?repertoire=[a-z0-9,-]+$"))
-        expect(p.locator(".ph .by")).to_contain_text("Opéra - ")
+        expect(p.locator(".ph .sub-t")).to_contain_text("Opéra - ")
         expect(p.locator(".ffam")).to_have_count(1)
         expect(p.locator("#tree [data-family=opera]")).to_be_focused()
         n = p.evaluate("F.opera.subs.length")
@@ -443,12 +443,12 @@ class App(Base):
     def test_pastilles_sur_trois_lignes(self):
         for width in (1400, 390):
             p = self.open("/composer/clara-schumann/", width=width)
-            rows = "new Set([...document.querySelectorAll('.pills li')].filter(l => !l.hidden).map(l => l.offsetTop)).size"
+            rows = "new Set([...document.querySelectorAll('ul.inl li')].filter(l => !l.hidden).map(l => l.offsetTop)).size"
             self.assertLessEqual(p.evaluate(rows), 3)
-            if p.locator(".pills + .all").count():
-                self.assertGreater(p.evaluate("document.querySelectorAll('.pills [hidden]').length"), 1)
-                p.click(".pills + .all")
-                self.assertEqual(p.evaluate("document.querySelectorAll('.pills [hidden]').length"), 0)
+            if p.locator("ul.inl + .all").count():
+                self.assertGreater(p.evaluate("document.querySelectorAll('ul.inl [hidden]').length"), 1)
+                p.click("ul.inl + .all")
+                self.assertEqual(p.evaluate("document.querySelectorAll('ul.inl [hidden]').length"), 0)
 
     def test_carte_du_monde(self):
         p = self.open()
@@ -472,9 +472,9 @@ class App(Base):
 
     def test_precedent_rend_le_focus_au_titre(self):
         p = self.open()
-        p.click(".tile h3 a")
+        p.click(".portal h4 a")
         expect(p.locator(".ph h2")).to_be_focused()
-        p.click(".jump a")
+        p.click("p.lead a")
         p.go_back()
         expect(p.locator(".ph h2")).to_be_focused()
 
@@ -498,16 +498,16 @@ class App(Base):
 
     def test_mobile_bandeaux_colles(self):
         p = self.open("/repertoire/romantic-piano-trio/", width=390)
-        self.assertLess(*p.evaluate("['.info', '.wl'].map(s => document.querySelector(s).getBoundingClientRect().top)"))  # informations au-dessus des œuvres
+        self.assertLess(*p.evaluate("['.pg-info', '.wl'].map(s => document.querySelector(s).getBoundingClientRect().top)"))  # informations au-dessus des œuvres
         p.evaluate("scrollTo(0, 600)")
         self.assertEqual(*p.evaluate("[document.querySelector('header').getBoundingClientRect().bottom, document.querySelector('.ph').getBoundingClientRect().top]"))
         p = self.open("/", width=390)
         p.evaluate("scrollTo(0, 900)")
-        expect(p.locator("#hero-tgl")).to_have_attribute("aria-expanded", "false")
-        self.assertEqual(*p.evaluate("[document.querySelector('header').getBoundingClientRect().bottom, document.querySelector('.figs-w').getBoundingClientRect().top]"))
-        p.click("#hero-tgl")
+        expect(p.locator("#heroTgl")).to_have_attribute("aria-expanded", "false")
+        self.assertEqual(*p.evaluate("[document.querySelector('header').getBoundingClientRect().bottom, document.querySelector('.figs').getBoundingClientRect().top]"))
+        p.click("#heroTgl")
         p.wait_for_function("scrollY === 0")
-        expect(p.locator("#hero-tgl")).to_have_attribute("aria-expanded", "true")
+        expect(p.locator("#heroTgl")).to_have_attribute("aria-expanded", "true")
         self.assertIsNone(p.evaluate("localStorage.getItem('mi-hero')"))
         p.focus("#q")  # recherche : elle prend la place du nom
         p.wait_for_function("document.querySelector('.searchwrap').offsetWidth > 300")

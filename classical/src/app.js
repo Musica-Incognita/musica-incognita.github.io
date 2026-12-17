@@ -74,7 +74,7 @@ function go(r) {
   focusPage();
 }
 // après une navigation : focus sur le titre de la page (clavier, lecteur d'écran), sans cadre
-function focusPage() { const t = $('#main h2'); if (!t.checkVisibility({ visibilityProperty: true })) return; t.tabIndex = -1; t.focus({ preventScroll: true }); }
+function focusPage() { const t = $('#heroT')?.hidden ? $('.figs') : $('#main h2'); t.tabIndex = -1; t.focus({ preventScroll: true }); }
 document.addEventListener('click', e => {
   const a = e.target.closest('a[href]'); if (!a || a.target || e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
   const u = new URL(a.href); if (u.origin !== location.origin || !u.pathname.startsWith(BOOT.base + '/') || u.pathname.startsWith(BOOT.base + '/assets/') || u.pathname.endsWith('.json')) return;
@@ -93,32 +93,31 @@ const COPY = svg('<rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 1
 // recherche « Mozart Requiem in d minor Gardiner » : titre anglais (celui de l'adresse, le même dans toutes les langues du site), premier interprète
 function listen(w, r) {
   const t = w.id.slice(w.composer.length + 1).replace(/-/g, ' ').replace(/^./, c => c.toUpperCase()), q = encodeURIComponent(`${C[w.composer].short} ${t} ${P[r.p[0]].name}`), s = service();
-  return `<span class="lsn" data-w="${w.id}" data-r="${w.recs.indexOf(r)}">` + (s ? `<a class="btn sm" target="_blank" rel="noopener" href="${s[2]}${q}" title="${esc(T('listen_on', { s: s[1] }))}">${PLAY}<span>${s[1]}</span></a>`
-    : `<button class="btn sm ls" type="button" data-q="${q}" aria-haspopup="menu" aria-expanded="false" aria-controls="lsmenu">${PLAY}<span>${T('listen.listen')}</span></button>`)
-    + `<button class="btn sm ic" type="button" data-copy="${esc(decodeURIComponent(q))}" title="${T('copy')}" aria-label="${T('copy')}">${COPY}</button></span>`;
+  return `<span class="ls" data-q="${q}" data-w="${w.id}" data-r="${w.recs.indexOf(r)}">` + (s ? `<a class="lsgo" data-s="${s[0]}" target="_blank" rel="noopener" href="${s[2]}${q}" title="${esc(T('listen_on', { s: s[1] }))}">${PLAY}<span>${s[1]}</span></a>`
+    : `<button class="lsm" type="button" aria-haspopup="menu" aria-expanded="false" aria-controls="lsmenu" title="${T('listen.choose')}">${PLAY}<span>${T('listen.listen')}</span></button>`)
+    + `<button type="button" data-copy="${esc(decodeURIComponent(q))}" title="${T('copy')}" aria-label="${T('copy')}">${COPY}</button></span>`;
 }
 document.addEventListener('click', async e => { const b = e.target.closest('[data-copy]'); if (!b) return;
   let ok = true;
   try { await navigator.clipboard.writeText(b.dataset.copy); } catch (x) {  // presse-papiers bloqué : ancienne commande du navigateur
     const t = Object.assign(document.createElement('textarea'), { value: b.dataset.copy, readOnly: true, className: 'offscreen' });
     document.body.append(t); t.select(); try { ok = document.execCommand('copy'); } catch (y) { ok = false; } t.remove(); b.focus(); }
-  b.innerHTML = ok ? OK : FAIL; b.title = T(ok ? 'listen.copied' : 'copy_failed');
-  clearTimeout(b.t); b.t = setTimeout(() => { b.innerHTML = COPY; b.title = T('copy'); }, 1500); });
+  b.innerHTML = ok ? OK : FAIL; b.classList.toggle('ok', ok); b.title = T(ok ? 'listen.copied' : 'listen.copy_failed');
+  clearTimeout(b.t); b.t = setTimeout(() => { b.innerHTML = COPY; b.classList.remove('ok'); b.title = T('copy'); }, 1500); });
 // liens d'écoute de la page et réglage redessinés après un changement de service, sans refaire la page
-const paintListen = () => { $$('.lsn').forEach(e => { const w = W[e.dataset.w]; e.outerHTML = listen(w, w.recs[e.dataset.r]); }); $('#listensel').value = service()?.[0] || ''; };
+const paintListen = () => { $$('.ls[data-q]').forEach(e => { const w = W[e.dataset.w]; e.outerHTML = listen(w, w.recs[e.dataset.r]); }); $('#listensel').value = service()?.[0] || ''; };
 const lsMenu = $('#lsmenu'); let lsFrom = null, lsSkip = false;
 // clic sur le bouton du menu ouvert : le menu se ferme de lui-même, ce clic ne le rouvre pas
-addEventListener('pointerdown', e => { lsSkip = lsMenu.matches(':popover-open') && e.target.closest('.ls') === lsFrom; }, true);
-lsMenu.addEventListener('toggle', e => { if (e.newState === 'closed') lsFrom?.setAttribute('aria-expanded', 'false'); });
+addEventListener('pointerdown', e => { lsSkip = lsMenu.matches(':popover-open') && e.target.closest('.lsm') === lsFrom; }, true);
+lsMenu.addEventListener('toggle', e => { if (e.newState !== 'closed' || !lsFrom) return;
+  lsFrom.classList.remove('anch'); lsFrom.setAttribute('aria-expanded', 'false'); });
 lsMenu.addEventListener('keydown', e => { if (e.key !== 'Escape') return; e.preventDefault(); e.stopPropagation(); lsMenu.hidePopover(); if (lsFrom?.isConnected) lsFrom.focus(); });
 lsMenu.addEventListener('focusout', e => { if (e.relatedTarget && !lsMenu.contains(e.relatedTarget) && lsMenu.matches(':popover-open')) lsMenu.hidePopover(); });
-document.addEventListener('click', e => { const b = e.target.closest('.ls'); if (!b) return;
+document.addEventListener('click', e => { const b = e.target.closest('.lsm'); if (!b) return;
   if (lsSkip) { lsSkip = false; return; }
-  lsFrom = b; b.setAttribute('aria-expanded', 'true');
-  lsMenu.innerHTML = SERVICES.map(([id, n, u]) => `<a role="menuitem" target="_blank" rel="noopener" data-s="${id}" href="${u}${b.dataset.q}">${n}</a>`).join('');
-  lsMenu.showPopover(); const r = b.getBoundingClientRect(), m = lsMenu.getBoundingClientRect();
-  lsMenu.style.left = `${Math.max(8, Math.min(r.right, innerWidth - 8) - m.width) + scrollX}px`;
-  lsMenu.style.top = `${(r.bottom + m.height + 12 < innerHeight ? r.bottom + 6 : r.top - m.height - 6) + scrollY}px`;
+  lsFrom = b; b.classList.add('anch'); b.setAttribute('aria-expanded', 'true');  // .anch : ancrage du menu (style.css)
+  lsMenu.innerHTML = SERVICES.map(([id, n, u]) => `<a role="menuitem" target="_blank" rel="noopener" data-s="${id}" href="${u}${b.closest('.ls').dataset.q}">${n}</a>`).join('');
+  lsMenu.showPopover();
   if (!e.detail) $('a', lsMenu).focus(); });
 // service choisi : mémorisé, les boutons de la page deviennent des liens directs
 lsMenu.addEventListener('click', e => { const s = e.target.closest('a')?.dataset.s; if (!s) return;
@@ -150,7 +149,7 @@ const ERA_ICON = {
 const link = (kind, x, t) => `<a href="#/${kind}/${x.id}">${t ?? esc(x.name)}</a>`;
 // composition, comme sur le site principal : compositrice ou compositeur, dessiné en SVG
 const COMP = { f: '<circle cx="6" cy="6" r="4"/><path d="M6 10v5.200M3.400 12.700h5.200"/>', m: '<circle cx="5.500" cy="10" r="4"/><path d="M8.400 7.100 13 2.500M9 2.500h4v4"/>' };
-const compIco = c => COMP[c.comp] ? `<span class="comp comp-${c.comp}" title="${T('comp.' + c.comp)}"><svg viewBox="0 0 ${c.comp === 'f' ? 12 : 14} 16" fill="none" stroke="currentColor" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${COMP[c.comp]}</svg></span>` : '';
+const compIco = c => COMP[c.comp] ? `<span class="inline-ico comp-${c.comp}" title="${T('comp.' + c.comp)}"><svg viewBox="0 0 ${c.comp === 'f' ? 12 : 14} 16" fill="none" stroke="var(--comp-${c.comp})" stroke-width="1.700" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${COMP[c.comp]}</svg></span>` : '';
 // le dernier mot du nom et l'icône dans un même bloc insécable : jamais l'icône seule à la ligne
 const compLink = c => { const i = c.name.lastIndexOf(' ') + 1; return link('composer', c, `${esc(c.name.slice(0, i))}<span class="nb">${esc(c.name.slice(i))}&nbsp;${compIco(c)}</span>`); };
 // année approximative (seeds : « c1450 ») : « v. 1450 »
@@ -162,7 +161,7 @@ const cat = w => w.cat ? esc(w.cat).replace(/ (?=\d)/g, ' ') : '';
 // une œuvre dans une liste ; rec : l'enregistrement montré (le premier par défaut) ; who : compositeur affiché ou non
 const row = (w, { who = true, rec = w.recs[0] } = {}) => `<li><div><div class="t">${link('work', w, esc(w.title))}</div>
   <div class="d">${[who ? `<b>${esc(C[w.composer].name)}</b>&nbsp;${compIco(C[w.composer])}` : '', cat(w), yr(w.y, w.ca)].filter(Boolean).join(', ')}</div></div>
-  <div class="m"><span class="st">${startTag(w)}</span><span>${esc(P[rec.p[0]].name)} (${rec.y})</span><span class="min">${mins(w.min)}</span></div><div class="acts">${listen(w, rec)}</div></li>`;
+  <div class="m"><span class="st">${startTag(w)}</span><span>${esc(P[rec.p[0]].name)} (${rec.y})</span><span class="min">${mins(w.min)}</span></div>${listen(w, rec)}</li>`;
 // liste repliée après « top » éléments, suivie de « Afficher plus » ; jamais pour un seul élément caché. « opened » : listes dépliées, gardées au
 // retour sur la page (Précédent) et oubliées quand un filtre change
 const TOP = { tile: 6, result: 3, block: 5, page: 10, people: 20 }, opened = new Set();
@@ -178,7 +177,7 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-fold
   b.setAttribute('aria-expanded', open); b.textContent = open ? T('common.show_less') : moreText(b.dataset.what, li.length - top);
   if (!open) b.scrollIntoView({ block: 'nearest' }); });
 // pastilles repliées sur n lignes entières, recalculées quand la largeur ou les polices changent ; what vide : le reste est masqué, sans bouton
-const pillRows = (id, what, items, n = 3) => `<ul class="pills" data-rows="${n}" data-what="${what}" data-key="${esc(route() + '|' + id)}">${items.join('')}</ul>`;
+const pillRows = (id, what, items, n = 3) => `<ul class="inl${what ? ' duo' : ''}" data-rows="${n}" data-what="${what}" data-key="${esc(route() + '|' + id)}">${items.join('')}</ul>`;
 const pillObs = new ResizeObserver(es => es.forEach(e => fitPills(e.target)));
 function fitPills(ul) {
   const { rows: n, what, key } = ul.dataset, li = [...ul.children], open = opened.has(key); let b = ul.nextElementSibling; if (!b?.matches('.all')) b = null;
@@ -193,18 +192,21 @@ function fitPills(ul) {
     b.onclick = () => { opened[opened.has(key) ? 'delete' : 'add'](key); fitPills(ul); if (!opened.has(key)) b.scrollIntoView({ block: 'nearest' }); }; }
   b.setAttribute('aria-expanded', open); b.textContent = open ? T('common.show_less') : moreText(what, hide.length);
 }
-document.fonts.addEventListener('loadingdone', () => $$('.pills[data-rows]').forEach(fitPills));
+document.fonts.addEventListener('loadingdone', () => $$('ul.inl[data-rows]').forEach(fitPills));
 const rows = (l, { id = 'l', top = TOP.page, ...o } = {}) => fold('wl', id, 'works', l.map(w => row(w, o)), top);
 // nombre d'œuvres d'une page : « 12 œuvres », ou « 3/12 avec les filtres »
 const count = (l, all, what = 'n.works') => l.length === all.length ? T(what, { n: all.length }) : T('subgenre.shown_with_filters', { shown: l.length, total: all.length });
-const none = () => `<p class="lead">${T('no_match')}</p>`;
-// bandeau de page, souligné d'un filet de la couleur de la formation, bordeaux sur les autres pages (élément à part, collé sous l'en-tête)
-// roll : sur mobile, seul le titre reste en haut, le sous-titre défile dessous (carte)
-const head = ({ fam, crumb = [], title, by = '', sub = '', roll = false }) => `<div class="ph${roll ? ' roll' : ''}"${fam ? ` data-fam="${fam}"` : ''}><div class="ph-t"><nav class="crumb"><a href="#/">${T('common.home')}</a>${crumb.map(c => ' › ' + c).join('')}</nav>
-  <h2>${title}</h2></div>${by ? `<div class="by">${by}</div>` : ''}${sub ? `<p class="sub">${sub}</p>` : ''}</div><div class="ph-line"${fam ? ` data-fam="${fam}"` : ''}></div>`;
+const none = () => `<p class="empty">${T('no_match')}</p>`;
+// titre d'une liste de la page ; avec des filtres, la part qui reste
+const worksTitle = (l, all) => `<h3 class="sec">${T('works')}${l.length === all.length ? '' : ` <small>· ${count(l, all)}</small>`}</h3>`;
+// bandeau de page, comme sur le site principal : fam, à la teinte de la page et filet de la formation à part (collé sous l'en-tête) ; .stay : reste
+// collé sous l'en-tête sur mobile ; roll : seul le titre y reste, le sous-titre défile dessous (carte). by : compositeur d'une œuvre
+const head = ({ fam, crumb = [], title, by = '', sub = '', roll = false }) => { const t = `${crumb ? `<nav class="crumb"><a href="#/">${T('common.home')}</a>${crumb.map(c => ' › ' + c).join('')}</nav>` : ''}<h2>${title}</h2>`;
+  return `<div class="ph ${roll ? 'roll' : 'stay'}${fam ? ' fam' : ''}">${roll ? `<div class="ph-t">${t}</div>` : t}${by ? `<div class="by">${by}</div>` : ''}${sub ? `<div class="sub-t">${sub}</div>` : ''}</div>`
+    + (fam ? '<div class="ph-line"></div>' : roll ? '<div class="ph-line rainbow"></div>' : ''); };
 // contenu et colonne d'informations à droite (au-dessus du contenu sur mobile) ; rows : [libellé, valeur], les valeurs vides sont omises
-const withInfo = (fam, body, rows) => `<div class="cols"${fam ? ` data-fam="${fam}"` : ''}><div class="body">${body}</div>
-  <div class="info"><div><h3>${T('common.general_information')}</h3><dl>${rows.filter(x => x[1]).map(([k, v]) => `<div><dt>${k}</dt><dd>${v}</dd></div>`).join('')}</dl></div></div></div>`;
+const withInfo = (body, rows) => `<div class="pg"><div class="pg-main">${body}</div>
+  <div class="pg-info"><div class="pg-box"><table class="infobox"><caption>${T('common.general_information')}</caption>${rows.filter(x => x[1]).map(([k, v]) => `<tr><th>${k}</th><td>${v}</td></tr>`).join('')}</table></div></div></div>`;
 // pays des œuvres, du plus au moins représenté (trois au plus)
 function origins(l) { const n = {}; l.forEach(w => { const c = C[w.composer].country; n[c] = (n[c] || 0) + 1; });
   return Object.keys(n).sort((a, b) => n[b] - n[a]).slice(0, 3).map(c => `${flag(c)} ${esc(country(c))}`).join('<br>'); }
@@ -212,14 +214,33 @@ const worksOf = s => s.works.map(id => W[id]);
 const uniq = l => [...new Set(l)];
 
 // ---------- pages ----------
-const heroOn = () => store.get('mi-hero') !== 'off';
-function paintHero() {
-  const b = $('#hero-tgl'); press('#herosw', heroOn() ? 'on' : 'off'); if (!b) return;
-  $('.hero').classList.toggle('off', !heroOn()); const on = heroOn() && !heroGone(); b.setAttribute('aria-expanded', on); b.title = T(on ? 'home.collapse' : 'home.expand'); b.setAttribute('aria-label', b.title);
+// bandeau déplié (tout) ou replié (chiffres seulement), comme sur le site principal : choix mémorisé (mi-hero), par le triangle ou dans les paramètres.
+// Mobile : en descendant, seuls les chiffres restent sous l'en-tête, comme s'il était replié
+let heroOn = store.get('mi-hero') !== 'off';
+const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+function heroState() {
+  const b = $('#heroTgl'); if (!b) return;
+  const stuck = getComputedStyle($('.figs')).position === 'sticky' && $('#heroT').getBoundingClientRect().bottom <= $('header').getBoundingClientRect().bottom + 1;
+  const open = heroOn && !stuck, to = open ? $('#heroT') : $('.figs'); b.setAttribute('aria-expanded', open);
+  // en haut à droite de ce qui est visible : le texte, sinon les chiffres (changer de place fait perdre le focus : rendu)
+  if (b.parentNode !== to) { const f = document.activeElement === b; to.prepend(b); if (f) b.focus({ preventScroll: true }); }
+  b.title = T(open ? 'home.collapse' : 'home.expand'); b.setAttribute('aria-label', b.title);
 }
-// mobile : au défilement, seuls les chiffres restent collés sous l'en-tête ; le triangle ramène alors en haut
-const mobile = matchMedia('(max-width:800px)');
-const heroGone = () => { const t = $('#hero-t'); return mobile.matches && !!t && heroOn() && scrollY > t.offsetHeight - 10; };
+function heroShow(on) {
+  heroOn = on; if (on) store.del('mi-hero'); else store.set('mi-hero', 'off'); press('#herosw', on ? 'on' : 'off');
+  const t = $('#heroT'); if (!t) return;
+  t.getAnimations().forEach(x => x.cancel());
+  const end = () => { t.classList.remove('anim'); t.hidden = !heroOn; heroState(); };
+  if (still() || t.hidden === !on) { end(); return; }
+  t.hidden = false; t.classList.add('anim'); heroState();
+  const c = getComputedStyle(t), v = getComputedStyle(document.documentElement), f = [{ height: 0, paddingTop: 0, paddingBottom: 0, opacity: 0 }, { height: c.height, paddingTop: c.paddingTop, paddingBottom: c.paddingBottom, opacity: 1 }];
+  t.animate(on ? f : f.reverse(), { duration: parseFloat(v.getPropertyValue('--dur-side')) * 1000, easing: v.getPropertyValue('--ease-side').trim() }).finished.then(end, () => {});
+}
+function heroClick() {
+  const open = $('#heroTgl').getAttribute('aria-expanded') === 'true';
+  if (open === heroOn) heroShow(!open);  // sinon : déplié, mais le texte est plus haut que l'écran
+  if (scrollY) scrollTo(smooth());
+}
 // rangement de l'accueil (formation ou époque) et ordre des tuiles, un choix gardé pour chacun des deux
 let homeBy = 'family';
 const homeSort = { family: 'size', era: 'old' }, SORTS = { family: ['size', 'works'], era: ['old', 'new'] };
@@ -232,11 +253,11 @@ const ordBtn = (id, k, v, other, cls = '') => `<button type="button" class="ord$
 const otherSort = () => SORTS[homeBy].find(v => v !== homeSort[homeBy]);
 const paintSort = () => { const b = $('#homesort'); if (!b) return; press('#homeby', homeBy); b.outerHTML = ordBtn('homesort', 'sort', homeSort[homeBy], otherSort()); };
 function tiles() {
-  const g = homeBy === 'family' ? DB.families.map(f => ({ id: f.id, name: link('family', f, sup(f.name)), icon: ICON[f.id] || '', subs: f.subs.map(x => S[x]) }))
-    : ERAS.map(e => ({ id: e, name: `${sup(T('era.' + e))} <span class="yrs">(${eraYears(e)})</span>`, icon: ERA_ICON[e], subs: DB.repertoires.filter(s => s.era === e) }));
+  const g = homeBy === 'family' ? DB.families.map(f => ({ id: f.id, name: sup(f.name), href: ` href="#/family/${f.id}"`, icon: ICON[f.id] || '', subs: f.subs.map(x => S[x]) }))
+    : ERAS.map(e => ({ id: e, name: `${sup(T('era.' + e))} <small class="yrs">(${eraYears(e)})</small>`, href: '', icon: ERA_ICON[e], subs: DB.repertoires.filter(s => s.era === e) }));
   if (homeBy === 'era') { if (homeSort.era === 'new') g.reverse(); } else g.sort(homeSort.family === 'works' ? (a, b) => nWorks(b) - nWorks(a) : (a, b) => sizeRank(a) - sizeRank(b));
-  const t = g.map(x => `<section class="tile"><div data-fam="${x.id}">${x.icon}<span><h3>${x.name}</h3><small>${T('n.repertoires', { n: x.subs.length })} · ${T('n.works', { n: nWorks(x) })}</small></span></div>
-    ${fold('', homeBy + x.id, 'repertoires', x.subs.map(s => `<li>${link('repertoire', s, sup(s.name))}&nbsp;<small>${s.works.length}</small><p>${uniq(worksOf(s).map(w => w.composer)).map(c => esc(C[c].short)).join(', ')}</p></li>`), TOP.tile)}</section>`);
+  const t = g.map(x => `<section class="portal" data-fam="${x.id}"><h4><a${x.href}>${x.icon}<b>${x.name}</b><span>${T('n.repertoires', { n: x.subs.length })} - ${T('n.works', { n: nWorks(x) })}</span></a></h4>
+    ${fold('reps', homeBy + x.id, 'repertoires', x.subs.map(s => `<li>${link('repertoire', s, sup(s.name))}&nbsp;<small>${s.works.length}</small><p>${uniq(worksOf(s).map(w => w.composer)).map(c => esc(C[c].short)).join(', ')}</p></li>`), TOP.tile)}</section>`);
   // colonnes dans l'ordre de lecture, au plus une tuile d'écart entre elles (7 = 2, 2 et 3, jamais une tuile seule) ; parmi ces découpages,
   // celui dont la colonne la plus haute est la moins haute. Hauteur estimée en lignes : titre de la tuile, puis nom et compositeurs de chaque répertoire
   const lines = g.map(x => { const n = x.subs.length > TOP.tile + 1 ? TOP.tile : x.subs.length;
@@ -245,7 +266,7 @@ function tiles() {
   const splits = (i, c) => c === 1 ? [[t.length - i]] : [low, low + 1].flatMap(k => splits(i + k, c - 1).map(r => [k, ...r]));
   const tallest = p => { let i = 0; return Math.max(...p.map(k => sum((i += k) - k, k))); };
   const best = splits(0, n).filter(p => p.every(k => k === low || k === low + 1)).reduce((a, p) => tallest(p) < tallest(a) ? p : a);
-  let i = 0; return best.map(k => `<div>${t.slice(i, i += k).join('')}</div>`).join('');
+  let i = 0; return best.map(k => `<div class="col">${t.slice(i, i += k).join('')}</div>`).join('');
 }
 const tileCols = () => { const w = $('#main').clientWidth; return w >= 920 ? 3 : w >= 640 ? 2 : 1; };
 const paintTiles = () => { const b = $('.tiles'); if (b) { b.dataset.n = tileCols(); b.innerHTML = tiles(); fixLinks(b); } };
@@ -256,17 +277,14 @@ function home() {
   const figs = [[DB.repertoires.length, 'repertoires'], [DB.works.length, 'works'], [DB.works.reduce((n, w) => n + w.recs.length, 0), 'recordings'], [DB.composers.length, 'composers']];
   // une douzaine d'œuvres pour commencer, prises dans des répertoires différents : la première marquée « + » dans les seeds
   const all = DB.repertoires.map(s => worksOf(s).find(w => w.start)).filter(Boolean), first = all.filter((_, i) => i % Math.ceil(all.length / 12) === 0);
-  return { html: `<section class="hero${heroOn() ? '' : ' off'}">
-    <div class="hero-t" id="hero-t"><div><h2>${T('home.tagline')}</h2><p>${T('intro')}</p><p class="note">${T('note')}</p></div></div>
-    <div class="figs-w"><button class="btn" id="hero-tgl" type="button" aria-controls="hero-t"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 7l8 10H4z"/></svg></button>
-    <dl class="figs">${figs.map(([n, k]) => `<div><dt>${T('fig.' + k, { n })}</dt><dd>${n.toLocaleString(LOCALE)}</dd></div>`).join('')}</dl></div></section>
-    <div class="ph-line"></div>
-    <div class="w home"><div class="tabs"><span id="homeby" role="group" aria-label="${T('sort_by')}"><button type="button" data-v="family">${T('by_family')}</button><button type="button" data-v="era">${T('by_era')}</button></span><button type="button" class="ord" id="homesort"></button></div>
+  return { html: `<section class="hero"><div class="hero-t" id="heroT"${heroOn ? '' : ' hidden'}><h2>${T('home.tagline')}</h2><div><p>${T('intro')}</p><p class="note">${T('note')}</p></div></div>
+    <div class="figs" tabindex="-1">${figs.map(([n, k]) => `<div><b>${n.toLocaleString(LOCALE)}</b>${T('fig.' + k, { n })}</div>`).join('')}<button class="btn ic sz-xs quiet" id="heroTgl" type="button" aria-controls="heroT"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 7l8 10H4z"/></svg></button></div></section>
+    <div class="tabs"><span id="homeby" role="group" aria-label="${T('sort_by')}"><button type="button" data-v="family">${T('by_family')}</button><button type="button" data-v="era">${T('by_era')}</button></span><button type="button" class="ord" id="homesort"></button></div>
     <div class="tiles" data-n="${tileCols()}">${tiles()}</div>
-    <h3>${T('start_home')}</h3>${pills(first)}</div>` };
+    <h3>${T('start_home')}</h3>${pills(first)}` };
 }
 const pills = l => pillRows('pills', 'works', l.map(w => `<li>${link('work', w, esc(w.title))}<small>${esc(C[w.composer].name)}${w.cat ? ', ' + cat(w) : ''}</small></li>`));
-const composerPills = (id, l) => pillRows(id, 'composers', l.map(x => `<li>${link('composer', x)}&nbsp;${compIco(x)}<small>${flag(x.country)} ${life(x)}</small></li>`));
+const composerPills = (id, l) => pillRows(id, 'composers', l.map(x => `<li>${link('composer', x)} ${compIco(x)}<small>${flag(x.country)} ${life(x)}</small></li>`));
 const LEN = { s: w => w.min < 30, m: w => w.min >= 30 && w.min <= 60, l: w => w.min > 60 };
 // skip : filtre ignoré, pour compter ce que donnerait chacun de ses choix
 const pass = (w, skip) => (skip === 'country' || !st.country.length || st.country.includes(C[w.composer].country))
@@ -282,21 +300,21 @@ const band = (cls, id, open, title, n, html) => `<details class="${cls}" data-ba
 $('#main').addEventListener('toggle', e => { const id = e.target.dataset.band; if (id) bands.set(id, e.target.open); }, true);
 function results() {
   const l = DB.works.filter(w => pass(w)), by = k => (a, b) => k(b).length - k(a).length, inSub = s => l.filter(w => w.sub === s.id), inFam = f => l.filter(w => S[w.sub].family === f.id);
-  return { title: T('common.filtered_search'), html: head({ title: T('common.filtered_search'), by: `${filterNames().join(' · ')} - ${T('n.works', { n: l.length })}` }) + `<div class="w">${DB.families.filter(f => inFam(f).length).sort(by(inFam)).map(f => {
+  return { title: T('common.filtered_search'), html: head({ title: T('common.filtered_search'), sub: `${filterNames().join(' · ')} - ${T('n.works', { n: l.length })}` }) + `${DB.families.filter(f => inFam(f).length).sort(by(inFam)).map(f => {
     const subs = f.subs.map(x => S[x]).filter(s => inSub(s).length).sort(by(inSub));
     return band('ffam', f.id, true, `<h3>${sup(f.name)}</h3>`, inFam(f).length, subs.map((s, i) => band('fres', s.id, !i || subs.length === 2, `<h4>${link('repertoire', s, sup(s.name))}</h4>`, inSub(s).length,
-      rows(inSub(s), { id: s.id, top: TOP.result }))).join('')); }).join('') || none()}</div>` };
+      rows(inSub(s), { id: s.id, top: TOP.result }))).join('')); }).join('') || none()}` };
 }
 function family(f) {
   const all = f.subs.flatMap(id => worksOf(S[id])), l = all.filter(w => pass(w));
-  return { title: f.name, html: head({ fam: f.id, crumb: [sup(f.name)], title: sup(f.name), by: `${T('n.repertoires', { n: f.subs.length })} · ${count(l, all)}` })
-    + `<div class="w"><p class="jump">${f.subs.map(id => link('repertoire', S[id], sup(S[id].name))).join(' · ')}</p>${f.subs.map(id => { const x = l.filter(w => w.sub === id); return x.length ? `<h3>${link('repertoire', S[id], sup(S[id].name))}</h3><p class="lead">${esc(S[id].desc)}</p>${rows(x, { id, top: TOP.block })}` : ''; }).join('') || none()}</div>` };
+  return { title: f.name, fam: f.id, html: head({ fam: f.id, crumb: [sup(f.name)], title: sup(f.name), sub: `${T('n.repertoires', { n: f.subs.length })} · ${count(l, all)}` })
+    + `<p class="lead wide">${f.subs.map(id => link('repertoire', S[id], sup(S[id].name))).join(' · ')}</p>${f.subs.map(id => { const x = l.filter(w => w.sub === id); return x.length ? `<h3 class="sec">${link('repertoire', S[id], sup(S[id].name))}</h3><p class="hat">${esc(S[id].desc)}</p>${rows(x, { id, top: TOP.block })}` : ''; }).join('') || none()}` };
 }
 const subPills = (id, l) => pillRows(id, 'repertoires', l.map(s => `<li>${link('repertoire', s, sup(s.name))}<small>${T('n.works', { n: s.works.length })}</small></li>`));
 function repertoire(s) {
   const f = F[s.family], all = worksOf(s), l = all.filter(w => pass(w)), others = f.subs.filter(x => x !== s.id).map(x => S[x]), same = DB.repertoires.filter(x => x.era === s.era && x.family !== s.family);
-  return { title: s.name, html: head({ fam: f.id, crumb: [link('family', f, sup(f.name)), sup(s.name)], title: sup(s.name), by: anyFilter() ? count(l, all) : '', sub: esc(s.desc) })
-    + withInfo(f.id, `<h3>${T('works')}</h3>${l.length ? rows(l) : none()}${others.length ? `<h3>${T('other_reps')} ${link('family', f, sup(f.name))}</h3>${subPills('fam', others)}` : ''}${same.length ? `<h3>${T('same_era')}</h3>${subPills('era', same)}` : ''}`,
+  return { title: s.name, fam: f.id, html: head({ fam: f.id, crumb: [link('family', f, sup(f.name)), sup(s.name)], title: sup(s.name), sub: esc(s.desc) })
+    + withInfo(`${worksTitle(l, all)}${l.length ? rows(l) : none()}${others.length ? `<h3 class="sec">${T('other_reps')} ${link('family', f, sup(f.name))}</h3>${subPills('fam', others)}` : ''}${same.length ? `<h3 class="sec">${T('same_era')}</h3>${subPills('era', same)}` : ''}`,
       [[T('family'), link('family', f, sup(f.name))], [T('era'), `${sup(T('era.' + s.era))} (${eraYears(s.era)})`], [T('subgenre.origins'), origins(all)], [T('works'), all.length],
         [T('composers'), uniq(all.map(w => w.composer)).length], [T('fig.recordings', { n: 2 }).replace(/^./, c => c.toUpperCase()), all.reduce((n, w) => n + w.recs.length, 0)]]) };
 }
@@ -307,14 +325,14 @@ function nearby(w) {
 }
 function work(w) {
   const c = C[w.composer], s = S[w.sub], f = F[s.family];
-  const recs = w.recs.map((r, i) => { const [a, ...b] = r.p.map(id => P[id]);
-    return `<li><span class="n">${i + 1}</span><div><div class="t">${link('performer', a)} <span>(${r.y})</span></div><div class="d">${[...b.map(p => link('performer', p)), esc(r.l)].join(', ')}</div>
-      ${r.period || r.v ? `<div class="tags">${r.v ? `<span class="tag">${esc(T('version', { v: r.v }))}</span>` : ''}${r.period ? `<span class="tag">${T('period_instr')}</span>` : ''}</div>` : ''}</div><div class="acts">${listen(w, r)}</div></li>`; }).join('');
+  const recs = w.recs.map(r => { const [a, ...b] = r.p.map(id => P[id]);
+    const tags = [r.v && T('version', { v: r.v }), r.period && T('period_instr')].filter(Boolean).map(t => `<span class="tag">${esc(t)}</span>`).join('');
+    return `<li><span class="al-t"><i>${link('performer', a)}</i> (${r.y})</span>${listen(w, r)}<div class="al-s"><div>${[...b.map(p => link('performer', p)), esc(r.l)].join(', ')}</div>${tags ? `<div>${tags}</div>` : ''}</div></li>`; }).join('');
   const info = [[T('composer'), `${flag(c.country)} ${compLink(c)} (${life(c)})`], [T('catalogue'), cat(w)], [T('year'), yr(w.y, w.ca)], [T('duration'), w.min < 60 ? T('about_min', { n: w.min }) : mins(w.min)],
     [T('era'), sup(T('era.' + s.era))], [T('repertoire'), link('repertoire', s, sup(s.name))], [T('family'), link('family', f, sup(f.name))]];
   const vers = w.versions.map(([n, t]) => { const m = n.match(/^(.*) \((\d+)\)$/); return `<div><b>${esc(m ? m[1] : n)}</b><span>${m ? m[2] : ''}</span><em>${esc(t)}</em></div>`; }).join('');
-  return { title: `${w.title}, ${c.name}`, html: head({ fam: f.id, crumb: [link('family', f, sup(f.name)), link('repertoire', s, sup(s.name))], title: esc(w.title), by: [`<b>${compLink(c)}</b>`, cat(w), yr(w.y, w.ca)].filter(Boolean).join(', ') + ' ' + startTag(w) })
-    + withInfo(f.id, `<h3>${T('recordings')}</h3><ol class="rec">${recs}</ol>${vers ? `<h3>${T('versions')}</h3><div class="vers">${vers}</div>` : ''}<h3>${T('nearby')}</h3>${pills(nearby(w))}`, info) };
+  return { title: `${w.title}, ${c.name}`, fam: f.id, html: head({ fam: f.id, crumb: [link('family', f, sup(f.name)), link('repertoire', s, sup(s.name))], title: esc(w.title), by: [`<b>${compLink(c)}</b>`, cat(w), yr(w.y, w.ca)].filter(Boolean).join(', ') + ' ' + startTag(w) })
+    + withInfo(`<h3 class="sec">${T('recordings')}</h3><ol class="al">${recs}</ol>${vers ? `<h3 class="sec">${T('versions')}</h3><div class="vers">${vers}</div>` : ''}<h3 class="sec">${T('nearby')}</h3>${pills(nearby(w))}`, info) };
 }
 const eraOf = c => ERAS.find(e => DB.works.some(w => w.composer === c.id && S[w.sub].era === e));
 // compositeurs proches : ceux qui partagent un de ses répertoires, les plus proches par l'année de naissance d'abord
@@ -330,15 +348,15 @@ function wikiLink(c) {
 }
 function composer(c) {
   const all = DB.works.filter(w => w.composer === c.id).sort((a, b) => a.y - b.y), l = all.filter(w => pass(w)), near = peers(c);
-  return { title: c.name, html: head({ crumb: [`<a href="#/composers">${T('composers')}</a>`, esc(c.name)], title: esc(c.name), by: anyFilter() ? count(l, all) : '' })
-    + withInfo('', `<h3>${T('works')}</h3>${l.length ? rows(l, { who: false }) : none()}${near.length ? `<h3>${T('near_composers')}</h3>${composerPills('near', near)}` : ''}`,
+  return { title: c.name, html: head({ crumb: [`<a href="#/composers">${T('composers')}</a>`, esc(c.name)], title: esc(c.name) })
+    + withInfo(`${worksTitle(l, all)}${l.length ? rows(l, { who: false }) : none()}${near.length ? `<h3 class="sec">${T('near_composers')}</h3>${composerPills('near', near)}` : ''}`,
       [[T('artist.wikipedia'), wikiLink(c)], [T('common.origin'), `${flag(c.country)} ${esc(country(c.country))}`], [T('common.composition'), COMP[c.comp] ? `${compIco(c)} ${T('comp.' + c.comp)}` : ''], [T(c.died ? 'life' : 'birth'), c.died ? life(c) : yr(c.born, c.bca)], [T('era'), sup(T('era.' + eraOf(c)))], [T('works'), all.length],
         [T('repertoires'), uniq(all.map(w => w.sub)).map(x => link('repertoire', S[x], sup(S[x].name))).join(' · ')]]) };
 }
 function performer(p) {
   const all = DB.works.flatMap(w => w.recs.filter(r => r.p.includes(p.id)).map(r => [w, r])), l = all.filter(([w]) => pass(w));
-  return { title: p.name, html: head({ title: esc(p.name), by: count(l, all, 'n.recordings') }) + `<div class="w">${l.length ? fold('wl rl', 'l', 'recordings', l.map(([w, r]) => `<li><div><div class="t">${link('work', w, esc(w.title))}</div>
-    <div class="d"><b>${esc(C[w.composer].name)}</b>&nbsp;${compIco(C[w.composer])}${r.p.filter(x => x !== p.id).map(x => ', ' + esc(P[x].name)).join('')}</div></div><div class="m"><span>${esc(r.l)}, ${r.y}</span></div></li>`), TOP.page) : none()}</div>` };
+  return { title: p.name, html: head({ title: esc(p.name), sub: count(l, all, 'n.recordings') }) + `${l.length ? fold('wl one', 'l', 'recordings', l.map(([w, r]) => `<li><div><div class="t">${link('work', w, esc(w.title))}</div>
+    <div class="d"><b>${esc(C[w.composer].name)}</b>&nbsp;${compIco(C[w.composer])}${r.p.filter(x => x !== p.id).map(x => ', ' + esc(P[x].name)).join('')}</div></div><div class="m"><span>${esc(r.l)}, ${r.y}</span></div></li>`), TOP.page) : none()}` };
 }
 let peopleSort = 'old';  // page des compositeurs : naissances les plus anciennes ou les plus récentes d'abord (époques et noms)
 document.addEventListener('click', e => { if (!e.target.closest('#peoplesort')) return;
@@ -346,32 +364,32 @@ document.addEventListener('click', e => { if (!e.target.closest('#peoplesort')) 
 function composers() {
   const ok = new Set(DB.works.filter(w => pass(w)).map(w => w.composer));
   const turn = l => peopleSort === 'new' ? [...l].reverse() : l, all = DB.composers, shown = turn(all.filter(c => ok.has(c.id)));
-  return { title: T('composers'), html: head({ crumb: [T('composers')], title: T('composers'), by: count(shown, all, 'n.composers') }) + `<div class="w">${ordBtn('peoplesort', 'people', peopleSort, peopleSort === 'old' ? 'new' : 'old', ' solo')}${turn(ERAS).map(e => { const l = shown.filter(c => eraOf(c) === e);
-    return l.length ? `<h3>${sup(T('era.' + e))}</h3>${fold('cl', e, 'composers', l.map(c => `<li><div>${flag(c.country)} ${compLink(c)}</div><span>${life(c)} · ${T('n.works', { n: DB.works.filter(w => w.composer === c.id).length })}</span></li>`), TOP.people)}` : ''; }).join('') || none()}</div>` };
+  return { title: T('composers'), html: head({ crumb: [T('composers')], title: T('composers'), sub: count(shown, all, 'n.composers') }) + `${ordBtn('peoplesort', 'people', peopleSort, peopleSort === 'old' ? 'new' : 'old', ' solo')}${turn(ERAS).map(e => { const l = shown.filter(c => eraOf(c) === e);
+    return l.length ? `<h3>${sup(T('era.' + e))}</h3>${fold('cl', e, 'composers', l.map(c => `<li><div>${flag(c.country)} ${compLink(c)}</div><span>${life(c)} · ${T('n.works', { n: DB.works.filter(w => w.composer === c.id).length })}</span></li>`), TOP.people)}` : ''; }).join('') || none()}` };
 }
 const ext = (u, t) => `<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
-const table = (heads, l) => `<div class="tbl"><table class="wt"><tr>${heads.map(h => `<th>${h}</th>`).join('')}</tr>${l.map(r => `<tr>${r.map((c, i) => `<td data-l="${esc(heads[i])}">${c}</td>`).join('')}</tr>`).join('')}</table></div>`;
+const table = (heads, l) => `<div class="tbl"><table class="wt"><tr>${heads.map(h => `<th>${h}</th>`).join('')}</tr>${l.map(r => `<tr>${r.map((c, i) => `<td${i ? '' : ' class="t"'} data-l="${esc(heads[i])}">${c}</td>`).join('')}</tr>`).join('')}</table></div>`;
 function about() {
   const src = [[ext('https://www.wikipedia.org/', 'Wikipedia'), T('about.use_wikipedia'), 'CC BY-SA 4.0'], [ext('https://www.wikidata.org/', 'Wikidata'), T('about.use_wikidata'), 'CC0'], [ext('https://musicbrainz.org/', 'MusicBrainz'), T('about.use_musicbrainz'), 'CC0'],
     [ext('https://www.naturalearthdata.com/', 'Natural Earth'), T('about.use_map'), T('about.public_domain')], [SERVICES.map(s => s[1]).join(', '), T('about.use_streaming'), '-']];
   const lic = [[ext(REPO + '/blob/main/LICENSE', T('about.site_code')), 'MIT'], [ext(REPO + '/blob/main/LICENSE-DATA.md', T('about.editorial')), 'CC BY 4.0'],
     [ext('https://github.com/twitter/twemoji', T('about.flags')), 'CC BY 4.0'], [T('about.fonts'), 'SIL OFL 1.1']];
-  return { title: T('common.about'), html: head({ crumb: [T('common.about')], title: T('common.about') }) + `<div class="w prose"><p class="lead">${T('about.1')}</p><p>${T('about.2')}</p><p>${T('about.3')}</p>
-    <h3>${T('about.sources')}</h3>${table([T('about.source'), T('about.used_for'), T('about.licence')], src)}<h3>${T('about.licences')}</h3>${table([T('common.content'), T('about.licence')], lic)}</div>` };
+  return { title: T('common.about'), html: head({ crumb: [T('common.about')], title: T('common.about') }) + `<p class="lead wide">${T('about.1')}</p><p>${T('about.2')}</p><p>${T('about.3')}</p>
+    <h3>${T('about.sources')}</h3>${table([T('about.source'), T('about.used_for'), T('about.licence')], src)}<h3>${T('about.licences')}</h3>${table([T('common.content'), T('about.licence')], lic)}` };
 }
 // présentation de l'API statique (scripts/api.py), servie sur /api/ à côté de ses fichiers
 function api() {
   const base = `https://musica-incognita.github.io${BOOT.base}/api/`, w = DB.works.find(x => x.composer === 'wolfgang-amadeus-mozart' && x.cat.includes('626')), code = t => `<code>${esc(t)}</code>`;
   const ends = [['index.json', 'index.json', 'index'], ['families/<id>.json', `families/${S[w.sub].family}.json`, 'family'], ['repertoires/<id>.json', `repertoires/${w.sub}.json`, 'repertoire'],
     ['works/<id>.json', `works/${w.id}.json`, 'work'], ['composers/<id>.json', `composers/${w.composer}.json`, 'composer'], ['performers/<id>.json', `performers/${w.recs[0].p[0]}.json`, 'performer']];
-  return { title: 'API', html: head({ crumb: ['API'], title: 'API', sub: T('api.subtitle') }) + `<div class="w prose"><p class="lead">${T('api.intro', { base: code(base), works: DB.works.length, composers: DB.composers.length })}</p>
+  return { title: 'API', html: head({ crumb: ['API'], title: 'API', sub: T('api.subtitle') }) + `<p class="lead">${T('api.intro', { base: code(base), works: DB.works.length, composers: DB.composers.length })}</p>
     <h3>${T('api.endpoints')}</h3>${table([T('api.endpoint'), T('common.content')], ends.map(([p, u, k]) => [`<a href="${BOOT.base}/api/${u}">${code('/api/' + p)}</a>`, T('api.' + k)]))}
     <h3>${T('api.main_fields')}</h3>${table([T('api.field'), T('common.description')], ['name', 'url', 'api', 'approximate', 'recordings', 'versions'].map(k => [code(k), T('api.f_' + k)]))}
     <h3>${T('api.examples')}</h3><pre class="code"><code>curl ${esc(base)}works/${w.id}.json</code></pre>
     <pre class="code"><code>${esc(`const r = await fetch('${base}works/${w.id}.json');\nconst work = await r.json();\nconsole.log(work.recordings.map(x => x.performers[0].name));`)}</code></pre>
-    <h3>${T('api.rules')}</h3><ul>${['get', 'cors', 'updates', 'license'].map(k => `<li>${T('api.rule_' + k)}</li>`).join('')}<li>${ext(REPO + '/blob/main/classical/' + T('api.documentation_file'), T('api.full_documentation'))}</li></ul></div>` };
+    <h3>${T('api.rules')}</h3><ul>${['get', 'cors', 'updates', 'license'].map(k => `<li>${T('api.rule_' + k)}</li>`).join('')}<li>${ext(REPO + '/blob/main/classical/' + T('api.documentation_file'), T('api.full_documentation'))}</li></ul>` };
 }
-const notFound = () => ({ lost: true, title: T('page.not_found'), html: head({ title: T('page.not_found') }) + `<div class="w"><p>${T('not_found_text')}</p><a class="btn solid" href="#/">${T('back_home')}</a></div>` });
+const notFound = () => ({ lost: true, title: T('page.not_found'), html: head({ crumb: null, title: T('page.not_found') }) + `<p class="lead">${T('page.not_found_explain')}</p><p><a class="btn solid" href="#/">${T('page.back_to_home')}</a></p>` });
 
 // ---------- carte du monde (#/map) ---------- (même carte et même code que le site principal, aux couleurs de ce site)
 // fond : assets/world.js (Natural Earth, projection Equal Earth ; copié du site principal, où scripts/worldmap.py l'écrit), chargé à la première visite.
@@ -386,10 +404,10 @@ const inCountry = skip => { const ok = new Set(DB.works.filter(w => pass(w, skip
 const mapCounts = () => { const n = {}; inCountry('country').forEach(c => { n[c.country] = (n[c.country] || 0) + 1; }); return n; };
 function mapPage() {
   const cnt = mapCounts(), top = Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a]), l = inCountry();
-  return { title: T('common.world_map'), html: head({ crumb: [T('common.map')], title: T('common.world_map'), sub: T('map.help'), roll: true }) + `<div class="w"><div id="mapbox"><p class="lead">${T('map.loading')}</p></div>
+  return { title: T('common.world_map'), html: head({ crumb: [T('common.map')], title: T('common.world_map'), sub: T('map.help'), roll: true }) + `<div id="mapbox"><p class="empty">${T('map.loading')}</p></div>
     ${st.country.length ? st.country.map(c => { const x = l.filter(y => y.country === c);
-      return `<h3>${flag(c)} ${esc(country(c))} <small>· ${nArt(x.length)}</small></h3>${x.length ? composerPills('map' + c, x) : `<p class="lead">${T('map.none')}</p>`}`; }).join('')
-    : `<h3>${T('map.top_countries')}</h3>${pillRows('top', '', top.map(c => `<li><a href="#" data-pick="${c}">${flag(c)} ${esc(country(c))}</a> <small>${cnt[c]}</small></li>`), 2)}`}</div>` };
+      return `<h3>${flag(c)} ${esc(country(c))} <small>· ${nArt(x.length)}</small></h3>${x.length ? composerPills('map' + c, x) : `<p class="empty">${T('map.none')}</p>`}`; }).join('')
+    : `<h3>${T('map.top_countries')}</h3>${pillRows('top', '', top.map(c => `<li><a href="#" data-pick="${c}">${flag(c)} ${esc(country(c))}</a> <small>${cnt[c]}</small></li>`), 2)}`}` };
 }
 // pays ajouté au filtre ou retiré ; sans compositeur (avec les autres filtres) : rien à filtrer
 function mapPick(c, fromMap) {
@@ -407,7 +425,7 @@ function mountMap() {
   if (!window.MI_WORLD) {
     if (!mapLoading) { mapLoading = true; const s = document.createElement('script'); s.src = BOOT.world;
       s.onload = () => { if (route() === '/map') render(); };
-      s.onerror = () => { mapLoading = false; const b = $('#mapbox'); if (b) b.innerHTML = `<p class="lead">${T('map.unavailable')}</p>`; };
+      s.onerror = () => { mapLoading = false; const b = $('#mapbox'); if (b) b.innerHTML = `<p class="empty">${T('map.unavailable')}</p>`; };
       document.head.append(s); }
     return;
   }
@@ -528,21 +546,24 @@ function render() {
   const m = $('#main');
   const foot = [['#/about', T('common.about')], ['#/composers', T('composers')], ['#/map', T('common.map')], ['#/api', 'API'], [REPO, 'GitHub', ' target="_blank" rel="noopener"']];
   document.body.classList.toggle('p404', !!r.lost);
-  m.innerHTML = r.html + `<button class="btn ic" id="totop" type="button" title="${T('to_top')}" aria-label="${T('to_top')}">${UP}</button>
+  if (r.fam) m.dataset.fam = r.fam; else delete m.dataset.fam;
+  m.innerHTML = `<div class="w">${r.html}</div><button class="btn ic totop" id="toTop" type="button" title="${T('page.back_to_top')}" aria-label="${T('page.back_to_top')}">${UP}</button>
     <footer class="foot"><div>Made with <span class="heart" aria-label="love">♥</span> and Claude Code</div>
     <nav class="foot-nav" aria-label="${T('page.footer')}">${foot.map(([u, t, a = '']) => `<a href="${u}"${a}>${t}</a>`).join('<span aria-hidden="true">|</span>')}</nav></footer>`;
   // filtres actifs, en tête du contenu ; la recherche filtrée les dit déjà dans son sous-titre
-  if (kind && !r.lost && anyFilter()) ($('.body') || $('.w')).insertAdjacentHTML('afterbegin', `<div class="filt">${T('filters.active')} - ${filterNames().join(' · ')} · <button type="button" id="clearf">${T('filters.clear')}</button></div>`);
-  fixLinks(m); onScroll(); pillObs.disconnect(); $$('.pills[data-rows]', m).forEach(u => pillObs.observe(u)); if (kind === 'map' && !r.lost) mountMap();
+  if (kind && !r.lost && anyFilter()) { const t = `<div class="filt">${T('filters.active')} - ${filterNames().join(' · ')} · <a href="#" id="clearf">${T('filters.clear')}</a></div>`;
+    if ($('.pg')) $('.pg').insertAdjacentHTML('afterbegin', t); else ($('.ph-line') || $('.ph')).insertAdjacentHTML('afterend', t); }
+  pgSize.disconnect(); ['header', '.ph-t', '#main .ph', '#main .foot'].map(x => $(x)).filter(Boolean).forEach(e => pgSize.observe(e));
+  fixLinks(m); onScroll(); pillObs.disconnect(); $$('ul.inl[data-rows]', m).forEach(u => pillObs.observe(u)); if (kind === 'map' && !r.lost) mountMap();
   // page en cours : annoncée aux lecteurs d'écran, sans mise en valeur
-  for (const [b, k] of [['#people', 'composers'], ['#mapbtn', 'map']]) if (kind === k && !r.lost) $(b).setAttribute('aria-current', 'page'); else $(b).removeAttribute('aria-current'); paintSort(); paintHero();
+  for (const [b, k] of [['#people', 'composers'], ['#mapbtn', 'map']]) if (kind === k && !r.lost) $(b).setAttribute('aria-current', 'page'); else $(b).removeAttribute('aria-current'); paintSort();
 }
-const smooth = () => ({ top: 0, behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
-function onScroll() { $('#totop').classList.toggle('show', scrollY > innerHeight / 2); const b = $('#hero-tgl'); if (b && (b.ariaExpanded === 'true') !== (heroOn() && !heroGone())) paintHero(); }
+const smooth = () => ({ top: 0, behavior: still() ? 'auto' : 'smooth' });
+function onScroll() { $('#toTop').classList.toggle('show', scrollY > innerHeight / 2); heroState(); }
 addEventListener('scroll', onScroll, { passive: true });
-$('#main').addEventListener('click', e => { if (e.target.closest('#hero-tgl')) { if (heroGone()) scrollTo(smooth()); else setHero(!heroOn()); }
-  if (e.target.closest('#totop')) { focusPage(); scrollTo(smooth()); }
-  if (e.target.closest('#clearf')) $('#reset').click(); const tab = e.target.closest('#homeby button'), sort = e.target.closest('#homesort'); if (!tab && !sort) return;
+$('#main').addEventListener('click', e => { if (e.target.closest('#heroTgl')) heroClick();
+  if (e.target.closest('#toTop')) { focusPage(); scrollTo(smooth()); }
+  if (e.target.closest('#clearf')) { e.preventDefault(); $('#reset').click(); } const tab = e.target.closest('#homeby button'), sort = e.target.closest('#homesort'); if (!tab && !sort) return;
   if (sort) homeSort[homeBy] = otherSort(); else homeBy = tab.dataset.v;
   paintTiles(); paintSort(); if (sort) $('#homesort').focus({ preventScroll: true }); });
 
@@ -669,9 +690,7 @@ function settings(on, focus) {
 $('#settings').onclick = () => settings(true);
 $('#setclose').onclick = () => settings(false, true);
 $('#ov').onclick = () => { side(false); settings(false, true); };
-// bandeau d'accueil replié, par son triangle ou dans les paramètres : il ne reste que les chiffres
-function setHero(on) { if (on) store.del('mi-hero'); else store.set('mi-hero', 'off'); paintHero(); }
-$('#herosw').onclick = e => { const v = e.target.closest('button')?.dataset.v; if (v) setHero(v === 'on'); };
+$('#herosw').onclick = e => { const v = e.target.closest('button')?.dataset.v; if (v && (v === 'on') !== heroOn) heroShow(v === 'on'); };
 $('#langsw').innerHTML = Object.entries(BOOT.langs).map(([c, l]) => `<button type="button" data-l="${c}" lang="${c}" title="${esc(l.name)}">${c.toUpperCase()}</button>`).join('');
 $('#langsw').onclick = e => { const l = e.target.closest('button')?.dataset.l; if (!l || l === LANG) return;
   loadLang(l).then(() => { LANG = l; store.set('mi-lang', l); applyLang(); if (new URLSearchParams(location.search).has('lang')) history.replaceState(null, '', location.pathname + query(anyFilter())); render(); }, () => { /* hors ligne : la langue reste */ }); };
@@ -683,5 +702,10 @@ $('#themesw').onclick = e => { const v = e.target.closest('button')?.dataset.t; 
   if (v === 'auto') { delete document.documentElement.dataset.theme; store.del('mi-theme'); } else { document.documentElement.dataset.theme = v; store.set('mi-theme', v); }
   paintTheme(); };
 $('#listensel').onchange = e => { e.target.value ? store.set('mi-listen', e.target.value) : store.del('mi-listen'); paintListen(); };
-new ResizeObserver(() => document.documentElement.style.setProperty('--top-h', $('header').getBoundingClientRect().height + 'px')).observe($('header'));
+// hauteurs mesurées (en-tête, titre, bandeau, pied), écrites en variables dans la feuille #dyn, comme sur le site principal : bandeaux collés sous
+// l'en-tête sur mobile, hauteur de la colonne d'informations sur ordinateur
+const DYN = document.head.appendChild(Object.assign(document.createElement('style'), { id: 'dyn' }));
+const pgSize = new ResizeObserver(() => { const h = s => $(s)?.getBoundingClientRect().height || 0;
+  DYN.textContent = `:root{--top-h:${h('header')}px;--title-h:${h('.ph-t')}px;--band-h:${h('#main .ph') + h('#main .ph-line')}px;--foot-h:${h('#main .foot') + parseFloat(getComputedStyle($('#main')).paddingBottom)}px}`; });
+press('#herosw', heroOn ? 'on' : 'off');
 readFilters(); applyLang(); rail(store.get('mi-side') === 'off'); paintTheme(); fixLinks(document); render();

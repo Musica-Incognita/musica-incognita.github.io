@@ -37,11 +37,11 @@ reference) and in French (`X.fr.md`), this file and the skills included (see “
   database built into `assets/db.js`.
 - Classical music site: `classical/` (since version 4; `classical/README.md`), served under `/classical/`. `scripts/build.py` always builds
   both sites, with one version number; `check.py` tests both. They are being merged step by step into a single application, where an
-  `isClassical` boolean picks the style and the few differences (the user's choice). Already shared: the page template (`src/index.html`) and the
-  header, filter column, settings, buttons and fields of `src/style.css`, through `scripts/common.py` (`is_classical`): `<html class="classical">`
+  `isClassical` boolean picks the style and the few differences (the user's choice). Already shared: the page template (`src/index.html`) and
+  the whole style (`src/style.css`; a page of the classical site uses the main site's markup and classes), through `scripts/common.py` (`is_classical`): `<html class="classical">`
   redefines the variables (`:root.classical`), and a passage for one site only is tagged `<!--[main]-->…<!--[/main]-->` or
   `<!--[classical]-->…` (`/*[main]*/…/*[/main]*/` in CSS). Interface texts: the main site's (`src/i18n/`), completed or replaced by
-  `classical/src/i18n/`. Still separate: the code (`classical/src/app.js`), the style of the pages (`classical/src/style.css`), `data/`,
+  `classical/src/i18n/`. Still separate: the code (`classical/src/app.js`), `data/`,
   `scripts/` and `tests/`; a fix there that concerns both sites is made in both. GitHub Pages serves only the root `404.html`: under `/classical/`, it displays the classical site's.
 - World map (`#/map`, `mapPage()` / `buildMap()` in `src/app.js`): background `src/static/assets/world.js`
   (`window.MI_WORLD`, versioned) written by `scripts/worldmap.py` from Natural Earth 50m (public domain, cache

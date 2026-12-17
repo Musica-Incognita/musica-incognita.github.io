@@ -25,7 +25,7 @@ while (w.nextNode()) { const e = w.currentNode.parentElement;
   if (k < (t >= 24 || t >= 18.66 && s.fontWeight >= 700 ? 3 : 4.5)) r.set(nom(e).split(' «')[0] + ' ' + k.toFixed(2), nom(e)); }
 return [...r].slice(0, 8);""", "texte illisible"),
     ("""
-return [...document.querySelectorAll('.btn:not(#hero-tgl), .tag, .pills li, .ms .sel > span, .lsw, .fold-n:not(:empty), kbd, code, .filt')].filter(e => visible(e) && !e.closest('pre'))
+return [...document.querySelectorAll('.btn:not(#heroTgl), .tag, ul.inl li, .ls :is(a, button), .ms .sel > span, .lsw, .fold-n:not(:empty), kbd, code, .filt')].filter(e => visible(e) && !e.closest('pre'))
   .filter(e => !ressort(e, e.parentElement)).map(nom).slice(0, 8);""", "ton sur ton"),
     ("""
 return [...document.querySelectorAll('#q, .ms > input')].filter(visible).map(e => [nom(e), ratio(rgba(getComputedStyle(e).borderTopColor), fond(e.parentElement))]).filter(x => x[1] < 3);""", "contour des champs"),
@@ -55,8 +55,8 @@ class Contrastes(test_app.Base):
 
     def test_survol(self):
         for ou, p in self.pages(("/family/song/", test_app.REQ), (1400,)):
-            p.locator("#main :is(.wl, .rec) li").first.hover()
-            k = self.mesure(p, "const l = document.querySelector('#main :is(.wl, .rec) li:hover'); return ratio(fond(l), fond(l.parentElement));")
+            p.locator("#main :is(ul.wl, ol.al) li").first.hover()
+            k = self.mesure(p, "const l = document.querySelector('#main :is(ul.wl, ol.al) li:hover'); return ratio(fond(l), fond(l.parentElement));")
             self.assertTrue(1.06 <= k < 1.18, k)
             repos = self.mesure(p, "return fond(document.querySelector('#rnd'));")
             p.hover("#rnd")

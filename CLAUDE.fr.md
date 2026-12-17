@@ -38,11 +38,11 @@ référence) et en français (`X.fr.md`), ce fichier et les skills compris (voir
 - Site de musique classique : `classical/` (depuis la version 4 ; `classical/README.fr.md`), servi sous `/classical/`. `scripts/build.py` construit toujours
   les deux sites, avec un seul numéro de version ; `check.py` teste les deux. Ils fusionnent peu à peu en une seule application, où un
   booléen `isClassical` choisit le style et les quelques différences (choix de l'utilisateur). Déjà communs : le gabarit des pages (`src/index.html`) et
-  l'en-tête, la colonne des filtres, les paramètres, les boutons et les champs de `src/style.css`, par `scripts/common.py` (`is_classical`) :
+  tout le style (`src/style.css` ; une page du site classique prend le balisage et les classes du site principal), par `scripts/common.py` (`is_classical`) :
   `<html class="classical">` redéfinit les variables (`:root.classical`), et un passage propre à un seul site est balisé
   `<!--[main]-->…<!--[/main]-->` ou `<!--[classical]-->…` (`/*[main]*/…/*[/main]*/` en CSS). Textes de l'interface : ceux du site principal
-  (`src/i18n/`), complétés ou remplacés par `classical/src/i18n/`. Encore séparés : le code (`classical/src/app.js`), le style des pages
-  (`classical/src/style.css`), `data/`, `scripts/` et `tests/` ; une correction qui y concerne les deux sites se fait dans les deux. GitHub Pages ne sert que la `404.html` de la racine : sous `/classical/`, elle affiche celle du site classique.
+  (`src/i18n/`), complétés ou remplacés par `classical/src/i18n/`. Encore séparés : le code (`classical/src/app.js`),
+  `data/`, `scripts/` et `tests/` ; une correction qui y concerne les deux sites se fait dans les deux. GitHub Pages ne sert que la `404.html` de la racine : sous `/classical/`, elle affiche celle du site classique.
 - Carte du monde (`#/map`, `mapPage()` / `buildMap()` dans `src/app.js`) : fond `src/static/assets/world.js`
   (`window.MI_WORLD`, versionné) écrit par `scripts/worldmap.py` depuis Natural Earth 50m (domaine public, cache
   `data/cache/raw/naturalearth/` hors git), projection Equal Earth, Antarctique retiré, micro-États en points. À relancer

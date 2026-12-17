@@ -285,8 +285,7 @@ def write_site(db, i18n, version):
     shutil.copytree(ROOT / "src/static", SITE)
     assets = SITE / "assets"
     (assets / "i18n").mkdir()
-    # style commun, puis celui des pages, encore propre à ce site
-    out = {"app.css": common.style(True) + (ROOT / "src/style.css").read_text("utf-8"), "app.js": (ROOT / "src/app.js").read_text("utf-8"), "db.js": f"window.MI_DB={js(db)};"}
+    out = {"app.css": common.style(True), "app.js": (ROOT / "src/app.js").read_text("utf-8"), "db.js": f"window.MI_DB={js(db)};"}
     own = {c: json.loads((ROOT / "src/i18n" / f"{c}.json").read_text("utf-8")) for c in LANGS}
     ui = {c: ui_texts(c, own[c]) for c in LANGS}
     for c in LANGS:
