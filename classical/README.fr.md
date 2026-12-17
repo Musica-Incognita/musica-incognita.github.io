@@ -24,7 +24,7 @@ Mêmes règles d'affichage que le site principal (son système de design : [docs
 reporter ici. Différences voulues : un filet uni, de la couleur de la formation ou bordeaux, remplace le filet multicolore, le dégradé des champs va du bordeaux au beige, les œuvres restent en lignes (pas en fiches) sur mobile.
 
 Aussi différents, à cause des données : pas de classement des albums (la liste des compositeurs en tient lieu dans l'en-tête), filtres par époque, durée et répertoire, bouton « Écouter » réduit à
-son icône dans les listes étroites. La carte du monde (`/map/`) reprend le code du site principal et son fond `src/static/assets/world.js`, écrit là-bas par `scripts/worldmap.py` : à recopier s'il change.
+son icône dans les listes étroites. La carte du monde (`/map/`) reprend le code du site principal. Son fond (`world.js`), le choix de la langue (`lang.js`) et les polices, sauf Pinyon Script, sont les fichiers du site principal (`src/` à la racine).
 
 ## API
 

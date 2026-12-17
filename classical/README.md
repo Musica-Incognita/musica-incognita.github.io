@@ -24,7 +24,7 @@ Same display rules as the main site (its design system: [docs/design-system/](..
 over here. Intended differences: a plain rule, in the colour of the ensemble or burgundy, replaces the multicoloured one, the gradient of the fields goes from burgundy to beige, works stay as rows (not cards) on mobile.
 
 Also different, because of the data: no album ranking (the list of composers takes its place in the header), filters by period, length and repertoire, “Listen” button reduced to its icon in
-narrow lists. The world map (`/map/`) reuses the main site's code and its background `src/static/assets/world.js`, written there by `scripts/worldmap.py`: copy it again if it changes.
+narrow lists. The world map (`/map/`) reuses the main site's code. Its background (`world.js`), the language selection (`lang.js`) and the fonts, except Pinyon Script, are the main site's files (`src/` at the root).
 
 ## API
 

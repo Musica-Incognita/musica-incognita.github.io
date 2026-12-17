@@ -32,5 +32,5 @@ is licensed under the MIT License, see [LICENSE](LICENSE).
 | Best-selling albums, categories of non-binary artists | [Wikipedia](https://en.wikipedia.org/) | CC BY-SA 4.0 |
 | Metal and punk bands with female harsh vocalists | [gueuleuses.com](https://gueuleuses.com/) | used as a reference list |
 | Country flags | [Twemoji](https://github.com/twitter/twemoji), © Twitter, Inc. and contributors | CC BY 4.0 |
-| Fonts Archivo, Inter, Righteous and Pinyon Script | [Google Fonts](https://fonts.google.com/) | SIL Open Font License 1.1 (`src/static/assets/fonts/`, `classical/src/static/assets/fonts/`) |
+| Fonts Archivo, Inter, Righteous and Pinyon Script | [Google Fonts](https://fonts.google.com/) | SIL Open Font License 1.1 (`src/static/assets/fonts/`; Pinyon Script: `classical/src/static/assets/fonts/`) |
 | Treble clef of the “Classical music” icon and of the classical site’s logo | outline from the font [Bravura](https://github.com/steinbergmedia/bravura), © Steinberg Media Technologies GmbH | SIL Open Font License 1.1 |

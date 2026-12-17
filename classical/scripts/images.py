@@ -5,7 +5,7 @@ from pathlib import Path
 from playwright.sync_api import sync_playwright
 
 A = Path(__file__).resolve().parent.parent / "src/static/assets"
-PAGE = """<style>@font-face{font-family:R;src:url(fonts/righteous-logo.woff2)}@font-face{font-family:P;src:url(fonts/pinyon-script.woff2)}@font-face{font-family:A;font-weight:100 900;src:url(fonts/archivo-latin.woff2)}
+PAGE = """<style>@font-face{font-family:R;src:url(../../../../src/static/assets/fonts/righteous-logo.woff2)}@font-face{font-family:P;src:url(fonts/pinyon-script.woff2)}@font-face{font-family:A;font-weight:100 900;src:url(../../../../src/static/assets/fonts/archivo-latin.woff2)}
 *{margin:0;box-sizing:border-box}body{display:grid;place-items:center;height:100vh;background:%s}</style>%s"""
 OG = """<style>main{display:flex;gap:56px;align-items:center;color:#2d1812}img{width:330px}h1{font:400 104px/1 R}i{display:block;margin-top:6px;font:400 112px/1 P;color:#5d1119}p{margin-top:26px;font:700 31px/1.3 A}</style><main><img src="logo.svg"><div><h1>Musica<br>Incognita</h1><i>Classical</i></div></main>"""
 
@@ -13,7 +13,7 @@ OG = """<style>main{display:flex;gap:56px;align-items:center;color:#2d1812}img{w
 def main():
     with sync_playwright() as p:
         b = p.chromium.launch()
-        tmp = A / "_tmp.html"  # à côté des polices et du logo, le temps de la capture
+        tmp = A / "_tmp.html"  # à côté du logo, le temps de la capture ; polices du site principal, sauf Pinyon Script
         try:
             def shot(name, w, h, bg, body):
                 tmp.write_text(PAGE % (bg, body), "utf-8")

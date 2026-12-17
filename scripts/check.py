@@ -318,7 +318,7 @@ def file_checks(site):
                 missing.append(f"{page} → {ref}")
     for css in (site / "assets" / "app.css", site / "classical" / "assets" / "app.css"):
         missing += [f"{css.relative_to(site)} → {u}" for u in re.findall(r"url\(([^)\"']+)\)", css.read_text(encoding="utf-8"))
-                    if not (css.parent / u).exists()]
+                    if not (site / u[1:] if u.startswith("/") else css.parent / u).exists()]
     for man in (site / "assets" / "site.webmanifest", site / "classical" / "assets" / "site.webmanifest"):
         missing += [f"{man.relative_to(site)} → {u}" for u in re.findall(r'"src": "([^"]+)"', man.read_text(encoding="utf-8"))
                     if not (man.parent / u).exists()]

@@ -15,6 +15,7 @@ import api
 import titles
 
 ROOT = Path(__file__).resolve().parent.parent
+MAIN = ROOT.parent / "src"  # site principal : polices, fond de carte et choix de la langue, communs aux deux sites
 BASE = "/classical"  # chemin du site sous musica-incognita.github.io
 SITE = ROOT.parent / "_site" / "classical"
 SITE_URL = "https://musica-incognita.github.io" + BASE
@@ -287,10 +288,10 @@ def write_site(db, i18n, version):
         (assets / name).write_text(text, "utf-8")
         ver[name] = f"{BASE}/assets/{name}?v={hashlib.sha256(text.encode()).hexdigest()[:10]}"
     boot = {"base": BASE, "version": version, "def": "en", "db": ver["db.js"], "app": ver["app.js"],
-            "world": f"{BASE}/assets/world.js?v={hashlib.sha256((assets / 'world.js').read_bytes()).hexdigest()[:10]}",
+            "world": f"/assets/world.js?v={hashlib.sha1((MAIN / 'static/assets/world.js').read_bytes()).hexdigest()[:8]}",  # même adresse que le site principal : un seul téléchargement
             "langs": {c: {"name": n, "src": ver[f"i18n/{c}.js"]} for c, n in LANGS.items()}}
     page = ((ROOT / "src/index.html").read_text("utf-8").replace("/*__CSS__*/", ver["app.css"]).replace("/*__BOOT__*/", js(boot))
-            .replace("/*__LANGJS__*/", (ROOT / "src/lang.js").read_text("utf-8")).replace("__BASE__", BASE).replace("__SITE__", SITE_URL))
+            .replace("/*__LANGJS__*/", (MAIN / "lang.js").read_text("utf-8")).replace("__BASE__", BASE).replace("__SITE__", SITE_URL))
     n = 0
     for path, title, desc in [*pages(db, i18n["en"]), ("404.html", "Page not found", "")]:
         full = (title + " - " if title else "") + "Musica Incognita Classical"
