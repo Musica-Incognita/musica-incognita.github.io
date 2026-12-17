@@ -9,6 +9,7 @@ changement se fait dans les deux (contrôlé par `tests/test_docs.py`).
 |---|---|
 | [data.fr.md](data.fr.md) | Données : chaîne de fabrication, sources, format des seeds, conventions, règles d'affichage, classement agrégé, rapports de contrôle, procédures (ajouter un artiste, un sous-genre, un classement) |
 | [api.fr.md](api.fr.md) | API statique en lecture seule (`/api/*.json`) : adresses et format |
+| [classical.fr.md](classical.fr.md), [classical-api.fr.md](classical-api.fr.md) | Site de musique classique (`/classical/`) : données, format des seeds, différences avec le site principal ; son API statique en lecture seule |
 | [languages.fr.md](languages.fr.md) | Langues du site : fichiers, textes de l'interface, chargement, ajout d'une langue |
 | [rankings-wanted.fr.md](rankings-wanted.fr.md) | Classements : couverture par famille, pistes, listes écartées |
 | [design-system/](design-system/README.fr.md) | Interface : fondations (tokens, couleurs de famille, typographie), composants et échelle de tailles, gabarits de pages, web et mobile, constats ; [catalogue en ligne](https://musica-incognita.github.io/docs/design-system/catalogue.fr.html) |

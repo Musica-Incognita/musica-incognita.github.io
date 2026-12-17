@@ -1,9 +1,9 @@
-"""API statique : chaque lien mène à un fichier, textes dans chaque langue."""
+"""API statique du site classique (scripts/classical_api.py) : chaque lien mène à un fichier, textes dans chaque langue."""
 import sys
 import unittest
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import classical  # noqa: E402
 import classical_api  # noqa: E402
 

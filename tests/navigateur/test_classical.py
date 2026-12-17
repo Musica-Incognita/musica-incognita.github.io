@@ -1,31 +1,24 @@
-"""Interface du site classique (Playwright), servi sous /classical/ comme en ligne : python3 -m unittest discover -s classical/tests/navigateur"""
+"""Interface du site classique, servi sous /classical/ comme en ligne."""
 import re
-import sys
 import unittest
-from pathlib import Path
 
-from playwright.sync_api import expect, sync_playwright
-
-ROOT = Path(__file__).resolve().parents[3]
-sys.path.insert(0, str(ROOT / "scripts"))
-from server import served  # noqa: E402
+from commun import PageTest, expect
 
 REQ = "/work/wolfgang-amadeus-mozart-requiem-in-d-minor/"
 
 
-class Base(unittest.TestCase):
+class Base(PageTest):
+    """Pages ouvertes par open(), une fenêtre neuve à chaque fois (taille, langue… au choix)."""
     @classmethod
     def setUpClass(cls):
-        cls._srv = served(ROOT / "_site")
-        cls.base = cls._srv.__enter__() + "/classical"
-        cls.pw = sync_playwright().start()
-        cls.browser = cls.pw.chromium.launch()
+        super().setUpClass()
+        cls.base += "/classical"
 
-    @classmethod
-    def tearDownClass(cls):
-        cls.browser.close()
-        cls.pw.stop()
-        cls._srv.__exit__(None, None, None)
+    def setUp(self):
+        pass
+
+    def tearDown(self):
+        pass
 
     def open(self, path="/", width=1300, **kw):
         ctx = self.browser.new_context(viewport={"width": width, "height": 900}, **{"locale": "fr-FR", **kw})

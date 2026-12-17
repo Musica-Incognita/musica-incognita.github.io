@@ -14,7 +14,6 @@ import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-CLASSICAL = ROOT / "classical"  # données, textes et images du site classique
 SITE = ROOT / "_site"  # sites construits, hors git : le principal, et le classique dans _site/classical/
 SITE_URL = "https://musica-incognita.github.io"
 # Langues : une par fichier src/i18n/<code>.json (textes de l'interface, par clé ; "_lang" : nom et locale) ; les noms des données
@@ -26,11 +25,11 @@ SRC = ROOT / "src"
 
 def ui_languages(is_classical=False):
     """{code: {"_lang": {name, locale}, clé: texte}} pour chaque src/i18n/<code>.json, langue par défaut en tête ; site classique :
-    ces mêmes textes, complétés ou remplacés par les siens (classical/src/i18n/<code>.json)."""
+    ces mêmes textes, complétés ou remplacés par les siens (src/i18n/classical/<code>.json)."""
     langs = {f.stem: json.loads(f.read_text(encoding="utf-8")) for f in sorted((SRC / "i18n").glob("*.json"))}
     assert DEFAULT_LANG in langs and DATA_LANG in langs, sorted(langs)
     if is_classical:
-        langs = {c: {**d, **json.loads((CLASSICAL / "src" / "i18n" / f"{c}.json").read_text(encoding="utf-8"))} for c, d in langs.items()}
+        langs = {c: {**d, **json.loads((SRC / "i18n" / "classical" / f"{c}.json").read_text(encoding="utf-8"))} for c, d in langs.items()}
     return {DEFAULT_LANG: langs.pop(DEFAULT_LANG), **langs}
 
 
@@ -104,7 +103,8 @@ def fill_404(tpl, title, og, desc, img):
 
 def write_site(is_classical, db, packs, pages, version):
     """Un des deux sites, dans _site/ ou _site/classical/ ; renvoie {fichier d'assets: empreinte}.
-    - src/static/ du site copié tel quel (logo, icônes, manifeste, images d'aperçu ; polices : celles du site principal) ;
+    - src/static/ copié tel quel (polices, logo, icônes, manifeste, images d'aperçu), avec src/static/classical/ : le site principal
+      s'écrit donc en premier ;
     - assets/app.css, assets/app.js (tirés de src/) et assets/db.js (db, window.MI_DB), appelés avec ?v=<empreinte> pour que le
       navigateur et GitHub Pages servent tout de suite la nouvelle version ;
     - une langue = assets/i18n/<code>.js : textes de l'interface (clés manquantes prises dans la langue par défaut) et packs[code]
@@ -114,7 +114,8 @@ def write_site(is_classical, db, packs, pages, version):
       jamais en file://) ; 404.html (même gabarit)."""
     base = "/classical" if is_classical else ""
     dest = SITE / "classical" if is_classical else SITE
-    shutil.copytree((CLASSICAL if is_classical else ROOT) / "src" / "static", dest)
+    if not is_classical:
+        shutil.copytree(SRC / "static", dest)
     dump = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
     files = {"app.css": style(is_classical), "app.js": script(is_classical), "db.js": f"window.MI_DB = {dump(db)};\n"}
     langs, ui = ui_languages(is_classical), {}

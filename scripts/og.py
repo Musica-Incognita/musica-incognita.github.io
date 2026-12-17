@@ -1,7 +1,7 @@
 """Images d'aperçu des liens partagés (Open Graph, 1200 x 630), dans src/static/assets/ :
 - og.png : image générale (accueil, classement, à propos) ;
 - og/<famille>.png : une par famille, à sa couleur (pages de la famille, de ses sous-genres et de ses artistes) ;
-- og.png du site classique (classical/src/static/assets/) : une seule, sans chiffres.
+- og.png du site classique (src/static/classical/assets/) : une seule, sans chiffres.
 
 Pages temporaires mises en forme avec le app.css du site (polices et tokens du site) et la feuille des couleurs de
 famille que calcule src/main.js (lue dans la page rendue), puis rendues par Chromium headless. Relancer après un
@@ -12,7 +12,7 @@ import re
 from pathlib import Path
 
 import chrome
-from common import CLASSICAL, ROOT, SITE
+from common import ROOT, SITE
 from server import served
 
 W, H = 1200, 630
@@ -102,8 +102,8 @@ def draw(base):
 <div class="figs">{''.join(f'<div><b>{n:,}</b>{label}</div>' for n, label in figs)}</div></div></div>"""), out / "og.png", base)
     print("src/static/assets/og.png")
     shoot(page("""<div class="og"><img src="logo.svg" alt=""><div><h1>Musica<br>Incognita</h1><i>Classical</i></div></div>""", cls="classical"),
-          CLASSICAL / "src" / "static" / "assets" / "og.png", base, "/classical")
-    print("classical/src/static/assets/og.png")
+          ROOT / "src" / "static" / "classical" / "assets" / "og.png", base, "/classical")
+    print("src/static/classical/assets/og.png")
     colors, en = fam_colors(base), db["i18n"]["en"]  # images en anglais (langue par défaut du site)
     S = {s["id"]: s for s in db["subgenres"]}
     (out / "og").mkdir(exist_ok=True)

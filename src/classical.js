@@ -249,7 +249,7 @@ function api() {
     <h3>${T('api.main_fields')}</h3>${table([T('api.field'), T('common.description')], ['name', 'url', 'api', 'approximate', 'recordings', 'versions'].map(k => [code(k), T('api.f_' + k)]))}
     <h3>${T('api.examples')}</h3><pre class="code"><code>curl ${esc(base)}works/${w.id}.json</code></pre>
     <pre class="code"><code>${esc(`const r = await fetch('${base}works/${w.id}.json');\nconst work = await r.json();\nconsole.log(work.recordings.map(x => x.performers[0].name));`)}</code></pre>
-    <h3>${T('api.rules')}</h3><ul>${['get', 'cors', 'updates', 'license'].map(k => `<li>${T('api.rule_' + k)}</li>`).join('')}<li>${ext(REPO + '/blob/main/classical/' + T('api.documentation_file'), T('api.full_documentation'))}</li></ul>` };
+    <h3>${T('api.rules')}</h3><ul>${['get', 'cors', 'updates', 'license'].map(k => `<li>${T('api.rule_' + k)}</li>`).join('')}<li>${ext(REPO + '/blob/main/' + T('api.documentation_file'), T('api.full_documentation'))}</li></ul>` };
 }
 
 // ---------- carte du monde ----------

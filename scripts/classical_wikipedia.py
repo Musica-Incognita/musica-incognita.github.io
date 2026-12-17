@@ -1,14 +1,14 @@
-"""Articles Wikipédia des compositeurs (en, es, fr), par Wikidata : écrit classical/data/wikipedia.json, lu par classical.py.
+"""Articles Wikipédia des compositeurs (en, es, fr), par Wikidata : écrit data/classical/wikipedia.json, lu par classical.py.
 Une personne n'est retenue que si son année de naissance ou de mort dans Wikidata est celle des seeds (à 3 ans près, 30 pour une date « c ») ;
 les autres sont listées : à régler à la main dans MANUAL. Affiche aussi les dates des seeds qui diffèrent. Rapide (une vingtaine de requêtes).
-Construire le site avant (classical/data/db.json)."""
+Construire le site avant (data/classical/db.json)."""
 import json
 import time
 import urllib.parse
 import urllib.request
 from pathlib import Path
 
-DATA = Path(__file__).resolve().parent.parent / "classical/data"
+DATA = Path(__file__).resolve().parent.parent / "data/classical"
 OUT = DATA / "wikipedia.json"
 LANGS = ("en", "es", "fr")
 MANUAL = {}  # identifiant du site -> élément Wikidata, quand le nom seul ne suffit pas
@@ -94,7 +94,7 @@ def main():
         if len(out[c["id"]]) < 4:
             print("langues :", c["name"], [l for l in LANGS if l not in out[c["id"]]], "manquent")
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=0, sort_keys=True) + "\n", "utf-8")
-    print(f"{len(out)}/{len(comp)} -> classical/data/{OUT.name}")
+    print(f"{len(out)}/{len(comp)} -> data/classical/{OUT.name}")
 
 
 if __name__ == "__main__":

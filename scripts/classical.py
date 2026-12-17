@@ -1,5 +1,5 @@
-"""Données et pages du site classique (_site/classical/), à partir des seeds (classical/data/seeds/) et des traductions
-(classical/data/i18n/). Appelé par build.py, qui construit les deux sites avec le même numéro de version. Rapide, sans réseau.
+"""Données et pages du site classique (_site/classical/), à partir des seeds (data/classical/seeds/) et des traductions
+(data/classical/i18n/). Appelé par build.py, qui construit les deux sites avec le même numéro de version. Rapide, sans réseau.
 Une erreur dans les données arrête la construction avec le fichier et la ligne."""
 import json
 import re
@@ -7,9 +7,9 @@ import unicodedata
 from collections import Counter
 
 import classical_titles
-from common import CLASSICAL, DATA_LANG, DEFAULT_LANG, SITE_URL, ui_languages
+from common import DATA_LANG, DEFAULT_LANG, ROOT, SITE_URL, ui_languages
 
-DATA = CLASSICAL / "data"
+DATA = ROOT / "data" / "classical"
 URL = SITE_URL + "/classical"
 NAME = "Musica Incognita Classical"
 ERAS = ["medieval", "renaissance", "baroque", "classical", "romantic", "modern", "contemporary"]
@@ -196,7 +196,7 @@ def missing_translations(families, subs, works, data, same):
 
 
 def build_db():
-    """(base, traductions {langue: noms}) ; la base est aussi écrite dans classical/data/db.json, lue par les scripts de contrôle."""
+    """(base, traductions {langue: noms}) ; la base est aussi écrite dans data/classical/db.json, lue par les scripts de contrôle."""
     seeds = DATA / "seeds"
     composers = parse_composers((seeds / "00_composers.txt").read_text("utf-8"))
     files = [(p.name, p.read_text("utf-8")) for p in sorted(seeds.glob("*.txt")) if p.name != "00_composers.txt"]
@@ -204,7 +204,7 @@ def build_db():
     data, same = load_i18n()
     fill_titles(works, data)
     if miss := missing_translations(families, subs, works, data, same):
-        raise SeedError("traductions manquantes (classical/data/i18n/) :\n  " + "\n  ".join(miss))
+        raise SeedError("traductions manquantes (data/classical/i18n/) :\n  " + "\n  ".join(miss))
     bysub = {s["id"]: s for s in subs}
     performers = {}
     for w in works:

@@ -8,7 +8,7 @@ construction par build.py.
   composers/<id>.json      un compositeur et ses œuvres
   performers/<id>.json     un interprète et ses enregistrements
 
-Format décrit dans classical/docs/api.md ; toute modification du format incrémente VERSION."""
+Format décrit dans docs/classical-api.md ; toute modification du format incrémente VERSION."""
 import re
 from urllib.parse import quote
 

@@ -1,4 +1,4 @@
-"""Icônes des deux sites (dans src/static/ et classical/src/static/, copiées par build.py), toutes tirées de leur assets/logo.svg (lancer
+"""Icônes des deux sites (dans src/static/ et src/static/classical/, copiées par build.py), toutes tirées de leur assets/logo.svg (lancer
 scripts/logo.py avant si le logo du site principal change).
 
 - assets/logo-32.png, logo-192.png, logo-512.png : fond transparent (onglet, manifeste, avatar GitHub) ;
@@ -14,10 +14,10 @@ from pathlib import Path
 from PIL import Image
 
 import chrome
-from common import CLASSICAL, ROOT
+from common import ROOT
 
 # dossier, fond opaque : #121214, fond du thème sombre (--bg), sur lequel le liseré du disque a été réglé ; #fffdf8, crème du site classique
-SITES = [(ROOT / "src" / "static", (18, 18, 20, 255)), (CLASSICAL / "src" / "static", (255, 253, 248, 255))]
+SITES = [(ROOT / "src" / "static", (18, 18, 20, 255)), (ROOT / "src" / "static" / "classical", (255, 253, 248, 255))]
 N = 1024
 
 

@@ -9,6 +9,7 @@ change is made in both (checked by `tests/test_docs.py`).
 |---|---|
 | [data.md](data.md) | Data: build chain, sources, seed format, conventions, display rules, aggregate ranking, check reports, procedures (adding an artist, a subgenre, a ranking) |
 | [api.md](api.md) | Read-only static API (`/api/*.json`): addresses and format |
+| [classical.md](classical.md), [classical-api.md](classical-api.md) | Classical music site (`/classical/`): data, seed format, differences from the main site; its read-only static API |
 | [languages.md](languages.md) | Site languages: files, interface texts, loading, adding a language |
 | [rankings-wanted.md](rankings-wanted.md) | Rankings: coverage by family, leads, rejected lists |
 | [design-system/](design-system/) | Interface: foundations (tokens, family colours, typography), components and size scale, page templates, desktop and mobile, findings; [online catalogue](https://musica-incognita.github.io/docs/design-system/catalogue.html) |

@@ -1,10 +1,10 @@
 # Musica Incognita Classical
 
-*English · [Français](README.fr.md)*
+*English · [Français](classical.fr.md)*
 
 The classical part of [Musica Incognita](https://musica-incognita.github.io/), served under `/classical/`: composer → work → recommended
-recordings. Static site, no framework, in English, Spanish and French. Since version 4 it lives in this folder of the main repository: one
-build, one version number, one publication. The page template, the style, the application and the scripts are shared; only the data, the texts and the images of this site are here.
+recordings. Static site, no framework, in English, Spanish and French. Since version 4 it is part of the main repository: one
+build, one version number, one publication. The page template, the style, the application and the scripts are shared. What is its own: its data (`data/classical/`), its pages (`src/classical.js`), its interface texts (`src/i18n/classical/`), its logo and images (`src/static/classical/`).
 
 ## Running it
 
@@ -19,20 +19,20 @@ http://127.0.0.1:8000/classical/. Theme, language and streaming service are shar
 
 ## Interface
 
-Same display rules as the main site (its design system: [docs/design-system/](../docs/design-system/README.md)), in this site's colours. The page template
+Same display rules as the main site (its design system: [design-system/](design-system/README.md)), in this site's colours. The page template
 and the style are the main site's (`src/index.html`, `src/style.css`): the colours are variables under `:root.classical`, and the components that exist only here (lists of works, versions,
 tabs of the home page, list of composers) are in its `/*[classical]*/` passages. Intended differences: a plain rule, in the colour of the ensemble or burgundy, replaces the multicoloured one, the gradient of the fields goes from burgundy to beige, works stay as rows (not cards) on mobile.
 
 Also different, because of the data: no album ranking (the list of composers takes its place in the header), filters by period, length and repertoire, “Listen” button reduced to its icon in
-narrow lists. The pages are in `src/classical.js` (at the root), the rest of the application (navigation, filters, search, settings, map) is the main site's, `src/app.js`. The map's background (`world.js`), the language selection (`lang.js`) and the fonts, except Pinyon Script, are the main site's files (`src/` at the root).
+narrow lists. The pages are in `src/classical.js`, the rest of the application (navigation, filters, search, settings, map) is the main site's, `src/app.js`. The map's background (`world.js`), the language selection (`lang.js`) and the fonts, except Pinyon Script, are the main site's files.
 
 ## API
 
-The data is also published as read-only JSON: [docs/api.md](docs/api.md).
+The data is also published as read-only JSON: [classical-api.md](classical-api.md).
 
 ## Data
 
-Paths starting with `data/` are in this folder, `scripts/` is at the root of the repository. One file per ensemble in `data/seeds/`, in French; a family is an ensemble, a repertoire is an ensemble and a period.
+One file per ensemble in `data/classical/seeds/`, in French; a family is an ensemble, a repertoire is an ensemble and a period.
 
 ```
 # FAMILY Chœur & sacré | choral-sacred
@@ -49,16 +49,16 @@ Wolfgang Amadeus Mozart | Requiem en ré mineur | K. 626 | 1791 | 50 | +
 | `-` | recording: performers (the main one first), label, year of first release, options `period` (period instruments), `version: …` |
 | `~` | version or completion of the work |
 
-- Composers are declared in `data/seeds/00_composers.txt` (country, composition, dates, other spellings for the search). `c1450`, for a composer or a work, means an approximate date.
-- English and Spanish titles and descriptions: `data/i18n/`; titles that stay the same everywhere: `same-titles.json`. Generic titles (“Symphonie n° 3”, “Concerto pour violon en ré mineur”) are translated by rule (`scripts/classical_titles.py`), nicknames through `nicknames.json`. The build
+- Composers are declared in `data/classical/seeds/00_composers.txt` (country, composition, dates, other spellings for the search). `c1450`, for a composer or a work, means an approximate date.
+- English and Spanish titles and descriptions: `data/classical/i18n/`; titles that stay the same everywhere: `same-titles.json`. Generic titles (“Symphonie n° 3”, “Concerto pour violon en ré mineur”) are translated by rule (`scripts/classical_titles.py`), nicknames through `nicknames.json`. The build
   fails if a translation is missing.
 - About ten works per repertoire, 29 at most; about ten per composer over the whole site, 12 at most (`COMPOSER_LIMIT` in `scripts/classical.py`); two or three recordings per work. Each work of a cycle has its own page, unless the
   cycle is played as a whole (song cycles, preludes).
-- `data/repertoires-plan.txt`: the planned repertoires, with those already filled (✓).
+- `data/classical/repertoires-plan.txt`: the planned repertoires, with those already filled (✓).
 - `scripts/classical_awards.py` gathers the critics' awards listed by Wikipedia (help for choosing recordings); `scripts/classical_recordings.py` (slow)
   compares the recordings with MusicBrainz.
-- `scripts/classical_wikipedia.py` finds each composer's Wikipedia article (through Wikidata, comparing the dates of birth and death) and writes `data/wikipedia.json`: run it again after adding one.
-- `data/reports/recordings-to-check.txt`: recordings whose year or existence MusicBrainz did not confirm.
+- `scripts/classical_wikipedia.py` finds each composer's Wikipedia article (through Wikidata, comparing the dates of birth and death) and writes `data/classical/wikipedia.json`: run it again after adding one.
+- `data/classical/reports/recordings-to-check.txt`: recordings whose year or existence MusicBrainz did not confirm.
 
 ## Licences
 

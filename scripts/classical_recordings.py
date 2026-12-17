@@ -1,6 +1,6 @@
 """Vérifie les enregistrements des seeds auprès de MusicBrainz : existence (interprète + compositeur + titre) et année.
-Lent (une requête par seconde environ), à relancer sans risque : réponses en cache dans classical/data/cache/raw/recordings.json.
-Écrit classical/data/reports/recordings-to-check.txt : rien n'est corrigé tout seul. Construire le site avant (classical/data/db.json)."""
+Lent (une requête par seconde environ), à relancer sans risque : réponses en cache dans data/classical/cache/raw/recordings.json.
+Écrit data/classical/reports/recordings-to-check.txt : rien n'est corrigé tout seul. Construire le site avant (data/classical/db.json)."""
 import json
 import re
 import time
@@ -13,7 +13,7 @@ from pathlib import Path
 
 import classical
 
-DATA = Path(__file__).resolve().parent.parent / "classical/data"
+DATA = Path(__file__).resolve().parent.parent / "data/classical"
 CACHE = DATA / "cache/raw/recordings.json"
 GAP = 1.2
 STOP = set("the and for from les des une pour avec sur dans book livre libro no op major minor majeur mineur mayor menor music musique musica works oeuvres complete".split())

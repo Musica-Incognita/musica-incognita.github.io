@@ -89,6 +89,7 @@
  "other_reps": "Otros repertorios:",
  "same_era": "De la misma época",
  "near_composers": "Compositores cercanos",
+ "api.documentation_file": "docs/classical-api.md",
  "api.intro": "Todos los datos del sitio se publican como archivos JSON en {base}: {works} obras y {composers} compositores, con las grabaciones recomendadas.",
  "api.index": "Versión, licencia, cifras; listas de formaciones, repertorios, obras, compositores e intérpretes",
  "api.family": "Una formación y sus repertorios",

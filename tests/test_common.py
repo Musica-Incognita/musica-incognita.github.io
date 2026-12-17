@@ -33,7 +33,7 @@ class Commun(unittest.TestCase):
         main, classical = common.ui_languages(), common.ui_languages(True)
         self.assertEqual(list(main), ["en", "es", "fr"])  # langue par défaut en tête
         self.assertEqual(list(main), list(classical))
-        own = json.loads(read("classical/src/i18n/fr.json"))
+        own = json.loads(read("src/i18n/classical/fr.json"))
         self.assertEqual({k: classical["fr"][k] for k in own}, own)
         self.assertEqual({k: v for k, v in classical["fr"].items() if k not in own}, {k: v for k, v in main["fr"].items() if k not in own})
 

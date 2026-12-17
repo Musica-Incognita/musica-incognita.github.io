@@ -1,7 +1,0 @@
-__pycache__/
-*.pyc
-# site et base construits par scripts/build.py
-/_site/
-/data/db.json
-# pages téléchargées (scripts/classical_awards.py)
-/data/cache/raw/

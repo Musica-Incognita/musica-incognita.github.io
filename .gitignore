@@ -5,9 +5,12 @@ __pycache__/
 data/cache/raw/charts/
 # fond de carte brut (Natural Earth) : retéléchargé par scripts/worldmap.py
 data/cache/raw/naturalearth/
+# réponses de Wikipédia et de MusicBrainz (scripts/classical_awards.py, classical_recordings.py)
+/data/classical/cache/raw/
 .env
 
 # site construit par scripts/build.py (publié par GitHub Actions, voir .github/workflows/pages.yml)
 /_site/
-# base complète générée par scripts/build.py
+# bases complètes générées par scripts/build.py
 /data/db.json
+/data/classical/db.json

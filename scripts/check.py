@@ -65,7 +65,7 @@ ROBUST_ROUTES = ["/?subgenre=inconnu", "/?comp=q&country=ZZ&ranked=x", "/ranking
                  f"/?country={XSS}&subgenre={XSS}", "/artist/inconnu/", "/subgenre/inconnu/", "/family/inconnu/", "/artist/%E0/", "/inconnu/",
                  "/?lang=en&subgenre=jungle&decade=1990&comp=f,fx", "/#/a/the-beatles", "/artist/constructor/", "/family/__proto__/",
                  "/?subgenre=constructor&country=toString"]
-# site classique (classical/, servi sous /classical/)
+# site classique, servi sous /classical/
 CLASSICAL_ROUTES = ["/classical/?lang=fr", "/classical/family/opera/?lang=en", "/classical/repertoire/romantic-piano-trio/?lang=fr",
                     "/classical/work/wolfgang-amadeus-mozart-requiem-in-d-minor/?lang=fr", "/classical/composer/clara-schumann/?lang=en",
                     "/classical/composers/?lang=fr", "/classical/?lang=fr&country=FR", "/classical/about/?lang=en", "/classical/api/?lang=fr"]
@@ -75,10 +75,11 @@ CLASSICAL_SHOTS = [(size, flags, r) for size, flags in (("1400,1000", ""), ("140
 FAST_ROUTES = ["/?lang=fr", "/artist/the-beatles/?lang=fr", "/ranking/?lang=en", "/?lang=fr&country=FR&decade=1970", f"/?decade={XSS}", "/inconnu/",
                *CLASSICAL_ROUTES[:1], *CLASSICAL_ROUTES[3:4], *CLASSICAL_ROBUST[2:]]
 # --fast : tests d'interface essentiels (début du nom) ; test_contrastes.py se limite alors à quelques pages (MI_FAST)
-FAST_TESTS = ["test_contrastes.", "test_mobile.", "test_interface.Interface.test_fiche_artiste_sans_defilement",
+FAST_TESTS = ["test_contrastes.", "test_classical_contrastes.", "test_mobile.", "test_interface.Interface.test_fiche_artiste_sans_defilement",
               "test_interface.Interface.test_liens_des_familles", "test_interface.Interface.test_artistes_proches",
-              "test_app.App.test_navigation_et_historique", "test_app.App.test_chaque_page_de_la_base_s_affiche", "test_app.App.test_adresse_inconnue"]
-BROWSER_TESTS = [ROOT / "tests" / "navigateur", ROOT / "classical" / "tests" / "navigateur"]
+              "test_classical.App.test_navigation_et_historique", "test_classical.App.test_chaque_page_de_la_base_s_affiche",
+              "test_classical.App.test_adresse_inconnue"]
+BROWSER_TESTS = ROOT / "tests" / "navigateur"
 JOBS = min(4, os.cpu_count() or 1)  # navigateurs lancés en même temps
 
 
@@ -120,7 +121,7 @@ def static_checks():
 
 
 def i18n_checks(is_classical):
-    """Traductions de l'interface d'un site (src/i18n/<code>.json, et classical/src/i18n/ pour les textes propres au site classique) :
+    """Traductions de l'interface d'un site (src/i18n/<code>.json, et src/i18n/classical/ pour les textes propres au site classique) :
     chaque clé appelée par le code (T('clé')) ou les pages (data-i18n…) existe dans chaque langue, aucune clé n'est orpheline, une
     traduction a les mêmes variables {x} que la langue par défaut, un texte au pluriel a sa forme « other » et les catégories CLDR de
     sa langue ; un texte propre au site classique diffère de celui du site principal."""
@@ -137,7 +138,7 @@ def i18n_checks(is_classical):
     ref = {k: v for k, v in langs[common.DEFAULT_LANG].items() if k != "_lang"}
     same = []
     if is_classical:  # seuls ses textes propres sont à chercher (ceux du site principal le sont déjà), aussi par préfixe : T('era.' + e)
-        main, own = common.ui_languages(), {k for d in langs for k in json.loads((common.CLASSICAL / "src" / "i18n" / f"{d}.json").read_text(encoding="utf-8"))}
+        main, own = common.ui_languages(), {k for d in langs for k in json.loads((ROOT / "src" / "i18n" / "classical" / f"{d}.json").read_text(encoding="utf-8"))}
         prefix = lambda k: "." in k and re.search(rf"""['"`]{re.escape(k.split(".")[0])}(?:\.\w*_)?\.?['"`]""", code)
         used |= {k for k in ref if k not in own or prefix(k)}
         same = sorted(k for k in own if all(main[c].get(k) == langs[c].get(k) for c in langs))
@@ -205,16 +206,16 @@ def data_checks():
 def unit_tests():
     """Tests unitaires (tests/) : lecture des seeds, classement agrégé, albums affichés, base compacte,
     cache de enrich.py (sans réseau)."""
-    return run_tests("Tests unitaires (tests/)", "tests") & run_tests("Tests unitaires du site classique (classical/tests/)", "classical/tests")
+    return run_tests("Tests unitaires (tests/)", "tests")
 
 
 def interface_ids():
-    """Tests d'interface des deux sites, [(dossier, module.Classe.test)], lus sans les importer."""
+    """Tests d'interface des deux sites, [module.Classe.test], lus sans les importer."""
     out = []
-    for d, f in ((d, f) for d in BROWSER_TESTS for f in sorted(d.glob("test_*.py"))):
+    for f in sorted(BROWSER_TESTS.glob("test_*.py")):
         for c in ast.parse(f.read_text(encoding="utf-8")).body:
             if isinstance(c, ast.ClassDef):
-                out += [(d, f"{f.stem}.{c.name}.{m.name}") for m in c.body if isinstance(m, ast.FunctionDef) and m.name.startswith("test")]
+                out += [f"{f.stem}.{c.name}.{m.name}" for m in c.body if isinstance(m, ast.FunctionDef) and m.name.startswith("test")]
     return out
 
 
@@ -230,17 +231,16 @@ def interface_tests(fast=False, extra=()):
         return False
     ids = interface_ids()
     for x in extra:
-        if not any(i.startswith(f"test_{x}.") or x in i for _, i in ids):
-            sys.exit(f"--tests {x} : aucun test de ce nom dans tests/navigateur/ ni classical/tests/navigateur/")
+        if not any(i.startswith(f"test_{x}.") or x in i for i in ids):
+            sys.exit(f"--tests {x} : aucun test de ce nom dans tests/navigateur/")
     if fast:
-        ids = [(d, i) for d, i in ids if i.startswith(tuple(FAST_TESTS)) or any(i.startswith(f"test_{x}.") or x in i for x in extra)]
+        ids = [i for i in ids if i.startswith(tuple(FAST_TESTS)) or any(i.startswith(f"test_{x}.") or x in i for x in extra)]
     print(f"== Tests d'interface des deux sites (Playwright, {JOBS} à la fois)")
     # lots de quelques tests, chacun dans son processus (son serveur et son navigateur) ; les plus longs seuls et d'abord
-    long = [(d, [i]) for d, i in ids if i.startswith("test_contrastes.")]
-    rest = {d: [i for x, i in ids if x == d and not i.startswith("test_contrastes.")] for d in BROWSER_TESTS}
-    lots = long + [(d, l[k:k + 5]) for d, l in rest.items() for k in range(0, len(l), 5)]
+    long, rest = ([i for i in ids if ("contrastes." in i) == x] for x in (True, False))
+    lots = [[i] for i in long] + [rest[k:k + 5] for k in range(0, len(rest), 5)]
     env = {**os.environ, **({"MI_FAST": "1"} if fast else {})}
-    run = lambda lot: subprocess.run([sys.executable, "-m", "unittest", *lot[1]], cwd=lot[0], capture_output=True, text=True, env=env)
+    run = lambda lot: subprocess.run([sys.executable, "-m", "unittest", *lot], cwd=BROWSER_TESTS, capture_output=True, text=True, env=env)
     with ThreadPoolExecutor(JOBS) as pool:
         res = list(pool.map(run, lots))
     ran = sum(int(m.group(1)) for r in res for m in re.finditer(r"^Ran (\d+) test", r.stderr, re.M))
@@ -338,7 +338,7 @@ def file_checks(site):
     results = [("fichiers manquants", missing)]
     db = ROOT / "data" / "db.json"
     if site != ROOT and db.exists():  # pages par adresse (depuis la réorganisation en _site/)
-        d, cd = (json.loads(f.read_text(encoding="utf-8")) for f in (db, common.CLASSICAL / "data" / "db.json"))
+        d, cd = (json.loads(f.read_text(encoding="utf-8")) for f in (db, ROOT / "data" / "classical" / "db.json"))
         ids = lambda d, **kinds: {f"{k}/{x['id']}" for k, name in kinds.items() for x in d[name]}
         want = {"", "ranking", "about", "map", "api"} | ids(d, family="families", subgenre="subgenres", artist="artists")
         want |= {f"classical/{w}".strip("/") for w in {"", "composers", "about", "map", "api"} | ids(
@@ -432,7 +432,7 @@ def compare(ref):
         subprocess.run(["git", "worktree", "add", "-q", "--detach", str(wt), ref], cwd=ROOT, check=True)
         try:
             subprocess.run([sys.executable, "scripts/build.py"], cwd=wt, check=True, capture_output=True)
-            both = (wt / "classical").exists()  # absent des commits d'avant la version 4
+            both = (site_dir(wt) / "classical").exists()  # absent des commits d'avant la version 4
             with served(site_dir(wt)) as old, served(site_dir(ROOT)) as new:
                 compare_sites(ref, old, new, tmp, DOM_ROUTES + CLASSICAL_ROUTES * both, SHOTS + CLASSICAL_SHOTS * both)
         finally:

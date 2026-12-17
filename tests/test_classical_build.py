@@ -1,9 +1,9 @@
-"""Lecture des seeds et construction : python3 -m unittest discover -s classical/tests"""
+"""Site classique (scripts/classical.py) : lecture des seeds et construction."""
 import sys
 import unittest
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 import classical  # noqa: E402
 import classical_titles  # noqa: E402
 

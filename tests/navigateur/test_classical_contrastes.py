@@ -2,9 +2,9 @@
 niveau, texte lisible (WCAG AA : 4,5, ou 3 en grand), contour des champs (3)."""
 import unittest
 
-import test_app
+import test_classical
 
-PAGES = ("/", "/family/song/", "/family/keyboard/", "/repertoire/romantic-piano-trio/", test_app.REQ, "/composer/clara-schumann/", "/composers/", "/map/?country=BE", "/about/", "/api/", "/?country=BE", "/introuvable/")
+PAGES = ("/", "/family/song/", "/family/keyboard/", "/repertoire/romantic-piano-trio/", test_classical.REQ, "/composer/clara-schumann/", "/composers/", "/map/?country=BE", "/about/", "/api/", "/?country=BE", "/introuvable/")
 OUTILS = """
   const toile = document.createElement('canvas').getContext('2d', { willReadFrequently: true });
   const rgba = s => { toile.clearRect(0, 0, 1, 1); toile.fillStyle = s; toile.fillRect(0, 0, 1, 1); const d = toile.getImageData(0, 0, 1, 1).data; return [d[0], d[1], d[2], d[3] / 255]; };
@@ -33,7 +33,7 @@ return [...document.querySelectorAll('#q, .ms > input')].filter(visible).map(e =
 )
 
 
-class Contrastes(test_app.Base):
+class Contrastes(test_classical.Base):
     def pages(self, adresses=PAGES, largeurs=(1400, 390)):
         for theme in ("light", "dark"):
             for largeur in largeurs:
@@ -54,7 +54,7 @@ class Contrastes(test_app.Base):
                     self.assertEqual(self.mesure(p, corps), [])
 
     def test_survol(self):
-        for ou, p in self.pages(("/family/song/", test_app.REQ), (1400,)):
+        for ou, p in self.pages(("/family/song/", test_classical.REQ), (1400,)):
             p.locator("#main :is(ul.wl, ol.al) li").first.hover()
             k = self.mesure(p, "const l = document.querySelector('#main :is(ul.wl, ol.al) li:hover'); return ratio(fond(l), fond(l.parentElement));")
             self.assertTrue(1.06 <= k < 1.18, k)

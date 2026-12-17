@@ -36,15 +36,15 @@ référence) et en français (`X.fr.md`), ce fichier et les skills compris (voir
   Pour l'utilisateur, `./serve.sh` (Linux, macOS) et `serve.bat` (Windows, fins de ligne CRLF via `.gitattributes`)
   à la racine font de même et ouvrent le navigateur (`serve --open`). Scripts classiques,
   base intégrée à `assets/db.js`.
-- Site de musique classique : `classical/` (depuis la version 4 ; `classical/README.fr.md`), servi sous `/classical/`. `scripts/build.py` construit toujours
-  les deux sites, avec un seul numéro de version ; `check.py` teste les deux. Ils fusionnent peu à peu en une seule application, où un
-  booléen `isClassical` choisit le style et les quelques différences (choix de l'utilisateur). Déjà communs : le gabarit des pages (`src/index.html`),
+- Site de musique classique (depuis la version 4 ; `docs/classical.fr.md`), servi sous `/classical/`. `scripts/build.py` construit toujours
+  les deux sites, avec un seul numéro de version ; `check.py` teste les deux. Ils forment une seule application, où un
+  booléen `isClassical` choisit le style et les quelques différences (choix de l'utilisateur). Communs : le gabarit des pages (`src/index.html`),
   l'application (`src/app.js` : `isClassical` pour les quelques différences ; son en-tête liste ce que chaque site fournit dans `src/main.js` ou `src/classical.js`) et tout le style (`src/style.css` ; une page du site classique prend le balisage et les classes du site principal), par `scripts/common.py` (`is_classical`) :
   `<html class="classical">` redéfinit les variables (`:root.classical`), et un passage propre à un seul site est balisé
   `<!--[main]-->…<!--[/main]-->` ou `<!--[classical]-->…` (`/*[main]*/…/*[/main]*/` en CSS). Textes de l'interface : ceux du site principal
-  (`src/i18n/`), complétés ou remplacés par `classical/src/i18n/`. Scripts : `common.write_site()`
-  écrit chaque site, `build.py` l'appelle pour les deux, avec les données et les pages de `scripts/classical.py` et l'API de `classical_api.py` ; `icons.py` et `og.py` dessinent les images des deux. Encore dans `classical/` :
-  `data/`, `src/` (textes, logo, icônes), `docs/` et `tests/`. GitHub Pages ne sert que la `404.html` de la racine : sous `/classical/`, elle affiche celle du site classique.
+  (`src/i18n/`), complétés ou remplacés par `src/i18n/classical/`. Scripts : `common.write_site()`
+  écrit chaque site, `build.py` l'appelle pour les deux, avec les données et les pages de `scripts/classical.py` et l'API de `classical_api.py` ; `icons.py` et `og.py` dessinent les images des deux. Ses fichiers propres : `data/classical/`,
+  `src/classical.js`, `src/i18n/classical/`, `src/static/classical/` (logo, icônes), `docs/classical*.md`, `tests/**/test_classical*.py`. GitHub Pages ne sert que la `404.html` de la racine : sous `/classical/`, elle affiche celle du site classique.
 - Carte du monde (`#/map`, `mapPage()` / `buildMap()` dans `src/app.js`) : fond `src/static/assets/world.js`
   (`window.MI_WORLD`, versionné) écrit par `scripts/worldmap.py` depuis Natural Earth 50m (domaine public, cache
   `data/cache/raw/naturalearth/` hors git), projection Equal Earth, Antarctique retiré, micro-États en points. À relancer

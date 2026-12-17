@@ -45,7 +45,7 @@ correct **both versions** of each:
 
 - `README`: check the figures one by one (artists, subgenres, families, countries: `stats` in `data/db.json`), the
   languages, the addresses, the filters, the features, the commands and the file tree;
-- `docs/`: `README`, `data`, `api` (and `VERSION` in `scripts/api.py` if the format changes), `languages`,
+- `docs/`: `README`, `data`, `api` (and `VERSION` in `scripts/api.py` if the format changes), `languages`, `classical`, `classical-api`,
   `rankings-wanted`, `design-system/`;
 - `CLAUDE`: files, commands, figures, rules; and this skill if the procedure changes;
 - the site's “About” and API pages, in every language of the interface (`src/i18n/`).

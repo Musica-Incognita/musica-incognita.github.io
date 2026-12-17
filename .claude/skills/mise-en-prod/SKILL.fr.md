@@ -45,7 +45,7 @@ journal), et corriger **les deux versions** de chacun :
 
 - `README` : vérifier un par un les chiffres (artistes, sous-genres, familles, pays : `stats` de `data/db.json`), les
   langues, les adresses, les filtres, les fonctions, les commandes et l'arborescence ;
-- `docs/` : `README`, `data`, `api` (et `VERSION` dans `scripts/api.py` si le format change), `languages`,
+- `docs/` : `README`, `data`, `api` (et `VERSION` dans `scripts/api.py` si le format change), `languages`, `classical`, `classical-api`,
   `rankings-wanted`, `design-system/` ;
 - `CLAUDE` : fichiers, commandes, chiffres, règles ; et ce skill si la marche à suivre change ;
 - page « À propos » et page de l'API du site, dans chaque langue de l'interface (`src/i18n/`).

@@ -8,7 +8,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-FILES = [*(ROOT / "scripts").glob("*.py"), *(ROOT / "tests").rglob("*.py"), *(ROOT / "classical" / "tests").rglob("*.py")]
+FILES = [*(ROOT / "scripts").glob("*.py"), *(ROOT / "tests").rglob("*.py")]
 
 
 def new_fstrings(text):

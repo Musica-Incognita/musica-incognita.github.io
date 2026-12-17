@@ -1,6 +1,6 @@
 # Static API (read-only)
 
-*English · [Français](api.fr.md)*
+*English · [Français](classical-api.fr.md)*
 
 Presentation page on the site: `/classical/api/` (`api()` in `src/classical.js`).
 
