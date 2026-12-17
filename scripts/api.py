@@ -116,9 +116,8 @@ def build_api(db, site_url):
     return out
 
 
-def write(dest, db, site_url):
-    """Écrit l'API dans dest (_site/api/)."""
-    files = build_api(db, site_url)
+def write(dest, files):
+    """Écrit une API (files : {chemin: objet}) dans dest : _site/api/, ou _site/classical/api/ (classical_api.py)."""
     for path, obj in files.items():
         p = Path(dest) / path
         p.parent.mkdir(parents=True, exist_ok=True)

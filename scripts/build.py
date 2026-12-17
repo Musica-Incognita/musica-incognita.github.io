@@ -1,37 +1,29 @@
 #!/usr/bin/env python3
-"""Construit data/db.json et le site dans _site/ (publié par GitHub Actions) à partir des seeds et des caches d'enrichissement.
+"""Construit les deux sites dans _site/ (publié par GitHub Actions) : le principal, à partir des seeds et des caches d'enrichissement
+(data/db.json), puis le classique (classical.py).
 
 Usage : python3 scripts/build.py (ou python3 scripts/make.py site)
 """
-import datetime, hashlib, html, shutil, statistics, subprocess
+import datetime, shutil, statistics, subprocess
 import json, re, sys, unicodedata
 from pathlib import Path
 from collections import Counter, defaultdict
 
+import api
+import catalogue
+import classical
+import classical_api
 import common
+from common import DATA_LANG, DEFAULT_LANG, ROOT, SITE, SITE_URL, ui_languages
 
-ROOT = Path(__file__).resolve().parent.parent
 SEEDS = ROOT / "data" / "seeds"
 CACHE = ROOT / "data" / "cache"
 OVERRIDES = ROOT / "data" / "overrides.json"
 REPORTS = ROOT / "data" / "reports"  # rapports de contrôle (versionnés, non publiés)
-SITE = ROOT / "_site"  # site construit, hors git
-SITE_URL = "https://musica-incognita.github.io"
 # agent des requêtes réseau (charts.py, enrich.py, worldmap.py) : un robot qui se présente comme tel, jamais comme
 # un navigateur ; un site qui le refuse est exclu, sans contournement
 USER_AGENT = f"MusicaIncognita (personal, non-commercial music discovery site; {SITE_URL})"
-# Langues : une par fichier src/i18n/<code>.json (textes de l'interface, par clé ; "_lang" : nom et locale) ; les noms
-# des familles, sous-genres, pays et classements sont dans data/i18n/<code>.json, sauf pour la langue des seeds.
-DEFAULT_LANG = "en"  # langue par défaut : aperçus des liens, textes écrits dans les pages, clés manquantes ailleurs
-DATA_LANG = "fr"     # langue des seeds (données) : pas de data/i18n/fr.json
 I18N_KINDS = ("families", "subgenres", "countries", "charts")
-
-
-def ui_languages():
-    """{code: {"_lang": {name, locale}, clé: texte}} pour chaque src/i18n/<code>.json, langue par défaut en tête."""
-    langs = {f.stem: json.loads(f.read_text(encoding="utf-8")) for f in sorted((ROOT / "src" / "i18n").glob("*.json"))}
-    assert DEFAULT_LANG in langs and DATA_LANG in langs, sorted(langs)
-    return {DEFAULT_LANG: langs.pop(DEFAULT_LANG), **langs}
 
 
 def data_translations():
@@ -903,77 +895,41 @@ def wiki_links(artists, code):
     return out
 
 
-def write_site(payload, db):
-    """Site complet dans _site/, vidé puis reconstruit à chaque fois :
-    - src/static/ copié tel quel (polices, logo, icônes, manifeste, images d'aperçu, favicon) ;
-    - assets/app.css, assets/app.js (tirés de src/ par common.py) et assets/db.js (base compacte, window.MI_DB), appelés avec
-      ?v=<empreinte> pour que le navigateur et GitHub Pages servent tout de suite la nouvelle version ;
-    - une page par adresse (pages()) : index.html à la racine et <route>/index.html (/artist/the-beatles/index.html…),
-      toutes tirées du gabarit src/index.html (chemins absolus : le site est servi en http, jamais en file://) ;
-      robots.txt (pas d'indexation par les moteurs de recherche, voir ROBOTS) ;
-    - 404.html (même gabarit) et le catalogue du design system (docs/design-system/) ;
-    - l'API statique en lecture seule, api/*.json (scripts/api.py)."""
-    src = ROOT / "src"
+def write_site(db):
+    """Les deux sites, dans _site/ vidé puis reconstruit à chaque fois (common.write_site()), et ce qui n'est pas une page :
+    - l'API statique en lecture seule de chacun, api/*.json (api.py, classical_api.py) ;
+    - robots.txt (pas d'indexation par les moteurs de recherche, voir ROBOTS) ;
+    - le catalogue du design system (docs/design-system/).
+    Renvoie le nombre de pages de chaque site."""
     if SITE.exists():
         shutil.rmtree(SITE)
-    shutil.copytree(src / "static", SITE)
-    out = SITE / "assets"
-    files = {
-        "app.css": common.style(False),
-        "app.js": common.script(False),
-        "db.js": "window.MI_DB = " + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\n",
-    }
-    # une langue = assets/i18n/<code>.js : textes de l'interface (clés manquantes prises dans la langue par défaut) et
-    # noms des données (manquants : ceux de la langue par défaut, sinon ceux des seeds, gardés par main.js)
-    langs, ui = ui_languages(), {}
-    for code, d in langs.items():
-        ui[code] = {**{k: v for k, v in langs[DEFAULT_LANG].items() if k != "_lang"}, **{k: v for k, v in d.items() if k != "_lang"}}
+    packs = {}  # noms des données dans chaque langue (manquants : ceux de la langue par défaut, sinon ceux des seeds, gardés par main.js)
+    for code in ui_languages():
         tr = {} if code == DATA_LANG else {k: {**db["i18n"].get(DEFAULT_LANG, {}).get(k, {}), **db["i18n"].get(code, {}).get(k, {})}
                                             for k in I18N_KINDS}
-        pack = {"name": d["_lang"]["name"], "locale": d["_lang"]["locale"], "ui": ui[code],
-                "data": {k: tr.get(k, {}) for k in I18N_KINDS}, "wiki": wiki_links(db["artists"], code)}
-        files[f"i18n/{code}.js"] = (f"(window.MI_I18N = window.MI_I18N || {{}})[{json.dumps(code)}] = "
-                                    + json.dumps(pack, ensure_ascii=False, separators=(",", ":")) + ";\n")
-    (out / "i18n").mkdir()
-    ver = {}
-    for name, text in files.items():
-        (out / name).write_text(text, encoding="utf-8")
-        ver[name] = hashlib.sha1(text.encode("utf-8")).hexdigest()[:8]
-    asset = lambda name: f"/assets/{name}?v={ver[name]}"
-    boot = {"def": DEFAULT_LANG, "langs": {c: {"name": d["_lang"]["name"], "src": asset(f"i18n/{c}.js")} for c, d in langs.items()},
-            "db": asset("db.js"), "app": asset("app.js")}
-    tpl = common.template(False, ui[DEFAULT_LANG], DEFAULT_LANG, {c: d["_lang"]["locale"] for c, d in langs.items()}, asset("app.css"), boot)
-    urls, written = [], {}
-    for p in pages(db):
-        path = p["route"][1:].strip("/")  # "" pour l'accueil, "artist/the-beatles"…
-        url = f"{SITE_URL}/{path + '/' if path else ''}"
-        page = common.fill_page(tpl, p["title"], p["og"], p["desc"], url, p["img"])
-        dest = SITE / path / "index.html"
-        dest.parent.mkdir(parents=True, exist_ok=True)
-        dest.write_text(page, encoding="utf-8")
-        urls.append(url)
-        written[p["route"]] = page
-    (SITE / "robots.txt").write_text(ROBOTS, encoding="utf-8")
-    title, img = ui[DEFAULT_LANG]["page.not_found"], next(p["img"] for p in pages(db) if p["route"] == "#/")
-    p404 = common.fill_404(tpl, f"{title} - Musica Incognita", title, ui[DEFAULT_LANG]["page.not_found_explain"], img)
+        packs[code] = {"data": {k: tr.get(k, {}) for k in I18N_KINDS}, "wiki": wiki_links(db["artists"], code)}
+    version, main_pages = db["stats"]["version"], pages(db)
+    ver = common.write_site(False, compact(db), packs, main_pages, version)
+    api.write(SITE / "api", api.build_api(db, SITE_URL))
+    cdb, i18n = classical.build_db()
+    classical_pages = classical.pages(cdb, i18n[DEFAULT_LANG])
+    common.write_site(True, cdb, {c: {"data": d} for c, d in i18n.items()}, classical_pages, version)
+    api.write(SITE / "classical" / "api", classical_api.build_api(cdb, i18n, classical.URL))
     # GitHub Pages n'a qu'une page 404, celle de la racine : sous /classical/, elle écrit à sa place celle du site classique ;
-    # <plaintext> neutralise la suite de la page (ni ses scripts, ni ses styles ne sont lus). Provisoire, jusqu'au gabarit commun
+    # <plaintext> neutralise la suite de la page (ni ses scripts, ni ses styles ne sont lus)
+    p404 = (SITE / "404.html").read_text(encoding="utf-8")
     assert p404.count("<head>\n") == 1
     p404 = p404.replace("<head>\n", "<head>\n<script>if (location.pathname.startsWith('/classical/')) { const x = new XMLHttpRequest();"
                         " x.open('GET', '/classical/404.html', false); x.send(); document.write(x.responseText + '<plaintext hidden>');"
                         " addEventListener('DOMContentLoaded', () => document.querySelector('plaintext').remove()); }</script>\n")
     (SITE / "404.html").write_text(p404, encoding="utf-8")
-    # catalogue du design system, servi sur /docs/design-system/catalogue.html
-    sys.path.insert(0, str(ROOT / "scripts"))
-    import catalogue
-    ds = SITE / "docs" / "design-system"
+    (SITE / "robots.txt").write_text(ROBOTS, encoding="utf-8")
+    ds = SITE / "docs" / "design-system"  # servi sur /docs/design-system/catalogue.html
     ds.mkdir(parents=True)
     shutil.copy(ROOT / "docs" / "design-system" / "catalogue.css", ds)
     catalogue.write(ds / "catalogue.html", ver["app.css"])
     catalogue.write(ds / "catalogue.fr.html", ver["app.css"], fr=True)
-    import api  # API statique en lecture seule : _site/api/ (scripts/api.py, docs/api.md)
-    api.write(SITE / "api", db, SITE_URL)
-    return len(urls)
+    return len(main_pages), len(classical_pages)
 
 
 # champs d'un artiste et d'un album dans la base compacte, dans cet ordre (unpack() dans src/main.js : mêmes listes)
@@ -1207,17 +1163,17 @@ def main():
         },
     }
     (ROOT / "data" / "db.json").write_text(json.dumps(db, ensure_ascii=False, indent=0), encoding="utf-8")
-    n_pages = write_site(compact(db), db)
+    try:
+        n_main, n_classical = write_site(db)
+    except classical.SeedError as e:
+        sys.exit(f"✗ site classique : {e}")
     (REPORTS / "build-warnings.txt").write_text("\n".join(warnings) + "\n", encoding="utf-8")
     st = db["stats"]
     print(f"{st['artists']} artistes, {st['albums']} albums, {st['subgenres']} sous-genres, "
           f"{st['families']} familles, {st['countries']} pays, {st['withWomen']} artistes femmes ou groupes avec au moins une femme")
     print(f"MusicBrainz: {st['mb']} artistes identifiés, {st['verifiedAlbums']} albums vérifiés")
     print(f"{len(warnings)} avertissements -> data/reports/build-warnings.txt")
-    print(f"site -> _site/ ({n_pages} pages ; en local : python3 scripts/make.py serve)", flush=True)
-    # site classique (classical/), dans le même _site/ et avec le même numéro de version : toujours reconstruit avec le site principal
-    if code := subprocess.run([sys.executable, str(ROOT / "classical" / "scripts" / "build.py"), version or "?"]).returncode:
-        sys.exit(code)
+    print(f"sites -> _site/ ({n_main} pages), _site/classical/ ({n_classical} pages) ; en local : python3 scripts/make.py serve")
 
 
 if __name__ == "__main__":

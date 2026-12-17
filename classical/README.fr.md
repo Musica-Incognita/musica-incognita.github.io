@@ -4,7 +4,7 @@
 
 La partie classique de [Musica Incognita](https://musica-incognita.github.io/), servie sous `/classical/` : compositeur → œuvre →
 enregistrements recommandés. Site statique, sans framework, en anglais, espagnol et français. Depuis la version 4, elle vit dans ce dossier du
-dépôt principal : un seul build, un seul numéro de version, une seule publication. Le gabarit des pages, le style et l'application sont communs ; les données et les scripts sont encore à part.
+dépôt principal : un seul build, un seul numéro de version, une seule publication. Le gabarit des pages, le style, l'application et les scripts sont communs ; seuls les données, les textes et les images de ce site sont ici.
 
 ## Lancer le site
 
@@ -15,8 +15,7 @@ http://127.0.0.1:8000/classical/. Thème, langue et service d'écoute sont commu
 |---|---|
 | `python3 scripts/make.py site` | construit les deux sites (`_site/`, `_site/classical/`) |
 | `python3 scripts/make.py check` | construit et vérifie les deux sites |
-| `python3 classical/scripts/build.py` | ne refait que `_site/classical/` (version affichée : « dev ») |
-| `python3 classical/scripts/images.py` | refait les icônes et l'image d'aperçu des liens (après un changement du logo ou des polices) |
+| `python3 scripts/make.py images` | refait les icônes et les images d'aperçu des deux sites (après un changement d'un logo ou des polices) |
 
 ## Interface
 
@@ -33,7 +32,7 @@ Les données sont aussi publiées en JSON, en lecture seule : [docs/api.fr.md](d
 
 ## Données
 
-Un fichier par formation dans `data/seeds/`, en français ; une famille est une formation, un répertoire une formation et une époque.
+Les chemins en `data/` partent de ce dossier, `scripts/` est à la racine du dépôt. Un fichier par formation dans `data/seeds/`, en français ; une famille est une formation, un répertoire une formation et une époque.
 
 ```
 # FAMILY Chœur & sacré | choral-sacred
@@ -51,14 +50,14 @@ Wolfgang Amadeus Mozart | Requiem en ré mineur | K. 626 | 1791 | 50 | +
 | `~` | version ou complétion de l'œuvre |
 
 - Les compositeurs sont déclarés dans `data/seeds/00_composers.txt` (pays, composition, dates, autres graphies pour la recherche). `c1450`, pour une personne ou une œuvre, veut dire date approximative.
-- Titres et descriptions en anglais et en espagnol : `data/i18n/` ; titres identiques partout : `same-titles.json`. Les titres génériques (« Symphonie n° 3 », « Concerto pour violon en ré mineur ») sont traduits par règle (`scripts/titles.py`), les surnoms par `nicknames.json`. La construction
+- Titres et descriptions en anglais et en espagnol : `data/i18n/` ; titres identiques partout : `same-titles.json`. Les titres génériques (« Symphonie n° 3 », « Concerto pour violon en ré mineur ») sont traduits par règle (`scripts/classical_titles.py`), les surnoms par `nicknames.json`. La construction
   échoue s'il manque une traduction.
-- Une dizaine d'œuvres par répertoire, 29 au plus ; une dizaine par compositeur ou compositrice sur tout le site, 12 au plus (`COMPOSER_LIMIT` dans `build.py`) ; deux ou trois enregistrements par œuvre. Chaque œuvre d'un cycle a sa fiche,
+- Une dizaine d'œuvres par répertoire, 29 au plus ; une dizaine par compositeur ou compositrice sur tout le site, 12 au plus (`COMPOSER_LIMIT` dans `scripts/classical.py`) ; deux ou trois enregistrements par œuvre. Chaque œuvre d'un cycle a sa fiche,
   sauf si le cycle se joue en entier (cycles de lieder, préludes).
 - `data/repertoires-plan.txt` : les répertoires prévus, avec ceux déjà remplis (✓).
-- `scripts/awards.py` rassemble les palmarès de la critique recopiés par Wikipédia (aide au choix des enregistrements) ; `scripts/check_recordings.py`
+- `scripts/classical_awards.py` rassemble les palmarès de la critique recopiés par Wikipédia (aide au choix des enregistrements) ; `scripts/classical_recordings.py`
   (lent) compare les enregistrements à MusicBrainz.
-- `scripts/wikipedia.py` cherche l'article Wikipédia de chaque compositeur ou compositrice (par Wikidata, dates de vie comparées) et écrit `data/wikipedia.json` : à relancer après un ajout.
+- `scripts/classical_wikipedia.py` cherche l'article Wikipédia de chaque compositeur ou compositrice (par Wikidata, dates de vie comparées) et écrit `data/wikipedia.json` : à relancer après un ajout.
 - `data/reports/recordings-to-check.txt` : enregistrements dont MusicBrainz n'a pas confirmé l'année ou l'existence.
 
 ## Licences

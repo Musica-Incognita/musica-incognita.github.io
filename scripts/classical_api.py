@@ -1,5 +1,5 @@
-"""API statique, en lecture seule (GET), servie par GitHub Pages sous /classical/api/ : des fichiers JSON écrits à chaque
-construction par build.py. Aucun code côté serveur : les paramètres d'adresse (?…) sont ignorés, chaque ressource est un fichier.
+"""API statique du site classique, servie sous /classical/api/ : même principe que celle du site principal (api.py), écrite à chaque
+construction par build.py.
 
   index.json               version, licence, chiffres, listes de tout ce qui a son fichier
   families/<id>.json       une formation et ses répertoires
@@ -8,14 +8,13 @@ construction par build.py. Aucun code côté serveur : les paramètres d'adresse
   composers/<id>.json      un compositeur et ses œuvres
   performers/<id>.json     un interprète et ses enregistrements
 
-Format décrit dans docs/api.md (même principe que l'API du site principal) ; toute modification du format incrémente VERSION."""
-from urllib.parse import quote
-import json
+Format décrit dans classical/docs/api.md ; toute modification du format incrémente VERSION."""
 import re
+from urllib.parse import quote
+
+from api import COMPOSITION, LICENSE
 
 VERSION = 1
-LICENSE = "CC BY 4.0, Musica Incognita"
-COMPOSITION = {"f": "female", "m": "male"}
 
 
 def build_api(db, i18n, site_url):
@@ -70,7 +69,7 @@ def build_api(db, i18n, site_url):
                                             "description": rep_text(s["id"], 1), "works": [w_short(work[i]) for i in s["works"]]}
     for c in db["composers"]:
         out[ref("composers", c["id"])] = {
-            "id": c["id"], "name": c["name"], "url": page("composer", c["id"]), "country": c["country"], "composition": COMPOSITION.get(c["comp"], "unknown"),
+            "id": c["id"], "name": c["name"], "url": page("composer", c["id"]), "country": c["country"], "composition": COMPOSITION[c["comp"]],
             "born": year(c["born"], c.get("bca")), "died": year(c["died"], c.get("dca")) if c.get("died") else None,
             "wikipedia": {k: f"https://{k}.wikipedia.org/wiki/" + quote(v.replace(" ", "_")) for k, v in c["wiki"].items()},
             "works": [w_short(w, False) for w in sorted(by_comp[c["id"]], key=lambda w: w["y"])]}
@@ -83,11 +82,3 @@ def build_api(db, i18n, site_url):
         "families": [f_short(i) for i in fam], "repertoires": [{**r_short(i), "family": rep[i]["family"]} for i in rep],
         "works": [w_short(w) for w in db["works"]], "composers": [c_short(i) for i in comp], "performers": [p_short(i) for i in perf]}
     return out
-
-
-def write(dest, db, i18n, site_url):
-    files = build_api(db, i18n, site_url)
-    for path, obj in files.items():
-        (dest / path).parent.mkdir(parents=True, exist_ok=True)
-        (dest / path).write_text(json.dumps(obj, ensure_ascii=False, separators=(",", ":")), "utf-8")
-    return len(files)

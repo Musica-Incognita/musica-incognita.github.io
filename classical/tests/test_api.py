@@ -3,9 +3,9 @@ import sys
 import unittest
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-import api  # noqa: E402
-import build  # noqa: E402
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "scripts"))
+import classical  # noqa: E402
+import classical_api  # noqa: E402
 
 
 def walk(x):
@@ -20,8 +20,8 @@ def walk(x):
 class Api(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.db, cls.i18n = build.build_db()
-        cls.files = api.build_api(cls.db, cls.i18n, "https://x/classical")
+        cls.db, cls.i18n = classical.build_db()
+        cls.files = classical_api.build_api(cls.db, cls.i18n, "https://x/classical")
 
     def test_liens_et_langues(self):
         for path, obj in self.files.items():
@@ -29,7 +29,7 @@ class Api(unittest.TestCase):
                 if "api" in d:
                     self.assertIn(d["api"], self.files, path)
                 if "fr" in d and "wikipedia.org" not in d["fr"]:  # articles Wikipédia : une langue peut manquer
-                    self.assertEqual(set(d), set(build.LANGS), path)
+                    self.assertEqual(set(d), set(classical.ui_languages()), path)
                     self.assertTrue(all(d.values()), (path, d))
 
     def test_articles_wikipedia(self):

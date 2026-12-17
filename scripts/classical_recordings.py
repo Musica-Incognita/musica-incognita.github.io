@@ -1,9 +1,8 @@
 """Vérifie les enregistrements des seeds auprès de MusicBrainz : existence (interprète + compositeur + titre) et année.
-Lent (une requête par seconde environ), à relancer sans risque : réponses en cache dans data/cache/raw/recordings.json.
-Écrit data/reports/recordings-to-check.txt : rien n'est corrigé tout seul. Construire le site avant (data/db.json)."""
+Lent (une requête par seconde environ), à relancer sans risque : réponses en cache dans classical/data/cache/raw/recordings.json.
+Écrit classical/data/reports/recordings-to-check.txt : rien n'est corrigé tout seul. Construire le site avant (classical/data/db.json)."""
 import json
 import re
-import sys
 import time
 import unicodedata
 import urllib.error
@@ -12,8 +11,10 @@ import urllib.request
 from datetime import date
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-CACHE = ROOT / "data/cache/raw/recordings.json"
+import classical
+
+DATA = Path(__file__).resolve().parent.parent / "classical/data"
+CACHE = DATA / "cache/raw/recordings.json"
 GAP = 1.2
 STOP = set("the and for from les des une pour avec sur dans book livre libro no op major minor majeur mineur mayor menor music musique musica works oeuvres complete".split())
 
@@ -62,10 +63,8 @@ def check(w, r, comp, names, titles, cache):
 
 
 def main():
-    db = json.loads((ROOT / "data/db.json").read_text("utf-8"))
-    sys.path.insert(0, str(ROOT / "scripts"))
-    import build
-    i18n = build.build_db()[1]
+    db = json.loads((DATA / "db.json").read_text("utf-8"))
+    i18n = classical.build_db()[1]
     comp, perf = {c["id"]: c for c in db["composers"]}, {p["id"]: p["name"] for p in db["performers"]}
     cache = json.loads(CACHE.read_text("utf-8")) if CACHE.exists() else {}
     out, n = {}, 0
@@ -82,7 +81,7 @@ def main():
     for k, h in heads.items():
         if out.get(k):
             text += ["", f"## {h} ({len(out[k])})", *out[k]]
-    (ROOT / "data/reports/recordings-to-check.txt").write_text("\n".join(text) + "\n", "utf-8")
+    (DATA / "reports/recordings-to-check.txt").write_text("\n".join(text) + "\n", "utf-8")
     print({k: len(v) for k, v in out.items()})
 
 

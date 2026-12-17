@@ -5,11 +5,11 @@
 Page de présentation sur le site : `/classical/api/` (`api()` dans `src/classical.js`).
 
 Le site publie ses données en JSON sous `https://musica-incognita.github.io/classical/api/`. Ce sont des fichiers
-écrits à chaque construction par `scripts/api.py` (appelé par `build.py`) : seulement des requêtes GET, sans paramètres ni authentification. GitHub Pages répond avec
+écrits à chaque construction par `scripts/classical_api.py` (appelé par `build.py`) : seulement des requêtes GET, sans paramètres ni authentification. GitHub Pages répond avec
 `Access-Control-Allow-Origin: *` et un cache de 10 minutes. Licence des données : CC BY 4.0, Musica Incognita.
 
 Clés en anglais ; noms des formations et des répertoires, titres et descriptions en `{"en": …, "es": …, "fr": …}`. Les champs `api` sont relatifs à
-`/classical/api/` ; `url` : la page du site. Un changement de format incrémente `version` (`VERSION` dans `scripts/api.py`).
+`/classical/api/` ; `url` : la page du site. Un changement de format incrémente `version` (`VERSION` dans `scripts/classical_api.py`).
 
 | Adresse | Contenu |
 |---|---|

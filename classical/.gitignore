@@ -3,5 +3,5 @@ __pycache__/
 # site et base construits par scripts/build.py
 /_site/
 /data/db.json
-# pages téléchargées (scripts/awards.py)
+# pages téléchargées (scripts/classical_awards.py)
 /data/cache/raw/

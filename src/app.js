@@ -53,8 +53,8 @@ function applyLang() {
   $$('[data-i18n]').forEach(e => { e.textContent = T(e.dataset.i18n); });
   [['placeholder', 'i18nPlaceholder'], ['title', 'i18nTitle'], ['aria-label', 'i18nAriaLabel']].forEach(([a, d]) =>
     $$(`[data-i18n-${a}]`).forEach(e => e.setAttribute(a, T(e.dataset[d]))));
-  // numéro de version (site_version() dans build.py), dans le menu « Paramètres »
-  const v = isClassical ? BOOT.version : DB.stats.version;
+  // numéro de version (site_version() dans build.py), le même pour les deux sites, dans le menu « Paramètres »
+  const v = BOOT.version;
   $('#setver').textContent = v ? T('header.version', { v }) : '';
   // service d'écoute : « Au choix » (menu à chaque fois) ou un service
   $('#listensel').innerHTML = `<option value="">${T('listen.ask')}</option>` + SERVICES.map(([id, n]) => `<option value="${id}">${n}</option>`).join('');

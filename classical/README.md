@@ -4,7 +4,7 @@
 
 The classical part of [Musica Incognita](https://musica-incognita.github.io/), served under `/classical/`: composer → work → recommended
 recordings. Static site, no framework, in English, Spanish and French. Since version 4 it lives in this folder of the main repository: one
-build, one version number, one publication. The page template, the style and the application are shared; the data and the scripts are still separate.
+build, one version number, one publication. The page template, the style, the application and the scripts are shared; only the data, the texts and the images of this site are here.
 
 ## Running it
 
@@ -15,8 +15,7 @@ http://127.0.0.1:8000/classical/. Theme, language and streaming service are shar
 |---|---|
 | `python3 scripts/make.py site` | builds both sites (`_site/`, `_site/classical/`) |
 | `python3 scripts/make.py check` | builds and checks both sites |
-| `python3 classical/scripts/build.py` | builds only `_site/classical/` again (version shown: “dev”) |
-| `python3 classical/scripts/images.py` | makes the icons and the link preview image again (after a change of the logo or the fonts) |
+| `python3 scripts/make.py images` | makes the icons and the link preview images of both sites again (after a change of a logo or the fonts) |
 
 ## Interface
 
@@ -33,7 +32,7 @@ The data is also published as read-only JSON: [docs/api.md](docs/api.md).
 
 ## Data
 
-One file per ensemble in `data/seeds/`, in French; a family is an ensemble, a repertoire is an ensemble and a period.
+Paths starting with `data/` are in this folder, `scripts/` is at the root of the repository. One file per ensemble in `data/seeds/`, in French; a family is an ensemble, a repertoire is an ensemble and a period.
 
 ```
 # FAMILY Chœur & sacré | choral-sacred
@@ -51,14 +50,14 @@ Wolfgang Amadeus Mozart | Requiem en ré mineur | K. 626 | 1791 | 50 | +
 | `~` | version or completion of the work |
 
 - Composers are declared in `data/seeds/00_composers.txt` (country, composition, dates, other spellings for the search). `c1450`, for a composer or a work, means an approximate date.
-- English and Spanish titles and descriptions: `data/i18n/`; titles that stay the same everywhere: `same-titles.json`. Generic titles (“Symphonie n° 3”, “Concerto pour violon en ré mineur”) are translated by rule (`scripts/titles.py`), nicknames through `nicknames.json`. The build
+- English and Spanish titles and descriptions: `data/i18n/`; titles that stay the same everywhere: `same-titles.json`. Generic titles (“Symphonie n° 3”, “Concerto pour violon en ré mineur”) are translated by rule (`scripts/classical_titles.py`), nicknames through `nicknames.json`. The build
   fails if a translation is missing.
-- About ten works per repertoire, 29 at most; about ten per composer over the whole site, 12 at most (`COMPOSER_LIMIT` in `build.py`); two or three recordings per work. Each work of a cycle has its own page, unless the
+- About ten works per repertoire, 29 at most; about ten per composer over the whole site, 12 at most (`COMPOSER_LIMIT` in `scripts/classical.py`); two or three recordings per work. Each work of a cycle has its own page, unless the
   cycle is played as a whole (song cycles, preludes).
 - `data/repertoires-plan.txt`: the planned repertoires, with those already filled (✓).
-- `scripts/awards.py` gathers the critics' awards listed by Wikipedia (help for choosing recordings); `scripts/check_recordings.py` (slow)
+- `scripts/classical_awards.py` gathers the critics' awards listed by Wikipedia (help for choosing recordings); `scripts/classical_recordings.py` (slow)
   compares the recordings with MusicBrainz.
-- `scripts/wikipedia.py` finds each composer's Wikipedia article (through Wikidata, comparing the dates of birth and death) and writes `data/wikipedia.json`: run it again after adding one.
+- `scripts/classical_wikipedia.py` finds each composer's Wikipedia article (through Wikidata, comparing the dates of birth and death) and writes `data/wikipedia.json`: run it again after adding one.
 - `data/reports/recordings-to-check.txt`: recordings whose year or existence MusicBrainz did not confirm.
 
 ## Licences

@@ -15,12 +15,12 @@ reference) and in French (`X.fr.md`), this file and the skills included (see “
   can still be used on its own.
 - Interface: edit only `src/index.html` (structure), `src/style.css` (style), `src/app.js` (application shared by both sites), `src/main.js`
   (pages of the main site) and `src/classical.js` (pages of the classical site).
-  `python3 scripts/build.py` builds the whole site in `_site/` (not in git, emptied every time): copy of
+  `python3 scripts/build.py` builds both sites in `_site/` (not in git, emptied every time): copy of
   `src/static/` (fonts, logo, icons, manifest, preview image, favicon: same tree as the site), `index.html`
   (light page: `/*__CSS__*/` becomes `/assets/app.css?v=<hash>`, `/*__BOOT__*/` the start-up configuration
   (languages, database and code, each with `?v=<hash>`), `/*__LANGJS__*/` the language selection script `src/lang.js`),
   `assets/app.css`, `assets/app.js` (`app.js` then `main.js`, `common.script()`), `assets/db.js` (`window.MI_DB = {…}`), `assets/i18n/<code>.js` (one
-  language each), `404.html` (same
+  language each), `404.html` (`write_site()` in `common.py`, same
   template; `notFound()` in `app.js`, class `p404`: full header, without the filter column) and the catalogue `docs/design-system/catalogue.html` (`scripts/catalogue.py`).
   `src/index.html` is the template of every page: `pages()` in `build.py` writes one page per address
   (home page, `/family/<family>/`, `/subgenre/<subgenre>/`, `/artist/<artist>/`, `/ranking/`, `/map/`, `/about/`, `/api/`: about 6,650)
@@ -42,8 +42,9 @@ reference) and in French (`X.fr.md`), this file and the skills included (see “
   the application (`src/app.js`: `isClassical` for the few differences; its header lists what each site provides in `src/main.js` or `src/classical.js`) and the whole style (`src/style.css`; a page of the classical site uses the main site's markup and classes), through `scripts/common.py` (`is_classical`): `<html class="classical">`
   redefines the variables (`:root.classical`), and a passage for one site only is tagged `<!--[main]-->…<!--[/main]-->` or
   `<!--[classical]-->…` (`/*[main]*/…/*[/main]*/` in CSS). Interface texts: the main site's (`src/i18n/`), completed or replaced by
-  `classical/src/i18n/`. Still separate: `data/`,
-  `scripts/` and `tests/`; a fix there that concerns both sites is made in both. GitHub Pages serves only the root `404.html`: under `/classical/`, it displays the classical site's.
+  `classical/src/i18n/`. Scripts: `common.write_site()`
+  writes each site, `build.py` calls it for both, with the data and pages of `scripts/classical.py` and the API of `classical_api.py`; `icons.py` and `og.py` draw the images of both. Still in `classical/`: `data/`,
+  `src/` (texts, logo, icons), `docs/` and `tests/`. GitHub Pages serves only the root `404.html`: under `/classical/`, it displays the classical site's.
 - World map (`#/map`, `mapPage()` / `buildMap()` in `src/app.js`): background `src/static/assets/world.js`
   (`window.MI_WORLD`, versioned) written by `scripts/worldmap.py` from Natural Earth 50m (public domain, cache
   `data/cache/raw/naturalearth/` not in git), Equal Earth projection, Antarctica removed, micro-states as dots. To be run again

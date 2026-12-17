@@ -64,9 +64,9 @@ n'est pas versionné.
 src/                 pages, style (tokens du design system), code ; src/static/ : fichiers copiés tels quels
 data/                seeds (sélection éditoriale), i18n, caches, rapports de contrôle
 scripts/             make (point d'entrée), build, check, enrich, charts, logo, icons, og, worldmap, catalogue,
-                     api, captures, verify_live, server, chrome
+                     api, captures, verify_live, server, chrome, common (commun aux deux sites), classical*
 tests/               tests unitaires ; tests/navigateur/ : tests d'interface (Playwright)
-classical/           site de musique classique, servi sous /classical/ (avec ses propres src/, data/, scripts/, tests/ pour l'instant)
+classical/           site de musique classique, servi sous /classical/ (avec ses propres data/, src/, docs/, tests/ pour l'instant)
 docs/                données, design system, captures ; en anglais (X.md) et en français (X.fr.md)
 ```
 

@@ -1,6 +1,6 @@
-"""Palmarès de la critique, lus sur Wikipédia (API, une requête toutes les 5 s, cache dans data/cache/raw/, pas dans git).
+"""Palmarès de la critique, lus sur Wikipédia (API, une requête toutes les 5 s, cache dans classical/data/cache/raw/, pas dans git).
 
-    python3 scripts/awards.py    # télécharge ce qui manque, écrit data/cache/awards.json : [[prix, année, texte], …]
+    python3 scripts/classical_awards.py    # télécharge ce qui manque, écrit classical/data/cache/awards.json : [[prix, année, texte], …]
 
 Le texte d'une entrée contient œuvre, compositeur, interprètes et label, dans un ordre qui dépend de la page. Les sites de
 Gramophone et de la BBC refusent les robots : on ne les lit pas."""
@@ -11,8 +11,8 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
-RAW = ROOT / "data/cache/raw"
+DATA = Path(__file__).resolve().parent.parent / "classical/data"
+RAW = DATA / "cache/raw"
 UA = "classical-catalogue/0.1 (automated script)"
 G = "Grammy Award for Best "
 PAGES = [("gramophone", "en", "Gramophone Classical Music Awards"), ("diapason", "en", "Diapason d'Or"), ("diapason", "fr", "Diapason d'or"),
@@ -91,5 +91,5 @@ if __name__ == "__main__":
         print(f"{p:11}{len(got):5}  {t}")
         out += got
     out = sorted(set(out), key=lambda x: (x[0], x[1], x[2]))
-    (ROOT / "data/cache/awards.json").write_text(json.dumps(out, ensure_ascii=False, indent=0), "utf-8")
-    print(len(out), "entrées -> data/cache/awards.json")
+    (DATA / "cache/awards.json").write_text(json.dumps(out, ensure_ascii=False, indent=0), "utf-8")
+    print(len(out), "entrées -> classical/data/cache/awards.json")

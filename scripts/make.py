@@ -4,7 +4,7 @@
     python3 scripts/make.py check [--ref X]   # construit et vérifie (comparaison avec le dernier commit ou X)
     python3 scripts/make.py serve [port]      # construit et sert _site/ en local comme GitHub Pages (8000)
                                               # (--open : ouvre le navigateur ; ./serve.sh, serve.bat)
-    python3 scripts/make.py images            # logo, icônes, images d'aperçu (après un changement de logo,
+    python3 scripts/make.py images            # logo, icônes, images d'aperçu des deux sites (après un changement de logo,
                                               # de couleurs, de polices ou de chiffres clés)
     python3 scripts/make.py captures          # captures de la documentation (à chaque version majeure ou mineure)
     python3 scripts/make.py data [étapes]     # classements puis MusicBrainz, puis le site (long, réseau)
@@ -15,6 +15,8 @@ Ordre des dépendances :
   data/db.json (périmètre des vérifications) : classements, construction, MusicBrainz, puis construction finale ;
 - icons.py part du logo écrit par logo.py ;
 - og.py rend ses images avec le site construit (_site/assets/app.css), qu'il faut reconstruire ensuite pour les y copier.
+
+Site classique : ses outils réseau, lancés seuls et à la demande, sont classical_awards.py, classical_recordings.py et classical_wikipedia.py.
 
 Chaque script reste utilisable seul. Les variables MB_SCOPE et MB_GAP gardent leur effet ;
 make.py ne lance jamais MB_SCOPE=tout de lui-même. Le workflow GitHub appelle build.py et check.py directement."""

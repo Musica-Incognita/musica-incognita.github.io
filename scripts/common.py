@@ -1,18 +1,37 @@
-"""Pages communes aux deux sites (principal, et classique sous /classical/) : un seul gabarit, src/index.html, une seule
+"""Construction commune aux deux sites (principal, et classique sous /classical/) : un seul gabarit, src/index.html, une seule
 feuille de style, src/style.css, et une seule application, src/app.js, complétée par les pages de chaque site (src/main.js ou
-src/classical.js). Utilisé par scripts/build.py et classical/scripts/build.py.
+src/classical.js). write_site() écrit un site ; build.py l'appelle pour les deux, avec leurs données et leurs pages.
 
-is_classical choisit le site (isClassical dans le code JavaScript). Les différences de style passent par la classe « classical » de <html> (variables CSS redéfinies
-dans src/style.css) ; un passage propre à un seul site est balisé, et pick() le retire pour l'autre :
+is_classical choisit le site (isClassical dans le code JavaScript). Les différences de style passent par la classe « classical » de
+<html> (variables CSS redéfinies dans src/style.css) ; un passage propre à un seul site est balisé, et pick() le retire pour l'autre :
     <!--[main]-->…<!--[/main]-->   <!--[classical]-->…<!--[/classical]-->   (HTML)
-    /*[main]*/…/*[/main]*/                                                   (CSS : règles pas encore communes)"""
+    /*[main]*/…/*[/main]*/                                                   (CSS)"""
 import hashlib
 import html
 import json
 import re
+import shutil
 from pathlib import Path
 
-SRC = Path(__file__).resolve().parent.parent / "src"
+ROOT = Path(__file__).resolve().parent.parent
+CLASSICAL = ROOT / "classical"  # données, textes et images du site classique
+SITE = ROOT / "_site"  # sites construits, hors git : le principal, et le classique dans _site/classical/
+SITE_URL = "https://musica-incognita.github.io"
+# Langues : une par fichier src/i18n/<code>.json (textes de l'interface, par clé ; "_lang" : nom et locale) ; les noms des données
+# sont dans data/i18n/<code>.json, sauf pour la langue des seeds.
+DEFAULT_LANG = "en"  # langue par défaut : aperçus des liens, textes écrits dans les pages, clés manquantes ailleurs
+DATA_LANG = "fr"     # langue des seeds (données) : pas de data/i18n/fr.json
+SRC = ROOT / "src"
+
+
+def ui_languages(is_classical=False):
+    """{code: {"_lang": {name, locale}, clé: texte}} pour chaque src/i18n/<code>.json, langue par défaut en tête ; site classique :
+    ces mêmes textes, complétés ou remplacés par les siens (classical/src/i18n/<code>.json)."""
+    langs = {f.stem: json.loads(f.read_text(encoding="utf-8")) for f in sorted((SRC / "i18n").glob("*.json"))}
+    assert DEFAULT_LANG in langs and DATA_LANG in langs, sorted(langs)
+    if is_classical:
+        langs = {c: {**d, **json.loads((CLASSICAL / "src" / "i18n" / f"{c}.json").read_text(encoding="utf-8"))} for c, d in langs.items()}
+    return {DEFAULT_LANG: langs.pop(DEFAULT_LANG), **langs}
 
 
 def pick(text, is_classical):
@@ -81,3 +100,43 @@ def fill_404(tpl, title, og, desc, img):
     page = fill_page(re.sub(r'<(?:link rel="canonical"|meta property="og:url")[^>]*>\n', "", tpl), title, og, desc, "", img)
     assert page.count("<body>") == 1
     return page.replace("<body>", '<body class="p404">')
+
+
+def write_site(is_classical, db, packs, pages, version):
+    """Un des deux sites, dans _site/ ou _site/classical/ ; renvoie {fichier d'assets: empreinte}.
+    - src/static/ du site copié tel quel (logo, icônes, manifeste, images d'aperçu ; polices : celles du site principal) ;
+    - assets/app.css, assets/app.js (tirés de src/) et assets/db.js (db, window.MI_DB), appelés avec ?v=<empreinte> pour que le
+      navigateur et GitHub Pages servent tout de suite la nouvelle version ;
+    - une langue = assets/i18n/<code>.js : textes de l'interface (clés manquantes prises dans la langue par défaut) et packs[code]
+      (noms des données) ;
+    - pages : [{route, title, og, desc, img}], l'accueil en tête ; une page par adresse : index.html à la racine et <route>/index.html
+      (/artist/the-beatles/index.html…), toutes tirées du gabarit src/index.html (chemins absolus : le site est servi en http,
+      jamais en file://) ; 404.html (même gabarit)."""
+    base = "/classical" if is_classical else ""
+    dest = SITE / "classical" if is_classical else SITE
+    shutil.copytree((CLASSICAL if is_classical else ROOT) / "src" / "static", dest)
+    dump = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
+    files = {"app.css": style(is_classical), "app.js": script(is_classical), "db.js": f"window.MI_DB = {dump(db)};\n"}
+    langs, ui = ui_languages(is_classical), {}
+    for code, d in langs.items():
+        ui[code] = {k: v for k, v in {**langs[DEFAULT_LANG], **d}.items() if k != "_lang"}
+        pack = {"name": d["_lang"]["name"], "locale": d["_lang"]["locale"], "ui": ui[code], **packs[code]}
+        files[f"i18n/{code}.js"] = f"(window.MI_I18N = window.MI_I18N || {{}})[{json.dumps(code)}] = {dump(pack)};\n"
+    (dest / "assets" / "i18n").mkdir()
+    ver = {}
+    for name, text in files.items():
+        (dest / "assets" / name).write_text(text, encoding="utf-8")
+        ver[name] = hashlib.sha1(text.encode("utf-8")).hexdigest()[:8]
+    asset = lambda name: f"{base}/assets/{name}?v={ver[name]}"
+    boot = {"version": version, "def": DEFAULT_LANG, "langs": {c: {"name": d["_lang"]["name"], "src": asset(f"i18n/{c}.js")} for c, d in langs.items()},
+            "db": asset("db.js"), "app": asset("app.js")}
+    tpl = template(is_classical, ui[DEFAULT_LANG], DEFAULT_LANG, {c: d["_lang"]["locale"] for c, d in langs.items()}, asset("app.css"), boot)
+    for p in pages:
+        path = p["route"][1:].strip("/")  # "" pour l'accueil, "artist/the-beatles"…
+        url = f"{SITE_URL}{base}/{path + '/' if path else ''}"
+        (dest / path).mkdir(parents=True, exist_ok=True)
+        (dest / path / "index.html").write_text(fill_page(tpl, p["title"], p["og"], p["desc"], url, p["img"]), encoding="utf-8")
+    title = ui[DEFAULT_LANG]["page.not_found"]
+    p404 = fill_404(tpl, f"{title} - {pages[0]['title']}", title, ui[DEFAULT_LANG]["page.not_found_explain"], pages[0]["img"])
+    (dest / "404.html").write_text(p404, encoding="utf-8")
+    return ver

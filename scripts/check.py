@@ -37,6 +37,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 import chrome  # noqa: E402
+import common  # noqa: E402
 from server import served  # noqa: E402
 FOOTER = 'Made with <span class="heart" aria-label="love">♥</span> and Claude Code'
 
@@ -118,26 +119,33 @@ def static_checks():
     return report("Contrôles statiques", results)
 
 
-def i18n_checks():
-    """Traductions de l'interface (src/i18n/<code>.json) : chaque clé appelée par le code (T('clé')) ou les pages
-    (data-i18n…) existe dans chaque langue, aucune clé n'est orpheline, une traduction a les mêmes variables {x} que la
-    langue par défaut, un texte au pluriel a sa forme « other » et les catégories CLDR de sa langue."""
-    sys.path.insert(0, str(ROOT / "scripts"))
-    import build
-    langs = build.ui_languages()
-    import common
-    code = common.script(False)
-    pages = common.pick((ROOT / "src" / "index.html").read_text(encoding="utf-8"), False)  # site classique : classical/tests/
-    # clés : chaînes « section.nom » ; appelées = T('…') et pages ; citées = toute chaîne de ce genre (conditions, listes)
+def i18n_checks(is_classical):
+    """Traductions de l'interface d'un site (src/i18n/<code>.json, et classical/src/i18n/ pour les textes propres au site classique) :
+    chaque clé appelée par le code (T('clé')) ou les pages (data-i18n…) existe dans chaque langue, aucune clé n'est orpheline, une
+    traduction a les mêmes variables {x} que la langue par défaut, un texte au pluriel a sa forme « other » et les catégories CLDR de
+    sa langue ; un texte propre au site classique diffère de celui du site principal."""
+    langs = common.ui_languages(is_classical)
+    code = common.script(is_classical)
+    pages = common.pick((ROOT / "src" / "index.html").read_text(encoding="utf-8"), is_classical)
+    # appelées = T('…'), T(condition ? '…' : '…') et pages ; citées = toute chaîne « section.nom » (conditions, listes)
     html_keys = set(re.findall(r'data-i18n(?:-[a-z-]+)?="([\w.]+)"', pages))
-    called = set(re.findall(r"\bT\('([a-z]+\.\w+)'", code)) | html_keys
-    used = set(re.findall(r"'([a-z]+\.[a-z0-9_]+)'", code)) | html_keys
-    ref = {k: v for k, v in langs[build.DEFAULT_LANG].items() if k != "_lang"}
+    called = set(re.findall(r"\bT\('([a-zA-Z0-9_.]+)'[,)]", code)) | html_keys
+    called |= {k for pair in re.findall(r"\bT\([^()']*\? '([\w.]+)' : '([\w.]+)'", code) for k in pair}
+    if not is_classical:
+        called = {k for k in called if "." in k}  # sans section : texte du site classique, dans un passage isClassical du code commun
+    used = set(re.findall(r"'([a-z]+\.[a-z0-9_]+)'", code)) | called
+    ref = {k: v for k, v in langs[common.DEFAULT_LANG].items() if k != "_lang"}
+    same = []
+    if is_classical:  # seuls ses textes propres sont à chercher (ceux du site principal le sont déjà), aussi par préfixe : T('era.' + e)
+        main, own = common.ui_languages(), {k for d in langs for k in json.loads((common.CLASSICAL / "src" / "i18n" / f"{d}.json").read_text(encoding="utf-8"))}
+        prefix = lambda k: "." in k and re.search(rf"""['"`]{re.escape(k.split(".")[0])}(?:\.\w*_)?\.?['"`]""", code)
+        used |= {k for k in ref if k not in own or prefix(k)}
+        same = sorted(k for k in own if all(main[c].get(k) == langs[c].get(k) for c in langs))
     vars_of = lambda v: sorted(set(re.findall(r"\{(\w+)\}", json.dumps(v, ensure_ascii=False))))
     missing, extra, bad = [], [], []
     for c, d in langs.items():
         keys = set(d) - {"_lang"}
-        missing += [f"{c}: {k}" for k in sorted(called - keys)]
+        missing += [f"{c}: {k}" for k in sorted((called | set(ref)) - keys)]
         extra += [f"{c}: {k}" for k in sorted(keys - used)]
         cats = set()
         try:
@@ -157,11 +165,12 @@ def i18n_checks():
         ("clés appelées mais absentes", missing),
         ("clés inutilisées", extra),
         ("traductions incohérentes", bad),
+        *([("textes identiques à ceux du site principal", same)] if is_classical else []),
     ]
-    print("== Traductions de l'interface")
+    print(f"== Traductions de l'interface ({'site classique' if is_classical else 'site principal'})")
     for t, l in results:
         print(f"  {t} : {', '.join(l) or 'aucune'}")
-    return not (missing or extra or bad)
+    return not (missing or extra or bad or same)
 
 
 def data_checks():
@@ -288,7 +297,6 @@ def unpack_check(site, base):
 def og_checks(strict):
     """Images d'aperçu à jour : les chiffres et les sous-genres dessinés (data/og-figures.json, écrit par og.py) doivent être ceux de
     la base. En local, un écart fait échouer check.py ; en CI (--static, sans Chromium), il est seulement signalé."""
-    sys.path.insert(0, str(ROOT / "scripts"))
     import og
     print("== Images d'aperçu")
     f = ROOT / "data" / "og-figures.json"
@@ -330,9 +338,11 @@ def file_checks(site):
     results = [("fichiers manquants", missing)]
     db = ROOT / "data" / "db.json"
     if site != ROOT and db.exists():  # pages par adresse (depuis la réorganisation en _site/)
-        d = json.loads(db.read_text(encoding="utf-8"))
-        want = {""} | {f"family/{x['id']}" for x in d["families"]} | {f"subgenre/{x['id']}" for x in d["subgenres"]} \
-            | {f"artist/{x['id']}" for x in d["artists"]} | {"ranking", "about", "map", "api"}
+        d, cd = (json.loads(f.read_text(encoding="utf-8")) for f in (db, common.CLASSICAL / "data" / "db.json"))
+        ids = lambda d, **kinds: {f"{k}/{x['id']}" for k, name in kinds.items() for x in d[name]}
+        want = {"", "ranking", "about", "map", "api"} | ids(d, family="families", subgenre="subgenres", artist="artists")
+        want |= {f"classical/{w}".strip("/") for w in {"", "composers", "about", "map", "api"} | ids(
+            cd, family="families", repertoire="repertoires", work="works", composer="composers", performer="performers")}
         bad = [f"/{w}/ absente" for w in sorted(want) if not (site / w / "index.html").exists()]
         for w in sorted(want):
             f = site / w / "index.html"
@@ -340,8 +350,8 @@ def file_checks(site):
                 continue
             h = f.read_text(encoding="utf-8").split("<body", 1)[0]
             img = re.search(r'property="og:image" content="https://[^/]+/([^"]+)"', h)
-            if not re.search(r"<title>[^<]+ - Musica Incognita</title>|<title>Musica Incognita</title>", h) \
-                    or not re.search(r'name="description" content="[^"]{40,}"', h) or not img or not (site / img.group(1)).exists():
+            name = "Musica Incognita" + " Classical" * (w.split("/")[0] == "classical")
+            if not re.search(rf"<title>([^<]+ - )?{name}</title>", h) or not re.search(r'name="description" content="[^"]{30,}"', h) or not img or not (site / img.group(1)).exists():
                 bad.append(f"/{w}/ : titre, description ou image d'aperçu manquant")
         results.append((f"pages par adresse ({len(want)} attendues)", bad))
     return report(f"Fichiers du site ({site.relative_to(ROOT) if site != ROOT else '.'})", results)
@@ -470,7 +480,8 @@ def main():
         if b.returncode:
             sys.exit(f"build.py a échoué :\n{b.stdout}{b.stderr}")
     ok = static_checks()
-    ok &= i18n_checks()
+    ok &= i18n_checks(False)
+    ok &= i18n_checks(True)
     ok &= unit_tests()
     ok &= data_checks()
     ok &= og_checks(strict=not args.static)

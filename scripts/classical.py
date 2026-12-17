@@ -1,30 +1,20 @@
-"""Construit le site classique dans _site/classical/ à partir des seeds (data/seeds/), des traductions (data/i18n/, src/i18n/) et de src/.
-Lancé par scripts/build.py, qui construit les deux sites et donne le numéro de version ; seul, il ne refait que /classical/.
-Rapide, sans réseau. Une erreur dans les données arrête la construction avec le fichier et la ligne."""
-import hashlib
+"""Données et pages du site classique (_site/classical/), à partir des seeds (classical/data/seeds/) et des traductions
+(classical/data/i18n/). Appelé par build.py, qui construit les deux sites avec le même numéro de version. Rapide, sans réseau.
+Une erreur dans les données arrête la construction avec le fichier et la ligne."""
 import json
 import re
-import shutil
-import sys
 import unicodedata
 from collections import Counter
-from pathlib import Path
 
-sys.path.append(str(Path(__file__).resolve().parents[2] / "scripts"))  # à la fin : build et api restent ceux du site classique
-import api
-import common  # scripts/common.py : gabarit et style communs aux deux sites
-import titles
+import classical_titles
+from common import CLASSICAL, DATA_LANG, DEFAULT_LANG, SITE_URL, ui_languages
 
-ROOT = Path(__file__).resolve().parent.parent
-MAIN = ROOT.parent / "src"  # site principal : polices, fond de carte et choix de la langue, communs aux deux sites
-BASE = "/classical"  # chemin du site sous musica-incognita.github.io
-SITE = ROOT.parent / "_site" / "classical"
-SITE_URL = "https://musica-incognita.github.io" + BASE
+DATA = CLASSICAL / "data"
+URL = SITE_URL + "/classical"
+NAME = "Musica Incognita Classical"
 ERAS = ["medieval", "renaissance", "baroque", "classical", "romantic", "modern", "contemporary"]
 WORK_LIMIT = 29  # œuvres par répertoire : un plafond, pas une cible (une dizaine), comme sur le site principal
 COMPOSER_AIM, COMPOSER_LIMIT = 10, 12  # œuvres par compositeur ou compositrice sur tout le site : environ 10 (signalé au-delà), jamais plus de 12
-LANGS = {"en": "English", "es": "Español", "fr": "Français"}  # en : langue par défaut
-OG_IMAGE = (f"{SITE_URL}/assets/og.png", "Musica Incognita Classical")
 
 
 class SeedError(Exception):
@@ -170,17 +160,17 @@ def unique(items, what):
 
 
 def load_i18n():
-    data = {c: json.loads((ROOT / "data/i18n" / f"{c}.json").read_text("utf-8")) for c in LANGS if c != "fr"}
-    data["fr"] = {"families": {}, "repertoires": {}, "works": {}, "versions": {}}
-    return data, json.loads((ROOT / "data/i18n/same-titles.json").read_text("utf-8"))
+    data = {c: json.loads((DATA / "i18n" / f"{c}.json").read_text("utf-8")) for c in ui_languages() if c != DATA_LANG}
+    data[DATA_LANG] = {"families": {}, "repertoires": {}, "works": {}, "versions": {}}
+    return data, json.loads((DATA / "i18n/same-titles.json").read_text("utf-8"))
 
 
 def fill_titles(works, data):
     """Titres génériques traduits par règle ; une traduction écrite à la main l'emporte."""
     for c in data:
-        if c != "fr":
+        if c != DATA_LANG:
             for w in works:
-                if w["key"] not in data[c]["works"] and (t := titles.translate(w["title"], c)):
+                if w["key"] not in data[c]["works"] and (t := classical_titles.translate(w["title"], c)):
                     data[c]["works"][w["key"]] = t
 
 
@@ -196,7 +186,7 @@ def missing_translations(families, subs, works, data, same):
     """Textes des données sans traduction, par langue : la construction échoue s'il en reste."""
     out = []
     for c, d in data.items():
-        if c == "fr":
+        if c == DATA_LANG:
             continue
         out += [f"{c} : famille {f['id']}" for f in families if f["id"] not in d["families"]]
         out += [f"{c} : répertoire {s['id']}" for s in subs if len(d["repertoires"].get(s["id"], [])) != 2]
@@ -206,14 +196,15 @@ def missing_translations(families, subs, works, data, same):
 
 
 def build_db():
-    seeds = ROOT / "data/seeds"
+    """(base, traductions {langue: noms}) ; la base est aussi écrite dans classical/data/db.json, lue par les scripts de contrôle."""
+    seeds = DATA / "seeds"
     composers = parse_composers((seeds / "00_composers.txt").read_text("utf-8"))
     files = [(p.name, p.read_text("utf-8")) for p in sorted(seeds.glob("*.txt")) if p.name != "00_composers.txt"]
     families, subs, works = parse_seeds(files, composers)
     data, same = load_i18n()
     fill_titles(works, data)
     if miss := missing_translations(families, subs, works, data, same):
-        raise SeedError("traductions manquantes (data/i18n/) :\n  " + "\n  ".join(miss))
+        raise SeedError("traductions manquantes (classical/data/i18n/) :\n  " + "\n  ".join(miss))
     bysub = {s["id"]: s for s in subs}
     performers = {}
     for w in works:
@@ -239,18 +230,28 @@ def build_db():
                 "works": {w["id"]: d["works"][w["key"]] for w in works if w["key"] in d["works"]}} for c, d in data.items()}
     for w in works:
         del w["key"], w["where"]
-    wiki = json.loads((ROOT / "data/wikipedia.json").read_text("utf-8"))  # scripts/wikipedia.py
+    wiki = json.loads((DATA / "wikipedia.json").read_text("utf-8"))  # scripts/classical_wikipedia.py
     for c in composers.values():
         c["wiki"] = {k: v for k, v in wiki.get(c["id"], {}).items() if k != "item"}
     if bare := [c["name"] for c in composers.values() if not c["wiki"]]:
-        print("sans article Wikipédia (scripts/wikipedia.py) : " + ", ".join(bare))
+        print("sans article Wikipédia (scripts/classical_wikipedia.py) : " + ", ".join(bare))
     db = {"families": families, "repertoires": subs, "works": works, "composers": sorted(composers.values(), key=lambda c: (c["born"], c["name"])),
           "performers": sorted(performers.values(), key=lambda p: slug(p["name"]))}
+    (DATA / "db.json").write_text(json.dumps(db, ensure_ascii=False, indent=1), "utf-8")
+    print(f"classique : {len(families)} formations, {len(subs)} répertoires, {len(works)} œuvres, {sum(len(w['recs']) for w in works)} "
+          f"enregistrements, {len(composers)} compositeurs, {len(performers)} interprètes")
     return db, i18n
 
 
 def pages(db, en):
-    """(chemin, titre, description) de chaque page, en anglais, la langue par défaut (aperçu des liens partagés)."""
+    """Une page HTML par adresse du site classique, en anglais (en : traductions des données), comme pages() de build.py."""
+    img = f"{URL}/assets/og.png", NAME
+    full = lambda title: f"{title} - {NAME}" if title else NAME
+    return [{"route": "#/" + path, "title": full(title), "og": full(title), "desc": desc, "img": img} for path, title, desc in routes(db, en)]
+
+
+def routes(db, en):
+    """(chemin, titre, description) de chaque page."""
     comp = {c["id"]: c["name"] for c in db["composers"]}
     title = lambda w: en["works"].get(w["id"], w["title"])
     yield "", "", "Discover classical music by ensemble and period: the essential works and the recording to start with."
@@ -267,62 +268,3 @@ def pages(db, en):
     yield "about", "About", "What this site is, where its data comes from, licences."
     yield "map", "World map", "The composers of the database by country."
     yield "api", "API", "The site's data as JSON, read-only."
-
-
-def js(v):
-    """JSON placé dans un script : « < » échappé (jamais de </script> dans les données)."""
-    return json.dumps(v, ensure_ascii=False, separators=(",", ":")).replace("<", "\\u003c")
-
-
-def ui_texts(code, own):
-    """Textes de l'interface : ceux du site principal (src/i18n/), complétés ou remplacés par ceux du site classique (classical/src/i18n/)."""
-    main = json.loads((MAIN / "i18n" / f"{code}.json").read_text("utf-8"))
-    return {**{k: v for k, v in main.items() if k != "_lang"}, **own}
-
-
-def write_site(db, i18n, version):
-    shutil.rmtree(SITE, ignore_errors=True)
-    shutil.copytree(ROOT / "src/static", SITE)
-    assets = SITE / "assets"
-    (assets / "i18n").mkdir()
-    out = {"app.css": common.style(True), "app.js": common.script(True), "db.js": f"window.MI_DB={js(db)};"}
-    own = {c: json.loads((ROOT / "src/i18n" / f"{c}.json").read_text("utf-8")) for c in LANGS}
-    ui = {c: ui_texts(c, own[c]) for c in LANGS}
-    for c in LANGS:
-        if diff := set(own["en"]) ^ set(own[c]):
-            raise SeedError(f"src/i18n/{c}.json : clés en trop ou manquantes : {', '.join(sorted(diff))}")
-        out[f"i18n/{c}.js"] = f"(window.MI_I18N??={{}}).{c}={js({'locale': ui[c]['locale'], 'ui': ui[c], 'data': i18n[c]})};"
-    ver = {}
-    for name, text in out.items():
-        (assets / name).write_text(text, "utf-8")
-        ver[name] = f"{BASE}/assets/{name}?v={hashlib.sha256(text.encode()).hexdigest()[:10]}"
-    boot = {"version": version, "def": "en", "db": ver["db.js"], "app": ver["app.js"],
-            "langs": {c: {"name": n, "src": ver[f"i18n/{c}.js"]} for c, n in LANGS.items()}}
-    tpl = common.template(True, ui["en"], "en", {c: ui[c]["locale"] for c in LANGS}, ver["app.css"], boot)
-    n = 0
-    for path, title, desc in pages(db, i18n["en"]):
-        full = (title + " - " if title else "") + "Musica Incognita Classical"
-        f = SITE / path / "index.html"
-        f.parent.mkdir(parents=True, exist_ok=True)
-        f.write_text(common.fill_page(tpl, full, full, desc, f"{SITE_URL}/{path + '/' if path else ''}", OG_IMAGE), "utf-8")
-        n += 1
-    title = ui["en"]["page.not_found"]
-    (SITE / "404.html").write_text(common.fill_404(tpl, f"{title} - Musica Incognita Classical", title, ui["en"]["page.not_found_explain"], OG_IMAGE), "utf-8")
-    api.write(SITE / "api", db, i18n, SITE_URL)
-    return n
-
-
-def main():
-    db, i18n = build_db()
-    (ROOT / "data/db.json").write_text(json.dumps(db, ensure_ascii=False, indent=1), "utf-8")
-    n = write_site(db, i18n, sys.argv[1] if len(sys.argv) > 1 else "dev")
-    print(f"{len(db['families'])} formations, {len(db['repertoires'])} répertoires, {len(db['works'])} œuvres, "
-          f"{sum(len(w['recs']) for w in db['works'])} enregistrements, {len(db['composers'])} compositeurs, {len(db['performers'])} interprètes")
-    print(f"site classique -> _site/classical/ ({n} pages)")
-
-
-if __name__ == "__main__":
-    try:
-        main()
-    except SeedError as e:
-        raise SystemExit(f"✗ {e}")

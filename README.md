@@ -63,9 +63,9 @@ versioned.
 src/                 pages, style (design tokens), code; src/static/: files copied as is
 data/                seeds (editorial selection), i18n, caches, check reports
 scripts/             make (entry point), build, check, enrich, charts, logo, icons, og, worldmap, catalogue,
-                     api, captures, verify_live, server, chrome
+                     api, captures, verify_live, server, chrome, common (what both sites share), classical*
 tests/               unit tests; tests/navigateur/: interface tests (Playwright)
-classical/           classical music site, served under /classical/ (its own src/, data/, scripts/, tests/ for now)
+classical/           classical music site, served under /classical/ (its own data/, src/, docs/, tests/ for now)
 docs/                data, design system, screenshots; in English (X.md) and French (X.fr.md)
 ```
 

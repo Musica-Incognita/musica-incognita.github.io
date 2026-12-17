@@ -1,19 +1,20 @@
 """Images d'aperçu des liens partagés (Open Graph, 1200 x 630), dans src/static/assets/ :
 - og.png : image générale (accueil, classement, à propos) ;
-- og/<famille>.png : une par famille, à sa couleur (pages de la famille, de ses sous-genres et de ses artistes).
+- og/<famille>.png : une par famille, à sa couleur (pages de la famille, de ses sous-genres et de ses artistes) ;
+- og.png du site classique (classical/src/static/assets/) : une seule, sans chiffres.
 
-Pages temporaires mises en forme avec _site/assets/app.css (polices et tokens du site) et la feuille des couleurs de
+Pages temporaires mises en forme avec le app.css du site (polices et tokens du site) et la feuille des couleurs de
 famille que calcule src/main.js (lue dans la page rendue), puis rendues par Chromium headless. Relancer après un
 changement du logo, des polices, des couleurs ou des chiffres clés : python3 scripts/build.py && python3 scripts/og.py,
 puis build.py de nouveau pour les copier dans _site/."""
 import json
 import re
-import sys
 from pathlib import Path
 
 import chrome
+from common import CLASSICAL, ROOT, SITE
+from server import served
 
-ROOT = Path(__file__).resolve().parent.parent
 W, H = 1200, 630
 
 # mise en page propre à l'image (hors site) ; couleurs, polices et graisses du design system
@@ -36,25 +37,31 @@ html,body{margin:0;width:1200px;height:630px;overflow:hidden;background:var(--bg
 .og.fam h1{margin-top:10px;color:var(--fc);font-size:72px}
 .og.fam .subs{margin-top:22px;font:var(--fw-regular) 24px/var(--lh-body) var(--txt);color:var(--mut);
   display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+/* site classique : étiquette manuscrite sous le nom, comme dans son en-tête */
+.classical .og{justify-content:center;grid-template-columns:auto auto;gap:56px;background:var(--g-1);border-image:none;border-bottom-color:var(--solid)}
+.classical .og img{width:330px;height:330px}
+.classical .og h1{font-size:104px;line-height:1}
+.classical .og i{display:block;margin-top:6px;font:var(--fw-regular) 112px/1 var(--script);color:var(--link)}
 """
 
 
-def shoot(html, out, base):
-    """Rend une page en PNG opaque optimisé. La page est écrite dans _site/assets/ (chemins de app.css et logo.svg) et
+def shoot(html, out, base, site=""):
+    """Rend une page en PNG opaque optimisé. La page est écrite dans _site/assets/ (chemins de app.css et logo.svg ; site classique :
+    site="/classical") et
     ouverte sur le site servi en http (base : scripts/server.py), comme le site lui-même, jamais en file://."""
     from PIL import Image
-    tmp = ROOT / "_site" / "assets" / "_og.html"
+    tmp = SITE / site.strip("/") / "assets" / "_og.html"
     tmp.write_text(html, encoding="utf-8")
     try:
         chrome.run("--virtual-time-budget=4000", f"--window-size={W},{H}", f"--screenshot={out}",
-                   f"{base}/assets/{tmp.name}", check=True, capture_output=True)
+                   f"{base}{site}/assets/{tmp.name}", check=True, capture_output=True)
     finally:
         tmp.unlink()
     Image.open(out).convert("RGB").save(out, optimize=True)  # pas de transparence : fichier plus léger
 
 
-def page(body, extra_css=""):
-    return f"""<!DOCTYPE html><html lang="en" data-theme="light"><head><meta charset="utf-8">
+def page(body, extra_css="", cls=""):
+    return f"""<!DOCTYPE html><html lang="en" class="{cls}" data-theme="light"><head><meta charset="utf-8">
 <link rel="stylesheet" href="app.css"><style>{CSS}{extra_css}</style></head><body>
 {body}
 </body></html>"""
@@ -78,12 +85,9 @@ def figures(db):
 
 
 def main():
-    site = ROOT / "_site" / "assets"
-    if not (site / "app.css").exists():
+    if not (SITE / "assets" / "app.css").exists():
         raise SystemExit("lancer d'abord python3 scripts/build.py (le rendu utilise _site/assets/app.css)")
-    sys.path.insert(0, str(ROOT / "scripts"))
-    from server import served
-    with served(ROOT / "_site") as base:
+    with served(SITE) as base:
         draw(base)
 
 
@@ -97,6 +101,9 @@ def draw(base):
 <div><h1>Musica Incognita</h1><p>Listen to what you don’t know yet.</p><p class="fr" lang="fr">Écoute ce que tu ne connais pas encore.</p>
 <div class="figs">{''.join(f'<div><b>{n:,}</b>{label}</div>' for n, label in figs)}</div></div></div>"""), out / "og.png", base)
     print("src/static/assets/og.png")
+    shoot(page("""<div class="og"><img src="logo.svg" alt=""><div><h1>Musica<br>Incognita</h1><i>Classical</i></div></div>""", cls="classical"),
+          CLASSICAL / "src" / "static" / "assets" / "og.png", base, "/classical")
+    print("classical/src/static/assets/og.png")
     colors, en = fam_colors(base), db["i18n"]["en"]  # images en anglais (langue par défaut du site)
     S = {s["id"]: s for s in db["subgenres"]}
     (out / "og").mkdir(exist_ok=True)
