@@ -3,7 +3,7 @@
 - og/<famille>.png : une par famille, à sa couleur (pages de la famille, de ses sous-genres et de ses artistes).
 
 Pages temporaires mises en forme avec _site/assets/app.css (polices et tokens du site) et la feuille des couleurs de
-famille que calcule src/app.js (lue dans la page rendue), puis rendues par Chromium headless. Relancer après un
+famille que calcule src/main.js (lue dans la page rendue), puis rendues par Chromium headless. Relancer après un
 changement du logo, des polices, des couleurs ou des chiffres clés : python3 scripts/build.py && python3 scripts/og.py,
 puis build.py de nouveau pour les copier dans _site/."""
 import json
@@ -61,7 +61,7 @@ def page(body, extra_css=""):
 
 
 def fam_colors(base):
-    """Feuille <style id="fam-colors"> générée par src/app.js, lue dans la page d'accueil rendue (site servi en local)."""
+    """Feuille <style id="fam-colors"> générée par src/main.js, lue dans la page d'accueil rendue (site servi en local)."""
     dom = chrome.run("--virtual-time-budget=4000", "--dump-dom", base + "/", capture_output=True, text=True).stdout
     m = re.search(r'<style id="fam-colors">(.*?)</style>', dom, re.S)
     if not m:

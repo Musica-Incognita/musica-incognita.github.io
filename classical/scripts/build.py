@@ -285,19 +285,18 @@ def write_site(db, i18n, version):
     shutil.copytree(ROOT / "src/static", SITE)
     assets = SITE / "assets"
     (assets / "i18n").mkdir()
-    out = {"app.css": common.style(True), "app.js": (ROOT / "src/app.js").read_text("utf-8"), "db.js": f"window.MI_DB={js(db)};"}
+    out = {"app.css": common.style(True), "app.js": common.script(True), "db.js": f"window.MI_DB={js(db)};"}
     own = {c: json.loads((ROOT / "src/i18n" / f"{c}.json").read_text("utf-8")) for c in LANGS}
     ui = {c: ui_texts(c, own[c]) for c in LANGS}
     for c in LANGS:
         if diff := set(own["en"]) ^ set(own[c]):
             raise SeedError(f"src/i18n/{c}.json : clés en trop ou manquantes : {', '.join(sorted(diff))}")
-        out[f"i18n/{c}.js"] = f"(window.MI_I18N??={{}}).{c}={js({'ui': ui[c], 'data': i18n[c]})};"
+        out[f"i18n/{c}.js"] = f"(window.MI_I18N??={{}}).{c}={js({'locale': ui[c]['locale'], 'ui': ui[c], 'data': i18n[c]})};"
     ver = {}
     for name, text in out.items():
         (assets / name).write_text(text, "utf-8")
         ver[name] = f"{BASE}/assets/{name}?v={hashlib.sha256(text.encode()).hexdigest()[:10]}"
-    boot = {"base": BASE, "version": version, "def": "en", "db": ver["db.js"], "app": ver["app.js"],
-            "world": f"/assets/world.js?v={hashlib.sha1((MAIN / 'static/assets/world.js').read_bytes()).hexdigest()[:8]}",  # même adresse que le site principal : un seul téléchargement
+    boot = {"version": version, "def": "en", "db": ver["db.js"], "app": ver["app.js"],
             "langs": {c: {"name": n, "src": ver[f"i18n/{c}.js"]} for c, n in LANGS.items()}}
     tpl = common.template(True, ui["en"], "en", {c: ui[c]["locale"] for c in LANGS}, ver["app.css"], boot)
     n = 0

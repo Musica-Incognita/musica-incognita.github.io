@@ -88,7 +88,7 @@ def site_dir(base):
 
 def static_checks():
     s = (ROOT / "src" / "style.css").read_text(encoding="utf-8")
-    js = (ROOT / "src" / "app.js").read_text(encoding="utf-8")
+    js = "".join((ROOT / "src" / f).read_text(encoding="utf-8") for f in ("app.js", "main.js", "classical.js"))
     pages = (ROOT / "src" / "index.html").read_text(encoding="utf-8")
     i = s.index(":root{")
     root = s[i:s.index("}", i)]
@@ -126,7 +126,7 @@ def i18n_checks():
     import build
     langs = build.ui_languages()
     import common
-    code = (ROOT / "src" / "app.js").read_text(encoding="utf-8")
+    code = common.script(False)
     pages = common.pick((ROOT / "src" / "index.html").read_text(encoding="utf-8"), False)  # site classique : classical/tests/
     # clés : chaînes « section.nom » ; appelées = T('…') et pages ; citées = toute chaîne de ce genre (conditions, listes)
     html_keys = set(re.findall(r'data-i18n(?:-[a-z-]+)?="([\w.]+)"', pages))
@@ -255,11 +255,11 @@ def run_tests(title, start):
 
 
 def unpack_check(site, base):
-    """unpack() (src/app.js) doit rendre exactement data/db.json, moins les champs que compact() retire : test dans
+    """unpack() (src/main.js) doit rendre exactement data/db.json, moins les champs que compact() retire : test dans
     Chromium, avec le vrai assets/db.js (site servi à l'adresse base)."""
     import html as H
     print("== Base compacte : unpack(compact(db)) = db")
-    app = (ROOT / "src" / "app.js").read_text(encoding="utf-8")
+    app = (ROOT / "src" / "main.js").read_text(encoding="utf-8")
     src = app[app.index("const TYPES = "):app.index("\n}\n", app.index("function unpack(")) + 3]
     db_js = next((site / "assets").glob("db.js"))
     page = site / "unpack-test.html"

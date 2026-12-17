@@ -340,7 +340,7 @@ body:is(.nav,.set) #ov{display:block}
 /* suggestions en trois groupes titrés, séparés d'un filet : familles (800), sous-genres (600, <b>), artistes (400) */
 #sugg [role=group]+[role=group]{margin-top:var(--s-1);padding-top:var(--s-1);border-top:var(--bw) solid var(--line)}
 #sugg .gt{padding:var(--s-2) var(--s-2) var(--s-1);color:var(--mut);font:var(--fw-medium) var(--t-xs)/var(--lh-snug) var(--txt)}
-#sugg :is(.sg-family,.sg-families) b{font-weight:var(--fw-black)}
+#sugg .sg-family b{font-weight:var(--fw-black)}
 .ms .dd label{display:flex;gap:var(--s-2);align-items:center;margin:0;cursor:pointer}
 .ms .dd .none{color:var(--mut)}
 /*[classical]*/
@@ -402,8 +402,8 @@ ul.inl .comp-u{display:none}  /* pastille : pas d'icône si la composition n'est
 ul.inl li[hidden]{display:none}  /* repliée (« Afficher plus ») : display des pastilles l'emporterait sur [hidden] */
 .ms .sel>span{display:inline-flex;align-items:baseline;max-width:100%;padding-right:var(--s-1);border-color:var(--solid);background:var(--solid);color:var(--on-solid)}
 .ms .sel>span>span{min-width:0;overflow:hidden;text-overflow:ellipsis}  /* nom trop long : « … », croix toujours visible */
-.ms .sel :is(b,button){flex:none;margin-left:var(--s-1);padding:0 var(--s-1);border:0;background:none;color:inherit;font:inherit;font-weight:var(--fw-regular);opacity:var(--o-soft);cursor:pointer}
-.ms .sel :is(b,button):hover{opacity:1}
+.ms .sel button{flex:none;margin-left:var(--s-1);padding:0 var(--s-1);border:0;background:none;color:inherit;font:inherit;font-weight:var(--fw-regular);opacity:var(--o-soft);cursor:pointer}
+.ms .sel button:hover{opacity:1}
 /* ---------- mise en page ---------- */
 /* 1re colonne : largeur de la colonne des filtres (ouverte ou repliée en rail), suivie pendant l'animation */
 .layout{display:grid;grid-template-columns:auto minmax(0,1fr);min-height:calc(var(--viewport-h) - var(--header-h))}
@@ -834,7 +834,7 @@ sup{font-size:var(--sup-size);line-height:0}
   aside .drawer-top{display:flex;margin-bottom:var(--s-3)}
   aside label.chk{padding:var(--s-2) 0;font-size:var(--t-body)}
   .ms .dd label{padding:var(--s-3);font-size:var(--t-body)}
-  .ms .sel :is(b,button){font-size:var(--t-lead)}
+  .ms .sel button{font-size:var(--t-lead)}
   .tree summary{padding:var(--s-2) 0}
   .tree label.s{padding-block:var(--s-2)}
   main{border:0}

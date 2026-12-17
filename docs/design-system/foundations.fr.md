@@ -354,7 +354,7 @@ Les transitions sont coupées quand le système demande moins d'animations (`pre
   l'alignement.
 - **Boutons** : SVG au trait (`stroke-width` 2 à 2,4, extrémités arrondies) en `currentColor` : menu, loupe, dé
   (« Artiste au hasard »), étoile (« Classement des albums »), roue dentée (« Paramètres »), filtres, copier, coche, croix.
-- **Étoile** (`ICO_STAR` dans `app.js`) : SVG au trait comme les autres icônes, en `--gold` (`.star`), marque des
+- **Étoile** (`ICO_STAR` dans `main.js`) : SVG au trait comme les autres icônes, en `--gold` (`.star`), marque des
   albums classés ; dans le texte, taille et ligne de base des icônes de composition (`--inline-ico-size`, `--inline-ico-shift`).
 - **Chevron** des familles dans les filtres : petit angle dessiné en CSS (bordure), qui pivote à l'ouverture.
 

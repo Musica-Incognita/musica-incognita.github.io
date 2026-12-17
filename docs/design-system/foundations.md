@@ -352,7 +352,7 @@ Transitions are turned off when the system asks for reduced motion (`prefers-red
   alignment.
 - **Buttons**: line SVG (`stroke-width` 2 to 2.4, rounded ends) in `currentColor`: menu, magnifying glass, die
   (“Random artist”), star (“Album ranking”), cogwheel (“Settings”), filters, copy, tick, cross.
-- **Star** (`ICO_STAR` in `app.js`): line SVG like the other icons, in `--gold` (`.star`), marks ranked albums; in text,
+- **Star** (`ICO_STAR` in `main.js`): line SVG like the other icons, in `--gold` (`.star`), marks ranked albums; in text,
   size and baseline of the composition icons (`--inline-ico-size`, `--inline-ico-shift`).
 - **Chevron** of the families in the filters: a small angle drawn in CSS (border), which rotates when opened.
 

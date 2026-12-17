@@ -13,12 +13,13 @@ référence) et en français (`X.fr.md`), ce fichier et les skills compris (voir
 - Point d'entrée : `python3 scripts/make.py site | check | serve | images | captures | data | all` enchaîne les scripts dans
   le bon ordre (classements avant MusicBrainz, logo avant icônes, `og.py` entre deux constructions). Chaque script
   reste utilisable seul.
-- Interface : modifier seulement `src/index.html` (structure), `src/style.css` (style) et `src/app.js` (code).
+- Interface : modifier seulement `src/index.html` (structure), `src/style.css` (style), `src/app.js` (application commune aux deux sites), `src/main.js`
+  (pages du site principal) et `src/classical.js` (pages du site classique).
   `python3 scripts/build.py` construit tout le site dans `_site/` (hors git, vidé à chaque fois) : copie de
   `src/static/` (polices, logo, icônes, manifeste, image d'aperçu, favicon : arborescence du site), `index.html`
   (page légère : `/*__CSS__*/` devient `/assets/app.css?v=<empreinte>`, `/*__BOOT__*/` la configuration du démarrage
   (langues, base et code, chacun avec `?v=<empreinte>`), `/*__LANGJS__*/` le script de choix de la langue `src/lang.js`),
-  `assets/app.css`, `assets/app.js` (copies), `assets/db.js` (`window.MI_DB = {…}`), `assets/i18n/<code>.js` (une
+  `assets/app.css`, `assets/app.js` (`app.js` puis `main.js`, `common.script()`), `assets/db.js` (`window.MI_DB = {…}`), `assets/i18n/<code>.js` (une
   langue chacun), `404.html` (même
   gabarit ; `notFound()` dans `app.js`, classe `p404` : en-tête complet, sans la colonne des filtres) et le catalogue `docs/design-system/catalogue.html` (`scripts/catalogue.py`).
   `src/index.html` est le gabarit de toutes les pages : `pages()` dans `build.py` écrit une page par adresse
@@ -37,21 +38,21 @@ référence) et en français (`X.fr.md`), ce fichier et les skills compris (voir
   base intégrée à `assets/db.js`.
 - Site de musique classique : `classical/` (depuis la version 4 ; `classical/README.fr.md`), servi sous `/classical/`. `scripts/build.py` construit toujours
   les deux sites, avec un seul numéro de version ; `check.py` teste les deux. Ils fusionnent peu à peu en une seule application, où un
-  booléen `isClassical` choisit le style et les quelques différences (choix de l'utilisateur). Déjà communs : le gabarit des pages (`src/index.html`) et
-  tout le style (`src/style.css` ; une page du site classique prend le balisage et les classes du site principal), par `scripts/common.py` (`is_classical`) :
+  booléen `isClassical` choisit le style et les quelques différences (choix de l'utilisateur). Déjà communs : le gabarit des pages (`src/index.html`),
+  l'application (`src/app.js` : `isClassical` pour les quelques différences ; son en-tête liste ce que chaque site fournit dans `src/main.js` ou `src/classical.js`) et tout le style (`src/style.css` ; une page du site classique prend le balisage et les classes du site principal), par `scripts/common.py` (`is_classical`) :
   `<html class="classical">` redéfinit les variables (`:root.classical`), et un passage propre à un seul site est balisé
   `<!--[main]-->…<!--[/main]-->` ou `<!--[classical]-->…` (`/*[main]*/…/*[/main]*/` en CSS). Textes de l'interface : ceux du site principal
-  (`src/i18n/`), complétés ou remplacés par `classical/src/i18n/`. Encore séparés : le code (`classical/src/app.js`),
+  (`src/i18n/`), complétés ou remplacés par `classical/src/i18n/`. Encore séparés :
   `data/`, `scripts/` et `tests/` ; une correction qui y concerne les deux sites se fait dans les deux. GitHub Pages ne sert que la `404.html` de la racine : sous `/classical/`, elle affiche celle du site classique.
 - Carte du monde (`#/map`, `mapPage()` / `buildMap()` dans `src/app.js`) : fond `src/static/assets/world.js`
   (`window.MI_WORLD`, versionné) écrit par `scripts/worldmap.py` depuis Natural Earth 50m (domaine public, cache
   `data/cache/raw/naturalearth/` hors git), projection Equal Earth, Antarctique retiré, micro-États en points. À relancer
-  seulement si un pays de la base manque sur la carte ; `app.js` l'appelle avec `?v=<empreinte>` (marqueur `/*__WORLDJS__*/`
+  seulement si un pays de la base manque sur la carte ; `app.js` l'appelle avec `?v=<empreinte>` (`MI_BOOT.world`, `common.world_url()`
   remplacé par `build.py`). Zoom par Ctrl + molette (la molette seule fait défiler la page), pays au clavier (Tab, Entrée).
 - La base intégrée est compacte (`compact()` dans `build.py` : artistes et sous-genres désignés par leur numéro,
   artistes et albums en tableaux dans l'ordre de `ART_KEYS` / `ALB_KEYS`, identifiant d'artiste omis quand il vaut
-  `slug(nom)` (même calcul en JS), champs inutilisés par la page retirés) ; `unpack()` en tête de `src/app.js` rétablit la structure de `data/db.json`,
-  qui reste complet. Un nouveau champ d'artiste ou d'album s'ajoute à `ART_KEYS` / `ALB_KEYS` (dans `build.py` et `app.js`) ; `compact()` refuse un champ inconnu.
+  `slug(nom)` (même calcul en JS), champs inutilisés par la page retirés) ; `unpack()` en tête de `src/main.js` rétablit la structure de `data/db.json`,
+  qui reste complet. Un nouveau champ d'artiste ou d'album s'ajoute à `ART_KEYS` / `ALB_KEYS` (dans `build.py` et `main.js`) ; `compact()` refuse un champ inconnu.
 - `scripts/build.py` : lit `data/seeds/*.txt`, les caches MusicBrainz et `data/cache/charts.json`,
   rattache les albums classés aux fiches, calcule le classement agrégé, limite les albums (`MAX_ALBUMS`), écrit
   `data/db.json` (hors git), les rapports `data/reports/` et le site. Rapide (quelques secondes), sans réseau.
@@ -177,7 +178,7 @@ ne pas oublier :
   publication (un échec bloque la publication), ou seuls : `python3 -m unittest discover -s tests/navigateur` (site
   construit au préalable). Version épinglée dans `tests/navigateur/requirements.txt` ; installation locale :
   `pip install --user --break-system-packages -r tests/navigateur/requirements.txt` (Python protégé de Linux Mint),
-  puis `python3 -m playwright install --only-shell chromium`. Un bug d'interaction corrigé dans `app.js` y reçoit un
+  puis `python3 -m playwright install --only-shell chromium`. Un bug d'interaction corrigé dans le code JavaScript y reçoit un
   test, qui doit échouer sans le correctif.
 - Deux niveaux de vérification, toujours en code 0 (règle de l'utilisateur) : **`python3 scripts/check.py --fast`** (environ 1 minute ; quelques pages, tests
   d'interface essentiels, plus ceux liés au changement avec `--tests <nom>…`) avant chaque petit commit local itératif ; **`python3 scripts/check.py`**, complet (environ

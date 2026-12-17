@@ -5,7 +5,7 @@
 Ce dossier décrit le design system du site. Il est né d'un état des lieux (décembre 2026, commit `dd9905a`) ; les
 écarts relevés ont ensuite été corrigés (voir [findings.fr.md](findings.fr.md)) et la description mise à jour.
 
-- Décrit d'après `src/style.css`, `src/app.js` et `src/index.html`.
+- Décrit d'après `src/style.css`, `src/app.js`, `src/main.js` et `src/index.html`.
 - Seule source de vérité : le code. Si ce document et le code divergent, c'est le code qui fait foi.
 - Les valeurs de couleur de famille ont été lues dans la page rendue (elles sont calculées en JavaScript).
 
@@ -39,8 +39,8 @@ Ce dossier décrit le design system du site. Il est né d'un état des lieux (d�
 | Élément | Emplacement |
 |---|---|
 | Tokens (variables CSS) | bloc `:root` en tête de `src/style.css` |
-| Couleurs de famille (calcul) | `FAM_COLOR`, `TONES`, `famVars()`, `solid()`, `vivid()` dans `src/app.js` ; règles `[data-fam]` dans `<style id="fam-colors">` |
-| Ordre des familles à l'accueil | `FAM_COLS` dans `src/app.js` |
+| Couleurs de famille (calcul) | `FAM_COLOR`, `TONES`, `famVars()`, `solid()`, `vivid()` dans `src/main.js` ; règles `[data-fam]` dans `<style id="fam-colors">` |
+| Ordre des familles à l'accueil | `FAM_COLS` dans `src/main.js` |
 | Icônes de composition | `ICO` dans `src/app.js` ; icônes de boutons en SVG dans `src/index.html` |
 | Logo | `src/static/assets/logo.svg` (un seul logo pour les deux thèmes) et ses icônes PNG/ICO, générés par `scripts/logo.py` et `scripts/icons.py` |
 | Police des drapeaux | `src/static/assets/fonts/TwemojiCountryFlags.woff2` |

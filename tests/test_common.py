@@ -32,13 +32,27 @@ class Commun(unittest.TestCase):
             self.assertEqual([main.count(f'id="{ident}"'), classical.count(f'id="{ident}"')], [1, 1], ident)
 
     def test_textes_du_site_classique(self):
-        code = common.pick(read("src/index.html"), True) + read("classical/src/app.js")
-        asked = set(re.findall(r'data-i18n(?:-[a-z-]+)?="([\w.]+)"', code)) | set(re.findall(r"\bT\('([\w.]+)'[,)]", code))
+        code = common.pick(read("src/index.html"), True) + common.script(True)
+        asked = set(re.findall(r'data-i18n(?:-[a-z-]+)?="([\w.]+)"', code)) | set(re.findall(r"\bT\('([a-zA-Z0-9_.]+)'[,)]", code))
         asked |= {k for pair in re.findall(r"\bT\([^()']*\? '([\w.]+)' : '([\w.]+)'", code) for k in pair}  # T(condition ? 'a' : 'b')
         for c in LANGS:
             with self.subTest(langue=c):
                 texts = {**json.loads(read(f"src/i18n/{c}.json")), **json.loads(read(f"classical/src/i18n/{c}.json"))}
                 self.assertEqual(sorted(asked - set(texts)), [])
+        # textes propres au site classique : tous utilisés (clé écrite dans le code, ou son préfixe : T('era.' + e)), tous différents
+        main, own = json.loads(read("src/i18n/fr.json")), json.loads(read("classical/src/i18n/fr.json"))
+        def used(k):
+            p = re.escape(k.split(".")[0])
+            return re.search(rf"""['"`]{re.escape(k)}['"`]""", code) or "." in k and re.search(rf"""['"`]{p}(?:\.\w*_)?\.?['"`]""", code)
+        self.assertEqual([k for k in own if not used(k) and k != "locale"], [])
+        self.assertEqual([k for k in own if main.get(k) == own[k] and all(json.loads(read(f"src/i18n/{c}.json"))[k] == json.loads(read(f"classical/src/i18n/{c}.json"))[k] for c in LANGS)], [])
+
+    def test_code_de_chaque_site(self):
+        main, classical = common.script(False), common.script(True)
+        for code, own, other in ((main, "function artistPage(", "function composer("), (classical, "function composer(", "function artistPage(")):
+            self.assertIn(own, code)
+            self.assertNotIn(other, code)
+            self.assertTrue(code.endswith("\nstart();\n"))
 
 
 if __name__ == "__main__":

@@ -2,7 +2,7 @@
 
 *English · [Français](api.fr.md)*
 
-Presentation page on the site: https://musica-incognita.github.io/api/ (`apiPage()` in `src/app.js`).
+Presentation page on the site: https://musica-incognita.github.io/api/ (`apiPage()` in `src/main.js`).
 
 The site publishes its data as JSON under `https://musica-incognita.github.io/api/`. These are files written at every
 build by `scripts/api.py` (called by `build.py`): GET requests only, without parameters (a `?…` address returns the same

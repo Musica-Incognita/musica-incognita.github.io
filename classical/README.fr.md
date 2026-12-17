@@ -4,7 +4,7 @@
 
 La partie classique de [Musica Incognita](https://musica-incognita.github.io/), servie sous `/classical/` : compositeur → œuvre →
 enregistrements recommandés. Site statique, sans framework, en anglais, espagnol et français. Depuis la version 4, elle vit dans ce dossier du
-dépôt principal : un seul build, un seul numéro de version, une seule publication. Le gabarit des pages et le style sont communs ; le code est encore à part, il sera partagé peu à peu avec le site principal.
+dépôt principal : un seul build, un seul numéro de version, une seule publication. Le gabarit des pages, le style et l'application sont communs ; les données et les scripts sont encore à part.
 
 ## Lancer le site
 
@@ -25,7 +25,7 @@ et le style sont ceux du site principal (`src/index.html`, `src/style.css`) : le
 d'œuvres, versions, onglets de l'accueil, liste des compositeurs) sont dans ses passages `/*[classical]*/`. Différences voulues : un filet uni, de la couleur de la formation ou bordeaux, remplace le filet multicolore, le dégradé des champs va du bordeaux au beige, les œuvres restent en lignes (pas en fiches) sur mobile.
 
 Aussi différents, à cause des données : pas de classement des albums (la liste des compositeurs en tient lieu dans l'en-tête), filtres par époque, durée et répertoire, bouton « Écouter » réduit à
-son icône dans les listes étroites. La carte du monde (`/map/`) reprend le code du site principal. Son fond (`world.js`), le choix de la langue (`lang.js`) et les polices, sauf Pinyon Script, sont les fichiers du site principal (`src/` à la racine).
+son icône dans les listes étroites. Les pages sont dans `src/classical.js` (à la racine), le reste de l'application (navigation, filtres, recherche, paramètres, carte) est celui du site principal, `src/app.js`. Le fond de la carte (`world.js`), le choix de la langue (`lang.js`) et les polices, sauf Pinyon Script, sont les fichiers du site principal (`src/` à la racine).
 
 ## API
 

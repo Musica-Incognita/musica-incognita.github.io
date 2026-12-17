@@ -1,10 +1,12 @@
-"""Pages communes aux deux sites (principal, et classique sous /classical/) : un seul gabarit, src/index.html, et une seule
-feuille de style, src/style.css. Utilisé par scripts/build.py et classical/scripts/build.py.
+"""Pages communes aux deux sites (principal, et classique sous /classical/) : un seul gabarit, src/index.html, une seule
+feuille de style, src/style.css, et une seule application, src/app.js, complétée par les pages de chaque site (src/main.js ou
+src/classical.js). Utilisé par scripts/build.py et classical/scripts/build.py.
 
-is_classical choisit le site. Les différences de style passent par la classe « classical » de <html> (variables CSS redéfinies
+is_classical choisit le site (isClassical dans le code JavaScript). Les différences de style passent par la classe « classical » de <html> (variables CSS redéfinies
 dans src/style.css) ; un passage propre à un seul site est balisé, et pick() le retire pour l'autre :
     <!--[main]-->…<!--[/main]-->   <!--[classical]-->…<!--[/classical]-->   (HTML)
     /*[main]*/…/*[/main]*/                                                   (CSS : règles pas encore communes)"""
+import hashlib
 import html
 import json
 import re
@@ -31,6 +33,17 @@ def style(is_classical):
     return pick((SRC / "style.css").read_text(encoding="utf-8"), is_classical)
 
 
+def script(is_classical):
+    """Code d'un des deux sites : application commune (src/app.js), pages du site, puis démarrage."""
+    read = lambda name: (SRC / name).read_text(encoding="utf-8")
+    return read("app.js") + "\n" + read("classical.js" if is_classical else "main.js") + "\nstart();\n"
+
+
+def world_url():
+    """Adresse du fond de la carte, le même pour les deux sites : chargé à la première visite de /map/, appelé avec ?v=<empreinte>."""
+    return f"/assets/world.js?v={hashlib.sha1((SRC / 'static/assets/world.js').read_bytes()).hexdigest()[:8]}"
+
+
 def fill_i18n(page, ui):
     """Textes fixes d'une page écrits dans une langue (celle par défaut) : contenu des éléments data-i18n="clé" et
     attributs data-i18n-placeholder / -title / -aria-label="clé" ; la page s'affiche ainsi traduite avant le JavaScript."""
@@ -41,7 +54,8 @@ def fill_i18n(page, ui):
 
 def template(is_classical, ui, lang, locales, css, boot):
     """Gabarit d'un site, sans ce qui change d'une page à l'autre. ui : textes de la langue par défaut (lang) ; locales : {code:
-    locale} de chaque langue ; css : adresse de la feuille de style ; boot : configuration du démarrage (MI_BOOT)."""
+    locale} de chaque langue ; css : adresse de la feuille de style ; boot : configuration du démarrage (MI_BOOT), complétée ici."""
+    boot = {"classical": is_classical, "base": "/classical" if is_classical else "", "world": world_url(), **boot}
     tpl = fill_i18n(pick((SRC / "index.html").read_text(encoding="utf-8"), is_classical), ui)
     og = lambda c: locales[c].replace("-", "_")
     og_locales = "\n".join([f'<meta property="og:locale" content="{og(lang)}">']

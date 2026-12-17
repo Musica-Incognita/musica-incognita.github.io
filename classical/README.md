@@ -4,7 +4,7 @@
 
 The classical part of [Musica Incognita](https://musica-incognita.github.io/), served under `/classical/`: composer → work → recommended
 recordings. Static site, no framework, in English, Spanish and French. Since version 4 it lives in this folder of the main repository: one
-build, one version number, one publication. The page template and the style are shared; the code is still separate, and will be shared with the main site step by step.
+build, one version number, one publication. The page template, the style and the application are shared; the data and the scripts are still separate.
 
 ## Running it
 
@@ -25,7 +25,7 @@ and the style are the main site's (`src/index.html`, `src/style.css`): the colou
 tabs of the home page, list of composers) are in its `/*[classical]*/` passages. Intended differences: a plain rule, in the colour of the ensemble or burgundy, replaces the multicoloured one, the gradient of the fields goes from burgundy to beige, works stay as rows (not cards) on mobile.
 
 Also different, because of the data: no album ranking (the list of composers takes its place in the header), filters by period, length and repertoire, “Listen” button reduced to its icon in
-narrow lists. The world map (`/map/`) reuses the main site's code. Its background (`world.js`), the language selection (`lang.js`) and the fonts, except Pinyon Script, are the main site's files (`src/` at the root).
+narrow lists. The pages are in `src/classical.js` (at the root), the rest of the application (navigation, filters, search, settings, map) is the main site's, `src/app.js`. The map's background (`world.js`), the language selection (`lang.js`) and the fonts, except Pinyon Script, are the main site's files (`src/` at the root).
 
 ## API
 

@@ -50,7 +50,6 @@
  "repertoires": "Repertoires",
  "header.random_artist": "Random work",
  "header.random_title": "Random work",
- "listen_on": "Search on {s}",
  "filters.country": "Composer’s country",
  "f.era": "Period",
  "f.era_ph": "Choose periods…",
@@ -84,7 +83,8 @@
   "one": "{n} composer",
   "other": "{n} composers"
  },
- "copy": "Copy “composer work performer”",
+ "listen.copy_title": "Copy “composer work performer”",
+ "listen.copy": "Copy “composer work performer”",
  "life": "Life",
  "birth": "Born",
  "other_reps": "Other repertoires:",

@@ -13,12 +13,13 @@ reference) and in French (`X.fr.md`), this file and the skills included (see “
 - Entry point: `python3 scripts/make.py site | check | serve | images | captures | data | all` runs the scripts in
   the right order (rankings before MusicBrainz, logo before icons, `og.py` between two builds). Each script
   can still be used on its own.
-- Interface: edit only `src/index.html` (structure), `src/style.css` (style) and `src/app.js` (code).
+- Interface: edit only `src/index.html` (structure), `src/style.css` (style), `src/app.js` (application shared by both sites), `src/main.js`
+  (pages of the main site) and `src/classical.js` (pages of the classical site).
   `python3 scripts/build.py` builds the whole site in `_site/` (not in git, emptied every time): copy of
   `src/static/` (fonts, logo, icons, manifest, preview image, favicon: same tree as the site), `index.html`
   (light page: `/*__CSS__*/` becomes `/assets/app.css?v=<hash>`, `/*__BOOT__*/` the start-up configuration
   (languages, database and code, each with `?v=<hash>`), `/*__LANGJS__*/` the language selection script `src/lang.js`),
-  `assets/app.css`, `assets/app.js` (copies), `assets/db.js` (`window.MI_DB = {…}`), `assets/i18n/<code>.js` (one
+  `assets/app.css`, `assets/app.js` (`app.js` then `main.js`, `common.script()`), `assets/db.js` (`window.MI_DB = {…}`), `assets/i18n/<code>.js` (one
   language each), `404.html` (same
   template; `notFound()` in `app.js`, class `p404`: full header, without the filter column) and the catalogue `docs/design-system/catalogue.html` (`scripts/catalogue.py`).
   `src/index.html` is the template of every page: `pages()` in `build.py` writes one page per address
@@ -37,21 +38,21 @@ reference) and in French (`X.fr.md`), this file and the skills included (see “
   database built into `assets/db.js`.
 - Classical music site: `classical/` (since version 4; `classical/README.md`), served under `/classical/`. `scripts/build.py` always builds
   both sites, with one version number; `check.py` tests both. They are being merged step by step into a single application, where an
-  `isClassical` boolean picks the style and the few differences (the user's choice). Already shared: the page template (`src/index.html`) and
-  the whole style (`src/style.css`; a page of the classical site uses the main site's markup and classes), through `scripts/common.py` (`is_classical`): `<html class="classical">`
+  `isClassical` boolean picks the style and the few differences (the user's choice). Already shared: the page template (`src/index.html`),
+  the application (`src/app.js`: `isClassical` for the few differences; its header lists what each site provides in `src/main.js` or `src/classical.js`) and the whole style (`src/style.css`; a page of the classical site uses the main site's markup and classes), through `scripts/common.py` (`is_classical`): `<html class="classical">`
   redefines the variables (`:root.classical`), and a passage for one site only is tagged `<!--[main]-->…<!--[/main]-->` or
   `<!--[classical]-->…` (`/*[main]*/…/*[/main]*/` in CSS). Interface texts: the main site's (`src/i18n/`), completed or replaced by
-  `classical/src/i18n/`. Still separate: the code (`classical/src/app.js`), `data/`,
+  `classical/src/i18n/`. Still separate: `data/`,
   `scripts/` and `tests/`; a fix there that concerns both sites is made in both. GitHub Pages serves only the root `404.html`: under `/classical/`, it displays the classical site's.
 - World map (`#/map`, `mapPage()` / `buildMap()` in `src/app.js`): background `src/static/assets/world.js`
   (`window.MI_WORLD`, versioned) written by `scripts/worldmap.py` from Natural Earth 50m (public domain, cache
   `data/cache/raw/naturalearth/` not in git), Equal Earth projection, Antarctica removed, micro-states as dots. To be run again
-  only if a country in the database is missing from the map; `app.js` requests it with `?v=<hash>` (marker `/*__WORLDJS__*/`
+  only if a country in the database is missing from the map; `app.js` requests it with `?v=<hash>` (`MI_BOOT.world`, `common.world_url()`
   replaced by `build.py`). Zoom with Ctrl + wheel (the wheel alone scrolls the page), countries with the keyboard (Tab, Enter).
 - The built-in database is compact (`compact()` in `build.py`: artists and subgenres referred to by number,
   artists and albums as arrays in the order of `ART_KEYS` / `ALB_KEYS`, artist id omitted when it equals
-  `slug(name)` (same computation in JS), fields the page does not use removed); `unpack()` at the top of `src/app.js` restores the structure of `data/db.json`,
-  which stays complete. A new artist or album field is added to `ART_KEYS` / `ALB_KEYS` (in `build.py` and `app.js`); `compact()` rejects an unknown field.
+  `slug(name)` (same computation in JS), fields the page does not use removed); `unpack()` at the top of `src/main.js` restores the structure of `data/db.json`,
+  which stays complete. A new artist or album field is added to `ART_KEYS` / `ALB_KEYS` (in `build.py` and `main.js`); `compact()` rejects an unknown field.
 - `scripts/build.py`: reads `data/seeds/*.txt`, the MusicBrainz caches and `data/cache/charts.json`,
   attaches ranked albums to artist pages, computes the aggregate ranking, limits the albums (`MAX_ALBUMS`), writes
   `data/db.json` (not in git), the reports in `data/reports/` and the site. Fast (a few seconds), no network.
@@ -175,7 +176,7 @@ where the artists come from, supporting files, procedures). Rules not to forget:
   publication (a failure blocks publication), or on their own: `python3 -m unittest discover -s tests/navigateur` (site
   built beforehand). Version pinned in `tests/navigateur/requirements.txt`; local installation:
   `pip install --user --break-system-packages -r tests/navigateur/requirements.txt` (Linux Mint's protected Python),
-  then `python3 -m playwright install --only-shell chromium`. An interaction bug fixed in `app.js` gets a
+  then `python3 -m playwright install --only-shell chromium`. An interaction bug fixed in the JavaScript code gets a
   test there, which must fail without the fix.
 - Two levels of checking, always with exit code 0 (the user's rule): **`python3 scripts/check.py --fast`** (about 1 minute; a few pages, essential
   interface tests, plus those related to the change with `--tests <name>…`) before each small, iterative local commit; **`python3 scripts/check.py`**, complete (about

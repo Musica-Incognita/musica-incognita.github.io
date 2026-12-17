@@ -906,7 +906,7 @@ def wiki_links(artists, code):
 def write_site(payload, db):
     """Site complet dans _site/, vidé puis reconstruit à chaque fois :
     - src/static/ copié tel quel (polices, logo, icônes, manifeste, images d'aperçu, favicon) ;
-    - assets/app.css, assets/app.js (copies de src/) et assets/db.js (base compacte, window.MI_DB), appelés avec
+    - assets/app.css, assets/app.js (tirés de src/ par common.py) et assets/db.js (base compacte, window.MI_DB), appelés avec
       ?v=<empreinte> pour que le navigateur et GitHub Pages servent tout de suite la nouvelle version ;
     - une page par adresse (pages()) : index.html à la racine et <route>/index.html (/artist/the-beatles/index.html…),
       toutes tirées du gabarit src/index.html (chemins absolus : le site est servi en http, jamais en file://) ;
@@ -918,17 +918,13 @@ def write_site(payload, db):
         shutil.rmtree(SITE)
     shutil.copytree(src / "static", SITE)
     out = SITE / "assets"
-    # fond de la carte, chargé par app.js à la première visite de /map/ : appelé lui aussi avec ?v=<empreinte>
-    world = hashlib.sha1((src / "static" / "assets" / "world.js").read_bytes()).hexdigest()[:8]
-    app_js = (src / "app.js").read_text(encoding="utf-8")
-    assert app_js.count("/*__WORLDJS__*/") == 1
     files = {
         "app.css": common.style(False),
-        "app.js": app_js.replace("/*__WORLDJS__*/", f"/assets/world.js?v={world}"),
+        "app.js": common.script(False),
         "db.js": "window.MI_DB = " + json.dumps(payload, ensure_ascii=False, separators=(",", ":")) + ";\n",
     }
     # une langue = assets/i18n/<code>.js : textes de l'interface (clés manquantes prises dans la langue par défaut) et
-    # noms des données (manquants : ceux de la langue par défaut, sinon ceux des seeds, gardés par app.js)
+    # noms des données (manquants : ceux de la langue par défaut, sinon ceux des seeds, gardés par main.js)
     langs, ui = ui_languages(), {}
     for code, d in langs.items():
         ui[code] = {**{k: v for k, v in langs[DEFAULT_LANG].items() if k != "_lang"}, **{k: v for k, v in d.items() if k != "_lang"}}
@@ -980,7 +976,7 @@ def write_site(payload, db):
     return len(urls)
 
 
-# champs d'un artiste et d'un album dans la base compacte, dans cet ordre (unpack() dans src/app.js : mêmes listes)
+# champs d'un artiste et d'un album dans la base compacte, dans cet ordre (unpack() dans src/main.js : mêmes listes)
 ART_KEYS = ("id", "name", "country", "comp", "albums", "subs", "sim", "begin", "end", "type")
 ALB_KEYS = ("t", "y", "c", "k", "ch")
 TYPE_CODE = {"Person": "P", "Group": "G", "Choir": "C", "Orchestra": "O", "Character": "H", "Other": "X"}  # unpack() : TYPES
@@ -1001,7 +997,7 @@ def compact(db):
     - identifiant d'un artiste omis (null) quand il vaut slug(nom), soit presque toujours ; sous-genres d'un
       artiste désignés par leur numéro (position dans subgenres) ;
     - sans les traductions des données (i18n), servies à part, langue par langue (assets/i18n/<code>.js).
-    unpack() dans src/app.js reconstruit au chargement la structure de data/db.json.
+    unpack() dans src/main.js reconstruit au chargement la structure de data/db.json.
     """
     idx = {a["id"]: i for i, a in enumerate(db["artists"])}
     sidx = {s["id"]: i for i, s in enumerate(db["subgenres"])}

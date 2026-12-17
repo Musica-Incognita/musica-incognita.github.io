@@ -50,7 +50,6 @@
  "repertoires": "Repertorios",
  "header.random_artist": "Obra al azar",
  "header.random_title": "Obra al azar",
- "listen_on": "Buscar en {s}",
  "filters.country": "País del compositor",
  "f.era": "Época",
  "f.era_ph": "Elegir épocas…",
@@ -84,7 +83,8 @@
   "one": "{n} compositor",
   "other": "{n} compositores"
  },
- "copy": "Copiar «compositor obra intérprete»",
+ "listen.copy_title": "Copiar «compositor obra intérprete»",
+ "listen.copy": "Copiar «compositor obra intérprete»",
  "life": "Vida",
  "birth": "Nacimiento",
  "other_reps": "Otros repertorios:",

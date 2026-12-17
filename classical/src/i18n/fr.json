@@ -50,7 +50,6 @@
  "repertoires": "Répertoires",
  "header.random_artist": "Œuvre au hasard",
  "header.random_title": "Œuvre au hasard",
- "listen_on": "Chercher sur {s}",
  "filters.country": "Pays du compositeur",
  "f.era": "Époque",
  "f.era_ph": "Choisir des époques…",
@@ -84,7 +83,8 @@
   "one": "{n} compositeur",
   "other": "{n} compositeurs"
  },
- "copy": "Copier « compositeur œuvre interprète »",
+ "listen.copy_title": "Copier « compositeur œuvre interprète »",
+ "listen.copy": "Copier « compositeur œuvre interprète »",
  "life": "Vie",
  "birth": "Naissance",
  "other_reps": "Autres répertoires :",

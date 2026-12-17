@@ -56,7 +56,7 @@ class Interface(PageTest):
         self.assertIsNone(p.evaluate("localStorage.getItem('mi-theme')"))
 
     def test_filet_multicolore_recopie(self):
-        # --rainbow est calculé par app.js depuis les couleurs des familles et recopié dans le :root de style.css pour la
+        # --rainbow est calculé par main.js depuis les couleurs des familles et recopié dans le :root de style.css pour la
         # l'affichage avant app.js et le catalogue : les deux doivent rester égaux
         p = self.page
         self.open("/")

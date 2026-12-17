@@ -262,7 +262,7 @@ class Filtres(PageTest):
         expect(p.locator("#msCountry .sel")).to_contain_text("France")
         # la liste reste ouverte pour en cocher d'autres (elle recouvre alors les pays choisis) : Échap la ferme
         p.press("#fCountry", "Escape")
-        p.click('#msCountry .sel b[data-v="FR"]')
+        p.click('#msCountry .sel button[data-v="FR"]')
         expect(p).to_have_url(re.compile(r"/\?lang=fr$"))
         expect(p.locator("#msCountry .sel")).to_have_text("")
 
@@ -279,9 +279,35 @@ class Filtres(PageTest):
         bord = lambda e: e.bounding_box()["x"] + e.bounding_box()["width"]
         colonne = bord(p.locator("#fCountry"))
         self.assertLessEqual(bord(long), colonne + 1)
-        self.assertLess(bord(long.locator("b")), bord(long))
-        long.locator("b").click()
+        self.assertLess(bord(long.locator("button")), bord(long))
+        long.locator("button").click()
         expect(p).to_have_url(re.compile(r"[?&]country=FR$"))
+
+    def test_filtres_au_clavier_gardent_le_focus(self):
+        # la page est redessinée à chaque choix : la case cochée dans l'arbre, puis la pastille suivante, gardent le focus
+        p = self.page
+        self.open("/?lang=fr&country=FR,JP")
+        croix = p.locator("#msCountry .sel button")
+        expect(croix.first).to_have_accessible_name("Retirer : France")
+        croix.first.focus()
+        p.keyboard.press("Enter")
+        expect(p).to_have_url(re.compile(r"[?&]country=JP$"))
+        expect(croix).to_have_count(1)
+        expect(croix).to_be_focused()
+        p.click("#foldSubgenre > summary")
+        case = p.locator('#tree input[data-fam="rock"]')
+        case.focus()
+        p.keyboard.press("Space")
+        expect(case).to_be_checked()
+        expect(case).to_be_focused()
+
+    def test_liste_fermee_quand_le_focus_part(self):
+        p = self.page
+        self.open("/?lang=fr")
+        p.click("#fCountry")
+        expect(p.locator("#msCountry")).to_have_class(re.compile(r"\bopen\b"))
+        p.focus("#reset")
+        expect(p.locator("#msCountry")).not_to_have_class(re.compile(r"\bopen\b"))
 
     def test_entree_sur_la_liste_fermee_ne_coche_rien(self):
         # régression : Entrée sur la liste fermée (Échap) cochait le premier pays trouvé par l'ancienne saisie

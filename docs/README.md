@@ -26,7 +26,7 @@ and is not versioned.
 _site/index.html, 404.html       pages (template src/index.html)
 _site/artist/, subgenre/, …      one page per address, with title, description and preview image in English
 _site/robots.txt                 search engines excluded (with <meta name="robots" content="noindex">)
-_site/assets/app.css, app.js     copies of src/style.css and src/app.js
+_site/assets/app.css, app.js     from src/style.css, and src/app.js followed by src/main.js
 _site/assets/db.js               data (window.MI_DB, compact database)
 _site/docs/design-system/        component catalogue
 _site/api/                       static API (JSON, scripts/api.py)
