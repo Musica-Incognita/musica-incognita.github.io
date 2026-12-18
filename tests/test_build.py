@@ -504,6 +504,9 @@ class CompactDatabase(unittest.TestCase):
         self.assertTrue(all(isinstance(x, list) for r in rows for x in r[K["albums"]]))
         self.assertTrue(all(r and r[-1] is not None for r in rows))  # trailing null values removed
         self.assertTrue(all(isinstance(i, int) for s in c["subgenres"] for i in s["artists"]))
+        # ranking: references to the albums of the artist pages, with the rank only on a tie
+        for i, (g, (a, k, *r)) in enumerate(zip(db["charts"]["albums"], c["charts"]["albums"], strict=True)):
+            self.assertEqual((db["artists"][a]["id"], db["artists"][a]["albums"][k]["t"], *(r or [i + 1])), (g["a"], g["t"], g["r"]))
         self.assertFalse({"mb", "verifiedAlbums", "withWomen", "families"} & set(c["stats"]))
         self.assertNotIn("i18n", c)
 

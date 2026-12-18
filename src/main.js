@@ -15,7 +15,9 @@ function unpack(d) {
   d.artists.forEach(a => { if (a.type in TYPES) a.type = TYPES[a.type]; });
   d.artists.forEach(a => { a.sim = a.sim.map(x => typeof x === 'number' ? [ids[x], 's'] : [ids[x[0]], x[1]]); });
   d.subgenres.forEach(s => { s.artists = s.artists.map(i => ids[i]); });
-  d.charts.albums.forEach(g => { if (typeof g.a === 'number') { g.ar = d.artists[g.a].name; g.a = ids[g.a]; } });
+  // album of the ranking: [artist, position among their albums, rank if tied]; the rest comes from the artist's page
+  d.charts.albums = d.charts.albums.map(([i, k, r], n) => { const a = d.artists[i], { t, y, c } = a.albums[k];
+    return { t, ar: a.name, a: a.id, ...(y && { y }), r: r || n + 1, ranks: c.map(x => { const [l, p] = x.split(' #'); return [l, +p]; }) }; });
   return d;
 }
 const DB = unpack(window.MI_DB);

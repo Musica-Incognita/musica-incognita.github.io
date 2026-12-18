@@ -49,7 +49,7 @@ French: `docs/X.md` and `docs/fr/X.md` (same tree), `README.md` and `README.fr.m
   only if a country in the database is missing from the map; `app.js` requests it with `?v=<hash>` (`MI_BOOT.world`, `common.world_url()`
   replaced by `build.py`). Zoom with Ctrl + wheel (the wheel alone scrolls the page), countries with the keyboard (Tab, Enter).
 - The built-in database is compact (`compact()` in `build.py`: artists and subgenres referred to by number,
-  artists and albums as arrays in the order of `ART_KEYS` / `ALB_KEYS`, artist id omitted when it equals
+  artists and albums as arrays in the order of `ART_KEYS` / `ALB_KEYS`, albums of the ranking as references to those of the artist pages, artist id omitted when it equals
   `slug(name)` (same computation in JS), fields the page does not use removed); `unpack()` at the top of `src/main.js` restores the structure of `data/db.json`,
   which stays complete. A new artist or album field is added to `ART_KEYS` / `ALB_KEYS` (in `build.py` and `main.js`); `compact()` rejects an unknown field.
 - `scripts/build.py`: reads `data/seeds/*.txt`, the MusicBrainz caches and `data/cache/charts.json`,

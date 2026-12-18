@@ -954,8 +954,9 @@ def compact(db):
     - removes the fields that the page does not use: MusicBrainz ids (artists, albums), Wikipedia articles
       (served with the language, assets/i18n/<code>.js),
       verified album (v), average score in the ranking (m), MusicBrainz counters of the stats;
-    - refers to the artists by their number (position in artists): related artists, artists
-      of the subgenres, artist of an album of the ranking (whose credited name becomes useless);
+    - refers to the artists by their number (position in artists): related artists, artists of the subgenres;
+    - an album of the ranking is only a reference to the album of its artist's page, which has its title, year and
+      positions: [artist, position among their albums], followed by its rank on a tie (otherwise, its place in the list);
     - a related artist of the “same scene” only is a plain number, otherwise [number, reasons];
     - MusicBrainz artist type coded on one letter (TYPE_CODE);
     - artists and albums as arrays of values in the order of ART_KEYS / ALB_KEYS (null = missing field, trailing
@@ -986,12 +987,12 @@ def compact(db):
         artists.append(row(d, ART_KEYS))
     subgenres = [dict(s, artists=[idx[x] for x in s["artists"]]) for s in db["subgenres"]]
     albums = []
-    for g in db["charts"]["albums"]:
-        d = {k: v for k, v in g.items() if k != "m"}
-        if d.get("a"):
-            d["a"] = idx[d["a"]]
-            d.pop("ar", None)
-        albums.append(d)
+    for i, g in enumerate(db["charts"]["albums"]):
+        a = db["artists"][idx[g["a"]]]
+        k = next(k for k, x in enumerate(a["albums"]) if x["t"] == g["t"])
+        x = a["albums"][k]
+        assert (x.get("y"), x["c"]) == (g.get("y"), [f"{l} #{p}" for l, p in g["ranks"]]), f"ranking and artist page differ: {g}"
+        albums.append([idx[g["a"]], k] + ([g["r"]] if g["r"] != i + 1 else []))
     stats = {k: v for k, v in db["stats"].items() if k not in ("mb", "verifiedAlbums", "withWomen", "families")}
     out = dict(db, artists=artists, subgenres=subgenres, charts=dict(db["charts"], albums=albums), stats=stats)
     del out["i18n"]
