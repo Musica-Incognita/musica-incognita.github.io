@@ -1,6 +1,6 @@
 # Musica Incognita design system
 
-*English · [Français](README.fr.md)*
+*English · [Français](../fr/design-system/README.md)*
 
 This folder describes the site's design system. It grew out of a review (December 2026, commit `dd9905a`); the
 inconsistencies found were then fixed (see [findings.md](findings.md)) and the description updated.

@@ -1,6 +1,6 @@
 # Findings of the review and fixes
 
-*English · [Français](findings.fr.md)*
+*English · [Français](../fr/design-system/findings.md)*
 
 The December 2026 review had found 14 inconsistencies (the 15th was found later). They were handled in three rounds of fixing and
 checking (rendering compared with the previous version, automatic checks, interaction tests). This table

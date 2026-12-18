@@ -91,7 +91,7 @@
  "other_reps": "Autres répertoires :",
  "same_era": "À la même époque",
  "near_composers": "Compositeurs proches",
- "api.documentation_file": "docs/classical-api.fr.md",
+ "api.documentation_file": "docs/fr/classical-api.md",
  "api.intro": "Toutes les données du site sont publiées en fichiers JSON sous {base} : {works} œuvres et {composers} compositeurs, avec les enregistrements recommandés.",
  "api.index": "Version, licence, chiffres ; listes des formations, répertoires, œuvres, compositeurs et interprètes",
  "api.family": "Une formation et ses répertoires",

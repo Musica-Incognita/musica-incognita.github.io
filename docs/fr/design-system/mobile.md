@@ -1,6 +1,6 @@
 # Mise en page sur mobile (800 px ou moins)
 
-*[English](mobile.md) · Français*
+*[English](../../design-system/mobile.md) · Français*
 
 Tout ce qui n'est pas listé ici est identique à l'ordinateur. Règles dans le bloc `@media (max-width:800px)` de
 `src/style.css` : c'est le seul point de rupture. Les éléments propres au mobile (`.mob`, `aside .drawer-top`) sont
@@ -8,7 +8,7 @@ masqués par défaut et affichés dans ce bloc.
 
 | Accueil | Tiroir des filtres | Sous-genre | Classement |
 |---|---|---|---|
-| ![](screenshots/mobile-home.png) | ![](screenshots/mobile-filter-drawer.png) | ![](screenshots/mobile-subgenre.png) | ![](screenshots/mobile-ranking.png) |
+| ![](../../design-system/screenshots/mobile-home.png) | ![](../../design-system/screenshots/mobile-filter-drawer.png) | ![](../../design-system/screenshots/mobile-subgenre.png) | ![](../../design-system/screenshots/mobile-ranking.png) |
 
 ## Tokens modifiés
 - `--control-h` : 44 px (au lieu de 40) ; `--check` : 20 px (au lieu de 16). Cibles tactiles plus grandes.

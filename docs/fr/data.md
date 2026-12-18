@@ -1,9 +1,9 @@
 # Les données de Musica Incognita
 
-*[English](data.md) · Français*
+*[English](../data.md) · Français*
 
 Manuel de maintenance de la base : d'où viennent les données, comment les écrire, comment les vérifier. Pour
-l'interface, voir [design-system/](design-system/README.fr.md) ; pour l'usage du site, le [README](../README.fr.md).
+l'interface, voir [design-system/](design-system/README.md) ; pour l'usage du site, le [README](../../README.fr.md).
 
 ## Sommaire
 
@@ -191,7 +191,7 @@ citent par `@Artiste`, dans leur propre famille. Les anciennes directives `# MOV
 - **Artistes ajoutés depuis les classements** : albums `* solo` / `* groupe`, rangés dans des sous-genres existants si
   possible.
 - **Traductions** : tout nouveau sous-genre, famille ou classement a sa traduction dans chaque `data/i18n/<code>.json`
-  (langues : `docs/languages.fr.md`).
+  (langues : `docs/fr/languages.md`).
 - **Seeds en français** (noms des sous-genres, descriptions) ; l'anglais vient de `en.json`.
 
 ## Origine des artistes
@@ -295,7 +295,7 @@ Ce calcul est documenté ici seulement : la page du classement n'affiche ni note
 Un album cité par une seule liste de genre ou nationale (poids 0,5) n'entre pas dans les 1 000 albums : les
 albums d'une seule liste généraliste les remplissent déjà. Ces listes donnent surtout des badges sur les fiches.
 
-Couverture par famille et pistes de nouveaux classements : `docs/rankings-wanted.fr.md`.
+Couverture par famille et pistes de nouveaux classements : `docs/fr/rankings-wanted.md`.
 
 ## Rapports de contrôle
 

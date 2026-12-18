@@ -1,12 +1,12 @@
 # Languages
 
-*English · [Français](languages.fr.md)*
+*English · [Français](fr/languages.md)*
 
 The site is designed for any number of languages; it has three today: English (the default language), Spanish and French
 (the language of the seeds). Adding a language requires no change to the code: only its files.
 
 The project is **English first**: English is the default language of the site, its pages and link previews, and the
-reference for the documentation, which also exists in full in French (`name.md` and `name.fr.md`).
+reference for the documentation, which also exists in full in French (`docs/` and `docs/fr/`).
 
 ## Files
 

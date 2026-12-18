@@ -1,6 +1,6 @@
 # Rankings: coverage and leads
 
-*English · [Français](rankings-wanted.fr.md)*
+*English · [Français](fr/rankings-wanted.md)*
 
 Working document: families and languages still poorly covered by the rankings, and lists to examine. The rules for
 choosing a list (access, source, size, weight) and the procedure for adding one are in `docs/data.md` (“Adding a

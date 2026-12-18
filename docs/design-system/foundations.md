@@ -1,6 +1,6 @@
 # Foundations
 
-*English · [Français](foundations.fr.md)*
+*English · [Français](../fr/design-system/foundations.md)*
 
 All the values below are CSS variables from the `:root` block of `src/style.css`, unless stated otherwise.
 

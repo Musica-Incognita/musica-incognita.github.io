@@ -1,6 +1,6 @@
 # Mobile layout (800 px or less)
 
-*English · [Français](mobile.fr.md)*
+*English · [Français](../fr/design-system/mobile.md)*
 
 Anything not listed here is identical to the desktop. Rules are in the `@media (max-width:800px)` block of
 `src/style.css`: it is the only breakpoint. Mobile-only elements (`.mob`, `aside .drawer-top`) are hidden by default and

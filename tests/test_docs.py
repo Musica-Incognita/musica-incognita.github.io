@@ -1,5 +1,6 @@
-"""Documentation en deux langues : chaque document existe en anglais (X.md, la référence) et en français (X.fr.md), avec la
-même structure, et ses liens mènent à des fichiers et des titres qui existent. Les règles et les skills, lus par Claude, sont en anglais seulement."""
+"""Documentation en deux langues : chaque document existe en anglais (la référence) et en français, avec la même structure :
+docs/X.md et docs/fr/X.md (même arborescence), README et CHANGELOG à la racine (X.md et X.fr.md), et ses liens mènent à des fichiers et des titres qui existent. Les règles et les skills, lus par Claude, sont en anglais seulement."""
+import os
 import re
 import unittest
 from pathlib import Path
@@ -27,18 +28,27 @@ def anchors(p):
     return {re.sub(r"[^\w\- ]", "", re.sub(r"^#+ ", "", x).lower()).replace(" ", "-") for x in lines(p) if x.startswith("#")}
 
 
+def french(p):
+    """Version française d'un document anglais."""
+    return ROOT / "docs" / "fr" / p.relative_to(ROOT / "docs") if ROOT / "docs" in p.parents else p.with_name(p.stem + ".fr.md")
+
+
+PAIRS = [(p, french(p)) for p in DOCS if p.name not in SINGLE and not p.name.endswith(".fr.md") and ROOT / "docs" / "fr" not in p.parents]
+
+
 class DeuxLangues(unittest.TestCase):
     def test_chaque_document_dans_les_deux_langues(self):
-        for p in DOCS:
-            if p.name not in SINGLE:
-                other = p.with_name(p.name.replace(".fr.md", ".md") if p.name.endswith(".fr.md") else p.name[:-3] + ".fr.md")
-                self.assertTrue(other.exists(), f"{other.relative_to(ROOT)} manque")
-                self.assertIn(f"]({other.name})", p.read_text(encoding="utf-8"), f"{p.relative_to(ROOT)} : lien vers l'autre langue")
+        for pair in PAIRS:
+            for p, other in (pair, pair[::-1]):
+                self.assertTrue(p.exists(), f"{p.relative_to(ROOT)} manque")
+                link = Path(os.path.relpath(other, p.parent)).as_posix()
+                self.assertIn(f"]({link})", p.read_text(encoding="utf-8"), f"{p.relative_to(ROOT)} : lien vers l'autre langue")
+        # pas de document français sans version anglaise, ni rangé hors de docs/fr/
+        self.assertEqual(sorted({p for p in DOCS if p.name not in SINGLE} - {p for pair in PAIRS for p in pair}), [])
 
     def test_meme_structure(self):
-        for p in DOCS:
-            if p.name not in SINGLE and not p.name.endswith(".fr.md"):
-                self.assertEqual(shape(p), shape(p.with_name(p.name[:-3] + ".fr.md")), p.relative_to(ROOT))
+        for p, fr in PAIRS:
+            self.assertEqual(shape(p), shape(fr), p.relative_to(ROOT))
 
     def test_liens(self):
         for p in DOCS:

@@ -1,6 +1,6 @@
 # Fondations
 
-*[English](foundations.md) · Français*
+*[English](../../design-system/foundations.md) · Français*
 
 Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/style.css`, sauf mention contraire.
 
@@ -265,7 +265,7 @@ une bordure multicolore (`--rainbow` sous une bordure transparente) et le halo g
 ## Dimensions
 
 Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les tailles xs à xl des composants (voir
-[components.fr.md](components.fr.md#échelle-des-tailles)) ; les tokens par défaut (`--control-h`, `--icon`, `--check`) pointent sur leur cran md.
+[components.md](components.md#échelle-des-tailles)) ; les tokens par défaut (`--control-h`, `--icon`, `--check`) pointent sur leur cran md.
 
 | Token | Ordinateur | Mobile | Usage |
 |---|---|---|---|

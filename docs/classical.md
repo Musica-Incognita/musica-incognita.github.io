@@ -1,6 +1,6 @@
 # Musica Incognita Classical
 
-*English · [Français](classical.fr.md)*
+*English · [Français](fr/classical.md)*
 
 The classical part of [Musica Incognita](https://musica-incognita.github.io/), served under `/classical/`: composer → work → recommended
 recordings. Static site, no framework, in English, Spanish and French. Since version 4 it is part of the main repository: one

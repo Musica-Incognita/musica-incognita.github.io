@@ -1,9 +1,9 @@
 # Composants
 
-*[English](components.md) · Français*
+*[English](../../design-system/components.md) · Français*
 
 Inventaire des composants du site, avec leur classe CSS, leur anatomie et leurs états. Les variantes mobiles sont
-décrites dans [mobile.fr.md](mobile.fr.md).
+décrites dans [mobile.md](mobile.md).
 
 ## Noms des composants
 
@@ -135,7 +135,7 @@ défaut / `--s-4`) et des options de menu et lignes de `ol.al` (`--item-p` : `--
 - Reste ouvert après un choix (fermé en suivant « À propos ») ; fermé par « Fermer », Échap ou le voile, focus rendu au bouton. Tant qu'il est ouvert, le
   reste de la page est hors d'atteinte (`inert`) ; le focus va sur « Fermer ». Hors de l'en-tête dans le HTML (il resterait sinon sous le voile).
 
-Capture : [web-settings.png](screenshots/web-settings.png).
+Capture : [web-settings.png](../../design-system/screenshots/web-settings.png).
 
 ### « Remonter en haut » `.btn.ic.totop`
 - Sur toutes les pages, en bas à droite : rond, flèche, ombre `--shadow-pop`, `--s-1` de plus que les autres boutons (44 px, 48 sur mobile).
@@ -254,7 +254,7 @@ Variantes :
   générales. Absent de la recherche filtrée (son sous-titre dit déjà les filtres).
 
 ## Cartes de famille `.portal` (accueil)
-- Couleur donnée par l'attribut `data-fam="<famille>"` (règles générées, voir [foundations.fr.md](foundations.fr.md#couleurs-de-famille)).
+- Couleur donnée par l'attribut `data-fam="<famille>"` (règles générées, voir [foundations.md](foundations.md#couleurs-de-famille)).
 - Rayon `--r-md`, coins coupés ; fond `--f-2` (deux niveaux au-dessus de la page).
 - **Titre** `h4` : bande pleine `--fs`, Archivo 700 `--t-lg` / `--lh-card`, texte `--on-fs` ; dessous, nombre de sous-genres et nombre d'artistes séparés par un tiret (Inter 400 `--t-sm`), les mêmes que dans le bandeau de la page de la famille.
 - **Icône** à gauche du titre : un instrument, un objet ou un signe par famille (`FAM_ICO` dans `src/main.js`), au trait, couleur `--on-fs`, largeur `--tile-ico`, centrée sur la hauteur du titre ; décorative (`aria-hidden`). Une nouvelle famille a la sienne.
@@ -342,7 +342,7 @@ Variantes :
 ## Petits éléments
 - **Étoile** `.star` : icône SVG au trait (`ICO_STAR`) en `--gold`, avec la liste des classements au survol.
 - **Icône de composition** `.inline-ico` : SVG aligné sur le texte, titre au survol (« Groupe mixte »…).
-- **Drapeau** `.flag` : voir [foundations.fr.md](foundations.fr.md#drapeaux).
+- **Drapeau** `.flag` : voir [foundations.md](foundations.md#drapeaux).
 - **Pied de page** `.foot` (`<footer>`, dans `main` après `.w`, qui s'étire : en bas de l'écran sur une page courte) : filet au-dessus,
   même marge `--foot-p` (15 px) entre le filet et la signature et sous les liens, centré, `--t-xs` `--mut` ; « Made with ♥ and Claude Code »
   (immuable) avec le cœur en `--comp-f`, puis dessous les liens gris `.foot-nav` (À propos, Classement des albums, Carte, API, GitHub ;

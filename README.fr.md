@@ -66,13 +66,13 @@ data/                seeds (sélection éditoriale), i18n, caches, rapports de c
 scripts/             make (point d'entrée), build, check, enrich, charts, logo, icons, og, worldmap, catalogue,
                      api, captures, verify_live, server, chrome, common (commun aux deux sites), classical*
 tests/               tests unitaires ; tests/navigateur/ : tests d'interface (Playwright)
-docs/                données, design system, captures ; en anglais (X.md) et en français (X.fr.md)
+docs/                données, design system, captures ; en anglais, et en français dans docs/fr/ (même arborescence)
 ```
 
-Le site de musique classique ([docs/classical.fr.md](docs/classical.fr.md), `data/classical/`, `src/classical.js`) est construit, vérifié et publié avec le site principal.
+Le site de musique classique ([docs/fr/classical.md](docs/fr/classical.md), `data/classical/`, `src/classical.js`) est construit, vérifié et publié avec le site principal.
 
-Documentation : [format des données et procédures](docs/data.fr.md) · [API JSON en lecture seule](docs/api.fr.md) · [design system](docs/design-system/README.fr.md) ·
-[sommaire](docs/README.fr.md).
+Documentation : [format des données et procédures](docs/fr/data.md) · [API JSON en lecture seule](docs/fr/api.md) · [design system](docs/fr/design-system/README.md) ·
+[sommaire](docs/fr/README.md).
 Historique des versions : [journal des versions](CHANGELOG.fr.md).
 
 ## Licences et crédits

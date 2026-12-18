@@ -1,8 +1,8 @@
 # Musica Incognita documentation
 
-*English · [Français](README.fr.md)*
+*English · [Français](fr/README.md)*
 
-Every document exists in English (`name.md`, the reference) and in French (`name.fr.md`), with the same structure: a
+Every document exists in English (the reference) and in French in `docs/fr/`, under the same name and with the same structure: a
 change is made in both (checked by `tests/test_docs.py`).
 
 | Document | Content |

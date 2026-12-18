@@ -1,6 +1,6 @@
 # Components
 
-*English · [Français](components.fr.md)*
+*English · [Français](../fr/design-system/components.md)*
 
 Inventory of the site's components, with their CSS class, anatomy and states. The mobile variants are described in
 [mobile.md](mobile.md).

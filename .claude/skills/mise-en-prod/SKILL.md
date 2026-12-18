@@ -37,7 +37,7 @@ If `main` has moved on: `git merge origin/main` into the branch, before anything
 
 ## 2. Documentation, in English and in French
 
-English is the reference (`X.md`); every document also exists in French (`X.fr.md`), with the same structure and the same
+English is the reference; every document also exists in French (`docs/X.md` and `docs/fr/X.md`, `README.md` and `README.fr.md`), with the same structure and the same
 content. Read the documents against what the version changes (`git diff --stat origin/main...B`, changelog section), and
 correct **both versions** of each:
 
@@ -69,7 +69,7 @@ python3 scripts/make.py captures   # docs/design-system/screenshots/ and docs/sc
 
 **Look at** the screenshots (Read tool), especially those of the READMEs: whole page, right language, right theme, nothing
 broken. A new page or feature deserves its own screenshot: add it to `CAPTURES` (`scripts/captures.py`) and to the table
-in `docs/design-system/README.md` (and `README.fr.md`); those of the classical site are shown in `docs/classical.md` (and `classical.fr.md`).
+in `docs/design-system/README.md` (and its version in `docs/fr/`); those of the classical site are shown in `docs/classical.md` (same).
 
 ## 5. Checks
 

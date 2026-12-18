@@ -24,7 +24,7 @@
  "album.kind_ep": "EP",
  "album.kind_live": "live",
  "album.kind_soundtrack": "BO",
- "api.documentation_file": "docs/api.fr.md",
+ "api.documentation_file": "docs/fr/api.md",
  "api.endpoint": "Adresse",
  "api.endpoint_artist": "Un artiste : pays, type, composition, identifiant MusicBrainz, albums et classements, sous-genres, artistes proches",
  "api.endpoint_ranking": "Les classements d’albums et le classement agrégé",

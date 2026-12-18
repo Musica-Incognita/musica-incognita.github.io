@@ -1,6 +1,6 @@
 # Static API (read-only)
 
-*English · [Français](api.fr.md)*
+*English · [Français](fr/api.md)*
 
 Presentation page on the site: https://musica-incognita.github.io/api/ (`apiPage()` in `src/main.js`).
 

@@ -65,7 +65,7 @@ data/                seeds (editorial selection), i18n, caches, check reports
 scripts/             make (entry point), build, check, enrich, charts, logo, icons, og, worldmap, catalogue,
                      api, captures, verify_live, server, chrome, common (what both sites share), classical*
 tests/               unit tests; tests/navigateur/: interface tests (Playwright)
-docs/                data, design system, screenshots; in English (X.md) and French (X.fr.md)
+docs/                data, design system, screenshots; in English, and in French in docs/fr/ (same tree)
 ```
 
 The classical music site ([docs/classical.md](docs/classical.md), `data/classical/`, `src/classical.js`) is built, checked and published with the main one.

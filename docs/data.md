@@ -1,6 +1,6 @@
 # The data behind Musica Incognita
 
-*English · [Français](data.fr.md)*
+*English · [Français](fr/data.md)*
 
 Maintenance manual for the database: where the data comes from, how to write it, how to check it. For the interface,
 see [design-system/](design-system/); for using the site, the [README](../README.md).

@@ -1,9 +1,9 @@
 # Design system de Musica Incognita
 
-*[English](README.md) · Français*
+*[English](../../design-system/README.md) · Français*
 
 Ce dossier décrit le design system du site. Il est né d'un état des lieux (décembre 2026, commit `dd9905a`) ; les
-écarts relevés ont ensuite été corrigés (voir [findings.fr.md](findings.fr.md)) et la description mise à jour.
+écarts relevés ont ensuite été corrigés (voir [findings.md](findings.md)) et la description mise à jour.
 
 - Décrit d'après `src/style.css`, `src/app.js`, `src/main.js` et `src/index.html`.
 - Seule source de vérité : le code. Si ce document et le code divergent, c'est le code qui fait foi.
@@ -13,14 +13,14 @@ Ce dossier décrit le design system du site. Il est né d'un état des lieux (d�
 
 | Fichier | Contenu |
 |---|---|
-| [foundations.fr.md](foundations.fr.md) | Principes, tokens (couleurs, typographie, espacements, rayons, traits, ombres, dimensions, durée), couleurs de famille, icônes, logo, drapeaux |
-| [components.fr.md](components.fr.md) | Échelle des tailles xs à xl, variantes génériques, inventaire des composants : boutons, champs, menus flottants, pastilles, filtres, bandeaux, cartes, tableaux, infobox, listes d'albums… |
-| [pages.fr.md](pages.fr.md) | Gabarits des pages (accueil, famille, sous-genre, artiste, classement, à propos, 404) et ordre de leurs blocs |
-| [web.fr.md](web.fr.md) | Mise en page sur ordinateur (plus de 800 px de large) |
-| [mobile.fr.md](mobile.fr.md) | Différences sur mobile (800 px de large ou moins) |
+| [foundations.md](foundations.md) | Principes, tokens (couleurs, typographie, espacements, rayons, traits, ombres, dimensions, durée), couleurs de famille, icônes, logo, drapeaux |
+| [components.md](components.md) | Échelle des tailles xs à xl, variantes génériques, inventaire des composants : boutons, champs, menus flottants, pastilles, filtres, bandeaux, cartes, tableaux, infobox, listes d'albums… |
+| [pages.md](pages.md) | Gabarits des pages (accueil, famille, sous-genre, artiste, classement, à propos, 404) et ordre de leurs blocs |
+| [web.md](web.md) | Mise en page sur ordinateur (plus de 800 px de large) |
+| [mobile.md](mobile.md) | Différences sur mobile (800 px de large ou moins) |
 | [Catalogue](https://musica-incognita.github.io/docs/design-system/catalogue.fr.html) | Catalogue visuel : tous les composants dans toutes les tailles (xs à xl) et variantes (généré par `scripts/catalogue.py` lors de la construction ; mise en page : `catalogue.css`) |
-| [findings.fr.md](findings.fr.md) | Écarts relevés pendant l'état des lieux et corrections apportées |
-| [screenshots/](screenshots/) | Captures de référence, web et mobile, thèmes clair et sombre, refaites à chaque version majeure ou mineure (voir ci-dessous) |
+| [findings.md](findings.md) | Écarts relevés pendant l'état des lieux et corrections apportées |
+| [screenshots/](../../design-system/screenshots/) | Captures de référence, web et mobile, thèmes clair et sombre, refaites à chaque version majeure ou mineure (voir ci-dessous) |
 
 ## En bref
 

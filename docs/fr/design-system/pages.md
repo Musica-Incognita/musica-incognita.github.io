@@ -1,12 +1,12 @@
 # Gabarits de pages
 
-*[English](pages.md) · Français*
+*[English](../../design-system/pages.md) · Français*
 
 Chaque adresse a sa page HTML (`/artist/<artiste>/`…, générée depuis le même gabarit, avec son titre et son aperçu de
 lien), mais l'interface est une seule application : le contenu de `<main>` change selon l'adresse, sans recharger.
 Les titres ci-dessous donnent la route interne (`#/…`) ; l'adresse visible est le chemin correspondant : `/family/rock/`, etc. Chaque page se termine par le pied
 de page. Si des filtres sont actifs, le bandeau « Filtres actifs » s'affiche en tête de toutes les pages.
-Chaque page a aussi le bouton « Remonter en haut » (voir [components.fr.md](components.fr.md#boutons)).
+Chaque page a aussi le bouton « Remonter en haut » (voir [components.md](components.md#boutons)).
 
 La couleur de la page (`--fc`, `--fs`, `--f-1` à `--f-4`) est celle de la famille concernée : la famille elle-même, celle du
 sous-genre ou, pour un artiste, celle d'où l'on vient (famille, sous-genre, bloc de la recherche filtrée ou fiche d'un
@@ -21,8 +21,8 @@ d'historique, `state.from`, donc gardée au rechargement et par Précédent / Su
    Au-dessus, à droite (`.fams-h`), « Trier par » (`#homeSort`) : « Famille » (ces colonnes fixes) ou « Artistes », du plus au moins fourni ; à égalité,
    le nombre de sous-genres tranche, puis l'ordre alphabétique. Triées par nombre, les cartes se placent ligne par ligne (`.cols.flat`) : les trois premières sur la première ligne. Le tri est gardé pendant la visite et les cartes dépliées le restent (`homeTiles()`).
 
-Capture : [web-home.png](screenshots/web-home.png), [web-home-dark.png](screenshots/web-home-dark.png), [web-home-by-artists.png](screenshots/web-home-by-artists.png),
-[mobile-home.png](screenshots/mobile-home.png), [mobile-home-collapsed.png](screenshots/mobile-home-collapsed.png).
+Capture : [web-home.png](../../design-system/screenshots/web-home.png), [web-home-dark.png](../../design-system/screenshots/web-home-dark.png), [web-home-by-artists.png](../../design-system/screenshots/web-home-by-artists.png),
+[mobile-home.png](../../design-system/screenshots/mobile-home.png), [mobile-home-collapsed.png](../../design-system/screenshots/mobile-home-collapsed.png).
 
 ## Recherche filtrée (accueil avec filtres)
 1. Titre « Recherche filtrée » et résumé des filtres avec le nombre d'artistes.
@@ -40,7 +40,7 @@ Capture : [web-home.png](screenshots/web-home.png), [web-home-dark.png](screensh
    `--res-orig-w`, `--res-lk-w` ; l'album prend le reste).
 4. Familles entières jusqu'à environ 300 artistes (`RES_STEP` ; 3 ou 4 comptés par sous-genre), puis bouton centré « Afficher la suite (n sous-genres) » (`#resMore`).
 
-Capture : [web-filters.png](screenshots/web-filters.png).
+Capture : [web-filters.png](../../design-system/screenshots/web-filters.png).
 
 ## Famille `#/family/<famille>`
 1. Bandeau `.ph` : fil d'Ariane, nom, « N sous-genres · N artistes · N albums » (albums affichés de ses artistes).
@@ -51,7 +51,7 @@ Capture : [web-filters.png](screenshots/web-filters.png).
    de ligne), badges de classement visibles sur une deuxième ligne `.al-c`.
 5. « Sous-genres » : tableau (sous-genre, période, description, artistes clés).
 
-Capture : [web-family.png](screenshots/web-family.png).
+Capture : [web-family.png](../../design-system/screenshots/web-family.png).
 
 ## Sous-genre `#/subgenre/<sous-genre>`
 1. Bandeau `.ph` : fil d'Ariane, nom, description du sous-genre en sous-titre (`.sub-t`).
@@ -72,7 +72,7 @@ Capture : [web-family.png](screenshots/web-family.png).
 Titres de section `h3.sec` alignés sur le fil d'Ariane (`--crumb-shift`), comme sur la fiche artiste ; contenu aligné
 sur le nom.
 
-Capture : [web-subgenre.png](screenshots/web-subgenre.png), [mobile-subgenre.png](screenshots/mobile-subgenre.png).
+Capture : [web-subgenre.png](../../design-system/screenshots/web-subgenre.png), [mobile-subgenre.png](../../design-system/screenshots/mobile-subgenre.png).
 
 ## Artiste `#/artist/<artiste>`
 1. Bandeau `.ph` : fil d'Ariane (accueil › famille › sous-genre › artiste ; famille et sous-genre d'où l'on vient, comme
@@ -98,8 +98,8 @@ ne pas laisser de grand vide sous la dernière. Titres `h3.sec` alignés sur le 
 aligné sur le nom de l'artiste. L'album prime sur la catégorie : titres de section en `--t-lead`, titres d'albums et
 numéros en `--t-lg` (année en `--t-md`) ; sur mobile, albums en `--t-md` (année en `--t-lead`).
 
-Capture : [web-artist.png](screenshots/web-artist.png), [web-artist-dark.png](screenshots/web-artist-dark.png),
-[mobile-artist.png](screenshots/mobile-artist.png).
+Capture : [web-artist.png](../../design-system/screenshots/web-artist.png), [web-artist-dark.png](../../design-system/screenshots/web-artist-dark.png),
+[mobile-artist.png](../../design-system/screenshots/mobile-artist.png).
 
 ## Classement agrégé `#/ranking`
 1. Bandeau `.ph` : fil d'Ariane, « Classement agrégé des albums », phrase « Les 1 000 albums les plus cités par N
@@ -116,7 +116,7 @@ Capture : [web-artist.png](screenshots/web-artist.png), [web-artist-dark.png](sc
 
 Aucune note ni explication du calcul sur cette page, par choix éditorial.
 
-Capture : [web-ranking.png](screenshots/web-ranking.png), [mobile-ranking.png](screenshots/mobile-ranking.png).
+Capture : [web-ranking.png](../../design-system/screenshots/web-ranking.png), [mobile-ranking.png](../../design-system/screenshots/mobile-ranking.png).
 
 ## Carte du monde `#/map` (`/map/`)
 1. Bandeau `.ph` : fil d'Ariane, « Carte du monde », mode d'emploi (clic, Ctrl + molette ou pincement, glisser, champ « Pays »).
@@ -151,7 +151,7 @@ d'explication du calcul du classement ici non plus.
 2. Paragraphe `p.lead` : adresse de base et chiffres tirés de la base.
 3. Tableaux `table.wt` : adresses (liens vers un exemple de chaque fichier, en `code`), champs principaux.
 4. Exemples en blocs `pre.code` (curl, `fetch`), puis règles en liste (GET seulement, CORS, mise à jour, version,
-   licence, lien vers `docs/api.fr.md`).
+   licence, lien vers `docs/fr/api.md`).
 
 La page est servie sur `/api/`, à côté des fichiers JSON (`_site/api/index.html`, écrite par `pages()`). Lien depuis
 le pied de page (`.foot-nav`).

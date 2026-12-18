@@ -1,8 +1,8 @@
 # Mise en page sur ordinateur (plus de 800 px)
 
-*[English](web.md) · Français*
+*[English](../../design-system/web.md) · Français*
 
-![Accueil sur ordinateur](screenshots/web-home.png)
+![Accueil sur ordinateur](../../design-system/screenshots/web-home.png)
 
 ## Grille générale
 
@@ -43,10 +43,10 @@
 
 ## Contenus
 - **Accueil** : bandeau centré, puis cartes de familles en une, deux ou trois colonnes d'au moins 330 px (`.cols`), écart
-  `--s-4` ; sur deux colonnes, celle du milieu est partagée entre les deux autres (voir `FAM_COLS` dans [foundations.fr.md](foundations.fr.md)).
+  `--s-4` ; sur deux colonnes, celle du milieu est partagée entre les deux autres (voir `FAM_COLS` dans [foundations.md](foundations.md)).
 - **Infobox** : flotte à droite du texte (300 px), le texte et les listes l'entourent.
 - **Tableaux** : vrais tableaux, en-têtes visibles, survol de ligne.
 
 ## Points de rupture
-- 800 px : passage à la mise en page mobile (voir [mobile.fr.md](mobile.fr.md)).
+- 800 px : passage à la mise en page mobile (voir [mobile.md](mobile.md)).
 - Colonnes de l'accueil : selon la largeur du contenu, pas de l'écran (conteneur `.fams`) : deux à partir de 676 px, trois à partir de 1022 px.

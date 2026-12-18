@@ -1,6 +1,6 @@
 # API statique (lecture seule)
 
-*[English](classical-api.md) · Français*
+*[English](../classical-api.md) · Français*
 
 Page de présentation sur le site : `/classical/api/` (`api()` dans `src/classical.js`).
 

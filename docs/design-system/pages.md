@@ -1,6 +1,6 @@
 # Page templates
 
-*English · [Français](pages.fr.md)*
+*English · [Français](../fr/design-system/pages.md)*
 
 Every address has its own HTML page (`/artist/<artist>/`…, generated from the same template, with its title and link
 preview), but the interface is a single application: the content of `<main>` changes with the address, without reloading.

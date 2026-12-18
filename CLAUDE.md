@@ -3,8 +3,8 @@
 Static music discovery site, multilingual (English, Spanish and French today). Usage: README.md; data (seed format,
 conventions, sources, ranking, reports, procedures): `docs/data.md`; interface: `docs/design-system/`;
 languages: `docs/languages.md`; new rankings to look for: `docs/rankings-wanted.md`.
-Keep these documents up to date with the code, **in both languages**: every document exists in English (`X.md`, the
-reference) and in French (`X.fr.md`), except this file and the skills, in English only (see “User preferences”).
+Keep these documents up to date with the code, **in both languages**: every document exists in English (the reference) and in
+French: `docs/X.md` and `docs/fr/X.md` (same tree), `README.md` and `README.fr.md`, `CHANGELOG.md` and `CHANGELOG.fr.md`; except this file and the skills, in English only (see “User preferences”).
 
 ## Pipeline
 
@@ -202,7 +202,7 @@ where the artists come from, supporting files, procedures). Rules not to forget:
 When the user says to release a version (“mets en prod la version…”): follow the `mise-en-prod` skill
 (`.claude/skills/mise-en-prod/SKILL.md`), in full and in order. The request counts as agreement for all of these steps:
 
-1. documentation up to date, in English and in French (`README`, `docs/`: `X.md` and `X.fr.md`), and `CLAUDE.md`;
+1. documentation up to date, in English and in French (`README`, `docs/` and `docs/fr/`), and `CLAUDE.md`;
 2. `CHANGELOG.md` and `CHANGELOG.fr.md`: the version's section dated and complete;
 3. preview images and screenshots retaken (`make.py images`, `make.py captures`), then looked at;
 4. `check.py` with exit code 0, and both sites looked at on desktop and on mobile;
@@ -216,7 +216,7 @@ branch, its tag is moved to its last commit. After the merge, the tag no longer 
 ## User preferences
 
 - **English first**: English is the default language of the site and the reference for the documentation, which also exists
-  in full in French (`X.fr.md`), updated in the same commit (`tests/test_docs.py` checks that both versions exist and have the
+  in full in French (`docs/fr/`, same tree as `docs/`; `README.fr.md` and `CHANGELOG.fr.md` at the root), updated in the same commit (`tests/test_docs.py` checks that both versions exist and have the
   same structure). The rules (this file) and the skills, read by Claude and not by visitors, are in English only.
 - Multilingual interface (English by default, Spanish, French; other languages planned), the site must stay designed for X languages; seeds, code comments and commits in French. No notes and no explanation of the calculation on the aggregate ranking page.
 - **Two sites, one change**: a change made to one site (Musica Incognita or Musica Incognita Classical) is, as far as possible,

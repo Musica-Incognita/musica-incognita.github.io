@@ -1,6 +1,6 @@
 # Musica Incognita Classique
 
-*[English](classical.md) · Français*
+*[English](../classical.md) · Français*
 
 La partie classique de [Musica Incognita](https://musica-incognita.github.io/), servie sous `/classical/` : compositeur → œuvre →
 enregistrements recommandés. Site statique, sans framework, en anglais, espagnol et français. Depuis la version 4, elle fait partie du
@@ -8,7 +8,7 @@ dépôt principal : un seul build, un seul numéro de version, une seule publica
 
 ## Lancer le site
 
-Depuis la racine du dépôt, comme pour le site principal ([README](../README.fr.md#développement)) : `./serve.sh`, puis
+Depuis la racine du dépôt, comme pour le site principal ([README](../../README.fr.md#développement)) : `./serve.sh`, puis
 http://127.0.0.1:8000/classical/. Thème, langue et service d'écoute sont communs aux deux sites.
 
 | Commande (depuis la racine) | Effet |
@@ -19,7 +19,7 @@ http://127.0.0.1:8000/classical/. Thème, langue et service d'écoute sont commu
 
 ## Interface
 
-Mêmes règles d'affichage que le site principal (son système de design : [design-system/](design-system/README.fr.md)), aux couleurs de ce site. Le gabarit des pages
+Mêmes règles d'affichage que le site principal (son système de design : [design-system/](design-system/README.md)), aux couleurs de ce site. Le gabarit des pages
 et le style sont ceux du site principal (`src/index.html`, `src/style.css`) : les couleurs sont des variables sous `:root.classical`, et les composants qui n'existent qu'ici (listes
 d'œuvres, versions, onglets de l'accueil, liste des compositeurs) sont dans ses passages `/*[classical]*/`. Différences voulues : un filet uni, de la couleur de la formation ou bordeaux, remplace le filet multicolore, le dégradé des champs va du bordeaux au beige, les œuvres restent en lignes (pas en fiches) sur mobile.
 
@@ -30,27 +30,27 @@ son icône dans les listes étroites. Les pages sont dans `src/classical.js`, le
 
 Refaites avec celles du site principal, par `python3 scripts/make.py captures` (liste dans `scripts/captures.py`) ; en anglais, sauf la première.
 
-![Accueil de Musica Incognita Classique](screenshots/classical-home-fr.png)
+![Accueil de Musica Incognita Classique](../screenshots/classical-home-fr.png)
 
 Ordinateur :
 
 | Accueil, thème sombre | Formation | Répertoire |
 |---|---|---|
-| ![](screenshots/classical-home-dark.png) | ![](screenshots/classical-family.png) | ![](screenshots/classical-repertoire.png) |
+| ![](../screenshots/classical-home-dark.png) | ![](../screenshots/classical-family.png) | ![](../screenshots/classical-repertoire.png) |
 
 | Œuvre | Compositrice | Liste des compositeurs |
 |---|---|---|
-| ![](screenshots/classical-work.png) | ![](screenshots/classical-composer.png) | ![](screenshots/classical-composers.png) |
+| ![](../screenshots/classical-work.png) | ![](../screenshots/classical-composer.png) | ![](../screenshots/classical-composers.png) |
 
 Mobile :
 
 | Accueil | Filtres | Répertoire | Œuvre |
 |---|---|---|---|
-| ![](screenshots/classical-mobile-home.png) | ![](screenshots/classical-mobile-filter-drawer.png) | ![](screenshots/classical-mobile-repertoire.png) | ![](screenshots/classical-mobile-work.png) |
+| ![](../screenshots/classical-mobile-home.png) | ![](../screenshots/classical-mobile-filter-drawer.png) | ![](../screenshots/classical-mobile-repertoire.png) | ![](../screenshots/classical-mobile-work.png) |
 
 ## API
 
-Les données sont aussi publiées en JSON, en lecture seule : [classical-api.fr.md](classical-api.fr.md).
+Les données sont aussi publiées en JSON, en lecture seule : [classical-api.md](classical-api.md).
 
 ## Données
 
@@ -84,6 +84,6 @@ Wolfgang Amadeus Mozart | Requiem en ré mineur | K. 626 | 1791 | 50 | +
 
 ## Licences
 
-Code : MIT ([LICENSE](../LICENSE)). Contenu éditorial : CC BY 4.0. Polices Archivo, Inter, Righteous et Pinyon Script, et clé de sol du logo
+Code : MIT ([LICENSE](../../LICENSE)). Contenu éditorial : CC BY 4.0. Polices Archivo, Inter, Righteous et Pinyon Script, et clé de sol du logo
 (tirée de Bravura) : SIL OFL 1.1. Drapeaux : Twemoji, CC BY 4.0.
-Détails : [LICENSE-DATA.md](../LICENSE-DATA.md). Fond de carte : Natural Earth, domaine public.
+Détails : [LICENSE-DATA.md](../../LICENSE-DATA.md). Fond de carte : Natural Earth, domaine public.
