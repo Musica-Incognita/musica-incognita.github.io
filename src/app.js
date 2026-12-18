@@ -144,6 +144,7 @@ function passTo(to) {
   Promise.all([played(p, 'to'), back.decode().catch(() => {})]).then(() => played(disc, 'flip')).then(() => { location.href = to; });
 }
 function passEnd() {
+  clearTimeout(window.MI_PASS);  // safety of the start-up (index.html): it must not cut a later passTo()
   const p = $('#pass'), lab = $('.pass-lab', p); if (p.hidden) return;
   const wait = ms => new Promise(ok => setTimeout(ok, ms));
   // the label waits for its font, two seconds at most

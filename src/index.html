@@ -43,9 +43,9 @@ __OGLOCALES__
 <script>try { const t = localStorage.getItem('mi-theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}</script>
 </head>
 <body>
-<!-- from one site to the other (passTo, src/app.js): the same screen covers the page being left, then this one from its first display, until it is ready -->
+<!-- from one site to the other (passTo, src/app.js): the same screen covers the page being left, then this one from its first display, until it is ready; a file that does not load or 15 seconds without an end (MI_PASS) also uncover it -->
 <div class="pass" id="pass" aria-hidden="true" hidden><div class="disc"><img src="/*[main]*//assets/logo.svg/*[/main]*//*[classical]*//classical/assets/logo.svg/*[/classical]*/" alt=""></div><b>Musica Incognita</b>/*[main]*/<span></span>/*[/main]*//*[classical]*/<span class="pass-lab" data-i18n="label"></span>/*[/classical]*/</div>
-<script>try { const t = sessionStorage.getItem('mi-pass'); sessionStorage.removeItem('mi-pass'); if (t) document.getElementById('pass').hidden = false; } catch (e) {}</script>
+<script>try { const t = sessionStorage.getItem('mi-pass'); sessionStorage.removeItem('mi-pass'); if (t) { const p = document.getElementById('pass'); p.hidden = false; window.MI_PASS = setTimeout(() => { p.hidden = true; }, 15000); } } catch (e) {}</script>
 <header>
   <h1><a href="#/" id="brand"><span class="brand-t">Musica Incognita<!--[classical]--> <span class="lab" data-i18n="label"></span><!--[/classical]--></span></a></h1>
   <div class="searchwrap"><svg class="mag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input id="q" role="combobox" aria-expanded="false" aria-controls="sugg" aria-autocomplete="list" data-i18n-aria-label="header.search_label" data-i18n-placeholder="header.search_placeholder" autocomplete="off"><kbd>/</kbd><div id="sugg" role="listbox" tabindex="-1"></div></div>
@@ -121,6 +121,6 @@ __OGLOCALES__
      (assets/i18n/<code>.js), of the database and of the code; MI_BOOT is written by build.py -->
 <script>window.MI_BOOT = /*__BOOT__*/;
 /*__LANGJS__*/
-[MI_BOOT.langs[MI_BOOT.lang].src, MI_BOOT.db, MI_BOOT.app].forEach(src => { const e = document.createElement('script'); e.src = src; e.async = false; document.body.append(e); });</script>
+[MI_BOOT.langs[MI_BOOT.lang].src, MI_BOOT.db, MI_BOOT.app].forEach(src => { const e = document.createElement('script'); e.src = src; e.async = false; e.onerror = () => { document.getElementById('pass').hidden = true; }; document.body.append(e); });</script>
 </body>
 </html>

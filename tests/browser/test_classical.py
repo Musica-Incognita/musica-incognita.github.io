@@ -229,6 +229,37 @@ class App(Base):
         expect(p.locator(".portal.other")).to_be_visible()
         expect(p.locator("#pass")).to_be_hidden()
 
+    def test_transition_screen_never_stays(self):
+        # a file of the page reached does not load, or never answers: the screen goes away all the same
+        root = self.base.removesuffix("/classical")
+        for address in ("/", "/classical/"):
+            for case in ("failed", "pending"):
+                with self.subTest(to=address, case=case):
+                    p = self.open()
+                    p.evaluate("sessionStorage.setItem('mi-pass', 1)")
+                    if case == "pending":
+                        p.clock.install()
+                    held = []
+                    p.route("**/app.js*", lambda r: r.abort() if case == "failed" else held.append(r))
+                    p.goto(root + address, wait_until="commit")
+                    if case == "pending":
+                        expect(p.locator("#pass")).to_be_visible()
+                        p.clock.run_for(14000)
+                        expect(p.locator("#pass")).to_be_visible()
+                        p.clock.run_for(2000)
+                    expect(p.locator("#pass")).to_be_hidden()
+                    self.assertEqual(p.locator(".foot").count(), 0)  # the application did not start: the page was uncovered without it
+                    for r in held:
+                        r.abort()
+
+    def test_safety_of_the_arrival_does_not_cut_a_later_transition(self):
+        p = self.open()
+        p.evaluate("sessionStorage.setItem('mi-pass', 1)")
+        p.reload()
+        expect(p.locator("#pass")).to_be_hidden()
+        p.evaluate("() => { const c = window.clearTimeout; window.cleared = []; window.clearTimeout = i => { cleared.push(i); c(i); }; document.querySelector('#pass').hidden = false; passEnd(); }")
+        self.assertTrue(p.evaluate("!!MI_PASS && cleared.includes(MI_PASS)"))
+
     def test_unknown_address(self):
         for path in ("/work/constructor/", "/constructor/foo/", "/rien/"):
             p = self.open(path)
