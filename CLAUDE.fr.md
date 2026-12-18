@@ -209,7 +209,7 @@ Quand l'utilisateur dit de mettre en prod une version : suivre le skill `mise-en
 1. documentation à jour, en anglais et en français (`README`, `docs/`, `CLAUDE` : `X.md` et `X.fr.md`) ;
 2. `CHANGELOG.md` et `CHANGELOG.fr.md` : section de la version datée et complète ;
 3. images d'aperçu et captures refaites (`make.py images`, `make.py captures`), puis regardées ;
-4. `check.py` en code 0 ;
+4. `check.py` en code 0, et les deux sites regardés sur ordinateur et sur mobile ;
 5. fusion dans `main` (`--no-ff`), tag `vX.Y.0` sur le commit de fusion, poussés ensemble ;
 6. site en ligne vérifié (`scripts/verify_live.py` en code 0) ;
 7. alors seulement, branche de version supprimée, en local et sur GitHub.
@@ -223,4 +223,8 @@ branche, son tag est déplacé sur son dernier commit. Après la fusion, le tag 
   skills ; tout existe aussi en entier en français (`X.fr.md`), mis à jour dans le même commit (`tests/test_docs.py`
   vérifie que les deux versions existent et ont la même structure).
 - Interface multilingue (anglais par défaut, espagnol, français ; d'autres langues prévues), le site doit rester pensé pour X langues ; seeds, commentaires du code et commits en français. Pas de notes ni d'explication de calcul sur la page du classement agrégé.
+- **Deux sites, un même changement** : une modification faite sur un site (Musica Incognita ou Musica Incognita Classique) est, dans la mesure du
+  possible, appliquée et testée aussi sur l'autre, sauf mention explicite de l'utilisateur. Si elle n'y a pas de sens (donnée ou page propre à un seul), le dire.
+- **Quatre cas testés à chaque livraison** (push ou mise en production) : Musica Incognita et Musica Incognita Classique, chacun sur ordinateur (largeur 1400)
+  et sur mobile (largeur 400). Regarder les pages modifiées dans les quatre, en plus de `check.py`.
 - Commits en français, un par changement, après reconstruction.

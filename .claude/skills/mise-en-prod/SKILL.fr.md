@@ -71,7 +71,7 @@ python3 scripts/make.py captures   # docs/design-system/screenshots/ et docs/scr
 
 **Regarder** les captures (outil Read), surtout celles des README : page entière, bonne langue, bon thème, rien de cassé.
 Une page ou une fonction nouvelle mérite sa capture : l'ajouter à `CAPTURES` (`scripts/captures.py`) et au tableau de
-`docs/design-system/README.md` (et `README.fr.md`).
+`docs/design-system/README.md` (et `README.fr.md`) ; celles du site classique sont montrées dans `docs/classical.md` (et `classical.fr.md`).
 
 ## 5. Contrôles
 
@@ -80,7 +80,13 @@ python3 scripts/check.py; echo "code $?"   # vérification complète, jamais --f
 ```
 
 Continuer seulement si le code de sortie est **0** (l'absence de « FAIL » ne suffit pas). Relire aussi
-`data/reports/build-warnings.txt`. Puis committer la préparation, en français, un commit par sujet, et vérifier que
+`data/reports/build-warnings.txt`.
+
+Ensuite tester les **quatre cas** sur le site servi en local : Musica Incognita et Musica Incognita Classique, chacun sur ordinateur (largeur 1400)
+et sur mobile (largeur 400). Dans chacun, ouvrir l'accueil et chaque page que la version modifie, et les regarder. Un changement présent sur un
+seul des deux sites doit être voulu.
+
+Puis committer la préparation, en français, un commit par sujet, et vérifier que
 `git status --short` est vide.
 
 ## 6. Fusion, tag, publication

@@ -207,7 +207,7 @@ When the user says to release a version (“mets en prod la version…”): foll
 1. documentation up to date, in English and in French (`README`, `docs/`, `CLAUDE`: `X.md` and `X.fr.md`);
 2. `CHANGELOG.md` and `CHANGELOG.fr.md`: the version's section dated and complete;
 3. preview images and screenshots retaken (`make.py images`, `make.py captures`), then looked at;
-4. `check.py` with exit code 0;
+4. `check.py` with exit code 0, and both sites looked at on desktop and on mobile;
 5. merge into `main` (`--no-ff`), `vX.Y.0` tag on the merge commit, pushed together;
 6. online site verified (`scripts/verify_live.py` with exit code 0);
 7. only then, version branch deleted, locally and on GitHub.
@@ -221,4 +221,8 @@ branch, its tag is moved to its last commit. After the merge, the tag no longer 
   skills; all of it also exists in full in French (`X.fr.md`), updated in the same commit (`tests/test_docs.py` checks that
   both versions exist and have the same structure).
 - Multilingual interface (English by default, Spanish, French; other languages planned), the site must stay designed for X languages; seeds, code comments and commits in French. No notes and no explanation of the calculation on the aggregate ranking page.
+- **Two sites, one change**: a change made to one site (Musica Incognita or Musica Incognita Classical) is, as far as possible,
+  applied to and tested on the other one too, unless the user explicitly says otherwise. If it makes no sense there (data or page that only one has), say so.
+- **Four cases tested for every delivery** (push or release): Musica Incognita and Musica Incognita Classical, each on desktop (width 1400)
+  and on mobile (width 400). Look at the changed pages in all four, on top of `check.py`.
 - Commits in French, one per change, after a rebuild.

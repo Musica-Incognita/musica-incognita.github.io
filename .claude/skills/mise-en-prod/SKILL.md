@@ -71,7 +71,7 @@ python3 scripts/make.py captures   # docs/design-system/screenshots/ and docs/sc
 
 **Look at** the screenshots (Read tool), especially those of the READMEs: whole page, right language, right theme, nothing
 broken. A new page or feature deserves its own screenshot: add it to `CAPTURES` (`scripts/captures.py`) and to the table
-in `docs/design-system/README.md` (and `README.fr.md`).
+in `docs/design-system/README.md` (and `README.fr.md`); those of the classical site are shown in `docs/classical.md` (and `classical.fr.md`).
 
 ## 5. Checks
 
@@ -80,7 +80,13 @@ python3 scripts/check.py; echo "code $?"   # complete check, never --fast; about
 ```
 
 Continue only if the exit code is **0** (the absence of “FAIL” is not enough). Also read
-`data/reports/build-warnings.txt`. Then commit the preparation, in French, one commit per subject, and check that
+`data/reports/build-warnings.txt`.
+
+Then test the **four cases** on the site served locally: Musica Incognita and Musica Incognita Classical, each on desktop (width 1400)
+and on mobile (width 400). In each one, open the home page and every page the version changes, and look at them. A change present on one
+site only must be intended.
+
+Then commit the preparation, in French, one commit per subject, and check that
 `git status --short` is empty.
 
 ## 6. Merge, tag, publication

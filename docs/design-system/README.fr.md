@@ -49,7 +49,7 @@ Ce dossier décrit le design system du site. Il est né d'un état des lieux (d�
 ## Captures
 
 Refaites à chaque version majeure ou mineure (2.5 → 2.6, 2.x → 3.0), pas à chaque version de build (2.5.1 → 2.5.2),
-par `python3 scripts/make.py captures` (liste dans `scripts/captures.py`), sur le site servi en local, en anglais sauf l'accueil du README français, sans
+par `python3 scripts/make.py captures` (liste dans `scripts/captures.py`), sur le site servi en local, en anglais sauf les accueils montrés dans les documents en français, sans
 défilement :
 
 | Fichier | Adresse | Taille | Thème |
@@ -66,3 +66,7 @@ défilement :
 | `mobile-home-collapsed.png` | `/`, bandeau replié | 400 × 1000 | clair |
 | `web-settings.png` | `/`, tiroir « Paramètres » ouvert | 1400 × 1000 | clair |
 | `docs/screenshots/home-en.png`, `home-fr.png` (les deux README) | `/?lang=en`, `/?lang=fr` | 1400 × 1100 | clair |
+| `docs/screenshots/classical-home-en.png`, `classical-home-fr.png`, `classical-home-dark.png` | `/classical/` | 1400 × 1100 | clair, sombre |
+| `docs/screenshots/classical-family.png` | `/classical/family/opera/` | 1400 × 1100 | clair |
+| `docs/screenshots/classical-repertoire.png`, `classical-work.png`, `classical-composer.png`, `classical-composers.png` | Trio romantique, *Requiem* de Mozart, Clara Schumann, `/classical/composers/` | 1400 × 1000 | clair |
+| `docs/screenshots/classical-mobile-home.png`, `classical-mobile-repertoire.png`, `classical-mobile-work.png`, `classical-mobile-filter-drawer.png` | mêmes pages, et bouton Filtres ouvert | 400 × 1000 | clair |

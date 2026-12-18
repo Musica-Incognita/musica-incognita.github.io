@@ -1,5 +1,6 @@
 #!/usr/bin/env python3
-"""Refait les captures de la documentation : docs/design-system/screenshots/ et docs/screenshots/ (accueil des deux README).
+"""Refait les captures de la documentation : docs/design-system/screenshots/ et docs/screenshots/ (accueil des deux README,
+site classique pour docs/classical.md).
 
 À lancer à chaque version majeure ou mineure, site construit (python3 scripts/make.py captures le construit d'abord).
 Pages, tailles et thèmes : liste CAPTURES, décrite dans docs/design-system/README.md. Le site est servi en local comme
@@ -15,6 +16,8 @@ ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 REF = "design-system/screenshots/"
 HOME, GENRE, ARTIST, RANKING = "/", "/subgenre/british-invasion/", "/artist/the-beatles/", "/ranking/"
+CLA, CLASSICAL = "screenshots/classical-", "/classical/"
+REPERTOIRE, WORK = CLASSICAL + "repertoire/romantic-piano-trio/", CLASSICAL + "work/wolfgang-amadeus-mozart-requiem-in-d-minor/"
 
 # fichier (sous docs/), adresse, largeur, hauteur, thème, élément à cliquer avant la capture
 CAPTURES = [
@@ -36,6 +39,19 @@ CAPTURES = [
     (REF + "web-settings.png", HOME, 1400, 1000, "light", "#settings"),
     ("screenshots/home-en.png", "/?lang=en", 1400, 1100, "light", None),
     ("screenshots/home-fr.png", "/?lang=fr", 1400, 1100, "light", None),
+    # site classique : mêmes tailles, ordinateur et mobile
+    (CLA + "home-en.png", CLASSICAL + "?lang=en", 1400, 1100, "light", None),
+    (CLA + "home-fr.png", CLASSICAL + "?lang=fr", 1400, 1100, "light", None),
+    (CLA + "home-dark.png", CLASSICAL, 1400, 1100, "dark", None),
+    (CLA + "family.png", CLASSICAL + "family/opera/", 1400, 1100, "light", None),
+    (CLA + "repertoire.png", REPERTOIRE, 1400, 1000, "light", None),
+    (CLA + "work.png", WORK, 1400, 1000, "light", None),
+    (CLA + "composer.png", CLASSICAL + "composer/clara-schumann/", 1400, 1000, "light", None),
+    (CLA + "composers.png", CLASSICAL + "composers/", 1400, 1000, "light", None),
+    (CLA + "mobile-home.png", CLASSICAL, 400, 1000, "light", None),
+    (CLA + "mobile-repertoire.png", REPERTOIRE, 400, 1000, "light", None),
+    (CLA + "mobile-work.png", WORK, 400, 1000, "light", None),
+    (CLA + "mobile-filter-drawer.png", CLASSICAL, 400, 1000, "light", "#menu"),
 ]
 
 

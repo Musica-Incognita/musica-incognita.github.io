@@ -13,7 +13,7 @@ change is made in both (checked by `tests/test_docs.py`).
 | [languages.md](languages.md) | Site languages: files, interface texts, loading, adding a language |
 | [rankings-wanted.md](rankings-wanted.md) | Rankings: coverage by family, leads, rejected lists |
 | [design-system/](design-system/) | Interface: foundations (tokens, family colours, typography), components and size scale, page templates, desktop and mobile, findings; [online catalogue](https://musica-incognita.github.io/docs/design-system/catalogue.html) |
-| [screenshots/](screenshots/) | Screenshots used by the READMEs |
+| [screenshots/](screenshots/) | Screenshots used by the READMEs and by the classical site's page |
 
 The commands are gathered in `scripts/make.py` (`site`, `check`, `serve`, `images`, `captures`, `data`, `all`); the licenses
 are in [LICENSE](../LICENSE) (code) and [LICENSE-DATA.md](../LICENSE-DATA.md) (editorial content).

@@ -49,8 +49,8 @@ inconsistencies found were then fixed (see [findings.md](findings.md)) and the d
 ## Screenshots
 
 Retaken for every major or minor version (2.5 → 2.6, 2.x → 3.0), not for every build version (2.5.1 → 2.5.2),
-with `python3 scripts/make.py captures` (list in `scripts/captures.py`), on the site served locally, in English except the French README's
-home page, without scrolling:
+with `python3 scripts/make.py captures` (list in `scripts/captures.py`), on the site served locally, in English except the home pages shown in the French
+documents, without scrolling:
 
 | File | Address | Size | Theme |
 |---|---|---|---|
@@ -66,3 +66,7 @@ home page, without scrolling:
 | `mobile-home-collapsed.png` | `/`, band collapsed | 400 × 1000 | light |
 | `web-settings.png` | `/`, “Settings” drawer open | 1400 × 1000 | light |
 | `docs/screenshots/home-en.png`, `home-fr.png` (the two READMEs) | `/?lang=en`, `/?lang=fr` | 1400 × 1100 | light |
+| `docs/screenshots/classical-home-en.png`, `classical-home-fr.png`, `classical-home-dark.png` | `/classical/` | 1400 × 1100 | light, dark |
+| `docs/screenshots/classical-family.png` | `/classical/family/opera/` | 1400 × 1100 | light |
+| `docs/screenshots/classical-repertoire.png`, `classical-work.png`, `classical-composer.png`, `classical-composers.png` | Romantic piano trio, Mozart's *Requiem*, Clara Schumann, `/classical/composers/` | 1400 × 1000 | light |
+| `docs/screenshots/classical-mobile-home.png`, `classical-mobile-repertoire.png`, `classical-mobile-work.png`, `classical-mobile-filter-drawer.png` | same pages, and Filters button open | 400 × 1000 | light |

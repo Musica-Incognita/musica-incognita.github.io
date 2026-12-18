@@ -13,7 +13,7 @@ changement se fait dans les deux (contrôlé par `tests/test_docs.py`).
 | [languages.fr.md](languages.fr.md) | Langues du site : fichiers, textes de l'interface, chargement, ajout d'une langue |
 | [rankings-wanted.fr.md](rankings-wanted.fr.md) | Classements : couverture par famille, pistes, listes écartées |
 | [design-system/](design-system/README.fr.md) | Interface : fondations (tokens, couleurs de famille, typographie), composants et échelle de tailles, gabarits de pages, web et mobile, constats ; [catalogue en ligne](https://musica-incognita.github.io/docs/design-system/catalogue.fr.html) |
-| [screenshots/](screenshots/) | Captures utilisées par les README |
+| [screenshots/](screenshots/) | Captures utilisées par les README et par la page du site classique |
 
 Les commandes sont réunies dans `scripts/make.py` (`site`, `check`, `serve`, `images`, `captures`, `data`, `all`) ; les licences
 dans [LICENSE](../LICENSE) (code) et [LICENSE-DATA.md](../LICENSE-DATA.md) (contenu éditorial).
