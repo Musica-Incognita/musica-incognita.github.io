@@ -7,6 +7,8 @@ chiffre compte les commits publiés depuis ce tag (voir les paramètres du site)
 
 ## Non publié : 4.0.0 (branche v4)
 
+Une grosse version : le site de musique classique arrive, et en coulisses tout le code est réorganisé et passe en anglais.
+
 - Le site de musique classique rejoint Musica Incognita, sous `/classical/` : compositeurs, œuvres et enregistrements recommandés, par formation et par époque. Un seul numéro de version pour les deux sites.
 - Le site principal n'a plus de famille « Musique classique » : ses compositeurs, ses interprètes et leurs œuvres sont sur le site classique, avec ceux de « Musique sacrée & polyphonie » et quelques contemporains (Cage, Pärt, Adams…). « Classique moderne, Expérimental & BO » devient « Expérimental & BO » et change d'adresse. 22 familles au lieu de 23.
 - Classique : une adresse inconnue ne donne plus de page blanche, « née en » pour les compositrices, années approximatives signalées dans l'aperçu des liens, et le retour en arrière rend une recherche filtrée comme on l'a trouvée.
@@ -15,6 +17,7 @@ chiffre compte les commits publiés depuis ce tag (voir les paramètres du site)
 - Site principal : plus de blanc ni de noir purs. Le fond clair est un gris très pâle (`#eeeeee`), et les autres couleurs claires sont un peu plus foncées pour rester aussi lisibles.
 - Recherche, sur les deux sites : « altin gun » trouve Altın Gün, « lindstrom » trouve Lindstrøm (lettres ı, ø, ł, đ, ð).
 - Classique : 22 répertoires de plus (Opéra russe, Polyphonie anglaise, Réforme de Gluck, Orchestre américain, Concerto pour violoncelle romantique…), soit 92, environ 600 œuvres et 265 compositeurs et compositrices.
+- Technique, sans effet sur les sites : les deux partagent un seul gabarit, une seule feuille de style et une seule application ; fichiers, code, commentaires, tests et messages des scripts sont tous en anglais. La documentation reste dans les deux langues, le français désormais dans `docs/fr/`. Pour vérifier tous les albums avec MusicBrainz, `MB_SCOPE=tout` devient `MB_SCOPE=all`.
 
 ## 3.5.x (publiée en continu depuis le 2026-12-16)
 

@@ -68,7 +68,7 @@ python3 scripts/make.py screenshots   # docs/design-system/screenshots/ and docs
 ```
 
 **Look at** the screenshots (Read tool), especially those of the READMEs: whole page, right language, right theme, nothing
-broken. A new page or feature deserves its own screenshot: add it to `CAPTURES` (`scripts/screenshots.py`) and to the table
+broken. A new page or feature deserves its own screenshot: add it to `SCREENSHOTS` (`scripts/screenshots.py`) and to the table
 in `docs/design-system/README.md` (and its version in `docs/fr/`); those of the classical site are shown in `docs/classical.md` (same).
 
 ## 5. Checks
@@ -84,7 +84,7 @@ Then test the **four cases** on the site served locally: Musica Incognita and Mu
 and on mobile (width 400). In each one, open the home page and every page the version changes, and look at them. A change present on one
 site only must be intended.
 
-Then commit the preparation, in French, one commit per subject, and check that
+Then commit the preparation, in English, one commit per subject, and check that
 `git status --short` is empty.
 
 ## 6. Merge, tag, publication
@@ -92,9 +92,9 @@ Then commit the preparation, in French, one commit per subject, and check that
 ```sh
 git push origin B
 git switch main && git pull --ff-only origin main
-git merge --no-ff B -m "Version X.Y.0 : <one-line summary, in French>" -m "<short list of changes, and attribution lines>"
+git merge --no-ff B -m "Version X.Y.0: <one-line summary, in English>" -m "<short list of changes, and attribution lines>"
 git diff --stat B                                    # empty: main has exactly the checked content
-git tag -f -a V -m "Version X.Y.0 : <same summary>"  # on the merge commit
+git tag -f -a V -m "Version X.Y.0: <same summary>"  # on the merge commit
 git describe --tags --long --match 'v[0-9]*'         # vX.Y.0-0-g…
 git push --atomic origin main +refs/tags/V           # together: the build reads the tag to display the version
 ```

@@ -69,11 +69,11 @@ French: `docs/X.md` and `docs/fr/X.md` (same tree), `README.md` and `README.fr.m
   (id set by hand, or `null`) in `data/overrides.json`; `[groupe]` / `[solo]` in the seeds take precedence over MusicBrainz's
   type. ListenBrainz is not used (token required, the user's choice): do not suggest it. Run it in the background; it is incremental.
   `mbdisc` counts each artist's studio albums (`data/cache/raw/mb_disc.json`, run on every artist
-  with the user's agreement, `MB_SCOPE=tout` for this stage; finished on 2026-12-10: every identified artist is counted; incremental runs for new ones): `build.py` shows 1 album if the discography has 3 or fewer, 2 for 4 to 6,
+  with the user's agreement, `MB_SCOPE=all` for this stage; finished on 2026-12-10: every identified artist is counted; incremental runs for new ones): `build.py` shows 1 album if the discography has 3 or fewer, 2 for 4 to 6,
   3 beyond that or if it is unknown; with 2 or more ranked albums, the ranked albums come first (up to `MAX_ALBUMS`).
   Albums in the aggregate ranking are always kept, even beyond that (`check.py` verifies it).
   By the user's choice, the checking of discographies is limited to niche scenes (`RISKY_SUBS`):
-  do not use `MB_SCOPE=tout` without asking.
+  do not use `MB_SCOPE=all` without asking.
 
 ## Data conventions
 
@@ -218,9 +218,12 @@ branch, its tag is moved to its last commit. After the merge, the tag no longer 
 - **English first**: English is the default language of the site and the reference for the documentation, which also exists
   in full in French (`docs/fr/`, same tree as `docs/`; `README.fr.md` and `CHANGELOG.fr.md` at the root), updated in the same commit (`tests/test_docs.py` checks that both versions exist and have the
   same structure). The rules (this file) and the skills, read by Claude and not by visitors, are in English only.
-- Multilingual interface (English by default, Spanish, French; other languages planned), the site must stay designed for X languages; seeds, code comments and commits in French. No notes and no explanation of the calculation on the aggregate ranking page.
+- **Code in English**: file and folder names, comments, docstrings, names of functions, classes and variables, tests, messages printed by the
+  scripts, commit and tag messages (`tests/test_english.py` flags French coming back). French stays in the content: seeds (language of the names and descriptions) and their
+  syntax (`[groupe]`, `compil`, `BO`…), notes in `data/`, translations, French documentation. Commits from before 4.0.0 stay in French.
+- Multilingual interface (English by default, Spanish, French; other languages planned), the site must stay designed for X languages. No notes and no explanation of the calculation on the aggregate ranking page.
 - **Two sites, one change**: a change made to one site (Musica Incognita or Musica Incognita Classical) is, as far as possible,
   applied to and tested on the other one too, unless the user explicitly says otherwise. If it makes no sense there (data or page that only one has), say so.
 - **Four cases tested for every delivery** (push or release): Musica Incognita and Musica Incognita Classical, each on desktop (width 1400)
   and on mobile (width 400). Look at the changed pages in all four, on top of `check.py`.
-- Commits in French, one per change, after a rebuild.
+- Commits in English, one per change, after a rebuild.
