@@ -184,7 +184,7 @@ class App(Base):
                         p.goto(root + "/?lang=fr")
                     p.emulate_media(color_scheme=theme, reduced_motion=motion)
                     seen = []
-                    p.route(lambda u: u == root + address, lambda r: (seen.append(1), r.fulfill(status=204)))
+                    p.route(lambda u: u == root + address + "?lang=fr", lambda r: (seen.append(1), r.fulfill(status=204)))
                     # background of the screen recorded at every frame: it starts from this site's and ends on the other's
                     p.evaluate("""() => { window.backgrounds = []; const t0 = performance.now(), f = () => { const e = document.querySelector('#pass.to');
                       if (e) { const c = getComputedStyle(e).backgroundColor; if (backgrounds.at(-1) !== c) backgrounds.push(c); } if (performance.now() - t0 < 4000) requestAnimationFrame(f); }; f(); }""")
@@ -228,6 +228,21 @@ class App(Base):
         p.go_back()  # the page left is found again without its screen
         expect(p.locator(".portal.other")).to_be_visible()
         expect(p.locator("#pass")).to_be_hidden()
+
+    def test_language_of_the_address_follows_to_the_other_site(self):
+        # browser in English, link shared in French: the other site stays in French; without ?lang=, the address stays bare
+        root = self.base.removesuffix("/classical")
+        for query, lang in (("?lang=fr", "fr"), ("", "en")):
+            for page, address in (("/", "/classical/"), ("/classical/", "/")):
+                for click in (".portal.other", "#othersite"):
+                    with self.subTest(query=query, to=address, click=click):
+                        p = self.open("/", locale="en-US")
+                        p.goto(root + page + query)
+                        if click == "#othersite":
+                            p.click("#settings")
+                        p.locator(click).click()
+                        p.wait_for_url(root + address + query)
+                        expect(p.locator("html")).to_have_attribute("lang", lang)
 
     def test_transition_screen_never_stays(self):
         # a file of the page reached does not load, or never answers: the screen goes away all the same

@@ -141,7 +141,7 @@ function passTo(to) {
   // page shown again as it was by Back, or other site that cannot be reached: the screen goes away
   const late = setTimeout(() => { undo(); try { sessionStorage.removeItem('mi-pass'); } catch (e) { /* storage blocked */ } }, 15000);
   addEventListener('pageshow', e => { if (e.persisted) undo(); }, { once: true });
-  Promise.all([played(p, 'to'), back.decode().catch(() => {})]).then(() => played(disc, 'flip')).then(() => { location.href = to; });
+  Promise.all([played(p, 'to'), back.decode().catch(() => {})]).then(() => played(disc, 'flip')).then(() => { location.href = to + (inLang() ? '?lang=' + LANG : ''); });
 }
 function passEnd() {
   clearTimeout(window.MI_PASS);  // safety of the start-up (index.html): it must not cut a later passTo()
@@ -163,9 +163,10 @@ function readFilters() {
 }
 const nFilters = () => Object.values(st).reduce((n, v) => n + v.length, 0), anyFilter = () => nFilters() > 0;
 const resetFilters = () => { for (const k in st) st[k] = Array.isArray(st[k]) ? [] : ''; resetLimits(); };
-// ?lang= stays in the address if it was there (link shared in one language), up to date if the language changes
+// ?lang= stays in the address if it was there (link shared in one language), up to date if the language changes; also towards the other site (passTo)
+const inLang = () => new URLSearchParams(location.search).has('lang');
 function saveUrl() {
-  const u = new URLSearchParams(); if (new URLSearchParams(location.search).has('lang')) u.set('lang', LANG);
+  const u = new URLSearchParams(); if (inLang()) u.set('lang', LANG);
   for (const k in st) { const v = Array.isArray(st[k]) ? st[k].join(',') : st[k]; if (v) u.set(k, v); }
   if (!isClassical && chartPage && route() === '#/ranking') u.set('page', chartPage + 1);
   // commas kept as they are (comp=f,fx rather than comp=f%2Cfx): readable shared links
