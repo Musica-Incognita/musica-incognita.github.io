@@ -18,6 +18,7 @@ Une grosse version : le site de musique classique arrive, et en coulisses tout l
 - Recherche, sur les deux sites : « altin gun » trouve Altın Gün, « lindstrom » trouve Lindstrøm (lettres ı, ø, ł, đ, ð).
 - Classique : 22 répertoires de plus (Opéra russe, Polyphonie anglaise, Réforme de Gluck, Orchestre américain, Concerto pour violoncelle romantique…), soit 92, environ 600 œuvres et 265 compositeurs et compositrices.
 - Classement des albums : chaque album appartient maintenant à un artiste du site et figure sur sa fiche. *Saturday Night Fever*, qui y était deux fois, est 78e, sous Bee Gees ; trois compilations collectives en sortent (*The Indestructible Beat of Soweto*, *Dirty Dancing*, *Grease*).
+- Plus rapide : les pages d'accueil téléchargent 70 à 105 Ko de moins (polices), et le classement des albums s'affiche environ deux fois plus vite sur mobile.
 - Technique, sans effet sur les sites : les deux partagent un seul gabarit, une seule feuille de style et une seule application ; fichiers, code, commentaires, tests et messages des scripts sont tous en anglais. La documentation reste dans les deux langues, le français désormais dans `docs/fr/`. Pour vérifier tous les albums avec MusicBrainz, `MB_SCOPE=tout` devient `MB_SCOPE=all`.
 
 ## 3.5.x (publiée en continu depuis le 2026-12-16)

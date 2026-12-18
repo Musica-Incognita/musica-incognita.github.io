@@ -19,6 +19,21 @@ class Languages(PageTest):
         expect(p.locator("#rank")).to_contain_text("Album ranking")
         self.assertEqual([re.search(r"i18n/(\w+)\.js", u).group(1) for u in seen], ["fr", "en"])
 
+    def test_home_pages_do_not_load_the_complete_fonts(self):
+        # regression: 85 KB for the “ō” of kankyō. If this fails because of a new letter: scripts/fonts.py
+        p, seen = self.page, []
+        p.on("request", lambda r: seen.append(r.url.split("/")[-1]) if ".woff2" in r.url else None)
+        for path in ("/", "/classical/"):
+            for lang in ("en", "es", "fr"):
+                with self.subTest(path=path, lang=lang):
+                    self.open(f"{path}?lang={lang}")
+                    p.evaluate("document.fonts.ready.then(() => 1)")
+                    self.assertEqual([f for f in seen if "latin-ext" in f], [])
+        self.assertIn("inter-letters.woff2", seen)
+        # a letter that the small font does not have still comes from the complete one
+        with p.expect_request("**/*-latin-ext.woff2"):
+            p.evaluate("document.querySelector('#main h2, #main p').append('ŵ')")
+
     def test_last_language_requested(self):
         # slow Spanish file: ES then FR leaves the page in French
         p = self.page

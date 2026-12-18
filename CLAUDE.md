@@ -141,7 +141,8 @@ where the artists come from, supporting files, procedures). Rules not to forget:
 - Archivo and Inter fonts self-hosted, plus Righteous for the site name only (`--brand-font`, reduced to the letters
   of “Musica Incognita”: download again with `text=` if the name changes) (`src/static/assets/fonts/*.woff2`, `@font-face` at the top of `src/style.css`,
   OFL license): no Google Fonts and no other request to a third party. An extra weight or alphabet is
-  downloaded from the Google Fonts API (CSS2, generic user agent) and added to the `@font-face` rules.
+  downloaded from the Google Fonts API (CSS2, generic user agent) and added to the `@font-face` rules. `*-letters.woff2`: the few extended
+  Latin letters that the sites use, drawn from the complete files by `scripts/fonts.py` (to be run again if `test_languages.py` asks for it); each letter is announced by one file only.
 - Version number x.y.z in the “Settings” drawer (`#setver`), computed by `site_version()`
   in `build.py` (`stats.version`): x.y = last git tag `vX.Y.0` (v1.0.0 = move to GitHub Pages), z = commits
   since that tag. x or y only increases by merging a version branch into `main`, with an annotated `vX.Y.0` tag
