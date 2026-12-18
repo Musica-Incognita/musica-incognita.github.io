@@ -167,7 +167,7 @@ class Interface(PageTest):
         # numéro de version, et « À propos » qui ferme le menu en changeant de page
         btn.click()
         expect(p.locator("#setver")).to_have_text(re.compile(r"^Version \d+\.\d+\.\d+$"))
-        p.click("#setmenu a")
+        p.click("#setmenu a[href='/about/']")
         expect(p).to_have_url(re.compile(r"/about/"))
         expect(menu).to_be_hidden()
         # au clavier : Entrée l'ouvre et met le focus sur « Fermer », puis Tab sur les réglages

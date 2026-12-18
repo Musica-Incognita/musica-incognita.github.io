@@ -80,7 +80,7 @@ class Mobile(PageTest):
         expect(menu).to_be_hidden()
         self.assertFalse(self.inert(".layout"))
         btn.click()
-        p.click("#setmenu a")
+        p.click("#setmenu a[href='/about/']")
         expect(p).to_have_url(re.compile(r"/about/"))
         expect(menu).to_be_hidden()
         self.assertFalse(self.inert(".layout"))

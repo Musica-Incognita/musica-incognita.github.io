@@ -130,7 +130,7 @@ and of menu options and `ol.al` rows (`--item-p`: `--s-1` / `--s-2` by default /
 - At the top, `.drawer-top`: “Settings” and a “Close” button. Then one `.setrow` per setting: label in Inter 500 `--t-sm` above its control, which
   takes the full width, in `--control-h`: theme, language (segmented controls `.lsw`), listening service (`select.field` list: “Ask each time” or a
   service), home page band (expanded or collapsed). The buttons of a segmented control share its width equally: the selected pill never changes size.
-- At the bottom, `.setfoot` under a `--line` rule: “About” link and version number (`--mut`), `--t-ui`.
+- At the bottom, `.setfoot` under a `--line` rule: link to the other site (`#othersite`, on its own line, with the transition screen), then “About” link and version number (`--mut`), `--t-ui`.
 - Stays open after a choice (closed when following “About”); closed by “Close”, Escape or the scrim, focus returned to the button. While it is open, the
   rest of the page is out of reach (`inert`); the focus goes to “Close”. Outside the header in the HTML (it would otherwise stay under the scrim).
 
@@ -260,7 +260,7 @@ Variants:
   its number of artists in a `<small>`, from the most to the fewest artists, then in alphabetical order (`bySize()`).
 - Clipped to three lines (`.clip`, `--tile-lines`) with “Show all”; the card grows without changing column.
 - **Tile of the other site** `.portal.other`, always the last one (`otherTile()` in `src/app.js`): same format, in its own colour: beige with dark `--ink` text for the classical site (its burgundy would look too much like the hard rock one), slate for the main site; one sentence and “Go to the … site →” as its body. A single link, over the whole tile, to the other site's home page: none to its families, so that nobody changes site without noticing. Its figures come from `build.py` (`PACK.other`).
-- **Transition screen** `.pass`: a click on this tile covers the page with the other site's background (`--pass-to`), its logo (`--pass-logo`), “Musica Incognita” and a moving bar; below the name, the title of the tile towards the main site, or the handwritten “Classical” label (`.pass-lab`), written from left to right on reaching the classical site; the page reached opens under the same screen (`mi-pass` in `sessionStorage`), which fades out 0.7 s after the page is ready and the label written. No animation if the system asks for none. No screen when arriving any other way.
+- **Transition screen** `.pass`: a click on this tile, or on the link in the “Settings” drawer, covers the page with the other site's background (`--pass-to`), its logo (`--pass-logo`), “Musica Incognita” and a moving bar; below the name, the title of the tile towards the main site, or the handwritten “Classical” label (`.pass-lab`), written from left to right on reaching the classical site; the page reached opens under the same screen (`mi-pass` in `sessionStorage`), which fades out 0.7 s after the page is ready and the label written. No animation if the system asks for none. No screen when arriving any other way.
 
 ## Clipped block `.clip`
 - Height limited to two lines, three in a family card (`--clip-lines`, `--clip`), content hidden beyond that; `.open` or `.fits` (short content) removes the limit.

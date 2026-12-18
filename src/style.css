@@ -348,8 +348,9 @@ body:is(.nav,.set) #ov{display:block}
    choisie garde donc sa taille ; 16 px dans la liste : pas de zoom automatique d'iOS */
 .setrow :is(.lsw,select){--c-h:var(--control-h);--c-fs:var(--t-lead);--c-fs2:var(--t-ui);width:100%}
 .setrow .lsw button{flex:1 1 0;min-width:0;padding-inline:var(--s-1)}
-.setfoot{display:flex;justify-content:space-between;gap:var(--s-4);margin-top:auto;padding-top:var(--s-3);border-top:var(--bw) solid var(--line);font-size:var(--t-ui)}
+.setfoot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--s-3) var(--s-4);margin-top:auto;padding-top:var(--s-3);border-top:var(--bw) solid var(--line);font-size:var(--t-ui)}
 .setfoot span{color:var(--mut)}
+#othersite{flex:0 0 100%}  /* lien vers l'autre site, sur sa ligne */
 #sugg a,.ms .dd label,.ms .dd .none{padding:var(--item-p,var(--s-2));border-radius:var(--r-sm);color:var(--fg);font-size:var(--t-ui)}
 #sugg a{display:block}
 /* suggestions en trois groupes titrés, séparés d'un filet : familles (800), sous-genres (600, <b>), artistes (400) */

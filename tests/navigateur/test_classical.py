@@ -93,6 +93,21 @@ class App(Base):
             p.wait_for_url(re.compile(re.escape(racine + adresse) + r"(\?.*)?$"))
             expect(p.locator(".portal").first).to_be_visible()
 
+    def test_lien_vers_l_autre_site_dans_les_parametres(self):
+        # de n'importe quelle page, par le même écran de passage
+        p = self.open("/composers/?lang=fr")
+        racine = self.base.removesuffix("/classical")
+        for texte, adresse in (("Aller au site principal →", "/"), ("Aller au site classique →", "/classical/")):
+            p.click("#settings")
+            lien = p.locator("#othersite")
+            expect(lien).to_have_text(texte)
+            expect(lien).to_have_attribute("href", adresse)
+            lien.click()
+            p.wait_for_url(re.compile(re.escape(racine + adresse) + r"(\?.*)?$"))
+            expect(p.locator("#pass")).to_be_visible()
+            expect(p.locator("#pass")).to_be_hidden()
+            expect(p.locator("#setmenu")).to_be_hidden()
+
     def test_ecran_de_passage_entre_les_deux_sites(self):
         p = self.open("/?lang=fr")
         expect(p.locator("#pass")).to_be_hidden()  # arrivée directe : pas d'écran
@@ -227,7 +242,7 @@ class App(Base):
             expect(p.locator(".hero h2")).to_be_hidden()
             p.click("#settings")
             expect(p.locator("#setver")).to_have_text(re.compile(r"^Version \d+\.\d+\.\d+$"))
-            p.click(".setfoot a")
+            p.click(".setfoot a[href$='/about/']")
             expect(p.locator(".ph h2")).to_have_text("À propos")
             expect(p.locator("#setmenu")).to_be_hidden()
             self.assertFalse(p.evaluate("document.querySelector('header').inert"))

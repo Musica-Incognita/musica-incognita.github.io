@@ -126,7 +126,7 @@ const OTHER_ICO = isClassical ? '<circle cx="12" cy="12" r="9.5"/><circle cx="12
 function otherTile() {
   const [a, b] = PACK.other.map(n => num(n));
   return `<div class="portal other"><h4><a href="${isClassical ? '/' : '/classical/'}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${OTHER_ICO}</svg><b>${T('home.other')}</b><span>${T('home.other_figures', { a, b })}</span></a></h4>
-    <p>${T('home.other_text')}</p><p class="go" aria-hidden="true">${T('home.other_go')} →</p></div>`;
+    <p>${T('home.other_text')}</p><p class="go" aria-hidden="true">${T('home.other_go')}</p></div>`;
 }
 // écran de passage vers l'autre site : à ses couleurs (.to), avec son logo, que la page d'arrivée reprend (mi-pass) et garde encore PASS_MIN ms
 // une fois prête. Sous le nom : le titre de la tuile vers le site principal ; vers le classique, rien au départ, puis son étiquette manuscrite
@@ -533,8 +533,8 @@ document.addEventListener('click', e => {
   if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
   const a = e.target.closest('a[href^="/"]'); if (!a || a.target || a.hasAttribute('download')) return;
   const p = a.getAttribute('href').split('?')[0];
-  if (p.startsWith('/classical/') !== isClassical) {  // l'autre site : chargé normalement, derrière un écran de passage depuis la tuile de l'accueil
-    if (a.closest('.other')) { e.preventDefault(); passTo(p); } return; }
+  if (p.startsWith('/classical/') !== isClassical) {  // l'autre site : chargé normalement, derrière un écran de passage depuis la tuile de l'accueil et le menu « Paramètres »
+    if (a.closest('.other, #othersite')) { e.preventDefault(); passTo(p); } return; }
   if (/^\/(assets|docs)\//.test(p.slice(BOOT.base.length)) || /\.[a-z0-9]+$/i.test(p)) return;
   // recherche filtrée : la provenance est le sous-genre du bloc ; artistes proches : le genre annoncé
   if (toRoute(p) === '#/map') mapReset();
