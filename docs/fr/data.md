@@ -265,7 +265,7 @@ depuis 2026-12 (l'historique reste dans git). Vagues successives :
   Un artiste qui a au moins 2 albums classés les affiche (jusqu'à 5, `MAX_ALBUMS`) ; avec 3 albums classés ou plus, il
   ne garde que ceux-là, plus ceux que nomme `albums_kept` dans `data/overrides.json`. Les albums classés passent en premier.
   Les albums du classement agrégé sont toujours affichés, même au-delà de 5 (jusqu'à 9 pour Bob Dylan depuis le classement à 1 000 albums) : chaque
-  ligne du classement mène à une fiche qui cite l'album, et les filtres d'album du classement s'appuient sur la fiche.
+  ligne du classement mène à une fiche qui cite l'album, et la page construit le classement à partir de ces albums.
 - **Artistes proches** : d'abord le groupe de l'artiste (ou, pour un groupe, ses membres qui ont une fiche), puis les autres
   membres de ce groupe (`band_links()`, d'après `data/cache/members.json` ; tous gardés, et au moins 3 autres proches après eux), puis ses parents (`family_links()`, d'après
   `data/cache/family.json` : parents, enfants, frères et sœurs, cousins…), ses conjoints (mariage, même rompu ; pas les compagnons), puis liens éditoriaux (`> proches`),
@@ -290,6 +290,9 @@ décroissant puis par moyenne. Le classement s'arrête à 1 000 albums (`AGG_MAX
 s'il y en a moins ; la page le présente par centaines. La liste des meilleures ventes compte comme un classement
 généraliste. Les filtres s'appliquent au classement.
 
+Chaque album du classement appartient à un artiste de la base et figure sur sa fiche. Une compilation collective (*Dirty Dancing*,
+*Grease*…) n'y entre pas, sauf si `album_artist` (`data/chart-fixes.json`) la donne à l'artiste qui l'a fait connaître (*Saturday Night Fever* : Bee Gees).
+
 Ce calcul est documenté ici seulement : la page du classement n'affiche ni note ni explication, par choix éditorial.
 
 Un album cité par une seule liste de genre ou nationale (poids 0,5) n'entre pas dans les 1 000 albums : les
@@ -307,7 +310,7 @@ Dans `data/reports/`, versionnés pour suivre leur évolution d'une mise à jour
 | `charts-missing-artists.tsv` | `build.py` | Crédits de classement qu'aucune fiche n'accueille | Vide, hors compilations |
 | `verification-report.tsv` | `enrich.py` | Albums introuvables, pays ou genre divergents d'après MusicBrainz | À examiner au cas par cas |
 
-`check.py` (même en `--static`, donc à chaque déploiement) refuse aussi : un album du classement absent de sa fiche, un
+`check.py` (même en `--static`, donc à chaque déploiement) refuse aussi : un album du classement sans artiste, en double ou absent de sa fiche, un
 artiste sans album, un sous-genre de 30 artistes ou plus, une famille de 50 sous-genres ou plus, un crédit de classement sans fiche (hors compilations), une
 traduction anglaise de pays ou de classement manquante. `python3 scripts/make.py check` vérifie en plus l'interface et le site construit (tokens, fichiers, une page par
 adresse, rendu comparé au dernier commit).

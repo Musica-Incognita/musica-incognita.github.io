@@ -9,7 +9,7 @@ classement »). L'historique des recherches et des intégrations reste dans git.
 ## Couverture par famille
 
 Part des albums affichés qui figurent dans au moins un classement, par famille (famille = celle du premier
-sous-genre de l'artiste), au 2026-12-16 (26 classements ; classement agrégé : 1 000 albums, dont 996 rattachés à une
+sous-genre de l'artiste), au 2026-12-18 (26 classements ; classement agrégé : 1 000 albums, tous rattachés à une
 fiche) :
 
 | Famille | Artistes | Albums | Albums classés | Part | Dans le classement agrégé |
@@ -23,19 +23,19 @@ fiche) :
 | Blues | 97 | 150 | 21 | 14 % | 7 |
 | Europe de l'Ouest & du Nord | 308 | 357 | 65 | 18 % | 0 |
 | Bass music | 85 | 117 | 22 | 19 % | 9 |
-| Expérimental & BO | 156 | 260 | 56 | 22 % | 15 |
+| Expérimental & BO | 154 | 258 | 56 | 22 % | 15 |
 | Metal | 376 | 581 | 141 | 24 % | 19 |
 | Hard rock, Heavy metal & Grunge | 169 | 304 | 75 | 25 % | 24 |
-| Amérique latine | 335 | 508 | 142 | 28 % | 23 |
+| Amérique latine | 336 | 509 | 142 | 28 % | 23 |
 | Électronique | 385 | 590 | 167 | 28 % | 53 |
-| Jazz | 293 | 508 | 145 | 29 % | 32 |
+| Jazz | 293 | 508 | 145 | 29 % | 33 |
 | Soul & Funk | 204 | 370 | 106 | 29 % | 60 |
 | Reggae & Caraïbes | 146 | 205 | 64 | 31 % | 10 |
-| Pop | 399 | 693 | 224 | 32 % | 127 |
-| Hip-Hop, Rap, R&B | 572 | 871 | 292 | 34 % | 146 |
-| Punk | 341 | 520 | 200 | 38 % | 106 |
+| Pop | 400 | 694 | 224 | 32 % | 127 |
+| Hip-Hop, Rap, R&B | 573 | 873 | 292 | 34 % | 147 |
+| Punk | 341 | 520 | 200 | 38 % | 107 |
 | Rock | 491 | 985 | 426 | 43 % | 260 |
-| Country & Folk | 312 | 507 | 223 | 44 % | 90 |
+| Country & Folk | 312 | 507 | 223 | 44 % | 91 |
 
 Pour recalculer ce tableau : lire `data/db.json` (après `build.py`), compter par famille les albums qui ont un
 champ `c` (classements), et les albums de `charts.albums` par famille de leur artiste.

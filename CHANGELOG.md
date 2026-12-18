@@ -17,6 +17,7 @@ A big version: the classical music site arrives, and under the hood all the code
 - Main site: no more pure white or black. The light background is a very pale grey (`#eeeeee`), and the other light-mode colours are slightly darker to stay as readable.
 - Search, on both sites: “altin gun” finds Altın Gün, “lindstrom” finds Lindstrøm (letters ı, ø, ł, đ, ð).
 - Classical: 22 more repertoires (Russian opera, English polyphony, Gluck's reform, American orchestra, Romantic cello concerto…), 92 in all, about 600 works and 265 composers.
+- Album ranking: every album now belongs to an artist of the site and is on their page. *Saturday Night Fever*, which was there twice, is 78th, under the Bee Gees; three compilations by various artists leave (*The Indestructible Beat of Soweto*, *Dirty Dancing*, *Grease*).
 - Technical, with no effect on the sites: both share one template, one style sheet and one application; files, code, comments, tests and script messages are all in English. The documentation stays in both languages, the French one now in `docs/fr/`. To check every album with MusicBrainz, `MB_SCOPE=tout` becomes `MB_SCOPE=all`.
 
 ## 3.5.x (published continuously since 2026-12-16)

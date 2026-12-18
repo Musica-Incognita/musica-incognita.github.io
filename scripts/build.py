@@ -530,7 +530,7 @@ def trim_albums(artists, subgenres, charts, limit, keep_also={}, warn=print):
     The albums of the aggregate ranking are always kept, even beyond `limit` (9 at most, Bob Dylan): the ranking
     page filters its albums from the artist's page, and each row of the ranking leads to a page that cites it.
     keep_also: {artist: titles} always kept, on top of the others (“albums_kept” in overrides.json)."""
-    agg = {(g.get("a"), g["t"]): g["r"] for g in charts["albums"]}
+    agg = {(g["a"], g["t"]): g["r"] for g in charts["albums"]}
     for a in artists.values():
         ranked = [i for i, x in enumerate(a["albums"]) if x.get("c")]
         if len(ranked) >= 2:  # several ranked albums: up to `limit`, and only the ranked ones if there are 3 or more
@@ -755,8 +755,9 @@ def aggregate_charts(artists):
     # A position counts double there (10th in the metal ranking = 20 points) and the presence counts only for half:
     # a total weight of at least 2 (two general rankings, or one general and two genre ones…) puts the album
     # in the head of the ranking; the albums with less weight follow (descending weight, then average).
+    # only albums attached to an artist: each one is on its artist's page (a compilation by various artists has none)
     out = []
-    for g in groups.values():
+    for g in (g for g in groups.values() if g.get("a")):
         crit = [(l, p) for l, p in g["ranks"] if chart_weight(l)]  # weight 0: list left out of the calculation (the sales list counts as a normal ranking)
         pts = sorted(p / chart_weight(l) for l, p in crit) or [0]
         w = sum(chart_weight(l) for l, _ in crit)
@@ -767,7 +768,7 @@ def aggregate_charts(artists):
         den = sum(mult(p) for _, p in crit) or 1
         mean = num / den
         g["m"] = round(mean, 2)
-        g["ranks"].sort(key=lambda r: r[1])
+        g["ranks"].sort(key=lambda r: (r[1], r[0]))  # same order as the badges of the album (tag())
         g["_k"] = (mean, -w, pts)
         g["_w"] = w
         out.append(g)

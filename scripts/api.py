@@ -63,7 +63,7 @@ def build_api(db, site_url):
         return {"id": a["id"], "name": a["name"], "country": a["country"], "api": ref("artists", a["id"])}
 
     out = {}
-    agg = {(g.get("a"), g["t"]): g["r"] for g in db["charts"]["albums"] if g.get("a")}
+    agg = {(g["a"], g["t"]): g["r"] for g in db["charts"]["albums"]}
     for a in db["artists"]:
         out[ref("artists", a["id"])] = {
             "id": a["id"], "name": a["name"], "url": page(f"artist/{a['id']}"),
@@ -98,8 +98,7 @@ def build_api(db, site_url):
         "charts": [{"id": l["id"], "name": multi(l["name"], lambda t, i=l["id"]: (t["charts"].get(i) or [None])[0]),
                    "short": chart_name(l["id"]), "url": l.get("u"), "entries": l.get("n"), "sales": bool(l.get("sales"))}
                   for l in db["charts"]["lists"]],
-        "albums": [{"rank": g["r"], "title": g["t"], "artist": g.get("ar"), "year": g.get("y"),
-                    **({"api": ref("artists", g["a"])} if g.get("a") else {}),
+        "albums": [{"rank": g["r"], "title": g["t"], "artist": g["ar"], "year": g.get("y"), "api": ref("artists", g["a"]),
                     "charts": [{"chart": l, "position": p} for l, p in g["ranks"]]} for g in db["charts"]["albums"]],
     }
     st = db["stats"]

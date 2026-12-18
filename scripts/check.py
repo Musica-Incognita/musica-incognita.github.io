@@ -179,9 +179,10 @@ def data_checks():
     print("== Consistency of the data")
     db = json.loads((ROOT / "data" / "db.json").read_text(encoding="utf-8"))
     arts = {a["id"]: a for a in db["artists"]}
-    miss = [f"{g['a']} : {g['t']}" for g in db["charts"]["albums"]
-            if g.get("a") and not any(x["t"] == g["t"] for x in arts[g["a"]]["albums"])]
-    print(f"  albums of the aggregate ranking missing from their artist's page: {', '.join(miss) or 'none'}")
+    # every album of the ranking has its artist, whose page shows it, and appears only once
+    agg = [(g.get("a"), g["t"]) for g in db["charts"]["albums"]]
+    miss = [f"{a}: {t}" for a, t in agg if a not in arts or not any(x["t"] == t for x in arts[a]["albums"]) or agg.count((a, t)) > 1]
+    print(f"  albums of the aggregate ranking missing from their artist's page, without an artist or listed twice: {', '.join(miss) or 'none'}")
     empty = [a["id"] for a in db["artists"] if not a["albums"]]
     print(f"  artists without an album: {', '.join(empty) or 'none'}")
     from build import FAM_LIMIT, SUB_LIMIT, crowded, crowded_families

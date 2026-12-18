@@ -261,7 +261,7 @@ The seeds were first written in waves of additions, one file per wave; they have
   An artist with at least 2 ranked albums shows them (up to 5, `MAX_ALBUMS`); with 3 or more ranked albums, only those are
   kept, plus those named by `albums_kept` in `data/overrides.json`. Ranked albums come first.
   Albums in the aggregate ranking are always shown, even beyond 5 (up to 9 for Bob Dylan since the ranking grew to 1,000 albums): every
-  line of the ranking leads to an artist page that cites the album, and the ranking's album filters rely on that page.
+  line of the ranking leads to an artist page that cites the album, and the page builds the ranking from those albums.
 - **Related artists**: first the artist's band (or, for a band, its members who have a page), then the other members of
   that band (`band_links()`, from `data/cache/members.json`; all kept, and at least 3 other related artists after them), then their family (`family_links()`, from
   `data/cache/family.json`: parents, children, siblings, cousins…), their spouses (marriage, even ended; not partners), then editorial links (`> related`),
@@ -285,6 +285,9 @@ then the best positions; a perfect tie = joint place. Albums with a lower weight
 average. The ranking stops at 1,000 albums (`AGG_MAX`), or at the last full hundred if there are fewer; the page shows it
 by hundreds. The best-sellers list counts as an all-genre ranking. Filters apply to the ranking.
 
+Every album of the ranking belongs to an artist of the database and is on their page. A compilation by various artists (*Dirty Dancing*,
+*Grease*…) is left out, unless `album_artist` (`data/chart-fixes.json`) gives it to the artist it is known for (*Saturday Night Fever*: Bee Gees).
+
 This calculation is documented here only: the ranking page shows neither score nor explanation, by editorial choice.
 
 An album cited by a single genre or national list (weight 0.5) does not make it into the 1,000 albums: the albums of a
@@ -302,7 +305,7 @@ In `data/reports/`, versioned so that changes can be followed from one update to
 | `charts-missing-artists.tsv` | `build.py` | Ranking credits that no artist page covers | Empty, apart from compilations |
 | `verification-report.tsv` | `enrich.py` | Albums not found, country or gender that differ according to MusicBrainz | To be examined case by case |
 
-`check.py` (even with `--static`, so on every deployment) also rejects: a ranking album missing from its artist page, an
+`check.py` (even with `--static`, so on every deployment) also rejects: a ranking album without an artist, listed twice or missing from its artist page, an
 artist without an album, a subgenre of 30 artists or more, a family of 50 subgenres or more, a ranking credit without an artist page (apart from
 compilations), a missing English translation of a country or ranking. `python3 scripts/make.py check` also checks the interface and the built site (tokens, files, one
 page per address, rendering compared with the last commit).

@@ -218,9 +218,9 @@ const CHART_PAGE = 100;  // albums per page of the aggregate ranking
 function chartsPage() {
   const C = DB.charts, L = Object.fromEntries(C.lists.map(l => [l.id, l]));
   const short = id => (L[id] && L[id].short) || id;
-  // filters: only the albums of the database whose artist and album pass the filters stay shown (global rank kept)
-  const ok = g => { if (!anyFilter()) return true; const a = g.a && A[g.a]; if (!a || !pass(a)) return false;
-    const x = a.albums.find(y => y.t === g.t); return !albumFilter() || (x && albumOk(x)); };
+  // filters: only the albums whose artist and album pass the filters stay shown (global rank kept)
+  const ok = g => { if (!anyFilter()) return true; const a = A[g.a]; if (!pass(a)) return false;
+    return !albumFilter() || albumOk(a.albums.find(y => y.t === g.t)); };
   const list = C.albums.filter(ok);
   const cnt = {}; C.albums.forEach(g => cnt[g.r] = (cnt[g.r] || 0) + 1);
   const pages = Math.ceil(list.length / CHART_PAGE);
@@ -234,12 +234,12 @@ function chartsPage() {
     const last = Math.min(list.length, (i + 1) * CHART_PAGE);
     const r = anyFilter() ? `${list[i * CHART_PAGE].r}-${list[last - 1].r}` : `${i * CHART_PAGE + 1}-${last}`;
     return `<button class="btn sz-sm${i === chartPage ? ' solid' : ''}" type="button" data-page="${i}"${i === chartPage ? ' aria-current="page"' : ''}>${r}</button>`; }).join('')}</div>${step('next', chartPage + 1, T('charts.page_next'), 'M9 6l6 6-6 6')}${step('last', pages - 1, T('charts.page_last'), 'M5 6l6 6-6 6M12 6l6 6-6 6')}</nav>` : '';
-  const rows = list.slice(from, from + CHART_PAGE).map(g => { const a = g.a && A[g.a];
+  const rows = list.slice(from, from + CHART_PAGE).map(g => { const a = A[g.a];
     return `<tr><td class="r">${g.r}${cnt[g.r] > 1 ? ` <span class="eq">${T('charts.tied')}</span>` : ''}</td>
       <td class="t"><i>${esc(g.t)}</i>${g.y ? ` (${g.y})` : ''}</td>
-      <td${a ? ` data-fam="${S[a.subs[0]].family}"` : ''}>${a ? aLink(a) : esc(g.ar)}</td>
+      <td data-fam="${S[a.subs[0]].family}">${aLink(a)}</td>
       <td class="p">${g.ranks.map(([l, p]) => `<span title="${esc(L[l].name)}">${esc(short(l))} #${p}</span>`).join(', ')}</td>
-      <td class="lk">${listen(a || { name: g.ar }, { t: g.t })}</td></tr>`; }).join('');
+      <td class="lk">${listen(a, { t: g.t })}</td></tr>`; }).join('');
   const big = [...C.lists].sort((x, y) => y.n - x.n);  // the longest first: on mobile, the rest is cut
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › ${T('charts.aggregate_ranking')}</div>
   <h2>${T('charts.title')}</h2><div class="sub-t"><span class="intro">${T('charts.subtitle', { n: C.albums.length, k: C.lists.length })}</span> <span class="lists">${big.map((l, i) => `<span>${i ? ', ' : ''}<span title="${esc(l.name)}">${esc(l.short)}</span></span>`).join('')}</span>${anyFilter() ? `<span class="match"><span class="sep"> · </span>${T('charts.matching', { n: list.length })}</span>` : ''}</div>

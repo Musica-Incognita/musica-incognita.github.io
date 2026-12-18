@@ -288,8 +288,9 @@ class Rankings(unittest.TestCase):
         ranked = [(g["t"], g["r"]) for g in charts["albums"]]
         self.assertEqual(ranked[0], ("Led Zeppelin IV", 1))
         self.assertIn(("Machine Head", 2), ranked)
-        self.assertEqual(ranked[-1], ("A Night at the Opera", 4))  # total weight < 2: after the albums of weight 2
-        self.assertIn("Missing album", [t for t, _ in ranked])  # album missing from the database: kept, without a page
+        self.assertEqual(ranked[-1], ("A Night at the Opera", 3))  # total weight < 2: after the albums of weight 2
+        self.assertEqual(len(ranked), 3)  # “Missing album”: artist without a page, reported but left out of the ranking
+        self.assertIn("Unknown", (self.tmp / "charts-missing-artists.tsv").read_text(encoding="utf-8"))
         _, b, _ = self.run_rankings("# FAMILY Rock\n## Pop\nThe Beatles | GB | | Help! (1965)\n",
                                           [e("rs-500", 1, "The Beatles", "Hard Day’s Night", 1964)])
         self.assertEqual(b["the-beatles"]["albums"][1]["t"], "A Hard Day's Night")  # apostrophe and title corrected
@@ -339,11 +340,23 @@ class Rankings(unittest.TestCase):
         # 249 albums cited once (positions 1 to 249) and one album cited twice, far down: 250 albums, 200 kept
         entries = [e("rs-500", p, f"Artist {p}", f"Album {p}") for p in range(1, 250)]
         entries += [e("rs-500", 400, "Double", "Two times"), e("nme-500", 400, "Double", "Two times")]
-        charts, _, _ = self.run_rankings("# FAMILY Rock\n## Hard rock\nX | GB | | Y (1970)\n", entries)
+        names = [f"Artist {p}" for p in range(1, 250)] + ["Double"]
+        charts, _, _ = self.run_rankings("# FAMILY Rock\n## Hard rock\n" + "".join(f"{n} | GB | | Y (1970)\n" for n in names), entries)
         albums = charts["albums"]
         self.assertEqual(len(albums), 200)  # last hundred complete
         self.assertEqual((albums[0]["t"], albums[0]["r"]), ("Two times", 1))  # weight 2 first, despite its average
         self.assertEqual([g["t"] for g in albums[1:3]], ["Album 1", "Album 2"])  # then by position
+
+    def test_every_ranked_album_has_an_artist(self):
+        # regression: “Saturday Night Fever” ranked twice (Bee Gees, Various Artists), and compilations without an artist
+        e = self.e
+        entries = [e("rs-500", 163, "Various Artists", "Saturday Night Fever", 1977), e("best-sellers", 10, "Bee Gees", "Saturday Night Fever", 1977),
+                   e("pitchfork-1970s", 34, "Various Artists", "Saturday Night Fever", 1977),
+                   e("best-sellers", 14, "Various artists", "Dirty Dancing", 1987), e("rs-500", 497, "Various Artists", "The Indestructible Beat of Soweto", 1985)]
+        charts, artists, _ = self.run_rankings("# FAMILY Rock\n## Disco\nBee Gees | GB | m | Saturday Night Fever (1977, BO)\n", entries)
+        self.assertEqual([(g["a"], g["t"], g["y"]) for g in charts["albums"]], [("bee-gees", "Saturday Night Fever", 1977)])
+        self.assertEqual(artists["bee-gees"]["albums"][0]["c"], ["best-sellers #10", "pitchfork-1970s #34", "rs-500 #163"])
+        self.assertEqual((self.tmp / "charts-missing-artists.tsv").read_text(encoding="utf-8"), "")
 
     def test_ties(self):
         seeds = "# FAMILY Rock\n## Hard rock\nA | GB | | X (1970)\nB | GB | | Y (1971)\n"
