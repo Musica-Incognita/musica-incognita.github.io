@@ -18,6 +18,7 @@ Jean-Philippe Rameau | Pièces de clavecin en concerts | RCT 7-11 | 1741 | 65
 - Christophe Rousset, Ryo Terakado, Kaori Uemura | Harmonia Mundi | 1992 | period
 Giuseppe Tartini | Le Trille du diable |  | c1745 | 15 | +
 - Andrew Manze | Harmonia Mundi | 1998 | period
+- Anne-Sophie Mutter, James Levine, Wiener Philharmoniker | Deutsche Grammophon | 1993
 
 ## Quatuor à cordes classique | classical-string-quartet | classical | Une conversation entre quatre personnes raisonnables, selon Goethe. Et souvent pleine d'humour.
 Maddalena Laura Lombardini Sirmen | Quatuors à cordes | op. 3 | 1769 | 75
@@ -31,6 +32,7 @@ Wolfgang Amadeus Mozart | Quatuor à cordes n° 19 « Les Dissonances » | K. 46
 - Alban Berg Quartett | Teldec | 1977
 Joseph Haydn | Quatuor à cordes « L'Empereur » | op. 76 n° 3, Hob. III:77 | 1797 | 27 | +
 - Takács Quartet | Decca | 1988
+- Quatuor Mosaïques | Astrée | 2000 | period
 Ludwig van Beethoven | Quatuor à cordes n° 7 « Razoumovski » | op. 59 n° 1 | 1806 | 40
 - Takács Quartet | Decca | 2002
 - Alban Berg Quartett | EMI | 1979
@@ -69,10 +71,12 @@ Pyotr Ilyich Tchaikovsky | Trio avec piano en la mineur | op. 50 | 1882 | 48
 - Martha Argerich, Gidon Kremer, Mischa Maisky | Deutsche Grammophon | 1999
 Antonín Dvořák | Trio avec piano n° 4 « Dumky » | op. 90, B. 166 | 1891 | 31 | +
 - Beaux Arts Trio | Philips | 1969
+- Trio Wanderer | Harmonia Mundi | 2017
 
 ## Quintettes, sextuors & octuors romantiques | romantic-quintets-sextets-octets | romantic | Deux violoncelles, une clarinette ou huit archets : le quatuor s'agrandit et respire.
 Felix Mendelssohn | Octuor en mi bémol majeur | op. 20 | 1825 | 32 | +
 - Emerson String Quartet | Deutsche Grammophon | 2005
+- L'Archibudelli, Smithsonian Chamber Players | Sony Classical | 1992 | period
 Franz Schubert | Quintette à cordes en ut majeur | D. 956 | 1828 | 50 | +
 - Emerson String Quartet, Mstislav Rostropovich | Deutsche Grammophon | 1992
 - Melos Quartett, Mstislav Rostropovich | Deutsche Grammophon | 1978
@@ -80,6 +84,7 @@ Johannes Brahms | Sextuor à cordes n° 1 | op. 18 | 1860 | 36
 - The Raphael Ensemble | Hyperion | 1988
 Johannes Brahms | Quintette avec clarinette en si mineur | op. 115 | 1891 | 38 | +
 - Karl Leister, Amadeus Quartet | Deutsche Grammophon | 1967
+- Martin Fröst, Janine Jansen, Maxim Rysanov, Torleif Thedéen | BIS | 2014
 
 ## Quatuor à cordes moderne | modern-string-quartet | modern | Couleurs françaises, folklore réinventé et lettres d'amour : le quatuor change de langue.
 Claude Debussy | Quatuor à cordes en sol mineur | op. 10, L. 85 | 1893 | 25 | +
@@ -111,11 +116,13 @@ Béla Bartók | Quatuor à cordes n° 6 | Sz. 114, BB 119 | 1939 | 29
 ## Ensembles & formes nouvelles | new-ensembles-forms | modern | Un clown lunaire, un soldat, un camp de prisonniers : chaque œuvre invente son effectif.
 Arnold Schoenberg | La Nuit transfigurée | op. 4 | 1899 | 30 | +
 - Herbert von Karajan, Berliner Philharmoniker | Deutsche Grammophon | 1974
+- Quatuor Ébène, Antoine Tamestit, Nicolas Altstaedt | Erato | 2021
 Arnold Schoenberg | Pierrot lunaire | op. 21 | 1912 | 35 | +
 - Jan DeGaetani, Arthur Weisberg, Contemporary Chamber Ensemble | Nonesuch | 1971
 - Pierre Boulez, Ensemble InterContemporain, Christine Schäfer | Deutsche Grammophon | 1998
 Igor Stravinsky | L'Histoire du soldat |  | 1918 | 55 | +
 - Igor Markevitch, Jean Cocteau, Peter Ustinov | Philips | 1962
+- Isabelle Faust, Dominique Horwitz | Harmonia Mundi | 2021 | period
 Paul Hindemith | Kammermusik n° 1 | op. 24 n° 1 | 1922 | 15
 - Riccardo Chailly, Royal Concertgebouw Orchestra | Decca | 1992
 Anton Webern | Concerto pour neuf instruments | op. 24 | 1934 | 7
@@ -147,10 +154,12 @@ Luigi Nono | Fragmente-Stille, an Diotima |  | 1980 | 35
 - LaSalle Quartet | Deutsche Grammophon | 1986
 Steve Reich | Different Trains | | 1988 | 27 | +
 - Kronos Quartet | Nonesuch | 1989
+- The Smith Quartet | Signum Classics | 2005
 Philip Glass | Quatuor à cordes n° 5 |  | 1991 | 21
 - Kronos Quartet | Nonesuch | 1995
 Caroline Shaw | Entr'acte |  | 2011 | 11 | +
 - Attacca Quartet | Nonesuch | 2019
+- Butter Quartet | Brilliant Classics | 2026 | period
 
 ## Minimalisme & musique répétitive | minimalism-repetitive | contemporary | De petits motifs répétés qui glissent lentement les uns sur les autres. Hypnotique.
 Terry Riley | In C |  | 1964 | 45 | +
@@ -170,5 +179,6 @@ Louis Andriessen | De Staat |  | 1976 | 35
 - Reinbert de Leeuw, Schönberg Ensemble | Nonesuch | 1992
 Arvo Pärt | Tabula rasa |  | 1977 | 27 | +
 - Gidon Kremer, Tatjana Grindenko, Saulius Sondeckis, Lithuanian Chamber Orchestra | ECM | 1984
+- Gil Shaham, Adele Anthony, Neeme Järvi, Gothenburg Symphony Orchestra | Deutsche Grammophon | 1999
 Steve Reich | City Life |  | 1995 | 24
 - Ensemble Modern | RCA | 2003

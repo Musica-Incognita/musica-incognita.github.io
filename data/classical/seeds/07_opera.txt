@@ -54,6 +54,7 @@ George Frideric Handel | Ariodante | HWV 33 | 1735 | 180
 - Marc Minkowski, Les Musiciens du Louvre, Anne Sofie von Otter | Archiv Produktion | 1997 | period
 George Frideric Handel | Alcina | HWV 34 | 1735 | 190 | +
 - William Christie, Les Arts Florissants, Renée Fleming, Susan Graham | Erato | 2000 | period
+- Alan Curtis, Il Complesso Barocco, Joyce DiDonato, Karina Gauvin | Archiv Produktion | 2009 | period
 
 ## Opéra baroque anglais | english-baroque-opera | baroque | Masques, sorcières et chœurs de théâtre autour de Purcell.
 John Blow | Venus and Adonis |  | c1683 | 50
@@ -63,6 +64,7 @@ Henry Purcell | Dido and Aeneas | Z. 626 | 1689 | 55 | +
 - Emmanuelle Haïm, Le Concert d'Astrée, Susan Graham, Ian Bostridge | Virgin Classics | 2003 | period
 Henry Purcell | King Arthur | Z. 628 | 1691 | 95 | +
 - William Christie, Les Arts Florissants | Erato | 1995 | period
+- Trevor Pinnock, The English Concert | Archiv Produktion | 1992 | period
 Henry Purcell | The Fairy Queen | Z. 629 | 1692 | 130
 - William Christie, Les Arts Florissants | Harmonia Mundi | 1989 | period
 Henry Purcell | The Indian Queen | Z. 630 | 1695 | 70
@@ -127,10 +129,12 @@ Luigi Cherubini | Médée |  | 1797 | 135
 ## Bel canto | bel-canto | romantic | La voix avant tout : vocalises folles, longues mélodies et héroïnes qui perdent la raison.
 Gioachino Rossini | Il barbiere di Siviglia |  | 1816 | 160 | +
 - Claudio Abbado, London Symphony Orchestra, Teresa Berganza, Hermann Prey | Deutsche Grammophon | 1972
+- Alceo Galliera, Philharmonia Orchestra, Maria Callas, Tito Gobbi | EMI | 1958
 Gioachino Rossini | La Cenerentola |  | 1817 | 150
 - Riccardo Chailly, Orchestra del Teatro Comunale di Bologna, Cecilia Bartoli | Decca | 1993
 Vincenzo Bellini | Norma |  | 1831 | 160 | +
 - Tullio Serafin, Orchestra del Teatro alla Scala, Maria Callas | EMI | 1954
+- Giovanni Antonini, Orchestra La Scintilla, Cecilia Bartoli, Sumi Jo | Decca | 2013 | period
 Gaetano Donizetti | L'elisir d'amore |  | 1832 | 125
 - Richard Bonynge, English Chamber Orchestra, Joan Sutherland, Luciano Pavarotti | Decca | 1971
 Vincenzo Bellini | I puritani |  | 1835 | 165
@@ -145,6 +149,7 @@ Giuseppe Verdi | Rigoletto |  | 1851 | 118 | +
 - Tullio Serafin, Orchestra del Teatro alla Scala, Maria Callas, Tito Gobbi | EMI | 1956
 Giuseppe Verdi | La traviata |  | 1853 | 130 | +
 - Carlos Kleiber, Bayerisches Staatsorchester, Ileana Cotrubaş, Plácido Domingo | Deutsche Grammophon | 1977
+- Georg Solti, Orchestra of the Royal Opera House, Angela Gheorghiu, Frank Lopardo | Decca | 1995
 Giuseppe Verdi | Don Carlos |  | 1867 | 205
 - Carlo Maria Giulini, Orchestra of the Royal Opera House, Plácido Domingo, Montserrat Caballé | EMI | 1971
 Arrigo Boito | Mefistofele |  | 1868 | 145
@@ -162,10 +167,12 @@ Giuseppe Verdi | Falstaff |  | 1893 | 120
 ## Wagner & le drame musical | wagner-music-drama | romantic | Plus d'airs séparés, mais un fleuve d'orchestre qui ne s'arrête jamais.
 Richard Wagner | Le Vaisseau fantôme | WWV 63 | 1843 | 140 | +
 - Edward Gardner, Norwegian National Opera Orchestra, Lise Davidsen, Gerald Finley | Decca | 2025
+- Otto Klemperer, New Philharmonia Orchestra, Theo Adam, Anja Silja | EMI | 1968
 Richard Wagner | Lohengrin | WWV 75 | 1850 | 210
 - Rudolf Kempe, Wiener Philharmoniker, Jess Thomas, Elisabeth Grümmer | EMI | 1964
 Richard Wagner | La Walkyrie | WWV 86B | 1856 | 230 | +
 - Georg Solti, Wiener Philharmoniker, Birgit Nilsson, Hans Hotter | Decca | 1966
+- Herbert von Karajan, Berliner Philharmoniker, Régine Crespin, Gundula Janowitz, Jon Vickers | Deutsche Grammophon | 1967
 Richard Wagner | Tristan et Isolde | WWV 90 | 1859 | 235
 - Wilhelm Furtwängler, Philharmonia Orchestra, Kirsten Flagstad | EMI | 1953
 - Karl Böhm, Bayreuther Festspielorchester, Birgit Nilsson | Deutsche Grammophon | 1966
@@ -210,6 +217,7 @@ Umberto Giordano | Andrea Chénier |  | 1896 | 120
 - James Levine, National Philharmonic Orchestra, Plácido Domingo, Renata Scotto | RCA | 1977
 Giacomo Puccini | Tosca |  | 1900 | 115 | +
 - Victor de Sabata, Orchestra del Teatro alla Scala, Maria Callas, Tito Gobbi | EMI | 1953
+- Herbert von Karajan, Wiener Philharmoniker, Leontyne Price, Giuseppe Di Stefano | RCA | 1963
 Giacomo Puccini | Madama Butterfly |  | 1904 | 140
 - Antonio Pappano, Orchestra dell'Accademia Nazionale di Santa Cecilia, Angela Gheorghiu, Jonas Kaufmann | EMI | 2009
 - Herbert von Karajan, Wiener Philharmoniker, Mirella Freni, Luciano Pavarotti | Decca | 1974
@@ -263,8 +271,10 @@ Philip Glass | Satyagraha |  | 1979 | 140
 - Christopher Keene, New York City Opera Orchestra | CBS Masterworks | 1985
 Philip Glass | Akhnaten |  | 1983 | 130 | +
 - Dennis Russell Davies, Staatsorchester Stuttgart | CBS Masterworks | 1987
+- Karen Kamensek, Metropolitan Opera Orchestra, Anthony Roth Costanzo | Orange Mountain Music | 2021
 John Adams | Nixon in China |  | 1987 | 145 | +
 - Edo de Waart, Orchestra of St. Luke's | Nonesuch | 1988
+- Marin Alsop, Colorado Symphony Orchestra, Robert Orth | Naxos | 2009
 John Adams | The Death of Klinghoffer |  | 1991 | 135
 - Kent Nagano, Orchestra of the Opéra de Lyon | Nonesuch | 1992
 Meredith Monk | Atlas |  | 1991 | 115

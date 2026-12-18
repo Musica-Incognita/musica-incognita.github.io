@@ -38,6 +38,7 @@ Jacob Obrecht | Missa Maria zart |  | c1504 | 69
 - Peter Phillips, The Tallis Scholars | Gimell | 1996
 Josquin des Prez | Missa Pange lingua |  | c1514 | 30 | +
 - Peter Phillips, The Tallis Scholars | Gimell | 1986
+- Dominique Visse, Marcel Pérès, Ensemble Clément Janequin, Ensemble Organum | Harmonia Mundi | 1986 | period
 Cipriano de Rore | Missa Praeter rerum seriem |  | c1557 | 34
 - Peter Phillips, The Tallis Scholars | Gimell | 1994
 Orlande de Lassus | Lagrime di San Pietro |  | 1594 | 60
@@ -48,6 +49,7 @@ Cristóbal de Morales | Officium defunctorum |  | c1544 | 60
 - Jordi Savall, La Capella Reial de Catalunya, Hespèrion XX | Astrée | 1992 | period
 Giovanni Pierluigi da Palestrina | Missa Papae Marcelli |  | 1562 | 30 | +
 - Peter Phillips, The Tallis Scholars | Gimell | 1980
+- Simon Preston, Choir of Westminster Abbey | Archiv Produktion | 1986
 Giovanni Pierluigi da Palestrina | Missa Assumpta est Maria |  | c1580 | 30
 - Peter Phillips, The Tallis Scholars | Gimell | 1990
 Francisco Guerrero | Missa Surge propera |  | 1582 | 27
@@ -76,12 +78,15 @@ Thomas Tallis | Lamentations de Jérémie |  | c1565 | 21
 - The Hilliard Ensemble | ECM | 1987
 Thomas Tallis | Spem in alium |  | c1570 | 10 | +
 - Peter Phillips, The Tallis Scholars | Gimell | 1985
+- Robert Hollingworth, I Fagiolini | Decca | 2011 | period
 William Byrd | Messe à quatre voix |  | c1592 | 23 | +
 - Peter Phillips, The Tallis Scholars | Gimell | 1984
+- Andrew Carwood, The Cardinall's Musick | ASV | 2000
 William Byrd | Messe à cinq voix |  | c1595 | 22
 - Peter Phillips, The Tallis Scholars | Gimell | 1984
 William Byrd | Ave verum corpus |  | 1605 | 4 | +
 - Peter Phillips, The Tallis Scholars | Gimell | 1984
+- Andrew Carwood, The Cardinall's Musick | ASV | 2004
 
 ## Cantate & passion allemandes | german-cantata-passion | baroque | La foi luthérienne mise en drame : arias bouleversantes et chorals chantés par tous.
 Heinrich Schütz | Musikalische Exequien | SWV 279-281 | 1636 | 33
@@ -98,6 +103,7 @@ Johann Sebastian Bach | Passion selon saint Matthieu | BWV 244 | 1727 | 165 | +
 - Raphaël Pichon, Pygmalion | Harmonia Mundi | 2022 | period
 Johann Sebastian Bach | Cantate « Wachet auf, ruft uns die Stimme » | BWV 140 | 1731 | 27 | +
 - John Eliot Gardiner, English Baroque Soloists, Monteverdi Choir | Archiv Produktion | 1992 | period
+- Masaaki Suzuki, Bach Collegium Japan | BIS | 2012 | period
 Johann Sebastian Bach | Messe en si mineur | BWV 232 | 1749 | 105
 - Joshua Rifkin, The Bach Ensemble | Nonesuch | 1982 | period
 - John Eliot Gardiner, English Baroque Soloists, Monteverdi Choir | Archiv Produktion | 1985 | period
@@ -204,6 +210,7 @@ William Walton | Belshazzar's Feast |  | 1931 | 35
 - André Previn, London Symphony Orchestra | EMI | 1972
 Carl Orff | Carmina Burana |  | 1936 | 62 | +
 - Eugen Jochum, Orchester der Deutschen Oper Berlin, Gundula Janowitz, Dietrich Fischer-Dieskau | Deutsche Grammophon | 1968
+- André Previn, London Symphony Orchestra | EMI | 1975
 
 ## Sacré contemporain | contemporary-sacred | contemporary | Prier après les guerres : poèmes de tranchées, chœurs de murmures, silence.
 Benjamin Britten | War Requiem | op. 66 | 1961 | 82 | +

@@ -146,6 +146,7 @@ Franz Liszt | Les Préludes | S. 97 | 1854 | 16
 - Herbert von Karajan, Berliner Philharmoniker | Deutsche Grammophon | 1968
 Camille Saint-Saëns | Danse macabre | op. 40 | 1874 | 7 | +
 - Charles Dutoit, Philharmonia Orchestra | Decca | 1981
+- François-Xavier Roth, Les Siècles | Harmonia Mundi | 2023 | period
 Bedřich Smetana | Ma patrie |  | 1879 | 75 | +
 - Rafael Kubelík, Czech Philharmonic | Supraphon | 1990
 - Karel Ančerl, Czech Philharmonic | Supraphon | 1963
@@ -163,6 +164,7 @@ Antonín Dvořák | La Sorcière de midi | op. 108, B. 196 | 1896 | 14
 - Charles Mackerras, Czech Philharmonic | Supraphon | 2010
 Paul Dukas | L'Apprenti sorcier |  | 1897 | 11 | +
 - Yan Pascal Tortelier, Ulster Orchestra | Chandos | 1990
+- James Levine, Berliner Philharmoniker | Deutsche Grammophon | 1987
 
 ## Symphonie postromantique | late-romantic-symphony | romantic | Des fresques d'une heure et plus, pour orchestre géant : la fin d'un monde, vue de Vienne, de Russie et d'Angleterre.
 Gustav Mahler | Symphonie n° 2 « Résurrection » |  | 1894 | 82
@@ -175,6 +177,7 @@ Gustav Mahler | Symphonie n° 6 |  | 1904 | 80
 - Claudio Abbado, Berliner Philharmoniker | Deutsche Grammophon | 2005
 Sergei Rachmaninov | Symphonie n° 2 | op. 27 | 1907 | 58 | +
 - André Previn, London Symphony Orchestra | EMI | 1973
+- Iván Fischer, Budapest Festival Orchestra | Channel Classics | 2004
 Edward Elgar | Symphonie n° 1 | op. 55 | 1908 | 52
 - Adrian Boult, London Philharmonic Orchestra | EMI | 1977
 Alexander Scriabin | Le Poème de l'extase | op. 54 | 1908 | 20
@@ -186,8 +189,10 @@ Gustav Mahler | Symphonie n° 9 |  | 1909 | 81
 ## Ouvertures & suites romantiques | romantic-overtures-suites | romantic | Contes, voyages et carnavals : l'orchestre raconte en quelques tableaux.
 Felix Mendelssohn | Les Hébrides | op. 26 | 1830 | 10 | +
 - Peter Maag, London Symphony Orchestra | Decca | 1960
+- John Eliot Gardiner, London Symphony Orchestra | LSO Live | 2014
 Emmanuel Chabrier | España |  | 1883 | 6 | +
 - John Eliot Gardiner, Wiener Philharmoniker | Deutsche Grammophon | 1996
+- Ataúlfo Argenta, London Symphony Orchestra | Decca | 1958
 Edvard Grieg | Suite Holberg | op. 40 | 1884 | 20
 - Herbert von Karajan, Berliner Philharmoniker | Deutsche Grammophon | 1982
 Camille Saint-Saëns | Le Carnaval des animaux |  | 1886 | 23 | +
@@ -217,10 +222,12 @@ Ottorino Respighi | Les Pins de Rome | P. 141 | 1924 | 22
 - Fritz Reiner, Chicago Symphony Orchestra | RCA | 1960
 Maurice Ravel | Boléro | M. 81 | 1928 | 15 | +
 - Charles Dutoit, Orchestre symphonique de Montréal | Decca | 1982
+- Pierre Boulez, Berliner Philharmoniker | Deutsche Grammophon | 1994
 
 ## Symphonie soviétique | soviet-symphony | modern | Triomphes officiels et larmes cachées : la symphonie sous surveillance.
 Sergei Prokofiev | Symphonie n° 1 « Classique » | op. 25 | 1917 | 15 | +
 - Claudio Abbado, Chamber Orchestra of Europe | Deutsche Grammophon | 1989
+- Neeme Järvi, Royal Scottish National Orchestra | Chandos | 1985
 Dmitri Shostakovich | Symphonie n° 5 | op. 47 | 1937 | 46 | +
 - Leonard Bernstein, New York Philharmonic | Columbia | 1959
 - Bernard Haitink, Royal Concertgebouw Orchestra | Decca | 1982
@@ -241,20 +248,25 @@ Charles Ives | Symphonie n° 4 |  | 1916 | 31
 - Leopold Stokowski, American Symphony Orchestra | Columbia | 1965
 George Gershwin | Un Américain à Paris |  | 1928 | 18 | +
 - Leonard Bernstein, New York Philharmonic | Columbia | 1959
+- André Previn, London Symphony Orchestra | EMI | 1971
 William Grant Still | Symphonie n° 1 « Afro-américaine » |  | 1930 | 25
 - Neeme Järvi, Detroit Symphony Orchestra | Chandos | 1993
 Florence Price | Symphonie n° 1 en mi mineur |  | 1932 | 38
 - Yannick Nézet-Séguin, Philadelphia Orchestra | Deutsche Grammophon | 2021
 Samuel Barber | Adagio pour cordes | op. 11 | 1938 | 8 | +
 - Leonard Slatkin, Saint Louis Symphony Orchestra | Telarc | 1982
+- Thomas Schippers, New York Philharmonic | Columbia | 1966
 Aaron Copland | Fanfare for the Common Man |  | 1942 | 3 | +
 - Aaron Copland, London Symphony Orchestra | Columbia | 1969
+- Louis Lane, Atlanta Symphony Orchestra | Telarc | 1982
 Aaron Copland | Appalachian Spring |  | 1944 | 25 | +
 - Leonard Bernstein, New York Philharmonic | Columbia | 1961
+- Michael Tilson Thomas, San Francisco Symphony | RCA | 2000
 
 ## Orchestre & folklore d'Europe centrale | central-european-folk-orchestra | modern | Chants collectés au village, rythmes boiteux et cuivres de fête.
 George Enescu | Rhapsodie roumaine n° 1 | op. 11 | 1901 | 12 | +
 - Antal Doráti, London Symphony Orchestra | Mercury | 1961
+- Leopold Stokowski, RCA Victor Symphony Orchestra | RCA | 1961
 Leoš Janáček | Sinfonietta |  | 1926 | 25 | +
 - Charles Mackerras, Wiener Philharmoniker | Decca | 1981
 - Karel Ančerl, Czech Philharmonic | Supraphon | 1961
@@ -272,6 +284,7 @@ Béla Bartók | Concerto pour orchestre | Sz. 116 | 1943 | 38 | +
 ## Orchestre ibérique & latino-américain | iberian-latin-american-orchestra | modern | Jardins andalous, danses mexicaines et Bach au Brésil.
 Manuel de Falla | Nuits dans les jardins d'Espagne |  | 1915 | 24 | +
 - Alicia de Larrocha, Rafael Frühbeck de Burgos, London Philharmonic Orchestra | Decca | 1984
+- Javier Perianes, Josep Pons, BBC Symphony Orchestra | Harmonia Mundi | 2011
 Joaquín Turina | Danzas fantásticas | op. 22 | 1919 | 16
 - Juanjo Mena, BBC Philharmonic | Chandos | 2013
 Carlos Chávez | Sinfonía india |  | 1936 | 12
@@ -283,6 +296,7 @@ Alberto Ginastera | Estancia | op. 8 | 1941 | 33
 - Gustavo Dudamel, Simón Bolívar Youth Orchestra | Deutsche Grammophon | 2008
 Heitor Villa-Lobos | Bachianas brasileiras |  | 1945 | 150 | +
 - Enrique Bátiz, Royal Philharmonic Orchestra | EMI | 1986
+- Kenneth Schermerhorn, Nashville Symphony | Naxos | 2005
 
 ## Symphonie depuis 1945 | symphony-since-1945 | contemporary | Un genre que l'on disait mort, et qui porte les deuils du siècle.
 Olivier Messiaen | Turangalîla-Symphonie |  | 1948 | 78 | +
@@ -299,6 +313,7 @@ Allan Pettersson | Symphonie n° 7 |  | 1967 | 45
 - Antal Doráti, Royal Stockholm Philharmonic Orchestra | Swedish Society | 1969
 Henryk Górecki | Symphonie n° 3 « Symphonie des chants plaintifs » | op. 36 | 1976 | 54 | +
 - David Zinman, London Sinfonietta, Dawn Upshaw | Nonesuch | 1992
+- Antoni Wit, Polish National Radio Symphony Orchestra, Zofia Kilanowicz | Naxos | 1994
 Mieczysław Weinberg | Symphonie n° 21 « Kaddish » | op. 152 | 1991 | 55
 - Mirga Gražinytė-Tyla, City of Birmingham Symphony Orchestra, Gidon Kremer | Deutsche Grammophon | 2019
 Einojuhani Rautavaara | Symphonie n° 7 « Angel of Light » |  | 1994 | 37
@@ -330,6 +345,7 @@ Witold Lutosławski | Symphonie n° 3 |  | 1983 | 31
 ## Orchestre minimaliste | minimalist-orchestra | contemporary | Des motifs qui tournent, des harmonies qui s'embrasent ou se taisent.
 Arvo Pärt | Cantus in memoriam Benjamin Britten |  | 1977 | 6 | +
 - Dennis Russell Davies, Staatsorchester Stuttgart | ECM | 1984
+- Neeme Järvi, Bergen Philharmonic Orchestra | BIS | 1989
 John Adams | Shaker Loops |  | 1978 | 25
 - Edo de Waart, San Francisco Symphony | Philips | 1984
 John Adams | Harmonielehre |  | 1985 | 40 | +
@@ -337,5 +353,6 @@ John Adams | Harmonielehre |  | 1985 | 40 | +
 - Simon Rattle, City of Birmingham Symphony Orchestra | EMI | 1994
 John Adams | Short Ride in a Fast Machine |  | 1986 | 4 | +
 - Simon Rattle, City of Birmingham Symphony Orchestra | EMI | 1994
+- Edo de Waart, San Francisco Symphony | Nonesuch | 1987
 Philip Glass | Concerto pour violon n° 1 |  | 1987 | 27
 - Gidon Kremer, Christoph von Dohnányi, Wiener Philharmoniker | Deutsche Grammophon | 1993

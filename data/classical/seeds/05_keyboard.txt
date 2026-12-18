@@ -69,6 +69,7 @@ Baldassare Galuppi | Sonate pour clavier en ut majeur |  | c1760 | 12
 - Arturo Benedetti Michelangeli | Decca | 1965
 Wolfgang Amadeus Mozart | Sonate pour piano n° 11 « Alla turca » | K. 331 | 1783 | 22 | +
 - Mitsuko Uchida | Philips | 1983
+- Andreas Staier | Harmonia Mundi | 2005 | period
 Muzio Clementi | Sonate pour piano en fa dièse mineur | op. 25 n° 5 | 1790 | 15
 - Vladimir Horowitz | RCA | 1955
 Joseph Haydn | Sonate pour piano n° 62 | Hob. XVI:52 | 1794 | 20
@@ -161,6 +162,7 @@ Modest Mussorgsky | Tableaux d'une exposition | | 1874 | 33 | +
 - Evgeny Kissin | RCA | 2002
 Pyotr Ilyich Tchaikovsky | Les Saisons | op. 37a | 1876 | 42 | +
 - Mikhail Pletnev | Virgin Classics | 1995
+- Pavel Kolesnikov | Hyperion | 2014
 Alexander Scriabin | Préludes | op. 11 | 1896 | 32
 - Mikhail Pletnev | Virgin Classics | 1997
 Alexander Scriabin | Sonate pour piano n° 5 | op. 53 | 1907 | 12
@@ -200,6 +202,7 @@ Maurice Ravel | Gaspard de la nuit | M. 55 | 1908 | 22
 - Ivo Pogorelich | Deutsche Grammophon | 1983
 Claude Debussy | Children's Corner | L. 113 | 1908 | 17 | +
 - Arturo Benedetti Michelangeli | Deutsche Grammophon | 1971
+- Seong-Jin Cho | Deutsche Grammophon | 2017
 Claude Debussy | Préludes | L. 117 & 123 | 1913 | 80
 - Krystian Zimerman | Deutsche Grammophon | 1994
 - Arturo Benedetti Michelangeli | Deutsche Grammophon | 1978
@@ -219,6 +222,7 @@ Galina Ustvolskaya | Sonate pour piano n° 6 |  | 1988 | 7
 - Markus Hinterhäuser | Col legno | 1998
 György Ligeti | Études, livres I & II |  | 1994 | 42 | +
 - Pierre-Laurent Aimard | Sony Classical | 1996
+- Danny Driver | Hyperion | 2021
 
 ## Piano préparé, minimal & contemplatif | prepared-minimal-contemplative-piano | contemporary | Des vis entre les cordes, des notes qui s'éteignent, des motifs sans fin.
 John Cage | Sonates et interludes |  | 1948 | 65 | +
@@ -226,12 +230,15 @@ John Cage | Sonates et interludes |  | 1948 | 65 | +
 - John Tilbury | Decca | 1975
 John Cage | In a Landscape |  | 1948 | 9 | +
 - Stephen Drury | Catalyst | 1995
+- Alexei Lubimov | ECM | 2002
 John Cage | 4′33″ |  | 1952 | 5
 - Amadinda Percussion Group | Hungaroton | 1989
 Simeon ten Holt | Canto Ostinato |  | 1976 | 75 | +
 - Kees Wieringa, Polo de Haas | Emergo | 1996
+- Assia Cunego | Etcetera | 2009
 Arvo Pärt | Für Alina |  | 1976 | 3 | +
 - Alexander Malter | ECM | 1999
+- Ralph van Raat | Naxos | 2011
 Morton Feldman | Triadic Memories |  | 1981 | 90
 - Marilyn Nonken | Mode | 2004
 Morton Feldman | For Bunita Marcus |  | 1985 | 72

@@ -3,6 +3,7 @@
 ## Troubadours, trouvères & Minnesang | troubadours-minnesang | medieval | Les premiers auteurs-compositeurs d'Europe : amour lointain, croisades et danses de mai.
 Bernart de Ventadorn | Can vei la lauzeta mover |  | c1170 | 6 | +
 - Paul Hillier, Stephen Stubbs, Andrew Lawrence-King, Erin Headley | ECM | 1989 | period
+- Joel Cohen, Camerata Mediterranea | Erato | 1994 | period
 Raimbaut de Vaqueiras | Kalenda maya |  | c1195 | 4
 - René Clemencic, Clemencic Consort | Harmonia Mundi | 1977 | period
 Comtessa de Dia | A chantar m'er de so |  | c1200 | 6
@@ -11,6 +12,7 @@ Walther von der Vogelweide | Palästinalied |  | c1228 | 7
 - Thomas Binkley, Studio der frühen Musik | Telefunken | 1966 | period
 Alfonso X | Cantigas de Santa María |  | c1280 | 70 | +
 - Jordi Savall, La Capella Reial de Catalunya, Hespèrion XX | Astrée | 1993 | period
+- Sequentia | Deutsche Harmonia Mundi | 1992 | period
 Adam de la Halle | Le Jeu de Robin et Marion |  | c1283 | 40
 - Tonus Peregrinus | Naxos | 2006 | period
 
@@ -24,6 +26,7 @@ Josquin des Prez | Chansons |  | c1500 | 60
 - The Hilliard Ensemble | EMI | 1984
 Clément Janequin | Le Chant des oiseaux |  | 1528 | 6 | +
 - Dominique Visse, Ensemble Clément Janequin | Harmonia Mundi | 1983 | period
+- The Scholars of London | Naxos | 1994
 Clément Janequin | Les Cris de Paris |  | c1530 | 6 | +
 - Dominique Visse, Ensemble Clément Janequin | Harmonia Mundi | 1982 | period
 Orlande de Lassus | Chansons |  | c1570 | 60
@@ -32,6 +35,7 @@ Orlande de Lassus | Chansons |  | c1570 | 60
 ## Madrigal | madrigal | renaissance | Cinq voix et un poème d'amour : chaque mot a sa couleur, jusqu'aux dissonances de Gesualdo.
 Jacques Arcadelt | Il bianco e dolce cigno |  | 1539 | 3 | +
 - The Hilliard Ensemble | EMI | 1992
+- Leonardo García Alarcón, Cappella Mediterranea | Ricercar | 2018 | period
 Luca Marenzio | Madrigaux à cinq voix, livre I |  | 1580 | 55
 - La Compagnia del Madrigale | Glossa | 2013
 Luzzasco Luzzaschi | Madrigali per cantare e sonare |  | 1601 | 45
@@ -47,18 +51,21 @@ Claudio Monteverdi | Madrigaux guerriers et amoureux, livre VIII | SV 146-167 | 
 ## Chanson au luth | lute-song | renaissance | Une voix, un luth, et la mélancolie à la mode de Londres ; les violes la reprennent.
 John Dowland | The First Booke of Songes |  | 1597 | 75 | +
 - Anthony Rooley, The Consort of Musicke | L'Oiseau-Lyre | 1976 | period
+- Grace Davidson, David Miller | Signum Classics | 2018 | period
 John Dowland | The Second Booke of Songs |  | 1600 | 75
 - Anthony Rooley, The Consort of Musicke | L'Oiseau-Lyre | 1977 | period
 Thomas Campion | A Booke of Ayres |  | 1601 | 60
 - Steven Rickards, Dorothy Linell | Naxos | 1999 | period
 John Dowland | Lachrimae, or Seaven Teares |  | 1604 | 65 | +
 - Jordi Savall, Hespèrion XX | Astrée | 1988 | period
+- Phantasm, Elizabeth Kenny | Linn Records | 2016 | period
 John Danyel | Songs for the Lute, Viol and Voice |  | 1606 | 60
 - Nigel Short, David Miller | Hyperion | 1995 | period
 
 ## Air & cantate de chambre baroques | baroque-chamber-airs-cantatas | baroque | Une voix et quelques cordes dans un salon : soupirs, colères et plaintes en quinze minutes.
 Barbara Strozzi | Diporti di Euterpe | op. 7 | 1659 | 65 | +
 - Susanne Rydén, Musica Fiorita | Harmonia Mundi | 2000 | period
+- Emanuela Galli, Paul Beier, Ensemble Galilei | Stradivarius | 1998 | period
 Barbara Strozzi | Arie | op. 8 | 1664 | 60
 - Leonardo García Alarcón, Cappella Mediterranea, Mariana Flores | Ambronay | 2009 | period
 Michel Lambert | Airs de cour |  | 1689 | 55
