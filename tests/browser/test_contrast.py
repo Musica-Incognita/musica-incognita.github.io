@@ -3,7 +3,7 @@ doit ressortir est deux niveaux au-dessus de son fond, une ligne survolée un se
 import os
 import unittest
 
-from commun import PageTest
+from shared import PageTest
 
 # deux niveaux d'écart : 1,22 au moins entre gris, 1,18 entre une couleur et un gris de même niveau (à peine plus claire ou foncée)
 DEUX_NIVEAUX = 1.18

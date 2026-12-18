@@ -14,7 +14,7 @@ toute mise en prod ; minimal (--fast), pour les petits commits locaux faits en s
    (artistes, sous-genres, familles…), chacune avec titre, description et image d'aperçu existante.
 3. Pages ouvertes dans Chromium, servies comme sur GitHub Pages (scripts/server.py) : aucune erreur JavaScript ni
    valeur de l'URL injectée, sur les pages de référence et des adresses à risque ; liens internes en vrais chemins.
-   Tests d'interface (tests/navigateur/, Playwright), en parallèle : clics, clavier, historique, filtres, recherche, mobile.
+   Tests d'interface (tests/browser/, Playwright), en parallèle : clics, clavier, historique, filtres, recherche, mobile.
 4. Comparaison avec un commit de référence (construit dans un git worktree temporaire, servi de même) : DOM de
    plusieurs pages (scripts et attributs techniques retirés) et captures d'écran (ordinateur, mobile, clair, sombre)
    comparées pixel à pixel. Un écart n'est pas forcément une erreur : il doit correspondre au changement voulu.
@@ -74,12 +74,12 @@ CLASSICAL_SHOTS = [(size, flags, r) for size, flags in (("1400,1000", ""), ("140
                    for r in (CLASSICAL_ROUTES[0], CLASSICAL_ROUTES[2], CLASSICAL_ROUTES[3], CLASSICAL_ROUTES[5])]
 FAST_ROUTES = ["/?lang=fr", "/artist/the-beatles/?lang=fr", "/ranking/?lang=en", "/?lang=fr&country=FR&decade=1970", f"/?decade={XSS}", "/inconnu/",
                *CLASSICAL_ROUTES[:1], *CLASSICAL_ROUTES[3:4], *CLASSICAL_ROBUST[3:]]
-# --fast : tests d'interface essentiels (début du nom) ; test_contrastes.py se limite alors à quelques pages (MI_FAST)
-FAST_TESTS = ["test_contrastes.", "test_classical_contrastes.", "test_mobile.", "test_interface.Interface.test_fiche_artiste_sans_defilement",
+# --fast : tests d'interface essentiels (début du nom) ; test_contrast.py se limite alors à quelques pages (MI_FAST)
+FAST_TESTS = ["test_contrast.", "test_classical_contrast.", "test_mobile.", "test_interface.Interface.test_fiche_artiste_sans_defilement",
               "test_interface.Interface.test_liens_des_familles", "test_interface.Interface.test_artistes_proches",
               "test_classical.App.test_navigation_et_historique", "test_classical.App.test_chaque_page_de_la_base_s_affiche",
               "test_classical.App.test_adresse_inconnue"]
-BROWSER_TESTS = ROOT / "tests" / "navigateur"
+BROWSER_TESTS = ROOT / "tests" / "browser"
 JOBS = min(4, os.cpu_count() or 1)  # navigateurs lancés en même temps
 
 
@@ -189,9 +189,9 @@ def data_checks():
     print(f"  sous-genres de {SUB_LIMIT} artistes ou plus : {', '.join(big) or 'aucun'}")
     print(f"  familles de {FAM_LIMIT} sous-genres ou plus : {', '.join(wide) or 'aucune'}")
     # crédits de classement qu'aucune fiche n'accueille : le rapport doit rester vide, hors compilations
-    absent = [l.split("\t")[0] for l in (ROOT / "data" / "reports" / "charts-artistes-absents.tsv").read_text(encoding="utf-8").splitlines()
+    absent = [l.split("\t")[0] for l in (ROOT / "data" / "reports" / "charts-missing-artists.tsv").read_text(encoding="utf-8").splitlines()
               if l.strip() and not re.search(r"various|compil|soundtrack|bande originale", l, re.I)]
-    print(f"  crédits de classement sans fiche (charts-artistes-absents.tsv) : {', '.join(absent) or 'aucun'}")
+    print(f"  crédits de classement sans fiche (charts-missing-artists.tsv) : {', '.join(absent) or 'aucun'}")
     # traductions des données (data/i18n/<code>.json) : pays utilisés, et classements dont le nom est en français
     no_en = []
     for f in sorted((ROOT / "data" / "i18n").glob("*.json")):
@@ -220,19 +220,19 @@ def interface_ids():
 
 
 def interface_tests(fast=False, extra=()):
-    """Tests d'interface (tests/navigateur/, Playwright) : le site servi comme GitHub Pages, piloté au clavier et à la
+    """Tests d'interface (tests/browser/, Playwright) : le site servi comme GitHub Pages, piloté au clavier et à la
     souris (navigation, historique, filtres, recherche, langue, thème, tiroir mobile). Aussi lancés par GitHub Actions
     avant chaque publication."""
     try:
         import playwright  # noqa: F401
     except ImportError:
-        print("== Tests d'interface (tests/navigateur/)\n  Playwright absent : pip install --user -r tests/navigateur/requirements.txt,"
+        print("== Tests d'interface (tests/browser/)\n  Playwright absent : pip install --user -r tests/browser/requirements.txt,"
               " puis python3 -m playwright install --only-shell chromium")
         return False
     ids = interface_ids()
     for x in extra:
         if not any(i.startswith(f"test_{x}.") or x in i for i in ids):
-            sys.exit(f"--tests {x} : aucun test de ce nom dans tests/navigateur/")
+            sys.exit(f"--tests {x} : aucun test de ce nom dans tests/browser/")
     if fast:
         ids = [i for i in ids if i.startswith(tuple(FAST_TESTS)) or any(i.startswith(f"test_{x}.") or x in i for x in extra)]
     print(f"== Tests d'interface des deux sites (Playwright, {JOBS} à la fois)")

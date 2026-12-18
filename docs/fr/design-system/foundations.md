@@ -83,7 +83,7 @@ contour `--btn-line` (contraste d'au moins 1,9 avec la surface), ce qui les dist
 `--el`, que chaque surface déclare (bloc « surfaces » de `src/style.css`). Une nouvelle surface déclare son `--el`, et `--el-gold` si elle porte des badges de classement.
 
 Deux niveaux ont au moins 1,18 de contraste entre eux ; `--fg`, `--mut` et `--link` gardent au moins 4,5 sur tous les niveaux, le texte de
-famille (`--fc`) sur les niveaux 0 à 2. `tests/navigateur/test_contrastes.py` le vérifie sur chaque sorte de page, dans les deux thèmes, sur
+famille (`--fc`) sur les niveaux 0 à 2. `tests/browser/test_contrast.py` le vérifie sur chaque sorte de page, dans les deux thèmes, sur
 ordinateur et mobile : échelles, éléments sur leur fond, lignes survolées, menus, tout le texte affiché (WCAG AA), contour des champs.
 
 ## Couleurs de famille

@@ -306,7 +306,7 @@ class Classements(unittest.TestCase):
                    e("rs-indonesia", 46, "Gigi", "Dunia"), e("rs-indonesia", 63, "Bubi Chen", "Fabulous 5"),
                    e("rs-500", 400, "Loin", "E")]
         charts, artists, _ = self.lancer_classements(seeds, entries)
-        absents = {l.split("\t")[0] for l in (self.tmp / "charts-artistes-absents.tsv").read_text(encoding="utf-8").splitlines()}
+        absents = {l.split("\t")[0] for l in (self.tmp / "charts-missing-artists.tsv").read_text(encoding="utf-8").splitlines()}
         self.assertEqual(absents, {"Vingtième", "Deux fois", "Loin"})
         self.assertEqual([x["t"] for x in artists["gigi"]["albums"]], ["Gigi"])
         self.assertEqual([x["t"] for x in artists["bubi-chen"]["albums"]], ["Kedamaian", "Fabulous 5"])
@@ -319,7 +319,7 @@ class Classements(unittest.TestCase):
         entries = [e("rs-latin-rock", 25, "Dernier", "A"), e("rs-latin-rock", 26, "Trop loin", "B"),
                    e("rs-latin-rock", 40, "Zoé", "Memo Rex"), e("rs-latin-rock", 41, "Porter", "Atemahawke")]
         _, artists, _ = self.lancer_classements(seeds, entries)
-        absents = {l.split("\t")[0] for l in (self.tmp / "charts-artistes-absents.tsv").read_text(encoding="utf-8").splitlines()}
+        absents = {l.split("\t")[0] for l in (self.tmp / "charts-missing-artists.tsv").read_text(encoding="utf-8").splitlines()}
         self.assertEqual(absents, {"Dernier"})
         self.assertEqual([x["t"] for x in artists["zoe"]["albums"]], ["Zoé", "Memo Rex"])
         self.assertEqual([x["t"] for x in artists["porter"]["albums"]], ["Night"])

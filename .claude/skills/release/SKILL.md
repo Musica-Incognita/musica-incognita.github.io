@@ -1,5 +1,5 @@
 ---
-name: mise-en-prod
+name: release
 description: Release of a major or minor version of Musica Incognita (x.Y.0) - documentation, changelog, tests, screenshots, merge of the version branch into main, tag, verification of the online site, deletion of the branch. Use it as soon as the user says "mets en prod", "mise en prod", "livre", "publie", "sors", "release" or "ship" a version ("mets la v3 en prod"), or asks to merge a version branch into main.
 ---
 
@@ -64,11 +64,11 @@ in the footer.
 
 ```sh
 python3 scripts/make.py images     # preview images: up-to-date key figures
-python3 scripts/make.py captures   # docs/design-system/screenshots/ and docs/screenshots/
+python3 scripts/make.py screenshots   # docs/design-system/screenshots/ and docs/screenshots/
 ```
 
 **Look at** the screenshots (Read tool), especially those of the READMEs: whole page, right language, right theme, nothing
-broken. A new page or feature deserves its own screenshot: add it to `CAPTURES` (`scripts/captures.py`) and to the table
+broken. A new page or feature deserves its own screenshot: add it to `CAPTURES` (`scripts/screenshots.py`) and to the table
 in `docs/design-system/README.md` (and its version in `docs/fr/`); those of the classical site are shown in `docs/classical.md` (same).
 
 ## 5. Checks

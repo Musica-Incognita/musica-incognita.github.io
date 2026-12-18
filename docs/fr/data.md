@@ -86,7 +86,7 @@ RateYourMusic n'a pas pu être utilisé : le site bloque tout accès automatisé
 ## Format des seeds
 
 Un fichier par famille, `data/seeds/NN_<famille>.txt` (`01_rock.txt` … `22_experimental-soundtracks.txt`, nommés d'après l'identifiant), dans l'ordre des
-familles ; `00_familles.txt` fixe cet ordre (place à l'accueil, couleur) et l'identifiant anglais de chaque famille. Les fichiers sont lus dans l'ordre alphabétique.
+familles ; `00_families.txt` fixe cet ordre (place à l'accueil, couleur) et l'identifiant anglais de chaque famille. Les fichiers sont lus dans l'ordre alphabétique.
 L'ordre des blocs `##` d'un fichier est celui des sous-genres de la famille sur le site (par filiation et par époque ; dans les tuiles de l'accueil, par nombre d'artistes),
 l'ordre des lignes d'un bloc celui de ses artistes (définitions et références `@` mêlées). Exemple :
 
@@ -103,7 +103,7 @@ LTJ Bukem
 
 | Ligne | Sens |
 |---|---|
-| `# FAMILY Nom \| identifiant` | Déclare une famille et son identifiant anglais (adresse `/family/<identifiant>/`, couleur, image d'aperçu), dans `00_familles.txt` |
+| `# FAMILY Nom \| identifiant` | Déclare une famille et son identifiant anglais (adresse `/family/<identifiant>/`, couleur, image d'aperçu), dans `00_families.txt` |
 | `# FAMILY Nom` | Ouvre une famille déjà déclarée (ou la crée, identifiant tiré du nom) |
 | `## Nom \| identifiant \| époque \| description` | Ouvre un sous-genre. L'identifiant, en anglais (slug du nom anglais), fait l'adresse `/subgenre/<identifiant>/` et la clé des traductions ; époque et description peuvent rester vides. Un `## Nom` déjà défini dans la même famille complète le sous-genre existant |
 | `Artiste \| pays \| composition \| albums > proches` | Définit un artiste dans le sous-genre courant |
@@ -304,7 +304,7 @@ Dans `data/reports/`, versionnés pour suivre leur évolution d'une mise à jour
 | Fichier | Écrit par | Contenu | Attendu |
 |---|---|---|---|
 | `build-warnings.txt` | `build.py` | Années différentes de MusicBrainz, références inconnues, doublons, traductions manquantes | À relire après chaque changement de seeds |
-| `charts-artistes-absents.tsv` | `build.py` | Crédits de classement qu'aucune fiche n'accueille | Vide, hors compilations |
+| `charts-missing-artists.tsv` | `build.py` | Crédits de classement qu'aucune fiche n'accueille | Vide, hors compilations |
 | `verification-report.tsv` | `enrich.py` | Albums introuvables, pays ou genre divergents d'après MusicBrainz | À examiner au cas par cas |
 
 `check.py` (même en `--static`, donc à chaque déploiement) refuse aussi : un album du classement absent de sa fiche, un
@@ -325,7 +325,7 @@ adresse, rendu comparé au dernier commit).
 **Retirer un artiste**
 
 1. Se poser les cinq mêmes questions. Ne jamais retirer un artiste cité par un classement généraliste ou de genre (champ
-   `c` de ses albums dans `data/db.json`) : `charts-artistes-absents.tsv` doit rester vide. Exception : une longue liste
+   `c` de ses albums dans `data/db.json`) : `charts-missing-artists.tsv` doit rester vide. Exception : une longue liste
    nationale limitée par `keep_top`, `keep_albums` et `country` dans `data/chart-lists.json`.
 2. Supprimer sa ligne dans les seeds. S'il est cité ailleurs par `@Artiste`, y déplacer plutôt sa définition complète ;
    supprimer aussi son nom après le `>` d'autres artistes.
@@ -367,7 +367,7 @@ Critères (décisions de l'utilisateur, 2026-12-10) :
 - **Taille** : 50 albums environ au moins.
 - **Poids** : 1 pour une liste tous genres, 0,5 pour une liste de genre ou nationale.
 - **Pas de doublon** : une version plus récente de la même liste remplace l'ancienne.
-- Les artistes qu'elle cite et qui manquent à la base sont ajoutés aux seeds : `charts-artistes-absents.tsv` reste
+- Les artistes qu'elle cite et qui manquent à la base sont ajoutés aux seeds : `charts-missing-artists.tsv` reste
   vide (hors compilations). Longue liste nationale : les artistes majeurs seulement (`country`, `keep_top`, `keep_albums`).
 
 1. Dans `charts.py` : un analyseur qui renvoie `{rang: (artiste, album, année)}`, ajouté à `lists` dans `main()`. Une liste en tableau Wikipédia se lit avec `wp_table()` (langue, page, colonnes).
@@ -375,4 +375,4 @@ Critères (décisions de l'utilisateur, 2026-12-10) :
    genre ou national). Un artiste crédité autrement que dans la base (« Zucchero Fornaciari ») va dans
    `artist_aliases` de `data/chart-fixes.json`.
 3. Le nom anglais dans `data/i18n/en.json` (`charts`) si besoin.
-4. `python3 scripts/make.py data`, puis relire `charts-artistes-absents.tsv`.
+4. `python3 scripts/make.py data`, puis relire `charts-missing-artists.tsv`.

@@ -28,7 +28,7 @@ narrow lists. The pages are in `src/classical.js`, the rest of the application (
 
 ## Screenshots
 
-Retaken with the main site's, by `python3 scripts/make.py captures` (list in `scripts/captures.py`).
+Retaken with the main site's, by `python3 scripts/make.py screenshots` (list in `scripts/screenshots.py`).
 
 ![Musica Incognita Classical home page](screenshots/classical-home-en.png)
 

@@ -119,7 +119,7 @@ def parse_seeds(warn):
             if not line or (line.startswith("#") and not line.startswith(("# FAMILY", "## "))):
                 continue
             if line.startswith("# FAMILY"):
-                # « # FAMILY Nom | identifiant » (00_familles.txt : identifiant anglais, adresse /family/<identifiant>/) ;
+                # « # FAMILY Nom | identifiant » (00_families.txt : identifiant anglais, adresse /family/<identifiant>/) ;
                 # ensuite « # FAMILY Nom » suffit. Sans identifiant, celui-ci est tiré du nom.
                 name, _, fid = (p.strip() for p in line[8:].partition("|"))
                 fam = next((x for x in families if x["name"] == name), None)
@@ -749,7 +749,7 @@ def aggregate_charts(artists):
     for g in groups.values():
         if g.get("a") and not g.get("y"):
             g["y"] = next((x.get("y") for x in artists[g["a"]]["albums"] if x["t"] == g["t"]), None)
-    (REPORTS / "charts-artistes-absents.tsv").write_text(
+    (REPORTS / "charts-missing-artists.tsv").write_text(
         "".join(f"{n}\t" + " ; ".join(f"{t} ({y})" for t, y in v) + "\n" for n, v in sorted(absent.items())), encoding="utf-8")
 
     # pondération : un classement tous genres confondus vaut 1, un classement consacré à un genre vaut 0,5.

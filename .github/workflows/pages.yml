@@ -35,10 +35,10 @@ jobs:
         run: python3 scripts/check.py --static --no-build
       - name: Installation de Playwright (Chromium sans affichage)
         run: |
-          python3 -m pip install -r tests/navigateur/requirements.txt
+          python3 -m pip install -r tests/browser/requirements.txt
           python3 -m playwright install --with-deps --only-shell chromium
       - name: Tests d'interface des deux sites (navigation, filtres, recherche, mobile)
-        run: python3 -m unittest discover -s tests/navigateur -v
+        run: python3 -m unittest discover -s tests/browser -v
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9  # v5.0.0
         with:
           path: _site

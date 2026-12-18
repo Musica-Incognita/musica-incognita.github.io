@@ -49,7 +49,7 @@ inconsistencies found were then fixed (see [findings.md](findings.md)) and the d
 ## Screenshots
 
 Retaken for every major or minor version (2.5 → 2.6, 2.x → 3.0), not for every build version (2.5.1 → 2.5.2),
-with `python3 scripts/make.py captures` (list in `scripts/captures.py`), on the site served locally, in English except the home pages shown in the French
+with `python3 scripts/make.py screenshots` (list in `scripts/screenshots.py`), on the site served locally, in English except the home pages shown in the French
 documents, without scrolling:
 
 | File | Address | Size | Theme |

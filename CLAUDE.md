@@ -8,7 +8,7 @@ French: `docs/X.md` and `docs/fr/X.md` (same tree), `README.md` and `README.fr.m
 
 ## Pipeline
 
-- Entry point: `python3 scripts/make.py site | check | serve | images | captures | data | all` runs the scripts in
+- Entry point: `python3 scripts/make.py site | check | serve | images | screenshots | data | all` runs the scripts in
   the right order (rankings before MusicBrainz, logo before icons, `og.py` between two builds). Each script
   can still be used on its own.
 - Interface: edit only `src/index.html` (structure), `src/style.css` (style), `src/app.js` (application shared by both sites), `src/main.js`
@@ -100,7 +100,7 @@ where the artists come from, supporting files, procedures). Rules not to forget:
 - Every new subgenre, family or ranking has its translation in each `data/i18n/<code>.json`.
 - After a rebuild, read `data/reports/build-warnings.txt` (a difference in years that has been examined and kept goes into
   `data/year-checks.json`, a wrong year is fixed in the seed) and check that
-  `data/reports/charts-artistes-absents.tsv` stays empty (apart from compilations).
+  `data/reports/charts-missing-artists.tsv` stays empty (apart from compilations).
 - Never get around a site that blocks automated access (RateYourMusic, NPR…). All the scripts' requests
   identify themselves with `USER_AGENT` (`build.py`): a robot that says its name, never a browser.
 
@@ -115,7 +115,7 @@ where the artists come from, supporting files, procedures). Rules not to forget:
   `comp` field), as words in the API.
 - One fixed colour per family (`FAM_COLOR`: oklch hue, or black/burgundy/brown/denim/olive/petrol/grey tone, one range per home page column) carried over to its pages; dark mode through `light-dark()`. `--fc` for
   text and rules, `--fs` for fills under white text, `--f-1` to `--f-4` for backgrounds.
-- Colour scales: greys `--g-0` to `--g-7` (0 to 4: backgrounds; 5: button outline; 6: field outline; 7: secondary text), families `--f-1` to `--f-4`, gold `--gold-2` and `--gold-3`, same lightness at the same level. A small element that must stand out (button, pill, label…) is always **two levels** above its background, a large surface (hovered row) only **one**, in light and dark mode: use `--el`, declared by each surface, never a grey chosen by hand; buttons and pills in light mode are white with a `--btn-line` outline (`docs/design-system/foundations.md`; checked by `test_contrastes.py`).
+- Colour scales: greys `--g-0` to `--g-7` (0 to 4: backgrounds; 5: button outline; 6: field outline; 7: secondary text), families `--f-1` to `--f-4`, gold `--gold-2` and `--gold-3`, same lightness at the same level. A small element that must stand out (button, pill, label…) is always **two levels** above its background, a large surface (hovered row) only **one**, in light and dark mode: use `--el`, declared by each surface, never a grey chosen by hand; buttons and pills in light mode are white with a `--btn-line` outline (`docs/design-system/foundations.md`; checked by `test_contrast.py`).
 - Design system: described in `docs/design-system/` (foundations, components, pages, web, mobile, findings,
   screenshots): update it after a change of style. Family colours: `data-fam` attribute (generated style sheet). Only measured values: `--band-h`, `--sub-h`, `--foot-h`, `--top-h` and `--title-h` (heights of the band, its subtitle, the footer, the header and the title of the ranking and the map, written as `:root` tokens in the `#dyn` style sheet by `src/app.js`). Tokens are the CSS variables of the `:root` block of `src/style.css`. No hard-coded value and no
   `style` attribute: scales `--s-*` (4px steps), `--t-*`, `--r-sm/md/lg/pill`, `--ctl-h-*`, `--icon-*`, `--check-*`,
@@ -148,7 +148,7 @@ where the artists come from, supporting files, procedures). Rules not to forget:
   on the merge commit (see “Releasing”).
   Each tag has its section in `CHANGELOG.md` (English) and `CHANGELOG.fr.md` (French): visible changes, in
   brief; what has been published since the last tag goes into the “x.y.x” or “Unreleased” section.
-  For every major or minor version (x or y changes, not z): retake, with `make.py captures`, the screenshots in `docs/design-system/screenshots/` and
+  For every major or minor version (x or y changes, not z): retake, with `make.py screenshots`, the screenshots in `docs/design-system/screenshots/` and
   `docs/screenshots/` (same pages, sizes and themes; list in `docs/design-system/README.md`).
 - Composition icons as SVG (`ICO`), not as Unicode characters (alignment).
 - Flags: country emoji drawn by the font `src/static/assets/fonts/TwemojiCountryFlags.woff2` (Twemoji, CC BY 4.0, credited
@@ -168,13 +168,13 @@ where the artists come from, supporting files, procedures). Rules not to forget:
   `enrich.py`, tidy data, Chromium launches, documentation in two languages), run
   by `check.py` (also in CI) or on their own: `python3 -m unittest discover -s tests`. A bug fixed in `build.py`
   gets a test there.
-- Interface tests: `tests/navigateur/` (Playwright, `unittest`; shared tools in `commun.py`: site served by
+- Interface tests: `tests/browser/` (Playwright, `unittest`; shared tools in `shared.py`: site served by
   `scripts/server.py`, fresh page for each test, failure on any JavaScript error). Navigation and history, old links leading to 404,
   filters, multiple-choice lists, search (ARIA), languages (loading, plurals), theme, “Listen” button, mobile drawer, filter column, world map, contrast (light and dark). No `__init__.py`:
   unit test discovery does not go into it. Run by `check.py` and by GitHub Actions before every
-  publication (a failure blocks publication), or on their own: `python3 -m unittest discover -s tests/navigateur` (site
-  built beforehand). Version pinned in `tests/navigateur/requirements.txt`; local installation:
-  `pip install --user --break-system-packages -r tests/navigateur/requirements.txt` (Linux Mint's protected Python),
+  publication (a failure blocks publication), or on their own: `python3 -m unittest discover -s tests/browser` (site
+  built beforehand). Version pinned in `tests/browser/requirements.txt`; local installation:
+  `pip install --user --break-system-packages -r tests/browser/requirements.txt` (Linux Mint's protected Python),
   then `python3 -m playwright install --only-shell chromium`. An interaction bug fixed in the JavaScript code gets a
   test there, which must fail without the fix.
 - Two levels of checking, always with exit code 0 (the user's rule): **`python3 scripts/check.py --fast`** (about 1 minute; a few pages, essential
@@ -199,12 +199,12 @@ where the artists come from, supporting files, procedures). Rules not to forget:
 
 ### Releasing
 
-When the user says to release a version (“mets en prod la version…”): follow the `mise-en-prod` skill
-(`.claude/skills/mise-en-prod/SKILL.md`), in full and in order. The request counts as agreement for all of these steps:
+When the user says to release a version (“mets en prod la version…”): follow the `release` skill
+(`.claude/skills/release/SKILL.md`), in full and in order. The request counts as agreement for all of these steps:
 
 1. documentation up to date, in English and in French (`README`, `docs/` and `docs/fr/`), and `CLAUDE.md`;
 2. `CHANGELOG.md` and `CHANGELOG.fr.md`: the version's section dated and complete;
-3. preview images and screenshots retaken (`make.py images`, `make.py captures`), then looked at;
+3. preview images and screenshots retaken (`make.py images`, `make.py screenshots`), then looked at;
 4. `check.py` with exit code 0, and both sites looked at on desktop and on mobile;
 5. merge into `main` (`--no-ff`), `vX.Y.0` tag on the merge commit, pushed together;
 6. online site verified (`scripts/verify_live.py` with exit code 0);

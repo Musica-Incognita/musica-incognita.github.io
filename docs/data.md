@@ -86,7 +86,7 @@ RateYourMusic could not be used: the site blocks all automated access (do not tr
 ## Seed format
 
 One file per family, `data/seeds/NN_<family>.txt` (`01_rock.txt` … `22_experimental-soundtracks.txt`, named after the id), in the order of the
-families; `00_familles.txt` sets that order (place on the home page, colour) and each family's English id. Files are read in alphabetical order.
+families; `00_families.txt` sets that order (place on the home page, colour) and each family's English id. Files are read in alphabetical order.
 The order of the `##` blocks in a file is the order of the family's subgenres on the site (by lineage and by period; on the home page cards, by number of artists); the
 order of the lines in a block is the order of its artists (definitions and `@` references mixed). The seeds are written in
 French. Example:
@@ -104,7 +104,7 @@ LTJ Bukem
 
 | Line | Meaning |
 |---|---|
-| `# FAMILY Name \| id` | Declares a family and its English id (address `/family/<id>/`, colour, preview image), in `00_familles.txt` |
+| `# FAMILY Name \| id` | Declares a family and its English id (address `/family/<id>/`, colour, preview image), in `00_families.txt` |
 | `# FAMILY Name` | Opens a family already declared (or creates it, with an id derived from the name) |
 | `## Name \| id \| period \| description` | Opens a subgenre. The id, in English (slug of the English name), makes the address `/subgenre/<id>/` and the translation key; period and description may be left empty. A `## Name` already defined in the same family adds to the existing subgenre |
 | `Artist \| country \| composition \| albums > related` | Defines an artist in the current subgenre |
@@ -299,7 +299,7 @@ In `data/reports/`, versioned so that changes can be followed from one update to
 | File | Written by | Content | Expected |
 |---|---|---|---|
 | `build-warnings.txt` | `build.py` | Years that differ from MusicBrainz, unknown references, duplicates, missing translations | To be read again after every change to the seeds |
-| `charts-artistes-absents.tsv` | `build.py` | Ranking credits that no artist page covers | Empty, apart from compilations |
+| `charts-missing-artists.tsv` | `build.py` | Ranking credits that no artist page covers | Empty, apart from compilations |
 | `verification-report.tsv` | `enrich.py` | Albums not found, country or gender that differ according to MusicBrainz | To be examined case by case |
 
 `check.py` (even with `--static`, so on every deployment) also rejects: a ranking album missing from its artist page, an
@@ -320,7 +320,7 @@ page per address, rendering compared with the last commit).
 **Removing an artist**
 
 1. Ask the same five questions. Never remove an artist cited by an all-genre or genre ranking (`c` field of their albums
-   in `data/db.json`): `charts-artistes-absents.tsv` must stay empty. Exception: a long national list limited by
+   in `data/db.json`): `charts-missing-artists.tsv` must stay empty. Exception: a long national list limited by
    `keep_top`, `keep_albums` and `country` in `data/chart-lists.json`.
 2. Delete their line in the seeds. If they are cited elsewhere with `@Artist`, move the full definition there instead; also
    delete their name after the `>` of other artists.
@@ -361,7 +361,7 @@ Criteria (decided by the user, 2026-12-10):
 - **Size**: at least about 50 albums.
 - **Weight**: 1 for an all-genre list, 0.5 for a genre or national list.
 - **No duplicates**: a newer version of the same list replaces the old one.
-- The artists it cites that are missing from the database are added to the seeds: `charts-artistes-absents.tsv` stays
+- The artists it cites that are missing from the database are added to the seeds: `charts-missing-artists.tsv` stays
   empty (apart from compilations). Long national list: major artists only (`country`, `keep_top`, `keep_albums`).
 
 1. In `charts.py`: a parser that returns `{rank: (artist, album, year)}`, added to `lists` in `main()`. A list in a Wikipedia table is read with `wp_table()` (language, page, columns).
@@ -369,4 +369,4 @@ Criteria (decided by the user, 2026-12-10):
    artist credited differently from the database (“Zucchero Fornaciari”) goes into `artist_aliases` in
    `data/chart-fixes.json`.
 3. The English name in `data/i18n/en.json` (`charts`) if needed.
-4. `python3 scripts/make.py data`, then read `charts-artistes-absents.tsv`.
+4. `python3 scripts/make.py data`, then read `charts-missing-artists.tsv`.

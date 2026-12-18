@@ -15,7 +15,7 @@ change is made in both (checked by `tests/test_docs.py`).
 | [design-system/](design-system/) | Interface: foundations (tokens, family colours, typography), components and size scale, page templates, desktop and mobile, findings; [online catalogue](https://musica-incognita.github.io/docs/design-system/catalogue.html) |
 | [screenshots/](screenshots/) | Screenshots used by the READMEs and by the classical site's page |
 
-The commands are gathered in `scripts/make.py` (`site`, `check`, `serve`, `images`, `captures`, `data`, `all`); the licenses
+The commands are gathered in `scripts/make.py` (`site`, `check`, `serve`, `images`, `screenshots`, `data`, `all`); the licenses
 are in [LICENSE](../LICENSE) (code) and [LICENSE-DATA.md](../LICENSE-DATA.md) (editorial content).
 
 ## Building and publishing
@@ -41,7 +41,7 @@ changed. The other files (fonts, logo, icons, preview images) rarely change and 
 browser opens (the site cannot be opened with `file://`).
 
 On every push to `main`, GitHub Actions (`.github/workflows/pages.yml`) runs `build.py`, `check.py --static` and the
-interface tests (`tests/navigateur/`, Playwright and its headless Chromium) with Python 3.12, then publishes
+interface tests (`tests/browser/`, Playwright and its headless Chromium) with Python 3.12, then publishes
 `_site/` to GitHub Pages; a failed check or test blocks publication. The build job has read-only rights; only the
 publishing job can deploy. Actions are pinned by commit hash.
 
@@ -49,6 +49,6 @@ publishing job can deploy. Actions are pinned by commit hash.
 
 A major or minor version (`X.Y.0`) comes from merging a version branch into `main`, with a `vX.Y.0` tag on the merge
 commit. Full procedure (documentation, changelog, screenshots, checks, merge, online verification, deletion of the
-branch): [.claude/skills/mise-en-prod/SKILL.md](../.claude/skills/mise-en-prod/SKILL.md).
+branch): [.claude/skills/release/SKILL.md](../.claude/skills/release/SKILL.md).
 `python3 scripts/verify_live.py` waits for the publication, then checks that the public site serves the expected version
 and commit and that its main pages display without errors.

@@ -2,7 +2,7 @@
 import re
 import unittest
 
-from commun import PageTest, expect
+from shared import PageTest, expect
 
 REQ = "/work/wolfgang-amadeus-mozart-requiem-in-d-minor/"
 

@@ -15,7 +15,7 @@ changement se fait dans les deux (contrôlé par `tests/test_docs.py`).
 | [design-system/](design-system/README.md) | Interface : fondations (tokens, couleurs de famille, typographie), composants et échelle de tailles, gabarits de pages, web et mobile, constats ; [catalogue en ligne](https://musica-incognita.github.io/docs/design-system/catalogue.fr.html) |
 | [screenshots/](../screenshots/) | Captures utilisées par les README et par la page du site classique |
 
-Les commandes sont réunies dans `scripts/make.py` (`site`, `check`, `serve`, `images`, `captures`, `data`, `all`) ; les licences
+Les commandes sont réunies dans `scripts/make.py` (`site`, `check`, `serve`, `images`, `screenshots`, `data`, `all`) ; les licences
 dans [LICENSE](../../LICENSE) (code) et [LICENSE-DATA.md](../../LICENSE-DATA.md) (contenu éditorial).
 
 ## Construction et publication
@@ -41,7 +41,7 @@ n'ont pas d'empreinte. En local : `./serve.sh` (Linux, macOS) ou `serve.bat` (Wi
 servi comme GitHub Pages et le navigateur s'ouvre (le site ne s'ouvre pas en `file://`).
 
 À chaque push sur `main`, GitHub Actions (`.github/workflows/pages.yml`) lance `build.py`, `check.py --static` et les
-tests d'interface (`tests/navigateur/`, Playwright et son Chromium sans affichage) avec Python 3.12, puis publie
+tests d'interface (`tests/browser/`, Playwright et son Chromium sans affichage) avec Python 3.12, puis publie
 `_site/` sur GitHub Pages ; un contrôle ou un test en échec bloque la publication. Le job de construction n'a que des droits de lecture ; seul celui
 de publication peut déployer. Les actions sont épinglées par empreinte de commit.
 
@@ -49,6 +49,6 @@ de publication peut déployer. Les actions sont épinglées par empreinte de com
 
 Une version majeure ou mineure (`X.Y.0`) naît de la fusion d'une branche de version dans `main`, avec un tag `vX.Y.0` sur
 le commit de fusion. Marche à suivre complète (documentation, journal, captures, contrôles, fusion, vérification en ligne,
-suppression de la branche) : [.claude/skills/mise-en-prod/SKILL.md](../../.claude/skills/mise-en-prod/SKILL.md) (en anglais).
+suppression de la branche) : [.claude/skills/release/SKILL.md](../../.claude/skills/release/SKILL.md) (en anglais).
 `python3 scripts/verify_live.py` attend la publication, puis vérifie que le site public sert bien la version et le commit
 voulus et que ses pages principales s'affichent sans erreur.

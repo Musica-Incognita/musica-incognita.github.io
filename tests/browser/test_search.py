@@ -3,7 +3,7 @@ import re
 import unicodedata
 import unittest
 
-from commun import PageTest, expect
+from shared import PageTest, expect
 
 
 class Recherche(PageTest):

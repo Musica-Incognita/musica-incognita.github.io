@@ -49,12 +49,12 @@ python3 scripts/make.py site      # builds the site into _site/
 python3 scripts/make.py serve     # serves it locally like GitHub Pages (http://127.0.0.1:8000/; --open: opens the browser)
 python3 scripts/make.py check     # checks (tests, tokens, files, rendering compared with the last commit)
 python3 scripts/make.py images    # logo, icons, share preview images
-python3 scripts/make.py captures  # documentation screenshots (every major or minor version)
+python3 scripts/make.py screenshots  # documentation screenshots (every major or minor version)
 python3 scripts/make.py data      # rankings and MusicBrainz (long, network)
 ```
 
 Python 3.10 or later, on its own, for the data and the site; Chromium and Pillow for the images and the checks; Playwright for the
-interface tests (`tests/navigateur/`: navigation, filters, search, mobile; `pip install -r tests/navigateur/requirements.txt`,
+interface tests (`tests/browser/`: navigation, filters, search, mobile; `pip install -r tests/browser/requirements.txt`,
 then `python3 -m playwright install --only-shell chromium`). On every push to `main`, GitHub Actions builds the site,
 runs the checks and the interface tests, and publishes it to GitHub Pages only if they pass; the built site is not
 versioned.
@@ -63,8 +63,8 @@ versioned.
 src/                 pages, style (design tokens), code; src/static/: files copied as is
 data/                seeds (editorial selection), i18n, caches, check reports
 scripts/             make (entry point), build, check, enrich, charts, logo, icons, og, worldmap, catalogue,
-                     api, captures, verify_live, server, chrome, common (what both sites share), classical*
-tests/               unit tests; tests/navigateur/: interface tests (Playwright)
+                     api, screenshots, verify_live, server, chrome, common (what both sites share), classical*
+tests/               unit tests; tests/browser/: interface tests (Playwright)
 docs/                data, design system, screenshots; in English, and in French in docs/fr/ (same tree)
 ```
 

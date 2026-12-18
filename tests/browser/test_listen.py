@@ -1,7 +1,7 @@
 """Bouton « Écouter » : menu des services au premier clic, service mémorisé, réglage du menu « Paramètres »."""
 import unittest
 
-from commun import PageTest, expect
+from shared import PageTest, expect
 
 
 class Ecoute(PageTest):

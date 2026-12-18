@@ -5,7 +5,7 @@ tests lance un Chromium sans affichage, chaque test ouvre une page neuve dans un
 langue et taille d'écran de la classe). Toute erreur JavaScript non interceptée fait échouer le test.
 
 Ce dossier n'a pas de __init__.py : `python3 -m unittest discover -s tests` (tests unitaires, sans navigateur) ne le
-parcourt pas. Lancement : `python3 -m unittest discover -s tests/navigateur` (check.py le fait, et GitHub Actions)."""
+parcourt pas. Lancement : `python3 -m unittest discover -s tests/browser` (check.py le fait, et GitHub Actions)."""
 import re
 import sys
 import unittest

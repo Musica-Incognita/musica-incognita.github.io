@@ -6,7 +6,7 @@
                                               # (--open : ouvre le navigateur ; ./serve.sh, serve.bat)
     python3 scripts/make.py images            # logo, icônes, images d'aperçu des deux sites (après un changement de logo,
                                               # de couleurs, de polices ou de chiffres clés)
-    python3 scripts/make.py captures          # captures de la documentation (à chaque version majeure ou mineure)
+    python3 scripts/make.py screenshots       # captures de la documentation (à chaque version majeure ou mineure)
     python3 scripts/make.py data [étapes]     # classements puis MusicBrainz, puis le site (long, réseau)
     python3 scripts/make.py all               # data, images, check
 
@@ -52,9 +52,9 @@ def images(*_):
         run(s)
 
 
-def captures(*_):
+def screenshots(*_):
     run("build.py")
-    run("captures.py")
+    run("screenshots.py")
 
 
 def data(*stages):
@@ -95,7 +95,7 @@ def all_(*_):
     check()
 
 
-COMMANDS = {"site": site, "check": check, "serve": serve, "images": images, "captures": captures, "data": data, "all": all_}
+COMMANDS = {"site": site, "check": check, "serve": serve, "images": images, "screenshots": screenshots, "data": data, "all": all_}
 
 
 def main():

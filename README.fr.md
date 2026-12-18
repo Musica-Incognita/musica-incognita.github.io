@@ -50,12 +50,12 @@ python3 scripts/make.py site      # construit le site dans _site/
 python3 scripts/make.py serve     # le sert en local comme GitHub Pages (http://127.0.0.1:8000/ ; --open : ouvre le navigateur)
 python3 scripts/make.py check     # vérifie (tests, tokens, fichiers, rendu comparé au dernier commit)
 python3 scripts/make.py images    # logo, icônes, images d'aperçu
-python3 scripts/make.py captures  # captures de la documentation (à chaque version majeure ou mineure)
+python3 scripts/make.py screenshots  # captures de la documentation (à chaque version majeure ou mineure)
 python3 scripts/make.py data      # classements et MusicBrainz (long, réseau)
 ```
 
 Python 3.10 ou plus récent, seul, pour les données et le site ; Chromium et Pillow pour les images et les vérifications ; Playwright pour
-les tests d'interface (`tests/navigateur/` : navigation, filtres, recherche, mobile ; `pip install -r tests/navigateur/requirements.txt`,
+les tests d'interface (`tests/browser/` : navigation, filtres, recherche, mobile ; `pip install -r tests/browser/requirements.txt`,
 puis `python3 -m playwright install --only-shell chromium`). À chaque push sur `main`, GitHub Actions construit le site,
 lance les vérifications et les tests d'interface, et ne le publie sur GitHub Pages que s'ils passent ; le site construit
 n'est pas versionné.
@@ -64,8 +64,8 @@ n'est pas versionné.
 src/                 pages, style (tokens du design system), code ; src/static/ : fichiers copiés tels quels
 data/                seeds (sélection éditoriale), i18n, caches, rapports de contrôle
 scripts/             make (point d'entrée), build, check, enrich, charts, logo, icons, og, worldmap, catalogue,
-                     api, captures, verify_live, server, chrome, common (commun aux deux sites), classical*
-tests/               tests unitaires ; tests/navigateur/ : tests d'interface (Playwright)
+                     api, screenshots, verify_live, server, chrome, common (commun aux deux sites), classical*
+tests/               tests unitaires ; tests/browser/ : tests d'interface (Playwright)
 docs/                données, design system, captures ; en anglais, et en français dans docs/fr/ (même arborescence)
 ```
 

@@ -28,7 +28,7 @@ son icône dans les listes étroites. Les pages sont dans `src/classical.js`, le
 
 ## Captures
 
-Refaites avec celles du site principal, par `python3 scripts/make.py captures` (liste dans `scripts/captures.py`) ; en anglais, sauf la première.
+Refaites avec celles du site principal, par `python3 scripts/make.py screenshots` (liste dans `scripts/screenshots.py`) ; en anglais, sauf la première.
 
 ![Accueil de Musica Incognita Classique](../screenshots/classical-home-fr.png)
 

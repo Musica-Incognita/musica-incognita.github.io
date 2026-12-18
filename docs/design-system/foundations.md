@@ -83,7 +83,7 @@ band, column) are only one level above: on a wide area, two would look heavy. **
 `src/style.css`). A new surface declares its `--el`, and `--el-gold` if it holds ranking badges.
 
 Two levels are at least 1.18 apart in contrast, `--fg`, `--mut` and `--link` keep at least 4.5 on every level, family text (`--fc`) on levels
-0 to 2. `tests/navigateur/test_contrastes.py` checks it on every kind of page, in both themes, on desktop and mobile:
+0 to 2. `tests/browser/test_contrast.py` checks it on every kind of page, in both themes, on desktop and mobile:
 scales, elements against their background, hovered rows, menus, all the displayed text (WCAG AA), outline of the fields.
 
 ## Family colours

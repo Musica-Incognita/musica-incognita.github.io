@@ -2,9 +2,9 @@
 """Refait les captures de la documentation : docs/design-system/screenshots/ et docs/screenshots/ (accueil des deux README,
 site classique pour docs/classical.md).
 
-À lancer à chaque version majeure ou mineure, site construit (python3 scripts/make.py captures le construit d'abord).
+À lancer à chaque version majeure ou mineure, site construit (python3 scripts/make.py screenshots le construit d'abord).
 Pages, tailles et thèmes : liste CAPTURES, décrite dans docs/design-system/README.md. Le site est servi en local comme
-sur GitHub Pages (scripts/server.py) et ouvert dans le Chromium de Playwright (tests/navigateur/requirements.txt), en
+sur GitHub Pages (scripts/server.py) et ouvert dans le Chromium de Playwright (tests/browser/requirements.txt), en
 anglais sauf ?lang=. Une erreur JavaScript arrête tout."""
 import sys
 from pathlib import Path
@@ -57,7 +57,7 @@ CAPTURES = [
 
 def main():
     if not (ROOT / "_site" / "index.html").exists():
-        sys.exit("site non construit : python3 scripts/make.py captures")
+        sys.exit("site non construit : python3 scripts/make.py screenshots")
     from playwright.sync_api import sync_playwright
     with served(ROOT / "_site") as base, sync_playwright() as pw:
         browser = pw.chromium.launch()

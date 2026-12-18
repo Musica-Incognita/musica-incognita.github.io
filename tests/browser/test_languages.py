@@ -2,7 +2,7 @@
 import re
 import unittest
 
-from commun import PageTest, expect
+from shared import PageTest, expect
 
 
 class Langues(PageTest):
