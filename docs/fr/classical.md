@@ -80,7 +80,7 @@ Wolfgang Amadeus Mozart | Requiem en ré mineur | K. 626 | 1791 | 50 | +
 - `scripts/classical_awards.py` rassemble les palmarès de la critique recopiés par Wikipédia (aide au choix des enregistrements) ; `scripts/classical_recordings.py`
   (lent) compare les enregistrements à MusicBrainz.
 - `scripts/classical_wikipedia.py` cherche l'article Wikipédia de chaque compositeur ou compositrice (par Wikidata, dates de vie comparées) et écrit `data/classical/wikipedia.json` : à relancer après un ajout.
-- `data/classical/reports/recordings-to-check.txt` : enregistrements dont MusicBrainz n'a pas confirmé l'année ou l'existence.
+- `data/classical/reports/recordings-to-check.txt` : enregistrements dont MusicBrainz n'a pas confirmé l'année ou l'existence ; `recordings-confirmed.txt` : ceux trouvés ailleurs, confirmés à la main, plus signalés.
 
 ## Licences
 

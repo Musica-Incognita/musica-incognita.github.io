@@ -106,6 +106,13 @@ class Recordings(unittest.TestCase):
             got = cr.check({}, {"y": 1990}, {"short": "Tallis"}, ["Stile Antico"], ["Spem in alium"], {})
         self.assertEqual(got[0], "network")
 
+    def test_confirmed_by_hand_still_in_the_seeds(self):
+        # a label or a year corrected in the seeds has to be confirmed again
+        import classical_recordings as cr
+        db = classical.build_db()[0]
+        comp, perf = {c["id"]: c["name"] for c in db["composers"]}, {p["id"]: p["name"] for p in db["performers"]}
+        seeds = {(comp[w["composer"]], w["title"], ", ".join(perf[p] for p in r["p"]), r["l"], str(r["y"])) for w in db["works"] for r in w["recs"]}
+        self.assertEqual(cr.confirmed() - seeds, set())
 
 
 if __name__ == "__main__":

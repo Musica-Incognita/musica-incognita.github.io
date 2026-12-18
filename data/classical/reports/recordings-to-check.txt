@@ -1,26 +1,4 @@
-# Recordings compared with MusicBrainz on 2026-12-18: 858, of which 467 with the year confirmed (not listed)
-
-## Not found: existence and year to be confirmed (20)
-Fazıl Say | Symphonie n° 1 « Istanbul » | Gürer Aykal, Borusan Istanbul Philharmonic Orchestra | Naïve | 2012 |  | 
-Erik Satie | Parade | Antal Doráti, London Symphony Orchestra | Mercury | 1966 |  | 
-Georg Philipp Telemann | Concerto pour alto en sol majeur | Stephen Shingles, Neville Marriner, Academy of St Martin in the Fields | Argo | 1976 |  | 
-György Ligeti | Quatuor à cordes n° 1 « Métamorphoses nocturnes » | Artemis Quartett | Virgin Classics | 2005 |  | 
-Henri Dutilleux | Ainsi la nuit | Arcanto Quartett | Harmonia Mundi | 2010 |  | 
-Arvo Pärt | Für Alina | Alexander Malter | ECM | 1999 |  | 
-Francesca Caccini | La liberazione di Ruggiero | Elena Sartori, Allabastrina | Glossa | 2017 |  | 
-John Eccles | Semele | Julian Perkins, Academy of Ancient Music | AAM Records | 2021 |  | 
-Giovanni Battista Pergolesi | La serva padrona | Sigiswald Kuijken, La Petite Bande | Accent | 1997 |  | 
-Giovanni Battista Pergolesi | La serva padrona | Franzjosef Maier, Collegium Aureum | Deutsche Harmonia Mundi | 1969 |  | 
-Jean-Jacques Rousseau | Le Devin du village | Sébastien d'Hérin, Les Nouveaux Caractères | Château de Versailles Spectacles | 2018 |  | 
-Pauline Viardot | Cendrillon | Nicholas Kok, Geoffrey Mitchell Choir | Opera Rara | 2000 |  | 
-Bernart de Ventadorn | Can vei la lauzeta mover | Paul Hillier, Stephen Stubbs, Andrew Lawrence-King, Erin Headley | ECM | 1989 |  | 
-Raimbaut de Vaqueiras | Kalenda maya | René Clemencic, Clemencic Consort | Harmonia Mundi | 1977 |  | 
-Comtessa de Dia | A chantar m'er de so | Jordi Savall, Montserrat Figueras, Hespèrion XX | EMI | 1978 |  | 
-Orlande de Lassus | Chansons | Dominique Visse, Ensemble Clément Janequin | Harmonia Mundi | 1992 |  | 
-Claude Debussy | Ariettes oubliées | Véronique Gens, Roger Vignoles | Virgin Classics | 2000 |  | 
-Léonin | Magnus liber organi | Red Byrd, Cappella Amsterdam | Hyperion | 1997 |  | 
-Gregorio Allegri | Miserere | Massimo Palombella, Cappella Musicale Pontificia Sistina | Deutsche Grammophon | 2015 |  | 
-Gabriel Fauré | Requiem | John Rutter, Cambridge Singers, City of London Sinfonia | Collegium | 1984 |  | 
+# Recordings compared with MusicBrainz on 2026-12-18: 858, of which 467 with the year confirmed and 20 confirmed by hand (not listed)
 
 ## Performer found with this composer, but not this title (often a box set or a recital) (61)
 Augusta Holmès | Irlande | Samuel Friedmann, Staatsphilharmonie Rheinland-Pfalz | Marco Polo | 1994 |  | Orchestral Works
