@@ -298,7 +298,7 @@ $$('#fLen input, #fStart, #fWomen').forEach(i => i.addEventListener('change', ()
 
 // ---------- recherche ----------
 // chaque mot saisi doit commencer un mot du nom (« d 960 » n'est pas « Dmitri… 1960 ») ; ponctuation et accents ignorés (« k 626 », « K. 626 », « k626 »)
-const words = s => norm(s).replace(/œ/g, 'oe').replace(/ø/g, 'o').replace(/ł/g, 'l').replace(/[^a-z0-9]+/g, ' ').trim();
+const words = s => norm(s).replace(/[^a-z0-9]+/g, ' ').trim();
 function buildIdx() {
   // k : mots cherchés ; s : la suite du nom sans espaces à partir de chaque mot (« saintsaens », « k626 », « d960 ») ; n : nom seul
   const row = (kind, x, name, meta, more = '', bold = false) => { const k = words(`${name} ${more}`), p = k.split(' '), l = sup(name);

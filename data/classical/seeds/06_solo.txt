@@ -19,6 +19,7 @@ Johann Paul von Westhoff | Suites pour violon seul |  | 1696 | 60
 - Kolja Lessing | Capriccio | 1993
 Johann Sebastian Bach | Suites pour violoncelle seul | BWV 1007-1012 | c1720 | 130 | +
 - Pablo Casals | EMI | 1939
+- Mstislav Rostropovich | EMI | 1995
 - Jean-Guihen Queyras | Harmonia Mundi | 2007
 - Steven Isserlis | Hyperion | 2007
 Johann Sebastian Bach | Sonates et partitas pour violon seul | BWV 1001-1006 | 1720 | 130
@@ -31,8 +32,11 @@ Georg Philipp Telemann | Fantaisies pour violon | TWV 40:14-25 | 1735 | 60
 - Arthur Grumiaux | Philips | 1970
 
 ## Guitare du XXe siècle | 20th-century-guitar | modern | Brésil, Paraguay, Mexique, Espagne : la guitare trouve enfin son répertoire.
+Agustín Barrios | Un sueño en la floresta |  | 1918 | 7
+- Berta Rojas | Dorian | 1998
 Agustín Barrios | La Catedral |  | 1921 | 7 | +
 - John Williams | CBS Masterworks | 1977
+- Berta Rojas | Dorian | 1998
 Manuel Ponce | Variations sur « Folia de España » |  | 1929 | 25
 - John Williams | CBS Masterworks | 1978
 Heitor Villa-Lobos | Douze études | W235 | 1929 | 35

@@ -1,9 +1,9 @@
 {
 "site": {
-"subgenres": 572,
-"artists": 6036,
-"albums": 9323,
-"countries": 184
+"subgenres": 563,
+"artists": 5956,
+"albums": 9211,
+"countries": 183
 },
 "families": {
 "rock": {
@@ -277,7 +277,7 @@
 "2000s-rnb",
 "alternative-rnb"
 ],
-"artists": 582
+"artists": 583
 },
 "soul-funk": {
 "subs": [
@@ -426,7 +426,7 @@
 "hyperpop-pc-music",
 "latin-pop"
 ],
-"artists": 433
+"artists": 434
 },
 "asian-pop": {
 "subs": [
@@ -528,7 +528,7 @@
 "flamenco-nuevo-flamenco",
 "reggaeton-urbano-latino"
 ],
-"artists": 342
+"artists": 343
 },
 "africa": {
 "subs": [
@@ -660,7 +660,7 @@
 ],
 "artists": 255
 },
-"modern-classical-experimental": {
+"experimental-soundtracks": {
 "subs": [
 "electronic-pioneers",
 "plunderphonics-sound-collage",
@@ -673,25 +673,11 @@
 "industrial-music",
 "noise-power-electronics",
 "glitch-microsound",
-"sacred-music-polyphony",
 "exotica-space-age-pop",
 "film-music",
 "video-game-music"
 ],
-"artists": 181
-},
-"classical-music": {
-"subs": [
-"medieval-renaissance-music",
-"baroque",
-"classical-period",
-"romanticism",
-"opera",
-"impressionism-french-music",
-"20th-century-modernism",
-"great-performers-recordings"
-],
-"artists": 69
+"artists": 167
 }
 }
 }

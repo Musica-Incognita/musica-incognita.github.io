@@ -1,6 +1,6 @@
-# Classique moderne, Expérimental & BO : sous-genres et artistes (format : docs/data.fr.md, « Format des seeds »).
+# Expérimental & BO : sous-genres et artistes (format : docs/data.fr.md, « Format des seeds »).
 
-# FAMILY Classique moderne, Expérimental & BO
+# FAMILY Expérimental & BO
 
 ## Pionniers électroniques & musique concrète | electronic-pioneers | 1948-1985 | Bandes magnétiques, oscillateurs, premiers synthés : les inventeurs (et inventrices) du son électronique.
 Delia Derbyshire | GB | f | Electrosonic (1972); White Noise – An Electric Storm (1969)
@@ -28,10 +28,9 @@ Negativland | US | m | Escape from Noise (1987)
 John Oswald | CA | | Plunderphonic (1989)
 Jason Forrest | US | | * solo
 
-## Musique contemporaine & avant-garde | contemporary-avant-garde | 1959-1989 | La musique savante de l'après-guerre : hasard, masses sonores, piano mécanique et écoute profonde.
+## Avant-garde | contemporary-avant-garde | 1972-1993 | Bandes, piano mécanique, voix et collages : des disques qui sont eux-mêmes l'œuvre.
 @Pauline Oliveros
 @Meredith Monk
-John Cage | US | | Indeterminacy (1959)
 Iannis Xenakis | GR | m | Persepolis (1972)
 John Zorn | US | m | Spillane (1987); Kristallnacht (1993); Spy vs Spy (1989); The Big Gundown (1986)
 Conlon Nancarrow | MX | m | Studies for Player Piano (1977)
@@ -41,14 +40,11 @@ Robert Ashley | US | | * solo
 Steve Reich | US | | Music for 18 Musicians (1978); Different Trains (1989); Drumming (1974)
 Philip Glass | US | | Glassworks (1982); Einstein on the Beach (1979); Koyaanisqatsi (1983, BO)
 Terry Riley | US | | In C (1968); A Rainbow in Curved Air (1969); Shri Camel (1980)
-Arvo Pärt | EE | | Tabula Rasa (1984); Alina (1999); Arbos (1987)
 Meredith Monk | US | f | Dolmen Music (1981); Book of Days (1990); Facing North (1992)
 Julius Eastman | US | | Femenine (2016, compil); Unjust Malaise (2005, compil)
-John Adams | US | | Harmonielehre (1985); Shaker Loops (1983)
 Gavin Bryars | GB | | The Sinking of the Titanic (1975); Jesus' Blood Never Failed Me Yet (1975)
 La Monte Young | US | | The Well-Tuned Piano (1987)
 Charlemagne Palestine | US | | Strumming Music (1974)
-Simeon ten Holt | NL | | Canto Ostinato (1984)
 Wim Mertens | BE | | Struggle for Pleasure (1983); Maximizing the Audience (1984)
 Michael Nyman | GB | | The Piano (1993, BO); The Draughtsman's Contract (1982, BO)
 Harry Partch | US | | * solo
@@ -71,15 +67,12 @@ Poppy Ackroyd | GB | f | Feathers (2014)
 Clarice Jensen | US | f | Drone Studies (2020)
 A Winged Victory for the Sullen | BE | m | A Winged Victory for the Sullen (2011); Atomos (2014)
 Rachel Grimes | US | f | The Clearing (2015)
-Caroline Shaw | US | f | Partita for 8 Voices (2016); Orange (2019)
 Agnes Obel | DK | f | Philharmonics (2010); Aventine (2013); Citizen of Glass (2016)
 Hauschka | DE | | The Prepared Piano (2005); Ferndorf (2008)
 Andrea Bocelli | IT | | Romanza (1997); Sogno (1999)
 2Cellos | HR | m | 2Cellos (2011)
 Francesco Tristano | LU | | Not for Piano (2007)
-Berta Rojas | PY | f | Legado (2022)
 Jacaszek | PL | m | Treny (2008)
-Fazıl Say | TR | m | Nâzım Oratoryosu (2001)
 Zbigniew Preisner | PL | m | La Double Vie de Véronique (1991)
 Bing & Ruth | US | | * groupe
 
@@ -164,15 +157,6 @@ Jan Jelinek | DE | | * solo
 Pan Sonic | FI | | * groupe
 Ekkehard Ehlers | DE | | * solo
 Microstoria | DE | | * groupe
-
-## Musique sacrée & polyphonie | sacred-music-polyphony | 1500-2025 | Polyphonie de la Renaissance et chœurs liturgiques, de Palestrina à aujourd'hui.
-Cappella Musicale Pontificia Sistina | VA | m | Cantate Domino (2015)
-Benedictine Monks of Santo Domingo de Silos | ES | m | Chant (1994)
-The Tallis Scholars | GB | fx | Allegri: Miserere (1980)
-Gothic Voices | GB | fx | A Feather on the Breath of God (1982)
-Anonymous 4 | US | f | An English Ladymass (1992)
-The Hilliard Ensemble | GB | m | Officium (1994)
-Sequentia | DE | fx | Canticles of Ecstasy (1994)
 
 ## Exotica & space age pop | exotica-space-age-pop | 1950-1966 | Les rêves d'îles lointaines et d'espace des années 50 : percussions, chants d'oiseaux, orchestres stéréo.
 Yma Sumac | PE | f | Voice of the Xtabay (1950)

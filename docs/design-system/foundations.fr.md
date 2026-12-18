@@ -110,8 +110,7 @@ classement) sont déclarées dans le `:root` de `src/style.css`. Aucun attribut 
   (240 à 300°). Pour les verts et cyans (120 à 235°), l'aplat clair est limité à une clarté de 0,80 et une chroma de
   0,15, pour éviter un effet fluo. Une famille peut imposer l'aplat clair (`light: true`, comme la pop et la pop asiatique)
   ou sa clarté, pour le texte et l'aplat (`l`, cas du jazz : 0,42, plus foncé, à mi-chemin du blues et de la soul) ;
-- certaines familles utilisent un **ton** fixe plutôt qu'une couleur vive (`TONES`) : noir (metal), bordeaux (hard rock, heavy metal & grunge, entre le rouge du rock et le noir du metal ; fonds un peu moins teintés), marron (Hip-Hop, Rap, R&B), bleu jean (country & folk), olive (bass music), pétrole (Moyen-Orient), gris (classique moderne, plus clair que le noir du metal),
-  beige (musique classique : aplat beige sous texte foncé `--ink`, texte et filets taupe). L'aplat noir s'éclaircit
+- certaines familles utilisent un **ton** fixe plutôt qu'une couleur vive (`TONES`) : noir (metal), bordeaux (hard rock, heavy metal & grunge, entre le rouge du rock et le noir du metal ; fonds un peu moins teintés), marron (Hip-Hop, Rap, R&B), bleu jean (country & folk), olive (bass music), pétrole (Moyen-Orient), gris (expérimental & BO, plus clair que le noir du metal). L'aplat noir s'éclaircit
   un peu en thème sombre ;
 - les liens dans la couleur d'une famille sont en graisse medium (`--fw-medium`), quelle que soit la famille, sauf ceux du fil
   d'Ariane et du pied de page.
@@ -121,13 +120,13 @@ vérifiée par un test d'interface) : dégradé horizontal des couleurs vives de
 à partir du rouge, sous le bandeau d'accueil et les bandeaux de page hors familles, sous-genres et artistes (avec le
 fond `--box`). Les familles à ton n'y figurent pas.
 
-**Organisation à l'accueil** (`FAM_COLS`) : trois colonnes fixes de sept, huit et huit familles, chacune dans une gamme :
+**Organisation à l'accueil** (`FAM_COLS`) : trois colonnes fixes de sept, huit et sept familles, chacune dans une gamme :
 1. rouge vers indigo, puis bleu jean : guitares, blues, jazz et country ;
 2. marron, rose, rose corail, violet et jaune : rap (la plus grande famille, en tête), pop, pop asiatique, soul, puis électronique ;
-3. vert vers turquoise et bleu azur : musiques du monde et classique.
+3. vert vers turquoise et bleu azur : musiques du monde, puis gris : expérimental et BO.
 
 Sur deux colonnes, celle du milieu est coupée après Soul & Funk : le rap, la pop et la soul finissent la première colonne
-(12 familles), l'électronique commence la seconde (11).
+(12 familles), l'électronique commence la seconde (10).
 
 Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 
@@ -154,8 +153,7 @@ Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 | 3 | Moyen-Orient, Maghreb & Asie | `middle-east-maghreb-asia` | 195° | ton « petrol » | `oklch(.45 .08 195)` | `oklch(.80 .08 195)` | `oklch(.45 .085 195)` | blanc `--on-fc` |
 | 3 | Europe de l'Ouest & du Nord | `western-northern-europe` | 212° | vive | `oklch(0.49 0.083 212)` | `oklch(0.75 0.127 212)` | `oklch(0.8 0.135 212)` | encre `--ink` |
 | 3 | Europe de l'Est & Balkans | `eastern-europe-balkans` | 234° | vive | `oklch(0.49 0.099 234)` | `oklch(0.75 0.148 234)` | `oklch(0.74 0.150 234)` | encre `--ink` |
-| 3 | Classique moderne, Expérimental & BO | `modern-classical-experimental` | 0° | ton « grey » | `oklch(.47 0 0)` | `oklch(.77 0 0)` | `oklch(.53 0 0)` | blanc `--on-fc` |
-| 3 | Musique classique | `classical-music` | 80° | ton « ivory » | `oklch(.50 .045 80)` | `oklch(.88 .035 80)` | `oklch(.84 .06 80)` (sombre : `oklch(.88 .035 80)`) | foncé `--ink` |
+| 3 | Expérimental & BO | `experimental-soundtracks` | 0° | ton « grey » | `oklch(.47 0 0)` | `oklch(.77 0 0)` | `oklch(.53 0 0)` | blanc `--on-fc` |
 ## Typographie
 
 | Token | Valeur |

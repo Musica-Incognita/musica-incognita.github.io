@@ -290,6 +290,94 @@
   "contemporary-sacred": [
    "Música sacra contemporánea",
    "Rezar después de las guerras: poemas de trincheras, coros de murmullos, silencio."
+  ],
+  "romantic-overtures-suites": [
+   "Oberturas y suites románticas",
+   "Cuentos, viajes y carnavales: la orquesta narra en unas pocas escenas."
+  ],
+  "soviet-symphony": [
+   "Sinfonía soviética",
+   "Triunfos oficiales y lágrimas ocultas: la sinfonía bajo vigilancia."
+  ],
+  "american-orchestra": [
+   "Orquesta estadounidense",
+   "Fanfarrias, himnos y grandes espacios: un continente busca su sonido."
+  ],
+  "central-european-folk-orchestra": [
+   "Orquesta y folclore de Europa central",
+   "Cantos recogidos en los pueblos, ritmos cojos y metales de fiesta."
+  ],
+  "iberian-latin-american-orchestra": [
+   "Orquesta ibérica y latinoamericana",
+   "Jardines andaluces, danzas mexicanas y Bach en Brasil."
+  ],
+  "minimalist-orchestra": [
+   "Orquesta minimalista",
+   "Motivos que giran, armonías que se encienden o callan."
+  ],
+  "incidental-music": [
+   "Música incidental",
+   "Escrita para el teatro, sobrevivió sin él: hadas, trols y amantes perdidos."
+  ],
+  "modern-ballet": [
+   "Ballet moderno",
+   "Jazz, rodeo, hechizos y Shakespeare: la danza deja atrás los tutús."
+  ],
+  "romantic-cello-concerto": [
+   "Concierto para violonchelo romántico",
+   "El instrumento más cercano a la voz humana, frente a la orquesta."
+  ],
+  "modern-viola-cello-guitar-concerto": [
+   "Concierto moderno: viola, violonchelo y guitarra",
+   "Los olvidados del concierto toman la palabra, de un adiós inglés a los jardines de Aranjuez."
+  ],
+  "romantic-quintets-sextets-octets": [
+   "Quintetos, sextetos y octetos románticos",
+   "Dos violonchelos, un clarinete u ocho arcos: el cuarteto crece y respira."
+  ],
+  "new-ensembles-forms": [
+   "Conjuntos y formas nuevas",
+   "Un payaso lunar, un soldado, un campo de prisioneros: cada obra inventa su plantilla."
+  ],
+  "prepared-minimal-contemplative-piano": [
+   "Piano preparado, minimalista y contemplativo",
+   "Tornillos entre las cuerdas, notas que se apagan, motivos sin fin."
+  ],
+  "gluck-reform-tragedy": [
+   "Reforma de Gluck y tragedia",
+   "Menos virtuosismo, más verdad: el canto se pliega al drama antiguo."
+  ],
+  "russian-opera": [
+   "Ópera rusa",
+   "Zares, hechiceros y multitudes en oración: Rusia se cuenta en coros inmensos."
+  ],
+  "lute-song": [
+   "Canción con laúd",
+   "Una voz, un laúd y la melancolía de moda en Londres; las violas la retoman."
+  ],
+  "baroque-chamber-airs-cantatas": [
+   "Aire y cantata de cámara barrocos",
+   "Una voz y unas cuerdas en un salón: suspiros, iras y lamentos en quince minutos."
+  ],
+  "orchestral-late-lied": [
+   "Lied con orquesta y lied tardío",
+   "El poema deja el salón: despedidas, duelos y puestas de sol a gran orquesta."
+  ],
+  "medieval-polyphony": [
+   "Polifonía medieval",
+   "Notre-Dame de París resuena a cuatro voces, y Machaut firma una misa entera."
+  ],
+  "english-polyphony": [
+   "Polifonía inglesa",
+   "Cuarenta voces a la vez, o tres misas cantadas a escondidas."
+  ],
+  "venetian-polychoral": [
+   "Venecia y los coros múltiples",
+   "Coros y metales se responden de una tribuna a otra en San Marcos."
+  ],
+  "classical-oratorio": [
+   "Oratorio clásico",
+   "La luz estalla en do mayor: la Biblia y las estaciones en concierto."
   ]
  },
  "works": {
@@ -415,7 +503,61 @@
   "Nikolai Medtner | Sonate « Reminiscenza »": "Sonata «Reminiscenza»",
   "Antonín Dvořák | Impressions poétiques": "Impresiones poéticas",
   "Leoš Janáček | Sonate 1.X.1905": "Sonata 1.X.1905",
-  "Johann Paul von Westhoff | Suites pour violon seul": "Suites para violín solo"
+  "Johann Paul von Westhoff | Suites pour violon seul": "Suites para violín solo",
+  "Felix Mendelssohn | Les Hébrides": "Las Hébridas",
+  "Edvard Grieg | Suite Holberg": "Suite Holberg",
+  "Camille Saint-Saëns | Le Carnaval des animaux": "El carnaval de los animales",
+  "Antonín Dvořák | Danses slaves": "Danzas eslavas",
+  "Nikolai Rimsky-Korsakov | Shéhérazade": "Scheherezade",
+  "Charles Ives | The Unanswered Question": "La pregunta sin respuesta",
+  "Charles Ives | Three Places in New England": "Tres lugares de Nueva Inglaterra",
+  "George Gershwin | Un Américain à Paris": "Un americano en París",
+  "Samuel Barber | Adagio pour cordes": "Adagio para cuerdas",
+  "Aaron Copland | Fanfare for the Common Man": "Fanfarria para el hombre común",
+  "Aaron Copland | Appalachian Spring": "Primavera apalache",
+  "George Enescu | Rhapsodie roumaine n° 1": "Rapsodia rumana n.º 1",
+  "Zoltán Kodály | Danses de Galánta": "Danzas de Galánta",
+  "Béla Bartók | Musique pour cordes, percussion et célesta": "Música para cuerda, percusión y celesta",
+  "Béla Bartók | Concerto pour orchestre": "Concierto para orquesta",
+  "Manuel de Falla | Nuits dans les jardins d'Espagne": "Noches en los jardines de España",
+  "Felix Mendelssohn | Le Songe d'une nuit d'été": "El sueño de una noche de verano",
+  "Georges Bizet | L'Arlésienne": "La arlesiana",
+  "Manuel de Falla | L'Amour sorcier": "El amor brujo",
+  "Darius Milhaud | La Création du monde": "La creación del mundo",
+  "Béla Bartók | Le Mandarin merveilleux": "El mandarín maravilloso",
+  "Sergei Prokofiev | Roméo et Juliette": "Romeo y Julieta",
+  "Felix Mendelssohn | Octuor en mi bémol majeur": "Octeto en mi bemol mayor",
+  "Franz Schubert | Quintette à cordes en ut majeur": "Quinteto de cuerda en do mayor",
+  "Johannes Brahms | Sextuor à cordes n° 1": "Sexteto de cuerda n.º 1",
+  "Johannes Brahms | Quintette avec clarinette en si mineur": "Quinteto con clarinete en si menor",
+  "Arnold Schoenberg | La Nuit transfigurée": "Noche transfigurada",
+  "Igor Stravinsky | L'Histoire du soldat": "La historia del soldado",
+  "Paul Hindemith | Kammermusik n° 1": "Kammermusik n.º 1",
+  "Anton Webern | Concerto pour neuf instruments": "Concierto para nueve instrumentos",
+  "Olivier Messiaen | Quatuor pour la fin du Temps": "Cuarteto para el fin del tiempo",
+  "John Cage | Sonates et interludes": "Sonatas e interludios",
+  "Philip Glass | Études pour piano": "Estudios para piano",
+  "Christoph Willibald Gluck | Iphigénie en Aulide": "Ifigenia en Áulide",
+  "Christoph Willibald Gluck | Iphigénie en Tauride": "Ifigenia en Táuride",
+  "Luigi Cherubini | Médée": "Medea",
+  "Mikhail Glinka | Rouslan et Ludmila": "Ruslán y Liudmila",
+  "Modest Mussorgsky | Boris Godounov": "Borís Godunov",
+  "Pyotr Ilyich Tchaikovsky | Eugène Onéguine": "Eugenio Oneguin",
+  "Modest Mussorgsky | La Khovanchtchina": "Jovánschina",
+  "Alexander Borodin | Le Prince Igor": "El príncipe Ígor",
+  "Nikolai Rimsky-Korsakov | La Légende de la ville invisible de Kitège": "La leyenda de la ciudad invisible de Kítezh",
+  "Louis-Nicolas Clérambault | Cantates françaises": "Cantatas francesas",
+  "Gustav Mahler | Le Chant de la Terre": "La canción de la Tierra",
+  "Alma Mahler | Cinq Lieder": "Cinco lieder",
+  "Richard Strauss | Quatre derniers lieder": "Cuatro últimas canciones",
+  "Thomas Tallis | Lamentations de Jérémie": "Lamentaciones de Jeremías",
+  "William Byrd | Messe à quatre voix": "Misa a cuatro voces",
+  "William Byrd | Messe à cinq voix": "Misa a cinco voces",
+  "Claudio Monteverdi | Vêpres de la Vierge": "Vísperas de la Virgen",
+  "Joseph Haydn | La Création": "La creación",
+  "Joseph Haydn | Les Saisons": "Las estaciones",
+  "Richard Wagner | Le Crépuscule des dieux": "El ocaso de los dioses",
+  "Carlo Gesualdo | Répons des ténèbres": "Responsorios de tinieblas"
  },
  "versions": {
   "La première version, plus longue et plus virtuose, retirée par Sibelius après la création.": "La primera versión, más larga y virtuosa, retirada por Sibelius tras el estreno.",

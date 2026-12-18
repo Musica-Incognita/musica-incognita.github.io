@@ -70,6 +70,17 @@ Pyotr Ilyich Tchaikovsky | Trio avec piano en la mineur | op. 50 | 1882 | 48
 Antonín Dvořák | Trio avec piano n° 4 « Dumky » | op. 90, B. 166 | 1891 | 31 | +
 - Beaux Arts Trio | Philips | 1969
 
+## Quintettes, sextuors & octuors romantiques | romantic-quintets-sextets-octets | romantic | Deux violoncelles, une clarinette ou huit archets : le quatuor s'agrandit et respire.
+Felix Mendelssohn | Octuor en mi bémol majeur | op. 20 | 1825 | 32 | +
+- Emerson String Quartet | Deutsche Grammophon | 2005
+Franz Schubert | Quintette à cordes en ut majeur | D. 956 | 1828 | 50 | +
+- Emerson String Quartet, Mstislav Rostropovich | Deutsche Grammophon | 1992
+- Melos Quartett, Mstislav Rostropovich | Deutsche Grammophon | 1978
+Johannes Brahms | Sextuor à cordes n° 1 | op. 18 | 1860 | 36
+- The Raphael Ensemble | Hyperion | 1988
+Johannes Brahms | Quintette avec clarinette en si mineur | op. 115 | 1891 | 38 | +
+- Karl Leister, Amadeus Quartet | Deutsche Grammophon | 1967
+
 ## Quatuor à cordes moderne | modern-string-quartet | modern | Couleurs françaises, folklore réinventé et lettres d'amour : le quatuor change de langue.
 Claude Debussy | Quatuor à cordes en sol mineur | op. 10, L. 85 | 1893 | 25 | +
 - Quatuor Ébène | Virgin Classics | 2008
@@ -97,6 +108,22 @@ Béla Bartók | Quatuor à cordes n° 6 | Sz. 114, BB 119 | 1939 | 29
 - Takács Quartet | Decca | 1998
 - Emerson String Quartet | Deutsche Grammophon | 1988
 
+## Ensembles & formes nouvelles | new-ensembles-forms | modern | Un clown lunaire, un soldat, un camp de prisonniers : chaque œuvre invente son effectif.
+Arnold Schoenberg | La Nuit transfigurée | op. 4 | 1899 | 30 | +
+- Herbert von Karajan, Berliner Philharmoniker | Deutsche Grammophon | 1974
+Arnold Schoenberg | Pierrot lunaire | op. 21 | 1912 | 35 | +
+- Jan DeGaetani, Arthur Weisberg, Contemporary Chamber Ensemble | Nonesuch | 1971
+- Pierre Boulez, Ensemble InterContemporain, Christine Schäfer | Deutsche Grammophon | 1998
+Igor Stravinsky | L'Histoire du soldat |  | 1918 | 55 | +
+- Igor Markevitch, Jean Cocteau, Peter Ustinov | Philips | 1962
+Paul Hindemith | Kammermusik n° 1 | op. 24 n° 1 | 1922 | 15
+- Riccardo Chailly, Royal Concertgebouw Orchestra | Decca | 1992
+Anton Webern | Concerto pour neuf instruments | op. 24 | 1934 | 7
+- Pierre Boulez, Ensemble InterContemporain | Deutsche Grammophon | 1995
+Olivier Messiaen | Quatuor pour la fin du Temps |  | 1941 | 48 | +
+- Tashi | RCA | 1976
+- Martin Fröst, Janine Jansen, Torleif Thedéen, Lucas Debargue | Sony Classical | 2017
+
 ## Quatuor à cordes depuis 1945 | contemporary-string-quartet | contemporary | Quatre instruments pour tout oser : murmures, sirènes de guerre et bandes magnétiques.
 Grażyna Bacewicz | Quatuor à cordes n° 4 |  | 1951 | 21
 - Silesian Quartet | Chandos | 2016
@@ -122,6 +149,8 @@ Steve Reich | Different Trains | | 1988 | 27 | +
 - Kronos Quartet | Nonesuch | 1989
 Philip Glass | Quatuor à cordes n° 5 |  | 1991 | 21
 - Kronos Quartet | Nonesuch | 1995
+Caroline Shaw | Entr'acte |  | 2011 | 11 | +
+- Attacca Quartet | Nonesuch | 2019
 
 ## Minimalisme & musique répétitive | minimalism-repetitive | contemporary | De petits motifs répétés qui glissent lentement les uns sur les autres. Hypnotique.
 Terry Riley | In C |  | 1964 | 45 | +

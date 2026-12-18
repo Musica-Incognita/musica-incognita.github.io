@@ -109,8 +109,7 @@ attribute is used.
   greens and cyans (120 to 235°), the light fill is limited to a lightness of 0.80 and a chroma of 0.15, to avoid a
   fluorescent effect. A family can force the light fill (`light: true`, as pop and Asian pop do)
   or its lightness, text and fill alike (`l`, as jazz does: 0.42, darker, halfway between blues and soul);
-- some families use a fixed **tone** rather than a vivid colour (`TONES`): black (metal), burgundy (hard rock, heavy metal & grunge, between the red of rock and the black of metal; slightly less tinted backgrounds), brown (Hip-Hop, Rap, R&B), denim blue (country & folk), olive (bass music), petrol (Middle East), grey (modern classical, lighter than the black of metal), beige (classical
-  music: beige fill under dark `--ink` text, taupe text and rules). The black fill gets slightly lighter in the dark
+- some families use a fixed **tone** rather than a vivid colour (`TONES`): black (metal), burgundy (hard rock, heavy metal & grunge, between the red of rock and the black of metal; slightly less tinted backgrounds), brown (Hip-Hop, Rap, R&B), denim blue (country & folk), olive (bass music), petrol (Middle East), grey (experimental & soundtracks, lighter than the black of metal). The black fill gets slightly lighter in the dark
   theme;
 - links in a family's colour are in medium weight (`--fw-medium`), whatever the family, except those in the breadcrumb and the footer.
 
@@ -119,13 +118,13 @@ an interface test checks that they are equal): horizontal gradient of the famili
 by hue starting from red, under the home page band and the page bands other than families, subgenres and artists (with the
 `--box` background). Families with a tone do not appear in it.
 
-**Arrangement on the home page** (`FAM_COLS`): three fixed columns of seven, eight and eight families, each with its own range:
+**Arrangement on the home page** (`FAM_COLS`): three fixed columns of seven, eight and seven families, each with its own range:
 1. red to indigo, then denim blue: guitars, blues, jazz and country;
 2. brown, pink, coral pink, purple and yellow: rap (the largest family, at the top), pop, Asian pop, soul, then electronic;
-3. green to turquoise and sky blue: music from around the world and classical.
+3. green to turquoise and sky blue: music from around the world, then grey: experimental and soundtracks.
 
 On two columns, the middle one is split after Soul & Funk: rap, pop and soul end the first column (12 families), electronic
-starts the second (11).
+starts the second (10).
 
 Values read in the rendered page (light theme for the fill):
 
@@ -152,8 +151,7 @@ Values read in the rendered page (light theme for the fill):
 | 3 | Middle East, Maghreb & Asia | `middle-east-maghreb-asia` | 195° | “petrol” tone | `oklch(.45 .08 195)` | `oklch(.80 .08 195)` | `oklch(.45 .085 195)` | white `--on-fc` |
 | 3 | Western & Northern Europe | `western-northern-europe` | 212° | vivid | `oklch(0.49 0.083 212)` | `oklch(0.75 0.127 212)` | `oklch(0.8 0.135 212)` | ink `--ink` |
 | 3 | Eastern Europe & Balkans | `eastern-europe-balkans` | 234° | vivid | `oklch(0.49 0.099 234)` | `oklch(0.75 0.148 234)` | `oklch(0.74 0.150 234)` | ink `--ink` |
-| 3 | Modern classical, Experimental & Soundtracks | `modern-classical-experimental` | 0° | “grey” tone | `oklch(.47 0 0)` | `oklch(.77 0 0)` | `oklch(.53 0 0)` | white `--on-fc` |
-| 3 | Classical music | `classical-music` | 80° | “ivory” tone | `oklch(.50 .045 80)` | `oklch(.88 .035 80)` | `oklch(.84 .06 80)` (dark: `oklch(.88 .035 80)`) | dark `--ink` |
+| 3 | Experimental & Soundtracks | `experimental-soundtracks` | 0° | “grey” tone | `oklch(.47 0 0)` | `oklch(.77 0 0)` | `oklch(.53 0 0)` | white `--on-fc` |
 ## Typography
 
 | Token | Value |

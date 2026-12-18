@@ -295,7 +295,7 @@ easy-listening-lounge psychedelic-folk-acid-folk chamber-folk sea-shanties north
 third-stream dark-jazz chamber-jazz ragtime-stride indo-jazz-world-jazz free-improvisation swamp-pop
 street-soul-brit-soul gnawa persian-ottoman-art-music music-of-china-korea hawaii-indigenous-oceania
 candombe-uruguayan-music schlager field-recordings-soundscapes hi-nrg freestyle hardstyle-happy-hardcore
-great-performers-recordings italian-mainstream-rock italian-new-wave-punk italian-alternative-indie
+italian-mainstream-rock italian-new-wave-punk italian-alternative-indie
 italian-pop-since-1989 90s-2000s-russian-pop russian-indie-electronic ukrainian-pop
 60s-70s-japanese-new-rock 1975-1988-japanese-rock japanese-folk korean-folk korean-rock korean-pop-ballads
 korean-indie-rock russian-language-rap 60s-70s-argentine-rock argentine-rock-since-1980 brazilian-rock

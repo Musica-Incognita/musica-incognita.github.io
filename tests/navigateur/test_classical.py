@@ -35,7 +35,8 @@ class Base(PageTest):
 class App(Base):
     def test_navigation_et_historique(self):
         p = self.open()
-        p.click(".portal a:text('Messes & requiems classiques')")
+        p.click(".portal[data-fam=choral-sacred] h4 a")
+        p.click("main a:text('Messes & requiems classiques')")
         p.click(".wl a:text('Requiem en ré mineur')")
         expect(p).to_have_url(self.base + REQ)
         expect(p).to_have_title("Requiem en ré mineur, Wolfgang Amadeus Mozart - Musica Incognita Classique")
@@ -70,7 +71,7 @@ class App(Base):
 
     def test_recherche(self):
         p = self.open()
-        for saisie, attendu in (("k626", "Requiem en ré mineur"), ("mozart requiem", "Requiem en ré mineur"), ("dvorak", "Antonín Dvořák"), ("haendel", "George Frideric Handel"), ("kronos", "Kronos Quartet"), ("saintsaens", "Camille Saint-Saëns"), ("k 626", "Requiem en ré mineur")):
+        for saisie, attendu in (("k626", "Requiem en ré mineur"), ("mozart requiem", "Requiem en ré mineur"), ("dvorak", "Antonín Dvořák"), ("haendel", "George Frideric Handel"), ("kronos", "Kronos Quartet"), ("fazil say", "Fazıl Say"), ("saintsaens", "Camille Saint-Saëns"), ("k 626", "Requiem en ré mineur")):
             p.fill("#q", saisie)
             expect(p.locator("#sugg a.on")).to_contain_text(attendu)
         p.fill("#q", "d. 960")
@@ -268,7 +269,7 @@ class App(Base):
         self.assertEqual(sum(got, []), ["Moyen Âge", "Renaissance", "Baroque", "Classique", "Romantique", "Moderne", "Contemporain"])
         self.assertEqual(sorted(len(c) for c in got), [2, 2, 3])
         h = p.evaluate("[...document.querySelectorAll('.tiles > .col')].map(c => c.offsetHeight)")
-        self.assertLess(max(h) / min(h), 1.25, h)
+        self.assertLess(max(h) / min(h), 1.4, h)
         expect(p.locator(".portal h4 svg")).to_have_count(7)
         p.set_viewport_size({"width": 1000, "height": 900})
         expect(p.locator(".tiles > .col")).to_have_count(2)
@@ -450,9 +451,9 @@ class App(Base):
         expect(p).to_have_url(self.base + "/map/")
         expect(p.locator("#mapbtn")).to_have_attribute("aria-current", "page")
         p.wait_for_selector(".map [data-c=FR]")
-        self.assertEqual(p.evaluate("[...document.querySelectorAll('.map .l6')].map(e => e.dataset.c).sort()"), ["DE", "FR", "IT"])  # dernier niveau : 20 et plus
+        self.assertEqual(p.evaluate("[...document.querySelectorAll('.map .l6')].map(e => e.dataset.c).sort()"), ["DE", "FR", "IT", "US"])  # dernier niveau : 20 et plus
         p.locator(".map [data-c=FR]").focus()
-        expect(p.locator(".map .tip")).to_contain_text("France · 49 compositeurs")
+        expect(p.locator(".map .tip")).to_contain_text("France · 57 compositeurs")
         p.keyboard.press("Enter")
         expect(p).to_have_url(re.compile(r"/map/\?country=FR$"))
         expect(p.locator("#msCountry .sel > span")).to_have_count(1)

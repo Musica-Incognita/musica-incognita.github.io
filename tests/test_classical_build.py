@@ -59,7 +59,7 @@ class Seeds(unittest.TestCase):
         self.assertEqual([x["short"] for x in c], ["Joseph Haydn", "Michael Haydn", "Liszt", "Crawford Seeger"])
 
     def test_identifiants(self):
-        self.assertEqual([classical.slug(s) for s in ("Antonín Dvořák", "L'Orfeo", "Œuvre n° 1")], ["antonin-dvorak", "l-orfeo", "oeuvre-n-1"])
+        self.assertEqual([classical.slug(s) for s in ("Antonín Dvořák", "L'Orfeo", "Œuvre n° 1", "Fazıl Say")], ["antonin-dvorak", "l-orfeo", "oeuvre-n-1", "fazil-say"])
 
 
 class Base(unittest.TestCase):

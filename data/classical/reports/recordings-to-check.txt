@@ -1,10 +1,12 @@
-# Enregistrements comparés à MusicBrainz le 2026-12-16 : 687, dont 381 à l'année confirmée (non listés)
+# Enregistrements comparés à MusicBrainz le 2026-12-18 : 858, dont 467 à l'année confirmée (non listés)
 
-## Introuvables : existence et année à confirmer (16)
+## Introuvables : existence et année à confirmer (20)
+Fazıl Say | Symphonie n° 1 « Istanbul » | Gürer Aykal, Borusan Istanbul Philharmonic Orchestra | Naïve | 2012 |  | 
 Erik Satie | Parade | Antal Doráti, London Symphony Orchestra | Mercury | 1966 |  | 
 Georg Philipp Telemann | Concerto pour alto en sol majeur | Stephen Shingles, Neville Marriner, Academy of St Martin in the Fields | Argo | 1976 |  | 
 György Ligeti | Quatuor à cordes n° 1 « Métamorphoses nocturnes » | Artemis Quartett | Virgin Classics | 2005 |  | 
 Henri Dutilleux | Ainsi la nuit | Arcanto Quartett | Harmonia Mundi | 2010 |  | 
+Arvo Pärt | Für Alina | Alexander Malter | ECM | 1999 |  | 
 Francesca Caccini | La liberazione di Ruggiero | Elena Sartori, Allabastrina | Glossa | 2017 |  | 
 John Eccles | Semele | Julian Perkins, Academy of Ancient Music | AAM Records | 2021 |  | 
 Giovanni Battista Pergolesi | La serva padrona | Sigiswald Kuijken, La Petite Bande | Accent | 1997 |  | 
@@ -16,19 +18,25 @@ Raimbaut de Vaqueiras | Kalenda maya | René Clemencic, Clemencic Consort | Harm
 Comtessa de Dia | A chantar m'er de so | Jordi Savall, Montserrat Figueras, Hespèrion XX | EMI | 1978 |  | 
 Orlande de Lassus | Chansons | Dominique Visse, Ensemble Clément Janequin | Harmonia Mundi | 1992 |  | 
 Claude Debussy | Ariettes oubliées | Véronique Gens, Roger Vignoles | Virgin Classics | 2000 |  | 
+Léonin | Magnus liber organi | Red Byrd, Cappella Amsterdam | Hyperion | 1997 |  | 
+Gregorio Allegri | Miserere | Massimo Palombella, Cappella Musicale Pontificia Sistina | Deutsche Grammophon | 2015 |  | 
 Gabriel Fauré | Requiem | John Rutter, Cambridge Singers, City of London Sinfonia | Collegium | 1984 |  | 
 
-## Interprète trouvé avec ce compositeur, mais pas ce titre (souvent un coffret ou un récital) (43)
+## Interprète trouvé avec ce compositeur, mais pas ce titre (souvent un coffret ou un récital) (61)
 Augusta Holmès | Irlande | Samuel Friedmann, Staatsphilharmonie Rheinland-Pfalz | Marco Polo | 1994 |  | Orchestral Works
 Antonín Dvořák | La Sorcière de midi | Charles Mackerras, Czech Philharmonic | Supraphon | 2010 | 1983 1988 1989 1994 1995 | MACKERRAS at the Edinburgh Festival: Shostakovich, Scriabin, Dvorák
 Claude Debussy | La Mer | Herbert von Karajan, Berliner Philharmoniker | Deutsche Grammophon | 1964 | 1979 1982 1983 1986 1987 | Berlioz, Franck, Debussy, Ravel, Tchaikovsky, Dvořák, Bartók (1970-198
 Claude Debussy | La Mer | Pierre Boulez, Cleveland Orchestra | Deutsche Grammophon | 1995 | 1969 1970 1985 1987 1989 | Ravel: Shéhérazade / Le Tombeau de Couperin / Debussy: Trois ballades 
+Silvestre Revueltas | Sensemayá | Leonard Bernstein, New York Philharmonic | Columbia | 1963 |  | The Royal Edition, no. 27 of 100: Latin-American Orchestral Works
+Alberto Ginastera | Estancia | Gustavo Dudamel, Simón Bolívar Youth Orchestra | Deutsche Grammophon | 2008 | 2023 | Fandango
 György Ligeti | Atmosphères | Claudio Abbado, Wiener Philharmoniker | Deutsche Grammophon | 1990 | 1990 1997 | Sciarrino: Autoritratto nella notte / Ligeti: 6 Bagatellen / Doppelkon
 György Ligeti | Lontano | Claudio Abbado, Wiener Philharmoniker | Deutsche Grammophon | 1990 | 1990 1997 | Sciarrino: Autoritratto nella notte / Ligeti: 6 Bagatellen / Doppelkon
 Iannis Xenakis | Jonchaies | Arturo Tamayo, Orchestre Philharmonique du Luxembourg | Timpani | 2001 | 2000 2001 2002 2004 2006 | Orchestral Works Vol. 5
+Arvo Pärt | Cantus in memoriam Benjamin Britten | Dennis Russell Davies, Staatsorchester Stuttgart | ECM | 1984 | 1987 1991 2007 | Miserere
 Adolphe Adam | Giselle | Herbert von Karajan, Wiener Philharmoniker | Decca | 1961 | 1999 2010 2024 | Karajan A-Z: Adam - Bartók
 Alban Berg | Suite lyrique | LaSalle Quartet | Deutsche Grammophon | 1971 | 1971 1987 1999 2009 | Neue Wiener Schule: Die Streichquartette
 Henri Dutilleux | Ainsi la nuit | Belcea Quartet | EMI | 2001 | 2001 | String Quartets
+Caroline Shaw | Entr'acte | Attacca Quartet | Nonesuch | 2019 | 2019 2022 | Orange
 Terry Riley | In C | Terry Riley | Columbia | 1968 | 1968 1969 1971 1972 1975 | Riley: The Harp of New Albion
 Terry Riley | In C | Bang on a Can | Cantaloupe | 2001 | 2001 2015 2022 | Terry Riley: Autodreamographical Tales (live @ LOUD Weekend 2021)
 Arvo Pärt | Tabula rasa | Gidon Kremer, Tatjana Grindenko, Saulius Sondeckis, Lithuanian Chamber Orchestra | ECM | 1984 | 1987 2015 | New Seasons
@@ -39,15 +47,22 @@ Robert Schumann | Scènes d'enfants | Vladimir Horowitz | Columbia | 1963 | 1985
 Jean Sibelius | Kyllikki | Leif Ove Andsnes | Sony Classical | 2017 | 2017 | Sibelius
 Déodat de Séverac | En Languedoc | Aldo Ciccolini | EMI | 1977 | 1997 | L'Œuvre pour piano
 Maurice Ravel | Miroirs | Steven Osborne | Hyperion | 2011 | 2011 2017 | Debussy, Ravel & Fauré
+John Cage | 4′33″ | Amadinda Percussion Group | Hungaroton | 1989 | 1987 1999 2000 2005 2008 | Márta, Sáry, Cage, Reich; Ragtimes, African Music
+Agustín Barrios | Un sueño en la floresta | Berta Rojas | Dorian | 1998 | 1998 2008 | Intimate Barrios
 Agustín Barrios | La Catedral | John Williams | CBS Masterworks | 1977 | 1977 1992 1995 | The Great Paraguayan: Guitar Music of Barrios
+Agustín Barrios | La Catedral | Berta Rojas | Dorian | 1998 | 1998 2008 | Intimate Barrios
 Giuseppe Verdi | Aida | Antonio Pappano, Orchestra dell'Accademia Nazionale di Santa Cecilia, Anja Harteros, Jonas Kaufmann | Warner Classics | 2015 | 1996 2002 2009 2013 2020 | Sacred Verdi
 Richard Wagner | Le Vaisseau fantôme | Edward Gardner, Norwegian National Opera Orchestra, Lise Davidsen, Gerald Finley | Decca | 2025 |  | Der fliegende Holländer
+Nikolai Rimsky-Korsakov | Sadko | Valery Gergiev, Kirov Orchestra | Philips | 1994 | 1999 2002 2009 2011 2018 | Rimsky-Korsakov: 5 Operas
 Arnold Schoenberg | Erwartung | James Levine, Metropolitan Opera Orchestra, Jessye Norman | Philips | 1993 | 1992 1993 1995 | Wagner: Siegfried-Idyll / Schoenberg: Verklärte Nacht / Strauss: Metam
 Walther von der Vogelweide | Palästinalied | Thomas Binkley, Studio der frühen Musik | Telefunken | 1966 | 1978 | Musik des Mittelalters
 Guillaume Dufay | Chansons | The Medieval Ensemble of London | L'Oiseau-Lyre | 1981 | 1997 | Complete Secular Music
 Clément Janequin | Le Chant des oiseaux | Dominique Visse, Ensemble Clément Janequin | Harmonia Mundi | 1983 | 1984 1989 1993 1994 1995 | Les Cris de Paris: Chansons de Janequin & Sermisy
 Jacques Arcadelt | Il bianco e dolce cigno | The Hilliard Ensemble | EMI | 1992 | 2013 | Il cor tristo
 Luzzasco Luzzaschi | Madrigali per cantare e sonare | Musica Secreta | Amon Ra | 1992 | 1992 | The Secret Music of Luzzasco Luzzaschi
+Thomas Campion | A Booke of Ayres | Steven Rickards, Dorothy Linell | Naxos | 1999 |  | Campion: Lute Songs
+Barbara Strozzi | Diporti di Euterpe | Susanne Rydén, Musica Fiorita | Harmonia Mundi | 2000 | 2000 | Arie, lamenti e cantate
+Barbara Strozzi | Arie | Leonardo García Alarcón, Cappella Mediterranea, Mariana Flores | Ambronay | 2009 | 2009 | Virtuosissima compositrice
 Clara Schumann | Six Lieder | Susan Gritton, Stephan Loges, Eugene Asti | Hyperion | 2002 | 2002 2007 | The Songs of Clara Schumann
 Clara Schumann | Six Lieder | Dorothea Craxton, Hedayet Djeddikar | Naxos | 2007 |  | Complete Songs
 Fanny Mendelssohn | Six Lieder | Susan Gritton, Eugene Asti | Hyperion | 2000 |  | Paulus
@@ -57,13 +72,20 @@ Gabriel Fauré | La Bonne Chanson | Cyrille Dubois, Tristan Raës | Aparté | 20
 Cécile Chaminade | Mélodies | Anne Sofie von Otter, Bengt Forsberg | Deutsche Grammophon | 2002 | 2002 | Mots d'amour
 Kassia | Hymnes byzantins | VocaMe | Christophorus | 2009 | 2009 | Kassia
 Hildegard von Bingen | Symphonia armonie celestium revelationum | Christopher Page, Gothic Voices, Emma Kirkby | Hyperion | 1982 | 1985 1986 2010 | A Feather on the Breath of God
+Hildegard von Bingen | Symphonia armonie celestium revelationum | Anonymous 4 | Harmonia Mundi | 1997 | 1997 2003 2005 | The Origin of Fire: Music and Visions of Hildegard Von Bingen
+Pérotin | Viderunt omnes | The Hilliard Ensemble | ECM | 1989 | 1989 2007 | Perotin
+Pérotin | Viderunt omnes | David Munrow, Early Music Consort of London | Archiv Produktion | 1976 | 1993 1994 | Musik Des Mittelalters: Gregorianischer Choral / Musik Der Gotik
+Pérotin | Sederunt principes | The Hilliard Ensemble | ECM | 1989 | 1989 2007 | Perotin
+Guillaume de Machaut | Le Livre dou Voir Dit | The Orlando Consort | Hyperion | 2013 | 2018 | The Gentle Physician
+William Byrd | Ave verum corpus | Peter Phillips, The Tallis Scholars | Gimell | 1984 | 1993 2001 2007 | The Tallis Scholars Sing William Byrd
 Johann Sebastian Bach | Messe en si mineur | Joshua Rifkin, The Bach Ensemble | Nonesuch | 1982 | 1981 1986 1987 1989 1997 | 6 Favourite Cantatas: BWV 147, 80, 140, 8, 51 & 78
 Giacomo Carissimi | Jephte | John Eliot Gardiner, Monteverdi Choir | Erato | 1992 | 1992 | Judicium Extremum / Jonas / Jepthe
+Claudio Monteverdi | Vêpres de la Vierge | Jordi Savall, La Capella Reial de Catalunya | Astrée | 1989 | 1989 1995 2007 2011 2015 | L'Orfeo
 Michael Haydn | Requiem en ut mineur | Ivor Bolton, Mozarteumorchester Salzburg | Oehms Classics | 2005 |  | "London" Symphonies nos. 102 & 103
 Krzysztof Penderecki | Passion selon saint Luc | Henryk Czyż, Kölner Rundfunk-Sinfonie-Orchester | Harmonia Mundi | 1967 | 1989 | Volume Five: Polskie Requiem/Polish Requiem; Dies Irae
 Arvo Pärt | Passio | Paul Hillier, The Hilliard Ensemble | ECM | 1988 | 1996 2000 2003 2005 2006 | Essential Choral Works
 
-## Parution trouvée, mais jamais avec l'année du seed (souvent une réédition : MusicBrainz connaît mal les disques d'avant le CD) (247)
+## Parution trouvée, mais jamais avec l'année du seed (souvent une réédition : MusicBrainz connaît mal les disques d'avant le CD) (310)
 Johann Sebastian Bach | Suites pour orchestre | Trevor Pinnock, The English Concert | Archiv Produktion | 1979 | 1988 1989 1991 1995 1999 | Obras Para Clave
 Johann Baptist Vanhal | Symphonie en sol mineur | Concerto Köln | Teldec | 1996 |  | 5 Symphonies
 Wolfgang Amadeus Mozart | Symphonie n° 41 « Jupiter » | Karl Böhm, Berliner Philharmoniker | Deutsche Grammophon | 1962 | 1968 1979 1984 1985 1987 | Mozart: Symphonies Nos. 29 & 35 and Piano Concerto No. 19 (Live)
@@ -102,19 +124,47 @@ Richard Strauss | Ainsi parlait Zarathoustra | Herbert von Karajan, Berliner Phi
 Edward Elgar | Symphonie n° 1 | Adrian Boult, London Philharmonic Orchestra | EMI | 1977 | 1987 2001 2006 2007 2013 | Elgar: Symphony No. 2 - Wagner: Tannhäuser Overture & Venusberg Music
 Gustav Mahler | Symphonie n° 9 | Herbert von Karajan, Berliner Philharmoniker | Deutsche Grammophon | 1984 | 1975 1979 1985 1990 1993 | Symphonie Nr. 5
 Gustav Mahler | Symphonie n° 9 | Bruno Walter, Wiener Philharmoniker | EMI | 1938 | 1954 1958 1960 1962 1973 | Symphony no. 9
+Felix Mendelssohn | Les Hébrides | Peter Maag, London Symphony Orchestra | Decca | 1960 | 2011 2021 | "Scotch" Symphony / The Hebrides Overture
+Camille Saint-Saëns | Le Carnaval des animaux | Martha Argerich, Nelson Freire, Gidon Kremer, Mischa Maisky | Philips | 1986 | 2001 2017 | Organ Symphony and Carnival of the Animals
+Camille Saint-Saëns | Le Carnaval des animaux | Charles Dutoit, London Sinfonietta, Pascal Rogé, Cristina Ortiz | Decca | 1980 | 1986 1992 2005 | Carnival of the Animals and other works
+Antonín Dvořák | Danses slaves | Rafael Kubelík, Symphonieorchester des Bayerischen Rundfunks | Deutsche Grammophon | 1975 | 1988 1998 2000 2001 2002 | The Moldau / From Bohemian Fields and Groves / Slavonic Dances
+Nikolai Rimsky-Korsakov | Shéhérazade | Fritz Reiner, Chicago Symphony Orchestra | RCA | 1960 | 1985 1991 2005 | Rimsky-Korsakov: Scheherazade / Debussy: La Mer
 Claude Debussy | Nocturnes | Bernard Haitink, Royal Concertgebouw Orchestra | Philips | 1979 | 1983 2011 | La Mer / Prélude à l’après-midi d’un faune / Nocturnes / Ibéria
 Lili Boulanger | D'un matin de printemps | Yan Pascal Tortelier, BBC Philharmonic | Chandos | 1999 | 1995 2018 | La mer / Nocturnes / Printemps / Prélude à l'après-midi d'un faune
 Ottorino Respighi | Les Pins de Rome | Fritz Reiner, Chicago Symphony Orchestra | RCA | 1960 | 1984 1985 1993 1995 2006 | Respighi: Pines of Rome / Fountains of Rome / Debussy: La Mer
+Sergei Prokofiev | Symphonie n° 1 « Classique » | Claudio Abbado, Chamber Orchestra of Europe | Deutsche Grammophon | 1989 | 1990 1991 2002 2010 | Janáček: Sinfonietta / Hindemith: Symphonic Metamorphoses / Prokofiev:
+Dmitri Shostakovich | Symphonie n° 5 | Leonard Bernstein, New York Philharmonic | Columbia | 1959 | 1980 1985 1989 1990 1993 | Symphony No. 5 / Piano Concerto No. 2
+Sergei Prokofiev | Symphonie n° 5 | Herbert von Karajan, Berliner Philharmoniker | Deutsche Grammophon | 1969 | 1982 1983 1988 1992 2000 | Prokofiev: Symphonie no. 5 / Stravinsky: Le sacre du printemps
+Nikolai Myaskovsky | Symphonie n° 27 | Valery Polyansky, Russian State Symphony Orchestra | Chandos | 2002 | 1995 1996 1997 1999 2003 | Symphony no. 6 / Marche slave
+Charles Ives | The Unanswered Question | Leonard Bernstein, New York Philharmonic | Columbia | 1964 | 1987 1990 1998 2005 | Bernstein Century: Ives: The Unanswered Question / Holidays (Symphony)
+Aaron Copland | Fanfare for the Common Man | Aaron Copland, London Symphony Orchestra | Columbia | 1969 | 1988 1998 1999 2000 2004 | Fanfare for the Common Man: The Music of Aaron Copland
+Aaron Copland | Appalachian Spring | Leonard Bernstein, New York Philharmonic | Columbia | 1961 | 1970 1982 1983 1984 1987 | The Copland Album: Appalachian Spring / Billy the Kid / El Salón Méxic
+George Enescu | Rhapsodie roumaine n° 1 | Antal Doráti, London Symphony Orchestra | Mercury | 1961 | 1979 1993 | Enesco: Roumanian Rhapsody no. 2 / Brahms: Hungarian Dances / Variatio
+Leoš Janáček | Sinfonietta | Charles Mackerras, Wiener Philharmoniker | Decca | 1981 | 1983 1994 1995 1999 2006 | Glagolitic Mass / Sinfonietta / Piano Works / Songs
+Leoš Janáček | Sinfonietta | Karel Ančerl, Czech Philharmonic | Supraphon | 1961 | 1988 1995 2003 2017 2018 | Bartók: Concerto for Orchestra / Janáček: Sinfonietta
+Zoltán Kodály | Háry János | George Szell, Cleveland Orchestra | Columbia | 1970 | 1983 1988 1992 | Prokofiev: Lieutenant Kijé Suite / Kodaly: Hary Janos Suite
+Béla Bartók | Musique pour cordes, percussion et célesta | Fritz Reiner, Chicago Symphony Orchestra | RCA | 1959 | 1960 1986 1989 1993 2004 | Music For Strings, Percussion And Celesta / Hungarian Sketches
+Carlos Chávez | Sinfonía india | Leonard Bernstein, New York Philharmonic | Columbia | 1963 | 1965 1982 1984 1986 1990 | Dvořák - Sinfonia n. 9 op. 95 "Dal Nuovo Mondo" - 3 Danze Slave op. 46
 Allan Pettersson | Symphonie n° 7 | Antal Doráti, Royal Stockholm Philharmonic Orchestra | Swedish Society | 1969 | 1994 | Symphony no. 7 / Symphony no. 16
 Witold Lutosławski | Concerto pour orchestre | Witold Lutosławski, Polish National Radio Symphony Orchestra | EMI | 1978 | 1992 1995 1996 1998 1999 | Symphonies / Concertos / Choral and Vocal Works
 Krzysztof Penderecki | Thrène à la mémoire des victimes d'Hiroshima | Krzysztof Penderecki, Polish National Radio Symphony Orchestra | EMI | 1975 | 1988 1993 2003 2012 2020 | Threnody for the Victims of Hiroshima / Popcorn Superhet Receiver / Po
 Adolphe Adam | Giselle | Richard Bonynge, Orchestra of the Royal Opera House | Decca | 1987 | 1991 1996 2007 | Giselle
 Pyotr Ilyich Tchaikovsky | La Belle au bois dormant | Mikhail Pletnev, Russian National Orchestra | Deutsche Grammophon | 1999 | 1991 2000 2004 2005 | Mussorgsky: Picture From an Exhibition / Tchaikovsky, Pletnev: The Sle
 Alexander Glazunov | Les Saisons | Evgeny Svetlanov, Philharmonia Orchestra | EMI | 1978 | 2005 | Rimsky-Korsakov: Scheherazade / Arensky: Variations on a Theme by Tcha
+Felix Mendelssohn | Le Songe d'une nuit d'été | André Previn, London Symphony Orchestra | EMI | 1977 | 1979 1986 1987 2002 2016 | Symphony no. 4 in A “Italian” / Overtures – The Hebrides / Ruy Blas / 
+Felix Mendelssohn | Le Songe d'une nuit d'été | Philippe Herreweghe, Orchestre des Champs-Élysées | Harmonia Mundi | 1994 | 2012 | A Midsummer Night's Dream
+Georges Bizet | L'Arlésienne | Thomas Beecham, Royal Philharmonic Orchestra | EMI | 1957 | 1987 1988 2000 2001 2008 | Wagner: Tannhäuser Overture & Venusberg Music / Bizet: L'Arlésienne Su
 Igor Stravinsky | Petrouchka | Pierre Boulez, New York Philharmonic | CBS Masterworks | 1971 | 1987 1992 1994 1995 2004 | Pierre Boulez Conducts Stravinsky: Petrouchka, Pulcinella Suite
 Claude Debussy | Jeux | Bernard Haitink, Royal Concertgebouw Orchestra | Philips | 1979 | 1983 1986 | Trois Nocturnes / Jeux
 Igor Stravinsky | Pulcinella | Claudio Abbado, London Symphony Orchestra, Teresa Berganza | Deutsche Grammophon | 1979 | 1988 1997 2014 | Le Sacre du printemps / The Firebird / Pétrouchka / Pulcinella / Jeu d
 Igor Stravinsky | Noces | Leonard Bernstein, English Bach Festival Chorus, Martha Argerich, Krystian Zimerman | Deutsche Grammophon | 1977 | 1988 | Les Noces / Mass
+Manuel de Falla | L'Amour sorcier | Carlo Maria Giulini, Philharmonia Orchestra, Victoria de los Ángeles | EMI | 1964 | 2001 | La vida breve / El amor brujo / El sombrero de tres picos
+Darius Milhaud | La Création du monde | Leonard Bernstein, Orchestre National de France | EMI | 1978 | 1987 2006 2017 | La Création du monde / Le Bœuf sur le toit / Saudades do Brasil
+Béla Bartók | Le Mandarin merveilleux | Claudio Abbado, London Symphony Orchestra | Deutsche Grammophon | 1983 | 1986 1994 | Bartók: The Miraculous Mandarin / Janáček: Sinfonietta
+Sergei Prokofiev | Roméo et Juliette | Lorin Maazel, Cleveland Orchestra | Decca | 1973 | 1989 1998 | Romeo and Juliet
+Sergei Prokofiev | Roméo et Juliette | André Previn, London Symphony Orchestra | EMI | 1973 | 1987 1995 1997 2005 2009 | Romeo and Juliet
+Aram Khachaturian | Gayaneh | Aram Khachaturian, Wiener Philharmoniker | Decca | 1962 | 1988 1990 1991 1992 1994 | Symphony No. 2 / Gayaneh-Suite
+Aaron Copland | Rodeo | Leonard Bernstein, New York Philharmonic | Columbia | 1960 | 1970 1987 1992 1995 1997 | The Copland Album: Appalachian Spring / Billy the Kid / El Salón Méxic
 Antonio Vivaldi | L'estro armonico | Christopher Hogwood, Academy of Ancient Music | L'Oiseau-Lyre | 1981 | 1985 1986 1998 2002 | L’Estro Armonico / 6 Flute Concertos, op. 10
 Johann Sebastian Bach | Concertos brandebourgeois | Giovanni Antonini, Il Giardino Armonico | Teldec | 1997 | 2023 | Concertos
 Wolfgang Amadeus Mozart | Concerto pour piano n° 20 | Clifford Curzon, Benjamin Britten, English Chamber Orchestra | Decca | 1970 | 1982 1990 1997 1999 2001 | Piano Concertos 20, 23, 24, 26 & 27
@@ -132,10 +182,16 @@ Johannes Brahms | Concerto pour violon en ré majeur | Jascha Heifetz, Fritz Rei
 Pyotr Ilyich Tchaikovsky | Concerto pour violon en ré majeur | Jascha Heifetz, Fritz Reiner, Chicago Symphony Orchestra | RCA | 1957 | 1991 1993 1994 2001 2005 | Violin Concertos
 Antonín Dvořák | Concerto pour violon en la mineur | Josef Suk, Karel Ančerl, Czech Philharmonic | Supraphon | 1961 | 1986 1988 1995 1996 2009 | Dvořák: Violin Concerto / Suk: Fantasy
 Jean Sibelius | Concerto pour violon en ré mineur | Ginette Neveu, Walter Susskind, Philharmonia Orchestra | EMI | 1946 | 1987 2002 | Violin Concerto / Symphony no. 2
+Robert Schumann | Concerto pour violoncelle en la mineur | Jacqueline du Pré, Daniel Barenboim, New Philharmonia Orchestra | EMI | 1969 | 1989 1992 2001 2011 2013 | Cello Concertos
+Camille Saint-Saëns | Concerto pour violoncelle n° 1 | Jacqueline du Pré, Daniel Barenboim, New Philharmonia Orchestra | EMI | 1969 | 1989 2011 2017 | Schumann: Cello Concerto in A minor / Saint-Saens: Cello Concerto in A
+Camille Saint-Saëns | Concerto pour violoncelle n° 1 | Mstislav Rostropovich, Carlo Maria Giulini, London Philharmonic Orchestra | EMI | 1978 | 1956 1997 2001 2007 | Saint-Saëns: Cello Concerto no. 1 / Schumann: Cello Concerto / Encores
+Édouard Lalo | Concerto pour violoncelle en ré mineur | Pierre Fournier, Jean Martinon, Orchestre Lamoureux | Deutsche Grammophon | 1961 | 1964 1988 1994 1999 2024 | Saint‐Saëns: Cello Concerto no. 1 / Lalo: Cello Concerto
+Antonín Dvořák | Concerto pour violoncelle en si mineur | Pablo Casals, George Szell, Czech Philharmonic | EMI | 1937 | 1972 1989 1990 2002 | Dvorak and Elgar Cello Concertos / Bruch: Kol Nidrei
 Sergei Rachmaninov | Concerto pour piano n° 2 | Sviatoslav Richter, Stanisław Wisłocki, Warsaw Philharmonic Orchestra | Deutsche Grammophon | 1959 | 1985 1987 1995 1997 2000 | Piano Concertos no. 1 and no. 2 / Four Etudes-Tableaux
 Sergei Rachmaninov | Concerto pour piano n° 3 | Martha Argerich, Riccardo Chailly, Radio-Symphonie-Orchester Berlin | Philips | 1995 | 2014 2019 | Symphonic Dances / Piano Concerto no. 2
 Sergei Rachmaninov | Concerto pour piano n° 3 | Vladimir Horowitz, Fritz Reiner, RCA Victor Symphony Orchestra | RCA | 1951 | 2003 | Piano Concerto no. 2 / Piano Concerto no. 3
 Sergei Prokofiev | Concerto pour piano n° 3 | Martha Argerich, Claudio Abbado, Berliner Philharmoniker | Deutsche Grammophon | 1967 | 1985 1993 1998 1999 2006 | Prokofiev: Piano Concerto No. 3 / Ravel: Piano Concerto / Ravel: Gaspa
+George Gershwin | Rhapsody in Blue | Fazıl Say, Kurt Masur, New York Philharmonic | Teldec | 2000 |  | 1001 Nights in the Harem / Grand Bazaar / China Rhapsody
 George Gershwin | Rhapsody in Blue | André Previn, London Symphony Orchestra | EMI | 1971 | 1985 1986 1994 1998 1999 | Rhapsody in Blue / Concerto in F / American in Paris
 Béla Bartók | Concerto pour piano n° 3 | Hélène Grimaud, Pierre Boulez, London Symphony Orchestra | Deutsche Grammophon | 2005 | 1986 1987 1996 1997 1999 | Piano Essentials
 Giovanni Antonio Pandolfi Mealli | Sonates pour violon | Andrew Manze, Richard Egarr | Harmonia Mundi | 1999 | 2000 | Pandolfi Mealli - Violin Sonatas
@@ -156,9 +212,16 @@ Franz Schubert | Trio avec piano n° 2 | Beaux Arts Trio | Philips | 1966 | 1980
 Felix Mendelssohn | Trio avec piano n° 1 | Alfred Cortot, Jacques Thibaud, Pablo Casals | EMI | 1927 | 2002 | Great Chamber Music Recordings: Trios in D minor
 Johannes Brahms | Trio avec piano n° 1 | Beaux Arts Trio | Philips | 1967 | 1974 1980 1986 1993 1996 | The Piano Trios = Samtliche Klaviertrios
 Pyotr Ilyich Tchaikovsky | Trio avec piano en la mineur | Martha Argerich, Gidon Kremer, Mischa Maisky | Deutsche Grammophon | 1999 | 1985 1994 1996 1998 2014 | Tchaikovsky: Piano Concerto No.1 / Stravinsky: Petrouchka
+Felix Mendelssohn | Octuor en mi bémol majeur | Emerson String Quartet | Deutsche Grammophon | 2005 | 2012 | Mendelssohn: The String Quartets & Octet In Two Parts
+Franz Schubert | Quintette à cordes en ut majeur | Melos Quartett, Mstislav Rostropovich | Deutsche Grammophon | 1978 | 1989 1992 1995 1996 1997 | Haydn: String Quartets / Schubert: 'Trout' Quintet
 Alban Berg | Suite lyrique | Alban Berg Quartett | Teldec | 1974 |  | Lyrische Suite / Streichquartett, op. 3
 Ruth Crawford Seeger | Quatuor à cordes 1931 | Pacifica Quartet | Cedille | 2006 | 2000 2001 2005 2009 2011 | The Complete String Quartets
 Ruth Crawford Seeger | Quatuor à cordes 1931 | The Composers Quartet | Nonesuch | 1973 | 1970 | String Quartets nos. 1 & 2
+Arnold Schoenberg | La Nuit transfigurée | Herbert von Karajan, Berliner Philharmoniker | Deutsche Grammophon | 1974 | 1999 2000 | Transfigured Night, op. 4 / Pellas und Melisande, op. 5
+Arnold Schoenberg | Pierrot lunaire | Jan DeGaetani, Arthur Weisberg, Contemporary Chamber Ensemble | Nonesuch | 1971 | 1990 | Pierrot lunaire, op. 21 / The Book of the Hanging Gardens, op. 15
+Igor Stravinsky | L'Histoire du soldat | Igor Markevitch, Jean Cocteau, Peter Ustinov | Philips | 1962 | 2021 | “The Soldier’s Tale”
+Anton Webern | Concerto pour neuf instruments | Pierre Boulez, Ensemble InterContemporain | Deutsche Grammophon | 1995 | 2001 | Schoenberg: Piano Concerto / Klavierstücke, op. 11 & 19 / Berg: Sonata
+Olivier Messiaen | Quatuor pour la fin du Temps | Martin Fröst, Janine Jansen, Torleif Thedéen, Lucas Debargue | Sony Classical | 2017 |  | Quatuor pour la fin du temps
 Elliott Carter | Quatuor à cordes n° 1 | Arditti Quartet | Etcetera | 1988 | 1989 1990 1993 1994 1996 | Arditti String Quartet, 1974-1994
 György Ligeti | Quatuor à cordes n° 1 « Métamorphoses nocturnes » | Arditti Quartet | Sony Classical | 1996 | 2005 | Nancarrow: String Quartet no. 3 / Ligeti: String Quartet no. 2 / Dutil
 Dmitri Shostakovich | Quatuor à cordes n° 8 | Borodin Quartet | Virgin Classics | 1990 | 1974 1979 1994 1997 2001 | Shostakovich String Quartets Nos. 2 & 3
@@ -217,6 +280,7 @@ Maurice Ravel | Gaspard de la nuit | Martha Argerich | Deutsche Grammophon | 197
 Olivier Messiaen | Vingt regards sur l'Enfant-Jésus | Pierre-Laurent Aimard | Teldec | 2000 | 2021 | Poèmes pour mi / Chronochrome / La Transfiguration de Notre Seigneur J
 Pierre Boulez | Sonate pour piano n° 2 | Maurizio Pollini | Deutsche Grammophon | 1978 | 1986 1995 | Stravinsky: Pétrouchka / Prokofiev: Sonate No. 7 / Webern: Variationen
 Karlheinz Stockhausen | Klavierstücke I-XI | Aloys Kontarsky | CBS Masterworks | 1966 | 1993 | Klavierstücke I-XI / Mikrophonie I & II
+John Cage | Sonates et interludes | John Tilbury | Decca | 1975 | 2006 2012 2017 | Sonatas & Interludes for Prepared Piano
 Monsieur de Sainte-Colombe | Concerts à deux violes | Jordi Savall, Wieland Kuijken | Astrée | 1976 | 1988 1992 1994 1999 2003 | Concerts à deux violes esgales du Sieur de Sainte Colombe, Tome II
 Antoine Forqueray | Pièces de viole | Paolo Pandolfo | Glossa | 1995 |  | Pièces de viole avec la basse continuë
 Carl Friedrich Abel | Pièces pour viole de gambe | Susanne Heinrich | Hyperion | 2007 | 2012 | Transcriptions for Viola da Gamba, BWV 1003, 1004 & 1006
@@ -243,6 +307,9 @@ Wolfgang Amadeus Mozart | Don Giovanni | Carlo Maria Giulini, Philharmonia Orche
 Wolfgang Amadeus Mozart | La Flûte enchantée | Karl Böhm, Berliner Philharmoniker, Fritz Wunderlich | Deutsche Grammophon | 1964 | 1994 1996 1999 2005 2006 | 2 Flute Concertos / Flute and Harp Concerto
 Wolfgang Amadeus Mozart | La Flûte enchantée | William Christie, Les Arts Florissants, Natalie Dessay | Erato | 1996 |  | Sonates pour flûte
 Ludwig van Beethoven | Fidelio | Otto Klemperer, Philharmonia Orchestra, Christa Ludwig, Jon Vickers | EMI | 1962 | 1989 2000 2006 2007 2008 | Wagner: Wesendonck Lieder / Isoldes Liebestod / Brahms: Alto Rhapsody 
+Christoph Willibald Gluck | Iphigénie en Tauride | John Eliot Gardiner, Orchestra of the Opéra de Lyon | Philips | 1986 | 1990 | Iphigénie en Aulide (Monteverdi Choir & Orchestre de l'Opéra de Lyon f
+Antonio Salieri | Les Danaïdes | Christophe Rousset, Les Talens Lyriques | Ediciones Singulares | 2015 |  | Les Danaïdes
+Luigi Cherubini | Médée | Maria Callas, Tullio Serafin, Orchestra del Teatro alla Scala | Mercury | 1958 | 1984 1987 1989 1997 2002 | Medea
 Gaetano Donizetti | L'elisir d'amore | Richard Bonynge, English Chamber Orchestra, Joan Sutherland, Luciano Pavarotti | Decca | 1971 | 1985 2006 | L’elisir d’amore
 Vincenzo Bellini | I puritani | Richard Bonynge, London Symphony Orchestra, Joan Sutherland, Luciano Pavarotti | Decca | 1975 | 1987 | I puritani
 Gaetano Donizetti | Lucia di Lammermoor | Richard Bonynge, Orchestra of the Royal Opera House, Joan Sutherland, Luciano Pavarotti | Decca | 1972 | 1973 1992 1994 2011 | Lucia di Lammermoor (highlights)
@@ -270,6 +337,7 @@ Ruggero Leoncavallo | Pagliacci | Herbert von Karajan, Orchestra del Teatro alla
 Giacomo Puccini | La bohème | Herbert von Karajan, Berliner Philharmoniker, Mirella Freni, Luciano Pavarotti | Decca | 1973 | 1987 1988 2002 2004 2014 | Puccini: Tosca; La Bohème
 Umberto Giordano | Andrea Chénier | James Levine, National Philharmonic Orchestra, Plácido Domingo, Renata Scotto | RCA | 1977 |  | Andrea Chénier
 Giacomo Puccini | Tosca | Victor de Sabata, Orchestra del Teatro alla Scala, Maria Callas, Tito Gobbi | EMI | 1953 | 1993 1997 2002 2003 2005 | Tosca
+Pyotr Ilyich Tchaikovsky | Eugène Onéguine | Georg Solti, Orchestra of the Royal Opera House | Decca | 1975 | 1987 | Eugene Onegin
 Richard Strauss | Salome | Georg Solti, Wiener Philharmoniker, Birgit Nilsson | Decca | 1962 | 1985 1991 1997 | Also sprach Zarathustra / Till Eulenspiegels lustige Streiche / Salome
 Richard Strauss | Elektra | Georg Solti, Wiener Philharmoniker, Birgit Nilsson | Decca | 1967 | 1998 | Elektra
 Richard Strauss | Le Chevalier à la rose | Herbert von Karajan, Philharmonia Orchestra, Elisabeth Schwarzkopf, Christa Ludwig | EMI | 1957 | 1984 | Der Rosenkavalier — Querschnitt
@@ -281,6 +349,9 @@ Josquin des Prez | Chansons | Dominique Visse, Ensemble Clément Janequin | Harm
 Josquin des Prez | Chansons | The Hilliard Ensemble | EMI | 1984 | 1987 1996 | Motets & Chansons
 Clément Janequin | Les Cris de Paris | Dominique Visse, Ensemble Clément Janequin | Harmonia Mundi | 1982 | 1984 | Les Cris de Paris: Chansons de Janequin & Sermisy
 Claudio Monteverdi | Madrigaux guerriers et amoureux, livre VIII | Rinaldo Alessandrini, Concerto Italiano | Opus 111 | 1998 | 1992 1993 1997 2004 2006 | Monteverdi: Il terzo libro de madrigali
+John Dowland | The First Booke of Songes | Anthony Rooley, The Consort of Musicke | L'Oiseau-Lyre | 1976 | 1990 1991 | Second Booke of Songs
+John Dowland | The Second Booke of Songs | Anthony Rooley, The Consort of Musicke | L'Oiseau-Lyre | 1977 | 1990 1991 1992 2004 | Second Booke of Songs
+Michel Lambert | Airs de cour | William Christie, Les Arts Florissants | Harmonia Mundi | 1984 | 1992 | Airs de cour
 Franz Schubert | Die schöne Müllerin | Dietrich Fischer-Dieskau, Gerald Moore | Deutsche Grammophon | 1972 | 1985 1989 1990 1996 1997 | Die Forelle: Die schönsten Schubert-Lieder
 Franz Schubert | Winterreise | Dietrich Fischer-Dieskau, Gerald Moore | Deutsche Grammophon | 1972 | 1955 1985 1990 1992 1993 | Schubert: Winterreise
 Robert Schumann | Dichterliebe | Fritz Wunderlich, Hubert Giesen | Deutsche Grammophon | 1966 | 1991 1996 1997 | Schumann: Dichterliebe / Schubert, Beethoven: Lieder
@@ -291,19 +362,33 @@ Johannes Brahms | Vier ernste Gesänge | Hans Hotter, Gerald Moore | EMI | 1951 
 Hector Berlioz | Les Nuits d'été | Janet Baker, John Barbirolli, New Philharmonia Orchestra | EMI | 1967 | 1988 1998 2001 2019 | Les Nuits d'été / La Mort de Cléopâtre / Les Troyens: Mort de Didon
 Henri Duparc | Mélodies | Gérard Souzay, Dalton Baldwin | EMI | 1972 | 2003 | Mélodies
 Ernest Chausson | Poème de l'amour et de la mer | Janet Baker, André Previn, London Symphony Orchestra | EMI | 1977 | 1996 2001 | Debussy: La Mer / Chausson Poème de l’amour et de la mer / Ravel: Sche
+Richard Wagner | Wesendonck-Lieder | Jessye Norman, Colin Davis, London Symphony Orchestra | Philips | 1976 | 1985 2000 2016 | Strauss, Tschaikowsky: Lieder / Wagner: Wesendonck Lieder / Schönberg:
+Gustav Mahler | Kindertotenlieder | Janet Baker, John Barbirolli, Hallé Orchestra | EMI | 1968 | 1967 1987 1999 2001 2007 | Lieder eines fahrenden Gesellen / Kindertotenlieder / Rückert lieder
+Alma Mahler | Cinq Lieder | Karen Cargill, Simon Lepper | Linn Records | 2014 |  | Lieder
+Richard Strauss | Quatre derniers lieder | Elisabeth Schwarzkopf, George Szell, Radio-Symphonie-Orchester Berlin | EMI | 1966 | 1985 1987 1991 1997 1999 | Vier letzte Lieder
+Richard Strauss | Quatre derniers lieder | Jessye Norman, Kurt Masur, Gewandhausorchester Leipzig | Philips | 1983 | 1982 1986 1992 2000 2005 | Richard Strauss Lieder
 Hildegard von Bingen | Symphonia armonie celestium revelationum | Sequentia | Deutsche Harmonia Mundi | 1985 | 1987 1989 2013 | Symphoniae
+Guillaume de Machaut | Messe de Nostre Dame | Marcel Pérès, Ensemble Organum | Harmonia Mundi | 1997 | 1996 2008 2018 | Guillaume de Machaut: Messe de Notre Dame
 Guillaume Dufay | Missa Se la face ay pale | David Munrow, Early Music Consort of London | EMI | 1974 | 1996 | Se la face ay pale
 Tomás Luis de Victoria | Missa O quam gloriosum | David Hill, Westminster Cathedral Choir | Hyperion | 1984 | 1986 1988 2003 | Ave Maris Stella / O Quam Gloriosum
 Manuel Cardoso | Requiem | Peter Phillips, The Tallis Scholars | Gimell | 1990 | 2001 | Requiem
+John Taverner | Missa Gloria tibi Trinitas | Peter Phillips, The Tallis Scholars | Gimell | 1984 | 1986 1989 2013 2015 | John Taverner - Missa Gloria Tibi Trinitas and Magnificats
+William Byrd | Messe à quatre voix | Peter Phillips, The Tallis Scholars | Gimell | 1984 | 1993 2001 | William Byrd - The Three Masses
+William Byrd | Messe à cinq voix | Peter Phillips, The Tallis Scholars | Gimell | 1984 | 1993 2001 | William Byrd - The Three Masses
 Dieterich Buxtehude | Membra Jesu nostri | René Jacobs, Concerto Vocale | Harmonia Mundi | 1990 | 2003 | Membra Jesu Nostri
 Antonio Caldara | Maddalena ai piedi di Cristo | René Jacobs, Schola Cantorum Basiliensis, Andreas Scholl | Harmonia Mundi | 1996 | 2001 | Maddalena ai piedi di Cristo
 George Frideric Handel | Saul | René Jacobs, Concerto Köln, RIAS Kammerchor | Harmonia Mundi | 2005 | 2008 2015 | Oratorios: Saul / Messiah
 George Frideric Handel | Le Messie | Christopher Hogwood, Academy of Ancient Music, Emma Kirkby | L'Oiseau-Lyre | 1980 | 1981 1982 1984 1989 1991 | All the Great Music from Handel's Messiah
+Giovanni Gabrieli | Sacrae symphoniae | Paul McCreesh, Gabrieli Consort | Virgin Classics | 1990 | 1995 | Harmonia Sacra
+Claudio Monteverdi | Vêpres de la Vierge | John Eliot Gardiner, English Baroque Soloists, Monteverdi Choir | Archiv Produktion | 1990 | 1999 | Vêpres de la Vierge 1610
 Wolfgang Amadeus Mozart | Messe du Couronnement | Rafael Kubelík, Symphonieorchester des Bayerischen Rundfunks, Edith Mathis | Deutsche Grammophon | 1973 | 1987 2010 | Requiem / Great Mass in C minor / Missa brevis in C major
 Wolfgang Amadeus Mozart | Requiem en ré mineur | Karl Böhm, Wiener Philharmoniker, Edith Mathis | Deutsche Grammophon | 1971 | 1994 | The Early Years: Requiem, K. 626 / Symphonies K. 184, K. 318, K. 543, 
 Joseph Haydn | Missa in tempore belli | Nikolaus Harnoncourt, Concentus Musicus Wien | Teldec | 1997 | 1998 | Missa in angustiis "Nelsonmesse" / Te Deum
 Joseph Haydn | Missa in angustiis « Nelson » | David Willcocks, Choir of King's College, Cambridge, London Symphony Orchestra | Argo | 1962 | 1988 2000 2015 | Haydn: Nelson Mass / Vivaldi: Gloria
 Luigi Cherubini | Requiem en ut mineur | Riccardo Muti, Philharmonia Orchestra, Ambrosian Singers | EMI | 1982 | 1975 1987 1995 1996 | Verdi: Requiem Mass / Cherubini: Requiem in C minor
+Carl Philipp Emanuel Bach | Die Auferstehung und Himmelfahrt Jesu | Philippe Herreweghe, Orchestra of the Age of Enlightenment | Virgin Classics | 1992 | 2009 2010 2023 | Oratorios: Oster-Oratorium, Himmelfahrts-Oratorium
+Joseph Haydn | La Création | Herbert von Karajan, Berliner Philharmoniker, Gundula Janowitz | Deutsche Grammophon | 1969 | 1983 1998 | La gran música: Haydn: La Creación
+Joseph Haydn | La Création | John Eliot Gardiner, English Baroque Soloists, Monteverdi Choir | Archiv Produktion | 1996 | 2007 | Die Schöpfung (The Creation)
 Johannes Brahms | Un requiem allemand | Otto Klemperer, Philharmonia Orchestra, Elisabeth Schwarzkopf, Dietrich Fischer-Dieskau | EMI | 1961 | 1962 1997 1998 1999 2012 | The Complete Symphonies, Overtures, Haydn Variations, Violin Concerto,
 Antonín Dvořák | Requiem | Karel Ančerl, Czech Philharmonic, Maria Stader | Deutsche Grammophon | 1959 | 1991 1992 1997 2003 2006 | Requiem / 6 Biblischen Lieder
 Leoš Janáček | Messe glagolitique | Karel Ančerl, Czech Philharmonic | Supraphon | 1964 | 1966 1988 2002 | Glagolitic Mass / Taras Bulba

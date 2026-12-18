@@ -15,7 +15,6 @@ fiche) :
 | Famille | Artistes | Albums | Albums classés | Part | Dans le classement agrégé |
 |---|---|---|---|---|---|
 | Europe de l'Est & Balkans | 253 | 299 | 0 | 0 % | 0 |
-| Musique classique | 69 | 98 | 0 | 0 % | 0 |
 | Moyen-Orient, Maghreb & Asie | 332 | 377 | 5 | 1 % | 0 |
 | Drum & bass | 88 | 125 | 3 | 2 % | 0 |
 | Chanson & Pop francophone | 113 | 209 | 11 | 5 % | 7 |
@@ -24,7 +23,7 @@ fiche) :
 | Blues | 97 | 150 | 21 | 14 % | 7 |
 | Europe de l'Ouest & du Nord | 308 | 357 | 65 | 18 % | 0 |
 | Bass music | 85 | 117 | 22 | 19 % | 9 |
-| Classique moderne, Expérimental & BO | 168 | 276 | 56 | 20 % | 15 |
+| Expérimental & BO | 156 | 260 | 56 | 22 % | 15 |
 | Metal | 376 | 581 | 141 | 24 % | 19 |
 | Hard rock, Heavy metal & Grunge | 169 | 304 | 75 | 25 % | 24 |
 | Amérique latine | 335 | 508 | 142 | 28 % | 23 |
@@ -56,9 +55,6 @@ champ `c` (classements), et les albums de `charts.albums` par famille de leur ar
 - **Chanson & Pop francophone** : rien de vérifié. Pistes : archives de Télérama, hors-séries de Rolling Stone France,
   Le Devoir et La Presse (Québec). La liste « Les Inrocks 100 Greatest French Albums (2017) » n'existe que sur
   BestEverAlbums, créée par un utilisateur.
-- **Musique classique** : aucune liste recevable trouvée (2026-12-12). Les revues classent des enregistrements (une
-  œuvre par un interprète), alors que nos fiches sont celles des compositeurs, albums datés de la composition : seule
-  une liste d'**œuvres** classées par des critiques (50 au moins) conviendrait. Voir « Écartées ».
 - **Amérique latine** : Ara (Catalogne), *Los 600 mejores discos latinoamericanos* (1920-2022, lisible) : vérifier
   qu'il s'agit d'un classement numéroté et non d'une sélection par décennie.
 - **Drum & bass** : aucune liste d'albums de média reconnu trouvée (seulement des listes de morceaux ou d'utilisateurs).

@@ -67,7 +67,9 @@ $('#langsw').innerHTML = LANGS.map(l => `<button type="button" data-l="${l}" lan
 const loadLang = l => window.MI_I18N[l] ? Promise.resolve() : new Promise((ok, ko) => {
   const e = document.createElement('script'); e.src = BOOT.langs[l].src; e.onload = ok; e.onerror = ko; document.head.append(e); });
 const setFam = (el, id) => { if (id) el.dataset.fam = id; else delete el.dataset.fam; };
-const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
+// lettres sans forme décomposée, écrites comme on les tape (« Fazıl » -> « fazil », « Lindstrøm » -> « lindstrom »)
+const PLAIN = { ı: 'i', ø: 'o', ł: 'l', đ: 'd', ð: 'd', œ: 'oe', æ: 'ae', ß: 'ss' };
+const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[ıøłđðœæß]/g, c => PLAIN[c]);
 // nom d'une famille, d'un sous-genre, d'une époque, en HTML ; site classique : « XIXe siècle » avec son e en exposant
 const sup = s => isClassical ? esc(s).replace(/\b([XVI]+)e siècle/g, '$1<sup>e</sup> siècle') : esc(s);
 const flag = c => c && c.length === 2 && /^[A-Z]{2}$/.test(c) && c !== 'XW' ? String.fromCodePoint(...[...c].map(x => 127397 + x.charCodeAt(0))) : '';

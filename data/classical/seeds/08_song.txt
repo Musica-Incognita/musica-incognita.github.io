@@ -44,6 +44,28 @@ Claudio Monteverdi | Madrigaux guerriers et amoureux, livre VIII | SV 146-167 | 
 - Rinaldo Alessandrini, Concerto Italiano | Opus 111 | 1998 | period
 - René Jacobs, Concerto Vocale | Harmonia Mundi | 2002 | period
 
+## Chanson au luth | lute-song | renaissance | Une voix, un luth, et la mélancolie à la mode de Londres ; les violes la reprennent.
+John Dowland | The First Booke of Songes |  | 1597 | 75 | +
+- Anthony Rooley, The Consort of Musicke | L'Oiseau-Lyre | 1976 | period
+John Dowland | The Second Booke of Songs |  | 1600 | 75
+- Anthony Rooley, The Consort of Musicke | L'Oiseau-Lyre | 1977 | period
+Thomas Campion | A Booke of Ayres |  | 1601 | 60
+- Steven Rickards, Dorothy Linell | Naxos | 1999 | period
+John Dowland | Lachrimae, or Seaven Teares |  | 1604 | 65 | +
+- Jordi Savall, Hespèrion XX | Astrée | 1988 | period
+John Danyel | Songs for the Lute, Viol and Voice |  | 1606 | 60
+- Nigel Short, David Miller | Hyperion | 1995 | period
+
+## Air & cantate de chambre baroques | baroque-chamber-airs-cantatas | baroque | Une voix et quelques cordes dans un salon : soupirs, colères et plaintes en quinze minutes.
+Barbara Strozzi | Diporti di Euterpe | op. 7 | 1659 | 65 | +
+- Susanne Rydén, Musica Fiorita | Harmonia Mundi | 2000 | period
+Barbara Strozzi | Arie | op. 8 | 1664 | 60
+- Leonardo García Alarcón, Cappella Mediterranea, Mariana Flores | Ambronay | 2009 | period
+Michel Lambert | Airs de cour |  | 1689 | 55
+- William Christie, Les Arts Florissants | Harmonia Mundi | 1984 | period
+Louis-Nicolas Clérambault | Cantates françaises |  | 1710 | 60
+- William Christie, Les Arts Florissants | Harmonia Mundi | 1990 | period
+
 ## Lied romantique | romantic-lied | romantic | Une voix, un piano, un poème : de courtes scènes intimes, souvent réunies en cycles.
 Franz Schubert | Die schöne Müllerin | D. 795 | 1823 | 63 | +
 - Fritz Wunderlich, Hubert Giesen | Deutsche Grammophon | 1966
@@ -88,3 +110,17 @@ Gabriel Fauré | La Bonne Chanson | op. 61 | 1894 | 23
 - Cyrille Dubois, Tristan Raës | Aparté | 2022
 Cécile Chaminade | Mélodies |  | c1895 | 70
 - Anne Sofie von Otter, Bengt Forsberg | Deutsche Grammophon | 2002
+
+## Lied avec orchestre & lied tardif | orchestral-late-lied | romantic | Le poème quitte le salon : adieux, deuils et couchers de soleil à grand orchestre.
+Richard Wagner | Wesendonck-Lieder | WWV 91 | 1858 | 21
+- Jessye Norman, Colin Davis, London Symphony Orchestra | Philips | 1976
+Gustav Mahler | Kindertotenlieder |  | 1904 | 24
+- Janet Baker, John Barbirolli, Hallé Orchestra | EMI | 1968
+Gustav Mahler | Le Chant de la Terre |  | 1909 | 62 | +
+- Otto Klemperer, Philharmonia Orchestra, Christa Ludwig, Fritz Wunderlich | EMI | 1967
+- Bruno Walter, Wiener Philharmoniker, Kathleen Ferrier, Julius Patzak | Decca | 1952
+Alma Mahler | Cinq Lieder |  | 1910 | 14
+- Karen Cargill, Simon Lepper | Linn Records | 2014
+Richard Strauss | Quatre derniers lieder | TrV 296 | 1948 | 24 | +
+- Elisabeth Schwarzkopf, George Szell, Radio-Symphonie-Orchester Berlin | EMI | 1966
+- Jessye Norman, Kurt Masur, Gewandhausorchester Leipzig | Philips | 1983

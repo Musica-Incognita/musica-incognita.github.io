@@ -1,4 +1,10 @@
 {
+"aaron-copland": {
+"en": "Aaron Copland",
+"es": "Aaron Copland",
+"fr": "Aaron Copland",
+"item": "Q192185"
+},
 "adam-de-la-halle": {
 "en": "Adam de la Halle",
 "es": "Adam de la Halle",
@@ -22,6 +28,12 @@
 "es": "Alban Berg",
 "fr": "Alban Berg",
 "item": "Q78475"
+},
+"alberto-ginastera": {
+"en": "Alberto Ginastera",
+"es": "Alberto Ginastera",
+"fr": "Alberto Ginastera",
+"item": "Q311389"
 },
 "alessandro-marcello": {
 "en": "Alessandro Marcello",
@@ -71,6 +83,12 @@
 "fr": "Allan Pettersson",
 "item": "Q183359"
 },
+"alma-mahler": {
+"en": "Alma Mahler",
+"es": "Alma Mahler",
+"fr": "Alma Mahler",
+"item": "Q156898"
+},
 "amilcare-ponchielli": {
 "en": "Amilcare Ponchielli",
 "es": "Amilcare Ponchielli",
@@ -119,6 +137,12 @@
 "fr": "Antonio Caldara",
 "item": "Q311571"
 },
+"antonio-salieri": {
+"en": "Antonio Salieri",
+"es": "Antonio Salieri",
+"fr": "Antonio Salieri",
+"item": "Q51088"
+},
 "antonio-soler": {
 "en": "Antonio Soler (composer)",
 "es": "Antonio Soler Ramos",
@@ -130,6 +154,12 @@
 "es": "Antonio Vivaldi",
 "fr": "Antonio Vivaldi",
 "item": "Q1340"
+},
+"aram-khachaturian": {
+"en": "Aram Khachaturian",
+"es": "Aram Jachaturián",
+"fr": "Aram Khatchatourian",
+"item": "Q152293"
 },
 "arcangelo-corelli": {
 "en": "Arcangelo Corelli",
@@ -166,6 +196,12 @@
 "es": "Baldassare Galuppi",
 "fr": "Baldassare Galuppi",
 "item": "Q208338"
+},
+"barbara-strozzi": {
+"en": "Barbara Strozzi",
+"es": "Barbara Strozzi",
+"fr": "Barbara Strozzi",
+"item": "Q232235"
 },
 "bedrich-smetana": {
 "en": "Bedřich Smetana",
@@ -233,11 +269,23 @@
 "fr": "Carlo Gesualdo",
 "item": "Q192958"
 },
+"carlos-chavez": {
+"en": "Carlos Chávez",
+"es": "Carlos Chávez",
+"fr": "Carlos Chávez",
+"item": "Q357326"
+},
 "carlos-seixas": {
 "en": "Carlos Seixas",
 "es": "Carlos Seixas",
 "fr": "Carlos de Seixas",
 "item": "Q537355"
+},
+"caroline-shaw": {
+"en": "Caroline Shaw",
+"es": "Caroline Shaw",
+"fr": "Caroline Shaw",
+"item": "Q15430653"
 },
 "cecile-chaminade": {
 "en": "Cécile Chaminade",
@@ -263,11 +311,23 @@
 "fr": "Charles Gounod",
 "item": "Q180278"
 },
+"charles-ives": {
+"en": "Charles Ives",
+"es": "Charles Ives",
+"fr": "Charles Ives",
+"item": "Q309648"
+},
 "charles-valentin-alkan": {
 "en": "Charles-Valentin Alkan",
 "es": "Charles-Valentin Alkan",
 "fr": "Charles-Valentin Alkan",
 "item": "Q217068"
+},
+"christoph-willibald-gluck": {
+"en": "Christoph Willibald Gluck",
+"es": "Christoph Willibald Gluck",
+"fr": "Christoph Willibald Gluck",
+"item": "Q130759"
 },
 "cipriano-de-rore": {
 "en": "Cipriano de Rore",
@@ -311,6 +371,12 @@
 "fr": "Cristóbal de Morales",
 "item": "Q360184"
 },
+"darius-milhaud": {
+"en": "Darius Milhaud",
+"es": "Darius Milhaud",
+"fr": "Darius Milhaud",
+"item": "Q186264"
+},
 "deodat-de-severac": {
 "en": "Déodat de Séverac",
 "es": "Déodat de Séverac",
@@ -340,6 +406,12 @@
 "es": "Domenico Scarlatti",
 "fr": "Domenico Scarlatti",
 "item": "Q167837"
+},
+"edouard-lalo": {
+"en": "Édouard Lalo",
+"es": "Édouard Lalo",
+"fr": "Édouard Lalo",
+"item": "Q224002"
 },
 "edvard-grieg": {
 "en": "Edvard Grieg",
@@ -371,6 +443,12 @@
 "fr": "Elliott Carter",
 "item": "Q318835"
 },
+"emmanuel-chabrier": {
+"en": "Emmanuel Chabrier",
+"es": "Emmanuel Chabrier",
+"fr": "Emmanuel Chabrier",
+"item": "Q313374"
+},
 "erich-wolfgang-korngold": {
 "en": "Erich Wolfgang Korngold",
 "es": "Erich Wolfgang Korngold",
@@ -401,11 +479,23 @@
 "fr": "Fanny Mendelssohn",
 "item": "Q57286"
 },
+"fazil-say": {
+"en": "Fazıl Say",
+"es": "Fazıl Say",
+"fr": "Fazıl Say",
+"item": "Q430941"
+},
 "felix-mendelssohn": {
 "en": "Felix Mendelssohn",
 "es": "Felix Mendelssohn",
 "fr": "Felix Mendelssohn",
 "item": "Q46096"
+},
+"florence-price": {
+"en": "Florence Price",
+"es": "Florence Price",
+"fr": "Florence Price",
+"item": "Q520522"
 },
 "francesca-caccini": {
 "en": "Francesca Caccini",
@@ -503,6 +593,12 @@
 "fr": "George Crumb",
 "item": "Q356804"
 },
+"george-enescu": {
+"en": "George Enescu",
+"es": "George Enescu",
+"fr": "Georges Enesco",
+"item": "Q77177"
+},
 "george-frideric-handel": {
 "en": "George Frideric Handel",
 "es": "Georg Friedrich Händel",
@@ -563,6 +659,12 @@
 "fr": "Jean-Baptiste Pergolèse",
 "item": "Q185312"
 },
+"giovanni-gabrieli": {
+"en": "Giovanni Gabrieli",
+"es": "Giovanni Gabrieli",
+"fr": "Giovanni Gabrieli",
+"item": "Q34624"
+},
 "giovanni-paisiello": {
 "en": "Giovanni Paisiello",
 "es": "Giovanni Paisiello",
@@ -604,6 +706,12 @@
 "es": "Gregorio Allegri",
 "fr": "Gregorio Allegri",
 "item": "Q216695"
+},
+"guillaume-de-machaut": {
+"en": "Guillaume de Machaut",
+"es": "Guillaume de Machaut",
+"fr": "Guillaume de Machaut",
+"item": "Q200580"
 },
 "guillaume-dufay": {
 "en": "Guillaume Du Fay",
@@ -773,6 +881,18 @@
 "fr": "Jean Sibelius",
 "item": "Q45682"
 },
+"joaquin-rodrigo": {
+"en": "Joaquín Rodrigo",
+"es": "Joaquín Rodrigo",
+"fr": "Joaquín Rodrigo",
+"item": "Q151084"
+},
+"joaquin-turina": {
+"en": "Joaquín Turina",
+"es": "Joaquín Turina",
+"fr": "Joaquín Turina",
+"item": "Q318077"
+},
 "johan-svendsen": {
 "en": "Johan Svendsen",
 "es": "Johan Svendsen",
@@ -838,6 +958,23 @@
 "fr": "John Blow",
 "item": "Q311110"
 },
+"john-cage": {
+"en": "John Cage",
+"es": "John Cage",
+"fr": "John Cage",
+"item": "Q180727"
+},
+"john-danyel": {
+"en": "John Danyel",
+"fr": "John Danyel",
+"item": "Q1699751"
+},
+"john-dowland": {
+"en": "John Dowland",
+"es": "John Dowland",
+"fr": "John Dowland",
+"item": "Q207355"
+},
 "john-eccles": {
 "en": "John Eccles (composer)",
 "es": "John Eccles (compositor)",
@@ -849,6 +986,18 @@
 "es": "John Field",
 "fr": "John Field",
 "item": "Q209684"
+},
+"john-sheppard": {
+"en": "John Sheppard (composer)",
+"es": "John Sheppard (compositor)",
+"fr": "John Sheppard (compositeur)",
+"item": "Q1382295"
+},
+"john-taverner": {
+"en": "John Taverner",
+"es": "John Taverner",
+"fr": "John Taverner",
+"item": "Q315353"
 },
 "joseph-bologne-de-saint-george": {
 "en": "Chevalier de Saint-Georges",
@@ -928,6 +1077,12 @@
 "fr": "Leonardo Vinci",
 "item": "Q29577"
 },
+"leonin": {
+"en": "Léonin",
+"es": "Léonin",
+"fr": "Léonin",
+"item": "Q297501"
+},
 "leopold-godowsky": {
 "en": "Leopold Godowsky",
 "es": "Leopold Godowsky",
@@ -957,6 +1112,12 @@
 "es": "Louis Couperin",
 "fr": "Louis Couperin",
 "item": "Q50185"
+},
+"louis-nicolas-clerambault": {
+"en": "Louis-Nicolas Clérambault",
+"es": "Louis-Nicolas Clérambault",
+"fr": "Louis-Nicolas Clérambault",
+"item": "Q470149"
 },
 "louise-farrenc": {
 "en": "Louise Farrenc",
@@ -1054,11 +1215,23 @@
 "fr": "Michael Haydn",
 "item": "Q490381"
 },
+"michel-lambert": {
+"en": "Michel Lambert",
+"es": "Michel Lambert",
+"fr": "Michel Lambert (compositeur)",
+"item": "Q1551607"
+},
 "mieczyslaw-weinberg": {
 "en": "Mieczysław Weinberg",
 "es": "Mieczysław Weinberg",
 "fr": "Mieczysław Weinberg",
 "item": "Q919127"
+},
+"mikhail-glinka": {
+"en": "Mikhail Glinka",
+"es": "Mijaíl Glinka",
+"fr": "Mikhaïl Glinka",
+"item": "Q181885"
 },
 "mily-balakirev": {
 "en": "Mily Balakirev",
@@ -1077,6 +1250,12 @@
 "es": "Monsieur de Sainte-Colombe",
 "fr": "Jean de Sainte-Colombe",
 "item": "Q472729"
+},
+"morton-feldman": {
+"en": "Morton Feldman",
+"es": "Morton Feldman",
+"fr": "Morton Feldman",
+"item": "Q316427"
 },
 "muzio-clementi": {
 "en": "Muzio Clementi",
@@ -1108,6 +1287,18 @@
 "fr": "Nikolaï Medtner",
 "item": "Q365574"
 },
+"nikolai-myaskovsky": {
+"en": "Nikolai Myaskovsky",
+"es": "Nikolái Miaskovski",
+"fr": "Nikolaï Miaskovski",
+"item": "Q312778"
+},
+"nikolai-rimsky-korsakov": {
+"en": "Nikolai Rimsky-Korsakov",
+"es": "Nikolái Rimski-Kórsakov",
+"fr": "Nikolaï Rimski-Korsakov",
+"item": "Q93227"
+},
 "olivier-messiaen": {
 "en": "Olivier Messiaen",
 "es": "Olivier Messiaen",
@@ -1138,11 +1329,23 @@
 "fr": "Paul Dukas",
 "item": "Q215556"
 },
+"paul-hindemith": {
+"en": "Paul Hindemith",
+"es": "Paul Hindemith",
+"fr": "Paul Hindemith",
+"item": "Q57244"
+},
 "pauline-viardot": {
 "en": "Pauline Viardot",
 "es": "Pauline Viardot-García",
 "fr": "Pauline Viardot",
 "item": "Q122998"
+},
+"perotin": {
+"en": "Pérotin",
+"es": "Perotín",
+"fr": "Pérotin",
+"item": "Q206275"
 },
 "philip-glass": {
 "en": "Philip Glass",
@@ -1222,6 +1425,12 @@
 "fr": "Ruth Crawford Seeger",
 "item": "Q451393"
 },
+"samuel-barber": {
+"en": "Samuel Barber",
+"es": "Samuel Barber",
+"fr": "Samuel Barber",
+"item": "Q216870"
+},
 "samuel-coleridge-taylor": {
 "en": "Samuel Coleridge-Taylor",
 "es": "Samuel Coleridge-Taylor",
@@ -1239,6 +1448,18 @@
 "es": "Serguéi Rajmáninov",
 "fr": "Sergueï Rachmaninov",
 "item": "Q131861"
+},
+"silvestre-revueltas": {
+"en": "Silvestre Revueltas",
+"es": "Silvestre Revueltas",
+"fr": "Silvestre Revueltas",
+"item": "Q332421"
+},
+"simeon-ten-holt": {
+"en": "Simeon ten Holt",
+"es": "Simeon ten Holt",
+"fr": "Simeon ten Holt",
+"item": "Q377032"
 },
 "sofia-gubaidulina": {
 "en": "Sofia Gubaidulina",
@@ -1263,6 +1484,18 @@
 "es": "Terry Riley",
 "fr": "Terry Riley",
 "item": "Q365243"
+},
+"thomas-campion": {
+"en": "Thomas Campion",
+"es": "Thomas Campion",
+"fr": "Thomas Campian",
+"item": "Q455618"
+},
+"thomas-tallis": {
+"en": "Thomas Tallis",
+"es": "Thomas Tallis",
+"fr": "Thomas Tallis",
+"item": "Q207789"
 },
 "tobias-hume": {
 "en": "Tobias Hume",
@@ -1317,6 +1550,18 @@
 "es": "Walther von der Vogelweide",
 "fr": "Walther von der Vogelweide",
 "item": "Q44385"
+},
+"william-byrd": {
+"en": "William Byrd",
+"es": "William Byrd",
+"fr": "William Byrd (compositeur)",
+"item": "Q208375"
+},
+"william-grant-still": {
+"en": "William Grant Still",
+"es": "William Grant Still",
+"fr": "William Grant Still",
+"item": "Q1397729"
 },
 "william-walton": {
 "en": "William Walton",

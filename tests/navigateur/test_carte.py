@@ -30,11 +30,11 @@ class Carte(PageTest):
         p = self.page
         self.open_map()
         monde = self.vb_width()
-        p.fill("#fCountry", "vatic")
+        p.fill("#fCountry", "andor")
         p.press("#fCountry", "Enter")
-        expect(p).to_have_url(re.compile(r"country=VA$"))
+        expect(p).to_have_url(re.compile(r"country=AD$"))
         self.assertLess(self.vb_width(), monde / 10)
-        expect(p.locator('.map circle[data-c="VA"]')).to_have_class(re.compile(r"\bon\b"))
+        expect(p.locator('.map circle[data-c="AD"]')).to_have_class(re.compile(r"\bon\b"))
         p.click('[data-z="0"]')
         self.assertAlmostEqual(self.vb_width(), monde, delta=1)
 

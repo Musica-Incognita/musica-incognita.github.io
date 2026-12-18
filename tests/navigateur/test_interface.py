@@ -274,7 +274,7 @@ class Interface(PageTest):
         for lang in ("fr", "en"):
             self.open(f"/?lang={lang}")
             tuiles = self.js("""[...document.querySelectorAll('.portal')].map(t => [...t.querySelectorAll('.clip li')].map(l => [+l.querySelector('small').textContent, l.querySelector('a').textContent]))""")
-            self.assertEqual(len(tuiles), 23)
+            self.assertEqual(len(tuiles), self.js("DB.families.length"))
             # sous le nom : sous-genres et artistes (chacun compté une fois), comme dans le bandeau de la page de la famille
             textes = self.js("[...document.querySelectorAll('.portal h4 span')].map(e => e.textContent)")
             attendus = self.js("[...document.querySelectorAll('.portal')].map(t => { const f = DB.families.find(x => x.id === t.dataset.fam); return [f.subs.length, new Set(f.subs.flatMap(id => S[id].artists)).size]; })")
@@ -720,7 +720,7 @@ class Interface(PageTest):
         # trois colonnes de 7, 8 et 8 familles ; deux : 12 et 11, coupées après la soul ; une seule : même ordre ; toujours le même écart
         a = ["rock", "hard-rock-heavy-metal-grunge", "metal", "punk", "blues", "jazz", "country-folk"]
         b, c = ["hip-hop-rap-rnb", "pop", "asian-pop", "french-chanson-pop", "soul-funk"], ["electronic", "drum-bass", "bass-music"]
-        d = ["reggae-caribbean", "latin-america", "africa", "middle-east-maghreb-asia", "western-northern-europe", "eastern-europe-balkans", "modern-classical-experimental", "classical-music"]
+        d = ["reggae-caribbean", "latin-america", "africa", "middle-east-maghreb-asia", "western-northern-europe", "eastern-europe-balkans", "experimental-soundtracks"]
         for w, attendu in ((1920, [a, b + c, d]), (1400, [a, b + c, d]), (1300, [a + b, c + d]), (1050, [a + b, c + d]), (900, [a + b + c + d]), (390, [a + b + c + d])):
             for lang in ("en", "fr"):
                 with self.subTest(largeur=w, langue=lang):

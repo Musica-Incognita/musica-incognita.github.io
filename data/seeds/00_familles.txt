@@ -24,5 +24,4 @@
 # FAMILY Moyen-Orient, Maghreb & Asie | middle-east-maghreb-asia
 # FAMILY Europe de l'Ouest & du Nord | western-northern-europe
 # FAMILY Europe de l'Est & Balkans | eastern-europe-balkans
-# FAMILY Classique moderne, Expérimental & BO | modern-classical-experimental
-# FAMILY Musique classique | classical-music
+# FAMILY Expérimental & BO | experimental-soundtracks

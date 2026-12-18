@@ -47,7 +47,7 @@ class Recherche(PageTest):
         # « dr dre » trouve « Dr. Dre » : ni la ponctuation, ni les espaces, ni les majuscules, ni les accents ne comptent
         p = self.page
         self.open("/?lang=fr")
-        for saisie, href in (("dr dre", "/artist/dr-dre/"), ("DRDRE", "/artist/dr-dre/"), ("ac dc", "/artist/ac-dc/"),
+        for saisie, href in (("altin gun", "/artist/altn-gun/"), ("dr dre", "/artist/dr-dre/"), ("DRDRE", "/artist/dr-dre/"), ("ac dc", "/artist/ac-dc/"),
                              ("coeur de pirate", "/artist/cur-de-pirate/"), ("motorhead", "/artist/motorhead/"),
                              ("simon and garfunkel", "/artist/simon-garfunkel/")):
             with self.subTest(saisie=saisie):

@@ -104,6 +104,26 @@ Ludwig van Beethoven | Fidelio | op. 72 | 1814 | 115
 - Claudio Abbado, Lucerne Festival Orchestra, Nina Stemme, Jonas Kaufmann | Decca | 2011
 - Otto Klemperer, Philharmonia Orchestra, Christa Ludwig, Jon Vickers | EMI | 1962
 
+## Réforme de Gluck & tragédie | gluck-reform-tragedy | classical | Moins de vocalises, plus de vérité : le chant se plie au drame antique.
+Christoph Willibald Gluck | Orfeo ed Euridice | Wq. 30 | 1762 | 90 | +
+- René Jacobs, Freiburger Barockorchester, Bernarda Fink | Harmonia Mundi | 2001 | period
+- John Eliot Gardiner, English Baroque Soloists, Derek Lee Ragin | Philips | 1993 | period
+Christoph Willibald Gluck | Iphigénie en Aulide | Wq. 40 | 1774 | 130
+- John Eliot Gardiner, Orchestra of the Opéra de Lyon | Erato | 1990
+Christoph Willibald Gluck | Alceste | Wq. 44 | 1776 | 135
+- John Eliot Gardiner, English Baroque Soloists, Monteverdi Choir, Anne Sofie von Otter | Philips | 2002 | period
+Christoph Willibald Gluck | Armide | Wq. 45 | 1777 | 140
+- Marc Minkowski, Les Musiciens du Louvre | Archiv Produktion | 1999 | period
+Christoph Willibald Gluck | Iphigénie en Tauride | Wq. 46 | 1779 | 110 | +
+- Marc Minkowski, Les Musiciens du Louvre | Archiv Produktion | 2001 | period
+- John Eliot Gardiner, Orchestra of the Opéra de Lyon | Philips | 1986
+Antonio Salieri | Les Danaïdes |  | 1784 | 110
+- Christophe Rousset, Les Talens Lyriques | Ediciones Singulares | 2015 | period
+Antonio Salieri | Tarare |  | 1787 | 165
+- Christophe Rousset, Les Talens Lyriques | Aparté | 2019 | period
+Luigi Cherubini | Médée |  | 1797 | 135
+- Maria Callas, Tullio Serafin, Orchestra del Teatro alla Scala | Mercury | 1958
+
 ## Bel canto | bel-canto | romantic | La voix avant tout : vocalises folles, longues mélodies et héroïnes qui perdent la raison.
 Gioachino Rossini | Il barbiere di Siviglia |  | 1816 | 160 | +
 - Claudio Abbado, London Symphony Orchestra, Teresa Berganza, Hermann Prey | Deutsche Grammophon | 1972
@@ -156,6 +176,8 @@ Richard Wagner | Parsifal | WWV 111 | 1882 | 250
 - Herbert von Karajan, Berliner Philharmoniker | Deutsche Grammophon | 1981
 Hans Pfitzner | Palestrina |  | 1915 | 205
 - Rafael Kubelík, Symphonieorchester des Bayerischen Rundfunks, Nicolai Gedda | Deutsche Grammophon | 1973
+Richard Wagner | Le Crépuscule des dieux | WWV 86D | 1876 | 255
+- Georg Solti, Wiener Philharmoniker | Decca | 1965
 
 ## Opéra lyrique français | french-lyric-opera | romantic | Passion et élégance, de la bohémienne de Séville à la poupée d'Hoffmann.
 Charles Gounod | Faust |  | 1859 | 180
@@ -193,6 +215,24 @@ Giacomo Puccini | Madama Butterfly |  | 1904 | 140
 - Herbert von Karajan, Wiener Philharmoniker, Mirella Freni, Luciano Pavarotti | Decca | 1974
 Giacomo Puccini | Turandot |  | 1924 | 120
 - Zubin Mehta, London Philharmonic Orchestra, Joan Sutherland, Luciano Pavarotti | Decca | 1973
+
+## Opéra russe | russian-opera | romantic | Tsars, sorciers et foules en prière : la Russie se raconte en chœurs immenses.
+Mikhail Glinka | Rouslan et Ludmila |  | 1842 | 200
+- Valery Gergiev, Kirov Orchestra | Philips | 1996
+Modest Mussorgsky | Boris Godounov |  | 1874 | 200 | +
+- Claudio Abbado, Berliner Philharmoniker | Sony Classical | 1994
+- Valery Gergiev, Kirov Orchestra | Philips | 1998
+Pyotr Ilyich Tchaikovsky | Eugène Onéguine | op. 24 | 1878 | 145 | +
+- Semyon Bychkov, Orchestre de Paris, Dmitri Hvorostovsky | Philips | 1993
+- Georg Solti, Orchestra of the Royal Opera House | Decca | 1975
+Modest Mussorgsky | La Khovanchtchina |  | 1881 | 170
+- Claudio Abbado, Wiener Philharmoniker | Deutsche Grammophon | 1990
+Alexander Borodin | Le Prince Igor |  | 1887 | 205
+- Valery Gergiev, Kirov Orchestra | Philips | 1995
+Nikolai Rimsky-Korsakov | Sadko |  | 1896 | 170
+- Valery Gergiev, Kirov Orchestra | Philips | 1994
+Nikolai Rimsky-Korsakov | La Légende de la ville invisible de Kitège |  | 1905 | 185
+- Valery Gergiev, Kirov Orchestra | Philips | 1999
 
 ## Strauss, Berg & l'expressionnisme | strauss-berg-expressionism | modern | Désir, folie et orchestre en surchauffe : l'opéra allemand au bord du gouffre.
 Richard Strauss | Salome | op. 54 | 1905 | 105 | +

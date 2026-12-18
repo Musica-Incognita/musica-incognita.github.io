@@ -18,6 +18,19 @@ Pyotr Ilyich Tchaikovsky | Casse-Noisette | op. 71 | 1892 | 85 | +
 Alexander Glazunov | Les Saisons | op. 67 | 1899 | 36
 - Evgeny Svetlanov, Philharmonia Orchestra | EMI | 1978
 
+## Musique de scène | incidental-music | romantic | Écrite pour le théâtre, restée sans lui : fées, trolls et amants perdus.
+Felix Mendelssohn | Le Songe d'une nuit d'été | op. 61 | 1842 | 50 | +
+- André Previn, London Symphony Orchestra | EMI | 1977
+- Philippe Herreweghe, Orchestre des Champs-Élysées | Harmonia Mundi | 1994 | period
+Georges Bizet | L'Arlésienne |  | 1872 | 40 | +
+- Marc Minkowski, Les Musiciens du Louvre | Naïve | 2008 | period
+- Thomas Beecham, Royal Philharmonic Orchestra | EMI | 1957
+Edvard Grieg | Peer Gynt | op. 23 | 1875 | 75 | +
+- Neeme Järvi, Göteborgs Symfoniker | Deutsche Grammophon | 1987
+- Thomas Beecham, Royal Philharmonic Orchestra | EMI | 1957
+Gabriel Fauré | Pelléas et Mélisande | op. 80 | 1898 | 18
+- Seiji Ozawa, Boston Symphony Orchestra | Deutsche Grammophon | 1987
+
 ## Ballets russes | ballets-russes | modern | La troupe de Diaghilev à Paris : scandales, rythmes sauvages et décors de peintres.
 Igor Stravinsky | L'Oiseau de feu |  | 1910 | 45 | +
 - Antal Doráti, London Symphony Orchestra | Mercury | 1960
@@ -41,3 +54,20 @@ Igor Stravinsky | Pulcinella |  | 1920 | 39
 - Claudio Abbado, London Symphony Orchestra, Teresa Berganza | Deutsche Grammophon | 1979
 Igor Stravinsky | Noces |  | 1923 | 24
 - Leonard Bernstein, English Bach Festival Chorus, Martha Argerich, Krystian Zimerman | Deutsche Grammophon | 1977
+
+## Ballet moderne | modern-ballet | modern | Jazz, rodéo, sortilèges et Shakespeare : la danse quitte les tutus.
+Manuel de Falla | L'Amour sorcier |  | 1915 | 25 | +
+- Charles Dutoit, Orchestre symphonique de Montréal | Decca | 1983
+- Carlo Maria Giulini, Philharmonia Orchestra, Victoria de los Ángeles | EMI | 1964
+Darius Milhaud | La Création du monde | op. 81 | 1923 | 17 | +
+- Leonard Bernstein, Orchestre National de France | EMI | 1978
+Béla Bartók | Le Mandarin merveilleux | Sz. 73 | 1924 | 31
+- Claudio Abbado, London Symphony Orchestra | Deutsche Grammophon | 1983
+- Pierre Boulez, Chicago Symphony Orchestra | Deutsche Grammophon | 1996
+Sergei Prokofiev | Roméo et Juliette | op. 64 | 1935 | 145 | +
+- Lorin Maazel, Cleveland Orchestra | Decca | 1973
+- André Previn, London Symphony Orchestra | EMI | 1973
+Aram Khachaturian | Gayaneh |  | 1942 | 120
+- Aram Khachaturian, Wiener Philharmoniker | Decca | 1962
+Aaron Copland | Rodeo |  | 1942 | 24
+- Leonard Bernstein, New York Philharmonic | Columbia | 1960

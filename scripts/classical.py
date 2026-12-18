@@ -22,7 +22,7 @@ class SeedError(Exception):
 
 
 def slug(s):
-    s = unicodedata.normalize("NFKD", s.lower().replace("œ", "oe").replace("ß", "ss").replace("ø", "o").replace("ł", "l"))
+    s = unicodedata.normalize("NFKD", s.lower().replace("œ", "oe").replace("ß", "ss").replace("ø", "o").replace("ł", "l").replace("ı", "i"))
     return re.sub(r"[^a-z0-9]+", "-", s.encode("ascii", "ignore").decode()).strip("-")
 
 

@@ -22,8 +22,7 @@
   "middle-east-maghreb-asia": "Middle East, Maghreb & Asia",
   "western-northern-europe": "Western & Northern Europe",
   "eastern-europe-balkans": "Eastern Europe & Balkans",
-  "modern-classical-experimental": "Modern classical, Experimental & Soundtracks",
-  "classical-music": "Classical music"
+  "experimental-soundtracks": "Experimental & Soundtracks"
  },
  "subgenres": {
   "rock-n-roll": [
@@ -2231,8 +2230,8 @@
    "Music made of music: samples, collages and détournement, from Oswald's manifesto to mash-ups."
   ],
   "contemporary-avant-garde": [
-   "Contemporary & avant-garde music",
-   "Postwar art music: chance, sound masses, player piano and deep listening."
+   "Avant-garde",
+   "Tape, player piano, voice and collage: records that are the work itself."
   ],
   "minimalism": [
    "Minimalism",
@@ -2266,10 +2265,6 @@
    "Glitch & microsound",
    "Digital errors as material: clicks, skipping CDs, sine waves and electronic minimalism."
   ],
-  "sacred-music-polyphony": [
-   "Sacred music & polyphony",
-   "Renaissance polyphony and liturgical choirs, from Palestrina to the present day."
-  ],
   "exotica-space-age-pop": [
    "Exotica & space age pop",
    "1950s dreams of faraway islands and outer space: percussion, birdcalls, stereo orchestras."
@@ -2281,38 +2276,6 @@
   "video-game-music": [
    "Video game music",
    "From 16-bit melodies turned classics to the orchestral and electronic scores of indie games."
-  ],
-  "medieval-renaissance-music": [
-   "Medieval & Renaissance music",
-   "Hildegard's chant, Machaut's Ars nova, the polyphony of Josquin, Palestrina and Tallis, Dowland's lute songs."
-  ],
-  "baroque": [
-   "Baroque",
-   "Basso continuo, counterpoint and virtuosity: from Monteverdi's newborn opera to Vivaldi's concertos and Bach."
-  ],
-  "classical-period": [
-   "Classical period",
-   "Clarity, sonata form, symphony and string quartet: Gluck, Haydn, Mozart and Beethoven."
-  ],
-  "romanticism": [
-   "Romanticism",
-   "Lieder, intimate piano and huge orchestras: personal expression at the heart of music."
-  ],
-  "opera": [
-   "Opera",
-   "Bel canto, Verdi's drama, Wagner's music drama and verismo: the great operatic stages."
-  ],
-  "impressionism-french-music": [
-   "Impressionism & French music",
-   "Colours, ancient modes and new timbres: Debussy, Ravel, Fauré, Lili Boulanger."
-  ],
-  "20th-century-modernism": [
-   "20th-century modernism",
-   "Atonality, barbaric rhythms, reinvented folklore and vast frescoes: Stravinsky, Schoenberg, Bartók, Shostakovich."
-  ],
-  "great-performers-recordings": [
-   "Great performers & recordings",
-   "Landmark records: one performer, one reading, one reference."
   ]
  },
  "countries": {

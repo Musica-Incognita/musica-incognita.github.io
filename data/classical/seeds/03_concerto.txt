@@ -108,6 +108,19 @@ Jean Sibelius | Concerto pour violon en ré mineur | op. 47 | 1905 | 32
 Samuel Coleridge-Taylor | Concerto pour violon en sol mineur | op. 80 | 1912 | 32
 - Philippe Graffin, Michael Hankinson, Johannesburg Philharmonic Orchestra | Avie | 2004
 
+## Concerto pour violoncelle romantique | romantic-cello-concerto | romantic | La voix la plus proche de la voix humaine, face à l'orchestre.
+Robert Schumann | Concerto pour violoncelle en la mineur | op. 129 | 1850 | 25
+- Mstislav Rostropovich, Gennady Rozhdestvensky, Leningrad Philharmonic Orchestra | Deutsche Grammophon | 1961
+- Jacqueline du Pré, Daniel Barenboim, New Philharmonia Orchestra | EMI | 1969
+Camille Saint-Saëns | Concerto pour violoncelle n° 1 | op. 33 | 1872 | 19 | +
+- Jacqueline du Pré, Daniel Barenboim, New Philharmonia Orchestra | EMI | 1969
+- Mstislav Rostropovich, Carlo Maria Giulini, London Philharmonic Orchestra | EMI | 1978
+Édouard Lalo | Concerto pour violoncelle en ré mineur |  | 1877 | 26
+- Pierre Fournier, Jean Martinon, Orchestre Lamoureux | Deutsche Grammophon | 1961
+Antonín Dvořák | Concerto pour violoncelle en si mineur | op. 104 | 1895 | 40 | +
+- Mstislav Rostropovich, Herbert von Karajan, Berliner Philharmoniker | Deutsche Grammophon | 1969
+- Pablo Casals, George Szell, Czech Philharmonic | EMI | 1937
+
 ## Concerto pour piano moderne | modern-piano-concerto | modern | Cloches russes, jazz et piano percussif : le concerto dans un siècle pressé.
 Sergei Rachmaninov | Concerto pour piano n° 2 | op. 18 | 1901 | 33 | +
 - Sviatoslav Richter, Stanisław Wisłocki, Warsaw Philharmonic Orchestra | Deutsche Grammophon | 1959
@@ -120,6 +133,7 @@ Sergei Prokofiev | Concerto pour piano n° 3 | op. 26 | 1921 | 28
 - Jean-Efflam Bavouzet, Gianandrea Noseda, BBC Philharmonic | Chandos | 2014
 George Gershwin | Rhapsody in Blue |  | 1924 | 16 | +
 - Leonard Bernstein, Columbia Symphony Orchestra | Columbia | 1959
+- Fazıl Say, Kurt Masur, New York Philharmonic | Teldec | 2000
 - André Previn, London Symphony Orchestra | EMI | 1971
 Maurice Ravel | Concerto pour piano en sol majeur | M. 83 | 1931 | 22 | +
 - Arturo Benedetti Michelangeli, Ettore Gracis, Philharmonia Orchestra | EMI | 1958
@@ -131,3 +145,15 @@ Sergei Rachmaninov | Rhapsodie sur un thème de Paganini | op. 43 | 1934 | 23
 Béla Bartók | Concerto pour piano n° 3 | Sz. 119 | 1945 | 24
 - Géza Anda, Ferenc Fricsay, Radio-Symphonie-Orchester Berlin | Deutsche Grammophon | 1960
 - Hélène Grimaud, Pierre Boulez, London Symphony Orchestra | Deutsche Grammophon | 2005
+
+## Concerto moderne : alto, violoncelle & guitare | modern-viola-cello-guitar-concerto | modern | Les oubliés du concerto prennent la parole, d'un adieu anglais aux jardins d'Aranjuez.
+Edward Elgar | Concerto pour violoncelle en mi mineur | op. 85 | 1919 | 30 | +
+- Jacqueline du Pré, John Barbirolli, London Symphony Orchestra | EMI | 1965
+- Alisa Weilerstein, Daniel Barenboim, Staatskapelle Berlin | Decca | 2012
+William Walton | Concerto pour alto |  | 1929 | 25
+- Yuri Bashmet, André Previn, London Symphony Orchestra | RCA | 1998
+Paul Hindemith | Der Schwanendreher |  | 1935 | 25
+- Tabea Zimmermann, David Shallon, Symphonieorchester des Bayerischen Rundfunks | EMI | 1992
+Joaquín Rodrigo | Concierto de Aranjuez |  | 1939 | 22 | +
+- Narciso Yepes, Ataúlfo Argenta, Orquesta Nacional de España | Decca | 1958
+- John Williams, Daniel Barenboim, English Chamber Orchestra | CBS Masterworks | 1974

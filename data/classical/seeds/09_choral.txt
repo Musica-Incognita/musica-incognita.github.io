@@ -8,6 +8,24 @@ Hildegard von Bingen | Ordo virtutum |  | c1151 | 90
 Hildegard von Bingen | Symphonia armonie celestium revelationum |  | c1158 | 70 | +
 - Christopher Page, Gothic Voices, Emma Kirkby | Hyperion | 1982 | period
 - Sequentia | Deutsche Harmonia Mundi | 1985 | period
+- Anonymous 4 | Harmonia Mundi | 1997 | period
+
+## Polyphonie médiévale | medieval-polyphony | medieval | Notre-Dame de Paris résonne à quatre voix, puis Machaut signe une messe entière.
+Léonin | Magnus liber organi |  | c1180 | 60
+- Red Byrd, Cappella Amsterdam | Hyperion | 1997 | period
+- Paul Hillier, Theatre of Voices | Harmonia Mundi | 1996 | period
+Pérotin | Viderunt omnes |  | 1198 | 12 | +
+- The Hilliard Ensemble | ECM | 1989
+- David Munrow, Early Music Consort of London | Archiv Produktion | 1976 | period
+Pérotin | Sederunt principes |  | 1199 | 12
+- The Hilliard Ensemble | ECM | 1989
+Guillaume de Machaut | Le Remède de Fortune |  | c1340 | 65
+- Ensemble Project Ars Nova | New Albion | 1994 | period
+Guillaume de Machaut | Messe de Nostre Dame |  | c1365 | 30 | +
+- The Hilliard Ensemble | Hyperion | 1989
+- Marcel Pérès, Ensemble Organum | Harmonia Mundi | 1997 | period
+Guillaume de Machaut | Le Livre dou Voir Dit |  | c1365 | 65
+- The Orlando Consort | Hyperion | 2013
 
 ## Polyphonie franco-flamande | franco-flemish-polyphony | renaissance | Des voix qui s'imitent et s'entrelacent comme les nervures d'une cathédrale.
 Guillaume Dufay | Missa Se la face ay pale |  | c1452 | 36
@@ -43,6 +61,27 @@ Manuel Cardoso | Requiem |  | 1625 | 40
 - Peter Phillips, The Tallis Scholars | Gimell | 1990
 Gregorio Allegri | Miserere |  | c1638 | 12 | +
 - Peter Phillips, The Tallis Scholars | Gimell | 1980
+- Massimo Palombella, Cappella Musicale Pontificia Sistina | Deutsche Grammophon | 2015
+Carlo Gesualdo | Répons des ténèbres |  | 1611 | 120
+- The Hilliard Ensemble | ECM | 1991
+
+## Polyphonie anglaise | english-polyphony | renaissance | Quarante voix à la fois, ou trois messes chantées en cachette.
+John Taverner | Missa Gloria tibi Trinitas |  | c1525 | 37
+- Peter Phillips, The Tallis Scholars | Gimell | 1984
+- Harry Christophers, The Sixteen | Hyperion | 1984
+John Sheppard | Media vita |  | c1550 | 21
+- Peter Phillips, The Tallis Scholars | Gimell | 1989
+- Stile Antico | Harmonia Mundi | 2010
+Thomas Tallis | Lamentations de Jérémie |  | c1565 | 21
+- The Hilliard Ensemble | ECM | 1987
+Thomas Tallis | Spem in alium |  | c1570 | 10 | +
+- Peter Phillips, The Tallis Scholars | Gimell | 1985
+William Byrd | Messe à quatre voix |  | c1592 | 23 | +
+- Peter Phillips, The Tallis Scholars | Gimell | 1984
+William Byrd | Messe à cinq voix |  | c1595 | 22
+- Peter Phillips, The Tallis Scholars | Gimell | 1984
+William Byrd | Ave verum corpus |  | 1605 | 4 | +
+- Peter Phillips, The Tallis Scholars | Gimell | 1984
 
 ## Cantate & passion allemandes | german-cantata-passion | baroque | La foi luthérienne mise en drame : arias bouleversantes et chorals chantés par tous.
 Heinrich Schütz | Musikalische Exequien | SWV 279-281 | 1636 | 33
@@ -82,6 +121,17 @@ George Frideric Handel | Le Messie | HWV 56 | 1741 | 140 | +
 - John Butt, Dunedin Consort | Linn Records | 2006 | period
 - Christopher Hogwood, Academy of Ancient Music, Emma Kirkby | L'Oiseau-Lyre | 1980 | period
 
+## Venise & les chœurs multiples | venetian-polychoral | baroque | Des chœurs et des cuivres se répondent d'une tribune à l'autre de Saint-Marc.
+Giovanni Gabrieli | Sacrae symphoniae |  | 1597 | 70
+- Paul McCreesh, Gabrieli Consort | Virgin Classics | 1990 | period
+Claudio Monteverdi | Vêpres de la Vierge | SV 206 | 1610 | 90 | +
+- John Eliot Gardiner, English Baroque Soloists, Monteverdi Choir | Archiv Produktion | 1990 | period
+- Jordi Savall, La Capella Reial de Catalunya | Astrée | 1989 | period
+Heinrich Schütz | Psalmen Davids | SWV 22-47 | 1619 | 140
+- Konrad Junghänel, Cantus Cölln | Harmonia Mundi | 1998 | period
+Claudio Monteverdi | Selva morale e spirituale | SV 252-288 | 1641 | 150
+- Konrad Junghänel, Cantus Cölln | Harmonia Mundi | 2001 | period
+
 ## Messes & requiems classiques | classical-masses-requiems | classical | L'église rencontre la symphonie et l'opéra : Vienne et Salzbourg, puis Paris, de 1770 à 1823.
 Michael Haydn | Requiem en ut mineur | MH 155 | 1771 | 37
 - Robert King, The King's Consort | Hyperion | 2005 | period
@@ -111,6 +161,15 @@ Luigi Cherubini | Requiem en ut mineur | | 1816 | 45
 Ludwig van Beethoven | Missa solemnis | op. 123 | 1823 | 80
 - Otto Klemperer, New Philharmonia Orchestra | EMI | 1966
 - John Eliot Gardiner, English Baroque Soloists, Monteverdi Choir | Archiv Produktion | 1990 | period
+
+## Oratorio classique | classical-oratorio | classical | La lumière jaillit en ut majeur : la Bible et les saisons en plein concert.
+Carl Philipp Emanuel Bach | Die Auferstehung und Himmelfahrt Jesu | Wq. 240 | 1778 | 72
+- Philippe Herreweghe, Orchestra of the Age of Enlightenment | Virgin Classics | 1992 | period
+Joseph Haydn | La Création | Hob. XXI:2 | 1798 | 105 | +
+- Herbert von Karajan, Berliner Philharmoniker, Gundula Janowitz | Deutsche Grammophon | 1969
+- John Eliot Gardiner, English Baroque Soloists, Monteverdi Choir | Archiv Produktion | 1996 | period
+Joseph Haydn | Les Saisons | Hob. XXI:3 | 1801 | 130
+- René Jacobs, Freiburger Barockorchester | Harmonia Mundi | 2004 | period
 
 ## Requiem romantique | romantic-requiem | romantic | Terreur, consolation ou berceuse : chacun sa façon de regarder la mort.
 Hector Berlioz | Grande Messe des morts | H. 75, op. 5 | 1837 | 85

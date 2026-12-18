@@ -35,16 +35,15 @@ function nameData(E) {
 //   bass music olive ;
 // 3e colonne, du vert au bleu azur : Afrique vert, Amérique latine émeraude, reggae turquoise, Europe de l'Ouest & du Nord bleu canard,
 //   Europe de l'Est & Balkans bleu azur,
-//   Moyen-Orient & Asie pétrole, classique moderne gris, musique classique beige.
-// tone : ton calculé (noir, bordeaux, marron, bleu jean, olive, pétrole, gris, beige) au lieu d'une couleur vive ; light : aplat clair imposé ;
+//   Moyen-Orient & Asie pétrole, expérimental & BO gris.
+// tone : ton calculé (noir, bordeaux, marron, bleu jean, olive, pétrole, gris) au lieu d'une couleur vive ; light : aplat clair imposé ;
 // l : clarté imposée (texte clair et aplat).
 const FAM_COLOR = { rock: { h: 25 }, 'hard-rock-heavy-metal-grunge': { h: 20, tone: 'burgundy' }, metal: { h: 0, tone: 'black' }, punk: { h: 50 }, 'country-folk': { h: 250, tone: 'denim' },
   'soul-funk': { h: 308 }, jazz: { h: 286, l: .42 }, blues: { h: 264 },
   pop: { h: 352, light: true }, 'asian-pop': { h: 12, light: true }, 'french-chanson-pop': { h: 328 }, electronic: { h: 95 }, 'drum-bass': { h: 112 },
   'bass-music': { h: 105, tone: 'olive' }, 'hip-hop-rap-rnb': { h: 55, tone: 'brown' },
   africa: { h: 146 }, 'latin-america': { h: 165 }, 'reggae-caribbean': { h: 190 }, 'western-northern-europe': { h: 212 }, 'eastern-europe-balkans': { h: 234 },
-  'middle-east-maghreb-asia': { h: 195, tone: 'petrol' }, 'modern-classical-experimental': { h: 0, tone: 'grey' },
-  'classical-music': { h: 80, tone: 'ivory' } };
+  'middle-east-maghreb-asia': { h: 195, tone: 'petrol' }, 'experimental-soundtracks': { h: 0, tone: 'grey' } };
 const FAMC = Object.fromEntries(DB.families.map((f, i) => [f.id, FAM_COLOR[f.id] || { h: (i * 137) % 360 }]));
 // chroma la plus forte que l'écran sRGB peut afficher pour cette clarté et cette teinte (couleurs vives sans écrêtage)
 // OKLCH -> sRGB linéaire (r, g, b)
@@ -63,13 +62,12 @@ const bestSolid = (h, l0, l1, ok, cap = 1) => { let best = null; for (let l = l0
 const solid = (h, preferLight) => { const green = h >= 120 && h <= 235, dark = bestSolid(h, .40, .60, y => 1.05 / (y + .05) >= 5), light = green ? bestSolid(h, .66, .80, y => (y + .05) / .0587 >= 7, .15) : bestSolid(h, .66, .90, y => (y + .05) / .0587 >= 7);
   const useLight = light && (preferLight || ((!dark || light.c >= .8 * dark.c) && !(h >= 240 && h <= 300)));
   const p = useLight ? light : dark; return { css: `oklch(${p.l} ${p.c.toFixed(3)} ${h})`, ink: useLight }; };
-// tons : noir (metal), bordeaux (hard rock, heavy metal & grunge : fonds un peu moins teintés, k), marron (Hip-Hop, Rap, R&B), bleu jean (country), olive (bass music), pétrole (Moyen-Orient), gris (classique moderne), beige (musique classique : aplat beige sous texte foncé, assez soutenu en clair pour se détacher du fond --f-2, texte et filets taupe) ; l'aplat noir s'éclaircit un peu en thème sombre pour rester visible
+// tons : noir (metal), bordeaux (hard rock, heavy metal & grunge : fonds un peu moins teintés, k), marron (Hip-Hop, Rap, R&B), bleu jean (country), olive (bass music), pétrole (Moyen-Orient), gris (expérimental & BO) ; l'aplat noir s'éclaircit un peu en thème sombre pour rester visible
 const TONES = { black: h => ({ fcl: 'oklch(.30 0 0)', fcd: 'oklch(.84 0 0)', fsl: 'oklch(.20 0 0)', fsd: 'oklch(.34 0 0)' }),
   burgundy: h => ({ fcl: `oklch(.42 .155 ${h})`, fcd: `oklch(.75 .12 ${h})`, fsl: `oklch(.39 .148 ${h})`, fsd: `oklch(.41 .15 ${h})`, k: .75 }),
   grey: h => ({ fcl: 'oklch(.47 0 0)', fcd: 'oklch(.77 0 0)', fsl: 'oklch(.53 0 0)', fsd: 'oklch(.53 0 0)' }),
   denim: h => ({ fcl: `oklch(.46 .10 ${h})`, fcd: `oklch(.77 .09 ${h})`, fsl: `oklch(.53 .105 ${h})`, fsd: `oklch(.53 .105 ${h})` }),
   olive: h => ({ fcl: `oklch(.45 .09 ${h})`, fcd: `oklch(.80 .10 ${h})`, fsl: `oklch(.45 .09 ${h})`, fsd: `oklch(.45 .09 ${h})` }),
-  ivory: h => ({ fcl: `oklch(.50 .045 ${h})`, fcd: `oklch(.88 .035 ${h})`, fsl: `oklch(.84 .06 ${h})`, fsd: `oklch(.88 .035 ${h})`, ink: true }),
   petrol: h => ({ fcl: `oklch(.45 .08 ${h})`, fcd: `oklch(.80 .08 ${h})`, fsl: `oklch(.45 .085 ${h})`, fsd: `oklch(.45 .085 ${h})` }),
   brown: h => ({ fcl: `oklch(.44 .09 ${h})`, fcd: `oklch(.76 .08 ${h + 5})`, fsl: `oklch(.45 .095 ${h})`, fsd: `oklch(.45 .095 ${h})` }) };
 // échelle de la famille (--f-1 à --f-4) : même clarté que les gris --g-1 à --g-4 de src/style.css, teintée ; la règle des deux
@@ -78,7 +76,7 @@ const SCALE = [[.968, .022, .228, .025], [.933, .045, .279, .04], [.897, .07, .3
 const famScale = (h, k = 1) => { const c = (l, t) => `oklch(${l} ${Math.min(t * k, cMax(l, h)).toFixed(3)} ${h})`;
   return SCALE.map(([l, t, ld, td], i) => `--f-${i + 1}:light-dark(${c(l, t)},${c(ld, td)})`).join(';'); };
 const famVars = c => { const { h, tone, light, l } = typeof c === 'number' ? { h: c } : c;
-  if (tone) { const t = TONES[tone](h); return `--fcl:${t.fcl};--fcd:${t.fcd};--fsl:${t.fsl};--fsd:${t.fsd};--on-fs:${t.ink ? 'var(--ink)' : 'var(--on-fc)'};${famScale(h, t.k || Math.min(1, t.fcl.split(' ')[1] / .12))}`; }
+  if (tone) { const t = TONES[tone](h); return `--fcl:${t.fcl};--fcd:${t.fcd};--fsl:${t.fsl};--fsd:${t.fsd};--on-fs:var(--on-fc);${famScale(h, t.k || Math.min(1, t.fcl.split(' ')[1] / .12))}`; }
   const fcl = vivid(l || .49, .21, h), so = l ? { css: vivid(l, 1, h) } : solid(h, light);
   return `--fcl:${fcl};--fcd:${vivid(.75, .18, h)};--fsl:${so.css};--fsd:${so.css};--on-fs:${so.ink ? 'var(--ink)' : 'var(--on-fc)'};${famScale(h)}`; };
 // couleurs de famille : une feuille de style générée au chargement (règles [data-fam=<famille>]), sans attribut style ;
@@ -93,7 +91,7 @@ const famVars = c => { const { h, tone, light, l } = typeof c === 'number' ? { h
 // clé de la recherche globale : sans accents, majuscules, espaces ni ponctuation (« dr dre » trouve « Dr. Dre »,
 // « ac dc » « AC/DC », « clin d oeil » « Clin d'Œil ») ; « & » vaut « and » ; lettres de tous les alphabets gardées ;
 // rien que de la ponctuation (« !!! ») : gardée telle quelle
-const searchKey = s => norm(s).replace(/œ/g, 'oe').replace(/æ/g, 'ae').replace(/ß/g, 'ss').replace(/&/g, 'and')
+const searchKey = s => norm(s).replace(/&/g, 'and')
   .replace(/[^\p{L}\p{N}]/gu, '') || norm(s).replace(/\s/g, '');
 DB.artists.forEach((a, i) => { a.order = i; a.fam = [...new Set(a.subs.map(s => S[s].family))]; });
 
@@ -129,7 +127,7 @@ const COMPS = ['f', 'fx', 'm', 'nb', 'u'];
 const st = { country: [], comp: [], decade: [], subgenre: [], ranked: '' };  // noms des paramètres de l'adresse
 // page du classement agrégé, par centaines (0 : rangs 1 à 100), gardée dans l'adresse (?page=2 pour la deuxième)
 let chartPage = 0;
-const KNOWN = { country: c => Object.hasOwn(DB.countries, c), comp: k => COMPS.includes(k), decade: d => /^(0|1[0-9]{2}0|20[0-9]0)$/.test(d), subgenre: x => x in S };
+const KNOWN = { country: c => Object.hasOwn(DB.countries, c), comp: k => COMPS.includes(k), decade: d => /^(19[0-9]0|20[0-9]0)$/.test(d), subgenre: x => x in S };
 // nombre d'artistes d'un sous-genre, d'une famille, avec les autres filtres (arbre de la colonne)
 const subCounts = () => { const ok = DB.artists.filter(a => pass(a, 'subgenre'));
   return { sub: id => S[id].artists.filter(x => pass(A[x], 'subgenre')).length, fam: f => ok.filter(a => a.fam.includes(f.id)).length }; };
@@ -141,9 +139,8 @@ function pass(a, ignore) {
   return true;
 }
 // critères qui portent sur les albums : album classé, décennie de sortie
-// décennies ; les œuvres d'avant 1900 (musique classique) sont regroupées sous « 0 », affiché « Avant 1900 »
-const decadeOf = x => !x.y ? '' : x.y < 1900 ? '0' : String(Math.floor(x.y / 10) * 10);
-const decadeName = d => d === '0' ? T('filters.before_1900') : T('filters.decade', { d });
+const decadeOf = x => !x.y ? '' : String(Math.floor(x.y / 10) * 10);
+const decadeName = d => T('filters.decade', { d });
 const albumOk = (x, ignore) => (!st.ranked || x.c) && (!st.decade.length || ignore === 'decade' || st.decade.includes(decadeOf(x)));
 const albumFilter = () => st.ranked || st.decade.length;
 const decadeTxt = () => T('filters.albums_from', { decades: orList(st.decade.map(decadeName)) });
@@ -322,7 +319,7 @@ function apiPage() {
 // l'autre ; sur deux, rap, pop et soul finissent la première, l'électronique commence la seconde. Une famille absente de la table va à la fin.
 const FAM_COLS = [['rock', 'hard-rock-heavy-metal-grunge', 'metal', 'punk', 'blues', 'jazz', 'country-folk'],
   ['hip-hop-rap-rnb', 'pop', 'asian-pop', 'french-chanson-pop', 'soul-funk'], ['electronic', 'drum-bass', 'bass-music'],
-  ['reggae-caribbean', 'latin-america', 'africa', 'middle-east-maghreb-asia', 'western-northern-europe', 'eastern-europe-balkans', 'modern-classical-experimental', 'classical-music']];
+  ['reggae-caribbean', 'latin-america', 'africa', 'middle-east-maghreb-asia', 'western-northern-europe', 'eastern-europe-balkans', 'experimental-soundtracks']];
 // ---------- carte du monde (#/map) ----------
 // niveaux de couleur : seuils ronds, à peu près logarithmiques (1-4, 5-9, 10-24, 25-49, 50-99, 100-499, 500 et plus) ;
 // le palier à 25 partage la tranche la plus peuplée (31 pays de 10 à 49 artistes, en décembre 2026)
@@ -422,8 +419,7 @@ const FAM_ICO = {
   'middle-east-maghreb-asia': '<path d="M13.5 10.5c2.7 2.7 2.5 6.7-.2 9.2-2.6 2.4-6.5 2.5-8.8.2s-2.2-6.2.2-8.8c2.5-2.7 6.1-3.3 8.8-.6z"/><circle cx="8.7" cy="15.3" r="1.9"/><path d="M13 11l6.5-6.5L22 7M4.3 17.5l2.2 2.2"/>',
   'western-northern-europe': '<path d="M12.00 0.35 12.48 1.64 13.85 1.7 12.78 2.55 13.15 3.88 12.00 3.12 10.85 3.88 11.22 2.55 10.15 1.7 11.52 1.64zM16.85 1.65 17.33 2.94 18.7 3.00 17.63 3.85 18.00 5.18 16.85 4.42 15.7 5.18 16.07 3.85 15.00 3.00 16.37 2.94zM20.4 5.2 20.88 6.49 22.26 6.55 21.18 7.4 21.55 8.73 20.4 7.97 19.25 8.73 19.62 7.4 18.55 6.55 19.92 6.49zM21.7 10.05 22.18 11.34 23.55 11.4 22.48 12.25 22.85 13.58 21.7 12.82 20.55 13.58 20.92 12.25 19.85 11.4 21.22 11.34zM20.4 14.9 20.88 16.19 22.26 16.25 21.18 17.1 21.55 18.43 20.4 17.67 19.25 18.43 19.62 17.1 18.55 16.25 19.92 16.19zM16.85 18.45 17.33 19.74 18.7 19.8 17.63 20.65 18.00 21.98 16.85 21.22 15.7 21.98 16.07 20.65 15.00 19.8 16.37 19.74zM12.00 19.75 12.48 21.04 13.85 21.1 12.78 21.95 13.15 23.28 12.00 22.52 10.85 23.28 11.22 21.95 10.15 21.1 11.52 21.04zM7.15 18.45 7.63 19.74 9.00 19.8 7.93 20.65 8.3 21.98 7.15 21.22 6.00 21.98 6.37 20.65 5.3 19.8 6.67 19.74zM3.6 14.9 4.08 16.19 5.45 16.25 4.38 17.1 4.75 18.43 3.6 17.67 2.45 18.43 2.82 17.1 1.74 16.25 3.12 16.19zM2.3 10.05 2.78 11.34 4.15 11.4 3.08 12.25 3.45 13.58 2.3 12.82 1.15 13.58 1.52 12.25 0.45 11.4 1.82 11.34zM3.6 5.2 4.08 6.49 5.45 6.55 4.38 7.4 4.75 8.73 3.6 7.97 2.45 8.73 2.82 7.4 1.74 6.55 3.12 6.49zM7.15 1.65 7.63 2.94 9.00 3.00 7.93 3.85 8.3 5.18 7.15 4.42 6.00 5.18 6.37 3.85 5.3 3.00 6.67 2.94z" fill="currentColor" stroke="none"/><path d="M10.3 15.3V8.8l5-1.2v6.4"/><ellipse cx="9" cy="15.4" rx="1.5" ry="1.2" fill="currentColor"/><ellipse cx="14" cy="14.1" rx="1.5" ry="1.2" fill="currentColor"/>',
   'eastern-europe-balkans': '<path d="M12 10 3.5 20.5c5.5 1.3 11.5 1.3 17 0z"/><path d="M12 10V3M10 3h4v-1.2h-4zM9.5 18.5h5"/><circle cx="12" cy="15" r="1.2" fill="currentColor" stroke="none"/>',
-  'modern-classical-experimental': '<path d="M11 21.5a9.5 9.5 0 1 1 9.5-9.5M11 21.5h11"/><circle cx="11" cy="7" r="2.3"/><circle cx="6.7" cy="14.5" r="2.3"/><circle cx="15.3" cy="14.5" r="2.3"/><path d="M20.5 12a9.5 9.5 0 0 1-9.5 9.5"/><circle cx="11" cy="12" r="1.1" fill="currentColor" stroke="none"/>',
-  'classical-music': '<path d="M376 415C374 427 376 428 382 434C398 449 419 470 438 491C522 583 572 702 572 815C572 902 548 988 507 1048C492 1070 466 1098 455 1098C441 1098 410 1072 390 1050C316 968 292 843 292 739C292 681 299 616 306 575C308 563 309 561 297 551C233 498 164 437 112 373C43 287 0 194 0 87C0 -87 119 -252 364 -252C387 -252 413 -250 433 -246C444 -244 446 -243 448 -255C460 -322 475 -409 475 -456C475 -604 375 -622 316 -622C262 -622 236 -606 236 -593C236 -586 245 -583 268 -576C299 -567 335 -540 335 -482C335 -427 300 -380 239 -380C172 -380 132 -433 132 -495C132 -560 171 -658 322 -658C389 -658 519 -628 519 -458C519 -401 501 -306 490 -244C488 -232 489 -233 503 -227C604 -187 671 -102 671 11C671 139 577 252 430 252C404 252 404 252 401 270ZM470 943C503 943 530 916 530 861C530 792 497 728 419 650C403 634 379 611 356 591C349 585 345 586 343 599C339 625 337 659 337 691C337 847 409 943 470 943ZM361 262C364 243 364 244 346 238C258 208 201 129 201 44C201 -46 248 -110 316 -133C324 -136 336 -139 343 -139C351 -139 355 -134 355 -128C355 -121 347 -118 340 -115C298 -97 268 -54 268 -8C268 49 307 92 368 109C384 113 386 112 388 101L438 -197C440 -208 439 -208 424 -211C408 -214 388 -216 368 -216C193 -216 80 -119 80 20C80 79 90 158 173 252C233 319 279 356 326 394C336 402 338 401 340 390ZM430 103C428 115 429 118 441 117C522 110 589 42 589 -46C589 -109 551 -160 495 -188C483 -194 481 -194 479 -182Z" transform="translate(7.91 14.68) scale(0.0122 -0.0122)" fill="currentColor" stroke="none"/>' };
+  'experimental-soundtracks': '<path d="M11 21.5a9.5 9.5 0 1 1 9.5-9.5M11 21.5h11"/><circle cx="11" cy="7" r="2.3"/><circle cx="6.7" cy="14.5" r="2.3"/><circle cx="15.3" cy="14.5" r="2.3"/><path d="M20.5 12a9.5 9.5 0 0 1-9.5 9.5"/><circle cx="11" cy="12" r="1.1" fill="currentColor" stroke="none"/>' };
 const famIco = id => FAM_ICO[id] ? `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${FAM_ICO[id]}</svg>` : '';
 function home() {
   if (anyFilter()) return results();

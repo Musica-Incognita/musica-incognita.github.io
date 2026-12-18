@@ -15,7 +15,6 @@ page):
 | Family | Artists | Albums | Ranked albums | Share | In the aggregate ranking |
 |---|---|---|---|---|---|
 | Eastern Europe & Balkans | 253 | 299 | 0 | 0% | 0 |
-| Classical music | 69 | 98 | 0 | 0% | 0 |
 | Middle East, Maghreb & Asia | 332 | 377 | 5 | 1% | 0 |
 | Drum & bass | 88 | 125 | 3 | 2% | 0 |
 | French chanson & Pop | 113 | 209 | 11 | 5% | 7 |
@@ -24,7 +23,7 @@ page):
 | Blues | 97 | 150 | 21 | 14% | 7 |
 | Western & Northern Europe | 308 | 357 | 65 | 18% | 0 |
 | Bass music | 85 | 117 | 22 | 19% | 9 |
-| Modern classical, Experimental & Soundtracks | 168 | 276 | 56 | 20% | 15 |
+| Experimental & Soundtracks | 156 | 260 | 56 | 22% | 15 |
 | Metal | 376 | 581 | 141 | 24% | 19 |
 | Hard rock, Heavy metal & Grunge | 169 | 304 | 75 | 25% | 24 |
 | Latin America | 335 | 508 | 142 | 28% | 23 |
@@ -56,9 +55,6 @@ To compute this table again: read `data/db.json` (after `build.py`), count by fa
 - **French chanson & Pop**: nothing verified. Leads: Télérama archives, special issues of Rolling Stone France,
   Le Devoir and La Presse (Quebec). The list “Les Inrocks 100 Greatest French Albums (2017)” exists only on
   BestEverAlbums, created by a user.
-- **Classical music**: no acceptable list found (2026-12-12). Magazines rank recordings (a work by a performer), whereas
-  our artist pages are the composers', with albums dated by composition: only a list of **works** ranked by critics (at
-  least 50) would do. See “Rejected”.
 - **Latin America**: Ara (Catalonia), *Los 600 mejores discos latinoamericanos* (1920-2022, readable): check
   that it is a numbered ranking and not a selection by decade.
 - **Drum & bass**: no album list from a recognised publication found (only lists of tracks or by users).
