@@ -1,8 +1,9 @@
 """Interface of the classical site, served under /classical/ as it is online."""
+import json
 import re
 import unittest
 
-from shared import PageTest, expect
+from shared import ROOT, PageTest, expect
 
 REQ = "/work/wolfgang-amadeus-mozart-requiem-in-d-minor/"
 
@@ -680,7 +681,9 @@ class App(Base):
         p.wait_for_selector(".map [data-c=FR]")
         self.assertEqual(p.evaluate("[...document.querySelectorAll('.map .l6')].map(e => e.dataset.c).sort()"), ["DE", "FR", "IT", "US"])  # last level: 20 and more
         p.locator(".map [data-c=FR]").focus()
-        expect(p.locator(".map .tip")).to_contain_text("France · 57 compositeurs")
+        db = json.loads((ROOT / "data/classical/db.json").read_text("utf-8"))
+        n = sum(c["country"] == "FR" for c in db["composers"])
+        expect(p.locator(".map .tip")).to_contain_text(f"France · {n} compositeurs")
         p.keyboard.press("Enter")
         expect(p).to_have_url(re.compile(r"/map/\?country=FR$"))
         expect(p.locator("#msCountry .sel > span")).to_have_count(1)

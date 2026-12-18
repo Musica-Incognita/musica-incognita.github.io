@@ -72,6 +72,8 @@ Robert Schumann | Symphonie n° 3 « Rhénane » | op. 97 | 1850 | 33
 Robert Schumann | Symphonie n° 4 | op. 120 | 1851 | 30
 - Wilhelm Furtwängler, Berliner Philharmoniker | Deutsche Grammophon | 1953
 - John Eliot Gardiner, Orchestre Révolutionnaire et Romantique | Archiv Produktion | 1998 | period
+Emilie Mayer | Symphonie n° 4 |  | 1851 | 36
+- Stefan Malzew, Neubrandenburger Philharmonie | Capriccio | 2018
 Johannes Brahms | Symphonie n° 1 | op. 68 | 1876 | 46
 - Otto Klemperer, Philharmonia Orchestra | EMI | 1957
 - Riccardo Chailly, Gewandhausorchester Leipzig | Decca | 2013
@@ -185,6 +187,9 @@ Alexander Scriabin | Le Poème de l'extase | op. 54 | 1908 | 20
 Gustav Mahler | Symphonie n° 9 |  | 1909 | 81
 - Herbert von Karajan, Berliner Philharmoniker | Deutsche Grammophon | 1984
 - Bruno Walter, Wiener Philharmoniker | EMI | 1938
+Dora Pejačević | Symphonie en fa dièse mineur | op. 41 | 1917 | 45
+- Sakari Oramo, BBC Symphony Orchestra | Chandos | 2022
+- Ari Rasilainen, Deutsche Staatsphilharmonie Rheinland-Pfalz | cpo | 2011
 
 ## Ouvertures & suites romantiques | romantic-overtures-suites | romantic | Contes, voyages et carnavals : l'orchestre raconte en quelques tableaux.
 Felix Mendelssohn | Les Hébrides | op. 26 | 1830 | 10 | +
@@ -341,6 +346,12 @@ Iannis Xenakis | Jonchaies |  | 1977 | 16
 - Arturo Tamayo, Orchestre Philharmonique du Luxembourg | Timpani | 2001
 Witold Lutosławski | Symphonie n° 3 |  | 1983 | 31
 - Esa-Pekka Salonen, Los Angeles Philharmonic | CBS Masterworks | 1986
+Kaija Saariaho | Orion |  | 2002 | 23
+- Christoph Eschenbach, Orchestre de Paris | Ondine | 2008
+Anna Thorvaldsdottir | Metacosmos |  | 2017 | 13
+- Daníel Bjarnason, Iceland Symphony Orchestra | Sono Luminus | 2019
+Anna Thorvaldsdottir | Archora |  | 2022 | 21
+- Eva Ollikainen, Iceland Symphony Orchestra | Sono Luminus | 2023
 
 ## Orchestre minimaliste | minimalist-orchestra | contemporary | Des motifs qui tournent, des harmonies qui s'embrasent ou se taisent.
 Arvo Pärt | Cantus in memoriam Benjamin Britten |  | 1977 | 6 | +

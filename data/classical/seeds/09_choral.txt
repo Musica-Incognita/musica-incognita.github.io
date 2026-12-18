@@ -137,6 +137,9 @@ Heinrich Schütz | Psalmen Davids | SWV 22-47 | 1619 | 140
 - Konrad Junghänel, Cantus Cölln | Harmonia Mundi | 1998 | period
 Claudio Monteverdi | Selva morale e spirituale | SV 252-288 | 1641 | 150
 - Konrad Junghänel, Cantus Cölln | Harmonia Mundi | 2001 | period
+Chiara Margarita Cozzolani | Vespro della Beata Vergine |  | 1650 | 80
+- Emiliano Gonzalez Toro, I Gemelli | Naïve | 2019 | period
+- Warren Stewart, Magnificat | Musica Omnia | 2001 | period
 
 ## Messes & requiems classiques | classical-masses-requiems | classical | L'église rencontre la symphonie et l'opéra : Vienne et Salzbourg, puis Paris, de 1770 à 1823.
 Michael Haydn | Requiem en ut mineur | MH 155 | 1771 | 37
@@ -206,6 +209,8 @@ Karol Szymanowski | Stabat Mater | op. 53 | 1926 | 23
 Igor Stravinsky | Symphonie de psaumes |  | 1930 | 22 | +
 - John Eliot Gardiner, London Symphony Orchestra, Monteverdi Choir | Deutsche Grammophon | 2002
 - Igor Stravinsky, CBC Symphony Orchestra | Columbia | 1964
+Ethel Smyth | The Prison |  | 1930 | 64
+- James Blachly, Experiential Orchestra, Sarah Brailey, Dashon Burton | Chandos | 2020
 William Walton | Belshazzar's Feast |  | 1931 | 35
 - André Previn, London Symphony Orchestra | EMI | 1972
 Carl Orff | Carmina Burana |  | 1936 | 62 | +

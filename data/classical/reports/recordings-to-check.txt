@@ -1,4 +1,4 @@
-# Recordings compared with MusicBrainz on 2026-12-18: 920, of which 504 with the year confirmed and 36 confirmed by hand (not listed)
+# Recordings compared with MusicBrainz on 2026-12-18: 934, of which 511 with the year confirmed and 43 confirmed by hand (not listed)
 
 ## Performer found with this composer, but not this title (often a box set or a recital) (66)
 Augusta Holmès | Irlande | Samuel Friedmann, Staatsphilharmonie Rheinland-Pfalz | Marco Polo | 1994 |  | Orchestral Works

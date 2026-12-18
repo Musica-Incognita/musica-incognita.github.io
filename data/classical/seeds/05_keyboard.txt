@@ -85,6 +85,8 @@ Ludwig van Beethoven | Sonate pour piano n° 23 « Appassionata » | op. 57 | 18
 - Sviatoslav Richter | RCA | 1961
 Jan Ladislav Dussek | Sonate pour piano « Élégie harmonique » | op. 61 | 1806 | 17
 - Andreas Staier | Deutsche Harmonia Mundi | 1993 | period
+Hélène de Montgeroult | Études |  | 1816 | 71
+- Clare Hammond | BIS | 2022
 Johann Nepomuk Hummel | Sonate pour piano n° 5 | op. 81 | 1819 | 27
 - Stephen Hough | Hyperion | 2003
 Ludwig van Beethoven | Sonate pour piano n° 32 | op. 111 | 1822 | 27
@@ -118,6 +120,8 @@ Johannes Brahms | Klavierstücke | op. 118 | 1893 | 23 | +
 - Julius Katchen | Decca | 1962
 
 ## Chopin, nocturnes & danses | chopin-nocturnes-dances | romantic | Le chant de l'opéra italien et les danses polonaises, dans un salon la nuit.
+Maria Szymanowska | 24 mazurkas |  | c1825 | 25
+- Sławomir P. Dobrzański | Acte Préalable | 2013
 John Field | Nocturnes |  | 1832 | 80
 - John O'Conor | Telarc | 1990
 Frédéric Chopin | Études | op. 10 & 25 | 1837 | 58
@@ -223,6 +227,8 @@ Galina Ustvolskaya | Sonate pour piano n° 6 |  | 1988 | 7
 György Ligeti | Études, livres I & II |  | 1994 | 42 | +
 - Pierre-Laurent Aimard | Sony Classical | 1996
 - Danny Driver | Hyperion | 2021
+Unsuk Chin | Études |  | 2003 | 19
+- Clare Hammond | BIS | 2015
 
 ## Piano préparé, minimal & contemplatif | prepared-minimal-contemplative-piano | contemporary | Des vis entre les cordes, des notes qui s'éteignent, des motifs sans fin.
 John Cage | Sonates et interludes |  | 1948 | 65 | +

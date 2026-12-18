@@ -44,10 +44,12 @@ Heinrich Schütz | DE | m | 1585 | 1672
 Francesca Caccini | IT | f | 1587 | c1641
 Stefano Landi | IT | m | 1587 | 1639
 Francesco Cavalli | IT | m | 1602 | 1676
+Chiara Margarita Cozzolani | IT | f | 1602 | c1677
 Giacomo Carissimi | IT | m | 1605 | 1674
 Michel Lambert | FR | m | c1610 | 1696
 Johann Jakob Froberger | DE | m | 1616 | 1667
 Barbara Strozzi | IT | f | 1619 | 1677
+Isabella Leonarda | IT | f | 1620 | 1704
 Giovanni Antonio Pandolfi Mealli | IT | m | c1624 | c1687
 Louis Couperin | FR | m | c1626 | 1661
 Jean-Henri d'Anglebert | FR | m | 1629 | 1691
@@ -111,10 +113,12 @@ Wolfgang Amadeus Mozart | AT | m | 1756 | 1791
 Luigi Cherubini | IT | m | 1760 | 1842
 Jan Ladislav Dussek | CZ | m | 1760 | 1812 | Dusík
 Étienne-Nicolas Méhul | FR | m | 1763 | 1817
+Hélène de Montgeroult | FR | f | 1764 | 1836
 Ludwig van Beethoven | DE | m | 1770 | 1827
 Johann Nepomuk Hummel | AT | m | 1778 | 1837
 Niccolò Paganini | IT | m | 1782 | 1840
 John Field | IE | m | 1782 | 1837
+Maria Szymanowska | PL | f | 1789 | 1831
 Gioachino Rossini | IT | m | 1792 | 1868
 Franz Berwald | SE | m | 1796 | 1868
 Franz Schubert | AT | m | 1797 | 1828
@@ -130,6 +134,7 @@ Felix Mendelssohn | DE | m | 1809 | 1847
 Frédéric Chopin | PL | m | 1810 | 1849
 Robert Schumann | DE | m | 1810 | 1856
 Franz Liszt | HU | m | 1811 | 1886 | Ferenc Liszt
+Emilie Mayer | DE | f | 1812 | 1883
 Charles-Valentin Alkan | FR | m | 1813 | 1888
 Richard Wagner | DE | m | 1813 | 1883
 Giuseppe Verdi | IT | m | 1813 | 1901
@@ -168,6 +173,7 @@ Ruggero Leoncavallo | IT | m | 1857 | 1919
 Edward Elgar | GB | m | 1857 | 1934
 Cécile Chaminade | FR | f | 1857 | 1944
 Giacomo Puccini | IT | m | 1858 | 1924
+Ethel Smyth | GB | f | 1858 | 1944
 Hugo Wolf | AT | m | 1860 | 1903
 Gustav Mahler | AT | m | 1860 | 1911
 Claude Debussy | FR | m | 1862 | 1918
@@ -208,11 +214,13 @@ Joaquín Turina | ES | m | 1882 | 1949
 Anton Webern | AT | m | 1883 | 1945
 Alban Berg | AT | m | 1885 | 1935
 Agustín Barrios | PY | m | 1885 | 1944 | Barrios Mangoré
+Dora Pejačević | HR | f | 1885 | 1923
 Heitor Villa-Lobos | BR | m | 1887 | 1959
 Florence Price | US | f | 1887 | 1953
 Frank Martin | CH | m | 1890 | 1974
 Sergei Prokofiev | RU | m | 1891 | 1953
 Darius Milhaud | FR | m | 1892 | 1974
+Germaine Tailleferre | FR | f | 1892 | 1983
 Lili Boulanger | FR | f | 1893 | 1918
 Carl Orff | DE | m | 1895 | 1982
 William Grant Still | US | m | 1895 | 1978
@@ -262,5 +270,8 @@ Louis Andriessen | NL | m | 1939 | 2021
 Julius Eastman | US | m | 1940 | 1990
 Meredith Monk | US | f | 1942 |
 John Adams | US | m | 1947 |
+Kaija Saariaho | FI | f | 1952 | 2023
+Unsuk Chin | KR | f | 1961 |
 Fazıl Say | TR | m | 1970 |
+Anna Thorvaldsdottir | IS | f | 1977 | | Anna Þorvaldsdóttir
 Caroline Shaw | US | f | 1982 |
