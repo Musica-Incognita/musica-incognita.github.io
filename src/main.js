@@ -665,8 +665,8 @@ function pageOf(h, word, key) {
   if (word === 'artist') { const a = A[key]; return a ? { html: artistPage(key), title: a.name, fam: S[artSub(a)].family } : lost; }
   if (word === 'subgenre') return S[key] ? { html: subPage(key), title: S[key].name, fam: S[key].family } : lost;
   if (word === 'family') return F[key] ? { html: famPage(key), title: F[key].name, fam: key } : lost;
-  if (h.startsWith('#/ranking')) return { html: chartsPage(), title: T('common.album_ranking'), roll: true };
-  if (h.startsWith('#/about')) return { html: aboutPage(), title: T('common.about'), stay: h === '#/about' };
+  if (h === '#/ranking') return { html: chartsPage(), title: T('common.album_ranking'), roll: true };
+  if (h === '#/about') return { html: aboutPage(), title: T('common.about'), stay: true };
   if (h === '#/api') return { html: apiPage(), title: 'API', stay: true };
   if (h === '#/map') return { html: mapPage(), title: T('common.world_map'), roll: true };
   if (h === '#/') return { html: home(), title: anyFilter() ? T('common.filtered_search') : '', stay: true };

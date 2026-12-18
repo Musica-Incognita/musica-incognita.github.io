@@ -92,8 +92,8 @@ def check_pages(site, version):
             bad += [] if ok else [path]
             page.close()
         browser.close()
-    n = json.loads(fetch(site + "/api/index.json"))["stats"]
-    print(f"  ✓ /api/index.json : {n}")
+    for path in ("/api/index.json", "/classical/api/index.json"):
+        print(f"  ✓ {path} : {json.loads(fetch(site + path))['stats']}")
     if bad:
         sys.exit(f"✗ pages en défaut : {', '.join(bad)}")
 

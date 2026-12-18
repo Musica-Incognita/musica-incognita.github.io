@@ -73,6 +73,7 @@
  "repertoire": "Répertoire",
  "family": "Formation",
  "born": "né en {y}",
+ "born_f": "née en {y}",
  "about.1": "Musica Incognita Classique est le site voisin de <a href=\"/\">Musica Incognita</a>. La musique classique se range par compositeurs, œuvres et interprètes plutôt que par artistes et albums : elle a donc sa propre base, avec pour chaque œuvre deux ou trois enregistrements pour bien l’entendre.",
  "about.2": "C’est une sélection, pas un catalogue. Le choix des œuvres et des enregistrements est éditorial. L’année d’un enregistrement est celle de sa première parution.",
  "about.3": "Les enregistrements ont été comparés à MusicBrainz, qui n’en connaît souvent que les rééditions : certaines années restent à confirmer. Les dates de composition et les durées restent à contrôler.",

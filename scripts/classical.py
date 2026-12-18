@@ -260,7 +260,7 @@ def routes(db, en):
     for s in db["repertoires"]:
         yield f"repertoire/{s['id']}", *en["repertoires"][s["id"]]
     for w in db["works"]:
-        yield f"work/{w['id']}", f"{title(w)}, {comp[w['composer']]}", f"{comp[w['composer']]}, {title(w)} ({w['y']}): recommended recordings."
+        yield f"work/{w['id']}", f"{title(w)}, {comp[w['composer']]}", f"{comp[w['composer']]}, {title(w)} ({'c. ' if w.get('ca') else ''}{w['y']}): recommended recordings."
     for kind, items, what in (("composer", db["composers"], "works and recommended recordings"), ("performer", db["performers"], "recommended recordings")):
         for x in items:
             yield f"{kind}/{x['id']}", x["name"], f"{x['name']}: {what}."

@@ -8,6 +8,8 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
+import build
+
 DATA = Path(__file__).resolve().parent.parent / "data/classical"
 OUT = DATA / "wikipedia.json"
 LANGS = ("en", "es", "fr")
@@ -19,7 +21,7 @@ def get(host, **q):
     for k in range(6):
         time.sleep(1 + 4 * k)
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "composer-links/1.0"}), timeout=40) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": build.USER_AGENT}), timeout=40) as r:
                 d = json.load(r)
             if "error" not in d:
                 return d

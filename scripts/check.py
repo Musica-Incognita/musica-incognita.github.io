@@ -69,11 +69,11 @@ ROBUST_ROUTES = ["/?subgenre=inconnu", "/?comp=q&country=ZZ&ranked=x", "/ranking
 CLASSICAL_ROUTES = ["/classical/?lang=fr", "/classical/family/opera/?lang=en", "/classical/repertoire/romantic-piano-trio/?lang=fr",
                     "/classical/work/wolfgang-amadeus-mozart-requiem-in-d-minor/?lang=fr", "/classical/composer/clara-schumann/?lang=en",
                     "/classical/composers/?lang=fr", "/classical/?lang=fr&country=FR", "/classical/about/?lang=en", "/classical/api/?lang=fr"]
-CLASSICAL_ROBUST = [f"/classical/?era={XSS}&country={XSS}", "/classical/work/constructor/", "/classical/inconnu/"]
+CLASSICAL_ROBUST = [f"/classical/?era={XSS}&country={XSS}", "/classical/work/constructor/", "/classical/constructor/foo/", "/classical/inconnu/"]
 CLASSICAL_SHOTS = [(size, flags, r) for size, flags in (("1400,1000", ""), ("1400,1000", "--force-dark-mode"), ("400,1000", ""))
                    for r in (CLASSICAL_ROUTES[0], CLASSICAL_ROUTES[2], CLASSICAL_ROUTES[3], CLASSICAL_ROUTES[5])]
 FAST_ROUTES = ["/?lang=fr", "/artist/the-beatles/?lang=fr", "/ranking/?lang=en", "/?lang=fr&country=FR&decade=1970", f"/?decade={XSS}", "/inconnu/",
-               *CLASSICAL_ROUTES[:1], *CLASSICAL_ROUTES[3:4], *CLASSICAL_ROBUST[2:]]
+               *CLASSICAL_ROUTES[:1], *CLASSICAL_ROUTES[3:4], *CLASSICAL_ROBUST[3:]]
 # --fast : tests d'interface essentiels (début du nom) ; test_contrastes.py se limite alors à quelques pages (MI_FAST)
 FAST_TESTS = ["test_contrastes.", "test_classical_contrastes.", "test_mobile.", "test_interface.Interface.test_fiche_artiste_sans_defilement",
               "test_interface.Interface.test_liens_des_familles", "test_interface.Interface.test_artistes_proches",

@@ -9,6 +9,8 @@ chiffre compte les commits publiés depuis ce tag (voir les paramètres du site)
 
 - Le site de musique classique rejoint Musica Incognita, sous `/classical/` : compositeurs, œuvres et enregistrements recommandés, par formation et par époque. Un seul numéro de version pour les deux sites.
 - Le site principal n'a plus de famille « Musique classique » : ses compositeurs, ses interprètes et leurs œuvres sont sur le site classique, avec ceux de « Musique sacrée & polyphonie » et quelques contemporains (Cage, Pärt, Adams…). « Classique moderne, Expérimental & BO » devient « Expérimental & BO » et change d'adresse. 22 familles au lieu de 23.
+- Classique : une adresse inconnue ne donne plus de page blanche, « née en » pour les compositrices, années approximatives signalées dans l'aperçu des liens, et le retour en arrière rend une recherche filtrée comme on l'a trouvée.
+- Sur les deux sites : le menu « Écouter » s'ouvre toujours à côté de l'album cliqué, et la dernière langue choisie l'emporte sur une connexion lente.
 - Recherche, sur les deux sites : « altin gun » trouve Altın Gün, « lindstrom » trouve Lindstrøm (lettres ı, ø, ł, đ, ð).
 - Classique : 22 répertoires de plus (Opéra russe, Polyphonie anglaise, Réforme de Gluck, Orchestre américain, Concerto pour violoncelle romantique…), soit 92, environ 600 œuvres et 265 compositeurs et compositrices.
 

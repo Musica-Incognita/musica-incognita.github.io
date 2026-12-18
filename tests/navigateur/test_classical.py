@@ -59,8 +59,29 @@ class App(Base):
             for u in set(p.eval_on_selector_all("main a[href^='/classical/']", "l => l.map(a => a.href)")):
                 self.assertEqual(p.request.get(u).status, 200, u)
 
+    def test_compositrice_vivante_au_feminin(self):
+        for lang, elle, il in (("fr", "née en 1942", "né en 1936"), ("es", "nacida en 1942", "nacido en 1936"), ("en", "born in 1942", "born in 1936")):
+            p = self.open(f"/composers/?lang={lang}")
+            for nom, texte in (("Meredith Monk", elle), ("Steve Reich", il)):
+                self.assertIn(texte, p.evaluate("n => [...document.querySelectorAll('.cl li')].find(l => l.textContent.includes(n.split(' ')[1])).textContent", nom))
+
+    def test_precedent_oublie_les_bandeaux_d_un_autre_filtre(self):
+        p = self.open("/?era=baroque")
+        ouverts = "[...document.querySelectorAll('details[data-band]')].map(d => [d.dataset.band, d.open])"
+        avant = p.evaluate(ouverts)
+        p.click(".wl .t a >> nth=0")
+        p.click("#brand")
+        p.fill("#fCountry", "allem")
+        p.press("#fCountry", "Enter")
+        expect(p).to_have_url(re.compile("country=DE"))
+        for _ in range(3):  # accueil, œuvre, recherche « baroque »
+            p.go_back()
+        expect(p).to_have_url(re.compile(r"/classical/\?era=baroque$"))
+        p.wait_for_function("document.querySelector('details[data-band]')")
+        self.assertEqual(p.evaluate(ouverts), avant)
+
     def test_adresse_inconnue(self):
-        for path in ("/work/constructor/", "/rien/"):
+        for path in ("/work/constructor/", "/constructor/foo/", "/rien/"):
             p = self.open(path)
             self.assertEqual(self.status, 404)
             expect(p.locator(".ph h2")).to_have_text("Page introuvable")

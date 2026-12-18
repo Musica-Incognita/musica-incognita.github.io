@@ -73,6 +73,7 @@
  "repertoire": "Repertorio",
  "family": "Formación",
  "born": "nacido en {y}",
+ "born_f": "nacida en {y}",
  "about.1": "Musica Incognita Clásica es el sitio hermano de <a href=\"/\">Musica Incognita</a>. La música clásica se organiza por compositores, obras e intérpretes más que por artistas y álbumes; por eso tiene su propia base: para cada obra, dos o tres grabaciones para escucharla bien.",
  "about.2": "Es una selección, no un catálogo. La elección de obras y grabaciones es editorial. El año de una grabación es el de su primera publicación.",
  "about.3": "Las grabaciones se han comparado con MusicBrainz, que a menudo solo conoce sus reediciones: algunos años están por confirmar. Las fechas de composición y las duraciones están por verificar.",

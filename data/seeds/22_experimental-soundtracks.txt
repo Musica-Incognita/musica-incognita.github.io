@@ -73,7 +73,6 @@ Andrea Bocelli | IT | | Romanza (1997); Sogno (1999)
 2Cellos | HR | m | 2Cellos (2011)
 Francesco Tristano | LU | | Not for Piano (2007)
 Jacaszek | PL | m | Treny (2008)
-Zbigniew Preisner | PL | m | La Double Vie de Véronique (1991)
 Bing & Ruth | US | | * groupe
 
 ## Drone & ambient expérimental | drone-experimental-ambient | 1990-2025 | Sons tenus, saturation et immersion : de Sunn O))) aux orgues de Kali Malone.
@@ -193,6 +192,7 @@ Germaine Franco | US | f | Coco (2017, BO)
 Laura Karpman | US | f | The Marvels (2023, BO)
 James Horner | US | | Titanic (1997); Braveheart (1995)
 Henry Mancini | US | | The Music from Peter Gunn (1958, BO); Breakfast at Tiffany's (1961, BO); The Pink Panther (1964, BO)
+Zbigniew Preisner | PL | m | La Double Vie de Véronique (1991)
 
 ## Musique de jeu vidéo | video-game-music | 1995-2018 | Des mélodies 16 bits devenues classiques aux bandes originales orchestrales et électroniques des jeux indépendants.
 Yasunori Mitsuda | JP | | Chrono Trigger Original Sound Version (1995, BO)

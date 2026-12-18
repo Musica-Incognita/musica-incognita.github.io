@@ -53,6 +53,18 @@ class Ecoute(PageTest):
         p.select_option("#listensel", "tidal")
         expect(p.locator(".ls a.lsgo").first).to_have_text("Tidal")
 
+    def test_menu_suit_l_album_clique(self):
+        # menu ouvert sur un album, clic sur « Écouter » d'un autre : une seule ancre, le second bouton
+        p = self.page
+        self.open("/subgenre/british-invasion/?lang=fr")
+        b = p.locator(".ls .lsm")
+        b.nth(2).click()
+        b.nth(0).click()
+        expect(p.locator("#lsmenu")).to_be_visible()
+        expect(p.locator(".lsm.anch")).to_have_count(1)
+        expect(b.nth(0)).to_have_attribute("aria-expanded", "true")
+        expect(b.nth(2)).to_have_attribute("aria-expanded", "false")
+
     def test_menu_au_clavier_et_fermeture(self):
         p = self.page
         self.open("/artist/the-beatles/?lang=fr")

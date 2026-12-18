@@ -19,6 +19,20 @@ class Langues(PageTest):
         expect(p.locator("#rank")).to_contain_text("Album ranking")
         self.assertEqual([re.search(r"i18n/(\w+)\.js", u).group(1) for u in vus], ["fr", "en"])
 
+    def test_derniere_langue_demandee(self):
+        # fichier espagnol lent : ES puis FR laisse la page en français
+        p = self.page
+        self.open("/?lang=en")
+        lent = []
+        p.route("**/i18n/es.js*", lambda r: lent.append(r))
+        p.evaluate("for (const l of ['es', 'fr']) document.querySelector(`#langsw button[data-l=${l}]`).click()")
+        expect(p.locator("html")).to_have_attribute("lang", "fr")
+        p.wait_for_timeout(100)
+        lent[0].continue_()
+        p.wait_for_timeout(500)
+        expect(p.locator("html")).to_have_attribute("lang", "fr")
+        self.assertEqual(p.evaluate("localStorage.getItem('mi-lang')"), "fr")
+
     def test_dates_de_debut_et_de_fin(self):
         # une seule ligne : naissance (– décès) d'une personne, formation ou période d'activité d'un groupe
         for lang, mort, vivant, fini, actif in (("fr", "Vie", "Naissance", "Activité", "Formé en"),

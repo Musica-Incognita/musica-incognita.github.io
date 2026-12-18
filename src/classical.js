@@ -48,7 +48,7 @@ const compIco = c => c.comp === 'f' || c.comp === 'm' ? `<span class="inline-ico
 const compLink = c => { const i = c.name.lastIndexOf(' ') + 1; return link('composer', c, `${esc(c.name.slice(0, i))}<span class="nb">${esc(c.name.slice(i))}&nbsp;${compIco(c)}</span>`); };
 // année approximative (seeds : « c1450 ») : « v. 1450 »
 const yr = (y, ca) => ca ? T('circa', { y: String(y) }) : String(y);
-const life = c => c.died ? yr(c.born, c.bca) + (c.bca || c.dca ? ' - ' : '-') + yr(c.died, c.dca) : T('born', { y: yr(c.born, c.bca) });
+const life = c => c.died ? yr(c.born, c.bca) + (c.bca || c.dca ? ' - ' : '-') + yr(c.died, c.dca) : c.comp === 'f' ? T('born_f', { y: yr(c.born, c.bca) }) : T('born', { y: yr(c.born, c.bca) });
 const mins = n => n < 60 ? T('min', { n }) : `${Math.floor(n / 60)} h${n % 60 ? ' ' + String(n % 60).padStart(2, '0') : ''}`;
 const startTag = w => w.start ? `<span class="tag start">${T('start')}</span>` : '';
 const cat = w => w.cat ? esc(w.cat).replace(/ (?=\d)/g, ' ') : '';
@@ -162,7 +162,8 @@ const bands = new Map();
 const band = (cls, id, open, title, n, html) => `<details class="${cls}" data-band="${id}" data-fam="${S[id]?.family || id}"${bands.get(id) ?? open ? ' open' : ''}><summary>${title}<span>${T('n.works', { n })}</span></summary>${html}</details>`;
 $('#main').addEventListener('toggle', e => { const id = e.target.dataset.band; if (id) bands.set(id, e.target.open); }, true);
 function results() {
-  const l = DB.works.filter(w => pass(w)), by = k => (a, b) => k(b).length - k(a).length, inSub = s => l.filter(w => w.sub === s.id), inFam = f => l.filter(w => S[w.sub].family === f.id);
+  const l = DB.works.filter(w => pass(w)), g = {}; l.forEach(w => { (g[w.sub] ||= []).push(w); });
+  const by = k => (a, b) => k(b).length - k(a).length, inSub = s => g[s.id] || [], inFam = f => f.subs.flatMap(id => g[id] || []);
   return { title: T('common.filtered_search'), html: head({ title: T('common.filtered_search'), sub: `${filterNames().join(' · ')} - ${T('n.works', { n: l.length })}` }) + `${DB.families.filter(f => inFam(f).length).sort(by(inFam)).map(f => {
     const subs = f.subs.map(x => S[x]).filter(s => inSub(s).length).sort(by(inSub));
     return band('ffam', f.id, true, `<h3>${sup(f.name)}</h3>`, inFam(f).length, subs.map((s, i) => band('fres', s.id, !i || subs.length === 2, `<h4>${link('repertoire', s, sup(s.name))}</h4>`, inSub(s).length,
@@ -197,7 +198,10 @@ function work(w) {
   return { title: `${w.title}, ${c.name}`, fam: f.id, html: head({ crumb: [link('family', f, sup(f.name)), link('repertoire', s, sup(s.name))], title: esc(w.title), by: [`<b>${compLink(c)}</b>`, cat(w), yr(w.y, w.ca)].filter(Boolean).join(', ') + ' ' + startTag(w) })
     + withInfo(`<h3 class="sec">${T('recordings')}</h3><ol class="al">${recs}</ol>${vers ? `<h3 class="sec">${T('versions')}</h3><div class="vers">${vers}</div>` : ''}<h3 class="sec">${T('nearby')}</h3>${pills(nearby(w))}`, info) };
 }
-const eraOf = c => ERAS.find(e => DB.works.some(w => w.composer === c.id && S[w.sub].era === e));
+// première époque et nombre d'œuvres de chaque compositeur : comptés une fois, au chargement
+DB.composers.forEach(c => { c.nWorks = 0; c.eraRank = ERAS.length; });
+DB.works.forEach(w => { const c = C[w.composer]; c.nWorks++; c.eraRank = Math.min(c.eraRank, ERAS.indexOf(S[w.sub].era)); });
+const eraOf = c => ERAS[c.eraRank];
 // compositeurs proches : ceux qui partagent un de ses répertoires, les plus proches par l'année de naissance d'abord
 function peers(c) {
   const subs = new Set(DB.works.filter(w => w.composer === c.id).map(w => w.sub));
@@ -228,7 +232,7 @@ function composers() {
   const ok = new Set(DB.works.filter(w => pass(w)).map(w => w.composer));
   const turn = l => peopleSort === 'new' ? [...l].reverse() : l, all = DB.composers, shown = turn(all.filter(c => ok.has(c.id)));
   return { title: T('composers'), html: head({ crumb: [T('composers')], title: T('composers'), sub: count(shown, all, 'n.composers') }) + `${ordBtn('peoplesort', 'people', peopleSort, peopleSort === 'old' ? 'new' : 'old', ' solo')}${turn(ERAS).map(e => { const l = shown.filter(c => eraOf(c) === e);
-    return l.length ? `<h3>${sup(T('era.' + e))}</h3>${fold('cl', e, 'composers', l.map(c => `<li><div>${flagOf(c.country)} ${compLink(c)}</div><span>${life(c)} · ${T('n.works', { n: DB.works.filter(w => w.composer === c.id).length })}</span></li>`), TOP.people)}` : ''; }).join('') || none()}` };
+    return l.length ? `<h3>${sup(T('era.' + e))}</h3>${fold('cl', e, 'composers', l.map(c => `<li><div>${flagOf(c.country)} ${compLink(c)}</div><span>${life(c)} · ${T('n.works', { n: c.nWorks })}</span></li>`), TOP.people)}` : ''; }).join('') || none()}` };
 }
 const table = (heads, l) => `<table class="wt"><tr>${heads.map(h => `<th>${h}</th>`).join('')}</tr>${l.map(r => `<tr>${r.map((c, i) => `<td${i ? '' : ' class="t"'}>${c}</td>`).join('')}</tr>`).join('')}</table>`;
 function about() {
@@ -267,8 +271,8 @@ function mapPage() {
 
 // ---------- rendu ----------
 function pageOf(h, word, key) {
-  const page = { family: [F, family], repertoire: [S, repertoire], work: [W, work], composer: [C, composer], performer: [P, performer] }[word];
-  const r = { '#/': home, '#/composers': composers, '#/about': about, '#/api': api, '#/map': mapPage }[h]?.() || (page && key in page[0] ? page[1](page[0][key]) : { lost: true, title: T('page.not_found'), html: notFound() });
+  const kinds = { family: [F, family], repertoire: [S, repertoire], work: [W, work], composer: [C, composer], performer: [P, performer] }, page = Object.hasOwn(kinds, word) && kinds[word];
+  const r = { '#/': home, '#/composers': composers, '#/about': about, '#/api': api, '#/map': mapPage }[h]?.() || (page && Object.hasOwn(page[0], key) ? page[1](page[0][key]) : { lost: true, title: T('page.not_found'), html: notFound() });
   return { ...r, stay: !r.roll };
 }
 function afterRender(h, w) { pillObs.disconnect(); $$('ul.inl[data-rows]', w).forEach(u => pillObs.observe(u)); paintSort(); }

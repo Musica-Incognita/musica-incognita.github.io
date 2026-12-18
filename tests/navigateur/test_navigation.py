@@ -218,7 +218,7 @@ class Navigation(PageTest):
     def test_identifiant_inconnu(self):
         # route vers un identifiant absent (navigation interne), y compris les noms de propriétés d'Object
         # (« constructor »…) : ni page vide ni erreur JavaScript
-        for route in ("#/artist/inconnu", "#/subgenre/inconnu", "#/artist/constructor", "#/subgenre/toString", "#/family/__proto__", "#/artist/%E0"):
+        for route in ("#/artist/inconnu", "#/subgenre/inconnu", "#/artist/constructor", "#/subgenre/toString", "#/family/__proto__", "#/artist/%E0", "#/rankingfoo", "#/ranking/x", "#/aboutxyz"):
             with self.subTest(route=route):
                 self.open("/?lang=fr")
                 self.js(f"go('{route}')")

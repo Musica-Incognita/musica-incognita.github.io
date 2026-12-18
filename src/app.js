@@ -135,7 +135,7 @@ const resetFilters = () => { for (const k in st) st[k] = Array.isArray(st[k]) ? 
 function saveUrl() {
   const u = new URLSearchParams(); if (new URLSearchParams(location.search).has('lang')) u.set('lang', LANG);
   for (const k in st) { const v = Array.isArray(st[k]) ? st[k].join(',') : st[k]; if (v) u.set(k, v); }
-  if (!isClassical && chartPage && route().startsWith('#/ranking')) u.set('page', chartPage + 1);
+  if (!isClassical && chartPage && route() === '#/ranking') u.set('page', chartPage + 1);
   // virgules gardées telles quelles (comp=f,fx plutôt que comp=f%2Cfx) : liens partagés lisibles
   const q = u.toString().replace(/%2C/g, ','); try { history.replaceState(history.state, '', location.pathname + (q ? '?' + q : '') + location.hash); } catch (e) { /* cadre isolé : l'URL ne peut pas être modifiée */ }
 }
@@ -211,17 +211,19 @@ function paintListen() {
 // menu des services : popover (couche supérieure, jamais coupé par un tableau défilant), placé sous le bouton par
 // ancrage CSS (.anch) ; fermé par un clic ailleurs, Échap (focus rendu au bouton) ou le focus hors du menu
 const lsMenu = $('#lsmenu'); let lsFrom = null, lsSkip = false;
+// le bouton précédent n'est plus l'ancre du menu ; appelé aussi à l'ouverture : d'un album à l'autre, le navigateur réunit fermeture et
+// réouverture en un seul événement « toggle »
+const lsFree = () => { lsFrom?.classList.remove('anch'); lsFrom?.setAttribute('aria-expanded', 'false'); };
 // clic sur le bouton du menu ouvert : le popover se ferme de lui-même (clic hors du menu), ce clic ne le rouvre pas
 addEventListener('pointerdown', e => { lsSkip = lsMenu.matches(':popover-open') && e.target.closest('.lsm') === lsFrom; }, true);
 document.addEventListener('click', e => { const b = e.target.closest('.ls .lsm'); if (!b) return;
   if (lsSkip) { lsSkip = false; return; }
   const q = b.closest('.ls').dataset.q, cur = service()?.[0];
   lsMenu.innerHTML = SERVICES.map(([id, n, u]) => `<a role="menuitem" href="${u}${q}" target="_blank" rel="noopener" data-s="${id}"${id === cur ? ' class="on"' : ''}>${n}</a>`).join('');
-  lsFrom = b; b.classList.add('anch'); b.setAttribute('aria-expanded', 'true');
+  lsFree(); lsFrom = b; b.classList.add('anch'); b.setAttribute('aria-expanded', 'true');
   lsMenu.showPopover();
   if (e.detail === 0) lsMenu.querySelector('a').focus(); });
-lsMenu.addEventListener('toggle', e => { if (e.newState !== 'closed' || !lsFrom) return;
-  lsFrom.classList.remove('anch'); lsFrom.setAttribute('aria-expanded', 'false'); });
+lsMenu.addEventListener('toggle', e => { if (e.newState === 'closed') lsFree(); });
 lsMenu.addEventListener('keydown', e => { if (e.key !== 'Escape') return;
   e.preventDefault(); lsMenu.hidePopover(); lsFrom?.isConnected && lsFrom.focus(); });
 lsMenu.addEventListener('focusout', e => { if (!lsMenu.contains(e.relatedTarget) && lsMenu.matches(':popover-open')) lsMenu.hidePopover(); });
@@ -475,7 +477,7 @@ function render() {
   if (h === '#/map') mountMap();
   fillSelects(); tree(); saveUrl(); fixLinks($('#main')); fixLinks($('#tree'));
   // page en cours : annoncée aux lecteurs d'écran, sans mise en valeur à l'écran
-  for (const [b, on] of [isClassical ? ['#people', h === '#/composers'] : ['#rank', h.startsWith('#/ranking')], ['#mapbtn', h === '#/map']]) if (on) $(b).setAttribute('aria-current', 'page'); else $(b).removeAttribute('aria-current');
+  for (const [b, on] of [isClassical ? ['#people', h === '#/composers'] : ['#rank', h === '#/ranking'], ['#mapbtn', h === '#/map']]) if (on) $(b).setAttribute('aria-current', 'page'); else $(b).removeAttribute('aria-current');
   // libellés des colonnes, affichés devant chaque cellule quand les tableaux passent en fiches (mobile)
   $$('#main table.wt').forEach(t => { if (t.rows[1]?.cells[0]?.dataset.l !== undefined) return; const hd = [...t.rows[0].cells].map(c => c.textContent);
     [...t.rows].slice(1).forEach(r => [...r.cells].forEach((c, i) => c.dataset.l = hd[i] || '')); });
@@ -494,7 +496,9 @@ $('#reset').onclick = () => { resetFilters(); render(); };
 // au hasard : filtres réinitialisés, puis une page tirée dans toute la base (artiste ou œuvre)
 $('#rnd').onclick = () => { resetFilters(); go(randomPage()); };
 // tiroirs fermés d'abord : la page qu'ils rendent inerte ne pourrait pas recevoir le focus
-window.addEventListener('popstate', () => { drawer(false); settingsOpen(false); readFilters(); render(); focusPage(); });
+// site classique : des filtres différents de ceux qu'on quitte oublient les listes et les bandeaux dépliés, comme un changement de filtre
+window.addEventListener('popstate', () => { const was = JSON.stringify(st); drawer(false); settingsOpen(false); readFilters();
+  if (isClassical && JSON.stringify(st) !== was) resetLimits(); render(); focusPage(); });
 // un clic sur un lien interne change de page sans recharger (clic du milieu, Ctrl, Cmd : comportement normal)
 document.addEventListener('click', e => {
   if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
@@ -548,10 +552,13 @@ $('#burger').onclick = () => {
 $('#close').onclick = $('#ov').onclick = () => drawer(false, true);
 
 // ---------- paramètres ----------
-// changement de langue : son fichier chargé (une fois), puis la page retraduite sans rechargement
+// changement de langue : son fichier chargé (une fois), puis la page retraduite sans rechargement ; langAsked : la dernière demandée, seule
+// appliquée si un autre fichier arrive après elle
+let langAsked = LANG;
 $('#langsw').addEventListener('click', e => { const l = e.target.closest('button[data-l]')?.dataset.l;
-  if (!l || l === LANG) return;
-  loadLang(l).then(() => { LANG = l; store.set('mi-lang', LANG); applyLang(); buildIdx(); render(); })
+  if (!l) return;
+  langAsked = l; if (l === LANG) return;
+  loadLang(l).then(() => { if (l !== langAsked) return; LANG = l; store.set('mi-lang', LANG); applyLang(); buildIdx(); render(); })
     .catch(() => { /* fichier de langue injoignable (hors ligne) : la langue actuelle reste */ }); });
 // menu « Paramètres » (roue dentée de l'en-tête) : thème et langue, puis « À propos » et numéro de version ; reste ouvert après un choix (plusieurs réglages à
 // la suite), fermé par Échap (focus rendu au bouton), un clic ou le focus ailleurs

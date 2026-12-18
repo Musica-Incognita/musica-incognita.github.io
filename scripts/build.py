@@ -401,9 +401,10 @@ def site_version():
 
 
 def data_date():
-    """Date de la dernière modification des données (seeds, caches, traductions) : date du dernier commit qui les
-    touche, ou aujourd'hui si elles ont des changements non committés. Affichée sur la page « À propos »."""
-    paths = ["data/seeds", "data/cache", "data/i18n", "data/chart-years.json", "data/year-checks.json"]
+    """Date de la dernière modification des données (seeds, caches, corrections, traductions) : date du dernier commit qui les
+    touche, ou aujourd'hui si elles ont des changements non committés. Publiée dans l'API (`updated`)."""
+    paths = ["data/seeds", "data/cache", "data/i18n", "data/chart-years.json", "data/year-checks.json",
+             "data/overrides.json", "data/chart-fixes.json", "data/chart-lists.json"]
     try:
         run = lambda *a: subprocess.run(["git", *a, "--", *paths], cwd=ROOT, capture_output=True, text=True, check=True).stdout.strip()
         if not run("status", "--porcelain"):
@@ -901,6 +902,7 @@ def write_site(db):
     - robots.txt (pas d'indexation par les moteurs de recherche, voir ROBOTS) ;
     - le catalogue du design system (docs/design-system/).
     Renvoie le nombre de pages de chaque site."""
+    cdb, i18n = classical.build_db()  # d'abord : une erreur dans ses seeds laisse le site déjà construit en place
     if SITE.exists():
         shutil.rmtree(SITE)
     packs = {}  # noms des données dans chaque langue (manquants : ceux de la langue par défaut, sinon ceux des seeds, gardés par main.js)
@@ -911,7 +913,6 @@ def write_site(db):
     version, main_pages = db["stats"]["version"], pages(db)
     ver = common.write_site(False, compact(db), packs, main_pages, version)
     api.write(SITE / "api", api.build_api(db, SITE_URL))
-    cdb, i18n = classical.build_db()
     classical_pages = classical.pages(cdb, i18n[DEFAULT_LANG])
     common.write_site(True, cdb, {c: {"data": d} for c, d in i18n.items()}, classical_pages, version)
     api.write(SITE / "classical" / "api", classical_api.build_api(cdb, i18n, classical.URL))
@@ -1163,11 +1164,11 @@ def main():
         },
     }
     (ROOT / "data" / "db.json").write_text(json.dumps(db, ensure_ascii=False, indent=0), encoding="utf-8")
+    (REPORTS / "build-warnings.txt").write_text("\n".join(warnings) + "\n", encoding="utf-8")
     try:
         n_main, n_classical = write_site(db)
     except classical.SeedError as e:
         sys.exit(f"✗ site classique : {e}")
-    (REPORTS / "build-warnings.txt").write_text("\n".join(warnings) + "\n", encoding="utf-8")
     st = db["stats"]
     print(f"{st['artists']} artistes, {st['albums']} albums, {st['subgenres']} sous-genres, "
           f"{st['families']} familles, {st['countries']} pays, {st['withWomen']} artistes femmes ou groupes avec au moins une femme")

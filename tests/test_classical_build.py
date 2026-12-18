@@ -1,6 +1,7 @@
 """Site classique (scripts/classical.py) : lecture des seeds et construction."""
 import sys
 import unittest
+import unittest.mock
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
@@ -89,6 +90,22 @@ class Base(unittest.TestCase):
     def test_une_oeuvre_pour_commencer_par_sous_genre(self):
         for s in self.db["repertoires"]:
             self.assertTrue(any(w["start"] for w in self.db["works"] if w["sub"] == s["id"]), s["id"])
+
+    def test_annee_approximative_dans_l_apercu(self):
+        desc = {path: d for path, _, d in classical.routes(self.db, self.i18n["en"])}
+        for w in self.db["works"]:
+            self.assertIn(f"(c. {w['y']})" if w.get("ca") else f"({w['y']})", desc[f"work/{w['id']}"])
+
+
+class Enregistrements(unittest.TestCase):
+    def test_panne_a_la_seconde_recherche(self):
+        # la première recherche ne trouve rien, la seconde échoue : « réseau », pas « introuvable »
+        import classical_recordings as cr
+        answers = iter([[], None])
+        with unittest.mock.patch.object(cr, "search", lambda q, cache: next(answers)):
+            got = cr.check({}, {"y": 1990}, {"short": "Tallis"}, ["Stile Antico"], ["Spem in alium"], {})
+        self.assertEqual(got[0], "réseau")
+
 
 
 if __name__ == "__main__":

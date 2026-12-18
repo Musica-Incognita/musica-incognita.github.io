@@ -9,6 +9,8 @@ number counts the commits published since that tag (see the site's settings).
 
 - The classical music site joins Musica Incognita, under `/classical/`: composers, works and recommended recordings, by ensemble and period. One version number for both sites.
 - The main site no longer has a “Classical music” family: its composers, performers and their works are on the classical site, with those of “Sacred music & polyphony” and a few contemporaries (Cage, Pärt, Adams…). “Modern classical, Experimental & Soundtracks” becomes “Experimental & Soundtracks” and changes address. 22 families instead of 23.
+- Classical: an unknown address no longer gives a blank page, living women composers get the feminine form in French and Spanish, approximate years are marked in link previews, and going back restores a filtered search as it was.
+- On both sites: the “Listen” menu always opens next to the album clicked, and the last language chosen wins on a slow connection.
 - Search, on both sites: “altin gun” finds Altın Gün, “lindstrom” finds Lindstrøm (letters ı, ø, ł, đ, ð).
 - Classical: 22 more repertoires (Russian opera, English polyphony, Gluck's reform, American orchestra, Romantic cello concerto…), 92 in all, about 600 works and 265 composers.
 

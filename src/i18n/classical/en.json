@@ -73,6 +73,7 @@
  "repertoire": "Repertoire",
  "family": "Ensemble",
  "born": "born in {y}",
+ "born_f": "born in {y}",
  "about.1": "Musica Incognita Classical is the sister site of <a href=\"/\">Musica Incognita</a>. Classical music is a matter of composers, works and performers rather than artists and albums, so it has its own database: for each work, two or three recordings to hear it at its best.",
  "about.2": "It is a selection, not a catalogue. The choice of works and recordings is editorial. The year of a recording is that of its first release.",
  "about.3": "The recordings have been compared with MusicBrainz, which often knows only their reissues: some years remain to be confirmed. Composition dates and durations have yet to be verified.",

@@ -11,9 +11,10 @@ import urllib.parse
 import urllib.request
 from pathlib import Path
 
+import build
+
 DATA = Path(__file__).resolve().parent.parent / "data/classical"
 RAW = DATA / "cache/raw"
-UA = "classical-catalogue/0.1 (automated script)"
 G = "Grammy Award for Best "
 PAGES = [("gramophone", "en", "Gramophone Classical Music Awards"), ("diapason", "en", "Diapason d'Or"), ("diapason", "fr", "Diapason d'or"),
          ("edison", "en", "Edison Award"), ("registry", "en", "National Recording Registry"),
@@ -29,13 +30,16 @@ def fetch(lang, title):
         q = urllib.parse.urlencode({"action": "parse", "page": title, "prop": "wikitext", "format": "json", "redirects": 1, "formatversion": 2})
         for wait in (5, 30, 60):
             try:
-                r = json.load(urllib.request.urlopen(urllib.request.Request(f"https://{lang}.wikipedia.org/w/api.php?{q}", headers={"User-Agent": UA}), timeout=30))
-                break
-            except OSError:
-                time.sleep(wait)
+                r = json.load(urllib.request.urlopen(urllib.request.Request(f"https://{lang}.wikipedia.org/w/api.php?{q}", headers={"User-Agent": build.USER_AGENT}), timeout=30))
+                if "parse" in r:
+                    break
+                why = r.get("error", {}).get("info", "réponse sans texte")  # erreur de l'API, rendue avec un code 200
+            except OSError as e:
+                why = e
+            time.sleep(wait)
         else:
-            raise SystemExit(f"Wikipédia injoignable : {title}")
-        f.write_text(r["parse"]["wikitext"] if "parse" in r else "", "utf-8")
+            raise SystemExit(f"Wikipédia, {title} : {why}")  # rien en cache : redemandé la prochaine fois
+        f.write_text(r["parse"]["wikitext"], "utf-8")
         time.sleep(5)
     return f.read_text("utf-8")
 
