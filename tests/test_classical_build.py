@@ -29,10 +29,10 @@ class Seeds(unittest.TestCase):
         self.assertEqual(r["p"], ["David Willcocks", "Choir of King's College, Cambridge", "London Symphony Orchestra"])
 
     def test_errors_reported_with_the_line(self):
-        for text, why in (("Inconnu | Titre | | 1800 | 10 |\n", "absent"), (WORK, "aucun enregistrement"), (WORK + "- Böhm | DG\n", "enregistrement mal écrit"),
-                          (WORK + "- Böhm | DG | 1971 | stéréo\n", "option inconnue"), (WORK + "- Böhm | DG | 1971 | version: Maunder\n~ Levin (1991) | T.\n", "non décrite"),
-                          ("Wolfgang Amadeus Mozart | Requiem | K. 626 | vers 1791 | 50 |\n", "œuvre mal écrite")):
-            with self.assertRaisesRegex(classical.SeedError, r"x\.txt:\d+ .*" + why):
+        for text, why in (("Inconnu | Titre | | 1800 | 10 |\n", "missing from"), (WORK, "no recording"), (WORK + "- Böhm | DG\n", "badly written recording"),
+                          (WORK + "- Böhm | DG | 1971 | stéréo\n", "unknown option"), (WORK + "- Böhm | DG | 1971 | version: Maunder\n~ Levin (1991) | T.\n", "not described"),
+                          ("Wolfgang Amadeus Mozart | Requiem | K. 626 | vers 1791 | 50 |\n", "badly written work")):
+            with self.assertRaisesRegex(classical.SeedError, r"x\.txt:\d+: .*" + why):
                 parse(text)
 
     def test_approximate_dates(self):
@@ -45,7 +45,7 @@ class Seeds(unittest.TestCase):
         one = {"composer": "steve-reich"}
         self.assertEqual(classical.check_composers([one] * 10, COMP), [])
         self.assertEqual(classical.check_composers([one] * 12, COMP), ["Steve Reich (12)"])
-        with self.assertRaisesRegex(classical.SeedError, "plus de 12"):
+        with self.assertRaisesRegex(classical.SeedError, "more than 12"):
             classical.check_composers([one] * 13, COMP)
 
     def test_generic_titles(self):
@@ -77,7 +77,7 @@ class Database(unittest.TestCase):
         for c in ("en", "es"):
             self.assertLessEqual(set(self.i18n[c]["works"]), ids)
             raw = classical.load_i18n()[0][c]
-            self.assertLessEqual(set(raw["works"]), self.keys, "titre traduit absent des seeds")
+            self.assertLessEqual(set(raw["works"]), self.keys, "translated title missing from the seeds")
 
     def test_dates_are_possible(self):
         comp = {c["id"]: c for c in self.db["composers"]}
@@ -104,7 +104,7 @@ class Recordings(unittest.TestCase):
         answers = iter([[], None])
         with unittest.mock.patch.object(cr, "search", lambda q, cache: next(answers)):
             got = cr.check({}, {"y": 1990}, {"short": "Tallis"}, ["Stile Antico"], ["Spem in alium"], {})
-        self.assertEqual(got[0], "réseau")
+        self.assertEqual(got[0], "network")
 
 
 

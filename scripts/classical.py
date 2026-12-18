@@ -1,6 +1,6 @@
-"""Données et pages du site classique (_site/classical/), à partir des seeds (data/classical/seeds/) et des traductions
-(data/classical/i18n/). Appelé par build.py, qui construit les deux sites avec le même numéro de version. Rapide, sans réseau.
-Une erreur dans les données arrête la construction avec le fichier et la ligne."""
+"""Data and pages of the classical site (_site/classical/), from the seeds (data/classical/seeds/) and the translations
+(data/classical/i18n/). Called by build.py, which builds both sites with the same version number. Fast, without the network.
+An error in the data stops the build with the file and the line."""
 import json
 import re
 import unicodedata
@@ -13,12 +13,12 @@ DATA = ROOT / "data" / "classical"
 URL = SITE_URL + "/classical"
 NAME = "Musica Incognita Classical"
 ERAS = ["medieval", "renaissance", "baroque", "classical", "romantic", "modern", "contemporary"]
-WORK_LIMIT = 29  # œuvres par répertoire : un plafond, pas une cible (une dizaine), comme sur le site principal
-COMPOSER_AIM, COMPOSER_LIMIT = 10, 12  # œuvres par compositeur ou compositrice sur tout le site : environ 10 (signalé au-delà), jamais plus de 12
+WORK_LIMIT = 29  # works per repertoire: a ceiling, not a target (about ten), as on the main site
+COMPOSER_AIM, COMPOSER_LIMIT = 10, 12  # works per composer over the whole site: about 10 (reported beyond that), never more than 12
 
 
 class SeedError(Exception):
-    """Donnée mal écrite : fichier, ligne, raison."""
+    """Badly written data: file, line, reason."""
 
 
 def slug(s):
@@ -27,7 +27,7 @@ def slug(s):
 
 
 def approx(s):
-    """Année « 1450 » ou « c1450 » (approximative) -> (1450, 0 ou 1)."""
+    """Year “1450” or “c1450” (approximate) -> (1450, 0 or 1)."""
     return int(s.lstrip("c")), int(s.startswith("c"))
 
 
@@ -35,7 +35,7 @@ YEAR = r"c?\d{3,4}"
 
 
 def cells(line, n):
-    """Cases d'une ligne « a | b | c », complétées par des vides jusqu'à n."""
+    """Cells of an “a | b | c” line, completed with empty ones up to n."""
     c = [x.strip() for x in line.split("|")]
     return c + [""] * (n - len(c))
 
@@ -47,35 +47,35 @@ def parse_composers(text, name="00_composers.txt"):
             continue
         n, country, comp, born, died, alias = cells(line, 6)[:6]
         if not (re.fullmatch(r"[A-Z]{2}", country) and comp in ("", "f", "m", "nb") and re.fullmatch(YEAR, born) and (not died or re.fullmatch(YEAR, died))):
-            raise SeedError(f"{name}:{i} : compositeur mal écrit : {line}")
+            raise SeedError(f"{name}:{i}: badly written composer: {line}")
         if n in out:
-            raise SeedError(f"{name}:{i} : {n} est déjà défini")
+            raise SeedError(f"{name}:{i}: {n} is already defined")
         out[n] = {"id": slug(n), "name": n, "country": country, "comp": comp, "alias": alias}
         out[n]["born"], bca = approx(born)
         out[n]["died"], dca = approx(died) if died else (None, 0)
-        out[n].update({k: 1 for k, v in (("bca", bca), ("dca", dca)) if v})  # dates approximatives
+        out[n].update({k: 1 for k, v in (("bca", bca), ("dca", dca)) if v})  # approximate dates
     return out
 
 
 def parse_recording(line, where):
     who, label, year, opts = cells(line[1:], 4)[:4]
-    # « Choir of King's College, Cambridge » : une virgule suivie d'un lieu connu fait partie du nom
+    # “Choir of King's College, Cambridge”: a comma followed by a known place is part of the name
     names = [x.strip() for x in re.sub(r", (Cambridge|Oxford)\b", r"‚ \1", who).split(",")]
     r = {"p": [x.replace("‚", ",") for x in names], "l": label, "y": int(year) if year.isdigit() else None}
     if not (all(names) and label and r["y"]):
-        raise SeedError(f"{where} : enregistrement mal écrit (interprètes | label | année) : {line}")
+        raise SeedError(f"{where}: badly written recording (performers | label | year): {line}")
     for o in filter(None, (x.strip() for x in opts.split(","))):
         if o == "period":
             r["period"] = 1
         elif o.startswith("version:"):
             r["v"] = o[8:].strip()
         else:
-            raise SeedError(f"{where} : option inconnue « {o} »")
+            raise SeedError(f"{where}: unknown option “{o}”")
     return r
 
 
 def parse_seeds(files, composers):
-    """files : [(nom, texte)] -> familles, répertoires, œuvres, dans l'ordre des fichiers."""
+    """files: [(name, text)] -> families, repertoires, works, in the order of the files."""
     families, subs, works, fam, sub, work = [], [], [], None, None, None
     for name, text in files:
         for i, raw in enumerate(text.splitlines(), 1):
@@ -87,7 +87,7 @@ def parse_seeds(files, composers):
             elif line.startswith("## "):
                 n, sid, era, desc = cells(line[3:], 4)[:4]
                 if not fam or era not in ERAS or not sid or not desc:
-                    raise SeedError(f"{where} : répertoire mal écrit (nom | identifiant | époque | description) : {line}")
+                    raise SeedError(f"{where}: badly written repertoire (name | id | era | description): {line}")
                 sub, work = {"id": sid, "name": n, "era": era, "desc": desc, "family": fam["id"], "works": []}, None
                 subs.append(sub)
                 fam["subs"].append(sid)
@@ -95,19 +95,19 @@ def parse_seeds(files, composers):
                 continue
             elif line.startswith("- "):
                 if not work:
-                    raise SeedError(f"{where} : enregistrement sans œuvre")
+                    raise SeedError(f"{where}: recording without a work")
                 work["recs"].append(parse_recording(line, where))
             elif line.startswith("~ "):
                 n, t = cells(line[2:], 2)[:2]
                 if not work or not t:
-                    raise SeedError(f"{where} : version mal écrite (nom (année) | texte) : {line}")
+                    raise SeedError(f"{where}: badly written version (name (year) | text): {line}")
                 work["versions"].append([n, t])
             else:
                 c, title, cat, year, mins, start = cells(line, 6)[:6]
                 if c not in composers:
-                    raise SeedError(f"{where} : « {c} » absent de 00_composers.txt")
+                    raise SeedError(f"{where}: “{c}” missing from 00_composers.txt")
                 if not (sub and title and re.fullmatch(YEAR, year) and mins.isdigit() and start in ("", "+")):
-                    raise SeedError(f"{where} : œuvre mal écrite (compositeur | titre | catalogue | année | minutes | +) : {line}")
+                    raise SeedError(f"{where}: badly written work (composer | title | catalogue | year | minutes | +): {line}")
                 work = {"composer": composers[c]["id"], "title": title, "cat": cat, "y": approx(year)[0], "min": int(mins), "start": int(start == "+"),
                         "sub": sub["id"], "recs": [], "versions": [], "key": f"{c} | {title}", "where": where}
                 if approx(year)[1]:
@@ -115,11 +115,11 @@ def parse_seeds(files, composers):
                 works.append(work)
     for w in works:
         if not w["recs"]:
-            raise SeedError(f"{w['where']} : aucun enregistrement pour « {w['title']} »")
+            raise SeedError(f"{w['where']}: no recording for “{w['title']}”")
         known = [v.split(" (")[0] for v, _ in w["versions"]]
         for r in w["recs"]:
             if known and "v" in r and r["v"] not in known:
-                raise SeedError(f"{w['where']} : version « {r['v']} » non décrite (lignes ~)")
+                raise SeedError(f"{w['where']}: version “{r['v']}” not described (~ lines)")
     return families, subs, works
 
 
@@ -144,7 +144,7 @@ SHORT = {"Élisabeth Jacquet de La Guerre": "Jacquet de La Guerre",
 
 
 def short_names(composers):
-    """Nom court (tuiles, recherche d'écoute) : nom de famille, ou nom complet si deux compositeurs le partagent."""
+    """Short name (tiles, listening search): surname, or full name if two composers share it."""
     composers = list(composers)
     last = [SHORT.get(c["name"], c["name"].split()[-1]) for c in composers]
     for c, n in zip(composers, last):
@@ -155,7 +155,7 @@ def unique(items, what):
     seen = set()
     for x in items:
         if x["id"] in seen:
-            raise SeedError(f"{what} : identifiant en double « {x['id']} »")
+            raise SeedError(f"{what}: duplicate id “{x['id']}”")
         seen.add(x["id"])
 
 
@@ -166,7 +166,7 @@ def load_i18n():
 
 
 def fill_titles(works, data):
-    """Titres génériques traduits par règle ; une traduction écrite à la main l'emporte."""
+    """Generic titles translated by rule; a translation written by hand wins."""
     for c in data:
         if c != DATA_LANG:
             for w in works:
@@ -175,28 +175,28 @@ def fill_titles(works, data):
 
 
 def check_composers(works, composers):
-    """Au plus COMPOSER_LIMIT œuvres par compositeur ou compositrice ; rend ceux qui dépassent la cible."""
+    """At most COMPOSER_LIMIT works per composer; returns those beyond the target."""
     n = Counter(w["composer"] for w in works)
     if over := [f"{c['name']} ({n[c['id']]})" for c in composers.values() if n[c["id"]] > COMPOSER_LIMIT]:
-        raise SeedError(f"plus de {COMPOSER_LIMIT} œuvres : " + ", ".join(over))
+        raise SeedError(f"more than {COMPOSER_LIMIT} works: " + ", ".join(over))
     return [f"{c['name']} ({n[c['id']]})" for c in composers.values() if n[c["id"]] > COMPOSER_AIM]
 
 
 def missing_translations(families, subs, works, data, same):
-    """Textes des données sans traduction, par langue : la construction échoue s'il en reste."""
+    """Texts of the data without a translation, by language: the build fails if any are left."""
     out = []
     for c, d in data.items():
         if c == DATA_LANG:
             continue
-        out += [f"{c} : famille {f['id']}" for f in families if f["id"] not in d["families"]]
-        out += [f"{c} : répertoire {s['id']}" for s in subs if len(d["repertoires"].get(s["id"], [])) != 2]
-        out += [f"{c} : titre « {w['key']} »" for w in works if w["key"] not in d["works"] and w["title"] not in same]
-        out += [f"{c} : version « {t} »" for w in works for _, t in w["versions"] if t not in d["versions"]]
+        out += [f"{c}: family {f['id']}" for f in families if f["id"] not in d["families"]]
+        out += [f"{c}: repertoire {s['id']}" for s in subs if len(d["repertoires"].get(s["id"], [])) != 2]
+        out += [f"{c}: title “{w['key']}”" for w in works if w["key"] not in d["works"] and w["title"] not in same]
+        out += [f"{c}: version “{t}”" for w in works for _, t in w["versions"] if t not in d["versions"]]
     return out
 
 
 def build_db():
-    """(base, traductions {langue: noms}) ; la base est aussi écrite dans data/classical/db.json, lue par les scripts de contrôle."""
+    """(database, translations {language: names}); the database is also written to data/classical/db.json, read by the control scripts."""
     seeds = DATA / "seeds"
     composers = parse_composers((seeds / "00_composers.txt").read_text("utf-8"))
     files = [(p.name, p.read_text("utf-8")) for p in sorted(seeds.glob("*.txt")) if p.name != "00_composers.txt"]
@@ -204,11 +204,11 @@ def build_db():
     data, same = load_i18n()
     fill_titles(works, data)
     if miss := missing_translations(families, subs, works, data, same):
-        raise SeedError("traductions manquantes (data/classical/i18n/) :\n  " + "\n  ".join(miss))
+        raise SeedError("missing translations (data/classical/i18n/):\n  " + "\n  ".join(miss))
     bysub = {s["id"]: s for s in subs}
     performers = {}
     for w in works:
-        # adresse en anglais : compositeur puis titre anglais
+        # address in English: composer then English title
         w["id"] = slug(w["composer"] + " " + data["en"]["works"].get(w["key"], w["title"]))
         bysub[w["sub"]]["works"].append(w["id"])
         for r in w["recs"]:
@@ -217,14 +217,14 @@ def build_db():
             r["p"] = [slug(n) for n in r["p"]]
     for s in subs:
         if not 0 < len(s["works"]) <= WORK_LIMIT:
-            raise SeedError(f"{s['id']} : {len(s['works'])} œuvres (de 1 à {WORK_LIMIT})")
+            raise SeedError(f"{s['id']}: {len(s['works'])} works (from 1 to {WORK_LIMIT})")
     if many := check_composers(works, composers):
-        print(f"plus de {COMPOSER_AIM} œuvres : " + ", ".join(many))
+        print(f"more than {COMPOSER_AIM} works: " + ", ".join(many))
     short_names(composers.values())
     used = {w["composer"] for w in works}
     if idle := [c["name"] for c in composers.values() if c["id"] not in used]:
-        raise SeedError("compositeurs sans œuvre : " + ", ".join(idle))
-    for items, what in ((families, "familles"), (subs, "répertoires"), (works, "œuvres"), (list(composers.values()), "compositeurs")):
+        raise SeedError("composers without a work: " + ", ".join(idle))
+    for items, what in ((families, "families"), (subs, "repertoires"), (works, "works"), (list(composers.values()), "composers")):
         unique(items, what)
     i18n = {c: {"families": d["families"], "repertoires": d["repertoires"], "versions": d["versions"],
                 "works": {w["id"]: d["works"][w["key"]] for w in works if w["key"] in d["works"]}} for c, d in data.items()}
@@ -234,24 +234,24 @@ def build_db():
     for c in composers.values():
         c["wiki"] = {k: v for k, v in wiki.get(c["id"], {}).items() if k != "item"}
     if bare := [c["name"] for c in composers.values() if not c["wiki"]]:
-        print("sans article Wikipédia (scripts/classical_wikipedia.py) : " + ", ".join(bare))
+        print("without a Wikipedia article (scripts/classical_wikipedia.py): " + ", ".join(bare))
     db = {"families": families, "repertoires": subs, "works": works, "composers": sorted(composers.values(), key=lambda c: (c["born"], c["name"])),
           "performers": sorted(performers.values(), key=lambda p: slug(p["name"]))}
     (DATA / "db.json").write_text(json.dumps(db, ensure_ascii=False, indent=1), "utf-8")
-    print(f"classique : {len(families)} formations, {len(subs)} répertoires, {len(works)} œuvres, {sum(len(w['recs']) for w in works)} "
-          f"enregistrements, {len(composers)} compositeurs, {len(performers)} interprètes")
+    print(f"classical: {len(families)} ensembles, {len(subs)} repertoires, {len(works)} works, {sum(len(w['recs']) for w in works)} "
+          f"recordings, {len(composers)} composers, {len(performers)} performers")
     return db, i18n
 
 
 def pages(db, en):
-    """Une page HTML par adresse du site classique, en anglais (en : traductions des données), comme pages() de build.py."""
+    """One HTML page per address of the classical site, in English (en: translations of the data), like pages() in build.py."""
     img = f"{URL}/assets/og.png", NAME
     full = lambda title: f"{title} - {NAME}" if title else NAME
     return [{"route": "#/" + path, "title": full(title), "og": full(title), "desc": desc, "img": img} for path, title, desc in routes(db, en)]
 
 
 def routes(db, en):
-    """(chemin, titre, description) de chaque page."""
+    """(path, title, description) of each page."""
     comp = {c["id"]: c["name"] for c in db["composers"]}
     title = lambda w: en["works"].get(w["id"], w["title"])
     yield "", "", "Discover classical music by ensemble and period: the essential works and the recording to start with."

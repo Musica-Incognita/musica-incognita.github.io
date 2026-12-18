@@ -53,7 +53,7 @@ class Tools(unittest.TestCase):
 
     def test_parse_albums(self):
         w = []
-        albums = build.parse_albums("Rising Force (1984); Live in Leningrad (1989, live); Sans année", w.append, "x")
+        albums = build.parse_albums("Rising Force (1984); Live in Leningrad (1989, live); No year", w.append, "x")
         self.assertEqual(albums[0], {"t": "Rising Force", "y": 1984})
         self.assertEqual(albums[1]["k"], "live")
         self.assertEqual(albums[2]["y"], None)
@@ -64,21 +64,21 @@ class Tools(unittest.TestCase):
         w = []
         build.parse_albums("On a Ragga Tip (1992, single)", w.append, "SL2")
         self.assertEqual(len(w), 1)
-        self.assertIn("refusée", w[0])
-        artists = {"sl2": {"id": "sl2", "name": "SL2", "albums": [{"t": "On a Ragga Tip"}, {"t": "Classé", "c": ["nme #1"]}]}}
-        mb = {"sl2": {"albums": {"On a Ragga Tip": {"single": True}, "Classé": {"single": True}}}}
+        self.assertIn("refused", w[0])
+        artists = {"sl2": {"id": "sl2", "name": "SL2", "albums": [{"t": "On a Ragga Tip"}, {"t": "Ranked", "c": ["nme #1"]}]}}
+        mb = {"sl2": {"albums": {"On a Ragga Tip": {"single": True}, "Ranked": {"single": True}}}}
         w = []
         build.single_warnings(artists, mb, w.append)
         self.assertEqual(len(w), 1)  # an album ranked by critics is not a single
         for f in sorted((build.ROOT / "data" / "seeds").glob("*.txt")):
-            for n, ligne in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
-                self.assertNotRegex(ligne, r"(?i)\(\d{4},\s*single\)", f"{f.name}:{n}")
+            for n, row in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+                self.assertNotRegex(row, r"(?i)\(\d{4},\s*single\)", f"{f.name}:{n}")
 
     def test_duplicate_album_title_reported(self):
         w = []
         build.parse_albums("Weezer (1994); Pinkerton (1996); Weezer (2001)", w.append, "Weezer")
         self.assertEqual(len(w), 1)
-        self.assertIn("titre en double", w[0])
+        self.assertIn("duplicate title", w[0])
         w = []
         build.parse_albums("Weezer (Blue Album) (1994); Weezer (Green Album) (2001)", w.append, "Weezer")
         self.assertEqual(w, [])
@@ -92,11 +92,11 @@ class RelatedArtists(unittest.TestCase):
         # Ulver: ten closer black metal neighbours, then four from trip-hop -> three from trip-hop added, rank kept
         arts = {**{f"bm{i}": {"subs": ["black-metal"]} for i in range(12)}, **{f"th{i}": {"subs": ["trip-hop"]} for i in range(4)}}
         ulver, ranked = {"subs": ["black-metal", "trip-hop"]}, list(arts)
-        dix = [f"bm{i}" for i in range(10)]
-        self.assertEqual(build.pick_related(ulver, ranked, arts), dix + ["th0", "th1", "th2"])
+        ten = [f"bm{i}" for i in range(10)]
+        self.assertEqual(build.pick_related(ulver, ranked, arts), ten + ["th0", "th1", "th2"])
         # a single subgenre: the first ten; subgenre too small: all its artists
-        self.assertEqual(build.pick_related({"subs": ["black-metal"]}, ranked, arts), dix)
-        self.assertEqual(build.pick_related({"subs": ["black-metal", "dub"]}, ranked, {**arts, "th3": {"subs": ["dub"]}}), dix + ["th3"])
+        self.assertEqual(build.pick_related({"subs": ["black-metal"]}, ranked, arts), ten)
+        self.assertEqual(build.pick_related({"subs": ["black-metal", "dub"]}, ranked, {**arts, "th3": {"subs": ["dub"]}}), ten + ["th3"])
 
 
     def test_band_and_members(self):
@@ -114,7 +114,7 @@ class RelatedArtists(unittest.TestCase):
         self.assertEqual(build.band_links(arts, {"beatles": people}, {"beatles": {"not_members": ["paul"]}}),
                          {("beatles", "john"): "g"})
         # member added by hand (two MusicBrainz pages), even if the band has no known member
-        self.assertEqual(build.band_links(arts, {}, {"beatles": {"members": ["paul", "inconnu"]}}), {("beatles", "paul"): "g"})
+        self.assertEqual(build.band_links(arts, {}, {"beatles": {"members": ["paul", "unknown"]}}), {("beatles", "paul"): "g"})
         # family ties: from Wikidata, plus “family”, minus “not_family”; a relative without a page is ignored
         self.assertEqual(build.family_links(arts, [["john", "paul", "sibling"], ["john", "julian", "parent"]],
                                             {"beatles": {"family": ["john"]}}), {("beatles", "john"): "p", ("john", "paul"): "p"})
@@ -160,24 +160,24 @@ class ReadingSeeds(unittest.TestCase):
     def test_duplicate_becomes_a_reference(self):
         seeds = BASE + "## Blues rock\nDeep Purple | GB | | In Rock (1970)\n"
         with Seeds(a=seeds) as ((_, _, artists, _), warnings):
-            self.assertTrue(any("doublon" in w for w in warnings))
+            self.assertTrue(any("duplicate" in w for w in warnings))
             self.assertEqual(artists["deep-purple"]["subs"], ["hard-rock", "blues-rock"])
             self.assertEqual(len(artists["deep-purple"]["albums"]), 1)
 
     def test_duplicate_spelling_reported(self):
         seeds = BASE + "## Blues rock\nThe Deep Purple | GB | | Machine Head (1972)\n"
         with Seeds(a=seeds) as ((_, _, artists, _), warnings):
-            self.assertEqual(len([w for w in warnings if "deux graphies" in w]), 1)
+            self.assertEqual(len([w for w in warnings if "two spellings" in w]), 1)
 
     def test_errors_reported_with_the_line(self):
-        seeds = "## Orphelin\nX | GB | | A (2000)\n# FAMILY Rock\nY | GB | | B (2001)\n## Hard rock\nZ | GB | fm | C (2002)\n@Inconnu\n"
+        seeds = "## Orphan\nX | GB | | A (2000)\n# FAMILY Rock\nY | GB | | B (2001)\n## Hard rock\nZ | GB | fm | C (2002)\n@Unknown\n"
         with Seeds(a=seeds) as ((_, subgenres, artists, _), warnings):
             text = "\n".join(warnings)
-            self.assertIn("a.txt:1 sous-genre avant tout « # FAMILY »", text)
-            self.assertIn("a.txt:2 artiste avant tout « ## sous-genre »", text)
-            self.assertIn("a.txt:4 artiste avant tout « ## sous-genre »", text)  # new family: a subgenre must be opened
-            self.assertIn("composition inconnue « fm »", text)
-            self.assertIn("référence inconnue « Inconnu »", text)
+            self.assertIn("a.txt:1 subgenre before any “# FAMILY”", text)
+            self.assertIn("a.txt:2 artist before any “## subgenre”", text)
+            self.assertIn("a.txt:4 artist before any “## subgenre”", text)  # new family: a subgenre must be opened
+            self.assertIn("unknown composition “fm”", text)
+            self.assertIn("unknown reference “Unknown”", text)
             self.assertEqual(sorted(artists), ["z"])
             self.assertEqual([s["id"] for s in subgenres], ["hard-rock"])
 
@@ -191,7 +191,7 @@ class ReadingSeeds(unittest.TestCase):
         seeds = "# FAMILY Punk\n## Dance-punk\n!!! | US | fx | Louden Up Now (2004)\n??? | US | | Album (2000)\n"
         with Seeds(a=seeds) as ((_, _, artists, _), warnings):
             self.assertIn("chk-chk-chk", artists)
-            self.assertTrue(any("??? » : identifiant de secours" in w for w in warnings))
+            self.assertTrue(any("???”: fallback id" in w for w in warnings))
 
     def test_explicit_subgenre_id(self):
         seeds = "# FAMILY Rock\n## Rock psychédélique | psychedelic-rock | 1965-1972 | Fuzz.\nX | GB | | A (1967)\n" \
@@ -199,17 +199,17 @@ class ReadingSeeds(unittest.TestCase):
         with Seeds(a=seeds) as ((_, subgenres, _, _), warnings):
             self.assertEqual([(s["id"], s["era"], s["desc"]) for s in subgenres],
                              [("psychedelic-rock", "1965-1972", "Fuzz."), ("glam-rock", "1971-1975", "Paillettes.")])
-            self.assertTrue(any("Glam rock" in w and "identifiant" in w for w in warnings))  # old form reported
+            self.assertTrue(any("Glam rock" in w and "expected" in w for w in warnings))  # old form reported
 
     def test_explicit_family_id(self):
         # “# FAMILY Name | id”: English id, reused when the family is reopened by its name alone
         fams = "# FAMILY Électronique | electronic\n# FAMILY Rock\n"
         seeds = "# FAMILY Électronique\n## Techno\nJeff Mills | US | m | Waveform Transmission Vol. 1 (1992)\n" \
-                "# FAMILY Électronique | autre\n"
+                "# FAMILY Électronique | other\n"
         with Seeds(a=fams, b=seeds) as ((fams, subgenres, _, _), warnings):
             self.assertEqual([f["id"] for f in fams], ["electronic", "rock"])  # without an id: derived from the name
             self.assertEqual(subgenres[0]["family"], "electronic")
-            self.assertTrue(any("identifiant « autre »" in w for w in warnings))
+            self.assertTrue(any("id “other”" in w for w in warnings))
 
     def test_subgenre_order_is_line_order(self):
         # order of a subgenre = order of its lines, “@” references included, even to an artist defined further on
@@ -224,7 +224,7 @@ class ReadingSeeds(unittest.TestCase):
     def test_removed_directives_reported(self):
         with Seeds(a=BASE, z="# MOVE glam-rock -> Metal\n# ORDER Rock : glam-rock hard-rock\n") as ((fams, _, _, _), warnings):
             self.assertEqual(fams[0]["subs"], ["hard-rock", "glam-rock"])  # ignored: order of the blocks
-            self.assertEqual(sum("directive retirée" in w for w in warnings), 2)
+            self.assertEqual(sum("directive removed" in w for w in warnings), 2)
 
 
 class TidyData(unittest.TestCase):
@@ -232,21 +232,21 @@ class TidyData(unittest.TestCase):
 
     def test_corrections_by_artist(self):
         o = json.loads((build.ROOT / "data" / "overrides.json").read_text(encoding="utf-8"),
-                       object_pairs_hook=lambda p: self.assertEqual(len(p), len(dict(p)), "clé en double") or dict(p))
+                       object_pairs_hook=lambda p: self.assertEqual(len(p), len(dict(p)), "duplicate key") or dict(p))
         ids = set()
         for f in sorted((build.ROOT / "data" / "seeds").glob("*.txt")):
-            for n, ligne in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
-                if ligne[:1] not in ("", "#"):
-                    self.assertNotIn("’", ligne, f"{f.name}:{n} : apostrophe droite")
-                    self.assertEqual(ligne, ligne.rstrip(), f"{f.name}:{n} : espace en fin de ligne")
-                    if "|" in ligne:
-                        nom = ligne.split("|")[0].strip()
-                        ids.add(build.ARTIST_IDS.get(nom) or build.slug(nom))
+            for n, row in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+                if row[:1] not in ("", "#"):
+                    self.assertNotIn("’", row, f"{f.name}:{n}: straight apostrophe")
+                    self.assertEqual(row, row.rstrip(), f"{f.name}:{n}: space at the end of the line")
+                    if "|" in row:
+                        name = row.split("|")[0].strip()
+                        ids.add(build.ARTIST_IDS.get(name) or build.slug(name))
         self.assertEqual(list(o), sorted(o))
         for k, v in o.items():
             self.assertIn("note", v, k)
-            cites = {k}.union(*(v.get(c, []) for c in ("members", "not_members", "family", "not_family")))
-            self.assertEqual(cites - ids, set(), f"{k} : fiche inconnue")
+            cited = {k}.union(*(v.get(c, []) for c in ("members", "not_members", "family", "not_family")))
+            self.assertEqual(cited - ids, set(), f"{k}: unknown page")
 
     def test_ranking_corrections_are_useful(self):
         credits = {e["artist"].replace("’", "'") for e in build.load_json(build.CACHE / "charts.json", [])}
@@ -283,13 +283,13 @@ class Rankings(unittest.TestCase):
                    e("rs-500", 40, "Deep Purple", "Machine Head"), e("paste-300", 60, "Deep Purple", "Machine Head"),
                    e("rs-500", 50, "Queen", "A Night at the Opera"),                      # a general ranking
                    e("rs-metal", 2, "Queen", "A Night at the Opera"),                    # + a genre one: weight 1.5
-                   e("nme-500", 100, "Inconnu", "Album absent"), e("paste-300", 100, "Inconnu", "Album absent")]
+                   e("nme-500", 100, "Unknown", "Missing album"), e("paste-300", 100, "Unknown", "Missing album")]
         charts, artists, _ = self.run_rankings(seeds, entries)
         ranked = [(g["t"], g["r"]) for g in charts["albums"]]
         self.assertEqual(ranked[0], ("Led Zeppelin IV", 1))
         self.assertIn(("Machine Head", 2), ranked)
         self.assertEqual(ranked[-1], ("A Night at the Opera", 4))  # total weight < 2: after the albums of weight 2
-        self.assertIn("Album absent", [t for t, _ in ranked])  # album missing from the database: kept, without a page
+        self.assertIn("Missing album", [t for t, _ in ranked])  # album missing from the database: kept, without a page
         _, b, _ = self.run_rankings("# FAMILY Rock\n## Pop\nThe Beatles | GB | | Help! (1965)\n",
                                           [e("rs-500", 1, "The Beatles", "Hard Day’s Night", 1964)])
         self.assertEqual(b["the-beatles"]["albums"][1]["t"], "A Hard Day's Night")  # apostrophe and title corrected
@@ -301,13 +301,13 @@ class Rankings(unittest.TestCase):
         # giving their album to a namesake from another country, unless they already have their page
         e = self.e
         seeds = "# FAMILY Pop\n## Pop\nGigi | ET | f | Gigi (2001)\nBubi Chen | ID | m | Kedamaian (1990)\n"
-        entries = [e("rs-indonesia", 20, "Vingtième", "A"), e("rs-indonesia", 21, "Vingt et unième", "B"),
-                   e("rs-indonesia", 30, "Deux fois", "C"), e("rs-indonesia", 90, "Deux fois", "D"),
+        entries = [e("rs-indonesia", 20, "Twentieth", "A"), e("rs-indonesia", 21, "Twenty-first", "B"),
+                   e("rs-indonesia", 30, "Two times", "C"), e("rs-indonesia", 90, "Two times", "D"),
                    e("rs-indonesia", 46, "Gigi", "Dunia"), e("rs-indonesia", 63, "Bubi Chen", "Fabulous 5"),
-                   e("rs-500", 400, "Loin", "E")]
+                   e("rs-500", 400, "Far", "E")]
         charts, artists, _ = self.run_rankings(seeds, entries)
-        absents = {l.split("\t")[0] for l in (self.tmp / "charts-missing-artists.tsv").read_text(encoding="utf-8").splitlines()}
-        self.assertEqual(absents, {"Vingtième", "Deux fois", "Loin"})
+        missing = {l.split("\t")[0] for l in (self.tmp / "charts-missing-artists.tsv").read_text(encoding="utf-8").splitlines()}
+        self.assertEqual(missing, {"Twentieth", "Two times", "Far"})
         self.assertEqual([x["t"] for x in artists["gigi"]["albums"]], ["Gigi"])
         self.assertEqual([x["t"] for x in artists["bubi-chen"]["albums"]], ["Kedamaian", "Fabulous 5"])
         self.assertEqual(next(l["n"] for l in charts["lists"] if l["id"] == "rs-indonesia"), 6)  # size of the whole list
@@ -316,11 +316,11 @@ class Rankings(unittest.TestCase):
         # rs-latin-rock: 25th or better; a page from one of the list's countries keeps its album, a namesake from elsewhere does not
         e = self.e
         seeds = "# FAMILY Pop\n## Pop\nZoé | MX | m | Zoé (2001)\nPorter | GB | m | Night (1990)\n"
-        entries = [e("rs-latin-rock", 25, "Dernier", "A"), e("rs-latin-rock", 26, "Trop loin", "B"),
+        entries = [e("rs-latin-rock", 25, "Last", "A"), e("rs-latin-rock", 26, "Trop loin", "B"),
                    e("rs-latin-rock", 40, "Zoé", "Memo Rex"), e("rs-latin-rock", 41, "Porter", "Atemahawke")]
         _, artists, _ = self.run_rankings(seeds, entries)
-        absents = {l.split("\t")[0] for l in (self.tmp / "charts-missing-artists.tsv").read_text(encoding="utf-8").splitlines()}
-        self.assertEqual(absents, {"Dernier"})
+        missing = {l.split("\t")[0] for l in (self.tmp / "charts-missing-artists.tsv").read_text(encoding="utf-8").splitlines()}
+        self.assertEqual(missing, {"Last"})
         self.assertEqual([x["t"] for x in artists["zoe"]["albums"]], ["Zoé", "Memo Rex"])
         self.assertEqual([x["t"] for x in artists["porter"]["albums"]], ["Night"])
 
@@ -337,12 +337,12 @@ class Rankings(unittest.TestCase):
     def test_light_albums_last_cut_at_the_hundred(self):
         e = self.e
         # 249 albums cited once (positions 1 to 249) and one album cited twice, far down: 250 albums, 200 kept
-        entries = [e("rs-500", p, f"Artiste {p}", f"Album {p}") for p in range(1, 250)]
-        entries += [e("rs-500", 400, "Double", "Deux fois"), e("nme-500", 400, "Double", "Deux fois")]
+        entries = [e("rs-500", p, f"Artist {p}", f"Album {p}") for p in range(1, 250)]
+        entries += [e("rs-500", 400, "Double", "Two times"), e("nme-500", 400, "Double", "Two times")]
         charts, _, _ = self.run_rankings("# FAMILY Rock\n## Hard rock\nX | GB | | Y (1970)\n", entries)
         albums = charts["albums"]
         self.assertEqual(len(albums), 200)  # last hundred complete
-        self.assertEqual((albums[0]["t"], albums[0]["r"]), ("Deux fois", 1))  # weight 2 first, despite its average
+        self.assertEqual((albums[0]["t"], albums[0]["r"]), ("Two times", 1))  # weight 2 first, despite its average
         self.assertEqual([g["t"] for g in albums[1:3]], ["Album 1", "Album 2"])  # then by position
 
     def test_ties(self):
@@ -365,8 +365,8 @@ class Rankings(unittest.TestCase):
     def test_ranked_album_without_year(self):
         # regression: a ranked album without a year got “y: null”, which the compact database leaves out (unpack ≠ db.json)
         charts, artists, _ = self.run_rankings("# FAMILY Rock\n## Hard rock\nX | MX | | Y (1970)\n",
-                                             [self.e("rs-latin-rock", 36, "X", "Sans date")])
-        added = [x for x in artists["x"]["albums"] if x["t"] == "Sans date"]
+                                             [self.e("rs-latin-rock", 36, "X", "Undated")])
+        added = [x for x in artists["x"]["albums"] if x["t"] == "Undated"]
         self.assertEqual(len(added), 1)
         self.assertNotIn("y", added[0])
 
@@ -405,7 +405,7 @@ class Rankings(unittest.TestCase):
             build.trim_albums(artists, subgenres, charts, build.MAX_ALBUMS, keep)
             self.assertEqual([a["t"] for a in artists["celine"]["albums"]], titles)
         warned = []
-        build.trim_albums(artists, subgenres, charts, build.MAX_ALBUMS, {"celine": ["Absent"]}, warned.append)
+        build.trim_albums(artists, subgenres, charts, build.MAX_ALBUMS, {"celine": ["Missing"]}, warned.append)
         self.assertEqual(len(warned), 1)
 
 
@@ -497,11 +497,11 @@ class CompactDatabase(unittest.TestCase):
     def test_id_derived_from_the_name(self):
         # id left out when it equals slug(name); kept otherwise (unpack() computes it again identically)
         db = {"artists": [{"id": "sigur-ros", "name": "Sigur Rós", "country": "IS", "comp": "fx", "albums": [], "subs": ["post-rock"], "sim": []},
-                          {"id": "autre-id", "name": "Nom", "country": "FR", "comp": "", "albums": [{"t": "A", "y": 2000}], "subs": ["post-rock"], "sim": []}],
-              "subgenres": [{"id": "post-rock", "artists": ["sigur-ros", "autre-id"]}], "charts": {"albums": []}, "stats": {}, "i18n": {}}
+                          {"id": "other-id", "name": "Nom", "country": "FR", "comp": "", "albums": [{"t": "A", "y": 2000}], "subs": ["post-rock"], "sim": []}],
+              "subgenres": [{"id": "post-rock", "artists": ["sigur-ros", "other-id"]}], "charts": {"albums": []}, "stats": {}, "i18n": {}}
         c = build.compact(db)
         self.assertIsNone(c["artists"][0][0])
-        self.assertEqual(c["artists"][1][0], "autre-id")
+        self.assertEqual(c["artists"][1][0], "other-id")
         self.assertEqual(c["artists"][1][4], [["A", 2000]])
         self.assertEqual(c["artists"][0][5], [0])
 
@@ -564,11 +564,11 @@ class Related(unittest.TestCase):
     def test_name_with_commas_joined_again(self):
         # regression: “> Emerson, Lake & Palmer, Yes” was read as three unknown names and Yes
         seeds = ("# FAMILY Rock\n## Prog\nEmerson, Lake & Palmer | GB | m | Tarkus (1971)\nYes | GB | m | Fragile (1971)\n"
-                 "Asia | GB | m | Asia (1982) > Emerson, Lake & Palmer, Yes, Inconnu\n")
+                 "Asia | GB | m | Asia (1982) > Emerson, Lake & Palmer, Yes, Unknown\n")
         with Seeds(a=seeds) as ((_, _, artists, byname), _w):
             w = []
             self.assertEqual(build.seed_links(artists["asia"], byname, w.append), ["emerson-lake-palmer", "yes"])
-            self.assertEqual(w, ["proche inconnu « Inconnu » pour Asia"])
+            self.assertEqual(w, ["unknown related artist “Unknown” for Asia"])
 
 
 class LifeEnd(unittest.TestCase):
@@ -586,10 +586,10 @@ class LifeEnd(unittest.TestCase):
 
     def test_inconsistencies(self):
         self.assertEqual(self.end(begin=1980), (None, 1))  # end before the start: ignored
-        tard = [{"t": "A", "y": 1997}]
-        self.assertEqual(self.end(albums=tard), (1970, 1))
-        self.assertEqual(self.end(albums=[{**tard[0], "k": "compil"}]), (1970, 0))
-        self.assertEqual(self.end(albums=tard, type="Person"), (1970, 0))  # posthumous album
+        late = [{"t": "A", "y": 1997}]
+        self.assertEqual(self.end(albums=late), (1970, 1))
+        self.assertEqual(self.end(albums=[{**late[0], "k": "compil"}]), (1970, 0))
+        self.assertEqual(self.end(albums=late, type="Person"), (1970, 0))  # posthumous album
 
     def test_override(self):
         self.assertEqual(self.end({"end": 1971}, albums=[{"t": "A", "y": 1997}]), (1971, 0))
@@ -618,14 +618,14 @@ class MusicBrainzMerge(unittest.TestCase):
         # v3: the MusicBrainz gender gives “m” only if the identification is certain (album found, id imposed, or
         # discography not queried and same country); discography queried without finding the album: possible namesake
         line = "Shy FX | GB | | Album (2000) [solo]"
-        homme = {"mbid": "x", "type": "Person", "gender": "male", "country": "GB"}
-        self.assertEqual(self.merge(line, homme)[0]["comp"], "m")
-        self.assertEqual(self.merge(line, dict(homme, country="US"))[0]["comp"], "")
-        self.assertEqual(self.merge(line, dict(homme, queried=True))[0]["comp"], "")
-        self.assertEqual(self.merge(line, dict(homme, queried=True, albums={"Album": {"y": 2000}}))[0]["comp"], "m")
+        man = {"mbid": "x", "type": "Person", "gender": "male", "country": "GB"}
+        self.assertEqual(self.merge(line, man)[0]["comp"], "m")
+        self.assertEqual(self.merge(line, dict(man, country="US"))[0]["comp"], "")
+        self.assertEqual(self.merge(line, dict(man, queried=True))[0]["comp"], "")
+        self.assertEqual(self.merge(line, dict(man, queried=True, albums={"Album": {"y": 2000}}))[0]["comp"], "m")
         with Seeds(a="# FAMILY Rock\n## Indie\n" + line + "\n") as ((_, _, artists, _), _w):
             a = next(iter(artists.values()))
-        build.merge_mb(a, dict(homme, queried=True), {}, [].append, pinned=True)
+        build.merge_mb(a, dict(man, queried=True), {}, [].append, pinned=True)
         self.assertEqual(a["comp"], "m")
 
     def test_composition_from_wikidata(self):

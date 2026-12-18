@@ -1,13 +1,13 @@
 #!/usr/bin/env python3
-"""Vérifie qu'un commit de main est bien en ligne : publication GitHub Actions réussie, puis site public à jour.
+"""Checks that a commit of main is really online: GitHub Actions publication successful, then public site up to date.
 
-Usage : python3 scripts/verify_live.py [commit]   (HEAD par défaut, déjà poussé sur main ; tags à jour en local)
+Usage: python3 scripts/verify_live.py [commit]   (HEAD by default, already pushed to main; tags up to date locally)
 
-1. attend la fin de la publication de ce commit (.github/workflows/pages.yml, commande gh) ;
-2. attend que le site serve la version (git describe) et le commit voulus (cache de GitHub Pages : quelques minutes) ;
-3. ouvre les pages principales dans Chromium (Playwright) : code 200, contenu affiché, aucune erreur JavaScript, numéro
-   de version ; une adresse inconnue donne la page 404 ; l'API répond.
-Code 0 si tout est bon, 1 sinon. Ne modifie rien."""
+1. waits for the end of this commit's publication (.github/workflows/pages.yml, gh command);
+2. waits for the site to serve the right version (git describe) and commit (GitHub Pages cache: a few minutes);
+3. opens the main pages in Chromium (Playwright): code 200, content shown, no JavaScript error, version
+   number; an unknown address gives the 404 page; the API answers.
+Code 0 if everything is fine, 1 otherwise. Changes nothing."""
 import json
 import re
 import subprocess
@@ -22,8 +22,8 @@ import build  # noqa: E402
 
 PAGES = ["/", "/family/rock/", "/subgenre/british-invasion/", "/artist/the-beatles/", "/ranking/", "/map/", "/about/", "/api/",
          "/classical/", "/classical/work/wolfgang-amadeus-mozart-requiem-in-d-minor/", "/classical/composers/", "/classical/map/"]
-MISSING = ["/adresse-inconnue/", "/classical/adresse-inconnue/"]  # code 404, page « introuvable » du bon site
-RUN_TRIES, LIVE_TRIES, PAUSE = 20, 40, 15  # essais, secondes entre deux essais
+MISSING = ["/unknown-address/", "/classical/unknown-address/"]  # 404 code, “not found” page of the right site
+RUN_TRIES, LIVE_TRIES, PAUSE = 20, 40, 15  # attempts, seconds between two attempts
 
 
 def run(*a):
@@ -37,7 +37,7 @@ def fetch(url):
 
 
 def wait_run(repo, sha):
-    """Attend la publication GitHub Actions du commit ; arrêt si elle échoue."""
+    """Waits for the GitHub Actions publication of the commit; stops if it fails."""
     for _ in range(RUN_TRIES):
         runs = json.loads(run("gh", "run", "list", "--repo", repo, "--workflow", "pages.yml", "--commit", sha,
                               "--json", "databaseId,url", "--limit", "1"))
@@ -45,17 +45,17 @@ def wait_run(repo, sha):
             break
         time.sleep(PAUSE)
     else:
-        sys.exit(f"✗ aucune publication trouvée pour {sha[:7]} : le commit est-il poussé sur main ?")
-    print(f"  publication : {runs[0]['url']}", flush=True)
+        sys.exit(f"✗ no publication found for {sha[:7]}: has the commit been pushed to main?")
+    print(f"  publication: {runs[0]['url']}", flush=True)
     r = subprocess.run(["gh", "run", "watch", str(runs[0]["databaseId"]), "--repo", repo, "--exit-status", "--interval", "15"],
                        capture_output=True, text=True)
     if r.returncode:
-        sys.exit(f"✗ publication en échec : gh run view {runs[0]['databaseId']} --repo {repo} --log-failed")
-    print("  publication réussie", flush=True)
+        sys.exit(f"✗ publication failed: gh run view {runs[0]['databaseId']} --repo {repo} --log-failed")
+    print("  publication successful", flush=True)
 
 
 def wait_live(site, version, sha):
-    """Attend que la base servie porte la version et le commit voulus."""
+    """Waits for the database served to carry the right version and commit."""
     got = None
     for i in range(LIVE_TRIES):
         try:
@@ -63,13 +63,13 @@ def wait_live(site, version, sha):
             v, c = (re.search(rf'"{k}":"([^"]*)"', db) for k in ("version", "commit"))
             got = (v and v[1], c and c[1])
             if got[0] == version and got[1] and sha.startswith(got[1]):
-                print(f"  en ligne : version {version}, commit {got[1]}", flush=True)
+                print(f"  online: version {version}, commit {got[1]}", flush=True)
                 return
         except (urllib.error.URLError, TimeoutError, ConnectionError) as e:
             got = e
         if i < LIVE_TRIES - 1:
             time.sleep(PAUSE)
-    sys.exit(f"✗ le site ne sert pas la version {version} ({sha[:7]}) : {got}")
+    sys.exit(f"✗ the site does not serve version {version} ({sha[:7]}): {got}")
 
 
 def check_pages(site, version):
@@ -88,25 +88,25 @@ def check_pages(site, version):
             except Error as e:
                 errors.append(str(e).splitlines()[0])
             ok = status == want and not errors and version in shown
-            print(f"  {'✓' if ok else '✗'} {path} : code {status}, « {shown} » {errors or ''}", flush=True)
+            print(f"  {'✓' if ok else '✗'} {path}: code {status}, “{shown}” {errors or ''}", flush=True)
             bad += [] if ok else [path]
             page.close()
         browser.close()
     for path in ("/api/index.json", "/classical/api/index.json"):
-        print(f"  ✓ {path} : {json.loads(fetch(site + path))['stats']}")
+        print(f"  ✓ {path}: {json.loads(fetch(site + path))['stats']}")
     if bad:
-        sys.exit(f"✗ pages en défaut : {', '.join(bad)}")
+        sys.exit(f"✗ pages with errors: {', '.join(bad)}")
 
 
 def main():
     sha = run("git", "rev-parse", (sys.argv[1] if len(sys.argv) > 1 else "HEAD") + "^{commit}")
     version = build.version_from_describe(run("git", "describe", "--tags", "--long", "--match", "v[0-9]*", sha))
     repo = re.search(r"[:/]([^/:]+/[^/]+?)(?:\.git)?$", run("git", "remote", "get-url", "origin"))[1]
-    print(f"Version {version}, commit {sha[:7]}, dépôt {repo}", flush=True)
+    print(f"Version {version}, commit {sha[:7]}, repository {repo}", flush=True)
     wait_run(repo, sha)
     wait_live(build.SITE_URL, version, sha)
     check_pages(build.SITE_URL, version)
-    print(f"✓ version {version} en ligne sur {build.SITE_URL}/")
+    print(f"✓ version {version} online at {build.SITE_URL}/")
 
 
 if __name__ == "__main__":

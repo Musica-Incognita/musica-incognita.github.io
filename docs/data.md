@@ -54,9 +54,9 @@ MusicBrainz ──────┴─ enrich.py ─→ data/cache/*.json, raw/*.j
   title; an EP only ranks equally if the seed says so (`EP`), and for an album in the seed, a single or an EP more than a year away from its year is rejected (title track, reissue). Remixes and other versions
   (“remix”, “remodel”, “edit”, “version”…) are rejected unless the seed names them. An unmatched album is listed in
   `verification-report.tsv` (`ALBUM?`).
-- Variables: `MB_GAP` (seconds between two MusicBrainz requests, 1.6 by default); `MB_SCOPE=tout` to check every
+- Variables: `MB_GAP` (seconds between two MusicBrainz requests, 1.6 by default); `MB_SCOPE=all` to check every
   discography. By default, only the niche scenes (`RISKY_SUBS` in `enrich.py`) are checked.
-  `MB_SCOPE=tout` takes several hours of requests: run it only on purpose.
+  `MB_SCOPE=all` takes several hours of requests: run it only on purpose.
 - The ranking pages downloaded by `charts.py` (`data/cache/raw/charts/`) stay out of the repository: they are copies of
   third-party sites, downloaded again if needed.
 - `data/db.json` (full database) is generated and stays out of the repository; the page receives a compact version of it (`assets/db.js`).

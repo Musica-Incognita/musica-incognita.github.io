@@ -1,27 +1,26 @@
 #!/usr/bin/env python3
-"""Vérifie et enrichit la base via MusicBrainz (API publique, sans clé ni jeton).
+"""Checks and enriches the database through MusicBrainz (public API, without a key or a token).
 
-Étapes (toutes incrémentales, résultats bruts en cache dans data/cache/raw/) :
-  mb      recherche des artistes sur MusicBrainz (requêtes groupées), choix du bon candidat
-  mbrg    pour les albums non trouvés : liste complète des release groups MusicBrainz
-  mbdisc  taille de la discographie (albums studio) -> nombre d'albums affichés par artiste
-  export  écrit data/cache/musicbrainz.json pour build.py
-  life    dates de fin (décès, séparation) des artistes identifiés -> data/cache/life.json (après export)
-  members membres des groupes (relations MusicBrainz) -> data/cache/members.json (après export)
-  wiki    Wikidata (CC0), par identifiant MusicBrainz : article Wikipédia dans chaque langue du site, pays et date
-          (naissance ou création) pour le contrôle croisé -> data/cache/wikidata.json (après export)
-  family  liens de parenté entre artistes de la base, d'après Wikidata -> data/cache/family.json (après wiki)
+Stages (all incremental, raw results cached in data/cache/raw/):
+  mb      search for the artists on MusicBrainz (grouped requests), choice of the right candidate
+  mbrg    for the albums not found: complete list of the MusicBrainz release groups
+  mbdisc  size of the discography (studio albums) -> number of albums shown per artist
+  export  writes data/cache/musicbrainz.json for build.py
+  life    end dates (death, split) of the identified artists -> data/cache/life.json (after export)
+  members members of the bands (MusicBrainz relations) -> data/cache/members.json (after export)
+  wiki    Wikidata (CC0), by MusicBrainz id: Wikipedia article in each language of the site, country and date
+          (birth or creation) for the cross-check -> data/cache/wikidata.json (after export)
+  family  family ties between artists of the database, from Wikidata -> data/cache/family.json (after wiki)
 
-ListenBrainz n'est pas utilisé (il demande un jeton personnel), par choix.
+ListenBrainz is not used (it asks for a personal token), by choice.
 
-Une réponse définitive (trouvé, ou 404 : rien) est mise en cache ; un échec réseau (coupure, 503 répétés) ne l'est
-jamais : l'entrée sera redemandée au prochain passage.
+A final answer (found, or 404: nothing) is cached; a network failure (connection lost, repeated 503) never
+is: the entry will be asked again on the next run.
 
-Usage : python3 scripts/enrich.py [--retry-empty] [--refresh-life] [étape ...]   (sans étape : toutes)
-  --refresh-life  redemande les dates de fin des artistes qui n'en avaient pas (décès, séparations depuis le dernier
-                  passage) ; à lancer avec l'étape life
-  --retry-empty  redemande les recherches et discographies vides du cache (anciens échecs réseau possibles)
-"""
+Usage: python3 scripts/enrich.py [--retry-empty] [--refresh-life] [stage ...]   (without a stage: all of them)
+  --refresh-life  asks again for the end dates of the artists who had none (deaths, splits since the last
+                  run); to be used with the life stage
+  --retry-empty  asks again for the empty searches and discographies in the cache (possible old network failures)"""
 import json, os, sys, time, re, urllib.request, urllib.parse, urllib.error
 from pathlib import Path
 
@@ -39,7 +38,7 @@ _stats = {"retry": 0, "failed": 0}
 
 
 class NetworkError(Exception):
-    """Pas de réponse définitive après tous les essais (coupure, 429/5xx répétés) : rien ne doit être mis en cache."""
+    """No final answer after every attempt (connection lost, repeated 429/5xx): nothing must be cached."""
 
 
 def get(url, kind="mb", data=None, tries=5, ctype="application/json"):
@@ -59,22 +58,22 @@ def get(url, kind="mb", data=None, tries=5, ctype="application/json"):
             if e.code in (429, 500, 502, 503, 504):
                 _stats["retry"] += 1
                 time.sleep(2 + i); continue
-            if e.code in (401, 403):  # refus, souvent passager : jamais « rien trouvé », rien n'est mis en cache
+            if e.code in (401, 403):  # refusal, often temporary: never “nothing found”, nothing is cached
                 if i < 2:
                     time.sleep(5); continue
                 break
-            if e.code in (400, 404):  # réponse définitive : rien à trouver
-                print(f"\n  HTTP {e.code} ignoré : {url[:120]}", flush=True)
+            if e.code in (400, 404):  # final answer: nothing to find
+                print(f"\n  HTTP {e.code} ignored: {url[:120]}", flush=True)
                 return None
             raise
-        except (urllib.error.URLError, TimeoutError, ConnectionError, json.JSONDecodeError):  # ou réponse tronquée
+        except (urllib.error.URLError, TimeoutError, ConnectionError, json.JSONDecodeError):  # or truncated answer
             time.sleep(3 * (i + 1))
     _stats["failed"] += 1
     raise NetworkError(url)
 
 
 def write(path, text):
-    """Écriture atomique en UTF-8 : un arrêt (Ctrl+C) pendant l'écriture laisse l'ancien fichier intact."""
+    """Atomic writing in UTF-8: a stop (Ctrl+C) while writing leaves the old file intact."""
     tmp = path.with_name(path.name + ".tmp")
     tmp.write_text(text, encoding="utf-8")
     os.replace(tmp, path)
@@ -90,13 +89,13 @@ def jsave(name, obj):
 
 
 def search_name(name):
-    return re.sub(r"\s*\((?:[A-Z]{2}|italo disco)\)$", "", name)  # « Magma (KR) » : pays ajouté pour distinguer un homonyme
+    return re.sub(r"\s*\((?:[A-Z]{2}|italo disco)\)$", "", name)  # “Magma (KR)”: country added to tell a namesake apart
 
 
 def load_artists():
-    """Artistes des seeds ; « pin » : identifiant MusicBrainz imposé par data/overrides.json (« mbid », None = ne pas
-    identifier), pour corriger un homonyme que choose() ne peut pas départager ; « album_ids » : identifiants imposés à des
-    albums (« album_mbid »), quand un autre disque de l'artiste porte le même titre."""
+    """Artists of the seeds; “pin”: MusicBrainz id imposed by data/overrides.json (“mbid”, None = do not
+    identify), to correct a namesake that choose() cannot rule out; “album_ids”: ids imposed on some
+    albums (“album_mbid”), when another record by the artist has the same title."""
     _, _, artists, _ = build.parse_seeds(lambda *_: None)
     for aid, o in build.load_json(build.OVERRIDES, {}).items():
         if aid in artists and "mbid" in o:
@@ -107,7 +106,7 @@ def load_artists():
 
 
 def candidate(r, score=None):
-    """Candidat tel que gardé dans mb_candidates.json, depuis un artiste de l'API MusicBrainz (recherche ou fiche)."""
+    """Candidate as kept in mb_candidates.json, from an artist of the MusicBrainz API (search or page)."""
     return {"mbid": r["id"], "name": r["name"], "score": r.get("score", 0) if score is None else score,
             "country": r.get("country"), "area": (r.get("area") or {}).get("name"), "type": r.get("type"),
             "gender": r.get("gender"), "begin": ((r.get("life-span") or {}).get("begin") or "")[:4],
@@ -118,7 +117,7 @@ def candidate(r, score=None):
 def stage_mb(artists):
     cand = jload("mb_candidates.json", {})
     todo = [a for a in artists.values() if a["id"] not in cand]
-    print(f"[mb] {len(todo)} artistes à chercher")
+    print(f"[mb] {len(todo)} artists to look for")
 
     def pick(a, results):
         n = norm(search_name(a["name"]))
@@ -136,11 +135,11 @@ def stage_mb(artists):
         try:
             d = get("https://musicbrainz.org/ws/2/artist/?" + urllib.parse.urlencode({"query": q, "fmt": "json", "limit": 100}))
         except NetworkError:
-            continue  # groupe redemandé au prochain passage
+            continue  # group asked again on the next run
         res = (d or {}).get("artists", [])
         for a in grp:
             c = pick(a, res)
-            if not c:  # repli : requête individuelle
+            if not c:  # fallback: individual request
                 try:
                     d2 = get("https://musicbrainz.org/ws/2/artist/?" + urllib.parse.urlencode(
                         {"query": 'artist:"%s" OR alias:"%s"' % ((search_name(a["name"]).replace('"', ''),) * 2), "fmt": "json", "limit": 25}))
@@ -150,7 +149,7 @@ def stage_mb(artists):
             cand[a["id"]] = c
         jsave("mb_candidates.json", cand)
         print(f"  {min(i + batch, len(todo))}/{len(todo)}", end="\r", flush=True)
-    # identifiant imposé (overrides.json) absent des résultats de la recherche (nom dans un autre alphabet…) : sa fiche
+    # imposed id (overrides.json) missing from the search results (name in another alphabet…): its page
     pins = [a for a in artists.values() if a.get("pin") and a["id"] in cand and all(c["mbid"] != a["pin"] for c in cand[a["id"]])]
     for a in pins:
         try:
@@ -161,27 +160,27 @@ def stage_mb(artists):
             cand[a["id"]].append(candidate(r, 100))
             jsave("mb_candidates.json", cand)
         else:
-            print(f"\n  identifiant imposé introuvable sur MusicBrainz pour « {a['name']} » : {a['pin']}")
-    print(f"\n  échecs réseau (redemandés au prochain passage) : {_stats['failed']}" if _stats["failed"] else "")
+            print(f"\n  imposed id not found on MusicBrainz for “{a['name']}”: {a['pin']}")
+    print(f"\n  network failures (asked again on the next run): {_stats['failed']}" if _stats["failed"] else "")
 
 
-COUNTRY_BONUS = 8  # candidat du pays de la seed : départage des homonymes de scores proches, sans écraser un écart net
+COUNTRY_BONUS = 8  # candidate from the country of the seed: decides between namesakes with close scores, without overriding a clear gap
 
 
 def foreign(a, c):
-    """Candidat d'un autre pays que la seed. Un candidat sans pays n'est pas étranger : la recherche MusicBrainz ne
-    donne souvent qu'une ville (« Berkeley », « Wallsend »), y compris pour l'artiste le plus connu du nom."""
+    """Candidate from a country other than the seed's. A candidate without a country is not foreign: the MusicBrainz search
+    often gives only a town (“Berkeley”, “Wallsend”), including for the best known artist of that name."""
     return bool(c.get("country")) and c["country"] != a["country"] and c["country"] not in ("XE", "XW")
 
 
 def ranked_candidates(a, cand):
-    """Candidats plausibles (pays de la seed ou inconnu) d'abord, puis par score MusicBrainz décroissant."""
+    """Plausible candidates (country of the seed or unknown) first, then by descending MusicBrainz score."""
     return sorted(cand.get(a["id"], []), key=lambda x: (foreign(a, x), -x["score"]))
 
 
 def to_check(a, cand):
-    """Candidats dont la discographie vaut d'être interrogée (mbrg) : les trois plausibles les mieux notés et les trois
-    mieux notés tous pays confondus (l'artiste peut être rattaché à un autre pays que la seed sur MusicBrainz)."""
+    """Candidates whose discography is worth querying (mbrg): the three plausible ones with the best scores and the three
+    with the best scores from any country (the artist may be attached to a country other than the seed's on MusicBrainz)."""
     c = cand.get(a["id"], [])
     return list({x["mbid"]: x for x in ranked_candidates(a, cand)[:3] + sorted(c, key=lambda x: -x["score"])[:3]}.values())
 
@@ -192,19 +191,19 @@ def tnorm(t):
     return norm(t)
 
 
-# ordre de préférence des types de release-group ; un EP n'égale un album que si la seed le dit (« k ») ; un single ne
-# sert qu'à reconnaître l'artiste : ce n'est pas un album (signalé par build.py)
+# order of preference of the release-group types; an EP equals an album only if the seed says so (“k”); a single is
+# only used to recognise the artist: it is not an album (reported by build.py)
 RG_TYPE_ORDER = {"Album": 0, None: 1, "EP": 2, "Single": 3}
 SEED_KIND_TYPE = {"EP": "EP"}
-# release-group qui désigne une autre version, écarté sauf si la seed la nomme (« Thousand Knives (Thundercat remodel) »)
+# release-group that means another version, ruled out unless the seed names it (“Thousand Knives (Thundercat remodel)”)
 DERIVED = re.compile(r"\b(remix(es|ed)?|remodel(led)?|edits?|versions?|mixes|reworks?|rmx)\b", re.I)
 
 
 def match_album(title, rgs, year=None, kind=None):
-    """Release-group correspondant au titre ; parmi plusieurs candidats (single ou EP homonymes, rééditions, coffrets),
-    préfère un album (ou, à égalité, un EP si la seed le dit : `kind`), puis l'année la plus proche de celle de la seed
-    (ou la plus ancienne). Pour un album de la seed, un single ou un EP à plus d'un an de son année est
-    écarté (Trans-Europe Express, 1977 : pas le single de 1999)."""
+    """Release-group that matches the title; among several candidates (singles or EPs of the same name, reissues, box sets),
+    prefers an album (or, on a tie, an EP if the seed says so: `kind`), then the year closest to that of the seed
+    (or the oldest). For an album of the seed, a single or an EP more than a year away from its year is
+    ruled out (Trans-Europe Express, 1977: not the single of 1999)."""
     n, n2 = norm(title), tnorm(title)
     want = SEED_KIND_TYPE.get(kind)
     order = dict(RG_TYPE_ORDER, **{want: 0}) if want else RG_TYPE_ORDER
@@ -215,27 +214,27 @@ def match_album(title, rgs, year=None, kind=None):
                                          abs(rg["y"] - year) if year and rg.get("y") else (rg.get("y") or 9999) - 1900 if not year else 9999))
     if not DERIVED.search(title):
         rgs = [rg for rg in rgs if not DERIVED.search(rg["t"])]
-    if year and not want:  # album de la seed : un single ou un EP d'une autre année est le morceau-titre ou une réédition
+    if year and not want:  # album of the seed: a single or an EP from another year is the title track or a reissue
         rgs = [rg for rg in rgs if rg.get("type") not in ("Single", "EP") or not rg.get("y") or abs(rg["y"] - year) <= 1]
     exact = [rg for rg in rgs if norm(rg["t"]) == n or tnorm(rg["t"]) == n2]
     if exact:
         return best(exact)
-    # titre inclus dans l'autre (sous-titre, nom de l'artiste) : à plus de 2 ans de la seed, c'est une compilation, un
-    # coffret ou une réédition (« Trans Europe Express / Numbers / … » de 1997, « The Best of The Specials »)
+    # title included in the other (subtitle, name of the artist): more than 2 years from the seed, it is a compilation, a
+    # box set or a reissue (“Trans Europe Express / Numbers / …” of 1997, “The Best of The Specials”)
     return best([rg for rg in rgs if len(n2) >= 6 and (n2 in norm(rg["t"]) or (len(norm(rg["t"])) >= 6 and norm(rg["t"]) in n))
                  and not (year and rg.get("y") and abs(rg["y"] - year) > 2)])
 
 
 def choose(a, cand, rgs_full):
-    """Choisit le candidat MusicBrainz dont la discographie colle le mieux aux albums de la seed. Sans album retrouvé
-    (discographie non interrogée, hors RISKY_SUBS), le mieux noté des trois premiers candidats plausibles, avec un
-    bonus s'il est du pays de la seed : le pays départage des scores proches, il ne l'emporte pas sur un écart net
-    (Sting 99 face à un « one-off disco act » 66). Un candidat sans pays ni album retrouvé n'est pas retenu si un
-    homonyme d'un autre pays est mieux noté (artiste russe ou japonais absent des résultats latins : aucun candidat
-    plutôt qu'un homonyme)."""
-    if "pin" in a:  # identifiant imposé par overrides.json (None : pas d'identification)
+    """Chooses the MusicBrainz candidate whose discography best fits the albums of the seed. Without any album found
+    (discography not queried, outside RISKY_SUBS), the best score among the first three plausible candidates, with a
+    bonus if it is from the country of the seed: the country decides between close scores, it does not win over a clear gap
+    (Sting 99 against a “one-off disco act” 66). A candidate without a country or an album found is not kept if a
+    namesake from another country has a better score (Russian or Japanese artist missing from the Latin results: no candidate
+    rather than a namesake)."""
+    if "pin" in a:  # id imposed by overrides.json (None: no identification)
         return next((c for c in cand.get(a["id"], []) if c["mbid"] == a["pin"]), None)
-    # homonyme impossible : actif seulement après le premier album de la seed (ex. collectif « Pink Floyd » de 2023)
+    # impossible namesake: active only after the first album of the seed (e.g. “Pink Floyd” collective of 2023)
     first = min((x["y"] for x in a["albums"] if x.get("y")), default=None)
     ok = [c for c in ranked_candidates(a, cand)
           if not (first and (c.get("begin") or "")[:4].isdigit() and int(c["begin"][:4]) > first + 1)]
@@ -245,17 +244,17 @@ def choose(a, cand, rgs_full):
     for c in ok:
         hits = sum(1 for x in a["albums"] if match_album(x["t"], rgs_full.get(c["mbid"], [])))
         if not hits and c["mbid"] not in top:
-            continue  # aucun album en commun : autre pays (homonyme), ou trop loin dans la liste
+            continue  # no album in common: another country (namesake), or too far down the list
         if not hits and not c.get("country") and c["score"] < foreign_max:
-            continue  # pays inconnu et homonyme étranger mieux noté : le nom est ambigu, mieux vaut ne pas identifier
+            continue  # unknown country and foreign namesake with a better score: the name is ambiguous, better not to identify
         key = (hits, c["score"] + (COUNTRY_BONUS if c.get("country") == a["country"] else 0))
         if best_key is None or key > best_key:
             best, best_key = c, key
     return best
 
 
-# Scènes de niche, non anglophones ou underground : c'est là que les titres approximatifs sont les plus probables.
-# Par défaut, la vérification des albums se limite à leurs artistes (MB_SCOPE=tout pour tout vérifier).
+# Niche, non-English-speaking or underground scenes: that is where approximate titles are the most likely.
+# By default, the check of the albums is limited to their artists (MB_SCOPE=all to check everything).
 RISKY_SUBS = set("""
 canterbury-scene italian-progressive-rock zeuhl-french-prog krautrock experimental-rock-avant-rock
 coldwave-darkwave blackgaze-post-black-metal sludge-metal post-metal grindcore death-metal black-metal
@@ -316,8 +315,8 @@ chinese-rock 60s-80s-indonesian-pop-rock indonesian-rock-indie-since-1980 thai-s
 
 
 def ranked_albums():
-    """Titres (normalisés) des albums classés de chaque artiste, d'après la dernière base construite (data/db.json,
-    rattachements de build.py) ; base absente : aucun album classé (périmètre plus large)."""
+    """Titles (normalised) of each artist's ranked albums, from the last database built (data/db.json,
+    matches made by build.py); no database: no ranked album (wider scope)."""
     db = build.load_json(ROOT / "data" / "db.json", {"artists": []})
     return {a["id"]: {build.norm(x["t"]) for x in a["albums"] if x.get("c")} for a in db["artists"]}
 
@@ -326,8 +325,8 @@ _RANKED = ranked_albums()
 
 
 def in_scope(a):
-    """Artiste à vérifier : présent dans une scène de niche, avec au moins un album absent des classements."""
-    if os.environ.get("MB_SCOPE") == "tout":
+    """Artist to check: present in a niche scene, with at least one album missing from the rankings."""
+    if os.environ.get("MB_SCOPE") == "all":
         return True
     unranked = any(build.norm(x["t"]) not in _RANKED.get(a["id"], ()) for x in a["albums"])
     return unranked and any(s in RISKY_SUBS for s in a["subs"])
@@ -342,14 +341,14 @@ def stage_mbrg(artists):
         c = choose(a, cand, full)
         if c and c["mbid"] not in full and a["albums"]:
             todo.append(c["mbid"])
-    # 2e passe : candidats alternatifs pour les artistes dont aucune discographie récupérée ne contient un album de la seed
+    # second pass: other candidates for the artists for whom no discography fetched contains an album of the seed
     for a in artists.values():
         cs = to_check(a, cand)
         fetched = [c for c in cs if c["mbid"] in full]
         if fetched and a["albums"] and not any(match_album(x["t"], full[c["mbid"]]) for c in fetched for x in a["albums"]):
             todo += [c["mbid"] for c in cs if c["mbid"] not in full]
     todo = list(dict.fromkeys(todo))
-    print(f"[mbrg] {len(todo)} artistes à vérifier sur MusicBrainz")
+    print(f"[mbrg] {len(todo)} artists to check on MusicBrainz")
     titles = {}
     for a in artists.values():
         for c in to_check(a, cand):
@@ -365,16 +364,16 @@ def stage_mbrg(artists):
         try:
             d = get("https://musicbrainz.org/ws/2/release-group/?" + urllib.parse.urlencode({"query": query, "fmt": "json", "limit": 100}))
         except NetworkError:
-            continue  # redemandé au prochain passage
+            continue  # asked again on the next run
         out = []
         for x in (d or {}).get("release-groups", []):
             y = (x.get("first-release-date") or "")[:4]
             out.append({"t": x["title"], "id": x["id"], "type": x.get("primary-type"), "y": int(y) if y.isdigit() else None})
         full[m] = out
         if i % 25 == 0:
-            jsave("mb_rgs.json", full); print(f"  {i}/{len(todo)} (réessais : {_stats['retry']})", end="\r", flush=True)
+            jsave("mb_rgs.json", full); print(f"  {i}/{len(todo)} (retries: {_stats['retry']})", end="\r", flush=True)
     jsave("mb_rgs.json", full)
-    print(f"\n  échecs réseau (redemandés au prochain passage) : {_stats['failed']}" if _stats["failed"] else "")
+    print(f"\n  network failures (asked again on the next run): {_stats['failed']}" if _stats["failed"] else "")
 
 
 def chosen_map(artists):
@@ -389,7 +388,7 @@ def stage_export(artists):
     for aid, a in artists.items():
         c = ch.get(aid)
         if not c:
-            report.append(f"INTROUVABLE\t{a['name']}")
+            report.append(f"NOT FOUND\t{a['name']}")
             continue
         rgs = full.get(c["mbid"], [])
         albums = {}
@@ -398,43 +397,43 @@ def stage_export(artists):
             h = next((rg for rg in rgs if rg["id"] == want), None) or match_album(x["t"], rgs, x.get("y"), x.get("k"))
             if h:
                 albums[x["t"]] = {"y": h.get("y"), "id": h["id"], "title": h["t"]}
-                if h.get("type") == "Single" and not x.get("k"):  # pas un album : signalé par build.py
+                if h.get("type") == "Single" and not x.get("k"):  # not an album: reported by build.py
                     albums[x["t"]]["single"] = True
-            elif c["mbid"] in full:  # seulement si la discographie a été interrogée
+            elif c["mbid"] in full:  # only if the discography has been queried
                 report.append(f"ALBUM?\t{a['name']}\t{x['t']} ({x.get('y')})")
         if not albums and a["albums"] and c["mbid"] in full:
-            report.append(f"MATCH-DOUTEUX\t{a['name']}\t{c['name']} [{c.get('country')}] {c.get('dis')}")
+            report.append(f"DOUBTFUL MATCH\t{a['name']}\t{c['name']} [{c.get('country')}] {c.get('dis')}")
         mb_out[aid] = {"mbid": c["mbid"], "country": c.get("country"), "gender": c.get("gender"), "type": c.get("type"),
                        "begin": int(c["begin"]) if (c.get("begin") or "").isdigit() else None, "albums": albums,
-                       "queried": c["mbid"] in full}  # discographie interrogée (albums cherchés) : sinon albums vide
+                       "queried": c["mbid"] in full}  # discography queried (albums looked for): otherwise albums is empty
         if c.get("country") and c["country"] != a["country"] and c["country"] not in ("XE", "XW"):
-            report.append(f"PAYS\t{a['name']}\tseed {a['country']} / MB {c['country']}")
+            report.append(f"COUNTRY\t{a['name']}\tseed {a['country']} / MB {c['country']}")
         if (c.get("gender") or "").lower() == "female" and a["comp"] in ("", "m"):
-            report.append(f"GENRE\t{a['name']}\tMB: Female, seed: non-f")
+            report.append(f"GENDER\t{a['name']}\tMB: Female, seed: non-f")
         if (c.get("gender") or "").lower() == "male" and a["comp"] == "f":
-            report.append(f"GENRE\t{a['name']}\tMB: Male, seed: f")
+            report.append(f"GENDER\t{a['name']}\tMB: Male, seed: f")
     write(ROOT / "data" / "cache" / "musicbrainz.json", json.dumps(mb_out, ensure_ascii=False, indent=0))
     write(ROOT / "data" / "reports" / "verification-report.tsv", "\n".join(sorted(report)) + "\n")
     kinds = {}
     for r in report:
         kinds[r.split("\t")[0]] = kinds.get(r.split("\t")[0], 0) + 1
-    print(f"[export] {len(mb_out)}/{len(artists)} artistes identifiés ; rapport : {kinds}")
+    print(f"[export] {len(mb_out)}/{len(artists)} artists identified; report: {kinds}")
 
 
 def stage_mbdisc(artists):
-    """Taille de la discographie : nombre d'albums studio (release groups « Album » sans type secondaire : ni live,
-    ni compilation, ni BO…) de chaque artiste identifié. Toutes les pages sont lues (les albums studio d'un artiste
-    très réédité peuvent être loin dans la liste). Cache : {mbid: {"n": albums studio, "rg": albums au total}} ;
-    les anciennes valeurs entières de 6 ou moins, lues sur une seule page, sont recomptées."""
+    """Size of the discography: number of studio albums (release groups “Album” without a secondary type: neither live,
+    nor compilation, nor soundtrack…) of each identified artist. Every page is read (the studio albums of an artist
+    reissued many times can be far down the list). Cache: {mbid: {"n": studio albums, "rg": albums in total}};
+    the old integer values of 6 or less, read on a single page, are counted again."""
     disc = jload("mb_disc.json", {})
-    mb = json.loads((ROOT / "data" / "cache" / "musicbrainz.json").read_text(encoding="utf-8"))  # écrit par export
+    mb = json.loads((ROOT / "data" / "cache" / "musicbrainz.json").read_text(encoding="utf-8"))  # written by export
 
     def done(m):
         v = disc.get(m)
         return isinstance(v, dict) or (isinstance(v, int) and v > 6)
     todo = [mb[k]["mbid"] for k, a in artists.items() if k in mb and in_scope(a) and not done(mb[k]["mbid"])]
     todo = list(dict.fromkeys(todo))
-    print(f"[mbdisc] {len(todo)} discographies à compter")
+    print(f"[mbdisc] {len(todo)} discographies to count")
     for i, m in enumerate(todo):
         n, off, total, ok = 0, 0, None, True
         while total is None or off < total:
@@ -454,36 +453,36 @@ def stage_mbdisc(artists):
         if ok:
             disc[m] = {"n": n, "rg": total or 0}
         if i % 25 == 0:
-            jsave("mb_disc.json", disc); print(f"  {i}/{len(todo)} (réessais : {_stats['retry']})", end="\r", flush=True)
+            jsave("mb_disc.json", disc); print(f"  {i}/{len(todo)} (retries: {_stats['retry']})", end="\r", flush=True)
     jsave("mb_disc.json", disc)
     print()
 
 
 def life_order(mb):
-    """Identifiants MusicBrainz à interroger pour la date de fin, des débuts les plus anciens (les plus susceptibles d'avoir
-    une fin) aux plus récents, puis sans date de début."""
+    """MusicBrainz ids to query for the end date, from the oldest beginnings (the most likely to have
+    an end) to the most recent, then those without a start date."""
     return list(dict.fromkeys(m["mbid"] for m in sorted(mb.values(), key=lambda m: m.get("begin") or 9999) if m.get("mbid")))
 
 
 def end_year(r):
-    """Année de fin (décès ou séparation) d'un artiste de l'API MusicBrainz, None s'il n'est pas marqué terminé ou sans date."""
+    """End year (death or split) of an artist of the MusicBrainz API, None if it is not marked as ended or has no date."""
     life = r.get("life-span") or {}
     y = (life.get("end") or "")[:4]
     return int(y) if life.get("ended") and y.isdigit() else None
 
 
 def stage_life(artists):
-    """Année de fin des artistes identifiés : data/cache/life.json, {mbid: année, ou null : pas de fin connue (en activité,
-    ou inconnue de MusicBrainz)}. Les null ne sont redemandés qu'avec --refresh-life. 100 artistes par requête ; un
-    identifiant absent de la réponse (fiche fusionnée) est lu seul."""
+    """End year of the identified artists: data/cache/life.json, {mbid: year, or null: no known end (active,
+    or unknown to MusicBrainz)}. The nulls are asked again only with --refresh-life. 100 artists per request; an
+    id missing from the answer (merged page) is read on its own."""
     path = ROOT / "data" / "cache" / "life.json"
     life = build.load_json(path, {})
-    mb = json.loads((ROOT / "data" / "cache" / "musicbrainz.json").read_text(encoding="utf-8"))  # écrit par export
+    mb = json.loads((ROOT / "data" / "cache" / "musicbrainz.json").read_text(encoding="utf-8"))  # written by export
     mb = {k: m for k, m in mb.items() if k in artists}
     order = life_order(mb)
     life = {m: life[m] for m in order if m in life}
     todo = [m for m in order if m not in life]
-    print(f"[life] {len(todo)} artistes à demander")
+    print(f"[life] {len(todo)} artists to ask for")
     missed = 0
     for i in range(0, len(todo), 100):
         part = todo[i:i + 100]
@@ -495,29 +494,29 @@ def stage_life(artists):
                 life[m] = end_year(r or {})
         except NetworkError:
             missed += len(part)
-            continue  # redemandés au prochain passage
+            continue  # asked again on the next run
         write(path, json.dumps({m: life[m] for m in sorted(life)}, indent=0))
-        print(f"  {min(i + 100, len(todo))}/{len(todo)} : {sum(y is not None for y in life.values())} dates de fin (réessais : {_stats['retry']})", end="\r", flush=True)
-    print(f"\n  échecs réseau : {missed} artistes à redemander (relancer l'étape)" if missed else "")
+        print(f"  {min(i + 100, len(todo))}/{len(todo)}: {sum(y is not None for y in life.values())} end dates (retries: {_stats['retry']})", end="\r", flush=True)
+    print(f"\n  network failures: {missed} artists to ask for again (run the stage again)" if missed else "")
 
 
 def stage_members(artists):
-    """Membres des groupes identifiés (relation « member of band » de MusicBrainz), membres passés compris : pour relier un
-    groupe à la carrière solo de ses membres. Cache data/cache/raw/mb_members.json : {mbid du groupe: [membre]}, [] =
-    aucun ; sortie data/cache/members.json, par identifiant d'artiste. Un membre de tournée ou un invité
-    (attribut « guest » ou « minor ») est écarté. """
+    """Members of the identified bands (MusicBrainz relation “member of band”), past members included: to link a
+    band to the solo careers of its members. Cache data/cache/raw/mb_members.json: {mbid of the band: [member]}, [] =
+    none; output data/cache/members.json, by artist id. A touring member or a guest
+    (“guest” or “minor” attribute) is left out. """
     raw = jload("mb_members.json", {})
-    mb = json.loads((ROOT / "data" / "cache" / "musicbrainz.json").read_text(encoding="utf-8"))  # écrit par export
+    mb = json.loads((ROOT / "data" / "cache" / "musicbrainz.json").read_text(encoding="utf-8"))  # written by export
     groups = {k: mb[k]["mbid"] for k in artists if mb.get(k, {}).get("mbid") and mb[k].get("type") != "Person"}
     todo = [m for m in dict.fromkeys(groups.values()) if m not in raw]
-    print(f"[members] {len(todo)} groupes à lire")
+    print(f"[members] {len(todo)} bands to read")
 
     def save():
         jsave("mb_members.json", raw)
         out = {k: raw[m] for k, m in groups.items() if raw.get(m)}
         write(ROOT / "data" / "cache" / "members.json", json.dumps(out, ensure_ascii=False, indent=0, sort_keys=True))
         return out
-    save()  # membres déjà connus : utilisables par build.py sans attendre la fin
+    save()  # members already known: usable by build.py without waiting for the end
     for i, m in enumerate(todo):
         try:
             d = get(f"https://musicbrainz.org/ws/2/artist/{m}?inc=artist-rels&fmt=json")
@@ -530,18 +529,18 @@ def stage_members(artists):
                 continue
             if {"guest", "minor"} & set(r.get("attributes") or []):
                 continue
-            # plusieurs périodes : une seule entrée, de la première arrivée au dernier départ (None : toujours membre)
+            # several periods: a single entry, from the first arrival to the last departure (None: still a member)
             p = people.setdefault(x["id"], {"mbid": x["id"], "name": x["name"], "spans": []})
             p["spans"].append([(r.get("begin") or "")[:4], (r.get("end") or "")[:4] if r.get("ended") else None])
         raw[m] = list(people.values())
         if i % 25 == 0:
-            save(); print(f"  {i}/{len(todo)} (réessais : {_stats['retry']})", end="\r", flush=True)
+            save(); print(f"  {i}/{len(todo)} (retries: {_stats['retry']})", end="\r", flush=True)
     out = save()
-    print(f"\n[members] {len(out)} groupes avec des membres connus, {len({p['mbid'] for l in out.values() for p in l})} personnes")
+    print(f"\n[members] {len(out)} bands with known members, {len({p['mbid'] for l in out.values() for p in l})} people")
 
 
-# ordre par défaut : mbdisc après export, dont il lit le résultat (identifiants des artistes ajoutés)
-# champs lus pour chaque élément : articles, pays, année de naissance ou de création, sexe ou genre (P21), humain (P31 Q5)
+# default order: mbdisc after export, whose result it reads (ids of the artists added)
+# fields read for each item: articles, countries, year of birth or creation, sex or gender (P21), human (P31 Q5)
 WIKI_FIELDS = """
   OPTIONAL { ?art schema:about ?item ; schema:inLanguage ?lang ; schema:name ?title ; schema:isPartOf ?site .
              FILTER(?lang IN (%s) && ?site = IRI(CONCAT("https://", ?lang, ".wikipedia.org/"))) }
@@ -554,7 +553,7 @@ WIKI_SPARQL = """SELECT ?mbid ?item ?lang ?title ?cc ?date ?sex ?human WHERE {
   ?item wdt:P434 ?mbid .""" + WIKI_FIELDS + "\n}"
 WIKI_ITEMS_SPARQL = """SELECT ?item ?lang ?title ?cc ?date ?sex ?human WHERE {
   VALUES ?item { %s }""" + WIKI_FIELDS + "\n}"
-# recherche par titre d'article (artistes sans élément relié par leur MBID) : personnes et groupes de musique seulement
+# search by article title (artists without an item linked by their MBID): people and bands in music only
 WIKI_TITLES_SPARQL = """SELECT ?title ?item WHERE {
   VALUES ?title { %s }
   ?art schema:name ?title ; schema:isPartOf ?site ; schema:about ?item .
@@ -562,28 +561,28 @@ WIKI_TITLES_SPARQL = """SELECT ?title ?item WHERE {
   { ?item wdt:P31 wd:Q5 ; wdt:P106/wdt:P279* ?occ .
     VALUES ?occ { wd:Q639669 wd:Q177220 wd:Q36834 wd:Q130857 wd:Q183945 wd:Q753110 wd:Q2252262 wd:Q488205 } }
   UNION { ?item wdt:P31/wdt:P279* wd:Q215380 }
-}"""  # personnes : métier de la musique (musicien, chanteur, compositeur, DJ, producteur, auteur, rappeur, chanteur-compositeur)
-# articles Wikipédia d'un élément dans toutes les langues (domaine du site : « no », « zh-yue »…), pour les artistes qui n'en
-# ont dans aucune langue du site
+}"""  # people: occupation in music (musician, singer, composer, DJ, producer, songwriter, rapper, singer-songwriter)
+# Wikipedia articles of an item in every language (domain of the site: “no”, “zh-yue”…), for the artists who have
+# none in any of the site's languages
 WIKI_OTHER_SPARQL = """SELECT ?item ?site ?title WHERE {
   VALUES ?item { %s }
   ?art schema:about ?item ; schema:isPartOf ?site ; schema:name ?title . FILTER(CONTAINS(STR(?site), ".wikipedia.org"))
 }"""
-# recherche par nom d'élément (libellé ou autre nom), avec les mêmes métiers et natures que la recherche par titre
+# search by item name (label or other name), with the same occupations and types as the search by title
 WIKI_LABELS_SPARQL = WIKI_TITLES_SPARQL.replace("""  ?art schema:name ?title ; schema:isPartOf ?site ; schema:about ?item .
   FILTER(?site IN (<https://en.wikipedia.org/>, <https://fr.wikipedia.org/>, <https://es.wikipedia.org/>))
 """, "  ?item rdfs:label|skos:altLabel ?title .\n")
-# suffixes d'homonymie des titres d'articles, par langue
+# disambiguation suffixes of the article titles, by language
 WIKI_SUFFIXES = {"en": ["", " (musician)", " (band)", " (rapper)", " (singer)", " (DJ)", " (producer)", " (record producer)",
                         " (group)", " (composer)"],
                  "fr": ["", " (musicien)", " (groupe)", " (rappeur)", " (chanteur)", " (chanteuse)", " (DJ)"],
                  "es": ["", " (músico)", " (banda)", " (grupo)", " (rapero)", " (cantante)"]}
-WIKI_VERSION = 2  # 2 : sexe ou genre (P21) et humain (P31 Q5) dans chaque élément
-WIKI_TITLES_VERSION = 2  # 2 : personnes limitées aux métiers de la musique
+WIKI_VERSION = 2  # 2: sex or gender (P21) and human (P31 Q5) in each item
+WIKI_TITLES_VERSION = 2  # 2: people limited to the occupations in music
 
 
 def wiki_rows(d, key, out):
-    """Lignes SPARQL -> out[clé][élément] = {"wiki", "cc", "year", "sex", "human"} (key : variable de la clé)."""
+    """SPARQL rows -> out[key][item] = {"wiki", "cc", "year", "sex", "human"} (key: variable of the key)."""
     for b in d["results"]["bindings"]:
         k, item = b[key]["value"].rsplit("/", 1)[-1], b["item"]["value"].rsplit("/", 1)[1]
         e = out.setdefault(k, {}).setdefault(item, {"wiki": {}, "cc": [], "year": None, "sex": [], "human": False})
@@ -597,7 +596,7 @@ def wiki_rows(d, key, out):
 
 
 def sparql(q):
-    """Requête SPARQL en POST (en GET, une requête longue est refusée : 429) ; None si Wikidata est injoignable."""
+    """SPARQL request as POST (as GET, a long request is refused: 429); None if Wikidata cannot be reached."""
     try:
         return get("https://query.wikidata.org/sparql", kind="wd", data=urllib.parse.urlencode({"query": q, "format": "json"}).encode(),
                    ctype="application/x-www-form-urlencoded")
@@ -606,14 +605,14 @@ def sparql(q):
 
 
 def other_articles(items):
-    """{élément: {langue: titre}} : articles de chaque élément dans toutes les langues de Wikipédia. Cache
-    data/cache/raw/wikidata_other.json ({} = aucun article, réponse définitive)."""
+    """{item: {language: title}}: articles of each item in every language of Wikipedia. Cache
+    data/cache/raw/wikidata_other.json ({} = no article, final answer)."""
     raw = jload("wikidata_other.json", {})
     todo = sorted(set(items) - set(raw))
     for i in range(0, len(todo), 150):
         part = todo[i:i + 150]
         d = sparql(WIKI_OTHER_SPARQL % " ".join(f"wd:{q}" for q in part))
-        if d is None:  # Wikidata injoignable : redemandé au prochain passage
+        if d is None:  # Wikidata cannot be reached: asked again on the next run
             continue
         raw.update({q: {} for q in part})
         for b in d["results"]["bindings"]:
@@ -623,12 +622,12 @@ def other_articles(items):
 
 
 def name_match(a, items, kind=None, begin=None):
-    """Élément Wikidata trouvé par titre d'article retenu pour l'artiste a : le seul candidat dont le pays (s'il est
-    connu) est celui de l'artiste, dont l'année de naissance ou de création précède son premier album (de 70 ans au
-    plus, et d'au moins 12 ans pour une personne), dont la naissance concorde à deux ans près avec celle de MusicBrainz
-    (begin), dont la nature (kind : « Person » ou autre,
-    d'après MusicBrainz ou les seeds) concorde, dont aucun article en anglais, français ou espagnol ne porte un suffixe d'homonymie étranger à la musique (« Hiroshi Suzuki (swimmer) ») et que confirme un pays ou une
-    année connus (sans eux, un homonyme passerait : « Cheng Yi ») ; sinon aucun."""
+    """Wikidata item found by article title that is kept for artist a: the only candidate whose country (if it is
+    known) is that of the artist, whose year of birth or creation comes before their first album (by 70 years at
+    most, and by at least 12 years for a person), whose birth matches that of MusicBrainz within two years
+    (begin), whose type (kind: “Person” or other,
+    from MusicBrainz or the seeds) matches, none of whose articles in English, French or Spanish has a disambiguation suffix foreign to music (“Hiroshi Suzuki (swimmer)”), and which is confirmed by a known country or
+    year (without them, a namesake would pass: “Cheng Yi”); otherwise none."""
     first = min((x["y"] for x in a["albums"] if x.get("y")), default=None)
     music = {s.strip() for l in WIKI_SUFFIXES.values() for s in l if s}
     def ok(e):
@@ -648,28 +647,28 @@ def name_match(a, items, kind=None, begin=None):
 
 
 def stage_wiki(artists):
-    """Articles Wikipédia des artistes identifiés sur MusicBrainz, par Wikidata (propriété P434 = identifiant
-    MusicBrainz) : une requête SPARQL par paquet d'identifiants. Cache par identifiant (data/cache/raw/wikidata.json ;
-    {} = aucun élément Wikidata, réponse définitive), puis data/cache/wikidata.json :
-    {mbid: [{"q": élément, "wiki": {langue: titre}, "cc": [pays ISO], "year": année}, …]}, éléments avec au moins un
-    article. Un artiste sans article dans une langue du site garde ceux de toutes les autres langues (other_articles() ;
-    wiki_links() dans build.py choisit). Langues : celles du site (src/i18n/*.json), notées dans le cache ("_langs") : une langue ajoutée au site fait
-    tout redemander. Plusieurs éléments pour un même identifiant (erreur de
-    Wikidata : Neil Young et le physicien Thomas Young…) : build.py choisit par l'année."""
+    """Wikipedia articles of the artists identified on MusicBrainz, through Wikidata (property P434 = MusicBrainz
+    id): one SPARQL request per batch of ids. Cache by id (data/cache/raw/wikidata.json;
+    {} = no Wikidata item, final answer), then data/cache/wikidata.json:
+    {mbid: [{"q": item, "wiki": {language: title}, "cc": [ISO countries], "year": year}, …]}, items with at least one
+    article. An artist without an article in a language of the site keeps those of all the other languages (other_articles();
+    wiki_links() in build.py chooses). Languages: those of the site (src/i18n/*.json), noted in the cache ("_langs"): a language added to the site makes
+    everything be asked again. Several items for the same id (a Wikidata
+    mistake: Neil Young and the physicist Thomas Young…): build.py chooses by the year."""
     langs = sorted(build.ui_languages())
     mb = json.loads((ROOT / "data" / "cache" / "musicbrainz.json").read_text(encoding="utf-8"))
     ids = sorted({v["mbid"] for v in mb.values() if v.get("mbid")})
     raw = jload("wikidata.json", {})
     if set(langs) - set(raw.get("_langs", [])) or raw.get("_v") != WIKI_VERSION:
-        todo = ids  # nouvelle langue ou nouveaux champs : chaque identifiant est redemandé
+        todo = ids  # new language or new fields: each id is asked again
     else:
         todo = [m for m in ids if m not in raw]
     failed = False
-    print(f"[wiki] {len(ids)} identifiants MusicBrainz, {len(todo)} à demander à Wikidata")
+    print(f"[wiki] {len(ids)} MusicBrainz ids, {len(todo)} to ask Wikidata for")
     for i in range(0, len(todo), 150):
         part = todo[i:i + 150]
         d = sparql(WIKI_SPARQL % (" ".join(f'"{m}"' for m in part), ", ".join(f'"{l}"' for l in langs)))
-        if d is None:  # Wikidata injoignable : paquet redemandé au prochain passage, les suivants sont tentés
+        if d is None:  # Wikidata cannot be reached: batch asked again on the next run, the following ones are tried
             failed = True
             continue
         got = {m: {} for m in part}
@@ -690,16 +689,16 @@ def stage_wiki(artists):
             out[m] = items
     (ROOT / "data" / "cache" / "wikidata.json").write_text(json.dumps(out, ensure_ascii=False, indent=0, sort_keys=True) + "\n", encoding="utf-8")
     n = lambda l: sum(1 for v in out.values() if any(l in e["wiki"] for e in v))
-    print(f"\n[wiki] {len(out)} éléments Wikidata ; articles : " + ", ".join(f"{l} {n(l)}" for l in langs))
+    print(f"\n[wiki] {len(out)} Wikidata items; articles: " + ", ".join(f"{l} {n(l)}" for l in langs))
     wiki_by_title(artists, mb, out, langs)
 
 
 def wiki_by_title(artists, mb, by_mbid, langs):
-    """Artistes sans élément Wikidata relié par leur MBID (Mk.gee…) : recherche par titre exact d'article (nom, puis nom
-    suivi d'un suffixe d'homonymie : « (musician) », « (groupe) »…) en anglais, français et espagnol ; seuls les
-    personnes et groupes de musique comptent, puis name_match() départage. À défaut, recherche par nom d'élément (« labels »)
-    dans ces langues et celles du pays (build.COUNTRY_LANGS), et articles dans toutes les langues (other_articles()).
-    Cache data/cache/raw/wikidata_titles.json ({titre@langue: [éléments]}, réponse définitive) ; résultat data/cache/wikidata-names.json : {artiste: élément}."""
+    """Artists without a Wikidata item linked by their MBID (Mk.gee…): search by exact article title (name, then name
+    followed by a disambiguation suffix: “(musician)”, “(groupe)”…) in English, French and Spanish; only
+    people and bands in music count, then name_match() decides. Failing that, search by item name (“labels”)
+    in these languages and those of the country (build.COUNTRY_LANGS), and articles in every language (other_articles()).
+    Cache data/cache/raw/wikidata_titles.json ({title@language: [items]}, final answer); result data/cache/wikidata-names.json: {artist: item}."""
     raw = jload("wikidata_titles.json", {})
     if raw.get("_v") != WIKI_TITLES_VERSION or set(langs) - set(raw.get("_langs", [])):
         raw = {"_v": WIKI_TITLES_VERSION, "_langs": langs, "titles": {}, "items": {}}
@@ -708,11 +707,11 @@ def wiki_by_title(artists, mb, by_mbid, langs):
     known = lambda a, ls: any(not ls or set(e["wiki"]) & set(ls) for e in by_mbid.get((mb.get(a["id"]) or {}).get("mbid") or "", []))
     todo_a = [a for a in artists.values() if not known(a, langs) and not {"wiki", "q"} & set(ov.get(a["id"], {}))]
     keys = lambda a: [f"{a['name']}{s}@{l}" for l in WIKI_SUFFIXES for s in WIKI_SUFFIXES[l]]
-    print(f"[wiki] {len(todo_a)} artistes sans élément relié par MusicBrainz ou sans article dans une langue du site")
+    print(f"[wiki] {len(todo_a)} artists without an item linked by MusicBrainz or without an article in a language of the site")
     lit = lambda k: '"%s"@%s' % (k.rsplit("@", 1)[0].replace("\\", "\\\\").replace('"', '\\"'), k.rsplit("@", 1)[1])
 
     def search(kind, query, wanted):
-        """Éléments trouvés pour chaque clé « texte@langue » (raw[kind]), puis leurs champs (raw["items"])."""
+        """Items found for each key “text@language” (raw[kind]), then their fields (raw["items"])."""
         todo = sorted(set(wanted) - set(raw[kind]))
         for i in range(0, len(todo), 200):
             part = todo[i:i + 200]
@@ -752,17 +751,17 @@ def wiki_by_title(artists, mb, by_mbid, langs):
     for a in todo_a:
         if m := choose(a, "titles", keys(a), {}):
             out[a["id"]] = {"q": m[0], **m[1]}
-    # éléments imposés (« q » dans overrides.json) ; une liste pour un duo sans article commun : « wiki » est alors la liste
-    # de leurs articles, sans pays, année ni sexe (ceux de chacun ne sont pas ceux du duo)
+    # imposed items (“q” in overrides.json); a list for a duo without a shared article: “wiki” is then the list
+    # of their articles, without a country, a year or a sex (those of each are not those of the duo)
     fixed = {i: o["q"] if isinstance(o["q"], list) else [o["q"]] for i, o in ov.items() if o.get("q") and i in artists}
     qs = {q for l in fixed.values() for q in l}
     fields(qs)
     other = other_articles({q for q in qs if not raw["items"].get(q, {}).get("wiki")})
     for i, l in fixed.items():
         es = [{"q": q, **raw["items"][q], "wiki": raw["items"][q]["wiki"] or other.get(q, {})} for q in l if q in raw["items"]]
-        if len(es) == len(l):  # sinon Wikidata était injoignable : au prochain passage
+        if len(es) == len(l):  # otherwise Wikidata could not be reached: on the next run
             out[i] = es[0] if len(l) == 1 else {"q": l, "wiki": [e["wiki"] for e in es], "cc": [], "year": None, "sex": [], "human": False}
-    # par nom d'élément : ceux qui n'ont encore aucun article, dans aucune langue
+    # by item name: those that still have no article, in any language
     rest = [a for a in todo_a if a["id"] not in out and not known(a, None)]
     labels = lambda a: [f"{a['name']}@{l}" for l in dict.fromkeys([*WIKI_SUFFIXES, "mul", *build.COUNTRY_LANGS.get(a["country"], [])])]
     search("labels", WIKI_LABELS_SPARQL, {k for a in rest for k in labels(a)})
@@ -771,19 +770,19 @@ def wiki_by_title(artists, mb, by_mbid, langs):
     for a in rest:
         if m := choose(a, "labels", labels(a), other):
             out[a["id"]] = {"q": m[0], **m[1]}
-    print(f"\n[wiki] {len(out) - n} artistes sur {len(rest)} trouvés par le nom de leur élément")
+    print(f"\n[wiki] {len(out) - n} artists out of {len(rest)} found by the name of their item")
     (ROOT / "data" / "cache" / "wikidata-names.json").write_text(json.dumps(out, ensure_ascii=False, indent=0, sort_keys=True) + "\n", encoding="utf-8")
-    print(f"\n[wiki] {len(out)} artistes reliés par le titre de leur article")
+    print(f"\n[wiki] {len(out)} artists linked by the title of their article")
 
 
 FAMILY_SPARQL = """SELECT ?a ?p ?b WHERE { VALUES ?a { %s } VALUES ?p { wdt:P22 wdt:P25 wdt:P40 wdt:P3373 wdt:P1038 wdt:P26 } ?a ?p ?b }"""
 FAMILY_KINDS = {"P22": "parent", "P25": "parent", "P40": "child", "P3373": "sibling", "P1038": "relative", "P26": "spouse"}
-FAMILY_ORDER = ["parent", "sibling", "relative", "spouse"]  # un seul lien par paire : le premier
+FAMILY_ORDER = ["parent", "sibling", "relative", "spouse"]  # a single link per pair: the first one
 
 
 def family_pairs(rows, ids):
-    """Lignes Wikidata (élément, propriété, élément) -> [[artiste, artiste, lien]], triées, une par paire : « parent » (le
-    premier est le parent du second), « sibling », « relative » ou « spouse ». ids : {élément: identifiants des artistes}."""
+    """Wikidata rows (item, property, item) -> [[artist, artist, link]], sorted, one per pair: “parent” (the
+    first is the parent of the second), “sibling”, “relative” or “spouse”. ids: {item: ids of the artists}."""
     out = {}
     for a, p, b in rows:
         for x in ids.get(a, ()):
@@ -798,8 +797,8 @@ def family_pairs(rows, ids):
 
 
 def stage_family(artists):
-    """Liens de parenté entre deux artistes de la base (Wikidata : père, mère, enfant, frères et sœurs, autre parent,
-    conjoint ou ancien conjoint ; pas les compagnons). Une panne laisse l'ancien fichier intact."""
+    """Family ties between two artists of the database (Wikidata: father, mother, child, siblings, other relative,
+    spouse or former spouse; not partners). A failure leaves the old file intact."""
     cache = ROOT / "data" / "cache"
     mb, items, names = (json.loads((cache / f).read_text(encoding="utf-8")) for f in ("musicbrainz.json", "wikidata.json", "wikidata-names.json"))
     ids = {}
@@ -812,25 +811,25 @@ def stage_family(artists):
     for i in range(0, len(qs), 300):
         d = sparql(FAMILY_SPARQL % " ".join(f"wd:{q}" for q in qs[i:i + 300]))
         if d is None:
-            print("[family] Wikidata injoignable : liens inchangés")
+            print("[family] Wikidata cannot be reached: ties unchanged")
             return
         rows += [tuple(b[k]["value"].rsplit("/", 1)[1] for k in "apb") for b in d["results"]["bindings"]]
     pairs = family_pairs(rows, ids)
     write(cache / "family.json", json.dumps(pairs, ensure_ascii=False, indent=0) + "\n")
-    print(f"[family] {len(pairs)} liens de parenté, {len({i for p in pairs for i in p[:2]})} artistes")
+    print(f"[family] {len(pairs)} family ties, {len({i for p in pairs for i in p[:2]})} artists")
 
 
 STAGES = {"mb": stage_mb, "mbrg": stage_mbrg, "export": stage_export, "mbdisc": stage_mbdisc, "life": stage_life, "members": stage_members, "wiki": stage_wiki, "family": stage_family}
 
 def retry_empty():
-    """Retire du cache les recherches, listes de release groups et listes de membres vides : elles seront redemandées."""
+    """Removes from the cache the empty searches, release group lists and member lists: they will be asked again."""
     for name in ("mb_candidates.json", "mb_rgs.json", "mb_members.json"):
         d = jload(name, {})
         empty = [k for k, v in d.items() if v == []]
         for k in empty:
             del d[k]
         jsave(name, d)
-        print(f"[retry-empty] {name} : {len(empty)} entrées vides redemandées")
+        print(f"[retry-empty] {name}: {len(empty)} empty entries to be asked again")
 
 
 if __name__ == "__main__":
@@ -846,6 +845,6 @@ if __name__ == "__main__":
     stages = args or list(STAGES)
     unknown = [s for s in stages if s not in STAGES]
     if unknown:
-        sys.exit(f"étape inconnue : {', '.join(unknown)} (étapes : {', '.join(STAGES)})")
+        sys.exit(f"unknown stage: {', '.join(unknown)} (stages: {', '.join(STAGES)})")
     for s in stages:
         STAGES[s](arts)

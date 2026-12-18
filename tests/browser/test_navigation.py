@@ -218,7 +218,7 @@ class Navigation(PageTest):
     def test_unknown_id(self):
         # route to a missing id (internal navigation), including the names of Object's properties
         # (“constructor”…): neither an empty page nor a JavaScript error
-        for route in ("#/artist/inconnu", "#/subgenre/inconnu", "#/artist/constructor", "#/subgenre/toString", "#/family/__proto__", "#/artist/%E0", "#/rankingfoo", "#/ranking/x", "#/aboutxyz"):
+        for route in ("#/artist/unknown", "#/subgenre/unknown", "#/artist/constructor", "#/subgenre/toString", "#/family/__proto__", "#/artist/%E0", "#/rankingfoo", "#/ranking/x", "#/aboutxyz"):
             with self.subTest(route=route):
                 self.open("/?lang=fr")
                 self.js(f"go('{route}')")
@@ -245,7 +245,7 @@ class Navigation(PageTest):
 
     def test_missing_address_404(self):
         p = self.page
-        r = self.open("/artist/inconnu/?country=FR")
+        r = self.open("/artist/unknown/?country=FR")
         self.assertEqual(r.status, 404)
         # 404 page in the browser's language (fr-FR), without filters (neither the column nor the “Active filters” band)
         expect(p).to_have_title("Page introuvable - Musica Incognita")

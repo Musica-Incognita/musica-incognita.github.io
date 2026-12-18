@@ -1,7 +1,7 @@
-"""Articles Wikipédia des compositeurs (en, es, fr), par Wikidata : écrit data/classical/wikipedia.json, lu par classical.py.
-Une personne n'est retenue que si son année de naissance ou de mort dans Wikidata est celle des seeds (à 3 ans près, 30 pour une date « c ») ;
-les autres sont listées : à régler à la main dans MANUAL. Affiche aussi les dates des seeds qui diffèrent. Rapide (une vingtaine de requêtes).
-Construire le site avant (data/classical/db.json)."""
+"""Wikipedia articles of the composers (en, es, fr), through Wikidata: writes data/classical/wikipedia.json, read by classical.py.
+A person is kept only if their year of birth or death in Wikidata is that of the seeds (within 3 years, 30 for a “c” date);
+the others are listed: to be settled by hand in MANUAL. Also shows the dates of the seeds that differ. Fast (about twenty requests).
+Build the site first (data/classical/db.json)."""
 import json
 import time
 import urllib.parse
@@ -13,7 +13,7 @@ import build
 DATA = Path(__file__).resolve().parent.parent / "data/classical"
 OUT = DATA / "wikipedia.json"
 LANGS = ("en", "es", "fr")
-MANUAL = {}  # identifiant du site -> élément Wikidata, quand le nom seul ne suffit pas
+MANUAL = {}  # id on the site -> Wikidata item, when the name alone is not enough
 
 
 def get(host, **q):
@@ -27,7 +27,7 @@ def get(host, **q):
                 return d
         except OSError:
             pass
-    raise SystemExit(f"réseau : {host}")
+    raise SystemExit(f"network: {host}")
 
 
 def packs(l, n=50):
@@ -35,7 +35,7 @@ def packs(l, n=50):
 
 
 def by_title(names):
-    """Nom -> élément Wikidata de l'article anglais de ce titre."""
+    """Name -> Wikidata item of the English article with this title."""
     out = {}
     for p in packs(names):
         q = get("en.wikipedia.org", action="query", titles="|".join(p), redirects=1, prop="pageprops", ppprop="wikibase_item")["query"]
@@ -57,7 +57,7 @@ def entities(ids):
 
 
 def years(e, prop):
-    """Années d'une propriété de date, la valeur préférée seule s'il y en a une."""
+    """Years of a date property, the preferred value alone if there is one."""
     l = [c for c in e.get("claims", {}).get(prop, []) if c["mainsnak"].get("datavalue") and c["rank"] != "deprecated"]
     l = [c for c in l if c["rank"] == "preferred"] or l
     return [int(c["mainsnak"]["datavalue"]["value"]["time"][:5]) for c in l]
@@ -75,14 +75,14 @@ def main():
     pick = {c["id"]: MANUAL.get(c["id"]) or ids[c["name"]] for c in comp}
     ent = entities([x for x in pick.values() if x])
     bad = [c for c in comp if not (pick[c["id"]] and (c["id"] in MANUAL or same(c, ent[pick[c["id"]]])))]
-    for c in bad:  # homonyme ou autre graphie : recherche par nom, gardée seulement si les dates concordent
+    for c in bad:  # namesake or another spelling: search by name, kept only if the dates match
         pick[c["id"]] = None
         found = [x["id"] for x in get("www.wikidata.org", action="wbsearchentities", search=c["name"], language="en", limit=10)["search"]]
         if found:
             more = entities(found)
             ent |= more
             pick[c["id"]] = next((x for x in found if same(c, more[x])), None)
-        print("par recherche :", c["name"], c["born"], "->", pick[c["id"]], ent[pick[c["id"]]]["labels"].get("en", {}).get("value") if pick[c["id"]] else "INTROUVABLE")
+        print("by search:", c["name"], c["born"], "->", pick[c["id"]], ent[pick[c["id"]]]["labels"].get("en", {}).get("value") if pick[c["id"]] else "NOT FOUND")
     out = {}
     for c in comp:
         if not pick[c["id"]]:
@@ -92,9 +92,9 @@ def main():
         for k, prop in (("born", "P569"), ("died", "P570")):
             y = years(e, prop)
             if y and c.get(k) and c[k] not in y or y and not c.get(k):
-                print("date :", c["name"], k, c.get(k), "approximative" if c.get("bca" if k == "born" else "dca") else "", "| Wikidata", y)
+                print("date:", c["name"], k, c.get(k), "approximate" if c.get("bca" if k == "born" else "dca") else "", "| Wikidata", y)
         if len(out[c["id"]]) < 4:
-            print("langues :", c["name"], [l for l in LANGS if l not in out[c["id"]]], "manquent")
+            print("languages:", c["name"], [l for l in LANGS if l not in out[c["id"]]], "missing")
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=0, sort_keys=True) + "\n", "utf-8")
     print(f"{len(out)}/{len(comp)} -> data/classical/{OUT.name}")
 

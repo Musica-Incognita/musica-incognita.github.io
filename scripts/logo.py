@@ -1,13 +1,13 @@
-"""Logo de Musica Incognita : un disque vinyle gris anthracite dont l'étiquette est une roue chromatique (couleurs de l'ancien
-point coloré du titre). Écrit src/static/assets/logo.svg (un seul logo, clair et sombre) ; les icônes PNG : scripts/icons.py."""
+"""Logo of Musica Incognita: a charcoal grey vinyl record whose label is a colour wheel (colours of the former
+coloured dot of the title). Writes src/static/assets/logo.svg (a single logo, light and dark); the PNG icons: scripts/icons.py."""
 import math
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-COLORS = ["#ff4d6d", "#ffb020", "#2ec27e", "#2b8cf0", "#9b5cf6", "#ff4d6d"]  # couleurs de la roue
-C, R = 256, 252          # centre et rayon du disque (viewBox 512)
-LABEL, HOLE = 128, 13    # rayon de l'étiquette (roue chromatique) et du trou central
-STEPS = 120              # secteurs de la roue : assez pour un dégradé continu
+COLORS = ["#ff4d6d", "#ffb020", "#2ec27e", "#2b8cf0", "#9b5cf6", "#ff4d6d"]  # colours of the wheel
+C, R = 256, 252          # centre and radius of the disc (viewBox 512)
+LABEL, HOLE = 128, 13    # radius of the label (colour wheel) and of the centre hole
+STEPS = 120              # sectors of the wheel: enough for a continuous gradient
 
 
 def rgb(h):
@@ -27,10 +27,10 @@ def pt(r, ang):
 
 
 def build_svg():
-    """Texte du fichier logo.svg."""
+    """Text of the logo.svg file."""
     wedges = []
     for k in range(STEPS):
-        a0, a1 = 360 * k / STEPS, 360 * (k + 1) / STEPS + 0.6  # léger recouvrement : pas de joint visible
+        a0, a1 = 360 * k / STEPS, 360 * (k + 1) / STEPS + 0.6  # slight overlap: no visible seam
         wedges.append(f'<path d="M{C},{C}L{pt(LABEL, a0)}A{LABEL},{LABEL} 0 0 1 {pt(LABEL, a1)}Z" fill="{mix(k / STEPS)}" stroke="{mix(k / STEPS)}" stroke-width="1"/>')
 
     grooves = "".join(f'<circle cx="{C}" cy="{C}" r="{r}" fill="none" stroke="#fff" stroke-opacity="{0.05 + 0.04 * (i % 3 == 0):.2f}" stroke-width="1.6"/>'
@@ -57,7 +57,7 @@ def build_svg():
 def main():
     svg = build_svg()
     (ROOT / "src" / "static" / "assets" / "logo.svg").write_text(svg, encoding="utf-8")
-    print("src/static/assets/logo.svg", len(svg), "octets")
+    print("src/static/assets/logo.svg", len(svg), "bytes")
 
 
 if __name__ == "__main__":

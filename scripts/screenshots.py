@@ -1,11 +1,11 @@
 #!/usr/bin/env python3
-"""Refait les captures de la documentation : docs/design-system/screenshots/ et docs/screenshots/ (accueil des deux README,
-site classique pour docs/classical.md).
+"""Takes the screenshots of the documentation again: docs/design-system/screenshots/ and docs/screenshots/ (top of both READMEs,
+classical site for docs/classical.md).
 
-À lancer à chaque version majeure ou mineure, site construit (python3 scripts/make.py screenshots le construit d'abord).
-Pages, tailles et thèmes : liste CAPTURES, décrite dans docs/design-system/README.md. Le site est servi en local comme
-sur GitHub Pages (scripts/server.py) et ouvert dans le Chromium de Playwright (tests/browser/requirements.txt), en
-anglais sauf ?lang=. Une erreur JavaScript arrête tout."""
+To be run at each major or minor version, with the site built (python3 scripts/make.py screenshots builds it first).
+Pages, sizes and themes: SCREENSHOTS list, described in docs/design-system/README.md. The site is served locally as
+on GitHub Pages (scripts/server.py) and opened in Playwright's Chromium (tests/browser/requirements.txt), in
+English except with ?lang=. A JavaScript error stops everything."""
 import sys
 from pathlib import Path
 
@@ -19,8 +19,8 @@ HOME, GENRE, ARTIST, RANKING = "/", "/subgenre/british-invasion/", "/artist/the-
 CLA, CLASSICAL = "screenshots/classical-", "/classical/"
 REPERTOIRE, WORK = CLASSICAL + "repertoire/romantic-piano-trio/", CLASSICAL + "work/wolfgang-amadeus-mozart-requiem-in-d-minor/"
 
-# fichier (sous docs/), adresse, largeur, hauteur, thème, élément à cliquer avant la capture
-CAPTURES = [
+# file (under docs/), address, width, height, theme, element to click before the screenshot
+SCREENSHOTS = [
     (REF + "web-home.png", HOME, 1400, 1100, "light", None),
     (REF + "web-home-dark.png", HOME, 1400, 1100, "dark", None),
     (REF + "web-home-by-artists.png", HOME, 1400, 1100, "light", "#homeSort [data-v=artists]"),
@@ -39,7 +39,7 @@ CAPTURES = [
     (REF + "web-settings.png", HOME, 1400, 1000, "light", "#settings"),
     ("screenshots/home-en.png", "/?lang=en", 1400, 1100, "light", None),
     ("screenshots/home-fr.png", "/?lang=fr", 1400, 1100, "light", None),
-    # site classique : mêmes tailles, ordinateur et mobile
+    # classical site: same sizes, desktop and mobile
     (CLA + "home-en.png", CLASSICAL + "?lang=en", 1400, 1100, "light", None),
     (CLA + "home-fr.png", CLASSICAL + "?lang=fr", 1400, 1100, "light", None),
     (CLA + "home-dark.png", CLASSICAL, 1400, 1100, "dark", None),
@@ -57,11 +57,11 @@ CAPTURES = [
 
 def main():
     if not (ROOT / "_site" / "index.html").exists():
-        sys.exit("site non construit : python3 scripts/make.py screenshots")
+        sys.exit("site not built: python3 scripts/make.py screenshots")
     from playwright.sync_api import sync_playwright
     with served(ROOT / "_site") as base, sync_playwright() as pw:
         browser = pw.chromium.launch()
-        for name, path, w, h, theme, click in CAPTURES:
+        for name, path, w, h, theme, click in SCREENSHOTS:
             ctx = browser.new_context(viewport={"width": w, "height": h}, locale="en-US", color_scheme=theme,
                                       reduced_motion="reduce")
             page, errors = ctx.new_page(), []
@@ -71,14 +71,14 @@ def main():
             if click:
                 page.click(click)
             page.evaluate("document.fonts.ready")
-            page.wait_for_timeout(400)  # fin des transitions
+            page.wait_for_timeout(400)  # end of the transitions
             if errors or r.status != 200:
-                sys.exit(f"✗ {path} : code {r.status} {errors}")
+                sys.exit(f"✗ {path}: code {r.status} {errors}")
             page.screenshot(path=str(DOCS / name))
             ctx.close()
-            print(f"  docs/{name} : {path} ({w} × {h}, {'sombre' if theme == 'dark' else 'clair'})", flush=True)
+            print(f"  docs/{name}: {path} ({w} × {h}, {theme})", flush=True)
         browser.close()
-    print(f"{len(CAPTURES)} captures refaites : les regarder avant de les committer")
+    print(f"{len(SCREENSHOTS)} screenshots taken: look at them before committing them")
 
 
 if __name__ == "__main__":

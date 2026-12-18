@@ -1,18 +1,18 @@
 @echo off
-rem Lance Musica Incognita en local, comme sur GitHub Pages : construit le site, le sert sur http://127.0.0.1:8000/
-rem et ouvre le navigateur. Ctrl+C pour arreter.
-rem   serve.bat          port 8000 (ou double-clic)
-rem   serve.bat 8080     autre port
-rem Windows ; Python 3.10 ou plus récent requis (https://www.python.org/downloads/). Sous Linux et macOS : ./serve.sh
+rem Runs Musica Incognita locally, as on GitHub Pages: builds the site, serves it at http://127.0.0.1:8000/
+rem and opens the browser. Ctrl+C to stop.
+rem   serve.bat          port 8000 (or double-click)
+rem   serve.bat 8080     another port
+rem Windows; Python 3.10 or later required (https://www.python.org/downloads/). On Linux and macOS: ./serve.sh
 setlocal
 cd /d "%~dp0"
-rem textes et fichiers en UTF-8 (sinon l'encodage local de Windows)
+rem texts and files in UTF-8 (otherwise the local encoding of Windows)
 set PYTHONUTF8=1
 set PY=
 where py >nul 2>nul && set PY=py -3
 if not defined PY (where python >nul 2>nul && set PY=python)
 if not defined PY (
-  echo Python 3.10 ou plus recent introuvable : l'installer depuis https://www.python.org/downloads/ puis relancer serve.bat
+  echo Python 3.10 or later not found: install it from https://www.python.org/downloads/ then run serve.bat again
   pause
   exit /b 1
 )

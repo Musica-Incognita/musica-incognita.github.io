@@ -1,11 +1,11 @@
-"""Traduction des titres génériques (« Symphonie n° 3 », « Concerto pour violon en ré mineur », « … « Surnom » ») sans les écrire un à un.
-Un titre qui ne suit pas ces formes rend None : il lui faut une ligne dans data/classical/i18n/<langue>.json (ou same-titles.json)."""
+"""Translation of the generic titles (“Symphonie n° 3”, “Concerto pour violon en ré mineur”, “… « Nickname »”) without writing them one by one.
+A title that does not follow these forms gives None: it needs a line in data/classical/i18n/<language>.json (or same-titles.json)."""
 import json
 import re
 
 from common import ROOT
 
-# forme française -> (anglais, espagnol) ; en anglais, « en ut mineur » et le numéro suivent
+# French form -> (English, Spanish); in English, “in C minor” and the number follow
 FORMS = {
     "Symphonie": ("Symphony", "Sinfonía"),
     "Quatuor à cordes": ("String Quartet", "Cuarteto de cuerda"),
@@ -30,11 +30,11 @@ NOTES = {"ut": ("C", "do"), "ré": ("D", "re"), "mi": ("E", "mi"), "fa": ("F", "
 SHARPS = {"": ("", ""), " dièse": ("-sharp", " sostenido"), " bémol": ("-flat", " bemol")}
 MODES = {"majeur": ("major", "mayor"), "mineur": ("minor", "menor")}
 TITLE = re.compile(r"(?P<form>.+?)(?: n° (?P<n>\d+))?(?: en (?P<note>ut|ré|mi|fa|sol|la|si)(?P<alt> dièse| bémol)? (?P<mode>majeur|mineur))?(?: « (?P<nick>.+) »)?")
-NICKNAMES = json.loads((ROOT / "data/classical/i18n/nicknames.json").read_text("utf-8"))  # surnom français -> [anglais, espagnol]
+NICKNAMES = json.loads((ROOT / "data/classical/i18n/nicknames.json").read_text("utf-8"))  # French nickname -> [English, Spanish]
 
 
 def translate(title, lang):
-    """Titre français -> titre dans la langue, ou None si la forme ou le surnom est inconnu."""
+    """French title -> title in the language, or None if the form or the nickname is unknown."""
     m, i = TITLE.fullmatch(title), {"en": 0, "es": 1}.get(lang)
     if i is None or not m or m["form"] not in FORMS or (m["nick"] and m["nick"] not in NICKNAMES):
         return None

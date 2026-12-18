@@ -1,9 +1,9 @@
-"""Construction commune aux deux sites (principal, et classique sous /classical/) : un seul gabarit, src/index.html, une seule
-feuille de style, src/style.css, et une seule application, src/app.js, complétée par les pages de chaque site (src/main.js ou
-src/classical.js). write_site() écrit un site ; build.py l'appelle pour les deux, avec leurs données et leurs pages.
+"""Build shared by both sites (main, and classical under /classical/): a single template, src/index.html, a single
+style sheet, src/style.css, and a single application, src/app.js, completed by the pages of each site (src/main.js or
+src/classical.js). write_site() writes one site; build.py calls it for both, with their data and their pages.
 
-is_classical choisit le site (isClassical dans le code JavaScript). Les différences de style passent par la classe « classical » de
-<html> (variables CSS redéfinies dans src/style.css) ; un passage propre à un seul site est balisé, et pick() le retire pour l'autre :
+is_classical chooses the site (isClassical in the JavaScript code). The differences in style go through the “classical” class of
+<html> (CSS variables redefined in src/style.css); a passage for a single site is marked, and pick() removes it for the other:
     <!--[main]-->…<!--[/main]-->   <!--[classical]-->…<!--[/classical]-->   (HTML)
     /*[main]*/…/*[/main]*/                                                   (CSS)"""
 import hashlib
@@ -14,18 +14,18 @@ import shutil
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE = ROOT / "_site"  # sites construits, hors git : le principal, et le classique dans _site/classical/
+SITE = ROOT / "_site"  # built sites, outside git: the main one, and the classical one in _site/classical/
 SITE_URL = "https://musica-incognita.github.io"
-# Langues : une par fichier src/i18n/<code>.json (textes de l'interface, par clé ; "_lang" : nom et locale) ; les noms des données
-# sont dans data/i18n/<code>.json, sauf pour la langue des seeds.
-DEFAULT_LANG = "en"  # langue par défaut : aperçus des liens, textes écrits dans les pages, clés manquantes ailleurs
-DATA_LANG = "fr"     # langue des seeds (données) : pas de data/i18n/fr.json
+# Languages: one per src/i18n/<code>.json file (texts of the interface, by key; "_lang": name and locale); the names of the data
+# are in data/i18n/<code>.json, except for the language of the seeds.
+DEFAULT_LANG = "en"  # default language: link previews, texts written in the pages, keys missing elsewhere
+DATA_LANG = "fr"     # language of the seeds (data): no data/i18n/fr.json
 SRC = ROOT / "src"
 
 
 def ui_languages(is_classical=False):
-    """{code: {"_lang": {name, locale}, clé: texte}} pour chaque src/i18n/<code>.json, langue par défaut en tête ; site classique :
-    ces mêmes textes, complétés ou remplacés par les siens (src/i18n/classical/<code>.json)."""
+    """{code: {"_lang": {name, locale}, key: text}} for each src/i18n/<code>.json, default language first; classical site:
+    these same texts, completed or replaced by its own (src/i18n/classical/<code>.json)."""
     langs = {f.stem: json.loads(f.read_text(encoding="utf-8")) for f in sorted((SRC / "i18n").glob("*.json"))}
     assert DEFAULT_LANG in langs and DATA_LANG in langs, sorted(langs)
     if is_classical:
@@ -34,11 +34,11 @@ def ui_languages(is_classical=False):
 
 
 def pick(text, is_classical):
-    """Texte d'un des deux sites : passages de l'autre retirés, balises aussi (avec leur ligne, si elles y sont seules)."""
+    """Text of one of the two sites: passages of the other removed, markers too (with their line, if they are alone on it)."""
     own, other = ("classical", "main") if is_classical else ("main", "classical")
     mark = lambda name: rf"(?:<!--\[{name}\]-->|/\*\[{name}\]\*/)"
     for name in (own, other):
-        assert len(re.findall(mark(name), text)) == len(re.findall(mark("/" + name), text)), f"balise [{name}] non refermée"
+        assert len(re.findall(mark(name), text)) == len(re.findall(mark("/" + name), text)), f"marker [{name}] not closed"
     text = re.sub(rf"(?ms)^[ \t]*{mark(other)}\n.*?^[ \t]*{mark('/' + other)}\n", "", text)
     text = re.sub(rf"(?s){mark(other)}.*?{mark('/' + other)}", "", text)
     text = re.sub(rf"(?m)^[ \t]*{mark('/?' + own)}\n", "", text)
@@ -47,32 +47,32 @@ def pick(text, is_classical):
 
 
 def style(is_classical):
-    """Feuille de style commune (src/style.css), pour un des deux sites."""
+    """Shared style sheet (src/style.css), for one of the two sites."""
     return pick((SRC / "style.css").read_text(encoding="utf-8"), is_classical)
 
 
 def script(is_classical):
-    """Code d'un des deux sites : application commune (src/app.js), pages du site, puis démarrage."""
+    """Code of one of the two sites: shared application (src/app.js), pages of the site, then start-up."""
     read = lambda name: (SRC / name).read_text(encoding="utf-8")
     return read("app.js") + "\n" + read("classical.js" if is_classical else "main.js") + "\nstart();\n"
 
 
 def world_url():
-    """Adresse du fond de la carte, le même pour les deux sites : chargé à la première visite de /map/, appelé avec ?v=<empreinte>."""
+    """Address of the map background, the same for both sites: loaded on the first visit to /map/, called with ?v=<hash>."""
     return f"/assets/world.js?v={hashlib.sha1((SRC / 'static/assets/world.js').read_bytes()).hexdigest()[:8]}"
 
 
 def fill_i18n(page, ui):
-    """Textes fixes d'une page écrits dans une langue (celle par défaut) : contenu des éléments data-i18n="clé" et
-    attributs data-i18n-placeholder / -title / -aria-label="clé" ; la page s'affiche ainsi traduite avant le JavaScript."""
+    """Fixed texts of a page written in one language (the default one): content of the data-i18n="key" elements and
+    data-i18n-placeholder / -title / -aria-label="key" attributes; the page is thus shown translated before the JavaScript."""
     page = re.sub(r'(data-i18n="([\w.]+)"[^>]*>)[^<]*', lambda m: m.group(1) + html.escape(ui[m.group(2)], quote=False), page)
     return re.sub(r'data-i18n-(placeholder|title|aria-label)="([\w.]+)"',
                   lambda m: f'{m.group(0)} {m.group(1)}="{html.escape(ui[m.group(2)], quote=True)}"', page)
 
 
 def template(is_classical, ui, lang, locales, css, boot):
-    """Gabarit d'un site, sans ce qui change d'une page à l'autre. ui : textes de la langue par défaut (lang) ; locales : {code:
-    locale} de chaque langue ; css : adresse de la feuille de style ; boot : configuration du démarrage (MI_BOOT), complétée ici."""
+    """Template of a site, without what changes from one page to the next. ui: texts of the default language (lang); locales: {code:
+    locale} of each language; css: address of the style sheet; boot: start-up configuration (MI_BOOT), completed here."""
     boot = {"classical": is_classical, "base": "/classical" if is_classical else "", "world": world_url(), **boot}
     tpl = fill_i18n(pick((SRC / "index.html").read_text(encoding="utf-8"), is_classical), ui)
     og = lambda c: locales[c].replace("-", "_")
@@ -86,7 +86,7 @@ def template(is_classical, ui, lang, locales, css, boot):
 
 
 def fill_page(tpl, title, og, desc, url, img):
-    """Une page : titre de l'onglet, titre d'aperçu, description, adresse complète, image d'aperçu (adresse, texte)."""
+    """A page: tab title, preview title, description, full address, preview image (address, text)."""
     for mark, val in (("__TITLE__", title), ("__OGTITLE__", og), ("__DESC__", desc), ("__URL__", url), ("__IMAGE__", img[0]), ("__IMAGEALT__", img[1])):
         tpl = tpl.replace(mark, html.escape(val, quote=True))
     assert not re.search(r"__[A-Z]+__", tpl), title
@@ -94,24 +94,24 @@ def fill_page(tpl, title, og, desc, url, img):
 
 
 def fill_404(tpl, title, og, desc, img):
-    """Page 404 : même gabarit (en-tête complet) ; l'application affiche « Page introuvable » (notFound()), la classe p404 retire la
-    colonne des filtres dès l'affichage. Ni adresse canonique ni og:url : elle sert partout."""
+    """404 page: same template (full header); the application shows “Page not found” (notFound()), the p404 class removes the
+    filter column from the first display. Neither a canonical address nor og:url: it is used everywhere."""
     page = fill_page(re.sub(r'<(?:link rel="canonical"|meta property="og:url")[^>]*>\n', "", tpl), title, og, desc, "", img)
     assert page.count("<body>") == 1
     return page.replace("<body>", '<body class="p404">')
 
 
 def write_site(is_classical, db, packs, pages, version):
-    """Un des deux sites, dans _site/ ou _site/classical/ ; renvoie {fichier d'assets: empreinte}.
-    - src/static/ copié tel quel (polices, logo, icônes, manifeste, images d'aperçu), avec src/static/classical/ : le site principal
-      s'écrit donc en premier ;
-    - assets/app.css, assets/app.js (tirés de src/) et assets/db.js (db, window.MI_DB), appelés avec ?v=<empreinte> pour que le
-      navigateur et GitHub Pages servent tout de suite la nouvelle version ;
-    - une langue = assets/i18n/<code>.js : textes de l'interface (clés manquantes prises dans la langue par défaut) et packs[code]
-      (noms des données) ;
-    - pages : [{route, title, og, desc, img}], l'accueil en tête ; une page par adresse : index.html à la racine et <route>/index.html
-      (/artist/the-beatles/index.html…), toutes tirées du gabarit src/index.html (chemins absolus : le site est servi en http,
-      jamais en file://) ; 404.html (même gabarit)."""
+    """One of the two sites, in _site/ or _site/classical/; returns {assets file: hash}.
+    - src/static/ copied as is (fonts, logo, icons, manifest, preview images), with src/static/classical/: the main site
+      is therefore written first;
+    - assets/app.css, assets/app.js (taken from src/) and assets/db.js (db, window.MI_DB), called with ?v=<hash> so that the
+      browser and GitHub Pages serve the new version straight away;
+    - one language = assets/i18n/<code>.js: texts of the interface (missing keys taken from the default language) and packs[code]
+      (names of the data);
+    - pages: [{route, title, og, desc, img}], the home page first; one page per address: index.html at the root and <route>/index.html
+      (/artist/the-beatles/index.html…), all made from the template src/index.html (absolute paths: the site is served over http,
+      never as file://); 404.html (same template)."""
     base = "/classical" if is_classical else ""
     dest = SITE / "classical" if is_classical else SITE
     if not is_classical:
@@ -133,7 +133,7 @@ def write_site(is_classical, db, packs, pages, version):
             "db": asset("db.js"), "app": asset("app.js")}
     tpl = template(is_classical, ui[DEFAULT_LANG], DEFAULT_LANG, {c: d["_lang"]["locale"] for c, d in langs.items()}, asset("app.css"), boot)
     for p in pages:
-        path = p["route"][1:].strip("/")  # "" pour l'accueil, "artist/the-beatles"…
+        path = p["route"][1:].strip("/")  # "" for the home page, "artist/the-beatles"…
         url = f"{SITE_URL}{base}/{path + '/' if path else ''}"
         (dest / path).mkdir(parents=True, exist_ok=True)
         (dest / path / "index.html").write_text(fill_page(tpl, p["title"], p["og"], p["desc"], url, p["img"]), encoding="utf-8")

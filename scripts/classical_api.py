@@ -1,14 +1,14 @@
-"""API statique du site classique, servie sous /classical/api/ : même principe que celle du site principal (api.py), écrite à chaque
-construction par build.py.
+"""Static API of the classical site, served under /classical/api/: same principle as that of the main site (api.py), written at each
+build by build.py.
 
-  index.json               version, licence, chiffres, listes de tout ce qui a son fichier
-  families/<id>.json       une formation et ses répertoires
-  repertoires/<id>.json    un répertoire et ses œuvres
-  works/<id>.json          une œuvre, ses enregistrements et ses versions
-  composers/<id>.json      un compositeur et ses œuvres
-  performers/<id>.json     un interprète et ses enregistrements
+  index.json               version, licence, figures, lists of everything that has its own file
+  families/<id>.json       an ensemble and its repertoires
+  repertoires/<id>.json    a repertoire and its works
+  works/<id>.json          a work, its recordings and its versions
+  composers/<id>.json      a composer and their works
+  performers/<id>.json     a performer and their recordings
 
-Format décrit dans docs/classical-api.md ; toute modification du format incrémente VERSION."""
+Format described in docs/classical-api.md; any change to the format increments VERSION."""
 import re
 from urllib.parse import quote
 
@@ -18,7 +18,7 @@ VERSION = 1
 
 
 def build_api(db, i18n, site_url):
-    """{chemin relatif à /api/ : objet JSON}. i18n : {langue: données traduites}, le français étant celui des seeds."""
+    """{path relative to /api/: JSON object}. i18n: {language: translated data}, French being that of the seeds."""
     fam, rep, work, comp, perf = ({x["id"]: x for x in db[k]} for k in ("families", "repertoires", "works", "composers", "performers"))
     multi = lambda src, get: {**{c: get(d) or src for c, d in i18n.items()}, "fr": src}
     ref = lambda kind, i: f"{kind}/{i}.json"

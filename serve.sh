@@ -1,12 +1,12 @@
 #!/bin/sh
-# Lance Musica Incognita en local, comme sur GitHub Pages : construit le site, le sert sur http://127.0.0.1:8000/ et
-# ouvre le navigateur. Ctrl+C pour arrêter.
+# Runs Musica Incognita locally, as on GitHub Pages: builds the site, serves it at http://127.0.0.1:8000/ and
+# opens the browser. Ctrl+C to stop.
 #   ./serve.sh          port 8000
-#   ./serve.sh 8080     autre port
-# Linux et macOS ; Python 3.10 ou plus récent requis. Sous Windows : serve.bat.
+#   ./serve.sh 8080     another port
+# Linux and macOS; Python 3.10 or later required. On Windows: serve.bat.
 cd "$(dirname "$0")" || exit 1
 if ! command -v python3 >/dev/null 2>&1; then
-  echo "Python 3.10 ou plus récent introuvable : l'installer (paquet python3), puis relancer ./serve.sh" >&2
+  echo "Python 3.10 or later not found: install it (python3 package), then run ./serve.sh again" >&2
   exit 1
 fi
 exec python3 scripts/make.py serve --open "$@"

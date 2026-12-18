@@ -12,20 +12,20 @@ import chrome  # noqa: E402
 
 
 class Profile(unittest.TestCase):
-    def launch(self, effet):
-        vus = []
+    def launch(self, effect):
+        seen = []
 
         def fake(cmd, **kw):
-            profil = Path(next(a for a in cmd if a.startswith("--user-data-dir=")).split("=", 1)[1])
-            (profil / "Default").mkdir()  # like Chromium, which writes to it
-            vus.append(profil)
-            return effet(cmd)
+            profile = Path(next(a for a in cmd if a.startswith("--user-data-dir=")).split("=", 1)[1])
+            (profile / "Default").mkdir()  # like Chromium, which writes to it
+            seen.append(profile)
+            return effect(cmd)
         with mock.patch.object(subprocess, "run", fake):
             try:
                 chrome.run("--dump-dom", "about:blank")
             except subprocess.CalledProcessError:
                 pass
-        return vus[0]
+        return seen[0]
 
     def test_profile_deleted_after_use(self):
         self.assertFalse(self.launch(lambda cmd: subprocess.CompletedProcess(cmd, 0)).exists())

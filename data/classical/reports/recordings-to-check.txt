@@ -1,6 +1,6 @@
-# Enregistrements comparés à MusicBrainz le 2026-12-18 : 858, dont 467 à l'année confirmée (non listés)
+# Recordings compared with MusicBrainz on 2026-12-18: 858, of which 467 with the year confirmed (not listed)
 
-## Introuvables : existence et année à confirmer (20)
+## Not found: existence and year to be confirmed (20)
 Fazıl Say | Symphonie n° 1 « Istanbul » | Gürer Aykal, Borusan Istanbul Philharmonic Orchestra | Naïve | 2012 |  | 
 Erik Satie | Parade | Antal Doráti, London Symphony Orchestra | Mercury | 1966 |  | 
 Georg Philipp Telemann | Concerto pour alto en sol majeur | Stephen Shingles, Neville Marriner, Academy of St Martin in the Fields | Argo | 1976 |  | 
@@ -22,7 +22,7 @@ Léonin | Magnus liber organi | Red Byrd, Cappella Amsterdam | Hyperion | 1997 |
 Gregorio Allegri | Miserere | Massimo Palombella, Cappella Musicale Pontificia Sistina | Deutsche Grammophon | 2015 |  | 
 Gabriel Fauré | Requiem | John Rutter, Cambridge Singers, City of London Sinfonia | Collegium | 1984 |  | 
 
-## Interprète trouvé avec ce compositeur, mais pas ce titre (souvent un coffret ou un récital) (61)
+## Performer found with this composer, but not this title (often a box set or a recital) (61)
 Augusta Holmès | Irlande | Samuel Friedmann, Staatsphilharmonie Rheinland-Pfalz | Marco Polo | 1994 |  | Orchestral Works
 Antonín Dvořák | La Sorcière de midi | Charles Mackerras, Czech Philharmonic | Supraphon | 2010 | 1983 1988 1989 1994 1995 | MACKERRAS at the Edinburgh Festival: Shostakovich, Scriabin, Dvorák
 Claude Debussy | La Mer | Herbert von Karajan, Berliner Philharmoniker | Deutsche Grammophon | 1964 | 1979 1982 1983 1986 1987 | Berlioz, Franck, Debussy, Ravel, Tchaikovsky, Dvořák, Bartók (1970-198
@@ -85,7 +85,7 @@ Michael Haydn | Requiem en ut mineur | Ivor Bolton, Mozarteumorchester Salzburg 
 Krzysztof Penderecki | Passion selon saint Luc | Henryk Czyż, Kölner Rundfunk-Sinfonie-Orchester | Harmonia Mundi | 1967 | 1989 | Volume Five: Polskie Requiem/Polish Requiem; Dies Irae
 Arvo Pärt | Passio | Paul Hillier, The Hilliard Ensemble | ECM | 1988 | 1996 2000 2003 2005 2006 | Essential Choral Works
 
-## Parution trouvée, mais jamais avec l'année du seed (souvent une réédition : MusicBrainz connaît mal les disques d'avant le CD) (310)
+## Release found, but never with the year of the seed (often a reissue: MusicBrainz knows little about records from before the CD) (310)
 Johann Sebastian Bach | Suites pour orchestre | Trevor Pinnock, The English Concert | Archiv Produktion | 1979 | 1988 1989 1991 1995 1999 | Obras Para Clave
 Johann Baptist Vanhal | Symphonie en sol mineur | Concerto Köln | Teldec | 1996 |  | 5 Symphonies
 Wolfgang Amadeus Mozart | Symphonie n° 41 « Jupiter » | Karl Böhm, Berliner Philharmoniker | Deutsche Grammophon | 1962 | 1968 1979 1984 1985 1987 | Mozart: Symphonies Nos. 29 & 35 and Piano Concerto No. 19 (Live)

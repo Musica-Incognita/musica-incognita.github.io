@@ -1,6 +1,6 @@
-"""Vérifie les enregistrements des seeds auprès de MusicBrainz : existence (interprète + compositeur + titre) et année.
-Lent (une requête par seconde environ), à relancer sans risque : réponses en cache dans data/classical/cache/raw/recordings.json.
-Écrit data/classical/reports/recordings-to-check.txt : rien n'est corrigé tout seul. Construire le site avant (data/classical/db.json)."""
+"""Checks the recordings of the seeds against MusicBrainz: existence (performer + composer + title) and year.
+Slow (about one request per second), can be run again without risk: answers cached in data/classical/cache/raw/recordings.json.
+Writes data/classical/reports/recordings-to-check.txt: nothing is corrected by itself. Build the site first (data/classical/db.json)."""
 import json
 import re
 import time
@@ -26,7 +26,7 @@ def norm(s):
 
 
 def search(q, cache):
-    """Parutions [date, titre, artistes] ; None si le réseau échoue (jamais mis en cache)."""
+    """Releases [date, title, artists]; None if the network fails (never cached)."""
     if q in cache:
         return cache[q]
     url = "https://musicbrainz.org/ws/2/release/?" + urllib.parse.urlencode({"query": q, "fmt": "json", "limit": 100})
@@ -39,12 +39,12 @@ def search(q, cache):
             write(CACHE, json.dumps(cache, ensure_ascii=False))
             return cache[q]
         except (urllib.error.URLError, TimeoutError, ConnectionError, json.JSONDecodeError):
-            time.sleep(1)  # 503 fréquents (service chargé) : on redemande, toujours à plus d'une seconde d'écart
+            time.sleep(1)  # 503 is frequent (busy service): ask again, always more than a second apart
     return None
 
 
 def words(titles):
-    """Mots du titre assez longs pour reconnaître une parution, réduits à leur racine (« symphonie », « symphony » -> « symph »)."""
+    """Words of the title long enough to recognise a release, reduced to their root (“symphonie”, “symphony” -> “symph”)."""
     w = {x for t in titles for x in re.findall(r"[a-z]{4,}", norm(t)) if x not in STOP}
     return {x[:5] for x in w} | ({"trio"} if any("trio" in norm(t) for t in titles) else set())
 
@@ -53,18 +53,18 @@ def check(w, r, comp, names, titles, cache):
     last, lead = comp["short"].split()[-1], names[0]
     found = search(f'artist:"{lead}" AND (artist:"{last}" OR release:"{last}")', cache)
     if found is None:
-        return "réseau", [], ""
+        return "network", [], ""
     key = words(titles)
     hit = [x for x in found if any(k in norm(x[1]) for k in key)]
     if not hit:
         more = search(f'artist:"{lead}" AND release:({" OR ".join(sorted({x for t in titles for x in re.findall(r"[a-z]{4,}", norm(t)) if x not in STOP}) or [last])})', cache)
         if more is None:
-            return "réseau", [], ""
+            return "network", [], ""
         hit = [x for x in more if any(k in norm(x[1]) for k in key) and (norm(last) in norm(x[1] + x[2]) or len(key) > 1)]
     years = sorted({x[0][:4] for x in hit if x[0]})
     if hit:
-        return "exact" if str(r["y"]) in years else "année", years[:5], hit[0][1]
-    return ("compositeur" if found else "absent"), sorted({x[0][:4] for x in found if x[0]})[:5], found[0][1] if found else ""
+        return "exact" if str(r["y"]) in years else "year", years[:5], hit[0][1]
+    return ("composer" if found else "missing"), sorted({x[0][:4] for x in found if x[0]})[:5], found[0][1] if found else ""
 
 
 def main():
@@ -81,9 +81,9 @@ def main():
             out.setdefault(st, []).append(" | ".join([comp[w["composer"]]["name"], w["title"], ", ".join(perf[p] for p in r["p"]), r["l"], str(r["y"]), " ".join(years), title[:70]]))
             n += 1
             print(n, st, out[st][-1], flush=True)
-    heads = {"absent": "Introuvables : existence et année à confirmer", "compositeur": "Interprète trouvé avec ce compositeur, mais pas ce titre (souvent un coffret ou un récital)",
-             "année": "Parution trouvée, mais jamais avec l'année du seed (souvent une réédition : MusicBrainz connaît mal les disques d'avant le CD)", "réseau": "Non vérifiés : réseau"}
-    text = [f"# Enregistrements comparés à MusicBrainz le {date.today()} : {n}, dont {len(out.get('exact', []))} à l'année confirmée (non listés)"]
+    heads = {"missing": "Not found: existence and year to be confirmed", "composer": "Performer found with this composer, but not this title (often a box set or a recital)",
+             "year": "Release found, but never with the year of the seed (often a reissue: MusicBrainz knows little about records from before the CD)", "network": "Not checked: network"}
+    text = [f"# Recordings compared with MusicBrainz on {date.today()}: {n}, of which {len(out.get('exact', []))} with the year confirmed (not listed)"]
     for k, h in heads.items():
         if out.get(k):
             text += ["", f"## {h} ({len(out[k])})", *out[k]]

@@ -1,9 +1,9 @@
-"""Palmarès de la critique, lus sur Wikipédia (API, une requête toutes les 5 s, cache dans data/classical/cache/raw/, pas dans git).
+"""Critics' awards, read on Wikipedia (API, one request every 5 s, cache in data/classical/cache/raw/, not in git).
 
-    python3 scripts/classical_awards.py    # télécharge ce qui manque, écrit data/classical/cache/awards.json : [[prix, année, texte], …]
+    python3 scripts/classical_awards.py    # downloads what is missing, writes data/classical/cache/awards.json: [[award, year, text], …]
 
-Le texte d'une entrée contient œuvre, compositeur, interprètes et label, dans un ordre qui dépend de la page. Les sites de
-Gramophone et de la BBC refusent les robots : on ne les lit pas."""
+The text of an entry contains work, composer, performers and label, in an order that depends on the page. The sites of
+Gramophone and the BBC refuse robots: they are not read."""
 import json
 import re
 import time
@@ -33,12 +33,12 @@ def fetch(lang, title):
                 r = json.load(urllib.request.urlopen(urllib.request.Request(f"https://{lang}.wikipedia.org/w/api.php?{q}", headers={"User-Agent": build.USER_AGENT}), timeout=30))
                 if "parse" in r:
                     break
-                why = r.get("error", {}).get("info", "réponse sans texte")  # erreur de l'API, rendue avec un code 200
+                why = r.get("error", {}).get("info", "answer without text")  # API error, returned with a 200 code
             except OSError as e:
                 why = e
             time.sleep(wait)
         else:
-            raise SystemExit(f"Wikipédia, {title} : {why}")  # rien en cache : redemandé la prochaine fois
+            raise SystemExit(f"Wikipedia, {title}: {why}")  # nothing cached: asked again next time
         f.write_text(r["parse"]["wikitext"], "utf-8")
         time.sleep(5)
     return f.read_text("utf-8")
@@ -53,7 +53,7 @@ def plain(t):
 
 
 def gramophone(text):
-    """Tableaux par tranches d'années : une colonne par année, une case par lauréat."""
+    """Tables by groups of years: one column per year, one cell per winner."""
     for table in re.findall(r"(?ms)^\{\|.*?^\|\}", text):
         rows = re.split(r"(?m)^\|-.*$", table)
         years = [int(y) for r in rows[:2] for y in re.findall(r"!\s*((?:19|20)\d\d)\b", r)]
@@ -66,7 +66,7 @@ def gramophone(text):
 
 
 def grammy(text):
-    """Une ligne par année : les deux premières cases sont le lauréat et l'œuvre ; les nommés sont ignorés."""
+    """One row per year: the first two cells are the winner and the work; the nominees are ignored."""
     for r in re.split(r"(?m)^\|-.*$", text):
         y = re.search(r"Grammy Awards[^|\]]*\|\s*(\d{4})", r) or re.search(r"(?m)^!.*?\b((?:19|20)\d\d)\b", r)
         cells = re.split(r"\n\|(?![-}])|\|\|", r)[1:3]
@@ -89,11 +89,11 @@ if __name__ == "__main__":
     RAW.mkdir(parents=True, exist_ok=True)
     out = []
     for p, l, t in PAGES:
-        if p == "registry":  # tous genres confondus : lu à la main, pas rapproché automatiquement
+        if p == "registry":  # all genres together: read by hand, not matched automatically
             continue
         got = [(p, y, c) for y, c in {"gramophone": gramophone, "grammy": grammy}.get(p, bullets)(fetch(l, t))]
         print(f"{p:11}{len(got):5}  {t}")
         out += got
     out = sorted(set(out), key=lambda x: (x[0], x[1], x[2]))
     (DATA / "cache/awards.json").write_text(json.dumps(out, ensure_ascii=False, indent=0), "utf-8")
-    print(len(out), "entrées -> data/classical/cache/awards.json")
+    print(len(out), "entries -> data/classical/cache/awards.json")

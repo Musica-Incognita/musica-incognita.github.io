@@ -157,7 +157,7 @@ class ArtistChoice(unittest.TestCase):
         self.assertEqual(self.choose([self.c("okla", 65, "US"), self.c("rancid", 88, area="Berkeley")], "US"), "rancid")
 
     def test_country_decides_between_close_scores(self):
-        self.assertEqual(self.choose([self.c("autre", 70, area="Paris"), self.c("local", 66, "GB")]), "local")
+        self.assertEqual(self.choose([self.c("other", 70, area="Paris"), self.c("local", 66, "GB")]), "local")
 
     def test_foreigner_without_album_is_a_namesake(self):
         self.assertEqual(self.choose([self.c("ailleurs", 95, "US"), self.c("ici", 60, "GB")]), "ici")
@@ -189,10 +189,10 @@ class ImposedId(unittest.TestCase):
     def test_mb_stage_fetches_the_imposed_id(self):
         saved = {}
         cand = {"bravo": [ArtistChoice.c("ar", 58, area="Buenos Aires")]}
-        fiche = {"id": "ru", "name": "Браво", "country": "RU", "type": "Group", "life-span": {"begin": "1983-03-18"}}
+        page = {"id": "ru", "name": "Браво", "country": "RU", "type": "Group", "life-span": {"begin": "1983-03-18"}}
         with mock.patch.object(enrich, "jload", return_value=cand), \
              mock.patch.object(enrich, "jsave", side_effect=lambda n, o: saved.update(json.loads(json.dumps(o)))), \
-             mock.patch.object(enrich, "get", return_value=fiche) as get:
+             mock.patch.object(enrich, "get", return_value=page) as get:
             enrich.stage_mb({"bravo": {"id": "bravo", "name": "Bravo", "country": "RU", "pin": "ru"}})
         get.assert_called_once()
         self.assertIn("/artist/ru?", get.call_args[0][0])

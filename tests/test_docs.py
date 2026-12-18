@@ -43,7 +43,7 @@ class TwoLanguages(unittest.TestCase):
             for p, other in (pair, pair[::-1]):
                 self.assertTrue(p.exists(), f"{p.relative_to(ROOT)} is missing")
                 link = Path(os.path.relpath(other, p.parent)).as_posix()
-                self.assertIn(f"]({link})", p.read_text(encoding="utf-8"), f"{p.relative_to(ROOT)} : lien vers l'autre langue")
+                self.assertIn(f"]({link})", p.read_text(encoding="utf-8"), f"{p.relative_to(ROOT)}: link to the other language")
         # no French document without an English version, nor kept outside docs/fr/
         self.assertEqual(sorted({p for p in DOCS if p.name not in SINGLE} - {p for pair in PAIRS for p in pair}), [])
 

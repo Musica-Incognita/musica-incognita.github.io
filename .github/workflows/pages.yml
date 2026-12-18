@@ -1,14 +1,14 @@
-# Construit le site (scripts/build.py -> _site/), le vérifie (contrôles statiques, tests unitaires, tests d'interface
-# Playwright) et le publie sur GitHub Pages à chaque push sur main. Un contrôle ou un test en échec bloque la publication.
-# Réglage nécessaire une fois : Settings → Pages → Build and deployment → Source : « GitHub Actions ».
-name: Publication GitHub Pages
+# Builds the site (scripts/build.py -> _site/), checks it (static checks, unit tests, Playwright interface
+# tests) and publishes it on GitHub Pages at each push to main. A check or a test that fails blocks the publication.
+# Setting needed once: Settings → Pages → Build and deployment → Source: “GitHub Actions”.
+name: GitHub Pages publication
 
 on:
   push:
     branches: [main]
   workflow_dispatch:
 
-# lecture seule par défaut ; seul le job de publication reçoit les droits de déploiement
+# read-only by default; only the publication job gets the deployment rights
 permissions:
   contents: read
 
@@ -21,23 +21,23 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
-      # actions épinglées par empreinte de commit (étiquette en commentaire), toutes sur Node 24
+      # actions pinned by commit hash (label in a comment), all on Node 24
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
-          fetch-depth: 0  # historique complet : date de mise à jour des données (data_date() dans build.py)
+          fetch-depth: 0  # full history: date of the last change to the data (data_date() in build.py)
           persist-credentials: false
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0  # v7.1.0
         with:
           python-version: "3.12"
-      - name: Construction du site
+      - name: Build the site
         run: python3 scripts/build.py
-      - name: Contrôles statiques et fichiers
+      - name: Static checks and files
         run: python3 scripts/check.py --static --no-build
-      - name: Installation de Playwright (Chromium sans affichage)
+      - name: Install Playwright (headless Chromium)
         run: |
           python3 -m pip install -r tests/browser/requirements.txt
           python3 -m playwright install --with-deps --only-shell chromium
-      - name: Tests d'interface des deux sites (navigation, filtres, recherche, mobile)
+      - name: Interface tests of both sites (navigation, filters, search, mobile)
         run: python3 -m unittest discover -s tests/browser -v
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9  # v5.0.0
         with:
