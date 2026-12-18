@@ -275,6 +275,17 @@ class App(Base):
         p.evaluate("() => { const c = window.clearTimeout; window.cleared = []; window.clearTimeout = i => { cleared.push(i); c(i); }; document.querySelector('#pass').hidden = false; passEnd(); }")
         self.assertTrue(p.evaluate("!!MI_PASS && cleared.includes(MI_PASS)"))
 
+    def test_filtered_search_has_no_breadcrumb(self):
+        # it is the home page: a “Home” link would keep the filters and do nothing. The logo does reset them
+        for width in (1300, 400):
+            p = self.open("/?era=baroque", width=width)
+            expect(p.locator(".ph h2")).to_have_text("Recherche filtrée")
+            expect(p.locator(".ph .sub-t")).to_contain_text("Baroque")
+            expect(p.locator(".crumb")).to_have_count(0)
+            p.click("#brand")
+            expect(p).to_have_url(self.base + "/")
+            expect(p.locator(".portal").first).to_be_visible()
+
     def test_unknown_address(self):
         for path in ("/work/constructor/", "/constructor/foo/", "/rien/"):
             p = self.open(path)

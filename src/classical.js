@@ -158,14 +158,14 @@ const pass = (w, skip) => (skip === 'country' || !st.country.length || st.countr
 const repNames = () => { const f = DB.families.filter(x => x.subs.every(s => st.repertoire.includes(s))); return [...f.map(x => x.name), ...st.repertoire.filter(s => !f.some(x => x.subs.includes(s))).map(s => S[s].name)]; };
 const filterNames = () => [...st.country.map(country), ...repNames(), ...st.era.map(e => T('era.' + e)), ...st.len.map(k => T('len.' + k)), ...(st.start ? [T('start')] : []), ...(st.women ? [T('f.women')] : [])].map(sup);
 // filtered search: a collapsible band per ensemble, then per repertoire, from the most to the least filled; in each ensemble, only the first
-// repertoire is expanded (both if there are only two). bands: what has been collapsed or expanded, kept until the next change of filter
+// repertoire is expanded (both if there are only two). No breadcrumb: it is the home page, where “Home” would keep the filters. bands: what has been collapsed or expanded, kept until the next change of filter
 const bands = new Map();
 const band = (cls, id, open, title, n, html) => `<details class="${cls}" data-band="${id}" data-fam="${S[id]?.family || id}"${bands.get(id) ?? open ? ' open' : ''}><summary>${title}<span>${T('n.works', { n })}</span></summary>${html}</details>`;
 $('#main').addEventListener('toggle', e => { const id = e.target.dataset.band; if (id) bands.set(id, e.target.open); }, true);
 function results() {
   const l = DB.works.filter(w => pass(w)), g = {}; l.forEach(w => { (g[w.sub] ||= []).push(w); });
   const by = k => (a, b) => k(b).length - k(a).length, inSub = s => g[s.id] || [], inFam = f => f.subs.flatMap(id => g[id] || []);
-  return { title: T('common.filtered_search'), html: head({ title: T('common.filtered_search'), sub: `${filterNames().join(' · ')} - ${T('n.works', { n: l.length })}` }) + `${DB.families.filter(f => inFam(f).length).sort(by(inFam)).map(f => {
+  return { title: T('common.filtered_search'), html: `<h2>${T('common.filtered_search')}</h2><div class="sub-t">${filterNames().join(' · ')} - ${T('n.works', { n: l.length })}</div>${DB.families.filter(f => inFam(f).length).sort(by(inFam)).map(f => {
     const subs = f.subs.map(x => S[x]).filter(s => inSub(s).length).sort(by(inSub));
     return band('ffam', f.id, true, `<h3>${sup(f.name)}</h3>`, inFam(f).length, subs.map((s, i) => band('fres', s.id, !i || subs.length === 2, `<h4>${link('repertoire', s, sup(s.name))}</h4>`, inSub(s).length,
       rows(inSub(s), { id: s.id, top: TOP.result }))).join('')); }).join('') || none()}` };
