@@ -366,7 +366,11 @@ function listsClip() {
   const c = $('.ph .lists'); if (!c) return;
   const it = [...c.children], over = () => c.clientHeight && c.scrollHeight > c.clientHeight + 1;
   it.forEach(x => x.hidden = false); c.classList.remove('cut');
-  for (let i = it.length - 1; i > 0 && over(); i--) { it[i].hidden = true; c.classList.add('cut'); }
+  if (!over()) return;
+  // positions read all at once, then one name at a time only to make room for “…”: each new measurement lays out the whole page again
+  const end = c.getBoundingClientRect().top + c.clientHeight + 1, n = Math.max(1, it.filter(x => x.getBoundingClientRect().bottom <= end).length);
+  it.forEach((x, i) => x.hidden = i >= n); c.classList.add('cut');
+  for (let i = n - 1; i > 0 && over(); i--) it[i].hidden = true;
 }
 // current hundred in the middle of the scrolling strip; from: starting position, for a slide from the previous page
 function stripAt(from) {
