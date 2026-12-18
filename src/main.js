@@ -52,32 +52,32 @@ const toRGB = (l, c, h) => { const a = c * Math.cos(h * Math.PI / 180), b = c * 
   return [4.0767416621 * L - 3.3077115913 * M + .2309699292 * S_, -1.2684380046 * L + 2.6097574011 * M - .3413193965 * S_, -.0041960863 * L - .7034186147 * M + 1.707614701 * S_]; };
 const inGamut = (l, c, h) => toRGB(l, c, h).every(v => v >= 0 && v <= 1);
 const vivid = (l, cap, h) => `oklch(${l} ${Math.min(cap, cMax(l, h)).toFixed(3)} ${h})`;
-// Aplat de famille (--fs) : la couleur la plus vive possible, soit foncée sous texte blanc (contraste 5:1), soit claire
+// Aplat de famille (--fs) : la couleur la plus vive possible, soit foncée sous texte clair #eeeeee (contraste 4,5:1), soit claire
 // sous texte encre (7:1). La claire l'emporte dès qu'elle atteint 80 % de la chroma de la foncée, sauf pour les bleus
 // et violets (240-300°), plus intenses foncés. Verts et cyans (120-235°) : clarté ≤ .80 et chroma ≤ .15, sinon fluo. --fcl / --fcd : couleur de texte et de filet (clair / sombre).
 const lum = (l, c, h) => { const [r, g, b] = toRGB(l, c, h); return .2126 * r + .7152 * g + .0722 * b; };
 const cMax = (l, h) => { let lo = 0, hi = .4; for (let k = 0; k < 24; k++) { const m = (lo + hi) / 2; inGamut(l, m, h) ? lo = m : hi = m; } return lo * .97; };
 const bestSolid = (h, l0, l1, ok, cap = 1) => { let best = null; for (let l = l0; l <= l1 + 1e-9; l += .01) { const c = Math.min(cap, cMax(l, h));
   if (ok(lum(l, c, h)) && (!best || c > best.c)) best = { l: +l.toFixed(2), c }; } return best; };
-const solid = (h, preferLight) => { const green = h >= 120 && h <= 235, dark = bestSolid(h, .40, .60, y => 1.05 / (y + .05) >= 5), light = green ? bestSolid(h, .66, .80, y => (y + .05) / .0587 >= 7, .15) : bestSolid(h, .66, .90, y => (y + .05) / .0587 >= 7);
+const solid = (h, preferLight) => { const green = h >= 120 && h <= 235, dark = bestSolid(h, .40, .60, y => .905 / (y + .05) >= 4.5), light = green ? bestSolid(h, .66, .80, y => (y + .05) / .0587 >= 7, .15) : bestSolid(h, .66, .90, y => (y + .05) / .0587 >= 7);
   const useLight = light && (preferLight || ((!dark || light.c >= .8 * dark.c) && !(h >= 240 && h <= 300)));
   const p = useLight ? light : dark; return { css: `oklch(${p.l} ${p.c.toFixed(3)} ${h})`, ink: useLight }; };
 // tons : noir (metal), bordeaux (hard rock, heavy metal & grunge : fonds un peu moins teintés, k), marron (Hip-Hop, Rap, R&B), bleu jean (country), olive (bass music), pétrole (Moyen-Orient), gris (expérimental & BO) ; l'aplat noir s'éclaircit un peu en thème sombre pour rester visible
-const TONES = { black: h => ({ fcl: 'oklch(.30 0 0)', fcd: 'oklch(.84 0 0)', fsl: 'oklch(.20 0 0)', fsd: 'oklch(.34 0 0)' }),
-  burgundy: h => ({ fcl: `oklch(.42 .155 ${h})`, fcd: `oklch(.75 .12 ${h})`, fsl: `oklch(.39 .148 ${h})`, fsd: `oklch(.41 .15 ${h})`, k: .75 }),
-  grey: h => ({ fcl: 'oklch(.47 0 0)', fcd: 'oklch(.77 0 0)', fsl: 'oklch(.53 0 0)', fsd: 'oklch(.53 0 0)' }),
-  denim: h => ({ fcl: `oklch(.46 .10 ${h})`, fcd: `oklch(.77 .09 ${h})`, fsl: `oklch(.53 .105 ${h})`, fsd: `oklch(.53 .105 ${h})` }),
-  olive: h => ({ fcl: `oklch(.45 .09 ${h})`, fcd: `oklch(.80 .10 ${h})`, fsl: `oklch(.45 .09 ${h})`, fsd: `oklch(.45 .09 ${h})` }),
-  petrol: h => ({ fcl: `oklch(.45 .08 ${h})`, fcd: `oklch(.80 .08 ${h})`, fsl: `oklch(.45 .085 ${h})`, fsd: `oklch(.45 .085 ${h})` }),
-  brown: h => ({ fcl: `oklch(.44 .09 ${h})`, fcd: `oklch(.76 .08 ${h + 5})`, fsl: `oklch(.45 .095 ${h})`, fsd: `oklch(.45 .095 ${h})` }) };
+const TONES = { black: h => ({ fcl: 'oklch(.265 0 0)', fcd: 'oklch(.84 0 0)', fsl: 'oklch(.20 0 0)', fsd: 'oklch(.34 0 0)' }),
+  burgundy: h => ({ fcl: `oklch(.385 .155 ${h})`, fcd: `oklch(.75 .12 ${h})`, fsl: `oklch(.39 .148 ${h})`, fsd: `oklch(.41 .15 ${h})`, k: .75 }),
+  grey: h => ({ fcl: 'oklch(.435 0 0)', fcd: 'oklch(.77 0 0)', fsl: 'oklch(.53 0 0)', fsd: 'oklch(.53 0 0)' }),
+  denim: h => ({ fcl: `oklch(.425 .10 ${h})`, fcd: `oklch(.77 .09 ${h})`, fsl: `oklch(.53 .105 ${h})`, fsd: `oklch(.53 .105 ${h})` }),
+  olive: h => ({ fcl: `oklch(.415 .09 ${h})`, fcd: `oklch(.80 .10 ${h})`, fsl: `oklch(.45 .09 ${h})`, fsd: `oklch(.45 .09 ${h})` }),
+  petrol: h => ({ fcl: `oklch(.415 .08 ${h})`, fcd: `oklch(.80 .08 ${h})`, fsl: `oklch(.45 .085 ${h})`, fsd: `oklch(.45 .085 ${h})` }),
+  brown: h => ({ fcl: `oklch(.405 .09 ${h})`, fcd: `oklch(.76 .08 ${h + 5})`, fsl: `oklch(.45 .095 ${h})`, fsd: `oklch(.45 .095 ${h})` }) };
 // échelle de la famille (--f-1 à --f-4) : même clarté que les gris --g-1 à --g-4 de src/style.css, teintée ; la règle des deux
 // niveaux (un élément, deux niveaux au-dessus de son fond) vaut donc entre gris et couleurs. Tons peu colorés : teinte réduite d'autant
-const SCALE = [[.968, .022, .228, .025], [.933, .045, .279, .04], [.897, .07, .328, .05], [.861, .095, .379, .06]];
+const SCALE = [[.918, .022, .228, .025], [.885, .045, .279, .04], [.85, .07, .328, .05], [.816, .095, .379, .06]];
 const famScale = (h, k = 1) => { const c = (l, t) => `oklch(${l} ${Math.min(t * k, cMax(l, h)).toFixed(3)} ${h})`;
   return SCALE.map(([l, t, ld, td], i) => `--f-${i + 1}:light-dark(${c(l, t)},${c(ld, td)})`).join(';'); };
 const famVars = c => { const { h, tone, light, l } = typeof c === 'number' ? { h: c } : c;
   if (tone) { const t = TONES[tone](h); return `--fcl:${t.fcl};--fcd:${t.fcd};--fsl:${t.fsl};--fsd:${t.fsd};--on-fs:var(--on-fc);${famScale(h, t.k || Math.min(1, t.fcl.split(' ')[1] / .12))}`; }
-  const fcl = vivid(l || .49, .21, h), so = l ? { css: vivid(l, 1, h) } : solid(h, light);
+  const fcl = vivid(+((l || .49) - .035).toFixed(3), .21, h), so = l ? { css: vivid(l, 1, h) } : solid(h, light);
   return `--fcl:${fcl};--fcd:${vivid(.75, .18, h)};--fsl:${so.css};--fsd:${so.css};--on-fs:${so.ink ? 'var(--ink)' : 'var(--on-fc)'};${famScale(h)}`; };
 // couleurs de famille : une feuille de style générée au chargement (règles [data-fam=<famille>]), sans attribut style ;
 // la teinte par défaut (45°) est déclarée dans le :root de src/style.css

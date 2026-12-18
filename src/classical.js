@@ -125,7 +125,7 @@ function tiles() {
   // colonnes dans l'ordre de lecture, au plus une tuile d'écart entre elles, sans compter celle de l'autre site (jamais une tuile seule) ; parmi ces découpages,
   // celui dont la colonne la plus haute est la moins haute. Hauteur estimée en lignes : titre de la tuile, puis nom et compositeurs de chaque répertoire
   const lines = g.map(x => { const n = x.subs.length > TOP.tile + 1 ? TOP.tile : x.subs.length;
-    return 5 + x.subs.slice(0, n).reduce((h, s) => h + 1.6 + Math.ceil(uniq(worksOf(s).map(w => C[w.composer].short)).join(', ').length / 38), 0); }).concat(9);
+    return 5 + x.subs.slice(0, n).reduce((h, s) => h + 1.6 + Math.ceil(uniq(worksOf(s).map(w => C[w.composer].short)).join(', ').length / 38), 0); }).concat(6);
   const n = tileCols(), low = Math.floor(g.length / n), sum = (i, k) => lines.slice(i, i + k).reduce((a, b) => a + b, 0);
   const splits = (i, c) => c === 1 ? [[t.length - i]] : [low, low + 1].filter(k => i + k < t.length).flatMap(k => splits(i + k, c - 1).map(r => [k, ...r]));
   const tallest = p => { let i = 0; return Math.max(...p.map(k => sum((i += k) - k, k))); };

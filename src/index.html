@@ -14,7 +14,7 @@
 <meta name="robots" content="noindex">
 <link rel="canonical" href="__URL__">
 <!--[main]-->
-<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#eeeeee" media="(prefers-color-scheme: light)">
 <meta name="theme-color" content="#121214" media="(prefers-color-scheme: dark)">
 <!--[/main]-->
 <!--[classical]-->
@@ -44,8 +44,8 @@ __OGLOCALES__
 </head>
 <body>
 <!-- passage d'un site à l'autre (passTo, src/app.js) : le même écran couvre la page quittée, puis celle-ci dès son premier affichage, jusqu'à ce qu'elle soit prête -->
-<div class="pass" id="pass" aria-hidden="true" hidden><img src="/*[main]*//assets/logo.svg/*[/main]*//*[classical]*//classical/assets/logo.svg/*[/classical]*/" alt=""><b>Musica Incognita</b>/*[main]*/<span></span>/*[/main]*//*[classical]*/<span class="pass-lab" data-i18n="label"></span>/*[/classical]*/<i></i></div>
-<script>try { const t = sessionStorage.getItem('mi-pass'); sessionStorage.removeItem('mi-pass'); if (t) { const p = document.getElementById('pass'); /*[main]*/p.querySelector('span').textContent = t; /*[/main]*/p.hidden = false; } } catch (e) {}</script>
+<div class="pass" id="pass" aria-hidden="true" hidden><div class="disc"><img src="/*[main]*//assets/logo.svg/*[/main]*//*[classical]*//classical/assets/logo.svg/*[/classical]*/" alt=""></div><b>Musica Incognita</b>/*[main]*/<span></span>/*[/main]*//*[classical]*/<span class="pass-lab" data-i18n="label"></span>/*[/classical]*/</div>
+<script>try { const t = sessionStorage.getItem('mi-pass'); sessionStorage.removeItem('mi-pass'); if (t) document.getElementById('pass').hidden = false; } catch (e) {}</script>
 <header>
   <h1><a href="#/" id="brand"><span class="brand-t">Musica Incognita<!--[classical]--> <span class="lab" data-i18n="label"></span><!--[/classical]--></span></a></h1>
   <div class="searchwrap"><svg class="mag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input id="q" role="combobox" aria-expanded="false" aria-controls="sugg" aria-autocomplete="list" data-i18n-aria-label="header.search_label" data-i18n-placeholder="header.search_placeholder" autocomplete="off"><kbd>/</kbd><div id="sugg" role="listbox" tabindex="-1"></div></div>
@@ -71,7 +71,8 @@ __OGLOCALES__
  <div class="setrow"><span id="set-listen" data-i18n="settings.listen"></span><select class="field sz-sm" id="listensel" aria-labelledby="set-listen"></select></div>
  <div class="setrow"><span id="set-home" data-i18n="settings.home" data-i18n-title="settings.home_title"></span><div class="lsw sz-sm" id="herosw" role="group" aria-labelledby="set-home">
   <button type="button" data-v="on" data-i18n="settings.home_expanded"></button><button type="button" data-v="off" data-i18n="settings.home_collapsed"></button></div></div>
- <div class="setfoot"><a id="othersite" href="/*[main]*//classical//*[/main]*//*[classical]*///*[/classical]*/" data-i18n="home.other_go"></a><a href="#/about" data-i18n="common.about"></a><span id="setver"></span></div>
+ <a class="btn solid" id="othersite" href="/*[main]*//classical//*[/main]*//*[classical]*///*[/classical]*/"><span data-i18n="home.other"></span><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
+ <div class="setfoot"><a href="#/about" data-i18n="common.about"></a><span id="setver"></span></div>
 </div>
 <div class="layout">
 <aside id="side">

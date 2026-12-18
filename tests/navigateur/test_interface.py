@@ -36,7 +36,7 @@ class Interface(PageTest):
         metas = p.locator('meta[name="theme-color"]')
         theme = lambda t: p.locator(f'#themesw button[data-t="{t}"]')
         self.open("/?lang=fr")
-        self.assertEqual(metas.evaluate_all("l => l.map(m => m.content)"), ["#ffffff", "#121214"])
+        self.assertEqual(metas.evaluate_all("l => l.map(m => m.content)"), ["#eeeeee", "#121214"])
         self.settings()
         expect(theme("auto")).to_have_attribute("aria-pressed", "true")
         theme("dark").click()
@@ -48,11 +48,11 @@ class Interface(PageTest):
         self.settings()
         theme("light").click()
         expect(html).to_have_attribute("data-theme", "light")
-        self.assertEqual(metas.evaluate_all("l => l.map(m => m.content)"), ["#ffffff", "#ffffff"])
+        self.assertEqual(metas.evaluate_all("l => l.map(m => m.content)"), ["#eeeeee", "#eeeeee"])
         # automatique : plus de thème imposé ni mémorisé, les couleurs du système reviennent
         theme("auto").click()
         expect(html).not_to_have_attribute("data-theme", re.compile("."))
-        self.assertEqual(metas.evaluate_all("l => l.map(m => m.content)"), ["#ffffff", "#121214"])
+        self.assertEqual(metas.evaluate_all("l => l.map(m => m.content)"), ["#eeeeee", "#121214"])
         self.assertIsNone(p.evaluate("localStorage.getItem('mi-theme')"))
 
     def test_filet_multicolore_recopie(self):
@@ -289,9 +289,9 @@ class Interface(PageTest):
         for largeur in (1400, 360):
             self.page.set_viewport_size({"width": largeur, "height": 900})
             self.open("/")
-            icones = self.js("""[...document.querySelectorAll('.portal h4 a')].map(a => { const i = a.querySelector('svg'), t = a.querySelector('span').getBoundingClientRect(), r = i.getBoundingClientRect();
+            icones = self.js("""[...document.querySelectorAll('.portal:not(.other) h4 a')].map(a => { const i = a.querySelector('svg'), t = a.querySelector('span').getBoundingClientRect(), r = i.getBoundingClientRect();
                 return [i.innerHTML, r.width > 0 && r.right < t.left && a.scrollWidth <= a.clientWidth]; })""")
-            self.assertEqual(len({d for d, _ in icones}), self.js("DB.families.length + 1"))
+            self.assertEqual(len({d for d, _ in icones}), self.js("DB.families.length"))
             self.assertTrue(all(ok for _, ok in icones))
 
     def test_tuiles_de_l_accueil_sur_trois_lignes(self):

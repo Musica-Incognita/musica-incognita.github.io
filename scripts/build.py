@@ -910,15 +910,20 @@ def write_site(db):
         tr = {} if code == DATA_LANG else {k: {**db["i18n"].get(DEFAULT_LANG, {}).get(k, {}), **db["i18n"].get(code, {}).get(k, {})}
                                             for k in I18N_KINDS}
         packs[code] = {"data": {k: tr.get(k, {}) for k in I18N_KINDS}, "wiki": wiki_links(db["artists"], code)}
-    # tuile de l'accueil qui mène à l'autre site : ses deux chiffres
-    for p in packs.values():
-        p["other"] = [len(cdb["repertoires"]), len(cdb["composers"])]
-    to_main = [db["stats"]["subgenres"], db["stats"]["artists"]]
+    # tuile de l'accueil qui mène à l'autre site : les quatre chiffres de son accueil, [nombre, mot] dans chaque langue
+    st, ui = db["stats"], common.ui_languages(True)  # textes du site classique : ceux du site principal y sont aussi
+    figs = lambda c, l: [[n, ui[c][k]["one" if n == 1 else "other"]] for k, n in l]
+    to_main = [("home.fig_subgenres", st["subgenres"]), ("home.fig_artists", st["artists"]), ("home.fig_albums", st["albums"]), ("home.fig_countries", st["countries"])]
+    # mots longs séparés par un court : ils tiennent dans quatre colonnes égales
+    to_classical = [("fig.repertoires", len(cdb["repertoires"])), ("fig.composers", len(cdb["composers"])), ("fig.works", len(cdb["works"])),
+                    ("fig.recordings", sum(len(w["recs"]) for w in cdb["works"]))]
+    for c, p in packs.items():
+        p["other"] = figs(c, to_classical)
     version, main_pages = db["stats"]["version"], pages(db)
     ver = common.write_site(False, compact(db), packs, main_pages, version)
     api.write(SITE / "api", api.build_api(db, SITE_URL))
     classical_pages = classical.pages(cdb, i18n[DEFAULT_LANG])
-    common.write_site(True, cdb, {c: {"data": d, "other": to_main} for c, d in i18n.items()}, classical_pages, version)
+    common.write_site(True, cdb, {c: {"data": d, "other": figs(c, to_main)} for c, d in i18n.items()}, classical_pages, version)
     api.write(SITE / "classical" / "api", classical_api.build_api(cdb, i18n, classical.URL))
     # GitHub Pages n'a qu'une page 404, celle de la racine : sous /classical/, elle écrit à sa place celle du site classique ;
     # <plaintext> neutralise la suite de la page (ni ses scripts, ni ses styles ne sont lus)

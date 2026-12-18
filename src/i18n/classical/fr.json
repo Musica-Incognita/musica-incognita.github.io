@@ -17,10 +17,7 @@
   "one": "compositeur",
   "other": "compositeurs"
  },
- "home.other": "Toutes les autres musiques",
- "home.other_figures": "{a} sous-genres - {b} artistes",
- "home.other_go": "Aller au site principal →",
- "home.other_text": "Rock, jazz, électronique, hip-hop, musiques du monde… : des artistes et leurs albums, par sous-genre. C’est le site principal.",
+ "home.other": "Musica Incognita",
  "n.works": {
   "one": "{n} œuvre",
   "other": "{n} œuvres"

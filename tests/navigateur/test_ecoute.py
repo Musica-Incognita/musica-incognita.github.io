@@ -36,7 +36,7 @@ class Ecoute(PageTest):
         expect(ls.locator("a.lsgo")).not_to_have_css("background-color", "rgb(162, 56, 255)")
         ls.locator("a.lsgo").hover()
         expect(ls.locator("a.lsgo")).to_have_css("background-color", "rgb(162, 56, 255)")
-        expect(ls.locator("a.lsgo")).to_have_css("color", "rgb(255, 255, 255)")
+        expect(ls.locator("a.lsgo")).to_have_css("color", "rgb(238, 238, 238)")
         self.assertEqual(p.locator(".ls a.lsgo").count(), p.locator(".ls").count())
         # pas de menu à côté du lien : on change de service dans le menu « Paramètres »
         expect(p.locator(".ls .lsm")).to_have_count(0)

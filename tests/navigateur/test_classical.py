@@ -83,24 +83,87 @@ class App(Base):
     def test_derniere_tuile_vers_l_autre_site(self):
         p = self.open("/?lang=fr")
         racine = self.base.removesuffix("/classical")
-        for nom, texte, adresse in (("Toutes les autres musiques", r"^\d+ sous-genres - [\d\s]+ artistes$", "/"), ("Musique classique", r"^\d+ répertoires - \d+ compositeurs$", "/classical/")):
+        for nom, mots, adresse in (("Musica Incognita", ["sous-genres", "artistes", "albums", "pays"], "/"),
+                                   ("Musica Incognita Classique", ["répertoires", "compositeurs", "œuvres", "enregistrements"], "/classical/")):
             t = p.locator(".portal").last
             expect(t.locator("h4 b")).to_have_text(nom)
-            expect(t.locator("h4 span")).to_have_text(re.compile(texte))
-            # un seul lien, vers l'accueil de l'autre site ; toute la tuile y mène
+            chiffres = t.locator(".o-figs > span").evaluate_all("l => l.map(e => [e.querySelector('strong').textContent, e.lastChild.textContent.trim()])")
+            self.assertEqual([m for _, m in chiffres], mots)
+            # sur une ligne, dans quatre colonnes égales, sans recouvrement ni débordement de la tuile, du téléphone à l'écran large
+            for largeur in (320, 360, 390, 1024, 1300, 1400):
+                p.set_viewport_size({"width": largeur, "height": 900})
+                expect(t.locator(".o-figs")).to_be_visible()
+                p.wait_for_timeout(200)
+                m = t.evaluate("""e => { const b = e.getBoundingClientRect(), r = [...e.querySelectorAll('.o-figs > span')].map(x => x.getBoundingClientRect()), c = r.map(x => (x.left + x.right) / 2);
+                  return { hauts: new Set(r.map(x => Math.round(x.top))).size, pas: c.slice(1).map((x, i) => Math.round(x - c[i])), ecart: Math.min(...r.slice(1).map((x, i) => x.left - r[i].right)), bord: Math.min(r[0].left - b.left, b.right - r[3].right) }; }""")
+                with self.subTest(vers=nom, largeur=largeur):
+                    self.assertEqual(m["hauts"], 1)
+                    self.assertLessEqual(max(m["pas"]) - min(m["pas"]), 1)
+                    self.assertGreaterEqual(m["ecart"], 1)
+                    self.assertGreaterEqual(m["bord"], 1)
+            # bouton rond à droite du titre, dans le bandeau ; il change de couleur au survol de la tuile
+            p.mouse.move(0, 0)
+            rond, titre = t.locator("i").bounding_box(), t.locator("h4 b").bounding_box()
+            self.assertEqual(rond["width"], rond["height"])
+            self.assertGreaterEqual(rond["x"], titre["x"] + titre["width"])
+            self.assertAlmostEqual(t.bounding_box()["x"] + t.bounding_box()["width"] - rond["x"] - rond["width"], 16, delta=1)
+            # au survol : le bouton et tous les textes changent de couleur, et la tuile a un contour fin, sans ombre
+            couleurs = lambda: t.evaluate("""e => [getComputedStyle(e.querySelector('i')).backgroundColor,
+              ...['h4 b', '.o-figs strong', '.o-figs span'].map(s => getComputedStyle(e.querySelector(s)).color)]""")
+            repos = couleurs()
+            t.hover(position={"x": 20, "y": 90})
+            p.wait_for_timeout(500)
+            for avant, apres in zip(repos, couleurs()):
+                self.assertNotEqual(avant, apres)
+            expect(t).to_have_css("box-shadow", "none")
+            expect(t).to_have_css("outline-style", "solid")
+            # un gros bouton : un seul lien, vers l'accueil de l'autre site, sur toute la tuile
             self.assertEqual(t.locator("a").evaluate_all("l => l.map(a => a.getAttribute('href'))"), [adresse])
-            t.click(position={"x": 30, "y": t.bounding_box()["height"] - 10})
+            self.assertEqual(t.evaluate("e => e.offsetHeight - e.querySelector('a').offsetHeight"), 0)
+            t.click(position={"x": 5, "y": t.bounding_box()["height"] - 8})
             p.wait_for_url(re.compile(re.escape(racine + adresse) + r"(\?.*)?$"))
+            # les mêmes chiffres que sur l'accueil de l'autre site
+            self.assertEqual(sorted(p.locator(".figs div b").all_text_contents()), sorted(n for n, _ in chiffres))
             expect(p.locator(".portal").first).to_be_visible()
+
+    def test_contour_de_la_tuile_au_survol_de_son_titre(self):
+        # famille (site principal), formation, époque (sans lien) : contour autour de la tuile, et rien quand on survole le reste
+        p = self.open("/?lang=fr")
+        racine = self.base.removesuffix("/classical")
+        for adresse, rangement in (("/", None), ("/classical/", "family"), ("/classical/", "era")):
+            with self.subTest(adresse=adresse, rangement=rangement):
+                p.goto(racine + adresse + "?lang=fr")
+                if rangement:
+                    p.click(f"#homeby [data-v={rangement}]")
+                t = p.locator(".portal").nth(1)
+                t.locator("li").first.hover()
+                expect(t).to_have_css("outline-style", "none")
+                t.locator("h4 a").hover()
+                expect(t).to_have_css("outline-style", "solid")
+                self.assertEqual(p.locator(".portal").evaluate_all("l => l.filter(e => getComputedStyle(e).outlineStyle !== 'none').length"), 1)
 
     def test_lien_vers_l_autre_site_dans_les_parametres(self):
         # de n'importe quelle page, par le même écran de passage
         p = self.open("/composers/?lang=fr")
         racine = self.base.removesuffix("/classical")
-        for texte, adresse in (("Aller au site principal →", "/"), ("Aller au site classique →", "/classical/")):
+        for texte, adresse in (("Musica Incognita", "/"), ("Musica Incognita Classique", "/classical/")):
             p.click("#settings")
             lien = p.locator("#othersite")
             expect(lien).to_have_text(texte)
+            # pilule en bas du tiroir, juste au-dessus du filet de la version
+            p.wait_for_timeout(400)
+            b, pied, tiroir = lien.bounding_box(), p.locator(".setfoot").bounding_box(), p.locator("#setmenu").bounding_box()
+            # au survol : couleur du site où il mène
+            repos = lien.evaluate("e => getComputedStyle(e).backgroundColor")
+            lien.hover()
+            expect(lien).not_to_have_css("background-color", repos)
+            # nom à gauche, flèche dans un rond à droite, rien ne dépasse
+            nom, rond = lien.locator("span").bounding_box(), lien.locator("i").bounding_box()
+            self.assertLess(nom["x"] - b["x"], 24)
+            self.assertEqual(rond["width"], rond["height"])
+            self.assertTrue(nom["x"] + nom["width"] < rond["x"] < b["x"] + b["width"] - rond["width"], (nom, rond, b))
+            self.assertTrue(0 < pied["y"] - b["y"] - b["height"] < 30, (b, pied))
+            self.assertLess(tiroir["y"] + tiroir["height"] - pied["y"] - pied["height"], 40)
             expect(lien).to_have_attribute("href", adresse)
             lien.click()
             p.wait_for_url(re.compile(re.escape(racine + adresse) + r"(\?.*)?$"))
@@ -108,23 +171,55 @@ class App(Base):
             expect(p.locator("#pass")).to_be_hidden()
             expect(p.locator("#setmenu")).to_be_hidden()
 
+    def test_logo_retourne_avant_de_changer_de_site(self):
+        # page de l'autre site retenue (204 : on reste sur place) : le logo du site quitté s'est retourné, celui de l'autre est au dos
+        racine = self.base.removesuffix("/classical")
+        for mouvement, theme in (("no-preference", "light"), ("reduce", "light"), ("no-preference", "dark")):
+            for page, adresse, logos in (("/?lang=fr", "/", ["/classical/assets/logo.svg", "/assets/logo.svg"]),
+                                         ("/classical/?lang=fr", "/classical/", ["/assets/logo.svg", "/classical/assets/logo.svg"])):
+                with self.subTest(mouvement=mouvement, theme=theme, vers=adresse):
+                    p = self.open(page, reduced_motion=mouvement) if adresse == "/" else p
+                    if adresse != "/":
+                        p.unroute_all()
+                        p.goto(racine + "/?lang=fr")
+                    p.emulate_media(color_scheme=theme, reduced_motion=mouvement)
+                    vus = []
+                    p.route(lambda u: u == racine + adresse, lambda r: (vus.append(1), r.fulfill(status=204)))
+                    # fond de l'écran relevé à chaque image : il part de celui de ce site et finit sur celui de l'autre
+                    p.evaluate("""() => { window.fonds = []; const t0 = performance.now(), f = () => { const e = document.querySelector('#pass.to');
+                      if (e) { const c = getComputedStyle(e).backgroundColor; if (fonds.at(-1) !== c) fonds.push(c); } if (performance.now() - t0 < 4000) requestAnimationFrame(f); }; f(); }""")
+                    p.locator(".portal.other").click(no_wait_after=True)
+                    expect(p.locator("#pass .disc.flip img")).to_have_count(2)
+                    p.wait_for_timeout(1500)
+                    self.assertEqual(vus, [1])
+                    self.assertEqual(p.evaluate("[...document.querySelectorAll('#pass img')].map(i => new URL(i.src).pathname)"), logos)
+                    self.assertTrue(p.evaluate("[...document.querySelectorAll('#pass img')].every(i => i.naturalWidth > 0)"))
+                    fonds = p.evaluate("fonds")  # gris clair et crème, noir et bordeaux foncé
+                    couleurs = {"light": {"/": "rgb(238, 238, 238)", "/classical/": "rgb(255, 253, 248)"}, "dark": {"/": "rgb(18, 18, 20)", "/classical/": "rgb(42, 12, 19)"}}[theme]
+                    self.assertEqual(fonds[-1], couleurs[adresse])
+                    if mouvement == "no-preference":
+                        self.assertEqual(fonds[0], couleurs["/classical/" if adresse == "/" else "/"])
+                        self.assertGreater(len(fonds), 3, "fond changé d'un coup")
+                    # demi-tour complet : l'axe horizontal est inversé
+                    self.assertLess(p.evaluate("new DOMMatrix(getComputedStyle(document.querySelector('#pass .disc')).transform).m11"), -.99)
+
     def test_ecran_de_passage_entre_les_deux_sites(self):
         p = self.open("/?lang=fr")
         expect(p.locator("#pass")).to_be_hidden()  # arrivée directe : pas d'écran
         fin = "new MutationObserver((l, o) => { const e = document.getElementById('pass'); if (e && !e.hidden) { window.vu = e.innerText; o.disconnect(); } }).observe(document, {childList: true, subtree: true, attributes: true})"
         p.add_init_script(fin)
         racine = self.base.removesuffix("/classical")
-        for titre, adresse in (("Toutes les autres musiques", "/"), ("Musique classique", "/classical/")):
+        for adresse in ("/", "/classical/"):
             p.locator(".portal.other").click()
             p.wait_for_url(re.compile(re.escape(racine + adresse) + r"(\?.*)?$"))
-            # la page d'arrivée commence couverte, puis se découvre ; sous le nom, le titre de la tuile ou l'étiquette « Classique », qui s'y écrit
+            # la page d'arrivée commence couverte, puis se découvre ; sous le nom, l'étiquette « Classique », qui s'y écrit, ou rien sur le site principal
             p.wait_for_function("window.vu")
-            self.assertEqual(p.evaluate("vu.split(/\\n+/)[0]"), "Musica Incognita")
+            self.assertEqual(p.evaluate("vu.trim().split(/\\n+/)[0]"), "Musica Incognita")
             if adresse == "/classical/":
                 expect(p.locator("#pass .pass-lab.on")).to_have_text("Classique")
                 expect(p.locator("#pass .pass-lab")).to_have_css("font-family", re.compile("Pinyon"))
             else:
-                self.assertEqual(p.evaluate("vu.split(/\\n+/)[1]"), titre)
+                self.assertEqual(p.evaluate("vu.trim()"), "Musica Incognita")
             expect(p.locator("#pass")).to_be_hidden()
             self.assertIsNone(p.evaluate("sessionStorage.getItem('mi-pass')"))
         p.reload()
@@ -341,16 +436,16 @@ class App(Base):
         cols = "[...document.querySelectorAll('.tiles > .col')].map(c => [...c.querySelectorAll('h4 b')].map(h => h.firstChild.textContent.trim()))"
         # 7 époques et la tuile de l'autre site : des colonnes de 3, 3 et 2, jamais une tuile seule, dans l'ordre et de hauteurs proches
         got = p.evaluate(cols)
-        self.assertEqual(sum(got, []), ["Moyen Âge", "Renaissance", "Baroque", "Classique", "Romantique", "Moderne", "Contemporain", "Toutes les autres musiques"])
+        self.assertEqual(sum(got, []), ["Moyen Âge", "Renaissance", "Baroque", "Classique", "Romantique", "Moderne", "Contemporain", "Musica Incognita"])
         self.assertEqual(sorted(len(c) for c in got), [2, 3, 3])
         h = p.evaluate("[...document.querySelectorAll('.tiles > .col')].map(c => c.offsetHeight)")
         self.assertLess(max(h) / min(h), 1.4, h)
-        expect(p.locator(".portal h4 svg")).to_have_count(8)
+        expect(p.locator(".portal h4 a > svg")).to_have_count(8)
         p.set_viewport_size({"width": 1000, "height": 900})
         expect(p.locator(".tiles > .col")).to_have_count(2)
         self.assertEqual(sorted(len(c) for c in p.evaluate(cols)), [4, 4])
         p.click("#homeby [data-v=family]")
-        expect(p.locator(".portal h4 svg")).to_have_count(10)
+        expect(p.locator(".portal h4 a > svg")).to_have_count(10)
 
     def test_filtre_sur_la_page_en_cours(self):
         p = self.open("/repertoire/romantic-piano-trio/")

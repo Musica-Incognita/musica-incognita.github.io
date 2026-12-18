@@ -22,7 +22,7 @@ class Commun(unittest.TestCase):
     def test_gabarit_de_chaque_site(self):
         main, classical = (common.pick(read("src/index.html"), x) for x in (False, True))
         # rien du site classique dans la page du site principal, sauf le lien qui y mène (menu « Paramètres »)
-        liens = [f'<a id="othersite" href="{to}"' for to in ("/classical/", "/")]
+        liens = [f'<a class="btn solid" id="othersite" href="{to}"' for to in ("/classical/", "/")]
         self.assertEqual([x.count(a) for x, a in zip((main, classical), liens)], [1, 1])
         self.assertNotIn("classical", main.replace(liens[0], "").lower())
         self.assertIn('<html lang="__LANG__" class="classical">', classical)

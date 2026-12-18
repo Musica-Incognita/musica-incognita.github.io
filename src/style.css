@@ -39,34 +39,34 @@
   /* échelle de gris, du fond (0) vers l'encre : 0 à 4, les fonds ; 5, contour des boutons ; 6, contour des champs ; 7, texte
      secondaire. Un petit élément qui doit ressortir (bouton, pastille, ligne choisie d'un menu…) est deux niveaux au-dessus de
      son fond : --el, déclaré par chaque surface (voir « surfaces » plus bas) ; une grande surface (ligne survolée), un seul */
-  --g-0:light-dark(#ffffff,#121214);--g-1:light-dark(#f4f4f7,#1c1c20);--g-2:light-dark(#e8e8ee,#28282e);--g-3:light-dark(#dcdce4,#34343c);--g-4:light-dark(#d0d0da,#41414b);
-  --g-5:light-dark(#aeaeba,#5a5a66);--g-6:light-dark(#82828c,#767683);--g-7:light-dark(#575761,#b2b2be);
+  --g-0:light-dark(#eeeeee,#121214);--g-1:light-dark(#e4e4e6,#1c1c20);--g-2:light-dark(#d8d8de,#28282e);--g-3:light-dark(#cdcdd4,#34343c);--g-4:light-dark(#c2c2cb,#41414b);
+  --g-5:light-dark(#a1a1ad,#5a5a66);--g-6:light-dark(#777781,#767683);--g-7:light-dark(#4c4c55,#b2b2be);
   /* rôles : contenu et champs, page et surfaces (colonne, bandeaux, informations), filets, menus flottants */
   --bg:var(--g-0);--page:var(--g-1);--box:var(--g-1);--line:var(--g-3);--input:var(--g-0);--menu:light-dark(var(--g-0),var(--g-1));
   --el:var(--g-2);--el-on:light-dark(var(--g-1),var(--g-3));--line-on:light-dark(var(--g-6),var(--g-4));  /* bouton survolé, fond et contour : un seul niveau d'écart (en clair, fond un niveau au-dessus de la surface) */
   --btn-line:light-dark(var(--g-5),transparent);  /* contour des boutons et pastilles : en clair, blancs et cernés ; en sombre, fond --el sans contour */
   --fg:light-dark(#16161a,#ececf0);--mut:var(--g-7);--line-strong:var(--g-6);
-  --link:light-dark(#4a5068,#b4b8c8);
+  --link:light-dark(#41475e,#b4b8c8);
   /* états : choix en cours et boutons pleins ; cases cochées et compteur du bouton des filtres ; bordure d'un champ au focus */
   --solid:var(--fg);--on-solid:var(--bg);--accent:var(--link);--on-accent:var(--bg);--focus-line:var(--rainbow);
   --script:"Pinyon Script",cursive;--t-script:27px;  /* étiquette manuscrite du site classique */
   /* listes du site classique : œuvres (« Pour commencer », enregistrement, durée ; page d'un interprète : enregistrement seul), compositeurs */
   --wl-start:132px;--wl-rec:23%;--wl-min:58px;--wl-one:32%;--cl-w:340px;--sup-size:.68em;
   /* or des classements : icône, texte, et l'échelle des fonds (même clarté que les gris de même niveau) ; --el-gold suit --el */
-  --gold:light-dark(#8f6200,#f0c050);--gold-ink:light-dark(#704c00,#f0c050);
-  --gold-2:light-dark(oklch(.933 .075 88),oklch(.279 .045 88));--gold-3:light-dark(oklch(.897 .1 88),oklch(.328 .055 88));--el-gold:var(--gold-2);
+  --gold:light-dark(#845800,#f0c050);--gold-ink:light-dark(#664300,#f0c050);
+  --gold-2:light-dark(oklch(.885 .075 88),oklch(.279 .045 88));--gold-3:light-dark(oklch(.85 .1 88),oklch(.328 .055 88));--el-gold:var(--gold-2);
   /* couleurs des services d'écoute, relevées sur leurs icônes et pages officielles (2026) ; texte lisible dessus.
      Tidal : noir, blanc en mode sombre (logo noir et blanc) */
-  --svc-tidal:light-dark(#000000,#ffffff);--svc-tidal-ink:light-dark(#ffffff,#000000);--svc-spotify:#1ed760;--svc-spotify-ink:#000000;
-  --svc-youtube:#ff0033;--svc-youtube-ink:#ffffff;--svc-apple:#fa2d48;--svc-apple-ink:#ffffff;
-  --svc-amazon:#34dde6;--svc-amazon-ink:#000000;--svc-deezer:#a238ff;--svc-deezer-ink:#ffffff;
-  --comp-f:light-dark(#b0279f,#f08ae0);--comp-m:light-dark(#2f63b0,#8cb4f0);--comp-nb:light-dark(#18866a,#6fd6b4);--comp-u:var(--mut);
-  --on-fc:#ffffff;--ink:#16161a;--shade:#000;--scrim:color-mix(in srgb,var(--shade) 47%,transparent);
+  --svc-tidal:light-dark(#111111,#eeeeee);--svc-tidal-ink:light-dark(#eeeeee,#111111);--svc-spotify:#1ed760;--svc-spotify-ink:#111111;
+  --svc-youtube:#ff0033;--svc-youtube-ink:#eeeeee;--svc-apple:#fa2d48;--svc-apple-ink:#eeeeee;
+  --svc-amazon:#34dde6;--svc-amazon-ink:#111111;--svc-deezer:#a238ff;--svc-deezer-ink:#eeeeee;
+  --comp-f:light-dark(#a31a93,#f08ae0);--comp-m:light-dark(#2459a3,#8cb4f0);--comp-nb:light-dark(#037b60,#6fd6b4);--comp-u:var(--mut);
+  --on-fc:#eeeeee;--ink:#16161a;--shade:#111111;--scrim:color-mix(in srgb,var(--shade) 47%,transparent);
   /* couleur de famille : posée par src/app.js (famVars) sur #main et les cartes via data-fam ; valeurs par défaut (teinte 45°) */
-  --fcl:oklch(0.49 0.136 45);--fcd:oklch(0.75 0.155 45);--fsl:oklch(0.73 0.171 45);--fsd:oklch(0.73 0.171 45);--on-fs:var(--ink);
+  --fcl:oklch(0.455 0.126 45);--fcd:oklch(0.75 0.155 45);--fsl:oklch(0.73 0.171 45);--fsd:oklch(0.73 0.171 45);--on-fs:var(--ink);
   /* échelle de la famille, mêmes clartés que --g-1 à --g-4 (famScale de src/app.js) : bandeau et carte (2), éléments posés dessus (4) ; 1 et 3, réserve */
-  --f-1:light-dark(oklch(.968 .016 45),oklch(.228 .025 45));--f-2:light-dark(oklch(.933 .034 45),oklch(.279 .04 45));
-  --f-3:light-dark(oklch(.897 .053 45),oklch(.328 .05 45));--f-4:light-dark(oklch(.861 .073 45),oklch(.379 .06 45));
+  --f-1:light-dark(oklch(.918 .016 45),oklch(.228 .025 45));--f-2:light-dark(oklch(.885 .034 45),oklch(.279 .04 45));
+  --f-3:light-dark(oklch(.85 .053 45),oklch(.328 .05 45));--f-4:light-dark(oklch(.816 .073 45),oklch(.379 .06 45));
   /* filet multicolore (accueil, bandeaux de page hors familles, 404) : dégradé des couleurs vives des familles, tel que
      src/app.js le calcule depuis FAM_COLOR (recopié ici pour l'affichage avant app.js et le catalogue ; un test d'interface vérifie l'égalité) */
   --rainbow:linear-gradient(90deg,oklch(0.66 0.220 25),oklch(0.66 0.169 50),oklch(0.66 0.131 95),oklch(0.66 0.142 112),oklch(0.66 0.196 146),oklch(0.66 0.135 165),oklch(0.66 0.111 190),oklch(0.66 0.112 212),oklch(0.66 0.134 234),oklch(0.66 0.175 264),oklch(0.66 0.184 286),oklch(0.66 0.220 308),oklch(0.66 0.220 328),oklch(0.66 0.220 352),oklch(0.66 0.220 12));
@@ -116,7 +116,7 @@
   --map-h:72vh;--map-hint-bg:color-mix(in srgb,var(--bg) 55%,transparent);--map-ratio:9/4;--map-fade:var(--s-6);--map-swatch-w:var(--s-7);--map-swatch-h:var(--s-3);
   /* empilement : en-tête < menus flottants < voile mobile < tiroir des filtres */
   --z-sticky:4;--z-header:5;--z-menu:10;--z-scrim:15;--z-drawer:20;--z-pass:30;
-  --pass-logo:120px;--pass-lab:48px;--pass-bar:40%;--dur-lab:.7s;--dur-bar:1s;--lab-hid:inset(-30% 100% -30% -10%);--lab-on:inset(-30% -10% -30% -10%);--pass-to:light-dark(#fffdf8,oklch(.185 .010 50));  /* écran de passage : fond de l'autre site (--g-0) */}
+  --o-figs:4;--o-line:40%;--to-solid:light-dark(oklch(.36 .125 18),oklch(.43 .125 18));--to-on:#fffaf0;--pass-logo:120px;--pass-lab:48px;--dur-lab:.7s;--dur-flip:.7s;--flip-0:perspective(600px) rotateY(0deg);--flip:perspective(600px) rotateY(180deg);--lab-hid:inset(-30% 100% -30% -10%);--lab-on:inset(-30% -10% -30% -10%);--pass-bg:var(--bg);--pass-to:light-dark(#fffdf8,#2a0c13);  /* écran de passage : son fond et celui de l'autre site (leur --g-0 ; bordeaux foncé pour le classique en sombre) */}
 /*[main]*/
 /* couleur de famille : --fc pour le texte et les filets (lisible sur les niveaux 0 à 2), --fs pour les aplats sous texte blanc */
 :root,main,.portal,[data-fam]{--fc:light-dark(var(--fcl),var(--fcd));--fs:light-dark(var(--fsl),var(--fsd))}
@@ -124,7 +124,7 @@
 /* ---------- site classique (/classical/, <html class="classical">) : mêmes rôles, autres valeurs. Gris réchauffés (crème, beige, marron),
    bordeaux pour ce qui se clique ou se choisit, dégradé du bordeaux au beige au focus des champs ---------- */
 :root.classical{
-  --pass-to:light-dark(#ffffff,#121214);
+  --to-solid:light-dark(#16161a,#ececf0);--to-on:light-dark(#eeeeee,#121214);--pass-bg:light-dark(#fffdf8,#2a0c13);--pass-to:light-dark(#eeeeee,#121214);
   --g-0:light-dark(#fffdf8,oklch(.185 .010 50));--g-1:light-dark(oklch(.967 .013 82),oklch(.225 .013 50));
   --g-2:light-dark(oklch(.935 .021 82),oklch(.275 .016 50));--g-3:light-dark(oklch(.893 .028 80),oklch(.33 .019 50));
   --g-4:light-dark(oklch(.855 .034 78),oklch(.385 .022 50));--g-5:light-dark(oklch(.74 .040 75),oklch(.47 .025 55));
@@ -249,19 +249,23 @@ header h1 a{display:inline-flex;align-items:center;gap:var(--s-2)}
    la colonne des filtres (marge --s-6) */
 header .brand-t{width:min-content;white-space:normal}
 header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--logo-size);background:var(--logo) center/contain no-repeat}
-/* ---------- passage d'un site à l'autre : écran plein, au fond de la page d'arrivée ; barre qui avance en boucle ---------- */
-.pass{position:fixed;inset:0;z-index:var(--z-pass);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--s-2);padding:var(--gutter);background:var(--bg);text-align:center}
+/* ---------- passage d'un site à l'autre : écran plein, au fond de la page d'arrivée ---------- */
+.pass{position:fixed;inset:0;z-index:var(--z-pass);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--s-2);padding:var(--gutter);background:var(--pass-bg);text-align:center}
 .pass[hidden]{display:none}
-.pass.to{background:var(--pass-to);animation:pass var(--dur-side) both}
+.pass.to{animation:pass var(--dur-side) both;transition:background-color var(--dur-flip) ease-in-out}
+.pass.to:has(.flip){background:var(--pass-to)}  /* pendant que le logo se retourne : du fond de ce site à celui de l'autre */
 .pass.end{animation:pass var(--dur-side) reverse both}
-.pass img{width:var(--pass-logo);height:var(--pass-logo);margin-bottom:var(--s-3)}
+.pass .disc{position:relative;width:var(--pass-logo);height:var(--pass-logo);margin-bottom:var(--s-3);transform-style:preserve-3d}
+.pass img{position:absolute;inset:0;width:100%;height:100%;backface-visibility:hidden}
+.pass img+img{transform:var(--flip)}  /* logo de l'autre site, au dos */
+.pass .disc.flip{transform:var(--flip);animation:pass-flip var(--dur-flip) ease-in-out}
 .pass b{font:var(--fw-regular) var(--t-3xl)/var(--lh-none) var(--brand-font)}
-.pass span{height:var(--pass-lab);color:var(--mut);font-size:var(--t-lead)}  /* même hauteur avec ou sans texte : rien ne bouge d'une page à l'autre */
+.pass span{height:var(--pass-lab)}  /* place de l'étiquette, vide au départ : rien ne bouge d'une page à l'autre */
+.pass:not(.to) span:empty{display:none}  /* arrivée sur le site principal : pas d'étiquette */
 .pass .pass-lab{color:var(--link);font:var(--fw-regular) var(--pass-lab)/var(--lh-none) var(--script);white-space:nowrap;clip-path:var(--lab-hid);transition:clip-path var(--dur-lab) ease-in-out}
 .pass .pass-lab.on{clip-path:var(--lab-on)}  /* s'écrit de gauche à droite */
-.pass i{width:var(--pass-logo);height:var(--bw-accent);margin-top:var(--s-4);border-radius:var(--r-pill);background:linear-gradient(var(--fg),var(--fg)) 0 0/var(--pass-bar) 100% no-repeat var(--line);animation:pass-bar var(--dur-bar) ease-in-out infinite alternate}
 @keyframes pass{from{opacity:0}}
-@keyframes pass-bar{to{background-position:100% 0}}
+@keyframes pass-flip{from{transform:var(--flip-0)}}
 /* étiquette du site classique, sous le nom */
 .brand-t .lab{display:block;font:var(--fw-regular) var(--t-script)/var(--lh-none) var(--script);color:var(--link);white-space:nowrap}
 .searchwrap,.search{position:relative;flex:1;max-width:var(--search-w)}
@@ -348,9 +352,14 @@ body:is(.nav,.set) #ov{display:block}
    choisie garde donc sa taille ; 16 px dans la liste : pas de zoom automatique d'iOS */
 .setrow :is(.lsw,select){--c-h:var(--control-h);--c-fs:var(--t-lead);--c-fs2:var(--t-ui);width:100%}
 .setrow .lsw button{flex:1 1 0;min-width:0;padding-inline:var(--s-1)}
-.setfoot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--s-3) var(--s-4);margin-top:auto;padding-top:var(--s-3);border-top:var(--bw) solid var(--line);font-size:var(--t-ui)}
+.setfoot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--s-3) var(--s-4);padding-top:var(--s-3);border-top:var(--bw) solid var(--line);font-size:var(--t-ui)}
 .setfoot span{color:var(--mut)}
-#othersite{flex:0 0 100%}  /* lien vers l'autre site, sur sa ligne */
+/* pilule pleine vers l'autre site, en bas du tiroir, au-dessus du filet : nom à gauche, flèche dans un rond aux couleurs inversées à droite */
+#othersite{justify-content:space-between;margin-top:auto;padding-right:var(--s-1)}
+#othersite i{display:grid;place-items:center;flex:none;width:var(--ctl-h-xs);height:var(--ctl-h-xs);border-radius:var(--r-pill);background:var(--on-solid);color:var(--solid)}
+#othersite,#othersite i{transition:background-color var(--dur),border-color var(--dur),color var(--dur)}
+#othersite:focus-visible{--solid:var(--to-solid);--on-solid:var(--to-on)}
+@media (hover:hover){#othersite:hover{--solid:var(--to-solid);--on-solid:var(--to-on)}}  /* couleur du site où il mène */
 #sugg a,.ms .dd label,.ms .dd .none{padding:var(--item-p,var(--s-2));border-radius:var(--r-sm);color:var(--fg);font-size:var(--t-ui)}
 #sugg a{display:block}
 /* suggestions en trois groupes titrés, séparés d'un filet : familles (800), sous-genres (600, <b>), artistes (400) */
@@ -536,6 +545,7 @@ aside label.chk:has(#fRanked),.chks{margin-top:var(--s-3)}
 .portal h4{margin:0;padding:var(--s-4);background:var(--fs);font:var(--fw-bold) var(--t-lg)/var(--lh-card) var(--disp);letter-spacing:var(--tr-title)}
 /* icône de la famille à gauche, sur la hauteur du nom et des chiffres */
 .portal h4 a{display:grid;grid-template:"ico nom" "ico nb" / var(--tile-ico) minmax(0,1fr);column-gap:var(--s-3);color:var(--on-fs)}
+@media (hover:hover){.portal:has(h4 a:hover){outline:var(--bw) solid color-mix(in srgb,var(--fc) var(--o-line),transparent)}}  /* titre survolé : contour léger autour de la tuile, à sa couleur */
 .portal h4 svg{grid-area:ico;align-self:center;width:100%}
 .portal h4 span{grid-area:nb;margin-top:var(--s-1);font:var(--fw-regular) var(--t-sm)/var(--lh-body) var(--txt);letter-spacing:normal}
 .portal ul.inl{margin:0;padding:var(--s-3) var(--s-4) var(--s-1);gap:var(--s-1) var(--s-3);line-height:var(--lh-body)}
@@ -544,14 +554,22 @@ aside label.chk:has(#fRanked),.chks{margin-top:var(--s-3)}
 .portal ul.inl a{color:var(--fg)}
 .portal ul.inl a:hover{color:var(--fc)}
 .portal .all{margin:0 var(--s-4) var(--s-4);color:var(--fc)}  /* couleur du genre, comme les sous-genres survolés */
-/* dernière tuile : l'autre site, à ses couleurs (beige du classique, à texte foncé ; ardoise du site principal, plus bas). Pas le
+/* dernière tuile : l'autre site, à ses couleurs (beige du classique, à texte foncé ; noir et gris du site principal, plus bas). Pas le
    bordeaux du classique : trop proche de celui de « Hard rock, Heavy metal & Grunge » */
-.portal.other{--fs:light-dark(oklch(.84 .06 80),oklch(.88 .035 80));--on-fs:var(--ink);--fc:light-dark(oklch(.50 .045 80),oklch(.88 .035 80));--f-2:light-dark(oklch(.933 .017 80),oklch(.279 .015 80))}
-.portal.other{position:relative}
-.portal.other h4 a::after{content:"";position:absolute;inset:0}  /* toute la tuile est cliquable */
-.portal.other p{margin:0;padding:var(--s-3) var(--s-4) 0;font-size:var(--t-sm);line-height:var(--lh-body)}
-.portal.other .go{padding:var(--s-2) var(--s-4) var(--s-4);color:var(--fc);font-weight:var(--fw-medium)}
-.portal.other:hover .go{text-decoration:underline;text-underline-offset:var(--underline-offset)}
+.portal.other{--fs:light-dark(oklch(.84 .06 80),oklch(.88 .035 80));--on-fs:var(--ink);--c-on:oklch(.40 .05 60);--c-fig:light-dark(var(--c-on),oklch(.88 .035 80));--fc:var(--c-fig);--f-2:light-dark(oklch(.885 .017 80),oklch(.279 .015 80))}
+.portal.other h4{padding:0;border-radius:0 0 var(--r-lg) var(--r-lg)}  /* coins du bas en retrait : pas de liseré foncé derrière les chiffres */
+.portal.other h4 a{grid-template:"ico nom go" "nb nb nb" / var(--tile-ico) minmax(0,1fr) auto;gap:var(--s-4) var(--s-3);align-items:center;padding:var(--s-4) var(--s-4) 0}  /* un gros bouton : toute la tuile est le lien */
+.portal.other i{grid-area:go;display:grid;place-items:center;width:var(--ctl-h-sm);height:var(--ctl-h-sm);border-radius:var(--r-pill);background:var(--on-fs);color:var(--fs);transition:background-color var(--dur)}  /* bouton rond, à droite du bandeau */
+/* survol, clavier : bouton et textes passent ensemble à une nuance voisine, --c-on sur le bandeau, --c-fig sur le fond des chiffres */
+.portal.other:has(a:focus-visible){--on-fs:var(--c-on);--fg:var(--c-fig);--mut:var(--c-fig)}
+@media (hover:hover){.portal.other:hover{--on-fs:var(--c-on);--fg:var(--c-fig);--mut:var(--c-fig)}}
+.portal.other :is(a,.o-figs,strong){transition:color var(--dur)}
+.portal.other i svg{grid-area:auto;width:var(--icon-md);height:var(--icon-md)}
+.portal.other h4 a:hover{text-decoration:none}
+.portal.other h4 a:hover b{text-decoration:underline;text-underline-offset:var(--underline-offset)}
+.portal.other .o-figs{color:var(--mut);background:var(--f-2);padding:var(--s-4);display:grid;grid-template-columns:repeat(var(--o-figs),minmax(0,1fr));justify-items:center;margin:0 calc(-1 * var(--s-4));font-size:var(--t-xs);text-align:center;white-space:nowrap}  /* une ligne, colonnes égales : un mot long déborde un peu de la sienne, à côté d'un court */
+.portal.other .o-figs span{grid-area:auto;justify-self:center;margin:0;font-size:inherit}
+.portal.other strong{display:block;color:var(--fg);margin-bottom:var(--s-1);font:var(--fw-black) var(--t-lg)/var(--lh-none) var(--disp);letter-spacing:var(--tr-title)}
 /* ---------- recherche filtrée : bandeaux pleine largeur qui replient une famille (.ffam, à son aplat) ou un de ses
    sous-genres (.fres, à sa teinte claire) ---------- */
 :is(.ffam,.fres){margin:var(--s-1) calc(-1 * var(--gutter)) 0;padding-inline:var(--gutter)}
@@ -747,7 +765,7 @@ sup{font-size:var(--sup-size);line-height:0}
 .portal h4 a:not([href]):hover{text-decoration:none}  /* époque : pas de page */
 .portal .yrs{font:var(--fw-regular) var(--t-body)/var(--lh-card) var(--txt);letter-spacing:normal;white-space:nowrap;font-variant-numeric:tabular-nums}
 .portal h4 b{font:inherit}
-.portal.other{--fs:#4a5068;--on-fs:#fff;--fc:light-dark(#4a5068,#b4b8c8);--link:var(--fc);--f-2:light-dark(#e6e8ef,#2b2e39)}
+.portal.other{--fs:light-dark(#16161a,#41414b);--on-fs:#eeeeee;--c-on:#c2c2cb;--c-fig:light-dark(#5a5a66,#b2b2be);--f-2:light-dark(#dcdce0,#28282e)}  /* noir et gris du site principal */
 /* répertoires d'une carte : nom et nombre d'œuvres, compositeurs dessous */
 .reps{display:grid;gap:var(--s-2);margin:0;padding:var(--s-3) var(--s-4) var(--s-4);list-style:none}
 .reps:has(+.all){padding-bottom:var(--s-2)}
@@ -998,5 +1016,5 @@ sup{font-size:var(--sup-size);line-height:0}
 @media (min-width:801px) and (max-width:1250px){#rnd span,#rank span:not(.star),#people span,#mapbtn span{display:none}#rnd,#rank,#people,#mapbtn{width:var(--c-h);padding:0}}
 /* très petits écrans : le nom ne tient plus à côté des boutons, seul le logo reste (nom gardé pour les lecteurs d'écran) ;
    carte : « Pays au hasard » resserré, sinon les boutons de zoom sortent de l'écran */
-@media (max-width:360px){.map-bar>.btn{padding-inline:var(--s-2)}header .brand-t{position:absolute;width:var(--bw);height:var(--bw);overflow:hidden;clip-path:inset(50%);white-space:nowrap}}
-@media (prefers-reduced-motion:reduce){.pass.to,.pass.end,.pass i{animation:none}.pass .pass-lab{transition:none}aside,.tree summary::before,.fold>summary::after,:is(.ffam,.fres)>summary::after,.btn.totop,header .brand-t,.setmenu,.setmenu.open,#heroTgl svg{transition:none}}
+@media (max-width:360px){.portal.other .o-figs{padding-inline:var(--s-3);font-size:var(--t-2xs)}.map-bar>.btn{padding-inline:var(--s-2)}header .brand-t{position:absolute;width:var(--bw);height:var(--bw);overflow:hidden;clip-path:inset(50%);white-space:nowrap}}
+@media (prefers-reduced-motion:reduce){.pass.to,.pass.end,.pass .disc.flip{animation:none}.pass.to,.pass .pass-lab{transition:none}aside,.tree summary::before,.fold>summary::after,:is(.ffam,.fres)>summary::after,.btn.totop,header .brand-t,.setmenu,.setmenu.open,#heroTgl svg,.portal.other :is(a,i,.o-figs,strong),#othersite,#othersite i{transition:none}}

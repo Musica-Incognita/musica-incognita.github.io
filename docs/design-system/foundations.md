@@ -41,23 +41,23 @@ All the values below are CSS variables from the `:root` block of `src/style.css`
 | `--menu` | `--g-0` | `--g-1` | Background of floating menus (`--g-4` border) |
 | `--box` | `--g-1` | `--g-1` | Surfaces: information block, home page and page bands, cards, code blocks |
 | `--input` | `--g-0` | `--g-0` | Background of fields |
-| `--link` | `#4a5068` | `#b4b8c8` | Links (neutral slate grey), keyboard focus, ticked boxes, badge of the Filters button; equals `--fc` on the pages of a family, a subgenre or an artist (`main[data-fam]`), in each subgenre of the filtered search (`.fres[data-fam]`) and for the artist of a row in the aggregate ranking (`table.rk td[data-fam]`) |
-| `--gold` | `#8f6200` | `#f0c050` | Star of ranked albums |
-| `--gold-ink` | `#704c00` | `#f0c050` | Text of ranking badges |
+| `--link` | `#41475e` | `#b4b8c8` | Links (neutral slate grey), keyboard focus, ticked boxes, badge of the Filters button; equals `--fc` on the pages of a family, a subgenre or an artist (`main[data-fam]`), in each subgenre of the filtered search (`.fres[data-fam]`) and for the artist of a row in the aggregate ranking (`table.rk td[data-fam]`) |
+| `--gold` | `#845800` | `#f0c050` | Star of ranked albums |
+| `--gold-ink` | `#664300` | `#f0c050` | Text of ranking badges |
 | `--gold-2`, `--gold-3` / `--el-gold` | gold at the lightness of greys 2 and 3 | same | Background of ranking badges (`--el-gold`, follows `--el`) and of the “Active filters” band (`--gold-2`) |
-| `--svc-tidal` / `-ink` | `#000000` / `#ffffff` | `#ffffff` / `#000000` | Tidal listening link (background / text) |
-| `--svc-spotify` / `-ink` | `#1ed760` / `#000000` | same | Spotify listening link |
-| `--svc-youtube` / `-ink` | `#ff0033` / `#ffffff` | same | YouTube Music listening link |
-| `--svc-apple` / `-ink` | `#fa2d48` / `#ffffff` | same | Apple Music listening link |
-| `--svc-amazon` / `-ink` | `#34dde6` / `#000000` | same | Amazon Music listening link |
-| `--svc-deezer` / `-ink` | `#a238ff` / `#ffffff` | same | Deezer listening link |
-| `--comp-f` | `#b0279f` | `#f08ae0` | Female icon, heart in the footer |
-| `--comp-m` | `#2f63b0` | `#8cb4f0` | Male icon |
-| `--comp-nb` | `#18866a` | `#6fd6b4` | Non-binary icon |
+| `--svc-tidal` / `-ink` | `#111111` / `#eeeeee` | `#eeeeee` / `#111111` | Tidal listening link (background / text) |
+| `--svc-spotify` / `-ink` | `#1ed760` / `#111111` | same | Spotify listening link |
+| `--svc-youtube` / `-ink` | `#ff0033` / `#eeeeee` | same | YouTube Music listening link |
+| `--svc-apple` / `-ink` | `#fa2d48` / `#eeeeee` | same | Apple Music listening link |
+| `--svc-amazon` / `-ink` | `#34dde6` / `#111111` | same | Amazon Music listening link |
+| `--svc-deezer` / `-ink` | `#a238ff` / `#eeeeee` | same | Deezer listening link |
+| `--comp-f` | `#a31a93` | `#f08ae0` | Female icon, heart in the footer |
+| `--comp-m` | `#2459a3` | `#8cb4f0` | Male icon |
+| `--comp-nb` | `#037b60` | `#6fd6b4` | Non-binary icon |
 | `--comp-u` | `--mut` | `--mut` | Icon for an unverified composition |
-| `--on-fc` | `#ffffff` | (identical) | White text on a dark family fill |
+| `--on-fc` | `#eeeeee` | (identical) | White text on a dark family fill |
 | `--ink` | `#16161a` | (identical) | Ink text on a light family fill |
-| `--shade` | `#000` | (identical) | Base colour of shadows and of the scrim |
+| `--shade` | `#111111` | (identical) | Base colour of shadows and of the scrim |
 | `--scrim` | `--shade` at 47% | (identical) | Scrim behind the drawers: settings, filters (mobile) |
 | `--logo` | `url(logo.svg)` | `url(logo.svg)` | Logo in front of the site title (the same in both themes) |
 
@@ -65,14 +65,16 @@ All the values below are CSS variables from the `:root` block of `src/style.css`
 
 | Level | Grey, light | Grey, dark | Lightness (light / dark) | Family | Use |
 |---|---|---|---|---|---|
-| 0 | `--g-0` `#ffffff` | `#121214` | 1 / 0.18 | — | Content, header, fields |
-| 1 | `--g-1` `#f4f4f7` | `#1c1c20` | 0.968 / 0.228 | `--f-1` | Surfaces: filter column, neutral bands, information block, hovered row |
-| 2 | `--g-2` `#e8e8ee` | `#28282e` | 0.933 / 0.279 | `--f-2` | Elements on level 0, family cards and bands |
-| 3 | `--g-3` `#dcdce4` | `#34343c` | 0.897 / 0.328 | `--f-3` | Elements on level 1, rules |
-| 4 | `--g-4` `#d0d0da` | `#41414b` | 0.861 / 0.379 | `--f-4` | Elements on level 2, menu borders |
-| 5 | `--g-5` `#aeaeba` | `#5a5a66` | 0.755 / 0.472 | — | Outline of buttons and pills (`--btn-line`, light mode) |
-| 6 | `--g-6` `#82828c` | `#767683` | 0.61 / 0.57 | — | Outline of fields (`--line-strong`) |
-| 7 | `--g-7` `#575761` | `#b2b2be` | 0.46 / 0.767 | — | Secondary text (`--mut`) |
+| 0 | `--g-0` `#eeeeee` | `#121214` | 0.949 / 0.18 | — | Content, header, fields |
+| 1 | `--g-1` `#e4e4e6` | `#1c1c20` | 0.918 / 0.228 | `--f-1` | Surfaces: filter column, neutral bands, information block, hovered row |
+| 2 | `--g-2` `#d8d8de` | `#28282e` | 0.885 / 0.279 | `--f-2` | Elements on level 0, family cards and bands |
+| 3 | `--g-3` `#cdcdd4` | `#34343c` | 0.85 / 0.328 | `--f-3` | Elements on level 1, rules |
+| 4 | `--g-4` `#c2c2cb` | `#41414b` | 0.816 / 0.379 | `--f-4` | Elements on level 2, menu borders |
+| 5 | `--g-5` `#a1a1ad` | `#5a5a66` | 0.712 / 0.472 | — | Outline of buttons and pills (`--btn-line`, light mode) |
+| 6 | `--g-6` `#777781` | `#767683` | 0.573 / 0.57 | — | Outline of fields (`--line-strong`) |
+| 7 | `--g-7` `#4c4c55` | `#b2b2be` | 0.42 / 0.767 | — | Secondary text (`--mut`) |
+
+No pure white or black: the site's white is `#eeeeee` (`--g-0` in light mode, `--on-fc`), its black `#111111` (`--shade`, listening services). The other light levels were darkened to match, to keep the same contrast steps.
 
 **Two-level rule.** A small element that must stand out (button, pill, badge, segmented control, counter, chosen row of a menu) is
 always two levels above its background: grey 2 on white, grey 3 on grey 1. Large surfaces (hovered row of a table or list,
@@ -104,7 +106,7 @@ attribute is used.
 **Computing the vivid colours** (`vivid()`, `solid()`):
 - text and rules: lightness 0.49 in light mode, 0.75 in dark mode, with the highest chroma an sRGB screen can display
   (capped at 0.21 and 0.18);
-- fill: the most vivid colour possible, either dark under white text (contrast 5:1) or light under ink text (7:1). The
+- fill: the most vivid colour possible, either dark under white text (contrast 4.5:1) or light under ink text (7:1). The
   light one wins as soon as it reaches 80% of the dark one's chroma, except for blues and purples (240 to 300°). For
   greens and cyans (120 to 235°), the light fill is limited to a lightness of 0.80 and a chroma of 0.15, to avoid a
   fluorescent effect. A family can force the light fill (`light: true`, as pop and Asian pop do)
@@ -130,28 +132,28 @@ Values read in the rendered page (light theme for the fill):
 
 | Col. | Family | Id | Hue | Type | Light text `--fcl` | Dark text `--fcd` | Fill `--fsl` | Text on the fill |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Rock | `rock` | 25° | vivid | `oklch(0.49 0.193 25)` | `oklch(0.75 0.146 25)` | `oklch(0.57 0.224 25)` | white `--on-fc` |
-| 1 | Hard rock, Heavy metal & Grunge | `hard-rock-heavy-metal-grunge` | 20° | “burgundy” tone | `oklch(.42 .155 20)` | `oklch(.75 .12 20)` | `oklch(.39 .148 20)` | white `--on-fc` |
-| 1 | Metal | `metal` | 0° | “black” tone | `oklch(.30 0 0)` | `oklch(.84 0 0)` | `oklch(.20 0 0)` | white `--on-fc` |
-| 1 | Punk | `punk` | 50° | vivid | `oklch(0.49 0.126 50)` | `oklch(0.75 0.161 50)` | `oklch(0.73 0.177 50)` | ink `--ink` |
-| 1 | Blues | `blues` | 264° | vivid | `oklch(0.49 0.210 264)` | `oklch(0.75 0.124 264)` | `oklch(0.49 0.276 264)` | white `--on-fc` |
-| 1 | Jazz | `jazz` | 286° | vivid, fixed lightness | `oklch(0.42 0.210 286)` | `oklch(0.75 0.131 286)` | `oklch(0.42 0.236 286)` | white `--on-fc` |
-| 1 | Country & Folk | `country-folk` | 250° | “denim” tone | `oklch(.46 .10 250)` | `oklch(.77 .09 250)` | `oklch(.53 .105 250)` | white `--on-fc` |
-| 2 | Hip-Hop, Rap, R&B | `hip-hop-rap-rnb` | 55° | “brown” tone | `oklch(.44 .09 55)` | `oklch(.76 .08 60)` | `oklch(.45 .095 55)` | white `--on-fc` |
-| 2 | Pop | `pop` | 352° | vivid, light fill forced | `oklch(0.49 0.197 352)` | `oklch(0.75 0.171 352)` | `oklch(0.74 0.180 352)` | ink `--ink` |
-| 2 | Asian pop | `asian-pop` | 12° | vivid, light fill forced | `oklch(0.49 0.190 12)` | `oklch(0.75 0.149 12)` | `oklch(0.74 0.157 12)` | ink `--ink` |
-| 2 | French chanson & Pop | `french-chanson-pop` | 328° | vivid | `oklch(0.49 0.210 328)` | `oklch(0.75 0.180 328)` | `oklch(0.75 0.250 328)` | ink `--ink` |
-| 2 | Soul & Funk | `soul-funk` | 308° | vivid | `oklch(0.49 0.210 308)` | `oklch(0.75 0.163 308)` | `oklch(0.58 0.288 308)` | white `--on-fc` |
-| 2 | Electronic | `electronic` | 95° | vivid | `oklch(0.49 0.098 95)` | `oklch(0.75 0.149 95)` | `oklch(0.88 0.175 95)` | ink `--ink` |
-| 2 | Drum & bass | `drum-bass` | 112° | vivid | `oklch(0.49 0.105 112)` | `oklch(0.75 0.161 112)` | `oklch(0.9 0.193 112)` | ink `--ink` |
-| 2 | Bass music | `bass-music` | 105° | “olive” tone | `oklch(.45 .09 105)` | `oklch(.80 .10 105)` | `oklch(.45 .09 105)` | white `--on-fc` |
-| 3 | Reggae & Caribbean | `reggae-caribbean` | 190° | vivid | `oklch(0.49 0.082 190)` | `oklch(0.75 0.126 190)` | `oklch(0.8 0.134 190)` | ink `--ink` |
-| 3 | Latin America | `latin-america` | 165° | vivid | `oklch(0.49 0.100 165)` | `oklch(0.75 0.153 165)` | `oklch(0.74 0.150 165)` | ink `--ink` |
-| 3 | Africa | `africa` | 146° | vivid | `oklch(0.49 0.145 146)` | `oklch(0.75 0.180 146)` | `oklch(0.7 0.150 146)` | ink `--ink` |
-| 3 | Middle East, Maghreb & Asia | `middle-east-maghreb-asia` | 195° | “petrol” tone | `oklch(.45 .08 195)` | `oklch(.80 .08 195)` | `oklch(.45 .085 195)` | white `--on-fc` |
-| 3 | Western & Northern Europe | `western-northern-europe` | 212° | vivid | `oklch(0.49 0.083 212)` | `oklch(0.75 0.127 212)` | `oklch(0.8 0.135 212)` | ink `--ink` |
-| 3 | Eastern Europe & Balkans | `eastern-europe-balkans` | 234° | vivid | `oklch(0.49 0.099 234)` | `oklch(0.75 0.148 234)` | `oklch(0.74 0.150 234)` | ink `--ink` |
-| 3 | Experimental & Soundtracks | `experimental-soundtracks` | 0° | “grey” tone | `oklch(.47 0 0)` | `oklch(.77 0 0)` | `oklch(.53 0 0)` | white `--on-fc` |
+| 1 | Rock | `rock` | 25° | vivid | `oklch(0.455 0.179 25)` | `oklch(0.75 0.146 25)` | `oklch(0.55 0.216 25)` | white `--on-fc` |
+| 1 | Hard rock, Heavy metal & Grunge | `hard-rock-heavy-metal-grunge` | 20° | “burgundy” tone | `oklch(.385 .155 20)` | `oklch(.75 .12 20)` | `oklch(.39 .148 20)` | white `--on-fc` |
+| 1 | Metal | `metal` | 0° | “black” tone | `oklch(.265 0 0)` | `oklch(.84 0 0)` | `oklch(.20 0 0)` | white `--on-fc` |
+| 1 | Punk | `punk` | 50° | vivid | `oklch(0.455 0.117 50)` | `oklch(0.75 0.161 50)` | `oklch(0.73 0.177 50)` | ink `--ink` |
+| 1 | Blues | `blues` | 264° | vivid | `oklch(0.455 0.210 264)` | `oklch(0.75 0.124 264)` | `oklch(0.49 0.276 264)` | white `--on-fc` |
+| 1 | Jazz | `jazz` | 286° | vivid, fixed lightness | `oklch(0.385 0.210 286)` | `oklch(0.75 0.131 286)` | `oklch(0.42 0.236 286)` | white `--on-fc` |
+| 1 | Country & Folk | `country-folk` | 250° | “denim” tone | `oklch(.425 .10 250)` | `oklch(.77 .09 250)` | `oklch(.53 .105 250)` | white `--on-fc` |
+| 2 | Hip-Hop, Rap, R&B | `hip-hop-rap-rnb` | 55° | “brown” tone | `oklch(.405 .09 55)` | `oklch(.76 .08 60)` | `oklch(.45 .095 55)` | white `--on-fc` |
+| 2 | Pop | `pop` | 352° | vivid, light fill forced | `oklch(0.455 0.183 352)` | `oklch(0.75 0.171 352)` | `oklch(0.74 0.180 352)` | ink `--ink` |
+| 2 | Asian pop | `asian-pop` | 12° | vivid, light fill forced | `oklch(0.455 0.176 12)` | `oklch(0.75 0.149 12)` | `oklch(0.74 0.157 12)` | ink `--ink` |
+| 2 | French chanson & Pop | `french-chanson-pop` | 328° | vivid | `oklch(0.455 0.203 328)` | `oklch(0.75 0.180 328)` | `oklch(0.75 0.250 328)` | ink `--ink` |
+| 2 | Soul & Funk | `soul-funk` | 308° | vivid | `oklch(0.455 0.210 308)` | `oklch(0.75 0.163 308)` | `oklch(0.57 0.283 308)` | white `--on-fc` |
+| 2 | Electronic | `electronic` | 95° | vivid | `oklch(0.455 0.091 95)` | `oklch(0.75 0.149 95)` | `oklch(0.88 0.175 95)` | ink `--ink` |
+| 2 | Drum & bass | `drum-bass` | 112° | vivid | `oklch(0.455 0.098 112)` | `oklch(0.75 0.161 112)` | `oklch(0.9 0.193 112)` | ink `--ink` |
+| 2 | Bass music | `bass-music` | 105° | “olive” tone | `oklch(.415 .09 105)` | `oklch(.80 .10 105)` | `oklch(.45 .09 105)` | white `--on-fc` |
+| 3 | Reggae & Caribbean | `reggae-caribbean` | 190° | vivid | `oklch(0.455 0.076 190)` | `oklch(0.75 0.126 190)` | `oklch(0.8 0.134 190)` | ink `--ink` |
+| 3 | Latin America | `latin-america` | 165° | vivid | `oklch(0.455 0.093 165)` | `oklch(0.75 0.153 165)` | `oklch(0.74 0.150 165)` | ink `--ink` |
+| 3 | Africa | `africa` | 146° | vivid | `oklch(0.455 0.135 146)` | `oklch(0.75 0.180 146)` | `oklch(0.7 0.150 146)` | ink `--ink` |
+| 3 | Middle East, Maghreb & Asia | `middle-east-maghreb-asia` | 195° | “petrol” tone | `oklch(.415 .08 195)` | `oklch(.80 .08 195)` | `oklch(.45 .085 195)` | white `--on-fc` |
+| 3 | Western & Northern Europe | `western-northern-europe` | 212° | vivid | `oklch(0.455 0.077 212)` | `oklch(0.75 0.127 212)` | `oklch(0.8 0.135 212)` | ink `--ink` |
+| 3 | Eastern Europe & Balkans | `eastern-europe-balkans` | 234° | vivid | `oklch(0.455 0.092 234)` | `oklch(0.75 0.148 234)` | `oklch(0.74 0.150 234)` | ink `--ink` |
+| 3 | Experimental & Soundtracks | `experimental-soundtracks` | 0° | “grey” tone | `oklch(.435 0 0)` | `oklch(.77 0 0)` | `oklch(.53 0 0)` | white `--on-fc` |
 ## Typography
 
 | Token | Value |
