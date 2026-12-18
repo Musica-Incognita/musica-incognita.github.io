@@ -1,14 +1,14 @@
-/* police des drapeaux (assets/fonts, Twemoji CC BY 4.0) ; ne sert qu'aux drapeaux */
-/* polices du site, auto-hébergées (assets/fonts/, licence SIL OFL 1.1) : fichiers variables, un par alphabet,
-   téléchargés seulement si la page contient un caractère de leur plage */
+/* font of the flags (assets/fonts, Twemoji CC BY 4.0); used only for the flags */
+/* fonts of the site, self-hosted (assets/fonts/, licence SIL OFL 1.1): variable files, one per alphabet,
+   downloaded only if the page contains a character in their range */
 @font-face{font-family:"Archivo";font-style:normal;font-weight:600 800;font-display:swap;src:url(/assets/fonts/archivo-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"Archivo";font-style:normal;font-weight:600 800;font-display:swap;src:url(/assets/fonts/archivo-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
 @font-face{font-family:"Archivo";font-style:normal;font-weight:600 800;font-display:swap;src:url(/assets/fonts/archivo-vietnamese.woff2) format("woff2");unicode-range:U+0102-0103,U+0110-0111,U+0128-0129,U+0168-0169,U+01A0-01A1,U+01AF-01B0,U+0300-0301,U+0303-0304,U+0308-0309,U+0323,U+0329,U+1EA0-1EF9,U+20AB}
-/* Righteous : nom du site seul (logo), réduite aux lettres de « Musica Incognita » (Google Fonts, paramètre text=) */
+/* Righteous: name of the site only (logo), reduced to the letters of “Musica Incognita” (Google Fonts, text= parameter) */
 @font-face{font-family:"Righteous";font-style:normal;font-weight:400;font-display:swap;src:url(/assets/fonts/righteous-logo.woff2) format("woff2")}
-/* « & » des titres : celui d'Inter (classique) au lieu de celui d'Archivo (stylisé « Et »), même fichier qu'Inter */
+/* “&” of the titles: that of Inter (classic) instead of that of Archivo (stylised “Et”), same file as Inter */
 @font-face{font-family:"MI Esperluette";font-style:normal;font-weight:300 800;font-display:swap;src:url(/assets/fonts/inter-latin.woff2) format("woff2");unicode-range:U+0026}
-/* Pinyon Script : étiquette manuscrite du site classique */
+/* Pinyon Script: handwritten label of the classical site */
 @font-face{font-family:"Pinyon Script";font-style:normal;font-weight:400;font-display:swap;src:url(/classical/assets/fonts/pinyon-script.woff2) format("woff2")}
 @font-face{font-family:"Inter";font-style:normal;font-weight:300 800;font-display:swap;src:url(/assets/fonts/inter-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 @font-face{font-family:"Inter";font-style:normal;font-weight:300 800;font-display:swap;src:url(/assets/fonts/inter-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+02BD-02C5,U+02C7-02CC,U+02CE-02D7,U+02DD-02FF,U+0304,U+0308,U+0329,U+1D00-1DBF,U+1E00-1E9F,U+1EF2-1EFF,U+2020,U+20A0-20AB,U+20AD-20C4,U+2113,U+2C60-2C7F,U+A720-A7FF}
@@ -18,94 +18,94 @@
 @font-face{font-family:"Inter";font-style:normal;font-weight:300 800;font-display:swap;src:url(/assets/fonts/inter-greek.woff2) format("woff2");unicode-range:U+0370-0377,U+037A-037F,U+0384-038A,U+038C,U+038E-03A1,U+03A3-03FF}
 @font-face{font-family:"Inter";font-style:normal;font-weight:300 800;font-display:swap;src:url(/assets/fonts/inter-greek-ext.woff2) format("woff2");unicode-range:U+1F00-1FFF}
 @font-face{font-family:"Twemoji Country Flags";src:url(/assets/fonts/TwemojiCountryFlags.woff2) format("woff2");unicode-range:U+1F1E6-1F1FF;font-display:swap}
-/* VOICE everyday : un disquaire indépendant, pour flâner entre les bacs
-   IDEA les intercalaires colorés d'un bac à disques : chaque famille a sa couleur, reprise sur ses pages
-   PICTURE le mur de familles en couleurs pleines à l'accueil ; pochettes numérotées teintées pour les albums
-   COLOUR blanc / encre presque noire ; couleur de famille (oklch, une teinte par famille) ; gris ardoise pour les liens ; or pour l'étoile
-   TYPE Archivo 800 (titres) + Inter (texte)
-   LAYOUT barre du haut + filtres à gauche ; page en bandeau teinté puis contenu ; mobile : filtres en tiroir, tableaux en fiches
-   ÉCHELLES : n'utiliser que les variables ci-dessous (design system décrit dans docs/design-system/) ;
-   point de rupture : 800px (mobile).
-   COMPOSANTS (noms stables, voir docs/design-system/components.md) : bouton, sélecteur de langue, lien-bouton,
-   champ de recherche, liste à choix multiples, menu flottant, pastille sm / md, badge de classement, liens d'écoute,
-   liste en ligne, arbre des styles, bandeau de page, bandeau d'accueil, bandeau de filtres, carte de famille,
-   bloc coupé, tableau, classement, infobox, liste d'albums, pied de page ; génériques : champ (.field), pastille (.pill),
-   icône (.icon), carte (.card).
-   TAILLES : une seule échelle xs, sm, md, lg, xl, par les classes .sz-* (sur le composant ou sur un conteneur, qui
-   s'applique alors à tout ce qu'il contient) ; sans classe, chaque composant garde sa taille par défaut.
-   DENSITÉ : .dense et .airy resserrent ou aèrent tableaux, menus et listes. */
+/* VOICE everyday: an independent record shop, for strolling between the bins
+   IDEA the coloured dividers of a record bin: each family has its colour, used again on its pages
+   PICTURE the wall of families in solid colours on the home page; numbered, tinted sleeves for the albums
+   COLOUR white / nearly black ink; family colour (oklch, one hue per family); slate grey for the links; gold for the star
+   TYPE Archivo 800 (titles) + Inter (text)
+   LAYOUT top bar + filters on the left; page as a tinted band then content; mobile: filters as a drawer, tables as cards
+   SCALES: use only the variables below (design system described in docs/design-system/);
+   breakpoint: 800px (mobile).
+   COMPONENTS (stable names, see docs/design-system/components.md): button, language selector, link button,
+   search field, multiple-choice list, floating menu, pill sm / md, ranking badge, listening links,
+   inline list, style tree, page band, home band, filter band, family card,
+   clipped block, table, ranking, infobox, album list, footer; generic: field (.field), pill (.pill),
+   icon (.icon), card (.card).
+   SIZES: a single scale xs, sm, md, lg, xl, through the .sz-* classes (on the component or on a container, which then
+   applies to everything it contains); without a class, each component keeps its default size.
+   DENSITY: .dense and .airy tighten or loosen tables, menus and lists. */
 :root{color-scheme:light dark;
-  /* couleurs */
-  /* échelle de gris, du fond (0) vers l'encre : 0 à 4, les fonds ; 5, contour des boutons ; 6, contour des champs ; 7, texte
-     secondaire. Un petit élément qui doit ressortir (bouton, pastille, ligne choisie d'un menu…) est deux niveaux au-dessus de
-     son fond : --el, déclaré par chaque surface (voir « surfaces » plus bas) ; une grande surface (ligne survolée), un seul */
+  /* colours */
+  /* grey scale, from the background (0) towards the ink: 0 to 4, the backgrounds; 5, outline of the buttons; 6, outline of the fields; 7, secondary
+     text. A small element that must stand out (button, pill, chosen row of a menu…) is two levels above
+     its background: --el, declared by each surface (see “surfaces” below); a large surface (hovered row), only one */
   --g-0:light-dark(#eeeeee,#121214);--g-1:light-dark(#e4e4e6,#1c1c20);--g-2:light-dark(#d8d8de,#28282e);--g-3:light-dark(#cdcdd4,#34343c);--g-4:light-dark(#c2c2cb,#41414b);
   --g-5:light-dark(#a1a1ad,#5a5a66);--g-6:light-dark(#777781,#767683);--g-7:light-dark(#4c4c55,#b2b2be);
-  /* rôles : contenu et champs, page et surfaces (colonne, bandeaux, informations), filets, menus flottants */
+  /* roles: content and fields, page and surfaces (column, bands, information), rules, floating menus */
   --bg:var(--g-0);--page:var(--g-1);--box:var(--g-1);--line:var(--g-3);--input:var(--g-0);--menu:light-dark(var(--g-0),var(--g-1));
-  --el:var(--g-2);--el-on:light-dark(var(--g-1),var(--g-3));--line-on:light-dark(var(--g-6),var(--g-4));  /* bouton survolé, fond et contour : un seul niveau d'écart (en clair, fond un niveau au-dessus de la surface) */
-  --btn-line:light-dark(var(--g-5),transparent);  /* contour des boutons et pastilles : en clair, blancs et cernés ; en sombre, fond --el sans contour */
+  --el:var(--g-2);--el-on:light-dark(var(--g-1),var(--g-3));--line-on:light-dark(var(--g-6),var(--g-4));  /* hovered button, background and outline: a single level apart (in light mode, background one level above the surface) */
+  --btn-line:light-dark(var(--g-5),transparent);  /* outline of the buttons and pills: in light mode, white and outlined; in dark mode, --el background without an outline */
   --fg:light-dark(#16161a,#ececf0);--mut:var(--g-7);--line-strong:var(--g-6);
   --link:light-dark(#41475e,#b4b8c8);
-  /* états : choix en cours et boutons pleins ; cases cochées et compteur du bouton des filtres ; bordure d'un champ au focus */
+  /* states: current choice and solid buttons; ticked boxes and counter of the filter button; border of a focused field */
   --solid:var(--fg);--on-solid:var(--bg);--accent:var(--link);--on-accent:var(--bg);--focus-line:var(--rainbow);
-  --script:"Pinyon Script",cursive;--t-script:27px;  /* étiquette manuscrite du site classique */
-  /* listes du site classique : œuvres (« Pour commencer », enregistrement, durée ; page d'un interprète : enregistrement seul), compositeurs */
+  --script:"Pinyon Script",cursive;--t-script:27px;  /* handwritten label of the classical site */
+  /* lists of the classical site: works (“Good to start with”, recording, length; page of a performer: recording alone), composers */
   --wl-start:132px;--wl-rec:23%;--wl-min:58px;--wl-one:32%;--cl-w:340px;--sup-size:.68em;
-  /* or des classements : icône, texte, et l'échelle des fonds (même clarté que les gris de même niveau) ; --el-gold suit --el */
+  /* gold of the rankings: icon, text, and the scale of the backgrounds (same lightness as the greys of the same level); --el-gold follows --el */
   --gold:light-dark(#845800,#f0c050);--gold-ink:light-dark(#664300,#f0c050);
   --gold-2:light-dark(oklch(.885 .075 88),oklch(.279 .045 88));--gold-3:light-dark(oklch(.85 .1 88),oklch(.328 .055 88));--el-gold:var(--gold-2);
-  /* couleurs des services d'écoute, relevées sur leurs icônes et pages officielles (2026) ; texte lisible dessus.
-     Tidal : noir, blanc en mode sombre (logo noir et blanc) */
+  /* colours of the listening services, taken from their icons and official pages (2026); readable text on top.
+     Tidal: black, white in dark mode (black and white logo) */
   --svc-tidal:light-dark(#111111,#eeeeee);--svc-tidal-ink:light-dark(#eeeeee,#111111);--svc-spotify:#1ed760;--svc-spotify-ink:#111111;
   --svc-youtube:#ff0033;--svc-youtube-ink:#eeeeee;--svc-apple:#fa2d48;--svc-apple-ink:#eeeeee;
   --svc-amazon:#34dde6;--svc-amazon-ink:#111111;--svc-deezer:#a238ff;--svc-deezer-ink:#eeeeee;
   --comp-f:light-dark(#a31a93,#f08ae0);--comp-m:light-dark(#2459a3,#8cb4f0);--comp-nb:light-dark(#037b60,#6fd6b4);--comp-u:var(--mut);
   --on-fc:#eeeeee;--ink:#16161a;--shade:#111111;--scrim:color-mix(in srgb,var(--shade) 47%,transparent);
-  /* couleur de famille : posée par src/app.js (famVars) sur #main et les cartes via data-fam ; valeurs par défaut (teinte 45°) */
+  /* family colour: set by src/app.js (famVars) on #main and the cards through data-fam; default values (hue 45°) */
   --fcl:oklch(0.455 0.126 45);--fcd:oklch(0.75 0.155 45);--fsl:oklch(0.73 0.171 45);--fsd:oklch(0.73 0.171 45);--on-fs:var(--ink);
-  /* échelle de la famille, mêmes clartés que --g-1 à --g-4 (famScale de src/app.js) : bandeau et carte (2), éléments posés dessus (4) ; 1 et 3, réserve */
+  /* scale of the family, same lightnesses as --g-1 to --g-4 (famScale in src/app.js): band and card (2), elements placed on them (4); 1 and 3, in reserve */
   --f-1:light-dark(oklch(.918 .016 45),oklch(.228 .025 45));--f-2:light-dark(oklch(.885 .034 45),oklch(.279 .04 45));
   --f-3:light-dark(oklch(.85 .053 45),oklch(.328 .05 45));--f-4:light-dark(oklch(.816 .073 45),oklch(.379 .06 45));
-  /* filet multicolore (accueil, bandeaux de page hors familles, 404) : dégradé des couleurs vives des familles, tel que
-     src/app.js le calcule depuis FAM_COLOR (recopié ici pour l'affichage avant app.js et le catalogue ; un test d'interface vérifie l'égalité) */
+  /* rainbow rule (home page, bands of the pages outside the families, 404): gradient of the bright colours of the families, as
+     src/app.js computes it from FAM_COLOR (copied here for what is shown before app.js and for the catalogue; an interface test checks that they are equal) */
   --rainbow:linear-gradient(90deg,oklch(0.66 0.220 25),oklch(0.66 0.169 50),oklch(0.66 0.131 95),oklch(0.66 0.142 112),oklch(0.66 0.196 146),oklch(0.66 0.135 165),oklch(0.66 0.111 190),oklch(0.66 0.112 212),oklch(0.66 0.134 234),oklch(0.66 0.175 264),oklch(0.66 0.184 286),oklch(0.66 0.220 308),oklch(0.66 0.220 328),oklch(0.66 0.220 352),oklch(0.66 0.220 12));
-  --logo:url(logo.svg);  /* assets/logo.svg, généré par scripts/logo.py ; chemin relatif à assets/app.css */
-  /* polices et texte */
+  --logo:url(logo.svg);  /* assets/logo.svg, generated by scripts/logo.py; path relative to assets/app.css */
+  /* fonts and text */
   --disp:"MI Esperluette","Archivo",system-ui,sans-serif;--brand-font:"Righteous",var(--disp);--flag:"Twemoji Country Flags";--txt:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif;--mono:ui-monospace,"SF Mono",Menlo,Consolas,monospace;
   --t-2xs:11px;--t-xs:12px;--t-sm:13px;--t-ui:14px;--t-body:15px;--t-lead:16px;--t-md:18px;--t-lg:22px;
   --t-xl:clamp(24px,2.6vw,36px);--t-2xl:clamp(30px,4.2vw,46px);--t-3xl:clamp(32px,4.6vw,56px);
   --fw-light:300;--fw-regular:400;--fw-medium:500;--fw-semibold:600;--fw-bold:700;--fw-black:800;
   --lh-none:1;--lh-tight:1.05;--lh-card:1.1;--lh-snug:1.2;--lh-body:1.55;--tr-display:-.025em;--tr-title:-.015em;--tr-caps:.04em;
   --t-title-mob:clamp(var(--t-ui),4.4vw,var(--t-md));
-  /* espacements (pas de 4px) */
+  /* spacing (steps of 4px) */
   --s-0:2px;--s-1:4px;--s-2:8px;--s-3:12px;--s-4:16px;--s-5:20px;--s-6:24px;--s-7:32px;--s-9:48px;
-  /* rayons, traits, ombres */
+  /* radii, lines, shadows */
   --r-sm:6px;--r-md:12px;--r-lg:16px;--r-pill:20px;
   --bw:1px;--bw-strong:2px;--bw-accent:4px;
   --shadow-pop:0 10px 30px color-mix(in srgb,var(--shade) 13%,transparent);--shadow-drawer:2px 0 24px color-mix(in srgb,var(--shade) 27%,transparent);
   --underline-offset:3px;--link-line:45%;--focus-offset:2px;
-  /* opacités */
+  /* opacities */
   --o-dim:.4;--o-soft:.7;
   --ring:0 0 0 4px color-mix(in oklch,var(--fg) 8%,transparent);
   /* dimensions */
-  /* échelle des tailles de composants (xs à xl) : hauteur des contrôles, icônes, cases */
+  /* scale of the component sizes (xs to xl): height of the controls, icons, boxes */
   --ctl-h-xs:28px;--ctl-h-sm:32px;--ctl-h-md:40px;--ctl-h-lg:48px;--ctl-h-xl:56px;
   --icon-xs:14px;--icon-sm:16px;--icon-md:20px;--icon-lg:24px;--icon-xl:28px;--tile-ico:36px;
   --check-xs:12px;--check-sm:14px;--check-md:16px;--check-lg:20px;--check-xl:24px;
   --control-h:var(--ctl-h-md);--control-h-lg:var(--ctl-h-lg);--control-h-head:44px;--icon:var(--icon-md);--logo-size:56px;--t-brand:30px;--brand-w:4.75em;--head-p:15px;--check:var(--check-md);
   --header-h:85px;--foot-p:calc(var(--s-4) - var(--bw));--side-w:280px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--info-col-w:380px;--v-lines:1;
-  /* infobox de la fiche artiste (ordinateur) : part de hauteur d'une ligne de texte réservée : bloc (écran moins
-     en-tête, bandeau, pied) moins la légende, en 10 parts (2 lignes à 1 ligne, 4 à 2 lignes ; la hauteur d'une case
-     compte son filet). Sous-titre du bandeau (--sub-h, groupes ou membres) : la légende cède en marges (moins --cap-more)
-     presque toute sa hauteur, les lignes gardent la même hauteur pour tous */
+  /* infobox of the artist page (desktop): share of height reserved for one line of text: block (screen minus
+     header, band, footer) minus the caption, in 10 shares (2 rows of 1 line, 4 of 2 lines; the height of a cell
+     includes its rule). Subtitle of the band (--sub-h, bands or members): the caption gives up in margins (minus --cap-more)
+     nearly all of its height, the rows keep the same height for everyone */
   --info-unit:calc((var(--viewport-h) - var(--header-h) - var(--band-h) - var(--foot-h) - var(--cap-h)) / 10);--sub-h:0px;--cap-more:var(--s-1);--cap-p:clamp(var(--s-1),var(--s-4) - var(--sub-h) / 2 + var(--cap-more),var(--s-4));--cap-h:calc(2 * var(--cap-p) + var(--t-lg) * var(--lh-snug));--name-pad:calc((var(--s-4) + var(--s-1) + var(--t-ui) * var(--lh-body) + var(--s-3)) / 2);--band-h:0px;--top-h:0px;--title-h:0px;--cut-lines:5;--list-lines:3;--pg-w:82px;--pg-min-w:60px;--pg-third:calc(100% / 3);--foot-sep:calc(2 * var(--s-3) + var(--s-1));--foot-fs:min(var(--t-xs),(100vw - 2 * var(--gutter)) / 26.5);--intro-fs:min(var(--t-ui),(100vw - 2 * var(--gutter)) / 26.2);--foot-h:0px;--crumb-shift:calc(var(--gutter) / -2);--alb-p:calc(var(--gutter) + var(--crumb-shift));--rk-pos-w:30em;--res-art-w:26%;--res-orig-w:max(124px,15vw);--res-lk-w:clamp(160px,14vw,192px);--rk-pos-lines:3;--wt-lines:2;--gutter:clamp(16px,3vw,40px);
   --search-w:720px;--text-w:72ch;--label-w:40%;--menu-h:280px;--sugg-h:60vh;--sugg-w:calc(100vw - 2 * var(--s-3));--drawer-w:min(330px,86vw);
   --hero-pad:clamp(var(--s-6),3.5vw,var(--s-9));--chev:6px;--chev-gap:5px;--chev-bw:1.6px;--chev-rot:45deg;--clip-lines:2;--tile-lines:3;--inline-ico-shift:-.14em;--star-shift:-.22em;--inline-ico-size:1em;--viewport-h:100vh;
   --dur:.2s;--dur-side:.3s;--ease-side:cubic-bezier(.2,.7,.2,1);
-  /* carte du monde (#/map) : mer, pays sans artiste, sept niveaux selon le nombre d'artistes (seuils de src/app.js :
-     1, 5, 10, 25, 50, 100, 500+), du jaune pâle au turquoise très foncé par un vert-turquoise vif (l'inverse en mode nuit) ;
-     pays choisis en rouge orangé, hors de la gamme ; contour du pays survolé */
+  /* world map (#/map): sea, countries without an artist, seven levels depending on the number of artists (thresholds of src/app.js:
+     1, 5, 10, 25, 50, 100, 500+), from pale yellow to very dark turquoise through a bright green-turquoise (the reverse in dark mode);
+     chosen countries in orange red, outside the range; outline of the hovered country */
   --map-0:var(--g-2);--map-edge:var(--bg);--map-lv:var(--map-0);
   --map-lo:light-dark(oklch(0.96 0.07 105),oklch(0.33 0.05 195));--map-mid:light-dark(oklch(0.72 0.12 165),oklch(0.63 0.11 165));
   --map-hi:light-dark(oklch(0.31 0.065 195),oklch(0.93 0.15 105));
@@ -114,15 +114,15 @@
   --map-7:var(--map-hi);
   --map-on:light-dark(oklch(0.6 0.21 32),oklch(0.72 0.18 32));--map-hover:var(--fg);
   --map-h:72vh;--map-hint-bg:color-mix(in srgb,var(--bg) 55%,transparent);--map-ratio:9/4;--map-fade:var(--s-6);--map-swatch-w:var(--s-7);--map-swatch-h:var(--s-3);
-  /* empilement : en-tête < menus flottants < voile mobile < tiroir des filtres */
+  /* stacking: header < floating menus < mobile veil < filter drawer */
   --z-sticky:4;--z-header:5;--z-menu:10;--z-scrim:15;--z-drawer:20;--z-pass:30;
-  --o-figs:4;--o-line:40%;--to-solid:light-dark(oklch(.36 .125 18),oklch(.43 .125 18));--to-on:#fffaf0;--pass-logo:120px;--pass-lab:48px;--dur-lab:.7s;--dur-flip:.7s;--flip-0:perspective(600px) rotateY(0deg);--flip:perspective(600px) rotateY(180deg);--lab-hid:inset(-30% 100% -30% -10%);--lab-on:inset(-30% -10% -30% -10%);--pass-bg:var(--bg);--pass-to:light-dark(#fffdf8,#2a0c13);  /* écran de passage : son fond et celui de l'autre site (leur --g-0 ; bordeaux foncé pour le classique en sombre) */}
+  --o-figs:4;--o-line:40%;--to-solid:light-dark(oklch(.36 .125 18),oklch(.43 .125 18));--to-on:#fffaf0;--pass-logo:120px;--pass-lab:48px;--dur-lab:.7s;--dur-flip:.7s;--flip-0:perspective(600px) rotateY(0deg);--flip:perspective(600px) rotateY(180deg);--lab-hid:inset(-30% 100% -30% -10%);--lab-on:inset(-30% -10% -30% -10%);--pass-bg:var(--bg);--pass-to:light-dark(#fffdf8,#2a0c13);  /* transition screen: its background and that of the other site (their --g-0; dark burgundy for the classical site in dark mode) */}
 /*[main]*/
-/* couleur de famille : --fc pour le texte et les filets (lisible sur les niveaux 0 à 2), --fs pour les aplats sous texte blanc */
+/* family colour: --fc for text and rules (readable on levels 0 to 2), --fs for solid areas under white text */
 :root,main,.portal,[data-fam]{--fc:light-dark(var(--fcl),var(--fcd));--fs:light-dark(var(--fsl),var(--fsd))}
 /*[/main]*/
-/* ---------- site classique (/classical/, <html class="classical">) : mêmes rôles, autres valeurs. Gris réchauffés (crème, beige, marron),
-   bordeaux pour ce qui se clique ou se choisit, dégradé du bordeaux au beige au focus des champs ---------- */
+/* ---------- classical site (/classical/, <html class="classical">): same roles, other values. Warmer greys (cream, beige, brown),
+   burgundy for what is clicked or chosen, gradient from burgundy to beige when a field is focused ---------- */
 :root.classical{
   --to-solid:light-dark(#16161a,#ececf0);--to-on:light-dark(#eeeeee,#121214);--pass-bg:light-dark(#fffdf8,#2a0c13);--pass-to:light-dark(#eeeeee,#121214);
   --g-0:light-dark(#fffdf8,oklch(.185 .010 50));--g-1:light-dark(oklch(.967 .013 82),oklch(.225 .013 50));
@@ -134,17 +134,17 @@
   --solid:light-dark(oklch(.36 .125 18),oklch(.43 .125 18));--on-solid:#fffaf0;--accent:var(--solid);--on-accent:var(--on-solid);
   --focus-line:linear-gradient(90deg,light-dark(oklch(.48 .16 18),oklch(.72 .13 20)),light-dark(oklch(.58 .12 45),oklch(.78 .10 55)),light-dark(oklch(.70 .11 80),oklch(.84 .09 85)));
   --logo-size:64px;--t-brand:24px;
-  /* filet uni, de la couleur de la formation ou bordeaux ; surfaces des formations : les gris réchauffés de même niveau */
+  /* plain rule, in the colour of the ensemble or burgundy; surfaces of the ensembles: the warmer greys of the same level */
   --rainbow:linear-gradient(var(--solid),var(--solid));--fs:var(--solid);--on-fs:var(--on-solid);--fc:var(--link);
   --f-1:var(--g-1);--f-2:var(--g-2);--f-3:var(--g-3);--f-4:var(--g-4);--comp-f:var(--link);--comp-m:var(--mut);
   --gold-2:light-dark(oklch(.925 .05 84),oklch(.31 .04 75));--gold-3:light-dark(oklch(.875 .065 82),oklch(.38 .05 75));--gold-ink:var(--fg);
-  /* carte : du beige au bordeaux (l'inverse en sombre), pays choisis en vert ; six niveaux, le premier déjà un cran au-dessus de --map-lo */
+  /* map: from beige to burgundy (the reverse in dark mode), chosen countries in green; six levels, the first already one step above --map-lo */
   --map-lo:light-dark(oklch(.88 .06 78),oklch(.37 .045 45));--map-mid:light-dark(oklch(.64 .125 38),oklch(.58 .115 35));--map-hi:light-dark(oklch(.30 .11 18),oklch(.90 .06 80));
   --map-1:color-mix(in oklch,var(--map-mid) 33%,var(--map-lo));--map-2:color-mix(in oklch,var(--map-mid) 67%,var(--map-lo));--map-3:var(--map-mid);
   --map-4:color-mix(in oklch,var(--map-hi) 33%,var(--map-mid));--map-5:color-mix(in oklch,var(--map-hi) 67%,var(--map-mid));--map-6:var(--map-hi);
   --map-on:light-dark(oklch(.50 .10 155),oklch(.74 .12 155))}
 /*[classical]*/
-/* les formations et les époques, entre bordeaux, marron et beige : --fs aplat, --on-fs texte sur l'aplat */
+/* the ensembles and the eras, between burgundy, brown and beige: --fs solid area, --on-fs text on the solid area */
 [data-fam]{--on-fs:var(--on-solid)}
 :is([data-fam=orchestra],[data-fam=baroque]){--fs:light-dark(oklch(.33 .105 18),oklch(.36 .105 18))}
 [data-fam=ballet-stage]{--fs:light-dark(oklch(.52 .10 38),oklch(.48 .09 38))}
@@ -158,38 +158,38 @@
 /*[/classical]*/
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box}
-/* surfaces : couleur des éléments posés dessus (--el), deux niveaux de gris plus haut que leur fond. Fond blanc (0) : gris 2,
-   valeur de :root ; gris 1 (dont les lignes survolées) : gris 3 ; menus flottants : blancs en clair, gris 1 en foncé */
+/* surfaces: colour of the elements placed on them (--el), two levels of grey above their background. White background (0): grey 2,
+   value of :root; grey 1 (including the hovered rows): grey 3; floating menus: white in light mode, grey 1 in dark mode */
 aside,.ph,.hero,.infobox,.pg-box,.card,pre.code,table.wt tr:hover,ol.al li:hover{--el:var(--g-3);--el-on:light-dark(var(--g-2),var(--g-4));--line-on:light-dark(var(--g-6),var(--g-5));--el-gold:var(--gold-3)}
 #sugg,.ms .dd,.lsmenu{--el:light-dark(var(--g-2),var(--g-3))}
-.ph.fam,.portal{--el:var(--f-4)}  /* surfaces de famille (niveau 2) : bandeau, carte */
+.ph.fam,.portal{--el:var(--f-4)}  /* surfaces of a family (level 2): band, card */
 body{margin:0;background:var(--page);color:var(--fg);font:var(--fw-regular) var(--t-body)/var(--lh-body) var(--txt);overflow-x:clip}
 a{color:var(--link);text-decoration:none}
-/* pages d'une famille, d'un sous-genre ou d'un artiste, chaque sous-genre de la recherche filtrée (.fres) et l'artiste
-   d'une ligne du classement agrégé ou d'une pastille (artistes proches) : liens dans la couleur de la famille ; ailleurs, --link (gris neutre) */
+/* pages of a family, a subgenre or an artist, each subgenre of the filtered search (.fres) and the artist
+   of a row of the aggregate ranking or of a pill (related artists): links in the colour of the family; elsewhere, --link (neutral grey) */
 main[data-fam],.fres[data-fam],table.rk td[data-fam],ul.inl li[data-fam]{--link:var(--fc)}
-/* ces liens sont en graisse medium, sauf les liens gris communs à toutes les pages (fil d'Ariane, pied de page) */
+/* these links are in medium weight, except the grey links shared by every page (breadcrumb, footer) */
 :is(main,.fres,table.rk td,ul.inl li)[data-fam] a:not(.btn,.crumb *,.foot *){font-weight:var(--fw-medium)}
 a:hover{text-decoration:underline;text-underline-offset:var(--underline-offset)}
-/* liens gris dans le texte (accueil, À propos, API) : soulignés en permanence, d'un trait estompé (--link-line) qui
-   prend toute la couleur du lien au survol : le gris seul ne les distingue pas du texte.
-   Les liens dans la couleur d'une famille (sous un [data-fam] : pages de famille, recherche filtrée) n'en ont pas besoin */
+/* grey links within the text (home page, About, API): always underlined, with a faded line (--link-line) that
+   takes the full colour of the link on hover: grey alone does not set them apart from the text.
+   The links in the colour of a family (under a [data-fam]: family pages, filtered search) do not need it */
 :is(p,td.t) a:not(.btn,[data-fam] *){font-weight:var(--fw-regular);text-decoration:underline;text-decoration-color:color-mix(in srgb,currentColor var(--link-line),transparent);text-decoration-thickness:var(--bw);text-underline-offset:var(--underline-offset)}
 :is(p,td.t) a:not(.btn,[data-fam] *):hover{text-decoration-color:currentColor}
 :focus-visible{outline:var(--bw-strong) solid var(--link);outline-offset:var(--focus-offset)}
-/* titre de page : reçoit le focus après une navigation, mais ne s'active pas : pas de cadre */
+/* page title: receives the focus after a navigation, but is not activated: no frame */
 h2[tabindex="-1"]:focus{outline:none}
 input[type=checkbox]{accent-color:var(--accent);width:var(--c-check,var(--check));height:var(--c-check,var(--check));margin:0;flex:none}
-/* ---------- texte ---------- */
-b{font-weight:var(--fw-semibold)}  /* sinon « bolder » : 700 sur un texte à 400, 400 seulement à 300 */
-h2{font:var(--fw-bold) var(--t-2xl)/var(--lh-tight) var(--disp);letter-spacing:var(--tr-display);margin:0 0 var(--s-2);overflow-wrap:break-word}  /* nom d'un seul mot plus long que l'écran (SeeYouSpaceCowboy) */
+/* ---------- text ---------- */
+b{font-weight:var(--fw-semibold)}  /* otherwise “bolder”: 700 on a text at 400, only 400 at 300 */
+h2{font:var(--fw-bold) var(--t-2xl)/var(--lh-tight) var(--disp);letter-spacing:var(--tr-display);margin:0 0 var(--s-2);overflow-wrap:break-word}  /* name of a single word longer than the screen (SeeYouSpaceCowboy) */
 h3{font:var(--fw-semibold) var(--t-lg)/var(--lh-snug) var(--disp);letter-spacing:var(--tr-title);margin:var(--s-7) 0 var(--s-3)}
 h3 small{font:var(--fw-regular) var(--t-ui) var(--txt);letter-spacing:0;color:var(--mut)}
 p.lead{margin:var(--s-3) 0;font-size:var(--t-lead);font-weight:var(--fw-light);max-width:var(--text-w)}
-p.lead.wide{max-width:none}  /* toute la largeur (page « À propos ») */
+p.lead.wide{max-width:none}  /* full width (“About” page) */
 .sub-t,.hat{margin:0;font-size:var(--t-ui);color:var(--mut)}
-.hat{margin:0 0 var(--s-3) calc(var(--alb-p) - var(--gutter))}  /* alignée sur la liste qu'elle présente */
-/* discographie de base : introduction à gauche, tri à droite, alignés sur le texte et les liens d'écoute de la liste */
+.hat{margin:0 0 var(--s-3) calc(var(--alb-p) - var(--gutter))}  /* aligned with the list that it introduces */
+/* core discography: introduction on the left, order on the right, aligned with the text and the listening links of the list */
 .disc-h{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:var(--s-2) var(--s-4);margin:0 calc(var(--alb-p) - var(--gutter)) var(--s-3)}
 .disc-h>.hat{margin:0}
 .crumb{margin-bottom:var(--s-3);font-size:var(--t-sm);font-weight:var(--fw-light);color:var(--mut)}
@@ -198,8 +198,8 @@ p.lead.wide{max-width:none}  /* toute la largeur (page « À propos ») */
 .meta,.empty{color:var(--mut)}
 .empty{padding:var(--s-4) 0}
 .foot{clear:both;display:flex;flex-direction:column;gap:var(--s-3);align-items:center;margin-top:var(--s-9);padding-top:var(--foot-p);border-top:var(--bw) solid var(--line);font-size:var(--t-xs);color:var(--mut);text-align:center}
-/* liens gris du pied de page (pages annexes), séparés par des barres */
-/* toujours sur une ligne : l'espace autour des « | » (--s-3 de chaque côté) se réduit juste ce qu'il faut sur un écran étroit */
+/* grey links of the footer (secondary pages), separated by bars */
+/* always on one line: the space around the “|” (--s-3 on each side) shrinks just as much as needed on a narrow screen */
 .foot-nav{display:flex;justify-content:center;align-self:stretch;font-size:var(--foot-fs);white-space:nowrap}
 .foot-nav span{flex:0 1 var(--foot-sep);min-width:min-content;color:var(--line-strong)}
 .foot-nav a{flex:none;color:var(--mut)}
@@ -207,16 +207,16 @@ p.lead.wide{max-width:none}  /* toute la largeur (page « À propos ») */
 .flag{font-family:var(--flag);font-style:normal}
 .foot .heart{color:var(--comp-f)}
 .star{color:var(--gold)}
-#rank .star{color:inherit}  /* en-tête : de la couleur des autres icônes (blanche en sombre, noire en clair) */
-/* étoile bouton (fiche artiste) : sans cadre ; pleine quand les classements de l'album sont affichés */
+#rank .star{color:inherit}  /* header: in the colour of the other icons (white in dark mode, black in light mode) */
+/* star button (artist page): without a frame; solid when the rankings of the album are shown */
 button.star{padding:0;border:0;background:none;font:inherit;line-height:inherit;cursor:pointer}
 button.star:hover svg,button.star[aria-expanded=true] svg{fill:currentColor}
-/* étoile au trait dans le texte : taille et ligne de base des icônes de composition (.inline-ico) */
-/* étoile dans le texte : centrée à l'œil sur « Titre (année) », parenthèses comprises (un peu plus bas que les capitales) */
+/* line star within the text: size and baseline of the composition icons (.inline-ico) */
+/* star within the text: centred by eye on “Title (year)”, parentheses included (slightly lower than the capitals) */
 .star svg{display:inline-block;width:var(--inline-ico-size);height:var(--inline-ico-size);vertical-align:var(--star-shift)}
 .nowrap{white-space:nowrap}
 .dim{opacity:var(--o-dim)}
-/* ---------- échelle des tailles : variables lues par les composants (--c-* contrôles, --p-* pastilles, --k-* cartes) ---------- */
+/* ---------- scale of the sizes: variables read by the components (--c-* controls, --p-* pills, --k-* cards) ---------- */
 .sz-xs{--c-h:var(--ctl-h-xs);--c-px:var(--s-2);--c-px2:var(--s-1);--c-fs:var(--t-xs);--c-fs2:var(--t-xs);--c-icon:var(--icon-xs);--c-gap:var(--s-1);--c-check:var(--check-xs);
   --p-py:0;--p-px:var(--s-1);--p-fs:var(--t-2xs);--p-lh:var(--lh-body);--k-r:var(--r-sm);--k-px:var(--s-2);--k-py:var(--s-1);--k-fs:var(--t-ui)}
 .sz-sm{--c-h:var(--ctl-h-sm);--c-px:var(--s-3);--c-px2:var(--s-2);--c-fs:var(--t-sm);--c-fs2:var(--t-xs);--c-icon:var(--icon-sm);--c-gap:var(--s-1);--c-check:var(--check-sm);
@@ -227,66 +227,66 @@ button.star:hover svg,button.star[aria-expanded=true] svg{fill:currentColor}
   --p-py:var(--s-2);--p-px:var(--s-4);--p-fs:var(--t-lead);--p-lh:var(--lh-snug);--k-r:var(--r-lg);--k-px:var(--s-5);--k-py:var(--s-4);--k-fs:var(--t-lg)}
 .sz-xl{--c-h:var(--ctl-h-xl);--c-px:var(--s-6);--c-px2:var(--s-5);--c-fs:var(--t-md);--c-fs2:var(--t-lead);--c-icon:var(--icon-xl);--c-gap:var(--s-3);--c-check:var(--check-xl);
   --p-py:var(--s-2);--p-px:var(--s-5);--p-fs:var(--t-md);--p-lh:var(--lh-snug);--k-r:var(--r-lg);--k-px:var(--s-6);--k-py:var(--s-5);--k-fs:var(--t-xl)}
-/* densité : marges des cellules de tableau (--row-p) et des options de menu ou lignes de liste (--item-p) */
+/* density: margins of the table cells (--row-p) and of the menu options or list rows (--item-p) */
 .dense{--row-p:var(--s-2);--item-p:var(--s-1)}
 .airy{--row-p:var(--s-4);--item-p:var(--s-3)}
-/* icône SVG seule, à la taille de l'échelle */
+/* SVG icon alone, at the size of the scale */
 .icon{display:inline-block;flex:none;width:var(--c-icon,var(--icon));height:var(--c-icon,var(--icon));vertical-align:middle}
-/* compteurs (filtres, liste des styles, listes déroulantes) */
+/* counters (filters, list of styles, drop-down lists) */
 .cnt,.tree summary span,.tree label.s span,.ms .dd label>span:last-child{margin-left:auto;color:var(--mut);font-size:var(--t-xs);font-weight:var(--fw-regular);font-variant-numeric:tabular-nums}
 .inline-ico{display:inline-flex;align-items:center;vertical-align:var(--inline-ico-shift);line-height:var(--lh-none);white-space:nowrap}
 .inline-ico svg{display:block;height:var(--inline-ico-size);overflow:visible}
-/* ---------- en-tête ---------- */
+/* ---------- header ---------- */
 header{position:sticky;top:0;z-index:var(--z-header);display:flex;gap:var(--s-3);align-items:center;height:var(--header-h);padding:0 var(--s-6);background:var(--bg);border-bottom:var(--bw) solid var(--line)}
-/* logo et nom centrés sur la colonne des filtres (même largeur, marge de l'en-tête annulée) : la recherche commence
-   juste après son bord */
-header{--c-h:var(--control-h-head)}  /* recherche et boutons de l'en-tête : même hauteur */
+/* logo and name centred on the filter column (same width, margin of the header cancelled): the search starts
+   right after its edge */
+header{--c-h:var(--control-h-head)}  /* search and buttons of the header: same height */
 header h1{flex:none;display:flex;justify-content:center;width:var(--side-w);margin:0 calc(-1 * var(--s-3)) 0 calc(-1 * var(--s-6));padding:0 var(--s-6);font:var(--fw-regular) var(--t-brand)/var(--lh-none) var(--brand-font);letter-spacing:normal;white-space:nowrap}
 header h1 a{color:var(--fg)}
 header h1 a:hover{text-decoration:none}
 header h1 a{display:inline-flex;align-items:center;gap:var(--s-2)}
-/* nom sur deux lignes (« Musica » / « Incognita »), vinyle de la même hauteur (--logo-size), collés ; aligné à gauche sur
-   la colonne des filtres (marge --s-6) */
+/* name on two lines (“Musica” / “Incognita”), record of the same height (--logo-size), side by side; aligned on the left with
+   the filter column (margin --s-6) */
 header .brand-t{width:min-content;white-space:normal}
 header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--logo-size);background:var(--logo) center/contain no-repeat}
-/* ---------- passage d'un site à l'autre : écran plein, au fond de la page d'arrivée ---------- */
+/* ---------- from one site to the other: full screen, on the background of the page reached ---------- */
 .pass{position:fixed;inset:0;z-index:var(--z-pass);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:var(--s-2);padding:var(--gutter);background:var(--pass-bg);text-align:center}
 .pass[hidden]{display:none}
 .pass.to{animation:pass var(--dur-side) both;transition:background-color var(--dur-flip) ease-in-out}
-.pass.to:has(.flip){background:var(--pass-to)}  /* pendant que le logo se retourne : du fond de ce site à celui de l'autre */
+.pass.to:has(.flip){background:var(--pass-to)}  /* while the logo flips: from the background of this site to that of the other */
 .pass.end{animation:pass var(--dur-side) reverse both}
 .pass .disc{position:relative;width:var(--pass-logo);height:var(--pass-logo);margin-bottom:var(--s-3);transform-style:preserve-3d}
 .pass img{position:absolute;inset:0;width:100%;height:100%;backface-visibility:hidden}
-.pass img+img{transform:var(--flip)}  /* logo de l'autre site, au dos */
+.pass img+img{transform:var(--flip)}  /* logo of the other site, on the back */
 .pass .disc.flip{transform:var(--flip);animation:pass-flip var(--dur-flip) ease-in-out}
 .pass b{font:var(--fw-regular) var(--t-3xl)/var(--lh-none) var(--brand-font)}
-.pass span{height:var(--pass-lab)}  /* place de l'étiquette, vide au départ : rien ne bouge d'une page à l'autre */
-.pass:not(.to) span:empty{display:none}  /* arrivée sur le site principal : pas d'étiquette */
+.pass span{height:var(--pass-lab)}  /* space for the label, empty at the start: nothing moves from one page to the other */
+.pass:not(.to) span:empty{display:none}  /* arriving on the main site: no label */
 .pass .pass-lab{color:var(--link);font:var(--fw-regular) var(--pass-lab)/var(--lh-none) var(--script);white-space:nowrap;clip-path:var(--lab-hid);transition:clip-path var(--dur-lab) ease-in-out}
-.pass .pass-lab.on{clip-path:var(--lab-on)}  /* s'écrit de gauche à droite */
+.pass .pass-lab.on{clip-path:var(--lab-on)}  /* written from left to right */
 @keyframes pass{from{opacity:0}}
 @keyframes pass-flip{from{transform:var(--flip-0)}}
-/* étiquette du site classique, sous le nom */
+/* label of the classical site, below the name */
 .brand-t .lab{display:block;font:var(--fw-regular) var(--t-script)/var(--lh-none) var(--script);color:var(--link);white-space:nowrap}
 .searchwrap,.search{position:relative;flex:1;max-width:var(--search-w)}
-/* en-tête : la recherche prend toute la place laissée par les boutons (même écart --s-3 entre chacun) */
+/* header: the search takes all the space left by the buttons (same gap --s-3 between them) */
 .searchwrap{max-width:none;margin-left:var(--s-3)}
 .searchwrap .mag,.search .mag{position:absolute;left:var(--s-4);top:50%;transform:translateY(-50%);width:var(--c-icon,var(--icon));height:var(--c-icon,var(--icon));color:var(--mut);pointer-events:none}
 #q,.search>input{width:100%;height:var(--c-h,var(--control-h-lg));padding:0 var(--s-9);border:var(--bw) solid var(--line-strong);border-radius:var(--r-pill);background:var(--input);color:inherit;font:var(--fw-regular) var(--c-fs,var(--t-lead)) var(--txt)}
 #q::placeholder,.search>input::placeholder{color:var(--mut)}
 .searchwrap kbd{position:absolute;right:var(--s-4);top:50%;transform:translateY(-50%);padding:var(--s-1) var(--s-2);border-radius:var(--r-sm);background:var(--el);font:var(--fw-medium) var(--t-xs)/var(--lh-none) var(--txt);color:var(--mut);pointer-events:none}
-#q{text-overflow:ellipsis}  /* champ étroit : texte d'aide coupé par « … » */
+#q{text-overflow:ellipsis}  /* narrow field: help text cut with “…” */
 #q:focus~kbd{display:none}
-/* champs : un seul état de focus, bordure multicolore (le dégradé de l'accueil peint sous une bordure transparente, le
-   fond du champ par-dessus jusqu'à la bordure : compatible avec les coins arrondis) et halo gris */
+/* fields: a single focus state, rainbow border (the gradient of the home page painted under a transparent border, the
+   background of the field over it up to the border: compatible with the rounded corners) and grey halo */
 #q:focus,.search>input:focus,.ms>input:focus,.field:focus{border-color:transparent;background:linear-gradient(var(--input),var(--input)) padding-box,var(--focus-line) border-box;box-shadow:var(--ring);outline:0}
-/* ---------- boutons ---------- */
+/* ---------- buttons ---------- */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:var(--c-gap,var(--s-2));flex:none;height:var(--c-h,var(--control-h));padding:0 var(--c-px,var(--s-4));border:var(--bw) solid var(--btn-line);border-radius:var(--r-pill);background:light-dark(var(--g-0),var(--el));color:var(--fg);font:var(--fw-regular) var(--c-fs,var(--t-ui)) var(--txt);white-space:nowrap;cursor:pointer}
 .btn:hover{border-color:var(--line-on);text-decoration:none}
-@media (hover:hover){.btn:hover:not(:disabled,.solid,.quiet,.accent,.fam){background:var(--el-on)}}  /* écran tactile : pas de fond qui reste après un appui */
+@media (hover:hover){.btn:hover:not(:disabled,.solid,.quiet,.accent,.fam){background:var(--el-on)}}  /* touch screen: no background that stays after a tap */
 .btn svg{width:var(--c-icon,var(--icon));height:var(--c-icon,var(--icon));flex:none}
 .btn.ic{width:var(--c-h,var(--control-h));padding:0}
-/* variantes : plein (encre), discret (sans bordure), accent (bleu des liens), famille (aplat de la famille) */
+/* variants: solid (ink), quiet (no border), accent (blue of the links), family (solid colour of the family) */
 .btn.solid{border-color:var(--solid);background:var(--solid);color:var(--on-solid)}
 .btn.quiet{border-color:transparent;background:none}
 .btn.quiet:hover{border-color:transparent;background:var(--el)}
@@ -296,12 +296,12 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 .btn:disabled{opacity:var(--o-dim);cursor:default}
 .btn:disabled:hover{border-color:var(--btn-line)}
 #reset{width:100%}
-/* page introuvable (classe .p404 du body : notFound() de src/app.js, 404.html) : en-tête complet, sans la colonne des filtres
-   ni son bouton sur mobile ; textes et bouton centrés */
+/* page not found (.p404 class of the body: notFound() in src/app.js, 404.html): full header, without the filter column
+   or its button on mobile; texts and button centred */
 .p404 :is(aside,#menu){display:none}
 .p404 .layout{grid-template-columns:minmax(0,1fr)}
 .p404 main{border:0}
-.p404 .ph{padding-block:var(--s-9)}  /* bandeau plus épais que sur les autres pages */
+.p404 .ph{padding-block:var(--s-9)}  /* band thicker than on the other pages */
 .p404 main>.w{text-align:center}
 .p404 .lead{margin-inline:auto}
 .lsw{display:inline-flex;align-items:stretch;gap:var(--s-0);flex:none;height:var(--c-h,var(--control-h));padding:var(--s-0);border:var(--bw) solid var(--btn-line);border-radius:var(--r-pill);background:light-dark(var(--g-0),var(--el))}
@@ -311,18 +311,18 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
 .all{margin:var(--s-2) 0 0;padding:0;border:0;background:none;font:var(--fw-medium) var(--t-sm) var(--txt);color:var(--link);cursor:pointer}
 .all:hover{text-decoration:underline;text-underline-offset:var(--underline-offset)}
 .more{display:flex;justify-content:center;margin:var(--s-6) 0 var(--s-5)}
-/* « Remonter en haut », en bas à droite de chaque page, un peu plus grand que les autres boutons : collé au bas de l'écran tant
-   que la page continue, posé à la fin dans la marge du pied de page (marge négative : il n'occupe aucune place) ; visible
-   une fois descendu d'un demi-écran (classe .show, src/app.js) */
+/* “Back to top”, at the bottom right of each page, slightly larger than the other buttons: stuck to the bottom of the screen as long
+   as the page goes on, placed at the end in the margin of the footer (negative margin: it takes up no space); visible
+   after scrolling down half a screen (.show class, src/app.js) */
 .btn.totop{--c-h:calc(var(--control-h) + var(--s-1));--c-icon:calc(var(--icon) + var(--s-0));position:sticky;bottom:var(--s-5);display:flex;margin:0 var(--gutter) calc(-1 * var(--c-h)) auto;border-radius:var(--c-h);box-shadow:var(--shadow-pop);opacity:0;visibility:hidden;transition:opacity var(--dur),visibility var(--dur)}
 .btn.totop.show{opacity:1;visibility:visible}
-/* pagination du classement agrégé : une page par centaine, centrée au-dessus et au-dessous du tableau */
+/* pagination of the aggregate ranking: one page per hundred, centred above and below the table */
 .pager{container-type:inline-size;display:flex;justify-content:center;gap:var(--s-1);margin:var(--s-3) 0 var(--s-4)}
 .pg-strip{display:flex;gap:var(--s-2)}
-.pg-strip .btn{min-width:var(--pg-w);padding-inline:0}  /* toutes de la taille de la plus large, « 901-1000 » */
+.pg-strip .btn{min-width:var(--pg-w);padding-inline:0}  /* all of the size of the widest, “901-1000” */
 .pager .nav{display:none}
-/* toujours sur une ligne : les dix centaines (10 x --pg-w et 9 x --s-2 = 892 px) ou, si elles n'y tiennent pas, deux flèches à
-   chaque bout et, entre elles, les centaines qui défilent (trois à la fois sur un téléphone, celle en cours au milieu) */
+/* always on one line: the ten hundreds (10 x --pg-w and 9 x --s-2 = 892 px) or, if they do not fit, two arrows at
+   each end and, between them, the hundreds scrolling (three at a time on a phone, the current one in the middle) */
 @container (max-width:891.9px){
   .pager .nav{display:inline-flex}
   .pg-strip{flex:1;min-width:0;gap:0;overflow-x:auto;overscroll-behavior-x:contain;scrollbar-width:none}
@@ -332,53 +332,53 @@ header h1 a::before{content:"";flex:none;width:var(--logo-size);height:var(--log
   .pg-strip .btn:first-child{margin-left:auto}
   .pg-strip .btn:last-child{margin-right:auto}
 }
-/* ---------- menus flottants : suggestions de recherche et listes déroulantes ---------- */
+/* ---------- floating menus: search suggestions and drop-down lists ---------- */
 #sugg,.ms .dd{position:absolute;left:0;right:0;z-index:var(--z-menu);display:none;padding:var(--s-1);overflow:auto;background:var(--menu);border:var(--bw) solid var(--g-4);border-radius:var(--r-md);box-shadow:var(--shadow-pop)}
 #sugg{top:calc(100% + var(--s-2));max-height:var(--sugg-h);overscroll-behavior:contain}
 #sugg.open{display:block}
 .ms .dd{top:calc(var(--c-h,var(--control-h)) + var(--s-1));max-height:var(--menu-h)}
 .ms.open .dd{display:block}
-/* ---------- tiroirs : filtres (mobile, de la gauche) et paramètres (de la droite) ; voile derrière ---------- */
+/* ---------- drawers: filters (mobile, from the left) and settings (from the right); veil behind ---------- */
 #ov{position:fixed;inset:0;z-index:var(--z-scrim);display:none;background:var(--scrim)}
 body:is(.nav,.set) #ov{display:block}
 .drawer-top{display:flex;justify-content:space-between;align-items:center}
-/* paramètres : large comme la colonne des filtres ; chaque libellé au-dessus de son choix, sur toute la largeur ; « À propos » et la version en bas */
+/* settings: as wide as the filter column; each label above its choice, over the full width; “About” and the version at the bottom */
 #settings[aria-expanded=true]{border-color:var(--fg)}
 .setmenu{--el:var(--g-2);position:fixed;top:0;right:0;bottom:0;z-index:var(--z-drawer);display:flex;flex-direction:column;gap:var(--s-5);width:var(--side-w);padding:var(--s-4) var(--s-5) var(--s-5);overflow:auto;overscroll-behavior:contain;background:var(--bg);box-shadow:var(--shadow-drawer);transform:translateX(100%);visibility:hidden;transition:transform var(--dur),visibility var(--dur)}
 .setmenu.open{transform:none;visibility:visible;transition:transform var(--dur)}
 .setrow{display:flex;flex-direction:column;gap:var(--s-2)}
 .setrow>span{color:var(--fg);font:var(--fw-medium) var(--t-sm)/var(--lh-none) var(--txt)}
-/* choix : même largeur et même hauteur pour tous, dans toutes les langues ; leurs boutons aussi (parts égales) : la pastille
-   choisie garde donc sa taille ; 16 px dans la liste : pas de zoom automatique d'iOS */
+/* choices: same width and same height for all, in every language; their buttons too (equal shares): the chosen
+   pill therefore keeps its size; 16 px in the list: no automatic zoom on iOS */
 .setrow :is(.lsw,select){--c-h:var(--control-h);--c-fs:var(--t-lead);--c-fs2:var(--t-ui);width:100%}
 .setrow .lsw button{flex:1 1 0;min-width:0;padding-inline:var(--s-1)}
 .setfoot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:var(--s-3) var(--s-4);padding-top:var(--s-3);border-top:var(--bw) solid var(--line);font-size:var(--t-ui)}
 .setfoot span{color:var(--mut)}
-/* pilule pleine vers l'autre site, en bas du tiroir, au-dessus du filet : nom à gauche, flèche dans un rond aux couleurs inversées à droite */
+/* solid pill to the other site, at the bottom of the drawer, above the rule: name on the left, arrow in a circle with reversed colours on the right */
 #othersite{justify-content:space-between;margin-top:auto;padding-right:var(--s-1)}
 #othersite i{display:grid;place-items:center;flex:none;width:var(--ctl-h-xs);height:var(--ctl-h-xs);border-radius:var(--r-pill);background:var(--on-solid);color:var(--solid)}
 #othersite,#othersite i{transition:background-color var(--dur),border-color var(--dur),color var(--dur)}
 #othersite:focus-visible{--solid:var(--to-solid);--on-solid:var(--to-on)}
-@media (hover:hover){#othersite:hover{--solid:var(--to-solid);--on-solid:var(--to-on)}}  /* couleur du site où il mène */
+@media (hover:hover){#othersite:hover{--solid:var(--to-solid);--on-solid:var(--to-on)}}  /* colour of the site it leads to */
 #sugg a,.ms .dd label,.ms .dd .none{padding:var(--item-p,var(--s-2));border-radius:var(--r-sm);color:var(--fg);font-size:var(--t-ui)}
 #sugg a{display:block}
-/* suggestions en trois groupes titrés, séparés d'un filet : familles (800), sous-genres (600, <b>), artistes (400) */
+/* suggestions in three titled groups, separated by a rule: families (800), subgenres (600, <b>), artists (400) */
 #sugg [role=group]+[role=group]{margin-top:var(--s-1);padding-top:var(--s-1);border-top:var(--bw) solid var(--line)}
 #sugg .gt{padding:var(--s-2) var(--s-2) var(--s-1);color:var(--mut);font:var(--fw-medium) var(--t-xs)/var(--lh-snug) var(--txt)}
 #sugg .sg-family b{font-weight:var(--fw-black)}
 .ms .dd label{display:flex;gap:var(--s-2);align-items:center;margin:0;cursor:pointer}
 .ms .dd .none{color:var(--mut)}
 /*[classical]*/
-.ms .dd small{color:var(--mut);font-size:var(--t-xs);white-space:nowrap}  /* dates d'une époque */
+.ms .dd small{color:var(--mut);font-size:var(--t-xs);white-space:nowrap}  /* dates of an era */
 /*[/classical]*/
 #sugg a.on,#sugg a:hover,.ms .dd label:hover{background:var(--el);text-decoration:none}
-/* ---------- pastilles : sm (étiquettes, liens d'écoute), md (artistes, sélections) ---------- */
+/* ---------- pills: sm (labels, listening links), md (artists, selections) ---------- */
 .pill,.tag,.ls a,.ls button,ul.inl li,.ms .sel>span{display:inline-block;padding:var(--p-py,var(--s-0)) var(--p-px,var(--s-2));border:var(--bw) solid transparent;border-radius:var(--r-pill);background:var(--el);color:var(--mut);font-size:var(--p-fs,var(--t-xs));line-height:var(--p-lh,var(--lh-body));white-space:nowrap}
-/* pastilles md par défaut (spécificité nulle : une classe .sz-* les redimensionne) */
+/* pills are md by default (zero specificity: a .sz-* class resizes them) */
 :where(ul.inl,.ms .sel){--p-py:var(--s-1);--p-px:var(--s-3);--p-fs:var(--t-ui);--p-lh:var(--lh-snug)}
-/* comme les boutons : en clair, blanches et cernées ; les étiquettes (.tag) gardent un fond --el */
+/* like the buttons: in light mode, white and outlined; the labels (.tag) keep an --el background */
 .pill:not(.solid,.fam,.gold),.ls a,.ls button,ul.inl li{border-color:var(--btn-line);background:light-dark(var(--g-0),var(--el))}
-/* variantes : douce (texte encre), pleine (encre), or (classement), famille (teinte de la famille) */
+/* variants: soft (ink text), solid (ink), gold (ranking), family (tint of the family) */
 .pill.soft{color:var(--fg)}
 .pill.solid{border-color:var(--fg);background:var(--fg);color:var(--bg)}
 .pill.fam{background:var(--f-2);color:var(--fc)}
@@ -392,54 +392,54 @@ body:is(.nav,.set) #ov{display:block}
 .ls a:hover,.ls button:hover,a.pill:hover,button.pill:hover{border-color:var(--fg);background:var(--fg);color:var(--bg);text-decoration:none}
 button.pill{font-family:inherit;font-weight:inherit;cursor:pointer}
 .ls button.ok{border-color:var(--fg);color:var(--fg)}
-/* « ▶ Tidal » / « ▶ Écouter » : icône centrée verticalement sur le texte de la pastille */
+/* “▶ Tidal” / “▶ Listen”: icon centred vertically on the text of the pill */
 .ls .lsgo,.ls .lsm{display:inline-flex;align-items:center;gap:var(--s-1);margin-right:var(--s-1);vertical-align:bottom}
 .ls .lsgo svg,.ls .lsm svg{width:var(--t-xs);height:var(--t-xs);padding:0}
-/* lien du service choisi : pastille habituelle, aux couleurs du service au survol */
+/* link of the chosen service: usual pill, in the colours of the service on hover */
 .ls a.lsgo[data-s=tidal]:hover{border-color:var(--svc-tidal);background:var(--svc-tidal);color:var(--svc-tidal-ink)}
 .ls a.lsgo[data-s=spotify]:hover{border-color:var(--svc-spotify);background:var(--svc-spotify);color:var(--svc-spotify-ink)}
 .ls a.lsgo[data-s=youtube]:hover{border-color:var(--svc-youtube);background:var(--svc-youtube);color:var(--svc-youtube-ink)}
 .ls a.lsgo[data-s=apple]:hover{border-color:var(--svc-apple);background:var(--svc-apple);color:var(--svc-apple-ink)}
 .ls a.lsgo[data-s=amazon]:hover{border-color:var(--svc-amazon);background:var(--svc-amazon);color:var(--svc-amazon-ink)}
 .ls a.lsgo[data-s=deezer]:hover{border-color:var(--svc-deezer);background:var(--svc-deezer);color:var(--svc-deezer-ink)}
-.ls .lsm.anch{anchor-name:--ls;border-color:var(--fg)}  /* bouton du menu ouvert */
-/* menu des services d'écoute : popover sous son bouton (ancrage CSS ; retourné s'il manque de place) */
+.ls .lsm.anch{anchor-name:--ls;border-color:var(--fg)}  /* button of the open menu */
+/* menu of the listening services: popover below its button (CSS anchoring; flipped if there is not enough room) */
 .lsmenu{position-anchor:--ls;inset:auto;top:anchor(bottom);left:anchor(left);position-try-fallbacks:flip-block,flip-inline;margin:var(--s-1) 0 0;padding:var(--s-1);background:var(--menu);color:var(--fg);border:var(--bw) solid var(--g-4);border-radius:var(--r-md);box-shadow:var(--shadow-pop)}
 .lsmenu:popover-open{display:flex;flex-direction:column}
 .lsmenu a{padding:var(--item-p,var(--s-2));border-radius:var(--r-sm);color:var(--fg);font-size:var(--t-ui)}
 .lsmenu a:hover,.lsmenu a:focus-visible{background:var(--el);text-decoration:none}
 .lsmenu a.on{font-weight:var(--fw-medium)}
-@supports not (anchor-name:--ls){.lsmenu{inset:0;margin:auto}}  /* sans ancrage : au centre de l'écran */
+@supports not (anchor-name:--ls){.lsmenu{inset:0;margin:auto}}  /* without anchoring: in the middle of the screen */
 ul.inl{display:flex;flex-wrap:wrap;gap:var(--s-2);margin:var(--s-1) 0 var(--s-3);padding:0;list-style:none}
-ul.inl li{max-width:100%;overflow:hidden;color:var(--fg);text-overflow:ellipsis}  /* plus long que l'écran : coupé par « … », jamais de défilement latéral */
+ul.inl li{max-width:100%;overflow:hidden;color:var(--fg);text-overflow:ellipsis}  /* longer than the screen: cut with “…”, never any sideways scrolling */
 ul.inl small{color:var(--mut)}
-/* pastille : un bouton ; son lien la couvre tout entière, un niveau d'écart au survol, comme .btn */
+/* pill: a button; its link covers it entirely, one level apart on hover, like .btn */
 ul.inl:not(.portal *) li{position:relative}
 ul.inl:not(.portal *) a::after{content:"";position:absolute;inset:0}
 ul.inl:not(.portal *) a:is(:hover,:focus-visible){outline:none;text-decoration:none}
 ul.inl:not(.portal *) li:has(a:focus-visible){outline:var(--bw-strong) solid var(--link);outline-offset:var(--focus-offset)}
 @media (hover:hover){ul.inl:not(.portal *) li:hover{border-color:var(--line-on);background:var(--el-on)}}
-ul.inl .comp-u{display:none}  /* pastille : pas d'icône si la composition n'est pas vérifiée */
-:is(#simList,ul.inl.duo){--p-px:var(--s-4)}  /* deux lignes : le texte ne touche pas l'arrondi */
-#simList,#famList,ul.inl.duo,:is(#simList,#famList,ul.inl.duo)+.all{margin-inline:var(--crumb-shift)}  /* alignée sur le titre, même marge à droite */
-:is(#simList,.duo) small{display:block;overflow:hidden;text-overflow:ellipsis}  /* genre sur une deuxième ligne */
-:is(.pg-main :is(ul.inl,ol.al),ul.wl):has(+ .all){margin-bottom:0}  /* « Afficher plus » près de la liste qu'il déplie */
-ul.inl li[hidden]{display:none}  /* repliée (« Afficher plus ») : display des pastilles l'emporterait sur [hidden] */
+ul.inl .comp-u{display:none}  /* pill: no icon if the composition is not verified */
+:is(#simList,ul.inl.duo){--p-px:var(--s-4)}  /* two lines: the text does not touch the rounded end */
+#simList,#famList,ul.inl.duo,:is(#simList,#famList,ul.inl.duo)+.all{margin-inline:var(--crumb-shift)}  /* aligned with the title, same margin on the right */
+:is(#simList,.duo) small{display:block;overflow:hidden;text-overflow:ellipsis}  /* genre on a second line */
+:is(.pg-main :is(ul.inl,ol.al),ul.wl):has(+ .all){margin-bottom:0}  /* “Show more” close to the list that it expands */
+ul.inl li[hidden]{display:none}  /* collapsed (“Show more”): the display of the pills would win over [hidden] */
 .ms .sel>span{display:inline-flex;align-items:baseline;max-width:100%;padding-right:var(--s-1);border-color:var(--solid);background:var(--solid);color:var(--on-solid)}
-.ms .sel>span>span{min-width:0;overflow:hidden;text-overflow:ellipsis}  /* nom trop long : « … », croix toujours visible */
+.ms .sel>span>span{min-width:0;overflow:hidden;text-overflow:ellipsis}  /* name too long: “…”, cross always visible */
 .ms .sel button{flex:none;margin-left:var(--s-1);padding:0 var(--s-1);border:0;background:none;color:inherit;font:inherit;font-weight:var(--fw-regular);opacity:var(--o-soft);cursor:pointer}
 .ms .sel button:hover{opacity:1}
-/* ---------- mise en page ---------- */
-/* 1re colonne : largeur de la colonne des filtres (ouverte ou repliée en rail), suivie pendant l'animation */
+/* ---------- layout ---------- */
+/* 1st column: width of the filter column (open or collapsed to a rail), followed during the animation */
 .layout{display:grid;grid-template-columns:auto minmax(0,1fr);min-height:calc(var(--viewport-h) - var(--header-h))}
 main{display:flex;flex-direction:column;min-width:0;padding:0 0 var(--foot-p);background:var(--bg);border-left:var(--bw) solid var(--line)}
-/* contenu étiré : le pied de page (hors de .w) reste en bas d'une page courte */
+/* stretched content: the footer (outside .w) stays at the bottom of a short page */
 main>div.w{flex:1;padding:0 var(--gutter)}
-/* même marge sous le pied (padding de main) qu'entre son filet et la signature (--foot-p) */
-main>.foot{margin-inline:0;padding-inline:var(--gutter)}  /* filet sur toute la largeur de la page, à droite des filtres */
+/* same margin below the footer (padding of main) as between its rule and the signature (--foot-p) */
+main>.foot{margin-inline:0;padding-inline:var(--gutter)}  /* rule over the full width of the page, to the right of the filters */
 .tbl{overflow-x:auto}
-/* accueil : cartes de familles en une, deux ou trois colonnes d'au moins 330 px (avec les écarts --s-4 : 676 et 1022 px). Quatre groupes
-   (.col) en deux moitiés (.half) : sur deux colonnes, une moitié par colonne ; sur trois, les deux groupes du milieu l'un sous l'autre */
+/* home page: family cards in one, two or three columns of at least 330 px (with the --s-4 gaps: 676 and 1022 px). Four groups
+   (.col) in two halves (.half): on two columns, one half per column; on three, the two middle groups one below the other */
 .fams{container-type:inline-size}
 .fams-h{display:flex;align-items:center;justify-content:flex-end;gap:var(--s-3);margin-bottom:var(--s-4)}
 .fams-h>.hat{margin:0}
@@ -456,18 +456,18 @@ main>.foot{margin-inline:0;padding-inline:var(--gutter)}  /* filet sur toute la 
   .half:last-child>.col:first-child{grid-area:2 / 2}
   .half:last-child>.col:last-child{grid-area:1 / 3 / 3 / 4}
 }
-/* triées par nombre d'artistes : cartes directement dans la grille, ligne par ligne */
+/* sorted by number of artists: cards directly in the grid, row by row */
 .cols.flat{grid-template-rows:none}
 .cols.flat>.half{display:none}
 .mob,aside .drawer-top{display:none}
-/* ---------- colonne des filtres ---------- */
+/* ---------- filter column ---------- */
 aside{position:sticky;top:var(--header-h);width:var(--side-w);height:calc(var(--viewport-h) - var(--header-h));overflow:auto;display:flex;flex-direction:column;padding:var(--s-5) var(--s-6) 0;font-size:var(--t-ui);scrollbar-width:thin}
 .side-main>label:not(.chk){display:block;margin:var(--s-5) 0 var(--s-2);font:var(--fw-medium) var(--t-sm) var(--txt);color:var(--fg)}
 .side-main>label:first-of-type{margin-top:0}
-/* pied de colonne : « Réinitialiser les filtres », affiché s'il y a des filtres ; en bas de la colonne si elle est courte
-   (sections repliées), collé en bas de la zone visible sinon, les filtres défilant dessous */
+/* foot of the column: “Reset the filters”, shown if there are filters; at the bottom of the column if it is short
+   (sections collapsed), stuck to the bottom of the visible area otherwise, the filters scrolling below it */
 .side-main{flex:1 0 auto}
-.side-foot{position:sticky;bottom:0;margin-top:var(--s-5);padding:var(--s-4) 0 var(--s-5);background:var(--page)}  /* sans filet : l'espacement seul le sépare */
+.side-foot{position:sticky;bottom:0;margin-top:var(--s-5);padding:var(--s-4) 0 var(--s-5);background:var(--page)}  /* without a rule: spacing alone separates it */
 .ms{position:relative}
 .ms>input,.field{width:100%;height:var(--c-h,var(--control-h));padding:0 var(--c-px,var(--s-4));border:var(--bw) solid var(--line-strong);border-radius:var(--r-pill);background:var(--input);color:inherit;font:inherit;font-size:var(--c-fs,1em)}
 .field::placeholder{color:var(--mut)}
@@ -478,8 +478,8 @@ aside label.chk:has(#fRanked),.chks{margin-top:var(--s-3)}
 #fComp .inline-ico,aside label.chk .inline-ico.star{justify-content:center;width:var(--s-7);font-size:var(--t-body)}
 .tree summary{display:flex;align-items:center;gap:var(--s-2);padding:var(--s-1) 0;font-weight:var(--fw-medium);list-style:none;cursor:pointer}
 .tree summary::-webkit-details-marker{display:none}
-/* sections repliables de la colonne des filtres (Composition, Styles) : repliées par défaut, titre comme les autres
-   intitulés, nombre de choix actifs puis chevron à droite */
+/* collapsible sections of the filter column (Composition, Styles): collapsed by default, title like the other
+   headings, number of active choices then chevron on the right */
 .fold>summary{display:flex;align-items:center;gap:var(--s-2);margin:var(--s-5) 0 var(--s-2);font:var(--fw-medium) var(--t-sm) var(--txt);color:var(--fg);list-style:none;cursor:pointer}
 .fold>summary::-webkit-details-marker{display:none}
 .fold-n{margin-left:auto;font-variant-numeric:tabular-nums}
@@ -493,39 +493,39 @@ aside label.chk:has(#fRanked),.chks{margin-top:var(--s-3)}
 .tree label.s a{flex:1;color:inherit}
 .tree label.s a:hover{color:var(--fg);text-decoration:none}
 .tree label.s:has(input:checked) a,.tree label.s.cur a{color:var(--fg);font-weight:var(--fw-medium)}
-/* ---------- bandeaux pleine largeur : en-tête de page et accueil ---------- */
+/* ---------- full-width bands: page header and home page ---------- */
 .ph,.hero{margin:0 calc(-1 * var(--gutter)) var(--s-6);padding:var(--s-6) var(--gutter);border-bottom:var(--bw-accent) solid var(--fc)}
-/* bandeau de page : par défaut fond de l'accueil et filet multicolore ; familles, sous-genres et artistes (.fam) : teinte
-   et filet de leur famille */
-.ph{padding-block:var(--s-4);background:var(--box);border-image:var(--rainbow) 1}  /* même marge au-dessus du fil d'Ariane et sous le titre */
-/* nom sans sous-titre (sous-genre, artiste) : pas de marge sous le titre, le bandeau garde sa marge intérieure */
+/* page band: by default, background of the home page and rainbow rule; families, subgenres and artists (.fam): tint
+   and rule of their family */
+.ph{padding-block:var(--s-4);background:var(--box);border-image:var(--rainbow) 1}  /* same margin above the breadcrumb and below the title */
+/* name without a subtitle (subgenre, artist): no margin below the title, the band keeps its inner margin */
 .ph>h2:last-child{margin-bottom:0}
-/* fiche artiste : groupes ou membres en sous-titre, à la même distance des lettres du nom que du filet : l'interligne
-   du nom compte dans la première, d'où une marge plus petite au-dessus */
+/* artist page: bands or members as a subtitle, at the same distance from the letters of the name as from the rule: the line height
+   of the name counts in the first, hence a smaller margin above */
 .ph:has(>.sub-t):has(~.pg .art-s){padding-bottom:var(--s-3)}
 .ph:has(~.pg .art-s)>h2{margin-bottom:var(--s-1)}
-.ph>.sub-t:empty::before{content:"\a0"}  /* sans groupe ni membre : ligne gardée, même bandeau pour tous les artistes */
-/* fil d'Ariane en retrait à gauche du titre : moitié de la marge latérale */
+.ph>.sub-t:empty::before{content:"\a0"}  /* without a band or members: line kept, same band height for every artist */
+/* breadcrumb set back to the left of the title: half of the side margin */
 .ph .crumb{margin-left:var(--crumb-shift)}
 .ph.fam{margin-bottom:0;background:var(--f-2);border-image:none;border-bottom:0}
-/* filet de la famille (familles, sous-genres, artistes), à l'aplat comme la légende de l'infobox : élément à part,
-   collé sous l'en-tête quand on fait défiler (ordinateur) */
+/* rule of the family (families, subgenres, artists), in the solid colour like the caption of the infobox: separate element,
+   stuck below the header when scrolling (desktop) */
 .ph-line{height:var(--bw-accent);margin:0 calc(-1 * var(--gutter)) var(--s-6);background:var(--fs)}
-.ph-line.rainbow{display:none;background:var(--rainbow)}  /* classement, carte : mobile seulement, où il se colle sous le titre */
+.ph-line.rainbow{display:none;background:var(--rainbow)}  /* ranking, map: mobile only, where it sticks under the title */
 .hero{position:relative;padding-block:var(--s-6);margin-bottom:var(--s-6);background:var(--box);border-image:var(--rainbow) 1;text-align:center}
-/* texte, masqué quand le bandeau est replié : il ne reste que les chiffres (hauteur animée par src/app.js) */
+/* text, hidden when the band is collapsed: only the figures are left (height animated by src/app.js) */
 .hero-t{display:flex;flex-direction:column;gap:var(--s-5);padding-block:calc(var(--hero-pad) - var(--s-6)) var(--s-5)}
 .hero-t[hidden]{display:none}
 .hero-t.anim{overflow:hidden}
-/* triangle : déplier ou replier, en haut à droite, sans fond ni contour (.quiet) pour rester discret ; zone à toucher plus
-   grande que le bouton */
+/* triangle: expand or collapse, at the top right, without a background or an outline (.quiet) to stay discreet; area to touch larger
+   than the button */
 #heroTgl{--c-h:var(--s-6);--c-icon:var(--s-3);position:absolute;top:var(--s-1);right:var(--s-1);color:var(--mut)}
-#heroTgl::after{content:"";position:absolute;inset:calc(-1 * var(--s-1)) calc(-1 * var(--s-1)) calc(-1 * var(--s-3)) calc(-1 * var(--s-3))}  /* jusqu'au coin, sans déborder de l'écran */
+#heroTgl::after{content:"";position:absolute;inset:calc(-1 * var(--s-1)) calc(-1 * var(--s-1)) calc(-1 * var(--s-3)) calc(-1 * var(--s-3))}  /* up to the corner, without going off the screen */
 #heroTgl:hover{background:none}
-@media (hover:hover){#heroTgl:hover{background:var(--g-2)}}  /* un seul ton d'écart ; rien ne reste après un toucher */
+@media (hover:hover){#heroTgl:hover{background:var(--g-2)}}  /* a single tone apart; nothing stays after a touch */
 #heroTgl svg{transition:transform var(--dur)}
 #heroTgl[aria-expanded=false] svg{transform:scaleY(-1)}
-/* accueil : textes un cran plus gras qu'ailleurs */
+/* home page: texts one step bolder than elsewhere */
 .hero h2{max-width:none;margin:0;font-size:var(--t-3xl);font-weight:var(--fw-black);text-wrap:balance}
 .hero p{max-width:none;margin:0 0 var(--s-3);font-size:var(--t-lead);color:var(--mut);text-wrap:balance}
 .hero p.note{margin-bottom:0;font-size:var(--t-body)}
@@ -536,16 +536,16 @@ aside label.chk:has(#fRanked),.chks{margin-top:var(--s-3)}
 .hero .figs b{display:block;margin-bottom:var(--s-1);color:var(--fg);font:var(--fw-black) var(--t-xl)/var(--lh-none) var(--disp);letter-spacing:var(--tr-title);white-space:nowrap}
 .filt{margin:var(--s-4) 0 0;padding:var(--s-2) var(--s-4);border-radius:var(--r-md);background:var(--gold-2);color:var(--fg);font-size:var(--t-sm)}
 .filt+.ph,.filt+.hero{margin-top:var(--s-4)}
-/* filtres actifs juste sous le bandeau, alignés sur les titres de section ; fiches (mobile) : sous les informations */
+/* active filters right below the band, aligned with the section titles; cards (mobile): below the information */
 :is(.ph,.ph-line)+.filt{margin:calc(-1 * var(--s-2)) 0 var(--s-5) var(--crumb-shift)}
 .pg>.filt{margin:0 0 var(--s-4)}
-.art-s>.filt{margin:0 0 var(--s-5) var(--crumb-shift)}  /* fiche artiste : en tête des albums, défile avec eux */
-/* ---------- cartes de famille (accueil) ---------- */
+.art-s>.filt{margin:0 0 var(--s-5) var(--crumb-shift)}  /* artist page: at the head of the albums, scrolls with them */
+/* ---------- family cards (home page) ---------- */
 .portal{overflow:hidden;border-radius:var(--r-md);background:var(--f-2);break-inside:avoid}
 .portal h4{margin:0;padding:var(--s-4);background:var(--fs);font:var(--fw-bold) var(--t-lg)/var(--lh-card) var(--disp);letter-spacing:var(--tr-title)}
-/* icône de la famille à gauche, sur la hauteur du nom et des chiffres */
+/* icon of the family on the left, over the height of the name and the figures */
 .portal h4 a{display:grid;grid-template:"ico nom" "ico nb" / var(--tile-ico) minmax(0,1fr);column-gap:var(--s-3);color:var(--on-fs)}
-@media (hover:hover){.portal:has(h4 a:hover){outline:var(--bw) solid color-mix(in srgb,var(--fc) var(--o-line),transparent)}}  /* titre survolé : contour léger autour de la tuile, à sa couleur */
+@media (hover:hover){.portal:has(h4 a:hover){outline:var(--bw) solid color-mix(in srgb,var(--fc) var(--o-line),transparent)}}  /* hovered title: light outline around the tile, in its colour */
 .portal h4 svg{grid-area:ico;align-self:center;width:100%}
 .portal h4 span{grid-area:nb;margin-top:var(--s-1);font:var(--fw-regular) var(--t-sm)/var(--lh-body) var(--txt);letter-spacing:normal}
 .portal ul.inl{margin:0;padding:var(--s-3) var(--s-4) var(--s-1);gap:var(--s-1) var(--s-3);line-height:var(--lh-body)}
@@ -553,25 +553,25 @@ aside label.chk:has(#fRanked),.chks{margin-top:var(--s-3)}
 .portal ul.inl li{padding:0;border:0;background:none;font-size:var(--t-sm);line-height:inherit}
 .portal ul.inl a{color:var(--fg)}
 .portal ul.inl a:hover{color:var(--fc)}
-.portal .all{margin:0 var(--s-4) var(--s-4);color:var(--fc)}  /* couleur du genre, comme les sous-genres survolés */
-/* dernière tuile : l'autre site, à ses couleurs (beige du classique, à texte foncé ; noir et gris du site principal, plus bas). Pas le
-   bordeaux du classique : trop proche de celui de « Hard rock, Heavy metal & Grunge » */
+.portal .all{margin:0 var(--s-4) var(--s-4);color:var(--fc)}  /* colour of the genre, like the hovered subgenres */
+/* last tile: the other site, in its colours (beige of the classical site, with dark text; black and grey of the main site, further down). Not the
+   burgundy of the classical site: too close to that of “Hard rock, Heavy metal & Grunge” */
 .portal.other{--fs:light-dark(oklch(.84 .06 80),oklch(.88 .035 80));--on-fs:var(--ink);--c-on:oklch(.40 .05 60);--c-fig:light-dark(var(--c-on),oklch(.88 .035 80));--fc:var(--c-fig);--f-2:light-dark(oklch(.885 .017 80),oklch(.279 .015 80))}
-.portal.other h4{padding:0;border-radius:0 0 var(--r-lg) var(--r-lg)}  /* coins du bas en retrait : pas de liseré foncé derrière les chiffres */
-.portal.other h4 a{grid-template:"ico nom go" "nb nb nb" / var(--tile-ico) minmax(0,1fr) auto;gap:var(--s-4) var(--s-3);align-items:center;padding:var(--s-4) var(--s-4) 0}  /* un gros bouton : toute la tuile est le lien */
-.portal.other i{grid-area:go;display:grid;place-items:center;width:var(--ctl-h-sm);height:var(--ctl-h-sm);border-radius:var(--r-pill);background:var(--on-fs);color:var(--fs);transition:background-color var(--dur)}  /* bouton rond, à droite du bandeau */
-/* survol, clavier : bouton et textes passent ensemble à une nuance voisine, --c-on sur le bandeau, --c-fig sur le fond des chiffres */
+.portal.other h4{padding:0;border-radius:0 0 var(--r-lg) var(--r-lg)}  /* bottom corners set back: no dark fringe behind the figures */
+.portal.other h4 a{grid-template:"ico nom go" "nb nb nb" / var(--tile-ico) minmax(0,1fr) auto;gap:var(--s-4) var(--s-3);align-items:center;padding:var(--s-4) var(--s-4) 0}  /* one big button: the whole tile is the link */
+.portal.other i{grid-area:go;display:grid;place-items:center;width:var(--ctl-h-sm);height:var(--ctl-h-sm);border-radius:var(--r-pill);background:var(--on-fs);color:var(--fs);transition:background-color var(--dur)}  /* round button, to the right of the strip */
+/* hover, keyboard: button and texts move together to a neighbouring shade, --c-on on the strip, --c-fig on the background of the figures */
 .portal.other:has(a:focus-visible){--on-fs:var(--c-on);--fg:var(--c-fig);--mut:var(--c-fig)}
 @media (hover:hover){.portal.other:hover{--on-fs:var(--c-on);--fg:var(--c-fig);--mut:var(--c-fig)}}
 .portal.other :is(a,.o-figs,strong){transition:color var(--dur)}
 .portal.other i svg{grid-area:auto;width:var(--icon-md);height:var(--icon-md)}
 .portal.other h4 a:hover{text-decoration:none}
 .portal.other h4 a:hover b{text-decoration:underline;text-underline-offset:var(--underline-offset)}
-.portal.other .o-figs{color:var(--mut);background:var(--f-2);padding:var(--s-4);display:grid;grid-template-columns:repeat(var(--o-figs),minmax(0,1fr));justify-items:center;margin:0 calc(-1 * var(--s-4));font-size:var(--t-xs);text-align:center;white-space:nowrap}  /* une ligne, colonnes égales : un mot long déborde un peu de la sienne, à côté d'un court */
+.portal.other .o-figs{color:var(--mut);background:var(--f-2);padding:var(--s-4);display:grid;grid-template-columns:repeat(var(--o-figs),minmax(0,1fr));justify-items:center;margin:0 calc(-1 * var(--s-4));font-size:var(--t-xs);text-align:center;white-space:nowrap}  /* one line, equal columns: a long word goes slightly beyond its own, next to a short one */
 .portal.other .o-figs span{grid-area:auto;justify-self:center;margin:0;font-size:inherit}
 .portal.other strong{display:block;color:var(--fg);margin-bottom:var(--s-1);font:var(--fw-black) var(--t-lg)/var(--lh-none) var(--disp);letter-spacing:var(--tr-title)}
-/* ---------- recherche filtrée : bandeaux pleine largeur qui replient une famille (.ffam, à son aplat) ou un de ses
-   sous-genres (.fres, à sa teinte claire) ---------- */
+/* ---------- filtered search: full-width bands that collapse a family (.ffam, in its solid colour) or one of its
+   subgenres (.fres, in its light tint) ---------- */
 :is(.ffam,.fres){margin:var(--s-1) calc(-1 * var(--gutter)) 0;padding-inline:var(--gutter)}
 .ffam[open]+.ffam{margin-top:var(--s-6)}
 :is(.ffam,.fres)>summary{display:flex;align-items:center;gap:var(--s-4);margin-inline:calc(-1 * var(--gutter));padding:var(--s-3) var(--alb-p);font-size:var(--t-sm);list-style:none;cursor:pointer}
@@ -587,13 +587,13 @@ aside label.chk:has(#fRanked),.chks{margin-top:var(--s-3)}
 :is(.ffam,.fres)>summary::after{content:"";flex:none;width:var(--chev);height:var(--chev);margin:0 var(--chev-gap);border:solid;border-width:0 var(--chev-bw) var(--chev-bw) 0;transform:rotate(calc(-1 * var(--chev-rot)));transition:transform var(--dur)}
 :is(.ffam,.fres)[open]>summary::after{transform:rotate(var(--chev-rot))}
 .fres>.all{margin-bottom:var(--s-4)}
-/* texte coupé à deux lignes + « Afficher tout » */
+/* text cut at two lines + “Show all” */
 .clip{max-height:var(--clip,calc(var(--clip-lines) * var(--lh-body) * var(--t-lead)));overflow:hidden}
 .clip.open,.clip.fits{max-height:none}
 .clip p.lead{margin:0;max-width:none}
-.clip:has(>p.lead),.clip:has(>p.lead)+.all{margin-inline:var(--crumb-shift)}  /* alignée sur les titres de section */
-.portal .clip{--clip-lines:var(--tile-lines);--clip:calc(var(--s-3) + var(--clip-lines) * (var(--lh-body) * var(--t-sm) + var(--s-1)));margin:0}  /* marge du haut, puis chaque ligne et l'écart qui la suit */
-/* ---------- tableaux ---------- */
+.clip:has(>p.lead),.clip:has(>p.lead)+.all{margin-inline:var(--crumb-shift)}  /* aligned with the section titles */
+.portal .clip{--clip-lines:var(--tile-lines);--clip:calc(var(--s-3) + var(--clip-lines) * (var(--lh-body) * var(--t-sm) + var(--s-1)));margin:0}  /* top margin, then each line and the gap that follows it */
+/* ---------- tables ---------- */
 code{padding:0 var(--s-1);border-radius:var(--r-sm);background:var(--el);font:var(--t-sm)/var(--lh-body) var(--mono)}
 pre.code{margin:var(--s-2) 0 var(--s-4);padding:var(--s-3) var(--s-4);overflow-x:auto;border:var(--bw) solid var(--line);border-radius:var(--r-md);background:var(--box)}
 pre.code code{padding:0;background:none}
@@ -601,114 +601,114 @@ table.wt{width:100%;margin:var(--s-2) 0 var(--s-4);border-collapse:collapse;font
 table.wt th{padding:var(--s-2) var(--row-p,var(--s-3));border-bottom:var(--bw) solid var(--line);font:var(--fw-medium) var(--t-sm) var(--txt);color:var(--mut);text-align:left}
 table.wt td{padding:var(--row-p,var(--s-3));border-bottom:var(--bw) solid var(--line);text-align:left;vertical-align:top}
 table.wt tr:hover td{background:var(--g-1)}
-/* tableaux et listes à filets entre les lignes : aucun trait au-dessus de la première, donc aucun sous la dernière
-   ligne visible (lignes repliées par « Afficher plus » : [hidden]) */
+/* tables and lists with rules between the rows: no line above the first one, hence none below the last
+   visible row (rows collapsed by “Show more”: [hidden]) */
 table.wt tr:not([hidden]):not(:has(~ tr:not([hidden])))>td,ol.al li:not([hidden]):not(:has(~ li:not([hidden]))){border-bottom:0}
 table.wt td.t{font-weight:var(--fw-medium)}
-/* tableaux d'artistes et de sous-genres (.tall) : lignes d'au moins deux lignes de texte, contenu centré verticalement */
+/* tables of artists and subgenres (.tall): rows of at least two lines of text, content centred vertically */
 table.wt.tall td{height:calc(var(--wt-lines) * var(--t-ui) * var(--lh-body) + var(--row-p,var(--s-3)) + var(--row-p,var(--s-3)));vertical-align:middle}
 table.rk td.m,table.rk td.r{width:1%;text-align:right;white-space:nowrap;font:var(--fw-bold) var(--t-md) var(--disp)}
-/* rang : colonne centrée, titre compris */
+/* rank: centred column, title included */
 table.rk th.r,table.rk td.r{text-align:center}
-/* positions : colonne resserrée (album et artiste gagnent la place) */
+/* positions: tighter column (album and artist gain the space) */
 table.rk td.p{width:var(--rk-pos-w);font-size:var(--t-xs);color:var(--mut)}
-/* toutes les lignes à la hauteur de trois lignes de positions (les plus longues) : tableau régulier */
-table.rk td.p{height:calc(var(--rk-pos-lines) * var(--t-xs) * var(--lh-body) + var(--row-p,var(--s-3)) + var(--row-p,var(--s-3)))}  /* hauteur d'une cellule = minimum, marges comprises */
+/* every row as high as three lines of positions (the longest): regular table */
+table.rk td.p{height:calc(var(--rk-pos-lines) * var(--t-xs) * var(--lh-body) + var(--row-p,var(--s-3)) + var(--row-p,var(--s-3)))}  /* height of a cell = minimum, margins included */
 table.rk td.t{font-size:var(--t-md)}
-/* tableau élargi dans les marges de la page, d'un bord à l'autre */
+/* table widened into the margins of the page, from one edge to the other */
 .tbl{margin-inline:calc(-1 * var(--gutter))}
 table.rk td{vertical-align:middle}
-/* colonne des liens d'écoute, en fin de ligne (classement agrégé, tableaux d'artistes) */
+/* column of the listening links, at the end of the row (aggregate ranking, tables of artists) */
 table.wt td.lk{width:1%;white-space:nowrap;text-align:right}
 table.wt td.lk .ls{margin-left:0}
-/* recherche filtrée : mêmes colonnes dans tous les tableaux, quel que soit leur contenu ; l'album prend la place restante */
+/* filtered search: same columns in every table, whatever their content; the album takes the remaining space */
 .fres table.wt{table-layout:fixed}
 .fres th:first-child{width:var(--res-art-w)}
 .fres th:nth-child(2){width:var(--res-orig-w)}
 .fres th.lk{width:var(--res-lk-w)}
 .fres td{overflow-wrap:break-word}
-.fres :is(td.nowrap,td.lk,.ls){white-space:normal}  /* place comptée : le bouton de copie passe à la ligne sous un long nom de service */
+.fres :is(td.nowrap,td.lk,.ls){white-space:normal}  /* space is tight: the copy button goes to the next line below a long service name */
 .fres .ls>*{white-space:nowrap}
 table.rk .eq{display:block;font:var(--fw-regular) var(--t-xs) var(--txt);color:var(--mut)}
 /* ---------- infobox ---------- */
-@media (max-height:640px){:root{--cap-more:0px}}  /* écran bas : la place va aux lignes */
+@media (max-height:640px){:root{--cap-more:0px}}  /* low screen: the space goes to the rows */
 .infobox{float:right;clear:right;width:var(--infobox-w);margin:0 0 var(--s-5) var(--s-7);overflow:hidden;border:var(--bw) solid var(--line);border-radius:var(--r-md);border-collapse:separate;border-spacing:0;background:var(--box);font-size:var(--t-sm)}
 .infobox caption{caption-side:top;padding:var(--s-3) var(--s-4);border-radius:var(--r-md) var(--r-md) 0 0;background:var(--fs);color:var(--on-fs);font:var(--fw-semibold) var(--t-md)/var(--lh-snug) var(--disp);text-align:left}
 .infobox th{width:var(--label-w);padding:var(--s-2) var(--s-2) var(--s-2) var(--s-4);color:var(--mut);font-weight:var(--fw-regular);text-align:left;vertical-align:top}
 .infobox td{padding:var(--s-2) var(--s-4) var(--s-2) var(--s-2)}
 .infobox tr+tr th,.infobox tr+tr td{border-top:var(--bw) solid var(--line)}
-/* sous-titre dans la même case que son contenu : ils restent ensemble quand les lignes s'étirent (colonne d'informations) */
+/* subtitle in the same cell as its content: they stay together when the rows stretch (information column) */
 .infobox .hd{margin-bottom:var(--s-1);font-size:var(--t-sm);font-weight:var(--fw-medium);color:var(--mut)}
 .infobox td[colspan]{padding-left:var(--s-4)}
-/* fiche artiste : contenu à gauche, informations générales en colonne à droite, du bandeau au pied de page, collée
-   au bord droit (sur mobile : encadré au-dessus des albums) */
+/* artist page: content on the left, general information as a column on the right, from the band to the footer, stuck
+   to the right edge (on mobile: a box above the albums) */
 .pg{display:flex;flex-direction:column}
-/* bloc des informations : fond --box, sans bordure ni arrondi, trait gris dessous ; le tableau le remplit. Sur mobile,
-   pleine largeur, collé au filet du bandeau, au-dessus du contenu */
+/* information block: --box background, without a border or rounded corners, grey line below; the table fills it. On mobile,
+   full width, stuck to the rule of the band, above the content */
 .pg-info{order:-1;margin:calc(-1 * var(--s-6)) calc(-1 * var(--gutter)) var(--s-5)}
 .pg-box{display:flex;flex-direction:column;background:var(--box);border-bottom:var(--bw) solid var(--line)}
 .pg-info .infobox{flex:1;float:none;width:100%;margin:0;table-layout:fixed;border:0;border-radius:0;background:none;font-size:var(--t-body)}
 .pg-info .infobox caption{padding:var(--cap-p) var(--s-5);border-radius:0;font-size:var(--t-lg);text-align:center}
-.pg-info .infobox th{padding:var(--s-3) var(--s-2) var(--s-3) var(--s-5);vertical-align:middle}  /* 40 % (--label-w) ; mise en page fixe : colonnes identiques pour tous */
+.pg-info .infobox th{padding:var(--s-3) var(--s-2) var(--s-3) var(--s-5);vertical-align:middle}  /* 40% (--label-w); fixed layout: identical columns for everyone */
 .pg-info .infobox td{padding:var(--s-3) var(--s-5) var(--s-3) var(--s-2)}
 .pg-info .infobox td[colspan]{padding-left:var(--s-5)}
-/* fiche artiste : hauteur de ligne fixe, la même pour tous les artistes : sa part du bloc sur ordinateur
-   (--info-unit), au moins ses --v-lines lignes de texte (tr.l1, tr.l2) ; sans marge haute ni basse, le texte centré
-   verticalement : une valeur sur 2 lignes ou un écran bas réduisent l'espace autour, jamais la hauteur d'une ligne
-   d'un artiste à l'autre, et la page ne défile pas. Le tableau n'est pas étiré (l'étirement suivrait le contenu) */
+/* artist page: fixed row height, the same for every artist: its share of the block on desktop
+   (--info-unit), at least its --v-lines lines of text (tr.l1, tr.l2); without a top or bottom margin, the text centred
+   vertically: a value on 2 lines or a low screen reduce the space around it, never the height of a row
+   from one artist to the next, and the page does not scroll. The table is not stretched (stretching would follow the content) */
 .pg-info .infobox:has(tr[class^="l"]){flex:none}
 .pg-info .infobox tr[class^="l"]>*{height:max(var(--v-lines) * var(--lh-body) * var(--t-body) + var(--bw) + var(--bw),var(--v-lines) * var(--info-unit));padding-block:0;vertical-align:middle}
 .pg-info .infobox .v{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:var(--v-lines);overflow:hidden}
 .pg-info .infobox tr.l2{--v-lines:2}
 .infobox .na{color:var(--mut)}
 .pg-main>h3:first-child,.art-s:first-child>h3{margin-top:0}
-/* titres de section (fiches artiste et sous-genre) alignés sur le fil d'Ariane, contenu sur le nom */
+/* section titles (artist and subgenre pages) aligned with the breadcrumb, content with the name */
 h3.sec{margin-left:var(--crumb-shift)}
-/* fiche artiste : l'album recommandé prime sur le nom de la catégorie (titre de section petit, album grand) */
+/* artist page: the recommended album matters more than the name of the category (small section title, large album) */
 .art-s>h3{font-size:var(--t-lead)}
 .art-s ol.al li{font-size:var(--t-md)}
 #albMore,#famMore,#discMore,.fres>.all,.wl+.all{margin-left:calc(var(--alb-p) - var(--gutter))}
-.tbl:has(+ .all)>table{margin-bottom:0}  /* bouton près du tableau qu'il déplie */
-.art-s .al-t{font-weight:var(--fw-light)}  /* année ; le titre a sa graisse */
+.tbl:has(+ .all)>table{margin-bottom:0}  /* button close to the table that it expands */
+.art-s .al-t{font-weight:var(--fw-light)}  /* year; the title has its own weight */
 .art-s ol.al i,.art-s ol.al li::before{font-size:var(--t-lg)}
 .art-s ol.al i{font-weight:var(--fw-semibold)}
-/* ---------- carte générique : bande de titre à l'aplat de la famille, corps sur fond --box (modèle de l'infobox) ---------- */
+/* ---------- generic card: title strip in the solid colour of the family, body on a --box background (model of the infobox) ---------- */
 .card{overflow:hidden;border:var(--bw) solid var(--line);border-radius:var(--k-r,var(--r-md));background:var(--box)}
 .card>.card-h{margin:0;padding:var(--k-py,var(--s-3)) var(--k-px,var(--s-4));background:var(--fs);color:var(--on-fs);font:var(--fw-semibold) var(--k-fs,var(--t-md))/var(--lh-snug) var(--disp);letter-spacing:var(--tr-title)}
 .card>.card-b{padding:var(--k-py,var(--s-3)) var(--k-px,var(--s-4))}
 .card.plain>.card-h{background:none;color:var(--fg)}
-/* ---------- listes d'albums numérotées ---------- */
-/* toute la largeur de la zone ; le contenu garde --alb-p de chaque côté, numéros alignés sur le titre de la section */
+/* ---------- numbered album lists ---------- */
+/* full width of the area; the content keeps --alb-p on each side, numbers aligned with the title of the section */
 ol.al{margin:var(--s-2) calc(-1 * var(--gutter)) var(--s-3);padding:0;list-style:none;counter-reset:al;overflow:hidden}
 ol.al li{position:relative;display:grid;grid-template-columns:1fr auto;column-gap:var(--s-3);align-items:baseline;padding:var(--item-p,var(--s-2)) var(--alb-p) var(--item-p,var(--s-2)) calc(var(--alb-p) + var(--s-7));border-bottom:var(--bw) solid var(--line);counter-increment:al}
 ol.al li::before{content:counter(al);position:absolute;left:var(--alb-p);top:var(--item-p,var(--s-2));width:var(--s-5);font:var(--fw-bold) var(--t-lead)/var(--lh-body) var(--disp);color:var(--fc);font-variant-numeric:tabular-nums}
 ol.al i{font-size:var(--t-lead);font-weight:var(--fw-medium);font-style:normal}
-/* album (.al-t) à gauche, liens d'écoute en fin de ligne ; album survolé en surbrillance */
+/* album (.al-t) on the left, listening links at the end of the row; hovered album highlighted */
 ol.al li:hover{background:var(--g-1)}
 ol.al .ls{margin-left:0}
-ol.al li[hidden]{display:none}  /* albums repliés (« Afficher plus ») : la grille de li l'emporterait sur [hidden] */
-/* liens d'écoute centrés verticalement sur l'album et ses classements */
+ol.al li[hidden]{display:none}  /* collapsed albums (“Show more”): the grid of li would win over [hidden] */
+/* listening links centred vertically on the album and its rankings */
 ol.al li:has(>.al-c:not([hidden]),>.al-s){grid-template-areas:"t ls" "c ls"}
 ol.al li:has(>.al-c:not([hidden]),>.al-s)>.al-t{grid-area:t}
 ol.al li:has(>.al-c:not([hidden]),>.al-s)>:is(.al-c,.al-s){grid-area:c}
 ol.al li:has(>.al-c:not([hidden]),>.al-s)>.ls{grid-area:ls;align-self:center}
-/* numéro centré verticalement lui aussi (sur toute la hauteur de la ligne, marges comprises) */
+/* number centred vertically too (over the whole height of the row, margins included) */
 ol.al li:has(>.al-c:not([hidden]),>.al-s)::before{top:0;bottom:0;display:flex;align-items:center}
-/* fiche artiste : badges de classement sur leur propre ligne, sous l'album et son lien d'écoute */
+/* artist page: ranking badges on their own line, below the album and its listening link */
 .al-c{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:var(--s-1);margin-top:var(--s-1)}
 .al-c .tag{margin:0}
 .al-c[hidden]{display:none}
-/* sous l'album : artiste (icône de composition), puis pays (discographie de base d'un sous-genre) */
+/* below the album: artist (composition icon), then country (core discography of a subgenre) */
 .al-s{grid-column:1/-1;display:grid;gap:var(--s-0);margin-top:var(--s-1);font-size:var(--t-ui);color:var(--mut)}
-/* liste sans numéros */
+/* list without numbers */
 ol.al.plain li{padding-inline:var(--alb-p)}
 ol.al.plain li::before{content:none}
-/* ---------- carte du monde (#/map) : recherche, carte zoomable (src/app.js, buildMap), boutons de zoom, info au survol ---------- */
+/* ---------- world map (#/map): search, zoomable map (src/app.js, buildMap), zoom buttons, information on hover ---------- */
 .mapw{margin-top:var(--s-5)}
-/* au-dessus de la carte : pays au hasard à gauche, zoom à droite (hors de la carte, qui n'a pas de cadre) */
+/* above the map: random country on the left, zoom on the right (outside the map, which has no frame) */
 .map-bar{display:flex;gap:var(--s-2);align-items:center;justify-content:space-between;margin-bottom:var(--s-2)}
-/* largeur imposée : sans elle, la hauteur maximale rétrécirait aussi la largeur (proportions gardées) et la carte
-   se calerait à gauche. Ni fond ni contour : la mer est la page ; les bords s'estompent (masque) quand on zoome */
+/* width imposed: without it, the maximum height would shrink the width too (proportions kept) and the map
+   would move to the left. Neither background nor outline: the sea is the page; the edges fade (mask) when zooming */
 .map-frame{position:relative;width:100%;aspect-ratio:var(--map-ratio);max-height:var(--map-h);overflow:hidden}
 .map{display:block;width:100%;height:100%;cursor:grab;touch-action:none;user-select:none;
   mask-image:linear-gradient(to right,transparent,var(--shade) var(--map-fade),var(--shade) calc(100% - var(--map-fade)),transparent),
@@ -725,31 +725,31 @@ ol.al.plain li::before{content:none}
 .map circle{stroke:var(--fg)}
 .map .hov{stroke:var(--map-hover);stroke-width:var(--bw-strong)}
 .map circle.l0:not(.on){display:none}
-/* bulle du survol : dans la carte, près du curseur, à taille fixe (groupe mis à l'échelle par src/app.js) */
-/* masquée par visibility (pas display:none) : elle reste mise en page, donc mesurable dès le premier survol */
-/* molette sans Ctrl : la page défile, message bref sur la carte (Ctrl + molette pour zoomer) */
+/* hover tooltip: inside the map, near the pointer, at a fixed size (group scaled by src/app.js) */
+/* hidden with visibility (not display:none): it stays laid out, hence measurable from the first hover */
+/* wheel without Ctrl: the page scrolls, short message on the map (Ctrl + wheel to zoom) */
 .map-hint{position:absolute;inset:0;display:grid;place-items:center;margin:0;background:var(--map-hint-bg);color:var(--fg);font:var(--fw-medium) var(--t-md) var(--txt);opacity:0;pointer-events:none;transition:opacity var(--dur)}
 .map-hint.show{opacity:1}
-/* pays au clavier : mis en avant comme au survol (classe hov), sans le cadre du focus */
+/* countries with the keyboard: highlighted as on hover (hov class), without the focus frame */
 .map [data-c]:focus{outline:none}
 .map .tip{visibility:hidden;pointer-events:none}
 .map .tip.show{visibility:visible}
 .map .tip rect{rx:var(--r-sm);fill:var(--bg);stroke:var(--line-strong);stroke-width:var(--bw);vector-effect:non-scaling-stroke}
 .map .tip text{fill:var(--fg);font:var(--fw-regular) var(--t-sm) var(--txt)}
 .map .tip .flag{font-family:var(--flag)}
-/* liste en pastilles limitée à n rangées entières (data-rows, src/app.js : rowsClip) */
+/* list of pills limited to n whole lines (data-rows, src/app.js: rowsClip) */
 [data-rows]:not(.open) li.x{display:none}
 .map-z{display:flex;gap:var(--s-1)}
-/* légende : une case par niveau, seuil inférieur écrit dessous (1, 5, 10, 25, 50, 100, 500+) */
+/* legend: one box per level, lower threshold written below (1, 5, 10, 25, 50, 100, 500+) */
 .map-leg{display:flex;gap:var(--s-0);align-items:flex-start;margin-top:var(--s-2);color:var(--mut);font-size:var(--t-2xs);line-height:var(--lh-snug)}
 .map-leg b{margin-right:var(--s-2);color:var(--fg);font-size:var(--t-xs);font-weight:var(--fw-medium)}
 .map-leg span{display:flex;flex-direction:column;gap:var(--s-0);align-items:flex-start;width:var(--map-swatch-w);font-variant-numeric:tabular-nums}
 .map-leg i{width:100%;height:var(--map-swatch-h);border-radius:var(--s-0);background:var(--map-lv)}
 .map-leg small{font-size:inherit;white-space:nowrap}
 /*[classical]*/
-/* ---------- site classique : composants qui n'existent que là ---------- */
+/* ---------- classical site: components that exist only there ---------- */
 sup{font-size:var(--sup-size);line-height:0}
-/* accueil : rangement (formations ou époques) en onglets, ordre en lien discret à droite : un clic pour l'autre ordre */
+/* home page: grouping (ensembles or eras) as tabs, order as a discreet link on the right: one click for the other order */
 .tabs{display:flex;align-items:flex-end;justify-content:space-between;gap:var(--s-4);margin-bottom:var(--s-4);border-bottom:var(--bw) solid var(--line)}
 #homeby{display:flex;gap:var(--s-6)}
 #homeby button{margin-bottom:calc(-1 * var(--bw));padding:var(--s-1) 0 var(--s-2);border:0;border-bottom:calc(var(--bw-strong) + var(--bw)) solid transparent;background:none;color:var(--mut);font:var(--fw-bold) var(--t-lg)/var(--lh-snug) var(--disp);letter-spacing:var(--tr-title);cursor:pointer}
@@ -759,25 +759,25 @@ sup{font-size:var(--sup-size);line-height:0}
 .ord i{font-style:normal}
 .ord svg{flex:none;width:var(--icon-sm);height:var(--icon-sm)}
 .ord:hover>span{text-decoration:underline;text-underline-offset:var(--underline-offset)}
-.ord.solo{float:right}  /* page des compositeurs : à droite du premier titre */
+.ord.solo{float:right}  /* page of the composers: to the right of the first title */
 .tiles{display:flex;gap:var(--s-4);align-items:flex-start}
 .tiles>.col{flex:1}
-.portal h4 a:not([href]):hover{text-decoration:none}  /* époque : pas de page */
+.portal h4 a:not([href]):hover{text-decoration:none}  /* era: no page */
 .portal .yrs{font:var(--fw-regular) var(--t-body)/var(--lh-card) var(--txt);letter-spacing:normal;white-space:nowrap;font-variant-numeric:tabular-nums}
 .portal h4 b{font:inherit}
-.portal.other{--fs:light-dark(#16161a,#41414b);--on-fs:#eeeeee;--c-on:#c2c2cb;--c-fig:light-dark(#5a5a66,#b2b2be);--f-2:light-dark(#dcdce0,#28282e)}  /* noir et gris du site principal */
-/* répertoires d'une carte : nom et nombre d'œuvres, compositeurs dessous */
+.portal.other{--fs:light-dark(#16161a,#41414b);--on-fs:#eeeeee;--c-on:#c2c2cb;--c-fig:light-dark(#5a5a66,#b2b2be);--f-2:light-dark(#dcdce0,#28282e)}  /* black and grey of the main site */
+/* repertoires of a card: name and number of works, composers below */
 .reps{display:grid;gap:var(--s-2);margin:0;padding:var(--s-3) var(--s-4) var(--s-4);list-style:none}
 .reps:has(+.all){padding-bottom:var(--s-2)}
 .reps a{font-weight:var(--fw-semibold)}
 .reps small{color:var(--mut);font-size:var(--t-xs)}
 .reps p{margin:0;color:var(--mut);font-size:var(--t-sm)}
 .reps li[hidden]{display:none}
-.ph .by{font-size:var(--t-md)}  /* compositeur d'une œuvre */
+.ph .by{font-size:var(--t-md)}  /* composer of a work */
 .ph .by b a{font-weight:var(--fw-semibold)}
 .nb{white-space:nowrap}
-/* listes d'œuvres, en lignes sur tous les écrans ; toute la ligne mène à la fiche. Colonnes fixes, les mêmes pour toutes les lignes :
-   œuvre, « Pour commencer », enregistrement, durée, écoute */
+/* lists of works, as rows on every screen; the whole row leads to the page. Fixed columns, the same for every row:
+   work, “Good to start with”, recording, length, listening */
 .wl{container-type:inline-size;margin:var(--s-2) calc(-1 * var(--gutter)) var(--s-3);padding:0;list-style:none}
 .wl li{position:relative;display:grid;grid-template-columns:minmax(0,1fr) var(--wl-start) var(--wl-rec) var(--wl-min) auto;gap:var(--s-0) var(--s-4);align-items:center;padding:var(--s-3) var(--alb-p);border-bottom:var(--bw) solid var(--line)}
 .wl.one li{grid-template-columns:minmax(0,1fr) var(--wl-one)}
@@ -792,10 +792,10 @@ sup{font-size:var(--sup-size);line-height:0}
 .wl .m>span{color:var(--mut);font-size:var(--t-sm);font-variant-numeric:tabular-nums}
 .wl .min{text-align:right;white-space:nowrap}
 .wl .ls{position:relative;z-index:1;margin-left:0}
-/* pas de trait sous la dernière ligne visible */
+/* no line below the last visible row */
 :is(.wl,.vers)>:not([hidden]):not(:has(~ :not([hidden]))){border-bottom:0}
-/* liste étroite : l'écoute en icône seule (nom gardé pour les lecteurs d'écran), la copie reste sur la page de l'œuvre ; plus
-   étroite, l'enregistrement et la durée passent sous l'œuvre */
+/* narrow list: listening as an icon alone (name kept for screen readers), copying stays on the page of the work;
+   narrower still, the recording and the length go below the work */
 @container (max-width:940px){
   .wl .ls [data-copy]{display:none}
   .wl .ls :is(.lsgo,.lsm){position:relative;margin-right:0}
@@ -808,15 +808,15 @@ sup{font-size:var(--sup-size);line-height:0}
   .wl .st{order:1}
   .wl .st:empty{display:none}
 }
-/* enregistrements d'une œuvre (ol.al) : interprète, puis les autres et l'éditeur */
+/* recordings of a work (ol.al): performer, then the others and the label */
 .al-s .tag{margin:0 var(--s-1) 0 0}
 .tag.start{margin:0;background:var(--gold-3);color:var(--gold-ink)}
-/* versions d'une œuvre : auteur, année, ce qui la distingue */
+/* versions of a work: author, year, what sets it apart */
 .vers{display:grid;grid-template-columns:auto auto minmax(0,1fr);margin:var(--s-2) calc(-1 * var(--gutter)) var(--s-3);font-size:var(--t-ui)}
 .vers>div{display:grid;grid-template-columns:subgrid;grid-column:1/-1;gap:var(--s-4);padding:var(--s-2) var(--alb-p);border-bottom:var(--bw) solid var(--line)}
 .vers em{font-style:normal}
 .vers span{color:var(--mut);font-variant-numeric:tabular-nums}
-/* compositeurs d'une époque, en colonnes */
+/* composers of an era, in columns */
 .cl{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,var(--cl-w)),1fr));column-gap:var(--s-9);margin:0;padding:0;overflow:clip;list-style:none}
 .cl li{display:flex;justify-content:space-between;gap:var(--s-3);margin-top:calc(-1 * var(--bw));padding:var(--s-2) 0;border-top:var(--bw) solid var(--line)}
 .cl li[hidden]{display:none}
@@ -833,28 +833,28 @@ sup{font-size:var(--sup-size);line-height:0}
   .tabs .ord i{display:none}
 }
 /*[/classical]*/
-/* ---------- mobile : en-tête sur deux lignes, filtres en tiroir, tableaux en fiches ---------- */
+/* ---------- mobile: header on two rows, filters as a drawer, tables as cards ---------- */
 @media (max-width:800px){
   :root{--ctl-h-xs:32px;--ctl-h-sm:36px;--ctl-h-md:44px;--check:var(--check-lg);--map-ratio:3/2;--logo-size:36px;--alb-p:var(--gutter)}
   :root.classical{--logo-size:44px;--t-script:22px}
-  /* listes d'albums : liens d'écoute sur la ligne de l'album, classements sur toute la largeur */
+  /* album lists: listening links on the line of the album, rankings over the full width */
   ol.al li:has(>.al-c:not([hidden]),>.al-s){grid-template-areas:"t ls" "c c"}
   ol.al li:has(>.al-c:not([hidden]),>.al-s)>.ls{align-self:baseline}
   ol.al li:has(>.al-c:not([hidden]),>.al-s)::before{top:var(--item-p,var(--s-2));bottom:auto;display:block}
-  /* deux lignes : marque et recherche ; puis cinq pastilles de même largeur (filtres, hasard, classement, carte, paramètres), qui se
-     partagent la ligne, à --s-2 l'une de l'autre. ::before, vide et large comme l'en-tête, fait le passage à la ligne */
+  /* two rows: brand and search; then five pills of the same width (filters, random, ranking, map, settings), which share
+     the row, --s-2 apart. ::before, empty and as wide as the header, makes the line break */
   header{flex-wrap:wrap;gap:0 var(--s-2);height:auto;padding:var(--head-p) var(--s-3) calc(var(--head-p) - var(--bw))}
   header::before{content:"";flex:none;width:100%;height:var(--head-p)}
   header h1{order:-1;display:block;width:auto;margin:0;padding:0;font-size:var(--t-title-mob)}
   .searchwrap{order:-1;flex:1 1 0;min-width:0;margin:0 0 0 var(--s-1)}
-  /* recherche en cours : le nom du site se replie en fondu, le logo reste, la recherche prend la place (largeur de départ
-     fixe, --brand-w : une largeur automatique ne s'anime pas) */
+  /* search in progress: the name of the site folds away with a fade, the logo stays, the search takes the space (fixed
+     starting width, --brand-w: an automatic width cannot be animated) */
   header .brand-t{max-width:var(--brand-w);overflow-x:clip;transition:max-width var(--dur),margin var(--dur),opacity var(--dur)}
-  .brand-t:has(.lab){overflow-clip-margin:var(--s-2)}  /* l'étiquette manuscrite dépasse un peu du nom */
+  .brand-t:has(.lab){overflow-clip-margin:var(--s-2)}  /* the handwritten label goes slightly beyond the name */
   header:has(#q:focus) .brand-t{max-width:0;margin-left:calc(-1 * var(--s-2));opacity:0}
   #rnd span,#rank span:not(.star),#people span,#mapbtn span,.searchwrap kbd,#burger{display:none}
-  header>.btn{flex:1 1 var(--control-h);min-width:0;padding:0}  /* base non nulle : sinon la bordure s'ajoute à la largeur */
-  #sugg{left:auto;width:var(--sugg-w)}  /* suggestions sur toute la largeur : le champ est étroit */
+  header>.btn{flex:1 1 var(--control-h);min-width:0;padding:0}  /* non-zero base: otherwise the border is added to the width */
+  #sugg{left:auto;width:var(--sugg-w)}  /* suggestions over the full width: the field is narrow */
   #menu{position:relative}
   #menu .badge{position:absolute;top:calc(-1 * var(--s-1));right:calc(-1 * var(--s-1));min-width:var(--s-5);height:var(--s-5);padding:0 var(--s-1);border-radius:var(--r-pill);background:var(--accent);color:var(--on-accent);font:var(--fw-medium) var(--t-xs)/var(--s-5) var(--txt);text-align:center}
   #menu .badge:empty{display:none}
@@ -862,13 +862,13 @@ sup{font-size:var(--sup-size);line-height:0}
   #q::placeholder{font-size:var(--t-ui)}
   .ms>input{font-size:var(--t-lead)}
   .mob{display:inline-flex}
-  /* l'en-tête a deux rangées, de hauteur libre : la page remplit l'écran (hauteur visible, barre du navigateur déduite) et le
-     contenu prend le reste, sans calcul depuis --header-h (une page courte défilerait) */
+  /* the header has two rows, of free height: the page fills the screen (visible height, browser bar deducted) and the
+     content takes the rest, without any calculation from --header-h (a short page would scroll) */
   :root{--viewport-h:100dvh}
   body{display:flex;flex-direction:column;min-height:var(--viewport-h)}
   .layout{display:flex;flex-direction:column;flex:1 0 auto;min-height:0}
   .layout>main{flex:1 0 auto}
-  aside{position:fixed;top:0;left:0;bottom:0;z-index:var(--z-drawer);width:var(--drawer-w);height:auto;padding:var(--s-4) var(--s-5) 0;background:var(--bg);box-shadow:var(--shadow-drawer);font-size:var(--t-body);transform:translateX(-105%);visibility:hidden;transition:transform var(--dur),visibility var(--dur)}  /* fermé : invisible, sinon son ombre dépasse au bord de l'écran */
+  aside{position:fixed;top:0;left:0;bottom:0;z-index:var(--z-drawer);width:var(--drawer-w);height:auto;padding:var(--s-4) var(--s-5) 0;background:var(--bg);box-shadow:var(--shadow-drawer);font-size:var(--t-body);transform:translateX(-105%);visibility:hidden;transition:transform var(--dur),visibility var(--dur)}  /* closed: invisible, otherwise its shadow sticks out at the edge of the screen */
   body.nav aside{transform:none;visibility:visible;transition:transform var(--dur)}
   aside{--el:var(--g-2)}
   .side-foot{background:var(--bg)}
@@ -884,122 +884,122 @@ sup{font-size:var(--sup-size);line-height:0}
   .hero .figs{grid-template-columns:repeat(4,auto);gap:var(--s-2)}
   h3{font-size:var(--t-md)}
   .infobox{float:none;width:100%;margin:0 0 var(--s-4)}
-  .ph.fam .crumb{display:none}  /* famille, sous-genre, artiste : bandeau collé moins haut */
-  /* fiche artiste : le bandeau ne garde que le nom, centré ; légende « Informations générales » masquée à l'écran
-     (gardée pour les lecteurs d'écran) */
+  .ph.fam .crumb{display:none}  /* family, subgenre, artist: less tall sticky band */
+  /* artist page: the band keeps only the name, centred; “General information” caption hidden on the screen
+     (kept for screen readers) */
   main>div.w:has(.art-s)>.ph>:is(h2,.sub-t){text-align:center}
-  .ph>.sub-t.cut{display:-webkit-box;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:var(--cut-lines)}  /* recherche filtrée : longue liste coupée par « … » */
-  /* classement : une ligne de présentation, puis trois de classements, les plus longs d'abord, coupées par « … » */
-  .ph .intro{display:block;font-size:var(--intro-fs);white-space:nowrap}  /* tient sur une ligne dans toutes les langues */
+  .ph>.sub-t.cut{display:-webkit-box;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:var(--cut-lines)}  /* filtered search: long list cut with “…” */
+  /* ranking: one line of introduction, then three of rankings, the longest first, cut with “…” */
+  .ph .intro{display:block;font-size:var(--intro-fs);white-space:nowrap}  /* fits on one line in every language */
   .ph .lists{display:-webkit-box;overflow:hidden;-webkit-box-orient:vertical;-webkit-line-clamp:var(--list-lines)}
   .pager{margin-inline:calc(-1 * var(--s-2))}
   .ph .lists.cut::after{content:"…"}
   .ph .match{display:block}
   .ph .match .sep{display:none}
-  .art-s>h3{margin-right:var(--crumb-shift);text-align:center}  /* même marge des deux côtés : centré dans l'écran */
-  /* nom plus petit, interligne plus petit : un pixel de plus au-dessus, de moins au-dessous */
+  .art-s>h3{margin-right:var(--crumb-shift);text-align:center}  /* same margin on both sides: centred on the screen */
+  /* smaller name, smaller line height: one pixel more above, one less below */
   .ph:has(>.sub-t):has(~.pg .art-s){padding-bottom:calc(var(--s-3) - var(--bw))}
   .ph:has(~.pg .art-s)>h2{margin-bottom:calc(var(--s-1) + var(--bw))}
-  /* sans groupe ni membre : nom centré en hauteur, la place de la ligne vide partagée au-dessus et au-dessous (même bandeau) */
+  /* without a band or members: name centred vertically, the space of the empty line shared above and below (same band height) */
   .ph:has(>.sub-t:empty):has(~.pg .art-s){padding-block:var(--name-pad)}
   .ph:has(>.sub-t:empty):has(~.pg .art-s)>h2{margin-bottom:0}
   .ph:has(~.pg .art-s)>.sub-t:empty{display:none}
   .pg:has(.art-s) .infobox caption{position:absolute;width:var(--bw);height:var(--bw);overflow:hidden;clip-path:inset(50%);white-space:nowrap}
   .art-s ol.al li{font-size:var(--t-lead)}
-  .pg-info .infobox tr[class^="l"]>*{height:calc(var(--v-lines) * var(--lh-body) * var(--t-body) + var(--s-6))}  /* mobile : lignes de texte réservées et marge */
+  .pg-info .infobox tr[class^="l"]>*{height:calc(var(--v-lines) * var(--lh-body) * var(--t-body) + var(--s-6))}  /* mobile: lines of text reserved and margin */
   .art-s ol.al i,.art-s ol.al li::before{font-size:var(--t-md)}
   .cols{grid-template-columns:minmax(0,1fr)}
   table.wt,table.wt tbody{display:block}
   table.wt tr:first-child{display:none}
   table.wt tr{--el:var(--g-3);--el-gold:var(--gold-3)}
   table.wt tr{display:block;margin-bottom:var(--s-2);padding:var(--s-3);border:var(--bw) solid var(--line);border-radius:var(--r-md);background:var(--box)}
-  table.wt tr[hidden]{display:none}  /* ligne repliée : l'affichage en carte l'emporterait sur [hidden] */
+  table.wt tr[hidden]{display:none}  /* collapsed row: the card display would win over [hidden] */
   table.wt tr:hover td{background:none}
   table.wt td{display:block;width:auto;padding:var(--s-0) 0;border:0;white-space:normal!important}
   table.wt.tall td{height:auto}
   table.wt td:empty{display:none}
   table.wt td::before{content:attr(data-l) " : ";color:var(--mut);font-size:var(--t-xs)}
-  :where(:root:lang(en)) table.wt td::before{content:attr(data-l) ": "}  /* :where : ne doit pas l'emporter sur content:none, plus bas */
+  :where(:root:lang(en)) table.wt td::before{content:attr(data-l) ": "}  /* :where: must not win over content:none, further down */
   table.wt td.t,table.rk td.r{display:inline;width:auto}
   table.wt td.t::before,table.rk td.r::before,table.wt td.lk::before{content:none}
   table.wt td.lk{width:auto;text-align:left;padding-top:var(--s-2)}
   table.wt td.t{font-size:var(--t-lead)}
   table.rk .eq{display:inline;margin-right:var(--s-2)}
-  .tbl{margin-inline:0}  /* mobile : cartes dans la largeur de la page */
+  .tbl{margin-inline:0}  /* mobile: cards within the width of the page */
   table.rk td.p{width:auto}
   table.rk td.p{height:auto}
 }
-/* mobile : bandeaux collés sous l'en-tête quand la page défile (--top-h, --title-h : mesurés par src/app.js). Ils sont
-   collés là où ils se trouvent déjà en haut de page : aucun mouvement au début du défilement. Pas sur un écran très bas (téléphone couché) : ils le rempliraient */
+/* mobile: bands stuck below the header when the page scrolls (--top-h, --title-h: measured by src/app.js). They are
+   stuck where they already are at the top of the page: no movement when the scrolling starts. Not on a very low screen (phone held sideways): they would fill it */
 @media (max-width:800px) and (min-height:480px){
-  /* famille, sous-genre, artiste (leur filet dans le même élément), recherche filtrée, « À propos » et API */
+  /* family, subgenre, artist (their rule in the same element), filtered search, “About” and API */
   .ph.stay{position:sticky;top:var(--top-h);z-index:var(--z-sticky)}
   .ph.fam.stay{border-bottom:var(--bw-accent) solid var(--fs)}
   .ph.stay~.ph-line{height:0}
-  /* classement, carte : titre collé, sous-titre qui glisse dessous, filet qui vient se coller sous le titre */
+  /* ranking, map: title stuck, subtitle sliding below it, rule coming to stick under the title */
   .ph.roll{display:contents}
   .ph-t{position:sticky;top:var(--top-h);z-index:var(--z-sticky);margin:0 calc(-1 * var(--gutter));padding:var(--s-4) var(--gutter) var(--s-2);background:var(--box)}
   .ph-t>h2{margin:0}
   .ph.roll>.sub-t{margin:0 calc(-1 * var(--gutter));padding:0 var(--gutter) var(--s-4);background:var(--box)}
   .ph-line.rainbow{display:block;position:sticky;top:calc(var(--top-h) + var(--title-h) - var(--bw));z-index:var(--z-sticky)}
-  /* accueil : le texte défile, seuls les chiffres restent collés sous l'en-tête, au-dessus des cartes (comme le bandeau replié). Sans
-     boîte, .hero laisse les chiffres se coller sur toute la page : chaque partie porte sa part du bandeau */
+  /* home page: the text scrolls, only the figures stay stuck below the header, above the cards (like the collapsed band). Without
+     a box, .hero lets the figures stick over the whole page: each part carries its share of the band */
   .hero{display:contents}
   .hero>*{margin:0 calc(-1 * var(--gutter));padding:var(--s-4) var(--gutter) var(--s-2);background:var(--box);text-align:center}
   .hero>.hero-t{position:relative}
   .hero>.figs{position:sticky;top:var(--top-h);z-index:var(--z-sticky);width:auto;margin-bottom:var(--s-6);padding-block:var(--s-3);padding-right:var(--s-6);border-bottom:var(--bw-accent) solid var(--fc);border-image:var(--rainbow) 1}
 }
-/* ordinateur : bouton de la colonne des filtres en haut à droite (flèche vers l'extérieur : replier) ; repliée, la
-   colonne devient un rail qui ne garde que ce bouton (menu : déplier). Largeur animée par src/app.js */
+/* desktop: button of the filter column at the top right (arrow pointing outwards: collapse); collapsed, the
+   column becomes a rail that keeps only this button (menu: expand). Width animated by src/app.js */
 @media (min-width:801px){
-  /* fiches artiste et sous-genre : contenu à gauche, colonne d'informations à droite du bandeau au pied de page */
+  /* artist and subgenre pages: content on the left, information column to the right of the band down to the footer */
   main>div.w:has(>.pg){display:flex;flex-direction:column}
   .pg{flex:1;display:grid;grid-template-columns:minmax(0,1fr) var(--info-col-w);grid-template-rows:auto 1fr;margin:calc(-1 * var(--s-6)) calc(-1 * var(--gutter)) 0 0}
-  /* filtres actifs (ligne 1, vide sans filtre) au-dessus du contenu, la colonne d'informations sur les deux lignes */
+  /* active filters (row 1, empty without a filter) above the content, the information column over both rows */
   .pg>.filt{grid-area:1 / 1;margin:var(--s-5) var(--s-6) 0 var(--crumb-shift)}
   .pg-main{grid-area:2 / 1}
   .pg-info{grid-area:1 / 2 / span 2}
-  /* fiche artiste : la grille tient entre le bandeau et le pied de page ; la zone qui défile prend ce que les filtres
-     laissent (pas de mesure : ligne 1fr) */
+  /* artist page: the grid fits between the band and the footer; the scrolling area takes what the filters
+     leave (no measuring: 1fr row) */
   .pg:has(>.pg-main>.art-s){flex:none;height:calc(var(--viewport-h) - var(--header-h) - var(--band-h) - var(--foot-h));grid-template-rows:auto minmax(0,1fr)}
-  /* sections (albums, proches, même scène) : même hauteur allouée entre le bandeau et le pied de page ; une section
-     plus longue garde sa hauteur, les autres se partagent le reste */
-  /* écart avec la colonne d'informations dans la marge droite du contenu : la barre de défilement de la fiche artiste
-     touche la colonne */
+  /* sections (albums, related, same scene): same height allotted between the band and the footer; a longer
+     section keeps its height, the others share the rest */
+  /* gap with the information column inside the right margin of the content: the scrollbar of the artist page
+     touches the column */
   .pg-main{padding:var(--s-6) var(--s-6) var(--s-9) 0}
-  /* fiche artiste : la page ne défile pas ; la partie albums et artistes proches tient entre le bandeau et le pied de
-     page et défile seule (barre à elle) quand on déplie une liste ; élargie à gauche jusqu'à la colonne des filtres, pour la
-     liste des albums, que le défilement couperait sinon */
+  /* artist page: the page does not scroll; the part with the albums and related artists fits between the band and the
+     footer and scrolls on its own (with its own bar) when a list is expanded; widened on the left up to the filter column, for the
+     list of albums, which the scrolling would otherwise cut */
   .pg-main:has(>.art-s){display:flex;flex-direction:column;margin-left:calc(-1 * var(--gutter));padding:var(--s-6) var(--s-6) var(--s-5) var(--gutter);min-height:0;overflow-y:auto}
   .pg-main :is(ol.al,ul.wl,.vers){margin-right:calc(-1 * var(--s-6))}
   .disc-h{margin-right:calc(var(--alb-p) - var(--s-6))}
-  /* tableaux : lignes d'un bord à l'autre ; contenu aligné sur le texte (« À propos », API) ou sur les titres de section */
+  /* tables: rows from one edge to the other; content aligned with the text (“About”, API) or with the section titles */
   table.wt :is(th,td):first-child{padding-left:var(--gutter)}
   table.wt :is(th,td):last-child{padding-right:var(--gutter)}
   table:is(.tall,.rk) :is(th,td):first-child{padding-left:var(--alb-p)}
   table:is(.tall,.rk) :is(th,td):last-child{padding-right:var(--alb-p)}
-  /* les albums gardent au moins la moitié haute (plus --s-6 sous « Afficher plus » quand ils la remplissent : le bouton
-     reste plus près des albums que du titre suivant) ; les artistes proches prennent le reste et ne grandissent que
-     vers le bas : « Artistes proches » est au milieu de la zone et ne bouge pas quand on déplie ses artistes */
+  /* the albums keep at least the upper half (plus --s-6 below “Show more” when they fill it: the button
+     stays closer to the albums than to the next title); the related artists take the rest and grow only
+     downwards: “Related artists” is in the middle of the area and does not move when its artists are expanded */
   .art-s:first-child{flex:none;min-height:50%;padding-bottom:var(--s-6)}
-  #simList,#famList,.pg-main .duo{margin-right:calc(-1 * var(--s-6) - var(--crumb-shift))}  /* marge droite de la zone (--s-6) ramenée à celle de gauche */
+  #simList,#famList,.pg-main .duo{margin-right:calc(-1 * var(--s-6) - var(--crumb-shift))}  /* right margin of the area (--s-6) brought back to that of the left */
   .art-s+.art-s{flex:1 0 auto}
-  /* écran bas : marges réduites de la hauteur du sous-titre, pour ne pas faire défiler la zone */
+  /* low screen: margins reduced by the height of the subtitle, so that the area does not scroll */
   @media (max-height:700px){
     .pg-main:has(>.art-s){padding-block:var(--s-4) var(--s-2)}
     .art-s:first-child{padding-bottom:var(--s-5)}
   }
   .art-s>h3{margin-top:0}
   .ph-line{position:sticky;top:var(--header-h);z-index:var(--z-sticky)}
-  /* bloc collant sous l'en-tête et le filet : au moins le haut de l'écran moins l'en-tête, le bandeau et le pied de page
-     (--band-h, --foot-h : mesurés par src/app.js), plus si son contenu l'exige (jamais de barre de défilement) ; ses
-     lignes se partagent la hauteur. Sous le bloc, la colonne reste blanche */
+  /* block stuck below the header and the rule: at least the top of the screen minus the header, the band and the footer
+     (--band-h, --foot-h: measured by src/app.js), more if its content requires it (never a scrollbar); its
+     rows share the height. Below the block, the column stays white */
   .pg-info{order:0;margin:0}
   .pg-box{position:sticky;top:calc(var(--header-h) + var(--bw-accent));min-height:calc(var(--viewport-h) - var(--header-h) - var(--band-h) - var(--foot-h));border-left:var(--bw) solid var(--line)}
-  /* pied collé à la colonne : son filet recouvre le trait gris du bloc et va jusqu'au bord droit, signature centrée */
+  /* footer stuck to the column: its rule covers the grey line of the block and goes up to the right edge, signature centred */
   main:has(.pg)>.foot{margin-top:calc(-1 * var(--bw))}
-  main:has(.pg)>.totop{margin-block:calc(-1 * (var(--c-h) + var(--s-5))) var(--s-5)}  /* pied sans marge : au-dessus de lui */
-  /* en-tête « Filtres » et bouton de repli remontés et fixes quand les filtres défilent (fond pour masquer ce qui passe dessous) */
+  main:has(.pg)>.totop{margin-block:calc(-1 * (var(--c-h) + var(--s-5))) var(--s-5)}  /* footer without a margin: above it */
+  /* “Filters” header and collapse button moved up and fixed when the filters scroll (background to hide what passes below) */
   aside{padding-top:0}
   .side-head{position:sticky;top:0;z-index:var(--z-sticky);display:flex;flex:none;align-items:center;justify-content:space-between;margin:0 calc(-1 * var(--s-3)) var(--s-1) 0;padding:var(--s-1) 0 var(--s-2);background:var(--page)}
   :is(.side-head,.setmenu .drawer-top) b{font:var(--fw-semibold) var(--t-md)/var(--lh-none) var(--disp);color:var(--fg)}
@@ -1012,9 +1012,9 @@ sup{font-size:var(--sup-size);line-height:0}
   aside.anim{overflow:hidden}
   #burger svg{transition:opacity var(--dur-side) var(--ease-side)}
 }
-/* écran moyen : les trois boutons perdent leur texte en même temps (libellé en infobulle), ronds comme « Paramètres » */
+/* medium screen: the three buttons lose their text at the same time (label as a tooltip), round like “Settings” */
 @media (min-width:801px) and (max-width:1250px){#rnd span,#rank span:not(.star),#people span,#mapbtn span{display:none}#rnd,#rank,#people,#mapbtn{width:var(--c-h);padding:0}}
-/* très petits écrans : le nom ne tient plus à côté des boutons, seul le logo reste (nom gardé pour les lecteurs d'écran) ;
-   carte : « Pays au hasard » resserré, sinon les boutons de zoom sortent de l'écran */
+/* very small screens: the name no longer fits next to the buttons, only the logo stays (name kept for screen readers);
+   map: “Random country” tightened, otherwise the zoom buttons go off the screen */
 @media (max-width:360px){.portal.other .o-figs{padding-inline:var(--s-3);font-size:var(--t-2xs)}.map-bar>.btn{padding-inline:var(--s-2)}header .brand-t{position:absolute;width:var(--bw);height:var(--bw);overflow:hidden;clip-path:inset(50%);white-space:nowrap}}
 @media (prefers-reduced-motion:reduce){.pass.to,.pass.end,.pass .disc.flip{animation:none}.pass.to,.pass .pass-lab{transition:none}aside,.tree summary::before,.fold>summary::after,:is(.ffam,.fres)>summary::after,.btn.totop,header .brand-t,.setmenu,.setmenu.open,#heroTgl svg,.portal.other :is(a,i,.o-figs,strong),#othersite,#othersite i{transition:none}}

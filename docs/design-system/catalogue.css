@@ -1,4 +1,4 @@
-/* mise en page du catalogue seulement (les composants viennent de assets/app.css) ; uniquement des tokens */
+/* layout of the catalogue only (the components come from assets/app.css); tokens only */
 body.cat{background:var(--bg)}
 .cat main{border:0}
 .cat .row{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s-3);margin:var(--s-3) 0}

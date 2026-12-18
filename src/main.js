@@ -1,12 +1,12 @@
-// Pages du site principal (familles, sous-genres, artistes, classement) ; le reste de l'application est dans app.js
-// la base (assets/db.js, window.MI_DB) est compacte (voir compact() dans scripts/build.py) : on rétablit la structure
-// de data/db.json (objets, identifiants)
+// Pages of the main site (families, subgenres, artists, ranking); the rest of the application is in app.js
+// the database (assets/db.js, window.MI_DB) is compact (see compact() in scripts/build.py): the structure
+// of data/db.json is restored (objects, ids)
 const TYPES = { P: 'Person', G: 'Group', C: 'Choir', O: 'Orchestra', H: 'Character', X: 'Other' };
 const ART_KEYS = ['id', 'name', 'country', 'comp', 'albums', 'subs', 'sim', 'begin', 'end', 'type'], ALB_KEYS = ['t', 'y', 'c', 'k', 'ch'];
-// identifiant d'un artiste tiré de son nom : même calcul que slug() dans scripts/build.py
+// id of an artist derived from their name: same calculation as slug() in scripts/build.py
 const slug = s => s.normalize('NFKD').replace(/[^\x00-\x7f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')
   || 'a-' + [...s].map(c => c.codePointAt(0).toString(16)).join('');
-// tableau de valeurs -> objet (null = champ absent)
+// array of values -> object (null = missing field)
 const obj = (r, keys) => { const o = {}; keys.forEach((k, i) => { if (r[i] != null) o[k] = r[i]; }); return o; };
 function unpack(d) {
   d.artists = d.artists.map(r => { const a = obj(r, ART_KEYS); a.id = a.id || slug(a.name);
@@ -20,24 +20,24 @@ function unpack(d) {
 }
 const DB = unpack(window.MI_DB);
 const A = byId(DB.artists), S = byId(DB.subgenres), F = byId(DB.families);
-// la langue d'origine des données est conservée (.src) pour revenir à elle
+// the original language of the data is kept (.src) to come back to it
 DB.subgenres.forEach(s => s.src = [s.name, s.desc]); DB.families.forEach(f => f.src = f.name); DB.charts.lists.forEach(l => l.src = [l.name, l.short]);
 function nameData(E) {
   DB.subgenres.forEach(s => { [s.name, s.desc] = E.subgenres[s.id] || s.src; });
   DB.families.forEach(f => { f.name = E.families[f.id] || f.src; });
   DB.charts.lists.forEach(l => { [l.name, l.short] = E.charts[l.id] || l.src; });
 }
-// une couleur par famille (intercalaires du bac à disques), reprise sur ses pages, pensée colonne par colonne :
-// 1re colonne, du rouge à l'indigo : rock rouge, hard rock, heavy metal & grunge bordeaux (entre le
-//   rouge et le noir), metal noir, punk orange, blues bleu, jazz indigo foncé (à mi-chemin du blues et de
-//   la soul), country & folk bleu jean ;
-// 2e colonne, marron, rose, violet et jaune : Hip-Hop, Rap, R&B marron, pop rose, pop asiatique rose corail, chanson francophone magenta, soul & funk violet, électronique jaune, drum & bass jaune-vert,
-//   bass music olive ;
-// 3e colonne, du vert au bleu azur : Afrique vert, Amérique latine émeraude, reggae turquoise, Europe de l'Ouest & du Nord bleu canard,
-//   Europe de l'Est & Balkans bleu azur,
-//   Moyen-Orient & Asie pétrole, expérimental & BO gris.
-// tone : ton calculé (noir, bordeaux, marron, bleu jean, olive, pétrole, gris) au lieu d'une couleur vive ; light : aplat clair imposé ;
-// l : clarté imposée (texte clair et aplat).
+// one colour per family (dividers of a record bin), used again on its pages, designed column by column:
+// 1st column, from red to indigo: rock red, hard rock, heavy metal & grunge burgundy (between the
+//   red and the black), metal black, punk orange, blues blue, jazz dark indigo (halfway between the blues and
+//   the soul), country & folk denim blue;
+// 2nd column, brown, pink, purple and yellow: Hip-Hop, Rap, R&B brown, pop pink, Asian pop coral pink, French chanson magenta, soul & funk purple, electronic yellow, drum & bass yellow-green,
+//   bass music olive;
+// 3rd column, from green to azure blue: Africa green, Latin America emerald, reggae turquoise, Western & Northern Europe teal,
+//   Eastern Europe & Balkans azure blue,
+//   Middle East & Asia petrol, experimental & soundtracks grey.
+// tone: computed tone (black, burgundy, brown, denim, olive, petrol, grey) instead of a bright colour; light: light solid area imposed;
+// l: lightness imposed (light text and solid area).
 const FAM_COLOR = { rock: { h: 25 }, 'hard-rock-heavy-metal-grunge': { h: 20, tone: 'burgundy' }, metal: { h: 0, tone: 'black' }, punk: { h: 50 }, 'country-folk': { h: 250, tone: 'denim' },
   'soul-funk': { h: 308 }, jazz: { h: 286, l: .42 }, blues: { h: 264 },
   pop: { h: 352, light: true }, 'asian-pop': { h: 12, light: true }, 'french-chanson-pop': { h: 328 }, electronic: { h: 95 }, 'drum-bass': { h: 112 },
@@ -45,16 +45,16 @@ const FAM_COLOR = { rock: { h: 25 }, 'hard-rock-heavy-metal-grunge': { h: 20, to
   africa: { h: 146 }, 'latin-america': { h: 165 }, 'reggae-caribbean': { h: 190 }, 'western-northern-europe': { h: 212 }, 'eastern-europe-balkans': { h: 234 },
   'middle-east-maghreb-asia': { h: 195, tone: 'petrol' }, 'experimental-soundtracks': { h: 0, tone: 'grey' } };
 const FAMC = Object.fromEntries(DB.families.map((f, i) => [f.id, FAM_COLOR[f.id] || { h: (i * 137) % 360 }]));
-// chroma la plus forte que l'écran sRGB peut afficher pour cette clarté et cette teinte (couleurs vives sans écrêtage)
-// OKLCH -> sRGB linéaire (r, g, b)
+// strongest chroma that the sRGB screen can show for this lightness and this hue (bright colours without clipping)
+// OKLCH -> linear sRGB (r, g, b)
 const toRGB = (l, c, h) => { const a = c * Math.cos(h * Math.PI / 180), b = c * Math.sin(h * Math.PI / 180);
   const L = (l + .3963377774 * a + .2158037573 * b) ** 3, M = (l - .1055613458 * a - .0638541728 * b) ** 3, S_ = (l - .0894841775 * a - 1.291485548 * b) ** 3;
   return [4.0767416621 * L - 3.3077115913 * M + .2309699292 * S_, -1.2684380046 * L + 2.6097574011 * M - .3413193965 * S_, -.0041960863 * L - .7034186147 * M + 1.707614701 * S_]; };
 const inGamut = (l, c, h) => toRGB(l, c, h).every(v => v >= 0 && v <= 1);
 const vivid = (l, cap, h) => `oklch(${l} ${Math.min(cap, cMax(l, h)).toFixed(3)} ${h})`;
-// Aplat de famille (--fs) : la couleur la plus vive possible, soit foncée sous texte clair #eeeeee (contraste 4,5:1), soit claire
-// sous texte encre (7:1). La claire l'emporte dès qu'elle atteint 80 % de la chroma de la foncée, sauf pour les bleus
-// et violets (240-300°), plus intenses foncés. Verts et cyans (120-235°) : clarté ≤ .80 et chroma ≤ .15, sinon fluo. --fcl / --fcd : couleur de texte et de filet (clair / sombre).
+// Solid colour of a family (--fs): the brightest possible, either dark under light text #eeeeee (contrast 4.5:1), or light
+// under ink text (7:1). The light one wins as soon as it reaches 80% of the chroma of the dark one, except for the blues
+// and purples (240-300°), more intense when dark. Greens and cyans (120-235°): lightness ≤ .80 and chroma ≤ .15, otherwise fluorescent. --fcl / --fcd: colour of text and rules (light / dark).
 const lum = (l, c, h) => { const [r, g, b] = toRGB(l, c, h); return .2126 * r + .7152 * g + .0722 * b; };
 const cMax = (l, h) => { let lo = 0, hi = .4; for (let k = 0; k < 24; k++) { const m = (lo + hi) / 2; inGamut(l, m, h) ? lo = m : hi = m; } return lo * .97; };
 const bestSolid = (h, l0, l1, ok, cap = 1) => { let best = null; for (let l = l0; l <= l1 + 1e-9; l += .01) { const c = Math.min(cap, cMax(l, h));
@@ -62,7 +62,7 @@ const bestSolid = (h, l0, l1, ok, cap = 1) => { let best = null; for (let l = l0
 const solid = (h, preferLight) => { const green = h >= 120 && h <= 235, dark = bestSolid(h, .40, .60, y => .905 / (y + .05) >= 4.5), light = green ? bestSolid(h, .66, .80, y => (y + .05) / .0587 >= 7, .15) : bestSolid(h, .66, .90, y => (y + .05) / .0587 >= 7);
   const useLight = light && (preferLight || ((!dark || light.c >= .8 * dark.c) && !(h >= 240 && h <= 300)));
   const p = useLight ? light : dark; return { css: `oklch(${p.l} ${p.c.toFixed(3)} ${h})`, ink: useLight }; };
-// tons : noir (metal), bordeaux (hard rock, heavy metal & grunge : fonds un peu moins teintés, k), marron (Hip-Hop, Rap, R&B), bleu jean (country), olive (bass music), pétrole (Moyen-Orient), gris (expérimental & BO) ; l'aplat noir s'éclaircit un peu en thème sombre pour rester visible
+// tones: black (metal), burgundy (hard rock, heavy metal & grunge: backgrounds slightly less tinted, k), brown (Hip-Hop, Rap, R&B), denim blue (country), olive (bass music), petrol (Middle East), grey (experimental & soundtracks); the solid black gets a little lighter in the dark theme to stay visible
 const TONES = { black: h => ({ fcl: 'oklch(.265 0 0)', fcd: 'oklch(.84 0 0)', fsl: 'oklch(.20 0 0)', fsd: 'oklch(.34 0 0)' }),
   burgundy: h => ({ fcl: `oklch(.385 .155 ${h})`, fcd: `oklch(.75 .12 ${h})`, fsl: `oklch(.39 .148 ${h})`, fsd: `oklch(.41 .15 ${h})`, k: .75 }),
   grey: h => ({ fcl: 'oklch(.435 0 0)', fcd: 'oklch(.77 0 0)', fsl: 'oklch(.53 0 0)', fsd: 'oklch(.53 0 0)' }),
@@ -70,8 +70,8 @@ const TONES = { black: h => ({ fcl: 'oklch(.265 0 0)', fcd: 'oklch(.84 0 0)', fs
   olive: h => ({ fcl: `oklch(.415 .09 ${h})`, fcd: `oklch(.80 .10 ${h})`, fsl: `oklch(.45 .09 ${h})`, fsd: `oklch(.45 .09 ${h})` }),
   petrol: h => ({ fcl: `oklch(.415 .08 ${h})`, fcd: `oklch(.80 .08 ${h})`, fsl: `oklch(.45 .085 ${h})`, fsd: `oklch(.45 .085 ${h})` }),
   brown: h => ({ fcl: `oklch(.405 .09 ${h})`, fcd: `oklch(.76 .08 ${h + 5})`, fsl: `oklch(.45 .095 ${h})`, fsd: `oklch(.45 .095 ${h})` }) };
-// échelle de la famille (--f-1 à --f-4) : même clarté que les gris --g-1 à --g-4 de src/style.css, teintée ; la règle des deux
-// niveaux (un élément, deux niveaux au-dessus de son fond) vaut donc entre gris et couleurs. Tons peu colorés : teinte réduite d'autant
+// scale of the family (--f-1 to --f-4): same lightness as the greys --g-1 to --g-4 of src/style.css, tinted; the rule of the two
+// levels (an element, two levels above its background) therefore holds between greys and colours. Low-colour tones: hue reduced accordingly
 const SCALE = [[.918, .022, .228, .025], [.885, .045, .279, .04], [.85, .07, .328, .05], [.816, .095, .379, .06]];
 const famScale = (h, k = 1) => { const c = (l, t) => `oklch(${l} ${Math.min(t * k, cMax(l, h)).toFixed(3)} ${h})`;
   return SCALE.map(([l, t, ld, td], i) => `--f-${i + 1}:light-dark(${c(l, t)},${c(ld, td)})`).join(';'); };
@@ -79,56 +79,56 @@ const famVars = c => { const { h, tone, light, l } = typeof c === 'number' ? { h
   if (tone) { const t = TONES[tone](h); return `--fcl:${t.fcl};--fcd:${t.fcd};--fsl:${t.fsl};--fsd:${t.fsd};--on-fs:var(--on-fc);${famScale(h, t.k || Math.min(1, t.fcl.split(' ')[1] / .12))}`; }
   const fcl = vivid(+((l || .49) - .035).toFixed(3), .21, h), so = l ? { css: vivid(l, 1, h) } : solid(h, light);
   return `--fcl:${fcl};--fcd:${vivid(.75, .18, h)};--fsl:${so.css};--fsd:${so.css};--on-fs:${so.ink ? 'var(--ink)' : 'var(--on-fc)'};${famScale(h)}`; };
-// couleurs de famille : une feuille de style générée au chargement (règles [data-fam=<famille>]), sans attribut style ;
-// la teinte par défaut (45°) est déclarée dans le :root de src/style.css
-// filet multicolore : les couleurs vives des familles, rangées par teinte à partir du rouge (valeur recopiée dans le :root
-// de src/style.css, pour l'affichage avant ce script et le catalogue : test_filet_multicolore_recopie)
+// family colours: a style sheet generated on loading ([data-fam=<family>] rules), without a style attribute;
+// the default hue (45°) is declared in the :root of src/style.css
+// rainbow rule: the bright colours of the families, sorted by hue starting from red (value copied into the :root
+// of src/style.css, for what is shown before this script and for the catalogue: test_rainbow_rule_copied)
 (() => { const st = document.createElement('style'); st.id = 'fam-colors';
   st.textContent = ':root{--rainbow:linear-gradient(90deg,' + DB.families.map(f => FAMC[f.id]).filter(c => !c.tone)
     .map(c => c.h).sort((a, b) => ((a - 20 + 360) % 360) - ((b - 20 + 360) % 360)).map(h => vivid(.66, .22, h)).join(',') + ')}\n'
     + DB.families.map(f => `[data-fam="${f.id}"]{${famVars(FAMC[f.id])}}`).join('\n');
   document.head.append(st); })();
-// clé de la recherche globale : sans accents, majuscules, espaces ni ponctuation (« dr dre » trouve « Dr. Dre »,
-// « ac dc » « AC/DC », « clin d oeil » « Clin d'Œil ») ; « & » vaut « and » ; lettres de tous les alphabets gardées ;
-// rien que de la ponctuation (« !!! ») : gardée telle quelle
+// key of the global search: without accents, capitals, spaces or punctuation (“dr dre” finds “Dr. Dre”,
+// “ac dc” “AC/DC”, “clin d oeil” “Clin d'Œil”); “&” equals “and”; letters of every alphabet kept;
+// nothing but punctuation (“!!!”): kept as is
 const searchKey = s => norm(s).replace(/&/g, 'and')
   .replace(/[^\p{L}\p{N}]/gu, '') || norm(s).replace(/\s/g, '');
 DB.artists.forEach((a, i) => { a.order = i; a.fam = [...new Set(a.subs.map(s => S[s].family))]; });
 
-// provenance d'une fiche artiste (famille ou sous-genre, en route), gardée dans l'entrée d'historique (state.from : suit
-// Précédent / Suivant et le rechargement, pas les liens partagés) : un artiste de plusieurs familles s'affiche dans la
-// couleur et le fil d'Ariane de celle d'où l'on vient
+// origin of an artist page (family or subgenre, as a route), kept in the history entry (state.from: follows
+// Back / Forward and the reload, not the shared links): an artist from several families is shown in the
+// colour and the breadcrumb of the one it was reached from
 const fromOf = r => /^#\/(subgenre|family)\//.test(r) ? r : null;
-// sous-genre sous lequel la fiche s'affiche : celui d'où l'on vient, sinon son premier de la même famille, sinon son premier
+// subgenre under which the page is shown: the one it was reached from, otherwise its first of the same family, otherwise its first
 function artSub(a) {
   const [, word, id] = (history.state?.from || '').match(/^#\/(subgenre|family)\/(.+)/) || [];
   if (word === 'subgenre' && a.subs.includes(id)) return id;
   const fam = word === 'subgenre' ? S[id]?.family : id;
   return a.subs.find(x => S[x].family === fam) || a.subs[0];
 }
-// sous-genre annoncé pour un artiste proche x de la fiche de a, affichée sous s, et sous lequel sa fiche s'ouvrira : s s'il
-// en est, sinon un de la même famille (la couleur est gardée), sinon un sous-genre commun à a et x, sinon son premier
+// subgenre announced for x, an artist related to a, whose page is shown under s, and under which x's page will open: s if x
+// belongs to it, otherwise one of the same family (the colour is kept), otherwise a subgenre shared by a and x, otherwise its first
 function simSub(a, s, x) {
   const pts = y => (y === s ? 4 : 0) + (S[y].family === S[s].family ? 2 : 0) + (a.subs.includes(y) ? 1 : 0);
   return x.subs.reduce((best, y) => pts(y) > pts(best) ? y : best);
 }
-// provenance donnée par la page affichée ; d'une fiche à l'autre (artistes proches), le sous-genre de la fiche quittée
+// origin given by the page shown; from one artist page to another (related artists), the subgenre of the page being left
 function pageFrom() {
   const r = route(), a = A[(r.match(/^#\/artist\/(.+)/) || [])[1]];
   return a ? '#/subgenre/' + artSub(a) : fromOf(r);
 }
-// page ouverte dans un nouvel onglet : provenance lue dans l'adresse de la page d'origine
+// page opened in a new tab: origin read in the address of the original page
 if (!history.state && document.referrer.startsWith(location.origin + '/'))
   history.replaceState({ from: fromOf(toRoute(new URL(document.referrer).pathname)) }, '');
-// ---------- filtres ----------
-// pays et décennies : sélection multiple, combinée en OU à l'intérieur du filtre
-// composition : codes des seeds (f, fx, m, nb), u = non vérifiée (vide dans les seeds) ; mêmes codes dans l'adresse (comp=)
+// ---------- filters ----------
+// countries and decades: multiple selection, combined with OR inside the filter
+// composition: codes of the seeds (f, fx, m, nb), u = not verified (empty in the seeds); same codes in the address (comp=)
 const COMPS = ['f', 'fx', 'm', 'nb', 'u'];
-const st = { country: [], comp: [], decade: [], subgenre: [], ranked: '' };  // noms des paramètres de l'adresse
-// page du classement agrégé, par centaines (0 : rangs 1 à 100), gardée dans l'adresse (?page=2 pour la deuxième)
+const st = { country: [], comp: [], decade: [], subgenre: [], ranked: '' };  // names of the parameters of the address
+// page of the aggregate ranking, by hundreds (0: ranks 1 to 100), kept in the address (?page=2 for the second)
 let chartPage = 0;
 const KNOWN = { country: c => Object.hasOwn(DB.countries, c), comp: k => COMPS.includes(k), decade: d => /^(19[0-9]0|20[0-9]0)$/.test(d), subgenre: x => x in S };
-// nombre d'artistes d'un sous-genre, d'une famille, avec les autres filtres (arbre de la colonne)
+// number of artists of a subgenre, of a family, with the other filters (tree of the column)
 const subCounts = () => { const ok = DB.artists.filter(a => pass(a, 'subgenre'));
   return { sub: id => S[id].artists.filter(x => pass(A[x], 'subgenre')).length, fam: f => ok.filter(a => a.fam.includes(f.id)).length }; };
 function pass(a, ignore) {
@@ -138,13 +138,13 @@ function pass(a, ignore) {
   if ((st.ranked || st.decade.length) && !a.albums.some(x => albumOk(x, ignore))) return false;
   return true;
 }
-// critères qui portent sur les albums : album classé, décennie de sortie
+// criteria about the albums: ranked album, decade of release
 const decadeOf = x => !x.y ? '' : String(Math.floor(x.y / 10) * 10);
 const decadeName = d => T('filters.decade', { d });
 const albumOk = (x, ignore) => (!st.ranked || x.c) && (!st.decade.length || ignore === 'decade' || st.decade.includes(decadeOf(x)));
 const albumFilter = () => st.ranked || st.decade.length;
 const decadeTxt = () => T('filters.albums_from', { decades: orList(st.decade.map(decadeName)) });
-// styles : familles et sous-genres cochés, combinés en OU ; une famille cochée = tous ses sous-genres
+// styles: ticked families and subgenres, combined with OR; a ticked family = all its subgenres
 const subgenreTxt = () => { const fams = DB.families.filter(f => f.subs.every(x => st.subgenre.includes(x)));
   const rest = st.subgenre.filter(x => !fams.some(f => f.subs.includes(x)));
   return orList(fams.map(f => f.name).concat(rest.map(x => S[x].name))); };
@@ -157,30 +157,30 @@ function fillSelects() {
   const sc = cnt('comp', a => [compOf(a)]);
   document.querySelectorAll('#fComp input').forEach(i => { i.checked = st.comp.includes(i.value); i.parentNode.querySelector('.cnt').textContent = sc[i.value] || 0; });
   $('#fRanked').checked = !!st.ranked;
-  // sections repliables : nombre de choix actifs à côté du titre, visible même repliée
+  // collapsible sections: number of active choices next to the title, visible even when collapsed
   $('#foldComp .fold-n').textContent = st.comp.length || ''; $('#foldSubgenre .fold-n').textContent = st.subgenre.length || '';
 }
-// ---------- rendus ----------
-// composition : f = femme ou groupe exclusivement féminin, x = groupe mixte, n = personne non binaire, m = homme ou groupe
-// exclusivement masculin (vérifié), u = non vérifiée (composition vide dans la base : jamais « homme par défaut »)
+// ---------- renderings ----------
+// composition: f = woman or all-female band, x = mixed band, n = non-binary person, m = man or all-male
+// band (verified), u = not verified (empty composition in the database: never “male by default”)
 const compOf = a => a.comp || 'u';
-// nature de l'artiste d'après MusicBrainz (les six valeurs de TYPES)
+// type of the artist according to MusicBrainz (the six values of TYPES)
 const isGroup = a => a.type === 'Group' || a.type === 'Orchestra' || a.type === 'Choir' || (a.type !== 'Person' && compOf(a) === 'fx');
 const compName = k => ({ f: T('comp.female'), fx: T('comp.mixed'), m: T('comp.male'), nb: T('comp.non_binary'), u: T('comp.unverified') })[k];
 const compTitle = a => { const k = compOf(a), g = isGroup(a);
   return k === 'u' ? T('comp.title_unverified') : k === 'nb' ? T('comp.title_non_binary') : k === 'fx' ? T('comp.title_mixed_band') : k === 'f' ? (g ? T('comp.title_female_band') : T('comp.title_woman')) : (g ? T('comp.title_male_band') : T('comp.title_man')); };
-// étoile des albums classés : même dessin au trait que les icônes des boutons (carte, dé), en --gold (.star)
+// star of the ranked albums: same line drawing as the icons of the buttons (map, dice), in --gold (.star)
 const ICO_STAR = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3.2l2.7 5.5 6.1.9-4.4 4.3 1 6.1L12 17.1 6.6 20l1-6.1-4.4-4.3 6.1-.9z"/></svg>';
-const compTip = a => compOf(a) === 'u' ? '' : compTitle(a);  // rien si la composition n'est pas vérifiée
+const compTip = a => compOf(a) === 'u' ? '' : compTitle(a);  // nothing if the composition is not verified
 const compSym = a => `<span class="inline-ico comp-${compOf(a)}" title="${compTitle(a)}">${ICO[compOf(a)]}</span>`;
 const compMark = a => ' ' + compSym(a);
-// from : sous-genre d'où l'on ouvrira la fiche (data-from, lu au clic), sinon la page affichée
+// from: subgenre from which the page will be opened (data-from, read on click), otherwise the page shown
 const aLink = (a, from) => `<a href="#/artist/${a.id}"${from ? ` data-from="#/subgenre/${from}"` : ''}>${esc(a.name)}</a>${compMark(a)}`;
 const sLink = id => `<a href="#/subgenre/${id}">${esc(S[id].name)}</a>`;
 const pickOf = (a, sub) => { const p = a.albums[(S[sub] && S[sub].picks && S[sub].picks[a.id]) || 0];
   return p && albumFilter() && !albumOk(p) ? (a.albums.find(x => albumOk(x)) || p) : p; };
-// étoile d'un album classé : noms des classements au survol ; sur la fiche artiste (id), bouton qui affiche ou masque
-// la ligne des badges de classement (#id), masquée au départ pour alléger la liste
+// star of a ranked album: names of the rankings on hover; on the artist page (id), a button that shows or hides
+// the row of ranking badges (#id), hidden at first to keep the list light
 const star = (x, id) => !x || !x.c ? '' : id
   ? ` <button type="button" class="star" aria-expanded="false" aria-controls="${id}" title="${esc(x.c.map(chartName).join(' · '))}" aria-label="${T('artist.show_rankings')}">${ICO_STAR}</button>`
   : ` <span class="star" title="${esc(x.c.map(chartName).join(' · '))}">${ICO_STAR}</span>`;
@@ -188,37 +188,37 @@ const albumTxt = (x, id) => x ? `<i>${esc(x.t)}</i> (${x.y || '?'})${x.k ? `<spa
 const listen = (a, x) => { if (!a || !x) return '';
   const q = encodeURIComponent(a.name.replace(/\s*\([^)]*\)$/, '') + ' ' + x.t.replace(/\s*\[[^\]]*\]/g, ''));
   return listenBtn(q); };
-// étoile de la fiche artiste : affiche ou masque les classements de l'album (étoile pleine quand ils sont visibles)
+// star of the artist page: shows or hides the rankings of the album (solid star when they are visible)
 document.addEventListener('click', e => { const b = e.target.closest('button.star[aria-controls]'); if (!b) return;
   const on = b.getAttribute('aria-expanded') !== 'true';
   b.setAttribute('aria-expanded', on); $('#' + b.getAttribute('aria-controls')).hidden = !on;
   b.setAttribute('aria-label', T(on ? 'artist.hide_rankings' : 'artist.show_rankings')); });
-// badge de classement : « RS 21e #3 » -> « Rolling Stone XXIe #3 », nom complet au survol
-// « rs-500 #5 » (identifiant interne) -> « Rolling Stone 500 #5 » (nom court traduit) ; nom complet en infobulle
+// ranking badge: “RS 21e #3” -> “Rolling Stone XXIe #3”, full name on hover
+// “rs-500 #5” (internal id) -> “Rolling Stone 500 #5” (translated short name); full name as a tooltip
 const chartOf = c => { const m = c.match(/^(.*) #(\d+)$/), l = m && DB.charts.lists.find(x => x.id === m[1]); return l ? [l, m[2]] : null; };
 const chartName = c => { const o = chartOf(c); return o ? o[0].short + ' #' + o[1] : c; };
 const ctag = c => { const o = chartOf(c);
   return `<span class="tag c" title="${esc(o ? o[0].name : c)}">${esc(chartName(c))}</span>`; };
-// pastilles ; fams : famille de chacune (ses liens en prennent la couleur), sinon celle de la page ; tips : infobulle de
-// chacune (son lien couvre toute la pastille : les infobulles de ses éléments ne s'afficheraient pas)
+// pills; fams: family of each (its links take its colour), otherwise that of the page; tips: tooltip of
+// each (its link covers the whole pill: the tooltips of its elements would not be shown)
 const inl = (items, fams, tips) => items.length ? `<ul class="inl">${items.map((x, i) => `<li${fams ? ` data-fam="${fams[i]}"` : ''}${tips ? ` title="${esc(tips[i])}"` : ''}>${x}</li>`).join('')}</ul>` : '';
-// tableau d'artistes ; sub : sous-genre du tableau, ou fonction qui donne celui de chaque artiste (colonne Sous-genre en
-// plus) ; max : lignes affichées, les suivantes repliées (data-more)
+// table of artists; sub: subgenre of the table, or function that gives that of each artist (Subgenre column
+// added); max: rows shown, the next ones collapsed (data-more)
 function artistTable(list, sub, max = Infinity) {
   if (!list.length) return `<p class="empty">${T('table.none')}</p>`;
-  // libellés des colonnes posés ici (cellules en fiches sur mobile) plutôt que par render() : tableaux volumineux
+  // labels of the columns set here (cells as cards on mobile) rather than by render(): large tables
   const hd = [T('common.artist'), T('common.origin'), T('table.album_to_start'), T('common.subgenre')], col = typeof sub === 'function';
   const l = i => ` data-l="${esc(hd[i])}"`;
   return `<table class="wt tall"><tr>${hd.slice(0, col ? 4 : 3).map(h => `<th>${h}</th>`).join('')}<th class="lk"></th></tr>` +
     list.map((a, i) => { const s = col ? sub(a) : sub;
       return `<tr${i >= max ? ' data-more hidden' : ''}><td class="t"${l(0)}>${aLink(a)}</td><td class="nowrap"${l(1)}>${countryF(a.country)}</td><td${l(2)}>${albumTxt(pickOf(a, s))}</td>${col ? `<td${l(3)}>${sLink(s)}</td>` : ''}<td class="lk">${listen(a, pickOf(a, s))}</td></tr>`; }).join('') + '</table>';
 }
-// ---------- classement agrégé ----------
-const CHART_PAGE = 100;  // albums par page du classement agrégé
+// ---------- aggregate ranking ----------
+const CHART_PAGE = 100;  // albums per page of the aggregate ranking
 function chartsPage() {
   const C = DB.charts, L = Object.fromEntries(C.lists.map(l => [l.id, l]));
   const short = id => (L[id] && L[id].short) || id;
-  // filtres : seuls les albums de la base dont l'artiste et l'album passent les filtres restent affichés (rang global conservé)
+  // filters: only the albums of the database whose artist and album pass the filters stay shown (global rank kept)
   const ok = g => { if (!anyFilter()) return true; const a = g.a && A[g.a]; if (!a || !pass(a)) return false;
     const x = a.albums.find(y => y.t === g.t); return !albumFilter() || (x && albumOk(x)); };
   const list = C.albums.filter(ok);
@@ -226,10 +226,10 @@ function chartsPage() {
   const pages = Math.ceil(list.length / CHART_PAGE);
   chartPage = Math.min(chartPage, Math.max(0, pages - 1));
   const from = chartPage * CHART_PAGE;
-  // manque de place pour toutes les centaines sur une ligne : le CSS montre « première, précédente » et « suivante, dernière » à chaque
-  // bout, et les centaines défilent entre les deux
+  // not enough room for all the hundreds on one line: the CSS shows “first, previous” and “next, last” at each
+  // end, and the hundreds scroll between the two
   const step = (d, to, label, d1) => `<button class="btn ic sz-sm nav" type="button" data-step="${d}" data-page="${to}" aria-label="${label}" title="${label}"${to === chartPage || to < 0 || to >= pages ? ' disabled' : ''}>${ic(`<path d="${d1}"/>`)}</button>`;
-  // une page par centaine : « 101-200 » sans filtre ; avec des filtres, les rangs globaux qu'elle couvre (« 3-510 »)
+  // one page per hundred: “101-200” without a filter; with filters, the global ranks that it covers (“3-510”)
   const pager = pages > 1 ? `<nav class="pager" aria-label="${T('charts.pages')}">${step('first', 0, T('charts.page_first'), 'M12 6l-6 6 6 6M19 6l-6 6 6 6')}${step('previous', chartPage - 1, T('charts.page_previous'), 'M15 6l-6 6 6 6')}<div class="pg-strip">${Array.from({ length: pages }, (_, i) => {
     const last = Math.min(list.length, (i + 1) * CHART_PAGE);
     const r = anyFilter() ? `${list[i * CHART_PAGE].r}-${list[last - 1].r}` : `${i * CHART_PAGE + 1}-${last}`;
@@ -240,14 +240,14 @@ function chartsPage() {
       <td${a ? ` data-fam="${S[a.subs[0]].family}"` : ''}>${a ? aLink(a) : esc(g.ar)}</td>
       <td class="p">${g.ranks.map(([l, p]) => `<span title="${esc(L[l].name)}">${esc(short(l))} #${p}</span>`).join(', ')}</td>
       <td class="lk">${listen(a || { name: g.ar }, { t: g.t })}</td></tr>`; }).join('');
-  const big = [...C.lists].sort((x, y) => y.n - x.n);  // les plus longs d'abord : sur mobile, la suite est coupée
+  const big = [...C.lists].sort((x, y) => y.n - x.n);  // the longest first: on mobile, the rest is cut
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › ${T('charts.aggregate_ranking')}</div>
   <h2>${T('charts.title')}</h2><div class="sub-t"><span class="intro">${T('charts.subtitle', { n: C.albums.length, k: C.lists.length })}</span> <span class="lists">${big.map((l, i) => `<span>${i ? ', ' : ''}<span title="${esc(l.name)}">${esc(l.short)}</span></span>`).join('')}</span>${anyFilter() ? `<span class="match"><span class="sep"> · </span>${T('charts.matching', { n: list.length })}</span>` : ''}</div>
   ${pager}
   ${list.length ? `<table class="wt rk"><tr><th class="r">${T('charts.rank')}</th><th>${T('common.album')}</th><th>${T('common.artist')}</th><th>${T('charts.positions')}</th><th class="lk"></th></tr>${rows}</table>` : `<p class="empty">${T('charts.none')}</p>`}
   ${pager}`;
 }
-// ---------- à propos : sources, licences ----------
+// ---------- about: sources, licences ----------
 function aboutPage() {
   const s = DB.stats;
   const src = [
@@ -274,7 +274,7 @@ function aboutPage() {
   <table class="wt"><tr><th>${T('common.content')}</th><th>${T('common.license')}</th></tr>
   ${lic.map(([a, b]) => `<tr><td class="t">${a}</td><td>${b}</td></tr>`).join('')}</table>`;
 }
-// documentation de l'API statique (scripts/api.py, docs/api.md) ; les fichiers sont servis à côté de cette page
+// documentation of the static API (scripts/api.py, docs/api.md); the files are served next to this page
 function apiPage() {
   const base = 'https://musica-incognita.github.io/api/', href = p => '/api/' + p;
   const u = (p, label) => `<a href="${href(p)}"><code>${esc(label || '/api/' + p)}</code></a>`;
@@ -313,18 +313,18 @@ function apiPage() {
   ${T('api.full_documentation')} : ${ext(REPO + '/blob/main/' + T('api.documentation_file'), T('api.documentation_file'))}.</li>
   </ul>`;
 }
-// cartes de familles : colonnes fixes, déplier une carte ne fait rien changer de colonne. Familles proches ensemble,
-// les plus grandes en tête, chaque famille satellite juste sous sa grande famille : guitares, blues, jazz et country,
-// puis rap, pop, soul et électronique, puis musiques du monde. La colonne du milieu est en deux groupes : sur trois colonnes, l'un sous
-// l'autre ; sur deux, rap, pop et soul finissent la première, l'électronique commence la seconde. Une famille absente de la table va à la fin.
+// family cards: fixed columns, expanding a card moves nothing to another column. Related families together,
+// the largest first, each satellite family right below its large one: guitars, blues, jazz and country,
+// then rap, pop, soul and electronic, then music of the world. The middle column is in two groups: on three columns, one below
+// the other; on two, rap, pop and soul end the first, electronic starts the second. A family missing from the table goes last.
 const FAM_COLS = [['rock', 'hard-rock-heavy-metal-grunge', 'metal', 'punk', 'blues', 'jazz', 'country-folk'],
   ['hip-hop-rap-rnb', 'pop', 'asian-pop', 'french-chanson-pop', 'soul-funk'], ['electronic', 'drum-bass', 'bass-music'],
   ['reggae-caribbean', 'latin-america', 'africa', 'middle-east-maghreb-asia', 'western-northern-europe', 'eastern-europe-balkans', 'experimental-soundtracks']];
-// ---------- carte du monde (#/map) ----------
-// niveaux de couleur : seuils ronds, à peu près logarithmiques (1-4, 5-9, 10-24, 25-49, 50-99, 100-499, 500 et plus) ;
-// le palier à 25 partage la tranche la plus peuplée (31 pays de 10 à 49 artistes, en décembre 2026)
+// ---------- world map (#/map) ----------
+// colour levels: round thresholds, roughly logarithmic (1-4, 5-9, 10-24, 25-49, 50-99, 100-499, 500 and more);
+// the step at 25 splits the most crowded range (31 countries with 10 to 49 artists, in December 2026)
 const MAP_STEPS = [1, 5, 10, 25, 50, 100, 500];
-const MAP_TITLE = () => T('common.artists');  // légende
+const MAP_TITLE = () => T('common.artists');  // legend
 const mapCounts = () => { const m = {}; DB.artists.filter(a => pass(a, 'country')).forEach(a => m[a.country] = (m[a.country] || 0) + 1); return m; };
 const nArt = n => T('common.n_artists', { n });
 function mapPage() {
@@ -340,9 +340,9 @@ function mapPage() {
   : `<h3>${T('map.top_countries')}</h3>
   <div data-rows="2" data-fit>${inl(top.map(c => `<a href="#" data-pick="${c}">${countryF(c)}</a> <small>${cnt[c]}</small>`))}</div>`}`;
 }
-// liste en pastilles limitée à n rangées entières (data-rows="n") : les suivantes sont masquées jusqu'au clic ;
-// avec data-fit, elles le restent (pas de bouton). Recalculé quand la largeur de la liste change (fenêtre, colonne des
-// filtres repliée ou dépliée)
+// list of pills limited to n whole lines (data-rows="n"): the next ones are hidden until the click;
+// with data-fit, they stay so (no button). Computed again when the width of the list changes (window, filter
+// column collapsed or expanded)
 function rowsClip(c) {
   const li = [...c.querySelectorAll('li')], n = +c.dataset.rows;
   li.forEach(l => l.classList.remove('x'));
@@ -356,37 +356,37 @@ function rowsClip(c) {
   b.className = 'all'; b.textContent = label(); b.onclick = () => { c.classList.toggle('open'); b.textContent = label(); }; c.after(b);
 }
 const rowsW = new WeakMap(), rowsObs = new ResizeObserver(es => es.forEach(({ target: c, contentRect: r }) => {
-  if (rowsW.get(c) !== r.width) { rowsW.set(c, r.width); rowsClip(c); } }));  // largeur seule : masquer change la hauteur
-// sous-titre du classement : sur mobile, trois lignes au plus (line-clamp) ; les noms qui n'y tiennent pas en entier sont masqués et
-// « … » (classe cut) suit le dernier nom complet. Sur ordinateur, la liste est dans le fil du texte (clientHeight : 0) : rien à couper ;
-// Firefox lui donne quand même un scrollHeight, Chromium non
+  if (rowsW.get(c) !== r.width) { rowsW.set(c, r.width); rowsClip(c); } }));  // width only: hiding changes the height
+// subtitle of the ranking: on mobile, three lines at most (line-clamp); the names that do not fit whole are hidden and
+// “…” (cut class) follows the last complete name. On desktop, the list is inline (clientHeight: 0): nothing to cut;
+// Firefox gives it a scrollHeight all the same, Chromium does not
 function listsClip() {
   const c = $('.ph .lists'); if (!c) return;
   const it = [...c.children], over = () => c.clientHeight && c.scrollHeight > c.clientHeight + 1;
   it.forEach(x => x.hidden = false); c.classList.remove('cut');
   for (let i = it.length - 1; i > 0 && over(); i--) { it[i].hidden = true; c.classList.add('cut'); }
 }
-// centaine en cours au milieu de la bande qui défile ; from : position de départ, pour un glissement depuis la page précédente
+// current hundred in the middle of the scrolling strip; from: starting position, for a slide from the previous page
 function stripAt(from) {
   document.querySelectorAll('.pg-strip').forEach(s => { const c = s.querySelector('[aria-current]'), left = c.offsetLeft - s.offsetLeft - (s.clientWidth - c.offsetWidth) / 2;
     if (from === undefined || matchMedia('(prefers-reduced-motion: reduce)').matches) { s.scrollLeft = left; return; }
     s.scrollLeft = from; s.scrollTo({ left, behavior: 'smooth' }); });
 }
-const listsObs = new ResizeObserver(() => { listsClip(); stripAt(); });  // observe l'en-tête : la liste elle-même change de hauteur quand on la coupe
+const listsObs = new ResizeObserver(() => { listsClip(); stripAt(); });  // watches the header: the list itself changes height when it is cut
 document.fonts.addEventListener('loadingdone', listsClip);
 const famCols = () => { const F = Object.fromEntries(DB.families.map(f => [f.id, f])), placed = new Set(FAM_COLS.flat());
   const cols = FAM_COLS.map(c => c.filter(id => F[id]).map(id => F[id]));
-  cols[cols.length - 1].push(...DB.families.filter(f => !placed.has(f.id))); return [cols.slice(0, 2), cols.slice(2)]; };  // deux moitiés
-// sous-genres d'une tuile : du plus au moins fourni en artistes, par ordre alphabétique (langue affichée) à égalité
+  cols[cols.length - 1].push(...DB.families.filter(f => !placed.has(f.id))); return [cols.slice(0, 2), cols.slice(2)]; };  // two halves
+// subgenres of a tile: from the most to the least filled with artists, in alphabetical order (language shown) on a tie
 const bySize = ids => [...ids].sort((x, y) => S[y].artists.length - S[x].artists.length || S[x].name.localeCompare(S[y].name, LANG));
-const famSize = f => new Set(f.subs.flatMap(id => S[id].artists)).size;  // artistes de la famille, chacun compté une fois
-// tri des tuiles : par famille (colonnes fixes, FAM_COLS), ou de la plus à la moins fournie en artistes, alors
-// ligne par ligne (.flat) ; à égalité, le nombre de sous-genres tranche, puis l'ordre alphabétique. Les cartes sont déplacées, pas refaites : celles dépliées le restent.
-// Gardé pendant la visite
+const famSize = f => new Set(f.subs.flatMap(id => S[id].artists)).size;  // artists of the family, each counted once
+// order of the tiles: by family (fixed columns, FAM_COLS), or from the most to the least filled with artists, then
+// row by row (.flat); on a tie, the number of subgenres decides, then the alphabetical order. The cards are moved, not made again: those expanded stay so.
+// Kept during the visit
 let homeSort = 'family';
 function homeTiles() {
   const cols = $('.cols'), sort = $('#homeSort'); if (!sort) return;
-  const other = cols.querySelector('.other'), last = other.parentNode;  // toujours en dernier
+  const other = cols.querySelector('.other'), last = other.parentNode;  // always last
   const tiles = [...cols.querySelectorAll('.portal:not(.other)')].map(el => ({ el, col: el.parentNode, f: F[el.dataset.fam] }));
   const paint = () => {
     const flat = homeSort === 'artists'; cols.classList.toggle('flat', flat);
@@ -397,7 +397,7 @@ function homeTiles() {
   sort.onclick = e => { const v = e.target.closest('button')?.dataset.v; if (v) { homeSort = v; paint(); } };
   paint();
 }
-// icône de chaque famille (titres des tuiles de l'accueil) : un instrument, un objet ou un signe, au trait comme les autres icônes
+// icon of each family (titles of the tiles of the home page): an instrument, an object or a sign, as a line drawing like the other icons
 const FAM_ICO = {
   'rock': '<path d="M21.5 2.5l-9 9M19.6 1.7l2.7 2.7"/><path d="M13.8 10.2c-1.2-1.5-3.1-1.3-3.7.2-.5 1.3-1.5 1.7-3 1.7-3 0-4.9 2-4.9 4.7 0 3 2.2 5 5 5 2.8 0 4.7-1.9 4.7-4.9 0-1.5.4-2.5 1.7-3 1.5-.6 1.7-2.5.2-3.7z"/><path d="M6.3 15.2l2.5 2.5"/>',
   'hard-rock-heavy-metal-grunge': '<rect x="4" y="2.5" width="16" height="19" rx="1.5"/><path d="M4 8h16"/><circle cx="12" cy="14.8" r="4"/><circle cx="12" cy="14.8" r="1.2" fill="currentColor" stroke="none"/><circle cx="7.5" cy="5.3" r="1" fill="currentColor" stroke="none"/><circle cx="10.5" cy="5.3" r="1" fill="currentColor" stroke="none"/><circle cx="13.5" cy="5.3" r="1" fill="currentColor" stroke="none"/><circle cx="16.5" cy="5.3" r="1" fill="currentColor" stroke="none"/>',
@@ -434,16 +434,16 @@ function home() {
       .map(([v, n, t]) => `<button type="button" data-v="${v}" title="${t}">${n}</button>`).join('')}</div></div><div class="cols">${famCols().map((half, i) => `<div class="half">${half.map((col, j) => `<div class="col">${col.map(f => `<div class="portal" data-fam="${f.id}"><h4><a href="#/family/${f.id}">${famIco(f.id)}${esc(f.name)}<span>${T('common.n_subgenres', { n: f.subs.length })} - ${nArt(famSize(f))}</span></a></h4>
     <div class="clip">${inl(bySize(f.subs).map(id => `${sLink(id)} <small>${S[id].artists.length}</small>`))}</div></div>`).join('')}${i && j ? otherTile() : ''}</div>`).join('')}</div>`).join('')}</div></div>`;
 }
-const RES_STEP = 300;  // artistes affichés par la recherche filtrée avant « Afficher la suite », et ajoutés à chaque clic
+const RES_STEP = 300;  // artists shown by the filtered search before “Show more”, and added at each click
 let resultLimit = RES_STEP;
-const RES_TOP = 3;  // artistes affichés par sous-genre de la recherche filtrée, les autres derrière « Afficher plus »
-const resOpen = new Set();  // sous-genres dont tous les artistes (« disc/… » : tous les albums de leur page) sont affichés : le restent après « Afficher la suite » ou au retour d'une fiche
-// bandeaux repliables : au départ, familles dépliées et, dans chacune, le premier sous-genre seulement (les deux s'il n'y en a
-// que deux) ; resFlip : adresses de ceux que l'on a changés, gardées de même
+const RES_TOP = 3;  // artists shown per subgenre of the filtered search, the others behind “Show more”
+const resOpen = new Set();  // subgenres of which all the artists (“disc/…”: all the albums of their page) are shown: they stay so after “Show more” or on return from a page
+// collapsible bands: at first, families expanded and, in each, only the first subgenre (both if there are only
+// two); resFlip: addresses of those that have been changed, kept in the same way
 const resFlip = new Set();
 const resBand = (cls, data, key, def, head, n, body) => `<details class="${cls}" ${data} data-key="${key}" data-def="${def}"${def !== resFlip.has(key) ? ' open' : ''}><summary>${head}<span>${nArt(n)}</span></summary>${body}</details>`;
-// un filtre change la liste : « Afficher la suite » repart du début (recherche filtrée et classement agrégé), sous-genres
-// et familles comme au départ
+// a filter changes the list: “Show more” starts again from the beginning (filtered search and aggregate ranking), subgenres
+// and families as at first
 const resetLimits = () => { resultLimit = RES_STEP; chartPage = 0; resOpen.clear(); resFlip.clear(); };
 function results() {
   const list = DB.artists.filter(a => pass(a));
@@ -452,10 +452,10 @@ function results() {
   if (st.comp.length) parts.push(orList(st.comp.map(compName)));
   if (st.country.length) parts.push(orList(st.country.map(country)));
   if (st.decade.length) parts.push(decadeTxt());
-  if (st.ranked) parts.push(T('results.ranked'));  // suivi de l'étoile (HTML) dans le sous-titre
-  // familles de la plus représentée à la moins représentée, puis leurs sous-genres (ceux que le filtre garde) de même ; un
-  // artiste n'apparaît qu'une fois par famille, dans le premier de ses sous-genres : chaque tour prend le sous-genre qui a le
-  // plus d'artistes pas encore placés, les nombres affichés vont donc en décroissant (à égalité, ordre du site)
+  if (st.ranked) parts.push(T('results.ranked'));  // followed by the star (HTML) in the subtitle
+  // families from the most to the least represented, then their subgenres (those kept by the filter) likewise; an
+  // artist appears only once per family, in the first of its subgenres: each turn takes the subgenre that has the
+  // most artists not placed yet, so the numbers shown keep decreasing (on a tie, order of the site)
   const ok = new Set(list.map(a => a.id)), fams = new Map();
   DB.subgenres.forEach(s => { if (st.subgenre.length && !st.subgenre.includes(s.id)) return;
     const ids = s.artists.filter(id => ok.has(id)); if (!ids.length) return;
@@ -464,9 +464,9 @@ function results() {
     while (left.length) { const top = left.reduce((m, b) => b.ids.length > m.ids.length ? b : m), put = new Set(top.ids); subs.push(top);
       left = left.filter(b => b !== top).map(b => ({ s: b.s, ids: b.ids.filter(id => !put.has(id)) })).filter(b => b.ids.length); }
     return { f, subs, n: subs.reduce((n, b) => n + b.ids.length, 0) }; }).sort((x, y) => y.n - x.n);
-  // même règle que les albums d'une fiche : 3 artistes à partir de 5, tous jusqu'à 4 (le bouton n'en montrerait qu'un)
+  // same rule as the albums of an artist page: 3 artists from 5 on, all of them up to 4 (the button would reveal only one)
   const folds = b => b.ids.length > RES_TOP + 1, shown = b => folds(b) ? RES_TOP : b.ids.length;
-  // familles entières jusqu'à environ resultLimit artistes affichés, puis bouton pour la suite : un filtre large reste rapide
+  // whole families up to about resultLimit artists shown, then a button for the rest: a broad filter stays fast
   let n = 0, k = 0;
   while (k < groups.length && n < resultLimit) n += groups[k++].subs.reduce((m, b) => m + shown(b), 0);
   const rest = groups.slice(k).reduce((m, g) => m + g.subs.length, 0);
@@ -478,7 +478,7 @@ function results() {
        + (folds(b) ? `<button class="all" data-sub="${id}" data-n="${more}" aria-expanded="${open}">${open ? T('common.show_less') : T('artist.show_more_artists', { n: more })}</button>` : '')); }).join(''))).join('')}
    ${rest ? `<div class="more"><button class="btn" id="resMore" data-n="${n}">${T('results.show_more', { n: rest })}</button></div>` : ''}`;
 }
-const FAM_TOP = 10;  // artistes clés affichés d'abord, les autres derrière « Afficher tout »
+const FAM_TOP = 10;  // key artists shown first, the others behind “Show all”
 function famPage(id) {
   const f = F[id]; if (!f) return notFound();
   const pos = {};
@@ -487,11 +487,11 @@ function famPage(id) {
   const all = Object.keys(pos).map(x => A[x]).filter(a => pass(a));
   const top = all.slice().sort((a, b) => pos[a.id].i - pos[b.id].i || a.order - b.order).slice(0, 25);
   const albs = [];
-  // critique seulement : les classements de ventes ne comptent pas dans les citations
+  // critics only: the sales rankings do not count among the citations
   const sales = new Set(DB.charts.lists.filter(l => l.sales).map(l => l.id)), crit = x => (x.c || []).filter(c => !sales.has(c.replace(/ #\d+$/, '')));
   all.forEach(a => a.albums.forEach(x => { const c = crit(x); if (c.length) albs.push({ a, x, n: c.length, best: Math.min(...c.map(c => +c.split('#')[1] || 999)) }); }));
   albs.sort((p, q) => q.n - p.n || p.best - q.best);
-  // en-tête : nombre de classements critiques, leurs éditeurs au survol (la liste complète serait trop longue)
+  // header: number of critics' rankings, their publishers on hover (the full list would be too long)
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › ${esc(f.name)}</div><h2>${esc(f.name)}</h2>
    <div class="sub-t">${T('common.n_subgenres', { n: f.subs.length })} · ${nArt(Object.keys(pos).length)} · ${T('common.n_albums', { n: Object.keys(pos).reduce((n, x) => n + A[x].albums.length, 0) })}</div>
    <div class="clip"><p class="lead">${T('family.subgenres_list', { list: f.subs.map(sLink).join(' · ') })}</p></div>
@@ -504,9 +504,9 @@ function famPage(id) {
    <table class="wt tall"><tr><th>${T('common.subgenre')}</th><th>${T('common.period')}</th><th>${T('common.description')}</th><th>${T('family.key_artists')}</th></tr>${f.subs.map(sid => { const s = S[sid]; const ar = s.artists.map(x => A[x]).filter(a => pass(a));
      return `<tr><td class="t">${sLink(sid)}</td><td class="nowrap">${esc(s.era)}</td><td>${esc(s.desc)}</td><td>${ar.slice(0, 4).map(a => aLink(a)).join(', ') || '<span class="meta">-</span>'}</td></tr>`; }).join('')}</table>`;
 }
-// discographie de base d'un sous-genre : les 10 premiers albums, puis « Afficher plus » (jamais pour un seul album caché,
-// comme sur la fiche artiste) ; tri au choix : recommandés (ordre des seeds), du plus ancien au plus récent ou l'inverse,
-// gardé d'un sous-genre à l'autre pendant la visite
+// core discography of a subgenre: the first 10 albums, then “Show more” (never for a single hidden album,
+// as on the artist page); order to choose: recommended (order of the seeds), from the oldest to the most recent or the reverse,
+// kept from one subgenre to the next during the visit
 const DISC_TOP = 10;
 let discSort = 'rec';
 function discList(id) {
@@ -514,14 +514,14 @@ function discList(id) {
   const rec = [...ol.children], year = li => +li.dataset.y;
   const paint = () => {
     const way = discSort === 'old' ? 1 : -1, open = !more || resOpen.has(key);
-    // à année égale, ordre recommandé ; sans année : à la fin, dans les deux sens
+    // same year: recommended order; without a year: at the end, in both directions
     const rows = discSort === 'rec' ? rec : [...rec].sort((a, b) => !year(a) - !year(b) || way * (year(a) - year(b)));
     rows.forEach((li, i) => li.hidden = !open && i >= DISC_TOP); ol.append(...rows);
     if (more) { more.setAttribute('aria-expanded', open); more.textContent = open ? T('common.show_less') : T('artist.show_more_albums', { n: rec.length - DISC_TOP }); }
     sort?.querySelectorAll('button').forEach(b => { const on = b.dataset.v === discSort; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); }); };
   if (sort) sort.onclick = e => { const v = e.target.closest('button')?.dataset.v; if (v) { discSort = v; paint(); } };
   if (more) more.onclick = () => { const o = !resOpen.has(key); resOpen[o ? 'add' : 'delete'](key); paint();
-    if (!o) more.scrollIntoView({ block: 'center' }); };  // replié : le bouton reste sous les yeux
+    if (!o) more.scrollIntoView({ block: 'center' }); };  // collapsed: the button stays in view
   paint();
 }
 function subPage(id) {
@@ -561,23 +561,23 @@ const WHY = () => ({ g: T('related.band_member'), b: T('related.band_member'), m
 function artistPage(id) {
   const a = A[id]; if (!a) return notFound();
   const sims = a.sim.map(([b, why]) => ({ a: A[b], why })).filter(x => pass(x.a));
-  // artistes proches : groupe et membres, parents et conjoints, liens éditoriaux, puis même scène ; drapeau et genre de chacun
+  // related artists: band and members, relatives and spouses, editorial links, then same scene; flag and genre of each
   const near = sims.filter(x => x.why !== 's');
   const scene = sims.filter(x => x.why === 's');
   const s0 = S[artSub(a)];
-  // fiche affichée sous l'un de ses sous-genres : les artistes qui ne sont proches que par un autre passent à la fin,
-  // sauf le groupe, puis ses autres membres, puis les parents et conjoints, toujours en tête
+  // page shown under one of its subgenres: the artists who are related only through another one go to the end,
+  // except the band, then its other members, then the relatives and spouses, always first
   const other = x => !/[gmpc]/.test(x.why) && !x.a.subs.includes(s0.id) && x.a.subs.some(y => a.subs.includes(y));
   const related = near.concat(scene).sort((x, y) => other(x) - other(y));
   const fams = a.fam;
-  // albums : sélection éditoriale d'abord (« albums incontournables ») ; les albums repris des classements ensuite.
-  // Pour un artiste venu des classements seulement, ses 3 albums les mieux classés servent de porte d'entrée.
-  // album, puis lien d'écoute sur la même ligne ; classements sur une deuxième ligne, affichée par l'étoile
-  // 5 albums ou plus : les 3 premiers, puis « Afficher plus » (4 albums ou moins : tous, le bouton n'en montrerait qu'un)
+  // albums: editorial selection first (“essential albums”); the albums taken from the rankings next.
+  // For an artist who comes from the rankings only, their 3 best ranked albums serve as a starting point.
+  // album, then listening link on the same line; rankings on a second line, shown by the star
+  // 5 albums or more: the first 3, then “Show more” (4 albums or fewer: all of them, the button would reveal only one)
   const fold = a.albums.length >= 5;
   const albLi = (x, i) => `<li${fold && i >= 3 ? ' data-more hidden' : ''} class="${albumFilter() && !albumOk(x) ? 'dim' : ''}"><span class="al-t">${albumTxt(x, x.c?.length && 'alc-' + i)}</span>${listen(a, x)}${x.c?.length ? `<div class="al-c" id="alc-${i}" hidden>${x.c.map(ctag).join('')}</div>` : ''}</li>`;
   const ed = a.albums.filter(x => !x.ch), chA = a.albums.filter(x => x.ch);
-  // album mis en avant dans le sous-genre affiché (picks, choix des seeds) : en tête
+  // album highlighted in the subgenre shown (picks, choice of the seeds): first
   const pick = a.albums[s0.picks?.[a.id]], albs = (ed.length ? ed.concat(chA) : chA).sort((x, y) => (y === pick) - (x === pick));
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › <a href="#/family/${s0.family}">${esc(F[s0.family].name)}</a> › ${sLink(s0.id)} › ${esc(a.name)}</div>
   <h2>${esc(a.name)}</h2>${bandLine(a)}
@@ -599,20 +599,20 @@ function artistPage(id) {
   </div></div>`;
 }
 
-// sous-titre de la fiche : groupe(s) d'un artiste solo, ou tous les membres d'un groupe qui ont leur fiche (liens « g »
-// des artistes proches, sans égard aux filtres) ; sans lien, ligne vide gardée : même bandeau pour tous les artistes
+// subtitle of the page: band(s) of a solo artist, or all the members of a band who have a page (“g” links
+// of the related artists, whatever the filters); without a link, empty line kept: same band height for every artist
 function bandLine(a) {
-  // b : l'autre artiste est son groupe ; g : c'est un de ses membres. Le type de MusicBrainz ne suffit pas : King Diamond y est un groupe
+  // b: the other artist is their band; g: it is one of its members. The MusicBrainz type is not enough: King Diamond is a band there
   const part = (code, key) => { const l = a.sim.filter(([, why]) => why.includes(code)).map(([b]) => `<a href="#/artist/${b}">${esc(A[b].name)}</a>`);
     return l.length ? T(key, { n: l.length, v: l.join(', ') }) : ''; };
   return `<div class="sub-t">${[part('b', 'artist.bands'), part('g', 'artist.solo_members')].filter(Boolean).join(' · ')}</div>`;
 }
 
-// sous-domaines de Wikipédia qui ne sont pas des codes de langue valides (cantonais…) ; un autre inconnu s'affiche tel quel
+// Wikipedia subdomains that are not valid language codes (Cantonese…); another unknown one is shown as is
 const WIKI_TAGS = { 'zh-yue': 'yue', 'zh-min-nan': 'nan', 'zh-classical': 'lzh', 'bat-smg': 'sgs', 'fiu-vro': 'vro', 'roa-rup': 'rup' };
 const wikiLang = l => { try { return new Intl.DisplayNames(LOCALE, { type: 'language' }).of(WIKI_TAGS[l] || l); } catch (e) { return l; } };
-// article Wikipédia (Wikidata, par l'identifiant MusicBrainz ; build.py wiki_links()) : dans la langue choisie, sinon
-// en anglais, sinon dans une autre langue, signalée après le titre ; un duo sans article commun a celui de chacun
+// Wikipedia article (Wikidata, through the MusicBrainz id; build.py wiki_links()): in the chosen language, otherwise
+// in English, otherwise in another language, indicated after the title; a duo without a shared article has that of each
 function wikiRow(a) {
   const w = PACK.wiki[DB.artists.indexOf(a)];
   if (!w) return infoRow(T('artist.wikipedia'), '', 2, '', T('artist.no_wikipedia'));
@@ -623,10 +623,10 @@ function wikiRow(a) {
     return ext(url, esc(title)).replace('<a ', `<a hreflang="${WIKI_TAGS[l] || l}" lang="${WIKI_TAGS[l] || l}" `) + other; };
   return infoRow(T('artist.wikipedia'), arts.map(link).join(', '), 2, arts.map(x => x[1]).join(', '));
 }
-// ligne de l'infobox de la fiche artiste : 6 lignes toujours présentes (pas de type : la composition dit groupe ou personne), de même hauteur pour tous les artistes ; valeur
-// sur n lignes réservées (1 : composition, année ; 2 : Wikipédia, origine, genres, famille), coupée au-delà (texte entier en infobulle) ;
-// valeur absente : mention grise
-// naissance et décès d'une personne, formation et séparation d'un groupe : une seule ligne (nature inconnue : libellé neutre)
+// row of the infobox of the artist page: 6 rows always present (no type: the composition says band or person), of the same height for every artist; value
+// on n reserved lines (1: composition, year; 2: Wikipedia, origin, genres, family), cut beyond that (whole text as a tooltip);
+// missing value: grey mention
+// birth and death of a person, formation and split of a band: a single row (unknown type: neutral label)
 const lifeRow = a => {
   const [start, span] = a.type === 'Person' ? ['artist.born', 'artist.born_died'] : a.type ? ['artist.formed', 'artist.active_years'] : ['artist.born_or_formed', 'artist.active_years'];
   return infoRow(T(a.end ? span : start), a.end && a.end !== a.begin ? `${a.begin || '?'} – ${a.end}` : a.begin, 1);
@@ -634,24 +634,24 @@ const lifeRow = a => {
 const infoRow = (label, html, n, title = '', none = T('artist.not_available')) =>
   `<tr class="l${n}"><th>${label}</th><td><div class="v"${title ? ` title="${esc(title)}"` : ''}>${html || `<span class="na">${none}</span>`}</div></td></tr>`;
 
-// liste en ligne repliée sur FOLD_ROWS lignes (une de moins s'il ne restait qu'un élément caché), suivie de « Afficher plus (n) » / « Réduire » ; repliée, elle se
-// recalcule quand sa largeur change (lignes qui tiennent selon la largeur de l'écran)
+// inline list collapsed to FOLD_ROWS lines (one fewer if a single item were left hidden), followed by “Show more (n)” / “Show less”; collapsed, it is
+// computed again when its width changes (lines that fit depend on the width of the screen)
 const FOLD_ROWS = 3;
 function foldRows(ul, label) {
   const b = Object.assign(document.createElement('button'), { className: 'all' }); b.setAttribute('aria-expanded', 'false'); ul.after(b);
   const fit = () => { if (b.getAttribute('aria-expanded') === 'true') return;
     const li = [...ul.children]; li.forEach(l => l.hidden = false);
     const tops = [...new Set(li.map(l => l.offsetTop))].sort((x, y) => x - y), from = k => tops[k] === undefined ? [] : li.filter(l => l.offsetTop >= tops[k]);
-    // jamais « Afficher plus (1) » : un seul élément caché, on replie une ligne plus tôt (comme les albums : 3 sur 5 et plus)
+    // never “Show more (1)”: with a single hidden item, collapse one line earlier (like the albums: 3 out of 5 and more)
     let hide = from(FOLD_ROWS); if (hide.length === 1) hide = from(FOLD_ROWS - 1);
     hide.forEach(l => l.hidden = true); b.hidden = !hide.length; b.textContent = label(hide.length); };
   b.onclick = () => { const o = b.getAttribute('aria-expanded') !== 'true'; b.setAttribute('aria-expanded', o);
     if (o) { [...ul.children].forEach(l => l.hidden = false); b.textContent = T('common.show_less'); } else fit(); };
   new ResizeObserver(fit).observe(ul);
-  fit(); document.fonts.ready.then(fit);  // les polices du site (texte, drapeaux) changent la largeur des éléments : recalcul à leur arrivée
+  fit(); document.fonts.ready.then(fit);  // the fonts of the site (text, flags) change the width of the items: computed again when they arrive
 }
 
-// filtres actifs, dits en tête de page
+// active filters, given at the head of the page
 function filterTxt() {
   const fl = [];
   if (st.subgenre.length) fl.push(T('filters.banner_styles', { v: esc(subgenreTxt()) }));
@@ -683,34 +683,34 @@ function afterRender(h, w, word, key) {
   const sl = $('#simList'); if (sl) foldRows(sl, n => T('artist.show_more_artists', { n }));
   const famL = $('#famList'); if (famL) foldRows(famL, n => T('subgenre.show_more_subgenres', { n }));
   if (word === 'subgenre') discList(key);
-  const fm = $('#famMore');  // artistes clés repliés d'une famille
+  const fm = $('#famMore');  // collapsed key artists of a family
   if (fm) fm.onclick = () => { const o = fm.getAttribute('aria-expanded') !== 'true';
     w.querySelectorAll('tr[data-more]').forEach(r => r.hidden = !o); fm.setAttribute('aria-expanded', o);
     fm.textContent = o ? T('common.show_less') : T('page.show_all');
-    if (!o) fm.scrollIntoView({ block: 'center' }); };  // replié : le bouton reste sous les yeux
+    if (!o) fm.scrollIntoView({ block: 'center' }); };  // collapsed: the button stays in view
   w.querySelectorAll('details[data-key]').forEach(d => d.ontoggle = () => resFlip[d.open === (d.dataset.def === 'true') ? 'delete' : 'add'](d.dataset.key));
-  w.querySelectorAll('.fres>.all').forEach(b => b.onclick = () => {  // artistes repliés d'un sous-genre de la recherche filtrée
+  w.querySelectorAll('.fres>.all').forEach(b => b.onclick = () => {  // collapsed artists of a subgenre of the filtered search
     const o = b.getAttribute('aria-expanded') !== 'true'; resOpen[o ? 'add' : 'delete'](b.dataset.sub);
     [...b.parentNode.querySelectorAll('tr')].slice(1 + RES_TOP).forEach(r => r.hidden = !o); b.setAttribute('aria-expanded', o);
     b.textContent = o ? T('common.show_less') : T('artist.show_more_artists', { n: +b.dataset.n });
-    if (!o) b.scrollIntoView({ block: 'center' }); });  // replié : le bouton reste sous les yeux
-  const am = $('#albMore');  // albums repliés de la fiche artiste
+    if (!o) b.scrollIntoView({ block: 'center' }); });  // collapsed: the button stays in view
+  const am = $('#albMore');  // collapsed albums of the artist page
   if (am) am.onclick = () => { const o = am.getAttribute('aria-expanded') !== 'true';
     w.querySelectorAll('ol.al li[data-more]').forEach(li => li.hidden = !o); am.setAttribute('aria-expanded', o);
     am.textContent = o ? T('common.show_less') : T('artist.show_more_albums', { n: A[key].albums.length - 3 }); };
   listsObs.disconnect(); if ($('.ph .lists')) { listsClip(); stripAt(); listsObs.observe($('header')); }
-  rowsObs.disconnect(); w.querySelectorAll('[data-rows]').forEach(c => rowsObs.observe(c));  // premier appel immédiat : rowsClip
+  rowsObs.disconnect(); w.querySelectorAll('[data-rows]').forEach(c => rowsObs.observe(c));  // immediate first call: rowsClip
   const rm = $('#resMore'); if (rm) rm.onclick = () => { const y = window.scrollY; resultLimit = +rm.dataset.n + RES_STEP; render(); window.scrollTo(0, y); };
-  // changement de page du classement : la page reste en place depuis la barre du haut ; depuis celle du bas, retour
-  // à la barre du haut (sous l'en-tête fixe), pour lire la nouvelle page depuis son début
+  // change of page in the ranking: the page stays in place from the top bar; from the bottom one, back
+  // to the top bar (below the fixed header), to read the new page from its start
   document.querySelectorAll('.pager [data-page]').forEach(b => b.onclick = () => {
     const bar = b.closest('.pager'), bottom = bar !== $('.pager'), y = window.scrollY, d = b.dataset.step, x = bar.querySelector('.pg-strip').scrollLeft;
     chartPage = +b.dataset.page; render(); stripAt(x);
     const top = $('.pager');
-    // le focus du clavier reste sur la flèche (la centaine en cours s'il n'y a plus de page de ce côté)
+    // the keyboard focus stays on the arrow (the current hundred if there is no further page on that side)
     if (d) ($(`.pager [data-step="${d}"]:enabled`) || top.querySelector('[aria-current]')).focus({ preventScroll: true });
     if (!bottom) { window.scrollTo(0, y); return; }
-    // mobile : le titre et son filet restent collés sous l'en-tête
+    // mobile: the title and its rule stay stuck below the header
     const t = $('.ph.roll>.ph-t'), stuck = t && getComputedStyle(t).position === 'sticky' ? t.offsetHeight + $('.ph-line').offsetHeight : 0;
     window.scrollTo(0, top.getBoundingClientRect().top + window.scrollY - $('header').offsetHeight - (stuck || top.offsetHeight) - (stuck && parseFloat(getComputedStyle(top).marginTop)));
   });
@@ -722,8 +722,8 @@ function onFilter() {
 $('#fRanked').addEventListener('change', onFilter);
 $$('#fComp input').forEach(i => i.addEventListener('change', onFilter));
 
-// ---------- recherche ----------
-// ce qui a une page (pas les albums), en trois groupes toujours dans cet ordre : familles, sous-genres, artistes
+// ---------- search ----------
+// what has a page (not the albums), in three groups always in this order: families, subgenres, artists
 function buildIdx() {
   const row = (kind, x, name, meta) => ({ k: searchKey(x.name), h: `#/${kind}/${x.id}`, l: name + (meta ? ` <span class="meta">· ${esc(meta)}</span>` : '') });
   IDX = [
@@ -733,10 +733,10 @@ function buildIdx() {
 }
 function findRows(text) {
   const q = searchKey(text);
-  // une seule lettre : le nom exact seulement (« X »), sinon rien
+  // a single letter: the exact name only (“X”), otherwise nothing
   const hit = q.length > 1 ? x => x.k.includes(q) : x => x.k === q;
   if (!q || (q.length < 2 && !IDX.some(g => g.rows.some(hit)))) return null;
-  // dans un groupe : les noms qui commencent par la saisie d'abord, puis les plus courts
+  // within a group: the names that start with the input first, then the shortest
   return IDX.flatMap(g => g.rows.filter(hit)
     .sort((a, b) => !a.k.startsWith(q) - !b.k.startsWith(q) || a.k.length - b.k.length).map(x => ({ ...x, g: g.id, exact: x.k === q })));
 }
