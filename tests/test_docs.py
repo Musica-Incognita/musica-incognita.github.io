@@ -1,11 +1,11 @@
 """Documentation en deux langues : chaque document existe en anglais (X.md, la référence) et en français (X.fr.md), avec la
-même structure, et ses liens mènent à des fichiers et des titres qui existent."""
+même structure, et ses liens mènent à des fichiers et des titres qui existent. Les règles et les skills, lus par Claude, sont en anglais seulement."""
 import re
 import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
-SINGLE = {"LICENSE-DATA.md"}  # texte de licence : anglais seulement
+SINGLE = {"LICENSE-DATA.md", "CLAUDE.md", "SKILL.md"}  # licence, règles, skills : anglais seulement
 DOCS = [p for p in [*ROOT.glob("*.md"), *(ROOT / "docs").rglob("*.md"), *(ROOT / ".claude").rglob("*.md")]]
 
 

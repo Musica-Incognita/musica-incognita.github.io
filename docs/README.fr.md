@@ -49,6 +49,6 @@ de publication peut déployer. Les actions sont épinglées par empreinte de com
 
 Une version majeure ou mineure (`X.Y.0`) naît de la fusion d'une branche de version dans `main`, avec un tag `vX.Y.0` sur
 le commit de fusion. Marche à suivre complète (documentation, journal, captures, contrôles, fusion, vérification en ligne,
-suppression de la branche) : [.claude/skills/mise-en-prod/SKILL.fr.md](../.claude/skills/mise-en-prod/SKILL.fr.md).
+suppression de la branche) : [.claude/skills/mise-en-prod/SKILL.md](../.claude/skills/mise-en-prod/SKILL.md) (en anglais).
 `python3 scripts/verify_live.py` attend la publication, puis vérifie que le site public sert bien la version et le commit
 voulus et que ses pages principales s'affichent sans erreur.

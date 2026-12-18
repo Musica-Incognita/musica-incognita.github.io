@@ -5,8 +5,6 @@ description: Release of a major or minor version of Musica Incognita (x.Y.0) - d
 
 # Releasing a version
 
-*English · [Français](SKILL.fr.md)*
-
 Optional argument: the version or the branch (`3.0`, `v3`). Without an argument: the current version branch. Talk to the
 user in their language.
 
@@ -47,7 +45,7 @@ correct **both versions** of each:
   languages, the addresses, the filters, the features, the commands and the file tree;
 - `docs/`: `README`, `data`, `api` (and `VERSION` in `scripts/api.py` if the format changes), `languages`, `classical`, `classical-api`,
   `rankings-wanted`, `design-system/`;
-- `CLAUDE`: files, commands, figures, rules; and this skill if the procedure changes;
+- `CLAUDE.md` (English only): files, commands, figures, rules; and this skill if the procedure changes;
 - the site's “About” and API pages, in every language of the interface (`src/i18n/`).
 
 Look for leftovers: old addresses, old script names, removed options. Never touch the “Made with ♥ and Claude Code” line
