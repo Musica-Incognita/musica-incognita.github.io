@@ -119,6 +119,35 @@ function go(r, replace, from = isClassical ? null : pageFrom()) {
   drawer(false); render(); if (!replace) { window.scrollTo(0, 0); focusPage(); }
 }
 // liens internes écrits #/… dans le code : vrais chemins (copier le lien, nouvel onglet, robots)
+// dernière tuile de l'accueil, au format des autres : un seul lien, qui couvre toute la tuile, vers l'accueil de l'autre site. Pas de lien direct vers ses
+// familles : on changerait de site sans s'en rendre compte. PACK.other : ses deux chiffres, écrits par build.py
+const OTHER_ICO = isClassical ? '<circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="3.2"/><circle cx="12" cy="12" r=".9" fill="currentColor" stroke="none"/><path d="M5.8 12A6.2 6.2 0 0 1 12 5.8M18.2 12a6.2 6.2 0 0 1-6.2 6.2"/>'
+  : '<path d="M376 415C374 427 376 428 382 434C398 449 419 470 438 491C522 583 572 702 572 815C572 902 548 988 507 1048C492 1070 466 1098 455 1098C441 1098 410 1072 390 1050C316 968 292 843 292 739C292 681 299 616 306 575C308 563 309 561 297 551C233 498 164 437 112 373C43 287 0 194 0 87C0 -87 119 -252 364 -252C387 -252 413 -250 433 -246C444 -244 446 -243 448 -255C460 -322 475 -409 475 -456C475 -604 375 -622 316 -622C262 -622 236 -606 236 -593C236 -586 245 -583 268 -576C299 -567 335 -540 335 -482C335 -427 300 -380 239 -380C172 -380 132 -433 132 -495C132 -560 171 -658 322 -658C389 -658 519 -628 519 -458C519 -401 501 -306 490 -244C488 -232 489 -233 503 -227C604 -187 671 -102 671 11C671 139 577 252 430 252C404 252 404 252 401 270ZM470 943C503 943 530 916 530 861C530 792 497 728 419 650C403 634 379 611 356 591C349 585 345 586 343 599C339 625 337 659 337 691C337 847 409 943 470 943ZM361 262C364 243 364 244 346 238C258 208 201 129 201 44C201 -46 248 -110 316 -133C324 -136 336 -139 343 -139C351 -139 355 -134 355 -128C355 -121 347 -118 340 -115C298 -97 268 -54 268 -8C268 49 307 92 368 109C384 113 386 112 388 101L438 -197C440 -208 439 -208 424 -211C408 -214 388 -216 368 -216C193 -216 80 -119 80 20C80 79 90 158 173 252C233 319 279 356 326 394C336 402 338 401 340 390ZM430 103C428 115 429 118 441 117C522 110 589 42 589 -46C589 -109 551 -160 495 -188C483 -194 481 -194 479 -182Z" transform="translate(7.91 14.68) scale(0.0122 -0.0122)" fill="currentColor" stroke="none"/>';
+function otherTile() {
+  const [a, b] = PACK.other.map(n => num(n));
+  return `<div class="portal other"><h4><a href="${isClassical ? '/' : '/classical/'}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${OTHER_ICO}</svg><b>${T('home.other')}</b><span>${T('home.other_figures', { a, b })}</span></a></h4>
+    <p>${T('home.other_text')}</p><p class="go" aria-hidden="true">${T('home.other_go')} →</p></div>`;
+}
+// écran de passage vers l'autre site : à ses couleurs (.to), avec son logo, que la page d'arrivée reprend (mi-pass) et garde encore PASS_MIN ms
+// une fois prête. Sous le nom : le titre de la tuile vers le site principal ; vers le classique, rien au départ, puis son étiquette manuscrite
+// (.pass-lab), qui s'écrit à l'arrivée (sa police n'est chargée que là)
+const PASS_MIN = 700;
+function passTo(to) {
+  const p = $('#pass'), own = p.cloneNode(true), undo = () => { clearTimeout(late); p.replaceWith(own); };
+  try { sessionStorage.setItem('mi-pass', T('home.other')); } catch (e) { /* stockage bloqué : écran au départ seulement */ }
+  p.classList.add('to'); $('img', p).src = to + 'assets/logo.svg'; const s = $('span', p); s.className = ''; s.textContent = isClassical ? T('home.other') : ''; p.hidden = false;
+  // page rendue telle quelle par Précédent, ou autre site injoignable : l'écran s'en va
+  const late = setTimeout(() => { undo(); try { sessionStorage.removeItem('mi-pass'); } catch (e) { /* stockage bloqué */ } }, 15000);
+  addEventListener('pageshow', e => { if (e.persisted) undo(); }, { once: true });
+  const leave = () => { location.href = to; }, a = p.getAnimations()[0]; a ? a.finished.then(leave, leave) : leave();
+}
+function passEnd() {
+  const p = $('#pass'), lab = $('.pass-lab', p); if (p.hidden) return;
+  const wait = ms => new Promise(ok => setTimeout(ok, ms)), played = (e, c) => { e.classList.add(c); return Promise.allSettled(e.getAnimations().map(a => a.finished)); };
+  // l'étiquette attend sa police, deux secondes au plus
+  (lab ? Promise.race([document.fonts.load(getComputedStyle(lab).font).catch(() => {}), wait(2000)]).then(() => played(lab, 'on')) : Promise.resolve())
+    .then(() => wait(PASS_MIN)).then(() => played(p, 'end')).then(() => { p.hidden = true; p.classList.remove('end'); });
+}
 const fixLinks = root => $$('a[href^="#/"]', root).forEach(a => a.setAttribute('href', toPath(a.getAttribute('href'))));
 
 // ---------- filtres ----------
@@ -504,7 +533,8 @@ document.addEventListener('click', e => {
   if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
   const a = e.target.closest('a[href^="/"]'); if (!a || a.target || a.hasAttribute('download')) return;
   const p = a.getAttribute('href').split('?')[0];
-  if (p.startsWith('/classical/') !== isClassical) return;  // l'autre site : chargé normalement
+  if (p.startsWith('/classical/') !== isClassical) {  // l'autre site : chargé normalement, derrière un écran de passage depuis la tuile de l'accueil
+    if (a.closest('.other')) { e.preventDefault(); passTo(p); } return; }
   if (/^\/(assets|docs)\//.test(p.slice(BOOT.base.length)) || /\.[a-z0-9]+$/i.test(p)) return;
   // recherche filtrée : la provenance est le sous-genre du bloc ; artistes proches : le genre annoncé
   if (toRoute(p) === '#/map') mapReset();
@@ -667,5 +697,5 @@ document.addEventListener('keydown', e => { if (e.key === '/' && !e.target.close
 function start() {
   readFilters(); applyLang(); buildIdx(); sideState(store.get('mi-side') === 'off'); drawer(false); paintTheme(); paintHero();
   fixLinks(document);  // liens fixes de l'en-tête et de la colonne (une fois)
-  render();
+  render(); passEnd();
 }

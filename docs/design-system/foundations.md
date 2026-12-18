@@ -329,6 +329,7 @@ The three scales `--ctl-h-*`, `--icon-*` and `--check-*` feed the xs to xl sizes
 | `--z-menu` | 10 | Floating menus (suggestions, multiple-choice lists) |
 | `--z-scrim` | 15 | Scrim of the drawers |
 | `--z-drawer` | 20 | Drawers: settings, filters (mobile) |
+| `--z-pass` | 30 | Transition screen between the two sites |
 
 ## Values allowed as they are
 

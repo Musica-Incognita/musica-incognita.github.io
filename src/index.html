@@ -37,12 +37,15 @@ __OGLOCALES__
 <link rel="icon" href="__BASE__/assets/logo.svg" type="image/svg+xml"><link rel="icon" href="__BASE__/assets/logo-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" sizes="180x180" href="__BASE__/apple-touch-icon.png">
 <link rel="preload" href="/assets/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/archivo-latin.woff2" as="font" type="font/woff2" crossorigin>
-<!-- Drapeaux : Twemoji (https://github.com/twitter/twemoji), © Twitter, Inc. et contributeurs, licence CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).<!--[classical]-->
-     Clé de sol du logo : dessin de la police Bravura, © Steinberg Media Technologies GmbH, licence SIL OFL 1.1.<!--[/classical]--> -->
+<!-- Drapeaux : Twemoji (https://github.com/twitter/twemoji), © Twitter, Inc. et contributeurs, licence CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/).
+     Clé de sol : dessin de la police Bravura, © Steinberg Media Technologies GmbH, licence SIL OFL 1.1. -->
 <link rel="stylesheet" href="/*__CSS__*/">
 <script>try { const t = localStorage.getItem('mi-theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}</script>
 </head>
 <body>
+<!-- passage d'un site à l'autre (passTo, src/app.js) : le même écran couvre la page quittée, puis celle-ci dès son premier affichage, jusqu'à ce qu'elle soit prête -->
+<div class="pass" id="pass" aria-hidden="true" hidden><img src="/*[main]*//assets/logo.svg/*[/main]*//*[classical]*//classical/assets/logo.svg/*[/classical]*/" alt=""><b>Musica Incognita</b>/*[main]*/<span></span>/*[/main]*//*[classical]*/<span class="pass-lab" data-i18n="label"></span>/*[/classical]*/<i></i></div>
+<script>try { const t = sessionStorage.getItem('mi-pass'); sessionStorage.removeItem('mi-pass'); if (t) { const p = document.getElementById('pass'); /*[main]*/p.querySelector('span').textContent = t; /*[/main]*/p.hidden = false; } } catch (e) {}</script>
 <header>
   <h1><a href="#/" id="brand"><span class="brand-t">Musica Incognita<!--[classical]--> <span class="lab" data-i18n="label"></span><!--[/classical]--></span></a></h1>
   <div class="searchwrap"><svg class="mag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg><input id="q" role="combobox" aria-expanded="false" aria-controls="sugg" aria-autocomplete="list" data-i18n-aria-label="header.search_label" data-i18n-placeholder="header.search_placeholder" autocomplete="off"><kbd>/</kbd><div id="sugg" role="listbox" tabindex="-1"></div></div>

@@ -386,17 +386,18 @@ const famSize = f => new Set(f.subs.flatMap(id => S[id].artists)).size;  // arti
 let homeSort = 'family';
 function homeTiles() {
   const cols = $('.cols'), sort = $('#homeSort'); if (!sort) return;
-  const tiles = [...cols.querySelectorAll('.portal')].map(el => ({ el, col: el.parentNode, f: F[el.dataset.fam] }));
+  const other = cols.querySelector('.other'), last = other.parentNode;  // toujours en dernier
+  const tiles = [...cols.querySelectorAll('.portal:not(.other)')].map(el => ({ el, col: el.parentNode, f: F[el.dataset.fam] }));
   const paint = () => {
     const flat = homeSort === 'artists'; cols.classList.toggle('flat', flat);
     if (flat) cols.append(...[...tiles].sort((a, b) => famSize(b.f) - famSize(a.f) || b.f.subs.length - a.f.subs.length || a.f.name.localeCompare(b.f.name, LANG)).map(t => t.el));
     else tiles.forEach(t => t.col.append(t.el));
+    (flat ? cols : last).append(other);
     sort.querySelectorAll('button').forEach(b => { const on = b.dataset.v === homeSort; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); }); };
   sort.onclick = e => { const v = e.target.closest('button')?.dataset.v; if (v) { homeSort = v; paint(); } };
   paint();
 }
-// icône de chaque famille (titres des tuiles de l'accueil) : un instrument, un objet ou un signe, au trait comme les autres icônes ; la clé de sol
-// vient de la police Bravura (licence OFL, voir LICENSE-DATA.md)
+// icône de chaque famille (titres des tuiles de l'accueil) : un instrument, un objet ou un signe, au trait comme les autres icônes
 const FAM_ICO = {
   'rock': '<path d="M21.5 2.5l-9 9M19.6 1.7l2.7 2.7"/><path d="M13.8 10.2c-1.2-1.5-3.1-1.3-3.7.2-.5 1.3-1.5 1.7-3 1.7-3 0-4.9 2-4.9 4.7 0 3 2.2 5 5 5 2.8 0 4.7-1.9 4.7-4.9 0-1.5.4-2.5 1.7-3 1.5-.6 1.7-2.5.2-3.7z"/><path d="M6.3 15.2l2.5 2.5"/>',
   'hard-rock-heavy-metal-grunge': '<rect x="4" y="2.5" width="16" height="19" rx="1.5"/><path d="M4 8h16"/><circle cx="12" cy="14.8" r="4"/><circle cx="12" cy="14.8" r="1.2" fill="currentColor" stroke="none"/><circle cx="7.5" cy="5.3" r="1" fill="currentColor" stroke="none"/><circle cx="10.5" cy="5.3" r="1" fill="currentColor" stroke="none"/><circle cx="13.5" cy="5.3" r="1" fill="currentColor" stroke="none"/><circle cx="16.5" cy="5.3" r="1" fill="currentColor" stroke="none"/>',
@@ -430,8 +431,8 @@ function home() {
   <div class="figs" tabindex="-1">${[[s.subgenres, 'home.fig_subgenres'], [s.artists, 'home.fig_artists'], [s.albums, 'home.fig_albums'], [s.countries, 'home.fig_countries']].map(([n, k]) => `<div><b>${num(n)}</b>${T(k, { n })}</div>`).join('')}<button class="btn ic sz-xs quiet" id="heroTgl" type="button" aria-controls="heroT"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 7l8 10H4z"/></svg></button></div></section>
   <div class="fams"><div class="fams-h"><span class="hat" aria-hidden="true">${T('home.sort_by')}</span><div class="lsw sz-sm" id="homeSort" role="group" aria-label="${T('home.sort')}">
     ${[['family', T('home.sort_family'), T('home.sort_family_hint')], ['artists', T('home.sort_artists'), T('home.sort_artists_hint')]]
-      .map(([v, n, t]) => `<button type="button" data-v="${v}" title="${t}">${n}</button>`).join('')}</div></div><div class="cols">${famCols().map(half => `<div class="half">${half.map(col => `<div class="col">${col.map(f => `<div class="portal" data-fam="${f.id}"><h4><a href="#/family/${f.id}">${famIco(f.id)}${esc(f.name)}<span>${T('common.n_subgenres', { n: f.subs.length })} - ${nArt(famSize(f))}</span></a></h4>
-    <div class="clip">${inl(bySize(f.subs).map(id => `${sLink(id)} <small>${S[id].artists.length}</small>`))}</div></div>`).join('')}</div>`).join('')}</div>`).join('')}</div></div>`;
+      .map(([v, n, t]) => `<button type="button" data-v="${v}" title="${t}">${n}</button>`).join('')}</div></div><div class="cols">${famCols().map((half, i) => `<div class="half">${half.map((col, j) => `<div class="col">${col.map(f => `<div class="portal" data-fam="${f.id}"><h4><a href="#/family/${f.id}">${famIco(f.id)}${esc(f.name)}<span>${T('common.n_subgenres', { n: f.subs.length })} - ${nArt(famSize(f))}</span></a></h4>
+    <div class="clip">${inl(bySize(f.subs).map(id => `${sLink(id)} <small>${S[id].artists.length}</small>`))}</div></div>`).join('')}${i && j ? otherTile() : ''}</div>`).join('')}</div>`).join('')}</div></div>`;
 }
 const RES_STEP = 300;  // artistes affichés par la recherche filtrée avant « Afficher la suite », et ajoutés à chaque clic
 let resultLimit = RES_STEP;

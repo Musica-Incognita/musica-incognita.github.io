@@ -273,11 +273,11 @@ class Interface(PageTest):
         # du plus au moins fourni ; à égalité, par ordre alphabétique dans la langue affichée
         for lang in ("fr", "en"):
             self.open(f"/?lang={lang}")
-            tuiles = self.js("""[...document.querySelectorAll('.portal')].map(t => [...t.querySelectorAll('.clip li')].map(l => [+l.querySelector('small').textContent, l.querySelector('a').textContent]))""")
+            tuiles = self.js("""[...document.querySelectorAll('.portal:not(.other)')].map(t => [...t.querySelectorAll('.clip li')].map(l => [+l.querySelector('small').textContent, l.querySelector('a').textContent]))""")
             self.assertEqual(len(tuiles), self.js("DB.families.length"))
             # sous le nom : sous-genres et artistes (chacun compté une fois), comme dans le bandeau de la page de la famille
-            textes = self.js("[...document.querySelectorAll('.portal h4 span')].map(e => e.textContent)")
-            attendus = self.js("[...document.querySelectorAll('.portal')].map(t => { const f = DB.families.find(x => x.id === t.dataset.fam); return [f.subs.length, new Set(f.subs.flatMap(id => S[id].artists)).size]; })")
+            textes = self.js("[...document.querySelectorAll('.portal:not(.other) h4 span')].map(e => e.textContent)")
+            attendus = self.js("[...document.querySelectorAll('.portal:not(.other)')].map(t => { const f = DB.families.find(x => x.id === t.dataset.fam); return [f.subs.length, new Set(f.subs.flatMap(id => S[id].artists)).size]; })")
             self.assertEqual([[int(n) for n in re.findall(r"\d+", t)] for t in textes], attendus)
             self.assertIn({"en": "subgenres", "es": "subgéneros", "fr": "sous-genres"}[lang], textes[0])
             for t in tuiles:
@@ -291,7 +291,7 @@ class Interface(PageTest):
             self.open("/")
             icones = self.js("""[...document.querySelectorAll('.portal h4 a')].map(a => { const i = a.querySelector('svg'), t = a.querySelector('span').getBoundingClientRect(), r = i.getBoundingClientRect();
                 return [i.innerHTML, r.width > 0 && r.right < t.left && a.scrollWidth <= a.clientWidth]; })""")
-            self.assertEqual(len({d for d, _ in icones}), self.js("DB.families.length"))
+            self.assertEqual(len({d for d, _ in icones}), self.js("DB.families.length + 1"))
             self.assertTrue(all(ok for _, ok in icones))
 
     def test_tuiles_de_l_accueil_sur_trois_lignes(self):
@@ -301,7 +301,7 @@ class Interface(PageTest):
             p.set_viewport_size({"width": largeur, "height": 900})
             self.open("/?lang=fr")
             p.evaluate("document.fonts.ready.then(() => 1)")
-            for fam, lignes, entieres, coupees, bouton in self.js("""[...document.querySelectorAll('.portal')].map(t => {
+            for fam, lignes, entieres, coupees, bouton in self.js("""[...document.querySelectorAll('.portal:not(.other)')].map(t => {
                   const c = t.querySelector('.clip'), bas = c.getBoundingClientRect().bottom, li = [...c.querySelectorAll('li')],
                     tops = [...new Set(li.map(l => l.offsetTop))].sort((x, y) => x - y), l = tops.map(y => li.find(e => e.offsetTop === y).querySelector('a').getBoundingClientRect());
                   return [t.dataset.fam, tops.length, l.filter(r => r.bottom <= bas + 1).length, l.filter(r => r.top < bas - 1 && r.bottom > bas + 1).length, !!t.querySelector('.all')]; })"""):
@@ -717,7 +717,7 @@ class Interface(PageTest):
         expect(p).to_have_title("Musica Incognita")
 
     def test_colonnes_de_l_accueil(self):
-        # trois colonnes de 7, 8 et 8 familles ; deux : 12 et 11, coupées après la soul ; une seule : même ordre ; toujours le même écart
+        # trois colonnes de 7, 8 et 7 familles ; deux : 12 et 10, coupées après la soul ; une seule : même ordre ; toujours le même écart
         a = ["rock", "hard-rock-heavy-metal-grunge", "metal", "punk", "blues", "jazz", "country-folk"]
         b, c = ["hip-hop-rap-rnb", "pop", "asian-pop", "french-chanson-pop", "soul-funk"], ["electronic", "drum-bass", "bass-music"]
         d = ["reggae-caribbean", "latin-america", "africa", "middle-east-maghreb-asia", "western-northern-europe", "eastern-europe-balkans", "experimental-soundtracks"]
@@ -727,7 +727,7 @@ class Interface(PageTest):
                     self.page.set_viewport_size({"width": w, "height": 900})
                     self.open(f"/?lang={lang}")
                     cols = {}
-                    for x, haut, bas, f in self.js("""[...document.querySelectorAll('.portal')].map(e => { const r = e.getBoundingClientRect();
+                    for x, haut, bas, f in self.js("""[...document.querySelectorAll('.portal:not(.other)')].map(e => { const r = e.getBoundingClientRect();
                         return [Math.round(r.left), r.top, r.bottom, e.dataset.fam]; })"""):
                         cols.setdefault(x, []).append((haut, bas, f))
                     self.assertEqual([[f for _, _, f in cols[x]] for x in sorted(cols)], attendu)
@@ -737,11 +737,13 @@ class Interface(PageTest):
     def test_tri_des_tuiles_de_l_accueil(self):
         # par famille (colonnes fixes) ; par artistes : du plus au moins fourni, ligne par ligne ; à égalité, le nombre de sous-genres tranche, puis l'ordre alphabétique
         p = self.page
-        ordre = "[...document.querySelectorAll('.cols .portal')].map(e => e.dataset.fam)"
+        ordre = "[...document.querySelectorAll('.cols .portal:not(.other)')].map(e => e.dataset.fam)"
         # tuiles lues ligne par ligne : celles d'une ligne ont le même haut, puis de gauche à droite
-        lues = "[...document.querySelectorAll('.cols .portal')].map(e => [e.dataset.fam, e.getBoundingClientRect()]).sort((a, b) => a[1].top - b[1].top || a[1].left - b[1].left).map(x => x[0])"
+        lues = "[...document.querySelectorAll('.cols .portal:not(.other)')].map(e => [e.dataset.fam, e.getBoundingClientRect()]).sort((a, b) => a[1].top - b[1].top || a[1].left - b[1].left).map(x => x[0])"
         attendu = """DB.families.map(f => [new Set(f.subs.flatMap(id => S[id].artists)).size, f.subs.length, f.name, f.id])
             .sort((a, b) => b[0] - a[0] || b[1] - a[1] || a[2].localeCompare(b[2], LANG)).map(x => x[3])"""
+        # la tuile du site classique vient toujours en dernier
+        dernier = "[...document.querySelectorAll('.portal')].at(-1).matches('.other')"
         tri = lambda v: p.locator(f'#homeSort [data-v="{v}"]')
         for w, colonnes in ((1400, 3), (1050, 2), (390, 1)):
             for lang in ("fr", "en"):
@@ -754,10 +756,12 @@ class Interface(PageTest):
                     expect(tri("artists")).to_have_attribute("aria-pressed", "true")
                     expect(tri("family")).to_have_attribute("aria-pressed", "false")
                     self.assertEqual(self.js(lues), self.js(attendu))
-                    self.assertEqual(self.js("new Set([...document.querySelectorAll('.portal')].map(e => Math.round(e.getBoundingClientRect().left))).size"), colonnes)
+                    self.assertEqual(self.js("new Set([...document.querySelectorAll('.portal:not(.other)')].map(e => Math.round(e.getBoundingClientRect().left))).size"), colonnes)
                     self.assertLessEqual(self.js("document.documentElement.scrollWidth"), w)
+                    self.assertTrue(self.js(dernier))
                     tri("family").click()
                     self.assertEqual(self.js(ordre), famille)
+                    self.assertTrue(self.js(dernier))
         # tuile dépliée : elle le reste quand on change de tri ; tri gardé au retour d'une famille
         p.locator(".portal[data-fam=rock] .all").click()
         tri("artists").click()

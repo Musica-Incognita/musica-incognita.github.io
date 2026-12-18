@@ -80,6 +80,45 @@ class App(Base):
         p.wait_for_function("document.querySelector('details[data-band]')")
         self.assertEqual(p.evaluate(ouverts), avant)
 
+    def test_derniere_tuile_vers_l_autre_site(self):
+        p = self.open("/?lang=fr")
+        racine = self.base.removesuffix("/classical")
+        for nom, texte, adresse in (("Toutes les autres musiques", r"^\d+ sous-genres - [\d\s]+ artistes$", "/"), ("Musique classique", r"^\d+ répertoires - \d+ compositeurs$", "/classical/")):
+            t = p.locator(".portal").last
+            expect(t.locator("h4 b")).to_have_text(nom)
+            expect(t.locator("h4 span")).to_have_text(re.compile(texte))
+            # un seul lien, vers l'accueil de l'autre site ; toute la tuile y mène
+            self.assertEqual(t.locator("a").evaluate_all("l => l.map(a => a.getAttribute('href'))"), [adresse])
+            t.click(position={"x": 30, "y": t.bounding_box()["height"] - 10})
+            p.wait_for_url(re.compile(re.escape(racine + adresse) + r"(\?.*)?$"))
+            expect(p.locator(".portal").first).to_be_visible()
+
+    def test_ecran_de_passage_entre_les_deux_sites(self):
+        p = self.open("/?lang=fr")
+        expect(p.locator("#pass")).to_be_hidden()  # arrivée directe : pas d'écran
+        fin = "new MutationObserver((l, o) => { const e = document.getElementById('pass'); if (e && !e.hidden) { window.vu = e.innerText; o.disconnect(); } }).observe(document, {childList: true, subtree: true, attributes: true})"
+        p.add_init_script(fin)
+        racine = self.base.removesuffix("/classical")
+        for titre, adresse in (("Toutes les autres musiques", "/"), ("Musique classique", "/classical/")):
+            p.locator(".portal.other").click()
+            p.wait_for_url(re.compile(re.escape(racine + adresse) + r"(\?.*)?$"))
+            # la page d'arrivée commence couverte, puis se découvre ; sous le nom, le titre de la tuile ou l'étiquette « Classique », qui s'y écrit
+            p.wait_for_function("window.vu")
+            self.assertEqual(p.evaluate("vu.split(/\\n+/)[0]"), "Musica Incognita")
+            if adresse == "/classical/":
+                expect(p.locator("#pass .pass-lab.on")).to_have_text("Classique")
+                expect(p.locator("#pass .pass-lab")).to_have_css("font-family", re.compile("Pinyon"))
+            else:
+                self.assertEqual(p.evaluate("vu.split(/\\n+/)[1]"), titre)
+            expect(p.locator("#pass")).to_be_hidden()
+            self.assertIsNone(p.evaluate("sessionStorage.getItem('mi-pass')"))
+        p.reload()
+        p.wait_for_selector(".portal")
+        self.assertFalse(p.evaluate("!!window.vu"))
+        p.go_back()  # page quittée retrouvée sans son écran
+        expect(p.locator(".portal.other")).to_be_visible()
+        expect(p.locator("#pass")).to_be_hidden()
+
     def test_adresse_inconnue(self):
         for path in ("/work/constructor/", "/constructor/foo/", "/rien/"):
             p = self.open(path)
@@ -87,7 +126,7 @@ class App(Base):
             expect(p.locator(".ph h2")).to_have_text("Page introuvable")
             expect(p.locator("#side")).to_be_hidden()
             p.click(".w .btn")
-            expect(p.locator(".portal")).to_have_count(9)
+            expect(p.locator(".portal")).to_have_count(10)
             expect(p.locator("#side")).to_be_visible()
 
     def test_recherche(self):
@@ -126,7 +165,7 @@ class App(Base):
         expect(p.locator(".wl li")).to_have_count(n)
         expect(p.locator("#fWomen")).to_be_checked()
         p.click("#reset")
-        expect(p.locator(".portal")).to_have_count(9)
+        expect(p.locator(".portal")).to_have_count(10)
 
     def test_filtre_pays(self):
         p = self.open()
@@ -145,7 +184,7 @@ class App(Base):
         expect(p.locator(".wl li")).to_have_count(n)
         self.assertEqual(p.evaluate("DB.works.filter(w => C[w.composer].country === 'FR').length"), n)
         p.go_back()  # affiner n'a créé qu'une étape
-        expect(p.locator(".portal")).to_have_count(9)
+        expect(p.locator(".portal")).to_have_count(10)
         expect(p.locator("#msCountry .sel > span")).to_have_count(0)
 
     def test_filtre_epoque(self):
@@ -215,7 +254,7 @@ class App(Base):
 
     def test_ordre_des_tuiles(self):
         p = self.open()
-        noms = "[...document.querySelectorAll('.portal h4 b')].map(h => h.firstChild.textContent.trim())"
+        noms = "[...document.querySelectorAll('.portal:not(.other) h4 b')].map(h => h.firstChild.textContent.trim())"
         # effectif par défaut : toutes les formations y sont classées
         self.assertEqual(p.evaluate("DB.families.filter(f => !BY_SIZE.includes(f.id)).length"), 0)
         n = p.evaluate(noms)
@@ -224,14 +263,14 @@ class App(Base):
         expect(p.locator("#homesort")).to_have_text("Par œuvres")
         expect(p.locator("#homesort")).to_have_attribute("title", "Changer l’ordre : Par effectif")
         expect(p.locator("#homesort")).to_be_focused()
-        c = p.evaluate("[...document.querySelectorAll('.portal h4 span')].map(e => +e.textContent.match(/(\\d+) œuvres?$/)[1])")
+        c = p.evaluate("[...document.querySelectorAll('.portal:not(.other) h4 span')].map(e => +e.textContent.match(/(\\d+) œuvres?$/)[1])")
         self.assertEqual(c, sorted(c, reverse=True))
         p.click("#homeby [data-v=era]")
         self.assertEqual(p.evaluate(noms)[0], "Moyen Âge")
         p.click("#homesort")
         self.assertEqual(p.evaluate(noms)[::6], ["Contemporain", "Moyen Âge"])
         h = p.evaluate("[...document.querySelectorAll('.tiles > .col')].map(c => c.offsetHeight)")
-        self.assertLess(max(h) / min(h), 1.35, h)
+        self.assertLess(max(h) / min(h), 1.6, h)  # meilleure découpe possible dans cet ordre, l'autre site en plus
         p.locator(".portal li a").first.click()
         p.go_back()  # rangement et ordre gardés au retour
         self.assertEqual(p.evaluate(noms)[0], "Contemporain")
@@ -285,18 +324,18 @@ class App(Base):
         self.assertEqual(p.locator(".portal .yrs").all_text_contents()[2:4], ["(1600-1750)", "(1750-1820)"])
         expect(p.locator(".portal .yrs").last).to_have_text("(depuis 1945)")
         cols = "[...document.querySelectorAll('.tiles > .col')].map(c => [...c.querySelectorAll('h4 b')].map(h => h.firstChild.textContent.trim()))"
-        # 7 tuiles : des colonnes de 2, 2 et 3, jamais une tuile seule, dans l'ordre et de hauteurs proches
+        # 7 époques et la tuile de l'autre site : des colonnes de 3, 3 et 2, jamais une tuile seule, dans l'ordre et de hauteurs proches
         got = p.evaluate(cols)
-        self.assertEqual(sum(got, []), ["Moyen Âge", "Renaissance", "Baroque", "Classique", "Romantique", "Moderne", "Contemporain"])
-        self.assertEqual(sorted(len(c) for c in got), [2, 2, 3])
+        self.assertEqual(sum(got, []), ["Moyen Âge", "Renaissance", "Baroque", "Classique", "Romantique", "Moderne", "Contemporain", "Toutes les autres musiques"])
+        self.assertEqual(sorted(len(c) for c in got), [2, 3, 3])
         h = p.evaluate("[...document.querySelectorAll('.tiles > .col')].map(c => c.offsetHeight)")
         self.assertLess(max(h) / min(h), 1.4, h)
-        expect(p.locator(".portal h4 svg")).to_have_count(7)
+        expect(p.locator(".portal h4 svg")).to_have_count(8)
         p.set_viewport_size({"width": 1000, "height": 900})
         expect(p.locator(".tiles > .col")).to_have_count(2)
-        self.assertEqual(sorted(len(c) for c in p.evaluate(cols)), [3, 4])
+        self.assertEqual(sorted(len(c) for c in p.evaluate(cols)), [4, 4])
         p.click("#homeby [data-v=family]")
-        expect(p.locator(".portal h4 svg")).to_have_count(9)
+        expect(p.locator(".portal h4 svg")).to_have_count(10)
 
     def test_filtre_sur_la_page_en_cours(self):
         p = self.open("/repertoire/romantic-piano-trio/")
@@ -309,7 +348,7 @@ class App(Base):
         expect(p).to_have_url(re.compile(r"/family/chamber-music/\?women=1$"))
         self.assertLessEqual(set(p.locator(".wl .d b").all_text_contents()), set(p.evaluate("DB.composers.filter(c => c.comp === 'f').map(c => c.name)")))
         p.click("#brand")  # le nom du site réinitialise
-        expect(p.locator(".portal")).to_have_count(9)
+        expect(p.locator(".portal")).to_have_count(10)
 
     def test_afficher_plus(self):
         p = self.open()

@@ -259,6 +259,8 @@ Variants:
 - **Body**: subgenres as an inline list without pills (`--t-sm`, `--fg`, the family's colour on hover), each followed by
   its number of artists in a `<small>`, from the most to the fewest artists, then in alphabetical order (`bySize()`).
 - Clipped to three lines (`.clip`, `--tile-lines`) with “Show all”; the card grows without changing column.
+- **Tile of the other site** `.portal.other`, always the last one (`otherTile()` in `src/app.js`): same format, in its own colour: beige with dark `--ink` text for the classical site (its burgundy would look too much like the hard rock one), slate for the main site; one sentence and “Go to the … site →” as its body. A single link, over the whole tile, to the other site's home page: none to its families, so that nobody changes site without noticing. Its figures come from `build.py` (`PACK.other`).
+- **Transition screen** `.pass`: a click on this tile covers the page with the other site's background (`--pass-to`), its logo (`--pass-logo`), “Musica Incognita” and a moving bar; below the name, the title of the tile towards the main site, or the handwritten “Classical” label (`.pass-lab`), written from left to right on reaching the classical site; the page reached opens under the same screen (`mi-pass` in `sessionStorage`), which fades out 0.7 s after the page is ready and the label written. No animation if the system asks for none. No screen when arriving any other way.
 
 ## Clipped block `.clip`
 - Height limited to two lines, three in a family card (`--clip-lines`, `--clip`), content hidden beyond that; `.open` or `.fits` (short content) removes the limit.

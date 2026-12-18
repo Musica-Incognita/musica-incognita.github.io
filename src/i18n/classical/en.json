@@ -17,6 +17,10 @@
   "one": "composer",
   "other": "composers"
  },
+ "home.other": "All other music",
+ "home.other_figures": "{a} subgenres - {b} artists",
+ "home.other_go": "Go to the main site",
+ "home.other_text": "Rock, jazz, electronic, hip-hop, world music…: artists and their albums, by subgenre. This is the main site.",
  "n.works": {
   "one": "{n} work",
   "other": "{n} works"

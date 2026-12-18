@@ -261,6 +261,8 @@ Variantes :
 - **Corps** : sous-genres en liste en ligne sans pastille (`--t-sm`, `--fg`, couleur de la famille au survol), chacun
   suivi de son nombre d'artistes en `<small>`, du plus au moins fourni, puis par ordre alphabétique (`bySize()`).
 - Coupé à trois lignes (`.clip`, `--tile-lines`) avec « Afficher tout » ; la carte s'agrandit sans changer de colonne.
+- **Tuile de l'autre site** `.portal.other`, toujours la dernière (`otherTile()` dans `src/app.js`) : même format, à sa propre couleur : beige à texte foncé `--ink` pour le classique (son bordeaux ressemblerait trop à celui du hard rock), ardoise pour le site principal ; une phrase et « Aller au site… → » en guise de corps. Un seul lien, sur toute la tuile, vers l'accueil de l'autre site : aucun vers ses familles, pour ne pas changer de site sans le voir. Ses chiffres viennent de `build.py` (`PACK.other`).
+- **Écran de passage** `.pass` : un clic sur cette tuile couvre la page au fond de l'autre site (`--pass-to`), avec son logo (`--pass-logo`), « Musica Incognita » et une barre qui avance ; sous le nom, le titre de la tuile vers le site principal, ou l'étiquette manuscrite « Classique » (`.pass-lab`), qui s'écrit de gauche à droite à l'arrivée sur le classique ; la page d'arrivée s'ouvre sous le même écran (`mi-pass` dans `sessionStorage`), qui s'efface 0,7 s après que la page est prête et l'étiquette écrite. Sans animation si le système le demande. Aucun écran en arrivant par un autre chemin.
 
 ## Bloc coupé `.clip`
 - Hauteur limitée à deux lignes, trois dans une tuile de famille (`--clip-lines`, `--clip`), contenu masqué au-delà ; `.open` ou `.fits` (contenu court) l'enlève.

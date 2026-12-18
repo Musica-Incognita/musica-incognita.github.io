@@ -121,14 +121,15 @@ function tiles() {
   if (homeBy === 'era') { if (homeSort.era === 'new') g.reverse(); } else g.sort(homeSort.family === 'works' ? (a, b) => nWorks(b) - nWorks(a) : (a, b) => sizeRank(a) - sizeRank(b));
   const t = g.map(x => `<section class="portal" data-fam="${x.id}"><h4><a${x.href}>${x.icon}<b>${x.name}</b><span>${T('n.repertoires', { n: x.subs.length })} - ${T('n.works', { n: nWorks(x) })}</span></a></h4>
     ${fold('reps', homeBy + x.id, 'repertoires', x.subs.map(s => `<li>${link('repertoire', s, sup(s.name))}&nbsp;<small>${s.works.length}</small><p>${uniq(worksOf(s).map(w => w.composer)).map(c => esc(C[c].short)).join(', ')}</p></li>`), TOP.tile)}</section>`);
-  // colonnes dans l'ordre de lecture, au plus une tuile d'écart entre elles (7 = 2, 2 et 3, jamais une tuile seule) ; parmi ces découpages,
+  t.push(otherTile());  // toujours en dernier
+  // colonnes dans l'ordre de lecture, au plus une tuile d'écart entre elles, sans compter celle de l'autre site (jamais une tuile seule) ; parmi ces découpages,
   // celui dont la colonne la plus haute est la moins haute. Hauteur estimée en lignes : titre de la tuile, puis nom et compositeurs de chaque répertoire
   const lines = g.map(x => { const n = x.subs.length > TOP.tile + 1 ? TOP.tile : x.subs.length;
-    return 5 + x.subs.slice(0, n).reduce((h, s) => h + 1.6 + Math.ceil(uniq(worksOf(s).map(w => C[w.composer].short)).join(', ').length / 38), 0); });
-  const n = tileCols(), low = Math.floor(t.length / n), sum = (i, k) => lines.slice(i, i + k).reduce((a, b) => a + b, 0);
-  const splits = (i, c) => c === 1 ? [[t.length - i]] : [low, low + 1].flatMap(k => splits(i + k, c - 1).map(r => [k, ...r]));
+    return 5 + x.subs.slice(0, n).reduce((h, s) => h + 1.6 + Math.ceil(uniq(worksOf(s).map(w => C[w.composer].short)).join(', ').length / 38), 0); }).concat(9);
+  const n = tileCols(), low = Math.floor(g.length / n), sum = (i, k) => lines.slice(i, i + k).reduce((a, b) => a + b, 0);
+  const splits = (i, c) => c === 1 ? [[t.length - i]] : [low, low + 1].filter(k => i + k < t.length).flatMap(k => splits(i + k, c - 1).map(r => [k, ...r]));
   const tallest = p => { let i = 0; return Math.max(...p.map(k => sum((i += k) - k, k))); };
-  const best = splits(0, n).filter(p => p.every(k => k === low || k === low + 1)).reduce((a, p) => tallest(p) < tallest(a) ? p : a);
+  const best = splits(0, n).filter(p => p[n - 1] >= low && p[n - 1] <= low + 2).reduce((a, p) => tallest(p) < tallest(a) ? p : a);
   let i = 0; return best.map(k => `<div class="col">${t.slice(i, i += k).join('')}</div>`).join('');
 }
 const tileCols = () => { const w = $('#main').clientWidth; return w >= 920 ? 3 : w >= 640 ? 2 : 1; };

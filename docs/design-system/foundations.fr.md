@@ -331,6 +331,7 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--z-menu` | 10 | Menus flottants (suggestions, listes à choix multiples) |
 | `--z-scrim` | 15 | Voile des tiroirs |
 | `--z-drawer` | 20 | Tiroirs : paramètres, filtres (mobile) |
+| `--z-pass` | 30 | Écran de passage entre les deux sites |
 
 ## Valeurs admises en dur
 
