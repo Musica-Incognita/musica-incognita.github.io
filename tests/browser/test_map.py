@@ -1,11 +1,11 @@
-"""Carte du monde (#/map) : pays choisis au clic, cadrage, pays au hasard, liste des pays les plus représentés."""
+"""World map (#/map): countries chosen with a click, framing, random country, list of the most represented countries."""
 import re
 import unittest
 
 from shared import PageTest, expect
 
 
-class Carte(PageTest):
+class WorldMap(PageTest):
     def open_map(self, query="?lang=fr"):
         self.open("/map/" + query)
         self.page.wait_for_selector('.map path[data-c="FR"]')
@@ -13,7 +13,7 @@ class Carte(PageTest):
     def vb_width(self):
         return float(self.page.get_attribute(".map", "viewBox").split()[2])
 
-    def test_clic_ajoute_puis_retire_le_pays(self):
+    def test_click_adds_then_removes_the_country(self):
         p, br = self.page, self.page.locator('.map path[data-c="BR"]')
         self.open_map()
         expect(self.h2()).to_have_text("Carte du monde")
@@ -26,19 +26,19 @@ class Carte(PageTest):
         expect(p).to_have_url(re.compile(r"/map/\?lang=fr$"))
         expect(br).not_to_have_class(re.compile(r"\bon\b"))
 
-    def test_pays_du_champ_des_filtres_cadre_la_carte(self):
+    def test_country_from_the_filter_field_frames_the_map(self):
         p = self.page
         self.open_map()
-        monde = self.vb_width()
+        world = self.vb_width()
         p.fill("#fCountry", "andor")
         p.press("#fCountry", "Enter")
         expect(p).to_have_url(re.compile(r"country=AD$"))
-        self.assertLess(self.vb_width(), monde / 10)
+        self.assertLess(self.vb_width(), world / 10)
         expect(p.locator('.map circle[data-c="AD"]')).to_have_class(re.compile(r"\bon\b"))
         p.click('[data-z="0"]')
-        self.assertAlmostEqual(self.vb_width(), monde, delta=1)
+        self.assertAlmostEqual(self.vb_width(), world, delta=1)
 
-    def test_pays_les_plus_representes_sur_deux_rangees(self):
+    def test_most_represented_countries_on_two_rows(self):
         p = self.page
         self.open_map()
         tops = p.evaluate("[...document.querySelectorAll('[data-fit] li')].filter(l => l.offsetParent).map(l => l.offsetTop)")
@@ -47,77 +47,77 @@ class Carte(PageTest):
         p.locator("[data-pick]").first.click()
         expect(p).to_have_url(re.compile(r"country=US$"))
 
-    def test_pays_au_hasard(self):
+    def test_random_country(self):
         p = self.page
         self.open_map("?lang=fr&country=FR,DE")
         p.click("[data-rnd-country]")
         expect(p).to_have_url(re.compile(r"/map/\?lang=fr&country=[A-Z]{2}$"))
         self.assertNotIn(p.url[-2:], ("FR", "DE"))
 
-    def test_bulle_au_survol(self):
+    def test_tooltip_on_hover(self):
         p = self.page
         self.open_map()
         p.locator('.map path[data-c="BR"]').hover()
         expect(p.locator(".map .tip")).to_have_class(re.compile(r"\bshow\b"))
         expect(p.locator(".map .tip")).to_contain_text(re.compile(r"Brésil · \d+ artistes"))
 
-    def test_molette_seule_fait_defiler_la_page(self):
-        # régression : la molette zoomait toujours, la page ne défilait plus au-dessus de la carte
+    def test_wheel_alone_scrolls_the_page(self):
+        # regression: the wheel always zoomed, the page no longer scrolled above the map
         p = self.page
         self.open_map()
-        monde, box = self.vb_width(), p.locator(".map").bounding_box()
+        world, box = self.vb_width(), p.locator(".map").bounding_box()
         p.mouse.move(box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
         y0 = p.evaluate("scrollY")
         p.mouse.wheel(0, 300)
         p.wait_for_function(f"scrollY > {y0}")
-        self.assertAlmostEqual(self.vb_width(), monde, delta=1)
+        self.assertAlmostEqual(self.vb_width(), world, delta=1)
         expect(p.locator(".map-hint")).to_have_class(re.compile(r"\bshow\b"))
-        # la page a défilé : souris replacée au centre de la carte (sa position dépend de la longueur de la page)
+        # the page has scrolled: mouse put back at the centre of the map (its position depends on the length of the page)
         box = p.locator(".map").bounding_box()
         p.mouse.move(box["x"] + box["width"] / 2, box["y"] + box["height"] / 2)
         p.keyboard.down("Control")
         p.mouse.wheel(0, -300)
         p.keyboard.up("Control")
-        self.assertLess(self.vb_width(), monde)
+        self.assertLess(self.vb_width(), world)
 
-    def test_zoom_plafonne_a_quatre_clics(self):
-        # chaque clic sur + double le zoom, jusqu'à × 16 : le cinquième ne change plus rien
+    def test_zoom_capped_at_four_clicks(self):
+        # each click on + doubles the zoom, up to × 16: the fifth one changes nothing
         p = self.page
         self.open_map()
-        plus, largeurs = p.locator('.map-z [data-z="2"]'), [self.vb_width()]
+        plus, widths = p.locator('.map-z [data-z="2"]'), [self.vb_width()]
         for _ in range(5):
             plus.click()
-            largeurs.append(self.vb_width())
-        self.assertAlmostEqual(largeurs[0] / largeurs[4], 16, delta=0.25)
-        self.assertAlmostEqual(largeurs[5], largeurs[4], delta=0.01)
+            widths.append(self.vb_width())
+        self.assertAlmostEqual(widths[0] / widths[4], 16, delta=0.25)
+        self.assertAlmostEqual(widths[5], widths[4], delta=0.01)
 
-    def test_bouton_carte_remet_le_monde_entier(self):
+    def test_map_button_shows_the_whole_world_again(self):
         p, plus = self.page, self.page.locator('.map-z [data-z="2"]')
         self.open_map()
-        monde = p.get_attribute(".map", "viewBox")
-        # depuis la carte même, puis en revenant d'une autre page ; un pays choisi reste choisi, sans être cadré
-        for ailleurs in (False, True):
-            with self.subTest(ailleurs=ailleurs):
+        world = p.get_attribute(".map", "viewBox")
+        # from the map itself, then coming back from another page; a chosen country stays chosen, without being framed
+        for elsewhere in (False, True):
+            with self.subTest(elsewhere=elsewhere):
                 p.locator('.map path[data-c="BR"]').click()
                 plus.click()
-                self.assertNotEqual(p.get_attribute(".map", "viewBox"), monde)
-                if ailleurs:
+                self.assertNotEqual(p.get_attribute(".map", "viewBox"), world)
+                if elsewhere:
                     p.click("#rank")
                     expect(p.locator(".map")).to_have_count(0)
                 p.click("#mapbtn")
-                expect(p.locator(".map")).to_have_attribute("viewBox", monde)
+                expect(p.locator(".map")).to_have_attribute("viewBox", world)
                 expect(p.locator('.map path[data-c="BR"]')).to_have_class(re.compile(r"\bon\b"))
                 p.locator('.map path[data-c="BR"]').click()
-        # le bouton « précédent » du navigateur, lui, garde la vue
+        # the browser's “back” button does keep the view
         plus.click()
-        vue = p.get_attribute(".map", "viewBox")
+        view = p.get_attribute(".map", "viewBox")
         p.click("#rank")
         expect(p.locator(".map")).to_have_count(0)
         p.go_back()
-        expect(p.locator(".map")).to_have_attribute("viewBox", vue)
+        expect(p.locator(".map")).to_have_attribute("viewBox", view)
 
-    def test_clic_droit_ne_choisit_pas(self):
-        # régression : un clic droit (ou du milieu) sur un pays l'ajoutait au filtre
+    def test_right_click_does_not_choose(self):
+        # regression: a right (or middle) click on a country added it to the filter
         p = self.page
         self.open_map()
         for button in ("right", "middle"):
@@ -125,7 +125,7 @@ class Carte(PageTest):
             p.wait_for_timeout(200)
             self.assertNotIn("country=", p.url, button)
 
-    def test_pays_au_clavier(self):
+    def test_country_with_the_keyboard(self):
         p, br = self.page, self.page.locator('.map path[data-c="BR"]')
         self.open_map()
         expect(br).to_have_attribute("tabindex", "0")
@@ -138,8 +138,8 @@ class Carte(PageTest):
         p.keyboard.press(" ")
         expect(p).to_have_url(re.compile(r"/map/\?lang=fr$"))
 
-    def test_bulle_a_jour_apres_le_clic(self):
-        # régression : la bulle gardait son ancien texte jusqu'au mouvement suivant de la souris
+    def test_tooltip_up_to_date_after_the_click(self):
+        # regression: the tooltip kept its old text until the next movement of the mouse
         p, br = self.page, self.page.locator('.map path[data-c="BR"]')
         self.open_map()
         br.hover()

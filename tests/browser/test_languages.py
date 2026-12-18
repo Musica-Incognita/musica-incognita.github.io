@@ -1,58 +1,58 @@
-"""Langues : choix au démarrage, fichier de la langue chargé seul puis à la demande, pluriels et listes."""
+"""Languages: choice at start-up, file of the language loaded alone then on demand, plurals and lists."""
 import re
 import unittest
 
 from shared import PageTest, expect
 
 
-class Langues(PageTest):
-    def test_seule_la_langue_choisie_est_chargee(self):
-        p, vus = self.page, []
-        p.on("request", lambda r: vus.append(r.url) if "/assets/i18n/" in r.url else None)
+class Languages(PageTest):
+    def test_only_the_chosen_language_is_loaded(self):
+        p, seen = self.page, []
+        p.on("request", lambda r: seen.append(r.url) if "/assets/i18n/" in r.url else None)
         self.open("/")
-        self.assertEqual([re.search(r"i18n/(\w+)\.js", u).group(1) for u in vus], ["fr"])
-        # l'autre langue est chargée au premier changement, une seule fois
+        self.assertEqual([re.search(r"i18n/(\w+)\.js", u).group(1) for u in seen], ["fr"])
+        # the other language is loaded at the first change, only once
         self.choose_lang("en")
         expect(p.locator("html")).to_have_attribute("lang", "en")
         self.choose_lang("fr")
         self.choose_lang("en")
         expect(p.locator("#rank")).to_contain_text("Album ranking")
-        self.assertEqual([re.search(r"i18n/(\w+)\.js", u).group(1) for u in vus], ["fr", "en"])
+        self.assertEqual([re.search(r"i18n/(\w+)\.js", u).group(1) for u in seen], ["fr", "en"])
 
-    def test_derniere_langue_demandee(self):
-        # fichier espagnol lent : ES puis FR laisse la page en français
+    def test_last_language_requested(self):
+        # slow Spanish file: ES then FR leaves the page in French
         p = self.page
         self.open("/?lang=en")
-        lent = []
-        p.route("**/i18n/es.js*", lambda r: lent.append(r))
+        slow = []
+        p.route("**/i18n/es.js*", lambda r: slow.append(r))
         p.evaluate("for (const l of ['es', 'fr']) document.querySelector(`#langsw button[data-l=${l}]`).click()")
         expect(p.locator("html")).to_have_attribute("lang", "fr")
         p.wait_for_timeout(100)
-        lent[0].continue_()
+        slow[0].continue_()
         p.wait_for_timeout(500)
         expect(p.locator("html")).to_have_attribute("lang", "fr")
         self.assertEqual(p.evaluate("localStorage.getItem('mi-lang')"), "fr")
 
-    def test_dates_de_debut_et_de_fin(self):
-        # une seule ligne : naissance (– décès) d'une personne, formation ou période d'activité d'un groupe
-        for lang, mort, vivant, fini, actif in (("fr", "Vie", "Naissance", "Activité", "Formé en"),
+    def test_start_and_end_dates(self):
+        # a single row: birth (– death) of a person, formation or period of activity of a band
+        for lang, dead, alive, done, active in (("fr", "Vie", "Naissance", "Activité", "Formé en"),
                                                 ("en", "Lived", "Born", "Active", "Formed in"),
                                                 ("es", "Vida", "Nacimiento", "Actividad", "Formado en")):
-            for artiste, libelle, valeur in (("david-bowie", mort, "1947 – 2016"), ("bjork", vivant, "1965"),
-                                             ("the-beatles", fini, "1960 – 1970"), ("radiohead", actif, "1991")):
-                self.open(f"/artist/{artiste}/?lang={lang}")
-                expect(self.page.locator(".infobox tr").nth(3)).to_have_text(libelle + valeur)
+            for artist, label, value in (("david-bowie", dead, "1947 – 2016"), ("bjork", alive, "1965"),
+                                             ("the-beatles", done, "1960 – 1970"), ("radiohead", active, "1991")):
+                self.open(f"/artist/{artist}/?lang={lang}")
+                expect(self.page.locator(".infobox tr").nth(3)).to_have_text(label + value)
 
-    def test_un_bouton_par_langue(self):
+    def test_one_button_per_language(self):
         p = self.page
         self.open("/")
-        boutons = p.locator("#langsw button")
-        self.assertEqual(boutons.evaluate_all("l => l.map(b => [b.dataset.l, b.textContent, b.title])"),
+        buttons = p.locator("#langsw button")
+        self.assertEqual(buttons.evaluate_all("l => l.map(b => [b.dataset.l, b.textContent, b.title])"),
                          [["en", "EN", "English"], ["es", "ES", "Español"], ["fr", "FR", "Français"]])
         expect(p.locator('#langsw button[data-l="fr"]')).to_have_attribute("aria-pressed", "true")
 
-    def test_textes_fixes_ecrits_dans_la_langue_par_defaut(self):
-        # la page servie porte déjà les textes anglais (avant le JavaScript), retraduits ensuite si besoin
+    def test_fixed_texts_written_in_the_default_language(self):
+        # the page served already has the English texts (before the JavaScript), translated afterwards if needed
         html = self.page.request.get(self.base + "/").text()
         self.assertIn('<html lang="en">', html)
         self.assertRegex(html, r'id="reset" data-i18n="filters.reset">Reset filters</button>')
@@ -60,7 +60,7 @@ class Langues(PageTest):
         self.open("/")
         expect(self.page.locator("#reset")).to_have_text("Réinitialiser les filtres")
 
-    def test_pluriels_et_listes_selon_la_langue(self):
+    def test_plurals_and_lists_by_language(self):
         p = self.page
         self.open("/?lang=fr")
         t = lambda js: p.evaluate(js)
@@ -75,46 +75,46 @@ class Langues(PageTest):
         self.assertEqual(t("[T('common.n_albums', { n: 1 }), T('common.n_albums', { n: 12345 })]"), ["1 álbum", "12.345 álbumes"])
         self.assertEqual(t("andList(['a', 'b', 'c'])"), "a, b y c")
 
-    def test_lien_wikipedia_dans_la_langue_sinon_en_anglais(self):
+    def test_wikipedia_link_in_the_language_else_english(self):
         p = self.page
-        lien = p.locator(".infobox a[hreflang]")
+        link = p.locator(".infobox a[hreflang]")
         self.open("/artist/the-beatles/?lang=fr")
-        expect(lien).to_have_attribute("href", "https://fr.wikipedia.org/wiki/The_Beatles")
-        expect(lien).to_have_text("The Beatles")
-        # première ligne de l'encadré, titré « Informations générales » (le nom est déjà le titre de la page)
+        expect(link).to_have_attribute("href", "https://fr.wikipedia.org/wiki/The_Beatles")
+        expect(link).to_have_text("The Beatles")
+        # first row of the box, titled “General information” (the name is already the title of the page)
         expect(p.locator(".infobox caption")).to_have_text("Informations générales")
         expect(p.locator(".infobox tr").first).to_contain_text("Wikipédia")
-        # pas d'article en français : l'article anglais, langue signalée
+        # no article in French: the English article, language indicated
         self.open("/artist/nadja/?lang=fr")
-        expect(lien).to_have_attribute("href", "https://en.wikipedia.org/wiki/Nadja_(band)")
+        expect(link).to_have_attribute("href", "https://en.wikipedia.org/wiki/Nadja_(band)")
         expect(p.locator(".infobox td:has(a[hreflang]) small")).to_have_text("(anglais)")
         self.choose_lang("en")
-        expect(lien).to_have_attribute("href", "https://en.wikipedia.org/wiki/Nadja_(band)")
+        expect(link).to_have_attribute("href", "https://en.wikipedia.org/wiki/Nadja_(band)")
         expect(p.locator(".infobox td:has(a[hreflang]) small")).to_have_count(0)
-        # en anglais, article en français seulement : celui-ci, langue signalée
+        # in English, article in French only: that one, language indicated
         self.open("/artist/partyraiser/?lang=en")
-        expect(lien).to_have_attribute("href", "https://fr.wikipedia.org/wiki/Wesley_van_Swol")
+        expect(link).to_have_attribute("href", "https://fr.wikipedia.org/wiki/Wesley_van_Swol")
         expect(p.locator(".infobox td:has(a[hreflang]) small")).to_have_text("(French)")
-        # en espagnol : article espagnol, sinon anglais
+        # in Spanish: Spanish article, otherwise English
         self.open("/artist/the-beatles/?lang=es")
-        expect(lien).to_have_attribute("href", "https://es.wikipedia.org/wiki/The_Beatles")
+        expect(link).to_have_attribute("href", "https://es.wikipedia.org/wiki/The_Beatles")
         expect(p.locator(".infobox caption")).to_have_text("Información general")
         self.open("/artist/the-bodysnatchers/?lang=es")
-        expect(lien).to_have_attribute("href", "https://en.wikipedia.org/wiki/The_Bodysnatchers_(band)")
+        expect(link).to_have_attribute("href", "https://en.wikipedia.org/wiki/The_Bodysnatchers_(band)")
         expect(p.locator(".infobox td:has(a[hreflang]) small")).to_have_text("(inglés)")
-        # dans aucune langue du site : l'article coréen, langue signalée
+        # in none of the site's languages: the Korean article, language indicated
         self.open("/artist/eoddeonnal/?lang=fr")
-        self.assertTrue(lien.get_attribute("href").startswith("https://ko.wikipedia.org/wiki/"))
-        expect(lien).to_have_text("어떤날")
+        self.assertTrue(link.get_attribute("href").startswith("https://ko.wikipedia.org/wiki/"))
+        expect(link).to_have_text("어떤날")
         expect(p.locator(".infobox td:has(a[hreflang]) small")).to_have_text("(coréen)")
-        # duo sans article commun : celui de chacun
+        # duo without a shared article: each one's own
         self.open("/artist/miss-kittin-the-hacker/?lang=fr")
-        self.assertEqual(lien.all_text_contents(), ["Miss Kittin", "The Hacker"])
-        # sans article : pas de lien
+        self.assertEqual(link.all_text_contents(), ["Miss Kittin", "The Hacker"])
+        # without an article: no link
         self.open("/artist/conqueror/?lang=en")
-        expect(lien).to_have_count(0)
+        expect(link).to_have_count(0)
 
-    def test_langue_du_navigateur_inconnue_langue_par_defaut(self):
+    def test_unknown_browser_language_gives_the_default_one(self):
         ctx = self.browser.new_context(locale="de-DE")
         self.addCleanup(ctx.close)
         p = ctx.new_page()

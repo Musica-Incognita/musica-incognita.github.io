@@ -1,4 +1,4 @@
-"""Lancement de Chromium (scripts/chrome.py) : profil jetable, supprimé après usage, et aucun lancement direct ailleurs."""
+"""Launching Chromium (scripts/chrome.py): throwaway profile, deleted after use, and no direct launch anywhere else."""
 import re
 import subprocess
 import sys
@@ -11,31 +11,31 @@ sys.path.insert(0, str(ROOT / "scripts"))
 import chrome  # noqa: E402
 
 
-class Profil(unittest.TestCase):
-    def lancer(self, effet):
+class Profile(unittest.TestCase):
+    def launch(self, effet):
         vus = []
 
-        def faux(cmd, **kw):
+        def fake(cmd, **kw):
             profil = Path(next(a for a in cmd if a.startswith("--user-data-dir=")).split("=", 1)[1])
-            (profil / "Default").mkdir()  # comme Chromium, qui y écrit
+            (profil / "Default").mkdir()  # like Chromium, which writes to it
             vus.append(profil)
             return effet(cmd)
-        with mock.patch.object(subprocess, "run", faux):
+        with mock.patch.object(subprocess, "run", fake):
             try:
                 chrome.run("--dump-dom", "about:blank")
             except subprocess.CalledProcessError:
                 pass
         return vus[0]
 
-    def test_profil_supprime_apres_usage(self):
-        self.assertFalse(self.lancer(lambda cmd: subprocess.CompletedProcess(cmd, 0)).exists())
+    def test_profile_deleted_after_use(self):
+        self.assertFalse(self.launch(lambda cmd: subprocess.CompletedProcess(cmd, 0)).exists())
 
-    def test_profil_supprime_apres_un_echec(self):
-        def echec(cmd):
+    def test_profile_deleted_after_a_failure(self):
+        def failure(cmd):
             raise subprocess.CalledProcessError(1, cmd)
-        self.assertFalse(self.lancer(echec).exists())
+        self.assertFalse(self.launch(failure).exists())
 
-    def test_aucun_lancement_direct(self):
+    def test_no_direct_launch(self):
         for p in [*(ROOT / "scripts").glob("*.py"), *(ROOT / "tests").rglob("*.py")]:
             if p.name not in ("chrome.py", "test_chrome.py"):
                 self.assertIsNone(re.search(r"""\[\s*["']chromium["']""", p.read_text(encoding="utf-8")), f"{p.name} : passer par chrome.run()")

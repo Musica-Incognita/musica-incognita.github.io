@@ -3,7 +3,7 @@ toute mise en prod ; minimal (--fast), pour les petits commits locaux faits en s
 
     python3 scripts/check.py              # complet : contrôles statiques + fichiers + tous les tests + comparaison avec HEAD
     python3 scripts/check.py --fast       # minimal : sans comparaison, quelques adresses et tests d'interface essentiels
-    python3 scripts/check.py --fast --tests mobile carte  # minimal, plus des tests choisis (fichier test_<nom>.py ou partie du nom d'un test)
+    python3 scripts/check.py --fast --tests mobile map  # minimal, plus des tests choisis (fichier test_<nom>.py ou partie du nom d'un test)
     python3 scripts/check.py --ref a1b2c3 # comparaison avec un autre commit
     python3 scripts/check.py --static     # contrôles statiques et fichiers seulement (sans Chromium ni Pillow)
 
@@ -75,10 +75,10 @@ CLASSICAL_SHOTS = [(size, flags, r) for size, flags in (("1400,1000", ""), ("140
 FAST_ROUTES = ["/?lang=fr", "/artist/the-beatles/?lang=fr", "/ranking/?lang=en", "/?lang=fr&country=FR&decade=1970", f"/?decade={XSS}", "/inconnu/",
                *CLASSICAL_ROUTES[:1], *CLASSICAL_ROUTES[3:4], *CLASSICAL_ROBUST[3:]]
 # --fast : tests d'interface essentiels (début du nom) ; test_contrast.py se limite alors à quelques pages (MI_FAST)
-FAST_TESTS = ["test_contrast.", "test_classical_contrast.", "test_mobile.", "test_interface.Interface.test_fiche_artiste_sans_defilement",
-              "test_interface.Interface.test_liens_des_familles", "test_interface.Interface.test_artistes_proches",
-              "test_classical.App.test_navigation_et_historique", "test_classical.App.test_chaque_page_de_la_base_s_affiche",
-              "test_classical.App.test_adresse_inconnue"]
+FAST_TESTS = ["test_contrast.", "test_classical_contrast.", "test_mobile.", "test_interface.Interface.test_artist_page_without",
+              "test_interface.Interface.test_family_links", "test_interface.Interface.test_related_artists",
+              "test_classical.App.test_navigation_and_history", "test_classical.App.test_every_page_of_the_database_renders",
+              "test_classical.App.test_unknown_address"]
 BROWSER_TESTS = ROOT / "tests" / "browser"
 JOBS = min(4, os.cpu_count() or 1)  # navigateurs lancés en même temps
 

@@ -1,5 +1,5 @@
-"""Les scripts doivent se lancer avec Python 3.10 ou plus récent (README, serve.sh, serve.bat). Seule une syntaxe de f-string
-réservée à Python 3.12 a déjà posé problème : elle est cherchée ici, la version installée pouvant être plus récente."""
+"""The scripts must start with Python 3.10 or later (README, serve.sh, serve.bat). Only an f-string syntax
+reserved for Python 3.12 has ever been a problem: it is searched for here, as the installed version may be more recent."""
 import io
 import sys
 import token
@@ -12,7 +12,7 @@ FILES = [*(ROOT / "scripts").glob("*.py"), *(ROOT / "tests").rglob("*.py")]
 
 
 def new_fstrings(text):
-    """Lignes où une f-string contient, entre accolades, son propre guillemet ou une barre oblique inverse (Python 3.12 seulement)."""
+    """Lines where an f-string contains, between braces, its own quote mark or a backslash (Python 3.12 only)."""
     out, stack = [], []
     for t in tokenize.generate_tokens(io.StringIO(text).readline):
         if t.type in (token.STRING, token.FSTRING_START):
@@ -26,9 +26,9 @@ def new_fstrings(text):
     return out
 
 
-class Compatibilite(unittest.TestCase):
-    @unittest.skipIf(sys.version_info < (3, 12), "une version plus ancienne refuse d'elle-même cette syntaxe")
-    def test_fstrings_lisibles_avant_python_3_12(self):
+class Compatibility(unittest.TestCase):
+    @unittest.skipIf(sys.version_info < (3, 12), "an older version refuses this syntax by itself")
+    def test_fstrings_readable_before_python_3_12(self):
         self.assertEqual(new_fstrings("f'{x[\'a\']}'".replace("\\", "")), [1])
         self.assertEqual(new_fstrings("f'{x[\"a\"]}' + 'b'"), [])
         for f in FILES:

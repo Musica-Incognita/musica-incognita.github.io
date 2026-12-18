@@ -1,20 +1,20 @@
-"""Bouton « Écouter » : menu des services au premier clic, service mémorisé, réglage du menu « Paramètres »."""
+"""“Listen” button: menu of services on the first click, service remembered, setting in the “Settings” menu."""
 import unittest
 
 from shared import PageTest, expect
 
 
-class Ecoute(PageTest):
+class Listen(PageTest):
     def setUp(self):
         super().setUp()
-        # aucune requête vers les services : leurs pages de recherche sont simulées
+        # no request to the services: their search pages are simulated
         self.ctx.route("https://**/*", lambda r: r.fulfill(body="ok") if "127.0.0.1" not in r.request.url else r.continue_())
 
-    def test_premier_clic_menu_puis_service_memorise(self):
+    def test_first_click_menu_then_service_remembered(self):
         p = self.page
         self.open("/artist/the-beatles/?lang=fr")
         ls = p.locator(".ls").first
-        # pas encore de service : un seul bouton « Écouter », qui ouvre le menu (Tidal en tête)
+        # no service yet: a single “Listen” button, which opens the menu (Tidal first)
         expect(ls.locator("a.lsgo")).to_have_count(0)
         expect(ls.locator(".lsm")).to_have_text("Écouter")
         ls.locator(".lsm").click()
@@ -24,37 +24,37 @@ class Ecoute(PageTest):
         self.assertEqual(menu.locator("a").all_inner_texts(),
                          ["Tidal", "Spotify", "YouTube Music", "Apple Music", "Amazon Music", "Deezer"])
         expect(menu.locator("a").first).to_have_attribute("href", "https://listen.tidal.com/search?q=The%20Beatles%20Abbey%20Road")
-        # choix de Deezer : la recherche s'ouvre, le service est retenu pour tous les albums
-        with self.ctx.expect_page() as onglet:
+        # Deezer chosen: the search opens, the service is remembered for every album
+        with self.ctx.expect_page() as tab:
             menu.locator('a[data-s="deezer"]').click()
-        onglet.value.close()
+        tab.value.close()
         expect(menu).to_be_hidden()
         expect(ls.locator("a.lsgo")).to_have_text("Deezer")
         expect(ls.locator("a.lsgo")).to_have_attribute("href", "https://www.deezer.com/search/The%20Beatles%20Abbey%20Road")
-        # aux couleurs du service au survol seulement : violet Deezer, texte blanc
+        # in the service's colours on hover only: Deezer purple, white text
         p.mouse.move(5, 5)
         expect(ls.locator("a.lsgo")).not_to_have_css("background-color", "rgb(162, 56, 255)")
         ls.locator("a.lsgo").hover()
         expect(ls.locator("a.lsgo")).to_have_css("background-color", "rgb(162, 56, 255)")
         expect(ls.locator("a.lsgo")).to_have_css("color", "rgb(238, 238, 238)")
         self.assertEqual(p.locator(".ls a.lsgo").count(), p.locator(".ls").count())
-        # pas de menu à côté du lien : on change de service dans le menu « Paramètres »
+        # no menu next to the link: the service is changed in the “Settings” menu
         expect(p.locator(".ls .lsm")).to_have_count(0)
         self.assertEqual(p.evaluate("localStorage.getItem('mi-listen')"), "deezer")
-        # gardé d'une page à l'autre ; le réglage du menu « Paramètres » le montre
+        # kept from one page to the next; the setting in the “Settings” menu shows it
         self.open("/subgenre/shoegaze/?lang=fr")
         expect(p.locator(".ls a.lsgo").first).to_have_text("Deezer")
         self.settings()
         expect(p.locator("#listensel")).to_have_value("deezer")
-        # « Au choix » : retour au bouton « Écouter »
+        # “Ask each time”: back to the “Listen” button
         p.select_option("#listensel", "")
         expect(p.locator(".ls .lsm").first).to_have_text("Écouter")
         self.assertIsNone(p.evaluate("localStorage.getItem('mi-listen')"))
         p.select_option("#listensel", "tidal")
         expect(p.locator(".ls a.lsgo").first).to_have_text("Tidal")
 
-    def test_menu_suit_l_album_clique(self):
-        # menu ouvert sur un album, clic sur « Écouter » d'un autre : une seule ancre, le second bouton
+    def test_menu_follows_the_album_clicked(self):
+        # menu open on one album, click on “Listen” of another: a single anchor, the second button
         p = self.page
         self.open("/subgenre/british-invasion/?lang=fr")
         b = p.locator(".ls .lsm")
@@ -65,7 +65,7 @@ class Ecoute(PageTest):
         expect(b.nth(0)).to_have_attribute("aria-expanded", "true")
         expect(b.nth(2)).to_have_attribute("aria-expanded", "false")
 
-    def test_menu_au_clavier_et_fermeture(self):
+    def test_menu_with_the_keyboard_and_closing(self):
         p = self.page
         self.open("/artist/the-beatles/?lang=fr")
         b = p.locator(".ls .lsm").first
@@ -76,12 +76,12 @@ class Ecoute(PageTest):
         expect(p.locator("#lsmenu")).to_be_hidden()
         expect(b).to_be_focused()
         expect(b).to_have_attribute("aria-expanded", "false")
-        # second clic sur le bouton : le menu se ferme
+        # second click on the button: the menu closes
         b.click()
         expect(p.locator("#lsmenu")).to_be_visible()
         b.click()
         expect(p.locator("#lsmenu")).to_be_hidden()
-        # clic ailleurs : fermé
+        # click elsewhere: closed
         b.click()
         p.mouse.click(5, 600)
         expect(p.locator("#lsmenu")).to_be_hidden()
