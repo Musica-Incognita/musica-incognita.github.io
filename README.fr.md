@@ -11,7 +11,7 @@ coldwave, blackgaze…), les artistes incontournables ; pour chaque artiste, **l
 **liens vers des artistes et des scènes voisines**.
 
 Ce n'est ni un lecteur ni un catalogue exhaustif : une sélection à parcourir, large plutôt que profonde (beaucoup de sous-genres et de pays, en général 10 à 15 artistes dans chacun, jamais plus de 29), avec pour chaque album un lien de
-recherche « Écouter » (Tidal, Spotify, YouTube Music, Apple Music, Amazon Music ou Deezer, choisi une fois et retenu,
+recherche « Écouter » (Tidal, Spotify, YouTube Music, Apple Music, Amazon Music, Deezer ou Qobuz, choisi une fois et retenu,
 modifiable dans les paramètres). Environ 6 000 artistes, 563 sous-genres répartis en 22 familles, 183 pays ; interface
 en anglais (par défaut), en espagnol et en français.
 

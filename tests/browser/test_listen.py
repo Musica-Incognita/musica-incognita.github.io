@@ -22,7 +22,7 @@ class Listen(PageTest):
         expect(menu).to_be_visible()
         expect(ls.locator(".lsm")).to_have_attribute("aria-expanded", "true")
         self.assertEqual(menu.locator("a").all_inner_texts(),
-                         ["Tidal", "Spotify", "YouTube Music", "Apple Music", "Amazon Music", "Deezer"])
+                         ["Tidal", "Spotify", "YouTube Music", "Apple Music", "Amazon Music", "Deezer", "Qobuz"])
         expect(menu.locator("a").first).to_have_attribute("href", "https://listen.tidal.com/search?q=The%20Beatles%20Abbey%20Road")
         # Deezer chosen: the search opens, the service is remembered for every album
         with self.ctx.expect_page() as tab:
@@ -52,6 +52,19 @@ class Listen(PageTest):
         self.assertIsNone(p.evaluate("localStorage.getItem('mi-listen')"))
         p.select_option("#listensel", "tidal")
         expect(p.locator(".ls a.lsgo").first).to_have_text("Tidal")
+
+    def test_qobuz_in_the_shop_of_the_language(self):
+        p = self.page
+        for lang, shop in (("en", "us-en"), ("es", "es-es"), ("fr", "fr-fr")):
+            self.open(f"/artist/the-beatles/?lang={lang}")
+            p.evaluate("localStorage.removeItem('mi-listen')")
+            p.reload()
+            p.locator(".ls .lsm").first.click()
+            url = f"https://www.qobuz.com/{shop}/search?q=The%20Beatles%20Abbey%20Road"
+            expect(p.locator('#lsmenu a[data-s="qobuz"]')).to_have_attribute("href", url)
+            p.evaluate("localStorage.setItem('mi-listen', 'qobuz')")
+            p.reload()
+            expect(p.locator(".ls a.lsgo").first).to_have_attribute("href", url)
 
     def test_menu_follows_the_album_clicked(self):
         # menu open on one album, click on “Listen” of another: a single anchor, the second button

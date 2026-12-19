@@ -27,7 +27,11 @@ const store = { get: k => { try { return localStorage.getItem(k); } catch (e) { 
 // chosen on the first click on “Listen” and remembered (mi-listen), and can be changed in the “Settings” menu
 const SERVICES = [['tidal', 'Tidal', 'https://listen.tidal.com/search?q='], ['spotify', 'Spotify', 'https://open.spotify.com/search/'],
   ['youtube', 'YouTube Music', 'https://music.youtube.com/search?q='], ['apple', 'Apple Music', 'https://music.apple.com/search?term='],
-  ['amazon', 'Amazon Music', 'https://music.amazon.com/search/'], ['deezer', 'Deezer', 'https://www.deezer.com/search/']];
+  ['amazon', 'Amazon Music', 'https://music.amazon.com/search/'], ['deezer', 'Deezer', 'https://www.deezer.com/search/'],
+  ['qobuz', 'Qobuz', 'https://www.qobuz.com/{shop}/search?q=']];
+// Qobuz: search of its public site (its web player cannot be opened on a search), in the shop of the site's language
+const QOBUZ_SHOPS = { en: 'us-en', es: 'es-es', fr: 'fr-fr' };
+const searchUrl = (s, q) => s[2].replace('{shop}', QOBUZ_SHOPS[LANG] || 'us-en') + q;
 const service = () => SERVICES.find(s => s[0] === store.get('mi-listen'));
 let LANG = BOOT.lang, PACK, LOCALE, PLURAL;
 // T('…', { n, … }): text in the current language; {name} replaced by the variable (numbers in the format of the language);
@@ -231,7 +235,7 @@ function multi(sel, key, values, counts, { label, pre = () => '', html = v => `$
 // ---------- listening ----------
 // service chosen: link “▶ Tidal” (to change it: “Settings” menu); otherwise a “▶ Listen” button that opens the menu
 const lsInner = q => { const s = service();
-  return (s ? `<a class="lsgo" data-s="${s[0]}" href="${s[2]}${q}" target="_blank" rel="noopener" title="${T('listen.search_on')} ${s[1]}">${ICO_PLAY}<span>${s[1]}</span></a>`
+  return (s ? `<a class="lsgo" data-s="${s[0]}" href="${searchUrl(s, q)}" target="_blank" rel="noopener" title="${T('listen.search_on')} ${s[1]}">${ICO_PLAY}<span>${s[1]}</span></a>`
     : `<button type="button" class="lsm" aria-haspopup="menu" aria-expanded="false" aria-controls="lsmenu" title="${T('listen.choose')}">${ICO_PLAY}<span>${T('listen.listen')}</span></button>`)
     + `<button type="button" data-copy="${esc(decodeURIComponent(q))}" title="${T('listen.copy_title')}" aria-label="${T('listen.copy')}">${ICO_COPY}</button>`; };
 // q: search, already encoded for an address
@@ -252,7 +256,7 @@ addEventListener('pointerdown', e => { lsSkip = lsMenu.matches(':popover-open') 
 document.addEventListener('click', e => { const b = e.target.closest('.ls .lsm'); if (!b) return;
   if (lsSkip) { lsSkip = false; return; }
   const q = b.closest('.ls').dataset.q, cur = service()?.[0];
-  lsMenu.innerHTML = SERVICES.map(([id, n, u]) => `<a role="menuitem" href="${u}${q}" target="_blank" rel="noopener" data-s="${id}"${id === cur ? ' class="on"' : ''}>${n}</a>`).join('');
+  lsMenu.innerHTML = SERVICES.map(s => `<a role="menuitem" href="${searchUrl(s, q)}" target="_blank" rel="noopener" data-s="${s[0]}"${s[0] === cur ? ' class="on"' : ''}>${s[1]}</a>`).join('');
   lsFree(); lsFrom = b; b.classList.add('anch'); b.setAttribute('aria-expanded', 'true');
   lsMenu.showPopover();
   if (e.detail === 0) lsMenu.querySelector('a').focus(); });

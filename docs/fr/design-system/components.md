@@ -201,7 +201,7 @@ Variantes :
 - **Menu des services** `#lsmenu.lsmenu` : popover (couche supérieure, jamais coupé par un tableau défilant), sous le
   bouton qui l'ouvre par ancrage CSS (bouton `.anch`, bordure `--fg`), retourné s'il manque de place, centré sans
   ancrage. Fond `--menu`, bordure `--g-4`, `--r-md`, `--shadow-pop` ; un lien par service (Tidal, Spotify, YouTube
-  Music, Apple Music, Amazon Music, Deezer), `--t-ui`, fond `--el` au survol, service actuel en 600. Choisir un
+  Music, Apple Music, Amazon Music, Deezer, Qobuz), `--t-ui`, fond `--el` au survol, service actuel en 600. Choisir un
   service ouvre sa recherche et le retient pour tous les albums. Fermé par Échap (focus rendu au bouton), un clic
   ailleurs, un second clic sur le bouton ou le focus hors du menu.
 - **Liste en ligne** `ul.inl` : pastilles md qui agissent comme des boutons (le lien couvre toute la pastille, infobulle sur le `li` ; survol : `--el-on`, `--line-on`), même fond et même contour que les boutons, texte `--fg`, précision en `<small>` `--mut`

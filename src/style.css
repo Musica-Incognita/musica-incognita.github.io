@@ -63,6 +63,7 @@
   --svc-tidal:light-dark(#111111,#eeeeee);--svc-tidal-ink:light-dark(#eeeeee,#111111);--svc-spotify:#1ed760;--svc-spotify-ink:#111111;
   --svc-youtube:#ff0033;--svc-youtube-ink:#eeeeee;--svc-apple:#fa2d48;--svc-apple-ink:#eeeeee;
   --svc-amazon:#34dde6;--svc-amazon-ink:#111111;--svc-deezer:#a238ff;--svc-deezer-ink:#eeeeee;
+  --svc-qobuz:#0070ef;--svc-qobuz-ink:#eeeeee;
   --comp-f:light-dark(#a31a93,#f08ae0);--comp-m:light-dark(#2459a3,#8cb4f0);--comp-nb:light-dark(#037b60,#6fd6b4);--comp-u:var(--mut);
   --on-fc:#eeeeee;--ink:#16161a;--shade:#111111;--scrim:color-mix(in srgb,var(--shade) 47%,transparent);
   /* family colour: set by src/app.js (famVars) on #main and the cards through data-fam; default values (hue 45°) */
@@ -405,6 +406,7 @@ button.pill{font-family:inherit;font-weight:inherit;cursor:pointer}
 .ls a.lsgo[data-s=apple]:hover{border-color:var(--svc-apple);background:var(--svc-apple);color:var(--svc-apple-ink)}
 .ls a.lsgo[data-s=amazon]:hover{border-color:var(--svc-amazon);background:var(--svc-amazon);color:var(--svc-amazon-ink)}
 .ls a.lsgo[data-s=deezer]:hover{border-color:var(--svc-deezer);background:var(--svc-deezer);color:var(--svc-deezer-ink)}
+.ls a.lsgo[data-s=qobuz]:hover{border-color:var(--svc-qobuz);background:var(--svc-qobuz);color:var(--svc-qobuz-ink)}
 .ls .lsm.anch{anchor-name:--ls;border-color:var(--fg)}  /* button of the open menu */
 /* menu of the listening services: popover below its button (CSS anchoring; flipped if there is not enough room) */
 .lsmenu{position-anchor:--ls;inset:auto;top:anchor(bottom);left:anchor(left);position-try-fallbacks:flip-block,flip-inline;margin:var(--s-1) 0 0;padding:var(--s-1);background:var(--menu);color:var(--fg);border:var(--bw) solid var(--g-4);border-radius:var(--r-md);box-shadow:var(--shadow-pop)}

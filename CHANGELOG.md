@@ -12,6 +12,7 @@ A big version: the classical music site arrives, and under the hood all the code
 - The classical music site joins Musica Incognita, under `/classical/`: composers, works and recommended recordings, by ensemble and period. One version number for both sites.
 - The main site no longer has a “Classical music” family: its composers, performers and their works are on the classical site, with those of “Sacred music & polyphony” and a few contemporaries (Cage, Pärt, Adams…). “Modern classical, Experimental & Soundtracks” becomes “Experimental & Soundtracks” and changes address. 22 families instead of 23.
 - Classical: an unknown address no longer gives a blank page, living women composers get the feminine form in French and Spanish, approximate years are marked in link previews, and going back restores a filtered search as it was.
+- On both sites: Qobuz joins the listening services.
 - On both sites: the “Listen” menu always opens next to the album clicked, and the last language chosen wins on a slow connection.
 - The last tile of the home page is a big button to the other site, with its name and figures; the same link is in the settings, on every page. A short screen marks the change: the logo flips to show the other site's, and the background goes from one site's colour to the other's.
 - Main site: no more pure white or black. The light background is a very pale grey (`#eeeeee`), and the other light-mode colours are slightly darker to stay as readable.

@@ -51,6 +51,7 @@ All the values below are CSS variables from the `:root` block of `src/style.css`
 | `--svc-apple` / `-ink` | `#fa2d48` / `#eeeeee` | same | Apple Music listening link |
 | `--svc-amazon` / `-ink` | `#34dde6` / `#111111` | same | Amazon Music listening link |
 | `--svc-deezer` / `-ink` | `#a238ff` / `#eeeeee` | same | Deezer listening link |
+| `--svc-qobuz` / `-ink` | `#0070ef` / `#eeeeee` | same | Qobuz listening link |
 | `--comp-f` | `#a31a93` | `#f08ae0` | Female icon, heart in the footer |
 | `--comp-m` | `#2459a3` | `#8cb4f0` | Male icon |
 | `--comp-nb` | `#037b60` | `#6fd6b4` | Non-binary icon |

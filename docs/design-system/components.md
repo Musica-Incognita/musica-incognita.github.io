@@ -200,7 +200,7 @@ Variants:
 - **Service menu** `#lsmenu.lsmenu`: popover (top layer, never cut off by a scrolling table), under the button that opens
   it through CSS anchoring (`.anch` button, `--fg` border), flipped if there is not enough room, centred without
   anchoring. `--menu` background, `--g-4` border, `--r-md`, `--shadow-pop`; one link per service (Tidal, Spotify,
-  YouTube Music, Apple Music, Amazon Music, Deezer), `--t-ui`, `--el` background on hover, current service in 600.
+  YouTube Music, Apple Music, Amazon Music, Deezer, Qobuz), `--t-ui`, `--el` background on hover, current service in 600.
   Choosing a service opens its search and remembers it for every album. Closed by Escape (focus returned to the button), a
   click elsewhere, a second click on the button or focus leaving the menu.
 - **Inline list** `ul.inl`: md pills that act as buttons (the link covers the whole pill, tooltip on the `li`; hover: `--el-on`, `--line-on`), with the same background and outline as buttons, `--fg` text, detail in a `--mut` `<small>`

@@ -51,6 +51,7 @@ Toutes les valeurs ci-dessous sont des variables CSS du bloc `:root` de `src/sty
 | `--svc-apple` / `-ink` | `#fa2d48` / `#eeeeee` | idem | Lien d'écoute Apple Music |
 | `--svc-amazon` / `-ink` | `#34dde6` / `#111111` | idem | Lien d'écoute Amazon Music |
 | `--svc-deezer` / `-ink` | `#a238ff` / `#eeeeee` | idem | Lien d'écoute Deezer |
+| `--svc-qobuz` / `-ink` | `#0070ef` / `#eeeeee` | idem | Lien d'écoute Qobuz |
 | `--comp-f` | `#a31a93` | `#f08ae0` | Icône féminin, cœur du pied de page |
 | `--comp-m` | `#2459a3` | `#8cb4f0` | Icône masculin |
 | `--comp-nb` | `#037b60` | `#6fd6b4` | Icône non binaire |
