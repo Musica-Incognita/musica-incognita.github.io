@@ -562,12 +562,12 @@ aside label.chk:has(#fRanked),.chks{margin-top:var(--s-3)}
 .portal.other{--fs:light-dark(oklch(.84 .06 80),oklch(.88 .035 80));--on-fs:var(--ink);--c-on:oklch(.40 .05 60);--c-fig:light-dark(var(--c-on),oklch(.88 .035 80));--fc:var(--c-fig);--f-2:light-dark(oklch(.885 .017 80),oklch(.279 .015 80))}
 .portal.other h4{padding:0;border-radius:0 0 var(--r-lg) var(--r-lg)}  /* bottom corners set back: no dark fringe behind the figures */
 .portal.other h4 a{grid-template:"ico nom go" "nb nb nb" / var(--tile-ico) minmax(0,1fr) auto;gap:var(--s-4) var(--s-3);align-items:center;padding:var(--s-4) var(--s-4) 0}  /* one big button: the whole tile is the link */
-.portal.other i{grid-area:go;display:grid;place-items:center;width:var(--ctl-h-sm);height:var(--ctl-h-sm);border-radius:var(--r-pill);background:var(--on-fs);color:var(--fs);transition:background-color var(--dur)}  /* round button, to the right of the strip */
+.portal.other i{grid-area:go;display:grid;place-items:center;width:var(--ctl-h-xs);height:var(--ctl-h-xs);border-radius:var(--r-pill);background:var(--on-fs);color:var(--fs);transition:background-color var(--dur)}  /* round button, to the right of the strip */
 /* hover, keyboard: button and texts move together to a neighbouring shade, --c-on on the strip, --c-fig on the background of the figures */
 .portal.other:has(a:focus-visible){--on-fs:var(--c-on);--fg:var(--c-fig);--mut:var(--c-fig)}
 @media (hover:hover){.portal.other:hover{--on-fs:var(--c-on);--fg:var(--c-fig);--mut:var(--c-fig)}}
 .portal.other :is(a,.o-figs,strong){transition:color var(--dur)}
-.portal.other i svg{grid-area:auto;width:var(--icon-md);height:var(--icon-md)}
+.portal.other i svg{grid-area:auto;width:var(--icon-sm);height:var(--icon-sm)}
 .portal.other h4 a:hover{text-decoration:none}
 .portal.other h4 a:hover b{text-decoration:underline;text-underline-offset:var(--underline-offset)}
 .portal.other .o-figs{color:var(--mut);background:var(--f-2);padding:var(--s-4);display:grid;grid-template-columns:repeat(var(--o-figs),minmax(0,1fr));justify-items:center;margin:0 calc(-1 * var(--s-4));font-size:var(--t-xs);text-align:center;white-space:nowrap}  /* one line, equal columns: a long word goes slightly beyond its own, next to a short one */
