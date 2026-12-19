@@ -491,6 +491,14 @@ def crowded(subgenres):
     return [f"{s['name']} ({len(s['artists'])})" for s in subgenres if len(s["artists"]) >= SUB_LIMIT]
 
 
+SUB_MIN = 5  # at least 5 artists per subgenre (rule since 4.0.0, checked by check.py)
+
+
+def sparse(subgenres):
+    """Subgenres that are too small (fewer than SUB_MIN artists): find artists for them, or merge them with a neighbour."""
+    return [f"{s['name']} ({len(s['artists'])})" for s in subgenres if len(s["artists"]) < SUB_MIN]
+
+
 FAM_LIMIT = 50  # 49 subgenres at most per family (rule since 3.5.0, checked by check.py)
 
 

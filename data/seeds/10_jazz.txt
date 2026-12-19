@@ -327,16 +327,21 @@ Kenny G | US | | Duotones (1986)
 Fourplay | US | m | Fourplay (1991)
 George Benson | US | | Breezin' (1976)
 
-## Dark jazz | dark-jazz | 2000-2008 | Jazz au ralenti, contrebasse, saxophone et nappes sombres : la bande-son d'un film noir imaginaire.
+## Dark jazz | dark-jazz | 2000-2015 | Jazz au ralenti, contrebasse, saxophone et nappes sombres : la bande-son d'un film noir imaginaire.
 Bohren & der Club of Gore | DE | m | Sunset Mission (2000); Black Earth (2002)
 Dale Cooper Quartet & the Dictaphones | FR | fx | Parole de Navarre (2006)
 The Kilimanjaro Darkjazz Ensemble | NL | fx | The Kilimanjaro Darkjazz Ensemble (2006)
 Bersarin Quartett | DE | | Bersarin Quartett (2008)
+Heroin and Your Veins | FI | | Dead People's Trails (2007)
+Free Nelson Mandoomjazz | GB | fx | Awakening of a Capital (2015)
 
 ## Electro swing | electro-swing | 2008-2015 | Le swing des années 30 sur rythmiques house et hip-hop.
 Caravan Palace | FR | fx | Caravan Palace (2008); Panic (2012)
 Parov Stelar | AT | | Coco (2009)
 Caro Emerald | NL | f | Deleted Scenes from the Cutting Room Floor (2010)
+Alice Francis | DE | f | St. James Ballroom (2012)
+Lyre le temps | FR | m | Lady Swing (2010) > Caravan Palace
+Swingrowers | IT | fx | Remote (2014)
 
 ## Jazz contemporain américain | contemporary-american-jazz | 2005-2025 | Le jazz d'aujourd'hui : hip-hop, R&B, composition et virtuosité.
 Esperanza Spalding | US | f | Chamber Music Society (2010); Emily's D+Evolution (2016); Radio Music Society (2012)

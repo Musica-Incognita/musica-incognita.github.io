@@ -93,6 +93,8 @@ where the artists come from, supporting files, procedures). Rules not to forget:
 - Every subgenre MUST have at most 29 artists: a ceiling, not a target (the user's rule, since 3.4.0; `SUB_LIMIT` in `build.py`, `check.py` fails
   otherwise): limit what is taken from a ranking or list (`keep_top`, `keep_albums` in `data/chart-lists.json`), or split a
   subgenre that grows too big. Never raise the limit.
+- Every subgenre MUST have at least 5 artists (the user's rule, since 4.0.0; `SUB_MIN` in `build.py`, `check.py` fails otherwise): find
+  artists who really belong to the scene, or merge it with a neighbour. Never lower the limit.
 - Every family MUST have at most 49 subgenres (the user's rule, since 3.5.0; `FAM_LIMIT` in `build.py`, `check.py` fails otherwise): move subgenres to a
   neighbouring family, or split it. Never raise the limit.
 - Adding or removing an artist: ask the five questions of `docs/data.md` (“Conventions”: room and contribution, importance,

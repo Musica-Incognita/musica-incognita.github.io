@@ -330,6 +330,11 @@ class Rankings(unittest.TestCase):
         subs = [{"name": "Juste", "artists": ["x"] * 29}, {"name": "Trop", "artists": ["x"] * 30}]
         self.assertEqual(build.crowded(subs), ["Trop (30)"])
 
+    def test_subgenre_too_small(self):
+        # rule since 4.0.0: at least 5 artists per subgenre (check.py fails otherwise)
+        subs = [{"name": "Juste", "artists": ["x"] * 5}, {"name": "Trop peu", "artists": ["x"] * 4}]
+        self.assertEqual(build.sparse(subs), ["Trop peu (4)"])
+
     def test_families_under_50_subgenres(self):
         # 49 subgenres at most per family: 50 does not pass
         fams = [{"name": n, "subs": ["x"] * k} for n, k in (("Juste", 49), ("Trop", 50))]

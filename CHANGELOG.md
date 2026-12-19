@@ -21,6 +21,7 @@ A big version: the classical music site arrives, and under the hood all the code
 - Classical: eleven more women composers, from Cozzolani (1650) to Anna Thorvaldsdottir (2022), with twelve works: Leonarda, Montgeroult, Szymanowska, Emilie Mayer, Ethel Smyth, Pejačević, Tailleferre, Saariaho, Unsuk Chin. They are now 34.
 - Classical: a composer's page shows 5 works before “Show more” instead of 10, those to start with first. On the home page, “Where to start” fills exactly three lines, on mobile too.
 - On both sites: the “General information” column goes down to the bottom of the page, without a blank space below it.
+- Main site: every subgenre now has at least 5 artists. 46 artists join the 21 smallest ones: Métal Urbain, Ilê Aiyê, Chabuca Granda, Chiwoniso, Keiko Fuji, Rare Essence, The LOX…
 - Album ranking: every album now belongs to an artist of the site and is on their page. *Saturday Night Fever*, which was there twice, is 78th, under the Bee Gees; three compilations by various artists leave (*The Indestructible Beat of Soweto*, *Dirty Dancing*, *Grease*).
 - Faster: the home pages download 70 to 105 KB less (fonts), and the album ranking is displayed about twice as fast on mobile.
 - Technical, with no effect on the sites: both share one template, one style sheet and one application; files, code, comments, tests and script messages are all in English. The documentation stays in both languages, the French one now in `docs/fr/`. To check every album with MusicBrainz, `MB_SCOPE=tout` becomes `MB_SCOPE=all`.

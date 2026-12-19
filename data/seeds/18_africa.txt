@@ -158,11 +158,13 @@ Malawi Mouse Boys | MW | m | He Is #1 (2012)
 Kaya | MU | | Seggae nu la mizik (1989)
 Patrick Victor | SC | | Kouler Lokal (1978)
 
-## Chimurenga & jit | chimurenga-jit | 1986-1998 | La musique du Zimbabwe : guitares qui imitent la mbira, chants de libération et danse jit.
+## Chimurenga & jit | chimurenga-jit | 1986-2008 | La musique du Zimbabwe : guitares qui imitent la mbira, chants de libération et danse jit.
 @Oliver Mtukudzi
 Bhundu Boys | ZW | m | Shabini (1986)
 Stella Chiweshe | ZW | f | Ambuya? (1987)
 Thomas Mapfumo | ZW | m | Corruption (1989)
+The Four Brothers | ZW | m | Makoroto (1988, compil) > Thomas Mapfumo
+Chiwoniso | ZW | f | Rebel Woman (2008); Ancient Voices (1998) > Stella Chiweshe
 
 ## Musiques sud-africaines (mbaqanga, jazz, pop) | south-african-music | 1955-1995 | Township jazz, mbaqanga et voix légendaires.
 Miriam Makeba | ZA | f | Pata Pata (1967); The Voice of Africa (1964); Miriam Makeba (1960)
