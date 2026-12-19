@@ -673,6 +673,31 @@ class App(Base):
                 p.click("ul.inl + .all")
                 self.assertEqual(p.evaluate("document.querySelectorAll('ul.inl [hidden]').length"), 0)
 
+    def test_where_to_start_fills_three_lines(self):
+        # home page: three full lines at every width, the rest of the list hidden without a button
+        p = self.open(width=1400)
+        lines = """() => { const u = document.querySelector('ul.inl[data-fill]'), full = u.getBoundingClientRect().width, r = {};
+            for (const l of u.children) if (!l.hidden) r[l.offsetTop] = (r[l.offsetTop] || 0) + l.getBoundingClientRect().width / full;
+            return Object.values(r); }"""
+        for width in (1400, 390, 2200, 760):
+            p.set_viewport_size({"width": width, "height": 900})
+            p.wait_for_timeout(200)
+            got = p.evaluate(lines)
+            self.assertEqual(len(got), 3, width)
+            self.assertGreater(min(got), .75, width)
+            self.assertEqual(p.locator("ul.inl[data-fill] + .all").count(), 0)
+
+    def test_composer_shows_five_works(self):
+        # 5 works, those to start with first; the last row of the information column goes down to the footer
+        p = self.open("/composer/johann-sebastian-bach/")
+        expect(p.locator(".wl > li:visible")).to_have_count(5)
+        expect(p.locator(".wl > li:visible .tag.start")).to_have_count(5)
+        bottom = "e => document.querySelector(e).getBoundingClientRect().bottom"
+        self.assertAlmostEqual(p.evaluate(bottom, ".infobox tr:last-child"), p.evaluate(bottom, ".pg-main"), delta=2)
+        p.locator(".wl + .all").click()
+        expect(p.locator(".wl > li:visible")).to_have_count(p.evaluate("DB.works.filter(w => w.composer === 'johann-sebastian-bach').length"))
+        self.assertAlmostEqual(p.evaluate(bottom, ".infobox tr:last-child"), p.evaluate(bottom, ".pg-main"), delta=2)
+
     def test_world_map(self):
         p = self.open()
         p.click("#mapbtn")

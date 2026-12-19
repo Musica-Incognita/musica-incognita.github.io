@@ -58,7 +58,7 @@ const row = (w, { who = true, rec = w.recs[0] } = {}) => `<li><div><div class="t
   <div class="m"><span class="st">${startTag(w)}</span><span>${esc(P[rec.p[0]].name)} (${rec.y})</span><span class="min">${mins(w.min)}</span></div>${listen(w, rec)}</li>`;
 // list collapsed after “top” items, followed by “Show more”; never for a single hidden item. “opened”: expanded lists, kept on
 // return to the page (Back) and forgotten when a filter changes
-const TOP = { tile: 6, result: 3, block: 5, page: 10, people: 20 }, opened = new Set();
+const TOP = { tile: 6, result: 3, block: 5, composer: 5, page: 10, people: 20 }, opened = new Set();
 const moreText = (what, n) => T('more', { what: T('n.' + what, { n }) });
 function fold(cls, id, what, items, top) {
   const key = route() + '|' + id, cut = items.length > top + 1, open = opened.has(key);
@@ -71,9 +71,10 @@ document.addEventListener('click', e => { const b = e.target.closest('[data-fold
   b.setAttribute('aria-expanded', open); b.textContent = open ? T('common.show_less') : moreText(b.dataset.what, li.length - top);
   if (!open) b.scrollIntoView({ block: 'nearest' }); });
 // pills collapsed to n whole lines, computed again when the width or the fonts change; what empty: the rest is hidden, without a button
-const pillRows = (id, what, items, n = 3) => `<ul class="inl${what ? ' duo' : ''}" data-rows="${n}" data-what="${what}" data-key="${esc(route() + '|' + id)}">${items.join('')}</ul>`;
+const pillRows = (id, what, items, { n = 3, fill = false } = {}) => `<ul class="inl${what ? ' duo' : ''}" data-rows="${n}"${fill ? ' data-fill' : ''} data-what="${what}" data-key="${esc(route() + '|' + id)}">${items.join('')}</ul>`;
 const pillObs = new ResizeObserver(es => es.forEach(e => fitPills(e.target)));
 function fitPills(ul) {
+  if ('fill' in ul.dataset) return fillPills(ul);
   const { rows: n, what, key } = ul.dataset, li = [...ul.children], open = opened.has(key); let b = ul.nextElementSibling; if (!b?.matches('.all')) b = null;
   li.forEach(x => { x.hidden = false; });
   const tops = [...new Set(li.map(x => x.offsetTop))].sort((x, y) => x - y), from = k => tops[k] === undefined ? [] : li.filter(x => x.offsetTop >= tops[k]);
@@ -86,6 +87,18 @@ function fitPills(ul) {
     b.onclick = () => { opened[opened.has(key) ? 'delete' : 'add'](key); fitPills(ul); if (!opened.has(key)) b.scrollIntoView({ block: 'nearest' }); }; }
   b.setAttribute('aria-expanded', open); b.textContent = open ? T('common.show_less') : moreText(what, hide.length);
 }
+// exactly n lines filled from a longer list, without a button: in each line, the first pills of the list that still fit; the others are hidden
+function fillPills(ul) {
+  const left = ul.items ||= [...ul.children], gap = parseFloat(getComputedStyle(ul).columnGap), shown = [];
+  left.forEach(x => { x.hidden = false; });
+  const full = ul.getBoundingClientRect().width, size = new Map(left.map(x => [x, x.getBoundingClientRect().width]));
+  for (let k = 0; k < +ul.dataset.rows; k++) {
+    let room = full + gap - .1;  // rounding: a line full to the last tenth of a pixel would wrap
+    left.forEach(x => { if (!shown.includes(x) && size.get(x) + gap <= room) { room -= size.get(x) + gap; shown.push(x); } });
+  }
+  left.forEach(x => { x.hidden = !shown.includes(x); });
+  ul.append(...shown);
+}
 document.fonts.addEventListener('loadingdone', () => $$('ul.inl[data-rows]').forEach(fitPills));
 const rows = (l, { id = 'l', top = TOP.page, ...o } = {}) => fold('wl', id, 'works', l.map(w => row(w, o)), top);
 // number of works on a page: “12 works”, or “3/12 with the filters”
@@ -95,9 +108,10 @@ const none = () => `<p class="empty">${T('no_match')}</p>`;
 const worksTitle = (l, all) => `<h3 class="sec">${T('works')}${l.length === all.length ? '' : ` <small>· ${count(l, all)}</small>`}</h3>`;
 // breadcrumb, title and subtitle, which render() puts in the band of the page; by: composer of a work
 const head = ({ crumb = [], title, by = '', sub = '' }) => `<div class="crumb"><a href="#/">${T('common.home')}</a>${crumb.map(c => ' › ' + c).join('')}</div><h2>${title}</h2>${by ? `<div class="by">${by}</div>` : ''}${sub ? `<div class="sub-t">${sub}</div>` : ''}`;
-// content and information column on the right (above the content on mobile); rows: [label, value], empty values are left out
-const withInfo = (body, rows) => `<div class="pg"><div class="pg-main">${body}</div>
-  <div class="pg-info"><div class="pg-box"><table class="infobox"><caption>${T('common.general_information')}</caption>${rows.filter(x => x[1]).map(([k, v]) => `<tr><th>${k}</th><td>${v}</td></tr>`).join('')}</table></div></div></div>`;
+// content and information column on the right (above the content on mobile); rows: [label, value], empty values are left out;
+// fill (short pages): the table goes down to the footer, its rows sharing the height (“fill”) or the last one taking what is left (“fill last”)
+const withInfo = (body, rows, fill = '') => `<div class="pg"><div class="pg-main">${body}</div>
+  <div class="pg-info ${fill}"><div class="pg-box"><table class="infobox"><caption>${T('common.general_information')}</caption>${rows.filter(x => x[1]).map(([k, v]) => `<tr><th>${k}</th><td>${v}</td></tr>`).join('')}</table></div></div></div>`;
 // countries of the works, from the most to the least represented (three at most)
 function origins(l) { const n = {}; l.forEach(w => { const c = C[w.composer].country; n[c] = (n[c] || 0) + 1; });
   return Object.keys(n).sort((a, b) => n[b] - n[a]).slice(0, 3).map(c => countryF(c)).join('<br>'); }
@@ -139,15 +153,15 @@ new ResizeObserver(() => { const b = $('.tiles'); if (b && +b.dataset.n !== tile
 function home() {
   if (anyFilter()) return results();
   const figs = [[DB.repertoires.length, 'repertoires'], [DB.works.length, 'works'], [DB.works.reduce((n, w) => n + w.recs.length, 0), 'recordings'], [DB.composers.length, 'composers']];
-  // about a dozen works to start with, taken from different repertoires: the first one marked “+” in the seeds
-  const all = DB.repertoires.map(s => worksOf(s).find(w => w.start)).filter(Boolean), first = all.filter((_, i) => i % Math.ceil(all.length / 12) === 0);
+  // works to start with: in each repertoire, the first one marked “+” in the seeds; every 8th repertoire, then the next ones, so that neighbours differ. Three lines of them are shown
+  const all = DB.repertoires.map(s => worksOf(s).find(w => w.start)).filter(Boolean), first = [...Array(8).keys()].flatMap(k => all.filter((_, i) => i % 8 === k));
   return { html: `<section class="hero"><div class="hero-t" id="heroT"${heroOn ? '' : ' hidden'}><h2>${T('home.tagline')}</h2><div><p>${T('intro')}</p><p class="note">${T('note')}</p></div></div>
     <div class="figs" tabindex="-1">${figs.map(([n, k]) => `<div><b>${num(n)}</b>${T('fig.' + k, { n })}</div>`).join('')}<button class="btn ic sz-xs quiet" id="heroTgl" type="button" aria-controls="heroT"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 7l8 10H4z"/></svg></button></div></section>
     <div class="tabs"><span id="homeby" role="group" aria-label="${T('sort_by')}"><button type="button" data-v="family">${T('by_family')}</button><button type="button" data-v="era">${T('by_era')}</button></span><button type="button" class="ord" id="homesort"></button></div>
     <div class="tiles" data-n="${tileCols()}">${tiles()}</div>
-    <h3>${T('start_home')}</h3>${pills(first)}` };
+    <h3>${T('start_home')}</h3>${pills(first, { fill: true })}` };
 }
-const pills = l => pillRows('pills', 'works', l.map(w => `<li>${link('work', w, esc(w.title))}<small>${esc(C[w.composer].name)}${w.cat ? ', ' + cat(w) : ''}</small></li>`));
+const pills = (l, o) => pillRows('pills', 'works', l.map(w => `<li>${link('work', w, esc(w.title))}<small>${esc(C[w.composer].name)}${w.cat ? ', ' + cat(w) : ''}</small></li>`), o);
 const composerPills = (id, l) => pillRows(id, 'composers', l.map(x => `<li>${link('composer', x)} ${compIco(x)}<small>${flagOf(x.country)} ${life(x)}</small></li>`));
 const LEN = { s: w => w.min < 30, m: w => w.min >= 30 && w.min <= 60, l: w => w.min > 60 };
 // skip: filter ignored, to count what each of its choices would give
@@ -197,7 +211,7 @@ function work(w) {
     [T('era'), sup(T('era.' + s.era))], [T('repertoire'), link('repertoire', s, sup(s.name))], [T('family'), link('family', f, sup(f.name))]];
   const vers = w.versions.map(([n, t]) => { const m = n.match(/^(.*) \((\d+)\)$/); return `<div><b>${esc(m ? m[1] : n)}</b><span>${m ? m[2] : ''}</span><em>${esc(t)}</em></div>`; }).join('');
   return { title: `${w.title}, ${c.name}`, fam: f.id, html: head({ crumb: [link('family', f, sup(f.name)), link('repertoire', s, sup(s.name))], title: esc(w.title), by: [`<b>${compLink(c)}</b>`, cat(w), yr(w.y, w.ca)].filter(Boolean).join(', ') + ' ' + startTag(w) })
-    + withInfo(`<h3 class="sec">${T('recordings')}</h3><ol class="al">${recs}</ol>${vers ? `<h3 class="sec">${T('versions')}</h3><div class="vers">${vers}</div>` : ''}<h3 class="sec">${T('nearby')}</h3>${pills(nearby(w))}`, info) };
+    + withInfo(`<h3 class="sec">${T('recordings')}</h3><ol class="al">${recs}</ol>${vers ? `<h3 class="sec">${T('versions')}</h3><div class="vers">${vers}</div>` : ''}<h3 class="sec">${T('nearby')}</h3>${pills(nearby(w))}`, info, 'fill') };
 }
 // first era and number of works of each composer: counted once, on loading
 DB.composers.forEach(c => { c.nWorks = 0; c.eraRank = ERAS.length; });
@@ -214,12 +228,13 @@ function wikiLink(c) {
   const other = l === LANG ? '' : ` <small>(${esc(new Intl.DisplayNames(LOCALE, { type: 'language' }).of(l))})</small>`;
   return `<a href="https://${l}.wikipedia.org/wiki/${encodeURIComponent(c.wiki[l].replace(/ /g, '_'))}" target="_blank" rel="noopener" hreflang="${l}" lang="${l}">${esc(c.wiki[l])}</a>${other}`;
 }
+// works to start with first, then by year: only the first five are shown (TOP.composer)
 function composer(c) {
-  const all = DB.works.filter(w => w.composer === c.id).sort((a, b) => a.y - b.y), l = all.filter(w => pass(w)), near = peers(c);
+  const all = DB.works.filter(w => w.composer === c.id).sort((a, b) => !!b.start - !!a.start || a.y - b.y), l = all.filter(w => pass(w)), near = peers(c);
   return { title: c.name, html: head({ crumb: [`<a href="#/composers">${T('composers')}</a>`, esc(c.name)], title: esc(c.name) })
-    + withInfo(`${worksTitle(l, all)}${l.length ? rows(l, { who: false }) : none()}${near.length ? `<h3 class="sec">${T('near_composers')}</h3>${composerPills('near', near)}` : ''}`,
+    + withInfo(`${worksTitle(l, all)}${l.length ? rows(l, { who: false, top: TOP.composer }) : none()}${near.length ? `<h3 class="sec">${T('near_composers')}</h3>${composerPills('near', near)}` : ''}`,
       [[T('artist.wikipedia'), wikiLink(c)], [T('common.origin'), countryF(c.country)], [T('common.composition'), compIco(c) ? `${compIco(c)} ${T('comp.' + c.comp)}` : ''], [T(c.died ? 'life' : 'birth'), c.died ? life(c) : yr(c.born, c.bca)], [T('era'), sup(T('era.' + eraOf(c)))], [T('works'), all.length],
-        [T('repertoires'), uniq(all.map(w => w.sub)).map(x => link('repertoire', S[x], sup(S[x].name))).join(' · ')]]) };
+        [T('repertoires'), uniq(all.map(w => w.sub)).map(x => link('repertoire', S[x], sup(S[x].name))).join(' · ')]], 'fill last') };
 }
 function performer(p) {
   const all = DB.works.flatMap(w => w.recs.filter(r => r.p.includes(p.id)).map(r => [w, r])), l = all.filter(([w]) => pass(w));

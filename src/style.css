@@ -835,6 +835,12 @@ sup{font-size:var(--sup-size);line-height:0}
   .tabs .ord{font-size:var(--t-sm)}
   .tabs .ord i{display:none}
 }
+/* information column of a composer or a work: the table goes down to the footer; for a composer, the last row (repertoires) takes the height left */
+@media (min-width:801px){
+  .pg-info.fill{display:flex;flex-direction:column}
+  .fill .pg-box{flex:1}
+  .fill.last tr:last-child{height:100%}
+}
 /*[/classical]*/
 /* ---------- mobile: header on two rows, filters as a drawer, tables as cards ---------- */
 @media (max-width:800px){
@@ -996,9 +1002,9 @@ sup{font-size:var(--sup-size);line-height:0}
   .ph-line{position:sticky;top:var(--header-h);z-index:var(--z-sticky)}
   /* block stuck below the header and the rule: at least the top of the screen minus the header, the band and the footer
      (--band-h, --foot-h: measured by src/app.js), more if its content requires it (never a scrollbar); its
-     rows share the height. Below the block, the column stays white */
-  .pg-info{order:0;margin:0}
-  .pg-box{position:sticky;top:calc(var(--header-h) + var(--bw-accent));min-height:calc(var(--viewport-h) - var(--header-h) - var(--band-h) - var(--foot-h));border-left:var(--bw) solid var(--line)}
+     rows share the height. Below the block, the column keeps its background down to the footer */
+  .pg-info{order:0;margin:0;background:var(--box);border-left:var(--bw) solid var(--line)}
+  .pg-box{position:sticky;top:calc(var(--header-h) + var(--bw-accent));min-height:calc(var(--viewport-h) - var(--header-h) - var(--band-h) - var(--foot-h));background:none}
   /* footer stuck to the column: its rule covers the grey line of the block and goes up to the right edge, signature centred */
   main:has(.pg)>.foot{margin-top:calc(-1 * var(--bw))}
   main:has(.pg)>.totop{margin-block:calc(-1 * (var(--c-h) + var(--s-5))) var(--s-5)}  /* footer without a margin: above it */

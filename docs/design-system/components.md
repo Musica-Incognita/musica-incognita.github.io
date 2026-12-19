@@ -306,7 +306,8 @@ Variants:
     artists; subgenre: discography, see also), from the band's rule to the footer, against the right edge, `--line`
     left rule. The block is sticky under the header and the family rule, at least as high as the screen minus the
     header, the band and the footer (`--band-h`, `--foot-h`: measured by `src/app.js`, written as `:root` tokens in the
-    `#dyn` style sheet); below it, the column stays white. Without scrolling, the footer's rule (moved up by `--bw`)
+    `#dyn` style sheet); below it, the column keeps its background down to the footer. Classical site, composer and work
+    pages (`.pg-info.fill`): the table itself goes down to the footer, its rows sharing the height; for a composer (`.last`), the last row (repertoires) takes what is left. Without scrolling, the footer's rule (moved up by `--bw`)
     covers the block's grey rule.
   - Mobile: full width, against the band's rule, above the content.
   - Table with a fixed layout (identical columns for everyone): label 40% (`--label-w`), `--s-5` margins at the edges

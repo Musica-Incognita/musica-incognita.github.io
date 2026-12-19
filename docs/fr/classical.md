@@ -26,6 +26,8 @@ d'œuvres, versions, onglets de l'accueil, liste des compositeurs) sont dans ses
 Aussi différents, à cause des données : pas de classement des albums (la liste des compositeurs en tient lieu dans l'en-tête), filtres par époque, durée et répertoire, bouton « Écouter » réduit à
 son icône dans les listes étroites. Les pages sont dans `src/classical.js`, le reste de l'application (navigation, filtres, recherche, paramètres, carte) est celui du site principal, `src/app.js`. Le fond de la carte (`world.js`), le choix de la langue (`lang.js`) et les polices, sauf Pinyon Script, sont les fichiers du site principal.
 
+Fiche d'un compositeur : les œuvres « Pour commencer » d'abord, puis par année ; à partir de 7 œuvres, seules 5 sont affichées (`TOP.composer`). « Par où commencer », en bas de l'accueil : exactement trois lignes pleines à toutes les largeurs, sans bouton (`fillPills()`).
+
 ## Captures
 
 Refaites avec celles du site principal, par `python3 scripts/make.py screenshots` (liste dans `scripts/screenshots.py`) ; en anglais, sauf la première.
