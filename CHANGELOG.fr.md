@@ -20,7 +20,7 @@ Une grosse version : le site de musique classique arrive, et en coulisses tout l
 - Classique : un deuxième enregistrement conseillé pour 62 œuvres « Pour commencer », souvent très différent du premier (instruments d'époque, version récente ou historique).
 - Classique : onze compositrices de plus, de Cozzolani (1650) à Anna Thorvaldsdottir (2022), avec douze œuvres : Leonarda, Montgeroult, Szymanowska, Emilie Mayer, Ethel Smyth, Pejačević, Tailleferre, Saariaho, Unsuk Chin. Elles sont maintenant 34.
 - Classique : la fiche d'un compositeur montre 5 œuvres avant « Afficher plus » au lieu de 10, celles « Pour commencer » d'abord. Sur l'accueil, « Par où commencer » remplit exactement trois lignes, sur mobile aussi.
-- Sur les deux sites : la colonne « Informations générales » descend jusqu'en bas de la page, sans espace vide dessous.
+- Classique : sur la fiche d'un compositeur ou d'une œuvre, la colonne « Informations générales » descend jusqu'en bas de la page, comme sur une fiche artiste du site principal.
 - Site principal : chaque sous-genre a désormais au moins 5 artistes. 46 artistes rejoignent les 21 plus petits : Métal Urbain, Ilê Aiyê, Chabuca Granda, Chiwoniso, Keiko Fuji, Rare Essence, The LOX…
 - Classement des albums : chaque album appartient maintenant à un artiste du site et figure sur sa fiche. *Saturday Night Fever*, qui y était deux fois, est 78e, sous Bee Gees ; trois compilations collectives en sortent (*The Indestructible Beat of Soweto*, *Dirty Dancing*, *Grease*).
 - Plus rapide : les pages d'accueil téléchargent 70 à 105 Ko de moins (polices), et le classement des albums s'affiche environ deux fois plus vite sur mobile.

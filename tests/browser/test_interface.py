@@ -619,6 +619,15 @@ class Interface(PageTest):
         expect(v).to_contain_text("República Democrática del Congo")
         self.assertLessEqual(v.evaluate("e => e.scrollHeight - e.clientHeight"), 0)
 
+    def test_information_column_down_to_the_footer(self):
+        # on the page of an artist, not on that of a subgenre, where it stops after its content
+        gap = "(() => { const b = s => document.querySelector(s).getBoundingClientRect().bottom; return b('.pg') - b('.pg-box'); })()"
+        for path, full in (("/artist/david-bowie/", True), ("/subgenre/glam-rock/", False)):
+            with self.subTest(path):
+                self.open(path + "?lang=fr")
+                self.page.wait_for_function("document.getElementById('dyn').textContent !== ''")
+                (self.assertLess if full else self.assertGreater)(self.js(gap), 2 if full else 20)
+
     def test_general_information_identical_between_artists(self):
         # 6 rows always present, of the same height whichever fields are known; missing: grey mention
         p = self.page

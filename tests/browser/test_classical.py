@@ -698,6 +698,13 @@ class App(Base):
         expect(p.locator(".wl > li:visible")).to_have_count(p.evaluate("DB.works.filter(w => w.composer === 'johann-sebastian-bach').length"))
         self.assertAlmostEqual(p.evaluate(bottom, ".infobox tr:last-child"), p.evaluate(bottom, ".pg-main"), delta=2)
 
+    def test_information_column_of_a_repertoire(self):
+        # it stops after its content: only a composer or a work fills the column down to the footer
+        p = self.open("/repertoire/viennese-classical-symphony/")
+        bottom = "e => document.querySelector(e).getBoundingClientRect().bottom"
+        self.assertLess(p.evaluate(bottom, ".pg-box"), p.evaluate(bottom, ".pg-main") - 20)
+        self.assertEqual(p.evaluate("getComputedStyle(document.querySelector('.pg-info')).backgroundColor"), "rgba(0, 0, 0, 0)")
+
     def test_world_map(self):
         p = self.open()
         p.click("#mapbtn")

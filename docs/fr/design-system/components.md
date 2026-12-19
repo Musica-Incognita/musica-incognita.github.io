@@ -308,7 +308,7 @@ Variantes :
     proches ; sous-genre : discographie, voir aussi), du filet du bandeau au pied de page, collée au bord
     droit, filet gauche `--line`. Le bloc est collant sous l'en-tête et le filet de famille, d'au moins la hauteur de
     l'écran moins l'en-tête, le bandeau et le pied de page (`--band-h`, `--foot-h` : mesurés par `src/app.js`, écrits
-    en tokens de `:root` dans la feuille `#dyn`) ; dessous, la colonne garde son fond jusqu'au pied de page. Site classique, fiches d'un compositeur et d'une
+    en tokens de `:root` dans la feuille `#dyn`) ; dessous, la colonne reste blanche (sous-genre, répertoire). Site classique, fiches d'un compositeur et d'une
     œuvre (`.pg-info.fill`) : le tableau lui-même descend jusqu'au pied de page, ses lignes se partagent la hauteur ; pour un compositeur (`.last`), la dernière ligne (répertoires) prend ce qui reste. Sans défilement, le filet du
     pied de page (remonté de `--bw`) recouvre le trait gris du bloc.
   - Mobile : pleine largeur, collé au filet du bandeau, au-dessus du contenu.
