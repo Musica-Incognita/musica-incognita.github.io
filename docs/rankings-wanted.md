@@ -1,6 +1,6 @@
 # Rankings: coverage and leads
 
-*English · [Français](rankings-wanted.fr.md)*
+*English · [Français](fr/rankings-wanted.md)*
 
 Working document: families and languages still poorly covered by the rankings, and lists to examine. The rules for
 choosing a list (access, source, size, weight) and the procedure for adding one are in `docs/data.md` (“Adding a
@@ -9,13 +9,12 @@ ranking”). The history of searches and additions is in git.
 ## Coverage by family
 
 Share of the displayed albums that appear in at least one ranking, by family (family = that of the artist's first
-subgenre), as of 2026-12-16 (26 rankings; aggregate ranking: 1,000 albums, 996 of them attached to an artist
+subgenre), as of 2026-12-18 (26 rankings; aggregate ranking: 1,000 albums, all attached to an artist
 page):
 
 | Family | Artists | Albums | Ranked albums | Share | In the aggregate ranking |
 |---|---|---|---|---|---|
 | Eastern Europe & Balkans | 253 | 299 | 0 | 0% | 0 |
-| Classical music | 69 | 98 | 0 | 0% | 0 |
 | Middle East, Maghreb & Asia | 332 | 377 | 5 | 1% | 0 |
 | Drum & bass | 88 | 125 | 3 | 2% | 0 |
 | French chanson & Pop | 113 | 209 | 11 | 5% | 7 |
@@ -24,19 +23,19 @@ page):
 | Blues | 97 | 150 | 21 | 14% | 7 |
 | Western & Northern Europe | 308 | 357 | 65 | 18% | 0 |
 | Bass music | 85 | 117 | 22 | 19% | 9 |
-| Modern classical, Experimental & Soundtracks | 168 | 276 | 56 | 20% | 15 |
+| Experimental & Soundtracks | 154 | 258 | 56 | 22% | 15 |
 | Metal | 376 | 581 | 141 | 24% | 19 |
 | Hard rock, Heavy metal & Grunge | 169 | 304 | 75 | 25% | 24 |
-| Latin America | 335 | 508 | 142 | 28% | 23 |
+| Latin America | 336 | 509 | 142 | 28% | 23 |
 | Electronic | 385 | 590 | 167 | 28% | 53 |
-| Jazz | 293 | 508 | 145 | 29% | 32 |
+| Jazz | 293 | 508 | 145 | 29% | 33 |
 | Soul & Funk | 204 | 370 | 106 | 29% | 60 |
 | Reggae & Caribbean | 146 | 205 | 64 | 31% | 10 |
-| Pop | 399 | 693 | 224 | 32% | 127 |
-| Hip-Hop, Rap, R&B | 572 | 871 | 292 | 34% | 146 |
-| Punk | 341 | 520 | 200 | 38% | 106 |
+| Pop | 400 | 694 | 224 | 32% | 127 |
+| Hip-Hop, Rap, R&B | 573 | 873 | 292 | 34% | 147 |
+| Punk | 341 | 520 | 200 | 38% | 107 |
 | Rock | 491 | 985 | 426 | 43% | 260 |
-| Country & Folk | 312 | 507 | 223 | 44% | 90 |
+| Country & Folk | 312 | 507 | 223 | 44% | 91 |
 
 To compute this table again: read `data/db.json` (after `build.py`), count by family the albums that have a
 `c` field (rankings), and the albums of `charts.albums` by their artist's family.
@@ -56,9 +55,6 @@ To compute this table again: read `data/db.json` (after `build.py`), count by fa
 - **French chanson & Pop**: nothing verified. Leads: Télérama archives, special issues of Rolling Stone France,
   Le Devoir and La Presse (Quebec). The list “Les Inrocks 100 Greatest French Albums (2017)” exists only on
   BestEverAlbums, created by a user.
-- **Classical music**: no acceptable list found (2026-12-12). Magazines rank recordings (a work by a performer), whereas
-  our artist pages are the composers', with albums dated by composition: only a list of **works** ranked by critics (at
-  least 50) would do. See “Rejected”.
 - **Latin America**: Ara (Catalonia), *Los 600 mejores discos latinoamericanos* (1920-2022, readable): check
   that it is a numbered ranking and not a selection by decade.
 - **Drum & bass**: no album list from a recognised publication found (only lists of tracks or by users).

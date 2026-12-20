@@ -2,10 +2,12 @@
 
 # FAMILY Reggae & Caraïbes
 
-## Mento | mento | 1957-2010 | Le folk jamaïcain d'avant le ska : banjo, guitare, rhumba box et paroles grivoises.
+## Mento | mento | 1954-2010 | Le folk jamaïcain d'avant le ska : banjo, guitare, rhumba box et paroles grivoises.
 Lord Flea | JM | | Swingin' Calypsos (1957)
 Stanley Beckford | JM | | Stanley Beckford Plays Mento (2002)
 The Jolly Boys | JM | m | Great Expectation (2010)
+Louise Bennett | JM | f | Jamaican Folk Songs (1954)
+Gilzene & The Blue Light Mento Band | JM | | Sweet Sweet Jamaica (2009) > The Jolly Boys
 
 ## Calypso & soca | calypso-soca | 1950-2025 | Les sons de Trinidad : calypso satirique, puis soca de carnaval.
 Mighty Sparrow | GD | | Sparrow Calypso Carnival (1958)
@@ -168,8 +170,10 @@ Boukman Eksperyans | HT | fx | Vodou Adjae (1991)
 Kalash | FR | | Kaos (2017)
 Exile One | DM | m | Beaucoup D'Gaz A Bo (1975)
 
-## Mizik rasin & musiques haïtiennes | mizik-rasin-haitian-music | 1991-2016 | Le vaudou haïtien électrifié : tambours rara, chants rituels et rock, porté par la contestation politique.
+## Mizik rasin & musiques haïtiennes | mizik-rasin-haitian-music | 1977-2018 | Le vaudou haïtien électrifié : tambours rara, chants rituels et rock, porté par la contestation politique.
 @Boukman Eksperyans
 Boukan Ginen | HT | fx | Jou a rive (1993)
 RAM | HT | fx | Aïbobo (1993)
 Lakou Mizik | HT | | Wa Di Yo (2016)
+Toto Bissainthe | HT | f | Chante Haïti (1977)
+Moonlight Benjamin | HT | f | Siltane (2018)

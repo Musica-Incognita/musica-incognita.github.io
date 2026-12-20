@@ -1,6 +1,6 @@
 # The data behind Musica Incognita
 
-*English · [Français](data.fr.md)*
+*English · [Français](fr/data.md)*
 
 Maintenance manual for the database: where the data comes from, how to write it, how to check it. For the interface,
 see [design-system/](design-system/); for using the site, the [README](../README.md).
@@ -54,9 +54,9 @@ MusicBrainz ──────┴─ enrich.py ─→ data/cache/*.json, raw/*.j
   title; an EP only ranks equally if the seed says so (`EP`), and for an album in the seed, a single or an EP more than a year away from its year is rejected (title track, reissue). Remixes and other versions
   (“remix”, “remodel”, “edit”, “version”…) are rejected unless the seed names them. An unmatched album is listed in
   `verification-report.tsv` (`ALBUM?`).
-- Variables: `MB_GAP` (seconds between two MusicBrainz requests, 1.6 by default); `MB_SCOPE=tout` to check every
+- Variables: `MB_GAP` (seconds between two MusicBrainz requests, 1.6 by default); `MB_SCOPE=all` to check every
   discography. By default, only the niche scenes (`RISKY_SUBS` in `enrich.py`) are checked.
-  `MB_SCOPE=tout` takes several hours of requests: run it only on purpose.
+  `MB_SCOPE=all` takes several hours of requests: run it only on purpose.
 - The ranking pages downloaded by `charts.py` (`data/cache/raw/charts/`) stay out of the repository: they are copies of
   third-party sites, downloaded again if needed.
 - `data/db.json` (full database) is generated and stays out of the repository; the page receives a compact version of it (`assets/db.js`).
@@ -85,8 +85,8 @@ RateYourMusic could not be used: the site blocks all automated access (do not tr
 
 ## Seed format
 
-One file per family, `data/seeds/NN_<family>.txt` (`01_rock.txt` … `23_classical-music.txt`, named after the id), in the order of the
-families; `00_familles.txt` sets that order (place on the home page, colour) and each family's English id. Files are read in alphabetical order.
+One file per family, `data/seeds/NN_<family>.txt` (`01_rock.txt` … `22_experimental-soundtracks.txt`, named after the id), in the order of the
+families; `00_families.txt` sets that order (place on the home page, colour) and each family's English id. Files are read in alphabetical order.
 The order of the `##` blocks in a file is the order of the family's subgenres on the site (by lineage and by period; on the home page cards, by number of artists); the
 order of the lines in a block is the order of its artists (definitions and `@` references mixed). The seeds are written in
 French. Example:
@@ -104,7 +104,7 @@ LTJ Bukem
 
 | Line | Meaning |
 |---|---|
-| `# FAMILY Name \| id` | Declares a family and its English id (address `/family/<id>/`, colour, preview image), in `00_familles.txt` |
+| `# FAMILY Name \| id` | Declares a family and its English id (address `/family/<id>/`, colour, preview image), in `00_families.txt` |
 | `# FAMILY Name` | Opens a family already declared (or creates it, with an id derived from the name) |
 | `## Name \| id \| period \| description` | Opens a subgenre. The id, in English (slug of the English name), makes the address `/subgenre/<id>/` and the translation key; period and description may be left empty. A `## Name` already defined in the same family adds to the existing subgenre |
 | `Artist \| country \| composition \| albums > related` | Defines an artist in the current subgenre |
@@ -176,6 +176,9 @@ them.
 - **29 artists at most per subgenre** (the user's rule, since version 3.4.0): a ceiling, not a target. A subgenre that reaches 30 artists is either reduced to its major artists (by limiting what is taken from
   a ranking or a list: `keep_top`, `keep_albums`), or split (by period, by scene, by style). The limit is `SUB_LIMIT` in
   `build.py`; `check.py` fails if a subgenre reaches it. An artist cited with `@` counts in each of their subgenres.
+- **At least 5 artists per subgenre** (the user's rule, since version 4.0.0; `SUB_MIN` in `build.py`, checked by `check.py`): a
+  subgenre that falls below finds artists who really belong to the scene, or joins a neighbouring subgenre. Never an
+  artist added only to make up the number.
 - **49 subgenres at most per family** (the user's rule, since version 3.5.0; `FAM_LIMIT` in `build.py`, checked by `check.py`): a
   family that reaches 50 gives subgenres to a neighbouring family, preferably a smaller one where some of their artists already are, or is split.
 - **Adding or removing an artist**: five questions, on the database as it is that day. When in doubt: do not add, and
@@ -203,7 +206,7 @@ The seeds were first written in waves of additions, one file per wave; they have
 - **Grammys**: winner of Album of the Year, or at least two best-album Grammys, or two Album of the Year nominations.
 - **Countries**: one artist (the best known internationally) for every country missing from the database.
 - **Missing scenes**: a pass over metal, European music, rap outside France and the United States, then every family; scenes spotted in RateYourMusic's classification (consulted by hand: the site blocks automated access).
-- **Classical music**: from medieval music to 20th-century modernism.
+- **Classical music**: from medieval music to 20th-century modernism (moved to the classical site in version 4.0.0).
 - **National rankings (2026-12)**: artists missing from the database, found in album rankings published in German, Spanish, Portuguese, Japanese, Korean, Italian and Russian, to reduce the bias of English- and French-language sources. Sources: Rolling Stone Deutschland (Die 50 besten deutschen Alben, 2010), Rolling Stone Argentina (Los 100 mejores discos del rock nacional, 2013), El País (Los 50 mejores discos españoles del último medio siglo, 2025, top 10), Rolling Stone Brasil (Os 100 maiores discos da música brasileira, 2007), Rolling Stone Japan (100 Greatest Japanese Rock Albums, 2007), Kyunghyang Shinmun & Gaseum Network (한국대중음악 100대 명반, 2007), Rolling Stone Italia (I 100 dischi italiani più belli di sempre, 2012), Afisha Daily (100 лучших постсоветских альбомов, 2022). Albums: those of the rankings.
 - **National rankings, second series (2026-12)**: artists missing from the database, found in album rankings in Chinese, Indonesian, Spanish, Arabic, Turkish, Polish, Persian, Thai, Vietnamese, Swedish, Norwegian, Dutch, Flemish, Greek, Ukrainian, Danish, Hindi, Czech, Hungarian and Romanian. Sources: 台灣流行音樂200最佳專輯 (1975-1992, Taiwan), Rolling Stone Indonesia (150 Album Indonesia Terbaik, 2007), Rolling Stone Chile (Los 50 mejores discos chilenos, 2008), Nación Rock (51 mejores discos de rock chileno, 2016), Rolling Stone en Español (50 grandes álbumes colombianos del siglo XXI), Hürriyet Kelebek (Türkiye'nin en iyi 100 albümü), Telex (A 100 legfontosabb magyar lemez, 2026) and HVG (Minden idők legjobb magyar lemezei, 2014), Lust for Life (Holland Troef, 2018), Espreso (30 альбомів України, 2021), Mr & Mrs 55 (Top 30 classic Bollywood soundtracks) and Film Companion (albums of the 2010s); where no national critics' ranking was accessible (Sweden, Norway, Denmark, Belgium, Poland, Czech Republic, Romania, Greece, Mexico, Spain, Egypt, Lebanon, Morocco, Tunisia, Syria, Iraq, Iran, India, Thailand, Vietnam): BestEverAlbums country rankings, completed by an editorial selection of the major artists of those scenes. Albums: those of the rankings when they give one.
 - **Female and non-binary artists (2026-12)**: artists missing from the database, found in rankings devoted to women and to queer, trans and non-binary artists. Sources: DigitalDreamDoor (200 Best Albums by Female Artists, 2025), The FADER (150 More Great Albums Made by Women, 2017), Autostraddle (50 best albums of the 2010s by queer and trans musicians), WhatCulture (10 transgender and non-binary musicians), Stacker (50 best albums by LGBTQ musicians), LatFem and Ruidosa (encuesta de discos de artistas latinoamericanas, 2021), Billboard (50 Best Female Latin Pop Artists of All Time, 2025). No French-language critics' ranking was found. NPR (Turning the Tables) and Rolling Stone (Women Who Rock) refuse automated access: not consulted. Albums: those of the rankings when they give one.
@@ -218,10 +221,12 @@ The seeds were first written in waves of additions, one file per wave; they have
 - **Hard rock & Heavy metal, a family of its own (2026-12-15)**: what descends directly from 1970s hard rock (hard rock, heavy metal, glam, power, shred, doom, stoner). Thrash and everything that comes from it, sludge, death-doom and the hybrids (nu metal, metalcore, progressive…) stay in Metal, which keeps its name: “extreme metal” would be wrong for a third of it.
 - **Hip-Hop, Rap, R&B, a single family (2026-12-15)**: no boundary to draw between hip-hop and rap, nor by period or country. Order of its subgenres: American hip-hop, French-language rap, rap from other countries, then R&B from new jack swing on. Neo-soul and everything before it stay in Soul & Funk.
 - **Splits for 3.5.0 (2026-12-16)**: 35 catch-all subgenres, most of them “pop & rock of <country>”, become 95 scenes, by period and by style (Norway: “Norwegian-language rock” and “Norwegian indie & alternative”); some scenes cross borders (visa in Sweden and Norway, kleinkunst in the Netherlands and Flanders, rap from Eastern Europe). Artists better placed elsewhere moved: Jaga Jazzist to “Downtempo & nu jazz”, Radka Toneff and Supersilent to “European jazz & ECM”, Zeki Müren to Persian & Ottoman art music, Shonen Knife to “Japanese punk”. 12 artists cited by no ranking removed, mostly solo careers of musicians represented by their band; Jean-Louis Aubert kept at the user's request.
+- **At least 5 artists per subgenre (2026-12-19)**: 46 artists added to the 21 subgenres that had 3 or 4, at the user's request: founders missing until then (Métal Urbain, Ilê Aiyê, Narciso Martínez, Louise Bennett), women (Chabuca Granda, Luzmila Carpio, Toto Bissainthe, Chiwoniso, Keiko Fuji), other countries (Denmark and Finland for neofolk, Italy for electro swing). Albums and years checked on MusicBrainz; *Para la gente* (Little Joe y la Familia, 1972), missing there, was checked on the web.
 - **Western & Northern Europe, Eastern Europe & Balkans, Asian pop (2026-12-16)**: European music, 61 subgenres after the splits, is cut in two; Greece goes with the Balkans, klezmer with Eastern Europe. Asian pop gathers the pop, rock and indie of East and South-East Asia (K-pop, J-pop, Mandopop, V-pop…), taken out of Pop; traditional music and older song (enka, dangdut, luk thung) stay in Middle East, Maghreb & Asia.
 - **Small scenes completed (2026-12-16)**: 126 artists added to 31 subgenres, most of them born from the splits, to bring them towards ten artists (Swedish progg from 3 to 10, Japanese folk from 3 to 11, ex-Yugoslav rock & pop from 5 to 12); chosen for their role in the scene, not from a ranking. Identity, albums and years checked on MusicBrainz; titles in other scripts are romanised and often not matched there. The Matadors (Czechoslovakia) and Liberato, not found on MusicBrainz, were not added.
 - **Rock relieved of seven subgenres (2026-12-16)**: grunge and post-grunge, heirs to 1970s hard rock as much as to punk, join “Hard rock, Heavy metal & Grunge” (formerly “Hard rock & Heavy metal”); new wave goes to Punk after post-punk, industrial rock to Metal, Celtic rock to Country & Folk, piano rock and 1990s women singer-songwriters to Pop, where the other singer-songwriters already were. Jazz-rock, 60s garage rock, power pop, funk rock and zeuhl stay in Rock. Splitting Rock in two (alternative and indie apart) was considered and not retained.
 - **Electronic and Hip-Hop, Rap, R&B relieved of six subgenres (2026-12-16)**: wonky & glitch hop goes to Bass music, Balkan electronic to Eastern Europe & Balkans, dark ambient and plunderphonics to Modern classical, Experimental & Soundtracks, hi-NRG to Soul & Funk after disco, eurobeat to Pop. R&B and national rap scenes stay with rap. Twee pop & C86 stays in Pop, at the user's request.
+- **No more classical music on the main site (2026-12-18)**: it has its own site, under `/classical/`. Criterion: a work written by someone, then played or recorded by others, goes to the classical site; music whose album is the work (tape, drones, player piano, the author's own records) stays here. The “Classical music” family and the “Sacred music & polyphony” subgenre are removed, “Modern classical, Experimental & Soundtracks” becomes “Experimental & Soundtracks” (`experimental-soundtracks`). John Cage, Arvo Pärt, John Adams, Simeon ten Holt, Caroline Shaw, Fazıl Say and Berta Rojas move to the classical site. Minimalism stays, with the artists cited by the rankings (Reich, Riley, Glass, La Monte Young…), who are on both sites. The monks of Silos go to “New age”; Tommy Cash and Luis Alberto del Paraná y Los Paraguayos keep a place for Estonia and Paraguay, which only Arvo Pärt and Berta Rojas represented.
 - **Family names**: when a name brings several styles together, each one takes a capital letter, in every language (“Country & Folk”, “Hard rock, Heavy metal & Grunge”); “Drum & bass” is a single style. Subgenre names keep a capital on the first word only.
 - **Long national lists (2026-12-14)**: the site aims for about ten artists per subgenre, not for completeness. For Rolling Stone Indonesia (150 albums), only artists ranked 20th or better, or cited for at least 2 albums, must have a page (`keep_top`, `keep_albums`): 85 artists removed from “Indonesian pop & rock”, 25 kept. The other entries only count for an artist of that country (`country`) who already has a page: a namesake does not receive their albums (`major_entries()` in `build.py`).
 - **Pop by decade (2026-12-14)**: “Pop 2000-2025” (68 artists) split into 90s, 2000s, 2010s and 2020s pop. An artist gets a single decade, that of the featured album; only major pop artists get several, with a different album each time (`@Artist : Album`). “90s pop” draws on artists already present in other subgenres. 13 minor solo careers of band members removed.
@@ -260,7 +265,7 @@ The seeds were first written in waves of additions, one file per wave; they have
   An artist with at least 2 ranked albums shows them (up to 5, `MAX_ALBUMS`); with 3 or more ranked albums, only those are
   kept, plus those named by `albums_kept` in `data/overrides.json`. Ranked albums come first.
   Albums in the aggregate ranking are always shown, even beyond 5 (up to 9 for Bob Dylan since the ranking grew to 1,000 albums): every
-  line of the ranking leads to an artist page that cites the album, and the ranking's album filters rely on that page.
+  line of the ranking leads to an artist page that cites the album, and the page builds the ranking from those albums.
 - **Related artists**: first the artist's band (or, for a band, its members who have a page), then the other members of
   that band (`band_links()`, from `data/cache/members.json`; all kept, and at least 3 other related artists after them), then their family (`family_links()`, from
   `data/cache/family.json`: parents, children, siblings, cousins…), their spouses (marriage, even ended; not partners), then editorial links (`> related`),
@@ -284,6 +289,9 @@ then the best positions; a perfect tie = joint place. Albums with a lower weight
 average. The ranking stops at 1,000 albums (`AGG_MAX`), or at the last full hundred if there are fewer; the page shows it
 by hundreds. The best-sellers list counts as an all-genre ranking. Filters apply to the ranking.
 
+Every album of the ranking belongs to an artist of the database and is on their page. A compilation by various artists (*Dirty Dancing*,
+*Grease*…) is left out, unless `album_artist` (`data/chart-fixes.json`) gives it to the artist it is known for (*Saturday Night Fever*: Bee Gees).
+
 This calculation is documented here only: the ranking page shows neither score nor explanation, by editorial choice.
 
 An album cited by a single genre or national list (weight 0.5) does not make it into the 1,000 albums: the albums of a
@@ -298,11 +306,11 @@ In `data/reports/`, versioned so that changes can be followed from one update to
 | File | Written by | Content | Expected |
 |---|---|---|---|
 | `build-warnings.txt` | `build.py` | Years that differ from MusicBrainz, unknown references, duplicates, missing translations | To be read again after every change to the seeds |
-| `charts-artistes-absents.tsv` | `build.py` | Ranking credits that no artist page covers | Empty, apart from compilations |
+| `charts-missing-artists.tsv` | `build.py` | Ranking credits that no artist page covers | Empty, apart from compilations |
 | `verification-report.tsv` | `enrich.py` | Albums not found, country or gender that differ according to MusicBrainz | To be examined case by case |
 
-`check.py` (even with `--static`, so on every deployment) also rejects: a ranking album missing from its artist page, an
-artist without an album, a subgenre of 30 artists or more, a family of 50 subgenres or more, a ranking credit without an artist page (apart from
+`check.py` (even with `--static`, so on every deployment) also rejects: a ranking album without an artist, listed twice or missing from its artist page, an
+artist without an album, a subgenre of 30 artists or more or of fewer than 5, a family of 50 subgenres or more, a ranking credit without an artist page (apart from
 compilations), a missing English translation of a country or ranking. `python3 scripts/make.py check` also checks the interface and the built site (tokens, files, one
 page per address, rendering compared with the last commit).
 
@@ -319,7 +327,7 @@ page per address, rendering compared with the last commit).
 **Removing an artist**
 
 1. Ask the same five questions. Never remove an artist cited by an all-genre or genre ranking (`c` field of their albums
-   in `data/db.json`): `charts-artistes-absents.tsv` must stay empty. Exception: a long national list limited by
+   in `data/db.json`): `charts-missing-artists.tsv` must stay empty. Exception: a long national list limited by
    `keep_top`, `keep_albums` and `country` in `data/chart-lists.json`.
 2. Delete their line in the seeds. If they are cited elsewhere with `@Artist`, move the full definition there instead; also
    delete their name after the `>` of other artists.
@@ -360,7 +368,7 @@ Criteria (decided by the user, 2026-12-10):
 - **Size**: at least about 50 albums.
 - **Weight**: 1 for an all-genre list, 0.5 for a genre or national list.
 - **No duplicates**: a newer version of the same list replaces the old one.
-- The artists it cites that are missing from the database are added to the seeds: `charts-artistes-absents.tsv` stays
+- The artists it cites that are missing from the database are added to the seeds: `charts-missing-artists.tsv` stays
   empty (apart from compilations). Long national list: major artists only (`country`, `keep_top`, `keep_albums`).
 
 1. In `charts.py`: a parser that returns `{rank: (artist, album, year)}`, added to `lists` in `main()`. A list in a Wikipedia table is read with `wp_table()` (language, page, columns).
@@ -368,4 +376,4 @@ Criteria (decided by the user, 2026-12-10):
    artist credited differently from the database (“Zucchero Fornaciari”) goes into `artist_aliases` in
    `data/chart-fixes.json`.
 3. The English name in `data/i18n/en.json` (`charts`) if needed.
-4. `python3 scripts/make.py data`, then read `charts-artistes-absents.tsv`.
+4. `python3 scripts/make.py data`, then read `charts-missing-artists.tsv`.

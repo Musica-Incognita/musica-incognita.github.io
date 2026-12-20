@@ -42,6 +42,9 @@ Ana Gabriel | MX | f | Quién como tú (1989); Evidencias (1990)
 Lydia Mendoza | US | f | Mal hombre (1997, compil)
 Flaco Jiménez | US | | Ay te dejo en San Antonio (1986)
 Texas Tornados | US | m | Texas Tornados (1990)
+Narciso Martínez | US | | Father of the Texas-Mexican Conjunto (1993, compil) > Flaco Jiménez, Lydia Mendoza
+Little Joe y la Familia | US | m | Para la gente (1972)
+La Mafia | US | m | Estás tocando fuego (1991) > Selena
 
 ## Musique cubaine (son, mambo, timba) | cuban-music-son-mambo-timba | 1930-2025 | Son montuno, boléro, mambo et la renaissance Buena Vista.
 Buena Vista Social Club | CU | fx | Buena Vista Social Club (1997)
@@ -128,6 +131,9 @@ Rigo Tovar | MX | m | Rigo es amor (1977)
 @Los Kjarkas
 Nicomedes Santa Cruz | PE | m | Cumanana (1964)
 Los Jaivas | CL | fx | Alturas de Machu Picchu (1981)
+Chabuca Granda | PE | f | Tarimba negra (1978) > Susana Baca
+Luzmila Carpio | BO | f | Yuyay Jap'ina Tapes (2014, compil)
+Perú Negro | PE | fx | Sangre de un don (2000)
 
 ## Nueva canción & folk latino | nueva-cancion-latin-folk | 1955-2000 | Chant politique et poésie andine : Violeta Parra, Víctor Jara, Mercedes Sosa.
 Mercedes Sosa | AR | f | Mujeres argentinas (1969); Homenaje a Violeta Parra (1971); Cantora 1 (2009)
@@ -152,6 +158,7 @@ Carlos Varela | CU | | Monedas al aire (1993)
 Quilapayún | CL | m | Cantata Santa María de Iquique (1970)
 Leo Quinteros | CL | m | Los accidentes del futuro (2007)
 Mauricio Redolés | CL | m | ¿Quién mató a Gaete? (1996)
+Luis Alberto del Paraná y Los Paraguayos | PY | m | Los Paraguayos Extraordinaire (1967)
 
 ## Candombe & musique uruguayenne | candombe-uruguayan-music | 1968-1985 | Les tambours afro-uruguayens de Montevideo et le rock et la chanson qui s'en sont nourris.
 Los Shakers | UY | m | La conferencia secreta del Toto's Bar (1968)
@@ -165,6 +172,8 @@ Pixinguinha | BR | | 100 Anos (1997, compil)
 Waldir Azevedo | BR | | Super 3 (2009, compil)
 Jacob do Bandolim | BR | | Vibrações (1967)
 Hamilton de Holanda | BR | | Brasilianos (2006)
+Altamiro Carrilho | BR | | Antologia do Chorinho (1975)
+Raphael Rabello | BR | | Todos os tons (1992); Raphael Rabello & Dino 7 Cordas (1991)
 
 ## Samba | samba | 1930-2025 | Le cœur rythmique du Brésil : écoles de samba, partido alto, roda.
 Cartola | BR | | Cartola (1974); Cartola (II) (1976); Verde que te quero rosa (1977)
@@ -258,17 +267,22 @@ Chico Science & Nação Zumbi | BR | m | Da Lama ao Caos (1994)
 Mestre Ambrósio | BR | m | Mestre Ambrósio (1996)
 Mundo Livre S/A | BR | m | Samba Esquema Noise (1994); Carnaval na Obra (1998)
 
-## Axé & samba-reggae | axe-samba-reggae | 1987-1999 | Le carnaval de Salvador de Bahia : blocos afro, tambours géants et pop de trios elétricos.
+## Axé & samba-reggae | axe-samba-reggae | 1984-1999 | Le carnaval de Salvador de Bahia : blocos afro, tambours géants et pop de trios elétricos.
 Olodum | BR | | Egito Madagascar (1987)
 Daniela Mercury | BR | f | O Canto da Cidade (1992)
 Timbalada | BR | fx | Timbalada (1993)
 Ivete Sangalo | BR | f | Ivete Sangalo (1999)
+Ilê Aiyê | BR | | Canto Negro (1984) > Olodum
+Luiz Caldas | BR | | Magia (1985)
+Margareth Menezes | BR | f | Kindala (1991); Elegibo (1990)
 
-## Sertanejo | sertanejo | 1991-2017 | La country brésilienne : duos de frères, guitares à dix cordes, romances, devenue la musique la plus écoutée du pays.
+## Sertanejo | sertanejo | 1989-2017 | La country brésilienne : duos de frères, guitares à dix cordes, romances, devenue la musique la plus écoutée du pays.
 Zezé Di Camargo & Luciano | BR | m | Zezé Di Camargo & Luciano (1991)
 Michel Teló | BR | | Na Balada (2011)
 Gusttavo Lima | BR | | Buteco do Gusttavo Lima (2015)
 Marília Mendonça | BR | f | Realidade (2017)
+Chitãozinho & Xororó | BR | m | Os meninos do Brasil (1989); Cowboy do asfalto (1990)
+Leandro & Leonardo | BR | m | Volume 4 (1990) > Zezé Di Camargo & Luciano
 
 ## Funk carioca & pop brésilienne actuelle | funk-carioca | 2000-2025 | Baile funk des favelas de Rio, tamborzão et pop brésilienne globale.
 Anitta | BR | f | Funk Generation (2024); Kisses (2019)

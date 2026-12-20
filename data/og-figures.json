@@ -1,9 +1,9 @@
 {
 "site": {
-"subgenres": 572,
-"artists": 6036,
-"albums": 9323,
-"countries": 184
+"subgenres": 563,
+"artists": 6008,
+"albums": 9269,
+"countries": 189
 },
 "families": {
 "rock": {
@@ -150,7 +150,7 @@
 "midwest-emo",
 "screamo-skramz"
 ],
-"artists": 348
+"artists": 350
 },
 "electronic": {
 "subs": [
@@ -196,7 +196,7 @@
 "edm-electro-house",
 "deconstructed-club"
 ],
-"artists": 395
+"artists": 399
 },
 "drum-bass": {
 "subs": [
@@ -211,7 +211,7 @@
 "jump-up",
 "halftime-minimal-dnb"
 ],
-"artists": 92
+"artists": 94
 },
 "bass-music": {
 "subs": [
@@ -277,7 +277,7 @@
 "2000s-rnb",
 "alternative-rnb"
 ],
-"artists": 582
+"artists": 589
 },
 "soul-funk": {
 "subs": [
@@ -304,7 +304,7 @@
 "neo-soul",
 "soul-revival"
 ],
-"artists": 209
+"artists": 211
 },
 "jazz": {
 "subs": [
@@ -338,7 +338,7 @@
 "contemporary-american-jazz",
 "new-uk-jazz-scene"
 ],
-"artists": 300
+"artists": 305
 },
 "blues": {
 "subs": [
@@ -355,7 +355,7 @@
 "blues-rock",
 "soul-blues"
 ],
-"artists": 99
+"artists": 101
 },
 "country-folk": {
 "subs": [
@@ -387,7 +387,7 @@
 "indie-folk",
 "chamber-folk"
 ],
-"artists": 321
+"artists": 323
 },
 "pop": {
 "subs": [
@@ -426,7 +426,7 @@
 "hyperpop-pc-music",
 "latin-pop"
 ],
-"artists": 433
+"artists": 434
 },
 "asian-pop": {
 "subs": [
@@ -492,7 +492,7 @@
 "kompa-zouk",
 "mizik-rasin-haitian-music"
 ],
-"artists": 146
+"artists": 150
 },
 "latin-america": {
 "subs": [
@@ -528,7 +528,7 @@
 "flamenco-nuevo-flamenco",
 "reggaeton-urbano-latino"
 ],
-"artists": 342
+"artists": 356
 },
 "africa": {
 "subs": [
@@ -549,7 +549,7 @@
 "kwaito-gqom-afro-house",
 "amapiano"
 ],
-"artists": 160
+"artists": 163
 },
 "middle-east-maghreb-asia": {
 "subs": [
@@ -586,7 +586,7 @@
 "vietnamese-song-tan-nhac",
 "hawaii-indigenous-oceania"
 ],
-"artists": 333
+"artists": 340
 },
 "western-northern-europe": {
 "subs": [
@@ -660,7 +660,7 @@
 ],
 "artists": 255
 },
-"modern-classical-experimental": {
+"experimental-soundtracks": {
 "subs": [
 "electronic-pioneers",
 "plunderphonics-sound-collage",
@@ -673,25 +673,11 @@
 "industrial-music",
 "noise-power-electronics",
 "glitch-microsound",
-"sacred-music-polyphony",
 "exotica-space-age-pop",
 "film-music",
 "video-game-music"
 ],
-"artists": 181
-},
-"classical-music": {
-"subs": [
-"medieval-renaissance-music",
-"baroque",
-"classical-period",
-"romanticism",
-"opera",
-"impressionism-french-music",
-"20th-century-modernism",
-"great-performers-recordings"
-],
-"artists": 69
+"artists": 167
 }
 }
 }

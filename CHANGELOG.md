@@ -5,6 +5,31 @@
 Changes to Musica Incognita, version by version. The x.y number comes from the latest git tag `vX.Y.0`; the third
 number counts the commits published since that tag (see the site's settings).
 
+## 4.0.0 (2026-12-20)
+
+A big version: the classical music site arrives, and under the hood all the code is reorganised and moved to English.
+
+- The classical music site joins Musica Incognita, under `/classical/`: composers, works and recommended recordings, by ensemble and period. One version number for both sites.
+- The main site no longer has a “Classical music” family: its composers, performers and their works are on the classical site, with those of “Sacred music & polyphony” and a few contemporaries (Cage, Pärt, Adams…). “Modern classical, Experimental & Soundtracks” becomes “Experimental & Soundtracks” and changes address. 22 families instead of 23.
+- Classical: an unknown address no longer gives a blank page, living women composers get the feminine form in French and Spanish, approximate years are marked in link previews, and going back restores a filtered search as it was.
+- On both sites: Qobuz joins the listening services.
+- On both sites: the “Listen” menu always opens next to the album clicked, and the last language chosen wins on a slow connection.
+- The last tile of the home page is a big button to the other site, with its name and figures; the same link is in the settings, on every page. A short screen marks the change: the logo flips to show the other site's, and the background goes from one site's colour to the other's.
+- Main site: no more pure white or black. The light background is a very pale grey (`#eeeeee`), and the other light-mode colours are slightly darker to stay as readable.
+- Search, on both sites: “altin gun” finds Altın Gün, “lindstrom” finds Lindstrøm (letters ı, ø, ł, đ, ð).
+- Classical: 22 more repertoires (Russian opera, English polyphony, Gluck's reform, American orchestra, Romantic cello concerto…), 92 in all, more than 600 works and 276 composers.
+- Classical: a second recommended recording for 62 works that are good to start with, often very different from the first (period instruments, a recent version or a historic one).
+- Classical: eleven more women composers, from Cozzolani (1650) to Anna Thorvaldsdottir (2022), with twelve works: Leonarda, Montgeroult, Szymanowska, Emilie Mayer, Ethel Smyth, Pejačević, Tailleferre, Saariaho, Unsuk Chin. They are now 34.
+- Classical: a composer's page shows 5 works before “Show more” instead of 10, those to start with first. On the home page, “Where to start” fills exactly three lines, on mobile too.
+- Classical: on the page of a composer or a work, the “General information” column goes down to the bottom of the page, as on an artist's page of the main site.
+- Main site: every subgenre now has at least 5 artists. 46 artists join the 21 smallest ones: Métal Urbain, Ilê Aiyê, Chabuca Granda, Chiwoniso, Keiko Fuji, Rare Essence, The LOX…
+- Album ranking: every album now belongs to an artist of the site and is on their page. *Saturday Night Fever*, which was there twice, is 78th, under the Bee Gees; three compilations by various artists leave (*The Indestructible Beat of Soweto*, *Dirty Dancing*, *Grease*).
+- Albums that a ranking spells differently are no longer listed twice on their artist's page (*DS2* and *Dirty Sprite 2*, *F♯ A♯ ∞* and *F# A# Infinity*, *Super æ*, *Eli and the Thirteenth Confession*…).
+- Six new countries, 189 in all, with one artist each: Liberia (Kapingbdi), New Caledonia (Gurejele), North Korea (Pochonbo Electronic Ensemble), Oman (Salah Al Zadjali), Tajikistan (The Academy of Maqâm) and Vanuatu (Vanessa Quai).
+- World map: countries without an artist are shown under their name, no longer under their code (“FM”); Somaliland and Northern Cyprus, grey areas without a name, are shown with Somalia and Cyprus. On very narrow phones (320 px), the pages no longer scroll sideways.
+- Faster: the home pages download 70 to 105 KB less (fonts), and the album ranking is displayed about twice as fast on mobile.
+- Technical, with no effect on the sites: both share one template, one style sheet and one application; files, code, comments, tests and script messages are all in English. The documentation stays in both languages, the French one now in `docs/fr/`. To check every album with MusicBrainz, `MB_SCOPE=tout` becomes `MB_SCOPE=all`.
+
 ## 3.5.x (published continuously since 2026-12-16)
 
 - Home page: each family has its icon in the title of its card (guitar, metal horns, boombox, saxophone, disco ball, djembe…).

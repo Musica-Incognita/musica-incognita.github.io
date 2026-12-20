@@ -11,9 +11,13 @@ blackgaze…), the essential artists; for each artist, **the albums to start wit
 neighbouring scenes**.
 
 It is neither a player nor an exhaustive catalogue: it is a selection to browse, broad rather than deep (many subgenres and countries, usually 10 to 15 artists in each, never more than 29), with a “Listen” search link for every
-album (Tidal, Spotify, YouTube Music, Apple Music, Amazon Music or Deezer, chosen once and remembered, changeable in the settings).
-About 6,000 artists, 572 subgenres in 23 families, 184 countries; the interface is in English (by default), Spanish and
+album (Tidal, Spotify, YouTube Music, Apple Music, Amazon Music, Deezer or Qobuz, chosen once and remembered, changeable in the settings).
+About 6,000 artists, 563 subgenres in 22 families, 189 countries; the interface is in English (by default), Spanish and
 French.
+
+**Classical music** has its own site, on the same model, at **https://musica-incognita.github.io/classical/**: 92 repertoires by ensemble and
+period, 613 works with the recordings to start with, 276 composers. A button at the end of the home page, and a link in the
+settings, lead from one site to the other.
 
 ## Using the site
 
@@ -35,7 +39,7 @@ preview when the link is shared.
   kinship or sorted by number of artists.
 - **Settings** (gear): drawer with the theme, language, listening service and home page band, all remembered. On the first visit, the browser’s language, otherwise English;
   `?lang=en`, `?lang=es` or `?lang=fr` forces one.
-- **About** (`/about/`): sources, a link to every ranking, licenses, date of the data.
+- **About** (`/about/`): sources, a link to every ranking, licenses.
 
 ## Development
 
@@ -49,12 +53,12 @@ python3 scripts/make.py site      # builds the site into _site/
 python3 scripts/make.py serve     # serves it locally like GitHub Pages (http://127.0.0.1:8000/; --open: opens the browser)
 python3 scripts/make.py check     # checks (tests, tokens, files, rendering compared with the last commit)
 python3 scripts/make.py images    # logo, icons, share preview images
-python3 scripts/make.py captures  # documentation screenshots (every major or minor version)
+python3 scripts/make.py screenshots  # documentation screenshots (every major or minor version)
 python3 scripts/make.py data      # rankings and MusicBrainz (long, network)
 ```
 
 Python 3.10 or later, on its own, for the data and the site; Chromium and Pillow for the images and the checks; Playwright for the
-interface tests (`tests/navigateur/`: navigation, filters, search, mobile; `pip install -r tests/navigateur/requirements.txt`,
+interface tests (`tests/browser/`: navigation, filters, search, mobile; `pip install -r tests/browser/requirements.txt`,
 then `python3 -m playwright install --only-shell chromium`). On every push to `main`, GitHub Actions builds the site,
 runs the checks and the interface tests, and publishes it to GitHub Pages only if they pass; the built site is not
 versioned.
@@ -63,10 +67,12 @@ versioned.
 src/                 pages, style (design tokens), code; src/static/: files copied as is
 data/                seeds (editorial selection), i18n, caches, check reports
 scripts/             make (entry point), build, check, enrich, charts, logo, icons, og, worldmap, catalogue,
-                     api, captures, verify_live, server, chrome
-tests/               unit tests; tests/navigateur/: interface tests (Playwright)
-docs/                data, design system, screenshots; in English (X.md) and French (X.fr.md)
+                     api, screenshots, verify_live, server, chrome, common (what both sites share), classical*
+tests/               unit tests; tests/browser/: interface tests (Playwright)
+docs/                data, design system, screenshots; in English, and in French in docs/fr/ (same tree)
 ```
+
+The classical music site ([docs/classical.md](docs/classical.md), `data/classical/`, `src/classical.js`) is built, checked and published with the main one.
 
 Documentation: [data format and procedures](docs/data.md) · [read-only JSON API](docs/api.md) · [design system](docs/design-system/) ·
 [contents](docs/README.md).

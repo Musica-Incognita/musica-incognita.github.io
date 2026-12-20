@@ -1,0 +1,575 @@
+{
+ "families": {
+  "orchestra": "Orchestra",
+  "concerto": "Concerto",
+  "keyboard": "Piano & keyboard",
+  "opera": "Opera",
+  "song": "Voice & song",
+  "chamber-music": "Chamber music",
+  "choral-sacred": "Choral & sacred",
+  "ballet-stage": "Ballet & stage",
+  "solo-instruments": "Solo instruments"
+ },
+ "repertoires": {
+  "romantic-violin-concerto": [
+   "Romantic violin concerto",
+   "One violin facing the orchestra: Paganini's virtuosity, Mendelssohn's song, Sibelius's bright cold."
+  ],
+  "romantic-lied": [
+   "Romantic lied",
+   "A voice, a piano, a poem: short intimate scenes, often gathered into cycles."
+  ],
+  "classical-masses-requiems": [
+   "Classical masses & requiems",
+   "The church meets the symphony and the opera: Vienna and Salzburg, then Paris, from 1770 to 1823."
+  ],
+  "germanic-romantic-symphony": [
+   "Germanic Romantic symphony",
+   "From Schubert to Bruckner, the symphony becomes a story: surges, landscapes and grand architecture."
+  ],
+  "french-romantic-symphony": [
+   "French Romantic symphony",
+   "Colour, theatre and grand organ: the symphony as seen from Paris."
+  ],
+  "russian-romantic-symphony": [
+   "Russian Romantic symphony",
+   "Folk tunes, melancholy and blazing finales."
+  ],
+  "czech-nordic-romantic-symphony": [
+   "Czech & Nordic Romantic symphony",
+   "Bohemian dances and northern light within the form inherited from Vienna."
+  ],
+  "modern-string-quartet": [
+   "Modern string quartet",
+   "French colours, reinvented folk music and love letters: the quartet changes its language."
+  ],
+  "contemporary-string-quartet": [
+   "String quartet since 1945",
+   "Four instruments that dare everything: whispers, war sirens and magnetic tape."
+  ],
+  "germanic-romantic-piano": [
+   "Germanic Romantic piano",
+   "Immense sonatas and poetic cycles: the piano tells its own story."
+  ],
+  "chopin-nocturnes-dances": [
+   "Chopin, nocturnes & dances",
+   "Italian operatic song and Polish dances, in a drawing room at night."
+  ],
+  "virtuoso-piano": [
+   "Virtuoso piano",
+   "The piano alone replaces the orchestra: feats, octaves and large forms."
+  ],
+  "russian-romantic-piano": [
+   "Russian piano",
+   "Bells, tales and rugged harmonies, far from the drawing rooms."
+  ],
+  "nordic-czech-piano": [
+   "Nordic & Czech piano",
+   "Short pieces fed by dances, legends and landscapes."
+  ],
+  "early-venetian-opera": [
+   "Birth of opera & Venice",
+   "From the court of Mantua to the public theatres of Venice: song invents drama."
+  ],
+  "tragedie-lyrique": [
+   "Tragédie lyrique & opéra-ballet",
+   "Gods, stage machinery, choruses and dances: the splendour of Versailles and Paris."
+  ],
+  "opera-seria": [
+   "Opera seria",
+   "Heroes, castratos and bravura arias, from Italy to London."
+  ],
+  "english-baroque-opera": [
+   "English Baroque opera",
+   "Masques, witches and theatre choruses around Purcell."
+  ],
+  "opera-buffa-opera-comique": [
+   "Opéra-comique & opera buffa",
+   "Cunning maids and duped old men: comedy lightens opera and paves the way for Mozart."
+  ],
+  "baroque-suites-overtures": [
+   "Baroque suites & overtures",
+   "Court dances and open-air music: rivers, fireworks and the chaos of the elements."
+  ],
+  "viennese-classical-symphony": [
+   "Viennese Classical symphony",
+   "Haydn invents almost everything, Mozart adds theatre: four movements full of surprises."
+  ],
+  "symphony-around-1800": [
+   "Symphony around 1800",
+   "The symphony suddenly grows: heroes, storms, a country walk and a final chorus."
+  ],
+  "symphonic-poem": [
+   "Symphonic poem",
+   "The orchestra tells a story without a word: rivers, pranksters, skeletons and sorcerers."
+  ],
+  "late-romantic-symphony": [
+   "Late Romantic symphony",
+   "Frescoes of an hour and more for giant orchestra: the end of a world, seen from Vienna, Russia and England."
+  ],
+  "impressionist-orchestra": [
+   "Impressionist orchestra",
+   "Colour before melody: waves, clouds, fauns and pine trees in the sun."
+  ],
+  "symphony-since-1945": [
+   "Symphony since 1945",
+   "A genre declared dead, which carries the century's griefs."
+  ],
+  "sound-masses-textures": [
+   "Sound masses & textures",
+   "No more melody or rhythm: clouds, swarms and blocks of sound."
+  ],
+  "romantic-ballet": [
+   "Romantic ballet",
+   "Swans, dolls and ghosts: danced fairy tales whose music lives happily without the stage."
+  ],
+  "ballets-russes": [
+   "Ballets russes",
+   "Diaghilev's company in Paris: scandals, savage rhythms and painters' sets."
+  ],
+  "italian-baroque-concerto": [
+   "Italian Baroque concerto",
+   "A soloist, an orchestra and the light of Venice: Italy invents the concerto."
+  ],
+  "german-english-baroque-concerto": [
+   "German & English Baroque concerto",
+   "The Italian model travels north: counterpoint, colourful winds and the great London concerts."
+  ],
+  "classical-piano-concerto": [
+   "Classical piano concerto",
+   "An opera without words in which the piano has the leading role."
+  ],
+  "romantic-piano-concerto": [
+   "Romantic piano concerto",
+   "The piano against the orchestra, and close against it: confidences, storms and octaves."
+  ],
+  "modern-piano-concerto": [
+   "Modern piano concerto",
+   "Russian bells, jazz and percussive piano: the concerto in a century in a hurry."
+  ],
+  "baroque-sonatas": [
+   "Baroque sonatas & trio sonatas",
+   "A violin that sings, weeps or imitates the devil over a few harpsichord chords."
+  ],
+  "classical-string-quartet": [
+   "Classical string quartet",
+   "A conversation between four reasonable people, said Goethe. And often full of humour."
+  ],
+  "string-quartet-around-1820": [
+   "String quartet around 1820",
+   "Beethoven deaf, Schubert ill: the quartet reaches the intimate and the unknown."
+  ],
+  "romantic-piano-trio": [
+   "Romantic piano trio",
+   "Violin, cello and piano: the orchestra of the drawing room, from song to vertigo."
+  ],
+  "minimalism-repetitive": [
+   "Minimalism & repetitive music",
+   "Small repeated patterns that slowly slide over one another. Hypnotic."
+  ],
+  "french-harpsichord": [
+   "French harpsichord",
+   "Portraits, birds, mysterious barricades: the art of the miniature."
+  ],
+  "german-italian-harpsichord": [
+   "German & Italian harpsichord",
+   "From Frescobaldi's improvisation to Bach's architecture."
+  ],
+  "iberian-sonatas-scarlatti": [
+   "Iberian sonatas & Scarlatti",
+   "Three-minute flashes: guitars, castanets and crossed hands at the Spanish court."
+  ],
+  "baroque-organ": [
+   "Baroque organ",
+   "A single instrument that fills a church, from Amsterdam to Reims by way of Lübeck."
+  ],
+  "classical-keyboard-sonata": [
+   "Classical keyboard sonata",
+   "From harpsichord to fortepiano: clarity, surprise and little opera scenes."
+  ],
+  "beethoven-era-piano": [
+   "Piano in Beethoven's time",
+   "The piano becomes a battlefield, then a place of meditation."
+  ],
+  "impressionist-piano": [
+   "Impressionist piano",
+   "Bells, reflections and sunken cathedrals: the piano without hammers."
+  ],
+  "avant-garde-piano": [
+   "Avant-garde piano",
+   "The keyboard pushed to its limits: birds, mad machinery and hammer blows."
+  ],
+  "viola-da-gamba": [
+   "Viola da gamba",
+   "The deep, veiled voice of the film “Tous les matins du monde”."
+  ],
+  "baroque-solo-strings-flute": [
+   "Baroque solo violin, cello & flute",
+   "A single line, and yet you hear several voices."
+  ],
+  "20th-century-guitar": [
+   "20th-century guitar",
+   "Brazil, Paraguay, Mexico, Spain: the guitar finally finds its repertoire."
+  ],
+  "mozart-singspiel": [
+   "Mozart & Singspiel",
+   "Cunning valets, seducers and a magic flute: living characters at last."
+  ],
+  "bel-canto": [
+   "Bel canto",
+   "The voice above all: wild coloratura, long melodies and heroines who lose their minds."
+  ],
+  "verdi-italian-opera": [
+   "Verdi & Italian opera",
+   "Fathers, daughters and tyrants: the drama goes straight to the point, and the tunes stay with you."
+  ],
+  "wagner-music-drama": [
+   "Wagner & music drama",
+   "No more separate arias, but a river of orchestra that never stops."
+  ],
+  "french-lyric-opera": [
+   "French lyric opera",
+   "Passion and elegance, from the gypsy of Seville to Hoffmann's doll."
+  ],
+  "puccini-verismo": [
+   "Puccini & verismo",
+   "Ordinary people, knives, tears: opera goes down into the street."
+  ],
+  "strauss-berg-expressionism": [
+   "Strauss, Berg & Expressionism",
+   "Desire, madness and an overheated orchestra: German opera on the edge of the abyss."
+  ],
+  "minimalist-opera": [
+   "Minimalist opera",
+   "Einstein, Gandhi, Nixon: figures of the century caught in a loop."
+  ],
+  "troubadours-minnesang": [
+   "Troubadours, trouvères & Minnesang",
+   "Europe's first singer-songwriters: distant love, crusades and May dances."
+  ],
+  "renaissance-chanson": [
+   "Renaissance chanson",
+   "Courtly love, then street cries, birdsong and battles imitated by four voices."
+  ],
+  "madrigal": [
+   "Madrigal",
+   "Five voices and a love poem: every word has its colour, right up to Gesualdo's dissonances."
+  ],
+  "french-melodie": [
+   "French mélodie",
+   "Baudelaire, Verlaine, Gautier: poetry spoken almost in a whisper."
+  ],
+  "plainchant-hildegard": [
+   "Plainchant & Hildegard",
+   "A single unaccompanied melody in the echo of an abbey."
+  ],
+  "franco-flemish-polyphony": [
+   "Franco-Flemish polyphony",
+   "Voices that imitate and intertwine like the ribs of a cathedral."
+  ],
+  "roman-iberian-polyphony": [
+   "Roman & Iberian polyphony",
+   "The Sistine Chapel and the cathedrals of Spain: pure voices, fervent words."
+  ],
+  "german-cantata-passion": [
+   "German cantata & Passion",
+   "Lutheran faith turned into drama: heart-rending arias and chorales for everyone."
+  ],
+  "baroque-oratorio": [
+   "Baroque oratorio",
+   "An opera without scenery, for the days when theatre was forbidden."
+  ],
+  "romantic-requiem": [
+   "Romantic requiem",
+   "Terror, consolation or lullaby: each has their own way of looking at death."
+  ],
+  "modern-choir-orchestra": [
+   "Modern choir & orchestra",
+   "Dry psalms, a Slavonic mass and drinking songs: the choir recovers its raw power."
+  ],
+  "contemporary-sacred": [
+   "Contemporary sacred music",
+   "Praying after the wars: trench poems, choirs of whispers, silence."
+  ],
+  "romantic-overtures-suites": [
+   "Romantic overtures & suites",
+   "Tales, journeys and carnivals: the orchestra tells a story in a few scenes."
+  ],
+  "soviet-symphony": [
+   "Soviet symphony",
+   "Official triumphs and hidden tears: the symphony under surveillance."
+  ],
+  "american-orchestra": [
+   "American orchestra",
+   "Fanfares, hymns and wide open spaces: a continent looks for its own sound."
+  ],
+  "central-european-folk-orchestra": [
+   "Central European folk & orchestra",
+   "Songs collected in villages, limping rhythms and festive brass."
+  ],
+  "iberian-latin-american-orchestra": [
+   "Iberian & Latin American orchestra",
+   "Andalusian gardens, Mexican dances and Bach in Brazil."
+  ],
+  "minimalist-orchestra": [
+   "Minimalist orchestra",
+   "Patterns that spin, harmonies that catch fire or fall silent."
+  ],
+  "incidental-music": [
+   "Incidental music",
+   "Written for the theatre, it outlived the plays: fairies, trolls and lost lovers."
+  ],
+  "modern-ballet": [
+   "Modern ballet",
+   "Jazz, rodeo, spells and Shakespeare: dance leaves the tutus behind."
+  ],
+  "romantic-cello-concerto": [
+   "Romantic cello concerto",
+   "The instrument closest to the human voice, facing the orchestra."
+  ],
+  "modern-viola-cello-guitar-concerto": [
+   "Modern concerto: viola, cello & guitar",
+   "The concerto's forgotten instruments speak up, from an English farewell to the gardens of Aranjuez."
+  ],
+  "romantic-quintets-sextets-octets": [
+   "Romantic quintets, sextets & octets",
+   "Two cellos, a clarinet or eight bows: the quartet grows and breathes."
+  ],
+  "new-ensembles-forms": [
+   "New ensembles & forms",
+   "A moonstruck clown, a soldier, a prison camp: each work invents its own line-up."
+  ],
+  "prepared-minimal-contemplative-piano": [
+   "Prepared, minimal & contemplative piano",
+   "Screws between the strings, notes left to fade, patterns without end."
+  ],
+  "gluck-reform-tragedy": [
+   "Gluck's reform & tragedy",
+   "Less display, more truth: singing bows to ancient drama."
+  ],
+  "russian-opera": [
+   "Russian opera",
+   "Tsars, sorcerers and praying crowds: Russia tells its story in vast choruses."
+  ],
+  "lute-song": [
+   "Lute song",
+   "One voice, one lute and fashionable London melancholy; the viols take it up."
+  ],
+  "baroque-chamber-airs-cantatas": [
+   "Baroque chamber airs & cantatas",
+   "A voice and a few strings in a salon: sighs, rages and laments in fifteen minutes."
+  ],
+  "orchestral-late-lied": [
+   "Orchestral & late lied",
+   "The poem leaves the drawing room: farewells, mourning and sunsets for full orchestra."
+  ],
+  "medieval-polyphony": [
+   "Medieval polyphony",
+   "Notre-Dame in Paris rings with four voices, then Machaut signs a complete mass."
+  ],
+  "english-polyphony": [
+   "English polyphony",
+   "Forty voices at once, or three masses sung in secret."
+  ],
+  "venetian-polychoral": [
+   "Venice & multiple choirs",
+   "Choirs and brass answer each other across the galleries of St Mark's."
+  ],
+  "classical-oratorio": [
+   "Classical oratorio",
+   "Light bursts out in C major: the Bible and the seasons in the concert hall."
+  ]
+ },
+ "works": {
+  "Alban Berg | Suite lyrique": "Lyric Suite",
+  "Ruth Crawford Seeger | Quatuor à cordes 1931": "String Quartet 1931",
+  "Frédéric Chopin | Préludes": "Preludes",
+  "Frédéric Chopin | Nocturnes": "Nocturnes",
+  "Franz Liszt | Sonate en si mineur": "Piano Sonata in B minor",
+  "Charles-Valentin Alkan | Concerto pour piano seul": "Concerto for Solo Piano",
+  "Modest Mussorgsky | Tableaux d'une exposition": "Pictures at an Exhibition",
+  "Edvard Grieg | Pièces lyriques": "Lyric Pieces",
+  "Clara Schumann | Six Lieder": "Six Lieder",
+  "Fanny Mendelssohn | Six Lieder": "Six Lieder",
+  "Wolfgang Amadeus Mozart | Messe du Couronnement": "Coronation Mass",
+  "Wolfgang Amadeus Mozart | Grande Messe en ut mineur": "Great Mass in C minor",
+  "Joseph Haydn | Missa in angustiis « Nelson »": "Missa in angustiis “Nelson Mass”",
+  "Johann Sebastian Bach | Suites pour orchestre": "Orchestral Suites",
+  "George Frideric Handel | Musique sur l'eau": "Water Music",
+  "George Frideric Handel | Musique pour les feux d'artifice royaux": "Music for the Royal Fireworks",
+  "Camille Saint-Saëns | Danse macabre": "Danse macabre",
+  "Bedřich Smetana | Ma patrie": "Má vlast",
+  "Augusta Holmès | Irlande": "Irlande",
+  "Richard Strauss | Ainsi parlait Zarathoustra": "Also sprach Zarathustra",
+  "Antonín Dvořák | La Sorcière de midi": "The Noon Witch",
+  "Paul Dukas | L'Apprenti sorcier": "The Sorcerer's Apprentice",
+  "Alexander Scriabin | Le Poème de l'extase": "The Poem of Ecstasy",
+  "Claude Debussy | Prélude à l'après-midi d'un faune": "Prélude à l'après-midi d'un faune",
+  "Claude Debussy | Nocturnes": "Nocturnes",
+  "Claude Debussy | La Mer": "La Mer",
+  "Maurice Ravel | Ma mère l'Oye": "Mother Goose",
+  "Ottorino Respighi | Les Pins de Rome": "Pines of Rome",
+  "Maurice Ravel | Boléro": "Boléro",
+  "Witold Lutosławski | Concerto pour orchestre": "Concerto for Orchestra",
+  "Krzysztof Penderecki | Thrène à la mémoire des victimes d'Hiroshima": "Threnody to the Victims of Hiroshima",
+  "Pyotr Ilyich Tchaikovsky | Le Lac des cygnes": "Swan Lake",
+  "Pyotr Ilyich Tchaikovsky | La Belle au bois dormant": "The Sleeping Beauty",
+  "Pyotr Ilyich Tchaikovsky | Casse-Noisette": "The Nutcracker",
+  "Alexander Glazunov | Les Saisons": "The Seasons",
+  "Igor Stravinsky | L'Oiseau de feu": "The Firebird",
+  "Igor Stravinsky | Petrouchka": "Petrushka",
+  "Maurice Ravel | Daphnis et Chloé": "Daphnis et Chloé",
+  "Igor Stravinsky | Le Sacre du printemps": "The Rite of Spring",
+  "Claude Debussy | Jeux": "Jeux",
+  "Manuel de Falla | Le Tricorne": "The Three-Cornered Hat",
+  "Igor Stravinsky | Noces": "Les Noces",
+  "Tomaso Albinoni | Concertos": "Concertos",
+  "Antonio Vivaldi | Les Quatre Saisons": "The Four Seasons",
+  "Johann Sebastian Bach | Concertos brandebourgeois": "Brandenburg Concertos",
+  "Johann David Heinichen | Concertos de Dresde": "Dresden Concertos",
+  "Charles Avison | Concerti grossi d'après Scarlatti": "Concerti grossi after Scarlatti",
+  "Sergei Rachmaninov | Rhapsodie sur un thème de Paganini": "Rhapsody on a Theme of Paganini",
+  "Giovanni Antonio Pandolfi Mealli | Sonates pour violon": "Violin Sonatas",
+  "Heinrich Ignaz Franz Biber | Sonates du Rosaire": "Rosary Sonatas",
+  "Dieterich Buxtehude | Sonates en trio": "Trio Sonatas",
+  "Arcangelo Corelli | Sonates pour violon": "Violin Sonatas",
+  "Élisabeth Jacquet de La Guerre | Sonates pour violon": "Violin Sonatas",
+  "Giuseppe Tartini | Le Trille du diable": "The Devil's Trill",
+  "Maddalena Laura Lombardini Sirmen | Quatuors à cordes": "String Quartets",
+  "Joseph Haydn | Quatuors « du Soleil »": "“Sun” Quartets",
+  "Joseph Bologne de Saint-George | Quatuors à cordes": "String Quartets",
+  "Anton Webern | Cinq mouvements pour quatuor à cordes": "Five Movements for String Quartet",
+  "Louis Couperin | Suites pour clavecin": "Harpsichord Suites",
+  "Girolamo Frescobaldi | Toccate e partite, livre I": "Toccate e partite, Book I",
+  "Johann Jakob Froberger | Suites et lamentations": "Suites and Laments",
+  "George Frideric Handel | Suites pour clavecin": "Keyboard Suites",
+  "Johann Sebastian Bach | Le Clavier bien tempéré, livre I": "The Well-Tempered Clavier, Book I",
+  "Johann Sebastian Bach | Variations Goldberg": "Goldberg Variations",
+  "Domenico Scarlatti | Sonates pour clavier": "Keyboard Sonatas",
+  "Carl Philipp Emanuel Bach | Sonates wurtembergeoises": "Württemberg Sonatas",
+  "Robert Schumann | Scènes d'enfants": "Scenes from Childhood",
+  "Felix Mendelssohn | Romances sans paroles": "Songs Without Words",
+  "Johannes Brahms | Variations et fugue sur un thème de Haendel": "Variations and Fugue on a Theme by Handel",
+  "John Field | Nocturnes": "Nocturnes",
+  "Frédéric Chopin | Études": "Études",
+  "Frédéric Chopin | Ballades": "Ballades",
+  "Franz Liszt | Études d'exécution transcendante": "Transcendental Études",
+  "Franz Liszt | Années de pèlerinage": "Années de pèlerinage",
+  "Leopold Godowsky | Études d'après Chopin": "Studies on Chopin's Études",
+  "Sergei Rachmaninov | Préludes": "Preludes",
+  "Leoš Janáček | Sur un sentier recouvert": "On an Overgrown Path",
+  "Claude Debussy | Préludes": "Préludes",
+  "György Ligeti | Études, livres I & II": "Études, Books I & II",
+  "Carl Friedrich Abel | Pièces pour viole de gambe": "Pieces for Viola da Gamba",
+  "Johann Sebastian Bach | Suites pour violoncelle seul": "Cello Suites",
+  "Johann Sebastian Bach | Sonates et partitas pour violon seul": "Sonatas and Partitas for Solo Violin",
+  "Georg Philipp Telemann | Fantaisies pour flûte": "Flute Fantasias",
+  "Georg Philipp Telemann | Fantaisies pour violon": "Violin Fantasias",
+  "Manuel Ponce | Variations sur « Folia de España »": "Variations on “Folia de España”",
+  "Heitor Villa-Lobos | Douze études": "Twelve Études",
+  "Frank Martin | Quatre pièces brèves": "Four Short Pieces",
+  "Heitor Villa-Lobos | Cinq préludes": "Five Preludes",
+  "Wolfgang Amadeus Mozart | Les Noces de Figaro": "The Marriage of Figaro",
+  "Wolfgang Amadeus Mozart | La Flûte enchantée": "The Magic Flute",
+  "Richard Wagner | Le Vaisseau fantôme": "The Flying Dutchman",
+  "Richard Wagner | La Walkyrie": "Die Walküre",
+  "Richard Wagner | Tristan et Isolde": "Tristan und Isolde",
+  "Richard Wagner | Les Maîtres chanteurs de Nuremberg": "Die Meistersinger von Nürnberg",
+  "Charles Gounod | Faust": "Faust",
+  "Jacques Offenbach | Les Contes d'Hoffmann": "The Tales of Hoffmann",
+  "Richard Strauss | Le Chevalier à la rose": "Der Rosenkavalier",
+  "Philip Glass | Akhnaten": "Akhnaten",
+  "Luca Marenzio | Madrigaux à cinq voix, livre I": "Madrigals for Five Voices, Book I",
+  "Claudio Monteverdi | Madrigaux, livre IV": "Madrigals, Book IV",
+  "Carlo Gesualdo | Madrigaux, livre VI": "Madrigals, Book VI",
+  "Claudio Monteverdi | Madrigaux guerriers et amoureux, livre VIII": "Madrigals of War and Love, Book VIII",
+  "Ernest Chausson | Poème de l'amour et de la mer": "Poème de l'amour et de la mer",
+  "Kassia | Hymnes byzantins": "Byzantine Hymns",
+  "Johann Sebastian Bach | Passion selon saint Matthieu": "St Matthew Passion",
+  "Johann Sebastian Bach | Cantate « Wachet auf, ruft uns die Stimme »": "Cantata “Wachet auf, ruft uns die Stimme”",
+  "George Frideric Handel | Saul": "Saul",
+  "George Frideric Handel | Le Messie": "Messiah",
+  "Johannes Brahms | Un requiem allemand": "A German Requiem",
+  "Leoš Janáček | Messe glagolitique": "Glagolitic Mass",
+  "Igor Stravinsky | Symphonie de psaumes": "Symphony of Psalms",
+  "Krzysztof Penderecki | Passion selon saint Luc": "St Luke Passion",
+  "Vincent d'Indy | Symphonie sur un chant montagnard français": "Symphony on a French Mountain Air",
+  "Carlos Seixas | Sonates pour clavier": "Keyboard Sonatas",
+  "Antonio Soler | Sonates pour clavier": "Keyboard Sonatas",
+  "Frédéric Chopin | Polonaises": "Polonaises",
+  "Charles-Valentin Alkan | Symphonie pour piano seul": "Symphony for Solo Piano",
+  "Pyotr Ilyich Tchaikovsky | Les Saisons": "The Seasons",
+  "Alexander Scriabin | Préludes": "Preludes",
+  "Nikolai Medtner | Sonate « Reminiscenza »": "Sonata “Reminiscenza”",
+  "Antonín Dvořák | Impressions poétiques": "Poetic Tone Pictures",
+  "Leoš Janáček | Sonate 1.X.1905": "Sonata 1.X.1905",
+  "Johann Paul von Westhoff | Suites pour violon seul": "Suites for Solo Violin",
+  "Felix Mendelssohn | Les Hébrides": "The Hebrides",
+  "Edvard Grieg | Suite Holberg": "Holberg Suite",
+  "Camille Saint-Saëns | Le Carnaval des animaux": "The Carnival of the Animals",
+  "Antonín Dvořák | Danses slaves": "Slavonic Dances",
+  "Nikolai Rimsky-Korsakov | Shéhérazade": "Scheherazade",
+  "Charles Ives | The Unanswered Question": "The Unanswered Question",
+  "Charles Ives | Three Places in New England": "Three Places in New England",
+  "George Gershwin | Un Américain à Paris": "An American in Paris",
+  "Samuel Barber | Adagio pour cordes": "Adagio for Strings",
+  "Aaron Copland | Fanfare for the Common Man": "Fanfare for the Common Man",
+  "Aaron Copland | Appalachian Spring": "Appalachian Spring",
+  "George Enescu | Rhapsodie roumaine n° 1": "Romanian Rhapsody No. 1",
+  "Zoltán Kodály | Danses de Galánta": "Dances of Galánta",
+  "Béla Bartók | Musique pour cordes, percussion et célesta": "Music for Strings, Percussion and Celesta",
+  "Béla Bartók | Concerto pour orchestre": "Concerto for Orchestra",
+  "Manuel de Falla | Nuits dans les jardins d'Espagne": "Nights in the Gardens of Spain",
+  "Felix Mendelssohn | Le Songe d'une nuit d'été": "A Midsummer Night's Dream",
+  "Georges Bizet | L'Arlésienne": "L'Arlésienne",
+  "Manuel de Falla | L'Amour sorcier": "L'Amour sorcier",
+  "Darius Milhaud | La Création du monde": "La Création du monde",
+  "Béla Bartók | Le Mandarin merveilleux": "The Miraculous Mandarin",
+  "Sergei Prokofiev | Roméo et Juliette": "Romeo and Juliet",
+  "Felix Mendelssohn | Octuor en mi bémol majeur": "Octet in E-flat major",
+  "Franz Schubert | Quintette à cordes en ut majeur": "String Quintet in C major",
+  "Johannes Brahms | Sextuor à cordes n° 1": "String Sextet No. 1",
+  "Johannes Brahms | Quintette avec clarinette en si mineur": "Clarinet Quintet in B minor",
+  "Arnold Schoenberg | La Nuit transfigurée": "Transfigured Night",
+  "Igor Stravinsky | L'Histoire du soldat": "The Soldier's Tale",
+  "Paul Hindemith | Kammermusik n° 1": "Kammermusik No. 1",
+  "Anton Webern | Concerto pour neuf instruments": "Concerto for Nine Instruments",
+  "Olivier Messiaen | Quatuor pour la fin du Temps": "Quartet for the End of Time",
+  "John Cage | Sonates et interludes": "Sonatas and Interludes",
+  "Philip Glass | Études pour piano": "Piano Etudes",
+  "Christoph Willibald Gluck | Iphigénie en Aulide": "Iphigénie en Aulide",
+  "Christoph Willibald Gluck | Iphigénie en Tauride": "Iphigénie en Tauride",
+  "Luigi Cherubini | Médée": "Médée",
+  "Mikhail Glinka | Rouslan et Ludmila": "Ruslan and Lyudmila",
+  "Modest Mussorgsky | Boris Godounov": "Boris Godunov",
+  "Pyotr Ilyich Tchaikovsky | Eugène Onéguine": "Eugene Onegin",
+  "Modest Mussorgsky | La Khovanchtchina": "Khovanshchina",
+  "Alexander Borodin | Le Prince Igor": "Prince Igor",
+  "Nikolai Rimsky-Korsakov | La Légende de la ville invisible de Kitège": "The Legend of the Invisible City of Kitezh",
+  "Louis-Nicolas Clérambault | Cantates françaises": "Cantates françaises",
+  "Gustav Mahler | Le Chant de la Terre": "Das Lied von der Erde",
+  "Alma Mahler | Cinq Lieder": "Five Lieder",
+  "Richard Strauss | Quatre derniers lieder": "Four Last Songs",
+  "Thomas Tallis | Lamentations de Jérémie": "Lamentations of Jeremiah",
+  "William Byrd | Messe à quatre voix": "Mass for Four Voices",
+  "William Byrd | Messe à cinq voix": "Mass for Five Voices",
+  "Claudio Monteverdi | Vêpres de la Vierge": "Vespers of 1610",
+  "Joseph Haydn | La Création": "The Creation",
+  "Joseph Haydn | Les Saisons": "The Seasons",
+  "Richard Wagner | Le Crépuscule des dieux": "Götterdämmerung",
+  "Carlo Gesualdo | Répons des ténèbres": "Tenebrae Responsories",
+  "Isabella Leonarda | Sonates": "Sonatas",
+  "Hélène de Montgeroult | Études": "Études",
+  "Maria Szymanowska | 24 mazurkas": "24 Mazurkas",
+  "Unsuk Chin | Études": "Études"
+ },
+ "versions": {
+  "La première version, plus longue et plus virtuose, retirée par Sibelius après la création.": "The first version, longer and more virtuosic, withdrawn by Sibelius after the premiere.",
+  "La version révisée, celle que l'on joue aujourd'hui.": "The revised version, the one played today.",
+  "La création : un prologue et deux entrées, bientôt portés à quatre avec « Les Sauvages ».": "The premiere: a prologue and two acts, soon extended to four with “Les Sauvages”.",
+  "Une reprise tardive, remaniée et resserrée.": "A late revival, reworked and tightened.",
+  "Le jeune collaborateur de Mozart termine la partition. C'est la version la plus jouée.": "Mozart's young collaborator completes the score. This is the version played most often.",
+  "Reprend Süssmayr en corrigeant l'orchestration.": "Takes up Süssmayr's version and corrects the orchestration.",
+  "Garde la structure de Süssmayr et ajoute une fugue « Amen » tirée d'une esquisse.": "Keeps Süssmayr's structure and adds an “Amen” fugue based on a sketch."
+ }
+}

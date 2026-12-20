@@ -348,6 +348,8 @@ Helmet | US | m | * groupe
 Units | US | fx | Digital Stimulation (1980)
 Nervous Gender | US | fx | Music from Hell (1981)
 Lost Sounds | US | fx | Black-Wave (2001)
+Métal Urbain | FR | m | Les hommes morts sont dangereux (1981, compil) > Suicide
+Six Finger Satellite | US | m | Severe Exposure (1995); The Pigeon Is the Most Popular Bird (1993)
 
 ## Rock gothique | gothic-rock | 1979-1990 | Post-punk sombre : réverb, basses lourdes, imaginaire romantique et funèbre.
 Bauhaus | GB | m | In the Flat Field (1980); Mask (1981); The Sky's Gone Out (1982)

@@ -327,11 +327,13 @@ John Prine | US | | John Prine (1971); The Tree of Forgiveness (2018)
 Joan Armatrading | GB | f | Joan Armatrading (1976); Me Myself I (1980)
 Marianne Faithfull | GB | f | * solo
 
-## Neofolk | neofolk | 1990-2009 | Guitares acoustiques martiales, percussions et imagerie païenne : le folk sombre issu de l'industriel.
+## Neofolk | neofolk | 1990-2011 | Guitares acoustiques martiales, percussions et imagerie païenne : le folk sombre issu de l'industriel.
 Sol Invictus | GB | fx | Trees in Winter (1990)
 Death in June | GB | m | But, What Ends When the Symbols Shatter? (1992)
 Current 93 | GB | fx | Thunder Perfect Mind (1992)
 Rome | LU | m | Flowers from Exile (2009)
+Of the Wand & the Moon | DK | m | The Lone Descent (2011); Sonnenheim (2005) > Death in June
+Tenhi | FI | m | Väre (2002); Kauan (1999)
 
 ## Anti-folk | anti-folk | 2001-2006 | Le folk new-yorkais débraillé et drôle, né en réaction au sérieux des songwriters.
 Daniel Johnston

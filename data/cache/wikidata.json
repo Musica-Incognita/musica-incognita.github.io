@@ -511,24 +511,6 @@
 "year": 1989
 }
 ],
-"013c8e5b-d72a-4cd3-8dee-6c64d6125823": [
-{
-"cc": [
-"NO"
-],
-"human": true,
-"q": "Q80621",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Edvard Grieg",
-"es": "Edvard Grieg",
-"fr": "Edvard Grieg"
-},
-"year": 1843
-}
-],
 "013fa897-86db-41d3-8e9f-386c8a34f4e6": [
 {
 "cc": [
@@ -3076,6 +3058,24 @@
 "year": null
 }
 ],
+"085945c0-6acd-4272-bbfa-b94f40250d14": [
+{
+"cc": [
+"BO"
+],
+"human": true,
+"q": "Q466102",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Luzmila Carpio",
+"es": "Luzmila Carpio",
+"fr": "Luzmila Carpio"
+},
+"year": 1949
+}
+],
 "08602315-ec54-4918-b446-efd6e9c6c9b6": [
 {
 "cc": [
@@ -3592,24 +3592,6 @@
 "fr": "Omar Souleyman"
 },
 "year": 1966
-}
-],
-"09ff1fe8-d61c-4b98-bb82-18487c74d7b7": [
-{
-"cc": [
-"FR"
-],
-"human": true,
-"q": "Q1268",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Frédéric Chopin",
-"es": "Frédéric Chopin",
-"fr": "Frédéric Chopin"
-},
-"year": 1810
 }
 ],
 "0a200500-a8dc-4efe-ac86-69c3d04df515": [
@@ -4997,24 +4979,6 @@
 "year": null
 }
 ],
-"0e43fe9d-c472-4b62-be9e-55f971a023e1": [
-{
-"cc": [
-"SU"
-],
-"human": true,
-"q": "Q49481",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Sergei Prokofiev",
-"es": "Serguéi Prokófiev",
-"fr": "Sergueï Prokofiev"
-},
-"year": 1891
-}
-],
 "0e5bb99d-0c7a-479e-9287-9b55d77de331": [
 {
 "cc": [
@@ -5094,22 +5058,6 @@
 "fr": "Stray Cats"
 },
 "year": 1980
-}
-],
-"0e85eb79-1c05-44ba-827c-7b259a3d941a": [
-{
-"cc": [],
-"human": true,
-"q": "Q46096",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Felix Mendelssohn",
-"es": "Felix Mendelssohn",
-"fr": "Felix Mendelssohn"
-},
-"year": 1809
 }
 ],
 "0eb0cbde-6fab-4bbe-9b15-5d831b0d17cb": [
@@ -6433,24 +6381,6 @@
 "year": 1960
 }
 ],
-"131b73d6-049f-43d7-b072-8eb71bffc78d": [
-{
-"cc": [
-"TR"
-],
-"human": true,
-"q": "Q430941",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Fazıl Say",
-"es": "Fazıl Say",
-"fr": "Fazıl Say"
-},
-"year": 1970
-}
-],
 "1329faaf-799f-44e2-91f9-87fe52f17afd": [
 {
 "cc": [
@@ -7509,6 +7439,22 @@
 "year": 1981
 }
 ],
+"1675488a-d0c5-4faf-bed7-706b069ef52c": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q115556769",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Jasiah"
+},
+"year": 1996
+}
+],
 "16773849-820f-4f39-8e7f-446a225555a4": [
 {
 "cc": [],
@@ -7773,24 +7719,6 @@
 "fr": "Joshua Tillman"
 },
 "year": 1981
-}
-],
-"17268036-f51c-427c-a8a2-241fac69d39f": [
-{
-"cc": [
-"ES"
-],
-"human": true,
-"q": "Q193283",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Manuel de Falla",
-"es": "Manuel de Falla",
-"fr": "Manuel de Falla"
-},
-"year": 1876
 }
 ],
 "172aab84-4c01-4dc0-b2ad-e723033e10ec": [
@@ -8143,6 +8071,24 @@
 "fr": "Boz Scaggs"
 },
 "year": 1944
+}
+],
+"18a9ae86-24b8-4ef1-959b-7bb5e5a5fee7": [
+{
+"cc": [
+"EE"
+],
+"human": true,
+"q": "Q28498299",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Tommy Cash (rapper)",
+"es": "Tommy Cash (rapero)",
+"fr": "Tommy Cash (rappeur)"
+},
+"year": 1991
 }
 ],
 "18b23026-ed29-445a-9bb4-4e86598ab5a9": [
@@ -10424,22 +10370,6 @@
 "year": 1954
 }
 ],
-"1f9df192-a621-4f54-8850-2c5373b7eac9": [
-{
-"cc": [],
-"human": true,
-"q": "Q255",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Ludwig van Beethoven",
-"es": "Ludwig van Beethoven",
-"fr": "Ludwig van Beethoven"
-},
-"year": 1770
-}
-],
 "1fa3ae66-386f-4f9a-be17-3492a8658f10": [
 {
 "cc": [],
@@ -11148,6 +11078,20 @@
 "year": 1990
 }
 ],
+"20c9cbaf-1014-45c3-a13f-289a3317f81d": [
+{
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q7294514",
+"sex": [],
+"wiki": {
+"en": "Rare Essence"
+},
+"year": 1976
+}
+],
 "20cf9a2a-7418-42e1-9b36-312cd9c2088f": [
 {
 "cc": [
@@ -11643,22 +11587,6 @@
 "year": 1979
 }
 ],
-"22437443-0e53-487b-aad0-87c851fbfeb0": [
-{
-"cc": [
-"GB"
-],
-"human": false,
-"q": "Q536565",
-"sex": [],
-"wiki": {
-"en": "The Tallis Scholars",
-"es": "The Tallis Scholars",
-"fr": "The Tallis Scholars"
-},
-"year": 1973
-}
-],
 "2251718f-7b5c-4a92-9267-895125c594d3": [
 {
 "cc": [
@@ -11690,22 +11618,6 @@
 "es": "Karyn White"
 },
 "year": 1965
-}
-],
-"22790383-30ea-4dcc-a8d6-882fb1eb4669": [
-{
-"cc": [],
-"human": true,
-"q": "Q130759",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Christoph Willibald Gluck",
-"es": "Christoph Willibald Gluck",
-"fr": "Christoph Willibald Gluck"
-},
-"year": 1714
 }
 ],
 "22995eba-1238-4b4f-a937-ac2c5767ab9f": [
@@ -12405,6 +12317,22 @@
 "year": 1957
 }
 ],
+"24ca9b35-f389-4472-bb62-37743dbd5d1c": [
+{
+"cc": [
+"BR"
+],
+"human": true,
+"q": "Q1597249",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Luiz Caldas"
+},
+"year": 1963
+}
+],
 "24d2505b-388c-46cc-8a64-48223ea6d78d": [
 {
 "cc": [
@@ -12504,22 +12432,6 @@
 "fr": "Lusine"
 },
 "year": 1975
-}
-],
-"24f1766e-9635-4d58-a4d4-9413f9f98a4c": [
-{
-"cc": [],
-"human": true,
-"q": "Q1339",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Johann Sebastian Bach",
-"es": "Johann Sebastian Bach",
-"fr": "Jean-Sébastien Bach"
-},
-"year": 1685
 }
 ],
 "24f8d8a5-269b-475c-a1cb-792990b0b2ee": [
@@ -13228,24 +13140,6 @@
 "es": "Mutilator"
 },
 "year": 1985
-}
-],
-"274774a7-1cde-486a-bc3d-375ec54d552d": [
-{
-"cc": [
-"FR"
-],
-"human": true,
-"q": "Q1151",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Hector Berlioz",
-"es": "Hector Berlioz",
-"fr": "Hector Berlioz"
-},
-"year": 1803
 }
 ],
 "275028c1-0caa-404a-9c1a-80e7666c739c": [
@@ -14736,6 +14630,23 @@
 "year": 1996
 }
 ],
+"2b35ad10-b10b-431f-9a22-ecc9f6a8588d": [
+{
+"cc": [
+"JP"
+],
+"human": true,
+"q": "Q7677031",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Takahashi Chikuzan",
+"fr": "Chikuzan Takahashi"
+},
+"year": 1910
+}
+],
 "2b37ba5e-2162-46ca-bbad-f076f6a333bd": [
 {
 "cc": [
@@ -15423,22 +15334,6 @@
 "year": null
 }
 ],
-"2cd475bb-1abd-40c4-9904-6d4b691c752c": [
-{
-"cc": [],
-"human": true,
-"q": "Q41309",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Franz Liszt",
-"es": "Franz Liszt",
-"fr": "Franz Liszt"
-},
-"year": 1811
-}
-],
 "2cd7735b-7efa-4b41-9d06-a04f97f18976": [
 {
 "cc": [
@@ -15843,22 +15738,6 @@
 "es": "Diomedes Díaz"
 },
 "year": 1957
-}
-],
-"2d923f7b-45a1-4204-beb8-5b106e913b58": [
-{
-"cc": [],
-"human": true,
-"q": "Q70991",
-"sex": [
-"Q6581072"
-],
-"wiki": {
-"en": "Hildegard of Bingen",
-"es": "Hildegarda de Bingen",
-"fr": "Hildegarde de Bingen"
-},
-"year": 1098
 }
 ],
 "2dbc4ab5-45b5-450c-a85f-4e3a83204b1c": [
@@ -16629,24 +16508,6 @@
 "year": 1977
 }
 ],
-"2fcffd9a-f02a-4a2c-8085-6257f918949d": [
-{
-"cc": [
-"ES"
-],
-"human": true,
-"q": "Q208537",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Pablo Casals",
-"es": "Pau Casals",
-"fr": "Pablo Casals"
-},
-"year": 1876
-}
-],
 "2fd6f2b0-832e-4c6b-896a-cfbead330fca": [
 {
 "cc": [
@@ -17109,22 +16970,6 @@
 "year": 1989
 }
 ],
-"313d8208-3212-4f90-a4f8-780222390e88": [
-{
-"cc": [],
-"human": true,
-"q": "Q206275",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Pérotin",
-"es": "Perotín",
-"fr": "Pérotin"
-},
-"year": 1155
-}
-],
 "315a3523-c8ef-4445-83d7-2d9acd38d1ff": [
 {
 "cc": [
@@ -17516,6 +17361,20 @@
 "fr": "Swans (groupe)"
 },
 "year": 1982
+}
+],
+"328e6421-233d-48c9-bc22-b9507c288fdd": [
+{
+"cc": [
+"PY"
+],
+"human": false,
+"q": "Q731323",
+"sex": [],
+"wiki": {
+"en": "Los Paraguayos"
+},
+"year": null
 }
 ],
 "3294b9ce-0bef-4080-8ae8-95bad1abd71c": [
@@ -19120,22 +18979,6 @@
 "year": 2010
 }
 ],
-"36df8e64-6ec6-4342-9045-e962ab9effb3": [
-{
-"cc": [],
-"human": true,
-"q": "Q132232",
-"sex": [
-"Q6581072"
-],
-"wiki": {
-"en": "Clara Schumann",
-"es": "Clara Schumann",
-"fr": "Clara Schumann"
-},
-"year": 1819
-}
-],
 "36e348fe-0cbc-4343-8fa5-b91e727ce94f": [
 {
 "cc": [
@@ -19462,6 +19305,25 @@
 "fr": "Little Milton"
 },
 "year": 1933
+}
+],
+"3788f160-9593-4820-87fb-0949d998e839": [
+{
+"cc": [
+"DE",
+"RO"
+],
+"human": true,
+"q": "Q1244097",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"de": "Alice Francis",
+"ro": "Alice Francis",
+"uk": "Еліс Френсіс"
+},
+"year": 1986
 }
 ],
 "378c0556-fce5-4c1a-8360-5c48ca3e26c5": [
@@ -21547,22 +21409,6 @@
 "year": 1967
 }
 ],
-"3cd3882c-00f8-4362-a0c2-ad89ed248533": [
-{
-"cc": [],
-"human": true,
-"q": "Q7351",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Robert Schumann",
-"es": "Robert Schumann",
-"fr": "Robert Schumann"
-},
-"year": 1810
-}
-],
 "3cd8d499-0189-4041-ad21-8bafc419bdc1": [
 {
 "cc": [
@@ -21856,6 +21702,24 @@
 "fr": "Ian Dury"
 },
 "year": 1942
+}
+],
+"3d5ebe93-dfa1-434f-807f-ddab40247c4b": [
+{
+"cc": [
+"JP"
+],
+"human": true,
+"q": "Q3276543",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Keiko Fuji",
+"es": "Keiko Fuji",
+"fr": "Keiko Fuji"
+},
+"year": 1951
 }
 ],
 "3d621c94-2356-4532-ad52-79e0ef73e20c": [
@@ -23396,24 +23260,6 @@
 "year": 1981
 }
 ],
-"4137c070-15b2-4d00-a9f0-3517d02a9ba8": [
-{
-"cc": [
-"FR"
-],
-"human": true,
-"q": "Q150445",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Camille Saint-Saëns",
-"es": "Camille Saint-Saëns",
-"fr": "Camille Saint-Saëns"
-},
-"year": 1835
-}
-],
 "413a41d9-db36-4cde-95ca-0543bab901a9": [
 {
 "cc": [
@@ -23695,6 +23541,23 @@
 "fr": "Ninho"
 },
 "year": 1996
+}
+],
+"4214aa04-64b0-442a-982b-0560e6d3a5bd": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q95694810",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "42 Dugg",
+"es": "42 Dugg"
+},
+"year": 1994
 }
 ],
 "42201355-08b7-43b6-a7b8-866f612e1600": [
@@ -24657,24 +24520,6 @@
 "year": 1982
 }
 ],
-"44b16e44-da77-4580-b851-0d765904573e": [
-{
-"cc": [
-"US"
-],
-"human": true,
-"q": "Q131861",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Sergei Rachmaninoff",
-"es": "Serguéi Rajmáninov",
-"fr": "Sergueï Rachmaninov"
-},
-"year": 1873
-}
-],
 "44ba7dbf-c18d-4a35-9513-f554c1041266": [
 {
 "cc": [
@@ -25229,24 +25074,6 @@
 "year": 1884
 }
 ],
-"465ece07-367f-42f6-92b4-165a88180199": [
-{
-"cc": [
-"FR"
-],
-"human": true,
-"q": "Q200580",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Guillaume de Machaut",
-"es": "Guillaume de Machaut",
-"fr": "Guillaume de Machaut"
-},
-"year": 1300
-}
-],
 "46693641-1e2e-4aae-80ed-6b28170de63a": [
 {
 "cc": [
@@ -25711,6 +25538,24 @@
 "fr": "Armin van Buuren"
 },
 "year": 1976
+}
+],
+"4785c6a7-9d82-415b-8922-f6ddc8c9d918": [
+{
+"cc": [
+"BR"
+],
+"human": true,
+"q": "Q2422968",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Altamiro Carrilho",
+"es": "Altamiro Carrilho",
+"fr": "Altamiro Carrilho"
+},
+"year": 1924
 }
 ],
 "47864525-aea7-439a-800f-17c57e51cbcc": [
@@ -26363,24 +26208,6 @@
 "fr": "Linda Ronstadt"
 },
 "year": 1946
-}
-],
-"49ae5227-605a-47a8-9b8e-cd89bf01a97c": [
-{
-"cc": [
-"GB"
-],
-"human": true,
-"q": "Q150767",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Benjamin Britten",
-"es": "Benjamin Britten",
-"fr": "Benjamin Britten"
-},
-"year": 1913
 }
 ],
 "49afd610-0265-4ab1-9e13-f0cc98e33e1d": [
@@ -27922,24 +27749,6 @@
 "year": 1997
 }
 ],
-"4daeb526-6c4c-4f77-bdf5-4a0fcb714bfe": [
-{
-"cc": [
-"IT"
-],
-"human": true,
-"q": "Q179277",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Giovanni Pierluigi da Palestrina",
-"es": "Giovanni Pierluigi da Palestrina",
-"fr": "Giovanni Pierluigi da Palestrina"
-},
-"year": 1525
-}
-],
 "4dba3527-4b8d-4767-aed0-79a8dcc3ccf0": [
 {
 "cc": [
@@ -29351,24 +29160,6 @@
 "year": 1966
 }
 ],
-"519dd32e-8f30-4380-8826-7aa99169e1bb": [
-{
-"cc": [
-"SU"
-],
-"human": true,
-"q": "Q80135",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Dmitri Shostakovich",
-"es": "Dmitri Shostakóvich",
-"fr": "Dmitri Chostakovitch"
-},
-"year": 1906
-}
-],
 "51b37017-859c-465e-8810-2d2dd41a401e": [
 {
 "cc": [
@@ -30349,6 +30140,18 @@
 "year": 1082
 }
 ],
+"5480ad08-9e62-47c4-b586-5ec2f1a49239": [
+{
+"cc": [],
+"human": false,
+"q": "Q67905628",
+"sex": [],
+"wiki": {
+"en": "Little Benny & the Masters"
+},
+"year": null
+}
+],
 "54aa72ba-4572-48a1-9715-295e91b82b9e": [
 {
 "cc": [
@@ -31234,6 +31037,40 @@
 "year": 1943
 }
 ],
+"574c6a70-3890-4ecd-b5b3-f5f2d35860be": [
+{
+"cc": [
+"JM"
+],
+"human": true,
+"q": "Q965821",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Louise Bennett-Coverley",
+"es": "Louise Bennett-Coverley",
+"fr": "Louise Bennett-Coverley"
+},
+"year": 1919
+}
+],
+"575435a1-85e7-40db-a9fd-90db0769a44b": [
+{
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q6463596",
+"sex": [],
+"wiki": {
+"en": "La Mafia",
+"es": "La Mafia (banda)",
+"fr": "La Mafia (groupe)"
+},
+"year": null
+}
+],
 "576134a6-9f1f-4bfa-af04-4848195849ca": [
 {
 "cc": [
@@ -31852,6 +31689,22 @@
 "year": 1913
 }
 ],
+"59378495-b82b-4def-bb34-0d7c83a58e6e": [
+{
+"cc": [
+"BR"
+],
+"human": false,
+"q": "Q505348",
+"sex": [],
+"wiki": {
+"en": "Chitãozinho & Xororó",
+"es": "Chitãozinho & Xororó",
+"fr": "Chitãozinho e Xororó"
+},
+"year": 1970
+}
+],
 "5938c629-1d06-480b-9780-859b153af11e": [
 {
 "cc": [
@@ -32298,6 +32151,21 @@
 "en": "SuperM",
 "es": "SuperM",
 "fr": "SuperM"
+},
+"year": null
+}
+],
+"5a446e2b-4993-4131-a801-41e0b2ec1019": [
+{
+"cc": [
+"ZW"
+],
+"human": false,
+"q": "Q5475043",
+"sex": [],
+"wiki": {
+"en": "Four Brothers (band)",
+"fr": "Four Brothers (groupe)"
 },
 "year": null
 }
@@ -36344,6 +36212,22 @@
 "year": 1970
 }
 ],
+"654dc72e-561e-4e70-b652-40025fa6ab2a": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q2011936",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Lonesome Sundown"
+},
+"year": 1928
+}
+],
 "655ba39c-f754-4ed1-adac-4b2258598ade": [
 {
 "cc": [
@@ -36372,24 +36256,6 @@
 "fr": "Nokturnal Mortum"
 },
 "year": 1994
-}
-],
-"65744963-191a-44ef-a3c7-b693a808a158": [
-{
-"cc": [
-"US"
-],
-"human": true,
-"q": "Q123829",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "George Gershwin",
-"es": "George Gershwin",
-"fr": "George Gershwin"
-},
-"year": 1898
 }
 ],
 "6593c2bc-9327-4adf-a8b2-b315e4f5c0bb": [
@@ -36937,6 +36803,21 @@
 "fr": "Tool"
 },
 "year": 1990
+}
+],
+"6717ee9f-6492-42c1-b409-b680e1109781": [
+{
+"cc": [],
+"human": true,
+"q": "Q12220173",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"ar": "صلاح الزدجالي",
+"mzn": "صلاح الزدجالی"
+},
+"year": 1979
 }
 ],
 "6732e9f3-5f24-4ba4-aef1-a2a49442b96b": [
@@ -38485,6 +38366,23 @@
 "year": 1961
 }
 ],
+"6b43e5f2-49e8-46ce-94cb-a9b23e5bb4e8": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q4569279",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Jega (musician)",
+"fr": "Jega"
+},
+"year": null
+}
+],
 "6b49bc68-353e-44a3-ba64-3ba4d30b1beb": [
 {
 "cc": [
@@ -39549,24 +39447,6 @@
 "year": 2003
 }
 ],
-"6e26a58f-63e8-4397-8cb7-b9f46aedfd32": [
-{
-"cc": [
-"GB"
-],
-"human": true,
-"q": "Q228888",
-"sex": [
-"Q6581072"
-],
-"wiki": {
-"en": "Jacqueline du Pré",
-"es": "Jacqueline du Pré",
-"fr": "Jacqueline du Pré"
-},
-"year": 1945
-}
-],
 "6e2fdea5-8960-46ec-8a05-41b7eec3b2a9": [
 {
 "cc": [
@@ -40216,24 +40096,6 @@
 "year": 2000
 }
 ],
-"6fdd3b3e-1ea6-4da9-8d6f-8f8de01c133a": [
-{
-"cc": [
-"FR"
-],
-"human": true,
-"q": "Q1178",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Maurice Ravel",
-"es": "Maurice Ravel",
-"fr": "Maurice Ravel"
-},
-"year": 1875
-}
-],
 "6fe07aa5-fec0-4eca-a456-f29bff451b04": [
 {
 "cc": [
@@ -40298,24 +40160,6 @@
 "fr": "Kings of Leon"
 },
 "year": 1999
-}
-],
-"7002bf88-1269-4965-a772-4ba1e7a91eaa": [
-{
-"cc": [
-"CA"
-],
-"human": true,
-"q": "Q216924",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Glenn Gould",
-"es": "Glenn Gould",
-"fr": "Glenn Gould"
-},
-"year": 1932
 }
 ],
 "70047e57-0153-4117-b0fc-a1d2e322e5ef": [
@@ -42411,24 +42255,6 @@
 "year": 1991
 }
 ],
-"76325a9d-6c25-4649-96b1-84e9b99d6b4b": [
-{
-"cc": [
-"US"
-],
-"human": true,
-"q": "Q180727",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "John Cage",
-"es": "John Cage",
-"fr": "John Cage"
-},
-"year": 1912
-}
-],
 "76379657-bdf5-4ea1-9da5-84adc9da17d8": [
 {
 "cc": [
@@ -42770,6 +42596,22 @@
 "fr": "Umberto Tozzi"
 },
 "year": 1952
+}
+],
+"76e9341b-ce5e-4eb7-8734-4cede9c7a993": [
+{
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q2300842",
+"sex": [],
+"wiki": {
+"en": "The Lox",
+"es": "The Lox",
+"fr": "The Lox"
+},
+"year": 1994
 }
 ],
 "77029a1c-76fa-4350-a1a8-dacc10230b6f": [
@@ -43337,22 +43179,6 @@
 "fr": "Apocalyptica"
 },
 "year": 1993
-}
-],
-"788c380d-247b-42f0-b7a9-64881e1f0fd9": [
-{
-"cc": [],
-"human": true,
-"q": "Q243837",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Ottorino Respighi",
-"es": "Ottorino Respighi",
-"fr": "Ottorino Respighi"
-},
-"year": 1879
 }
 ],
 "78a19169-ac75-4868-b504-7e2e073118e0": [
@@ -44804,22 +44630,6 @@
 "year": 1991
 }
 ],
-"7c6ef060-fe44-4c66-ae6d-a86791abaf09": [
-{
-"cc": [],
-"human": true,
-"q": "Q207355",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "John Dowland",
-"es": "John Dowland",
-"fr": "John Dowland"
-},
-"year": 1563
-}
-],
 "7c743881-aed4-47d4-93d5-9fdd6e2904bb": [
 {
 "cc": [
@@ -46068,23 +45878,6 @@
 "year": 1985
 }
 ],
-"7f41b109-4556-4c5f-b72e-39bc2e369cc4": [
-{
-"cc": [
-"PY"
-],
-"human": true,
-"q": "Q8247045",
-"sex": [
-"Q6581072"
-],
-"wiki": {
-"en": "Berta Rojas",
-"es": "Berta Rojas"
-},
-"year": 1966
-}
-],
 "7f464f95-2410-4040-a88e-1dbe96f17fcd": [
 {
 "cc": [
@@ -46554,6 +46347,21 @@
 "year": 1987
 }
 ],
+"809d8202-bb05-433e-9806-0739319329fe": [
+{
+"cc": [
+"PE"
+],
+"human": false,
+"q": "Q7171305",
+"sex": [],
+"wiki": {
+"en": "Perú Negro",
+"es": "Perú Negro"
+},
+"year": 1969
+}
+],
 "80b3cf5e-18fe-4c59-98c7-e5bb87210710": [
 {
 "cc": [
@@ -46963,22 +46771,6 @@
 "fr": "Omega (groupe)"
 },
 "year": 1962
-}
-],
-"819eaeb2-8dd8-48a5-ad07-0bcd137985ef": [
-{
-"cc": [],
-"human": true,
-"q": "Q7298",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Antonín Dvořák",
-"es": "Antonín Dvořák",
-"fr": "Antonín Dvořák"
-},
-"year": 1841
 }
 ],
 "81aa035d-9c0e-4080-b956-9dec7ff921b6": [
@@ -47466,6 +47258,18 @@
 "year": 1955
 }
 ],
+"83639534-95e6-4094-9e6c-81b01f17bc79": [
+{
+"cc": [],
+"human": false,
+"q": "Q2752365",
+"sex": [],
+"wiki": {
+"en": "Charly Lownoise and Mental Theo"
+},
+"year": null
+}
+],
 "8363f94f-fd86-41b8-a56b-26eacb34f499": [
 {
 "cc": [
@@ -47763,6 +47567,22 @@
 "year": 1924
 }
 ],
+"840523b6-1896-4bab-bdba-2b44982cc77c": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q39667103",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Delroy Edwards"
+},
+"year": 1990
+}
+],
 "842267e2-bffd-40df-a28f-46a27cd3ee18": [
 {
 "cc": [
@@ -47847,6 +47667,21 @@
 "year": 1927
 }
 ],
+"845ddc8b-36ba-4d7b-9c6f-bd7623cd3cac": [
+{
+"cc": [],
+"human": true,
+"q": "Q87800198",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Mall Grab",
+"fr": "Mall Grab"
+},
+"year": 1994
+}
+],
 "84683370-5eae-418b-acd8-883ac028a8a0": [
 {
 "cc": [
@@ -47863,22 +47698,6 @@
 "fr": "George Clinton (musicien)"
 },
 "year": 1941
-}
-],
-"846be3c9-5f94-46ab-97b9-531335dd3658": [
-{
-"cc": [],
-"human": true,
-"q": "Q9726",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Gioachino Rossini",
-"es": "Gioachino Rossini",
-"fr": "Gioachino Rossini"
-},
-"year": 1792
 }
 ],
 "846c1b6c-38ca-4d8c-829e-0b8a33cbcfe9": [
@@ -48546,20 +48365,18 @@
 "year": 1980
 }
 ],
-"86233265-959c-4537-a2ee-47160c734e18": [
+"8620e274-5ac7-4cd0-8603-3138917d46f4": [
 {
-"cc": [],
-"human": true,
-"q": "Q57704",
-"sex": [
-"Q6581072"
+"cc": [
+"FI"
 ],
+"human": false,
+"q": "Q51029123",
+"sex": [],
 "wiki": {
-"en": "Élisabeth Jacquet de La Guerre",
-"es": "Élisabeth Jacquet de La Guerre",
-"fr": "Élisabeth Jacquet de La Guerre"
+"de": "Heroin and Your Veins"
 },
-"year": 1665
+"year": null
 }
 ],
 "8626ae12-6dd3-4a0c-8e83-ac9e6f0a32ef": [
@@ -48625,24 +48442,6 @@
 "fr": "Godflesh"
 },
 "year": 1988
-}
-],
-"86523090-6085-42c1-80b7-772f1bc80472": [
-{
-"cc": [
-"FR"
-],
-"human": true,
-"q": "Q50186",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "François Couperin",
-"es": "François Couperin",
-"fr": "François Couperin"
-},
-"year": 1668
 }
 ],
 "86809b51-cbe2-45f1-804a-e66eed635dea": [
@@ -48728,6 +48527,21 @@
 "fr": "Sunny Day Real Estate"
 },
 "year": 1992
+}
+],
+"86be02ce-2eef-4667-8b74-9344eb191f84": [
+{
+"cc": [
+"BR"
+],
+"human": false,
+"q": "Q1566042",
+"sex": [],
+"wiki": {
+"en": "Ilê Aiyê",
+"fr": "Ilê Aiyê"
+},
+"year": 1974
 }
 ],
 "86cd4d38-857c-42bd-a5da-9acedcab1e01": [
@@ -49319,6 +49133,24 @@
 "year": 1982
 }
 ],
+"888d7164-1e05-4428-bed0-88b57e5050df": [
+{
+"cc": [
+"MX"
+],
+"human": true,
+"q": "Q6965628",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Narciso Martínez",
+"es": "Narciso Martínez",
+"fr": "Narciso Martínez"
+},
+"year": 1911
+}
+],
 "8898cd01-b0c5-41bd-9699-0845fc73efc1": [
 {
 "cc": [
@@ -49518,6 +49350,22 @@
 "fr": "Danzig (groupe)"
 },
 "year": 1987
+}
+],
+"89683dc4-71a7-4473-866d-671e0bae7457": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q30934623",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Kash Doll"
+},
+"year": 1992
 }
 ],
 "8970d868-0723-483b-a75b-51088913d3d4": [
@@ -51123,37 +50971,6 @@
 "fr": "La Lupe"
 },
 "year": 1936
-}
-],
-"8d610e51-64b4-4654-b8df-064b0fb7a9d9": [
-{
-"cc": [
-"DE"
-],
-"human": true,
-"q": "Q68547",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Paul Gustav Heinrich Bachmann",
-"fr": "Paul Bachmann"
-},
-"year": 1837
-},
-{
-"cc": [],
-"human": true,
-"q": "Q7304",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Gustav Mahler",
-"es": "Gustav Mahler",
-"fr": "Gustav Mahler"
-},
-"year": 1860
 }
 ],
 "8d6a16ca-c8d5-4621-86ed-ffafd89d25f1": [
@@ -53970,24 +53787,6 @@
 "year": 1971
 }
 ],
-"94f46f90-f220-458d-acd6-5f14c55ab9b2": [
-{
-"cc": [
-"US"
-],
-"human": true,
-"q": "Q84114",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "John Adams (composer)",
-"es": "John Adams (compositor)",
-"fr": "John Adams (compositeur)"
-},
-"year": 1947
-}
-],
 "94ff7d3c-27e1-4628-9b81-477f911295cd": [
 {
 "cc": [
@@ -55797,22 +55596,6 @@
 "year": null
 }
 ],
-"9a33a7ad-f725-473a-b50a-1d1796183af1": [
-{
-"cc": [],
-"human": true,
-"q": "Q53068",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Claudio Monteverdi",
-"es": "Claudio Monteverdi",
-"fr": "Claudio Monteverdi"
-},
-"year": 1567
-}
-],
 "9a3bf45c-347d-4630-894d-7cf3e8e0b632": [
 {
 "cc": [
@@ -56220,26 +56003,6 @@
 "year": 1941
 }
 ],
-"9b490b96-ad82-4d7b-9055-f0a196ad64cc": [
-{
-"cc": [
-"US",
-"AT",
-"DE"
-],
-"human": true,
-"q": "Q154770",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Arnold Schoenberg",
-"es": "Arnold Schönberg",
-"fr": "Arnold Schönberg"
-},
-"year": 1874
-}
-],
 "9b78890f-9f89-48a5-924b-efb99d802496": [
 {
 "cc": [
@@ -56391,24 +56154,6 @@
 "fr": "K's Choice"
 },
 "year": 1994
-}
-],
-"9bd20e6a-b41d-4983-a5b6-c0ff849fa235": [
-{
-"cc": [
-"FR"
-],
-"human": true,
-"q": "Q56158",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Georges Bizet",
-"es": "Georges Bizet",
-"fr": "Georges Bizet"
-},
-"year": 1838
 }
 ],
 "9be2a5ac-8201-489b-b5f6-91f958bf9060": [
@@ -57083,22 +56828,6 @@
 "year": 1979
 }
 ],
-"9ddd7abc-9e1b-471d-8031-583bc6bc8be9": [
-{
-"cc": [],
-"human": true,
-"q": "Q7315",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Pyotr Ilyich Tchaikovsky",
-"es": "Piotr Ilich Chaikovski",
-"fr": "Piotr Ilitch Tchaïkovski"
-},
-"year": 1840
-}
-],
 "9de8f66e-3cd1-4f11-8328-38200f0612b0": [
 {
 "cc": [
@@ -57130,23 +56859,22 @@
 "year": 1999
 }
 ],
-"9dee40b2-25ad-404c-9c9a-139feffd4b57": [
+"9ded1781-b1e1-4204-aca0-dc1db00febe4": [
 {
 "cc": [
-"US",
-"GR"
+"BR"
 ],
 "human": true,
-"q": "Q128297",
+"q": "Q3030305",
 "sex": [
-"Q6581072"
+"Q6581097"
 ],
 "wiki": {
-"en": "Maria Callas",
-"es": "Maria Callas",
-"fr": "Maria Callas"
+"en": "Raphael Rabello",
+"es": "Raphael Rabello",
+"fr": "Raphael Rabello"
 },
-"year": 1923
+"year": 1962
 }
 ],
 "9def2ea7-8d58-43db-93f5-123768ae62e8": [
@@ -57614,6 +57342,23 @@
 "year": 1952
 }
 ],
+"9ee04395-b4b2-437c-bd9b-59816059476f": [
+{
+"cc": [
+"GB"
+],
+"human": true,
+"q": "Q547626",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Animals on Wheels",
+"fr": "Andrew Coleman"
+},
+"year": 2000
+}
+],
 "9ef5e5a0-00c0-43a6-af97-63f214cce2c9": [
 {
 "cc": [
@@ -57911,24 +57656,6 @@
 "fr": "Big Thief"
 },
 "year": 2015
-}
-],
-"9f83001a-fd49-4efb-a835-05ee6922a10d": [
-{
-"cc": [
-"DE"
-],
-"human": true,
-"q": "Q160706",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Carlos Kleiber",
-"es": "Carlos Kleiber",
-"fr": "Carlos Kleiber"
-},
-"year": 1930
 }
 ],
 "9f870653-72b0-4c6d-8c59-439a95963e09": [
@@ -59198,22 +58925,6 @@
 "year": 1945
 }
 ],
-"a3546087-fe59-47d3-a3a8-42d58e2573c7": [
-{
-"cc": [],
-"human": true,
-"q": "Q164475",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Arcangelo Corelli",
-"es": "Arcangelo Corelli",
-"fr": "Arcangelo Corelli"
-},
-"year": 1653
-}
-],
 "a357b4fb-b0ca-4b4e-9b6b-2030bb2ce2d6": [
 {
 "cc": [
@@ -60429,22 +60140,6 @@
 "year": 1989
 }
 ],
-"a693df4a-8762-4a45-b7fd-6695b558385e": [
-{
-"cc": [],
-"human": true,
-"q": "Q7311",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Giacomo Puccini",
-"es": "Giacomo Puccini",
-"fr": "Giacomo Puccini"
-},
-"year": 1858
-}
-],
 "a6986a11-59e6-4f6e-b8b3-c47260d978f2": [
 {
 "cc": [
@@ -61040,24 +60735,6 @@
 "fr": "El Último de la Fila"
 },
 "year": 1985
-}
-],
-"a8dbf22f-9788-4cf6-a0df-c9244384f295": [
-{
-"cc": [
-"BR"
-],
-"human": true,
-"q": "Q203514",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Heitor Villa-Lobos",
-"es": "Heitor Villa-Lobos",
-"fr": "Heitor Villa-Lobos"
-},
-"year": 1887
 }
 ],
 "a8eaa200-371a-44ad-8ca6-913b12de0e9d": [
@@ -61985,6 +61662,21 @@
 "year": 1935
 }
 ],
+"ab80d6b3-0caf-4040-9a9a-6ed3c88d941d": [
+{
+"cc": [
+"DK"
+],
+"human": false,
+"q": "Q310162",
+"sex": [],
+"wiki": {
+"en": "Of the Wand & the Moon",
+"fr": "Of the Wand and the Moon"
+},
+"year": 1998
+}
+],
 "ab99a52c-f85a-4a40-98a0-791c37a91779": [
 {
 "cc": [],
@@ -62631,22 +62323,6 @@
 "year": 1976
 }
 ],
-"ad79836d-9849-44df-8789-180bbc823f3c": [
-{
-"cc": [],
-"human": true,
-"q": "Q1340",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Antonio Vivaldi",
-"es": "Antonio Vivaldi",
-"fr": "Antonio Vivaldi"
-},
-"year": 1678
-}
-],
 "ad82dd72-0df3-4a09-8d7a-1af9c9e80522": [
 {
 "cc": [
@@ -62663,6 +62339,24 @@
 "fr": "Patsy Cline"
 },
 "year": 1932
+}
+],
+"ad92ec10-7f8b-4f9a-a0a0-c02982722b6c": [
+{
+"cc": [
+"PE"
+],
+"human": true,
+"q": "Q2605806",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Chabuca Granda",
+"es": "Chabuca Granda",
+"fr": "Chabuca Granda"
+},
+"year": 1920
 }
 ],
 "ad93763f-9bab-4a3f-a476-22fc9504bef3": [
@@ -62729,6 +62423,24 @@
 "en": "Jaidev"
 },
 "year": 1919
+}
+],
+"ada1a988-1510-45e8-9cb2-268a36d19d5a": [
+{
+"cc": [
+"BR"
+],
+"human": true,
+"q": "Q273347",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Margareth Menezes",
+"es": "Margareth Menezes",
+"fr": "Margareth Menezes"
+},
+"year": 1962
 }
 ],
 "ada7a83c-e3e1-40f1-93f9-3e73dbc9298a": [
@@ -62902,26 +62614,6 @@
 "year": 1988
 }
 ],
-"ae0b2424-d4c5-4c54-82ac-fe3be5453270": [
-{
-"cc": [
-"AT",
-"EE",
-"SU"
-],
-"human": true,
-"q": "Q189534",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Arvo Pärt",
-"es": "Arvo Pärt",
-"fr": "Arvo Pärt"
-},
-"year": 1935
-}
-],
 "ae2d4af4-6b37-42f9-80d3-052ee958515b": [
 {
 "cc": [
@@ -63021,6 +62713,21 @@
 "fr": "Jesu (groupe)"
 },
 "year": 2003
+}
+],
+"ae79e6ff-72ce-4877-a0dc-dc2a5c1ad407": [
+{
+"cc": [
+"FI"
+],
+"human": false,
+"q": "Q1756151",
+"sex": [],
+"wiki": {
+"en": "Tenhi",
+"fr": "Tenhi"
+},
+"year": null
 }
 ],
 "ae7defd2-004f-4d98-a06b-251fd73d07c7": [
@@ -64859,22 +64566,6 @@
 "year": 1949
 }
 ],
-"b29a3b55-785c-4072-9daf-0153cac864b6": [
-{
-"cc": [],
-"human": true,
-"q": "Q1145",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Jean-Philippe Rameau",
-"es": "Jean-Philippe Rameau",
-"fr": "Jean-Philippe Rameau"
-},
-"year": 1683
-}
-],
 "b2a25158-0e8a-4ce2-92e8-9ab13e28d53a": [
 {
 "cc": [
@@ -65156,24 +64847,6 @@
 "fr": "Us3"
 },
 "year": 1991
-}
-],
-"b37b4bed-a7ec-4d2f-940b-7fad6d308c6e": [
-{
-"cc": [
-"US"
-],
-"human": true,
-"q": "Q15430653",
-"sex": [
-"Q6581072"
-],
-"wiki": {
-"en": "Caroline Shaw",
-"es": "Caroline Shaw",
-"fr": "Caroline Shaw"
-},
-"year": 1982
 }
 ],
 "b38225b8-8e5f-42aa-bcdc-7bae5b5bdab3": [
@@ -65774,19 +65447,6 @@
 "fr": "Team Dresch"
 },
 "year": 1993
-}
-],
-"b51490c8-fd5c-47fb-873e-20110fc4a149": [
-{
-"cc": [],
-"human": false,
-"q": "Q2564621",
-"sex": [],
-"wiki": {
-"en": "Gothic Voices",
-"es": "Gothic Voices"
-},
-"year": 1981
 }
 ],
 "b5179744-f217-4455-9d8b-17b8d4fdeb93": [
@@ -67564,22 +67224,6 @@
 "year": 1965
 }
 ],
-"b972f589-fb0e-474e-b64a-803b0364fa75": [
-{
-"cc": [],
-"human": true,
-"q": "Q254",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Wolfgang Amadeus Mozart",
-"es": "Wolfgang Amadeus Mozart",
-"fr": "Wolfgang Amadeus Mozart"
-},
-"year": 1756
-}
-],
 "b9a23705-56e8-4fb6-9543-7f43ab62eac7": [
 {
 "cc": [
@@ -68683,6 +68327,22 @@
 "year": 1937
 }
 ],
+"bcba867b-fc89-488b-aee1-f2a588af2b45": [
+{
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q7514167",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Silas Hogan"
+},
+"year": 1911
+}
+],
 "bcc5fb7c-e8c8-4c2e-8f64-c46f1ea2b974": [
 {
 "cc": [
@@ -68933,24 +68593,6 @@
 "year": 1949
 }
 ],
-"bd941ba5-703b-44ec-8f56-1028cb0e30b3": [
-{
-"cc": [
-"FR"
-],
-"human": true,
-"q": "Q143100",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Josquin des Prez",
-"es": "Josquin des Prés",
-"fr": "Josquin des Prés"
-},
-"year": 1440
-}
-],
 "bdacc37b-8633-4bf8-9dd5-4662ee651aec": [
 {
 "cc": [
@@ -69017,22 +68659,6 @@
 "fr": "Heart"
 },
 "year": 1973
-}
-],
-"bdbd99ab-3f4b-4028-9306-cd71d8695fbc": [
-{
-"cc": [
-"US"
-],
-"human": false,
-"q": "Q258427",
-"sex": [],
-"wiki": {
-"en": "Anonymous 4",
-"es": "Anonymous 4",
-"fr": "Anonymous 4"
-},
-"year": 1986
 }
 ],
 "bdbed61b-6a7e-41b2-b9ba-2c42c65128a9": [
@@ -69219,24 +68845,6 @@
 "fr": "Idles"
 },
 "year": null
-}
-],
-"be50643c-0377-4968-b48c-47e06b2e2a3b": [
-{
-"cc": [
-"FR"
-],
-"human": true,
-"q": "Q4700",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Claude Debussy",
-"es": "Claude Debussy",
-"fr": "Claude Debussy"
-},
-"year": 1862
 }
 ],
 "be540c02-7898-4b79-9acc-c8122c7d9e83": [
@@ -70185,6 +69793,22 @@
 "year": null
 }
 ],
+"c1139317-02cf-4310-8722-93a095f5b1fa": [
+{
+"cc": [
+"BR"
+],
+"human": false,
+"q": "Q1787165",
+"sex": [],
+"wiki": {
+"en": "Leandro e Leonardo",
+"es": "Leandro & Leonardo",
+"fr": "Leandro e Leonardo"
+},
+"year": null
+}
+],
 "c118bc97-11a7-41dc-a55e-48c3bcf22ac2": [
 {
 "cc": [
@@ -70201,22 +69825,6 @@
 "year": 1991
 }
 ],
-"c130b0fb-5dce-449d-9f40-1437f889f7fe": [
-{
-"cc": [],
-"human": true,
-"q": "Q7349",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Joseph Haydn",
-"es": "Joseph Haydn",
-"fr": "Joseph Haydn"
-},
-"year": 1732
-}
-],
 "c1341251-e2c7-4eae-989c-645f0c22487c": [
 {
 "cc": [
@@ -70231,22 +69839,6 @@
 "fr": "Cirith Ungol (groupe)"
 },
 "year": 1972
-}
-],
-"c1380b12-3909-47d8-a5fd-d20e76123310": [
-{
-"cc": [],
-"human": true,
-"q": "Q132682",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Modest Mussorgsky",
-"es": "Modest Músorgski",
-"fr": "Modeste Moussorgski"
-},
-"year": 1839
 }
 ],
 "c14b4180-dc87-481e-b17a-64e4150f90f6": [
@@ -70735,26 +70327,6 @@
 "fr": "Kent (groupe)"
 },
 "year": 1990
-}
-],
-"c278de2c-9696-4fdf-a919-0781cd945e2c": [
-{
-"cc": [
-"US",
-"CH",
-"FR"
-],
-"human": true,
-"q": "Q7314",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Igor Stravinsky",
-"es": "Ígor Stravinski",
-"fr": "Igor Stravinsky"
-},
-"year": 1882
 }
 ],
 "c27cac8e-4c4a-48c0-a4ba-41399b9c176d": [
@@ -71551,6 +71123,24 @@
 "year": 2002
 }
 ],
+"c4ce79b8-8a46-4fd7-ba92-c4bfff13c537": [
+{
+"cc": [
+"ZW"
+],
+"human": true,
+"q": "Q525842",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Chiwoniso Maraire",
+"es": "Chiwoniso Maraire",
+"fr": "Chiwoniso Maraire"
+},
+"year": 1976
+}
+],
 "c4d700ae-d74a-4202-a93d-ba1e84216cfd": [
 {
 "cc": [
@@ -72116,22 +71706,6 @@
 "year": 1918
 }
 ],
-"c62f7472-68e0-40b1-a244-f50c3cf88866": [
-{
-"cc": [
-"DE"
-],
-"human": false,
-"q": "Q3479097",
-"sex": [],
-"wiki": {
-"en": "Sequentia (group)",
-"es": "Sequentia (grupo musical)",
-"fr": "Sequentia (groupe musical)"
-},
-"year": 1977
-}
-],
 "c63263f7-3b04-49d2-80ce-ff434704dde7": [
 {
 "cc": [
@@ -72162,6 +71736,24 @@
 "fr": "La Chat"
 },
 "year": 1978
+}
+],
+"c671df79-7232-44ce-bef9-e8b5c60a9953": [
+{
+"cc": [
+"VU"
+],
+"human": true,
+"q": "Q934435",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Vanessa Quai",
+"es": "Vanessa Quai",
+"fr": "Vanessa Quai"
+},
+"year": 1988
 }
 ],
 "c67f3a5f-f771-4788-9801-ef29c796d72e": [
@@ -72264,40 +71856,6 @@
 "year": 1991
 }
 ],
-"c6c6f154-b3b8-4f82-a500-589373f41556": [
-{
-"cc": [],
-"human": true,
-"q": "Q192958",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Carlo Gesualdo",
-"es": "Carlo Gesualdo",
-"fr": "Carlo Gesualdo"
-},
-"year": 1566
-}
-],
-"c6e5c5f4-984e-432a-87b8-b6afa288bca1": [
-{
-"cc": [
-"FR"
-],
-"human": true,
-"q": "Q151593",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Olivier Messiaen",
-"es": "Olivier Messiaen",
-"fr": "Olivier Messiaen"
-},
-"year": 1908
-}
-],
 "c6f9dc60-8313-4a95-9edc-0b6913bf4159": [
 {
 "cc": [
@@ -72330,24 +71888,6 @@
 "fr": "Keane (groupe)"
 },
 "year": 1995
-}
-],
-"c70d12a2-24fe-4f83-a6e6-57d84f8efb51": [
-{
-"cc": [
-"DE"
-],
-"human": true,
-"q": "Q7294",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Johannes Brahms",
-"es": "Johannes Brahms",
-"fr": "Johannes Brahms"
-},
-"year": 1833
 }
 ],
 "c716b092-c81a-44c0-8e34-36c6f0810936": [
@@ -73032,22 +72572,6 @@
 "year": 1947
 }
 ],
-"c8db3d2b-19d8-4dc7-b2cb-deea37aa274a": [
-{
-"cc": [
-"GB"
-],
-"human": false,
-"q": "Q771012",
-"sex": [],
-"wiki": {
-"en": "Hilliard Ensemble",
-"es": "Hilliard Ensemble",
-"fr": "The Hilliard Ensemble"
-},
-"year": 1974
-}
-],
 "c8dd5b47-a9c7-4dc8-be8f-ec089a622599": [
 {
 "cc": [
@@ -73321,6 +72845,22 @@
 "fr": "Flying Colors"
 },
 "year": 2012
+}
+],
+"c9f667d8-2da2-4aea-81cd-a42f3affc560": [
+{
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q1604599",
+"sex": [],
+"wiki": {
+"en": "Heltah Skeltah",
+"es": "Heltah Skeltah",
+"fr": "Heltah Skeltah"
+},
+"year": null
 }
 ],
 "ca04e657-2ffc-4949-9150-cb43d9f231e2": [
@@ -73895,22 +73435,6 @@
 "fr": "Quicksilver Messenger Service"
 },
 "year": 1965
-}
-],
-"cbb8b66c-dab8-43dc-918e-b1af27d20e6f": [
-{
-"cc": [],
-"human": true,
-"q": "Q232235",
-"sex": [
-"Q6581072"
-],
-"wiki": {
-"en": "Barbara Strozzi",
-"es": "Barbara Strozzi",
-"fr": "Barbara Strozzi"
-},
-"year": 1619
 }
 ],
 "cbc83fb1-2c23-4ad1-9187-594b30da3f21": [
@@ -74704,6 +74228,22 @@
 "fr": "Bladee"
 },
 "year": 1994
+}
+],
+"cd72e086-d7a8-4fd8-a6b8-829229a28e8c": [
+{
+"cc": [
+"KP"
+],
+"human": false,
+"q": "Q708556",
+"sex": [],
+"wiki": {
+"en": "Pochonbo Electronic Ensemble",
+"es": "Conjunto Electrónico de Pochonbo",
+"fr": "Pochonbo Electronic Ensemble"
+},
+"year": null
 }
 ],
 "cd7af012-dba3-4eb6-8fc4-86d891b0657e": [
@@ -75728,22 +75268,6 @@
 "year": 1968
 }
 ],
-"cfb00fff-8895-484a-b459-f050d70abe2c": [
-{
-"cc": [],
-"human": true,
-"q": "Q57286",
-"sex": [
-"Q6581072"
-],
-"wiki": {
-"en": "Fanny Hensel",
-"es": "Fanny Mendelssohn",
-"fr": "Fanny Mendelssohn"
-},
-"year": 1805
-}
-],
 "cfb45d94-6409-4ba0-969c-e3d517bfb87d": [
 {
 "cc": [
@@ -76513,22 +76037,6 @@
 "year": 1990
 }
 ],
-"d1cf7a39-f268-45e8-bbc0-6cea5c0272cf": [
-{
-"cc": [],
-"human": true,
-"q": "Q208375",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "William Byrd",
-"es": "William Byrd",
-"fr": "William Byrd (compositeur)"
-},
-"year": 1544
-}
-],
 "d1f8ab94-3e6b-487e-865d-bbbdf30312e7": [
 {
 "cc": [
@@ -76917,24 +76425,6 @@
 "fr": "Hans-Peter Lindstrøm"
 },
 "year": 1973
-}
-],
-"d2ced2f1-6b58-47cf-ae87-5943e2ab6d99": [
-{
-"cc": [
-"AT"
-],
-"human": true,
-"q": "Q154895",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Herbert von Karajan",
-"es": "Herbert von Karajan",
-"fr": "Herbert von Karajan"
-},
-"year": 1908
 }
 ],
 "d2db1078-c170-4e22-b261-14f3ad60a690": [
@@ -80912,22 +80402,6 @@
 "year": 1965
 }
 ],
-"ddea5540-2c7d-4266-8507-b367c2635d35": [
-{
-"cc": [],
-"human": true,
-"q": "Q9695",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Henry Purcell",
-"es": "Henry Purcell",
-"fr": "Henry Purcell"
-},
-"year": 1659
-}
-],
 "ddf271e5-3505-4e08-8d08-d488b22550f7": [
 {
 "cc": [
@@ -81512,6 +80986,21 @@
 "year": 1987
 }
 ],
+"e0458faa-82b2-4011-b851-6a0ed1f5a0e6": [
+{
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q20684179",
+"sex": [],
+"wiki": {
+"en": "Ho99o9",
+"fr": "Ho99o9"
+},
+"year": null
+}
+],
 "e062ce8b-19cc-4308-b37b-f62b7adfb6c2": [
 {
 "cc": [
@@ -82057,24 +81546,6 @@
 "year": null
 }
 ],
-"e1d521ea-5b97-4981-987c-ba988b2a87d7": [
-{
-"cc": [
-"FR"
-],
-"human": true,
-"q": "Q187192",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Erik Satie",
-"es": "Erik Satie",
-"fr": "Erik Satie"
-},
-"year": 1866
-}
-],
 "e1deae56-c8f0-4e73-8264-f4b02dfc051c": [
 {
 "cc": [
@@ -82357,22 +81828,6 @@
 "year": 1921
 }
 ],
-"e29c77e6-3bc0-4bea-90ed-4caff60f6bc3": [
-{
-"cc": [],
-"human": true,
-"q": "Q207789",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Thomas Tallis",
-"es": "Thomas Tallis",
-"fr": "Thomas Tallis"
-},
-"year": 1505
-}
-],
 "e2af3275-06f0-482f-b687-ff9f24b40aff": [
 {
 "cc": [
@@ -82389,25 +81844,6 @@
 "fr": "Lounès Matoub"
 },
 "year": 1956
-}
-],
-"e2b294b7-f705-4317-a96b-fd94da3719e5": [
-{
-"cc": [
-"RU",
-"SU"
-],
-"human": true,
-"q": "Q152043",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Mstislav Rostropovich",
-"es": "Mstislav Rostropóvich",
-"fr": "Mstislav Rostropovitch"
-},
-"year": 1927
 }
 ],
 "e2e98f64-4b5b-497f-8534-7da6622361be": [
@@ -82826,6 +82262,23 @@
 "year": 1942
 }
 ],
+"e41ee282-e6ef-4c78-8c25-9df828f9393f": [
+{
+"cc": [
+"HT"
+],
+"human": true,
+"q": "Q2188782",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Toto Bissainthe",
+"fr": "Toto Bissainthe"
+},
+"year": 1934
+}
+],
 "e4356a15-5acc-400d-a707-592d66922e28": [
 {
 "cc": [
@@ -82986,6 +82439,21 @@
 "en": "The Brides of Funkenstein"
 },
 "year": 1978
+}
+],
+"e497aa76-e7de-4845-a4b7-e27bb9fc9967": [
+{
+"cc": [
+"DE"
+],
+"human": false,
+"q": "Q1265595",
+"sex": [],
+"wiki": {
+"en": "Dune (band)",
+"fr": "Dune (groupe)"
+},
+"year": 1995
 }
 ],
 "e49dd402-2297-4192-a359-48b233d39cd4": [
@@ -83315,24 +82783,6 @@
 "en": "Luedji Luna"
 },
 "year": 1987
-}
-],
-"e5460370-96aa-40bc-804b-8f722950e16f": [
-{
-"cc": [
-"NL"
-],
-"human": true,
-"q": "Q377032",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Simeon ten Holt",
-"es": "Simeon ten Holt",
-"fr": "Simeon ten Holt"
-},
-"year": 1923
 }
 ],
 "e54e065f-0ce6-4779-9a9a-afd7b997471f": [
@@ -85082,6 +84532,21 @@
 "year": 1988
 }
 ],
+"ea214250-3fe3-4b10-9904-bf3814715720": [
+{
+"cc": [
+"FR"
+],
+"human": false,
+"q": "Q464874",
+"sex": [],
+"wiki": {
+"en": "Métal Urbain",
+"fr": "Métal Urbain"
+},
+"year": 1976
+}
+],
 "ea321799-9b1d-4e74-a074-a5facf597d82": [
 {
 "cc": [
@@ -85580,24 +85045,6 @@
 "fr": "TV on the Radio"
 },
 "year": 2001
-}
-],
-"eb87b85e-857d-4c11-8aa9-4c55f3b54880": [
-{
-"cc": [
-"US"
-],
-"human": true,
-"q": "Q309648",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Charles Ives",
-"es": "Charles Ives",
-"fr": "Charles Ives"
-},
-"year": 1874
 }
 ],
 "eb90c8b8-d733-4c14-a293-105c3d1ba9b3": [
@@ -86692,22 +86139,6 @@
 "year": 1914
 }
 ],
-"eefd7c1e-abcf-4ccc-ba60-0fd435c9061f": [
-{
-"cc": [],
-"human": true,
-"q": "Q1511",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Richard Wagner",
-"es": "Richard Wagner",
-"fr": "Richard Wagner"
-},
-"year": 1813
-}
-],
 "ef013257-e584-410e-88e8-05ea9ae9ea3a": [
 {
 "cc": [
@@ -86938,24 +86369,6 @@
 "fr": "Keyshia Cole"
 },
 "year": 1981
-}
-],
-"ef8694eb-09d9-4695-8eee-1c2717564a37": [
-{
-"cc": [
-"FR"
-],
-"human": true,
-"q": "Q230412",
-"sex": [
-"Q6581072"
-],
-"wiki": {
-"en": "Lili Boulanger",
-"es": "Lili Boulanger",
-"fr": "Lili Boulanger"
-},
-"year": 1894
 }
 ],
 "ef8c4ade-2712-408a-bf49-aeeb59296f78": [
@@ -87855,22 +87268,6 @@
 "fr": "Deep Dish"
 },
 "year": null
-}
-],
-"f1bedf1f-4445-4651-9c35-f4a3f3860a13": [
-{
-"cc": [],
-"human": true,
-"q": "Q7317",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Giuseppe Verdi",
-"es": "Giuseppe Verdi",
-"fr": "Giuseppe Verdi"
-},
-"year": 1813
 }
 ],
 "f1c0d18c-6101-4aa2-ae47-8df5b7280fde": [
@@ -89469,24 +88866,6 @@
 "year": 1941
 }
 ],
-"f61c909a-db95-4a61-bc23-65a86e0d2907": [
-{
-"cc": [
-"AT"
-],
-"human": true,
-"q": "Q78475",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Alban Berg",
-"es": "Alban Berg",
-"fr": "Alban Berg"
-},
-"year": 1885
-}
-],
 "f644d496-87f8-42d4-aeff-71c5708e8a01": [
 {
 "cc": [
@@ -89906,6 +89285,21 @@
 "en": "Peshay"
 },
 "year": 1970
+}
+],
+"f7cfcbd7-7fb6-41cc-925d-4cd94fb6b230": [
+{
+"cc": [
+"US"
+],
+"human": false,
+"q": "Q3485581",
+"sex": [],
+"wiki": {
+"en": "Six Finger Satellite",
+"fr": "Six Finger Satellite"
+},
+"year": 1988
 }
 ],
 "f7df5df4-4dfa-459d-972b-1ba051c15ddc": [
@@ -90347,22 +89741,6 @@
 "year": 1983
 }
 ],
-"f91e3a88-24ee-4563-8963-fab73d2765ed": [
-{
-"cc": [],
-"human": true,
-"q": "Q7312",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Franz Schubert",
-"es": "Franz Schubert",
-"fr": "Franz Schubert"
-},
-"year": 1797
-}
-],
 "f931ccfa-5c64-4bee-94c0-32fb1a6876c3": [
 {
 "cc": [
@@ -90583,24 +89961,6 @@
 "year": 1972
 }
 ],
-"fa19a8b6-e7f4-40d4-af15-7a7c41ac7d8f": [
-{
-"cc": [
-"FR"
-],
-"human": true,
-"q": "Q104919",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Gabriel Fauré",
-"es": "Gabriel Fauré",
-"fr": "Gabriel Fauré"
-},
-"year": 1845
-}
-],
 "fa209319-6d7b-4a20-b445-62186ec41e0d": [
 {
 "cc": [
@@ -90816,21 +90176,6 @@
 "fr": "Swervedriver"
 },
 "year": 1989
-}
-],
-"fa70a305-d6fd-46b5-8dda-1f202deca076": [
-{
-"cc": [
-"VA"
-],
-"human": false,
-"q": "Q1236085",
-"sex": [],
-"wiki": {
-"en": "Sistine Chapel Choir",
-"fr": "Chœur de la chapelle Sixtine"
-},
-"year": 1471
 }
 ],
 "fa7dae50-95f8-434b-af06-c8cdb3c9471a": [
@@ -91708,25 +91053,6 @@
 "fr": "Karlheinz Stockhausen"
 },
 "year": 1928
-}
-],
-"fd14da1b-3c2d-4cc8-9ca6-fc8c62ce6988": [
-{
-"cc": [
-"HU",
-"US"
-],
-"human": true,
-"q": "Q83326",
-"sex": [
-"Q6581097"
-],
-"wiki": {
-"en": "Béla Bartók",
-"es": "Béla Bartók",
-"fr": "Béla Bartók"
-},
-"year": 1881
 }
 ],
 "fd1a2d9d-9bb6-44de-83a3-41560658aba9": [

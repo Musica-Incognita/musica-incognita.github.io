@@ -1,20 +1,21 @@
 # Musica Incognita documentation
 
-*English · [Français](README.fr.md)*
+*English · [Français](fr/README.md)*
 
-Every document exists in English (`name.md`, the reference) and in French (`name.fr.md`), with the same structure: a
+Every document exists in English (the reference) and in French in `docs/fr/`, under the same name and with the same structure: a
 change is made in both (checked by `tests/test_docs.py`).
 
 | Document | Content |
 |---|---|
 | [data.md](data.md) | Data: build chain, sources, seed format, conventions, display rules, aggregate ranking, check reports, procedures (adding an artist, a subgenre, a ranking) |
 | [api.md](api.md) | Read-only static API (`/api/*.json`): addresses and format |
+| [classical.md](classical.md), [classical-api.md](classical-api.md) | Classical music site (`/classical/`): data, seed format, differences from the main site; its read-only static API |
 | [languages.md](languages.md) | Site languages: files, interface texts, loading, adding a language |
 | [rankings-wanted.md](rankings-wanted.md) | Rankings: coverage by family, leads, rejected lists |
 | [design-system/](design-system/) | Interface: foundations (tokens, family colours, typography), components and size scale, page templates, desktop and mobile, findings; [online catalogue](https://musica-incognita.github.io/docs/design-system/catalogue.html) |
-| [screenshots/](screenshots/) | Screenshots used by the READMEs |
+| [screenshots/](screenshots/) | Screenshots used by the READMEs and by the classical site's page |
 
-The commands are gathered in `scripts/make.py` (`site`, `check`, `serve`, `images`, `captures`, `data`, `all`); the licenses
+The commands are gathered in `scripts/make.py` (`site`, `check`, `serve`, `images`, `screenshots`, `data`, `all`); the licenses
 are in [LICENSE](../LICENSE) (code) and [LICENSE-DATA.md](../LICENSE-DATA.md) (editorial content).
 
 ## Building and publishing
@@ -26,10 +27,11 @@ and is not versioned.
 _site/index.html, 404.html       pages (template src/index.html)
 _site/artist/, subgenre/, …      one page per address, with title, description and preview image in English
 _site/robots.txt                 search engines excluded (with <meta name="robots" content="noindex">)
-_site/assets/app.css, app.js     copies of src/style.css and src/app.js
+_site/assets/app.css, app.js     from src/style.css, and src/app.js followed by src/main.js
 _site/assets/db.js               data (window.MI_DB, compact database)
 _site/docs/design-system/        component catalogue
 _site/api/                       static API (JSON, scripts/api.py)
+_site/classical/                 classical music site (data and pages: scripts/classical.py)
 _site/…                          copy of src/static/: fonts, logo, icons, manifest, preview images, favicon
 ```
 
@@ -39,7 +41,7 @@ changed. The other files (fonts, logo, icons, preview images) rarely change and 
 browser opens (the site cannot be opened with `file://`).
 
 On every push to `main`, GitHub Actions (`.github/workflows/pages.yml`) runs `build.py`, `check.py --static` and the
-interface tests (`tests/navigateur/`, Playwright and its headless Chromium) with Python 3.12, then publishes
+interface tests (`tests/browser/`, Playwright and its headless Chromium) with Python 3.12, then publishes
 `_site/` to GitHub Pages; a failed check or test blocks publication. The build job has read-only rights; only the
 publishing job can deploy. Actions are pinned by commit hash.
 
@@ -47,6 +49,6 @@ publishing job can deploy. Actions are pinned by commit hash.
 
 A major or minor version (`X.Y.0`) comes from merging a version branch into `main`, with a `vX.Y.0` tag on the merge
 commit. Full procedure (documentation, changelog, screenshots, checks, merge, online verification, deletion of the
-branch): [.claude/skills/mise-en-prod/SKILL.md](../.claude/skills/mise-en-prod/SKILL.md).
+branch): [.claude/skills/release/SKILL.md](../.claude/skills/release/SKILL.md).
 `python3 scripts/verify_live.py` waits for the publication, then checks that the public site serves the expected version
 and commit and that its main pages display without errors.

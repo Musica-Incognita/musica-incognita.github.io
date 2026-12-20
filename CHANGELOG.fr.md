@@ -5,6 +5,31 @@
 Évolutions de Musica Incognita, version par version. Le numéro x.y vient du dernier tag git `vX.Y.0` ; le troisième
 chiffre compte les commits publiés depuis ce tag (voir les paramètres du site).
 
+## 4.0.0 (2026-12-20)
+
+Une grosse version : le site de musique classique arrive, et en coulisses tout le code est réorganisé et passe en anglais.
+
+- Le site de musique classique rejoint Musica Incognita, sous `/classical/` : compositeurs, œuvres et enregistrements recommandés, par formation et par époque. Un seul numéro de version pour les deux sites.
+- Le site principal n'a plus de famille « Musique classique » : ses compositeurs, ses interprètes et leurs œuvres sont sur le site classique, avec ceux de « Musique sacrée & polyphonie » et quelques contemporains (Cage, Pärt, Adams…). « Classique moderne, Expérimental & BO » devient « Expérimental & BO » et change d'adresse. 22 familles au lieu de 23.
+- Classique : une adresse inconnue ne donne plus de page blanche, « née en » pour les compositrices, années approximatives signalées dans l'aperçu des liens, et le retour en arrière rend une recherche filtrée comme on l'a trouvée.
+- Sur les deux sites : Qobuz rejoint les services d'écoute.
+- Sur les deux sites : le menu « Écouter » s'ouvre toujours à côté de l'album cliqué, et la dernière langue choisie l'emporte sur une connexion lente.
+- La dernière tuile de l'accueil est un gros bouton vers l'autre site, avec son nom et ses chiffres ; le même lien se trouve dans les paramètres, sur toutes les pages. Un court écran marque le passage : le logo se retourne pour montrer celui de l'autre site, et le fond passe de la couleur de l'un à celle de l'autre.
+- Site principal : plus de blanc ni de noir purs. Le fond clair est un gris très pâle (`#eeeeee`), et les autres couleurs claires sont un peu plus foncées pour rester aussi lisibles.
+- Recherche, sur les deux sites : « altin gun » trouve Altın Gün, « lindstrom » trouve Lindstrøm (lettres ı, ø, ł, đ, ð).
+- Classique : 22 répertoires de plus (Opéra russe, Polyphonie anglaise, Réforme de Gluck, Orchestre américain, Concerto pour violoncelle romantique…), soit 92, plus de 600 œuvres et 276 compositeurs et compositrices.
+- Classique : un deuxième enregistrement conseillé pour 62 œuvres « Pour commencer », souvent très différent du premier (instruments d'époque, version récente ou historique).
+- Classique : onze compositrices de plus, de Cozzolani (1650) à Anna Thorvaldsdottir (2022), avec douze œuvres : Leonarda, Montgeroult, Szymanowska, Emilie Mayer, Ethel Smyth, Pejačević, Tailleferre, Saariaho, Unsuk Chin. Elles sont maintenant 34.
+- Classique : la fiche d'un compositeur montre 5 œuvres avant « Afficher plus » au lieu de 10, celles « Pour commencer » d'abord. Sur l'accueil, « Par où commencer » remplit exactement trois lignes, sur mobile aussi.
+- Classique : sur la fiche d'un compositeur ou d'une œuvre, la colonne « Informations générales » descend jusqu'en bas de la page, comme sur une fiche artiste du site principal.
+- Site principal : chaque sous-genre a désormais au moins 5 artistes. 46 artistes rejoignent les 21 plus petits : Métal Urbain, Ilê Aiyê, Chabuca Granda, Chiwoniso, Keiko Fuji, Rare Essence, The LOX…
+- Classement des albums : chaque album appartient maintenant à un artiste du site et figure sur sa fiche. *Saturday Night Fever*, qui y était deux fois, est 78e, sous Bee Gees ; trois compilations collectives en sortent (*The Indestructible Beat of Soweto*, *Dirty Dancing*, *Grease*).
+- Un album qu'un classement écrit autrement n'est plus en double sur la fiche de son artiste (*DS2* et *Dirty Sprite 2*, *F♯ A♯ ∞* et *F# A# Infinity*, *Super æ*, *Eli and the Thirteenth Confession*…).
+- Six nouveaux pays, 189 en tout, avec un artiste chacun : Liberia (Kapingbdi), Nouvelle-Calédonie (Gurejele), Corée du Nord (Pochonbo Electronic Ensemble), Oman (Salah Al Zadjali), Tadjikistan (The Academy of Maqâm) et Vanuatu (Vanessa Quai).
+- Carte du monde : les pays sans artiste sont affichés sous leur nom, et non plus sous leur code (« FM ») ; le Somaliland et le nord de Chypre, zones grises sans nom, sont affichés avec la Somalie et Chypre. Sur les téléphones très étroits (320 px), les pages ne défilent plus sur le côté.
+- Plus rapide : les pages d'accueil téléchargent 70 à 105 Ko de moins (polices), et le classement des albums s'affiche environ deux fois plus vite sur mobile.
+- Technique, sans effet sur les sites : les deux partagent un seul gabarit, une seule feuille de style et une seule application ; fichiers, code, commentaires, tests et messages des scripts sont tous en anglais. La documentation reste dans les deux langues, le français désormais dans `docs/fr/`. Pour vérifier tous les albums avec MusicBrainz, `MB_SCOPE=tout` devient `MB_SCOPE=all`.
+
 ## 3.5.x (publiée en continu depuis le 2026-12-16)
 
 - Accueil : chaque famille a son icône dans le titre de sa tuile (guitare, cornes du metal, boombox, saxophone, boule à facettes, djembé…).

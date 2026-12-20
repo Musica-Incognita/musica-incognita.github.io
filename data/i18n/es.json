@@ -22,8 +22,7 @@
   "middle-east-maghreb-asia": "Oriente Medio, Magreb y Asia",
   "western-northern-europe": "Europa Occidental y del Norte",
   "eastern-europe-balkans": "Europa del Este y Balcanes",
-  "modern-classical-experimental": "Clásica moderna, Experimental y Bandas sonoras",
-  "classical-music": "Música clásica"
+  "experimental-soundtracks": "Experimental y Bandas sonoras"
  },
  "subgenres": {
   "rock-n-roll": [
@@ -2231,8 +2230,8 @@
    "Música hecha de música: samples, collages y détournement, del manifiesto de Oswald a los mashups."
   ],
   "contemporary-avant-garde": [
-   "Música contemporánea y de vanguardia",
-   "La música culta de posguerra: azar, masas sonoras, pianola y escucha profunda."
+   "Vanguardia",
+   "Cintas, pianola, voz y collages: discos que son la obra misma."
   ],
   "minimalism": [
    "Minimalismo",
@@ -2266,10 +2265,6 @@
    "Glitch y microsound",
    "Los errores digitales como materia: clics, CD que saltan, ondas sinusoidales y minimalismo electrónico."
   ],
-  "sacred-music-polyphony": [
-   "Música sacra y polifonía",
-   "La polifonía renacentista y los coros litúrgicos, de Palestrina a nuestros días."
-  ],
   "exotica-space-age-pop": [
    "Exotica y space age pop",
    "Los sueños de islas lejanas y espacio exterior de los años 50: percusiones, cantos de pájaros, orquestas en estéreo."
@@ -2281,38 +2276,6 @@
   "video-game-music": [
    "Música de videojuegos",
    "De las melodías de 16 bits convertidas en clásicos a las bandas sonoras orquestales y electrónicas de los juegos independientes."
-  ],
-  "medieval-renaissance-music": [
-   "Música medieval y renacentista",
-   "El canto de Hildegarda, el Ars nova de Machaut, la polifonía de Josquin, Palestrina y Tallis, las canciones con laúd de Dowland."
-  ],
-  "baroque": [
-   "Barroco",
-   "Bajo continuo, contrapunto y virtuosismo: de la ópera naciente de Monteverdi a los conciertos de Vivaldi y a Bach."
-  ],
-  "classical-period": [
-   "Clasicismo",
-   "Claridad, forma sonata, sinfonía y cuarteto de cuerda: Gluck, Haydn, Mozart y Beethoven."
-  ],
-  "romanticism": [
-   "Romanticismo",
-   "Lieder, piano íntimo y orquestas inmensas: la expresión personal en el centro de la música."
-  ],
-  "opera": [
-   "Ópera",
-   "Bel canto, el drama de Verdi, el drama musical de Wagner y el verismo: los grandes escenarios líricos."
-  ],
-  "impressionism-french-music": [
-   "Impresionismo y música francesa",
-   "Colores, modos antiguos y timbres nuevos: Debussy, Ravel, Fauré, Lili Boulanger."
-  ],
-  "20th-century-modernism": [
-   "Modernismo del siglo XX",
-   "Atonalidad, ritmos bárbaros, folclore reinventado y vastos frescos: Stravinski, Schönberg, Bartók, Shostakóvich."
-  ],
-  "great-performers-recordings": [
-   "Grandes intérpretes y grabaciones",
-   "Discos de referencia: un intérprete, una lectura, una referencia."
   ]
  },
  "countries": {
@@ -2445,6 +2408,7 @@
   "MY": "Malasia",
   "MZ": "Mozambique",
   "NA": "Namibia",
+  "NC": "Nueva Caledonia",
   "NE": "Níger",
   "NG": "Nigeria",
   "NI": "Nicaragua",

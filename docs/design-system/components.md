@@ -1,6 +1,6 @@
 # Components
 
-*English · [Français](components.fr.md)*
+*English · [Français](../fr/design-system/components.md)*
 
 Inventory of the site's components, with their CSS class, anatomy and states. The mobile variants are described in
 [mobile.md](mobile.md).
@@ -130,7 +130,7 @@ and of menu options and `ol.al` rows (`--item-p`: `--s-1` / `--s-2` by default /
 - At the top, `.drawer-top`: “Settings” and a “Close” button. Then one `.setrow` per setting: label in Inter 500 `--t-sm` above its control, which
   takes the full width, in `--control-h`: theme, language (segmented controls `.lsw`), listening service (`select.field` list: “Ask each time” or a
   service), home page band (expanded or collapsed). The buttons of a segmented control share its width equally: the selected pill never changes size.
-- At the bottom, `.setfoot` under a `--line` rule: “About” link and version number (`--mut`), `--t-ui`.
+- At the bottom, solid `.btn.solid` pill to the other site (`#othersite`, full width, name on the left, arrow in a circle with inverted colours on the right, on hover, the colour of the site it leads to, `--to-solid` and `--to-on`: burgundy or black (white in dark mode), with the transition screen), then `.setfoot` under a `--line` rule: “About” link and version number (`--mut`), `--t-ui`.
 - Stays open after a choice (closed when following “About”); closed by “Close”, Escape or the scrim, focus returned to the button. While it is open, the
   rest of the page is out of reach (`inert`); the focus goes to “Close”. Outside the header in the HTML (it would otherwise stay under the scrim).
 
@@ -200,7 +200,7 @@ Variants:
 - **Service menu** `#lsmenu.lsmenu`: popover (top layer, never cut off by a scrolling table), under the button that opens
   it through CSS anchoring (`.anch` button, `--fg` border), flipped if there is not enough room, centred without
   anchoring. `--menu` background, `--g-4` border, `--r-md`, `--shadow-pop`; one link per service (Tidal, Spotify,
-  YouTube Music, Apple Music, Amazon Music, Deezer), `--t-ui`, `--el` background on hover, current service in 600.
+  YouTube Music, Apple Music, Amazon Music, Deezer, Qobuz), `--t-ui`, `--el` background on hover, current service in 600.
   Choosing a service opens its search and remembers it for every album. Closed by Escape (focus returned to the button), a
   click elsewhere, a second click on the button or focus leaving the menu.
 - **Inline list** `ul.inl`: md pills that act as buttons (the link covers the whole pill, tooltip on the `li`; hover: `--el-on`, `--line-on`), with the same background and outline as buttons, `--fg` text, detail in a `--mut` `<small>`
@@ -255,10 +255,13 @@ Variants:
 - Colour given by the `data-fam="<family>"` attribute (generated rules, see [foundations.md](foundations.md#family-colours)).
 - `--r-md` radius, clipped corners; `--f-2` background (two levels above the page).
 - **Title** `h4`: solid `--fs` strip, Archivo 700 `--t-lg` / `--lh-card`, `--on-fs` text; below it, number of subgenres and number of artists separated by a hyphen (Inter 400 `--t-sm`), the same as in the band of the family page.
-- **Icon** to the left of the title: one instrument, object or sign per family (`FAM_ICO` in `src/app.js`), line drawing, `--on-fs` colour, `--tile-ico` wide, centred on the height of the title; decorative (`aria-hidden`). A new family gets its own.
+- **Icon** to the left of the title: one instrument, object or sign per family (`FAM_ICO` in `src/main.js`), line drawing, `--on-fs` colour, `--tile-ico` wide, centred on the height of the title; decorative (`aria-hidden`). A new family gets its own.
 - **Body**: subgenres as an inline list without pills (`--t-sm`, `--fg`, the family's colour on hover), each followed by
   its number of artists in a `<small>`, from the most to the fewest artists, then in alphabetical order (`bySize()`).
 - Clipped to three lines (`.clip`, `--tile-lines`) with “Show all”; the card grows without changing column.
+- Hovered title (family, formation, era): a thin, light outline around the tile (`--bw`, `--fc` at 40%, `--o-line`), without a shadow.
+- **Tile of the other site** `.portal.other`, always the last one (`otherTile()` in `src/app.js`): a big button shaped like a tile, with an icon, the other site's name and round arrow button (inverted colours, on the right) on a solid `--fs` strip, then the four figures of its home page, centred in four equal columns, on one line and on the light `--f-2` background (`.o-figs`; number `--t-lg`, word `--t-xs`; long words are separated by a short one), in its own colour: beige with dark `--ink` text for the classical site (its burgundy would look too much like the hard rock one), black and grey for the main site; on hover, the button and all the texts turn together to a neighbouring shade (`--c-on` on the strip, `--c-fig` on the figures) the name is underlined and the same outline as the other tiles surrounds it (`--fc` is `--c-fig` there), without a shadow. A single link, over the whole tile, to the other site's home page: none to its families, so that nobody changes site without noticing. Its figures come from `build.py` (`PACK.other`).
+- **Transition screen** `.pass`: a click on this tile, or on the link in the “Settings” drawer, covers the page with the logo of the site being left, which flips like a coin to show the other one (`.disc`, `--pass-logo`, `--dur-flip`) while the background goes from this site's (`--pass-bg`) to the other's (`--pass-to`): light grey and cream, or black and dark burgundy in dark mode, and “Musica Incognita”; below the name, on reaching the classical site, the handwritten “Classical” label (`.pass-lab`) is written from left to right; the page reached opens under the same screen (`mi-pass` in `sessionStorage`), which fades out 0.7 s after the page is ready and the label written. No animation if the system asks for none. No screen when arriving any other way.
 
 ## Clipped block `.clip`
 - Height limited to two lines, three in a family card (`--clip-lines`, `--clip`), content hidden beyond that; `.open` or `.fits` (short content) removes the limit.
@@ -303,7 +306,8 @@ Variants:
     artists; subgenre: discography, see also), from the band's rule to the footer, against the right edge, `--line`
     left rule. The block is sticky under the header and the family rule, at least as high as the screen minus the
     header, the band and the footer (`--band-h`, `--foot-h`: measured by `src/app.js`, written as `:root` tokens in the
-    `#dyn` style sheet); below it, the column stays white. Without scrolling, the footer's rule (moved up by `--bw`)
+    `#dyn` style sheet); below it, the column stays white (subgenre, repertoire). Classical site, composer and work
+    pages (`.pg-info.fill`): the table itself goes down to the footer, its rows sharing the height; for a composer (`.last`), the last row (repertoires) takes what is left. Without scrolling, the footer's rule (moved up by `--bw`)
     covers the block's grey rule.
   - Mobile: full width, against the band's rule, above the content.
   - Table with a fixed layout (identical columns for everyone): label 40% (`--label-w`), `--s-5` margins at the edges

@@ -280,6 +280,10 @@
   "q": "Q44122",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
  },
+ "dmx": {
+  "not_family": ["2pac", "the-notorious-b-i-g"],
+  "note": "« frère » de 2Pac et de Notorious B.I.G. sur Wikidata : faux"
+ },
  "drexciya": {
   "members": ["the-other-people-place"],
   "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
@@ -892,6 +896,11 @@
   "members": ["yukihiro-takahashi", "kaela-kimura"],
   "note": "membre d'après Wikidata, absent de MusicBrainz"
  },
+ "salah-al-zadjali": {
+  "album_mbid": {"Min Kharej Al Sandouq": "c6ffd53a-eb97-49ee-a1f0-06d05fc821f4"},
+  "mbid": "6717ee9f-6492-42c1-b409-b680e1109781",
+  "note": "non trouvé par la recherche (autre écriture sur MusicBrainz)"
+ },
  "sally-nyolo": {
   "mbid": "424b6f2c-9cb8-40f6-9ee0-d03685659a2a",
   "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
@@ -964,6 +973,10 @@
   "mbid": "7d3d6c65-e053-4657-8705-0ca61bc012ad",
   "note": "Syd (ex-Syd tha Kyd, The Internet), pas le batteur Erin Sidney"
  },
+ "takahashi-chikuzan": {
+  "mbid": "2b35ad10-b10b-431f-9a22-ecc9f6a8588d",
+  "note": "non trouvé par la recherche (autre écriture sur MusicBrainz) ; le premier du nom, pas son élève"
+ },
  "ten-city": {
   "members": ["marshall-jefferson"],
   "note": "membre d'après Wikidata, absent de MusicBrainz"
@@ -1027,6 +1040,10 @@
  "tina-turner": {
   "mbid": "9072df14-b61e-42e2-b4f4-6bbb7fdb5586",
   "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
+ },
+ "tommy-cash": {
+  "mbid": "18a9ae86-24b8-4ef1-959b-7bb5e5a5fee7",
+  "note": "rappeur estonien ; homonyme : chanteur de country américain"
  },
  "tong-an-ge": {
   "q": "Q712487",

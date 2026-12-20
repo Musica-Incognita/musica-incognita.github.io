@@ -1,28 +1,27 @@
 # CLAUDE.md
 
-*English · [Français](CLAUDE.fr.md)*
-
 Static music discovery site, multilingual (English, Spanish and French today). Usage: README.md; data (seed format,
 conventions, sources, ranking, reports, procedures): `docs/data.md`; interface: `docs/design-system/`;
 languages: `docs/languages.md`; new rankings to look for: `docs/rankings-wanted.md`.
-Keep these documents up to date with the code, **in both languages**: every document exists in English (`X.md`, the
-reference) and in French (`X.fr.md`), this file and the skills included (see “User preferences”).
+Keep these documents up to date with the code, **in both languages**: every document exists in English (the reference) and in
+French: `docs/X.md` and `docs/fr/X.md` (same tree), `README.md` and `README.fr.md`, `CHANGELOG.md` and `CHANGELOG.fr.md`; except this file and the skills, in English only (see “User preferences”).
 
 ## Pipeline
 
-- Entry point: `python3 scripts/make.py site | check | serve | images | captures | data | all` runs the scripts in
+- Entry point: `python3 scripts/make.py site | check | serve | images | screenshots | data | all` runs the scripts in
   the right order (rankings before MusicBrainz, logo before icons, `og.py` between two builds). Each script
   can still be used on its own.
-- Interface: edit only `src/index.html` (structure), `src/style.css` (style) and `src/app.js` (code).
-  `python3 scripts/build.py` builds the whole site in `_site/` (not in git, emptied every time): copy of
+- Interface: edit only `src/index.html` (structure), `src/style.css` (style), `src/app.js` (application shared by both sites), `src/main.js`
+  (pages of the main site) and `src/classical.js` (pages of the classical site).
+  `python3 scripts/build.py` builds both sites in `_site/` (not in git, emptied every time): copy of
   `src/static/` (fonts, logo, icons, manifest, preview image, favicon: same tree as the site), `index.html`
   (light page: `/*__CSS__*/` becomes `/assets/app.css?v=<hash>`, `/*__BOOT__*/` the start-up configuration
   (languages, database and code, each with `?v=<hash>`), `/*__LANGJS__*/` the language selection script `src/lang.js`),
-  `assets/app.css`, `assets/app.js` (copies), `assets/db.js` (`window.MI_DB = {…}`), `assets/i18n/<code>.js` (one
-  language each), `404.html` (same
+  `assets/app.css`, `assets/app.js` (`app.js` then `main.js`, `common.script()`), `assets/db.js` (`window.MI_DB = {…}`), `assets/i18n/<code>.js` (one
+  language each), `404.html` (`write_site()` in `common.py`, same
   template; `notFound()` in `app.js`, class `p404`: full header, without the filter column) and the catalogue `docs/design-system/catalogue.html` (`scripts/catalogue.py`).
   `src/index.html` is the template of every page: `pages()` in `build.py` writes one page per address
-  (home page, `/family/<family>/`, `/subgenre/<subgenre>/`, `/artist/<artist>/`, `/ranking/`, `/map/`, `/about/`, `/api/`: about 6,650)
+  (home page, `/family/<family>/`, `/subgenre/<subgenre>/`, `/artist/<artist>/`, `/ranking/`, `/map/`, `/about/`, `/api/`: about 6,600)
   with title, description and preview image in the default language, English (markers `__TITLE__`, `__OGTITLE__`, `__DESC__`, `__URL__`,
   `__IMAGE__`, `__IMAGEALT__`; absolute paths everywhere), plus `robots.txt`.
   No indexing by search engines (the user's choice): `robots.txt` excludes their robots
@@ -35,15 +34,24 @@ reference) and in French (`X.fr.md`), this file and the skills included (see “
   For the user, `./serve.sh` (Linux, macOS) and `serve.bat` (Windows, CRLF line endings through `.gitattributes`)
   at the root do the same and open the browser (`serve --open`). Classic scripts,
   database built into `assets/db.js`.
+- Classical music site (since version 4; `docs/classical.md`), served under `/classical/`. `scripts/build.py` always builds
+  both sites, with one version number; `check.py` tests both. They are a single application, where an
+  `isClassical` boolean picks the style and the few differences (the user's choice). Shared: the page template (`src/index.html`),
+  the application (`src/app.js`: `isClassical` for the few differences; its header lists what each site provides in `src/main.js` or `src/classical.js`) and the whole style (`src/style.css`; a page of the classical site uses the main site's markup and classes), through `scripts/common.py` (`is_classical`): `<html class="classical">`
+  redefines the variables (`:root.classical`), and a passage for one site only is tagged `<!--[main]-->…<!--[/main]-->` or
+  `<!--[classical]-->…` (`/*[main]*/…/*[/main]*/` in CSS). Interface texts: the main site's (`src/i18n/`), completed or replaced by
+  `src/i18n/classical/`. Scripts: `common.write_site()`
+  writes each site, `build.py` calls it for both, with the data and pages of `scripts/classical.py` and the API of `classical_api.py`; `icons.py` and `og.py` draw the images of both. Its own files: `data/classical/`,
+  `src/classical.js`, `src/i18n/classical/`, `src/static/classical/` (logo, icons), `docs/classical*.md`, `tests/**/test_classical*.py`. GitHub Pages serves only the root `404.html`: under `/classical/`, it displays the classical site's.
 - World map (`#/map`, `mapPage()` / `buildMap()` in `src/app.js`): background `src/static/assets/world.js`
   (`window.MI_WORLD`, versioned) written by `scripts/worldmap.py` from Natural Earth 50m (public domain, cache
-  `data/cache/raw/naturalearth/` not in git), Equal Earth projection, Antarctica removed, micro-states as dots. To be run again
-  only if a country in the database is missing from the map; `app.js` requests it with `?v=<hash>` (marker `/*__WORLDJS__*/`
+  `data/cache/raw/naturalearth/` not in git), Equal Earth projection, Antarctica removed, micro-states as dots, areas without an ISO code joined to a country (`PART_OF`: Somaliland, Northern Cyprus). To be run again
+  only if a country in the database is missing from the map; `app.js` requests it with `?v=<hash>` (`MI_BOOT.world`, `common.world_url()`
   replaced by `build.py`). Zoom with Ctrl + wheel (the wheel alone scrolls the page), countries with the keyboard (Tab, Enter).
 - The built-in database is compact (`compact()` in `build.py`: artists and subgenres referred to by number,
-  artists and albums as arrays in the order of `ART_KEYS` / `ALB_KEYS`, artist id omitted when it equals
-  `slug(name)` (same computation in JS), fields the page does not use removed); `unpack()` at the top of `src/app.js` restores the structure of `data/db.json`,
-  which stays complete. A new artist or album field is added to `ART_KEYS` / `ALB_KEYS` (in `build.py` and `app.js`); `compact()` rejects an unknown field.
+  artists and albums as arrays in the order of `ART_KEYS` / `ALB_KEYS`, albums of the ranking as references to those of the artist pages, artist id omitted when it equals
+  `slug(name)` (same computation in JS), fields the page does not use removed); `unpack()` at the top of `src/main.js` restores the structure of `data/db.json`,
+  which stays complete. A new artist or album field is added to `ART_KEYS` / `ALB_KEYS` (in `build.py` and `main.js`); `compact()` rejects an unknown field.
 - `scripts/build.py`: reads `data/seeds/*.txt`, the MusicBrainz caches and `data/cache/charts.json`,
   attaches ranked albums to artist pages, computes the aggregate ranking, limits the albums (`MAX_ALBUMS`), writes
   `data/db.json` (not in git), the reports in `data/reports/` and the site. Fast (a few seconds), no network.
@@ -61,11 +69,11 @@ reference) and in French (`X.fr.md`), this file and the skills included (see “
   (id set by hand, or `null`) in `data/overrides.json`; `[groupe]` / `[solo]` in the seeds take precedence over MusicBrainz's
   type. ListenBrainz is not used (token required, the user's choice): do not suggest it. Run it in the background; it is incremental.
   `mbdisc` counts each artist's studio albums (`data/cache/raw/mb_disc.json`, run on every artist
-  with the user's agreement, `MB_SCOPE=tout` for this stage; finished on 2026-12-10: every identified artist is counted; incremental runs for new ones): `build.py` shows 1 album if the discography has 3 or fewer, 2 for 4 to 6,
+  with the user's agreement, `MB_SCOPE=all` for this stage; finished on 2026-12-10: every identified artist is counted; incremental runs for new ones): `build.py` shows 1 album if the discography has 3 or fewer, 2 for 4 to 6,
   3 beyond that or if it is unknown; with 2 or more ranked albums, the ranked albums come first (up to `MAX_ALBUMS`).
   Albums in the aggregate ranking are always kept, even beyond that (`check.py` verifies it).
   By the user's choice, the checking of discographies is limited to niche scenes (`RISKY_SUBS`):
-  do not use `MB_SCOPE=tout` without asking.
+  do not use `MB_SCOPE=all` without asking.
 
 ## Data conventions
 
@@ -85,6 +93,8 @@ where the artists come from, supporting files, procedures). Rules not to forget:
 - Every subgenre MUST have at most 29 artists: a ceiling, not a target (the user's rule, since 3.4.0; `SUB_LIMIT` in `build.py`, `check.py` fails
   otherwise): limit what is taken from a ranking or list (`keep_top`, `keep_albums` in `data/chart-lists.json`), or split a
   subgenre that grows too big. Never raise the limit.
+- Every subgenre MUST have at least 5 artists (the user's rule, since 4.0.0; `SUB_MIN` in `build.py`, `check.py` fails otherwise): find
+  artists who really belong to the scene, or merge it with a neighbour. Never lower the limit.
 - Every family MUST have at most 49 subgenres (the user's rule, since 3.5.0; `FAM_LIMIT` in `build.py`, `check.py` fails otherwise): move subgenres to a
   neighbouring family, or split it. Never raise the limit.
 - Adding or removing an artist: ask the five questions of `docs/data.md` (“Conventions”: room and contribution, importance,
@@ -92,7 +102,7 @@ where the artists come from, supporting files, procedures). Rules not to forget:
 - Every new subgenre, family or ranking has its translation in each `data/i18n/<code>.json`.
 - After a rebuild, read `data/reports/build-warnings.txt` (a difference in years that has been examined and kept goes into
   `data/year-checks.json`, a wrong year is fixed in the seed) and check that
-  `data/reports/charts-artistes-absents.tsv` stays empty (apart from compilations).
+  `data/reports/charts-missing-artists.tsv` stays empty (apart from compilations).
 - Never get around a site that blocks automated access (RateYourMusic, NPR…). All the scripts' requests
   identify themselves with `USER_AGENT` (`build.py`): a robot that says its name, never a browser.
 
@@ -105,9 +115,9 @@ where the artists come from, supporting files, procedures). Rules not to forget:
   Filters in the query string (`country`, `comp`, `decade`, `subgenre`, `ranked`: English names, same keys as `st`; version 3), read again by `readFilters()` on
   load and on every Back / Forward; `?lang=` stays there if it was present (`saveUrl()`). Composition: seed codes everywhere (`f`, `fx`, `m`, `nb`, `u` = not verified;
   `comp` field), as words in the API.
-- One fixed colour per family (`FAM_COLOR`: oklch hue, or black/burgundy/brown/denim/olive/petrol/grey/beige tone, one range per home page column) carried over to its pages; dark mode through `light-dark()`. `--fc` for
+- One fixed colour per family (`FAM_COLOR`: oklch hue, or black/burgundy/brown/denim/olive/petrol/grey tone, one range per home page column) carried over to its pages; dark mode through `light-dark()`. `--fc` for
   text and rules, `--fs` for fills under white text, `--f-1` to `--f-4` for backgrounds.
-- Colour scales: greys `--g-0` to `--g-7` (0 to 4: backgrounds; 5: button outline; 6: field outline; 7: secondary text), families `--f-1` to `--f-4`, gold `--gold-2` and `--gold-3`, same lightness at the same level. A small element that must stand out (button, pill, label…) is always **two levels** above its background, a large surface (hovered row) only **one**, in light and dark mode: use `--el`, declared by each surface, never a grey chosen by hand; buttons and pills in light mode are white with a `--btn-line` outline (`docs/design-system/foundations.md`; checked by `test_contrastes.py`).
+- Colour scales: greys `--g-0` to `--g-7` (0 to 4: backgrounds; 5: button outline; 6: field outline; 7: secondary text), families `--f-1` to `--f-4`, gold `--gold-2` and `--gold-3`, same lightness at the same level. A small element that must stand out (button, pill, label…) is always **two levels** above its background, a large surface (hovered row) only **one**, in light and dark mode: use `--el`, declared by each surface, never a grey chosen by hand; buttons and pills in light mode are white with a `--btn-line` outline (`docs/design-system/foundations.md`; checked by `test_contrast.py`).
 - Design system: described in `docs/design-system/` (foundations, components, pages, web, mobile, findings,
   screenshots): update it after a change of style. Family colours: `data-fam` attribute (generated style sheet). Only measured values: `--band-h`, `--sub-h`, `--foot-h`, `--top-h` and `--title-h` (heights of the band, its subtitle, the footer, the header and the title of the ranking and the map, written as `:root` tokens in the `#dyn` style sheet by `src/app.js`). Tokens are the CSS variables of the `:root` block of `src/style.css`. No hard-coded value and no
   `style` attribute: scales `--s-*` (4px steps), `--t-*`, `--r-sm/md/lg/pill`, `--ctl-h-*`, `--icon-*`, `--check-*`,
@@ -133,19 +143,20 @@ where the artists come from, supporting files, procedures). Rules not to forget:
 - Archivo and Inter fonts self-hosted, plus Righteous for the site name only (`--brand-font`, reduced to the letters
   of “Musica Incognita”: download again with `text=` if the name changes) (`src/static/assets/fonts/*.woff2`, `@font-face` at the top of `src/style.css`,
   OFL license): no Google Fonts and no other request to a third party. An extra weight or alphabet is
-  downloaded from the Google Fonts API (CSS2, generic user agent) and added to the `@font-face` rules.
+  downloaded from the Google Fonts API (CSS2, generic user agent) and added to the `@font-face` rules. `*-letters.woff2`: the few extended
+  Latin letters that the sites use, drawn from the complete files by `scripts/fonts.py` (to be run again if `test_languages.py` asks for it); each letter is announced by one file only.
 - Version number x.y.z in the “Settings” drawer (`#setver`), computed by `site_version()`
   in `build.py` (`stats.version`): x.y = last git tag `vX.Y.0` (v1.0.0 = move to GitHub Pages), z = commits
   since that tag. x or y only increases by merging a version branch into `main`, with an annotated `vX.Y.0` tag
   on the merge commit (see “Releasing”).
   Each tag has its section in `CHANGELOG.md` (English) and `CHANGELOG.fr.md` (French): visible changes, in
   brief; what has been published since the last tag goes into the “x.y.x” or “Unreleased” section.
-  For every major or minor version (x or y changes, not z): retake, with `make.py captures`, the screenshots in `docs/design-system/screenshots/` and
+  For every major or minor version (x or y changes, not z): retake, with `make.py screenshots`, the screenshots in `docs/design-system/screenshots/` and
   `docs/screenshots/` (same pages, sizes and themes; list in `docs/design-system/README.md`).
 - Composition icons as SVG (`ICO`), not as Unicode characters (alignment).
 - Flags: country emoji drawn by the font `src/static/assets/fonts/TwemojiCountryFlags.woff2` (Twemoji, CC BY 4.0, credited
   in an HTML comment and the README, not in the footer), loaded by the `@font-face` in `src/style.css`
-  (`url(fonts/…)`, relative to `assets/app.css`). `countryF(c)` returns
+  (`url(/assets/fonts/…)`, the same for both sites). `countryF(c)` returns
   the HTML flag + name.
 - Languages (details and adding a language: `docs/languages.md`): every interface text goes through `T('key')` or
   `T('key', { variables })`, texts in `src/i18n/<code>.json` (one language per file, CLDR plurals, whole sentences,
@@ -160,14 +171,14 @@ where the artists come from, supporting files, procedures). Rules not to forget:
   `enrich.py`, tidy data, Chromium launches, documentation in two languages), run
   by `check.py` (also in CI) or on their own: `python3 -m unittest discover -s tests`. A bug fixed in `build.py`
   gets a test there.
-- Interface tests: `tests/navigateur/` (Playwright, `unittest`; shared tools in `commun.py`: site served by
+- Interface tests: `tests/browser/` (Playwright, `unittest`; shared tools in `shared.py`: site served by
   `scripts/server.py`, fresh page for each test, failure on any JavaScript error). Navigation and history, old links leading to 404,
   filters, multiple-choice lists, search (ARIA), languages (loading, plurals), theme, “Listen” button, mobile drawer, filter column, world map, contrast (light and dark). No `__init__.py`:
   unit test discovery does not go into it. Run by `check.py` and by GitHub Actions before every
-  publication (a failure blocks publication), or on their own: `python3 -m unittest discover -s tests/navigateur` (site
-  built beforehand). Version pinned in `tests/navigateur/requirements.txt`; local installation:
-  `pip install --user --break-system-packages -r tests/navigateur/requirements.txt` (Linux Mint's protected Python),
-  then `python3 -m playwright install --only-shell chromium`. An interaction bug fixed in `app.js` gets a
+  publication (a failure blocks publication), or on their own: `python3 -m unittest discover -s tests/browser` (site
+  built beforehand). Version pinned in `tests/browser/requirements.txt`; local installation:
+  `pip install --user --break-system-packages -r tests/browser/requirements.txt` (Linux Mint's protected Python),
+  then `python3 -m playwright install --only-shell chromium`. An interaction bug fixed in the JavaScript code gets a
   test there, which must fail without the fix.
 - Two levels of checking, always with exit code 0 (the user's rule): **`python3 scripts/check.py --fast`** (about 1 minute; a few pages, essential
   interface tests, plus those related to the change with `--tests <name>…`) before each small, iterative local commit; **`python3 scripts/check.py`**, complete (about
@@ -191,13 +202,13 @@ where the artists come from, supporting files, procedures). Rules not to forget:
 
 ### Releasing
 
-When the user says to release a version (“mets en prod la version…”): follow the `mise-en-prod` skill
-(`.claude/skills/mise-en-prod/SKILL.md`), in full and in order. The request counts as agreement for all of these steps:
+When the user says to release a version (“mets en prod la version…”): follow the `release` skill
+(`.claude/skills/release/SKILL.md`), in full and in order. The request counts as agreement for all of these steps:
 
-1. documentation up to date, in English and in French (`README`, `docs/`, `CLAUDE`: `X.md` and `X.fr.md`);
+1. documentation up to date, in English and in French (`README`, `docs/` and `docs/fr/`), and `CLAUDE.md`;
 2. `CHANGELOG.md` and `CHANGELOG.fr.md`: the version's section dated and complete;
-3. preview images and screenshots retaken (`make.py images`, `make.py captures`), then looked at;
-4. `check.py` with exit code 0;
+3. preview images and screenshots retaken (`make.py images`, `make.py screenshots`), then looked at;
+4. `check.py` with exit code 0, and both sites looked at on desktop and on mobile;
 5. merge into `main` (`--no-ff`), `vX.Y.0` tag on the merge commit, pushed together;
 6. online site verified (`scripts/verify_live.py` with exit code 0);
 7. only then, version branch deleted, locally and on GitHub.
@@ -207,8 +218,15 @@ branch, its tag is moved to its last commit. After the merge, the tag no longer 
 
 ## User preferences
 
-- **English first**: English is the default language of the site and the reference for the documentation, rules and
-  skills; all of it also exists in full in French (`X.fr.md`), updated in the same commit (`tests/test_docs.py` checks that
-  both versions exist and have the same structure).
-- Multilingual interface (English by default, Spanish, French; other languages planned), the site must stay designed for X languages; seeds, code comments and commits in French. No notes and no explanation of the calculation on the aggregate ranking page.
-- Commits in French, one per change, after a rebuild.
+- **English first**: English is the default language of the site and the reference for the documentation, which also exists
+  in full in French (`docs/fr/`, same tree as `docs/`; `README.fr.md` and `CHANGELOG.fr.md` at the root), updated in the same commit (`tests/test_docs.py` checks that both versions exist and have the
+  same structure). The rules (this file) and the skills, read by Claude and not by visitors, are in English only.
+- **Code in English**: file and folder names, comments, docstrings, names of functions, classes and variables, tests, messages printed by the
+  scripts, commit and tag messages (`tests/test_english.py` flags French coming back). French stays in the content: seeds (language of the names and descriptions) and their
+  syntax (`[groupe]`, `compil`, `BO`…), notes in `data/`, translations, French documentation. Commits from before 4.0.0 stay in French.
+- Multilingual interface (English by default, Spanish, French; other languages planned), the site must stay designed for X languages. No notes and no explanation of the calculation on the aggregate ranking page.
+- **Two sites, one change**: a change made to one site (Musica Incognita or Musica Incognita Classical) is, as far as possible,
+  applied to and tested on the other one too, unless the user explicitly says otherwise. If it makes no sense there (data or page that only one has), say so.
+- **Four cases tested for every delivery** (push or release): Musica Incognita and Musica Incognita Classical, each on desktop (width 1400)
+  and on mobile (width 400). Look at the changed pages in all four, on top of `check.py`.
+- Commits in English, one per change, after a rebuild.

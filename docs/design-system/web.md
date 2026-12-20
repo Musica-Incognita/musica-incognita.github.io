@@ -1,6 +1,6 @@
 # Desktop layout (more than 800 px)
 
-*English · [Français](web.fr.md)*
+*English · [Français](../fr/design-system/web.md)*
 
 ![Home page on desktop](screenshots/web-home.png)
 

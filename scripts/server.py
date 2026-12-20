@@ -1,7 +1,7 @@
-"""Serveur local du site construit (_site/), qui se comporte comme GitHub Pages : vraies adresses (/artist/<id>/ sert
-artist/<id>/index.html, /artist/<id> est redirigée vers /artist/<id>/), adresse inconnue -> 404.html avec le code 404,
-dossier sans index.html (/family/, /api/artists/…) aussi : jamais de liste des fichiers.
-Utilisé par make.py serve (aperçu local), check.py et og.py (pages ouvertes dans Chromium)."""
+"""Local server of the built site (_site/), which behaves like GitHub Pages: real addresses (/artist/<id>/ serves
+artist/<id>/index.html, /artist/<id> is redirected to /artist/<id>/), unknown address -> 404.html with the 404 code,
+folder without an index.html (/family/, /api/artists/…) too: never a list of the files.
+Used by make.py serve (local preview), check.py and og.py (pages opened in Chromium)."""
 import contextlib
 import functools
 import http.server
@@ -10,11 +10,11 @@ from pathlib import Path
 
 
 def make_server(site, port=0):
-    """Serveur http sur 127.0.0.1 (port 0 : un port libre au hasard), pas encore démarré."""
+    """http server on 127.0.0.1 (port 0: a free port at random), not started yet."""
     site = Path(site)
 
     class Handler(http.server.SimpleHTTPRequestHandler):
-        # types fixés ici : sous Windows, Python les lit sinon dans le registre, où .js et .css sont parfois mal déclarés
+        # types set here: on Windows, Python otherwise reads them in the registry, where .js and .css are sometimes declared wrongly
         extensions_map = {**http.server.SimpleHTTPRequestHandler.extensions_map,
                           ".html": "text/html; charset=utf-8", ".css": "text/css; charset=utf-8",
                           ".js": "text/javascript; charset=utf-8", ".json": "application/json; charset=utf-8",
@@ -25,7 +25,7 @@ def make_server(site, port=0):
             pass
 
         def list_directory(self, path):
-            # GitHub Pages ne liste pas un dossier sans index.html : page 404 du site
+            # GitHub Pages does not list a folder without an index.html: 404 page of the site
             self.send_error(404)
             return None
 
@@ -46,7 +46,7 @@ def make_server(site, port=0):
 
 @contextlib.contextmanager
 def served(site, port=0):
-    """with served(_site) as base : site servi en tâche de fond le temps du bloc ; base = « http://127.0.0.1:<port> »."""
+    """with served(_site) as base: site served in the background for the duration of the block; base = “http://127.0.0.1:<port>”."""
     srv = make_server(site, port)
     threading.Thread(target=srv.serve_forever, daemon=True).start()
     try:

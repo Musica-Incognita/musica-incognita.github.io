@@ -1,12 +1,11 @@
 #!/usr/bin/env python3
-"""Télécharge et lit les classements d'albums (le rattachement aux fiches se fait dans build.py).
+"""Downloads and reads the album rankings (they are matched with the artists' pages in build.py).
 
-Sources : les listes de data/chart-lists.json (nom, adresse, taille attendue, poids) : Rolling Stone, Pitchfork, NME,
-Paste, Apple Music, Metal Hammer, la liste Wikipédia des meilleures ventes, des listes de genre et nationales.
+Sources: the lists of data/chart-lists.json (name, address, expected size, weight): Rolling Stone, Pitchfork, NME,
+Paste, Apple Music, Metal Hammer, the Wikipedia list of best-selling albums, genre and national lists.
 
-Résultat : data/cache/charts.json, toutes les entrées {list, pos, artist, album, y}, lu par build.py. Arrêt sans rien
-écrire si une liste est incomplète (--force pour passer outre). Pages brutes en cache dans data/cache/raw/charts/.
-"""
+Result: data/cache/charts.json, all the entries {list, pos, artist, album, y}, read by build.py. Stops without writing
+anything if a list is incomplete (--force to write anyway). Raw pages cached in data/cache/raw/charts/."""
 import html, json, re, sys, time, urllib.request
 from pathlib import Path
 
@@ -19,7 +18,7 @@ RAW.mkdir(parents=True, exist_ok=True)
 UA = build.USER_AGENT
 
 
-# nombre d'entrées attendu par liste : « size » de data/chart-lists.json (taille publiée)
+# number of entries expected per list: “size” in data/chart-lists.json (published size)
 EXPECTED = {k: c["size"] for k, c in build.CHARTS.items()}
 
 
@@ -33,14 +32,14 @@ def fetch(url, name):
         with urllib.request.urlopen(req, timeout=40) as r:
             s = r.read().decode("utf-8", "replace")
     except Exception as e:  # noqa: BLE001
-        print("  échec", url, e)
+        print("  failed", url, e)
         return ""
     p.write_text(s, encoding="utf-8")
     return s
 
 
 def rs_gallery(path, tag, size):
-    """Liste Rolling Stone publiée en galerie (pmcGalleryExports), paginée. -> {rang: (artiste, album, année)}"""
+    """Rolling Stone list published as a gallery (pmcGalleryExports), in several pages. -> {rank: (artist, album, year)}"""
     base = "https://www.rollingstone.com/music/music-lists/" + path + "/"
     first = fetch(base, f"{tag}-0.html")
     pages = sorted(set(re.findall(re.escape(path) + r"/([a-z0-9%-]+-\d{5,10})", first)))
@@ -57,12 +56,12 @@ def rs_gallery(path, tag, size):
         for it in g.get("gallery", []):
             t = html.unescape(re.sub(r"<[^>]+>", "", it.get("title", ""))).replace("\ufeff", "")
             extra = html.unescape(it.get("additionalDescription") or "").strip()
-            if extra and extra != "None" and not re.search(r"[‘’'“”\"]", t):  # titre = artiste, album à part (country)
+            if extra and extra != "None" and not re.search(r"[‘’'“”\"]", t):  # title = artist, album elsewhere (country)
                 t = f"{t}, ‘{extra.strip(chr(39) + '‘’“”')}’"
             mm = re.match(r"^(.*?),\s*[‘'“\"]\s*(.*?)\s*[’'”\"]\s*(?:\((\d{4})\))?\s*$", t)
-            mm = mm or re.match(r"^(.*?),\s*[‘'’]\s*(.*?)[’'‘\s]*\(\s*(\d{4})\)\s*$", t)  # guillemets mal fermés
-            mm = mm or re.match(r"^(.*?),\s*’\s*(.*?)\s*’()\s*$", t)  # « Adele, ’21’ » : guillemet d'ouverture à l'envers
-            y = re.search(r"(19|20)\d\d", (it.get("subtitle") or "") + " " + ((mm.group(3) or "") if mm else ""))  # « Label, 2004 » ou « (2004) »
+            mm = mm or re.match(r"^(.*?),\s*[‘'’]\s*(.*?)[’'‘\s]*\(\s*(\d{4})\)\s*$", t)  # quotation marks closed badly
+            mm = mm or re.match(r"^(.*?),\s*’\s*(.*?)\s*’()\s*$", t)  # “Adele, ’21’”: opening quotation mark the wrong way round
+            y = re.search(r"(19|20)\d\d", (it.get("subtitle") or "") + " " + ((mm.group(3) or "") if mm else ""))  # “Label, 2004” or “(2004)”
             if mm and it.get("positionDisplay"):
                 entries[int(it["positionDisplay"])] = (mm.group(1), mm.group(2), int(y.group(0)) if y else None)
 
@@ -71,7 +70,7 @@ def rs_gallery(path, tag, size):
         if len(entries) >= size:
             break
         parse(fetch(base + slug + "/", f"{tag}-{slug}.html"))
-    print(f"  {tag} : {len(entries)} albums récupérés")
+    print(f"  {tag}: {len(entries)} albums read")
     return entries
 
 
@@ -85,7 +84,7 @@ P4K_RE = r"\\n(\d{1,3})\.\\n([^\\:]{1,80}?): ([^\\]{1,150}?) \((\d{4})\)\\n"
 def pitchfork2000s():
     s = fetch("https://pitchfork.com/features/lists-and-guides/7710-the-top-200-albums-of-the-2000s-20-1/", "p4k-00s.html")
     out = {int(p): (html.unescape(a).strip(), html.unescape(b).strip(), int(y)) for p, a, b, y in re.findall(P4K_RE, s)}
-    print(f"  Pitchfork 2000s : {len(out)} albums récupérés")
+    print(f"  Pitchfork 2000s: {len(out)} albums read")
     return out
 
 
@@ -95,7 +94,7 @@ def paste300():
     for p, a, b, y in re.findall(r"<h2>\s*(\d{1,3})\.\s*(.*?):\s*<em>(.*?)</em>\s*(?:\((\d{4})\))?", s):
         out[int(p)] = (html.unescape(re.sub(r"<[^>]+>", "", a)).strip(), html.unescape(re.sub(r"<[^>]+>", "", b)).strip(),
                        int(y) if y else None)
-    print(f"  Paste 300 : {len(out)} albums récupérés")
+    print(f"  Paste 300: {len(out)} albums read")
     return out
 
 
@@ -107,14 +106,14 @@ def nme500():
         s = fetch(f"https://www.nme.com/photos/the-500-greatest-albums-of-all-time-{pg}", f"nme-{pg}.html")
         t = html.unescape(re.sub(r"<[^>]+>", "\n", s))
         pats = [r"\n\s*(\d{1,3})\.\s*([^\n]{1,80}?),\s*[‘']([^\n]{1,150}?)[’']\s*\n" + yr,
-                # « N. \n Artiste, ‘Album’ » ou « Artiste – ‘Album’ » (point exigé : les numéros sans point sont ceux des vignettes)
+                # “N. \n Artist, ‘Album’” or “Artist – ‘Album’” (full stop required: numbers without one are those of the thumbnails)
                 r"\n(\d{1,3})\.\s*\n\s*([^\n]{1,80}?)\s*(?:,|–)\s*[‘']([^\n]{1,150}?)[’']\s*\n" + yr,
-                # « N. \n Artiste, Album \n (année) »
+                # “N. \n Artist, Album \n (year)”
                 r"\n\s*(\d{1,3})\.\s*\n\s*([^\n]{1,80}?),\s*([^\n]{1,150}?)\s*\n\s*\((\d{4})\)"]
         for pat in pats:
             for p, a, b, y in re.findall(pat, t):
                 out.setdefault(int(p), (a.strip(), b.strip().strip("‘’'"), int(y) if y else None))
-    print(f"  NME 500 : {len(out)} albums récupérés")
+    print(f"  NME 500: {len(out)} albums read")
     return out
 
 
@@ -123,12 +122,12 @@ def apple100():
     out = {}
     for item in re.findall(r'data-testid="album-link-(\d+)".*?album-title">(.*?)</p>.*?album-artist">(.*?)</p>', s, re.S):
         out[int(item[0])] = (html.unescape(item[2]).strip(), html.unescape(item[1]).strip(), None)
-    print(f"  Apple Music 100 : {len(out)} albums récupérés")
+    print(f"  Apple Music 100: {len(out)} albums read")
     return out
 
 
 def pitchfork():
-    """Listes Pitchfork par décennie -> {(décennie, rang): (artiste, album, année)}"""
+    """Pitchfork lists by decade -> {(decade, rank): (artist, album, year)}"""
     out = {}
     urls = {
         "60s": "https://pitchfork.com/features/lists-and-guides/the-200-best-albums-of-the-1960s/",
@@ -145,18 +144,18 @@ def pitchfork():
                 break
             pagesrc += s
             found = re.findall(P4K_RE, s)
-            if not found:  # ancien gabarit HTML
+            if not found:  # old HTML template
                 txt = re.sub(r"<[^>]+>", "\n", s)
                 found = re.findall(r"\n\s*(\d{1,3})\.\s*\n+\s*([^\n:]{1,80}?)\s*\n+\s*([^\n]{1,150}?)\s*\n+\s*\[?[^\n]*?((?:19|20)\d\d)", txt)
             for pos, art, alb, y in found:
                 out[(dec, int(pos))] = (html.unescape(art).strip(), html.unescape(alb).strip(), int(y))
             if not found:
                 break
-    print(f"  Pitchfork 200/décennie : {len(out)} albums récupérés")
+    print(f"  Pitchfork 200/decade: {len(out)} albums read")
     return out
 
 
-# --- Wikipédia : List of best-selling albums (tableaux wikitext, un tableau par palier de ventes)
+# --- Wikipedia: List of best-selling albums (wikitext tables, one table per level of sales)
 def _wp_clean(x):
     x=re.sub(r"<ref[^>]*/>|<ref[^>]*>.*?</ref>","",x,flags=re.S)
     x=re.sub(r"\s*<br\s*/?>\s*"," ",x)
@@ -187,12 +186,12 @@ def wp_bestselling():
     raw = fetch(url, "wp-bestselling.json")
     w = json.loads(raw)["parse"]["wikitext"] if raw.startswith("{\"") else raw
     rows = _wp_parse(w)
-    print(f"  wp-ventes : {len(rows)} albums récupérés")
+    print(f"  best-sellers: {len(rows)} albums read")
     return {i + 1: (a.replace(" / Various artists", ""), t, y) for i, (a, t, y) in enumerate(rows)}
 
 
 def wp_wikitext(lang, page, name):
-    """Texte source d'une page Wikipédia (API, mis en cache)."""
+    """Source text of a Wikipedia page (API, cached)."""
     import urllib.parse
     url = f"https://{lang}.wikipedia.org/w/api.php?" + urllib.parse.urlencode(
         {"action": "parse", "page": page, "prop": "wikitext", "format": "json", "formatversion": "2", "redirects": "1"})
@@ -204,21 +203,21 @@ WP_ATTR = re.compile(r'^\s*(?:[a-z-]+\s*=\s*(?:"[^"]*"|[^\s|]+)\s*)+\|(?!\|)')
 
 
 def wp_table(lang, page, tag, cols, section=None, fix=None):
-    """Classement présenté en tableau Wikipédia, une ligne par album. cols nomme les colonnes dans l'ordre
-    (« pos », « album », « artist », « year », None pour une colonne ignorée) ; section : titre de la section
-    qui contient le tableau ; sinon le premier tableau « wikitable » de la page. Les cellules sur plusieurs lignes
-    (rowspan : un artiste pour deux albums consécutifs) sont reportées sur les lignes suivantes. fix(artiste, album)
-    corrige un crédit propre à la page (« Chrisye dkk. »)."""
+    """Ranking presented as a Wikipedia table, one row per album. cols names the columns in order
+    (“pos”, “album”, “artist”, “year”, None for an ignored column); section: title of the section
+    that contains the table; otherwise the first “wikitable” of the page. The cells spanning several rows
+    (rowspan: one artist for two consecutive albums) are carried over to the next rows. fix(artist, album)
+    corrects a credit specific to the page (“Chrisye dkk.”)."""
     w = wp_wikitext(lang, page, f"wp-{tag}.json")
     if section:
         w = w[w.find(f"== {section} =="):]
     k = w.find("wikitable")
     w = w[w.rfind("{|", 0, k) if k >= 0 else w.find("{|"):]
     w = w[:w.find("\n|}")]
-    out, carry = {}, {}  # carry : colonne -> [texte, lignes restantes]
+    out, carry = {}, {}  # carry: column -> [text, rows left]
     for row in re.split(r"\n\|-[^\n]*", w)[1:]:
         if row.lstrip().startswith("!") or not row.strip():
-            continue  # ligne d'en-tête
+            continue  # header row
         raw = re.split(r"\n\||\|\|", row.strip().removeprefix("|"))
         cells, col = [], 0
         for c in raw:
@@ -232,7 +231,7 @@ def wp_table(lang, page, tag, cols, section=None, fix=None):
             if m and int(m.group(1)) > 1:
                 carry[col] = [c, int(m.group(1)) - 1]
             cells.append(c); col += 1
-        while col in carry:  # colonnes reportées en fin de ligne
+        while col in carry:  # columns carried over at the end of the row
             cells.append(carry[col][0]); carry[col][1] -= 1
             if not carry[col][1]:
                 del carry[col]
@@ -242,37 +241,37 @@ def wp_table(lang, page, tag, cols, section=None, fix=None):
         if pos and v.get("album") and v.get("artist"):
             art, alb = fix(v["artist"], v["album"]) if fix else (v["artist"], v["album"])
             out.setdefault(int(pos.group()), (art, alb, int(year.group()) if year else None))
-    print(f"  {tag} : {len(out)} albums récupérés")
+    print(f"  {tag}: {len(out)} albums read")
     return out
 
 
 def p4k_list(slug, tag):
-    """Liste Pitchfork sur une seule page (« N.\nArtiste: Album (année) »)."""
+    """Pitchfork list on a single page (“N.\nArtist: Album (year)”)."""
     s = fetch("https://pitchfork.com/features/lists-and-guides/" + slug + "/", f"{tag}-1.html")
     out = {int(p): (html.unescape(a).strip(), html.unescape(b).strip(), int(y)) for p, a, b, y in re.findall(P4K_RE, s)}
-    print(f"  {tag} : {len(out)} albums récupérés")
+    print(f"  {tag}: {len(out)} albums read")
     return out
 
 
 def thump99():
-    """Thump (Vice), The 99 Greatest Dance Albums of All Time : « 99. Artiste: Album [Label] 2013 »."""
+    """Thump (Vice), The 99 Greatest Dance Albums of All Time: “99. Artist: Album [Label] 2013”."""
     s = fetch("https://www.vice.com/en/article/the-99-greatest-dance-albums-of-all-time", "thump99.html")
     t = re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", s)))
     out = {}
     for p, a, b, lab, y in re.findall(r"(?<![\d,])(\d{1,2})\.\s+([^:\[\]]{1,60}?)\s*:\s*([^\[\]]{1,120}?)\s*\[([^\]]*?)\]\s*(\d{4})?", t):
-        y = y or next(iter(re.findall(r"\d{4}", lab)), None)  # « [Elektra 1990] »
+        y = y or next(iter(re.findall(r"\d{4}", lab)), None)  # “[Elektra 1990]”
         out.setdefault(int(p), (a.strip(), b.strip(), int(y) if y else None))
-    print(f"  thump99 : {len(out)} albums récupérés")
+    print(f"  thump99: {len(out)} albums read")
     return out
 
 
 def mojo_reggae():
-    """MOJO, The 50 Greatest Reggae Albums : intertitres « 50. Artiste - Album », année dans le paragraphe suivant."""
+    """MOJO, The 50 Greatest Reggae Albums: subheadings “50. Artist - Album”, year in the next paragraph."""
     s = fetch("https://www.mojo4music.com/articles/the-mojo-list/the-50-greatest-reggae-albums", "mojo-reggae.html")
     t = re.sub(r"\s*\n\s*", "\n", html.unescape(re.sub(r"<[^>]+>", "\n", s)))
     out = {int(p): (a.strip(), b.strip(), int(y))
            for p, a, b, y in re.findall(r"\n(\d{1,2})\.\s+([^\n]+?) - ([^\n]+)\n(?:[^\n]*\n){0,2}?\((\d{4})\)", t)}
-    print(f"  mojo-reggae : {len(out)} albums récupérés")
+    print(f"  mojo-reggae: {len(out)} albums read")
     return out
 
 
@@ -280,7 +279,7 @@ LOUDER_H = re.compile(r"^(\d{1,3})[.)]\s*(.+?)\s+[-–—]\s+(.+?)(?:\s*\((\d{4}
 
 
 def louder(slug, tag, pages):
-    """Liste Louder / Metal Hammer : intertitres « 50. Artiste - Album (2017) » répartis sur plusieurs pages."""
+    """Louder / Metal Hammer list: subheadings “50. Artist - Album (2017)” spread over several pages."""
     out = {}
     for p in range(1, pages + 1):
         s = fetch(f"https://www.loudersound.com/features/{slug}" + ("" if p == 1 else f"/{p}"), f"{tag}-{p}.html")
@@ -288,7 +287,7 @@ def louder(slug, tag, pages):
             m = LOUDER_H.match(html.unescape(re.sub("<[^>]+>", "", h)).replace("\xa0", " ").strip())
             if m:
                 out.setdefault(int(m.group(1)), (m.group(2), m.group(3), int(m.group(4)) if m.group(4) else None))
-    print(f"  {tag} : {len(out)} albums récupérés")
+    print(f"  {tag}: {len(out)} albums read")
     return out
 
 
@@ -302,14 +301,14 @@ def main():
               ("rs-hip-hop", rs_gallery("best-hip-hop-albums-1323916", "rshiphop", 200)),
               ("metal-hammer-21st-century", louder("the-100-greatest-metal-albums-of-the-21st-century", "louder21m", 12))]
     lists.append(("best-sellers", wp_bestselling()))
-    # listes nationales (poids 0,5 : « weight » de data/chart-lists.json) : pages Wikipédia quand le média d'origine n'a plus la liste en ligne
+    # national lists (weight 0.5: “weight” in data/chart-lists.json): Wikipedia pages when the original medium no longer has the list online
     lists += [("rs-italia", wp_table("it", "I 100 migliori album italiani secondo Rolling Stone", "rs-italia",
                                      ("pos", "album", "artist", "year"), section="Classifica")),
               ("rs-indonesia", wp_table("id", "150 Album Indonesia Terbaik", "rsid150", ("pos", "year", "album", "artist"),
-                                        fix=lambda a, b: (re.sub(r"\s+dkk\.?$", "", a), b))),  # « dkk. » : et al.
+                                        fix=lambda a, b: (re.sub(r"\s+dkk\.?$", "", a), b))),  # “dkk.”: et al.
               ("rs-brasil", wp_table("pt", "Lista dos 100 maiores discos da música brasileira pela Rolling Stone Brasil", "rsbr100",
                                      ("pos", "album", "year", "artist")))]
-    # listes de genre (poids 0,5)
+    # genre lists (weight 0.5)
     lists += [("rs-latin-rock", rs_gallery("best-latin-american-rock-albums-1234818717", "rslatin50", 50)),
               ("rs-country", rs_gallery("best-country-albums-1234581876", "rscountry", 100)),
               ("jazzwise-100", wp_table("de", "The 100 Jazz Albums That Shook the World", "jazzwise100",  # jazzwise.com : 403
@@ -321,9 +320,9 @@ def main():
     p4k = pitchfork()
     for dec in ("60s", "70s", "80s", "90s", "10s"):
         lists.append((f"pitchfork-{'20' if dec == '10s' else '19'}{dec}", {p: v for (d, p), v in p4k.items() if d == dec}))
-    # erreurs manifestes des sources (vérifiées sur la page : image et texte se contredisent)
-    CORRECTIONS = {("nme-500", 77): ("The White Stripes", "White Blood Cells", 2001),  # NME affiche « De Stijl », déjà classé 395e
-                   # entrées mal formées sur la page (titres inversés, ponctuation dans le nom, deux-points après le rang)
+    # obvious mistakes in the sources (checked on the page: image and text contradict each other)
+    CORRECTIONS = {("nme-500", 77): ("The White Stripes", "White Blood Cells", 2001),  # NME shows “De Stijl”, already ranked 395th
+                   # badly formed entries on the page (swapped titles, punctuation in the name, colon after the rank)
                    ("rs-latin-rock", 1): ("Café Tacvba", "Ré", 1994), ("rs-latin-rock", 20): ("Moris", "Treinta minutos de vida", 1970),
                    ("pitchfork-idm", 45): ("M:I:5", "Maßstab 1:5", 1997), ("thump-99", 55): ("Björk", "Debut", 1993),
                    ("thump-99", 84): ("Classixx", "Hanging Gardens", 2013), ("thump-99", 14): ("Justice", "†", 2007),
@@ -334,15 +333,15 @@ def main():
                 lst[p2] = v
         for pos, (art, alb, y) in sorted(lst.items()):
             entries.append({"list": lid, "pos": pos, "artist": art, "album": alb, "y": y})
-    # une liste qui ne se télécharge plus, ou dont la page a changé, ne doit pas disparaître du classement en silence
+    # a list that can no longer be downloaded, or whose page has changed, must not silently disappear from the ranking
     count = {lid: len(lst) for lid, lst in lists}
-    short = [f"{lid} : {count.get(lid, 0)} entrées sur {n}" for lid, n in EXPECTED.items() if count.get(lid, 0) < 0.9 * n]
+    short = [f"{lid}: {count.get(lid, 0)} entries out of {n}" for lid, n in EXPECTED.items() if count.get(lid, 0) < 0.9 * n]
     if short and "--force" not in sys.argv:
-        sys.exit("Listes incomplètes (moins de 90 % des entrées attendues), rien n'est écrit :\n  " + "\n  ".join(short)
-                 + "\nVérifier la page source (data/cache/raw/charts/), ou relancer avec --force pour écrire quand même.")
-    # toutes les entrées de classement ; build.py les rattache aux fiches (aggregate_charts)
+        sys.exit("Incomplete lists (less than 90% of the expected entries), nothing is written:\n  " + "\n  ".join(short)
+                 + "\nCheck the source page (data/cache/raw/charts/), or run again with --force to write anyway.")
+    # all the ranking entries; build.py matches them with the artists' pages (aggregate_charts)
     (ROOT / "data" / "cache" / "charts.json").write_text(json.dumps(entries, ensure_ascii=False, indent=0), encoding="utf-8")
-    print(f"  {len(entries)} entrées de classement, {len(lists)} listes -> data/cache/charts.json")
+    print(f"  {len(entries)} ranking entries, {len(lists)} lists -> data/cache/charts.json")
 
 
 if __name__ == "__main__":

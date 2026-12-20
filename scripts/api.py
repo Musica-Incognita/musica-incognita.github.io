@@ -1,34 +1,34 @@
-"""API statique, en lecture seule (GET), servie par GitHub Pages sous /api/ : des fichiers JSON écrits à chaque
-construction par build.py, à partir de data/db.json. Aucun code ne tourne côté serveur : les paramètres d'adresse
-(?…) sont ignorés, chaque ressource est un fichier. GitHub Pages répond avec Access-Control-Allow-Origin: *.
+"""Static, read-only API (GET), served by GitHub Pages under /api/: JSON files written at each
+build by build.py, from data/db.json. No code runs on the server: the address parameters
+(?…) are ignored, each resource is a file. GitHub Pages answers with Access-Control-Allow-Origin: *.
 
-  /api/index.json               version, licence, chiffres, familles, sous-genres, artistes, pays
-  /api/families/<id>.json       une famille et ses sous-genres
-  /api/subgenres/<id>.json      un sous-genre, sa description et ses artistes
-  /api/artists/<id>.json        un artiste : albums, classements, sous-genres, artistes proches, identifiant MusicBrainz
-  /api/ranking.json             les classements d'albums et le classement agrégé (page /ranking/ du site)
+  /api/index.json               version, licence, figures, families, subgenres, artists, countries
+  /api/families/<id>.json       a family and its subgenres
+  /api/subgenres/<id>.json      a subgenre, its description and its artists
+  /api/artists/<id>.json        an artist: albums, rankings, subgenres, related artists, MusicBrainz id
+  /api/ranking.json             the album rankings and the aggregate ranking (/ranking/ page of the site)
 
-Format décrit dans docs/api.md. Clés en anglais ; textes en {"fr": …, "en": …} (une clé par langue des données). Toute modification du format
-incrémente VERSION."""
+Format described in docs/api.md. Keys in English; texts as {"fr": …, "en": …} (one key per language of the data). Any change to the format
+increments VERSION."""
 import json
 import re
 from pathlib import Path
 
-VERSION = 4  # 2 : aliases en chemins de ressources (un sous-genre retiré peut renvoyer à une famille) ; 3 : composition « unknown » ;
-# 4 : identifiants des classements en anglais, sans espace (rs-500, best-sellers…) ; plus d'anciennes ressources
-# (aliases et leurs fichiers) ; identifiants des familles et sous-genres en anglais ; url des pages en /artist/,
-# /subgenre/, /family/ ; charts.json devient ranking.json (lists -> charts) ; albums : fromCharts -> source,
-# aggregateRank -> rank, charts[].list -> chart, kind en mots anglais (compilation, soundtrack)
+VERSION = 4  # 2: aliases as resource paths (a removed subgenre may point to a family); 3: composition “unknown”;
+# 4: ids of the rankings in English, without spaces (rs-500, best-sellers…); no more former resources
+# (aliases and their files); ids of the families and subgenres in English; url of the pages as /artist/,
+# /subgenre/, /family/; charts.json becomes ranking.json (lists -> charts); albums: fromCharts -> source,
+# aggregateRank -> rank, charts[].list -> chart, kind as English words (compilation, soundtrack)
 LICENSE = "CC BY 4.0, Musica Incognita (LICENSE-DATA.md)"
-KIND = {"compil": "compilation", "BO": "soundtrack"}  # codes des seeds -> mots anglais (live, EP : inchangés)
-COMPOSITION = {"": "unknown", "m": "male", "f": "female", "fx": "mixed", "nb": "non-binary"}  # docs/data.md, « Composition »
+KIND = {"compil": "compilation", "BO": "soundtrack"}  # codes of the seeds -> English words (live, EP: unchanged)
+COMPOSITION = {"": "unknown", "m": "male", "f": "female", "fx": "mixed", "nb": "non-binary"}  # docs/data.md, “Composition”
 WHY = {"s": "same-scene", "e": "editorial", "g": "band-member", "b": "band-member", "m": "same-band", "p": "family", "c": "spouse"}
 
 
 def build_api(db, site_url):
-    """Ressources de l'API : {chemin relatif à /api/ : objet JSON}."""
-    # textes traduits : une clé par langue des données (« fr », langue des seeds, puis data/i18n/<code>.json), traduction
-    # manquante = texte des seeds
+    """Resources of the API: {path relative to /api/: JSON object}."""
+    # translated texts: one key per language of the data (“fr”, language of the seeds, then data/i18n/<code>.json), missing
+    # translation = text of the seeds
     tr = db["i18n"]
     multi = lambda src, get: {**{c: get(t) if get(t) is not None else src for c, t in tr.items()}, "fr": src}
     fam_by, sub_by, art_by = ({x["id"]: x for x in db[k]} for k in ("families", "subgenres", "artists"))
@@ -47,7 +47,7 @@ def build_api(db, site_url):
     def chart_name(lid):
         return multi(lists[lid]["short"], lambda t: (t["charts"].get(lid) or [None, None])[1])
 
-    def rank(tag):  # « rs-500 #12 » -> {"chart": "rs-500", "name": …, "position": 12}
+    def rank(tag):  # “rs-500 #12” -> {"chart": "rs-500", "name": …, "position": 12}
         m = re.fullmatch(r"(.*) #(\d+)", tag)
         if not m or m.group(1) not in lists:
             return {"chart": tag}
@@ -63,7 +63,7 @@ def build_api(db, site_url):
         return {"id": a["id"], "name": a["name"], "country": a["country"], "api": ref("artists", a["id"])}
 
     out = {}
-    agg = {(g.get("a"), g["t"]): g["r"] for g in db["charts"]["albums"] if g.get("a")}
+    agg = {(g["a"], g["t"]): g["r"] for g in db["charts"]["albums"]}
     for a in db["artists"]:
         out[ref("artists", a["id"])] = {
             "id": a["id"], "name": a["name"], "url": page(f"artist/{a['id']}"),
@@ -83,7 +83,7 @@ def build_api(db, site_url):
             "id": s["id"], "name": sub_name(s["id"]), "url": page(f"subgenre/{s['id']}"),
             "family": {"id": s["family"], "name": fam_name(s["family"]), "api": ref("families", s["family"])},
             "era": s.get("era"),
-            # traduction manquante : texte des seeds, comme pour les noms (multi)
+            # missing translation: text of the seeds, as for the names (multi)
             "description": multi(s.get("desc"), lambda t, i=s["id"]: ((t["subgenres"].get(i) or []) + [None, None])[1]),
             "artists": [dict(art_short(art_by[i]), **({"album": art_by[i]["albums"][picks[i]]["t"]} if i in picks else {}))
                         for i in s["artists"]],
@@ -98,8 +98,7 @@ def build_api(db, site_url):
         "charts": [{"id": l["id"], "name": multi(l["name"], lambda t, i=l["id"]: (t["charts"].get(i) or [None])[0]),
                    "short": chart_name(l["id"]), "url": l.get("u"), "entries": l.get("n"), "sales": bool(l.get("sales"))}
                   for l in db["charts"]["lists"]],
-        "albums": [{"rank": g["r"], "title": g["t"], "artist": g.get("ar"), "year": g.get("y"),
-                    **({"api": ref("artists", g["a"])} if g.get("a") else {}),
+        "albums": [{"rank": g["r"], "title": g["t"], "artist": g["ar"], "year": g.get("y"), "api": ref("artists", g["a"]),
                     "charts": [{"chart": l, "position": p} for l, p in g["ranks"]]} for g in db["charts"]["albums"]],
     }
     st = db["stats"]
@@ -116,9 +115,8 @@ def build_api(db, site_url):
     return out
 
 
-def write(dest, db, site_url):
-    """Écrit l'API dans dest (_site/api/)."""
-    files = build_api(db, site_url)
+def write(dest, files):
+    """Writes an API (files: {path: object}) into dest: _site/api/, or _site/classical/api/ (classical_api.py)."""
     for path, obj in files.items():
         p = Path(dest) / path
         p.parent.mkdir(parents=True, exist_ok=True)

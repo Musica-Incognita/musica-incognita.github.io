@@ -114,6 +114,8 @@ Jeru the Damaja | US | | * solo
 Onyx | US | m | Bacdafucup (1993)
 Smif-N-Wessun | US | m | Dah Shinin' (1995)
 M.O.P. | US | m | Firing Squad (1996)
+Heltah Skeltah | US | m | Nocturnal (1996) > Smif-N-Wessun, Black Moon
+The LOX | US | m | We Are the Streets (2000); Money, Power & Respect (1998) > DMX
 
 ## Horrorcore | horrorcore | 1992-2005 | Le rap qui emprunte au film d'horreur : violence grand-guignol, occultisme et humour noir.
 @Gravediggaz
@@ -340,6 +342,8 @@ Tee Grizzley | US | | My Moment (2017)
 Sada Baby | US | | Bartier Bounty (2019)
 Babyface Ray | US | | Mob (2022)
 Veeze | US | | Ganger (2023)
+42 Dugg | US | | Free Dem Boyz (2021)
+Kash Doll | US | f | Stacked (2019)
 
 ## Cloud rap & emo rap | cloud-rap-emo-rap | 2011-2020 | Rap éthéré et dépressif : nappes vaporeuses, autotune, SoundCloud.
 @Ecco2k
@@ -354,11 +358,13 @@ Lil Uzi Vert | US | nb | Luv Is Rage 2 (2017); Eternal Atake (2020)
 Bones | US | | Garbage (2014)
 Night Lovell | CA | | Concept Vague (2014)
 
-## Trap metal | trap-metal | 2018-2020 | Trap hurlée sur des guitares et basses saturées : le rap qui rejoint le metal.
+## Trap metal | trap-metal | 2017-2020 | Trap hurlée sur des guitares et basses saturées : le rap qui rejoint le metal.
 $uicideboy$ | US | m | I Want to Die in New Orleans (2018)
 Ghostemane | US | | N/O/I/S/E (2018); Anti-Icon (2020)
 City Morgue | US | m | City Morgue Vol 1: Hell or High Water (2018)
 Scarlxrd | GB | | Dxxm (2018)
+Ho99o9 | US | m | United States of Horror (2017)
+Jasiah | US | | Jasiah I Am (2019)
 
 ## Rage & plugg | rage-plugg | 2019-2025 | Synthés saturés, basses énormes et voix trafiquées : la trap post-Whole Lotta Red et ses mélodies plugg.
 Playboi Carti
@@ -538,6 +544,7 @@ Prago Union | CZ | m | Metronom (2010)
 Subcarpați | RO | | Underground Folclor (2010)
 Tanok na Maidani Kongo | UA | m | Zroby meni hip-hop (1998)
 Kalush | UA | m | Yo-Yo (2021)
+Tommy Cash | EE | m | ¥€$ (2018); Euroz Dollaz Yeniz (2014)
 
 ## Rap italien | italian-rap | 1993-2025 | Des posse underground de Milan et Bologne à la trap italienne qui domine les classements.
 Frankie hi-nrg mc | IT | | Verba manent (1993)

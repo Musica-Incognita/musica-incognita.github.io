@@ -11,9 +11,13 @@ coldwave, blackgaze…), les artistes incontournables ; pour chaque artiste, **l
 **liens vers des artistes et des scènes voisines**.
 
 Ce n'est ni un lecteur ni un catalogue exhaustif : une sélection à parcourir, large plutôt que profonde (beaucoup de sous-genres et de pays, en général 10 à 15 artistes dans chacun, jamais plus de 29), avec pour chaque album un lien de
-recherche « Écouter » (Tidal, Spotify, YouTube Music, Apple Music, Amazon Music ou Deezer, choisi une fois et retenu,
-modifiable dans les paramètres). Environ 6 000 artistes, 572 sous-genres répartis en 23 familles, 184 pays ; interface
+recherche « Écouter » (Tidal, Spotify, YouTube Music, Apple Music, Amazon Music, Deezer ou Qobuz, choisi une fois et retenu,
+modifiable dans les paramètres). Environ 6 000 artistes, 563 sous-genres répartis en 22 familles, 189 pays ; interface
 en anglais (par défaut), en espagnol et en français.
+
+**La musique classique** a son propre site, sur le même modèle, à l'adresse **https://musica-incognita.github.io/classical/** : 92 répertoires par formation et
+par époque, 613 œuvres avec les enregistrements par lesquels commencer, 276 compositeurs et compositrices. Un bouton à la fin de l'accueil, et un lien dans les
+paramètres, mènent d'un site à l'autre.
 
 ## Utilisation
 
@@ -36,7 +40,7 @@ aperçu quand on partage le lien.
   rangées par parenté ou triées par nombre d'artistes.
 - **Paramètres** (roue dentée) : tiroir avec le thème, la langue, le service d'écoute et le bandeau d'accueil, tous mémorisés. Au premier passage, la langue du navigateur, sinon
   l'anglais ; `?lang=en`, `?lang=es` ou `?lang=fr` l'impose.
-- **À propos** (`/about/`) : sources, lien vers chaque classement, licences, date des données.
+- **À propos** (`/about/`) : sources, lien vers chaque classement, licences.
 
 ## Développement
 
@@ -50,12 +54,12 @@ python3 scripts/make.py site      # construit le site dans _site/
 python3 scripts/make.py serve     # le sert en local comme GitHub Pages (http://127.0.0.1:8000/ ; --open : ouvre le navigateur)
 python3 scripts/make.py check     # vérifie (tests, tokens, fichiers, rendu comparé au dernier commit)
 python3 scripts/make.py images    # logo, icônes, images d'aperçu
-python3 scripts/make.py captures  # captures de la documentation (à chaque version majeure ou mineure)
+python3 scripts/make.py screenshots  # captures de la documentation (à chaque version majeure ou mineure)
 python3 scripts/make.py data      # classements et MusicBrainz (long, réseau)
 ```
 
 Python 3.10 ou plus récent, seul, pour les données et le site ; Chromium et Pillow pour les images et les vérifications ; Playwright pour
-les tests d'interface (`tests/navigateur/` : navigation, filtres, recherche, mobile ; `pip install -r tests/navigateur/requirements.txt`,
+les tests d'interface (`tests/browser/` : navigation, filtres, recherche, mobile ; `pip install -r tests/browser/requirements.txt`,
 puis `python3 -m playwright install --only-shell chromium`). À chaque push sur `main`, GitHub Actions construit le site,
 lance les vérifications et les tests d'interface, et ne le publie sur GitHub Pages que s'ils passent ; le site construit
 n'est pas versionné.
@@ -64,13 +68,15 @@ n'est pas versionné.
 src/                 pages, style (tokens du design system), code ; src/static/ : fichiers copiés tels quels
 data/                seeds (sélection éditoriale), i18n, caches, rapports de contrôle
 scripts/             make (point d'entrée), build, check, enrich, charts, logo, icons, og, worldmap, catalogue,
-                     api, captures, verify_live, server, chrome
-tests/               tests unitaires ; tests/navigateur/ : tests d'interface (Playwright)
-docs/                données, design system, captures ; en anglais (X.md) et en français (X.fr.md)
+                     api, screenshots, verify_live, server, chrome, common (commun aux deux sites), classical*
+tests/               tests unitaires ; tests/browser/ : tests d'interface (Playwright)
+docs/                données, design system, captures ; en anglais, et en français dans docs/fr/ (même arborescence)
 ```
 
-Documentation : [format des données et procédures](docs/data.fr.md) · [API JSON en lecture seule](docs/api.fr.md) · [design system](docs/design-system/README.fr.md) ·
-[sommaire](docs/README.fr.md).
+Le site de musique classique ([docs/fr/classical.md](docs/fr/classical.md), `data/classical/`, `src/classical.js`) est construit, vérifié et publié avec le site principal.
+
+Documentation : [format des données et procédures](docs/fr/data.md) · [API JSON en lecture seule](docs/fr/api.md) · [design system](docs/fr/design-system/README.md) ·
+[sommaire](docs/fr/README.md).
 Historique des versions : [journal des versions](CHANGELOG.fr.md).
 
 ## Licences et crédits
