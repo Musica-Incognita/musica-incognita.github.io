@@ -25,7 +25,7 @@ A big version: the classical music site arrives, and under the hood all the code
 - Main site: every subgenre now has at least 5 artists. 46 artists join the 21 smallest ones: Métal Urbain, Ilê Aiyê, Chabuca Granda, Chiwoniso, Keiko Fuji, Rare Essence, The LOX…
 - Album ranking: every album now belongs to an artist of the site and is on their page. *Saturday Night Fever*, which was there twice, is 78th, under the Bee Gees; three compilations by various artists leave (*The Indestructible Beat of Soweto*, *Dirty Dancing*, *Grease*).
 - Albums that a ranking spells differently are no longer listed twice on their artist's page (*DS2* and *Dirty Sprite 2*, *F♯ A♯ ∞* and *F# A# Infinity*, *Super æ*, *Eli and the Thirteenth Confession*…).
-- World map: countries without an artist are shown under their name, no longer under their code (“FM”). On very narrow phones (320 px), the pages no longer scroll sideways.
+- World map: countries without an artist are shown under their name, no longer under their code (“FM”); Somaliland and Northern Cyprus, grey areas without a name, are shown with Somalia and Cyprus. On very narrow phones (320 px), the pages no longer scroll sideways.
 - Faster: the home pages download 70 to 105 KB less (fonts), and the album ranking is displayed about twice as fast on mobile.
 - Technical, with no effect on the sites: both share one template, one style sheet and one application; files, code, comments, tests and script messages are all in English. The documentation stays in both languages, the French one now in `docs/fr/`. To check every album with MusicBrainz, `MB_SCOPE=tout` becomes `MB_SCOPE=all`.
 

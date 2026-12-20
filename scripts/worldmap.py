@@ -5,7 +5,8 @@
 Source: Natural Earth, countries at 1:50 m (public domain), downloaded once into data/cache/raw/naturalearth/ (outside
 git). Equal Earth projection (areas respected), Antarctica removed, outlines simplified (Douglas-Peucker) and written as
 relative SVG paths, in hundredths of a unit (integers). Each country is identified by its ISO 3166-1 alpha-2 code, that
-of data/db.json; the areas without a code (Somaliland, Northern Cyprus…) are drawn as land, without being clickable.
+of data/db.json; two areas without a code join the country that ISO 3166 places them in (PART_OF: Somaliland, Northern Cyprus);
+a last one (Siachen glacier) is drawn as land, without being clickable.
 The countries too small to be seen at the scale of the world (Vatican City, Singapore…) get a dot, placed at the label
 point of Natural Earth; each country has the box of its main territory (framing after a search)."""
 import json
@@ -25,6 +26,7 @@ WIDTH = 100000      # width of the map, in viewBox units (hundredths of a map 10
 TOLERANCE = 6       # simplification, in units (0.006% of the width: invisible even zoomed 30 times)
 TINY = 400          # countries whose longest side is below this threshold (in units): a dot on top of the outline
 SKIP = {"AQ"}       # Antarctica: no artist, and a white strip at the bottom of the map
+PART_OF = {"SOL": "SO", "CYN": "CY"}  # areas that Natural Earth draws apart, without an ISO code (ADM0_A3): country they belong to on the map
 
 A1, A2, A3, A4, M = 1.340264, -0.081106, 0.000893, 0.003796, math.sqrt(3) / 2
 
@@ -71,6 +73,27 @@ def code_of(props):
     return None if c in (None, "-99") else c
 
 
+def join(rings):
+    """Outline of neighbouring areas as a single one: the border they share (same points, in opposite directions) disappears."""
+    edges = {(tuple(a), tuple(b)) for r in rings for a, b in zip(r, r[1:])}
+    after = {}
+    for a, b in sorted(edges):
+        if (b, a) not in edges:
+            after.setdefault(a, []).append(b)
+    out = []
+    while after:
+        start = pt = next(iter(after))
+        ring = [start]
+        while pt != start or len(ring) == 1:
+            nxt = after[pt].pop()
+            if not after[pt]:
+                del after[pt]
+            pt = nxt
+            ring.append(pt)
+        out.append(ring)
+    return out
+
+
 def main():
     if not RAW.exists():
         RAW.parent.mkdir(parents=True, exist_ok=True)
@@ -78,15 +101,20 @@ def main():
         RAW.write_bytes(urllib.request.urlopen(req, timeout=60).read())
     feats = json.loads(RAW.read_text(encoding="utf-8"))["features"]
     # scale: the map is WIDTH units wide; origin at the top left, after removing Antarctica
-    proj = []
+    proj, parts = [], {}
+    outlines = lambda g: [r for poly in (g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]) for r in poly]
     for f in feats:
-        code = code_of(f["properties"])
-        if code in SKIP:
-            continue
-        g = f["geometry"]
-        polys = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
-        rings = [[equal_earth(lon, lat) for lon, lat in ring] for poly in polys for ring in poly]
+        if f["properties"]["ADM0_A3"] in PART_OF:
+            parts.setdefault(PART_OF[f["properties"]["ADM0_A3"]], []).extend(outlines(f["geometry"]))
+    for f in feats:
         p = f["properties"]
+        code = code_of(p)
+        if code in SKIP or p["ADM0_A3"] in PART_OF:
+            continue
+        rings = outlines(f["geometry"])
+        if code in parts:
+            rings = join(rings + parts.pop(code))
+        rings = [[equal_earth(lon, lat) for lon, lat in ring] for ring in rings]
         proj.append((code, rings, equal_earth(p["LABEL_X"], p["LABEL_Y"])))
     xs = [x for _, rings, _ in proj for r in rings for x, _ in r]
     ys = [y for _, rings, _ in proj for r in rings for _, y in r]

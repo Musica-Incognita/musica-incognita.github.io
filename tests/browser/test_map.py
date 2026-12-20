@@ -70,6 +70,14 @@ class WorldMap(PageTest):
                 self.assertEqual(self.page.evaluate(codes), [])
                 self.assertTrue(self.page.get_attribute('.map [data-c="FM"]', "aria-label").startswith(name + " · "))
 
+    def test_somaliland_and_northern_cyprus(self):
+        # regression: grey areas that belonged to no country under the mouse. Points of the map (viewBox) inside each of them
+        self.open_map()
+        for country, point in {'SO': (62641, 20863), 'CY': (58313, 11522)}.items():
+            with self.subTest(country):
+                self.assertEqual(self.page.evaluate("""([x, y]) => { const s = document.querySelector('.map');
+                  return [...s.querySelectorAll('path')].filter(e => e.isPointInFill(new DOMPoint(x, y))).map(e => e.dataset.c || 'none'); }""", list(point)), [country])
+
     def test_wheel_alone_scrolls_the_page(self):
         # regression: the wheel always zoomed, the page no longer scrolled above the map
         p = self.page
