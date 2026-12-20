@@ -5,7 +5,7 @@
 Changes to Musica Incognita, version by version. The x.y number comes from the latest git tag `vX.Y.0`; the third
 number counts the commits published since that tag (see the site's settings).
 
-## Unreleased: 4.0.0 (v4 branch)
+## 4.0.0 (2026-12-20)
 
 A big version: the classical music site arrives, and under the hood all the code is reorganised and moved to English.
 
