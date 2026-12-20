@@ -61,6 +61,15 @@ class WorldMap(PageTest):
         expect(p.locator(".map .tip")).to_have_class(re.compile(r"\bshow\b"))
         expect(p.locator(".map .tip")).to_contain_text(re.compile(r"Brésil · \d+ artistes"))
 
+    def test_every_country_has_a_name(self):
+        # a country without an artist is not in the database: its name comes from the browser, never its code (“FM · 0 artists”)
+        codes = "[...document.querySelectorAll('.map [data-c]')].filter(e => [e.dataset.c, undefined, ''].includes(country(e.dataset.c))).map(e => e.dataset.c)"
+        for lang, name in (("en", "Micronesia"), ("fr", "Micronésie"), ("es", "Micronesia")):
+            with self.subTest(lang):
+                self.open_map("?lang=" + lang)
+                self.assertEqual(self.page.evaluate(codes), [])
+                self.assertTrue(self.page.get_attribute('.map [data-c="FM"]', "aria-label").startswith(name + " · "))
+
     def test_wheel_alone_scrolls_the_page(self):
         # regression: the wheel always zoomed, the page no longer scrolled above the map
         p = self.page

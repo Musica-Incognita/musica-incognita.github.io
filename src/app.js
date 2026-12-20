@@ -77,8 +77,9 @@ const norm = s => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().repla
 // name of a family, a subgenre, an era, as HTML; classical site: “XIXe siècle” with its e as a superscript
 const sup = s => isClassical ? esc(s).replace(/\b([XVI]+)e siècle/g, '$1<sup>e</sup> siècle') : esc(s);
 const flag = c => c && c.length === 2 && /^[A-Z]{2}$/.test(c) && c !== 'XW' ? String.fromCodePoint(...[...c].map(x => 127397 + x.charCodeAt(0))) : '';
-let REGIONS, REGIONS_LANG;  // classical site: names of the countries given by the browser
-const country = c => { if (!isClassical) return PACK.data.countries[c] || DB.countries[c] || c;
+// name of a country: on the main site, that of the database; otherwise (classical site, country of the map without an artist), that of the browser
+let REGIONS, REGIONS_LANG;
+const country = c => { const own = !isClassical && (PACK.data.countries[c] || DB.countries[c]); if (own) return own;
   if (REGIONS_LANG !== LOCALE) { REGIONS = new Intl.DisplayNames([LOCALE], { type: 'region' }); REGIONS_LANG = LOCALE; }
   return REGIONS.of(c); };
 // flags: emoji drawn by the embedded font “Twemoji Country Flags” (--flag variable), so that they are also shown
