@@ -7,7 +7,7 @@ import unicodedata
 from collections import Counter
 
 import classical_titles
-from common import DATA_LANG, DEFAULT_LANG, ROOT, SITE_URL, ui_languages
+from common import DATA_LANG, ROOT, SITE_URL, ui_languages
 
 DATA = ROOT / "data" / "classical"
 URL = SITE_URL + "/classical"

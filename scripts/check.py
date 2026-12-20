@@ -123,8 +123,8 @@ def static_checks():
 def i18n_checks(is_classical):
     """Translations of a site's interface (src/i18n/<code>.json, and src/i18n/classical/ for the texts of the classical site):
     each key called by the code (T('key')) or the pages (data-i18n…) exists in each language, no key is orphaned, a
-    translation has the same {x} variables as the default language, a plural text has its “other” form and the CLDR categories of
-    its language; a text of the classical site differs from that of the main site."""
+    translation has the same {x} variables as the default language, a plural text has its “other” form (its other forms: tests/browser/test_languages.py);
+    a text of the classical site differs from that of the main site."""
     langs = common.ui_languages(is_classical)
     code = common.script(is_classical)
     pages = common.pick((ROOT / "src" / "index.html").read_text(encoding="utf-8"), is_classical)
@@ -148,18 +148,11 @@ def i18n_checks(is_classical):
         keys = set(d) - {"_lang"}
         missing += [f"{c}: {k}" for k in sorted((called | set(ref)) - keys)]
         extra += [f"{c}: {k}" for k in sorted(keys - used)]
-        cats = set()
-        try:
-            import subprocess as sp  # plural categories of the language (Intl.PluralRules), through Node if present
-            cats = set(json.loads(sp.run(["node", "-e", f"console.log(JSON.stringify(new Intl.PluralRules({json.dumps(d['_lang']['locale'])}).resolvedOptions().pluralCategories))"],
-                                         capture_output=True, text=True, check=True).stdout))
-        except Exception:
-            pass
         for k in sorted(keys & set(ref)):
             v = d[k]
             if vars_of(v) != vars_of(ref[k]) and not (isinstance(v, dict) and set(vars_of(v)) <= set(vars_of(ref[k]) + ["n"])):
                 bad.append(f"{c}: {k} (variables {vars_of(v)} instead of {vars_of(ref[k])})")
-            if isinstance(v, dict) and ("other" not in v or (cats and not set(v) <= cats)):
+            if isinstance(v, dict) and "other" not in v:
                 bad.append(f"{c}: {k} (plural forms {sorted(v)})")
     results = [
         ("languages", [f"{c} ({d['_lang']['name']}, {len(d) - 1} texts)" for c, d in langs.items()]),
@@ -229,7 +222,7 @@ def interface_tests(fast=False, extra=()):
         import playwright  # noqa: F401
     except ImportError:
         print("== Interface tests (tests/browser/)\n  Playwright missing: pip install --user -r tests/browser/requirements.txt,"
-              " puis python3 -m playwright install --only-shell chromium")
+              " then python3 -m playwright install --only-shell chromium")
         return False
     ids = interface_ids()
     for x in extra:

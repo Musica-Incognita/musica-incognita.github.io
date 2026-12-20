@@ -19,8 +19,8 @@ def lines(p):
 def shape(p):
     """Comparable structure: heading levels, number of table rows, bullets, steps and code blocks."""
     ls = lines(p)
-    return {"titres": [len(m[1]) for x in ls if (m := re.match(r"(#+) ", x))],
-            "tableaux": sum(x.startswith("|") for x in ls), "puces": sum(bool(re.match(r"\s*- ", x)) for x in ls),
+    return {"headings": [len(m[1]) for x in ls if (m := re.match(r"(#+) ", x))],
+            "tables": sum(x.startswith("|") for x in ls), "bullets": sum(bool(re.match(r"\s*- ", x)) for x in ls),
             "steps": sum(bool(re.match(r"\s*\d+\. ", x)) for x in ls), "code": p.read_text(encoding="utf-8").count("\n```")}
 
 

@@ -9,7 +9,6 @@ change of the logo, fonts, colours or key figures: python3 scripts/build.py && p
 then build.py again to copy them into _site/."""
 import json
 import re
-from pathlib import Path
 
 import chrome
 from common import ROOT, SITE

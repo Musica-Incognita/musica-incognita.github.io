@@ -13,11 +13,13 @@ ROOT = Path(__file__).resolve().parent.parent
 WORDS = set("""alors au aucun aucune aussi autre autres aux avant avec ce ces cette chaque chez comme dans depuis dont du elle est
 et être fait il ils jamais la le les leur leurs mais même ne ou où par pas pour quand que qui sans selon ses si son sont sous sur
 toujours tous tout toute toutes très un une vers""".split())
+# never an English word: a single one is enough in a message
+SURE = set("aucun aucune aussi avec cette chaque construit dans depuis fichier fichiers manquant parce pour puis quand toujours toutes trouvé une".split())
 # in a name, a single one of these words is enough: article, linking word, or usual noun of this code
 NAMES = WORDS - {"est", "il", "ou", "si", "son", "sur", "un"} | set("""adresse adresses affiche artiste artistes attendu bandeau
 bouton carte champ chiffres choix classement classements colonne couleur couleurs de des droite ecart erreur famille familles
 fermer fiche fichier filtre filtres fond gauche genre hauteur langue langues largeur ligne lignes liste nom noms ouvrir pays
-recherche requete sous taille texte titre trouve vide""".split()) - {"genre"}
+recherche requete sous taille texte titre titres trouve vide fichiers lien liens puce puces tableau tableaux""".split()) - {"genre"}
 CONTENT = ("docs/fr/", "data/", "src/i18n/", "src/static/")  # French allowed, or files without code
 BILINGUAL = {"catalogue.py", "classical_recordings.py", "classical_titles.py", "og.py"}  # strings shown in French, French titles
 QUOTED = re.compile(r"“[^”]*”|«[^»]*»|`[^`]*`|\"[^\"\n]*\"")  # an example from the data or the site may be in French
@@ -47,7 +49,14 @@ def python_texts(source, strings):
                     if isinstance(n, ast.Constant) and isinstance(n.value, str) and n not in docs)
 
 
-def python_names(source):
+def messages(source):
+    """(line, text) of each string shown to the person who runs a script or a test: print(), warn(), sys.exit(), error raised."""
+    calls = [n for n in ast.walk(ast.parse(source)) if isinstance(n, ast.Call) and (
+        getattr(n.func, "id", getattr(n.func, "attr", "")) in ("print", "warn", "exit") or getattr(n.func, "id", "").endswith(("Error", "Exit")))]
+    yield from ((s.lineno, s.value) for c in calls for a in c.args for s in ast.walk(a) if isinstance(s, ast.Constant) and isinstance(s.value, str))
+
+
+def python_names(source, keys):
     for n in ast.walk(ast.parse(source)):
         if isinstance(n, (ast.FunctionDef, ast.ClassDef)):
             yield n.lineno, n.name
@@ -55,6 +64,10 @@ def python_names(source):
             yield n.lineno, n.arg
         elif isinstance(n, ast.Name) and isinstance(n.ctx, ast.Store):
             yield n.lineno, n.id
+        elif isinstance(n, ast.keyword) and n.arg:
+            yield n.value.lineno, n.arg
+        elif keys and isinstance(n, ast.Dict):  # keys written as names: {"headings": …}
+            yield from ((k.lineno, k.value) for k in n.keys if isinstance(k, ast.Constant) and isinstance(k.value, str) and re.fullmatch(r"[a-z_]+", k.value))
 
 
 def other_texts(path, source):
@@ -91,11 +104,18 @@ class English(unittest.TestCase):
                 for line, text in texts:
                     self.assertEqual(french(text), [], f"{f}:{line}: {text.strip()[:100]}")
 
+    def test_a_single_french_word_in_a_message(self):
+        for f in self.files:
+            if f.endswith(".py"):
+                for line, text in messages((ROOT / f).read_text(encoding="utf-8")):
+                    found = SURE & set(re.findall(r"[a-zà-ÿ]+", QUOTED.sub(" ", text)))
+                    self.assertEqual(found, set(), f"{f}:{line}: {text.strip()[:100]}")
+
     def test_names(self):
         for f in self.files:
             self.assertFalse(french_name(Path(f).stem.removesuffix(".fr")), f)
             if f.endswith(".py"):
-                for line, name in python_names((ROOT / f).read_text(encoding="utf-8")):
+                for line, name in python_names((ROOT / f).read_text(encoding="utf-8"), Path(f).name not in BILINGUAL):
                     self.assertFalse(french_name(name), f"{f}:{line}: {name}")
 
 

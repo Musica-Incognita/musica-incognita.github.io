@@ -5,7 +5,6 @@
 Usage: python3 scripts/build.py (or python3 scripts/make.py site)"""
 import datetime, shutil, statistics, subprocess
 import json, re, sys, unicodedata
-from pathlib import Path
 from collections import Counter, defaultdict
 
 import api

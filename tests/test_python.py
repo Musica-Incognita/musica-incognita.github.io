@@ -32,7 +32,7 @@ class Compatibility(unittest.TestCase):
         self.assertEqual(new_fstrings("f'{x[\'a\']}'".replace("\\", "")), [1])
         self.assertEqual(new_fstrings("f'{x[\"a\"]}' + 'b'"), [])
         for f in FILES:
-            with self.subTest(fichier=f.name):
+            with self.subTest(file=f.name):
                 self.assertEqual(new_fstrings(f.read_text(encoding="utf-8")), [])
 
 

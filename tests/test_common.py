@@ -22,9 +22,9 @@ class Common(unittest.TestCase):
     def test_template_of_each_site(self):
         main, classical = (common.pick(read("src/index.html"), x) for x in (False, True))
         # nothing of the classical site in the main site's page, except the link that leads to it (“Settings” menu)
-        liens = [f'<a class="btn solid" id="othersite" href="{to}"' for to in ("/classical/", "/")]
-        self.assertEqual([x.count(a) for x, a in zip((main, classical), liens)], [1, 1])
-        self.assertNotIn("classical", main.replace(liens[0], "").lower())
+        links = [f'<a class="btn solid" id="othersite" href="{to}"' for to in ("/classical/", "/")]
+        self.assertEqual([x.count(a) for x, a in zip((main, classical), links)], [1, 1])
+        self.assertNotIn("classical", main.replace(links[0], "").lower())
         self.assertIn('<html lang="__LANG__" class="classical">', classical)
         for own, other, ident in ((main, classical, 'id="rank"'), (main, classical, 'id="fComp"'), (classical, main, 'id="people"'), (classical, main, 'id="fEra"')):
             self.assertIn(ident, own)

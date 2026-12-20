@@ -2,6 +2,7 @@
 import sys
 import unittest
 import unittest.mock
+from datetime import date
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
@@ -85,7 +86,7 @@ class Database(unittest.TestCase):
             c = comp[w["composer"]]
             self.assertTrue(c["born"] + 10 < w["y"] <= (c["died"] or 2100), w["id"])
             for r in w["recs"]:
-                self.assertTrue(max(w["y"], 1900) <= r["y"] <= 2026, w["id"])
+                self.assertTrue(max(w["y"], 1900) <= r["y"] <= date.today().year, w["id"])
 
     def test_one_starter_work_per_repertoire(self):
         for s in self.db["repertoires"]:

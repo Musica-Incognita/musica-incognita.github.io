@@ -75,6 +75,15 @@ class Languages(PageTest):
         self.open("/")
         expect(self.page.locator("#reset")).to_have_text("Réinitialiser les filtres")
 
+    def test_plural_forms_exist_in_the_language(self):
+        # a form that the language does not have (“few” in French) would never be shown
+        for path in ("/", "/classical/"):
+            for lang in ("en", "es", "fr"):
+                with self.subTest(path=path, lang=lang):
+                    self.open(f"{path}?lang={lang}")
+                    self.assertEqual(self.page.evaluate("""() => { const known = new Intl.PluralRules(LOCALE).resolvedOptions().pluralCategories;
+                      return Object.entries(PACK.ui).filter(([, v]) => typeof v === 'object' && Object.keys(v).some(f => !known.includes(f))).map(([k]) => k); }"""), [])
+
     def test_plurals_and_lists_by_language(self):
         p = self.page
         self.open("/?lang=fr")

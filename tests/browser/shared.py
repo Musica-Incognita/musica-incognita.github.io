@@ -29,7 +29,7 @@ class PageTest(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         if not (ROOT / "_site" / "index.html").exists():
-            raise RuntimeError("site non construit : python3 scripts/build.py")
+            raise RuntimeError("site not built: python3 scripts/build.py")
         cls._served = served(ROOT / "_site")
         cls.base = cls._served.__enter__()
         cls._pw = sync_playwright().start()
