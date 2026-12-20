@@ -12,7 +12,7 @@ neighbouring scenes**.
 
 It is neither a player nor an exhaustive catalogue: it is a selection to browse, broad rather than deep (many subgenres and countries, usually 10 to 15 artists in each, never more than 29), with a “Listen” search link for every
 album (Tidal, Spotify, YouTube Music, Apple Music, Amazon Music, Deezer or Qobuz, chosen once and remembered, changeable in the settings).
-About 6,000 artists, 563 subgenres in 22 families, 183 countries; the interface is in English (by default), Spanish and
+About 6,000 artists, 563 subgenres in 22 families, 189 countries; the interface is in English (by default), Spanish and
 French.
 
 **Classical music** has its own site, on the same model, at **https://musica-incognita.github.io/classical/**: 92 repertoires by ensemble and

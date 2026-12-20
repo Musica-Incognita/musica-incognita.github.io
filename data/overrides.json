@@ -896,6 +896,11 @@
   "members": ["yukihiro-takahashi", "kaela-kimura"],
   "note": "membre d'après Wikidata, absent de MusicBrainz"
  },
+ "salah-al-zadjali": {
+  "album_mbid": {"Min Kharej Al Sandouq": "c6ffd53a-eb97-49ee-a1f0-06d05fc821f4"},
+  "mbid": "6717ee9f-6492-42c1-b409-b680e1109781",
+  "note": "non trouvé par la recherche (autre écriture sur MusicBrainz)"
+ },
  "sally-nyolo": {
   "mbid": "424b6f2c-9cb8-40f6-9ee0-d03685659a2a",
   "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"

@@ -55492,6 +55492,26 @@
 },
 "queried": true
 },
+"kapingbdi": {
+"mbid": "4277d067-3186-4514-a750-9affefc6b8d7",
+"country": "LR",
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {
+"Hey Brother": {
+"y": 1980,
+"id": "cebb0a21-84e6-4d85-bde3-9b11796b5af4",
+"title": "Hey Brother"
+},
+"Don't Escape": {
+"y": 1981,
+"id": "3f8daba7-8ae3-421d-a555-9d92fc0aefac",
+"title": "Don't Escape"
+}
+},
+"queried": true
+},
 "salif-keita": {
 "mbid": "b29a24ff-2c55-437e-867b-1456c9f3f73e",
 "country": "ML",
@@ -57834,6 +57854,15 @@
 "albums": {},
 "queried": false
 },
+"salah-al-zadjali": {
+"mbid": "6717ee9f-6492-42c1-b409-b680e1109781",
+"country": "OM",
+"gender": "Male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
 "autostrad": {
 "mbid": "63c1f34b-e2e3-4c86-8c9b-86d8cdb06c5e",
 "country": "JO",
@@ -59444,6 +59473,15 @@
 "albums": {},
 "queried": false
 },
+"the-academy-of-maqam": {
+"mbid": "68a6f385-de9c-486b-9271-2a3d724d6d01",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {},
+"queried": false
+},
 "ravi-shankar": {
 "mbid": "697f8b9f-0454-40f2-bba2-58f35668cdbe",
 "country": "IN",
@@ -60393,6 +60431,21 @@
 "albums": {},
 "queried": true
 },
+"pochonbo-electronic-ensemble": {
+"mbid": "cd72e086-d7a8-4fd8-a6b8-829229a28e8c",
+"country": "KP",
+"gender": null,
+"type": "Orchestra",
+"begin": 1985,
+"albums": {
+"Vol. 4: Merited Artiste Kim Gwang Suk's Solos 1": {
+"y": 1991,
+"id": "0aed13d7-5d22-426a-b2f9-0d0fa8be3e75",
+"title": "Vol. 4: Merited Artiste Kim Gwang Suk's Solos 1"
+}
+},
+"queried": true
+},
 "hanggai": {
 "mbid": "b0681d9c-357c-4e35-801b-681f9fd782c5",
 "country": "CN",
@@ -60576,6 +60629,15 @@
 "gender": "male",
 "type": "Person",
 "begin": 1970,
+"albums": {},
+"queried": false
+},
+"vanessa-quai": {
+"mbid": "c671df79-7232-44ce-bef9-e8b5c60a9953",
+"country": "VU",
+"gender": "female",
+"type": "Person",
+"begin": 1988,
 "albums": {},
 "queried": false
 },
@@ -60880,6 +60942,15 @@
 "title": "Facing Future"
 }
 },
+"queried": true
+},
+"gurejele": {
+"mbid": "ac1b1db4-4c26-4fb5-9968-928b8db83d9e",
+"country": null,
+"gender": null,
+"type": null,
+"begin": null,
+"albums": {},
 "queried": true
 },
 "keali-i-reichel": {

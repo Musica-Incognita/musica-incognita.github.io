@@ -1,9 +1,9 @@
 {
 "site": {
 "subgenres": 563,
-"artists": 6002,
-"albums": 9260,
-"countries": 183
+"artists": 6008,
+"albums": 9269,
+"countries": 189
 },
 "families": {
 "rock": {
@@ -549,7 +549,7 @@
 "kwaito-gqom-afro-house",
 "amapiano"
 ],
-"artists": 162
+"artists": 163
 },
 "middle-east-maghreb-asia": {
 "subs": [
@@ -586,7 +586,7 @@
 "vietnamese-song-tan-nhac",
 "hawaii-indigenous-oceania"
 ],
-"artists": 335
+"artists": 340
 },
 "western-northern-europe": {
 "subs": [
