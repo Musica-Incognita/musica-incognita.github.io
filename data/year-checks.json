@@ -924,5 +924,30 @@
   "seed": 2006,
   "mb": 2005,
   "note": "2006 selon Wikipédia (Breakbeat Kaos)"
+ },
+ "Wilko Johnson|Ice on the Motorway": {
+  "seed": 1981,
+  "mb": 1980,
+  "note": "disque daté de 1980, sorti en janvier 1981 (45worlds) ; 1981 selon Wikipédia"
+ },
+ "Agust D|Agust D": {
+  "seed": 2016,
+  "mb": 2015,
+  "note": "mixtape sortie en août 2016 : erreur d'un an sur une édition de MusicBrainz"
+ },
+ "Mỹ Linh|Tóc ngắn": {
+  "seed": 1998,
+  "mb": 2000,
+  "note": "sorti le 4 décembre 1998 selon la presse vietnamienne ; MusicBrainz n'a qu'un CD de 2000"
+ },
+ "Mauricio Redolés|¿Quién mató a Gaete?": {
+  "seed": 1996,
+  "mb": 2000,
+  "note": "1996 selon la presse chilienne (30 ans fêtés en 2026) ; MusicBrainz n'a qu'une réédition"
+ },
+ "Amakye Dede|Iron Boy": {
+  "seed": 1998,
+  "mb": 2015,
+  "note": "1998 selon Last.fm, Apple Music et Afrobios ; MusicBrainz n'a que l'édition numérique"
  }
 }

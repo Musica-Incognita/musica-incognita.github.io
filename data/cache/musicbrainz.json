@@ -16016,10 +16016,10 @@
 "id": "d2f436c5-0bcb-3efd-85a9-621c91ea715c",
 "title": "Chapter IV: Le Je-Ne-Sais-Quoi Et Le Presque Rien"
 },
-"Le Je-Ne-Sais-Quoi": {
-"y": 1986,
-"id": "d2f436c5-0bcb-3efd-85a9-621c91ea715c",
-"title": "Chapter IV: Le Je-Ne-Sais-Quoi Et Le Presque Rien"
+"Passions divisées": {
+"y": 1984,
+"id": "fe60854c-5dc2-46e5-a888-8376bfcaf55d",
+"title": "Passions divisées"
 }
 },
 "queried": true
@@ -21582,10 +21582,10 @@
 "type": "Person",
 "begin": 1974,
 "albums": {
-"Feel It": {
-"y": 1995,
-"id": "0273ee52-584d-43f8-b6c9-2b5a32cd123a",
-"title": "Feel It"
+"Big Bad Bass": {
+"y": 2002,
+"id": "e3e261a6-5986-3514-b31b-795bcbb7bdcb",
+"title": "Big Bad Bass"
 }
 },
 "queried": true
@@ -46075,16 +46075,16 @@
 "queried": true
 },
 "panic-kr": {
-"mbid": "25528c38-af73-4f32-b2c1-42981564fca9",
-"country": null,
+"mbid": "72777551-a7ae-4640-8eaa-3b6b13eb2de9",
+"country": "KR",
 "gender": null,
-"type": null,
-"begin": null,
+"type": "Group",
+"begin": 1995,
 "albums": {
 "Panic": {
-"y": 2023,
-"id": "ad0d2b90-0aab-47a4-883b-1a2c3a213471",
-"title": "PANIC!"
+"y": 1995,
+"id": "47807f57-bc59-4270-9e17-e30ac30153a1",
+"title": "Panic"
 }
 },
 "queried": true
@@ -63744,10 +63744,10 @@
 "type": "Person",
 "begin": 1933,
 "albums": {
-"Sammy": {
-"y": 1998,
-"id": "48b11697-1b43-36c2-a9b6-ce340c2ec64c",
-"title": "Sammy"
+"Ramses II": {
+"y": 1966,
+"id": "a2e7e8f0-c475-4f4c-8e06-bc1c7e6c4306",
+"title": "Ramses II"
 }
 },
 "queried": true

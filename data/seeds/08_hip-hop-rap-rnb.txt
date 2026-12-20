@@ -212,7 +212,7 @@ Lord Infamous | US | | Lord of Terror (1994)
 Juvenile | US | | 400 Degreez (1998)
 Lil Jon & the East Side Boyz | US | m | Kings of Crunk (2002)
 Birdman | US | m | Birdman (2002); Fast Money (2005); 5 * Stunna (2007) > Lil Wayne
-Big Freedia | US | m | Just Be Free (2014)
+Big Freedia | US | nb | Just Be Free (2014)
 Mike Jones | US | | Who Is Mike Jones? (2005)
 Paul Wall | US | | The People's Champ (2005)
 Ludacris | US | | Word of Mouf (2001); Chicken-n-Beer (2003)
@@ -253,7 +253,7 @@ Slum Village | US | m | * groupe
 Souls of Mischief | US | m | * groupe
 Westside Gunn | US | | * solo
 @K'naan
-Ivy Sole | US | f | Overgrown (2018)
+Ivy Sole | US | nb | Overgrown (2018)
 Moor Mother | US | f | Fetish Bones (2016); Jazz Codes (2022)
 
 ## Hip-hop instrumental & beat scene | instrumental-hip-hop | 1996-2015 | Les producteurs comme auteurs : boucles, MPC, swing décalé, lo-fi.
@@ -494,7 +494,7 @@ Positive Black Soul | SN | m | Salaam (1996)
 Bisso Na Bisso | FR | fx | Racines (1999)
 Daara J | SN | m | Boomerang (2003)
 Didier Awadi | SN | | Présidents d'Afrique (2010)
-Joey Le Soldat | BF | | Burkin Bâ (2012)
+Joey Le Soldat | BF | | Burkin Bâ (2014)
 
 ## UK hip-hop & road rap | uk-hip-hop-road-rap | 1990-2025 | Le rap britannique hors grime : pionniers londoniens, rap conscient et road rap de la rue.
 @Kae Tempest : Everybody Down
@@ -541,7 +541,7 @@ Imiskoumbria | GR | m | Ola ta lefta ena kerato (1999)
 Active Member | GR | fx | Sto ftino palti tou thanatou (1997)
 Bëlga | HU | | Majd megszokod (2001)
 Prago Union | CZ | m | Metronom (2010)
-Subcarpați | RO | | Underground Folclor (2010)
+Subcarpați | RO | | Underground Folclor (2012)
 Tanok na Maidani Kongo | UA | m | Zroby meni hip-hop (1998)
 Kalush | UA | m | Yo-Yo (2021)
 Tommy Cash | EE | m | ¥€$ (2018); Euroz Dollaz Yeniz (2014)

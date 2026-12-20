@@ -123055,6 +123055,28 @@ null
 ]
 }
 ],
+"panic-kr": [
+{
+"mbid": "552d3421-4b3d-403b-82b1-a30e0d9dbcbc",
+"name": "김진표",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "e30ebbae-9075-49ce-9257-f61aec79245c",
+"name": "이적",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "panico-cl": [
 {
 "mbid": "32ecb79d-bd64-48b1-b4d0-78991fdb8b6f",

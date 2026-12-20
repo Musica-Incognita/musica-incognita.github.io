@@ -5,6 +5,12 @@
 Changes to Musica Incognita, version by version. The x.y number comes from the latest git tag `vX.Y.0`; the third
 number counts the commits published since that tag (see the site's settings).
 
+## 4.0.x (published continuously since 2026-12-20)
+
+- Corrected release years for 15 albums (*The Creeps*, *Capricorn Woman*, *Yal*, *Buena disposición*…).
+- Three titles that were not albums of their own are replaced: Trisomie 21 (*Passions divisées*), Lemon D (*Big Bad Bass*, with Dillinja) and Ramses Shaffy (*Ramses II*, with “Sammy”).
+- Big Freedia, Ivy Sole and King Princess are listed as non-binary, as they say themselves.
+
 ## 4.0.0 (2026-12-20)
 
 A big version: the classical music site arrives, and under the hood all the code is reorganised and moved to English.
