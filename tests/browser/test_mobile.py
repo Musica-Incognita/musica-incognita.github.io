@@ -103,6 +103,20 @@ class Mobile(PageTest):
                 bottom = self.page.locator("main").evaluate("e => e.getBoundingClientRect().bottom")
                 self.assertAlmostEqual(bottom, self.js("innerHeight"), delta=1)
 
+    def test_no_sideways_scrolling_on_a_narrow_screen(self):
+        # regression: figures of the classical home page (French) and order of the albums of a subgenre (Spanish) wider than 320 px
+        p = self.page
+        for path in ("/", "/subgenre/british-invasion/", "/artist/the-beatles/", "/ranking/", "/map/", "/classical/", "/classical/composers/",
+                     "/classical/repertoire/romantic-piano-trio/", "/classical/work/wolfgang-amadeus-mozart-requiem-in-d-minor/"):
+            for lang in ("en", "es", "fr"):
+                p.set_viewport_size({"width": 320, "height": 660})
+                self.open(f"{path}?lang={lang}")
+                p.evaluate("document.fonts.ready.then(() => 1)")
+                for w in (320, 360):
+                    with self.subTest(path=path, lang=lang, width=w):
+                        p.set_viewport_size({"width": w, "height": 660})
+                        self.assertLessEqual(p.evaluate("document.documentElement.scrollWidth"), w)
+
     def test_pill_too_long_is_cut(self):
         # “Traveling Wilburys”, “Pop & rock singer-songwriters (80s-2020s)”: never any sideways scrolling; a name or a
         # genre longer than the screen is cut with “…”
