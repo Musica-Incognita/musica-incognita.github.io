@@ -24,6 +24,8 @@ Une grosse version : le site de musique classique arrive, et en coulisses tout l
 - Classique : sur la fiche d'un compositeur ou d'une œuvre, la colonne « Informations générales » descend jusqu'en bas de la page, comme sur une fiche artiste du site principal.
 - Site principal : chaque sous-genre a désormais au moins 5 artistes. 46 artistes rejoignent les 21 plus petits : Métal Urbain, Ilê Aiyê, Chabuca Granda, Chiwoniso, Keiko Fuji, Rare Essence, The LOX…
 - Classement des albums : chaque album appartient maintenant à un artiste du site et figure sur sa fiche. *Saturday Night Fever*, qui y était deux fois, est 78e, sous Bee Gees ; trois compilations collectives en sortent (*The Indestructible Beat of Soweto*, *Dirty Dancing*, *Grease*).
+- Un album qu'un classement écrit autrement n'est plus en double sur la fiche de son artiste (*DS2* et *Dirty Sprite 2*, *F♯ A♯ ∞* et *F# A# Infinity*, *Super æ*, *Eli and the Thirteenth Confession*…).
+- Carte du monde : les pays sans artiste sont affichés sous leur nom, et non plus sous leur code (« FM »). Sur les téléphones très étroits (320 px), les pages ne défilent plus sur le côté.
 - Plus rapide : les pages d'accueil téléchargent 70 à 105 Ko de moins (polices), et le classement des albums s'affiche environ deux fois plus vite sur mobile.
 - Technique, sans effet sur les sites : les deux partagent un seul gabarit, une seule feuille de style et une seule application ; fichiers, code, commentaires, tests et messages des scripts sont tous en anglais. La documentation reste dans les deux langues, le français désormais dans `docs/fr/`. Pour vérifier tous les albums avec MusicBrainz, `MB_SCOPE=tout` devient `MB_SCOPE=all`.
 

@@ -15,6 +15,10 @@ album (Tidal, Spotify, YouTube Music, Apple Music, Amazon Music, Deezer or Qobuz
 About 6,000 artists, 563 subgenres in 22 families, 183 countries; the interface is in English (by default), Spanish and
 French.
 
+**Classical music** has its own site, on the same model, at **https://musica-incognita.github.io/classical/**: 92 repertoires by ensemble and
+period, 613 works with the recordings to start with, 276 composers. A button at the end of the home page, and a link in the
+settings, lead from one site to the other.
+
 ## Using the site
 
 Every artist, subgenre and family has its own address (`/artist/the-beatles/`, `/subgenre/jungle/`, `/family/rock/`) and its own
@@ -35,7 +39,7 @@ preview when the link is shared.
   kinship or sorted by number of artists.
 - **Settings** (gear): drawer with the theme, language, listening service and home page band, all remembered. On the first visit, the browser’s language, otherwise English;
   `?lang=en`, `?lang=es` or `?lang=fr` forces one.
-- **About** (`/about/`): sources, a link to every ranking, licenses, date of the data.
+- **About** (`/about/`): sources, a link to every ranking, licenses.
 
 ## Development
 

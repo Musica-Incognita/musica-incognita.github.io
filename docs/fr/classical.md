@@ -76,7 +76,7 @@ Wolfgang Amadeus Mozart | Requiem en ré mineur | K. 626 | 1791 | 50 | +
 - Les compositeurs sont déclarés dans `data/classical/seeds/00_composers.txt` (pays, composition, dates, autres graphies pour la recherche). `c1450`, pour une personne ou une œuvre, veut dire date approximative.
 - Titres et descriptions en anglais et en espagnol : `data/classical/i18n/` ; titres identiques partout : `same-titles.json`. Les titres génériques (« Symphonie n° 3 », « Concerto pour violon en ré mineur ») sont traduits par règle (`scripts/classical_titles.py`), les surnoms par `nicknames.json`. La construction
   échoue s'il manque une traduction.
-- Une dizaine d'œuvres par répertoire, 29 au plus ; une dizaine par compositeur ou compositrice sur tout le site, 12 au plus (`COMPOSER_LIMIT` dans `scripts/classical.py`) ; deux ou trois enregistrements par œuvre. Chaque œuvre d'un cycle a sa fiche,
+- Une dizaine d'œuvres par répertoire, 29 au plus ; une dizaine par compositeur ou compositrice sur tout le site, 12 au plus (`COMPOSER_LIMIT` dans `scripts/classical.py`) ; un à quatre enregistrements par œuvre, deux si possible pour celles « Pour commencer ». Chaque œuvre d'un cycle a sa fiche,
   sauf si le cycle se joue en entier (cycles de lieder, préludes).
 - `data/classical/repertoires-plan.txt` : les répertoires prévus, avec ceux déjà remplis (✓).
 - `scripts/classical_awards.py` rassemble les palmarès de la critique recopiés par Wikipédia (aide au choix des enregistrements) ; `scripts/classical_recordings.py`

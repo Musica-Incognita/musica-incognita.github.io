@@ -15,6 +15,10 @@ recherche « Écouter » (Tidal, Spotify, YouTube Music, Apple Music, Amazon Mus
 modifiable dans les paramètres). Environ 6 000 artistes, 563 sous-genres répartis en 22 familles, 183 pays ; interface
 en anglais (par défaut), en espagnol et en français.
 
+**La musique classique** a son propre site, sur le même modèle, à l'adresse **https://musica-incognita.github.io/classical/** : 92 répertoires par formation et
+par époque, 613 œuvres avec les enregistrements par lesquels commencer, 276 compositeurs et compositrices. Un bouton à la fin de l'accueil, et un lien dans les
+paramètres, mènent d'un site à l'autre.
+
 ## Utilisation
 
 Chaque artiste, sous-genre et famille a sa propre adresse (`/artist/the-beatles/`, `/subgenre/jungle/`, `/family/rock/`) et son propre
@@ -36,7 +40,7 @@ aperçu quand on partage le lien.
   rangées par parenté ou triées par nombre d'artistes.
 - **Paramètres** (roue dentée) : tiroir avec le thème, la langue, le service d'écoute et le bandeau d'accueil, tous mémorisés. Au premier passage, la langue du navigateur, sinon
   l'anglais ; `?lang=en`, `?lang=es` ou `?lang=fr` l'impose.
-- **À propos** (`/about/`) : sources, lien vers chaque classement, licences, date des données.
+- **À propos** (`/about/`) : sources, lien vers chaque classement, licences.
 
 ## Développement
 

@@ -3,7 +3,7 @@
 *English · [Français](fr/languages.md)*
 
 The site is designed for any number of languages; it has three today: English (the default language), Spanish and French
-(the language of the seeds). Adding a language requires no change to the code: only its files.
+(the language of the seeds). Adding a language is above all a matter of files; the few lines of code to complete are listed [below](#adding-a-language).
 
 The project is **English first**: English is the default language of the site, its pages and link previews, and the
 reference for the documentation, which also exists in full in French (`docs/` and `docs/fr/`).
@@ -14,9 +14,11 @@ reference for the documentation, which also exists in full in French (`docs/` an
 |---|---|
 | `src/i18n/<code>.json` | Interface texts, by key (`"map.zoom_in": "Zoom in"`), and `"_lang": {"name", "locale"}`: name of the language in that language (shown when hovering over the selector) and locale (numbers, plurals, lists). |
 | `data/i18n/<code>.json` | Names of families, subgenres (name and description), countries and rankings, by id. No file for French: it is the language of the seeds. |
+| `src/i18n/classical/<code>.json` | Classical site: its own interface texts, which complete or replace those of `src/i18n/<code>.json`. Required for each language. |
+| `data/classical/i18n/<code>.json` | Classical site: names and descriptions of ensembles and repertoires, titles of works; with `nicknames.json` and `same-titles.json` (see [classical.md](classical.md)). No file for French. |
 
 The language code is the file name (`de`, `es`, `pt-br`…). The default language (`DEFAULT_LANG`) and the data language
-(`DATA_LANG`) are set at the top of `scripts/build.py`.
+(`DATA_LANG`) are set at the top of `scripts/common.py`.
 
 ## Interface texts
 
@@ -52,10 +54,13 @@ The language code is the file name (`de`, `es`, `pt-br`…). The default languag
 1. `src/i18n/<code>.json`: copy of `src/i18n/en.json`, with `_lang` and the texts translated (plurals according to the
    CLDR categories of the language).
 2. `data/i18n/<code>.json`: same structure as `data/i18n/en.json` (families, subgenres, countries, rankings).
-3. `python3 scripts/check.py`: complete translations (“Traductions de l'interface” section, and missing data
-   translations), then a visual check with `?lang=<code>`.
-4. Beyond five or six languages, the button selector will no longer fit in the “Settings” drawer: replace it with a list
+3. Classical site: `src/i18n/classical/<code>.json` and `data/classical/i18n/<code>.json` (copies of the English ones), the language's
+   forms in `scripts/classical_titles.py` and its nicknames in `nicknames.json`, its code in `LANGS` of `scripts/classical_wikipedia.py`, to be run again.
+4. The language's Qobuz shop in `QOBUZ_SHOPS` (`src/app.js`); without it, the American one.
+5. `python3 scripts/check.py`: complete translations (“Translations of the interface” sections, and missing data
+   translations), then a visual check of both sites with `?lang=<code>`.
+6. Beyond five or six languages, the button selector will no longer fit in the “Settings” drawer: replace it with a list
    then.
-5. `python3 scripts/enrich.py wiki`: the artists' Wikipedia articles in the new language (link on the artist page);
+7. `python3 scripts/enrich.py wiki`: the artists' Wikipedia articles in the new language (link on the artist page);
    the cache records its languages, and a new language causes every artist to be requested again (a few minutes).
-6. The API (`docs/api.md`) adds by itself one key per data language to its translated texts.
+8. The API (`docs/api.md`) adds by itself one key per data language to its translated texts.
