@@ -252,6 +252,19 @@ class TidyData(unittest.TestCase):
         credits = {e["artist"].replace("’", "'") for e in build.load_json(build.CACHE / "charts.json", [])}
         self.assertEqual([k for k in build.CHART_ARTIST_ALIASES if k not in credits], [])
 
+    def test_corrected_titles_join_one_album(self):
+        # a title that a ranking writes in another way (“Dirty Sprite 2”, “DS2”): one album, never two on the artist's page
+        entries = build.load_json(build.CACHE / "charts.json", [])
+        credits = {e["album"].replace("’", "'") for e in entries}
+        self.assertEqual([k for k in build.ALBUM_TITLES if k not in credits], [])
+        _, _, artists, _ = build.parse_seeds(lambda w: None)
+        old, build.REPORTS = build.REPORTS, Path(tempfile.mkdtemp())
+        self.addCleanup(lambda: (shutil.rmtree(build.REPORTS), setattr(build, "REPORTS", old)))
+        build.aggregate_charts(artists)
+        titles = [x["t"] for a in artists.values() for x in a["albums"]]
+        self.assertEqual([v for v in build.ALBUM_TITLES.values() if v not in titles], [])
+        self.assertEqual([k for k, v in build.ALBUM_TITLES.items() if k in titles and k != "Vol. 1"], [])
+
 
 class Rankings(unittest.TestCase):
     """aggregate_charts() and trim_albums() on a small ranking file."""
