@@ -138,6 +138,7 @@ const PASS_MIN = 700;
 // adds a class and waits for the end of the animations that it starts on the element
 const played = (e, c) => { e.classList.add(c); return Promise.allSettled(e.getAnimations().map(a => a.finished)); };
 function passTo(to) {
+  if ($('#pass.to')) return;  // already leaving: Enter pressed twice
   const p = $('#pass'), own = p.cloneNode(true), undo = () => { clearTimeout(late); p.replaceWith(own); };
   try { sessionStorage.setItem('mi-pass', 1); } catch (e) { /* storage blocked: screen at the start only */ }
   const disc = $('.disc', p), back = new Image(), s = $('span', p); back.alt = ''; back.src = to + 'assets/logo.svg'; disc.append(back);

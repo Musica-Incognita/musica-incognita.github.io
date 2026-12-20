@@ -268,6 +268,23 @@ class App(Base):
                     for r in held:
                         r.abort()
 
+    def test_enter_pressed_twice_changes_site_once(self):
+        # regression: the second press built the screen again, from one already changed (JavaScript error)
+        root = self.base.removesuffix("/classical")
+        for start, other in (("/classical/", "/"), ("/", "/classical/")):
+            with self.subTest(start=start):
+                p = self.open()
+                p.goto(root + start)
+                errors = []
+                p.on("pageerror", lambda e: errors.append(str(e)))
+                p.locator(".portal.other h4 a").focus()
+                p.keyboard.press("Enter")
+                p.keyboard.press("Enter")
+                self.assertEqual(p.locator("#pass .disc img").count(), 2)
+                p.wait_for_url(root + other)
+                expect(p.locator("#pass")).to_be_hidden()
+                self.assertEqual(errors, [])
+
     def test_safety_of_the_arrival_does_not_cut_a_later_transition(self):
         p = self.open()
         p.evaluate("sessionStorage.setItem('mi-pass', 1)")
