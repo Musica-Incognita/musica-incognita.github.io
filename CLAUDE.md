@@ -45,7 +45,7 @@ French: `docs/X.md` and `docs/fr/X.md` (same tree), `README.md` and `README.fr.m
   `src/classical.js`, `src/i18n/classical/`, `src/static/classical/` (logo, icons), `docs/classical*.md`, `tests/**/test_classical*.py`. GitHub Pages serves only the root `404.html`: under `/classical/`, it displays the classical site's.
 - World map (`#/map`, `mapPage()` / `buildMap()` in `src/app.js`): background `src/static/assets/world.js`
   (`window.MI_WORLD`, versioned) written by `scripts/worldmap.py` from Natural Earth 50m (public domain, cache
-  `data/cache/raw/naturalearth/` not in git), Equal Earth projection, Antarctica removed, micro-states as dots. To be run again
+  `data/cache/raw/naturalearth/` not in git), Equal Earth projection, Antarctica removed, micro-states as dots, areas without an ISO code joined to a country (`PART_OF`: Somaliland, Northern Cyprus). To be run again
   only if a country in the database is missing from the map; `app.js` requests it with `?v=<hash>` (`MI_BOOT.world`, `common.world_url()`
   replaced by `build.py`). Zoom with Ctrl + wheel (the wheel alone scrolls the page), countries with the keyboard (Tab, Enter).
 - The built-in database is compact (`compact()` in `build.py`: artists and subgenres referred to by number,
