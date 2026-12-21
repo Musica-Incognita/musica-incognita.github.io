@@ -62043,6 +62043,70 @@ null
 ]
 }
 ],
+"freak-kitchen": [
+{
+"mbid": "96bef1b2-22b2-49db-aa38-d607d19de8b7",
+"name": "Christian Grönlund",
+"spans": [
+[
+"1992",
+"2000"
+]
+]
+},
+{
+"mbid": "43ebe020-40e3-4d99-9b62-843dce73ca83",
+"name": "Joakim Sjöberg",
+"spans": [
+[
+"1992",
+"2000"
+]
+]
+},
+{
+"mbid": "f9142b56-bbee-4cf9-aabc-3d8b1b939c23",
+"name": "Mattias IA Eklundh",
+"spans": [
+[
+"1992",
+null
+],
+[
+"1992",
+null
+]
+]
+},
+{
+"mbid": "412b1c19-f6f0-48c6-b7cb-87d43290aecd",
+"name": "Björn Fryklund",
+"spans": [
+[
+"2001",
+null
+],
+[
+"2001",
+null
+]
+]
+},
+{
+"mbid": "f718c40a-4733-43d0-8d10-530dab2ac4dd",
+"name": "Christer Örtefors",
+"spans": [
+[
+"2001",
+null
+],
+[
+"2001",
+null
+]
+]
+}
+],
 "fred-v-grafix": [
 {
 "mbid": "c02a5966-b5c4-483a-8326-483edcf3680e",
@@ -82367,6 +82431,112 @@ null
 [
 "",
 ""
+]
+]
+}
+],
+"john-butler-trio": [
+{
+"mbid": "2f2571cd-6c90-4ef4-9e10-8c28aa14d9ca",
+"name": "Gavin Shoesmith",
+"spans": [
+[
+"1998",
+"2001"
+]
+]
+},
+{
+"mbid": "17ba9952-d86b-4818-9c1a-7a539867b4a6",
+"name": "Jason McGann",
+"spans": [
+[
+"1998",
+"2002"
+]
+]
+},
+{
+"mbid": "790278a2-0256-447e-891d-991211e90a86",
+"name": "John Butler",
+"spans": [
+[
+"1998",
+null
+]
+]
+},
+{
+"mbid": "9a0c58cb-f3c2-4e02-95d3-e18f254a9e24",
+"name": "Rory Quirk",
+"spans": [
+[
+"2001",
+"2002"
+]
+]
+},
+{
+"mbid": "06b30ce0-ebd0-4a33-83a6-97d12cb8e5bb",
+"name": "Andrew Fry",
+"spans": [
+[
+"2002",
+"2002"
+]
+]
+},
+{
+"mbid": "e93cef3c-6e04-4c90-8595-23606a4dd485",
+"name": "Michael Barker",
+"spans": [
+[
+"2003",
+"2009"
+]
+]
+},
+{
+"mbid": "008d0b64-25c9-41b9-9a11-a5f8a1bed4c0",
+"name": "Shannon Birchall",
+"spans": [
+[
+"2003",
+"2009"
+]
+]
+},
+{
+"mbid": "8ecc0e45-4b35-4baf-91a4-f0be2cf23963",
+"name": "Nicky Bomba",
+"spans": [
+[
+"2009",
+"2013"
+]
+]
+},
+{
+"mbid": "3a49acf5-fa57-452d-90c7-7a28e4ab9722",
+"name": "Byron Luiters",
+"spans": [
+[
+"2009",
+"2019"
+],
+[
+"2014",
+"2019"
+]
+]
+},
+{
+"mbid": "65180ad0-5eab-4ed0-bf86-e4f860d07ba6",
+"name": "Grant Gerathy",
+"spans": [
+[
+"2013",
+"2019"
 ]
 ]
 }

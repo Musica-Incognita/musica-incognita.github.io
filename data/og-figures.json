@@ -1,8 +1,8 @@
 {
 "site": {
 "subgenres": 563,
-"artists": 6008,
-"albums": 9270,
+"artists": 6010,
+"albums": 9276,
 "countries": 189
 },
 "families": {
@@ -54,7 +54,7 @@
 "2010s-2020s-indie-singer-songwriters",
 "2010s-2020s-indie-rock-bands"
 ],
-"artists": 512
+"artists": 513
 },
 "hard-rock-heavy-metal-grunge": {
 "subs": [
@@ -71,7 +71,7 @@
 "post-grunge",
 "2000s-2020s-hard-rock"
 ],
-"artists": 174
+"artists": 175
 },
 "metal": {
 "subs": [
@@ -111,7 +111,7 @@
 "japanese-metal-kawaii-metal",
 "avant-garde-metal"
 ],
-"artists": 385
+"artists": 386
 },
 "punk": {
 "subs": [

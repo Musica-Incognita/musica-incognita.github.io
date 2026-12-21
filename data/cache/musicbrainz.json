@@ -967,6 +967,15 @@
 "albums": {},
 "queried": false
 },
+"john-butler-trio": {
+"mbid": "7952b266-9fd4-4a09-a324-7dc84f11b5fc",
+"country": "AU",
+"gender": null,
+"type": "Group",
+"begin": 1998,
+"albums": {},
+"queried": false
+},
 "little-feat": {
 "mbid": "9b106beb-12b5-4525-8025-42e295a2b90a",
 "country": "US",
@@ -11791,6 +11800,15 @@
 "gender": null,
 "type": "Group",
 "begin": 2023,
+"albums": {},
+"queried": false
+},
+"freak-kitchen": {
+"mbid": "a32065b5-ed37-4ba5-8209-6fab71f832da",
+"country": "SE",
+"gender": null,
+"type": "Group",
+"begin": 1992,
 "albums": {},
 "queried": false
 },
