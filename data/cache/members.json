@@ -87247,6 +87247,28 @@ null
 ]
 }
 ],
+"klein-m-b-o": [
+{
+"mbid": "54078ea0-1a7e-4d34-aa8f-a56e7d20f49a",
+"name": "Tony Carrasco",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "1aeef7b2-950f-418c-939f-5d6d3db1971b",
+"name": "MBO",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "kliche": [
 {
 "mbid": "25c0f5fa-e838-4c04-872f-d3ab569c86c2",
@@ -187877,6 +187899,38 @@ null
 [
 "1979",
 "1986"
+]
+]
+}
+],
+"trio-bimbo": [
+{
+"mbid": "0fee7a37-5a94-46ac-8fc9-958cf05a05f8",
+"name": "Acil Bimbo",
+"spans": [
+[
+"1967",
+"2025"
+]
+]
+},
+{
+"mbid": "5708a786-78a7-4474-9888-c8d8517920c8",
+"name": "Sam Bimbo",
+"spans": [
+[
+"1967",
+null
+]
+]
+},
+{
+"mbid": "48369322-41da-42bd-a02c-9c37aa69dea4",
+"name": "Jaka Purnama Hardjakusumah",
+"spans": [
+[
+"",
+null
 ]
 ]
 }

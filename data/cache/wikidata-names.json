@@ -1038,6 +1038,20 @@
 },
 "year": 1951
 },
+"dariush-dolat-shahi": {
+"cc": [
+"IR"
+],
+"human": true,
+"q": "Q16046456",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"fa": "داریوش دولتشاهی"
+},
+"year": 1947
+},
 "dave-wang": {
 "cc": [
 "TW"
@@ -1676,6 +1690,26 @@
 },
 "year": null
 },
+"gurejele": {
+"cc": [],
+"human": false,
+"q": "Q3120951",
+"sex": [],
+"wiki": {
+"fr": "Gurejele"
+},
+"year": null
+},
+"guruh-gipsy": {
+"cc": [],
+"human": false,
+"q": "Q40426",
+"sex": [],
+"wiki": {
+"en": "Guruh Gipsy"
+},
+"year": null
+},
 "hailu-mergia-the-walias": {
 "cc": [],
 "human": false,
@@ -2050,6 +2084,16 @@
 },
 "year": 1993
 },
+"hybrid-minds": {
+"cc": [],
+"human": false,
+"q": "Q142365636",
+"sex": [],
+"wiki": {
+"ja": "ハイブリッド・マインズ"
+},
+"year": null
+},
 "i": {
 "cc": [
 "NO"
@@ -2224,6 +2268,18 @@
 },
 "year": 1955
 },
+"jazz-liberatorz": {
+"cc": [
+"FR"
+],
+"human": false,
+"q": "Q11062789",
+"sex": [],
+"wiki": {
+"es": "Jazz Liberatorz"
+},
+"year": 1999
+},
 "jil-jilala": {
 "cc": [
 "MA"
@@ -2288,6 +2344,20 @@
 }
 ],
 "year": null
+},
+"joey-le-soldat": {
+"cc": [
+"BF"
+],
+"human": true,
+"q": "Q122996862",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"fr": "Joey le Soldat"
+},
+"year": 1985
 },
 "johnny-kemp": {
 "cc": [
@@ -2460,6 +2530,18 @@
 },
 "year": 1961
 },
+"karfagen": {
+"cc": [],
+"human": true,
+"q": "Q124756130",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"uk": "Калугін Антон Олександрович"
+},
+"year": null
+},
 "kaspiyskiy-gruz": {
 "cc": [
 "AZ"
@@ -2564,6 +2646,17 @@
 "fr": "Kitarō"
 },
 "year": 1953
+},
+"klein-m-b-o": {
+"cc": [],
+"human": false,
+"q": "Q6420132",
+"sex": [],
+"wiki": {
+"en": "Klein + M.B.O.",
+"fr": "Klein + M.B.O."
+},
+"year": null
 },
 "kode9-the-spaceape": {
 "cc": [],
@@ -2772,6 +2865,20 @@
 "fr": "Linda (chanteuse)"
 },
 "year": 1973
+},
+"little-joe-y-la-familia": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q6650524",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Little Joe (singer)"
+},
+"year": 1940
 },
 "loud": {
 "cc": [
@@ -3441,6 +3548,18 @@
 },
 "year": 1934
 },
+"obito": {
+"cc": [
+"VN"
+],
+"human": true,
+"q": "Q126725680",
+"sex": [],
+"wiki": {
+"vi": "Obito"
+},
+"year": null
+},
 "opetaia-foa-i": {
 "cc": [
 "NZ"
@@ -3624,6 +3743,19 @@
 "fr": "Pink Lady (groupe)"
 },
 "year": 1976
+},
+"plach-yeremii": {
+"cc": [
+"UA"
+],
+"human": false,
+"q": "Q1968021",
+"sex": [],
+"wiki": {
+"en": "Plach Yeremiyi",
+"fr": "Platch Ieremiï"
+},
+"year": null
 },
 "poet-and-the-village-chief": {
 "cc": [
@@ -4088,6 +4220,20 @@
 },
 "year": 1946
 },
+"small-giant": {
+"cc": [
+"KR"
+],
+"human": true,
+"q": "Q6409396",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Kim Soo-chul"
+},
+"year": 1957
+},
 "smoky-mo": {
 "cc": [
 "RU",
@@ -4549,6 +4695,19 @@
 },
 "year": null
 },
+"trio-bimbo": {
+"cc": [
+"ID"
+],
+"human": false,
+"q": "Q4913724",
+"sex": [],
+"wiki": {
+"en": "Bimbo (musical group)",
+"es": "Bimbo (banda)"
+},
+"year": 1967
+},
 "trio-los-panchos": {
 "cc": [
 "MX"
@@ -4806,6 +4965,16 @@
 "en": "Jockie Soerjoprajogo"
 },
 "year": 1954
+},
+"yussef-kamaal": {
+"cc": [],
+"human": false,
+"q": "Q120200762",
+"sex": [],
+"wiki": {
+"en": "Black Focus"
+},
+"year": null
 },
 "zouk-machine": {
 "cc": [

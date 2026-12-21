@@ -11,6 +11,7 @@ number counts the commits published since that tag (see the site's settings).
 - Three titles that were not albums of their own are replaced: Trisomie 21 (*Passions divisées*), Lemon D (*Big Bad Bass*, with Dillinja) and Ramses Shaffy (*Ramses II*, with “Sammy”).
 - Big Freedia, Ivy Sole and King Princess are listed as non-binary, as they say themselves.
 - Two bands added: Freak Kitchen (Sweden), in “Progressive metal & djent” and “Shred & neoclassical metal”, and John Butler Trio (Australia), in “Jam bands”.
+- A Wikipedia article for 15 artists who had none linked (Klein + M.B.O., Bimbo, Plach Yeremii, Gurejele, Joey le Soldat, Obito, Swingrowers…), sometimes in their own language, sometimes that of their leader; seven artists are now identified on MusicBrainz.
 - Three wrong family ties removed (2Pac, DMX and The Notorious B.I.G. were shown as brothers, Jennifer Lopez as married to Puff Daddy & the Family).
 
 ## 4.0.0 (2026-12-20)

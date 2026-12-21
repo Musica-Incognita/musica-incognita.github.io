@@ -308,6 +308,7 @@ ALBUM?	King Sunny Adé	Synchro System (1983)
 ALBUM?	Kino	Chyornyy albom (1990)
 ALBUM?	Kishore Kumar	Aradhana (1969)
 ALBUM?	Kishori Amonkar	Raga Bhoop (1987)
+ALBUM?	Klein + M.B.O.	First (1982)
 ALBUM?	Koes Plus	Koes Plus Volume 2 (1970)
 ALBUM?	Koffee	Gifted (2022)
 ALBUM?	Koffee	Rapture (2019)
@@ -338,6 +339,7 @@ ALBUM?	Leningrad	Dachniki (2000)
 ALBUM?	Lenny Dee	Forza Nueva (2005)
 ALBUM?	Leo Kottke	6- and 12-String Guitar (1969)
 ALBUM?	Leonid Agutin	Bosonogiy malchik (1994)
+ALBUM?	Les Ambassadeurs	Les Ambassadeurs internationaux featuring Salif Keita (1980)
 ALBUM?	Les Baxter	Ritual of the Savage (1951)
 ALBUM?	Les Sages Poètes de la Rue	Qu'est-ce qui fait marcher les sages ? (1995)
 ALBUM?	Leszek Możdżer	Chopin – Impressions (1994)
@@ -502,6 +504,7 @@ ALBUM?	Red Ants	Red Ants I (1985)
 ALBUM?	Rhadoo	Dor (2012)
 ALBUM?	Rhoma Irama	Begadang (1974)
 ALBUM?	Rigo Tovar	Rigo es amor (1977)
+ALBUM?	Riya	Soul Train (2017)
 ALBUM?	Robert Charlebois	Robert Charlebois avec Louise Forestier (1968)
 ALBUM?	Rod Bernard	Swamp Rock'n'Roller (1994)
 ALBUM?	Roller Coaster	Ilsangdabansa (1999)
@@ -681,6 +684,7 @@ ALBUM?	hide	Ja, Zoo (1998)
 COUNTRY	ANOHNI	seed US / MB GB
 COUNTRY	Alexander Galich	seed RU / MB SU
 COUNTRY	Ali Akbar Khan	seed IN / MB US
+COUNTRY	Ammar 808	seed TN / MB BE
 COUNTRY	Arca	seed VE / MB ES
 COUNTRY	Arkady Severny	seed RU / MB SU
 COUNTRY	Arturo Sandoval	seed CU / MB US
@@ -691,9 +695,11 @@ COUNTRY	Barry Gibb	seed GB / MB AU
 COUNTRY	Beck, Bogert & Appice	seed GB / MB US
 COUNTRY	Bijelo Dugme	seed BA / MB YU
 COUNTRY	Billy Cobham	seed PA / MB CH
+COUNTRY	Boddhi Satva	seed CF / MB BE
 COUNTRY	Brendan Perry	seed GB / MB IE
 COUNTRY	Chilla	seed CH / MB FR
 COUNTRY	DJ Paypal	seed US / MB DE
+COUNTRY	Dariush Dolat-Shahi	seed IR / MB US
 COUNTRY	Dopplereffekt	seed DE / MB US
 COUNTRY	Ebi	seed IR / MB US
 COUNTRY	Elli Medeiros	seed UY / MB FR
@@ -958,6 +964,7 @@ DOUBTFUL MATCH	King Sunny Adé	King Sunny Adé [NG]
 DOUBTFUL MATCH	Kino	Kino [None] French rap
 DOUBTFUL MATCH	Kishore Kumar	Kishore Kumar [IN] 
 DOUBTFUL MATCH	Kishori Amonkar	Kishori Amonkar [IN] 
+DOUBTFUL MATCH	Klein + M.B.O.	Klein & M.B.O. [IT] 
 DOUBTFUL MATCH	Koffee	Koffee [None] house artist Randalynn Paige
 DOUBTFUL MATCH	Kolibri	Kolibri [None] Appears on Russian release "Самовыдуманный Рай"
 DOUBTFUL MATCH	Konflict	Konflict [GB] drum ’n bass duo Kemal Okan & Rob Rodgers
@@ -980,6 +987,7 @@ DOUBTFUL MATCH	Leningrad	Ленинград [RU]
 DOUBTFUL MATCH	Lenny Dee	Lenny Dee [US] US techno/hardtechno/hardcore producer & DJ
 DOUBTFUL MATCH	Leo Kottke	Leo Kottke [US] 
 DOUBTFUL MATCH	Leonid Agutin	Леонид Агутин [RU] 
+DOUBTFUL MATCH	Les Ambassadeurs	Les Ambassadeurs Internationaux [ML] Malian band formed in 1977
 DOUBTFUL MATCH	Les Baxter	Les Baxter [US] 
 DOUBTFUL MATCH	Les Sages Poètes de la Rue	Les Sages Poètes de la Rue [FR] 
 DOUBTFUL MATCH	Leszek Możdżer	Leszek Możdżer [PL] pianist
@@ -1106,6 +1114,7 @@ DOUBTFUL MATCH	Red Ants	Red Ants [None]
 DOUBTFUL MATCH	Rhadoo	Rhadoo [None] 
 DOUBTFUL MATCH	Rhoma Irama	Rhoma Irama [ID] 
 DOUBTFUL MATCH	Rigo Tovar	Rigo Tovar [MX] 
+DOUBTFUL MATCH	Riya	Riya [None] Drum & Bass vocalist
 DOUBTFUL MATCH	Rod Bernard	Rod Bernard [US] “swamp pop” singer
 DOUBTFUL MATCH	Roller Coaster	Roller Coaster [KR] South Korean rock / acid jazz band
 DOUBTFUL MATCH	Rolling Bowling	Rolling Bowling [None] 
@@ -1251,7 +1260,6 @@ NOT FOUND	Abed Azrié
 NOT FOUND	Abu Bakr Salem
 NOT FOUND	Ace Ventura
 NOT FOUND	Agatha Christie
-NOT FOUND	Ammar 808
 NOT FOUND	Anggun
 NOT FOUND	Ani Lorak
 NOT FOUND	Anna Vissi
@@ -1272,7 +1280,6 @@ NOT FOUND	Bird and Hart
 NOT FOUND	Blacklist Studio
 NOT FOUND	Blick Bassy
 NOT FOUND	Blood Orange
-NOT FOUND	Boddhi Satva
 NOT FOUND	Boombox
 NOT FOUND	Bounxeung Synanonh
 NOT FOUND	Bulletproof
@@ -1297,7 +1304,6 @@ NOT FOUND	DAF
 NOT FOUND	DDT
 NOT FOUND	Dara Puspita
 NOT FOUND	Darcy James Argue's Secret Society
-NOT FOUND	Dariush Dolat-Shahi
 NOT FOUND	David Behrman
 NOT FOUND	Dimash Kudaibergen
 NOT FOUND	Django Reinhardt
@@ -1370,13 +1376,11 @@ NOT FOUND	Kasta
 NOT FOUND	Katie Melua
 NOT FOUND	Khánh Ly
 NOT FOUND	Kim Petras
-NOT FOUND	Klein + M.B.O.
 NOT FOUND	Kode9 & the Spaceape
 NOT FOUND	Koji Kondo
 NOT FOUND	Kurt Weill
 NOT FOUND	La India
 NOT FOUND	Lemchaheb
-NOT FOUND	Les Ambassadeurs
 NOT FOUND	Les McCann & Eddie Harris
 NOT FOUND	Li Chien-fu
 NOT FOUND	Li Shou-chuan
@@ -1427,7 +1431,6 @@ NOT FOUND	Rasmee Isan Soul
 NOT FOUND	Rev. Gary Davis
 NOT FOUND	Richard Rodgers & Oscar Hammerstein II
 NOT FOUND	Rihanna
-NOT FOUND	Riya
 NOT FOUND	Rotator
 NOT FOUND	Rusko
 NOT FOUND	Ruslana
@@ -1463,7 +1466,6 @@ NOT FOUND	Thorr's Hammer
 NOT FOUND	Tong An-ge
 NOT FOUND	Toshiko Akiyoshi
 NOT FOUND	Trent Reznor & Atticus Ross
-NOT FOUND	Trio Bimbo
 NOT FOUND	Trypes
 NOT FOUND	Tsai Chin
 NOT FOUND	Tsai Lan-chin

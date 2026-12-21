@@ -17102,6 +17102,15 @@
 },
 "queried": true
 },
+"klein-m-b-o": {
+"mbid": "e09b0095-213b-40a2-9679-0b48f8019148",
+"country": "IT",
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {},
+"queried": true
+},
 "righeira": {
 "mbid": "3e2f3190-45a4-480a-8ab5-61308c002fb2",
 "country": "IT",
@@ -18491,6 +18500,15 @@
 "gender": "female",
 "type": "Person",
 "begin": 1987,
+"albums": {},
+"queried": false
+},
+"boddhi-satva": {
+"mbid": "79bcf8e3-417a-4968-8d65-3fcd74dc973f",
+"country": "BE",
+"gender": "male",
+"type": "Person",
+"begin": 1983,
 "albums": {},
 "queried": false
 },
@@ -22389,6 +22407,15 @@
 "title": "Elements"
 }
 },
+"queried": true
+},
+"riya": {
+"mbid": "9313ca10-6842-4314-8401-52071a176351",
+"country": null,
+"gender": "female",
+"type": "Person",
+"begin": null,
+"albums": {},
 "queried": true
 },
 "charlotte-plank": {
@@ -47368,6 +47395,15 @@
 "albums": {},
 "queried": true
 },
+"trio-bimbo": {
+"mbid": "4e503606-4674-4b53-b494-3b87bcb8cc6a",
+"country": "ID",
+"gender": null,
+"type": "Group",
+"begin": 1967,
+"albums": {},
+"queried": false
+},
 "chrisye": {
 "mbid": "adfff063-402d-4e97-a34d-c1cb6adaa7a1",
 "country": "ID",
@@ -55755,6 +55791,15 @@
 },
 "queried": true
 },
+"les-ambassadeurs": {
+"mbid": "c1bb5a2c-cbb8-47ba-88cf-e02a50fe148b",
+"country": "ML",
+"gender": null,
+"type": "Group",
+"begin": 1977,
+"albums": {},
+"queried": true
+},
 "nahawa-doumbia": {
 "mbid": "1d0f0e40-c454-4e3d-92e0-09579fabba1f",
 "country": "ML",
@@ -58231,6 +58276,21 @@
 },
 "queried": true
 },
+"ammar-808": {
+"mbid": "edf8f2f9-3727-44a0-abb2-e54194307850",
+"country": "BE",
+"gender": "male",
+"type": "Person",
+"begin": 1979,
+"albums": {
+"Maghreb United": {
+"y": 2018,
+"id": "86cc4b0f-a218-4525-80de-ad21eb4d2722",
+"title": "Maghreb United"
+}
+},
+"queried": true
+},
 "ifriqiyya-electrique": {
 "mbid": "773a6189-5b55-43b0-b646-12ff24f41990",
 "country": "TN",
@@ -59403,6 +59463,21 @@
 "y": 2006,
 "id": "4405083b-309a-4b8f-b1f4-f714587176bc",
 "title": "Jangale Asfalt"
+}
+},
+"queried": true
+},
+"dariush-dolat-shahi": {
+"mbid": "0e91d30b-606d-46c5-a46b-9f5e484dc9d7",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {
+"Electronic Music, Tar and Sehtar": {
+"y": 1985,
+"id": "6b22ca94-29cc-4d9f-b945-c59eaf93dd15",
+"title": "Electronic Music, Tar and Sehtar"
 }
 },
 "queried": true

@@ -37,6 +37,10 @@
   "mbid": "39cf32bd-e869-4baa-a225-3b1d21215aec",
   "note": "non trouvé par la recherche (autre écriture ou ancien pays sur MusicBrainz)"
  },
+ "ammar-808": {
+  "mbid": "edf8f2f9-3727-44a0-abb2-e54194307850",
+  "note": "MusicBrainz : Maghreb United (2018) dans sa discographie ; fiche en Belgique, où il vit"
+ },
  "anohni": {
   "mbid": "91b67275-db2c-4fc2-b51f-82978aeb5c41",
   "note": "non trouvé par la recherche (autre pays sur MusicBrainz)"
@@ -148,6 +152,10 @@
  "boban-markovic-orkestar": {
   "q": "Q772645",
   "note": "article du meneur, Boban Marković : le groupe n'en a pas"
+ },
+ "boddhi-satva": {
+  "mbid": "79bcf8e3-417a-4968-8d65-3fcd74dc973f",
+  "note": "MusicBrainz : Invocation (2012) dans sa discographie ; fiche en Belgique, où il vit"
  },
  "boldy-james": {
   "not_family": ["snoop-dogg"],
@@ -263,6 +271,11 @@
   "q": "Q1165730",
   "comp": "",
   "note": "article du meneur, Darcy James Argue : le groupe n'en a pas ; composition du groupe non vérifiée (pas celle du meneur)"
+ },
+ "dariush-dolat-shahi": {
+  "mbid": "0e91d30b-606d-46c5-a46b-9f5e484dc9d7",
+  "q": "Q16046456",
+  "note": "MusicBrainz : Electronic Music, Tar and Sehtar (1985) dans sa discographie ; élément Wikidata vérifié : article persan (compositeur né à Téhéran en 1947)"
  },
  "david-tao": {
   "mbid": "38fe7fb3-2bde-4672-8016-2ba6f7d1808f",
@@ -412,6 +425,14 @@
   "members": ["yanka-dyagileva"],
   "note": "membre d'après Wikidata, absent de MusicBrainz"
  },
+ "gurejele": {
+  "q": "Q3120951",
+  "note": "élément Wikidata vérifié : groupe kanak de Maré, article en français"
+ },
+ "guruh-gipsy": {
+  "q": "Q40426",
+  "note": "l'article porte sur l'album Guruh Gipsy, seul disque du projet"
+ },
  "gza": {
   "family": ["ol-dirty-bastard"],
   "note": "cousins"
@@ -467,6 +488,10 @@
   "q": "Q130464166",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
  },
+ "hybrid-minds": {
+  "q": "Q142365636",
+  "note": "élément Wikidata vérifié : duo anglais de drum and bass, article japonais"
+ },
  "i": {
   "mbid": null,
   "note": "supergroupe norvégien (Abbath) : la recherche ne renvoie que des homonymes (I†† …)"
@@ -515,6 +540,10 @@
   "q": "Q13014010",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
+ "jazz-liberatorz": {
+  "q": "Q11062789",
+  "note": "élément Wikidata vérifié : l'article espagnol est sur un autre élément que celui de son MBID (Q3163331, sans article)"
+ },
  "jefferson-airplane": {
   "members": ["skip-spence"],
   "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
@@ -534,6 +563,10 @@
  "joe-harriott-john-mayer": {
   "q": ["Q764514", "Q1785163"],
   "note": "pas d'article commun : celui de chacun"
+ },
+ "joey-le-soldat": {
+  "q": "Q122996862",
+  "note": "élément Wikidata vérifié : rappeur burkinabè, article en français"
  },
  "john-mayall-the-bluesbreakers": {
   "not_members": ["jack-bruce"],
@@ -563,6 +596,11 @@
   "q": "Q12616106",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
+ "karfagen": {
+  "q": "Q124756130",
+  "comp": "",
+  "note": "article du meneur, Anton Kalugin : le groupe n'en a pas ; composition du groupe non vérifiée (pas celle du meneur)"
+ },
  "karpov-not-kasparov": {
   "mbid": "1e387fa5-cf37-4402-941c-4d61d2999eb1",
   "note": "« K not K » sur MusicBrainz"
@@ -574,6 +612,11 @@
  "kino": {
   "q": "Q650555",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
+ },
+ "klein-m-b-o": {
+  "mbid": "e09b0095-213b-40a2-9679-0b48f8019148",
+  "q": "Q6420132",
+  "note": "MusicBrainz : Klein & M.B.O., groupe italien, lié à l'élément Wikidata vérifié"
  },
  "kmd": {
   "members": ["mf-doom"],
@@ -594,6 +637,10 @@
  "lemchaheb": {
   "q": "Q3229309",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
+ },
+ "les-ambassadeurs": {
+  "mbid": "c1bb5a2c-cbb8-47ba-88cf-e02a50fe148b",
+  "note": "MusicBrainz : Les Ambassadeurs Internationaux, groupe malien"
  },
  "les-mccann-eddie-harris": {
   "q": ["Q562912", "Q1264273"],
@@ -622,6 +669,10 @@
  "lisa-lopes": {
   "mbid": "42645d41-cb2b-43d9-8996-8ee4b637e7d1",
   "note": "Lisa “Left Eye” Lopes (TLC)"
+ },
+ "little-joe-y-la-familia": {
+  "q": "Q6650524",
+  "note": "l'article est celui de Little Joe, vers lequel « Little Joe y la Familia » redirige"
  },
  "love-and-peace": {
   "q": "Q12599645",
@@ -758,6 +809,10 @@
   "mbid": "5ade49dd-519c-43ac-b11b-ba4f3ec6819c",
   "note": "non trouvé par la recherche (autre écriture ou ancien pays sur MusicBrainz)"
  },
+ "obito": {
+  "q": "Q126725680",
+  "note": "élément Wikidata vérifié : rappeur vietnamien, article vietnamien"
+ },
  "opera-ix": {
   "members": ["cadaveria"],
   "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
@@ -814,6 +869,10 @@
  "pixies": {
   "members": ["frank-black"],
   "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "plach-yeremii": {
+  "q": "Q1968021",
+  "note": "élément Wikidata vérifié : groupe de rock ukrainien, article ukrainien"
  },
  "plastic-ono-band": {
   "mbid": "84f81b32-8b3a-4914-9cff-017a52f9d16b",
@@ -881,6 +940,10 @@
   "q": "Q1275079",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
+ "riya": {
+  "mbid": "9313ca10-6842-4314-8401-52071a176351",
+  "note": "MusicBrainz : chanteuse anglaise de drum and bass (homonymes japonaise, coréenne, ukrainienne)"
+ },
  "rosa-luxemburg": {
   "q": "Q11350913",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
@@ -934,6 +997,11 @@
   "q": "Q12604635",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
  },
+ "small-giant": {
+  "q": "Q6409396",
+  "comp": "",
+  "note": "article du meneur, Kim Soo-chul : le groupe n'en a pas ; composition du groupe non vérifiée (pas celle du meneur)"
+ },
  "smashing-pumpkins": {
   "not_members": ["melissa-auf-der-maur"],
   "note": "Melissa Auf der Maur (1999-2000) : passage court, aucun album enregistré comme membre du groupe"
@@ -969,6 +1037,10 @@
  "supersilent": {
   "members": ["deathprod"],
   "note": "membre sous un autre nom : deux fiches sur MusicBrainz"
+ },
+ "swingrowers": {
+  "wiki": {"it": "Swingrowers"},
+  "note": "article italien sans élément Wikidata"
  },
  "syd": {
   "mbid": "7d3d6c65-e053-4657-8705-0ca61bc012ad",
@@ -1066,6 +1138,11 @@
   "q": "Q136344799",
   "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
  },
+ "trio-bimbo": {
+  "mbid": "4e503606-4674-4b53-b494-3b87bcb8cc6a",
+  "q": "Q4913724",
+  "note": "le groupe s'appelle aujourd'hui Bimbo ; « Trio Bimbo 1971 » est un album de son élément Wikidata"
+ },
  "trio-los-panchos": {
   "q": "Q1361546",
   "note": "élément Wikidata vérifié : l'article porte un autre nom ou une autre écriture"
@@ -1121,6 +1198,10 @@
  "yuri-vizbor": {
   "mbid": "b7d22e94-cdff-4139-bda9-2dceae4f0ffc",
   "note": "non trouvé par la recherche (autre écriture ou ancien pays sur MusicBrainz)"
+ },
+ "yussef-kamaal": {
+  "q": "Q120200762",
+  "note": "« Yussef Kamaal » redirige vers l'article de leur seul album, Black Focus"
  },
  "zaiko-langa-langa": {
   "not_members": ["koffi-olomide"],
