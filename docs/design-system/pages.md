@@ -138,15 +138,16 @@ Screenshot: [web-ranking.png](screenshots/web-ranking.png), [mobile-ranking.png]
 
 ## Genealogy `#/graph` (`/graph/`), trial of 4.1
 Main site only; code in `src/graph.js`, links in `data/lineage.txt`. Links to it: “Graph” button in the header, figures line in the band of a family, “General information” of a subgenre (no room for a sixth link in the mobile footer).
-1. `.ph` band, then `.gr-bar`: search field (`#graphFind`, families and subgenres only; empty, the list of families), and, on a family or a subgenre, a button to its page.
-2. `/graph/`: the families and their strongest influences. A region with traditional music has two boxes of the same colour, to the same page: “Traditional” (`.gr-b.trad`, framed, at the very top) and “Modern”, further down. In all the trees, an arrowhead at the child's end of each line.
-   `/graph/<family>/`: its subgenres (traditional music framed, at the top) and those of other families from which they come directly.
-   `/graph/<subgenre>/`: under its own heading, its main line on a single line (`.gr-line`: the oldest ancestors, “…” from the first one that the tree shows, then the last three; “…” unfolds it; it scrolls sideways if it has to; no line if the tree shows the starting point), then up to three generations of ancestors above and two of descendants
+1. `.ph` band. No search field of its own: here, the search of the header leads to the families and subgenres of the genealogy (its placeholder says so), and to the pages of the artists, last. A subgenre is opened from its own box, a family from the link in the subtitle.
+2. `/graph/`: the families and their strongest influences. A region with traditional music has two boxes of the same colour, to the same page: traditional (`.gr-b.trad`, name in italics followed by a small “(traditional)” unless it already says so, at the very top) and “Modern”, further down. “Classical music” (`.other`, colours of the classical site) is at the top too; it is not a link. In all the trees, an arrowhead at the child's end of each line.
+   `/graph/<family>/`: its subgenres (traditional music in italics, at the top) and those of other families from which they come directly.
+   `/graph/<subgenre>/`: in a strip of another shade at the bottom of the band, its complete main line, from the starting point to the subgenre (`.gr-line`, plain text with links, on a single line; too long for the width, “…” replaces the genres of the middle and the `#graphFold` button on the right (bold text, no pill), “Expand” / “Collapse”, shows them all, scrolling sideways, without changing the height of the strip (`--gr-line-h`); when the page scrolls, it is the only part of the band that stays, stuck below the header; nothing for a starting point), then up to three generations of ancestors above and two of descendants
    below (12 direct descendants at first, “Show all” beyond that).
-3. `.gr-frame` drawing (SVG): family tree from top to bottom, right-angled lines, links of one parent on a shared trunk; a generation wider than
+3. `.gr-frame` drawing (SVG): family tree from top to bottom, right-angled lines, links of one parent on a shared trunk; a line leaves a box and arrives on it where it is straightest, at least 24 px from the corners (`graphStraighten()`); a generation wider than
    the page takes several rows, laid out again when the width changes; it scrolls sideways only if it has to. Boxes `.gr-b` in the colour of their family (`--f-2`, the centre in `--fs`), thick line
-   for the main origin, thin line for another influence. Hover or focus: the links of the box stand out. A click makes the
-   box the centre; a click on the centre opens the subgenre. Boxes without an artist that passes the filters are dimmed.
+   for the main origin, thin line for another influence. Hover or focus: the links of the box stand out; hover: outline of the box, no underlining. A click makes the
+   box the centre; the centre itself, marked “Open the page →” instead of its dates, leads to the page of the subgenre. Boxes without an artist that passes the filters are dimmed.
+4. `.gr-leg` legend (`.card` inside): block in the top right corner (`--gr-leg-w`), like the general information of a subgenre: its title right below the rule of the band and in the same colour, no taller than its text, in view while scrolling; up to 1100 px wide and on mobile, card below the drawing.
 
 ## About `#/about`
 1. `.ph` band: breadcrumb, “About” (no subtitle). Full-width `.lead.wide`

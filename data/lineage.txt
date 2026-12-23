@@ -3,6 +3,7 @@
 # Choix éditorial, comparé aux « stylistic origins » de Wikipédia en anglais (2026-12-23) là où un article existe. Un sous-genre absent est signalé dans build-warnings.txt ; identifiant inconnu ou boucle = échec de construction.
 
 # « * » devant l'identifiant : musique traditionnelle (folklore, musique savante ou populaire ancienne d'une région), pas une scène moderne.
+# « classical », parmi les parents : la musique classique, dont les genres sont sur l'autre site (pas de ligne à elle).
 
 # Familles (première page du graphe) : les influences les plus fortes d'une famille à l'autre, même format. Une famille qui a des
 # sous-genres « * » y a deux cases, « famille:trad » (tout en haut) et « famille » (ses scènes modernes) ; elle reste une seule famille ailleurs.
@@ -13,7 +14,7 @@ eastern-europe-balkans:trad <
 western-northern-europe:trad <
 reggae-caribbean:trad <
 country-folk:trad <
-experimental-soundtracks <
+experimental-soundtracks < classical
 blues < africa:trad
 country-folk < country-folk:trad, blues
 jazz < blues
@@ -47,13 +48,13 @@ jam-bands < psychedelic-rock, blues-rock
 roots-rock < folk-rock, rock-n-roll, classic-country-honky-tonk
 southern-rock < blues-rock, roots-rock
 glam-rock < psychedelic-rock, rock-n-roll
-art-rock < psychedelic-rock, baroque-pop-sunshine-pop
+art-rock < psychedelic-rock, baroque-pop-sunshine-pop, classical
 american-classic-rock < 70s-hard-rock, roots-rock
 heartland-rock < roots-rock, folk-rock
 pub-rock < roots-rock, rock-n-roll
 funk-rock < psychedelic-rock, funk
 jazz-rock < psychedelic-rock, modal-jazz-post-bop
-classic-progressive-rock < psychedelic-rock, baroque-pop-sunshine-pop
+classic-progressive-rock < psychedelic-rock, baroque-pop-sunshine-pop, classical
 european-progressive-rock < classic-progressive-rock
 canterbury-scene < psychedelic-rock, jazz-rock
 italian-progressive-rock < classic-progressive-rock
@@ -90,7 +91,7 @@ heavy-metal-nwobhm < 70s-hard-rock
 glam-metal < heavy-metal-nwobhm, glam-rock
 epic-heavy-metal-speed-metal < heavy-metal-nwobhm
 power-metal < epic-heavy-metal-speed-metal
-shred-neoclassical-metal < heavy-metal-nwobhm
+shred-neoclassical-metal < heavy-metal-nwobhm, classical
 doom-metal < heavy-metal-nwobhm
 stoner-rock-desert-rock < doom-metal, psychedelic-rock
 grunge < 80s-alternative-rock, 70s-hard-rock
@@ -127,7 +128,7 @@ nu-metal-rap-metal < alternative-metal, groove-metal, golden-age-hip-hop
 industrial-metal < heavy-metal-nwobhm, industrial-music, industrial-rock
 industrial-rock < industrial-music, ebm-electro-industrial
 neue-deutsche-harte < industrial-metal
-symphonic-gothic-metal < death-doom-funeral-doom, gothic-rock
+symphonic-gothic-metal < death-doom-funeral-doom, gothic-rock, classical
 progressive-metal-djent < heavy-metal-nwobhm, classic-progressive-rock
 viking-folk-metal < black-metal, nordic-folk-joik
 oriental-world-folk-metal < viking-folk-metal, progressive-metal-djent
@@ -318,7 +319,7 @@ vocal-jazz < new-orleans-jazz-swing, classic-womens-blues
 bebop < big-band
 latin-jazz-afro-cuban-jazz < bebop, cuban-music-son-mambo-timba
 cool-jazz-modal-jazz < bebop
-third-stream < cool-jazz-modal-jazz
+third-stream < cool-jazz-modal-jazz, classical
 hard-bop < bebop, gospel
 brazilian-jazz < bossa-nova, cool-jazz-modal-jazz
 modal-jazz-post-bop < hard-bop, cool-jazz-modal-jazz
@@ -389,7 +390,7 @@ easy-listening-lounge < traditional-pop-crooners, exotica-space-age-pop
 musicals-cabaret <
 girl-groups < doo-wop
 bubblegum-teen-pop < girl-groups, british-invasion
-baroque-pop-sunshine-pop < british-invasion, surf-rock
+baroque-pop-sunshine-pop < british-invasion, surf-rock, classical
 psychedelic-pop < psychedelic-rock, baroque-pop-sunshine-pop
 soft-rock-yacht-rock < 70s-singer-songwriters, 70s-soul
 piano-rock < 70s-singer-songwriters, glam-rock
@@ -628,11 +629,11 @@ russian-rock-since-1990 < 80s-soviet-rock
 russian-indie-electronic < 80s-soviet-rock, coldwave-darkwave
 
 # Expérimental et BO
-electronic-pioneers <
+electronic-pioneers < classical
 plunderphonics-sound-collage < electronic-pioneers
-contemporary-avant-garde < electronic-pioneers, free-improvisation
-minimalism < electronic-pioneers
-neoclassical-modern-classical < minimalism, ambient
+contemporary-avant-garde < classical, electronic-pioneers, free-improvisation
+minimalism < classical, electronic-pioneers
+neoclassical-modern-classical < minimalism, classical, ambient
 drone-experimental-ambient < minimalism, ambient
 dark-ambient < industrial-music, ambient
 field-recordings-soundscapes < electronic-pioneers
@@ -640,5 +641,5 @@ industrial-music < experimental-rock-avant-rock, electronic-pioneers
 noise-power-electronics < industrial-music
 glitch-microsound < idm, electronic-pioneers
 exotica-space-age-pop < big-band
-film-music <
+film-music < classical
 video-game-music < film-music

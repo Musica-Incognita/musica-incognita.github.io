@@ -491,6 +491,7 @@ LINEAGE = ROOT / "data" / "lineage.txt"
 def read_lineage(text, subgenres, families, warn=print):
     """Genealogy of the subgenres, and of the families (/graph/): {id: [parents, the main one first]}, lines “child < parent, parent”.
     An unknown or repeated id, a link between a family and a subgenre or a loop stops the build; a missing line is reported.
+    “classical”, among the parents: classical music, on the other site (no line of its own).
     “*id”: traditional music (see read_traditions()); a family with such subgenres has a second box, “family:trad”."""
     ids, fams, out = {s["id"] for s in subgenres}, {f["id"] for f in families}, {}
     if ids & fams:  # /graph/<id>/ serves both
@@ -502,7 +503,7 @@ def read_lineage(text, subgenres, families, warn=print):
             continue
         child, sep, rest = line.partition("<")
         child, parents = child.strip().removeprefix("*"), [x.strip() for x in rest.split(",") if x.strip()]
-        bad = [x for x in [child, *parents] if x not in (fams if child in fams else ids)]
+        bad = [x for x in [child, *parents] if x not in (fams if child in fams else ids) and not (x == "classical" and x != child)]
         if not sep or bad or child in out or len(set(parents)) < len(parents):
             sys.exit(f"✗ lineage.txt:{ln} unknown or repeated id, or missing “<”: {line}")
         out[child] = parents
@@ -1043,7 +1044,7 @@ def compact(db):
         d["subs"] = [sidx[x] for x in a["subs"]]
         d["sim"] = [idx[b] if why == "s" else [idx[b], why] for b, why in a["sim"]]
         artists.append(row(d, ART_KEYS))
-    subgenres = [dict(s, artists=[idx[x] for x in s["artists"]], **{"from": [sidx[x] for x in s.get("from", [])]}) for s in db["subgenres"]]
+    subgenres = [dict(s, artists=[idx[x] for x in s["artists"]], **{"from": [sidx.get(x, -1) for x in s.get("from", [])]}) for s in db["subgenres"]]
     albums = []
     for i, g in enumerate(db["charts"]["albums"]):
         a = db["artists"][idx[g["a"]]]

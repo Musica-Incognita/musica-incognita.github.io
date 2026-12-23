@@ -563,6 +563,10 @@ class Lineage(unittest.TestCase):
         self.assertEqual(build.read_lineage(text, subs, fams, seen.append), {"fado": [], "indie": ["fado"], "europe": ["europe:trad"], "europe:trad": []})
         build.read_lineage("*fado <\nindie <\neurope <", subs, fams, seen.append)
         self.assertEqual(seen, ["missing from data/lineage.txt: europe:trad"])
+        # classical music: a parent for a subgenre as for a family, never a child
+        self.assertEqual(build.read_lineage("indie < classical\nfado <\neurope < classical", subs, fams, seen.append)["europe"], ["classical"])
+        with self.assertRaises(SystemExit):
+            build.read_lineage("classical < fado", subs, fams, seen.append)
         with self.assertRaises(SystemExit):  # second box without a traditional subgenre
             build.read_lineage(text.replace("*", ""), subs, fams, seen.append)
 

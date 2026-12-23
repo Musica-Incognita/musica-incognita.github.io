@@ -14,7 +14,7 @@ function unpack(d) {
   const ids = d.artists.map(a => a.id);
   d.artists.forEach(a => { if (a.type in TYPES) a.type = TYPES[a.type]; });
   d.artists.forEach(a => { a.sim = a.sim.map(x => typeof x === 'number' ? [ids[x], 's'] : [ids[x[0]], x[1]]); });
-  d.subgenres.forEach(s => { s.artists = s.artists.map(i => ids[i]); s.from = s.from.map(i => d.subgenres[i].id); });
+  d.subgenres.forEach(s => { s.artists = s.artists.map(i => ids[i]); s.from = s.from.map(i => i < 0 ? 'classical' : d.subgenres[i].id); });
   // album of the ranking: [artist, position among their albums, rank if tied]; the rest comes from the artist's page
   d.charts.albums = d.charts.albums.map(([i, k, r], n) => { const a = d.artists[i], { t, y, c } = a.albums[k];
     return { t, ar: a.name, a: a.id, ...(y && { y }), r: r || n + 1, ranks: c.map(x => { const [l, p] = x.split(' #'); return [l, +p]; }) }; });
@@ -695,6 +695,7 @@ function afterRender(h, w, word, key) {
   const famL = $('#famList'); if (famL) foldRows(famL, n => T('subgenre.show_more_subgenres', { n }));
   if (word === 'subgenre') discList(key);
   if ($('#graphBox')) mountGraph(key);
+  const hint = inGraph() ? 'graph.search' : 'header.search_placeholder'; $('#q').dataset.i18nPlaceholder = hint; $('#q').placeholder = T(hint);  // the search adapts to the genealogy
   const fm = $('#famMore');  // collapsed key artists of a family
   if (fm) fm.onclick = () => { const o = fm.getAttribute('aria-expanded') !== 'true';
     w.querySelectorAll('tr[data-more]').forEach(r => r.hidden = !o); fm.setAttribute('aria-expanded', o);
@@ -743,12 +744,14 @@ function buildIdx() {
     { id: 'subgenre', title: T('search.subgenres'), rows: DB.subgenres.map(s => row('subgenre', s, `<b>${esc(s.name)}</b>`, F[s.family].name)) },
     { id: 'artist', title: T('common.artists'), rows: DB.artists.map(a => row('artist', a, esc(a.name), S[a.subs[0]].name)) }];
 }
+// in the genealogy, families and subgenres lead to their place in it; artists have none: always their page
+const inGraph = () => /^#\/graph\b/.test(route());
 function findRows(text) {
-  const q = searchKey(text);
+  const q = searchKey(text), graph = inGraph();
   // a single letter: the exact name only (“X”), otherwise nothing
   const hit = q.length > 1 ? x => x.k.includes(q) : x => x.k === q;
   if (!q || (q.length < 2 && !IDX.some(g => g.rows.some(hit)))) return null;
   // within a group: the names that start with the input first, then the shortest
   return IDX.flatMap(g => g.rows.filter(hit)
-    .sort((a, b) => !a.k.startsWith(q) - !b.k.startsWith(q) || a.k.length - b.k.length).map(x => ({ ...x, g: g.id, exact: x.k === q })));
+    .sort((a, b) => !a.k.startsWith(q) - !b.k.startsWith(q) || a.k.length - b.k.length).map(x => ({ ...x, h: graph && g.id !== 'artist' ? x.h.replace(/^#\/\w+/, '#/graph') : x.h, g: g.id, exact: x.k === q })));
 }

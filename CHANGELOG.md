@@ -7,7 +7,7 @@ number counts the commits published since that tag (see the site's settings).
 
 ## 4.1.0 (unreleased)
 
-- Trial: a “Graph” page (`/graph/`) is a family tree of styles, from top to bottom, with a search field and a button in the header, for the 22 families and the 563 subgenres: from the blues to extreme metal, from gospel to trap. Each family and each subgenre has its own view, with its origins and what it led to.
+- Trial: a “Graph” page (`/graph/`) is a family tree of styles, from top to bottom, with a button in the header, where the search of the site leads to the places in the tree, for the 22 families and the 563 subgenres: from the blues to extreme metal, from gospel to trap. Each family and each subgenre has its own view, with its origins and what it led to.
 
 ## 4.0.x (published continuously since 2026-12-20)
 

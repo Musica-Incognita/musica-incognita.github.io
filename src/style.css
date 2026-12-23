@@ -98,7 +98,7 @@
   --icon-xs:14px;--icon-sm:16px;--icon-md:20px;--icon-lg:24px;--icon-xl:28px;--tile-ico:36px;
   --check-xs:12px;--check-sm:14px;--check-md:16px;--check-lg:20px;--check-xl:24px;
   --control-h:var(--ctl-h-md);--control-h-lg:var(--ctl-h-lg);--control-h-head:44px;--icon:var(--icon-md);--logo-size:56px;--t-brand:30px;--brand-w:4.75em;--head-p:15px;--check:var(--check-md);
-  --header-h:85px;--foot-p:calc(var(--s-4) - var(--bw));--side-w:280px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--info-col-w:380px;--v-lines:1;
+  --header-h:85px;--foot-p:calc(var(--s-4) - var(--bw));--side-w:280px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--info-col-w:380px;--gr-leg-w:260px;--gr-line-h:52px;--gr-line-p:calc((var(--gr-line-h) - var(--t-ui) * var(--lh-body)) / 2);--v-lines:1;
   /* infobox of the artist page (desktop): share of height reserved for one line of text: block (screen minus
      header, band, footer) minus the caption, in 10 shares (2 rows of 1 line, 4 of 2 lines; the height of a cell
      includes its rule). Subtitle of the band (--sub-h, bands or members): the caption gives up in margins (minus --cap-more)
@@ -164,7 +164,7 @@
 *{box-sizing:border-box}
 /* surfaces: colour of the elements placed on them (--el), two levels of grey above their background. White background (0): grey 2,
    value of :root; grey 1 (including the hovered rows): grey 3; floating menus: white in light mode, grey 1 in dark mode */
-aside,.ph,.hero,.infobox,.pg-box,.card,pre.code,table.wt tr:hover,ol.al li:hover{--el:var(--g-3);--el-on:light-dark(var(--g-2),var(--g-4));--line-on:light-dark(var(--g-6),var(--g-5));--el-gold:var(--gold-3)}
+aside,.ph,.hero,.infobox,.pg-box,.gr-leg,.card,pre.code,table.wt tr:hover,ol.al li:hover{--el:var(--g-3);--el-on:light-dark(var(--g-2),var(--g-4));--line-on:light-dark(var(--g-6),var(--g-5));--el-gold:var(--gold-3)}
 #sugg,.ms .dd,.lsmenu{--el:light-dark(var(--g-2),var(--g-3))}
 .ph.fam,.portal{--el:var(--f-4)}  /* surfaces of a family (level 2): band, card */
 body{margin:0;background:var(--page);color:var(--fg);font:var(--fw-regular) var(--t-body)/var(--lh-body) var(--txt);overflow-x:clip}
@@ -364,18 +364,18 @@ body:is(.nav,.set) #ov{display:block}
 #othersite,#othersite i{transition:background-color var(--dur),border-color var(--dur),color var(--dur)}
 #othersite:focus-visible{--solid:var(--to-solid);--on-solid:var(--to-on)}
 @media (hover:hover){#othersite:hover{--solid:var(--to-solid);--on-solid:var(--to-on)}}  /* colour of the site it leads to */
-#sugg a,.ms .dd :is(label,a,.none){padding:var(--item-p,var(--s-2));border-radius:var(--r-sm);color:var(--fg);font-size:var(--t-ui)}
-#sugg a,.ms .dd a{display:block}
+#sugg a,.ms .dd label,.ms .dd .none{padding:var(--item-p,var(--s-2));border-radius:var(--r-sm);color:var(--fg);font-size:var(--t-ui)}
+#sugg a{display:block}
 /* suggestions in three titled groups, separated by a rule: families (800), subgenres (600, <b>), artists (400) */
-:is(#sugg,.ms .dd) [role=group]+[role=group]{margin-top:var(--s-1);padding-top:var(--s-1);border-top:var(--bw) solid var(--line)}
-:is(#sugg,.ms .dd) .gt{padding:var(--s-2) var(--s-2) var(--s-1);color:var(--mut);font:var(--fw-medium) var(--t-xs)/var(--lh-snug) var(--txt)}
+#sugg [role=group]+[role=group]{margin-top:var(--s-1);padding-top:var(--s-1);border-top:var(--bw) solid var(--line)}
+#sugg .gt{padding:var(--s-2) var(--s-2) var(--s-1);color:var(--mut);font:var(--fw-medium) var(--t-xs)/var(--lh-snug) var(--txt)}
 #sugg .sg-family b{font-weight:var(--fw-black)}
 .ms .dd label{display:flex;gap:var(--s-2);align-items:center;margin:0;cursor:pointer}
 .ms .dd .none{color:var(--mut)}
 /*[classical]*/
 .ms .dd small{color:var(--mut);font-size:var(--t-xs);white-space:nowrap}  /* dates of an era */
 /*[/classical]*/
-:is(#sugg,.ms .dd) a:is(.on,:hover),.ms .dd label:hover{background:var(--el);text-decoration:none}
+#sugg a.on,#sugg a:hover,.ms .dd label:hover{background:var(--el);text-decoration:none}
 /* ---------- pills: sm (labels, listening links), md (artists, selections) ---------- */
 .pill,.tag,.ls a,.ls button,ul.inl li,.ms .sel>span{display:inline-block;padding:var(--p-py,var(--s-0)) var(--p-px,var(--s-2));border:var(--bw) solid transparent;border-radius:var(--r-pill);background:var(--el);color:var(--mut);font-size:var(--p-fs,var(--t-xs));line-height:var(--p-lh,var(--lh-body));white-space:nowrap}
 /* pills are md by default (zero specificity: a .sz-* class resizes them) */
@@ -561,7 +561,7 @@ aside label.chk:has(#fRanked),.chks{margin-top:var(--s-3)}
 .portal .all{margin:0 var(--s-4) var(--s-4);color:var(--fc)}  /* colour of the genre, like the hovered subgenres */
 /* last tile: the other site, in its colours (beige of the classical site, with dark text; black and grey of the main site, further down). Not the
    burgundy of the classical site: too close to that of “Hard rock, Heavy metal & Grunge” */
-.portal.other{--fs:light-dark(oklch(.84 .06 80),oklch(.88 .035 80));--on-fs:var(--ink);--c-on:oklch(.40 .05 60);--c-fig:light-dark(var(--c-on),oklch(.88 .035 80));--fc:var(--c-fig);--f-2:light-dark(oklch(.885 .017 80),oklch(.279 .015 80))}
+:is(.portal,.gr-b,.gr path,.pill).other{--fs:light-dark(oklch(.84 .06 80),oklch(.88 .035 80));--on-fs:var(--ink);--c-on:oklch(.40 .05 60);--c-fig:light-dark(var(--c-on),oklch(.88 .035 80));--fc:var(--c-fig);--f-2:light-dark(oklch(.885 .017 80),oklch(.279 .015 80))}
 .portal.other h4{padding:0;border-radius:0 0 var(--r-lg) var(--r-lg)}  /* bottom corners set back: no dark fringe behind the figures */
 .portal.other h4 a{grid-template:"ico nom go" "nb nb nb" / var(--tile-ico) minmax(0,1fr) auto;gap:var(--s-4) var(--s-3);align-items:center;padding:var(--s-4) var(--s-4) 0}  /* one big button: the whole tile is the link */
 .portal.other i{grid-area:go;display:grid;place-items:center;width:var(--ctl-h-xs);height:var(--ctl-h-xs);border-radius:var(--r-pill);background:var(--on-fs);color:var(--fs);transition:background-color var(--dur)}  /* round button, to the right of the strip */
@@ -709,8 +709,39 @@ ol.al li:has(>.al-c:not([hidden]),>.al-s)::before{top:0;bottom:0;display:flex;al
 ol.al.plain li{padding-inline:var(--alb-p)}
 ol.al.plain li::before{content:none}
 /* ---------- genealogy of the subgenres (#/graph, src/graph.js): family tree drawn in SVG, from top to bottom; it scrolls sideways if it has to ---------- */
-.gr-bar{display:flex;flex-wrap:wrap;gap:var(--s-2);align-items:center;margin-top:var(--s-5)}
-.gr-bar .ms{flex:1 1 var(--side-w);max-width:var(--info-col-w)}
+/* search field and drawing centred; legend on the right of the drawing, which stays in view (below the drawing without room for it) */
+.gr-main{min-width:0}
+.gr-main>.filt{margin:0 0 var(--s-5)}
+.gr-pg{margin-top:var(--s-6)}
+.gr-leg{font-size:var(--t-ui)}
+.gr-leg .card-h{text-align:center}
+main:not([data-fam]) .gr-leg .card-h{background:var(--solid);color:var(--on-solid)}  /* all the families: neutral */
+.gr-leg ul{display:grid;gap:var(--s-3);margin:0;padding:0;list-style:none}
+.gr-leg li{display:grid;grid-template-columns:var(--s-7) minmax(0,1fr);gap:var(--s-3);align-items:center}
+.gr-leg p{margin:var(--s-3) 0 0;color:var(--mut)}
+.gr-k{border-top:var(--bw) solid var(--fg)}
+.gr-k.main{border-top-width:var(--bw-strong)}
+.gr-k.box{height:var(--s-5);border:0;border-radius:var(--r-sm);background:var(--el)}
+.gr-k.trad{border:0;font-style:italic;font-weight:var(--fw-medium);text-align:center}
+.gr-k.trad::before{content:"Abc"}
+@media (max-width:1100px){.gr-leg{margin-top:var(--s-5)}}
+@media (min-width:1101px){
+  /* legend: like the information block of a subgenre, in the top right corner, its title in the colour of the rule of the band, right
+     below it; no taller than its text, always in view */
+  .gr-pg{display:grid;grid-template-columns:minmax(0,1fr) var(--gr-leg-w);margin:calc(-1 * var(--s-6)) calc(-1 * var(--gutter)) 0 0}
+  .gr-main{padding:var(--s-6) var(--s-5) 0 0}
+  .gr-leg-in{position:sticky;top:calc(var(--header-h) + var(--bw-accent));border-width:0 0 var(--bw) var(--bw);border-radius:0}
+  main:not([data-fam]) .gr-leg-in{top:var(--header-h)}  /* all the families: no rule stuck below the header */
+  .gr-leg .card-h{padding:var(--s-4) var(--s-5);font-size:var(--t-lg)}
+  .gr-leg .card-b{padding:var(--s-5)}
+}
+/* scrolling: the band goes up below the header until only the strip of the main line is left, stuck with the rule below it (mobile: the
+   whole band is stuck). --band-h: measured by src/app.js, rule included */
+@media (min-width:1001px){
+  .ph:has(>.gr-line){position:sticky;top:calc(var(--header-h) + var(--gr-line-h) + var(--bw-accent) - var(--band-h));z-index:var(--z-sticky)}
+  .ph:has(>.gr-line)~.ph-line{top:calc(var(--header-h) + var(--gr-line-h))}
+  .ph:has(>.gr-line)~.gr-pg .gr-leg-in{top:calc(var(--header-h) + var(--gr-line-h) + var(--bw-accent))}
+}
 .gr-frame{overflow-x:auto;margin-top:var(--s-4);padding-bottom:var(--s-2)}
 .gr{display:block;margin:0 auto}
 .gr path{fill:none;stroke:color-mix(in srgb,var(--fc) calc(var(--o-dim) * 100%),var(--bg));stroke-width:var(--bw)}  /* mixed, not transparent: lines that share a trunk do not get darker */
@@ -718,23 +749,39 @@ ol.al.plain li::before{content:none}
 .gr-frame.hot path:not(.hov){opacity:var(--o-faint)}
 .gr path.hov{stroke:var(--fc)}
 .gr-b{display:flex;flex-direction:column;justify-content:center;width:100%;height:100%;padding:0 var(--s-2);border-radius:var(--r-sm);background:var(--f-2);color:var(--fc);line-height:var(--lh-snug)}
+@media (max-width:1000px){.gr-b{padding:0 var(--s-1)}}  /* narrower boxes: same small margin on both sides, so that the longest names fit */
 .gr-b b{display:-webkit-box;overflow:hidden;font-size:var(--t-xs);font-weight:var(--fw-medium);-webkit-box-orient:vertical;-webkit-line-clamp:var(--clip-lines)}
 .gr-b small{color:var(--mut);font-size:var(--t-2xs)}
-.gr-b.trad{border:var(--bw-strong) solid var(--fc)}  /* traditional music */
-.gr-b:hover{background:var(--f-4)}
+.gr-b.other{background:var(--f-2);color:var(--fc)}
+.gr-b.trad b{--clip-lines:3;font-style:italic;letter-spacing:var(--tr-title)}  /* traditional music: said after the name, hence one more line for the longest ones */
+.gr-b b small{color:inherit}
+.gr-b:where(a):hover{background:var(--f-4);text-decoration:none}
+/* outline inside the box, in the colour of its text: outside, the drawing would cut it; at the centre, set in from the edge, since that colour
+   may be that of the page */
+@media (hover:hover){
+  .gr-b:where(a):hover{box-shadow:inset 0 0 0 var(--bw-strong) currentColor}
+  .gr-b.on:hover{box-shadow:inset 0 0 0 var(--bw-strong) var(--fs),inset 0 0 0 var(--s-1) currentColor}
+}
 .gr-b.on{background:var(--fs);color:var(--on-fs)}
 .gr-b.on small{color:inherit}
 .gr-b.off{opacity:var(--o-dim)}
-.gr-note{color:var(--mut);font-size:var(--t-xs)}
 
-/* main line of a subgenre: always a single line, which scrolls sideways if it has to; “…” in place of what the tree shows */
-.gr-line{display:flex;gap:var(--s-2);align-items:center;margin:var(--s-3) 0 0;padding:0 0 var(--s-4);overflow-x:auto;list-style:none}
-.gr-line li{display:flex;flex:none;gap:var(--s-2);align-items:center;max-width:100%}
+/* main line of a subgenre: strip at the bottom of the band, of another shade; always a single line, “…” in the middle if it is too long;
+   unfolded, it scrolls sideways. Fixed height, text always at the same place: the scrollbar appears in the space below it */
+.gr-line{display:flex;gap:var(--s-3);align-items:center;margin:var(--s-4) calc(-1 * var(--gutter)) calc(-1 * var(--s-4));padding:0 var(--gutter);background:var(--el);color:var(--fg);font-size:var(--t-ui)}
+.gr-line ol{display:flex;flex:1;gap:var(--s-2);min-width:0;height:var(--gr-line-h);margin:0;padding:var(--gr-line-p) 0 0;overflow:auto hidden;line-height:var(--lh-body);white-space:nowrap;list-style:none;scrollbar-width:thin;scrollbar-color:var(--mut) transparent}
+@media (pointer:coarse){:root{--gr-line-h:40px}}  /* touch screen: the scrollbar takes no room */
+.gr-line ol.cut{overflow:hidden}
+.gr-line .cut li:last-child{flex:0 1 auto;min-width:0}
+.gr-line .cut li:last-child>span{overflow:hidden;text-overflow:ellipsis}
+.gr-line li{display:flex;flex:none;gap:var(--s-2)}
 .gr-line li[hidden]{display:none}
-.gr-line li+li::before{content:"→";color:var(--mut)}
-.gr-line .pill[data-fam]{background:var(--f-2);color:var(--fc)}
-.gr-line .pill[aria-current]{background:var(--fs);color:var(--on-fs)}
-.gr-line button{font-family:inherit;cursor:pointer}
+.gr-line li+li::before{content:"→"}
+.gr-line a{color:inherit}
+.gr-line [aria-current]{font-weight:var(--fw-bold)}
+.gr-line button{flex:none;align-self:stretch;padding:0;border:0;background:none;color:inherit;font:inherit;font-weight:var(--fw-bold);cursor:pointer}  /* as tall as the strip: easy to tap */
+.gr-line button[hidden]{display:none}
+@media (hover:hover){.gr-line button:hover{text-decoration:underline;text-underline-offset:var(--underline-offset)}}
 
 /* ---------- world map (#/map): search, zoomable map (src/app.js, buildMap), zoom buttons, information on hover ---------- */
 .mapw{margin-top:var(--s-5)}

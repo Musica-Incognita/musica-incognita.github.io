@@ -7,7 +7,7 @@ chiffre compte les commits publiés depuis ce tag (voir les paramètres du site)
 
 ## 4.1.0 (non publiée)
 
-- Essai : une page « Graphe » (`/graph/`) est un arbre généalogique des styles, de haut en bas, avec un champ de recherche et un bouton dans l'en-tête, pour les 22 familles et les 563 sous-genres : du blues au metal extrême, du gospel à la trap. Chaque famille et chaque sous-genre a sa vue, avec ses origines et ce qu'il a engendré.
+- Essai : une page « Graphe » (`/graph/`) est un arbre généalogique des styles, de haut en bas, avec un bouton dans l'en-tête, où la recherche du site mène aux cases de l'arbre, pour les 22 familles et les 563 sous-genres : du blues au metal extrême, du gospel à la trap. Chaque famille et chaque sous-genre a sa vue, avec ses origines et ce qu'il a engendré.
 
 ## 4.0.x (publiée en continu depuis le 2026-12-20)
 

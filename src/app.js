@@ -471,7 +471,7 @@ function heroClick() {
 const DYN = document.head.appendChild(Object.assign(document.createElement('style'), { id: 'dyn' }));
 const pgSize = new ResizeObserver(() => { const ph = $('#main .ph'), ln = $('#main .ph-line'), ft = $('#main .foot'), sub = $('.art-s') && $('#main .ph > .sub-t');
   const h = e => e ? e.getBoundingClientRect().height : 0;  // exact heights (fractions of a pixel): no scrolling by one pixel
-  DYN.textContent = `:root{--top-h:${h($('header'))}px;--title-h:${h($('.ph-t'))}px` + ($('#main .pg') && ph && ft
+  DYN.textContent = `:root{--top-h:${h($('header'))}px;--title-h:${h($('.ph-t'))}px` + ($('#main :is(.pg,.gr-line)') && ph && ft
     ? `;--band-h:${h(ph) + h(ln)}px;--sub-h:${h(sub)}px;--foot-h:${h(ft) + parseFloat(getComputedStyle($('#main')).paddingBottom)}px}` : '}'); });
 
 function render() {
@@ -498,19 +498,19 @@ function render() {
   // the filtered search, “About” and the API, it stays stuck below the header on mobile (.stay)
   if (h2) { const ph = document.createElement('div'); ph.className = `ph${fam ? ' fam' : ''}${fam || stay ? ' stay' : ''}`;
     const cr = $(':scope>.crumb', w); h2.before(ph); if (cr) ph.append(cr); ph.append(h2);
-    while (ph.nextElementSibling?.matches('.by,.sub-t')) ph.append(ph.nextElementSibling);  // subtitle; composer of a work
+    while (ph.nextElementSibling?.matches('.by,.sub-t,.gr-line')) ph.append(ph.nextElementSibling);  // subtitle; composer of a work; main line (genealogy)
     if (fam) ph.after(Object.assign(document.createElement('div'), { className: 'ph-line' }));
     // ranking and map: on mobile, the title stays at the top, the subtitle scrolls below it, then the rule sticks under the title
     if (roll) { const t = document.createElement('div'); t.className = 'ph-t'; ph.classList.add('roll'); ph.prepend(t); t.append(...[cr, h2].filter(Boolean));
       ph.after(Object.assign(document.createElement('div'), { className: 'ph-line rainbow' })); }
     // active filters at the top of the central part, right below the band: artist page, at the head of the first section
-    // (they scroll with it); subgenre, at the head of the .pg grid; elsewhere, after the band
-    const fb = w.querySelector(':scope>.filt'), pg = w.querySelector(':scope>.pg'), sec = pg && pg.querySelector('.pg-main>.art-s');
+    // (they scroll with it); subgenre, at the head of the .pg grid; genealogy, above the drawing; elsewhere, after the band
+    const fb = w.querySelector(':scope>.filt'), pg = w.querySelector(':scope>.pg, :scope>.gr-pg>.gr-main'), sec = pg && pg.querySelector('.pg-main>.art-s');
     if (fb) sec ? sec.prepend(fb) : pg ? pg.prepend(fb) : (w.querySelector(':scope>.ph-line') || ph).after(fb); }
   $$('table.wt', w).forEach(t => { const d = document.createElement('div'); d.className = 'tbl'; t.before(d); d.append(t); });
   pgSize.disconnect(); DYN.textContent = '';
   pgSize.observe($('header')); const tl = $('.ph-t'); if (tl) pgSize.observe(tl);
-  if ($('.pg', w)) ['.ph', '.foot'].forEach(x => pgSize.observe($('#main ' + x)));
+  if ($('.pg,.gr-line', w)) ['.ph', '.foot'].forEach(x => pgSize.observe($('#main ' + x)));
   const ht = $('#heroTgl'); if (ht) { ht.onclick = heroClick; heroState(); }
   afterRender(h, w, word, key);
   if (h === '#/map') mountMap();
