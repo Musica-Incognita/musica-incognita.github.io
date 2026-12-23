@@ -123,6 +123,42 @@ def parse_seeds(files, composers):
     return families, subs, works
 
 
+MOVEMENT_LIMIT = 4  # notable composers per movement of the timeline
+
+
+def parse_movements(text, composers, name="movements.txt"):
+    """Movements of the timeline (/classical/timeline/), in the order of the file: dates, description, notable composers."""
+    out, seen = [], set()
+    for i, line in enumerate(text.splitlines(), 1):
+        if not line.strip() or line.startswith("# "):
+            continue
+        where = f"{name}:{i}"
+        if line.startswith("## "):
+            n, mid, era, years, desc = cells(line[3:], 5)[:5]
+            m = re.fullmatch(r"(\d{3,4})-(\d{4})?", years)
+            if not (n and mid and desc and era in ERAS and m) or (m[2] and int(m[1]) >= int(m[2])):
+                raise SeedError(f"{where}: badly written movement (name | id | period | start-end | description): {line}")
+            if out and ERAS.index(era) < ERAS.index(out[-1]["era"]):
+                raise SeedError(f"{where}: movements go from the oldest period to the most recent")
+            out.append({"id": mid, "name": n, "era": era, "from": int(m[1]), "to": int(m[2]) if m[2] else None, "desc": desc, "composers": [], "more": []})
+            continue
+        more = line.startswith("+ ")  # only on the page of the movement
+        for c in cells(line.removeprefix("+ ").replace(",", "|"), 1):
+            if c not in composers or c in seen or not out:
+                raise SeedError(f"{where}: “{c}” " + ("already in a movement" if c in seen else "missing from 00_composers.txt, or before the first movement"))
+            seen.add(c)
+            x = composers[c]
+            if (x["died"] or 9999) < out[-1]["from"] or x["born"] > (out[-1]["to"] or 9999):
+                raise SeedError(f"{where}: {c} did not live during “{out[-1]['name']}”")
+            out[-1]["more" if more else "composers"].append(x["id"])
+    if empty := [m["name"] for m in out if not m["composers"]]:
+        raise SeedError(f"{name}: movements without a composer: " + ", ".join(empty))
+    if over := [m["name"] for m in out if len(m["composers"]) > MOVEMENT_LIMIT]:
+        raise SeedError(f"{name}: more than {MOVEMENT_LIMIT} composers: " + ", ".join(over))
+    unique(out, "movements")
+    return out
+
+
 SHORT = {"Élisabeth Jacquet de La Guerre": "Jacquet de La Guerre",
          "Ruth Crawford Seeger": "Crawford Seeger",
          "Ralph Vaughan Williams": "Vaughan Williams",
@@ -151,6 +187,19 @@ def short_names(composers):
         c["short"] = n if last.count(n) == 1 else c["name"]
 
 
+def initials(name):
+    """First names as initials (pills of the timeline): “W.A. Mozart”, “L. van Beethoven”, “J.-B. Lully”. Names that cannot be cut stay whole."""
+    if name == "Joseph Bologne de Saint-George":  # Bologne is a surname
+        return "J. Bologne de Saint-George"
+    short, words = SHORT.get(name, ""), name.split()
+    if len(words) == 1 or short == name or short == words[0]:  # Kassia, Hildegard von Bingen, Josquin des Prez
+        return name
+    n = len(words) - max(1, len(short.split()))  # start of the surname, with its particles (van, de, da…)
+    while n > 1 and words[n - 1][0].islower():
+        n -= 1
+    return "".join("-".join(f"{x[0]}." for x in w.split("-")) for w in words[:n]) + " " + " ".join(words[n:])
+
+
 def unique(items, what):
     seen = set()
     for x in items:
@@ -161,7 +210,7 @@ def unique(items, what):
 
 def load_i18n():
     data = {c: json.loads((DATA / "i18n" / f"{c}.json").read_text("utf-8")) for c in ui_languages() if c != DATA_LANG}
-    data[DATA_LANG] = {"families": {}, "repertoires": {}, "works": {}, "versions": {}}
+    data[DATA_LANG] = {"families": {}, "repertoires": {}, "movements": {}, "works": {}, "versions": {}}
     return data, json.loads((DATA / "i18n/same-titles.json").read_text("utf-8"))
 
 
@@ -182,7 +231,7 @@ def check_composers(works, composers):
     return [f"{c['name']} ({n[c['id']]})" for c in composers.values() if n[c["id"]] > COMPOSER_AIM]
 
 
-def missing_translations(families, subs, works, data, same):
+def missing_translations(families, subs, works, data, same, movements=()):
     """Texts of the data without a translation, by language: the build fails if any are left."""
     out = []
     for c, d in data.items():
@@ -190,6 +239,7 @@ def missing_translations(families, subs, works, data, same):
             continue
         out += [f"{c}: family {f['id']}" for f in families if f["id"] not in d["families"]]
         out += [f"{c}: repertoire {s['id']}" for s in subs if len(d["repertoires"].get(s["id"], [])) != 2]
+        out += [f"{c}: movement {m['id']}" for m in movements if len(d["movements"].get(m["id"], [])) != 2]
         out += [f"{c}: title “{w['key']}”" for w in works if w["key"] not in d["works"] and w["title"] not in same]
         out += [f"{c}: version “{t}”" for w in works for _, t in w["versions"] if t not in d["versions"]]
     return out
@@ -201,9 +251,10 @@ def build_db():
     composers = parse_composers((seeds / "00_composers.txt").read_text("utf-8"))
     files = [(p.name, p.read_text("utf-8")) for p in sorted(seeds.glob("*.txt")) if p.name != "00_composers.txt"]
     families, subs, works = parse_seeds(files, composers)
+    movements = parse_movements((DATA / "movements.txt").read_text("utf-8"), composers)
     data, same = load_i18n()
     fill_titles(works, data)
-    if miss := missing_translations(families, subs, works, data, same):
+    if miss := missing_translations(families, subs, works, data, same, movements):
         raise SeedError("missing translations (data/classical/i18n/):\n  " + "\n  ".join(miss))
     bysub = {s["id"]: s for s in subs}
     performers = {}
@@ -221,12 +272,16 @@ def build_db():
     if many := check_composers(works, composers):
         print(f"more than {COMPOSER_AIM} works: " + ", ".join(many))
     short_names(composers.values())
+    on_timeline = {i for m in movements for i in m["composers"]}
+    for c in composers.values():
+        if c["id"] in on_timeline:
+            c["ini"] = initials(c["name"])
     used = {w["composer"] for w in works}
     if idle := [c["name"] for c in composers.values() if c["id"] not in used]:
         raise SeedError("composers without a work: " + ", ".join(idle))
     for items, what in ((families, "families"), (subs, "repertoires"), (works, "works"), (list(composers.values()), "composers")):
         unique(items, what)
-    i18n = {c: {"families": d["families"], "repertoires": d["repertoires"], "versions": d["versions"],
+    i18n = {c: {"families": d["families"], "repertoires": d["repertoires"], "movements": d["movements"], "versions": d["versions"],
                 "works": {w["id"]: d["works"][w["key"]] for w in works if w["key"] in d["works"]}} for c, d in data.items()}
     for w in works:
         del w["key"], w["where"]
@@ -236,7 +291,7 @@ def build_db():
     if bare := [c["name"] for c in composers.values() if not c["wiki"]]:
         print("without a Wikipedia article (scripts/classical_wikipedia.py): " + ", ".join(bare))
     db = {"families": families, "repertoires": subs, "works": works, "composers": sorted(composers.values(), key=lambda c: (c["born"], c["name"])),
-          "performers": sorted(performers.values(), key=lambda p: slug(p["name"]))}
+          "performers": sorted(performers.values(), key=lambda p: slug(p["name"])), "movements": movements}
     (DATA / "db.json").write_text(json.dumps(db, ensure_ascii=False, indent=1), "utf-8")
     print(f"classical: {len(families)} ensembles, {len(subs)} repertoires, {len(works)} works, {sum(len(w['recs']) for w in works)} "
           f"recordings, {len(composers)} composers, {len(performers)} performers")
@@ -265,6 +320,10 @@ def routes(db, en):
         for x in items:
             yield f"{kind}/{x['id']}", x["name"], f"{x['name']}: {what}."
     yield "composers", "Composers", "Every composer in the database, from the oldest to the most recent."
+    yield "timeline", "Timeline", "The movements of classical music from the Middle Ages to today, and the women and men who made them."
+    for m in db["movements"]:
+        name, desc = en["movements"][m["id"]]
+        yield f"movement/{m['id']}", name, f"{desc} Composers and recommended works, {m['from']}-{m['to'] or 'today'}."
     yield "about", "About", "What this site is, where its data comes from, licences."
     yield "map", "World map", "The composers of the database by country."
     yield "api", "API", "The site's data as JSON, read-only."

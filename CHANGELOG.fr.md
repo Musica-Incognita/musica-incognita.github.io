@@ -5,6 +5,10 @@
 Évolutions de Musica Incognita, version par version. Le numéro x.y vient du dernier tag git `vX.Y.0` ; le troisième
 chiffre compte les commits publiés depuis ce tag (voir les paramètres du site).
 
+## 4.2.0 (non publiée)
+
+- Essai, classique : une page « Frise » (`/classical/timeline/`) place 33 courants sur une seule frise chronologique, du chant sacré médiéval à aujourd'hui, avec 103 compositeurs et compositrices marquants en pastilles qui mènent à leur page. Chaque courant a aussi sa page, avec tous ses compositeurs et compositrices (266 au total) et leurs œuvres. À l'accueil, l'affichage par époque liste maintenant ces courants ; celui par formation, toujours les répertoires.
+
 ## 4.1.0 (non publiée)
 
 - Essai : une page « Graphe » (`/graph/`) est un arbre généalogique des styles, de haut en bas, avec un bouton dans l'en-tête, où la recherche du site mène aux cases de l'arbre, pour les 22 familles et les 563 sous-genres : du blues au metal extrême, du gospel à la trap. Chaque famille et chaque sous-genre a sa vue, avec ses origines et ce qu'il a engendré.

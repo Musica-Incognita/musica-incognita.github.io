@@ -1,16 +1,18 @@
 // Pages of the classical site (/classical/: ensembles, repertoires, works, composers, performers); the rest of the application is in app.js
 const DB = window.MI_DB;
-const F = byId(DB.families), S = byId(DB.repertoires), W = byId(DB.works), C = byId(DB.composers), P = byId(DB.performers);
+const F = byId(DB.families), S = byId(DB.repertoires), W = byId(DB.works), C = byId(DB.composers), P = byId(DB.performers), MV = byId(DB.movements);
 // usual limits of the eras (filter): the styles overlap, a work may fall outside by a few years
 const ERA_YEARS = { medieval: '500-1400', renaissance: '1400-1600', baroque: '1600-1750', classical: '1750-1820', romantic: '1800-1910', modern: '1900-1945', contemporary: '1945-' };
 const eraYears = e => ERA_YEARS[e].endsWith('-') ? T('since', { y: ERA_YEARS[e].slice(0, -1) }) : ERA_YEARS[e];
 const ERAS = Object.keys(ERA_YEARS).filter(e => DB.repertoires.some(s => s.era === e));
 // the original language of the data is kept (.src) to come back to it
 DB.families.forEach(f => { f.src = f.name; }); DB.repertoires.forEach(s => { s.src = [s.name, s.desc]; });
+DB.movements.forEach(m => { m.src = [m.name, m.desc]; });
 DB.works.forEach(w => { w.src = w.title; w.vsrc = w.versions.map(v => v[1]); });
 function nameData(D) {
   DB.families.forEach(f => { f.name = D.families[f.id] || f.src; });
   DB.repertoires.forEach(s => { [s.name, s.desc] = D.repertoires[s.id] || s.src; });
+  DB.movements.forEach(m => { [m.name, m.desc] = D.movements[m.id] || m.src; });
   DB.works.forEach(w => { w.title = D.works[w.id] || w.src; w.versions.forEach((v, i) => { v[1] = D.versions[w.vsrc[i]] || w.vsrc[i]; }); });
 }
 // filters in the address: ?country=FR,DE&era=baroque,romantic&len=s,m&repertoire=…&start=1&women=1; composers and performers are found through the search
@@ -118,28 +120,28 @@ function origins(l) { const n = {}; l.forEach(w => { const c = C[w.composer].cou
 const worksOf = s => s.works.map(id => W[id]);
 
 // ---------- pages ----------
-// grouping of the home page (ensemble or era) and order of the tiles, a choice kept for each of the two
+// grouping of the home page (by ensemble: its repertoires; by era: its movements, those of the timeline) and order of the tiles, a choice kept for each of the two
 let homeBy = 'family';
 const homeSort = { family: 'size', era: 'old' }, SORTS = { family: ['size', 'works'], era: ['old', 'new'] };
 // ensembles, from the largest to the smallest (editorial order: from soloists, choir and orchestra at the opera to the single instrument)
 const BY_SIZE = ['opera', 'choral-sacred', 'orchestra', 'ballet-stage', 'concerto', 'chamber-music', 'song', 'keyboard', 'solo-instruments'];
-const nWorks = x => x.subs.reduce((n, s) => n + s.works.length, 0), sizeRank = x => (BY_SIZE.indexOf(x.id) + 1) || 99;
+const nWorks = x => new Set(x.subs.flatMap(s => s.list)).size, sizeRank = x => (BY_SIZE.indexOf(x.id) + 1) || 99;
 // current order, as a discreet link: a click switches to the other one (title); k: prefix of the texts (sort or people)
 const ICO_SORT = ic('<path d="M8 5v14M4.500 15.500 8 19l3.500-3.500M16 19V5M12.500 8.500 16 5l3.500 3.500"/>', 2.2);
 const ordBtn = (id, k, v, other, cls = '') => `<button type="button" class="ord${cls}" id="${id}" data-v="${v}" title="${T('sort_to', { v: T(`${k}.${other}`).replace(/<[^>]*>/g, '') })}">${ICO_SORT}<span>${T(`${k}.${v}`)}</span></button>`;
 const otherSort = () => SORTS[homeBy].find(v => v !== homeSort[homeBy]);
 const paintSort = () => { const b = $('#homesort'); if (!b) return; press('#homeby', homeBy); b.outerHTML = ordBtn('homesort', 'sort', homeSort[homeBy], otherSort()); };
 function tiles() {
-  const g = homeBy === 'family' ? DB.families.map(f => ({ id: f.id, name: sup(f.name), href: ` href="#/family/${f.id}"`, icon: ICON[f.id] || '', subs: f.subs.map(x => S[x]) }))
-    : ERAS.map(e => ({ id: e, name: `${sup(T('era.' + e))} <small class="yrs">(${eraYears(e)})</small>`, href: '', icon: ERA_ICON[e], subs: DB.repertoires.filter(s => s.era === e) }));
+  const g = homeBy === 'family' ? DB.families.map(f => ({ id: f.id, name: sup(f.name), href: ` href="#/family/${f.id}"`, icon: ICON[f.id] || '', what: 'repertoires', subs: f.subs.map(x => ({ a: link('repertoire', S[x], sup(S[x].name)), list: worksOf(S[x]) })) }))
+    : ERAS.map(e => ({ id: e, name: `${sup(T('era.' + e))} <small class="yrs">(${eraYears(e)})</small>`, href: ` href="#/timeline" data-go="${e}"`, icon: ERA_ICON[e], what: 'movements', subs: DB.movements.filter(m => m.era === e).map(m => ({ a: moveLink(m), list: moveWorks(m) })) }));
   if (homeBy === 'era') { if (homeSort.era === 'new') g.reverse(); } else g.sort(homeSort.family === 'works' ? (a, b) => nWorks(b) - nWorks(a) : (a, b) => sizeRank(a) - sizeRank(b));
-  const t = g.map(x => `<section class="portal" data-fam="${x.id}"><h4><a${x.href}>${x.icon}<b>${x.name}</b><span>${T('n.repertoires', { n: x.subs.length })} - ${T('n.works', { n: nWorks(x) })}</span></a></h4>
-    ${fold('reps', homeBy + x.id, 'repertoires', x.subs.map(s => `<li>${link('repertoire', s, sup(s.name))}&nbsp;<small>${s.works.length}</small><p>${uniq(worksOf(s).map(w => w.composer)).map(c => esc(C[c].short)).join(', ')}</p></li>`), TOP.tile)}</section>`);
+  const t = g.map(x => `<section class="portal" data-fam="${x.id}"><h4><a${x.href}>${x.icon}<b>${x.name}</b><span>${T('n.' + x.what, { n: x.subs.length })} - ${T('n.works', { n: nWorks(x) })}</span></a></h4>
+    ${fold('reps', homeBy + x.id, x.what, x.subs.map(s => `<li>${s.a}&nbsp;<small>${s.list.length}</small><p>${uniq(s.list.map(w => w.composer)).map(c => esc(C[c].short)).join(', ')}</p></li>`), TOP.tile)}</section>`);
   t.push(otherTile());  // always last
   // columns in reading order, at most one tile of difference between them, not counting that of the other site (never a lone tile); among these splits,
   // the one whose tallest column is the least tall. Height estimated in lines: title of the tile, then name and composers of each repertoire
   const lines = g.map(x => { const n = x.subs.length > TOP.tile + 1 ? TOP.tile : x.subs.length;
-    return 5 + x.subs.slice(0, n).reduce((h, s) => h + 1.6 + Math.ceil(uniq(worksOf(s).map(w => C[w.composer].short)).join(', ').length / 38), 0); }).concat(6);
+    return 5 + x.subs.slice(0, n).reduce((h, s) => h + 1.6 + Math.ceil(uniq(s.list.map(w => C[w.composer].short)).join(', ').length / 38), 0); }).concat(6);
   const n = tileCols(), low = Math.floor(g.length / n), sum = (i, k) => lines.slice(i, i + k).reduce((a, b) => a + b, 0);
   const splits = (i, c) => c === 1 ? [[t.length - i]] : [low, low + 1].filter(k => i + k < t.length).flatMap(k => splits(i + k, c - 1).map(r => [k, ...r]));
   const tallest = p => { let i = 0; return Math.max(...p.map(k => sum((i += k) - k, k))); };
@@ -191,9 +193,9 @@ function family(f) {
 }
 const subPills = (id, l) => pillRows(id, 'repertoires', l.map(s => `<li>${link('repertoire', s, sup(s.name))}<small>${T('n.works', { n: s.works.length })}</small></li>`));
 function repertoire(s) {
-  const f = F[s.family], all = worksOf(s), l = all.filter(w => pass(w)), others = f.subs.filter(x => x !== s.id).map(x => S[x]), same = DB.repertoires.filter(x => x.era === s.era && x.family !== s.family);
+  const f = F[s.family], all = worksOf(s), l = all.filter(w => pass(w)), moves = movesOf(s), others = f.subs.filter(x => x !== s.id).map(x => S[x]), same = DB.repertoires.filter(x => x.era === s.era && x.family !== s.family);
   return { title: s.name, fam: f.id, html: head({ crumb: [link('family', f, sup(f.name)), sup(s.name)], title: sup(s.name), sub: esc(s.desc) })
-    + withInfo(`${worksTitle(l, all)}${l.length ? rows(l) : none()}${others.length ? `<h3 class="sec">${T('other_reps')} ${link('family', f, sup(f.name))}</h3>${subPills('fam', others)}` : ''}${same.length ? `<h3 class="sec">${T('same_era')}</h3>${subPills('era', same)}` : ''}`,
+    + withInfo(`${worksTitle(l, all)}${l.length ? rows(l) : none()}${others.length ? `<h3 class="sec">${T('other_reps')} ${link('family', f, sup(f.name))}</h3>${subPills('fam', others)}` : ''}${moves.length ? `<h3 class="sec">${T('movements')}</h3>${sharePills('moves', 'movements', moveLink, moves)}` : ''}${same.length ? `<h3 class="sec">${T('same_era')}</h3>${subPills('era', same)}` : ''}`,
       [[T('family'), link('family', f, sup(f.name))], [T('era'), `${sup(T('era.' + s.era))} (${eraYears(s.era)})`], [T('subgenre.origins'), origins(all)], [T('works'), all.length],
         [T('composers'), uniq(all.map(w => w.composer)).length], [T('fig.recordings', { n: 2 }).replace(/^./, c => c.toUpperCase()), all.reduce((n, w) => n + w.recs.length, 0)]]) };
 }
@@ -233,7 +235,7 @@ function composer(c) {
   const all = DB.works.filter(w => w.composer === c.id).sort((a, b) => !!b.start - !!a.start || a.y - b.y), l = all.filter(w => pass(w)), near = peers(c);
   return { title: c.name, html: head({ crumb: [`<a href="#/composers">${T('composers')}</a>`, esc(c.name)], title: esc(c.name) })
     + withInfo(`${worksTitle(l, all)}${l.length ? rows(l, { who: false, top: TOP.composer }) : none()}${near.length ? `<h3 class="sec">${T('near_composers')}</h3>${composerPills('near', near)}` : ''}`,
-      [[T('artist.wikipedia'), wikiLink(c)], [T('common.origin'), countryF(c.country)], [T('common.composition'), compIco(c) ? `${compIco(c)} ${T('comp.' + c.comp)}` : ''], [T(c.died ? 'life' : 'birth'), c.died ? life(c) : yr(c.born, c.bca)], [T('era'), sup(T('era.' + eraOf(c)))], [T('works'), all.length],
+      [[T('artist.wikipedia'), wikiLink(c)], [T('common.origin'), countryF(c.country)], [T('common.composition'), compIco(c) ? `${compIco(c)} ${T('comp.' + c.comp)}` : ''], [T(c.died ? 'life' : 'birth'), c.died ? life(c) : yr(c.born, c.bca)], [T('era'), sup(T('era.' + eraOf(c)))], [T('movement'), moveOf(c)], [T('works'), all.length],
         [T('repertoires'), uniq(all.map(w => w.sub)).map(x => link('repertoire', S[x], sup(S[x].name))).join(' · ')]], 'fill last') };
 }
 function performer(p) {
@@ -287,11 +289,11 @@ function mapPage() {
 
 // ---------- rendering ----------
 function pageOf(h, word, key) {
-  const kinds = { family: [F, family], repertoire: [S, repertoire], work: [W, work], composer: [C, composer], performer: [P, performer] }, page = Object.hasOwn(kinds, word) && kinds[word];
-  const r = { '#/': home, '#/composers': composers, '#/about': about, '#/api': api, '#/map': mapPage }[h]?.() || (page && Object.hasOwn(page[0], key) ? page[1](page[0][key]) : { lost: true, title: T('page.not_found'), html: notFound() });
+  const kinds = { family: [F, family], repertoire: [S, repertoire], work: [W, work], composer: [C, composer], performer: [P, performer], movement: [MV, movement] }, page = Object.hasOwn(kinds, word) && kinds[word];
+  const r = { '#/': home, '#/composers': composers, '#/timeline': timeline, '#/about': about, '#/api': api, '#/map': mapPage }[h]?.() || (page && Object.hasOwn(page[0], key) ? page[1](page[0][key]) : { lost: true, title: T('page.not_found'), html: notFound() });
   return { ...r, stay: !r.roll };
 }
-function afterRender(h, w) { pillObs.disconnect(); $$('ul.inl[data-rows]', w).forEach(u => pillObs.observe(u)); paintSort(); }
+function afterRender(h, w) { pillObs.disconnect(); $$('ul.inl[data-rows]', w).forEach(u => pillObs.observe(u)); paintSort(); mountTimeline(); }
 // grouping and order of the tiles of the home page
 $('#main').addEventListener('click', e => { const tab = e.target.closest('#homeby button'), sort = e.target.closest('#homesort'); if (!tab && !sort) return;
   if (sort) homeSort[homeBy] = otherSort(); else homeBy = tab.dataset.v;

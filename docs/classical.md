@@ -28,6 +28,10 @@ narrow lists. The pages are in `src/classical.js`, the rest of the application (
 
 Composer page: the works to start with first, then by year; from 7 works upwards, only 5 are shown (`TOP.composer`). “Where to start”, at the bottom of the home page: exactly three full lines at every width, without a button (`fillPills()`).
 
+Timeline `#/timeline` (`/classical/timeline/`), trial of 4.2: code in `src/timeline.js`, movements in `data/classical/movements.txt`, button in the header to the right of the map, like the main site's graph. One drawing (SVG), time from top to bottom: on the left the periods and the years, always visible, then each
+movement as a block (`.tl-m`) that fills its whole duration, in the colour of its period (full in the heading and the line on the left, light behind the text) and its notable composers as pills (first names as initials, `initials()` in `scripts/classical.py`). Movements of the same time stand side by side, never overlapping (`timeColumns()`): six at most at any time, so that the drawing fits a desktop page (tested); on a narrow screen the frame scrolls sideways. The scale stretches where
+the texts need room (`timeHeights()`). On the home page, the tiles by ensemble list the repertoires, those by period the movements; the title of a period opens the timeline there. A title opens the page of the movement (`#/movement/<id>`): all its composers, their works of those years and the repertoires of these works (the page of a repertoire lists its movements in the same way); the page of a composer links to it. The periods have the dates of the whole site (`ERA_YEARS`). The buttons above, all the same size and in the colour of their period, scroll to it and stay under the header (on mobile, on one line that scrolls sideways, instead of the title); the filters apply.
+
 ## Screenshots
 
 Retaken with the main site's, by `python3 scripts/make.py screenshots` (list in `scripts/screenshots.py`).
@@ -78,6 +82,7 @@ Wolfgang Amadeus Mozart | Requiem en ré mineur | K. 626 | 1791 | 50 | +
   fails if a translation is missing.
 - About ten works per repertoire, 29 at most; about ten per composer over the whole site, 12 at most (`COMPOSER_LIMIT` in `scripts/classical.py`); one to four recordings per work, two where possible for those that are good to start with. Each work of a cycle has its own page, unless the
   cycle is played as a whole (song cycles, preludes).
+- `data/classical/movements.txt`: movements of the timeline, `## name | id | period | start-end | description`, then their notable composers on one line, four at most (`MOVEMENT_LIMIT`), each one once in the whole file, and never more than six movements at the same time; a `+` line: other composers, on the page of the movement only; translations in `data/classical/i18n/` (`movements`).
 - `data/classical/repertoires-plan.txt`: the planned repertoires, with those already filled (✓).
 - `scripts/classical_awards.py` gathers the critics' awards listed by Wikipedia (help for choosing recordings); `scripts/classical_recordings.py` (slow)
   compares the recordings with MusicBrainz.

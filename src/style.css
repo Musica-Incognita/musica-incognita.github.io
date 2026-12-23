@@ -104,7 +104,7 @@
      includes its rule). Subtitle of the band (--sub-h, bands or members): the caption gives up in margins (minus --cap-more)
      nearly all of its height, the rows keep the same height for everyone */
   --info-unit:calc((var(--viewport-h) - var(--header-h) - var(--band-h) - var(--foot-h) - var(--cap-h)) / var(--info-lines));--info-lines:10;--sub-h:0px;--cap-more:var(--s-1);--cap-p:clamp(var(--s-1),var(--s-4) - var(--sub-h) / 2 + var(--cap-more),var(--s-4));--cap-h:calc(2 * var(--cap-p) + var(--t-lg) * var(--lh-snug));--name-pad:calc((var(--s-4) + var(--s-1) + var(--t-ui) * var(--lh-body) + var(--s-3)) / 2);--band-h:0px;--top-h:0px;--title-h:0px;--cut-lines:5;--list-lines:3;--pg-w:82px;--pg-min-w:60px;--pg-third:calc(100% / 3);--foot-sep:calc(2 * var(--s-3) + var(--s-1));--foot-fs:min(var(--t-xs),(100vw - 2 * var(--gutter)) / 26.5);--intro-fs:min(var(--t-ui),(100vw - 2 * var(--gutter)) / 26.2);--foot-h:0px;--crumb-shift:calc(var(--gutter) / -2);--alb-p:calc(var(--gutter) + var(--crumb-shift));--rk-pos-w:30em;--res-art-w:26%;--res-orig-w:max(124px,15vw);--res-lk-w:clamp(160px,14vw,192px);--rk-pos-lines:3;--wt-lines:2;--gutter:clamp(16px,3vw,40px);
-  --search-w:720px;--text-w:72ch;--label-w:40%;--menu-h:280px;--sugg-h:60vh;--sugg-w:calc(100vw - 2 * var(--s-3));--drawer-w:min(330px,86vw);
+  --search-w:720px;--text-w:72ch;--label-w:40%;--era-w:108px;--menu-h:280px;--sugg-h:60vh;--sugg-w:calc(100vw - 2 * var(--s-3));--drawer-w:min(330px,86vw);
   --hero-pad:clamp(var(--s-6),3.5vw,var(--s-9));--chev:6px;--chev-gap:5px;--chev-bw:1.6px;--chev-rot:45deg;--clip-lines:2;--tile-lines:3;--inline-ico-shift:-.14em;--star-shift:-.22em;--inline-ico-size:1em;--viewport-h:100vh;
   --dur:.2s;--dur-side:.3s;--ease-side:cubic-bezier(.2,.7,.2,1);
   /* world map (#/map): sea, countries without an artist, seven levels depending on the number of artists (thresholds of src/app.js:
@@ -148,14 +148,15 @@
   --map-4:color-mix(in oklch,var(--map-hi) 33%,var(--map-mid));--map-5:color-mix(in oklch,var(--map-hi) 67%,var(--map-mid));--map-6:var(--map-hi);
   --map-on:light-dark(oklch(.50 .10 155),oklch(.74 .12 155))}
 /*[classical]*/
-/* the ensembles and the eras, between burgundy, brown and beige: --fs solid area, --on-fs text on the solid area */
+/* the ensembles and the eras, between burgundy, brown and beige (moss green for the Middle Ages): --fs solid area, --on-fs text on the solid area */
 [data-fam]{--on-fs:var(--on-solid)}
 :is([data-fam=orchestra],[data-fam=baroque]){--fs:light-dark(oklch(.33 .105 18),oklch(.36 .105 18))}
 [data-fam=ballet-stage]{--fs:light-dark(oklch(.52 .10 38),oklch(.48 .09 38))}
 [data-fam=solo-instruments]{--fs:light-dark(oklch(.36 .05 50),oklch(.40 .05 50))}
 [data-fam=concerto]{--fs:light-dark(oklch(.44 .115 30),oklch(.44 .105 30))}
 :is([data-fam=chamber-music],[data-fam=classical]){--fs:light-dark(oklch(.45 .080 52),oklch(.45 .075 52))}
-:is([data-fam=keyboard],[data-fam=modern],[data-fam=medieval]){--fs:light-dark(oklch(.27 .022 45),oklch(.35 .022 45))}
+[data-fam=medieval]{--fs:light-dark(oklch(.42 .055 115),oklch(.44 .05 115))}  /* moss green: next to the dark brown of the modern era in the timeline */
+:is([data-fam=keyboard],[data-fam=modern]){--fs:light-dark(oklch(.27 .022 45),oklch(.35 .022 45))}
 :is([data-fam=opera],[data-fam=romantic]){--fs:light-dark(oklch(.41 .148 20),oklch(.42 .138 20))}
 :is([data-fam=song],[data-fam=renaissance]){--fs:light-dark(oklch(.84 .06 80),oklch(.86 .045 80));--on-fs:var(--ink)}
 :is([data-fam=choral-sacred],[data-fam=contemporary]){--fs:light-dark(oklch(.50 .045 75),oklch(.47 .042 75))}
@@ -842,7 +843,6 @@ sup{font-size:var(--sup-size);line-height:0}
 .ord.solo{float:right}  /* page of the composers: to the right of the first title */
 .tiles{display:flex;gap:var(--s-4);align-items:flex-start}
 .tiles>.col{flex:1}
-.portal h4 a:not([href]):hover{text-decoration:none}  /* era: no page */
 .portal .yrs{font:var(--fw-regular) var(--t-body)/var(--lh-card) var(--txt);letter-spacing:normal;white-space:nowrap;font-variant-numeric:tabular-nums}
 .portal h4 b{font:inherit}
 .portal.other{--fs:light-dark(#16161a,#41414b);--on-fs:#eeeeee;--c-on:#c2c2cb;--c-fig:light-dark(#5a5a66,#b2b2be);--f-2:light-dark(#dcdce0,#28282e)}  /* black and grey of the main site */
@@ -856,6 +856,33 @@ sup{font-size:var(--sup-size);line-height:0}
 .ph .by{font-size:var(--t-md)}  /* composer of a work */
 .ph .by b a{font-weight:var(--fw-semibold)}
 .nb{white-space:nowrap}
+/* timeline: on the left the periods and the years, which stay visible, then one block per movement, as tall as it lasted, its composers as pills */
+.tl-nav{display:grid;grid-template-columns:repeat(auto-fit,minmax(var(--era-w),1fr));gap:var(--s-2);margin:var(--s-2) calc(-1 * var(--gutter)) 0;padding:var(--s-2) var(--gutter);border-bottom:var(--bw) solid var(--line);background:var(--bg)}  /* all the same size; the background hides the tiles that scroll below */
+@media (min-height:480px){.tl-nav{position:sticky;top:var(--header-h);z-index:var(--z-sticky)}}
+.tl-nav .btn{border-color:var(--fs);background:var(--fs);color:var(--on-fs);flex-direction:column;gap:0;height:auto;min-height:var(--c-h);padding:var(--s-1);line-height:var(--lh-snug)}
+.tl-nav b,.tl-axis .era{font-weight:var(--fw-bold)}
+.tl-nav .btn:hover:not(:disabled){border-color:var(--fg);background:var(--fs)}
+.tl-nav .btn:hover b{text-decoration:underline;text-underline-offset:var(--underline-offset)}
+.tl-nav small{color:inherit;font-weight:var(--fw-regular);font-size:var(--t-xs)}
+.tl-note{color:var(--mut);font-size:var(--t-xs)}
+.tl{display:flex;overflow-x:auto;margin-top:var(--s-4)}
+.tl>svg{display:block;flex:none}
+.tl-axis{position:sticky;left:0;z-index:1;background:var(--bg)}
+.tl-axis text{fill:var(--mut);font-size:var(--t-2xs);font-variant-numeric:tabular-nums}
+.tl rect{fill:var(--fs)}
+.tl-axis .era{fill:var(--on-fs)}
+.tl line{stroke:var(--line);stroke-width:var(--bw)}
+/* a tile in the colour of its period: full in its heading, light behind its text */
+.tl-m{height:100%;background:color-mix(in srgb,var(--fs) calc(var(--o-faint) * 100%),var(--bg))}
+.tl-m h3{margin:0;padding:var(--s-2);background:var(--fs);color:var(--on-fs);font-size:var(--t-body);line-height:var(--lh-snug)}
+.tl-m h3 :is(a,small){color:inherit}
+.tl-m h3 small{display:block;font-size:var(--t-xs);font-weight:var(--fw-regular)}
+.tl-m p{margin:var(--s-2);color:var(--fg);font-size:var(--t-xs);line-height:var(--lh-snug)}
+.tl-m div{display:flex;flex-wrap:wrap;gap:var(--s-1);margin:0 var(--s-2)}
+.tl-m .pill{border-color:transparent;background:var(--bg);color:var(--fg);white-space:normal;font-size:var(--t-xs)}
+.tl-m .pill small{color:var(--mut);white-space:nowrap;font-size:var(--t-2xs)}
+.tl-m .pill:hover{--comp-f:currentColor;--comp-m:currentColor}
+.tl-m .pill:hover small{color:inherit}
 /* lists of works, as rows on every screen; the whole row leads to the page. Fixed columns, the same for every row:
    work, “Good to start with”, recording, length, listening */
 .wl{container-type:inline-size;margin:var(--s-2) calc(-1 * var(--gutter)) var(--s-3);padding:0;list-style:none}
@@ -938,7 +965,7 @@ sup{font-size:var(--sup-size);line-height:0}
   header .brand-t{max-width:var(--brand-w);overflow-x:clip;transition:max-width var(--dur),margin var(--dur),opacity var(--dur)}
   .brand-t:has(.lab){overflow-clip-margin:var(--s-2)}  /* the handwritten label goes slightly beyond the name */
   header:has(#q:focus) .brand-t{max-width:0;margin-left:calc(-1 * var(--s-2));opacity:0}
-  #rnd span,#rank span:not(.star),#people span,#mapbtn span,#graphbtn span,.searchwrap kbd,#burger{display:none}
+  #rnd span,#rank span:not(.star),#people span,#mapbtn span,#graphbtn span,#timebtn span,.searchwrap kbd,#burger{display:none}
   header>.btn{flex:1 1 var(--control-h);min-width:0;padding:0}  /* non-zero base: otherwise the border is added to the width */
   #sugg{left:auto;width:var(--sugg-w)}  /* suggestions over the full width: the field is narrow */
   #menu{position:relative}
@@ -1101,8 +1128,10 @@ sup{font-size:var(--sup-size);line-height:0}
 /* medium screen, unless it is low: long values of the information column on three lines instead of two (4 rows of 3 lines, 2 of 1) */
 @media (min-width:1001px) and (max-width:1250px) and (min-height:701px){:root{--info-lines:14}.pg-info .infobox tr.l2{--v-lines:3}}
 /* medium screen: narrower information column, the albums keep the space; these buttons lose their text at the same time (label as a tooltip), round like “Settings” */
-@media (min-width:1001px) and (max-width:1250px){:root{--info-col-w:320px}#rnd span,#rank span:not(.star),#people span,#mapbtn span,#graphbtn span{display:none}#rnd,#rank,#people,#mapbtn,#graphbtn{width:var(--c-h);padding:0}}
+@media (min-width:1001px) and (max-width:1250px){:root{--info-col-w:320px}#rnd span,#rank span:not(.star),#people span,#mapbtn span,#graphbtn span,#timebtn span{display:none}#rnd,#rank,#people,#mapbtn,#graphbtn,#timebtn{width:var(--c-h);padding:0}}
+/* timeline on mobile: the periods on a single line that scrolls sideways, under the header; they stay there instead of the title */
+@media (max-width:1000px){main:has(.tl-nav) :is(.ph.stay,.ph-line){position:static}.tl-nav{top:var(--top-h);grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:var(--era-w);overflow-x:auto}}
 /* very small screens: the name no longer fits next to the buttons, only the logo stays (name kept for screen readers);
    six buttons in the header closer together, so that each stays 44 px wide; map: “Random country” tightened, otherwise the zoom buttons go off the screen */
-@media (max-width:360px){header:has(#graphbtn){column-gap:var(--s-1)}header:has(#graphbtn) .searchwrap{margin-left:var(--s-2)}.hero .figs div{font-size:var(--t-2xs)}.disc-h .lsw button{padding-inline:var(--s-1)}.portal.other .o-figs{padding-inline:var(--s-3);font-size:var(--t-2xs)}.map-bar>.btn{padding-inline:var(--s-2)}header .brand-t{position:absolute;width:var(--bw);height:var(--bw);overflow:hidden;clip-path:inset(50%);white-space:nowrap}}
+@media (max-width:360px){header:has(#graphbtn,#timebtn){column-gap:var(--s-1)}header:has(#graphbtn,#timebtn) .searchwrap{margin-left:var(--s-2)}.hero .figs div{font-size:var(--t-2xs)}.disc-h .lsw button{padding-inline:var(--s-1)}.portal.other .o-figs{padding-inline:var(--s-3);font-size:var(--t-2xs)}.map-bar>.btn{padding-inline:var(--s-2)}header .brand-t{position:absolute;width:var(--bw);height:var(--bw);overflow:hidden;clip-path:inset(50%);white-space:nowrap}}
 @media (prefers-reduced-motion:reduce){.pass.to,.pass.end,.pass .disc.flip{animation:none}.pass.to,.pass .pass-lab{transition:none}aside,.tree summary::before,.fold>summary::after,:is(.ffam,.fres)>summary::after,.btn.totop,header .brand-t,.setmenu,.setmenu.open,#heroTgl svg,.portal.other :is(a,i,.o-figs,strong),#othersite,#othersite i{transition:none}}

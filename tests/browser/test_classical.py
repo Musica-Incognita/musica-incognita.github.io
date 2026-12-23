@@ -50,12 +50,12 @@ class App(Base):
 
     def test_every_page_of_the_database_renders(self):
         p = self.open()
-        n = p.evaluate("""() => { let n = 0; for (const [k, l] of [['family', DB.families], ['repertoire', DB.repertoires], ['work', DB.works], ['composer', DB.composers], ['performer', DB.performers]])
+        n = p.evaluate("""() => { let n = 0; for (const [k, l] of [['family', DB.families], ['repertoire', DB.repertoires], ['work', DB.works], ['composer', DB.composers], ['performer', DB.performers], ['movement', DB.movements]])
             for (const x of l) { history.replaceState(null, '', toPath(`#/${k}/${x.id}`)); render(); if (/undefined|NaN|\\[object/.test(document.querySelector('#main').innerHTML) || !document.querySelector('.ph h2').textContent) throw Error(k + ' ' + x.id); n++; } return n; }""")
         self.assertGreater(n, 250)
 
     def test_internal_links_are_served(self):
-        for path in ("/", REQ, "/composers/", "/api/"):
+        for path in ("/", REQ, "/composers/", "/timeline/", "/movement/minimal-music/", "/api/"):
             p = self.open(path)
             for u in set(p.eval_on_selector_all("main a[href^='/classical/']", "l => l.map(a => a.href)")):
                 self.assertEqual(p.request.get(u).status, 200, u)
@@ -128,7 +128,7 @@ class App(Base):
             expect(p.locator(".portal").first).to_be_visible()
 
     def test_tile_outline_when_its_title_is_hovered(self):
-        # family (main site), ensemble, era (without a link): outline around the tile, and nothing when the rest is hovered
+        # family (main site), ensemble, era: outline around the tile, and nothing when the rest is hovered
         p = self.open("/?lang=fr")
         root = self.base.removesuffix("/classical")
         for address, grouping in (("/", None), ("/classical/", "family"), ("/classical/", "era")):
@@ -485,6 +485,66 @@ class App(Base):
         expect(p.locator(".infobox td").first).to_contain_text("(inglés)")
         self.assertEqual(p.evaluate("DB.composers.filter(c => !c.wiki.en).map(c => c.name)"), [])
 
+    def test_timeline(self):
+        for lang in ("fr", "en", "es"):
+            p = self.open(f"/timeline/?lang={lang}")
+            p.evaluate("document.fonts.ready")
+            self.assertEqual(p.locator(".tl-m").count(), p.evaluate("DB.movements.length"))
+            self.assertEqual(p.locator(".tl-m .pill").count(), p.evaluate("DB.movements.flatMap(m => m.composers).length"))
+            # blocks never touch, their text and pills stay inside
+            self.assertEqual(p.evaluate("""() => { const b = [...document.querySelectorAll('.tl-m')].map(e => [e, e.getBoundingClientRect()]), bad = [];
+                b.forEach(([e, r], i) => { b.slice(i + 1).forEach(([f, s]) => { if (r.left < s.right && s.left < r.right && r.top < s.bottom && s.top < r.bottom) bad.push(e.textContent.slice(0, 20) + ' / ' + f.textContent.slice(0, 20)); });
+                  if (e.scrollWidth > e.clientWidth || r.height > e.parentElement.height.baseVal.value + 1) bad.push(e.textContent.slice(0, 30)); });
+                return bad; }"""), [], lang)
+        # time goes down the page: each block fills its line, from its first year to its last, and the drawing starts before the first one
+        at = p.evaluate("DB.movements.map(m => { const r = document.querySelector(`[data-m=${m.id}] > rect`), f = document.querySelector(`[data-m=${m.id}] foreignObject`), v = e => [e.y.baseVal.value, e.height.baseVal.value]; return [m.from, m.to ?? 9999, ...v(r), ...v(f)]; })")
+        self.assertTrue(all(a[2:4] == a[4:] for a in at))
+        for k, y in ((0, lambda a: a[2]), (1, lambda a: a[2] + a[3])):
+            self.assertEqual([y(a) for a in sorted(at, key=lambda a: (a[k], y(a)))], sorted(y(a) for a in at))
+        self.assertGreater(min(a[2] for a in at), 20)
+        expect(p.locator(".tl-m .pill[title='Wolfgang Amadeus Mozart']")).to_contain_text("W.A. Mozart")
+        expect(p.locator(".tl-axis text").first).to_have_text("750")
+        self.assertTrue(p.evaluate("(b => b.scrollWidth <= b.clientWidth)(document.querySelector('#timeBox'))"), "wider than the page")
+        self.assertEqual(p.evaluate("new Set([...document.querySelectorAll('.tl-nav .btn')].map(b => `${b.offsetWidth} ${b.offsetHeight}`)).size"), 1)
+        for width in (1300, 400):  # a period leads to its first movement, not hidden by the header
+            p.set_viewport_size({"width": width, "height": 900})
+            p.evaluate("scrollTo(0, 0)")
+            p.click(".tl-nav [data-era=romantic]")
+            p.wait_for_function("""() => { const r = document.querySelector('[data-m=italian-opera] h3').getBoundingClientRect(), e = document.elementFromPoint(r.left + 5, r.top + 5);
+                return r.top < 300 && !!e?.closest('[data-m=italian-opera]'); }""")
+            self.assertLessEqual(p.evaluate("document.documentElement.scrollWidth"), width)
+            # the buttons stay under the header, in the colour of their period
+            self.assertAlmostEqual(p.evaluate("document.querySelector('.tl-nav').getBoundingClientRect().top - document.querySelector('header').getBoundingClientRect().bottom"), 0, delta=1.5)
+            self.assertTrue(p.evaluate("[...document.querySelectorAll('.tl-nav .btn')].every(b => getComputedStyle(b).backgroundColor === getComputedStyle(document.querySelector(`.tl-m`).closest('.tl').querySelector(`[data-fam=${b.dataset.era}] h3`)).backgroundColor)"))
+        p.click("[data-m=italian-opera] .pill:first-of-type")
+        expect(p).to_have_url(re.compile("/composer/gioachino-rossini/"))
+        # a composer leads back to the movement, whose page lists everyone and only works of its years
+        p.click(".infobox a:text('Opéra italien')" if p.evaluate("LANG") == "fr" else ".infobox a[href*='/movement/']")
+        expect(p).to_have_url(re.compile("/movement/italian-opera/"))
+        self.assertEqual(p.locator("main ul.inl a[href*='/composer/']").count(), 10)
+        p = self.open("/timeline/")
+        p.click("[data-m=minimal-music] h3 a")
+        expect(p.locator(".ph h2")).to_have_text("Minimalisme")
+        # movements and repertoires lead to each other; the periods have the dates of the rest of the site
+        p.click("main ul.inl a:text-is('Orchestre minimaliste')")
+        expect(p.locator(".ph h2")).to_have_text("Orchestre minimaliste")
+        p.click("main ul.inl a:text-is('Minimalisme')")
+        expect(p).to_have_url(re.compile("/movement/minimal-music/"))
+        p.click(".crumb a:text-is('Frise')")
+        # even with the name of a repertoire, a movement has its own page; the repertoire keeps its own
+        self.assertEqual(p.evaluate("[...document.querySelectorAll('.tl-m h3 a')].filter(a => !a.pathname.includes('/movement/')).length"), 0)
+        p.click("[data-m=roman-school] h3 a")
+        expect(p).to_have_url(re.compile("/movement/roman-school/"))
+        p.click("main ul.inl a:text-is('Polyphonie romaine & ibérique')")
+        expect(p).to_have_url(re.compile("/repertoire/roman-iberian-polyphony/"))
+        p.goto(self.base + "/timeline/")
+        self.assertEqual(p.evaluate("[...document.querySelectorAll('.tl-nav small')].map(e => e.textContent)"), p.evaluate("ERAS.map(eraYears)"))
+        self.assertTrue(p.evaluate("DB.movements.every(m =>  DB.works.some(w => moveWho(m).some(c => c.id === w.composer)))"))
+        p = self.open("/timeline/?women=1", width=400)
+        self.assertEqual(p.locator(".tl-m .comp-m").count(), 0)
+        self.assertGreater(p.locator(".tl-m .comp-f").count(), 15)
+        self.assertLessEqual(p.evaluate("document.documentElement.scrollWidth"), 400)
+
     def test_composer_sorting(self):
         p = self.open("/composers/")
         names = "[...document.querySelectorAll('.cl li:not([hidden]) a')].map(a => a.textContent.trim())"
@@ -516,6 +576,12 @@ class App(Base):
         h = p.evaluate("[...document.querySelectorAll('.tiles > .col')].map(c => c.offsetHeight)")
         self.assertLess(max(h) / min(h), 1.4, h)
         expect(p.locator(".portal h4 a > svg")).to_have_count(8)
+        # the eras list the movements of the timeline, and their title opens it at that period; the ensembles list the repertoires
+        self.assertEqual(p.evaluate("[...document.querySelectorAll('.portal[data-fam=contemporary] li a')].map(a => a.textContent)"), p.evaluate("DB.movements.filter(m => m.era === 'contemporary').map(m => m.name)"))
+        self.assertGreater(p.evaluate("new Set(DB.movements.flatMap(m => moveWorks(m))).size / DB.works.length"), .85)
+        p.click(".portal[data-fam=romantic] h4 a")
+        p.wait_for_function("""() => { const r = document.querySelector('[data-m=italian-opera] h3')?.getBoundingClientRect(); return r && r.top > 80 && r.top < 300; }""")
+        p.go_back()
         p.set_viewport_size({"width": 900, "height": 900})
         expect(p.locator(".tiles > .col")).to_have_count(2)
         self.assertEqual(sorted(len(c) for c in p.evaluate(cols)), [4, 4])
@@ -569,8 +635,10 @@ class App(Base):
         self.assertEqual(box[:3], [85, 44, 44])
         self.assertAlmostEqual(box[3], 140, delta=1.5)  # logo and name centred on the filter column
         self.assertEqual(box[4], 292)
+        # the timeline takes the place of the main site's graph: to the right of the map
+        self.assertEqual(p.evaluate("[...document.querySelectorAll('header > .btn')].filter(b => b.offsetWidth).map(b => b.id)"), ["rnd", "people", "mapbtn", "timebtn", "settings"])
         p.set_viewport_size({"width": 1240, "height": 900})  # medium screen: every button loses its text
-        self.assertEqual(p.evaluate("[...document.querySelectorAll('header > .btn')].filter(b => b.offsetWidth).map(b => b.offsetWidth)"), [44] * 4)
+        self.assertEqual(p.evaluate("[...document.querySelectorAll('header > .btn')].filter(b => b.offsetWidth).map(b => b.offsetWidth)"), [44] * 5)
         p.keyboard.press("/")
         expect(p.locator("#q")).to_be_focused()
         expect(p.locator(".searchwrap kbd")).to_be_hidden()

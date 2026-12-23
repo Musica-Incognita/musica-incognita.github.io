@@ -28,6 +28,10 @@ son icône dans les listes étroites. Les pages sont dans `src/classical.js`, le
 
 Fiche d'un compositeur : les œuvres « Pour commencer » d'abord, puis par année ; à partir de 7 œuvres, seules 5 sont affichées (`TOP.composer`). « Par où commencer », en bas de l'accueil : exactement trois lignes pleines à toutes les largeurs, sans bouton (`fillPills()`).
 
+Frise `#/timeline` (`/classical/timeline/`), essai de la 4.2 : code dans `src/timeline.js`, courants dans `data/classical/movements.txt`, bouton dans l'en-tête à droite de la carte, comme le graphe du site principal. Un seul dessin (SVG), le temps de haut en bas : à gauche les époques et les années, toujours visibles, puis chaque
+courant en bloc (`.tl-m`) qui occupe toute sa durée, à la couleur de son époque (pleine dans l'en-tête et le trait de gauche, claire derrière le texte) et ses figures marquantes en pastilles (prénoms en initiales, `initials()` dans `scripts/classical.py`). Les courants d'une même période sont côte à côte, sans jamais se chevaucher (`timeColumns()`) : six au plus en même temps, pour que le dessin tienne dans une page d'ordinateur (testé) ; sur un écran étroit, le cadre défile sur le côté. L'échelle s'étire là où
+les textes ont besoin de place (`timeHeights()`). À l'accueil, les tuiles par formation listent les répertoires, celles par époque les courants ; le titre d'une époque ouvre la frise à cet endroit. Un titre ouvre la page du courant (`#/movement/<id>`) : tous ses compositeurs et compositrices, leurs œuvres de ces années-là et les répertoires de ces œuvres (la page d'un répertoire liste ses courants de la même façon) ; la page d'un compositeur y renvoie. Les époques ont les dates de tout le site (`ERA_YEARS`). Les boutons au-dessus, tous de la même taille et de la couleur de leur époque, y mènent et restent sous l'en-tête (sur mobile, sur une ligne qui défile sur le côté, à la place du titre) ; les filtres s'appliquent.
+
 ## Captures
 
 Refaites avec celles du site principal, par `python3 scripts/make.py screenshots` (liste dans `scripts/screenshots.py`) ; en anglais, sauf la première.
@@ -78,6 +82,7 @@ Wolfgang Amadeus Mozart | Requiem en ré mineur | K. 626 | 1791 | 50 | +
   échoue s'il manque une traduction.
 - Une dizaine d'œuvres par répertoire, 29 au plus ; une dizaine par compositeur ou compositrice sur tout le site, 12 au plus (`COMPOSER_LIMIT` dans `scripts/classical.py`) ; un à quatre enregistrements par œuvre, deux si possible pour celles « Pour commencer ». Chaque œuvre d'un cycle a sa fiche,
   sauf si le cycle se joue en entier (cycles de lieder, préludes).
+- `data/classical/movements.txt` : courants de la frise, `## nom | identifiant | époque | début-fin | description`, puis leurs figures marquantes sur une ligne, quatre au plus (`MOVEMENT_LIMIT`), chacune une seule fois dans tout le fichier, et jamais plus de six courants en même temps ; une ligne `+` : d'autres noms, seulement sur la page du courant ; traductions dans `data/classical/i18n/` (`movements`).
 - `data/classical/repertoires-plan.txt` : les répertoires prévus, avec ceux déjà remplis (✓).
 - `scripts/classical_awards.py` rassemble les palmarès de la critique recopiés par Wikipédia (aide au choix des enregistrements) ; `scripts/classical_recordings.py`
   (lent) compare les enregistrements à MusicBrainz.

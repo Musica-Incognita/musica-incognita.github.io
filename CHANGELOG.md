@@ -5,6 +5,10 @@
 Changes to Musica Incognita, version by version. The x.y number comes from the latest git tag `vX.Y.0`; the third
 number counts the commits published since that tag (see the site's settings).
 
+## 4.2.0 (unreleased)
+
+- Trial, classical: a “Timeline” page (`/classical/timeline/`) places 33 movements on a single timeline, from plainchant to today, with 103 notable composers as pills leading to their page. Each movement has its own page, with all its composers (266 in all) and their works. On the home page, “by period” now lists these movements; “by ensemble” still lists the repertoires.
+
 ## 4.1.0 (unreleased)
 
 - Trial: a “Graph” page (`/graph/`) is a family tree of styles, from top to bottom, with a button in the header, where the search of the site leads to the places in the tree, for the 22 families and the 563 subgenres: from the blues to extreme metal, from gospel to trap. Each family and each subgenre has its own view, with its origins and what it led to.

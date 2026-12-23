@@ -1,0 +1,106 @@
+# Movements of classical music (/classical/timeline/): “## Name | id | period | start-end | description”, then their notable
+# composers, separated by commas (four at most; names of 00_composers.txt, each one once in the whole file). No end: still going on.
+# A movement that matches a repertoire (seeds) has its name. “+”: other composers, on the page of the movement only (/classical/movement/<id>/).
+# Usual dates, rounded: the movements overlap. Translations: data/classical/i18n/<language>.json, “movements”.
+
+## Plain-chant & Hildegarde | sacred-monophony | medieval | 800-1200 | Une seule ligne mélodique, sans accompagnement, pour la prière des monastères.
+Kassia, Hildegard von Bingen
+## Troubadours, trouvères & Minnesang | troubadours | medieval | 1100-1300 | L'amour courtois chanté dans la langue de tous les jours, de l'Occitanie à l'Allemagne.
+Bernart de Ventadorn, Comtessa de Dia, Walther von der Vogelweide
++ Raimbaut de Vaqueiras, Alfonso X, Adam de la Halle
+## Polyphonie médiévale | notre-dame-ars-nova | medieval | 1160-1380 | À Paris, les premières grandes musiques à plusieurs voix, puis une notation plus précise qui libère le rythme.
+Léonin, Pérotin, Guillaume de Machaut
+
+## Polyphonie franco-flamande | franco-flemish-school | renaissance | 1420-1600 | Des voix égales qui s'imitent et s'entrelacent : le style du Nord conquiert toute l'Europe.
+Guillaume Dufay, Johannes Ockeghem, Josquin des Prez
++ Gilles Binchois, Jacob Obrecht, Orlande de Lassus
+## Chanson & madrigal | chanson-madrigal | renaissance | 1520-1620 | La musique suit le poème mot à mot, des oiseaux de Janequin aux audaces de Gesualdo.
+Clément Janequin, Luca Marenzio, Carlo Gesualdo
++ Jacques Arcadelt, Cipriano de Rore, Luzzasco Luzzaschi
+## Polyphonie anglaise | english-polyphony | renaissance | 1520-1625 | Des Tudors à Shakespeare : grandes œuvres chorales, clavier et chansons au luth.
+Thomas Tallis, William Byrd, John Dowland
++ John Taverner, John Sheppard, John Danyel, Thomas Campion, Tobias Hume
+## Polyphonie romaine & ibérique | roman-school | renaissance | 1540-1650 | La polyphonie sacrée de la Réforme catholique : clarté du texte et ferveur.
+Giovanni Pierluigi da Palestrina, Tomás Luis de Victoria, Gregorio Allegri
++ Cristóbal de Morales, Francisco Guerrero, Manuel Cardoso
+
+## Naissance de l'opéra & Venise | birth-of-opera | baroque | 1600-1670 | En Italie, une voix seule sur une basse : la musique devient théâtre.
+Claudio Monteverdi, Francesca Caccini, Barbara Strozzi
++ Francesco Cavalli, Giovanni Gabrieli, Stefano Landi, Giacomo Carissimi
+## Baroque allemand | german-baroque | baroque | 1620-1750 | Orgue, cantates et contrepoint : de Schütz à Bach, l'art protestant du Nord.
+Heinrich Schütz, Dieterich Buxtehude, Johann Sebastian Bach
++ Georg Philipp Telemann, Jan Pieterszoon Sweelinck, Johann Jakob Froberger, Heinrich Ignaz Franz Biber, Johann Paul von Westhoff, Johann David Heinichen
+## Baroque français | french-baroque | baroque | 1650-1760 | Danses, ornements et tragédies en musique, à la cour de Versailles puis à Paris.
+Jean-Baptiste Lully, Élisabeth Jacquet de La Guerre, Jean-Philippe Rameau
++ Marc-Antoine Charpentier, Marin Marais, François Couperin, Michel Lambert, Louis Couperin, Jean-Henri d'Anglebert, Monsieur de Sainte-Colombe, Jean-Féry Rebel, Antoine Forqueray, Nicolas de Grigny, Louis-Nicolas Clérambault, Jean-Marie Leclair, Pancrace Royer
+## Baroque anglais | english-baroque | baroque | 1660-1760 | De la Restauration aux oratorios de Haendel : le théâtre et le chœur.
+Henry Purcell, George Frideric Handel
++ John Blow, John Eccles, Charles Avison
+## Concerto & sonate italiens | italian-concerto | baroque | 1680-1760 | Le violon roi : solistes contre orchestre, virtuosité et mélodie.
+Arcangelo Corelli, Antonio Vivaldi, Domenico Scarlatti
++ Alessandro Scarlatti, Giuseppe Tartini, Isabella Leonarda, Giovanni Antonio Pandolfi Mealli, Alessandro Stradella, Tomaso Albinoni, Alessandro Marcello, Pietro Locatelli
+
+## Style galant & sensible | galant-style | classical | 1720-1780 | Après le contrepoint, des mélodies simples, de l'élégance et des sentiments changeants.
+Giovanni Battista Pergolesi, Carl Philipp Emanuel Bach, Joseph Bologne de Saint-George
++ Maddalena Laura Lombardini Sirmen, Leonardo Vinci, Nicola Porpora, Baldassare Galuppi, Carlos Seixas, Carl Friedrich Abel, Antonio Soler
+## Réforme de Gluck & opera buffa | enlightenment-opera | classical | 1760-1800 | L'opéra se simplifie et se moque des puissants : la réforme de Gluck et l'opera buffa.
+Christoph Willibald Gluck, Giovanni Paisiello, Domenico Cimarosa
++ André Grétry, Antonio Salieri, Jean-Jacques Rousseau, Vicente Martín y Soler, Luigi Cherubini, Étienne-Nicolas Méhul
+## Première école de Vienne | first-viennese-school | classical | 1760-1827 | La symphonie, la sonate et le quatuor trouvent leur forme.
+Joseph Haydn, Wolfgang Amadeus Mozart, Ludwig van Beethoven
++ Michael Haydn, Carl Ditters von Dittersdorf, Johann Baptist Vanhal
+## Premiers maîtres du piano | early-pianists | classical | 1780-1835 | Le piano remplace le clavecin, avec ses virtuoses et ses méthodes.
+Muzio Clementi, Hélène de Montgeroult, Johann Nepomuk Hummel
++ Jan Ladislav Dussek
+
+## Opéra italien, du bel canto au vérisme | italian-opera | romantic | 1810-1920 | La beauté de la voix d'abord, puis le drame, et enfin la rue, ses passions et sa misère.
+Gioachino Rossini, Vincenzo Bellini, Giuseppe Verdi, Giacomo Puccini
++ Gaetano Donizetti, Ruggero Leoncavallo, Pietro Mascagni, Umberto Giordano, Amilcare Ponchielli, Arrigo Boito
+## Lieder & piano romantiques | lieder-piano | romantic | 1815-1897 | Lieder, nocturnes et musique de chambre : l'intime, la nature et la nuit.
+Franz Schubert, Robert Schumann, Clara Schumann, Frédéric Chopin
++ Fanny Mendelssohn, Felix Mendelssohn, Johannes Brahms, John Field, Maria Szymanowska, Charles-Valentin Alkan, Louise Farrenc, Emilie Mayer
+## Écoles nationales | national-schools | romantic | 1836-1905 | De la Russie à la Bohême et à la Norvège : contes, danses et chants populaires entrent au concert.
+Modest Mussorgsky, Pyotr Ilyich Tchaikovsky, Antonín Dvořák, Edvard Grieg
++ Mikhail Glinka, Alexander Borodin, Mily Balakirev, Nikolai Rimsky-Korsakov, Bedřich Smetana, Leoš Janáček, Carl Nielsen, Jean Sibelius, Franz Berwald, Johan Svendsen, Alexander Glazunov, Vasily Kalinnikov
+## De Wagner au romantisme tardif | late-romanticism | romantic | 1850-1910 | Poème symphonique, drame musical, puis orchestres géants : l'harmonie poussée à la limite.
+Franz Liszt, Richard Wagner, Gustav Mahler, Richard Strauss
++ Hector Berlioz, Anton Bruckner, Alexander Scriabin, Sergei Rachmaninov, Max Bruch, Hugo Wolf, Hans Pfitzner, Leopold Godowsky, Franz Schreker, Alma Mahler, Nikolai Medtner, Dora Pejačević, Erich Wolfgang Korngold
+## Opéra & mélodie en France | french-opera-song | romantic | 1850-1890 | Passions sur les scènes parisiennes, puis renouveau de la mélodie et de la musique de chambre.
+Georges Bizet, Camille Saint-Saëns, Gabriel Fauré, Cécile Chaminade
++ Charles Gounod, Jacques Offenbach, Jules Massenet, César Franck, Augusta Holmès, Ernest Chausson, Adolphe Adam, Pauline Viardot, Édouard Lalo, Léo Delibes, Emmanuel Chabrier, Henri Duparc, Vincent d'Indy, Reynaldo Hahn
+
+## Renouveau britannique | british-revival | modern | 1880-1976 | Après deux siècles de discrétion, l'Angleterre retrouve une voix, du folklore à l'opéra.
+Edward Elgar, Ethel Smyth, Benjamin Britten
++ Ralph Vaughan Williams, William Walton, Samuel Coleridge-Taylor
+## Impressionnisme | impressionism | modern | 1890-1930 | Timbres, reflets et gammes nouvelles : suggérer plutôt que raconter.
+Claude Debussy, Maurice Ravel, Lili Boulanger
++ Paul Dukas, Déodat de Séverac, Ottorino Respighi
+## Seconde école de Vienne | second-viennese-school | modern | 1903-1950 | La fin de la tonalité, puis la musique à douze sons.
+Arnold Schoenberg, Anton Webern, Alban Berg
+## Folklores réinventés | folk-modernism | modern | 1905-1960 | Les musiques paysannes et populaires nourrissent une écriture neuve, de la Hongrie au Brésil.
+Manuel de Falla, Béla Bartók, Heitor Villa-Lobos
++ Karol Szymanowski, Zoltán Kodály, Alberto Ginastera, George Enescu, Joaquín Turina, Manuel Ponce, Agustín Barrios, Carlos Chávez, Silvestre Revueltas, Joaquín Rodrigo
+## Modernité américaine | american-modernism | modern | 1910-1950 | Hymnes, jazz, spirituals et dissonances : les États-Unis cherchent leur son.
+Charles Ives, Florence Price, George Gershwin
++ Aaron Copland, Ruth Crawford Seeger, William Grant Still, Samuel Barber, Leonard Bernstein
+## Néoclassicisme | neoclassicism | modern | 1920-1950 | Retour ironique aux formes anciennes : clarté, rythme et sécheresse.
+Igor Stravinsky, Sergei Prokofiev, Germaine Tailleferre
++ Erik Satie, Darius Milhaud, Paul Hindemith, Frank Martin, Carl Orff, Grażyna Bacewicz
+## Musique soviétique | soviet-music | modern | 1930-1990 | Composer sous la censure : élan public et douleur cachée.
+Aram Khachaturian, Dmitri Shostakovich, Galina Ustvolskaya
++ Mieczysław Weinberg, Nikolai Myaskovsky, Sofia Gubaidulina
+
+## Sérialisme & Darmstadt | serialism | contemporary | 1950-1970 | Hauteurs, durées et intensités organisées en séries : tout reprendre à zéro après la guerre.
+Olivier Messiaen, Pierre Boulez, Karlheinz Stockhausen
++ Luigi Nono
+## École de New York | new-york-school | contemporary | 1950-1987 | Hasard, silence et sons à peine posés.
+John Cage, Morton Feldman
+## Masses & textures sonores | sound-mass-spectral | contemporary | 1954- | Des nuages de sons plutôt que des mélodies, puis une musique tirée de l'intérieur du son.
+Iannis Xenakis, György Ligeti, Krzysztof Penderecki, Kaija Saariaho
++ Giacinto Scelsi, Witold Lutosławski, George Crumb
+## Minimalisme | minimal-music | contemporary | 1964- | Répétition, pulsation et lente transformation, de la Californie et New York au dépouillement sacré de l'est de l'Europe.
+Steve Reich, Philip Glass, Meredith Monk, Arvo Pärt
++ Terry Riley, Julius Eastman, John Adams, Henryk Górecki, Simeon ten Holt, Frederic Rzewski, Louis Andriessen
+## Création du XXIᵉ siècle | twenty-first-century | contemporary | 2000- | Plus d'école dominante : chacun invente son mélange.
+Unsuk Chin, Anna Thorvaldsdottir, Caroline Shaw
++ Fazıl Say

@@ -571,5 +571,139 @@
   "Le jeune collaborateur de Mozart termine la partition. C'est la version la plus jouée.": "Mozart's young collaborator completes the score. This is the version played most often.",
   "Reprend Süssmayr en corrigeant l'orchestration.": "Takes up Süssmayr's version and corrects the orchestration.",
   "Garde la structure de Süssmayr et ajoute une fugue « Amen » tirée d'une esquisse.": "Keeps Süssmayr's structure and adds an “Amen” fugue based on a sketch."
+ },
+ "movements": {
+  "sacred-monophony": [
+   "Plainchant & Hildegard",
+   "A single melodic line, unaccompanied, for prayer in the monasteries."
+  ],
+  "troubadours": [
+   "Troubadours, trouvères & Minnesang",
+   "Courtly love sung in everyday language, from Occitania to Germany."
+  ],
+  "notre-dame-ars-nova": [
+   "Medieval polyphony",
+   "In Paris, the first great music in several parts, then more precise notation that frees rhythm."
+  ],
+  "franco-flemish-school": [
+   "Franco-Flemish polyphony",
+   "Equal voices that imitate each other and intertwine: the northern style conquers all of Europe."
+  ],
+  "chanson-madrigal": [
+   "Chanson & madrigal",
+   "Music follows the poem word by word, from Janequin’s birds to Gesualdo’s boldness."
+  ],
+  "english-polyphony": [
+   "English polyphony",
+   "From the Tudors to Shakespeare: great choral works, keyboard pieces and lute songs."
+  ],
+  "roman-school": [
+   "Roman & Iberian polyphony",
+   "The sacred polyphony of the Catholic Reformation: clear words and fervour."
+  ],
+  "birth-of-opera": [
+   "Birth of opera & Venice",
+   "In Italy, a solo voice over a bass line: music becomes theatre."
+  ],
+  "german-baroque": [
+   "German Baroque",
+   "Organ, cantatas and counterpoint: from Schütz to Bach, the Protestant art of the North."
+  ],
+  "french-baroque": [
+   "French Baroque",
+   "Dances, ornaments and sung tragedies, at the court of Versailles and then in Paris."
+  ],
+  "english-baroque": [
+   "English Baroque",
+   "From the Restoration to Handel’s oratorios: theatre and chorus."
+  ],
+  "italian-concerto": [
+   "Italian concerto & sonata",
+   "The violin is king: soloists against orchestra, virtuosity and melody."
+  ],
+  "galant-style": [
+   "Galant & sensitive styles",
+   "After counterpoint, simple melodies, elegance and shifting feelings."
+  ],
+  "enlightenment-opera": [
+   "Gluck's reform & opera buffa",
+   "Opera grows simpler and mocks the powerful: Gluck’s reform and opera buffa."
+  ],
+  "first-viennese-school": [
+   "First Viennese School",
+   "The symphony, the sonata and the quartet find their form."
+  ],
+  "early-pianists": [
+   "First masters of the piano",
+   "The piano replaces the harpsichord, with its virtuosos and its methods."
+  ],
+  "italian-opera": [
+   "Italian opera, from bel canto to verismo",
+   "The beauty of the voice first, then drama, and finally the street, its passions and its poverty."
+  ],
+  "lieder-piano": [
+   "Romantic lieder & piano",
+   "Lieder, nocturnes and chamber music: intimacy, nature and night."
+  ],
+  "national-schools": [
+   "National schools",
+   "From Russia to Bohemia and Norway: tales, dances and folk songs enter the concert hall."
+  ],
+  "late-romanticism": [
+   "From Wagner to late Romanticism",
+   "Symphonic poem, music drama, then giant orchestras: harmony pushed to the limit."
+  ],
+  "french-opera-song": [
+   "Opera & song in France",
+   "Passion on the Paris stages, then a revival of song and chamber music."
+  ],
+  "british-revival": [
+   "British revival",
+   "After two quiet centuries, England finds a voice again, from folk song to opera."
+  ],
+  "impressionism": [
+   "Impressionism",
+   "Timbres, reflections and new scales: suggesting rather than telling."
+  ],
+  "second-viennese-school": [
+   "Second Viennese School",
+   "The end of tonality, then twelve-tone music."
+  ],
+  "folk-modernism": [
+   "Folk music reinvented",
+   "Peasant and popular music feeds a new way of writing, from Hungary to Brazil."
+  ],
+  "american-modernism": [
+   "American modernism",
+   "Hymns, jazz, spirituals and dissonance: the United States looks for its sound."
+  ],
+  "neoclassicism": [
+   "Neoclassicism",
+   "An ironic return to old forms: clarity, rhythm and dryness."
+  ],
+  "soviet-music": [
+   "Soviet music",
+   "Composing under censorship: public fervour and hidden pain."
+  ],
+  "serialism": [
+   "Serialism & Darmstadt",
+   "Pitches, durations and dynamics organised in series: starting from scratch after the war."
+  ],
+  "new-york-school": [
+   "New York School",
+   "Chance, silence and barely placed sounds."
+  ],
+  "sound-mass-spectral": [
+   "Sound masses & textures",
+   "Clouds of sound rather than melodies, then music drawn from the inside of sound."
+  ],
+  "minimal-music": [
+   "Minimalism",
+   "Repetition, pulse and slow transformation, from California and New York to the sacred simplicity of eastern Europe."
+  ],
+  "twenty-first-century": [
+   "21st-century creation",
+   "No dominant school any more: each composer invents a mix of their own."
+  ]
  }
 }

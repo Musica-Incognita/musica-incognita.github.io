@@ -68,7 +68,7 @@ ROBUST_ROUTES = ["/?subgenre=unknown", "/?comp=q&country=ZZ&ranked=x", "/ranking
 # classical site, served under /classical/
 CLASSICAL_ROUTES = ["/classical/?lang=fr", "/classical/family/opera/?lang=en", "/classical/repertoire/romantic-piano-trio/?lang=fr",
                     "/classical/work/wolfgang-amadeus-mozart-requiem-in-d-minor/?lang=fr", "/classical/composer/clara-schumann/?lang=en",
-                    "/classical/composers/?lang=fr", "/classical/?lang=fr&country=FR", "/classical/about/?lang=en", "/classical/api/?lang=fr"]
+                    "/classical/composers/?lang=fr", "/classical/timeline/?lang=en", "/classical/movement/minimal-music/?lang=fr", "/classical/?lang=fr&country=FR", "/classical/about/?lang=en", "/classical/api/?lang=fr"]
 CLASSICAL_ROBUST = [f"/classical/?era={XSS}&country={XSS}", "/classical/work/constructor/", "/classical/constructor/foo/", "/classical/unknown/"]
 CLASSICAL_SHOTS = [(size, flags, r) for size, flags in (("1400,1000", ""), ("1400,1000", "--force-dark-mode"), ("400,1000", ""))
                    for r in (CLASSICAL_ROUTES[0], CLASSICAL_ROUTES[2], CLASSICAL_ROUTES[3], CLASSICAL_ROUTES[5])]
@@ -337,8 +337,8 @@ def file_checks(site):
         ids = lambda d, **kinds: {f"{k}/{x['id']}" for k, name in kinds.items() for x in d[name]}
         want = {"", "ranking", "about", "map", "graph", "api"} | ids(d, family="families", subgenre="subgenres", artist="artists")
         want |= {f"graph/{x['id']}" for x in d["families"] + d["subgenres"]}
-        want |= {f"classical/{w}".strip("/") for w in {"", "composers", "about", "map", "api"} | ids(
-            cd, family="families", repertoire="repertoires", work="works", composer="composers", performer="performers")}
+        want |= {f"classical/{w}".strip("/") for w in {"", "composers", "timeline", "about", "map", "api"} | ids(
+            cd, family="families", repertoire="repertoires", work="works", composer="composers", performer="performers", movement="movements")}
         bad = [f"/{w}/ missing" for w in sorted(want) if not (site / w / "index.html").exists()]
         for w in sorted(want):
             f = site / w / "index.html"

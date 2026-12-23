@@ -4,7 +4,7 @@ import unittest
 
 import test_classical
 
-PAGES = ("/", "/family/song/", "/family/keyboard/", "/repertoire/romantic-piano-trio/", test_classical.REQ, "/composer/clara-schumann/", "/composers/", "/map/?country=BE", "/about/", "/api/", "/?country=BE", "/introuvable/")
+PAGES = ("/", "/family/song/", "/family/keyboard/", "/repertoire/romantic-piano-trio/", test_classical.REQ, "/composer/clara-schumann/", "/composers/", "/timeline/", "/movement/minimal-music/", "/map/?country=BE", "/about/", "/api/", "/?country=BE", "/introuvable/")
 TOOLS = """
   const canvas = document.createElement('canvas').getContext('2d', { willReadFrequently: true });
   const rgba = s => { canvas.clearRect(0, 0, 1, 1); canvas.fillStyle = s; canvas.fillRect(0, 0, 1, 1); const d = canvas.getImageData(0, 0, 1, 1).data; return [d[0], d[1], d[2], d[3] / 255]; };
@@ -52,6 +52,14 @@ class Contrast(test_classical.Base):
             for body, default in MEASURES:
                 with self.subTest(page=where, default=default):
                     self.assertEqual(self.measure(p, body), [])
+
+    def test_timeline_tiles(self):  # drawn in an SVG, which the other measures leave out
+        for where, p in self.pages(("/timeline/",), (1400,)):
+            with self.subTest(page=where):
+                self.assertEqual(self.measure(p, """return [...document.querySelectorAll('.tl-m :is(h3 a, h3 small, p, .pill, .pill small)')]
+                  .map(e => { const f = backdrop(e); return [label(e), +ratio(over(rgba(getComputedStyle(e).color), f), f).toFixed(2)]; }).filter(x => x[1] < 4.5).slice(0, 8);"""), [])
+                p.locator(".tl-m .pill").first.hover()
+                self.assertGreater(self.measure(p, "const e = document.querySelector('.tl-m .pill:hover small'), f = backdrop(e); return ratio(rgba(getComputedStyle(e).color), f);"), 4.5)
 
     def test_hover(self):
         for where, p in self.pages(("/family/song/", test_classical.REQ), (1400,)):
