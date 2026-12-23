@@ -516,7 +516,7 @@ function render() {
   if (h === '#/map') mountMap();
   fillSelects(); tree(); saveUrl(); fixLinks($('#main')); fixLinks($('#tree'));
   // current page: announced to screen readers, not highlighted on the screen
-  for (const [b, on] of [isClassical ? ['#people', h === '#/composers'] : ['#rank', h === '#/ranking'], ['#mapbtn', h === '#/map']]) if (on) $(b).setAttribute('aria-current', 'page'); else $(b).removeAttribute('aria-current');
+  for (const [b, on] of [isClassical ? ['#people', h === '#/composers'] : ['#rank', h === '#/ranking'], ['#mapbtn', h === '#/map'], ...(isClassical ? [] : [['#graphbtn', /^#\/graph\b/.test(h)]])]) if (on) $(b).setAttribute('aria-current', 'page'); else $(b).removeAttribute('aria-current');
   // labels of the columns, shown before each cell when the tables turn into cards (mobile)
   $$('#main table.wt').forEach(t => { if (t.rows[1]?.cells[0]?.dataset.l !== undefined) return; const hd = [...t.rows[0].cells].map(c => c.textContent);
     [...t.rows].slice(1).forEach(r => [...r.cells].forEach((c, i) => c.dataset.l = hd[i] || '')); });

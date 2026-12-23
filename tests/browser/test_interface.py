@@ -398,29 +398,29 @@ class Interface(PageTest):
         self.assertEqual({round(x["x"]) for x in l if x["y"] != l[0]["y"]} & {round(l[0]["x"])}, {round(l[0]["x"])})
 
     def test_header_buttons(self):
-        # desktop: the three buttons all have their text or none; mobile: logo and search, then five pills of the same width, 8 px apart
+        # desktop: the four buttons all have their text or none; mobile: logo and search, then six pills of the same width, 8 px apart (4 on a very small screen)
         p = self.page
         for lang in ("en", "es", "fr"):
             for w in (1600, 1251, 1250, 1100, 1001):
                 with self.subTest(lang=lang, width=w):
                     p.set_viewport_size({"width": w, "height": 800})
                     self.open(f"/?lang={lang}")
-                    texts = self.js("['#rnd', '#rank', '#mapbtn'].map(s => [...document.querySelectorAll(s + ' span:not(.star)')].some(e => e.offsetWidth > 0))")
-                    self.assertEqual(texts, [w > 1250] * 3)
+                    texts = self.js("['#rnd', '#rank', '#mapbtn', '#graphbtn'].map(s => [...document.querySelectorAll(s + ' span:not(.star)')].some(e => e.offsetWidth > 0))")
+                    self.assertEqual(texts, [w > 1250] * 4)
                     self.assertEqual(self.js("[document.documentElement.scrollWidth - innerWidth, new Set([...document.querySelectorAll('header>:is(.btn,.searchwrap)')].filter(e => e.offsetWidth).map(e => Math.round(e.getBoundingClientRect().top))).size]"), [0, 1])
             for w in (1000, 820, 390, 360, 320):
                 with self.subTest(lang=lang, width=w):
                     p.set_viewport_size({"width": w, "height": 800})
                     self.open(f"/?lang={lang}")
                     b, r, logo, overflow = self.js("""(() => { const r = e => { const x = document.querySelector(e).getBoundingClientRect(); return [x.left, x.right, x.top, x.bottom, x.width, x.height]; };
-                      return [['#menu', '#rnd', '#rank', '#mapbtn', '#settings'].map(r), r('#q'), r('#brand'), document.documentElement.scrollWidth - innerWidth]; })()""")
+                      return [['#menu', '#rnd', '#rank', '#mapbtn', '#graphbtn', '#settings'].map(r), r('#q'), r('#brand'), document.documentElement.scrollWidth - innerWidth]; })()""")
                     self.assertEqual(overflow, 0)
                     self.assertEqual({(round(x[2]), round(x[5])) for x in b}, {(round(b[0][2]), 44)})
                     self.assertAlmostEqual(min(x[4] for x in b), max(x[4] for x in b), delta=.1)
                     self.assertGreaterEqual(b[0][4], 44)
                     gaps = [y[0] - x[1] for x, y in zip(b, b[1:])]
                     for e in gaps:
-                        self.assertAlmostEqual(e, 8, delta=.1)
+                        self.assertAlmostEqual(e, 4 if w <= 360 else 8, delta=.1)
                     self.assertEqual([round(b[0][0]), round(b[-1][1])], [12, w - 12])
                     # same space above the search, between the two rows and below the pills
                     bottom = self.js("document.querySelector('header').getBoundingClientRect().bottom")

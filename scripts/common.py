@@ -54,7 +54,7 @@ def style(is_classical):
 def script(is_classical):
     """Code of one of the two sites: shared application (src/app.js), pages of the site, then start-up."""
     read = lambda name: (SRC / name).read_text(encoding="utf-8")
-    return read("app.js") + "\n" + read("classical.js" if is_classical else "main.js") + "\nstart();\n"
+    return read("app.js") + "\n" + (read("classical.js") if is_classical else read("main.js") + "\n" + read("graph.js")) + "\nstart();\n"
 
 
 def world_url():

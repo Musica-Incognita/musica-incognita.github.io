@@ -541,6 +541,37 @@ class CompactDatabase(unittest.TestCase):
 
 
 @unittest.skipUnless((ROOT / "data" / "db.json").exists(), "data/db.json missing: run build.py")
+class Lineage(unittest.TestCase):
+    """read_lineage(): genealogy of the subgenres (data/lineage.txt)."""
+
+    def read(self, text, warn=lambda m: None):
+        return build.read_lineage(text, [{"id": x} for x in ("blues-rock", "hard-rock", "doom")], [{"id": "rock"}, {"id": "metal"}], warn)
+
+    def test_parents_in_order_and_starting_points(self):
+        got = self.read("# note\nblues-rock <\nhard-rock < blues-rock\ndoom < hard-rock, blues-rock\nrock <\nmetal < rock\n")
+        self.assertEqual(got, {"blues-rock": [], "hard-rock": ["blues-rock"], "doom": ["hard-rock", "blues-rock"], "rock": [], "metal": ["rock"]})
+
+    def test_mistakes_stop_the_build(self):
+        for text in ("doom < unknown", "unknown < doom", "doom", "doom <\ndoom <", "doom < hard-rock, hard-rock", "doom < metal", "metal < doom",
+                     "doom < doom", "doom < hard-rock\nhard-rock < blues-rock\nblues-rock < doom"):
+            with self.subTest(text=text), self.assertRaises(SystemExit):
+                self.read(text)
+
+    def test_traditional_music(self):
+        text, subs, fams, seen = "*fado <\nindie < fado\neurope < europe:trad\neurope:trad <\n", [{"id": "fado", "family": "europe"}, {"id": "indie", "family": "europe"}], [{"id": "europe"}], []
+        self.assertEqual(build.read_traditions(text, subs), {"europe": {"fado"}})
+        self.assertEqual(build.read_lineage(text, subs, fams, seen.append), {"fado": [], "indie": ["fado"], "europe": ["europe:trad"], "europe:trad": []})
+        build.read_lineage("*fado <\nindie <\neurope <", subs, fams, seen.append)
+        self.assertEqual(seen, ["missing from data/lineage.txt: europe:trad"])
+        with self.assertRaises(SystemExit):  # second box without a traditional subgenre
+            build.read_lineage(text.replace("*", ""), subs, fams, seen.append)
+
+    def test_missing_line_reported(self):
+        seen = []
+        self.read("doom <\nhard-rock <\nrock <\nmetal <", seen.append)
+        self.assertEqual(seen, ["missing from data/lineage.txt: blues-rock"])
+
+
 class Pages(unittest.TestCase):
     """Preview descriptions of the pages (pages()): they follow the database instead of hard-coded figures or languages."""
 

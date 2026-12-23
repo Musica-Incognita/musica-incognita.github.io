@@ -51,7 +51,7 @@ ALLOWED_PROPS = {"grid-area", "unicode-range"}
 
 DOM_ROUTES = ["/?lang=fr", "/family/rock/?lang=en", "/subgenre/british-invasion/?lang=fr", "/artist/the-beatles/?lang=fr",
               "/ranking/?lang=en", "/?lang=fr&country=FR&decade=1970", "/artist/goldie/?lang=fr&subgenre=jungle",
-              "/about/?lang=en", "/api/?lang=fr"]
+              "/about/?lang=en", "/api/?lang=fr", "/graph/?lang=en", "/graph/metal/?lang=fr", "/graph/death-metal/?lang=fr"]
 SHOTS = [("1400,1000", "", "/artist/the-beatles/?lang=fr"), ("1400,1000", "", "/?lang=fr"),
          ("1400,1000", "--force-dark-mode", "/?lang=fr"), ("1400,1000", "--force-dark-mode", "/subgenre/british-invasion/?lang=fr"),
          ("1400,1000", "", "/ranking/?lang=fr"), ("1400,1000", "", "/family/rock/?lang=fr&country=FR"),
@@ -63,7 +63,7 @@ SHOTS = [("1400,1000", "", "/artist/the-beatles/?lang=fr"), ("1400,1000", "", "/
 XSS = "<img src=x onerror=document.title='XSS'>"
 ROBUST_ROUTES = ["/?subgenre=unknown", "/?comp=q&country=ZZ&ranked=x", "/ranking/?decade=1975,abc", f"/?decade={XSS}",
                  f"/?country={XSS}&subgenre={XSS}", "/artist/unknown/", "/subgenre/unknown/", "/family/unknown/", "/artist/%E0/", "/unknown/",
-                 "/?lang=en&subgenre=jungle&decade=1990&comp=f,fx", "/#/a/the-beatles", "/artist/constructor/", "/family/__proto__/",
+                 "/?lang=en&subgenre=jungle&decade=1990&comp=f,fx", "/#/a/the-beatles", "/artist/constructor/", "/family/__proto__/", "/graph/unknown/",
                  "/?subgenre=constructor&country=toString"]
 # classical site, served under /classical/
 CLASSICAL_ROUTES = ["/classical/?lang=fr", "/classical/family/opera/?lang=en", "/classical/repertoire/romantic-piano-trio/?lang=fr",
@@ -90,7 +90,7 @@ def site_dir(base):
 
 def static_checks():
     s = (ROOT / "src" / "style.css").read_text(encoding="utf-8")
-    js = "".join((ROOT / "src" / f).read_text(encoding="utf-8") for f in ("app.js", "main.js", "classical.js"))
+    js = "".join((ROOT / "src" / f).read_text(encoding="utf-8") for f in ("app.js", "main.js", "graph.js", "classical.js"))
     pages = (ROOT / "src" / "index.html").read_text(encoding="utf-8")
     i = s.index(":root{")
     root = s[i:s.index("}", i)]
@@ -335,7 +335,8 @@ def file_checks(site):
     if site != ROOT and db.exists():  # pages by address (since the reorganisation into _site/)
         d, cd = (json.loads(f.read_text(encoding="utf-8")) for f in (db, ROOT / "data" / "classical" / "db.json"))
         ids = lambda d, **kinds: {f"{k}/{x['id']}" for k, name in kinds.items() for x in d[name]}
-        want = {"", "ranking", "about", "map", "api"} | ids(d, family="families", subgenre="subgenres", artist="artists")
+        want = {"", "ranking", "about", "map", "graph", "api"} | ids(d, family="families", subgenre="subgenres", artist="artists")
+        want |= {f"graph/{x['id']}" for x in d["families"] + d["subgenres"]}
         want |= {f"classical/{w}".strip("/") for w in {"", "composers", "about", "map", "api"} | ids(
             cd, family="families", repertoire="repertoires", work="works", composer="composers", performer="performers")}
         bad = [f"/{w}/ missing" for w in sorted(want) if not (site / w / "index.html").exists()]

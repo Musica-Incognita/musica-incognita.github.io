@@ -485,6 +485,53 @@ def major_entries(entries, artists, resolve, find):
 SUB_LIMIT = 30  # 29 artists at most per subgenre (rule since 3.4.0, checked by check.py): a ceiling, the right size is 10 to 15
 
 
+LINEAGE = ROOT / "data" / "lineage.txt"
+
+
+def read_lineage(text, subgenres, families, warn=print):
+    """Genealogy of the subgenres, and of the families (/graph/): {id: [parents, the main one first]}, lines “child < parent, parent”.
+    An unknown or repeated id, a link between a family and a subgenre or a loop stops the build; a missing line is reported.
+    “*id”: traditional music (see read_traditions()); a family with such subgenres has a second box, “family:trad”."""
+    ids, fams, out = {s["id"] for s in subgenres}, {f["id"] for f in families}, {}
+    if ids & fams:  # /graph/<id>/ serves both
+        sys.exit(f"✗ same id for a family and a subgenre: {', '.join(sorted(ids & fams))}")
+    fams |= {f + ":trad" for f in read_traditions(text, subgenres)}
+    for ln, raw in enumerate(text.splitlines(), 1):
+        line = raw.strip()
+        if not line or line.startswith("#"):
+            continue
+        child, sep, rest = line.partition("<")
+        child, parents = child.strip().removeprefix("*"), [x.strip() for x in rest.split(",") if x.strip()]
+        bad = [x for x in [child, *parents] if x not in (fams if child in fams else ids)]
+        if not sep or bad or child in out or len(set(parents)) < len(parents):
+            sys.exit(f"✗ lineage.txt:{ln} unknown or repeated id, or missing “<”: {line}")
+        out[child] = parents
+    done = set()
+    def climb(x, path):
+        if x in path:
+            sys.exit(f"✗ lineage.txt: loop {' < '.join([*path[path.index(x):], x])}")
+        if x not in done:
+            for p in out.get(x, []):
+                climb(p, [*path, x])
+            done.add(x)
+    for x in out:
+        climb(x, [])
+    for x in [*families, *subgenres]:
+        if x["id"] not in out: warn(f"missing from data/lineage.txt: {x['id']}")
+    for x in sorted(fams - set(out)):
+        if x.endswith(":trad"): warn(f"missing from data/lineage.txt: {x}")
+    return out
+
+
+def read_traditions(text, subgenres):
+    """Traditional subgenres of data/lineage.txt (“*id < …”), by family: {family: {ids}}."""
+    marked, out = set(re.findall(r"(?m)^\s*\*([\w-]+)\s*<", text)), {}
+    for s in subgenres:
+        if s["id"] in marked:
+            out.setdefault(s["family"], set()).add(s["id"])
+    return out
+
+
 def crowded(subgenres):
     """Subgenres that are too big (SUB_LIMIT artists or more): to be reduced to the major artists, or split."""
     return [f"{s['name']} ({len(s['artists'])})" for s in subgenres if len(s["artists"]) >= SUB_LIMIT]
@@ -845,6 +892,10 @@ def pages(db):
     out.append(dict(route="#/map", title="World map", img=image(),
                     desc=f"A world map of the {len(db['countries'])} countries of Musica Incognita: click a country to "
                          f"list its artists, click it again to remove it."))
+    out.append(dict(route="#/graph", title="Genre genealogy", img=image(),
+                    desc=f"Which style comes from which: the family tree of {st['subgenres']} subgenres, from the blues to extreme metal."))
+    for i, name, f in [(f["id"], fam(f["id"]), f["id"]) for f in db["families"]] + [(i, sub(i), s["family"]) for i, s in S.items()]:
+        out.append(dict(route=f"#/graph/{i}", title=f"{name} - Graph", img=image(f), desc=f"{name}: the styles it comes from, and those it led to."))
     out.append(dict(route="#/api", title="API", img=image(),
                     desc=f"Read-only JSON API of Musica Incognita: {st['subgenres']} subgenres and {st['artists']:,} "
                          f"artists with their albums and rankings, as static files."))
@@ -992,7 +1043,7 @@ def compact(db):
         d["subs"] = [sidx[x] for x in a["subs"]]
         d["sim"] = [idx[b] if why == "s" else [idx[b], why] for b, why in a["sim"]]
         artists.append(row(d, ART_KEYS))
-    subgenres = [dict(s, artists=[idx[x] for x in s["artists"]]) for s in db["subgenres"]]
+    subgenres = [dict(s, artists=[idx[x] for x in s["artists"]], **{"from": [sidx[x] for x in s.get("from", [])]}) for s in db["subgenres"]]
     albums = []
     for i, g in enumerate(db["charts"]["albums"]):
         a = db["artists"][idx[g["a"]]]
@@ -1074,6 +1125,14 @@ def main():
     version, commit = site_version()
     warn = warnings.append
     families, subgenres, artists, byname = parse_seeds(warn)
+    text = LINEAGE.read_text(encoding="utf-8")
+    lineage, trad = read_lineage(text, subgenres, families, warn), read_traditions(text, subgenres)
+    for x in [*families, *subgenres]:
+        x["from"] = lineage.get(x["id"], [])
+    for x in families:  # parents of its second box in the graph, traditional music
+        if x["id"] in trad: x["trad"] = lineage.get(x["id"] + ":trad", [])
+    for x in subgenres:
+        if x["id"] in trad.get(x["family"], ()): x["trad"] = True
     mb = load_json(CACHE / "musicbrainz.json", {})
     disc = load_json(CACHE / "raw" / "mb_disc.json", {})  # number of studio albums by MBID (enrich.py mbdisc)
     ov = load_json(OVERRIDES, {})

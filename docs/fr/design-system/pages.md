@@ -136,6 +136,18 @@ Capture : [web-ranking.png](../../design-system/screenshots/web-ranking.png), [m
    data-fit`, recalculé quand la largeur change). Avec des pays : pour chacun, ses artistes en pastilles sur trois
    rangées puis « Afficher les N autres » (`data-rows="3"`).
 
+## Généalogie `#/graph` (`/graph/`), essai de la 4.1
+Site principal seulement ; code dans `src/graph.js`, liens dans `data/lineage.txt`. Accès : bouton « Graphe » de l'en-tête, ligne des chiffres dans le bandeau d'une famille, « Informations générales » d'un sous-genre (pas la place pour un sixième lien dans le pied de page mobile).
+1. Bandeau `.ph`, puis `.gr-bar` : champ de recherche (`#graphFind`, familles et sous-genres seulement ; vide, la liste des familles) et, sur une famille ou un sous-genre, bouton vers sa page.
+2. `/graph/` : les familles et leurs influences les plus fortes. Une région qui a des musiques traditionnelles a deux cases de même couleur, vers la même page : « Traditionnel » (`.gr-b.trad`, encadrée, tout en haut) et « Moderne », plus bas. Dans tous les arbres, une pointe de flèche au bout de chaque trait, côté enfant.
+   `/graph/<famille>/` : ses sous-genres (musiques traditionnelles encadrées, en haut) et ceux d'autres familles dont ils viennent directement.
+   `/graph/<sous-genre>/` : sous son propre titre, sa lignée principale sur une seule ligne (`.gr-line` : les ancêtres les plus anciens, « … » à partir du premier que l'arbre montre, puis les trois derniers ; « … » la déplie ; elle défile en largeur s'il le faut ; pas de ligne si l'arbre montre le point de départ), puis jusqu'à trois générations d'ancêtres au-dessus et deux de descendants
+   en dessous (12 descendants directs d'abord, « Afficher » au-delà).
+3. Dessin `.gr-frame` (SVG) : arbre généalogique de haut en bas, traits à angle droit, liens d'un même parent sur un tronc commun ; une génération plus large
+   que la page prend plusieurs rangées, recalculées quand la largeur change ; il ne défile en largeur que s'il le faut. Cases `.gr-b` à la couleur de leur famille (`--f-2`, le centre en `--fs`), trait épais
+   pour l'origine principale, trait fin pour une autre influence. Survol ou focus : les liens de la case ressortent. Un clic met la
+   case au centre ; un clic sur le centre ouvre le sous-genre. Les cases sans artiste qui passe les filtres sont estompées.
+
 ## À propos `#/about`
 1. Bandeau `.ph` : fil d'Ariane, « À propos » (sans sous-titre). Introduction `.lead.wide`
    sur toute la largeur.

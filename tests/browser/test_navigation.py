@@ -270,10 +270,10 @@ class Navigation(PageTest):
         self.assertTrue(self.same_page())
 
     def test_404_page_with_the_full_header(self):
-        # search, random artist, ranking, map and settings, as on the other pages
+        # search, random artist, ranking, map, graph and settings, as on the other pages
         p = self.page
         self.open("/a/the-beatles/")
-        for button in ("#brand", "#q", "#rnd", "#rank", "#mapbtn", "#settings"):
+        for button in ("#brand", "#q", "#rnd", "#rank", "#mapbtn", "#graphbtn", "#settings"):
             expect(p.locator("header " + button)).to_be_visible()
         self.choose_lang("en")
         expect(self.h2()).to_have_text("Page not found")

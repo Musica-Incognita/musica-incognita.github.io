@@ -90,7 +90,7 @@
   --shadow-pop:0 10px 30px color-mix(in srgb,var(--shade) 13%,transparent);--shadow-drawer:2px 0 24px color-mix(in srgb,var(--shade) 27%,transparent);
   --underline-offset:3px;--link-line:45%;--focus-offset:2px;
   /* opacities */
-  --o-dim:.4;--o-soft:.7;
+  --o-faint:.2;--o-dim:.4;--o-soft:.7;
   --ring:0 0 0 4px color-mix(in oklch,var(--fg) 8%,transparent);
   /* dimensions */
   /* scale of the component sizes (xs to xl): height of the controls, icons, boxes */
@@ -364,18 +364,18 @@ body:is(.nav,.set) #ov{display:block}
 #othersite,#othersite i{transition:background-color var(--dur),border-color var(--dur),color var(--dur)}
 #othersite:focus-visible{--solid:var(--to-solid);--on-solid:var(--to-on)}
 @media (hover:hover){#othersite:hover{--solid:var(--to-solid);--on-solid:var(--to-on)}}  /* colour of the site it leads to */
-#sugg a,.ms .dd label,.ms .dd .none{padding:var(--item-p,var(--s-2));border-radius:var(--r-sm);color:var(--fg);font-size:var(--t-ui)}
-#sugg a{display:block}
+#sugg a,.ms .dd :is(label,a,.none){padding:var(--item-p,var(--s-2));border-radius:var(--r-sm);color:var(--fg);font-size:var(--t-ui)}
+#sugg a,.ms .dd a{display:block}
 /* suggestions in three titled groups, separated by a rule: families (800), subgenres (600, <b>), artists (400) */
-#sugg [role=group]+[role=group]{margin-top:var(--s-1);padding-top:var(--s-1);border-top:var(--bw) solid var(--line)}
-#sugg .gt{padding:var(--s-2) var(--s-2) var(--s-1);color:var(--mut);font:var(--fw-medium) var(--t-xs)/var(--lh-snug) var(--txt)}
+:is(#sugg,.ms .dd) [role=group]+[role=group]{margin-top:var(--s-1);padding-top:var(--s-1);border-top:var(--bw) solid var(--line)}
+:is(#sugg,.ms .dd) .gt{padding:var(--s-2) var(--s-2) var(--s-1);color:var(--mut);font:var(--fw-medium) var(--t-xs)/var(--lh-snug) var(--txt)}
 #sugg .sg-family b{font-weight:var(--fw-black)}
 .ms .dd label{display:flex;gap:var(--s-2);align-items:center;margin:0;cursor:pointer}
 .ms .dd .none{color:var(--mut)}
 /*[classical]*/
 .ms .dd small{color:var(--mut);font-size:var(--t-xs);white-space:nowrap}  /* dates of an era */
 /*[/classical]*/
-#sugg a.on,#sugg a:hover,.ms .dd label:hover{background:var(--el);text-decoration:none}
+:is(#sugg,.ms .dd) a:is(.on,:hover),.ms .dd label:hover{background:var(--el);text-decoration:none}
 /* ---------- pills: sm (labels, listening links), md (artists, selections) ---------- */
 .pill,.tag,.ls a,.ls button,ul.inl li,.ms .sel>span{display:inline-block;padding:var(--p-py,var(--s-0)) var(--p-px,var(--s-2));border:var(--bw) solid transparent;border-radius:var(--r-pill);background:var(--el);color:var(--mut);font-size:var(--p-fs,var(--t-xs));line-height:var(--p-lh,var(--lh-body));white-space:nowrap}
 /* pills are md by default (zero specificity: a .sz-* class resizes them) */
@@ -708,6 +708,34 @@ ol.al li:has(>.al-c:not([hidden]),>.al-s)::before{top:0;bottom:0;display:flex;al
 /* list without numbers */
 ol.al.plain li{padding-inline:var(--alb-p)}
 ol.al.plain li::before{content:none}
+/* ---------- genealogy of the subgenres (#/graph, src/graph.js): family tree drawn in SVG, from top to bottom; it scrolls sideways if it has to ---------- */
+.gr-bar{display:flex;flex-wrap:wrap;gap:var(--s-2);align-items:center;margin-top:var(--s-5)}
+.gr-bar .ms{flex:1 1 var(--side-w);max-width:var(--info-col-w)}
+.gr-frame{overflow-x:auto;margin-top:var(--s-4);padding-bottom:var(--s-2)}
+.gr{display:block;margin:0 auto}
+.gr path{fill:none;stroke:color-mix(in srgb,var(--fc) calc(var(--o-dim) * 100%),var(--bg));stroke-width:var(--bw)}  /* mixed, not transparent: lines that share a trunk do not get darker */
+.gr path.main{stroke:color-mix(in srgb,var(--fc) calc(var(--o-soft) * 100%),var(--bg));stroke-width:var(--bw-strong)}
+.gr-frame.hot path:not(.hov){opacity:var(--o-faint)}
+.gr path.hov{stroke:var(--fc)}
+.gr-b{display:flex;flex-direction:column;justify-content:center;width:100%;height:100%;padding:0 var(--s-2);border-radius:var(--r-sm);background:var(--f-2);color:var(--fc);line-height:var(--lh-snug)}
+.gr-b b{display:-webkit-box;overflow:hidden;font-size:var(--t-xs);font-weight:var(--fw-medium);-webkit-box-orient:vertical;-webkit-line-clamp:var(--clip-lines)}
+.gr-b small{color:var(--mut);font-size:var(--t-2xs)}
+.gr-b.trad{border:var(--bw-strong) solid var(--fc)}  /* traditional music */
+.gr-b:hover{background:var(--f-4)}
+.gr-b.on{background:var(--fs);color:var(--on-fs)}
+.gr-b.on small{color:inherit}
+.gr-b.off{opacity:var(--o-dim)}
+.gr-note{color:var(--mut);font-size:var(--t-xs)}
+
+/* main line of a subgenre: always a single line, which scrolls sideways if it has to; “…” in place of what the tree shows */
+.gr-line{display:flex;gap:var(--s-2);align-items:center;margin:var(--s-3) 0 0;padding:0 0 var(--s-4);overflow-x:auto;list-style:none}
+.gr-line li{display:flex;flex:none;gap:var(--s-2);align-items:center;max-width:100%}
+.gr-line li[hidden]{display:none}
+.gr-line li+li::before{content:"→";color:var(--mut)}
+.gr-line .pill[data-fam]{background:var(--f-2);color:var(--fc)}
+.gr-line .pill[aria-current]{background:var(--fs);color:var(--on-fs)}
+.gr-line button{font-family:inherit;cursor:pointer}
+
 /* ---------- world map (#/map): search, zoomable map (src/app.js, buildMap), zoom buttons, information on hover ---------- */
 .mapw{margin-top:var(--s-5)}
 /* above the map: random country on the left, zoom on the right (outside the map, which has no frame) */
@@ -852,7 +880,7 @@ sup{font-size:var(--sup-size);line-height:0}
   ol.al li:has(>.al-c:not([hidden]),>.al-s){grid-template-areas:"t ls" "c c"}
   ol.al li:has(>.al-c:not([hidden]),>.al-s)>.ls{align-self:baseline}
   ol.al li:has(>.al-c:not([hidden]),>.al-s)::before{top:var(--item-p,var(--s-2));bottom:auto;display:block}
-  /* two rows: brand and search; then five pills of the same width (filters, random, ranking, map, settings), which share
+  /* two rows: brand and search; then pills of the same width (filters, random, ranking, map, graph, settings), which share
      the row, --s-2 apart. ::before, empty and as wide as the header, makes the line break */
   header{flex-wrap:wrap;gap:0 var(--s-2);height:auto;padding:var(--head-p) var(--s-3) calc(var(--head-p) - var(--bw))}
   header::before{content:"";flex:none;width:100%;height:var(--head-p)}
@@ -863,7 +891,7 @@ sup{font-size:var(--sup-size);line-height:0}
   header .brand-t{max-width:var(--brand-w);overflow-x:clip;transition:max-width var(--dur),margin var(--dur),opacity var(--dur)}
   .brand-t:has(.lab){overflow-clip-margin:var(--s-2)}  /* the handwritten label goes slightly beyond the name */
   header:has(#q:focus) .brand-t{max-width:0;margin-left:calc(-1 * var(--s-2));opacity:0}
-  #rnd span,#rank span:not(.star),#people span,#mapbtn span,.searchwrap kbd,#burger{display:none}
+  #rnd span,#rank span:not(.star),#people span,#mapbtn span,#graphbtn span,.searchwrap kbd,#burger{display:none}
   header>.btn{flex:1 1 var(--control-h);min-width:0;padding:0}  /* non-zero base: otherwise the border is added to the width */
   #sugg{left:auto;width:var(--sugg-w)}  /* suggestions over the full width: the field is narrow */
   #menu{position:relative}
@@ -1025,9 +1053,9 @@ sup{font-size:var(--sup-size);line-height:0}
 }
 /* medium screen, unless it is low: long values of the information column on three lines instead of two (4 rows of 3 lines, 2 of 1) */
 @media (min-width:1001px) and (max-width:1250px) and (min-height:701px){:root{--info-lines:14}.pg-info .infobox tr.l2{--v-lines:3}}
-/* medium screen: narrower information column, the albums keep the space; the three buttons lose their text at the same time (label as a tooltip), round like “Settings” */
-@media (min-width:1001px) and (max-width:1250px){:root{--info-col-w:320px}#rnd span,#rank span:not(.star),#people span,#mapbtn span{display:none}#rnd,#rank,#people,#mapbtn{width:var(--c-h);padding:0}}
+/* medium screen: narrower information column, the albums keep the space; these buttons lose their text at the same time (label as a tooltip), round like “Settings” */
+@media (min-width:1001px) and (max-width:1250px){:root{--info-col-w:320px}#rnd span,#rank span:not(.star),#people span,#mapbtn span,#graphbtn span{display:none}#rnd,#rank,#people,#mapbtn,#graphbtn{width:var(--c-h);padding:0}}
 /* very small screens: the name no longer fits next to the buttons, only the logo stays (name kept for screen readers);
-   map: “Random country” tightened, otherwise the zoom buttons go off the screen */
-@media (max-width:360px){.hero .figs div{font-size:var(--t-2xs)}.disc-h .lsw button{padding-inline:var(--s-1)}.portal.other .o-figs{padding-inline:var(--s-3);font-size:var(--t-2xs)}.map-bar>.btn{padding-inline:var(--s-2)}header .brand-t{position:absolute;width:var(--bw);height:var(--bw);overflow:hidden;clip-path:inset(50%);white-space:nowrap}}
+   six buttons in the header closer together, so that each stays 44 px wide; map: “Random country” tightened, otherwise the zoom buttons go off the screen */
+@media (max-width:360px){header:has(#graphbtn){column-gap:var(--s-1)}header:has(#graphbtn) .searchwrap{margin-left:var(--s-2)}.hero .figs div{font-size:var(--t-2xs)}.disc-h .lsw button{padding-inline:var(--s-1)}.portal.other .o-figs{padding-inline:var(--s-3);font-size:var(--t-2xs)}.map-bar>.btn{padding-inline:var(--s-2)}header .brand-t{position:absolute;width:var(--bw);height:var(--bw);overflow:hidden;clip-path:inset(50%);white-space:nowrap}}
 @media (prefers-reduced-motion:reduce){.pass.to,.pass.end,.pass .disc.flip{animation:none}.pass.to,.pass .pass-lab{transition:none}aside,.tree summary::before,.fold>summary::after,:is(.ffam,.fres)>summary::after,.btn.totop,header .brand-t,.setmenu,.setmenu.open,#heroTgl svg,.portal.other :is(a,i,.o-figs,strong),#othersite,#othersite i{transition:none}}

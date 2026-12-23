@@ -1,0 +1,644 @@
+# Filiation des sous-genres (page /graph/, essai de la 4.1) : une ligne par sous-genre, « enfant < parent, parent… » (identifiants).
+# Parents = ce dont il découle directement, 1 à 3, les plus déterminants d'abord ; rien après « < » = racine (tradition ou point de départ).
+# Choix éditorial, comparé aux « stylistic origins » de Wikipédia en anglais (2026-12-23) là où un article existe. Un sous-genre absent est signalé dans build-warnings.txt ; identifiant inconnu ou boucle = échec de construction.
+
+# « * » devant l'identifiant : musique traditionnelle (folklore, musique savante ou populaire ancienne d'une région), pas une scène moderne.
+
+# Familles (première page du graphe) : les influences les plus fortes d'une famille à l'autre, même format. Une famille qui a des
+# sous-genres « * » y a deux cases, « famille:trad » (tout en haut) et « famille » (ses scènes modernes) ; elle reste une seule famille ailleurs.
+africa:trad <
+latin-america:trad <
+middle-east-maghreb-asia:trad <
+eastern-europe-balkans:trad <
+western-northern-europe:trad <
+reggae-caribbean:trad <
+country-folk:trad <
+experimental-soundtracks <
+blues < africa:trad
+country-folk < country-folk:trad, blues
+jazz < blues
+soul-funk < blues, jazz
+reggae-caribbean < reggae-caribbean:trad, africa:trad, soul-funk
+rock < blues, country-folk, soul-funk
+hip-hop-rap-rnb < soul-funk, jazz
+electronic < soul-funk, experimental-soundtracks
+hard-rock-heavy-metal-grunge < rock, blues
+punk < rock
+metal < hard-rock-heavy-metal-grunge, punk
+pop < rock, soul-funk, jazz
+drum-bass < electronic, reggae-caribbean, hip-hop-rap-rnb
+bass-music < drum-bass, electronic, reggae-caribbean
+asian-pop < middle-east-maghreb-asia:trad, pop, rock
+french-chanson-pop < pop, rock
+latin-america < latin-america:trad, africa:trad, rock
+africa < africa:trad, latin-america:trad, soul-funk
+middle-east-maghreb-asia < middle-east-maghreb-asia:trad, rock
+western-northern-europe < western-northern-europe:trad, rock, pop
+eastern-europe-balkans < eastern-europe-balkans:trad, rock, electronic
+
+# Rock
+rock-n-roll < jump-blues, rockabilly, new-orleans-rhythm-blues
+surf-rock < rock-n-roll
+british-invasion < rock-n-roll, british-blues-boom, early-soul
+60s-garage-rock < british-invasion, surf-rock
+psychedelic-rock < british-invasion, folk-rock, 60s-garage-rock
+acid-rock-raga-rock < psychedelic-rock, indian-classical-qawwali
+jam-bands < psychedelic-rock, blues-rock
+roots-rock < folk-rock, rock-n-roll, classic-country-honky-tonk
+southern-rock < blues-rock, roots-rock
+glam-rock < psychedelic-rock, rock-n-roll
+art-rock < psychedelic-rock, baroque-pop-sunshine-pop
+american-classic-rock < 70s-hard-rock, roots-rock
+heartland-rock < roots-rock, folk-rock
+pub-rock < roots-rock, rock-n-roll
+funk-rock < psychedelic-rock, funk
+jazz-rock < psychedelic-rock, modal-jazz-post-bop
+classic-progressive-rock < psychedelic-rock, baroque-pop-sunshine-pop
+european-progressive-rock < classic-progressive-rock
+canterbury-scene < psychedelic-rock, jazz-rock
+italian-progressive-rock < classic-progressive-rock
+zeuhl-french-prog < classic-progressive-rock, jazz-rock
+modern-progressive-rock < classic-progressive-rock
+krautrock < psychedelic-rock, experimental-rock-avant-rock, electronic-pioneers
+space-rock < psychedelic-rock, krautrock
+experimental-rock-avant-rock < psychedelic-rock, free-jazz
+power-pop < british-invasion, glam-rock
+stadium-rock < american-classic-rock, post-punk
+80s-alternative-rock < post-punk, hardcore-punk
+jangle-pop-indie-pop < post-punk, folk-rock
+noise-pop < jangle-pop-indie-pop, noise-rock
+shoegaze < dream-pop, noise-pop
+dream-pop < post-punk, gothic-rock
+madchester-baggy < jangle-pop-indie-pop, acid-house
+90s-alternative-rock < 80s-alternative-rock
+britpop < madchester-baggy, british-invasion
+slowcore-sadcore < 80s-alternative-rock, dream-pop
+lo-fi-indie-rock < 80s-alternative-rock, jangle-pop-indie-pop
+post-rock < krautrock, slowcore-sadcore, ambient
+math-rock < post-hardcore, classic-progressive-rock
+neo-psychedelia < psychedelic-rock, dream-pop
+garage-rock-revival < 60s-garage-rock, punk-rock
+2000s-north-american-indie-rock < lo-fi-indie-rock, 90s-alternative-rock
+2000s-british-indie-rock < britpop, post-punk-revival
+2010s-2020s-indie-singer-songwriters < indie-folk, 2000s-north-american-indie-rock
+2010s-2020s-indie-rock-bands < 2000s-north-american-indie-rock
+
+# Hard rock, heavy metal et grunge
+70s-hard-rock < blues-rock, psychedelic-rock
+heavy-metal-nwobhm < 70s-hard-rock
+80s-90s-hard-rock < 70s-hard-rock
+glam-metal < heavy-metal-nwobhm, glam-rock
+epic-heavy-metal-speed-metal < heavy-metal-nwobhm
+power-metal < epic-heavy-metal-speed-metal
+shred-neoclassical-metal < heavy-metal-nwobhm
+doom-metal < heavy-metal-nwobhm
+stoner-rock-desert-rock < doom-metal, psychedelic-rock
+grunge < 80s-alternative-rock, 70s-hard-rock
+post-grunge < grunge
+2000s-2020s-hard-rock < post-grunge, 80s-90s-hard-rock
+
+# Metal
+thrash-metal < heavy-metal-nwobhm, hardcore-punk
+crossover-thrash < thrash-metal, hardcore-punk
+brazilian-metal < thrash-metal
+groove-metal < thrash-metal
+death-metal < thrash-metal
+melodic-death-metal < death-metal, heavy-metal-nwobhm
+technical-brutal-death-metal < death-metal
+grindcore < crust-dbeat, thrash-metal
+deathcore < death-metal, metalcore
+black-metal < thrash-metal, heavy-metal-nwobhm
+melodic-black-metal < black-metal
+symphonic-black-metal < black-metal
+pagan-black-metal < black-metal
+war-metal < black-metal, death-metal
+atmospheric-black-metal < black-metal, ambient
+depressive-black-metal-dsbm < black-metal
+blackgaze-post-black-metal < atmospheric-black-metal, shoegaze
+dungeon-synth < black-metal, dark-ambient
+sludge-metal < doom-metal, hardcore-punk
+death-doom-funeral-doom < doom-metal, death-metal
+drone-metal < doom-metal, drone-experimental-ambient
+post-metal < sludge-metal, post-rock
+metalcore < new-york-hardcore-youth-crew, melodic-death-metal, groove-metal
+mathcore < metalcore, math-rock
+alternative-metal < 80s-alternative-rock, heavy-metal-nwobhm, funk-rock
+nu-metal-rap-metal < alternative-metal, groove-metal, golden-age-hip-hop
+industrial-metal < heavy-metal-nwobhm, industrial-music, industrial-rock
+industrial-rock < industrial-music, ebm-electro-industrial
+neue-deutsche-harte < industrial-metal
+symphonic-gothic-metal < death-doom-funeral-doom, gothic-rock
+progressive-metal-djent < heavy-metal-nwobhm, classic-progressive-rock
+viking-folk-metal < black-metal, nordic-folk-joik
+oriental-world-folk-metal < viking-folk-metal, progressive-metal-djent
+japanese-metal-kawaii-metal < epic-heavy-metal-speed-metal, j-pop-idols
+avant-garde-metal < black-metal, progressive-metal-djent
+
+# Punk
+proto-punk < 60s-garage-rock, experimental-rock-avant-rock
+punk-rock < proto-punk, pub-rock
+garage-punk < punk-rock, 60s-garage-rock
+oi-street-punk < punk-rock
+anarcho-punk < punk-rock
+2-tone-ska-revival < ska-rocksteady, punk-rock
+ska-punk < 2-tone-ska-revival, hardcore-punk
+hardcore-punk < punk-rock
+new-york-hardcore-youth-crew < hardcore-punk
+crust-dbeat < anarcho-punk, hardcore-punk
+powerviolence < hardcore-punk, grindcore
+japanese-punk < punk-rock, hardcore-punk
+californian-punk-skate-punk < hardcore-punk, punk-rock
+melodic-hardcore < hardcore-punk, californian-punk-skate-punk
+pop-punk-emo-pop < californian-punk-skate-punk, midwest-emo
+folk-punk-celtic-punk < punk-rock, irish-celtic-folk
+cowpunk < punk-rock, classic-country-honky-tonk
+psychobilly < rockabilly, punk-rock
+horror-punk-deathrock < punk-rock, gothic-rock
+queercore < punk-rock, riot-grrrl
+riot-grrrl < punk-rock, hardcore-punk
+post-punk < punk-rock, krautrock, dub-jamaica
+new-wave < punk-rock, power-pop
+post-punk-revival < post-punk, garage-rock-revival
+contemporary-post-punk < post-punk, post-punk-revival
+no-wave < punk-rock, free-jazz
+noise-rock < no-wave, hardcore-punk
+synth-punk < punk-rock, electronic-pioneers
+gothic-rock < post-punk
+coldwave-darkwave < post-punk, minimal-synth
+dance-punk-disco-punk < post-punk, disco
+post-hardcore < hardcore-punk, post-punk
+midwest-emo < post-hardcore
+screamo-skramz < midwest-emo, post-hardcore
+
+# Électronique
+berlin-school-cosmic-music < krautrock, electronic-pioneers
+ambient < berlin-school-cosmic-music, minimalism
+kankyo-ongaku < ambient
+italo-disco < disco, hi-nrg
+balearic-cosmic-disco < italo-disco, chicago-house
+nu-disco-french-electro < french-touch, italo-disco
+french-touch < chicago-house, disco
+electroclash < synth-pop, italo-disco
+minimal-synth < post-punk, new-wave
+ebm-electro-industrial < industrial-music, minimal-synth
+aggrotech-electro-industrial < ebm-electro-industrial
+electro-detroit-miami < old-school-hip-hop, krautrock
+freestyle < electro-detroit-miami, synth-pop
+chicago-house < disco, hi-nrg
+acid-house < chicago-house
+new-york-house-garage-house < chicago-house, disco, gospel
+deep-house < chicago-house, new-york-house-garage-house
+progressive-house-tech-house < deep-house, trance
+lo-fi-house-outsider-house < deep-house
+microhouse-minimal < deep-house, glitch-microsound
+detroit-techno < electro-detroit-miami, chicago-house
+european-techno < detroit-techno, acid-house
+dub-techno < european-techno, dub-jamaica
+trance < european-techno, berlin-school-cosmic-music
+goa-psytrance < trance, acid-house
+gabber-hardcore < european-techno
+hardstyle-happy-hardcore < gabber-hardcore, trance
+big-beat < breakbeat-hardcore-uk-rave, acid-house
+90s-uk-electronica-rave < acid-house, breakbeat-hardcore-uk-rave
+idm < detroit-techno, ambient
+trip-hop < golden-age-hip-hop, dub-jamaica
+downtempo-nu-jazz < trip-hop, acid-jazz
+chiptune-bitpop < video-game-music, synth-pop
+hauntology < electronic-pioneers, idm
+synthwave < synth-pop, film-music
+chillwave < hypnagogic-pop, synth-pop
+vaporwave < hypnagogic-pop, plunderphonics-sound-collage
+witch-house < memphis-rap, coldwave-darkwave
+2010s-melodic-electronic < idm, post-dubstep-future-garage
+edm-electro-house < progressive-house-tech-house, french-touch
+deconstructed-club < grime, idm
+
+# Drum & bass
+breakbeat-hardcore-uk-rave < acid-house, golden-age-hip-hop
+jungle < breakbeat-hardcore-uk-rave, dancehall
+intelligent-dnb < jungle, ambient
+techstep < jungle, european-techno
+drill-n-bass < jungle, idm
+breakcore < jungle, gabber-hardcore
+neurofunk < techstep
+liquid-funk < intelligent-dnb
+jump-up < jungle
+halftime-minimal-dnb < neurofunk, dubstep
+
+# Bass music
+uk-garage-2-step < new-york-house-garage-house, jungle
+grime < uk-garage-2-step, jungle
+dubstep < uk-garage-2-step, uk-dub-steppers
+brostep-american-dubstep < dubstep
+future-bass < dubstep, trap, wonky-glitch-hop
+post-dubstep-future-garage < dubstep, uk-garage-2-step
+wonky-glitch-hop < instrumental-hip-hop, idm
+uk-funky-bassline < uk-garage-2-step, calypso-soca
+footwork-juke < chicago-house
+global-bass-music < dancehall, funk-carioca, cumbia-chicha
+
+# Hip-hop, rap, R&B
+old-school-hip-hop < funk, disco
+golden-age-hip-hop < old-school-hip-hop
+jazz-rap-native-tongues < golden-age-hip-hop, soul-jazz-jazz-funk
+conscious-political-rap < golden-age-hip-hop
+90s-east-coast-boom-bap < golden-age-hip-hop, jazz-rap-native-tongues
+hardcore-hip-hop < golden-age-hip-hop
+horrorcore < hardcore-hip-hop, southern-hip-hop
+turntablism < old-school-hip-hop
+gangsta-rap-g-funk < golden-age-hip-hop, p-funk
+bay-area-mob-music-hyphy < gangsta-rap-g-funk
+pop-rap < golden-age-hip-hop, new-jack-swing
+southern-hip-hop < golden-age-hip-hop, gangsta-rap-g-funk
+memphis-rap < southern-hip-hop
+bounce-dirty-south < southern-hip-hop, electro-detroit-miami
+crunk-snap < memphis-rap, bounce-dirty-south
+alternative-underground-hip-hop < jazz-rap-native-tongues, 90s-east-coast-boom-bap
+instrumental-hip-hop < 90s-east-coast-boom-bap, trip-hop
+lo-fi-hip-hop-chillhop < instrumental-hip-hop, jazz-rap-native-tongues
+mainstream-hip-hop < 90s-east-coast-boom-bap, southern-hip-hop, pop-rap
+trap < crunk-snap, memphis-rap
+drill < trap
+detroit-trap-street-rap < trap
+cloud-rap-emo-rap < trap, pop-punk-emo-pop
+trap-metal < trap, nu-metal-rap-metal
+rage-plugg < trap, cloud-rap-emo-rap
+2010s-hip-hop < mainstream-hip-hop, trap
+boom-bap-revival-griselda-co < 90s-east-coast-boom-bap, hardcore-hip-hop
+contemporary-alternative-rap < alternative-underground-hip-hop, 2010s-hip-hop
+90s-french-rap < golden-age-hip-hop
+french-rap < 90s-french-rap
+belgian-rap < 90s-french-rap
+quebec-rap < 90s-french-rap
+french-speaking-african-rap < 90s-french-rap
+uk-hip-hop-road-rap < golden-age-hip-hop
+german-rap < golden-age-hip-hop
+dutch-scandinavian-rap < golden-age-hip-hop
+eastern-european-balkan-rap < 90s-east-coast-boom-bap
+italian-rap < golden-age-hip-hop
+russian-language-rap < 90s-east-coast-boom-bap
+spanish-latin-rap < 90s-east-coast-boom-bap
+japanese-korean-rap < 90s-east-coast-boom-bap
+vietnamese-rap < trap
+new-jack-swing < quiet-storm-boogie, golden-age-hip-hop
+90s-rnb < new-jack-swing
+2000s-rnb < 90s-rnb
+alternative-rnb < 2000s-rnb, neo-soul
+
+# Soul et funk
+doo-wop < gospel, traditional-pop-crooners
+gospel <
+new-orleans-rhythm-blues < jump-blues, boogie-woogie-piano-blues
+swamp-pop < new-orleans-rhythm-blues, cajun-zydeco
+early-soul < gospel, doo-wop
+motown < early-soul, girl-groups
+chicago-soul < early-soul, doo-wop
+southern-soul < early-soul, gospel
+northern-soul < motown, chicago-soul
+blue-eyed-soul < motown, southern-soul
+philly-soul < motown, chicago-soul
+70s-soul < motown, southern-soul
+funk < southern-soul, new-orleans-rhythm-blues
+p-funk < funk, psychedelic-rock
+go-go < funk
+disco < philly-soul, funk
+hi-nrg < disco
+quiet-storm-boogie < 70s-soul, funk
+minneapolis-sound < funk, new-wave
+street-soul-brit-soul < quiet-storm-boogie, lovers-rock
+neo-soul < 70s-soul, jazz-rap-native-tongues
+soul-revival < southern-soul, motown
+
+# Jazz
+ragtime-stride <
+new-orleans-jazz-swing < ragtime-stride, classic-womens-blues
+big-band < new-orleans-jazz-swing
+gypsy-jazz < new-orleans-jazz-swing
+vocal-jazz < new-orleans-jazz-swing, classic-womens-blues
+bebop < big-band
+latin-jazz-afro-cuban-jazz < bebop, cuban-music-son-mambo-timba
+cool-jazz-modal-jazz < bebop
+third-stream < cool-jazz-modal-jazz
+hard-bop < bebop, gospel
+brazilian-jazz < bossa-nova, cool-jazz-modal-jazz
+modal-jazz-post-bop < hard-bop, cool-jazz-modal-jazz
+soul-jazz-jazz-funk < hard-bop, funk
+spiritual-jazz < modal-jazz-post-bop, free-jazz
+free-jazz < bebop, hard-bop
+aacm-avant-garde-jazz < free-jazz
+free-improvisation < free-jazz
+chamber-jazz < cool-jazz-modal-jazz, third-stream
+indo-jazz-world-jazz < modal-jazz-post-bop, indian-classical-qawwali
+jazz-fusion < modal-jazz-post-bop, jazz-rock, funk
+european-jazz-ecm < cool-jazz-modal-jazz
+polish-jazz < modal-jazz-post-bop
+japanese-jazz < modal-jazz-post-bop, jazz-fusion
+acid-jazz < soul-jazz-jazz-funk
+smooth-jazz < jazz-fusion, quiet-storm-boogie
+dark-jazz < cool-jazz-modal-jazz, dark-ambient
+electro-swing < big-band, downtempo-nu-jazz
+contemporary-american-jazz < modal-jazz-post-bop, spiritual-jazz
+new-uk-jazz-scene < spiritual-jazz, afrobeat
+
+# Blues
+classic-womens-blues <
+delta-blues <
+piedmont-blues < ragtime-stride
+boogie-woogie-piano-blues < delta-blues, ragtime-stride
+jump-blues < boogie-woogie-piano-blues, big-band
+chicago-blues < delta-blues
+electric-blues < delta-blues, jump-blues
+swamp-blues < delta-blues, cajun-zydeco
+hill-country-blues < delta-blues
+british-blues-boom < chicago-blues
+blues-rock < british-blues-boom, electric-blues
+soul-blues < electric-blues, southern-soul
+
+# Country et folk
+*old-time-appalachian-music <
+classic-country-honky-tonk < old-time-appalachian-music, western-swing
+western-swing < old-time-appalachian-music, new-orleans-jazz-swing
+bluegrass < old-time-appalachian-music
+*cajun-zydeco <
+rockabilly < classic-country-honky-tonk, electric-blues
+nashville-sound-countrypolitan < classic-country-honky-tonk, traditional-pop-crooners
+bakersfield-sound < classic-country-honky-tonk, rockabilly
+outlaw-country < classic-country-honky-tonk, bakersfield-sound
+texas-country-red-dirt < outlaw-country
+country-pop-modern-country < nashville-sound-countrypolitan, heartland-rock
+alt-country-americana < outlaw-country, folk-rock
+american-folk-revival < old-time-appalachian-music, delta-blues
+*sea-shanties <
+*north-american-indigenous-music <
+american-primitive < american-folk-revival, delta-blues
+british-folk < american-folk-revival
+*irish-celtic-folk <
+celtic-rock < irish-celtic-folk, folk-rock
+folk-rock < american-folk-revival, british-invasion
+psychedelic-folk-acid-folk < british-folk, psychedelic-rock
+70s-singer-songwriters < folk-rock, american-folk-revival
+neofolk < industrial-music, psychedelic-folk-acid-folk
+anti-folk < american-folk-revival, punk-rock
+freak-folk-new-weird-america < psychedelic-folk-acid-folk, american-primitive
+indie-folk < 70s-singer-songwriters, lo-fi-indie-rock
+chamber-folk < indie-folk, chamber-pop
+
+# Pop
+traditional-pop-crooners < big-band, vocal-jazz
+easy-listening-lounge < traditional-pop-crooners, exotica-space-age-pop
+musicals-cabaret <
+girl-groups < doo-wop
+bubblegum-teen-pop < girl-groups, british-invasion
+baroque-pop-sunshine-pop < british-invasion, surf-rock
+psychedelic-pop < psychedelic-rock, baroque-pop-sunshine-pop
+soft-rock-yacht-rock < 70s-singer-songwriters, 70s-soul
+piano-rock < 70s-singer-songwriters, glam-rock
+adult-contemporary < soft-rock-yacht-rock, easy-listening-lounge
+80s-pop < synth-pop, disco
+eurobeat-the-hit-factory < hi-nrg, italo-disco
+synth-pop < krautrock, new-wave
+sophisti-pop < new-wave, quiet-storm-boogie
+art-pop < art-rock, baroque-pop-sunshine-pop
+new-age-celtic-music < ambient, irish-celtic-folk
+90s-pop < 80s-pop
+eurodance < hi-nrg, chicago-house
+80s-singer-songwriters < 70s-singer-songwriters
+90s-singer-songwriters < 80s-singer-songwriters
+90s-women-singer-songwriters < 80s-singer-songwriters
+twee-pop-c86 < jangle-pop-indie-pop
+chamber-pop < baroque-pop-sunshine-pop, twee-pop-c86
+2000s-2020s-singer-songwriters < 90s-singer-songwriters
+experimental-indie-pop < neo-psychedelia, art-pop
+2000s-scandinavian-indie-pop < twee-pop-c86, chamber-pop
+electropop-indietronica < synth-pop, idm
+hypnagogic-pop < soft-rock-yacht-rock, lo-fi-indie-rock
+bedroom-pop < lo-fi-indie-rock, dream-pop
+2000s-pop < 90s-pop, 90s-rnb
+2010s-pop < 2000s-pop, edm-electro-house
+2020s-pop < 2010s-pop
+hyperpop-pc-music < 2010s-pop, chiptune-bitpop
+latin-pop < bolero, traditional-pop-crooners
+
+# Pop asiatique
+kayokyoku < enka-traditional-japanese, traditional-pop-crooners
+japanese-folk < american-folk-revival
+60s-70s-japanese-new-rock < psychedelic-rock
+1975-1988-japanese-rock < 60s-70s-japanese-new-rock, new-wave
+city-pop < soft-rock-yacht-rock, 60s-70s-japanese-new-rock
+japanese-techno-pop < krautrock, exotica-space-age-pop
+j-pop-idols < kayokyoku
+shibuya-kei < city-pop, baroque-pop-sunshine-pop
+90s-2000s-j-rock < 1975-1988-japanese-rock
+japanese-indie < 90s-2000s-j-rock, 90s-alternative-rock
+japanese-noise-underground < noise-power-electronics, japanese-punk
+korean-folk < american-folk-revival
+korean-rock < psychedelic-rock
+korean-pop-ballads < korean-folk, adult-contemporary
+korean-indie-rock < korean-rock, 90s-alternative-rock
+k-pop < new-jack-swing, j-pop-idols, korean-pop-ballads
+taiwanese-campus-folk < american-folk-revival
+80s-taiwanese-rock-pop < taiwanese-campus-folk
+80s-90s-mandopop < taiwanese-campus-folk, cantopop
+new-taiwanese-song < taiwanese-campus-folk, 80s-taiwanese-rock-pop
+mandopop-since-1994 < 80s-90s-mandopop, 90s-rnb
+cantopop < kayokyoku
+chinese-rock < 80s-taiwanese-rock-pop, 80s-alternative-rock
+60s-80s-indonesian-pop-rock < british-invasion, psychedelic-rock
+indonesian-rock-indie-since-1980 < 60s-80s-indonesian-pop-rock
+thai-song-songs-for-life < american-folk-revival
+80s-2000s-thai-pop-rock < thai-song-songs-for-life, 80s-pop
+thai-indie < 80s-2000s-thai-pop-rock, 90s-alternative-rock
+v-pop < vietnamese-song-tan-nhac, 90s-pop
+vietnamese-rock-indie < vietnamese-song-tan-nhac, 90s-alternative-rock
+
+# Chanson et pop francophone
+chanson-realiste-music-hall < musicals-cabaret
+left-bank-chanson < chanson-realiste-music-hall
+ye-ye < rock-n-roll, girl-groups
+french-variete < ye-ye, left-bank-chanson
+french-rock < punk-rock, ye-ye
+80s-90s-french-alternative-rock < french-rock, post-punk
+new-chanson < left-bank-chanson, 80s-90s-french-alternative-rock
+french-language-pop-since-2010 < french-variete, new-chanson
+quebec-chanson < left-bank-chanson
+
+# Reggae et Caraïbes
+*mento <
+*calypso-soca <
+ska-rocksteady < mento, new-orleans-rhythm-blues
+roots-reggae < ska-rocksteady
+dub-jamaica < roots-reggae
+lovers-rock < roots-reggae, philly-soul
+uk-dub-steppers < dub-jamaica, roots-reggae
+dub-poetry < dub-jamaica, roots-reggae
+international-reggae < ska-rocksteady
+dancehall < roots-reggae, dub-jamaica
+kompa-zouk <
+mizik-rasin-haitian-music < kompa-zouk, roots-reggae
+
+# Amérique latine
+*tango <
+*bolero < cuban-music-son-mambo-timba
+*ranchera-regional-mexican <
+*tejano-tex-mex < ranchera-regional-mexican
+*cuban-music-son-mambo-timba <
+boogaloo-latin-soul < cuban-music-son-mambo-timba, early-soul
+salsa < cuban-music-son-mambo-timba, boogaloo-latin-soul
+bachata-merengue < bolero
+*cumbia-chicha <
+*andean-afro-peruvian-music <
+nueva-cancion-latin-folk < andean-afro-peruvian-music
+*candombe-uruguayan-music <
+*choro <
+*samba < choro
+bossa-nova < samba, cool-jazz-modal-jazz
+brazilian-rock < rock-n-roll, british-invasion
+tropicalia < bossa-nova, psychedelic-rock
+70s-mpb < bossa-nova, tropicalia
+*forro-baiao-mangue-beat <
+axe-samba-reggae < samba, roots-reggae
+sertanejo <
+funk-carioca < electro-detroit-miami
+latin-rock-rock-en-espanol < latin-chicano-rock, 60s-70s-argentine-rock
+60s-70s-argentine-rock < british-invasion, psychedelic-rock
+argentine-rock-since-1980 < 60s-70s-argentine-rock, new-wave
+60s-70s-chilean-rock < psychedelic-rock, nueva-cancion-latin-folk
+80s-90s-chilean-rock < 60s-70s-chilean-rock, new-wave
+chilean-indie-pop < 80s-90s-chilean-rock, electropop-indietronica
+latin-chicano-rock < rock-n-roll, cuban-music-son-mambo-timba
+*flamenco-nuevo-flamenco <
+reggaeton-urbano-latino < dancehall, spanish-latin-rap
+
+# Afrique
+highlife-juju <
+afrobeat < highlife-juju, funk
+afrobeats < highlife-juju, dancehall, 2000s-rnb
+zamrock-afro-rock < psychedelic-rock, 70s-hard-rock
+*mande-malian-music <
+senegalese-music-mbalax-more < cuban-music-son-mambo-timba
+tuareg-desert-blues < mande-malian-music, blues-rock
+congolese-rumba-soukous < cuban-music-son-mambo-timba
+makossa-central-africa < congolese-rumba-soukous, funk
+*lusophone-african-music <
+ethiopian-music-ethio-jazz < soul-jazz-jazz-funk
+east-southern-africa < congolese-rumba-soukous
+chimurenga-jit < congolese-rumba-soukous
+south-african-music <
+kwaito-gqom-afro-house < south-african-music, deep-house
+amapiano < kwaito-gqom-afro-house, deep-house
+
+# Moyen-Orient, Maghreb et Asie
+rai <
+*gnawa <
+ghiwane-moroccan-music < gnawa
+*chaabi-kabyle-tunisian-song <
+*tarab-classical-arabic-music <
+khaleeji-arabic-pop < tarab-classical-arabic-music
+egyptian-song-rock < tarab-classical-arabic-music
+mahraganat-cairo-scene < egyptian-song-rock
+levant-maghreb-alternative < tarab-classical-arabic-music, 90s-alternative-rock
+israeli-music <
+*persian-ottoman-art-music <
+anatolian-iranian-psych < anatolian-folk-turku, psychedelic-rock
+turkish-pop < anatolian-iranian-psych
+turkish-rock-alternative < anatolian-iranian-psych, 90s-alternative-rock
+turkish-singer-songwriters-ozgun < anatolian-folk-turku
+arabesk < anatolian-folk-turku, tarab-classical-arabic-music
+*anatolian-folk-turku <
+persian-pop < persian-ottoman-art-music
+*central-asia-caucasus-himalaya <
+*indian-classical-qawwali <
+golden-age-filmi < indian-classical-qawwali
+70s-80s-filmi-bollywood-disco < golden-age-filmi, disco
+bollywood-since-1990 < 70s-80s-filmi-bollywood-disco
+south-asian-rock-indie < 80s-alternative-rock
+bhangra-asian-underground < indian-classical-qawwali, jungle
+*music-of-china-korea <
+*enka-traditional-japanese <
+southeast-asia-pacific <
+dangdut-keroncong < golden-age-filmi
+*luk-thung-mor-lam <
+vietnamese-song-tan-nhac <
+*hawaii-indigenous-oceania <
+
+# Europe de l'Ouest et du Nord
+*french-regional-music <
+*fado <
+movida-spanish-song <
+60s-90s-spanish-rock < british-invasion, flamenco-nuevo-flamenco
+spanish-indie < 90s-alternative-rock
+60s-cantautori-genoa-milan < left-bank-chanson
+70s-80s-cantautori < 60s-cantautori-genoa-milan
+neapolitan-scene <
+60s-80s-italian-pop < traditional-pop-crooners
+italian-pop-since-1989 < 60s-80s-italian-pop
+italian-mainstream-rock < american-classic-rock
+italian-new-wave-punk < punk-rock, new-wave
+italian-alternative-indie < italian-new-wave-punk, 90s-alternative-rock
+schlager < traditional-pop-crooners
+liedermacher < american-folk-revival
+deutschrock < krautrock, 70s-hard-rock
+neue-deutsche-welle < new-wave, post-punk
+hamburger-schule-german-indie < neue-deutsche-welle, 80s-alternative-rock
+nederbeat < british-invasion
+kleinkunst < musicals-cabaret, left-bank-chanson
+nederpop-dutch-rock < nederbeat, new-wave
+80s-90s-belgian-rock-pop < new-wave, post-punk
+belgian-indie-rock < 80s-90s-belgian-rock-pop, 90s-alternative-rock
+contemporary-belgian-pop < 80s-90s-belgian-rock-pop
+*nordic-folk-joik <
+scandinavian-visa <
+swedish-progg < psychedelic-rock, scandinavian-visa
+swedish-language-rock < swedish-progg, punk-rock
+swedish-indie-alternative < swedish-language-rock, 90s-alternative-rock
+norwegian-language-rock < punk-rock
+norwegian-indie-alternative < norwegian-language-rock, 90s-alternative-rock
+70s-80s-danish-rock < psychedelic-rock
+danish-indie-pop < 70s-80s-danish-rock, 90s-alternative-rock
+
+# Europe de l'Est et Balkans
+*klezmer <
+*balkan-brass-romani-music <
+*eastern-european-traditions <
+ex-yugoslav-rock-pop < 70s-hard-rock, new-wave
+balkan-electronic-balkancore < balkan-brass-romani-music, global-bass-music
+*rebetiko-laiko <
+entekhno < rebetiko-laiko
+greek-rock < blues-rock, psychedelic-rock, rebetiko-laiko
+greek-pop-indie < greek-rock
+70s-80s-romanian-rock < psychedelic-rock, eastern-european-traditions
+romanian-folk < eastern-european-traditions
+romanian-moldovan-alternative < 70s-80s-romanian-rock
+60s-80s-hungarian-beat-rock < british-invasion
+hungarian-underground-alternative < 60s-80s-hungarian-beat-rock, post-punk
+czech-song-folk < american-folk-revival
+czechoslovak-big-beat-prog < british-invasion, classic-progressive-rock
+czech-underground-alternative < czechoslovak-big-beat-prog, experimental-rock-avant-rock
+czech-rock-pop-since-1990 < czechoslovak-big-beat-prog, czech-underground-alternative
+polish-big-beat-prog < british-invasion, classic-progressive-rock
+80s-polish-rock < polish-big-beat-prog, punk-rock
+polish-rock-pop-since-1990 < 80s-polish-rock
+ukrainian-folk-neofolk < eastern-european-traditions
+ukrainian-rock < 80s-soviet-rock
+ukrainian-pop < eastern-european-traditions
+russian-bards-chanson <
+80s-soviet-rock < russian-bards-chanson, new-wave
+russian-rock-since-1990 < 80s-soviet-rock
+90s-2000s-russian-pop < eurodance, 80s-pop
+russian-indie-electronic < 80s-soviet-rock, coldwave-darkwave
+
+# Expérimental et BO
+electronic-pioneers <
+plunderphonics-sound-collage < electronic-pioneers
+contemporary-avant-garde < electronic-pioneers, free-improvisation
+minimalism < electronic-pioneers
+neoclassical-modern-classical < minimalism, ambient
+drone-experimental-ambient < minimalism, ambient
+dark-ambient < industrial-music, ambient
+field-recordings-soundscapes < electronic-pioneers
+industrial-music < experimental-rock-avant-rock, electronic-pioneers
+noise-power-electronics < industrial-music
+glitch-microsound < idm, electronic-pioneers
+exotica-space-age-pop < big-band
+film-music <
+video-game-music < film-music

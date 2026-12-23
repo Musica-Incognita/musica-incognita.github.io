@@ -26,9 +26,9 @@ masqués par défaut et affichés dans ce bloc.
 - Ligne 1 : logo + nom du site sur deux lignes (`--t-title-mob` ; sous 360 px, logo seul, nom gardé pour les lecteurs d'écran), puis la
   recherche, qui prend le reste ; ses suggestions occupent toute la largeur de l'écran. Tant que la recherche a le focus,
   le nom du site se replie en `--dur` (le logo reste) et la recherche s'élargit ; l'inverse en la quittant (sans animation si l'utilisateur réduit les animations).
-- Ligne 2 : cinq pastilles à icône seule de même largeur, qui se partagent toute la ligne, à `--s-2` l'une de l'autre : « Filtres »
-  (avec badge du nombre de filtres actifs : pastille `--link`), « Artiste au hasard », « Classement », « Carte », « Paramètres » (même tiroir que sur ordinateur).
-- Masqués : le bouton ☰, les libellés de « Classement », « Carte » et « Artiste au hasard », la touche `/`.
+- Ligne 2 : six pastilles à icône seule de même largeur, qui se partagent toute la ligne, à `--s-2` l'une de l'autre (`--s-1` jusqu'à 360 px) : « Filtres »
+  (avec badge du nombre de filtres actifs : pastille `--link`), « Artiste au hasard », « Classement », « Carte », « Graphe » (site principal seulement : cinq pastilles sur le classique), « Paramètres » (même tiroir que sur ordinateur).
+- Masqués : le bouton ☰, les libellés de « Classement », « Carte », « Graphe » et « Artiste au hasard », la touche `/`.
 - Champs en `--t-lead` (16 px), pour éviter le zoom automatique d'iOS ; texte d'aide en `--t-ui`.
 
 ## Filtres en tiroir

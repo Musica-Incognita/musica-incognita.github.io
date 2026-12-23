@@ -27,7 +27,7 @@ dans [LICENSE](../../LICENSE) (code) et [LICENSE-DATA.md](../../LICENSE-DATA.md)
 _site/index.html, 404.html       pages (gabarit src/index.html)
 _site/artist/, subgenre/, …      une page par adresse, avec titre, description et image d'aperçu en anglais
 _site/robots.txt                 moteurs de recherche exclus (avec <meta name="robots" content="noindex">)
-_site/assets/app.css, app.js     tirés de src/style.css, et de src/app.js suivi de src/main.js
+_site/assets/app.css, app.js     tirés de src/style.css, et de src/app.js suivi de src/main.js et src/graph.js
 _site/assets/db.js               données (window.MI_DB, base compacte)
 _site/docs/design-system/        catalogue des composants
 _site/api/                       API statique (JSON, scripts/api.py)

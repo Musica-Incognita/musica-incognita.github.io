@@ -136,6 +136,18 @@ Screenshot: [web-ranking.png](screenshots/web-ranking.png), [mobile-ranking.png]
    data-fit`, recomputed when the width changes). With countries: for each, its artists as pills on three
    rows, then “Show the other N” (`data-rows="3"`).
 
+## Genealogy `#/graph` (`/graph/`), trial of 4.1
+Main site only; code in `src/graph.js`, links in `data/lineage.txt`. Links to it: “Graph” button in the header, figures line in the band of a family, “General information” of a subgenre (no room for a sixth link in the mobile footer).
+1. `.ph` band, then `.gr-bar`: search field (`#graphFind`, families and subgenres only; empty, the list of families), and, on a family or a subgenre, a button to its page.
+2. `/graph/`: the families and their strongest influences. A region with traditional music has two boxes of the same colour, to the same page: “Traditional” (`.gr-b.trad`, framed, at the very top) and “Modern”, further down. In all the trees, an arrowhead at the child's end of each line.
+   `/graph/<family>/`: its subgenres (traditional music framed, at the top) and those of other families from which they come directly.
+   `/graph/<subgenre>/`: under its own heading, its main line on a single line (`.gr-line`: the oldest ancestors, “…” from the first one that the tree shows, then the last three; “…” unfolds it; it scrolls sideways if it has to; no line if the tree shows the starting point), then up to three generations of ancestors above and two of descendants
+   below (12 direct descendants at first, “Show all” beyond that).
+3. `.gr-frame` drawing (SVG): family tree from top to bottom, right-angled lines, links of one parent on a shared trunk; a generation wider than
+   the page takes several rows, laid out again when the width changes; it scrolls sideways only if it has to. Boxes `.gr-b` in the colour of their family (`--f-2`, the centre in `--fs`), thick line
+   for the main origin, thin line for another influence. Hover or focus: the links of the box stand out. A click makes the
+   box the centre; a click on the centre opens the subgenre. Boxes without an artist that passes the filters are dimmed.
+
 ## About `#/about`
 1. `.ph` band: breadcrumb, “About” (no subtitle). Full-width `.lead.wide`
    introduction.

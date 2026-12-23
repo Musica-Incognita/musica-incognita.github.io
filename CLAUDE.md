@@ -43,6 +43,8 @@ French: `docs/X.md` and `docs/fr/X.md` (same tree), `README.md` and `README.fr.m
   `src/i18n/classical/`. Scripts: `common.write_site()`
   writes each site, `build.py` calls it for both, with the data and pages of `scripts/classical.py` and the API of `classical_api.py`; `icons.py` and `og.py` draw the images of both. Its own files: `data/classical/`,
   `src/classical.js`, `src/i18n/classical/`, `src/static/classical/` (logo, icons), `docs/classical*.md`, `tests/**/test_classical*.py`. GitHub Pages serves only the root `404.html`: under `/classical/`, it displays the classical site's.
+- Genealogy (`#/graph`, trial of 4.1, main site only): `src/graph.js` (added after `main.js` by `common.script()`), links in `data/lineage.txt`
+  (`read_lineage()` in `build.py`: one line per family and subgenre, to be added with every new one, `*` before a traditional one). The user may drop it: keep it apart.
 - World map (`#/map`, `mapPage()` / `buildMap()` in `src/app.js`): background `src/static/assets/world.js`
   (`window.MI_WORLD`, versioned) written by `scripts/worldmap.py` from Natural Earth 50m (public domain, cache
   `data/cache/raw/naturalearth/` not in git), Equal Earth projection, Antarctica removed, micro-states as dots, areas without an ISO code joined to a country (`PART_OF`: Somaliland, Northern Cyprus). To be run again
@@ -109,7 +111,7 @@ where the artists come from, supporting files, procedures). Rules not to forget:
 ## Interface
 
 - Vanilla JS. The code works with routes `#/`, `#/family/<family>`, `#/subgenre/<subgenre>`, `#/artist/<artist>`,
-  `#/ranking`, `#/map`, `#/about`, `#/api` (`route()`), and writes its links that way. The visible address is a real path
+  `#/ranking`, `#/map`, `#/graph`, `#/graph/<family or subgenre>`, `#/about`, `#/api` (`route()`), and writes its links that way. The visible address is a real path
   (`/artist/<artist>/`): `fixLinks()` rewrites the links, `go()` navigates through the history without reloading. Old
   addresses are not redirected (version 3: no aliases, no `#/…` links, no `?fem=1`). Always navigate with `go()`, never `location.hash`.
   Filters in the query string (`country`, `comp`, `decade`, `subgenre`, `ranked`: English names, same keys as `st`; version 3), read again by `readFilters()` on

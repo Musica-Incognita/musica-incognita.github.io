@@ -257,6 +257,7 @@ Marge latérale du contenu : `--gutter` = `clamp(16px, 3vw, 40px)`. Marge haute 
 | `--focus-offset` | 2 px | Décalage du contour de focus |
 | `--underline-offset` | 3 px | Décalage du soulignement des liens |
 | `--link-line` | 45 % | Part de la couleur du lien dans le soulignement permanent des liens gris du texte |
+| `--o-faint` | 0,2 | Liens de la généalogie qui ne concernent pas la case survolée (`.gr-frame.hot`) |
 | `--o-dim` | 0,4 | Opacité d'un élément atténué (`.dim`) |
 | `--o-soft` | 0,7 | Opacité de la croix des sélections (1 au survol) |
 

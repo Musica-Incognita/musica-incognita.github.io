@@ -11,7 +11,7 @@ ONE_LEVEL = 1.08  # large surfaces (hovered row): visible, without being heavy
 OUTLINE = 1.9  # buttons in light mode: white, set off by their outline
 THEMES = ("light", "dark")
 PAGES = ("/", "/family/rock/", "/family/classical/", "/subgenre/trip-hop/", "/artist/the-beatles/", "/artist/black-sabbath/", "/artist/portishead/",
-         "/ranking/", "/map/?country=BE", "/about/", "/api/", "/?country=BE&comp=f", "/not-found/")
+         "/ranking/", "/map/?country=BE", "/graph/", "/graph/death-metal/", "/about/", "/api/", "/?country=BE&comp=f", "/not-found/")
 if os.environ.get("MI_FAST"):  # check.py --fast
     PAGES = ("/", "/artist/portishead/", "/ranking/")
 

@@ -14,7 +14,7 @@ function unpack(d) {
   const ids = d.artists.map(a => a.id);
   d.artists.forEach(a => { if (a.type in TYPES) a.type = TYPES[a.type]; });
   d.artists.forEach(a => { a.sim = a.sim.map(x => typeof x === 'number' ? [ids[x], 's'] : [ids[x[0]], x[1]]); });
-  d.subgenres.forEach(s => { s.artists = s.artists.map(i => ids[i]); });
+  d.subgenres.forEach(s => { s.artists = s.artists.map(i => ids[i]); s.from = s.from.map(i => d.subgenres[i].id); });
   // album of the ranking: [artist, position among their albums, rank if tied]; the rest comes from the artist's page
   d.charts.albums = d.charts.albums.map(([i, k, r], n) => { const a = d.artists[i], { t, y, c } = a.albums[k];
     return { t, ar: a.name, a: a.id, ...(y && { y }), r: r || n + 1, ranks: c.map(x => { const [l, p] = x.split(' #'); return [l, +p]; }) }; });
@@ -501,7 +501,7 @@ function famPage(id) {
   albs.sort((p, q) => q.n - p.n || p.best - q.best);
   // header: number of critics' rankings, their publishers on hover (the full list would be too long)
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › ${esc(f.name)}</div><h2>${esc(f.name)}</h2>
-   <div class="sub-t">${T('common.n_subgenres', { n: f.subs.length })} · ${nArt(Object.keys(pos).length)} · ${T('common.n_albums', { n: Object.keys(pos).reduce((n, x) => n + A[x].albums.length, 0) })}</div>
+   <div class="sub-t">${T('common.n_subgenres', { n: f.subs.length })} · ${nArt(Object.keys(pos).length)} · ${T('common.n_albums', { n: Object.keys(pos).reduce((n, x) => n + A[x].albums.length, 0) })} · <a href="#/graph/${id}">${T('graph.see')}</a></div>
    <div class="clip"><p class="lead">${T('family.subgenres_list', { list: f.subs.map(sLink).join(' · ') })}</p></div>
    <h3 class="sec">${T('family.key_artists')} <small>· ${T('family.all_subgenres')}</small></h3>
    ${artistTable(top, a => pos[a.id].sid, FAM_TOP)}
@@ -561,6 +561,7 @@ function subPage(id) {
     <tr><th>${T('subgenre.origins')}</th><td>${topC.join(', ')}</td></tr>
     <tr><th>${T('common.artists')}</th><td>${ar.length}</td></tr>
     <tr><th>${T('common.composition')}</th><td>${COMPS.filter(k => ns[k]).map(k => `${ns[k]} <span class="inline-ico comp-${k}">${ICO[k]}</span>`).join(' · ')}</td></tr>
+    <tr><th>${T('graph.lineage')}</th><td><a href="#/graph/${id}">${T('graph.see')}</a></td></tr>
     ${related.length ? `<tr><td colspan="2"><div class="hd">${T('subgenre.neighbouring_subgenres')}</div>${related.map(sLink).join(' · ')}</td></tr>` : ''}
    </table></div>
   </div></div>`;
@@ -678,6 +679,8 @@ function pageOf(h, word, key) {
   if (h === '#/about') return { html: aboutPage(), title: T('common.about'), stay: true };
   if (h === '#/api') return { html: apiPage(), title: 'API', stay: true };
   if (h === '#/map') return { html: mapPage(), title: T('common.world_map'), roll: true };
+  if (h === '#/graph') return { html: graphPage(), title: T('graph.title'), stay: true };
+  if (word === 'graph') { const x = S[key] || F[key]; return x ? { html: graphPage(key), title: `${x.name} - ${T('graph.graph')}`, fam: x.family || key } : lost; }
   if (h === '#/') return { html: home(), title: anyFilter() ? T('common.filtered_search') : '', stay: true };
   return lost;
 }
@@ -691,6 +694,7 @@ function afterRender(h, w, word, key) {
   const sl = $('#simList'); if (sl) foldRows(sl, n => T('artist.show_more_artists', { n }));
   const famL = $('#famList'); if (famL) foldRows(famL, n => T('subgenre.show_more_subgenres', { n }));
   if (word === 'subgenre') discList(key);
+  if ($('#graphBox')) mountGraph(key);
   const fm = $('#famMore');  // collapsed key artists of a family
   if (fm) fm.onclick = () => { const o = fm.getAttribute('aria-expanded') !== 'true';
     w.querySelectorAll('tr[data-more]').forEach(r => r.hidden = !o); fm.setAttribute('aria-expanded', o);
