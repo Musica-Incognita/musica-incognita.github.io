@@ -60,7 +60,7 @@ Capture : [web-family.png](../../design-system/screenshots/web-family.png).
    largeur, collée au bandeau, au-dessus de la discographie.
 3. « Discographie de base » (avec « N/M avec les filtres » si besoin) : introduction `.hat` et liste sans numéros
    (`ol.al.plain`) d'un album par artiste, pour tous les artistes du sous-genre (pas de tableau d'artistes : il
-   répétait ces albums) ; puis `.al-s` : artiste (icône de composition), pays en dessous ;
+   répétait ces albums) ; puis `.al-s` : badges de classement affichés par l'étoile, artiste (icône de composition), pays en dessous ;
    liens d'écoute centrés verticalement. En face de l'introduction (`.disc-h` ; en dessous sur mobile), le tri `#discSort`
    (`.lsw.sz-sm`) : « Recommandés » (ordre des seeds, par défaut), « Plus anciens », « Plus récents » (année de l'album
    affiché ; à année égale, ordre recommandé ; sans année : à la fin). Seuls les 10 premiers sont affichés (`DISC_TOP`),

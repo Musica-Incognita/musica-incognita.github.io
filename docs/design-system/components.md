@@ -331,11 +331,11 @@ Variants:
   on the album and its line of rankings, like the number (`grid-template-areas` areas, `align-self:center`; on mobile, on the album's line, with the rankings
   across the full width);
   `--g-1` background on hover.
-- Title in `--t-lead` 500 (italics cancelled; on the artist page, `--t-lg` 600), year, ★, listening links; on the artist page, ranking badges on a second
+- Title in `--t-lead` 500 (italics cancelled; on the artist page, `--t-lg` 600), year, ★, listening links; ranking badges on a second
   line `.al-c` (flex, `--s-1` gap), hidden at first: the star is a `button.star`
   (`aria-expanded`, `aria-controls`) that shows or hides it; solid star on hover and when the line is visible.
 - `.plain` variant (core discography of a subgenre): no numbers;
-  under the album, `.al-s` (`--t-ui` `--mut`): artist (composition icon), then country on the next line.
+  under the album, `.al-s` (`--t-ui` `--mut`): rankings (`.al-c`, same star button), artist (composition icon), then country on the next line.
 - Album outside the decade filters: dimmed row `.dim` (`--o-dim` opacity).
 
 ## Small elements

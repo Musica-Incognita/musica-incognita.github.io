@@ -181,7 +181,7 @@ const aLink = (a, from) => `<a href="#/artist/${a.id}"${from ? ` data-from="#/su
 const sLink = id => `<a href="#/subgenre/${id}">${esc(S[id].name)}</a>`;
 const pickOf = (a, sub) => { const p = a.albums[(S[sub] && S[sub].picks && S[sub].picks[a.id]) || 0];
   return p && albumFilter() && !albumOk(p) ? (a.albums.find(x => albumOk(x)) || p) : p; };
-// star of a ranked album: names of the rankings on hover; on the artist page (id), a button that shows or hides
+// star of a ranked album: names of the rankings on hover; in the album lists of the artist and subgenre pages (id), a button that shows or hides
 // the row of ranking badges (#id), hidden at first to keep the list light
 const star = (x, id) => !x || !x.c ? '' : id
   ? ` <button type="button" class="star" aria-expanded="false" aria-controls="${id}" title="${esc(x.c.map(chartName).join(' · '))}" aria-label="${T('artist.show_rankings')}">${ICO_STAR}</button>`
@@ -190,7 +190,7 @@ const albumTxt = (x, id) => x ? `<i>${esc(x.t)}</i> (${x.y || '?'})${x.k ? `<spa
 const listen = (a, x) => { if (!a || !x) return '';
   const q = encodeURIComponent(a.name.replace(/\s*\([^)]*\)$/, '') + ' ' + x.t.replace(/\s*\[[^\]]*\]/g, ''));
   return listenBtn(q); };
-// star of the artist page: shows or hides the rankings of the album (solid star when they are visible)
+// star of an album list: shows or hides the rankings of the album (solid star when they are visible)
 document.addEventListener('click', e => { const b = e.target.closest('button.star[aria-controls]'); if (!b) return;
   const on = b.getAttribute('aria-expanded') !== 'true';
   b.setAttribute('aria-expanded', on); $('#' + b.getAttribute('aria-controls')).hidden = !on;
@@ -201,6 +201,8 @@ const chartOf = c => { const m = c.match(/^(.*) #(\d+)$/), l = m && DB.charts.li
 const chartName = c => { const o = chartOf(c); return o ? o[0].short + ' #' + o[1] : c; };
 const ctag = c => { const o = chartOf(c);
   return `<span class="tag c" title="${esc(o ? o[0].name : c)}">${esc(chartName(c))}</span>`; };
+// row of ranking badges of an album, hidden at first (shown by its star)
+const chartRow = (x, id) => x.c?.length ? `<div class="al-c" id="${id}" hidden>${x.c.map(ctag).join('')}</div>` : '';
 // pills; fams: family of each (its links take its colour), otherwise that of the page; tips: tooltip of
 // each (its link covers the whole pill: the tooltips of its elements would not be shown)
 const inl = (items, fams, tips) => items.length ? `<ul class="inl">${items.map((x, i) => `<li${fams ? ` data-fam="${fams[i]}"` : ''}${tips ? ` title="${esc(tips[i])}"` : ''}>${x}</li>`).join('')}</ul>` : '';
@@ -548,8 +550,8 @@ function subPage(id) {
   <h3 class="sec">${T('subgenre.core_discography')}${shown.length !== ar.length ? ` <small>· ${T('subgenre.shown_with_filters', { shown: shown.length, total: ar.length })}</small>` : ''}</h3>
   <div class="disc-h"><p class="hat">${T('subgenre.core_discography_note')}</p>${shown.length > 1 ? `<div class="lsw sz-sm" id="discSort" role="group" aria-label="${T('subgenre.sort_albums')}">
     ${[['rec', T('subgenre.sort_recommended')], ['old', T('subgenre.sort_oldest')], ['new', T('subgenre.sort_newest')]].map(([v, n]) => `<button type="button" data-v="${v}">${n}</button>`).join('')}</div>` : ''}</div>
-  ${shown.length ? `<ol class="al plain" id="discList">${shown.filter(a => a.albums[0]).map(a => { const x = pickOf(a, id);
-    return `<li data-y="${x.y || ''}"><span class="al-t">${albumTxt(x)}</span>${listen(a, x)}<div class="al-s"><div>${aLink(a)}</div><div>${countryF(a.country)}</div></div></li>`; }).join('')}</ol>${shown.length > DISC_TOP + 1 ? '<button class="all" id="discMore"></button>' : ''}` : `<p class="empty">${T('table.none')}</p>`}
+  ${shown.length ? `<ol class="al plain" id="discList">${shown.filter(a => a.albums[0]).map((a, i) => { const x = pickOf(a, id);
+    return `<li data-y="${x.y || ''}"><span class="al-t">${albumTxt(x, x.c?.length && 'alc-' + i)}</span>${listen(a, x)}<div class="al-s">${chartRow(x, 'alc-' + i)}<div>${aLink(a)}</div><div>${countryF(a.country)}</div></div></li>`; }).join('')}</ol>${shown.length > DISC_TOP + 1 ? '<button class="all" id="discMore"></button>' : ''}` : `<p class="empty">${T('table.none')}</p>`}
   <h3 class="sec">${T('subgenre.other_in_family', { family: `<a href="#/family/${f.id}">${esc(f.name)}</a>` })}</h3>
   ${inl(f.subs.filter(x => x !== id).map(sLink)).replace('<ul ', '<ul id="famList" ')}</div>
   <div class="pg-info">
@@ -581,7 +583,7 @@ function artistPage(id) {
   // album, then listening link on the same line; rankings on a second line, shown by the star
   // 5 albums or more: the first 3, then “Show more” (4 albums or fewer: all of them, the button would reveal only one)
   const fold = a.albums.length >= 5;
-  const albLi = (x, i) => `<li${fold && i >= 3 ? ' data-more hidden' : ''} class="${albumFilter() && !albumOk(x) ? 'dim' : ''}"><span class="al-t">${albumTxt(x, x.c?.length && 'alc-' + i)}</span>${listen(a, x)}${x.c?.length ? `<div class="al-c" id="alc-${i}" hidden>${x.c.map(ctag).join('')}</div>` : ''}</li>`;
+  const albLi = (x, i) => `<li${fold && i >= 3 ? ' data-more hidden' : ''} class="${albumFilter() && !albumOk(x) ? 'dim' : ''}"><span class="al-t">${albumTxt(x, x.c?.length && 'alc-' + i)}</span>${listen(a, x)}${chartRow(x, 'alc-' + i)}</li>`;
   const ed = a.albums.filter(x => !x.ch), chA = a.albums.filter(x => x.ch);
   // album highlighted in the subgenre shown (picks, choice of the seeds): first
   const pick = a.albums[s0.picks?.[a.id]], albs = (ed.length ? ed.concat(chA) : chA).sort((x, y) => (y === pick) - (x === pick));

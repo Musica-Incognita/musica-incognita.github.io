@@ -699,9 +699,9 @@ ol.al li:has(>.al-c:not([hidden]),>.al-s)>:is(.al-c,.al-s){grid-area:c}
 ol.al li:has(>.al-c:not([hidden]),>.al-s)>.ls{grid-area:ls;align-self:center}
 /* number centred vertically too (over the whole height of the row, margins included) */
 ol.al li:has(>.al-c:not([hidden]),>.al-s)::before{top:0;bottom:0;display:flex;align-items:center}
-/* artist page: ranking badges on their own line, below the album and its listening link */
+/* ranking badges on their own line, below the album (artist page: in the li; core discography: at the top of .al-s) */
 .al-c{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:var(--s-1);margin-top:var(--s-1)}
-.al-c .tag{margin:0}
+.al-c .tag,.al-s .al-c .tag{margin:0}
 .al-c[hidden]{display:none}
 /* below the album: artist (composition icon), then country (core discography of a subgenre) */
 .al-s{grid-column:1/-1;display:grid;gap:var(--s-0);margin-top:var(--s-1);font-size:var(--t-ui);color:var(--mut)}

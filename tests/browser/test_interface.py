@@ -195,6 +195,26 @@ class Interface(PageTest):
         star.click()
         expect(row).to_be_hidden()
 
+    def test_star_shows_the_rankings_in_the_core_discography(self):
+        # subgenre page: same star, rankings between the title of the album and its artist, still right once sorted
+        p = self.page
+        self.open("/subgenre/bossa-nova/?lang=fr")
+        album = p.locator("#discList > li", has_text="Getz/Gilberto")
+        star, row = album.locator("button.star"), album.locator(".al-c")
+        for order in ("rec", "old"):
+            with self.subTest(order=order):
+                p.click(f'#discSort [data-v="{order}"]')
+                expect(row).to_be_hidden()
+                star.click()
+                expect(row.locator(".tag.c").first).to_be_visible()
+                expect(p.locator("#discList .al-c:visible")).to_have_count(1)
+                expect(star).to_have_attribute("aria-expanded", "true")
+                title, badges, artist = (album.locator(s).bounding_box() for s in (".al-t", ".al-c", ".al-s a"))
+                self.assertLessEqual(title["y"] + title["height"], badges["y"])
+                self.assertLessEqual(badges["y"] + badges["height"], artist["y"])
+                star.click()
+                expect(row).to_be_hidden()
+
     def test_albums_collapsed_from_five(self):
         # 5 albums or more: 3 shown, “Show more” reveals the others; 4 or fewer: all of them, without a button
         p = self.page

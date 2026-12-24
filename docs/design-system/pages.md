@@ -60,7 +60,7 @@ Screenshot: [web-family.png](screenshots/web-family.png).
    width, against the band, above the discography.
 3. “Core discography” (with “N/M with the filters” if needed): `.hat` introduction and unnumbered list
    (`ol.al.plain`) of one album per artist, for every artist in the subgenre (no table of artists: it would repeat those
-   albums); then `.al-s`: artist (composition icon), country below;
+   albums); then `.al-s`: ranking badges shown by the star, artist (composition icon), country below;
    listening links centred vertically. Opposite the introduction (`.disc-h`; below it on mobile), the sort order `#discSort`
    (`.lsw.sz-sm`): “Recommended” (order of the seeds, the default), “Oldest”, “Newest” (year of the album shown; at the same
    year, recommended order; no year: at the end). Only the first 10 are shown (`DISC_TOP`), followed by the `.all` button

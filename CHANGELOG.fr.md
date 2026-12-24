@@ -13,6 +13,7 @@ chiffre compte les commits publiés depuis ce tag (voir les paramètres du site)
 - Deux groupes ajoutés : Freak Kitchen (Suède), dans « Metal progressif & djent » et « Shred & metal néo-classique », et John Butler Trio (Australie), dans « Jam bands ».
 - Un article Wikipédia pour 15 artistes qui n'en avaient pas (Klein + M.B.O., Bimbo, Plach Yeremii, Gurejele, Joey le Soldat, Obito, Swingrowers…), parfois dans leur langue, parfois celui de leur meneur ; sept artistes sont désormais identifiés sur MusicBrainz.
 - Trois liens de parenté erronés retirés (2Pac, DMX et The Notorious B.I.G. présentés comme frères, Jennifer Lopez comme mariée à Puff Daddy & the Family).
+- Page d'un sous-genre : dans la discographie de base, un clic sur l'étoile d'un album classé affiche ses classements sous son titre, comme sur la page d'un artiste.
 
 ## 4.0.0 (2026-12-20)
 
