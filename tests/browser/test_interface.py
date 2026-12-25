@@ -331,7 +331,7 @@ class Interface(PageTest):
     def test_never_show_more_for_a_single_artist(self):
         # 3 lines and a single hidden artist: collapsed to 2 lines, the rest behind “Show more”
         p = self.page
-        p.set_viewport_size({"width": 1150, "height": 900})  # 2 columns, 7 artists: the last one would be alone on the 4th line
+        p.set_viewport_size({"width": 1090, "height": 900})  # 2 columns, 7 artists: the last one would be alone on the 4th line
         self.open("/artist/the-beatles/?country=GB&comp=m&lang=fr")
         list_, button = p.locator("#simList"), p.locator("#simList + button.all")
         expect(button).to_be_visible()
@@ -401,14 +401,14 @@ class Interface(PageTest):
         # desktop: the three buttons all have their text or none; mobile: logo and search, then five pills of the same width, 8 px apart
         p = self.page
         for lang in ("en", "es", "fr"):
-            for w in (1600, 1251, 1250, 1100, 1000, 801):
+            for w in (1600, 1251, 1250, 1100, 1001):
                 with self.subTest(lang=lang, width=w):
                     p.set_viewport_size({"width": w, "height": 800})
                     self.open(f"/?lang={lang}")
                     texts = self.js("['#rnd', '#rank', '#mapbtn'].map(s => [...document.querySelectorAll(s + ' span:not(.star)')].some(e => e.offsetWidth > 0))")
                     self.assertEqual(texts, [w > 1250] * 3)
                     self.assertEqual(self.js("[document.documentElement.scrollWidth - innerWidth, new Set([...document.querySelectorAll('header>:is(.btn,.searchwrap)')].filter(e => e.offsetWidth).map(e => Math.round(e.getBoundingClientRect().top))).size]"), [0, 1])
-            for w in (800, 390, 360, 320):
+            for w in (1000, 820, 390, 360, 320):
                 with self.subTest(lang=lang, width=w):
                     p.set_viewport_size({"width": w, "height": 800})
                     self.open(f"/?lang={lang}")
@@ -461,7 +461,7 @@ class Interface(PageTest):
                     self.open(f"{u}{'&' if '?' in u else '?'}lang=fr")
                     button = p.locator("#toTop")
                     expect(button).to_be_hidden()
-                    if u.startswith("/artist") and size["width"] > 800:  # only the central part scrolls, once the lists are expanded
+                    if u.startswith("/artist") and size["width"] > 1000:  # only the central part scrolls, once the lists are expanded
                         p.click("#albMore")
                         self.js("document.querySelector('.pg-main').scrollTo(0, 9999)")
                         if self.js("document.querySelector('.pg-main').scrollTop <= innerHeight / 2"):
@@ -512,7 +512,7 @@ class Interface(PageTest):
         for width, indent in ((1400, 20), (390, 16)):
             self.page.set_viewport_size({"width": width, "height": 900})
             self.open("/artist/bob-dylan/?lang=fr")
-            g, d, l, r, n, e = self.js("""(() => { const b = s => document.querySelector(s).getBoundingClientRect(), x = innerWidth > 800;
+            g, d, l, r, n, e = self.js("""(() => { const b = s => document.querySelector(s).getBoundingClientRect(), x = innerWidth > 1000;
               const li = b('.art-s ol.al li'), s = getComputedStyle(document.querySelector('.art-s ol.al li'), '::before');
               return [x ? b('aside').right : 0, x ? b('.infobox').left : innerWidth, li.left, li.right, parseFloat(s.left), li.right - b('.art-s ol.al li .ls').right]; })()""")
             self.assertLessEqual(max(abs(g - l), abs(d - r)), 1, width)
@@ -520,12 +520,12 @@ class Interface(PageTest):
             self.assertLessEqual(self.js("document.documentElement.scrollWidth - innerWidth"), 0)
             # core discography of a subgenre: same thing; ranking: up to the edge of the page (cards on mobile)
             self.open("/subgenre/trip-hop/?lang=fr")
-            g, d, l, r, t, e = self.js("""(() => { const b = s => document.querySelector(s).getBoundingClientRect(), x = innerWidth > 800, li = b('ol.al li');
+            g, d, l, r, t, e = self.js("""(() => { const b = s => document.querySelector(s).getBoundingClientRect(), x = innerWidth > 1000, li = b('ol.al li');
               return [x ? b('aside').right : 0, x ? b('.infobox').left : innerWidth, li.left, li.right, b('ol.al li .al-t').left - li.left, li.right - b('ol.al li .ls').right]; })()""")
             self.assertLessEqual(max(abs(g - l), abs(d - r)), 1, width)
             self.assertEqual([round(t), round(e)], [indent, indent], width)
             self.assertLessEqual(self.js("document.documentElement.scrollWidth - innerWidth"), 0)
-            if width > 800:
+            if width > 1000:
                 for u, n in (("/family/jazz/?lang=fr", 3), ("/about/?lang=fr", 3), ("/api/?lang=fr", 2), ("/?lang=fr&country=BE&decade=1990", None)):
                     self.open(u)
                     gaps = self.js("""[...document.querySelectorAll('#main .tbl, #main ol.al')].map(x => { const r = x.getBoundingClientRect();
@@ -750,7 +750,7 @@ class Interface(PageTest):
         a = ["rock", "hard-rock-heavy-metal-grunge", "metal", "punk", "blues", "jazz", "country-folk"]
         b, c = ["hip-hop-rap-rnb", "pop", "asian-pop", "french-chanson-pop", "soul-funk"], ["electronic", "drum-bass", "bass-music"]
         d = ["reggae-caribbean", "latin-america", "africa", "middle-east-maghreb-asia", "western-northern-europe", "eastern-europe-balkans", "experimental-soundtracks"]
-        for w, expected in ((1920, [a, b + c, d]), (1400, [a, b + c, d]), (1300, [a + b, c + d]), (1050, [a + b, c + d]), (900, [a + b + c + d]), (390, [a + b + c + d])):
+        for w, expected in ((1920, [a, b + c, d]), (1400, [a, b + c, d]), (1300, [a + b, c + d]), (1050, [a + b, c + d]), (900, [a + b, c + d]), (744, [a + b, c + d]), (600, [a + b + c + d]), (390, [a + b + c + d])):
             for lang in ("en", "fr"):
                 with self.subTest(width=w, lang=lang):
                     self.page.set_viewport_size({"width": w, "height": 900})
@@ -820,7 +820,7 @@ class Interface(PageTest):
     def test_logo_centred_on_the_filter_column(self):
         # logo and site name in the middle of the open column; they do not move when it is collapsed
         p = self.page
-        for width in (1400, 820):
+        for width in (1400, 1001):
             p.set_viewport_size({"width": width, "height": 900})
             self.open("/?lang=fr")
             logo, column = p.locator("#brand").bounding_box(), p.locator("#side").bounding_box()

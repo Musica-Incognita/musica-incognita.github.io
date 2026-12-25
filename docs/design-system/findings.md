@@ -18,7 +18,7 @@ keeps a record of each finding and of what was done.
 | 8 | `style` attribute on family cards; suggestions shown through `style.display` | Fixed | Family colours in a generated style sheet (`[data-fam]`), set by the `data-fam` attribute; suggestions opened by the `.open` class. No `style` attribute and no `.style` left in the code |
 | 9 | Duplicate `.crumb` rule | Fixed | A single rule |
 | 10 | `.hlink` class without any style | Fixed | Removed from the HTML |
-| 11 | Outdated comment in `src/style.css` (deleted artifact, breakpoint at 1180 px) | Fixed | Refers to `docs/design-system/`, states the only breakpoint (800 px) and lists the component names |
+| 11 | Outdated comment in `src/style.css` (deleted artifact, breakpoint at 1180 px) | Fixed | Refers to `docs/design-system/`, states the only breakpoint (800 px then, 1,000 px today) and lists the component names |
 | 12 | Two mechanisms to hide mobile elements | Fixed | A single one: `.mob`, `.drawer-top` and `#ov` are hidden by default and shown in the mobile block; the `min-width: 801px` query is gone |
 | 13 | No stable component names | Fixed | Table of names and selectors at the top of [components.md](components.md), repeated in the header comment of `src/style.css` |
 | 14 | Computation and values of family colours only in code comments | Fixed | Described in [foundations.md](foundations.md#family-colours), with the table of values |

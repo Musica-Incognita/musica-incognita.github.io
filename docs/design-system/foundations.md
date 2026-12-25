@@ -284,7 +284,7 @@ The three scales `--ctl-h-*`, `--icon-*` and `--check-*` feed the xs to xl sizes
 | `--foot-p` | 15 px | 15 px | Top and bottom margin of the footer (`--s-4` minus `--bw`) |
 | `--side-w` | 280 px | (drawer) | Width of the filter column |
 | `--infobox-w` | 300 px | 100% | Width of the infobox (subgenre) |
-| `--info-col-w` | 380 px | 100% | General information column (artist and subgenre pages) |
+| `--info-col-w` | 380 px (320 px up to a 1,250 px screen) | 100% | General information column (artist and subgenre pages) |
 | `--band-h` / `--foot-h` | measured | - | Heights of the band and the footer, written by `src/app.js` (`#dyn` style sheet): height of the sticky `.pg-box` block |
 | `--top-h` / `--title-h` | - | measured | Heights of the header and of the title (ranking, map), written by `src/app.js` (`#dyn`): position of the stuck bands |
 | `--cut-lines` | - | 5 | Lines shown of the subtitle of the filtered search |
@@ -296,7 +296,8 @@ The three scales `--ctl-h-*`, `--icon-*` and `--check-*` feed the xs to xl sizes
 | `--pg-min-w` | 60 px | 60 px | Smallest width of a hundred in the scrolling strip of the ranking pages |
 | `--pg-third` | a third | a third | Width of a hundred in that strip, between `--pg-min-w` and `--pg-w`: three at a time on a phone |
 | `--name-pad` | ≈ 27px | - | Mobile, artist page with no band or member to show: margin above and below the name (the empty line shared out) |
-| `--info-unit` | computed | 0 | Share of height of one line of text in the artist page infobox (block in 10 shares) |
+| `--info-unit` | computed | 0 | Share of height of one line of text in the artist page infobox (block in `--info-lines` shares) |
+| `--info-lines` | 10 (14 from 1,001 to 1,250 px) | 0 | Lines of text reserved in the artist page infobox |
 | `--cap-p` | `--s-4` minus half of `--sub-h`, plus `--cap-more`; between `--s-1` and `--s-4` | `--s-4` | Top and bottom margin of the infobox caption |
 | `--sub-h` | measured | 0 | Height of the artist page subtitle (bands or members; at least one line) |
 | `--cap-more` | `--s-1` (0 below 640 px high) | 0 | Margin added above and below the caption |
@@ -340,7 +341,7 @@ Outside the `:root` block, only these structural values are still written direct
 design choice): `0`; `1` (full opacity, `flex:1`, `border-image` slicing); `-1` in a `calc()` that negates a token;
 `100%`, `1fr`, `minmax(0, …)`; centring with `top:50%` + `translateY(-50%)`; `width:1%` (column fitted to its content);
 `-105%` (drawer off screen); grid line numbers (`grid-area`); the four columns of figures in the home page band; the
-`800px` threshold of media queries and those of container queries (a CSS variable cannot be used there); the geometry of SVG icons (`viewBox`,
+`1000px` threshold of media queries and those of container queries (a CSS variable cannot be used there); the geometry of SVG icons (`viewBox`,
 `stroke-width`). Everything else goes through a token. The automatic check also looks for unitless numbers (weights,
 z-index, line heights, angles).
 

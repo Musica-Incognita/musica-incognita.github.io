@@ -286,7 +286,7 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--foot-p` | 15 px | 15 px | Marge haute et basse du pied de page (`--s-4` moins `--bw`) |
 | `--side-w` | 280 px | (tiroir) | Largeur de la colonne des filtres |
 | `--infobox-w` | 300 px | 100 % | Largeur de l'infobox (sous-genre) |
-| `--info-col-w` | 380 px | 100 % | Colonne des informations générales (fiches artiste et sous-genre) |
+| `--info-col-w` | 380 px (320 px jusqu'à un écran de 1 250 px) | 100 % | Colonne des informations générales (fiches artiste et sous-genre) |
 | `--band-h` / `--foot-h` | mesurées | - | Hauteurs du bandeau et du pied de page, écrites par `src/app.js` (feuille `#dyn`) : hauteur du bloc collant `.pg-box` |
 | `--top-h` / `--title-h` | - | mesurées | Hauteurs de l'en-tête et du titre (classement, carte), écrites par `src/app.js` (`#dyn`) : position des bandeaux collés |
 | `--cut-lines` | - | 5 | Lignes affichées du sous-titre de la recherche filtrée |
@@ -298,7 +298,8 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--pg-min-w` | 60 px | 60 px | Plus petite largeur d'une centaine dans la bande défilante des pages du classement |
 | `--pg-third` | un tiers | un tiers | Largeur d'une centaine dans cette bande, entre `--pg-min-w` et `--pg-w` : trois à la fois sur un téléphone |
 | `--name-pad` | ≈ 27px | - | Mobile, fiche artiste sans groupe ni membre à afficher : marge au-dessus et au-dessous du nom (place de la ligne vide partagée) |
-| `--info-unit` | calcul | 0 | Part de hauteur d'une ligne de texte de l'infobox de la fiche artiste (bloc en 10 parts) |
+| `--info-unit` | calcul | 0 | Part de hauteur d'une ligne de texte de l'infobox de la fiche artiste (bloc en `--info-lines` parts) |
+| `--info-lines` | 10 (14 de 1 001 à 1 250 px) | 0 | Lignes de texte réservées dans l'infobox de la fiche artiste |
 | `--cap-p` | `--s-4` moins la moitié de `--sub-h`, plus `--cap-more` ; entre `--s-1` et `--s-4` | `--s-4` | Marge haute et basse de la légende de l'infobox |
 | `--sub-h` | mesuré | 0 | Hauteur du sous-titre de la fiche artiste (groupes ou membres ; une ligne au moins) |
 | `--cap-more` | `--s-1` (0 sous 640 px de haut) | 0 | Marge ajoutée en haut et en bas de la légende |
@@ -342,7 +343,7 @@ Hors du bloc `:root`, seules ces valeurs structurelles restent écrites telles q
 pas un choix de design) : `0` ; `1` (opacité pleine, `flex:1`, découpe de `border-image`) ; `-1` dans un `calc()` qui
 inverse un token ; `100%`, `1fr`, `minmax(0, …)` ; le centrage `top:50%` + `translateY(-50%)` ; `width:1%` (colonne
 ajustée à son contenu) ; `-105%` (tiroir hors écran) ; les numéros de lignes de grille (`grid-area`) ; les quatre
-colonnes de chiffres du bandeau d'accueil ; le seuil `800px` des media queries et ceux des container queries (une
+colonnes de chiffres du bandeau d'accueil ; le seuil `1000px` des media queries et ceux des container queries (une
 variable CSS n'y est pas utilisable) ; la géométrie des icônes SVG (`viewBox`, `stroke-width`). Tout le reste passe par un token. Le contrôle
 automatique cherche aussi les nombres sans unité (graisses, z-index, interlignes, angles).
 

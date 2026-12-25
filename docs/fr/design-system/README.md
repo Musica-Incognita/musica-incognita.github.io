@@ -16,8 +16,8 @@ Ce dossier décrit le design system du site. Il est né d'un état des lieux (d�
 | [foundations.md](foundations.md) | Principes, tokens (couleurs, typographie, espacements, rayons, traits, ombres, dimensions, durée), couleurs de famille, icônes, logo, drapeaux |
 | [components.md](components.md) | Échelle des tailles xs à xl, variantes génériques, inventaire des composants : boutons, champs, menus flottants, pastilles, filtres, bandeaux, cartes, tableaux, infobox, listes d'albums… |
 | [pages.md](pages.md) | Gabarits des pages (accueil, famille, sous-genre, artiste, classement, à propos, 404) et ordre de leurs blocs |
-| [web.md](web.md) | Mise en page sur ordinateur (plus de 800 px de large) |
-| [mobile.md](mobile.md) | Différences sur mobile (800 px de large ou moins) |
+| [web.md](web.md) | Mise en page sur ordinateur (plus de 1 000 px de large) |
+| [mobile.md](mobile.md) | Différences sur mobile et tablette à la verticale (1 000 px de large ou moins) |
 | [Catalogue](https://musica-incognita.github.io/docs/design-system/catalogue.fr.html) | Catalogue visuel : tous les composants dans toutes les tailles (xs à xl) et variantes (généré par `scripts/catalogue.py` lors de la construction ; mise en page : `catalogue.css`) |
 | [findings.md](findings.md) | Écarts relevés pendant l'état des lieux et corrections apportées |
 | [screenshots/](../../design-system/screenshots/) | Captures de référence, web et mobile, thèmes clair et sombre, refaites à chaque version majeure ou mineure (voir ci-dessous) |

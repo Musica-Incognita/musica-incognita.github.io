@@ -304,7 +304,7 @@ Variantes :
   hauteur, libellés et valeurs centrés verticalement), texte `--t-body`, légende `--t-lg` centrée, cellules en
   `--s-3` / `--s-5`. Jamais de barre de défilement dans le bloc : il s'agrandit si son contenu l'exige (longue liste
   de sous-genres voisins).
-  - Ordinateur : colonne `.pg-info` (`--info-col-w`, 380 px) à droite de `.pg-main` (fiche artiste : albums,
+  - Ordinateur : colonne `.pg-info` (`--info-col-w`, 380 px, 320 sur écran moyen) à droite de `.pg-main` (fiche artiste : albums,
     proches ; sous-genre : discographie, voir aussi), du filet du bandeau au pied de page, collée au bord
     droit, filet gauche `--line`. Le bloc est collant sous l'en-tête et le filet de famille, d'au moins la hauteur de
     l'écran moins l'en-tête, le bandeau et le pied de page (`--band-h`, `--foot-h` : mesurés par `src/app.js`, écrits
@@ -319,7 +319,7 @@ Variantes :
   (composition, année) réserve 1 ligne de texte, `tr.l2` (Wikipédia, origine, genres, famille) 2 lignes (`--v-lines`) ; la valeur (`.v`) est coupée au-delà (texte entier en infobulle) et
   centrée verticalement comme le libellé, sans marge haute ni basse fixe :
   une valeur sur 2 lignes réduit l'espace autour d'elle, jamais la hauteur de la ligne (le tableau n'est pas étiré). Valeur absente : mention grise `.na` (« Pas d’article Wikipédia », « Non
-  renseigné »). Sur ordinateur, les lignes se partagent la hauteur du bloc en 10 parts (`--info-unit`), sans
+  renseigné »). Sur ordinateur, les lignes se partagent la hauteur du bloc en 10 parts, 14 sur écran moyen (`--info-unit`), sans
   descendre sous leurs lignes de texte : sur un écran bas, l'espace autour du texte disparaît, la page ne défile pas.
   Bandeau avec sous-titre : la légende cède en marges (`--cap-p`) la plus
   grande part de la hauteur de celui-ci (`--sub-h`). Mobile : lignes de texte réservées plus `--s-6`.

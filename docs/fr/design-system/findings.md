@@ -18,7 +18,7 @@ garde la trace de chaque constat et de ce qui a été fait.
 | 8 | Attribut `style` sur les cartes de famille ; suggestions affichées par `style.display` | Corrigé | Couleurs de famille dans une feuille générée (`[data-fam]`), posées par l'attribut `data-fam` ; suggestions ouvertes par la classe `.open`. Plus aucun attribut `style` ni `.style` dans le code |
 | 9 | Règle `.crumb` en double | Corrigé | Une seule règle |
 | 10 | Classe `.hlink` sans style | Corrigé | Retirée du HTML |
-| 11 | Commentaire de `src/style.css` périmé (artefact supprimé, rupture à 1180 px) | Corrigé | Renvoie à `docs/design-system/`, annonce le seul point de rupture (800 px) et liste les noms des composants |
+| 11 | Commentaire de `src/style.css` périmé (artefact supprimé, rupture à 1180 px) | Corrigé | Renvoie à `docs/design-system/`, annonce le seul point de rupture (800 px alors, 1 000 px aujourd'hui) et liste les noms des composants |
 | 12 | Deux mécanismes pour masquer les éléments du mobile | Corrigé | Un seul : `.mob`, `.drawer-top` et `#ov` sont masqués par défaut et affichés dans le bloc mobile ; la requête `min-width: 801px` est supprimée |
 | 13 | Pas de nom de composant stable | Corrigé | Tableau des noms et sélecteurs en tête de [components.md](components.md), repris dans le commentaire d'en-tête de `src/style.css` |
 | 14 | Calcul et valeurs des couleurs de famille seulement dans les commentaires du code | Corrigé | Décrits dans [foundations.md](foundations.md#couleurs-de-famille), avec le tableau des valeurs |

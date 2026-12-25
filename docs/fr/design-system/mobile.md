@@ -1,8 +1,8 @@
-# Mise en page sur mobile (800 px ou moins)
+# Mise en page sur mobile (1 000 px ou moins)
 
 *[English](../../design-system/mobile.md) · Français*
 
-Tout ce qui n'est pas listé ici est identique à l'ordinateur. Règles dans le bloc `@media (max-width:800px)` de
+Tout ce qui n'est pas listé ici est identique à l'ordinateur. Règles dans le bloc `@media (max-width:1000px)` de
 `src/style.css` : c'est le seul point de rupture. Les éléments propres au mobile (`.mob`, `aside .drawer-top`) sont
 masqués par défaut et affichés dans ce bloc.
 
@@ -47,7 +47,7 @@ masqués par défaut et affichés dans ce bloc.
   en hauteur dans le bandeau, qui garde la même hauteur.
 - Famille, sous-genre et artiste : pas de fil d'Ariane, pour un bandeau moins haut ; la famille et le sous-genre restent accessibles dans le bloc des informations.
 - Famille, sous-genre, artiste, recherche filtrée, « À propos » et API : le bandeau entier (`.ph.stay`, avec son filet) reste collé sous l'en-tête au défilement, sans aucun mouvement.
-- Accueil : une seule colonne de cartes ; chiffres clés plus serrés (`--s-4`). Au défilement, le bandeau passe de déplié à replié : titre et introduction sortent de l'écran, seuls les chiffres clés se collent sous l'en-tête, au-dessus des cartes. Le triangle pointe alors vers le bas : il ramène en haut, bandeau déplié.
+- Accueil : une seule colonne de cartes, deux sur tablette (contenu de 676 px ou plus) ; chiffres clés plus serrés (`--s-4`). Au défilement, le bandeau passe de déplié à replié : titre et introduction sortent de l'écran, seuls les chiffres clés se collent sous l'en-tête, au-dessus des cartes. Le triangle pointe alors vers le bas : il ramène en haut, bandeau déplié.
 - Bandeaux collés : pas sur un écran de moins de 480 px de haut (téléphone couché), qu'ils rempliraient.
 - Classement et carte du monde : le fil d'Ariane et le titre ne bougent pas, le sous-titre glisse dessous, puis le filet
   multicolore (`.ph-line.rainbow`) se colle sous le titre (`.ph.roll`, `.ph-t`).

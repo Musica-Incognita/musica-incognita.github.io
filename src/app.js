@@ -550,7 +550,7 @@ document.addEventListener('click', e => {
   if (toRoute(p) === '#/map') mapReset();
   e.preventDefault(); go(p, false, a.closest('[data-from]')?.dataset.from); });
 // mobile: filter drawer. Closed, its fields are out of reach (inert); open, the rest of the page is
-const mobile = matchMedia('(max-width:800px)');
+const mobile = matchMedia('(max-width:1000px)');
 function drawer(open, focus) {
   const was = document.body.classList.contains('nav');
   document.body.classList.toggle('nav', open); $('#menu').setAttribute('aria-expanded', open);

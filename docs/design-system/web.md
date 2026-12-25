@@ -1,4 +1,4 @@
-# Desktop layout (more than 800 px)
+# Desktop layout (more than 1,000 px)
 
 *English · [Français](../fr/design-system/web.md)*
 
@@ -33,7 +33,7 @@
 - Order: logo + title (centred over the open filter column; they do not move when it is folded) · search (takes all the remaining space) · “Random artist” · “Album ranking” ·
   “Map” · “Settings” (cogwheel: theme and language). Buttons are as wide as their text, with the same
   `--s-3` gap between each of them and the search.
-- Medium screen, to stay on one line: from 801 to 1,250 px, “Random artist”, “Album ranking” and “Map” all become round
+- Medium screen, to stay on one line: from 1,001 to 1,250 px, “Random artist”, “Album ranking” and “Map” all become round
   icon-only buttons together (label in a tooltip): either every button has its text, or none.
 - The star of “Album ranking” has the colour of the other icons (gold everywhere else).
 - Filter column: “Filters” title and, on the right, a button to fold it (arrow pointing outwards); once folded, it
@@ -48,5 +48,6 @@
 - **Tables**: real tables, visible headers, row hover.
 
 ## Breakpoints
-- 800 px: switch to the mobile layout (see [mobile.md](mobile.md)).
+- 1,000 px: switch to the mobile layout (see [mobile.md](mobile.md)); below that, the filters and the information column would leave too little room for the albums.
+- From 1,001 to 1,250 px (tablet on its side): information column of 320 px instead of 380; on the artist page, long values on three lines instead of two if the screen is more than 700 px high.
 - Home page columns: depending on the width of the content, not of the screen (container `.fams`): two from 676 px, three from 1022 px.

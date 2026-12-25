@@ -47,10 +47,28 @@ class Mobile(PageTest):
                 self.page.set_viewport_size({"width": 1280, "height": 800})
                 expect(self.page.locator("#main .crumb")).to_be_visible()
 
+    def test_tablet(self):
+        # tablets: the albums always have at least 380 px and nothing is cut on the right; upright, filters as a drawer and
+        # the families of the home page in two columns
+        p = self.page
+        for w, h in ((744, 1133), (820, 1180), (1000, 1200), (1001, 768), (1024, 768), (1180, 820)):
+            p.set_viewport_size({"width": w, "height": h})
+            for u in ("/subgenre/shoegaze/", "/artist/the-beatles/", "/ranking/", "/family/rock/"):
+                with self.subTest(page=u, width=w):
+                    self.open(u + "?lang=fr")
+                    self.assertEqual(self.inert("#side"), w <= 1000)
+                    room, right = self.js("""(() => { const l = document.querySelector('ol.al') || document.querySelector('table.wt'), r = l.getBoundingClientRect();
+                      return [r.width, Math.max(...[...l.querySelectorAll('.ls')].map(e => e.getBoundingClientRect().right)) - (document.querySelector('.pg-info') && innerWidth > 1000 ? document.querySelector('.pg-info').getBoundingClientRect().left : innerWidth)]; })()""")
+                    self.assertGreaterEqual(room, 380)
+                    self.assertLessEqual(right, 0)
+            if w <= 1000:
+                self.open("/?lang=fr")
+                self.assertEqual(self.js("getComputedStyle(document.querySelector('.cols')).gridTemplateColumns.split(' ').length"), 2)
+
     def test_settings_as_a_drawer(self):
         # every screen: drawer coming from the right; the rest of the page out of reach; closed with Close, Esc, the veil or “About”
         p, menu, btn, close = self.page, self.page.locator("#setmenu"), self.page.locator("#settings"), self.page.locator("#setclose")
-        for w in (1600, 801, 800, 390, 320):
+        for w in (1600, 1001, 1000, 390, 320):
             with self.subTest(width=w):
                 p.set_viewport_size({"width": w, "height": 700})
                 self.open("/ranking/?lang=fr")
@@ -67,7 +85,7 @@ class Mobile(PageTest):
                 expect(menu).to_be_hidden()
                 expect(btn).to_be_focused()
                 self.assertEqual([self.inert("header"), self.inert(".layout"), self.inert("main")], [False] * 3)
-                self.assertEqual(self.inert("#side"), w <= 800)  # filter drawer closed
+                self.assertEqual(self.inert("#side"), w <= 1000)  # filter drawer closed
         btn.click()
         self.choose_lang("en", close=False)  # a choice does not close it
         expect(menu).to_be_visible()
@@ -259,7 +277,7 @@ class Mobile(PageTest):
           Object.defineProperty(Element.prototype, 'scrollHeight', { configurable: true, get() {
             return getComputedStyle(this).display === 'inline' ? Math.round(this.getBoundingClientRect().height) : d.get.call(this); } }); })()""")
         hidden = "[...document.querySelectorAll('.ph .lists > span')].map(e => e.hidden)"
-        for w in (1400, 801):
+        for w in (1400, 1001):
             with self.subTest(width=w):
                 self.page.set_viewport_size({"width": w, "height": 900})
                 self.open("/ranking/?lang=fr")
@@ -279,7 +297,7 @@ class Mobile(PageTest):
           return { lines: new Set(seen.map(e => Math.round(r(e).top))).size, cut: seen.some(e => e.scrollWidth > e.clientWidth), arrows: f.length, scrolls: s.scrollWidth > s.clientWidth,
             edges: f.length ? [f[0].left, innerWidth - f[3].right] : [], visible: b.width / c.width, centre: (c.left + c.right - b.left - b.right) / 2, page: document.documentElement.scrollWidth - innerWidth }; })()"""
         for lang in ("en", "es", "fr"):
-            for w in (1600, 1280, 1000, 801, 800, 390, 375, 360, 320):
+            for w in (1600, 1280, 1001, 820, 800, 390, 375, 360, 320):
                 with self.subTest(lang=lang, width=w):
                     p.set_viewport_size({"width": w, "height": 800})
                     self.open(f"/ranking/?lang={lang}&page=5")
@@ -324,7 +342,7 @@ class Mobile(PageTest):
         # the site's name folds away gradually, the logo stays, the search takes the space; the reverse when leaving it
         measure = """(() => { const r = s => document.querySelector(s).getBoundingClientRect(), q = r('#q');
           return [r('header .brand-t').width, q.left, q.right, r('header').height, r('#menu').top, r('#brand').left, document.documentElement.scrollWidth - innerWidth]; })()"""
-        for w in (800, 430, 390, 361, 320):
+        for w in (1000, 820, 430, 390, 361, 320):
             with self.subTest(width=w):
                 self.page.set_viewport_size({"width": w, "height": 700})
                 self.open("/?lang=fr")

@@ -516,7 +516,7 @@ class App(Base):
         h = p.evaluate("[...document.querySelectorAll('.tiles > .col')].map(c => c.offsetHeight)")
         self.assertLess(max(h) / min(h), 1.4, h)
         expect(p.locator(".portal h4 a > svg")).to_have_count(8)
-        p.set_viewport_size({"width": 1000, "height": 900})
+        p.set_viewport_size({"width": 900, "height": 900})
         expect(p.locator(".tiles > .col")).to_have_count(2)
         self.assertEqual(sorted(len(c) for c in p.evaluate(cols)), [4, 4])
         p.click("#homeby [data-v=family]")

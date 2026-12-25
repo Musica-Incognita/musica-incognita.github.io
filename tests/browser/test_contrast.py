@@ -74,7 +74,7 @@ class Contrast(PageTest):
                 self.assertEqual(self.measure("""
                   const els = [...document.querySelectorAll('.btn:not(.quiet), .pill, .tag, .ls a, .ls button, ul.inl li, .ms .sel > span, .lsw, .fold-n:not(:empty), kbd, code, .filt')];
                   // narrow strip of the ranking pages: neighbouring hundreds as quiet buttons, like .quiet
-                  const quiet = e => innerWidth <= 800 && e.matches('.pg-strip .btn:not(.solid)');
+                  const quiet = e => innerWidth <= 1000 && e.matches('.pg-strip .btn:not(.solid)');
                   return els.filter(e => visible(e) && !quiet(e) && !e.closest('.portal, pre')).filter(e => !standsOut(e, e.parentElement)).map(label).slice(0, 8);"""), [])
 
     def test_hovered_rows(self):

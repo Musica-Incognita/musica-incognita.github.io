@@ -1,8 +1,8 @@
-# Mobile layout (800 px or less)
+# Mobile layout (1,000 px or less)
 
 *English · [Français](../fr/design-system/mobile.md)*
 
-Anything not listed here is identical to the desktop. Rules are in the `@media (max-width:800px)` block of
+Anything not listed here is identical to the desktop. Rules are in the `@media (max-width:1000px)` block of
 `src/style.css`: it is the only breakpoint. Mobile-only elements (`.mob`, `aside .drawer-top`) are hidden by default and
 shown in that block.
 
@@ -47,7 +47,7 @@ shown in that block.
   in the band, which keeps the same height.
 - Family, subgenre and artist: no breadcrumb, for a lower band; the family and the subgenre stay within reach in the information block.
 - Family, subgenre, artist, filtered search, About and API: the whole band (`.ph.stay`, with its rule) stays stuck under the header when scrolling, without moving at all.
-- Home page: a single column of cards; key figures closer together (`--s-4`). When scrolling, the band goes from expanded to collapsed: title and introduction leave the screen, only the key figures stick under the header, above the cards. The triangle then points down: it goes back to the top, expanded.
+- Home page: a single column of cards, two on a tablet (content of 676 px or more); key figures closer together (`--s-4`). When scrolling, the band goes from expanded to collapsed: title and introduction leave the screen, only the key figures stick under the header, above the cards. The triangle then points down: it goes back to the top, expanded.
 - Stuck bands: not on a screen less than 480 px high (phone held sideways), which they would fill.
 - Ranking and world map: breadcrumb and title do not move, the subtitle slides beneath them, then the rainbow rule
   (`.ph-line.rainbow`) sticks under the title (`.ph.roll`, `.ph-t`).

@@ -14,6 +14,7 @@ number counts the commits published since that tag (see the site's settings).
 - A Wikipedia article for 15 artists who had none linked (Klein + M.B.O., Bimbo, Plach Yeremii, Gurejele, Joey le Soldat, Obito, Swingrowers…), sometimes in their own language, sometimes that of their leader; seven artists are now identified on MusicBrainz.
 - Three wrong family ties removed (2Pac, DMX and The Notorious B.I.G. were shown as brothers, Jennifer Lopez as married to Puff Daddy & the Family).
 - Subgenre page: in the core discography, a click on the star of a ranked album shows its rankings below its title, as on an artist's page.
+- Tablets, on both sites: held upright, they get the mobile layout, with the filters in a drawer and two columns of families on the home page; on their side, the information column is narrower. The albums are no longer squeezed between the filters and the general information.
 
 ## 4.0.0 (2026-12-20)
 

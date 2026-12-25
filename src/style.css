@@ -28,7 +28,7 @@
    TYPE Archivo 800 (titles) + Inter (text)
    LAYOUT top bar + filters on the left; page as a tinted band then content; mobile: filters as a drawer, tables as cards
    SCALES: use only the variables below (design system described in docs/design-system/);
-   breakpoint: 800px (mobile).
+   breakpoint: 1000px (mobile).
    COMPONENTS (stable names, see docs/design-system/components.md): button, language selector, link button,
    search field, multiple-choice list, floating menu, pill sm / md, ranking badge, listening links,
    inline list, style tree, page band, home band, filter band, family card,
@@ -103,7 +103,7 @@
      header, band, footer) minus the caption, in 10 shares (2 rows of 1 line, 4 of 2 lines; the height of a cell
      includes its rule). Subtitle of the band (--sub-h, bands or members): the caption gives up in margins (minus --cap-more)
      nearly all of its height, the rows keep the same height for everyone */
-  --info-unit:calc((var(--viewport-h) - var(--header-h) - var(--band-h) - var(--foot-h) - var(--cap-h)) / 10);--sub-h:0px;--cap-more:var(--s-1);--cap-p:clamp(var(--s-1),var(--s-4) - var(--sub-h) / 2 + var(--cap-more),var(--s-4));--cap-h:calc(2 * var(--cap-p) + var(--t-lg) * var(--lh-snug));--name-pad:calc((var(--s-4) + var(--s-1) + var(--t-ui) * var(--lh-body) + var(--s-3)) / 2);--band-h:0px;--top-h:0px;--title-h:0px;--cut-lines:5;--list-lines:3;--pg-w:82px;--pg-min-w:60px;--pg-third:calc(100% / 3);--foot-sep:calc(2 * var(--s-3) + var(--s-1));--foot-fs:min(var(--t-xs),(100vw - 2 * var(--gutter)) / 26.5);--intro-fs:min(var(--t-ui),(100vw - 2 * var(--gutter)) / 26.2);--foot-h:0px;--crumb-shift:calc(var(--gutter) / -2);--alb-p:calc(var(--gutter) + var(--crumb-shift));--rk-pos-w:30em;--res-art-w:26%;--res-orig-w:max(124px,15vw);--res-lk-w:clamp(160px,14vw,192px);--rk-pos-lines:3;--wt-lines:2;--gutter:clamp(16px,3vw,40px);
+  --info-unit:calc((var(--viewport-h) - var(--header-h) - var(--band-h) - var(--foot-h) - var(--cap-h)) / var(--info-lines));--info-lines:10;--sub-h:0px;--cap-more:var(--s-1);--cap-p:clamp(var(--s-1),var(--s-4) - var(--sub-h) / 2 + var(--cap-more),var(--s-4));--cap-h:calc(2 * var(--cap-p) + var(--t-lg) * var(--lh-snug));--name-pad:calc((var(--s-4) + var(--s-1) + var(--t-ui) * var(--lh-body) + var(--s-3)) / 2);--band-h:0px;--top-h:0px;--title-h:0px;--cut-lines:5;--list-lines:3;--pg-w:82px;--pg-min-w:60px;--pg-third:calc(100% / 3);--foot-sep:calc(2 * var(--s-3) + var(--s-1));--foot-fs:min(var(--t-xs),(100vw - 2 * var(--gutter)) / 26.5);--intro-fs:min(var(--t-ui),(100vw - 2 * var(--gutter)) / 26.2);--foot-h:0px;--crumb-shift:calc(var(--gutter) / -2);--alb-p:calc(var(--gutter) + var(--crumb-shift));--rk-pos-w:30em;--res-art-w:26%;--res-orig-w:max(124px,15vw);--res-lk-w:clamp(160px,14vw,192px);--rk-pos-lines:3;--wt-lines:2;--gutter:clamp(16px,3vw,40px);
   --search-w:720px;--text-w:72ch;--label-w:40%;--menu-h:280px;--sugg-h:60vh;--sugg-w:calc(100vw - 2 * var(--s-3));--drawer-w:min(330px,86vw);
   --hero-pad:clamp(var(--s-6),3.5vw,var(--s-9));--chev:6px;--chev-gap:5px;--chev-bw:1.6px;--chev-rot:45deg;--clip-lines:2;--tile-lines:3;--inline-ico-shift:-.14em;--star-shift:-.22em;--inline-ico-size:1em;--viewport-h:100vh;
   --dur:.2s;--dur-side:.3s;--ease-side:cubic-bezier(.2,.7,.2,1);
@@ -827,7 +827,7 @@ sup{font-size:var(--sup-size);line-height:0}
 .cl li[hidden]{display:none}
 .cl li a{font-weight:var(--fw-medium)}
 .cl li>span{color:var(--mut);font-size:var(--t-sm);white-space:nowrap}
-@media (max-width:800px){
+@media (max-width:1000px){
   .vers{grid-template-columns:auto minmax(0,1fr)}
   .vers>div{gap:var(--s-0) var(--s-3)}
   .vers em{grid-column:1/-1}
@@ -838,14 +838,14 @@ sup{font-size:var(--sup-size);line-height:0}
   .tabs .ord i{display:none}
 }
 /* information column of a composer or a work: the table goes down to the footer; for a composer, the last row (repertoires) takes the height left */
-@media (min-width:801px){
+@media (min-width:1001px){
   .pg-info.fill{display:flex;flex-direction:column}
   .fill .pg-box{flex:1}
   .fill.last tr:last-child{height:100%}
 }
 /*[/classical]*/
 /* ---------- mobile: header on two rows, filters as a drawer, tables as cards ---------- */
-@media (max-width:800px){
+@media (max-width:1000px){
   :root{--ctl-h-xs:32px;--ctl-h-sm:36px;--ctl-h-md:44px;--check:var(--check-lg);--map-ratio:3/2;--logo-size:36px;--alb-p:var(--gutter)}
   :root.classical{--logo-size:44px;--t-script:22px}
   /* album lists: listening links on the line of the album, rankings over the full width */
@@ -919,7 +919,6 @@ sup{font-size:var(--sup-size);line-height:0}
   .art-s ol.al li{font-size:var(--t-lead)}
   .pg-info .infobox tr[class^="l"]>*{height:calc(var(--v-lines) * var(--lh-body) * var(--t-body) + var(--s-6))}  /* mobile: lines of text reserved and margin */
   .art-s ol.al i,.art-s ol.al li::before{font-size:var(--t-md)}
-  .cols{grid-template-columns:minmax(0,1fr)}
   table.wt,table.wt tbody{display:block}
   table.wt tr:first-child{display:none}
   table.wt tr{--el:var(--g-3);--el-gold:var(--gold-3)}
@@ -942,7 +941,7 @@ sup{font-size:var(--sup-size);line-height:0}
 }
 /* mobile: bands stuck below the header when the page scrolls (--top-h, --title-h: measured by src/app.js). They are
    stuck where they already are at the top of the page: no movement when the scrolling starts. Not on a very low screen (phone held sideways): they would fill it */
-@media (max-width:800px) and (min-height:480px){
+@media (max-width:1000px) and (min-height:480px){
   /* family, subgenre, artist (their rule in the same element), filtered search, “About” and API */
   .ph.stay{position:sticky;top:var(--top-h);z-index:var(--z-sticky)}
   .ph.fam.stay{border-bottom:var(--bw-accent) solid var(--fs)}
@@ -962,7 +961,7 @@ sup{font-size:var(--sup-size);line-height:0}
 }
 /* desktop: button of the filter column at the top right (arrow pointing outwards: collapse); collapsed, the
    column becomes a rail that keeps only this button (menu: expand). Width animated by src/app.js */
-@media (min-width:801px){
+@media (min-width:1001px){
   /* artist and subgenre pages: content on the left, information column to the right of the band down to the footer */
   main>div.w:has(>.pg){display:flex;flex-direction:column}
   .pg{flex:1;display:grid;grid-template-columns:minmax(0,1fr) var(--info-col-w);grid-template-rows:auto 1fr;margin:calc(-1 * var(--s-6)) calc(-1 * var(--gutter)) 0 0}
@@ -1024,8 +1023,10 @@ sup{font-size:var(--sup-size);line-height:0}
   aside.anim{overflow:hidden}
   #burger svg{transition:opacity var(--dur-side) var(--ease-side)}
 }
-/* medium screen: the three buttons lose their text at the same time (label as a tooltip), round like “Settings” */
-@media (min-width:801px) and (max-width:1250px){#rnd span,#rank span:not(.star),#people span,#mapbtn span{display:none}#rnd,#rank,#people,#mapbtn{width:var(--c-h);padding:0}}
+/* medium screen, unless it is low: long values of the information column on three lines instead of two (4 rows of 3 lines, 2 of 1) */
+@media (min-width:1001px) and (max-width:1250px) and (min-height:701px){:root{--info-lines:14}.pg-info .infobox tr.l2{--v-lines:3}}
+/* medium screen: narrower information column, the albums keep the space; the three buttons lose their text at the same time (label as a tooltip), round like “Settings” */
+@media (min-width:1001px) and (max-width:1250px){:root{--info-col-w:320px}#rnd span,#rank span:not(.star),#people span,#mapbtn span{display:none}#rnd,#rank,#people,#mapbtn{width:var(--c-h);padding:0}}
 /* very small screens: the name no longer fits next to the buttons, only the logo stays (name kept for screen readers);
    map: “Random country” tightened, otherwise the zoom buttons go off the screen */
 @media (max-width:360px){.hero .figs div{font-size:var(--t-2xs)}.disc-h .lsw button{padding-inline:var(--s-1)}.portal.other .o-figs{padding-inline:var(--s-3);font-size:var(--t-2xs)}.map-bar>.btn{padding-inline:var(--s-2)}header .brand-t{position:absolute;width:var(--bw);height:var(--bw);overflow:hidden;clip-path:inset(50%);white-space:nowrap}}

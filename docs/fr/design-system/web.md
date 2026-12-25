@@ -1,4 +1,4 @@
-# Mise en page sur ordinateur (plus de 800 px)
+# Mise en page sur ordinateur (plus de 1 000 px)
 
 *[English](../../design-system/web.md) · Français*
 
@@ -33,7 +33,7 @@
 - Ordre : logo + titre (centrés sur la colonne des filtres ouverte ; ils ne bougent pas quand elle est repliée) · recherche (prend toute la place restante) · « Artiste au hasard » · « Classement des albums » ·
   « Carte » · « Paramètres » (roue dentée : thème et langue). Les boutons ont la largeur de leur texte, avec le même
   écart `--s-3` entre chacun et avec la recherche.
-- Écran moyen, pour rester sur une ligne : de 801 à 1 250 px, « Artiste au hasard », « Classement des albums » et « Carte »
+- Écran moyen, pour rester sur une ligne : de 1 001 à 1 250 px, « Artiste au hasard », « Classement des albums » et « Carte »
   deviennent ensemble des boutons ronds à icône seule (libellé en infobulle) : tous les boutons ont leur texte, ou aucun.
 - L'étoile de « Classement des albums » a la couleur des autres icônes (dorée partout ailleurs).
 - Colonne des filtres : titre « Filtres » et, à droite, bouton pour la replier (flèche vers l'extérieur) ; repliée, elle
@@ -48,5 +48,6 @@
 - **Tableaux** : vrais tableaux, en-têtes visibles, survol de ligne.
 
 ## Points de rupture
-- 800 px : passage à la mise en page mobile (voir [mobile.md](mobile.md)).
+- 1 000 px : passage à la mise en page mobile (voir [mobile.md](mobile.md)) ; en dessous, les filtres et la colonne d'informations laisseraient trop peu de place aux albums.
+- De 1 001 à 1 250 px (tablette à l'horizontale) : colonne d'informations de 320 px au lieu de 380 ; sur la fiche artiste, valeurs longues sur trois lignes au lieu de deux si l'écran fait plus de 700 px de haut.
 - Colonnes de l'accueil : selon la largeur du contenu, pas de l'écran (conteneur `.fams`) : deux à partir de 676 px, trois à partir de 1022 px.

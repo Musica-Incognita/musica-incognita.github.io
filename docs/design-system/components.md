@@ -302,7 +302,7 @@ Variants:
   height, labels and values centred vertically), `--t-body` text, centred `--t-lg` caption, cells in
   `--s-3` / `--s-5`. Never a scrollbar in the block: it grows if its content requires it (long list of neighbouring
   subgenres).
-  - Desktop: `.pg-info` column (`--info-col-w`, 380 px) to the right of `.pg-main` (artist page: albums, related
+  - Desktop: `.pg-info` column (`--info-col-w`, 380 px, 320 on a medium screen) to the right of `.pg-main` (artist page: albums, related
     artists; subgenre: discography, see also), from the band's rule to the footer, against the right edge, `--line`
     left rule. The block is sticky under the header and the family rule, at least as high as the screen minus the
     header, the band and the footer (`--band-h`, `--foot-h`: measured by `src/app.js`, written as `:root` tokens in the
@@ -317,7 +317,7 @@ Variants:
   (composition, year) reserves 1 line of text, `tr.l2` (Wikipedia, origin, genres, family) 2 lines (`--v-lines`); the value (`.v`) is cut off beyond that (full text in a tooltip) and
   centred vertically like the label, with no fixed top or bottom margin:
   a value on 2 lines reduces the space around it, never the height of the row (the table is not stretched). Missing value: grey `.na` note (“No Wikipedia article”, “Not
-  available”). On desktop, the rows share the block's height in 10 parts (`--info-unit`), without going below their lines
+  available”). On desktop, the rows share the block's height in 10 parts, 14 on a medium screen (`--info-unit`), without going below their lines
   of text: on a short screen, the space around the text disappears and the page does not scroll.
   Band with a subtitle: the caption gives up most of the subtitle's height (`--sub-h`) from its margins (`--cap-p`).
   Mobile: reserved lines of text plus `--s-6`.
