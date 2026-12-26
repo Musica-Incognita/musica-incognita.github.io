@@ -502,10 +502,12 @@ def read_lineage(text, subgenres, families, warn=print):
         if not line or line.startswith("#"):
             continue
         child, sep, rest = line.partition("<")
-        child, parents = child.strip().removeprefix("*"), [x.strip() for x in rest.split(",") if x.strip()]
+        marked, child, parents = child.strip().startswith("*"), child.strip().removeprefix("*"), [x.strip() for x in rest.split(",") if x.strip()]
         bad = [x for x in [child, *parents] if x not in (fams if child in fams else ids) and not (x == "classical" and x != child)]
         if not sep or bad or child in out or len(set(parents)) < len(parents):
             sys.exit(f"✗ lineage.txt:{ln} unknown or repeated id, or missing “<”: {line}")
+        if marked and child in fams:
+            sys.exit(f"✗ lineage.txt:{ln} “*” is for subgenres, not families: {line}")
         out[child] = parents
     done = set()
     def climb(x, path):

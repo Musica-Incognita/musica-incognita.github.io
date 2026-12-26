@@ -1,4 +1,4 @@
-"""Genealogy of the subgenres (#/graph): families, one family, one subgenre, search field, link from the subgenre page."""
+"""Genealogy of the subgenres (#/graph): families, one family, one subgenre, search of the header, links from the other pages."""
 import re
 import unittest
 
@@ -165,6 +165,18 @@ class Graph(PageTest):
         expect(p).to_have_url(re.compile(r"/graph/delta-blues/"))
         expect(p.locator(".gr-line")).to_have_count(0)  # starting point: no line
 
+    def test_main_line_of_two_genres(self):
+        # regression: “A → … → B” on a phone, although nothing is hidden between them
+        p = self.page
+        for w in (400, 320):
+            p.set_viewport_size({"width": w, "height": 800})
+            self.open("/graph/golden-age-filmi/?lang=en")
+            with self.subTest(width=w):
+                expect(p.locator("#graphLine")).to_have_class("cut")
+                self.assertEqual(p.locator("#graphLine li").all_text_contents(), self.js("mainLine('golden-age-filmi').map(i => G[i].name)"))
+                self.assertTrue(self.js("(e => e.scrollWidth <= e.clientWidth)(document.querySelector('#graphLine'))"))
+                self.assertGreater(min(self.js("[...document.querySelectorAll('#graphLine li>*')].map(e => e.clientWidth)")), 40)  # both can be seen
+
     def test_unfolding_the_main_line_moves_nothing(self):
         # real scrollbars (hidden by default in tests): the strip keeps its height, the text its place
         b = self._pw.chromium.launch(ignore_default_args=["--hide-scrollbars"])
@@ -229,8 +241,33 @@ class Graph(PageTest):
             expect(box.locator("small").last).to_have_css("text-decoration-line", "none")
             self.assertIn("inset", box.evaluate("e => getComputedStyle(e).boxShadow"))
 
+    def test_focused_box_outlined_inside(self):
+        # regression: outline outside the box, hence cut by its <foreignObject>
+        p = self.page
+        self.open("/graph/jungle/?lang=fr")
+        p.locator(".gr-frame").focus()
+        seen = set()
+        for _ in range(p.locator("a.gr-b").count()):
+            p.keyboard.press("Tab")
+            centre, style, width, offset = self.js("(e => { const c = getComputedStyle(e); return [e.matches('.on'), c.outlineStyle, parseFloat(c.outlineWidth), parseFloat(c.outlineOffset)]; })(document.activeElement)")
+            seen.add(centre)
+            self.assertEqual(style, "solid")
+            self.assertLessEqual(width + offset, 0)
+        self.assertEqual(seen, {True, False})
+
+    def test_laid_out_once_when_the_filters_fold(self):
+        # regression: whole tree laid out again at each step of the slide, which froze it
+        p = self.page
+        self.open("/graph/rock/?lang=fr")
+        self.js("(() => { window.__n = 0; new MutationObserver(l => { window.__n += l.some(m => m.addedNodes.length); }).observe(document.querySelector('#graphBox'), { childList: true }); })()")
+        for n in (1, 2):
+            p.click("#burger")
+            p.wait_for_function("n => window.__n >= n && graphW === document.querySelector('#graphBox').clientWidth && !document.querySelector('#side.anim')", arg=n)
+            p.wait_for_timeout(300)
+            self.assertEqual(self.js("window.__n"), n)
+
     def test_no_name_is_cut(self):
-        # the longest names, with “(traditional)” after them, in every language and at both widths of the boxes
+        # every box, in every language and at both widths of the boxes (regression: only the traditional ones had three lines)
         p = self.page
         for w in (1400, 400):
             p.set_viewport_size({"width": w, "height": 900})
@@ -238,7 +275,7 @@ class Graph(PageTest):
                 self.open(f"/graph/?lang={lang}")
                 cut = self.js("""(() => { const box = document.querySelector('#graphBox'), bad = [];
                   for (const f of [null, ...DB.families.map(f => f.id)]) { box.innerHTML = graphDraw(f);
-                    box.querySelectorAll('.gr-b.trad').forEach(a => { const b = a.querySelector('b'); if (b.scrollHeight > b.clientHeight + 1 || a.scrollHeight > a.clientHeight + 1) bad.push(a.innerText); }); }
+                    box.querySelectorAll('.gr-b').forEach(a => { const b = a.querySelector('b'); if (b.scrollHeight > b.clientHeight + 1 || a.scrollHeight > a.clientHeight + 1) bad.push(a.innerText); }); }
                   return bad; })()""")
                 with self.subTest(width=w, lang=lang):
                     self.assertEqual(cut, [])

@@ -145,7 +145,7 @@ Main site only; code in `src/graph.js`, links in `data/lineage.txt`. Links to it
    below (12 direct descendants at first, “Show all” beyond that).
 3. `.gr-frame` drawing (SVG): family tree from top to bottom, right-angled lines, links of one parent on a shared trunk; a line leaves a box and arrives on it where it is straightest, at least 24 px from the corners (`graphStraighten()`); a generation wider than
    the page takes several rows, laid out again when the width changes; it scrolls sideways only if it has to. Boxes `.gr-b` in the colour of their family (`--f-2`, the centre in `--fs`), thick line
-   for the main origin, thin line for another influence. Hover or focus: the links of the box stand out; hover: outline of the box, no underlining. A click makes the
+   for the main origin, thin line for another influence. Hover or focus: the links of the box stand out; hover or keyboard focus: outline inside the box (the drawing would cut it outside), no underlining. A click makes the
    box the centre; the centre itself, marked “Open the page →” instead of its dates, leads to the page of the subgenre. Boxes without an artist that passes the filters are dimmed.
 4. `.gr-leg` legend (`.card` inside): block in the top right corner (`--gr-leg-w`), like the general information of a subgenre: its title right below the rule of the band and in the same colour, no taller than its text, in view while scrolling; up to 1100 px wide and on mobile, card below the drawing.
 

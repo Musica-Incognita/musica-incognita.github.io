@@ -540,7 +540,6 @@ class CompactDatabase(unittest.TestCase):
         self.assertEqual(c["artists"][0][5], [0])
 
 
-@unittest.skipUnless((ROOT / "data" / "db.json").exists(), "data/db.json missing: run build.py")
 class Lineage(unittest.TestCase):
     """read_lineage(): genealogy of the subgenres (data/lineage.txt)."""
 
@@ -552,7 +551,7 @@ class Lineage(unittest.TestCase):
         self.assertEqual(got, {"blues-rock": [], "hard-rock": ["blues-rock"], "doom": ["hard-rock", "blues-rock"], "rock": [], "metal": ["rock"]})
 
     def test_mistakes_stop_the_build(self):
-        for text in ("doom < unknown", "unknown < doom", "doom", "doom <\ndoom <", "doom < hard-rock, hard-rock", "doom < metal", "metal < doom",
+        for text in ("doom < unknown", "unknown < doom", "doom", "doom <\ndoom <", "doom < hard-rock, hard-rock", "doom < metal", "metal < doom", "*metal <",
                      "doom < doom", "doom < hard-rock\nhard-rock < blues-rock\nblues-rock < doom"):
             with self.subTest(text=text), self.assertRaises(SystemExit):
                 self.read(text)
@@ -576,6 +575,7 @@ class Lineage(unittest.TestCase):
         self.assertEqual(seen, ["missing from data/lineage.txt: blues-rock"])
 
 
+@unittest.skipUnless((ROOT / "data" / "db.json").exists(), "data/db.json missing: run build.py")
 class Pages(unittest.TestCase):
     """Preview descriptions of the pages (pages()): they follow the database instead of hard-coded figures or languages."""
 

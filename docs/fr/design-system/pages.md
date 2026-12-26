@@ -145,7 +145,7 @@ Site principal seulement ; code dans `src/graph.js`, liens dans `data/lineage.tx
    en dessous (12 descendants directs d'abord, « Afficher » au-delà).
 3. Dessin `.gr-frame` (SVG) : arbre généalogique de haut en bas, traits à angle droit, liens d'un même parent sur un tronc commun ; un trait part d'une case et y arrive là où il est le plus droit, à 24 px au moins des coins (`graphStraighten()`) ; une génération plus large
    que la page prend plusieurs rangées, recalculées quand la largeur change ; il ne défile en largeur que s'il le faut. Cases `.gr-b` à la couleur de leur famille (`--f-2`, le centre en `--fs`), trait épais
-   pour l'origine principale, trait fin pour une autre influence. Survol ou focus : les liens de la case ressortent ; survol : contour de la case, sans soulignement. Un clic met la
+   pour l'origine principale, trait fin pour une autre influence. Survol ou focus : les liens de la case ressortent ; survol ou focus clavier : contour à l'intérieur de la case (le dessin le couperait à l'extérieur), sans soulignement. Un clic met la
    case au centre ; la case du centre, qui porte « Ouvrir la page → » à la place de ses dates, mène à la page du sous-genre. Les cases sans artiste qui passe les filtres sont estompées.
 4. Légende `.gr-leg` (`.card` à l'intérieur) : bloc en haut à droite (`--gr-leg-w`), comme les informations générales d'un sous-genre : son titre juste sous le filet du bandeau et de la même couleur, pas plus haut que son texte, visible pendant le défilement ; jusqu'à 1100 px de large et sur mobile, carte sous le dessin.
 

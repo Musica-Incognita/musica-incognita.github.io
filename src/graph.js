@@ -12,6 +12,7 @@ const mainLine = id => { const l = [id]; while (G[l[0]].from.length) l.unshift(G
 const GRAPH = { w: 140, h: 64, gx: 14, thin: 6, pad: 4, gap: 16, track: 7, r: 5, port: 10, tip: 4, edge: 24 };  // box, space between boxes, room of a line going through a row; space above and below the horizontal lines, between them, rounded corners, space between two lines arriving at a box, half-width of an arrowhead, distance kept between a line and the corners of a box
 const GRAPH_UP = 3, GRAPH_DOWN = 2, GRAPH_COL = 12;  // generations shown around a subgenre; beyond the first one, only if it has at most GRAPH_COL boxes
 const GRAPH_KIDS = 12;  // direct descendants shown before “Show all”
+const GRAPH_WAIT = 100;  // ms without a change of width before the drawing is laid out again
 let graphAll = null, graphW = 1000;  // subgenre whose direct descendants are all shown; width available for the drawing
 
 // generations: each box one below its last parent; a box without a parent goes right above its first child, or at the very top if it is in “top”
@@ -94,15 +95,15 @@ function graphStraighten(rows, port, width) {
     ends.forEach(([p, x]) => { const d = Math.abs(x - p.out); if (d) c += d < 2 * GRAPH.r ? 1.5 : 1; });
     l.forEach(p => { if (p.near[1].length) ends.forEach(([o, x]) => { if (o !== p && Math.abs(x - p.out) < GRAPH.track - 1) c += 2; }); c += Math.abs(p.out - p.x) / 1000; });
     return c; };
-  const total = () => rows.reduce((t, l) => t + cost(l), 0) + all.reduce((t, n) => t + Math.abs(n.slide), 0) / 1000;
+  // what a move of these nodes can change: the links that arrive on their rows and those that leave them
+  const around = nodes => uniq(nodes.flatMap(n => [n.r - 1, n.r])).reduce((t, r) => t + (r < 0 ? 0 : cost(rows[r])), 0) + uniq(nodes).reduce((t, n) => t + Math.abs(n.slide), 0) / 1000;
   const reach = n => { if (!thin(n)) return [n.x - n.w / 2 + GRAPH.edge, n.x + n.w / 2 - GRAPH.edge];
     const l = rows[n.r], i = l.indexOf(n), room = m => (m.w + n.w) / 2 + GRAPH.track, a = i ? l[i - 1].x + room(l[i - 1]) : GRAPH.pad + 1, b = l[i + 1] ? l[i + 1].x - room(l[i + 1]) : width;
     return a <= n.x && n.x <= b ? [a, b] : [n.x, n.x]; };
   // the points of one long line that are exactly above one another move together
   const run = n => { const l = [n]; for (const side of [0, 1]) for (let m = n; (m = m.near[side].find(o => thin(o) && o.x === n.x && (side ? o.near[0][0] === m : m.near[0][0] === o)));) l.push(m); return l; };
   const meet = l => [Math.max(...l.map(x => x[0])), Math.min(...l.map(x => x[1]))];
-  let now = total();
-  const attempt = (nodes, change) => { const old = nodes.map(n => [n.x, n.out, n.slide]); change(); const t = total(); if (t < now - 1e-6) { now = t; return true; }
+  const attempt = (nodes, change) => { const old = nodes.map(n => [n.x, n.out, n.slide]), before = around(nodes); change(); if (around(nodes) < before - 1e-6) return true;
     nodes.forEach((n, i) => { [n.x, n.out, n.slide] = old[i]; }); return false; };
   const links = all.flatMap(p => p.near[1].map(q => [p, q]));
   for (let k = 0, better = true; better && k < 6; k++) { better = false;
@@ -131,8 +132,8 @@ function drawGraph(boxes, links) {
 }
 const graphTip = id => { const s = G[id], n = kidsOf(id).length;
   return [s.name, s.trad ? T('graph.traditional') : '', s.from.length ? T('graph.comes_from', { v: andList(s.from.map(p => G[p].name)) }) : T('graph.starting_point'), n ? T('graph.led_to', { n }) : ''].filter(Boolean).join(' · '); };
-// without an artist that passes the active filters: dimmed
-const graphHref = id => G[id].other ? '' : `#/graph/${id}`, graphFam = x => x.other ? '' : ` data-fam="${x.fam || x.family}"`;
+const graphHref = id => G[id].other ? '' : `#/graph/${id}`, graphFam = x => x.other ? '' : ` data-fam="${x.fam}"`;
+// off: without an artist that passes the active filters, dimmed
 const graphBox = (id, on) => ({ id, fam: G[id].family, name: G[id].name, note: on ? `${T('graph.open_page')} →` : G[id].era, tip: graphTip(id), on, trad: G[id].trad, other: G[id].other, off: !G[id].other && !G[id].artists.some(x => pass(A[x])),
   href: on ? `#/subgenre/${id}` : graphHref(id) });
 const graphLinks = ids => { const has = new Set(ids); return ids.flatMap(x => G[x].from.map((p, i) => [p, x, !i]).filter(([p]) => has.has(p))); };
@@ -182,7 +183,7 @@ function lineMount() {
   const paint = () => { dots.remove(); ol.classList.remove('cut'); li.forEach(x => { x.hidden = false; }); fold.hidden = true; if (!long()) return;
     fold.hidden = false; fold.setAttribute('aria-expanded', open); fold.textContent = T(open ? 'graph.fold' : 'graph.unfold'); if (open) return;
     // hidden: from a to b - 1, around the middle; the first and the last always stay
-    let a = li.length >> 1, b = a; li[a].before(dots);
+    let a = li.length >> 1, b = a; if (li.length > 2) li[a].before(dots);  // only two genres: nothing between them
     while (long() && (a > 1 || b < li.length - 1)) { if (b < li.length - 1 && (b - (li.length >> 1) <= (li.length >> 1) - a || a === 1)) li[b++].hidden = true; else li[--a].hidden = true; }
     dots.title = li.slice(a, b).map(x => x.textContent).join(' → '); ol.scrollLeft = 0;
     ol.classList.toggle('cut', long()); };  // phone: the name of the subgenre, already in the title, is cut
@@ -205,7 +206,7 @@ function graphPage(key) {
   </div>${graphLegend(x)}</div>`;
 }
 const graphDraw = key => S[key] ? graphSub(key) : F[key] ? graphFamily(F[key]) : graphFamilies();
-let graphObs;
+let graphObs, graphWait;
 function mountGraph(key) {
   const box = $('#graphBox');
   const draw = () => { graphW = box.clientWidth; box.innerHTML = graphDraw(key); fixLinks(box);
@@ -218,6 +219,7 @@ function mountGraph(key) {
     fr.onpointerover = e => { if (e.pointerType === 'mouse') show(at(e)); }; fr.onpointerleave = () => show();
     fr.addEventListener('focusin', e => show(at(e))); fr.addEventListener('focusout', () => show()); };
   draw(); lineMount();
-  // width of the page changed (window, filter column): the rows are laid out again
-  graphObs?.disconnect(); graphObs = new ResizeObserver(() => { if (box.isConnected && box.clientWidth !== graphW) draw(); }); graphObs.observe(box);
+  // width of the page changed (window, filter column): the rows are laid out again, once it no longer moves (the column slides)
+  graphObs?.disconnect(); clearTimeout(graphWait);
+  graphObs = new ResizeObserver(() => { clearTimeout(graphWait); graphWait = setTimeout(() => { if (box.isConnected && box.clientWidth !== graphW) draw(); }, GRAPH_WAIT); }); graphObs.observe(box);
 }
