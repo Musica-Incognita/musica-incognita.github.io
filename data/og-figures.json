@@ -1,8 +1,8 @@
 {
 "site": {
 "subgenres": 563,
-"artists": 6010,
-"albums": 9276,
+"artists": 6011,
+"albums": 9279,
 "countries": 189
 },
 "families": {
@@ -426,7 +426,7 @@
 "hyperpop-pc-music",
 "latin-pop"
 ],
-"artists": 434
+"artists": 435
 },
 "asian-pop": {
 "subs": [
