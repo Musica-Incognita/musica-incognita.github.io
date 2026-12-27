@@ -26,9 +26,9 @@ shown in that block.
 - Line 1: logo + site name on two lines (`--t-title-mob`; below 360 px, logo only, name kept for screen readers), then the search, which
   takes the rest; its suggestions use the full width of the screen. While the search has the focus, the site name
   folds away in `--dur` (the logo stays) and the search widens; the reverse on leaving it (no animation if the user asks for reduced motion).
-- Line 2: five icon-only pills of the same width, sharing the whole line, `--s-2` apart: “Filters”
-  (with a badge for the number of active filters: `--link` dot), “Random artist”, “Album ranking”, “Map”, “Settings” (same drawer as on desktop).
-- Hidden: the ☰ button, the labels of “Album ranking”, “Map” and “Random artist”, the `/` key.
+- Line 2: six icon-only pills of the same width, sharing the whole line, `--s-2` apart (`--s-1` up to 360 px): “Filters”
+  (with a badge for the number of active filters: `--link` dot), “Random artist”, “Album ranking”, “Map”, “Graph” (main site only: five pills on the classical one), “Settings” (same drawer as on desktop).
+- Hidden: the ☰ button, the labels of “Album ranking”, “Map”, “Graph” and “Random artist”, the `/` key.
 - Fields in `--t-lead` (16 px), to avoid iOS's automatic zoom; placeholder in `--t-ui`.
 
 ## Filters in a drawer

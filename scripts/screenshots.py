@@ -16,6 +16,7 @@ ROOT = Path(__file__).resolve().parent.parent
 DOCS = ROOT / "docs"
 REF = "design-system/screenshots/"
 HOME, GENRE, ARTIST, RANKING = "/", "/subgenre/british-invasion/", "/artist/the-beatles/", "/ranking/"
+GRAPH = "/graph/british-invasion/"
 CLA, CLASSICAL = "screenshots/classical-", "/classical/"
 REPERTOIRE, WORK = CLASSICAL + "repertoire/romantic-piano-trio/", CLASSICAL + "work/wolfgang-amadeus-mozart-requiem-in-d-minor/"
 
@@ -30,6 +31,9 @@ SCREENSHOTS = [
     (REF + "web-artist-dark.png", ARTIST, 1400, 1000, "dark", None),
     (REF + "web-filters.png", "/?country=FR&decade=1970", 1400, 1000, "light", None),
     (REF + "web-ranking.png", RANKING, 1400, 1000, "light", None),
+    (REF + "web-graph.png", "/graph/", 1400, 1100, "light", None),
+    (REF + "web-graph-subgenre.png", GRAPH, 1400, 1100, "light", None),
+    (REF + "mobile-graph.png", GRAPH, 400, 1000, "light", None),
     (REF + "mobile-home.png", HOME, 400, 1000, "light", None),
     (REF + "mobile-subgenre.png", GENRE, 400, 1000, "light", None),
     (REF + "mobile-artist.png", ARTIST, 400, 1000, "light", None),

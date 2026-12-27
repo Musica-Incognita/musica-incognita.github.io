@@ -31,6 +31,7 @@ preview when the link is shared.
   the home page, links on every page, aggregate album ranking (`/ranking/`) in the header.
 - **Search** (`/` key): artists, subgenres, families. **Random artist**: an artist from the whole database.
 - **World map**: countries coloured by number of artists; a click adds a country to the filter, a second click removes it.
+- **Genealogy** (`/graph/`): a family tree of styles, from top to bottom: which subgenre comes from which, for each family and each subgenre.
 - **Subgenre page**: one album per artist to get into the scene, the first 10 then “Show more”; sorted by recommendation, or
   from the oldest or the newest.
 - **Artist page**: the albums to start with (1 to 5, depending on the discography and ranked albums; more if the artist has more albums in the aggregate ranking), then related

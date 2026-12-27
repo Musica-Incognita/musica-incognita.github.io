@@ -43503,6 +43503,15 @@
 "albums": {},
 "queried": false
 },
+"maroon-5": {
+"mbid": "0ab49580-c84f-44d4-875f-d83760ea2cfe",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2001,
+"albums": {},
+"queried": false
+},
 "gwen-stefani": {
 "mbid": "2e41ae9c-afd2-4f20-8f1e-17281ce9b472",
 "country": "US",

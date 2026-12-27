@@ -5,6 +5,11 @@
 Évolutions de Musica Incognita, version par version. Le numéro x.y vient du dernier tag git `vX.Y.0` ; le troisième
 chiffre compte les commits publiés depuis ce tag (voir les paramètres du site).
 
+## 4.1.0 (2026-12-27)
+
+- Une page « Graphe » (`/graph/`) est un arbre généalogique des styles, de haut en bas, avec un bouton dans l'en-tête, où la recherche du site mène aux cases de l'arbre, pour les 22 familles et les 563 sous-genres : du blues au metal extrême, du gospel à la trap. Chaque famille et chaque sous-genre a sa vue, avec ses origines et ce qu'il a engendré.
+- Un groupe ajouté : Maroon 5 (États-Unis), dans « Pop 2000s ».
+
 ## 4.0.x (publiée en continu depuis le 2026-12-20)
 
 - Année de sortie corrigée pour 15 albums (*The Creeps*, *Capricorn Woman*, *Yal*, *Buena disposición*…).

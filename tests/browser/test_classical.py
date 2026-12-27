@@ -88,6 +88,8 @@ class App(Base):
                                    ("Musica Incognita Classique", ["répertoires", "compositeurs", "œuvres", "enregistrements"], "/classical/")):
             t = p.locator(".portal").last
             expect(t.locator("h4 b")).to_have_text(name)
+            # regression: beige on both sites, once the genealogy had taken over the colours of the classical site
+            expect(t.locator("h4")).to_have_css("background-color", "rgb(22, 22, 26)" if address == "/" else "oklch(0.84 0.06 80)")
             figures = t.locator(".o-figs > span").evaluate_all("l => l.map(e => [e.querySelector('strong').textContent, e.lastChild.textContent.trim()])")
             self.assertEqual([m for _, m in figures], words)
             # on one line, in four equal columns, without overlapping or overflowing the tile, from phones to wide screens

@@ -31,9 +31,9 @@
 ## Header
 - One `--header-h` (85 px) line, sticky, `--bg` background, `--line` bottom rule, `0 --s-6` padding, `--s-3` gap.
 - Order: logo + title (centred over the open filter column; they do not move when it is folded) · search (takes all the remaining space) · “Random artist” · “Album ranking” ·
-  “Map” · “Settings” (cogwheel: theme and language). Buttons are as wide as their text, with the same
+  “Map” · “Graph” (main site) · “Settings” (cogwheel: theme and language). Buttons are as wide as their text, with the same
   `--s-3` gap between each of them and the search.
-- Medium screen, to stay on one line: from 1,001 to 1,250 px, “Random artist”, “Album ranking” and “Map” all become round
+- Medium screen, to stay on one line: from 1,001 to 1,250 px, “Random artist”, “Album ranking”, “Map” and “Graph” all become round
   icon-only buttons together (label in a tooltip): either every button has its text, or none.
 - The star of “Album ranking” has the colour of the other icons (gold everywhere else).
 - Filter column: “Filters” title and, on the right, a button to fold it (arrow pointing outwards); once folded, it

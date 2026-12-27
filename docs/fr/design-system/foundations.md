@@ -257,6 +257,7 @@ Marge latérale du contenu : `--gutter` = `clamp(16px, 3vw, 40px)`. Marge haute 
 | `--focus-offset` | 2 px | Décalage du contour de focus |
 | `--underline-offset` | 3 px | Décalage du soulignement des liens |
 | `--link-line` | 45 % | Part de la couleur du lien dans le soulignement permanent des liens gris du texte |
+| `--o-faint` | 0,2 | Liens de la généalogie qui ne concernent pas la case survolée (`.gr-frame.hot`) |
 | `--o-dim` | 0,4 | Opacité d'un élément atténué (`.dim`) |
 | `--o-soft` | 0,7 | Opacité de la croix des sélections (1 au survol) |
 
@@ -287,6 +288,8 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--side-w` | 280 px | (tiroir) | Largeur de la colonne des filtres |
 | `--infobox-w` | 300 px | 100 % | Largeur de l'infobox (sous-genre) |
 | `--info-col-w` | 380 px (320 px jusqu'à un écran de 1 250 px) | 100 % | Colonne des informations générales (fiches artiste et sous-genre) |
+| `--gr-leg-w` | 260 px | 100 % | Légende de la généalogie |
+| `--gr-line-h`, `--gr-line-p` | 52 px (40 px sur écran tactile) | idem | Bande de la lignée principale (généalogie) : hauteur fixe, espace au-dessus du texte |
 | `--band-h` / `--foot-h` | mesurées | - | Hauteurs du bandeau et du pied de page, écrites par `src/app.js` (feuille `#dyn`) : hauteur du bloc collant `.pg-box` |
 | `--top-h` / `--title-h` | - | mesurées | Hauteurs de l'en-tête et du titre (classement, carte), écrites par `src/app.js` (`#dyn`) : position des bandeaux collés |
 | `--cut-lines` | - | 5 | Lignes affichées du sous-titre de la recherche filtrée |

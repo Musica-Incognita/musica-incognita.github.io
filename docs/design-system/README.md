@@ -61,6 +61,8 @@ documents, without scrolling:
 | `web-artist.png`, `web-artist-dark.png` | `/artist/the-beatles/` | 1400 × 1000 | light, dark |
 | `web-filters.png` | `/?country=FR&decade=1970` | 1400 × 1000 | light |
 | `web-ranking.png` | `/ranking/` | 1400 × 1000 | light |
+| `web-graph.png`, `web-graph-subgenre.png` | `/graph/`, `/graph/british-invasion/` | 1400 × 1100 | light |
+| `mobile-graph.png` | `/graph/british-invasion/` | 400 × 1000 | light |
 | `mobile-home.png`, `mobile-subgenre.png`, `mobile-artist.png`, `mobile-ranking.png` | same pages | 400 × 1000 | light |
 | `mobile-filter-drawer.png` | `/`, Filters button open | 400 × 1000 | light |
 | `mobile-home-collapsed.png` | `/`, band collapsed | 400 × 1000 | light |

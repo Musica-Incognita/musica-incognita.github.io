@@ -255,6 +255,7 @@ Side margin of the content: `--gutter` = `clamp(16px, 3vw, 40px)`. Top margin of
 | `--focus-offset` | 2 px | Offset of the focus outline |
 | `--underline-offset` | 3 px | Offset of link underlines |
 | `--link-line` | 45% | Share of the link colour in the permanent underline of grey links in text |
+| `--o-faint` | 0.2 | Links of the genealogy that do not concern the hovered box (`.gr-frame.hot`) |
 | `--o-dim` | 0.4 | Opacity of a dimmed element (`.dim`) |
 | `--o-soft` | 0.7 | Opacity of the cross of selections (1 on hover) |
 
@@ -285,6 +286,8 @@ The three scales `--ctl-h-*`, `--icon-*` and `--check-*` feed the xs to xl sizes
 | `--side-w` | 280 px | (drawer) | Width of the filter column |
 | `--infobox-w` | 300 px | 100% | Width of the infobox (subgenre) |
 | `--info-col-w` | 380 px (320 px up to a 1,250 px screen) | 100% | General information column (artist and subgenre pages) |
+| `--gr-leg-w` | 260 px | 100% | Legend of the genealogy |
+| `--gr-line-h`, `--gr-line-p` | 52 px (40 px on a touch screen) | same | Main line strip (genealogy): fixed height, space above the text |
 | `--band-h` / `--foot-h` | measured | - | Heights of the band and the footer, written by `src/app.js` (`#dyn` style sheet): height of the sticky `.pg-box` block |
 | `--top-h` / `--title-h` | - | measured | Heights of the header and of the title (ranking, map), written by `src/app.js` (`#dyn`): position of the stuck bands |
 | `--cut-lines` | - | 5 | Lines shown of the subtitle of the filtered search |

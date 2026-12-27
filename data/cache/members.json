@@ -103319,6 +103319,136 @@ null
 ]
 }
 ],
+"maroon-5": [
+{
+"mbid": "9876551c-4ad1-4857-ac72-5f6d00017c8e",
+"name": "Jesse Carmichael",
+"spans": [
+[
+"1994",
+"2001"
+],
+[
+"2001",
+"2012"
+],
+[
+"2014",
+null
+],
+[
+"2014",
+null
+],
+[
+"2014",
+null
+]
+]
+},
+{
+"mbid": "b90336cf-2d67-4ded-a02d-c129a3fdf251",
+"name": "Ryan Dusick",
+"spans": [
+[
+"1994",
+"2001"
+],
+[
+"2001",
+"2006"
+]
+]
+},
+{
+"mbid": "a1421d73-1a21-484b-97ad-77c9a5676daf",
+"name": "Adam Levine",
+"spans": [
+[
+"1994",
+"2001"
+],
+[
+"2001",
+null
+]
+]
+},
+{
+"mbid": "7bfe45a0-f000-43ee-965f-39a564980022",
+"name": "Mickey Madden",
+"spans": [
+[
+"1994",
+"2001"
+],
+[
+"2001",
+"2020"
+]
+]
+},
+{
+"mbid": "f8abfd32-73f9-49e7-9b88-3e47ea27a2cd",
+"name": "James Valentine",
+"spans": [
+[
+"2001",
+null
+]
+]
+},
+{
+"mbid": "b955101e-19b8-4faf-8d68-6bfc2a3e9059",
+"name": "Matt Flynn",
+"spans": [
+[
+"2006",
+null
+]
+]
+},
+{
+"mbid": "d0bb100a-c0d6-4ef7-bde2-cc5095a31d24",
+"name": "PJ Morton",
+"spans": [
+[
+"2012",
+null
+],
+[
+"2012",
+null
+]
+]
+},
+{
+"mbid": "fc36e7d9-72c9-4cf6-86c4-ce3cf5d7fb2b",
+"name": "Sam Farrar",
+"spans": [
+[
+"2016",
+null
+],
+[
+"2016",
+null
+],
+[
+"2016",
+null
+],
+[
+"2016",
+null
+],
+[
+"2020",
+null
+]
+]
+}
+],
 "martha-and-the-vandellas": [
 {
 "mbid": "2916d71e-a325-45ea-940a-a9b6126ef099",
