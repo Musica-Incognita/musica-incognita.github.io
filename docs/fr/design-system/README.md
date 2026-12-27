@@ -61,6 +61,8 @@ défilement :
 | `web-artist.png`, `web-artist-dark.png` | `/artist/the-beatles/` | 1400 × 1000 | clair, sombre |
 | `web-filters.png` | `/?country=FR&decade=1970` | 1400 × 1000 | clair |
 | `web-ranking.png` | `/ranking/` | 1400 × 1000 | clair |
+| `web-graph.png`, `web-graph-subgenre.png` | `/graph/`, `/graph/british-invasion/` | 1400 × 1100 | clair |
+| `mobile-graph.png` | `/graph/british-invasion/` | 400 × 1000 | clair |
 | `mobile-home.png`, `mobile-subgenre.png`, `mobile-artist.png`, `mobile-ranking.png` | mêmes pages | 400 × 1000 | clair |
 | `mobile-filter-drawer.png` | `/`, bouton Filtres ouvert | 400 × 1000 | clair |
 | `mobile-home-collapsed.png` | `/`, bandeau replié | 400 × 1000 | clair |

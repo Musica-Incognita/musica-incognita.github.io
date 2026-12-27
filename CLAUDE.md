@@ -43,8 +43,8 @@ French: `docs/X.md` and `docs/fr/X.md` (same tree), `README.md` and `README.fr.m
   `src/i18n/classical/`. Scripts: `common.write_site()`
   writes each site, `build.py` calls it for both, with the data and pages of `scripts/classical.py` and the API of `classical_api.py`; `icons.py` and `og.py` draw the images of both. Its own files: `data/classical/`,
   `src/classical.js`, `src/i18n/classical/`, `src/static/classical/` (logo, icons), `docs/classical*.md`, `tests/**/test_classical*.py`. GitHub Pages serves only the root `404.html`: under `/classical/`, it displays the classical site's.
-- Genealogy (`#/graph`, trial of 4.1, main site only): `src/graph.js` (added after `main.js` by `common.script()`), links in `data/lineage.txt`
-  (`read_lineage()` in `build.py`: one line per family and subgenre, to be added with every new one, `*` before a traditional one). The user may drop it: keep it apart.
+- Genealogy (`#/graph`, since 4.1, main site only): `src/graph.js` (added after `main.js` by `common.script()`), links in `data/lineage.txt`
+  (`read_lineage()` in `build.py`: one line per family and subgenre, to be added with every new one, `*` before a traditional one). Keep its code apart, in that file.
 - World map (`#/map`, `mapPage()` / `buildMap()` in `src/app.js`): background `src/static/assets/world.js`
   (`window.MI_WORLD`, versioned) written by `scripts/worldmap.py` from Natural Earth 50m (public domain, cache
   `data/cache/raw/naturalearth/` not in git), Equal Earth projection, Antarctica removed, micro-states as dots, areas without an ISO code joined to a country (`PART_OF`: Somaliland, Northern Cyprus). To be run again

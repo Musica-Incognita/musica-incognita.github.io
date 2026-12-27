@@ -1,5 +1,5 @@
 // ---------- genealogy of the subgenres (#/graph, #/graph/<family or subgenre>), main site only ----------
-// Trial of version 4.1, kept apart so that it can be removed easily. Links: data/lineage.txt (S[id].from and F[id].from: parents, the main one first).
+// Since version 4.1, kept apart from main.js. Links: data/lineage.txt (S[id].from and F[id].from: parents, the main one first).
 // Three views, one drawing (drawGraph): the families; a family (its subgenres and where they come from); a subgenre
 // (its ancestors above, its descendants below), as a family tree read from top to bottom. A click on a box makes it the centre;
 // the one at the centre leads to the page of the subgenre, outside the graph, and says so (“Open the page →” instead of its dates).

@@ -1,4 +1,4 @@
-# Filiation des sous-genres (page /graph/, essai de la 4.1) : une ligne par sous-genre, « enfant < parent, parent… » (identifiants).
+# Filiation des sous-genres (page /graph/, depuis la 4.1) : une ligne par sous-genre, « enfant < parent, parent… » (identifiants).
 # Parents = ce dont il découle directement, 1 à 3, les plus déterminants d'abord ; rien après « < » = racine (tradition ou point de départ).
 # Choix éditorial, comparé aux « stylistic origins » de Wikipédia en anglais (2026-12-23) là où un article existe. Un sous-genre absent est signalé dans build-warnings.txt ; identifiant inconnu ou boucle = échec de construction.
 

@@ -136,7 +136,7 @@ Screenshot: [web-ranking.png](screenshots/web-ranking.png), [mobile-ranking.png]
    data-fit`, recomputed when the width changes). With countries: for each, its artists as pills on three
    rows, then “Show the other N” (`data-rows="3"`).
 
-## Genealogy `#/graph` (`/graph/`), trial of 4.1
+## Genealogy `#/graph` (`/graph/`)
 Main site only; code in `src/graph.js`, links in `data/lineage.txt`. Links to it: “Graph” button in the header, figures line in the band of a family, “General information” of a subgenre (no room for a sixth link in the mobile footer).
 1. `.ph` band. No search field of its own: here, the search of the header leads to the families and subgenres of the genealogy (its placeholder says so), and to the pages of the artists, last. A subgenre is opened from its own box, a family from the link in the subtitle.
 2. `/graph/`: the families and their strongest influences. A region with traditional music has two boxes of the same colour, to the same page: traditional (`.gr-b.trad`, name in italics followed by a small “(traditional)” unless it already says so, at the very top) and “Modern”, further down. “Classical music” (`.other`, colours of the classical site) is at the top too; it is not a link. In all the trees, an arrowhead at the child's end of each line.
@@ -148,6 +148,9 @@ Main site only; code in `src/graph.js`, links in `data/lineage.txt`. Links to it
    for the main origin, thin line for another influence. Hover or focus: the links of the box stand out; hover or keyboard focus: outline inside the box (the drawing would cut it outside), no underlining. A click makes the
    box the centre; the centre itself, marked “Open the page →” instead of its dates, leads to the page of the subgenre. Boxes without an artist that passes the filters are dimmed.
 4. `.gr-leg` legend (`.card` inside): block in the top right corner (`--gr-leg-w`), like the general information of a subgenre: its title right below the rule of the band and in the same colour, no taller than its text, in view while scrolling; up to 1100 px wide and on mobile, card below the drawing.
+
+Screenshot: [web-graph.png](screenshots/web-graph.png), [web-graph-subgenre.png](screenshots/web-graph-subgenre.png),
+[mobile-graph.png](screenshots/mobile-graph.png).
 
 ## About `#/about`
 1. `.ph` band: breadcrumb, “About” (no subtitle). Full-width `.lead.wide`

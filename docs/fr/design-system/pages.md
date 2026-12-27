@@ -136,7 +136,7 @@ Capture : [web-ranking.png](../../design-system/screenshots/web-ranking.png), [m
    data-fit`, recalculé quand la largeur change). Avec des pays : pour chacun, ses artistes en pastilles sur trois
    rangées puis « Afficher les N autres » (`data-rows="3"`).
 
-## Généalogie `#/graph` (`/graph/`), essai de la 4.1
+## Généalogie `#/graph` (`/graph/`)
 Site principal seulement ; code dans `src/graph.js`, liens dans `data/lineage.txt`. Accès : bouton « Graphe » de l'en-tête, ligne des chiffres dans le bandeau d'une famille, « Informations générales » d'un sous-genre (pas la place pour un sixième lien dans le pied de page mobile).
 1. Bandeau `.ph`. Pas de champ de recherche propre : ici, la recherche de l'en-tête mène aux familles et aux sous-genres de la généalogie (son texte d'invite le dit), et en dernier aux pages des artistes. Un sous-genre s'ouvre depuis sa propre case, une famille depuis le lien du sous-titre.
 2. `/graph/` : les familles et leurs influences les plus fortes. Une région qui a des musiques traditionnelles a deux cases de même couleur, vers la même page : traditionnelle (`.gr-b.trad`, nom en italique suivi d'un petit « (traditionnel) » sauf s'il le dit déjà, tout en haut) et « Moderne », plus bas. « Musique classique » (`.other`, couleurs du site classique) est aussi en haut ; ce n'est pas un lien. Dans tous les arbres, une pointe de flèche au bout de chaque trait, côté enfant.
@@ -148,6 +148,9 @@ Site principal seulement ; code dans `src/graph.js`, liens dans `data/lineage.tx
    pour l'origine principale, trait fin pour une autre influence. Survol ou focus : les liens de la case ressortent ; survol ou focus clavier : contour à l'intérieur de la case (le dessin le couperait à l'extérieur), sans soulignement. Un clic met la
    case au centre ; la case du centre, qui porte « Ouvrir la page → » à la place de ses dates, mène à la page du sous-genre. Les cases sans artiste qui passe les filtres sont estompées.
 4. Légende `.gr-leg` (`.card` à l'intérieur) : bloc en haut à droite (`--gr-leg-w`), comme les informations générales d'un sous-genre : son titre juste sous le filet du bandeau et de la même couleur, pas plus haut que son texte, visible pendant le défilement ; jusqu'à 1100 px de large et sur mobile, carte sous le dessin.
+
+Capture : [web-graph.png](../../design-system/screenshots/web-graph.png), [web-graph-subgenre.png](../../design-system/screenshots/web-graph-subgenre.png),
+[mobile-graph.png](../../design-system/screenshots/mobile-graph.png).
 
 ## À propos `#/about`
 1. Bandeau `.ph` : fil d'Ariane, « À propos » (sans sous-titre). Introduction `.lead.wide`
