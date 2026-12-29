@@ -38,6 +38,11 @@ class Api(unittest.TestCase):
         self.assertEqual(w["composers/john-adams.json"]["fr"], "https://fr.wikipedia.org/wiki/John_Adams_%28compositeur%29")
         self.assertEqual(set(w["composers/johann-paul-von-westhoff.json"]), {"en", "fr"})
 
+    def test_several_countries(self):
+        c = self.files["composers/igor-stravinsky.json"]
+        self.assertEqual(c["countries"], ["RU", "FR", "US"])
+        self.assertEqual(self.files["composers/wolfgang-amadeus-mozart.json"]["countries"], ["AT"])
+
     def test_one_work(self):
         w = self.files["works/wolfgang-amadeus-mozart-requiem-in-d-minor.json"]
         self.assertEqual((w["title"]["en"], w["title"]["fr"], w["year"], w["approximate"]), ("Requiem in D minor", "Requiem en ré mineur", 1791, False))

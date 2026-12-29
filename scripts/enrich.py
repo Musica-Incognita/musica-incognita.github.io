@@ -170,7 +170,7 @@ COUNTRY_BONUS = 8  # candidate from the country of the seed: decides between nam
 def foreign(a, c):
     """Candidate from a country other than the seed's. A candidate without a country is not foreign: the MusicBrainz search
     often gives only a town (“Berkeley”, “Wallsend”), including for the best known artist of that name."""
-    return bool(c.get("country")) and c["country"] != a["country"] and c["country"] not in ("XE", "XW")
+    return bool(c.get("country")) and c["country"] not in (*a["countries"], "XE", "XW")
 
 
 def ranked_candidates(a, cand):
@@ -247,7 +247,7 @@ def choose(a, cand, rgs_full):
             continue  # no album in common: another country (namesake), or too far down the list
         if not hits and not c.get("country") and c["score"] < foreign_max:
             continue  # unknown country and foreign namesake with a better score: the name is ambiguous, better not to identify
-        key = (hits, c["score"] + (COUNTRY_BONUS if c.get("country") == a["country"] else 0))
+        key = (hits, c["score"] + (COUNTRY_BONUS if c.get("country") in a["countries"] else 0))
         if best_key is None or key > best_key:
             best, best_key = c, key
     return best
@@ -406,8 +406,8 @@ def stage_export(artists):
         mb_out[aid] = {"mbid": c["mbid"], "country": c.get("country"), "gender": c.get("gender"), "type": c.get("type"),
                        "begin": int(c["begin"]) if (c.get("begin") or "").isdigit() else None, "albums": albums,
                        "queried": c["mbid"] in full}  # discography queried (albums looked for): otherwise albums is empty
-        if c.get("country") and c["country"] != a["country"] and c["country"] not in ("XE", "XW"):
-            report.append(f"COUNTRY\t{a['name']}\tseed {a['country']} / MB {c['country']}")
+        if foreign(a, c):
+            report.append(f"COUNTRY\t{a['name']}\tseed {', '.join(a['countries'])} / MB {c['country']}")
         if (c.get("gender") or "").lower() == "female" and a["comp"] in ("", "m"):
             report.append(f"GENDER\t{a['name']}\tMB: Female, seed: non-f")
         if (c.get("gender") or "").lower() == "male" and a["comp"] == "f":
@@ -631,7 +631,7 @@ def name_match(a, items, kind=None, begin=None):
     first = min((x["y"] for x in a["albums"] if x.get("y")), default=None)
     music = {s.strip() for l in WIKI_SUFFIXES.values() for s in l if s}
     def ok(e):
-        if not e["wiki"] or (e["cc"] and a["country"] not in e["cc"]):
+        if not e["wiki"] or (e["cc"] and not set(a["countries"]) & set(e["cc"])):
             return False
         if any(re.search(r"\s\([^)]*\)$", t) and re.search(r"\([^)]*\)$", t)[0] not in music for l, t in e["wiki"].items() if l in WIKI_SUFFIXES):
             return False
@@ -763,7 +763,7 @@ def wiki_by_title(artists, mb, by_mbid, langs):
             out[i] = es[0] if len(l) == 1 else {"q": l, "wiki": [e["wiki"] for e in es], "cc": [], "year": None, "sex": [], "human": False}
     # by item name: those that still have no article, in any language
     rest = [a for a in todo_a if a["id"] not in out and not known(a, None)]
-    labels = lambda a: [f"{a['name']}@{l}" for l in dict.fromkeys([*WIKI_SUFFIXES, "mul", *build.COUNTRY_LANGS.get(a["country"], [])])]
+    labels = lambda a: [f"{a['name']}@{l}" for l in dict.fromkeys([*WIKI_SUFFIXES, "mul", *build.country_langs(a)])]
     search("labels", WIKI_LABELS_SPARQL, {k for a in rest for k in labels(a)})
     other = other_articles({q for a in rest for k in labels(a) for q in raw["labels"].get(k, []) if not raw["items"].get(q, {}).get("wiki")})
     n = len(out)

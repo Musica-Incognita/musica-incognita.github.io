@@ -1,4 +1,4 @@
-# Compositeurs et compositrices : Nom | pays | composition (f, m) | naissance | mort | autres noms (recherche) ; « c1450 » : date approximative
+# Compositeurs et compositrices : Nom | pays (« FR, IT » : plusieurs, le principal en premier) | composition (f, m) | naissance | mort | autres noms (recherche) ; « c1450 » : date approximative
 Kassia | GR | f | c805 | c865 | Cassienne, Kassiani
 Hildegard von Bingen | DE | f | 1098 | 1179 | Hildegarde de Bingen
 Bernart de Ventadorn | FR | m | c1130 | c1195 | Bernard de Ventadour
@@ -53,7 +53,7 @@ Isabella Leonarda | IT | f | 1620 | 1704
 Giovanni Antonio Pandolfi Mealli | IT | m | c1624 | c1687
 Louis Couperin | FR | m | c1626 | 1661
 Jean-Henri d'Anglebert | FR | m | 1629 | 1691
-Jean-Baptiste Lully | FR | m | 1632 | 1687 | Giovanni Battista Lulli
+Jean-Baptiste Lully | FR, IT | m | 1632 | 1687 | Giovanni Battista Lulli
 Dieterich Buxtehude | DK | m | c1637 | 1707
 Alessandro Stradella | IT | m | 1643 | 1682
 Monsieur de Sainte-Colombe | FR | m | c1640 | c1700
@@ -79,7 +79,7 @@ Antonio Vivaldi | IT | m | 1678 | 1741
 Georg Philipp Telemann | DE | m | 1681 | 1767
 Jean-Philippe Rameau | FR | m | 1683 | 1764
 Johann David Heinichen | DE | m | 1683 | 1729
-George Frideric Handel | DE | m | 1685 | 1759 | Haendel, Händel
+George Frideric Handel | DE, GB | m | 1685 | 1759 | Haendel, Händel
 Johann Sebastian Bach | DE | m | 1685 | 1750 | JS Bach
 Domenico Scarlatti | IT | m | 1685 | 1757
 Nicola Porpora | IT | m | 1686 | 1768
@@ -131,7 +131,7 @@ Mikhail Glinka | RU | m | 1804 | 1857 | Mikhaïl Glinka
 Fanny Mendelssohn | DE | f | 1805 | 1847 | Fanny Hensel
 Juan Crisóstomo de Arriaga | ES | m | 1806 | 1826
 Felix Mendelssohn | DE | m | 1809 | 1847
-Frédéric Chopin | PL | m | 1810 | 1849
+Frédéric Chopin | PL, FR | m | 1810 | 1849
 Robert Schumann | DE | m | 1810 | 1856
 Franz Liszt | HU | m | 1811 | 1886 | Ferenc Liszt
 Emilie Mayer | DE | f | 1812 | 1883
@@ -208,7 +208,7 @@ Nikolai Myaskovsky | RU | m | 1881 | 1950 | Nikolaï Miaskovski
 George Enescu | RO | m | 1881 | 1955 | Georges Enesco
 Karol Szymanowski | PL | m | 1882 | 1937
 Zoltán Kodály | HU | m | 1882 | 1967
-Igor Stravinsky | RU | m | 1882 | 1971 | Stravinski
+Igor Stravinsky | RU, FR, US | m | 1882 | 1971 | Stravinski
 Manuel Ponce | MX | m | 1882 | 1948
 Joaquín Turina | ES | m | 1882 | 1949
 Anton Webern | AT | m | 1883 | 1945
@@ -249,8 +249,8 @@ Alberto Ginastera | AR | m | 1916 | 1983
 Leonard Bernstein | US | m | 1918 | 1990
 Mieczysław Weinberg | PL | m | 1919 | 1996 | Vainberg
 Galina Ustvolskaya | RU | f | 1919 | 2006 | Oustvolskaïa
-Iannis Xenakis | GR | m | 1922 | 2001
-György Ligeti | HU | m | 1923 | 2006
+Iannis Xenakis | GR, FR | m | 1922 | 2001
+György Ligeti | HU, AT | m | 1923 | 2006
 Simeon ten Holt | NL | m | 1923 | 2012
 Luigi Nono | IT | m | 1924 | 1990
 Pierre Boulez | FR | m | 1925 | 2016

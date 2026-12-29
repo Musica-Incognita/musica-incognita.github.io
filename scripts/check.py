@@ -191,7 +191,7 @@ def data_checks():
     no_en = []
     for f in sorted((ROOT / "data" / "i18n").glob("*.json")):
         tr = json.loads(f.read_text(encoding="utf-8"))
-        no_en += [f"{f.stem}: {c}" for c in sorted({a["country"] for a in db["artists"] if a.get("country")} - set(tr["countries"]))]
+        no_en += [f"{f.stem}: {c}" for c in sorted({c for a in db["artists"] for c in a["countries"]} - set(tr["countries"]))]
         no_en += [f"{f.stem}: {l['id']}" for l in db["charts"]["lists"] if l["id"] not in tr["charts"]
                   and re.search(r"\b(des|vote|ventes|lecteurs|siècle|meilleures)\b", l["name"] + " " + l["short"], re.I)]
     print(f"  missing translations (countries, rankings): {', '.join(no_en) or 'none'}")

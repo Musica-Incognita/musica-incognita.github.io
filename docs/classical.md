@@ -73,7 +73,7 @@ Wolfgang Amadeus Mozart | Requiem en ré mineur | K. 626 | 1791 | 50 | +
 | `-` | recording: performers (the main one first), label, year of first release, options `period` (period instruments), `version: …` |
 | `~` | version or completion of the work |
 
-- Composers are declared in `data/classical/seeds/00_composers.txt` (country, composition, dates, other spellings for the search). `c1450`, for a composer or a work, means an approximate date.
+- Composers are declared in `data/classical/seeds/00_composers.txt` (country, composition, dates, other spellings for the search). Several countries: `DE, GB`, the main one first, same rules as on the main site (`docs/data.md`). `c1450`, for a composer or a work, means an approximate date.
 - English and Spanish titles and descriptions: `data/classical/i18n/`; titles that stay the same everywhere: `same-titles.json`. Generic titles (“Symphonie n° 3”, “Concerto pour violon en ré mineur”) are translated by rule (`scripts/classical_titles.py`), nicknames through `nicknames.json`. The build
   fails if a translation is missing.
 - About ten works per repertoire, 29 at most; about ten per composer over the whole site, 12 at most (`COMPOSER_LIMIT` in `scripts/classical.py`); one to four recordings per work, two where possible for those that are good to start with. Each work of a cycle has its own page, unless the

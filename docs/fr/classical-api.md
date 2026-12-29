@@ -17,7 +17,7 @@ Clés en anglais ; noms des formations et des répertoires, titres et descriptio
 | `families/<id>.json` | formation : `name`, `repertoires` (`era`, nombre d'œuvres) |
 | `repertoires/<id>.json` | répertoire : `name`, `family`, `era`, `description`, `works` |
 | `works/<id>.json` | œuvre : `title`, `composer`, `catalogue` (ou `null`), `year`, `approximate`, `minutes`, `startHere` (conseillée pour commencer), `repertoire`, `family`, `recordings`, `versions` |
-| `composers/<id>.json` | compositeur ou compositrice : `country`, `composition` (`female`, `male`, `unknown` = non vérifié), `born` et `died` (`year`, `approximate` ; `died` vaut `null` si aucun décès n'est connu), `wikipedia` (adresse de l'article par langue : `en`, `es`, `fr` ; une langue sans article est absente), `works` |
+| `composers/<id>.json` | compositeur ou compositrice : `countries` (liste, le principal en premier ; `country` avant la version 2), `composition` (`female`, `male`, `unknown` = non vérifié), `born` et `died` (`year`, `approximate` ; `died` vaut `null` si aucun décès n'est connu), `wikipedia` (adresse de l'article par langue : `en`, `es`, `fr` ; une langue sans article est absente), `works` |
 | `performers/<id>.json` | interprète : `recordings`, chacun avec son œuvre (`work`) |
 
 Enregistrement : `performers` (le principal d'abord), `label`, `year` (première parution), `periodInstruments`, `version` (version de l'œuvre jouée, ou `null`).

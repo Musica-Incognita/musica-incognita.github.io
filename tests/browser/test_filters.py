@@ -99,6 +99,16 @@ class Filters(PageTest):
         block("trip-hop").locator("h4 a").click()
         expect(self.h2()).to_have_text("Trip-hop")
 
+    def test_artist_of_several_countries(self):
+        # found with each of their countries, all shown in the results and on their page, the main one first
+        p = self.page
+        for country in ("GB", "LK"):
+            self.open(f"/?lang=en&country={country}&subgenre=global-bass-music")
+            row = p.locator("#main tr", has=p.locator('a[href^="/artist/m-i-a/"]')).first
+            expect(row.locator("td").nth(1)).to_have_text(re.compile(r"United Kingdom, .*Sri Lanka$"))
+        self.open("/artist/m-i-a/?lang=en")
+        expect(p.locator(".infobox tr", has_text="Origin").locator(".v")).to_have_text(re.compile(r"United Kingdom, .*Sri Lanka$"))
+
     def test_most_represented_subgenres_first(self):
         # Jamaica: reggae first, its subgenres from most to least represented, disco (a single artist) at the end
         p = self.page

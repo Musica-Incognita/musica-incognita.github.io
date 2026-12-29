@@ -17,7 +17,7 @@ Keys in English; names of ensembles and repertoires, titles and descriptions as 
 | `families/<id>.json` | ensemble: `name`, `repertoires` (`era`, number of works) |
 | `repertoires/<id>.json` | repertoire: `name`, `family`, `era`, `description`, `works` |
 | `works/<id>.json` | work: `title`, `composer`, `catalogue` (or `null`), `year`, `approximate`, `minutes`, `startHere` (recommended to start with), `repertoire`, `family`, `recordings`, `versions` |
-| `composers/<id>.json` | composer: `country`, `composition` (`female`, `male`, `unknown` = not verified), `born` and `died` (`year`, `approximate`; `died` is `null` if no death is known), `wikipedia` (address of the article by language: `en`, `es`, `fr`; a language without an article is missing), `works` |
+| `composers/<id>.json` | composer: `countries` (list, the main one first; `country` before version 2), `composition` (`female`, `male`, `unknown` = not verified), `born` and `died` (`year`, `approximate`; `died` is `null` if no death is known), `wikipedia` (address of the article by language: `en`, `es`, `fr`; a language without an article is missing), `works` |
 | `performers/<id>.json` | performer: `recordings`, each with its work (`work`) |
 
 Recording: `performers` (the main one first), `label`, `year` (first release), `periodInstruments`, `version` (version of the work that is played, or `null`).

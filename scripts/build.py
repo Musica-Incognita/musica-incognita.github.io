@@ -12,7 +12,7 @@ import catalogue
 import classical
 import classical_api
 import common
-from common import DATA_LANG, DEFAULT_LANG, ROOT, SITE, SITE_URL, ui_languages
+from common import DATA_LANG, DEFAULT_LANG, ROOT, SITE, SITE_URL, parse_countries, ui_languages
 
 SEEDS = ROOT / "data" / "seeds"
 CACHE = ROOT / "data" / "cache"
@@ -190,7 +190,7 @@ def parse_seeds(warn):
                 continue
             order += 1
             artists[aid] = {
-                "id": aid, "name": name, "country": parts[1].upper(),
+                "id": aid, "name": name, "countries": parse_countries(parts[1], lambda m: warn(f"{f.name}:{ln} “{name}”: {m}")),
                 "comp": parts[2].lower(), "albums": [] if rest.strip().startswith("*") else parse_albums(rest, warn, name),
                 **({"type": {"solo": "Person", "groupe": "Group"}[rest.split()[1]]} if re.fullmatch(r"\*\s+(solo|groupe)", rest.strip()) else {}),
                 **({"type": kind, "seedType": kind} if kind else {}),
@@ -358,7 +358,7 @@ def merge_mb(a, m, disc, warn, checked=None, pinned=False):
                     and (seen.get("seed"), seen.get("mb")) != (alb["y"], hit["y"]):
                 warn(f"different year for {a['name']} – {alb['t']}: seed {alb['y']} / MB {hit['y']}")
             if hit.get("id"): alb["mb"] = hit["id"]
-    sure = pinned or any(alb.get("v") for alb in a["albums"]) or (not m.get("queried") and m.get("country") == a["country"])
+    sure = pinned or any(alb.get("v") for alb in a["albums"]) or (not m.get("queried") and m.get("country") in a["countries"])
     a["comp"] = composition(a["comp"], m if person else dict(m, type=a.get("type")), sure)
     return sure
 
@@ -467,7 +467,7 @@ def major_entries(entries, artists, resolve, find):
     def local(e):
         aid = resolve(e["artist"])
         where_from = CHARTS[e["list"]]["country"]
-        return aid if aid and artists[aid]["country"] in ([where_from] if isinstance(where_from, str) else where_from) else None
+        return aid if aid and set(artists[aid]["countries"]) & set([where_from] if isinstance(where_from, str) else where_from) else None
     ranks = defaultdict(list)
     for e in entries:
         if CHARTS.get(e["list"], {}).get("keep_top"):
@@ -884,7 +884,7 @@ def pages(db):
                                   f"{len(s['artists'])} artists: {names(s['artists'], 4)}…", 220)))
     for a in db["artists"]:
         where = " · ".join(filter(None, [", ".join(sub(x) for x in a["subs"][:2]), fam(S[a["subs"][0]]["family"]),
-                                         country(a["country"]) if a.get("country") else ""]))
+                                         ", ".join(map(country, a["countries"]))]))
         albums = ", ".join(f"{x['t']} ({x['y']})" if x.get("y") else x["t"] for x in a["albums"][:3])
         rel = names([x if isinstance(x, str) else x[0] for x in a.get("sim", [])])
         out.append(dict(route=f"#/artist/{a['id']}", title=a["name"], img=image(S[a["subs"][0]]["family"]),
@@ -929,10 +929,15 @@ COUNTRY_LANGS = {k: v.split() for k, v in {
 LATIN_WIKIS = "de pt it nl pl sv cs ca fi no da hu ro tr id hr sk sl et lt vi gl eu ms".split()
 
 
+def country_langs(a):
+    """Languages spoken in the countries of an artist, those of the main country first."""
+    return list(dict.fromkeys(l for c in a["countries"] for l in COUNTRY_LANGS.get(c, [])))
+
+
 def wiki_fallback(a, w):
     """Language of the article of an artist who has none in any of the site's languages (w: {language: title}): that of their country if it is
     written in the Latin alphabet, otherwise a major language in the Latin alphabet, otherwise that of their country (hangul, Cyrillic…), otherwise another one."""
-    own = COUNTRY_LANGS.get(a.get("country"), [])
+    own = country_langs(a)
     order = [l for l in own if l in LATIN_WIKIS] + LATIN_WIKIS + own + sorted(w)
     return next(l for l in order if l in w)
 
@@ -1004,7 +1009,7 @@ def write_site(db):
 
 
 # fields of an artist and of an album in the compact database, in this order (unpack() in src/main.js: same lists)
-ART_KEYS = ("id", "name", "country", "comp", "albums", "subs", "sim", "begin", "end", "type")
+ART_KEYS = ("id", "name", "countries", "comp", "albums", "subs", "sim", "begin", "end", "type")
 ALB_KEYS = ("t", "y", "c", "k", "ch")
 TYPE_CODE = {"Person": "P", "Group": "G", "Choir": "C", "Orchestra": "O", "Character": "H", "Other": "X"}  # unpack() : TYPES
 
@@ -1019,7 +1024,7 @@ def compact(db):
     - an album of the ranking is only a reference to the album of its artist's page, which has its title, year and
       positions: [artist, position among their albums], followed by its rank on a tie (otherwise, its place in the list);
     - a related artist of the “same scene” only is a plain number, otherwise [number, reasons];
-    - MusicBrainz artist type coded on one letter (TYPE_CODE);
+    - MusicBrainz artist type coded on one letter (TYPE_CODE); countries of an artist as one text (“GB,LK”);
     - artists and albums as arrays of values in the order of ART_KEYS / ALB_KEYS (null = missing field, trailing
       null values removed) rather than as objects: the field names are not repeated;
     - id of an artist left out (null) when it equals slug(name), which is nearly always; subgenres of an
@@ -1043,6 +1048,7 @@ def compact(db):
         if d["id"] == slug(d["name"]):
             del d["id"]
         d["albums"] = [row({k: v for k, v in x.items() if k not in ("mb", "v")}, ALB_KEYS) for x in a["albums"]]
+        d["countries"] = ",".join(a["countries"])
         d["subs"] = [sidx[x] for x in a["subs"]]
         d["sim"] = [idx[b] if why == "s" else [idx[b], why] for b, why in a["sim"]]
         artists.append(row(d, ART_KEYS))
@@ -1064,7 +1070,7 @@ RELATED = 10       # related artists on an artist's page
 RELATED_SCENE = 3  # at least as many for each of their subgenres (if there are enough), even if it means going beyond RELATED
 
 ERA_STEP = 5         # distance in time counted in steps of 5 years: below that, the order of the seeds (the best known) decides
-OTHER_COUNTRY = 10   # another country takes two artists as far apart as 10 years
+OTHER_COUNTRY = 10   # no country in common takes two artists as far apart as 10 years
 UNKNOWN_ERA = 15     # distance assumed when one of the two has no dated album
 
 
@@ -1078,7 +1084,7 @@ def distance(a, b):
     """Distance between two artists of equal kinship (links, shared subgenres): era, then country."""
     ya, yb = era(a), era(b)
     gap = UNKNOWN_ERA if ya is None or yb is None else abs(ya - yb)
-    return (gap + (OTHER_COUNTRY if a["country"] != b["country"] else 0)) // ERA_STEP
+    return (gap + (OTHER_COUNTRY if set(a["countries"]).isdisjoint(b["countries"]) else 0)) // ERA_STEP
 
 
 def band_links(artists, members, overrides={}):
@@ -1149,14 +1155,14 @@ def main():
     for a in artists.values():
         o = ov.get(a["id"], {})
         sure = merge_mb(a, mb.get(a["id"]) or {}, disc, warn, year_checks, pinned=bool(o.get("mbid")))
-        if o.get("country"): a["country"] = o["country"]
+        if o.get("countries"): a["countries"] = o["countries"]
         # Wikidata item: that of its MBID (certain if the MusicBrainz identification is, or if Wikidata gives the country
         # of the seeds), otherwise the one found through the title of the article (enrich.py: a single candidate, everything matches)
         e = wiki_item(a, wikidata.get(a.get("mbid") or "", []), warn)
         if a["id"] in wikinames and e and (o.get("q") or not set(e["wiki"]) & set(site_langs)):
             e = None  # imposed item, or article in a language of the site found through its title: preferred to an article in another language
         if e is not None:
-            sure = sure or a["country"] in (e.get("cc") or [])
+            sure = sure or bool(set(a["countries"]) & set(e.get("cc") or []))
         elif a["id"] in wikinames:
             e, sure = wikinames[a["id"]], True
         if e and sure and "comp" not in o:
@@ -1211,11 +1217,11 @@ def main():
     # --- Output -------------------------------------------------------------------
     out_artists = []
     for a in sorted(artists.values(), key=lambda a: a["order"]):
-        d = {k: a[k] for k in ("id", "name", "country", "comp", "albums", "subs", "sim")}
+        d = {k: a[k] for k in ("id", "name", "countries", "comp", "albums", "subs", "sim")}
         for k in ("begin", "end", "type", "mbid", "wiki"):
             if a.get(k) is not None: d[k] = a[k]
         out_artists.append(d)
-    used = sorted({a["country"] for a in artists.values()})
+    used = sorted({c for a in artists.values() for c in a["countries"]})
     for c in used:
         if c not in COUNTRIES: warn(f"country without a name: {c}")
     # translations of the data (families, subgenres, countries, names of the rankings): data/i18n/<code>.json

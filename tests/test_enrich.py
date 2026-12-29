@@ -33,7 +33,7 @@ class Ends(unittest.TestCase):
 
 class WikidataByTitle(unittest.TestCase):
     """name_match(): Wikidata item found through the exact title of the article (artists without an item for their MBID)."""
-    a = {"name": "Trace", "country": "GB", "albums": [{"y": 1997}]}
+    a = {"name": "Trace", "countries": ["GB"], "albums": [{"y": 1997}]}
 
     @staticmethod
     def e(title, cc=(), year=None, human=True):
@@ -66,7 +66,7 @@ class WikidataByTitle(unittest.TestCase):
     def test_article_in_another_language(self):
         # unknown suffix (“밴드”: band) in a language the site does not have: no reason to reject
         e = {**self.e("x", ["KR"], 1986, False), "wiki": {"ko": "어떤날 (밴드)"}}
-        self.assertEqual(enrich.name_match({"name": "Eoddeonnal", "country": "KR", "albums": [{"y": 1986}]}, {"Q1": e})[0], "Q1")
+        self.assertEqual(enrich.name_match({"name": "Eoddeonnal", "countries": ["KR"], "albums": [{"y": 1986}]}, {"Q1": e})[0], "Q1")
 
 
 class Requests(unittest.TestCase):
@@ -116,7 +116,7 @@ class MbStage(unittest.TestCase):
         with mock.patch.object(enrich, "jload", return_value={}), \
              mock.patch.object(enrich, "jsave", side_effect=lambda n, o: saved.update(o)), \
              mock.patch.object(enrich, "get", side_effect=enrich.NetworkError("x")):
-            enrich.stage_mb({"anohni": {"id": "anohni", "name": "ANOHNI", "country": "US"}})
+            enrich.stage_mb({"anohni": {"id": "anohni", "name": "ANOHNI", "countries": ["US"]}})
         self.assertNotIn("anohni", saved)
 
 
@@ -145,7 +145,7 @@ class ArtistChoice(unittest.TestCase):
         return {"mbid": mbid, "name": "X", "score": score, "country": country, "area": area, "begin": begin, "dis": ""}
 
     def choose(self, cands, country="GB", albums=(), rgs=None):
-        a = {"id": "x", "name": "X", "country": country, "albums": [{"t": t, "y": 1990} for t in albums]}
+        a = {"id": "x", "name": "X", "countries": [country], "albums": [{"t": t, "y": 1990} for t in albums]}
         return enrich.choose(a, {"x": cands}, rgs or {})["mbid"]
 
     def test_unknown_country_not_penalised(self):
@@ -159,13 +159,17 @@ class ArtistChoice(unittest.TestCase):
     def test_country_decides_between_close_scores(self):
         self.assertEqual(self.choose([self.c("other", 70, area="Paris"), self.c("local", 66, "GB")]), "local")
 
+    def test_any_country_of_the_artist_counts(self):
+        a = {"id": "x", "countries": ["GB", "LK"], "albums": []}
+        self.assertEqual([enrich.foreign(a, {"country": c}) for c in ("GB", "LK", "US")], [False, False, True])
+
     def test_foreigner_without_album_is_a_namesake(self):
         self.assertEqual(self.choose([self.c("ailleurs", 95, "US"), self.c("ici", 60, "GB")]), "ici")
 
     def test_ambiguous_name_not_identified(self):
         # DDT (Russia): the Russian band is not in the results; a Spanish band (62) with a better score than the
         # Canadian band without a country (60): the name is ambiguous, no identification
-        a = {"id": "x", "name": "DDT", "country": "RU", "albums": []}
+        a = {"id": "x", "name": "DDT", "countries": ["RU"], "albums": []}
         cands = [self.c("es", 62, "ES"), self.c("ca", 60, area="Vancouver")]
         self.assertIsNone(enrich.choose(a, {"x": cands}, {}))
 
@@ -180,7 +184,7 @@ class ImposedId(unittest.TestCase):
     """Id imposed by data/overrides.json (“mbid”): wins over choose(), None = no identification."""
 
     def test_imposed_id_wins_over_the_choice(self):
-        a = {"id": "x", "name": "Bravo", "country": "RU", "albums": [], "pin": "ru"}
+        a = {"id": "x", "name": "Bravo", "countries": ["RU"], "albums": [], "pin": "ru"}
         cands = [ArtistChoice.c("ar", 58, area="Buenos Aires"), ArtistChoice.c("ru", 100, "RU")]
         self.assertEqual(enrich.choose(a, {"x": cands}, {})["mbid"], "ru")
         self.assertIsNone(enrich.choose(dict(a, pin=None), {"x": cands}, {}))
@@ -193,14 +197,14 @@ class ImposedId(unittest.TestCase):
         with mock.patch.object(enrich, "jload", return_value=cand), \
              mock.patch.object(enrich, "jsave", side_effect=lambda n, o: saved.update(json.loads(json.dumps(o)))), \
              mock.patch.object(enrich, "get", return_value=page) as get:
-            enrich.stage_mb({"bravo": {"id": "bravo", "name": "Bravo", "country": "RU", "pin": "ru"}})
+            enrich.stage_mb({"bravo": {"id": "bravo", "name": "Bravo", "countries": ["RU"], "pin": "ru"}})
         get.assert_called_once()
         self.assertIn("/artist/ru?", get.call_args[0][0])
         self.assertEqual([(c["mbid"], c["score"], c["begin"]) for c in saved["bravo"]], [("ar", 58, ""), ("ru", 100, "1983")])
 
     def test_overrides_read(self):
         with mock.patch.object(enrich.build, "parse_seeds", return_value=(None, None, {"x": {"id": "x"}, "y": {"id": "y"}}, None)), \
-             mock.patch.object(enrich.build, "load_json", return_value={"x": {"mbid": None}, "y": {"country": "FR", "album_mbid": {"T": "id"}}}):
+             mock.patch.object(enrich.build, "load_json", return_value={"x": {"mbid": None}, "y": {"countries": ["FR"], "album_mbid": {"T": "id"}}}):
             arts = enrich.load_artists()
         self.assertEqual(("pin" in arts["x"], arts["x"].get("pin"), "pin" in arts["y"]), (True, None, False))
         self.assertEqual(arts["y"]["album_ids"], {"T": "id"})  # album with the same title as another one by the artist

@@ -357,7 +357,7 @@ class App(Base):
     def test_country_filter(self):
         p = self.open()
         p.click("#fCountry")
-        expect(p.locator("#msCountry .dd label")).to_have_count(p.evaluate("new Set(DB.composers.map(c => c.country)).size"))
+        expect(p.locator("#msCountry .dd label")).to_have_count(p.evaluate("new Set(DB.composers.flatMap(c => c.countries)).size"))
         p.click("#msCountry .dd label:has-text('France')")
         n = p.locator(".wl li").count()
         p.fill("#fCountry", "tche")  # list still open: typing narrows it, Enter ticks
@@ -369,7 +369,7 @@ class App(Base):
         expect(p.locator("#msCountry .dd")).to_be_hidden()
         p.click("#msCountry .sel button[data-v=CZ]")
         expect(p.locator(".wl li")).to_have_count(n)
-        self.assertEqual(p.evaluate("DB.works.filter(w => C[w.composer].country === 'FR').length"), n)
+        self.assertEqual(p.evaluate("DB.works.filter(w => C[w.composer].countries.includes('FR')).length"), n)
         p.go_back()  # refining created only one history step
         expect(p.locator(".portal")).to_have_count(10)
         expect(p.locator("#msCountry .sel > span")).to_have_count(0)
@@ -608,7 +608,7 @@ class App(Base):
         expect(p.locator(".ph .sub-t")).to_contain_text("France - ")
         n = [int(t.split()[0]) for t in p.locator(".ffam > summary > span").all_text_contents()]
         self.assertEqual(n, sorted(n, reverse=True))
-        self.assertEqual(sum(n), p.evaluate("DB.works.filter(w => C[w.composer].country === 'FR').length"))
+        self.assertEqual(sum(n), p.evaluate("DB.works.filter(w => C[w.composer].countries.includes('FR')).length"))
         second = p.locator(".ffam").first.locator(".fres").nth(1)
         expect(second.locator(".wl")).to_be_hidden()
         second.locator("summary > span").click()
@@ -724,6 +724,12 @@ class App(Base):
         self.assertLess(p.evaluate(bottom, ".pg-box"), p.evaluate(bottom, ".pg-main") - 20)
         self.assertEqual(p.evaluate("getComputedStyle(document.querySelector('.pg-info')).backgroundColor"), "rgba(0, 0, 0, 0)")
 
+    def test_composer_of_several_countries(self):
+        p = self.open("/map/?country=GB")
+        expect(p.locator("#main li", has_text="Handel").first.locator(".flag")).to_have_count(2)
+        p = self.open("/composer/george-frideric-handel/?lang=en")
+        expect(p.locator(".infobox tr", has_text="Origin").locator("td")).to_have_text(re.compile(r"Germany, .*United Kingdom$"))
+
     def test_world_map(self):
         p = self.open()
         p.click("#mapbtn")
@@ -733,7 +739,7 @@ class App(Base):
         self.assertEqual(p.evaluate("[...document.querySelectorAll('.map .l6')].map(e => e.dataset.c).sort()"), ["DE", "FR", "IT", "US"])  # last level: 20 and more
         p.locator(".map [data-c=FR]").focus()
         db = json.loads((ROOT / "data/classical/db.json").read_text("utf-8"))
-        n = sum(c["country"] == "FR" for c in db["composers"])
+        n = sum("FR" in c["countries"] for c in db["composers"])
         expect(p.locator(".map .tip")).to_contain_text(f"France · {n} compositeurs")
         p.keyboard.press("Enter")
         expect(p).to_have_url(re.compile(r"/map/\?country=FR$"))

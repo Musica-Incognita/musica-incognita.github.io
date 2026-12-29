@@ -7,7 +7,7 @@ import unicodedata
 from collections import Counter
 
 import classical_titles
-from common import DATA_LANG, ROOT, SITE_URL, ui_languages
+from common import DATA_LANG, ROOT, SITE_URL, parse_countries, ui_languages
 
 DATA = ROOT / "data" / "classical"
 URL = SITE_URL + "/classical"
@@ -45,12 +45,15 @@ def parse_composers(text, name="00_composers.txt"):
     for i, line in enumerate(text.splitlines(), 1):
         if not line.strip() or line.startswith("#"):
             continue
-        n, country, comp, born, died, alias = cells(line, 6)[:6]
-        if not (re.fullmatch(r"[A-Z]{2}", country) and comp in ("", "f", "m", "nb") and re.fullmatch(YEAR, born) and (not died or re.fullmatch(YEAR, died))):
+        n, countries, comp, born, died, alias = cells(line, 6)[:6]
+
+        def bad(why):
+            raise SeedError(f"{name}:{i}: {n}: {why}")
+        if not (countries and comp in ("", "f", "m", "nb") and re.fullmatch(YEAR, born) and (not died or re.fullmatch(YEAR, died))):
             raise SeedError(f"{name}:{i}: badly written composer: {line}")
         if n in out:
             raise SeedError(f"{name}:{i}: {n} is already defined")
-        out[n] = {"id": slug(n), "name": n, "country": country, "comp": comp, "alias": alias}
+        out[n] = {"id": slug(n), "name": n, "countries": parse_countries(countries, bad), "comp": comp, "alias": alias}
         out[n]["born"], bca = approx(born)
         out[n]["died"], dca = approx(died) if died else (None, 0)
         out[n].update({k: 1 for k, v in (("bca", bca), ("dca", dca)) if v})  # approximate dates

@@ -285,7 +285,7 @@ Värttinä | FI | fx | Seleniko (1992)
 Garmarna | SE | fx | Guds spelemän (1996)
 Sinikka Langeland | NO | f | Starflowers (2007)
 Wardruna | NO | fx | Runaljod – gap var Ginnunga (2009)
-Heilung | DK | fx | Ofnir (2015)
+Heilung | DK, DE, NO | fx | Ofnir (2015)
 
 ## Visa (chanson scandinave) | scandinavian-visa | 1950-1995 | La chanson poétique suédoise et norvégienne : une voix, une guitare et des textes, d'Evert Taube à Kari Bremnes.
 Evert Taube | SE | m | Evert Taubes bästa 1937-1965 (1999, compil)

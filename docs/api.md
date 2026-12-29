@@ -15,10 +15,10 @@ the page on the site. A change of format increments `version` (`VERSION` in `scr
 
 | Address | Content |
 |---|---|
-| `/api/index.json` | `version`, `updated`, `license`, `stats`; lists of families, subgenres, artists (`id`, `name`, `country`, `api`) and countries |
+| `/api/index.json` | `version`, `updated`, `license`, `stats`; lists of families, subgenres, artists (`id`, `name`, `countries`, `api`) and countries |
 | `/api/families/<id>.json` | family: `name`, subgenres (`era`, number of artists) |
 | `/api/subgenres/<id>.json` | subgenre: `name`, `family`, `era`, `description`, `artists` (with `album` when an album is highlighted for this subgenre) |
-| `/api/artists/<id>.json` | artist: `country`, `type` (Person, Group… according to MusicBrainz), `begin` (year of birth or formation), `end` (year of death or split; `null` = no known end, not proof that the artist is active), `composition` (`male`, `female`, `mixed`, `non-binary`, `unknown` = not verified: see “Composition” in `data.md`), `musicbrainz` (id), `subgenres`, `albums`, `related` |
+| `/api/artists/<id>.json` | artist: `countries` (list, the main one first), `type` (Person, Group… according to MusicBrainz), `begin` (year of birth or formation), `end` (year of death or split; `null` = no known end, not proof that the artist is active), `composition` (`male`, `female`, `mixed`, `non-binary`, `unknown` = not verified: see “Composition” in `data.md`), `musicbrainz` (id), `subgenres`, `albums`, `related` |
 | `/api/ranking.json` | `charts` (rankings: name, address, number of entries, `sales` for a sales list) and `albums` (aggregate ranking of the `/ranking/` page: `rank`, `charts` = position in each ranking) |
 
 An artist's album: `title`, `year` (`null` if unknown), `kind` (`live`, `compilation`, `EP`, `soundtrack` or
@@ -27,6 +27,8 @@ ranked), `rank` (rank in the aggregate ranking, or `null`), `charts` (`chart`, `
 ranking id, in English, without spaces, e.g. `rs-500`, `pitchfork-1990s`, `best-sellers`). Related artist: `why` = `same-scene` (same subgenre), `editorial`, `band-member` (a band and one of its members), `same-band` (two members of the same band), `family` (family link) and/or `spouse` (married couple, now or in the past).
 
 A renamed resource no longer has a file at its old path.
+
+Version 5 (site 4.2): artists: `country` → `countries`, a list, the main one first.
 
 Version 4 (site 3.0): ids of families, subgenres and rankings in English; `url` as `/artist/`,
 `/subgenre/`, `/family/`; `charts.json` becomes `ranking.json` (`lists` → `charts`); albums: `fromCharts` → `source`,

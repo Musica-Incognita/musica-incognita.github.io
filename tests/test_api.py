@@ -53,6 +53,11 @@ class Api(unittest.TestCase):
         kinds = {x["kind"] for o in self.files.values() for x in o.get("albums", []) if isinstance(x, dict) and "kind" in x}
         self.assertFalse(kinds & {"compil", "BO"})  # English words in the API
 
+    def test_several_countries(self):
+        mia = self.files["artists/m-i-a.json"]
+        self.assertEqual([c["code"] for c in mia["countries"]], ["GB", "LK"])
+        self.assertEqual([c["code"] for c in self.files["artists/the-beatles.json"]["countries"]], ["GB"])
+
     def test_aggregate_ranking(self):
         r = self.files["ranking.json"]
         self.assertEqual(self.files["index.json"]["ranking"], "ranking.json")

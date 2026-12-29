@@ -141,3 +141,13 @@ def write_site(is_classical, db, packs, pages, version):
     p404 = fill_404(tpl, f"{title} - {pages[0]['title']}", title, ui[DEFAULT_LANG]["page.not_found_explain"], pages[0]["img"])
     (dest / "404.html").write_text(p404, encoding="utf-8")
     return ver
+
+
+def parse_countries(cell, warn):
+    """Country cell of the seeds, as a list: “GB” or, for an artist of several countries, “GB, LK”, the main one first (that of the
+    scene where they made their career)."""
+    codes = [c.strip().upper() for c in cell.split(",")]
+    kept = [c for c in dict.fromkeys(codes) if re.fullmatch(r"[A-Z]{2}", c)]
+    if kept != codes:
+        warn(f"country “{cell}”: expected two-letter codes separated by commas, each one once")
+    return kept

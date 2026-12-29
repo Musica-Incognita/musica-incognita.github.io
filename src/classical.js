@@ -15,7 +15,7 @@ function nameData(D) {
 }
 // filters in the address: ?country=FR,DE&era=baroque,romantic&len=s,m&repertoire=…&start=1&women=1; composers and performers are found through the search
 const st = { country: [], era: [], len: [], repertoire: [], start: '', women: '' };
-const KNOWN = { country: x => DB.composers.some(c => c.country === x), era: x => ERAS.includes(x), len: x => Object.hasOwn(LEN, x), repertoire: x => x in S };
+const KNOWN = { country: x => DB.composers.some(c => c.countries.includes(x)), era: x => ERAS.includes(x), len: x => Object.hasOwn(LEN, x), repertoire: x => x in S };
 // ---------- pieces of a page ----------
 // search “Mozart Requiem in d minor Gardiner”: English title (that of the address, the same in every language of the site), first performer
 const listen = (w, r) => listenBtn(encodeURIComponent(`${C[w.composer].short} ${w.id.slice(w.composer.length + 1).replace(/-/g, ' ').replace(/^./, c => c.toUpperCase())} ${P[r.p[0]].name}`));
@@ -113,7 +113,7 @@ const head = ({ crumb = [], title, by = '', sub = '' }) => `<div class="crumb"><
 const withInfo = (body, rows, fill = '') => `<div class="pg"><div class="pg-main">${body}</div>
   <div class="pg-info ${fill}"><div class="pg-box"><table class="infobox"><caption>${T('common.general_information')}</caption>${rows.filter(x => x[1]).map(([k, v]) => `<tr><th>${k}</th><td>${v}</td></tr>`).join('')}</table></div></div></div>`;
 // countries of the works, from the most to the least represented (three at most)
-function origins(l) { const n = {}; l.forEach(w => { const c = C[w.composer].country; n[c] = (n[c] || 0) + 1; });
+function origins(l) { const n = {}; l.forEach(w => { const c = C[w.composer].countries[0]; n[c] = (n[c] || 0) + 1; });
   return Object.keys(n).sort((a, b) => n[b] - n[a]).slice(0, 3).map(c => countryF(c)).join('<br>'); }
 const worksOf = s => s.works.map(id => W[id]);
 
@@ -162,10 +162,10 @@ function home() {
     <h3>${T('start_home')}</h3>${pills(first, { fill: true })}` };
 }
 const pills = (l, o) => pillRows('pills', 'works', l.map(w => `<li>${link('work', w, esc(w.title))}<small>${esc(C[w.composer].name)}${w.cat ? ', ' + cat(w) : ''}</small></li>`), o);
-const composerPills = (id, l) => pillRows(id, 'composers', l.map(x => `<li>${link('composer', x)} ${compIco(x)}<small>${flagOf(x.country)} ${life(x)}</small></li>`));
+const composerPills = (id, l) => pillRows(id, 'composers', l.map(x => `<li>${link('composer', x)} ${compIco(x)}<small>${flagsOf(x)} ${life(x)}</small></li>`));
 const LEN = { s: w => w.min < 30, m: w => w.min >= 30 && w.min <= 60, l: w => w.min > 60 };
 // skip: filter ignored, to count what each of its choices would give
-const pass = (w, skip) => (skip === 'country' || !st.country.length || st.country.includes(C[w.composer].country))
+const pass = (w, skip) => (skip === 'country' || !st.country.length || C[w.composer].countries.some(c => st.country.includes(c)))
   && (skip === 'era' || !st.era.length || st.era.includes(S[w.sub].era)) && (skip === 'len' || !st.len.length || st.len.some(k => LEN[k](w)))
   && (skip === 'repertoire' || !st.repertoire.length || st.repertoire.includes(w.sub)) && (skip === 'start' || !st.start || w.start) && (skip === 'women' || !st.women || C[w.composer].comp === 'f');
 // ticked repertoires: the name of the ensemble when all of its own are ticked
@@ -207,7 +207,7 @@ function work(w) {
   const recs = w.recs.map(r => { const [a, ...b] = r.p.map(id => P[id]);
     const tags = [r.v && T('version', { v: r.v }), r.period && T('period_instr')].filter(Boolean).map(t => `<span class="tag">${esc(t)}</span>`).join('');
     return `<li><span class="al-t"><i>${link('performer', a)}</i> (${r.y})</span>${listen(w, r)}<div class="al-s"><div>${[...b.map(p => link('performer', p)), esc(r.l)].join(', ')}</div>${tags ? `<div>${tags}</div>` : ''}</div></li>`; }).join('');
-  const info = [[T('composer'), `${flagOf(c.country)} ${compLink(c)} (${life(c)})`], [T('catalogue'), cat(w)], [T('year'), yr(w.y, w.ca)], [T('duration'), w.min < 60 ? T('about_min', { n: w.min }) : mins(w.min)],
+  const info = [[T('composer'), `${flagsOf(c)} ${compLink(c)} (${life(c)})`], [T('catalogue'), cat(w)], [T('year'), yr(w.y, w.ca)], [T('duration'), w.min < 60 ? T('about_min', { n: w.min }) : mins(w.min)],
     [T('era'), sup(T('era.' + s.era))], [T('repertoire'), link('repertoire', s, sup(s.name))], [T('family'), link('family', f, sup(f.name))]];
   const vers = w.versions.map(([n, t]) => { const m = n.match(/^(.*) \((\d+)\)$/); return `<div><b>${esc(m ? m[1] : n)}</b><span>${m ? m[2] : ''}</span><em>${esc(t)}</em></div>`; }).join('');
   return { title: `${w.title}, ${c.name}`, fam: f.id, html: head({ crumb: [link('family', f, sup(f.name)), link('repertoire', s, sup(s.name))], title: esc(w.title), by: [`<b>${compLink(c)}</b>`, cat(w), yr(w.y, w.ca)].filter(Boolean).join(', ') + ' ' + startTag(w) })
@@ -233,7 +233,7 @@ function composer(c) {
   const all = DB.works.filter(w => w.composer === c.id).sort((a, b) => !!b.start - !!a.start || a.y - b.y), l = all.filter(w => pass(w)), near = peers(c);
   return { title: c.name, html: head({ crumb: [`<a href="#/composers">${T('composers')}</a>`, esc(c.name)], title: esc(c.name) })
     + withInfo(`${worksTitle(l, all)}${l.length ? rows(l, { who: false, top: TOP.composer }) : none()}${near.length ? `<h3 class="sec">${T('near_composers')}</h3>${composerPills('near', near)}` : ''}`,
-      [[T('artist.wikipedia'), wikiLink(c)], [T('common.origin'), countryF(c.country)], [T('common.composition'), compIco(c) ? `${compIco(c)} ${T('comp.' + c.comp)}` : ''], [T(c.died ? 'life' : 'birth'), c.died ? life(c) : yr(c.born, c.bca)], [T('era'), sup(T('era.' + eraOf(c)))], [T('works'), all.length],
+      [[T('artist.wikipedia'), wikiLink(c)], [T('common.origin'), originF(c)], [T('common.composition'), compIco(c) ? `${compIco(c)} ${T('comp.' + c.comp)}` : ''], [T(c.died ? 'life' : 'birth'), c.died ? life(c) : yr(c.born, c.bca)], [T('era'), sup(T('era.' + eraOf(c)))], [T('works'), all.length],
         [T('repertoires'), uniq(all.map(w => w.sub)).map(x => link('repertoire', S[x], sup(S[x].name))).join(' · ')]], 'fill last') };
 }
 function performer(p) {
@@ -248,7 +248,7 @@ function composers() {
   const ok = new Set(DB.works.filter(w => pass(w)).map(w => w.composer));
   const turn = l => peopleSort === 'new' ? [...l].reverse() : l, all = DB.composers, shown = turn(all.filter(c => ok.has(c.id)));
   return { title: T('composers'), html: head({ crumb: [T('composers')], title: T('composers'), sub: count(shown, all, 'n.composers') }) + `${ordBtn('peoplesort', 'people', peopleSort, peopleSort === 'old' ? 'new' : 'old', ' solo')}${turn(ERAS).map(e => { const l = shown.filter(c => eraOf(c) === e);
-    return l.length ? `<h3>${sup(T('era.' + e))}</h3>${fold('cl', e, 'composers', l.map(c => `<li><div>${flagOf(c.country)} ${compLink(c)}</div><span>${life(c)} · ${T('n.works', { n: c.nWorks })}</span></li>`), TOP.people)}` : ''; }).join('') || none()}` };
+    return l.length ? `<h3>${sup(T('era.' + e))}</h3>${fold('cl', e, 'composers', l.map(c => `<li><div>${flagsOf(c)} ${compLink(c)}</div><span>${life(c)} · ${T('n.works', { n: c.nWorks })}</span></li>`), TOP.people)}` : ''; }).join('') || none()}` };
 }
 const table = (heads, l) => `<table class="wt"><tr>${heads.map(h => `<th>${h}</th>`).join('')}</tr>${l.map(r => `<tr>${r.map((c, i) => `<td${i ? '' : ' class="t"'}>${c}</td>`).join('')}</tr>`).join('')}</table>`;
 function about() {
@@ -276,11 +276,11 @@ function api() {
 const MAP_STEPS = [1, 2, 3, 5, 10, 20];
 const nArt = n => T('n.composers', { n }), MAP_TITLE = () => T('composers');
 const inCountry = skip => { const ok = new Set(DB.works.filter(w => pass(w, skip)).map(w => w.composer)); return DB.composers.filter(c => ok.has(c.id)); };
-const mapCounts = () => { const n = {}; inCountry('country').forEach(c => { n[c.country] = (n[c.country] || 0) + 1; }); return n; };
+const mapCounts = () => { const n = {}; inCountry('country').forEach(c => c.countries.forEach(x => { n[x] = (n[x] || 0) + 1; })); return n; };
 function mapPage() {
   const cnt = mapCounts(), top = Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a]), l = inCountry();
   return { title: T('common.world_map'), roll: true, html: head({ crumb: [T('common.map')], title: T('common.world_map'), sub: T('map.help') }) + `<div id="mapbox"><p class="empty">${T('map.loading')}</p></div>
-    ${st.country.length ? st.country.map(c => { const x = l.filter(y => y.country === c);
+    ${st.country.length ? st.country.map(c => { const x = l.filter(y => y.countries.includes(c));
       return `<h3>${countryF(c)} <small>· ${nArt(x.length)}</small></h3>${x.length ? composerPills('map' + c, x) : `<p class="empty">${T('map.none')}</p>`}`; }).join('')
     : `<h3>${T('map.top_countries')}</h3>${pillRows('top', '', top.map(c => `<li><a href="#" data-pick="${c}">${countryF(c)}</a> <small>${cnt[c]}</small></li>`), 2)}`}` };
 }
@@ -305,8 +305,8 @@ const resetLimits = () => { opened.clear(); bands.clear(); };
 const subCounts = () => { const n = {}; DB.works.filter(w => pass(w, 'repertoire')).forEach(w => { n[w.sub] = (n[w.sub] || 0) + 1; });
   return { sub: id => n[id] || 0, fam: f => f.subs.reduce((k, x) => k + (n[x] || 0), 0) }; };
 function fillSelects() {
-  const cnt = (key, of) => { const n = {}; DB.works.filter(w => pass(w, key)).forEach(w => { n[of(w)] = (n[of(w)] || 0) + 1; }); return n; };
-  multi('#msCountry', 'country', uniq(DB.composers.map(c => c.country)).sort((a, b) => country(a).localeCompare(country(b), LANG)), cnt('country', w => C[w.composer].country), { label: country, pre: flagOf });
+  const cnt = (key, of) => { const n = {}; DB.works.filter(w => pass(w, key)).forEach(w => [of(w)].flat().forEach(k => { n[k] = (n[k] || 0) + 1; })); return n; };
+  multi('#msCountry', 'country', uniq(DB.composers.flatMap(c => c.countries)).sort((a, b) => country(a).localeCompare(country(b), LANG)), cnt('country', w => C[w.composer].countries), { label: country, pre: flagOf });
   multi('#msEra', 'era', ERAS, cnt('era', w => S[w.sub].era), { label: e => `${T('era.' + e)} ${eraYears(e)}`, html: e => `<span>${sup(T('era.' + e))} <small>(${eraYears(e)})</small></span>`, chip: e => sup(T('era.' + e)) });
   $$('#fLen input').forEach(i => { i.checked = st.len.includes(i.value); }); $('#fStart').checked = !!st.start; $('#fWomen').checked = !!st.women;
   $('#foldLen .fold-n').textContent = st.len.length || ''; $('#foldRepertoire .fold-n').textContent = st.repertoire.length || '';
