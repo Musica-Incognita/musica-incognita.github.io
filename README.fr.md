@@ -24,7 +24,7 @@ paramètres, mènent d'un site à l'autre.
 Chaque artiste, sous-genre et famille a sa propre adresse (`/artist/the-beatles/`, `/subgenre/jungle/`, `/family/rock/`) et son propre
 aperçu quand on partage le lien.
 
-- **Filtres** : pays, composition (♀ féminin, ♀♂ mixte, ♂ masculin, ⚲ non binaire), album classé ★, décennie de
+- **Filtres** : pays (un artiste peut en avoir plusieurs), composition (♀ féminin, ♀♂ mixte, ♂ masculin, ⚲ non binaire), album classé ★, décennie de
   l'album, styles. Plusieurs valeurs d'un filtre se combinent en OU, les filtres entre eux en ET ; ils restent dans
   l'adresse. Les résultats sont groupés par famille, puis par sous-genre, les plus représentés d'abord, en bandeaux qui se
   replient et se déplient.
