@@ -4,10 +4,10 @@
 
 ## Highlife & jùjú | highlife-juju | 1955-1990 | Guitares joyeuses et cuivres du Ghana, polyrythmies yoruba du Nigeria.
 E.T. Mensah | GH | | All for You (1986, compil)
-Prince Nico Mbarga | NG | | Sweet Mother (1976)
+Prince Nico Mbarga | NG, CM | | Sweet Mother (1976)
 King Sunny Adé | NG | | Juju Music (1982); Synchro System (1983)
 Ebenezer Obey | NG | | Juju Jubilee (1985)
-Osibisa | GH | m | Osibisa (1971); Woyaya (1971)
+Osibisa | GH, GB | m | Osibisa (1971); Woyaya (1971)
 Oriental Brothers | NG | m | Murtala Muhammed (1976)
 Victor Olaiya | NG | | Highlife Reign (1965)
 Amakye Dede | GH | | Iron Boy (1998)
@@ -27,7 +27,7 @@ Pat Thomas | GH | | Pat Thomas & Kwashibu Area Band (2015)
 Orlando Julius | NG | | Super Afro Soul (1966)
 Seun Kuti | NG | | Many Things (2008)
 Geraldo Pino | SL | m | Heavy Heavy Heavy (1970)
-Angélique Kidjo | BJ | f | Logozo (1991); Oremi (1998); Mother Nature (2021)
+Angélique Kidjo | BJ, FR | f | Logozo (1991); Oremi (1998); Mother Nature (2021)
 
 ## Afrobeats | afrobeats | 2010-2025 | La pop nigériane et ghanéenne devenue phénomène mondial.
 Burna Boy | NG | | African Giant (2019); Twice as Tall (2020); Love, Damini (2022)
@@ -41,7 +41,7 @@ Asake | NG | | Mr. Money with the Vibe (2022); Work of Art (2023)
 Yemi Alade | NG | f | King of Queens (2014); Woman of Steel (2019)
 Simi | NG | f | Omo Charlie Champagne Vol. 1 (2019)
 Black Sherif | GH | | The Villain I Never Was (2022)
-Amaarae | GH | f | The Angel You Don't Know (2020); Fountain Baby (2023)
+Amaarae | GH, US | f | The Angel You Don't Know (2020); Fountain Baby (2023)
 
 ## Zamrock & afro-rock 70s | zamrock-afro-rock | 1971-1981 | Le rock psychédélique de Zambie et du Nigeria : fuzz, wah-wah et rythmes africains.
 @Osibisa
@@ -64,10 +64,10 @@ Ali Farka Touré | ML | | Talking Timbuktu (1994); Niafunké (1999); Savane (200
 Boubacar Traoré | ML | | Kar Kar (1992)
 Bassekou Kouyaté | ML | | Segu Blue (2007)
 Mory Kanté | GN | | Akwaba Beach (1987)
-Lamomali | ML | fx | Lamomali (2017); Lamomali Totem (2025) [groupe]
+Lamomali | ML, FR | fx | Lamomali (2017); Lamomali Totem (2025) [groupe]
 Les Ambassadeurs | ML | m | Les Ambassadeurs internationaux featuring Salif Keita (1980, compil)
 Nahawa Doumbia | ML | f | Didadi (1988)
-Sona Jobarteh | GM | f | Badinyaa Kumoo (2022); Fasiya (2011)
+Sona Jobarteh | GM, GB | f | Badinyaa Kumoo (2022); Fasiya (2011)
 Bembeya Jazz National | GN | m | Regard sur le passé (1969)
 Kandia Kouyaté | ML | f | Kita Kan (1999)
 Ballaké Sissoko | ML | | Chamber Music (2009)
@@ -112,12 +112,12 @@ Kasai Allstars | CD | | In the 7th Moon, the Chief Turned into a Swimming Fish a
 Franklin Boukaka | CG | m | L'immortel: The 60's Rumba Revolution in Congo (2023, compil)
 
 ## Makossa & Afrique centrale | makossa-central-africa | 1960-2025 | Makossa et bikutsi du Cameroun, chanson gabonaise : le cœur du continent, de Douala à Libreville.
-Manu Dibango | CM | | Soul Makossa (1972); Wakafrika (1994) > Fela Kuti
+Manu Dibango | CM, FR | | Soul Makossa (1972); Wakafrika (1994) > Fela Kuti
 Pierre Akendengué | GA | | Nandipo (1974)
 Mounira Mitchala | TD | f | Chili Houritki (2012)
-Las Hijas del Sol | GQ | f | Kchaba (2000)
+Las Hijas del Sol | GQ, ES | f | Kchaba (2000)
 Sam Fan Thomas | CM | | African Typic Collection (1984)
-Sally Nyolo | CM | f | Tribu (1996)
+Sally Nyolo | CM, FR | f | Tribu (1996)
 Richard Bona | CM | | Scenes from My Life (1999)
 Blick Bassy | CM | m | Akö (2015)
 
@@ -128,7 +128,7 @@ Ghorwane | MZ | m | Majurugenta (1993)
 Manecas Costa | GW | | Paraíso di Gumbe (2003)
 Pedro Lima | ST | | Maguidala (1985)
 Waldemar Bastos | AO | m | Pretaluz (1997)
-Lura | CV | f | Di korpu ku alma (2004)
+Lura | CV, PT | f | Di korpu ku alma (2004)
 Mayra Andrade | CV | f | Navega (2006)
 
 ## Musiques éthiopiennes & éthio-jazz | ethiopian-music-ethio-jazz | 1965-1978 | L'âge d'or d'Addis-Abeba : gammes pentatoniques, cuivres, groove (série Éthiopiques).
@@ -139,13 +139,13 @@ Tlahoun Gèssèssè | ET | | Éthiopiques, Vol. 17 (2005, compil)
 Hailu Mergia & the Walias | ET | m | Tche Belew (1977)
 Getatchew Mekurya | ET | | Éthiopiques, Vol. 14: Negus of Ethiopian Sax (2003, compil)
 Emahoy Tsegué-Maryam Guèbrou | ET | f | Éthiopiques, Vol. 21: Piano Solo (2006, compil)
-Aster Aweke | ET | f | Aster (1989); Kabu (1991)
+Aster Aweke | ET, US | f | Aster (1989); Kabu (1991)
 Hailu Mergia | ET | | Lala Belu (2018)
 
 ## Afrique de l'Est, australe & océan Indien | east-southern-africa | 1960-2025 | Benga, taarab, chimurenga, valiha et groove de la Corne : du Kenya au Zimbabwe, de Djibouti à Madagascar.
 Ayub Ogada | KE | | En Mana Kuoyo (1993)
-Remmy Ongala | TZ | | Songs for the Poor Man (1989)
-Geoffrey Oryema | UG | m | Exile (1990)
+Remmy Ongala | TZ, CD | | Songs for the Poor Man (1989)
+Geoffrey Oryema | UG, FR | m | Exile (1990)
 Oliver Mtukudzi | ZW | | Tuku Music (1998)
 Justin Vali | MG | | The Truth (Ny Marina) (1995)
 Groupe RTD | DJ | fx | The Dancing Devils of Djibouti (2019)

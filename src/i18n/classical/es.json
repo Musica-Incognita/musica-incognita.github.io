@@ -97,7 +97,7 @@
  "api.family": "Una formación y sus repertorios",
  "api.repertoire": "Un repertorio: época, descripción, obras",
  "api.work": "Una obra: compositor, catálogo, año, duración, grabaciones recomendadas, versiones",
- "api.composer": "Un compositor: país, fechas, obras",
+ "api.composer": "Un compositor: países, fechas, obras",
  "api.performer": "Un intérprete: grabaciones",
  "api.f_name": "nombre; para formaciones, repertorios y títulos de obras (<code>title</code>), una clave por idioma: <code>{\"en\": …, \"es\": …, \"fr\": …}</code>",
  "api.f_url": "página de la entrada en el sitio",

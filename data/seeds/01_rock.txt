@@ -43,12 +43,12 @@ The Seeds | US | m | The Seeds (1966); A Web of Sound (1966)
 The Standells | US | m | Dirty Water (1966)
 ? and the Mysterians | US | m | 96 Tears (1966)
 The Shadows of Knight | US | m | Gloria (1966)
-The Monks | DE | m | Black Monk Time (1966) [groupe]
+The Monks | DE, US | m | Black Monk Time (1966) [groupe]
 The Kingsmen | US | m | The Kingsmen in Person (1963, live)
 The Shaggs | US | f | * groupe
 
 ## Rock psychédélique | psychedelic-rock | 1966-1970 | Sons saturés, effets, longues improvisations, contre-culture.
-The Jimi Hendrix Experience | US | m | Electric Ladyland (1968); Are You Experienced (1967); Axis: Bold as Love (1967)
+The Jimi Hendrix Experience | US, GB | m | Electric Ladyland (1968); Are You Experienced (1967); Axis: Bold as Love (1967)
 The Doors | US | m | The Doors (1967); L.A. Woman (1971); Strange Days (1967)
 Jefferson Airplane | US | fx | Surrealistic Pillow (1967); Volunteers (1969); After Bathing at Baxter's (1967)
 Pink Floyd | GB | m | The Dark Side of the Moon (1973); Wish You Were Here (1975); The Piper at the Gates of Dawn (1967)
@@ -118,7 +118,7 @@ Roxy Music | GB | m | For Your Pleasure (1973); Roxy Music (1972); Avalon (1982)
 New York Dolls | US | m | New York Dolls (1973); Too Much Too Soon (1974)
 Mott the Hoople | GB | m | All the Young Dudes (1972); Mott (1973)
 Slade | GB | m | Slayed? (1972); Slade Alive! (1972, live)
-Suzi Quatro | US | f | Suzi Quatro (1973); Quatro (1974)
+Suzi Quatro | US, GB | f | Suzi Quatro (1973); Quatro (1974)
 Sparks | US | m | Kimono My House (1974); No. 1 in Heaven (1979); Propaganda (1974)
 Mick Ronson | GB | m | Slaughter on 10th Avenue (1974); Play Don't Worry (1975) > David Bowie
 
@@ -139,8 +139,8 @@ Bruce Springsteen | US | | Born to Run (1975); Born in the U.S.A. (1984); Nebras
 Creedence Clearwater Revival | US | m | Green River (1969); Willy and the Poor Boys (1969); Cosmo's Factory (1970)
 Tom Petty and the Heartbreakers | US | m | Damn the Torpedoes (1979); Full Moon Fever (1989); Wildflowers (1994)
 Eagles | US | m | Hotel California (1976); Eagles (1972); Desperado (1973)
-Neil Young | CA | | After the Gold Rush (1970); Harvest (1972); Rust Never Sleeps (1979)
-The Band | CA | m | The Band (1969); Music from Big Pink (1968); The Last Waltz (1978, live)
+Neil Young | CA, US | | After the Gold Rush (1970); Harvest (1972); Rust Never Sleeps (1979)
+The Band | CA, US | m | The Band (1969); Music from Big Pink (1968); The Last Waltz (1978, live)
 Stevie Nicks | US | f | Bella Donna (1981); The Wild Heart (1983)
 Pat Benatar | US | f | In the Heat of the Night (1979); Crimes of Passion (1980)
 Roger Daltrey | GB | m | Daltrey (1973); Ride a Rock Horse (1975); As Long as I Have You (2018)
@@ -225,7 +225,7 @@ Robert Wyatt | GB | | Rock Bottom (1974); Shleep (1997); Old Rottenhat (1985)
 Hatfield and the North | GB | m | Hatfield and the North (1974); The Rotters' Club (1975)
 Kevin Ayers | GB | m | Joy of a Toy (1969); Whatevershebringswesing (1972); Bananamour (1973)
 Daevid Allen | AU | m | Banana Moon (1971); Good Morning! (1976); Now Is the Happiest Time of Your Life (1977)
-Gong | FR | fx | Angel's Egg (1973); You (1974); Flying Teapot (1973)
+Gong | FR, GB | fx | Angel's Egg (1973); You (1974); Flying Teapot (1973)
 Steve Hillage | GB | m | Fish Rising (1975); L (1976); Green (1978)
 Egg | GB | m | The Polite Force (1970)
 National Health | GB | m | Of Queues and Cures (1978)
@@ -252,7 +252,7 @@ Marillion | GB | m | Misplaced Childhood (1985); Clutching at Straws (1987); Bra
 Porcupine Tree | GB | m | In Absentia (2002); Fear of a Blank Planet (2007); Deadwing (2005) [groupe]
 Riverside | PL | m | Second Life Syndrome (2005); Anno Domini High Definition (2009)
 Änglagård | SE | fx | Hybris (1992)
-Transatlantic | US | m | SMPT:e (2000); The Whirlwind (2009) [groupe] > Dream Theater
+Transatlantic | US, GB, SE | m | SMPT:e (2000); The Whirlwind (2009) [groupe] > Dream Theater
 Roger Waters | GB | m | Amused to Death (1992); The Pros and Cons of Hitch Hiking (1984); Radio K.A.O.S. (1987)
 David Gilmour | GB | m | On an Island (2006); David Gilmour (1978); About Face (1984); Luck and Strange (2024)
 Ian Anderson | GB | m | Thick as a Brick 2 (2012); Walk into Light (1983); The Secret Language of Birds (2000)
@@ -294,7 +294,7 @@ Plastic Ono Band | GB | fx | Plastic Ono Band (1970); Live Peace in Toronto 1969
 Swans | US | fx | Soundtracks for the Blind (1996); The Seer (2012); Children of God (1987)
 Deerhoof | US | fx | * groupe
 Glenn Branca | US | | * solo
-Yoko Ono | JP | f | * solo
+Yoko Ono | JP, US | f | * solo
 Jim O'Rourke | US | | * solo
 Stolen Babies | US | fx | There Be Squabbles Ahead (2006)
 The Plastic People of the Universe | CZ | fx | Egon Bondy's Happy Hearts Club Banned (1978)
@@ -333,7 +333,7 @@ INXS | AU | m | Kick (1987); Listen Like Thieves (1985)
 Journey | US | m | Escape (1981); Frontiers (1983) > Santana
 Meat Loaf | US | | Bat Out of Hell (1977)
 Asia | GB | m | Asia (1982) [groupe] > Yes, King Crimson, Emerson, Lake & Palmer, UK
-Bad English | US | m | Bad English (1989) [groupe] > Journey
+Bad English | US, GB | m | Bad English (1989) [groupe] > Journey
 
 ## Rock alternatif américain (80s) | 80s-alternative-rock | 1981-1991 | College radio, labels indés, guitares carillonnantes ou bruitistes.
 R.E.M. | US | m | Murmur (1983); Automatic for the People (1992); Document (1987)
@@ -486,7 +486,7 @@ Built to Spill | US | fx | Perfect from Now On (1997); Keep It Like a Secret (19
 Silver Jews | US | fx | American Water (1998); Starlite Walker (1994)
 Yo La Tengo | US | fx | I Can Hear the Heart Beating as One (1997); And Then Nothing Turned Itself Inside-Out (2000); Painful (1993)
 Modest Mouse | US | fx | The Moon & Antarctica (2000); The Lonesome Crowded West (1997); Good News for People Who Love Bad News (2004)
-Stereolab | GB | fx | Emperor Tomato Ketchup (1996); Dots and Loops (1997); Transient Random-Noise Bursts with Announcements (1993)
+Stereolab | GB, FR | fx | Emperor Tomato Ketchup (1996); Dots and Loops (1997); Transient Random-Noise Bursts with Announcements (1993)
 Bettie Serveert | NL | fx | Palomine (1992)
 Daniel Johnston | US | | * solo
 The Dismemberment Plan | US | m | * groupe
@@ -524,7 +524,7 @@ Mercury Rev | US | fx | Deserter's Songs (1998)
 The Brian Jonestown Massacre | US | | Take It from the Man! (1996); Their Satanic Majesties' Second Request (1996)
 King Gizzard & the Lizard Wizard | AU | m | Nonagon Infinity (2016); Flying Microtonal Banana (2017); I'm in Your Mind Fuzz (2014)
 Khruangbin | US | fx | Con Todo el Mundo (2018); The Universe Smiles Upon You (2015)
-Unknown Mortal Orchestra | NZ | m | Multi-Love (2015); II (2013)
+Unknown Mortal Orchestra | NZ, US | m | Multi-Love (2015); II (2013)
 Temples | GB | m | Sun Structures (2014)
 Melody's Echo Chamber | FR | f | Melody's Echo Chamber (2012); Bon voyage (2018)
 The Beta Band | GB | m | * groupe
@@ -539,7 +539,7 @@ Yeasayer | US | m | * groupe
 @Kings of Leon
 The Vines | AU | m | Highly Evolved (2002)
 Jet | AU | m | Get Born (2003)
-The Kills | US | fx | Keep On Your Mean Side (2003)
+The Kills | US, GB | fx | Keep On Your Mean Side (2003)
 Black Lips | US | m | Good Bad Not Evil (2007)
 The Dead Weather | US | fx | Sea of Cowards (2010) > The Kills, The White Stripes
 The Raconteurs | US | m | Broken Boy Soldiers (2006); Consolers of the Lonely (2008) [groupe] > The White Stripes, The Dead Weather
@@ -581,14 +581,14 @@ Glasvegas | GB | fx | * groupe
 Mystery Jets | GB | m | * groupe
 
 ## Singer-songwriters indé 2010-2025 | 2010s-2020s-indie-singer-songwriters | 2010-2025 | De Mitski à Phoebe Bridgers et Kurt Vile : les plumes solo du rock indé, entre confidences et guitares.
-Mitski | US | f | Be the Cowboy (2018); Puberty 2 (2016); The Land Is Inhospitable and So Are We (2023)
+Mitski | US, JP | f | Be the Cowboy (2018); Puberty 2 (2016); The Land Is Inhospitable and So Are We (2023)
 Phoebe Bridgers | US | f | Punisher (2020); Stranger in the Alps (2017)
 boygenius | US | f | The Record (2023); boygenius (2018, EP)
 St. Vincent | US | f | Strange Mercy (2011); St. Vincent (2014); Masseduction (2017)
 Angel Olsen | US | f | Burn Your Fire for No Witness (2014); My Woman (2016); All Mirrors (2019)
 Courtney Barnett | AU | f | Sometimes I Sit and Think, and Sometimes I Just Sit (2015); Tell Me How You Really Feel (2018)
 Waxahatchee | US | f | Saint Cloud (2020); Out in the Storm (2017); Tigers Blood (2024)
-Japanese Breakfast | US | f | Jubilee (2021); Soft Sounds from Another Planet (2017); Psychopomp (2016)
+Japanese Breakfast | US, KR | f | Jubilee (2021); Soft Sounds from Another Planet (2017); Psychopomp (2016)
 Snail Mail | US | f | Lush (2018); Valentine (2021)
 Sharon Van Etten | US | f | Are We There (2014); Remind Me Tomorrow (2019); Tramp (2012)
 Soccer Mommy | US | f | Clean (2018); Color Theory (2020)

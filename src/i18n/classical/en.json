@@ -97,7 +97,7 @@
  "api.family": "An ensemble and its repertoires",
  "api.repertoire": "A repertoire: period, description, works",
  "api.work": "A work: composer, catalogue number, year, duration, recommended recordings, versions",
- "api.composer": "A composer: country, dates, works",
+ "api.composer": "A composer: countries, dates, works",
  "api.performer": "A performer: recordings",
  "api.f_name": "name; for ensembles, repertoires and work titles (<code>title</code>), one key per language: <code>{\"en\": …, \"es\": …, \"fr\": …}</code>",
  "api.f_url": "page of the entry on the site",

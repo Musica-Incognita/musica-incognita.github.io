@@ -26,7 +26,7 @@
  "album.kind_soundtrack": "soundtrack",
  "api.documentation_file": "docs/api.md",
  "api.endpoint": "Endpoint",
- "api.endpoint_artist": "An artist: country, type, composition, MusicBrainz identifier, albums and rankings, subgenres, related artists",
+ "api.endpoint_artist": "An artist: countries, type, composition, MusicBrainz identifier, albums and rankings, subgenres, related artists",
  "api.endpoint_ranking": "The album rankings and the aggregate ranking",
  "api.endpoint_family": "A family and its subgenres",
  "api.endpoint_index": "Version, license, figures; lists of families, subgenres, artists and countries",

@@ -5,6 +5,11 @@
 Changes to Musica Incognita, version by version. The x.y number comes from the latest git tag `vX.Y.0`; the third
 number counts the commits published since that tag (see the site's settings).
 
+## 4.2.0 (2026-12-29)
+
+- Both sites: an artist or a composer can have several countries (M.I.A.: United Kingdom and Sri Lanka; Handel: Germany and United Kingdom). They are all shown, the main one first, on their page as in the results and lists, and the country filter and the map find them in each. 290 artists and 23 composers have several, after a check of the whole database (Stromae: Belgium and Rwanda; The Pretenders: United Kingdom and United States). The main country of about twenty others is corrected.
+- API: `country` becomes `countries`, a list, the main one first (version 5; classical site: version 2).
+
 ## 4.1.0 (2026-12-27)
 
 - A “Graph” page (`/graph/`) is a family tree of styles, from top to bottom, with a button in the header, where the search of the site leads to the places in the tree, for the 22 families and the 563 subgenres: from the blues to extreme metal, from gospel to trap. Each family and each subgenre has its own view, with its origins and what it led to.

@@ -7,15 +7,15 @@
 Fréhel | FR | f | Où sont mes amants ? (1990, compil)
 Damia | FR | f | Les Grandes Chansons (1990, compil)
 Charles Trenet | FR | | La Mer (1952, compil)
-Yves Montand | FR | | Montand chante Prévert (1962)
+Yves Montand | FR, IT | | Montand chante Prévert (1962)
 Lucienne Boyer | FR | f | Parlez-moi d'amour (1990, compil)
 Mistinguett | FR | f | Mon homme (1990, compil)
-Charles Aznavour | FR | | La Bohème (1965); Je m'voyais déjà (1961); Qui ? (1963)
+Charles Aznavour | FR, AM | | La Bohème (1965); Je m'voyais déjà (1961); Qui ? (1963)
 
 ## Chanson rive gauche & grands auteurs | left-bank-chanson | 1952-1980 | Les poètes-chanteurs : Brel, Brassens, Ferré, Barbara, Gainsbourg.
 Jacques Brel | BE | | Les Marquises (1977); Ces gens-là (1966); Olympia 1964 (1964, live)
 Georges Brassens | FR | | La Mauvaise Réputation (1952); Les Copains d'abord (1964); Supplique pour être enterré à la plage de Sète (1966)
-Léo Ferré | FR | | Amour Anarchie (1970); La Solitude (1971); Ferré 64 (1964)
+Léo Ferré | FR, MC | | Amour Anarchie (1970); La Solitude (1971); Ferré 64 (1964)
 Barbara | FR | f | Le Soleil noir (1968); Barbara chante Barbara (1964); L'Aigle noir (1970)
 Juliette Gréco | FR | f | Juliette Gréco chante Serge Gainsbourg (1962); La Javanaise (1963)
 Serge Gainsbourg | FR | | Histoire de Melody Nelson (1971); L'Homme à tête de chou (1976); Aux armes et cætera (1979)
@@ -26,26 +26,26 @@ Colette Magny | FR | f | Melocoton (1965); Feu et rythme (1970)
 Catherine Ribeiro | FR | f | Paix (1972); Âme debout (1971)
 Brigitte Fontaine | FR | f | Comme à la radio (1970); Brigitte Fontaine est... folle ! (1968); Kékeland (2001)
 Jacques Higelin | FR | | BBH 75 (1974); Champagne pour tout le monde (1979)
-Nino Ferrer | FR | | Métronomie (1971); Nino and Radiah (1974)
+Nino Ferrer | FR, IT | | Métronomie (1971); Nino and Radiah (1974)
 Michel Polnareff | FR | | Polnareff's (1971); Love Me, Please Love Me (1966)
 
 ## Yé-yé | ye-ye | 1961-1968 | La pop française des sixties : idoles adolescentes, Salut les copains.
 Françoise Hardy | FR | f | Tous les garçons et les filles (1962); La Question (1971); Comment te dire adieu (1968)
 France Gall | FR | f | Poupée de cire, poupée de son (1965); Babacar (1987); Débranche ! (1984)
-Sylvie Vartan | FR | f | Sylvie (1962)
+Sylvie Vartan | FR, BG | f | Sylvie (1962)
 Jacques Dutronc | FR | | Jacques Dutronc (1966); Jacques Dutronc (Il est cinq heures) (1968)
 @Johnny Hallyday : Salut les copains
 Sheila | FR | f | Sheila (1963)
 Brigitte Bardot | FR | f | Brigitte Bardot Show (1968)
 Chantal Goya | FR | f | Chantal Goya (1966)
-Gillian Hills | GB | f | Zou bisou bisou (1961, EP)
+Gillian Hills | GB, FR | f | Zou bisou bisou (1961, EP)
 Stella | FR | f | Si vous connaissez quelqu'un (1965)
-Jane Birkin | GB | f | Jane Birkin/Serge Gainsbourg (1969); Baby Alone in Babylone (1983); Lolita Go Home (1975) > Serge Gainsbourg
+Jane Birkin | GB, FR | f | Jane Birkin/Serge Gainsbourg (1969); Baby Alone in Babylone (1983); Lolita Go Home (1975) > Serge Gainsbourg
 
 ## Pop & variété française 70s-90s | french-variete | 1970-1999 | La grande variété française : Daho, Mylène, Les Rita Mitsouko, Berger, Souchon.
 Étienne Daho | FR | | Pop Satori (1986); La Notte, la notte (1984); Paris ailleurs (1991)
 Les Rita Mitsouko | FR | fx | The No Comprendo (1986); Marc & Robert (1988); Rita Mitsouko (1984)
-Mylène Farmer | FR | f | Ainsi soit je... (1988); L'Autre... (1991); Anamorphosée (1995)
+Mylène Farmer | FR, CA | f | Ainsi soit je... (1988); L'Autre... (1991); Anamorphosée (1995)
 Christophe | FR | | Les Mots bleus (1974); Samouraï (1976); Aimer ce que nous sommes (2008)
 Vanessa Paradis | FR | f | Variations sur le même t'aime (1990); Vanessa Paradis (1992)
 Véronique Sanson | FR | f | Amoureuse (1972); De l'autre côté de mon rêve (1972)
@@ -56,7 +56,7 @@ Florent Pagny | FR | m | Savoir aimer (1997); Ailleurs land (2003); Vieillir ave
 William Sheller | FR | | Univers (1987); Sheller en solitaire (1991, live)
 Alain Chamfort | FR | | Amour année zéro (1981)
 Elli et Jacno | FR | fx | Tout va sauter (1980)
-Lio | BE | f | Lio (1980); Suite sixtine (1983)
+Lio | BE, PT | f | Lio (1980); Suite sixtine (1983)
 David Hallyday | FR | m | Un paradis / Un enfer (1999); J'ai quelque chose à vous dire (2018); True Cool (1988)
 Desireless | FR | f | François (1989)
 Patricia Kaas | FR | f | Mademoiselle chante... (1988); Je te dis vous (1993)
@@ -72,7 +72,7 @@ Johnny Hallyday | FR | | Sang pour sang (1999); Mon pays c'est l'amour (2018); S
 Louise Attaque | FR | m | Louise Attaque (1997); Comme on a dit (2000)
 Dionysos | FR | fx | Western sous la neige (2002); La Mécanique du cœur (2007)
 Superbus | FR | fx | Aéromusical (2002); Pop'n'Gum (2004); Wow (2006)
-Elli Medeiros | UY | f | Elli (1987)
+Elli Medeiros | FR, UY | f | Elli (1987)
 Daniel Darc | FR | | Crèvecœur (2004)
 Jean-Louis Aubert | FR | m | Bleu blanc vert (1989); Idéal standard (2005); Roc éclair (2010)
 
@@ -94,20 +94,20 @@ Camille | FR | f | Le Fil (2005); Music Hole (2008); Ilo Veyou (2011)
 Benjamin Biolay | FR | | La Superbe (2009); Grand Prix (2020)
 Dominique A | FR | | La Fossette (1992); Auguri (2001); La Musique (2009)
 @-M- (Matthieu Chedid) : Qui de nous deux
-Charlotte Gainsbourg | FR | f | 5:55 (2006); IRM (2009); Rest (2017)
+Charlotte Gainsbourg | FR, GB | f | 5:55 (2006); IRM (2009); Rest (2017)
 Philippe Katerine | FR | | Robots après tout (2005); Les Créatures (1999)
 Bertrand Belin | FR | | Parcs (2013); Persona (2019)
 Feu! Chatterton | FR | m | Ici le jour (a tout enseveli) (2015); Palais d'argile (2021)
 Pomme | FR | f | Les Failles (2019); Consolation (2022)
 Barbara Pravi | FR | f | On n'enferme pas les oiseaux (2021)
 Zaho de Sagazan | FR | f | La Symphonie des éclairs (2023)
-Gaël Faye | FR | | Pili Pili sur un croissant au beurre (2013)
+Gaël Faye | FR, RW, BI | | Pili Pili sur un croissant au beurre (2013)
 
 ## Pop francophone depuis 2010 | french-language-pop-since-2010 | 2007-2025 | Synthés, R&B et refrains en français : Stromae, Christine and the Queens, Angèle, Clara Luciani, Aya Nakamura.
 @Melody's Echo Chamber : Bon voyage
 @L'Impératrice
 @Aya Nakamura
-Stromae | BE | | Racine carrée (2013); Cheese (2010); Multitude (2022)
+Stromae | BE, RW | | Racine carrée (2013); Cheese (2010); Multitude (2022)
 Christine and the Queens | FR | | Chaleur humaine (2014); Chris (2018); Paranoïa, Angels, True Love (2023)
 Angèle | BE | f | Brol (2018); Nonante-Cinq (2021)
 Clara Luciani | FR | f | Sainte-Victoire (2018); Cœur (2021)

@@ -332,8 +332,9 @@ class Interface(PageTest):
         # 3 lines and a single hidden artist: collapsed to 2 lines, the rest behind “Show more”
         p = self.page
         p.set_viewport_size({"width": 1090, "height": 900})  # 2 columns, 7 artists: the last one would be alone on the 4th line
-        self.open("/artist/the-beatles/?country=GB&comp=m&lang=fr")
+        self.open("/artist/david-bowie/?country=GB&comp=m&lang=fr")
         list_, button = p.locator("#simList"), p.locator("#simList + button.all")
+        self.assertEqual(list_.locator("li").count(), 7, "the case needs an artist with 7 related artists")
         expect(button).to_be_visible()
         expect(button).not_to_have_text("Afficher plus (1 artiste)")
         self.assertEqual(list_.evaluate("u => new Set([...u.children].filter(l => !l.hidden).map(l => l.offsetTop)).size"), 2)

@@ -14,11 +14,11 @@ import json
 import re
 from pathlib import Path
 
-VERSION = 4  # 2: aliases as resource paths (a removed subgenre may point to a family); 3: composition “unknown”;
+VERSION = 5  # 2: aliases as resource paths (a removed subgenre may point to a family); 3: composition “unknown”;
 # 4: ids of the rankings in English, without spaces (rs-500, best-sellers…); no more former resources
 # (aliases and their files); ids of the families and subgenres in English; url of the pages as /artist/,
 # /subgenre/, /family/; charts.json becomes ranking.json (lists -> charts); albums: fromCharts -> source,
-# aggregateRank -> rank, charts[].list -> chart, kind as English words (compilation, soundtrack)
+# aggregateRank -> rank, charts[].list -> chart, kind as English words (compilation, soundtrack); 5: artists: “country” becomes “countries”, a list
 LICENSE = "CC BY 4.0, Musica Incognita (LICENSE-DATA.md)"
 KIND = {"compil": "compilation", "BO": "soundtrack"}  # codes of the seeds -> English words (live, EP: unchanged)
 COMPOSITION = {"": "unknown", "m": "male", "f": "female", "fx": "mixed", "nb": "non-binary"}  # docs/data.md, “Composition”
@@ -60,14 +60,14 @@ def build_api(db, site_url):
         return f"{site_url}/{route}/"
 
     def art_short(a):
-        return {"id": a["id"], "name": a["name"], "country": a["country"], "api": ref("artists", a["id"])}
+        return {"id": a["id"], "name": a["name"], "countries": a["countries"], "api": ref("artists", a["id"])}
 
     out = {}
     agg = {(g["a"], g["t"]): g["r"] for g in db["charts"]["albums"]}
     for a in db["artists"]:
         out[ref("artists", a["id"])] = {
             "id": a["id"], "name": a["name"], "url": page(f"artist/{a['id']}"),
-            "country": country(a["country"]),
+            "countries": [country(c) for c in a["countries"]],
             "type": a.get("type"), "begin": a.get("begin"), "end": a.get("end"),
             "composition": COMPOSITION.get(a["comp"], a["comp"]),
             "musicbrainz": a.get("mbid"),
@@ -109,7 +109,7 @@ def build_api(db, site_url):
         "subgenres": [{"id": s["id"], "name": sub_name(s["id"]), "family": s["family"], "api": ref("subgenres", s["id"])}
                       for s in db["subgenres"]],
         "artists": [art_short(a) for a in db["artists"]],
-        "countries": [country(c) for c in sorted({a["country"] for a in db["artists"]})],
+        "countries": [country(c) for c in sorted({c for a in db["artists"] for c in a["countries"]})],
         "ranking": "ranking.json",
     }
     return out

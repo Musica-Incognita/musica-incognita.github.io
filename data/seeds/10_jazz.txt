@@ -15,7 +15,7 @@ Louis Armstrong | US | | The Complete Hot Five and Hot Seven Recordings (2000, c
 Duke Ellington | US | | Ellington at Newport (1956, live); Money Jungle (1963); Such Sweet Thunder (1957)
 Count Basie | US | | The Atomic Mr. Basie (1958); April in Paris (1956)
 Benny Goodman | US | | The Famous 1938 Carnegie Hall Jazz Concert (1950, live)
-Sidney Bechet | US | | Jazz Classics Vol. 1 (1950, compil)
+Sidney Bechet | US, FR | | Jazz Classics Vol. 1 (1950, compil)
 Jelly Roll Morton | US | | Birth of the Hot (1995, compil)
 Fats Waller | US | | The Joint Is Jumpin' (1987, compil)
 Mary Lou Williams | US | f | Zodiac Suite (1945); Black Christ of the Andes (1964)
@@ -31,11 +31,11 @@ Count Basie
 @Maria Schneider
 Stan Kenton | US | | City of Glass (1952)
 Gil Evans | US | m | Out of the Cool (1961)
-Toshiko Akiyoshi | JP | f | Kogun (1974)
+Toshiko Akiyoshi | JP, US | f | Kogun (1974)
 Darcy James Argue's Secret Society | US | | Infernal Machines (2009)
 
 ## Jazz manouche | gypsy-jazz | 1934-2025 | Le swing des guitares tsiganes, né au Hot Club de France.
-Django Reinhardt | BE | m | Djangology (1961, compil); Nuages (1953, compil)
+Django Reinhardt | BE, FR | m | Djangology (1961, compil); Nuages (1953, compil)
 Stéphane Grappelli | FR | | Live at Carnegie Hall (1983, live)
 Biréli Lagrène | FR | | Routes to Django (1980); Gipsy Project (2001)
 The Rosenberg Trio | NL | m | Gipsy Summer (1991)
@@ -85,7 +85,7 @@ Oscar Peterson | CA | | * solo
 
 ## Latin jazz & jazz afro-cubain | latin-jazz-afro-cuban-jazz | 1963-2000 | Le jazz sur clave cubaine : congas, montunos de piano et improvisation.
 @Irakere
-Mongo Santamaría | CU | | Watermelon Man! (1963)
+Mongo Santamaría | CU, US | | Watermelon Man! (1963)
 Cal Tjader | US | | Soul Sauce (1965)
 Michel Camilo | DO | m | Michel Camilo (1988)
 Danilo Pérez | PA | | Motherland (2000)
@@ -133,7 +133,7 @@ Jopie Item & Idris Sardi | ID | | * groupe
 @Azymuth
 Tamba Trio | BR | m | Tamba Trio (1962)
 Moacir Santos | BR | | Coisas (1965)
-Airto Moreira | BR | | Free (1972)
+Airto Moreira | BR, US | | Free (1972)
 Hermeto Pascoal | BR | | Slaves Mass (1977)
 Egberto Gismonti | BR | | Dança das Cabeças (1977)
 
@@ -226,13 +226,13 @@ Codona | US | m | Codona (1979)
 
 ## Indo jazz & jazz du monde | indo-jazz-world-jazz | 1967-2008 | Le jazz qui dialogue avec les ragas indiens, le oud arabe et les musiques d'ailleurs.
 @Don Cherry
-Joe Harriott & John Mayer | GB | m | Indo-Jazz Fusions (1967)
-Shakti | GB | m | Shakti with John McLaughlin (1976)
+Joe Harriott & John Mayer | GB, JM, IN | m | Indo-Jazz Fusions (1967)
+Shakti | GB, IN | m | Shakti with John McLaughlin (1976)
 Rabih Abou-Khalil | LB | | Blue Camel (1992)
 Rudresh Mahanthappa | US | | Kinsmen (2008)
 Aydın Esen | TR | m | Anadolu (1992)
 Charbel Rouhana | LB | m | Salamat (1997)
-Cuong Vu | VN | m | It's Mostly Residual (2005)
+Cuong Vu | US, VN | m | It's Mostly Residual (2005)
 
 ## Jazz fusion | jazz-fusion | 1969-1980 | Jazz électrique : rock, funk et synthés.
 @Miles Davis : Bitches Brew
@@ -243,7 +243,7 @@ Return to Forever | US | fx | Romantic Warrior (1976); Light as a Feather (1973)
 Jaco Pastorius | US | | Jaco Pastorius (1976)
 The Tony Williams Lifetime | US | m | Emergency! (1969)
 Flora Purim | BR | f | Butterfly Dreams (1973); Stories to Tell (1974)
-Billy Cobham | PA | m | Spectrum (1973)
+Billy Cobham | US, PA | m | Spectrum (1973)
 Jeff Beck | GB | m | Blow by Blow (1975); Wired (1976); Truth (1968)
 Al Di Meola | US | m | Elegant Gypsy (1977); Land of the Midnight Sun (1976); Casino (1978)
 Roy Ayers | US | | Everybody Loves the Sunshine (1976); Vibrations (1976)
@@ -277,12 +277,12 @@ Avishai Cohen | IL | | Seven Seas (2011); Gently Disturbed (2008)
 Tigran Hamasyan | AM | | Mockroot (2015); Shadow Theater (2013)
 Jan Johansson | SE | m | Jazz på svenska (1964)
 Dave Holland | GB | | Conference of the Birds (1973); What Goes Around (2002); Overtime (2005)
-Elina Duni | AL | f | Dallëndyshe (2015); Partir (2018)
+Elina Duni | AL, CH | f | Dallëndyshe (2015); Partir (2018)
 Aziza Mustafa Zadeh | AZ | f | Aziza Mustafa Zadeh (1991)
 Toots Thielemans | BE | m | Only Trust Your Heart (1988)
 Miroslav Vitouš | CZ | m | Infinite Search (1970)
 Lars Gullin | SE | m | Danny's Dream (1955)
-Jan Hammer | CZ | m | The First Seven Days (1975)
+Jan Hammer | CZ, US | m | The First Seven Days (1975)
 Stan Tracey | GB | | * solo
 John Surman | GB | | * solo
 Eberhard Weber | DE | | * solo
@@ -339,14 +339,14 @@ Free Nelson Mandoomjazz | GB | fx | Awakening of a Capital (2015)
 Caravan Palace | FR | fx | Caravan Palace (2008); Panic (2012)
 Parov Stelar | AT | | Coco (2009)
 Caro Emerald | NL | f | Deleted Scenes from the Cutting Room Floor (2010)
-Alice Francis | DE | f | St. James Ballroom (2012)
+Alice Francis | DE, RO | f | St. James Ballroom (2012)
 Lyre le temps | FR | m | Lady Swing (2010) > Caravan Palace
 Swingrowers | IT | fx | Remote (2014)
 
 ## Jazz contemporain américain | contemporary-american-jazz | 2005-2025 | Le jazz d'aujourd'hui : hip-hop, R&B, composition et virtuosité.
 Esperanza Spalding | US | f | Chamber Music Society (2010); Emily's D+Evolution (2016); Radio Music Society (2012)
 Robert Glasper | US | | Black Radio (2012); Black Radio 2 (2013)
-Cécile McLorin Salvant | US | f | WomanChild (2013); For One to Love (2015); Ghost Song (2022)
+Cécile McLorin Salvant | US, FR | f | WomanChild (2013); For One to Love (2015); Ghost Song (2022)
 Makaya McCraven | US | | Universal Beings (2018); In the Moment (2015); In These Times (2022)
 Mary Halvorson | US | f | Amaryllis (2022); Away with You (2016)
 Brad Mehldau | US | | Largo (2002); Highway Rider (2010)
@@ -354,7 +354,7 @@ Ambrose Akinmusire | US | | The Imagined Savior Is Far Easier to Paint (2014)
 Christian Scott aTunde Adjuah | US | | Ancestral Recall (2019)
 Thundercat | US | | Drunk (2017); It Is What It Is (2020); Apocalypse (2013)
 Brittany Howard | US | f | Jaime (2019)
-Domi & JD Beck | US | fx | Not Tight (2022)
+Domi & JD Beck | US, FR | fx | Not Tight (2022)
 Immanuel Wilkins | US | | Omega (2020)
 Jazzmeia Horn | US | f | A Social Call (2017)
 Samara Joy | US | f | Linger Awhile (2022)

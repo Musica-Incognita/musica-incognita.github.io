@@ -12,7 +12,7 @@ coldwave, blackgaze…), les artistes incontournables ; pour chaque artiste, **l
 
 Ce n'est ni un lecteur ni un catalogue exhaustif : une sélection à parcourir, large plutôt que profonde (beaucoup de sous-genres et de pays, en général 10 à 15 artistes dans chacun, jamais plus de 29), avec pour chaque album un lien de
 recherche « Écouter » (Tidal, Spotify, YouTube Music, Apple Music, Amazon Music, Deezer ou Qobuz, choisi une fois et retenu,
-modifiable dans les paramètres). Environ 6 000 artistes, 563 sous-genres répartis en 22 familles, 189 pays ; interface
+modifiable dans les paramètres). Environ 6 000 artistes, 563 sous-genres répartis en 22 familles, 190 pays ; interface
 en anglais (par défaut), en espagnol et en français.
 
 **La musique classique** a son propre site, sur le même modèle, à l'adresse **https://musica-incognita.github.io/classical/** : 92 répertoires par formation et
@@ -24,7 +24,7 @@ paramètres, mènent d'un site à l'autre.
 Chaque artiste, sous-genre et famille a sa propre adresse (`/artist/the-beatles/`, `/subgenre/jungle/`, `/family/rock/`) et son propre
 aperçu quand on partage le lien.
 
-- **Filtres** : pays, composition (♀ féminin, ♀♂ mixte, ♂ masculin, ⚲ non binaire), album classé ★, décennie de
+- **Filtres** : pays (un artiste peut en avoir plusieurs), composition (♀ féminin, ♀♂ mixte, ♂ masculin, ⚲ non binaire), album classé ★, décennie de
   l'album, styles. Plusieurs valeurs d'un filtre se combinent en OU, les filtres entre eux en ET ; ils restent dans
   l'adresse. Les résultats sont groupés par famille, puis par sous-genre, les plus représentés d'abord, en bandeaux qui se
   replient et se déplient.

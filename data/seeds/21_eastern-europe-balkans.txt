@@ -9,7 +9,7 @@ Brave Old World | US | m | Beyond the Pale (1993)
 David Krakauer | US | | Klezmer Madness! (1995)
 Kroke | PL | m | Ten Pieces to Save the World (2003)
 Socalled | CA | | Ghettoblaster (2007)
-Daniel Kahn & the Painted Bird | DE | m | Partisans & Parasites (2009)
+Daniel Kahn & the Painted Bird | DE, US | m | Partisans & Parasites (2009)
 
 ## Fanfares & musique tzigane des Balkans | balkan-brass-romani-music | 1970-2025 | Cuivres lancés à toute allure, violons et voix rroms, des mariages de Roumanie et de Serbie aux scènes du monde entier.
 Taraf de Haïdouks | RO | m | Taraf de Haïdouks (1991); Honourable Brigands, Magic Horses and Evil Eye (1994)
@@ -47,10 +47,10 @@ Ekatarina Velika | RS | fx | S' vetrom uz lice (1986); Ljubav (1987) > Šarlo Ak
 ## Électro balkanique & balkancore | balkan-electronic-balkancore | 1999-2026 | Chalga, turbo-folk, manele et fanfares passés au club : des soirées Bucovina Club des années 2000 au balkancore de Sofia et Belgrade.
 Shantel | DE | m | Disko Partizani (2007); Planet Paprika (2009); Viva Diaspora (2015) > Fanfare Ciocărlia, Balkan Beat Box
 Goro | BG | m | Balkan Prince Chronicles, Vol. 2 (2025, EP); Balkan Prince Chronicles, Vol. 1 (2024, EP); Balkan Prince Chronicles 3 (2026, EP) > GenBrah
-Marina Satti | GR | f | POP TOO (2025); YENNA (2022); P.O.P. (2024, EP)
+Marina Satti | GR, SD | f | POP TOO (2025); YENNA (2022); P.O.P. (2024, EP)
 @Balkan Beat Box
 Kiril Džajkovski | MK | m | Homebound (1999); Religion & Sex (2001); Balcancan (2005, BO)
-Shkodra Elektronike | AL | fx | shndrit! (2025, EP); Live @ Uzina (2022, EP)
+Shkodra Elektronike | AL, IT | fx | shndrit! (2025, EP); Live @ Uzina (2022, EP)
 Kottarashky | BG | m | Opa Hey!! (2009); Cats, Dogs and Ghosts (2016)
 ShazaLaKazoo | RS | | Karton City Boom (2011); Speaking Balkanian (2010); Chorba (2024)
 @Dubioza Kolektiv : Wild Wild East
@@ -63,7 +63,7 @@ Karpov not Kasparov | RO | | Soundtrack for a Game of Chess (2015); Elisabeta (2
 Markos Vamvakaris | GR | | Bouzouki Pioneer 1932-1940 (1998, compil)
 Stelios Kazantzidis | GR | m | Stin ypogeia mou ti zoi (1975)
 Vasilis Tsitsanis | GR | m | Tsitsanis (1983, compil)
-Roza Eskenazi | GR | f | Rembetissa (1996, compil)
+Roza Eskenazi | GR, TR | f | Rembetissa (1996, compil)
 Glykeria | GR | f | Me ti Glykeria (1983)
 Sotiria Bellou | GR | f | Ta rebetika tis Sotirias Bellou (1966)
 Grigoris Bithikotsis | GR | m | Episimi agapimeni (1969)
@@ -159,7 +159,7 @@ Yonderboi | HU | m | Shallow and Profound (2000)
 ## Chanson & folk tchèques | czech-song-folk | 1966-2005 | Chansons contestataires de Karel Kryl et Marta Kubišová, théâtre chanté et folksingers de Prague à Ostrava.
 Karel Kryl | CZ | m | Bratříčku, zavírej vrátka (1969); Rakovina (1969)
 Marta Kubišová | CZ | f | Songy a balady (1969)
-Hana Hegerová | CZ | f | Recital (1966)
+Hana Hegerová | CZ, SK | f | Recital (1966)
 Jaromír Nohavica | CZ | m | Darmoděj (1988)
 Spirituál kvintet | CZ | fx | Saužení lásky (1981)
 Zuzana Navarová | CZ | f | Skleněná vrba (1999); Barvy všecky (2001)
@@ -237,7 +237,7 @@ Haydamaky | UA | m | Ukraine Calling (2008)
 Odyn v Kanoe | UA | fx | Odyn v kanoe (2016)
 Vivienne Mort | UA | fx | Teatr Pipino (2013)
 Nina Matviienko | UA | f | Ukrainski narodni pisni (1975)
-Kvitka Cisyk | US | f | Kvitka: Songs of Ukraine (1980)
+Kvitka Cisyk | US, UA | f | Kvitka: Songs of Ukraine (1980)
 
 ## Rock ukrainien | ukrainian-rock | 1988-2025 | Du rock de Lviv à la fin de l'URSS aux stades d'Okean Elzy : la guitare électrique en ukrainien.
 Vopli Vidopliassova | UA | m | Muzika (1997)
@@ -271,7 +271,7 @@ Yuri Vizbor | RU | m | Voleybol na Sretenke (1997)
 Novella Matveyeva | RU | f | Kakoy bolshoy veter (1997)
 Zhanna Bichevskaya | RU | f | Poyot Zhanna Bichevskaya (1974)
 Arkady Severny | RU | m | Fartovyy yad (1974)
-Venya D'rkin | RU | m | Kryshkin dom (1996)
+Venya D'rkin | RU, UA | m | Kryshkin dom (1996)
 Mikhail Krug | RU | m | Zhigan-limon (1994)
 
 ## Rock soviétique des années 80 | 80s-soviet-rock | 1980-1992 | Le rock des appartements de Léningrad, le punk sibérien et les groupes de la perestroïka : Kino, Akvarium, Grazhdanskaya Oborona.
@@ -303,7 +303,7 @@ Leonid Agutin | RU | m | Bosonogiy malchik (1994)
 Ivanushki International | RU | m | Konechno on (1996)
 Linda | RU | f | Vorona (1996)
 Boris Moiseev | RU | m | Ditya poroka (1996)
-Mikhey i Dzhumandzhi | UA | | Suka lyubov (1999)
+Mikhey i Dzhumandzhi | RU, UA | | Suka lyubov (1999)
 Zhanna Aguzarova | RU | f | Russkiy albom (2000)
 Hi-Fi | RU | fx | Pervyy kontakt (2000)
 Diskoteka Avariya | RU | m | Manyaki (2001)

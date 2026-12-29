@@ -14,7 +14,7 @@ from urllib.parse import quote
 
 from api import COMPOSITION, LICENSE
 
-VERSION = 1
+VERSION = 2  # 2: composers: “country” becomes “countries”, a list
 
 
 def build_api(db, i18n, site_url):
@@ -35,7 +35,7 @@ def build_api(db, i18n, site_url):
         return {"id": i, "name": rep_text(i, 0), "era": rep[i]["era"], "api": ref("repertoires", i)}
 
     def c_short(i):
-        return {"id": i, "name": comp[i]["name"], "country": comp[i]["country"], "api": ref("composers", i)}
+        return {"id": i, "name": comp[i]["name"], "countries": comp[i]["countries"], "api": ref("composers", i)}
 
     def p_short(i):
         return {"id": i, "name": perf[i]["name"], "api": ref("performers", i)}
@@ -69,7 +69,7 @@ def build_api(db, i18n, site_url):
                                             "description": rep_text(s["id"], 1), "works": [w_short(work[i]) for i in s["works"]]}
     for c in db["composers"]:
         out[ref("composers", c["id"])] = {
-            "id": c["id"], "name": c["name"], "url": page("composer", c["id"]), "country": c["country"], "composition": COMPOSITION[c["comp"]],
+            "id": c["id"], "name": c["name"], "url": page("composer", c["id"]), "countries": c["countries"], "composition": COMPOSITION[c["comp"]],
             "born": year(c["born"], c.get("bca")), "died": year(c["died"], c.get("dca")) if c.get("died") else None,
             "wikipedia": {k: f"https://{k}.wikipedia.org/wiki/" + quote(v.replace(" ", "_")) for k, v in c["wiki"].items()},
             "works": [w_short(w, False) for w in sorted(by_comp[c["id"]], key=lambda w: w["y"])]}

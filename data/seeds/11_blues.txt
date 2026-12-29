@@ -109,7 +109,7 @@ Blind Faith | GB | m | Blind Faith (1969) [groupe] > Cream
 ## Blues rock | blues-rock | 1966-1975 | Le blues de Chicago rejoué fort par des guitar heroes britanniques et américains.
 Janis Joplin | US | f | Pearl (1971); I Got Dem Ol' Kozmic Blues Again Mama! (1969)
 The Allman Brothers Band | US | m | At Fillmore East (1971, live); Eat a Peach (1972); Idlewild South (1970)
-Fleetwood Mac | GB | fx | Rumours (1977); Fleetwood Mac (1975); Then Play On (1969)
+Fleetwood Mac | GB, US | fx | Rumours (1977); Fleetwood Mac (1975); Then Play On (1969)
 Stevie Ray Vaughan | US | | Texas Flood (1983); Couldn't Stand the Weather (1984)
 Rory Gallagher | IE | | Irish Tour '74 (1974, live); Tattoo (1973); Deuce (1971)
 Bonnie Raitt | US | f | Nick of Time (1989); Give It Up (1972); Luck of the Draw (1991)
@@ -118,7 +118,7 @@ Gary Moore | GB | m | Still Got the Blues (1990); Wild Frontier (1987); Corridor
 ZZ Top | US | m | Tres Hombres (1973); Eliminator (1983)
 The Black Keys | US | m | Brothers (2010); El Camino (2011); Rubber Factory (2004)
 Richie Sambora | US | m | Stranger in This Town (1991); Undiscovered Soul (1998)
-Derek and the Dominos | US | m | Layla and Other Assorted Love Songs (1970) [groupe] > Cream, The Allman Brothers Band, Blind Faith
+Derek and the Dominos | GB, US | m | Layla and Other Assorted Love Songs (1970) [groupe] > Cream, The Allman Brothers Band, Blind Faith
 Joe Bonamassa | US | m | The Ballad of John Henry (2009); Sloe Gin (2007); A New Day Yesterday (2000)
 BBM | GB | m | Around the Next Dream (1994) [groupe] > Cream, Thin Lizzy
 Alabama Shakes | US | fx | * groupe

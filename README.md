@@ -12,7 +12,7 @@ neighbouring scenes**.
 
 It is neither a player nor an exhaustive catalogue: it is a selection to browse, broad rather than deep (many subgenres and countries, usually 10 to 15 artists in each, never more than 29), with a “Listen” search link for every
 album (Tidal, Spotify, YouTube Music, Apple Music, Amazon Music, Deezer or Qobuz, chosen once and remembered, changeable in the settings).
-About 6,000 artists, 563 subgenres in 22 families, 189 countries; the interface is in English (by default), Spanish and
+About 6,000 artists, 563 subgenres in 22 families, 190 countries; the interface is in English (by default), Spanish and
 French.
 
 **Classical music** has its own site, on the same model, at **https://musica-incognita.github.io/classical/**: 92 repertoires by ensemble and
@@ -24,7 +24,7 @@ settings, lead from one site to the other.
 Every artist, subgenre and family has its own address (`/artist/the-beatles/`, `/subgenre/jungle/`, `/family/rock/`) and its own
 preview when the link is shared.
 
-- **Filters**: country, composition (♀ female, ♀♂ mixed, ♂ male, ⚲ non-binary), ranked album ★, album decade, styles.
+- **Filters**: country (an artist can have several), composition (♀ female, ♀♂ mixed, ♂ male, ⚲ non-binary), ranked album ★, album decade, styles.
   Several values of one filter combine with OR, different filters with AND; they stay in the address.
   Results are grouped by family, then by subgenre, the most represented first, in bands that fold and unfold.
 - **Navigation**: style tree on the left (names open the pages, checkboxes filter; a drawer on mobile), families on

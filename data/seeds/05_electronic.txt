@@ -66,7 +66,7 @@ Classixx | US | | * groupe
 ## Nu-disco & électro française (Ed Banger) | nu-disco-french-electro | 2003-2015 | Le son « filtré-saturé » parisien et la French Touch 2.0.
 Justice | FR | m | † (2007); Audio, Video, Disco (2011); Woman (2016)
 SebastiAn | FR | | Total (2011); Thirst (2019)
-Uffie | US | f | Sex Dreams and Denim Jeans (2010)
+Uffie | US, FR | f | Sex Dreams and Denim Jeans (2010)
 Breakbot | FR | | By Your Side (2012); Still Waters (2016)
 Mr. Oizo | FR | | Analog Worms Attack (1999); Lambs Anger (2008)
 Yuksek | FR | | Away from the Sea (2009)
@@ -95,7 +95,7 @@ Fischerspooner | US | m | #1 (2001)
 Miss Kittin & The Hacker | FR | fx | First Album (2001)
 Felix da Housecat | US | | Kittenz and Thee Glitz (2001)
 Ladytron | GB | fx | 604 (2001); Light & Magic (2002)
-Chicks on Speed | DE | f | 99 Cents (2003)
+Chicks on Speed | DE, US, AU | f | 99 Cents (2003)
 Adult. | US | fx | Anxiety Always (2003)
 Tiga | CA | | Sexor (2006)
 Les Rythmes Digitales | GB | | * solo
@@ -127,14 +127,14 @@ Telex | BE | m | Looking for Saint-Tropez (1979)
 Velvet Acid Christ | US | m | Fun with Knives (1999)
 Suicide Commando | BE | m | Mindstrip (2000)
 Hocico | MX | m | Signos de aberración (2002)
-Combichrist | NO | m | Joy of Gunz (2003)
+Combichrist | NO, US | m | Joy of Gunz (2003)
 
 ## Electro (Detroit & Miami) | electro-detroit-miami | 1982-2000 | La TR-808 et le funk robotique : du Planet Rock à Drexciya.
 Cybotron | US | m | Enter (1983)
 Afrika Bambaataa & the Soulsonic Force | US | m | Planet Rock: The Album (1986)
 Egyptian Lover | US | | On the Nile (1984)
 Drexciya | US | m | Neptune's Lair (1999); Harnessed the Storm (2002); The Quest (1997, compil)
-Dopplereffekt | DE | fx | Gesamtkunstwerk (1999, compil); Linear Accelerator (2003)
+Dopplereffekt | US | fx | Gesamtkunstwerk (1999, compil); Linear Accelerator (2003)
 DJ Stingray | US | | Aleph-1 (2012, EP)
 Anthony Rother | DE | | Sex with the Machines (1997)
 The Other People Place | US | | Lifestyles of the Laptop Café (2001)
@@ -184,7 +184,7 @@ India | US | f | Dancing on the Fire (1990)
 Basement Jaxx | GB | m | * groupe
 Hercules and Love Affair | US | fx | * groupe
 C+C Music Factory | US | | * groupe
-Deee-Lite | US | | * groupe
+Deee-Lite | US, JP, UA | | * groupe
 
 ## Deep house | deep-house | 1987-2025 | La house introspective : accords jazz, basses chaudes, tempo posé.
 Larry Heard | US | | Sceneries Not Songs, Volume One (1994); Alien (1996)
@@ -195,7 +195,7 @@ Black Coffee | ZA | | Pieces of Me (2015); Subconsciously (2021)
 Honey Dijon | US | f | Black Girl Magic (2022)
 The Blessed Madonna | US | f | Godspeed (2025)
 Peggy Gou | KR | f | I Hear You (2024); Moment (2019, EP)
-Kaytranada | CA | | 99.9% (2016); Bubba (2019)
+Kaytranada | CA, HT | | 99.9% (2016); Bubba (2019)
 DJ Koze | DE | | Knock Knock (2018); Amygdala (2013)
 Folamour | FR | | Ordinary Drugs (2019)
 Octo Octa | US | f | Where Are We Going? (2017); Resonant Body (2019)
@@ -211,7 +211,7 @@ Booka Shade | DE | m | Movements (2006)
 Lane 8 | US | | Rise (2015)
 Eric Prydz | SE | | Opus (2016)
 Kaskade | US | | * solo
-Deep Dish | US | | * groupe
+Deep Dish | US, IR | | * groupe
 
 ## Lo-fi house & outsider house | lo-fi-house-outsider-house | 2013-2020 | House poussiéreuse et saturée, enregistrée comme sur cassette, entre mélancolie et nostalgie.
 @Huerco S.
@@ -222,13 +222,13 @@ Delroy Edwards | US | | Hangin' at the Beach (2016)
 Mall Grab | AU | | Alone EP (2015, EP) > DJ Seinfeld
 
 ## Microhouse & minimal | microhouse-minimal | 1998-2008 | House et techno réduites à l'os, clics et textures : Cologne, Berlin, Montréal.
-Ricardo Villalobos | CL | | Alcachofa (2003); Thé au harem d'Archimède (2004); Fizheuer Zieheuer (2006, EP)
+Ricardo Villalobos | CL, DE | | Alcachofa (2003); Thé au harem d'Archimède (2004); Fizheuer Zieheuer (2006, EP)
 Akufen | CA | | My Way (2002)
 Isolée | DE | | Rest (2000); We Are Monster (2005)
 Matthew Herbert | GB | | Bodily Functions (2001); Around the House (1998)
-Plastikman | CA | | Sheet One (1993); Consumed (1998); Musik (1994)
+Plastikman | CA, GB | | Sheet One (1993); Consumed (1998); Musik (1994)
 Ellen Allien | DE | f | Berlinette (2003); Thrills (2005)
-Magda | US | f | From the Fallen Page (2010)
+Magda | US, PL | f | From the Fallen Page (2010)
 Lusine | US | | Serial Hodgepodge (2004)
 Gas | DE | | Pop (2000); Königsforst (1999); Zauberberg (1997)
 Paul Kalkbrenner | DE | | Berlin Calling (2008, BO); Self (2004)
@@ -356,7 +356,7 @@ Plaid | GB | m | Not for Threes (1997); Rest Proof Clockwork (1999)
 The Black Dog | GB | m | Bytes (1993); Spanners (1995)
 Bola | GB | | Soup (1998)
 Telefon Tel Aviv | US | m | Fahrenheit Fair Enough (2001)
-Mira Calix | ZA | f | One on One (2000); Skimskitta (2003)
+Mira Calix | ZA, GB | f | One on One (2000); Skimskitta (2003)
 Max Tundra | GB | | * solo
 Mouse on Mars | DE | m | * groupe
 Oval | DE | m | * groupe
@@ -367,7 +367,7 @@ Kid606 | US | | * solo
 Matmos | US | | * groupe
 Two Lone Swordsmen | GB | | * groupe
 Seefeel | GB | | * groupe
-Leila | GB | f | * solo
+Leila | GB, IR | f | * solo
 Anthony Manning | GB | m | * solo
 Arovane | DE | | * solo
 Blectum from Blechdom | US | | * groupe
@@ -473,7 +473,7 @@ Moderat | DE | m | II (2013); III (2016)
 Romy | GB | f | Mid Air (2023)
 Overmono | GB | m | Good Lies (2023)
 Daniel Avery | GB | | Drone Logic (2013); Song for Alpha (2018)
-Nicolas Jaar | US | | Space Is Only Noise (2011); Sirens (2016)
+Nicolas Jaar | US, CL | | Space Is Only Noise (2011); Sirens (2016)
 M83 | FR | fx | * groupe
 
 ## EDM & electro house | edm-electro-house | 2007-2020 | La dance music des festivals géants : drops, supersaws, Las Vegas et Tomorrowland.
@@ -492,7 +492,7 @@ Kid Sister | US | f | * solo
 @Arca : Xen
 Lotic | US | f | Power (2018); Water (2021)
 Rabit | US | | Communion (2015)
-Elysia Crampton | US | f | Demon City (2016)
+Elysia Crampton | US, BO | f | Demon City (2016)
 Amnesia Scanner | FI | m | Another Life (2018)
 Yves Tumor | US | nb | Safe in the Hands of Love (2018); Heaven to a Tortured Mind (2020)
 Holly Herndon | US | f | Platform (2015); Proto (2019); Movement (2012)

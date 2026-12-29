@@ -73,9 +73,9 @@ class Filters(PageTest):
             expect(block("synthwave").locator(".all")).to_have_count(0)
             button = block("gypsy-jazz").locator(".all")
             expect(n_rows("gypsy-jazz")).to_have_count(3)
-            expect(button).to_have_text("Afficher plus (2 artistes)")
+            expect(button).to_have_text("Afficher plus (3 artistes)")
             button.click()
-            expect(n_rows("gypsy-jazz")).to_have_count(5)
+            expect(n_rows("gypsy-jazz")).to_have_count(6)
             expect(button).to_have_text("Réduire")
             expect(button).to_have_attribute("aria-expanded", "true")
             # the other subgenres stay collapsed; on return from a page, this one is still expanded
@@ -83,10 +83,10 @@ class Filters(PageTest):
             block("gypsy-jazz").locator('a[href^="/artist/hot-club-de-france/"]').click()
             expect(p).to_have_url(re.compile(r"/artist/hot-club-de-france/"))
             p.go_back()
-            expect(n_rows("gypsy-jazz")).to_have_count(5)
+            expect(n_rows("gypsy-jazz")).to_have_count(6)
             button.click()
             expect(n_rows("gypsy-jazz")).to_have_count(3)
-            expect(button).to_have_text("Afficher plus (2 artistes)")
+            expect(button).to_have_text("Afficher plus (3 artistes)")
             expect(button).to_be_in_viewport()
             # a change of filter puts everything back as it was at first
             button.click()
@@ -99,13 +99,23 @@ class Filters(PageTest):
         block("trip-hop").locator("h4 a").click()
         expect(self.h2()).to_have_text("Trip-hop")
 
+    def test_artist_of_several_countries(self):
+        # found with each of their countries, all shown in the results and on their page, the main one first
+        p = self.page
+        for country in ("GB", "LK"):
+            self.open(f"/?lang=en&country={country}&subgenre=global-bass-music")
+            row = p.locator("#main tr", has=p.locator('a[href^="/artist/m-i-a/"]')).first
+            expect(row.locator("td").nth(1)).to_have_text(re.compile(r"United Kingdom, .*Sri Lanka$"))
+        self.open("/artist/m-i-a/?lang=en")
+        expect(p.locator(".infobox tr", has_text="Origin").locator(".v")).to_have_text(re.compile(r"United Kingdom, .*Sri Lanka$"))
+
     def test_most_represented_subgenres_first(self):
-        # Jamaica: reggae first, its subgenres from most to least represented, disco (a single artist) at the end
+        # Jamaica: reggae first, its subgenres from most to least represented, a subgenre with a single artist at the end
         p = self.page
         self.open("/?lang=fr&country=JM")
         blocks = p.locator("#main .fres").evaluate_all(
             "l => l.map(e => [e.dataset.fam, e.dataset.from.replace('#/subgenre/', ''), e.querySelectorAll('td.t').length])")
-        self.assertEqual([b[1] for b in blocks[:2]] + [blocks[-1][1]], ["roots-reggae", "dancehall", "disco"])
+        self.assertEqual([b[1] for b in blocks[:2]] + [blocks[-1][2]], ["roots-reggae", "dancehall", 1])
         # families in one piece, by number of artists; within each, decreasing numbers
         for country in ("JM", "FR"):
             self.open("/?lang=fr&country=" + country)

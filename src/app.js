@@ -87,6 +87,9 @@ const country = c => { const own = !isClassical && (PACK.data.countries[c] || DB
 const flagOf = c => flag(c) ? `<span class="flag" aria-hidden="true">${flag(c)}</span>` : '';
 // name of the country preceded by its flag (HTML)
 const countryF = c => (flag(c) ? flagOf(c) + '\u00a0' : '') + esc(country(c));
+// every country of an artist or a composer, the main one first: flags and names, or flags alone where space is tight
+const originF = x => x.countries.map(countryF).join(', ');
+const flagsOf = x => x.countries.map(flagOf).join(' ');
 
 // ---------- icons ----------
 // line icon; w: thickness

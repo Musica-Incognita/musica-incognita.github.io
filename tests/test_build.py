@@ -125,7 +125,7 @@ class RelatedArtists(unittest.TestCase):
         self.assertEqual(build.pick_related({"subs": []}, ranked, {}, band=11), ranked[:14])
 
     def test_distance_in_time_and_country(self):
-        f = lambda cc, *ys: {"country": cc, "albums": [{"y": y} for y in ys]}
+        f = lambda cc, *ys: {"countries": cc.split(","), "albums": [{"y": y} for y in ys]}
         slowdive = f("GB", 1991, 1993)
         self.assertEqual(build.era(slowdive), 1992)
         self.assertEqual(build.distance(slowdive, f("GB", 1990)), 0)   # less than 5 years: on a tie, the order of the seeds decides
@@ -133,6 +133,8 @@ class RelatedArtists(unittest.TestCase):
         self.assertEqual(build.distance(slowdive, f("CA", 2017)), 7)
         self.assertLess(build.distance(slowdive, f("IE", 1991)), build.distance(slowdive, f("GB", 2017)))
         self.assertEqual(build.distance(slowdive, f("GB")), 3)         # no dated album: 15 years assumed
+        both = f("IE,GB", 1991)
+        self.assertEqual(build.distance(slowdive, both), 0)            # one country in common is enough
 
 
 class ReadingSeeds(unittest.TestCase):
@@ -148,6 +150,16 @@ class ReadingSeeds(unittest.TestCase):
             glam = next(s for s in subgenres if s["id"] == "glam-rock")
             self.assertEqual(glam["picks"], {"led-zeppelin": 1})  # album highlighted in this subgenre
             self.assertEqual(artists["the-runaways"]["comp"], "f")
+
+    def test_several_countries(self):
+        seeds = "# FAMILY Rap\n## Rap | rap | | \nM.I.A. | GB, LK | f | Kala (2007)\nDrake | CA | m | Take Care (2011)\n"
+        with Seeds(a=seeds) as ((_, _, artists, _), warnings):
+            self.assertEqual(warnings, [])
+            self.assertEqual([artists[i]["countries"] for i in ("m-i-a", "drake")], [["GB", "LK"], ["CA"]])
+        for cell in ("GB, GB", "GB/LK", "GB,", "GBR"):
+            with Seeds(a=seeds.replace("GB, LK", cell)) as (_, warnings):
+                self.assertEqual(len(warnings), 1, cell)
+                self.assertIn("a.txt:3", warnings[0])
 
     def test_types_and_artists_from_rankings(self):
         seeds = "# FAMILY Rock\n## Hard rock\nKiss | US | | * groupe\nBurial | GB | | Untrue (2007) [solo]\n"
@@ -482,16 +494,16 @@ class Wikipedia(unittest.TestCase):
         self.assertEqual(build.wiki_links(arts[3:4] + arts[:1], "en"), [0, 1])
 
     def test_language_outside_the_site(self):
-        f = lambda cc, *l: build.wiki_fallback({"country": cc}, {x: "T" for x in l})
+        f = lambda cc, *l: build.wiki_fallback({"countries": [cc]}, {x: "T" for x in l})
         self.assertEqual(f("KR", "ja", "ko", "ru"), "ko")       # the country's language rather than another non-Latin one
         self.assertEqual(f("KR", "ko", "pt"), "pt")             # Latin alphabet first
         self.assertEqual(f("HU", "de", "hu", "pl"), "hu")       # the country's language in the Latin alphabet before anything else
         self.assertEqual(f("ID", "de", "id", "jv"), "id")
         self.assertEqual(f("US", "ru"), "ru")                   # the only one
-        arts = [{"name": "Eoddeonnal", "country": "KR", "wiki": {"ko": "어떤날"}}, {"name": "X", "country": "KR", "wiki": {"es": "X", "ko": "엑스"}}]
+        arts = [{"name": "Eoddeonnal", "countries": ["KR"], "wiki": {"ko": "어떤날"}}, {"name": "X", "countries": ["KR"], "wiki": {"es": "X", "ko": "엑스"}}]
         self.assertEqual(build.wiki_links(arts, "fr"), [["ko", "어떤날"], ["es", 1]])  # a language of the site is still preferred
         # duo without a shared article: each one's own, language always written
-        duo = [{"name": "Miss Kittin & The Hacker", "country": "FR", "wiki": [{"en": "Miss Kittin", "fr": "Miss Kittin"}, {"en": "The Hacker"}]}]
+        duo = [{"name": "Miss Kittin & The Hacker", "countries": ["FR"], "wiki": [{"en": "Miss Kittin", "fr": "Miss Kittin"}, {"en": "The Hacker"}]}]
         self.assertEqual(build.wiki_links(duo, "fr"), [[["fr", "Miss Kittin"], ["en", "The Hacker"]]])
         # regression: one of the two, or both, without any article (KeyError: None)
         duo[0]["wiki"] = [{"en": "Miss Kittin"}, {}]
@@ -530,8 +542,8 @@ class CompactDatabase(unittest.TestCase):
 
     def test_id_derived_from_the_name(self):
         # id left out when it equals slug(name); kept otherwise (unpack() computes it again identically)
-        db = {"artists": [{"id": "sigur-ros", "name": "Sigur Rós", "country": "IS", "comp": "fx", "albums": [], "subs": ["post-rock"], "sim": []},
-                          {"id": "other-id", "name": "Nom", "country": "FR", "comp": "", "albums": [{"t": "A", "y": 2000}], "subs": ["post-rock"], "sim": []}],
+        db = {"artists": [{"id": "sigur-ros", "name": "Sigur Rós", "countries": ["IS"], "comp": "fx", "albums": [], "subs": ["post-rock"], "sim": []},
+                          {"id": "other-id", "name": "Nom", "countries": ["FR", "BE"], "comp": "", "albums": [{"t": "A", "y": 2000}], "subs": ["post-rock"], "sim": []}],
               "subgenres": [{"id": "post-rock", "artists": ["sigur-ros", "other-id"]}], "charts": {"albums": []}, "stats": {}, "i18n": {}}
         c = build.compact(db)
         self.assertIsNone(c["artists"][0][0])

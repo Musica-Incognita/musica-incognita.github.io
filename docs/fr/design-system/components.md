@@ -316,7 +316,7 @@ Variantes :
     et `--s-2` au milieu.
 - Fiche artiste : 6 lignes toujours présentes (Wikipédia, origine, composition, naissance ou vie / formé en ou activité, genres,
   famille ; pas de type : la composition dit groupe ou personne), de même hauteur pour tous les artistes : `tr.l1`
-  (composition, année) réserve 1 ligne de texte, `tr.l2` (Wikipédia, origine, genres, famille) 2 lignes (`--v-lines`) ; la valeur (`.v`) est coupée au-delà (texte entier en infobulle) et
+  (composition, année) réserve 1 ligne de texte, `tr.l2` (Wikipédia, origine, genres, famille) 2 lignes (`--v-lines`) ; la valeur (`.v`) est coupée au-delà (texte entier en infobulle), sauf l'origine (`.whole`), dont tous les pays sont affichés, et
   centrée verticalement comme le libellé, sans marge haute ni basse fixe :
   une valeur sur 2 lignes réduit l'espace autour d'elle, jamais la hauteur de la ligne (le tableau n'est pas étiré). Valeur absente : mention grise `.na` (« Pas d’article Wikipédia », « Non
   renseigné »). Sur ordinateur, les lignes se partagent la hauteur du bloc en 10 parts, 14 sur écran moyen (`--info-unit`), sans

@@ -665,6 +665,7 @@ table.rk .eq{display:block;font:var(--fw-regular) var(--t-xs) var(--txt);color:v
 .pg-info .infobox tr[class^="l"]>*{height:max(var(--v-lines) * var(--lh-body) * var(--t-body) + var(--bw) + var(--bw),var(--v-lines) * var(--info-unit));padding-block:0;vertical-align:middle}
 .pg-info .infobox .v{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:var(--v-lines);overflow:hidden}
 .pg-info .infobox tr.l2{--v-lines:2}
+.pg-info .infobox .v:has(>.whole){-webkit-line-clamp:none}  /* origin: up to three countries, never cut; a third line takes the place of the margins */
 .infobox .na{color:var(--mut)}
 .pg-main>h3:first-child,.art-s:first-child>h3{margin-top:0}
 /* section titles (artist and subgenre pages) aligned with the breadcrumb, content with the name */

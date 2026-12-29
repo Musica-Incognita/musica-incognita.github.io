@@ -16,8 +16,8 @@ The Runaways | US | f | The Runaways (1976); Queens of Noise (1977)
 Uriah Heep | GB | m | Demons and Wizards (1972); Look at Yourself (1971); The Magician's Birthday (1972) [groupe]
 Bad Company | GB | m | Bad Company (1974); Straight Shooter (1975) [groupe] > Free, Mott the Hoople, King Crimson
 @Golden Earring
-Beck, Bogert & Appice | GB | m | Beck, Bogert & Appice (1973) [groupe] > The Yardbirds
-West, Bruce & Laing | US | m | Why Dontcha (1972) [groupe] > Cream
+Beck, Bogert & Appice | GB, US | m | Beck, Bogert & Appice (1973) [groupe] > The Yardbirds
+West, Bruce & Laing | US, GB, CA | m | Why Dontcha (1972) [groupe] > Cream
 Ace Frehley | US | m | Ace Frehley (1978); Trouble Walkin' (1989); Anomaly (2009)
 
 ## Heavy metal & NWOBHM | heavy-metal-nwobhm | 1970-1985 | Les fondateurs et la New Wave of British Heavy Metal : riffs, cuir et twin guitars.
@@ -38,7 +38,7 @@ Warlock | DE | fx | Triumph and Agony (1987)
 Danzig | US | m | * groupe
 Diamond Head | GB | m | * groupe
 Ghost | SE | m | * groupe
-Heaven & Hell | GB | m | * groupe
+Heaven & Hell | GB, US | m | * groupe
 Ozzy Osbourne | GB | | * solo
 Beatrice | HU | m | '78-'88 (1988)
 King Diamond | DK | m | Abigail (1987); Them (1988)
@@ -142,7 +142,7 @@ Pallbearer | US | m | Sorrow and Extinction (2012); Foundations of Burden (2014)
 Sleep | US | m | Dopesmoker (2003); Sleep's Holy Mountain (1992); The Sciences (2018)
 Jex Thoth | US | fx | Jex Thoth (2008)
 Messa | IT | fx | Close (2022); Feast for Water (2018)
-Thorr's Hammer | NO | fx | Dommedagsnatt (1996)
+Thorr's Hammer | US, NO | fx | Dommedagsnatt (1996)
 YOB | US | m | Clearing the Path to Ascend (2014); The Great Cessation (2009); Our Raw Heart (2018) > Neurosis, Sleep
 
 ## Stoner rock & desert rock | stoner-rock-desert-rock | 1990-2005 | Riffs fuzz pachydermiques, désert californien, groove psychédélique.
@@ -197,9 +197,9 @@ Army of Anyone | US | m | Army of Anyone (2006) [groupe] > Filter, Stone Temple 
 The Darkness | GB | m | * groupe
 Velvet Revolver | US | m | Contraband (2004) [groupe] > Guns N' Roses, Stone Temple Pilots
 Airbourne | AU | m | * groupe
-Slash | US | m | Slash (2010); Orgy of the Damned (2024)
+Slash | US, GB | m | Slash (2010); Orgy of the Damned (2024)
 Halestorm | US | fx | * groupe
 Andrew W.K. | US | | * solo
-Black Country Communion | US | m | Black Country Communion (2010); 2 (2011) [groupe] > Deep Purple, Led Zeppelin, Dream Theater
+Black Country Communion | US, GB | m | Black Country Communion (2010); 2 (2011) [groupe] > Deep Purple, Led Zeppelin, Dream Theater
 Chickenfoot | US | m | Chickenfoot (2009) [groupe] > Van Halen, Red Hot Chili Peppers
 Hollywood Vampires | US | m | Hollywood Vampires (2015) [groupe] > Aerosmith

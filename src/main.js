@@ -2,7 +2,7 @@
 // the database (assets/db.js, window.MI_DB) is compact (see compact() in scripts/build.py): the structure
 // of data/db.json is restored (objects, ids)
 const TYPES = { P: 'Person', G: 'Group', C: 'Choir', O: 'Orchestra', H: 'Character', X: 'Other' };
-const ART_KEYS = ['id', 'name', 'country', 'comp', 'albums', 'subs', 'sim', 'begin', 'end', 'type'], ALB_KEYS = ['t', 'y', 'c', 'k', 'ch'];
+const ART_KEYS = ['id', 'name', 'countries', 'comp', 'albums', 'subs', 'sim', 'begin', 'end', 'type'], ALB_KEYS = ['t', 'y', 'c', 'k', 'ch'];
 // id of an artist derived from their name: same calculation as slug() in scripts/build.py
 const slug = s => s.normalize('NFKD').replace(/[^\x00-\x7f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-+|-+$/g, '')
   || 'a-' + [...s].map(c => c.codePointAt(0).toString(16)).join('');
@@ -10,7 +10,7 @@ const slug = s => s.normalize('NFKD').replace(/[^\x00-\x7f]/g, '').toLowerCase()
 const obj = (r, keys) => { const o = {}; keys.forEach((k, i) => { if (r[i] != null) o[k] = r[i]; }); return o; };
 function unpack(d) {
   d.artists = d.artists.map(r => { const a = obj(r, ART_KEYS); a.id = a.id || slug(a.name);
-    a.albums = a.albums.map(x => obj(x, ALB_KEYS)); a.subs = a.subs.map(i => d.subgenres[i].id); return a; });
+    a.countries = a.countries.split(','); a.albums = a.albums.map(x => obj(x, ALB_KEYS)); a.subs = a.subs.map(i => d.subgenres[i].id); return a; });
   const ids = d.artists.map(a => a.id);
   d.artists.forEach(a => { if (a.type in TYPES) a.type = TYPES[a.type]; });
   d.artists.forEach(a => { a.sim = a.sim.map(x => typeof x === 'number' ? [ids[x], 's'] : [ids[x[0]], x[1]]); });
@@ -134,7 +134,7 @@ const KNOWN = { country: c => Object.hasOwn(DB.countries, c), comp: k => COMPS.i
 const subCounts = () => { const ok = DB.artists.filter(a => pass(a, 'subgenre'));
   return { sub: id => S[id].artists.filter(x => pass(A[x], 'subgenre')).length, fam: f => ok.filter(a => a.fam.includes(f.id)).length }; };
 function pass(a, ignore) {
-  if (st.country.length && ignore !== 'country' && !st.country.includes(a.country)) return false;
+  if (st.country.length && ignore !== 'country' && !a.countries.some(c => st.country.includes(c))) return false;
   if (st.subgenre.length && ignore !== 'subgenre' && !a.subs.some(x => st.subgenre.includes(x))) return false;
   if (st.comp.length && ignore !== 'comp' && !st.comp.includes(compOf(a))) return false;
   if ((st.ranked || st.decade.length) && !a.albums.some(x => albumOk(x, ignore))) return false;
@@ -152,7 +152,7 @@ const subgenreTxt = () => { const fams = DB.families.filter(f => f.subs.every(x 
   return orList(fams.map(f => f.name).concat(rest.map(x => S[x].name))); };
 function fillSelects() {
   const cnt = (key, fn) => { const m = {}; DB.artists.filter(a => pass(a, key)).forEach(a => fn(a).forEach(k => m[k] = (m[k] || 0) + 1)); return m; };
-  const cc = cnt('country', a => [a.country]);
+  const cc = cnt('country', a => a.countries);
   multi('#msCountry', 'country', Object.keys(DB.countries).sort((x, y) => country(x).localeCompare(country(y), LANG)), cc, { label: country, pre: flagOf });
   const dc = cnt('decade', a => [...new Set(a.albums.filter(x => x.y && albumOk(x, 'decade')).map(decadeOf))]);
   multi('#msDecade', 'decade', Object.keys(dc).concat(st.decade).filter((v, i, l) => l.indexOf(v) === i).sort(), dc, { label: d => { const t = decadeName(d); return t[0].toUpperCase() + t.slice(1); } });
@@ -215,7 +215,7 @@ function artistTable(list, sub, max = Infinity) {
   const l = i => ` data-l="${esc(hd[i])}"`;
   return `<table class="wt tall"><tr>${hd.slice(0, col ? 4 : 3).map(h => `<th>${h}</th>`).join('')}<th class="lk"></th></tr>` +
     list.map((a, i) => { const s = col ? sub(a) : sub;
-      return `<tr${i >= max ? ' data-more hidden' : ''}><td class="t"${l(0)}>${aLink(a)}</td><td class="nowrap"${l(1)}>${countryF(a.country)}</td><td${l(2)}>${albumTxt(pickOf(a, s))}</td>${col ? `<td${l(3)}>${sLink(s)}</td>` : ''}<td class="lk">${listen(a, pickOf(a, s))}</td></tr>`; }).join('') + '</table>';
+      return `<tr${i >= max ? ' data-more hidden' : ''}><td class="t"${l(0)}>${aLink(a)}</td><td${a.countries.length > 1 ? '' : ' class="nowrap"'}${l(1)}>${originF(a)}</td><td${l(2)}>${albumTxt(pickOf(a, s))}</td>${col ? `<td${l(3)}>${sLink(s)}</td>` : ''}<td class="lk">${listen(a, pickOf(a, s))}</td></tr>`; }).join('') + '</table>';
 }
 // ---------- aggregate ranking ----------
 const CHART_PAGE = 100;  // albums per page of the aggregate ranking
@@ -329,11 +329,11 @@ const FAM_COLS = [['rock', 'hard-rock-heavy-metal-grunge', 'metal', 'punk', 'blu
 // the step at 25 splits the most crowded range (31 countries with 10 to 49 artists, in December 2026)
 const MAP_STEPS = [1, 5, 10, 25, 50, 100, 500];
 const MAP_TITLE = () => T('common.artists');  // legend
-const mapCounts = () => { const m = {}; DB.artists.filter(a => pass(a, 'country')).forEach(a => m[a.country] = (m[a.country] || 0) + 1); return m; };
+const mapCounts = () => { const m = {}; DB.artists.filter(a => pass(a, 'country')).forEach(a => a.countries.forEach(c => m[c] = (m[c] || 0) + 1)); return m; };
 const nArt = n => T('common.n_artists', { n });
 function mapPage() {
   const cnt = mapCounts(), top = Object.keys(cnt).sort((x, y) => cnt[y] - cnt[x]).slice(0, 60);
-  const list = c => DB.artists.filter(a => a.country === c && pass(a));
+  const list = c => DB.artists.filter(a => a.countries.includes(c) && pass(a));
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › ${T('common.map')}</div>
   <h2>${T('common.world_map')}</h2><div class="sub-t">${T('map.help')}</div>
   <div id="mapbox"><p class="empty">${T('map.loading')}</p></div>
@@ -541,7 +541,7 @@ function subPage(id) {
   ar.forEach(a => a.subs.forEach(x => { if (x !== id) rel[x] = (rel[x] || 0) + 1; }));
   ar.forEach(a => a.sim.forEach(([b]) => A[b].subs.forEach(x => { if (x !== id && !s.artists.includes(b)) rel[x] = (rel[x] || 0) + .3; })));
   const related = Object.entries(rel).sort((a, b) => b[1] - a[1]).slice(0, 8).map(e => e[0]);
-  const cc = {}; ar.forEach(a => cc[a.country] = (cc[a.country] || 0) + 1);
+  const cc = {}; ar.forEach(a => cc[a.countries[0]] = (cc[a.countries[0]] || 0) + 1);
   const topC = Object.entries(cc).sort((a, b) => b[1] - a[1]).slice(0, 3).map(e => countryF(e[0]));
   const ns = Object.fromEntries(COMPS.map(k => [k, 0])); ar.forEach(a => ns[compOf(a)]++);
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › <a href="#/family/${f.id}">${esc(f.name)}</a> › ${esc(s.name)}</div>
@@ -551,7 +551,7 @@ function subPage(id) {
   <div class="disc-h"><p class="hat">${T('subgenre.core_discography_note')}</p>${shown.length > 1 ? `<div class="lsw sz-sm" id="discSort" role="group" aria-label="${T('subgenre.sort_albums')}">
     ${[['rec', T('subgenre.sort_recommended')], ['old', T('subgenre.sort_oldest')], ['new', T('subgenre.sort_newest')]].map(([v, n]) => `<button type="button" data-v="${v}">${n}</button>`).join('')}</div>` : ''}</div>
   ${shown.length ? `<ol class="al plain" id="discList">${shown.filter(a => a.albums[0]).map((a, i) => { const x = pickOf(a, id);
-    return `<li data-y="${x.y || ''}"><span class="al-t">${albumTxt(x, x.c?.length && 'alc-' + i)}</span>${listen(a, x)}<div class="al-s">${chartRow(x, 'alc-' + i)}<div>${aLink(a)}</div><div>${countryF(a.country)}</div></div></li>`; }).join('')}</ol>${shown.length > DISC_TOP + 1 ? '<button class="all" id="discMore"></button>' : ''}` : `<p class="empty">${T('table.none')}</p>`}
+    return `<li data-y="${x.y || ''}"><span class="al-t">${albumTxt(x, x.c?.length && 'alc-' + i)}</span>${listen(a, x)}<div class="al-s">${chartRow(x, 'alc-' + i)}<div>${aLink(a)}</div><div>${originF(a)}</div></div></li>`; }).join('')}</ol>${shown.length > DISC_TOP + 1 ? '<button class="all" id="discMore"></button>' : ''}` : `<p class="empty">${T('table.none')}</p>`}
   <h3 class="sec">${T('subgenre.other_in_family', { family: `<a href="#/family/${f.id}">${esc(f.name)}</a>` })}</h3>
   ${inl(f.subs.filter(x => x !== id).map(sLink)).replace('<ul ', '<ul id="famList" ')}</div>
   <div class="pg-info">
@@ -594,12 +594,12 @@ function artistPage(id) {
   <section class="art-s"><h3 class="sec">${T('artist.essential_albums', { n: a.albums.length })}</h3>
   <ol class="al">${albs.map(albLi).join('')}</ol>
   ${fold ? `<button class="all" id="albMore" aria-expanded="false">${T('artist.show_more_albums', { n: a.albums.length - 3 })}</button>` : ''}</section>
-  ${sims.length ? `<section class="art-s"><h3 class="sec">${T('artist.related_artists')}</h3>${inl(related.map(x => ({ ...x, s: simSub(a, s0.id, x.a) })).map(x => `${aLink(x.a, x.s)} <span>${flagOf(x.a.country)}</span><small>${esc(S[x.s].name)}</small>`), related.map(x => S[simSub(a, s0.id, x.a)].family),
-    related.map(x => [compTip(x.a), country(x.a.country), x.why.split('').map(w => WHY()[w]).join(' + ')].filter(Boolean).join(' · '))).replace('<ul class="inl">', '<ul class="inl" id="simList">')}</section>` : ''}</div>
+  ${sims.length ? `<section class="art-s"><h3 class="sec">${T('artist.related_artists')}</h3>${inl(related.map(x => ({ ...x, s: simSub(a, s0.id, x.a) })).map(x => `${aLink(x.a, x.s)} <span>${flagsOf(x.a)}</span><small>${esc(S[x.s].name)}</small>`), related.map(x => S[simSub(a, s0.id, x.a)].family),
+    related.map(x => [compTip(x.a), x.a.countries.map(country).join(', '), x.why.split('').map(w => WHY()[w]).join(' + ')].filter(Boolean).join(' · '))).replace('<ul class="inl">', '<ul class="inl" id="simList">')}</section>` : ''}</div>
   <div class="pg-info">
   <div class="pg-box"><table class="infobox"><caption>${T('common.general_information')}</caption>
     ${wikiRow(a)}
-    ${infoRow(T('common.origin'), countryF(a.country), 2, country(a.country))}
+    ${infoRow(T('common.origin'), `<span class="whole">${originF(a)}</span>`, 2, a.countries.map(country).join(', '))}
     ${infoRow(T('common.composition'), `${compSym(a)} ${compTitle(a)}`, 1, compTitle(a))}
     ${lifeRow(a)}
     ${infoRow(T('artist.genres'), a.subs.map(sLink).join(', '), 2, a.subs.map(x => S[x].name).join(', '))}
