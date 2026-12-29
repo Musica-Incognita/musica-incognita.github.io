@@ -60,7 +60,7 @@ Spice Girls | GB | f | Spice (1996)
 
 ## Baroque pop & sunshine pop | baroque-pop-sunshine-pop | 1965-1970 | Pop orchestrale, harmonies vocales, arrangements de cordes et de cuivres.
 The Beach Boys | US | m | Pet Sounds (1966); Smiley Smile (1967); Sunflower (1970); Surfer Girl (1963)
-Scott Walker | US | | Scott 4 (1969); Scott 3 (1969); Scott 2 (1968); Tilt (1995)
+Scott Walker | US, GB | | Scott 4 (1969); Scott 3 (1969); Scott 2 (1968); Tilt (1995)
 The Left Banke | US | m | Walk Away Renée/Pretty Ballerina (1967)
 Harry Nilsson | US | | Nilsson Schmilsson (1971); Harry (1969); The Point! (1971)
 Van Dyke Parks | US | | Song Cycle (1968)
@@ -297,7 +297,7 @@ Neneh Cherry | SE | f | Raw Like Sushi (1989); Blank Project (2014)
 Steve Winwood | GB | | Arc of a Diver (1980); Back in the High Life (1986); Roll with It (1988)
 Tracy Thorn | GB | f | A Distant Shore (1982); Record (2018)
 Indigo Girls | US | f | Indigo Girls (1989); Rites of Passage (1992)
-Traveling Wilburys | US | m | Traveling Wilburys Vol. 1 (1988); Traveling Wilburys Vol. 3 (1990) [groupe] > The Beatles, Tom Petty and the Heartbreakers
+Traveling Wilburys | US, GB | m | Traveling Wilburys Vol. 1 (1988); Traveling Wilburys Vol. 3 (1990) [groupe] > The Beatles, Tom Petty and the Heartbreakers
 Alannah Myles | CA | f | Alannah Myles (1989)
 
 ## Singer-songwriters 90s | 90s-singer-songwriters | 1990-1999 | Jeff Buckley, Beck, Sheryl Crow : guitares, confidences et plumes singulières des années 90.
@@ -503,7 +503,7 @@ Clairo | US | f | Charm (2024); Immunity (2019); Sling (2021)
 Halsey | US | f | * solo
 Tate McRae | CA | f | So Close to What (2025); Think Later (2023)
 Lil Nas X | US | | * solo
-Rina Sawayama | GB | f | Sawayama (2020)
+Rina Sawayama | GB, JP | f | Sawayama (2020)
 
 ## Hyperpop & PC Music | hyperpop-pc-music | 2014-2025 | Pop numérique exagérée, voix pitchées, maximalisme queer.
 SOPHIE | GB | f | Oil of Every Pearl's Un-Insides (2018); Product (2015, compil); Sophie (2024)

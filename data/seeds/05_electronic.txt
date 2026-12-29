@@ -134,7 +134,7 @@ Cybotron | US | m | Enter (1983)
 Afrika Bambaataa & the Soulsonic Force | US | m | Planet Rock: The Album (1986)
 Egyptian Lover | US | | On the Nile (1984)
 Drexciya | US | m | Neptune's Lair (1999); Harnessed the Storm (2002); The Quest (1997, compil)
-Dopplereffekt | DE | fx | Gesamtkunstwerk (1999, compil); Linear Accelerator (2003)
+Dopplereffekt | US | fx | Gesamtkunstwerk (1999, compil); Linear Accelerator (2003)
 DJ Stingray | US | | Aleph-1 (2012, EP)
 Anthony Rother | DE | | Sex with the Machines (1997)
 The Other People Place | US | | Lifestyles of the Laptop Café (2001)
@@ -222,7 +222,7 @@ Delroy Edwards | US | | Hangin' at the Beach (2016)
 Mall Grab | AU | | Alone EP (2015, EP) > DJ Seinfeld
 
 ## Microhouse & minimal | microhouse-minimal | 1998-2008 | House et techno réduites à l'os, clics et textures : Cologne, Berlin, Montréal.
-Ricardo Villalobos | CL | | Alcachofa (2003); Thé au harem d'Archimède (2004); Fizheuer Zieheuer (2006, EP)
+Ricardo Villalobos | CL, DE | | Alcachofa (2003); Thé au harem d'Archimède (2004); Fizheuer Zieheuer (2006, EP)
 Akufen | CA | | My Way (2002)
 Isolée | DE | | Rest (2000); We Are Monster (2005)
 Matthew Herbert | GB | | Bodily Functions (2001); Around the House (1998)

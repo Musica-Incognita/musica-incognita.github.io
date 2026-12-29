@@ -11,7 +11,7 @@ Susana Rinaldi | AR | f | Tangos de mi ciudad (1970)
 Tita Merello | AR | f | Se dice de mí (1990, compil)
 Roberto Goyeneche | AR | | Goyeneche canta Troilo (1970)
 Gotan Project | FR | m | La revancha del tango (2001); Lunático (2006)
-Bajofondo | AR | fx | Bajofondo Tango Club (2002)
+Bajofondo | AR, UY | fx | Bajofondo Tango Club (2002)
 
 ## Boléro | bolero | 1948-2003 | La chanson d'amour latino-américaine : trios de guitares, voix de velours, de Mexico à La Havane.
 @Omara Portuondo
@@ -309,7 +309,7 @@ Aterciopelados | CO | fx | La pipa de la paz (1996); El Dorado (1995)
 Héroes del Silencio | ES | m | Senderos de traición (1990); Avalancha (1995)
 Los Prisioneros | CL | m | La voz de los '80 (1984); Pateando piedras (1986)
 Julieta Venegas | MX | f | Aquí (1997); Sí (2003)
-Mon Laferte | CL | f | Mon Laferte, Vol. 1 (2015); La trenza (2017)
+Mon Laferte | CL, MX | f | Mon Laferte, Vol. 1 (2015); La trenza (2017)
 Gustavo Cerati | AR | | Bocanada (1999); Fuerza natural (2009)
 Zoé | MX | m | Memo Rex Commander y el Corazón Atómico de la Vía Láctea (2006)
 Fito Páez | AR | | El amor después del amor (1992)

@@ -33,7 +33,7 @@ Jason Forrest | US | | * solo
 @Meredith Monk
 Iannis Xenakis | GR | m | Persepolis (1972)
 John Zorn | US | m | Spillane (1987); Kristallnacht (1993); Spy vs Spy (1989); The Big Gundown (1986)
-Conlon Nancarrow | MX | m | Studies for Player Piano (1977)
+Conlon Nancarrow | US, MX | m | Studies for Player Piano (1977)
 Robert Ashley | US | | * solo
 
 ## Minimalisme | minimalism | 1964-1990 | Répétition, pulsation et lente transformation : la musique savante américaine qui a influencé la pop et la techno.
@@ -52,7 +52,7 @@ Moondog | US | | * solo
 
 ## Néo-classique & modern classical | neoclassical-modern-classical | 2000-2025 | Piano, cordes et électronique discrète : Erased Tapes, Deutsche Grammophon nouvelle génération.
 @Wim Mertens
-Max Richter | DE | m | The Blue Notebooks (2004); Sleep (2015); Memoryhouse (2002)
+Max Richter | GB, DE | m | The Blue Notebooks (2004); Sleep (2015); Memoryhouse (2002)
 Jóhann Jóhannsson | IS | | Orphée (2016); Fordlândia (2008); IBM 1401, a User's Manual (2006)
 Nils Frahm | DE | | Spaces (2013, live); Felt (2011); All Melody (2018)
 Ólafur Arnalds | IS | | ...And They Have Escaped the Weight of Darkness (2010); re:member (2018)

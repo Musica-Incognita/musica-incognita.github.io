@@ -7,7 +7,7 @@ chiffre compte les commits publiés depuis ce tag (voir les paramètres du site)
 
 ## 4.2.0 (non publiée)
 
-- Les deux sites : un artiste, un compositeur ou une compositrice peut avoir plusieurs pays (M.I.A. : Royaume-Uni et Sri Lanka ; Haendel : Allemagne et Royaume-Uni). Ils sont tous affichés, le principal en premier, sur sa page comme dans les résultats et les listes, et le filtre par pays et la carte le trouvent dans chacun. Premiers concernés : 30 artistes et 6 compositeurs.
+- Les deux sites : un artiste, un compositeur ou une compositrice peut avoir plusieurs pays (M.I.A. : Royaume-Uni et Sri Lanka ; Haendel : Allemagne et Royaume-Uni). Ils sont tous affichés, le principal en premier, sur sa page comme dans les résultats et les listes, et le filtre par pays et la carte le trouvent dans chacun. Premiers concernés : 53 artistes et 6 compositeurs.
 - API : `country` devient `countries`, une liste, le principal en premier (version 5 ; site classique : version 2).
 
 ## 4.1.0 (2026-12-27)

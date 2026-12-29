@@ -72,7 +72,7 @@ Johnny Hallyday | FR | | Sang pour sang (1999); Mon pays c'est l'amour (2018); S
 Louise Attaque | FR | m | Louise Attaque (1997); Comme on a dit (2000)
 Dionysos | FR | fx | Western sous la neige (2002); La Mécanique du cœur (2007)
 Superbus | FR | fx | Aéromusical (2002); Pop'n'Gum (2004); Wow (2006)
-Elli Medeiros | UY | f | Elli (1987)
+Elli Medeiros | FR, UY | f | Elli (1987)
 Daniel Darc | FR | | Crèvecœur (2004)
 Jean-Louis Aubert | FR | m | Bleu blanc vert (1989); Idéal standard (2005); Roc éclair (2010)
 
@@ -94,7 +94,7 @@ Camille | FR | f | Le Fil (2005); Music Hole (2008); Ilo Veyou (2011)
 Benjamin Biolay | FR | | La Superbe (2009); Grand Prix (2020)
 Dominique A | FR | | La Fossette (1992); Auguri (2001); La Musique (2009)
 @-M- (Matthieu Chedid) : Qui de nous deux
-Charlotte Gainsbourg | FR | f | 5:55 (2006); IRM (2009); Rest (2017)
+Charlotte Gainsbourg | FR, GB | f | 5:55 (2006); IRM (2009); Rest (2017)
 Philippe Katerine | FR | | Robots après tout (2005); Les Créatures (1999)
 Bertrand Belin | FR | | Parcs (2013); Persona (2019)
 Feu! Chatterton | FR | m | Ici le jour (a tout enseveli) (2015); Palais d'argile (2021)

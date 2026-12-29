@@ -7,7 +7,7 @@ number counts the commits published since that tag (see the site's settings).
 
 ## 4.2.0 (unreleased)
 
-- Both sites: an artist or a composer can have several countries (M.I.A.: United Kingdom and Sri Lanka; Handel: Germany and United Kingdom). They are all shown, the main one first, on their page as in the results and lists, and the country filter and the map find them in each. First 30 artists and 6 composers.
+- Both sites: an artist or a composer can have several countries (M.I.A.: United Kingdom and Sri Lanka; Handel: Germany and United Kingdom). They are all shown, the main one first, on their page as in the results and lists, and the country filter and the map find them in each. First 53 artists and 6 composers.
 - API: `country` becomes `countries`, a list, the main one first (version 5; classical site: version 2).
 
 ## 4.1.0 (2026-12-27)
