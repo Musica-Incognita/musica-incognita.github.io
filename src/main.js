@@ -599,7 +599,7 @@ function artistPage(id) {
   <div class="pg-info">
   <div class="pg-box"><table class="infobox"><caption>${T('common.general_information')}</caption>
     ${wikiRow(a)}
-    ${infoRow(T('common.origin'), originF(a), 2, a.countries.map(country).join(', '))}
+    ${infoRow(T('common.origin'), `<span class="whole">${originF(a)}</span>`, 2, a.countries.map(country).join(', '))}
     ${infoRow(T('common.composition'), `${compSym(a)} ${compTitle(a)}`, 1, compTitle(a))}
     ${lifeRow(a)}
     ${infoRow(T('artist.genres'), a.subs.map(sLink).join(', '), 2, a.subs.map(x => S[x].name).join(', '))}

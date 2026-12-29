@@ -110,12 +110,12 @@ class Filters(PageTest):
         expect(p.locator(".infobox tr", has_text="Origin").locator(".v")).to_have_text(re.compile(r"United Kingdom, .*Sri Lanka$"))
 
     def test_most_represented_subgenres_first(self):
-        # Jamaica: reggae first, its subgenres from most to least represented, disco (a single artist) at the end
+        # Jamaica: reggae first, its subgenres from most to least represented, a subgenre with a single artist at the end
         p = self.page
         self.open("/?lang=fr&country=JM")
         blocks = p.locator("#main .fres").evaluate_all(
             "l => l.map(e => [e.dataset.fam, e.dataset.from.replace('#/subgenre/', ''), e.querySelectorAll('td.t').length])")
-        self.assertEqual([b[1] for b in blocks[:2]] + [blocks[-1][1]], ["roots-reggae", "dancehall", "disco"])
+        self.assertEqual([b[1] for b in blocks[:2]] + [blocks[-1][2]], ["roots-reggae", "dancehall", 1])
         # families in one piece, by number of artists; within each, decreasing numbers
         for country in ("JM", "FR"):
             self.open("/?lang=fr&country=" + country)

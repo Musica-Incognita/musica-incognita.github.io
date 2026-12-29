@@ -314,7 +314,7 @@ Variants:
     and `--s-2` in the middle.
 - Artist page: 6 rows always present (Wikipedia, origin, composition, born or lived / formed in or active, genres, family; no type: the
   composition says whether it is a band or a person), the same height for every artist: `tr.l1`
-  (composition, year) reserves 1 line of text, `tr.l2` (Wikipedia, origin, genres, family) 2 lines (`--v-lines`); the value (`.v`) is cut off beyond that (full text in a tooltip) and
+  (composition, year) reserves 1 line of text, `tr.l2` (Wikipedia, origin, genres, family) 2 lines (`--v-lines`); the value (`.v`) is cut off beyond that (full text in a tooltip), except the origin (`.whole`), whose countries are all shown, and
   centred vertically like the label, with no fixed top or bottom margin:
   a value on 2 lines reduces the space around it, never the height of the row (the table is not stretched). Missing value: grey `.na` note (“No Wikipedia article”, “Not
   available”). On desktop, the rows share the block's height in 10 parts, 14 on a medium screen (`--info-unit`), without going below their lines

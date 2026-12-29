@@ -2,6 +2,7 @@
 import json
 import re
 import unittest
+from collections import Counter
 
 from shared import ROOT, PageTest, expect
 
@@ -736,10 +737,12 @@ class App(Base):
         expect(p).to_have_url(self.base + "/map/")
         expect(p.locator("#mapbtn")).to_have_attribute("aria-current", "page")
         p.wait_for_selector(".map [data-c=FR]")
-        self.assertEqual(p.evaluate("[...document.querySelectorAll('.map .l6')].map(e => e.dataset.c).sort()"), ["DE", "FR", "IT", "US"])  # last level: 20 and more
-        p.locator(".map [data-c=FR]").focus()
         db = json.loads((ROOT / "data/classical/db.json").read_text("utf-8"))
-        n = sum("FR" in c["countries"] for c in db["composers"])
+        numbers = Counter(k for c in db["composers"] for k in c["countries"])
+        self.assertEqual(p.evaluate("[...document.querySelectorAll('.map .l6')].map(e => e.dataset.c).sort()"),
+                         sorted(c for c, n in numbers.items() if n >= 20))  # last level: 20 and more
+        p.locator(".map [data-c=FR]").focus()
+        n = numbers["FR"]
         expect(p.locator(".map .tip")).to_contain_text(f"France · {n} compositeurs")
         p.keyboard.press("Enter")
         expect(p).to_have_url(re.compile(r"/map/\?country=FR$"))

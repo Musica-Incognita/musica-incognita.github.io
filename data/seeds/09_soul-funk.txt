@@ -58,7 +58,7 @@ Mahalia Jackson | US | f | Live at Newport 1958 (1958, live); Bless This House (
 The Staple Singers | US | fx | Be Altitude: Respect Yourself (1972); Freedom Highway (1965, live)
 Ike & Tina Turner | US | fx | * groupe
 The Impressions | US | m | * groupe
-Jackie Shane | US | f | Jackie Shane Live (1967)
+Jackie Shane | US, CA | f | Jackie Shane Live (1967)
 
 ## Motown | motown | 1960-1975 | « The Sound of Young America » : la machine à tubes de Detroit.
 Marvin Gaye | US | | What's Going On (1971); Let's Get It On (1973); I Want You (1976)
@@ -107,7 +107,7 @@ The Velvelettes | US | f | The Very Best of the Velvelettes (1999, compil)
 The Tams | US | m | Hey Girl Don't Bother Me! (1964)
 Frank Wilson | US | | This Is Northern Soul! The Motown Sound, Volume 1 (1997, compil)
 Dobie Gray | US | | Ultimate Collection (2001, compil)
-R. Dean Taylor | US | m | The Essential Collection (2001, compil)
+R. Dean Taylor | CA, US | m | The Essential Collection (2001, compil)
 Edwin Starr | US | | Soul Master (1968)
 
 ## Blue-eyed soul | blue-eyed-soul | 1964-1991 | La soul chantée par des artistes blancs, des Righteous Brothers à Simply Red.
@@ -210,7 +210,7 @@ Anita Baker | US | f | Rapture (1986); Giving You the Best That I Got (1988)
 Mariah Carey | US | f | The Emancipation of Mimi (2005); Butterfly (1997); Daydream (1995)
 The Isley Brothers | US | m | 3 + 3 (1973); The Heat Is On (1975); Between the Sheets (1983)
 Patrice Rushen | US | f | Straight from the Heart (1982); Pizzazz (1979)
-Change | IT | fx | The Glow of Love (1980)
+Change | IT, US | fx | The Glow of Love (1980)
 Smokey Robinson | US | | A Quiet Storm (1975)
 Stephanie Mills | US | f | Sweet Sensation (1980)
 Evelyn "Champagne" King | US | f | Get Loose (1982)

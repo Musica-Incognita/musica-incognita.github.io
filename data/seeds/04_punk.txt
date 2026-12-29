@@ -188,8 +188,8 @@ Angels & Airwaves | US | m | We Don't Need to Whisper (2006) [groupe] > Blink-18
 The Pogues
 @Against Me!
 Dropkick Murphys | US | m | Do or Die (1998); The Gang's All Here (1999)
-Flogging Molly | US | fx | Drunken Lullabies (2002)
-Gogol Bordello | US | fx | Gypsy Punks: Underdog World Strike (2005)
+Flogging Molly | US, IE | fx | Drunken Lullabies (2002)
+Gogol Bordello | US, UA | fx | Gypsy Punks: Underdog World Strike (2005)
 Mischief Brew | US | m | Smash the Windows (2005)
 AJJ | US | m | People Who Can Eat People Are the Luckiest People in the World (2007)
 
@@ -257,7 +257,7 @@ Blondie | US | fx | Parallel Lines (1978); Eat to the Beat (1979); Blondie (1976
 Devo | US | m | Q: Are We Not Men? A: We Are Devo! (1978); Freedom of Choice (1980)
 The Cars | US | m | The Cars (1978); Candy-O (1979)
 Elvis Costello | GB | | This Year's Model (1978); My Aim Is True (1977); Imperial Bedroom (1982)
-The Pretenders | GB | fx | Pretenders (1979); Learning to Crawl (1984) [groupe]
+The Pretenders | GB, US | fx | Pretenders (1979); Learning to Crawl (1984) [groupe]
 The Police | GB | m | Synchronicity (1983); Reggatta de Blanc (1979); Outlandos d'Amour (1978)
 XTC | GB | m | Drums and Wires (1979); English Settlement (1982); Skylarking (1986)
 Debbie Harry | US | f | KooKoo (1981); Rockbird (1986); Debravation (1993)
@@ -267,7 +267,7 @@ Simple Minds | GB | fx | New Gold Dream (81–82–83–84) (1982); Once Upon a 
 Tom Tom Club | US | fx | Tom Tom Club (1981)
 Prefab Sprout | GB | fx | Steve McQueen (1985); Jordan: The Comeback (1990)
 The Blue Nile | GB | m | Hats (1989); A Walk Across the Rooftops (1984)
-Lene Lovich | US | f | Stateless (1978)
+Lene Lovich | GB, US | f | Stateless (1978)
 Nina Hagen Band | DE | fx | Nina Hagen Band (1978); Unbehagen (1979)
 ABC | GB | m | * groupe
 Dexys Midnight Runners | GB | fx | * groupe
@@ -361,7 +361,7 @@ Siouxsie | GB | f | Mantaray (2007)
 Brendan Perry | GB | m | Ark (2010); Eye of the Hunter (1999)
 Xmal Deutschland | DE | fx | Fetisch (1983); Tocsin (1984)
 The Mission | GB | m | God's Own Medicine (1986)
-Dead Can Dance | AU | fx | Within the Realm of a Dying Sun (1987); The Serpent's Egg (1988); Into the Labyrinth (1993)
+Dead Can Dance | AU, GB | fx | Within the Realm of a Dying Sun (1987); The Serpent's Egg (1988); Into the Labyrinth (1993)
 @Clan of Xymox
 Nick Cave & the Bad Seeds | AU | fx | * groupe
 The Ecstasy of Saint Theresa | CZ | fx | Susurrate (1992)
@@ -373,7 +373,7 @@ Asylum Party | FR | m | Borderline (1989); Mère Silence (1988)
 Trisomie 21 | FR | m | Chapter IV (1986); Passions divisées (1984)
 Martin Dupont | FR | fx | Just Because (1984)
 Clan of Xymox | NL | fx | Clan of Xymox (1985); Medusa (1986)
-Lebanon Hanover | DE | fx | Tomb for Two (2012); Besides the Abyss (2015)
+Lebanon Hanover | GB, CH | fx | Tomb for Two (2012); Besides the Abyss (2015)
 Boy Harsher | US | fx | Yr Body Is Nothing (2016); Careful (2019)
 Drab Majesty | US | m | The Demonstration (2017); Careless (2015)
 Marie Davidson | CA | f | Working Class Woman (2018); City of Clowns (2024); Adieux au dancefloor (2016)

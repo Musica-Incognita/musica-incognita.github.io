@@ -54,7 +54,7 @@ Giovanni Antonio Pandolfi Mealli | IT | m | c1624 | c1687
 Louis Couperin | FR | m | c1626 | 1661
 Jean-Henri d'Anglebert | FR | m | 1629 | 1691
 Jean-Baptiste Lully | FR, IT | m | 1632 | 1687 | Giovanni Battista Lulli
-Dieterich Buxtehude | DK | m | c1637 | 1707
+Dieterich Buxtehude | DE, DK | m | c1637 | 1707
 Alessandro Stradella | IT | m | 1643 | 1682
 Monsieur de Sainte-Colombe | FR | m | c1640 | c1700
 Marc-Antoine Charpentier | FR | m | 1643 | 1704
@@ -81,7 +81,7 @@ Jean-Philippe Rameau | FR | m | 1683 | 1764
 Johann David Heinichen | DE | m | 1683 | 1729
 George Frideric Handel | DE, GB | m | 1685 | 1759 | Haendel, Händel
 Johann Sebastian Bach | DE | m | 1685 | 1750 | JS Bach
-Domenico Scarlatti | IT | m | 1685 | 1757
+Domenico Scarlatti | IT, ES | m | 1685 | 1757
 Nicola Porpora | IT | m | 1686 | 1768
 Leonardo Vinci | IT | m | c1690 | 1730
 Giuseppe Tartini | IT | m | 1692 | 1770
@@ -92,7 +92,7 @@ Carlos Seixas | PT | m | 1704 | 1742
 Baldassare Galuppi | IT | m | 1706 | 1785
 Charles Avison | GB | m | 1709 | 1770
 Giovanni Battista Pergolesi | IT | m | 1710 | 1736 | Pergolèse
-Jean-Jacques Rousseau | CH | m | 1712 | 1778
+Jean-Jacques Rousseau | CH, FR | m | 1712 | 1778
 Carl Philipp Emanuel Bach | DE | m | 1714 | 1788 | CPE Bach
 Christoph Willibald Gluck | DE | m | 1714 | 1787
 Carl Friedrich Abel | DE | m | 1723 | 1787
@@ -102,15 +102,15 @@ Michael Haydn | AT | m | 1737 | 1806
 Johann Baptist Vanhal | CZ | m | 1739 | 1813 | Jan Křtitel Vaňhal
 Carl Ditters von Dittersdorf | AT | m | 1739 | 1799
 Giovanni Paisiello | IT | m | 1740 | 1816
-André Grétry | BE | m | 1741 | 1813 | André-Ernest-Modeste Grétry
+André Grétry | BE, FR | m | 1741 | 1813 | André-Ernest-Modeste Grétry
 Maddalena Laura Lombardini Sirmen | IT | f | 1745 | 1818
 Joseph Bologne de Saint-George | FR | m | 1745 | 1799 | Chevalier de Saint-George
 Domenico Cimarosa | IT | m | 1749 | 1801
-Antonio Salieri | IT | m | 1750 | 1825
-Muzio Clementi | IT | m | 1752 | 1832
+Antonio Salieri | IT, AT | m | 1750 | 1825
+Muzio Clementi | IT, GB | m | 1752 | 1832
 Vicente Martín y Soler | ES | m | 1754 | 1806
 Wolfgang Amadeus Mozart | AT | m | 1756 | 1791
-Luigi Cherubini | IT | m | 1760 | 1842
+Luigi Cherubini | IT, FR | m | 1760 | 1842
 Jan Ladislav Dussek | CZ | m | 1760 | 1812 | Dusík
 Étienne-Nicolas Méhul | FR | m | 1763 | 1817
 Hélène de Montgeroult | FR | f | 1764 | 1836
@@ -140,9 +140,9 @@ Richard Wagner | DE | m | 1813 | 1883
 Giuseppe Verdi | IT | m | 1813 | 1901
 Charles Gounod | FR | m | 1818 | 1893
 Clara Schumann | DE | f | 1819 | 1896 | Clara Wieck
-Jacques Offenbach | FR | m | 1819 | 1880
+Jacques Offenbach | FR, DE | m | 1819 | 1880
 Pauline Viardot | FR | f | 1821 | 1910 | Pauline García
-César Franck | BE | m | 1822 | 1890
+César Franck | BE, FR | m | 1822 | 1890
 Édouard Lalo | FR | m | 1823 | 1892
 Anton Bruckner | AT | m | 1824 | 1896
 Bedřich Smetana | CZ | m | 1824 | 1884
@@ -188,13 +188,13 @@ Erik Satie | FR | m | 1866 | 1925
 Umberto Giordano | IT | m | 1867 | 1948
 Amy Beach | US | f | 1867 | 1944
 Hans Pfitzner | DE | m | 1869 | 1949
-Leopold Godowsky | PL | m | 1870 | 1938
+Leopold Godowsky | PL, US | m | 1870 | 1938
 Alexander Scriabin | RU | m | 1872 | 1915 | Scriabine
 Ralph Vaughan Williams | GB | m | 1872 | 1958
 Déodat de Séverac | FR | m | 1872 | 1921
-Sergei Rachmaninov | RU | m | 1873 | 1943 | Rachmaninoff
-Reynaldo Hahn | FR | m | 1874 | 1947
-Arnold Schoenberg | AT | m | 1874 | 1951 | Schönberg
+Sergei Rachmaninov | RU, US | m | 1873 | 1943 | Rachmaninoff
+Reynaldo Hahn | FR, VE | m | 1874 | 1947
+Arnold Schoenberg | AT, US | m | 1874 | 1951 | Schönberg
 Charles Ives | US | m | 1874 | 1954
 Maurice Ravel | FR | m | 1875 | 1937
 Samuel Coleridge-Taylor | GB | m | 1875 | 1912
@@ -205,7 +205,7 @@ Alma Mahler | AT | f | 1879 | 1964 | Alma Schindler
 Nikolai Medtner | RU | m | 1880 | 1951
 Béla Bartók | HU | m | 1881 | 1945
 Nikolai Myaskovsky | RU | m | 1881 | 1950 | Nikolaï Miaskovski
-George Enescu | RO | m | 1881 | 1955 | Georges Enesco
+George Enescu | RO, FR | m | 1881 | 1955 | Georges Enesco
 Karol Szymanowski | PL | m | 1882 | 1937
 Zoltán Kodály | HU | m | 1882 | 1967
 Igor Stravinsky | RU, FR, US | m | 1882 | 1971 | Stravinski
@@ -225,7 +225,7 @@ Lili Boulanger | FR | f | 1893 | 1918
 Carl Orff | DE | m | 1895 | 1982
 William Grant Still | US | m | 1895 | 1978
 Paul Hindemith | DE | m | 1895 | 1963
-Erich Wolfgang Korngold | AT | m | 1897 | 1957
+Erich Wolfgang Korngold | AT, US | m | 1897 | 1957
 George Gershwin | US | m | 1898 | 1937
 Silvestre Revueltas | MX | m | 1899 | 1940
 Carlos Chávez | MX | m | 1899 | 1978
@@ -247,7 +247,7 @@ Benjamin Britten | GB | m | 1913 | 1976
 Henri Dutilleux | FR | m | 1916 | 2013
 Alberto Ginastera | AR | m | 1916 | 1983
 Leonard Bernstein | US | m | 1918 | 1990
-Mieczysław Weinberg | PL | m | 1919 | 1996 | Vainberg
+Mieczysław Weinberg | PL, RU | m | 1919 | 1996 | Vainberg
 Galina Ustvolskaya | RU | f | 1919 | 2006 | Oustvolskaïa
 Iannis Xenakis | GR, FR | m | 1922 | 2001
 György Ligeti | HU, AT | m | 1923 | 2006
@@ -270,7 +270,7 @@ Louis Andriessen | NL | m | 1939 | 2021
 Julius Eastman | US | m | 1940 | 1990
 Meredith Monk | US | f | 1942 |
 John Adams | US | m | 1947 |
-Kaija Saariaho | FI | f | 1952 | 2023
+Kaija Saariaho | FI, FR | f | 1952 | 2023
 Unsuk Chin | KR | f | 1961 |
 Fazıl Say | TR | m | 1970 |
 Anna Thorvaldsdottir | IS | f | 1977 | | Anna Þorvaldsdóttir

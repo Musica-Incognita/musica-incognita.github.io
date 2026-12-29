@@ -38,7 +38,7 @@ Patty Loveless | US | f | * solo
 Alan Jackson | US | | * solo
 The Louvin Brothers | US | | * groupe
 Maddox Brothers and Rose | US | | * groupe
-Hank Snow | CA | | * solo
+Hank Snow | CA, US | | * solo
 Ernest Tubb | US | | * solo
 
 ## Western swing | western-swing | 1938-1998 | La country qui swingue : violons, steel guitar et cuivres pour les dancings du Texas.
@@ -170,7 +170,7 @@ Jason Isbell | US | | Southeastern (2013); Something More Than Free (2015)
 Sturgill Simpson | US | | Metamodern Sounds in Country Music (2014); A Sailor's Guide to Earth (2016)
 Kacey Musgraves | US | f | Golden Hour (2018); Same Trailer Different Park (2013); Pageant Material (2015)
 Margo Price | US | f | Midwest Farmer's Daughter (2016)
-Orville Peck | CA | m | Pony (2019)
+Orville Peck | CA, ZA | m | Pony (2019)
 Brandi Carlile | US | f | By the Way, I Forgive You (2018); The Story (2007)
 Ryan Adams | US | | Heartbreaker (2000); Gold (2001)
 Mary Gauthier | US | f | Mercy Now (2005)
@@ -196,7 +196,7 @@ Odetta | US | f | Odetta Sings Ballads and Blues (1956); Odetta at Carnegie Hall
 Phil Ochs | US | | I Ain't Marching Anymore (1965); Pleasures of the Harbor (1967)
 Peter, Paul and Mary | US | fx | Peter, Paul and Mary (1962)
 Judy Collins | US | f | Wildflowers (1967); In My Life (1966)
-Buffy Sainte-Marie | CA | f | It's My Way! (1964); Illuminations (1969)
+Buffy Sainte-Marie | US | f | It's My Way! (1964); Illuminations (1969)
 Dave Van Ronk | US | | Inside Dave Van Ronk (1964)
 Karen Dalton | US | f | In My Own Time (1971); It's So Hard to Tell Who's Going to Love You the Best (1969)
 Elizabeth Cotten | US | f | Folksongs and Instrumentals with Guitar (1958)
@@ -267,18 +267,18 @@ Dolores Keane | IE | f | Dolores Keane (1988)
 Horslips | IE | m | The Táin (1973)
 Big Country | GB | m | The Crossing (1983)
 Runrig | GB | m | The Cutter and the Clan (1987)
-The Waterboys | GB | | Fisherman's Blues (1988)
+The Waterboys | GB, IE | | Fisherman's Blues (1988)
 Wolfstone | GB | m | Year of the Dog (1994)
 
 ## Folk rock | folk-rock | 1965-1972 | Le folk passé à l'électricité : guitares Rickenbacker, harmonies, textes.
 The Byrds | US | m | Mr. Tambourine Man (1965); The Notorious Byrd Brothers (1968); Sweetheart of the Rodeo (1968)
 Simon & Garfunkel | US | m | Bridge over Troubled Water (1970); Bookends (1968); Parsley, Sage, Rosemary and Thyme (1966)
 Buffalo Springfield | US, CA | m | Buffalo Springfield Again (1967); Buffalo Springfield (1966)
-Crosby, Stills, Nash & Young | US | m | Déjà Vu (1970); Crosby, Stills & Nash (1969) > The Byrds, Buffalo Springfield, The Hollies
+Crosby, Stills, Nash & Young | US, GB, CA | m | Déjà Vu (1970); Crosby, Stills & Nash (1969) > The Byrds, Buffalo Springfield, The Hollies
 Fairport Convention | GB | fx | Liege & Lief (1969); Unhalfbricking (1969); What We Did on Our Holidays (1969)
 The Turtles | US | m | Happy Together (1967)
 Linda Ronstadt | US | f | Heart Like a Wheel (1974); Simple Dreams (1977); Canciones de mi padre (1987)
-Crosby, Stills & Nash | US | m | * groupe
+Crosby, Stills & Nash | US, GB | m | * groupe
 Gene Clark | US | | * solo
 George Harrison | GB | | * solo
 Rod Stewart | GB | | * solo
@@ -312,7 +312,7 @@ Van Morrison | GB | | Astral Weeks (1968); Moondance (1970); Veedon Fleece (1974
 Cat Stevens | GB | | Tea for the Tillerman (1970); Teaser and the Firecat (1971)
 Linda Perhacs | US | f | Parallelograms (1970)
 Rodriguez | US | | Cold Fact (1970); Coming from Reality (1971)
-Graham Nash | GB | m | Songs for Beginners (1971); Wild Tales (1974)
+Graham Nash | GB, US | m | Songs for Beginners (1971); Wild Tales (1974)
 Kate Wolf | US | f | Lines on the Paper (1977)
 Labi Siffre | GB | | Remember My Song (1975)
 John Lennon | GB | | * solo
@@ -324,7 +324,7 @@ Janis Ian | US | f | Between the Lines (1975)
 Phoebe Snow | US | f | Phoebe Snow (1974)
 Melanie | US | f | Candles in the Rain (1970)
 John Prine | US | | John Prine (1971); The Tree of Forgiveness (2018)
-Joan Armatrading | GB | f | Joan Armatrading (1976); Me Myself I (1980)
+Joan Armatrading | GB, KN | f | Joan Armatrading (1976); Me Myself I (1980)
 Marianne Faithfull | GB | f | * solo
 
 ## Neofolk | neofolk | 1990-2011 | Guitares acoustiques martiales, percussions et imagerie païenne : le folk sombre issu de l'industriel.
@@ -342,10 +342,10 @@ Adam Green | US | | Friends of Mine (2003)
 Jeffrey Lewis | US | | It's the Ones Who've Cracked That the Light Shines Through (2003)
 Kimya Dawson | US | f | Remember That I Love You (2006)
 Herman Düne | FR | m | Giant (2006)
-Regina Spektor | US | f | Soviet Kitsch (2004)
+Regina Spektor | US, RU | f | Soviet Kitsch (2004)
 
 ## Freak folk & new weird America | freak-folk-new-weird-america | 2002-2010 | Folk psychédélique et bricolé des années 2000.
-Devendra Banhart | US | | Cripple Crow (2005); Rejoicing in the Hands (2004)
+Devendra Banhart | US, VE | | Cripple Crow (2005); Rejoicing in the Hands (2004)
 Joanna Newsom | US | f | Ys (2006); Have One on Me (2010); The Milk-Eyed Mender (2004)
 CocoRosie | US | f | La maison de mon rêve (2004); Noah's Ark (2005)
 Animal Collective | US | m | Merriweather Post Pavilion (2009); Feels (2005); Sung Tongs (2004)
@@ -366,7 +366,7 @@ Laura Marling | GB | f | Once I Was an Eagle (2013); I Speak Because I Can (2010
 Adrianne Lenker | US | f | Songs (2020); Bright Future (2024)
 Julia Jacklin | AU | f | Crushing (2019); Don't Let the Kids Win (2016)
 Weyes Blood | US | f | Titanic Rising (2019); And in the Darkness, Hearts Aglow (2022)
-José González | SE | | Veneer (2003); In Our Nature (2007)
+José González | SE, AR | | Veneer (2003); In Our Nature (2007)
 Joan Shelley | US | f | Joan Shelley (2017)
 Aldous Harding | NZ | f | Designer (2019); Party (2017)
 Nadia Reid | NZ | f | Preservation (2017)
@@ -391,5 +391,5 @@ Rae Spoon | CA | nb | superioryouareinferior (2008); My Prairie Home (2013)
 Josephine Foster | US | f | Hazel Eyes, I Will Lead You (2005)
 Alela Diane | US | f | The Pirate's Gospel (2004)
 Marissa Nadler | US | f | Songs III: Bird on the Water (2007)
-Gregory Alan Isakov | US | | The Weatherman (2013)
+Gregory Alan Isakov | US, ZA | | The Weatherman (2013)
 Sibylle Baier | DE | f | Colour Green (2006)

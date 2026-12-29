@@ -50,7 +50,7 @@ Prong | US | m | Cleansing (1994)
 Down | US | m | NOLA (1995) > Pantera, Crowbar, Eyehategod
 Soulfly | US, BR | m | Soulfly (1998)
 DevilDriver | US | m | The Fury of Our Maker's Hand (2005)
-Nailbomb | GB | m | Point Blank (1994) [groupe] > Sepultura, Fear Factory, Dead Kennedys
+Nailbomb | GB, BR | m | Point Blank (1994) [groupe] > Sepultura, Fear Factory, Dead Kennedys
 Hellyeah | US | m | Hellyeah (2007) [groupe] > Pantera
 
 ## Death metal | death-metal | 1987-1995 | Growls, blast beats, riffs chromatiques : Floride, Suède, Angleterre.
@@ -77,7 +77,7 @@ Wrust | BW | m | Soulless Machine (2007)
 Vader | PL | m | De Profundis (1995)
 Septicflesh | GR | m | Communion (2008)
 Dead Congregation | GR | m | Promulgation of the Fall (2014)
-Sinsaenum | FR | m | Echoes of the Tortured (2016) [groupe] > DragonForce, Slipknot, Mayhem
+Sinsaenum | FR, US | m | Echoes of the Tortured (2016) [groupe] > DragonForce, Slipknot, Mayhem
 
 ## Death metal mélodique | melodic-death-metal | 1993-2010 | Le death de Göteborg et de Finlande : riffs harmonisés à la Iron Maiden sur chant growlé.
 Amorphis | FI | m | Tales from the Thousand Lakes (1994); Queen of Time (2018) [groupe]
@@ -151,7 +151,7 @@ Opera IX | IT | fx | The Call of the Wood (1995)
 Ludicra | US | fx | The Tenant (2010)
 Gallhammer | JP | f | Ill Innocence (2007)
 Sigh | JP | fx | Imaginary Sonicscape (2001); Scenes from Hell (2010)
-Hulder | US | f | Godslastering: Hymns of a Forlorn Peasantry (2021)
+Hulder | US, BE | f | Godslastering: Hymns of a Forlorn Peasantry (2021)
 Gorgoroth | NO | m | Under the Sign of Hell (1997); Pentagram (1994); Ad Majorem Sathanas Gloriam (2006) > Mayhem, Darkthrone, Emperor
 Ulver | NO | m | Bergtatt – Et eeventyr i 5 capitler (1995); Nattens madrigal (1997); Perdition City (2000) > Emperor, Darkthrone
 Mgła | PL | m | Exercises in Futility (2015)
@@ -325,7 +325,7 @@ Tool
 @Life of Agony
 Faith No More
 @Living Colour
-Serj Tankian | US | m | Elect the Dead (2007); Imperfect Harmonies (2010); Harakiri (2012)
+Serj Tankian | US, AM | m | Elect the Dead (2007); Imperfect Harmonies (2010); Harakiri (2012)
 Tom Morello | US | m | The Atlas Underground (2018)
 @Helmet
 Primus | US | m | Sailing the Seas of Cheese (1991)
@@ -338,7 +338,7 @@ Tomahawk | US | m | Tomahawk (2001); Mit Gas (2003) [groupe] > Faith No More, Th
 Korn | US | m | Korn (1994); Follow the Leader (1998); Issues (1999)
 Deftones | US | m | White Pony (2000); Around the Fur (1997); Diamond Eyes (2010)
 Linkin Park | US | fx | Hybrid Theory (2000); Meteora (2003)
-System of a Down | US | m | Toxicity (2001); System of a Down (1998); Mezmerize (2005)
+System of a Down | US, AM | m | Toxicity (2001); System of a Down (1998); Mezmerize (2005)
 Slipknot | US | m | Iowa (2001); Slipknot (1999); Vol. 3: (The Subliminal Verses) (2004)
 Rage Against the Machine | US | m | Rage Against the Machine (1992); Evil Empire (1996); The Battle of Los Angeles (1999)
 Evanescence | US | fx | Fallen (2003); The Open Door (2006)
@@ -464,7 +464,7 @@ Orphaned Land | IL | m | Mabool (2004)
 Melechesh | IL | m | Emissaries (2006)
 Arkan | FR | fx | Salam (2008)
 Acrassicauda | IQ | m | Gilgamesh (2010, EP)
-Tengger Cavalry | CN | m | Ancient Call (2014)
+Tengger Cavalry | CN, US | m | Ancient Call (2014)
 Myrath | TN | m | Legacy (2016)
 Alien Weaponry | NZ | m | Tū (2018)
 Bloodywood | IN | m | Rakshak (2022)

@@ -11,6 +11,20 @@ class Mobile(PageTest):
     def inert(self, sel):
         return self.js(f"document.querySelector({sel!r}).inert")
 
+    def test_three_countries_not_cut(self):
+        # three countries on 3 lines: all visible, in a row at most a few pixels taller than for a single country
+        row = self.page.locator(".pg-info .infobox tr").nth(1)
+        heights = []
+        for artist in ("the-beatles", "crosby-stills-nash-young"):
+            self.open(f"/artist/{artist}/?lang=fr")
+            self.page.wait_for_function("document.getElementById('dyn').textContent !== ''")
+            heights.append(round(row.evaluate("e => e.getBoundingClientRect().height")))
+        v = row.locator(".v")
+        expect(v).to_contain_text("Canada")
+        self.assertGreater(v.evaluate("e => e.clientHeight / parseFloat(getComputedStyle(e).lineHeight)"), 2.5)
+        self.assertLessEqual(v.evaluate("e => e.scrollHeight - e.clientHeight"), 0)
+        self.assertLessEqual(heights[1] - heights[0], 4)
+
     def test_drawer_opened_then_closed_with_the_keyboard(self):
         p, menu = self.page, self.page.locator("#menu")
         self.open("/?lang=fr")

@@ -31,7 +31,7 @@ Jason Forrest | US | | * solo
 ## Avant-garde | contemporary-avant-garde | 1972-1993 | Bandes, piano mécanique, voix et collages : des disques qui sont eux-mêmes l'œuvre.
 @Pauline Oliveros
 @Meredith Monk
-Iannis Xenakis | GR | m | Persepolis (1972)
+Iannis Xenakis | GR, FR | m | Persepolis (1972)
 John Zorn | US | m | Spillane (1987); Kristallnacht (1993); Spy vs Spy (1989); The Big Gundown (1986)
 Conlon Nancarrow | US, MX | m | Studies for Player Piano (1977)
 Robert Ashley | US | | * solo
@@ -56,7 +56,7 @@ Max Richter | GB, DE | m | The Blue Notebooks (2004); Sleep (2015); Memoryhouse 
 Jóhann Jóhannsson | IS | | Orphée (2016); Fordlândia (2008); IBM 1401, a User's Manual (2006)
 Nils Frahm | DE | | Spaces (2013, live); Felt (2011); All Melody (2018)
 Ólafur Arnalds | IS | | ...And They Have Escaped the Weight of Darkness (2010); re:member (2018)
-Lubomyr Melnyk | UA | m | Corollaries (2013)
+Lubomyr Melnyk | CA, UA | m | Corollaries (2013)
 Hildur Guðnadóttir | IS | f | Saman (2014); Chernobyl (2019, BO); Joker (2019, BO)
 Ludovico Einaudi | IT | | I Giorni (2001); Divenire (2006); Nightbook (2009)
 Anna Meredith | GB | f | Varmints (2016); Fibs (2019)
@@ -65,7 +65,7 @@ Dustin O'Halloran | US | | Lumiere (2011)
 Kelly Moran | US | f | Ultraviolet (2018)
 Poppy Ackroyd | GB | f | Feathers (2014)
 Clarice Jensen | US | f | Drone Studies (2020)
-A Winged Victory for the Sullen | BE | m | A Winged Victory for the Sullen (2011); Atomos (2014)
+A Winged Victory for the Sullen | US, BE | m | A Winged Victory for the Sullen (2011); Atomos (2014)
 Rachel Grimes | US | f | The Clearing (2015)
 Agnes Obel | DK | f | Philharmonics (2010); Aventine (2013); Citizen of Glass (2016)
 Hauschka | DE | | The Prepared Piano (2005); Ferndorf (2008)
@@ -112,8 +112,8 @@ Deathprod | NO | | * solo
 ## Field recordings & paysages sonores | field-recordings-soundscapes | 1970-2010 | Le son du monde enregistré et composé : forêts, villes, rivières et vie sous l'eau.
 Luc Ferrari | FR | | Presque rien n° 1 (1970)
 World Soundscape Project | CA | fx | The Vancouver Soundscape (1973)
-Annea Lockwood | NZ | f | A Sound Map of the Hudson River (1989)
-Hildegard Westerkamp | CA | f | Transformations (1996)
+Annea Lockwood | NZ, US | f | A Sound Map of the Hudson River (1989)
+Hildegard Westerkamp | CA, DE | f | Transformations (1996)
 Francisco López | ES | | La Selva (1998)
 Chris Watson | GB | | Outside the Circle of Fire (1998); Weather Report (2003)
 Jana Winderen | NO | f | Energy Field (2010)
@@ -158,12 +158,12 @@ Ekkehard Ehlers | DE | | * solo
 Microstoria | DE | | * groupe
 
 ## Exotica & space age pop | exotica-space-age-pop | 1950-1966 | Les rêves d'îles lointaines et d'espace des années 50 : percussions, chants d'oiseaux, orchestres stéréo.
-Yma Sumac | PE | f | Voice of the Xtabay (1950)
+Yma Sumac | PE, US | f | Voice of the Xtabay (1950)
 Les Baxter | US | | Ritual of the Savage (1951)
 Martin Denny | US | | Exotica (1957)
 Arthur Lyman | US | | Taboo (1958)
 Esquivel | MX | | Other Worlds Other Sounds (1958)
-Perrey and Kingsley | US | m | The In Sound from Way Out! (1966)
+Perrey and Kingsley | US, FR | m | The In Sound from Way Out! (1966)
 
 ## Musique de film | film-music | 1958-2025 | Les compositeurs dont les bandes originales sont devenues des albums à part entière.
 @Goblin : Suspiria
@@ -175,7 +175,7 @@ Ryuichi Sakamoto | JP |
 Ennio Morricone | IT | | Il buono, il brutto, il cattivo (1966, BO); C'era una volta il West (1968, BO); The Mission (1986, BO)
 John Williams | US | | Star Wars (1977, BO); Jaws (1975, BO); E.T. the Extra-Terrestrial (1982, BO)
 Bernard Herrmann | US | | Vertigo (1958, BO); Psycho (1960, BO); Taxi Driver (1976, BO)
-Hans Zimmer | DE | m | Interstellar (2014, BO); The Lion King (1994, BO); Inception (2010, BO)
+Hans Zimmer | DE, US | m | Interstellar (2014, BO); The Lion King (1994, BO); Inception (2010, BO)
 Mica Levi | GB | nb | Under the Skin (2014, BO); Jackie (2016, BO)
 Jonny Greenwood | GB | | There Will Be Blood (2007, BO); Phantom Thread (2017, BO)
 Michel Legrand | FR | | Les Parapluies de Cherbourg (1964, BO); Les Demoiselles de Rochefort (1967, BO)
@@ -184,9 +184,9 @@ Nino Rota | IT | | The Godfather (1972, BO); 8½ (1963, BO); Amarcord (1973, BO)
 Angelo Badalamenti | US | | Twin Peaks (1990, BO); Blue Velvet (1986, BO)
 Rachel Portman | GB | f | Chocolat (2000, BO); Emma (1996, BO)
 Piero Umiliani | IT | | Svezia, inferno e paradiso (1968, BO)
-Lalo Schifrin | AR | | Bullitt (1968, BO); Mission: Impossible (1967, BO); Enter the Dragon (1973, BO)
+Lalo Schifrin | AR, US | | Bullitt (1968, BO); Mission: Impossible (1967, BO); Enter the Dragon (1973, BO)
 Alessandro Alessandroni | IT | | Industria (1972)
-Trent Reznor & Atticus Ross | US | m | The Social Network (2010, BO); Gone Girl (2014, BO)
+Trent Reznor & Atticus Ross | US, GB | m | The Social Network (2010, BO); Gone Girl (2014, BO)
 Ludwig Göransson | SE | | Oppenheimer (2023, BO); Black Panther (2018, BO)
 Germaine Franco | US | f | Coco (2017, BO)
 Laura Karpman | US | f | The Marvels (2023, BO)
