@@ -77,7 +77,7 @@ Joe Bataan | US | | Gypsy Woman (1967); Riot! (1968)
 ## Salsa | salsa | 1964-1985 | New York, Porto Rico, Cuba : le son des Fania All-Stars.
 Héctor Lavoe | PR | | La Voz (1975); De ti depende (1976); Comedia (1978)
 Willie Colón | US | | Siembra (1978); El Malo (1967); Lo mato (1973)
-Celia Cruz | CU | f | Celia & Johnny (1974); Tremendo caché (1975)
+Celia Cruz | CU, US | f | Celia & Johnny (1974); Tremendo caché (1975)
 Fania All-Stars | US | fx | Live at the Cheetah, Vol. 1 (1972, live); Live at Yankee Stadium (1975, live)
 Eddie Palmieri | US | | Azúcar pa' ti (1965); Vámonos pa'l monte (1971); The Sun of Latin Music (1974)
 Ray Barretto | US | | Acid (1968); Indestructible (1973)
@@ -96,7 +96,7 @@ Africando | SN | | Trovador (1993) [groupe] > Orchestra Baobab, Fania All Stars
 ## Bachata & merengue | bachata-merengue | 1989-2011 | Les musiques de la République dominicaine : guitare requinto et romances de la bachata, accordéon et tambora du merengue.
 @Juan Luis Guerra : Bachata Rosa
 Elvis Crespo | US | m | Suavemente (1998)
-Aventura | US | m | We Broke the Rules (2002); God's Project (2005)
+Aventura | US, DO | m | We Broke the Rules (2002); God's Project (2005)
 Prince Royce | US | | Prince Royce (2010)
 Romeo Santos | US | | Formula, Vol. 1 (2011)
 Olga Tañón | PR | f | Mujer de fuego (1993)
@@ -144,7 +144,7 @@ Silvio Rodríguez | CU | | Días y flores (1975); Al final de este viaje... (197
 Pablo Milanés | CU | | Canta a Nicolás Guillén (1975)
 Inti-Illimani | CL | m | Canto de pueblos andinos (1973)
 Chavela Vargas | MX | f | Noche bohemia (1961); Piensa en mí (1991)
-Lhasa de Sela | CA, MX | f | La Llorona (1997); The Living Road (2003)
+Lhasa de Sela | CA, MX, US | f | La Llorona (1997); The Living Road (2003)
 Natalia Lafourcade | MX | f | Hasta la raíz (2015); Musas (2017); De todas las flores (2022)
 Susana Baca | PE | f | Eco de sombras (2000); Lamento negro (2001)
 Facundo Cabral | AR | | Este es un concierto (1984, live)
@@ -399,7 +399,7 @@ Estrella Morente | ES | f | Mi cante y un poema (2001)
 Niña Pastori | ES | f | Entre dos puertos (1996)
 Ketama | ES | m | Ketama (1985)
 La Niña de los Peines | ES | f | Pastora Pavón (1996, compil)
-Buika | ES | f | Niña de fuego (2008)
+Buika | ES, GQ | f | Niña de fuego (2008)
 Silvia Pérez Cruz | ES | f | 11 de novembre (2012); Granada (2014)
 Rodrigo y Gabriela | MX | fx | Rodrigo y Gabriela (2006); 11:11 (2009); Area 52 (2012) [groupe] > Paco de Lucía
 Veneno | ES | m | Veneno (1977) [groupe]

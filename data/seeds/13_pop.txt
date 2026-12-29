@@ -21,7 +21,7 @@ Basil Kirchin | GB | | Worlds Within Worlds (1971)
 Combustible Edison | US | fx | I, Swinger (1994)
 
 ## Comédie musicale & cabaret | musicals-cabaret | 1928-2015 | De Brecht et Weill à Broadway et au West End : les chansons écrites pour la scène.
-Kurt Weill | DE | m | Die Dreigroschenoper (1928)
+Kurt Weill | DE, US | m | Die Dreigroschenoper (1928)
 Richard Rodgers & Oscar Hammerstein II | US | m | Oklahoma! (1943, BO); The Sound of Music (1959, BO)
 Leonard Bernstein | US | | West Side Story (1957, BO)
 Stephen Sondheim | US | | Company (1970, BO); Sweeney Todd (1979, BO)

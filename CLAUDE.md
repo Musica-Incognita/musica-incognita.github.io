@@ -90,7 +90,7 @@ where the artists come from, supporting files, procedures). Rules not to forget:
 - Never a single: “album” means studio album, live album, EP, compilation or soundtrack. An artist known for a
   single gets the album or EP that contains it, otherwise a compilation by the artist; check the type on MusicBrainz
   (or Discogs) before adding a title.
-- Several countries (`GB, LK` in the seeds, both sites; since 4.2.0): the main one first, that of the scene of their career; the others only for a proven
+- Several countries (`GB, LK` in the seeds, both sites; since 4.2.0): the main one first, the one they are first associated with, usually that of their scene; the others only for a proven
   origin or double culture, confirmed by an independent source, never imported from Wikidata as it is; a band: where it was formed and made its career, a single foreign member is not enough (rules: `docs/data.md`). In the code and the API, always a list, `countries`, shown
   in full with `originF()` or `flagsOf()`; only the most represented countries of a subgenre or a repertoire are counted on `countries[0]`.
 - Broad rather than deep (the user's aim): as many subgenres and countries as possible, 10 to 15 artists in each; 20 to 25

@@ -171,7 +171,7 @@ Will Smith | US | m | Big Willie Style (1997); Willennium (1999)
 Puff Daddy & the Family | US | fx | No Way Out (1997)
 Nelly | US | | Country Grammar (2000)
 The Black Eyed Peas | US | fx | Elephunk (2003)
-Wyclef Jean | US | m | The Carnival (1997); The Ecleftic: 2 Sides II a Book (2000)
+Wyclef Jean | US, HT | m | The Carnival (1997); The Ecleftic: 2 Sides II a Book (2000)
 Lisa Lopes | US | f | Supernova (2001)
 Macklemore & Ryan Lewis | US | m | The Heist (2012)
 
@@ -425,7 +425,7 @@ Die Antwoord | ZA | fx | $O$ (2009); Ten$Ion (2012); Donker Mag (2014)
 Little Big | RU | fx | Funeral Rave (2015); With Russia from Love (2014); Antipositive, Part 1 (2018) > Die Antwoord
 DAM | PS | fx | Dedication (2006)
 Rich Brian | ID | | Amen (2018); The Sailor (2019)
-K'naan | SO | m | The Dusty Foot Philosopher (2005); Troubadour (2009)
+K'naan | SO, CA | m | The Dusty Foot Philosopher (2005); Troubadour (2009)
 Akkezdet Phiai | HU | m | Akkezdet (2004)
 
 ## Rap français années 90 | 90s-french-rap | 1990-2000 | Marseille et la banlieue parisienne : samples soul et jazz, textes engagés.

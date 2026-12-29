@@ -115,7 +115,7 @@ LTJ Bukem
 Fields of an artist line:
 
 - **country**: two-letter ISO code (`GB`, `FR`, `JP`…), or several separated by commas (`GB, LK`), the main one first.
-  - Main country: that of the scene where the artist made their career. It always comes first.
+  - Main country: the one the artist is first associated with, usually that of their scene (Handel: Germany, despite his career in London). It always comes first.
   - Other countries: a proven origin or double culture that matters in their life or their music (M.I.A., Manu Chao),
     confirmed by an independent source. Wikidata only suggests candidates: it mixes origin, late naturalisation and honorary passports.
   - Left out: a mere place of residence, a late or tax-related naturalisation, a country that no longer exists.

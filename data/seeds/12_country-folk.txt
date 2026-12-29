@@ -253,7 +253,7 @@ Roy Harper | GB | | * solo
 The Chieftains | IE | m | The Chieftains 4 (1973); The Long Black Veil (1995)
 Planxty | IE | m | Planxty (1973); The Well Below the Valley (1973)
 The Dubliners | IE | m | The Dubliners (1964)
-The Pogues | GB | fx | Rum Sodomy & the Lash (1985); If I Should Fall from Grace with God (1988)
+The Pogues | GB, IE | fx | Rum Sodomy & the Lash (1985); If I Should Fall from Grace with God (1988)
 Sharon Corr | IE | f | Dream of You (2010); The Same Sun (2013)
 Altan | IE | fx | Harvest Storm (1992); Island Angel (1993)
 Mary Black | IE | f | No Frontiers (1989)
@@ -273,7 +273,7 @@ Wolfstone | GB | m | Year of the Dog (1994)
 ## Folk rock | folk-rock | 1965-1972 | Le folk passé à l'électricité : guitares Rickenbacker, harmonies, textes.
 The Byrds | US | m | Mr. Tambourine Man (1965); The Notorious Byrd Brothers (1968); Sweetheart of the Rodeo (1968)
 Simon & Garfunkel | US | m | Bridge over Troubled Water (1970); Bookends (1968); Parsley, Sage, Rosemary and Thyme (1966)
-Buffalo Springfield | US | m | Buffalo Springfield Again (1967); Buffalo Springfield (1966)
+Buffalo Springfield | US, CA | m | Buffalo Springfield Again (1967); Buffalo Springfield (1966)
 Crosby, Stills, Nash & Young | US | m | Déjà Vu (1970); Crosby, Stills & Nash (1969) > The Byrds, Buffalo Springfield, The Hollies
 Fairport Convention | GB | fx | Liege & Lief (1969); Unhalfbricking (1969); What We Did on Our Holidays (1969)
 The Turtles | US | m | Happy Together (1967)

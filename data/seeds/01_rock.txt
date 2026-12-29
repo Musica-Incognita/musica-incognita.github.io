@@ -48,7 +48,7 @@ The Kingsmen | US | m | The Kingsmen in Person (1963, live)
 The Shaggs | US | f | * groupe
 
 ## Rock psychédélique | psychedelic-rock | 1966-1970 | Sons saturés, effets, longues improvisations, contre-culture.
-The Jimi Hendrix Experience | US | m | Electric Ladyland (1968); Are You Experienced (1967); Axis: Bold as Love (1967)
+The Jimi Hendrix Experience | US, GB | m | Electric Ladyland (1968); Are You Experienced (1967); Axis: Bold as Love (1967)
 The Doors | US | m | The Doors (1967); L.A. Woman (1971); Strange Days (1967)
 Jefferson Airplane | US | fx | Surrealistic Pillow (1967); Volunteers (1969); After Bathing at Baxter's (1967)
 Pink Floyd | GB | m | The Dark Side of the Moon (1973); Wish You Were Here (1975); The Piper at the Gates of Dawn (1967)
@@ -139,7 +139,7 @@ Bruce Springsteen | US | | Born to Run (1975); Born in the U.S.A. (1984); Nebras
 Creedence Clearwater Revival | US | m | Green River (1969); Willy and the Poor Boys (1969); Cosmo's Factory (1970)
 Tom Petty and the Heartbreakers | US | m | Damn the Torpedoes (1979); Full Moon Fever (1989); Wildflowers (1994)
 Eagles | US | m | Hotel California (1976); Eagles (1972); Desperado (1973)
-Neil Young | CA | | After the Gold Rush (1970); Harvest (1972); Rust Never Sleeps (1979)
+Neil Young | CA, US | | After the Gold Rush (1970); Harvest (1972); Rust Never Sleeps (1979)
 The Band | CA | m | The Band (1969); Music from Big Pink (1968); The Last Waltz (1978, live)
 Stevie Nicks | US | f | Bella Donna (1981); The Wild Heart (1983)
 Pat Benatar | US | f | In the Heat of the Night (1979); Crimes of Passion (1980)

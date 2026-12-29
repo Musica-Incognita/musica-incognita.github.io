@@ -144,8 +144,8 @@ def write_site(is_classical, db, packs, pages, version):
 
 
 def parse_countries(cell, warn):
-    """Country cell of the seeds, as a list: “GB” or, for an artist of several countries, “GB, LK”, the main one first (that of the
-    scene where they made their career)."""
+    """Country cell of the seeds, as a list: “GB” or, for an artist of several countries, “GB, LK”, the main one first (the one
+    they are first associated with, usually that of their scene)."""
     codes = [c.strip().upper() for c in cell.split(",")]
     kept = [c for c in dict.fromkeys(codes) if re.fullmatch(r"[A-Z]{2}", c)]
     if kept != codes:

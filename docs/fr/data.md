@@ -114,7 +114,7 @@ LTJ Bukem
 Champs d'une ligne d'artiste :
 
 - **pays** : code ISO à deux lettres (`GB`, `FR`, `JP`…), ou plusieurs séparés par des virgules (`GB, LK`), le principal en premier.
-  - Pays principal : celui de la scène où l'artiste a fait carrière. Il vient toujours en premier.
+  - Pays principal : celui auquel on associe d'abord l'artiste, en général celui de sa scène (Haendel : l'Allemagne, malgré sa carrière à Londres). Il vient toujours en premier.
   - Autres pays : une origine ou une double culture avérée, qui compte dans sa vie ou sa musique (M.I.A., Manu Chao),
     confirmée par une source indépendante. Wikidata ne fait que suggérer des candidats : il mélange origine, naturalisation tardive et passeport honorifique.
   - Exclus : un simple lieu de résidence, une naturalisation tardive ou fiscale, un pays disparu.
