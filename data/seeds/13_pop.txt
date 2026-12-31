@@ -242,7 +242,7 @@ Paul Winter | US | | Icarus (1972); Common Ground (1978); Celtic Solstice (1999)
 Peter Kater | US | | Dancing on Water (2016); Wings (2018)
 White Sun | US | fx | White Sun II (2016); Mystic Mirror (2022)
 Carla Patullo | US | f | So She Howls (2023)
-Iasos | US | | * solo
+Iasos | US, GR | | * solo
 Benedictine Monks of Santo Domingo de Silos | ES | m | Chant (1994)
 
 ## Pop 90s | 90s-pop | 1990-1999 | Grandes voix, reines de la pop, girl groups et boys bands : la pop de la décennie du CD.
@@ -265,7 +265,7 @@ Savage Garden | AU | m | Savage Garden (1997); Affirmation (1999)
 @Hanson
 
 ## Eurodance | eurodance | 1990-1999 | Kicks 4/4, refrains chantés par des voix féminines, couplets rappés : les tubes européens des années 90.
-2 Unlimited | NL | fx | Get Ready! (1992); No Limits! (1993)
+2 Unlimited | NL, BE | fx | Get Ready! (1992); No Limits! (1993)
 Haddaway | DE, TT | | The Album (1993)
 Dr. Alban | SE, NG | | One Love (1992)
 Corona | IT | f | The Rhythm of the Night (1995)
@@ -293,7 +293,7 @@ Tom Waits | US | | Rain Dogs (1985); Swordfishtrombones (1983); Mule Variations 
 Tracy Chapman | US | f | Tracy Chapman (1988); Crossroads (1989); New Beginning (1995)
 Suzanne Vega | US | f | Solitude Standing (1987); Suzanne Vega (1985)
 Sting | GB | m | The Dream of the Blue Turtles (1985); ...Nothing Like the Sun (1987); Ten Summoner's Tales (1993)
-Neneh Cherry | SE | f | Raw Like Sushi (1989); Blank Project (2014)
+Neneh Cherry | SE, GB | f | Raw Like Sushi (1989); Blank Project (2014)
 Steve Winwood | GB | | Arc of a Diver (1980); Back in the High Life (1986); Roll with It (1988)
 Tracy Thorn | GB | f | A Distant Shore (1982); Record (2018)
 Indigo Girls | US | f | Indigo Girls (1989); Rites of Passage (1992)
@@ -377,7 +377,7 @@ Helado Negro | US, EC | | * solo
 Metronomy | GB | fx | * groupe
 Sleigh Bells | US | fx | * groupe
 The Avalanches | AU | m | * groupe
-The Books | US | m | * groupe
+The Books | US, NL | m | * groupe
 The Fiery Furnaces | US | fx | * groupe
 The Go! Team | GB | fx | * groupe
 The Notwist | DE | m | * groupe
@@ -476,7 +476,7 @@ Sam Smith | GB | nb | In the Lonely Hour (2014); The Thrill of It All (2017); Gl
 One Direction | GB | m | * groupe
 The 1975 | GB | m | * groupe
 Miley Cyrus | US | f | * solo
-Troye Sivan | AU | | Bloom (2018); Something to Give Each Other (2023)
+Troye Sivan | AU, ZA | | Bloom (2018); Something to Give Each Other (2023)
 Kesha | US | f | Animal (2010); Rainbow (2017)
 Sky Ferreira | US | f | * solo
 Marina | GB, GR | f | * solo
@@ -514,7 +514,7 @@ Arca | VE | nb | Arca (2017); Kick I (2020); Xen (2014)
 Hannah Diamond | GB | f | Reflections (2019)
 Dorian Electra | US | nb | Flamboyant (2019); My Agenda (2020)
 Danny L Harle | GB | | Harlecore (2021)
-Ecco2k | SE | | E (2019)
+Ecco2k | SE, GB | | E (2019)
 Black Dresses | CA | f | Wasteisolation (2018); Peaceful as Hell (2020)
 
 ## Pop latine | latin-pop | 1975-2025 | Les superstars de la pop hispanophone, des ballades aux tubes planétaires.
@@ -535,7 +535,7 @@ Alejandro Sanz | ES | | Más (1997); El Alma al Aire (2000)
 Rocío Jurado | ES | f | Paloma brava (1985)
 C. Tangana | ES | | * solo
 Jenni Rivera | US, MX | f | * solo
-José Feliciano | PR | m | Feliciano! (1968); Me Enamoré (1982)
+José Feliciano | PR, US | m | Feliciano! (1968); Me Enamoré (1982)
 Jon Secada | US, CU | m | Jon Secada (1992); Amor (1995)
 Juan Luis Guerra | DO | m | Ojalá Que Llueva Café (1989); Bachata Rosa (1990); La Llave de Mi Corazón (2007)
 Ricardo Arjona | GT | | Si el Norte Fuera el Sur (1996); Adentro (2005)

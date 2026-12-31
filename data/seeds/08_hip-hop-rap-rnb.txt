@@ -246,7 +246,7 @@ Digital Underground | US | m | * groupe
 Freestyle Fellowship | US | m | * groupe
 Handsome Boy Modeling School | US | m | * groupe
 Little Brother | US | m | * groupe
-Lyrics Born | US | | * solo
+Lyrics Born | US, JP | | * solo
 N.E.R.D. | US | m | * groupe
 Roc Marciano | US | | * solo
 Slum Village | US | m | * groupe
@@ -596,7 +596,7 @@ Alcolirykoz | CO | m | Servicios ambulatorioz (2017)
 King Giddra | JP | m | Sora kara no Chikara (1995)
 Scha Dara Parr | JP | m | 5th Wheel 2 the Coach (1995)
 Drunken Tiger | KR, US | m | Year of the Tiger (1999)
-Shing02 | JP | | 400 (2002)
+Shing02 | JP, US | | 400 (2002)
 Epik High | KR | m | Map of the Human Soul (2003); Shoebox (2014)
 Dynamic Duo | KR | m | Taxi Driver (2004)
 Beenzino | KR | | 24:26 (2012, EP)

@@ -5,6 +5,10 @@
 Évolutions de Musica Incognita, version par version. Le numéro x.y vient du dernier tag git `vX.Y.0` ; le troisième
 chiffre compte les commits publiés depuis ce tag (voir les paramètres du site).
 
+## 4.2.x (publiée en continu depuis le 2026-12-31)
+
+- Un second pays pour 38 artistes et 4 compositeurs oubliés par la vérification de la 4.2.0 (Rezz : Canada et Ukraine ; Neneh Cherry : Suède et Royaume-Uni ; 2 Unlimited : Pays-Bas et Belgique ; Beethoven : Allemagne et Autriche).
+
 ## 4.2.0 (2026-12-29)
 
 - Les deux sites : un artiste, un compositeur ou une compositrice peut avoir plusieurs pays (M.I.A. : Royaume-Uni et Sri Lanka ; Haendel : Allemagne et Royaume-Uni). Ils sont tous affichés, le principal en premier, sur sa page comme dans les résultats et les listes, et le filtre par pays et la carte le trouvent dans chacun. 290 artistes et 23 compositeurs en ont plusieurs, après une vérification de toute la base (Stromae : Belgique et Rwanda ; The Pretenders : Royaume-Uni et États-Unis). Le pays principal d'une vingtaine d'autres est corrigé.

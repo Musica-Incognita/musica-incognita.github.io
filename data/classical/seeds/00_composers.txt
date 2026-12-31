@@ -94,7 +94,7 @@ Charles Avison | GB | m | 1709 | 1770
 Giovanni Battista Pergolesi | IT | m | 1710 | 1736 | Pergolèse
 Jean-Jacques Rousseau | CH, FR | m | 1712 | 1778
 Carl Philipp Emanuel Bach | DE | m | 1714 | 1788 | CPE Bach
-Christoph Willibald Gluck | DE | m | 1714 | 1787
+Christoph Willibald Gluck | DE, AT | m | 1714 | 1787
 Carl Friedrich Abel | DE | m | 1723 | 1787
 Antonio Soler | ES | m | 1729 | 1783 | Padre Soler
 Joseph Haydn | AT | m | 1732 | 1809
@@ -114,10 +114,10 @@ Luigi Cherubini | IT, FR | m | 1760 | 1842
 Jan Ladislav Dussek | CZ | m | 1760 | 1812 | Dusík
 Étienne-Nicolas Méhul | FR | m | 1763 | 1817
 Hélène de Montgeroult | FR | f | 1764 | 1836
-Ludwig van Beethoven | DE | m | 1770 | 1827
+Ludwig van Beethoven | DE, AT | m | 1770 | 1827
 Johann Nepomuk Hummel | AT | m | 1778 | 1837
 Niccolò Paganini | IT | m | 1782 | 1840
-John Field | IE | m | 1782 | 1837
+John Field | IE, RU | m | 1782 | 1837
 Maria Szymanowska | PL | f | 1789 | 1831
 Gioachino Rossini | IT | m | 1792 | 1868
 Franz Berwald | SE | m | 1796 | 1868
@@ -146,7 +146,7 @@ César Franck | BE, FR | m | 1822 | 1890
 Édouard Lalo | FR | m | 1823 | 1892
 Anton Bruckner | AT | m | 1824 | 1896
 Bedřich Smetana | CZ | m | 1824 | 1884
-Johannes Brahms | DE | m | 1833 | 1897
+Johannes Brahms | DE, AT | m | 1833 | 1897
 Alexander Borodin | RU | m | 1833 | 1887 | Borodine
 Amilcare Ponchielli | IT | m | 1834 | 1886
 Camille Saint-Saëns | FR | m | 1835 | 1921

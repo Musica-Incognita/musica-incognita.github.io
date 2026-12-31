@@ -77,11 +77,11 @@ Victor Démé | BF | | Victor Démé (2008)
 Youssou N'Dour | SN | | Immigrés (1984); The Lion (1989); Egypt (2004)
 Orchestra Baobab | SN | m | Pirates Choice (1982); Specialist in All Styles (2002)
 Baaba Maal | SN | | Djam Leelii (1989); Firin' in Fouta (1994)
-Ismaël Lô | SN | | Iso (1994)
+Ismaël Lô | SN, NE | | Iso (1994)
 Star Band de Dakar | SN | m | Psicodelia Afro-Cubana de Senegal (2003, compil)
 Coumba Gawlo | SN | f | Yo Malé (1998)
 Aby Ngana Diop | SN | f | Liital (1994)
-Cheikh Lô | SN | | Ne La Thiass (1996)
+Cheikh Lô | SN, BF | | Ne La Thiass (1996)
 
 ## Blues touareg & désert | tuareg-desert-blues | 1990-2025 | Guitares hypnotiques du Sahara : le « assouf » des Kel Tamasheq.
 @Ali Farka Touré
@@ -165,7 +165,7 @@ Bhundu Boys | ZW | m | Shabini (1986)
 Stella Chiweshe | ZW | f | Ambuya? (1987)
 Thomas Mapfumo | ZW | m | Corruption (1989)
 The Four Brothers | ZW | m | Makoroto (1988, compil) > Thomas Mapfumo
-Chiwoniso | ZW | f | Rebel Woman (2008); Ancient Voices (1998) > Stella Chiweshe
+Chiwoniso | ZW, US | f | Rebel Woman (2008); Ancient Voices (1998) > Stella Chiweshe
 
 ## Musiques sud-africaines (mbaqanga, jazz, pop) | south-african-music | 1955-1995 | Township jazz, mbaqanga et voix légendaires.
 Miriam Makeba | ZA | f | Pata Pata (1967); The Voice of Africa (1964); Miriam Makeba (1960)
