@@ -668,7 +668,7 @@ class Interface(PageTest):
         p.wait_for_function("document.getElementById('dyn').textContent !== ''")
         self.assertEqual(heights(), beatles)
 
-    def test_band_or_members_as_subtitle(self):
+    def test_subtitle_links_to_the_band_or_the_members(self):
         # solo artist: link to their band; band: all its members who have a page; otherwise empty row
         p = self.page
         band = lambda: p.locator("#main .ph").evaluate("e => e.getBoundingClientRect().height")
