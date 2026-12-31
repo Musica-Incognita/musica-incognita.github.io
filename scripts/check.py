@@ -6,6 +6,7 @@ any release; minimal (--fast), for small local commits made one after another.
     python3 scripts/check.py --fast --tests mobile map  # minimal, plus chosen tests (file test_<name>.py or part of a test's name)
     python3 scripts/check.py --ref a1b2c3 # comparison with another commit
     python3 scripts/check.py --static     # static checks and files only (without Chromium or Pillow)
+    python3 scripts/check.py --interface  # interface tests only, on the site already built (GitHub Actions)
 
 1. Static checks (src/): unused tokens of the design system, undeclared CSS variables, values hard-coded
    outside the :root block (with or without a unit, apart from the accepted structural values, see
@@ -17,12 +18,14 @@ any release; minimal (--fast), for small local commits made one after another.
    Interface tests (tests/browser/, Playwright), in parallel: clicks, keyboard, history, filters, search, mobile.
 4. Comparison with a reference commit (built in a temporary git worktree, served in the same way): DOM of
    several pages (scripts and technical attributes removed) and screenshots (desktop, mobile, light, dark)
-   compared pixel by pixel. A difference is not necessarily a mistake: it must correspond to the intended change.
+   compared pixel by pixel; skipped when everything is committed (HEAD is then the current site). A difference is not necessarily a mistake: it must correspond to the intended change.
 
 The current site is rebuilt beforehand (scripts/build.py). Exit code 1 if a static or file
 check fails; the differences in rendering are only displayed."""
 import argparse
 import ast
+import asyncio
+import io
 import json
 import os
 from collections import Counter
@@ -214,15 +217,12 @@ def interface_ids():
     return out
 
 
-def interface_tests(fast=False, extra=()):
+def interface_tests(fast=False, extra=(), details=False):
     """Interface tests (tests/browser/, Playwright): the site served as GitHub Pages does, driven with the keyboard and the
     mouse (navigation, history, filters, search, language, theme, mobile drawer). Also run by GitHub Actions
-    before each publication."""
-    try:
-        import playwright  # noqa: F401
-    except ImportError:
-        print("== Interface tests (tests/browser/)\n  Playwright missing: pip install --user -r tests/browser/requirements.txt,"
-              " then python3 -m playwright install --only-shell chromium")
+    before each publication (--interface: details=True, whole report of the batches that fail)."""
+    print(f"== Interface tests of both sites (Playwright, {JOBS} at a time)", flush=True)
+    if not has_playwright():
         return False
     ids = interface_ids()
     for x in extra:
@@ -230,7 +230,6 @@ def interface_tests(fast=False, extra=()):
             sys.exit(f"--tests {x}: no test with this name in tests/browser/")
     if fast:
         ids = [i for i in ids if i.startswith(tuple(FAST_TESTS)) or any(i.startswith(f"test_{x}.") or x in i for x in extra)]
-    print(f"== Interface tests of both sites (Playwright, {JOBS} at a time)")
     # batches of a few tests, each in its own process (with its server and its browser); the longest alone and first
     long, rest = ([i for i in ids if ("contrast." in i) == x] for x in (True, False))
     batches = [[i] for i in long] + [rest[k:k + 5] for k in range(0, len(rest), 5)]
@@ -242,6 +241,9 @@ def interface_tests(fast=False, extra=()):
     ok = ran == len(ids) and not any(r.returncode for r in res)
     print(f"  {ran} tests out of {len(ids)}; {'OK' if ok else 'FAILED'}")
     for r in res:
+        if r.returncode and details:
+            print(r.stderr)
+            continue
         for l in r.stderr.splitlines():
             if r.returncode and l.startswith(("FAIL:", "ERROR:", "AssertionError", "playwright._impl")):
                 print("  " + l[:400])
@@ -371,27 +373,71 @@ def strip_dom(html):
     return re.sub(r">\s+<", "><", html)
 
 
-def dom(base, route):
-    out = chrome.run("--virtual-time-budget=5000", "--dump-dom", base + route, capture_output=True, text=True)
-    return strip_dom(out.stdout)
+def has_playwright():
+    try:
+        import playwright  # noqa: F401
+        return True
+    except ImportError:
+        print("  Playwright missing: pip install --user --break-system-packages -r tests/browser/requirements.txt,"
+              " then python3 -m playwright install --only-shell chromium")
+        return False
+
+
+def open_pages(visits):
+    """Opens addresses in a single Chromium (Playwright), JOBS at a time, each in its own context (empty storage).
+    visits: [(address, "width,height", flags)], flags as in SHOTS, or None for no screenshot; result, in the same order:
+    [(html, JavaScript errors, screenshot in PNG or None)]. The clock of the page is moved forward by five seconds, so that
+    what the page does later on (timers) is seen too."""
+    from playwright.async_api import Error, async_playwright
+
+    async def visit(browser, url, size, flags):
+        w, h = map(int, size.split(","))
+        ctx = await browser.new_context(viewport={"width": w, "height": h}, color_scheme="dark" if "dark" in (flags or "") else "light")
+        try:
+            page, errors, png = await ctx.new_page(), [], None
+            page.on("pageerror", lambda e: errors.append(f"Uncaught {e}"))
+            await page.clock.install()
+            try:
+                await page.goto(url)
+                await page.wait_for_selector("#main > *", state="attached", timeout=15000)
+                await page.clock.run_for(5000)
+                await page.evaluate("document.fonts.ready.then(() => 1)")
+                if flags is not None:
+                    png = await page.screenshot(animations="disabled")
+            except Error as e:
+                errors.append(str(e).splitlines()[0])
+            return await page.content(), errors, png
+        finally:
+            await ctx.close()
+
+    async def main():
+        out, todo = [None] * len(visits), iter(enumerate(visits))
+
+        async def worker(browser):
+            for k, v in todo:
+                out[k] = await visit(browser, *v)
+        async with async_playwright() as pw:
+            # without this flag, a tile repainted in part (fonts arriving) varies by one shade from one run to the next
+            browser = await pw.chromium.launch(args=["--disable-partial-raster"])
+            await asyncio.gather(*(worker(browser) for _ in range(JOBS)))
+            await browser.close()
+        return out
+    return asyncio.run(main())
 
 
 def js_errors(base, routes):
-    """JavaScript errors (“Uncaught” console) and empty or injected page, on all the reference routes and the
+    """JavaScript errors and empty or injected page, on all the reference routes and the
     risky addresses; internal links still written as #/… (fixLinks() writes them as real paths)."""
     print("== JavaScript errors and risky addresses")
+    if not has_playwright():
+        return False
     bad = 0
-    load = lambda r: chrome.run("--enable-logging=stderr", "--v=0", "--virtual-time-budget=5000", "--dump-dom", base + r,
-                                capture_output=True, text=True)
-    with ThreadPoolExecutor(JOBS) as pool:
-        outs = list(pool.map(load, routes))
-    for r, out in zip(routes, outs):
-        errs = [m.group(1) for m in re.finditer(r'CONSOLE[^\]]*\] "(Uncaught[^"]*)"', out.stderr)]
-        if FOOTER not in out.stdout:  # footer, written by app.js on each page of both sites
+    for r, (html, errs, _) in zip(routes, open_pages([(base + r, "1400,1000", None) for r in routes])):
+        if FOOTER not in html:  # footer, written by app.js on each page of both sites
             errs.append("empty page")
-        if "onerror=" in out.stdout or "<title>XSS" in out.stdout:
+        if "onerror=" in html or "<title>XSS" in html:
             errs.append("value from the URL injected into the page")
-        if 'href="#/' in out.stdout:
+        if 'href="#/' in html:
             errs.append("internal links written as #/…")
         if errs:
             bad += 1
@@ -400,17 +446,14 @@ def js_errors(base, routes):
     return not bad
 
 
-def shot(base, size, flags, route, png):
-    chrome.run("--virtual-time-budget=6000", f"--window-size={size}", *flags.split(), f"--screenshot={png}", base + route,
-               capture_output=True)
-
-
 def diff_shots(a, b):
     """Difference between two screenshots, to the pixel: Chromium's screenshots are reproducible (no pixel varies
     from one run to the next), so any difference comes from a change. A variation in shade counts as much as a
     shift; the colours replaced most often are given (old → new)."""
+    if not a or not b:
+        return "page not shown: no screenshot"
     from PIL import Image, ImageChops
-    ia, ib = Image.open(a).convert("RGB"), Image.open(b).convert("RGB")
+    ia, ib = (Image.open(io.BytesIO(x)).convert("RGB") for x in (a, b))
     if ia.size != ib.size:
         return f"different sizes {ia.size} / {ib.size}"
     bb = ImageChops.difference(ia, ib).getbbox()
@@ -423,6 +466,12 @@ def diff_shots(a, b):
 
 
 def compare(ref):
+    git = lambda *a: subprocess.run(["git", *a], cwd=ROOT, capture_output=True, text=True, check=True).stdout.strip()
+    if git("rev-parse", ref + "^{commit}") == git("rev-parse", "HEAD") and not git("status", "--porcelain"):
+        print("== Comparison with HEAD: skipped, everything is committed, the site would be compared with itself (--ref <commit> for another one)")
+        return
+    if not has_playwright():
+        return
     with tempfile.TemporaryDirectory() as tmp:
         wt = Path(tmp) / "ref"
         subprocess.run(["git", "worktree", "add", "-q", "--detach", str(wt), ref], cwd=ROOT, check=True)
@@ -430,33 +479,24 @@ def compare(ref):
             subprocess.run([sys.executable, "scripts/build.py"], cwd=wt, check=True, capture_output=True)
             both = (site_dir(wt) / "classical").exists()  # missing from the commits before version 4
             with served(site_dir(wt)) as old, served(site_dir(ROOT)) as new:
-                compare_sites(ref, old, new, tmp, DOM_ROUTES + CLASSICAL_ROUTES * both, SHOTS + CLASSICAL_SHOTS * both)
+                compare_sites(ref, old, new, DOM_ROUTES + CLASSICAL_ROUTES * both, SHOTS + CLASSICAL_SHOTS * both)
         finally:
             subprocess.run(["git", "worktree", "remove", "--force", str(wt)], cwd=ROOT)
 
 
-def compare_sites(ref, old, new, tmp, routes, shots):
+def compare_sites(ref, old, new, routes, shots):
     """old, new: addresses of the sites served (reference and current site); routes, shots: pages and screenshots compared."""
+    pages = [(r, "1400,1000", None) for r in routes] + [(r, size, flags) for size, flags, r in shots]
+    res = open_pages([(base + r, size, flags) for r, size, flags in pages for base in (old, new)])
+    pairs = list(zip(res[::2], res[1::2]))
     print(f"== DOM compared with {ref}")
-    same = 0
-    with ThreadPoolExecutor(JOBS) as pool:
-        doms = list(pool.map(lambda r: (dom(old, r), dom(new, r)), routes))
-    for r, (a, b) in zip(routes, doms):
-        if a == b:
-            same += 1
-        else:
-            print(f"  different: {r}")
-    print(f"  identical: {same} / {len(routes)}")
+    diff = [r for r, (a, b) in zip(routes, pairs) if strip_dom(a[0]) != strip_dom(b[0])]
+    for r in diff:
+        print(f"  different: {r}")
+    print(f"  identical: {len(routes) - len(diff)} / {len(routes)}")
     print(f"== Screenshots compared with {ref}")
-
-    def both(k):
-        size, flags, route = shots[k]
-        a, b = Path(tmp) / f"a{k}.png", Path(tmp) / f"b{k}.png"
-        shot(old, size, flags, route, a)
-        shot(new, size, flags, route, b)
-        return f"  {size:9} {flags or 'light':17} {route:66} {diff_shots(a, b)}"
-    with ThreadPoolExecutor(JOBS) as pool:
-        print("\n".join(pool.map(both, range(len(shots)))))
+    for (size, flags, route), (a, b) in zip(shots, pairs[len(routes):]):
+        print(f"  {size:9} {flags or 'light':17} {route:66} {diff_shots(a[2], b[2])}")
 
 
 def main():
@@ -465,12 +505,17 @@ def main():
     ap.add_argument("--fast", action="store_true", help="minimal check, for a small local commit (never before a push)")
     ap.add_argument("--tests", nargs="+", default=[], metavar="NAME", help="with --fast: extra interface tests (file test_<name>.py or part of the name)")
     ap.add_argument("--static", action="store_true", help="static checks and files only")
+    ap.add_argument("--interface", action="store_true", help="interface tests only, on the site already built (GitHub Actions)")
     ap.add_argument("--no-build", action="store_true", help="do not rebuild the site (already built, e.g. in CI)")
     args = ap.parse_args()
     if args.tests and not args.fast:
         ap.error("--tests goes with --fast (the complete mode already runs every test)")
     if args.fast and args.static:
         ap.error("--fast or --static, not both")
+    if args.interface:
+        if args.fast or args.static:
+            ap.error("--interface goes alone")
+        sys.exit(0 if interface_tests(details=True) else 1)
     if not args.no_build:
         b = subprocess.run([sys.executable, "scripts/build.py"], cwd=ROOT, capture_output=True, text=True)
         if b.returncode:

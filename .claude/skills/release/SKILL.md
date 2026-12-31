@@ -74,7 +74,7 @@ in `docs/design-system/README.md` (and its version in `docs/fr/`); those of the 
 ## 5. Checks
 
 ```sh
-python3 scripts/check.py; echo "code $?"   # complete check, never --fast; about 4 minutes
+python3 scripts/check.py; echo "code $?"   # complete check, never --fast; about 7 minutes
 ```
 
 Continue only if the exit code is **0** (the absence of “FAIL” is not enough). Also read

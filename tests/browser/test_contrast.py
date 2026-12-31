@@ -67,15 +67,26 @@ class Contrast(PageTest):
                 self.assertEqual([x for x in r["levels"] if x[1] > 1.06], [], "level with a lightness other than the grey of the same rank")
                 self.assertEqual([x for x in r["texts"] if x[1] < 4.5], [], "unreadable text")
 
-    def test_elements_two_levels_above_the_background(self):
-        # buttons, pills, labels, segmented controls, counters, keys and code: never tone on tone with their background
+    def test_elements_and_text(self):
+        # one visit of each page (opening it is what takes time), two measures
         for where in self.pages():
-            with self.subTest(page=where):
+            # buttons, pills, labels, segmented controls, counters, keys and code: never tone on tone with their background
+            with self.subTest(page=where, measure="elements two levels above the background"):
                 self.assertEqual(self.measure("""
                   const els = [...document.querySelectorAll('.btn:not(.quiet), .pill, .tag, .ls a, .ls button, ul.inl li, .ms .sel > span, .lsw, .fold-n:not(:empty), kbd, code, .filt')];
                   // narrow strip of the ranking pages: neighbouring hundreds as quiet buttons, like .quiet
                   const quiet = e => innerWidth <= 1000 && e.matches('.pg-strip .btn:not(.solid)');
                   return els.filter(e => visible(e) && !quiet(e) && !e.closest('.portal, pre')).filter(e => !standsOut(e, e.parentElement)).map(label).slice(0, 8);"""), [])
+            # all the text shown: at least 4.5 against its background, 3 if it is large (24 px, or 18.66 px in bold)
+            with self.subTest(page=where, measure="readable text"):
+                self.assertEqual(self.measure("""
+                  const r = new Map(), w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
+                  while (w.nextNode()) { const e = w.currentNode.parentElement;
+                    if (!w.currentNode.data.trim() || e.closest('script, style, svg, .flag, .foot-nav span, [disabled], .offscreen') || !visible(e)) continue;
+                    let o = 1; for (let p = e; p; p = p.parentElement) o *= getComputedStyle(p).opacity;
+                    const s = getComputedStyle(e), f = backdrop(e), c = rgba(s.color), t = parseFloat(s.fontSize), k = ratio(over([c[0], c[1], c[2], c[3] * o], f), f);
+                    if (k < (t >= 24 || t >= 18.66 && s.fontWeight >= 700 ? 3 : 4.5)) r.set(label(e).split(' “')[0] + ' ' + k.toFixed(2), label(e)); }
+                  return [...r.values()].slice(0, 8).map((n, i) => [n, [...r.keys()][i]]);"""), [])
 
     def test_hovered_rows(self):
         # hovered row: one level above the page (large surface), its buttons and labels two levels above it
@@ -120,19 +131,6 @@ class Contrast(PageTest):
                 self.assertGreaterEqual(self.measure(f"return ratio(backdrop(document.querySelector('#simList li')), {idle});"), ONE_LEVEL)
                 self.assertEqual(self.measure("""const li = document.querySelector('#simList li'), f = backdrop(li);
                   return DB.families.filter(x => { li.dataset.fam = x.id; return [li.querySelector('a'), li.querySelector('small')].some(e => ratio(rgba(getComputedStyle(e).color), f) < 4.5); }).map(x => x.id);"""), [])
-
-    def test_readable_text(self):
-        # all the text shown: at least 4.5 against its background, 3 if it is large (24 px, or 18.66 px in bold)
-        for where in self.pages():
-            with self.subTest(page=where):
-                self.assertEqual(self.measure("""
-                  const r = new Map(), w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
-                  while (w.nextNode()) { const e = w.currentNode.parentElement;
-                    if (!w.currentNode.data.trim() || e.closest('script, style, svg, .flag, .foot-nav span, [disabled], .offscreen') || !visible(e)) continue;
-                    let o = 1; for (let p = e; p; p = p.parentElement) o *= getComputedStyle(p).opacity;
-                    const s = getComputedStyle(e), f = backdrop(e), c = rgba(s.color), t = parseFloat(s.fontSize), k = ratio(over([c[0], c[1], c[2], c[3] * o], f), f);
-                    if (k < (t >= 24 || t >= 18.66 && s.fontWeight >= 700 ? 3 : 4.5)) r.set(label(e).split(' “')[0] + ' ' + k.toFixed(2), label(e)); }
-                  return [...r.values()].slice(0, 8).map((n, i) => [n, [...r.keys()][i]]);"""), [])
 
     def test_field_outlines(self):
         # input fields and lists: an outline of at least 3 against their background

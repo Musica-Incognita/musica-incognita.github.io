@@ -180,17 +180,17 @@ where the artists come from, supporting files, procedures). Rules not to forget:
   `scripts/server.py`, fresh page for each test, failure on any JavaScript error). Navigation and history, old links leading to 404,
   filters, multiple-choice lists, search (ARIA), languages (loading, plurals), theme, “Listen” button, mobile drawer, filter column, world map, contrast (light and dark). No `__init__.py`:
   unit test discovery does not go into it. Run by `check.py` and by GitHub Actions before every
-  publication (a failure blocks publication), or on their own: `python3 -m unittest discover -s tests/browser` (site
-  built beforehand). Version pinned in `tests/browser/requirements.txt`; local installation:
-  `pip install --user --break-system-packages -r tests/browser/requirements.txt` (Linux Mint's protected Python),
+  publication (a failure blocks publication), several at a time (`python3 scripts/check.py --interface`, site built beforehand), or one by one:
+  `python3 -m unittest discover -s tests/browser`. Version pinned in `tests/browser/requirements.txt`; local installation:
+  `pip install --user --break-system-packages -r tests/browser/requirements.txt` (Linux Mint's protected Python; to be done again when a system upgrade changes the version of Python),
   then `python3 -m playwright install --only-shell chromium`. An interaction bug fixed in the JavaScript code gets a
   test there, which must fail without the fix.
 - Two levels of checking, always with exit code 0 (the user's rule): **`python3 scripts/check.py --fast`** (about 1 minute; a few pages, essential
   interface tests, plus those related to the change with `--tests <name>…`) before each small, iterative local commit; **`python3 scripts/check.py`**, complete (about
-  4 minutes), on the exact commit to be pushed, **before any push to GitHub**, and for every release.
+  7 minutes), on the exact commit to be pushed, **before any push to GitHub**, and for every release.
 - The complete check (rebuilds the site; unit and interface tests; static checks of tokens, hard-coded
   values, `style` attributes, footer; interface translations; files requested by the pages; DOM and screenshots compared pixel by pixel with
-  `--ref` = HEAD by default, to the pixel, changed colours listed; JavaScript errors and risky addresses;
+  `--ref` = HEAD by default, to the pixel, changed colours listed, skipped when everything is committed; JavaScript errors and risky addresses;
   `unpack()` compared with `data/db.json` in Chromium; pages served as on GitHub Pages). Any
   difference in rendering must match the intended change. `--static` without Chromium; `--no-build` if the site is already built.
 - Check visually with headless Chromium, the site being served (`python3 scripts/make.py serve`, in the background):
@@ -202,7 +202,7 @@ where the artists come from, supporting files, procedures). Rules not to forget:
 
 - Only place of publication: GitHub Pages (no more claude.ai artifacts, the user's choice). Repository `Musica-Incognita/musica-incognita.github.io` (remote `origin`, dedicated SSH key through the host
   `github-musicaincognita` in `~/.ssh/config`), published at https://musica-incognita.github.io/ by
-  GitHub Actions (`.github/workflows/pages.yml`: `build.py`, `check.py --static`, interface tests, publication of `_site/`) on every
+  GitHub Actions (`.github/workflows/pages.yml`: `build.py`, `check.py --static`, `check.py --interface`, publication of `_site/`) on every
   push to `main`. The built site is not versioned: commit the sources, then `git push`. Commits signed Musica-Incognita (GitHub noreply address).
 
 ### Releasing
