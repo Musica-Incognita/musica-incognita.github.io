@@ -10,6 +10,7 @@ number counts the commits published since that tag (see the site's settings).
 - Electronic music is arranged in three families: “House, Techno & Dance” (new, with Eurodance, which leaves Pop), “Electronic” (ambient, IDM, trip-hop, synthwave…) and “Drum & bass, Bass music”, which brings the two together. Still 22 families; the addresses of the artists do not change.
 - Nine broad subgenres are divided into nineteen, with 84 more artists: progressive house and tech house, microhouse and minimal techno, Goa trance and psytrance, electro house and EDM, kwaito, gqom and Afro house; and, taken out of a larger one, industrial techno, Romanian popcorn, kuduro & batida and digital cumbia.
 - 18 new subgenres, with 186 more artists: melodic house & techno, ghetto house & ghettotech, new beat & Belgian techno, early trance, frenchcore & free party; ambient house & ambient techno, psybient & ambient dub, folktronica, broken beat, futurepop, power noise, darksynth; breaks & nu skool breaks, festival trap, Baltimore & Jersey club, digital hardcore; singeli (Africa) and tecnobrega (Latin America).
+- Back to an artist page that had been scrolled far down: it comes back to the same place, no longer a little higher.
 
 ## 4.2.x (published continuously since 2026-12-31)
 

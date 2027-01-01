@@ -70,9 +70,12 @@ class Navigation(PageTest):
         self.open("/artist/david-bowie/")
         p.click("#albMore")
         p.click("#simList + .all")
-        self.js(f"{part}.scrollTop = 250")
+        # right at the bottom: brought back before the heights of the page were measured, the position was cut short
+        self.js(f"{part}.scrollTop = {part}.scrollHeight")
         p.wait_for_timeout(100)  # the scrolling is announced on the next frame
-        p.locator("#simList a").last.click()
+        left = self.js(f"{part}.scrollTop")
+        self.assertGreater(left, 500)
+        self.js("[...document.querySelectorAll('#simList a')].at(-1).click()")  # p.click() could scroll by itself
         expect(self.h2()).not_to_have_text("David Bowie")
         self.assertEqual(self.js(f"{part}.scrollTop"), 0)
         p.go_back()
@@ -80,7 +83,7 @@ class Navigation(PageTest):
         expect(p.locator("#albMore")).to_have_attribute("aria-expanded", "true")
         expect(p.locator("#simList + .all")).to_have_attribute("aria-expanded", "true")
         self.assertEqual(p.locator("ol.al li[hidden], #simList li[hidden]").count(), 0)
-        self.assertEqual(self.js(f"{part}.scrollTop"), 250)
+        self.assertEqual(self.js(f"{part}.scrollTop"), left)
 
     def test_back_keeps_the_expanded_lists(self):
         p = self.page
