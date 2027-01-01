@@ -93,7 +93,7 @@ def site_dir(base):
 
 def static_checks():
     s = (ROOT / "src" / "style.css").read_text(encoding="utf-8")
-    js = "".join((ROOT / "src" / f).read_text(encoding="utf-8") for f in ("app.js", "main.js", "graph.js", "classical.js"))
+    js = "".join((ROOT / "src" / f).read_text(encoding="utf-8") for f in dict.fromkeys(common.SCRIPTS[False] + common.SCRIPTS[True]))
     pages = (ROOT / "src" / "index.html").read_text(encoding="utf-8")
     i = s.index(":root{")
     root = s[i:s.index("}", i)]

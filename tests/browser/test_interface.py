@@ -56,7 +56,7 @@ class Interface(PageTest):
         self.assertIsNone(p.evaluate("localStorage.getItem('mi-theme')"))
 
     def test_rainbow_rule_copied(self):
-        # --rainbow is computed by main.js from the families' colours and copied into the :root of style.css for what is
+        # --rainbow is computed by families.js from the families' colours and copied into the :root of style.css for what is
         # shown before app.js and for the catalogue: the two must stay equal
         p = self.page
         self.open("/")

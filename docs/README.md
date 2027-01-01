@@ -7,6 +7,7 @@ change is made in both (checked by `tests/test_docs.py`).
 
 | Document | Content |
 |---|---|
+| [architecture.md](architecture.md) | Organisation of the code: the two sites, source files, what the build writes, addresses, map, images, checks |
 | [data.md](data.md) | Data: build chain, sources, seed format, conventions, display rules, aggregate ranking, check reports, procedures (adding an artist, a subgenre, a ranking) |
 | [api.md](api.md) | Read-only static API (`/api/*.json`): addresses and format |
 | [classical.md](classical.md), [classical-api.md](classical-api.md) | Classical music site (`/classical/`): data, seed format, differences from the main site; its read-only static API |
@@ -27,7 +28,7 @@ and is not versioned.
 _site/index.html, 404.html       pages (template src/index.html)
 _site/artist/, subgenre/, …      one page per address, with title, description and preview image in English
 _site/robots.txt                 search engines excluded (with <meta name="robots" content="noindex">)
-_site/assets/app.css, app.js     from src/style.css, and src/app.js followed by src/main.js and src/graph.js
+_site/assets/app.css, app.js     from src/style.css and the code of src/ (SCRIPTS in scripts/common.py), without comments
 _site/assets/db.js               data (window.MI_DB, compact database)
 _site/docs/design-system/        component catalogue
 _site/api/                       static API (JSON, scripts/api.py)

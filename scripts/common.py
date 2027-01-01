@@ -1,6 +1,5 @@
 """Build shared by both sites (main, and classical under /classical/): a single template, src/index.html, a single
-style sheet, src/style.css, and a single application, src/app.js, completed by the pages of each site (src/main.js or
-src/classical.js). write_site() writes one site; build.py calls it for both, with their data and their pages.
+style sheet, src/style.css, and a single application, src/app.js and src/map.js, completed by the files of each site (SCRIPTS). write_site() writes one site; build.py calls it for both, with their data and their pages.
 
 is_classical chooses the site (isClassical in the JavaScript code). The differences in style go through the “classical” class of
 <html> (CSS variables redefined in src/style.css); a passage for a single site is marked, and pick() removes it for the other:
@@ -24,6 +23,8 @@ DEFAULT_LANG = "en"  # default language: link previews, texts written in the pag
 DATA_LANG = "fr"     # language of the seeds (data): no data/i18n/fr.json
 CREDIT = "/*! Musica Incognita, MIT licence. Readable sources: https://github.com/Musica-Incognita/musica-incognita.github.io/tree/main/src */\n"
 SRC = ROOT / "src"
+# files of src/ that make the code of each site (is_classical), in this order: application and map, shared, then pages of the site
+SCRIPTS = {False: ("app.js", "map.js", "main.js", "families.js", "graph.js"), True: ("app.js", "map.js", "classical.js")}
 
 
 def french(text):
@@ -64,9 +65,8 @@ def style(is_classical):
 
 
 def script(is_classical):
-    """Code of one of the two sites: shared application (src/app.js), pages of the site, then start-up."""
-    read = lambda name: (SRC / name).read_text(encoding="utf-8")
-    return read("app.js") + "\n" + (read("classical.js") if is_classical else read("main.js") + "\n" + read("graph.js")) + "\nstart();\n"
+    """Code of one of the two sites: its files (SCRIPTS), then start-up."""
+    return "\n".join((SRC / name).read_text(encoding="utf-8") for name in SCRIPTS[is_classical]) + "\nstart();\n"
 
 
 def world_url():

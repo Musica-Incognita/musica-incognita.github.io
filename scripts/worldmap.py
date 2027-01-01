@@ -1,4 +1,4 @@
-"""Background of the world map (/map/ page): src/static/assets/world.js, loaded by src/app.js on the first visit.
+"""Background of the world map (/map/ page): src/static/assets/world.js, loaded by src/map.js on the first visit.
 
     python3 scripts/worldmap.py
 

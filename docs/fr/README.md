@@ -7,6 +7,7 @@ changement se fait dans les deux (contrôlé par `tests/test_docs.py`).
 
 | Document | Contenu |
 |---|---|
+| [architecture.md](architecture.md) | Organisation du code : les deux sites, fichiers sources, ce qu'écrit la construction, adresses, carte, images, vérifications |
 | [data.md](data.md) | Données : chaîne de fabrication, sources, format des seeds, conventions, règles d'affichage, classement agrégé, rapports de contrôle, procédures (ajouter un artiste, un sous-genre, un classement) |
 | [api.md](api.md) | API statique en lecture seule (`/api/*.json`) : adresses et format |
 | [classical.md](classical.md), [classical-api.md](classical-api.md) | Site de musique classique (`/classical/`) : données, format des seeds, différences avec le site principal ; son API statique en lecture seule |
@@ -27,7 +28,7 @@ dans [LICENSE](../../LICENSE) (code) et [LICENSE-DATA.md](../../LICENSE-DATA.md)
 _site/index.html, 404.html       pages (gabarit src/index.html)
 _site/artist/, subgenre/, …      une page par adresse, avec titre, description et image d'aperçu en anglais
 _site/robots.txt                 moteurs de recherche exclus (avec <meta name="robots" content="noindex">)
-_site/assets/app.css, app.js     tirés de src/style.css, et de src/app.js suivi de src/main.js et src/graph.js
+_site/assets/app.css, app.js     tirés de src/style.css et du code de src/ (SCRIPTS dans scripts/common.py), sans commentaires
 _site/assets/db.js               données (window.MI_DB, base compacte)
 _site/docs/design-system/        catalogue des composants
 _site/api/                       API statique (JSON, scripts/api.py)
