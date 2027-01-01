@@ -28,7 +28,7 @@ shown in that block.
   folds away in `--dur` (the logo stays) and the search widens; the reverse on leaving it (no animation if the user asks for reduced motion).
 - Line 2: six icon-only pills of the same width, sharing the whole line, `--s-2` apart (`--s-1` up to 360 px): “Filters”
   (with a badge for the number of active filters: `--link` dot), “Random artist”, “Album ranking”, “Map”, “Graph” (main site only: five pills on the classical one), “Settings” (same drawer as on desktop).
-- Phone held sideways (560 px wide or more, less than 480 px high): a single row, logo and name (logo only up to 640 px on the main site), search, then the round buttons; 75 px instead of 133. The suggestions start from the left edge of the search.
+- Phone held sideways (560 px wide or more, less than 480 px high): a single row, logo and name (logo only up to 640 px), search, then the round buttons; 75 px instead of 133. The suggestions start from the left edge of the search.
 - Hidden: the ☰ button, the labels of “Album ranking”, “Map”, “Graph” and “Random artist”, the `/` key.
 - Fields in `--t-lead` (16 px), to avoid iOS's automatic zoom; placeholder in `--t-ui`.
 

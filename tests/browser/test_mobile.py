@@ -450,6 +450,7 @@ class Mobile(PageTest):
                          ("/subgenre/british-invasion/", "Rock · 1963-1967 · Royaume-Uni · 10 artistes"),
                          ("/classical/repertoire/romantic-piano-trio/", "Musique de chambre · Romantique · 8 œuvres"),
                          ("/classical/composer/clara-schumann/", "Allemagne · Femme · 1819-1896 · Romantique"),
+                         ("/classical/movement/roman-school/", "Renaissance · "),
                          ("/classical/work/wolfgang-amadeus-mozart-requiem-in-d-minor/", "Messes & requiems classiques · Classique · 50 min")):
             with self.subTest(page=u):
                 p.set_viewport_size({"width": 400, "height": 850})
@@ -458,7 +459,7 @@ class Mobile(PageTest):
                 self.assertIn(facts, re.sub(r"\s+", " ", text))
                 tops = self.js("['.ph', '.facts', '.pg-main :is(ol.al,.wl)', '.pg-info', '.foot'].map(s => document.querySelector(s).getBoundingClientRect().top)")
                 self.assertEqual(tops, sorted(tops))
-                self.assertLess(tops[2], 850 / 2 + 20)
+                self.assertLess(tops[2], 850 if "/movement/" in u else 850 / 2 + 20)  # movement: its composers come before the works
                 p.set_viewport_size({"width": 1400, "height": 900})
                 expect(p.locator(".facts")).to_be_hidden()
                 self.assertEqual(*self.js("['.pg', '.pg-info'].map(s => Math.round(document.querySelector(s).getBoundingClientRect().top))"))
@@ -470,7 +471,7 @@ class Mobile(PageTest):
           const r = document.createRange(); r.selectNodeContents(e); return Math.round(r.getClientRects()[0].left); })"""
         for w in (1400, 400):
             p.set_viewport_size({"width": w, "height": 900})
-            for u in ("/subgenre/british-invasion/", "/family/rock/", "/ranking/", "/about/", "/classical/repertoire/romantic-piano-trio/", "/classical/composers/", "/classical/family/opera/"):
+            for u in ("/subgenre/british-invasion/", "/family/rock/", "/ranking/", "/about/", "/classical/repertoire/romantic-piano-trio/", "/classical/composers/", "/classical/family/opera/", "/classical/timeline/", "/classical/movement/minimal-music/"):
                 with self.subTest(width=w, page=u):
                     self.open(u + "?lang=fr")
                     edges = self.js(js)

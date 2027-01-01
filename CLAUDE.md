@@ -23,7 +23,7 @@ skills, in English only.
 - Entry point: `python3 scripts/make.py site | check | serve | images | screenshots | data | all` runs the scripts in the right order (rankings before
   MusicBrainz, logo before icons, `og.py` between two builds).
 - Edit only the sources in `src/`, never `_site/` (built by `python3 scripts/build.py`, emptied every time, not in git). A new file of code is added to `SCRIPTS`
-  (`scripts/common.py`). Keep apart the code of the genealogy (`graph.js`), of the map (`map.js`) and of the families (`families.js`).
+  (`scripts/common.py`). Keep apart the code of the genealogy (`graph.js`), of the map (`map.js`), of the families (`families.js`) and of the timeline (`timeline.js`).
 - The two sites are a single application, where `isClassical` picks the style and the few differences (the user's choice): a page of the classical site uses the
   main site's markup and classes. `build.py` always builds both; `check.py` tests both.
 - The site is always served over http, never opened with `file://` (the user's choice): `python3 scripts/make.py serve`; for the user, `./serve.sh` and `serve.bat`

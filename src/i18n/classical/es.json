@@ -130,5 +130,17 @@
  "people.old": "Más antiguos <i>primero</i>",
  "people.new": "Más recientes <i>primero</i>",
  "about.use_wikidata": "artículos de Wikipedia de los compositores; comprobación de sus fechas",
- "sort_to": "Cambiar el orden: {v}"
+ "sort_to": "Cambiar el orden: {v}",
+ "timeline": "Cronología",
+ "timeline.title": "Cronología",
+ "timeline.sub": "Las corrientes de la música clásica y sus figuras destacadas, de {from} a hoy.",
+ "timeline.help": "Cada corriente ocupa toda su duración, de arriba abajo. La escala se estira donde hay muchas corrientes: un siglo reciente ocupa más espacio que uno antiguo.",
+ "timeline.today": "hoy",
+ "movement": "Corriente",
+ "period": "Período",
+ "n.movements": {
+  "one": "{n} corriente",
+  "other": "{n} corrientes"
+ },
+ "movements": "Corrientes"
 }

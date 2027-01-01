@@ -130,5 +130,17 @@
  "people.old": "Plus anciens <i>d’abord</i>",
  "people.new": "Plus récents <i>d’abord</i>",
  "about.use_wikidata": "articles Wikipédia des compositeurs ; vérification de leurs dates",
- "sort_to": "Changer l’ordre : {v}"
+ "sort_to": "Changer l’ordre : {v}",
+ "timeline": "Frise",
+ "timeline.title": "Frise chronologique",
+ "timeline.sub": "Les courants de la musique classique et leurs figures marquantes, de {from} à aujourd’hui.",
+ "timeline.help": "Chaque courant occupe toute sa durée, de haut en bas. L’échelle s’étire là où les courants sont nombreux : un siècle récent prend plus de place qu’un siècle ancien.",
+ "timeline.today": "aujourd’hui",
+ "movement": "Courant",
+ "period": "Période",
+ "n.movements": {
+  "one": "{n} courant",
+  "other": "{n} courants"
+ },
+ "movements": "Courants"
 }

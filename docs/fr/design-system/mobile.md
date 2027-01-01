@@ -28,7 +28,7 @@ masqués par défaut et affichés dans ce bloc.
   le nom du site se replie en `--dur` (le logo reste) et la recherche s'élargit ; l'inverse en la quittant (sans animation si l'utilisateur réduit les animations).
 - Ligne 2 : six pastilles à icône seule de même largeur, qui se partagent toute la ligne, à `--s-2` l'une de l'autre (`--s-1` jusqu'à 360 px) : « Filtres »
   (avec badge du nombre de filtres actifs : pastille `--link`), « Artiste au hasard », « Classement », « Carte », « Graphe » (site principal seulement : cinq pastilles sur le classique), « Paramètres » (même tiroir que sur ordinateur).
-- Téléphone couché (au moins 560 px de large, moins de 480 px de haut) : une seule ligne, logo et nom (logo seul jusqu'à 640 px sur le site principal), recherche, puis les boutons ronds ; 75 px au lieu de 133. Les suggestions partent du bord gauche de la recherche.
+- Téléphone couché (au moins 560 px de large, moins de 480 px de haut) : une seule ligne, logo et nom (logo seul jusqu'à 640 px), recherche, puis les boutons ronds ; 75 px au lieu de 133. Les suggestions partent du bord gauche de la recherche.
 - Masqués : le bouton ☰, les libellés de « Classement », « Carte », « Graphe » et « Artiste au hasard », la touche `/`.
 - Champs en `--t-lead` (16 px), pour éviter le zoom automatique d'iOS ; texte d'aide en `--t-ui`.
 

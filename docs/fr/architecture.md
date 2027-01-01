@@ -14,7 +14,7 @@ sous `/classical/`. Ils partagent le gabarit des pages, la feuille de style et l
   (`/*[main]*/…/*[/main]*/` en CSS) ; `pick()` dans `scripts/common.py` le retire pour l'autre.
 - `<html class="classical">` redéfinit les variables de la feuille de style (`:root.classical`).
 - Textes de l'interface : ceux du site principal (`src/i18n/`), complétés ou remplacés par `src/i18n/classical/`.
-- Fichiers du seul site classique : `data/classical/`, `src/classical.js`, `src/i18n/classical/`, `src/static/classical/`, `docs/classical*.md`, `tests/**/test_classical*.py`.
+- Fichiers du seul site classique : `data/classical/`, `src/classical.js`, `src/timeline.js`, `src/i18n/classical/`, `src/static/classical/`, `docs/classical*.md`, `tests/**/test_classical*.py`.
 - GitHub Pages ne sert que le `404.html` de la racine : sous `/classical/`, il affiche celui du site classique.
 
 ## Sources de l'interface
@@ -32,6 +32,7 @@ Les fichiers du code sont réunis en un seul, `assets/app.js`, dans l'ordre de `
 | `families.js` | Site principal : couleur, place sur l'accueil et icône de chaque famille |
 | `graph.js` | Site principal : généalogie (`/graph/`) ; ses liens sont dans `data/lineage.txt` |
 | `classical.js` | Site classique : données, filtres, pages, index de recherche |
+| `timeline.js` | Site classique : frise (`/classical/timeline/`) et pages des courants ; ils sont dans `data/classical/movements.txt` |
 | `i18n/` | Textes de l'interface, un fichier par langue |
 | `static/` | Fichiers copiés tels quels, même arborescence que le site : polices, logo, icônes, manifeste, images d'aperçu |
 

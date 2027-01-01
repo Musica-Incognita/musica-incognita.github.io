@@ -130,5 +130,17 @@
  "people.old": "Oldest first",
  "people.new": "Newest first",
  "about.use_wikidata": "composers’ Wikipedia articles; checking of their dates",
- "sort_to": "Change the order: {v}"
+ "sort_to": "Change the order: {v}",
+ "timeline": "Timeline",
+ "timeline.title": "Timeline",
+ "timeline.sub": "The movements of classical music and their notable composers, from {from} to today.",
+ "timeline.help": "Each movement takes up its whole duration, from top to bottom. The scale stretches where movements are many: a recent century takes more room than an early one.",
+ "timeline.today": "today",
+ "movement": "Movement",
+ "period": "Years",
+ "n.movements": {
+  "one": "{n} movement",
+  "other": "{n} movements"
+ },
+ "movements": "Movements"
 }

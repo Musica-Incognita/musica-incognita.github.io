@@ -24,7 +24,7 @@ DATA_LANG = "fr"     # language of the seeds (data): no data/i18n/fr.json
 CREDIT = "/*! Musica Incognita, MIT licence. Readable sources: https://github.com/Musica-Incognita/musica-incognita.github.io/tree/main/src */\n"
 SRC = ROOT / "src"
 # files of src/ that make the code of each site (is_classical), in this order: application and map, shared, then pages of the site
-SCRIPTS = {False: ("app.js", "map.js", "main.js", "families.js", "graph.js"), True: ("app.js", "map.js", "classical.js")}
+SCRIPTS = {False: ("app.js", "map.js", "main.js", "families.js", "graph.js"), True: ("app.js", "map.js", "classical.js", "timeline.js")}
 
 
 def french(text):

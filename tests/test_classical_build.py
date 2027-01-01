@@ -60,8 +60,32 @@ class Seeds(unittest.TestCase):
         classical.short_names(c)
         self.assertEqual([x["short"] for x in c], ["Joseph Haydn", "Michael Haydn", "Liszt", "Crawford Seeger"])
 
+    def test_initials(self):
+        for name, want in (("Wolfgang Amadeus Mozart", "W.A. Mozart"), ("Ludwig van Beethoven", "L. van Beethoven"), ("Jean-Baptiste Lully", "J.-B. Lully"),
+                           ("Giovanni Pierluigi da Palestrina", "G.P. da Palestrina"), ("Élisabeth Jacquet de La Guerre", "É. Jacquet de La Guerre"), ("Manuel de Falla", "M. de Falla"),
+                           ("Joseph Bologne de Saint-George", "J. Bologne de Saint-George"), ("Kassia", "Kassia"), ("Hildegard von Bingen", "Hildegard von Bingen"),
+                           ("Josquin des Prez", "Josquin des Prez"), ("Comtessa de Dia", "Comtessa de Dia")):
+            self.assertEqual(classical.initials(name), want)
+
     def test_ids(self):
         self.assertEqual([classical.slug(s) for s in ("Antonín Dvořák", "L'Orfeo", "Œuvre n° 1", "Fazıl Say")], ["antonin-dvorak", "l-orfeo", "oeuvre-n-1", "fazil-say"])
+
+
+class Movements(unittest.TestCase):
+    """Movements of the timeline."""
+    COMP = classical.parse_composers("Léonin | FR | m | c1150 | c1201\nPérotin | FR | m | c1160 | c1230\nArvo Pärt | EE | m | 1935\nA | FR | m | 1200 | 1240\nB | FR | m | 1200 | 1240\nC | FR | m | 1200 | 1240")
+
+    def test_movement(self):
+        m = classical.parse_movements("# note\n## Nom | id | medieval | 1160-1250 | Texte.\nLéonin\n+ Pérotin\n## B | b | contemporary | 1976- | Texte.\nArvo Pärt", self.COMP)
+        self.assertEqual(m[0], {"id": "id", "name": "Nom", "era": "medieval", "from": 1160, "to": 1250, "desc": "Texte.", "composers": ["leonin"], "more": ["perotin"]})
+        self.assertIsNone(m[1]["to"])
+
+    def test_errors(self):
+        head = "## Nom | id | medieval | 1160-1250 | Texte.\n"
+        for text in (head, head + "Inconnu", head + "Léonin, Léonin", head + "Léonin, Pérotin, A, B, C", head + "Arvo Pärt", "Léonin", "## Nom | id | medieval | 1250-1160 | Texte.\nLéonin",
+                     "## Nom | id | gothic | 1160-1250 | Texte.\nLéonin", "## A | a | contemporary | 1976- | T.\nArvo Pärt\n" + head + "Léonin"):
+            with self.assertRaises(classical.SeedError, msg=text):
+                classical.parse_movements(text, self.COMP)
 
 
 class Database(unittest.TestCase):
@@ -78,6 +102,7 @@ class Database(unittest.TestCase):
         for c in ("en", "es"):
             self.assertLessEqual(set(self.i18n[c]["works"]), ids)
             raw = classical.load_i18n()[0][c]
+            self.assertEqual(set(raw["movements"]), {m["id"] for m in self.db["movements"]})
             self.assertLessEqual(set(raw["works"]), self.keys, "translated title missing from the seeds")
 
     def test_dates_are_possible(self):

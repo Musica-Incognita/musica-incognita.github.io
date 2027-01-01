@@ -12,7 +12,7 @@ TAGS = ["wcag2a", "wcag2aa", "wcag21a", "wcag21aa", "wcag22aa", "best-practice"]
 ACCEPTED = {"nested-interactive": ".fres>summary", "target-size": ".fres>summary a"}
 MAIN = ["/", "/family/rock/", "/subgenre/jungle/", "/artist/the-beatles/", "/ranking/", "/map/", "/graph/jungle/", "/about/", "/api/", "/?country=FR&comp=f", "/nope/"]
 CLASSICAL = ["/classical/", "/classical/family/opera/", "/classical/composers/", "/classical/map/", "/classical/about/", "/classical/api/",
-             "/classical/composer/johann-sebastian-bach/", "/classical/?era=baroque"]
+             "/classical/composer/johann-sebastian-bach/", "/classical/?era=baroque", "/classical/timeline/", "/classical/movement/minimal-music/"]
 
 
 class Accessibility(PageTest):
@@ -97,7 +97,8 @@ class Accessibility(PageTest):
           const r = e.getBoundingClientRect(), t = document.elementFromPoint(r.left + Math.min(r.width / 2, 20), r.top + r.height / 2);
           return !!t && !(e.contains(t) || t.contains(e)) && !!t.closest('header, .ph, .ph-t, .figs') && !t.closest('header, .ph, .ph-t, .figs').contains(e) ? e.textContent.trim().slice(0, 40) : ''; })()"""
         for address, width, height in (("/family/rock/", 1400, 900), ("/family/rock/", 400, 850), ("/subgenre/jungle/", 400, 850), ("/ranking/", 400, 850), ("/", 400, 850),
-                                       ("/classical/composers/", 1400, 900), ("/classical/", 400, 850)):
+                                       ("/classical/composers/", 1400, 900), ("/classical/", 400, 850),
+                                       ("/classical/timeline/", 1400, 900), ("/classical/timeline/", 400, 850)):
             with self.subTest(page=address, width=width):
                 p.set_viewport_size({"width": width, "height": height})
                 self.open(address)
@@ -184,7 +185,7 @@ class LargeText(PageTest):
         try:
             for width, height in ((1500, 900), (1280, 800), (400, 850)):
                 page = browser.new_page(viewport={"width": width, "height": height})
-                for address in ("/", "/artist/the-beatles/", "/ranking/", "/?country=FR", "/graph/jungle/", "/classical/", "/classical/composers/"):
+                for address in ("/", "/artist/the-beatles/", "/ranking/", "/?country=FR", "/graph/jungle/", "/classical/", "/classical/composers/", "/classical/timeline/"):
                     with self.subTest(page=address, width=width):
                         page.goto(self.base + address)
                         page.wait_for_selector("#main .w")

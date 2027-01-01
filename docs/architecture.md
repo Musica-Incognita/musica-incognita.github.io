@@ -14,7 +14,7 @@ under `/classical/`. They share the page template, the style sheet and the appli
   (`/*[main]*/…/*[/main]*/` in CSS); `pick()` in `scripts/common.py` removes it for the other.
 - `<html class="classical">` redefines the variables of the style sheet (`:root.classical`).
 - Interface texts: those of the main site (`src/i18n/`), completed or replaced by `src/i18n/classical/`.
-- Files of the classical site only: `data/classical/`, `src/classical.js`, `src/i18n/classical/`, `src/static/classical/`, `docs/classical*.md`, `tests/**/test_classical*.py`.
+- Files of the classical site only: `data/classical/`, `src/classical.js`, `src/timeline.js`, `src/i18n/classical/`, `src/static/classical/`, `docs/classical*.md`, `tests/**/test_classical*.py`.
 - GitHub Pages serves only the `404.html` of the root: under `/classical/`, it shows that of the classical site.
 
 ## Sources of the interface
@@ -32,6 +32,7 @@ The files of the code are joined in one, `assets/app.js`, in the order of `SCRIP
 | `families.js` | Main site: colour, place on the home page and icon of each family |
 | `graph.js` | Main site: genealogy (`/graph/`); its links are in `data/lineage.txt` |
 | `classical.js` | Classical site: data, filters, pages, search index |
+| `timeline.js` | Classical site: timeline (`/classical/timeline/`) and pages of the movements; they are in `data/classical/movements.txt` |
 | `i18n/` | Interface texts, one file per language |
 | `static/` | Files copied as they are, same tree as the site: fonts, logo, icons, manifest, preview images |
 
