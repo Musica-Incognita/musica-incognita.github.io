@@ -289,6 +289,10 @@
   "q": "Q346785",
   "note": "article du meneur, Dick Dale : le groupe n'en a pas"
  },
+ "dj-q": {
+  "mbid": "a022551b-884b-46c4-8e3b-adc32f2fa8cf",
+  "note": "producteur de bassline de Huddersfield (Ineffable, 2014) ; la recherche donne un DJ house du même nom (Paul Flynn)"
+ },
  "django-reinhardt": {
   "q": "Q44122",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
@@ -304,6 +308,14 @@
  "dub-syndicate": {
   "members": ["adrian-sherwood"],
   "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "dubmood": {
+  "mbid": "ae0534cf-9061-4825-96e7-7d8eba90dd9b",
+  "note": "musicien suédois de chiptune (C'était mieux en RDA, 2007) ; MusicBrainz indique la France, où il vit"
+ },
+ "duke": {
+  "mbid": "c59d9609-4537-41da-913b-7bb9948e5276",
+  "note": "producteur tanzanien de singeli (Uingizaji Hewa, 2019) ; plusieurs homonymes sur MusicBrainz"
  },
  "el-hadj-m-hamed-el-anka": {
   "q": "Q730572",
@@ -784,6 +796,10 @@
   "mbid": "03d46d6b-adf7-4cd7-9b30-7c29063b06b3",
   "note": "supergroupe ; MusicBrainz le dit américain (membres de plusieurs pays), pays des seeds gardé"
  },
+ "nazar": {
+  "mbid": "78202e16-b25b-4fc7-a122-9f4fc110c6b1",
+  "note": "producteur angolais (Guerrilla, 2020) ; la recherche donne un rappeur autrichien du même nom"
+ },
  "neurotic": {
   "q": "Q12815498",
   "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
@@ -1129,6 +1145,10 @@
  "toumani-diabate": {
   "family": ["ballake-sissoko"],
   "note": "cousins"
+ },
+ "tremor": {
+  "mbid": "ca8e295f-38c2-4e22-91c8-a5bbd7aefa10",
+  "note": "groupe argentin (Viajante, 2008) ; la recherche donne un homonyme"
  },
  "trent-reznor-atticus-ross": {
   "q": ["Q282722", "Q520346"],

@@ -208,6 +208,19 @@
 },
 "year": 1961
 },
+"anthony-naples": {
+"cc": [],
+"human": true,
+"q": "Q64781722",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Anthony Naples",
+"fr": "Anthony Naples"
+},
+"year": 1990
+},
 "arkona": {
 "cc": [
 "RU"
@@ -940,6 +953,35 @@
 },
 "year": null
 },
+"cookiee-kawaii": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q108839759",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Cookiee Kawaii"
+},
+"year": 1993
+},
+"cosmic-baby": {
+"cc": [
+"DE"
+],
+"human": true,
+"q": "Q88943",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Harald Blüchel",
+"fr": "Cosmic Baby"
+},
+"year": 1963
+},
 "crosses": {
 "cc": [
 "US"
@@ -1128,6 +1170,32 @@
 "fr": "Dimash Qudaibergen"
 },
 "year": 1994
+},
+"dj-nigga-fox": {
+"cc": [],
+"human": true,
+"q": "Q98077056",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"fr": "DJ Nigga Fox"
+},
+"year": 1990
+},
+"dj-travella": {
+"cc": [
+"TZ"
+],
+"human": true,
+"q": "Q137426451",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"de": "DJ Travella"
+},
+"year": null
 },
 "django-reinhardt": {
 "cc": [
@@ -2617,6 +2685,21 @@
 },
 "year": 1992
 },
+"king-coya": {
+"cc": [
+"AR"
+],
+"human": true,
+"q": "Q4130890",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Gaby Kerpel",
+"es": "Gaby Kerpel"
+},
+"year": 1969
+},
 "kino": {
 "cc": [
 "SU"
@@ -2739,6 +2822,21 @@
 "fr": "Kurt Weill"
 },
 "year": 1900
+},
+"l-s-g": {
+"cc": [
+"DE"
+],
+"human": true,
+"q": "Q69903",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Oliver Lieb",
+"fr": "Oliver Lieb"
+},
+"year": 1969
 },
 "la-india": {
 "cc": [
@@ -3176,6 +3274,20 @@
 },
 "year": 1954
 },
+"microglobe": {
+"cc": [
+"DE"
+],
+"human": true,
+"q": "Q96982",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Mijk van Dijk"
+},
+"year": 1963
+},
 "mikhey-i-dzhumandzhi": {
 "cc": [
 "RU",
@@ -3313,6 +3425,19 @@
 "fr": "Monetotchka"
 },
 "year": 1998
+},
+"morandi": {
+"cc": [
+"RO"
+],
+"human": false,
+"q": "Q904842",
+"sex": [],
+"wiki": {
+"en": "Morandi (band)",
+"fr": "Morandi (groupe)"
+},
+"year": 2004
 },
 "morena-leraba": {
 "cc": [],
@@ -4849,6 +4974,20 @@
 "fr": "Vigen (chanteur)"
 },
 "year": 1929
+},
+"viviane-batidao": {
+"cc": [
+"BR"
+],
+"human": true,
+"q": "Q16941093",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Viviane Batidão"
+},
+"year": 1984
 },
 "waldemar-bastos": {
 "cc": [

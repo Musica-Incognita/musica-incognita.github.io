@@ -1,0 +1,303 @@
+# Drum & bass, Bass music : sous-genres et artistes (format : docs/data.fr.md, « Format des seeds »).
+
+# FAMILY Drum & bass, Bass music
+
+## Breakbeat hardcore & rave UK | breakbeat-hardcore-uk-rave | 1990-1993 | Breakbeats accélérés, pianos rave, samples rugueux : l'ancêtre direct de la jungle.
+Shut Up and Dance | GB | m | Death Is Not the End (1992); Dance Before the Police Come! (1990)
+Altern-8 | GB | m | Full On... Mask Hysteria (1992)
+SL2 | GB | m | The SL2 EP (2015, EP)
+Acen | GB | | 75 Minutes (1994)
+Rufige Kru | GB | | Darkrider (1993, EP) > Goldie
+The Hyper-On Experience | GB | m | Deaf in the Family (1993, EP)
+Orbital | GB | m | Orbital 2 (1993); In Sides (1996); Orbital (1991)
+4hero | GB | m | In Rough Territory (1991); Parallel Universe (1994); Two Pages (1998)
+@The Prodigy : Experience
+
+## Breaks & nu skool breaks | breaks | 1997-2011 | Le rythme cassé sur la piste de danse : batteries funk, grosses lignes de basse et longs sets des clubs britanniques.
+@The Crystal Method
+Hybrid | GB | | Wide Angle (1999); Morning Sci-Fi (2003); I Choose Noise (2006)
+Plump DJs | GB | m | Eargasm (2003); Headthrash (2008)
+Adam Freeland | GB | | Now & Them (2003); Cope™ (2009)
+Stanton Warriors | GB | m | The Stanton Session (2001, compil); Rebel Bass (2015)
+Freq Nasty | NZ | | Freq's Geeks & Mutilations (1999); Bring Me the Head of FreQ Nasty (2003)
+Evil Nine | GB | m | You Can Be Special Too (2004); They Live! (2008)
+Ils | GB | | Soul Trader (2002); Bohemia (2005)
+Meat Katie | GB | | Long to Belong (2005); Vibrator (2006)
+Hyper | GB | | We Control (2006); Suicide Tuesday (2008)
+Aquasky | GB | m | Teamplayers (2006); Orange Dust (1997)
+Uberzone | US | | Faith in the Future (2001); Ideology (2007)
+DJ Icey | US | | Generate (1998); Different Day (2003)
+
+## Jungle | jungle | 1992-1997 | Breakbeats « Amen » hachés à 160+ BPM, sub-basses dub, MC et samples ragga : la naissance londonienne.
+@A Guy Called Gerald : Black Secret Technology
+Goldie | GB | | Timeless (1995); Saturnz Return (1998); The Journey Man (2017) > Rufige Kru, A Guy Called Gerald
+Omni Trio | GB | | The Deepest Cut Vol. 1 (1995); Haunted Science (1996)
+Congo Natty | GB | | Jungle Revolution (2013); Born Again (2016) > Rebel MC
+Remarc | GB | | Sound Murderer (2003, compil)
+Shy FX | GB | | Raw Organic (2019, compil)
+M-Beat | GB | | Incredible (1994, EP)
+DJ Rap | GB | f | Learning Curve (1999); Propa Classics Vol. 1 (2005, compil)
+Kemistry & Storm | GB | f | DJ-Kicks (1999, compil)
+Rebel MC | GB | | Black Meaning Good (1991); Word, Sound and Power (1992)
+Dillinja | GB | | Cybotron (2001)
+Lemon D | GB | | Big Bad Bass (2002, compil)
+Origin Unknown | GB | m | The Speed of Sound (1997, compil)
+
+## Atmospheric & intelligent d&b | intelligent-dnb | 1994-2000 | La drum & bass contemplative : nappes, jazz, breakbeats ciselés (Good Looking, Moving Shadow).
+@4hero
+@Goldie
+LTJ Bukem | GB | | Journey Inwards (2000); Logical Progression (1996, compil)
+Photek | GB | | Modus Operandi (1997); Form & Function (1998); KU:PALM (2012)
+Peshay | GB | | Miles from Home (1999)
+Roni Size & Reprazent | GB | fx | New Forms (1997); In the Mode (2000)
+Source Direct | GB | m | Exorcise the Demons (1998, compil)
+Seba | SE | | Return to Forever (2008)
+Blu Mar Ten | GB | m | Black Water (2007); Famous Last Words (2012)
+DJ Krust | GB | | Coded Language (1999)
+Alex Reece | GB | | So Far (1996)
+
+## Techstep | techstep | 1996-2002 | La d&b qui se durcit : basses « reese » distordues, ambiance dystopique et science-fiction.
+Ed Rush & Optical | GB | m | Wormhole (1998); The Creeps (2000)
+Bad Company UK | GB | m | Inside the Machine (2000)
+Konflict | GB | m | Maelstrom (2000, EP)
+Dom & Roland | GB | | Industry (1998); Back for the Future (2002)
+Trace | GB | | Socom (2000, EP)
+Matrix | GB | | Sleepwalk (2000)
+Klute | GB | | Casual Bodies (1998); Lie, Cheat & Steal (2003)
+Ram Trilogy | GB | m | Molten (2002, compil)
+
+## Drill 'n' bass | drill-n-bass | 1996-2002 | Breakbeats de jungle découpés au scalpel par les musiciens de l'IDM : vitesse, chaos et mélodies.
+@Aphex Twin : Richard D. James Album
+@Squarepusher
+@µ-Ziq
+Plug | GB | | Drum 'n' Bass for Papa (1996)
+Bogdan Raczynski | US, PL | | Samurai Math Beats (1999)
+Jega | GB | | Spectrum (1998); Geometry (2000) > µ-Ziq
+Animals on Wheels | GB | | Designs and Mistakes (1997)
+Amon Tobin | BR | | Bricolage (1997); Permutation (1998); Supermodified (2000)
+Hrvåtski | US | | Oiseaux 96-98 (1999); Swarm & Dither (2002)
+Datach'i | US | | 10110101 = (Rec + Play) (1999)
+
+## Breakcore | breakcore | 1998-2012 | Breakbeats déchiquetés à grande vitesse, collages extrêmes, humour noir.
+Venetian Snares | CA | | Rossz csillag alatt született (2005); Winnipeg Is a Frozen Shithole (2005); Huge Chrome Cylinder Box Unfolding (2004)
+Igorrr | FR | | Hallelujah (2012); Savage Sinusoid (2017)
+Bong-Ra | NL | | Monolith (2012)
+Shitmat | GB | | Full English Breakdown (2004)
+Enduser | US | | From Here to Here (2004)
+DJ Scud | GB | | Ambush! (2000)
+Rotator | DE | m | Hey You! (2005)
+Duran Duran Duran | US | | Very Pleasure (2005)
+Drumcorps | US | | Grist (2006)
+Xanopticon | US | | Liminal Space (2003)
+Ruby My Dear | FR | | Remains of Shapes to Come (2012); Form (2013)
+
+## Digital hardcore | digital-hardcore | 1994-2024 | Punk, breakbeats et guitares samplées dans le rouge : la révolte électronique partie de Berlin.
+Atari Teenage Riot | DE | fx | Delete Yourself (1994); The Future of War (1997); 60 Second Wipe Out (1999)
+Alec Empire | DE | | The Destroyer (1995); Intelligence and Sacrifice (2001)
+EC8OR | DE | fx | All of Us Can Be Rich... (1997); World Beaters (1998)
+Christoph De Babalon | DE | | If You're Into It, I'm Out of It (1997)
+Shizuo | DE | | Shizuo vs. Shizor (1997)
+Hanin Elias | DE | f | No Games No Fun (2003); In Flames (1995-1999) (2000)
+Nic Endo | US, DE | f | Cold Metal Perfection (2001)
+Cobra Killer | DE | f | 76/77 (2004); Cobra Killer (1998)
+Lolita Storm | GB | | Girls Fucking Shit Up (2000)
+The Mad Capsule Markets | JP | m | OSC-DIS (Oscillator in Distortion) (1999); 010 (2001)
+Ambassador21 | BY | fx | Fuck All $y$tem$ (2007); Human Rage (2016)
+Machine Girl | US | | The Ugly Art (2018); WLFGRL (2014); MG Ultra (2024)
+
+## Neurofunk | neurofunk | 2000-2025 | Techstep devenu ultra-technique : basses mutantes, sound design chirurgical, précision funk.
+@Ed Rush & Optical
+Noisia | NL | m | Split the Atom (2010); Outer Edges (2016)
+Black Sun Empire | NL | m | Driving Insane (2003); Cruel & Unusual (2005); Lights & Wires (2010)
+Phace | DE | m | Plastic Acid (2009); From Oblivion (2010)
+Spor | GB | | Caught in the Rhythm (2008, EP)
+Mefjus | AT | | Emulation (2015); Manifest (2018)
+Teddy Killerz | RU, UA | m | Rise of the Machines (2018, EP)
+Current Value | DE | | Back to the Machine (2010)
+Prolix | GB | | Diversions (2019)
+Bulletproof | GB | f | Death of the Underground (2019, EP)
+Gydra | RU | m | Tribe Will Rise (2018, EP)
+Neonlight | DE | m | Alpha (2017, EP)
+
+## Liquid funk | liquid-funk | 2000-2025 | La d&b soulful : accords jazz, voix soul, basses rondes (Hospital, Shogun, Liquicity).
+High Contrast | GB | | True Colours (2002); Tough Guys Don't Dance (2007); Confidential (2009)
+Calibre | GB | | Even If (2009); Shine a Light (2005); Musique Concrète (2001)
+London Elektricity | GB | m | Pull the Plug (1999); Billion Dollar Gravy (2003); Syncopated City (2008)
+Netsky | BE | | Netsky (2010); 2 (2012)
+Logistics | GB | | Now More Than Ever (2006); Reality Check (2009)
+Lenzman | NL | | Looking at the Stars (2014); A Little While Longer (2021)
+Fred V & Grafix | GB | m | Recognise (2014)
+Makoto | JP | | Souled Out (2011)
+Etherwood | GB | | Etherwood (2013); Blue Leaves (2014)
+Alix Perez | BE | | 1984 (2009); Chroma Chords (2013)
+Hybrid Minds | GB | m | Mountains (2013); Elements (2018)
+Riya | GB | f | Soul Train (2017, EP)
+Charlotte Plank | GB | f | InHer World (2023)
+
+## Jump-up | jump-up | 1996-2025 | D&b de dancefloor festive et sautillante : basses wobble, MCs et énergie brute.
+DJ Hype | GB | | Wiggle (2007, compil)
+Hazard | GB | | Machete Bass (2008, EP)
+Macky Gee | GB | | Moments (2018)
+Sub Zero | GB | | Bi Polar (2012, EP)
+DJ Fresh | GB | m | Kryptonite (2010); Escape from Planet Monday (2006) > Pendulum
+Taxman | GB | | Synthetic Visions (2014)
+Bou | GB | | Positive (2019, EP)
+Original Sin | GB | | Grow Your Wings (2009, compil)
+Pendulum | AU | m | Hold Your Colour (2005); In Silico (2008); Immersion (2010)
+Chase & Status | GB | m | No More Idols (2011); More Than Alot (2008); Brand New Machine (2013)
+Sigma | GB | m | Life (2015)
+
+## Halftime & d&b minimale | halftime-minimal-dnb | 2006-2025 | La d&b ralentie de moitié : espace, minimalisme, influences dubstep et hip-hop (Autonomic, Exit, Critical).
+@Alix Perez
+dBridge | GB | | The Gemini Principle (2008); Move Way (2014)
+Instra:mental | GB | m | Resolution 653 (2011)
+Ivy Lab | GB | m | Infinite Falls (2020); Death Don't Wait (2019, EP)
+Om Unit | GB | | Threads (2013); Inversions (2022)
+Fracture | GB | | Retrograde (2016)
+Sam Binga | GB | | Wasted Days (2015)
+Klein | GB | f | Lifetime (2019)
+
+## UK garage & 2-step | uk-garage-2-step | 1997-2003 | Rythmiques syncopées, basses chaleureuses, voix R&B pitchées : le son des raves londoniennes de la fin des 90s.
+MJ Cole | GB | | Sincere (2000)
+Artful Dodger | GB | m | It's All About the Stragglers (2000)
+Craig David | GB | | Born to Do It (2000)
+So Solid Crew | GB | fx | They Don't Know (2001)
+Todd Edwards | US | | Prima Edizione (2002, compil)
+Ms. Dynamite | GB | f | A Little Deeper (2002)
+Wookie | GB | | Wookie (2000)
+Sweet Female Attitude | GB | f | In Person (2001)
+Shanks & Bigfoot | GB | m | Swings and Roundabouts (2000)
+Sunship | GB | m | Is This Real (1998)
+Oxide & Neutrino | GB | m | Execute (2001)
+El-B | GB | | Locked On: El-B Presents (2004, compil)
+The Streets | GB | | * groupe
+
+## Grime | grime | 2002-2025 | Né à Bow, East London : 140 BPM, synthés glacials, MCs à la diction rapide.
+Dizzee Rascal | GB | | Boy in da Corner (2003); Showtime (2004); Tongue n' Cheek (2009)
+Wiley | GB | | Treddin' on Thin Ice (2004); Playtime Is Over (2007)
+Kano | GB | | Home Sweet Home (2005); Made in the Manor (2016); Hoodies All Summer (2019)
+Skepta | GB | | Konnichiwa (2016); Ignorance Is Bliss (2019)
+Stormzy | GB | | Gang Signs & Prayer (2017); Heavy Is the Head (2019); This Is What I Mean (2022)
+JME | GB | | Integrity> (2015); Grime MC (2019)
+Ghetts | GB | | Conflict of Interest (2021); Ghetto Gospel: The New Testament (2018)
+Lady Leshurr | GB | f | Queen's Speech (2016, EP)
+Shystie | GB | f | Diamond in the Dirt (2004)
+D Double E | GB | | Jackuum! (2018)
+Flowdan | GB | | Full Mood (2025, EP)
+Little Simz | GB | f |
+
+## Dubstep | dubstep | 2004-2012 | Croydon : sub-basses physiques, 140 BPM en halftime, espace et influence dub.
+Burial | GB | | Untrue (2007); Burial (2006); Antidawn (2022, EP)
+Skream | GB | | Skream! (2006); Outside the Box (2010)
+Benga | GB | | Diary of an Afro Warrior (2008); Newstep (2006)
+Mala | GB | | Mala in Cuba (2012); Return II Space (2011, EP)
+Kode9 & the Spaceape | GB | m | Memories of the Future (2006); Black Sun (2011)
+Loefah | GB | | Jungle Infiltrator (2004, EP)
+Coki | GB | | Don't Get It Twisted (2011, EP)
+Joker | GB | | The Vision (2011)
+Ikonika | GB | f | Contact, Love, Want, Have (2010); Aerotropolis (2013)
+Distance | GB | | My Demons (2007)
+Digital Mystikz | GB | m | Return II Space (2011, EP)
+Mary Anne Hobbs | GB | f | Warrior Queen (2007, compil)
+
+## Brostep & dubstep américain | brostep-american-dubstep | 2009-2016 | Le dubstep version stade : wobbles agressifs, drops métalliques.
+@Skrillex
+Rusko | GB | m | O.M.G.! (2010)
+Excision | CA | | X Rated (2011)
+Flux Pavilion | GB | | Tesla (2015)
+Zomboy | GB | | The Outbreak (2011, EP)
+Nero | GB | fx | Welcome Reality (2011); Between II Worlds (2015)
+Rezz | CA, UA | f | Mass Manipulation (2017); Certain Kind of Magic (2018)
+Virtual Riot | DE | | Simulation (2019)
+
+## Trap de festival | trap-edm | 2012-2023 | La trap d'Atlanta passée aux festivals : 808 énormes, cuivres géants et drops sans rappeur.
+TNGHT | GB, CA | m | TNGHT (2012, EP); II (2019)
+Baauer | US | | Aa (2016); Planet's Mad (2020)
+RL Grime | US | | VOID (2014); NOVA (2018)
+Flosstradamus | US | m | HDYNATION RADIO (2015)
+Yellow Claw | NL | | Blood for Mercy (2015); Los Amsterdam (2017)
+Alison Wonderland | AU | f | Awake (2018); Run (2015)
+What So Not | AU | | Not All the Beautiful Things (2018); Anomaly (2022)
+TroyBoi | GB | | Left Is Right (2017)
+Keys N Krates | CA | m | Cura (2018); Original Classic (2021)
+Ekali | CA | | A World Away (2020)
+
+## Future bass | future-bass | 2012-2020 | Accords de synthés modulés, voix découpées et basses gonflées : l'électro mélodique des années 2010.
+Flume | AU | | Flume (2012); Skin (2016)
+Porter Robinson | US | | Worlds (2014)
+San Holo | NL | | Album1 (2018)
+Cashmere Cat | NO | | 9 (2019)
+Louis the Child | US | m | Here for Now (2020)
+ODESZA | US | m | In Return (2014); A Moment Apart (2017)
+Mura Masa | GB | | Mura Masa (2017); R.Y.C (2020)
+Illenium | US | | Awake (2017); ASCEND (2019)
+Said the Sky | US | | Wide-Eyed (2018); Sentiment (2022)
+Jai Wolf | US, BD | | The Cure to Loneliness (2019)
+
+## Post-dubstep & future garage | post-dubstep-future-garage | 2009-2016 | Le dubstep devenu introspectif : voix soul découpées, silences, émotion.
+@Jamie xx
+@Burial
+James Blake | GB | | James Blake (2011); Overgrown (2013); Assume Form (2019)
+Mount Kimbie | GB | m | Crooks & Lovers (2010); Cold Spring Fault Less Youth (2013); Love What Survives (2017)
+SBTRKT | GB | | SBTRKT (2011)
+Joy Orbison | GB | | Still Slipping Vol. 1 (2021)
+Jessie Ware | GB | f | Devotion (2012); What's Your Pleasure? (2020); That! Feels Good! (2023)
+Sampha | GB | | Process (2017); Lahai (2023)
+Disclosure | GB | m | Settle (2013); Caracal (2015)
+FKA twigs | GB | f | LP1 (2014); Magdalene (2019); Eusexua (2025)
+
+## Wonky & glitch hop | wonky-glitch-hop | 2001-2011 | Beats de travers, synthés baveux et rythmes hachés : le hip-hop instrumental passé à l'électronique.
+@Joker
+Prefuse 73 | US | | Vocal Studies + Uprock Narratives (2001)
+Dabrye | US | | Two/Three (2006)
+Hudson Mohawke | GB | | Butter (2009)
+Rustie | GB | | Glass Swords (2011)
+Machinedrum | US | | Room(s) (2011)
+Zomby | GB | | Where Were U in '92? (2008); Dedication (2011)
+Nosaj Thing | US | | Drift (2009); Home (2012)
+Dorian Concept | AT | | When Planets Explode (2009); Joined Ends (2014)
+The Glitch Mob | US | m | Drink the Sea (2010); Love Death Immortality (2014)
+Lorn | US | | Nothing Else (2010); Ask the Dust (2012)
+
+## UK funky & bassline | uk-funky-bassline | 2006-2012 | Percussions afro-house et basses saturées : les clubs de Sheffield et Londres.
+T2 | GB | | The Heartbroken EP (2007, EP)
+H "Two" O | GB | m | The Sound of Bassline (2008, compil)
+Crazy Cousinz | GB | m | This Is UK Funky House, Volume 1 (2009, compil)
+Roska | GB | m | Rinse:12 (2010, compil)
+Cooly G | GB | f | Playin' Me (2012)
+Flava D | GB | f | Hold On (2016, EP)
+Funky Dee | GB | m | Are You Gunna Bang Doe? (2010, EP)
+DJ Q | GB | | Ineffable (2014)
+Donae'o | GB | | Party Hard (2009)
+Katy B | GB | f | On a Mission (2011); Little Red (2014)
+Funkystepz | GB | | Trouble EP (2012, EP)
+
+## Footwork & juke | footwork-juke | 2008-2018 | Le son de Chicago à 160 BPM : syncopes vertigineuses, battles de danse.
+DJ Rashad | US | | Double Cup (2013); I Don't Give a Fuck (2013, EP)
+RP Boo | US | | Legacy (2013); Fingers, Bank Pads & Shoe Prints (2015)
+Traxman | US | | Da Mind of Traxman (2012)
+DJ Spinn | US | m | Spinn Mode (2014)
+Jlin | US | f | Dark Energy (2015); Black Origami (2017); Akoma (2024)
+DJ Paypal | US | | Sold Out (2015)
+DJ Nate | US | | Da Trak Genious (2010)
+Jana Rush | US | f | Painful Enlightenment (2021)
+
+## Baltimore & Jersey club | baltimore-jersey-club | 2001-2025 | Kicks au galop, voix hachées et samples en boucle : la club music de Baltimore, puis celle de Newark.
+DJ Technics | US | | King of Club Tracks, Volume One (2001)
+Blaqstarr | US | | King of Roq (2008)
+DJ Sliink | US | | Vibrate (2012, EP)
+Nadus | US | | Broke City (2014, EP)
+UNIIQU3 | US | f | Heartbeats (2021, EP); Phase 3 (2018, EP)
+TT the Artist | US | f | Bxrthday (2017); Art Royalty (2015)
+Cookiee Kawaii | US | f | Vanice (2021); Club Soda, Vol. 2 (2020)
+Bandmanrill | US | | Club Godfather (2022)
+
+## Bass music globale | global-bass-music | 2005-2025 | Club music hybride : baile funk, moombahton, dancehall, gqom, sons du Sud global.
+@Kode9 & the Spaceape
+@DJ Lag
+@M.I.A.
+@Buraka Som Sistema
+Major Lazer | US, JM | m | Guns Don't Kill People... Lazers Do (2009); Peace Is the Mission (2015)
+Fatima Al Qadiri | KW | f | Asiatisch (2014); Genre-Specific Xperience (2011, EP)
+Gaika | GB | | Basic Volume (2018)
+DJ /rupture | US | | * solo

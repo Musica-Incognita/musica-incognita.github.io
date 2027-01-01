@@ -342,7 +342,7 @@ function heroClick() {
 // as :root tokens in the #dyn sheet (never a style attribute); the CSS derives the height of the sticky block from them.
 // Mobile: heights of the header and of the title (ranking, map), below which some bands stay stuck
 const DYN = document.head.appendChild(Object.assign(document.createElement('style'), { id: 'dyn' }));
-const pgSize = new ResizeObserver(() => { const ph = $('#main .ph'), ln = $('#main .ph-line'), ft = $('#main .foot'), sub = $('.art-s') && $('#main .ph > .sub-t');
+const pageSizes = () => { const ph = $('#main .ph'), ln = $('#main .ph-line'), ft = $('#main .foot'), sub = $('.art-s') && $('#main .ph > .sub-t');
   const h = e => e ? e.getBoundingClientRect().height : 0;  // exact heights (fractions of a pixel): no scrolling by one pixel
   const css = `--top-h:${h($('header'))}px;--title-h:${h($('.ph-t'))}px` + ($('#main :is(.pg,.gr-line)') && ph && ft
     ? `;--band-h:${h(ph) + h(ln)}px;--sub-h:${h(sub)}px;--foot-h:${h(ft) + parseFloat(getComputedStyle($('#main')).paddingBottom)}px` : '');
@@ -350,7 +350,8 @@ const pgSize = new ResizeObserver(() => { const ph = $('#main .ph'), ln = $('#ma
   // bottom of what stays stuck at the top (header, then band, title or figures, depending on the page and the screen): the focus stops below it (scroll-padding)
   const stuck = Math.max(...['header', '#main .ph', '#main .ph-t', '#main .ph-line', '#main .figs', '#main .gr-line'].map(s => $(s)).filter(e => e && getComputedStyle(e).position === 'sticky')
     .map(e => parseFloat(getComputedStyle(e).top) + h(e)));
-  DYN.textContent = `:root{${css};--stuck-h:${stuck}px}`; });
+  DYN.textContent = `:root{${css};--stuck-h:${stuck}px}`; };
+const pgSize = new ResizeObserver(pageSizes);
 
 function render() {
   // page and id of the address; a badly encoded id (lone “%”) becomes not found
@@ -418,7 +419,8 @@ $('#rnd').onclick = () => { resetFilters(); go(randomPage()); };
 // classical site: filters different from those one is leaving forget the expanded lists and bands, like a change of filter
 window.addEventListener('popstate', () => { const was = JSON.stringify(st); drawer(false); settingsOpen(false); readFilters();
   if (isClassical && JSON.stringify(st) !== was) resetLimits(); render(); focusPage();
-  const m = $('.pg-main'); if (m) m.scrollTop = innerTop.get(history.state?.key) || 0; });
+  // heights measured at once: without them, the central part is too tall for a while and its scrolling is cut short
+  const m = $('.pg-main'); if (m) { pageSizes(); m.scrollTop = innerTop.get(history.state?.key) || 0; } });
 // a click on an internal link changes page without reloading (middle click, Ctrl, Cmd: normal behaviour)
 document.addEventListener('click', e => {
   if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;

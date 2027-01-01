@@ -7,9 +7,9 @@
 # FAMILY Hard rock, Heavy metal & Grunge | hard-rock-heavy-metal-grunge
 # FAMILY Metal | metal
 # FAMILY Punk | punk
+# FAMILY House, Techno & Dance | house-techno-dance
 # FAMILY Électronique | electronic
-# FAMILY Drum & bass | drum-bass
-# FAMILY Bass music | bass-music
+# FAMILY Drum & bass, Bass music | drum-bass
 # FAMILY Hip-Hop, Rap, R&B | hip-hop-rap-rnb
 # FAMILY Soul & Funk | soul-funk
 # FAMILY Jazz | jazz

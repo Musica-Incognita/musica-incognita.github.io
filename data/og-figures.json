@@ -1,8 +1,8 @@
 {
 "site": {
-"subgenres": 565,
-"artists": 6071,
-"albums": 9377,
+"subgenres": 593,
+"artists": 6426,
+"albums": 9929,
 "countries": 190
 },
 "families": {
@@ -152,83 +152,105 @@
 ],
 "artists": 350
 },
+"house-techno-dance": {
+"subs": [
+"italo-disco",
+"balearic-cosmic-disco",
+"freestyle",
+"electro-detroit-miami",
+"chicago-house",
+"ghetto-house-ghettotech",
+"acid-house",
+"new-beat-belgian-techno",
+"new-york-house-garage-house",
+"deep-house",
+"french-touch",
+"progressive-house",
+"tech-house",
+"microhouse",
+"minimal-techno",
+"lo-fi-house-outsider-house",
+"detroit-techno",
+"european-techno",
+"industrial-techno",
+"dub-techno",
+"early-trance",
+"trance",
+"goa-trance",
+"psytrance",
+"gabber-hardcore",
+"frenchcore-free-party",
+"hardstyle-happy-hardcore",
+"eurodance",
+"big-beat",
+"electroclash",
+"nu-disco-french-electro",
+"electro-house",
+"edm",
+"big-room-house",
+"tropical-house",
+"melodic-house-techno",
+"deconstructed-club"
+],
+"artists": 428
+},
 "electronic": {
 "subs": [
 "berlin-school-cosmic-music",
 "ambient",
 "kankyo-ongaku",
-"italo-disco",
-"balearic-cosmic-disco",
-"nu-disco-french-electro",
-"french-touch",
-"electroclash",
 "minimal-synth",
 "ebm-electro-industrial",
 "aggrotech-electro-industrial",
-"electro-detroit-miami",
-"freestyle",
-"chicago-house",
-"acid-house",
-"new-york-house-garage-house",
-"deep-house",
-"progressive-house-tech-house",
-"lo-fi-house-outsider-house",
-"microhouse-minimal",
-"detroit-techno",
-"european-techno",
-"dub-techno",
-"trance",
-"goa-psytrance",
-"gabber-hardcore",
-"hardstyle-happy-hardcore",
-"big-beat",
+"futurepop",
+"power-noise",
 "90s-uk-electronica-rave",
+"ambient-house-techno",
+"psybient-ambient-dub",
 "idm",
+"folktronica",
 "trip-hop",
 "downtempo-nu-jazz",
+"broken-beat",
 "chiptune-bitpop",
 "hauntology",
 "synthwave",
+"darksynth",
 "chillwave",
 "vaporwave",
 "witch-house",
-"2010s-melodic-electronic",
-"edm-electro-house",
-"big-room-house",
-"tropical-house",
-"deconstructed-club"
+"2010s-melodic-electronic"
 ],
-"artists": 459
+"artists": 295
 },
 "drum-bass": {
 "subs": [
 "breakbeat-hardcore-uk-rave",
+"breaks",
 "jungle",
 "intelligent-dnb",
 "techstep",
 "drill-n-bass",
 "breakcore",
+"digital-hardcore",
 "neurofunk",
 "liquid-funk",
 "jump-up",
-"halftime-minimal-dnb"
-],
-"artists": 94
-},
-"bass-music": {
-"subs": [
+"halftime-minimal-dnb",
 "uk-garage-2-step",
 "grime",
 "dubstep",
 "brostep-american-dubstep",
+"trap-edm",
 "future-bass",
 "post-dubstep-future-garage",
 "wonky-glitch-hop",
 "uk-funky-bassline",
 "footwork-juke",
+"baltimore-jersey-club",
 "global-bass-music"
 ],
-"artists": 90
+"artists": 245
 },
 "hip-hop-rap-rnb": {
 "subs": [
@@ -410,7 +432,6 @@
 "art-pop",
 "new-age-celtic-music",
 "90s-pop",
-"eurodance",
 "80s-singer-songwriters",
 "90s-singer-songwriters",
 "90s-women-singer-songwriters",
@@ -428,7 +449,7 @@
 "hyperpop-pc-music",
 "latin-pop"
 ],
-"artists": 435
+"artists": 414
 },
 "asian-pop": {
 "subs": [
@@ -507,6 +528,7 @@
 "salsa",
 "bachata-merengue",
 "cumbia-chicha",
+"digital-cumbia",
 "andean-afro-peruvian-music",
 "nueva-cancion-latin-folk",
 "candombe-uruguayan-music",
@@ -520,6 +542,7 @@
 "axe-samba-reggae",
 "sertanejo",
 "funk-carioca",
+"tecnobrega",
 "latin-rock-rock-en-espanol",
 "60s-70s-argentine-rock",
 "argentine-rock-since-1980",
@@ -530,7 +553,7 @@
 "flamenco-nuevo-flamenco",
 "reggaeton-urbano-latino"
 ],
-"artists": 356
+"artists": 374
 },
 "africa": {
 "subs": [
@@ -544,14 +567,18 @@
 "congolese-rumba-soukous",
 "makossa-central-africa",
 "lusophone-african-music",
+"kuduro-batida",
 "ethiopian-music-ethio-jazz",
 "east-southern-africa",
+"singeli",
 "chimurenga-jit",
 "south-african-music",
-"kwaito-gqom-afro-house",
+"kwaito",
+"gqom",
+"afro-house",
 "amapiano"
 ],
-"artists": 163
+"artists": 200
 },
 "middle-east-maghreb-asia": {
 "subs": [
@@ -642,6 +669,7 @@
 "70s-80s-romanian-rock",
 "romanian-folk",
 "romanian-moldovan-alternative",
+"romanian-popcorn",
 "60s-80s-hungarian-beat-rock",
 "hungarian-underground-alternative",
 "czech-song-folk",
@@ -660,7 +688,7 @@
 "90s-2000s-russian-pop",
 "russian-indie-electronic"
 ],
-"artists": 255
+"artists": 265
 },
 "experimental-soundtracks": {
 "subs": [

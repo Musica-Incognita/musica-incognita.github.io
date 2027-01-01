@@ -1,0 +1,359 @@
+# Électronique : sous-genres et artistes (format : docs/data.fr.md, « Format des seeds »).
+
+# FAMILY Électronique
+
+## Berlin school & musique planante | berlin-school-cosmic-music | 1972-1985 | Séquenceurs hypnotiques, nappes de Moog : le cosmos synthétique.
+Tangerine Dream | DE | fx | Phaedra (1974); Rubycon (1975); Stratosfear (1976)
+Klaus Schulze | DE | | Timewind (1975); Irrlicht (1972); Moondawn (1976)
+Jean-Michel Jarre | FR | | Oxygène (1976); Équinoxe (1978); Zoolook (1984)
+Vangelis | GR | | Blade Runner (1994, BO); Heaven and Hell (1975); Albedo 0.39 (1976)
+Manuel Göttsching | DE | | E2-E4 (1984); Inventions for Electric Guitar (1975)
+Isao Tomita | JP | | Snowflakes Are Dancing (1974); The Planets (1976)
+Edgar Froese | DE | | Aqua (1974)
+Software | DE | m | Digital-Dance (1988)
+Emeralds | US | m | * groupe
+
+## Ambient | ambient | 1975-2010 | Musique d'ameublement et de paysages : à écouter attentivement ou à oublier.
+@Grouper : A I A : Alien Observer
+@Suzanne Ciani
+Brian Eno | GB | | Ambient 1: Music for Airports (1978); Apollo: Atmospheres and Soundtracks (1983); Another Green World (1975)
+Harold Budd | US | | The Pavilion of Dreams (1978); The Plateaux of Mirror (1980)
+Global Communication | GB | m | 76:14 (1994)
+Stars of the Lid | US | m | And Their Refinement of the Decline (2007); The Tired Sounds of Stars of the Lid (2001)
+William Basinski | US | | The Disintegration Loops (2002)
+André 3000 | US | m | New Blue Sun (2023)
+Laraaji | US | | Ambient 3: Day of Radiance (1980)
+Biosphere | NO | | Substrata (1997); Patashnik (1994)
+Jon Hassell | US | | Fourth World, Vol. 1: Possible Musics (1980)
+Gigi Masin | IT | | Wind (1986)
+Huerco S. | US | | * solo
+Julianna Barwick | US | f | * solo
+Nuno Canavarro | PT | | * solo
+Joanna Brouk | US | f | Sounds of the Sea (1981)
+Laurel Halo | US | f | Quarantine (2012); Dust (2017); Atlas (2019)
+Steve Roach | US | | * solo
+Eluvium | US | | * solo
+
+## Ambient japonais (kankyō ongaku) | kankyo-ongaku | 1980-1990 | La « musique d'environnement » japonaise des années 80, redécouverte récemment.
+@Haruomi Hosono
+Hiroshi Yoshimura | JP | | Music for Nine Post Cards (1982); Green (1986); Surround (1986)
+Midori Takada | JP | f | Through the Looking Glass (1983)
+Satoshi Ashikawa | JP | | Still Way (1982)
+Yoshio Ojima | JP | | Une Collection des Chainons I (1988)
+Inoyama Land | JP | m | Danzindan-Pojidon (1983)
+Joe Hisaishi | JP | | Information (1982); Spirited Away (2001, BO); My Neighbor Totoro (1988, BO)
+Yutaka Hirose | JP | | Soundscape 2: Nova (1986)
+Takashi Kokubo | JP | | Get at the Wave (1987)
+Motohiko Hamase | JP | | Intaglio (1986); ♯Notes of Forestry (1988)
+Yasuaki Shimizu | JP | | Music for Commercials (1987)
+Interior | JP | | Interior (1982); Design (1987)
+
+## Minimal synth | minimal-synth | 1980-1987 | Synthés bon marché, boîtes à rythmes et voix froides : la cold wave domestique des cassettes du début des années 80.
+@Kas Product
+@Martin Dupont
+Mathématiques Modernes | FR | fx | Les Visiteurs du soir (1981)
+Ike Yard | US | m | Ike Yard (1982)
+Solid Space | GB | m | Space Museum (1982)
+Absolute Body Control | BE | m | Absolute Body Control (1981); Figures (1983)
+Oppenheimer Analysis | GB | m | New Mexico (1982)
+John Bender | US | | I Don't Remember Now / I Don't Want to Talk About It (1980); Plaster Falling (1981)
+Snowy Red | BE | | Snowy Red (1981); The Right to Die (1982)
+Ruth | FR | | Polaroïd/Roman/Photo (1985) [groupe]
+
+## EBM & électro-indus | ebm-electro-industrial | 1981-1995 | Electronic Body Music : séquences martiales, voix aboyées, dancefloor sombre.
+Front 242 | BE | m | Official Version (1987); Front by Front (1988); Geography (1982)
+DAF | DE | m | Alles ist gut (1981); Gold und Liebe (1981) [groupe]
+Nitzer Ebb | GB | m | That Total Age (1987); Belief (1989)
+Skinny Puppy | CA | m | Too Dark Park (1990); VIVIsectVI (1988); Mind: The Perpetual Intercourse (1986)
+Front Line Assembly | CA | m | Caustic Grip (1990); Tactical Neural Implant (1992)
+Die Krupps | DE | m | Volle Kraft voraus! (1982); II – The Final Option (1993)
+Laibach | SI | m | Opus Dei (1987); Kapital (1992)
+Youth Code | US | fx | Youth Code (2013); A Place to Stand (2016)
+Lords of Acid | BE | fx | Lust (1991)
+Praga Khan | BE | m | Twenty First Century Skizo (1996)
+Telex | BE | m | Looking for Saint-Tropez (1979)
+
+## Aggrotech & électro-industriel | aggrotech-electro-industrial | 1990-2007 | L'EBM rendue plus agressive : voix distordues, rythmes martiaux, nappes sombres.
+@Skinny Puppy
+@Front Line Assembly
+:wumpscut: | DE | m | Bunkertor 7 (1995)
+Velvet Acid Christ | US | m | Fun with Knives (1999)
+Suicide Commando | BE | m | Mindstrip (2000)
+Hocico | MX | m | Signos de aberración (2002)
+Combichrist | NO, US | m | Joy of Gunz (2003)
+Leæther Strip | DK | | Solitary Confinement (1992); Underneath the Laughter (1993)
+Funker Vogt | DE | | Execution Tracks (1998); Maschine Zeit (2000)
+Psyclon Nine | US | | Divine Infekt (2003); Crwn Thy Frnicatr (2006)
+Unter Null | US | f | The Failure Epiphany (2005)
+Agonoize | DE | | 999 (2005); Sieben (2007)
+
+## Futurepop | futurepop | 1998-2018 | L'EBM devenue mélodique : nappes de trance, refrains synth-pop et mélancolie des pistes noires allemandes et scandinaves.
+VNV Nation | GB | m | Empires (1999); Futureperfect (2002); Praise the Fallen (1998)
+Covenant | SE | m | United States of Mind (2000); Northern Light (2002)
+Apoptygma Berzerk | NO | | Welcome to Earth (2000); 7 (1996)
+Assemblage 23 | US | | Defiance (2002); Failure (2001); Storm (2004)
+Icon of Coil | NO | m | The Soul Is in the Software (2002); Serenity Is the Devil (2000)
+And One | DE | m | Spot (1993); Bodypop (2006)
+Project Pitchfork | DE | | Eon:Eon (1998); Daimonion (2001)
+Mesh | GB | m | Who Watches Over Me? (2002); We Collide (2006)
+Neuroticfish | DE | m | Les Chansons Neurotiques (2002); Gelb (2005)
+Colony 5 | SE | | Lifeline (2002); Structures (2003)
+Seabound | DE | m | No Sleep Demon (2001); Double-Crosser (2006)
+Rotersand | DE | m | Truth Is Fanatic (2003); Welcome to Goodbye (2005)
+Ayria | CA | f | Flicker (2005); Debris (2003)
+Solitary Experiments | DE | m | Mind Over Matter (2005); Phenomena (2013)
+
+## Power noise | power-noise | 1988-2010 | Le bruit mis en rythme : percussions saturées, boucles mécaniques et transe industrielle.
+Esplendor Geométrico | ES | m | Mekano-Turbo (1988); Kosmos Kino (1988)
+Imminent Starvation | BE | | Nord (1999); Human Dislocation (1997)
+Converter | US | | Shock Front (1999); Blast Furnace (2000); Exit Ritual (2003)
+Winterkälte | DE | m | Drum 'n' Noise (1999); Disturbance (2004)
+Synapscape | DE | m | So What (1999); Positive Pop (2001)
+Sonar | BE | m | Remote Assault (2000); Volt Control (2003)
+Noisex | DE | | Ignarrogance (1998); Over and Out (1997)
+Ah Cama-Sotz | BE | | La Procesión de la Sangre (2002); Terra infernalis (1999)
+Xotox | DE | | Lichtlos (2003); Die Unruhe (2004)
+Terrorfakt | US | | Cold Steel World (2004); Teethgrinder (2006)
+Iszoloscope | CA | | Au Seuil du Néant (2003); The Audient Void (2005)
+
+## Electronica & rave UK 90s | 90s-uk-electronica-rave | 1991-2000 | Les grands albums électroniques britanniques des années 90.
+@Orbital
+@The Orb
+Underworld | GB | m | Dubnobasswithmyheadman (1994); Second Toughest in the Infants (1996); Beaucoup Fish (1999)
+Leftfield | GB | m | Leftism (1995); Rhythm and Stealth (1999)
+The Future Sound of London | GB | m | Lifeforms (1994); Accelerator (1992); Dead Cities (1996)
+LFO | GB | m | Frequencies (1991); Advance (1996); Sheath (2003) [groupe]
+The Sabres of Paradise | GB | m | Haunted Dancehall (1994); Sabresonic (1993)
+The Grid | GB | m | Evolver (1994); 456 (1992)
+Moby | US | | Play (1999); Everything Is Wrong (1995)
+Björk | IS | f | Homogenic (1997); Post (1995); Debut (1993)
+Röyksopp | NO | m | Melody A.M. (2001); The Understanding (2005)
+
+## Ambient house & ambient techno | ambient-house-techno | 1990-1998 | La musique des salles de repos des raves : nappes, samples rêveurs et pulsation lointaine, à écouter allongé.
+@Aphex Twin
+@Global Communication
+@The Future Sound of London
+@Biosphere
+The Orb | GB | m | The Orb's Adventures Beyond the Ultraworld (1991); U.F.Orb (1992)
+The KLF | GB | m | * groupe
+The Irresistible Force | GB | | Flying High (1992); Global Chillage (1994)
+System 7 | GB | fx | System 7 (1991); Power of Seven⁷ (1995) [groupe]
+Ultramarine | GB | m | Every Man and Woman Is a Star (1992); United Kingdoms (1993) [groupe]
+The Higher Intelligence Agency | GB | | Colourform (1993); Freefloater (1995)
+B12 | GB | m | Electro-Soma (1993); Time Tourist (1996)
+Sun Electric | DE | m | Kitchen (1993); Present (1996)
+Pete Namlook | DE | | The Dark Side of the Moog (1994)
+Speedy J | NL | | Ginger (1993); G Spot. (1995)
+
+## Psybient & ambient dub | psybient-ambient-dub | 1994-2022 | Le versant calme de la trance psychédélique : basses dub, nappes cosmiques et voyages immobiles.
+@Shpongle
+Banco de Gaia | GB | | Last Train to Lhasa (1995); Maya (1994)
+Ott | GB | | Blumenkraft (2003); Skylon (2008); Mir (2011)
+Carbon Based Lifeforms | SE | m | Hydroponic Garden (2003); World of Sleepers (2006); Interloper (2010)
+Solar Fields | SE | | Movements (2009); Leaving Home (2005)
+Entheogenic | FR | m | Spontaneous Illumination (2003); Dialogue of the Speakers (2005)
+Aes Dana | FR | | Season 5 (2002); Leylines (2009); Pollen (2012)
+Asura | FR | | Lost Eden (2002); Life² (2007)
+Younger Brother | GB | | A Flock of Bleeps (2003); The Last Days of Gravity (2007)
+Bluetech | US | | Sines and Singularities (2005); The Divine Invasion (2009)
+Kaya Project | GB | | Walking Through (2004); Elixir (2005)
+Androcell | US | | Efflorescence (2006); Entheomythic (2010)
+Ishq | GB | | Orchid (2000); And Awake (2011)
+Desert Dwellers | US | m | The Great Mystery (2015); Breath (2019)
+
+## IDM | idm | 1992-2005 | Intelligent Dance Music : la techno écoutée au casque, structures cérébrales et mélodies abstraites.
+Aphex Twin | GB | m | Selected Ambient Works 85–92 (1992); Richard D. James Album (1996); Selected Ambient Works Volume II (1994)
+Autechre | GB | m | Tri Repetae (1995); Incunabula (1993); Amber (1994)
+Boards of Canada | GB | m | Music Has the Right to Children (1998); Geogaddi (2002); Tomorrow's Harvest (2013)
+Squarepusher | GB | | Hard Normal Daddy (1997); Feed Me Weird Things (1996); Ultravisitor (2004)
+µ-Ziq | GB | | Lunatic Harness (1997)
+Plaid | GB | m | Not for Threes (1997); Rest Proof Clockwork (1999)
+The Black Dog | GB | m | Bytes (1993); Spanners (1995)
+Bola | GB | | Soup (1998)
+Telefon Tel Aviv | US | m | Fahrenheit Fair Enough (2001)
+Mira Calix | ZA, GB | f | One on One (2000); Skimskitta (2003)
+Max Tundra | GB | | * solo
+Mouse on Mars | DE | m | * groupe
+Oval | DE | m | * groupe
+Skee Mask | DE | | * solo
+Fire-Toolz | US | f | Rainbow Bridge (2020); Eternal Home (2021)
+Clark | GB | | * solo
+Kid606 | US | | * solo
+Matmos | US | | * groupe
+Two Lone Swordsmen | GB | | * groupe
+Seefeel | GB | | * groupe
+Leila | GB, IR | f | * solo
+Anthony Manning | GB | m | * solo
+Arovane | DE | | * solo
+Blectum from Blechdom | US | | * groupe
+
+## Folktronica | folktronica | 1999-2013 | Guitares acoustiques, boîtes à musique et voix fragiles passées dans l'ordinateur : l'électronique au coin du feu.
+@Four Tet
+@Caribou
+@The Books
+múm | IS | fx | Finally We Are No One (2002); Yesterday Was Dramatic – Today Is OK (1999)
+Tunng | GB | fx | Comments of the Inner Chorus (2006); Mother's Daughter and Other Songs (2005); Good Arrows (2007)
+Juana Molina | AR | f | Tres cosas (2004); Son (2006); Un día (2008)
+Bibio | GB | | Ambivalence Avenue (2009); Fi (2005)
+Colleen | FR | f | The Golden Morning Breaks (2005); Everyone Alive Wants Answers (2003)
+Isan | GB | m | Lucky Cat (2001); Meet Next Life (2004)
+Psapp | GB | fx | Tiger, My Friend (2004); The Only Thing I Ever Wanted (2006)
+Fridge | GB | m | Happiness (2000); The Sun (2007)
+Minotaur Shock | GB | | Chiff-Chaffs & Willow Warblers (2001); Maritime (2005)
+Adem | GB | | Homesongs (2004); Love and Other Planets (2006)
+
+## Trip-hop | trip-hop | 1991-2000 | Le Bristol sound : hip-hop ralenti, basses dub, voix soul et mélancolie cinématographique.
+Massive Attack | GB | m | Mezzanine (1998); Blue Lines (1991); Protection (1994)
+Portishead | GB | fx | Dummy (1994); Third (2008); Portishead (1997)
+Tricky | GB | | Maxinquaye (1995); Pre-Millennium Tension (1996)
+Morcheeba | GB | fx | Big Calm (1998); Who Can You Trust? (1996)
+Sneaker Pimps | GB | fx | Becoming X (1996)
+Lamb | GB | fx | Lamb (1996); Fear of Fours (1999)
+Hooverphonic | BE | fx | Blue Wonder Power Milk (1998); The Magnificent Tree (2000)
+Martina Topley-Bird | GB | f | Quixotic (2003)
+Mono (UK) | GB | fx | Formica Blues (1997)
+Moloko | GB, IE | fx | Things to Make and Do (2000); I Am Not a Doctor (1998)
+Beth Gibbons | GB | f | Lives Outgrown (2024); Out of Season (2002)
+Goldfrapp | GB | fx | * groupe
+@Ulver : Perdition City
+Chinese Man | FR | m | Racing with the Sun (2011); Shikantaza (2017) [groupe] > DJ Shadow, Bonobo
+Archive | GB | | You All Look the Same to Me (2002) > Massive Attack, Portishead
+
+## Downtempo & nu jazz | downtempo-nu-jazz | 1994-2010 | Électronique feutrée, samples jazz et bossa, cocktail et canapé.
+@Air
+@St Germain
+@Hooverphonic
+Kruder & Dorfmeister | AT | m | The K&D Sessions (1998)
+Thievery Corporation | US | m | The Mirror Conspiracy (2000); Sounds from the Thievery Hi-Fi (1996)
+Bonobo | GB | | Black Sands (2010); Migration (2017); Days to Come (2006)
+Zero 7 | GB | m | Simple Things (2001); When It Falls (2004)
+Nightmares on Wax | GB | m | Smokers Delight (1995); Carboot Soul (1999)
+The Cinematic Orchestra | GB | m | Ma Fleur (2007); Every Day (2002)
+Lemon Jelly | GB | m | Lost Horizons (2002)
+Goldfish | ZA | m | Perceptions of Pacha (2006); Caught in the Loop (2008); Get Busy Living (2010) [groupe] > Bonobo, Parov Stelar
+Hiroshi Fujiwara | JP | m | Nothing Much Better to Do (1994)
+Kraak & Smaak | NL | m | Boogie Angst (2005)
+Wax Tailor | FR | | Hope & Sorrow (2007) > Chinese Man
+Groove Armada | GB | | * groupe
+Jaga Jazzist | NO | fx | A Livingroom Hush (2001)
+
+## Broken beat | broken-beat | 1998-2019 | L'ouest de Londres casse la house : rythmes boiteux, accords de jazz-funk et basses de sound system.
+@4hero
+Bugz in the Attic | GB | | Back in the Doghouse (2006)
+New Sector Movements | GB | | Download This (2001)
+Dego | GB | | A Wha' Him Deh Pon? (2011); Too Much (2019)
+Kaidi Tatham | GB | | In Search Of Hope (2008); It's a World Before You (2018)
+Domu | GB | | Return of the Rogue (2005)
+Jazzanova | DE | m | In Between (2002)
+Recloose | US, NZ | | Cardiology (2002); Hiatus on the Horizon (2005)
+Mark de Clive-Lowe | NZ | | Tide's Arising (2004); Journey 2 The Light (2007)
+Nubian Mindz | GB | | Outside In (2005); Downside Up (2008)
+Silhouette Brown | GB | | Silhouette Brown (2005)
+Vanessa Freeman | GB | f | Shades (2004)
+
+## Chiptune & bitpop | chiptune-bitpop | 2004-2014 | Les puces sonores des consoles et des Game Boy détournées en instruments : mélodies 8 bits, pop et punk.
+YMCK | JP | fx | Family Music (2004)
+Bit Shifter | US | m | Information Chase (2006)
+Anamanaguchi | US | m | Dawn Metropolis (2009); Endless Fantasy (2013)
+Disasterpeace | US | | Fez (2012, BO)
+Chipzel | GB | f | Spectra (2013)
+Slagsmålsklubben | SE | m | Sagan om konungens årsinkomst (2004); Boss for Leader (2007)
+Sabrepulse | GB | | Chipbreak Wars (2006); Turbo City (2008)
+Dubmood | SE | | C'était mieux en RDA (2007)
+Nullsleep | US | | Unconditional Acceleration (2008)
+I Fight Dragons | US | | KABOOM! (2011)
+
+## Hauntology | hauntology | 1999-2018 | Souvenirs déformés de la télévision éducative, des bibliothèques sonores et des bals d'antan : la nostalgie qui hante.
+@Boards of Canada
+The Caretaker | GB | | Selected Memories from the Haunted Ballroom (1999); An Empty Bliss Beyond This World (2011)
+Belbury Poly | GB | | The Willows (2004)
+The Focus Group | GB | m | We Are All Pan's People (2007)
+The Advisory Circle | GB | | Other Channels (2008)
+Pye Corner Audio | GB | | Sleep Games (2012)
+Position Normal | GB | | Stop Your Nonsense (1999)
+Philip Jeck | GB | | Stoke (2002); An Ark for the Listener (2010)
+Mordant Music | GB | | Dead Air (2006)
+Moon Wiring Club | GB | | An Audience of Art Deco Eyes (2007); A Spare Tabby at the Cat's Wedding (2010)
+Concretism | GB | | For Concrete and Country (2018)
+
+## Synthwave | synthwave | 2008-2020 | La nostalgie des années 80 : synthés de films d'action, néons et VHS.
+Kavinsky | FR | | OutRun (2013); Reborn (2022)
+@Perturbator
+@Carpenter Brut
+College | FR | | Secret Diary (2008); Northern Council (2011)
+Com Truise | US | | Galactic Melt (2011); Iteration (2017)
+The Midnight | US | m | Endless Summer (2016); Kids (2018)
+Gunship | GB | m | Gunship (2015); Dark All Day (2018)
+Lazerhawk | US | | Redline (2010)
+FM-84 | US | | Atlas (2016)
+
+## Darksynth | darksynth | 2012-2024 | La synthwave côté film d'horreur : synthés saturés, riffs de metal et courses-poursuites dans la nuit.
+Perturbator | FR | | Dangerous Days (2014); The Uncanny Valley (2016); Lustful Sacraments (2021)
+Carpenter Brut | FR | | Trilogy (2015, compil); Leather Teeth (2018)
+GosT | US | | Non Paradisi (2016); Behemoth (2015); Possessor (2018)
+Dance with the Dead | US | m | Loved to Death (2018); Out of Body (2013); The Shape (2016)
+Mega Drive | US | | 198XAD (2014); 199XAD (2019)
+Dan Terminus | FR | | The Wrath of Code (2015); Automated Refrains (2017)
+Daniel Deluxe | DK | | Corruptor (2016); Instruments of Retribution (2017)
+Magic Sword | US | | Volume 1 (2015); Endless (2020)
+Volkor X | FR | | This Means War (2016); This is Our Planet Now (2020)
+Hollywood Burns | FR | | Invaders (2018); The Age of the Saucers (2021)
+Tommy '86 | FR | | Transhumanism (2016)
+Lazerpunk | HU | | BLACK LAMBO (2019, EP)
+
+## Chillwave | chillwave | 2009-2012 | Synthés délavés, nostalgie estivale, production lo-fi.
+Toro y Moi | US | | Causers of This (2010); Underneath the Pine (2011); Anything in Return (2013)
+Washed Out | US | | Within and Without (2011); Life of Leisure (2009, EP)
+Neon Indian | US | fx | Psychic Chasms (2009); Era Extraña (2011)
+Memory Tapes | US | | Seek Magic (2009)
+Small Black | US | m | New Chain (2010)
+Tycho | US | | Dive (2011) > Boards of Canada
+Blackbird Blackbird | US | | Summer Heart (2010)
+Millionyoung | US | | Replicants (2011)
+Teen Daze | CA | | All of Us, Together (2012)
+Slow Magic | US | | ▲ (2011); How to Run Away (2014)
+
+## Vaporwave | vaporwave | 2010-2016 | Samples ralentis de muzak et de pop 80s : la mélancolie du capitalisme numérique.
+Macintosh Plus | US | f | Floral Shoppe (2011) > Vektroid
+Vektroid | US | f | Seconds Before (2014)
+Saint Pepsi | US | | Hit Vibes (2013)
+Blank Banshee | CA | | Blank Banshee 0 (2012); Blank Banshee 1 (2013)
+2814 | GB | m | 新しい日の誕生 (2015)
+Hong Kong Express | US | | Big City Nights (2014)
+Chuck Person | US | | Chuck Person's Eccojams Vol. 1 (2010)
+Luxury Elite | US | f | World Class (2015)
+death's dynamic shroud | US | m | I'll Try Living Like This (2015)
+Nmesh | US | | Dream Sequins® (2014)
+Eco Virtual | CA | | ATMOSPHERES 第1 (2013)
+Windows 96 | BR | | One Hundred Mornings (2018); Enchanted Instrumentals and Whispers (2019)
+
+## Witch house | witch-house | 2009-2013 | Basses ralenties façon chopped and screwed, synthés spectraux, voix noyées et esthétique occulte.
+Crystal Castles
+Salem | US | fx | King Night (2010)
+oOoOO | US | | oOoOO (2010, EP)
+Balam Acab | US | | Wander/Wonder (2011)
+Holy Other | GB | | Held (2012)
+IC3PEAK | RU | fx | Skazka (2018)
+Crosses | US | m | Crosses (2014) [groupe] > Deftones
+White Ring | US | fx | Gate of Grief (2018)
+Ritualz | MX | | Ghetto Ass Witch (2011); Doom (2018)
+Mater Suspiria Vision | DE | | Second Coming (2010)
+Sidewalks and Skeletons | GB | | Future Ghosts (2014); White Light (2015)
+
+## Électronique mélodique 2010s | 2010s-melodic-electronic | 2010-2025 | La génération qui a ramené l'électronique vers l'émotion : festivals, euphorie et mélancolie.
+@Marie Davidson
+Four Tet | GB | | There Is Love in You (2010); Rounds (2003); Sixteen Oceans (2020)
+Caribou | CA | | Swim (2010); Our Love (2014); Suddenly (2020)
+Jon Hopkins | GB | | Immunity (2013); Singularity (2018)
+Bicep | GB | m | Bicep (2017); Isles (2021)
+Kelly Lee Owens | GB | f | Kelly Lee Owens (2017); Inner Song (2020)
+Floating Points | GB | | Elaenia (2015); Crush (2019); Promises (2021)
+Jamie xx | GB | | In Colour (2015); In Waves (2024)
+Fred again.. | GB | | Actual Life (April 14 – December 17 2020) (2021); Actual Life 3 (January 1 – September 9 2022) (2022)
+Moderat | DE | m | II (2013); III (2016)
+Romy | GB | f | Mid Air (2023)
+Overmono | GB | m | Good Lies (2023)
+@Anyma
+Daniel Avery | GB | | Drone Logic (2013); Song for Alpha (2018)
+Nicolas Jaar | US, CL | | Space Is Only Noise (2011); Sirens (2016)
+M83 | FR | fx | * groupe

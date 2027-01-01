@@ -1,0 +1,523 @@
+# House, Techno & Dance : sous-genres et artistes (format : docs/data.fr.md, « Format des seeds »).
+
+# FAMILY House, Techno & Dance
+
+## Italo disco | italo-disco | 1979-1988 | Disco synthétique italienne : vocodeurs, mélodies naïves et arpeggiators.
+Gazebo | IT | | Gazebo (1983)
+Klein + M.B.O. | IT | | First (1982)
+Righeira | IT | m | Righeira (1983)
+Baltimora | IT | m | Living in the Background (1985)
+Alexander Robotnick | IT | | Ce n'est q'un début (1984)
+Kano (italo disco) | IT | m | Kano (1980)
+Valerie Dore | IT | f | The Legend (1986)
+Den Harrow | IT | m | Overpower (1985)
+Sabrina | IT | f | Sabrina (1987)
+
+## Balearic & cosmic disco | balearic-cosmic-disco | 1986-2025 | La disco ralentie et rêveuse d'Ibiza et de Norvège : guitares, synthés planants et couchers de soleil.
+Todd Terje
+@Gigi Masin
+A Man Called Adam | GB | fx | The Apple (1991)
+Lindstrøm | NO | | Where You Go I Go Too (2008)
+Prins Thomas | NO | | Prins Thomas (2010)
+Metro Area | US | | * groupe
+Classixx | US | | * groupe
+José Padilla | ES | | Souvenir (1998)
+Studio | SE | m | West Coast (2006)
+Quiet Village | GB | m | Silent Movie (2008)
+Mark Barrott | GB | | Sketches From an Island (2014); Sketches From an Island 2 (2016)
+
+## Freestyle | freestyle | 1983-1988 | L'électro-pop latine de New York et Miami : boîtes à rythmes électro, synthés et refrains romantiques.
+Debbie Deb | US | f | She's Back (1995)
+Shannon | US | f | Let the Music Play (1984)
+Lisa Lisa & Cult Jam | US | fx | Lisa Lisa & Cult Jam with Full Force (1985)
+Exposé | US | f | Exposure (1987)
+TKA | US | m | Scars of Love (1987)
+Stevie B | US | | Party Your Body (1988)
+Information Society | US | | Information Society (1988)
+The Cover Girls | US | f | Show Me (1987); We Can't Go Wrong (1989)
+Sweet Sensation | US | f | Take It While It's Hot (1988); Love Child (1990)
+Noel | US | | Noel (1988)
+Trinere | US | f | Trinere (1986)
+
+## Electro (Detroit & Miami) | electro-detroit-miami | 1982-2000 | La TR-808 et le funk robotique : du Planet Rock à Drexciya.
+Cybotron | US | m | Enter (1983)
+Afrika Bambaataa & the Soulsonic Force | US | m | Planet Rock: The Album (1986)
+Egyptian Lover | US | | On the Nile (1984)
+Drexciya | US | m | Neptune's Lair (1999); Harnessed the Storm (2002); The Quest (1997, compil)
+Dopplereffekt | US | fx | Gesamtkunstwerk (1999, compil); Linear Accelerator (2003)
+DJ Stingray | US | | Aleph-1 (2012, EP)
+Anthony Rother | DE | | Sex with the Machines (1997)
+The Other People Place | US | | Lifestyles of the Laptop Café (2001)
+Urban Tribe | US | | * groupe
+
+## Chicago house | chicago-house | 1984-1992 | Les origines de la house : boîtes à rythmes Roland, clubs gays noirs de Chicago.
+Frankie Knuckles | US | | Beyond the Mix (1991)
+Marshall Jefferson | US | m | Move Your Body: The Marshall Jefferson Collection (2000, compil)
+Fingers Inc. | US | m | Another Side (1988)
+Mr. Fingers | US | | Ammnesia (1989); Introduction (1992) > Larry Heard
+Phuture | US | m | Acid Tracks (1987, EP)
+Jamie Principle | US | | The Midnight Hour (1992)
+Ten City | US | m | Foundation (1989)
+Robert Owens | US | | Rhythms in Me (1990)
+Ultra Naté | US | f | Blue Notes in the Basement (1991); Situation: Critical (1998)
+Virgo | US | | * groupe
+
+## Ghetto house & ghettotech | ghetto-house-ghettotech | 1994-2006 | La house crue des quartiers sud de Chicago et sa cousine accélérée de Detroit : boîtes à rythmes nues, voix salaces en boucle.
+DJ Funk | US | | Ghetto Trax (1994); Booty House Anthems (1999, compil)
+DJ Deeon | US | | House Work (1995); DBG Project (1996)
+DJ Assault | US | | Belle Isle Tech (2000, compil); Jefferson Ave. (2001)
+Paul Johnson | US | | Bump Talkin (1995); The Groove I Have (1999)
+Parris Mitchell | US | | Life in the Underground (1994)
+DJ Milton | US | | Ghetto City (1996, EP)
+Jammin' Gerald | US | | Factory Funk (1998)
+DJ Godfather | US | | Player Haters in Dis House (1998); Electro Beats for Freaks (2020)
+Disco D | US | | A Night at the Booty Bar (2002, compil)
+
+## Acid house | acid-house | 1987-1992 | Le gargouillis de la TB-303 et l'été de l'amour britannique.
+@Phuture
+808 State | GB | m | Ninety (1989); ex:el (1991); Quadrastate (1989)
+A Guy Called Gerald | GB | | Hot Lemonade (1989); Black Secret Technology (1995) > Goldie
+DJ Pierre | US | | Masterpiece (1990)
+Hardfloor | DE | m | TB Resuscitation (1993)
+Armando | US | | One Track Mind (1988)
+Bam Bam | US | | Spend the Night! (1988, EP)
+The Shamen | GB | fx | En-Tact (1990); Boss Drum (1992)
+S'Express | GB | fx | Original Soundtrack (1989)
+Bomb the Bass | GB | | Into the Dragon (1988); Unknown Territory (1991)
+Baby Ford | GB | | Ford Trax (1988); 'OOO' The World of Baby Ford (1989)
+Tyree | US | | Tyree's Got a Brand New House (1988); Nation of Hip House (1989)
+
+## New beat & techno belge | new-beat-belgian-techno | 1987-1996 | La Belgique invente sa dance : disques d'EBM joués trop lentement, puis hoovers et stridences rave.
+@Technotronic
+@Praga Khan
+Confetti's | BE | | 92...Our First Album (1989)
+A Split-Second | BE | | Ballistic Statues (1987); ...From the Inside (1988)
+Erotic Dissidents | BE | | Naked Angel (1989)
+Amnesia | BE | | Hysteria (1988)
+CJ Bolland | BE | | The 4th Sign (1992); Electronic Highway (1995); The Analogue Theatre (1996)
+T99 | BE | m | Children of Chaos (1992)
+Quadrophonia | NL, BE | m | Cozmic Jam (1991)
+Human Resource | NL | | Dominating The World (1991)
+Joey Beltram | US | | Aonox (1994); Places (1995)
+Channel X | BE | | To The Top (1994)
+
+## House new-yorkaise & garage house | new-york-house-garage-house | 1986-1998 | La house soulful et gospel de New York et du New Jersey, grandes divas.
+Masters at Work | US | m | Our Time Is Coming (2002); The Album (1991)
+Todd Terry | US | | A Day in the Life (1995); To the Batmobile Let's Go (1988)
+Kerri Chandler | US | | Trax on da Rocks (1998, EP); Computer Games (2008, EP)
+Crystal Waters | US | f | Surprise (1991); Storyteller (1994)
+CeCe Peniston | US | f | Finally (1992)
+Armand Van Helden | US | | 2 Future 4 U (1999); Killing Puritans (2000)
+Roger Sanchez | US | | First Contact (2001); Come With Me (2006)
+Erick Morillo | US, CO | | My World (2004)
+Danny Tenaglia | US | | Tourism (1998); Hard & Soul (1995)
+Robin S. | US | f | Show Me Love (1993)
+Barbara Tucker | US | f | Hypnotized (1999)
+Joe Smooth | US | | Promised Land (1989)
+Inner City | US | fx | Paradise (1989); Fire (1990)
+India | US | f | Dancing on the Fire (1990)
+Basement Jaxx | GB | m | * groupe
+Hercules and Love Affair | US | fx | * groupe
+C+C Music Factory | US | | * groupe
+Deee-Lite | US, JP, UA | | * groupe
+
+## Deep house | deep-house | 1987-2025 | La house introspective : accords jazz, basses chaudes, tempo posé.
+Larry Heard | US | | Sceneries Not Songs, Volume One (1994); Alien (1996)
+Moodymann | US | | Silentintroduction (1997); Mahogany Brown (1998); Forevernevermore (2000)
+Theo Parrish | US | | First Floor (1998); Sound Sculptures Vol. 1 (2007)
+St Germain | FR | | Tourist (2000); Boulevard (1995)
+Black Coffee | ZA | | Pieces of Me (2015); Subconsciously (2021)
+Honey Dijon | US | f | Black Girl Magic (2022)
+The Blessed Madonna | US | f | Godspeed (2025)
+Peggy Gou | KR | f | I Hear You (2024); Moment (2019, EP)
+Kaytranada | CA, HT | | 99.9% (2016); Bubba (2019)
+DJ Koze | DE | | Knock Knock (2018); Amygdala (2013)
+Folamour | FR | | Ordinary Drugs (2019)
+Octo Octa | US | f | Where Are We Going? (2017); Resonant Body (2019)
+Boddhi Satva | CF | m | Invocation (2012)
+Gorgon City | GB | | * groupe
+Colette | US | f | * solo
+
+## French touch | french-touch | 1995-2003 | La house filtrée française : samples disco, compresseurs, Paris-Versailles.
+Daft Punk | FR | m | Discovery (2001); Homework (1997); Random Access Memories (2013) > Justice, Cassius, Air
+Cassius | FR | m | 1999 (1999); Au rêve (2002)
+Étienne de Crécy | FR | | Super Discount (1996); Tempovision (2000)
+Air | FR | m | Moon Safari (1998); The Virgin Suicides (2000, BO); Talkie Walkie (2004)
+Modjo | FR | m | Modjo (2001)
+Alan Braxe | FR | | The Upper Cuts (2005, compil)
+Motorbass | FR | m | Pansoul (1996)
+Bob Sinclar | FR | | Paradise (1998); Champs Elysées (2000)
+Phoenix | FR | m | Wolfgang Amadeus Phoenix (2009); United (2000)
+
+## Progressive house | progressive-house | 1992-2025 | Montées lentes, nappes et mélodies étirées : la house des longs sets, de Sasha à Eric Prydz.
+@BT
+@Sasha
+Way Out West | GB | m | Way Out West (1997)
+John Digweed | GB | | Bedrock (1999, compil); Global Underground 014: John Digweed in Hong Kong (1999, compil); Structures (2010, compil) > Sasha
+Lane 8 | US | | Rise (2015)
+Eric Prydz | SE | | Opus (2016)
+Sander Kleinenberg | NL | | 5K (2010); Global Underground: Nubreed 004 (2001, compil)
+Kaskade | US | | * solo
+Hernán Cattáneo | AR | | Renaissance: The Masters Series, Part 5 (2004, compil); Balance 026 (2014, compil)
+Deep Dish | US, IR | | * groupe
+
+## Tech house | tech-house | 1995-2025 | Le groove de la house et la sécheresse de la techno : basses rondes, charleys à contretemps, voix en boucle.
+Booka Shade | DE | m | Movements (2006)
+Claptone | DE | | Charmer (2015); Fantast (2018)
+Fisher | AU | | Oi Oi (2017, EP)
+Vintage Culture | BR | | Promised Land (2024)
+Jamie Jones | GB | | Don't You Remember the Future (2009); Tracks From the Crypt (2012, compil)
+Layo & Bushwacka! | GB | m | Night Works (2002); Low Life (1999)
+Green Velvet | US | | Whatever (2001); Constant Chaos (1999)
+Mr. G | GB | | Still Here (Get On Down) (2010); State of Flux (2012)
+Audion | US | | Suckfish (2005); Alpha (2016)
+Steve Bug | DE | | Sensual (2002); The Other Day (2000)
+Anja Schneider | DE | f | Beyond the Valley (2008); SoMe (2017)
+Hot Since 82 | GB | | Little Black Book (2013); Recovery (2020)
+John Summit | US | | Comfort in Chaos (2024)
+
+## Microhouse | microhouse | 1998-2013 | La house réduite à l'os, faite de clics, de souffles et de voix découpées : Cologne, Berlin, Montréal.
+Ricardo Villalobos | CL, DE | | Alcachofa (2003); Thé au harem d'Archimède (2004); Fizheuer Zieheuer (2006, EP)
+Akufen | CA | | My Way (2002)
+Isolée | DE | | Rest (2000); We Are Monster (2005)
+Matthew Herbert | GB | | Bodily Functions (2001); Around the House (1998)
+Lusine | US | | Serial Hodgepodge (2004)
+Gas | DE | | Pop (2000); Königsforst (1999); Zauberberg (1997)
+Luomo | FI | | * solo > Vladislav Delay
+Michael Mayer | DE | | * solo
+The Field | SE | m | * solo
+@Lindstrøm
+Farben | DE | | * solo > Jan Jelinek
+SND | GB | | * groupe
+Burger/Ink | DE | | * groupe
+
+## Minimal techno | minimal-techno | 1993-2016 | La techno dépouillée et hypnotique, où chaque son compte : de Detroit à Berlin et Bucarest.
+Plastikman | CA, GB | | Sheet One (1993); Consumed (1998); Musik (1994)
+@Robert Hood
+Daniel Bell | US | | Blip, Blurp, Bleep: The Music of Daniel Bell (2003, compil)
+Thomas Brinkmann | DE | | Klick (2000)
+Ellen Allien | DE | f | Berlinette (2003); Thrills (2005)
+Magda | US, PL | f | From the Fallen Page (2010)
+Paul Kalkbrenner | DE | | Berlin Calling (2008, BO); Self (2004)
+Petre Inspirescu | RO | m | Vin ploile (2015)
+Rhadoo | RO | m | Dor (2012)
+Raresh | RO | m | Locus Solus (2016)
+M:I:5 | DE | | * solo
+Marc Houle | CA | | Bay of Figs (2006); Drift (2010)
+Robag Wruhme | DE | | Thora Vukk (2011); Wuzzelbud "KK" (2004)
+Pantha du Prince | DE | | Black Noise (2010); This Bliss (2007)
+
+## Lo-fi house & outsider house | lo-fi-house-outsider-house | 2013-2020 | House poussiéreuse et saturée, enregistrée comme sur cassette, entre mélancolie et nostalgie.
+@Huerco S.
+Project Pablo | CA | | I Want to Believe (2016)
+DJ Seinfeld | SE | | Time Spent Away from U (2017)
+Ross From Friends | GB | | Family Portrait (2018)
+Delroy Edwards | US | | Hangin' at the Beach (2016)
+Mall Grab | AU | | Alone EP (2015, EP) > DJ Seinfeld
+Leon Vynehall | GB | | Music for the Uninvited (2014); Nothing Is Still (2018)
+Galcher Lustwerk | US | | Dark Bliss (2017); Information (2019)
+Anthony Naples | US | | Body Pill (2015); Fog FM (2019)
+DJ Python | US | | Dulce compañia (2017); Mas amable (2020)
+Baltra | US | | No Regrets (2016); Ted (2019)
+
+## Detroit techno | detroit-techno | 1985-1999 | Le futurisme afro-américain de Belleville : la techno originelle.
+Model 500 | US | m | Deep Space (1995); Sonic Sunset (1994, EP)
+Derrick May | US | | Innovator (1996, compil)
+Kevin Saunderson | US | | Faces & Phases (1996, compil)
+Jeff Mills | US | | Waveform Transmission Vol. 1 (1992); Waveform Transmission Vol. 3 (1994); Metropolis (2000)
+Underground Resistance | US | m | Interstellar Fugitives (1998); Revolution for Change (1992)
+Carl Craig | US | | More Songs About Food and Revolutionary Art (1997); Landcruising (1995)
+Robert Hood | US | | Minimal Nation (1994, EP); Nighttime World Vol. 1 (1995)
+Octave One | US | m | The Collective (2000)
+Kenny Larkin | US | | Azimuth (1994)
+K-Hand | US | f | Global Warning (1995)
+Ken Ishii | JP | m | Jelly Tones (1995)
+
+## Techno européenne (Berlin, warehouse, hard) | european-techno | 1992-2025 | Kick sec et implacable, Berghain et Tresor : la techno des clubs européens.
+Jeff Mills | US |
+Basic Channel | DE | m | BCD (1995, compil); BCD-2 (2009, compil)
+Ben Klock | DE | | One (2009)
+Marcel Dettmann | DE | | Dettmann (2010); Dettmann II (2013)
+Carl Cox | GB | | Phuture 2000 (1999); At the End of the Cliché (1996); Electronic Generations (2022)
+Sven Väth | DE | | Accident in Paradise (1992); The Harlequin - The Robot and the Ballet-Dancer (1994)
+Dave Clarke | GB | | Archive One (1995); The Desecration of Desire (2017)
+Helena Hauff | DE | f | Discreet Desires (2015); Qualm (2018)
+Charlotte de Witte | BE | f | Charlotte de Witte (2025)
+Amelie Lens | BE | f | Hypnotized (2018, EP); Stay with Me (2018, EP)
+Nina Kraviz | RU | f | Nina Kraviz (2012)
+Rrose | US | | Hymn to Moisture (2019)
+Laurent Garnier | FR | | 30 (1997); Unreasonable Behaviour (2000); Shades of Grey (1994)
+Umek | SI | | Neuro (2002); Responding to Dynamic (2010)
+Deborah De Luca | IT | f | Hard Pop, Vol. 2 (2025); Hard Pop (2024); She Sleeps (2020)
+Dax J | GB | m | Offending Public Morality (2017, EP)
+DZ'OB | UA | m | Beings for Throbbing (2018)
+
+## Techno industrielle | industrial-techno | 1994-2025 | Kicks saturés, bruit et mécanique froide : la techno croisée avec la musique industrielle, de Birmingham à Berlin.
+Surgeon | GB | | Balance (1998); Force + Form (2000)
+Regis | GB | | Gymnastics (1996)
+Paula Temple | GB | f | Edge of Everything (2019)
+Ancient Methods | DE | m | Turn Ancient Wheels (2010, EP)
+Orphx | CA | fx | Fragmentation (1996); Vita Mediativa (1999)
+Adam X | US | | Creative Vandalism (2001)
+Silent Servant | US | | Negative Fascination (2012); Shadows of Death and Desire (2018)
+Vatican Shadow | US | | Remember Your Black Day (2013)
+Demdike Stare | GB | m | Tryptych (2011, compil); Symbiosis (2009, compil)
+Perc | GB | | The Power and the Glory (2014); Wicker & Steel (2011)
+Rebekah | GB | f | Fear Paralysis (2017)
+Blawan | GB | | Wet Will Always Dry (2018); SickElixir (2025)
+
+## Dub techno | dub-techno | 1993-2010 | Techno noyée dans l'écho et la réverb, héritée du dub jamaïcain.
+@Gas
+@Basic Channel
+Rhythm & Sound | DE | m | Rhythm & Sound (2001); w/ the Artists (2003); See Mi Yah (2005)
+Monolake | DE | m | Hongkong (1997); Interstate (1999); Silence (2009)
+Porter Ricks | DE | m | Biokinetics (1996)
+Vladislav Delay | FI | | Multila (2000); Entain (2000)
+Deepchord | US | | Hash-Bar Loops (2011)
+Echospace | US | m | The Coldest Season (2007)
+Pole | DE | | 1 (1998); 2 (1999); 3 (2000)
+
+## Trance des origines | early-trance | 1991-1999 | Francfort et Berlin étirent la techno : nappes cosmiques, arpèges hypnotiques et longues montées, avant les grandes scènes.
+@Sven Väth
+@Paul van Dyk
+@Hardfloor
+Jam & Spoon | DE | m | Tripomatic Fairytales 2001 (1993); Tripomatic Fairytales 2002 (1993); Kaleidoscope (1997)
+Cosmic Baby | DE | | Stellar Supreme (1992); Thinking About Myself (1994)
+Dance 2 Trance | DE | m | Moon Spirits (1992); Revival (1995)
+L.S.G. | DE | | Rendezvous in Outer Space (1995); The Black Album (1998)
+Resistance D | DE | m | Ztringz of Life (1994)
+Union Jack | GB | m | There Will Be No Armageddon (1995)
+Art of Trance | GB | | Wildlife on One (1996); Voice of Earth (1999)
+Microglobe | DE | m | Afreuropamericasiaustralica (1994)
+Sunbeam | DE | m | Out of Reality (1997)
+
+## Trance | trance | 1992-2008 | Montées euphoriques, nappes et arpèges : Francfort, Ibiza, Hollande.
+Paul van Dyk | DE | | Out There and Back (2000); Seven Ways (1996)
+Armin van Buuren | NL | | 76 (2003); Imagine (2008)
+Tiësto | NL | | In My Memory (2001); Just Be (2004)
+BT | US | | ESCM (1997); Ima (1995); Movement in Still Life (1999)
+ATB | DE | | Movin' Melodies (1999); Two Worlds (2000); No Silence (2004)
+Markus Schulz | DE, US | | Progression (2007); Scream (2012)
+Sander van Doorn | NL | | Supernaturalistic (2008); Eleve11 (2011)
+Above & Beyond | GB | m | Tri-State (2006); Group Therapy (2011)
+Robert Miles | IT | | Dreamland (1996)
+Ferry Corsten | NL | | Right of Way (2003)
+Cosmic Gate | DE | m | Sign of the Times (2009); Wake Your Mind (2011); Earth Mover (2006)
+Gareth Emery | GB | | Northern Lights (2010); Drive (2014)
+Dash Berlin | NL | m | The New Daylight (2009); #musicislife (2012)
+Mauro Picotto | IT | | The Double Album (2000); Superclub (2005)
+Marco V | NL | | Con:Fusion (2002); 200V (2005)
+Aly & Fila | EG | m | Rising Sun (2010); Quiet Storm (2013)
+Judge Jules | GB | | Proven Worldwide (2006); Bring the Noise (2009)
+Sasha | GB | | Airdrawndagger (2002)
+Emma Hewitt | AU | f | Burn the Sky Down (2012)
+Paul Oakenfold | GB | | * solo
+
+## Goa trance | goa-trance | 1993-2000 | La trance psychédélique née sur les plages de Goa : mélodies orientales, arpèges acides, longues spirales.
+Hallucinogen | GB | | Twisted (1995); The Lone Deranger (1997)
+Astral Projection | IL | m | Trust in Trance (1996); Dancing Galaxy (1997)
+Juno Reactor | GB | fx | Bible of Dreams (1997); Transmissions (1993)
+Man With No Name | GB | | Moment of Truth (1996)
+X-Dream | DE | m | Radio (1998)
+Pleiadians | IT | m | I.F.O. (Identified Flying Object) (1997); Family of Light (1999)
+Total Eclipse | FR | m | Delta Aquarids (1995); Violent Relaxation (1996)
+MFG | IL | m | The Prophecy (1996); New Kind of World (1997)
+The Infinity Project | GB | m | Mystical Experiences (1995); Feeling Weird (1995)
+Koxbox | DK | | Forever After (1995); Dragon Tales (1997)
+Doof | GB | | Let's Turn On (1996)
+
+## Psytrance | psytrance | 1998-2025 | L'héritière de la goa : basses roulantes, sons liquides et nuits en plein air, d'Israël à la Suède.
+Infected Mushroom | IL | m | Classical Mushroom (2000); The Gathering (1999); B.P. Empire (2001)
+Shpongle | GB | m | Are You Shpongled? (1998); Tales of the Inexpressible (2001)
+Astrix | IL | | Artcore (2004); Eye to Eye (2002)
+Ace Ventura | IL | m | Re:Search (2015)
+Vini Vici | IL | m | Future Classics (2015)
+Son Kite | SE | m | Perspectives Of... (2001); Colours (2004)
+Atmos | SE | | Headcleaner (2000)
+Talamasca | FR | | Musica Divinorum (2001); Beyond the Mask (2000)
+1200 Micrograms | ES | m | 1200 Micrograms (2001); Heroes of the Imagination (2003)
+Electric Universe | DE | | Stardiver (1997); Cosmic Experience (2004)
+Kindzadza | RU | | Waves From Inner Space (2007)
+Ajja | CH | | Psychogenica (2007)
+
+## Gabber & hardcore | gabber-hardcore | 1992-2010 | Kicks saturés à 180 BPM : la techno extrême de Rotterdam.
+Paul Elstak | NL | | May the Forze Be With You (1995)
+Neophyte | NL | m | Ten Years of Terror (2001, compil)
+Angerfist | NL | | Pissin' Razorbladez (2006); Mutilate (2008)
+Lenny Dee | US | | Forza Nueva (2005)
+Rotterdam Terror Corps | NL | m | Stand Up and Fight (2000)
+Miss K8 | UA | f | Magnolia (2018)
+Partyraiser | NL | | Get the Party Raised (2013)
+Marc Acardipane | DE | | Best of 1989-1997 (1997, compil); The Most Famous Unknown (2020)
+Nasenbluten | AU | m | 100% No Soul Guaranteed (1995); N of Terror (1996)
+3 Steps Ahead | NL | | Most Wanted & Mad (1997)
+Ophidian | NL | | Betrayed by Daylight (2005); Blackbox (2003)
+
+## Frenchcore & free party | frenchcore-free-party | 1993-2024 | Des sound systems anglais exilés aux teknivals français : hardtek, acid sauvage et hardcore à 200 BPM.
+Spiral Tribe | GB | fx | Tecno Terra (1993)
+69DB | GB | | In Dub Technic (2000); Bedroom Mixes From The Soul (2003)
+Crystal Distortion | GB | | 866 and Counting (2001)
+Manu le Malin | FR | | Biomechanik (1997, compil); Fighting Spirit (2002)
+Micropoint | FR | m | Neurophonie (1999); Anesthesie International (2000)
+Laurent Hô | FR | | Syntetic (1998); Back-to-the-roots (2008)
+Vandal | GB | | Raggatek Power (2012); Rave and Culture (2018)
+Floxytek | FR | | Invasion (2017); Fear (2018)
+Billx | FR | | Fractal (2015); U Can't Stop The Rave!! (2017)
+Dr. Peacock | NL | | Trip Around the World (2016); Acid Bomb (2018)
+Sefa | NL | | Leven = Lijden (2018); Het ergste moet nog komen (2024)
+
+## Hard dance (hardstyle & happy hardcore) | hardstyle-happy-hardcore | 1995-2009 | Kicks saturés, mélodies euphoriques et tempos rapides : la dance dure des Pays-Bas, de l'Allemagne et du Royaume-Uni.
+Scooter | DE | m | ...And the Beat Goes On! (1995); No Time to Chill (1998)
+Showtek | NL | m | Today Is Tomorrow (2007)
+Headhunterz | NL | | Studio Phantasm (2008)
+Darren Styles | GB | | Skydivin' (2008)
+Brennan Heart | NL | | Musical Impressions (2009); Evolution of Style (2014)
+Coone | BE | | My Dirty Workz (2008); The Challenge (2011)
+Charly Lownoise & Mental Theo | NL | m | Charlottenburg (1995)
+Dune | DE | fx | Dune (1995); Expedicion (1996) > Scooter
+
+## Eurodance | eurodance | 1990-1999 | Kicks 4/4, refrains chantés par des voix féminines, couplets rappés : les tubes européens des années 90.
+2 Unlimited | NL, BE | fx | Get Ready! (1992); No Limits! (1993)
+Haddaway | DE, TT | | The Album (1993)
+Dr. Alban | SE, NG | | One Love (1992)
+Corona | IT | f | The Rhythm of the Night (1995)
+Culture Beat | DE | fx | Serenity (1993)
+Snap! | DE | fx | World Power (1990); The Madman's Return (1992)
+La Bouche | DE, US | fx | Sweet Dreams (1995)
+Ace of Base | SE | fx | Happy Nation (1993); The Bridge (1995)
+Vengaboys | NL | fx | The Party Album! (1998)
+Eiffel 65 | IT | m | Europop (1999)
+Lene Nystrøm | NO | f | Play with Me (2003)
+Whigfield | DK, IT | f | Whigfield (1995)
+Real McCoy | DE | fx | Another Night (1995)
+Alice Deejay | NL | f | Who Needs Guitars Anyway? (2000)
+Black Box | IT | fx | Dreamland (1990)
+Aqua | DK | fx | Aquarium (1997)
+Technotronic | BE | fx | Pump Up the Jam (1989)
+
+## Big beat | big-beat | 1995-2000 | Breakbeats massifs, samples rock et rave, tubes de stade.
+The Chemical Brothers | GB | m | Dig Your Own Hole (1997); Exit Planet Dust (1995); Surrender (1999)
+Fatboy Slim | GB | | You've Come a Long Way, Baby (1998); Better Living Through Chemistry (1996); Halfway Between the Gutter and the Stars (2000)
+Propellerheads | GB | m | Decksandrumsandrockandroll (1998)
+The Crystal Method | US | m | Vegas (1997); Tweekend (2001)
+Lionrock | GB | m | An Instinct for Detection (1996)
+Bentley Rhythm Ace | GB | m | Bentley Rhythm Ace (1997)
+Junkie XL | NL | | Saturday Teenage Kick (1997)
+The Prodigy | GB | m | The Fat of the Land (1997); Music for the Jilted Generation (1994); Experience (1992)
+
+## Electroclash | electroclash | 1999-2006 | Synthés 80s, voix froides, ironie et glamour trash : l'electro-pop des clubs new-yorkais, munichois et berlinois.
+Peaches | CA | f | The Teaches of Peaches (2000)
+Fischerspooner | US | m | #1 (2001)
+Miss Kittin & The Hacker | FR | fx | First Album (2001)
+Felix da Housecat | US | | Kittenz and Thee Glitz (2001)
+Ladytron | GB | fx | 604 (2001); Light & Magic (2002)
+Chicks on Speed | DE, US, AU | f | 99 Cents (2003)
+Adult. | US | fx | Anxiety Always (2003)
+Tiga | CA | | Sexor (2006)
+Les Rythmes Digitales | GB | | * solo
+
+## Nu-disco & électro française (Ed Banger) | nu-disco-french-electro | 2003-2015 | Le son « filtré-saturé » parisien et la French Touch 2.0.
+Justice | FR | m | † (2007); Audio, Video, Disco (2011); Woman (2016)
+SebastiAn | FR | | Total (2011); Thirst (2019)
+Uffie | US, FR | f | Sex Dreams and Denim Jeans (2010)
+Breakbot | FR | | By Your Side (2012); Still Waters (2016)
+Mr. Oizo | FR | | Analog Worms Attack (1999); Lambs Anger (2008)
+Yuksek | FR | | Away from the Sea (2009)
+Todd Terje | NO | | It's Album Time (2014)
+L'Impératrice | FR | fx | Matahari (2018); Tako Tsubo (2021)
+2 Many DJs | BE | m | * groupe > Soulwax
+Vitalic | FR | | * solo
+Simian Mobile Disco | GB | | * groupe
+Boys Noize | DE | | * solo
+The Presets | AU | | * groupe
+
+## Electro house | electro-house | 2003-2014 | Basses saturées, synthés tranchants et attitude rock : la house des clubs des années 2000.
+deadmau5 | CA | | 4x4=12 (2010); Random Album Title (2008); For Lack of a Better Name (2009)
+Benny Benassi | IT | | Hypnotica (2003); Electroman (2011)
+@Boys Noize
+@Simian Mobile Disco
+Digitalism | DE | m | Idealism (2007); I Love You Dude (2011)
+MSTRKRFT | CA | m | The Looks (2006); Fist of God (2009)
+The Bloody Beetroots | IT | m | Romborama (2009); Hide (2013)
+Crookers | IT | m | Tons of Friends (2010)
+Dada Life | SE | m | The Rules of Dada (2012); Just Do the Dada (2009)
+Wolfgang Gartner | US | | Weekend in America (2011)
+Knife Party | AU | m | Abandon Ship (2014)
+Zedd | DE | | Clarity (2012)
+Fedde Le Grand | NL | | Output (2009); Something Real (2016)
+Kid Sister | US | f | * solo
+
+## EDM | edm | 2009-2022 | La dance music des festivals géants : drops, supersaws, Las Vegas et Tomorrowland.
+Avicii | SE | | True (2013); Stories (2015)
+Swedish House Mafia | SE | m | Until One (2010, compil); Paradise Again (2022)
+David Guetta | FR | | One Love (2009); Nothing but the Beat (2011)
+Calvin Harris | GB | | 18 Months (2012); Funk Wav Bounces Vol. 1 (2017)
+Alan Walker | NO | | Different World (2018); World of Walker (2021)
+Marshmello | US | | Joytime (2016); Joytime III (2019)
+The Chainsmokers | US | m | Memories...Do Not Open (2017); So Far So Good (2022); Collage (2016, EP)
+Skrillex | US | | Scary Monsters and Nice Sprites (2010, EP); Recess (2014); Quest for Fire (2023)
+DJ Snake | FR | | Encore (2016); Carte Blanche (2019)
+Steve Aoki | US | | Wonderland (2012); Neon Future I (2014); Neon Future III (2018)
+Afrojack | NL | | Forget the World (2014); Press Play (2018)
+Diplo | US | | Florida (2004)
+Martin Garrix | NL | | Sentio (2022)
+Alesso | SE | | Forever (2015)
+Don Diablo | NL | | Future (2018)
+Oliver Heldens | NL | | Ultra Music Festival Miami 2018 (2018, live)
+Alok | BR | | The Future Is Ancestral (2024)
+NERVO | AU | f | Collateral (2015)
+
+## Big room house | big-room-house | 2010-2020 | La house des grandes scènes : longues montées, silence, puis un kick énorme et presque rien d'autre.
+Hardwell | NL | | United We Are (2015); Rebels Never Die (2022)
+@Martin Garrix
+Dimitri Vegas & Like Mike | BE | m | Bringing the World the Madness (2015, compil); Tomorrowland 2018 EP (2018, EP)
+Nicky Romero | NL | | Redefine (2020, EP); Perception EP (2022, EP)
+W&W | NL | m | Impact (2011)
+KSHMR | US | | The Lion Across the Field (2016, EP); Harmonica Andromeda (2021)
+R3HAB | NL | | Trouble (2017); The Wave (2018)
+Timmy Trumpet | AU | | Mad World (2020)
+DVBBS | CA | m | Blood of My Blood (2017)
+Blasterjaxx | NL | m | XX Files EP (2017, EP); Koala EP (2013, EP)
+@Showtek
+Quintino | NL | | Bright Nights (2019); Go Harder EP (2016, EP)
+Bassjackers | NL | m | The Biggest (2019)
+
+## Tropical house | tropical-house | 2013-2020 | La house en version plage : tempo ralenti, piano, flûtes et marimbas, mélodies d'été.
+Kygo | NO | | Cloud Nine (2016); Golden Hour (2020)
+Robin Schulz | DE | | Prayer (2014); Sugar (2015)
+Lost Frequencies | BE | | Less Is More (2016); Alive and Feeling Fine (2019)
+Felix Jaehn | DE | nb | I (2018); Breathe (2021)
+Klingande | FR | m | Jubel EP (2013, EP); The Album (2019)
+Bakermat | NL | | The Ringmaster (2020)
+Sam Feldt | NL | | Sunrise (2017)
+Matoma | NO | | One in a Million (2018)
+Klangkarussell | AT | m | Netzwerk (2014)
+Kungs | FR | | Layers (2016); Club Azur (2022)
+
+## House & techno mélodiques | melodic-house-techno | 2010-2025 | Arpèges amples, mélancolie et montées cinématographiques : la house et la techno des couchers de soleil et des grands écrans.
+@Lane 8
+@Bicep
+Stephan Bodzin | DE | | Powers of Ten (2015); Liebe ist... (2007); Boavista (2021)
+Maceo Plex | US | | Life Index (2011); Solar (2017)
+Tale of Us | IT | m | Endless (2017)
+Anyma | IT, US | | Genesys (2023); The End of Genesys (2025)
+Kiasmos | IS | m | Kiasmos (2014); II (2024)
+RÜFÜS DU SOL | AU | m | Solace (2018); Bloom (2016); Surrender (2021)
+Bob Moses | CA | m | Days Gone By (2015); Battle Lines (2018)
+Christian Löffler | DE | | Mare (2016); A Forest (2012)
+Ben Böhmer | DE | | Breathing (2019); Begin Again (2021)
+Monolink | DE | | Amniotic (2018); Under Darkening Skies (2021)
+Jan Blomqvist | DE | | Remote Control (2016); Disconnected (2018)
+Yotto | FI | | Hyperfall (2018); Erased Dreams (2022)
+Tinlicker | NL | m | This Is Not Our Universe (2019); In Another Lifetime (2022)
+Worakls | FR | | Orchestra (2019)
+
+## Deconstructed club | deconstructed-club | 2014-2022 | Club music fragmentée et expérimentale : textures métalliques, rythmes brisés.
+@Arca : Xen
+Lotic | US | f | Power (2018); Water (2021)
+Rabit | US | | Communion (2015)
+Elysia Crampton | US, BO | f | Demon City (2016)
+Amnesia Scanner | FI | m | Another Life (2018)
+Yves Tumor | US | nb | Safe in the Hands of Love (2018); Heaven to a Tortured Mind (2020)
+Holly Herndon | US | f | Platform (2015); Proto (2019); Movement (2012)
+Lyra Pramuk | US | f | Fountain (2020)

@@ -260,7 +260,9 @@ canterbury-scene italian-progressive-rock zeuhl-french-prog krautrock experiment
 coldwave-darkwave blackgaze-post-black-metal sludge-metal post-metal grindcore death-metal black-metal
 midwest-emo math-rock slowcore-sadcore lo-fi-indie-rock electronic-pioneers berlin-school-cosmic-music
 japanese-techno-pop industrial-music ebm-electro-industrial synthwave vaporwave chillwave italo-disco
-microhouse-minimal electro-detroit-miami dub-techno goa-psytrance gabber-hardcore breakbeat-hardcore-uk-rave
+microhouse minimal-techno ghetto-house-ghettotech new-beat-belgian-techno early-trance frenchcore-free-party
+ambient-house-techno psybient-ambient-dub broken-beat power-noise darksynth digital-hardcore breaks
+baltimore-jersey-club singeli tecnobrega electro-detroit-miami dub-techno goa-trance psytrance gabber-hardcore breakbeat-hardcore-uk-rave
 breakcore kankyo-ongaku deconstructed-club footwork-juke hyperpop-pc-music jungle intelligent-dnb techstep
 neurofunk liquid-funk jump-up halftime-minimal-dnb uk-garage-2-step grime post-dubstep-future-garage
 uk-funky-bassline global-bass-music memphis-rap instrumental-hip-hop drill cloud-rap-emo-rap
@@ -283,7 +285,7 @@ balearic-cosmic-disco northern-soul go-go japanese-jazz polish-jazz brazilian-ja
 piedmont-blues swamp-blues boogie-woogie-piano-blues jump-blues western-swing old-time-appalachian-music
 neofolk cajun-zydeco texas-country-red-dirt mento dub-poetry mizik-rasin-haitian-music
 forro-baiao-mangue-beat axe-samba-reggae choro sertanejo andean-afro-peruvian-music tejano-tex-mex
-kwaito-gqom-afro-house chimurenga-jit zamrock-afro-rock israeli-music enka-traditional-japanese
+kwaito gqom afro-house chimurenga-jit zamrock-afro-rock israeli-music enka-traditional-japanese
 glitch-microsound exotica-space-age-pop contemporary-avant-garde fado 60s-cantautori-genoa-milan
 70s-80s-cantautori neapolitan-scene 60s-80s-italian-pop neue-deutsche-welle liedermacher deutschrock
 hamburger-schule-german-indie dark-ambient chiptune-bitpop hauntology minimal-synth
