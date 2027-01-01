@@ -145,8 +145,10 @@ class WorldMap(PageTest):
     def test_country_with_the_keyboard(self):
         p, br = self.page, self.page.locator('.map path[data-c="BR"]')
         self.open_map()
-        expect(br).to_have_attribute("tabindex", "0")
+        expect(br).to_have_attribute("tabindex", "-1")  # a single Tab stop on the map: the country reached (arrows: test_accessibility.py)
         br.focus()
+        expect(br).to_have_attribute("tabindex", "0")
+        self.assertEqual(p.locator('.map [data-c][tabindex="0"]').count(), 1)
         expect(p.locator(".map .tip")).to_contain_text("Brésil")
         p.keyboard.press("Enter")
         expect(p).to_have_url(re.compile(r"country=BR$"))

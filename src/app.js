@@ -132,8 +132,8 @@ function go(r, replace, from = isClassical ? null : pageFrom()) {
 const OTHER_ICO = isClassical ? '<circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="3.2"/><circle cx="12" cy="12" r=".9" fill="currentColor" stroke="none"/><path d="M5.8 12A6.2 6.2 0 0 1 12 5.8M18.2 12a6.2 6.2 0 0 1-6.2 6.2"/>'
   : '<path d="M376 415C374 427 376 428 382 434C398 449 419 470 438 491C522 583 572 702 572 815C572 902 548 988 507 1048C492 1070 466 1098 455 1098C441 1098 410 1072 390 1050C316 968 292 843 292 739C292 681 299 616 306 575C308 563 309 561 297 551C233 498 164 437 112 373C43 287 0 194 0 87C0 -87 119 -252 364 -252C387 -252 413 -250 433 -246C444 -244 446 -243 448 -255C460 -322 475 -409 475 -456C475 -604 375 -622 316 -622C262 -622 236 -606 236 -593C236 -586 245 -583 268 -576C299 -567 335 -540 335 -482C335 -427 300 -380 239 -380C172 -380 132 -433 132 -495C132 -560 171 -658 322 -658C389 -658 519 -628 519 -458C519 -401 501 -306 490 -244C488 -232 489 -233 503 -227C604 -187 671 -102 671 11C671 139 577 252 430 252C404 252 404 252 401 270ZM470 943C503 943 530 916 530 861C530 792 497 728 419 650C403 634 379 611 356 591C349 585 345 586 343 599C339 625 337 659 337 691C337 847 409 943 470 943ZM361 262C364 243 364 244 346 238C258 208 201 129 201 44C201 -46 248 -110 316 -133C324 -136 336 -139 343 -139C351 -139 355 -134 355 -128C355 -121 347 -118 340 -115C298 -97 268 -54 268 -8C268 49 307 92 368 109C384 113 386 112 388 101L438 -197C440 -208 439 -208 424 -211C408 -214 388 -216 368 -216C193 -216 80 -119 80 20C80 79 90 158 173 252C233 319 279 356 326 394C336 402 338 401 340 390ZM430 103C428 115 429 118 441 117C522 110 589 42 589 -46C589 -109 551 -160 495 -188C483 -194 481 -194 479 -182Z" transform="translate(7.91 14.68) scale(0.0122 -0.0122)" fill="currentColor" stroke="none"/>';
 function otherTile() {
-  return `<div class="portal other"><h4><a href="${isClassical ? '/' : '/classical/'}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${OTHER_ICO}</svg><b>${T('home.other')}</b><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>
-    <span class="o-figs">${PACK.other.map(([n, what]) => `<span><strong>${num(n)}</strong> ${what}</span>`).join('')}</span></a></h4></div>`;
+  return `<div class="portal other"><h3><a href="${isClassical ? '/' : '/classical/'}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${OTHER_ICO}</svg><b>${T('home.other')}</b><i><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i>
+    <span class="o-figs">${PACK.other.map(([n, what]) => `<span><strong>${num(n)}</strong> ${what}</span>`).join('')}</span></a></h3></div>`;
 }
 // transition screen to the other site: in its colours (.to), with its logo, which the page reached takes over (mi-pass) and keeps for PASS_MIN ms
 // once it is ready. At the start, the logo of the site being left flips like a coin and shows the other one on its back (.disc.flip). Towards the classical site, an empty space below the name, where its handwritten label
@@ -191,8 +191,10 @@ function saveUrl() {
 function setFilters(change) {
   const home = isClassical && route() === '#/' && !anyFilter(); change(); resetLimits();
   if (home && anyFilter()) { history.pushState(history.state, '', location.href); window.scrollTo(0, 0); }
-  render();
+  render(); announce();
 }
+// number of results of the filters, said by screen readers: the page changes without anything receiving the focus. matchTxt: “12 artists”
+const announce = () => { $('#live').textContent = T(anyFilter() ? 'filters.status' : 'filters.status_none', { v: matchTxt() }); };
 // tree of the subgenres (or repertoires) by family: a ticked family = all of its own; that of the current page is in bold, its family expanded
 const SUB = isClassical ? 'repertoire' : 'subgenre';
 function tree() {
@@ -336,17 +338,30 @@ function mountMap() {
   if (!mapW || mapLang !== LANG) { mapObs?.disconnect(); mapW = buildMap(); mapLang = LANG; }
   box.replaceChildren(mapW);
   mapCnt = mapCounts();
-  // level classes; with the keyboard (Tab, then Enter or Space), only the countries that are chosen or have artists
-  mapW.querySelectorAll('svg [data-c]').forEach(n => { const c = n.dataset.c, on = st.country.includes(c);
-    n.setAttribute('class', `l${mapLevel(mapCnt[c] || 0)}${on ? ' on' : ''}`);
-    n.setAttribute('tabindex', on || mapCnt[c] ? 0 : -1); n.setAttribute('aria-pressed', on);
+  const all = [...mapW.querySelectorAll('svg [data-c]')];
+  all.forEach(n => { const c = n.dataset.c, on = st.country.includes(c);
+    n.setAttribute('class', `l${mapLevel(mapCnt[c] || 0)}${on ? ' on' : ''}`); n.setAttribute('aria-pressed', on);
     n.setAttribute('aria-label', `${country(c)} · ${nArt(mapCnt[c] || 0)}`); });
+  // keyboard: a single stop for Tab, then the arrows, among the countries that are chosen or have artists, in the order of their names. First stop:
+  // the last country reached, otherwise the first chosen one, otherwise the most represented
+  mapKeys = all.filter(n => st.country.includes(n.dataset.c) || mapCnt[n.dataset.c]).sort((a, b) => country(a.dataset.c).localeCompare(country(b.dataset.c), LANG));
+  const most = Object.keys(mapCnt).sort((a, b) => mapCnt[b] - mapCnt[a]), has = c => mapKeys.some(n => n.dataset.c === c);
+  mapStop([mapAt, st.country[0], ...most].find(has));
   // country added through the filter column, the list of countries or the address: the map frames it (not after a click on the map)
   const added = mapPrev ? st.country.filter(c => !mapPrev.includes(c)) : st.country;
   mapApply();
   if (added.length && !mapClicked) mapZoomTo(added);
   mapClicked = false; mapPrev = [...st.country];
   mapRetip();  // hovered country that has just been chosen or removed: text of the tooltip up to date
+}
+let mapKeys = [], mapAt = null;  // countries that the keyboard goes through, country that Tab reaches
+const mapStop = c => { mapAt = c; mapW.querySelectorAll('svg [data-c]').forEach(n => n.setAttribute('tabindex', n.dataset.c === c ? 0 : -1)); };
+// country to go to for a key: arrows, Home, End, or the first letter of a name
+function mapGo(from, key) {
+  const i = mapKeys.indexOf(from), n = mapKeys.length, step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[key];
+  if (step) return mapKeys[i < 0 ? 0 : (i + step + n) % n];
+  if (key === 'Home' || key === 'End') return mapKeys.at(key === 'Home' ? 0 : -1);
+  return key.length === 1 && norm(key).trim() ? [...mapKeys.slice(i + 1), ...mapKeys.slice(0, i + 1)].find(x => norm(country(x.dataset.c)).startsWith(norm(key))) : null;
 }
 function buildMap() {
   const W = window.MI_WORLD, el = document.createElement('div');
@@ -355,7 +370,7 @@ function buildMap() {
   el.className = 'mapw';
   const rnd = `<button type="button" class="btn" data-rnd-country title="${T('map.random_country_title')}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><circle cx="8.5" cy="8.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="15.5" cy="15.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="12" cy="12" r="1.3" fill="currentColor" stroke="none"/></svg>${T('map.random_country')}</button>`;
   el.innerHTML = `<div class="map-bar">${rnd}<div class="map-z"><button type="button" class="btn ic" data-z="2" aria-label="${T('map.zoom_in')}" title="${T('map.zoom_in')}">${ic('<path d="M12 6v12M6 12h12"/>')}</button><button type="button" class="btn ic" data-z=".5" aria-label="${T('map.zoom_out')}" title="${T('map.zoom_out')}">${ic('<path d="M6 12h12"/>')}</button><button type="button" class="btn ic" data-z="0" aria-label="${T('map.whole_world')}" title="${T('map.whole_world')}">${ic('<circle cx="12" cy="12" r="7.5"/><path d="M4.5 12h15M12 4.5c3.2 3.6 3.2 11.4 0 15M12 4.5c-3.2 3.6-3.2 11.4 0 15"/>')}</button></div></div>
-   <div class="map-frame"><svg class="map" role="group" aria-label="${T('common.world_map')}"><path class="land" d="${W.land}"/>${Object.entries(W.p).map(([c, d]) => `<path data-c="${c}" d="${d}"/>`).join('')}${Object.entries(W.dots).map(([c, [x, y]]) => `<circle data-c="${c}" cx="${x}" cy="${y}"/>`).join('')}<g class="tip"><rect/><text><tspan class="flag"></tspan><tspan></tspan></text></g></svg><p class="map-hint" aria-hidden="true">${T('map.wheel_hint')}</p>
+   <div class="map-frame"><p class="vh" id="mapKeys">${T('map.keys')}</p><svg class="map" role="group" aria-label="${T('common.world_map')}" aria-describedby="mapKeys"><path class="land" d="${W.land}"/>${Object.entries(W.p).map(([c, d]) => `<path role="button" data-c="${c}" d="${d}"/>`).join('')}${Object.entries(W.dots).map(([c, [x, y]]) => `<circle role="button" data-c="${c}" cx="${x}" cy="${y}"/>`).join('')}<g class="tip"><rect/><text><tspan class="flag"></tspan><tspan></tspan></text></g></svg><p class="map-hint" aria-hidden="true">${T('map.wheel_hint')}</p>
 </div>
    <div class="map-leg"><b>${MAP_TITLE()}</b>${MAP_STEPS.map((x, i) => `<span class="l${i + 1}" title="${range(i)}"><i></i><small>${num(x)}${i === last ? '+' : ''}</small></span>`).join('')}</div>`;
   const svg = el.querySelector('svg.map'), tip = svg.querySelector('.tip'), [tFlag, tName] = tip.querySelectorAll('tspan');
@@ -431,14 +446,19 @@ function buildMap() {
     if (!pts.size) { svg.classList.remove('drag'); if (e.type === 'pointerup' && moved <= 4 && downOn) mapPick(downOn, true); } };
   svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);
   svg.addEventListener('pointerleave', () => hover(null));
-  // keyboard: focused country highlighted (tooltip at its centre), Enter or Space to choose or remove it
+  // keyboard: focused country highlighted (tooltip at its centre), Enter or Space to choose or remove it; outside the frame (map zoomed in), the map
+  // moves to it
   const center = n => { const r = n.getBoundingClientRect(); return { clientX: r.left + r.width / 2, clientY: r.top + r.height / 2 }; };
   let byFocus = false;  // tooltip opened by the keyboard focus (and not by the mouse): closed when it leaves
-  svg.addEventListener('focusin', e => { const n = e.target.closest('[data-c]'); if (n) { byFocus = true; hover(n, center(n)); } });
+  svg.addEventListener('focusin', e => { const n = e.target.closest('[data-c]'); if (!n) return;
+    const r = svg.getBoundingClientRect(), { clientX: x, clientY: y } = center(n), u = unit();
+    if (x < r.left || x > r.right || y < r.top || y > r.bottom) { mapV.cx += (x - r.left - r.width / 2) * u; mapV.cy += (y - r.top - r.height / 2) * u; mapApply(); }
+    mapStop(n.dataset.c); byFocus = true; hover(n, center(n)); });
   svg.addEventListener('focusout', () => { if (byFocus) { byFocus = false; hover(null); } });
   svg.addEventListener('keydown', e => { const n = e.target.closest('[data-c]');
     if (n && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); const c = n.dataset.c; mapPick(c, true);
-      el.querySelector(`[data-c="${c}"]`)?.focus(); } });  // the rendering has put the map back: focus given back to the country
+      el.querySelector(`[data-c="${c}"]`)?.focus(); return; }
+    const to = n && !e.ctrlKey && !e.metaKey && !e.altKey && mapGo(n, e.key); if (to) { e.preventDefault(); e.stopPropagation(); to.focus(); } });  // the rendering has put the map back: focus given back to the country
   mapObs = new ResizeObserver(() => mapApply()); mapObs.observe(svg);
   return el;
 }
@@ -480,8 +500,13 @@ function heroClick() {
 const DYN = document.head.appendChild(Object.assign(document.createElement('style'), { id: 'dyn' }));
 const pgSize = new ResizeObserver(() => { const ph = $('#main .ph'), ln = $('#main .ph-line'), ft = $('#main .foot'), sub = $('.art-s') && $('#main .ph > .sub-t');
   const h = e => e ? e.getBoundingClientRect().height : 0;  // exact heights (fractions of a pixel): no scrolling by one pixel
-  DYN.textContent = `:root{--top-h:${h($('header'))}px;--title-h:${h($('.ph-t'))}px` + ($('#main :is(.pg,.gr-line)') && ph && ft
-    ? `;--band-h:${h(ph) + h(ln)}px;--sub-h:${h(sub)}px;--foot-h:${h(ft) + parseFloat(getComputedStyle($('#main')).paddingBottom)}px}` : '}'); });
+  const css = `--top-h:${h($('header'))}px;--title-h:${h($('.ph-t'))}px` + ($('#main :is(.pg,.gr-line)') && ph && ft
+    ? `;--band-h:${h(ph) + h(ln)}px;--sub-h:${h(sub)}px;--foot-h:${h(ft) + parseFloat(getComputedStyle($('#main')).paddingBottom)}px` : '');
+  DYN.textContent = `:root{${css}}`;
+  // bottom of what stays stuck at the top (header, then band, title or figures, depending on the page and the screen): the focus stops below it (scroll-padding)
+  const stuck = Math.max(...['header', '#main .ph', '#main .ph-t', '#main .ph-line', '#main .figs', '#main .gr-line'].map(s => $(s)).filter(e => e && getComputedStyle(e).position === 'sticky')
+    .map(e => parseFloat(getComputedStyle(e).top) + h(e)));
+  DYN.textContent = `:root{${css};--stuck-h:${stuck}px}`; });
 
 function render() {
   // page and id of the address; a badly encoded id (lone “%”) becomes not found
@@ -519,7 +544,7 @@ function render() {
   $$('table.wt', w).forEach(t => { const d = document.createElement('div'); d.className = 'tbl'; t.before(d); d.append(t); });
   pgSize.disconnect(); DYN.textContent = '';
   pgSize.observe($('header')); const tl = $('.ph-t'); if (tl) pgSize.observe(tl);
-  if ($('.pg,.gr-line', w)) ['.ph', '.foot'].forEach(x => pgSize.observe($('#main ' + x)));
+  ['.ph', '.figs', '.foot'].forEach(x => { const e = $('#main ' + x); if (e) pgSize.observe(e); });
   const ht = $('#heroTgl'); if (ht) { ht.onclick = heroClick; heroState(); }
   afterRender(h, w, word, key);
   if (h === '#/map') mountMap();
@@ -534,13 +559,13 @@ function render() {
   $('#menu').setAttribute('aria-label', T('common.filters') + (nf ? ` (${nf})` : ''));
   toTopState(); $('#toTop').onclick = () => { const behavior = matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth';
     scrollers().forEach(e => e.scrollTo({ top: 0, behavior })); focusPage(); };
-  const c = $('#clearf'); if (c) c.onclick = e => { e.preventDefault(); $('#reset').click(); };
+  const c = $('#clearf'); if (c) c.onclick = e => { e.preventDefault(); $('#reset').click(); focusPage(); };  // the link goes with the filters
 }
 
 // ---------- navigation and drawers ----------
 $('#brand').onclick = e => { e.preventDefault(); resetFilters();
   if (route() !== '#/') go('#/'); else render(); };
-$('#reset').onclick = () => { resetFilters(); render(); };
+$('#reset').onclick = () => { resetFilters(); render(); announce(); };
 // random: filters reset, then a page drawn from the whole database (artist or work)
 $('#rnd').onclick = () => { resetFilters(); go(randomPage()); };
 // drawers closed first: the page that they make inert could not receive the focus
@@ -560,7 +585,7 @@ document.addEventListener('click', e => {
   if (toRoute(p) === '#/map') mapReset();
   e.preventDefault(); go(p, false, a.closest('[data-from]')?.dataset.from); });
 // mobile: filter drawer. Closed, its fields are out of reach (inert); open, the rest of the page is
-const mobile = matchMedia('(max-width:1000px)');
+const mobile = matchMedia('(max-width:62.5rem)');
 function drawer(open, focus) {
   const was = document.body.classList.contains('nav');
   document.body.classList.toggle('nav', open); $('#menu').setAttribute('aria-expanded', open);
@@ -570,6 +595,7 @@ function drawer(open, focus) {
 }
 mobile.addEventListener('change', () => drawer(false));
 $('#menu').onclick = () => drawer(true, true);
+$('#skip').onclick = e => { e.preventDefault(); window.scrollTo(0, 0); focusPage(); };
 document.addEventListener('keydown', e => { if (e.key === 'Escape' && document.body.classList.contains('nav')) drawer(false, true); });
 // after a navigation: focus on the title of the new page (keyboard, screen reader), without a visible frame (style.css)
 // “Back to top” button at the bottom right of each page, visible after scrolling down half a screen. What scrolls: the page or,

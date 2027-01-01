@@ -49,7 +49,7 @@ French: `docs/X.md` and `docs/fr/X.md` (same tree), `README.md` and `README.fr.m
   (`window.MI_WORLD`, versioned) written by `scripts/worldmap.py` from Natural Earth 50m (public domain, cache
   `data/cache/raw/naturalearth/` not in git), Equal Earth projection, Antarctica removed, micro-states as dots, areas without an ISO code joined to a country (`PART_OF`: Somaliland, Northern Cyprus). To be run again
   only if a country in the database is missing from the map; `app.js` requests it with `?v=<hash>` (`MI_BOOT.world`, `common.world_url()`
-  replaced by `build.py`). Zoom with Ctrl + wheel (the wheel alone scrolls the page), countries with the keyboard (Tab, Enter).
+  replaced by `build.py`). Zoom with Ctrl + wheel (the wheel alone scrolls the page), countries with the keyboard (one Tab stop, then arrows, a letter, Enter).
 - The built-in database is compact (`compact()` in `build.py`: artists and subgenres referred to by number,
   artists and albums as arrays in the order of `ART_KEYS` / `ALB_KEYS`, albums of the ranking as references to those of the artist pages, artist id omitted when it equals
   `slug(name)` (same computation in JS), fields the page does not use removed); `unpack()` at the top of `src/main.js` restores the structure of `data/db.json`,
@@ -124,8 +124,8 @@ where the artists come from, supporting files, procedures). Rules not to forget:
   text and rules, `--fs` for fills under white text, `--f-1` to `--f-4` for backgrounds.
 - Colour scales: greys `--g-0` to `--g-7` (0 to 4: backgrounds; 5: button outline; 6: field outline; 7: secondary text), families `--f-1` to `--f-4`, gold `--gold-2` and `--gold-3`, same lightness at the same level. A small element that must stand out (button, pill, label…) is always **two levels** above its background, a large surface (hovered row) only **one**, in light and dark mode: use `--el`, declared by each surface, never a grey chosen by hand; buttons and pills in light mode are white with a `--btn-line` outline (`docs/design-system/foundations.md`; checked by `test_contrast.py`).
 - Design system: described in `docs/design-system/` (foundations, components, pages, web, mobile, findings,
-  screenshots): update it after a change of style. Family colours: `data-fam` attribute (generated style sheet). Only measured values: `--band-h`, `--sub-h`, `--foot-h`, `--top-h` and `--title-h` (heights of the band, its subtitle, the footer, the header and the title of the ranking and the map, written as `:root` tokens in the `#dyn` style sheet by `src/app.js`). Tokens are the CSS variables of the `:root` block of `src/style.css`. No hard-coded value and no
-  `style` attribute: scales `--s-*` (4px steps), `--t-*`, `--r-sm/md/lg/pill`, `--ctl-h-*`, `--icon-*`, `--check-*`,
+  screenshots): update it after a change of style. Family colours: `data-fam` attribute (generated style sheet). Only measured values: `--band-h`, `--sub-h`, `--foot-h`, `--top-h`, `--title-h` and `--stuck-h` (heights of the band, its subtitle, the footer, the header, the title of the ranking and the map, and what is stuck at the top, written as `:root` tokens in the `#dyn` style sheet by `src/app.js`). Tokens are the CSS variables of the `:root` block of `src/style.css`. No hard-coded value and no
+  `style` attribute: scales `--s-*` (4px steps), `--t-*` (rem: they follow the text size of the browser, like the width thresholds of the media queries), `--r-sm/md/lg/pill`, `--ctl-h-*`, `--icon-*`, `--check-*`,
   weights `--fw-*`, stacking `--z-*` (values allowed as they are: `docs/design-system/foundations.md`).
   Reuse the components (`.btn`, `.pill`, `.field`, `.card`, `.icon`, floating menus) with the size modifiers
   `.sz-xs` to `.sz-xl` (on the component or a container), the density ones `.dense`/`.airy` and the variants
@@ -178,7 +178,7 @@ where the artists come from, supporting files, procedures). Rules not to forget:
   gets a test there.
 - Interface tests: `tests/browser/` (Playwright, `unittest`; shared tools in `shared.py`: site served by
   `scripts/server.py`, fresh page for each test, failure on any JavaScript error). Navigation and history, old links leading to 404,
-  filters, multiple-choice lists, search (ARIA), languages (loading, plurals), theme, “Listen” button, mobile drawer, filter column, world map, contrast (light and dark). No `__init__.py`:
+  filters, multiple-choice lists, search (ARIA), languages (loading, plurals), theme, “Listen” button, mobile drawer, filter column, world map, contrast (light and dark), accessibility (`test_accessibility.py`: axe-core, copied in `axe.min.js`, keyboard, large text, high contrast; rules in `docs/design-system/foundations.md`). No `__init__.py`:
   unit test discovery does not go into it. Run by `check.py` and by GitHub Actions before every
   publication (a failure blocks publication), several at a time (`python3 scripts/check.py --interface`, site built beforehand), or one by one:
   `python3 -m unittest discover -s tests/browser`. Version pinned in `tests/browser/requirements.txt`; local installation:

@@ -186,6 +186,9 @@ Licences : `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`, `OFL-Righ
 
 **Échelle des tailles**
 
+Tailles en `rem` dans le code (16 px = 1 rem), données ici en px : elles suivent la taille de texte choisie dans le navigateur, comme les
+hauteurs des contrôles et de l'en-tête, et les seuils de largeur des media queries et container queries.
+
 | Token | Valeur | Usages principaux |
 |---|---|---|
 | `--t-2xs` | 11 px | Pastilles xs (échelle des composants) |
@@ -263,6 +266,19 @@ Marge latérale du contenu : `--gutter` = `clamp(16px, 3vw, 40px)`. Marge haute 
 
 Focus clavier (`:focus-visible`) : contour `--bw-strong` en `--link`, décalé de `--focus-offset`. Les champs utilisent à la place
 une bordure multicolore (`--rainbow` sous une bordure transparente) et le halo gris `--ring`.
+
+## Accessibilité
+
+Vérifiée sur chaque sorte de page des deux sites par `tests/browser/test_accessibility.py` (règles d'axe-core, clavier, texte agrandi, contraste élevé) et, pour les couleurs, `test_contrast.py`.
+
+- **Clavier** : premier arrêt, « Aller au contenu » (`#skip`), affiché seulement quand il a le focus. Ce que cache un bloc replié est hors d'atteinte (`hidden`, ou `data-cut` dans
+  les blocs `.clip`). Un élément atteint s'arrête sous ce qui reste collé en haut de la page (`--stuck-h`, mesuré, dans `scroll-padding-top`). Si l'élément utilisé disparaît, le
+  focus va à ce qui le remplace, sinon au titre de la page.
+- **Carte** : un seul arrêt pour Tab, puis les flèches d'un pays à l'autre (ordre alphabétique), Début, Fin ou une première lettre ; Entrée pour choisir.
+- **Lecteurs d'écran** : nombre de résultats annoncé après un changement de filtre (`#live`, `role="status"`) ; chaque bouton « Afficher plus » dit son état (`aria-expanded`) ;
+  texte pour eux seuls : classe `.vh`.
+- **Taille de texte du navigateur** : suivie par tous les textes (`rem`). **Contraste élevé** (Windows, `forced-colors`) : ce qui est choisi prend les couleurs de sélection du système.
+- Exception acceptée : dans la recherche filtrée, le nom d'un sous-genre est un lien dans le bandeau qui le replie ; les deux s'atteignent au clavier.
 
 ## Dimensions
 
@@ -346,7 +362,7 @@ Hors du bloc `:root`, seules ces valeurs structurelles restent écrites telles q
 pas un choix de design) : `0` ; `1` (opacité pleine, `flex:1`, découpe de `border-image`) ; `-1` dans un `calc()` qui
 inverse un token ; `100%`, `1fr`, `minmax(0, …)` ; le centrage `top:50%` + `translateY(-50%)` ; `width:1%` (colonne
 ajustée à son contenu) ; `-105%` (tiroir hors écran) ; les numéros de lignes de grille (`grid-area`) ; les quatre
-colonnes de chiffres du bandeau d'accueil ; le seuil `1000px` des media queries et ceux des container queries (une
+colonnes de chiffres du bandeau d'accueil ; le seuil `62.5rem` (1 000 px) des media queries et ceux des container queries (une
 variable CSS n'y est pas utilisable) ; la géométrie des icônes SVG (`viewBox`, `stroke-width`). Tout le reste passe par un token. Le contrôle
 automatique cherche aussi les nombres sans unité (graisses, z-index, interlignes, angles).
 

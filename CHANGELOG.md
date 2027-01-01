@@ -12,6 +12,7 @@ number counts the commits published since that tag (see the site's settings).
 - The “Share” button of phones gives the address of the page shown, with its filters, no longer that of the page opened first.
 - Typography: in French, “:”, “;”, “?” and “!” no longer start a line alone; in English and Spanish, no more space before a colon (API page, filters).
 - The link to the NME ranking works again.
+- Accessibility, on both sites: a “Skip to content” link; the map takes a single Tab stop, then the arrows; what a collapsed list hides can no longer be reached with the keyboard, and the element reached is never hidden by the header; screen readers announce the number of results after a filter; the texts follow the text size chosen in the browser; high contrast mode is supported.
 
 ## 4.2.0 (2026-12-29)
 

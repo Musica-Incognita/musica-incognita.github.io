@@ -37,7 +37,7 @@ class Base(PageTest):
 class App(Base):
     def test_navigation_and_history(self):
         p = self.open()
-        p.click(".portal[data-fam=choral-sacred] h4 a")
+        p.click(".portal[data-fam=choral-sacred] h3 a")
         p.click("main a:text('Messes & requiems classiques')")
         p.click(".wl a:text('Requiem en ré mineur')")
         expect(p).to_have_url(self.base + REQ)
@@ -88,9 +88,9 @@ class App(Base):
         for name, words, address in (("Musica Incognita", ["sous-genres", "artistes", "albums", "pays"], "/"),
                                    ("Musica Incognita Classique", ["répertoires", "compositeurs", "œuvres", "enregistrements"], "/classical/")):
             t = p.locator(".portal").last
-            expect(t.locator("h4 b")).to_have_text(name)
+            expect(t.locator("h3 b")).to_have_text(name)
             # regression: beige on both sites, once the genealogy had taken over the colours of the classical site
-            expect(t.locator("h4")).to_have_css("background-color", "rgb(22, 22, 26)" if address == "/" else "oklch(0.84 0.06 80)")
+            expect(t.locator("h3")).to_have_css("background-color", "rgb(22, 22, 26)" if address == "/" else "oklch(0.84 0.06 80)")
             figures = t.locator(".o-figs > span").evaluate_all("l => l.map(e => [e.querySelector('strong').textContent, e.lastChild.textContent.trim()])")
             self.assertEqual([m for _, m in figures], words)
             # on one line, in four equal columns, without overlapping or overflowing the tile, from phones to wide screens
@@ -107,13 +107,13 @@ class App(Base):
                     self.assertGreaterEqual(m["edge"], 1)
             # round button to the right of the title, in the strip; it changes colour when the tile is hovered
             p.mouse.move(0, 0)
-            round_, title = t.locator("i").bounding_box(), t.locator("h4 b").bounding_box()
+            round_, title = t.locator("i").bounding_box(), t.locator("h3 b").bounding_box()
             self.assertEqual(round_["width"], round_["height"])
             self.assertGreaterEqual(round_["x"], title["x"] + title["width"])
             self.assertAlmostEqual(t.bounding_box()["x"] + t.bounding_box()["width"] - round_["x"] - round_["width"], 16, delta=1)
             # on hover: the button and all the texts change colour, and the tile has a thin outline, without a shadow
             colours = lambda: t.evaluate("""e => [getComputedStyle(e.querySelector('i')).backgroundColor,
-              ...['h4 b', '.o-figs strong', '.o-figs span'].map(s => getComputedStyle(e.querySelector(s)).color)]""")
+              ...['h3 b', '.o-figs strong', '.o-figs span'].map(s => getComputedStyle(e.querySelector(s)).color)]""")
             idle = colours()
             t.hover(position={"x": 20, "y": 90})
             p.wait_for_timeout(500)
@@ -142,7 +142,7 @@ class App(Base):
                 t = p.locator(".portal").nth(1)
                 t.locator("li").first.hover()
                 expect(t).to_have_css("outline-style", "none")
-                t.locator("h4 a").hover()
+                t.locator("h3 a").hover()
                 expect(t).to_have_css("outline-style", "solid")
                 self.assertEqual(p.locator(".portal").evaluate_all("l => l.filter(e => getComputedStyle(e).outlineStyle !== 'none').length"), 1)
 
@@ -280,7 +280,7 @@ class App(Base):
                 p.goto(root + start)
                 errors = []
                 p.on("pageerror", lambda e: errors.append(str(e)))
-                p.locator(".portal.other h4 a").focus()
+                p.locator(".portal.other h3 a").focus()
                 p.keyboard.press("Enter")
                 p.keyboard.press("Enter")
                 self.assertEqual(p.locator("#pass .disc img").count(), 2)
@@ -442,7 +442,7 @@ class App(Base):
 
     def test_tile_order(self):
         p = self.open()
-        names = "[...document.querySelectorAll('.portal:not(.other) h4 b')].map(h => h.firstChild.textContent.trim())"
+        names = "[...document.querySelectorAll('.portal:not(.other) h3 b')].map(h => h.firstChild.textContent.trim())"
         # default order by size: every ensemble is ranked there
         self.assertEqual(p.evaluate("DB.families.filter(f => !BY_SIZE.includes(f.id)).length"), 0)
         n = p.evaluate(names)
@@ -451,7 +451,7 @@ class App(Base):
         expect(p.locator("#homesort")).to_have_text("Par œuvres")
         expect(p.locator("#homesort")).to_have_attribute("title", "Changer l’ordre\u00a0: Par effectif")
         expect(p.locator("#homesort")).to_be_focused()
-        c = p.evaluate("[...document.querySelectorAll('.portal:not(.other) h4 span')].map(e => +e.textContent.match(/(\\d+) œuvres?$/)[1])")
+        c = p.evaluate("[...document.querySelectorAll('.portal:not(.other) h3 span')].map(e => +e.textContent.match(/(\\d+) œuvres?$/)[1])")
         self.assertEqual(c, sorted(c, reverse=True))
         p.click("#homeby [data-v=era]")
         self.assertEqual(p.evaluate(names)[0], "Moyen Âge")
@@ -511,19 +511,19 @@ class App(Base):
         p.click("#homeby [data-v=era]")
         self.assertEqual(p.locator(".portal .yrs").all_text_contents()[2:4], ["(1600-1750)", "(1750-1820)"])
         expect(p.locator(".portal .yrs").last).to_have_text("(depuis 1945)")
-        cols = "[...document.querySelectorAll('.tiles > .col')].map(c => [...c.querySelectorAll('h4 b')].map(h => h.firstChild.textContent.trim()))"
+        cols = "[...document.querySelectorAll('.tiles > .col')].map(c => [...c.querySelectorAll('h3 b')].map(h => h.firstChild.textContent.trim()))"
         # 7 eras and the tile of the other site: columns of 3, 3 and 2, never a lone tile, in order and of similar heights
         got = p.evaluate(cols)
         self.assertEqual(sum(got, []), ["Moyen Âge", "Renaissance", "Baroque", "Classique", "Romantique", "Moderne", "Contemporain", "Musica Incognita"])
         self.assertEqual(sorted(len(c) for c in got), [2, 3, 3])
         h = p.evaluate("[...document.querySelectorAll('.tiles > .col')].map(c => c.offsetHeight)")
         self.assertLess(max(h) / min(h), 1.4, h)
-        expect(p.locator(".portal h4 a > svg")).to_have_count(8)
+        expect(p.locator(".portal h3 a > svg")).to_have_count(8)
         p.set_viewport_size({"width": 900, "height": 900})
         expect(p.locator(".tiles > .col")).to_have_count(2)
         self.assertEqual(sorted(len(c) for c in p.evaluate(cols)), [4, 4])
         p.click("#homeby [data-v=family]")
-        expect(p.locator(".portal h4 a > svg")).to_have_count(10)
+        expect(p.locator(".portal h3 a > svg")).to_have_count(10)
 
     def test_filter_on_the_current_page(self):
         p = self.open("/repertoire/romantic-piano-trio/")
@@ -573,7 +573,7 @@ class App(Base):
         self.assertAlmostEqual(box[3], 140, delta=1.5)  # logo and name centred on the filter column
         self.assertEqual(box[4], 292)
         p.set_viewport_size({"width": 1240, "height": 900})  # medium screen: every button loses its text
-        self.assertEqual(p.evaluate("[...document.querySelectorAll('header > .btn')].filter(b => b.offsetWidth).map(b => b.offsetWidth)"), [44] * 4)
+        self.assertEqual(p.evaluate("[...document.querySelectorAll('header > .btn:not(.skip)')].filter(b => b.offsetWidth).map(b => b.offsetWidth)"), [44] * 4)
         p.keyboard.press("/")
         expect(p.locator("#q")).to_be_focused()
         expect(p.locator(".searchwrap kbd")).to_be_hidden()
@@ -757,7 +757,7 @@ class App(Base):
 
     def test_back_gives_the_focus_to_the_title(self):
         p = self.open()
-        p.click(".portal h4 a")
+        p.click(".portal h3 a")
         expect(p.locator(".ph h2")).to_be_focused()
         p.click("p.lead a")
         p.go_back()

@@ -2,7 +2,7 @@
 
 *English · [Français](../fr/design-system/mobile.md)*
 
-Anything not listed here is identical to the desktop. Rules are in the `@media (max-width:1000px)` block of
+Anything not listed here is identical to the desktop. Rules are in the `@media (max-width:62.5rem)` (1,000 px) block of
 `src/style.css`: it is the only breakpoint. Mobile-only elements (`.mob`, `aside .drawer-top`) are hidden by default and
 shown in that block.
 

@@ -184,6 +184,9 @@ Licenses: `src/static/assets/fonts/OFL-Archivo.txt`, `OFL-Inter.txt`, `OFL-Right
 
 **Size scale**
 
+Sizes in `rem` in the code (16 px = 1 rem), given in px here: they follow the text size chosen in the browser, like the
+heights of the controls and of the header, and the width thresholds of the media and container queries.
+
 | Token | Value | Main uses |
 |---|---|---|
 | `--t-2xs` | 11 px | xs pills (component scale) |
@@ -261,6 +264,19 @@ Side margin of the content: `--gutter` = `clamp(16px, 3vw, 40px)`. Top margin of
 
 Keyboard focus (`:focus-visible`): `--bw-strong` outline in `--link`, offset by `--focus-offset`. Fields use instead a
 multicoloured border (`--rainbow` under a transparent border) and the grey `--ring` halo.
+
+## Accessibility
+
+Checked on every kind of page of both sites by `tests/browser/test_accessibility.py` (axe-core rules, keyboard, large text, high contrast) and, for colours, `test_contrast.py`.
+
+- **Keyboard**: first stop, “Skip to content” (`#skip`), shown only when it has the focus. What is hidden by a collapsed block is out of reach (`hidden`, or `data-cut` in the
+  `.clip` blocks). An element reached stops below what is stuck at the top of the page (`--stuck-h`, measured, in `scroll-padding-top`). If the element used goes away, the focus
+  goes to what replaces it, otherwise to the title of the page.
+- **Map**: a single stop for Tab, then the arrows from one country to another (alphabetical order), Home, End or a first letter; Enter to choose.
+- **Screen readers**: number of results announced after a change of filter (`#live`, `role="status"`); every “Show more” button says its state (`aria-expanded`); text for
+  them only: class `.vh`.
+- **Text size of the browser**: followed by all the texts (`rem`). **High contrast** (Windows, `forced-colors`): what is chosen takes the selection colours of the system.
+- Accepted exception: in the filtered search, the name of a subgenre is a link inside the band that collapses it; both can be reached with the keyboard.
 
 ## Dimensions
 
@@ -344,7 +360,7 @@ Outside the `:root` block, only these structural values are still written direct
 design choice): `0`; `1` (full opacity, `flex:1`, `border-image` slicing); `-1` in a `calc()` that negates a token;
 `100%`, `1fr`, `minmax(0, …)`; centring with `top:50%` + `translateY(-50%)`; `width:1%` (column fitted to its content);
 `-105%` (drawer off screen); grid line numbers (`grid-area`); the four columns of figures in the home page band; the
-`1000px` threshold of media queries and those of container queries (a CSS variable cannot be used there); the geometry of SVG icons (`viewBox`,
+`62.5rem` threshold (1,000 px) of media queries and those of container queries (a CSS variable cannot be used there); the geometry of SVG icons (`viewBox`,
 `stroke-width`). Everything else goes through a token. The automatic check also looks for unitless numbers (weights,
 z-index, line heights, angles).
 

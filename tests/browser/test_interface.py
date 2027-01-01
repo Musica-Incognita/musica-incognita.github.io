@@ -296,7 +296,7 @@ class Interface(PageTest):
             tiles = self.js("""[...document.querySelectorAll('.portal:not(.other)')].map(t => [...t.querySelectorAll('.clip li')].map(l => [+l.querySelector('small').textContent, l.querySelector('a').textContent]))""")
             self.assertEqual(len(tiles), self.js("DB.families.length"))
             # below the name: subgenres and artists (each counted once), as in the band of the family's page
-            texts = self.js("[...document.querySelectorAll('.portal:not(.other) h4 span')].map(e => e.textContent)")
+            texts = self.js("[...document.querySelectorAll('.portal:not(.other) h3 span')].map(e => e.textContent)")
             expected_all = self.js("[...document.querySelectorAll('.portal:not(.other)')].map(t => { const f = DB.families.find(x => x.id === t.dataset.fam); return [f.subs.length, new Set(f.subs.flatMap(id => S[id].artists)).size]; })")
             self.assertEqual([[int(n) for n in re.findall(r"\d+", t)] for t in texts], expected_all)
             self.assertIn({"en": "subgenres", "es": "subgéneros", "fr": "sous-genres"}[lang], texts[0])
@@ -309,7 +309,7 @@ class Interface(PageTest):
         for width in (1400, 360):
             self.page.set_viewport_size({"width": width, "height": 900})
             self.open("/")
-            icons = self.js("""[...document.querySelectorAll('.portal:not(.other) h4 a')].map(a => { const i = a.querySelector('svg'), t = a.querySelector('span').getBoundingClientRect(), r = i.getBoundingClientRect();
+            icons = self.js("""[...document.querySelectorAll('.portal:not(.other) h3 a')].map(a => { const i = a.querySelector('svg'), t = a.querySelector('span').getBoundingClientRect(), r = i.getBoundingClientRect();
                 return [i.innerHTML, r.width > 0 && r.right < t.left && a.scrollWidth <= a.clientWidth]; })""")
             self.assertEqual(len({d for d, _ in icons}), self.js("DB.families.length"))
             self.assertTrue(all(ok for _, ok in icons))
@@ -408,7 +408,7 @@ class Interface(PageTest):
                     self.open(f"/?lang={lang}")
                     texts = self.js("['#rnd', '#rank', '#mapbtn', '#graphbtn'].map(s => [...document.querySelectorAll(s + ' span:not(.star)')].some(e => e.offsetWidth > 0))")
                     self.assertEqual(texts, [w > 1250] * 4)
-                    self.assertEqual(self.js("[document.documentElement.scrollWidth - innerWidth, new Set([...document.querySelectorAll('header>:is(.btn,.searchwrap)')].filter(e => e.offsetWidth).map(e => Math.round(e.getBoundingClientRect().top))).size]"), [0, 1])
+                    self.assertEqual(self.js("[document.documentElement.scrollWidth - innerWidth, new Set([...document.querySelectorAll('header>:is(.btn:not(.skip),.searchwrap)')].filter(e => e.offsetWidth).map(e => Math.round(e.getBoundingClientRect().top))).size]"), [0, 1])
             for w in (1000, 820, 390, 360, 320):
                 with self.subTest(lang=lang, width=w):
                     p.set_viewport_size({"width": w, "height": 800})
@@ -546,7 +546,7 @@ class Interface(PageTest):
         self.open("/?lang=fr")
         weight = lambda s: self.js(f"getComputedStyle(document.querySelector('{s}')).fontWeight")
         self.assertEqual([weight("body"), weight(".brand-t")], ["400", "400"])
-        self.assertEqual([weight(s) for s in (".hero h2", ".hero p", ".hero .note b", ".hero .note a", ".hero .figs b", ".portal h4")], ["800", "400", "600", "500", "800", "700"])
+        self.assertEqual([weight(s) for s in (".hero h2", ".hero p", ".hero .note b", ".hero .note a", ".hero .figs b", ".portal h3")], ["800", "400", "600", "500", "800", "700"])
         self.page.fill("#q", "rock")
         self.page.wait_for_selector("#sugg b")
         self.assertEqual([weight(f"#sugg .sg-{s}") for s in ("family b", "subgenre b", "artist a")], ["800", "600", "400"])
@@ -562,7 +562,7 @@ class Interface(PageTest):
         for width in (1400, 390):
             self.page.set_viewport_size({"width": width, "height": 900})
             self.open("/?lang=fr")
-            h = self.js("[...document.querySelectorAll('header #q, header .btn')].filter(e => e.offsetWidth).map(e => e.offsetHeight)")
+            h = self.js("[...document.querySelectorAll('header #q, header .btn:not(.skip)')].filter(e => e.offsetWidth).map(e => e.offsetHeight)")
             self.assertGreater(len(h), 4)
             self.assertEqual(set(h), {44}, width)
 
@@ -796,7 +796,7 @@ class Interface(PageTest):
         p.locator(".portal[data-fam=rock] .all").click()
         sort("artists").click()
         expect(p.locator(".portal[data-fam=rock] .clip")).to_have_class(re.compile(r"\bopen\b"))
-        p.click(".portal[data-fam=rock] h4 a")
+        p.click(".portal[data-fam=rock] h3 a")
         expect(p.locator("#homeSort")).to_have_count(0)
         p.go_back()
         expect(sort("artists")).to_have_attribute("aria-pressed", "true")

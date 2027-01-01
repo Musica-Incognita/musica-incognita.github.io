@@ -133,7 +133,7 @@ function tiles() {
   const g = homeBy === 'family' ? DB.families.map(f => ({ id: f.id, name: sup(f.name), href: ` href="#/family/${f.id}"`, icon: ICON[f.id] || '', subs: f.subs.map(x => S[x]) }))
     : ERAS.map(e => ({ id: e, name: `${sup(T('era.' + e))} <small class="yrs">(${eraYears(e)})</small>`, href: '', icon: ERA_ICON[e], subs: DB.repertoires.filter(s => s.era === e) }));
   if (homeBy === 'era') { if (homeSort.era === 'new') g.reverse(); } else g.sort(homeSort.family === 'works' ? (a, b) => nWorks(b) - nWorks(a) : (a, b) => sizeRank(a) - sizeRank(b));
-  const t = g.map(x => `<section class="portal" data-fam="${x.id}"><h4><a${x.href}>${x.icon}<b>${x.name}</b><span>${T('n.repertoires', { n: x.subs.length })} - ${T('n.works', { n: nWorks(x) })}</span></a></h4>
+  const t = g.map(x => `<section class="portal" data-fam="${x.id}"><h3><a${x.href}>${x.icon}<b>${x.name}</b><span>${T('n.repertoires', { n: x.subs.length })} - ${T('n.works', { n: nWorks(x) })}</span></a></h3>
     ${fold('reps', homeBy + x.id, 'repertoires', x.subs.map(s => `<li>${link('repertoire', s, sup(s.name))}&nbsp;<small>${s.works.length}</small><p>${uniq(worksOf(s).map(w => w.composer)).map(c => esc(C[c].short)).join(', ')}</p></li>`), TOP.tile)}</section>`);
   t.push(otherTile());  // always last
   // columns in reading order, at most one tile of difference between them, not counting that of the other site (never a lone tile); among these splits,
@@ -267,9 +267,9 @@ function api() {
   return { title: 'API', html: head({ crumb: ['API'], title: 'API', sub: T('api.subtitle') }) + `<p class="lead">${T('api.intro', { base: code(base), works: DB.works.length, composers: DB.composers.length })}</p>
     <h3>${T('api.endpoints')}</h3>${table([T('api.endpoint'), T('common.content')], ends.map(([p, u, k]) => [`<a href="${BOOT.base}/api/${u}">${code('/api/' + p)}</a>`, T('api.' + k)]))}
     <h3>${T('api.main_fields')}</h3>${table([T('api.field'), T('common.description')], ['name', 'url', 'api', 'approximate', 'recordings', 'versions'].map(k => [code(k), T('api.f_' + k)]))}
-    <h3>${T('api.examples')}</h3><pre class="code"><code>curl ${esc(base)}works/${w.id}.json</code></pre>
-    <pre class="code"><code>${esc(`const r = await fetch('${base}works/${w.id}.json');\nconst work = await r.json();\nconsole.log(work.recordings.map(x => x.performers[0].name));`)}</code></pre>
-    <h3>${T('api.rules')}</h3><ul>${['get', 'cors', 'updates', 'license'].map(k => `<li>${T('api.rule_' + k)}</li>`).join('')}<li>${T('api.full_documentation', { link: ext(REPO + '/blob/main/' + T('api.documentation_file'), T('api.documentation_file')) })}</li></ul>` };
+    <h3>${T('api.examples')}</h3><pre class="code" tabindex="0"><code>curl ${esc(base)}works/${w.id}.json</code></pre>
+    <pre class="code" tabindex="0"><code>${esc(`const r = await fetch('${base}works/${w.id}.json');\nconst work = await r.json();\nconsole.log(work.recordings.map(x => x.performers[0].name));`)}</code></pre>
+    <h3>${T('api.rules')}</h3><ul class="txt">${['get', 'cors', 'updates', 'license'].map(k => `<li>${T('api.rule_' + k)}</li>`).join('')}<li>${T('api.full_documentation', { link: ext(REPO + '/blob/main/' + T('api.documentation_file'), T('api.documentation_file')) })}</li></ul>` };
 }
 
 // ---------- world map ----------
@@ -286,6 +286,7 @@ function mapPage() {
 }
 
 // ---------- rendering ----------
+const matchTxt = () => T('n.works', { n: DB.works.filter(w => pass(w)).length });  // results of the filters (announce)
 function pageOf(h, word, key) {
   const kinds = { family: [F, family], repertoire: [S, repertoire], work: [W, work], composer: [C, composer], performer: [P, performer] }, page = Object.hasOwn(kinds, word) && kinds[word];
   const r = { '#/': home, '#/composers': composers, '#/about': about, '#/api': api, '#/map': mapPage }[h]?.() || (page && Object.hasOwn(page[0], key) ? page[1](page[0][key]) : { lost: true, title: T('page.not_found'), html: notFound() });

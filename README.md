@@ -88,3 +88,4 @@ Release history: [changelog](CHANGELOG.md).
 - Flags: [Twemoji](https://github.com/twitter/twemoji) (© Twitter, Inc. and contributors, CC BY 4.0). Fonts:
   [Archivo](https://github.com/Omnibus-Type/Archivo), [Inter](https://github.com/rsms/inter) and
   [Righteous](https://fonts.google.com/specimen/Righteous) (SIL Open Font License 1.1).
+- Accessibility tests: [axe-core](https://github.com/dequelabs/axe-core) (© Deque Systems, MPL 2.0), copied in `tests/browser/axe.min.js`, not published with the site.

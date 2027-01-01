@@ -12,6 +12,7 @@ chiffre compte les commits publiés depuis ce tag (voir les paramètres du site)
 - Le bouton « Partager » des téléphones donne l'adresse de la page affichée, avec ses filtres, et non plus celle de la première page ouverte.
 - Typographie : en français, « : », « ; », « ? » et « ! » ne commencent plus seuls une ligne ; en anglais et en espagnol, plus d'espace avant les deux-points (page API, filtres).
 - Le lien vers le classement du NME fonctionne de nouveau.
+- Accessibilité, sur les deux sites : un lien « Aller au contenu » ; la carte ne prend qu'un arrêt de la touche Tab, puis les flèches ; ce que cache une liste repliée n'est plus atteint au clavier, et l'élément atteint n'est jamais caché par l'en-tête ; les lecteurs d'écran annoncent le nombre de résultats après un filtre ; les textes suivent la taille choisie dans le navigateur ; le mode contraste élevé est pris en charge.
 
 ## 4.2.0 (2026-12-29)
 

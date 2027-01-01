@@ -90,3 +90,4 @@ Historique des versions : [journal des versions](CHANGELOG.fr.md).
 - Drapeaux : [Twemoji](https://github.com/twitter/twemoji) (© Twitter, Inc. et contributeurs, CC BY 4.0). Polices :
   [Archivo](https://github.com/Omnibus-Type/Archivo), [Inter](https://github.com/rsms/inter) et
   [Righteous](https://fonts.google.com/specimen/Righteous) (SIL Open Font License 1.1).
+- Tests d'accessibilité : [axe-core](https://github.com/dequelabs/axe-core) (© Deque Systems, MPL 2.0), copié dans `tests/browser/axe.min.js`, non publié avec le site.

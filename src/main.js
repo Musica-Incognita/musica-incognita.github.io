@@ -213,7 +213,7 @@ function artistTable(list, sub, max = Infinity) {
   // labels of the columns set here (cells as cards on mobile) rather than by render(): large tables
   const hd = [T('common.artist'), T('common.origin'), T('table.album_to_start'), T('common.subgenre')], col = typeof sub === 'function';
   const l = i => ` data-l="${esc(hd[i])}"`;
-  return `<table class="wt tall"><tr>${hd.slice(0, col ? 4 : 3).map(h => `<th>${h}</th>`).join('')}<th class="lk"></th></tr>` +
+  return `<table class="wt tall"><tr>${hd.slice(0, col ? 4 : 3).map(h => `<th>${h}</th>`).join('')}<th class="lk"><span class="vh">${T('listen.listen')}</span></th></tr>` +
     list.map((a, i) => { const s = col ? sub(a) : sub;
       return `<tr${i >= max ? ' data-more hidden' : ''}><td class="t"${l(0)}>${aLink(a)}</td><td${a.countries.length > 1 ? '' : ' class="nowrap"'}${l(1)}>${originF(a)}</td><td${l(2)}>${albumTxt(pickOf(a, s))}</td>${col ? `<td${l(3)}>${sLink(s)}</td>` : ''}<td class="lk">${listen(a, pickOf(a, s))}</td></tr>`; }).join('') + '</table>';
 }
@@ -234,7 +234,7 @@ function chartsPage() {
   // end, and the hundreds scroll between the two
   const step = (d, to, label, d1) => `<button class="btn ic sz-sm nav" type="button" data-step="${d}" data-page="${to}" aria-label="${label}" title="${label}"${to === chartPage || to < 0 || to >= pages ? ' disabled' : ''}>${ic(`<path d="${d1}"/>`)}</button>`;
   // one page per hundred: “101-200” without a filter; with filters, the global ranks that it covers (“3-510”)
-  const pager = pages > 1 ? `<nav class="pager" aria-label="${T('charts.pages')}">${step('first', 0, T('charts.page_first'), 'M12 6l-6 6 6 6M19 6l-6 6 6 6')}${step('previous', chartPage - 1, T('charts.page_previous'), 'M15 6l-6 6 6 6')}<div class="pg-strip">${Array.from({ length: pages }, (_, i) => {
+  const pager = label => pages > 1 ? `<nav class="pager" aria-label="${label}">${step('first', 0, T('charts.page_first'), 'M12 6l-6 6 6 6M19 6l-6 6 6 6')}${step('previous', chartPage - 1, T('charts.page_previous'), 'M15 6l-6 6 6 6')}<div class="pg-strip">${Array.from({ length: pages }, (_, i) => {
     const last = Math.min(list.length, (i + 1) * CHART_PAGE);
     const r = anyFilter() ? `${list[i * CHART_PAGE].r}-${list[last - 1].r}` : `${i * CHART_PAGE + 1}-${last}`;
     return `<button class="btn sz-sm${i === chartPage ? ' solid' : ''}" type="button" data-page="${i}"${i === chartPage ? ' aria-current="page"' : ''}>${r}</button>`; }).join('')}</div>${step('next', chartPage + 1, T('charts.page_next'), 'M9 6l6 6-6 6')}${step('last', pages - 1, T('charts.page_last'), 'M5 6l6 6-6 6M12 6l6 6-6 6')}</nav>` : '';
@@ -247,9 +247,9 @@ function chartsPage() {
   const big = [...C.lists].sort((x, y) => y.n - x.n);  // the longest first: on mobile, the rest is cut
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › ${T('charts.aggregate_ranking')}</div>
   <h2>${T('charts.title')}</h2><div class="sub-t"><span class="intro">${T('charts.subtitle', { n: C.albums.length, k: C.lists.length })}</span> <span class="lists">${big.map((l, i) => `<span>${i ? ', ' : ''}<span title="${esc(l.name)}">${esc(l.short)}</span></span>`).join('')}</span>${anyFilter() ? `<span class="match"><span class="sep"> · </span>${T('charts.matching', { n: list.length })}</span>` : ''}</div>
-  ${pager}
-  ${list.length ? `<table class="wt rk"><tr><th class="r">${T('charts.rank')}</th><th>${T('common.album')}</th><th>${T('common.artist')}</th><th>${T('charts.positions')}</th><th class="lk"></th></tr>${rows}</table>` : `<p class="empty">${T('charts.none')}</p>`}
-  ${pager}`;
+  ${pager(T('charts.pages'))}
+  ${list.length ? `<table class="wt rk"><tr><th class="r">${T('charts.rank')}</th><th>${T('common.album')}</th><th>${T('common.artist')}</th><th>${T('charts.positions')}</th><th class="lk"><span class="vh">${T('listen.listen')}</span></th></tr>${rows}</table>` : `<p class="empty">${T('charts.none')}</p>`}
+  ${pager(T('charts.pages_bottom'))}`;
 }
 // ---------- about: sources, licences ----------
 function aboutPage() {
@@ -306,10 +306,10 @@ function apiPage() {
   <table class="wt"><tr><th>${T('api.field')}</th><th>${T('common.description')}</th></tr>
   ${fields.map(([k, d]) => `<tr><td class="t"><code>${k}</code></td><td>${d}</td></tr>`).join('')}</table>
   <h3>${T('api.examples')}</h3>
-  <pre class="code"><code>curl ${base}artists/the-beatles.json</code></pre>
-  <pre class="code"><code>${esc(js)}</code></pre>
+  <pre class="code" tabindex="0"><code>curl ${base}artists/the-beatles.json</code></pre>
+  <pre class="code" tabindex="0"><code>${esc(js)}</code></pre>
   <h3>${T('api.rules')}</h3>
-  <ul>
+  <ul class="txt">
   <li>${T('api.rule_get')}</li>
   <li>${T('api.rule_cors')}</li>
   <li>${T('api.rule_updates')}</li>
@@ -339,7 +339,7 @@ function mapPage() {
   <div id="mapbox"><p class="empty">${T('map.loading')}</p></div>
   ${st.country.length ? st.country.map(c => { const l = list(c);
     return `<h3>${countryF(c)} <small>· ${nArt(l.length)}</small></h3>${l.length
-      ? `<div data-rows="3">${inl(l.map(a => `${aLink(a)} <small>${esc(S[a.subs[0]].name)}</small>`), null, l.map(compTip))}</div>`
+      ? `<div data-rows="3" data-key="${c}">${inl(l.map(a => `${aLink(a)} <small>${esc(S[a.subs[0]].name)}</small>`), null, l.map(compTip))}</div>`
       : `<p class="empty">${T('map.none')}</p>`}`; }).join('')
   : `<h3>${T('map.top_countries')}</h3>
   <div data-rows="2" data-fit>${inl(top.map(c => `<a href="#" data-pick="${c}">${countryF(c)}</a> <small>${cnt[c]}</small>`))}</div>`}`;
@@ -355,9 +355,9 @@ function rowsClip(c) {
   const hid = tops.length > n ? li.filter(l => l.offsetTop >= tops[n]) : [];
   hid.forEach(l => l.classList.add('x'));
   if (!hid.length || 'fit' in c.dataset) return;
-  const b = document.createElement('button'), label = () => c.classList.contains('open') ? T('common.show_less')
-    : T('common.show_others', { n: hid.length });
-  b.className = 'all'; b.textContent = label(); b.onclick = () => { c.classList.toggle('open'); b.textContent = label(); }; c.after(b);
+  const b = Object.assign(document.createElement('button'), { className: 'all' }), key = 'rows/' + c.dataset.key;
+  const paint = () => { const o = resOpen.has(key); c.classList.toggle('open', o); b.setAttribute('aria-expanded', o); b.textContent = o ? T('common.show_less') : T('common.show_others', { n: hid.length }); };
+  b.onclick = () => { resOpen[resOpen.has(key) ? 'delete' : 'add'](key); paint(); }; paint(); c.after(b);
 }
 const rowsW = new WeakMap(), rowsObs = new ResizeObserver(es => es.forEach(({ target: c, contentRect: r }) => {
   if (rowsW.get(c) !== r.width) { rowsW.set(c, r.width); rowsClip(c); } }));  // width only: hiding changes the height
@@ -439,7 +439,7 @@ function home() {
   <div class="figs" tabindex="-1">${[[s.subgenres, 'home.fig_subgenres'], [s.artists, 'home.fig_artists'], [s.albums, 'home.fig_albums'], [s.countries, 'home.fig_countries']].map(([n, k]) => `<div><b>${num(n)}</b>${T(k, { n })}</div>`).join('')}<button class="btn ic sz-xs quiet" id="heroTgl" type="button" aria-controls="heroT"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 7l8 10H4z"/></svg></button></div></section>
   <div class="fams"><div class="fams-h"><span class="hat" aria-hidden="true">${T('home.sort_by')}</span><div class="lsw sz-sm" id="homeSort" role="group" aria-label="${T('home.sort')}">
     ${[['family', T('home.sort_family'), T('home.sort_family_hint')], ['artists', T('home.sort_artists'), T('home.sort_artists_hint')]]
-      .map(([v, n, t]) => `<button type="button" data-v="${v}" title="${t}">${n}</button>`).join('')}</div></div><div class="cols">${famCols().map((half, i) => `<div class="half">${half.map((col, j) => `<div class="col">${col.map(f => `<div class="portal" data-fam="${f.id}"><h4><a href="#/family/${f.id}">${famIco(f.id)}${esc(f.name)}<span>${T('common.n_subgenres', { n: f.subs.length })} - ${nArt(famSize(f))}</span></a></h4>
+      .map(([v, n, t]) => `<button type="button" data-v="${v}" title="${t}">${n}</button>`).join('')}</div></div><div class="cols">${famCols().map((half, i) => `<div class="half">${half.map((col, j) => `<div class="col">${col.map(f => `<div class="portal" data-fam="${f.id}"><h3><a href="#/family/${f.id}">${famIco(f.id)}${esc(f.name)}<span>${T('common.n_subgenres', { n: f.subs.length })} - ${nArt(famSize(f))}</span></a></h3>
     <div class="clip">${inl(bySize(f.subs).map(id => `${sLink(id)} <small>${S[id].artists.length}</small>`))}</div></div>`).join('')}${i && j ? otherTile() : ''}</div>`).join('')}</div>`).join('')}</div></div>`;
 }
 const RES_STEP = 300;  // artists shown by the filtered search before “Show more”, and added at each click
@@ -684,13 +684,29 @@ function pageOf(h, word, key) {
   if (h === '#/') return { html: home(), title: anyFilter() ? T('common.filtered_search') : '', stay: true };
   return lost;
 }
+// blocks clipped to a few lines (.clip: tiles of the home page, subgenres of a family), with “Show all” if something goes beyond. What is hidden is out of
+// reach of the keyboard (data-cut). Everything is measured, then written: one layout for all the blocks. Computed again when the width or the fonts change
+const clipW = new WeakMap(), clipObs = new ResizeObserver(es => fitClips(es.map(e => e.target).filter(c => clipW.get(c) !== c.clientWidth)));
+document.fonts.addEventListener('loadingdone', () => fitClips($$('#main .clip')));
+function fitClips(l) {
+  l.forEach(c => c.classList.remove('fits', 'open'));
+  const seen = l.map(c => { const li = [...c.querySelectorAll('li')], top = c.offsetTop + c.clientHeight - 2;
+    clipW.set(c, c.clientWidth);
+    return { fits: li.length ? new Set(li.map(x => x.offsetTop)).size <= +getComputedStyle(c).getPropertyValue('--clip-lines') : c.scrollHeight <= c.clientHeight + 2,
+      out: (li.length ? li : [...c.querySelectorAll('a')]).map(x => [x, x.offsetTop >= top]) }; });
+  l.forEach((c, i) => { const { fits, out } = seen[i], key = c.dataset.key; let b = c.nextElementSibling?.matches('.all') ? c.nextElementSibling : null;
+    c.classList.toggle('fits', fits);
+    if (fits) { b?.remove(); out.forEach(([x]) => x.toggleAttribute('data-cut', false)); return; }
+    if (!b) { b = Object.assign(document.createElement('button'), { className: 'all' }); c.after(b); }
+    const paint = () => { const o = resOpen.has(key); c.classList.toggle('open', o); b.setAttribute('aria-expanded', o); b.textContent = o ? T('common.show_less') : T('page.show_all');
+      out.forEach(([x, cut]) => x.toggleAttribute('data-cut', cut && !o)); };
+    b.onclick = () => { resOpen[resOpen.has(key) ? 'delete' : 'add'](key); paint(); }; paint(); });
+}
+const matchTxt = () => nArt(DB.artists.filter(a => pass(a)).length);  // results of the filters (announce)
 function afterRender(h, w, word, key) {
   document.querySelectorAll('.inline-ico:empty').forEach(e => e.innerHTML = ICO[e.className.match(/\bcomp-(f|fx|m|nb|u)\b/)[1]]);
-  w.querySelectorAll('.clip').forEach(c => { const li = [...c.querySelectorAll('li')];
-    if (li.length ? new Set(li.map(l => l.offsetTop)).size <= +getComputedStyle(c).getPropertyValue('--clip-lines') : c.scrollHeight <= c.clientHeight + 2) { c.classList.add('fits'); return; }
-    const b = document.createElement('button'), id = `clip/${h}/${c.parentNode.dataset.fam || ''}`; b.className = 'all';
-    const paint = () => { const o = resOpen.has(id); c.classList.toggle('open', o); b.textContent = o ? T('common.show_less') : T('page.show_all'); };
-    b.onclick = () => { resOpen[resOpen.has(id) ? 'delete' : 'add'](id); paint(); }; paint(); c.after(b); });
+  const clips = [...w.querySelectorAll('.clip')]; clips.forEach(c => { c.dataset.key = `clip/${h}/${c.parentNode.dataset.fam || ''}`; });
+  clipObs.disconnect(); fitClips(clips); clips.forEach(c => clipObs.observe(c));
   homeTiles();
   const sl = $('#simList'); if (sl) foldRows(sl, 'sim/' + key, n => T('artist.show_more_artists', { n }));
   const famL = $('#famList'); if (famL) foldRows(famL, 'near/' + key, n => T('subgenre.show_more_subgenres', { n }));
@@ -716,7 +732,9 @@ function afterRender(h, w, word, key) {
     am.onclick = () => { resOpen[resOpen.has(id) ? 'delete' : 'add'](id); paint(); }; paint(); }
   listsObs.disconnect(); if ($('.ph .lists')) { listsClip(); stripAt(); listsObs.observe($('header')); }
   rowsObs.disconnect(); w.querySelectorAll('[data-rows]').forEach(c => rowsObs.observe(c));  // immediate first call: rowsClip
-  const rm = $('#resMore'); if (rm) rm.onclick = () => { const y = window.scrollY; resultLimit = +rm.dataset.n + RES_STEP; render(); window.scrollTo(0, y); };
+  // more families: the button goes away with the old page, the focus goes to the first family added
+  const rm = $('#resMore'); if (rm) rm.onclick = () => { const y = window.scrollY, k = $$('.ffam').length; resultLimit = +rm.dataset.n + RES_STEP; render();
+    $$('.ffam>summary')[k]?.focus({ preventScroll: true }); window.scrollTo(0, y); };
   // change of page in the ranking: the page stays in place from the top bar; from the bottom one, back
   // to the top bar (below the fixed header), to read the new page from its start
   document.querySelectorAll('.pager [data-page]').forEach(b => b.onclick = () => {

@@ -2,7 +2,7 @@
 
 *[English](../../design-system/mobile.md) · Français*
 
-Tout ce qui n'est pas listé ici est identique à l'ordinateur. Règles dans le bloc `@media (max-width:1000px)` de
+Tout ce qui n'est pas listé ici est identique à l'ordinateur. Règles dans le bloc `@media (max-width:62.5rem)` (1 000 px) de
 `src/style.css` : c'est le seul point de rupture. Les éléments propres au mobile (`.mob`, `aside .drawer-top`) sont
 masqués par défaut et affichés dans ce bloc.
 
