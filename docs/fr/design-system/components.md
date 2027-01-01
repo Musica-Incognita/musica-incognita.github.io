@@ -304,7 +304,7 @@ Variantes :
   hauteur, libellés et valeurs centrés verticalement), texte `--t-body`, légende `--t-lg` centrée, cellules en
   `--s-3` / `--s-5`. Jamais de barre de défilement dans le bloc : il s'agrandit si son contenu l'exige (longue liste
   de sous-genres voisins).
-  - Ordinateur : colonne `.pg-info` (`--info-col-w`, 380 px, 320 sur écran moyen) à droite de `.pg-main` (fiche artiste : albums,
+  - Ordinateur : colonne `.pg-info` (`--info-col-w`, 380 px, 320 sur écran moyen, ce que laisse la liste sur un grand : `--list-w`) à droite de `.pg-main` (fiche artiste : albums,
     proches ; sous-genre : discographie, voir aussi), du filet du bandeau au pied de page, collée au bord
     droit, filet gauche `--line`. Le bloc est collant sous l'en-tête et le filet de famille, d'au moins la hauteur de
     l'écran moins l'en-tête, le bandeau et le pied de page (`--band-h`, `--foot-h` : mesurés par `src/app.js`, écrits

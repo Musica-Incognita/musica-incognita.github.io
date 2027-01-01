@@ -16,6 +16,7 @@ chiffre compte les commits publiés depuis ce tag (voir les paramètres du site)
 - Affichage un peu plus rapide, sur les deux sites, surtout sur téléphone : le style et le code à télécharger sont allégés d'un tiers, les données sont demandées plus tôt, et les listes de la colonne des filtres ne sont préparées qu'à leur ouverture.
 - Sur téléphone, sur les deux sites : les albums et les œuvres viennent juste après le titre, avec l'essentiel en une ligne (pays, dates, style), et toutes les informations ensuite ; téléphone couché, l'en-tête tient sur une seule ligne ; un bouton « Effacer » retire les filtres depuis les résultats.
 - Titre, intertitres, listes et tableaux commencent maintenant à la même distance du bord, sur ordinateur comme sur téléphone.
+- Grands écrans, sur les deux sites : les listes d'albums et d'œuvres s'arrêtent à 1 100 pixels, pour que « Écouter » reste près du titre ; les informations générales prennent le reste.
 
 ## 4.2.0 (2026-12-29)
 

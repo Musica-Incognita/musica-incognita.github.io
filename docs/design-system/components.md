@@ -302,7 +302,7 @@ Variants:
   height, labels and values centred vertically), `--t-body` text, centred `--t-lg` caption, cells in
   `--s-3` / `--s-5`. Never a scrollbar in the block: it grows if its content requires it (long list of neighbouring
   subgenres).
-  - Desktop: `.pg-info` column (`--info-col-w`, 380 px, 320 on a medium screen) to the right of `.pg-main` (artist page: albums, related
+  - Desktop: `.pg-info` column (`--info-col-w`, 380 px, 320 on a medium screen, what the list leaves on a large one: `--list-w`) to the right of `.pg-main` (artist page: albums, related
     artists; subgenre: discography, see also), from the band's rule to the footer, against the right edge, `--line`
     left rule. The block is sticky under the header and the family rule, at least as high as the screen minus the
     header, the band and the footer (`--band-h`, `--foot-h`: measured by `src/app.js`, written as `:root` tokens in the

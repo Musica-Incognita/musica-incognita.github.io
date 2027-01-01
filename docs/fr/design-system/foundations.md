@@ -304,7 +304,9 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--foot-p` | 15 px | 15 px | Marge haute et basse du pied de page (`--s-4` moins `--bw`) |
 | `--side-w` | 280 px | (tiroir) | Largeur de la colonne des filtres |
 | `--infobox-w` | 300 px | 100 % | Largeur de l'infobox (sous-genre) |
-| `--info-col-w` | 380 px (320 px jusqu'à un écran de 1 250 px) | 100 % | Colonne des informations générales (fiches artiste et sous-genre) |
+| `--info-col-w` | 380 px (320 px jusqu'à un écran de 1 250 px) | 100 % | Colonne des informations générales (fiches artiste et sous-genre) : au moins cette largeur, elle prend ce que laisse la liste |
+| `--list-w` | 1 100 px | - | Plus grande largeur d'une liste d'albums ou d'œuvres : sur un grand écran, les liens d'écoute restent près des titres (pages sans colonne des informations : à partir d'un écran de 1 600 px) |
+| `--info-th-w` | 40 % de `--info-col-w` | - | Largeur des libellés de la colonne des informations, la même sur un grand écran |
 | `--gr-leg-w` | 260 px | 100 % | Légende de la généalogie |
 | `--gr-line-h`, `--gr-line-p` | 52 px (40 px sur écran tactile) | idem | Bande de la lignée principale (généalogie) : hauteur fixe, espace au-dessus du texte |
 | `--band-h` / `--foot-h` | mesurées | - | Hauteurs du bandeau et du pied de page, écrites par `src/app.js` (feuille `#dyn`) : hauteur du bloc collant `.pg-box` |

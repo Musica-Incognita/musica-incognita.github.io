@@ -508,6 +508,25 @@ class Interface(PageTest):
             expect(rows).to_have_count(10)
             expect(button).to_be_in_viewport()
 
+    def test_lists_limited_on_a_large_screen(self):
+        # the listening links stay close to the titles; the information column takes the rest, up to the edge, its labels as wide as on a smaller screen
+        js = """(() => { const b = s => document.querySelector(s)?.getBoundingClientRect(), l = b('#main :is(ol.al,.wl)'), i = b('.pg-info'), th = b('.infobox th');
+          return [l.width, i && Math.abs(i.left - l.right), i && Math.abs(document.documentElement.clientWidth - i.right), th && th.width, document.documentElement.scrollWidth - innerWidth]; })()"""
+        for u in ("/artist/the-beatles/", "/subgenre/british-invasion/", "/family/rock/", "/classical/family/opera/", "/classical/composer/clara-schumann/",
+                  "/classical/work/wolfgang-amadeus-mozart-requiem-in-d-minor/"):
+            labels = set()
+            for w in (1400, 1920, 2560):
+                with self.subTest(page=u, width=w):
+                    self.page.set_viewport_size({"width": w, "height": 1000})
+                    self.open(u + "?lang=fr")
+                    width, gap, edge, label, overflow = self.js(js)
+                    self.assertLessEqual(width, 1101 if w > 1600 else 1121)  # family at 1400: up to the edge, no narrow strip left
+                    self.assertEqual(overflow, 0)
+                    if gap is not None:
+                        self.assertLessEqual(max(gap, edge), 1)
+                        labels.add(round(label))
+            self.assertLessEqual(len(labels), 1, u)
+
     def test_albums_over_the_full_width(self):
         # artist page: rows from one edge of the area to the other, content equally indented on both sides
         for width, indent in ((1400, 20), (390, 16)):

@@ -302,7 +302,9 @@ The three scales `--ctl-h-*`, `--icon-*` and `--check-*` feed the xs to xl sizes
 | `--foot-p` | 15 px | 15 px | Top and bottom margin of the footer (`--s-4` minus `--bw`) |
 | `--side-w` | 280 px | (drawer) | Width of the filter column |
 | `--infobox-w` | 300 px | 100% | Width of the infobox (subgenre) |
-| `--info-col-w` | 380 px (320 px up to a 1,250 px screen) | 100% | General information column (artist and subgenre pages) |
+| `--info-col-w` | 380 px (320 px up to a 1,250 px screen) | 100% | General information column (artist and subgenre pages): at least this width, it takes what the list leaves |
+| `--list-w` | 1,100 px | - | Widest list of albums or works: on a large screen, the listening links stay close to the titles (pages without an information column: from a 1,600 px screen) |
+| `--info-th-w` | 40% of `--info-col-w` | - | Width of the labels of the information column, the same on a large screen |
 | `--gr-leg-w` | 260 px | 100% | Legend of the genealogy |
 | `--gr-line-h`, `--gr-line-p` | 52 px (40 px on a touch screen) | same | Main line strip (genealogy): fixed height, space above the text |
 | `--band-h` / `--foot-h` | measured | - | Heights of the band and the footer, written by `src/app.js` (`#dyn` style sheet): height of the sticky `.pg-box` block |

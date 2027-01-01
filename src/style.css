@@ -98,7 +98,7 @@
   --icon-xs:14px;--icon-sm:16px;--icon-md:20px;--icon-lg:24px;--icon-xl:28px;--tile-ico:36px;
   --check-xs:12px;--check-sm:14px;--check-md:16px;--check-lg:20px;--check-xl:24px;
   --control-h:var(--ctl-h-md);--control-h-lg:var(--ctl-h-lg);--control-h-head:2.75rem;--icon:var(--icon-md);--logo-size:56px;--t-brand:1.875rem;--brand-w:4.75em;--head-p:15px;--check:var(--check-md);
-  --header-h:5.3125rem;--foot-p:calc(var(--s-4) - var(--bw));--side-w:280px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--info-col-w:380px;--gr-leg-w:260px;--gr-line-h:3.25rem;--gr-line-p:calc((var(--gr-line-h) - var(--t-ui) * var(--lh-body)) / 2);--v-lines:1;
+  --header-h:5.3125rem;--foot-p:calc(var(--s-4) - var(--bw));--side-w:280px;--rail-w:calc(var(--control-h) + 2 * var(--s-3));--infobox-w:300px;--info-col-w:380px;--list-w:1100px;--info-th-w:calc((var(--info-col-w) - var(--bw)) * .4);--gr-leg-w:260px;--gr-line-h:3.25rem;--gr-line-p:calc((var(--gr-line-h) - var(--t-ui) * var(--lh-body)) / 2);--v-lines:1;
   /* infobox of the artist page (desktop): share of height reserved for one line of text: block (screen minus
      header, band, footer) minus the caption, in 10 shares (2 rows of 1 line, 4 of 2 lines; the height of a cell
      includes its rule). Subtitle of the band (--sub-h, bands or members): the caption gives up in margins (minus --cap-more)
@@ -1065,7 +1065,10 @@ sup{font-size:var(--sup-size);line-height:0}
   main>div.w:has(>.hero){--gutter:var(--gutter-wide)}
   /* artist and subgenre pages: content on the left, information column to the right of the band down to the footer */
   main>div.w:has(>.pg){display:flex;flex-direction:column}
-  .pg{flex:1;display:grid;grid-template-columns:minmax(0,1fr) var(--info-col-w);grid-template-rows:auto 1fr;margin:calc(-1 * var(--s-6)) calc(-1 * var(--gutter)) 0 0}
+  /* large screen: a list goes no further than --list-w, so that the listening links stay close to the titles; the information
+     column takes the rest, its labels keep the width they have in the narrow column */
+  .pg-info .infobox th{width:var(--info-th-w)}
+  .pg{flex:1;display:grid;grid-template-columns:minmax(0,calc(var(--list-w) - var(--gutter))) minmax(var(--info-col-w),1fr);grid-template-rows:auto 1fr;margin:calc(-1 * var(--s-6)) calc(-1 * var(--gutter)) 0 0}
   /* active filters (row 1, empty without a filter) above the content, the information column over both rows */
   .pg>.filt{grid-area:1 / 1;margin:var(--s-5) var(--s-6) 0 0}
   .pg-main{grid-area:2 / 1}
@@ -1122,6 +1125,8 @@ sup{font-size:var(--sup-size);line-height:0}
   aside.anim{overflow:hidden}
   #burger svg{transition:opacity var(--dur-side) var(--ease-side)}
 }
+/* page without an information column (family): same limit, only on a screen where it leaves a real margin, never a narrow strip */
+@media (min-width:100rem){.w>:is(ol.al,.wl){max-width:var(--list-w)}}
 /* medium screen, unless it is low: long values of the information column on three lines instead of two (4 rows of 3 lines, 2 of 1) */
 @media (min-width:62.5625rem) and (max-width:78.125rem) and (min-height:43.8125rem){:root{--info-lines:14}.pg-info .infobox tr.l2{--v-lines:3}}
 /* medium screen: narrower information column, the albums keep the space; these buttons lose their text at the same time (label as a tooltip), round like “Settings” */
