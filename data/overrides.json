@@ -289,6 +289,10 @@
   "q": "Q346785",
   "note": "article du meneur, Dick Dale : le groupe n'en a pas"
  },
+ "dj-q": {
+  "mbid": "a022551b-884b-46c4-8e3b-adc32f2fa8cf",
+  "note": "producteur de bassline de Huddersfield (Ineffable, 2014) ; la recherche donne un DJ house du même nom (Paul Flynn)"
+ },
  "django-reinhardt": {
   "q": "Q44122",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
@@ -304,6 +308,10 @@
  "dub-syndicate": {
   "members": ["adrian-sherwood"],
   "note": "membre d'après Wikidata, absent de MusicBrainz"
+ },
+ "dubmood": {
+  "mbid": "ae0534cf-9061-4825-96e7-7d8eba90dd9b",
+  "note": "musicien suédois de chiptune (C'était mieux en RDA, 2007) ; MusicBrainz indique la France, où il vit"
  },
  "duke": {
   "mbid": "c59d9609-4537-41da-913b-7bb9948e5276",

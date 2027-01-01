@@ -21,6 +21,10 @@ Lindstrøm | NO | | Where You Go I Go Too (2008)
 Prins Thomas | NO | | Prins Thomas (2010)
 Metro Area | US | | * groupe
 Classixx | US | | * groupe
+José Padilla | ES | | Souvenir (1998)
+Studio | SE | m | West Coast (2006)
+Quiet Village | GB | m | Silent Movie (2008)
+Mark Barrott | GB | | Sketches From an Island (2014); Sketches From an Island 2 (2016)
 
 ## Freestyle | freestyle | 1983-1988 | L'électro-pop latine de New York et Miami : boîtes à rythmes électro, synthés et refrains romantiques.
 Debbie Deb | US | f | She's Back (1995)
@@ -30,6 +34,10 @@ Exposé | US | f | Exposure (1987)
 TKA | US | m | Scars of Love (1987)
 Stevie B | US | | Party Your Body (1988)
 Information Society | US | | Information Society (1988)
+The Cover Girls | US | f | Show Me (1987); We Can't Go Wrong (1989)
+Sweet Sensation | US | f | Take It While It's Hot (1988); Love Child (1990)
+Noel | US | | Noel (1988)
+Trinere | US | f | Trinere (1986)
 
 ## Electro (Detroit & Miami) | electro-detroit-miami | 1982-2000 | La TR-808 et le funk robotique : du Planet Rock à Drexciya.
 Cybotron | US | m | Enter (1983)
@@ -66,6 +74,7 @@ DJ Godfather | US | | Player Haters in Dis House (1998); Electro Beats for Freak
 Disco D | US | | A Night at the Booty Bar (2002, compil)
 
 ## Acid house | acid-house | 1987-1992 | Le gargouillis de la TB-303 et l'été de l'amour britannique.
+@Phuture
 808 State | GB | m | Ninety (1989); ex:el (1991); Quadrastate (1989)
 A Guy Called Gerald | GB | | Hot Lemonade (1989); Black Secret Technology (1995) > Goldie
 DJ Pierre | US | | Masterpiece (1990)
@@ -73,6 +82,10 @@ Hardfloor | DE | m | TB Resuscitation (1993)
 Armando | US | | One Track Mind (1988)
 Bam Bam | US | | Spend the Night! (1988, EP)
 The Shamen | GB | fx | En-Tact (1990); Boss Drum (1992)
+S'Express | GB | fx | Original Soundtrack (1989)
+Bomb the Bass | GB | | Into the Dragon (1988); Unknown Territory (1991)
+Baby Ford | GB | | Ford Trax (1988); 'OOO' The World of Baby Ford (1989)
+Tyree | US | | Tyree's Got a Brand New House (1988); Nation of Hip House (1989)
 
 ## New beat & techno belge | new-beat-belgian-techno | 1987-1996 | La Belgique invente sa dance : disques d'EBM joués trop lentement, puis hoovers et stridences rave.
 @Technotronic
@@ -201,6 +214,11 @@ DJ Seinfeld | SE | | Time Spent Away from U (2017)
 Ross From Friends | GB | | Family Portrait (2018)
 Delroy Edwards | US | | Hangin' at the Beach (2016)
 Mall Grab | AU | | Alone EP (2015, EP) > DJ Seinfeld
+Leon Vynehall | GB | | Music for the Uninvited (2014); Nothing Is Still (2018)
+Galcher Lustwerk | US | | Dark Bliss (2017); Information (2019)
+Anthony Naples | US | | Body Pill (2015); Fog FM (2019)
+DJ Python | US | | Dulce compañia (2017); Mas amable (2020)
+Baltra | US | | No Regrets (2016); Ted (2019)
 
 ## Detroit techno | detroit-techno | 1985-1999 | Le futurisme afro-américain de Belleville : la techno originelle.
 Model 500 | US | m | Deep Space (1995); Sonic Sunset (1994, EP)
@@ -330,6 +348,10 @@ Lenny Dee | US | | Forza Nueva (2005)
 Rotterdam Terror Corps | NL | m | Stand Up and Fight (2000)
 Miss K8 | UA | f | Magnolia (2018)
 Partyraiser | NL | | Get the Party Raised (2013)
+Marc Acardipane | DE | | Best of 1989-1997 (1997, compil); The Most Famous Unknown (2020)
+Nasenbluten | AU | m | 100% No Soul Guaranteed (1995); N of Terror (1996)
+3 Steps Ahead | NL | | Most Wanted & Mad (1997)
+Ophidian | NL | | Betrayed by Daylight (2005); Blackbox (2003)
 
 ## Frenchcore & free party | frenchcore-free-party | 1993-2024 | Des sound systems anglais exilés aux teknivals français : hardtek, acid sauvage et hardcore à 200 BPM.
 Spiral Tribe | GB | fx | Tecno Terra (1993)
@@ -466,6 +488,11 @@ Robin Schulz | DE | | Prayer (2014); Sugar (2015)
 Lost Frequencies | BE | | Less Is More (2016); Alive and Feeling Fine (2019)
 Felix Jaehn | DE | nb | I (2018); Breathe (2021)
 Klingande | FR | m | Jubel EP (2013, EP); The Album (2019)
+Bakermat | NL | | The Ringmaster (2020)
+Sam Feldt | NL | | Sunrise (2017)
+Matoma | NO | | One in a Million (2018)
+Klangkarussell | AT | m | Netzwerk (2014)
+Kungs | FR | | Layers (2016); Club Azur (2022)
 
 ## House & techno mélodiques | melodic-house-techno | 2010-2025 | Arpèges amples, mélancolie et montées cinématographiques : la house et la techno des couchers de soleil et des grands écrans.
 @Lane 8

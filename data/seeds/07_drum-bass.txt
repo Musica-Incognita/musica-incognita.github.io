@@ -66,13 +66,17 @@ Matrix | GB | | Sleepwalk (2000)
 Klute | GB | | Casual Bodies (1998); Lie, Cheat & Steal (2003)
 Ram Trilogy | GB | m | Molten (2002, compil)
 
-## Drill 'n' bass | drill-n-bass | 1996-1999 | Breakbeats de jungle découpés au scalpel par les musiciens de l'IDM : vitesse, chaos et mélodies.
+## Drill 'n' bass | drill-n-bass | 1996-2002 | Breakbeats de jungle découpés au scalpel par les musiciens de l'IDM : vitesse, chaos et mélodies.
+@Aphex Twin : Richard D. James Album
 @Squarepusher
 @µ-Ziq
 Plug | GB | | Drum 'n' Bass for Papa (1996)
 Bogdan Raczynski | US, PL | | Samurai Math Beats (1999)
 Jega | GB | | Spectrum (1998); Geometry (2000) > µ-Ziq
 Animals on Wheels | GB | | Designs and Mistakes (1997)
+Amon Tobin | BR | | Bricolage (1997); Permutation (1998); Supermodified (2000)
+Hrvåtski | US | | Oiseaux 96-98 (1999); Swarm & Dither (2002)
+Datach'i | US | | 10110101 = (Rec + Play) (1999)
 
 ## Breakcore | breakcore | 1998-2012 | Breakbeats déchiquetés à grande vitesse, collages extrêmes, humour noir.
 Venetian Snares | CA | | Rossz csillag alatt született (2005); Winnipeg Is a Frozen Shithole (2005); Huge Chrome Cylinder Box Unfolding (2004)
@@ -82,6 +86,10 @@ Shitmat | GB | | Full English Breakdown (2004)
 Enduser | US | | From Here to Here (2004)
 DJ Scud | GB | | Ambush! (2000)
 Rotator | DE | m | Hey You! (2005)
+Duran Duran Duran | US | | Very Pleasure (2005)
+Drumcorps | US | | Grist (2006)
+Xanopticon | US | | Liminal Space (2003)
+Ruby My Dear | FR | | Remains of Shapes to Come (2012); Form (2013)
 
 ## Digital hardcore | digital-hardcore | 1994-2024 | Punk, breakbeats et guitares samplées dans le rouge : la révolte électronique partie de Berlin.
 Atari Teenage Riot | DE | fx | Delete Yourself (1994); The Future of War (1997); 60 Second Wipe Out (1999)
@@ -220,6 +228,11 @@ Porter Robinson | US | | Worlds (2014)
 San Holo | NL | | Album1 (2018)
 Cashmere Cat | NO | | 9 (2019)
 Louis the Child | US | m | Here for Now (2020)
+ODESZA | US | m | In Return (2014); A Moment Apart (2017)
+Mura Masa | GB | | Mura Masa (2017); R.Y.C (2020)
+Illenium | US | | Awake (2017); ASCEND (2019)
+Said the Sky | US | | Wide-Eyed (2018); Sentiment (2022)
+Jai Wolf | US, BD | | The Cure to Loneliness (2019)
 
 ## Post-dubstep & future garage | post-dubstep-future-garage | 2009-2016 | Le dubstep devenu introspectif : voix soul découpées, silences, émotion.
 @Jamie xx
@@ -240,6 +253,11 @@ Dabrye | US | | Two/Three (2006)
 Hudson Mohawke | GB | | Butter (2009)
 Rustie | GB | | Glass Swords (2011)
 Machinedrum | US | | Room(s) (2011)
+Zomby | GB | | Where Were U in '92? (2008); Dedication (2011)
+Nosaj Thing | US | | Drift (2009); Home (2012)
+Dorian Concept | AT | | When Planets Explode (2009); Joined Ends (2014)
+The Glitch Mob | US | m | Drink the Sea (2010); Love Death Immortality (2014)
+Lorn | US | | Nothing Else (2010); Ask the Dust (2012)
 
 ## UK funky & bassline | uk-funky-bassline | 2006-2012 | Percussions afro-house et basses saturées : les clubs de Sheffield et Londres.
 T2 | GB | | The Heartbroken EP (2007, EP)
@@ -249,6 +267,10 @@ Roska | GB | m | Rinse:12 (2010, compil)
 Cooly G | GB | f | Playin' Me (2012)
 Flava D | GB | f | Hold On (2016, EP)
 Funky Dee | GB | m | Are You Gunna Bang Doe? (2010, EP)
+DJ Q | GB | | Ineffable (2014)
+Donae'o | GB | | Party Hard (2009)
+Katy B | GB | f | On a Mission (2011); Little Red (2014)
+Funkystepz | GB | | Trouble EP (2012, EP)
 
 ## Footwork & juke | footwork-juke | 2008-2018 | Le son de Chicago à 160 BPM : syncopes vertigineuses, battles de danse.
 DJ Rashad | US | | Double Cup (2013); I Don't Give a Fuck (2013, EP)

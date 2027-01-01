@@ -14,25 +14,25 @@ page):
 
 | Family | Artists | Albums | Ranked albums | Share | In the aggregate ranking |
 |---|---|---|---|---|---|
-| Eastern Europe & Balkans | 253 | 299 | 0 | 0% | 0 |
+| Eastern Europe & Balkans | 263 | 310 | 0 | 0% | 0 |
 | Middle East, Maghreb & Asia | 339 | 387 | 5 | 1% | 0 |
 | French chanson & Pop | 113 | 209 | 11 | 5% | 7 |
-| Africa | 162 | 222 | 17 | 8% | 5 |
-| Drum & bass, Bass music | 175 | 245 | 25 | 10% | 9 |
+| Africa | 198 | 268 | 17 | 6% | 5 |
+| Drum & bass, Bass music | 233 | 335 | 25 | 7% | 9 |
 | Asian pop | 341 | 454 | 56 | 12% | 3 |
+| House, Techno & Dance | 423 | 618 | 79 | 13% | 20 |
 | Blues | 99 | 152 | 21 | 14% | 7 |
-| House, Techno & Dance | 307 | 445 | 79 | 18% | 20 |
 | Western & Northern Europe | 308 | 357 | 65 | 18% | 0 |
+| Electronic | 280 | 477 | 90 | 19% | 35 |
 | Experimental & Soundtracks | 154 | 258 | 56 | 22% | 15 |
 | Metal | 377 | 584 | 141 | 24% | 19 |
 | Hard rock, Heavy metal & Grunge | 169 | 304 | 75 | 25% | 24 |
-| Latin America | 349 | 524 | 142 | 27% | 23 |
+| Latin America | 367 | 550 | 142 | 26% | 23 |
 | Jazz | 298 | 514 | 144 | 28% | 33 |
 | Soul & Funk | 206 | 372 | 106 | 28% | 60 |
 | Reggae & Caribbean | 150 | 208 | 64 | 31% | 10 |
 | Pop | 380 | 674 | 222 | 33% | 126 |
 | Hip-Hop, Rap, R&B | 579 | 878 | 291 | 33% | 146 |
-| Electronic | 163 | 271 | 90 | 33% | 35 |
 | Punk | 343 | 523 | 200 | 38% | 107 |
 | Rock | 492 | 987 | 426 | 43% | 260 |
 | Country & Folk | 314 | 510 | 223 | 44% | 91 |

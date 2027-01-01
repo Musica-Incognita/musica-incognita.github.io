@@ -1,8 +1,8 @@
 {
 "site": {
 "subgenres": 593,
-"artists": 6341,
-"albums": 9803,
+"artists": 6426,
+"albums": 9929,
 "countries": 190
 },
 "families": {
@@ -192,7 +192,7 @@
 "melodic-house-techno",
 "deconstructed-club"
 ],
-"artists": 402
+"artists": 428
 },
 "electronic": {
 "subs": [
@@ -221,7 +221,7 @@
 "witch-house",
 "2010s-melodic-electronic"
 ],
-"artists": 257
+"artists": 295
 },
 "drum-bass": {
 "subs": [
@@ -250,7 +250,7 @@
 "baltimore-jersey-club",
 "global-bass-music"
 ],
-"artists": 223
+"artists": 245
 },
 "hip-hop-rap-rnb": {
 "subs": [
