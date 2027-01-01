@@ -240,7 +240,8 @@ hauteurs des contrôles et de l'en-tête, et les seuils de largeur des media que
 
 (`--s-8`, 40 px, retiré : plus utilisé depuis que la marge sous le pied de page est passée à `--s-5`, puis à `--foot-p`.)
 
-Marge latérale du contenu : `--gutter` = `clamp(16px, 3vw, 40px)`. Marge haute du bandeau d'accueil : `--hero-pad` =
+Marge latérale du contenu : `--gutter-wide` = `clamp(16px, 3vw, 40px)` autour des cartes de l'accueil ; `--gutter` partout ailleurs : la moitié sur ordinateur,
+la même sur mobile. Fil d'Ariane, titre, titres de section, textes, listes et tableaux commencent tous à `--gutter` du bord (`test_same_left_edge`). Marge haute du bandeau d'accueil : `--hero-pad` =
 `clamp(--s-6, 3,5 vw, --s-9)`.
 
 ## Rayons, traits, ombres, focus
@@ -324,8 +325,7 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--cap-more` | `--s-1` (0 sous 640 px de haut) | 0 | Marge ajoutée en haut et en bas de la légende |
 | `--cap-h` | calcul | calcul | Hauteur de cette légende, retirée du bloc avant le partage |
 | `--v-lines` | 1 | 1 | Lignes de texte réservées par valeur de l'infobox de la fiche artiste (2 sur `tr.l2`) |
-| `--crumb-shift` | `--gutter` / -2 | idem | Retrait du fil d'Ariane à gauche du titre dans les bandeaux de page |
-| `--alb-p` | ½ `--gutter` | `--gutter` | Marge intérieure des listes en pleine largeur : listes `ol.al`, tableaux `.tall` et `.rk` (pas sur mobile) |
+| `--gutter` | ½ `--gutter-wide` | `--gutter-wide` | Marge latérale des pages, et marge intérieure des listes et tableaux en pleine largeur |
 | `--rk-pos-w` | 30 em | (cartes) | Colonne « Positions dans les classements » du classement agrégé |
 | `--res-art-w`, `--res-orig-w`, `--res-lk-w` | 26 %, 15 % de la fenêtre (124 px au moins), 160 à 192 px | (cartes) | Colonnes Artiste, Origine et écoute, les mêmes dans tous les tableaux de la recherche filtrée |
 | `--rk-pos-lines` | 3 | (cartes) | Hauteur minimale d'une ligne du classement agrégé, en lignes de positions |
@@ -336,6 +336,7 @@ Les trois échelles `--ctl-h-*`, `--icon-*` et `--check-*` alimentent les taille
 | `--menu-h` | 280 px | 280 px | Hauteur maximale d'une liste déroulante |
 | `--sugg-h` | 60 vh | 60 vh | Hauteur maximale des suggestions de recherche |
 | `--sugg-w` | - | écran moins `--s-3` de chaque côté | Largeur des suggestions de recherche |
+| `--sugg-min` | - | 20 rem | Idem, au moins, sur un téléphone couché |
 | `--drawer-w` | (inutilisé) | `min(330px, 86vw)` | Largeur du tiroir des filtres |
 | `--viewport-h` | 100 vh | 100 vh | Hauteur de l'écran (colonne des filtres, mise en page) |
 | `--chev`, `--chev-gap`, `--chev-bw`, `--chev-rot` | 6 px, 5 px, 1,6 px, 45° | idem | Chevron de l'arbre des styles : taille, marge, trait, angle (fermé : `-45°`, ouvert : `45°`) |

@@ -108,9 +108,9 @@ const none = () => `<p class="empty">${T('no_match')}</p>`;
 const worksTitle = (l, all) => `<h3 class="sec">${T('works')}${l.length === all.length ? '' : ` <small>· ${count(l, all)}</small>`}</h3>`;
 // breadcrumb, title and subtitle, which render() puts in the band of the page; by: composer of a work
 const head = ({ crumb = [], title, by = '', sub = '' }) => `<div class="crumb"><a href="#/">${T('common.home')}</a>${crumb.map(c => ' › ' + c).join('')}</div><h2>${title}</h2>${by ? `<div class="by">${by}</div>` : ''}${sub ? `<div class="sub-t">${sub}</div>` : ''}`;
-// content and information column on the right (above the content on mobile); rows: [label, value], empty values are left out;
+// content and information column on the right (below the content on mobile, where keys, the main facts, follow the title); rows: [label, value], empty values are left out;
 // fill (short pages): the table goes down to the footer, its rows sharing the height (“fill”) or the last one taking what is left (“fill last”)
-const withInfo = (body, rows, fill = '') => `<div class="pg"><div class="pg-main">${body}</div>
+const withInfo = (body, rows, keys, fill = '') => `<div class="pg">${facts(keys)}<div class="pg-main">${body}</div>
   <div class="pg-info ${fill}"><div class="pg-box"><table class="infobox"><caption>${T('common.general_information')}</caption>${rows.filter(x => x[1]).map(([k, v]) => `<tr><th>${k}</th><td>${v}</td></tr>`).join('')}</table></div></div></div>`;
 // countries of the works, from the most to the least represented (three at most)
 function origins(l) { const n = {}; l.forEach(w => { const c = C[w.composer].countries[0]; n[c] = (n[c] || 0) + 1; });
@@ -195,7 +195,8 @@ function repertoire(s) {
   return { title: s.name, fam: f.id, html: head({ crumb: [link('family', f, sup(f.name)), sup(s.name)], title: sup(s.name), sub: esc(s.desc) })
     + withInfo(`${worksTitle(l, all)}${l.length ? rows(l) : none()}${others.length ? `<h3 class="sec">${T('other_reps')} ${link('family', f, sup(f.name))}</h3>${subPills('fam', others)}` : ''}${same.length ? `<h3 class="sec">${T('same_era')}</h3>${subPills('era', same)}` : ''}`,
       [[T('family'), link('family', f, sup(f.name))], [T('era'), `${sup(T('era.' + s.era))} (${eraYears(s.era)})`], [T('subgenre.origins'), origins(all)], [T('works'), all.length],
-        [T('composers'), uniq(all.map(w => w.composer)).length], [T('fig.recordings', { n: 2 }).replace(/^./, c => c.toUpperCase()), all.reduce((n, w) => n + w.recs.length, 0)]]) };
+        [T('composers'), uniq(all.map(w => w.composer)).length], [T('fig.recordings', { n: 2 }).replace(/^./, c => c.toUpperCase()), all.reduce((n, w) => n + w.recs.length, 0)]],
+      [link('family', f, sup(f.name)), sup(T('era.' + s.era)), T('n.works', { n: all.length })]) };
 }
 // neighbouring works: by the same composer, then from the same repertoire, the closest in time
 function nearby(w) {
@@ -211,7 +212,7 @@ function work(w) {
     [T('era'), sup(T('era.' + s.era))], [T('repertoire'), link('repertoire', s, sup(s.name))], [T('family'), link('family', f, sup(f.name))]];
   const vers = w.versions.map(([n, t]) => { const m = n.match(/^(.*) \((\d+)\)$/); return `<div><b>${esc(m ? m[1] : n)}</b><span>${m ? m[2] : ''}</span><em>${esc(t)}</em></div>`; }).join('');
   return { title: `${w.title}, ${c.name}`, fam: f.id, html: head({ crumb: [link('family', f, sup(f.name)), link('repertoire', s, sup(s.name))], title: esc(w.title), by: [`<b>${compLink(c)}</b>`, cat(w), yr(w.y, w.ca)].filter(Boolean).join(', ') + ' ' + startTag(w) })
-    + withInfo(`<h3 class="sec">${T('recordings')}</h3><ol class="al">${recs}</ol>${vers ? `<h3 class="sec">${T('versions')}</h3><div class="vers">${vers}</div>` : ''}<h3 class="sec">${T('nearby')}</h3>${pills(nearby(w))}`, info, 'fill') };
+    + withInfo(`<h3 class="sec">${T('recordings')}</h3><ol class="al">${recs}</ol>${vers ? `<h3 class="sec">${T('versions')}</h3><div class="vers">${vers}</div>` : ''}<h3 class="sec">${T('nearby')}</h3>${pills(nearby(w))}`, info, [link('repertoire', s, sup(s.name)), sup(T('era.' + s.era)), mins(w.min)], 'fill') };
 }
 // first era and number of works of each composer: counted once, on loading
 DB.composers.forEach(c => { c.nWorks = 0; c.eraRank = ERAS.length; });
@@ -234,7 +235,8 @@ function composer(c) {
   return { title: c.name, html: head({ crumb: [`<a href="#/composers">${T('composers')}</a>`, esc(c.name)], title: esc(c.name) })
     + withInfo(`${worksTitle(l, all)}${l.length ? rows(l, { who: false, top: TOP.composer }) : none()}${near.length ? `<h3 class="sec">${T('near_composers')}</h3>${composerPills('near', near)}` : ''}`,
       [[T('artist.wikipedia'), wikiLink(c)], [T('common.origin'), originF(c)], [T('common.composition'), compIco(c) ? `${compIco(c)} ${T('comp.' + c.comp)}` : ''], [T(c.died ? 'life' : 'birth'), c.died ? life(c) : yr(c.born, c.bca)], [T('era'), sup(T('era.' + eraOf(c)))], [T('works'), all.length],
-        [T('repertoires'), uniq(all.map(w => w.sub)).map(x => link('repertoire', S[x], sup(S[x].name))).join(' · ')]], 'fill last') };
+        [T('repertoires'), uniq(all.map(w => w.sub)).map(x => link('repertoire', S[x], sup(S[x].name))).join(' · ')]],
+      [originF(c), compIco(c) ? `${compIco(c)} ${T('comp.' + c.comp)}` : '', life(c), sup(T('era.' + eraOf(c)))], 'fill last') };
 }
 function performer(p) {
   const all = DB.works.flatMap(w => w.recs.filter(r => r.p.includes(p.id)).map(r => [w, r])), l = all.filter(([w]) => pass(w));

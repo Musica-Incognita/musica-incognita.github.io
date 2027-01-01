@@ -39,6 +39,7 @@ Screenshot: [web-home.png](screenshots/web-home.png), [web-home-dark.png](screen
    ticked subgenres have a block. Every table has the same column widths (`--res-art-w`, `--res-orig-w`, `--res-lk-w`; the album
    takes the rest).
 4. Whole families up to about 300 artists (`RES_STEP`; 3 or 4 counted per subgenre), then the centred button “Show more (n subgenres)” (`#resMore`).
+5. On mobile, “Clear” button (`#clearf`, `.btn.sz-sm`) to the right of the title: the filters are in the drawer.
 
 Screenshot: [web-filters.png](screenshots/web-filters.png).
 
@@ -57,7 +58,7 @@ Screenshot: [web-family.png](screenshots/web-family.png).
 1. `.ph` band: breadcrumb, name, description of the subgenre as a subtitle (`.sub-t`).
 2. `.pg-info` column on the right, from the band to the footer, against the edge, as on the artist page: “General
    information” infobox (family, period, origins (3 countries), number of artists, composition, neighbouring subgenres). On mobile, full
-   width, against the band, above the discography.
+   width, after the content, the main facts being below the title (`.facts`).
 3. “Core discography” (with “N/M with the filters” if needed): `.hat` introduction and unnumbered list
    (`ol.al.plain`) of one album per artist, for every artist in the subgenre (no table of artists: it would repeat those
    albums); then `.al-s`: ranking badges shown by the star, artist (composition icon), country below;
@@ -69,8 +70,7 @@ Screenshot: [web-family.png](screenshots/web-family.png).
 4. “Other genres in the X family” (link to the family): the family's other subgenres as pills
    (`ul.inl#famList`), folded to 3 rows with “Show more (n subgenres)” / “Show less” (`foldRows`).
 
-Section headings `h3.sec` aligned with the breadcrumb (`--crumb-shift`), as on the artist page; content aligned with the
-name.
+Section headings `h3.sec` and content aligned with the name (`--gutter`), as on the artist page.
 
 Screenshot: [web-subgenre.png](screenshots/web-subgenre.png), [mobile-subgenre.png](screenshots/mobile-subgenre.png).
 
@@ -78,7 +78,7 @@ Screenshot: [web-subgenre.png](screenshots/web-subgenre.png), [mobile-subgenre.p
 1. `.ph` band: breadcrumb (home › family › subgenre › artist; the family and subgenre the visitor comes from, like the
    colour), name, bands or solo members as a subtitle (`.sub-t`, empty line if there are none).
 2. `.pg-info` column on the right, from the band to the footer, against the edge: general information infobox
-   (Wikipedia, origin, type, composition, born or lived / formed in or active, genres, family). On mobile, above the albums.
+   (Wikipedia, origin, type, composition, born or lived / formed in or active, genres, family). On mobile, after the related artists, the main facts being below the name (`.facts`).
 3. “Essential albums”: numbered list of albums (1 to 5 depending on the discography and the rankings; all those in the aggregate ranking, up to 9).
    The album highlighted in the subgenre the visitor comes from (`picks`) moves to the top.
    From 5 albums upwards, only the first 3 are shown, followed by the `.all` button “Show more (n albums)” /
@@ -94,7 +94,7 @@ footer (screen height minus the header, `--band-h` and `--foot-h`) and scrolls o
 is unfolded (“Show more”), its position being given back on Back and Forward (`innerTop`); its bar touches the information column (`--s-6` gap as right padding of the content, as on the
 subgenre page). Sections (`section.art-s`: albums, related artists): the albums take at least the top half of the area (`min-height: 50%`, plus `--s-6` under “Show more” when they fill it: short screen), the
 related artists take the rest, growing only downwards: “Related artists” is in the middle of the area and does not move when its artists are unfolded (the area scrolls); headings without a top margin; “Show more” at `--s-2` from its list, so
-as not to leave a large gap under the last one. `h3.sec` headings aligned with the breadcrumb (`--crumb-shift`), content
+as not to leave a large gap under the last one. `h3.sec` headings and content
 aligned with the artist's name. The album comes before the category: section headings in `--t-lead`, album titles and
 numbers in `--t-lg` (year in `--t-md`); on mobile, albums in `--t-md` (year in `--t-lead`).
 
@@ -107,7 +107,7 @@ Screenshot: [web-artist.png](screenshots/web-artist.png), [web-artist-dark.png](
 2. `table.rk` table: rank, album (title, year), artist (link in their family's colour, `td[data-fam]`), positions in the rankings, listening links in a
    separate column at the end of the row (`td.lk`), positions separated by commas in a narrowed column
    (`--rk-pos-w`, 30 em); every row as high as three
-   lines of positions (`--rk-pos-lines`), album title in `--t-md`; table across the full width of the page, content `--alb-p` from the edges (except on mobile); hovered row tinted (`--g-1`, like every `table.wt`).
+   lines of positions (`--rk-pos-lines`), album title in `--t-md`; table across the full width of the page, content `--gutter` from the edges; hovered row tinted (`--g-1`, like every `table.wt`).
 3. Pagination `nav.pager`, centred, above and below the table: one `.btn.sz-sm` button per hundred, all of the same width (`--pg-w`), labelled by
    hundred (“1-100”, “101-200”…; with filters, the overall ranks covered, “3-510”), current page in `.solid` with `aria-current="page"`; the page is kept in
    the address (`?page=2`) and reset to 1 when the filters change. From the bottom bar, back to the top one. Always on one line: when the ten hundreds do not fit

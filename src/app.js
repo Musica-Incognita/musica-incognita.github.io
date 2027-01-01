@@ -303,6 +303,8 @@ document.addEventListener('click', async e => { const b = e.target.closest('.ls 
 // the other pages); render() then sets the p404 class: full header, without the filter column
 const notFound = () => `<h2>${T('page.not_found')}</h2><p class="lead">${T('page.not_found_explain')}</p><p><a class="btn solid" href="#/">${T('page.back_to_home')}</a></p>`;
 
+// main facts of an artist, a subgenre, a work…, below the title: on mobile only, where the whole table comes after the content
+const facts = l => `<p class="facts">${l.filter(Boolean).join('\u00a0· ')}</p>`;
 const ext = (u, t) => `<a href="${u}" target="_blank" rel="noopener">${t}</a>`;
 
 // ---------- home page ----------
@@ -375,6 +377,8 @@ function render() {
   if (h2) { const ph = document.createElement('div'); ph.className = `ph${fam ? ' fam' : ''}${fam || stay ? ' stay' : ''}`;
     const cr = $(':scope>.crumb', w); h2.before(ph); if (cr) ph.append(cr); ph.append(h2);
     while (ph.nextElementSibling?.matches('.by,.sub-t,.gr-line')) ph.append(ph.nextElementSibling);  // subtitle; composer of a work; main line (genealogy)
+    // filtered search: on mobile, where the filters are in the drawer, a button clears them
+    if (anyFilter() && h === '#/') h2.insertAdjacentHTML('afterend', `<button type="button" class="btn sz-sm mob" id="clearf" aria-label="${T('filters.clear_all')}" title="${T('filters.clear_all')}">${T('filters.clear_short')}</button>`);
     if (fam) ph.after(Object.assign(document.createElement('div'), { className: 'ph-line' }));
     // ranking and map: on mobile, the title stays at the top, the subtitle scrolls below it, then the rule sticks under the title
     if (roll) { const t = document.createElement('div'); t.className = 'ph-t'; ph.classList.add('roll'); ph.prepend(t); t.append(...[cr, h2].filter(Boolean));

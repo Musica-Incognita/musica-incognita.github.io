@@ -453,7 +453,7 @@ function subPage(id) {
   const ns = Object.fromEntries(COMPS.map(k => [k, 0])); ar.forEach(a => ns[compOf(a)]++);
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › <a href="#/family/${f.id}">${esc(f.name)}</a> › ${esc(s.name)}</div>
   <h2>${esc(s.name)}</h2><div class="sub-t">${esc(s.desc)}</div>
-  <div class="pg"><div class="pg-main">
+  <div class="pg">${facts([`<a href="#/family/${f.id}">${esc(f.name)}</a>`, esc(s.era), topC.join(', '), nArt(ar.length)])}<div class="pg-main">
   <h3 class="sec">${T('subgenre.core_discography')}${shown.length !== ar.length ? ` <small>· ${T('subgenre.shown_with_filters', { shown: shown.length, total: ar.length })}</small>` : ''}</h3>
   <div class="disc-h"><p class="hat">${T('subgenre.core_discography_note')}</p>${shown.length > 1 ? `<div class="lsw sz-sm" id="discSort" role="group" aria-label="${T('subgenre.sort_albums')}">
     ${[['rec', T('subgenre.sort_recommended')], ['old', T('subgenre.sort_oldest')], ['new', T('subgenre.sort_newest')]].map(([v, n]) => `<button type="button" data-v="${v}">${n}</button>`).join('')}</div>` : ''}</div>
@@ -497,7 +497,7 @@ function artistPage(id) {
   const pick = a.albums[s0.picks?.[a.id]], albs = (ed.length ? ed.concat(chA) : chA).sort((x, y) => (y === pick) - (x === pick));
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › <a href="#/family/${s0.family}">${esc(F[s0.family].name)}</a> › ${sLink(s0.id)} › ${esc(a.name)}</div>
   <h2>${esc(a.name)}</h2>${bandLine(a)}
-  <div class="pg"><div class="pg-main">
+  <div class="pg">${facts([originF(a), compOf(a) === 'u' ? '' : `${compSym(a)} ${compTitle(a)}`, a.end ? lifeOf(a)[1] : a.begin && lifeOf(a).join(' '), sLink(s0.id)])}<div class="pg-main">
   <section class="art-s"><h3 class="sec">${T('artist.essential_albums', { n: a.albums.length })}</h3>
   <ol class="al">${albs.map(albLi).join('')}</ol>
   ${fold ? `<button class="all" id="albMore" aria-expanded="false">${T('artist.show_more_albums', { n: a.albums.length - 3 })}</button>` : ''}</section>
@@ -543,10 +543,11 @@ function wikiRow(a) {
 // on n reserved lines (1: composition, year; 2: Wikipedia, origin, genres, family), cut beyond that (whole text as a tooltip);
 // missing value: grey mention
 // birth and death of a person, formation and split of a band: a single row (unknown type: neutral label)
-const lifeRow = a => {
+const lifeOf = a => {
   const [start, span] = a.type === 'Person' ? ['artist.born', 'artist.born_died'] : a.type ? ['artist.formed', 'artist.active_years'] : ['artist.born_or_formed', 'artist.active_years'];
-  return infoRow(T(a.end ? span : start), a.end && a.end !== a.begin ? `${a.begin || '?'} – ${a.end}` : a.begin, 1);
+  return [T(a.end ? span : start), a.end && a.end !== a.begin ? `${a.begin || '?'} – ${a.end}` : a.begin];
 };
+const lifeRow = a => infoRow(...lifeOf(a), 1);
 const infoRow = (label, html, n, title = '', none = T('artist.not_available')) =>
   `<tr class="l${n}"><th>${label}</th><td><div class="v"${title ? ` title="${esc(title)}"` : ''}>${html || `<span class="na">${none}</span>`}</div></td></tr>`;
 

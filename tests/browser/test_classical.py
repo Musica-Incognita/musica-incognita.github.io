@@ -783,7 +783,9 @@ class App(Base):
 
     def test_mobile_sticky_bands(self):
         p = self.open("/repertoire/romantic-piano-trio/", width=390)
-        self.assertLess(*p.evaluate("['.pg-info', '.wl'].map(s => document.querySelector(s).getBoundingClientRect().top)"))  # information above the works
+        # main facts, works, then the whole information
+        tops = p.evaluate("['.facts', '.wl', '.pg-info'].map(s => document.querySelector(s).getBoundingClientRect().top)")
+        self.assertEqual(tops, sorted(tops))
         p.evaluate("scrollTo(0, 600)")
         self.assertEqual(*p.evaluate("[document.querySelector('header').getBoundingClientRect().bottom, document.querySelector('.ph').getBoundingClientRect().top]"))
         p = self.open("/", width=390)

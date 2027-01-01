@@ -225,7 +225,7 @@ Variantes :
 ### En-tête de page `.ph`
 - Créé automatiquement autour du fil d'Ariane, du `h2` et du sous-titre de chaque page (sauf l'accueil).
 - Pleine largeur (déborde de `--gutter`), marge intérieure `--s-4 --gutter` (au-dessus du fil d'Ariane comme sous le titre), fil
-  d'Ariane en retrait d'une demi-marge (`--gutter` / 2) à gauche du titre, filet bas `--bw-accent`.
+  d'Ariane aligné sur le titre, filet bas `--bw-accent`.
 - Par défaut (classement, carte, à propos, API, recherche filtrée, 404) : comme le bandeau d'accueil, fond `--box` et
   filet multicolore `--rainbow`.
 - `.fam` (familles, sous-genres, artistes) : fond `--f-2` ; le filet est un élément à part, `.ph-line` (créé par
@@ -247,7 +247,7 @@ Variantes :
 
 ### Bandeau « Filtres actifs » `.filt`
 - Fond `--gold-2`, rayon `--r-md`, `--t-sm` ; liste des filtres séparés par « · » et lien « effacer ».
-- Juste sous le bandeau, en haut de la partie centrale, aligné sur les titres de section (`--crumb-shift`). Fiche
+- Juste sous le bandeau, en haut de la partie centrale, aligné sur les titres de section. Fiche
   artiste : en tête de la section des albums, dans la zone qui défile (il défile avec elle ; pas de défilement de la
   page). Fiche de sous-genre : première ligne de la grille `.pg` au-dessus de `.pg-main`, la colonne d'informations
   couvrant les deux lignes. Mobile : sous les informations
@@ -274,7 +274,7 @@ Variantes :
 ### Tableau d'artistes ou de sous-genres `table.wt`
 - Pleine largeur, `--t-ui`, enveloppé dans `.tbl` (défilement horizontal si besoin).
 - Sur toute la largeur de la page (bords de la colonne des filtres et de la fenêtre ; cartes sur mobile) : filets et fond de survol vont jusqu'aux bords, le contenu garde
-  `--alb-p` de chaque côté (`.tall`, `.rk`), ou `--gutter` sur les pages de texte (À propos, API), aligné sur le texte.
+  `--gutter` de chaque côté, aligné sur le texte.
 - En-têtes : Inter 500 `--t-sm` `--mut`, filet bas `--line`.
 - Cellules : marge `--s-3`, filet bas `--line`, alignées en haut ; tableaux d'artistes et de sous-genres `.tall` :
   hauteur minimale de `--wt-lines` (2) lignes de texte, contenu centré verticalement (pas sur mobile) ; **survol de ligne** : fond `--g-1`, ses étiquettes en `--g-3`.
@@ -311,7 +311,8 @@ Variantes :
     en tokens de `:root` dans la feuille `#dyn`) ; dessous, la colonne reste blanche (sous-genre, répertoire). Site classique, fiches d'un compositeur et d'une
     œuvre (`.pg-info.fill`) : le tableau lui-même descend jusqu'au pied de page, ses lignes se partagent la hauteur ; pour un compositeur (`.last`), la dernière ligne (répertoires) prend ce qui reste. Sans défilement, le filet du
     pied de page (remonté de `--bw`) recouvre le trait gris du bloc.
-  - Mobile : pleine largeur, collé au filet du bandeau, au-dessus du contenu.
+  - Mobile : pleine largeur, sous le contenu, au-dessus du pied de page. L'essentiel (`.facts`, `facts()` dans `src/app.js`) est dans une bande collée au filet du bandeau : fond `--box`, `--t-ui`, séparé par « · »,
+    avec un lien vers le sous-genre (artiste), la famille (sous-genre, répertoire) ou le répertoire (œuvre).
   - Tableau en mise en page fixe (colonnes identiques pour tous) : libellé 40 % (`--label-w`), marges `--s-5` aux bords
     et `--s-2` au milieu.
 - Fiche artiste : 6 lignes toujours présentes (Wikipédia, origine, composition, naissance ou vie / formé en ou activité, genres,
@@ -328,7 +329,7 @@ Variantes :
 - Une ligne par album, filet bas `--line`.
 - Numéro en Archivo 700 `--t-lead`, couleur de la famille `--fc`, sur `--s-5`.
 - La liste prend toute la largeur de sa zone, jusqu'à la colonne des filtres et à l'infobox (les bords de l'écran sur mobile) ; filets et fond de
-  survol vont jusqu'aux bords, le contenu garde `--alb-p` de chaque côté, aligné sur le titre de la section (numéros à gauche).
+  survol vont jusqu'aux bords, le contenu garde `--gutter` de chaque côté, aligné sur le titre de la section (numéros à gauche).
 - Ligne en grille : album (`.al-t` : titre, année, artiste…) à gauche, liens d'écoute en fin de ligne, centrés
   verticalement sur l'album et sa ligne de classements, comme le numéro (zones `grid-template-areas`, `align-self:center` ; sur mobile, sur la ligne de l'album, classements
   sur toute la largeur) ; fond

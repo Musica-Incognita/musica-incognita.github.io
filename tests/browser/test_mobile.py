@@ -15,6 +15,7 @@ class Mobile(PageTest):
         # three countries on 3 lines: all visible, in a row at most a few pixels taller than for a single country
         row = self.page.locator(".pg-info .infobox tr").nth(1)
         heights = []
+        self.page.set_viewport_size({"width": 360, "height": 850})  # wider, they fit on two lines
         for artist in ("the-beatles", "crosby-stills-nash-young"):
             self.open(f"/artist/{artist}/?lang=fr")
             self.page.wait_for_function("document.getElementById('dyn').textContent !== ''")
@@ -441,6 +442,76 @@ class Mobile(PageTest):
         expect(p).to_have_url(re.compile(r"/family/rock/\?lang=fr$"))
         expect(p.locator("body")).not_to_have_class(re.compile(r"\bnav\b"))
         self.assertTrue(self.inert("#side"))
+
+    def test_content_before_the_information(self):
+        # the main facts in a strip below the title, then the albums or the works, then the whole table; on desktop, the table alone
+        p = self.page
+        for u, facts in (("/artist/the-beatles/", "Royaume-Uni · Groupe masculin · 1960 – 1970 · British Invasion"), ("/artist/bjork/", "Islande · Femme · Naissance 1965"),
+                         ("/subgenre/british-invasion/", "Rock · 1963-1967 · Royaume-Uni · 10 artistes"),
+                         ("/classical/repertoire/romantic-piano-trio/", "Musique de chambre · Romantique · 8 œuvres"),
+                         ("/classical/composer/clara-schumann/", "Allemagne · Femme · 1819-1896 · Romantique"),
+                         ("/classical/work/wolfgang-amadeus-mozart-requiem-in-d-minor/", "Messes & requiems classiques · Classique · 50 min")):
+            with self.subTest(page=u):
+                p.set_viewport_size({"width": 400, "height": 850})
+                self.open(u + "?lang=fr")
+                text = re.sub(r"[^\w\s·&–-]", "", p.locator(".facts").inner_text())
+                self.assertIn(facts, re.sub(r"\s+", " ", text))
+                tops = self.js("['.ph', '.facts', '.pg-main :is(ol.al,.wl)', '.pg-info', '.foot'].map(s => document.querySelector(s).getBoundingClientRect().top)")
+                self.assertEqual(tops, sorted(tops))
+                self.assertLess(tops[2], 850 / 2 + 20)
+                p.set_viewport_size({"width": 1400, "height": 900})
+                expect(p.locator(".facts")).to_be_hidden()
+                self.assertEqual(*self.js("['.pg', '.pg-info'].map(s => Math.round(document.querySelector(s).getBoundingClientRect().top))"))
+
+    def test_same_left_edge(self):
+        # title, subtitle, section titles, lists and tables start at the same distance from the edge, on desktop too
+        p = self.page
+        js = """[...document.querySelectorAll('#main :is(.ph>h2,.ph-t>h2,.crumb,.ph>.sub-t,.by,h3.sec,.hat,.lead,.wl .t,ol.al.plain .al-t,table.rk tr:first-child th:first-child)')].filter(e => e.checkVisibility()).map(e => {
+          const r = document.createRange(); r.selectNodeContents(e); return Math.round(r.getClientRects()[0].left); })"""
+        for w in (1400, 400):
+            p.set_viewport_size({"width": w, "height": 900})
+            for u in ("/subgenre/british-invasion/", "/family/rock/", "/ranking/", "/about/", "/classical/repertoire/romantic-piano-trio/", "/classical/composers/", "/classical/family/opera/"):
+                with self.subTest(width=w, page=u):
+                    self.open(u + "?lang=fr")
+                    edges = self.js(js)
+                    self.assertGreater(len(edges), 2)
+                    self.assertLessEqual(max(edges) - min(edges), 1, edges)
+
+    def test_header_on_one_row_held_sideways(self):
+        p = self.page
+        for w, h in ((568, 320), (667, 375), (850, 400), (932, 430)):
+            for u in ("/?lang=fr", "/classical/?lang=fr"):
+                with self.subTest(width=w, page=u):
+                    p.set_viewport_size({"width": w, "height": h})
+                    self.open(u)
+                    height, rows, overflow = self.js("""[document.querySelector('header').offsetHeight, new Set([...document.querySelectorAll('header>:is(.btn:not(.skip),.searchwrap)')].filter(e => e.offsetWidth)
+                      .map(e => Math.round(e.getBoundingClientRect().top))).size, document.documentElement.scrollWidth - innerWidth]""")
+                    self.assertEqual([rows, overflow], [1, 0])
+                    self.assertLessEqual(height, 90)
+                    self.assertGreaterEqual(p.locator("#q").bounding_box()["width"], 120)
+                    p.fill("#q", "ba")
+                    box = p.locator("#sugg").bounding_box()
+                    self.assertGreaterEqual(box["x"], 0)
+                    self.assertLessEqual(box["x"] + box["width"], w)
+                    self.assertGreaterEqual(box["width"], 300)
+
+    def test_clear_the_filters_from_the_results(self):
+        # the filters are in the drawer: a button in the band of the results clears them; on desktop, the column has its own
+        p = self.page
+        for u in ("/", "/classical/"):
+            with self.subTest(site=u):
+                p.set_viewport_size({"width": 400, "height": 850})
+                self.open(u + "?lang=fr&country=FR")
+                button = p.get_by_role("button", name="Effacer les filtres", exact=True)
+                expect(button).to_be_in_viewport()
+                title, middle = self.js("['#main h2', '#clearf'].map(s => { const r = document.querySelector(s).getBoundingClientRect(); return (r.top + r.bottom) / 2; })")
+                self.assertAlmostEqual(title, middle, delta=1)
+                button.click()
+                expect(p).to_have_url(re.compile(re.escape(u) + r"\?lang=fr$"))
+                expect(p.locator(".portal").first).to_be_visible()
+                p.go_back()
+                p.set_viewport_size({"width": 1400, "height": 850})
+                expect(p.locator("#clearf")).to_be_hidden()
 
 
 if __name__ == "__main__":

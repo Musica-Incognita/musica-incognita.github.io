@@ -14,7 +14,7 @@
 │ 280 px       │ ┌ full-width tinted band ────────────────────────────────────────────────────┐   │
 │ sticky,      │ │ breadcrumb / title / subtitle                                               │   │
 │ scrolls      │ └──────────────────────────── 4 px rule, family colour ───────────────────────┘   │
-│ on its own   │ content (side margins --gutter: 16 to 40 px)              ┌ 300 px infobox ┐      │
+│ on its own   │ content (side margins --gutter: 15 to 20 px)              ┌ 300 px infobox ┐      │
 │              │ (artist page: 380 px information column against the right edge, band to footer)   │
 │ bg --page    │ bg --bg, left rule --line                                 └────────────────┘      │
 └──────────────┴──────────────────────────────────────────────────────────────────────────────────┘

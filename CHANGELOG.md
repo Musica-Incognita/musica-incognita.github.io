@@ -14,6 +14,8 @@ number counts the commits published since that tag (see the site's settings).
 - The link to the NME ranking works again.
 - Accessibility, on both sites: a “Skip to content” link; the map takes a single Tab stop, then the arrows; what a collapsed list hides can no longer be reached with the keyboard, and the element reached is never hidden by the header; screen readers announce the number of results after a filter; the texts follow the text size chosen in the browser; high contrast mode is supported.
 - Display a little faster, on both sites, above all on a phone: the style and the code to download are a third lighter, the data is requested earlier, and the lists of the filter column are prepared only when they are opened.
+- On a phone, on both sites: the albums and the works come right after the title, with the main facts on one line (country, dates, style), and the whole information after them; held sideways, the header takes a single row; a “Clear” button removes the filters from the results.
+- Title, headings, lists and tables now start at the same distance from the edge, on a computer and on a phone.
 
 ## 4.2.0 (2026-12-29)
 

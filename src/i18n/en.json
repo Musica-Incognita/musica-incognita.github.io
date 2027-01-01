@@ -151,6 +151,8 @@
  "filters.banner_ranked": "ranked album",
  "filters.banner_styles": "styles: {v}",
  "filters.clear": "clear",
+ "filters.clear_all": "Clear filters",
+ "filters.clear_short": "Clear",
  "filters.country": "Country",
  "filters.country_placeholder": "Search for a country…",
  "filters.decade": "the {d}s",

@@ -14,6 +14,8 @@ chiffre compte les commits publiés depuis ce tag (voir les paramètres du site)
 - Le lien vers le classement du NME fonctionne de nouveau.
 - Accessibilité, sur les deux sites : un lien « Aller au contenu » ; la carte ne prend qu'un arrêt de la touche Tab, puis les flèches ; ce que cache une liste repliée n'est plus atteint au clavier, et l'élément atteint n'est jamais caché par l'en-tête ; les lecteurs d'écran annoncent le nombre de résultats après un filtre ; les textes suivent la taille choisie dans le navigateur ; le mode contraste élevé est pris en charge.
 - Affichage un peu plus rapide, sur les deux sites, surtout sur téléphone : le style et le code à télécharger sont allégés d'un tiers, les données sont demandées plus tôt, et les listes de la colonne des filtres ne sont préparées qu'à leur ouverture.
+- Sur téléphone, sur les deux sites : les albums et les œuvres viennent juste après le titre, avec l'essentiel en une ligne (pays, dates, style), et toutes les informations ensuite ; téléphone couché, l'en-tête tient sur une seule ligne ; un bouton « Effacer » retire les filtres depuis les résultats.
+- Titre, intertitres, listes et tableaux commencent maintenant à la même distance du bord, sur ordinateur comme sur téléphone.
 
 ## 4.2.0 (2026-12-29)
 

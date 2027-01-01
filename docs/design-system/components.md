@@ -224,7 +224,7 @@ Variants:
 ### Page header `.ph`
 - Created automatically around the breadcrumb, the `h2` and the subtitle of every page (except the home page).
 - Full width (extends by `--gutter`), padding `--s-4 --gutter` (above the breadcrumb as well as under the title),
-  breadcrumb outdented by half a margin (`--gutter` / 2) to the left of the title, bottom rule `--bw-accent`.
+  breadcrumb aligned with the title, bottom rule `--bw-accent`.
 - By default (ranking, map, about, API, filtered search, 404): like the home page band, `--box` background and
   multicoloured `--rainbow` rule.
 - `.fam` (families, subgenres, artists): `--f-2` background; the rule is a separate element, `.ph-line` (created by
@@ -246,7 +246,7 @@ Variants:
 
 ### “Active filters” band `.filt`
 - `--gold-2` background, `--r-md` radius, `--t-sm`; list of filters separated by “·” and a “clear” link.
-- Just under the band, at the top of the central part, aligned with the section headings (`--crumb-shift`). Artist
+- Just under the band, at the top of the central part, aligned with the section headings. Artist
   page: at the top of the albums section, in the scrolling area (it scrolls with it; the page itself does not scroll).
   Subgenre page: first row of the `.pg` grid above `.pg-main`, the information column spanning both rows. Mobile: under
   the general information. Absent from the filtered search (its subtitle already states the filters).
@@ -272,7 +272,7 @@ Variants:
 ### Artist or subgenre table `table.wt`
 - Full width, `--t-ui`, wrapped in `.tbl` (horizontal scrolling if needed).
 - Across the full width of the page (edges of the filter column and of the window; cards on mobile): rules and hover background go to the edges, the content keeps
-  `--alb-p` on each side (`.tall`, `.rk`), or `--gutter` on the text pages (About, API), aligned with the text.
+  `--gutter` on each side, aligned with the text.
 - Headers: Inter 500 `--t-sm` `--mut`, `--line` bottom rule.
 - Cells: `--s-3` padding, `--line` bottom rule, aligned to the top; `.tall` artist and subgenre tables:
   minimum height of `--wt-lines` (2) lines of text, content centred vertically (not on mobile); **row hover**: `--g-1` background, its labels in `--g-3`.
@@ -309,7 +309,8 @@ Variants:
     `#dyn` style sheet); below it, the column stays white (subgenre, repertoire). Classical site, composer and work
     pages (`.pg-info.fill`): the table itself goes down to the footer, its rows sharing the height; for a composer (`.last`), the last row (repertoires) takes what is left. Without scrolling, the footer's rule (moved up by `--bw`)
     covers the block's grey rule.
-  - Mobile: full width, against the band's rule, above the content.
+  - Mobile: full width, below the content, above the footer. The main facts (`.facts`, `facts()` in `src/app.js`) are in a strip against the band's rule: `--box` background, `--t-ui`, separated by “·”,
+    with a link to the subgenre (artist), the family (subgenre, repertoire) or the repertoire (work).
   - Table with a fixed layout (identical columns for everyone): label 40% (`--label-w`), `--s-5` margins at the edges
     and `--s-2` in the middle.
 - Artist page: 6 rows always present (Wikipedia, origin, composition, born or lived / formed in or active, genres, family; no type: the
@@ -326,7 +327,7 @@ Variants:
 - One row per album, `--line` bottom rule.
 - Number in Archivo 700 `--t-lead`, the family's `--fc` colour, on `--s-5`.
 - The list takes the full width of its area, up to the filter column and the infobox (the edges of the screen on mobile); rules and hover
-  background go to the edges, the content keeps `--alb-p` on each side, aligned with the section heading (numbers left-aligned).
+  background go to the edges, the content keeps `--gutter` on each side, aligned with the section heading (numbers left-aligned).
 - Grid row: album (`.al-t`: title, year, artist…) on the left, listening links at the end of the row, centred vertically
   on the album and its line of rankings, like the number (`grid-template-areas` areas, `align-self:center`; on mobile, on the album's line, with the rankings
   across the full width);

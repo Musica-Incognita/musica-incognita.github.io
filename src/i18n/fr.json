@@ -151,6 +151,8 @@
  "filters.banner_ranked": "album classé",
  "filters.banner_styles": "styles : {v}",
  "filters.clear": "effacer",
+ "filters.clear_all": "Effacer les filtres",
+ "filters.clear_short": "Effacer",
  "filters.country": "Pays",
  "filters.country_placeholder": "Rechercher un pays…",
  "filters.decade": "années {d}",

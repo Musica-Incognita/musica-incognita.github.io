@@ -28,6 +28,7 @@ shown in that block.
   folds away in `--dur` (the logo stays) and the search widens; the reverse on leaving it (no animation if the user asks for reduced motion).
 - Line 2: six icon-only pills of the same width, sharing the whole line, `--s-2` apart (`--s-1` up to 360 px): “Filters”
   (with a badge for the number of active filters: `--link` dot), “Random artist”, “Album ranking”, “Map”, “Graph” (main site only: five pills on the classical one), “Settings” (same drawer as on desktop).
+- Phone held sideways (560 px wide or more, less than 480 px high): a single row, logo and name (logo only up to 640 px on the main site), search, then the round buttons; 75 px instead of 133. The suggestions start from the left edge of the search.
 - Hidden: the ☰ button, the labels of “Album ranking”, “Map”, “Graph” and “Random artist”, the `/` key.
 - Fields in `--t-lead` (16 px), to avoid iOS's automatic zoom; placeholder in `--t-ui`.
 
@@ -41,11 +42,12 @@ shown in that block.
 ## Content
 - `main` without a rule; full-width content.
 - `h3` in `--t-md`.
-- Artist page: band reduced to the name, centred; full-width information block against the
-  band, without its “General information” caption (hidden on screen, kept for screen readers);
+- Pages with an information block (artist, subgenre, repertoire, work, composer): the content first, the block after it. The main facts are in a strip
+  (`.facts`) against the band: country, composition, dates and subgenre for an artist.
+- Artist page: band reduced to the name, centred, like the strip;
   “Essential albums” and “Related artists” headings centred. Artist with no band or member to show: name centred vertically
   in the band, which keeps the same height.
-- Family, subgenre and artist: no breadcrumb, for a lower band; the family and the subgenre stay within reach in the information block.
+- Family, subgenre and artist: no breadcrumb, for a lower band; the family or the subgenre stays within reach in the strip of the main facts.
 - Family, subgenre, artist, filtered search, About and API: the whole band (`.ph.stay`, with its rule) stays stuck under the header when scrolling, without moving at all.
 - Home page: a single column of cards, two on a tablet (content of 676 px or more); key figures closer together (`--s-4`). When scrolling, the band goes from expanded to collapsed: title and introduction leave the screen, only the key figures stick under the header, above the cards. The triangle then points down: it goes back to the top, expanded.
 - Stuck bands: not on a screen less than 480 px high (phone held sideways), which they would fill.
@@ -53,8 +55,8 @@ shown in that block.
   (`.ph-line.rainbow`) sticks under the title (`.ph.roll`, `.ph-t`).
 - Ranking: subtitle on four lines, the introduction on one (`.intro`, `--intro-fs`), then `--list-lines` (3) lines of rankings, the longest
   first, cut with “…” after the last name that fits in full (`listsClip()`; all of them are on the About page); pages on one line: “first” and “previous” arrows on the left edge, “next” and “last” on the right edge, and between them the hundreds, three at a time, scrolling with a finger.
-- Filtered search: subtitle (list of filters) cut to `--cut-lines` (5) lines, with “…”; the filters are in the drawer.
-- **Infobox**: no longer floats, full width, above the text.
+- Filtered search: subtitle (list of filters) cut to `--cut-lines` (5) lines, with “…”; the filters are in the drawer, a “Clear” button to the right of the title removes them all.
+- **Infobox**: no longer floats, full width, after the content.
 - **Tables as cards**: each row becomes a card (`--line` border, `--r-md` radius, `--box` background, `--s-3`
   padding); the header row disappears and each value is preceded by its label (“Origin: …”, in `--t-xs`
   `--mut`). The number and the name stay on the same line, the name in `--t-lead`. In the ranking, the rank and joint

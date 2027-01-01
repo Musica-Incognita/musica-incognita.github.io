@@ -39,6 +39,7 @@ Capture : [web-home.png](../../design-system/screenshots/web-home.png), [web-hom
    styles, seuls les sous-genres cochés ont un bloc. Tous les tableaux ont les mêmes largeurs de colonnes (`--res-art-w`,
    `--res-orig-w`, `--res-lk-w` ; l'album prend le reste).
 4. Familles entières jusqu'à environ 300 artistes (`RES_STEP` ; 3 ou 4 comptés par sous-genre), puis bouton centré « Afficher la suite (n sous-genres) » (`#resMore`).
+5. Sur mobile, bouton « Effacer » (`#clearf`, `.btn.sz-sm`) à droite du titre : les filtres sont dans le tiroir.
 
 Capture : [web-filters.png](../../design-system/screenshots/web-filters.png).
 
@@ -57,7 +58,7 @@ Capture : [web-family.png](../../design-system/screenshots/web-family.png).
 1. Bandeau `.ph` : fil d'Ariane, nom, description du sous-genre en sous-titre (`.sub-t`).
 2. Colonne `.pg-info` à droite, du bandeau au pied de page, collée au bord, comme sur la fiche artiste : infobox
    « Informations générales » (famille, période, origines (3 pays), nombre d'artistes, composition, sous-genres voisins). Sur mobile, pleine
-   largeur, collée au bandeau, au-dessus de la discographie.
+   largeur, après le contenu, l'essentiel étant sous le titre (`.facts`).
 3. « Discographie de base » (avec « N/M avec les filtres » si besoin) : introduction `.hat` et liste sans numéros
    (`ol.al.plain`) d'un album par artiste, pour tous les artistes du sous-genre (pas de tableau d'artistes : il
    répétait ces albums) ; puis `.al-s` : badges de classement affichés par l'étoile, artiste (icône de composition), pays en dessous ;
@@ -69,8 +70,7 @@ Capture : [web-family.png](../../design-system/screenshots/web-family.png).
 4. « Autres genres de la famille X » (lien vers la famille) : les autres sous-genres de la famille en pastilles
    (`ul.inl#famList`), repliées sur 3 lignes avec « Afficher plus (n sous-genres) » / « Réduire » (`foldRows`).
 
-Titres de section `h3.sec` alignés sur le fil d'Ariane (`--crumb-shift`), comme sur la fiche artiste ; contenu aligné
-sur le nom.
+Titres de section `h3.sec` et contenu alignés sur le nom (`--gutter`), comme sur la fiche artiste.
 
 Capture : [web-subgenre.png](../../design-system/screenshots/web-subgenre.png), [mobile-subgenre.png](../../design-system/screenshots/mobile-subgenre.png).
 
@@ -78,7 +78,7 @@ Capture : [web-subgenre.png](../../design-system/screenshots/web-subgenre.png), 
 1. Bandeau `.ph` : fil d'Ariane (accueil › famille › sous-genre › artiste ; famille et sous-genre d'où l'on vient, comme
    la couleur), nom, groupes ou membres en solo en sous-titre (`.sub-t`, ligne vide s'il n'y en a pas).
 2. Colonne `.pg-info` à droite, du bandeau au pied de page, collée au bord : infobox des informations générales
-   (Wikipédia, origine, type, composition, naissance ou vie / formé en ou activité, genres, famille). Sur mobile, au-dessus des albums.
+   (Wikipédia, origine, type, composition, naissance ou vie / formé en ou activité, genres, famille). Sur mobile, après les artistes proches, l'essentiel étant sous le nom (`.facts`).
 3. « Albums incontournables » : liste numérotée des albums (1 à 5 selon la discographie et les classements ; tous ceux du classement agrégé, jusqu'à 9).
    L'album mis en avant dans le sous-genre d'où l'on vient (`picks`) passe en tête.
    À partir de 5 albums, seuls les 3 premiers sont affichés, suivis du bouton `.all` « Afficher plus (n albums) » /
@@ -94,8 +94,8 @@ le pied de page (hauteur de l'écran moins l'en-tête, `--band-h` et `--foot-h`)
 on déplie une liste (« Afficher plus »), sa position étant rendue par Précédent et Suivant (`innerTop`) ; sa barre touche la colonne d'informations (écart `--s-6` en marge
 intérieure droite du contenu, comme sur la page de sous-genre). Sections (`section.art-s` : albums, artistes proches) : les albums au moins la moitié haute de la zone (`min-height: 50%`, plus `--s-6` sous « Afficher plus » quand ils la remplissent : écran bas), les
 artistes proches le reste, ne grandissant que vers le bas : « Artistes proches » est au milieu de la zone et ne bouge pas quand on déplie ses artistes (la zone défile) ; titres sans marge haute ; « Afficher plus » à `--s-2` de sa liste, pour
-ne pas laisser de grand vide sous la dernière. Titres `h3.sec` alignés sur le fil d'Ariane (`--crumb-shift`), contenu
-aligné sur le nom de l'artiste. L'album prime sur la catégorie : titres de section en `--t-lead`, titres d'albums et
+ne pas laisser de grand vide sous la dernière. Titres `h3.sec` et contenu
+alignés sur le nom de l'artiste. L'album prime sur la catégorie : titres de section en `--t-lead`, titres d'albums et
 numéros en `--t-lg` (année en `--t-md`) ; sur mobile, albums en `--t-md` (année en `--t-lead`).
 
 Capture : [web-artist.png](../../design-system/screenshots/web-artist.png), [web-artist-dark.png](../../design-system/screenshots/web-artist-dark.png),
@@ -107,7 +107,7 @@ Capture : [web-artist.png](../../design-system/screenshots/web-artist.png), [web
 2. Tableau `table.rk` : rang, album (titre, année), artiste (lien dans la couleur de sa famille, `td[data-fam]`), positions dans les classements, liens d'écoute dans une
    colonne à part en fin de ligne (`td.lk`), positions séparées par des virgules dans une colonne resserrée
    (`--rk-pos-w`, 30 em) ; toutes les lignes à la hauteur de trois
-   lignes de positions (`--rk-pos-lines`), titre de l'album en `--t-md` ; tableau sur toute la largeur de la page, contenu à `--alb-p` des bords (sauf mobile) ; ligne survolée teintée (`--g-1`, comme tous les `table.wt`).
+   lignes de positions (`--rk-pos-lines`), titre de l'album en `--t-md` ; tableau sur toute la largeur de la page, contenu à `--gutter` des bords ; ligne survolée teintée (`--g-1`, comme tous les `table.wt`).
 3. Pagination `nav.pager`, centrée, au-dessus et au-dessous du tableau : un bouton `.btn.sz-sm` par centaine, tous de la même largeur (`--pg-w`), étiqueté par
    centaine (« 1-100 », « 101-200 »… ; avec des filtres, les rangs globaux couverts, « 3-510 »), page courante en `.solid` avec `aria-current="page"` ; page gardée dans
    l'adresse (`?page=2`), remise à 1 quand les filtres changent. Depuis la barre du bas, retour à celle du haut. Toujours sur une ligne : quand les dix centaines n'y tiennent

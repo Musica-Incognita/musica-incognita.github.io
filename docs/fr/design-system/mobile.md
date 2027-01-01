@@ -28,6 +28,7 @@ masqués par défaut et affichés dans ce bloc.
   le nom du site se replie en `--dur` (le logo reste) et la recherche s'élargit ; l'inverse en la quittant (sans animation si l'utilisateur réduit les animations).
 - Ligne 2 : six pastilles à icône seule de même largeur, qui se partagent toute la ligne, à `--s-2` l'une de l'autre (`--s-1` jusqu'à 360 px) : « Filtres »
   (avec badge du nombre de filtres actifs : pastille `--link`), « Artiste au hasard », « Classement », « Carte », « Graphe » (site principal seulement : cinq pastilles sur le classique), « Paramètres » (même tiroir que sur ordinateur).
+- Téléphone couché (au moins 560 px de large, moins de 480 px de haut) : une seule ligne, logo et nom (logo seul jusqu'à 640 px sur le site principal), recherche, puis les boutons ronds ; 75 px au lieu de 133. Les suggestions partent du bord gauche de la recherche.
 - Masqués : le bouton ☰, les libellés de « Classement », « Carte », « Graphe » et « Artiste au hasard », la touche `/`.
 - Champs en `--t-lead` (16 px), pour éviter le zoom automatique d'iOS ; texte d'aide en `--t-ui`.
 
@@ -41,11 +42,12 @@ masqués par défaut et affichés dans ce bloc.
 ## Contenus
 - `main` sans filet ; contenu pleine largeur.
 - `h3` en `--t-md`.
-- Fiche artiste : bandeau réduit au nom, centré ; bloc des informations pleine largeur collé au
-  bandeau, sans sa légende « Informations générales » (masquée à l'écran, gardée pour les lecteurs d'écran) ;
+- Pages avec un bloc d'informations (artiste, sous-genre, répertoire, œuvre, compositeur) : le contenu d'abord, le bloc ensuite. L'essentiel est dans une bande
+  (`.facts`) collée au bandeau : pays, composition, dates et sous-genre pour un artiste.
+- Fiche artiste : bandeau réduit au nom, centré, comme la bande ;
   titres « Albums incontournables » et « Artistes proches » centrés. Artiste sans groupe ni membre à afficher : nom centré
   en hauteur dans le bandeau, qui garde la même hauteur.
-- Famille, sous-genre et artiste : pas de fil d'Ariane, pour un bandeau moins haut ; la famille et le sous-genre restent accessibles dans le bloc des informations.
+- Famille, sous-genre et artiste : pas de fil d'Ariane, pour un bandeau moins haut ; la famille ou le sous-genre reste accessible dans la bande de l'essentiel.
 - Famille, sous-genre, artiste, recherche filtrée, « À propos » et API : le bandeau entier (`.ph.stay`, avec son filet) reste collé sous l'en-tête au défilement, sans aucun mouvement.
 - Accueil : une seule colonne de cartes, deux sur tablette (contenu de 676 px ou plus) ; chiffres clés plus serrés (`--s-4`). Au défilement, le bandeau passe de déplié à replié : titre et introduction sortent de l'écran, seuls les chiffres clés se collent sous l'en-tête, au-dessus des cartes. Le triangle pointe alors vers le bas : il ramène en haut, bandeau déplié.
 - Bandeaux collés : pas sur un écran de moins de 480 px de haut (téléphone couché), qu'ils rempliraient.
@@ -55,8 +57,8 @@ masqués par défaut et affichés dans ce bloc.
   plus longs d'abord, coupées par « … » après le dernier nom qui tient en entier (`listsClip()` ; ils sont tous sur la page « À propos ») ; pages sur une ligne :
   flèches « première » et « précédente » au bord gauche, « suivante » et « dernière » au bord droit, et entre elles les centaines, trois à la
   fois, qui défilent au doigt.
-- Recherche filtrée : sous-titre (liste des filtres) coupé à `--cut-lines` (5) lignes, avec « … » ; les filtres sont dans le tiroir.
-- **Infobox** : ne flotte plus, pleine largeur, au-dessus du texte.
+- Recherche filtrée : sous-titre (liste des filtres) coupé à `--cut-lines` (5) lignes, avec « … » ; les filtres sont dans le tiroir, un bouton « Effacer » à droite du titre les retire tous.
+- **Infobox** : ne flotte plus, pleine largeur, après le contenu.
 - **Tableaux en fiches** : chaque ligne devient une carte (bordure `--line`, rayon `--r-md`, fond `--box`, marge
   `--s-3`) ; la ligne d'en-têtes disparaît et chaque valeur est précédée de son libellé (« Origine : … », en `--t-xs`
   `--mut`). Le numéro et le nom restent sur la même ligne, le nom en `--t-lead`. Au classement, rang et « ex æquo »
