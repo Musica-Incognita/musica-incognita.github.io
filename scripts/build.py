@@ -1134,6 +1134,8 @@ def main():
     version, commit = site_version()
     warn = warnings.append
     families, subgenres, artists, byname = parse_seeds(warn)
+    for x in subgenres:
+        x["desc"] = common.french(x["desc"])
     text = LINEAGE.read_text(encoding="utf-8")
     lineage, trad = read_lineage(text, subgenres, families, warn), read_traditions(text, subgenres)
     for x in [*families, *subgenres]:

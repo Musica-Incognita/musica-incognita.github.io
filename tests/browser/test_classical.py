@@ -449,7 +449,7 @@ class App(Base):
         self.assertEqual((n[0], n[-1]), ("Opéra", "Instruments seuls"))
         p.click("#homesort")
         expect(p.locator("#homesort")).to_have_text("Par œuvres")
-        expect(p.locator("#homesort")).to_have_attribute("title", "Changer l’ordre : Par effectif")
+        expect(p.locator("#homesort")).to_have_attribute("title", "Changer l’ordre\u00a0: Par effectif")
         expect(p.locator("#homesort")).to_be_focused()
         c = p.evaluate("[...document.querySelectorAll('.portal:not(.other) h4 span')].map(e => +e.textContent.match(/(\\d+) œuvres?$/)[1])")
         self.assertEqual(c, sorted(c, reverse=True))

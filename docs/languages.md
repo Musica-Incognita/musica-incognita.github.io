@@ -31,6 +31,9 @@ The language code is the file name (`de`, `es`, `pt-br`…). The default languag
 - Whole sentences, never assembled from pieces: word order and agreement change from one language to another
   (`charts.subtitle`, `filters.banner_countries`…). Lists such as
   “a, b and c” / “a, b or c” go through `andList()` / `orList()` (`Intl.ListFormat`).
+- Punctuation is part of the text (`"filters.remove_value": "Remove: {v}"`), never added by the code. French: plain spaces in the
+  files; `french()` in `scripts/common.py` makes those before “: ; ? ! »” and after “«” unbreakable, in the interface texts as in the
+  descriptions of the seeds.
 - Fixed texts of the pages (`src/index.html`): `data-i18n="key"` (content), `data-i18n-placeholder`,
   `data-i18n-title`, `data-i18n-aria-label`. `build.py` writes the texts of the default language into them (page readable
   before the JavaScript runs, link previews); `applyLang()` translates them again.

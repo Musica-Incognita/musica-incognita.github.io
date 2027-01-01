@@ -58,6 +58,21 @@ class Languages(PageTest):
                 self.open(f"/artist/{artist}/?lang={lang}")
                 expect(self.page.locator(".infobox tr").nth(3)).to_have_text(label + value)
 
+    def test_colon_written_as_in_each_language(self):
+        # regression: “Remove : France”, “License CC BY 4.0 : …” in English and in Spanish
+        for lang, colon in (("en", ": "), ("es", ": "), ("fr", "\u00a0: ")):
+            self.open(f"/ranking/?country=FR&lang={lang}")
+            label = self.page.locator("#msCountry .sel button").get_attribute("aria-label")
+            self.assertRegex(label, rf"^\w+{colon}\w+$")
+            self.page.set_viewport_size({"width": 400, "height": 850})
+            self.assertEqual(self.js("getComputedStyle(document.querySelector('table.wt td[data-l]:not(.t,.r,.lk)'), '::before').content")[-1 - len(colon):-1], colon)
+            self.page.set_viewport_size({"width": 1400, "height": 900})
+            for site in ("", "/classical"):
+                self.open(f"{site}/api/?lang={lang}")
+                text = self.js("[...document.querySelectorAll('#main li')].slice(-2).map(x => x.textContent).join(' ')")
+                self.assertIn("CC BY 4.0" + colon, text)
+                self.assertRegex(text, rf"\w{colon}docs/")
+
     def test_one_button_per_language(self):
         p = self.page
         self.open("/")

@@ -41,6 +41,64 @@ class Navigation(PageTest):
         expect(self.h2()).to_have_text("British Invasion")
         self.assertTrue(self.same_page(), "the internal navigation reloaded the page")
 
+    def test_shared_address_follows_the_page(self):
+        # regression: the “Share” button of phones gave the page opened first (canonical address never updated), without its filters
+        p = self.page
+        shared = lambda: self.js("[document.querySelector('link[rel=canonical]').href, document.querySelector('meta[property=\"og:url\"]').content]")
+        site = "https://musica-incognita.github.io"
+        self.open("/artist/the-beatles/")
+        self.assertEqual(shared(), [site + "/artist/the-beatles/"] * 2)
+        p.click('#main a[href="/subgenre/british-invasion/"]')
+        expect(self.h2()).to_have_text("British Invasion")
+        self.assertEqual(shared(), [site + "/subgenre/british-invasion/"] * 2)
+        p.go_back()
+        expect(self.h2()).to_have_text("The Beatles")
+        self.assertEqual(shared(), [site + "/artist/the-beatles/"] * 2)
+        self.open("/?country=FR&comp=f,fx")
+        self.assertEqual(shared(), [site + "/?country=FR&comp=f,fx"] * 2)
+        self.open("/classical/composers/")
+        p.click('.foot-nav a[href="/classical/about/"]')
+        expect(p).to_have_url(re.compile("/classical/about/$"))
+        self.assertEqual(shared(), [site + "/classical/about/"] * 2)
+        self.open("/unknown/")  # 404.html has neither: used everywhere
+        self.assertEqual(p.locator('link[rel=canonical], meta[property="og:url"]').count(), 0)
+
+    def test_back_restores_the_scrolling_and_the_lists_of_an_artist_page(self):
+        # regression: the central part of an artist page scrolls on its own, the browser does not give its position back; lists collapsed again
+        p, part = self.page, "document.querySelector('.pg-main')"
+        p.set_viewport_size({"width": 1050, "height": 600})  # narrow: both lists are collapsed
+        self.open("/artist/david-bowie/")
+        p.click("#albMore")
+        p.click("#simList + .all")
+        self.js(f"{part}.scrollTop = 250")
+        p.wait_for_timeout(100)  # the scrolling is announced on the next frame
+        p.locator("#simList a").last.click()
+        expect(self.h2()).not_to_have_text("David Bowie")
+        self.assertEqual(self.js(f"{part}.scrollTop"), 0)
+        p.go_back()
+        expect(self.h2()).to_have_text("David Bowie")
+        expect(p.locator("#albMore")).to_have_attribute("aria-expanded", "true")
+        expect(p.locator("#simList + .all")).to_have_attribute("aria-expanded", "true")
+        self.assertEqual(p.locator("ol.al li[hidden], #simList li[hidden]").count(), 0)
+        self.assertEqual(self.js(f"{part}.scrollTop"), 250)
+
+    def test_back_keeps_the_expanded_lists(self):
+        p = self.page
+        self.open("/")
+        tile = p.locator('.portal[data-fam="rock"]')
+        tile.locator(".all").click()
+        tile.locator("li a").last.click()
+        expect(p.locator("#discList")).to_be_visible()
+        p.go_back()
+        expect(tile.locator(".clip")).to_have_class(re.compile(r"\bopen\b"))
+        self.open("/family/rock/")
+        p.click("#famMore")
+        p.locator("table.wt.tall").first.locator("tr:not([hidden]) td.t a").last.click()
+        expect(p.locator("#albMore, .art-s").first).to_be_visible()
+        p.go_back()
+        expect(p.locator("#famMore")).to_have_attribute("aria-expanded", "true")
+        self.assertEqual(p.locator("tr[data-more][hidden]").count(), 0)
+
     def test_ctrl_click_opens_a_tab_without_changing_page(self):
         p = self.page
         self.open("/artist/the-beatles/?lang=fr")

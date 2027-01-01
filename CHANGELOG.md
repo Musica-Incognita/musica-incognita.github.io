@@ -8,6 +8,10 @@ number counts the commits published since that tag (see the site's settings).
 ## 4.2.x (published continuously since 2026-12-31)
 
 - A second country for 38 artists and 4 composers missed by the check of 4.2.0 (Rezz: Canada and Ukraine; Neneh Cherry: Sweden and United Kingdom; 2 Unlimited: Netherlands and Belgium; Beethoven: Germany and Austria).
+- Going back to an artist page restores its scrolling, and every list expanded with “Show more” or “Show all” stays so when coming back.
+- The “Share” button of phones gives the address of the page shown, with its filters, no longer that of the page opened first.
+- Typography: in French, “:”, “;”, “?” and “!” no longer start a line alone; in English and Spanish, no more space before a colon (API page, filters).
+- The link to the NME ranking works again.
 
 ## 4.2.0 (2026-12-29)
 

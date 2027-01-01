@@ -31,6 +31,9 @@ données (`DATA_LANG`) sont fixées en tête de `scripts/common.py`.
 - Phrases entières, jamais assemblées par morceaux : l'ordre des mots et les accords changent d'une langue à l'autre
   (`charts.subtitle`, `filters.banner_countries`…). Les listes
   « a, b et c » / « a, b ou c » passent par `andList()` / `orList()` (`Intl.ListFormat`).
+- La ponctuation fait partie du texte (`"filters.remove_value": "Retirer : {v}"`), jamais ajoutée par le code. Français : espaces simples dans
+  les fichiers ; `french()` dans `scripts/common.py` rend insécables celles qui précèdent « : ; ? ! » » ou suivent « « », dans les textes de
+  l'interface comme dans les descriptions des seeds.
 - Textes fixes des pages (`src/index.html`) : `data-i18n="clé"` (contenu), `data-i18n-placeholder`,
   `data-i18n-title`, `data-i18n-aria-label`. `build.py` y écrit les textes de la langue par défaut (page lisible avant
   le JavaScript, aperçus de liens) ; `applyLang()` les retraduit.

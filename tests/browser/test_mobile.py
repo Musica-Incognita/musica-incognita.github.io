@@ -405,14 +405,14 @@ class Mobile(PageTest):
 
     def test_cards_without_superfluous_label(self):
         # tables as cards: rank, name and listening links without a label, in every language; the other cells have one
-        for lang, end in (("en", ': "'), ("es", ' : "'), ("fr", ' : "')):
+        for lang, colon in (("en", ": "), ("es", ": "), ("fr", "\u00a0: ")):
             for u in ("/ranking/", "/family/jazz/", "/?country=BE"):
                 self.open(f"{u}{'&' if '?' in u else '?'}lang={lang}")
                 seen = self.js("""[...document.querySelectorAll('table.wt td')].filter(e => e.offsetParent && e.matches('.n,.t,.r,.lk'))
                   .map(e => getComputedStyle(e, '::before').content).filter(c => c !== 'none')""")
                 with self.subTest(lang=lang, page=u):
                     self.assertEqual(seen, [])
-                    self.assertTrue(self.js("getComputedStyle(document.querySelector('table.wt td:not(.n,.t,.r,.lk)'), '::before').content").endswith(end))
+                    self.assertRegex(self.js("getComputedStyle(document.querySelector('table.wt td:not(.n,.t,.r,.lk)'), '::before').content"), rf'^"\w+{colon}"$')
 
     def test_close_button(self):
         p = self.page

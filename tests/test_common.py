@@ -36,9 +36,18 @@ class Common(unittest.TestCase):
         main, classical = common.ui_languages(), common.ui_languages(True)
         self.assertEqual(list(main), ["en", "es", "fr"])  # default language first
         self.assertEqual(list(main), list(classical))
-        own = json.loads(read("src/i18n/classical/fr.json"))
+        own = {k: common.french(v) for k, v in json.loads(read("src/i18n/classical/fr.json")).items()}
         self.assertEqual({k: classical["fr"][k] for k in own}, own)
         self.assertEqual({k: v for k, v in classical["fr"].items() if k not in own}, {k: v for k, v in main["fr"].items() if k not in own})
+
+    def test_french_spaces(self):
+        # regression: “:” alone at the start of a line on a narrow screen
+        self.assertEqual(common.french("<b>Un choix :</b> « a » ; b ? 12:30"), "<b>Un choix\u00a0:</b> «\u00a0a\u00a0»\u00a0; b\u00a0? 12:30")
+        self.assertEqual(common.french({"one": "x : y", "other": "z"}), {"one": "x\u00a0: y", "other": "z"})
+        for is_classical in (False, True):
+            for key, text in common.ui_languages(is_classical)["fr"].items():
+                if key != "_lang":
+                    self.assertNotRegex(json.dumps(text, ensure_ascii=False), " [:;?!»]|« ", key)
 
     def test_code_of_each_site(self):
         main, classical = common.script(False), common.script(True)

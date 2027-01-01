@@ -91,7 +91,7 @@ Screenshot: [web-subgenre.png](screenshots/web-subgenre.png), [mobile-subgenre.p
 
 On desktop, the page does not scroll: the albums and related artists part (`.pg-main`) fits between the band and the
 footer (screen height minus the header, `--band-h` and `--foot-h`) and scrolls on its own, with its own bar, when a list
-is unfolded (“Show more”); its bar touches the information column (`--s-6` gap as right padding of the content, as on the
+is unfolded (“Show more”), its position being given back on Back and Forward (`innerTop`); its bar touches the information column (`--s-6` gap as right padding of the content, as on the
 subgenre page). Sections (`section.art-s`: albums, related artists): the albums take at least the top half of the area (`min-height: 50%`, plus `--s-6` under “Show more” when they fill it: short screen), the
 related artists take the rest, growing only downwards: “Related artists” is in the middle of the area and does not move when its artists are unfolded (the area scrolls); headings without a top margin; “Show more” at `--s-2` from its list, so
 as not to leave a large gap under the last one. `h3.sec` headings aligned with the breadcrumb (`--crumb-shift`), content

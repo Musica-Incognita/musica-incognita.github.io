@@ -23,6 +23,14 @@ DATA_LANG = "fr"     # language of the seeds (data): no data/i18n/fr.json
 SRC = ROOT / "src"
 
 
+def french(text):
+    """French text with its no-break spaces (before “: ; ? ! »”, after “«”): a sign never starts a line alone. Texts with
+    plurals ({category: text}) too. The sources are written with plain spaces."""
+    if isinstance(text, dict):
+        return {k: french(v) for k, v in text.items()}
+    return re.sub(r" (?=[:;?!»])", "\u00a0", text).replace("« ", "«\u00a0")
+
+
 def ui_languages(is_classical=False):
     """{code: {"_lang": {name, locale}, key: text}} for each src/i18n/<code>.json, default language first; classical site:
     these same texts, completed or replaced by its own (src/i18n/classical/<code>.json)."""
@@ -30,6 +38,7 @@ def ui_languages(is_classical=False):
     assert DEFAULT_LANG in langs and DATA_LANG in langs, sorted(langs)
     if is_classical:
         langs = {c: {**d, **json.loads((SRC / "i18n" / "classical" / f"{c}.json").read_text(encoding="utf-8"))} for c, d in langs.items()}
+    langs["fr"] = {k: v if k == "_lang" else french(v) for k, v in langs["fr"].items()}
     return {DEFAULT_LANG: langs.pop(DEFAULT_LANG), **langs}
 
 

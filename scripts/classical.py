@@ -7,7 +7,7 @@ import unicodedata
 from collections import Counter
 
 import classical_titles
-from common import DATA_LANG, ROOT, SITE_URL, parse_countries, ui_languages
+from common import DATA_LANG, ROOT, SITE_URL, french, parse_countries, ui_languages
 
 DATA = ROOT / "data" / "classical"
 URL = SITE_URL + "/classical"
@@ -219,6 +219,7 @@ def build_db():
                 performers.setdefault(slug(n), {"id": slug(n), "name": n})
             r["p"] = [slug(n) for n in r["p"]]
     for s in subs:
+        s["desc"] = french(s["desc"])
         if not 0 < len(s["works"]) <= WORK_LIMIT:
             raise SeedError(f"{s['id']}: {len(s['works'])} works (from 1 to {WORK_LIMIT})")
     if many := check_composers(works, composers):

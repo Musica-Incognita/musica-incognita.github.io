@@ -1006,8 +1006,8 @@ sup{font-size:var(--sup-size);line-height:0}
   table.wt td{display:block;width:auto;padding:var(--s-0) 0;border:0;white-space:normal!important}
   table.wt.tall td{height:auto}
   table.wt td:empty{display:none}
-  table.wt td::before{content:attr(data-l) " : ";color:var(--mut);font-size:var(--t-xs)}
-  :where(:root:lang(en)) table.wt td::before{content:attr(data-l) ": "}  /* :where: must not win over content:none, further down */
+  table.wt td::before{content:attr(data-l) ": ";color:var(--mut);font-size:var(--t-xs)}
+  :where(:root:lang(fr)) table.wt td::before{content:attr(data-l) "\a0: "}  /* :where: must not win over content:none, further down */
   table.wt td.t,table.rk td.r{display:inline;width:auto}
   table.wt td.t::before,table.rk td.r::before,table.wt td.lk::before{content:none}
   table.wt td.lk{width:auto;text-align:left;padding-top:var(--s-2)}

@@ -123,7 +123,7 @@ function go(r, replace, from = isClassical ? null : pageFrom()) {
   // the ranking opens at its first page; Back and Forward give back the page that was left (readFilters)
   if (!isClassical) chartPage = 0;
   const u = toPath(r) + location.search.replace(/([?&])page=[^&]*&?/, '$1').replace(/[?&]$/, '');
-  if (replace) history.replaceState({ from }, '', u); else if (location.pathname + location.search !== u) history.pushState({ from }, '', u);
+  if (replace) history.replaceState({ from, key: history.state?.key }, '', u); else if (location.pathname + location.search !== u) history.pushState({ from, key: Date.now() }, '', u);
   drawer(false); render(); if (!replace) { window.scrollTo(0, 0); focusPage(); }
 }
 // internal links written #/… in the code: real paths (copy the link, new tab, robots)
@@ -160,6 +160,10 @@ function passEnd() {
   (lab ? Promise.race([document.fonts.load(getComputedStyle(lab).font).catch(() => {}), wait(2000)]).then(() => played(lab, 'on')) : Promise.resolve())
     .then(() => wait(PASS_MIN)).then(() => played(p, 'end')).then(() => { p.hidden = true; p.classList.remove('end'); });
 }
+// what scrolls inside the page (central part of an artist page on a desktop computer): the browser gives back the scrolling of the page on Back and
+// Forward, not that one. Position of each history entry (key: none for the page opened first), kept during the visit
+const innerTop = new Map();
+document.addEventListener('scroll', e => { if (e.target.isConnected && e.target.matches?.('.pg-main')) innerTop.set(history.state?.key, e.target.scrollTop); }, { passive: true, capture: true });
 const fixLinks = root => $$('a[href^="#/"]', root).forEach(a => a.setAttribute('href', toPath(a.getAttribute('href'))));
 
 // ---------- filters ----------
@@ -179,7 +183,9 @@ function saveUrl() {
   for (const k in st) { const v = Array.isArray(st[k]) ? st[k].join(',') : st[k]; if (v) u.set(k, v); }
   if (!isClassical && chartPage && route() === '#/ranking') u.set('page', chartPage + 1);
   // commas kept as they are (comp=f,fx rather than comp=f%2Cfx): readable shared links
-  const q = u.toString().replace(/%2C/g, ','); try { history.replaceState(history.state, '', location.pathname + (q ? '?' + q : '') + location.hash); } catch (e) { /* isolated frame: the URL cannot be changed */ }
+  const q = u.toString().replace(/%2C/g, ','), page = location.pathname + (q ? '?' + q : ''); try { history.replaceState(history.state, '', page + location.hash); } catch (e) { /* isolated frame: the URL cannot be changed */ }
+  // address given by the “Share” button of phones: the page shown with its filters, not the one opened first (404.html has none)
+  [['link[rel=canonical]', 'href'], ['meta[property="og:url"]', 'content']].forEach(([s, a]) => { const e = $(s); if (e) e.setAttribute(a, new URL(page, e.getAttribute(a)).href); });
 }
 // change of filter: the current page is narrowed down. Classical site: the home page becomes the filtered search, a step in the history
 function setFilters(change) {
@@ -213,7 +219,7 @@ function multi(sel, key, values, counts, { label, pre = () => '', html = v => `$
   const q = norm(inp.value.trim());
   const shown = values.filter(v => !q || norm(label(v)).split(/[\s'’-]+/).some(w => w.startsWith(q)) || norm(label(v)).startsWith(q));
   dd.innerHTML = shown.map(v => `<label><input type="checkbox" data-v="${esc(v)}" ${st[key].includes(v) ? 'checked' : ''}> ${html(v)}<span>${counts[v] || 0}</span></label>`).join('') || `<div class="none">${T('common.no_results')}</div>`;
-  chips.innerHTML = st[key].map(v => `<span title="${esc(label(v))}"><span>${chip(v)}</span><button type="button" data-v="${esc(v)}" title="${T('filters.remove')}" aria-label="${T('filters.remove')} : ${esc(label(v))}">×</button></span>`).join('');
+  chips.innerHTML = st[key].map(v => `<span title="${esc(label(v))}"><span>${chip(v)}</span><button type="button" data-v="${esc(v)}" title="${T('filters.remove')}" aria-label="${esc(T('filters.remove_value', { v: label(v) }))}">×</button></span>`).join('');
   if (box.dataset.init) return;
   box.dataset.init = 1;
   // render() rebuilds the list and the pills: the keyboard focus comes back to the same box (the list stays open), or to the next pill
@@ -540,7 +546,8 @@ $('#rnd').onclick = () => { resetFilters(); go(randomPage()); };
 // drawers closed first: the page that they make inert could not receive the focus
 // classical site: filters different from those one is leaving forget the expanded lists and bands, like a change of filter
 window.addEventListener('popstate', () => { const was = JSON.stringify(st); drawer(false); settingsOpen(false); readFilters();
-  if (isClassical && JSON.stringify(st) !== was) resetLimits(); render(); focusPage(); });
+  if (isClassical && JSON.stringify(st) !== was) resetLimits(); render(); focusPage();
+  const m = $('.pg-main'); if (m) m.scrollTop = innerTop.get(history.state?.key) || 0; });
 // a click on an internal link changes page without reloading (middle click, Ctrl, Cmd: normal behaviour)
 document.addEventListener('click', e => {
   if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;

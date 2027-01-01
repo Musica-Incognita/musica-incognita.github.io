@@ -313,8 +313,8 @@ function apiPage() {
   <li>${T('api.rule_get')}</li>
   <li>${T('api.rule_cors')}</li>
   <li>${T('api.rule_updates')}</li>
-  <li>${T('common.license')} ${ext(REPO + '/blob/main/LICENSE-DATA.md', 'CC BY 4.0')} : ${T('api.rule_license')}
-  ${T('api.full_documentation')} : ${ext(REPO + '/blob/main/' + T('api.documentation_file'), T('api.documentation_file'))}.</li>
+  <li>${T('api.rule_license', { license: ext(REPO + '/blob/main/LICENSE-DATA.md', 'CC BY 4.0') })}
+  ${T('api.full_documentation', { link: ext(REPO + '/blob/main/' + T('api.documentation_file'), T('api.documentation_file')) })}</li>
   </ul>`;
 }
 // family cards: fixed columns, expanding a card moves nothing to another column. Related families together,
@@ -445,7 +445,7 @@ function home() {
 const RES_STEP = 300;  // artists shown by the filtered search before “Show more”, and added at each click
 let resultLimit = RES_STEP;
 const RES_TOP = 3;  // artists shown per subgenre of the filtered search, the others behind “Show more”
-const resOpen = new Set();  // subgenres of which all the artists (“disc/…”: all the albums of their page) are shown: they stay so after “Show more” or on return from a page
+const resOpen = new Set();  // lists expanded with “Show more”, by subgenre (filtered search) or “<list>/<id of the page>” (“disc/jungle”): they stay so on return from a page
 // collapsible bands: at first, families expanded and, in each, only the first subgenre (both if there are only
 // two); resFlip: addresses of those that have been changed, kept in the same way
 const resFlip = new Set();
@@ -646,16 +646,16 @@ const infoRow = (label, html, n, title = '', none = T('artist.not_available')) =
 // inline list collapsed to FOLD_ROWS lines (one fewer if a single item were left hidden), followed by “Show more (n)” / “Show less”; collapsed, it is
 // computed again when its width changes (lines that fit depend on the width of the screen)
 const FOLD_ROWS = 3;
-function foldRows(ul, label) {
-  const b = Object.assign(document.createElement('button'), { className: 'all' }); b.setAttribute('aria-expanded', 'false'); ul.after(b);
-  const fit = () => { if (b.getAttribute('aria-expanded') === 'true') return;
+function foldRows(ul, key, label) {
+  const b = Object.assign(document.createElement('button'), { className: 'all' }); b.setAttribute('aria-expanded', resOpen.has(key)); ul.after(b);
+  const fit = () => { if (resOpen.has(key)) { b.textContent = T('common.show_less'); return; }
     const li = [...ul.children]; li.forEach(l => l.hidden = false);
     const tops = [...new Set(li.map(l => l.offsetTop))].sort((x, y) => x - y), from = k => tops[k] === undefined ? [] : li.filter(l => l.offsetTop >= tops[k]);
     // never “Show more (1)”: with a single hidden item, collapse one line earlier (like the albums: 3 out of 5 and more)
     let hide = from(FOLD_ROWS); if (hide.length === 1) hide = from(FOLD_ROWS - 1);
     hide.forEach(l => l.hidden = true); b.hidden = !hide.length; b.textContent = label(hide.length); };
-  b.onclick = () => { const o = b.getAttribute('aria-expanded') !== 'true'; b.setAttribute('aria-expanded', o);
-    if (o) { [...ul.children].forEach(l => l.hidden = false); b.textContent = T('common.show_less'); } else fit(); };
+  b.onclick = () => { const o = !resOpen.has(key); resOpen[o ? 'add' : 'delete'](key); b.setAttribute('aria-expanded', o);
+    if (o) [...ul.children].forEach(l => l.hidden = false); fit(); };
   new ResizeObserver(fit).observe(ul);
   fit(); document.fonts.ready.then(fit);  // the fonts of the site (text, flags) change the width of the items: computed again when they arrive
 }
@@ -688,19 +688,21 @@ function afterRender(h, w, word, key) {
   document.querySelectorAll('.inline-ico:empty').forEach(e => e.innerHTML = ICO[e.className.match(/\bcomp-(f|fx|m|nb|u)\b/)[1]]);
   w.querySelectorAll('.clip').forEach(c => { const li = [...c.querySelectorAll('li')];
     if (li.length ? new Set(li.map(l => l.offsetTop)).size <= +getComputedStyle(c).getPropertyValue('--clip-lines') : c.scrollHeight <= c.clientHeight + 2) { c.classList.add('fits'); return; }
-    const b = document.createElement('button'); b.className = 'all'; b.textContent = T('page.show_all');
-    b.onclick = () => { const o = c.classList.toggle('open'); b.textContent = o ? T('common.show_less') : T('page.show_all'); }; c.after(b); });
+    const b = document.createElement('button'), id = `clip/${h}/${c.parentNode.dataset.fam || ''}`; b.className = 'all';
+    const paint = () => { const o = resOpen.has(id); c.classList.toggle('open', o); b.textContent = o ? T('common.show_less') : T('page.show_all'); };
+    b.onclick = () => { resOpen[resOpen.has(id) ? 'delete' : 'add'](id); paint(); }; paint(); c.after(b); });
   homeTiles();
-  const sl = $('#simList'); if (sl) foldRows(sl, n => T('artist.show_more_artists', { n }));
-  const famL = $('#famList'); if (famL) foldRows(famL, n => T('subgenre.show_more_subgenres', { n }));
+  const sl = $('#simList'); if (sl) foldRows(sl, 'sim/' + key, n => T('artist.show_more_artists', { n }));
+  const famL = $('#famList'); if (famL) foldRows(famL, 'near/' + key, n => T('subgenre.show_more_subgenres', { n }));
   if (word === 'subgenre') discList(key);
   if ($('#graphBox')) mountGraph(key);
   const hint = inGraph() ? 'graph.search' : 'header.search_placeholder'; $('#q').dataset.i18nPlaceholder = hint; $('#q').placeholder = T(hint);  // the search adapts to the genealogy
   const fm = $('#famMore');  // collapsed key artists of a family
-  if (fm) fm.onclick = () => { const o = fm.getAttribute('aria-expanded') !== 'true';
-    w.querySelectorAll('tr[data-more]').forEach(r => r.hidden = !o); fm.setAttribute('aria-expanded', o);
-    fm.textContent = o ? T('common.show_less') : T('page.show_all');
-    if (!o) fm.scrollIntoView({ block: 'center' }); };  // collapsed: the button stays in view
+  if (fm) { const id = 'top/' + key, paint = () => { const o = resOpen.has(id);
+      w.querySelectorAll('tr[data-more]').forEach(r => r.hidden = !o); fm.setAttribute('aria-expanded', o); fm.textContent = o ? T('common.show_less') : T('page.show_all'); };
+    fm.onclick = () => { const o = !resOpen.has(id); resOpen[o ? 'add' : 'delete'](id); paint();
+      if (!o) fm.scrollIntoView({ block: 'center' }); };  // collapsed: the button stays in view
+    paint(); }
   w.querySelectorAll('details[data-key]').forEach(d => d.ontoggle = () => resFlip[d.open === (d.dataset.def === 'true') ? 'delete' : 'add'](d.dataset.key));
   w.querySelectorAll('.fres>.all').forEach(b => b.onclick = () => {  // collapsed artists of a subgenre of the filtered search
     const o = b.getAttribute('aria-expanded') !== 'true'; resOpen[o ? 'add' : 'delete'](b.dataset.sub);
@@ -708,9 +710,10 @@ function afterRender(h, w, word, key) {
     b.textContent = o ? T('common.show_less') : T('artist.show_more_artists', { n: +b.dataset.n });
     if (!o) b.scrollIntoView({ block: 'center' }); });  // collapsed: the button stays in view
   const am = $('#albMore');  // collapsed albums of the artist page
-  if (am) am.onclick = () => { const o = am.getAttribute('aria-expanded') !== 'true';
-    w.querySelectorAll('ol.al li[data-more]').forEach(li => li.hidden = !o); am.setAttribute('aria-expanded', o);
-    am.textContent = o ? T('common.show_less') : T('artist.show_more_albums', { n: A[key].albums.length - 3 }); };
+  if (am) { const id = 'alb/' + key, paint = () => { const o = resOpen.has(id);
+      w.querySelectorAll('ol.al li[data-more]').forEach(li => li.hidden = !o); am.setAttribute('aria-expanded', o);
+      am.textContent = o ? T('common.show_less') : T('artist.show_more_albums', { n: A[key].albums.length - 3 }); };
+    am.onclick = () => { resOpen[resOpen.has(id) ? 'delete' : 'add'](id); paint(); }; paint(); }
   listsObs.disconnect(); if ($('.ph .lists')) { listsClip(); stripAt(); listsObs.observe($('header')); }
   rowsObs.disconnect(); w.querySelectorAll('[data-rows]').forEach(c => rowsObs.observe(c));  // immediate first call: rowsClip
   const rm = $('#resMore'); if (rm) rm.onclick = () => { const y = window.scrollY; resultLimit = +rm.dataset.n + RES_STEP; render(); window.scrollTo(0, y); };
