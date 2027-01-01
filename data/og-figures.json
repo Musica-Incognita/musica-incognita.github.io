@@ -1,8 +1,8 @@
 {
 "site": {
-"subgenres": 565,
-"artists": 6071,
-"albums": 9377,
+"subgenres": 575,
+"artists": 6155,
+"albums": 9500,
 "countries": 190
 },
 "families": {
@@ -163,26 +163,31 @@
 "new-york-house-garage-house",
 "deep-house",
 "french-touch",
-"progressive-house-tech-house",
-"microhouse-minimal",
+"progressive-house",
+"tech-house",
+"microhouse",
+"minimal-techno",
 "lo-fi-house-outsider-house",
 "detroit-techno",
 "european-techno",
+"industrial-techno",
 "dub-techno",
 "trance",
-"goa-psytrance",
+"goa-trance",
+"psytrance",
 "gabber-hardcore",
 "hardstyle-happy-hardcore",
 "eurodance",
 "big-beat",
 "electroclash",
 "nu-disco-french-electro",
-"edm-electro-house",
+"electro-house",
+"edm",
 "big-room-house",
 "tropical-house",
 "deconstructed-club"
 ],
-"artists": 310
+"artists": 347
 },
 "electronic": {
 "subs": [
@@ -229,7 +234,7 @@
 "footwork-juke",
 "global-bass-music"
 ],
-"artists": 184
+"artists": 180
 },
 "hip-hop-rap-rnb": {
 "subs": [
@@ -507,6 +512,7 @@
 "salsa",
 "bachata-merengue",
 "cumbia-chicha",
+"digital-cumbia",
 "andean-afro-peruvian-music",
 "nueva-cancion-latin-folk",
 "candombe-uruguayan-music",
@@ -530,7 +536,7 @@
 "flamenco-nuevo-flamenco",
 "reggaeton-urbano-latino"
 ],
-"artists": 356
+"artists": 367
 },
 "africa": {
 "subs": [
@@ -544,14 +550,17 @@
 "congolese-rumba-soukous",
 "makossa-central-africa",
 "lusophone-african-music",
+"kuduro-batida",
 "ethiopian-music-ethio-jazz",
 "east-southern-africa",
 "chimurenga-jit",
 "south-african-music",
-"kwaito-gqom-afro-house",
+"kwaito",
+"gqom",
+"afro-house",
 "amapiano"
 ],
-"artists": 163
+"artists": 195
 },
 "middle-east-maghreb-asia": {
 "subs": [
@@ -642,6 +651,7 @@
 "70s-80s-romanian-rock",
 "romanian-folk",
 "romanian-moldovan-alternative",
+"romanian-popcorn",
 "60s-80s-hungarian-beat-rock",
 "hungarian-underground-alternative",
 "czech-song-folk",
@@ -660,7 +670,7 @@
 "90s-2000s-russian-pop",
 "russian-indie-electronic"
 ],
-"artists": 255
+"artists": 265
 },
 "experimental-soundtracks": {
 "subs": [

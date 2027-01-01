@@ -565,13 +565,21 @@
    "French touch",
    "French filter house: disco samples, compressors, Paris and Versailles."
   ],
-  "progressive-house-tech-house": [
-   "Progressive house & tech house",
-   "Slow builds, pads and hypnotic grooves: the house of long sets, from Sasha to Eric Prydz."
+  "progressive-house": [
+   "Progressive house",
+   "Slow builds, pads and drawn-out melodies: the house of long sets, from Sasha to Eric Prydz."
   ],
-  "microhouse-minimal": [
-   "Microhouse & minimal",
-   "House and techno stripped to the bone, clicks and textures: Cologne, Berlin, Montreal."
+  "tech-house": [
+   "Tech house",
+   "The groove of house with the dryness of techno: round bass lines, off-beat hi-hats, looped voices."
+  ],
+  "microhouse": [
+   "Microhouse",
+   "House stripped to the bone, made of clicks, breaths and chopped voices: Cologne, Berlin, Montreal."
+  ],
+  "minimal-techno": [
+   "Minimal techno",
+   "Bare, hypnotic techno where every sound counts: from Detroit to Berlin and Bucharest."
   ],
   "lo-fi-house-outsider-house": [
    "Lo-fi house & outsider house",
@@ -585,6 +593,10 @@
    "European techno (Berlin, warehouse, hard)",
    "A dry, relentless kick, Berghain and Tresor: the techno of European clubs."
   ],
+  "industrial-techno": [
+   "Industrial techno",
+   "Distorted kicks, noise and cold machinery: techno crossed with industrial music, from Birmingham to Berlin."
+  ],
   "dub-techno": [
    "Dub techno",
    "Techno drowned in echo and reverb, inherited from Jamaican dub."
@@ -593,9 +605,13 @@
    "Trance",
    "Euphoric build-ups, pads and arpeggios: Frankfurt, Ibiza, Holland."
   ],
-  "goa-psytrance": [
-   "Goa & psytrance",
-   "Psychedelic trance born on the beaches of Goa: rolling bass, acid sounds."
+  "goa-trance": [
+   "Goa trance",
+   "Psychedelic trance born on the beaches of Goa: Eastern melodies, acid arpeggios, long spirals."
+  ],
+  "psytrance": [
+   "Psytrance",
+   "The heir to Goa trance: rolling bass lines, liquid sounds and open-air nights, from Israel to Sweden."
   ],
   "gabber-hardcore": [
    "Gabber & hardcore",
@@ -621,9 +637,13 @@
    "Nu-disco & French electro (Ed Banger)",
    "The filtered, saturated Paris sound and French Touch 2.0."
   ],
-  "edm-electro-house": [
-   "EDM & electro house",
-   "Dance music for giant festivals: drops, supersaws, Las Vegas and Tomorrowland."
+  "electro-house": [
+   "Electro house",
+   "Distorted bass, cutting synths and a rock attitude: the house of the clubs of the 2000s."
+  ],
+  "edm": [
+   "EDM",
+   "The dance music of giant festivals: drops, supersaws, Las Vegas and Tomorrowland."
   ],
   "big-room-house": [
    "Big room house",
@@ -783,7 +803,7 @@
   ],
   "global-bass-music": [
    "Global bass music",
-   "Hybrid club music: baile funk, kuduro, digital cumbia, gqom, sounds of the Global South."
+   "Hybrid club music: baile funk, moombahton, dancehall, gqom, sounds of the Global South."
   ],
   "old-school-hip-hop": [
    "Old school hip-hop",
@@ -1701,6 +1721,10 @@
    "Cumbia & chicha",
    "The Colombian rhythm that conquered the continent, down to Peru's psychedelic chicha."
   ],
+  "digital-cumbia": [
+   "Digital cumbia",
+   "Cumbia run through machines: dub bass, Andean flutes and house beats, from Buenos Aires to Bogotá."
+  ],
   "andean-afro-peruvian-music": [
    "Andean & Afro-Peruvian music",
    "Andean flutes, charango and zampoña; cajón and festejo from Peru's Black coast."
@@ -1829,6 +1853,10 @@
    "Lusophone African music",
    "Angolan semba, Cape Verdean morna, Mozambican marrabenta, Bissau-Guinean gumbé: Africa singing in Portuguese and Creole."
   ],
+  "kuduro-batida": [
+   "Kuduro & batida",
+   "From Luanda to the suburbs of Lisbon: dry syncopated rhythms, chanted vocals, hypnotic percussion."
+  ],
   "ethiopian-music-ethio-jazz": [
    "Ethiopian music & Ethio-jazz",
    "Addis Ababa's golden age: pentatonic scales, horns, groove (the Éthiopiques series)."
@@ -1845,9 +1873,17 @@
    "South African music (mbaqanga, jazz, pop)",
    "Township jazz, mbaqanga and legendary voices."
   ],
-  "kwaito-gqom-afro-house": [
-   "Kwaito, gqom & Afro house",
-   "House from Johannesburg and Durban: post-apartheid township kwaito, dark minimal gqom, Afro house."
+  "kwaito": [
+   "Kwaito",
+   "The slowed-down house of the townships after apartheid: heavy bass, choruses and slogans in local languages."
+  ],
+  "gqom": [
+   "Gqom",
+   "Durban's dark, minimal club music: broken kicks, looped voices, hardly any melody."
+  ],
+  "afro-house": [
+   "Afro house",
+   "Deep house and African percussion: shakers, congas, soulful voices and a slow trance."
   ],
   "amapiano": [
    "Amapiano & current South African music",
@@ -2160,6 +2196,10 @@
   "romanian-moldovan-alternative": [
    "Romanian & Moldovan alternative",
    "From Bucharest and Cluj to Chișinău: alternative rock, stoner and the folkloric punk of Zdob și Zdub."
+  ],
+  "romanian-popcorn": [
+   "Romanian popcorn",
+   "The dance pop from Bucharest that won over Europe's radios: staccato synths, accordion, easy choruses."
   ],
   "60s-80s-hungarian-beat-rock": [
    "60s-80s Hungarian beat & rock",

@@ -181,22 +181,27 @@ acid-house < chicago-house
 new-york-house-garage-house < chicago-house, disco, gospel
 deep-house < chicago-house, new-york-house-garage-house
 french-touch < chicago-house, disco
-progressive-house-tech-house < deep-house, trance
-microhouse-minimal < deep-house, glitch-microsound
+progressive-house < deep-house, trance
+tech-house < deep-house, european-techno
+microhouse < deep-house, minimal-techno, glitch-microsound
+minimal-techno < detroit-techno
 lo-fi-house-outsider-house < deep-house
 detroit-techno < electro-detroit-miami, chicago-house
 european-techno < detroit-techno, acid-house
+industrial-techno < european-techno, industrial-music
 dub-techno < european-techno, dub-jamaica
 trance < european-techno, berlin-school-cosmic-music
-goa-psytrance < trance, acid-house
+goa-trance < trance, acid-house
+psytrance < goa-trance
 gabber-hardcore < european-techno
 hardstyle-happy-hardcore < gabber-hardcore, trance
 eurodance < hi-nrg, chicago-house
 big-beat < breakbeat-hardcore-uk-rave, acid-house
 electroclash < synth-pop, italo-disco
 nu-disco-french-electro < french-touch, italo-disco
-edm-electro-house < progressive-house-tech-house, french-touch
-big-room-house < edm-electro-house, trance
+electro-house < electroclash, french-touch, progressive-house
+edm < electro-house, progressive-house
+big-room-house < edm, trance
 tropical-house < deep-house, balearic-cosmic-disco
 deconstructed-club < grime, idm
 
@@ -239,7 +244,7 @@ post-dubstep-future-garage < dubstep, uk-garage-2-step
 wonky-glitch-hop < instrumental-hip-hop, idm
 uk-funky-bassline < uk-garage-2-step, calypso-soca
 footwork-juke < chicago-house
-global-bass-music < dancehall, funk-carioca, cumbia-chicha
+global-bass-music < dancehall, funk-carioca, kuduro-batida
 
 # Hip-hop, rap, R&B
 old-school-hip-hop < funk, disco
@@ -417,7 +422,7 @@ electropop-indietronica < synth-pop, idm
 hypnagogic-pop < soft-rock-yacht-rock, lo-fi-indie-rock
 bedroom-pop < lo-fi-indie-rock, dream-pop
 2000s-pop < 90s-pop, 90s-rnb
-2010s-pop < 2000s-pop, edm-electro-house
+2010s-pop < 2000s-pop, edm
 2020s-pop < 2010s-pop
 hyperpop-pc-music < 2010s-pop, chiptune-bitpop
 latin-pop < bolero, traditional-pop-crooners
@@ -489,6 +494,7 @@ boogaloo-latin-soul < cuban-music-son-mambo-timba, early-soul
 salsa < cuban-music-son-mambo-timba, boogaloo-latin-soul
 bachata-merengue < bolero
 *cumbia-chicha <
+digital-cumbia < cumbia-chicha, deep-house
 *andean-afro-peruvian-music <
 nueva-cancion-latin-folk < andean-afro-peruvian-music
 *candombe-uruguayan-music <
@@ -523,12 +529,15 @@ tuareg-desert-blues < mande-malian-music, blues-rock
 congolese-rumba-soukous < cuban-music-son-mambo-timba
 makossa-central-africa < congolese-rumba-soukous, funk
 *lusophone-african-music <
+kuduro-batida < lusophone-african-music, european-techno
 ethiopian-music-ethio-jazz < soul-jazz-jazz-funk
 east-southern-africa < congolese-rumba-soukous
 chimurenga-jit < congolese-rumba-soukous
 south-african-music <
-kwaito-gqom-afro-house < south-african-music, deep-house
-amapiano < kwaito-gqom-afro-house, deep-house
+kwaito < south-african-music, chicago-house
+gqom < kwaito
+afro-house < deep-house, kwaito
+amapiano < kwaito, deep-house
 
 # Moyen-Orient, Maghreb et Asie
 rai <
@@ -612,6 +621,7 @@ greek-pop-indie < greek-rock
 70s-80s-romanian-rock < psychedelic-rock, eastern-european-traditions
 romanian-folk < eastern-european-traditions
 romanian-moldovan-alternative < 70s-80s-romanian-rock
+romanian-popcorn < eurodance
 60s-80s-hungarian-beat-rock < british-invasion
 hungarian-underground-alternative < 60s-80s-hungarian-beat-rock, post-punk
 czech-song-folk < american-folk-revival

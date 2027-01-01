@@ -111,45 +111,63 @@ Motorbass | FR | m | Pansoul (1996)
 Bob Sinclar | FR | | Paradise (1998); Champs Elysées (2000)
 Phoenix | FR | m | Wolfgang Amadeus Phoenix (2009); United (2000)
 
-## House progressive & tech house | progressive-house-tech-house | 1996-2025 | Montées lentes, nappes et grooves hypnotiques : la house des longs sets, de Sasha à Eric Prydz.
+## Progressive house | progressive-house | 1992-2025 | Montées lentes, nappes et mélodies étirées : la house des longs sets, de Sasha à Eric Prydz.
 @BT
 @Sasha
 Way Out West | GB | m | Way Out West (1997)
 John Digweed | GB | | Bedrock (1999, compil); Global Underground 014: John Digweed in Hong Kong (1999, compil); Structures (2010, compil) > Sasha
-Booka Shade | DE | m | Movements (2006)
 Lane 8 | US | | Rise (2015)
 Eric Prydz | SE | | Opus (2016)
 Sander Kleinenberg | NL | | 5K (2010); Global Underground: Nubreed 004 (2001, compil)
+Kaskade | US | | * solo
+Hernán Cattáneo | AR | | Renaissance: The Masters Series, Part 5 (2004, compil); Balance 026 (2014, compil)
+Deep Dish | US, IR | | * groupe
+
+## Tech house | tech-house | 1995-2025 | Le groove de la house et la sécheresse de la techno : basses rondes, charleys à contretemps, voix en boucle.
+Booka Shade | DE | m | Movements (2006)
 Claptone | DE | | Charmer (2015); Fantast (2018)
 Fisher | AU | | Oi Oi (2017, EP)
 Vintage Culture | BR | | Promised Land (2024)
-Kaskade | US | | * solo
-Hernán Cattáneo | AR | | Renaissance: The Masters Series, Part 5 (2004, compil); Balance 026 (2014, compil)
 Jamie Jones | GB | | Don't You Remember the Future (2009); Tracks From the Crypt (2012, compil)
-Deep Dish | US, IR | | * groupe
+Layo & Bushwacka! | GB | m | Night Works (2002); Low Life (1999)
+Green Velvet | US | | Whatever (2001); Constant Chaos (1999)
+Mr. G | GB | | Still Here (Get On Down) (2010); State of Flux (2012)
+Audion | US | | Suckfish (2005); Alpha (2016)
+Steve Bug | DE | | Sensual (2002); The Other Day (2000)
+Anja Schneider | DE | f | Beyond the Valley (2008); SoMe (2017)
+Hot Since 82 | GB | | Little Black Book (2013); Recovery (2020)
+John Summit | US | | Comfort in Chaos (2024)
 
-## Microhouse & minimal | microhouse-minimal | 1998-2008 | House et techno réduites à l'os, clics et textures : Cologne, Berlin, Montréal.
+## Microhouse | microhouse | 1998-2013 | La house réduite à l'os, faite de clics, de souffles et de voix découpées : Cologne, Berlin, Montréal.
 Ricardo Villalobos | CL, DE | | Alcachofa (2003); Thé au harem d'Archimède (2004); Fizheuer Zieheuer (2006, EP)
 Akufen | CA | | My Way (2002)
 Isolée | DE | | Rest (2000); We Are Monster (2005)
 Matthew Herbert | GB | | Bodily Functions (2001); Around the House (1998)
-Plastikman | CA, GB | | Sheet One (1993); Consumed (1998); Musik (1994)
-Ellen Allien | DE | f | Berlinette (2003); Thrills (2005)
-Magda | US, PL | f | From the Fallen Page (2010)
 Lusine | US | | Serial Hodgepodge (2004)
 Gas | DE | | Pop (2000); Königsforst (1999); Zauberberg (1997)
-Paul Kalkbrenner | DE | | Berlin Calling (2008, BO); Self (2004)
 Luomo | FI | | * solo > Vladislav Delay
 Michael Mayer | DE | | * solo
 The Field | SE | m | * solo
 @Lindstrøm
-Petre Inspirescu | RO | m | Vin ploile (2015)
-Rhadoo | RO | m | Dor (2012)
-Raresh | RO | m | Locus Solus (2016)
 Farben | DE | | * solo > Jan Jelinek
 SND | GB | | * groupe
 Burger/Ink | DE | | * groupe
+
+## Minimal techno | minimal-techno | 1993-2016 | La techno dépouillée et hypnotique, où chaque son compte : de Detroit à Berlin et Bucarest.
+Plastikman | CA, GB | | Sheet One (1993); Consumed (1998); Musik (1994)
+@Robert Hood
+Daniel Bell | US | | Blip, Blurp, Bleep: The Music of Daniel Bell (2003, compil)
+Thomas Brinkmann | DE | | Klick (2000)
+Ellen Allien | DE | f | Berlinette (2003); Thrills (2005)
+Magda | US, PL | f | From the Fallen Page (2010)
+Paul Kalkbrenner | DE | | Berlin Calling (2008, BO); Self (2004)
+Petre Inspirescu | RO | m | Vin ploile (2015)
+Rhadoo | RO | m | Dor (2012)
+Raresh | RO | m | Locus Solus (2016)
 M:I:5 | DE | | * solo
+Marc Houle | CA | | Bay of Figs (2006); Drift (2010)
+Robag Wruhme | DE | | Thora Vukk (2011); Wuzzelbud "KK" (2004)
+Pantha du Prince | DE | | Black Noise (2010); This Bliss (2007)
 
 ## Lo-fi house & outsider house | lo-fi-house-outsider-house | 2013-2020 | House poussiéreuse et saturée, enregistrée comme sur cassette, entre mélancolie et nostalgie.
 @Huerco S.
@@ -177,23 +195,33 @@ Jeff Mills | US |
 Basic Channel | DE | m | BCD (1995, compil); BCD-2 (2009, compil)
 Ben Klock | DE | | One (2009)
 Marcel Dettmann | DE | | Dettmann (2010); Dettmann II (2013)
-Surgeon | GB | | Balance (1998); Force + Form (2000)
 Carl Cox | GB | | Phuture 2000 (1999); At the End of the Cliché (1996); Electronic Generations (2022)
 Sven Väth | DE | | Accident in Paradise (1992); The Harlequin - The Robot and the Ballet-Dancer (1994)
 Dave Clarke | GB | | Archive One (1995); The Desecration of Desire (2017)
-Regis | GB | | Gymnastics (1996)
 Helena Hauff | DE | f | Discreet Desires (2015); Qualm (2018)
-Paula Temple | GB | f | Edge of Everything (2019)
 Charlotte de Witte | BE | f | Charlotte de Witte (2025)
 Amelie Lens | BE | f | Hypnotized (2018, EP); Stay with Me (2018, EP)
 Nina Kraviz | RU | f | Nina Kraviz (2012)
-Ancient Methods | DE | m | Turn Ancient Wheels (2010, EP)
 Rrose | US | | Hymn to Moisture (2019)
 Laurent Garnier | FR | | 30 (1997); Unreasonable Behaviour (2000); Shades of Grey (1994)
 Umek | SI | | Neuro (2002); Responding to Dynamic (2010)
 Deborah De Luca | IT | f | Hard Pop, Vol. 2 (2025); Hard Pop (2024); She Sleeps (2020)
 Dax J | GB | m | Offending Public Morality (2017, EP)
 DZ'OB | UA | m | Beings for Throbbing (2018)
+
+## Techno industrielle | industrial-techno | 1994-2025 | Kicks saturés, bruit et mécanique froide : la techno croisée avec la musique industrielle, de Birmingham à Berlin.
+Surgeon | GB | | Balance (1998); Force + Form (2000)
+Regis | GB | | Gymnastics (1996)
+Paula Temple | GB | f | Edge of Everything (2019)
+Ancient Methods | DE | m | Turn Ancient Wheels (2010, EP)
+Orphx | CA | fx | Fragmentation (1996); Vita Mediativa (1999)
+Adam X | US | | Creative Vandalism (2001)
+Silent Servant | US | | Negative Fascination (2012); Shadows of Death and Desire (2018)
+Vatican Shadow | US | | Remember Your Black Day (2013)
+Demdike Stare | GB | m | Tryptych (2011, compil); Symbiosis (2009, compil)
+Perc | GB | | The Power and the Glory (2014); Wicker & Steel (2011)
+Rebekah | GB | f | Fear Paralysis (2017)
+Blawan | GB | | Wet Will Always Dry (2018); SickElixir (2025)
 
 ## Dub techno | dub-techno | 1993-2010 | Techno noyée dans l'écho et la réverb, héritée du dub jamaïcain.
 @Gas
@@ -228,17 +256,32 @@ Sasha | GB | | Airdrawndagger (2002)
 Emma Hewitt | AU | f | Burn the Sky Down (2012)
 Paul Oakenfold | GB | | * solo
 
-## Goa & psytrance | goa-psytrance | 1993-2005 | Trance psychédélique née sur les plages de Goa : basses roulantes, sons acides.
+## Goa trance | goa-trance | 1993-2000 | La trance psychédélique née sur les plages de Goa : mélodies orientales, arpèges acides, longues spirales.
 Hallucinogen | GB | | Twisted (1995); The Lone Deranger (1997)
-Infected Mushroom | IL | m | Classical Mushroom (2000); The Gathering (1999); B.P. Empire (2001)
 Astral Projection | IL | m | Trust in Trance (1996); Dancing Galaxy (1997)
 Juno Reactor | GB | fx | Bible of Dreams (1997); Transmissions (1993)
-Shpongle | GB | m | Are You Shpongled? (1998); Tales of the Inexpressible (2001)
-Astrix | IL | | Artcore (2004); Eye to Eye (2002)
 Man With No Name | GB | | Moment of Truth (1996)
 X-Dream | DE | m | Radio (1998)
+Pleiadians | IT | m | I.F.O. (Identified Flying Object) (1997); Family of Light (1999)
+Total Eclipse | FR | m | Delta Aquarids (1995); Violent Relaxation (1996)
+MFG | IL | m | The Prophecy (1996); New Kind of World (1997)
+The Infinity Project | GB | m | Mystical Experiences (1995); Feeling Weird (1995)
+Koxbox | DK | | Forever After (1995); Dragon Tales (1997)
+Doof | GB | | Let's Turn On (1996)
+
+## Psytrance | psytrance | 1998-2025 | L'héritière de la goa : basses roulantes, sons liquides et nuits en plein air, d'Israël à la Suède.
+Infected Mushroom | IL | m | Classical Mushroom (2000); The Gathering (1999); B.P. Empire (2001)
+Shpongle | GB | m | Are You Shpongled? (1998); Tales of the Inexpressible (2001)
+Astrix | IL | | Artcore (2004); Eye to Eye (2002)
 Ace Ventura | IL | m | Re:Search (2015)
 Vini Vici | IL | m | Future Classics (2015)
+Son Kite | SE | m | Perspectives Of... (2001); Colours (2004)
+Atmos | SE | | Headcleaner (2000)
+Talamasca | FR | | Musica Divinorum (2001); Beyond the Mask (2000)
+1200 Micrograms | ES | m | 1200 Micrograms (2001); Heroes of the Imagination (2003)
+Electric Universe | DE | | Stardiver (1997); Cosmic Experience (2004)
+Kindzadza | RU | | Waves From Inner Space (2007)
+Ajja | CH | | Psychogenica (2007)
 
 ## Gabber & hardcore | gabber-hardcore | 1992-2010 | Kicks saturés à 180 BPM : la techno extrême de Rotterdam.
 Paul Elstak | NL | | May the Forze Be With You (1995)
@@ -275,10 +318,6 @@ Whigfield | DK, IT | f | Whigfield (1995)
 Real McCoy | DE | fx | Another Night (1995)
 Alice Deejay | NL | f | Who Needs Guitars Anyway? (2000)
 Black Box | IT | fx | Dreamland (1990)
-Inna | RO | f | Hot (2009)
-Alexandra Stan | RO | f | Saxobeats (2011)
-O-Zone | MD | m | DiscO-Zone (2004)
-Akcent | RO | m | French Kiss with Kylie (2006)
 Aqua | DK | fx | Aquarium (1997)
 Technotronic | BE | fx | Pump Up the Jam (1989)
 
@@ -318,8 +357,23 @@ Simian Mobile Disco | GB | | * groupe
 Boys Noize | DE | | * solo
 The Presets | AU | | * groupe
 
-## EDM & electro house | edm-electro-house | 2007-2020 | La dance music des festivals géants : drops, supersaws, Las Vegas et Tomorrowland.
+## Electro house | electro-house | 2003-2014 | Basses saturées, synthés tranchants et attitude rock : la house des clubs des années 2000.
 deadmau5 | CA | | 4x4=12 (2010); Random Album Title (2008); For Lack of a Better Name (2009)
+Benny Benassi | IT | | Hypnotica (2003); Electroman (2011)
+@Boys Noize
+@Simian Mobile Disco
+Digitalism | DE | m | Idealism (2007); I Love You Dude (2011)
+MSTRKRFT | CA | m | The Looks (2006); Fist of God (2009)
+The Bloody Beetroots | IT | m | Romborama (2009); Hide (2013)
+Crookers | IT | m | Tons of Friends (2010)
+Dada Life | SE | m | The Rules of Dada (2012); Just Do the Dada (2009)
+Wolfgang Gartner | US | | Weekend in America (2011)
+Knife Party | AU | m | Abandon Ship (2014)
+Zedd | DE | | Clarity (2012)
+Fedde Le Grand | NL | | Output (2009); Something Real (2016)
+Kid Sister | US | f | * solo
+
+## EDM | edm | 2009-2022 | La dance music des festivals géants : drops, supersaws, Las Vegas et Tomorrowland.
 Avicii | SE | | True (2013); Stories (2015)
 Swedish House Mafia | SE | m | Until One (2010, compil); Paradise Again (2022)
 David Guetta | FR | | One Love (2009); Nothing but the Beat (2011)
@@ -331,17 +385,13 @@ Skrillex | US | | Scary Monsters and Nice Sprites (2010, EP); Recess (2014); Que
 DJ Snake | FR | | Encore (2016); Carte Blanche (2019)
 Steve Aoki | US | | Wonderland (2012); Neon Future I (2014); Neon Future III (2018)
 Afrojack | NL | | Forget the World (2014); Press Play (2018)
-Benny Benassi | IT | | Hypnotica (2003); Electroman (2011)
 Diplo | US | | Florida (2004)
 Martin Garrix | NL | | Sentio (2022)
-Zedd | DE | | Clarity (2012)
 Alesso | SE | | Forever (2015)
-Fedde Le Grand | NL | | Output (2009); Something Real (2016)
 Don Diablo | NL | | Future (2018)
 Oliver Heldens | NL | | Ultra Music Festival Miami 2018 (2018, live)
 Alok | BR | | The Future Is Ancestral (2024)
 NERVO | AU | f | Collateral (2015)
-Kid Sister | US | f | * solo
 
 ## Big room house | big-room-house | 2010-2020 | La house des grandes scènes : longues montées, silence, puis un kick énorme et presque rien d'autre.
 Hardwell | NL | | United We Are (2015); Rebels Never Die (2022)
