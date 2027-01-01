@@ -18,6 +18,7 @@ number counts the commits published since that tag (see the site's settings).
 - Title, headings, lists and tables now start at the same distance from the edge, on a computer and on a phone.
 - Large screens, on both sites: the lists of albums and works stop at 1,100 pixels, so that “Listen” stays close to the title; the general information takes the rest.
 - World map on a touch screen, on both sites: one finger scrolls the page, two fingers move and zoom the map, and its instructions speak of fingers, no longer of the mouse wheel.
+- 60 DJs and producers added to Electronic, almost all found in the 30 DJ Mag Top 100 lists from 1997 to 2026: Carl Cox, Steve Aoki, Afrojack, ATB, John Digweed, Kygo, DJ Snake… Two new subgenres: “Big room house” (Hardwell, Dimitri Vegas & Like Mike, W&W…) and “Tropical house” (Kygo, Robin Schulz, Lost Frequencies…).
 
 ## 4.2.0 (2026-12-29)
 

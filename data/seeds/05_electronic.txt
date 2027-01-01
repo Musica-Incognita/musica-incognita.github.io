@@ -176,6 +176,10 @@ Todd Terry | US | | A Day in the Life (1995); To the Batmobile Let's Go (1988)
 Kerri Chandler | US | | Trax on da Rocks (1998, EP); Computer Games (2008, EP)
 Crystal Waters | US | f | Surprise (1991); Storyteller (1994)
 CeCe Peniston | US | f | Finally (1992)
+Armand Van Helden | US | | 2 Future 4 U (1999); Killing Puritans (2000)
+Roger Sanchez | US | | First Contact (2001); Come With Me (2006)
+Erick Morillo | US, CO | | My World (2004)
+Danny Tenaglia | US | | Tourism (1998); Hard & Soul (1995)
 Robin S. | US | f | Show Me Love (1993)
 Barbara Tucker | US | f | Hypnotized (1999)
 Joe Smooth | US | | Promised Land (1989)
@@ -207,10 +211,17 @@ Colette | US | f | * solo
 @BT
 @Sasha
 Way Out West | GB | m | Way Out West (1997)
+John Digweed | GB | | Bedrock (1999, compil); Global Underground 014: John Digweed in Hong Kong (1999, compil); Structures (2010, compil) > Sasha
 Booka Shade | DE | m | Movements (2006)
 Lane 8 | US | | Rise (2015)
 Eric Prydz | SE | | Opus (2016)
+Sander Kleinenberg | NL | | 5K (2010); Global Underground: Nubreed 004 (2001, compil)
+Claptone | DE | | Charmer (2015); Fantast (2018)
+Fisher | AU | | Oi Oi (2017, EP)
+Vintage Culture | BR | | Promised Land (2024)
 Kaskade | US | | * solo
+Hernán Cattáneo | AR | | Renaissance: The Masters Series, Part 5 (2004, compil); Balance 026 (2014, compil)
+Jamie Jones | GB | | Don't You Remember the Future (2009); Tracks From the Crypt (2012, compil)
 Deep Dish | US, IR | | * groupe
 
 ## Lo-fi house & outsider house | lo-fi-house-outsider-house | 2013-2020 | House poussiéreuse et saturée, enregistrée comme sur cassette, entre mélancolie et nostalgie.
@@ -263,6 +274,9 @@ Basic Channel | DE | m | BCD (1995, compil); BCD-2 (2009, compil)
 Ben Klock | DE | | One (2009)
 Marcel Dettmann | DE | | Dettmann (2010); Dettmann II (2013)
 Surgeon | GB | | Balance (1998); Force + Form (2000)
+Carl Cox | GB | | Phuture 2000 (1999); At the End of the Cliché (1996); Electronic Generations (2022)
+Sven Väth | DE | | Accident in Paradise (1992); The Harlequin - The Robot and the Ballet-Dancer (1994)
+Dave Clarke | GB | | Archive One (1995); The Desecration of Desire (2017)
 Regis | GB | | Gymnastics (1996)
 Helena Hauff | DE | f | Discreet Desires (2015); Qualm (2018)
 Paula Temple | GB | f | Edge of Everything (2019)
@@ -272,6 +286,8 @@ Nina Kraviz | RU | f | Nina Kraviz (2012)
 Ancient Methods | DE | m | Turn Ancient Wheels (2010, EP)
 Rrose | US | | Hymn to Moisture (2019)
 Laurent Garnier | FR | | 30 (1997); Unreasonable Behaviour (2000); Shades of Grey (1994)
+Umek | SI | | Neuro (2002); Responding to Dynamic (2010)
+Deborah De Luca | IT | f | Hard Pop, Vol. 2 (2025); Hard Pop (2024); She Sleeps (2020)
 Dax J | GB | m | Offending Public Morality (2017, EP)
 DZ'OB | UA | m | Beings for Throbbing (2018)
 
@@ -291,9 +307,19 @@ Paul van Dyk | DE | | Out There and Back (2000); Seven Ways (1996)
 Armin van Buuren | NL | | 76 (2003); Imagine (2008)
 Tiësto | NL | | In My Memory (2001); Just Be (2004)
 BT | US | | ESCM (1997); Ima (1995); Movement in Still Life (1999)
+ATB | DE | | Movin' Melodies (1999); Two Worlds (2000); No Silence (2004)
+Markus Schulz | DE, US | | Progression (2007); Scream (2012)
+Sander van Doorn | NL | | Supernaturalistic (2008); Eleve11 (2011)
 Above & Beyond | GB | m | Tri-State (2006); Group Therapy (2011)
 Robert Miles | IT | | Dreamland (1996)
 Ferry Corsten | NL | | Right of Way (2003)
+Cosmic Gate | DE | m | Sign of the Times (2009); Wake Your Mind (2011); Earth Mover (2006)
+Gareth Emery | GB | | Northern Lights (2010); Drive (2014)
+Dash Berlin | NL | m | The New Daylight (2009); #musicislife (2012)
+Mauro Picotto | IT | | The Double Album (2000); Superclub (2005)
+Marco V | NL | | Con:Fusion (2002); 200V (2005)
+Aly & Fila | EG | m | Rising Sun (2010); Quiet Storm (2013)
+Judge Jules | GB | | Proven Worldwide (2006); Bring the Noise (2009)
 Sasha | GB | | Airdrawndagger (2002)
 Emma Hewitt | AU | f | Burn the Sky Down (2012)
 Paul Oakenfold | GB | | * solo
@@ -304,9 +330,11 @@ Infected Mushroom | IL | m | Classical Mushroom (2000); The Gathering (1999); B.
 Astral Projection | IL | m | Trust in Trance (1996); Dancing Galaxy (1997)
 Juno Reactor | GB | fx | Bible of Dreams (1997); Transmissions (1993)
 Shpongle | GB | m | Are You Shpongled? (1998); Tales of the Inexpressible (2001)
+Astrix | IL | | Artcore (2004); Eye to Eye (2002)
 Man With No Name | GB | | Moment of Truth (1996)
 X-Dream | DE | m | Radio (1998)
 Ace Ventura | IL | m | Re:Search (2015)
+Vini Vici | IL | m | Future Classics (2015)
 
 ## Gabber & hardcore | gabber-hardcore | 1992-2010 | Kicks saturés à 180 BPM : la techno extrême de Rotterdam.
 Paul Elstak | NL | | May the Forze Be With You (1995)
@@ -322,6 +350,8 @@ Scooter | DE | m | ...And the Beat Goes On! (1995); No Time to Chill (1998)
 Showtek | NL | m | Today Is Tomorrow (2007)
 Headhunterz | NL | | Studio Phantasm (2008)
 Darren Styles | GB | | Skydivin' (2008)
+Brennan Heart | NL | | Musical Impressions (2009); Evolution of Style (2014)
+Coone | BE | | My Dirty Workz (2008); The Challenge (2011)
 Charly Lownoise & Mental Theo | NL | m | Charlottenburg (1995)
 Dune | DE | fx | Dune (1995); Expedicion (1996) > Scooter
 
@@ -472,6 +502,7 @@ Fred again.. | GB | | Actual Life (April 14 – December 17 2020) (2021); Actual
 Moderat | DE | m | II (2013); III (2016)
 Romy | GB | f | Mid Air (2023)
 Overmono | GB | m | Good Lies (2023)
+Anyma | IT, US | | Genesys (2023); The End of Genesys (2025)
 Daniel Avery | GB | | Drone Logic (2013); Song for Alpha (2018)
 Nicolas Jaar | US, CL | | Space Is Only Noise (2011); Sirens (2016)
 M83 | FR | fx | * groupe
@@ -482,11 +513,48 @@ Avicii | SE | | True (2013); Stories (2015)
 Swedish House Mafia | SE | m | Until One (2010, compil); Paradise Again (2022)
 David Guetta | FR | | One Love (2009); Nothing but the Beat (2011)
 Calvin Harris | GB | | 18 Months (2012); Funk Wav Bounces Vol. 1 (2017)
+Alan Walker | NO | | Different World (2018); World of Walker (2021)
+Marshmello | US | | Joytime (2016); Joytime III (2019)
+The Chainsmokers | US | m | Memories...Do Not Open (2017); So Far So Good (2022); Collage (2016, EP)
 Skrillex | US | | Scary Monsters and Nice Sprites (2010, EP); Recess (2014); Quest for Fire (2023)
+DJ Snake | FR | | Encore (2016); Carte Blanche (2019)
+Steve Aoki | US | | Wonderland (2012); Neon Future I (2014); Neon Future III (2018)
+Afrojack | NL | | Forget the World (2014); Press Play (2018)
+Benny Benassi | IT | | Hypnotica (2003); Electroman (2011)
 Diplo | US | | Florida (2004)
 Martin Garrix | NL | | Sentio (2022)
 Zedd | DE | | Clarity (2012)
+Alesso | SE | | Forever (2015)
+Fedde Le Grand | NL | | Output (2009); Something Real (2016)
+Don Diablo | NL | | Future (2018)
+Oliver Heldens | NL | | Ultra Music Festival Miami 2018 (2018, live)
+Alok | BR | | The Future Is Ancestral (2024)
+NERVO | AU | f | Collateral (2015)
 Kid Sister | US | f | * solo
+
+## Big room house | big-room-house | 2010-2020 | La house des grandes scènes : longues montées, silence, puis un kick énorme et presque rien d'autre.
+Hardwell | NL | | United We Are (2015); Rebels Never Die (2022)
+@Martin Garrix
+Dimitri Vegas & Like Mike | BE | m | Bringing the World the Madness (2015, compil); Tomorrowland 2018 EP (2018, EP)
+Nicky Romero | NL | | Redefine (2020, EP); Perception EP (2022, EP)
+W&W | NL | m | Impact (2011)
+KSHMR | US | | The Lion Across the Field (2016, EP); Harmonica Andromeda (2021)
+R3HAB | NL | | Trouble (2017); The Wave (2018)
+Timmy Trumpet | AU | | Mad World (2020)
+DVBBS | CA | m | Blood of My Blood (2017)
+Blasterjaxx | NL | m | XX Files EP (2017, EP); Koala EP (2013, EP)
+@Showtek
+Quintino | NL | | Bright Nights (2019); Go Harder EP (2016, EP)
+Bassjackers | NL | m | The Biggest (2019)
+
+
+## Tropical house | tropical-house | 2013-2020 | La house en version plage : tempo ralenti, piano, flûtes et marimbas, mélodies d'été.
+Kygo | NO | | Cloud Nine (2016); Golden Hour (2020)
+Robin Schulz | DE | | Prayer (2014); Sugar (2015)
+Lost Frequencies | BE | | Less Is More (2016); Alive and Feeling Fine (2019)
+Felix Jaehn | DE | nb | I (2018); Breathe (2021)
+Klingande | FR | m | Jubel EP (2013, EP); The Album (2019)
+
 
 ## Deconstructed club | deconstructed-club | 2014-2022 | Club music fragmentée et expérimentale : textures métalliques, rythmes brisés.
 @Arca : Xen

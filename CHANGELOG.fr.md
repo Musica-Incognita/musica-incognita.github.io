@@ -18,6 +18,7 @@ chiffre compte les commits publiés depuis ce tag (voir les paramètres du site)
 - Titre, intertitres, listes et tableaux commencent maintenant à la même distance du bord, sur ordinateur comme sur téléphone.
 - Grands écrans, sur les deux sites : les listes d'albums et d'œuvres s'arrêtent à 1 100 pixels, pour que « Écouter » reste près du titre ; les informations générales prennent le reste.
 - Carte du monde sur écran tactile, sur les deux sites : un doigt fait défiler la page, deux doigts déplacent la carte et zooment, et son mode d'emploi parle de doigts, plus de molette.
+- 60 DJ et producteurs ajoutés à Électronique, presque tous repérés dans les 30 classements Top 100 de DJ Mag de 1997 à 2026 : Carl Cox, Steve Aoki, Afrojack, ATB, John Digweed, Kygo, DJ Snake… Deux nouveaux sous-genres : « Big room house » (Hardwell, Dimitri Vegas & Like Mike, W&W…) et « Tropical house » (Kygo, Robin Schulz, Lost Frequencies…).
 
 ## 4.2.0 (2026-12-29)
 

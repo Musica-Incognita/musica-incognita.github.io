@@ -6673,6 +6673,28 @@ null
 ]
 }
 ],
+"aly-fila": [
+{
+"mbid": "8281e4b8-ffbe-4e63-ba08-b77867609845",
+"name": "Aly Amr Fathalah",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "155de956-8325-4095-bae9-0757195064fe",
+"name": "Fadi Wassef Naguib",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "amadou-mariam": [
 {
 "mbid": "a8d94c18-ecee-4a7c-8969-7ea925683bff",
@@ -15609,6 +15631,28 @@ null
 ]
 }
 ],
+"bassjackers": [
+{
+"mbid": "96ec6c89-ed12-4471-8392-c7509c2b8a7e",
+"name": "Marlon Flohr",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "ddbfcbab-bb32-45dd-a744-034a158b49d8",
+"name": "Ralph van Hilst",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "bathiya-santhush": [
 {
 "mbid": "4f3ac791-f262-468f-a409-60f33bacd67a",
@@ -20827,6 +20871,28 @@ null
 [
 "1989",
 "1991"
+]
+]
+}
+],
+"blasterjaxx": [
+{
+"mbid": "ffd0514b-f45c-404e-aa4b-97bbec3fa453",
+"name": "Thom Jongkind",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "6bcfa2df-8028-4452-81df-4b06cd2cbd28",
+"name": "Idir Makhlaf",
+"spans": [
+[
+"",
+null
 ]
 ]
 }
@@ -34487,6 +34553,28 @@ null
 ]
 }
 ],
+"claptone": [
+{
+"mbid": "24287b7e-ca64-4576-8bc8-b21eb15118d4",
+"name": "Daniel Brems",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "1abb9893-f596-4fa2-926c-3912280be99f",
+"name": "Christoph Göttsch",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "classixx": [
 {
 "mbid": "f14a44b3-cdec-48a8-86ff-a5506f21e672",
@@ -36895,6 +36983,28 @@ null
 {
 "mbid": "c6ad637e-e0ec-415a-ae35-d826d7b89836",
 "name": "Thomas Rückert",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
+"cosmic-gate": [
+{
+"mbid": "a4073ba2-13dc-463c-80ab-a66981907dd8",
+"name": "Stefan Bossems",
+"spans": [
+[
+"",
+"2026"
+]
+]
+},
+{
+"mbid": "41eb2eb3-f20f-4175-9194-1b8b4b05dca3",
+"name": "Claus Terhoeven",
 "spans": [
 [
 "",
@@ -40396,6 +40506,48 @@ null
 ],
 [
 "1988",
+null
+]
+]
+}
+],
+"dash-berlin": [
+{
+"mbid": "c8035cfa-ff0a-476b-bf0f-bde470724a02",
+"name": "Jeffrey Sutorius",
+"spans": [
+[
+"2006",
+"2018"
+]
+]
+},
+{
+"mbid": "39dfcb40-d6cf-4bd1-88c2-d1f67a9589e8",
+"name": "Eelke Kalberg",
+"spans": [
+[
+"2006",
+null
+]
+]
+},
+{
+"mbid": "de6c70e8-445b-41d0-b59d-ff1d607e21cf",
+"name": "Sebastiaan Molijn",
+"spans": [
+[
+"2006",
+null
+]
+]
+},
+{
+"mbid": "7c82a072-7ee9-4cdb-853c-fa6d79bcb50e",
+"name": "Ryan Fieret",
+"spans": [
+[
+"2022",
 null
 ]
 ]
@@ -46413,6 +46565,28 @@ null
 ]
 }
 ],
+"dimitri-vegas-like-mike": [
+{
+"mbid": "cf75f095-dae4-4956-975a-b5e5f66dae10",
+"name": "Like Mike",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "087dbc4b-eebb-44d3-b22f-1328e44c0abd",
+"name": "Dimitri Vegas",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "dimmu-borgir": [
 {
 "mbid": "7b510ef0-a668-4fe1-842a-52809f763197",
@@ -50699,6 +50873,28 @@ null
 [
 "1998",
 "2022"
+]
+]
+}
+],
+"dvbbs": [
+{
+"mbid": "7d3524b2-ba6e-49e9-8435-4cdab820b5fe",
+"name": "Alexandre van den Hoef",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "b6a60aa8-15e8-4a90-9806-9b86000a3c50",
+"name": "Christopher van den Hoef",
+"spans": [
+[
+"",
+null
 ]
 ]
 }
@@ -87321,6 +87517,28 @@ null
 ]
 }
 ],
+"klingande": [
+{
+"mbid": "5d331037-5aae-473d-b793-ae9e62bf521a",
+"name": "Edgar Catry",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "02481a3d-245c-4fe5-8fbe-d36cfe9c07fc",
+"name": "Cédric Steinmyller",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "kmd": [
 {
 "mbid": "b2ffbece-64d7-4d37-ad90-d4e12da8edfd",
@@ -114334,6 +114552,28 @@ null
 "spans": [
 [
 "2008",
+null
+]
+]
+}
+],
+"nervo": [
+{
+"mbid": "a989bdd5-8544-42b0-b2dd-e7b08e756cff",
+"name": "Miriam Nervo",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "0da5cd67-5f28-428c-8e1d-6311485b63fd",
+"name": "Olivia Nervo",
+"spans": [
+[
+"",
 null
 ]
 ]
@@ -163749,6 +163989,28 @@ null
 ]
 }
 ],
+"the-chainsmokers": [
+{
+"mbid": "5668a767-49e6-489d-ac8e-2b59624f49f2",
+"name": "Alex Pall",
+"spans": [
+[
+"2012",
+null
+]
+]
+},
+{
+"mbid": "52a6be71-904a-42d4-a81b-ff62f8fe8da8",
+"name": "Andrew Taggart",
+"spans": [
+[
+"2012",
+null
+]
+]
+}
+],
 "the-chantays": [
 {
 "mbid": "349111ed-0989-4462-af89-fd95707f65d7",
@@ -193453,6 +193715,28 @@ null
 ]
 }
 ],
+"vini-vici": [
+{
+"mbid": "83934311-1bf5-4460-a8d6-b65e4c959101",
+"name": "Matan Kadosh",
+"spans": [
+[
+"",
+null
+]
+]
+},
+{
+"mbid": "16b4a3df-df6f-484c-a4c1-decd8326d513",
+"name": "Aviram Saharai",
+"spans": [
+[
+"",
+null
+]
+]
+}
+],
 "violadores-del-verso": [
 {
 "mbid": "3ef162aa-8497-4062-b6d1-a063f0cbf1ae",
@@ -194588,6 +194872,28 @@ null
 "spans": [
 [
 "2006",
+null
+]
+]
+}
+],
+"w-w": [
+{
+"mbid": "c2a8bada-20cd-4874-928d-252d7c77e068",
+"name": "Wardt van der Harst",
+"spans": [
+[
+"2012",
+null
+]
+]
+},
+{
+"mbid": "15c92672-5739-43e2-ad8d-806abacaca96",
+"name": "Willem van Hanegem",
+"spans": [
+[
+"",
 null
 ]
 ]

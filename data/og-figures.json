@@ -1,8 +1,8 @@
 {
 "site": {
-"subgenres": 563,
-"artists": 6011,
-"albums": 9279,
+"subgenres": 565,
+"artists": 6071,
+"albums": 9377,
 "countries": 190
 },
 "families": {
@@ -194,9 +194,11 @@
 "witch-house",
 "2010s-melodic-electronic",
 "edm-electro-house",
+"big-room-house",
+"tropical-house",
 "deconstructed-club"
 ],
-"artists": 399
+"artists": 459
 },
 "drum-bass": {
 "subs": [

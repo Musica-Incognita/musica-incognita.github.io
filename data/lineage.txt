@@ -212,6 +212,8 @@ vaporwave < hypnagogic-pop, plunderphonics-sound-collage
 witch-house < memphis-rap, coldwave-darkwave
 2010s-melodic-electronic < idm, post-dubstep-future-garage
 edm-electro-house < progressive-house-tech-house, french-touch
+big-room-house < edm-electro-house, trance
+tropical-house < deep-house, balearic-cosmic-disco
 deconstructed-club < grime, idm
 
 # Drum & bass
