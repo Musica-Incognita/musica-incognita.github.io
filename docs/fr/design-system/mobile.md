@@ -57,6 +57,7 @@ masqués par défaut et affichés dans ce bloc.
   plus longs d'abord, coupées par « … » après le dernier nom qui tient en entier (`listsClip()` ; ils sont tous sur la page « À propos ») ; pages sur une ligne :
   flèches « première » et « précédente » au bord gauche, « suivante » et « dernière » au bord droit, et entre elles les centaines, trois à la
   fois, qui défilent au doigt.
+- Carte du monde : un doigt fait défiler la page, deux doigts déplacent la carte et zooment ; un doigt qui glisse de côté affiche « Deux doigts pour déplacer la carte » (`.map-hint`).
 - Recherche filtrée : sous-titre (liste des filtres) coupé à `--cut-lines` (5) lignes, avec « … » ; les filtres sont dans le tiroir, un bouton « Effacer » à droite du titre les retire tous.
 - **Infobox** : ne flotte plus, pleine largeur, après le contenu.
 - **Tableaux en fiches** : chaque ligne devient une carte (bordure `--line`, rayon `--r-md`, fond `--box`, marge

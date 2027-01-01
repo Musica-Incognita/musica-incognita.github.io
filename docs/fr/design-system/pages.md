@@ -119,7 +119,7 @@ Aucune note ni explication du calcul sur cette page, par choix éditorial.
 Capture : [web-ranking.png](../../design-system/screenshots/web-ranking.png), [mobile-ranking.png](../../design-system/screenshots/mobile-ranking.png).
 
 ## Carte du monde `#/map` (`/map/`)
-1. Bandeau `.ph` : fil d'Ariane, « Carte du monde », mode d'emploi (clic, Ctrl + molette ou pincement, glisser, champ « Pays »).
+1. Bandeau `.ph` : fil d'Ariane, « Carte du monde », mode d'emploi (clic, Ctrl + molette ou pincement, glisser, champ « Pays » ; sur écran tactile : appui, deux doigts).
 2. Barre `.map-bar` : « Pays au hasard » (parmi les pays qui ont des artistes avec les autres filtres ; remplace les pays
    choisis) et zoom (`.map-z` : +, −, monde entier ; + double le zoom, jusqu'à × 16, soit quatre clics).
 3. Carte `.map-frame` sans fond ni contour (la mer est la page, bords estompés par un masque quand on zoome) : SVG

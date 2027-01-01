@@ -8,8 +8,10 @@
 let mapW = null, mapLang = '', mapLoading = false, mapPrev = null, mapClicked = false, mapCnt = {}, mapApply, mapZoomTo, mapRetip, mapObs;
 // font loaded afterwards (flags): the tooltip shown is measured again (a single listener, for the current map)
 document.fonts.addEventListener('loadingdone', () => { if (mapW?.isConnected) mapRetip(); });
-const mapV = { cx: null, cy: null, k: 1 }, MAP_ZOOM = 16;  // centre (units of the background; null: that of the world), zoom (1: the whole world) and maximum zoom (four clicks on +)
+const mapV = { cx: null, cy: null, k: 1 }, MAP_ZOOM = 16, MAP_SLIDE = 24;  // centre (units of the background; null: that of the world), zoom (1: the whole world) and maximum zoom (four clicks on +); pixels slid by one finger before the hint
 const mapReset = () => { Object.assign(mapV, { cx: null, cy: null, k: 1 }); mapPrev = [...st.country]; };  // countries already chosen: no framing either
+// instructions: clicks and wheel, or fingers on a screen without a mouse
+const mapHelp = () => T(matchMedia('(hover:none) and (pointer:coarse)').matches ? 'map.help_touch' : 'map.help');
 const mapLevel = n => MAP_STEPS.filter(x => n >= x).length;
 // country added to the filter or removed; without an artist (with the other filters): nothing to filter
 function mapPick(c, fromMap) {
@@ -95,8 +97,9 @@ function buildMap() {
     if (f) zoomAt(w / 2, h / 2, f); else { mapReset(); mapApply(); } });
   // wheel: the page scrolls; Ctrl or Cmd + wheel (and the pinch on a touchpad, which arrives that way) zooms
   const hint = el.querySelector('.map-hint'); let hintT;
+  const showHint = k => { hint.textContent = T(k); hint.classList.add('show'); clearTimeout(hintT); hintT = setTimeout(() => hint.classList.remove('show'), 1200); };
   svg.addEventListener('wheel', e => {
-    if (!e.ctrlKey && !e.metaKey) { hint.classList.add('show'); clearTimeout(hintT); hintT = setTimeout(() => hint.classList.remove('show'), 1200); return; }
+    if (!e.ctrlKey && !e.metaKey) { showHint('map.wheel_hint'); return; }
     e.preventDefault(); hover(null); hint.classList.remove('show'); const r = svg.getBoundingClientRect();
     zoomAt(e.clientX - r.left, e.clientY - r.top, Math.exp(-e.deltaY * (e.deltaMode ? .05 : .0015))); }, { passive: false });
   // hover: country highlighted (outline, in the foreground) and tooltip near the pointer (name, number of artists, selection)
@@ -127,20 +130,26 @@ function buildMap() {
     const x = mx + gap + tw > w ? mx - gap - tw : mx + gap, y = my - gap - th < 0 ? my + gap : my - gap - th;
     tip.setAttribute('transform', `translate(${mapV.cx + (x - w / 2) * u} ${mapV.cy + (y - h / 2) * u}) scale(${u})`);
   };
-  // drag: move; two fingers: zoom; click without moving: choose the country
-  const pts = new Map(); let moved = 0, downOn = null, pinch = 0;
+  // mouse: drag to move; fingers: one scrolls the page (touch-action of .map), two move and zoom the map, and the finger that slides sideways
+  // is told so; click or touch without moving: choose the country
+  const pts = new Map(); let moved = 0, downOn = null, pinch = 0, mid = null;
+  const pair = () => { const [a, b] = [...pts.values()]; return [Math.hypot(a[0] - b[0], a[1] - b[1]), [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2]]; };  // gap and middle of the two fingers
+  svg.addEventListener('touchmove', e => { if (e.touches.length > 1 && e.cancelable) e.preventDefault(); }, { passive: false });  // otherwise two fingers would scroll the page as well
   // preventDefault: no focus on click (reserved for the keyboard), no text selection
-  svg.addEventListener('pointerdown', e => { e.preventDefault(); svg.setPointerCapture(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]); pinch = 0;
+  svg.addEventListener('pointerdown', e => { e.preventDefault(); svg.setPointerCapture(e.pointerId); pts.set(e.pointerId, [e.clientX, e.clientY]);
+    [pinch, mid] = pts.size > 1 ? pair() : [0, null];  // measured from the start: otherwise the first move makes the map jump
     // left click only (a right or middle click does not choose the country)
     if (pts.size === 1) { moved = 0; downOn = e.button === 0 ? e.target.closest('[data-c]')?.dataset.c || null : null; } else downOn = null; });
   svg.addEventListener('pointermove', e => { const p = pts.get(e.pointerId);
     if (!p) { if (e.pointerType === 'mouse') { byFocus = false; hover(e.target.closest('[data-c]'), e); } return; }
     const dx = e.clientX - p[0], dy = e.clientY - p[1]; pts.set(e.pointerId, [e.clientX, e.clientY]);
-    if (pts.size === 1) { moved += Math.abs(dx) + Math.abs(dy); if (moved > 4) { svg.classList.add('drag'); hover(null); }
+    if (pts.size === 1) { moved += Math.abs(dx) + Math.abs(dy);
+      if (e.pointerType !== 'mouse') { if (moved > MAP_SLIDE && moved < Infinity) showHint('map.touch_hint'); return; }
+      if (moved > 4) { svg.classList.add('drag'); hover(null); }
       const u = unit(); mapV.cx -= dx * u; mapV.cy -= dy * u; mapApply(); return; }
-    const [a, b] = [...pts.values()], d = Math.hypot(a[0] - b[0], a[1] - b[1]), r = svg.getBoundingClientRect();
-    if (pinch) zoomAt((a[0] + b[0]) / 2 - r.left, (a[1] + b[1]) / 2 - r.top, d / pinch);
-    pinch = d; moved = Infinity; });
+    const [d, m] = pair(), r = svg.getBoundingClientRect();
+    if (pinch) { const u = unit(); mapV.cx -= (m[0] - mid[0]) * u; mapV.cy -= (m[1] - mid[1]) * u; zoomAt(m[0] - r.left, m[1] - r.top, d / pinch); }
+    hint.classList.remove('show'); pinch = d; mid = m; moved = Infinity; });
   const up = e => { if (!pts.delete(e.pointerId)) return; pinch = 0;
     if (!pts.size) { svg.classList.remove('drag'); if (e.type === 'pointerup' && moved <= 4 && downOn) mapPick(downOn, true); } };
   svg.addEventListener('pointerup', up); svg.addEventListener('pointercancel', up);

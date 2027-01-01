@@ -799,7 +799,7 @@ main:not([data-fam]) .gr-leg .card-h{background:var(--solid);color:var(--on-soli
 /* width imposed: without it, the maximum height would shrink the width too (proportions kept) and the map
    would move to the left. Neither background nor outline: the sea is the page; the edges fade (mask) when zooming */
 .map-frame{position:relative;width:100%;aspect-ratio:var(--map-ratio);max-height:var(--map-h);overflow:hidden}
-.map{display:block;width:100%;height:100%;cursor:grab;touch-action:none;user-select:none;
+.map{display:block;width:100%;height:100%;cursor:grab;touch-action:pan-y;user-select:none;
   mask-image:linear-gradient(to right,transparent,var(--shade) var(--map-fade),var(--shade) calc(100% - var(--map-fade)),transparent),
     linear-gradient(to bottom,transparent,var(--shade) var(--map-fade),var(--shade) calc(100% - var(--map-fade)),transparent);mask-composite:intersect}
 .map.drag{cursor:grabbing}

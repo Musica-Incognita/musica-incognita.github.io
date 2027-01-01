@@ -267,7 +267,7 @@ function mapPage() {
   const cnt = mapCounts(), top = Object.keys(cnt).sort((x, y) => cnt[y] - cnt[x]).slice(0, 60);
   const list = c => DB.artists.filter(a => a.countries.includes(c) && pass(a));
   return `<div class="crumb"><a href="#/">${T('common.home')}</a> › ${T('common.map')}</div>
-  <h2>${T('common.world_map')}</h2><div class="sub-t">${T('map.help')}</div>
+  <h2>${T('common.world_map')}</h2><div class="sub-t">${mapHelp()}</div>
   <div id="mapbox"><p class="empty">${T('map.loading')}</p></div>
   ${st.country.length ? st.country.map(c => { const l = list(c);
     return `<h3>${countryF(c)} <small>· ${nArt(l.length)}</small></h3>${l.length

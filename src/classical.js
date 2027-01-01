@@ -281,7 +281,7 @@ const inCountry = skip => { const ok = new Set(DB.works.filter(w => pass(w, skip
 const mapCounts = () => { const n = {}; inCountry('country').forEach(c => c.countries.forEach(x => { n[x] = (n[x] || 0) + 1; })); return n; };
 function mapPage() {
   const cnt = mapCounts(), top = Object.keys(cnt).sort((a, b) => cnt[b] - cnt[a]), l = inCountry();
-  return { title: T('common.world_map'), roll: true, html: head({ crumb: [T('common.map')], title: T('common.world_map'), sub: T('map.help') }) + `<div id="mapbox"><p class="empty">${T('map.loading')}</p></div>
+  return { title: T('common.world_map'), roll: true, html: head({ crumb: [T('common.map')], title: T('common.world_map'), sub: mapHelp() }) + `<div id="mapbox"><p class="empty">${T('map.loading')}</p></div>
     ${st.country.length ? st.country.map(c => { const x = l.filter(y => y.countries.includes(c));
       return `<h3>${countryF(c)} <small>· ${nArt(x.length)}</small></h3>${x.length ? composerPills('map' + c, x) : `<p class="empty">${T('map.none')}</p>`}`; }).join('')
     : `<h3>${T('map.top_countries')}</h3>${pillRows('top', '', top.map(c => `<li><a href="#" data-pick="${c}">${countryF(c)}</a> <small>${cnt[c]}</small></li>`), 2)}`}` };

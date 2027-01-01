@@ -17,6 +17,7 @@ chiffre compte les commits publiés depuis ce tag (voir les paramètres du site)
 - Sur téléphone, sur les deux sites : les albums et les œuvres viennent juste après le titre, avec l'essentiel en une ligne (pays, dates, style), et toutes les informations ensuite ; téléphone couché, l'en-tête tient sur une seule ligne ; un bouton « Effacer » retire les filtres depuis les résultats.
 - Titre, intertitres, listes et tableaux commencent maintenant à la même distance du bord, sur ordinateur comme sur téléphone.
 - Grands écrans, sur les deux sites : les listes d'albums et d'œuvres s'arrêtent à 1 100 pixels, pour que « Écouter » reste près du titre ; les informations générales prennent le reste.
+- Carte du monde sur écran tactile, sur les deux sites : un doigt fait défiler la page, deux doigts déplacent la carte et zooment, et son mode d'emploi parle de doigts, plus de molette.
 
 ## 4.2.0 (2026-12-29)
 

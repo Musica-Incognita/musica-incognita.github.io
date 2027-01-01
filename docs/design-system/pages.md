@@ -119,7 +119,7 @@ No score and no explanation of the calculation on this page, by editorial choice
 Screenshot: [web-ranking.png](screenshots/web-ranking.png), [mobile-ranking.png](screenshots/mobile-ranking.png).
 
 ## World map `#/map` (`/map/`)
-1. `.ph` band: breadcrumb, “World map”, instructions (click, Ctrl + scroll or pinch, drag, “Country” field).
+1. `.ph` band: breadcrumb, “World map”, instructions (click, Ctrl + scroll or pinch, drag, “Country” field; on a touch screen: tap, two fingers).
 2. `.map-bar` bar: “Random country” (among the countries that have artists with the other filters; replaces the countries
    chosen) and zoom (`.map-z`: +, −, whole world; + doubles the zoom, up to × 16, i.e. four clicks).
 3. `.map-frame` map with no background or outline (the sea is the page, edges faded by a mask when zoomed in): SVG

@@ -17,6 +17,7 @@ number counts the commits published since that tag (see the site's settings).
 - On a phone, on both sites: the albums and the works come right after the title, with the main facts on one line (country, dates, style), and the whole information after them; held sideways, the header takes a single row; a “Clear” button removes the filters from the results.
 - Title, headings, lists and tables now start at the same distance from the edge, on a computer and on a phone.
 - Large screens, on both sites: the lists of albums and works stop at 1,100 pixels, so that “Listen” stays close to the title; the general information takes the rest.
+- World map on a touch screen, on both sites: one finger scrolls the page, two fingers move and zoom the map, and its instructions speak of fingers, no longer of the mouse wheel.
 
 ## 4.2.0 (2026-12-29)
 

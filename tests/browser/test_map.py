@@ -167,5 +167,74 @@ class WorldMap(PageTest):
         expect(p.locator(".map .tip")).to_contain_text("dans le filtre")
 
 
+class TouchMap(PageTest):
+    """Map under the fingers (real touch events, through the protocol of Chromium)."""
+    viewport = {"width": 400, "height": 850}
+
+    def setUp(self):
+        super().setUp()
+        self.ctx.close()
+        self.ctx = self.browser.new_context(viewport=self.viewport, locale=self.locale, has_touch=True, is_mobile=True)
+        self.page = self.ctx.new_page()
+        self.page.on("pageerror", lambda e: self.errors.append(str(e)))
+        self.addCleanup(self.ctx.close)
+        self.cdp = self.ctx.new_cdp_session(self.page)
+
+    def slide(self, *fingers, steps=8):
+        """Fingers that slide together, each from a point to another."""
+        send = lambda kind, pts: self.cdp.send("Input.dispatchTouchEvent", {"type": kind, "touchPoints": [{"x": x, "y": y, "id": i} for i, (x, y) in enumerate(pts)]})
+        send("touchStart", [a for a, _ in fingers])
+        for k in range(1, steps + 1):
+            send("touchMove", [(a[0] + (b[0] - a[0]) * k / steps, a[1] + (b[1] - a[1]) * k / steps) for a, b in fingers])
+            self.page.wait_for_timeout(16)
+        send("touchEnd", [])
+        self.page.wait_for_timeout(200)
+
+    def view(self):
+        return [float(x) for x in self.page.get_attribute(".map", "viewBox").split()]
+
+    def test_one_finger_scrolls_two_move_the_map(self):
+        p = self.page
+        for site in ("", "/classical"):
+            with self.subTest(site=site):
+                self.open(site + "/map/?lang=fr")
+                p.wait_for_selector('.map path[data-c="FR"]')
+                expect(p.locator(".sub-t")).to_contain_text("deux doigts")
+                expect(p.locator(".sub-t")).not_to_contain_text("molette")
+                box = p.locator(".map").bounding_box()
+                x, y = box["x"] + box["width"] / 2, box["y"] + box["height"] / 2
+                before = self.view()
+                # one finger up: the page scrolls, the map does not move, no country is chosen
+                self.slide(((x, y), (x, y - 120)))
+                self.assertGreater(self.js("scrollY"), 60)
+                self.assertEqual(self.view(), before)
+                self.js("scrollTo(0, 0)")
+                p.wait_for_timeout(100)
+                # one finger sideways: nothing moves, the hint is shown
+                self.slide(((x - 60, y), (x + 60, y)))
+                expect(p.locator(".map-hint")).to_have_class(re.compile(r"\bshow\b"))
+                expect(p.locator(".map-hint")).to_have_text("Deux doigts pour déplacer la carte")
+                self.assertEqual(self.view(), before)
+                # two fingers apart: zoom; then together to the right: the map follows; the page does not scroll
+                self.slide(((x - 20, y), (x - 80, y)), ((x + 20, y), (x + 80, y)))
+                zoomed = self.view()
+                self.assertLess(zoomed[2], before[2] / 2)
+                self.slide(((x - 40, y), (x + 20, y + 30)), ((x + 40, y), (x + 100, y + 30)))
+                moved = self.view()
+                self.assertAlmostEqual(moved[2], zoomed[2], delta=zoomed[2] / 50)
+                self.assertAlmostEqual(moved[0], zoomed[0] - 60 * zoomed[2] / box["width"], delta=zoomed[2] / 30)
+                self.assertLess(moved[1], zoomed[1])
+                self.assertEqual(self.js("scrollY"), 0)
+                expect(p).to_have_url(re.compile(r"/map/\?lang=fr$"))
+
+    def test_touch_chooses_a_country(self):
+        p = self.page
+        self.open("/map/?lang=fr")
+        p.wait_for_selector('.map path[data-c="BR"]')
+        b = p.locator('.map path[data-c="BR"]').bounding_box()
+        p.touchscreen.tap(b["x"] + b["width"] / 2, b["y"] + b["height"] / 2)
+        expect(p).to_have_url(re.compile(r"country=BR$"))
+
+
 if __name__ == "__main__":
     unittest.main()
