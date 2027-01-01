@@ -233,8 +233,32 @@ class Filters(PageTest):
         for url, family, sub in (("/subgenre/jungle/", "drum-bass", "jungle"), ("/family/rock/", "rock", None), ("/ranking/", None, None)):
             with self.subTest(url=url):
                 self.open(url + "?lang=fr")
+                p.click("#foldSubgenre > summary")
+                expect(p.locator("#tree > details")).to_have_count(self.js("DB.families.length"))
                 self.assertEqual(self.js("[...document.querySelectorAll('#tree details[open]')].map(d => d.dataset.f)"), [family] if family else [])
                 self.assertEqual(self.js("[...document.querySelectorAll('#tree label.cur input')].map(i => i.dataset.sub)"), [sub] if sub else [])
+
+    def test_lists_built_when_opened(self):
+        # the lists of the closed filters were more than half of the elements of the home page
+        p = self.page
+        for address, fold, field, key in (("/", "#foldSubgenre", "#fDecade", "#msDecade"), ("/classical/", "#foldRepertoire", "#fEra", "#msEra")):
+            with self.subTest(address):
+                self.open(address)
+                self.assertEqual(p.locator("#tree *, .ms .dd *").count(), 0)
+                p.click(field)
+                expect(p.locator(f"{key} .dd label").first).to_be_visible()
+                p.locator(f"{key} .dd label").nth(1).click()
+                expect(p.locator(f"{key} .dd input:checked")).to_have_count(1)
+                p.keyboard.press("Escape")  # the open list covers the section
+                p.click(f"{fold} > summary")
+                box = p.locator("#tree input[data-fam]").first
+                box.click()
+                expect(box).to_be_checked()
+                # closed, then another page: up to date when it opens again
+                p.click(f"{fold} > summary")
+                p.click("#reset")
+                p.click(f"{fold} > summary")
+                expect(box).not_to_be_checked()
 
     def test_ranking_link_goes_to_the_start(self):
         # regression: the link in the header reopened the last page viewed; Back does give it back

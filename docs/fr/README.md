@@ -35,13 +35,14 @@ _site/classical/                 site de musique classique (données et pages : 
 _site/…                          copie de src/static/ : polices, logo, icônes, manifeste, images d'aperçu, favicon
 ```
 
+`app.css` et `app.js` sont publiés sans les commentaires des sources (`scripts/minify.py` : rien n'est renommé ni réécrit).
 `app.css`, `app.js` et `db.js` sont appelés avec `?v=<empreinte>` : après une mise à jour, les visiteurs ne
 retéléchargent que ce qui a changé. Les autres fichiers (polices, logo, icônes, images d'aperçu) changent rarement et
 n'ont pas d'empreinte. En local : `./serve.sh` (Linux, macOS) ou `serve.bat` (Windows), qui appellent `make.py serve --open` : le site est
 servi comme GitHub Pages et le navigateur s'ouvre (le site ne s'ouvre pas en `file://`).
 
-À chaque push sur `main`, GitHub Actions (`.github/workflows/pages.yml`) lance `build.py`, `check.py --static` et les
-tests d'interface (`check.py --interface` : `tests/browser/`, Playwright et son Chromium sans affichage, plusieurs à la fois) avec Python 3.12, puis publie
+À chaque push sur `main` ou sur une branche de version (`v*`), et pour chaque pull request, GitHub Actions (`.github/workflows/pages.yml`) lance `build.py`, `check.py --static` et les
+tests d'interface (`check.py --interface` : `tests/browser/`, Playwright et son Chromium sans affichage, plusieurs à la fois) avec Python 3.12, puis, pour `main` seulement, publie
 `_site/` sur GitHub Pages ; un contrôle ou un test en échec bloque la publication. Le job de construction n'a que des droits de lecture ; seul celui
 de publication peut déployer. Les actions sont épinglées par empreinte de commit.
 

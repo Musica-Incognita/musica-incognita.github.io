@@ -196,8 +196,12 @@ function setFilters(change) {
 // number of results of the filters, said by screen readers: the page changes without anything receiving the focus. matchTxt: “12 artists”
 const announce = () => { $('#live').textContent = T(anyFilter() ? 'filters.status' : 'filters.status_none', { v: matchTxt() }); };
 // tree of the subgenres (or repertoires) by family: a ticked family = all of its own; that of the current page is in bold, its family expanded
-const SUB = isClassical ? 'repertoire' : 'subgenre';
+const SUB = isClassical ? 'repertoire' : 'subgenre', treeFold = $(isClassical ? '#foldRepertoire' : '#foldSubgenre');
+// built only when its section is open (half of the elements of the home page): otherwise when it opens
+let treeOld = true;
+treeFold.addEventListener('toggle', () => { if (treeFold.open && treeOld) { tree(); fixLinks($('#tree')); } });
 function tree() {
+  treeOld = !treeFold.open; if (treeOld) return;
   const [, word, id] = route().match(/^#\/(\w+)\/(.+)/) || [];
   const cur = word === SUB ? id : isClassical && word === 'work' ? W[id]?.sub : undefined;
   const curFam = cur ? S[cur]?.family : word === 'family' ? id : undefined;
@@ -215,12 +219,13 @@ function tree() {
 $('#tree').addEventListener('change', e => { const i = e.target, l = i.dataset.sub ? [i.dataset.sub] : F[i.dataset.fam].subs;
   setFilters(() => { st[SUB] = st[SUB].filter(x => !l.includes(x)).concat(i.checked ? l : []); }); });
 // drop-down list with a search and tick boxes; label: text of a choice (searched, tooltip), pre: HTML placed before it (flag),
-// html: HTML of the choice in the list, chip: in its pill
+// html: HTML of the choice in the list, chip: in its pill. The list is built only when it is open (box.list: with the values of the last call)
 function multi(sel, key, values, counts, { label, pre = () => '', html = v => `${pre(v) ? pre(v) + '\u00a0' : ''}${esc(label(v))}`, chip = html }) {
   const box = $(sel), inp = $('input', box), dd = $('.dd', box), chips = $('.sel', box);
-  const q = norm(inp.value.trim());
-  const shown = values.filter(v => !q || norm(label(v)).split(/[\s'’-]+/).some(w => w.startsWith(q)) || norm(label(v)).startsWith(q));
-  dd.innerHTML = shown.map(v => `<label><input type="checkbox" data-v="${esc(v)}" ${st[key].includes(v) ? 'checked' : ''}> ${html(v)}<span>${counts[v] || 0}</span></label>`).join('') || `<div class="none">${T('common.no_results')}</div>`;
+  box.list = () => { const q = norm(inp.value.trim());
+    const shown = values.filter(v => !q || norm(label(v)).split(/[\s'’-]+/).some(w => w.startsWith(q)) || norm(label(v)).startsWith(q));
+    dd.innerHTML = shown.map(v => `<label><input type="checkbox" data-v="${esc(v)}" ${st[key].includes(v) ? 'checked' : ''}> ${html(v)}<span>${counts[v] || 0}</span></label>`).join('') || `<div class="none">${T('common.no_results')}</div>`; };
+  if (box.classList.contains('open')) box.list(); else dd.replaceChildren();
   chips.innerHTML = st[key].map(v => `<span title="${esc(label(v))}"><span>${chip(v)}</span><button type="button" data-v="${esc(v)}" title="${T('filters.remove')}" aria-label="${esc(T('filters.remove_value', { v: label(v) }))}">×</button></span>`).join('');
   if (box.dataset.init) return;
   box.dataset.init = 1;
@@ -228,7 +233,7 @@ function multi(sel, key, values, counts, { label, pre = () => '', html = v => `$
   const toggle = v => { const kb = dd.contains(document.activeElement), chip = chips.contains(document.activeElement);
     setFilters(() => { st[key] = st[key].includes(v) ? st[key].filter(x => x !== v) : st[key].concat(v); });
     if (kb) ($(`input[data-v="${CSS.escape(v)}"]`, dd) || inp).focus(); else if (chip) $('button', chips)?.focus(); };
-  const show = b => { box.classList.toggle('open', b); inp.setAttribute('aria-expanded', b); };
+  const show = b => { if (b && !box.classList.contains('open')) box.list(); box.classList.toggle('open', b); inp.setAttribute('aria-expanded', b); };
   inp.addEventListener('focus', () => show(true));
   inp.addEventListener('click', () => show(true));
   inp.addEventListener('input', () => { show(true); fillSelects(); });

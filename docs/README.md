@@ -35,13 +35,14 @@ _site/classical/                 classical music site (data and pages: scripts/c
 _site/…                          copy of src/static/: fonts, logo, icons, manifest, preview images, favicon
 ```
 
+`app.css` and `app.js` are published without the comments of the sources (`scripts/minify.py`: nothing is renamed or rewritten).
 `app.css`, `app.js` and `db.js` are requested with `?v=<hash>`: after an update, visitors download again only what has
 changed. The other files (fonts, logo, icons, preview images) rarely change and have no hash. Locally: `./serve.sh`
 (Linux, macOS) or `serve.bat` (Windows), which call `make.py serve --open`: the site is served like GitHub Pages and the
 browser opens (the site cannot be opened with `file://`).
 
-On every push to `main`, GitHub Actions (`.github/workflows/pages.yml`) runs `build.py`, `check.py --static` and the
-interface tests (`check.py --interface`: `tests/browser/`, Playwright and its headless Chromium, several at a time) with Python 3.12, then publishes
+On every push to `main` or to a version branch (`v*`), and for every pull request, GitHub Actions (`.github/workflows/pages.yml`) runs `build.py`, `check.py --static` and the
+interface tests (`check.py --interface`: `tests/browser/`, Playwright and its headless Chromium, several at a time) with Python 3.12, then, for `main` only, publishes
 `_site/` to GitHub Pages; a failed check or test blocks publication. The build job has read-only rights; only the
 publishing job can deploy. Actions are pinned by commit hash.
 

@@ -17,7 +17,7 @@ French: `docs/X.md` and `docs/fr/X.md` (same tree), `README.md` and `README.fr.m
   `src/static/` (fonts, logo, icons, manifest, preview image, favicon: same tree as the site), `index.html`
   (light page: `/*__CSS__*/` becomes `/assets/app.css?v=<hash>`, `/*__BOOT__*/` the start-up configuration
   (languages, database and code, each with `?v=<hash>`), `/*__LANGJS__*/` the language selection script `src/lang.js`),
-  `assets/app.css`, `assets/app.js` (`app.js` then `main.js`, `common.script()`), `assets/db.js` (`window.MI_DB = {…}`), `assets/i18n/<code>.js` (one
+  `assets/app.css`, `assets/app.js` (`app.js` then `main.js`, `common.script()`), both without comments (`scripts/minify.py`), `assets/db.js` (`window.MI_DB = {…}`), `assets/i18n/<code>.js` (one
   language each), `404.html` (`write_site()` in `common.py`, same
   template; `notFound()` in `app.js`, class `p404`: full header, without the filter column) and the catalogue `docs/design-system/catalogue.html` (`scripts/catalogue.py`).
   `src/index.html` is the template of every page: `pages()` in `build.py` writes one page per address
@@ -203,7 +203,7 @@ where the artists come from, supporting files, procedures). Rules not to forget:
 - Only place of publication: GitHub Pages (no more claude.ai artifacts, the user's choice). Repository `Musica-Incognita/musica-incognita.github.io` (remote `origin`, dedicated SSH key through the host
   `github-musicaincognita` in `~/.ssh/config`), published at https://musica-incognita.github.io/ by
   GitHub Actions (`.github/workflows/pages.yml`: `build.py`, `check.py --static`, `check.py --interface`, publication of `_site/`) on every
-  push to `main`. The built site is not versioned: commit the sources, then `git push`. Commits signed Musica-Incognita (GitHub noreply address).
+  push to `main` (same checks, without publication, on version branches and pull requests). The built site is not versioned: commit the sources, then `git push`. Commits signed Musica-Incognita (GitHub noreply address).
 
 ### Releasing
 

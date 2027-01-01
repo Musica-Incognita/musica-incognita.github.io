@@ -13,6 +13,8 @@ import re
 import shutil
 from pathlib import Path
 
+import minify
+
 ROOT = Path(__file__).resolve().parent.parent
 SITE = ROOT / "_site"  # built sites, outside git: the main one, and the classical one in _site/classical/
 SITE_URL = "https://musica-incognita.github.io"
@@ -20,6 +22,7 @@ SITE_URL = "https://musica-incognita.github.io"
 # are in data/i18n/<code>.json, except for the language of the seeds.
 DEFAULT_LANG = "en"  # default language: link previews, texts written in the pages, keys missing elsewhere
 DATA_LANG = "fr"     # language of the seeds (data): no data/i18n/fr.json
+CREDIT = "/*! Musica Incognita, MIT licence. Readable sources: https://github.com/Musica-Incognita/musica-incognita.github.io/tree/main/src */\n"
 SRC = ROOT / "src"
 
 
@@ -87,8 +90,8 @@ def template(is_classical, ui, lang, locales, css, boot):
     og = lambda c: locales[c].replace("-", "_")
     og_locales = "\n".join([f'<meta property="og:locale" content="{og(lang)}">']
                            + [f'<meta property="og:locale:alternate" content="{og(c)}">' for c in locales if c != lang])
-    for mark, val in (("/*__CSS__*/", css), ("/*__BOOT__*/", json.dumps(boot, ensure_ascii=False)),
-                      ("/*__LANGJS__*/", (SRC / "lang.js").read_text(encoding="utf-8").strip()), ("__OGLOCALES__", og_locales), ("__LANG__", lang)):
+    for mark, val in (("/*__CSS__*/", css), ("/*__DB__*/", boot["db"]), ("/*__APP__*/", boot["app"]), ("/*__BOOT__*/", json.dumps(boot, ensure_ascii=False)),
+                      ("/*__LANGJS__*/", minify.js((SRC / "lang.js").read_text(encoding="utf-8")).strip()), ("__OGLOCALES__", og_locales), ("__LANG__", lang)):
         assert tpl.count(mark) == 1, mark
         tpl = tpl.replace(mark, val)
     return tpl.replace("__BASE__", "/classical" if is_classical else "")
@@ -114,7 +117,7 @@ def write_site(is_classical, db, packs, pages, version):
     """One of the two sites, in _site/ or _site/classical/; returns {assets file: hash}.
     - src/static/ copied as is (fonts, logo, icons, manifest, preview images), with src/static/classical/: the main site
       is therefore written first;
-    - assets/app.css, assets/app.js (taken from src/) and assets/db.js (db, window.MI_DB), called with ?v=<hash> so that the
+    - assets/app.css, assets/app.js (taken from src/, without their comments: scripts/minify.py) and assets/db.js (db, window.MI_DB), called with ?v=<hash> so that the
       browser and GitHub Pages serve the new version straight away;
     - one language = assets/i18n/<code>.js: texts of the interface (missing keys taken from the default language) and packs[code]
       (names of the data);
@@ -126,7 +129,7 @@ def write_site(is_classical, db, packs, pages, version):
     if not is_classical:
         shutil.copytree(SRC / "static", dest)
     dump = lambda x: json.dumps(x, ensure_ascii=False, separators=(",", ":"))
-    files = {"app.css": style(is_classical), "app.js": script(is_classical), "db.js": f"window.MI_DB = {dump(db)};\n"}
+    files = {"app.css": CREDIT + minify.css(style(is_classical)), "app.js": CREDIT + minify.js(script(is_classical)), "db.js": f"window.MI_DB = {dump(db)};\n"}
     langs, ui = ui_languages(is_classical), {}
     for code, d in langs.items():
         ui[code] = {k: v for k, v in {**langs[DEFAULT_LANG], **d}.items() if k != "_lang"}

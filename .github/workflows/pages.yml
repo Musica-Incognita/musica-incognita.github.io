@@ -1,11 +1,13 @@
 # Builds the site (scripts/build.py -> _site/), checks it (static checks, unit tests, Playwright interface
 # tests) and publishes it on GitHub Pages at each push to main. A check or a test that fails blocks the publication.
+# Version branches (v4.3…) and pull requests: same checks, without publication.
 # Setting needed once: Settings → Pages → Build and deployment → Source: “GitHub Actions”.
 name: GitHub Pages publication
 
 on:
   push:
-    branches: [main]
+    branches: [main, "v*"]
+  pull_request:
   workflow_dispatch:
 
 # read-only by default; only the publication job gets the deployment rights
@@ -13,8 +15,9 @@ permissions:
   contents: read
 
 concurrency:
-  group: pages
-  cancel-in-progress: false
+  # publications one after the other; on a branch, a new push replaces the check in progress
+  group: ${{ github.ref == 'refs/heads/main' && 'pages' || github.ref }}
+  cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
 
 jobs:
   build:
@@ -40,11 +43,13 @@ jobs:
       - name: Interface tests of both sites (navigation, filters, search, mobile)
         run: python3 scripts/check.py --interface  # several at a time, whole report of what fails
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9  # v5.0.0
+        if: github.ref == 'refs/heads/main'
         with:
           path: _site
 
   deploy:
     needs: build
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     permissions:
