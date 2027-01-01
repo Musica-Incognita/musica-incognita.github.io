@@ -940,6 +940,35 @@
 },
 "year": null
 },
+"cookiee-kawaii": {
+"cc": [
+"US"
+],
+"human": true,
+"q": "Q108839759",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Cookiee Kawaii"
+},
+"year": 1993
+},
+"cosmic-baby": {
+"cc": [
+"DE"
+],
+"human": true,
+"q": "Q88943",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Harald Blüchel",
+"fr": "Cosmic Baby"
+},
+"year": 1963
+},
 "crosses": {
 "cc": [
 "US"
@@ -1140,6 +1169,20 @@
 "fr": "DJ Nigga Fox"
 },
 "year": 1990
+},
+"dj-travella": {
+"cc": [
+"TZ"
+],
+"human": true,
+"q": "Q137426451",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"de": "DJ Travella"
+},
+"year": null
 },
 "django-reinhardt": {
 "cc": [
@@ -2767,6 +2810,21 @@
 },
 "year": 1900
 },
+"l-s-g": {
+"cc": [
+"DE"
+],
+"human": true,
+"q": "Q69903",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Oliver Lieb",
+"fr": "Oliver Lieb"
+},
+"year": 1969
+},
 "la-india": {
 "cc": [
 "US"
@@ -3202,6 +3260,20 @@
 "fr": "Michel Camilo"
 },
 "year": 1954
+},
+"microglobe": {
+"cc": [
+"DE"
+],
+"human": true,
+"q": "Q96982",
+"sex": [
+"Q6581097"
+],
+"wiki": {
+"en": "Mijk van Dijk"
+},
+"year": 1963
 },
 "mikhey-i-dzhumandzhi": {
 "cc": [
@@ -4889,6 +4961,20 @@
 "fr": "Vigen (chanteur)"
 },
 "year": 1929
+},
+"viviane-batidao": {
+"cc": [
+"BR"
+],
+"human": true,
+"q": "Q16941093",
+"sex": [
+"Q6581072"
+],
+"wiki": {
+"en": "Viviane Batidão"
+},
+"year": 1984
 },
 "waldemar-bastos": {
 "cc": [

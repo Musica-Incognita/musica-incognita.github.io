@@ -260,7 +260,9 @@ canterbury-scene italian-progressive-rock zeuhl-french-prog krautrock experiment
 coldwave-darkwave blackgaze-post-black-metal sludge-metal post-metal grindcore death-metal black-metal
 midwest-emo math-rock slowcore-sadcore lo-fi-indie-rock electronic-pioneers berlin-school-cosmic-music
 japanese-techno-pop industrial-music ebm-electro-industrial synthwave vaporwave chillwave italo-disco
-microhouse minimal-techno electro-detroit-miami dub-techno goa-trance psytrance gabber-hardcore breakbeat-hardcore-uk-rave
+microhouse minimal-techno ghetto-house-ghettotech new-beat-belgian-techno early-trance frenchcore-free-party
+ambient-house-techno psybient-ambient-dub broken-beat power-noise darksynth digital-hardcore breaks
+baltimore-jersey-club singeli tecnobrega electro-detroit-miami dub-techno goa-trance psytrance gabber-hardcore breakbeat-hardcore-uk-rave
 breakcore kankyo-ongaku deconstructed-club footwork-juke hyperpop-pc-music jungle intelligent-dnb techstep
 neurofunk liquid-funk jump-up halftime-minimal-dnb uk-garage-2-step grime post-dubstep-future-garage
 uk-funky-bassline global-bass-music memphis-rap instrumental-hip-hop drill cloud-rap-emo-rap

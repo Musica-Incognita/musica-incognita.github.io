@@ -549,9 +549,17 @@
    "Chicago house",
    "The origins of house: Roland drum machines, Chicago's Black gay clubs."
   ],
+  "ghetto-house-ghettotech": [
+   "Ghetto house & ghettotech",
+   "The raw house of Chicago's South Side and its faster cousin from Detroit: bare drum machines, bawdy looped vocals."
+  ],
   "acid-house": [
    "Acid house",
    "The squelch of the TB-303 and Britain's Summer of Love."
+  ],
+  "new-beat-belgian-techno": [
+   "New beat & Belgian techno",
+   "Belgium invents its own dance music: EBM records played too slowly, then rave hoovers and shrieks."
   ],
   "new-york-house-garage-house": [
    "New York house & garage house",
@@ -601,6 +609,10 @@
    "Dub techno",
    "Techno drowned in echo and reverb, inherited from Jamaican dub."
   ],
+  "early-trance": [
+   "Early trance",
+   "Frankfurt and Berlin stretch techno out: cosmic pads, hypnotic arpeggios and long builds, before the big stages."
+  ],
   "trance": [
    "Trance",
    "Euphoric build-ups, pads and arpeggios: Frankfurt, Ibiza, Holland."
@@ -616,6 +628,10 @@
   "gabber-hardcore": [
    "Gabber & hardcore",
    "Distorted kicks at 180 BPM: the extreme techno of Rotterdam."
+  ],
+  "frenchcore-free-party": [
+   "Frenchcore & free party",
+   "From exiled English sound systems to French teknivals: hardtek, wild acid and hardcore at 200 BPM."
   ],
   "hardstyle-happy-hardcore": [
    "Hard dance (hardstyle & happy hardcore)",
@@ -653,6 +669,10 @@
    "Tropical house",
    "House goes to the beach: slower tempo, piano, flutes and marimbas, summer melodies."
   ],
+  "melodic-house-techno": [
+   "Melodic house & techno",
+   "Sweeping arpeggios, melancholy and cinematic builds: the house and techno of sunsets and giant screens."
+  ],
   "deconstructed-club": [
    "Deconstructed club",
    "Fragmented, experimental club music: metallic textures, broken rhythms."
@@ -681,13 +701,33 @@
    "Aggrotech & electro-industrial",
    "EBM made more aggressive: distorted vocals, martial rhythms, dark pads."
   ],
+  "futurepop": [
+   "Futurepop",
+   "EBM turned melodic: trance pads, synth-pop choruses and the melancholy of German and Scandinavian dark dance floors."
+  ],
+  "power-noise": [
+   "Power noise",
+   "Noise set to rhythm: distorted percussion, mechanical loops and industrial trance."
+  ],
   "90s-uk-electronica-rave": [
    "90s UK electronica & rave",
    "The great British electronic albums of the nineties."
   ],
+  "ambient-house-techno": [
+   "Ambient house & ambient techno",
+   "The music of the chill-out rooms at raves: pads, dreamy samples and a distant pulse, to be heard lying down."
+  ],
+  "psybient-ambient-dub": [
+   "Psybient & ambient dub",
+   "The quiet side of psychedelic trance: dub bass, cosmic pads and motionless journeys."
+  ],
   "idm": [
    "IDM",
    "Intelligent Dance Music: techno for headphones, cerebral structures and abstract melodies."
+  ],
+  "folktronica": [
+   "Folktronica",
+   "Acoustic guitars, music boxes and fragile voices run through the computer: electronic music by the fireside."
   ],
   "trip-hop": [
    "Trip-hop",
@@ -696,6 +736,10 @@
   "downtempo-nu-jazz": [
    "Downtempo & nu jazz",
    "Muted electronics, jazz and bossa samples, cocktails and sofas."
+  ],
+  "broken-beat": [
+   "Broken beat",
+   "West London breaks up house: lopsided rhythms, jazz-funk chords and sound system bass."
   ],
   "chiptune-bitpop": [
    "Chiptune & bitpop",
@@ -708,6 +752,10 @@
   "synthwave": [
    "Synthwave",
    "Eighties nostalgia: action-movie synths, neon and VHS."
+  ],
+  "darksynth": [
+   "Darksynth",
+   "The horror film side of synthwave: distorted synths, metal riffs and car chases in the night."
   ],
   "chillwave": [
    "Chillwave",
@@ -729,6 +777,10 @@
    "Breakbeat hardcore & UK rave",
    "Sped-up breakbeats, rave pianos, rough samples: the direct ancestor of jungle."
   ],
+  "breaks": [
+   "Breaks & nu skool breaks",
+   "The broken beat on the dance floor: funky drums, big bass lines and the long sets of British clubs."
+  ],
   "jungle": [
    "Jungle",
    "Chopped 'Amen' breaks at 160+ BPM, dub sub-bass, MCs and ragga samples: born in London."
@@ -748,6 +800,10 @@
   "breakcore": [
    "Breakcore",
    "Shredded breakbeats at high speed, extreme collages, black humour."
+  ],
+  "digital-hardcore": [
+   "Digital hardcore",
+   "Punk, breakbeats and sampled guitars deep in the red: the electronic revolt that started in Berlin."
   ],
   "neurofunk": [
    "Neurofunk",
@@ -781,6 +837,10 @@
    "Brostep & American dubstep",
    "Stadium dubstep: aggressive wobbles, metallic drops."
   ],
+  "trap-edm": [
+   "Festival trap",
+   "Atlanta's trap taken to festivals: booming 808s, giant brass and drops without a rapper."
+  ],
   "future-bass": [
    "Future bass",
    "Modulated synth chords, chopped vocals and swollen bass: the melodic electronic music of the 2010s."
@@ -800,6 +860,10 @@
   "footwork-juke": [
    "Footwork & juke",
    "The Chicago sound at 160 BPM: dizzying syncopation, dance battles."
+  ],
+  "baltimore-jersey-club": [
+   "Baltimore & Jersey club",
+   "Galloping kicks, chopped vocals and looped samples: the club music of Baltimore, then Newark."
   ],
   "global-bass-music": [
    "Global bass music",
@@ -1777,6 +1841,10 @@
    "Funk carioca & current Brazilian pop",
    "Baile funk from Rio's favelas, tamborzão and global Brazilian pop."
   ],
+  "tecnobrega": [
+   "Tecnobrega",
+   "The romantic pop of Belém run through cheap electronics: sound system parties, guitarrada and tearful choruses."
+  ],
   "latin-rock-rock-en-espanol": [
    "Latin rock (rock en español)",
    "Argentine, Mexican and Spanish rock."
@@ -1864,6 +1932,10 @@
   "east-southern-africa": [
    "East & Southern Africa, Indian Ocean",
    "Benga, taarab, chimurenga, valiha and Horn of Africa grooves: from Kenya to Zimbabwe, from Djibouti to Madagascar."
+  ],
+  "singeli": [
+   "Singeli",
+   "The music of the street parties of Dar es Salaam: taarab loops sped up to 200 BPM and beyond, breathless MCs."
   ],
   "chimurenga-jit": [
    "Chimurenga & jit",

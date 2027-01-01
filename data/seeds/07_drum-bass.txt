@@ -13,6 +13,21 @@ Orbital | GB | m | Orbital 2 (1993); In Sides (1996); Orbital (1991)
 4hero | GB | m | In Rough Territory (1991); Parallel Universe (1994); Two Pages (1998)
 @The Prodigy : Experience
 
+## Breaks & nu skool breaks | breaks | 1997-2011 | Le rythme cassé sur la piste de danse : batteries funk, grosses lignes de basse et longs sets des clubs britanniques.
+@The Crystal Method
+Hybrid | GB | | Wide Angle (1999); Morning Sci-Fi (2003); I Choose Noise (2006)
+Plump DJs | GB | m | Eargasm (2003); Headthrash (2008)
+Adam Freeland | GB | | Now & Them (2003); Cope™ (2009)
+Stanton Warriors | GB | m | The Stanton Session (2001, compil); Rebel Bass (2015)
+Freq Nasty | NZ | | Freq's Geeks & Mutilations (1999); Bring Me the Head of FreQ Nasty (2003)
+Evil Nine | GB | m | You Can Be Special Too (2004); They Live! (2008)
+Ils | GB | | Soul Trader (2002); Bohemia (2005)
+Meat Katie | GB | | Long to Belong (2005); Vibrator (2006)
+Hyper | GB | | We Control (2006); Suicide Tuesday (2008)
+Aquasky | GB | m | Teamplayers (2006); Orange Dust (1997)
+Uberzone | US | | Faith in the Future (2001); Ideology (2007)
+DJ Icey | US | | Generate (1998); Different Day (2003)
+
 ## Jungle | jungle | 1992-1997 | Breakbeats « Amen » hachés à 160+ BPM, sub-basses dub, MC et samples ragga : la naissance londonienne.
 @A Guy Called Gerald : Black Secret Technology
 Goldie | GB | | Timeless (1995); Saturnz Return (1998); The Journey Man (2017) > Rufige Kru, A Guy Called Gerald
@@ -67,6 +82,20 @@ Shitmat | GB | | Full English Breakdown (2004)
 Enduser | US | | From Here to Here (2004)
 DJ Scud | GB | | Ambush! (2000)
 Rotator | DE | m | Hey You! (2005)
+
+## Digital hardcore | digital-hardcore | 1994-2024 | Punk, breakbeats et guitares samplées dans le rouge : la révolte électronique partie de Berlin.
+Atari Teenage Riot | DE | fx | Delete Yourself (1994); The Future of War (1997); 60 Second Wipe Out (1999)
+Alec Empire | DE | | The Destroyer (1995); Intelligence and Sacrifice (2001)
+EC8OR | DE | fx | All of Us Can Be Rich... (1997); World Beaters (1998)
+Christoph De Babalon | DE | | If You're Into It, I'm Out of It (1997)
+Shizuo | DE | | Shizuo vs. Shizor (1997)
+Hanin Elias | DE | f | No Games No Fun (2003); In Flames (1995-1999) (2000)
+Nic Endo | US, DE | f | Cold Metal Perfection (2001)
+Cobra Killer | DE | f | 76/77 (2004); Cobra Killer (1998)
+Lolita Storm | GB | | Girls Fucking Shit Up (2000)
+The Mad Capsule Markets | JP | m | OSC-DIS (Oscillator in Distortion) (1999); 010 (2001)
+Ambassador21 | BY | fx | Fuck All $y$tem$ (2007); Human Rage (2016)
+Machine Girl | US | | The Ugly Art (2018); WLFGRL (2014); MG Ultra (2024)
 
 ## Neurofunk | neurofunk | 2000-2025 | Techstep devenu ultra-technique : basses mutantes, sound design chirurgical, précision funk.
 @Ed Rush & Optical
@@ -173,6 +202,18 @@ Nero | GB | fx | Welcome Reality (2011); Between II Worlds (2015)
 Rezz | CA, UA | f | Mass Manipulation (2017); Certain Kind of Magic (2018)
 Virtual Riot | DE | | Simulation (2019)
 
+## Trap de festival | trap-edm | 2012-2023 | La trap d'Atlanta passée aux festivals : 808 énormes, cuivres géants et drops sans rappeur.
+TNGHT | GB, CA | m | TNGHT (2012, EP); II (2019)
+Baauer | US | | Aa (2016); Planet's Mad (2020)
+RL Grime | US | | VOID (2014); NOVA (2018)
+Flosstradamus | US | m | HDYNATION RADIO (2015)
+Yellow Claw | NL | | Blood for Mercy (2015); Los Amsterdam (2017)
+Alison Wonderland | AU | f | Awake (2018); Run (2015)
+What So Not | AU | | Not All the Beautiful Things (2018); Anomaly (2022)
+TroyBoi | GB | | Left Is Right (2017)
+Keys N Krates | CA | m | Cura (2018); Original Classic (2021)
+Ekali | CA | | A World Away (2020)
+
 ## Future bass | future-bass | 2012-2020 | Accords de synthés modulés, voix découpées et basses gonflées : l'électro mélodique des années 2010.
 Flume | AU | | Flume (2012); Skin (2016)
 Porter Robinson | US | | Worlds (2014)
@@ -218,6 +259,16 @@ Jlin | US | f | Dark Energy (2015); Black Origami (2017); Akoma (2024)
 DJ Paypal | US | | Sold Out (2015)
 DJ Nate | US | | Da Trak Genious (2010)
 Jana Rush | US | f | Painful Enlightenment (2021)
+
+## Baltimore & Jersey club | baltimore-jersey-club | 2001-2025 | Kicks au galop, voix hachées et samples en boucle : la club music de Baltimore, puis celle de Newark.
+DJ Technics | US | | King of Club Tracks, Volume One (2001)
+Blaqstarr | US | | King of Roq (2008)
+DJ Sliink | US | | Vibrate (2012, EP)
+Nadus | US | | Broke City (2014, EP)
+UNIIQU3 | US | f | Heartbeats (2021, EP); Phase 3 (2018, EP)
+TT the Artist | US | f | Bxrthday (2017); Art Royalty (2015)
+Cookiee Kawaii | US | f | Vanice (2021); Club Soda, Vol. 2 (2020)
+Bandmanrill | US | | Club Godfather (2022)
 
 ## Bass music globale | global-bass-music | 2005-2025 | Club music hybride : baile funk, moombahton, dancehall, gqom, sons du Sud global.
 @Kode9 & the Spaceape

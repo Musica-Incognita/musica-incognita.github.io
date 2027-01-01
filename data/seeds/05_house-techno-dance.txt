@@ -54,6 +54,17 @@ Robert Owens | US | | Rhythms in Me (1990)
 Ultra Naté | US | f | Blue Notes in the Basement (1991); Situation: Critical (1998)
 Virgo | US | | * groupe
 
+## Ghetto house & ghettotech | ghetto-house-ghettotech | 1994-2006 | La house crue des quartiers sud de Chicago et sa cousine accélérée de Detroit : boîtes à rythmes nues, voix salaces en boucle.
+DJ Funk | US | | Ghetto Trax (1994); Booty House Anthems (1999, compil)
+DJ Deeon | US | | House Work (1995); DBG Project (1996)
+DJ Assault | US | | Belle Isle Tech (2000, compil); Jefferson Ave. (2001)
+Paul Johnson | US | | Bump Talkin (1995); The Groove I Have (1999)
+Parris Mitchell | US | | Life in the Underground (1994)
+DJ Milton | US | | Ghetto City (1996, EP)
+Jammin' Gerald | US | | Factory Funk (1998)
+DJ Godfather | US | | Player Haters in Dis House (1998); Electro Beats for Freaks (2020)
+Disco D | US | | A Night at the Booty Bar (2002, compil)
+
 ## Acid house | acid-house | 1987-1992 | Le gargouillis de la TB-303 et l'été de l'amour britannique.
 808 State | GB | m | Ninety (1989); ex:el (1991); Quadrastate (1989)
 A Guy Called Gerald | GB | | Hot Lemonade (1989); Black Secret Technology (1995) > Goldie
@@ -62,6 +73,20 @@ Hardfloor | DE | m | TB Resuscitation (1993)
 Armando | US | | One Track Mind (1988)
 Bam Bam | US | | Spend the Night! (1988, EP)
 The Shamen | GB | fx | En-Tact (1990); Boss Drum (1992)
+
+## New beat & techno belge | new-beat-belgian-techno | 1987-1996 | La Belgique invente sa dance : disques d'EBM joués trop lentement, puis hoovers et stridences rave.
+@Technotronic
+@Praga Khan
+Confetti's | BE | | 92...Our First Album (1989)
+A Split-Second | BE | | Ballistic Statues (1987); ...From the Inside (1988)
+Erotic Dissidents | BE | | Naked Angel (1989)
+Amnesia | BE | | Hysteria (1988)
+CJ Bolland | BE | | The 4th Sign (1992); Electronic Highway (1995); The Analogue Theatre (1996)
+T99 | BE | m | Children of Chaos (1992)
+Quadrophonia | NL, BE | m | Cozmic Jam (1991)
+Human Resource | NL | | Dominating The World (1991)
+Joey Beltram | US | | Aonox (1994); Places (1995)
+Channel X | BE | | To The Top (1994)
 
 ## House new-yorkaise & garage house | new-york-house-garage-house | 1986-1998 | La house soulful et gospel de New York et du New Jersey, grandes divas.
 Masters at Work | US | m | Our Time Is Coming (2002); The Album (1991)
@@ -234,6 +259,20 @@ Deepchord | US | | Hash-Bar Loops (2011)
 Echospace | US | m | The Coldest Season (2007)
 Pole | DE | | 1 (1998); 2 (1999); 3 (2000)
 
+## Trance des origines | early-trance | 1991-1999 | Francfort et Berlin étirent la techno : nappes cosmiques, arpèges hypnotiques et longues montées, avant les grandes scènes.
+@Sven Väth
+@Paul van Dyk
+@Hardfloor
+Jam & Spoon | DE | m | Tripomatic Fairytales 2001 (1993); Tripomatic Fairytales 2002 (1993); Kaleidoscope (1997)
+Cosmic Baby | DE | | Stellar Supreme (1992); Thinking About Myself (1994)
+Dance 2 Trance | DE | m | Moon Spirits (1992); Revival (1995)
+L.S.G. | DE | | Rendezvous in Outer Space (1995); The Black Album (1998)
+Resistance D | DE | m | Ztringz of Life (1994)
+Union Jack | GB | m | There Will Be No Armageddon (1995)
+Art of Trance | GB | | Wildlife on One (1996); Voice of Earth (1999)
+Microglobe | DE | m | Afreuropamericasiaustralica (1994)
+Sunbeam | DE | m | Out of Reality (1997)
+
 ## Trance | trance | 1992-2008 | Montées euphoriques, nappes et arpèges : Francfort, Ibiza, Hollande.
 Paul van Dyk | DE | | Out There and Back (2000); Seven Ways (1996)
 Armin van Buuren | NL | | 76 (2003); Imagine (2008)
@@ -291,6 +330,19 @@ Lenny Dee | US | | Forza Nueva (2005)
 Rotterdam Terror Corps | NL | m | Stand Up and Fight (2000)
 Miss K8 | UA | f | Magnolia (2018)
 Partyraiser | NL | | Get the Party Raised (2013)
+
+## Frenchcore & free party | frenchcore-free-party | 1993-2024 | Des sound systems anglais exilés aux teknivals français : hardtek, acid sauvage et hardcore à 200 BPM.
+Spiral Tribe | GB | fx | Tecno Terra (1993)
+69DB | GB | | In Dub Technic (2000); Bedroom Mixes From The Soul (2003)
+Crystal Distortion | GB | | 866 and Counting (2001)
+Manu le Malin | FR | | Biomechanik (1997, compil); Fighting Spirit (2002)
+Micropoint | FR | m | Neurophonie (1999); Anesthesie International (2000)
+Laurent Hô | FR | | Syntetic (1998); Back-to-the-roots (2008)
+Vandal | GB | | Raggatek Power (2012); Rave and Culture (2018)
+Floxytek | FR | | Invasion (2017); Fear (2018)
+Billx | FR | | Fractal (2015); U Can't Stop The Rave!! (2017)
+Dr. Peacock | NL | | Trip Around the World (2016); Acid Bomb (2018)
+Sefa | NL | | Leven = Lijden (2018); Het ergste moet nog komen (2024)
 
 ## Hard dance (hardstyle & happy hardcore) | hardstyle-happy-hardcore | 1995-2009 | Kicks saturés, mélodies euphoriques et tempos rapides : la dance dure des Pays-Bas, de l'Allemagne et du Royaume-Uni.
 Scooter | DE | m | ...And the Beat Goes On! (1995); No Time to Chill (1998)
@@ -414,6 +466,24 @@ Robin Schulz | DE | | Prayer (2014); Sugar (2015)
 Lost Frequencies | BE | | Less Is More (2016); Alive and Feeling Fine (2019)
 Felix Jaehn | DE | nb | I (2018); Breathe (2021)
 Klingande | FR | m | Jubel EP (2013, EP); The Album (2019)
+
+## House & techno mélodiques | melodic-house-techno | 2010-2025 | Arpèges amples, mélancolie et montées cinématographiques : la house et la techno des couchers de soleil et des grands écrans.
+@Lane 8
+@Bicep
+Stephan Bodzin | DE | | Powers of Ten (2015); Liebe ist... (2007); Boavista (2021)
+Maceo Plex | US | | Life Index (2011); Solar (2017)
+Tale of Us | IT | m | Endless (2017)
+Anyma | IT, US | | Genesys (2023); The End of Genesys (2025)
+Kiasmos | IS | m | Kiasmos (2014); II (2024)
+RÜFÜS DU SOL | AU | m | Solace (2018); Bloom (2016); Surrender (2021)
+Bob Moses | CA | m | Days Gone By (2015); Battle Lines (2018)
+Christian Löffler | DE | | Mare (2016); A Forest (2012)
+Ben Böhmer | DE | | Breathing (2019); Begin Again (2021)
+Monolink | DE | | Amniotic (2018); Under Darkening Skies (2021)
+Jan Blomqvist | DE | | Remote Control (2016); Disconnected (2018)
+Yotto | FI | | Hyperfall (2018); Erased Dreams (2022)
+Tinlicker | NL | m | This Is Not Our Universe (2019); In Another Lifetime (2022)
+Worakls | FR | | Orchestra (2019)
 
 ## Deconstructed club | deconstructed-club | 2014-2022 | Club music fragmentée et expérimentale : textures métalliques, rythmes brisés.
 @Arca : Xen

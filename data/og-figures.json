@@ -1,8 +1,8 @@
 {
 "site": {
-"subgenres": 575,
-"artists": 6155,
-"albums": 9500,
+"subgenres": 593,
+"artists": 6341,
+"albums": 9803,
 "countries": 190
 },
 "families": {
@@ -159,7 +159,9 @@
 "freestyle",
 "electro-detroit-miami",
 "chicago-house",
+"ghetto-house-ghettotech",
 "acid-house",
+"new-beat-belgian-techno",
 "new-york-house-garage-house",
 "deep-house",
 "french-touch",
@@ -172,10 +174,12 @@
 "european-techno",
 "industrial-techno",
 "dub-techno",
+"early-trance",
 "trance",
 "goa-trance",
 "psytrance",
 "gabber-hardcore",
+"frenchcore-free-party",
 "hardstyle-happy-hardcore",
 "eurodance",
 "big-beat",
@@ -185,9 +189,10 @@
 "edm",
 "big-room-house",
 "tropical-house",
+"melodic-house-techno",
 "deconstructed-club"
 ],
-"artists": 347
+"artists": 402
 },
 "electronic": {
 "subs": [
@@ -197,28 +202,37 @@
 "minimal-synth",
 "ebm-electro-industrial",
 "aggrotech-electro-industrial",
+"futurepop",
+"power-noise",
 "90s-uk-electronica-rave",
+"ambient-house-techno",
+"psybient-ambient-dub",
 "idm",
+"folktronica",
 "trip-hop",
 "downtempo-nu-jazz",
+"broken-beat",
 "chiptune-bitpop",
 "hauntology",
 "synthwave",
+"darksynth",
 "chillwave",
 "vaporwave",
 "witch-house",
 "2010s-melodic-electronic"
 ],
-"artists": 174
+"artists": 257
 },
 "drum-bass": {
 "subs": [
 "breakbeat-hardcore-uk-rave",
+"breaks",
 "jungle",
 "intelligent-dnb",
 "techstep",
 "drill-n-bass",
 "breakcore",
+"digital-hardcore",
 "neurofunk",
 "liquid-funk",
 "jump-up",
@@ -227,14 +241,16 @@
 "grime",
 "dubstep",
 "brostep-american-dubstep",
+"trap-edm",
 "future-bass",
 "post-dubstep-future-garage",
 "wonky-glitch-hop",
 "uk-funky-bassline",
 "footwork-juke",
+"baltimore-jersey-club",
 "global-bass-music"
 ],
-"artists": 180
+"artists": 223
 },
 "hip-hop-rap-rnb": {
 "subs": [
@@ -526,6 +542,7 @@
 "axe-samba-reggae",
 "sertanejo",
 "funk-carioca",
+"tecnobrega",
 "latin-rock-rock-en-espanol",
 "60s-70s-argentine-rock",
 "argentine-rock-since-1980",
@@ -536,7 +553,7 @@
 "flamenco-nuevo-flamenco",
 "reggaeton-urbano-latino"
 ],
-"artists": 367
+"artists": 374
 },
 "africa": {
 "subs": [
@@ -553,6 +570,7 @@
 "kuduro-batida",
 "ethiopian-music-ethio-jazz",
 "east-southern-africa",
+"singeli",
 "chimurenga-jit",
 "south-african-music",
 "kwaito",
@@ -560,7 +578,7 @@
 "afro-house",
 "amapiano"
 ],
-"artists": 195
+"artists": 200
 },
 "middle-east-maghreb-asia": {
 "subs": [

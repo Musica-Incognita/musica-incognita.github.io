@@ -17178,6 +17178,87 @@
 "albums": {},
 "queried": false
 },
+"dj-funk": {
+"mbid": "9c446bec-9272-4828-a958-9dd43e33cc97",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1971,
+"albums": {},
+"queried": false
+},
+"dj-deeon": {
+"mbid": "b73e51c1-cf7e-450e-ab10-a8a24e5b8993",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"dj-assault": {
+"mbid": "acb4865d-0c4c-4dd5-b958-c399b5d75b8e",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1977,
+"albums": {},
+"queried": false
+},
+"paul-johnson": {
+"mbid": "07065c90-1519-4bd9-8259-9872f3c9a776",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1971,
+"albums": {},
+"queried": false
+},
+"parris-mitchell": {
+"mbid": "abda6360-88aa-4b4b-8a27-525f97acc419",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"dj-milton": {
+"mbid": "4eb0e3a5-c39a-40e5-9353-c2fdf144d984",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"jammin-gerald": {
+"mbid": "79770c33-ff90-48ea-b9ab-917ccc8adbb7",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"dj-godfather": {
+"mbid": "45fc5c0a-3614-4018-95e9-9101ac827e2b",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"disco-d": {
+"mbid": "df4b8783-5fed-499d-804b-aced4cfd4dfc",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1980,
+"albums": {},
+"queried": false
+},
 "808-state": {
 "mbid": "36f35db0-bc09-43e7-8650-a123224943c7",
 "country": "GB",
@@ -17249,6 +17330,96 @@
 "gender": null,
 "type": "Group",
 "begin": 1986,
+"albums": {},
+"queried": false
+},
+"confetti-s": {
+"mbid": "e769ea4a-c129-45df-abb1-3ccf4bbcc629",
+"country": "BE",
+"gender": null,
+"type": "Group",
+"begin": 1988,
+"albums": {},
+"queried": false
+},
+"a-split-second": {
+"mbid": "bf270b87-6da7-485b-8c5b-0d02c9c47f41",
+"country": "BE",
+"gender": null,
+"type": "Group",
+"begin": 1985,
+"albums": {},
+"queried": false
+},
+"erotic-dissidents": {
+"mbid": "503d915a-2daf-4a52-ab9c-0342c6ce8b92",
+"country": "BE",
+"gender": null,
+"type": "Group",
+"begin": 1988,
+"albums": {},
+"queried": false
+},
+"amnesia": {
+"mbid": "f469ef08-41e1-439b-9fca-4a3333f7060f",
+"country": "BE",
+"gender": null,
+"type": "Group",
+"begin": 1988,
+"albums": {},
+"queried": false
+},
+"cj-bolland": {
+"mbid": "8ab9a62f-b8e6-4719-8e0a-0f9ea94b1955",
+"country": "BE",
+"gender": "male",
+"type": "Person",
+"begin": 1971,
+"albums": {},
+"queried": false
+},
+"t99": {
+"mbid": "6f12634a-4774-4a2d-ba49-670c2720397f",
+"country": "BE",
+"gender": null,
+"type": "Group",
+"begin": 1989,
+"albums": {},
+"queried": false
+},
+"quadrophonia": {
+"mbid": "08915725-7452-4d6a-b25b-9fb0acd8b5a0",
+"country": "NL",
+"gender": null,
+"type": "Group",
+"begin": 1991,
+"albums": {},
+"queried": false
+},
+"human-resource": {
+"mbid": "70169fc7-b004-49b1-aa8b-991793e86ff7",
+"country": "NL",
+"gender": null,
+"type": "Group",
+"begin": 1991,
+"albums": {},
+"queried": false
+},
+"joey-beltram": {
+"mbid": "5330d6d0-711b-415b-93e4-071e46d0d5f2",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1971,
+"albums": {},
+"queried": false
+},
+"channel-x": {
+"mbid": "9fa9b74e-145d-4731-817a-9a5eb31b7970",
+"country": "BE",
+"gender": null,
+"type": "Group",
+"begin": null,
 "albums": {},
 "queried": false
 },
@@ -18743,6 +18914,87 @@
 },
 "queried": true
 },
+"jam-spoon": {
+"mbid": "a15988bf-2d7d-4576-9405-2352873bc5a4",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 1991,
+"albums": {},
+"queried": false
+},
+"cosmic-baby": {
+"mbid": "e0f2c167-4561-4b61-bda0-507df4f82bfc",
+"country": "DE",
+"gender": "male",
+"type": "Person",
+"begin": 1963,
+"albums": {},
+"queried": false
+},
+"dance-2-trance": {
+"mbid": "97f786bf-ff77-4dde-8dda-7359f5cc0eb7",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"l-s-g": {
+"mbid": "4e7f9845-d23e-4269-8658-e34ee78e676b",
+"country": "DE",
+"gender": "male",
+"type": "Person",
+"begin": 1969,
+"albums": {},
+"queried": false
+},
+"resistance-d": {
+"mbid": "0f4af375-81a7-4ce7-8cf5-4840f53e916c",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 1990,
+"albums": {},
+"queried": false
+},
+"union-jack": {
+"mbid": "94cf1fe5-0431-48be-b23f-b815da39aa2f",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"art-of-trance": {
+"mbid": "78ac5900-dd56-4e93-9a43-08efa9412f18",
+"country": "GB",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"microglobe": {
+"mbid": "8a81b9b4-d7ad-4c38-9ca6-9dc275249d2a",
+"country": null,
+"gender": null,
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"sunbeam": {
+"mbid": "717b5e31-86f7-4c04-8438-4d13cd650dbc",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 1992,
+"albums": {},
+"queried": false
+},
 "paul-van-dyk": {
 "mbid": "092ca127-2e07-4cbd-9cba-e412b4ddddd9",
 "country": "DE",
@@ -19272,6 +19524,105 @@
 "begin": null,
 "albums": {},
 "queried": true
+},
+"spiral-tribe": {
+"mbid": "c1a08d95-b8c9-4625-b19e-8ad00e16901f",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1990,
+"albums": {},
+"queried": false
+},
+"69db": {
+"mbid": "3c5ce8b0-9214-450a-b2b4-f55a9970abf1",
+"country": "GB",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"crystal-distortion": {
+"mbid": "9ff3adf4-fb3b-4e67-99da-c67b552a2e75",
+"country": "GB",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"manu-le-malin": {
+"mbid": "b0afb77f-65aa-4782-a809-b32c868db013",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1970,
+"albums": {},
+"queried": false
+},
+"micropoint": {
+"mbid": "ba48b0a4-29f5-4228-8168-c614e72e2c43",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1995,
+"albums": {},
+"queried": false
+},
+"laurent-ho": {
+"mbid": "6d857821-e017-49ef-a436-faccd3df95ce",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1968,
+"albums": {},
+"queried": false
+},
+"vandal": {
+"mbid": "3ec34953-434b-4a24-a720-4221feb5915e",
+"country": "GB",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"floxytek": {
+"mbid": "ea76faa6-8dce-4b83-9712-56a31358ace8",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"billx": {
+"mbid": "c8fd8932-5a2f-4fff-ad9c-a8016c4c1de6",
+"country": null,
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"dr-peacock": {
+"mbid": "6d138947-ffb5-4da2-874b-9d97577f8b6c",
+"country": "NL",
+"gender": "male",
+"type": "Person",
+"begin": 1988,
+"albums": {},
+"queried": false
+},
+"sefa": {
+"mbid": "b5416a54-4941-4fcf-b2a0-7f98da6f9344",
+"country": "NL",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
 },
 "scooter": {
 "mbid": "83e59f23-3b0b-4304-834d-5bcafd5df6d2",
@@ -20249,6 +20600,132 @@
 "albums": {},
 "queried": false
 },
+"stephan-bodzin": {
+"mbid": "6f027cd7-c2e8-4569-8922-aa2c9a503e65",
+"country": "DE",
+"gender": "male",
+"type": "Person",
+"begin": 1969,
+"albums": {},
+"queried": false
+},
+"maceo-plex": {
+"mbid": "0ab688fd-0943-41cd-a24c-78ec2baad3fd",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"tale-of-us": {
+"mbid": "88c36329-925d-42df-981e-d5df479da2aa",
+"country": "IT",
+"gender": null,
+"type": "Group",
+"begin": 2010,
+"albums": {},
+"queried": false
+},
+"anyma": {
+"mbid": "788307a8-ca6a-4775-b9a2-8d27d2af71ce",
+"country": null,
+"gender": "male",
+"type": "Person",
+"begin": 1988,
+"albums": {},
+"queried": false
+},
+"kiasmos": {
+"mbid": "3252542b-98a7-48ba-9861-7a612b16c227",
+"country": "IS",
+"gender": null,
+"type": "Group",
+"begin": 2009,
+"albums": {},
+"queried": false
+},
+"rufus-du-sol": {
+"mbid": "1cfa6ee5-1189-4ade-97db-8f20a6ba5c76",
+"country": "AU",
+"gender": null,
+"type": "Group",
+"begin": 2010,
+"albums": {},
+"queried": false
+},
+"bob-moses": {
+"mbid": "7ce3d484-d681-437c-8d33-913261d0ad51",
+"country": "CA",
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"christian-loffler": {
+"mbid": "a0d91c38-f5dc-487b-9b30-b67de1e7489e",
+"country": "DE",
+"gender": "male",
+"type": "Person",
+"begin": 1985,
+"albums": {},
+"queried": false
+},
+"ben-bohmer": {
+"mbid": "e4f12dfc-1ee7-4250-8e24-549b6d46676d",
+"country": null,
+"gender": "male",
+"type": "Person",
+"begin": 1994,
+"albums": {},
+"queried": false
+},
+"monolink": {
+"mbid": "7ebdcb79-22df-4111-924e-23306bcaf776",
+"country": "DE",
+"gender": "male",
+"type": "Person",
+"begin": 1989,
+"albums": {},
+"queried": false
+},
+"jan-blomqvist": {
+"mbid": "cccd1fad-a7bb-4a79-90d1-a2d7e1f8db17",
+"country": "DE",
+"gender": "male",
+"type": "Person",
+"begin": 1981,
+"albums": {},
+"queried": false
+},
+"yotto": {
+"mbid": "7355a02a-b14a-4719-aa09-477b1964b2a3",
+"country": "FI",
+"gender": "male",
+"type": "Person",
+"begin": 1986,
+"albums": {},
+"queried": false
+},
+"tinlicker": {
+"mbid": "2d098124-cb9d-4e80-992f-47e47c405452",
+"country": "NL",
+"gender": null,
+"type": "Group",
+"begin": 2012,
+"albums": {},
+"queried": false
+},
+"worakls": {
+"mbid": "272deaa4-4699-46ee-abe8-c63f495142d7",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1988,
+"albums": {},
+"queried": false
+},
 "lotic": {
 "mbid": "af16db36-38b6-4345-ac71-01c2f9157778",
 "country": null,
@@ -21101,6 +21578,231 @@
 },
 "queried": true
 },
+"vnv-nation": {
+"mbid": "8385f26a-f374-4a04-9aad-4442ce24db2b",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 1990,
+"albums": {},
+"queried": false
+},
+"covenant": {
+"mbid": "879a449d-506a-422c-9fb8-8af01d3d04ae",
+"country": "SE",
+"gender": null,
+"type": "Group",
+"begin": 1989,
+"albums": {},
+"queried": false
+},
+"apoptygma-berzerk": {
+"mbid": "98ed42ad-aafa-46a8-899b-150fa237133a",
+"country": "NO",
+"gender": null,
+"type": "Group",
+"begin": 1989,
+"albums": {},
+"queried": false
+},
+"assemblage-23": {
+"mbid": "1626de1a-509a-413f-82de-a362a2fd14a3",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1988,
+"albums": {},
+"queried": false
+},
+"icon-of-coil": {
+"mbid": "8a27bc4d-3210-4748-a6a7-b42b768c1ec0",
+"country": "NO",
+"gender": null,
+"type": "Group",
+"begin": 1997,
+"albums": {},
+"queried": false
+},
+"and-one": {
+"mbid": "f04cc80e-0f59-45b8-aaf4-ac81035644e9",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 1988,
+"albums": {},
+"queried": false
+},
+"project-pitchfork": {
+"mbid": "38e4df82-6079-42f8-91fa-904e0fecf78f",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 1989,
+"albums": {},
+"queried": false
+},
+"mesh": {
+"mbid": "9aec0d9a-c5b3-45ab-839c-d60f18534437",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1991,
+"albums": {},
+"queried": false
+},
+"neuroticfish": {
+"mbid": "7d83bd42-d2c7-4b56-90d1-16717cfbcc98",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 1998,
+"albums": {},
+"queried": false
+},
+"colony-5": {
+"mbid": "0dc6a8e4-30d5-43a3-b3d2-98bdd8c43362",
+"country": "SE",
+"gender": null,
+"type": "Group",
+"begin": 1999,
+"albums": {},
+"queried": false
+},
+"seabound": {
+"mbid": "816ba2e2-31da-4cb7-ace0-99546f6bd657",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 1995,
+"albums": {},
+"queried": false
+},
+"rotersand": {
+"mbid": "797bcf41-0e02-431d-ab99-020e1cb3d0fd",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 2002,
+"albums": {},
+"queried": false
+},
+"ayria": {
+"mbid": "d7762352-8894-4fb2-9165-5fa7a2fbac42",
+"country": "CA",
+"gender": null,
+"type": "Group",
+"begin": 2003,
+"albums": {},
+"queried": false
+},
+"solitary-experiments": {
+"mbid": "0c3b764b-c633-4270-a13c-b04a8705cf46",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 1994,
+"albums": {},
+"queried": false
+},
+"esplendor-geometrico": {
+"mbid": "401ad861-47fb-4845-9995-80c7384e0f89",
+"country": "ES",
+"gender": null,
+"type": "Group",
+"begin": 1980,
+"albums": {},
+"queried": false
+},
+"imminent-starvation": {
+"mbid": "4710f20c-2135-4395-96b1-116866e6a9f6",
+"country": "BE",
+"gender": null,
+"type": "Group",
+"begin": 1993,
+"albums": {},
+"queried": false
+},
+"converter": {
+"mbid": "1a20adef-2ead-47fc-b187-af8eaf2f6a9b",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"winterkalte": {
+"mbid": "a844dcd4-0542-4d42-af71-783a715737c1",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 1994,
+"albums": {},
+"queried": false
+},
+"synapscape": {
+"mbid": "12f66152-6104-47e7-b184-57261cbbaf37",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 1994,
+"albums": {},
+"queried": false
+},
+"sonar": {
+"mbid": "bb998ebb-98b3-46d2-93cc-0af41ae4b1c8",
+"country": "BE",
+"gender": null,
+"type": "Group",
+"begin": 1996,
+"albums": {},
+"queried": false
+},
+"noisex": {
+"mbid": "5597043b-3465-4fe7-8a48-e84d771ee620",
+"country": null,
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"ah-cama-sotz": {
+"mbid": "e8e8538f-859b-49e1-b4fe-fefb478e355e",
+"country": "BE",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"xotox": {
+"mbid": "62b756a8-e6c4-4152-890d-b1a9c1b2afef",
+"country": "DE",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"terrorfakt": {
+"mbid": "4a5ae63c-d6c1-4c5b-8ffa-a91b0e11482f",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2001,
+"albums": {},
+"queried": false
+},
+"iszoloscope": {
+"mbid": "85091915-b6ca-4f41-9f08-af210a850bb8",
+"country": "CA",
+"gender": null,
+"type": "Group",
+"begin": 1999,
+"albums": {},
+"queried": false
+},
 "underworld": {
 "mbid": "ba2f4f3b-0293-4bc8-bb94-2f73b5207343",
 "country": "GB",
@@ -21128,8 +21830,26 @@
 "albums": {},
 "queried": false
 },
-"the-orb": {
-"mbid": "42c14c80-bd17-47e4-9bb2-a35897638c4d",
+"lfo": {
+"mbid": "e6d0179f-b899-4563-b6c6-88715aaae0b8",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1988,
+"albums": {},
+"queried": false
+},
+"the-sabres-of-paradise": {
+"mbid": "3acb627b-787c-4276-bafe-516a5806aeb8",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1992,
+"albums": {},
+"queried": false
+},
+"the-grid": {
+"mbid": "7aacce38-8ab5-4a4a-a206-0fb4b1c505c4",
 "country": "GB",
 "gender": null,
 "type": "Group",
@@ -21164,12 +21884,210 @@
 "albums": {},
 "queried": false
 },
+"the-orb": {
+"mbid": "42c14c80-bd17-47e4-9bb2-a35897638c4d",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1988,
+"albums": {},
+"queried": false
+},
 "the-klf": {
 "mbid": "8092b8b7-235e-4844-9f72-95a9d5a73dbf",
 "country": "GB",
 "gender": null,
 "type": "Group",
 "begin": 1988,
+"albums": {},
+"queried": false
+},
+"the-irresistible-force": {
+"mbid": "0f9cdfc4-2edc-4e0a-b40f-e9cfdf0b2e39",
+"country": "GB",
+"gender": "male",
+"type": "Person",
+"begin": 1965,
+"albums": {},
+"queried": false
+},
+"system-7": {
+"mbid": "74102466-c9fa-4dbe-a9cd-3afbf0aa0929",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1990,
+"albums": {},
+"queried": false
+},
+"ultramarine": {
+"mbid": "2ee4842a-4db7-4bee-ac72-c18777c1f176",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1989,
+"albums": {},
+"queried": false
+},
+"the-higher-intelligence-agency": {
+"mbid": "ca5b0066-9401-4dc7-b96d-7e76f9d655ab",
+"country": "GB",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"b12": {
+"mbid": "fa187203-5d60-4e3d-9042-cac7de849649",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1990,
+"albums": {},
+"queried": false
+},
+"sun-electric": {
+"mbid": "fc708243-232a-49dd-a9c8-0383285890ad",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 1993,
+"albums": {},
+"queried": false
+},
+"pete-namlook": {
+"mbid": "a7e2051b-f66d-4e44-8320-526957d4ec02",
+"country": "DE",
+"gender": "male",
+"type": "Person",
+"begin": 1960,
+"albums": {},
+"queried": false
+},
+"speedy-j": {
+"mbid": "734fa82c-864e-468b-bee4-944cb4b1952b",
+"country": "NL",
+"gender": "male",
+"type": "Person",
+"begin": 1969,
+"albums": {},
+"queried": false
+},
+"banco-de-gaia": {
+"mbid": "70cc316b-37a3-4174-bdc0-f546b3b3d03c",
+"country": "GB",
+"gender": "male",
+"type": "Person",
+"begin": 1964,
+"albums": {},
+"queried": false
+},
+"ott": {
+"mbid": "1a40f886-0877-4bab-9ab1-761147dadb89",
+"country": "GB",
+"gender": "male",
+"type": "Person",
+"begin": 1968,
+"albums": {},
+"queried": false
+},
+"carbon-based-lifeforms": {
+"mbid": "8229a8f1-b315-4fae-af57-b3eb71efdaf4",
+"country": "SE",
+"gender": null,
+"type": "Group",
+"begin": 1996,
+"albums": {},
+"queried": false
+},
+"solar-fields": {
+"mbid": "a2af1f31-c9eb-4fff-990c-c4f547a11b75",
+"country": "SE",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"entheogenic": {
+"mbid": "9dbe0453-2f86-45a2-a54c-df0d947f857e",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1999,
+"albums": {},
+"queried": false
+},
+"aes-dana": {
+"mbid": "ed5cd4a2-0eb1-4e3b-a9b5-73547a6447da",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"asura": {
+"mbid": "49a5f5b9-44f3-4db2-a9a8-db8773de4edc",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1996,
+"albums": {},
+"queried": false
+},
+"younger-brother": {
+"mbid": "22aaf663-732d-4ba7-b409-0722d2b5258b",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 2003,
+"albums": {},
+"queried": false
+},
+"bluetech": {
+"mbid": "54980b39-7dea-4e2b-8b1f-21322a464ef5",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1977,
+"albums": {},
+"queried": false
+},
+"kaya-project": {
+"mbid": "f2a5a441-bc7a-43c3-bdbe-c6c4c8010c48",
+"country": null,
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"androcell": {
+"mbid": "eb29a721-2e0c-490a-a4c6-73bbb685f13f",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"ishq": {
+"mbid": "96c5dcd8-4dc9-48e3-b040-1e1ccf51b2a1",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"desert-dwellers": {
+"mbid": "a933a8ba-54b3-42d8-b2d8-a5fc5405d015",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": null,
 "albums": {},
 "queried": false
 },
@@ -21424,6 +22342,96 @@
 "gender": null,
 "type": "Group",
 "begin": 1998,
+"albums": {},
+"queried": false
+},
+"mum": {
+"mbid": "2b64e811-cbcd-45f7-b29d-296444cad4f1",
+"country": "IS",
+"gender": null,
+"type": "Group",
+"begin": 1997,
+"albums": {},
+"queried": false
+},
+"tunng": {
+"mbid": "1eeaf46d-4991-4e95-8068-927627ccfc18",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 2003,
+"albums": {},
+"queried": false
+},
+"juana-molina": {
+"mbid": "eca5dd0e-edc7-4658-85f0-762e263b4acd",
+"country": "AR",
+"gender": "female",
+"type": "Person",
+"begin": 1962,
+"albums": {},
+"queried": false
+},
+"bibio": {
+"mbid": "9f9953f0-68bb-4ce3-aace-2f44c87f0aa3",
+"country": "GB",
+"gender": "male",
+"type": "Person",
+"begin": 1978,
+"albums": {},
+"queried": false
+},
+"colleen": {
+"mbid": "e68f711c-f0ba-4e5d-bc59-dad57afeb27c",
+"country": null,
+"gender": "female",
+"type": "Person",
+"begin": 1976,
+"albums": {},
+"queried": false
+},
+"isan": {
+"mbid": "270ab891-a8f7-4887-b5b2-7d8e95172a59",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1996,
+"albums": {},
+"queried": false
+},
+"psapp": {
+"mbid": "802f09ca-3f3f-4fc1-a5fc-0e8bebc15f62",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 2002,
+"albums": {},
+"queried": false
+},
+"fridge": {
+"mbid": "601b575c-9ef8-45a7-81df-3bc48216ca5f",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1995,
+"albums": {},
+"queried": false
+},
+"minotaur-shock": {
+"mbid": "68efbbef-3e2d-488b-ad0f-ca9b7e4f0d46",
+"country": "GB",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"adem": {
+"mbid": "5a217fef-76cb-43f7-95ba-75d0c495783f",
+"country": "GB",
+"gender": "male",
+"type": "Person",
+"begin": null,
 "albums": {},
 "queried": false
 },
@@ -21687,6 +22695,105 @@
 },
 "queried": true
 },
+"bugz-in-the-attic": {
+"mbid": "e12903cf-78ff-4d15-8dfa-54985733827f",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"new-sector-movements": {
+"mbid": "c64621e2-5a73-43f8-9495-42938041fcfb",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"dego": {
+"mbid": "15a3b89e-f5dd-42ca-8097-f12c3fdc10c3",
+"country": null,
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"kaidi-tatham": {
+"mbid": "20342828-ff19-4710-a94f-2b5b74392367",
+"country": "GB",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"domu": {
+"mbid": "354fece9-a4cf-41d4-a508-9f4e99d0e84c",
+"country": "GB",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"jazzanova": {
+"mbid": "b5a6ea29-3065-4869-ac66-a44002e55d4d",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 1995,
+"albums": {},
+"queried": false
+},
+"recloose": {
+"mbid": "51d2e0dc-6e8b-4833-a05c-c505a3161051",
+"country": null,
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"mark-de-clive-lowe": {
+"mbid": "80a0ab61-c33d-4a59-a950-aaf3b69d3251",
+"country": null,
+"gender": "male",
+"type": "Person",
+"begin": 1974,
+"albums": {},
+"queried": false
+},
+"nubian-mindz": {
+"mbid": "5ced23e2-ef94-4d26-bf34-1475382f62a3",
+"country": null,
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"silhouette-brown": {
+"mbid": "7c4e024e-440a-407a-b449-f2c7a0cbd1d3",
+"country": null,
+"gender": null,
+"type": null,
+"begin": null,
+"albums": {},
+"queried": false
+},
+"vanessa-freeman": {
+"mbid": "7c712a6c-8ecb-4b7f-aa11-e2bec2cc2dca",
+"country": "GB",
+"gender": "female",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
 "ymck": {
 "mbid": "3bd74fdb-a35e-4cad-bdd2-f2944c9db3d3",
 "country": "JP",
@@ -21861,51 +22968,6 @@
 },
 "queried": true
 },
-"perturbator": {
-"mbid": "45c25199-fa62-4d4c-b0a2-11eeed6923c3",
-"country": "FR",
-"gender": "male",
-"type": "Person",
-"begin": 1993,
-"albums": {
-"Dangerous Days": {
-"y": 2014,
-"id": "f765fa78-96b2-4a72-b8c7-c1d7eecbae92",
-"title": "Dangerous Days"
-},
-"The Uncanny Valley": {
-"y": 2016,
-"id": "8069ff84-a0a0-4294-bc0f-f88e4f2148f5",
-"title": "The Uncanny Valley"
-},
-"Lustful Sacraments": {
-"y": 2021,
-"id": "621935cb-3f04-409b-b362-9d814c10f4c0",
-"title": "Lustful Sacraments"
-}
-},
-"queried": true
-},
-"carpenter-brut": {
-"mbid": "303abdee-ffca-4685-a582-6aaaefd81b01",
-"country": "FR",
-"gender": "male",
-"type": "Person",
-"begin": 1977,
-"albums": {
-"Trilogy": {
-"y": 2015,
-"id": "0eb6c30d-3480-40d3-b210-0e1f9fb70b19",
-"title": "TRILOGY"
-},
-"Leather Teeth": {
-"y": 2018,
-"id": "7134b4ce-c61e-41cd-9832-fd2bb8ea36b7",
-"title": "Leather Teeth"
-}
-},
-"queried": true
-},
 "college": {
 "mbid": "d41396da-ed4b-4d0a-a902-d4bcd39cef62",
 "country": "FR",
@@ -22015,6 +23077,141 @@
 }
 },
 "queried": true
+},
+"perturbator": {
+"mbid": "45c25199-fa62-4d4c-b0a2-11eeed6923c3",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1993,
+"albums": {
+"Dangerous Days": {
+"y": 2014,
+"id": "f765fa78-96b2-4a72-b8c7-c1d7eecbae92",
+"title": "Dangerous Days"
+},
+"The Uncanny Valley": {
+"y": 2016,
+"id": "8069ff84-a0a0-4294-bc0f-f88e4f2148f5",
+"title": "The Uncanny Valley"
+},
+"Lustful Sacraments": {
+"y": 2021,
+"id": "621935cb-3f04-409b-b362-9d814c10f4c0",
+"title": "Lustful Sacraments"
+}
+},
+"queried": true
+},
+"carpenter-brut": {
+"mbid": "303abdee-ffca-4685-a582-6aaaefd81b01",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": 1977,
+"albums": {
+"Trilogy": {
+"y": 2015,
+"id": "0eb6c30d-3480-40d3-b210-0e1f9fb70b19",
+"title": "TRILOGY"
+},
+"Leather Teeth": {
+"y": 2018,
+"id": "7134b4ce-c61e-41cd-9832-fd2bb8ea36b7",
+"title": "Leather Teeth"
+}
+},
+"queried": true
+},
+"gost": {
+"mbid": "73ed3b2f-6d5e-46c6-8f75-952c383f6b33",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1980,
+"albums": {},
+"queried": false
+},
+"dance-with-the-dead": {
+"mbid": "f7ab8acf-e859-468d-b335-d2dcc7671cb1",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2012,
+"albums": {},
+"queried": false
+},
+"mega-drive": {
+"mbid": "2bcee108-1442-4ac6-b020-df056cf067b4",
+"country": null,
+"gender": null,
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"dan-terminus": {
+"mbid": "b56aa45e-e0dc-45b7-a703-cc1b0f34d458",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"daniel-deluxe": {
+"mbid": "20e17bb3-4b34-48d3-bc35-d8e6638e3b4d",
+"country": null,
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"magic-sword": {
+"mbid": "87c59ab5-5f5d-46f4-87e3-c604abb2bb67",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"volkor-x": {
+"mbid": "67772db1-1868-4218-906b-e7fbf32ec574",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"hollywood-burns": {
+"mbid": "8ced4a8a-d553-4014-be12-67df65e12cb3",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"tommy-86": {
+"mbid": "1cafbb15-4595-434d-9604-3c80114a7b9a",
+"country": "FR",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"lazerpunk": {
+"mbid": "80823190-63e1-42dd-bcb4-16a0d756e52b",
+"country": "HU",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
 },
 "toro-y-moi": {
 "mbid": "3a6d6481-142d-423f-91d4-55bbfff318ed",
@@ -22388,15 +23585,6 @@
 "albums": {},
 "queried": false
 },
-"anyma": {
-"mbid": "788307a8-ca6a-4775-b9a2-8d27d2af71ce",
-"country": null,
-"gender": "male",
-"type": "Person",
-"begin": 1988,
-"albums": {},
-"queried": false
-},
 "daniel-avery": {
 "mbid": "3e7aa4a4-5b7e-46a3-a7ff-c57044fa1b64",
 "country": null,
@@ -22541,6 +23729,114 @@
 }
 },
 "queried": true
+},
+"hybrid": {
+"mbid": "9f2524e1-cda1-4304-941e-ebb448d32a16",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1993,
+"albums": {},
+"queried": false
+},
+"plump-djs": {
+"mbid": "870aaacf-ef15-4633-856b-212a1054377e",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1999,
+"albums": {},
+"queried": false
+},
+"adam-freeland": {
+"mbid": "51af3ae9-3f39-4b2c-bec3-ded427708590",
+"country": "GB",
+"gender": "male",
+"type": "Person",
+"begin": 1973,
+"albums": {},
+"queried": false
+},
+"stanton-warriors": {
+"mbid": "ba07d1f0-9839-43f5-b88e-f4b93b6b05f1",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"freq-nasty": {
+"mbid": "ad3f14d8-a34c-4fcd-aeb0-f304465b3b30",
+"country": "NZ",
+"gender": "male",
+"type": "Person",
+"begin": 1969,
+"albums": {},
+"queried": false
+},
+"evil-nine": {
+"mbid": "250b7089-69e4-43b2-bae3-a83d9f6d71bb",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1998,
+"albums": {},
+"queried": false
+},
+"ils": {
+"mbid": "16b97aaa-d7c0-469f-8c97-47c705b2d02f",
+"country": "GB",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"meat-katie": {
+"mbid": "5ab72d2c-e759-4b77-8dee-71753211c9ca",
+"country": "GB",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"hyper": {
+"mbid": "9e8718fa-514c-4814-a504-dac6875552d9",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"aquasky": {
+"mbid": "bd8f19ba-c3e9-410c-9253-e4d997a0c310",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1995,
+"albums": {},
+"queried": false
+},
+"uberzone": {
+"mbid": "b67647b3-41a4-4a7e-bd58-612160f4d533",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1972,
+"albums": {},
+"queried": false
+},
+"dj-icey": {
+"mbid": "138dd95b-9311-416e-bcdd-a80067289de6",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
 },
 "goldie": {
 "mbid": "c5393047-0c44-48eb-b5a8-070759f04371",
@@ -23149,6 +24445,114 @@
 }
 },
 "queried": true
+},
+"atari-teenage-riot": {
+"mbid": "fe404dd9-09b2-4ac8-a0e5-8da1c4027061",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 1992,
+"albums": {},
+"queried": false
+},
+"alec-empire": {
+"mbid": "d71ba53b-23b0-4870-a429-cce6f345763b",
+"country": "DE",
+"gender": "male",
+"type": "Person",
+"begin": 1972,
+"albums": {},
+"queried": false
+},
+"ec8or": {
+"mbid": "168e3ccd-91f5-480c-970a-b35171c71164",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 1995,
+"albums": {},
+"queried": false
+},
+"christoph-de-babalon": {
+"mbid": "96ef39a7-578d-4446-8a27-04e1d3c52484",
+"country": "DE",
+"gender": "male",
+"type": "Person",
+"begin": 1973,
+"albums": {},
+"queried": false
+},
+"shizuo": {
+"mbid": "7896db61-cbbf-4d7b-9b76-8ef45978608c",
+"country": "DE",
+"gender": "male",
+"type": "Person",
+"begin": 1973,
+"albums": {},
+"queried": false
+},
+"hanin-elias": {
+"mbid": "e8b9f2dd-b197-47a6-81d5-7f5850e18b37",
+"country": "DE",
+"gender": "female",
+"type": "Person",
+"begin": 1972,
+"albums": {},
+"queried": false
+},
+"nic-endo": {
+"mbid": "433cebcc-b3b3-4516-99ae-63aa991b1401",
+"country": "DE",
+"gender": "female",
+"type": "Person",
+"begin": 1976,
+"albums": {},
+"queried": false
+},
+"cobra-killer": {
+"mbid": "6f9cd8ed-7b45-4ad8-9844-8b3249165156",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"lolita-storm": {
+"mbid": "7a2d7204-28f4-46a9-9ad5-ce6f5582b7bb",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1999,
+"albums": {},
+"queried": false
+},
+"the-mad-capsule-markets": {
+"mbid": "e93424ae-bf3b-426a-952f-cb89bde5db0c",
+"country": "JP",
+"gender": null,
+"type": "Group",
+"begin": 1985,
+"albums": {},
+"queried": false
+},
+"ambassador21": {
+"mbid": "e817ae8c-e3c3-423f-ba5b-d64cb76068e8",
+"country": "BY",
+"gender": null,
+"type": "Group",
+"begin": 2001,
+"albums": {},
+"queried": false
+},
+"machine-girl": {
+"mbid": "c7df5ec5-380a-40f9-856f-28fb4a33d946",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2012,
+"albums": {},
+"queried": false
 },
 "noisia": {
 "mbid": "ec22a32b-acab-432e-a88c-ffe6ae68fa16",
@@ -24318,6 +25722,96 @@
 "albums": {},
 "queried": false
 },
+"tnght": {
+"mbid": "1fdf897c-54c5-4721-9e59-a0ad8b5e006e",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 2008,
+"albums": {},
+"queried": false
+},
+"baauer": {
+"mbid": "61a54a1e-3fa1-4ccc-bfc2-86c1a27e27de",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1989,
+"albums": {},
+"queried": false
+},
+"rl-grime": {
+"mbid": "c046b587-5e98-4631-a5c0-e5d8e18d6b13",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"flosstradamus": {
+"mbid": "8ca3f991-47c7-4506-8fa2-327e376c71b4",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2006,
+"albums": {},
+"queried": false
+},
+"yellow-claw": {
+"mbid": "759abafc-c4eb-4018-8554-f29a9d842779",
+"country": "NL",
+"gender": null,
+"type": "Group",
+"begin": 2010,
+"albums": {},
+"queried": false
+},
+"alison-wonderland": {
+"mbid": "a6a4960c-dafe-43ea-b431-7d2dddd8cc1e",
+"country": "AU",
+"gender": "female",
+"type": "Person",
+"begin": 1986,
+"albums": {},
+"queried": false
+},
+"what-so-not": {
+"mbid": "e840a9e5-4b73-486a-a47d-790d5096dd1f",
+"country": "AU",
+"gender": null,
+"type": "Group",
+"begin": 2010,
+"albums": {},
+"queried": false
+},
+"troyboi": {
+"mbid": "1f04b3bf-61cb-4dbd-a35d-139fc0c76f2e",
+"country": null,
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"keys-n-krates": {
+"mbid": "1ed5c328-840d-43b6-8455-8d1b4e7f3080",
+"country": "CA",
+"gender": null,
+"type": "Group",
+"begin": 2008,
+"albums": {},
+"queried": false
+},
+"ekali": {
+"mbid": "f62a6ac4-664b-4035-9ab1-0b3ab8e1773e",
+"country": null,
+"gender": "male",
+"type": "Person",
+"begin": 1991,
+"albums": {},
+"queried": false
+},
 "flume": {
 "mbid": "35fd8d42-b4a6-4414-9827-8766bd0daa3c",
 "country": "AU",
@@ -24810,6 +26304,78 @@
 }
 },
 "queried": true
+},
+"dj-technics": {
+"mbid": "cc4db314-d093-4d27-bcbf-4e8d6f27b881",
+"country": null,
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"blaqstarr": {
+"mbid": "cafd4cea-c10a-4138-987d-5d43ea098486",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": 1985,
+"albums": {},
+"queried": false
+},
+"dj-sliink": {
+"mbid": "a47a8e52-6a1c-4a2d-88ba-b6ccc5f2a415",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"nadus": {
+"mbid": "c8a361ac-d90a-4d19-b846-8cff3f7d5a59",
+"country": null,
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"uniiqu3": {
+"mbid": "3b4dcae0-6d33-489f-8923-daea4f512cac",
+"country": null,
+"gender": "female",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"tt-the-artist": {
+"mbid": "5a82b8fb-a335-4641-8669-c3c917e52e0f",
+"country": null,
+"gender": "female",
+"type": "Person",
+"begin": 1984,
+"albums": {},
+"queried": false
+},
+"cookiee-kawaii": {
+"mbid": "00f6b815-8ee6-4c23-b157-18fe3506a186",
+"country": null,
+"gender": "female",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"bandmanrill": {
+"mbid": "0c731bc3-4403-4e08-9d51-69cedf3a71f9",
+"country": "US",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
 },
 "major-lazer": {
 "mbid": "75be165a-ad83-4d12-bd28-f589a15c479f",
@@ -54675,6 +56241,69 @@
 "albums": {},
 "queried": false
 },
+"banda-calypso": {
+"mbid": "49c2fb4d-5bb4-4b88-834e-79431dcfab08",
+"country": "BR",
+"gender": null,
+"type": "Group",
+"begin": 1999,
+"albums": {},
+"queried": false
+},
+"gaby-amarantos": {
+"mbid": "a77cacbe-e6ea-449f-9f13-a6de0b35b9b2",
+"country": "BR",
+"gender": "female",
+"type": "Person",
+"begin": 1978,
+"albums": {},
+"queried": false
+},
+"gang-do-eletro": {
+"mbid": "88574148-1d4b-4066-9e79-50e65dbefdad",
+"country": "BR",
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"banda-uo": {
+"mbid": "15d55c10-aee2-4669-9074-e9b14ad6244a",
+"country": "BR",
+"gender": null,
+"type": "Group",
+"begin": 2010,
+"albums": {},
+"queried": false
+},
+"jaloo": {
+"mbid": "7b962f00-99d1-4c1f-a3d9-65cf896e997a",
+"country": "BR",
+"gender": "male",
+"type": "Person",
+"begin": 1987,
+"albums": {},
+"queried": false
+},
+"joelma": {
+"mbid": "76ea8cba-eb69-4f64-97a0-ef7751e31887",
+"country": "BR",
+"gender": "female",
+"type": "Person",
+"begin": 1974,
+"albums": {},
+"queried": false
+},
+"viviane-batidao": {
+"mbid": "091d2c1f-174f-4bcb-94e1-532348878441",
+"country": "BR",
+"gender": null,
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
 "soda-stereo": {
 "mbid": "3f8a5e5b-c24b-4068-9f1c-afad8829e06b",
 "country": "AR",
@@ -57818,6 +59447,51 @@
 "patrick-victor": {
 "mbid": "931a9fd1-1461-4e65-a5a4-a485e5c7c8fe",
 "country": "SC",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"jay-mitta": {
+"mbid": "4fe5b990-7bcf-4023-b77b-3e4535daa652",
+"country": "TZ",
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"sisso": {
+"mbid": "46907a32-4368-487d-91d7-d3bd29279d70",
+"country": null,
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"bamba-pana": {
+"mbid": "1b05e94c-18d5-4f06-968d-bd523c4b9e53",
+"country": "TZ",
+"gender": null,
+"type": null,
+"begin": null,
+"albums": {},
+"queried": false
+},
+"duke": {
+"mbid": "c59d9609-4537-41da-913b-7bb9948e5276",
+"country": null,
+"gender": "male",
+"type": "Person",
+"begin": null,
+"albums": {},
+"queried": false
+},
+"dj-travella": {
+"mbid": "442b1a18-542b-4bad-aec0-2323aa6e9ddf",
+"country": "TZ",
 "gender": "male",
 "type": "Person",
 "begin": null,
