@@ -5,7 +5,7 @@
 Évolutions de Musica Incognita, version par version. Le numéro x.y vient du dernier tag git `vX.Y.0` ; le troisième
 chiffre compte les commits publiés depuis ce tag (voir les paramètres du site).
 
-## 4.3.0 (non publiée)
+## 4.3.0 (2027-01-01)
 
 - Les musiques électroniques sont rangées en trois familles : « House, Techno & Dance » (nouvelle, avec l'Eurodance, qui quitte Pop), « Électronique » (ambient, IDM, trip-hop, synthwave…) et « Drum & bass, Bass music », qui réunit les deux. Toujours 22 familles ; les adresses des artistes ne changent pas.
 - Neuf sous-genres trop larges sont divisés en dix-neuf, avec 84 artistes de plus : progressive house et tech house, microhouse et minimal techno, goa trance et psytrance, electro house et EDM, kwaito, gqom et afro house ; et, tirés d'un plus grand, techno industrielle, popcorn roumain, kuduro & batida et cumbia digitale.
