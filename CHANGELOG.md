@@ -5,6 +5,10 @@
 Changes to Musica Incognita, version by version. The x.y number comes from the latest git tag `vX.Y.0`; the third
 number counts the commits published since that tag (see the site's settings).
 
+## 4.3.0 (unreleased)
+
+- Electronic music is arranged in three families: “House, Techno & Dance” (new, with Eurodance, which leaves Pop), “Electronic” (ambient, IDM, trip-hop, synthwave…) and “Drum & bass, Bass music”, which brings the two together. Still 22 families; the addresses of the subgenres and artists do not change.
+
 ## 4.2.x (published continuously since 2026-12-31)
 
 - A second country for 38 artists and 4 composers missed by the check of 4.2.0 (Rezz: Canada and Ukraine; Neneh Cherry: Sweden and United Kingdom; 2 Unlimited: Netherlands and Belgium; Beethoven: Germany and Austria).

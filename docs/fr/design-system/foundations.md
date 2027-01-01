@@ -113,7 +113,7 @@ classement) sont déclarées dans le `:root` de `src/style.css`. Aucun attribut 
   (240 à 300°). Pour les verts et cyans (120 à 235°), l'aplat clair est limité à une clarté de 0,80 et une chroma de
   0,15, pour éviter un effet fluo. Une famille peut imposer l'aplat clair (`light: true`, comme la pop et la pop asiatique)
   ou sa clarté, pour le texte et l'aplat (`l`, cas du jazz : 0,42, plus foncé, à mi-chemin du blues et de la soul) ;
-- certaines familles utilisent un **ton** fixe plutôt qu'une couleur vive (`TONES`) : noir (metal), bordeaux (hard rock, heavy metal & grunge, entre le rouge du rock et le noir du metal ; fonds un peu moins teintés), marron (Hip-Hop, Rap, R&B), bleu jean (country & folk), olive (bass music), pétrole (Moyen-Orient), gris (expérimental & BO, plus clair que le noir du metal). L'aplat noir s'éclaircit
+- certaines familles utilisent un **ton** fixe plutôt qu'une couleur vive (`TONES`) : noir (metal), bordeaux (hard rock, heavy metal & grunge, entre le rouge du rock et le noir du metal ; fonds un peu moins teintés), marron (Hip-Hop, Rap, R&B), bleu jean (country & folk), olive (drum & bass, bass music), pétrole (Moyen-Orient), gris (expérimental & BO, plus clair que le noir du metal). L'aplat noir s'éclaircit
   un peu en thème sombre ;
 - les liens dans la couleur d'une famille sont en graisse medium (`--fw-medium`), quelle que soit la famille, sauf ceux du fil
   d'Ariane et du pied de page.
@@ -125,11 +125,11 @@ fond `--box`). Les familles à ton n'y figurent pas.
 
 **Organisation à l'accueil** (`FAM_COLS`) : trois colonnes fixes de sept, huit et sept familles, chacune dans une gamme :
 1. rouge vers indigo, puis bleu jean : guitares, blues, jazz et country ;
-2. marron, rose, rose corail, violet et jaune : rap (la plus grande famille, en tête), pop, pop asiatique, soul, puis électronique ;
+2. marron, rose, rose corail, violet, jaune acide (house, techno et dance : le smiley de l'acid house), jaune et olive : rap (la plus grande famille, en tête), pop, pop asiatique, soul, puis les trois familles électroniques ;
 3. vert vers turquoise et bleu azur : musiques du monde, puis gris : expérimental et BO.
 
 Sur deux colonnes, celle du milieu est coupée après Soul & Funk : le rap, la pop et la soul finissent la première colonne
-(12 familles), l'électronique commence la seconde (10).
+(12 familles), la house, la techno et la dance commencent la seconde (10).
 
 Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 
@@ -147,9 +147,9 @@ Valeurs lues dans la page rendue (thème clair pour l'aplat) :
 | 2 | Pop asiatique | `asian-pop` | 12° | vive, aplat clair imposé | `oklch(0.455 0.176 12)` | `oklch(0.75 0.149 12)` | `oklch(0.74 0.157 12)` | encre `--ink` |
 | 2 | Chanson & Pop francophone | `french-chanson-pop` | 328° | vive | `oklch(0.455 0.203 328)` | `oklch(0.75 0.180 328)` | `oklch(0.75 0.250 328)` | encre `--ink` |
 | 2 | Soul & Funk | `soul-funk` | 308° | vive | `oklch(0.455 0.210 308)` | `oklch(0.75 0.163 308)` | `oklch(0.57 0.283 308)` | blanc `--on-fc` |
+| 2 | House, Techno & Dance | `house-techno-dance` | 115° | vive | `oklch(0.455 0.100 115)` | `oklch(0.75 0.165 115)` | `oklch(0.9 0.198 115)` | encre `--ink` |
 | 2 | Électronique | `electronic` | 95° | vive | `oklch(0.455 0.091 95)` | `oklch(0.75 0.149 95)` | `oklch(0.88 0.175 95)` | encre `--ink` |
-| 2 | Drum & bass | `drum-bass` | 112° | vive | `oklch(0.455 0.098 112)` | `oklch(0.75 0.161 112)` | `oklch(0.9 0.193 112)` | encre `--ink` |
-| 2 | Bass music | `bass-music` | 105° | ton « olive » | `oklch(.415 .09 105)` | `oklch(.80 .10 105)` | `oklch(.45 .09 105)` | blanc `--on-fc` |
+| 2 | Drum & bass, Bass music | `drum-bass` | 105° | ton « olive » | `oklch(.415 .09 105)` | `oklch(.80 .10 105)` | `oklch(.45 .09 105)` | blanc `--on-fc` |
 | 3 | Reggae & Caraïbes | `reggae-caribbean` | 190° | vive | `oklch(0.455 0.076 190)` | `oklch(0.75 0.126 190)` | `oklch(0.8 0.134 190)` | encre `--ink` |
 | 3 | Amérique latine | `latin-america` | 165° | vive | `oklch(0.455 0.093 165)` | `oklch(0.75 0.153 165)` | `oklch(0.74 0.150 165)` | encre `--ink` |
 | 3 | Afrique | `africa` | 146° | vive | `oklch(0.455 0.135 146)` | `oklch(0.75 0.180 146)` | `oklch(0.7 0.150 146)` | encre `--ink` |

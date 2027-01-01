@@ -22,13 +22,13 @@ soul-funk < blues, jazz
 reggae-caribbean < reggae-caribbean:trad, africa:trad, soul-funk
 rock < blues, country-folk, soul-funk
 hip-hop-rap-rnb < soul-funk, jazz
-electronic < soul-funk, experimental-soundtracks
+electronic < experimental-soundtracks, rock
+house-techno-dance < soul-funk, electronic
 hard-rock-heavy-metal-grunge < rock, blues
 punk < rock
 metal < hard-rock-heavy-metal-grunge, punk
 pop < rock, soul-funk, jazz
-drum-bass < electronic, reggae-caribbean, hip-hop-rap-rnb
-bass-music < drum-bass, electronic, reggae-caribbean
+drum-bass < house-techno-dance, reggae-caribbean, hip-hop-rap-rnb
 asian-pop < middle-east-maghreb-asia:trad, pop, rock
 french-chanson-pop < pop, rock
 latin-america < latin-america:trad, africa:trad, rock
@@ -171,27 +171,19 @@ post-hardcore < hardcore-punk, post-punk
 midwest-emo < post-hardcore
 screamo-skramz < midwest-emo, post-hardcore
 
-# Électronique
-berlin-school-cosmic-music < krautrock, electronic-pioneers
-ambient < berlin-school-cosmic-music, minimalism
-kankyo-ongaku < ambient
+# House, techno et dance
 italo-disco < disco, hi-nrg
 balearic-cosmic-disco < italo-disco, chicago-house
-nu-disco-french-electro < french-touch, italo-disco
-french-touch < chicago-house, disco
-electroclash < synth-pop, italo-disco
-minimal-synth < post-punk, new-wave
-ebm-electro-industrial < industrial-music, minimal-synth
-aggrotech-electro-industrial < ebm-electro-industrial
-electro-detroit-miami < old-school-hip-hop, krautrock
 freestyle < electro-detroit-miami, synth-pop
+electro-detroit-miami < old-school-hip-hop, krautrock
 chicago-house < disco, hi-nrg
 acid-house < chicago-house
 new-york-house-garage-house < chicago-house, disco, gospel
 deep-house < chicago-house, new-york-house-garage-house
+french-touch < chicago-house, disco
 progressive-house-tech-house < deep-house, trance
-lo-fi-house-outsider-house < deep-house
 microhouse-minimal < deep-house, glitch-microsound
+lo-fi-house-outsider-house < deep-house
 detroit-techno < electro-detroit-miami, chicago-house
 european-techno < detroit-techno, acid-house
 dub-techno < european-techno, dub-jamaica
@@ -199,7 +191,22 @@ trance < european-techno, berlin-school-cosmic-music
 goa-psytrance < trance, acid-house
 gabber-hardcore < european-techno
 hardstyle-happy-hardcore < gabber-hardcore, trance
+eurodance < hi-nrg, chicago-house
 big-beat < breakbeat-hardcore-uk-rave, acid-house
+electroclash < synth-pop, italo-disco
+nu-disco-french-electro < french-touch, italo-disco
+edm-electro-house < progressive-house-tech-house, french-touch
+big-room-house < edm-electro-house, trance
+tropical-house < deep-house, balearic-cosmic-disco
+deconstructed-club < grime, idm
+
+# Électronique
+berlin-school-cosmic-music < krautrock, electronic-pioneers
+ambient < berlin-school-cosmic-music, minimalism
+kankyo-ongaku < ambient
+minimal-synth < post-punk, new-wave
+ebm-electro-industrial < industrial-music, minimal-synth
+aggrotech-electro-industrial < ebm-electro-industrial
 90s-uk-electronica-rave < acid-house, breakbeat-hardcore-uk-rave
 idm < detroit-techno, ambient
 trip-hop < golden-age-hip-hop, dub-jamaica
@@ -211,12 +218,8 @@ chillwave < hypnagogic-pop, synth-pop
 vaporwave < hypnagogic-pop, plunderphonics-sound-collage
 witch-house < memphis-rap, coldwave-darkwave
 2010s-melodic-electronic < idm, post-dubstep-future-garage
-edm-electro-house < progressive-house-tech-house, french-touch
-big-room-house < edm-electro-house, trance
-tropical-house < deep-house, balearic-cosmic-disco
-deconstructed-club < grime, idm
 
-# Drum & bass
+# Drum & bass et bass music
 breakbeat-hardcore-uk-rave < acid-house, golden-age-hip-hop
 jungle < breakbeat-hardcore-uk-rave, dancehall
 intelligent-dnb < jungle, ambient
@@ -227,8 +230,6 @@ neurofunk < techstep
 liquid-funk < intelligent-dnb
 jump-up < jungle
 halftime-minimal-dnb < neurofunk, dubstep
-
-# Bass music
 uk-garage-2-step < new-york-house-garage-house, jungle
 grime < uk-garage-2-step, jungle
 dubstep < uk-garage-2-step, uk-dub-steppers
@@ -404,7 +405,6 @@ sophisti-pop < new-wave, quiet-storm-boogie
 art-pop < art-rock, baroque-pop-sunshine-pop
 new-age-celtic-music < ambient, irish-celtic-folk
 90s-pop < 80s-pop
-eurodance < hi-nrg, chicago-house
 80s-singer-songwriters < 70s-singer-songwriters
 90s-singer-songwriters < 80s-singer-songwriters
 90s-women-singer-songwriters < 80s-singer-songwriters

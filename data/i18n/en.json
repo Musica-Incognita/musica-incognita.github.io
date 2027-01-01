@@ -5,9 +5,9 @@
   "hard-rock-heavy-metal-grunge": "Hard rock, Heavy metal & Grunge",
   "metal": "Metal",
   "punk": "Punk",
+  "house-techno-dance": "House, Techno & Dance",
   "electronic": "Electronic",
-  "drum-bass": "Drum & bass",
-  "bass-music": "Bass music",
+  "drum-bass": "Drum & bass, Bass music",
   "hip-hop-rap-rnb": "Hip-Hop, Rap, R&B",
   "soul-funk": "Soul & Funk",
   "jazz": "Jazz",
@@ -529,18 +529,6 @@
    "Screamo & skramz",
    "Emotional hardcore pushed to screaming: short songs, breakdowns, despair."
   ],
-  "berlin-school-cosmic-music": [
-   "Berlin School & cosmic music",
-   "Hypnotic sequencers, Moog pads: the synthetic cosmos."
-  ],
-  "ambient": [
-   "Ambient",
-   "Furniture music and soundscapes: as ignorable as it is interesting."
-  ],
-  "kankyo-ongaku": [
-   "Japanese ambient (kankyō ongaku)",
-   "Japan's 1980s 'environmental music', recently rediscovered."
-  ],
   "italo-disco": [
    "Italo disco",
    "Italian synth disco: vocoders, naive melodies and arpeggiators."
@@ -549,37 +537,13 @@
    "Balearic & cosmic disco",
    "Slowed, dreamy disco from Ibiza and Norway: guitars, floating synths and sunsets."
   ],
-  "nu-disco-french-electro": [
-   "Nu-disco & French electro (Ed Banger)",
-   "The filtered, saturated Paris sound and French Touch 2.0."
-  ],
-  "french-touch": [
-   "French touch",
-   "French filter house: disco samples, compressors, Paris and Versailles."
-  ],
-  "electroclash": [
-   "Electroclash",
-   "80s synths, cold voices, irony and trashy glamour: the electro-pop of New York, Munich and Berlin clubs."
-  ],
-  "minimal-synth": [
-   "Minimal synth",
-   "Cheap synths, drum machines and cold voices: the home-made cold wave of early-80s cassettes."
-  ],
-  "ebm-electro-industrial": [
-   "EBM & electro-industrial",
-   "Electronic Body Music: martial sequences, barked vocals, a dark dancefloor."
-  ],
-  "aggrotech-electro-industrial": [
-   "Aggrotech & electro-industrial",
-   "EBM made more aggressive: distorted vocals, martial rhythms, dark pads."
+  "freestyle": [
+   "Freestyle",
+   "Latin electro-pop from New York and Miami: electro drum machines, synths and romantic choruses."
   ],
   "electro-detroit-miami": [
    "Electro (Detroit & Miami)",
    "The TR-808 and robotic funk: from Planet Rock to Drexciya."
-  ],
-  "freestyle": [
-   "Freestyle",
-   "Latin electro-pop from New York and Miami: electro drum machines, synths and romantic choruses."
   ],
   "chicago-house": [
    "Chicago house",
@@ -597,17 +561,21 @@
    "Deep house",
    "Introspective house: jazz chords, warm bass, unhurried tempo."
   ],
+  "french-touch": [
+   "French touch",
+   "French filter house: disco samples, compressors, Paris and Versailles."
+  ],
   "progressive-house-tech-house": [
    "Progressive house & tech house",
    "Slow builds, pads and hypnotic grooves: the house of long sets, from Sasha to Eric Prydz."
   ],
-  "lo-fi-house-outsider-house": [
-   "Lo-fi house & outsider house",
-   "Dusty, saturated house that sounds taped, between melancholy and nostalgia."
-  ],
   "microhouse-minimal": [
    "Microhouse & minimal",
    "House and techno stripped to the bone, clicks and textures: Cologne, Berlin, Montreal."
+  ],
+  "lo-fi-house-outsider-house": [
+   "Lo-fi house & outsider house",
+   "Dusty, saturated house that sounds taped, between melancholy and nostalgia."
   ],
   "detroit-techno": [
    "Detroit techno",
@@ -637,9 +605,61 @@
    "Hard dance (hardstyle & happy hardcore)",
    "Distorted kicks, euphoric melodies and fast tempos: the hard dance music of the Netherlands, Germany and the UK."
   ],
+  "eurodance": [
+   "Eurodance",
+   "Four-on-the-floor kicks, choruses sung by women, rapped verses: the European hits of the 90s."
+  ],
   "big-beat": [
    "Big beat",
    "Massive breakbeats, rock and rave samples, stadium hits."
+  ],
+  "electroclash": [
+   "Electroclash",
+   "80s synths, cold voices, irony and trashy glamour: the electro-pop of New York, Munich and Berlin clubs."
+  ],
+  "nu-disco-french-electro": [
+   "Nu-disco & French electro (Ed Banger)",
+   "The filtered, saturated Paris sound and French Touch 2.0."
+  ],
+  "edm-electro-house": [
+   "EDM & electro house",
+   "Dance music for giant festivals: drops, supersaws, Las Vegas and Tomorrowland."
+  ],
+  "big-room-house": [
+   "Big room house",
+   "House for the biggest stages: long build-ups, a silence, then a huge kick and almost nothing else."
+  ],
+  "tropical-house": [
+   "Tropical house",
+   "House goes to the beach: slower tempo, piano, flutes and marimbas, summer melodies."
+  ],
+  "deconstructed-club": [
+   "Deconstructed club",
+   "Fragmented, experimental club music: metallic textures, broken rhythms."
+  ],
+  "berlin-school-cosmic-music": [
+   "Berlin School & cosmic music",
+   "Hypnotic sequencers, Moog pads: the synthetic cosmos."
+  ],
+  "ambient": [
+   "Ambient",
+   "Furniture music and soundscapes: as ignorable as it is interesting."
+  ],
+  "kankyo-ongaku": [
+   "Japanese ambient (kankyō ongaku)",
+   "Japan's 1980s 'environmental music', recently rediscovered."
+  ],
+  "minimal-synth": [
+   "Minimal synth",
+   "Cheap synths, drum machines and cold voices: the home-made cold wave of early-80s cassettes."
+  ],
+  "ebm-electro-industrial": [
+   "EBM & electro-industrial",
+   "Electronic Body Music: martial sequences, barked vocals, a dark dancefloor."
+  ],
+  "aggrotech-electro-industrial": [
+   "Aggrotech & electro-industrial",
+   "EBM made more aggressive: distorted vocals, martial rhythms, dark pads."
   ],
   "90s-uk-electronica-rave": [
    "90s UK electronica & rave",
@@ -684,22 +704,6 @@
   "2010s-melodic-electronic": [
    "2010s melodic electronic",
    "The generation that brought electronic music back to emotion: festivals, euphoria and melancholy."
-  ],
-  "edm-electro-house": [
-   "EDM & electro house",
-   "Dance music for giant festivals: drops, supersaws, Las Vegas and Tomorrowland."
-  ],
-  "big-room-house": [
-   "Big room house",
-   "House for the biggest stages: long build-ups, a silence, then a huge kick and almost nothing else."
-  ],
-  "tropical-house": [
-   "Tropical house",
-   "House goes to the beach: slower tempo, piano, flutes and marimbas, summer melodies."
-  ],
-  "deconstructed-club": [
-   "Deconstructed club",
-   "Fragmented, experimental club music: metallic textures, broken rhythms."
   ],
   "breakbeat-hardcore-uk-rave": [
    "Breakbeat hardcore & UK rave",
@@ -1392,10 +1396,6 @@
   "90s-pop": [
    "90s pop",
    "Big voices, queens of pop, girl groups and boy bands: the pop of the CD decade."
-  ],
-  "eurodance": [
-   "Eurodance",
-   "Four-on-the-floor kicks, choruses sung by women, rapped verses: the European hits of the 90s."
   ],
   "80s-singer-songwriters": [
    "80s singer-songwriters",

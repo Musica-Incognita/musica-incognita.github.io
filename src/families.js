@@ -6,8 +6,8 @@
 // 1st column, from red to indigo: rock red, hard rock, heavy metal & grunge burgundy (between the
 //   red and the black), metal black, punk orange, blues blue, jazz dark indigo (halfway between the blues and
 //   the soul), country & folk denim blue;
-// 2nd column, brown, pink, purple and yellow: Hip-Hop, Rap, R&B brown, pop pink, Asian pop coral pink, French chanson magenta, soul & funk purple, electronic yellow, drum & bass yellow-green,
-//   bass music olive;
+// 2nd column, brown, pink, purple and yellow: Hip-Hop, Rap, R&B brown, pop pink, Asian pop coral pink, French chanson magenta, soul & funk purple, house, techno & dance acid yellow
+//   (the smiley of acid house), electronic yellow, drum & bass and bass music olive;
 // 3rd column, from green to azure blue: Africa green, Latin America emerald, reggae turquoise, Western & Northern Europe teal,
 //   Eastern Europe & Balkans azure blue,
 //   Middle East & Asia petrol, experimental & soundtracks grey.
@@ -15,8 +15,8 @@
 // l: lightness imposed (light text and solid area).
 const FAM_COLOR = { rock: { h: 25 }, 'hard-rock-heavy-metal-grunge': { h: 20, tone: 'burgundy' }, metal: { h: 0, tone: 'black' }, punk: { h: 50 }, 'country-folk': { h: 250, tone: 'denim' },
   'soul-funk': { h: 308 }, jazz: { h: 286, l: .42 }, blues: { h: 264 },
-  pop: { h: 352, light: true }, 'asian-pop': { h: 12, light: true }, 'french-chanson-pop': { h: 328 }, electronic: { h: 95 }, 'drum-bass': { h: 112 },
-  'bass-music': { h: 105, tone: 'olive' }, 'hip-hop-rap-rnb': { h: 55, tone: 'brown' },
+  pop: { h: 352, light: true }, 'asian-pop': { h: 12, light: true }, 'french-chanson-pop': { h: 328 }, 'house-techno-dance': { h: 115 }, electronic: { h: 95 },
+  'drum-bass': { h: 105, tone: 'olive' }, 'hip-hop-rap-rnb': { h: 55, tone: 'brown' },
   africa: { h: 146 }, 'latin-america': { h: 165 }, 'reggae-caribbean': { h: 190 }, 'western-northern-europe': { h: 212 }, 'eastern-europe-balkans': { h: 234 },
   'middle-east-maghreb-asia': { h: 195, tone: 'petrol' }, 'experimental-soundtracks': { h: 0, tone: 'grey' } };
 const FAMC = Object.fromEntries(DB.families.map((f, i) => [f.id, FAM_COLOR[f.id] || { h: (i * 137) % 360 }]));
@@ -37,7 +37,7 @@ const bestSolid = (h, l0, l1, ok, cap = 1) => { let best = null; for (let l = l0
 const solid = (h, preferLight) => { const green = h >= 120 && h <= 235, dark = bestSolid(h, .40, .60, y => .905 / (y + .05) >= 4.5), light = green ? bestSolid(h, .66, .80, y => (y + .05) / .0587 >= 7, .15) : bestSolid(h, .66, .90, y => (y + .05) / .0587 >= 7);
   const useLight = light && (preferLight || ((!dark || light.c >= .8 * dark.c) && !(h >= 240 && h <= 300)));
   const p = useLight ? light : dark; return { css: `oklch(${p.l} ${p.c.toFixed(3)} ${h})`, ink: useLight }; };
-// tones: black (metal), burgundy (hard rock, heavy metal & grunge: backgrounds slightly less tinted, k), brown (Hip-Hop, Rap, R&B), denim blue (country), olive (bass music), petrol (Middle East), grey (experimental & soundtracks); the solid black gets a little lighter in the dark theme to stay visible
+// tones: black (metal), burgundy (hard rock, heavy metal & grunge: backgrounds slightly less tinted, k), brown (Hip-Hop, Rap, R&B), denim blue (country), olive (drum & bass, bass music), petrol (Middle East), grey (experimental & soundtracks); the solid black gets a little lighter in the dark theme to stay visible
 const TONES = { black: h => ({ fcl: 'oklch(.265 0 0)', fcd: 'oklch(.84 0 0)', fsl: 'oklch(.20 0 0)', fsd: 'oklch(.34 0 0)' }),
   burgundy: h => ({ fcl: `oklch(.385 .155 ${h})`, fcd: `oklch(.75 .12 ${h})`, fsl: `oklch(.39 .148 ${h})`, fsd: `oklch(.41 .15 ${h})`, k: .75 }),
   grey: h => ({ fcl: 'oklch(.435 0 0)', fcd: 'oklch(.77 0 0)', fsl: 'oklch(.53 0 0)', fsd: 'oklch(.53 0 0)' }),
@@ -70,7 +70,7 @@ const famVars = c => { const { h, tone, light, l } = typeof c === 'number' ? { h
 // then rap, pop, soul and electronic, then music of the world. The middle column is in two groups: on three columns, one below
 // the other; on two, rap, pop and soul end the first, electronic starts the second. A family missing from the table goes last.
 const FAM_COLS = [['rock', 'hard-rock-heavy-metal-grunge', 'metal', 'punk', 'blues', 'jazz', 'country-folk'],
-  ['hip-hop-rap-rnb', 'pop', 'asian-pop', 'french-chanson-pop', 'soul-funk'], ['electronic', 'drum-bass', 'bass-music'],
+  ['hip-hop-rap-rnb', 'pop', 'asian-pop', 'french-chanson-pop', 'soul-funk'], ['house-techno-dance', 'electronic', 'drum-bass'],
   ['reggae-caribbean', 'latin-america', 'africa', 'middle-east-maghreb-asia', 'western-northern-europe', 'eastern-europe-balkans', 'experimental-soundtracks']];
 
 // ---------- icons ----------
@@ -80,9 +80,9 @@ const FAM_ICO = {
   'hard-rock-heavy-metal-grunge': '<rect x="4" y="2.5" width="16" height="19" rx="1.5"/><path d="M4 8h16"/><circle cx="12" cy="14.8" r="4"/><circle cx="12" cy="14.8" r="1.2" fill="currentColor" stroke="none"/><circle cx="7.5" cy="5.3" r="1" fill="currentColor" stroke="none"/><circle cx="10.5" cy="5.3" r="1" fill="currentColor" stroke="none"/><circle cx="13.5" cy="5.3" r="1" fill="currentColor" stroke="none"/><circle cx="16.5" cy="5.3" r="1" fill="currentColor" stroke="none"/>',
   'metal': '<path d="M5 14.5V3.7a1.6 1.6 0 0 1 3.2 0V10M15.8 10V4.7a1.6 1.6 0 0 1 3.2 0V15c0 4.2-2.7 7-7 7s-7-2.8-7-7"/><path d="M8.2 12.8v-2.7a1.9 1.9 0 0 1 3.8 0v2.7M12 10.1a1.9 1.9 0 0 1 3.8 0v4"/><path d="M5.2 13.7c.5-.6 1.2-.9 2-.9h5.6a1.7 1.7 0 0 1 0 3.4H10c0 1.5-.6 2.5-1.6 3.2"/>',
   'punk': '<circle cx="12" cy="12.5" r="8.7"/><path d="M5.5 22.5 12.3 2l6.2 20.5M2 15.3l20-1.6" stroke-width="2"/>',
+  'house-techno-dance': '<circle cx="12" cy="12" r="9.5"/><path d="M6.6 13.6c.7 2.7 2.8 4.3 5.4 4.3s4.700-1.600 5.400-4.300"/><ellipse cx="9" cy="8.8" rx="1.1" ry="2" fill="currentColor" stroke="none"/><ellipse cx="15" cy="8.8" rx="1.1" ry="2" fill="currentColor" stroke="none"/>',
   'electronic': '<rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="M7 7.5v9M12 7.5v9M17 7.5v9"/><path d="M5.3 13.5h3.4M10.3 9.8h3.4M15.3 12h3.4" stroke-width="3"/>',
   'drum-bass': '<ellipse cx="12" cy="11" rx="8.5" ry="3.3"/><path d="M3.5 11v6.2c0 1.8 3.8 3.3 8.5 3.3s8.5-1.5 8.5-3.3V11M7.5 14v5.8M16.5 14v5.8M12 14.3v6"/><path d="M9.5 10 3.5 2.8M14.5 10l6-7.2"/>',
-  'bass-music': '<circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="5.8"/><circle cx="12" cy="12" r="2.3" fill="currentColor" stroke="none"/>',
   'hip-hop-rap-rnb': '<rect x="2" y="8" width="20" height="12.5" rx="2"/><path d="M6 8V5.5A1.5 1.5 0 0 1 7.5 4h9A1.5 1.5 0 0 1 18 5.5V8"/><circle cx="7.2" cy="14.8" r="2.7"/><circle cx="16.8" cy="14.8" r="2.7"/><path d="M11 11.3h2"/>',
   'soul-funk': '<path d="M11 1v3.5M9.6 4.5h2.8"/><circle cx="11" cy="13" r="8.5"/><path d="M3.4 9.3h15.2M2.5 13h17M3.4 16.7h15.2M11 4.5c-5 4.7-5 12.3 0 17M11 4.5c5 4.7 5 12.3 0 17" stroke-width="1.3"/><path d="M20.3 1.5l.8 2.1 2.1.8-2.1.8-.8 2.1-.8-2.1-2.1-.8 2.1-.8z" fill="currentColor" stroke="none"/>',
   'jazz': '<path d="M4 4.5c1-1.3 5.3-2.2 6.3.5.3.8.2 1.6.2 2.5v8.3c0 1.2.8 2 1.9 2s1.9-.8 1.9-2v-3.3L13 9.5h8l-1.7 3v3.3c0 3.7-3 6.2-6.9 6.2s-6.7-2.5-6.7-6.2V7"/><circle cx="8" cy="10.5" r="1" fill="currentColor" stroke="none"/><circle cx="8" cy="13.7" r="1" fill="currentColor" stroke="none"/>',

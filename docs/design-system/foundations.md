@@ -112,7 +112,7 @@ attribute is used.
   greens and cyans (120 to 235°), the light fill is limited to a lightness of 0.80 and a chroma of 0.15, to avoid a
   fluorescent effect. A family can force the light fill (`light: true`, as pop and Asian pop do)
   or its lightness, text and fill alike (`l`, as jazz does: 0.42, darker, halfway between blues and soul);
-- some families use a fixed **tone** rather than a vivid colour (`TONES`): black (metal), burgundy (hard rock, heavy metal & grunge, between the red of rock and the black of metal; slightly less tinted backgrounds), brown (Hip-Hop, Rap, R&B), denim blue (country & folk), olive (bass music), petrol (Middle East), grey (experimental & soundtracks, lighter than the black of metal). The black fill gets slightly lighter in the dark
+- some families use a fixed **tone** rather than a vivid colour (`TONES`): black (metal), burgundy (hard rock, heavy metal & grunge, between the red of rock and the black of metal; slightly less tinted backgrounds), brown (Hip-Hop, Rap, R&B), denim blue (country & folk), olive (drum & bass, bass music), petrol (Middle East), grey (experimental & soundtracks, lighter than the black of metal). The black fill gets slightly lighter in the dark
   theme;
 - links in a family's colour are in medium weight (`--fw-medium`), whatever the family, except those in the breadcrumb and the footer.
 
@@ -123,11 +123,11 @@ by hue starting from red, under the home page band and the page bands other than
 
 **Arrangement on the home page** (`FAM_COLS`): three fixed columns of seven, eight and seven families, each with its own range:
 1. red to indigo, then denim blue: guitars, blues, jazz and country;
-2. brown, pink, coral pink, purple and yellow: rap (the largest family, at the top), pop, Asian pop, soul, then electronic;
+2. brown, pink, coral pink, purple, acid yellow (house, techno and dance: the smiley of acid house), yellow and olive: rap (the largest family, at the top), pop, Asian pop, soul, then the three electronic families;
 3. green to turquoise and sky blue: music from around the world, then grey: experimental and soundtracks.
 
-On two columns, the middle one is split after Soul & Funk: rap, pop and soul end the first column (12 families), electronic
-starts the second (10).
+On two columns, the middle one is split after Soul & Funk: rap, pop and soul end the first column (12 families), house,
+techno and dance start the second (10).
 
 Values read in the rendered page (light theme for the fill):
 
@@ -145,9 +145,9 @@ Values read in the rendered page (light theme for the fill):
 | 2 | Asian pop | `asian-pop` | 12° | vivid, light fill forced | `oklch(0.455 0.176 12)` | `oklch(0.75 0.149 12)` | `oklch(0.74 0.157 12)` | ink `--ink` |
 | 2 | French chanson & Pop | `french-chanson-pop` | 328° | vivid | `oklch(0.455 0.203 328)` | `oklch(0.75 0.180 328)` | `oklch(0.75 0.250 328)` | ink `--ink` |
 | 2 | Soul & Funk | `soul-funk` | 308° | vivid | `oklch(0.455 0.210 308)` | `oklch(0.75 0.163 308)` | `oklch(0.57 0.283 308)` | white `--on-fc` |
+| 2 | House, Techno & Dance | `house-techno-dance` | 115° | vivid | `oklch(0.455 0.100 115)` | `oklch(0.75 0.165 115)` | `oklch(0.9 0.198 115)` | ink `--ink` |
 | 2 | Electronic | `electronic` | 95° | vivid | `oklch(0.455 0.091 95)` | `oklch(0.75 0.149 95)` | `oklch(0.88 0.175 95)` | ink `--ink` |
-| 2 | Drum & bass | `drum-bass` | 112° | vivid | `oklch(0.455 0.098 112)` | `oklch(0.75 0.161 112)` | `oklch(0.9 0.193 112)` | ink `--ink` |
-| 2 | Bass music | `bass-music` | 105° | “olive” tone | `oklch(.415 .09 105)` | `oklch(.80 .10 105)` | `oklch(.45 .09 105)` | white `--on-fc` |
+| 2 | Drum & bass, Bass music | `drum-bass` | 105° | “olive” tone | `oklch(.415 .09 105)` | `oklch(.80 .10 105)` | `oklch(.45 .09 105)` | white `--on-fc` |
 | 3 | Reggae & Caribbean | `reggae-caribbean` | 190° | vivid | `oklch(0.455 0.076 190)` | `oklch(0.75 0.126 190)` | `oklch(0.8 0.134 190)` | ink `--ink` |
 | 3 | Latin America | `latin-america` | 165° | vivid | `oklch(0.455 0.093 165)` | `oklch(0.75 0.153 165)` | `oklch(0.74 0.150 165)` | ink `--ink` |
 | 3 | Africa | `africa` | 146° | vivid | `oklch(0.455 0.135 146)` | `oklch(0.75 0.180 146)` | `oklch(0.7 0.150 146)` | ink `--ink` |

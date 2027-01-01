@@ -768,7 +768,7 @@ class Interface(PageTest):
     def test_home_page_columns(self):
         # three columns of 7, 8 and 7 families; two: 12 and 10, split after soul; a single one: same order; always the same gap
         a = ["rock", "hard-rock-heavy-metal-grunge", "metal", "punk", "blues", "jazz", "country-folk"]
-        b, c = ["hip-hop-rap-rnb", "pop", "asian-pop", "french-chanson-pop", "soul-funk"], ["electronic", "drum-bass", "bass-music"]
+        b, c = ["hip-hop-rap-rnb", "pop", "asian-pop", "french-chanson-pop", "soul-funk"], ["house-techno-dance", "electronic", "drum-bass"]
         d = ["reggae-caribbean", "latin-america", "africa", "middle-east-maghreb-asia", "western-northern-europe", "eastern-europe-balkans", "experimental-soundtracks"]
         for w, expected in ((1920, [a, b + c, d]), (1400, [a, b + c, d]), (1300, [a + b, c + d]), (1050, [a + b, c + d]), (900, [a + b, c + d]), (744, [a + b, c + d]), (600, [a + b + c + d]), (390, [a + b + c + d])):
             for lang in ("en", "fr"):
