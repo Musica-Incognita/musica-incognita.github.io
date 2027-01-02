@@ -22,10 +22,10 @@ page):
 | Asian pop | 419 | 583 | 56 | 10% | 3 |
 | Blues | 111 | 173 | 21 | 12% | 7 |
 | House, Techno & Dance | 423 | 618 | 79 | 13% | 20 |
-| Metal | 531 | 868 | 141 | 16% | 19 |
+| Metal | 490 | 796 | 127 | 16% | 14 |
 | Western & Northern Europe | 319 | 374 | 65 | 17% | 0 |
+| Hard rock, Heavy metal & Grunge | 278 | 497 | 89 | 18% | 29 |
 | Electronic | 285 | 483 | 90 | 19% | 35 |
-| Hard rock, Heavy metal & Grunge | 218 | 389 | 75 | 19% | 24 |
 | Experimental & Soundtracks | 152 | 256 | 56 | 22% | 15 |
 | Latin America | 404 | 614 | 142 | 23% | 23 |
 | Punk | 536 | 857 | 200 | 23% | 107 |
@@ -34,8 +34,8 @@ page):
 | Soul & Funk | 209 | 378 | 106 | 28% | 60 |
 | Jazz | 297 | 512 | 144 | 28% | 33 |
 | Hip-Hop, Rap, R&B | 576 | 872 | 291 | 33% | 146 |
-| Rock | 561 | 1121 | 426 | 38% | 260 |
 | Country & Folk | 343 | 565 | 221 | 39% | 91 |
+| Rock | 542 | 1085 | 426 | 39% | 260 |
 
 To compute this table again: read `data/db.json` (after `build.py`), count by family the albums that have a
 `c` field (rankings), and the albums of `charts.albums` by their artist's family.

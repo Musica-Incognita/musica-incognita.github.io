@@ -436,65 +436,6 @@ iwrestledabearonce | US | fx | It's All Happening (2009); Late for Nothing (2013
 SeeYouSpaceCowboy | US | fx | The Correlation Between Entrance and Exit Wounds (2019)
 Pupil Slicer | GB | fx | Mirrors (2021); Blossom (2023)
 
-## Metal alternatif | alternative-metal | 1988-2005 | Le metal hors des codes : grooves funk, structures étranges et noirceur, entre Faith No More, Helmet et Tool.
-Tool
-@Life of Agony
-Faith No More
-@Living Colour
-Serj Tankian | US, AM | m | Elect the Dead (2007); Imperfect Harmonies (2010); Harakiri (2012)
-Tom Morello | US | m | The Atlas Underground (2018)
-@Helmet
-Primus | US | m | Sailing the Seas of Cheese (1991)
-A Perfect Circle | US | fx | Mer de Noms (2000) > Tool, Nine Inch Nails, Marilyn Manson
-Volbeat | DK | m | Guitar Gangsters & Cadillac Blood (2008); Beyond Hell/Above Heaven (2010)
-Scars on Broadway | US | m | Scars on Broadway (2008) [groupe] > System of a Down
-Tomahawk | US | m | Tomahawk (2001); Mit Gas (2003) [groupe] > Faith No More, The Jesus Lizard, Helmet, Melvins, Fantômas
-Flyleaf | US | fx | Flyleaf (2005)
-
-## Funk metal | funk-metal | 1987-1999 | Basse slappée, riffs metal et esprit de fête : la fusion californienne d'avant le nu metal.
-@Faith No More
-@Living Colour
-@Primus
-Extreme | US | m | Extreme II: Pornograffitti (1990); III Sides to Every Story (1992)
-@Infectious Grooves
-@Fishbone
-@Suicidal Tendencies : Lights... Camera... Revolution!
-Incubus | US | fx | S.C.I.E.N.C.E. (1997); Make Yourself (1999); Morning View (2001)
-Mordred | US | m | In This Life (1991); Fool's Game (1989)
-24-7 Spyz | US | m | Harder Than You (1989); Gumbo Millennium (1990)
-Mind Funk | US | m | Mind Funk (1991); Dropped (1993)
-Scatterbrain | US | m | Here Comes Trouble (1990)
-@Urban Dance Squad
-Electric Boys | SE | m | Funk-O-Metal Carpet Ride (1989); Groovus Maximus (1992)
-FFF | FR | m | Blast Culture (1991); Free for Fever (1993)
-
-## Nu metal & rap metal | nu-metal-rap-metal | 1994-2003 | Riffs downtuned, groove hip-hop, MTV.
-Korn | US | m | Korn (1994); Follow the Leader (1998); Issues (1999)
-Deftones | US | m | White Pony (2000); Around the Fur (1997); Diamond Eyes (2010)
-Linkin Park | US | fx | Hybrid Theory (2000); Meteora (2003)
-System of a Down | US, AM | m | Toxicity (2001); System of a Down (1998); Mezmerize (2005)
-Slipknot | US | m | Iowa (2001); Slipknot (1999); Vol. 3: (The Subliminal Verses) (2004)
-Rage Against the Machine | US | m | Rage Against the Machine (1992); Evil Empire (1996); The Battle of Los Angeles (1999)
-Evanescence | US | fx | Fallen (2003); The Open Door (2006)
-Limp Bizkit | US | m | Significant Other (1999)
-Mike Shinoda | US | m | Post Traumatic (2018)
-Spiritbox | CA | fx | Eternal Blue (2021)
-Body Count | US | m | * groupe
-Disturbed | US | m | * groupe
-Faith No More | US | m | * groupe
-Five Finger Death Punch | US | m | * groupe
-Papa Roach | US | m | * groupe
-Mudvayne | US | m | L.D. 50 (2000); The End of All Things to Come (2002)
-Coal Chamber | US | fx | Coal Chamber (1997); Chamber Music (1999)
-Brian Welch | US | m | Save Me from Myself (2008)
-Kittie | CA | f | Spit (2000); Oracle (2001)
-Otep | US | fx | Sevas Tra (2002); The Ascension (2007)
-Eths | FR | fx | Soma (2004); Tératologie (2008)
-Infected Rain | MD | fx | Endorphin (2019); Ecdysis (2022)
-Maximum the Hormone | JP | fx | Buiikikaesu (2007); Yoshū Fukushū (2013); Rokkinpo Goroshi (2005) > System of a Down
-One Day as a Lion | US | m | One Day as a Lion (2008, EP) [groupe] > Rage Against the Machine
-Prophets of Rage | US | m | Prophets of Rage (2017) [groupe] > Rage Against the Machine, Public Enemy, Cypress Hill, Audioslave
-
 ## Metal industriel | industrial-metal | 1988-2000 | Machines, samples et guitares : NIN, Ministry, Rammstein.
 Nine Inch Nails | US | m | The Downward Spiral (1994); Pretty Hate Machine (1989); The Fragile (1999)
 Ministry | US | m | The Land of Rape and Honey (1988); Psalm 69 (1992); The Mind Is a Terrible Thing to Taste (1989)

@@ -14,6 +14,7 @@ number counts the commits published since that tag (see the site's settings).
 - 13 new punk subgenres, with 180 more artists, also prepared from RateYourMusic's classification: mod revival, punk blues, Deutschpunk, ska-core, metallic hardcore & beatdown, emo-pop, Celtic punk, gypsy punk, deathrock, sass, swancore, electronicore, egg punk. "Pop punk", "Folk punk" and "Horror punk" keep their own style only.
 - 11 new subgenres around rock, with 159 more artists, also prepared from RateYourMusic's classification: AOR, neo-prog, avant-prog & Rock in Opposition, post-Britpop (Rock); British rhythm & blues (Blues); heavy psych & occult rock (Hard rock & Heavy); Andalusian rock (Western Europe); reggae rock (Reggae & Caribbean); Christian rock & CCM (Pop); eleki & group sounds, Malaysian & Singaporean rock (Asian pop). The Dunedin and Paisley Underground bands join jangle pop and neo-psychedelia.
 - 25 artists at most per subgenre, instead of 29: the 23 fullest ones (26 to 29) are lightened. Two new subgenres, "Country rock" (with 8 more artists: Poco, Michael Nesmith, New Riders of the Purple Sage…) and "Art pop 2000-2025"; elsewhere, only minor artists move to a neighbouring subgenre, or stay only in the one that suits them best. Belgian rappers are now only in Belgian rap.
+- "Hard rock, Heavy metal & Grunge" receives five subgenres: AOR and Southern rock (from Rock), alternative metal, funk metal and nu metal & rap metal (from Metal). Their pages keep the same address.
 
 ## 4.3.0 (2027-01-01)
 

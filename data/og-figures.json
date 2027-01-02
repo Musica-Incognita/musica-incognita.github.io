@@ -16,7 +16,6 @@
 "acid-rock-raga-rock",
 "jam-bands",
 "roots-rock",
-"southern-rock",
 "glam-rock",
 "art-rock",
 "american-classic-rock",
@@ -37,7 +36,6 @@
 "experimental-rock-avant-rock",
 "power-pop",
 "stadium-rock",
-"aor",
 "80s-alternative-rock",
 "jangle-pop-indie-pop",
 "noise-pop",
@@ -58,14 +56,16 @@
 "2010s-2020s-indie-singer-songwriters",
 "2010s-2020s-indie-rock-bands"
 ],
-"artists": 586
+"artists": 562
 },
 "hard-rock-heavy-metal-grunge": {
 "subs": [
 "70s-hard-rock",
 "heavy-psych-occult-rock",
+"southern-rock",
 "heavy-metal-nwobhm",
 "80s-90s-hard-rock",
+"aor",
 "glam-metal",
 "epic-heavy-metal-speed-metal",
 "us-power-metal",
@@ -76,9 +76,12 @@
 "stoner-rock-desert-rock",
 "grunge",
 "post-grunge",
+"funk-metal",
+"alternative-metal",
+"nu-metal-rap-metal",
 "2000s-2020s-hard-rock"
 ],
-"artists": 225
+"artists": 300
 },
 "metal": {
 "subs": [
@@ -114,9 +117,6 @@
 "metalcore",
 "melodic-metalcore",
 "mathcore",
-"alternative-metal",
-"funk-metal",
-"nu-metal-rap-metal",
 "industrial-metal",
 "industrial-rock",
 "neue-deutsche-harte",
@@ -132,7 +132,7 @@
 "avant-garde-metal",
 "christian-metal"
 ],
-"artists": 544
+"artists": 499
 },
 "punk": {
 "subs": [

@@ -103,16 +103,6 @@ Robbie Robertson | CA | m | Robbie Robertson (1987); Storyville (1991)
 Izzy Stradlin | US | m | Izzy Stradlin and the Ju Ju Hounds (1992); 117° (1998)
 John Hiatt | US | | Bring the Family (1987)
 
-## Southern rock | southern-rock | 1969-1980 | Le rock du Sud des États-Unis : guitares jumelles, boogie, country et blues, longs solos en concert.
-The Allman Brothers Band
-Lynyrd Skynyrd
-ZZ Top
-@Drive-By Truckers
-The Marshall Tucker Band | US | m | The Marshall Tucker Band (1973)
-The Charlie Daniels Band | US | m | Fire on the Mountain (1974)
-Outlaws | US | m | Outlaws (1975)
-Molly Hatchet | US | m | Flirtin' with Disaster (1979)
-
 ## Glam rock | glam-rock | 1971-1975 | Paillettes, androgynie, refrains taillés pour les stades et le Top of the Pops.
 David Bowie | GB | | The Rise and Fall of Ziggy Stardust and the Spiders from Mars (1972); Hunky Dory (1971); Low (1977)
 T. Rex | GB | fx | Electric Warrior (1971); The Slider (1972)
@@ -377,27 +367,6 @@ Journey | US | m | Escape (1981); Frontiers (1983) > Santana
 Meat Loaf | US | | Bat Out of Hell (1977)
 Asia | GB | m | Asia (1982) [groupe] > Yes, King Crimson, Emerson, Lake & Palmer, UK
 Bad English | US, GB | m | Bad English (1989) [groupe] > Journey
-
-## AOR & rock mélodique | aor | 1976-1992 | Claviers, chœurs empilés et guitares lustrées : le rock des grandes ondes américaines.
-@Journey
-@Boston
-@Toto
-@Asia
-Kansas | US | m | Leftoverture (1976); Point of Know Return (1977)
-Styx | US | m | The Grand Illusion (1977); Pieces of Eight (1978); Paradise Theatre (1981)
-Foreigner | US | m | Foreigner (1977); 4 (1981)
-REO Speedwagon | US | m | Hi Infidelity (1980); You Can Tune a Piano, but You Can't Tuna Fish (1978)
-Triumph | CA | m | Allied Forces (1981); Just a Game (1979)
-Saga | CA | m | Worlds Apart (1981); Silent Knight (1980)
-Survivor | US | m | Eye of the Tiger (1982); Vital Signs (1984)
-Loverboy | CA | m | Get Lucky (1981); Loverboy (1980)
-Night Ranger | US | m | Midnight Madness (1983); Dawn Patrol (1982)
-Magnum | GB | m | On a Storyteller's Night (1985); Chase the Dragon (1982)
-Europe | SE | m | The Final Countdown (1986); Out of This World (1988)
-FM | GB | m | Indiscreet (1986); Tough It Out (1989)
-Giant | US | m | Last of the Runaways (1989); Time to Burn (1992)
-Work of Art | SE | m | Artwork (2008); In Progress (2011)
-Steve Lukather | US | m | Lukather (1989); Candyman (1994); Ever Changing Times (2008)
 
 ## Rock alternatif américain (80s) | 80s-alternative-rock | 1981-1991 | College radio, labels indés, guitares carillonnantes ou bruitistes.
 R.E.M. | US | m | Murmur (1983); Automatic for the People (1992); Document (1987)
