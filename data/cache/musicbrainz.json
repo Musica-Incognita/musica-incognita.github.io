@@ -6917,6 +6917,211 @@
 "albums": {},
 "queried": false
 },
+"savatage": {
+"mbid": "ac15222f-fb8a-4d2b-b4da-bde1c19f0a9f",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1979,
+"albums": {
+"Hall of the Mountain King": {
+"y": 1987,
+"id": "ed2148ea-add9-3893-b6b4-97b7010d8627",
+"title": "Hall of the Mountain King"
+},
+"Gutter Ballet": {
+"y": 1989,
+"id": "1bdb5b85-57e7-3f75-b0b6-cd26ec1ddae7",
+"title": "Gutter Ballet"
+},
+"Streets: A Rock Opera": {
+"y": 1991,
+"id": "f6161cf4-aec7-315a-a248-436f10811a75",
+"title": "Streets: A Rock Opera"
+}
+},
+"queried": true
+},
+"metal-church": {
+"mbid": "09830e79-cc8d-422f-ae25-6efde4320b73",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1980,
+"albums": {
+"Metal Church": {
+"y": 1984,
+"id": "ab8f58b0-abbc-3371-8241-d08ff430ba45",
+"title": "Metal Church"
+},
+"The Dark": {
+"y": 1986,
+"id": "ba34ff55-6065-33a4-8396-cef7969e1c2b",
+"title": "The Dark"
+}
+},
+"queried": true
+},
+"jag-panzer": {
+"mbid": "5a732686-71d3-486d-b076-cae027a2f057",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1980,
+"albums": {
+"Ample Destruction": {
+"y": 1984,
+"id": "62fae377-e740-3a5c-809c-c9119cf38edb",
+"title": "Ample Destruction"
+},
+"The Fourth Judgement": {
+"y": 1997,
+"id": "29f5dcac-ba08-3818-8ac9-431097699962",
+"title": "The Fourth Judgement"
+}
+},
+"queried": true
+},
+"crimson-glory": {
+"mbid": "83560efc-3ead-446a-9652-02476a5f18c3",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1982,
+"albums": {
+"Transcendence": {
+"y": 1988,
+"id": "6d0c2874-b224-3e80-8c98-d11eab5792c8",
+"title": "Transcendence"
+},
+"Crimson Glory": {
+"y": 1986,
+"id": "4f1b1491-4910-31d6-b328-f0c507026f4d",
+"title": "Crimson Glory"
+}
+},
+"queried": true
+},
+"virgin-steele": {
+"mbid": "74b86100-7414-4b64-b386-a48270a9bb02",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1981,
+"albums": {
+"Noble Savage": {
+"y": 1985,
+"id": "1f97ddda-762c-39a6-8617-63334f2df2c1",
+"title": "Noble Savage"
+},
+"The Marriage of Heaven and Hell": {
+"y": 1994,
+"id": "4ccbeff1-03a9-3a6b-8092-a5a2390487cd",
+"title": "The Marriage of Heaven and Hell, Part One"
+}
+},
+"queried": true
+},
+"armored-saint": {
+"mbid": "8ac580bd-5b33-4ee3-83df-8d406908e300",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1982,
+"albums": {
+"March of the Saint": {
+"y": 1984,
+"id": "37fba4fc-b962-3ed4-8212-1de1cea6eaa8",
+"title": "March of the Saint"
+},
+"Symbol of Salvation": {
+"y": 1991,
+"id": "45f41bcc-e63d-3b91-a13e-5cc6793f2c07",
+"title": "Symbol of Salvation"
+}
+},
+"queried": true
+},
+"sanctuary": {
+"mbid": "cd783c5c-4035-4bd3-92d3-4dfa3dd51483",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1985,
+"albums": {
+"Into the Mirror Black": {
+"y": 1989,
+"id": "b722a7f6-4227-3b8c-9b3a-d66339818d17",
+"title": "Into the Mirror Black"
+},
+"Refuge Denied": {
+"y": 1987,
+"id": "d1bfbfff-dd9f-32bc-ba08-224d20430af6",
+"title": "Refuge Denied"
+}
+},
+"queried": true
+},
+"vicious-rumors": {
+"mbid": "360c3994-f206-4b5b-8357-d599322d7fc3",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1979,
+"albums": {
+"Digital Dictator": {
+"y": 1987,
+"id": "116b52ab-3cab-388b-920e-ebd433b08788",
+"title": "Digital Dictator"
+},
+"Welcome to the Ball": {
+"y": 1991,
+"id": "0ba1c3e4-2ede-3079-9e33-c8116b9b6392",
+"title": "Welcome to the Ball"
+}
+},
+"queried": true
+},
+"helstar": {
+"mbid": "3b0f2300-1f53-4cc1-acbc-0e9a78871661",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1982,
+"albums": {
+"Nosferatu": {
+"y": 1989,
+"id": "672fb773-2b38-30c6-9355-ea03c33e98ec",
+"title": "Nosferatu"
+},
+"Remnants of War": {
+"y": 1986,
+"id": "2dc51651-bc3b-3eb1-ad31-ad0d615caf70",
+"title": "Remnants of War"
+}
+},
+"queried": true
+},
+"liege-lord": {
+"mbid": "ca243f8d-6820-4775-90a7-28bc8dbac80e",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1982,
+"albums": {
+"Master Control": {
+"y": 1988,
+"id": "13bddd08-a98f-3271-bf17-fc4015778430",
+"title": "Master Control"
+},
+"Burn to My Touch": {
+"y": 1987,
+"id": "f4903bd0-b0a8-3569-9f9d-4928e94d3014",
+"title": "Burn to My Touch"
+}
+},
+"queried": true
+},
 "helloween": {
 "mbid": "765774a0-2060-469b-8b7d-612eea48579b",
 "country": "DE",
@@ -7294,6 +7499,221 @@
 "begin": 1996,
 "albums": {},
 "queried": false
+},
+"solitude-aeturnus": {
+"mbid": "2cf7ba64-5f16-4382-be45-7f3ae2473e01",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1987,
+"albums": {
+"Beyond the Crimson Horizon": {
+"y": 1992,
+"id": "e9a0d0b4-b34f-30f8-9d4f-5785c9521894",
+"title": "Beyond the Crimson Horizon"
+},
+"Into the Depths of Sorrow": {
+"y": 1991,
+"id": "16843811-082a-339d-9362-95b1c31423ab",
+"title": "Into the Depths of Sorrow"
+}
+},
+"queried": true
+},
+"solstice": {
+"mbid": "3f03ad4f-99e1-4e52-8eb8-eb79f2a0c55e",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1990,
+"albums": {
+"New Dark Age": {
+"y": 1998,
+"id": "51e93bb6-60f9-3df0-8bad-ca4e4f7d19a8",
+"title": "New Dark Age"
+},
+"Lamentations": {
+"y": 1994,
+"id": "9f658a42-0fdc-3a38-b7c4-bca2cba20908",
+"title": "Lamentations"
+}
+},
+"queried": true
+},
+"memento-mori": {
+"mbid": "3750c398-ebd6-4db5-8e90-6b350b6a812c",
+"country": "SE",
+"gender": null,
+"type": "Group",
+"begin": 1992,
+"albums": {
+"Rhymes of Lunacy": {
+"y": 1993,
+"id": "b980dead-5aa6-30fa-9826-f9994a4cd80c",
+"title": "Rhymes of Lunacy"
+},
+"Life, Death, and Other Morbid Tales": {
+"y": 1994,
+"id": "1c72020d-be11-3ef4-ad8e-c98f1beaf231",
+"title": "Life, Death and Other Morbid Tales"
+}
+},
+"queried": true
+},
+"scald": {
+"mbid": "a1cce853-b01b-47d4-9a87-730273a5445d",
+"country": "RU",
+"gender": null,
+"type": "Group",
+"begin": 1993,
+"albums": {
+"Will of Gods Is a Great Power": {
+"y": 1996,
+"id": "09b0bcec-f590-368b-9c3b-c03ed26c26e1",
+"title": "Will of Gods Is a Great Power"
+}
+},
+"queried": true
+},
+"while-heaven-wept": {
+"mbid": "52096238-13cc-4b37-846e-7fff9e736b5d",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1991,
+"albums": {
+"Vast Oceans Lachrymose": {
+"y": 2009,
+"id": "c833fdde-3111-4f15-ae85-5ce7c4fa7d17",
+"title": "Vast Oceans Lachrymose"
+},
+"Of Empires Forlorn": {
+"y": 2003,
+"id": "507e808e-86a9-3418-800a-4d6543a7ab9f",
+"title": "Of Empires Forlorn"
+}
+},
+"queried": true
+},
+"doomsword": {
+"mbid": "779a6b10-0eec-4bcc-8fb7-eb54e9888d23",
+"country": "IT",
+"gender": null,
+"type": "Group",
+"begin": 1997,
+"albums": {
+"Resound the Horn": {
+"y": 2002,
+"id": "ff51cb9c-f015-376b-9df3-6b52625c50fb",
+"title": "Resound the Horn"
+},
+"Let Battle Commence": {
+"y": 2003,
+"id": "4038c02d-b5d5-33c4-8bf8-8f7a4e2a4367",
+"title": "Let Battle Commence"
+}
+},
+"queried": true
+},
+"isole": {
+"mbid": "0cc49500-6bbe-418d-a45b-c55a39bd7c1a",
+"country": "SE",
+"gender": null,
+"type": "Group",
+"begin": 2004,
+"albums": {
+"Silent Ruins": {
+"y": 2009,
+"id": "e18870bc-22fd-3e0d-85b4-2dc4f4041d1c",
+"title": "Silent Ruins"
+},
+"Bliss of Solitude": {
+"y": 2008,
+"id": "9bfd0649-ce42-33da-9f2b-ad3c760c665d",
+"title": "Bliss of Solitude"
+}
+},
+"queried": true
+},
+"atlantean-kodex": {
+"mbid": "5d9bf0ce-a865-4eca-a3b9-412df8dca327",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 2005,
+"albums": {
+"The White Goddess": {
+"y": 2013,
+"id": "a69aeb32-029a-4276-8e72-8de0cb826faa",
+"title": "The White Goddess"
+},
+"The Course of Empire": {
+"y": 2019,
+"id": "e0e1fd7a-b968-401c-b5c5-d570526b43ee",
+"title": "The Course of Empire"
+}
+},
+"queried": true
+},
+"sorcerer": {
+"mbid": "040497f8-19d0-4a3d-ad11-9ae04c0cddbb",
+"country": "SE",
+"gender": null,
+"type": "Group",
+"begin": 1988,
+"albums": {
+"In the Shadow of the Inverted Cross": {
+"y": 2015,
+"id": "989cff45-3a75-4260-bf81-186bb720addf",
+"title": "In the Shadow of the Inverted Cross"
+},
+"The Crowning of the Fire King": {
+"y": 2017,
+"id": "04271961-f714-4ca3-b033-bade1b53b379",
+"title": "The Crowning of the Fire King"
+}
+},
+"queried": true
+},
+"khemmis": {
+"mbid": "425780ef-6214-41cb-a867-4a3aafd4c6e3",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 2012,
+"albums": {
+"Hunted": {
+"y": 2016,
+"id": "fe5af975-3411-4150-b84a-d753761ec75b",
+"title": "Hunted"
+},
+"Absolution": {
+"y": 2015,
+"id": "f2686baa-f75b-45b5-bee4-05ffb6f66aee",
+"title": "Absolution"
+}
+},
+"queried": true
+},
+"crypt-sermon": {
+"mbid": "7e166d62-ff82-43f5-a2e7-c4cb6b71751c",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2013,
+"albums": {
+"The Ruins of Fading Light": {
+"y": 2019,
+"id": "aae4f7da-4a01-4bab-a828-c3fff59c3f4f",
+"title": "The Ruins of Fading Light"
+},
+"Out of the Garden": {
+"y": 2015,
+"id": "30d5a7a4-db6e-43ad-b9eb-e4814e930a80",
+"title": "Out of the Garden"
+}
+},
+"queried": true
 },
 "kyuss": {
 "mbid": "ea0f2a37-7007-4217-a812-396227f5013a",
@@ -7905,6 +8325,31 @@
 "albums": {},
 "queried": false
 },
+"suicidal-tendencies": {
+"mbid": "e9e2a634-984f-4c10-bf7b-7970179e1ef1",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1980,
+"albums": {
+"Suicidal Tendencies": {
+"y": 1983,
+"id": "81308511-4b3d-36e8-8cee-c4f2209f97e6",
+"title": "Suicidal Tendencies"
+},
+"Lights... Camera... Revolution!": {
+"y": 1990,
+"id": "a588e5df-e9c8-3d63-a461-e7a021383024",
+"title": "Lights… Camera… Revolution"
+},
+"How Will I Laugh Tomorrow When I Can't Even Smile Today": {
+"y": 1988,
+"id": "c4514244-c251-3058-b545-41fc68acb63d",
+"title": "How Will I Laugh Tomorrow When I Can't Even Smile Today"
+}
+},
+"queried": true
+},
 "nuclear-assault": {
 "mbid": "ffd3ac37-4d0a-42a1-a41e-e160cf60dca5",
 "country": "US",
@@ -7931,6 +8376,251 @@
 "begin": 1984,
 "albums": {},
 "queried": false
+},
+"coroner": {
+"mbid": "509dc5b1-f264-43f3-9035-473e7020e77f",
+"country": "CH",
+"gender": null,
+"type": "Group",
+"begin": 1983,
+"albums": {
+"Mental Vortex": {
+"y": 1991,
+"id": "ce91716f-ca28-35c8-84e8-250dd2ce998f",
+"title": "Mental Vortex"
+},
+"No More Color": {
+"y": 1989,
+"id": "d94f4fdc-a575-3eba-b767-10ddfd740bb8",
+"title": "No More Color"
+},
+"Grin": {
+"y": 1993,
+"id": "33e033e6-30eb-33c7-9fd6-19050b3eef23",
+"title": "Grin"
+}
+},
+"queried": true
+},
+"watchtower": {
+"mbid": "6d6b617a-f1ab-462a-8bb2-c934eda37668",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1982,
+"albums": {
+"Control and Resistance": {
+"y": 1989,
+"id": "363bb9b9-45df-3fcd-89ca-f1e03cc63f00",
+"title": "Control and Resistance"
+},
+"Energetic Disassembly": {
+"y": 1985,
+"id": "5b7eca32-9c6c-37d4-81ac-d07ef41270bd",
+"title": "Energetic Disassembly"
+}
+},
+"queried": true
+},
+"annihilator": {
+"mbid": "c30ebe30-514f-4e6d-823a-19adf0225a56",
+"country": "CA",
+"gender": null,
+"type": "Group",
+"begin": 1984,
+"albums": {
+"Alice in Hell": {
+"y": 1989,
+"id": "d89f908d-3800-358c-9545-7e5bc33d4530",
+"title": "Alice in Hell"
+},
+"Never, Neverland": {
+"y": 1990,
+"id": "962c63de-e70a-3091-ac66-36217f55eac6",
+"title": "Never, Neverland"
+}
+},
+"queried": true
+},
+"sadus": {
+"mbid": "235f642f-a66f-40fb-a585-13d05ecaee47",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1984,
+"albums": {
+"Swallowed in Black": {
+"y": 1990,
+"id": "dc533732-5814-4f0d-b0a3-08e71a877aad",
+"title": "Swallowed in Black"
+},
+"A Vision of Misery": {
+"y": 1992,
+"id": "2bd26032-183b-32d7-b5ef-75ae50a380c9",
+"title": "A Vision of Misery"
+}
+},
+"queried": true
+},
+"mekong-delta": {
+"mbid": "a5924bd8-9bb4-4bc1-bcd4-fd4a13f2fa9d",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 1985,
+"albums": {
+"The Music of Erich Zann": {
+"y": 1988,
+"id": "e3da5fee-89db-3344-ad9f-d91b34c22fb2",
+"title": "The Music of Erich Zann"
+},
+"Dances of Death (and Other Walking Shadows)": {
+"y": 1990,
+"id": "4662cc4a-b596-3da2-8f66-358744fb8449",
+"title": "Dances of Death (And Other Walking Shadows)"
+}
+},
+"queried": true
+},
+"forbidden": {
+"mbid": "e7df158d-1895-400d-919e-dc0a93e13c16",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1985,
+"albums": {
+"Twisted into Form": {
+"y": 1990,
+"id": "596b81fe-2d60-3237-b818-4152aed0bcc1",
+"title": "Twisted Into Form"
+},
+"Forbidden Evil": {
+"y": 1988,
+"id": "18a320d0-6fc2-3e04-b5b4-e02b8ae464fa",
+"title": "Forbidden Evil"
+}
+},
+"queried": true
+},
+"toxik": {
+"mbid": "a646910b-3889-4092-b703-0e0ae36b426a",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1985,
+"albums": {
+"Think This": {
+"y": 1989,
+"id": "45c257a5-f4ba-3273-9198-969cf0c33aeb",
+"title": "Think This"
+},
+"World Circus": {
+"y": 1987,
+"id": "5790c50c-af80-3513-b973-837743de475e",
+"title": "World Circus"
+}
+},
+"queried": true
+},
+"artillery": {
+"mbid": "bd7febcc-fa2c-498a-a48b-9cf2be54dfed",
+"country": "DK",
+"gender": null,
+"type": "Group",
+"begin": 1982,
+"albums": {
+"By Inheritance": {
+"y": 1990,
+"id": "39411430-2313-35ec-819d-d3542e6f57a6",
+"title": "By Inheritance"
+},
+"Terror Squad": {
+"y": 1987,
+"id": "0d627245-cbad-3084-820c-f39b9b524de0",
+"title": "Terror Squad"
+}
+},
+"queried": true
+},
+"heathen": {
+"mbid": "dfbfe956-7719-4cd6-b4db-b9c22657c925",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1984,
+"albums": {
+"Victims of Deception": {
+"y": 1991,
+"id": "6cad8d45-891e-3c96-b45c-dd51fc9d76b4",
+"title": "Victims of Deception"
+},
+"Breaking the Silence": {
+"y": 1987,
+"id": "2b878c8e-37b4-39fe-8300-0e5318b6e6c0",
+"title": "Breaking the Silence"
+}
+},
+"queried": true
+},
+"believer": {
+"mbid": "b0f8a148-c7cd-4cae-ac5d-b390ec34f4ef",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1986,
+"albums": {
+"Sanity Obscure": {
+"y": 1990,
+"id": "307bc513-8c65-3ec8-9732-ae214dcaab7d",
+"title": "Sanity Obscure"
+},
+"Dimensions": {
+"y": 1993,
+"id": "640ad7e5-5e7d-390b-bc77-6b2e00bf3fd1",
+"title": "Dimensions"
+}
+},
+"queried": true
+},
+"realm": {
+"mbid": "088ff671-d84e-42a3-b1b2-d43c8d156c8d",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1985,
+"albums": {
+"Suiciety": {
+"y": 1990,
+"id": "14a701a6-73ce-3a9c-8a9e-697e92e4a66b",
+"title": "Suiciety"
+},
+"Endless War": {
+"y": 1988,
+"id": "89e8cb60-a439-3828-9c97-e4a52caace14",
+"title": "Endless War"
+}
+},
+"queried": true
+},
+"vektor": {
+"mbid": "c5119d8a-ffee-48bc-99c3-f323bdf16d82",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2002,
+"albums": {
+"Terminal Redux": {
+"y": 2016,
+"id": "8c14bbdd-de87-48fa-8cc9-153c3d56583e",
+"title": "Terminal Redux"
+},
+"Black Future": {
+"y": 2009,
+"id": "65745685-ebea-44d9-9152-6a21d288da85",
+"title": "Black Future"
+}
+},
+"queried": true
 },
 "vulcano": {
 "mbid": "a8eaa200-371a-44ad-8ca6-913b12de0e9d",
@@ -8584,15 +9274,6 @@
 "albums": {},
 "queried": false
 },
-"suffocation": {
-"mbid": "5db9f569-cadd-4f8b-b460-d4031b0b3716",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1988,
-"albums": {},
-"queried": false
-},
 "atheist": {
 "mbid": "424f2349-f719-46c0-ab39-abbb4364d95f",
 "country": "US",
@@ -8611,30 +9292,12 @@
 "albums": {},
 "queried": false
 },
-"cryptopsy": {
-"mbid": "756af95c-8793-4546-a93f-f3581b5b1c8d",
-"country": "CA",
+"necrophagist": {
+"mbid": "251b5564-6dcf-4299-b1a3-921885bdaf88",
+"country": "DE",
 "gender": null,
 "type": "Group",
 "begin": 1992,
-"albums": {},
-"queried": false
-},
-"devourment": {
-"mbid": "a5cd0aea-e870-4aa1-a4fc-4779cc61c777",
-"country": null,
-"gender": null,
-"type": "Group",
-"begin": 1995,
-"albums": {},
-"queried": false
-},
-"dying-fetus": {
-"mbid": "f76167bb-c117-4022-8b6b-54c796edf5c9",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1991,
 "albums": {},
 "queried": false
 },
@@ -8647,15 +9310,6 @@
 "albums": {},
 "queried": false
 },
-"necrophagist": {
-"mbid": "251b5564-6dcf-4299-b1a3-921885bdaf88",
-"country": "DE",
-"gender": null,
-"type": "Group",
-"begin": 1992,
-"albums": {},
-"queried": false
-},
 "origin": {
 "mbid": "ec81be28-4c2c-4711-b8fb-c4c94e5bf112",
 "country": "US",
@@ -8665,6 +9319,197 @@
 "albums": {},
 "queried": false
 },
+"suffocation": {
+"mbid": "5db9f569-cadd-4f8b-b460-d4031b0b3716",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1988,
+"albums": {},
+"queried": false
+},
+"cryptopsy": {
+"mbid": "756af95c-8793-4546-a93f-f3581b5b1c8d",
+"country": "CA",
+"gender": null,
+"type": "Group",
+"begin": 1992,
+"albums": {},
+"queried": false
+},
+"dying-fetus": {
+"mbid": "f76167bb-c117-4022-8b6b-54c796edf5c9",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1991,
+"albums": {},
+"queried": false
+},
+"devourment": {
+"mbid": "a5cd0aea-e870-4aa1-a4fc-4779cc61c777",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 1995,
+"albums": {},
+"queried": false
+},
+"disgorge": {
+"mbid": "ed907db5-6a4a-4e98-800a-71c5904eb02f",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1992,
+"albums": {
+"She Lay Gutted": {
+"y": 1999,
+"id": "69e6e6b7-8aa3-380c-8173-cdf731bc2e50",
+"title": "She Lay Gutted"
+},
+"Parallels of Infinite Torture": {
+"y": 2005,
+"id": "dfeaf4be-d338-30b0-aae0-f87fb8135df3",
+"title": "Parallels of Infinite Torture"
+}
+},
+"queried": true
+},
+"internal-bleeding": {
+"mbid": "2bf2812e-136f-404a-9ece-45b123ab7605",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1991,
+"albums": {
+"Voracious Contempt": {
+"y": 1995,
+"id": "916433f6-0861-3e19-83da-d145636a91e7",
+"title": "Voracious Contempt"
+},
+"Driven to Conquer": {
+"y": 1999,
+"id": "5fe62c8a-c9bb-3810-aefe-9df1eede3d9f",
+"title": "Driven to Conquer"
+}
+},
+"queried": true
+},
+"deeds-of-flesh": {
+"mbid": "ab025bcf-5d75-446f-91ba-9d583ef0a139",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1993,
+"albums": {
+"Path of the Weakening": {
+"y": 1999,
+"id": "74b2985d-2528-30c4-a8bd-c5385854f05b",
+"title": "Path of the Weakening"
+},
+"Reduced to Ashes": {
+"y": 2003,
+"id": "00909d3d-1228-339e-a11f-c5700d214fa5",
+"title": "Reduced to Ashes"
+}
+},
+"queried": true
+},
+"jasad": {
+"mbid": "5286cb3c-2b17-455e-ad94-87d16894017a",
+"country": "ID",
+"gender": null,
+"type": "Group",
+"begin": 1990,
+"albums": {
+"Annihilate the Enemy": {
+"y": 2005,
+"id": "f52c4d6e-3747-3ac7-99a4-535e672adff2",
+"title": "Annihilate the Enemy"
+}
+},
+"queried": true
+},
+"abominable-putridity": {
+"mbid": "4ce07f95-c8b8-4877-92a2-13215c8ace19",
+"country": "RU",
+"gender": null,
+"type": "Group",
+"begin": 2003,
+"albums": {
+"The Anomalies of Artificial Origin": {
+"y": 2012,
+"id": "6217382d-f6a9-4cbb-91c7-1821dec00f7e",
+"title": "The Anomalies of Artificial Origin"
+},
+"In the End of Human Existence": {
+"y": 2007,
+"id": "544a878e-8f6c-3036-b58a-66955e016a70",
+"title": "In the End of Human Existence"
+}
+},
+"queried": true
+},
+"defeated-sanity": {
+"mbid": "47a9a488-a721-4d0e-88bc-2452701fb9c9",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 1994,
+"albums": {
+"Passages into Deformity": {
+"y": 2013,
+"id": "109c6797-3632-48cb-a2e7-c46efb6761eb",
+"title": "Passages Into Deformity"
+},
+"Psalms of the Moribund": {
+"y": 2007,
+"id": "b2bbd92e-da12-36be-a043-082ebeb4bb6d",
+"title": "Psalms of the Moribund"
+}
+},
+"queried": true
+},
+"ingested": {
+"mbid": "5a92705b-5925-4616-b178-c3e60877aa24",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 2002,
+"albums": {
+"Surpassing the Boundaries of Human Suffering": {
+"y": 2009,
+"id": "02838ecf-693b-466b-9b4e-94c524d6e2aa",
+"title": "Surpassing the Boundaries of Human Suffering"
+},
+"The Level Above Human": {
+"y": 2018,
+"id": "5fa4e210-4706-4301-99b8-47b7904c5a21",
+"title": "The Level Above Human"
+}
+},
+"queried": true
+},
+"wormed": {
+"mbid": "5dfe0492-07a9-4aa4-ba31-d2c6e9493484",
+"country": "ES",
+"gender": null,
+"type": "Group",
+"begin": 1998,
+"albums": {
+"Exodromos": {
+"y": 2013,
+"id": "898bb315-49dc-4756-a017-c20fd526f6be",
+"title": "Exodromos"
+},
+"Planisphærium": {
+"y": 2003,
+"id": "a6c7163e-f8b9-3a03-88fb-c44313768001",
+"title": "Planisphærium"
+}
+},
+"queried": true
+},
 "ulcerate": {
 "mbid": "bfe00ef8-f6f2-4810-999e-65e46b5970ab",
 "country": "NZ",
@@ -8673,6 +9518,176 @@
 "begin": 2000,
 "albums": {},
 "queried": false
+},
+"immolation": {
+"mbid": "c373c7f0-fddf-4c04-a327-19dd83590753",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1986,
+"albums": {
+"Close to a World Below": {
+"y": 2000,
+"id": "41ac44b3-84aa-35d2-bffb-590fe97f2460",
+"title": "Close to a World Below"
+},
+"Dawn of Possession": {
+"y": 1991,
+"id": "9281b15b-518a-332e-867b-b6d9f1cf9c1e",
+"title": "Dawn of Possession"
+}
+},
+"queried": true
+},
+"demilich": {
+"mbid": "c12476fc-3f8d-4340-8dba-883bdee08ee7",
+"country": "FI",
+"gender": null,
+"type": "Group",
+"begin": 1990,
+"albums": {
+"Nespithe": {
+"y": 1993,
+"id": "f68cc89d-b228-3ff9-8b85-f32d85a6b957",
+"title": "Nespithe"
+}
+},
+"queried": true
+},
+"ad-nauseam": {
+"mbid": "a5f2fe50-73c0-4dd2-aae0-cbe16b7cf195",
+"country": "IT",
+"gender": null,
+"type": "Group",
+"begin": 2003,
+"albums": {
+"Imperative Imperceptible Impulse": {
+"y": 2021,
+"id": "d253179e-cc1c-430d-8a2a-66a5759a8ddd",
+"title": "Imperative Imperceptible Impulse"
+},
+"Nihil quam vacuitas ordinatum est": {
+"y": 2015,
+"id": "65575553-448b-427f-90dd-d4b24819b8a7",
+"title": "Nihil quam vacuitas ordinatum est"
+}
+},
+"queried": true
+},
+"pyrrhon": {
+"mbid": "d3d6a507-92da-4c5a-81e3-531f7a41f11a",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2008,
+"albums": {
+"The Mother of Virtues": {
+"y": 2014,
+"id": "27f74c2d-adac-4ebf-918c-715aaad3499d",
+"title": "The Mother of Virtues"
+},
+"What Passes for Survival": {
+"y": 2017,
+"id": "818e8a00-99ce-414f-a910-fe76912aefcf",
+"title": "What Passes for Survival"
+}
+},
+"queried": true
+},
+"artificial-brain": {
+"mbid": "bb27d41e-978a-4dc7-98c8-1e614d185b61",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2011,
+"albums": {
+"Labyrinth Constellation": {
+"y": 2014,
+"id": "6bf8dbae-ccec-4899-802b-a1e653b2fdab",
+"title": "Labyrinth Constellation"
+},
+"Infrared Horizon": {
+"y": 2017,
+"id": "75c481ea-d5a5-4a89-be1d-3ab7d0b65eda",
+"title": "Infrared Horizon"
+}
+},
+"queried": true
+},
+"imperial-triumphant": {
+"mbid": "d475788f-837d-4f96-9eec-2f5e32d7d163",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2005,
+"albums": {
+"Vile Luxury": {
+"y": 2018,
+"id": "192b4173-ca21-421b-b45f-1a2ec07b4960",
+"title": "Vile Luxury"
+},
+"Alphaville": {
+"y": 2020,
+"id": "501d40fa-0ca1-41e9-9da3-696402f5d1e5",
+"title": "Alphaville"
+}
+},
+"queried": true
+},
+"mitochondrion": {
+"mbid": "2cd63fa0-2298-43d6-a4f9-a52b4acfd520",
+"country": "CA",
+"gender": null,
+"type": "Group",
+"begin": 2003,
+"albums": {
+"Parasignosis": {
+"y": 2011,
+"id": "f5b1463b-f0c0-4f81-ac32-8f5ef3764c71",
+"title": "Parasignosis"
+},
+"Archaeaeon": {
+"y": 2008,
+"id": "7f58e737-57b2-3cbd-ae2c-73d34ad460a4",
+"title": "Archaeaeon"
+}
+},
+"queried": true
+},
+"altarage": {
+"mbid": "7284054c-b98e-4e7a-8838-fcb8e929bb9f",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {
+"Endinghent": {
+"y": 2017,
+"id": "f6119276-e5d4-4fe3-a261-204f9c816177",
+"title": "Endinghent"
+},
+"The Approaching Roar": {
+"y": 2019,
+"id": "f6ef5622-6cf4-47aa-8a3c-4ecf626ee59d",
+"title": "The Approaching Roar"
+}
+},
+"queried": true
+},
+"flourishing": {
+"mbid": "e6a9a360-8509-4e19-9fa2-f0df92666496",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2009,
+"albums": {
+"The Sum of All Fossils": {
+"y": 2011,
+"id": "a5ea2128-d318-4106-9bcc-ce0cbff1ce21",
+"title": "The Sum of All Fossils"
+}
+},
+"queried": true
 },
 "napalm-death": {
 "mbid": "ce7bba8b-026b-4aa6-bddb-f98ed6d595e4",
@@ -8869,6 +9884,246 @@
 "type": null,
 "begin": null,
 "albums": {},
+"queried": true
+},
+"impetigo": {
+"mbid": "22fe314d-f914-4745-9f79-eeeb9fb2c370",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1987,
+"albums": {
+"Ultimo mondo cannibale": {
+"y": 1990,
+"id": "c53d6556-045f-326d-b55f-d877968aa1dd",
+"title": "Ultimo Mondo Cannibale"
+},
+"Horror of the Zombies": {
+"y": 1992,
+"id": "79b55d10-84a5-3caf-8096-24eab2cc3b2f",
+"title": "Horror of the Zombies"
+}
+},
+"queried": true
+},
+"regurgitate": {
+"mbid": "a633e229-ed1a-4cb5-b1b2-7fafb6b74d4f",
+"country": "SE",
+"gender": null,
+"type": "Group",
+"begin": 1990,
+"albums": {
+"Effortless Regurgitation of Bright Red Blood": {
+"y": 1994,
+"id": "8bcd6948-bff5-305a-8401-f37d9d91fae4",
+"title": "Effortless Regurgitation of Bright Red Blood"
+},
+"Deviant": {
+"y": 2003,
+"id": "1668abe7-33d1-31d3-8dfb-0e1e0307a7c6",
+"title": "Deviant"
+}
+},
+"queried": true
+},
+"general-surgery": {
+"mbid": "acc71360-3448-4df1-8a93-f247dfe089fd",
+"country": "SE",
+"gender": null,
+"type": "Group",
+"begin": 1988,
+"albums": {
+"Necrology": {
+"y": 1991,
+"id": "9b17b4bf-9a16-3e4f-af1e-632788c1f836",
+"title": "Necrology"
+},
+"Left Hand Pathology": {
+"y": 2006,
+"id": "7231915a-dc0f-36e9-8cfc-5e86e5809a34",
+"title": "Left Hand Pathology"
+}
+},
+"queried": true
+},
+"exhumed": {
+"mbid": "157fa1d2-3399-4523-9481-edd2e2f57400",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1990,
+"albums": {
+"Gore Metal": {
+"y": 1998,
+"id": "994d59bc-3fc6-3f7d-88c4-39ffb720bf58",
+"title": "Gore Metal"
+},
+"Slaughtercult": {
+"y": 2000,
+"id": "19a40572-8f1e-3d17-8331-4a8f5ca02b21",
+"title": "Slaughtercult"
+}
+},
+"queried": true
+},
+"haemorrhage": {
+"mbid": "31f91503-b010-4162-af5c-b2dece9d4c42",
+"country": "ES",
+"gender": null,
+"type": "Group",
+"begin": 1990,
+"albums": {
+"Emetic Cult": {
+"y": 1994,
+"id": "142d0d48-5b77-3433-a98c-9b9c29bb6db4",
+"title": "Emetic Cult"
+},
+"Morgue Sweet Home": {
+"y": 2002,
+"id": "d0d84e29-57e4-3985-b183-2df95fd6f217",
+"title": "Morgue Sweet Home"
+}
+},
+"queried": true
+},
+"dead-infection": {
+"mbid": "3718f5fe-d238-48a3-8bca-464fd0888fbc",
+"country": "PL",
+"gender": null,
+"type": "Group",
+"begin": 1990,
+"albums": {
+"A Chapter of Accidents": {
+"y": 1995,
+"id": "b4b13f1a-9534-3d66-86c9-e8dc91ae03e1",
+"title": "A Chapter of Accidents"
+},
+"Surgical Disembowelment": {
+"y": 1993,
+"id": "aa485a46-ca01-324e-ad06-03488dd02729",
+"title": "Surgical Disembowelment"
+}
+},
+"queried": true
+},
+"last-days-of-humanity": {
+"mbid": "eb230e0b-a0c9-4c56-8563-ddd2cbcf7249",
+"country": "NL",
+"gender": null,
+"type": "Group",
+"begin": 1989,
+"albums": {
+"The Sound of Rancid Juices Sloshing Around Your Coffin": {
+"y": 1998,
+"id": "fecd9bf8-b48f-31ed-bd02-12d5eee6ed82",
+"title": "The Sound of Rancid Juices Sloshing Around Your Coffin"
+},
+"Putrefaction in Progress": {
+"y": 2006,
+"id": "84b9593f-0b6c-35fa-8f65-cb68b6a60783",
+"title": "Putrefaction in Progress"
+}
+},
+"queried": true
+},
+"gut": {
+"mbid": "6fa94794-75d4-4688-87bc-8697fcd48cbe",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 1991,
+"albums": {
+"Odour of Torture": {
+"y": 1995,
+"id": "afb93f1b-aa45-377d-a5a5-4ba7fe08c544",
+"title": "Odour of Torture"
+}
+},
+"queried": true
+},
+"pathologist": {
+"mbid": "7c740955-46f1-4073-87b5-68bde9d6962a",
+"country": "CZ",
+"gender": null,
+"type": "Group",
+"begin": 1990,
+"albums": {
+"Grinding Opus of Forensic Medical Problems": {
+"y": 1999,
+"id": "9f612af9-e866-47a6-8633-e6747f60b599",
+"title": "Grinding Opus of Forensic Medical Problems"
+}
+},
+"queried": true
+},
+"machetazo": {
+"mbid": "26b65fe8-4493-4c66-9ce5-e1d28d80ca5e",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 1994,
+"albums": {
+"Carne de cementerio": {
+"y": 2000,
+"id": "6814c1a4-a22a-3c14-97f0-39a69fd59438",
+"title": "Carne de Cementerio"
+},
+"Trono de huesos": {
+"y": 2002,
+"id": "702351d7-fa9d-3a3a-86d7-951a264250a8",
+"title": "Trono de Huesos"
+}
+},
+"queried": true
+},
+"lymphatic-phlegm": {
+"mbid": "edaada27-d2c6-401e-90f6-3c8fd4ada0b2",
+"country": "BR",
+"gender": null,
+"type": "Group",
+"begin": 1996,
+"albums": {
+"Pathogenesis Infest Phlegmsepia": {
+"y": 2002,
+"id": "2f3c19f9-2ba7-407b-8f07-b5e58c0fa2d5",
+"title": "Pathogenesis Infest Phlegmsepia"
+}
+},
+"queried": true
+},
+"gutalax": {
+"mbid": "8f0762e1-5c72-4392-a022-9d77ffad3207",
+"country": "CZ",
+"gender": null,
+"type": "Group",
+"begin": 2009,
+"albums": {
+"Shit Beast": {
+"y": 2011,
+"id": "876dda21-a610-4e8a-983a-833727770ece",
+"title": "Shit Beast"
+},
+"Shit Happens": {
+"y": 2015,
+"id": "a7ff15d3-38ad-4ff1-a142-87a018079697",
+"title": "Shit Happens!"
+}
+},
+"queried": true
+},
+"pharmacist": {
+"mbid": "2a57eb98-969d-4c31-bd9b-5e37df0cead8",
+"country": "JP",
+"gender": null,
+"type": "Group",
+"begin": 2020,
+"albums": {
+"Medical Renditions of Grinding Decomposition": {
+"y": 2020,
+"id": "832e23ed-7c86-4a8c-b42c-8dd951f40c36",
+"title": "Medical Renditions of Grinding Decomposition"
+}
+},
 "queried": true
 },
 "suicide-silence": {
@@ -9508,6 +10763,175 @@
 }
 },
 "queried": true
+},
+"varathron": {
+"mbid": "fe54b9df-01d8-4126-a2e9-df47dda9a18a",
+"country": "GR",
+"gender": null,
+"type": "Group",
+"begin": 1988,
+"albums": {
+"His Majesty at the Swamp": {
+"y": 1993,
+"id": "f38df691-aea7-39bd-969c-9a555a279e35",
+"title": "His Majesty at the Swamp"
+},
+"Walpurgisnacht": {
+"y": 1995,
+"id": "ef102140-1ef3-3352-95ac-0403e508b030",
+"title": "Walpurgisnacht"
+}
+},
+"queried": true
+},
+"necromantia": {
+"mbid": "5d997eec-857a-4cd8-9b5d-a95f8032a492",
+"country": "GR",
+"gender": null,
+"type": "Group",
+"begin": 1989,
+"albums": {
+"Crossing the Fiery Path": {
+"y": 1993,
+"id": "6146542c-b623-316d-9252-1d09c603672f",
+"title": "Crossing the Fiery Path"
+},
+"Scarlet Evil Witching Black": {
+"y": 1995,
+"id": "0b6cc7ff-d37e-360c-8b96-dbcb54c380d9",
+"title": "Scarlet Evil Witching Black"
+}
+},
+"queried": true
+},
+"thou-art-lord": {
+"mbid": "8807bcb5-447f-48ca-821c-a7fd920790de",
+"country": "GR",
+"gender": null,
+"type": "Group",
+"begin": 1993,
+"albums": {
+"Eosforos": {
+"y": 1994,
+"id": "849258ad-ada2-3e74-843a-24b78aaa274a",
+"title": "Eosforos"
+},
+"Apollyon": {
+"y": 1996,
+"id": "170b9850-e7c2-3a16-bddc-1b79f99b2417",
+"title": "Apollyon"
+}
+},
+"queried": true
+},
+"kawir": {
+"mbid": "bbd2c220-221e-4d3e-8475-9109a85579f4",
+"country": "GR",
+"gender": null,
+"type": "Group",
+"begin": 1993,
+"albums": {
+"To Cavirs": {
+"y": 1997,
+"id": "8692f993-3a4b-359e-a44b-6e3ec649e530",
+"title": "Προς Κάβειρους (To Cavirs)"
+},
+"Ophiolatreia": {
+"y": 2008,
+"id": "8a01d19c-51fe-4a7a-8493-78c4ba4b3e40",
+"title": "Ophiolatreia"
+}
+},
+"queried": true
+},
+"agatus": {
+"mbid": "00fcbe55-4b9f-49ae-913b-e4ac9721c91c",
+"country": "GR",
+"gender": null,
+"type": "Group",
+"begin": 1992,
+"albums": {
+"Dawn of Martyrdom": {
+"y": 1996,
+"id": "cb5d9026-4a06-3f6c-aeac-84b21a7bd069",
+"title": "Dawn of Martyrdom"
+},
+"The Eternalist": {
+"y": 2016,
+"id": "554186a4-26ef-4f9f-9966-1640b32aef0c",
+"title": "The Eternalist"
+}
+},
+"queried": true
+},
+"zemial": {
+"mbid": "3bed84bc-3d7d-44b6-910d-3d8cd42f0970",
+"country": "GR",
+"gender": null,
+"type": "Group",
+"begin": 1989,
+"albums": {
+"For the Glory of Ur": {
+"y": 1996,
+"id": "0796965d-00a5-3028-97a7-d89739a4b844",
+"title": "For the Glory of UR"
+},
+"Nykta": {
+"y": 2013,
+"id": "d8137989-7335-4d29-b9ff-40c2f07e4878",
+"title": "Nykta"
+}
+},
+"queried": true
+},
+"macabre-omen": {
+"mbid": "800b748e-5eff-40b0-9579-ada2fdee0384",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1994,
+"albums": {
+"Gods of War – At War": {
+"y": 2015,
+"id": "fb2e7d69-c1f0-4f01-816d-d406b68e90a1",
+"title": "Gods of War – At War"
+},
+"The Ancient Returns": {
+"y": 2005,
+"id": "a6d3da40-5365-3774-9658-21ec710f0ba9",
+"title": "The Ancient Returns"
+}
+},
+"queried": true
+},
+"yoth-iria": {
+"mbid": "7eed23cd-bfcf-4034-8bb2-cba85bc7f539",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 2019,
+"albums": {
+"As the Flame Withers": {
+"y": 2021,
+"id": "aed70675-d8ad-4c29-b886-400ee252c116",
+"title": "As the Flame Withers"
+},
+"Blazing Inferno": {
+"y": 2024,
+"id": "a596f9b2-9f44-4640-8fe4-c7496f345cb4",
+"title": "Blazing Inferno"
+}
+},
+"queried": true
+},
+"cradle-of-filth": {
+"mbid": "7e26cbe1-b8f5-4215-af82-e43d5f8ff308",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1991,
+"albums": {},
+"queried": false
 },
 "limbonic-art": {
 "mbid": "080a1906-c06e-4c2c-a1bc-8f301d11a9a4",
@@ -10669,15 +12093,6 @@
 },
 "queried": true
 },
-"killswitch-engage": {
-"mbid": "8295ee00-0096-461d-95c7-c2263d2a4c6d",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1999,
-"albums": {},
-"queried": false
-},
 "poison-the-well": {
 "mbid": "5275425d-3cdb-4a9a-b9eb-3e246ec69881",
 "country": "US",
@@ -10732,15 +12147,6 @@
 "albums": {},
 "queried": false
 },
-"atreyu": {
-"mbid": "17e137fb-59e5-4fd7-af48-afc34995396c",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 1998,
-"albums": {},
-"queried": false
-},
 "avenged-sevenfold": {
 "mbid": "24e1b53c-3085-4581-8472-0b0088d2508c",
 "country": "US",
@@ -10756,15 +12162,6 @@
 "gender": null,
 "type": "Group",
 "begin": 2004,
-"albums": {},
-"queried": false
-},
-"bullet-for-my-valentine": {
-"mbid": "d530dbf9-69b1-404f-98f2-0431104f5a1e",
-"country": "GB",
-"gender": null,
-"type": "Group",
-"begin": 2003,
 "albums": {},
 "queried": false
 },
@@ -10801,24 +12198,6 @@
 "gender": null,
 "type": "Group",
 "begin": 2009,
-"albums": {},
-"queried": false
-},
-"parkway-drive": {
-"mbid": "a436dd02-0549-4c91-b608-df451217fdeb",
-"country": "AU",
-"gender": null,
-"type": "Group",
-"begin": 2003,
-"albums": {},
-"queried": false
-},
-"trivium": {
-"mbid": "1f5ff245-2837-4d4a-a609-e93e544478c3",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 2000,
 "albums": {},
 "queried": false
 },
@@ -10875,6 +12254,211 @@
 "begin": 2014,
 "albums": {},
 "queried": false
+},
+"killswitch-engage": {
+"mbid": "8295ee00-0096-461d-95c7-c2263d2a4c6d",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1999,
+"albums": {},
+"queried": false
+},
+"as-i-lay-dying": {
+"mbid": "ba147ea0-60c4-4a40-9da6-0d5c2b2e7b03",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2000,
+"albums": {
+"Shadows Are Security": {
+"y": 2005,
+"id": "fca9f5a9-34ca-39f4-bfae-11a88e533401",
+"title": "Shadows Are Security"
+},
+"An Ocean Between Us": {
+"y": 2007,
+"id": "cf968cc1-a541-3e53-abc4-05dee65ad670",
+"title": "An Ocean Between Us"
+}
+},
+"queried": true
+},
+"trivium": {
+"mbid": "1f5ff245-2837-4d4a-a609-e93e544478c3",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2000,
+"albums": {},
+"queried": false
+},
+"all-that-remains": {
+"mbid": "4f8b7186-b2a2-40db-97ae-6e1cd46d57b1",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1998,
+"albums": {
+"The Fall of Ideals": {
+"y": 2006,
+"id": "f7d9fae4-a5bd-3d69-b32c-95b8f81d0476",
+"title": "The Fall of Ideals"
+},
+"This Darkened Heart": {
+"y": 2004,
+"id": "5c551745-450a-397b-b368-599c72d42b93",
+"title": "This Darkened Heart"
+}
+},
+"queried": true
+},
+"shadows-fall": {
+"mbid": "2e3b75d8-00a8-486a-b4e7-a1f8f65e64c9",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1995,
+"albums": {
+"The War Within": {
+"y": 2004,
+"id": "0a79eb3b-c9e0-3dc6-a30c-c00a012b0dd9",
+"title": "The War Within"
+},
+"The Art of Balance": {
+"y": 2002,
+"id": "86a3cdaa-021f-38d3-8fd3-512894aa037f",
+"title": "The Art of Balance"
+}
+},
+"queried": true
+},
+"unearth": {
+"mbid": "9f336c50-ae4c-4440-bda7-958aa12bc15a",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1998,
+"albums": {
+"The Oncoming Storm": {
+"y": 2004,
+"id": "20de081e-e6f0-3256-b46f-35d07905d18e",
+"title": "The Oncoming Storm"
+},
+"III: In the Eyes of Fire": {
+"y": 2006,
+"id": "6a699df2-815f-3a70-96ef-3e11ea7e2f6f",
+"title": "III: In the Eyes of Fire"
+}
+},
+"queried": true
+},
+"bullet-for-my-valentine": {
+"mbid": "d530dbf9-69b1-404f-98f2-0431104f5a1e",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 2003,
+"albums": {},
+"queried": false
+},
+"parkway-drive": {
+"mbid": "a436dd02-0549-4c91-b608-df451217fdeb",
+"country": "AU",
+"gender": null,
+"type": "Group",
+"begin": 2003,
+"albums": {},
+"queried": false
+},
+"heaven-shall-burn": {
+"mbid": "d044577e-aa22-43b7-ab29-cabee5f6643c",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 1996,
+"albums": {
+"Antigone": {
+"y": 2004,
+"id": "d5343a1b-08fc-3979-b00b-a84a62126c43",
+"title": "Antigone"
+},
+"Iconoclast": {
+"y": 2008,
+"id": "73a49a9b-9819-3c6d-a594-9bd3b5b39c12",
+"title": "Iconoclast, Part 1: The Final Resistance"
+}
+},
+"queried": true
+},
+"darkest-hour": {
+"mbid": "e0ededb4-6085-4f68-90f7-89bc560930a3",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1995,
+"albums": {
+"Undoing Ruin": {
+"y": 2005,
+"id": "ad79cfdc-0a03-3a79-982c-68856f8fe868",
+"title": "Undoing Ruin"
+},
+"Hidden Hands of a Sadist Nation": {
+"y": 2003,
+"id": "5a42a85c-a9f6-3a48-970d-7b3bcf06f62d",
+"title": "Hidden Hands of a Sadist Nation"
+}
+},
+"queried": true
+},
+"atreyu": {
+"mbid": "17e137fb-59e5-4fd7-af48-afc34995396c",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1998,
+"albums": {},
+"queried": false
+},
+"caliban": {
+"mbid": "7bace718-5f56-4311-9568-e46a70830605",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 1997,
+"albums": {
+"The Opposite from Within": {
+"y": 2004,
+"id": "315507a0-794a-3292-854f-e0b5972e4a73",
+"title": "The Opposite From Within"
+},
+"The Undying Darkness": {
+"y": 2006,
+"id": "1e0d582f-e0de-3c2b-b0b7-567c4ec59501",
+"title": "The Undying Darkness"
+}
+},
+"queried": true
+},
+"misery-signals": {
+"mbid": "0b0b523f-e9d5-4f18-919c-ebf084a58c26",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2002,
+"albums": {
+"Of Malice and the Magnum Heart": {
+"y": 2004,
+"id": "3788b96e-4578-3b35-97e1-952fa9514331",
+"title": "Of Malice and the Magnum Heart"
+},
+"Controller": {
+"y": 2008,
+"id": "83b5f3cf-1ca6-3949-a8c9-5008d30a06f0",
+"title": "Controller"
+}
+},
+"queried": true
 },
 "converge": {
 "mbid": "fa31e7d4-a03a-4110-98fc-f8826e95ec25",
@@ -11001,6 +12585,166 @@
 "begin": 2000,
 "albums": {},
 "queried": false
+},
+"extreme": {
+"mbid": "0e6cc5e5-4f03-4993-a481-d70d0e354d9f",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1985,
+"albums": {
+"Extreme II: Pornograffitti": {
+"y": 1990,
+"id": "aa3a0897-0c54-37b1-8b21-c2e98e045eaf",
+"title": "Extreme II: Pornograffitti (A Funked Up Fairy Tale)"
+},
+"III Sides to Every Story": {
+"y": 1992,
+"id": "2f7495c0-db22-38bd-be93-d7e3d9a00194",
+"title": "III Sides to Every Story"
+}
+},
+"queried": true
+},
+"incubus": {
+"mbid": "e3e0abcd-7671-4482-a9d8-462f5acc9be5",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1991,
+"albums": {
+"S.C.I.E.N.C.E.": {
+"y": 1997,
+"id": "f3fae816-c675-3a4d-9240-b4cf364b25c1",
+"title": "S.C.I.E.N.C.E."
+},
+"Make Yourself": {
+"y": 1999,
+"id": "387aca0c-d34a-3d0c-b7e4-c1b0f73e2dae",
+"title": "Make Yourself"
+},
+"Morning View": {
+"y": 2001,
+"id": "21387993-64d6-3d59-bd7f-d93cbdcb0f48",
+"title": "Morning View"
+}
+},
+"queried": true
+},
+"mordred": {
+"mbid": "4c918d86-b099-411a-b6a0-83a03cf6acff",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1986,
+"albums": {
+"In This Life": {
+"y": 1991,
+"id": "87f1be98-fe1b-367a-8209-b0dc3e470362",
+"title": "In This Life"
+},
+"Fool's Game": {
+"y": 1989,
+"id": "4e15ef0e-4716-38c9-9f30-60d6b31a8bb0",
+"title": "Fool's Game"
+}
+},
+"queried": true
+},
+"24-7-spyz": {
+"mbid": "d30381e1-27bd-4596-a9c8-d28d6fdceb83",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1986,
+"albums": {
+"Harder Than You": {
+"y": 1989,
+"id": "367837e2-7d14-32a2-8167-be26255bc791",
+"title": "Harder Than You"
+},
+"Gumbo Millennium": {
+"y": 1990,
+"id": "73b87090-dc73-3b48-af0f-b02031d26fad",
+"title": "Gumbo Millennium"
+}
+},
+"queried": true
+},
+"mind-funk": {
+"mbid": "653f2e2e-ed6b-4844-9d27-2009559d9822",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 1989,
+"albums": {
+"Mind Funk": {
+"y": 1991,
+"id": "db168c25-80af-36c3-a231-6a03df0c2b62",
+"title": "Mind Funk"
+},
+"Dropped": {
+"y": 1993,
+"id": "f089bbf9-9b30-3055-81a0-c51812e1e41c",
+"title": "Dropped"
+}
+},
+"queried": true
+},
+"scatterbrain": {
+"mbid": "5688265a-9559-4d78-9cd2-089695d73840",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1989,
+"albums": {
+"Here Comes Trouble": {
+"y": 1990,
+"id": "5e042c70-dc58-397b-b82b-40ce56753892",
+"title": "Here Comes Trouble"
+}
+},
+"queried": true
+},
+"electric-boys": {
+"mbid": "49cfde3d-2824-457e-997b-6955bae2db88",
+"country": "SE",
+"gender": null,
+"type": "Group",
+"begin": 1988,
+"albums": {
+"Funk-O-Metal Carpet Ride": {
+"y": 1989,
+"id": "e3a932ef-285c-3901-a356-e3ac6cb3cd86",
+"title": "Funk-O-Metal Carpet Ride"
+},
+"Groovus Maximus": {
+"y": 1992,
+"id": "966deee3-9580-36f7-8da9-00f1df1267e8",
+"title": "Groovus Maximus"
+}
+},
+"queried": true
+},
+"fff": {
+"mbid": "758becd5-577e-4164-acaa-79d0ba5f07db",
+"country": "FR",
+"gender": null,
+"type": "Group",
+"begin": 1987,
+"albums": {
+"Blast Culture": {
+"y": 1991,
+"id": "055fe6b0-85a7-363b-a9e0-f02803043636",
+"title": "Blast Culture"
+},
+"Free for Fever": {
+"y": 1993,
+"id": "22ed4c06-eb17-3c5f-bfa2-44257a36f443",
+"title": "Free for Fever"
+}
+},
+"queried": true
 },
 "korn": {
 "mbid": "ac865b2e-bba8-4f5a-8756-dd40d5e39f46",
@@ -11425,18 +13169,106 @@
 "albums": {},
 "queried": false
 },
-"lacuna-coil": {
-"mbid": "6fea1339-260c-40fe-bb7a-ace5c8438955",
-"country": "IT",
+"therion": {
+"mbid": "c6b0db5a-d750-4ed8-9caa-ddcfb75dcb0a",
+"country": "SE",
 "gender": null,
 "type": "Group",
-"begin": 1997,
+"begin": 1988,
+"albums": {
+"Theli": {
+"y": 1996,
+"id": "0bab1be3-6676-3262-b4e9-d8e53fefc501",
+"title": "Theli"
+},
+"Vovin": {
+"y": 1998,
+"id": "10166360-f567-33d6-ae06-bde0e5310f7d",
+"title": "Vovin"
+},
+"Secret of the Runes": {
+"y": 2001,
+"id": "4750418e-6f2a-4d7a-b2f8-bae3cd02917f",
+"title": "Secret of the Runes"
+}
+},
+"queried": true
+},
+"apocalyptica": {
+"mbid": "788ad31c-bf0c-4a31-83f8-b8b130d79c76",
+"country": "FI",
+"gender": null,
+"type": "Group",
+"begin": 1993,
 "albums": {},
 "queried": false
 },
-"the-gathering": {
-"mbid": "004e5eed-e267-46ea-b504-54526f1f377d",
+"tarja": {
+"mbid": "1fd8c24b-eaf3-4ee2-9931-b8130099d789",
+"country": "FI",
+"gender": "female",
+"type": "Person",
+"begin": 1977,
+"albums": {},
+"queried": false
+},
+"after-forever": {
+"mbid": "6b966946-5274-4e3d-aabb-7563814d805f",
 "country": "NL",
+"gender": null,
+"type": "Group",
+"begin": 1995,
+"albums": {},
+"queried": false
+},
+"delain": {
+"mbid": "3b0e8f01-3fd9-4104-9532-1e4b526ce562",
+"country": "NL",
+"gender": null,
+"type": "Group",
+"begin": 2002,
+"albums": {},
+"queried": false
+},
+"seven-spires": {
+"mbid": "f74812a1-945e-4b72-915a-e1c2d977370e",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2013,
+"albums": {},
+"queried": false
+},
+"tuomas-holopainen": {
+"mbid": "ae4c7a2c-fb0f-4bfd-a9be-c815d00030b8",
+"country": "FI",
+"gender": "male",
+"type": "Person",
+"begin": 1976,
+"albums": {},
+"queried": false
+},
+"anette-olzon": {
+"mbid": "39b8f29b-2881-471b-9f33-5a23df6388fc",
+"country": null,
+"gender": "female",
+"type": "Person",
+"begin": 1971,
+"albums": {},
+"queried": false
+},
+"paradise-lost": {
+"mbid": "10bf95b6-30e3-44f1-817f-45762cdc0de0",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1988,
+"albums": {},
+"queried": false
+},
+"type-o-negative": {
+"mbid": "a63df8c3-28e4-41db-bac2-c6c6e8ff8f28",
+"country": "US",
 "gender": null,
 "type": "Group",
 "begin": 1989,
@@ -11452,84 +13284,96 @@
 "albums": {},
 "queried": false
 },
-"tristania": {
-"mbid": "7e482754-d3f6-49e5-b351-235849754e26",
-"country": "NO",
-"gender": null,
-"type": "Group",
-"begin": 1996,
-"albums": {},
-"queried": false
-},
-"tarja": {
-"mbid": "1fd8c24b-eaf3-4ee2-9931-b8130099d789",
-"country": "FI",
-"gender": "female",
-"type": "Person",
-"begin": 1977,
-"albums": {},
-"queried": false
-},
-"anette-olzon": {
-"mbid": "39b8f29b-2881-471b-9f33-5a23df6388fc",
-"country": null,
-"gender": "female",
-"type": "Person",
-"begin": 1971,
-"albums": {},
-"queried": false
-},
-"tuomas-holopainen": {
-"mbid": "ae4c7a2c-fb0f-4bfd-a9be-c815d00030b8",
-"country": "FI",
-"gender": "male",
-"type": "Person",
-"begin": 1976,
-"albums": {},
-"queried": false
-},
-"type-o-negative": {
-"mbid": "a63df8c3-28e4-41db-bac2-c6c6e8ff8f28",
-"country": "US",
+"the-gathering": {
+"mbid": "004e5eed-e267-46ea-b504-54526f1f377d",
+"country": "NL",
 "gender": null,
 "type": "Group",
 "begin": 1989,
 "albums": {},
 "queried": false
 },
-"paradise-lost": {
-"mbid": "10bf95b6-30e3-44f1-817f-45762cdc0de0",
-"country": "GB",
+"tiamat": {
+"mbid": "8930ec4e-51c7-4905-ac40-684459878085",
+"country": "SE",
 "gender": null,
 "type": "Group",
-"begin": 1988,
-"albums": {},
-"queried": false
+"begin": 1987,
+"albums": {
+"Wildhoney": {
+"y": 1994,
+"id": "f743de25-5811-3f43-9a2e-6acead1892fe",
+"title": "Wildhoney"
 },
-"anathema": {
-"mbid": "20aa23e3-3532-42ca-acf6-e8c2e9df2688",
-"country": "GB",
+"A Deeper Kind of Slumber": {
+"y": 1997,
+"id": "f4e8c0aa-4850-330f-90b6-55d0ab872274",
+"title": "A Deeper Kind of Slumber"
+},
+"Clouds": {
+"y": 1992,
+"id": "5c540c0c-277c-375e-9d56-778a48c8e022",
+"title": "Clouds"
+}
+},
+"queried": true
+},
+"moonspell": {
+"mbid": "386b19c6-a3d2-414a-bef2-c178572b1cbe",
+"country": "PT",
 "gender": null,
 "type": "Group",
-"begin": 1990,
-"albums": {},
-"queried": false
+"begin": 1989,
+"albums": {
+"Irreligious": {
+"y": 1996,
+"id": "653cb1de-a6f0-3f57-9305-f58c34bc7383",
+"title": "Irreligious"
 },
-"babymetal": {
-"mbid": "27e2997f-f7a1-4353-bcc4-57b9274fa9a4",
-"country": "JP",
-"gender": null,
-"type": "Group",
-"begin": 2010,
-"albums": {},
-"queried": false
+"Wolfheart": {
+"y": 1995,
+"id": "7eb4d307-e2f2-3258-ad1c-329c29df44a0",
+"title": "Wolfheart"
 },
-"cradle-of-filth": {
-"mbid": "7e26cbe1-b8f5-4215-af82-e43d5f8ff308",
-"country": "GB",
+"Night Eternal": {
+"y": 2008,
+"id": "8619a8d9-9449-3134-9e0a-72aeaf7c5a7a",
+"title": "Night Eternal"
+}
+},
+"queried": true
+},
+"katatonia": {
+"mbid": "61ed9c9c-79eb-4e8f-8015-bd599ac0ab49",
+"country": "SE",
 "gender": null,
 "type": "Group",
 "begin": 1991,
+"albums": {
+"Brave Murder Day": {
+"y": 1996,
+"id": "9a86748d-33f5-37f8-a9f9-8be806d0ed92",
+"title": "Brave Murder Day"
+},
+"Viva Emptiness": {
+"y": 2003,
+"id": "6e9b3c94-458e-361d-98cf-ac9b9e0066b2",
+"title": "Viva Emptiness"
+},
+"The Great Cold Distance": {
+"y": 2006,
+"id": "96f8751d-d60c-305e-921b-b75e339d9194",
+"title": "The Great Cold Distance"
+}
+},
+"queried": true
+},
+"lacuna-coil": {
+"mbid": "6fea1339-260c-40fe-bb7a-ace5c8438955",
+"country": "IT",
+"gender": null,
+"type": "Group",
+"begin": 1997,
 "albums": {},
 "queried": false
 },
@@ -11542,41 +13386,88 @@
 "albums": {},
 "queried": false
 },
-"seven-spires": {
-"mbid": "f74812a1-945e-4b72-915a-e1c2d977370e",
-"country": "US",
+"anathema": {
+"mbid": "20aa23e3-3532-42ca-acf6-e8c2e9df2688",
+"country": "GB",
 "gender": null,
 "type": "Group",
-"begin": 2013,
+"begin": 1990,
 "albums": {},
 "queried": false
 },
-"apocalyptica": {
-"mbid": "788ad31c-bf0c-4a31-83f8-b8b130d79c76",
+"tristania": {
+"mbid": "7e482754-d3f6-49e5-b351-235849754e26",
+"country": "NO",
+"gender": null,
+"type": "Group",
+"begin": 1996,
+"albums": {},
+"queried": false
+},
+"sentenced": {
+"mbid": "82a5b152-ee60-4447-939a-dd5a91cd7c38",
 "country": "FI",
 "gender": null,
 "type": "Group",
-"begin": 1993,
-"albums": {},
-"queried": false
+"begin": 1989,
+"albums": {
+"Down": {
+"y": 1996,
+"id": "4149c017-0e76-348b-acb4-8ad4723a430e",
+"title": "Down"
 },
-"delain": {
-"mbid": "3b0e8f01-3fd9-4104-9532-1e4b526ce562",
-"country": "NL",
+"The Cold White Light": {
+"y": 2002,
+"id": "68cf1d91-7c33-3591-a9ca-1a3b11f07fad",
+"title": "The Cold White Light"
+},
+"Amok": {
+"y": 1995,
+"id": "384a641e-7e7f-3c73-b5ee-1c15df19e227",
+"title": "Amok"
+}
+},
+"queried": true
+},
+"crematory": {
+"mbid": "535d32a0-9b0f-4324-a4cb-df2abe6ede69",
+"country": "DE",
 "gender": null,
 "type": "Group",
-"begin": 2002,
-"albums": {},
-"queried": false
+"begin": 1991,
+"albums": {
+"Illusions": {
+"y": 1995,
+"id": "980ee0f8-f7bd-319d-a8ba-f9274b2cc7fe",
+"title": "Illusions"
 },
-"after-forever": {
-"mbid": "6b966946-5274-4e3d-aabb-7563814d805f",
-"country": "NL",
+"Awake": {
+"y": 1997,
+"id": "655dcced-92e0-3247-9776-0faf72374fc8",
+"title": "Awake"
+}
+},
+"queried": true
+},
+"draconian": {
+"mbid": "54d76201-3b30-4722-978f-2abdd62e88dd",
+"country": "SE",
 "gender": null,
 "type": "Group",
 "begin": 1995,
-"albums": {},
-"queried": false
+"albums": {
+"Arcane Rain Fell": {
+"y": 2005,
+"id": "4c6d8573-06fb-3901-9c5f-255044057e79",
+"title": "Arcane Rain Fell"
+},
+"Sovran": {
+"y": 2015,
+"id": "bf14089d-6466-4259-92c4-5b2230ebf55f",
+"title": "Sovran"
+}
+},
+"queried": true
 },
 "liv-kristine": {
 "mbid": "55d14b87-c718-463e-b4c8-318e1dc5e72f",
@@ -11614,15 +13505,6 @@
 "albums": {},
 "queried": false
 },
-"meshuggah": {
-"mbid": "cf8b3b8c-118e-4136-8d1d-c37091173413",
-"country": "SE",
-"gender": null,
-"type": "Group",
-"begin": 1987,
-"albums": {},
-"queried": false
-},
 "gojira": {
 "mbid": "1c5efd53-d6b6-4d63-9d22-a15025cf5f07",
 "country": "FR",
@@ -11650,15 +13532,6 @@
 "albums": {},
 "queried": false
 },
-"periphery": {
-"mbid": "a0cef17a-4574-44f4-9f97-fd068615dac6",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 2005,
-"albums": {},
-"queried": false
-},
 "sleep-token": {
 "mbid": "775ad383-ac2d-479a-af9d-b561442cb749",
 "country": "GB",
@@ -11683,15 +13556,6 @@
 "gender": "male",
 "type": "Person",
 "begin": 1960,
-"albums": {},
-"queried": false
-},
-"animals-as-leaders": {
-"mbid": "5c2d2520-950b-4c78-84fc-78a9328172a3",
-"country": "US",
-"gender": null,
-"type": "Group",
-"begin": 2007,
 "albums": {},
 "queried": false
 },
@@ -11740,24 +13604,6 @@
 "albums": {},
 "queried": false
 },
-"sikth": {
-"mbid": "9190d123-55a4-483e-93aa-6ca5f6b24ade",
-"country": "GB",
-"gender": null,
-"type": "Group",
-"begin": 2000,
-"albums": {},
-"queried": false
-},
-"tesseract": {
-"mbid": "f1ec4765-e5da-4591-8b50-a8ff9627dda8",
-"country": "GB",
-"gender": null,
-"type": "Group",
-"begin": 2003,
-"albums": {},
-"queried": false
-},
 "ayreon": {
 "mbid": "7bbfd77c-1102-4831-9ba8-246fb67460b3",
 "country": "NL",
@@ -11773,15 +13619,6 @@
 "gender": null,
 "type": "Group",
 "begin": 1997,
-"albums": {},
-"queried": false
-},
-"fredrik-thordendal": {
-"mbid": "492e2a0f-ae9a-4015-b140-c6aba1ceb4ab",
-"country": "SE",
-"gender": "male",
-"type": "Person",
-"begin": 1970,
 "albums": {},
 "queried": false
 },
@@ -11809,6 +13646,240 @@
 "gender": null,
 "type": "Group",
 "begin": 1992,
+"albums": {},
+"queried": false
+},
+"meshuggah": {
+"mbid": "cf8b3b8c-118e-4136-8d1d-c37091173413",
+"country": "SE",
+"gender": null,
+"type": "Group",
+"begin": 1987,
+"albums": {},
+"queried": false
+},
+"periphery": {
+"mbid": "a0cef17a-4574-44f4-9f97-fd068615dac6",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2005,
+"albums": {},
+"queried": false
+},
+"animals-as-leaders": {
+"mbid": "5c2d2520-950b-4c78-84fc-78a9328172a3",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2007,
+"albums": {},
+"queried": false
+},
+"tesseract": {
+"mbid": "f1ec4765-e5da-4591-8b50-a8ff9627dda8",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 2003,
+"albums": {},
+"queried": false
+},
+"sikth": {
+"mbid": "9190d123-55a4-483e-93aa-6ca5f6b24ade",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 2000,
+"albums": {},
+"queried": false
+},
+"vildhjarta": {
+"mbid": "a75f009f-7234-4f69-81a2-c1f7492f4106",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 2005,
+"albums": {
+"Måsstaden": {
+"y": 2011,
+"id": "4faca72a-3f82-4efb-bebd-2103eed1a692",
+"title": "Måsstaden"
+},
+"Måsstaden under vatten": {
+"y": 2021,
+"id": "16acb608-21bd-42c4-8d5a-2d9d0bb25cea",
+"title": "Måsstaden under vatten"
+}
+},
+"queried": true
+},
+"textures": {
+"mbid": "27672880-726b-423d-8456-72b8f404710f",
+"country": "NL",
+"gender": null,
+"type": "Group",
+"begin": 2001,
+"albums": {
+"Silhouettes": {
+"y": 2008,
+"id": "e7fb0af0-ef18-3b3a-a707-fb77401c5472",
+"title": "Silhouettes"
+},
+"Dualism": {
+"y": 2011,
+"id": "452e1a22-2541-4537-a0fd-3fe34dce7820",
+"title": "Dualism"
+}
+},
+"queried": true
+},
+"monuments": {
+"mbid": "3bdd932d-f442-451a-93f6-286d2bb8075d",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 2007,
+"albums": {
+"Gnosis": {
+"y": 2012,
+"id": "31cf192f-1cf8-49f6-adbd-7ecfc7eda637",
+"title": "Gnosis"
+},
+"The Amanuensis": {
+"y": 2014,
+"id": "2c771d94-129f-464e-a2aa-d09cdd3d15bd",
+"title": "The Amanuensis"
+}
+},
+"queried": true
+},
+"born-of-osiris": {
+"mbid": "132ca1ea-0891-420f-b129-50247bb144b5",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2003,
+"albums": {
+"The Discovery": {
+"y": 2011,
+"id": "4f621b13-cbeb-4231-8b04-0c134d95895f",
+"title": "The Discovery"
+},
+"A Higher Place": {
+"y": 2009,
+"id": "7310af3b-0153-417d-b0f8-c224c36e0632",
+"title": "A Higher Place"
+}
+},
+"queried": true
+},
+"after-the-burial": {
+"mbid": "6dd9b71e-2e2f-4a66-bfce-5e820589b390",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2004,
+"albums": {
+"Rareform": {
+"y": 2008,
+"id": "4cd2d68c-4e30-35ac-ac46-31837919c70b",
+"title": "Rareform"
+},
+"Dig Deep": {
+"y": 2016,
+"id": "532af7f1-a172-4334-9e10-aa8fcc060aee",
+"title": "Dig Deep"
+}
+},
+"queried": true
+},
+"northlane": {
+"mbid": "f4e44995-1890-42a0-a6c1-9185b71655fa",
+"country": "AU",
+"gender": null,
+"type": "Group",
+"begin": 2009,
+"albums": {
+"Singularity": {
+"y": 2013,
+"id": "ad68ba43-512d-48a1-8080-4fc29ccec84b",
+"title": "Singularity"
+},
+"Alien": {
+"y": 2019,
+"id": "69d48c26-5d27-4693-b84e-650e137175ca",
+"title": "Alien"
+}
+},
+"queried": true
+},
+"humanity-s-last-breath": {
+"mbid": "f2883c50-5a86-46f4-9f94-6567cc0a07f1",
+"country": "SE",
+"gender": null,
+"type": "Group",
+"begin": 2009,
+"albums": {
+"Abyssal": {
+"y": 2019,
+"id": "7d80cbfb-1ced-40c0-a451-fe0b2fcdff1b",
+"title": "Abyssal"
+},
+"Välde": {
+"y": 2021,
+"id": "479796cb-41e3-41ef-b0d5-684dd29b47a2",
+"title": "Välde"
+}
+},
+"queried": true
+},
+"uneven-structure": {
+"mbid": "03759996-685b-4713-a35b-d54dbd3e7e4d",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 2008,
+"albums": {
+"Februus": {
+"y": 2011,
+"id": "8d46d1da-a2a8-4b4b-bacd-e27845bba42e",
+"title": "Februus"
+},
+"La Partition": {
+"y": 2017,
+"id": "1c3f70ff-fccc-4a6b-8388-b071e19a197b",
+"title": "La Partition"
+}
+},
+"queried": true
+},
+"skyharbor": {
+"mbid": "5ec19553-a0f1-462e-bc38-984b63f8c36d",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2010,
+"albums": {
+"Blinding White Noise: Illusion & Chaos": {
+"y": 2012,
+"id": "5fa29146-c0d8-4f4a-b6bd-a37c5359f921",
+"title": "Blinding White Noise: Illusion & Chaos"
+},
+"Guiding Lights": {
+"y": 2014,
+"id": "838692e3-ef1d-4d96-a68d-98c7767cb4f3",
+"title": "Guiding Lights"
+}
+},
+"queried": true
+},
+"fredrik-thordendal": {
+"mbid": "492e2a0f-ae9a-4015-b140-c6aba1ceb4ab",
+"country": "SE",
+"gender": "male",
+"type": "Person",
+"begin": 1970,
 "albums": {},
 "queried": false
 },
@@ -11911,6 +13982,396 @@
 "albums": {},
 "queried": false
 },
+"cruachan": {
+"mbid": "bc9e5155-c3b9-4e68-8d73-6ff12a15edbe",
+"country": "IE",
+"gender": null,
+"type": "Group",
+"begin": 1992,
+"albums": {
+"Tuatha na Gael": {
+"y": 1995,
+"id": "511de1b8-ddef-37a8-a8eb-841e50cc74c0",
+"title": "Tuatha na Gael"
+},
+"Folk-Lore": {
+"y": 2002,
+"id": "36c6d15e-a4be-381d-a91a-fea094b22044",
+"title": "Folk-Lore"
+}
+},
+"queried": true
+},
+"waylander": {
+"mbid": "d78c1b05-70f3-4483-81c6-b8ef78310219",
+"country": "IE",
+"gender": null,
+"type": "Group",
+"begin": 1993,
+"albums": {
+"Reawakening Pride Once Lost": {
+"y": 1998,
+"id": "15000f92-2f4e-3f8a-aa8d-7284e93e8353",
+"title": "Reawakening Pride Once Lost"
+},
+"The Light, the Dark and the Endless Knot": {
+"y": 2001,
+"id": "9172634f-38dc-33d6-aa68-1a0217a6de3e",
+"title": "The Light the Dark and the Endless Knot"
+}
+},
+"queried": true
+},
+"mael-mordha": {
+"mbid": "b00ae792-4981-4866-91e7-91a91b9a7afd",
+"country": "IE",
+"gender": null,
+"type": "Group",
+"begin": 1998,
+"albums": {
+"Gealtacht Mael Mórdha": {
+"y": 2007,
+"id": "9d8fad87-277a-3963-9834-68c1b240780f",
+"title": "Gealtacht Mael Mórdha"
+}
+},
+"queried": true
+},
+"suidakra": {
+"mbid": "558b9efe-8fd8-4534-a343-6936c2759041",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 1994,
+"albums": {
+"Caledonia": {
+"y": 2006,
+"id": "be62e6b9-2113-39e4-a3b0-e2cc47290e73",
+"title": "Caledonia"
+},
+"Emprise to Avalon": {
+"y": 2002,
+"id": "e3dbf7fe-53d9-3f0f-8226-428bdc9981ba",
+"title": "Emprise to Avalon"
+}
+},
+"queried": true
+},
+"skiltron": {
+"mbid": "35fb3383-5c56-4acf-99bd-a285e67e4521",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 2004,
+"albums": {
+"Beheading the Liars": {
+"y": 2008,
+"id": "68afd775-3e8f-3c41-93b0-38d7222e19e1",
+"title": "Beheading the Liars"
+},
+"The Clans Have United": {
+"y": 2006,
+"id": "15fcaa46-4d6c-3ccc-87ce-3fa1655c28bd",
+"title": "The Clans Have United"
+}
+},
+"queried": true
+},
+"cnoc-an-tursa": {
+"mbid": "9d63a69e-356c-4657-8be4-527ecf74ba4c",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 2006,
+"albums": {
+"The Giants of Auld": {
+"y": 2013,
+"id": "8ceef26e-a56b-453f-81fb-3c6377345750",
+"title": "The Giants of Auld"
+},
+"The Forty Five": {
+"y": 2017,
+"id": "04471746-6997-4ab5-8d37-57e4cbc68c55",
+"title": "The Forty Five"
+}
+},
+"queried": true
+},
+"leah": {
+"mbid": "0c36e789-e37b-4c2b-93a5-09039f34f7cb",
+"country": "CA",
+"gender": "female",
+"type": "Person",
+"begin": null,
+"albums": {
+"Kings & Queens": {
+"y": 2015,
+"id": "fe7e0cef-bfd3-4d30-8eb0-0d17bab4a332",
+"title": "Kings & Queens"
+},
+"The Quest": {
+"y": 2018,
+"id": "420eaae5-b434-450e-a53e-c11b1f321a03",
+"title": "The Quest"
+}
+},
+"queried": true
+},
+"celtachor": {
+"mbid": "dd5edfde-7162-4538-99bb-21841323b9b7",
+"country": "IE",
+"gender": null,
+"type": "Group",
+"begin": 2007,
+"albums": {
+"Nine Waves from the Shore": {
+"y": 2012,
+"id": "96aa528d-b894-4829-bf75-09bf4c25f0eb",
+"title": "Nine Waves From the Shore"
+},
+"Nuada of the Silver Arm": {
+"y": 2015,
+"id": "0e8de22c-a324-47aa-bea1-b61e10d32520",
+"title": "Nuada of the Silver Arm"
+}
+},
+"queried": true
+},
+"in-extremo": {
+"mbid": "8ebd161e-f45e-41b9-8019-fcbd094c327f",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 1995,
+"albums": {
+"Verehrt und angespien": {
+"y": 1999,
+"id": "82a33ef3-4825-3de7-859a-e404df506bf6",
+"title": "Verehrt und angespien"
+},
+"Sünder ohne Zügel": {
+"y": 2001,
+"id": "fcabddc1-8ab9-3d9d-9ec6-31bcdf72daac",
+"title": "Sünder ohne Zügel"
+}
+},
+"queried": true
+},
+"subway-to-sally": {
+"mbid": "5533fa1c-4102-4ae7-92ae-78dddb17fe7f",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 1990,
+"albums": {
+"Herzblut": {
+"y": 2001,
+"id": "a6dafc55-b56b-3aa1-99a4-978e54d3b0bb",
+"title": "Herzblut"
+},
+"Foppt den Dämon!": {
+"y": 1996,
+"id": "e69228e1-731b-3030-a707-1de7c4093cf8",
+"title": "Foppt den Dämon!"
+}
+},
+"queried": true
+},
+"saltatio-mortis": {
+"mbid": "d3201290-2791-4b2c-9d79-62eb6240e742",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 2000,
+"albums": {
+"Aus der Asche": {
+"y": 2007,
+"id": "ae70cd4b-0f24-3e79-90a4-b7dbcca410e8",
+"title": "Aus der Asche"
+},
+"Das schwarze IXI": {
+"y": 2013,
+"id": "90103de1-06ca-4643-bc2e-222b72cbfaff",
+"title": "Das schwarze IXI"
+}
+},
+"queried": true
+},
+"schandmaul": {
+"mbid": "ff7f80cd-05c2-4068-a00e-fbfbd453d049",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 1998,
+"albums": {
+"Narrenkönig": {
+"y": 2002,
+"id": "b442f0e9-836e-35f1-9120-142472c3612f",
+"title": "Narrenkönig"
+},
+"Anderswelt": {
+"y": 2008,
+"id": "5d6b20dc-10b8-3fbc-8955-edc99c3cf33d",
+"title": "Anderswelt"
+}
+},
+"queried": true
+},
+"haggard": {
+"mbid": "4ea2fd64-834c-4d78-8f4c-2a900c439031",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 1991,
+"albums": {
+"Eppur si muove": {
+"y": 2004,
+"id": "26114dd1-d61e-39ba-8cb9-3c8d28de918d",
+"title": "Eppur Si Muove"
+},
+"Awaking the Centuries": {
+"y": 2000,
+"id": "416d2522-3974-337e-a19f-2eab7125b00a",
+"title": "Awaking the Centuries"
+}
+},
+"queried": true
+},
+"tanzwut": {
+"mbid": "e54da459-21ee-4f0c-82c3-a7379d6937e7",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 1996,
+"albums": {
+"Labyrinth der Sinne": {
+"y": 2000,
+"id": "9b33c2d3-c11e-3e45-92d5-da25700b501d",
+"title": "Labyrinth der Sinne"
+},
+"Tanzwut": {
+"y": 1999,
+"id": "bd6bc8e6-c607-3008-8f35-1212374f10a2",
+"title": "Tanzwut"
+}
+},
+"queried": true
+},
+"feuerschwanz": {
+"mbid": "107fe9d9-903d-4bdc-ba88-d1df3c2fa32c",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 2004,
+"albums": {
+"Das elfte Gebot": {
+"y": 2020,
+"id": "3e003606-9b83-4f0a-bf6e-2cc761b62282",
+"title": "Das Elfte Gebot"
+},
+"Memento Mori": {
+"y": 2021,
+"id": "1d6a6d9d-5875-48db-8342-486fbbfd31a1",
+"title": "Memento Mori"
+}
+},
+"queried": true
+},
+"letzte-instanz": {
+"mbid": "f779ed95-66c8-4493-9f46-3967eba785a8",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 1996,
+"albums": {
+"Götter auf Abruf": {
+"y": 2003,
+"id": "ad9b8e67-20de-388d-a63d-eeffe9e30def",
+"title": "Götter auf Abruf"
+},
+"Kalter Glanz": {
+"y": 2001,
+"id": "20edf3a0-c60c-3dc0-954f-de23fc825d94",
+"title": "Kalter Glanz"
+}
+},
+"queried": true
+},
+"folkstone": {
+"mbid": "e41e46e3-9549-4ce5-8b89-345229dbb815",
+"country": "IT",
+"gender": null,
+"type": "Group",
+"begin": 2004,
+"albums": {
+"Il confine": {
+"y": 2012,
+"id": "81659a77-1734-4136-b4dd-d93e7dee853a",
+"title": "Il confine"
+},
+"Damnati ad metalla": {
+"y": 2010,
+"id": "1e9ecc22-c960-4a28-8416-4ae570e2abba",
+"title": "Damnati ad metalla"
+}
+},
+"queried": true
+},
+"schelmish": {
+"mbid": "7dc56453-d0ee-4b34-8080-1a647d86dd2d",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 1999,
+"albums": {
+"Mente capti": {
+"y": 2006,
+"id": "ade11b49-f6a4-3af7-9547-4465aefbde39",
+"title": "Mente capti"
+}
+},
+"queried": true
+},
+"ingrimm": {
+"mbid": "802347f6-3630-4fa2-9118-e1e73347c575",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {
+"Todgeweiht": {
+"y": 2008,
+"id": "fc548289-5f65-4748-9c5d-bbb86df6683a",
+"title": "Todgeweiht"
+},
+"Böses Blut": {
+"y": 2010,
+"id": "6f1e23c1-2cb2-4241-9783-1273cd2846d2",
+"title": "Böses Blut"
+}
+},
+"queried": true
+},
+"vogelfrey": {
+"mbid": "0a5fb6c9-e0ee-4e4a-bd7d-0d3a8b80b2a0",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 2004,
+"albums": {
+"Wiegenfest": {
+"y": 2010,
+"id": "1ae253a8-14d0-4638-9465-388712460232",
+"title": "Wiegenfest"
+},
+"Sturm und Klang": {
+"y": 2015,
+"id": "1f287c00-d488-4d90-9b62-4b525fedafdf",
+"title": "Sturm und Klang"
+}
+},
+"queried": true
+},
 "orphaned-land": {
 "mbid": "3877a6a1-093c-4478-b5a6-58a99a1338db",
 "country": "IL",
@@ -11971,6 +14432,15 @@
 "gender": null,
 "type": "Group",
 "begin": 2013,
+"albums": {},
+"queried": false
+},
+"babymetal": {
+"mbid": "27e2997f-f7a1-4353-bcc4-57b9274fa9a4",
+"country": "JP",
+"gender": null,
+"type": "Group",
+"begin": 2010,
 "albums": {},
 "queried": false
 },
@@ -12141,6 +14611,281 @@
 "begin": 1998,
 "albums": {},
 "queried": false
+},
+"stryper": {
+"mbid": "89621490-e0ef-4915-8b1f-6ad57dba3d7a",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1983,
+"albums": {
+"To Hell with the Devil": {
+"y": 1986,
+"id": "6ba14d42-12d6-3e6e-82b5-e891d59c82aa",
+"title": "To Hell With the Devil"
+},
+"Soldiers Under Command": {
+"y": 1985,
+"id": "b0925fa4-a087-3fdf-936c-d04d9d605f8a",
+"title": "Soldiers Under Command"
+}
+},
+"queried": true
+},
+"p-o-d": {
+"mbid": "57e79d57-b795-475e-9fa2-5dd9d5513b8c",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1992,
+"albums": {
+"Satellite": {
+"y": 2001,
+"id": "179769df-295c-3203-b946-2604775b8461",
+"title": "Satellite"
+},
+"The Fundamental Elements of Southtown": {
+"y": 1999,
+"id": "771e11b4-f56f-367a-bf63-babaa09d4a86",
+"title": "The Fundamental Elements of Southtown"
+}
+},
+"queried": true
+},
+"underoath": {
+"mbid": "674a7e8c-9682-419a-8e05-2358e28b5359",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1997,
+"albums": {
+"Define the Great Line": {
+"y": 2006,
+"id": "9f9d9f20-2653-32e9-b048-26abbaf227da",
+"title": "Define the Great Line"
+},
+"They're Only Chasing Safety": {
+"y": 2004,
+"id": "e296304f-5d67-381f-a482-676d711f2482",
+"title": "They’re Only Chasing Safety"
+}
+},
+"queried": true
+},
+"mortification": {
+"mbid": "59183a0a-0404-4391-9284-f2f43b5ea373",
+"country": "AU",
+"gender": null,
+"type": "Group",
+"begin": 1990,
+"albums": {
+"Scrolls of the Megilloth": {
+"y": 1992,
+"id": "ef6de6a3-628e-34ed-9251-ebf75a7d2ece",
+"title": "Scrolls of the Megilloth"
+},
+"Post Momentary Affliction": {
+"y": 1993,
+"id": "21519274-9283-3ac9-b19e-9671999eb9b8",
+"title": "Post Momentary Affliction"
+}
+},
+"queried": true
+},
+"skillet": {
+"mbid": "16a43d5e-c52d-4eaa-9c3b-00b2c1d8e816",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1996,
+"albums": {
+"Comatose": {
+"y": 2006,
+"id": "d32bcbed-dd8c-3cef-9b0c-a0feccd8b64b",
+"title": "Comatose"
+},
+"Awake": {
+"y": 2009,
+"id": "f2b45cd0-d840-4723-b503-30c56e4a56f3",
+"title": "Awake"
+}
+},
+"queried": true
+},
+"august-burns-red": {
+"mbid": "5bac9b4f-2f1c-4d39-8d11-231d5b6650ce",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2003,
+"albums": {
+"Constellations": {
+"y": 2009,
+"id": "cfe9f926-629c-4a60-aca4-804b6fa6a3c8",
+"title": "Constellations"
+},
+"Messengers": {
+"y": 2007,
+"id": "ed803955-40b2-324c-a417-7778ed4b6e47",
+"title": "Messengers"
+}
+},
+"queried": true
+},
+"demon-hunter": {
+"mbid": "73fe4a37-6860-4bb5-b3ec-0d0c367900ea",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2000,
+"albums": {
+"Storm the Gates of Hell": {
+"y": 2007,
+"id": "76c424d9-5105-326e-a47f-43f66579d80c",
+"title": "Storm the Gates of Hell"
+},
+"Demon Hunter": {
+"y": 2002,
+"id": "4f5af49c-a13c-3527-9ed0-986534bb1d6d",
+"title": "Demon Hunter"
+}
+},
+"queried": true
+},
+"horde": {
+"mbid": "67a01cd0-3ea3-4038-8e7e-4d2e8b990786",
+"country": "AU",
+"gender": null,
+"type": "Group",
+"begin": 1994,
+"albums": {
+"Hellig Usvart": {
+"y": 1994,
+"id": "fceaade2-352b-321d-80f1-33e830eb862f",
+"title": "Hellig Usvart"
+}
+},
+"queried": true
+},
+"antestor": {
+"mbid": "fc27a448-babb-4b95-911f-e5a285d72b4e",
+"country": "NO",
+"gender": null,
+"type": "Group",
+"begin": 1990,
+"albums": {
+"The Return of the Black Death": {
+"y": 1998,
+"id": "13276d75-9335-333a-a693-e6d941cf7c00",
+"title": "The Return of the Black Death"
+},
+"The Forsaken": {
+"y": 2005,
+"id": "6a7eacc2-ef31-3021-afca-3ad8b2731dfb",
+"title": "The Forsaken"
+}
+},
+"queried": true
+},
+"extol": {
+"mbid": "584a85bc-5568-46a0-9646-5182d7d2cd11",
+"country": "NO",
+"gender": null,
+"type": "Group",
+"begin": 1993,
+"albums": {
+"Undeceived": {
+"y": 2000,
+"id": "fcb53294-fd00-349e-a0d4-4dc2af4cf3a7",
+"title": "Undeceived"
+},
+"Burial": {
+"y": 1998,
+"id": "6b069b41-4a6b-32f9-aef2-1b7e8ac9bc00",
+"title": "Burial"
+}
+},
+"queried": true
+},
+"tourniquet": {
+"mbid": "0770a42f-10e3-4204-8459-0c6fba885852",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1990,
+"albums": {
+"Psycho Surgery": {
+"y": 1991,
+"id": "506f1374-b06c-3b33-97d8-3ecaed610cc9",
+"title": "Psycho Surgery"
+},
+"Pathogenic Ocular Dissonance": {
+"y": 1992,
+"id": "86e7d469-b1e9-3790-8786-b129adac242e",
+"title": "Pathogenic Ocular Dissonance"
+}
+},
+"queried": true
+},
+"vengeance-rising": {
+"mbid": "23ed6747-0e6a-4c1e-afd5-41d4e86c2bbd",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1987,
+"albums": {
+"Human Sacrifice": {
+"y": 1988,
+"id": "e8a11c2e-3129-42cf-884c-388d372164d5",
+"title": "Human Sacrifice"
+},
+"Once Dead": {
+"y": 1990,
+"id": "ff421ded-f48d-3e0f-9f9a-30c497c2fff0",
+"title": "Once Dead"
+}
+},
+"queried": true
+},
+"barren-cross": {
+"mbid": "64947ce4-79b3-4de4-a664-140b4e934628",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 1984,
+"albums": {
+"Atomic Arena": {
+"y": 1988,
+"id": "e82d3862-f0a4-39d1-bf1c-3c7c697cd8f9",
+"title": "Atomic Arena"
+},
+"Rock for the King": {
+"y": 1986,
+"id": "7d11aefb-c6a4-323f-8ea8-980ca93bd7a9",
+"title": "Rock for the King"
+}
+},
+"queried": true
+},
+"crimson-moonlight": {
+"mbid": "025cb373-b02f-48ea-b923-a0087c8e8bfc",
+"country": "SE",
+"gender": null,
+"type": "Group",
+"begin": 1997,
+"albums": {
+"The Covenant Progress": {
+"y": 2003,
+"id": "4c963d8d-0fc7-33bb-bb59-3974f99489c1",
+"title": "The Covenant Progress"
+},
+"Veil of Remembrance": {
+"y": 2005,
+"id": "70880c43-7c24-3d8c-b65f-ff8b19354248",
+"title": "Veil of Remembrance"
+}
+},
+"queried": true
 },
 "the-velvet-underground": {
 "mbid": "94b0fb9d-a066-4823-b2ec-af1d324bcfcf",
@@ -13618,6 +16363,236 @@
 "y": 2008,
 "id": "f429d28c-0fe7-39dd-99eb-839181b2e75b",
 "title": "Live the Storm"
+}
+},
+"queried": true
+},
+"deviated-instinct": {
+"mbid": "9dc9e7e5-e576-42f0-8c50-10c4d0578262",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1984,
+"albums": {
+"Rock 'n' Roll Conformity": {
+"y": 1988,
+"id": "8a3cbf08-8b44-3b10-85f0-2d770090ed5d",
+"title": "Rock ’n’ Roll Conformity"
+},
+"Guttural Breath": {
+"y": 1989,
+"id": "761488bf-5d32-3012-be30-86bbad44d360",
+"title": "Guttural Breath"
+}
+},
+"queried": true
+},
+"axegrinder": {
+"mbid": "59835ac7-123e-4826-83ed-587c7265a1e7",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1985,
+"albums": {
+"The Rise of the Serpent Men": {
+"y": 1988,
+"id": "618436c7-7b50-3e4c-9c48-7aec5747820a",
+"title": "The Rise of the Serpent Men"
+}
+},
+"queried": true
+},
+"hellbastard": {
+"mbid": "5052f557-5055-4b6a-bf85-4d7712e8c3e1",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {
+"Natural Order": {
+"y": 1990,
+"id": "1f2137a1-f455-3f8e-891e-7991a90ea847",
+"title": "Natural Order"
+},
+"Heading for Internal Darkness": {
+"y": 1988,
+"id": "6dadeea2-70b6-4af5-b633-dbf37902d1b7",
+"title": "Heading for Internal Darkness"
+}
+},
+"queried": true
+},
+"sacrilege": {
+"mbid": "5b68fe96-3c1b-4f72-94dc-1f70619b0760",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1984,
+"albums": {
+"Behind the Realms of Madness": {
+"y": 1985,
+"id": "5616ee7a-f579-42b2-be7b-569632763717",
+"title": "Behind the Realms of Madness"
+},
+"Within the Prophecy": {
+"y": 1987,
+"id": "08813a81-08ef-49f2-9a8a-1e6546e68e65",
+"title": "Within the Prophecy"
+}
+},
+"queried": true
+},
+"misery": {
+"mbid": "f28db4f0-cb1a-470e-b38b-8bc2aedbbbfe",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {
+"Who's the Fool? The Fool Is Silence": {
+"y": 1995,
+"id": "dfaa2059-00ed-3a79-acdb-1fd34f060c47",
+"title": "Who's The Fool? The Fool is Silence"
+},
+"From Where the Sun Never Shines": {
+"y": 2012,
+"id": "ec28bb9d-38fb-4cea-86d9-50666546b62a",
+"title": "From Where The Sun Never Shines"
+}
+},
+"queried": true
+},
+"extinction-of-mankind": {
+"mbid": "624eadc9-f4cf-41e1-8949-fe0315e0313d",
+"country": "GB",
+"gender": null,
+"type": "Group",
+"begin": 1992,
+"albums": {
+"Baptised in Shit": {
+"y": 1995,
+"id": "41842af1-2b47-399d-8956-b5c40e0b3fba",
+"title": "Baptised in Shit"
+},
+"Ale to England": {
+"y": 2002,
+"id": "b0f92e9f-64a0-3ee8-9100-6870310bed1e",
+"title": "Ale to England"
+}
+},
+"queried": true
+},
+"hellshock": {
+"mbid": "c931e15e-f92c-495f-a6bf-4597438e0d74",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2000,
+"albums": {
+"Only the Dead Know the End of War": {
+"y": 2003,
+"id": "e488b62a-fd1e-33d2-ba6f-4836a5a49e4c",
+"title": "Only the Dead Know the End of War"
+},
+"Shadows of the Afterworld": {
+"y": 2005,
+"id": "bf7c8fcc-4d3c-48b0-8cf5-676bd9e79023",
+"title": "Shadows of the Afterworld"
+}
+},
+"queried": true
+},
+"stormcrow": {
+"mbid": "871e174c-9add-436c-a927-004ef6c11aaf",
+"country": "US",
+"gender": null,
+"type": "Group",
+"begin": 2003,
+"albums": {
+"Enslaved in Darkness": {
+"y": 2005,
+"id": "b3cbb80b-b895-32e4-84f7-a89a60fcfba7",
+"title": "Enslaved in Darkness"
+}
+},
+"queried": true
+},
+"after-the-bombs": {
+"mbid": "adba8817-da9c-47db-8a9b-bf5a718f2623",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 2004,
+"albums": {
+"Relentless Onslaught": {
+"y": 2007,
+"id": "8f7bc5ad-a015-3ba8-b334-bcdb99a26abc",
+"title": "Relentless Onslaught"
+},
+"Terminal Filth Stench Bastard": {
+"y": 2005,
+"id": "eefdb589-2442-4cf0-a1be-da14c58269a9",
+"title": "Terminal Filth Stench Bastard"
+}
+},
+"queried": true
+},
+"instinct-of-survival": {
+"mbid": "10e0be12-5c2c-47f0-9ae9-13f839e1ef4d",
+"country": "DE",
+"gender": null,
+"type": "Group",
+"begin": 1995,
+"albums": {
+"North of Nowhere": {
+"y": 2009,
+"id": "b9ee9323-77b7-4435-bf98-f1242b1d346c",
+"title": "North of Nowhere..."
+},
+"Call of the Blue Distance": {
+"y": 2014,
+"id": "bae6299a-46ca-4ee9-b0ea-b6c9c98d4e01",
+"title": "Call of the Blue Distance"
+}
+},
+"queried": true
+},
+"swordwielder": {
+"mbid": "27b19f90-26e3-4326-b386-90933ee1db96",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": null,
+"albums": {
+"Grim Visions of Battle": {
+"y": 2013,
+"id": "a3e7a694-29f8-49a1-a829-f089acab7a72",
+"title": "Grim Visions of Battle"
+},
+"System Overlord": {
+"y": 2019,
+"id": "4afe7e7d-223a-4498-b52f-a75cd7a920f9",
+"title": "System Overlord"
+}
+},
+"queried": true
+},
+"fatum": {
+"mbid": "f95e746c-4045-4d75-9bf6-e51cdf636247",
+"country": null,
+"gender": null,
+"type": "Group",
+"begin": 2007,
+"albums": {
+"Life Dungeons": {
+"y": 2015,
+"id": "9b98295e-1d2d-4b48-ba93-35cf262e3c26",
+"title": "Life Dungeons"
+},
+"Edge of the Wild": {
+"y": 2018,
+"id": "b769a2c3-88f1-4bcc-88a6-a4dc787aff1f",
+"title": "Edge of the Wild"
 }
 },
 "queried": true

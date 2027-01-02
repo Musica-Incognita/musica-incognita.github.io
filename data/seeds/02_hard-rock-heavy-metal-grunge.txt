@@ -95,6 +95,21 @@ Agent Steel | US | m | Skeptics Apocalypse (1985)
 Accept | DE | m | Restless and Wild (1982); Balls to the Wall (1983)
 Running Wild | DE | m | Under Jolly Roger (1987); Port Royal (1988)
 
+## US power metal | us-power-metal | 1984-1998 | Le power metal américain : riffs durs, chant théâtral et récits fantastiques, plus sombre que son cousin européen.
+Savatage | US | m | Hall of the Mountain King (1987); Gutter Ballet (1989); Streets: A Rock Opera (1991)
+Metal Church | US | m | Metal Church (1984); The Dark (1986)
+Jag Panzer | US | m | Ample Destruction (1984); The Fourth Judgement (1997)
+Crimson Glory | US | m | Transcendence (1988); Crimson Glory (1986)
+Virgin Steele | US | m | Noble Savage (1985); The Marriage of Heaven and Hell (1994)
+Armored Saint | US | m | March of the Saint (1984); Symbol of Salvation (1991)
+@Fates Warning
+Sanctuary | US | m | Into the Mirror Black (1990); Refuge Denied (1987)
+Vicious Rumors | US | m | Digital Dictator (1988); Welcome to the Ball (1991)
+Helstar | US | m | Nosferatu (1989); Remnants of War (1986)
+Liege Lord | US | m | Master Control (1988); Burn to My Touch (1987)
+@Iced Earth
+@Omen
+
 ## Power metal | power-metal | 1985-2005 | Mélodies épiques, chant haut perché, doubles pédales et fantasy.
 Helloween | DE | m | Keeper of the Seven Keys: Part II (1988); Keeper of the Seven Keys: Part I (1987); Walls of Jericho (1985)
 Blind Guardian | DE | m | Nightfall in Middle-Earth (1998); Imaginations from the Other Side (1995); Somewhere Far Beyond (1992)
@@ -144,6 +159,20 @@ Jex Thoth | US | fx | Jex Thoth (2008)
 Messa | IT | fx | Close (2022); Feast for Water (2018)
 Thorr's Hammer | US, NO | fx | Dommedagsnatt (1996)
 YOB | US | m | Clearing the Path to Ascend (2014); The Great Cessation (2009); Our Raw Heart (2018) > Neurosis, Sleep
+
+## Epic doom | epic-doom-metal | 1986-2025 | La lenteur du doom, avec le souffle du heavy metal : chant puissant, mélodies majestueuses et récits de légende.
+@Candlemass
+Solitude Aeturnus | US | m | Beyond the Crimson Horizon (1992); Into the Depths of Sorrow (1991)
+Solstice | GB | m | New Dark Age (1998); Lamentations (1994)
+Memento Mori | SE | m | Rhymes of Lunacy (1993); Life, Death, and Other Morbid Tales (1994) > Candlemass
+Scald | RU | m | Will of Gods Is a Great Power (1996)
+While Heaven Wept | US | fx | Vast Oceans Lachrymose (2009); Of Empires Forlorn (2003)
+Doomsword | IT | m | Resound the Horn (2002); Let Battle Commence (2003)
+Isole | SE | m | Silent Ruins (2009); Bliss of Solitude (2008)
+Atlantean Kodex | DE | fx | The White Goddess (2013); The Course of Empire (2019)
+Sorcerer | SE | m | In the Shadow of the Inverted Cross (2015); The Crowning of the Fire King (2017)
+Khemmis | US | m | Hunted (2016); Absolution (2015)
+Crypt Sermon | US | m | The Ruins of Fading Light (2019); Out of the Garden (2015)
 
 ## Stoner rock & desert rock | stoner-rock-desert-rock | 1990-2005 | Riffs fuzz pachydermiques, désert californien, groove psychédélique.
 Kyuss | US | m | Blues for the Red Sun (1992); Welcome to Sky Valley (1994)

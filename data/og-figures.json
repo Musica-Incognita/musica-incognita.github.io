@@ -1,8 +1,8 @@
 {
 "site": {
-"subgenres": 593,
-"artists": 6426,
-"albums": 9929,
+"subgenres": 608,
+"artists": 6576,
+"albums": 10197,
 "countries": 190
 },
 "families": {
@@ -63,29 +63,36 @@
 "80s-90s-hard-rock",
 "glam-metal",
 "epic-heavy-metal-speed-metal",
+"us-power-metal",
 "power-metal",
 "shred-neoclassical-metal",
 "doom-metal",
+"epic-doom-metal",
 "stoner-rock-desert-rock",
 "grunge",
 "post-grunge",
 "2000s-2020s-hard-rock"
 ],
-"artists": 175
+"artists": 196
 },
 "metal": {
 "subs": [
 "thrash-metal",
 "crossover-thrash",
+"technical-thrash-metal",
 "brazilian-metal",
 "groove-metal",
 "death-metal",
 "melodic-death-metal",
-"technical-brutal-death-metal",
+"technical-death-metal",
+"brutal-death-metal-slam",
+"dissonant-death-metal",
 "grindcore",
+"goregrind",
 "deathcore",
 "black-metal",
 "melodic-black-metal",
+"hellenic-black-metal",
 "symphonic-black-metal",
 "pagan-black-metal",
 "war-metal",
@@ -98,20 +105,27 @@
 "drone-metal",
 "post-metal",
 "metalcore",
+"melodic-metalcore",
 "mathcore",
 "alternative-metal",
+"funk-metal",
 "nu-metal-rap-metal",
 "industrial-metal",
 "industrial-rock",
 "neue-deutsche-harte",
-"symphonic-gothic-metal",
-"progressive-metal-djent",
+"symphonic-metal",
+"gothic-metal",
+"progressive-metal",
+"djent",
 "viking-folk-metal",
+"celtic-metal",
+"mittelalter-metal",
 "oriental-world-folk-metal",
 "japanese-metal-kawaii-metal",
-"avant-garde-metal"
+"avant-garde-metal",
+"christian-metal"
 ],
-"artists": 386
+"artists": 506
 },
 "punk": {
 "subs": [
@@ -125,6 +139,7 @@
 "hardcore-punk",
 "new-york-hardcore-youth-crew",
 "crust-dbeat",
+"stenchcore",
 "powerviolence",
 "japanese-punk",
 "californian-punk-skate-punk",
@@ -150,7 +165,7 @@
 "midwest-emo",
 "screamo-skramz"
 ],
-"artists": 350
+"artists": 363
 },
 "house-techno-dance": {
 "subs": [

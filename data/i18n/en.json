@@ -225,6 +225,10 @@
    "Epic heavy metal & speed metal",
    "1980s American and German heavy metal: sagas, falsettos, speed tempos and underground cult."
   ],
+  "us-power-metal": [
+   "US power metal",
+   "American power metal: hard riffs, theatrical vocals and fantasy tales, darker than its European cousin."
+  ],
   "power-metal": [
    "Power metal",
    "Epic melodies, high-pitched vocals, double bass drums and fantasy."
@@ -236,6 +240,10 @@
   "doom-metal": [
    "Doom metal",
    "Slowness, heaviness, despair: the direct legacy of Black Sabbath."
+  ],
+  "epic-doom-metal": [
+   "Epic doom",
+   "The slowness of doom with the sweep of heavy metal: powerful vocals, majestic melodies and tales of legend."
   ],
   "stoner-rock-desert-rock": [
    "Stoner rock & desert rock",
@@ -261,6 +269,10 @@
    "Crossover thrash",
    "Thrash meets hardcore punk: short songs, skating, moshing and humour."
   ],
+  "technical-thrash-metal": [
+   "Technical thrash metal",
+   "The virtuosos' thrash: odd time signatures, constant changes and harmonies drawn from jazz or classical music."
+  ],
   "brazilian-metal": [
    "Brazilian metal",
    "Belo Horizonte and São Paulo: primitive, savage thrash and death that inspired black metal."
@@ -277,13 +289,25 @@
    "Melodic death metal",
    "Death metal from Gothenburg and Finland: Iron Maiden-style harmonised riffs over growled vocals."
   ],
-  "technical-brutal-death-metal": [
-   "Technical & brutal death metal",
-   "Virtuosity, labyrinthine structures, slams and dissonance: death metal pushed to the extreme."
+  "technical-death-metal": [
+   "Technical death metal",
+   "Virtuosity, labyrinthine structures and jazz influences: death metal as an instrumental challenge."
+  ],
+  "brutal-death-metal-slam": [
+   "Brutal death metal & slam",
+   "Cavernous vocals, relentless blast beats and “slams”, slow massive riffs made for the pit: death metal at its most brutal."
+  ],
+  "dissonant-death-metal": [
+   "Dissonant death metal",
+   "Grinding chords, off-kilter rhythms and a suffocating atmosphere, in the wake of Gorguts' Obscura."
   ],
   "grindcore": [
    "Grindcore",
    "The shortest, fastest, most brutal: blast beats and 30-second songs."
+  ],
+  "goregrind": [
+   "Goregrind",
+   "Grindcore in the autopsy room: pitch-shifted vocals, murky sound and medical vocabulary, in the footsteps of early Carcass."
   ],
   "deathcore": [
    "Deathcore",
@@ -296,6 +320,10 @@
   "melodic-black-metal": [
    "Melodic black metal",
    "Swedish black metal: razor-sharp guitar melodies, cold and epic atmosphere."
+  ],
+  "hellenic-black-metal": [
+   "Hellenic black metal",
+   "Warmer and slower than its Norwegian counterpart: riffs inherited from heavy metal, keyboards and ancient mythology."
   ],
   "symphonic-black-metal": [
    "Symphonic black metal",
@@ -345,6 +373,10 @@
    "Metalcore",
    "Hardcore and metal fused: sharp riffs, breakdowns and melodic choruses."
   ],
+  "melodic-metalcore": [
+   "Melodic metalcore",
+   "The harmonised guitars of Swedish melodic death metal over hardcore breakdowns, with sung choruses."
+  ],
   "mathcore": [
    "Mathcore",
    "Hardcore made unpredictable: odd time signatures, dissonance and virtuoso chaos, from Converge to Pupil Slicer."
@@ -352,6 +384,10 @@
   "alternative-metal": [
    "Alternative metal",
    "Metal outside the codes: funk grooves, odd structures and darkness, between Faith No More, Helmet and Tool."
+  ],
+  "funk-metal": [
+   "Funk metal",
+   "Slap bass, metal riffs and a party spirit: the Californian fusion that came before nu metal."
   ],
   "nu-metal-rap-metal": [
    "Nu metal & rap metal",
@@ -369,17 +405,33 @@
    "Neue Deutsche Härte",
    "Martial riffs, industrial synths and deep German vocals, in Rammstein's wake."
   ],
-  "symphonic-gothic-metal": [
-   "Symphonic & gothic metal",
-   "Orchestrations, operatic female vocals, dark romanticism."
+  "symphonic-metal": [
+   "Symphonic metal",
+   "Orchestrations, choirs and operatic singing: metal on the scale of opera, often led by a female singer."
   ],
-  "progressive-metal-djent": [
-   "Progressive metal & djent",
-   "Complex time signatures, polyrhythms, virtuosity and conceptual ambition."
+  "gothic-metal": [
+   "Gothic metal",
+   "The slowness of doom, dark romanticism and contrasting voices: growls, deep baritone or ethereal singing."
+  ],
+  "progressive-metal": [
+   "Progressive metal",
+   "Complex time signatures, long suites, virtuosity and conceptual ambition."
+  ],
+  "djent": [
+   "Djent",
+   "Seven- and eight-string guitars, muted syncopated riffs and polyrhythms inherited from Meshuggah, all the way to Vildhjarta's “thall”."
   ],
   "viking-folk-metal": [
    "Viking & folk metal",
    "Norse mythology, traditional instruments and epic choirs over a black or death metal base."
+  ],
+  "celtic-metal": [
+   "Celtic metal",
+   "Flutes, fiddles, bagpipes and legends of Ireland, Scotland or Gaul over metal riffs."
+  ],
+  "mittelalter-metal": [
+   "Mittelalter-Metal",
+   "Bagpipes, hurdy-gurdies and minstrel songs: the medieval metal born on the market squares of Germany."
   ],
   "oriental-world-folk-metal": [
    "Oriental metal & world folk metal",
@@ -392,6 +444,10 @@
   "avant-garde-metal": [
    "Avant-garde metal",
    "Metal unhinged: cabaret, electronics, jazz, opera and collage."
+  ],
+  "christian-metal": [
+   "Christian metal",
+   "From Stryper's glam to Horde's “unblack” metal and metalcore: every style of metal, in the service of faith."
   ],
   "proto-punk": [
    "Proto-punk",
@@ -432,6 +488,10 @@
   "crust-dbeat": [
    "Crust & d-beat",
    "Hardcore blackened by metal: Discharge's d-beat, greasy guitars and apocalyptic visions."
+  ],
+  "stenchcore": [
+   "Stenchcore",
+   "Crust at its most metal: heavy riffs in the vein of Celtic Frost, filthy sound and end-of-the-world visions, from Amebix to the 2000s revival."
   ],
   "powerviolence": [
    "Powerviolence",

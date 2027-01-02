@@ -949,5 +949,35 @@
   "seed": 1998,
   "mb": 2015,
   "note": "1998 selon Last.fm, Apple Music et Afrobios ; MusicBrainz n'a que l'édition numérique"
+ },
+ "Sanctuary|Into the Mirror Black": {
+  "seed": 1990,
+  "mb": 1989,
+  "note": "27 février 1990 selon Metal Kingdom, 1990 selon AllMusic ; 1989 est l'année d'enregistrement"
+ },
+ "Vicious Rumors|Digital Dictator": {
+  "seed": 1988,
+  "mb": 1987,
+  "note": "février 1988 selon Wikipédia ; enregistré en 1987"
+ },
+ "Haemorrhage|Emetic Cult": {
+  "seed": 1995,
+  "mb": 1994,
+  "note": "1er mai 1995 selon Spirit of Metal"
+ },
+ "Deviated Instinct|Guttural Breath": {
+  "seed": 1990,
+  "mb": 1989,
+  "note": "février 1990 selon Spirit of Metal ; enregistré en novembre 1989"
+ },
+ "Axegrinder|The Rise of the Serpent Men": {
+  "seed": 1989,
+  "mb": 1988,
+  "note": "janvier 1989 selon la presse spécialisée"
+ },
+ "Pathologist|Grinding Opus of Forensic Medical Problems": {
+  "seed": 1993,
+  "mb": 1999,
+  "note": "1er septembre 1993 selon le Bandcamp du groupe ; MusicBrainz n'a qu'une réédition"
  }
 }

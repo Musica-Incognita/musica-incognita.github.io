@@ -5,6 +5,10 @@
 Changes to Musica Incognita, version by version. The x.y number comes from the latest git tag `vX.Y.0`; the third
 number counts the commits published since that tag (see the site's settings).
 
+## 4.3.x (published continuously since 2027-01-02)
+
+- 15 new metal subgenres, with 150 more artists, prepared from RateYourMusic's classification: technical thrash metal, goregrind, Hellenic black metal, funk metal, Celtic metal, Mittelalter-Metal and Christian metal; US power metal and epic doom (Hard rock, Heavy metal & Grunge); stenchcore (Punk). Three broad subgenres are divided: symphonic metal and gothic metal; progressive metal and djent; technical, brutal (with slam) and dissonant death metal; and melodic metalcore leaves metalcore.
+
 ## 4.3.0 (2027-01-01)
 
 - Electronic music is arranged in three families: “House, Techno & Dance” (new, with Eurodance, which leaves Pop), “Electronic” (ambient, IDM, trip-hop, synthwave…) and “Drum & bass, Bass music”, which brings the two together. Still 22 families; the addresses of the artists do not change.

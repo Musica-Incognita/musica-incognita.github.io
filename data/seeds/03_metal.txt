@@ -26,9 +26,25 @@ Nervosa | BR | f | Agony (2016); Perpetual Chaos (2021)
 @Municipal Waste
 @Power Trip
 D.R.I. | US | m | Dealing with It! (1985)
+Suicidal Tendencies | US | m | Suicidal Tendencies (1983); Lights... Camera... Revolution! (1990); How Will I Laugh Tomorrow When I Can't Even Smile Today (1988) > Infectious Grooves
 Nuclear Assault | US | m | Game Over (1986)
 S.O.D. | US | m | Speak English or Die (1985)
 Cryptic Slaughter | US | m | Convicted (1986)
+
+## Thrash metal technique | technical-thrash-metal | 1985-2016 | Le thrash des virtuoses : mesures impaires, changements incessants et harmonies venues du jazz ou du classique.
+@Voivod
+Coroner | CH | m | Mental Vortex (1991); No More Color (1989); Grin (1993)
+Watchtower | US | m | Control and Resistance (1989); Energetic Disassembly (1985)
+Annihilator | CA | m | Alice in Hell (1989); Never, Neverland (1990)
+Sadus | US | m | Swallowed in Black (1990); A Vision of Misery (1992)
+Mekong Delta | DE | m | The Music of Erich Zann (1988); Dances of Death (and Other Walking Shadows) (1990)
+Forbidden | US | m | Twisted into Form (1990); Forbidden Evil (1988)
+Toxik | US | m | Think This (1989); World Circus (1987)
+Artillery | DK | m | By Inheritance (1990); Terror Squad (1987)
+Heathen | US | m | Victims of Deception (1991); Breaking the Silence (1987)
+Believer | US | m | Sanity Obscure (1990); Dimensions (1993)
+Realm | US | m | Suiciety (1990); Endless War (1988)
+Vektor | US | m | Terminal Redux (2016); Black Future (2009)
 
 ## Metal brésilien | brazilian-metal | 1986-1995 | Belo Horizonte et São Paulo : un thrash et un death primitifs, sauvages, qui ont inspiré le black metal.
 Sepultura
@@ -91,20 +107,47 @@ Dark Tranquillity | SE | m | The Gallery (1995); Damage Done (2002)
 Soilwork | SE | m | Natural Born Chaos (2002)
 Insomnium | FI | m | Above the Weeping World (2006)
 
-## Death metal technique & brutal | technical-brutal-death-metal | 1990-2025 | Virtuosité, structures labyrinthiques, slams et dissonances : le death metal poussé à l'extrême.
-@Gorguts
-@Nile
-@Portal
-Suffocation | US | m | Effigy of the Forgotten (1991); Pierced from Within (1995)
+## Death metal technique | technical-death-metal | 1990-2015 | Virtuosité, structures labyrinthiques et influences jazz : le death metal comme défi instrumental.
 Atheist | US | m | Unquestionable Presence (1991)
+@Death : Human
 Pestilence | NL | m | Testimony of the Ancients (1991)
-Cryptopsy | CA | m | None So Vile (1996)
-Devourment | US | m | Molesting the Decapitated (1999)
-Dying Fetus | US | m | Destroy the Opposition (2000)
-Decapitated | PL | m | Nihility (2002); Organic Hallucinosis (2006)
+@Cynic : Focus
+@Nile
+@Suffocation
+@Cryptopsy
 Necrophagist | DE | m | Epitaph (2004)
+Decapitated | PL | m | Nihility (2002); Organic Hallucinosis (2006)
 Origin | US | m | Antithesis (2008)
+
+## Brutal death metal & slam | brutal-death-metal-slam | 1991-2025 | Voix caverneuse, blasts incessants et « slams », ces riffs lents et massifs faits pour le pit : le death metal à son plus brutal.
+Suffocation | US | m | Effigy of the Forgotten (1991); Pierced from Within (1995)
+Cryptopsy | CA | m | None So Vile (1996)
+Dying Fetus | US | m | Destroy the Opposition (2000)
+Devourment | US | m | Molesting the Decapitated (1999)
+Disgorge | US | m | She Lay Gutted (1999); Parallels of Infinite Torture (2005)
+Internal Bleeding | US | m | Voracious Contempt (1995); Driven to Conquer (1999)
+Deeds of Flesh | US | m | Path of the Weakening (1999); Reduced to Ashes (2003)
+@Krisiun
+Jasad | ID | m | Annihilate the Enemy (2005)
+Abominable Putridity | RU | m | The Anomalies of Artificial Origin (2012); In the End of Human Existence (2007)
+Defeated Sanity | DE | m | Passages into Deformity (2013); Psalms of the Moribund (2007)
+Ingested | GB | m | Surpassing the Boundaries of Human Suffering (2009); The Level Above Human (2018)
+Wormed | ES | m | Exodromos (2013); Planisphærium (2003)
+@Cerebral Bore
+
+## Death metal dissonant | dissonant-death-metal | 1993-2025 | Accords grinçants, rythmes désaxés et atmosphère étouffante, dans le sillage d'Obscura de Gorguts.
+@Gorguts : Obscura
 Ulcerate | NZ | m | Everything Is Fire (2009); Stare into Death and Be Still (2020)
+@Portal
+Immolation | US | m | Close to a World Below (2000); Dawn of Possession (1991)
+Demilich | FI | m | Nespithe (1993)
+Ad Nauseam | IT | m | Imperative Imperceptible Impulse (2021); Nihil quam vacuitas ordinatum est (2015)
+Pyrrhon | US | m | The Mother of Virtues (2014); What Passes for Survival (2017)
+Artificial Brain | US | m | Labyrinth Constellation (2014); Infrared Horizon (2017)
+Imperial Triumphant | US | m | Vile Luxury (2018); Alphaville (2020)
+Mitochondrion | CA | m | Parasignosis (2011); Archaeaeon (2008)
+Altarage | ES | | Endinghent (2017); The Approaching Roar (2019)
+Flourishing | US | m | The Sum of All Fossils (2011)
 
 ## Grindcore | grindcore | 1986-2005 | Le plus court, le plus rapide, le plus brutal : blasts et morceaux de 30 secondes.
 Napalm Death | GB | m | Scum (1987); From Enslavement to Obliteration (1988); Utopia Banished (1992)
@@ -119,6 +162,22 @@ Naked City | US | m | * groupe
 Trap Them | US | m | * groupe
 Fuck the Facts | CA | fx | Disgorge Mexico (2008)
 Grindmother | CA | fx | Age of Enslavement (2016)
+
+## Goregrind | goregrind | 1989-2025 | Le grindcore passé à la salle d'autopsie : voix trafiquées, son boueux et vocabulaire médical, sur les traces des premiers Carcass.
+@Carcass : Symphonies of Sickness
+Impetigo | US | m | Ultimo mondo cannibale (1990); Horror of the Zombies (1992)
+Regurgitate | SE | m | Effortless Regurgitation of Bright Red Blood (1994); Deviant (2003)
+General Surgery | SE | m | Necrology (1991, EP); Left Hand Pathology (2006)
+Exhumed | US | m | Gore Metal (1998); Slaughtercult (2000)
+Haemorrhage | ES | fx | Emetic Cult (1995); Morgue Sweet Home (2002)
+Dead Infection | PL | m | A Chapter of Accidents (1995); Surgical Disembowelment (1993)
+Last Days of Humanity | NL | m | The Sound of Rancid Juices Sloshing Around Your Coffin (1998); Putrefaction in Progress (2006)
+Gut | DE | m | Odour of Torture (1995)
+Pathologist | CZ | | Grinding Opus of Forensic Medical Problems (1993)
+Machetazo | ES | m | Carne de cementerio (2000); Trono de huesos (2002)
+Lymphatic Phlegm | BR | | Pathogenesis Infest Phlegmsepia (2002)
+Gutalax | CZ | m | Shit Beast (2011); Shit Happens (2015)
+Pharmacist | JP | | Medical Renditions of Grinding Decomposition (2020)
 
 ## Deathcore | deathcore | 2003-2025 | Death metal et metalcore : breakdowns écrasants, growls et cris suraigus.
 Suicide Silence | US | m | * groupe
@@ -170,10 +229,21 @@ Sacramentum | SE | m | Far Away from the Sun (1996)
 Vinterland | SE | m | Welcome My Last Chapter (1996)
 Dawn | SE | m | Slaughtersun (Crown of the Triarchy) (1998)
 
+## Black metal grec | hellenic-black-metal | 1991-2025 | Plus chaud et plus lent que le norvégien : riffs hérités du heavy metal, claviers et mythologie antique.
+@Rotting Christ
+Varathron | GR | m | His Majesty at the Swamp (1993); Walpurgisnacht (1995)
+Necromantia | GR | m | Crossing the Fiery Path (1993); Scarlet Evil Witching Black (1995)
+Thou Art Lord | GR | m | Eosforos (1994); Apollyon (1996) > Rotting Christ, Necromantia
+Kawir | GR | m | To Cavirs (1997); Ophiolatreia (2008)
+Agatus | GR | m | Dawn of Martyrdom (1996); The Eternalist (2016)
+Zemial | GR | m | For the Glory of Ur (1996); Nykta (2013)
+Macabre Omen | GR, GB | m | Gods of War – At War (2015); The Ancient Returns (2005)
+Yoth Iria | GR | m | As the Flame Withers (2021); Blazing Inferno (2024) > Rotting Christ, Necromantia
+
 ## Black metal symphonique | symphonic-black-metal | 1994-2015 | Le black metal en cinémascope : claviers orchestraux, chœurs et grandiloquence.
 Emperor
 @Dimmu Borgir
-Cradle of Filth
+Cradle Of Filth | GB | fx | * groupe
 Arcturus
 Limbonic Art | NO | m | Moon in the Scorpio (1996)
 Old Man's Child | NO | m | The Pagan Prosperity (1997)
@@ -287,29 +357,41 @@ Svalbard | GB | fx | When I Die, Will I Get Better? (2020)
 Palms | US | m | Palms (2013) [groupe] > Isis, Deftones
 
 ## Metalcore | metalcore | 1997-2025 | Hardcore et metal fusionnés : riffs tranchants, breakdowns et refrains mélodiques.
-Killswitch Engage | US | m | Alive or Just Breathing (2002); The End of Heartache (2004)
 Poison the Well | US | m | Tear from the Red (2002)
+@Killswitch Engage
 Every Time I Die | US | m | Hot Damn! (2003); Low Teens (2016)
 Code Orange | US | fx | Forever (2017); Underneath (2020)
 Architects | GB | m | Holy Hell (2018); Lost Forever // Lost Together (2014)
 Jinjer | UA | fx | Macro (2019); King of Everything (2016)
 Asking Alexandria | GB | m | * groupe
-Atreyu | US | m | * groupe
 Avenged Sevenfold | US | m | * groupe
 Bring Me The Horizon | GB | m | * groupe
-Bullet For My Valentine | GB | m | * groupe
 Chimaira | US | m | * groupe
 Hatebreed | US | m | * groupe
 Marmozets | GB | fx | * groupe
 Of Mice & Men | US | m | * groupe
-Parkway Drive | AU | m | * groupe
-Trivium | US | m | * groupe
 While She Sleeps | GB | m | * groupe
 Butcher Babies | US | fx | Goliath (2013); Take It Like a Man (2015)
 Walls of Jericho | US | fx | With Devils Amongst Us All (2006)
 PassCode | JP | f | Zenith (2017)
 Knocked Loose | US | m | Laugh Tracks (2016); A Different Shade of Blue (2019); You Won't Go Before You're Supposed To (2024)
 Landmvrks | FR | m | Fantasy (2018); Lost in the Waves (2021); The Darkest Place I've Ever Been (2023)
+
+## Metalcore mélodique | melodic-metalcore | 1999-2015 | Les guitares harmonisées du death mélodique suédois sur les breakdowns du hardcore, et des refrains chantés.
+Killswitch Engage | US | m | Alive or Just Breathing (2002); The End of Heartache (2004)
+As I Lay Dying | US | m | Shadows Are Security (2005); An Ocean Between Us (2007)
+Trivium | US | m | * groupe
+All That Remains | US | fx | The Fall of Ideals (2006); This Darkened Heart (2004)
+Shadows Fall | US | m | The War Within (2004); The Art of Balance (2002)
+Unearth | US | m | The Oncoming Storm (2004); III: In the Eyes of Fire (2006)
+Bullet For My Valentine | GB | m | * groupe
+Parkway Drive | AU | m | * groupe
+Heaven Shall Burn | DE | m | Antigone (2004); Iconoclast (2008)
+Darkest Hour | US | m | Undoing Ruin (2005); Hidden Hands of a Sadist Nation (2003)
+Atreyu | US | m | * groupe
+@August Burns Red
+Caliban | DE | m | The Opposite from Within (2004); The Undying Darkness (2006)
+Misery Signals | US | m | Of Malice and the Magnum Heart (2004); Controller (2008)
 
 ## Mathcore | mathcore | 1999-2025 | Le hardcore rendu imprévisible : mesures impaires, dissonances et chaos virtuose, de Converge à Pupil Slicer.
 Converge | US | m | Jane Doe (2001); You Fail Me (2004); Axe to Fall (2009)
@@ -333,6 +415,23 @@ A Perfect Circle | US | fx | Mer de Noms (2000) > Tool, Nine Inch Nails, Marilyn
 Volbeat | DK | m | Guitar Gangsters & Cadillac Blood (2008); Beyond Hell/Above Heaven (2010)
 Scars on Broadway | US | m | Scars on Broadway (2008) [groupe] > System of a Down
 Tomahawk | US | m | Tomahawk (2001); Mit Gas (2003) [groupe] > Faith No More, The Jesus Lizard, Helmet, Melvins, Fantômas
+
+## Funk metal | funk-metal | 1987-1999 | Basse slappée, riffs metal et esprit de fête : la fusion californienne d'avant le nu metal.
+@Faith No More
+@Living Colour
+@Primus
+Extreme | US | m | Extreme II: Pornograffitti (1990); III Sides to Every Story (1992)
+@Infectious Grooves
+@Fishbone
+@Suicidal Tendencies : Lights... Camera... Revolution!
+Incubus | US | fx | S.C.I.E.N.C.E. (1997); Make Yourself (1999); Morning View (2001)
+Mordred | US | m | In This Life (1991); Fool's Game (1989)
+24-7 Spyz | US | m | Harder Than You (1989); Gumbo Millennium (1990)
+Mind Funk | US | m | Mind Funk (1991); Dropped (1993)
+Scatterbrain | US | m | Here Comes Trouble (1990)
+@Urban Dance Squad
+Electric Boys | SE | m | Funk-O-Metal Carpet Ride (1989); Groovus Maximus (1992)
+FFF | FR | m | Blast Culture (1991); Free for Fever (1993)
 
 ## Nu metal & rap metal | nu-metal-rap-metal | 1994-2003 | Riffs downtuned, groove hip-hop, MTV.
 Korn | US | m | Korn (1994); Follow the Leader (1998); Issues (1999)
@@ -393,55 +492,76 @@ Megaherz | DE | m | Kopfschuss (1998)
 Oomph! | DE | m | Wahrheit oder Pflicht (2004)
 Eisbrecher | DE | m | Antikörper (2006)
 
-## Metal symphonique & gothique | symphonic-gothic-metal | 1995-2010 | Orchestrations, chant lyrique féminin, romantisme sombre.
+## Metal symphonique | symphonic-metal | 1996-2025 | Orchestrations, chœurs et chant lyrique : le metal à l'échelle de l'opéra, souvent porté par une chanteuse.
 Nightwish | FI | fx | Once (2004); Oceanborn (1998); Wishmaster (2000)
 Within Temptation | NL | fx | Mother Earth (2000); The Silent Force (2004)
 Epica | NL | fx | The Divine Conspiracy (2007); Consign to Oblivion (2005)
-Lacuna Coil | IT | fx | Comalies (2002); Karmacode (2006)
-The Gathering | NL | fx | Mandylion (1995); How to Measure a Planet? (1998)
-Theatre of Tragedy | NO | fx | Velvet Darkness They Fear (1996); Aégis (1998)
-Tristania | NO | fx | Beyond the Veil (1999)
-Tarja | FI | f | My Winter Storm (2007); What Lies Beneath (2010); Colours in the Dark (2013)
-Anette Olzon | SE | f | Shine (2014); Strong (2021)
-Tuomas Holopainen | FI | m | Music Inspired by the Life and Times of Scrooge (2014)
-Type O Negative | US | m | October Rust (1996); Bloody Kisses (1993)
-Paradise Lost | GB | m | Draconian Times (1995); Icon (1993); Gothic (1991)
-Anathema | GB | fx | Alternative 4 (1998); Judgement (1999)
-Babymetal | JP | f | * groupe
-Cradle Of Filth | GB | fx | * groupe
-HIM | FI | m | * groupe
-Seven Spires | US | fx | Emerald Seas (2020)
+Therion | SE | fx | Theli (1996); Vovin (1998); Secret of the Runes (2001)
 Apocalyptica | FI | m | Plays Metallica by Four Cellos (1996); Cult (2000); Worlds Collide (2007) [groupe] > Metallica, Nightwish
-Delain | NL | fx | Lucidity (2006)
+Tarja | FI | f | My Winter Storm (2007); What Lies Beneath (2010); Colours in the Dark (2013)
 After Forever | NL | fx | Invisible Circles (2004)
+Delain | NL | fx | Lucidity (2006)
+@Haggard : Eppur si muove
+@Tristania
+Seven Spires | US | fx | Emerald Seas (2020)
+Tuomas Holopainen | FI | m | Music Inspired by the Life and Times of Scrooge (2014)
+Anette Olzon | SE | f | Shine (2014); Strong (2021)
+
+## Metal gothique | gothic-metal | 1991-2015 | Lenteur du doom, romantisme noir et voix contrastées : grondements, baryton grave ou chant éthéré.
+Paradise Lost | GB | m | Draconian Times (1995); Icon (1993); Gothic (1991)
+Type O Negative | US | m | October Rust (1996); Bloody Kisses (1993)
+Theatre of Tragedy | NO | fx | Velvet Darkness They Fear (1996); Aégis (1998)
+The Gathering | NL | fx | Mandylion (1995); How to Measure a Planet? (1998)
+Tiamat | SE | m | Wildhoney (1994); A Deeper Kind of Slumber (1997); Clouds (1992)
+Moonspell | PT | m | Irreligious (1996); Wolfheart (1995); Night Eternal (2008)
+Katatonia | SE | m | Brave Murder Day (1996); Viva Emptiness (2003); The Great Cold Distance (2006)
+Lacuna Coil | IT | fx | Comalies (2002); Karmacode (2006)
+HIM | FI | m | * groupe
+Anathema | GB | fx | Alternative 4 (1998); Judgement (1999)
+Tristania | NO | fx | Beyond the Veil (1999)
+Sentenced | FI | m | Down (1996); The Cold White Light (2002); Amok (1995)
+Crematory | DE | fx | Illusions (1995); Awake (1997)
+Draconian | SE | fx | Arcane Rain Fell (2005); Sovran (2015)
 Liv Kristine | NO | f | Deus ex Machina (1998); Enter My Religion (2006)
 
-## Metal progressif & djent | progressive-metal-djent | 1989-2025 | Signatures complexes, polyrythmies, virtuosité et ambitions conceptuelles.
+## Metal progressif | progressive-metal | 1989-2025 | Signatures complexes, longues suites, virtuosité et ambitions conceptuelles.
 Dream Theater | US | m | Images and Words (1992); Metropolis Pt. 2: Scenes from a Memory (1999); Awake (1994)
 Tool | US | m | Lateralus (2001); Ænima (1996); 10,000 Days (2006)
 Opeth | SE | m | Blackwater Park (2001); Still Life (1999); Ghost Reveries (2005)
-Meshuggah | SE | m | Destroy Erase Improve (1995); Chaosphere (1998); obZen (2008)
+@Meshuggah
 Gojira | FR | m | From Mars to Sirius (2005); The Way of All Flesh (2008); Magma (2016)
 Cynic | US | m | Focus (1993)
 Between the Buried and Me | US | m | Colors (2007); Alaska (2005)
-Periphery | US | m | Periphery (2010); Periphery II: This Time It's Personal (2012)
 Sleep Token | GB | | Take Me Back to Eden (2023); Even in Arcadia (2025); Sundowning (2019) [groupe]
 James LaBrie | CA | m | Static Impulse (2010); Elements of Persuasion (2005)
 Arjen Anthony Lucassen | NL | m | Lost in the New Real (2012)
-Animals as Leaders | US | m | Animals as Leaders (2009); The Joy of Motion (2014)
 Haken | GB | m | The Mountain (2013); Affinity (2016)
 Leprous | NO | m | The Congregation (2015); Pitfalls (2019)
 Devin Townsend | CA | | Empath (2019) [solo]
 Ihsahn | NO | | * solo
 Queensrÿche | US | m | * groupe
-Sikth | GB | m | * groupe
-Tesseract | GB | m | * groupe
 Ayreon | NL | m | Into the Electric Castle (1998); The Human Equation (2004)
 Liquid Tension Experiment | US | m | Liquid Tension Experiment (1998); Liquid Tension Experiment 2 (1999) [groupe] > Dream Theater, King Crimson
-Fredrik Thordendal | SE | m | Sol Niger Within (1997)
 Flying Colors | US | m | Flying Colors (2012) [groupe] > Dream Theater, Deep Purple, Transatlantic
 Whom Gods Destroy | US | m | Insanium (2024) [groupe] > Dream Theater, Guns N' Roses
 Freak Kitchen | SE | m | Move (2002); Organic (2005); Land of the Freaks (2009) [groupe]
+
+## Djent | djent | 1995-2025 | Guitares à sept ou huit cordes, riffs étouffés et syncopés, polyrythmies héritées de Meshuggah ; jusqu'au « thall » de Vildhjarta.
+Meshuggah | SE | m | Destroy Erase Improve (1995); Chaosphere (1998); obZen (2008)
+Periphery | US | m | Periphery (2010); Periphery II: This Time It's Personal (2012)
+Animals as Leaders | US | m | Animals as Leaders (2009); The Joy of Motion (2014)
+Tesseract | GB | m | * groupe
+Sikth | GB | m | * groupe
+Vildhjarta | SE | m | Måsstaden (2011); Måsstaden under vatten (2021)
+Textures | NL | m | Silhouettes (2008); Dualism (2011)
+Monuments | GB | m | Gnosis (2012); The Amanuensis (2014)
+Born of Osiris | US | m | The Discovery (2011); A Higher Place (2009)
+After the Burial | US | m | Rareform (2008); Dig Deep (2016)
+Northlane | AU | m | Singularity (2013); Alien (2019)
+Humanity's Last Breath | SE | m | Abyssal (2019); Välde (2021)
+Uneven Structure | FR | m | Februus (2011); La Partition (2017)
+Skyharbor | IN, US | m | Blinding White Noise: Illusion & Chaos (2012); Guiding Lights (2014)
+Fredrik Thordendal | SE | m | Sol Niger Within (1997)
 
 ## Viking & folk metal | viking-folk-metal | 1990-… | Mythologies nordiques, instruments traditionnels et chœurs épiques sur une base black ou death.
 @Bathory
@@ -458,6 +578,34 @@ Moonsorrow | FI | m | Verisäkeet (2005)
 Eluveitie | CH | fx | Slania (2008)
 Mägo de Oz | ES | fx | La leyenda de la Mancha (1998)
 
+## Metal celtique | celtic-metal | 1991-2025 | Flûtes, violons, cornemuses et légendes d'Irlande, d'Écosse ou de Gaule sur des riffs de metal.
+Cruachan | IE | fx | Tuatha na Gael (1995); Folk-Lore (2002)
+@Skyclad
+@Eluveitie
+@Primordial
+Waylander | GB | m | Reawakening Pride Once Lost (1998); The Light, the Dark and the Endless Knot (2001)
+Mael Mórdha | IE | m | Gealtacht Mael Mórdha (2007)
+Suidakra | DE | m | Caledonia (2006); Emprise to Avalon (2002)
+@Saor
+Skiltron | AR | | Beheading the Liars (2008); The Clans Have United (2006)
+Cnoc An Tursa | GB | m | The Giants of Auld (2013); The Forty Five (2017)
+Leah | CA | f | Kings & Queens (2015); The Quest (2018) [solo]
+Celtachor | IE | | Nine Waves from the Shore (2012); Nuada of the Silver Arm (2015)
+
+## Mittelalter-Metal | mittelalter-metal | 1994-2025 | Cornemuses, vielles à roue et chansons de ménestrels : le metal médiéval né sur les marchés d'Allemagne.
+In Extremo | DE | m | Verehrt und angespien (1999); Sünder ohne Zügel (2001)
+Subway to Sally | DE | fx | Herzblut (2001); Foppt den Dämon! (1996)
+Saltatio Mortis | DE | m | Aus der Asche (2007); Das schwarze IXI (2013)
+Schandmaul | DE | fx | Narrenkönig (2002); Anderswelt (2008)
+Haggard | DE | fx | Eppur si muove (2004); Awaking the Centuries (2000)
+Tanzwut | DE | m | Labyrinth der Sinne (2000); Tanzwut (1999)
+Feuerschwanz | DE | fx | Das elfte Gebot (2020); Memento Mori (2021)
+Letzte Instanz | DE | m | Götter auf Abruf (2003); Kalter Glanz (2001)
+Folkstone | IT | fx | Il confine (2012); Damnati ad metalla (2010)
+Schelmish | DE | m | Mente capti (2006)
+Ingrimm | DE | | Todgeweiht (2008); Böses Blut (2010)
+Vogelfrey | DE | fx | Wiegenfest (2010); Sturm und Klang (2015)
+
 ## Metal oriental & folk metal du monde | oriental-world-folk-metal | 2000-2025 | Gammes orientales, instruments traditionnels et langues locales : du Moyen-Orient à la Mongolie et à Aotearoa.
 @The Hu
 Orphaned Land | IL | m | Mabool (2004)
@@ -471,7 +619,7 @@ Bloodywood | IN | m | Rakshak (2022)
 
 ## Metal japonais & kawaii metal | japanese-metal-kawaii-metal | 1985-2025 | Du heavy de Loudness au visual kei, puis la fusion idol et metal.
 @X Japan
-@Babymetal
+Babymetal | JP | f | * groupe
 @PassCode
 @Maximum the Hormone
 Loudness | JP | m | Thunder in the East (1985)
@@ -497,3 +645,19 @@ Diablo Swing Orchestra | SE | fx | The Butcher's Ballroom (2006)
 Unexpect | CA | fx | In a Flesh Aquarium (2006)
 Thy Catafalque | HU | m | Rengeteg (2011)
 Fantômas | US | m | Fantômas (1999); The Director's Cut (2001) [groupe] > Faith No More, Melvins, Slayer
+
+## Metal chrétien | christian-metal | 1984-2015 | Du glam de Stryper à l'« unblack » de Horde et au metalcore : tous les styles du metal, au service de la foi.
+Stryper | US | m | To Hell with the Devil (1986); Soldiers Under Command (1985)
+P.O.D. | US | m | Satellite (2001); The Fundamental Elements of Southtown (1999)
+Underoath | US | m | Define the Great Line (2006); They're Only Chasing Safety (2004)
+Mortification | AU | m | Scrolls of the Megilloth (1992); Post Momentary Affliction (1993)
+Skillet | US | fx | Comatose (2006); Awake (2009)
+August Burns Red | US | m | Constellations (2009); Messengers (2007)
+Demon Hunter | US | m | Storm the Gates of Hell (2007); Demon Hunter (2002)
+Horde | AU | m | Hellig Usvart (1994) [groupe] > Mortification
+Antestor | NO | m | The Return of the Black Death (1998); The Forsaken (2005)
+Extol | NO | m | Undeceived (2000); Burial (1998)
+Tourniquet | US | m | Psycho Surgery (1991); Pathogenic Ocular Dissonance (1992)
+Vengeance Rising | US | m | Human Sacrifice (1988); Once Dead (1990)
+Barren Cross | US | m | Atomic Arena (1988); Rock for the King (1986)
+Crimson Moonlight | SE | m | The Covenant Progress (2003); Veil of Remembrance (2005)

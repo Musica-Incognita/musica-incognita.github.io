@@ -90,9 +90,11 @@ heavy-metal-nwobhm < 70s-hard-rock
 80s-90s-hard-rock < 70s-hard-rock
 glam-metal < heavy-metal-nwobhm, glam-rock
 epic-heavy-metal-speed-metal < heavy-metal-nwobhm
+us-power-metal < epic-heavy-metal-speed-metal
 power-metal < epic-heavy-metal-speed-metal
 shred-neoclassical-metal < heavy-metal-nwobhm, classical
 doom-metal < heavy-metal-nwobhm
+epic-doom-metal < doom-metal, epic-heavy-metal-speed-metal
 stoner-rock-desert-rock < doom-metal, psychedelic-rock
 grunge < 80s-alternative-rock, 70s-hard-rock
 post-grunge < grunge
@@ -101,15 +103,20 @@ post-grunge < grunge
 # Metal
 thrash-metal < heavy-metal-nwobhm, hardcore-punk
 crossover-thrash < thrash-metal, hardcore-punk
+technical-thrash-metal < thrash-metal, jazz-fusion
 brazilian-metal < thrash-metal
 groove-metal < thrash-metal
 death-metal < thrash-metal
 melodic-death-metal < death-metal, heavy-metal-nwobhm
-technical-brutal-death-metal < death-metal
+technical-death-metal < death-metal, technical-thrash-metal
+brutal-death-metal-slam < death-metal
+dissonant-death-metal < technical-death-metal
 grindcore < crust-dbeat, thrash-metal
+goregrind < grindcore, death-metal
 deathcore < death-metal, metalcore
 black-metal < thrash-metal, heavy-metal-nwobhm
 melodic-black-metal < black-metal
+hellenic-black-metal < black-metal, heavy-metal-nwobhm
 symphonic-black-metal < black-metal
 pagan-black-metal < black-metal
 war-metal < black-metal, death-metal
@@ -122,18 +129,25 @@ death-doom-funeral-doom < doom-metal, death-metal
 drone-metal < doom-metal, drone-experimental-ambient
 post-metal < sludge-metal, post-rock
 metalcore < new-york-hardcore-youth-crew, melodic-death-metal, groove-metal
+melodic-metalcore < metalcore, melodic-death-metal
 mathcore < metalcore, math-rock
 alternative-metal < 80s-alternative-rock, heavy-metal-nwobhm, funk-rock
-nu-metal-rap-metal < alternative-metal, groove-metal, golden-age-hip-hop
+funk-metal < funk-rock, heavy-metal-nwobhm
+nu-metal-rap-metal < alternative-metal, funk-metal, golden-age-hip-hop
 industrial-metal < heavy-metal-nwobhm, industrial-music, industrial-rock
 industrial-rock < industrial-music, ebm-electro-industrial
 neue-deutsche-harte < industrial-metal
-symphonic-gothic-metal < death-doom-funeral-doom, gothic-rock, classical
-progressive-metal-djent < heavy-metal-nwobhm, classic-progressive-rock
+gothic-metal < death-doom-funeral-doom, gothic-rock
+symphonic-metal < gothic-metal, power-metal, classical
+progressive-metal < heavy-metal-nwobhm, classic-progressive-rock
+djent < progressive-metal, groove-metal
 viking-folk-metal < black-metal, nordic-folk-joik
-oriental-world-folk-metal < viking-folk-metal, progressive-metal-djent
+celtic-metal < viking-folk-metal, celtic-rock
+mittelalter-metal < viking-folk-metal, neue-deutsche-harte
+oriental-world-folk-metal < viking-folk-metal, progressive-metal
 japanese-metal-kawaii-metal < epic-heavy-metal-speed-metal, j-pop-idols
-avant-garde-metal < black-metal, progressive-metal-djent
+avant-garde-metal < black-metal, progressive-metal
+christian-metal < heavy-metal-nwobhm, gospel
 
 # Punk
 proto-punk < 60s-garage-rock, experimental-rock-avant-rock
@@ -146,6 +160,7 @@ ska-punk < 2-tone-ska-revival, hardcore-punk
 hardcore-punk < punk-rock
 new-york-hardcore-youth-crew < hardcore-punk
 crust-dbeat < anarcho-punk, hardcore-punk
+stenchcore < crust-dbeat, thrash-metal
 powerviolence < hardcore-punk, grindcore
 japanese-punk < punk-rock, hardcore-punk
 californian-punk-skate-punk < hardcore-punk, punk-rock
