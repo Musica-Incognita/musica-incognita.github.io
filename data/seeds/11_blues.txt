@@ -106,6 +106,22 @@ Free | GB | m | Tons of Sobs (1969); Fire and Water (1970)
 Groundhogs | GB | m | Thank Christ for the Bomb (1970)
 Blind Faith | GB | m | Blind Faith (1969) [groupe] > Cream
 
+## Rhythm & blues britannique | british-rhythm-and-blues | 1962-1967 | Les clubs de Londres et de Newcastle reprennent Chicago en plus vite et plus sale, avant le blues boom.
+@The Yardbirds
+@The Animals
+Alexis Korner | GB | m | I Wonder Who? (1967); A New Generation of Blues (1968)
+Georgie Fame | GB | m | Fame at Last (1965); Sweet Things (1966)
+Manfred Mann | GB | m | The Five Faces of Manfred Mann (1964); Mann Made (1965)
+The Downliners Sect | GB | m | The Sect (1964); The Rock Sect's In (1966)
+The Graham Bond Organisation | GB | m | The Sound of 65 (1965); There's a Bond Between Us (1965)
+The Pretty Things | GB | m | The Pretty Things (1965); Get the Picture? (1965); S.F. Sorrow (1968)
+Them | GB | m | The "Angry" Young Them! (1965); Them Again (1966)
+The Spencer Davis Group | GB | m | Their First LP (1965); The Second Album (1966)
+Small Faces | GB | m | Small Faces (1966); Ogdens' Nut Gone Flake (1968)
+The Artwoods | GB | m | Art Gallery (1966)
+Chris Farlowe | GB | m | The Art of Chris Farlowe (1966)
+The Creation (UK) | GB | m | We Are Paintermen (1967)
+
 ## Blues rock | blues-rock | 1966-1975 | Le blues de Chicago rejoué fort par des guitar heroes britanniques et américains.
 Janis Joplin | US | f | Pearl (1971); I Got Dem Ol' Kozmic Blues Again Mama! (1969)
 The Allman Brothers Band | US | m | At Fillmore East (1971, live); Eat a Peach (1972); Idlewild South (1970)

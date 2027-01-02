@@ -220,7 +220,7 @@ def parse_seeds(warn):
     # same artist spelt differently (“Big Brother & the Holding Company”, “The Magnetic Fields”): two pages
     spellings = defaultdict(list)
     for a in artists.values():
-        spellings[norm(a["name"]).removeprefix("the")].append(a["name"])
+        spellings[norm(re.sub("[øØ]", "o", a["name"])).removeprefix("the")].append(a["name"])
     for names in spellings.values():
         if len(names) > 1:
             warn(f"artist defined under two spellings: {' / '.join(names)} (keep one line, the others as @… references)")

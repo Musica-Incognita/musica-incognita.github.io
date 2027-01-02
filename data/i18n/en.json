@@ -109,9 +109,17 @@
    "Zeuhl & French prog",
    "Magma and its heirs: hypnotic rhythms, martial choirs, an invented language."
   ],
+  "avant-prog-rio": [
+   "Avant-prog & RIO",
+   "Rock in Opposition: chamber music, dissonance and politics against the record industry."
+  ],
   "modern-progressive-rock": [
    "Modern progressive rock",
    "From Marillion's neo-prog to Porcupine Tree and Riverside: the genre after its golden age."
+  ],
+  "neo-prog": [
+   "Neo-prog",
+   "British progressive rock revived in the 80s: broad synths, theatrics and melodies."
   ],
   "krautrock": [
    "Krautrock",
@@ -132,6 +140,10 @@
   "stadium-rock": [
    "Stadium rock (80s-2000s)",
    "The huge bands that filled stadiums all over the world."
+  ],
+  "aor": [
+   "AOR & melodic rock",
+   "Keyboards, stacked harmonies and polished guitars: the rock of American FM radio."
   ],
   "80s-alternative-rock": [
    "American alternative rock (80s)",
@@ -164,6 +176,10 @@
   "britpop": [
    "Britpop",
    "English rock proud of its sixties roots, Blur versus Oasis."
+  ],
+  "post-britpop": [
+   "Post-Britpop",
+   "After the party, the ballads: wide guitars, strings and melancholy choruses."
   ],
   "slowcore-sadcore": [
    "Slowcore & sadcore",
@@ -208,6 +224,10 @@
   "70s-hard-rock": [
    "70s hard rock",
    "Massive riffs, volume, virtuosity: the bridge between blues rock and heavy metal."
+  ],
+  "heavy-psych-occult-rock": [
+   "Heavy psych & occult rock",
+   "Fuzz, organs and black masses: the underside of 1970 hard rock, and its heirs."
   ],
   "heavy-metal-nwobhm": [
    "Heavy metal & NWOBHM",
@@ -1421,6 +1441,10 @@
    "British blues boom",
    "Young Brits who discovered Chicago blues and played it louder: the breeding ground of hard rock."
   ],
+  "british-rhythm-and-blues": [
+   "British rhythm & blues",
+   "The clubs of London and Newcastle play Chicago faster and dirtier, before the blues boom."
+  ],
   "blues-rock": [
    "Blues rock",
    "Chicago blues played loud by British and American guitar heroes."
@@ -1593,6 +1617,10 @@
    "Adult contemporary",
    "Grown-up radio pop: ballads, polished production and big voices."
   ],
+  "christian-rock-ccm": [
+   "Christian rock & CCM",
+   "From California's Jesus movement to the megachurches: rock and pop of faith, with charts of their own."
+  ],
   "80s-pop": [
    "80s pop",
    "The superstars of the MTV era."
@@ -1700,6 +1728,10 @@
   "kayokyoku": [
    "Kayōkyoku",
    "Japanese popular song before J-pop: idols, orchestrated ballads and singer-songwriters."
+  ],
+  "eleki-group-sounds": [
+   "Eleki & group sounds",
+   "Japan's electric guitar craze: surf instrumentals, then beat groups in uniform."
   ],
   "idol-kayo": [
    "Idol kayō",
@@ -1809,6 +1841,10 @@
    "Indonesian rock & indie since 1980",
    "The social songs of Iwan Fals, the rock of Slank and Dewa 19, then the indie of Jakarta and Bandung."
   ],
+  "malay-rock": [
+   "Pop yeh-yeh & Malay rock",
+   "From Singapore to Kuala Lumpur: beat sung in Malay, then rock kapak and its ballads."
+  ],
   "thai-song-songs-for-life": [
    "Thai song & songs for life",
    "The ballroom orchestras of Suntaraporn, then the “songs for life” (phleng phuea chiwit) of Caravan and Carabao, born of the student struggles."
@@ -1908,6 +1944,10 @@
   "international-reggae": [
    "International reggae & late rocksteady",
    "The stars who took reggae beyond Jamaica."
+  ],
+  "reggae-rock": [
+   "Reggae rock",
+   "Offbeats, distorted guitars and Californian beaches, in the wake of Sublime."
   ],
   "dancehall": [
    "Dancehall",
@@ -2296,6 +2336,10 @@
   "60s-90s-spanish-rock": [
    "60s-90s Spanish rock",
    "60s pop, Andalusian rock, urban rock from Madrid and Barcelona, Basque and Galician punk."
+  ],
+  "rock-andaluz": [
+   "Andalusian rock",
+   "Mellotron and flamenco singing: Seville's progressive rock in the Spain of the Transition."
   ],
   "spanish-indie": [
    "Spanish indie",

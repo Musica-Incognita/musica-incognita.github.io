@@ -221,7 +221,7 @@ class Navigation(PageTest):
         self.assertEqual([g == "Trip-hop" for g in genres()[:4]], [True, True, True, False])
         self.open("/?lang=fr")  # opening the same address again would count as a reload: the origin would be kept
         self.open("/artist/ulver/?lang=fr")
-        self.assertEqual("Black metal", genres()[0])
+        self.assertEqual("Black metal norvégien (deuxième vague)", genres()[0])
         self.assertEqual("Trip-hop", genres()[-1])
 
     def test_colour_of_related_artists(self):

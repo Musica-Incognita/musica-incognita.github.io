@@ -181,6 +181,12 @@ class ReadingSeeds(unittest.TestCase):
         with Seeds(a=seeds) as ((_, _, artists, _), warnings):
             self.assertEqual(len([w for w in warnings if "two spellings" in w]), 1)
 
+    def test_o_with_stroke_is_not_dropped_from_a_spelling(self):
+        # “MØ” without its Ø and “Them” without “The” would both be “m”
+        seeds = BASE + "## Blues rock\nThem | GB | | Them Again (1966)\nMØ | DK | | Forever Neverland (2018)\n"
+        with Seeds(a=seeds) as (_, warnings):
+            self.assertEqual([w for w in warnings if "two spellings" in w], [])
+
     def test_errors_reported_with_the_line(self):
         seeds = "## Orphan\nX | GB | | A (2000)\n# FAMILY Rock\nY | GB | | B (2001)\n## Hard rock\nZ | GB | fm | C (2002)\n@Unknown\n"
         with Seeds(a=seeds) as ((_, subgenres, artists, _), warnings):

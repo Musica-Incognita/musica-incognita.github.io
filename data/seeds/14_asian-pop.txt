@@ -9,6 +9,20 @@ Pink Lady | JP | f | Pepper Keibu (1977)
 Momoe Yamaguchi | JP | f | Dramatic (1978)
 Akina Nakamori | JP | f | Fushigi (1986)
 
+## Eleki & group sounds | eleki-group-sounds | 1962-1971 | La fièvre de la guitare électrique au Japon : instrumentaux surf, puis groupes beat en uniforme.
+@The Ventures
+Takeshi Terauchi & Blue Jeans | JP | m | Let's Go Eleki-bushi (1965); Surfing (1963); Tsugaru Jongara (1974)
+Jackey Yoshikawa & His Blue Comets | JP | m | Aoi Hitomi (1966); Blue Comets Recital (1967)
+The Spiders | JP | m | Album No.1 (1966)
+The Wild Ones | JP | m | The Wild Ones Album (1967)
+The Tigers | JP | m | Human Renascence (1968)
+The Mops | JP | m | Psychedelic Sounds in Japan (1968); Iijanaika (1971)
+The Golden Cups | JP | m | The Golden Cups Album (1968); Album Vol.2 (1968)
+The Tempters | JP | m | First Album (1968); 5-1=0 (1969)
+The Carnabeats | JP | m | First Album (1968)
+The Dynamites | JP | m | Young Sound R&B wa Kore da! (1968)
+Ox | JP | m | Ox First Album (1968)
+
 ## Idol kayō | idol-kayo | 1971-1992 | Les idoles de la télévision japonaise : chansons enjouées, orchestres puis synthés, avant la naissance du mot J-pop.
 @Seiko Matsuda
 @Akina Nakamori
@@ -402,6 +416,22 @@ Efek Rumah Kaca | ID | m | Efek Rumah Kaca (2007); Sinestesia (2015)
 The Trees & the Wild | ID | fx | Zaman, zaman (2016)
 Anggun | ID, FR | f | Mimpi (1989)
 Indra Lesmana | ID | m | Reborn (2000)
+
+## Pop yeh-yeh & rock malaisien | malay-rock | 1964-2015 | De Singapour à Kuala Lumpur : beat chanté en malais, puis rock kapak et ses ballades.
+A. Ramlie | SG | m | A. Ramlie & The Rythmn Boys (1966, EP)
+The Quests | SG | m | Questing (1966); Sakura Goes Boom Boom (1967)
+Sweet Charity | SG | m | Pelarian (1980); Sejuta Wajah (1981)
+Alleycats | MY | | Terima Kasih (1979)
+Blues Gang | MY | | Zaman Berubah (1986)
+Search | MY | m | Fenomena (1989); Cinta Buatan Malaysia (1985)
+Wings | MY | m | Hukum Karma (1988); Teori Domino (1990)
+Lefthanded | MY | m | Seruan (1987)
+Ella | MY | f | Puteri Kota (1990); Ella USA (1994)
+M. Nasir | MY | m | Saudagar Mimpi (1992); Canggung Mendonan (1993)
+XPDC | MY | m | Darjah Satu (1990); Timurbarat (1992)
+May | MY | m | Strategi (1991)
+Butterfingers | MY | m | 1.2 Milligrams (1996); Transcendence (1999)
+Hujan | MY | m | Hujan (2008); Lonely Soldier Boy (2011)
 
 ## Chanson thaïlandaise & chants pour la vie | thai-song-songs-for-life | 1940-2000 | Les orchestres de bal de Suntaraporn, puis les « chants pour la vie » (phleng phuea chiwit) de Caravan et Carabao, nés des luttes étudiantes.
 Caravan (TH) | TH | m | Khon kap kwai (1975); Thailand: Songs for Life (1978) [groupe]

@@ -576,6 +576,10 @@
   "q": "Q137590626",
   "note": "élément Wikidata vérifié : ni pays ni année pour le confirmer"
  },
+ "jackey-yoshikawa-his-blue-comets": {
+  "mbid": "d47a3bbc-1b21-465b-8521-fa9115c90f05",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
+ },
  "jacqueline-taieb": {
   "q": "Q3157811",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
@@ -941,6 +945,10 @@
   "q": "Q64729746",
   "note": "élément Wikidata : autre pays que le nôtre (naissance, nationalité, URSS…)"
  },
+ "ox": {
+  "mbid": "68861463-3a15-4a9e-be64-31c1a9c0581e",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
+ },
  "ozric-tentacles": {
   "not_members": ["steve-hillage"],
   "note": "Steve Hillage (2004) : invité"
@@ -1214,6 +1222,14 @@
   "end": 1970,
   "note": "fin confirmée : 1 (2000) est une compilation"
  },
+ "the-carnabeats": {
+  "mbid": "32adb396-c3ae-4d60-b8c6-3431b24c55ae",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
+ },
+ "the-dynamites": {
+  "mbid": "419147d7-18c1-416f-93f7-fb534031d325",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
+ },
  "the-edwin-hawkins-singers": {
   "q": "Q1294669",
   "note": "article du meneur, Edwin Hawkins : le groupe n'en a pas"
@@ -1253,6 +1269,10 @@
  "the-power-station": {
   "mbid": "9b0534f9-8582-40b9-b34b-17aed3a638f0",
   "note": "supergroupe ; MusicBrainz le dit américain (membres de plusieurs pays), pays des seeds gardé"
+ },
+ "the-wild-ones": {
+  "mbid": "46c9f6f6-1b81-4ab9-a4a6-92ec3b0ab763",
+  "note": "titres écrits dans un autre alphabet sur MusicBrainz, fiche choisie à la main"
  },
  "theatre-of-tragedy": {
   "members": ["liv-kristine"],

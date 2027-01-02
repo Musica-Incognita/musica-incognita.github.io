@@ -69,6 +69,7 @@ class Search(PageTest):
             self.assertEqual(starts(names), sorted(starts(names), reverse=True), names)
         self.assertEqual(set(starts(n1)), {True, False}, n1)  # “Garage punk” first, then “UK garage & 2-step”
         p.fill("#q", "rock")
+        p.wait_for_selector("#sugg .sg-artist a")  # more than 100 subgenres: the artists come with the next batch
         self.assertEqual([x[0] for x in groups()], ["Familles", "Sous-genres", "Artistes"])
 
     def test_all_results(self):

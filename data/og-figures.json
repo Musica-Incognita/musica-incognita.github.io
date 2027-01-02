@@ -1,8 +1,8 @@
 {
 "site": {
-"subgenres": 645,
-"artists": 7045,
-"albums": 11029,
+"subgenres": 656,
+"artists": 7204,
+"albums": 11317,
 "countries": 191
 },
 "families": {
@@ -29,12 +29,15 @@
 "canterbury-scene",
 "italian-progressive-rock",
 "zeuhl-french-prog",
+"avant-prog-rio",
 "modern-progressive-rock",
+"neo-prog",
 "krautrock",
 "space-rock",
 "experimental-rock-avant-rock",
 "power-pop",
 "stadium-rock",
+"aor",
 "80s-alternative-rock",
 "jangle-pop-indie-pop",
 "noise-pop",
@@ -43,6 +46,7 @@
 "madchester-baggy",
 "90s-alternative-rock",
 "britpop",
+"post-britpop",
 "slowcore-sadcore",
 "lo-fi-indie-rock",
 "post-rock",
@@ -54,11 +58,12 @@
 "2010s-2020s-indie-singer-songwriters",
 "2010s-2020s-indie-rock-bands"
 ],
-"artists": 513
+"artists": 585
 },
 "hard-rock-heavy-metal-grunge": {
 "subs": [
 "70s-hard-rock",
+"heavy-psych-occult-rock",
 "heavy-metal-nwobhm",
 "80s-90s-hard-rock",
 "glam-metal",
@@ -73,7 +78,7 @@
 "post-grunge",
 "2000s-2020s-hard-rock"
 ],
-"artists": 209
+"artists": 225
 },
 "metal": {
 "subs": [
@@ -407,10 +412,11 @@
 "swamp-blues",
 "hill-country-blues",
 "british-blues-boom",
+"british-rhythm-and-blues",
 "blues-rock",
 "soul-blues"
 ],
-"artists": 101
+"artists": 115
 },
 "country-folk": {
 "subs": [
@@ -460,6 +466,7 @@
 "soft-rock-yacht-rock",
 "piano-rock",
 "adult-contemporary",
+"christian-rock-ccm",
 "80s-pop",
 "europop",
 "eurobeat-the-hit-factory",
@@ -487,11 +494,12 @@
 "hyperpop-pc-music",
 "latin-pop"
 ],
-"artists": 473
+"artists": 490
 },
 "asian-pop": {
 "subs": [
 "kayokyoku",
+"eleki-group-sounds",
 "idol-kayo",
 "japanese-folk",
 "60s-70s-japanese-new-rock",
@@ -519,6 +527,7 @@
 "chinese-rock",
 "60s-80s-indonesian-pop-rock",
 "indonesian-rock-indie-since-1980",
+"malay-rock",
 "thai-song-songs-for-life",
 "80s-2000s-thai-pop-rock",
 "thai-indie",
@@ -527,7 +536,7 @@
 "v-pop",
 "vietnamese-rock-indie"
 ],
-"artists": 403
+"artists": 429
 },
 "french-chanson-pop": {
 "subs": [
@@ -554,11 +563,12 @@
 "uk-dub-steppers",
 "dub-poetry",
 "international-reggae",
+"reggae-rock",
 "dancehall",
 "kompa-zouk",
 "mizik-rasin-haitian-music"
 ],
-"artists": 150
+"artists": 165
 },
 "latin-america": {
 "subs": [
@@ -671,6 +681,7 @@
 "fado",
 "movida-spanish-song",
 "60s-90s-spanish-rock",
+"rock-andaluz",
 "spanish-indie",
 "60s-cantautori-genoa-milan",
 "70s-80s-cantautori",
@@ -701,7 +712,7 @@
 "70s-80s-danish-rock",
 "danish-indie-pop"
 ],
-"artists": 311
+"artists": 323
 },
 "eastern-europe-balkans": {
 "subs": [

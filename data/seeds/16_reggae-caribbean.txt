@@ -136,6 +136,23 @@ Almamegretta | IT | fx | Sanacore (1995)
 Africa Unite | IT | | Un sole che brucia (2000)
 John Holt | JM | | * solo
 
+## Reggae rock | reggae-rock | 1990-2025 | Contretemps, guitares saturées et plages de Californie, dans la foulée de Sublime.
+@The Police
+@Sublime
+311 | US | m | 311 (1995); Grassroots (1994)
+Long Beach Dub Allstars | US | m | Right Back (1999); Wonders of the World (2001)
+Slightly Stoopid | US | m | Everything You Need (2003); Closer to the Sun (2005)
+Pepper | US | m | Kona Town (2002); No Shame (2006)
+The Expendables | US | m | Gettin' Filthy (2004); The Expendables (2007)
+SOJA | US | m | Get Wiser (2006); Strength to Survive (2011)
+State Radio | US | m | Us Against the Crown (2005); Year of the Crow (2007)
+Rebelution | US | m | Courage to Grow (2007); Bright Side of Life (2009)
+Dirty Heads | US | m | Any Port in a Storm (2008); Cabin by the Sea (2012)
+Stick Figure | US | m | Set in Stone (2015); World on Fire (2019)
+Iration | US | m | Time Bomb (2010); Automatic (2013)
+Tribal Seeds | US | | The Harvest (2009); Representing (2014)
+Sublime with Rome | US | m | Yours Truly (2011); Sirens (2015)
+
 ## Dancehall | dancehall | 1980-2025 | Deejays sur des riddims numériques, slackness et énergie de sound-system.
 Yellowman | JM | | Mister Yellowman (1982); Zungguzungguguzungguzeng (1983)
 Shabba Ranks | JM | | As Raw as Ever (1991); Rough & Ready Vol. 1 (1992)

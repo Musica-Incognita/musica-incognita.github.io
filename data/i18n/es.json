@@ -109,9 +109,17 @@
    "Zeuhl y prog francés",
    "Magma y sus herederos: ritmos hipnóticos, coros marciales, una lengua inventada."
   ],
+  "avant-prog-rio": [
+   "Avant-prog y RIO",
+   "Rock in Opposition: música de cámara, disonancias y política contra la industria del disco."
+  ],
   "modern-progressive-rock": [
    "Rock progresivo moderno",
    "Del neoprogresivo de Marillion a Porcupine Tree y Riverside: el género después de su edad de oro."
+  ],
+  "neo-prog": [
+   "Neo-prog",
+   "El rock progresivo británico relanzado en los 80: sintetizadores amplios, teatralidad y melodías."
   ],
   "krautrock": [
    "Krautrock",
@@ -132,6 +140,10 @@
   "stadium-rock": [
    "Rock de estadio (80-2000)",
    "Los grupos enormes que llenaron estadios en todo el mundo."
+  ],
+  "aor": [
+   "AOR y rock melódico",
+   "Teclados, coros apilados y guitarras pulidas: el rock de la FM estadounidense."
   ],
   "80s-alternative-rock": [
    "Rock alternativo estadounidense (años 80)",
@@ -164,6 +176,10 @@
   "britpop": [
    "Britpop",
    "Rock inglés orgulloso de sus raíces sesenteras, Blur contra Oasis."
+  ],
+  "post-britpop": [
+   "Post-britpop",
+   "Tras la fiesta, las baladas: guitarras amplias, cuerdas y estribillos melancólicos."
   ],
   "slowcore-sadcore": [
    "Slowcore y sadcore",
@@ -208,6 +224,10 @@
   "70s-hard-rock": [
    "Hard rock de los 70",
    "Riffs masivos, volumen, virtuosismo: el puente entre el blues rock y el heavy metal."
+  ],
+  "heavy-psych-occult-rock": [
+   "Heavy psych y occult rock",
+   "Fuzz, órganos y misas negras: el reverso del hard rock de 1970 y sus herederos."
   ],
   "heavy-metal-nwobhm": [
    "Heavy metal y NWOBHM",
@@ -1421,6 +1441,10 @@
    "British blues boom",
    "Jóvenes británicos que descubrieron el blues de Chicago y lo tocaron más fuerte: el caldo de cultivo del hard rock."
   ],
+  "british-rhythm-and-blues": [
+   "Rhythm & blues británico",
+   "Los clubes de Londres y Newcastle tocan Chicago más rápido y más sucio, antes del blues boom."
+  ],
   "blues-rock": [
    "Blues rock",
    "El blues de Chicago a todo volumen en manos de guitar heroes británicos y estadounidenses."
@@ -1593,6 +1617,10 @@
    "Adult contemporary",
    "Pop de radio para adultos: baladas, producción pulida y grandes voces."
   ],
+  "christian-rock-ccm": [
+   "Rock cristiano y CCM",
+   "Del Jesus Movement de California a las megaiglesias: rock y pop de fe, con sus propias listas."
+  ],
   "80s-pop": [
    "Pop de los 80",
    "Las superestrellas de la era MTV."
@@ -1700,6 +1728,10 @@
   "kayokyoku": [
    "Kayōkyoku",
    "La canción popular japonesa anterior al J-pop: idols, baladas orquestadas y cantautores."
+  ],
+  "eleki-group-sounds": [
+   "Eleki y group sounds",
+   "La fiebre de la guitarra eléctrica en Japón: instrumentales surf y luego grupos beat de uniforme."
   ],
   "idol-kayo": [
    "Idol kayō",
@@ -1809,6 +1841,10 @@
    "Rock e indie indonesios desde 1980",
    "Las canciones sociales de Iwan Fals, el rock de Slank y Dewa 19 y después el indie de Yakarta y Bandung."
   ],
+  "malay-rock": [
+   "Pop yeh-yeh y rock malayo",
+   "De Singapur a Kuala Lumpur: beat cantado en malayo y luego rock kapak y sus baladas."
+  ],
   "thai-song-songs-for-life": [
    "Canción tailandesa y canciones por la vida",
    "Las orquestas de baile de Suntaraporn y después las «canciones por la vida» (phleng phuea chiwit) de Caravan y Carabao, nacidas de las luchas estudiantiles."
@@ -1908,6 +1944,10 @@
   "international-reggae": [
    "Reggae internacional y rocksteady tardío",
    "Las estrellas que llevaron el reggae más allá de Jamaica."
+  ],
+  "reggae-rock": [
+   "Reggae rock",
+   "Contratiempos, guitarras saturadas y playas de California, tras la estela de Sublime."
   ],
   "dancehall": [
    "Dancehall",
@@ -2296,6 +2336,10 @@
   "60s-90s-spanish-rock": [
    "Rock español 60s-90s",
    "Pop de los 60, rock andaluz, rock urbano de Madrid y Barcelona, punk vasco y gallego."
+  ],
+  "rock-andaluz": [
+   "Rock andaluz",
+   "Mellotron y cante flamenco: el rock progresivo de Sevilla en la España de la Transición."
   ],
   "spanish-indie": [
    "Indie español",

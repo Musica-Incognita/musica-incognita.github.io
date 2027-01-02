@@ -24,6 +24,8 @@ Jan and Dean | US | m | Surf City and Other Swingin' Cities (1963)
 The Trashmen | US | m | Surfin' Bird (1964)
 Man or Astro-man? | US | fx | Is It... Man or Astro-man? (1993)
 Los Straitjackets | US | m | The Utterly Fantastic and Totally Unbelievable Sound of Los Straitjackets (1995)
+The Shadows | GB | m | The Shadows (1961); Out of the Shadows (1962)
+The Spotnicks | SE | m | The Spotnicks in London (1962); The Spotnicks in Tokyo (1966)
 
 ## British Invasion | british-invasion | 1963-1967 | La vague britannique des sixties : beat, rhythm & blues anglais, mod.
 The Beatles | GB | m | Abbey Road (1969); Revolver (1966); Sgt. Pepper's Lonely Hearts Club Band (1967) > The Beach Boys, The Byrds, The Zombies
@@ -247,6 +249,29 @@ Univers Zéro | BE | | Heresie (1979); Ceux du dehors (1981)
 Art Zoyd | FR | fx | Symphonie pour le jour où brûleront les cités (1976); Musique pour l'Odyssée (1979)
 Zao | FR | m | Z = 7L (1973)
 
+## Avant-prog & RIO | avant-prog-rio | 1973-2020 | Rock in Opposition : musique de chambre, dissonances et politique contre l'industrie du disque.
+@Henry Cow
+@Univers Zéro
+@Art Zoyd
+@Samla Mammas Manna
+@Aksak Maboul
+@Ruins
+@Sleepytime Gorilla Museum
+Slapp Happy | DE, GB | fx | Sort Of (1972); Slapp Happy (1974)
+Stormy Six | IT | | L'apprendista (1977); Macchina maccheronica (1980)
+Picchio dal Pozzo | IT | | Picchio dal pozzo (1976); Abbiamo tutti i suoi problemi (1980)
+Etron Fou Leloublan | FR | fx | Batelages (1977); Les Sillons de la terre (1984)
+Art Bears | GB | fx | Hopes and Fears (1978); Winter Songs (1979)
+Present | BE | | Triskaidékaphobie (1980); Le poison qui rend fou (1985)
+News from Babel | GB | fx | Sirens & Silences / Work Resumed on the Tower (1984); Letters Home (1986)
+Thinking Plague | US | fx | In This Life (1989); In Extremis (1998)
+5uu's | US | | Hunger's Teeth (1994); Crisis in Clay (1997)
+Miriodor | CA | | Mekano (2001); Avanti! (2009)
+Cheer-Accident | US | fx | Introducing Lemon (2003); What Sequel? (2006)
+Koenjihyakkei | JP | fx | Hundred Sights of Koenji (1994); Angherr Shisspa (2005)
+Guapo | GB | m | Five Suns (2004); Black Oni (2005)
+Yugen | IT | | Labirinto d'acqua (2006); Iridule (2010)
+
 ## Rock progressif moderne | modern-progressive-rock | 1983-2025 | Du néo-progressif de Marillion à Porcupine Tree et Riverside : le genre après son âge d'or.
 Marillion | GB | m | Misplaced Childhood (1985); Clutching at Straws (1987); Brave (1994) [groupe]
 Porcupine Tree | GB | m | In Absentia (2002); Fear of a Blank Planet (2007); Deadwing (2005) [groupe]
@@ -260,6 +285,24 @@ Collage | PL | m | Moonshine (1994)
 Lunatic Soul | PL | m | Walking on a Flashlight Beam (2014)
 Karfagen | UA | | Spektra (2016)
 Nemrud | TR | | Ritual (2013)
+
+## Néo-prog | neo-prog | 1981-2015 | Le rock progressif britannique relancé dans les années 80 : synthés amples, théâtre et mélodies.
+@Marillion
+@Collage
+Twelfth Night | GB | m | Fact and Fiction (1982); Art & Illusion (1984)
+IQ | GB | m | The Wake (1985); Ever (1993); Subterranea (1997)
+Pallas | GB | m | The Sentinel (1984); The Wedge (1986)
+Pendragon | GB | m | The Window of Life (1993); Not of This World (2001)
+Fish | GB | m | Vigil in a Wilderness of Mirrors (1990); Internal Exile (1991)
+Galahad | GB | m | Nothing Is Written (1991); Empires Never Last (2006)
+Jadis | GB | m | More Than Meets the Eye (1992); Across the Water (1994)
+Clepsydra | CH | m | Hologram (1991); More Grains of Sand (1994)
+Arena | GB | m | The Visitor (1998); Contagion (2003)
+Quidam | PL | fx | Quidam (1996); Sny aniołów (1998)
+Mostly Autumn | GB | fx | The Last Bright Light (2001); Passengers (2003)
+RPWL | DE | m | World Through My Eyes (2005); Beyond Man and Time (2012)
+Satellite | PL | m | A Street Between Sunrise and Sunset (2003); Evening Games (2004)
+Sylvan | DE | m | Posthumous Silence (2006); Artificial Paradise (2002)
 
 ## Krautrock | krautrock | 1969-1977 | Rock expérimental allemand : motorik, répétition, électronique et transe.
 Can | DE | m | Tago Mago (1971); Ege Bamyasi (1972); Future Days (1973)
@@ -335,6 +378,26 @@ Meat Loaf | US | | Bat Out of Hell (1977)
 Asia | GB | m | Asia (1982) [groupe] > Yes, King Crimson, Emerson, Lake & Palmer, UK
 Bad English | US, GB | m | Bad English (1989) [groupe] > Journey
 
+## AOR & rock mélodique | aor | 1976-1992 | Claviers, chœurs empilés et guitares lustrées : le rock des grandes ondes américaines.
+@Journey
+@Boston
+@Toto
+@Asia
+Kansas | US | m | Leftoverture (1976); Point of Know Return (1977)
+Styx | US | m | The Grand Illusion (1977); Pieces of Eight (1978); Paradise Theatre (1981)
+Foreigner | US | m | Foreigner (1977); 4 (1981)
+REO Speedwagon | US | m | Hi Infidelity (1980); You Can Tune a Piano, but You Can't Tuna Fish (1978)
+Triumph | CA | m | Allied Forces (1981); Just a Game (1979)
+Saga | CA | m | Worlds Apart (1981); Silent Knight (1980)
+Survivor | US | m | Eye of the Tiger (1982); Vital Signs (1984)
+Loverboy | CA | m | Get Lucky (1981); Loverboy (1980)
+Night Ranger | US | m | Midnight Madness (1983); Dawn Patrol (1982)
+Magnum | GB | m | On a Storyteller's Night (1985); Chase the Dragon (1982)
+Europe | SE | m | The Final Countdown (1986); Out of This World (1988)
+FM | GB | m | Indiscreet (1986); Tough It Out (1989)
+Giant | US | m | Last of the Runaways (1989); Time to Burn (1992)
+Work of Art | SE | m | Artwork (2008); In Progress (2011)
+
 ## Rock alternatif américain (80s) | 80s-alternative-rock | 1981-1991 | College radio, labels indés, guitares carillonnantes ou bruitistes.
 R.E.M. | US | m | Murmur (1983); Automatic for the People (1992); Document (1987)
 Pixies | US | fx | Doolittle (1989); Surfer Rosa (1988); Bossanova (1990)
@@ -346,6 +409,7 @@ Violent Femmes | US | m | Violent Femmes (1983); Hallowed Ground (1984)
 Meat Puppets | US | m | Meat Puppets II (1984); Up on the Sun (1985)
 The B-52's | US | fx | The B-52's (1979); Cosmic Thing (1989); Wild Planet (1980)
 The Feelies | US | fx | * groupe
+Green on Red | US | m | Gas Food Lodging (1985); Gravity Talks (1983)
 
 ## Jangle pop & indie pop | jangle-pop-indie-pop | 1980-2000 | Guitares claires, mélancolie lettrée, C86 et Sarah Records.
 The Smiths | GB | m | The Queen Is Dead (1986); The Smiths (1984); Meat Is Murder (1985) > The Cure, Belle and Sebastian
@@ -366,6 +430,12 @@ The Clientele | GB | fx | * groupe
 The House Of Love | GB | m | * groupe
 The Wedding Present | GB | fx | * groupe
 Saint Etienne | GB | fx | Foxbase Alpha (1991); So Tough (1993)
+The Chills | NZ | fx | Submarine Bells (1990); Brave Words (1987)
+The Bats | NZ | fx | Daddy's Highway (1987); The Law of Things (1988)
+The Verlaines | NZ | fx | Bird-Dog (1987); Hallelujah All the Way Home (1985)
+Look Blue Go Purple | NZ | f | Bewitched (1985, EP); This Is This (1988, EP)
+Straitjacket Fits | NZ | m | Hail (1988); Melt (1990)
+The Three O'Clock | US | m | Sixteen Tambourines (1983); Arrive Without Travelling (1985)
 
 ## Noise pop | noise-pop | 1985-2009 | Mélodies pop noyées sous le larsen et la saturation.
 @The Jesus and Mary Chain
@@ -465,6 +535,23 @@ Shack | GB | m | * groupe
 Super Furry Animals | GB | m | * groupe
 The Bluetones | GB | m | * groupe
 
+## Post-Britpop | post-britpop | 1997-2012 | Après la fête, les ballades : guitares amples, cordes et refrains mélancoliques.
+@Coldplay
+@Keane
+@Doves
+Travis | GB | m | The Man Who (1999); The Invisible Band (2001)
+Stereophonics | GB | m | Word Gets Around (1997); Just Enough Education to Perform (2001)
+Embrace | GB | m | The Good Will Out (1998); Out of Nothing (2004)
+Feeder | GB | m | Echo Park (2001); Comfort in Sound (2002)
+Idlewild | GB | m | 100 Broken Windows (2000); The Remote Part (2002)
+Toploader | GB | m | Onka's Big Moka (2000)
+Turin Brakes | GB | m | The Optimist LP (2001); Ether Song (2003)
+Starsailor | GB | m | Love Is Here (2001); Silence Is Easy (2003)
+Elbow | GB | m | The Seldom Seen Kid (2008); Asleep in the Back (2001)
+Snow Patrol | GB | m | Final Straw (2003); Eyes Open (2006)
+Athlete | GB | m | Vehicles & Animals (2003); Tourist (2005)
+The Feeling | GB | m | Twelve Stops and Home (2006)
+
 ## Slowcore & sadcore | slowcore-sadcore | 1990-2002 | Tempos lents, dépouillement, tristesse magnifique.
 Low | US | fx | I Could Live in Hope (1994); Things We Lost in the Fire (2001); Double Negative (2018)
 Red House Painters | US | m | Red House Painters (1993); Down Colorful Hill (1992)
@@ -491,6 +578,7 @@ Bettie Serveert | NL | fx | Palomine (1992)
 Daniel Johnston | US | | * solo
 The Dismemberment Plan | US | m | * groupe
 The Microphones | US | m | * groupe
+Tall Dwarfs | NZ | m | Weeville (1990); Fork Songs (1991)
 
 ## Post-rock | post-rock | 1991-2010 | Instruments rock au service de textures, crescendos et ambiances, souvent sans chant.
 Talk Talk | GB | m | Spirit of Eden (1988); Laughing Stock (1991); The Colour of Spring (1986)
@@ -531,6 +619,9 @@ The Beta Band | GB | m | * groupe
 The Horrors | GB | m | * groupe
 Yeasayer | US | m | * groupe
 @The Olivia Tremor Control
+The Dream Syndicate | US | fx | The Days of Wine and Roses (1982); Medicine Show (1984)
+The Rain Parade | US | m | Emergency Third Rail Power Trip (1983); Crashing Dream (1985)
+Opal | US | fx | Happy Nightmare Baby (1987)
 
 ## Revival garage rock (2000s) | garage-rock-revival | 2000-2010 | Le retour des guitares sales et des refrains courts au début des années 2000, de Stockholm à Nashville.
 @The Black Keys : Rubber Factory

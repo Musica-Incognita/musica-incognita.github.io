@@ -513,6 +513,18 @@
 },
 "year": 1985
 },
+"blues-gang": {
+"cc": [
+"MY"
+],
+"human": false,
+"q": "Q20464410",
+"sex": [],
+"wiki": {
+"ms": "Blues Gang"
+},
+"year": null
+},
 "bob-wills-and-his-texas-playboys": {
 "cc": [
 "US"
@@ -1138,6 +1150,19 @@
 "fr": "DDT (groupe)"
 },
 "year": 1980
+},
+"derby-motoreta-s-burrito-kachimba": {
+"cc": [
+"ES"
+],
+"human": false,
+"q": "Q105884153",
+"sex": [],
+"wiki": {
+"es": "Derby Motoreta’s Burrito Kachimba",
+"fr": "Derby Motoreta's Burrito Kachimba"
+},
+"year": null
 },
 "dick-dale-his-del-tones": {
 "cc": [
@@ -3218,6 +3243,18 @@
 "fr": "Max Richter"
 },
 "year": 1966
+},
+"may": {
+"cc": [
+"MY"
+],
+"human": false,
+"q": "Q12697478",
+"sex": [],
+"wiki": {
+"en": "May (band)"
+},
+"year": null
 },
 "mck": {
 "cc": [

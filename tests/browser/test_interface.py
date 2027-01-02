@@ -567,7 +567,7 @@ class Interface(PageTest):
         self.assertEqual([weight("body"), weight(".brand-t")], ["400", "400"])
         self.assertEqual([weight(s) for s in (".hero h2", ".hero p", ".hero .note b", ".hero .note a", ".hero .figs b", ".portal h3")], ["800", "400", "600", "500", "800", "700"])
         self.page.fill("#q", "rock")
-        self.page.wait_for_selector("#sugg b")
+        self.page.wait_for_selector("#sugg .sg-artist a")  # more than 100 subgenres in “rock”: the artists come with the next batch
         self.assertEqual([weight(f"#sugg .sg-{s}") for s in ("family b", "subgenre b", "artist a")], ["800", "600", "400"])
         for u in ("/", "/artist/the-beatles/", "/subgenre/trip-hop/?country=GB", "/ranking/", "/map/?country=BE"):
             self.open(u)

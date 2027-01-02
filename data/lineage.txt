@@ -59,12 +59,15 @@ european-progressive-rock < classic-progressive-rock
 canterbury-scene < psychedelic-rock, jazz-rock
 italian-progressive-rock < classic-progressive-rock
 zeuhl-french-prog < classic-progressive-rock, jazz-rock
+avant-prog-rio < canterbury-scene, experimental-rock-avant-rock, free-improvisation
 modern-progressive-rock < classic-progressive-rock
+neo-prog < classic-progressive-rock, new-wave
 krautrock < psychedelic-rock, experimental-rock-avant-rock, electronic-pioneers
 space-rock < psychedelic-rock, krautrock
 experimental-rock-avant-rock < psychedelic-rock, free-jazz
 power-pop < british-invasion, glam-rock
 stadium-rock < american-classic-rock, post-punk
+aor < 70s-hard-rock, soft-rock-yacht-rock, classic-progressive-rock
 80s-alternative-rock < post-punk, hardcore-punk
 jangle-pop-indie-pop < post-punk, folk-rock
 noise-pop < jangle-pop-indie-pop, noise-rock
@@ -73,6 +76,7 @@ dream-pop < post-punk, gothic-rock
 madchester-baggy < jangle-pop-indie-pop, acid-house
 90s-alternative-rock < 80s-alternative-rock
 britpop < madchester-baggy, british-invasion
+post-britpop < britpop
 slowcore-sadcore < 80s-alternative-rock, dream-pop
 lo-fi-indie-rock < 80s-alternative-rock, jangle-pop-indie-pop
 post-rock < krautrock, slowcore-sadcore, ambient
@@ -86,6 +90,7 @@ garage-rock-revival < 60s-garage-rock, punk-rock
 
 # Hard rock, heavy metal et grunge
 70s-hard-rock < blues-rock, psychedelic-rock
+heavy-psych-occult-rock < psychedelic-rock, 70s-hard-rock
 heavy-metal-nwobhm < 70s-hard-rock
 80s-90s-hard-rock < 70s-hard-rock
 glam-metal < heavy-metal-nwobhm, glam-rock
@@ -407,6 +412,7 @@ electric-blues < delta-blues, jump-blues
 swamp-blues < delta-blues, cajun-zydeco
 hill-country-blues < delta-blues
 british-blues-boom < chicago-blues
+british-rhythm-and-blues < chicago-blues, early-soul
 blues-rock < british-blues-boom, electric-blues
 soul-blues < electric-blues, southern-soul
 
@@ -454,6 +460,7 @@ psychedelic-pop < psychedelic-rock, baroque-pop-sunshine-pop
 soft-rock-yacht-rock < 70s-singer-songwriters, 70s-soul
 piano-rock < 70s-singer-songwriters, glam-rock
 adult-contemporary < soft-rock-yacht-rock, easy-listening-lounge
+christian-rock-ccm < gospel, soft-rock-yacht-rock, folk-rock
 80s-pop < synth-pop, disco
 europop < bubblegum-teen-pop, disco, schlager
 eurobeat-the-hit-factory < hi-nrg, italo-disco
@@ -483,6 +490,7 @@ latin-pop < bolero, traditional-pop-crooners
 
 # Pop asiatique
 kayokyoku < enka-traditional-japanese, traditional-pop-crooners
+eleki-group-sounds < surf-rock, british-invasion, kayokyoku
 idol-kayo < kayokyoku, bubblegum-teen-pop
 japanese-folk < american-folk-revival
 60s-70s-japanese-new-rock < psychedelic-rock
@@ -510,6 +518,7 @@ cantopop < kayokyoku
 chinese-rock < 80s-taiwanese-rock-pop, 80s-alternative-rock
 60s-80s-indonesian-pop-rock < british-invasion, psychedelic-rock
 indonesian-rock-indie-since-1980 < 60s-80s-indonesian-pop-rock
+malay-rock < british-invasion, glam-metal, southeast-asia-pacific
 thai-song-songs-for-life < american-folk-revival
 80s-2000s-thai-pop-rock < thai-song-songs-for-life, 80s-pop
 thai-indie < 80s-2000s-thai-pop-rock, 90s-alternative-rock
@@ -539,6 +548,7 @@ lovers-rock < roots-reggae, philly-soul
 uk-dub-steppers < dub-jamaica, roots-reggae
 dub-poetry < dub-jamaica, roots-reggae
 international-reggae < ska-rocksteady
+reggae-rock < roots-reggae, ska-punk
 dancehall < roots-reggae, dub-jamaica
 kompa-zouk <
 mizik-rasin-haitian-music < kompa-zouk, roots-reggae
@@ -644,6 +654,7 @@ vietnamese-song-tan-nhac <
 *fado <
 movida-spanish-song <
 60s-90s-spanish-rock < british-invasion, flamenco-nuevo-flamenco
+rock-andaluz < flamenco-nuevo-flamenco, classic-progressive-rock
 spanish-indie < 90s-alternative-rock
 60s-cantautori-genoa-milan < left-bank-chanson
 70s-80s-cantautori < 60s-cantautori-genoa-milan
